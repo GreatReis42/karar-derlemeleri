@@ -258,7 +258,7 @@ Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil is
 
 …
 
-Taşınmazın tapu kaydı ve muris Mehmet Ağun'un veraset ilamı uyarınca hak sahiplerinden Hakkı Ağun'un davacı olmadığı gözetilerek, davacılara ödenmesi gereken yer bedeli 140.535-TL, ecrimisil bedeli 27.534,00-TL olduğu halde, gerekçeli kararda Mehmet Ağun'un bütün mirasçıları dava açmış gibi fazla bedelin verilmesi gerektiği, gerekçe kısmında yazılması doğru değilse de, taleple bağlı kalınarak hüküm kurulduğundan bu eksiklik bozma nedeni yapılmamıştır.
+Taşınmazın tapu kaydı ve muris ...'un veraset ilamı uyarınca hak sahiplerinden ...'un davacı olmadığı gözetilerek, davacılara ödenmesi gereken yer bedeli 140.535-TL, ecrimisil bedeli 27.534,00-TL olduğu halde, gerekçeli kararda ...'un bütün mirasçıları dava açmış gibi fazla bedelin verilmesi gerektiği, gerekçe kısmında yazılması doğru değilse de, taleple bağlı kalınarak hüküm kurulduğundan bu eksiklik bozma nedeni yapılmamıştır.
 
 ## Yargıtay 3. HD 2011/17291 K.
 

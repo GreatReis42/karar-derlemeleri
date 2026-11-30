@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/3081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185025900)
+
 Elektrik sayaçlarında kullanılan özel OBİS kodu , "manyetik müdahale uyarı" kodu olduğunu, dolayısıyla manyetik müdahale hallerinin, 2020 üretim yıllı ... model sayaçlarda 96.80 OBIS kodunda kayıtlı olduğunu,Her ne kadar dosyaya sunulan belgelere göre , sayacın okuduğu kod şüpheye mahal vermeyecek kadar açık ve manyetik müdahale kodu ise de, mahkeme veya bilirkişi heyetince şüphe duyulması halinde bu hususun üreticiden yani ... marka sayaçları üreten firmadan mahkeme kanalı ile sorulup doğrulanmasının mümkün olduğunu, Bilirkişilerin, mevzuat ile bunların nasıl ve ne şekilde uygulandığını bilmeden düzenledikleri raporun eksik ve hatalı olduğunu, Rapora itirazlarının giderilmediğini beyanla kararın kaldırılmasını istemiştir.
 İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre;Asıl dava İİK 72 maddesine dayalı menfi tespit, birleşen dava ise İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.Dosya kapsamından;- ... görevlileri tarafından borçlu şirketin kullanımındaki 6697423000 hizmet nolu mahalde yapılan kontrollerde sayacın manyetik alana maruz kalmış olabileceği düşünüldüğünden, 17.05.2022 tarihinde tesisatta takılı bulunan ... marka 2020 imal tarihli ... seri nolu sayacın söküldüğü, yerine ... marka 2020 imal tarihli 63543646 seri nolu sayacın takıldığı,-Tesisattan sökülen sayacın laboratuvara sevk edildiği, yapılan inceleme sonucu düzen- lenen 18.05.2022 tarihli Sayaç Test/Muayene Formu'nda "Sayacın hafıza okumalarında yoğun olarak manyetik müdahaleye maruz kaldığı görülmüştür. Ekranda manyetik müdahale ikazı yer almaktadır.
 Tarih saat bilgisi hatalıdır." şeklinde tespitlere yer verildiği, -Bu tespitler doğrultusunda borçlu adına 01.06.2022 tarihinde H/... nolu kaçak tespit tutanağı tanzim edildiği,- Bilahare bu tutanağa istinaden kaçak tahakkuk hesap bülteninde detayı verildiği üzere 90 günlük süre için 91249 kWh karşılığı 375.212,90 TL kaçak tüketim bedeli ve 146 günlük süre için 29250 kWh karşılığı da 49.244,56 TL ceza bedelsiz ek faturası tahakkuk edildiği,- 13.06.2022 son ödeme tarihli faturaların ödenmemesi üzerine borçlu şirket aleyhine İstanbul 6. İcra Müdürlüğü'nün ...
@@ -32,6 +34,8 @@ bedeli ile, takip tarihi itibariyle talep edilebilecek asıl alacak + işlemiş 
 
 ## İstanbul BAM 37. HD 2025/2982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179101600)
+
 Dava, İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) talebine ilişkindir.
 
 İstanbul Anadolu 2. Asliye Ticaret Mahkemesince,"... Taraflar arasında imzalanan ve dosyaya ibraz edilen Abonelik Sözleşmesi ile tarafların uyuşmazlıkların çözümü için kurumsal abonelikler için İstanbul Mahkemeleri ve İcra Dairelerini yetkili kıldıkları, sözleşmede kanunen yetkili kılınan genel veya özel yetkili mahkemelerinde yetkisinin devam etmesine ilişkin bir hüküm bulunmadığı, yetkinin kesin olduğu ve mahkemece resen dikkate alınması gerektiği, tarafların tacir olduğu ve mahkememizin yetkisiz olduğu anlaşılmakla, dosyanın yetkili İstanbul Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine karar verilmiştir..." gerekçesiyle yetkisizlik kararı verilmiştir. İstanbul 14. Asliye Ticaret Mahkemesince, "... Davalının sunmuş olduğu cevap dilekçesinde yetkisizlik itirazında bulunmadığı, usulüne uygun olarak ileri sürülen bir yetki itirazı bulunmamasına rağmen yetkisizlik kararı verildiği, abonelik sözleşmesine dayalı itirazın iptali davasında yetkinin kesin olduğunu belirleyen bir HMK kuralının bulunmadığı, Mahkemece hukuki değerlendirmede yanılgıya düşülerek yetkili olduğu kanaatiyle dosyanın Mahkememize gönderilmesinin usul ve yasaya aykırı olduğu anlaşıldığından İstanbul Anadolu 2.
@@ -40,6 +44,8 @@ Bu nedenle yetki sözleşmesi kesin yetkinin olduğu hallerde yapılamaz. Ancak 
 2017/319 K. sayılı kararları ile Dairemizin 2023/452 E, 2023/2257 K. sayılı kararı)Dava, abonelik sözleşmesinden doğan alacağa ilişkin yapılan icra takibinde borçlu tarafından yapılan itirazın iptali istemine ilişkin olup, taraflar arasında görülen davada kesin yetki hali sözkonusu olmadığı gibi yetki sözleşmesinin yapılmış olması da resen yetkisizlik kararı verilebilecek hallerden olmadığı, kesin yetki halinin bulunmadığı hallerde yetkisizlik ilk itirazı üzerine verilen yetkisizlik kararı hatalı olsa dahi istinaf edilmeksizin kesinleşmesi durumunda, bu kararın, yetkisizlik kararı verilen mahkemeyi bağlayacağı, ancak bu neticenin doğabilmesi için usulüne uygun bir şekilde yetkisizlik itirazının ileri sürülmesi gerektiği, somut olayda ise yasal süre içerisinde yetkisizlik ilk itirazında bulunulmadığı, dava açılan yer mahkemesinin kendiliğinden yetkili hale geldiği nazara alındığında davaya bakmak yetkisi davanın ilk açıldığı yer mahkemesi olan İstanbul Anadolu 2. Asliye Ticaret Mahkemesine ait bulunmaktadır.
 
 ## İstanbul BAM 3. HD 2025/2975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183390000)
 
 Davacı vekili dava dilekçesinde özetle;davalı (borçlu) ile müvekkili şirket arasında davalının sayacına ilişkin olarak imza altına alınan 925054 nolu Elektrik Abonelik Sözleşmesinden kaynaklanan cayma bedeline ilişkin olmak üzere 1 adet cayma faturası bedelinin ödenmemesi sebebiyle,T.C. Merkezi Takip Sistemi'nin ... E.
 
@@ -56,6 +62,8 @@ Plastik Sanayi ve Ticaret Limited Şirketi hakkında 308.156,36 TL cayma bedeli,
 
 ## İstanbul BAM 3. HD 2025/2947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183365600)
+
 Davacı vekili dava dilekçesinde; Müvekkili şirketin 6446 sayılı EPK'ya göre kurul- muş bir tedarik şirketi olduğunu, davalı abone 01.01.2018 sözleşme başlangıç, 01.02.2018 tedarik başlangıç tarihli olmak üzere ticarethane tarife grubuna dahil olan elektrik enerjisi satış sözleşmesi imzaladığını, davalı takip borçlusunun kullanmış olduğu elektrikten dolayı faturalar keşide edilerek gönderildiğini, vade tarihinde hiçbir fatura karşılığı ödenmediğinden taraflar arasındaki sözleşmenin 7. maddesi gereğince son iki dönem faturasının en yükseği olan 02.01.2019 tarihli 5.459,13 TL bedelli 2 katı baz alınarak davalı adına 10.918,26 TL tutarında ceza faturası düzenlendiğini, iş bu fatura da ödenmediğinden sözleşmenin 4.2 md gereğince 1.310,19 TL icra ceza şartı ve 236,56 TL takip ön- cesi işlemiş faiz ilave edilerek toplam 12.445,00 TL üzerinden takibe girişildiğini, davalının haksız itirazı nedeniyle takibin durduğunu beyanla itirazın iptali ile takibin devamına, davalının %40'tan aşağı olmamak üzere icra inkar tazminatı ile mahkumiyetine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -70,6 +78,8 @@ davayı aydınlatma görevi çerçevesinde, mah- kemece davacı taraftan sözle�
 
 ## İstanbul BAM 3. HD 2025/2946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183370800)
+
 Davacı vekili dava dilekçesinde; Müvekkili şirketin 21.01.2011 yılında süt ve süt ürünleri satış faaliyeti yapmak amacıyla kurulduğunu ve "Telsiz Mah.
 
 …
@@ -79,6 +89,8 @@ davasının kabulüne karar verilmesi yerinde görülmekle borçlu şirketin ist
 
 ## İstanbul BAM 3. HD 2025/2891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183363800)
+
 İşin niteliği gereği elektriğin davacının işletmesi için olmazsa olmaz koşulu olduğu gözetildiğinde, kesintinin davacının ticari işletme faaliyetinin durmasına sebep olabileceği, bu haliyle davacının ağır ekonomik kayıplara uğrayacağı, tarafların karşılıklı menfaatleri esas alındığında yargılama süresince çekişme konusu elektriğin kesilmesinin davacı aleyhine ağır zararlar doğuracağı, davacının işletmesinde elektrik kesintisinin önüne geçmek gerektiği, kaldı ki elektriğin geçici olarak bağlanması halinde bu elektrik bedelinin davalı tarafça tahsilinin yapılmasının gayet tabii olduğu, ayrıca, dava sonunda davanın reddine karar verilse dahi geçici elektrik bağlanması dava yönünden bir kazanılmış hak teşkil etmeyeceği anlaşılmakla HMK'nın 389. maddesindeki koşullar gerçekleşmiş olduğu anlaşılmış, davalının tedbirin kaldırılması için yaptığı itiraz reddedilmiştir. Davalının teminata olan itirazında ise; davacı abonenin kaçak elektrik bedeli olarak tahakkuk ettirilen 2.351.113,98 TL (aynı zamanda mahkememiz dosyasında dava değeri) üzerinden %20 si oranında teminatın alındığı dikkate alınarak reddine karar verilmiş aşağıdaki şekilde hüküm kurulmuştur.
 " gerekçeleriyle itirazın reddine karar verilmiştir. Karara karşı davalı/ birleşen dosya davacısı ... tarafından istinaf kanun yoluna başvurulmuştur.Davalı/ birleşen dosya davacısı ... vekili 23.10.2025 tarihli karara karşı istinaf istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; ihtiyati haciz ve yaklaşık ispat koşulunun gerçekleştiğini, dava konusu alacağın muaccel olduğunu ileri sürerek kararın kaldırılmasını talep ve istinaf etmiş, bilahare sunduğu dilekçeyle de ihtiyati tedbir koşullarının oluşmadığını ileri sürerek ihtiyati tedbir kararının kaldırılmasını istemiştir. tir.Dava, asıl dosyada kaçak tahakukkuna karşı menfi tespit, birleşen dosyada ise aynı tahakkuka dayalı başlatılan takibe vaki itirazın iptali istemine ilişkindir.İstinafa gelen uyuşmazlık ise ihtiyati haciz ve ihtiyati tedbir koşullarının oluşup oluşmadığı noktasındadır.İhtiyati haciz kararına yönelik olarak;
 
@@ -86,6 +98,8 @@ davasının kabulüne karar verilmesi yerinde görülmekle borçlu şirketin ist
 Yaklaşık ispat konusunda, ispat ölçüsü çerçevesinde, tam kanaat değil, kuvvetle muhtemel, yaklaşık bir kanaat yeterli görülmektedir. Yaklaşık ispatla yetinilmiş olması, ispatın aranmayacağı ya da ispat kurallarının tamamen dışına çıkılacağı anlamına gelmez. Bir taraf iddiasını mahkeme önüne ne kadar inandırıcı şekilde getirirse getirsin, bu sadece bir iddiadan ibarettir. İddia edilen vakıanın sabit yani doğru kabul edilebilmesi için, ispat yükü üzerine düşen tarafın, bunu kanundaki delil sistemi içinde yine kanunun aradığı ispat ölçüsü çerçevesinde ispat etmesi gerekir. Tam ispatın arandığı durumlarda, bu ölçü tereddütsüz ortaya konmalıdır.
 
 ## İstanbul BAM 3. HD 2025/2853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183353100)
 
 Davacı vekili dava dilekçesinde özetle; davalılar aleyhine merkezi takip sisteminin ... sayılı dosyasında faturaya dayalı alacağın tahsili yönünden icra takibi başlandığını, borçlu şirketin haksız yere itirazı üzerine takibin durduğunu, takibe konu faturaların, ... no.lu 42.496,45 Tl' lik fatura tüketime ilişkin olup davalılar tarafından 03.12.2021 tarihinde 15.000,00 TL sinin ödendiğini kalan 27.496,45 TL nin takibe konulduğunu, takibe konu ikinci faturanın ... no.lu 64.047,58 TL faturanın da tüketime ilişkin olduğunun bu faturaya ilişkin hiçbir ödeme yapılmadığından tamamının takibe konu edildiğini takibe konu 3.
 
@@ -99,6 +113,8 @@ Esas sayılı İcra Dosyasında, davalı-borçluların itirazı üzerine ilamsı
 Maddesinin atıf yaptığı 9.3.maddesinde alıcının sözleşmeyi fesih hakkı düzenlenmiş olup, buna göre alıcı indirim oranı değişikliği yapılan fatura tarihinden itibaren 30 gün içinde yazılı bildirim yapmak şartıyla sözleşmeyi tek taraflı olarak feshedebilir.
 
 ## İstanbul BAM 3. HD 2025/2844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180716400)
 
 Davacı vekili dava dilekçesinde özetle ; davalı şirketin, müvekkilinden abonelik kapsamında elektrik enerjisi hizmeti almasına karşın bu hizmetin karşılığı olan bedeli ödemediğini, bu nedenle davalı aleyhine İstanbul 14. İcra Müdürlüğünün ... e.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2023/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896229500)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Dokuzuncu paragrafında yer alan "Davalı kendisini vekil ile temsil ettirdiğin
 
 ## Yargıtay 6. HD 2023/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908390400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalı tarafından çalıştırılan dava dışı işçilerin müvekkili ile davalı aleyhine açtığı işçilik alacakları ile ilgili davanın işçiler lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçilere icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalının sorumlu olduğunu, firmadan talep edildiğini ancak belirtilen bedelin ödenmemesi üzerine icra takibi başlatıldığını, davalının itirazı üzerine takibin durduğunu itirazın haksız olduğunu ileri sürerek itirazın iptali ile icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -58,6 +62,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885276800)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında 20.08.2015 tarihli hizmet alım sözleşmeleri ve idari şartnamelerde öngörülen işlerin eksiksiz olarak yerine getirilmesine rağmen hak ediş ödemelerinden 79.718,12 TL kesinti yapıldığını, alacağın eksik ödenmesi nedeniyle davalı hakkında icra takibi başlattıklarını, davalının takibe haksız yere itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamını, takip konusu alacağın % 20’sinden aşağı olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -73,6 +79,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile h�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892423100)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -96,6 +104,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 9. HD 2023/122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862640800)
+
 Mahkemece bozmaya doğrultusunda yeniden yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -115,6 +125,8 @@ Yargıtay (Kapatılan) 22. Hukuk Dairesinin 29.03.2018 tarihli, 2015/30578 Esas,
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2023/119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864612100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleşen davanın kısmen kabulüne karar verilmiştir.
 
@@ -136,6 +148,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 9. HD 2022/18194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860251900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Dışişleri Bakanlığı Konsolosluk İşleri Genel Müdürlüğü nezdinde davalı Şirket işçisi olarak çalıştığını, ... sözleşmesinin 28.02.2018 tarihi itibarıyla davalı işveren tarafından haksız ve bildirimsiz olarak feshedilmesi üzerine işe iade talepli dava açtığını, ... 26. ... Mahkemesinin 2018/90 Esas sayılı dosyası ile yargılaması yapılan davanın kabulle sonuçlandığını, ...
 
 …
@@ -152,6 +166,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/18193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857290300)
 
 Davacı vekili dava dilekçesinde; müvekkilinin, Dışişleri Bakanlığı Konsolosluk İşleri Genel Müdürlüğü nezdinde davalı Şirket işçisi olarak çalıştığını, ... sözleşmesinin 28.02.2018 tarihi itibarıyla davalı işveren tarafından haksız ve bildirimsiz olarak feshedilmesi üzerine işe iade talepli dava açtığını, ... 26. ... Mahkemesinin 2018/89 Esas sayılı dosyası ile yargılaması yapılan davanın kabulle sonuçlandığını, ...
 

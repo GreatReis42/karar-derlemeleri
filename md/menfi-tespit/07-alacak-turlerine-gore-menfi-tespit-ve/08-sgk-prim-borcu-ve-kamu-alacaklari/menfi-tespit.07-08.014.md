@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131507700)
+
 Takipte her ne kadar 6183 sayılı yasa gereğince gecikme zammı talep edilmiş ise de, dava konusu borç kaçak elektrik tüketiminden kaynaklanmış olup 6183 sayılı yasada belirtilen gecikme zammı değil, tarafların sıfatına göre avans faizi uygulanacaktır.Ayrıca işlemiş faize % 18 oranında KDV'de eklenmesi yerinde bir uygulama olup neticede tespit edilen rakama göre asıl davada menfi tespit/istirdat talebinin reddi ile birleşen davada davanın kısmen kabulüne karar verilmesi yerindedir.Takip konusu alacak haksız fiil niteliğindeki kaçak tüketim bedelinden kaynaklanmış olup likit değildir,bu nedenle icra inkar tazminatı şartları oluşmamaktadır.Menfi tespit davasında , her ne kadar dava dilekçesinde dava değeri 500.00 TL olarak gösterilmiş ise de, mahkemece verilen 23.06.2022 tarihli ara kararda;"davaya konu 01.06.2022 tarihli 448.299,43 TL ve 01.06.2022 tarihli 145.243,53-TL bedelli faturalar ile borç olarak tahakkuk ettirilen 593.542,96 TL bedelli faturalardan kaynaklı olduğu, toplam fatura bedeli olan 593.542,96-TL üzerinden hesap- lanan 10.136,22-TL'nin başlangıçta yatırılan 80,70-TL peşin harçtan düşümü ile eksik kalan 10.055,55-TL harcı ikmal etmek üzere davacı vekiline işbu ara
 kararın tebliğden itibaren 2 (iki) haftalık kesin süre veril- mesine"karar verilmiş ve borçlu tarafından harç ikmal edilmiş,neticede menfi tespite ilişkin asıl dava reddedilmiş olmakla tamamlanan dava değeri esas alınmak suretiyle davalı lehine nispi vekalet ücretine hükmedilmesinde isabetsizlik görülmemiştir.
 
 ## Adana BAM 17. HD 2025/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142608600)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
@@ -40,11 +44,15 @@ Asliye Ticaret Mahkemesi'nin 2019/595 Esas sayılı dosyası üzerinden aldırı
 
 ## İstanbul BAM 3. HD 2025/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119126400)
+
 K A R A R: Yukarıda açıklanan nedenlerle; Davacının istinaf talebinin kabulü ile karar HMK 353/1-b-2 maddesi uyarınca kaldırılarak, yeniden esas hakkında;
 1-Davanın kabulü ile, davalının borca itirazının kısmen iptali ile, takibin 189.497,16 TL asıl alacak, 69.103,30 TL işlemiş faiz, 12.438,59 TL işlemiş faizin KDV'si üzerinden devamına, 2-Asıl alacağa takip tarihinden itibaren işleyecek 6183 sayılı kanunun 51. maddesi gereğince yıllık %19,20 veya değişen oranında gecikme faizi uygulanmasına,3-Asıl alacağın %20 si üzerinden icra inkar tazminatının davalıdan alınıp davacıya verilmesine,4-Harçlar Yasası uyarınca alınması gereken 12.938,40 TL karar harcından, peşin alınan 4.628,67 TL harcın mahsubu ile bakiye 8.309,73 TL harcın davalıdan alınarak hazineye irat kaydına, 5-Davacıdan peşin alınan 4.628,67 TL harcın davalıdan alınarak davacıya verilmesine, 6-Davacının yargılama sırasında yapmış olduğu 1.266,00 TL yargılama giderinin davalıdan alınarak davacıya verilmesine, 7-Davacı kendisini vekille temsil ettirdiğinden karar tarihindeki AAÜT uyarınca 30.319,55 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,8-Taraflarca yatırılan gider avansından arta kalan kısımların kararın kesinleşmesi halinde yatıran taraflara ilk derece mahkemesince iadesine, İstinaf incelemesiyle ilgili olarak;
 Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine, Davacının istinaf aşamasında yapmış olduğu 170,00 TL 'nin davalıdan alınarak davacıya verilmesine,İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine,Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 28/01/2025 …
 
 ## İstanbul BAM 3. HD 2024/2903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079999200)
 
 Md de belirtilen ihtiyati haciz koşullarının oluştuğunu, yargılamanın tamamlanmasının beklenmesi halinde kamu alacağı niteliğindeki alacaklarının tahsilinin tehlikeye gireceğini, İstanbul BAM 3. HD 'nce verilen emsal ve güncel nitelikteki ilamlar ile ihtiyati haciz kararı verildiğini ,Yargıtay 3. HD'nin 25.03.2024 tarih 2024/83 E., 2024/1218 K. nolu ilamında ; "elektrik abonesinin kaçak elektrik kullandığı tespiti üzerine ilgili mevzuat uyarınca tahakkuk ettirilen faturalar nedeniyle yapılan ihtiyati haciz başvurularında; somut olayın özellikleri ile bildirilen delillerden, alacağın ve 2004 sayılı kanun’un 257 ve devamı maddelerinde öngörülen ihtiyati haciz koşullarının varlığı kanaatine varan mahkemenin, ölçülülük ilkesine uygun düşecek şekilde ihtiyati haciz kararı verebileceği"nin işaret edildiğini beyanla ara kararın kaldırılmasını istemiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Asıl dava menfi tespit, birleşen dava itirazın iptali talebine ilişkindir.
 Her iki davada, alacak ... nolu 31.01.2024 tarihli kaçak/usulsüz elektrik kulla- nım tespit tutanağına istinaden tahakkuk olunan ... numaralı fatura ile 14.792,77-TL tutarında kaçak tüketim ve ... numaralı fatura ile 100.315,46-TL tutarında kaçak ek tüketim bedeline ilişkin faturalardan kaynaklanmaktadır. 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 257/1. Maddesine göre, rehinle temin edil- memiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşı- nır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. İİK'nın 258/1. Mad- desi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahkemenin ''alacağın varlığı hakkında kanaat edinmiş olması'' yeterlidir. Mahkemenin ''alacağın varlığına kanaat edinmiş olması"ndan anlaşılması gereken alacağın usul hukuku kurallarına göre kesin veya tam olarak ispat edilmesi değildir. Diğer hukuki himaye tedbirlerinde olduğu gibi ihtiyati hacizde de amaç davaya ilişkin yargılamadan farklı olarak, maddi hukuka dayanan hak bakımından nihai bir karar verip, uyuşmazlığı esastan sona erdirmek değildir.
@@ -75,6 +83,8 @@ Davalı vekili cevap dilekçesi ile; davacı ... ... Gıda San.
 
 ## Kayseri BAM 6. HD 2024/1429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043499800)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE Yargılamanın Vergi Mahkemesinde görülmesi gerektiğini, dava dışı ... Öğretim Kurumları şirketinin vergi borçları için alacağı bulunan kurum ve kuruluşlara alacak haczi için ... tarih ve ... evrak numaralı dilekçesi ile talepte bulunulduğunu, davacının yasal sürede cevap vermediğini, 11/08/2022 tarihinde 3.803.324,56 TL borcun tahakkuk ettiğini, 3.
 
 …
@@ -88,9 +98,13 @@ Kayseri 2. Asliye Ticaret Mahkemesi'NİN 30/04/2024 tarih ve 2023/996 Esas 2024/
 
 ## Kayseri BAM 1. HD 2024/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060863800)
+
 Eldeki davada davacı, dava dışı şirkete borcu olmadığını iddia etmiş olmasına davacı ile dava dışı şirket arasındaki ticari ilişkinin 6183 sayılı yasadan kaynaklanmamasına göre davacının genel hükümler çerçevesinde Adli yargıda takip ve dava yoluna başvurmasında hukuki yararı bulunduğunun kabul edilmesi gereklidir.(Yargıtay 17. Hukuk Dairesi 2017/3306 Esas 2019/10537 Karar).
 
 ## İstanbul BAM 3. HD 2024/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009317800)
 
 Birleşen Dosya ile ilgili hesaplama: 1-Davacı idare ; Merkezi Takip Sisteminde ... Esas sayılı dosya ile, takip borçlusu ... hakkında ilamsız icra takibinde bulunmuştur. Takip talebinin bir örneği ile borçlu vekilinin borcun tamamına itiraz dilekçesi örneği, Tekirdağ Asliye Ticaret Mahkemesinin (3 no lu kalem) 2022/774 E sayılı dosyası içindedir. 2-Takip talebinde yazılı olan alacak kalemleri; -40.184,19 TL su faturası bedeli, -2.571,80 TL 6183 sayılı kanun 51. maddesine göre gecikme faizi, -6.793,47 TL gecikme zammı toplamı olmak üzere takip çıkışı 49.549,46 TL dir. Takip talebinde 40.184,19 TL tutarındaki su faturasının son ödeme tarihinin 26/05/2021 günü olduğu yazılıdır. Takip talebi 15/09/2021 tarihinde düzenlenmiştir. Asıl alacağa 6183 sayılı Kanununun 51. maddesi gereğince gecikme zammı uygulanması talep edilmiştir. 2-Takip talebine göre ana para alacağı 40.184,19 TL, son ödeme tarihi 26/05/2021 günüdür. Takip talebinde belirtilmiş olan son ödeme tarihi olan 26/05/2021 gününden, takibin yapıldığı 15/09/2021 gününe kadar gecikme faizi hesaplanmalıdır.
 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkındaki Kanunun 51. maddesi gereğince, amme alacağının ödeme müddeti içinde ödenmeyen kısmına vadenin bitim tarihinden itibaren her ay için ayrı ayrı gecikme zammı tatbik olunmalıdır. Ay kesirlerine isabet eden gecikme zammı günlük olarak hesap edilmelidir. 30.12.2019 - 20.07.2022 tarihleri arasındaki gecikme faizi oranı aylık 1,60 tır. Buna göre Gecikme süresi: 3 ay 20 gün Borç Tutarı: 40.184,19 TL Zam Oranı: %5,8680 Zam Tutarı: 2.358,01 TL Ödenecek Toplam Tutar: 42.542,20 TL dir. Takip talebinde ise 40.184,19 TL ana para alacağına, 2.571,80 TL ve ayrıca 6.793,47 TL gecikme faizi talep edilerek toplam 49.549,46 TL talep edilmiştir. Asıl dava dosyasında yapılan hesaplama ile ... esas sayılı dosyada yapılan hesaplamanın mukayesesi: Yukarıda yapılan hesaplamalarda; asıl dosya davalısı idarenin davacı aboneden isteyebileceği cezalı tüketim bedelinin, yasal faiz tutarından fazla olmamak üzere yapılan kusur indirimi neticesinde 32.568,51 TL olarak hesaplanmıştır. Hesaplanan bu tutarın MTS ... Esas sayılı dosyaya yansıtılması halinde; Gecikme süresi: 3 ay 20 gün Borç Tutarı: 32.568,51 TL Zam Oranı: %5,8680 Zam Tutarı:
@@ -103,6 +117,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; ... ile ...'nin asıl ve birleşen da
 
 ## Sakarya BAM 3. HD 2024/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007151200)
+
 Davacı vekili istinaf dilekçesinde; davacının davalıya borcunun kalmadığını, davacı şirketin davalı vergi dairesi başkanlığı tarafından gönderilen haciz bildirisine 7 günlük süreyi sehven kaçırdığından itiraz edemediğini, bunun üzerine davacı şirkete gönderilen haciz bildirisi açıklamasında da belirtildiği gibi menfi tespit davası açabilmesi için yasal zorunlu arabulucuya başvuru yapıldığını, arabuluculuk sürecinde taraflarla anlaşma sağlanamadığını, akabinde taraflarınca menfi tespit davası açıldığını ve tedbir talebinde bulunulduğunu, mahkemece 13.11.2023 tarihli ara karar ile tedbir talebinin reddine karar verildiğini, gerekçede "dava konusu işlemin idari işlem olduğu, mahkemenin durdurma yetkisinin olmadığı"nın belirtildiğini, davalı idarenin davacı şirkete gönderdiği yazının haciz bildirisi olup davacı şirketin davalı vergi dairesi borçlusu değil, 3.şahıs konumunda olduğunu, dolayısıyla davalı idare tarafından gönderilen haciz bildirisi yazısı idari işlem olarak düşünülemeyeceğini, özel hukuka ilişkin bir işlem olduğunu, idari işlem olarak düşünülse idi bu davanın idare veya vergi mahkemesinde açılacağını, mahkemenin bu hususta yanılgıya düştüğünü, Vergi Dairesinin gönderdiği
 25.09.2023 tarihli yazı içeriğindeki açıklama kısmında bizatihi vergi dairesi menfi tespit davası açılması gerektiğini ve mahkemenin tedbir kararı vermesi halinde işlemin duracağının belirtildiğini, yerel mahkemenin haciz bildirisi yazısındaki bu açıklamayı dikkate almadan tedbir talebinin reddine ilişkin karar vermesinin hatalı olduğunu belirterek usul ve yasaya aykırı ilk derece mahkemesinin 13.11.2023 tarihli "tedbir talebinin reddine" ilişkin kararının kaldırılmasını ve davalı Vergi Dairesi Başkanlığı tarafından gönderilmiş bulunan 25.09.2023 tarihli Haciz Bildirisi yazısının teminatlı veya teminatsız olarak tedbiren durdurulmasına karar verilmesini talep etmiştir.
 
@@ -112,6 +128,8 @@ Asıl dava ve tefrik edilen eldeki davaların mahiyeti ve hukuki tasniflerinin �
 
 ## Ankara BAM 23. HD 2024/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010169100)
+
 İstanbul Adli Tıp Kurumu 4. İhtisas Dairesi tarafından hazırlanan 10/01/2022 tarihli raporda; "Yukarıda sıralanmış tıbbi belgeler ile adli tahkikat dosyasında belirlenen ve adli tıbbi yorumlamayı ilgilendiren hususların değerlendirilmesinden; açılan vasiyetnamenin iptali davası nedeniyle; “sözleşmenin düzenlendiği 2014 yılında hukuki işlem ehliyetinin olup olmadığı” sorulan ... oğlu, 1932 doğumlu, 20/05/2015 tarihinde ölen ... hakkında düzenlenen tıbbi belgeler, davacı-davalı ifadeleri ile dava dosyasının tüm olarak değerlendirilmesinden; sorulan tarihten önce Eskişehir Yunus Emre Devlet Hastanesi Nöroloji Polikliniğinin 27/09/2010 tarihli epikrizinde; “Alzheimer hastalığı” tanısı aldığı, bu tarihten itibaren kişinin aynı hastaneden aynı tanı ile takip ve tedavi kayıtları bulunduğunun görüldüğü, Sosyal Güvenlik Kurumundan 09/03/2017 tarihli üst yazısında alınan kişinin kullandığı ilaç listesinde;
 “Donepezil” etken maddeli Alzheimer hastalığı ve Bunama tedavisinde kullanılan ilacın 22/10/2010 tarihinden itibaren 22/12/2014 tarihine kadar yaklaşık 3 aylık aralıklarla reçete edildiğinin kayıtlı olduğu, kişide saptanan demans denilen bunama halinin klinik, fizyopatolojik ve ilerleyici vasfı dikkate alındığında sözleşme tarihinde de mevcut olduğunun tıbbi bilgiye uygun olduğu, kişinin musap olduğu bu hastalık sebebiyle sorulan tarihte menfaatlerine müdrik olamayacağı, kendi hür iradesi istikametinde tek başına serbestçe eylem ve işlemlere girişemeyeceği, tıbbi kanaatine varıldığı, bu duruma göre ...’ın 2014 yılında fiil ehliyetine haiz olmadığının kabulünün uygun bulunduğu oy birliği ile mütalaa olunur." şeklinde bildirilmiştir.
 
@@ -120,6 +138,8 @@ Asıl dava ve tefrik edilen eldeki davaların mahiyeti ve hukuki tasniflerinin �
 HMK m. 353/1,b,1 gereğince; Eskişehir Asliye Ticaret Mahkemesi'nin 2021/51E., 2022/911K. sayılı dava dosyasında verdiği 24.11.2022 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## Sakarya BAM 3. HD 2024/459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000605100)
 
 Davacı vekili dava dilekçesinde; davacı şirketin Sakarya ilinde makine imalatı yapan bir firma olduğunu, davalılardan Makro Çelik Ltd. Şti. İle 2022 yılı 10.
 
@@ -161,9 +181,13 @@ Mahkemece yapılan yargılama neticesinde; davacı adına vekili tarafından, da
 
 ## Adana BAM 5. HD 2023/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911743700)
+
 Birleşen itirazın iptali davası yönünden davalı şirket vekilinin istinaf talebi yönünden, Meskinin icra dosyasında talep edilen kaçak tahakkukunun ödenmemesi nedeniyle icra takip tarihine kadarki süre için faiz talebinin ve bilirkişi tarafından tespit edilen 6183 sayılı yasa ive TCMB avans faizi oranlarının uygulanmasının usul ve yasaya uygun olduğu bu yönlerdeki istinaf talebinin reddi gerektiği ancak İcra ve İflas Kanunu'nun 67. maddesinin 2. fıkrası hükmünce, icra inkar tazminatına hükmedilebilmesi için, borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması yasal koşullardandır. Bunlardan başka, alacağın likit ve belli olması da gerekir. Alacağın gerçek miktarı belli, sabit veya borçlu tarafından belirlenebilmesi için bütün unsurlar bilinmekte ya da bilinmesi gerekmekte, böylece borçlu tarafından borcun tutarının tahkik ve tayini mümkün ise; başka bir ifadeyle borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise alacağın likit ve muayyen olduğunun kabulü zorunludur.
 
 ## Ankara BAM 24. HD 2023/1143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913675200)
 
 Davacı vekili istinaf dilekçesinde, kararın dosyadaki 20/09/2021 tarihli kök ve 21/02/2022 tarihli ek rapora göre verildiğini, raporlara itirazların değerlendirilmediğini, dosyada farklı uzmanlardan 3 ayrı bilirkişi raporu alındığını, ilk iki bilirkişi raporunda asıl davanın talep konusu 407.581,71 TL'nın haklılığının net olarak ortaya konulduğunu, son bilirkişi raporunda ise sayacın idare tarafından kusurlu olarak söküldüğü, bu sebeple kaçak kullanım üzerinden ceza-i işlem uygulanmasının yönetmelik hükümleri ile bağdaşmadığı gerekçesi ile 266.656,15 TL’lik ceza-i bedel hesaba katılmadan sonuca varıldığını, ancak kararın gerekçeden yoksun olduğunu, yönetmeliğin hangi hükmüne istinaden bu yönde karar verildiğinin belirtilmediğini, 21/02/2021 tarihli ek bilirkişi raporunun sonuç bölümünün çelişkili bir durum oluşturması nedeni ile hata yapıldığını ileri sürerek, kararın kaldırılmasına karar verilmesini talep etmiştir.
 

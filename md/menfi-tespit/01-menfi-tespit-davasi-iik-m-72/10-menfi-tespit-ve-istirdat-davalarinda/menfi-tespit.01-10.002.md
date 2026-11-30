@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2009/478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77002900)
+
 Mahkemece, davanın reddine karar verilmiştir.
 
 …
@@ -80,6 +82,8 @@ Dairece 01.12.2025 tarihli ilamla; Mahkemece, Protokol maddeleri değerlendirilm
 
 ## Yargıtay 3. HD 2025/6148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206672300)
+
 Davacı vekili; davalı bankaca 29/12/2022 tarihinde davacıya ait 541-011-13 284 numaralı hesabında bulunan 35.000,00 TL bakiye üzerine hukuka aykırı şekilde bloke konulduğunu, dava konusu işleme dayanak Sözleşme Öncesi Bilgi Formu’nun teslim tarihinin 10.06.2008 Konut Kredisi Sözleşmesinin tarihinin ise 11.06.2008 olduğunu, ortada geçerli bir Konut Kredi Sözleşmesi bulunmadığını, davalı bankanın 11 yıl sonra icra takibi başlattığını, ödeme emrinin usulsüz olarak tebliğ edilerek kesinleştirildiğini, kendilerinin öğrenme tarihi olan 20.09.2019 tarihinde icra dairesinde borca itiraz edildiğini, aynı tarihte Ankara 14. İcra Hukuk Mahkemesi 2019/1005 E. 2019/1184 K.
 
 …
@@ -96,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 h�
 
 ## Yargıtay 3. HD 2025/6135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190263300)
+
 Davalı vekili; asıl ve birleşen davadaki alacak taleplerinin zamanaşımına uğradığını, itiraz konusu kesintilerin mevzuata uygun olduğunu savunarak, davaların reddini istemiştir.
 
 …
@@ -110,6 +116,8 @@ sonucuna göre bir karar verilmesi gerektiğinden bahisle; istinaf başvurusunun
 
 ## Yargıtay 10. HD 2025/5555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157201400)
+
 Davalı Kurum vekili cevap dilekçesinde özetle;
 6100 sayılı HMK'nın 119. maddesi gereğince talep sonucunun açık olması hususuna riayet edilmeyerek hangi ödeme emirlerinin ve bunların toplam ne kadarlık kısmının iptalinin talep edildiğinin açıklanmadığını, davanın istirdat davası olması nedeniyle bu davalarda hak düşürücü sürenin 1 yıl olduğunu, buna göre davanın 1 yıllık hak düşürücü süre içerisinde açılmadığından süre yönünden reddi gerektiğini, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 88/20. maddesi gereğince limited şirket müdürlerinin görev yaptıkları süre içerisinde tahakkuk eden şirket borçlarının tamamından Kuruma karşı şirket tüzel kişiliği ile birlikte müştereken ve müteselsilen sorumlu olduğunu, hacizlerin davacılara tebliğ edilmemiş veya usulsüz tebliğ edilmiş olduğu iddialarının mesnetsiz olduğunu, davacı ... adına 2010 yılında muhtelif tarihlerde düzenlenen ödeme emirlerinin bizzat kendisi ya da davacı ... tarafından tebliğ alındığını, davacı ...'in her iki şirketin borcunu 6111 sayılı Kanun ve 5510 sayılı Kanun kapsamında yapılandırdığını, yine şahsın icraya intikal eden borçları için 26.01.2017 tarihinde adına ilanen tebligat yapıldığını, dolayısıyla 6183 sayılı Kanun'un 103. maddesi
 gereğince zamanaşımını kesen haller mevcut olduğundan Kurum işlemlerinin hukuka ve mevzuata uygun olduğunu beyanla; davanın reddini talep etmiştir.
@@ -123,6 +131,8 @@ gereğince zamanaşımını kesen haller mevcut olduğundan Kurum işlemlerinin 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2025/4012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167157100)
 
 Davacı vekili dava dilekçesinde özetle; davacının ortağı olduğu şirketin prim vs. borçlarından adına düzenlenmiş olan 2014/... takip numaralı ödeme emrinin tarih ve tahakkuk aşamaların atlanmış olduğu, takibe konu alacağın asıl borçlu olan dava dışı ... İnş. A.Ş'ye ait olduğu ve şirketten tahsiline ilişkin işlemlerin yerine getirilmemiş bulunduğu, ...
 
@@ -141,6 +151,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162716200)
+
 Davacı vekili; müvekkiline ait ... Kapalı Spor Salonu adına yapılan tahakkukların 20 kat eksik olduğu gerekçesiyle ilk abone tarihinden mekanik sayacın söküldüğü 10.03.2009 tarihine kadar 210.243 kwh eksik tahakkuk karşılığı olan 26.175.90 TL eksik fatura alacağının ödenmesinin istenildiğini, böyle bir borcu bulunmadığını, alacağın zamanaşımına uğramış olduğunu ileri sürerek; 74483 nolu ve 26.175,90 TL tutarındaki faturanın iptalini ve davalı şirkete borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -158,6 +170,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 10. HD 2024/13667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114078900)
+
 Davacı vekili dava dilekçesinde özetle; davalı Kurum tarafından ödeme emrinin 15 Şubat 2022 tarihinde tebliğ edildiği, dava konusu ödeme emrine konu SGK Prim borçlarının asıl borçlusunun dava dışı ... Güvenlik Eğitimi ve Güvenlik Sistemleri Anonim Şirketi olduğu, davacının miras bırakanı ... ...'in 16.12.2008 tarihinde dava dışı şirketle tüm bağını keserek yönetim kurulu üyeliğinden ayrıldığı, davacının dava dışı şirketin eski Yönetim Kurulu üyesi ...'in mirasçısı olduğundan, ... Ataşehir Sosyal Güvenlik Müdürlüğü tarafından ödeme emrine muhatap edildiği iddiasıyla takibin ve ödeme emrinin iptaline, borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -173,6 +187,8 @@ Bölge Adliye Mahkemesi tarafından bozma ilamına uyularak yukarıda tarih ve s
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/9700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096657500)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -197,6 +213,8 @@ Açıklanan sebeplerle davacı vekilinin yerinde görülmeyen tüm temyiz itiraz
 
 ## Yargıtay 10. HD 2024/9092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083663100)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne ve karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -218,6 +236,8 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 10. HD 2024/8964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083401600)
+
 Davacı vekili dava dilekçesinde özetle; davacı ... kulübünün bugüne kadarki bütün faaliyetlerini 506 sayılı ve 5510 sayılı mevzuat hükümlerine uygun olarak yürüttüğünü ve mevzuatın öngördüğü tüm yükümlülükleri yerine getirdiğini, davacı ... kulübünün 5510 sayılı, 6111 sayılı ve 7103 sayılı Kanunlarla getirilen tüm teşviklerden yararlandığı ve sırf 2019/ Kasım ayında 5510 sayılı Kanun'a göre 64.633,59- TL, 6111 sayılı Kanun'a göre 25.467,35 TL ve 7103 sayılı Kanun'a göre ise 10.150,45 TL prim teşvikine hak kazandığını, davacının kanundan kaynaklanan tüm yükümlülüklerini yerine getirmesine karşın davalı Kurumun 22.05.2023 tarih ve E-73184194 sayılı yazası ile Türkiye Futbol Federasyonunun 02.05.2023 tarih ve 2023/20-2762 sayılı yazısına istinaden ...'ın 29.06.1998-31.05.1999 tarihleri arasında profesyonel futbolcu olarak kulüplerinde çalıştığının tespit edildiği, ilgili prim belgelerinin düzenlenerek Müdürlüğe verilmesini aksi halde prim belgelerinin re'sen düzenleneceğinin bildirildiği, davalı Kurumun 27.05.2023 tarih ve E-73666549 sayılı yazısının spor kulübüne 27.05.2023 tarihinde tebliğ edildiği, düzenlenmesi talep olunan döneme ilişkin prim borçlarının zamanaşımına uğradığını,
 zamanaşımına uğramış prim borçları ile ilgili spor kulübü aleyhine davalı Kurumca ...
 
@@ -234,6 +254,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile uy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/8879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080544700)
 
 Davacı vekili; 44221 0101 1008372 045 01-82 sicil numaralı Manisa DDY Üsteçit İnşaatı işi işyerine ilişkin Kurum tarafından talep edilen 1997/6 dönemi prim borcundan zaman aşımı nedeni ile borçlu olmadığının tespitini talep etmiştir.
 

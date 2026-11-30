@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2017/5434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353364100)
+
 Davacılar, ...'in Beldibi belediyesi başkanı olduğunu, belediyenin kapatılması yönündeki kararın iptali davası için davalı avukat ... ile 11.09.2009 tarihli sözleşme imzalandığını, sözleşmenin 8. maddesine göre davalı avukata 200.000,00 TL ücret ödeneceğinin kararlaştırıldığını, bu kapsamda 2 adet 100.000,00 TL lik senet verildiğini, yine aynı maddeye göre ... yürütmeyi durdurma kararının alınması halinde 100.000,00TL, davanın talep gibi sonuçlanması halinde de 100.000,00 TL ödeneceğinin belirlendiğini, ancak henüz yürütmeyi durdurma kararı alınmadan senetlerin diğer davalıya ciro edilerek ... 11.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ...'ın tüm temy
 
 ## Yargıtay 13. HD 2016/14170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224461700)
+
 Davacılar, müteahhit olarak yaptıkları 1 nolu parsele ilişkin olarak dava dışı İSKİ tarafından yapı ruhsatının iptali için İdare mahkemesinde açılan davaya müdahil olduklarını bu aşamada inşaatın yıkılacağı zannı ile zor durumda kalarak davacı avukata vekalet verip 17.10.2006 tarihli ücret sözleşmesinin yapıldığını, davanın süre yönünden reddine karar verilip kesinleştiğini, davalı talebi üzerine 6.000 TL. Ücretin ödendiğini ancak davalının bakiye ücretin ödenmediği gerekçesi ile aleyhlerine icra takibi yaptığını ileri sürerek, takipten dolayı borçlu olmadığının tesbitine, mümkün olmazsa ödeme emrindeki asıl alacağın hakkaniyete uygun indirim yapılarak uygun şekilde tesbitine karar verilmesini istemişlerdir.
 
 Davalı, azlin haksız olduğunu savunarak davanın reddini dilemiştir.
@@ -53,6 +57,8 @@ SONUÇ: Yukarıda açıklanan 1. Bent gereğince davacı tarafın tüm temyiz it
 
 ## Yargıtay 4. HD 2016/7609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210769600)
+
 Davacı, davalının eski kiracısı olduğunu, kira sözleşmesinin sona ermesi nedeniyle mecuru boşalttığını, kira borcu olmamasına rağmen davalının kira alacağı iddiasıyla icra takibi başlattığını, takibin kesinleştirilerek maaş haczi yapıldığını, haciz yapılması nedeniyle icra takibinden haberdar olduğunu, .. esas, .. karar sayılı kararı ile tebliğin usulsüz olduğuna ilişkin şikayetinin kabulüne karar verildiğini, icra takibine itiraz ettiğini, ayrıca hakkında yapılan takip ile ilgili açtığı menfi tespit davası sonucunda .. esas, .. karar sayılı kararı ile davalıya borçlu olmadığının tespitine, bu dosya ile birleştirilen .. esas sayılı itirazın iptali davasının ise reddine karar verildiğini ve kararın kesinleştiğini belirterek, haksız icra takibi nedeniyle maddi ve manevi tazminat isteminde bulunmuştur.
 
 Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
@@ -66,6 +72,8 @@ Dosya kapsamından; mahkemece hükme esas alınan bilirkişi raporunda davalı t
 SONUÇ: Temyiz edilen kararın yukarıda (2/a-b) nolu bentte açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/7493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222222500)
 
 Davacı, dava dışı ... Yapı Kooperatifinin üyesi olduklarını, kooperatif ile dava dışı ... arasındaki inşaat sözleşmesinden kaynaklanan ihtilaflarda kooperatifi ve kooperatif ortaklarını avukat olan davalının temsil ettiğini, davalı ile arasında 15.000 TL tutarında vekalet ücreti sözleşmesi düzenlendiğini, ancak davalı avukatın ... ile işbirliği yaparak kooperatife ve ortaklarına zarar verdiğini, bu nedenle davalıyı vekillikten haklı olarak azlettiğini ileri sürerek sözleşmede kararlaştırılan vekalet ücreti yönünden davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -84,6 +92,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itira
 
 ## Yargıtay 3. HD 2016/6820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209013900)
+
 Davalı vekili cevap dilekçesinde; davanın reddini talep etmiştir.
 
 Mahkemece; davanın kabulüne,...'a ait 10000006070 ve 10000006080 nolu elektrik aboneliğinden dolayı kalan bakiye borç olan 203.774,92.-TL borçtan davacının sorumlu tutulamayacağına, davalı yanın davacı tarafından usulüne uygun olarak talep ettiği elektrik aboneliğinin tesisi suretiyle oluşan muarazanın giderilmesine, karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -95,6 +105,8 @@ Avukatlık Ücret Tarifesinin 3.Kısmında "Yargı yerleri ile icra ve iflas dai
 Ancak, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden ve "Hakimin takdir yetkisi kapsamında" kalmadığından hükmün 5.fıkrasında yeralan; "...1.500.00 TL maktu vekalet ücretinin..." ifadelerinin çıkarılarak yerine "...17.617,00 TL nisbi vekalet ücretinin..." ifadelerinin yazılması sureti ile hükmün düzeltilmesine ve 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 10. HD 2016/3579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216710500)
 
 Mahkemece, davanın reddine karar verilmiştir.
 
@@ -108,6 +120,8 @@ S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA
 
 ## Yargıtay 21. HD 2016/2168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233663900)
+
 Davacı, kurum işleminin iptaline, borçlu olmadığının tespitine, karar verilmesini istemiştir.
 
 …
@@ -120,6 +134,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hüküm fıkrasının 4.bendinde yer a
 
 ## Yargıtay 10. HD 2016/1539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215351100)
+
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -131,6 +147,8 @@ c-) Menfi tespit istemini de içeren davada vekil ile temsil edilen Kurum yarar�
 S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 1. HD 2016/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216148600)
 
 Davacı, ... İcra Müdürlüğü'nün 2009/208 Esas sayılı dosyasından, davalının hakkında yaptığı icra takibini, 06.05.2013 günlü dilekçe ile yenilemesi sebebi ile 2013/149 Esas numarası üzerinden borcun ödenmesi konusunda yenileme ihtarı gönderildiğini, oysa ki takibe konu borcu haricen ödediğini ve bu konuda 03.09.2009 tarihli belge düzenlendiğini, buna rağmen kötüniyetli olarak takibe devam edildiğini ileri sürerek, İcra İflas Kanunu'nun 72/3. maddesi gözetilerek anılan takip sebebi ile borçlu olmadığının tespitine, takibin durdurulmasına ve %20'den aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini istemiştir.
 
@@ -146,6 +164,8 @@ Davacı vekilinin temyiz itirazları yerinde değildir. Davalı vekilinin temyiz
 
 ## Yargıtay 13. HD 2016/1094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221769400)
+
 Davanın dayanağını; davacının 2003 yılında ... Asliye Hukuk Mahkemesinde davalı adına açtığı tapu iptal ve tescil davasında verdiği hukuki yardım nedeniyle avukatlık ücret sözleşmesine göre ödenmeyen ücret alacağı oluşturmaktadır. Davacı hukuki yardımı başlatan avukat olup davalıyı temsilen açtığı tapu iptal ve tescil davasının yerel mahkemece reddedilmesi ve kararda direnilmesi üzerine, 5.2.2007 tarihinde davalı işsahibi, davacı ve davacının yetki verdiği dava dışı avukatlar arasında avukatlık ücret sözleşmesi imzalanmıştır. Bu sözleşmede '... Asliye Hukuk Mahkemesi'nin, 2005/700 E. 2006/696 K. Sayılı dosyasının Yargıtay Hukuk Genel Kurulu'nda takip edilmesi ve mahkeme kararının Yargıtay'dan esastan bozulmasının sağlanması karşılığında, dava konusu Kemer Harnup arası mevkiinde bulunan, 670 parselde kayıtlı taşınmazın, kararın kesinleştiği tarihteki değerinin %5'i vekalet ücreti olarak ödenecektir'' hükmü getirilmiştir. Davalı bu sözleşmeden doğan edimini yetki verilen vekiller yönünden yerine getirmiş olup vekalet ücreti olarak davadışı avukatlara 500.000 ... bedelli bono vermiş ayrıca bir kısım ücreti peşin ödemiştir.
 Yetkili kılınan avukatların bono bedelini tahsil etmeye kalkışmaları üzerine işsahibi davalı bu avukatlara yönelik borçlu olmadığına ilişkin menfi tespit davası açmıştır. Ne var ki ücret sözleşmesinden kaynaklanan bu davanın reddi üzerine Dairemizin 26.02.2013 tarih ve 2012/23914 esas 2013/4385 karar sayılı ilamı ile yerel mahkemenin kararı ücret sözleşmenin hukuka, ahlaka ve kamu düzenine aykırı olması nedeniyle geçersiz olduğuna hükmedilmiş, aşamalardan geçen dava kesinleşmiştir. Görüldüğü üzere taraflar arasında imzalanan ücret sözleşmesi eldeki davadan önce yargılamaya konu olmuş ve sözleşmenin konusu açıkça kamu düzenine aykırı bulunmuştur. Artık konusu aynı olan ahlaka ve kanuna aykırı bir sözleşmeye dayanarak davacı avukatın ücret talep etmesi hukuken korunamaz.
 
@@ -154,6 +174,8 @@ Yetkili kılınan avukatların bono bedelini tahsil etmeye kalkışmaları üzer
 Yukarıdaki zikredilen kanun maddesi dosya ile birlikte değerlendirildiğinde davalının yetkili avukatlar açısından hiçbir vekalet ücreti ödemeyeceğine ilişkin ortada kesinleşmiş bir karar varken aynı sözleşmeye dayanarak davacının hak talep etmesi avukatlık hizmetinin bir bütün olması nedeniyle hukuken mümkün görünmemektedir. Ayrıca bu şekilde geçersiz olan sözleşmelerin yerine Avukatlık Kanunun 164/4 maddesi hükmünce geçersiz sözleşmede yazılı miktardan fazla ücret vermeyi hukuk düzeni korumaz. Davacıya emek ve hizmeti gereği vekalet ücreti verilmesi kabul edilse bile davacıya ve yetkili kılınan avukatlara yapılan ödemeler tüm ücreti karşılamaktadır. Zira hukuki yardıma konu davada harçlandırılmış müddeabih 500.000 TL olup hukuki yardımın başladığı tarihte geçerli olan mevzuat açısından asgari % 5 üzerinden 25000 TL eder ki bu da ödenen ücretin altında kalmaktadır. Mahkemece değişik gerekçeyle de olsa davanın reddine karar verildiği ve bu itibarla hükmün sonucunun doğru olduğu anlaşıldığından davalının karar düzeltme istemi kabul edilip hükmün onanması gerekirken yazılı gerekçeyle karar düzeltme isteminin reddine karar veren sayın çoğunluğun görüşüne katılmıyoruz.
 
 ## Yargıtay 10. HD 2016/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213744100)
 
 Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
 
@@ -167,6 +189,8 @@ SONUÇ:Hüküm fıkrasının 3. bendinin silinerek, yerine ''Davacı kendisini v
 
 ## Yargıtay Büyük Genel Kurulu 2016/6 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435812700)
+
 Davacı ... vekili 20/01/2014 harç tarihli dava dilekçesinde özetle; “… kendisini haksız şekilde azleden müvekkili ....... aleyhine Kadıköy 5. İcra Müdürlüğü’nün 2008/10122 E. sayılı dosyası ile icra takibi başlattığını, iş bu takibin kesinleşmesini müteakip, takip borçlusu tarafından davacı avukat aleyhine menfi tespit davası açıldığını, Kadıköy 4. Asliye Hukuk Mahkemesi’nin 2009/456 E. sayılı dosyası ile yürütülen yargılama sonucunda; azlin haksız olduğuna ve davacı avukatın vekâlet ücreti alacağının 3.675 TL olduğuna karar verildiğini, mahkeme kararının usul ve esas açısından yerinde olmaması nedeni ile temyiz yoluna başvurulduğunu, Yargıtay 13.
 
 …
@@ -178,6 +202,8 @@ Davalı ... vekili ise; HMK 46 maddesi şartları oluşmadığını, hakimlerin 
 Yapılan işlemin değeri para ile ölçülemeyen hizmet kapsamında bulunduğu, işin esası hakkında açılmış bir dava olmadığı, icra prosedürüne göre şikayette bulunulduğu ve yapılan işin de para ile ölçülemeyen nitelikte bulunması sebebi ile takibin miktarı esas alınarak avukatlık ücreti verilmesine olanak bulunmadığı, yasanın açık hükmü karşısında borçluluğun da söz konusu olmadığı, bu sebeple ilk bilirkişi raporundaki hesap tarzının benimsenmesi gerektiği sonucuna varılmış, ceza davasındaki mesaisi gözetilerek Avukatlık Yasası'nın 169, tarifenin 3. maddesi gereğince 3 kat tutar üzerinden hesaplanan 3.675,00 TL ücreti vekaletten davacının sorumlu bulunduğuna, faizin ihtarnamenin tebliğ tarihine göre hesaplanması gerektiğine ve takip yapmakta kötü niyet açıkça anlaşılamadığından kötü niyet tazminatı isteğinin de reddine ilişkin aşağıdaki hüküm kurulmuştur” gerekçesi ile davanın kısmen kabulü ile; mahkemece ilk bilirkişi raporu benimsenmek sureti ile Kadıköy 5. İcra Müdürlüğünün 2008/10122 E. Sayılı dosyasında takipteki asıl alacağın 3.675 TL olarak tespiti ile bu miktarın dışında kalan tutardan davacının sorumlu olmadığının tespitine, karar verilmiştir.
 
 ## Yargıtay 22. HD 2015/35918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162099400)
 
 Davacı-karşı davalı vekili, davacının, davalı işverenle 01.11.2010 tarihli asgari süreli iş sözleşmesi imzalandığını, sözleşme süresinin en az üç yıl olarak belirlendiğini, yetkisiz memur olarak asgari ücretle çalıştığını, 01.08.2012 tarihinde kendi isteği ile işten ayrıldığını, işverence 15.107,00 TL cezai şart talep edildiğini, belirli süreli iş sözleşmesinin imzalanmasını gerektirir objektif unsurun bulunmadığını, taahhütnamenin taraflar arasında eşitlik sağlamadığını, ayrıca iş sözleşmesinin feshini imkansız kılan veya aşırı ölçüde sınırlayan sözleşmelerin geçerli olmayacağını ileri sürerek, davalı işverene cezai şart borcunun bulunmadığının tespitini, bu talep yerinde görülmez ise cezai şart borcunun davalı tarafça istenilen miktarda olmadığının tespitini istemiştir.
 
@@ -195,6 +221,8 @@ B-1.500.00 TL avukatlık ücretinin davacıdan tahsili ile davalıya verilmesine
 
 ## Yargıtay 13. HD 2015/30480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148723700)
+
 Davacı, davalının avukatı olarak dava ve icra dosyalarında davalıyı temsil ettiğini, görevini gereği gibi yerine getirmiş olmasına rağmen, vekalet ücretlerinin ödenmediğini, bunun üzerine 27.3.2013 tarihinde vekaletten haklı olarak istifa ettiğini, alacağının tahsili için başlatmış olduğu icra takibine ise itiraz edildiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -209,6 +237,8 @@ Yine, akdi vekalet ücretinin sadece davanın (harcı yatırılmış olan) değe
 SONUÇ : 1. bent gereğince davalının diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen hükmün, davalı yararına BOZULMASINA 1100 …
 
 ## Yargıtay 13. HD 2015/10660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177105100)
 
 Davacı avukat olduğunu, davalının vekaletini üstlenerek onun talimatı doğrultusunda alacaklı olduğu senedin tahsili amacıyla icra takibi yapıldığını,icra takibine konu alacağın borçlusu tarafından yapılan suç duyurusu nedeniyle savcılık aşamasında ve açtığı menfi tespit davasında davalıyı temsil ettiğini,davalının karşı tarafla anlaşarak icra takibinden feragat ettiğini ve haksız kendisini azlettiğini ileri sürerek vekalet ücreti alacağına karşılık fazlaya ilişkin haklarını saklı tutarak 100.000 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir. 13.05.2013 tarihli ıslah dilekçesi ile talebini 255.604,80 TL'ye yükseltmiştir.
 
@@ -228,6 +258,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle temyiz olunana kararın davalı 
 
 ## Yargıtay 8. HD 2015/9466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155267400)
+
 Icra takibinin dayanağı kira bedelinin uyarlamasına ilişkin olup kira tespit ilamı niteliğindedir. Her ne kadar hüküm kısmının 1 nolu bendinde " davacı tarafından fazla yapılan ödeme tutarı olan 29.443,94 TL 'nin davalıdan alınıp davacıya verilmesine" denilmiş ise de anılan hüküm bir üst cümlede uyarlanan kira bedeline dayalı olup tıpkı kira tespit ilamlarında olduğu gibi belirli bir bedelin tespitini içermesi nedeniyle yerleşik Yargıtay uygulamalarına göre kesinleşmeden takibe konulması mümkün değildir. Bu durumda kira uyarlaması ilamı içeriğinde hükmolunan avukatlık ücreti, yargılama gideri ve Peşin harçta ilamın ferileri niteliğinde olduğundan ilam kesinleşmeden takip konusu yapılamazlar.
 
 …
@@ -235,6 +267,8 @@ Icra takibinin dayanağı kira bedelinin uyarlamasına ilişkin olup kira tespit
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK 366. ve HUMK 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/9339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130073800)
 
 Davacı vekili; müvekkilinin davalı K. Tarım ve Hayvancılık A.Ş'nin %1 hisse ortağı olduğunu, davalı Ş.. K..'un ise bu şirketin malik olduğu K.
 
@@ -254,6 +288,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 17. HD 2015/8844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402009000)
+
 Davacı 3.kişi vekili, davalı alacaklı idarenin 6183 sayılı Kanun uyarınca aleyhinde icra takibi yaptığı dava dışı vergi müvekellefi ...'e ait aracın müvekkili şirkete kasko sigortalı olduğunu, aracın çalınması nedeniyle kasko bedelinin öncelikle rehin alacaklısı olan dava dışı bankaya, kalan kısmın ise davalı vergi dairesine 30.12.2008'de ödendiğini, dava dışı borçlunun müvekkili şirkette başka bir alacağının kalmadığını, müvekkiline davalı idarece gönderilen 05.08.2008 tarihli haciz bildirgesine 7 gün içinde itiraz edilemediğini, bu nedenle 6183 sayılı Kanunun 79.maddesi uyarınca bu menfi tespit davasının açıldığını ileri sürerek davanın kabulüne karar verilmesini talep etmiştir.
 
 Davalı alacaklı idare vekili, vergi alacağının rüçhanlı alacaklardan olduğunu, vergi dairesince 14.09.2007 tarihinde araç üzerine haciz şerhi konularak üstün bir hak sağlandığını davacıya gönderilen haciz bildirgesine süresinde itiraz edilmediğini kasko bedelinin rehinli alacaklarla birlikte garameten tahsili yoluna gidilmesi gerektiğini savunarak davanın reddini istemiştir.
@@ -265,6 +301,8 @@ Dava, 6183 sayılı Kanununun 79.maddesine dayalı olarak açılan menfi tespit 
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı idare vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile hüküm fıkrasının 4.bendindeki "..2.792,62 TL nisbi" ibaresinin hükümden çıkartılarak yerine "..1.320,00 L maktu" ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2015/4905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203304100)
 
 Davacı vekili, müvekkili murisinin davalı kooperatif üyesi olduğunu, davalı kooperatif tarafından mirasçılar hakkında takibe girişildiğini ancak takibe konu borcun ödendiğini ileri sürerek, borçlu olmadığının tespiti ile takibin iptaline ve %40 kötüniyet tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 

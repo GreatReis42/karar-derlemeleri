@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2018/8142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471827300)
+
 Davacı vekili asıl davada, müvekkilinin taraflar arasındaki 22/04/2008 tarihli "İşletme Lisansı Anlaşması" çerçevesinde "Little Caesars" adı altında ...'de bir restoran işletme lisansı elde ettiğini, bu sözleşme uyarınca davalının kiralamış olduğu bir dükkanı, tesisatı kurulmuş, faaliyete hazır ve ruhsatları alınmış bir vaziyette teslim etmeyi üstlendiği halde davalının edimlerini yerine getirmediğini, müvekkilini ruhsat alınması hukuken mümkün olmayan bir alanda faaliyet göstermeye zorlaması nedeniyle sözleşmenin müvekkilince 20/03/2009 tarihli ihtarname ile haklı nedenle feshedildiğini, müvekkilinin fesihle birlikte restoran alanını davalı kiracının hüküm ve tasarrufuna bırakarak terk ettiğini ve bu durumu davalıya bildirdiğini, restoran davalının hüküm ve tasarrufu altında bulunduğu ve serbestçe girip çıkabildiği halde kötüniyetle restoranın tahliyesi için ... 4.
 
 …
@@ -33,6 +35,8 @@ Birleşen 2011/195 esas sayılı dosyada davacı ... Tur. Tic. A.Ş. vekili, dav
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı-birleşen davalarda davalı şirket vekilinin karar düzeltme isteminin kabulü ile Dairemizin 2015/6959 Esas 2016/3368 Karar sayılı bozma ilamının kaldırılmasına ve yerel mahkeme hükmünün bu değişik gerekçe ile BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/7215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430269400)
 
 Davacı; davalılara ait taşınmazı büro ve depo olarak kullanmak üzere kiraladığını ancak kışın yağmurların yağması ile birlikte taşınmazın tamamının yoğun bir şekilde su ve nem almaya başladığını, işyerinin depo kısmının su birikintileri ile dolduğunu, davalıların tespit edilen ayıbın giderilmesini kabul etmemesi üzerine aralarında mutabakat sağlanarak 28.02.2009 tarihinde taşınmazı boşalttığını ve sözleşme ile verilen 5.250,00-TL depozito bedelinin iadesini istediğini ancak olumlu bir cevap alamayınca ... 3.İcra Müdürlüğünün 2011/7537 Esas sayılı dosyası ile icra takibi başlattığını, davalıların ise takibe itiraz ettiklerini ve tahliyeden sonraki 3 aylık kira alacağının tahsili için aleyhinde ...
 
@@ -47,6 +51,8 @@ Somut olayda, her ne kadar Mahkemece; davacının haklı nedenlerle kira sözle�
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bentte yazılı nedenler ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/6381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427970100)
 
 Davacı, taraflar arasında 01/09/2011 başlangıç tarihli, 1 yıl süreli, aylık 3.100,00 TL kira bedelli kira sözleşmesi tanzim edildiğini, kiraya verenin başlattığı icra takibi ile sözleşmenin 7.maddesindeki artış şartına dayanarak kira farklarını talep edildiğini, taraflar arasındaki sözlü anlaşma uyarınca, bir yıllık dönemin bitmesinden sonra da kira bedelinin her ay 3.100 TL olarak ödendiğini, davalının ödemeyi ihtirazi kayıt koymaksızın kabul ettiğini ve kira artırımı isteğine dair hiçbir bildirimde bulunmadığını, sözleşme sona erdikten sonra kira farkı istenilmesinin dürüstlük kuralına aykırı olduğunu belirterek ... 23.İcra Müdürlüğü'nün 2014/18383 Esas sayılı dosyasında davacının borçlu olmadığının tespitine, kötüniyet tazminatına karar verilmesini talep etmiştir.
 
@@ -64,11 +70,15 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenler ile davacı tarafın sair 
 
 ## Yargıtay 12. HD 2018/5421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428288500)
+
 Somut olayda, mahkemece, 28.06.2016 tarihli duruşmada, üçüncü kişinin 01.09.2007-10.07.2008 tarihleri arasındaki kira borcundan sorumlu olduğu ve yıllık kira bedelinin 225.000 USD olduğunun kabulünün gerektiğinden yetersiz rapora dayalı hüküm tesisinin isabetsiz olduğuna ve KDV'ye ilişkin şikayet hakkında da olumlu-olumsuz bir karar verilmesi gerektiğine dair bozma ilamına uyulmasına karar verilmiş olmasına rağmen, takip alacaklısının taraf olmadığı menfi tespit kararının esas alınarak üçüncü kişinin bozma ilamında belirtilen döneme ilişkin kira borcunun bulunmadığına ilişkin kesinleşmiş mahkeme kararı bulunduğu gerekçesiyle davanın reddine karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2018/4964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423336200)
 
 Davacı; davaya konu taşınmazda kiracı iken kiralananı tahliye ettiğini, davalıya sözleşme uyarınca 70.000 USD bedellli senet verdiğini, davalının senedi geri vermediğini ileri sürerek, teminat senedinin iadesi ile davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.Davalı; davacının ortak gider borcu olduğunu, kira bedellerini de eksik ödediğini savunarak, davanın reddine karar verilmesini istemiştir.
 
@@ -86,9 +96,13 @@ Davalının temyiz taleplerinin incelenmesine gelince; Mahkemece, bozma ilamına
 
 ## Yargıtay 20. HD 2018/4250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429330600)
+
 Dosya kapsamına, iddia ve savunmaya, mahkemece kabul edilen hukukî niteliğe göre uyuşmazlık, kira alacağına yönelik yapılan icra takibi nedeniyle borçlu olmadığının tespiti istemine ilişkin olup, mahkemece Yargıtay (kapatılan) 6. Hukuk Dairesinin bozma kararı üzerine hüküm kurulmuştur.
 
 ## Yargıtay 3. HD 2018/2803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419350200)
 
 Mahkemece; davanın reddine yönelik olarak verilen karar Yargıtay 6.H.D.nin 05/11/2014 tarih ve 2014/1440-11944 E/K sayılı ilamı ile, davacı ve davalının sair temyiz itirazları reddedilerek davacının alacağın tespitine ilişkin temyiz itirazlarına gelince; ‘’ …Uyuşmazlık kira alacağının bono kapsamında kalan kısmı ile ilgilidir. Bu nedenle davacının sorumlu olduğu miktarın bonoda belirlenen miktarlar esas alınarak tespit edilmesi gerekirken mahkemece hatalı değerlendirme ile bono kapsamında olmayan kira bedelinin de eklenerek kira alacağının belirlenmesi usulsüz olmuştur.
 
@@ -101,6 +115,8 @@ Mahkemenin de kabulünde olduğu üzere anahtarların teslim edildiği tarihe ka
 SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/2576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420195600)
 
 Davacı kiracı, davalı tarafından aleyhine başlatılan ... 18. İcra Müdürlüğü'nün 2010/13315 sayılı dosyası ile takibe geçildiğini, itiraz üzerine takibin durduğunu ancak, davacı tarafın ...
 
@@ -120,6 +136,8 @@ SONUÇ :Yukarıda birinci bentte açıklanan nedenlerle davacı tarafın diğer 
 
 ## Yargıtay 13. HD 2018/1610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411543900)
+
 Davacı, davalı emlakçı ile aralarında imzalanan sözleşmenin geçersiz olduğunu, davalının yetkisiz emlakçı olması nedeniyle taşınmazı başka bir emlakçı vasıtasıyla satın aldığını ileri sürerek davalının başlatmış olduğu ... 2. İcra Müdürlüğü’nün 2012/4694 esas sayılı dosyasından dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -132,6 +150,8 @@ O halde mahkemece, sözleşmenin geçerli olduğu gözetilerek sonucuna uygun bi
 SONUÇ: Yukarıda açıklanan nedenle temyiz olunan hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406142300)
 
 Davacı; taraflar arasında imzalanın 01/04/2010 tarihli kira sözleşmesine istinaden davalıya ait taşınmazda kiracı olduğunu, davalı tarafından sözleşmedeki muacceliyet hükmü de işletilerek aleyhinde takip yapılmasına rağmen davalıya herhangi bir borcu bulunmadığını, talep edilen kira bedelinin ise taraflar arasında düzenlenen sözleşmeye aykırı olduğunu belirterek borçlu bulunmadığının tespiti ile takibin iptaline ve icra tehdidi altında ödenmek zorunda kalınan 21.125,00-TL nın istirdadına karar verilmesini talep etmiştir.
 
@@ -148,9 +168,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğin
 
 ## Yargıtay 8. HD 2018/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405415500)
+
 Dosya muhtevasından taraflar arasında görülüp sonuçlandığı anlaşılan ... Sulh Hukuk Mahkemesinin 26.09.2014 tarih, 2013/923 Esas, 2014/1114 Karar sayılı kira bedelinin tespiti davası ile ... Sulh Hukuk Mahkemesinin 20.09.2017 tarih, 2016/338 Esas, 2017/1019 Karar sayılı menfi tespit davalarına ait hükümlerin kesinleşme şerhli onaylı örneğinin dosyaya eklenmesi, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.01.2018 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2017/17732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392003300)
 
 Davacı, davalı kirayaveren ile dava dışı ... arasında 01.02.2012 başlangıç tarihli iki yıl süreli kira sözleşmesinde kendisinin müşterek müteselsil kefil olduğunu, davalı tarafından kira bedellerini ödemeyen kiracı ... ile kendisi aleyhine ... İcra Müdürlüğü'nün 2015/871 Esas sayılı dosyası ile 12.276.16.TL kira alacağının tahsili için icra takibi başlatıldığını, iş bu takipte hem kira alacağının fazla hesaplandığını hem de bileşik faiz işletildiğini, 2013 yılının Kasım ve Aralık ayları ve 2014 yılının Ocak aylarına ait 1.380 TL ve işlemiş faiz 2.853.-TL toplamı olan 4.233.-TL borçtan sorumlu olup, bu miktarı kabul ettiğini belirterek, icra takibine konu bakiye kısım 7.994.16.TL yönünden borçlu olmadığının tespitini, davalı aleyhine icra tazminatına hükmedilmesini istemiştir.
 
@@ -168,6 +192,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2017/17695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389544400)
+
 Davacı , dava konusu taşınmazda kiracı olmadığını ve kira borcu bulunmadığını belirterek davalı tarafından kira sözleşmesine dayalı olarak ... İcra Müdürlüğü'nün 2009/37872 E. Saylı icra dosyası ile aleyhine başlatılan icra takibinden dolayı borçlu bulunmadığının tespitini talep etmiştir.
 
 Davalı ise, davacının ikamet etmekte olduğu taşınmazın 2008 yılı Eylül ayına kadar davacının oğlu adına kayıtlı iken tarafınca devralındığını ve taraflar arasında şifahi kira sözleşmesi akdedildiğini, kira bedelleri tahsil edilemeyince davacının sözlü olarak uyarıldığını ve kira bedellerinin tahsiline yönelik icra takibi başlatıldığını,davacının dava konusu taşınmazda hiçbir bedel ödemeksizin oturmasının hayatın olağan akışına aykırı olduğunu savunarak davanın reddini dilemiştir.
@@ -183,6 +209,8 @@ Kira ilişkisinin kanıtlanması halinde, davanın sözleşme hükümleri çerç
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/14038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391162900)
 
 Davalı, davacı kiracının sözleşmenin bitiş tarihini bilmesine rağmen ihaleye katılmadığını, sözleşme süresi bitmesine rağmen taşınmazı kullanmaya devam ettiğini beyanla davanın reddini dilemiştir.
 
@@ -201,11 +229,15 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle tarafların sair temyiz 
 
 ## Yargıtay 8. HD 2017/12770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379411000)
+
 Somut olayda, icra takibinin dayanağı olan ...2. Sulh Hukuk Mahkemesi'nin 2012/465 Esas, 2013/492 Karar sayılı ve 10.04.2013 tarihli ilamı, kira bedelinin 01.04.2012 tarihinden itibaren geçerli olmak üzere aylık net 11.700,00 TL olarak tespitine ilişkin olup, yukarıda belirtilen istisnalar arasında yer almaktadır. Ancak dosya arasındaki belgelerden takibe konu ilamın Yargıtay 6. Hukuk Dairesince onanarak 13.03.2014 tarihinde kesinleştiği anlaşılmaktadır. Bu durumda mahkemece takibe konu ilamın takip tarihi itibariyle kesinleşmiş olduğu göz önünde bulundurularak buna göre karar verilmesi gerekirken, yazılı gerekçeyle davanın kabulü ile takibin iptaline karar verilmesi doğru değildir.
 
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366. ve HUMK 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/12065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391691900)
 
 Davacı vekili, davalı borçlu ...'in alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazlarını 24.05.2011 ve 25.05.2011 tarihlerinde diğer davalılara sattığını belirterek, davalılar arasındaki tasarrufun iptalini talep etmiştir.
 
@@ -221,6 +253,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar ... ve ... v
 
 ## Yargıtay 3. HD 2017/11808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367459400)
+
 Mahkemece her iki davanın da reddine ilişkin verilen hükmün davacı vekili tarafından temyiz edilmesi üzerine Yargıtay 6.
 
 …
@@ -233,6 +267,8 @@ Taksit bedelinin tamamı yönünden borçlu olmadığının tespitine karar veri
 SONUÇ:Yukarıda 2, 3, 4. bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/11726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367380100)
 
 Davacılar; davacılardan ... ile davalı arasında imzalanan 14/12/2012 başlangıç tarihli 5 yıl süreli kira sözleşmesi ile dava konusu taşınmazın kuaför olarak işletilmek üzere kiralandığını, davalının davacılardan ...'den, geçen yılki kira bedeline ilişkin olarak 14/12/2012 vade tarihli senet aldığını, davacı ...'ün hamile olması nedeniyle çalışamayacağını, işyerini kapatmak zorunda olduğunu davalıya bildirdiklerini, davalının önce kabul ettiğini daha sonra ise dönem sonuna kadar kira bedellerini talep ettiğini, davacının senedin iadesini istemesine rağmen davalının senedin vade tarihinde oynama yaparak vade tarihi 14.12.2012 iken, 14.12.2013 tarihi olarak tahrifat yaptığını ve bedelini tahsil etmeye çalıştığını, davacının kiralananı tahliye ettiğini ve anahtarın notere teslim edildiğinin ihtarla bildirildiğini, belirterek senedin tahrif edildiğinin ve bedelsiz kaldığının tespiti ile karşı tarafa her hangi bir borcun bulunmadığının tespitine ve senedin iptaline karar verilmesini talep etmiştir.
 
@@ -254,6 +290,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı vekilinin sair t
 
 ## Yargıtay 3. HD 2017/5287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359553800)
+
 Davacı vekili; davacının 01/08/2007 başlangıç tarihli kira sözleşmesi gereğince davalının taşınmazında kiracı olduğunu, kira sözleşmesinin 8. maddesinde " kiracı kiralananı boşaltmak istediği takdirde en az bir ay evvelinden mal sahibine ulaşacak şekilde bildirmeyi taahhüt eder" hükmünün kararlaştırıldığını ve buna istinaden, işlerin iyi gitmemesi sebebiyle 29/03/2010 tarihli ihtarname ile 30/04/2010 tarihi itibariyle sözleşmenin feshedildiğinin davalıya bildirildiğini, davalının aradan 3 yıl geçtikten sonra .... 1. İcra Müdürlüğü'nün 2013/770 Esas sayılı dosyası ile fesihten sonraki kira bedellerinin tahsili amacı ile takip başlatarak, davalı kirayaverenden alacaklı oldukları ....
 
 …
@@ -267,6 +305,8 @@ Sözleşmeye bağlılık (ahde vefa) ilkesi gereği taraflar sözleşme hüküm 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan kararın 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360230300)
 
 Davacı vekili; taraflar arasında 30.01.2007 tarihinde 01.01.2007 ve 31.12.2007 tarihleri arasında geçerli olmak üzere kira sözleşmesi yapıldığını,12.02.2007 tarihinde kira borcunun yatırıldığını, sözleşmenin 1. ve 6. maddesine göre kira sözleşmesinin uzatılmasının kiracının isteğine bırakıldığını, davacının uzatma hakkını kullanmaması sebebi ile sözleşmenin sona erdiğini ve kira alacağının oluşmadığını belirterek davalının 2007 ve 2008 yılına ait kira alacağının tahsili amacı ile başlattığı icra takibinde borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

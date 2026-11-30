@@ -136,19 +136,23 @@ Duraksamadan söylenmelidir ki, sözleşmenin 8.maddesindeki hüküm seçimlik c
 
 ## Ankara BAM 21. HD 2026/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1236814400)
+
 Anılan hüküm karşısında protokolde yer alan cezai şart TBK'nun 179/1 maddesi uyarınca seçimlik ceza koşulu niteliğindedir. TBK'nun 179/1 maddesinde açıkça bir sözleşmenin hiç veya gereği ifa edilmemesi durumu için bir ceza kararlaştırılmışsa, aksi sözleşmeden anlaşılmadıkça alacaklının ya borcun yada cezanın ifasını isteyebileceği hükme bağlanmıştır.
 
 ## Ankara BAM 31. HD 2026/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234621700)
 
 Türk Borçlar Kanunu’nun 179/2. maddesinde ceza, borcun belirlenen zaman veya yerde ifa edilmemesi durumu için kararlaştırılmışsa alacaklı, hakkından açıkça feragat etmiş veya ifayı çekincesiz olarak kabul etmiş olmadıkça, asıl borçla birlikte cezanın ifasını da isteyebilir denilmek suretiyle ifaya ekli cezayı düzenlemiştir. Bu cezaya, gecikme cezası da denmektedir. Anılan hükme göre borçlunun borca aykırı davranışı hâlinde, alacaklı hem aynen ifayı, hem de kararlaştırılan cezanın ödenmesini talep edebilecektir. Bu nedenle, burada ceza koşulunun aynen ifaya ilave olarak (kümülatif) talep edilebilmesi olanaklıdır. Örneğin, bir inşaat sözleşmesinde yüklenici, işin teslim edilmesi gerektiği tarihten itibaren geciktiği her gün için iş sahibine 10.000TL ceza koşulu ödemeyi taahhüt etmişse, yüklenicinin borcunu ifada gecikmesi hâlinde, iş sahibi hem gecikilen her gün için 10.000TL ceza koşulunu hem de inşaatın bitirilmesini isteyebilir. İfaya eklenen ceza koşulu, özellikle borcun geç ifa edilmesi hâlinde uygulanır ve uygulamada en çok rastlanan ceza koşulu türüdür. (YHGK 29/092022, E. 2022/11-490, K. 2022/1184).
 
 ## İstanbul BAM 45. HD 2026/823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216419500)
+
 Cezai şartın esas itibariyle iki temel amacı bulunmaktadır. Bunlardan biri, borçluyu ifaya zorlamak ve böylece asıl borcun ifasını teminat altına almak; diğeri de, borcun ifa edilmemesinden doğacak zararı önceden ve götürü şekilde tespit etmektir. Bu iki temel amacı dışında, cezai şartın diğer bir amacı da, ifayı engelleyen cezai şartta (dönme cezasında) borçlunun cezai şartı ödemek suretiyle sözleşmeden kolayca dönmesini sağlamaktır (Köksal Kocaağa, Türk Özel Hukukunda Cezai Şart (BK. m. 158-161), Ankara 2003, s. 40-42).6098 sayılı TBK'nın 179. maddesinde cezai şartın türleri seçimlik cezai şart (TBK 179/1), ifaya eklenen cezai şart (TBK 179/2) ve ifa yerine cezai şart yani dönme cezası (TBK 179/3) olarak düzenlenmiştir.
 
 ## Ankara BAM 22. HD 2022/16 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731495400)
 
 Örneğin; beş yıl süreli bir "... bayilik sözleşmesinde (veya eki taahhütnamede) bayinin yıllık asgari ürün alımı taahhüdü bulunmasına rağmen yıllar itibariyle bu taahhüde uyulmamış ise tedarikçi (sağlayıcı) firmanın, TBK'nun 179/II. maddesi uyarınca hem ifayı hem de ceza koşulunu talep edebilmesi için takip eden yılda henüz bayie mal vermeden önce ceza koşulu ile ilgili "çekince" (ihtirazi kayıt) bildirmesi ya da bu konuda bayie noterden bir ihtarname göndermesi gerekir. Çekince için bir şekil şartı getirilmemiştir. Tedarikçi, taahhüde aykırı davranılmış olan yılı takip eden yeni yıldaki ilk fatura ve irsaliyeye koyacağı bir açıklama (şerh) ile bu koşulu yerine getirebilir. Bu şekilde bir çekince (ihtirazi kayıt) konulduktan veya ihtar çekildikten sonra tedarikçi (sağlayıcı) firma, mal vermeye (ifaya) devam etse bile önceki yıla ilişkin ceza koşulu alacağını sözleşme zamanaşımı süresi içinde her zaman talep edebilir. Sonraki yıllarda da aynı kural geçerlidir. Tekrarlamak gerekirse, her yıl sonunda bir önceki yıla dair ceza koşulunun istenebilmesi, takip eden yılda henüz ifaya başlanmadan önce çekince (ihtirazi kayıt) bildirilmesi veya ihtar çekilmesine bağlıdır.
 Bunlar yapılmadan müteakip yılın ifası gerçekleşmişse artık bir önceki yıla ait ceza koşulu istenemez. Çekince konmuş veya ihtar çekilmiş olan yıllarla ilgili ceza koşulunun istenebileceği ise kuşkusuzdur. TBK'nun 179/II. maddesinde öngörülen hüküm, emredici nitelikte olmadığından taraflar, sözleşme serbestisi ilkesi gereğince aralarında farklı bir düzenleme yapabilirler. Örneğin, sözleşmenin feshi halinde hem cezai şart hem de kar mahrumiyeti ödeneceğini kararlaştırabilirler. Ancak sözleşmenin feshi halinde cezai şart ödeneceğinin kararlaştırılmış olduğu hallerde, Yargıtay HGK'nun 20.01.2013 T. 2012/19-670 E. 2013/171 K. sayılı kararında da açıklandığı üzere, sözleşme süresi içinde çekince konmadan uzun süre ifaya devam edilmesi üzerine borçluda, "ceza koşulu istenmeyeceği" ne dair haklı bir güven oluşmuş ise oluşan bu haklı güven ve dürüstlük ilkesi nedeniyle önceki yıla veya yıllara ait ceza koşullarının talep edilemeyeceğinin kabulü gerekir.

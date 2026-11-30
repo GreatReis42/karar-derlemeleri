@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2026/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199682500)
+
 11.10.2013 tarihli...projesi sözleşme ekinde birim fiyatlar ve toplam bedelleri itibariyle iş bedelinin 127.625,00 USD, 10.06.2014 tarihli sözleşme ekindeki belgeler ve bilirkişi tespiti itibariyle iş bedeli 555.819,00 Usd olduğu, toplam iş bedelinin 683.444,00 USD olduğu anlaşılmaktadır. Taraflar arasında imzalanan sözleşme gereğince, sözleşmelerde iş bedelinin USD cinsinden ve birim fiyat esasına göre metraj üzerinden hesaplanacağı, yapılan imalatlara göre hakediş düzenlenerek sözleşmede öngörülen sürelerde ödeme yapılacağı, işverenin doğmuş alacaklarını yüklenici hakedişinden mahsup edebileceği kararlaştırılmıştır. Davacı tarafından davalıya gönderilen 17.06.2015 tarihli noter ihtarı ile, taraflar arasında imzalanan 11.10.2013 tarihli...Dış Cephe İşleri Yüklenici Sözleşmesi ile 10.06.2014 tarihli ... Dış Cephe İşleri Yüklenici Sözleşmesi kapsamında üstlendiği işleri tamamlayarak teslim ettiğini ileri sürmüş, ... projesinden 25.606,37 USD, ... projesinden 285.175,61 USD olmak üzere toplam 310.781,98 USD bakiye alacağının bulunduğunu bildirerek söz konusu tutarın 7 gün içinde ödenmesini ihtar etmiştir.
 Davalı işveren tarafından 24.06.2015 tarihli cevap ihtarı ile, ... projesi yönünden bakiye borcun 18.653 USD olduğunu önceki beyanlarda kabul ettiklerini, 25.606,37 USD talebinin çelişkili olduğunu belirtmiş; ... projesinde ise işin 20.10.2014 tarihinde tamamlanması gerekirken gecikildiğini, geçici kabul bildiriminde bulunulmadığını, sözleşmenin ceza maddesi uyarınca gecikme nedeniyle azami %10 oranında 39.530,44 USD cezai şart doğduğunu, ayrıca yaklaşık 50.000 TL hasar gideri ile 312.000 TL kira zararı oluştuğunu, bu nedenle talep edilen 285.175,61 USD bakiye alacağı kabul etmediklerini bildirmiştir. Davacı ihtarında toplam 310.781,98 USD talep etmiştir. Davalı, ... 18.653 USD kabul beyanı dışında kalan kısmı reddetmiş; ... projesi yönünden ise cezai şart, hasar ve kira zararını ileri sürerek bakiye alacağı kabul etmemiştir.Dava konusu, İstanbul ...... İcra Müdürlüğü’nün ... Esas sayılı dosyasında alacaklı .... Şti. tarafından borçlu ... .....
 
@@ -29,6 +31,8 @@ Davalı işveren tarafından 24.06.2015 tarihli cevap ihtarı ile, ... projesi y
 99 uyarınca kendisine tanınan yasal seçimlik hakkını Türk Lirası (Ülke parası) yönünde kullandığı anlamına gelmektedir (İstanbul BAM 15. Hukuk Dairesi, 09.11.2021 Tarih, E: 2019/487, K: 2021/2066). Alacaklı tarafından bir kez kullanılan bu seçimlik haktan geriye dönülmesi hukuken mümkün değildir (Yargıtay Hukuk Genel Kurulu, 23.01.2002 Tarih, E: 15-15, K: 19).Ayrıca, itirazın iptali davası niteliği gereği icra takibine sıkı sıkıya bağlı bir davadır ve takipte talep edilen bedelin cinsi ile mahkeme kararı uyumlu olmak zorundadır (Yargıtay 6. Hukuk Dairesi, Tarih belirtilmemiştir, E: Numara belirtilmemiştir, K: 2023/3204). Somut olayda, davacı yüklenici tarafından icra takibine Türk Lirası üzerinden başlatması, itirazın iptalini davasını Türk Lirası üzerinden başlatmış olması itibariyle, TBK 99 maddesi gereğince davacı seçimlik hakkını Türk Lirası olarak kullandığı kabulü gerekir. Mahkemece bu doğrultuda inceleme ve hüküm kurması doğru olmuştur.
 
 ## İstanbul BAM 15. HD 2026/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197765500)
 
 Davacı yüklenici vekili; davacı şirket tarafından, davalı borçlu aleyhine, İstanbul 35. İcra Müdürlüğü'nün ... Esas sayılı dosyasından ilamsız icra takibi yapıldığını ve davalı borçlu tarafından takibe, borca, faize, tüm ferilerine ve icra müdürlüğünün yetkisine itiraz edilmesi üzerine icra müdürlüğü tarafından takibin durdurulduğunu, davalı borçlu borca itiraz dilekçesinde; adreslerinin ekli vekaletnameden ve mersis kayıtlarından da anlaşılacağı üzere yetkili icra müdürlüğünün İstanbul Anadolu İcra Müdürlüğü yetki sınırları içinde olduğunu iddia ettiğini, ancak gerek icra dosyasında mevcut vekaletname incelendiğinde gerek davalı tarafın borca itiraz dilekçesi gerek vergi dairesi kayıtları ve gerekse de takip tarihi itibari ile davalı borçlu şirketin ticari sicil kayıtları incelendiğinde adresinin "...
 
@@ -47,6 +51,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 43. HD 2026/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198764800)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "araflar arasında davalı-birleşen dosya davacı tarafından davacı-birleşen dosya davalı tarafa teslim edilen kumaşların boyama, baskı ve işlenmesi işlemlerinin yapılmasına ilişkin eser sözleşmesi olduğuna, davacı-birleşen dosya davalısının yüklenici, davalı-birleşen dosya davacının iş sahibi olduğuna ve bu sözleşme kapsamında söz konusu işlemlerin davacı-birleşen dosya davalı tarafından yapıldığına ve davacı-birleşen dosya davalısının karşı taraftan 12.522,66-TL alacaklı olduğuna dair ihtilaf bulunmamaktadır.
 
 …
@@ -62,6 +68,8 @@ Davalı/ birleşen davada davacı ... Şirketi vekilinin istinaf başvurusunun H
 
 ## İstanbul BAM 53. HD 2026/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195949900)
+
 Davalı şirket vekilinin cevap dilekçesinde özetle, davacı şirketin, davalı şirket tarafından kendilerine tanzim edilerek verilen çeki tahrifat yapmak suretiyle ve rızaları dışında şirket yetkililerinin imzası da olmadan ...isimli müvekkili şirketle bağı bulunmayan kişi tarafından çekin keşide tarihini 10/10/2019 olarak tanzim ederek ve keşideci müvekkili şirket yetkilisi ...'ın da imzası taklit edilerek bu tarihin paraf edildiğini, çekin davacının elinde iken müvekkili şirketin ortaklık yapısının değiştiğini ve ...'ın müvekkili şirketin eski ortağı olan ...'dan aldığı vekaletnamenin işlevsiz kaldığını, bu nedenle çekin tanzim tarihini paraf edecek kişinin de ... olmadığını, çekin ibraz süresi içinde bankaya götürülüp ibraz edilmediğini, çekin kambiyo hüviyetini kaybettiğini, davacının çek bedeli kadar fatura üzerinden ilamsız icra takibine giriştiğini, davacı şirketin herhangi bir peyzaj işi yapmadığını, buna ilişkin herhangi bir sözleşme sunamadığını, davacı tarafın kambiyo yoluyla alacağını talep etmiş olması halinde sahtecilik ve imza itirazlarının olacağını beyanla çekteki tanzim tarihinin değiştirildiğine ilişkin atılan paraf imzanın müvekkili şirket yetkilisine ait olmadığını
 beyanla davanın reddine karar verilmesini talep etmiştir.
 
@@ -74,6 +82,8 @@ Davacı temlik alan vekili istinafında, bilirkişi raporuna göre müvekkilinin
 Mahkemece taraflar arasındaki uyuşmazlık eser sözleşmesi hükümlerine göre çözümlenmesi gerekirken bu hususun değerlendirilmediği anlaşılmıştır. Davalı tarafça 6 adet çek ile 105.000,00TL'nin davacıya ödendiği sabittir. Bu ödemeler ile tarafların ticari kayıtları göz önüne alındığında, taraflar arasında eser sözleşmesi olduğu ispatlanmaktadır. Dava konusu takip faturaya dayandığı ve faturanın ve davalı tarafından verilen çeklerin taraf defterlerine kayıtlı olduğu ve faturalara itiraz edilmediği sabittir. O halde davalı yanca iade faturası kesilmiş olmasının bir ehemmiyeti yoktur. Bilirkişi raporunda da davacı yanın 235.000,00 TL alacaklı olduğu saptanmış ancak Mahkemece hatalı olarak bu husus dikkate alınmamıştır. Belirttiğimiz sebeplerle, davanın kısmen kabulü ile icra takibinde asıl alacak olan 235.000,00 TL'ye yapılan itirazın iptaline ve faturaların iki taraf defterine kayıtlı olması sebebiyle alacak likit olduğundan icra inkar tazminatı talebinin kabulüne, faize dair talebin ise Borçlar Kanununda aranan temerrüt şartları oluşmadığından reddine dair yeniden hüküm kurularak, davacı vekilinin istinaf talebinin kabulüne karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2026/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194286900)
 
 İlk derece mahkemesince; her ne kadar 06/09/2019 tarihli raporun sonuç kısmı yeterli görülmeyerek yeni heyetten bilirkişi raporu alınmasına karar verilmiş ise de, içerik itibari ile uyuşmazlığın çözümüne dair inceleme ve tespitler mevcut olan bu rapor ile 12/02/2021 tarihli bilirkişi raporunun hüküm kurmaya ve denetime elverişli olması sebebiyle hükme esas alındığı, buna göre her iki bilirkişi raporunda da tespit edildiği üzere, taraflar arasında imzalanan ...
 
@@ -91,6 +101,8 @@ Anılan maddeye göre hizmet alan tacir, malın ayıplı olduğu açıkça belli
 6762 sayılı TTK’nun 20/3. maddesine göre, ayıp ihbarının noter marifetiyle veya iadeli taahhütlü mektupla yahut telgrafla yapıldığı kanıtlanmalıdır. Tanık delili ile ayıp ihbarının yapıldığı kabul edilemez... (Yargıtay 19 HD'nin 2014/19421 Esas 2015/2265 Karar sayılı ilamı). Davacı, eksik, hatalı ve ayıplı hizmet sunulduğundan bahisle sözleşmeyi feshetmiş ise de, bir üst paragrafta bahsedilen Yargıtay ilamında da belirtildiği üzere, ayıp ihbarının tanık ile ispat edilemeyeceği, TTK'nun 18/3 maddesine göre ayıp ihbarının noter marifetiyle veya iadeli taahhütlü mektupla yahut telgrafla yapıldığının kanıtlanması gerekmekte olup somut olayda TTK'nun 23/son maddesi uyarınca davacı taraf, hizmetin ayıplı yapıldığına dair ihbar mükellefiyetini TTK'nun 18/3 maddesi hükmüne uygun olarak yerine getirdiğini ispatlayama mıştır. Ayrıca sözleşmede ayıp ihbarının TTK'nun 18/3 maddesinde belirtilenden farklı bir şekilde yapılacağına yönelik bir hüküm de mevcut değildir.
 
 ## İstanbul BAM 53. HD 2026/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192722500)
 
 Davacı vekili, taraf şirketler arasında 14/01/2013 tarihli eser sözleşmesi bulunduğunu, davalının kök yüklenici olduğunu, müvekkilinin ise davalıdan binanın mobilya giydirme, ithal çelik kapı, yangın ve depo kapısı, şaft kapakları, lake banyo dolapları gibi kalemleri yapmak üzere iş aldığını; müvekkilince edimlerin yerine getirildiğini ancak iş bedelinin eksik ödendiğini belirterek; eksik iş bedelinin Bakırköy 26. Noterliğinin ... yevmiye nolu ihtarı ile davalıya bildirildiğini ancak sonuç alınamadığını; bunun üzerine davalı aleyhine İstanbul Anadolu 21. İcra Müdürlüğü'nün ...
 
@@ -110,6 +122,8 @@ Kaldırma gerekçesi ve sebebine göre davacı tarafın istinaf nedenleri yönü
 İSTANBUL ANADOLU 7. ASLİYE TİCARET MAHKEMESİ'nin 05/11/2021 tarih, 2018/1312 Esas, 2021/786 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2026/172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192722400)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlunun davacıya olan 47.275,06-TL bedelindeki fatura borcunu ödememesi üzerine, davalı aleyhine İstanbul 8. İcra Müdürlüğü ... E. sayılı dosya ile icra takibi başlatıldığını, davalı/ borçlunun takibe, itirazı nedeniyle takibin durduğunu, müvekkili şirketin, asansör üreticisi ... ... ...
 
@@ -136,6 +150,8 @@ Davacı bu hususu herhangi bir belgeyle ispatlayamadığına göre, servis forml
 İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ'nin 16/06/2021 tarih, 2020/520 Esas, 2021/435 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2026/170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191368300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı şirket ile ... projesinin mutfak dolabı yapımı ve montajı için anlaşıldığını, ancak davacı şirket tarafından anlaşmaya uygun olarak teslim edilmediğini, kendilerine yönelik tüm ikaz ve ihtarlara rağmen sözleşmeye göre üstlendiği edimi yerine getirmediğini, icra takibi ile teslim etmediği işlerin bedelini talep ettiğini iddia ederek davanın reddine, davacının % 20 den az olmamak üzere kötü niyet tazminatı ödemeye mahkum edilmesine karar verilmesini talep etmiştir.
 

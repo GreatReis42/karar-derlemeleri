@@ -22,19 +22,23 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/8813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871921400)
+
 Davalı vekili, açmış oldukları icra takibine süresinde itiraz edildiğini, itirazın iptali için dava açmış olduklarını, şuan da takibin durmuş olduğunu, huzurdaki davanın açılmasında hukuki yararın bulunmadığını savunarak davanın reddini istemiştir.
 
 …
 
 Bölge Adliye Mahkemesi’nce, dava dilekçesinin davalıya 28.02.2018 tarihinde tebliğ edildiği, cevap dilekçesinin ise 10.07.2018 tarihinde verildiği, süresinde yetki itirazının yapılmadığı, nitekim ara kararla yetki itirazının süresinde olmadığı gerekçesiyle reddine karar verildiği, dava tarihinin 23.02.2018 tarihi olduğu, davalı tarafça itirazın iptali davasının ise 18.07.2018 tarihinde İstanbul Anadolu 8.
-Asliye Ticaret Mahkemesi’nin 2018/874 esas sayılı dosyasında açıldığı, menfi tespit davasının itirazın iptali davasından önce açılması nedeniyle menfi tespit davası açmasında davacının hukuki yararının bulunduğu, davalı ... şirketinin dava dışı sigortalısının mallarının taşıma sırasında çalınması nedeniyle sigortalısına ödemiş olduğu bedelin rücuen tahsiline ilişkin taleple ilgili olarak, davacı adına kayıtlı... plakanın sahtesinin çıkartılarak ve yine davacıya ait olmayan bir araçla ve bu plaka ile eşyaların dava dışı kişi tarafından alındığı, olayla ilgili olarak Gebze İlçe Emniyet Müdürlüğü’nce 2016/702 sayılı tahkikatın yapıldığı, evrakların Gebze Cumhuriyet Başsavcılığı’na 25.02.2016 tarihli yazı ekinde sunulduğu, soruşturma evrakları içerisinde ifadesi alınan... isimli şahsın beyanı ve dosya kapsamına göre, malların davacı tarafından teslim alınmadığı, Fatih Tuzcu'nun bu malları kendisinin aldığını ifade ettiği, üzerinde bulunan İbrahim Atay adına bulunan kimliğin ve plakanın sahte olduğu, buna ilişkin uzmanlık raporunun bulunduğu, 24.07.2016 tarihli teşhis tutanağından da malların sahte plakalı araçla... tarafından alındığının tespit edildiği, şüphelilerin başka bir olay
-nedeniyle 24.07.2016 tarihinde yakalandıkları ve ...Cumhuriyet Başsavcılığı’nca 2016/4350 soruşturma sayılı dosyasının olduğu, soruşturma dosyası içerisindeki bilgi ve belgelere göre soruşturma dosyası-ceza davasının sonucunun beklenilmesine gerek olmadığı, bu nedenlerle mahkemece davanın kabulüne ilişkin kararın usul ve yasaya uygun olduğu gerekçesiyle davalının istinaf başvurusunun esastan reddine karar verilmiştir.
+Asliye Ticaret Mahkemesi’nin 2018/874 esas sayılı dosyasında açıldığı, menfi tespit davasının itirazın iptali davasından önce açılması nedeniyle menfi tespit davası açmasında davacının hukuki yararının bulunduğu, davalı ... şirketinin dava dışı sigortalısının mallarının taşıma sırasında çalınması nedeniyle sigortalısına ödemiş olduğu bedelin rücuen tahsiline ilişkin taleple ilgili olarak, davacı adına kayıtlı... plakanın sahtesinin çıkartılarak ve yine davacıya ait olmayan bir araçla ve bu plaka ile eşyaların dava dışı kişi tarafından alındığı, olayla ilgili olarak Gebze İlçe Emniyet Müdürlüğü’nce 2016/702 sayılı tahkikatın yapıldığı, evrakların Gebze Cumhuriyet Başsavcılığı’na 25.02.2016 tarihli yazı ekinde sunulduğu, soruşturma evrakları içerisinde ifadesi alınan... isimli şahsın beyanı ve dosya kapsamına göre, malların davacı tarafından teslim alınmadığı, ...'nun bu malları kendisinin aldığını ifade ettiği, üzerinde bulunan ... adına bulunan kimliğin ve plakanın sahte olduğu, buna ilişkin uzmanlık raporunun bulunduğu, 24.07.2016 tarihli teşhis tutanağından da malların sahte plakalı araçla... tarafından alındığının tespit edildiği, şüphelilerin başka bir olay nedeniyle 24.07.2016
+tarihinde yakalandıkları ve ...Cumhuriyet Başsavcılığı’nca 2016/4350 soruşturma sayılı dosyasının olduğu, soruşturma dosyası içerisindeki bilgi ve belgelere göre soruşturma dosyası-ceza davasının sonucunun beklenilmesine gerek olmadığı, bu nedenlerle mahkemece davanın kabulüne ilişkin kararın usul ve yasaya uygun olduğu gerekçesiyle davalının istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
 
 Dava, nakliyat emtia sigorta poliçesinden doğan rücuen tazminatın tahsili için başlatılan takip nedeniyle borçlu olunmadığının tespiti istemine ilişkin olup ilk derece mahkemesince soruşturma dosyasında sabit olduğu üzere, davacı çekicisine ait plakanın ikizinin çıkartılıp başka çekicide kullanıldığı, eşyanın taşınmak üzere davacıya teslim edilmediği ve dolayısıyla davacının hukuki sorumluluğunun bulunmadığı gerekçesiyle davanın kabulüne, BAM hukuk dairesince de, davacıya ait plakanın sahtesinin çıkartılarak ve yine davacıya ait olmayan araçla taşınmak üzere eşyanın dava dışı kişiler tarafından alındığı ve dolayısıyla taşınmak üzere eşyanın davacı tarafından teslim alınmadığı şeklinde ilk derece mahkemesinin gerekçesi takviye edilerek istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2022/8667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872449700)
 
 Davacılar vekili, müvekkilleri murisinin zihinsel ve psikolojik sorunları olduğunu, davalıların baskı ve etkileri ile bir takım bankacılık işlemleri ile murusin banka hesaplarının boşaltıldığını, davacıların, babalarının vefatından sonra bonoya dayalı bir takipten haberdar olup, sözkonusu senetteki imzanın babalarına ait olmadığından bahisle takibe itiraz ettiklerini, yargılamanın devam ettiğini ileri sürerek, davacıların Kartal 1. İcra Müdürlüğü’nün 2012/3264 sayılı dosyasından dolayı borçlu olmadıklarının tespitine, inkar tazminatına ve davalıların, murisin banka hesaplarından elde etmiş oldukları paraların şimdilik 2.000,00 TL’sinin el konulduğu tarihten itibaren yasal faizi ile müvekkillerine verilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacıların sai
 
 ## Yargıtay 3. HD 2022/7439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815296800)
+
 Taraflar arasında ilk derece mahkemesinde görülen menfi tespit davasının yetkisizlik nedeniyle usulden reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı tarafın istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, davanın açılmamış sayılmasına dair verdiği kararı davacı tarafça temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
 
 …
@@ -59,9 +65,13 @@ Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz
 
 ## Yargıtay 11. HD 2022/5980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838223100)
+
 Dava; 198. 272,61 TL alacak için başlatılan icra takibinde borçlu olmadığının tespiti istemine ilişkin olup, İlk Derece Mahkemesince, davalının süresinde yetki itirazında bulunulduğu, HMK'nın 6. maddesi gereğince davalının yerleşim yeri mahkemeleri olan Ankara Batı Mahkemeleri'nin yetkili olduğu, davada kesin ve özel yetki kuralının da bulunmadığı gerekçesi ile mahkemenin yetkisizliğine karar verilmiş, davalı vekilinin bu karara karşı yaptığı istinaf başvurusunun ise Bölge Adliye Mahkemesince esastan reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2022/5799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841953600)
 
 Davacı vekili, davacı aleyhine iki adet 57.000.- TL tutarlı bonoya dayanılarak icra takibi başlatıldığını, davacı tarafından söz konusu bonolardaki imzaya itiraz edildiğini, mahkemece itirazın reddine karar verildiğini ve kararın kesinleştiğini, davalı hakkında ayrıca suç duyurusunda bulunulduğunu, ceza yargılaması sonunda beraat kararı verildiğini, temyiz incelemesinin devam ettiğini, söz konusu bonolardaki imzaların davacıya ait olmadığını, icra mahkemesince yaptırılan bilirkişi incelemesinde kimin tarafından düzenlendiği belli olmayan ...Trafik Tescil Şubesi'ne yazılmış, 03.07.2003 tarihli belge fotokopisinin incelemeye esas alındığını, davalının 28.08.2013 tarihli ifadesinde davacıdan 40.000.- TL alacağı kaldığını ifade ettiğini, ileri sürerek icra dosyasından dolayı 74.000.- TL borçlu olmadığının tespitini ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -85,6 +95,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 20. HD 2017/5265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351399600)
+
 Dava, menfi tespit ile tapu iptali ve tescil istemine ilişkindir.
 
 ... 2. Asliye Hukuk Mahkemesince HMK'nın 6.maddesi uyarınca genel yetkili mahkemenin, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, buna göre davalının adresinin ... mahkemelerinin yargı alanında kaldığı gerekçesiyle yetkisizlik kararı vermiştir.
@@ -94,6 +106,8 @@ Dava, menfi tespit ile tapu iptali ve tescil istemine ilişkindir.
 Taşınmazın aynından doğan davalarda yetki başlıklı 6100 sayılı HMK'nın 12. maddesinin birinci fıkrasında "Taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilyetliğine yahut alıkoyma hakkına ilişkin davalarda, taşınmazın bulunduğu yer mahkemesi kesin yetkilidir" hükmüne yer verilmiştir.
 
 ## Yargıtay 19. HD 2013/5693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574952500)
 
 Davacı vekili, davacının dava dışı ... Tarım Makinaları ve Parça San ve Tic A.Ş.'ye sipariş ettiği mallar nedeniyle 2 adet çek verdiği, malların teslim edilmediğini, çeklerin davalıya ciro edildiğini, daha önce Kilis Asliye Hukuk Mahkemesi'nin 2008/327 Esas sayılı dosyasından menfi tespit ve çek iptali davasının açıldığını, ancak mahkemece çekleri elinde bulundurana davanın ihbar edilmesi talebinin reddedildiğini, bu nedenle iş bu davanın açıldığını, davalının çekleri Faktoring Hizmetleri kapsamında aldığını, alacağın temliki hükümlerine göre ödemezlik definin ve itirazların davalıya karşı da ileri sürülebileceğini belirterek Kilis Asliye Hukuk Mahkemesi'nin 2008/327 Esas sayılı dosyası ile işbu dosyanın birleştirilmesine, davacının çekler nedeniyle davalıya borçlu olmadığının tespitine ve çeklerin iptaline karar verilmesini talep ve dava etmiştir.
 

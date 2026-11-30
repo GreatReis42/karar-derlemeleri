@@ -57,6 +57,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 13. HD 2021/737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654825400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 05/03/2019 tarih ve 2017/294 Esas - 2019/123 Karar sayılı kararı ile; " ....Tüm dosya ve deliller birlikte değerlendirildiğinde açılan dava takipten sonra açılan menfi tespit davası olup davalı temlik eden banka ile dava dışı takip borçlusu ... Ltd.
 
 …
@@ -68,6 +70,8 @@ yapılmasının bir eksiklik olarak kabul edilemeyeceği, Sözleşmenin imzaland
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2021/601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711587900)
 
 Davacı-birleşen davanın davalısı vekili asıl davaya ilişkin dava dilekçesinde özetle; davalı-birleşen davanın davacısı tarafından müvekkili aleyhine Trabzon İcra Müdürlüğünün 2017/32134 Esas sayılı dosyası üzerinden ilamsız icra takibine başlandığını, takip dayanağı olarak müvekkilince kefil sıfatıyla imzalanan 15.07.2015 tarihli genel kredi sözleşmesinden kaynaklı alacağın gösterildiğini, ancak kredi sözleşmesindeki kefaletin müvekkilinin eşinin rızasının bulunmaması nedeniyle geçersiz sayılması gerektiğini, zira kredi sözleşmesinde müvekkilinin eşine atfen atılan imzanın sahte olduğunu ileri sürerek icra dosyası uyarınca davalıya borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiş, birleşen davaya ilişkin cevaplarında; ortada geçerli bir kefalet bulunmaması nedeniyle birleşen davanın reddini istemiştir.
 
@@ -99,6 +103,8 @@ Türk Borçlar Kanunu'nun 581 ve devamı maddelerinde; kefalet sözleşmesinin d
 
 ## Bursa BAM 5. HD 2021/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212422500)
+
 Davalı vekili cevap dilekçesinde özetle; davacının davada hukuki yararı bulunmadığını, zira .... ......Asliye Ticaret mahkemesi dosyasında kredideki kefalet nedeniyle davalıya borçlu olmadığının kabulüne karar verildiğini, kararın kesinleştiğini, dava konusu senedin görüldüğünde vadeli senet olduğunu, kanunda öngörülen sürelerin geçerek zamanaşımına uğradığını, bu nedenle kambiyo senedi vasfını yitirdiğini, davacı aleyhine başlatılmış bir takip bulunmadığını, davacının bankaya başvurmak suretiyle senet ile ilgili sorumluluğunun bulunup bulunmadığını teyit etmeyi talep edebilecekken davayı açmakta hukuki yararı bulunmadığını, aleyhine kötü niyet tazminatına hükmolunmasını talep etmiştir.
 
 …
@@ -115,6 +121,8 @@ Somut olayda, davalı tarafça dava konusu bononun kredi sözleşmesine kefaleti
 
 ## İstanbul BAM 16. HD 2021/54 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622574600)
+
 İNCELEME VE GEREKÇE Dava, haksız olarak ödendiği iddia olunan kredi tutarının isirdadı istemine ilişkindir.İlk derece mahkemesince davanın reddine karar verilmiştir. Bu karara karşı davacılar vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı ...'ın 30.10.2012 Tarihli limit artırımına ilişkin sözleşmede eş rızası olmadığından geçersiz ise de; 818 sayılı Kanun'un yürürlükte olduğu tarihte tanzim edilen genel kredi sözleşmesindeki kefaleti geçerlidir. Bununla birlikte sözleşme tarihi itibarı ile 6098 Sayılı Kanun'un genel işlem şartlarına ilişkin hükümlerinin işbu sözleşme bakımından uygulama kabiliyeti bulunmadığı gibi kelepçe sözleşmesinden söz edilemeyeceği, ticari nitelikteki genel kredi sözleşmesinin geçerli bir sözlşme olduğu dikkate alınarak davacılar vekilinin bu hususlardaki istinaf isteminin reddi gerekmiştir.Davacılar vekili raporlar arasında çelişki olduğunu iddia etmitir.
 İlk bilirkişi raporunda faiz hesaplaması yapılmadığı, ikinci raporda faiz hesabı yapılarak çek depo bedeli ve kredi kart borcu yönünden değerlendirme yapıldığı görülmekle her iki rapor esasen çelişkili nitelikte değildir.Ancak mahkemece hükme esas alınan ikinci bilirkişi raporunda "Banka tarafından 18.02.2013 itibari ile 32 adet işlem görmemiş çek yaprağı yönünden 32 x 1045,00TL= 33.440,00TL olan bankanın ödemekle yükümlü olduğu bedelin zorunlu karşılığı olarak alınan nakdi teminatlar hesabına depo edildiği, takip eden ve değişen tarihlerde bu hesaptan asıl borçlu ... hesabından keşide edilmiş karşılıksız işlem gören çeklerle ilgili çek hamillerine ödemeler yapıldığının" belirtilmiş ise de; taraflar arasındaki genel kredi sözleşmesinde kefillerden çek depo bedelinin talep edilebileceğine dair açık bir hükme rastlanmamıştır. Dosyada mevcut hesap ekstresinde 32 adet çek bedelinin dava tarihine kadar ödenip ödenmediği denetlenemediği gibi bir kısım çekler yönünden iptal kaydının yer aldığı görülmektedir. Davalı Bankanın davacı ...'a atfen keşide ettiği 11.01.2013 Tarihli belgede yer almayan Kredi kart borcunun dayanağı sözleşme ve hesap ekstresine de dosyada rastlanmamıştır.
 Bu durumda raporun denetlenebilmesi için öncelikle 32 adet çek depo bedelinin nakit alacağa dönüşüp dönüşmediğinin tarihleri ile tespiti için bankadan dayanak evraklarının celbi ve kredi kart borcuna dayanak evrakların celbi ve bilirkişiden ek rapor alınarak dava tarihi itibarı ile haklılık durumunun da belirlenmesi gerekirken eksik bilirkişi raporuna göre karar verilmesi yerinde görülmemiştir.Açıklanan nedenle davacılar vekilinin isteminin kısmen kabulüne, ilk derece mahkemesinin kararının HMK 353/1-a-6 maddesi gereğince kaldırılmasına, kaldırma sebebine göre sair hususların incelenmesine yer olmadığına karar vermek gerekmiştir.
@@ -123,12 +131,16 @@ HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı veki
 
 ## İstanbul BAM 16. HD 2020/659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577059400)
+
 İNCELEME VE GEREKÇE:Dava, İİK'nın 72.maddesine dayalı olarak açılan menfi tespit davasıdır.İlk derece mahkemesince davacı ...'in davasının esas yönünden, davacı ...'in davasının aktif dava ehliyeti yönünden reddine karar verilmiştir. Bu karara karşı davacılar vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı banka ile dava dışı asıl borçlu şirket arasındaki 06.04.2015 tarihli 825.000,00TL bedelli Genel Kredi Sözleşmesinde; davacılardan ...'e atfen müşterek borçlu müteselsil kefil sıfatı ile isim, imza mevcut olup kefalet bölümünde bedel, tarih ve kefalet tarihinin el yazısı ile yazılı olduğu; 28.04.2015 tarihli limit artırım sözleşmesinde de ilgili kefillerin isim ve imzasının yer aldığı görülmektedir.Davacı ... vekili istinaf isteminde imza itirazında bulunmuş ise de; yargılama aşamasında bu hususta bir iddiada bulunulmamış olmakla HMK 357. maddesi gereğince davacının bu husustaki istinaf isteminin reddi gerekmiştir.Dava dışı asıl borçlu şirket Tasfiye Halinde ....
 AŞ'nin ticaret sicil kayıtlarına göre; davacılardan ...'in 08.10.2014 ve 16.12.2015 tarihli sicil kayıtlarında şirket ortağı olarak yer aldığı, tüm sicil kayıtlarının dosyada yer aldığı dikkate alındığında davacı vekilinin bu husustaki istinaf isteminin reddi gerekmiştir.Mahkemece 6098 sayılı TBK'nın 28.03.2013 tarihinde değiştirilerek yürülüğe giren 584/3. maddesi gereğince şirket ortak ve yöneticilerin şirket lehine verdikleri kefaletlerde eş rızası alınması şartı kaldırıldığı gerekçesi ile davanın reddine karar verilmiş ise de; ön incelemede duruşmasındaki tespit ve gerekçedeki kabule göre, davanın borçtan ve takipten dolayı borçlu olmadığının tespiti istemli olarak açıldığının belirtildiği, davalının borçlu olmadığı iddiası yönünden bankacı bilirkişiden hesap için rapor alınmadığı, İstanbul 2.ATM'nin 2016/1100 Esas sayılı itirazın iptali dosyasının bekletici mesele yapılmadığı dikkate alındığında davacılar vekilinin istinaf isteminin bu yönü ile kabulüne, HMK'nın 353/1-a-6 maddesi gereğince kararın kaldırılmasına, kabul edilen istinaf istemi yönünden sair hususların incelenmesine yer olmadığına karar vermek gerekmiştir.
 
 HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacılar vekilinin istinaf isteminin KABULÜNE,2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 23/05/2017 gün ve 2016/1057 Esas, 2017/392 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580453400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı ile davalı banka arasında imzalanan sözleşme başlığında her ne kadar "Genel Kredi Sözleşmesi" ibaresi yer alsa da, sözleşme içeriği incelendiğinde bunun çerçeve niteliğinde hükümler içerdiği, kredinin veriliş amacının ise hayvancılık kredisine yönelik olduğu, dosyaya sunulan Çiftçi Kayıt Sistemine Belgesi' ne göre davacının da çiftçilik ile uğraştığı bu anlamda, tacir olmadığı, TTK’nın 12.maddesi hükümlerine esnaf niteliğinin de bulunmadığı, davanın ticari dava olmadığı, davacının tacir olmadığı, tüketicide bulunmadığından,genel mahkeme olan Asliye Hukuk Mahkemelerinin görevli olacağı gerekçesiyle;davanın usulden reddine ve karar kesinleştiğinde dosyanın görevli İstanbul Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
 
@@ -140,6 +152,8 @@ Asliye Ticaret Mahkemeleri, tüm ticari davalar ile ticari nitelikteki çekişme
 HÜKÜM: Yukarıda açıklanan nedenlerle: Alacaklı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 12. Asliye Ticaret Mahkemesi'nin 2018/301 Esas-2019/1205 Karar sayılı ve 18/12/2019 tarihli hükmünün HMK.'nun 353(1)a-3 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" İstinaf yoluna başvuran davalı tarafından yatırılan 54 …
 
 ## İstanbul BAM 12. HD 2020/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577611800)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; dava dışı şirket ile banka arasında 05/03/2014 tarihinde 250.000-TL limitli genel kredi sözleşmesi imzalandığı, davacının 287.500-TL limitle müteselsil kefil olarak imzaladığı, 04/03/2014 tarihinde davacının adına kayıtlı gayrimenkulü üzerine 2.dereceden 600.000-TL bedelle ipotek tesis edildiği, ayrıca davacı tarafından 250.000TL tutarındaki bir bonoya da kefil ve aval sıfatıyla imzalandığı davalı banka tarafından tekerrür olmaması kaydıyla hem bono hem de ipoteğin paraya çevrilmesi talepli iki farklı icra takibi yapıldığı ,ipoteğin paraya çevrilmesi yoluyla yapılan takip nedeniyle denetime elverişli bilirkişi raporunda yapılan tespitler sonucunda,davacı tarafından yapılmayan davadışı 3. kişinin tarafından yapılan 17.000-TL tahsilatın banka kayıtlarında borçlu firmanın faiz borcuna mahsup edildiği, davacının 415.300T-TLsi davalı bankaya, 8.350-TLsi icra dairesi hesabına olmak üzere toplam 423.650-TL ödemede bulunduğu, davacının davalı bankaya yapmış olduğu toplam ödemenin toplam borcun altında kaldığı, bu nedenle davacı tarafından fazla ödeme yapılmamış olduğu gerekçesiyle davanın reddine karar verilmiştir.
 

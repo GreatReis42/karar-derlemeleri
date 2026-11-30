@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/1116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059097300)
+
 Davalı vekili dilekçesinde özetle; davanın öncelikle husumet yokluğu nedeniyle reddinin gerektiğini, davacının tarafı müvekkil değil ... .... Hiz.
 
 …
@@ -35,6 +37,8 @@ Davacı vekilinin icra inkar tazminatına hükmedilmemesine yönelik temyiz itir
 
 ## Yargıtay 11. HD 2024/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124346900)
+
 Mahkemece yapılan yargılama sonunda; davacının sözleşme gereğince teslim ettiği malzemeler sebebiyle 920.895,66 euro alacağı olduğu, davalının davacıya yaptığı ödeme miktarının ise 908.880,30 euro olduğu, 12.015,25 euro davacının bakiye alacağının olduğu, davacının davalıya teslim ettiği ikinci malzemenin şartnameye uygun olduğu, malzemenin yerinden sökülüp yeni malzemenin serilmesi ve diğer işlemlerinin yapılması için işçilik bedelinin 0,50 euro/m2 olduğunun kabul edildiği, 17.136,00 TL bedel hesaplandığı gerekçesiyle asıl ve karşı davanın kısmen kabulüne karar verilmiş, kararı taraf vekilleri temyiz etmiştir.
 
 …
@@ -46,6 +50,8 @@ Karşı dava yönünden davalı-karşı davacının işçilik masraflarından ka
 Davalı-karşı davacı vekilinin karşı davaya ve ek karara yönelik temyiz itirazlarının kabulü ile mahkeme kararının hüküm fıkrasının (B) numaralı bendinde yer alan "30.345,00 TL'nin 17.01.2019 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacıya ödenmesine” ibaresinin çıkartılarak yerine “ "30.345,00 TL'nin 17.01.2009 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacıya ödenmesine” ” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2024/683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014847300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -67,6 +73,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/19855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117904600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kısmen kabulü ile birleşen davanın reddine karar verilmiştir.
 
 …
@@ -86,6 +94,8 @@ Somut olayda İlk Derece Mahkemesince bozma sonrası gerekçesinde "iş sözleş
 Temyiz olunan İlk Derece Mahkemesi kararının usulden BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/16544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960965000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -108,6 +118,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 9. HD 2023/16436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968419100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Şirkette 01.....2016-30.11.2018 tarihleri arasında genel müdür olarak çalıştığını, ... sözleşmesi feshedilirken davacının aldığı ücretin 74.360,00 TL olduğunu, işverenin fesih baskısı sonucu ikale ile ... sözleşmesinin sona erdirildiğini, davacı ile davalı arasında imzalanan 30.11.2018 tarihli bu sözleşmeye göre, davalı Şirket tarafından davacıya net 12.139,94 TL kıdem tazminatı, 71.441,51 TL ihbar tazminatı, 30.031,...
 
 …
@@ -123,6 +135,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/11966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957280500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -144,6 +158,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 9. HD 2023/11948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955316600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -164,6 +180,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 9. HD 2023/9561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919062500)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -183,6 +201,8 @@ Dairemizin 23.02.2022 tarihli ve 2021/13384 Esas, 2022/2237 Karar sayılı ilâm
 Davacı ve davalı vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2023/8934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922523800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -205,6 +225,8 @@ Mahkeme kararının, hüküm fıkrasının (5) numaralı bendinin hükümden tam
 
 ## Yargıtay 9. HD 2023/8910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912869600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ... Su ve Kanalizasyon İdaresi (MESKİ) Genel Müdürlüğünde sayaç okuma işlerinde 23.01.1998-31.12.2014 tarihleri arasında çalıştığını, ... sözleşmesinin davalı işveren tarafından haksız olarak feshedilmesi nedeniyle işe iade davası açtığını, ... 3. ...
 
 …
@@ -220,6 +242,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; davacının kesin
 Davalı tarafın Mahkeme kararına yönelik temyiz itirazının kabulü ile Mahkeme kararının, hüküm fıkrasının (1) numaralı bendinde yer ... “Asıl alacağın %20'si oranında İcra - İnkar Tazminatının davalıdan alınarak davacıya ÖDENMESİNE” ibaresinin çıkartılarak yerine “Davacının icra inkar tazminatı talebinin reddine” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 9. HD 2023/6857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912617700)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -240,6 +264,8 @@ Dairemizin 20.09.2020 tarihli ve 2022/9070 Esas, 2022/9915 Karar sayılı ilâm�
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2023/5677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897488200)
 
 İlk Derece Mahkemesince, Bölge Adliye Mahkemesinin kaldırma kararı doğrultusunda yapılan yargılama sonucunda asıl dava yönünden tespit talebinin kabulüne, alacak talebinin kısmen kabulüne; birleşen itirazın iptali davasının kısmen kabulüne karar verilmiştir.
 
@@ -263,6 +289,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ...
 
 ## Yargıtay 9. HD 2023/4225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898403100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 27.04.2017-10.08.2019 tarihleri arasında davalı Şirketin Kamerun'da bulunan stadyum inşaatı işinde net 2.400,00 USD aylık ücretle çalıştığını, 2019 yılı Nisan, Mayıs, Haziran, Temmuz ayları ile 10 günlük 2019 Ağustos ayı ücretlerinin davalı tarafça ödenmediğini, işçinin ödenmeyen ücret alacaklarının tahsili amacı ile başlatılan ilâmsız icra takibi sonrasında işveren tarafından 600,74 USD kısmi ödeme yapıldığını, ancak bakiye ücret alacakları yönünden haksız itirazda bulunulduğunu ileri sürerek itirazının iptali ile takibin devamına karar verilmesini ve asıl alacağın %20’sinden aşağı olmamak üzere belirlenecek icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -278,6 +306,8 @@ Uyuşmazlık; aylık ücretin ispatı, ücret alacağının hesaplanması, daval
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919302100)
 
 Davalı... Şirket vekili cevap dilekçesinde; zamanaşımı itirazında bulunduğunu, davacı ile aralarındaki hizmet sözleşmesinde çalışan personelin kıdem ve diğer tazminatlarının taşeron şirket tarafından ödeneceğine dair hüküm olmadığını, ihale yapılırken verilen teklif içinde kıdem tazminatı yaklaşık fiyat teklifi olmadığını, 4734 sayılı Kamu İhale Kanunu, 4857 sayılı İş Kanunu hükümleri gereği personel tazminatlarından asıl işveren belediyenin sorumlu olduğunu, haksız davanın reddini dilemiştir.
 

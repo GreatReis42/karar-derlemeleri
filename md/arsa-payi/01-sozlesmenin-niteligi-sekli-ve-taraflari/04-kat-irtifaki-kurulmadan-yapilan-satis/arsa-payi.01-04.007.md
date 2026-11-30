@@ -8,7 +8,7 @@ konu:
   - "IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)"
 bolum: "01-04"
 parca: "7/11"
-sira: "342-354"
+sira: "343-355"
 karar_sayisi: 13
 onceki: "arsa-payi.01-04.006.md"
 sonraki: "arsa-payi.01-04.008.md"
@@ -18,27 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)
 
-> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 7/11 · sıra 342-354. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 14. HD 2016/1605 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223953300)
-
-Davacı, dava dışı yüklenicilerin 1976 yılı projesine göre yaptığı binadaki 26 numaralı bağımsız bölümün tadilat projesiyle 25 numaralı bağımsız bölüm ile birleştirildiğini, bu durumun tapu sicil müdürlüğüne bildirilmediğini, arsa payı karşılığı inşaat sözleşmesi gereği yüklenicilere bırakılan 25 ve 26 numaralı bağımsız bölümlerin yüklenici eşleri olan davalılar adına tescil edildiğini, onlarında 26 numaralı bağımsız bölümü davalı ...’a satış yoluyla devrettiğini, davalı ...’ın da 25.12.1990 tarihinde 26 numaralı bağımsız bölümün mülkiyetini davacıya naklettiğini, zeminde bir bütün olarak kullanılan 25 ve 26 numaralı bağımsız bölümlerin her ikisinin de tarafına satıldığını bildiğini, davalıların yaptırdığı tespit ile sadece 26 numaralı bağımsız bölümün tapu kaydının devredildiğinin anlaşıldığını, proje uyarınca bir bütün olduğunu görerek satın aldığından zarara uğradığını ileri sürerek, tapu kaydında gözüken 25 numaralı bağımsız bölümün yolsuz tescil nedeniyle adına tescilini veya ödediği satış bedeli 46.000,00 TL’den 25 numaralı bağımsız bölüme denk gelen payı hesaplanarak şimdilik 50.000,00 TL alınmasını istemiş, tazminat istemini 24.03.2014 günlü dilekçeyle 200.000,00 TL’ye
-yükseltmiştir.
-
-Davalı ..., zamanaşımı süresinin geçtiğini, tapu kayıtlarına güvenerek edindiği taşınmazı davacıya devrettiğini; ... ve ... dışındaki davalılar ise, davalı ...’a numaratajda 8/D olarak belirtilen taşınmazın satışının yapılıp, 8/c numaralı taşınmazın satılmadığını belirterek davanın reddini savunmuşlardır. Davalılar ... ve ... ise süresinde yanıt sunmamıştır.
-
-Mahkemece, 200.000,00 TL bedelin dava tarihinden itibaren işleyen faiziyle birlikte davalı ...’dan alınmasına karar verilmiştir.
-
-…
-
-Somut uyuşmazlıkta, dava konusu kat irtifakı kurulu 1 sayılı parseldeki dükkan niteliğindeki 25 numaralı bağımsız bölüm davalılar murisleri ... ve ...; dükkan niteliğindeki 26 numaralı bağımsız bölüm ise davacı adına kayıtlıdır. Hükme esas alınan 20.03.2014 günlü bilirkişi raporunda dava konusu 25 ve davacı adına kayıtlı 26 numaralı bağımsız bölümlerin bir bütün olarak kullanıldığı tespit edilmiştir. Çekişme konusu taşınmazın bulunduğu 1 sayılı parselde 634 sayılı Kat Mülkiyeti Kanunu’nun 14. maddesi uyarınca kat irtifakı kurulmuş olup, bağımsız bölümlerin arsa payları belirlenmiştir. Davacı adına kayıtlı 26 numaralı bağımsız bölümün mülkiyetinin naklini sağlayan 25.12.1990 günlü resmi senet içeriğinden 38/2050 arsa paylı zemin katta dükkan niteliğindeki taşınmazın satıldığı anlaşılmaktadır. Taşınmazda kat irtifakının kurulduğu tarihte yürürlükte bulunan Kat Mülkiyeti Kanunu’nun 14. maddesi gereği taşınmaz kat irtifakı anılan yasanın 12. maddesinin (a) ve (c) bentlerine uygun proje ile (d) bendindeki yönetim planının verilmesi ile kurulabilir.
-Dolayısıyla, dava konusu bağımsız bölüm ile davacı adına kayıtlı bağımsız bölümün zeminde bir bütün olarak kullanılması taşınmazların bir bütün olarak satılmasını gerektirmediği gibi dava konusu bağımsız bölümün mülkiyetinin davacıya aktarıldığına ilişkin satış sözleşmesi de bulunmamaktıdır. Bu nedenle, davacının kendisine satışı yapılan bağımsız bölümü bilmediğini ileri sürmesi tapu sicilinin aleniliği ilkesi ile uyuşmadığından istemin hüküm altına alınması doğru görülmemiştir.
-
-…
-
-SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddine; (2.) bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
+> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 7/11 · sıra 343-355. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 18. HD 2015/17279 K.
 
@@ -236,3 +216,13 @@ Mahkemece, projede 4 numaralı bağımsız bölüm olarak gözüken yere ilişki
 …
 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalılar vekilinin diğer karar düzeltme istemlerinin reddine, (2) numaralı bent uyarınca karar düzeltme istemlerinin kabulü ile mahkeme kararının BOZULMASINA …
+
+## Yargıtay 23. HD 2014/1449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110971000)
+
+634 sayılı Kat Mülkiyeti Kanunu'nun 14/1. maddesi uyarınca, henüz yapısı yapılmamış veya yapısı tamamlanmamış bir arsa üzerinde kat irtifakı kurulması ve tapu siciline tescil edilebilmesi için o arsanın malikinin veya bütün paydaşlarının 12. maddenin (a) bendine uygun olarak düzenlenen proje ile (b) bendindeki yönetim planını tapu idaresine vererek bu konuda istemde bulunmaları gerekir. Kat irtifakı, mutlaka arsa malikinin veya birden çok maliki varsa tüm paydaşların ortak rızası ve Tapu İdaresi'ne başvurusu ile konulur. Bu konuda mahkemece tarafların iradesi yerine geçilerek karar verilemeyeceği hususu gözden kaçırılarak davalı arsa sahibinin kat irtifakı kurmaya icbar edilmesi mümkün değildir. Ancak bu hususta asıl davada davalı tarafça gerek gerekçe, gerek hüküm yönünden temyiz itirazında bulunulmadığından bozma nedeni yapılmamıştır.
+
+…
+
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen davada davalı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle asıl davada davacı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …

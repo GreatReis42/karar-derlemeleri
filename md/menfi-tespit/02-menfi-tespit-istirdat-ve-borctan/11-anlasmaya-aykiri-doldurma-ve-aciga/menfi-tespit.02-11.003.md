@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192337200)
+
 MAHKEME KARARI: İstanbul ... Asliye Ticaret Mahkemesi.../06/2024 tarihli 2022/... E. - 2024/... K. sayılı kararıyla; "...Menfi tespit davasında davacı borçlunun senetteki ihdas nedenini değiştirmesi (taliletmesi) durumunda ispat yükü davacı borçlu üzerindedir. İnkar edilmeyen ve fakat başka bir nedenle hukuki ilişkinin geçersizliğine yahut son bulduğuna dair iddialarla açılan menfi tespit davasında ispat yükü davacı borçluya aittir. Hata, hile, tehdit, bedelsizlik, ödeme, ibra, takas, avans, teminat iddiasının davacı borçlu tarafından ispat edilmesi gerekir. Kambiyo senedi hamiline karşı kötü niyetli iktisabın ispatından evvel, lehtar yönünden bedelsiz olduğunun senede karşı senetle ispat kuralı çerçevesinde davacı borçlu tarafından ispatı gerekir. Kısaca senedin anlaşmaya aykırı doldurulduğunu iddia eden davacı borçlunun iddiasını ispat etmesi gerekir. Dosyada bulunan taraf beyanları, soruşturma ve kovuşturma dosyalarındaki taraf ve tanık beyanları göz önüne alındığında davacının aksine iddialarını ispat edecek dosya içerisinde başkaca bir delil ve belge mevcut değildir. Bu nedenlerle, davacı tarafın ispat edilmeyen davasının reddine..." karar verildiği görülmüştür.
 
 …
@@ -72,6 +74,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 13. HD 2025/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160337300)
+
 NOT: -Şubede yapılan incelemelerde teslim alınan ‘’Banka içi kredi tebliğ belgeleri’’ve ‘’Kredilerin Ekstreleri’’ dosyamız içeriğine klase edilmiştir.- Önceki bilirkişi heyet raporunda krediler ile ilgili olarak alternatifli hesaplamalar yapıldığı üzere, işbu raporda hesaplamaya yer verilmemiştir." yönünde mütalaada bulunulduğu görülmüştür.Bilirkişi raporunda bahsi geçen kredi tebliğ formu celbedilmiş, incelenmesinde ...'ye müteselsil kefil alınacağının yer aldığı, ancak kefillere ilişkin bir bilginin ve yine teminat senedi alınacağına dair bir ibarenin olmadığı görülmüştür.Yargılama kapsamında toplanan tüm delillerin değerlendirilmesi sonucunda; Davacı tarafın iddiaları takibe konu senedin sonradan doldurulduğu, senedin teminat senedi olduğu ve borcun ödenmesi nedeniyle konusuz kaldığı hususlarında toplanmaktadır.
 Senedin vade tarihinin anlaşmaya aykırı doldurulduğu iddiası ancak yazılı delille ispatlanabilir olup, dosya kapsamında bu hususu ispatlar yazılı delil mevcut olmadığı, yukarıda anılan CBS dosyasında verilen takipsizlik kararı ile senedin sonradan doldurulmadığı hususunda artık kesinleşmiş bir karar bulunduğu, yine banka kayıtlarında senedin alınma tarihinin belirli olmadığı, bu haliyle davacının iddiasını ispatlayamadığı görülmekle senet vade tarihinin sonradan doldurulmadığı kabul edilmiştir.
 
@@ -108,6 +112,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134886100)
+
 İLK DERECE MAHKEME KARARI: Davanın açıldığı Çorlu 3. AHM tarafından, ilk olarak 2016/536 esas, 2017/458 karar sayılı ve 14/12/2017 tarihli kararla, dava konusu senet üzerinde teminat senedi olduğuna dair ibare olmadığı, davacının delil olarak dayandığı satış sözleşmesinde de senede ilişkin bir atıf bulunmadığı ve davacının senedin anlaşmaya aykırı doldurulduğu yönündeki iddiasını da ispatlayamadığı gerekçesiyle, davanın reddine karar verilmiştir. Söz konusu karara karşı davacı vekili tarafından yapılan istinaf başvurusu sonucunda, Dairemizin 2018/1570 E., 2018/1026 K. sayılı ve 07/09/2018 tarihli ilamıyla, TBK'nın 74. maddesi gereği ceza hakimi tarafından tespit edilen maddi vakıa hukuk hakimini bağladığı, bu durumda davacı tarafça delil olarak dayanılan Çorlu CBS'nin 2016/12379 soruşturma sayılı dosyasının celp edilip incelenerek, mahkemece gerekli görülmesi halinde işbu dava yönünden bekletici mesele yapılıp sonucuna göre bir karar verilmesi gerekirken, söz konusu delil hiç değerlendirilmeden yazılı şekilde karar verilmesinin doğru olmadığı gerekçesiyle, kararın HMK'nın 353(1)a-6 maddesi uyarınca kaldırılmasına ve dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
 Kaldırma kararından sonra Mahkemece, Çorlu 2.
 Asliye Ceza Mahkemesi'nin 2019/777 esas ve 20217627 karar sayılı ilamının incelendiği, buna göre bilirkişi raporunda senedin üzerinde 250.000-TL'lik damga pulu bulunduğu, düzenleme tarihinin 15/02/2014 olarak yazıldığı, damga pullarının 2000 yılında basılmış olduğu, senetlere damga pulu yapıştırma zorunluluğunun 2003 yılında kaldırıldığı, pulun basım tarihinin 2000 yılı olması sebebiyle senedin en az 11 sene önce düzenlenmiş olabileceğinin ifade edildiği, davacı ...'un davalı ...'e senet verdiğinin dolaylı tanık anlatımlarıyla desteklendiği gerekçesiyle, davalı-sanık ... hakkında hükmün açıklanmasının geri bırakılması uygulanmak suretiyle mahkumiyet kararı verildiği; hükmün açıklanmasının geri bırakılması kararının kesinleşmiş bir mahkumiyet niteliğinde olmadığı, bu nedenle TBK 74 anlamında hukuk hakimini bağlamayacağı, fakat somut olayın hukuk hakimi tarafından ceza dosyası kapsamındaki deliller de nazara alınarak delillerin serbestçe değerlendirilerek takdir edilmesinin gerekeceği; buna göre davacının senedin sonradan doldurulduğu iddiasının, ceza dosyasında alınan bilirkişi raporunda "senedin üzerinde 250.000-TL'lik damga pulu olduğu, düzenleme tarihi olarak 15/02/2014 tarihinin
@@ -127,6 +133,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 
 ## Ankara BAM 21. HD 2025/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127379100)
+
 Mahkemece, takibe konulan 27/10/2017 tanzim tarihli 15.000.00 TL bedelli, davalı banka lehine dava dışı borçlu ... tarafından düzenlenen bonoda davacının avalist olarak adı ve imzasının yer aldığı, aval vermenin genel kredi sözleşmesindeki borçtan ayrı bir teminat oluşturduğu, davacının dava dışı borçlunun bankaya olan tüm borçlarından sorumlu olduğunun kabul edildiği, bilirkişi raporunda belirtilen asıl alacak ve ferilere ilişkin hesaplamaya itibar edilerek takibin ödeme emrinde 1.667,85 TL fazladan alacak talep edildiğinin kabul edildiği gerekçesiyle davanın kısmen kabulüne, davacının icra takip dosyasından dolayı açtığı menfi taspit davasında davalının 1.625,78 TL asıl alacak, 40,07 TL işlemiş faiz, 2,00 BSMV olmak üzere toplam 1.667,85 TL borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine, kötü niyet tazminatı talebinin yasal şartlar oluşmadığından reddine karar verilmiştir.
 
 …
@@ -139,6 +147,8 @@ Davacı yan icra takip dayanağı senedin boş olarak bankaya verildiğini, trak
 
 ## İstanbul BAM 12. HD 2025/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114301600)
+
 İLK DERECE MAHKEME KARARI:Mahkemece, davacı vekilince takibe konu çekin davalı tarafından teslim edilecek tıbbi malzemelere karşılık avans olarak verildiği, davalının malzemeleri teslim etmediğinden bedelsiz kaldığı iddia olunarak çekten dolayı borçlu olmadığının tespiti talep edildiği, davalı vekilince sunulan 29/01/2018 tarihli protokolde bulunan imzanın ...'ye ait olduğu, bu kişinin davacı şirketi temsile yetkili bulunduğunun 27/01/2021 tarihli celsede davacı temsilcisi ve davacı vekilince kabul edildiği, şirket temsilcisinin açığa imza attığı ve protokolün iradelerine aykırı olarak doldurulduğu ileri sürülmüş ise de, davacının bu iddiasının senede karşı senetle ispat kuralı kapsamında yazılı delil ile ispatlanmasının gerektiği, davacı tarafça 29/01/2018 tarihli protokolün iradelerine aykırı olarak tamamlandığı, çekin avans olarak verildiği ve bedelsiz kaldığının yazılı delille ispatlanamadığı gerekçesiyle, davanın reddine ve takibin durdurulmasına karar verilmediğinden davalının tazminat isteminin reddine karar verilmiştir.
 
 …
@@ -147,9 +157,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun
 
 ## Ankara BAM 22. HD 2024/1166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083882700)
+
 Davaya konu bono nakden kaydını içermekte olup; bu kayıt karşısında bedelsizlik bakımından açılan menfi tespit davasında da ispat yükü davacı borçludadır. Mahkemece, davacının bedelsizlik iddiası üzerinde durulmasına taraflar arasında sözleşme ilişkisinin kurulamadığı senedin sözleşme kapsamında davalı şirkete açığa imzalı düzenlenerek verildiği ancak daha sonra anlaşmaya aykırı doldurulduğu ve bedelsiz olduğu da ispat edilmiş ise de ciro yoluyla hamilin iyiniyetli hamil olmadığı yönündeki iddiası üzerinde durulmamıştır.
 
 ## İstanbul BAM 12. HD 2024/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029189000)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasındaki 05.12.2011 tarihli hisse devir sözleşmesinde davacının, ... şirketindeki %15 hissesini davalıdan 1.000.000-USD karşılığında almayı, davalının da bu bedel karşılığında anılan hisseyi devretmeyi kabul ve taahhüt ettiği, sözleşmenin 4. maddesine göre sözleşmenin imza tarihinden 15 gün içinde devir işlemi yapılmazsa anılan meblağın geri istenebileceği, sözleşmedeki ...’e ait imzanın davalının eli mahsulü olduğunun ATK Fizik İhtisas Dairesi raporuyla tespit edildiği, sözleşmede imza davalı tarafından iddia edildiği gibi boş kağıda atılmış olsa dahi, Yargıtay 14. HD’nin 2006/14101 esas 2007/914 karar sayılı ilamında belirtildiği üzere geçerli olup, aksini yazılı delille menfi tespit davasında belirlemek mümkün ise de, bu doğrultuda dosyada bir belge bulunmadığı, açığa imza atılması halinde sözleşmenin anlaşmaya aykırı olarak doldurulduğunu ispat külfeti bunu ileri sürene ait olup, bunun yazılı delille ispat edilmesi gerektiği, Yargıtay 13.
 Hukuk Dairesinin 2015/350 esas, 2015/17409 karar sayılı ilamında, Adli Tıp Kurumunun yaş tespitinin yapılmasında bilimsel bir yöntem olmadığına ilişkin raporların olduğu, Yargıtay HGK nın 2017/13-665 esas 2018/1465 karar sayılı ilamında, ülkemiz koşullarında mürekkep yaşı tespitinin mevcut durumda mümkün olmadığı, yargı camiasında bilinmesi ve kabul edilmesi gerektiği şeklinde olduğudur.." denildiği, ayrıca taraflar arasındaki sözleşmenin noterce tasdik ettirilmesi, ilanı, pay defterine işletilmesi ve ticaret sicile ilanı hususunda anlaştıkları ve bu sözleşmenin 3. ve 4. madde şartlarına uymasının davalının yükümlülüğüne bırakıldığı, hisse devir sözleşmesinde şirket kaşesi de mevcut olup protokolün 5. maddesinde işbu sözleşmenin aynı zamanda makbuz hükmünde olduğunun kararlaştırıldığı, ayrıca ...'tan gönderilen bir çok yazışmada, imza yaşı adli tıbbın yazı ve imza belirlenmesinin bu tür ölçümleri analitik yöntemlerle yapan teknolojinin dünyada mevcut olmadığı yönünde görüş bildirdiği, bu nedenle davalı vekilinin bu taleplerinin HMK nın 266. madde kapsamında değerlendirmeye alınmadığı, sözleşmenin 5. maddesinde anılan belgenin 1.000.000-USD’nin ödendiğine ilişkin makbuz niteliği
@@ -160,6 +174,8 @@ taşıdığının belirtildiği, makbuzun geçerli olduğu, sözleşmede, karş�
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2016/139 Esas 2019/998 Karar sayılı 24/10/2019 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davanın reddine …
 
 ## İstanbul BAM 16. HD 2024/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006026300)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; davacının imza örneklerinin toplandığı, ATK'dan imza incelemesine ilişkin rapor alındığı, raporun hüküm kurmaya ve denetime elverişli olduğu, bonodaki imzanın davacıya ait çıktığı, davacının tedbir talebinin mahkememizce reddedildiği, alacaklının alacağını geç tahsil etmediği gerekçesiyle, davanın reddine, davalının tazminat talebinin reddine karar verilmiştir.
 
@@ -176,6 +192,8 @@ Somut olayda, davacı tarafça, takip konusu bononun davalıdan alınan 2.000,00
 
 ## İstanbul BAM 16. HD 2023/1526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950421400)
+
 DELİLLER: İstanbul Anadolu ... İcra Dairesinin ... E. Sayılı takip dosyasının incelenmesinde; davalı alacaklı ... tarafından 19/06/2019 tarihli takip talebi ile davacı borçlu ... hakkında 10.000,00 TL asıl alacak, 571,64 TL işlemiş faiz olmak üzere toplam 10.571,64 TL alacak için kambiyo senetlerine mahsus takip başlatıldığı, takip dayanağı olarak 03/01/2019 düzenleme, 04/03/2019 vade tarihli, 10.000,00 TL bedelli bononun gösterildiği, fotokopisinin dosya içinde mevcut olduğu, ödeme emrinin davalı takip borçlusuna 24/06/2019 tarihinde tebliğ edildiği anlaşılmıştır.Takibe konu bono örneği incelendiğinde; 03/01/2019 düzenleme tarihli, 04/03/2019 vade tarihli, İstanbul'da keşide edildiği yazılı olan, 10.000,00 TL bedelli, alacaklısı ..., borçlusu ... olan senet olduğu, bedelinin nakden alındığının yazıldığı tespit edilmiştir.
 İstanbul Anadolu CBS'nın 2020/15003 soruşturma sayılı dosyasının incelenmesinde; davacının şikayeti üzerine davalılar hakkında Kamu Kurum ve Kuruluşları, vb.Tüzel Kişiliklerin Araç Olarak Kullanılması Suretiyle Dolandırıcılık, Açığa İmzanın Kötüye Kullanılması suçlarından soruşturmaya başlandığı, 06/03/2020 tarihli ve 2020/28004 Karar sayılı karar ile “müşteki ve şüpheli ifadeleri ile tüm dosya kapsamı ve deliller birlikte değerlendirildiğinde; müştekinin yazılı bir delile dayanmayan, söz konusu senedin, açığa imzanın kötüye kullanılması suretiyle düzenlenip icraya konulduğu iddiasının 6100 sayılı Hukuk Muhakemeleri Kanunu hükümleri uyarınca ispatlanamadığı, açığa atılan imzanın kötüye kullanılması suçunun yazılı delille ispatının ise açıklanan nedenlerle zorunlu olduğu, bu sebeplerle şüphelilerin atılı suçları işlediğine dair haklarında kamu davası açmaya yeterli şüphe oluşturacak delil bulunmadığı” gerekçesiyle kovuşturmaya yer olmadığına karar verildiği, şikayetçinin itirazı üzerine kararının İstanbul Anadolu 3. Sulh Ceza Hakimliği'nin 2020/4293 D.
 İş sayılı ve 09/09/2020 tarihli kararı ile soruşturmanın genişletilmesi için kaldırıldığı, yeniden yapılan soruşturma sonucunda kovuşturmaya yer olmadığına karar verilmesi üzerine, şikayetçinin karara yeniden itiraz ettiği, bu kez İstanbul Anadolu 3. Sulh Ceza Mahkemesi’nin 20/09/2022 tarihli ve 2022/4293 D.İş sayılı kararı ile kovuşturmaya yer olmadığına dair verilen karara yapılan itirazın reddine karar verildiği tespit edilmiştir.Hazırlık soruşturması sırasında Adli Tıp uzmanından alınan 20/06/2022 tarihli bilirkişi raporunda, incelenen senetteki keşideci imzasının ...’ye ait olduğu, senet üzerindeki imza ve yazıların şüpheliler ..., ... ve ...’a ait olmadığına dair görüş bildirildiği görülmüştür.İstanbul Anadolu 20. İcra Hukuk Mahkemesinin 2020/72 E. Sayılı dosyasının incelenmesinde; davacısının ..., davalısının ... olduğu, davanın İstanbul Anadolu ... İcra Müdürlüğünün ... E. Sayılı takip dosyasına konu bono senede istinaden açılan takibin iptali davası olduğu, mahkemece 23.06.2020 tarih ve 2020/72-376 E./K. Sayılı kararı ile davanın reddine karar verildiği, İstanbul BAM 23.
@@ -186,6 +204,8 @@ HD.'nin 11.09.2020 tarih ve 2020/1732-1313 E./K. sayılı kararı ile istinaf ta
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915012000)
 
 Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin Asliye Ticaret Mahkemesi olduğunu, davanın görevsiz mahkemede açıldığını, davacıların iddialarının tamamen gerçek dışı olduğunu, iddia edilen ibranamenin müvekkil ile tanzim edilmediğini, dava dışı bir şirket tarafından tanzim edildiğini, kaldı ki, söz konusu belgede takip dayanağı senetlerle ilgili hiçbir ibare ve konunun olmadığını, müvekkilinin, davacılara elden nakit borç verdiğini, dava konusu bonoların da bu nakit borç karşılığı alındığını, bonolarda nakden ibaresinin mevcut olduğunu, bu senetlerin davacıların, dava dışı şirket ile yapmış oldukları ticaret ile hiçbir ilgisinin olmadığını, bonoların düzenlendiği tarihin ibranamenin düzenlediği tarihten sonra olduğunu, bonolardan kaynaklı müvekkilinin, davacılardan olan alacağının söz konusu ibranameden sonra doğduğunu, özelikle senetteki nakden tarihi ve düzenleme tarihinin bizzat davacı ... tarafından yazıldığını, davacıların iddiasının gerçeğe aykırı olduğunu savunarak davanın reddini istemiştir.
 

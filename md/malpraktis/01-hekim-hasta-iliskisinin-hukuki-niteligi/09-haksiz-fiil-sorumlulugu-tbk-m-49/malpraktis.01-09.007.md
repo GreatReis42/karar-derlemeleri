@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913863200)
+
 Buna karşılık Özürlülük Ölçütü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğinin "Dayanak" başlıklı 3. maddesinde bu Yönetmeliğin, 31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanunu, 1/7/1976 tarihli ve 2022 sayılı 65 Yaşını Doldurmuş Muhtaç, Güçsüz ve Kimsesiz Türk Vatandaşlarına Aylık Bağlanması Hakkında Kanun, 7/5/1987 tarihli ve 3359 sayılı Sağlık Hizmetleri Temel Kanunu ile 1/7/2005 tarihli ve 5378 sayılı Özürlüler ve Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanunun 5. maddesine dayanılarak hazırlandığı, yine anılan yönetmeliğin 2. maddesinde Yönetmeliğin, özürlülere sağlanan haklardan ve verilecek hizmetlerden yararlanmak üzere istenilen özürlü sağlık kurulu raporları ile özürlü sağlık kurulu raporu verebilecek yetkili sağlık kurumlarını ve özürlülerle ilgili sınıflandırma ve ölçütleri kapsadığı düzenlenmiştir.
 Buna göre -adli tıp öğretisinde de kabul edildiği üzere- Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, amaç ve kapsam olarak tazminat hukuku ilkeleri bağlamında hükümler içerip haksız fiile maruz kalan kişideki travmatik lezyonlar ile birlikte meslek veya iş türü, meslek grup numaraları, iş kolları ve kişilerin yaşlarına yönelik ayrı ayrı cetveller içermekte ve bu itibarla tıbbi kıyas/takdir metoduna elverişli olması nedeniyle bilirkişinin/adli tıp uzmanının yorumuna olanak vermektedir.
 
@@ -36,6 +38,8 @@ Olayın meydana geldiği ve ZMSS poliçesinin düzenlendiği tarihte yürürlük
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacılar vekilinin reddedilen maddi tazminata yönelik istinaf dilekçesi ile davalılar ... Sigorta AŞ, ... AŞ ve ... Şirketi vekillerinin davacılar ... ve ... için hükmedilen maddi tazminata yönelik istinaf dilekçelerinin HMK'nın 352/1-b maddesi uyarınca ayrı ayrı reddine, B-Davalılar ... Sigorta AŞ, ... AŞ ve ... Turizm Şirketi vekillerinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## Konya BAM 3. HD 2023/368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869972200)
 
 Davacı vekili ... havale tarihli dava dilekçesinde özetle; Davalı sürücü ... idaresindeki ... plakalı otobüs ile ... İstikametinden ... Caddesini takiben seyir edip ...
 
@@ -55,6 +59,8 @@ sorumluluktan kurtulur." şeklinde, KTK'nun 91/1.maddesinde;"İşletenlerin, bu 
 İlk Derece Mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığından davacı vekili ile davalı ... Başkanlığı vekili ile davalı ... vekilinin istinaf başvurusunun HMK'nun 353/1-b-1 maddesi gereği ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/1038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760737200)
 
 Davacı vekili dava dilekçesinde; 02/11/2017 tarihinde, davalı tarafından ZMMS ile sigortalı aracın, müvekkilinin sevk ve idaresindeki araç ile karıştığı kazada müvekkilinin yaralandığını ve maluliyetinin meydana geldiğini, kazanın meydana gelmesinde davalı tarafından sigortalı aracın kusurlu olduğu ve müvekkilinin zararlarından sorumlu olduğunu ileri sürerek ve fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL daimi iş göremezlik ve 500,00 TL bakıcı giderinin davalıya başvuru tarihinden itibaren işleyen avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -76,10 +82,14 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile Ankara 10. Asliye Ticaret Ma
 
 ## Konya BAM 6. HD 2022/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782638000)
+
 Uygun illiyet bağının olması durumunda mezkur dört(4) şartın varlığı halinde ortada bir haksız fiil vardır. ) şeklinde, TBK.54.maddesinde; "Bedensel zararlar özellikle şunlardır:1. Tedavi giderleri.2. Kazanç kaybı.3. Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar.4. Ekonomik geleceğin sarsılmasından doğan kayıplar." şeklinde, KTK'nun 97.maddesinde(6704 S.K. 5. Mad. İle değişiklik öncesi);"Zarar gören, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde doğrudan doğruya sigortacıya karşı talepte bulunabileceği gibi dava da açabilir." şeklinde, KTK'nun 99.maddesinde(6704 S.K. 6. Mad. İle değişiklik öncesi );"Sigortacılar, hak sahibinin kaza veya zarara ilişkin tespit tutanağını veya bilirkişi raporunu, sigortacının merkez veya kuruluşlarından birine ilettiği tarihten itibaren sekiz iş günü içinde zorunlu mali sorumluluk sigortası sınırları içinde kalan miktarları hak sahibine ödemek zorundadırlar." şeklinde düzenlemeler yapıldığı, aynı zamanda Sigortanın Konusu;
 Hekim mesleki sorumluluk sigortası; serbest ya da kamu veya özel sağlık kurum ve kuruluşlarında çalışan tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanların; poliçede belirtilen mesleki faaliyeti ifa ederken; sözleşme süresi içinde meydana gelen bir olay sonucu doğan ve sorumluluk hükümleri uyarınca tazmini sözleşmeye süresi içinde ya da sonrasında talep edilen zararlara, sözleşme yapılmadan önce veya sözleşme yürürlükteyken meydana gelen bir olay nedeniyle, sadece sözleşme süresi içinde sigortalıya karşı doğabilecek taleplere, bu zarar veya taleple bağlantılı yargılama giderine karşı belirlenen sigorta limitlerine kadar teminat sağlayan bir mali sorumluluk sigortasıdır (Genel Şartlar M.A.1). Buna göre kanunda belirtilen sağlık personeli, mesleki faaliyetlerini yerine getirirken ihmal neticesinde hastaya zarar verecek olurlarsa, bu zararları sigortacı karşılayacaktır.
 
 ## Ankara BAM 26. HD 2021/2222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717591000)
 
 Davacı vekili dava dilekçesinde; 13/12/2015 tarihinde, davalı ...’ın işleteni olduğu, davalı ...
 
@@ -105,6 +115,8 @@ Davacı vekilinin ve davalı ... vekilinin istinaf başvurusunun KABULÜ ile Ank
 
 ## Antalya BAM 4. HD 2021/2219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716780000)
+
 Davacı vekili; 14/06/2021 günü saat 16:25 sıralarında davalı ...'nın sevk ve idaresinde bulunan ... plakalı ... marka araç ile ...
 
 …
@@ -122,6 +134,8 @@ Davacı vekilinin yerinde görülmeyen istinaf isteminin 6100 Sayılı HMK'nun 3
 
 ## Ankara BAM 26. HD 2021/1997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697931000)
+
 Davacı vekili dava dilekçesinde; davalılardan ... kullandığı ve sahibi olduğu, davalı şirkete ZMMS poliçesi ile sigortalı aracın 06/02/2015 tarihinde yaya olan davacı ...'a çarparak yaralanmasına yol açtığını, davalı sürücünün kusurlu olduğunu belirterek şimdilik 3.000,00 TL maddi tazminat ile ağır yaralanma nedeni ile duyulan elem ve ızdıraptan ötürü, 10.0000,00 TL manevi tazminatın (sadece davalı ...’tan) davalılardan kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş; 21/06/2018 tarihli ıslah dilekçesi ile maddi tazminat talebini 21.477,35 TL'ye yükseltmiştir.
 
 Davalı ... Sigorta AŞ. vekili cevap dilekçesinde; aracın kaza tarihi itibari ile davalı şirket nezdinde sigortalı olduğunu, araç sürücüsünün kusuru oranında olmak kaydı ile, bedeni zararlarda sorumluluklarının poliçede belirlenen teminat tutarı ile sınırlı olduğunu, usulünce başvuru olmadığı için dava tarihi öncesi temerrütün oluşmadığını belirterek davanın reddini savunmuştur.
@@ -136,6 +150,8 @@ illiyet bağı olduğunun anlaşılması, raporun yöntemine uygun hazırlanmas�
 Davalı ... ... vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2021/1780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695417100)
 
 Davacı vekili dava dilekçesinde;14/06/2018 tarihinde davalıya trafik sigortalı, dava dışı sürücü...'nun sevk ve idaresindeki kamyonet ile karşı istikametten gelen dava dışı sürücü ... idaresindeki aracın karşılıklı çarpışması neticesinde meydana gelen trafik kazasında ...’un aracında yolcu olarak bulunan davacı ...'ın yaralandığını, halen eski sağlığına kavuşamadığını, sürekli sakatlık meydana geldiğini, iş bu kaza nedeni ile davalıya 04/07/2018 tarihinde başvuru yapılmış olmasına rağmen herhangi bir sonuç alınamadığını belirterek, şimdilik geçici iş göremezlik için 1.000,00 TL, sürekli iş göremezlik için 500,00 TL, bakıcı gideri için 100,00 TL tazminatın 14/06/2018 kaza tarihinden itibaren işletilecek ticari faizi ile birlikte davalı sigorta şirketinden tahsilini talep etmiş;11.12.2020 tarihli bedel artırım dilekçesi ile 12.174,46 TL geçici iş göremezlik tazminatı ile 1.450,91 TL bakıcı giderinin tazminini istemiştir.
 
@@ -153,6 +169,8 @@ Davalı ... ... Sigorta A.Ş. vekilinin istinaf başvurusunun 6100 Sayılı HMK'
 
 ## İzmir BAM 11. HD 2021/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697241900)
+
 Davalı şirket vekili, müvekkili şirketin sorumluluğunun poliçe özel ve genel şartları çerçevesinde poliçe metni üzerinde yazılı yazılı teminat sınırları içinde olduğunu, ölüm, sakatlık halleri için kişi başına teminat limitinin 2012 yılı için 225.000,00 TL olduğunu, menevi tazminatın teminat kapsamında olmadığını, kazanın meydana gelmesinde sigortalı araç sürücüsünün kusurunun bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -168,6 +186,8 @@ Dava, trafik kazası nedeniyle geçici ve kalıcı işgöremezlik zararı, tedav
 Davalı ... vekilinin istinaf başvurusunun KABULÜ ile İzmir 5. Asliye Ticaret Mahkemesi'nin 24.04.2018 tarih 2017/677 E. 2018/468 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2021/1246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673067000)
 
 Davacı vekili dava dilekçesinde; 02/05/2012 tarihinde, müvekkilinin içerisinde yolcu olarak bulunduğu sürücüsü dava dışı ... olan ve davalı ... ... A.Ş. tarafından sigortalı araç ile davalı ...’in sürücüsü olduğu, davalı ... ait, davalı ... ... ... Şirketi tarafından ZMMS ile sigortalı aracın karıştığı kazada müvekkilinin yaralandığını, müvekkilinin kaza nedeniyle maluliyetinin meydana geldiğini ve gördüğü tedavi nedeniyle tedavi giderlerinin olduğunu, müvekkilinin öğrenci olması nedeniyle geçim kaynağı olmadığı, annesinin de aynı kazada yaralandığını ve aynı hastanede tedavi gördüğünü, bu nedenle müvekkiline ve annesine ağabeyi ve babasının baktığını, maddi durumları iyi olmadığından bakıcı tutamadıklarını, zararlarından davalı ...
 
@@ -189,6 +209,8 @@ Davalı ... ... A.Ş. vekilinin istinaf başvurusunun KABULÜ, ile Ankara 9. Asl
 
 ## Ankara BAM 26. HD 2021/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666186400)
+
 Davalı ... ... A.Ş. vekili, davalının kazaya karışan aracın zorunlu mali sorumluluk sigortacısı olduğunu, talepte bulunanların sigortalı araç sürücüsünün mirasçıları olduklarını, davacı ...'nın araç maliki olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -201,6 +223,8 @@ Maddesinde yapılan değişikliklerin olay tarihinde bütün hüküm ve sonuçla
 Asıl dosya davacıları vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/1194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688799500)
 
 Davalı ... cevap dilekçesi sunmamıştır.
 

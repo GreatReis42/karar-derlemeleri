@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2026/978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207407900)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 Öncelikle iş sözleşmesinin sona ermesine bağlı olmayan ulusal bayram ve genel tatil, fazla çalışma ile hafta tatili alacakları belirsiz alacak davası şeklinde talep edilmiş olup bu alacaklar bakımından zamanaşımı süresi her bir aya ait alacağın muaccel olduğu tarihten itibaren bir yıldır. Dosya kapsamından iş sözleşmesinin 11.07.2020 tarihinde sona erdiği, davanın ise 17.09.2020 tarihinde açıldığı anlaşılmaktadır. Davalı taraf cevap dilekçesinde usulüne uygun şekilde zamanaşımı def'inde bulunmuş, Mahkemece davaya karşı ileri sürülen zamanaşımı def'ine göre zamanaşımı süresi 3 ay olarak dikkate alınarak karar verilmiştir. Ulusal bayram ve genel tatil, fazla çalışma ile hafta tatili ücretlerinin her bir aya ait alacağın muaccel olduğu tarihten itibaren bir yıllık (Covid 19 salgını ve arabuluculukta ... süreler de dikkate alınarak) sürenin geçmesiyle zamanaşımına uğrayacağı gözetilerek karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi hatalıdır.
 
 ## Yargıtay 9. HD 2026/63 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205790900)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine İdare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan Türkmenistan hukukundaki 3 aylık zamanaşımı sürelerinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
@@ -35,6 +39,8 @@ Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuş
 ## Yargıtay 9. HD 2025/8497 K.
 
 ## Yargıtay 9. HD 2025/10330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194096000)
 
 İşçinin, hak ve alacaklarını en kısa sürede ve en basit yoldan almasını sağlamaya yönelik getirildiği anlaşılan arabuluculuk kurumunun, işçinin aleyhine yorumlanması doğru olmaz. Aksine 7036 sayılı İş Mahkemeleri Kanunu'nun gerekçesinde belirtildiği gibi zayıf konumda olan işçinin korunması esastır. Kaldı ki arabuluculuğa başvurma işçi açısından olduğu gibi işveren açısından da zorunluluktur.
 
@@ -52,9 +58,13 @@ Somut uyuşmazlıkta Yönetmelik yürürlük tarihinden sonra davacı vekili tar
 
 ## Yargıtay 9. HD 2025/9943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191525000)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, yukarıda belirtilen çalışma dönemleri bakımından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/9663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194552900)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
@@ -102,6 +112,8 @@ Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuş
 
 ## Yargıtay 9. HD 2025/9609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206667800)
+
 Uyuşmazlık, zorunlu arabuluculuk anlaşma belgesinin iptali davasının müstakil bir dava olarak açılıp açılamayacağı noktasında toplanmaktadır.
 
 Somut uyuşmazlıkta davacı vekili ... Arabuluculuk Bürosunun 2024/209559 dosya ve 2024/3818 başvuru No.lu dosyasıyla düzenlenen arabuluculuk tutanağının hukuka aykırı olduğunu ileri sürerek arabuluculuk tutanağının iptaline karar verilmesi talep etmiş; davalı vekili işe iade amacıyla ikame edilen Gebze 6. İş Mahkemesi 2024/502 Esas sayılı dosyasında huzurdaki davaya konu itirazlar yapılabileceğinden davanın hukuki yarar yokluğundan reddine karar verilmesi gerektiğini, arabuluculuk sürecinin ilgili kanun ve yönetmelikler çerçevesinde yürütüldüğünü savunmuştur.
@@ -114,9 +126,13 @@ Yukarıda açıklanan hususlara göre; davacının müstakil olarak arabuluculuk
 
 ## Yargıtay 9. HD 2025/9155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192361100)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, somut olayda dava konusu uyuşmazlığa uygulanan Türkmenistan hukukunda öngörülen 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/8929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191579500)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, somut olayda dava konusu uyuşmazlığa uygulanan Türkmenistan hukuku ile Rus hukukunda öngörülen 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
@@ -124,17 +140,25 @@ Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuş
 
 ## Yargıtay 9. HD 2025/8908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192454900)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan Belarus ve Ukrayna hukukundaki 3 aylık zamanaşımı sürelerinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/8888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181135600)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından 18.04.2011-17.11.2013 tarihleri arasındaki dönem bakımından uyuşmazlığa Türkmenistan hukukundaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, Türkmenistan hukukundaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir. Dava tarihi itibarıyla söz konusu zamanaşımı süresinin dolduğu ve davalı tarafça usulüne uygun şekilde zamanaşımı def'inde bulunulduğu anlaşıldığından Türkmenistan hukuku uygulanan dönem bakımından davanın zamanaşımı nedeniyle reddine karar verilmesinde bir isabetsizlik bulunmamaktadır.
 
 ## Yargıtay 9. HD 2025/8563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181477900)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, somut olayda dava konusu uyuşmazlığa uygulanan Türkmenistan hukuku ile Belarus hukukunda öngörülen 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/8528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189590400)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, somut olayda dava konusu uyuşmazlığa uygulanan Belarus hukukunda öngörülen 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
@@ -146,17 +170,25 @@ Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuş
 
 ## Yargıtay 9. HD 2025/7184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203878600)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından 09.04.2015 - 25.12.2016 tarihleri arasındaki dönem bakımından uyuşmazlığa Türkmenistan hukukundaki zamanaşımı süresinin uygulanması isabetlidir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, Türkmenistan hukukundaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı da değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/7119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205120600)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 6 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/7000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203162100)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı sürelerinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/6748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203056500)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan Türkmenistan hukukundaki 3 aylık zamanaşımı sürelerinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
@@ -164,13 +196,19 @@ Davacının 05.09.2018-20.07.2020 tarihleri arasındaki çalışma dönemi yön�
 
 ## Yargıtay 9. HD 2025/6719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203048500)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan ... hukukundaki 3 aylık zamanaşımı sürelerinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/6398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201934600)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren 2 hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/5080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169042400)
 
 Uyuşmazlık; telekonferans yöntemiyle gerçekleştirilen arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde, 4857 sayılı İş Kanunu'nun 20. maddesinde dava açmak için öngörülen iki haftalık sürenin başlayacağı son tutanağın düzenlendiği tarihin belirlenmesine ilişkindir.
 
@@ -208,9 +246,13 @@ Hâl böyle olunca, arabuluculuk son tutanağının düzenlendiği tarih; son tu
 
 ## Yargıtay 9. HD 2025/2933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133564600)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan Rusya ve Türkmenistan hukukundaki 3 aylık zamanaşımı sürelerinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/2080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130369100)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan Türkmenistan hukukundaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
@@ -218,16 +260,24 @@ Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuş
 
 ## Yargıtay 9. HD 2025/2017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133160200)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yetkili yabancı hukuklardaki zamanaşımı sürelerinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi gibi iç hukukumuzdaki uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, Azerbaycan hukukuna tâbi çalışma yönünden 1 aylık zamanaşımı süresinin, kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/1765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141148100)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yetkili yabancı hukuklardaki zamanaşımı sürelerinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi gibi iç hukukumuzdaki uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, Türkmenistan hukukuna tâbi çalışma yönünden 3 aylık zamanaşımı süresi ile Azerbaycan hukukuna tâbi çalışma yönünden 1 aylık zamanaşımı süresinin, kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/1760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130383800)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan Rusya hukukundaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/1457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128355000)
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yetkili yabancı hukuklardaki zamanaşımı sürelerinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi gibi iç hukukumuzdaki uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, Rusya ve Türkmenistan hukukuna tâbi çalışmalar yönünden 3 aylık zamanaşımı süresi ile Azerbaycan hukukuna tâbi çalışmalar yönünden 1 aylık zamanaşımı süresinin, kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.

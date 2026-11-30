@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142816300)
+
 Şirketi'nin çektiği ve davalı şirketin kefil olduğu kredinin taksitlerinin ödenmesi nedeniyle oluştuğuna dair son bilirkişi heyet raporunda kanaat bildirilmiştir. Ancak bilirkişi raporlarında bu ödemelerin tarafların defterlerinde karşılıklı olarak ne zaman ne şekilde kaydedildiklerine ilişkin mahkeme denetimine uygun bir dökümün yer almadığı anlaşılmıştır. Gerek ilk gerekse ikinci ek raporda fiktif bir alacak bulunmadığı tespiti yapılmış, yalnızca ikinci ek raporda çekler yönünden ayrık görüş bildiren bilirkişinin ... Şirketi'nin dokuz adet çekten 4.832.500-TL bedelli sekizini dava dışı ... firmasına ciro ettiği, ancak ciro tarihleri itibariyle ... firmasına bu tutarda borç bulunmadığı, karşılığında mal ve hizmet alımı yapılmadığı kanaati bildirilmiştir.
 Mahkemece son bilirkişi raporunda davacı şirketin kullandığı krediye dayalı olarak kefil sıfatıyla davalı tarafından yapılan ödemeleri gösteren tabloda yer alan 52.700-TL ve devamındaki taksit tutarlarının TL cinsinden olduğu, dosyaya sunulan dekontların ise tamamının EURO olduğu ve açıklama kısmında da ithalat dışı transfer bedeli ödemesi olarak belirtildiği, banka kayıtları ile uyumlu olmayan rapordaki tespitlere itibar edilmediği belirtilmiş ise de, öncelikle davalı tarafça dosyaya sunulan ödeme planının TL cinsinden değil döviz(Euro) cinsinden olduğu, öte mahkemece bankadan ilgili krediye ilişkin genel kredi sözleşmesi ve ödeme planının getirtilmediği anlaşılmıştır.Mahkemece öncelikle yapılması gereken iş, İstanbul 11 İcra Hukuk Mahkemesi'nin 2019/453 esas sayılı dosyası getirtilerek, menfi tespit davasına da konu takip dosyasına yapılan usulsüz tebligat şikayetinin kabul edilip edilmediğini, usulsüz tebligat şikayeti ile birlikte borca itiraz dilekçesi de verilip verilmediğini ve takibin menfi tespit davası tarihi itibariyle durmuş olup olmadığını tespit etmek, buna göre davacının eldeki menfi tespit davasını ikame etmekte hukuki yararı bulunup bulunmadığını değerlendirmektir.
 Dava şartı olan ve kamu düzenine ilişkin bulunan bu hususun araştırılmaması isabetsiz olmuş, anılan eksiklik dairemizce re'sen nazara alınmıştır. Mahkemece karar başlığında dava dışı ...
@@ -31,6 +33,8 @@ Dava şartı olan ve kamu düzenine ilişkin bulunan bu hususun araştırılmama
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 17/01/2024 tarih ve 2020/372 Esas ve 2024/67 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104951600)
 
 E. sayılı dosyasının incelenmesinde davalı alacaklı tarafından davacı borçlu ve diğer takip borçluları aleyhine 15/09/2012 tarih ve 5.700,00 TL bedelli çeke dayalı olarak 30/11/2012 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı, 14/01/2019 tarihinde dosyanın yenilenerek davacı borçluya yenileme emri tebliğ edildiği, davacı borçlu tarafından ihtirazı kayıtla 15/02/2019 tarihinde dosya kapak hesabı borcunun ödenerek, ödeme emrinin usulsüz tebliğ edildiği ve borçlu olmadıkları ve alacağın zamanaşımına uğradığı iddiasıyla icra hukuk mahkemesinde dava açıldığı görülmektedir. İstanbul Anadolu 15.
 İcra Hukuk Mahkemesinin 27/02/2019 tarihli , 2019/204 Esas, 2019/154 Karar sayılı ilamında 27/02/2019";"Takip konusu çekin vade tarihi 15/09/2012 olup, takibin başlatıldığı 30/11/2012 tarihinden davacı şirkete ödeme emrinin tebliğe çıkarıldığı tarihe kadar davacı yönünden herhangi bir işlemin yapılmadığı, TTK 750.maddede sayılmış olan zamanaşımını kesen sebepler, davalı tarafından ileri sürülmediğinden ve dosyada da bu yönde bir bilgi ve belge bulunmadığından takip konusu çekin davacı borçlu yönünden zamanaşımına uğradığı anlaşılmaktadır. bu nedenlerle zamanaşımı itirazı yerinde görüldüğünden iik 169/a-5. maddesi gereğince takibin durdurulmasına, ödeme emri tebligatının usulsüzlüğünün ve öğrenme tarihinin 13/02/2019 olduğunun tespitine," kesin olmak üzere karar verilmiştir. Davacı, İstanbul Anadolu 15. İcra Hukuk Mahkemesi 2019/204 Esas, 2019/154 Karar sayılı, 27/02/2019 tarihli kesin kararı ile usulsüz tebligat şikayeti ve zamanaşımı itirazı kabul edilip takibin durmasına karar verilmesine rağmen karar öncesi haciz baskısı altında İstanbul Anadolu ... İcra Müdürlüğü ...
@@ -42,6 +46,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istin
 
 ## İstanbul BAM 12. HD 2024/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026418000)
+
 İpotekli taşınmazların bir kısmının takipten evvel satıldığı halde ipotekli taşınmaz maliklerine ihtar gönderilmediği gibi icra takibinde yer almadıkları anlaşılmaktadır. "İİK.'nın 149. madde hükmüne göre, icra takibinin asıl kredi borçlusu (lehine ipotek verilen) aleyhine açılması asıldır. Takip sonunda üçüncü kişinin taşınmazının paraya çevrilmesi söz konusu olduğundan, o kişi hakkında da takip yapılması gerekir. Şu hale göre ipotek veren üçüncü kişi ile asıl borçlu arasında zorunlu takip arkadaşlığı vardır. Bu husus mahkemece re'sen gözönünde bulundurulmalıdır. Sadece asıl borçlu hakkında takip yapıldığı için ipotek verenin sonradan takip edilerek bu iki takibin birleştirilmesi mümkündür. Bu nedenle, mahkemece; alacaklı davacıya ipotekli taşınmaz maliki 3. kişi şikayetçi hakkında da takip başlatıp, daha sonra da bu takip dosyası ile birleştirilmesi konusunda mehil verilmesi, bu işlemlerin yerine getirilmemesi halinde takibin tümüyle iptaline karar verilmesi gerekir.
 (Yargıtay 12.HD'nin 2012/7311 esas, 2012/20917 karar sayılı 18.06.2012 tarihli ilamı ) İİK’nın 150/c bendi gereği icra müdürü, ipoteğin paraya çevrilmesi hakkındaki takibin başladığını tapu idaresine haber vermeye mecburdur. Tapu memuru, keyfiyeti taşınmazın siciline şerh verir. Taşınmazı bu şerh tarihinden sonra iktisap edenlere icra veya ödeme emri tebliğ olunmaz.Taşınmazı bu şerh tarihinden sonra iktisap edenlere icra veya ödeme emri tebliğ olunmaz. Ancak ipotekli taşınmazı 150/c şerhinin tapu siciline işlenmesinden önce fakat takip başlatıldıktan sonra devralan kişilere ödeme emri tebliğ edilmesi gerekmektedir.Davalı vekili ... ve ... icra takip dosyasında yapılan tebligatların usülsüz olduğunu ileri sürmüştür. Ne var ki ;icra takibinde borçluya yapılan tebligat usulsüz denilerek itirazın iptali davası red edilemez.Usülsüz tebligat yapılan borçlu usulsüz tebligatın yapıldığını öğrendiği tarihden itibaren süresinde İcra Hukuk Mahkemesinde şikayet yoluna başvurmalıdır. Şikayetçi borçlu süresinde şikayet yoluna başvurmadığı takdirde usulsüz tebligat süre sonunda geçerli hale gelir.
 
@@ -50,6 +56,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istin
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar ... Tic. AŞ vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 24/12/2020 Tarih 2014/1205 Esas - 2020/1110 Karar sayılı kararın HMK 353(1)a-4 gereği KALDIRILMASINA;"Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine"Yatırılan 26.969 …
 
 ## İstanbul BAM 43. HD 2024/485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023666600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Her ne kadar eldeki davada taşınmaz maliki ile ipotek veren arasında zorunlu dava arkadaşlığı var ise de, dava dışı ... tebligatın usulsüz yapıldığına dair şikayetini kabul eden İstanbul 12. İcra Hukuk Mahkemesinin 13/06/2017 tarih ve 2016/1298 - 2017/491 E.K.
 
@@ -65,6 +73,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İstanbul BAM 13. HD 2022/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842676800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/12/2019 tarih 2018/531Esas 2019/1421 Karar sayılı kararında;" Dava; davalı tarafından hisse devri için verdiğini iddia ettiği bedelin sebepsiz zenginleşme hükümlerine göre iadesi için başlattığı takip nedeniyle menfi tespit istemi olup, davacıya ödenen paranın miktarında uyuşmazlık olmayıp, Uyuşmazlık; bu hisse devri bedelinin hisseyi devreden davacıya mı yoksa şirkete mi yapılması gerektiği, davacının sebepsiz zenginleşip zenginleşmediği noktalarında toplanmaktadır.İcra dosyası, hisse devir sözleşmesi, şirketin pay defteri, sicil kayıtları celp ve ibraz edilmiş, bildirilen tanık dinlenmiştir.Şirketin 14/05/2015 tarihli Genel Kurul Toplantı tutanağının incelenmesinde; şirket ortakları tarafından alınan karar uyarınca şirket ortağı ...'un ve ...'un hisselerinin davalı ...'e devrine karar verildiği, bu kararın noter tasdikinin yapıldığı anlaşılmıştır.Yine şirketin 14/10/2017 tarihli,20/03/2018 tarihli Genel Kurul Toplantı tutanaklarında davalı ...'in şirket ortağı sıfatıyla imzasının bulunduğu anlaşılmıştır.
 
 …
@@ -79,6 +89,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 45. HD 2022/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776540000)
+
 Davaya konu uyuşmazlıkta; icra takibi dayanağını 01.10.2007 vade tarihli alacağın oluşturduğu belirtilmiş olup bu döneme ilişkin alacağın mevcut olup olmadığı, alacağın bulunması halinde davacının sorumlu tutulduğu miktarın bilirkişi raporunda açıklığa kavuşturulması gerekmektedir. Yukarıda belirtilmiş olduğu üzere davalı kooperatifin 25.06.2006 tarihli genel kurul toplantısının 13. Gündem maddesi kapsamında daire başına ödenecek toplam tutarın 13.900 TL olarak belirtildiği ve bu haliyle davacının yaptığı ödemenin tenzili ile bakiye 8.900 TL'lik borcu kaldığı belirtilmiş ise de, takipteki vade tarihi nazara alınmak suretiyle davacının kooperatif aidat borcu varlığının hiçbir şüpheye mahal bırakılmaksızın tespit edilmesi gerekmektedir. İş bu nedenle, davalı kooperatifin 25.06.2006 tarihli genel kurul toplantısına ait tüm belgelerin eksiksiz olarak dosya arasına alınarak takibe konu ödeme emrinde belirtilen'' 8.900,00 TL'lik 01.10.2007 vade tarihli diğer alacak (kooperatif 150 no'lu üyelik alacağı) alacağın hangi alacak kalemlerine dayandığı da araştırılarak davacının menfi tespit davası açmasında haklılık durum ve oranının incelenmesi gerekmektedir.
 Aynı zamanda, dosyaya ibraz edilen İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2017/738 esas, 2018/661 karar sayılı ilamı ile İstanbul Bölge Adliye Mahkemesi 20. Hukuk dairesinin 2019/696 esas 2019/2391 karar sayılı ilamı incelendiğinde, uyuşmazlığa konu takip dosyasında usulsüz tebliğ şikayeti iddiasının yerinde olduğu ve Tebligat Kanununun 32. Maddesi gereğince davacının usulsüz tebliğden haber olduğu 16.06.2017 tarihine göre tebliğ tarihi tespitine karar verildiği anlaşılmaktadır. Bu haliyle davacı vekilinin davanın konusuz kaldığı yönündeki beyanının karşılanmasına yönelik anılan iş bu dava dosyası incelenmek suretiyle varılacak sonuç çerçevesinde karar ihdası yoluna gidilmelidir.
 
@@ -87,6 +99,8 @@ Aynı zamanda, dosyaya ibraz edilen İstanbul Anadolu 3. İcra Hukuk Mahkemesi'n
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalının tarafın istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2017/733 Esas, 2018/943 Karar sayılı ve 19/09/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640741400)
 
 …
 
@@ -102,6 +116,8 @@ bildirmişlerdir.
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1-Davalı ... tarafından yapılan istinaf başvurusunun incelenmesine yer olmadığına, 2-Davalı ... vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE 3-Bu davalıdan alınması gereken 1.243.210 …
 
 ## İstanbul BAM 17. HD 2020/1060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581602500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, iddia, savunma, bilirkişi raporuna göre; davalılar vekiline duruşma esnasında depo emrinin yerine getirilmesi için kesin sürenin yüzüne karşı ihtar edildiği, depo emrine karşın gereğinin yerine getirilmediği, ilanların İİK'nun 166/2 maddesinde öngörüldüğü şekilde usulüne uygun şekilde yapıldığı, bu haliyle davalıların iflas şartlarının oluştuğu, davalı ... A.Ş hakkında Bakırköy 7.
 

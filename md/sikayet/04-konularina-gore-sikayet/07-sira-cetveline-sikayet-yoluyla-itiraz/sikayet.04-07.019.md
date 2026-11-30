@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2008/18719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71663600)
+
 Birinci haciz ihbarnamesi tebliğ edilen üçüncü kişi kendisinden istenilen alacağı takip borçlusuna borçlu olduğunu icra dairesine bildirirse, üçüncü kişiye artık ikinci haciz ihbarnamesinin gönderilmesine gerek yoktur. Bu halde şikayetçi takip borçlusuna olan borcunu icra dairesine ödemek zorundadır. Ancak üçüncü kişi haciz ihbarnamesine cevabında, dosya alacaklısı dışında pek çok alacaklı tarafından da haciz konulduğunu, dosya alacağının otuzuncu sırada olduğunu ileri sürmüştür. Diğer takip alacaklılarının hacizlerinin kaldırıldığına ilişkin üçüncü kişiye bildirimde bulunulmadığı sürece şikayetçi şirket ilk haczi uygulayan icra dairesine parayı göndermek zorundadır. İlk haczi uygulayan icra dairesince yapılacak sıra cetvelinde paranın dağıtımı yapılacaktır. Alacaklının icra müdürlüğünce kabul edilen ve şikayetçiye gönderilen 25.9.2007 tarihli muhtıradaki yazılı talepler ilk haczi uygulayan icra müdürlüğünce yapılacak sıra cetveline itirazla ileri sürülebilecek hususlar olup bu aşamada ileri sürülmesi imkansızdır.
 O halde, Mahkemece, açıklanan gerekçe ile davanın kabulü gerekirken işin esasının incelenmesi suretiyle yazılı şekilde hüküm tesisi isabetsiz ise de, talep kabul edildiğinden sonucu doğru mahkeme kararı onanmalıdır.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2008/13521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70594400)
 
 Borçlunun ... alacağına İİK.nun 89/1.maddesi uyarınca 1.haciz ihbarı gönderilmek suretiyle haciz uygulandığı, aynı alacak üzerine Bozüyük İcra Müdürlüğü'nün 38 adet dosyasından da İİK.nun 89/1.maddesi uyarınca yazılan yazı ile haciz konulduğu, 3.kişi tarafından toplam tahakkuk eden ve hacizli 115.320.00.YTL. paranın 2006/41 E. sayılı icra dosyasına yatırılarak bu dosya tarafından İİK.nun 100.madde malumatı toplanarak sıra cetveli kapsamında paylaştırılma yapılacağı bildirilmiştir. İcra Müdürlüğünce sıra cetveli yapılmadan dosyaya intikal eden para 2006/41-42-43-44-45-46-47-48 E. sayılı dosyalara ödenmiştir.
 
@@ -36,6 +40,8 @@ Borçlunun ... alacağına İİK.nun 89/1.maddesi uyarınca 1.haciz ihbarı gön
 SONUÇ :Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2008/12208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895990600)
 
 Mahkemece, görevli mahkemenin genel mahkeme olması nedeniyle şikayetin reddine karar verilmiştir. Dairemizin bozma ilamı üzerine yapılan yeniden yargılama sonucunda mahkemenin görevsizliğine, yasal süre içinde başvurulması halinde dosyanın Tekirdağ İş Mahkemesine gönderilmesine karar verilmiştir.
 
@@ -49,13 +55,19 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/11665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889862200)
+
 Sıra cetveline yapılan şikayetler hakkında, mutlaka sıra cetvelinin yapıldığı dosyanın ve ilgisine göre bazı hallerde de şikayetin taraflarına ait takip dosyasının birlikte gönderilmesi temyiz incelemesinin yapılabilmesinin ön koşuludur. Dairemize gönderilen dosyanın ekinde, sıra cetvelinin düzenlendiği dosyaya ait olmakla birlikte hangi ölçütlere göre önemli bulunarak seçildiği belli olmayan bazı belge ve tutanak fotokopilerine rastlandığı, ancak şikayet konusu sıra cetvelinin bulunmadığı tespit edilmiştir. Bu nedenle temyiz incelemesi için gerekli görülen sıra cetvelinin düzenlendiği Bakırköy 1. İcra Müdürlüğü’nün 2006/8618 Esas sayılı dosyasının temyiz edilen dosya ekinde birlikte gönderilmesi gerekmektedir.
 
 ## Yargıtay 19. HD 2008/11655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889861000)
+
 Sıra cetveline yapılan şikayetler hakkında, mutlaka sıra cetvelinin yapıldığı dosyanın ve ilgisine göre bazı hallerde de şikayetin taraflarına ait takip dosyasının birlikte gönderilmesi temyiz incelemesinin yapılabilmesinin ön koşuludur. Hüküm fıkrasında hangi dosyadaki sıra cetvelinin iptal edildiği belirtilmemişse de dosya içeriğinden Adana 3. İcra Müdürlüğünün 1998/5014 ve 2001/6345 sayılı dosyalarından yapılan sıra cetvellerinin iptaline karar verilmiş olabileceği anlaşılmaktadır. Bu nedenle temyiz incelemesinin yapılması için zorunlu olup, iptal edilen sıra cetvellerinden birinin düzenlendiği Adana 3. İcra Müdürlüğünün 2001/6345 Esas sayılı takip dosyasının gönderilmesi zorunludur.
 
 ## Yargıtay 19. HD 2008/11653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889838800)
 
 Mahkemece, sıra cetvelinin usul ve yasaya uygun olduğu belirtilerek şikayetin reddine karar verilmiştir.
 
@@ -69,11 +81,15 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/6219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886845000)
+
 Haciz yolu ile takiplerde düzenlenen sıra cetvellerinde kamu alacaklarının durumu 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 21/I nci maddesi çerçevesinde değerlendirilir; anılan madde ise şu ilkeyi getirmektedir: üçüncü şahıslar tarafından haczedilen mal, paraya çevrilmezden evvel, bir kamu alacağı için de haczedilirse, paylaştırma garameten yapılır. Somut olayda şikâyetçilerin hacizleri 17.09.2002 tarihli iken davalı ...’nin haczi 28.04.2003 tarihlidir. Bu durumda mahkemece şikâyetçilerin hacizlerinin İcra ve İflas Kanunu’nun 106 ve 110 ncu maddeleri uyarınca satış tarihi itibariyle ayakta olup olmadıkları belirlenmek, hacizler ayakta ise anılan hükme uygun bir karar verilmek; hacizler düşmüş ise şikâyet reddedilmek gerekirken, iflas hukukuna ilişkin yazılı gerekçeyle hüküm kurulmasında isabet görülmemiştir.
 
 SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/5952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888692800)
 
 Mahkemece, şikâyet edenin haczinin daha önce olması nedeniyle şikayetin kabulüne ve sıra cetvelinin iptaline kesin olarak karar verilmiştir. Şikâyet edilen SGK vekilinin temyiz istemi kararın kesin olduğu belirtilerek reddedilmiş, bu karar da SGK vekili tarafından temyiz edilmiştir.
 
@@ -84,6 +100,8 @@ Hukuk Usulü Muhakemeleri Kanunu'nun 388’nci maddesinin 3’üncü bendine gö
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/5877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888129400)
 
 Davacı ... Bankası AŞ. vekili, müvekkili bankanın kredi ilişkisinden kaynaklanan ipotek limit fazlası alacağı için yapılan ilamsız takip sonucu borçlunun taşınmazına 10.12.1996 tarihinde haciz konulduğunu, kamu bankalarının alacağının kamu alacağı niteliğinde olduğunu, taşınmazın satışından sonra düzenlenen 30.11.2007 tarihli sıra cetvelinde satış bedelinin davalı ... Dairesine ödenmesine karar verildiğini, kararın 5020 sayılı Kanuna aykırı olduğunu ileri sürerek sıra cetveline itiraz etmiştir.
 
@@ -99,6 +117,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/5394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888126200)
+
 Sıra cetveline yönelik şikâyetler kural olarak İcra ve İflas Kanunu’nun 16 vd. maddelerindeki usule tabi ise de, şikâyetin yargılama sonucunda hukuki durumu etkilenecek alacaklılara karşı yürütülmesi, savunma haklarının kısıtlanmaması ve adil yargılanma açısından gereklidir. Taraf teşkili sağlanmadan yargılama yapılması doğru olmayıp hükmün bu noktadan bozulması gerekmiştir.
 
 Öte yandan İcra ve İflas Kanunu’nun 140 ncı maddesine göre satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse, icra dairesi alacaklıların bir sıra cetvelini yapar. Sıra cetveli yapılırken satış tarihi itibariyle aynı yasanın 138 nci maddesinde gösterilen ilkeler göz önüne alınır; böylelikle sıra cetveli satış sonucunda elde edilen paranın hangi alacaklıya, hangi sırayla ve ne miktarda ödeneceğini gösteren bir işlemdir. Artan para kalmayacağından satıştan sonra işleyecek faizin karşılanması itiraz konusu sıra cetvelinden sonra değerlendirilebilir. Açıklanan durum karşısında yerel mahkeme gerekçesi de kabul şekli itibariyle yasaya uygun değildir.
@@ -106,6 +126,8 @@ Sıra cetveline yönelik şikâyetler kural olarak İcra ve İflas Kanunu’nun 
 SONUÇ: Yukarıda açıklanan nedenle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/3440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886436700)
 
 Mahkemece, birleşen 2005/154 E. sayılı dosyadan ... Tekstil’in alacağın varlığını ve miktarını dava etmesi nedeniyle mahkemenin görevsizliğine, diğer birleşen dosyalardaki şikayetin ise 1,2,3 ve 4’üncü sıradaki alacaklı vekillerinin sıra cetvelini kabul ederek buna göre ödeme yapılmasını istediklerine dair tutanak tuttukları için itiraz hakları kalmadığından reddine karar verilmiştir.
 
@@ -117,6 +139,8 @@ Sonuç: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/3370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886290800)
+
 Sıra cetveline itiraz ... İcra ve İflas Kanunu’nun 142 nci maddesi ile kural olarak alacaklılara tanınmış olup, borçlunun sıra cetvelini şikâyet etmesine yasal olanak bulunmamaktadır. Kaldı ki, kural olarak şikâyet (İİK.m.16 vd.) hükümlerine tâbi bulunan itirazın, yargılama sonucunda hakları etkilenebilecek alacaklılara yöneltilmesi ve onların savunma haklarına riayet edilmesi gerekir.
 
 …
@@ -125,12 +149,16 @@ SONUÇ: Yukarıda gösterilen gerekçe ile temyiz olunan hükmün BOZULMASINA �
 
 ## Yargıtay 12. HD 2008/2383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72564700)
+
 Alacaklı E..G..tarafından borçlu M..E..aleyhine kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş, takibin kesinleşmesinden sonra borçlunun 3.kişi konumunda olan Alternatifbank Adana şubesindeki hesabı üzerine icra müdürlüğünce doğrudan haciz işleminin uygulanması ilgili bankadan istenmiş, sözü edilen bankaca icra müdürlüğüne cevaben haciz ve bloke işleminin uygulandığını, ancak işbu bedelin borçlunun bankaları ile imzaladığı bankacılık hizmet sözleşmesi gereği kullanmakta olduğu çek yaprakları karşılığı bankalarına rehinli olduğu bildirilmiştir.
 Bu durum üzerine icra müdürlüğünce bankaya yeniden 19.09.2007 tarihinde yazı yazılarak hesaptaki paranın takip dosyasına gönderilmesi istenmiş bu isteminde yerine getirilmemesi üzerine bu kez aynı müdürlükçe şikayetçi bankaya 10.10.2007 tarihinde yeniden yazı yazılarak müdürlüklerince yapılması zorunlu sıra cetveline esas olmak üzere hesapta bulunan paranın gönderilmesinin istenmesi üzerine bu işlemin iptali için 3.kişinin icra mahkemesine başvuruda bulunduğu görülmektedir. 3. kişinin bu başvurusu sıra cetvelinde gözetilecek bir husus olduğundan icra müdürlüğünün şikayete konu olan bu işleminde herhangi bir usulsüzlük bulunmadığından şikayetin reddi yerine yazılı gerekçeyle kabulü isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2008/1582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886575600)
 
 Mahkemece, 6183 sayılı Kanun’un 69’uncu maddesi uyarınca sıra cetvelindeki hacizlerin sıraya konulduğu belirtilerek şikayetin reddine karar verilmiştir.
 
@@ -142,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı gerekçesi değiştirilerek so
 
 ## Yargıtay 19. HD 2008/961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886578700)
+
 İcra ve İflâs Kanunu'nun 363’üncü maddesinin 10’uncu bendinde sıra cetveline dair şikâyet ve itirazların temyiz olunabileceği açıkça belirtilmiştir. Sırasına karşı şikâyet yoluna başvurulan Gaziler Vergi Dairesinin alacağının 20.897.03 YTL olması nedeniyle miktar olarak da verilen kararın temyiz sınırını aştığı anlaşıldığından, temyiz isteminin reddine ilişkin kararın bozularak kaldırılmasına karar verildi ve temyiz isteminin esasının incelenmesine geçildi.
 
 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 69,I hükmüne göre, “Her amme idaresi, diğer bir amme idaresi tarafından yapılan hacizlere, amme alacağı bu haciz tarihinden önce tahakkuk etmiş olmak şartiyle, haczedilen mallardan herhangi biri paraya çevrilinceye kadar iştirak edebilir.” Somut olayda sıra cetvelinin 1. sırasında kamu idaresi niteliğinde olmayan Şekerbank’ın haczine iştirak edilmekte olduğundan, 6183 sayılı Kanun’un 69’uncu maddesinin uygulanma imkânı bulunmamaktadır. Bu nedenle şikâyetin reddi gerekirken, kabul edilerek yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
@@ -149,6 +179,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı gerekçesi değiştirilerek so
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887323000)
 
 İflas sıra cetvelindeki sıraya yönelik şikâyetler kural olarak sıra cetvelinin ilanı tarihinden itibaren 7 gün içinde açılırlar. Ancak alacaklı, İcra ve İflas Kanunu’nun 223 ncü maddesinin üçüncü fıkrasında öngörüldüğü şekilde tebligata elverişli adres göstermiş ve Adalet Bakanlığı’nca çıkartılacak tarifede gösterilecek masraflar için avans vermişse şikâyet süresi tebliğ tarihinden itibaren işlemeye başlar. Adalet Bakanlığı’nca çıkartılan “İflas İdaresi Ücreti, Yazı ve Tebliğ Masrafı Tarifesi Hakkında Tebliğ”in (RG.: 14.07.2005, 25875) 10 ncu maddesine göre yukarıdaki hükmün uygulanması için iflas idaresinin, talep eden alacaklılardan tasfiye sonunda mahsup ve iade edilmek üzere tahmini tebligat sayısı nazara alınarak hesaplanacak masraf toplamının üç misli kadar avansı istemesi gerektiği hükme bağlanmıştır.
 
@@ -158,11 +190,15 @@ SONUÇ: Yukarıda açıklanan nedenle şikayetçi vekilinin temyiz itirazların�
 
 ## Yargıtay 12. HD 2007/20372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72647000)
+
 İİK.nun 140. maddesi gereğince, “satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” Somut olayda Konya 5.İcra Müdürlüğünün 2006/4412 esas sayılı dosyasından ipoteğin paraya çevrilmesi yolu ile yapılan takip nedeniyle satışı yapılan taşınmazın, şikayetçinin alacaklı olduğu Konya 5.İcra Müdürlüğünün 2004/5536, 2004/7244, 2005/1351, 2005/3309 ve 2005/4736 esas sayılı takip dosyalarından da haczedildiği ve satış bedelinin dosya alacaklarını karşılamadığı anlaşılmakla icra müdürlüğünce sıra cetveli yapılması gerekir. O halde Mahkemece şikayetin kabulü yerine reddine karar verilmesi isabetsizdir.
 
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle bozulmasına …
 
 ## Yargıtay 12. HD 2007/7610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73495000)
 
 Şikayetçi Maliye Bakanlığı, Afyonkarahisar izale-i şuyu satış memurluğunun düzenlediği sıra cetvelini 6.1.2006 tarihinde öğrendiğini beyan ederek 16.1.2006 tarihinde sulh hukuk mahkemesine yaptığı şikayetle, ihale konusu taşınmaz üzerinde Kocatepe Vergi Dairesinin de haczi olduğundan bahisle satış bedelinin taksiminin garameten yapılması gerektiğini ve bu nedenle sıra cetvelinin iptalini talep etmiştir.
 
@@ -172,6 +208,8 @@ SONUÇ : Şikayetçi Bakanlık vekilinin temyiz itirazlarının kabulü ile mahk
 
 ## Yargıtay 12. HD 2006/15856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75737400)
+
 Mahkemece, davalı S.Ş.'ın alacağına mahsuben taşınmazı aldığı, bu nedenle satış bedelini icra dosyasına yatırmasına görek olmadığı gerekçesiyle bu yöne ilişkin şikayetin reddine karar verilmiştir.
 
 Satışa konu mal üzerinde birden fazla alacaklının haczi bulunduğundan ve satış bedeli bütün alacaklıların alacağını karşılamadığından sıra cetveli düzenlenmesi gerekir. Düzenlenecek sıra cetveline göre S. Ş.'a pay ayrılması halinde bu alacaklının satış bedelini icra dosyasına yatırması gerekir. İcra müdürlüğünce satış bedelinin alacaklılara dağıtılması için satış bedeli icra dosyasına yatırılmalıdır. İcra Mahkemesince bu yöne ilişkin şikayetin de kabulü gerekirken yazılı gerekçeyle reddinde isabetsiz görülmemiştir.
@@ -179,6 +217,8 @@ Satışa konu mal üzerinde birden fazla alacaklının haczi bulunduğundan ve s
 SONUÇ :Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda 2 numaralı bentte yazılı nedenlerle ve şikayetçi yararına İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2006/9161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893105600)
 
 Dava sıra cetvelinin iptali istemine ilişkindir.
 
@@ -200,6 +240,8 @@ Davacılar vekili dava dilekçesinde özetle; talep edilen alacak yönünden 200
 Şüphesiz, icra dairesince paraların paylaştırılması aşamasında düzenlenen sıra cetveli, haciz sıra cetveli hükmündedir.
 
 ## İstanbul BAM 17. HD 2026/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195363200)
 
 Davalı vekili cevap dilekçesinde; davanın hak düşürücü süre geçtikten sonra açıldığından süre yönünden reddinin gerektiğini, müflis şirketin İstanbul Anadolu ....... Asliye Ticaret Mahkemesinin 2013/..... esas sayılı dosyasından verilen ....11.2013 tarihli kararla 06.11.2013 tarihinden itibaren iflasına karar verildiğini, davacı tarafından müflis şirket aleyhine İstanbul Anadolu .....
 
@@ -226,6 +268,8 @@ O halde işbu uyuşmazlık bakımından görevli mahkeme asliye hukuk mahkemeler
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 2025/245 Esas, 2025/633 Karar sayılı ve 17/09/2025 tarihli kararının 6100 sayılı HMK'nun 353/1-a.3 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/2053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079203800)
 
 Davalı iflas idaresi'nin ilk derece mahkemesine sunmuş olduğu cevap dilekçesinden özetle; davaya bakmakla yetkili ve görevli icra mahkemeleri olduğunu, davanın süresinde açılmadığını, davacı tarafça alacak kaydı için iflas müdürlüğüne başvuru yapıldığını, iflas idaresi tarafından alınan alacak kaydı uyarınca ipotek konusunun tarla vasfındaki taşınmaz ile sınırlı olduğunu, taşınmaz üzerinde bulunan bina, müştemilat ve mütemmim cüzlerin tapuda kayıtlı olmadığını ve üzerinde ipotek tesis edilmediğinden bunlardan elde edilecek satış bedellerinin rüçhanlı olacak kapsamında olmayacağı yönünde karar alındığını, davacıya bu karar ve iflas idaresi tarafından düzenlenen sıra cetvelinin tebliğ edildiğini ancak davacının işbu kararın iptali amacıyla şikayet yolu ile icra mahkemesine taşımadığını aksine alacak kayıt kabul davası ile Kayseri 2.
 

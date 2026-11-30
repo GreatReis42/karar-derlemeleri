@@ -70,6 +70,8 @@ Somut olayda; tedbir talep eden davalı taraf Ezine İcra Müdürlüğünün 202
 
 ## İstanbul BAM 37. HD 2026/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203877200)
+
 İstanbul 1. Asliye Ticaret Mahkemesi ise, "...2004 sayılı İİK.m.235/3'te yer alan ''ancak itiraz alacağın esas ve miktarına taalluk etmeyip yalnız sıraya dahil ise şikayet yoluyla icra mahkemesine arz olunur'' şeklindeki düzenleme karşısında İcra Hukuk Mahkemesinin talebi şikayet olarak değerlendirmek suretiyle bakması gerektiğinden ve mahkememizin işbu talep bakımından görevsiz olduğu ..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 
 ## İstanbul BAM 45. HD 2026/863 K.
@@ -81,6 +83,8 @@ Somut olayda; tedbir talep eden davalı taraf Ezine İcra Müdürlüğünün 202
 Davalının istinaf başvurusunun KABULÜ ile, İSTANBUL ANADOLU .... ASLİYE TİCARET MAHKEMESİ'nin .../09/2021 tarihli ve 2021/..... Esas 2021/.. Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2026/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203628000)
 
 Davacı vekili dava dilekçesinde özetle; ...sermayesinde bulunan %40 hissenin ...'e satışına ilişkin 30/03/1998 tarihli sözleşmeye ek 21/04/1999 tarihli sözleşme uyarınca 30/03/2000 tarihinde ödenmesi gereken toplam 16.643.000,00-USD ana para+faiz tutarındaki ikinci taksit bedelinin alıcı tarafından 03/04/2000 tarihinde, 4 gün gecikmeli olarak ödendiğini, vadesinde ödenmeyen taksit borcu için tahakkuk ettirilen 226.950,00-EUR cezai şart ve 16.811,00-USD gecikme faizinin, müvekkili idarenin 18/04/2000 tarihli yazısı ile alıcı ...'den istenildiğini, ancak ...'in 24/04/2000 tarihli yazısında taksit bedeline ilişkin havalenin 30/03/2000 tarihinde yapıldığını, dolayısıyla herhangi bir gecikmenin olmadığını ileri sürerek bu tutarları ödemediğini, müvekkili idare tarafından ...'e gönderilen 03/05/2000 tarihli yazıda söz konusu tutarların ödenmemesi halinde yasal yollara başvurulacağının bildirildiğini, bu yazıda verilen sürenin sona erdiği 16/05/2000 tarihine kadar yine bir ödeme yapılmadığını, bunun üzerine müvekkili idarenin, toplam 243.761,00-USD alacağının banka tarafından düzenlenen teminat mektubundan tazmini için 02/06/2000 tarihinde bankaya bildirimde bulunulduğunu, ancak banka
 tarafından teminat mektubunun 30/03/2000 tarihinde ödendiği belirtilerek, herhangi bir ödeme yapılamayacağının bildirildiğini, müvekkili idare tarafından bankaya 09/06/2000 tarihinde tekrar yazı yazıldığını, ancak banka tarafından herhangi bir işlem tesis edilmediğini, bunun üzerine davalı banka aleyhine 250.273,00-USD'nin tahsili için ....
@@ -111,6 +115,8 @@ Mahkemece, "... Buna göre, davadaki daimi iş gücü kaybına yönelik maddi ta
 Bu sebeple mahkemece yukarıda belirtildiği şekilde sigorta şirketlerinin sorumlu oldukları miktarların belirtilmemesi sebebiyle infazda tereddüt oluşturacak şekilde hüküm kurulması 6100 sayılı yasanın HMK.nun 297/2. maddesine aykırı olduğundan ilk derece mahkemesinin kararı bu yönüyle de yerinde görülmemiştir.
 
 ## İstanbul BAM 12. HD 2026/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201117400)
 
 GEREKÇE : Dava, sigortalıya ödenen hasar bedelinin rücuen tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. Davacı alacaklı tarafından, davalı borçlu hakkında ... İcra Dairesinin ...Esas sayılı dosyası ile 22.04.2022 tarihinde, davalı aleyhine, tazminat makbuzu ve ibranameye dayanarak, 25.490-Euro asıl alacak üzerinden ilamsız icra takibi başlatılmış, takip talebinde mevcut ise de ödeme emrinde yabancı para alacağının TL karşılığı gösterilmemiştir. 2004 sayılı İİK nın 58/3. maddesinde, alacağın veya istenen teminatın Türk parasıyla tutarı ve faizli alacaklarda faizin miktarı ile işlemeye başladığı gün, alacak veya teminat yabancı para ise alacağın hangi tarihteki kur üzerinden talep edildiği ve faizinin takip talebinde gösterilmesi gerektiği düzenlenmiştir. Aynı durum, İİK.nun 60/1. maddesi gereğince ödeme emri için de söz konusudur. Yabancı para alacağının karşılığı TL nin gerek takip talepnamesinde gerekse ödeme emrinde gösterilmesi yasaca zorunlu kılınmıştır. İtirazın iptali davalarında usulüne uygun bir icra takibinin bulunması dava şartıdır.
 Somut olayda, takip talebinde ve ödeme emrinde yabancı para alacağının Türk Lirası karşılığı gösterilmediğinden "usulüne uygun bir icra takibinin bulunması" şeklindeki dava şartı gerçekleşmemiştir. Takip talebi ve ödeme emrinde bulunması zorunlu olan yabancı para alacağının Türk Lirası karşılığının bulunup bulunmadığının itirazın iptali davasında resen incelenmesi gerekmektedir.İtirazın iptali davası İİK da düzenlenen bir dava türü olduğundan HMK ndaki dava şartları yanında İİK daki özel dava şartları da incelenir. Yargıtay 12 HD tüm kararlarında bu eksikliği süresiz şikayet nedeni saymaktadır. İcra takibinin süresiz şikayet yoluyla iptalinin mümkün olması itirazın iptali davası sonuçlandıktan sonra dahi takibin iptal edilmesi anlamına gelmektedir. Davacı vekili taraflarına süre vererek, şikayet yolu ile ödeme emrinin iptali sağlanarak eksikliğin giderilmesi gerektiğini ileri sürmekte ise de ödeme emrinin şikayet yolu ile iptal edilmesi halinde yeniden ödeme emri tebliğ edileceğinden ,elde ki itirazın iptali davasına devam edilmesine imkan bulunmayacaktır.Ödeme emrinin iptali halinde ; bu kez itirazın iptali davasının konusu kalmayacaktır.
@@ -143,6 +149,8 @@ Davalılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğin
 
 ## Ankara BAM 21. HD 2026/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199617200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... A.Ş.'nin davalı borçlulardan olan 445.621,00 TL alacağını takibe dayanak Beyoğlu 48. Noterliğinin 117762 yevmiye numaralı temlik sözleşmesiyle temlik aldığını, temlik sözleşmesi gereğimce önce ipoteğin para çevrilmesi için takip başlatıldığını, Ankara 4.
 
 …
@@ -156,6 +164,8 @@ Somut olayda, davacı tarafından 2015/18866 Esas sayılı ipoteğin paraya çev
 İcra Müdürlüğünün 2018/21 Esas sayılı dosyasında ilamsız icra takibi başlatılmasında hukuki yarar bulunmadığından davanın usulden reddine karar verilmesi gerekirken ilk derece mahkemesince yazılı şekilde hüküm kurulması usul ve yasaya aykırı olduğundan davalılar vekilinin istinaf itirazları yerinde görülmüştür.
 
 ## Ankara BAM 23. HD 2026/200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196293000)
 
 Davacı vekili özetle: Müvekkili tarafından Ankara 32. İcra Müdürlüğü'nün 2015/3537 sayılı dosyası ile dava dışı ... Yapı A.Ş.'ye (...) karşı kambiyo senedine dayalı icra takibi başlatıldığını ve takibin kesinleştiğini, söz konusu takip dosyası kapsamında borçlu ...'nın dava dışı ...
 
@@ -190,6 +200,8 @@ Davacı müflis şirket vekili tarafından sıra cetvelinde kabul edilen davalı
 Baskı, 2013, Ankara, Sh. 1218, 1306,1329,1355)
 
 ## İstanbul BAM 16. HD 2025/1638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187185200)
 
 G E R E K Ç E : Dava, icra takibinden sonra açılan borçlu olmadığının tespiti davasıdır.Mahkemece davanın hukuki yarar yokluğu nedeniyle usulden reddine karar verilmiş, karara karşı davacılardan ... vekili istinaf yargı yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dosya incelendiğinde; davalı alacaklı vekili tarafından icra dosyasına tüm borçlular hakkında takipten feragat ettiklerine dair dilekçe sunulduğu, cevap dilekçesinde de icra takibinden önce icra takibine konu edilen borcun davalılar tarafından ödendiği beyan edilerek, davanın kabulüne karar verilmesinin talep edildiği anlaşılmıştır.Bir davanın açılması için davacının hukuki yararının mevcut olması dava şartlarından olup, davacıların icra dosyasına konu alacakla ilgili davalı tarafa borçlu olmadıkları ve borcun takipten önce ödendiği alacaklı davalı tarafın da kabulündedir. İcra takibinden bu nedenle feragat edilmiştir.
 Davacıların bu davayı açmaktaki amaçları feragat edilen icra takibine konu alacakla ilgili davacıların malvarlıkları üzerine koyulan hacizlerin kaldırılmasını sağlamak olup, bunun için icra memurluğunun haczin kaldırılmaması işlemine karşı şikayet yoluyla icra hukuk mahkemesinden talepte bulunabilecekleri, işbu borçlu olmadıklarının tespiti davasını açmakta hukuki yararlarının olmadığı, Mahkemece bu nedenle davanın usulden reddine karar vermesinde usule aykırılık bulunmadığı anlaşılmakla, davacı ... vekilinin istinaf talebinin reddine karar verilmiştir.

@@ -45,6 +45,8 @@ Davacı vekili ve Davalı vekilinin ilk derece mahkemesi kararına ilişkin isti
 
 ## Ankara BAM 23. HD 2024/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997886100)
+
 Mahkememizce davacı vekilinin dava dilekçesinde asıl davada davalı kooperatife karşı borçlu olmadığının tespiti talebi olması nedeniyle 18/01/2018 tarihli celse 1 nolu ara kararı ile -Dava dilekçesi incelendiğinde netice ve talep kısmında davacı hakkında verilen ihraç kararının iptaline ve davalı kooperatife borçlu olmadığının tespitine dair talepte bulunulduğu anlaşılmakla davacı vekiline borçlu olmadığının tespitine dair talebinin açıklanması ve bu talebinin menfi tespit davası olarak dava açılıp açılmadığı hususunda beyanlarını sunması için 2 haftalık kesin süre verilmesine karar verilmiş davacı vekili sunmuş olduğu 25/01/2018 tarihli dilekçe ile 49.584,40 TL üzerinden borçlu olmadıklarının tespitini talep ettiklerini bildirmiş buna dair peşin harcı yatırarak sayman mutemedi alındısını dosyaya sunmuştur.
 Kooperatif Kanunu'nun 23. maddesi gereğince üyelerin hak ve borçlarda eşit olması gerektiğinden davacının da diğer üyeler gibi aidat ve varsa gecikme faizi ödemesi gerektiği,ayrıntılı açıklama ve hesaplamaları bilirkişi heyeti ek raporunda da belirtildiği üzere, davacının davalı kooperatife üyeliğinden dolayı dava tarihi itibariyle 53.009,40 TL'si aidat, 67.739,07 TL'si de faizı borcunun bulunduğu, bilirkişilerin bu raporu bilimsel,denetime ve hüküm kurmaya elverişli ve yeterli olduğu, Koopratif Kanunu'nun 35. maddesi gereğince üyeliği devir alan ortağın devredenin tüm borçlarından da sorumlu olmasına rağmen, devir eden ortağın arsa edim borcunu yerine getirmediği, getirmesininde gelinen aşama itibariyle mümkün olmadığı, Kooperatif Kanunu'nun 23. maddesine göre ortakların hak ve vecibelerinde eşit olduğu, yönetim kurulu bu ilkenin dışına çıkmak istediği takdirde, bu hususu genel kurul gündemine alarak genel kurulun açıkça onayını almak zorunda olduğu, aksi halde her üyenin kooperatifin diğer üyeler gibi genel kurullarca belirlenen aidat ve genel yönetim ve alt yapı giderlerinden sorumlu olduğu (Y.11.HD nin 26.06.2006 tarih 2005/7317 E, 2006/7417 K.sayılı ilamı) bilirkişilerce
 hesaplandığı üzere yukarıda belirtilen miktarda aidat ve faiz borcunun bulunduğu anlaşılmıştır. Bu nedenle de davacının asıl davada davalı kooperatife karşı menfi tespit davası bakımından bilirkişi rapor ve ek raporu dikkate alınarak aidat borcunun bulunduğu kanaatine varılmış davacının asıl davada borçlu olmadığnıın tespiti talepli menfi tespit davasının reddine karar verilmiştir.
@@ -69,6 +71,8 @@ Bu itibarla, taraflar arasında görülüp kesinleşen menfi tespit davasının 
 
 ## Ankara BAM 23. HD 2024/237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990539800)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, kooperatife üye olduğu dönemde ... olarak kayıtlı iken eşinden boşandığını ve soyadının değiştiğini, kooperatif kayıtlarında hâlen ... olarak kayıtlı olduğunu, davalı kooperatifin müvekkiline 5.580,00-TL aidat ve 25.924,50-TL gecikme faizi olmak üzere toplam 31.681,00-TL borcunu tebliğ tarihinden itibaren 10 gün içerisinde ödemesi için ihtarname gönderdiğini, müvekkiline gönderilen ihtarnamenin, aidat borcu ve gecikme faizinin ödenmesine dair birinci ihtarname olarak gönderildiğini, ancak bu ihtarnamede müvekkiline 10 günlük süre verildiğini, Kooperatifler Kanunu'nun 27. maddesi ve kooperatif ana sözleşmesinin 14. maddesine aykırı olarak düzenlendiğini, müvekkiline 30 günlük süre tanınması gerektiğini, müvekkilinin aidat borcunu ödemek için davalı kooperatiften hesap ekstresi ve borç dökümü talep ettiğini, cari hesap ekstresinde aidat ana para alacağına aylık %5 gecikme faizi işletildiğini, müvekkilinin talep edilen faiz oranı miktarının fahiş olduğunu ve yasal mevzuat ile belirlenen sınırın çok üzerinde bulunduğunu, yasal mevzuata uygun hesaplanacak faiz borcunu da ödeyeceğini davalı kooperatif yetkililerine
 bildirdiğini, ancak müvekkiline ihtarnamede belirtilen miktarı ödemesi gerektiği, aksi hâlde icra yoluna başvurulacağı ve ortaklıktan çıkarılma işlemi yapılacağının söylendiğini, 5.730,00-TL aidat ana para borcunu 04.05.2018 tarihinde davalı kooperatifin ... şubesinde bulunan hesabına ödediğini, müvekkilinin aidat ana para borcu sebebiyle doğan gecikme faizini de yasal sınırları içerisinde ödemek istediğini, ancak davalı kooperatifin aylık %5 oranında fahiş gecikme faizi talebi sebebiyle ödeme yapamadığını ve huzurdaki davayı açmak zorunda kaldığını belirterek fazlaya ilişkin tüm dava ve talep hakları saklı kalmak kaydıyla müvekkilinin kooperatife 10.000,00-TL borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -85,6 +89,8 @@ Yukarıda belirtilen gerekçelerle; davanın kabulü ile Ankara 21. Noterliğini
 Ankara 3. Asliye Ticaret Mahkemesi'nin 2018/349 E., 2019/575 K. sayılı dava dosyasında verdiği 16.07.2019 tarihli kararına yönelik davalının İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 45. HD 2024/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996802300)
 
 Davacı vekili dava dilekçesinde ve özetle; Alacaklı tarafça müvekkilleri aleyhine 01.12.2007- 01.12.2016 yılları arasındaki kooperatif aidat alacakları için 03.11.2017 tarihinde icra takibi başlatmış olduklarını, iş bu davanın 01.12.2007 - 01.12.2011 tarihleri arasındaki aidat alacağına ilişkin olduğunu, takibin genel haciz yolu ile yapılmış ve takip dayanağı alacakların doğduğu tarihte yürürlükte olan eski Türk Borçlar Kanunu 126/4 ve yürürlükte bulunan Türk Borçlar Kanunu 147. maddesi gereğince talep konusu alacakların 5 yıllık zamanaşımına tabi olduğunu, dava konusu alacakların 5 yıllık zamanaşımına tabi olduğundan 01.01.2012 tarihinden önceki alacakların zaman aşımına uğradığını beyan ederek öncelikle müvekkillerinin zarara uğrama ihtimalinden dolayı dava bedeli yönünden takip dosyasının tedbiren durdurulmasını, Türk Borçlar Kanunu 147. maddesi gereğince zamanaşımına uğramış olan 3.290,00 TL asıl alacak ve 5.007,34 işlemiş faiz yönünden borçlu olmadığının tespitini, asıl alacak miktarı olan 3.290,00 TL yönünden davalı aleyhine %20 kötü niyet tazminatına hükmedilmesini, yargılama masrafları ve vekalet ücretinin karşı tarafa yüklenmesine karar verilmesini talep etmişlerdir.
 
@@ -108,6 +114,8 @@ ile ...'e atfen yer alan imzaların bu şahıslara ait olmadığı belirlenmiş 
 
 ## Ankara BAM 23. HD 2023/1776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953675100)
+
 Davacı, davalı kooperatif tarafından, aleyhine Ankara 23.
 
 …
@@ -120,6 +128,8 @@ Ankara 1. Asliye Ticaret Mahkemesi'nin 2016/923 E., 2019/820 K. sayılı dava do
 
 ## Ankara BAM 23. HD 2023/1701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954845800)
+
 Yapılan yargılama sonucunda toplanan deliller ve alınan bilirkişi raporuna göre, davalı kooperatifin 2013, 2014, 2015 yıllarında kasa ve bankalar hesaplarından çok sayıda ödeme işleminin gerçekleştiği, 2015, 2016, 2017 ve 2018 yıllarında da banka hesabından icra dosyaları ve banka masraf ödemelerinin yapıldığı, kasa hesabından vergi, huzur hakkı ve bir kısım fatura bedellerinin ödendiği, 2019, 2020, 2021, 2022 yıllarında banka hesabında ödeme yapılmadığı ancak kasa hesabından ticaret odası aidatı, vergi, huzur hakkı, bir kısım fatura bedellerinin ödendiği, kooperatifin banka ve kasa hesabından yapılan ödemelere göre borçlunun ödemelerini tatil ettiğine mahkememizce kanaat getirilmediği, bu şekilde İİK 177/2 maddesindeki iflas şartlarının oluşmadığı anlaşılmakla, davanın reddine ..." karar verilmiştir.
 
 …
@@ -128,12 +138,16 @@ HMK m. 353/1,b,1 gereğince; Ankara 2. Asliye Ticaret Mahkemesi'nin 2022/510E., 
 
 ## İstanbul BAM 16. HD 2023/1688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961246900)
+
 GEREKÇE: Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. İlk derece mahkemesi tarafından, "...TTK'nun 4-5 maddelerinde mutlak ve nispi ticari dava sayılmayan eldeki davada; davacının kat malikleri adına ve halef sıfatıyla hareket edip, hizmet satın alan tüketici vasfında olduğu gözetilerek, uyuşmazlık ile ilgili Tüketici Mahkemesinin değerlendirme yapıp karar vermesi gerektiği anlaşılmakla, Mahkememizin görevli olmaması nedeniyle davanın dava şartı yokluğundan reddine, Mahkememizin görevsizliğine." karar verilmiştir. Hüküm davacı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan aynı Kanunun 776 ve devamı maddelerinde “bono ve emre yazılı senetler” hususunda düzenleme sevk etmiş olup, 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngören 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi görevli kılınmıştır. Buna göre mahkemece somut uyuşmazlıkta görevli olduğu gözetilerek, davaya devamla işin esası hakkında değerlendirme yapılması gerekirken yanılgılı değerlendirme ile görevsizlik kararı verilmesi usule aykırı olduğundan, davacı vekilinin istinaf isteminin kabulüne karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KABULÜNE, 2-Bakırköy 2.Asliye Ticaret Mahkemesi'nin 30/03/2023 tarih ve 2022/947 Esas - 2023/272 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/1683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952303300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "...davacı kooperatif alacağının kesin maliyet hesabı sonucu çıkarılan ve ödeme tablosu davalıya tebliğ edilen borç tutarından kaynaklandığı, davalı borçlu tarafından kendisine devredilen taşınmazın m² cinsi büyüklüğü, kesin maliyet bedelinin kooperatif genel kurul kararında alınmış olması, dolayısıyla alacağın belirlenebilir nitelikte olması nedeniyle likit nitelikte alacağa haksız itiraz nedeniyle yasal koşulları oluşan icra inkar tazminatı talebinin kabulüne karar verilmiştir.
 
@@ -142,6 +156,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ: Dairemizce HMK'nın 355. maddesi uyarınca istinaf nedenleriyle ve resen kamu düzeniyle sınırlı olarak istinaf incelemesi yapılmıştır.Asıl dava, kooperatif kesin maliyet alacağından ötürü borçlu olmadığının tespiti istemidir. İşbu davada talep edilen dava değeri 12.554,57 TL'dir. İstinaf edilen asıl dava dosyasında yapılan yargılama sonucu "davanın reddine" karar verilmiştir. Birleşen davada; kooperatif aidat alacağının tahsili istemiyle başlatılan ilamsız icra takibine İİK'nun 67. Maddesi gereğince yapılan itirazın iptali talebine ilişkindir.Dava değeri ve takip miktarı 9.946,12 TL'dir. İstinaf edilen birleşen dava dosyasında yapılan yargılama sonucu "davanın kabulüne" karar verilmiştir.
 
 ## Kayseri BAM 6. HD 2023/1677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952180400)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili kooperatifin, 05.05.2019 tarihli olağan genel kurul toplantısının 8. maddesi gereğince, ortaklar arası eşitlik ilkesi doğrultusunda, her üyenin yaptığı ödemelerin 125.000 TL'ye tamamlanması kararlaştırıldığını, davacının bu ödemeyi yapmaması sonucu, Kayseri Genel İcra Dairesinden ... E. numaralı icra takibi başlatıldığını, davacı tarafça borca itiraz edilmiş ve icra takibi durduğunu, daha sonra Kayseri 1.
 
@@ -157,6 +173,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## Kayseri BAM 6. HD 2023/1499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938969800)
+
 Davalı vekili cevap dilekçesinde özetle; arabuluculuk görüşmesi yapılmaksızın açılan iş bu dava yasaya aykırı olduğunu, müvekkili kooperatifin unvanından anlaşılacağı üzere müvekkili kooperatif toplu konut kooperatifi olup konut imalatlarını etap etap yapmadığını, dolayısıyla davacı tarafından her ne kadar 1103 sayılı Kooperatifler Kanunun Geçici 11.
 
 …
@@ -170,9 +188,13 @@ Maddesine dayanılarak açılmış olması ve yargılama sırasında sözkonusu 
 
 ## Kayseri BAM 6. HD 2023/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938743900)
+
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre "İnceleme, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak Bölge Adliye Mahkemesi kamu düzenine aykırılık gördüğü takdirde bunu resen gözetir" şeklinde düzenleme bulunmaktadır.Dava, kooperatif üyesinin açtığı aidat borcundan kaynaklı menfi tespit talebine ilişkindir.
 
 ## İstanbul BAM 45. HD 2023/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920981300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " kooperatifin ana sözleşmesinde, kooperatifin süresinin 20 yıl olarak belirlendiği, sürenin 25.07.2016 tarihinde dolduğu, ancak davalı kooperatifin nihai amacının henüz gerçekleşmediği, davacının istifa beyanını noter vasıtası ile 16.06.2014 tarihinde davalı kooperatife bildirdiği, KK'nun 13.maddesi gereği istifa beyanının kooperatifin kabulüne bağlı olmadığı, davacının kendisine tahsis edilen taşınmazı üçüncü şahsa sattığı, üçüncü şahsın kooperatifin üyesi olmadığı, ortağın çıkma hakkının kullanılması halinde davacının kooperatiften elde ettiği menfaatleri yani bağımsız bölümü iade etmesi ve hesaplaşması sonucu ortaya çıkan tutarın iadesini kabul ve talep etmesi gerektiği, davacının tapuyu üçüncü şahsa devrettiği için bağımsız bölümü kooperatife devretmesinin mümkün olmadığı, kooperatifin amacına ulaşmadığı ve dağılma sürecinin de söz konusu olmadığı, kooperatifin mali yükümlülüklerinin devam ettiği, davacının çıkma hakkının kabul edilmesi halinde davacının sebepsiz olarak zenginleşeceği ve çıkma hakkının kullanılmasının dürüstlük kuralına aykırı olacağı ve genel kurul kararı ile alınan tüm aidat borçlarından sorumlu olduğu," gerekçesiyle
 davanın reddine karar verilmiştir.
@@ -188,6 +210,8 @@ istinaf dilekçesinde belirtilen sebeplerle bağlı olarak ve kamu düzenine ayk
 …
 
 ## İstanbul BAM 45. HD 2023/970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914798900)
 
 GEREĞİ DÜŞÜNÜLDÜ: Dava, davalı kooperatifçe davacı hakkında 3.900TL aidat borcu ve 3.446,73-TL işlemiş faiz olmak üzere toplam 7.366,73TL nin tahsili için başlatılan icra takibinde borçlu olunmadığının tespiti için açılan menfi tespit davasıdır. Mahkemece davanın kısmen kabulüne karar verilerek 3.466,00 TL işlemiş faiz yönünden borçlu olunmadığının tespitine, fazlaya ilişkin talebin reddine ve kötüniyet tazminatı talebinin reddine karar verilmiştir. Karara karşı davacı vekili, reddedilen kısım yönünden istinaf itirazında bulunmuştur. 6100 sayılı Hukuk Muhakemeleri Kanunun 341/2. maddesinde "Miktar veya değeri üç bin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir.
 Ancak manevi tazminat davalarında verilen kararlara karşı, miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir.", aynı yasanın "Parasal sınırların artırılması" üst başlığı ile Ek Madde 1'de, "(1) 200 üncü, 201 inci, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırlar her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz. (2) 200 üncü ve 201 inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır." hükümleri yer almaktadır. İstinaf incelemesine konu kararın verildiği tarih 24/12/2019 olup mahkemece 3.900TL TL yönünden davanın reddine karar verilmiştir. Kararın verildiği tarih itibariyle istinaf kanun yoluna başvuru için parasal sınır 4.400,00 TL olarak belirlenmiştir.

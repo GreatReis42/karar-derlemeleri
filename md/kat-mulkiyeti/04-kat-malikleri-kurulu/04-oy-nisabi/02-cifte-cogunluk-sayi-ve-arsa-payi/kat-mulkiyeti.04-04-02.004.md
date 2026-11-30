@@ -9,8 +9,8 @@ konu:
   - "B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU)"
 bolum: "04-04-02"
 parca: "4/4"
-sira: "3359-3396"
-karar_sayisi: 38
+sira: "3360-3396"
+karar_sayisi: 37
 onceki: "kat-mulkiyeti.04-04-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1O-Gz70yLzErSGhzH2SV-ESziW1Z6zR1l/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,13 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU)
 
-> Av. Hakan Dimdik, "Kat Mülkiyeti Hukukuna İlişkin Emsal Kararlar" › §4. KAT MALİKLERİ KURULU › IV. OY NİSABI › B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU) · parça 4/4 · sıra 3359-3396. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 18. HD 2011/5980 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800013400)
-
-Karşılık davada 16.03.2008 günlü toplantının ve alınan kararların iptalinin istenmediği, dosyadaki bilgi ve belgelerin incelenmesinden; kat maliklerinin üçte birinin kat maliklerini olağanüstü toplantıya çağırdıkları, kat irtifaklı anataşınmazda 56 bağımsız bölüm, 41 kat maliki bulunduğu ve 16.03.2008 günlü toplantıya katılan 30 kat malikinin oybirliği ile aldığı kararla yönetim kurulu ve denetçinin seçildiği, sitenin yönetimi ile ilgili kararların alındığı, bu toplantıda seçilen yöneticilerin sayı ve arsa payı çoğunluğu ile seçilmiş olduğu anlaşıldığına göre toplantının usulüne uygun yapılmadığı gerekçesiyle bu toplantıda seçilen yöneticilerin siteyi temsile yetkili olmadıklarına ve siteye dışardan yönetici atanmasına karar verilmesi,…
+> Av. Hakan Dimdik, "Kat Mülkiyeti Hukukuna İlişkin Emsal Kararlar" › §4. KAT MALİKLERİ KURULU › IV. OY NİSABI › B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU) · parça 4/4 · sıra 3360-3396. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 18. HD 2011/3350 K.
 

@@ -37,6 +37,8 @@ Bilindiği üzere icra mahkemeleri "dar yetkili" (sadece imza itirazına odaklan
 
 ## Yargıtay HGK 2005/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76952400)
+
 Davalı vekili cevabında davanın reddi gerektiğini savunmuştur.
 
 Mahkemece davanın bir yıllık süre içerisinde açılmadığı gerekçesiyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -168,6 +170,8 @@ Adalet Bakanlığı'nın 6100 sayılı Kanun’un/HMK’nın 363/1 hükmüne day
 
 ## Yargıtay 11. HD 2026/919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208283400)
+
 Davacı vekili dava dilekçesinde; dava dışı...Tarım Ürünleri Tic. Ltd. Şti. ile banka arasında akdedilen genel kredi sözleşmesi uyarınca kullandırılan ticari krediye müvekkili tarafından kefalet sağlandığını, müvekkili ile asıl borçlu şirket ve davalının da arasında bulunduğu diğer kefiller arasında kefalet taahhütnamesi imzalandığını, asıl borçlu şirket tarafından kredi borcunun ödenmemesi ve bankanın talep yazısı üzerine müvekkilinin kefaleti oranında ödeme yaptığını, ödenen bedelin tahsili için başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, %20 oranında icra inkâr tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -200,6 +204,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188871400)
+
 Davacı vekili; müvekkili ile davalı şirket arasında uzun yıllara dayanan vekalet ilişkisinin bulunduğunu, son olarak 12.06.2013 tarihinde bir yıl süreli olarak yenilenen vekaletnamenin herhangi bir kusuru olmaksızın davalı tarafından süre bitiminde yenilenmediği gibi müvekkilinin takip ettiği dosyalara muvafakati alınmaksızın başka avukatın vekil olarak tayin edildiğini, aralarında 10.01.2014 tarihinde bir yıl süreli imzalanan avukatlık hizmet sözleşmesinin de vekaletnamenin yenilenmemesi nedeniyle ifa edilemediğini, gönderilen ihtarnameye rağmen vekalet ücretlerinin ödenmediğini, takip edilen üç adet dosyadan hakedilen vekalet ücretlerinin tahsili amacıyla başlatılan icra takibinin davalının itirazı üzerine durduğunu, avukatlık hizmet sözleşmesinde ücrete ilişkin düzenlemelerin 1136 sayılı Avukatlık Kanunu ve Avukatlık Asgari Ücret Tarifesindeki düzenlemelere aykırı olması nedeniyle geçersiz olduğunu, kaldı ki icra takibine konu edilen dosyaların sözleşmenin imzalanması tarihinden önce üstlenildiğinden sözleşme hükümlerinin uygulanamayacağını ileri sürerek; takibe vaki itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini istemiş, 21.12.2022
 tarihli ıslah dilekçesi ile itirazın iptali davasının alacak davasına dönüştürüldüğü bildirilerek, dava değeri 57.915,59 TL'den 154.169,46 TL'ye artırılmıştır.
 
@@ -216,6 +222,8 @@ Dairece verilen 06.05.2024 tarihli ilamla; davacının itirazın iptali davasın
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184494400)
 
 Davacı vekili asıl davada; taraflar arasında yapı denetim ve hizmet sözleşmesinin yapıldığını, sözleşme uyarınca .. İlçesi Bağlıca Mahallesinde bulunan imarın 467 71... parselini teşkil eden taşınmazın denetlenmesi karşılığında ödeme yapılması hususunda anlaşmaya varıldığını, sözleşmeden doğan edimlerini noksansız yerine getirdiğini, ancak davalılar tarafından ödenmesi gereken alacağın ödenmediğinden davalılar hakkında icra takibine girişildiğini, borçluların takibe itiraz ettiklerini beyanla itirazın iptali ile takibin kaldığı yerden devamına ve %40 tan az olmamak kaydı ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -234,6 +242,8 @@ Mahkeme kararının hüküm fıkrasının 1 numaralı bendinde yer alan "104.897
 
 ## Yargıtay 11. HD 2025/4569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165551900)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... A.Ş. arasında genel kredi sözleşmesi imzalanarak kredi kullandırıldığını, kredi borcunun ödenmemesi üzerine hesabın kat edilerek borçlulara hesap kat ihtarı ve hesap özeti gönderilmesine rağmen borcun ödenmediğini, kredi borcunun ödenmesi amacıyla borçluların keşide ettikleri 10.12.2015 ödeme tarihli 2.750.000,00 USD bedelli ve 10.12.2015 ödeme tarihli 2.000.000,00 USD bedelli senetlerin ödenmemesi nedeniyle davalı borçlular hakkında ihtiyati haciz kararı alınarak takip başlatıldığını, borçlu açısından takibin kesinleştiğini, borçlunun adreslerinde yapılan haciz işlemlerinde haczi kabil malın bulunamadığını, borçlu ... A.Ş. ile davalı ...
 
 …
@@ -249,6 +259,8 @@ Somut dava niteliği itibarıyla itirazın iptali davası olmayıp alacak davas�
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle Bölge Adliye Mahkemesinin ek kararına yönelik davacı vekilinin temyiz itirazının kabulü ile 26.06.2024 tarihli ek kararın BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2025/3515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159352900)
 
 Davacı vekili; müvekkili ile davalıların murisi ... arasında 25.11.2019 tarihli Gayrimenkul Harici Satım ve Zilyetlik Devir Sözleşmesinin akdedildiğini, sözleşme gereği davalıların murisinin ... Merkez Mahallesi 4 ada 1993 parsel üzerindeki işyerlerini toplamda 330.000,00 TL bedelle yine ...
 

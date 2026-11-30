@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/6405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57399000)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü : Alacaklı vekili tarafından bonoya çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine geçildiği, örnek 10 numaralı ödeme emri tebliği üzerine, borçlu vekilinin İİK. nun 168/4.maddesinde öngörülen yasal 5 günlük süre içerisinde icra mahkemesine başvurarak imzaya itiraz ettiği görülmüştür. Borçlu vekilince, Uşak Cumhuriyet Başsavcılığının 2009/2398 soruşturma sayılı dosyası ile alacaklı hakkında sahtecilik suçundan soruşturmanın mevcut olduğu yargılama sırasında bildirildiği, aynı dosyadan düzenlettirilen İzmir Polis Kriminal Laboratuarının 20.07.2009 tarihli raporunun icra mahkemesine sunulduğu tespit edilmiştir.
 Yine, alacaklı hakkında Uşak Ağır Ceza Mahkemesi’nin 2010/177 esas sayılı dosyası ile evrakta sahtecilik suçundan kamu davası açıldığı ve davanın derdest olduğu dosya kapsamından anlaşılmıştır.Takip dayanağı senet hakkında borçlunun, “imza itirazı” ile birlikte veya “sahtelik iddiası ile şikâyette” bulunmasından sonra, alacaklı hakkında suç duyurusunda bulunması nedeniyle sahtecilik suçundan dolayı kamu davası açılmış olması durumunda, bu davanın icra takibine etkisinin ne olacağına ilişkin açık bir yasal düzenleme 2004 sayılı İcra ve iflas Kanunu’nda bulunmamaktadır.Bu nedenle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 317.maddesinin 2.cümlesinden yararlanarak soruna bir çözüm getirmek gerektiği yargısal uygulamada kabul edilmiştir (Hukuk Genel Kurulu’nun 22.01.2003 gün ve 2003/12-3 E.2003/28 K.; 06.02.2008 gün ve 2008/12-77 E. 2008/90 K.sayılı kararları). Nitekim, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 317.maddesinin; “Sahtelik iddiası 308'inci madde ile mevaddı mütaakıbesi ahkamına tevfikan tetkik olunur.
 Sahteliği iddia kılınan senedin ehlihibre marifetiyle tetkik ve tatbikına ve vakayi ve hadisattan haberdar olanların istimaına karar verildiği takdirde bu kabil senedat, neticei hükme kadar bir güna muameleye esas ittihaz kılınmaz.
@@ -32,17 +34,23 @@ O halde, mahkemece yukarıda yapılan açıklamalar doğrultusunda ceza davası 
 
 ## Yargıtay 23. HD 2011/2449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686698500)
+
 İİK'nun 142 nci maddesi uyarınca, sıra cetveline yönelik itirazlar kural olarak genel mahkemelerde ileri sürülebilir; itiraz, sadece sıraya ilişkin ise görev, icra mahkemesinindir. Şikayetçinin, alacağın hiç ya da gösterilen miktarda olmadığı yönünde bir itirazı bulunmadığından, İcra Mahkemesi'nce şikayetin, sadece sıraya yönelik olduğunun kabulü ile işin esasına girilmesi gerekirken, yazılı şekilde hüküm tesisi doğru olmamıştır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2011/1723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56863200)
+
 Şikayetin konusu, ihale sonucu satın alınan malın, yedieminlik ücretinin yatırılmadığından dolayı teslim edilmemesine yönelik olup, ihalenin infazı ile ilgili bu konudaki şikayetleri incelemek icra mahkemesinin görevi dahilindedir. Mahkemece, şikayet konusu işlemin İİK'nun 16/2.maddesi kapsamında, bir hakkın yerine getirilmemesi ile ilgili şikayet olarak incelenmesi gerekirken, genel mahkemelerde dava açılması gerektiğinden bahisle şikayetin reddine dair hüküm tesisi isabetsizdir.
 
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2011/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565042300)
 
 Mahkemece, itirazın alacağın miktarına yönelik olduğu, buna göre İcra ve İflâs Kanunu'nun 142 nci maddesi uyarınca genel mahkemenin görevli olduğu gerekçesiyle şikâyetin reddine karar verilmiş; hüküm, şikâyetçi vekili tarafından temyiz edilmiştir.
 
@@ -52,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenle, kararın hüküm bölümünün birinci pa
 
 ## Yargıtay 23. HD 2011/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565006300)
+
 İcra ve İflâs Kanunu'nun 142 nci maddesine göre sıra cetveline itiraz davaları kural olarak genel mahkemelerde görülür. İtiraz yalnız sıraya ilişkinse görev İcra Mahkemesi'nindir. Somut olayda, davacı, işlemlerin muvazaalı olduğunu davalının alacağının sıra cetvelinde gösterilen tutarda olmadığını ileri sürdüğüne göre, davanın genel mahkemede görülmesi gerekir. Görevsizlik kararı verilmek gerekirken, esasa girilerek yazılı şekilde hüküm oluşturulması bozmayı gerektirmiştir.
 
 …
@@ -60,11 +70,15 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 23. HD 2011/116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565051800)
+
 İcra ve İflas Kanunun 142. maddesine göre sıra cetveline itiraz davaları kural olarak genel mahkemelerde görülür. İtiraz yalnız sıraya ilişkinse görev İcra Mahkemesinindir. (İİK.m.142/son ). Mahkemece alacağın miktarına ilişkin iddianın incelenmesinde İcra Mahkemesinin görevli olmadığı gerekçede belirtildiğine göre, dosyanın tefrik edilerek ayrılan kısım hakkında görevsizlik kararı verilmesi gerekirken yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 
 SONUÇ: Yukarıda 1 nolu bentte gösterilen nedenle şikayetçi vekilinin diğer temyiz itarazlarının REDDİNE, 2 nolu bentte gösterilen nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/12135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816296400)
 
 Sıra cetveline yönelik itirazlar kural olarak genel mahkemelerde görülür; ancak itiraz sadece sıraya yönelikse yargılama görevi İcra Mahkemesi'ndedir (İİK.m.142). somut olayda şikayetçinin iddiası vergi alacağının gösterildiği miktarda olmadığı noktasındadır. Açıklanan durum karşısında İcra Mahkemesi'nce dava dilekçesinin görev yönünden reddine karar verilmek gerekirken, esasa girilerek alacak miktarının düşürülmesine karar verilmesi bozmayı gerektirmiştir.
 
@@ -72,17 +86,23 @@ SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/11204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813521100)
+
 İcra ve İflas Kanunu'nun 235 inci maddesi uyarınca sıra cetveline itirazlar kural olarak genel mahkemelerde görülür. Somut olayda şikayetçinin iddiası şikâyet olunanların bulundukları sıradan çıkartılması (terkini) istemini içerdiğinden, görev genel mahkemelerindir. Bu durumda mahkemece şikâyet dilekçesinin görev yönünden reddiyle, talep halinde dosyanın Nöbetçi Ticaret Mahkemesi’ne gönderilmesine karar verilmek gerekirken, yazılı şekilde hüküm tesisinde isabet görülmemiştir.
 
 SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/10409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814657900)
+
 İcra ve İflas Kanunu'nun 142 nci maddesine göre sıra cetveline yönelik itiraz alacağın esas ve miktarına yönelikse yargılama görevi genel mahkemelere aittir. Şikayetçinin ikinci sıra alacaklısı ...’un takip dosyasındaki bonodaki imzanın müşterek borçluların miras bırakanına ait olmadığına ve üçüncü sıra alacaklısı ...’ın alacağının muvazaalı biçimde oluşturulduğuna yönelik itirazı alacağın esasına ilişkin olup, bu iki davalı hakkındaki şikayetin tefriki ile görevsizlik kararı verilmek gerekirken, esasa girilerek hüküm oluşturulması bozmayı gerektirmiştir.
 
 SONUÇ: Yukarıda 1 sayılı bentte açıklanan nedenle davacı banka vekilinin diğer temyiz itirazlarının REDDİNE, 2 sayılı bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/8309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65414500)
 
 Haciz işlemine dayanak yapılan 4389 Sayılı Kanun'un 15/7-b maddesinde; “...Fon alacaklarından; yönetim ve denetimi Fona geçen ve/veya bankacılık yapma ve mevduat kabul etme izin ve yetkileri ilgili Bakan, Bakanlar Kurulu veya Kurul tarafından kaldırılan bankalar ile tasfiyeye tâbi tutulan veya tasfiye işlemi başlatılan bankaların kaynağını kullanmış olmasından dolayı Fona borçlu olması kaydıyla Fona intikal eden bir bankadan ilk kredinin ve/veya banka kaynağının kullanılmasından sonra, bu bendin birinci cümlesinde belirtilen gerçek ve tüzel kişilerin, edindikleri ve/veya bu suretle üçüncü kişilere edindirdikleri para, her türlü mal, hak ve alacaklarının banka kaynağı kullanılmak suretiyle edinildiği ve/veya edindirildiği kabul edilir ve bu gerçek kişiler ile tüzel kişiler tarafından edinilen para, her türlü mal, hak ve alacaklar hakkında bu fıkra hükümlerini uygulamaya Fon yetkilidir.
 Bu suretle edinildiği ve/veya edindirildiği kabul edilen para, her türlü mal, hak ve alacaklar üzerinde ilk kredinin ve/veya banka kaynağının kullanıldığı tarihten sonra üçüncü kişilereyapılan satış, devir ve temlik, sınırlı aynî hak tesisi gibi işlemler ile üçüncü kişiler lehine tesis edilen aynî ve şahsî tüm haklar Fona karşı hüküm ifade etmez. ...” düzenlemesine yer verilmiştir. Bu maddede yer alan hususlar ancak genel mahkemede açılacak bir davada tartışma konusu yapılabilir. Dar yetkili icra mahkemesince az önce yukarıda sözü edilen Hukuk Genel Kurulu Kararında yer alan ilkeler esas alınarak sonuca gidilmelidirBu açıklamalar ışığında somut olayın incelenmesinde; haciz tarihinde taşınmazın şikayetçi üçüncü kişi adına tapuda kayıtlı bulunduğu görülmekle, borçlunun borcu için haczi mümkün olmayacağından mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşılmakla karar düzeltme isteminin kabulü gerekmiştir.
@@ -93,11 +113,15 @@ Bu suretle edinildiği ve/veya edindirildiği kabul edilen para, her türlü mal
 
 ## Yargıtay 19. HD 2010/4838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814017600)
+
 İcra mahkemeleri icra ve iflas daireleri ile iflas idarelerinin işlemlerini şikâyet yoluyla incelerler. Somut olayda sıra cetveli Tasarruf Mevduatı Sigorta Fonu Tahsilat Dairesi’nce yapıldığından, bunun iptali İcra Mahkemesinin görevi dahilinde değildir. Bu bakımdan karar doğru ise de, idari yargı adli yargıya göre bir başka yargı kolu olup, gönderme kararı değil; dava dilekçesinin yargı yolu nedeniyle reddine karar verilmekle yetinilmesi gerekir. Somut olayda mahkemece karar kesinleştiğinde ve talep halinde dosyanın görevli İzmir İdare Mahkemesi’ne gönderilmesine karar verilmesi doğru değildir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden, sonucu itibariyle yerinde bulunan hükmün Hukuk Usulü Muhakemeleri Kanunu'nun 438/VII nci maddesi uyarında düzeltilerek onanmasına karar verilmelidir.
 
 SONUÇ: Yukarıda açıklanan nedenle yerel mahkeme kararının hüküm fıkrasının (1) numaralı bendinde yer alan “İzmir İdare Mahkemesinin görevli olduğuna, karar kesinleştiğinde ve istenildiğinde dosyanın görevli İzmir İdare Mahkemesi’ne gönderilmesine” sözcüklerinin karardan çıkartılmasına ve sonucu itibariyle doğru bulunan hükmün düzeltilmiş bu haliyle ONANMASINA …
 
 ## Yargıtay 12. HD 2009/22040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68282300)
 
 Öte yandan ipoteğin kaldırılması ancak İİK. nun 153.maddesinde öngörülen şartların gerçekleşmesi halinde icra mahkemesinden istenebilir. Bunun dışındaki nedenlere dayalı olarak ipoteğin geçersiz olduğu gerekçesi ile kaldırılması ancak genel hükümler çerçevesinde talep edilebilir.
 
@@ -109,11 +133,15 @@ SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme karar
 
 ## Yargıtay 12. HD 2009/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65318900)
+
 Talimat icra dairesinin bağlı bulunduğu icra mahkemesinin görevi şikayet üzerine talimat icra dairesinin işlemlerinin kanun ve hadiseye uygun bulunup bulunmadığını denetlemekten ibarettir. Devrek İcra Mahkemesi'nce yetkisizlik kararı verilmesi gerekirken İİK'nun 4.maddesi hükmü gözardı edilerek asıl takibin yapıldığı icra dairelerinin bağlı bulunduğu icra mahkemeleri görevine giren hususlarda icneleme yapılarak yazılı şekilde karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/11760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74004300)
 
 Takip alacaklısı olan A. D.. takip konusu ipoteğin kredi sözleşmesi kefili olup, bu ipoteği İş Bankası’ndan kefili olduğu kredi sözleşmesine konu borcun 63.798,38 YTL’sini ödemek suretiyle noterde düzenlenen 21.12.2005 tarihli temlik sözleşmesi ile devraldığı anlaşılmıştır. İş Bankası kredi alacağına ilişkin olarak kredi borçlularına ve ipotek verene (dolayısı ile A. D..’ye de) 23.11.2005 tarihinde hesap kat ihtarı göndermiş ve hesabın 61.665,12 YTL olduğu ve ödenmesi istendiği belirtilmiştir. Görüldüğü gibi takip alacaklısı ihtardan sonra kendisinin de müteselsilen sorumlu olduğu borca ilişkin ödeme yaparak ipoteği temliken almıştır. İpotek, alacaklının alacağını, bir taşınmazın değeri ve değer parçası ile teminat altına alır. Yalnızca bir kişisel alacağı teminat altına aldığından teminat altına aldığı alacağa bağlı bir haktır. Alacak miktarı azılırsa ipotekli taşınmazın sorumluluğu da azalır. Alacak mevcut değilse tescil edilmiş ipotek alacaklıya herhangi bir güvence sağlamaz. Dolayısı ile rehinli alacaklının rehin hakkını kullanabilmesi için kişisel alacağını ispat etmesi gerekir. Somut olayımızda takip alacaklısı A.
 D.. müteselsil kefili olduğu borcu ödeyerek yani bu borcu ifa ederek borcun teminatı olan ipotek hakkını temlik almıştır. Bu ödediği borç da kendisinin de müteselsil sorumluluğu vardır. Bu sorumluluk miktarı saptanmadan temlik aldığı alacağın tamamı üzerinden takip yapması mümkün değildir. Zira, bu durumda takip alacaklısı sorumlu olduğu müteselsil borçlu konumundan alacaklı konuma geçmiş olmaktadır ve böylece kendisinin sorumlu olduğu borçtan kurtulmuş olmaktadır ki bu yasal olarak mümkün değildir. Alacaklının müteselsil borçlu sıfatı ile sorumlu olduğu miktarın saptanması yargılamayı gerektirir. Bu yargılama dar yetkili icra mahkemesinde yapılamaz. Mahkemece işin halli yargılamayı gerektirdiğinden şikayetin kabulü ile takibin iptaline karar vermek gerekirken aksine düşünce ile şikayetin reddi isabetsizdir.
@@ -121,6 +149,8 @@ D.. müteselsil kefili olduğu borcu ödeyerek yani bu borcu ifa ederek borcun t
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/10141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889161800)
 
 İcra ve İflas Kanunu’nun 142 nci maddesine göre sıra cetveline yönelik itirazlar kural olarak genel mahkemelerde incelenir; itiraz yalnız sıraya ilişkinse görev İcra Mahkemesinindir. Somut olayda davacı şikayet dilekçesinde esasa ilişkin dava açma hakkını saklı tutmuş ve bu yöndeki davasını da genel mahkeme huzuruna götürmüştür. Açıklanan aşamada itirazın yalnızca sıraya yönelik olmadığının kabulü zorunlu olduğu gibi, şikayet yargılamasında Hukuk Usulü Muhakemeleri Kanunu’nun 409 ncu maddesi uygulanmaz.
 
@@ -134,11 +164,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/3776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71700500)
+
 Şikayetçi J. S. H. , Antalya 1, İcra Müdürlüğü'nün 2005/14501. Sayılı dosyası üzerinde yürütülen kambiyo senetlerine mahsus yolla başlatılan takipte, 27.05.2006 tarihli haciz uygulaması yapılırken Türkçe bilen oğlu Z.'ın yardımı ile icra kefili olduğunun, icra kefilliğinin anlam ve sonuçlarını anladığını beyan ederek imzaladığı görülmüştür. Şikayetçi, yeterli Türkçe bilmediğini ileri sürerek icra kefilliği işleminin iptalini istemiş ise de; dar yetkili icra mahkemesinde şikayetçinin bu iddiası dinlenemeyceğinden ve bu isteğin sonuçlandırılması genel yargılamayı gerektirdiğinden mahkemece şikayetin reddine karar vermek gerekirken kabulü isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/15844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75736500)
 
 Mahkemece borçlu H. E.'nün şikayeti üzerine Kadıköy 1.Asliye Ticaret Mahkemesinde açılmış bulunan 2004/117 E. sayılı davanın kesinleşmesine kadar bu takibin tehirine karar verildiği anlaşılmaktadır.
 
@@ -182,6 +216,8 @@ Tüm dosya kapsamı dikkate alınarak, talep eden tarafça ihtiyati haciz talebi
 Usûl ve yasaya uygun İstanbul .... Asliye Ticaret Mahkemesi'nin .../05/2026 tarih ve 2026/... E., 2026/... K. Sayılı ek kararına karşı tarafça yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 8. HD 2026/828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201652700)
 
 Davanın açıldığı İzmir 13.İcra Hukuk Mahkemesince, şikayete konu edilen ihtiyati haciz kararı genel mahkemede görülen dava sırasında ara karar ile verilmiş olup, gerçekte ihtiyati tedbir niteliğinde bir karardır. Borçlu hakkında herhangi bir icra takibi henüz başlatılmamış olup, sadece genel mahkeme yargılaması sırasında verilen ihtiyati tedbir mahiyetindeki ihtiyati haciz kararının infaz edildiği görülmektedir. Bu durumda, ihtiyati haciz kararının infazına ilişkin şikayetleri inceleme görevi, ihtiyati tedbir mahiyetindeki ihtiyati haciz kararını veren İzmir 1. Asliye Ticaret Mahkemesine aittir. Sonuç olarak, ihtiyati haczin ihtiyati tedbir niteliğinde olduğu değerlendirilerek ihtiyati tedbirin infazına ilişkin şikayetlerin de kararı veren mahkemece incelenmesi gerektiği gerekçesiyle mahkememizin görevsizliği nedeniyle davaların usulden reddine, karar kesinleştiğinde iki haftalık süre içerisinde talep edildiğinde dosyanın görevli ve yetkili İzmir 1. Asliye Ticaret Mahkemesine gönderilmesine karar verilmiş, karar 03.03.2026 tarihinde kesinleşmiştir.
 

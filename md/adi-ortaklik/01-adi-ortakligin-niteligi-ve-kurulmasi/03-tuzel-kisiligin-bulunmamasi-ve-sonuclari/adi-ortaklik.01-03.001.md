@@ -213,7 +213,7 @@ Bilindiği üzere, 4721 sayılı Türk Medeni Kanunu'nun (TMK) 701 ila 703 madde
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376058700)
 
-Dairemizin 05.07.2017 günlü geri çevirme kararında adi ortaklığın tüzel kişiliği bulunmadığından her iki ortak adına ayrı ayrı vekâletnamenin temini ile dosyaya eklenmesi istenmiş ise de, sadece Ceyhun Yıldırım'a ait vekâletnamenin ibrazının bulnduğu diğer şirketin davacı vekiline vekâletnamesini ibraz etmediği anlaşılmıştır. Öte yandan geri çevirme kararımızın 2. maddesinde bulunan noksanlıkların tamamlanması istenmiş ise de, eksikliğin geri çevirme kararının tam olarak yerine getirilmediği anlaşıldığından, …
+Dairemizin 05.07.2017 günlü geri çevirme kararında adi ortaklığın tüzel kişiliği bulunmadığından her iki ortak adına ayrı ayrı vekâletnamenin temini ile dosyaya eklenmesi istenmiş ise de, sadece ...'a ait vekâletnamenin ibrazının bulnduğu diğer şirketin davacı vekiline vekâletnamesini ibraz etmediği anlaşılmıştır. Öte yandan geri çevirme kararımızın 2. maddesinde bulunan noksanlıkların tamamlanması istenmiş ise de, eksikliğin geri çevirme kararının tam olarak yerine getirilmediği anlaşıldığından, …
 
 ## Yargıtay 15. HD 2017/1668 K.
 

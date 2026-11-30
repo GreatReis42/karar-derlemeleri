@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/9451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468953700)
+
 Davacılar, müşterek çocukları, davacı ...'ın davalı hastanede diğer davalı Dr. ...'un kontrolünde doğduğunu, hamilelik döneminde tüm kontrol, muayene ve takibinin davalı doktor tarafından diğer davalı hastanede yapıldığını, davalı doktorun yanlış işlemi ve davacı ...'ı normal doğuma almak için ısrarı üzerine normal doğumda davacı çocuk ....ın sinirlerinin zarar gördüğünü, sol kolunda fiziksel sorun oluştuğunu ve işlev kaybı meydana geldiğini, bu durumun davalı doktorun mesleğin gerektirdiği gerekli özen ve ihtimamı göstermemesinden kaynaklandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, ... için 50.000,00 TL maddi, 50.000,00 TL manevi, ... için 50.000,00 TL maddi, 50.000,00 TL manevi, ... için 100.000,00 TL maddi 200.000,00 TL manevi olmak üzere toplam 500.000,00 TL tazminatın davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -36,6 +38,8 @@ O halde mahkemece, doğum öncesindeki muayene ve tedavilere ilişkin tüm bilgi
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/6376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462747600)
 
 Dava, kasten yaralama eylemi nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -55,6 +59,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420997600)
+
 Davalı ... vekili ise cevap dilekçesinde; usul ve zamanaşımı nedeniyle ve davacının yapılan muayenesinde, göz kapağında orta derecede bir levator fonksiyonu kısıtlığının saptandığını, kendisine ameliyat seçenekleri, süreç ve komplikasyonlarla ilgili bilgi verildiğini ve fakat bu sorunun ameliyat sonrası devam edebileceği ve ameliyat sonrası iz kalabileceği konularında uyarıldığını ve ameliyat için rızasının alındığını, davacının uyanık halde iken göz kapağının hareketinin, kontrol edildiğini ve sorunun tespit edilememesi üzerine ameliyata son verildiğini, daha sonra kontrole gelen davacıda sorun saptanmadığı ve şikayetin de belirtilmediğini, herhangi bir tıbbi hata bulanmadığını, davanın esastan reddi gerektiğini savunmuştur.Mahkemece, Adli Tıp Kurumu'ndan alınan 20.05.2015 tarihli rapora dayanılarak davanın reddine karar verilmişse de, yapılan araştırmanın ve alınan Adli Tıp Raporu'nun yeterli olduğundan sözedilemez.
 
 …
@@ -67,6 +73,8 @@ Dr. ... 'nin notu; göz kapağı düşüklüğü ameliyatı hikayesi olan hastan
 Bozma nedenine göre davalı vekilinin temyiz itirazlarının incelenmesine yer olmadığına, SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/12344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387436500)
 
 Davacı, 25.11.2011 tarihinde konuşamama, titreme şikayetleri ve yarı bilinç kaybı haliyle davalı özel hastanenin acil servisine başvurduğunu, hastanede beyin tomografisi çekildiği halde tanı konulamadığını ve ertesi gün, nörolojik bir bulgu tespit edilemediği belirtilip taburcu edildiğini, taburcu edildikten sonra aynı gün ... Üniversitesi Tıp Fakültesi Hastanesine başvurduğunu ve kan pıhtısının beyin damarlarını tıkadığı ve beyin felci geçirmek üzere olduğunun anlaşıldığını ve bu hastanede tedavisinin başlanıp tamamlandığını ileri sürerek, davalı özel hastanenin özen yükümlülüğüne aykırı davranışları ve ihmali nedeniyle uğramış olduğu manevi zararlarına karşılık 20.000,00 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -84,6 +92,8 @@ O halde, Mahkemece; üniversiteden, itirazları karşılayan, konusunda uzman, a
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/9622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377555400)
 
 Davacı, SLE rahatsızlığı olduğu için çocuk sahibi olamadığını, çeşitli hastanelerde tedavi gördüğünü ancak kan değerleri düzelmediği için tüp bebek tedavisine başlanamayacağı, böyle bir süreç sonrası kalınan gebelik ve gerçekleşebilecek doğumun çocukta yada kendisinde ciddi rahatsızlıklara sebebiyet verebileceği, kan değerleri düzeltildikten sonra ancak tüp bebek sahibi olabileceğinin söylendiğini, ...'nde Kadın Hastalıkları uzmanı Opr.
 
@@ -107,6 +117,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2017/7762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363986300)
+
 Davacı vekili; müvekkili ...'in kulaklarındaki şekil görünümünün düzeltilmesi için davalılardan ....d.
 
 …
@@ -129,6 +141,8 @@ SON UÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şe
 
 ## Yargıtay 13. HD 2017/3944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352860900)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -143,6 +157,8 @@ O halde Mahkemece, davacıya uygulanan operasyon ve tedaviler ile sonrasına ili
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/320635900)
 
 Davacı, kalp rahatsızlığı nedeniyle davalı hastanede 06/10/2009 tarihinde anjiyo olduğunu, operasyondan sonra ayağında oluşan sorun nedeniyle normal yürüyemez hale geldiğini, sağ bacağında cansızlık ve şiddetli ağrı hissetmeye başladığını, yapılan tedavilerin sonuç vermediğini, ömrünün geri kalan kısmını bu arıza ile yaşamak durumunda kaldığını, vücut bütünlüğünde noksanlık meydana geldiğini, sakat kaldığını, ev işlerini dahi yapamadığını ileri sürerek fazlaya ilişkin haklarını saklı tutarak 10.000,00TL maddi, 10.000,00TL manevi tazminatın 06/10/2009 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -162,6 +178,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararın
 
 ## Yargıtay 3. HD 2017/2959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321263200)
+
 Davacı, karın bölgesindeki fazla yağların alınması ve bu işlemden sonra oluşacak sarkmalar dolayısıyla karın derisinin gerilmesi için davalı doktora başvurduğunu ve yapılan görüşme sonrasında davalı doktor tarafından davalı şirkete ait hastanede bu tıbbi operasyonun gerçekleştirildiğini, ilk müdahaleden sonra yaralar iyileşmediğinden tekrar aynı doktora başvurduğunu ve ikinci bir operasyon geçirdiğini, ancak bu ikinci müdahaleden sonra yaraların daha da kötü duruma geldiğini, bunun üzerine bir başka doktora başvurduğunu ve onun uyguladığı tedavi sonucu yaralarının kapandığını, ancak önceki operasyonlar nedeni ile karın bölgesinde kalıcı izler oluştuğunu, bu süreçte gerek maddi gerek manevi olarak çok yıprandığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere 13.100 TL maddi, 50.000 TL manevi tazminatın davalıdan tahsilini istemiştir.
 
 Davalılar, davacının karın ve bacak bölgesindeki yağlanma sorunu için hekime başvurduğunu, yapılan görüşmeler sonucu kendisine karın için germe, bacak için yağ aldırma operasyonu önerildiğini, yapılacak işlemlere ilişkin her türlü bilgi verildiğini, işlemin sonuçlarının ve risklerinin anlatıldığını, davacının kabulü üzerine onam formlarının imzalandığını ve planlanan şekilde müdahalenin gerçekleştirildiğini, karın bölgesi operasyonundan sonra davacının gerekli talimatlara uymadığını, kendi kararı ile bir kısım ilaçlar aldığını, bir süre sonra karın bölgesindeki yarada iltihap ve açılma olduğunu, gerekli tüm müdahaleyi tıbbi kurallar içerisinde gerçekleştirdiğini, yaranın kapanmaması üzerine deri ekleme operasyonu yaptığını ancak davacının hastaneden olması gereken süreden çok daha erken ayrıldığını ve gerekli kontrollere gelmediğini, tüm işlemlerin tıbbi kurallar uygun olduğunu, kendilerine izafe edilecek bir kusur bulunmadığını ileri sürerek davanın reddini savunmuşlardır.
@@ -177,6 +195,8 @@ Buna göre mahkemece yapılacak iş, TBK.nun 475. maddesine göre değerlendirme
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2016/9071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217964500)
 
 Davacılar, davacılardan Veli'nin eşi, Cuma ve ...annesi, ... ise kızı olan ...'nün hamile iken takibinin ve sonrasında doğumunun davalı hastanede yapıldığını, doğum sonrasında hayatını kaybettiğini, hamilelik sürecinin normal seyrinde devam ettiğini ve doğum için 19/08/2011 tarihine randevu verildiğini, ancak randevu gününün bir gün öncesinin akşamında müteveffanın sancılarının başladığını, müteveffanın 18/08/2011 günü davalı Dr. ... tarafından sezaryenle doğum için ameliyata alındığını, doktorun ameliyatı yapar yapmaz hastaneyi terk ettiğini, ameliyat sonrası müteveffanın kanamasının durmadığını ve doktorun hemen hastaneden ayrılması nedeniyle müteveffaya bir süre yardımcı sağlık personelinin müdahale ettiğini, kanama durdurulamayınca hemşireler tarafından doktorun arandığını, ancak bir süre doktora ulaşılamadığını, bir saat sonra hastaneye gelen doktorun müteveffayı yeniden ameliyata aldığını, hastanın rahminin alınması gerektiğini bildirilerek davacı ...'den gerekli imzaların alındığını, hastanın 3. kez ameliyata alınarak rahim ameliyatı yapıldığını, kanamanın durmaması nedeniyle hastanın Gaziantep Üniversitesi Tıp Fakültesine sevk edildiğini, davalı Hastane ve doktorun kusurlu
 ve yanlış tedavileri sonucu iç organları parçalanmış olan müteveffanın vefat ettiğini, davalı hastanenin gerekli tıbbi malzemeleri bulundurmaması ve davalı doktorun ise özen borcuna aykırı davranması nedeniyle Selma'nın hayatını kaybettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 2.000,00.-TL maddi 150.000,00.-TL manevi tazminatın davalılardan tahsilini istemiştir.

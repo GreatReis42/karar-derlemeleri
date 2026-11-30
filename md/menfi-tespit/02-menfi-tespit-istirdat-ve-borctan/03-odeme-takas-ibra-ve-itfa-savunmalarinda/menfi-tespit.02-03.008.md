@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205031300)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; tarafların yetkilileri olarak adi yazılı sözleşmede yer alan gerçek kişilere itiraz edilmediğinden davalı tarafın pasif husumet ehliyetine dair itirazlarına itibar edilemeyeceği, ayrıca sözleşmede, devir karşılığında davalı şirket tarafından fatura kesileceğinin kararlaştırıldığı, bu haliyle imalathanedeki makinelerle ile ilgili haciz uygulandığından bahisle zapta karşı davalının sorumlu olduğu ve bu nedenle borçlu bulunulmadığı iddiasıyla sözleşme ile yüklenilen edimin yok sayılamayacağı, devre konu imalathanedeki makinelere haciz konulduğu iddiası gerçek ve sabit olsa dahi bu durum sözleşme ile davacının yükümlendiği edimi, yani faturadan kaynaklı borcunu ortadan kaldırmayacağı, davacı tarafça celbi talep edilen ve kesinleştiği belirtilen icra hukuk mahkemesindeki uyuşmazlığın işbu uyuşmazlığa bir katkısı bulunmadığı, davacının yine kendisinin fotokopisini ibraz ettiği sözleşmede yer alan KDV faturasından kaynaklı borçlu bulunmadığını ispat edemediği gerekçesiyle davanın reddine karar verilmiştir.
 
 ## Adana BAM 9. HD 2026/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199129800)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -67,6 +71,8 @@ Kaldı ki, davacılarca, dava dilekçesinde borcun tamamen ödendiği iddiasınd
 
 ## İstanbul BAM 12. HD 2026/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198637900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece;dava konusu çekin avans olduğuna dair yazılı bir delil bulunmadığı, davacı tarafça, çekin avans olarak verildiği ve malların teslim edilmediğine dair ticari defter kayıtları dışında herhangi bir delil ibraz edilmediği, davacının avans kaydıyla tek taraflı olarak tuttuğu ticari defter kayıtları da tek başına iddiayı ispata yeterli olmadığı,tarafların ticari defterlerinden sadece aralarındaki ticari ilişki kapsamıyla alacaklılık borçluluk durumunun tespit edilebildiği, doğrudan dava konusu çeke açık atıf yapan bir tespitin bulunmadığı gerekçesiyle, davanın reddine, İİK 72/4 maddesi uyarınca takip durdurulup davalı alacaklının alacağına ulaşması bu suretle geciktiğinden davalının %20 oranda tazminata karar verilmiştir.
 
 …
@@ -74,6 +80,8 @@ Kaldı ki, davacılarca, dava dilekçesinde borcun tamamen ödendiği iddiasınd
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206946400)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında teleskopik direğe yönelik ticari ilişki bulunduğunu, bu kapsamda 19/06/2012 tarih ve 315278 seri A sıra numaralı sevk irsaliyesi ve 19/06/2012 tarihli ve 641272 seri A sıra numaralı fatura ile ilk alışverişin gerçekleştiğini ve malların ...'e teslim edildiğini, bedelinin ise tahsilat/tediye makbuzuna konu 30.975,00 TL tutarlı 19/09/2012 keşide tarihli çek ile ödendiğini, müvekkil şirket ile davalı şirket arasında teleskopik direğe yönelik ikinci ticari alışverişte davacı şirket temsilcisi ... ile davalı şirket temsilcisi ... arasında 10.000 adet teleskopik direk siparişi konusunda anlaşmaya varıldığını, bu kapsamda 100.000,00 TL (+18.000,00 TL KDV = 118.000,00TL) değerinde 2.500 adet teleskopik direk için 19/09/2012 tarihli ve 641335 seri A sıra numaralı fatura düzenlendiğini, bahsi geçen 2.500 adet direğin 18/09/2012 tarihinde şirket yetkilisi ...'a 315280 seri A sıra numaralı sevk irsaliyesi ile teslim edildiğini, taraflar arasındaki anlaşma gereğince müvekkil şirketçe teslim alınan üç (3) adet çek ödenince malların peyder pey teslim edileceğinin kararlaştırıldığını, ancak ...'ın tüm malların hemen teslim edilmesini
 istediğini, bu nedenle müvekkil şirketçe kalan siparişlerin iptal edildiğini, davalı şirketin, müekkil şirkete verdiği üç (3) adet çekin karşılıksız kaldığını ve çekler hakkında iptal kararı verildiğini, söz konusu malların teslimine dair düzenlenen sevk irsaliyesinde ...'ın ıslak imzasının bulunduğunu, müvekkil şirketçe malların teslim edilmesine karşın davalı şirketçe faturada yazılı borcun ödenmediğini, bunun üzerine fatura alacağının tahsili için davalı borçlu hakkında Ankara 7.
@@ -88,6 +96,8 @@ Ankara 11. Asliye Ticaret Mahkemesi'nin 2014/391 Esas sayılı dosyasının ince
 
 ## Kayseri BAM 6. HD 2026/458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195499500)
+
 Yukarıda yapılan genel açıklamalar, yasa maddeleri, dava dilekçesi ve ekinde sunulan deliller birlikte değerlendirildiğinde dava dilekçesi ve ekinde sunulan belgelerin uyuşmazlığın esası yönünden yaklaşık ölçüde de olsa ispata elverişli olmadığı, dava dosyasının dosyasının incelenmesinde tedbir konulmasına dair yeterli delilin bulunmadığı, çekin ödenmemesi için ödeme yasağı konulması ve bu çek ile ilgili icra takibi başlatılması halinde takiplerin durdurulması yönünde ihtiyati tedbir kararı için yasaca aranan koşullarının mevcut bulunmadığı davacı vekilinin dava dilekçesinde ileri sürdüğü iddiaların yargılamayı gerektirdiği ve bu nedenlerle ihtiyati tedbir talebinin reddine karar verilmesi gerektiği kanaati hasıl olmuştur.
 
 …
@@ -95,6 +105,8 @@ Yukarıda yapılan genel açıklamalar, yasa maddeleri, dava dilekçesi ve ekind
 Kayseri 1. Asliye Ticaret mahkemesi'nin 2026/66 Esas sayılı, 21/01/2026 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle davacı vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199969600)
 
 Davacı vekili dava dilekçesinde özetle;müvekkilinin madeni yağ satışı işi ile iştigal eden firma olduğunu, müvekkili firmanın davalıya bir kısım madeni yağ satışı yaptığını, toplam olarak 12.190,87 TL bedelli madeni yağ satışı yapıldığını, davalıya faturasını kestiğini ve malları teslim ettiğini, müvekkili ile davalı uzun zamandır çalıştığını, davalının almış olduğu ürünlerin bedelini tüm sözlü uyarılara rağmen ödemediğini, borcunu ödemeyen davalıya karşı ... İcra müd. ... E.
 
@@ -117,6 +129,8 @@ birlikte nakden ödemeye dair karşı tarafın ya da onun yetkili temsilcisinin 
 
 ## Diyarbakır BAM 11. HD 2026/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202533600)
+
 Davalı taraf davaya cevap vermemiştir.
 
 …
@@ -128,6 +142,8 @@ Bu halde Mahkemece davacının, davalı tarafından üstlenilen edimlerin yerine
 1-) Davalı vekilinin istinaf isteminin KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2026/333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193391100)
 
 Menfi tespit davalarında alacağın varlığını ve hukuki sebebini ispat yükü alacaklıya aittir. Davalı; 18.000,00 EUR’un ne zaman, hangi kaynakla, hangi ödeme aracıyla ve hangi hukuki ilişkiye dayanarak verildiğini somut, denetlenebilir ve inandırıcı delillerle ispatlamak zorundadır. Aksi hâlde, sırf senedin varlığına dayanılarak müvekkilin borçlu sayılması mümkün değildir.
 
@@ -149,6 +165,8 @@ Ticari defterleri delil olarak gösteren tarafın ticari defterleri usulüne uyg
 
 ## Adana BAM 9. HD 2026/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197238500)
+
 Davacı vekili asıl dava dilekçesinde özetle, taraflar arasında tarla kiralama konusunda 570.000,00.TL'ye anlaşma sağlandığı, davacının bir kısım nakit ödemeler yaptığını, davalı tarafından tarladaki biberlere ilaç verilmediği için davacının zararının olduğu, davacı tarafından dava konusu çek davalıya ciro edilmesine rağmen teslim edilmediğini, kaybolduğu için İzmir 1. Asliye Ticaret Mahkemesi'nin 2020/... Esas sayılı dosyası ile çekin zayi davası açıldığı, ...
 
 …
@@ -157,6 +175,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 Karar sayılı kararı), eldeki dava dosyasında davalı çek hamilinin çeki iktisabında kötü niyetli olduğunun ya da ağır kusurlu olduğunun davacı tarafça ispatlanamadığı, aralarındaki temel ilişkiye dair menfi tespit talebinde ise delillerin ibraz edilmediği, temel ilişkinin detaylarının anlatılmadığı, davanın ispat edilemediği, kaldı ki birleşen dosyanın davacısı ile davalısı arasında herhangi bir temel ilişki olmadığı, bu sebeple asıl ve birleşen davanın reddine dair ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2026/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202689200)
 
 …
 
@@ -190,6 +210,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 44. HD 2026/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197138400)
+
 Somut olayda, dava konusunun menfi tespit davası olduğu, mahkemece taraflara ticari defter ve belgelerinin ibraz edilmesine ilişkin oluşturulan ara kararın davalıya tebliğ edildiği ve davalı tarafından davacıdan takibe konu olan alacağının olduğunu ispat edemediği gerekçesi ile davanın kabulüne karar verilmiş ise de, davacı adına duruşma gününün usulüne uygun tebliğ edildiği, Mahkemece 14/02/2023 tarihli (1) nolu ara kararı ile bilirkişiye yerinde inceleme yetkisi verildiği, ve (3) nolu ara kararı ile taraflara ticari defter ve belgelerinin ibrazı için kesin mehil verildiği, davacı tarafa ihtaratın yapıldığı, davalı tarafa ara kararının tebliğine karar verildiği, davalı tarafa yapılan tebligatın Tebligat Kanununu ve Tebligatın Uygulanmasına Dair Yönetmeliğe göre usulüne uygun olmadığı, bu nedenle kesin mehilin sonuçlarını doğurmayacağından davalıya savunma hakkı ve ispat etme hakkı tanınarak sonucuna göre hüküm kurulması gerekir iken anılan gerekçe ile davanın kabulüne dair verilen karar yerinde değildir.Tüm bu nedenlerle davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına dosyanın esastan incelenmesi için
 ait olduğu mahkemeye iadesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -198,6 +220,8 @@ ait olduğu mahkemeye iadesine karar verilmesi gerektiği kanaat ve sonucuna var
 İstanbul 10. Asliye Ticaret Mahkemesi'nin 11/04/2023 tarih, 2022/535 E. 2023/239 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193612400)
 
 MAHKEME KARARI:Bakırköy 6.Asliye Ticaret Mahkemesi .../03/2024 tarihli 2022/....E. - 2024/. K. sayılı kararıyla; "...Tüm dosya kapsamı birlikte değerlendirildiğinde davacı vekili dava dilekçesinde Bakırköy .... İcra Müdürlüğünün ... Esas sayılı dosyasıyla başlatılan takip yönünden de davacının borçlu olmadığı beyan edildiği ancak Bakırköy ..İcra Müdürlüğünün ... Esas sayılı takip dosyasındaki asıl ve işlemiş faiz miktarı ile dava dilekçesinde değeri belirttiği ve buna ilişkin olarak da icra müdürlüğü dosyasından ihtiyati tedbir talep ettiği ve icra müdürlüğüne müzekkere yazıldığı anlaşılmakla menfi tespit talebinin Bakırköy ..İcra Müdürlüğünün ... Esas sayılı dosyası yönünden olduğu anlaşılmıştır. Her ne kadar davacı vekili çek bedellerinin ödendiği ve çeklerler davacı tarafından bankaya iade edildiği beyan edilmekte ise de davalı vekili tarafından dosyaya sunulan ..08.2019 tarihli belge ile davacının eşinin kardeşi...' ye teslim edildiği...
 Bankasından gelen ....11.2023 tarihli yazı cevabı ile ...,..., . seri numaralı çeklerin düzeltme hakkı kullanım işlemi takas dışında borçlu ile alacaklı arasında anlaşarak gerçekleştirilmekte olduğu ödeme belgelerinin bankada mevcut olmadığı ... seri numaralı çekin ise çek aslı bankaya ibraz edilmekle iptal edildiğinin belirtildiği alınan bilirkişi raporuna itibar edilmeyerek, dosyadaki deliller ile davalı tarafa ödeme yapıldığı ispat edilemediği-nden davacının davasının reddine karar vermek gerekmiştir. Bakırköy .... İcra müdürlüğünün ... Esas sayılı takip dosyasında takibin durdurulması sebebiyle istenen asıl alacak miktarı üzerinden %20 kötü niyet tazminatının davacıdan alınarak davalıya verilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
@@ -209,6 +233,8 @@ Bankasından gelen ....11.2023 tarihli yazı cevabı ile ...,..., . seri numaral
 …
 
 ## İstanbul BAM 16. HD 2026/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193596800)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ile müvekkili davalı arasında düzenlenen senetlerin "sebepten mücerret" kambiyo senetleri olup teminat senedi niteliğinde olmadığını, teminat senedinin unsurlarını taşımadığını, davacı tarafın dava dilekçesinde belirttiği vakıa ve haricen ödeme iddialarının kabul anlamına gelmemek kaydıyla takip konusu senetlerle bir ilgisinin bulunmadığını, iddia edildiği üzere müvekkiline işbu senet borçlarına dair haricen herhangi bir ödeme yapılmadığını, davacı tarafından da işbu dava açılmadan önce icra dosyasına tüm dosya borcunun yatırıldığını, ancak sonrasında kötü niyetli olarak işbu davanın ikame edildiğini savunarak davanın reddine, işbu davanın açılmasında ve borcun ödenmemesinden tamamen kötüniyetli olan davacının İİK md 72/4 uyarınca alacağın %20'sinden az olmamak üzere kötüniyet tazminatına hükmolunmasına karar verilmesini istemiştir …
 

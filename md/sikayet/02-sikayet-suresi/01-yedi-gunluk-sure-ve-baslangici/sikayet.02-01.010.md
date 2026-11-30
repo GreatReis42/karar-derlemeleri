@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/6888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57843700)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :Şikayetçi vekili tarafından, 19/04/2010 tarihinde temyiz harcı yatırılmak suretiyle, süre tutum dilekçesi sunulduğu mahkemece daha sonra gerekçeli kararın şikayetçi vekiline tebliğe çıkarıldığı, tebliğ zarfı üzerinde, temyiz için gerekli posta masrafının, tebliğden itibaren yedi gün içinde yatırılması, aksi takdirde temyizden vazgeçilmiş sayılacağına ilişkin ihtar şerhinin yazıldığı süresinde gerekli giderler verilmediğinden bahisle 19.07.2010 tarihinde temyiz talebinden vazgeçilmiş sayılmasına karar verildiği, HUMK.’un 434. maddesi gereğince verilen bu kararın, şikayetçi vekilince temyiz edildiği görülmüştür Konuya ilişkin 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434.maddesinin 2.cümlesinde;
 “temyiz dilekçesi verilirken, temyiz harç ve giderlerinin eksik ödendiğinin sonradan anlaşılması halinde, kararı vermiş olan hâkim tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir.” hükmü yer almaktadır.Bu açık ifadeden de anlaşılacağı üzere hakim tarafından “temyiz harç ve giderlerinin tamamlanması için yedi günlük kesin süre” verilmesi ve ayrıca yazılı olarak “aksi halde temyizden vazgeçmiş sayılacağı hususu” nun bildirilmesi gerekmektedir. Şayet, bu süre, yasada belirtilen usule uyulmadan ve yazılıp altı hakimce imzalanmadan verilmiş; eş söyleyişle, hakim tarafından usulünce verilmemişse, bu durumda geçerli bir bildirimin yapıldığından söz edilemez. Mahkeme yazı işleri müdürünün veya kaleminin, temyiz harcı veya giderini tamamlaması için temyiz edene süre vermesi usule aykırı olup, mahkeme yazı işleri müdürünün veya kaleminin vermiş olduğu süre üzerine temyiz harcını veya giderini ödememiş olan taraf, temyiz talebinden vazgeçmiş sayılamaz. Nitekim, Hukuk Genel Kurulu’nun 26/06/1968 gün ve 1968/9-483 esas 1968/476 karar sayılı kararında da bu husus açıkça ifade edilmiştir.
 Yargıtay’ın kararlılık kazanmış uygulamasına göre, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesi çerçevesinde hakim kararı ile eksik harç ve giderlerin tamamlanması istemiyle, ayrıca bir muhtıra düzenlenmeli ve bu muhtırada, yapılması gereken işlemin ne olduğu açıkça ve ilgili tarafın yanılmasına neden olmayacak biçimde gösterilmeli; buna yönelik olarak da ikmal edilecek harç ya da giderin miktarı ve yatırılma mercii ve süresi, bunun yapılmamasının sonuçları net biçimde açıklanmalıdır. Bu husus Yargıtay Hukuk Genel Kurulu’nun 01/10/1969 gün ve 1969/2-417-719 sayılı kararında açıkça vurgulanmış; daha sonra verilen kararlarda da bu uygulama kararlılıkla sürdürülmüştür (Hukuk Genel Kurulunun 19/02/1997 gün ve 1996/2-897 E.- 1997/86 K.; 13/04/2005 gün ve 2005/12-237 E.-248 K.; 30/11/2005 gün ve 2005/5-634 E. - 2005/680 K.; 09/05/2007 gün ve 2007/12-178 E.-249 K. sayılı Kararları). Nitekim doktrinde de aynı görüş benimsenmiştir(Prof. Dr. Baki Kuru, Hukuk Muhakemeleri Usulü, 6.Bası, Cilt 5, Sayfa 4587 vd.).
@@ -34,11 +36,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2010/27266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69692700)
+
 Şikayete konu işlemi öğrenme tarihi 17/04/2010 olup, bu tarihten itibaren işleyecek yasal yedi günlük sürenin son günü olan 24/04/2010 tarihi tatil gününe rastladığından süre, tatil bitimini takip eden ilk iş günü olan 26/04/2010 tarihi mesai bitimine kadar uzayacaktır. Bu nedenle alacaklı vekilinin yasal yedi günlük sürede 26/04/2010 tarihinde yaptığı şikayetin süre aşımından reddi de doğru değildir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/15818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65180800)
 
 Şikayetçi kendisine gönderilen haciz ihbarnamesine ilişkin olarak icra müdürlüğüne 29.09.2009 tarihinde itiraz dilekçesi verdiği görülmüştür. Anılan şikayetçi şirket, bilahare icra mahkemesine 14.10.2009 tarihinde başvurarak kendisine gönderilen birinci ve ikinci haciz ihbarnamalerinin, usulüne uygun tebliğ edilmediğini ileri sürmüştür. Usulsüz tebligata ilişkin şikayetler işlemin ögrenildiği tarihten itibaren yasal 7 günlük sürede yapılması gerekir. Şikayetçi dosyada 29.09.2009 tarihinde kendisine gönderilen haciz ihbarnamesine itirazda bulunarak, hakkında yapılan işlemi bu tarih itibariyle öğrenmiş olmakla, icra mahkemesine başvurusu yasal 7 günlük süreden sonra yapıldığından , istemin süre aşımı nedeniyle reddine karar vermek gerekirken, işin esası incelenerek sonuca gidilmesi doğru değil ise de, sonuç itibariyle istem red edildiğinden sonuç itibariyle doğru kararın onanması gerekmiştir.
 
@@ -86,6 +92,8 @@ Davalı ...'in istinaf başvurusunun KABULÜ ile İstanbul ..... Asliye Ticaret 
 
 ## İstanbul BAM 17. HD 2026/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198435900)
+
 Davalılar tarafından cevap dilekçesi sunulmamıştır.
 
 …
@@ -106,6 +114,8 @@ Açıklanan nedenlerle; ilk derece mahkemesi ek kararı usul ve yasaya uygun old
 
 ## İzmir BAM 11. HD 2026/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194460900)
+
 Somut olayda, dava dışı .... ile temlik eden .... arasında 04/05/2004 tarihli Genel Kredi Sözleşmesinin imzalandığı ve kredi asıl muhatabında söz konusu sözleşme kapsamında bankadan taksitli ticari kredi kullanıldığı, davacı yanın söz konusu sözleşeme 5.000,00 TL bedel üzerinden müteselsil kefil olduğu, borcun ödenmemesi üzerine kredi hesabı kat edilerek kredi ve mevduat hesabı alacağı temelinde alınan ihtiyati haciz kararı kapsamında asıl borçlu ile davacının da içinde bulunduğu şekilde diğer müteselsil kefiller aleyhine İzmir 7. İcra Müdürlüğünün 2012/6168 esas sayılı dosyası üzeriden ilamsız takip başlatıldığı, takip dayanağının "15/05/2012 tarihli taksitli kredi ve mevduat hesabı olarak" belirtildiği, söz konusu icra dosyasının davalı yana temlik edildiği, davacı yanca icra dosyasına .... aracılığı ile 31/07/2015 tarihinde 18.100,00 TL para gönderildiği, davacı yanca İzmir 6.
 İcra Hukuk Mahkemesinin 2015/59 esas sayılı dosyası üzerinden ödeme emrine yapılan itirazın tebliğinden itibaren 7 günlük süre içinde iptal/kaldırma talep edilmediğinden haciz kaldırma ve ödenen tutarın iadesine yönelik talebin reddine ilişkin kararın şikayetinin yapıldığı, adı geçen mahkemece 2015/141 Karar sayılı ilam ile talebin reddine karar verilmiş ise de Yargıtayca hükmün incelenmesinde şikayetin kabulü gerekirken reddinin yerinde olmadığı belirtilerek hükmün bozulmasına karar verilmesi üzerine davacı yanca ödenen tutarın ödeme tarihinden itibaren iadesine yönelik iş bu istirdat davası açıldığı, kaldırma ilamı öncesi yukarıdaki şekilde davanın kısmen kabulü yönünde verilen kararın davalı yanca istinaf edilmesi üzerine İDM'ce istinaf ilamında belirtilen belgelerin dosyaya ibrazı için verilen süreler neticesi elde edilen delil durumu karşısında önceki verilen hüküm benimsenerek davanın reddine yönelik verilen kararın bu sefer davacı yanca istinaf edildiği anlaşılmıştır.
 
@@ -114,6 +124,8 @@ Somut olayda, dava dışı .... ile temlik eden .... arasında 04/05/2004 tarihl
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2026/200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196293000)
 
 Davacı vekili özetle: Müvekkili tarafından Ankara 32. İcra Müdürlüğü'nün 2015/3537 sayılı dosyası ile dava dışı ... Yapı A.Ş.'ye (...) karşı kambiyo senedine dayalı icra takibi başlatıldığını ve takibin kesinleştiğini, söz konusu takip dosyası kapsamında borçlu ...'nın dava dışı ...
 
@@ -140,6 +152,8 @@ Baskı, 2013, Ankara, Sh. 1218, 1306,1329,1355)
 
 ## Kayseri BAM 6. HD 2025/1502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167434600)
+
 Takip talebinde bulunan alacaklı yapmış olduğu takibin içeriğini ve alacağın kaynağını usulüne uygun olarak belirtmelidir. Başka bir deyişle alacaklı yapmış olduğu takip talebini kontrol yükümlülüğü altındadır. Genel haciz yoluyla yapılan ilamsız icra takibinde alacaklı alacağını bir belgeye bağlamak zorunda olmadığı ve icra dairesinin şeklî inceleme yapmak zorunda olduğu unutulmamalıdır. Kanun bu sıkı şekil şartları nedeniyle; icra ve iflas dairelerinin yaptığı işlemlerin Kanun’a ya da olaya uygun olmaması durumunda icra mahkemelerine yedi gün içinde şikâyet yoluna başvurulabileceğini düzenlemiş ve bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikâyet olunabilineceğini belirtmiştir. Zira İİK’nin 61. Maddesine göre gönderilen ödeme emrinin kendisinden beklenen sonuçları doğurması, ödeme emrinin borçluya tebliğ edilmesi ile mümkündür. Bu tebliğden sonra borçlu süresinde takibe itiraz ettiğinde itiraz ile kendiliğinden duran takibe devam edilebilmesi için alacaklının ya itirazın kaldırılması ya da itirazın iptali yoluna başvurması gerekir. (Yargıtay Hukuk Genel Kurulu 17.06.2021 tarih ve 2017/1299 E. 2021/779 K. )
 
 …
@@ -147,6 +161,8 @@ Takip talebinde bulunan alacaklı yapmış olduğu takibin içeriğini ve alaca�
 Kayseri 1.Asliye Ticaret Mahkemesi'nin 2025/355 Esas sayılı, 26/05/2025 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle itiraz eden karşı taraf davalı ... LTD. ŞTİ vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158558400)
 
 Davalı vekili cevap dilekçesi ile; davacı ile yapılan canlı hayvan alım satımına ilişkin müvekkili şirketin davacı şirkete karşı herhangi bir borcunun bulunmadığını, davacı şirket tarafından gönderilen canlı hayvanlara ilişkin alım bedelinin şirkete ödenmiş olduğunu, ödemelerin müvekkili şirketin ... Bankası ...
 
@@ -164,6 +180,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 
 ## İstanbul BAM 45. HD 2025/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183257700)
+
 Davalı şirkete tebligat yapılmış olup cevap dilekçesi sunulmamıştır.
 
 …
@@ -177,6 +195,8 @@ Mahkemece, kaldırma kararı uyarınca bilirkişiden rapor alınmış ve duruşm
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 3. Asliye Ticaret Mahkemesi'nin 2025/54 E. 2025/525 K. Sayılı 19/06/2025 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126883000)
 
 Davacı vekili dava dilekçesinde özetle; alacaklı tarafın 09/04/2014 tarihli faturaya istinaden iddia ettiği kanuni rehin hakkı alacağın doğduğu tarihten itibaren 1 yıllık hak düşürücü süre geçmiş olduğunu ve rehin hakkı ortadan kalkmış olduğundan bu faturaya dayanarak rehin takibi yapılmasının mümkün olmadığını, İskenderun İcra Dairesi’nin sehven icra takibini kabul etmiş olması alacaklı tarafa yasanın vermediği bir hakkı vermeyeceğini, iş bu nedenle ... A.Ş’nin sıra cetvelinde yer almasının hukuken mümkün olmadığını, ... A.
 
@@ -198,6 +218,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Erzurum BAM 3. HD 2023/2053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974572200)
+
 Davalılar vekili cevap dilekçesinde özetle; davacı müvekkiller aleyhine Erzurum .... İcra Müdürlüğü'nün 2019/...
 
 …
@@ -210,6 +232,8 @@ Bu nedenle davacının bu davalı borçlu yönünden itirazın iptaline karar ve
 Davacı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemesi'nin 20/09/2021 tarih ve 2020/172 Esas, 2021/318 Karar sayılı kararının, HMK’nın 355, 353/(1)- a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872911500)
 
 Davacı yan genel kredi sözleşmesinden kaynaklanan alacağı bulunduğunu, alacağın tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini iddia etmiş, mahkemece yapılan yargılama sonunda bilirkişi raporu hükme esas alınmak suretiyle yukarıda özetlendiği şekilde davanın kısmen kabulüne karar verilmiştir.
 
@@ -225,6 +249,8 @@ Bu durumda yukarıda açıklanan nedenlerle davacı vekilinin istinaf sebeplerin
 
 ## İzmir BAM 17. HD 2023/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851638300)
+
 "Dava; bankacılık sözleşmesinden kaynaklı istirdat istemine ilişkin olduğu, yapılan yargılama, toplanan kanıtlar ve tüm dosya kapsamından anlaşılacağı üzere, davalı banka ile, dava dışı asıl borçlu ... Şti ne 23/01/2012 düzenleme tarihli limit artışları ile toplam 300.000,00-TL limitli, "Genel Nakdi Ve Gayrinakdi Kredi Sözleşmesi" imzalandığı, davacının da sözleşmenin tamamına müşterek borçlu ve müteselsil kefil sıfatı ile imzaladığı, sözleşmeye istinaden dava dışı asıl borçlu şirkete taksitli ticari kredi, BCH Kredisi, KMH kredileri kullandırıldığı, bireysel kredi kartı tahsis edilerek asıl borçlunun kullanımına açıldığı, davacının 300.000,00-TL limitli müşterek borçlu ve müteselsil kefaleti dışında, kredilerin teminatına dava dışı ... ile maliki bulundukları taşınmazlar üzerine asıl borçlu şirketin borçlarını teminen banka lehine toplam 370.000,00-TL bedel ile ipotek verildiği, davalı bankanın ödenmeyen kredi borçlarından dolayı ipotek akitlerine dayalı olarak, İzmir 28.
 İcra Müdürlüğü'nün 2013/10386 Esas sayılı, 2013/10387 Esas sayılı ve 2013/10388 Esas sayılı takip dosyalarında, dava dışı asıl borçlu şirket ile .... ve davacı aleyhine ipoteğin paraya çevrilmesi yolu ile icra takibi yapıldığı, ipotekli taşınmazların satışlarından dolayı iş bu takibe konu ipotekli taşınmazların toplam 285.500,00-TL bedel ile alacağına mahsuben alacaklı bankaya ihale edildiği, iş bu tahsilatlar dışında davacı adına ... tarafından, davalı bankaya şirket borçlarından dolayı 91.400,00-TL ödeme yapıldığı, her ne kadar davacı tarafça yapılan iş bu ödeme miktarlarının kefalet limitini aştığı iddia edilmiş ise de, davacının 300.000,00-TL kefalet limitli, kefaleti dışında, ipotek akitleri ile dava dışı borçlu şirket lehine 370.000,00-TL bedel ile ipotek verdiği, davacı bankanın aynı alacak için verilen farklı teminatlar bulunması halinde, alacağını karşılamak maksadıyla farklı teminatlara başvurma hakkı bulunduğu, ipotek akitleri ile teminat altına alınıp tahsil edilen miktarın kefalet limitinden mahsup edilemeyeceği, iş bu nedenle gerek kefalet limiti ve gerekse de ipotek limitini aşar şekilde aşan miktarda, davacıdan istirdadı gereken tahsilat yapılmadığı, yine davacı
 tarafça alacak miktarının tespitinde esas alınan faiz oranlarının fahiş olduğu iddia edilmiş ise de, akdi faiz oranlarının TCMB tebliğlerine aykırı olmadığı, davacının ipotekli taşınmazların her biri için ayrı ayrı takip yapması ve bu suretle takip giderlerinde artışa sebebiyet verildiği iddiasının şikayet olarak icra mahkemesine öğrenme tarihi itibarı ile 7 günlük süre içerisinde yapılması gerektiği, alacaklının aynı alacağa ilişkin farkı teminatlardan dolayı ayrı takip yapmasında da hukuka aykırılık bulunmadığı, iş bu kapsamda da davacıdan yapılmış fazladan bir tahsilat da bulunmadığı, davacının kefaletinden doğan bakiye borcu bulunmasına rağmen ibra edildiği kanaatine varılmakla, kanıtlanamayan davanın reddine " dair karar verilmiştir.
@@ -235,9 +261,13 @@ tarafça alacak miktarının tespitinde esas alınan faiz oranlarının fahiş o
 
 ## Gaziantep BAM 12. HD 2022/2363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824046700)
+
 Şikayet yolu ile itiraz sebepleri sadece sıra ile sınırlı olmayıp iflas idaresinin sıra cetvelinin düzenlenmesine ilişkin kurallara uymaması, sıra cetvelinin tam ve açık olmaması, şekil noksanı bulunması, reddedilen alacakla ilgili red sebebinin açıklanmaması, sıra cetveline bildirilen alacağa sıra cetvelinde yer verilmemesi, iflas idaresi teşekkül etmeden sıra cetveli düzenlenmesi, nizalı alacağın sıra cetvelinde nizalı olarak gösterilmeyip, kabul ve reddedilmiş olması da şikayet sebebi olarak gösterilebilir. Alacaklılar, müflis ve istihkak iddiasında bulunan üçüncü kişilerin şikayet yoluna başvurmaları mümkün olmakla birlikte, bunlar dışında iflas idaresi de, İİK 223. maddesi uyarınca şikayette bulunabilir. Şikayette karşı taraf, iflas masasını temsil eden iflas idaresidir. Şikayet süresi sıra cetvelinin ilanından itibaren 7 gündür. Ancak iflas idaresine tebliğ masrafı verilmiş ise süre tebliğ tarihinden itibaren başlar. İİK 16/2 maddesinde öngörülen hallerde ve kamu düzenine aykırılık hallerinde ise şikayet süreye bağlı değildir. Şikayet süresi hak düşürücü olduğundan mahkemece şikayetin süresinde olup olmadığının resen dikkate alınması gerekmektedir.
 
 ## İstanbul BAM 13. HD 2019/1569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542852500)
 
 İcra ve İflâs Kanunu'nun (İİK’nun) 265,I hükmü uyarınca, “Borçlu kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.” Bu kanun hükmü uyarınca yedi günlük ihtiyati hacze itiraz süresi borçlunun huzuruyla haciz yapılmışsa haciz tarihinden, aksi hâlde haciz tutanağının borçluya tebliği tarihinden itibaren işlemeye başlar.Somut olayda, İstanbul ....İcra Müdürlüğü’nün .... E. sayılı dosyası incelendiğinde, icra takibinin 19/11/2018 tarihinde başlatıldığı, 22/11/2018'de borçlunun taşınmazları üzerine ihtiyati haciz şerhi işlendiği, ödeme emrinin 3/12/2018 tarihinde borçluya tebliğ edildiği, borçlunun 19/12/2018 tarihinde ihtiyati haciz kararına itiraz ettiği görülmüştür.
 Öte yandan ödeme emrinin tebliğine ilişkin belgede ihtiyati haciz tutanağının borçluya gönderildiğine dair bir ibareye rastlanılmadığı gibi, dosya kapsamında borçluya icra müdürlüğünce çıkartılan başka bir tebligatında 13/12/2018 tarihinde tebliğ olduğu,bu tebligatın ne için çıkartıldığı, dosya arasındaki tebligat parçasından anlaşılamadığı,İİK.nun 265/1.maddesinde İhtiyati haciz borçlunun huzurunda uygulanmışsa bu tarihten, borçlunun yokluğunda uygulanmışsa haciz tutanağının tebliğinden itibaren (7) günlük süre işlemeye başlayacağı düzenlendiğinden, sürenin tebliğden itibaren başlayacağı açıkça düzendiği, dosya kapsamına göre de haciz tutanağının tebliğine ilişkin belge olmadığından ihtiyati hacze itirazın itirazının süresinde olduğunun kabulü gerekir (Yargıtay 19.Hukuk Dairesi’nin 16.10.2012 tarihli 2012/11459 E., 2012/15120 K. sayılı emsal kararı).Sonuç olarak, ilk derece mahkemesi hüküm ve gerekçesinde yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden talep eden vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.

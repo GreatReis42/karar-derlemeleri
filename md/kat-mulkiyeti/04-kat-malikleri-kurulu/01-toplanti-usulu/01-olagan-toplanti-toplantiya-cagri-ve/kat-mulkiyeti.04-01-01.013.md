@@ -266,7 +266,7 @@ Mahkemece yukarıda açıklanan hususlar doğrultusunda anataşınmazın kat mal
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803096100)
 
-Dosya içerisindeki bilgi ve belgelerin incelenmesinden iptali istenen 17.06.2008 tarihli kat malikleri kurulu kararlarının ayrı bir tutanağa yazıldığı, bu tutanağın daha sonra karar defterine geçirildiği ve kararın altınında toplantıya katılan kat maliklerince imzalandığı, davacı ... Tahmisçioğlu da toplantıya katılıp bu kararlara ihtirazi kayıt koyarak imzaladığına göre 634 sayılı Yasanın 32/4. maddesinde belirtilen şekil şartlarına uyulmadığından bahisle kat malikleri toplantısı ve alınan kararların iptali yolunda hüküm kurulması doğru görülmemiştir.
+Dosya içerisindeki bilgi ve belgelerin incelenmesinden iptali istenen 17.06.2008 tarihli kat malikleri kurulu kararlarının ayrı bir tutanağa yazıldığı, bu tutanağın daha sonra karar defterine geçirildiği ve kararın altınında toplantıya katılan kat maliklerince imzalandığı, davacı ... da toplantıya katılıp bu kararlara ihtirazi kayıt koyarak imzaladığına göre 634 sayılı Yasanın 32/4. maddesinde belirtilen şekil şartlarına uyulmadığından bahisle kat malikleri toplantısı ve alınan kararların iptali yolunda hüküm kurulması doğru görülmemiştir.
 
 ## Yargıtay 18. HD 2010/7960 K.
 

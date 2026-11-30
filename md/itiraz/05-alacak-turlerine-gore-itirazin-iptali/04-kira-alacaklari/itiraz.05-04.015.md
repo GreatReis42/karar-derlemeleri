@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2025/929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174709700)
+
 Davacı vekili; taraflar arasında 09/11/2015 tarihli "Kazan Soda Külü Üretim Tesisi" işine ilişkin sözleşme imzalandığını, davalının sözleşmenin müteahhidi, müvekkilinin ise taşeronu olduğunu, sözleşmenin davalı tarafından tek taraflı ve haksız olarak fesih edildiğini, bu nedenle müvekkilinin zarara uğradığını ve bunun Ankara Batı Asliye Ticaret Mahkemesiin 2016/79 D. iş sayılı dosyasında tespitinin yaptırıldığını, bu kapsamda bakiye alacak ve diğer alacak ile zararlarının tazmini amacıyla Ankara 4.İcra Müdürlüğünün 2016/22070 sayılı dosyasında davalı aleyhine ilamsız icra takibine geçtiklerini, davalının haksız olarak takibe itiraz ettiğini ileri sürerek, icra takibine yapılan itirazın iptaline, takibin devamına, alacağın %20'den az olmayacak şekilde icra inkar tazminatının davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -29,6 +31,8 @@ Davacı vekili; taraflar arasında 09/11/2015 tarihli "Kazan Soda Külü Üretim
 Yukarıda açıklanan gerekçelerle asıl davada yüklenici davacının itirazını iptali isteminin kısmen kabulüne ve alacak likit olmadığından taraf vekillerinin icra inkar tazminatı istemlerinin reddine, yine davacının talep konusu ettiği her bir alacak kalemi yönünde temerrüt tarihleri nazara alınarak (72.492,87 TL nama ödenen bedelini temerrüt tarihi 07.10.2016 - takip tarihi 21.11. 2016 arası için 45 günlük avans faizi 938,44 TL ile malzeme kira bedeli 307.304,31 +kira bedeli 224. 201,94 TL+ demir bedeli 156.255,00 TL+ depodaki malzeme bedeli 4.529,29 TL olmak üzere toplam 692.285,54 TL nin temerrüt tarihi 04.11.2016 ile takip tarihi 21.11.2016 arasın 17 günlük avans faizinin 3.385,56 TL olmak üzere toplam 4.324,00 TL işlemiş faizin takip talebinde istenebileceği tespit ve hesap edilmiştir. Birleşen mahkememiz 2021/233 esas sayılı dosyasında, işveren davacının fazla ödenenin iadesi siteminin kısmen kabulüne, birleşen Ankara 14. Asliye Ticaret Mahkemesi dosyasında davacı işverenin sözleşmenin feshinde ortak kusurlu olduğundan menfi ve müspet zarar tazmini isteyemeyeceği, cezai şart istemi şartlarının oluşmadığı anlaşılmakla, tüm istemleri yönünden davasının reddine karar verilmiştir."
 
 ## Ankara BAM 23. HD 2025/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165537700)
 
 Davacı vekili, Ankara 6. Genel İcra Dairesi'nin 2025/13449 Esas sayılı dosyası ile davalı ... İnşaat Mühendislik Ticaret Ltd.
 
@@ -42,6 +46,8 @@ Uyuşmazlık; taraflar arasında imzalanan iş makinesi kira sözleşmesi nedeni
 
 ## Ankara BAM 23. HD 2025/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152358400)
+
 Davacı vekili; taraflar arasında 27.01.2024 tarihli İş Makinesi Kira Sözleşmesi imzalandığını, davalının Mart, Nisan ve Mayıs ayları kira bedelleri toplamı 789.148,88 TL'yi ödememesi üzerine aleyhinde icra takibine başlandığını, davalının itirazı üzerine icra takibinin durduğunu ileri sürerek, davalının itirazının iptaline, %20'den az olmamak üzere icra inkâr tazminatına karar verilmesini talep ve dava etmiş;
 
 …
@@ -54,6 +60,8 @@ Taraflar arasındaki sözleşmenin "ÖDEME" başlıklı 6. maddesinde, "İŞVERE
 
 ## İstanbul BAM 14. HD 2025/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145677500)
+
 Dikme ve... iskele olduğu, kira süresinin üç ay aylık kira bedelinin 13.373,33 TL toplam kira bedelinin 40.120,00 TL, kira başlangıcının 01.03.2015 olarak gösterildiği, kira süresinin üç ay olduğu, kiralama sözleşmesi özel koşulları adı altında 27.02.2015 tarihli sözleşmenin eklerinin yer aldığı, davacı şirket tarafından davalı şirket adına faturalandırılan dönemlere ait kira bedeli olarak 30.04.2015 tarihli toplam 18.157,62 TL KDV ve diğer vergilerle birlikte 21.425,99 TL tutarında fatura düzenlediği, yine 30.06.2015 tarihli 13.373,33 TL tutarlı fatura, aynı tutarda faturaların düzenlenmiş olduğu, davacının 30.09.2015 tarihli faturada ise malzemelere ilişkin olarak malzeme adetleri ve miktarları belirtilmek suretiyle toplam 159.890,01 TL tutarında fatura ve diğer faturaların benzer şekilde düzenlenmiş olduğu, davacı şirket tarafından davalı hakkında ... sayılı dosyasında toplam 247.348,17 TL fatura alacağının tahsili amacı ile ilamsız icra takibi başlattığı, davalı şirket tarafından icra takibine karşı kısmi itirazda bulunulduğu, itiraz dilekçesinde toplam 176.716,06 TL tutarındaki borcu kabul ettiklerini, miktarı aşan kısmı itiraz ettiklerini, takibe konu edilen 31.01.2016,
 31.02.2016 tarihli faturaların 26.02.2016 tarihli ihtarname ile itiraz ve iade edildiğini belirttiği, davacı vekili tarafından kısmi itiraz üzerine itirazın kısmi olduğu belirtilmek suretiyle 10.000,00 TL üzerinden itirazın iptaline ilişkin İİK 67.maddesi gereğince bir yıllık hak düşürücü süre içerisinde asıl dava dosyasındaki itirazı iptali davasını açtığı, mahkeme tarafından alınan 05.06.2018 tarihli bilirkişi raporunda davacıdan davalıdan 31.12.2016 tarihi itibari ile alacaklı olduğu sonucuna varılması neticesinde davacının iş bu dava dosyasıyla birleştirilen alacak davasını açtığı ve davalıdan 80.907,43 TL alacağın tahsiline karar verilmesini talep ettiği, alacak talebinde itirazın iptaline konu olan dava değerini mahsup etmiş olduğu anlaşılmıştır.Tarafların delillerini dosyaya ibrazı ve celbi gereken delillerin celbi sonrasında bilirkişi raporları alınmıştır.04.09.2017 tarihli talimat bilirkişi raporunda; davalı...Şti.” nin davacı ... A.Ş. ile ilgili yevmiye hareketleri incelendiğinde;
 
@@ -65,6 +73,8 @@ A.Ş. adına ödeme yapılarak kayıt altına alındığı, 01.04.2015 tarihinde
 HÜKÜM:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, asıl ve birleşen davalarda davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2025/372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129610400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...
 
@@ -79,6 +89,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 33, 355 ve 353/1.b.2 madd
 
 ## İstanbul BAM 44. HD 2025/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122794700)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davacı tarafça açılan DAVANIN KISMEN KABULÜ ile;Davacı tarafın başlattığı ... sayılı icra dosyasında borçlu davalı tarafından yapılan İTİRAZIN İPTALİNE, temerrüt faizi alacağına faiz talep edilemeyeceğinden ve istenen faiz miktarı takip talebinde belli olmadığından icra takip tarihinden sonra faiz isteminin reddine, Alacak yapılan yargılama sonucunda bilirkişi raporu sonucunda belli olduğundan, likit olmadığından ve talep edilen alacağın fesihli temerrüt faizi olduğu dikkate alınarak icra inkar tazminatı talebinin reddine," karar verilmiştir.
 
 …
@@ -92,6 +104,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 33, 355 ve 353/1.b.2 madd
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 20. Asliye Ticaret Mahkemesi'nin 22/03/2022 tarih ve 2019/851 E. 2022/190 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2025/330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112051800)
 
 KARAR Dava,İtirazın İptali talebine ilişkindir. İstanbul 9. Sulh Hukuk Mahkemesince,"...Dava itirazın iptali davasıdır ve takip bölünerek karar verilemez. Bir özel mahkemenin görevine giren dava, genel mahkemede başka bir dava ile birlikte açılamaz. Buna karşılık, ihtisas mahkemesinin görevine giren bir dava ile genel mahkemenin görevine giren bir dava ihtisas mahkemesinde birlikte açılabilir. Asliye Ticaret Mahkemesi özel görevli, Sulh Hukuk Mahkemesi genel görevli mahkemedir.Bu nedenlerle davanın açıldığı tarihte yürürlükte bulunan 6100 s.y.4. maddesinde sınırlı olarak Sulh Hukuk hakiminin bu kanun ve diğer kanunlarla görevlendirdiği davalara bakacağı belirtilmiş olup davacının talebi ve dosya içeriği nazara alındığında asliye ticaret mahkemesinin görevli olduğu anlaşılmakla Mahkememizin görevsizliğine, Asliye Ticaret Mahkemelerinin görevli olduğu kanaatine varılarak davanın usulden reddine..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 12.
 Asliye Ticaret Mahkemesince,"...taraflar arasındaki ilişkinin kira sözleşmesi ile başladığı uyuşmazlığın kira sözleşmesini düzenleyen yasal mevzuat hükümleri çerçevesinde çözümlenmesi gerektiğinden davaya bakma görevi de yukarıda anılan yasal düzenleme gereği Sulh Hukuk Mahkemesine ait olup, davanın HMK 114/1-c ve 115/2 maddeleri uyarınca görev dava şartı yokluğundan usulden reddine, mahkememizin karşı görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir. Dava, kira bedellerinin eksik ve sözleşmeye aykırı ödendiği iddiasına dayalı alacak istemine ilişkindir. 6100 sayılı HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; ...kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevlidir. BK madde 299, "Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir."hükmünü amirdir.
@@ -119,6 +133,8 @@ Somut olayda, davacı vekili tarafından 16/04/2020 ile 15/04/2022 tarihleri ara
 
 ## İstanbul BAM 44. HD 2024/1623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074686400)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "DAVANIN REDDİNE," karar verilmiştir.
 
 …
@@ -133,6 +149,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 14. HD 2024/1484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082199200)
+
 Emlak tarafından bu formda belirtilen tarihte satın almak ve/veya kiralamak amacıyla ilk defa gördüğü, bu gayrimenkulleri 1 yıl içinde şahsı, eşi, kan ve sihri hısımları, anne, baba, kardeşleri, ortağı, ortağı veya çalışanı bulunduğu şirket, şirketin ortakları satın aldığı takdirde gerçek satış bedelinin %3+KDV'si, kiraladığı takdirde yıllık kira bedelinin %12+KDV'sini emlaka hizmet bedeli olarak ödemeyi kabul ve taahhüt ettiği, emlakın bu form ile bağlı olmaksızın SMS veya e-mail kurumsal bilgilendirme yapabileceği, ihtilaf halinde İstanbul Mahkemeleri ve İcra Dairelerinin yetkili olduğunun kabul edildiğine yer verildiği, emlak gösterme formu altında imzası bulunan davalı ...'ın şahsi olarak formu imzaladığı, formun baş tarafında yer verilen diğer davalı şirketin adına yer verilmediği gibi şirket temsilcisi olarak da formun imzalandığına dair bir açıklamanında formda yer almadığı, davalı şirket tarafından dava dışı ...'den ...
 Blokta yer alan depo ve ofis niteliğindeki iş yerini bir senelik kira karşılığı 78.000,00 TL, bir aylık kira karşılığı 6.500,00 TL bedelle 01.03.2017 tarihli kira kontratı ile satış mağazası ve depo olarak kiralanmak üzere sözleşme düzenlendiği, davalı şirketin ticaret sicil kayıtlarında davalı gerçek kişi ...'ın şirketin ortağı ve yetkili müdürü olduğu, davacı tarafça gösterme formunda yer alan 2 nolu taşınmazın davalı tarafça kiralandığı gerekçesiyle emlak gösterme formunda belirlenen 20.000,00 TL'nin yıllık kira bedeli üzerinden %12'si oranındaki alacağın tahsili amacıyla ... sayılı dosyasında 33.984,00 TL asıl alacak üzerinden emlak gösterme formu belirtilmek suretiyle 12.04.2017 tarihinde her iki davalı hakkında ilamsız icra takibi başlattığı, davalıların takibe itirazı üzerine ise iş bu davanın İİK 67.maddesi gereğince iş bu itirazın iptali davasının hak düşürücü süre içerisinde açılmış olduğu anlaşılmıştır.
 Mahkemece, tarafların delillerini dosyaya ibraz etmeleri ve ilgili yerlerden bilgi ve belgelerin dosya içerisine celbi ile tanık beyanı sonrasında kira sözleşmesinde yer alan miktar esas alınarak davanın kısmen kabulüne karar verilmiştir.Mahkemece davalı tanığı dinlenmiştir. İstanbul 13.
@@ -142,6 +160,8 @@ Mahkemece, tarafların delillerini dosyaya ibraz etmeleri ve ilgili yerlerden bi
 HÜKÜM:Yukarıda açıklanan gerekçelerle; Davacı vekilinin ve davalı ... vekilinin istinaf başvurularının esastan reddine; davalı ... San. ve Tic. Ltd. Şirket vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kabulü ile ilk derece mahkemesinin istinafa konu kararın kaldırılmasına …
 
 ## İstanbul BAM 17. HD 2024/1401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092712000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davalı şirket yetkilisi tarafından katılım için başvuru formunun imzalandığı, davalı şirket yetkilisi tarafından dosyaya ibraz edilen 08.12.2020 tarihli beyan dilekçesi ekinde sunulan mail yazışmasında 2016 yılı fuar katılım talebinin iptal edildiği, ticari defter incelemesine davalı tarafın defterlerini ibraz etmediği, ancak daha sonra mail yolu ile bilirkişilere ulaştırdıkları defterlerinde, davacı tarafından gönderilen tüm faturaları defterlerine kayıt ettiği, faturalara dair iade faturası düzenlemediği, 6102 sayılı TTK'nın 21/2 maddesi gereği faturanın içeriği hakkında bir itirazda bulunmadığından fatura içeriklerini kabul ettiği, davacının lehine delil niteliğinde olan defterleri ile davalı defterlerinin birbirini doğruladığı, davacı yanın davalıdan bilirkişi raporunda belirtilen miktar itibariyle davalıdan alacaklı olduğu gerekçesiyle davanın kısmen kabulü ile davalı tarafından İstanbul ...
 

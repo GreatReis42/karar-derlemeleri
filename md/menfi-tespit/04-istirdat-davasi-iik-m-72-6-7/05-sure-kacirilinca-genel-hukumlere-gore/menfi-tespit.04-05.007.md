@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134268400)
+
 Yerel mahkemece verilen karar ile; " ibranamenin iki taraflı bir sözleşme olduğu, dosyaya sunulan ibranamede ise sadece ...'in imzasının yer aldığı, bununla birlikte ibranamenin mahiyeti itibarı ile alacaklı tarafından borçluya hitaben düzenlenmesi gereken iki taraflı bir sözleşme olduğu, dosyaya sunulan "belgedir" başlıklı tarihsiz belgenin de açıklanan nedenle geçerli bir ibraname olarak kabul edilemeyeceği, davacı vekili tarafından dava değeri olarak 70.665,00.TL talep edilmiş ise de, davalı tarafa 67.400,00.TL ödeme yapıldığı, TBK m.79 gereğince sebepsiz zenginleşenin, zenginleşmenin geri istenmesi sırasında elinden çıkmış olduğunu ispat ettiği kısmın dışında kalanı geri vermekle yükümlü olduğu, dolayısıyla kooperatifin icra müdürlüğünden yapmış olduğu tahsilatın iadesi gerektiği, davanın ticari bir dava olduğu ve davacının ticari faiz talep ettiği anlaşılmakla davanın kısmen kabulü ile kabul edilen değere ödeme tarihinden itibaren avans faizi işletilmesine" şeklinde karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Maddesi gereğince, sebepsiz zenginleşmeden doğan talep hakkının, hak sahibi
 
 ## İstanbul BAM 16. HD 2025/465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127605200)
+
 G E R E K Ç E: Dava, haciz baskısı altında tarafı olmadıkları icra dosyasına yapılan ödemenin istirdatı davasıdır. Mahkemece davanın aktif husumet yokluğu nedeniyle usulden reddine karar verilmiş, karara karşı davacılar vekili tarafından istinaf yargı yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Her ne kadar ilk derece mahkemesince davanın İİK’nun 72. maddesi uyarınca açılan istirdat davası olduğu ve bu davanın yalnızca icra dosyasındaki borçlu tarafından açılabileceği gerekçesiyle davanın aktif husumet yokluğu nedeniyle reddine karar verilmişse de, Yargıtay Hukuk Genel Kurulu'nun 2022/3-80 E- 2022/107 K. sayılı kararında belirtildiği gibi, iş yerine hacze gelinen davacılar tarafından alacaklıya ödenen paranın istirdatı için açılan davanın sebepsiz zenginleşme hukuksal nedenine dayalı olduğu kabul edilmelidir.
 Bu durumda Mahkemece davanın sebepsiz zenginleşme nedenine dayalı istirdat davası olduğu kabul edilerek, işin esasına girilmesi ve tarafların delilleri toplanıp, sonucuna göre bir karar verilmesi gerekirken davanın aktif husumet yokluğu nedeniyle usulden reddine karar verilmesi doğru olmamıştır. Davacılar vekilinin istinaf talebi bu nedenle kabul edilerek, ilk derece mahkemesinin kararının kaldırılmasına, yargılamaya devam olunmak üzere dosyanın ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
 
@@ -48,6 +52,8 @@ Asıl dava; menfi tespit ve ödeme ile istirdat, birleşen dava ise; istirdat, i
 
 ## İstanbul BAM 16. HD 2025/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103765000)
+
 GEREKÇE: Asıl dava menfi tespit ve çek istirdatı, birleşen dava sebepsiz zenginleşme hükümlerine göre istirdat talebine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmış, istinaf süresi geçtikten sonra sunulan dilekçe dikkate alınmamıştır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde davanın kabulüne karar verilmiştir. Karar, asıl ve birleşen davada davalı vekili tarafından istinaf edilmiştir. Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davacı tarafın asıl ve birleşen davalara konu çeklerdeki davacı şirket adına atılan imzaların şirket yetkilisine ait olmadığını ileri sürdüğü, davalı tarafça söz konusu çeklerin davacı şirketin hisse devrinden önce yetkilisi olan ... tarafından ciro edilerek davalı şirkete verildiği ve ...'in yetkisinin Bakırköy ...
 Noterliği'nin 22/01/2016 tarihli ve ... yevmiye nolu ve Marmara Ereğlisi Noterliği'nin 08/02/2016 tarihli ve ... yevmiye nolu vekaletnamesine dayandığının savunulduğu, TBK'nın 504/3. maddesi uyarınca vekilin vekaletnamesinde özel yetki bulunmadıkça kambiyo taahhüdünde bulunamayacağı, söz konusu vekaletnamelerde ...'in çek düzenleme yetkisi bulunmadığı, çek düzenleme yetkisi bulunmaması karşısında, çeklerin hisse devrinden önce veya sonra yapılmasının sonuca bir etkisinin bulunmadığı, ...'in şirket ortaklar kurulu kararı ile ticari mümessil ya da ticari vekil olarak atanmadığı, vekaletnamelerdeki sınırlı yetkiler dikkate alındığında ...'in ticari mümessil olduğunun kabulüne de imkan bulunmadığı, tanık beyanlarıyla ticari mümessil veya vekil olduğunun ispatlanamayacağını, bu nedenlerle usulüne uygun ciro bulunmadan asıl ve birleşen davaya konu çeklerin davalı tarafından tahsil edilmesi nedeniyle, ilk derece mahkemesince asıl ve birleşen davanın kabulüne karar verilmesinin yerinde olduğu, çekleri ciro eden ...'in davacı şirketi borçlandırma yetkisinin bulunmaması karşısında, ayrıca ceza davasının sonucunun beklenilmesine gerek olmadığı, adı geçen kişinin şirkete gayri resmi ortak olup
 olmamasının da sonuca bir etkisi bulunmadığı, zira şirketi temsil yetkisi bulunmayan resmi ortağın şirket adına yapacağı cironun da aynı şekilde şirketi bağlamayacağı, mevcut delil durumu itibariyle birleşen dava yönünden ayrıca bilirkişi incelemesi yapılmasına da gerek kalmadığı anlaşılmakla, asıl ve birleşen davada davalı vekilinin yerinde görülmeyen istinaf isteminin reddine karar verilmiştir.
@@ -55,6 +61,8 @@ olmamasının da sonuca bir etkisi bulunmadığı, zira şirketi temsil yetkisi 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davada davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE 2-Asıl ve birleşen davanın davalısından alınması gereken toplam 19.434 …
 
 ## Sakarya BAM 7. HD 2024/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104638600)
 
 İlk derece mahkemesince; "... Davacının davasının KABULÜ ile, Sakarya 3.
 
@@ -89,6 +97,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2024/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065225600)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davacı tarafça açılan DAVANIN KABULÜ ile; Davacı tarafın 150.661,45-TL alacağının ödeme tarihi olan 19/07/2018 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacı tarafa verilmesine," karar verilmiştir.
 
 …
@@ -107,6 +117,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 16. HD 2024/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068798600)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 12/12/2023 tarih ve 2022/151 Esas - 2023/1013 Karar sayılı kararıyla; "Dosyanın incelenmesinde davalı ...
 
 …
@@ -118,6 +130,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davacı vekilinin istinaf talebini
 
 ## İstanbul BAM 16. HD 2024/1451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066490200)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; davacının İstanbul ... İcra Dairesi’nin ...
 
 …
@@ -127,6 +141,8 @@ GEREKÇE: Dava, İİK'nın 72/7.maddesine göre açılmış istirdat talebine il
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066135000)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; uyuşmazlığın takip borçlusu tarafından açılan İİK 72/7 maddesine dayalı istirdat davası niteliğinde olduğu, çek üzerindeki kayıtlardan davacının üçüncü ciranta olduğu davaya konu istirdatı talep edilen borcun çek lehdarı olan dava dışı ... İnş.
 
@@ -140,6 +156,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekil
 
 ## İstanbul BAM 16. HD 2024/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049520700)
+
 DAİREMİZİN KARARI: Dairemizin 19/01/2023 tarih ve 2021/471 Esas, 2023/83 karar sayılı ilamı ile; "Somut uyuşmazlıkta davacının iddiası esasen sebepsiz zenginleşme iddiasına dayalıdır. Mahkemece protokol tarihi itibarı ile korkutmanın etkisinin ortadan kalktığı değerlendirilerek dava hak düşürücü süre yönünden reddedilmiş ise de; mahkemenin kabulü iddia ve somut duruma uygun düşmemiştir. Davacılar protokole dayalı olarak 30.07.2018-15.09.2018- 15.10.2018...15.05.2020 şeklinde birer ay vadeli 15.000'er Tl bedelli son vadesi 15.05.2020 olan senetleri tanzim etmiş olup senetler ödenmediği takdirde tüm taksitlerin muaccel olacağı düzenlenmiştir. Davacı aleyhine haciz tehdidi devam ettiği gibi, davacı protokolde "temyiz ve istinaf hakkını saklı tutmuş olmakla" davanın hak düşürücü süre yönünden reddi yerinde görülmemiştir.
 Bununla birlikte davacının 11 adet senet yönünden istirdat istemi de bulunmakta olup istirdat yönünden de mahkemece ayrıca değerlendirme yapılması gereklidir.Açıklanan nedenle; davacı vekilinin istinaf isteminin kabulüne, sair hususların bu aşamada incelenmesine yer olmadığını, yargılamaya devam olunmak üzere dosyanın ilk derece mahkemesine gönderilmesine" şeklinde karar vermiştir.
 
@@ -148,6 +166,8 @@ Bununla birlikte davacının 11 adet senet yönünden istirdat istemi de bulunma
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040887800)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda, davacının aktif dava ehliyeti bulunmadığı gerekçesiyle davanın reddine karar verilmiş, davacının istinafı üzerine verilen bu karar; Dairemizin 17/03/2022 gün ve 2021/1934 E-2022/453 K.sayılı ilamı ile kaldırılmıştır. İlk derece mahkemesince Dairemizin kaldırma kararı sonrası yapılan yargılama sonucunda; İstanbul Anadolu ...
 
@@ -159,6 +179,8 @@ Lojistik Adına Dosya Borcu" açıklaması ile yapılan ödemenin 3.kişinin bor
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE,2- 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 8. Asliye Ticaret Mahkemesi 15/11/2023 gün ve 2022/204 Esas, 2023/860 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041948900)
 
 Davacı vekili dava dilekçesinde özetle, dava konusu olayın; 22.02.2018 tarihinde ... Bankası ile davadışı ... Limited Şirketi arasında imzalanan ve kefil sıfatıyla ...’ın yer aldığı genel kredi sözleşmesinden kaynaklı borçtan, müvekkilinin kefil sıfatı olmamasına rağmen müvekkilinin de sorumlu tutulması ve akabinde borçlu olunmayan edimin cebri icra tehdidi altında ifa edilmiş olmasına ilişkin olduğunu, taleplerinin ise söz konusu borçtan müvekkilinin sorumlu olmadığının tespiti ile cebri icra tehdidi altında ödenen miktarın ödendiği tarihten itibaren yasal faiziyle birlikte geri iadesini içerdiğini, ...
 

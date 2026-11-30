@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2026/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203015700)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu sayacın bulunduğu ... Mahallesi ... Cd.
 
 …
@@ -36,6 +38,8 @@ gerektiği, davaya konu kaçak elektrik kullanımına ilişkin yerine tekel bayi
 
 ## İstanbul BAM 3. HD 2026/683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203212500)
+
 Davacı vekili dava dilekçesinde özetle; "Müvekkili ... ... Limited Şirketinin, Merkez Mahallesi, ...Caddesi No:...
 
 …
@@ -44,6 +48,8 @@ Alınan 14/11/2024 tarihli 2.ek raporda özetle; "Davalı/davacı şirketin norm
 Davalı/davacı şirketin kaçak tarifesinden takip tarihi itibariyle alacağı takdir mahkemenin olduğundan davalı/davacı şirketin alacağı kaçak tarifesinden de belirlenerek aşağıda sunulduğu,davacıların asıl borcu 92.711,72TL gecikme zammı 710,35 TL gecikme zammı KDV (%18) 127,86 TL, davacıların toplam borcu 93.549,93 TL, davalı/davacı ... A.Ş.'nin, icra takip tarihi itibariyle ... ve ... ... Ltd. Şti."den İstanbul 6. İcra Müd. dosyasına ilişkin 93.549,93 TL alacağı bulunduğu" belirlenmiştir.
 
 ## Ankara BAM 35. HD 2026/454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202352400)
 
 Davacı vekili dava dilekçesinde; 29.01.2024 tarihinde davacının sürücüsü olduğu aracın, başkaca iki aracın daha yer aldığı bir kazaya karıştığını, davacının sürücüsü olduğu aracın ZMMS poliçesinin davalı ... Sigorta tarafından düzenlenmiş olup, kaza neticesinde diğer araçlarda meydana gelen hasar bedelini ve diğer ödemeleri, poliçe kapsamında sigorta şirketinin karşıladığını, akabinde davalı sigorta şirketinin, davacının kaza esnasında alkollü olduğundan bahisle davacıya ve araç malikine Ankara 1. Genel İcra Dairesi 2024/48557 dosyası ile takip başlatıldığını, davalı tarafından takibe itiraz edildiğini ve takibin durduğunu, sigorta şirketinin davacıya rücu edemeyeceğini basiretli bir tacir olarak bilmesi ve poliçenin tarafının kim olduğunu bilebilecek konumda olması nedeniyle davacıya karşı icra takibi başlatmasının açıkça kötü niyet barındırdığını belirterek, Ankara 1.
 
@@ -66,6 +72,8 @@ Davacı vekilinin istinaf talebinin KABULÜ İLE; Ankara 8.Asliye Ticaret Mahkem
 
 ## İstanbul BAM 3. HD 2026/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194892800)
+
 Davacı vekili dava dilekçesinde; Müvekkilinin '' Katip Kasım Mah. ... Sokak ...
 
 …
@@ -75,6 +83,8 @@ Mevzuat madde 44 - (3) hükmü gereği, tutanak içeriği harici hat çekerek el
 Mevzuatça da desteklendiği üzere kaçak tahakkuk hesaplamalarında, CD kayıtlarında yer alan harici hat üzerinde çekilen akım değerlerine göre belirlenen 7919,48 watt güç değeri dikkate alınarak hesaplama yapılması hakkaniyetli değerlendirme olacaktır.Yukarıda yapılan değerlendirmeler doğrultusunda borçlunun 133.661,27 TL tutarındaki kaçak tahakkuku + 81.811,31 TL. tutarındaki kaçak EK tahakkuku olmak üzere toplam 215.472,58 TL. Sorumlulu- ğunun olabileceği, 987.375,16 TL. - 215.472,58TL= 771.902,58 TL. menfi tespit talebinin olabileceği, …
 
 ## İstanbul BAM 3. HD 2026/400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192983500)
 
 Davacı vekili, 29/11/2023 tarihli dilekçesi ile müvekkili şirket aleyhine, davalı şirket tarafından tahakkuk ettirilen 22.05.2023 son ödeme tarihli 29.755,61-TL bedelli ve 22.05.2023 son ödeme tarihli 291.000,51-TL bedelli iki adet kaçak elektrik faturasından dolayı, müvekkilinin borçlu bulunmadığının tespiti ile işbu faturaların iptali talepli menfi tespit davası açıldığını, müvekkilinin işbu kez icra ve enerji kesilmesi baskısı altında dava hakları saklı kalmak kaydıyla 440.000,00 TL ödemeyi davalı şirkete yapmak zorunda kaldığını, ayrıca dava dilekçesinde harca esas değer 320.756,12 TL olarak gösterildiğini, ancak dava konusu faturalardan dolayı müvekkilinin yapmış olduğu ödemenin 440.000,00 TL olduğunu, aradaki 119.243,87 TL nin harcının da ıslah harcı olarak yatırıldığını, iş bu dilekçe ile davanın istirdat davasına dönüştüğünü belirterek, müvekkili şirket aleyhine, davalı şirket tarafından tahakkuk ettirilen iki adet kaçak elektrik faturasından dolayı müvekkili şirketin borçlu olmadığının tespiti ile, işbu dava konusu faturaların iptaline ve işbu faturalardan dolayı müvekkili tarafından elektrik enerjisi kesilmesi ve icra baskısı altında ödenen toplam 440.000,00 TL nin ödeme
 tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -89,6 +99,8 @@ Hizmet Nokta No.lu elektrik sayacına ,davalı şirket tarafından tahakkuk etti
 
 ## İstanbul BAM 3. HD 2026/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192989900)
+
 Davalı vekili cevap dilekçesinde; davalı müvekkili şirket tarafından gerçekleştirilen Kaçak Elektrik Tespit ve Tahakkukunun mevzuata uygun olduğunu, davalı müvekkil şirket personellerince, ... hizmet numaralı adreste, 27/04/2023 tarihinde yapılan kontrolde, dağıtım sistemine müdahale ederek ayrı bir hat çekmek sureti ile elektrik enerjisi tüketildiğinin tespiti üzerine, iş bu tüketimin, zabıt tarihinde cari olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 42/1-b maddesi kapsamında olduğunun kabulü ile dava konusu, 20/03/2023 tarihli ve... seri nolu kaçak elektrik tespit tutanağı tanzim edildiğini, ...... seri nolu tutanağa istinaden, davalı müvekkili şirket tarafından, zabıt tarihinde cari olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 43/1, 44/3 ve 45/1-b., 45/1-ç.3ç maddeleri ışığında tespit edilen (29/10/2022-27/04/2023=180 gün; 180 gün x 32,78 kw x 8h üzerinden) 47203 kwh kaçak elektrik tüketim miktarı karşılığı olarak zabıt tarihinde cari olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 46/1-3.
 
 …
@@ -102,6 +114,8 @@ Asıl dosya davacısının dağıtım sistemine müdahale ederek ayrı bir hat �
 
 ## İstanbul BAM 3. HD 2026/342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192975900)
+
 Davacı; davalı ile aralarındaki 01.06.2022 tarihli elektrik enerjisi satış sözleşmesi kapsamında indirimli tarifeden fatura tahakkuk ettirileceğinin kararlaştırıldığını, ancak davalının... ve sözleşmeye kurallarına aykırı fatura düzenlemesi sebebiyle sözleşmenin haklı olarak feshedildiğini, davalının buna rağmen cayma bedeli faturası tahakkuk ettirdiğini , haksız şekilde tahakkuk ettirilen söz konusu fatura açısından borçlu olmadığını iddia ve beyan etmiştir.
 
 Davalı ise, sözleşmede faturalamanın nasıl yapılacağının açıkça belirtildiğini, dolayısıyla... tarifeleri üzerinden faturalandırma yapmak gibi bir zorunlulukları olmadığını, cayma bedeli faturasının da sözleşmede belirlenen usulle tahakkuk ettirilmiş bir fatura olduğunu savunmuştur.
@@ -111,6 +125,8 @@ Davalı ise, sözleşmede faturalamanın nasıl yapılacağının açıkça beli
 6.2. (1) Taraflardan birinin bu sözleşmenin veya Tarife Paketi'nin herhangi bir hükmünü ihlal etmesi halinde diğer taraf ve (ii) Abonenin sözleşme'nin 4.1. maddesi kapsamında elektrik satışının başlaya- maması, abonenin herhangi bir faturasını son ödeme tarihine kadar ödememiş olması, abonenin ilgili mevzuatın öngördüğü serbest tüketici limitinin altında kalması, aboneye karşı herhangi bir kimse tarafından iflas haciz, ihtiyati haciz, konkordato vb. yollardan yasal kovuşturmaya başlanması hallerinde Cerean işbu sözleşmeyi derhal ve Sözleşme'den doğan hakları saklı kalmak üzere haklı nedenle ve tek taraflı olarak feshedebilir. Bu madde kapsamında Cerean tarafından bir fesih yapılması halinde, abone işbu fesih nedeniyle Cerean'ın uğradığı zarar ve ziyanı, tüm masrafları, ve ayrıca kullandığı Tarife Paketinde öngörülen iptal bedeli, fesih tazminatı, cezal şart ve diğer bedelleri ödemekle yükümlüdür. Cerean, bu madde kapsamında fesih halinde, her türlü zarar ve ziyanını karşılamak için avukatlık ücreti dahil tüm takip ve icra masraf, gider ve ücretleri aboneye ait olmak üzere, yasal takip yollarına başvurabilecektir.
 
 ## İstanbul BAM 14. HD 2026/330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199045500)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili ile dava dışı ... Ltd. Şti arasında 19.04.2015 tarihli gayrimenkul satış vaadi sözleşmesi imzalandığını, bu sözleşme uyarınca davanın 165.000,00 TL'lik konut bedelinin 70.000,00 TL'sini peşin ödediğini, 19.04.2015 tarihli ödeme taahhütnamesi uyarınca bakiye borcu için toplam 14 adet senet imzalayıp verdiğini, bu şirketin inşaata hiç başlamadığını, ancak aldığı senetleri 3. kişilere ciro ettiğini, İstanbul Anadolu 7.
 
@@ -127,6 +143,8 @@ Davalı ... vekili, savunmasında özetle; davacı tarafından açılman davada 
 Dosya kapsamında verilen bonolardan altı adedinin emre yazılı olarak, keşidecisi davacı, lehtarı dava dışı .... . Ltd. Şti.olduğu, bonoların 01.02.2016, 01.03.2016, 01.04.2016, 01.05.2016, 01.06.2016, 01.07.2016 vade tarihli 5.000'er TL bedelle düzenlendiği, bonolara dayalı olarak İstanbul Anadolu 25. İcra Dairesinin ... Esas sayılı takip dosyasında davacı aleyhine takibe konulduğu görülmüştür. Bu bonolar yönünden İstanbul Anadolu 9. Asliye Ticaret Mahkemesince yapılan yargılama sonucu 2017/33 Esas - 2018/1119 Karar sayılı dosyada davanın reddine karar verilmiştir. Davacı vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesinin 15.12.2022 tarih, 2020/1363 Esas - 2022/1710 Karar sayılı ilamı ile ilk derece mahkemesi kararının kaldırılarak, tüketici bonosu olan bonoların nama yazılı şekilde düzenlenmediği tespit edilerek menfi tespit davasının kabulüne kesin şekilde karar verildiği görülmüştür.
 
 ## İzmir BAM 21. HD 2026/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201625900)
 
 Davacı vekili, müvekkilinin; davalı ...
 
@@ -146,6 +164,8 @@ Davalının, İzmir 7. Asliye Ticaret Mahkemesi'nin 16/09/2025 tarih, 2024/90 E.
 
 ## İstanbul BAM 44. HD 2026/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191408700)
+
 Davacı vekilinin dava dilekçesinde; müvekkilinin dava dışı ... isimli şahsa devlet kurumlarındaki işlerinin takibi amacıyla vekaletname verdiğini, vekaletnamede müvekkili adına hesap açma, kredi kartı çıkartma ve kullanma yetkisi verilmemesine rağmen şahsın vekaletnameyi kullanarak davalı bankanın ... pazarı şubesinde hesap açtığını ve kredi kartı aldığını, aynı zamanda ek hesabı da kullandığını, esnek hesap bakiyesinden 3.510 TL, kredi kartından 8.961,00 TL müvekkili adına kullanıldığını öğrendiğini ileri sürerek, kredi kartından ve esnek hesaptan borçlu bulunmadığının tespitini talep etmiştir.
 
 Davalı banka vekili cevap dilekçesinde; davacının iddialarının aksine davacı tarafından verilen Küçükçekmece 10. Noterliği'nin 12/12/2016 tarihli ve ... yevmiye numaralı vekaletnamede yetkisi bulunduğunu, kredi kartının davacı tarafından teslim alındığını, davacının durumu bilmediği iddiasının kabulünün mümkün bulunmadığını, davacının kredi kartını 27/04/2017 tarihinde bizzat teslim aldığını, ihtilafta müvekkilinin herhangi bir kusurunun bulunmadığın, iddiaların hukuki dayanaktan yoksun olduğunu davanın reddini talep etmiştir.
@@ -155,9 +175,13 @@ Bankası, ... Şubesi nezdindeki ... Iban numaralı hesaptan ve ... numaralı he
 
 ## Adana BAM 17. HD 2026/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190100000)
+
 3.2 Somut olayda ... tesisat No.lu davacı şirkete ait işletmede davalı ... görevlileri tarafından 06.10.2022 tarih ... No.lu ‘Kaçak Elektrik Tüketimi Tespit Tutanağı’ düzenlenmiştir. Tutanakta, “Tesisin arka kısmında herhangi bir kaydı, CBS plakası ve tamamlanmış kabulü bulunmayan 630 kvA gücünde bir trafonun bulunduğu ve enerjinin abonesiz bir şekilde kullanıldığı” belirtilmiştir. Bu tutanağa dayalı olarak dava/takip konusu fatura düzenlenmiştir. Bu tutanağı doğrulayan tanık anlatımları, mahkememizce yerinde yapılan keşif ve bilirkişi raporu ile davacı şirketin kaçak elektrik enerjisi tüketimi yaptığı ispatlanmıştır. 30.05.2018 tarihli Resmi Gazetede yayınlanan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 42/1a-ç maddesine göre “Perakende satış sözleşmesi veya ikili anlaşma olmaksızın dağıtım sistemine müdahale ederek elektrik enerjisi tüketmesi ve dağıtım lisansı sahibi tüzel kişinin ilgili mevzuata uygun olarak kestiği elektrik enerjisini, mücbir sebep halleri dışında açması” kaçak elektrik enerjisi tüketimidir.
 
 ## İstanbul BAM 3. HD 2026/92 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188874900)
 
 Kabul mahiyetinde algılanmamak üzere bir an için müvekkilin işletmesinde kaçak elektrik kullanıldığı düşünülse bile yapılan hesaplama hukuka aykırı olmakla aynı zamanda hak ve nesafet kural- larına aykırı olduğunu,12.09.2022 tarih ve ... nolu, 14.10.2022 tarihli ...- ... nolu, 25.10.2022 tarih ve ... nolu, 08.11.2022 tarih ve ... nolu, 16.11.2022 tarihli ... nolu faturalar düzenlenirken, tespit tarihinden itibaren geriye dönük kaçağa ilişkin ek tahakkuk olarak dikkate alındığını, halbuki hesaplama yapılırken önceki faturaların dikkate alınması ve dolayısıyla işletmenin ortalama elektrik tüketiminin kilowatt/saat cinsin- den belirlenmesinin gerektiğini, müvekkili şirketin işletmesinin elektrik tüketimin yoğun kullanılmadığı ofis niteliğinde bir iş yeri olduğunu, dağıtım şirketinin ihtilafsız aynı dönemdeki tüketim miktarını veya ortalama tüketim miktarını belirlemeksizin maksimum verilen elektrik gücü ve işletmede kullanılan tüm elektrikli araç ve gereçlerinin maksimum kullanımını ve tadilat sonrası işletmeye dahil olan araç ve gereçleri de dikkate alarak ve nihayetinde mer'i düzenlemelere aykırı hesaplama yaparak fahiş bir fatura tanzim ettiğini beyanla;Fazlaya ilişkin tüm talep ve
 dava hakkı saklı kalmak kaydı ile (kısmi dava); Müvekkilinin, 20.09.2022 tarih ve ... nolu, 14.10.2022 tarih ve ... nolu , 25.10.2022 tarih ve ... nolu, 08.11.2022 tarih ve ... nolu,16.11.2022 tarih ve ... nolu faturalar ile faturalara dayanak tüm işlemler yönünden şimdilik 50.000,00 TL itibariyle borcun olmadığının tespitine, Bu faturalara istinaden davadan önce ödenmiş ve dava aşamasında ödenmesi muhtemel haksız tüm bedellerin ferileriyle ve ödeme tarihlerinden itibaren işleyecek faiziyle birlikte istirdatına karar verilmesini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde ;

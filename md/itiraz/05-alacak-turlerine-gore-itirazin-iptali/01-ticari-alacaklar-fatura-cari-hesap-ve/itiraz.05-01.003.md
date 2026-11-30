@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/2036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932640800)
+
 Davacı vekili dava dilekçesinde; müvekkili tarafından İstanbul 1. Asliye Ticaret Mahkemesinin 2020/259 E. sayılı dosyası ile Medialand Medya Eğitim Danışman İletişim Araştırma Lisans Neşriyat Dağıtım ve Ticaret Limited Şirketi aleyhine itirazın iptali davası açıldığını, ancak bu şirketin sicilden terkin edildiğini, taraf teşkilinin sağlanması için mahkemece yetki verildiğini ileri sürerek Medialand Medya Eğitim Danışman İletişim Araştırma Lisans Neşriyat Dağıtım ve Ticaret Limited Şirketi'nin ihyasına karar verilmesini talep etmiştir.
 
 …
@@ -31,15 +33,16 @@ Davalı ... vekili cevap dilekçesinde; dava konusu şirketin usul ve yasaya uyg
 …
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararında, 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 547 nci maddesinin ikinci fıkrası uyarınca ticaret sicilinden tasfiye sürecine girerek tasfiye sonunda sicilden terkin edilen şirketlerin tasfiye işlemlerinde eksiklik olması halinde sicilden terkin edilen şirketin tekrar sicile kaydedilmesinin mümkün olduğu, somut olayda davacı tarafından tasfiye halindeki şirket aleyhine İstanbul 1.Asliye Ticaret Mahkemesinin 2020/259 Esas sayılı dosyası ile itirazın iptali davası açıldığı, yargılamada taraf teşkilinin sağlanması bakımından tasfiye sonucu terkin olan şirketin ihyasını talep etmekte davacının hukuki yararının bulunduğu anlaşıldığından davacının bu davayı açmakta menfaati bulunmadığı yönündeki davalı istinaf sebebinin yerinde olmadığı, davalı vekilince her ne kadar tasfiyenin usul ve yasaya uygun yapıldığı ileri sürülmüş ise de davacı tarafından tasfiyesi istenen şirket aleyhine tasfiyeden önce ilamsız icra takibi yapıldığı ve bu dosyaya yapılan itiraz nedeniyle itirazın iptali davası açıldığı, bu sırada şirketin sicilden terkin edildiği, bu durumda şirketin tasfiye işlemlerinde eksiklik olduğu,
-tasfiyenin kapatılması için tüm tasfiye işlemlerinin eksiksiz yapılmış olmasının, tasfiye halindeki şirketin taraf olduğu tüm uyuşmazlıkların neticelenmiş olması gerektiği, somut olayda ihyası istenen şirket aleyhine açılmış itirazın iptali davası sonuçlanmadan şirketin terkin edildiği, bu nedenle tasfiyenin eksiksiz yapılmadığı yönündeki istinaf sebebinin yerinde olmadığı, davalı ... vekilince davacının hak ve alacağı kalmadığı, kötü niyetli olduğu, şirketin mal varlığı bulunmadığı ileri sürülmüş ise de bu hususların eldeki ihya davasında değerlendirilebilecek hususlar olmayıp davacı tarafından açılmış ve derdest olan itirazın iptali davasında nazara alınabileceğinden bu yöndeki istinaf sebebinin de yerinde görülmediği, davacı istinafına gelince, 6102 sayılı Kanun'un 547 nci maddesi ikinci fıkrası düzenlemesi dikkate alındığında Mahkemece yasal şartların oluşması nedeniyle şirketin ihyasına ve hem davalı şirketin tek ortağı olan hem de son tasfiye memuru olan davalı ...
-Tırnovanın şirketin ihyası ile birlikte tasfiye memuru olarak atanmasına karar verilmesinde bir isabetsizlik bulunmadığından davacı vekilinin istinaf itirazının yerinde görülmediği, ancak tasfiye sonucu terkin edilen şirketin ihyasına karar verilirken itirazın iptali dava dosyası ile sınırlı şekilde bu dosya ile bağlantılı olan icra takip dosyası ile ilgili de ihya kararı verilmesi gerekirken İlk Derece Mahkemesince ihya kararının sınırlandırılmadığı anlaşıldığından, kararın bu yönden re'sen düzeltilmesi gerektiği gerekçesiyle İlk Derece Mahkemesinin istinafa konu kararının re'sen düzeltilmek üzere kaldırılmasına, davanın esası hakkında yeniden hüküm kurulmasına, buna göre, davanın kabulüne, İstanbul Ticaret Sicil Müdürlüğünün 386370-0 sicil numarasında kayıtlı iken tasfiye sonucu sicil kaydı terkin edilen Tasfiye Halinde Medialand Medya Eğitim Danışman İletişim Araştırma Lisans Neşriyat Dağ. ve Tic. Ltd. Şti.nin sicil kaydının İstanbul 1. Asliye Ticaret Mahkemesinin 2020/259 E. sayılı ve bu dosya ile bağlantılı İstanbul 7.
-İcra Müdürlüğünün 2020/1428 sayılı takip dosyasının yürütülmesi, sonuçlandırılması ve bu uyuşmazlık kapsamında ortaya çıkacak hukuki ihtilafların görülmesi ve infazı işlemleriyle sınırlı olarak ihyasına, kararın Ticaret Sicilinde tescil ve ilanına, tasfiye memuru olarak davalı ...'nın atanmasına karar verilmiştir.
+tasfiyenin kapatılması için tüm tasfiye işlemlerinin eksiksiz yapılmış olmasının, tasfiye halindeki şirketin taraf olduğu tüm uyuşmazlıkların neticelenmiş olması gerektiği, somut olayda ihyası istenen şirket aleyhine açılmış itirazın iptali davası sonuçlanmadan şirketin terkin edildiği, bu nedenle tasfiyenin eksiksiz yapılmadığı yönündeki istinaf sebebinin yerinde olmadığı, davalı ... vekilince davacının hak ve alacağı kalmadığı, kötü niyetli olduğu, şirketin mal varlığı bulunmadığı ileri sürülmüş ise de bu hususların eldeki ihya davasında değerlendirilebilecek hususlar olmayıp davacı tarafından açılmış ve derdest olan itirazın iptali davasında nazara alınabileceğinden bu yöndeki istinaf sebebinin de yerinde görülmediği, davacı istinafına gelince, 6102 sayılı Kanun'un 547 nci maddesi ikinci fıkrası düzenlemesi dikkate alındığında Mahkemece yasal şartların oluşması nedeniyle şirketin ihyasına ve hem davalı şirketin tek ortağı olan hem de son tasfiye memuru olan davalı ... şirketin ihyası ile birlikte tasfiye memuru olarak atanmasına karar verilmesinde bir isabetsizlik bulunmadığından davacı vekilinin istinaf itirazının yerinde görülmediği, ancak tasfiye sonucu terkin edilen şirketin
+ihyasına karar verilirken itirazın iptali dava dosyası ile sınırlı şekilde bu dosya ile bağlantılı olan icra takip dosyası ile ilgili de ihya kararı verilmesi gerekirken İlk Derece Mahkemesince ihya kararının sınırlandırılmadığı anlaşıldığından, kararın bu yönden re'sen düzeltilmesi gerektiği gerekçesiyle İlk Derece Mahkemesinin istinafa konu kararının re'sen düzeltilmek üzere kaldırılmasına, davanın esası hakkında yeniden hüküm kurulmasına, buna göre, davanın kabulüne, İstanbul Ticaret Sicil Müdürlüğünün 386370-0 sicil numarasında kayıtlı iken tasfiye sonucu sicil kaydı terkin edilen Tasfiye Halinde Medialand Medya Eğitim Danışman İletişim Araştırma Lisans Neşriyat Dağ. ve Tic. Ltd. Şti.nin sicil kaydının İstanbul 1. Asliye Ticaret Mahkemesinin 2020/259 E. sayılı ve bu dosya ile bağlantılı İstanbul 7. İcra Müdürlüğünün 2020/1428 sayılı takip dosyasının yürütülmesi, sonuçlandırılması ve bu uyuşmazlık kapsamında ortaya çıkacak hukuki ihtilafların görülmesi ve infazı işlemleriyle sınırlı olarak ihyasına, kararın Ticaret Sicilinde tescil ve ilanına, tasfiye memuru olarak davalı ...'nın atanmasına karar verilmiştir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936566200)
 
 Davacı vekili dava dilekçesinde, müvekkilinin satım sözleşmesine konu faturalardan kaynaklanan alacağının tahsili amacıyla davalı aleyhine icra takibi yaptığını, davalının haksız itirazı ile takibin durduğunu belirterek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
@@ -57,6 +60,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2022/11439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844974100)
+
 Aynı kanunun “İcranın geri bırakılması için verilecek süre” başlıklı, 36. maddesinin 1. ve 6. fıkralarında; “İlâma karşı istinaf veya temyiz yoluna başvuran borçlu, hükmolunan para veya eşyanın resmî bir mercie depo edildiğini ispat eder yahut hükmolunan para veya eşya kıymetinde icra mahkemesi tarafından kabul edilecek taşınır rehni veya esham veya tahvilât veya taşınmaz rehni veya muteber banka kefaleti gösterirse veya borçlunun hükmolunan para ve eşyayı karşılayacak malı mahcuz ise icranın geri bırakılması için bölge adliye mahkemesi veya Yargıtaydan karar alınmak üzere icra müdürü tarafından kendisine uygun bir süre verilir. Bu süre ancak zorunluluk hâlinde uzatılabilir. Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmesi veya Yargıtayca hükmün onanması hâlinde alacaklının istemi üzerine başkaca işleme gerek kalmaksızın teminata konu olan para alacaklıya ödenir. Mal ve haklar ise, malın türüne göre icra dairesince paraya çevrilir. İlâm alacaklısının teminat üzerinde rüçhan hakkı vardır” hükmüne yer verilmiştir.
 
 İstanbul 18.İcra Müdürlüğünün 2018/32542 Esas sayılı takip dosyası ile davacı alacaklı tarafından, davalı borçlu aleyhine İstanbul 17. Asliye Ticaret Mahkemesinin 2018/95 D.iş sayılı dosyasından verilen ihtiyati haciz kararına istinaden ilamsız icra takibi başlatıldığı, ihtiyati haciz kararına istinaden davalı borçluya ait 8811390 İMO numaralı Türk bayraklı M/V "Bakü" isimli gemi hakkında seferden men kararı uygulandığı, davalı borçlunun itirazı üzerine takibin durdurulmasına karar verildiği, alacaklı tarafından İstanbul 17. Asliye Ticaret Mahkemesinin 2018/452 Esas sayılı dava dosyası ile itirazın iptali davası açıldığı, yapılan yargılama sonucunda 06/10/2020 tarih 2018/452 - 2020/216 E.K. sayılı ilamı ile itirazın asıl alacak ve vekalet ücreti bakımından kısmen iptaline karar verildiği, borçlu tarafından İstanbul 17. Asliye Ticaret Mahkemesince verilen ilamın tehiri icra talepli olarak istinaf edildiği ve 394.943,04 TL tutarında kesin ve süresiz teminat mektubunun dosyaya sunulduğu, borçlu tarafından İstanbul 11.
@@ -70,10 +75,14 @@ SONUÇ : Alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerl
 
 ## Yargıtay 11. HD 2022/7232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848530800)
+
 İlk derece mahkemesince, ..., ... ve ...'nun şirket ortakları olup ortakların şirkete sermaye taahhüdlerin nakdi olduğu, nakdi sermayenin 1/4'ünün peşin kalan kısmının ise 3 yıl içerisinde ödenmesinin kararlaştırıldığı, esas sözleşme hükmü dikkate alındığında sermaye koyma borcunun yerine getirilmediği, 6762 sayılı Yasa'nın 407 ve devamı maddelerinde sermaye borcunun ödenmemesi halinde uygulanacak hükümlerin düzenlendiği, buna göre iskat işlemine yönelik 10/11/2011 ve 17/02/2012 tarihlerinde yönetim kurulunun karar aldığı ve usulüne uygun tebligatın ortaklara gönderildiği, öz sermayesini tamamen kaybetme durumundaki bir şirketin hisselerinin taahhüt edilen sermayeye yakın bir oranda satılmasının hayatın olağan akışına uygun düşmediği, şirket tarafından usulüne uygun satış ilanlarının yapıldığı ve fakat alıcının çıkmadığı, bu haliyle sırf satış bedelinin düşük olmasının TMK 2. maddeye göre dürüstlük kuralına aykırılık oluşturmayacağı, davacı şirketin diğer ortakları ..., ... ve ... ...'nun şirkete sermaye koyma borçlarının yerine getirdikleri şirket defterlerine göre kayıt altına alınmış ise de, şirket kayıtları usulüne uygun tutulmadığından ve adı geçen ortakların sermaye koyma
 borçlarının nasıl yerine getirdiklerine dair tespitte bulunulamadığından bu ortakların sermaye koyma borcunu yerine getirdiklerinin kabulünün mümkün olmadığı, eşit işlem ilkesi gereğince, tüm sermaye borcu olan ortaklara apel çağrısının yapılması gerekirken yapılmadığı, bu yönüyle iskat müessesinin usulüne uygun yerine getirilmediği gerekçesiyle asıl ve birleşen Bakırköy 1. Asliye Ticaret Mahkemesi 2012/255 sayılı dosyasında davacı şirket vekilinin itirazın iptali talebinin reddine, birleşen Bakırköy 8. Asliye Ticaret Mahkemesi'nin 2012/405 esas sayılı dosyasında, davacının sermaye koyma borcunu bir kısım menkul ile yerine getirdiği iddiası yerinde olmadığından borçlu olmadığının tespitine ilişkin davanın da reddine dair verilen karar, asıl ve birleşen Bakırköy 1. Asliye Ticaret Mahkemesi 2012/255 sayılı dosyasında davacı şirket vekili ve birleşen Bakırköy 8. Asliye Ticaret Mahkemesi'nin 2012/405 esas sayılı dosyasında davacı ... vekilinin temyizi üzerine Dairemizce bozulmuştur.
 
 ## Yargıtay 11. HD 2022/4811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794118300)
 
 Davacı vekili, davacı ile davalı arasında bulunan ticari iş gereği müvekkil şirket davalıya bir takım mallar satmış ve aralarında cari hesap ilişkisi kurulduğunu, bu ilişki içinde fatura ve mutabakat formları davalıya gönderildiğin, fakat davalı bu faturalara yasal süre içerisinde hiçbir itirazda bulunmadığını ve fatura bedellerini vadesinde ödemediğini, alacak için davalı aleyhine yapılan icra takibine davalının haksız itiraz ettiğini ileri sürerek, Kayseri 2. İcra Müdürlüğü 2019/5925 esas sayılı dosyasına yapılan haksız itirazın iptali ile takibin devamına, alacağın %20'sinden aşağı olmamak kaydıyla icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -92,6 +101,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/3585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790424500)
+
 İlk Derece Mahkemesince yapılan yargılamada dosya kapsamına ve benimsenen bilirkişi raporuna göre, faturaya dayalı alacağın ispatının kural olarak davacıda olduğu, davacının, 2018 yılına ilişkin toplam 164.160,05 TL bedelli faturalara istinaden davalı aleyhine takip başlattığı, davalının fatura bedellerinin ödendiğini ileri sürdüğü, bu durumda davalının ödemeye yönelik savunmasını ispatlaması gerektiği, bu bağlamda tarafların ticari defterlerinin incelendiği, tarafların ticari defterlerinin usulüne uygun tutulduğu, davaya konu faturaların her iki taraf defterinde kayıtlı olduğu ve fatura bedelleri toplamının 164.160,63 TL olduğu, ancak davalının defterinde bir kısım ödemeler olduğu, ödeme belgeleri incelendiğinde ödemelerin hangi faturaya özgülendiğine dair bir takım açıklamalar bulunduğu, ayrıca ödemelerin takip öncesi ve/veya sonrasına ilişkin olup olmadığı hususu kök raporda açıklanmadığından alınan ek raporda, davalının takipten sonra ödemesinin olmadığı, davalının takip konusu faturalara dayanak olarak düzenlediği hakedişlerden kesilmek üzere davacıya düzenlemiş olduğu faturalardan kaynaklı 9.712,75 TL ödemesi bulunduğu, diğer ödemelerin, takip konusu faturalar dışında
 davacının davalıya düzenlediği faturalar karşılığı yapıldığı, toplam fatura tutarı olan 164.160,63 TL'den davaya konu faturalar yönelik yapılan 9.712,75 TL ödemenin mahsubu ile davacının 154.447,88-TL alacağının bulunduğunun tespit edildiği, her ne kadar davalı tarafça fazla ödemenin takip konusu faturalara sayılması gerektiği belirtilmiş ise de emsal gösterilen karara dayanak dosyada ödeme belgelerinde hangi faturaya yönelik ödeme yapıldığına dair bir açıklama olmadığı, işbu dosyada ise ödeme belgelerinde ödemenin hangi faturaya yönelik yapıldığına ilişkin açıklama yer aldığından davalı itirazlarının yerinde görülmediği, itirazın iptali davalarının takiple sıkı sıkıya bağlı olduğu, davacı takipte fatura alacağına dayandığından davalı savunması doğrultusunda cari ilişkinin incelenmesinin mümkün olmadığı, davacı takip talebinde işlemiş faiz talep etmiş ise de TTK 1530. maddesinin konuluş amacının, mal tedarik sözleşmeleri kapsamında küçük ve orta ölçekli tedarikçiyi, büyük şirketlere karşı korumak amacıyla getirilmiş bir hüküm olduğu, tacirler arası satım sözleşmelerinde uygulanmasının söz konusu olmadığı, alacağın likit olduğu gerekçesiyle davanın kısmen kabulüne Kayseri 4.İcra
 Müdürlüğü'nün 2018/8967 sayılı dosyasında, 154.447,88 TL asıl alacak yönünden davalının itirazının iptali ile takibin 154.447,88 TL asıl alacak üzerinden devamına, fazlaya ilişkin talebini reddine, itirazın iptaline karar verilen 154.447,88 TL'nin takdiren %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -103,6 +114,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/3141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771772400)
 
 Davalı, cevap dilekçesi sunmamıştır.
 
@@ -120,6 +133,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/2154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769949200)
+
 Davalı ... Müdürlüğü vekili, tasfiye işlemlerinden tasfiye memurunun sorumlu olduğunu, kendilerinin yasal hasım olduklarını, dava açılmasına sebep olmadıklarını, yargılama masrafı ve vekalet ücretinden sorumlu olmadıklarını savunarak davanın reddini istemiştir.
 
 …
@@ -134,6 +149,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı ...vekilinin temyiz isteminin re
 …
 
 ## Yargıtay 3. HD 2022/1288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740790800)
 
 Davacı, alacaklı olduğu 1.000,00-TL miktarlı 03/03/2014 tanzim tarihli ve 04/10/2014 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/09/2019 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/12/2014 vade tarihli, 1.000,00 TL miktarlı 03/03/2014 tanzim tarihli ve 04/11/2014 vade tarihli senetleri Antalya 12. İcra Müdürlüğünün 2019/6573 esas sayılı dosyası ile ilamsız icra takibine koyduğunu, borçlu davalıların icra takibine itiraz ettiklerini, borçluların dilekçelerinde takibe konu edilen bonoların zamanaşımı süresinin dolduğunu, kambiyo vasfı özelliğini yitirdiğini, icra takibine konu edilemeyeceğini beyan ettiklerini, davalıların imzaya itirazının bulunmadığını, yapılan itiraz sonrasında arabuluculuk müessesine başvurulduğunu, uzlaşma sağlanamadığını belirterek Antalya 12.
 
@@ -151,6 +168,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle Adalet Bakanlığı’nın kan
 
 ## Yargıtay 11. HD 2021/2186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663709800)
+
 Davalı vekili, davalının davacı ile ticari ilişkisinin bulunmadığını beyan ederek, davanın reddini, asıl alacağın %20’sinden az olmamak üzere tazminata hükmedilmesini talep etmiştir.
 
 Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, takip konusu faturaların, kapalı fatura olduğu kapalı faturanın ödemeye ilişkin karine teşkil ettiği gerekçesiyle davanın kısmen kabulüne, davalı borçlunun Mersin 1. İcra Müdürlüğü'nün 2014/1949 Esas sayılı takip dosyasında yaptığı itirazın iptali ile takibin 15.087,43 TL üzerinden devamına, davalı takibe konu asıl alacak tutarı olan 15.087,43 TL’nin %20 oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine, 19.359,72 TL’lik fazlaya ilişkin talebinin reddine karar verilmiştir.
@@ -162,6 +181,8 @@ Dava, faturalara dayalı icra takibine itirazın iptaline ilişkindir. Davacın�
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin tüm, davalı vekilinin sair sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696628000)
 
 Davacı-birleşen dava davalısı vekili; müvekkili şirket ile Milli Savunma Bakanlığı İstanbul Tedarik Bölge Başkanlığı arasında 2014/38360 İhale kayıt numaralı sözleşme imzalandığını, ihale konusu işlerin yapılması için davalı şirket ile akdedilen 12.06.2014 tarihli sözleşme gereğince müvekkilinin edimlerini tam ve eksiksiz yerine getirdiğini, ödemeye ilişkin davalı tarafa çek ve teminat mektubu verildiğini, ancak davalı tarafça boyalı kumaşın teknik şartnamesindeki kumaş özelliklerine uygun olarak sağlam ve noksansız olarak teslim edilmediğini, teslim edilen malın renk tonu farklılığı nedeniyle teknik şartnameye uygun olmadığından ihale makamı tarafından reddedildiğini, malların tamamının kararlaştırılan tarihte teslim edilmeyip 10.09.2014 tarihinden sonra teslim edildiğini, davacı şirket tarafından 12.06.2014 tarihli sözleşmeye istinaden verilen 500.000,00 TL bedelli çekin; muaccel olması ve muaccel olduğu tarih itibariyle malın reddine ilişkin yapılan itirazın henüz sonuçlanmaması nedeniyle ödendiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile Finansbank A.Ş.
 
@@ -180,6 +201,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-birleşen dava daval�
 
 ## Yargıtay 15. HD 2021/386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638825700)
+
 Davacı vekili, davalının müvekkili kooperatife üyeliği sırasında, kooperatiften hayvan yemi, slaj vb. gibi hayvancılık ihtiyaçlarını gidermek için malzemeler aldığını, kooperatife süt vermeyi bırakan davalının cari hesaba dayalı kalan 60.283,09 TL borcunu ödemediğini, alacağın tahsili için başlatılan icra takibinin davalının haksız itirazı ile durduğunu ileri sürerek, itirazın iptaline, takibin devamına, asıl alacağın % 40'ından az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -189,6 +212,8 @@ Asıl dava, ortağın kooperatife olan borcuna dayalı başlatılan icra takibin
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle birleşen davada davacı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, asıl davada davacı vekilinin temyiz itirazının kabulü ile hükmün, asıl davada davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624638900)
 
 Davalı vekili, faturaların müvekkiline tebliğ edilmediğini, davacı ile yapılan konaklama sözleşmesi uyarınca hizmet aldığını, takip tarihine kadar bir miktarını ödemediğini, müvekkil cari hesabında borçlu olduğu 13.492,93 TL ‘nin banka havalesi ile ödediğini, borcunun bulunmadığını savunarak açılan davanın reddini istemiştir.
 
@@ -201,6 +226,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre; taraflar arasında konaklam
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazının reddine, (2) numaralı bentte açıklanan nedenlerle, (1) numaralı bent dışındaki diğer temyiz itirazının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2019/9069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521008100)
 
 Alacaklı ... tarafından borçlu Kapı Sistemleri Mümessillik San. ve Tic. Ltd. Şt. aleyhine iki adet faturaya dayanılarak 41.547,85 Euro asıl alacak ve 7.651,89 Euro işlemiş faizin tahsili için ilamsız icra takibi başlatıldığı, borçlunun itirazı üzerine takibin durduğu, alacaklı tarafından açılan itirazın iptali davası üzerine, İstanbul Anadolu 1.Asliye Ticaret Mahkemesinin 2012/430-2013/399 sayılı kararı ile 11.07.2013 tarihinde davanın kısmen kabulüne, davalı borçlunun Kartal 2. İcra Müdürlüğü'nün 2008/1295 E sayılı takip dosyasında itirazının kısmen iptali ile, takibin 41.547.85 EURO asıl alacak, 590.77 EURO işlemiş faiz olmak üzere toplam 42.138.62 EURO üzerinden devamına, asıl alacağa takip tarihinden itibaren 3095 sayılı yasanın 4/a maddesi gereğince (Yıllık % 9 oranını geçmemek üzere) faiz yürütülmesine, alacağın % 40 'ı oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verildiği görülmektedir.
 

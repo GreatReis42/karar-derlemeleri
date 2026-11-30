@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/7071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697374600)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 
 
 ## Yargıtay 6. HD 2021/2027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718997700)
+
 Davacı vekili; diş hekimi olan davalı ile 28/01/2010 tarihinde 4 adet implant diş yapımı ile 26/11/2011 tarihinde 5 adet porselen diş ve çıt çıt alt köprü yapımı konusunda anlaştıklarını, implantların yapım bedeli olarak 2.000 euro (5.666 TL) ve köprü ve porselen diş yapımı için de 1.750,00 TL ödendiğini, implant dişlerin ikişer kez düşerek müvekkilinin 4 yıldır diş yapımı dışında 7-8 kez ağzından tekrar ameliyat edildiğini, müvekkilinin çok eziyet çektiğini ve halen de sıkıntılarının devam ettiğini, davalının dişleri mesleğine uygun olarak yapmayarak müvekkiline verdiği zararlar için 5.666,00 TL implant yapımı, 1.750,00 TL porselen ve çıtçıtlı köprü yapımı karşılığı ile 452,00 TL faizi ve 3.000,00 TL manevi tazminat olmak üzere toplam 11.268,00 TL.nin dava tarihinden itibaren fazlaya ilişkin hakları saklı kalmak kaydı ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -45,6 +49,8 @@ Davacı vekili; diş hekimi olan davalı ile 28/01/2010 tarihinde 4 adet implant
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı veklinin tüm temyiz itirazlarının reddine, 2. bent uyarınca davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/8039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637341700)
 
 Davalı vekili, başvurunun reddini savunmuştur.
 
@@ -60,6 +66,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı(başvuran
 
 ## Yargıtay 3. HD 2020/5978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623131300)
+
 Davacılar, müşterek kızları ...'un davalı hastanede, davalı doktor ... tarafından 20.05.2009 tarihinde sol gözünden ameliyat edildiğini, doktorun kusuru nedeni ile sol gözünün görme yeteneğini kaybettiğini ileri sürerek; küçük ... için 150.000 TL maddi, 200000 TL manevi tazminat ile diğer davacılar ... ve ... için 75.000'er TL manevi tazminatın davalılardan tahsilini istemişler, yargılama sırasında maddi tazminat taleplerini ıslah ile 172.341,27 ye yükseltmişlerdir.
 
 Davalılar, yapılan operasyonda atfedilebilecek bir kusur bulunmadığını savunarak; davanın reddini dilemişlerdir.
@@ -73,6 +81,8 @@ Açıklanan bu ilkeler ışığında somut olay ele alınacak olursa, davalı do
 SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay 13.Hukuk Dairesi'nin (kapatılan) 06.11.2018 tarih 2016/29361 E.., 2018/10305 K. sayılı bozma ilamının kaldırılmasına ve hükmün yazılı gerekçeler ile davalılar lehine BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/1130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579248600)
 
 Davacılar, ...’nun 15.05.2010 tarihinde davalı hastanede, ... isminde bir kız çocuğunun dünyaya geldiğini, doğumu gerçekleştiren doktorun çocuğun sağ kolunda uyuşma olduğunu, iki gün sonra düzeleceğini belirttiğini, ancak çocuğun kolunda düzelmenin olmadığını, bunun üzerine davalı hastaneye başvurulduğunu, ancak hastanede fizik tedavi olmadığı gerekçesi ile geri çevrildiklerini, bunun üzerine ...
 
@@ -93,6 +103,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacılar yara
 
 ## Yargıtay 13. HD 2019/12860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558139500)
+
 Davacı, gözlerinde yüksek derecede hipermetrop ve astigmat rahatsızlığının olduğunu, küçük yaşlarından itibaren gözlük ve lens kullandığını, davalı Dr. ... tarafından muayane edildiğini, davacı, davalı doktora aile geçmişinden ve diğer aile bireylerinin laser operasyonu olamadıklarından bahsederek, kendisine başarılı bir operasyon yapılıp yapılmayacağını özellikle sorduğunu, davacının 08/06/2014 tarihinde davalı hastanenin Altunizade şubesinde davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası yapılan tespitlerde vaadedilenin aksine gözlerinin düzelmediğini ve gözünün lens ya da gözlük ile de çözümlenmeyecek şekilde bulanık bir şekilde görüşe mahkum edildiğini, bunun akabinde davacının davalı doktora yeniden muayene olduğunu ve davalı doktorun da ameliyat neticesinin bu şekilde sonuçlandığını, bu sonuçtan üzüntü duyduğunu, ancak durumu düzeltmek için de elinden herhangi bir şey gelmediğini beyan ettiğini, davacının davalı hastanede meydana gelen ameliyat nedeniyle fayda görmediği ve bu ameliyat giderlerinin iadesini, ayrıca diğer ilave muayene, tetkik ve başarısız ameliyat nedeniyle telafisi güç manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak
 kaydıyla 5.000,00 TL maddi ve 150.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 13. HD 2019/12604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646030900)
+
 Davalılar, davanını reddini dilemişlerdir.
 
 …
@@ -122,6 +136,8 @@ Somut olayda yargılama sırasında, gerek dairemizin bozma ilamının öncesind
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacıların temyiz itirazlarının reddine, 2. bent gereğince hükmün temyiz eden davalılar ...Vakfı ... Hastanesi ile ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645971500)
 
 Davalılar davanın reddini dilemişlerdir.
 
@@ -137,6 +153,8 @@ Müvekkil durumundaki hasta, doktor olan vekilden, titiz, dikkatli ve özenli da
 SONUÇ: Yukarıda açıklanan birinci bent gereğince, davacıların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/7116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514676500)
 
 Davacılar, mevcut evliliklerinden 18.08.2009 tarihinde gerçekleşen doğum neticesinde ikinci çocuklarına kavuştuklarını, davacılardan ...'ın, hamileliğinin başından itibaren düzenli kontrolleri için davalılara muayene ve takip olduğunu, davalı kadın doğum uzmanı ... isimli doktorunun tavsiyesi ve kararı ile birlikte doğumun, normal doğum yöntemiyle gerçekleştirilmeye çalışıldığını, doğum sırasında hekim kusuru nedeniyle bebeklerinin sağlığını yitirdiğini, aylarca süren bir yaşam mücadelesi veren bebeğin 02.03.2010 tarihinde doğum travmasına bağlı solunum yetmezliğinden hayatını kaybettiğini, ayrıca bebeğin ölümüne kadar sürekli devam eden tedaviler yüzünden maddi olarak da büyük kayıplar yaşadıklarını belirterek; davacılardan ... için 10.000,00 TL maddi tazminat, 100.000,00 TL manevi tazminat, diğer davacı ... içinde 10.000,00 TL maddi tazminat, 100.000,00 TL manevi tazminat olmak üzere toplam 220.000,00 TL'nin, davalılardan müştereken ve müteselsilen tahsiline, yargılama giderleri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep etmiştir.
 
@@ -154,6 +172,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının karar düzeltme talebinin 
 
 ## Yargıtay 17. HD 2019/6591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523837300)
+
 Davalı ..., davacıların maddi manevi tazminat taleplerinin fahiş olduğunu, tarafına yüklenen kusur oranını kabul etmediğini, davacıların araca 6 kişi bindiğini ve emniyet kemerini takmadıklarını bu nedenle müterafik kusurları bulunduğunu, davalı ... tarafından maddi zararları karşılandığından davanın reddini savunmuştur.
 
 …
@@ -165,6 +185,8 @@ Bu durumda mahkemece, yargılamanın devamı sırasında yürürlüğe giren 611
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının REDDİNE, (2), (3) ve (4) nolu bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/6121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515034000)
 
 Davalı doktor ve hastane vekili, meydana gelen zarar ile hastane arasında hiçbir illiyet bağının bulunmadığını, davalı doktorun olayda tamamen kusursuz bulunduğunu, ameliyat öncesi meydana gelebilecek sorunların davacıya açıkça anlatılıp kendisinden yazılı ve imzalı ... Onam Belgesi alındığını, ameliyat sonrası meydana gelen ... çaplı bazı sorunların giderilmesi için uygun görülen tedavilerin yapıldığını, ameliyat sonrası meydana gelen görme kaybının yapılan ameliyatın risklerinden birisi olduğunu belirterek davanın reddini dilemişlerdir.Birleşen dosyanın davalısı konumunda olan ...
 
@@ -184,7 +206,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın temyiz eden dava
 
 ## Yargıtay 13. HD 2019/4748 K.
 
-Davacı, dava dışı ...'in göğüs ağrısı ve gece hırıltısı şikayeti nedeniyle 06/02/2006 tarihinde ... Kartal Eğitim ve Araştırma Hastanesine başvurduğunu, yapılan poliklinik muayenesi sonrası kendisinden istenilen bazı tahlil ve tetkiklerden bir tanesi olan akciğer tomogrofisinin tetkik raporu yerine Kazım Demir isimli başka bir hastaya ait tomografi raporunun isim karıştırılması sonucu verildiği için kendisine biyopsi işleminin hatalı ve gereksiz yere yapıldığını, bu durumun idarenin hizmet kusurundan kaynaklandığı iddiasıyla ... 7.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521778100)
+
+Davacı, dava dışı ...'in göğüs ağrısı ve gece hırıltısı şikayeti nedeniyle 06/02/2006 tarihinde ... Kartal Eğitim ve Araştırma Hastanesine başvurduğunu, yapılan poliklinik muayenesi sonrası kendisinden istenilen bazı tahlil ve tetkiklerden bir tanesi olan akciğer tomogrofisinin tetkik raporu yerine ... isimli başka bir hastaya ait tomografi raporunun isim karıştırılması sonucu verildiği için kendisine biyopsi işleminin hatalı ve gereksiz yere yapıldığını, bu durumun idarenin hizmet kusurundan kaynaklandığı iddiasıyla ... 7.
 
 …
 
@@ -196,6 +220,8 @@ Ancak karışan söz konusu grafilerin sonucuna göre davacı Bakanlığında, b
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/4053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514075500)
 
 Davacı, böbrek taşı kırdırmak için gitmiş olduğu Özel ... Park Hastanesinde gözünde oluşan ağrı nedeniyle de muayene olduğunu yapılan yanlış teşhis ve tedaviler sonucunda sol gözünde %100 görme kaybının oluştuğunu, estetik olarak da gözün çıplak kullanılamayacak bir hal alarak renginin grileştiğini, tek gözüyle yaşamaya çalıştığını, davalı doktorların gerek teşhis gerek tedavi sürecinde özen yükümlülüklerine yerine getirmediklerini, hastane, ilaç muayene ve ameliyat masrafları yönünden de maddi zarara uğradığından olay tarihinden itibaren mevduata uygulanan en yüksek faizi ile birlikte 1.000,00 TL maddi, 250.000,00 TL manevi tazminata karar verilmesini istemiştir.
 
@@ -211,6 +237,8 @@ O halde mahkemece, göz hastalıkları konusunda rapor düzenlemeye ehil ve dona
 SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/3427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519475400)
 
 Davalı vekili, davanın reddini savunmuştur.
 

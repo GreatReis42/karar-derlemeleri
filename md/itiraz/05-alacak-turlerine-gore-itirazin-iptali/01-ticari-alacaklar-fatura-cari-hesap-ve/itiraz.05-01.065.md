@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982026000)
+
 Ticaret Ltd.Şti'ne ait faturaları da dahil ederek bu tutarları müvekkili şirketten tahsil etmeye çalıştığını, taraflar arasında cari hesap mutabakatının bulunmaması sebebiyle davacı tarafından ileri sürülen cari hesap tablosunun dikkate alınmasının mümkün olmadığını, ek rapor alınması gerektiğini,Davacı tarafça hukuka aykırı olarak yapılan haciz işlemi sebebiyle müvekkili şirketin uğradığı zararın bir faraziye olmadığını, haksız haciz yapılıp yapılmadığı hususunun istihkak davaları sonucunda verilecek karar ile tespit edilecek olup haksız haciz sebebiyle uğranılan zararın haksız fiil ve işlemin yapıldığı anda muaccel olduğunu, takas ve mahsup yönnüden istihkak davalarının sonuçlarının beklenmesi gerekirken aksi şekilde davanın kabul edilmesinin hatalı olduğunu,TBK m.139 son cümlede açıkça ''Alacaklardan biri çekişmeli olsa bile takas ileri sürülebilir.'' dendiğini ve takas hakkını ileri sürebilmek için alacağın çekişmeli olmasının önemli olmadığını, mahkeme kararında edimlerin özdeş olmadığı belirtilmişse de müvekkili şirketin tazminat talebinin de davacının işbu davadaki talebinin de paraya müteallik olup özdeş olduğunu, yasada alacakların hukuki sebeplerin özdeş olmasının
 kastedilmediğini, haksız haciz işlemi sebebiyle müvekkili şirketin uğradığı zararları talep hakkının bir para alacağı olup davacının işbu dava konusu talebinin de para alacağı olduğunu, müvekkili şirketin davacı şirketten haksız haciz ve muhafaza işlemleri sebebiyle söz konusu olan tazminat alacağı belirlenmeden, bu konudaki istihkak davalarının sonucu beklenmeden, itirazın iptaline karar verilmesinin kabul edilemeyeceğini, davacıya karşı açılmış olan İstanbul 15.İcra Hukuk Mahkemesinin 2017/491 E. ve İstanbul 4.İcra Hukuk Mahkemesinin 2017/802 E. sayılı dosyalarında yer alan delillerin değerlendirilmesi gerektiğini, müvekkili şirketin, ... ve ...
 
@@ -33,6 +35,8 @@ olduğu anlaşılmıştır.Bu durumda, Yerel Mahkemece dava ve takip konusu fatu
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 6. Asliye Ticaret Mahkemesi'nin 13/02/2020 tarih, 2017/848 E. 2020/153 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2023/1687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966053400)
 
 Davalı vekili cevap dilekçesinde özetle; huzurdaki davanın yetkili mahkemede açılmadığını, yetkili mahkemenin davalının davanın açıldığı tarihteki yerleşim yeri olan Ankara Mahkemeleri olduğunu, ...'nın dava dilekçesinde kendisine ait olup ...'ya sattığı fakat bedelini tahsil edemediğini ileri sürdüğü iş makinelerine ilişkin herhangi bir ayırt edici özelliğin yer almadığını, nitekim söz konusu araçların plaka veya şase bilgilerinin dahi bildirilmediğini, ayrıca ...'nın dava dilekçesinin ekinde bulunduğu belirttiği söz konusu iş makinelerinin satılması karşılığında düzenlenen faturaların üzerinde yer alan bilgilerin okunaklı olmadığını, bu nedenle ...'nın satış bedelini tahsil edemediğini ileri sürdüğü araçların hangi araçlar olduğunun tarafça anlaşılmadığını, ... ve ... muvazaalı işlemlerde ...
 
@@ -52,10 +56,14 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde; Erzurum ..İcra Müdürlü�
 
 ## İstanbul BAM 37. HD 2023/1678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907389800)
+
 K A R A R Dava, itirazın iptali talebine ilişkindir. Malkara Asliye Hukuk Mahkemesince, "... Somut davada taraflar arasındaki uyuşmazlığın İtirazın İptali (Ticari Satımdan Kaynaklanan) davası olduğu, bu nedenle yargılama konusunun ticaret mahkemesinin görev alanına girdiği, görev hususunun resen yargılamanın her aşamasında ele alınıp değerlendirilmesi gerektiği, ..." gerekçesiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "..., toplanan deliller birlikte değerlendirdiğinde, davacı asılın ticaret sicil müdürlüğünde kaydının bulunmadığı, vergisel sorumluluğunun bulunmadığı, bu durumda tacir sıfatının bulunmadığı, ayrıca davacının ticari işletmesinin bulunmadığı, dava konusunun satım sözleşmesi olduğu, bir davanın ticarî dava sayılabilmesi için, hem iki tarafın ticarî işletmesini ilgilendirmesi hem de iki tarafın tacir olması gerekli olduğu, özel yetkili olan Mahkememizce TTK 4. Maddede düzenlenen ticari davaların görülüp karara bağlanabileceği, davaya bakmaya genel yetkili mahkemelerin görevli olduğu ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 Mahkemeler arası uyuşmazlık davanın açıldığı tarihte Tekirdağ İli'nde ayrı bir Ticaret Mahkemesi bulunmaması nedeniyle Asliye Hukuk Mahkemesinde (ticaret mahkemesi sıfatı ile) açılan davanın, yargılama sırasında Tekirdağ İli'nde ayrı bir Asliye Ticaret Mahkemesi kurulması nedeniyle bu mahkemeye devredilmesi gerekip gerekmediği noktasında toplanmaktadır. Konu ile ilgili Yargıtay 3.HD'nin 2022/1991 E., 2022/3857 K. Sayılı kararı "Dava konusu edilen hukuki uyuşmazlığın meydana geldiği tarihte yürürlükte olan yasalara göre kurulmuş bulunan mahkemelerin uyuşmazlığı çözmesi ana kural olmakla birlikte bazen yasal düzenlemelerle böyle bir uyuşmazlığın çözümü yeni kurulan mahkemelere de verilebilmektedir (Yargıtay Hukuk Genel Kurulu'nun 18/05/2011 tarihli ve 2011/11-233 E. 2011/330 K., 04/04/2019 tarihli ve 2017/11-10 E. 2019/401 K. sayılı kararları ile Yargıtay 5. Hukuk Dairesi'nin 21/02/2022 tarihli ve 2022/1073 E. 2022/2686 K. sayılı kararı aynı yöndedir).
 
 ## Ankara BAM 22. HD 2023/1665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977431800)
 
 Davalı cevap dilekçesi sunmamıştır.
 
@@ -73,6 +81,8 @@ Dayanak Ankara 30.İcra Müdürlüğünün 2019/16879 Esas sayılı takip dosyas
 
 ## Ankara BAM 22. HD 2023/1663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977431400)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında kitap alışverişine ilişkin 18/02/2015 tarihinde bayilik sözleşmesi imzalandığını, 16/06/2016 tarihinde internet üzerinden B2B sistemi ile gerçekleştirilen ticari ilişki nedeniyle müvekkilinin sisteme girmek istediğini ancak sisteme giremediğini, davalı taraftan bu durumun düzeltilmesini talep ettiğini ancak netice alamadığını, bunun üzerine cari hesap kaydının istendiğini, davalı tarafça mutabık olunduğu bildirilen cari hesap kaydının müvekkiline gönderildiğini, müvekkilinin bu hesaba göre alacağını talep etmesine rağmen davalı tarafından ödeme yapılmadığını, cari hesap alacağının tahsili için başlatılan icra takibine haksız yere itiraz edildiğini belirterek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -89,10 +99,14 @@ Yukarıda açıklanan bilgi ve belgelere göre somut olayda her nekadar mahkemec
 
 ## İstanbul BAM 3. HD 2023/1640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901174700)
+
 Kaldırma kararı sonrası ilk derece mahkemesince yapılan yargılama sonunda; " İcra dosyası, davacı şirket tarafından kaçak elektrik tüketimi nedeniyle tahakkuk edilen fatura, kaçak elektrik tespit tutanağı, tüm dosya kapsamına göre alınan bilirkişi raporu hüküm kurmaya yeterli ve denetime elverişli olduğundan, mahkememizde de, davalının, davaya konu adreste, abone sözleşmesi yapılmaksızın, kaçak olarak, 4634652 tesisat nolu sayaçtan elektrik enerjisi kullandığının tespit edildiği ve buna ilişkin tespit tutanağı düzenlendiği, davacının düzenlemiş olduğu, kaçak elektrik tespit tutanağının, davalı tarafından aksinin ispat edilemediği, davacının, kaçak elektrik tespit tutanağına istinaden, Elektrik Piyasası Tüketici hizmetleri Yönetmeliği'nin 44, 45 ve 46.
 Maddeleri hükümleri gereğince, yapılan hesaplama ile tahakkuk ettirilen faturanın usulüne uygun düzenlendiği, davalı tarafından, düzenlenen faturaların ödendiğinin ispat edilemediği, davacının davalıdan takip tarihi itibariyle bilirkişi tarafından hesaplanan tutar kadar alacaklı olduğu, davalının icra takibine yaptığı itirazının yerinde olmadığı kanaati oluştuğu..." gerekçeleriyle 1-Davacının davasının kısmen kabulü ile, davalının İstanbul ...İcra Müdürlüğü’nün ... E. sayılı dosyasından, 3.972,30-TL. asıl alacak, 6.718,74-TL. işlemiş gecikme faizi, 1.209,36-TL. faizin KDV’si olmak üzere, toplam 11.900,40-TL. üzerinden yaptığı itirazın iptaline, asıl alacağa takip tarihinden itibaren %16,80 gecikme faizi ve faizin %18 KDV’si uygulanmak suretiyle takibin devamına, fazlaya ilişkin talebin reddine, 2-Kabul edilen alacağın, %20’si olan 2.380,08-TL. icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir. Karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur.
 
 ## İstanbul BAM 13. HD 2023/1625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950309900)
 
 Kur farkı alacağına dayanak olan ve yargılama sırasında dosyaya sunulan en son düzenlenen ve takibe konu edilen 07/03/2019 tarihli ... no.lu 9.982,36 TL tutarlı kur farkı faturası TL üzerinden düzenlenmesine rağmen davacı taraf icra takibini USD üzerinden yapıldığı ve Mahkemece de kur farkı alacağının Amerikan doları olarak hüküm altına alınmış olduğu, ancak kur farkı alacağının fatura tarihi ile ödeme tarihi arasındaki farktan kaynaklanan alacak olduğundan ancak Türk Lirası olarak istenebileceği, nitekim davacının Türk Lirası üzerinden düzenlediği kur farkı faturasına ilişkin Amerikan doları üzerinden icra takibi başlatıp alacak talebinde bulunmasının mümkün olmadığı,İİK. 67. maddesinde düzenlenen itirazın iptali davasında; usulüne uygun yapılmış ve itiraz edilmiş icra takibinin bulunması dava şartıdır, dolayısıyla takibe sıkı sıkıya bağlı olan itirazın iptaline ilişkin davada usulüne uygun şekilde yapılmış bir icra takibi bulunmadığının kabulü gerektiği, dava şartları, HMK'nın 115.maddesi uyarınca, istinaf aşaması dahil, yargılamanın her aşamasında resen gözetilir.
 Bu durumda Mahkemece davanın dava şartı yokluğu nedeniyle usulden reddi gerekirken yazılı gerekçe ve yanılgılı değerlendirme ile davanın kabulüne karar verilmesinin doğru bulunmamıştır.(Yargıtay 11. Hukuk Dairesinin 28.02.2023 tarih ve 2023/379Esas - 2023/1206 Karar sayılı kararı benzer mahiyettedir.)
@@ -102,6 +116,8 @@ Bu durumda Mahkemece davanın dava şartı yokluğu nedeniyle usulden reddi gere
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 20. Asliye Ticaret Mahkemesi'nin 24/02/2021 tarih ve 2020/253 Esas - 2021/181 Karar sayılı kararının HMK'nın 355, 353/1-b-2 maddeleri uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945167100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında; "...Toplanan deliller, alınan bilirkişi raporu, mahkememizce toplanmış usulüne uygun deliller olarak değerlendirilmiş buna göre, davacının ticari defter ve belgelerinin usulüne uygun olarak tutulduğu, tutulan bu defterlerdeki kayıtlara göre dava ve takip konusu faturaların davacı defterlerine işlendiği, davacının defter kayıtlarına göre takip tutarı kadar bakiye alacağının bulunduğu, bu alacağın takip ve tahsili istemiyle başlatmış olduğu icra takibinin yerinde olduğu, usulüne uygun olarak davetiye tebliğine rağmen davalının ticari defter ve belgelerinin mahkemeye ibraz etmemesi nedeniyle karşı tarafın usulüne uygun olarak tutulmuş ticari defterlerindeki kayıtları kabul etmiş sayıldığı, bu sebeple davalının borca itirazının haksız olduğu anlaşılmakla davanın kabulü ile itirazın iptaline, takibin devamına karar vermek gerekmiş, likit nitelikte faturaya dayalı alacağa haksız itiraz itiraz nedeniyle yasal koşulları oluşan icra inkar tazminatı talebinin de kabulüne karar verilmiş ve aşağıdaki gibi hüküm tesis edilmiştir.
 
@@ -123,6 +139,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 13. HD 2023/1581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946553200)
+
 166/2 hükmü uyarınca, bu mahkemelerden birinde verilen birleştirme kararının, diğer mahkemeyi ancak kararın kesinleşmesi sonucunda bağlayacağını, huzurdaki istinaf talebine konu olan, hukuka aykırı birleştirme kararı, farklı yargı çevrelerindeki mahkemelerde görülen davalar bakımından verilmiş olduğu için, birleştirme kararının bir nihaî karar niteliğinde olduğunu ve karara karşı istinaf kanun yolunun açık olduğunu, dolayısıyla ilk derece mahkemesi tarafından verilmiş olan birleştirme kararına karşı kanun yolunun birleşen davada verilecek karar ile değil; bir nihaî karar olduğu için kendi başına istinaf talebine konu edilebilecek bir karar olduğunu, açıklanan bu gerekçeler ışığında, istinaf taleplerinin usulüne uygunluğu bakımından herhangi bir şüphe bulunmadığını, Davalının birleştirme talebinin usule ve hukuka aykırı olduğunu, HMK m. 166 uyarınca birleşme için aranan şartların sağlanmadığını ilk derece mahkemesinin davalı tarafından ileri sürülen birleştirme talebi doğrultusunda İstanbul Anadolu 7.
 Asliye Ticaret Mahkemesinden görüş aldığını ve bu görüşte davaların birleştirilmesine gerek olmadığının ifade edildiğini, Huzurdaki davanın, satım sözleşmesinden kaynaklanan faturanın ödenmemesine ilişkin itirazın iptali davası olduğunu, birleşme talep edilen davanın ise bir tek satıcılık ilişkisinden doğan tazminat davası olduğunu, dolayısıyla burada HMK m. 166 uyarınca ne aynı ne de benzer bir uyuşmazlık söz konusu olduğunu, iki davanın konusu ve taleplerin birbirinden tamamen ayrı ve bağımsız olduğunu, nitekim ilk derece mahkemesinin de ilk olarak bu doğrultuda birleştirme talebinin reddine karar verdiğini, hâl böyle iken ilk derece mahkemesinin bu kararından rücu ederek dosyaların birleştirilmesine karar vermesinin çelişkili olmakla birlikte hukuka aykırı olduğunu, Davalının, huzurdaki davanın İstanbul Anadolu 7. Asliye Ticaret Mahkemesi nezdindeki dosya ile birleştirilmesini talep etmiş olduğunu, öncelikle İstanbul Anadolu 7. Asliye Ticaret Mahkemesi nezdindeki davanın müvekkil şirkete tebliğ edilmediğini, ne var ki davalının cevap dilekçesindeki açıklamalardan iki davanın birleştirilmesi için HMK m.
 
@@ -131,6 +149,8 @@ Asliye Ticaret Mahkemesinden görüş aldığını ve bu görüşte davaların b
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955088900)
 
 Dava, fatura alacağından kaynaklanan bakiye alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -147,6 +167,8 @@ Bu durumda davalı şirkete ait e-posta belirtilen borç miktarına aykırı olm
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974415600)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında sözleşme ilişkisinin bulunmadığını, malların ve faturaların teslim edilmediğini, müvekkilinin adresinin Etimesgut olduğunu, adresi itibariyle Ankara Batı icra müdürlükleri ve mahkemelerinin yetkili olduğunu, mutabakat belgesindeki imzanın müvekkilinin yetkilisine ait olmadığını, ispat yükünün davacı üzerinde bulunduğunu savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -168,6 +190,8 @@ Dayanak Ankara 29.İcra Müdürlüğünün 2019/1752 Esas sayılı takip dosyas�
 
 ## İstanbul BAM 37. HD 2023/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899996300)
+
 K A R A R Dava, sermaye piyasası mevzuat gereğince verilen lisansın yeni kurulacak aracı şirkete devri sözleşmesinden kaynaklanan itirazın iptali talebine ilişkindir. Asliye Hukuk Mahkemesince, uyuşmazlığın ticaret mahkemesinin görev alanına girdiği gerekçesiyle görevsizlik kararı verilmiştir. Asliye Ticaret Mahkemesince, uyuşmazlığın genel hükümler uyarınca çözümlenmesi gerektiği ve davacının tacir olmadığı gerekçesiyle görevsizlik kararı verilmiştir.6102 sayılı Türk Ticaret Kanunu (TTK)’nın 3. maddesi hükmüne göre bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir. Ticari davalar ise aynı Kanunun 4/1 maddesinde tanımlanmıştır.
 Bu maddeye göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile ticari nitelikteki çekişmesiz yargı işleri ve tarafların tacir olup olmadıklarına bakılmaksızın Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkındaki 962 ilâ 969 uncu maddelerinde, 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580. maddelerinde; fikrî mülkiyet hukukuna dair mevzuatta; borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde ve bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.
 Bu maddeye göre bir davanın ticari dava sayılabilmesi için tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın maddede altı bent halinde sayılan davalardan olması gerekir.
@@ -176,6 +200,8 @@ Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ti
 Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, Kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
 
 ## İstanbul BAM 15. HD 2023/1514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989871100)
 
 Tesisleri'nin müvekkili şirket tarafından işletilmesi 30/03/2017 tarihinden itibaren olduğunu, dolayısıyla borç ilişkisi zaman itibariyle somut olaya uygun olmadığını, aynı şekilde davacı tarafından sunulan 28/12/2016 tarihli ... nolu, 6.490,00 TL bedelli ... Tabela Reklamları açıklamalı faturada adı geçen ... isimli yazıhanede müvekkili şirketin hiçbir şekilde malik, işleten, kiracı, alt kiracı ve tahsis belgesi sabihi vs. sıfatına sahip olmadığını, huzurdaki davanını muhatabı olmasının mümkün olmadığını, haricen edinilen bilgiye göre Dudullu Tesisleri ve ...'da reklam tabelası yapılma işi ilgili adreslerde faaliyet gösteren ve müvekkili şirketten önceki acente olan ... Seyahat Ltd. Şti. ile ... Limited Şirketi arasındaki sözleşmeye istinaden 2014 yılında yapıldığını ve ücretlerinin ödendiği bilgisi alındığını, davaya konu işin alacaklısı hiçbir zaman davacı olmamışken, müvekkili şirketin de hiçbir zaman borçlusu olmadığını, davacının iyiniyetli bir davranışının olmadığını, söz konusu faturalara ait iş ilişkisi sadece ... Şirketi ile ...
 Mimarlık Şirketini ilgilendirdiğini belirterek, huzurdaki davanın bu şirketlere ihbarını, haksız ve kötüniyetli davacının redolunan meblağın %20'sinden aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesini, davanın reddine karar verilmesini talep etmiştir.Mahkemece, davacı tarafından İstanbul ...

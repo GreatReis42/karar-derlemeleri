@@ -8,8 +8,8 @@ konu:
   - "IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR"
 bolum: "03-04"
 parca: "9/11"
-sira: "3267-3281"
-karar_sayisi: 15
+sira: "3268-3283"
+karar_sayisi: 16
 onceki: "sikayet.03-04.008.md"
 sonraki: "sikayet.03-04.010.md"
 kaynak_pdf: "https://drive.google.com/file/d/14tGrLA3RyIlJ8sOBsb74arght3QINNRR/view"
@@ -18,28 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR
 
-> Av. Hakan Dimdik, "İcra Hukukunda Şikâyete İlişkin Emsal Kararlar" › §3. TARAFLAR, GÖREV, YETKİ VE YARGILAMA USULÜ › IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR · parça 9/11 · sıra 3267-3281. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## İstanbul BAM 44. HD 2026/1118 K.
-
-Davalı vekili cevap dilekçesinde özetle; Müvekkili ...'un 19/03/2019 tarihine kadar davacı şirketin ortağı olduğunu, .... Noterliğinin 19/03/2019 tarihli ... yevmiye nolu Limited Şirket Pay Devri Sözleşmesi ile şirkette bulunan ortaklık hissesini...'a devrettiğini, davalının, şirket ortağı olduğu süre içerisinde Türk Ticaret Kanunu hükümlerine uygun olarak şirkete defalarca borç para verdiğini, şirkete borç olarak verilen paraların bir kısmı şirket tarafından davalı müvekkiline ödendiğini, ancak 277.985,00 TL bakiye borcun ödenmediğini, davalı tarafından borçlu şirkete, bakiye alacağın ödenmesi için ....
-
-…
-
-İlk Derece Mahkemesi kararıyla; Davanın açıldığı 23/12/2021 tarihi itibarıyla icra takibinin kesinleşmesi nedeniyle davacı tarafından ... ....İcra Müdürlüğü'nün ... Esas sayılı dosyasındaki borcun davacı tarafından tamamen ödendiği anlaşılmaktadır.
-
-…
-
-Davacı vekili istinaf dilekçesinde özetle; davalı tarafça başlatılan ilamsız icra takibinde ödeme emrinin usulsüz tebliğ edildiğini, bu durumun... 3.
-
-…
-
-İstanbul .... İcra Müdürlüğü'nün ... Esas sayılı dosyasında, davalı alacaklı tarafından, davacı aleyhine 277.985,00 TL., asıl alacak, 3.358,67 TL., işlemiş faiz olmak üzere toplam 281.343,67 TL., alacağın tahsili amacı ile ilamsız icra takibi başlatıldığı, davacı tarafından icra mahkemesinde, icra dosyasından gönderilen ödeme emrinin usulsüz tebliğ edildiği gerekçesi ile dava açıldığı, İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2019/983 Esas, 2019/1026 Karar sayılı kararı ile yapılan tebligatın usule uygun yapıldığı gerekçesiyle şikayetin reddine karar verildiği, işbu karara karşı istinaf başvurusunun esastan reddine karar verildiği, kararın temyiz edilmesi neticesinde, Yargıtay 12. Hukuk Dairesinin 2021/934 Esas-2021/7122 Karar sayılı ilamı ile usulsüz tebligat şikayeti yerinde görülerek ilk derece mahkemesi kararının bozulmasına karar verildiği, bozma kararı neticesinde, İstanbul Anadolu 3. İcra Mahkemesi'nin 26/10/2021 tarihli, 2021/379 esas, 2021/676 karar sayılı kararı ile, İstanbul ....İcra Müdürlüğü'nün ...
-Esas sayılı dosyada borçluya gönderilen ödeme emri tebliğ tarihinin 27.09.2019 tarihi olarak DÜZELTİLMESİNE, davacı borçlu hakkında yapılan takibin DURDURULMASINA karar verildiği, kararın 13/01/2022 tarihinde kesinleştiği, davacı tarafından 09.03.2021 tarihinde icra dosyasına 372.407 TL’nin ödendiği anlaşılmıştır.
-
-…
-
-Usûl ve yasaya uygun ... .... Asliye Ticaret Mahkemesi'nin .../12/2023 tarih ve 2021/... E., 2023/... K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
+> Av. Hakan Dimdik, "İcra Hukukunda Şikâyete İlişkin Emsal Kararlar" › §3. TARAFLAR, GÖREV, YETKİ VE YARGILAMA USULÜ › IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR · parça 9/11 · sıra 3268-3283. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 45. HD 2026/931 K.
 
@@ -68,6 +47,8 @@ Somut olayda; tedbir talep eden davalı taraf Ezine İcra Müdürlüğünün 202
 
 ## İzmir BAM 8. HD 2026/828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201652700)
+
 Davacı vekili birleşen 2026/62 E. sayılı dosyasına verdiği dava dilekçesinde özetle; müvekkili şirket aleyhine İzmir 1. Asliye Ticaret Mahkemesi ' nin 2024/119 Esas sayılı dosyası ile tazminat davası açıldığını, yargılama esnasında iyi niyetten yoksun ve haksız bir şekilde müvekkili şirketin taşınır , taşınmaz malları ile 3. kişilerdeki hak ve alacaklarına ihtiyati haciz konulmasının talep edildiğini, ilgili kararın İzmir 12.
 
 …
@@ -78,6 +59,8 @@ Davacı vekili birleşen 2026/62 E. sayılı dosyasına verdiği dava dilekçesi
 İhtiyati haczin teminat karşılığında kaldırılması ve aşkın olduğu iddiası ile kaldırılması istemlerinde, şikayete konu edilen ihtiyati haciz kararının ihtiyati tedbir niteliğinde bir karar olduğu görülmekle, bu kararın infazına ilişkin inceleme görevi, tazminat davasının yargılamasında görevli olan ve tedbir kararını veren İzmir 1. Asliye Ticaret Mahkemesine aittir.
 
 ## Sakarya BAM 7. HD 2026/706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207698000)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının talebinin haksız ve mesnetsiz olduğu davacının T. Emlak Katılım Bankası A.Ş.
 
@@ -107,6 +90,8 @@ Nitekim mahkemenin bu yöndeki ihtiyati tedbir kararı, infazda tereddütlere se
 İstanbul Anadolu ... Asliye Ticaret Mahkemesinin ..../01/2026 tarih, 2025/... E., sayılı ara kararının HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2026/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203628000)
 
 Davacı vekili dava dilekçesinde özetle; ...sermayesinde bulunan %40 hissenin ...'e satışına ilişkin 30/03/1998 tarihli sözleşmeye ek 21/04/1999 tarihli sözleşme uyarınca 30/03/2000 tarihinde ödenmesi gereken toplam 16.643.000,00-USD ana para+faiz tutarındaki ikinci taksit bedelinin alıcı tarafından 03/04/2000 tarihinde, 4 gün gecikmeli olarak ödendiğini, vadesinde ödenmeyen taksit borcu için tahakkuk ettirilen 226.950,00-EUR cezai şart ve 16.811,00-USD gecikme faizinin, müvekkili idarenin 18/04/2000 tarihli yazısı ile alıcı ...'den istenildiğini, ancak ...'in 24/04/2000 tarihli yazısında taksit bedeline ilişkin havalenin 30/03/2000 tarihinde yapıldığını, dolayısıyla herhangi bir gecikmenin olmadığını ileri sürerek bu tutarları ödemediğini, müvekkili idare tarafından ...'e gönderilen 03/05/2000 tarihli yazıda söz konusu tutarların ödenmemesi halinde yasal yollara başvurulacağının bildirildiğini, bu yazıda verilen sürenin sona erdiği 16/05/2000 tarihine kadar yine bir ödeme yapılmadığını, bunun üzerine müvekkili idarenin, toplam 243.761,00-USD alacağının banka tarafından düzenlenen teminat mektubundan tazmini için 02/06/2000 tarihinde bankaya bildirimde bulunulduğunu, ancak banka
 tarafından teminat mektubunun 30/03/2000 tarihinde ödendiği belirtilerek, herhangi bir ödeme yapılamayacağının bildirildiğini, müvekkili idare tarafından bankaya 09/06/2000 tarihinde tekrar yazı yazıldığını, ancak banka tarafından herhangi bir işlem tesis edilmediğini, bunun üzerine davalı banka aleyhine 250.273,00-USD'nin tahsili için ....
@@ -141,6 +126,8 @@ Davalı ... vekili cevap-itiraz dilekçesinde, davacılar tarafından takip konu
 
 ## İzmir BAM 14. HD 2026/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202798900)
+
 Bu kapsamda ihtiyati tedbir yolu ile icra takip işlemlerini durdurur şekilde ve daha önce verilen ihtiyati haciz kararının infazını durdurur şekilde ihtiyati tedbir kararı verilemeyeceğinden yerinde görülmeyen icra takibinin teminat karşılığı durdurulmasına yönelik ihtiyati tedbir talebinin reddine, İİK 266.maddesi kapsamında icra takibine konu borç karşılığı Kemalpaşa İcra Müdürlüğünün 2025/2161 Esas sayılı icra dosyasına sunulan ....Bankası 11.12.2025 tarihli TMDZ25-... numaralı 36.516.813,40 TL bedelli teminat mektubu karşılığında mahkememizce konulan 02.12.2025 tarihli ihtiyati haczin teminat mektubuna kaydırılmasına'' dair karar verilmiştir.
 
 …
@@ -149,9 +136,13 @@ Bu kapsamda ihtiyati tedbir yolu ile icra takip işlemlerini durdurur şekilde v
 
 ## İstanbul BAM 37. HD 2026/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191904300)
+
 Dava, Şikayet (İcra Memur Muamelesi) talebine ilişkindir. İstanbul Anadolu ...İcra Mahkemesince,"...ihtiyati haciz hakkında bir takibin bulunmadığı, ihtiyati haczin ihtiyati tedbir niteliğinde olduğu değerlendirilerek ihtiyati haczin infazına ilişkin şikayetlerin de kararı veren Mahkemesince incelenmesi gerektiği kanaatine varılmakla şikayetin HMK 114/1-c maddesine göre usulden reddine, dosyanın kararı veren İstanbul Anadolu ....Asliye Ticaret Mahkemesi'ne (2025/575 E)gönderilmesine..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Adana BAM 9. HD 2025/2337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180799200)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... tarafından borçluları diğer davalı ... ve müvekkil ... olan keşide tarihi 07.08.2020, vade tarihi 07.10.2020 tarihli 230.000-USD meblağlı senede dayanılarak ... Asliye Ticaret Mahkemesi'nin 2023/161 D. İş ve 2023/160.
 
@@ -164,6 +155,8 @@ Davacı vekili dava dilekçesinde özetle; davalı ... tarafından borçluları 
 Somut olayda, davacının ... İcra Müdürlüğü'nün 2023/32262 Esas sayılı takip dosyasına konu senetten dolayı borcunun olmadığı, davalıları tanımadığı, senetteki imza ve yazıların eli ürünü olmadığı, davalıların fikir ve eylem birliği içerisinde sahte olarak senedi oluşturulduğunu bu nedenlerle borçlu olmadığının tespitini talep ettiği, İİK'nun 72/3 maddesi uyarınca takipten sonra açılan menfi tespit davalarında takibin durdurulmasına karar verilemeyeceği, davacının senetlerin sahte oluşturulduğu iddialarının yargılamaya gerektirdiği, sahtecilik iddialarına ilişkin olarak açılmış bir ceza davası sonucu verilmiş bir mahkumiyet kararı bulunmadığı, dosya kapsamı itibarı ile HMK 389 maddesi uyarınca yaklaşık ispat şartlarının bu aşamada gerçekleşmediği, anlaşılarak ilk derece mahkemesince verilen kararın usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İzmir BAM 4. HD 2025/2019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175996800)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili şirket hakkında açılan İzmir 3. ATM'nin 2014/893 Esas sayılı dosyası ile görülen 15.06.2012 tarihli tazminat davası ile İzmir 3.
 
@@ -186,6 +179,8 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf iste
 
 ## İstanbul BAM 13. HD 2025/1896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184220100)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava; İstanbul Anadolu 15. İcra Müdürlüğü'nün ... esas sayılı kambiyo takibine dayanak bonodan ötürü davalıya borçlu olmadığının tespiti istemli menfi tespit davasıdır. Davacı tarafından eldeki menfi tespit davası ikam edilmeden önce İstanbul Anadolu 5 Asliye Ticaret Mahkemesi'nin 2025/327 D.İş sayılı dosyası üzerinden, icra veznesine yatacak paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı verilmesi talep edilmiş, mahkemece 2025/327 D.İş, 2025/288 Karar sayılı ve 11/03/2025 tarihli karar ile istemin %15 teminat mukabilinde kabulüne karar verilmiştir. Bu karara karşı aleyhine ihtiyati tedbir kararı verilen tarafından itiraz kanun yoluna başvurulmuştur.
 Davacı tarafından ihtiyati tedbir kararı akabinde, arabuluculuk süreci tamamlanarak 21/04/2025 tarihinde eldeki menfi tespit davası ikame edilmiş, mahkemece, menfi tespit davasının eki sayılan ihtiyati tedbir dosyasına sunulan itiraz duruşmalı olarak değerlendirilmiş ve 18/07/2025 tarihli ara karar ile tedbire itirazın reddine karar verilmiştir. Davalı yanca tedbire itirazın reddine dair bu karara karşı istinaf kanu yoluna başvurulmuştur. İstanbul Anadolu 15. İcra Dairesi'nin ... esas sayılı takip dosyası kapsamından; davalının davacı aleyhine, 250.000,00-Euro bedelli, 02/10/2024 tanzim tarihli, 05/02/2025 vadeli bonoya dayalı olarak toplam 250.000,00-Euro alacağın tahsili talebiyle kambiyo senetlerine özgü icra takibi başlattığı anlaşılmıştır.İİK'nın 72/3. maddesi uyarınca; icra takibinden sonra açılan menfi tespit davasında tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak borçlu gecikmeden doğan zararları karşılamak ve alacağın %15'inden az olmamak kaydıyla göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yolu ile icra veznesindeki paranın alacaklıya verilmemesini isteyebilir.
 6100 Sayılı HMK'nın 389/1 fıkrası uyarınca; mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. Yine 6100 Sayılı HMK'nın 390/3 maddesine göre, tedbir talep eden, öncelikle tedbir istemine ilişkin dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden haklılığını yaklaşık olarak ispat etmek zorundadır. Buradaki ispatın ölçüsü, “yaklaşık ispat” kuralına göre belirlenir.Somut olayda, dosya içeriği delillere göre, HMK.
@@ -196,6 +191,8 @@ Davacı tarafından ihtiyati tedbir kararı akabinde, arabuluculuk süreci tamam
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2025/1863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182134400)
 
 "...Mahkememizin 2025/305 E.
 Sayılı dosyasında 14.04.2025 tarihli ara kararı ile, "1-Davacının ihtiyati haciz talebinin, takine konu edilen asıl alacak miktarı olan 1.746.880,00.- TL yönünden ve bu meblağın %30'u oranında teminat mukabilinde KABULÜNE, 2-Davalının yedinde veya üçüncü şahısta olan taşınır ve taşınmaz malları ve alacakları ile diğer haklarının borca yetecek miktarının İHTİYATİ HACZİNE, 3-Miktarı ve nevi tayin edilen teminatın mahkeme veznesine yatırıldığına dair belge ibraz edildiğinde, kararın bir suretinin İİK'nın 261. maddesi gereğince 10 gün içinde Mahkememiz yargı çevresindeki icra dairesinde infaz edilmek üzere alacaklıya verilmesine," şeklinde karar verildiği ve Gebze İcra Müdürlüğünün 2024/32367 Esas sayılı dosyasında ihtiyati hacizlerin tatbik edildiği, davalı-alacaklı tarafından, davacı-borçlu hakkında 02/12/2024 tarihinde icra takibine başlandığı, örnek 7 ödeme emrinin düzenlenerek 08/12/2024 tarihinde davacı-borçluya tebliğ edildiği, davacı-borçlu tarafından 04/12/2024 tarihinde icra takibine itiraz edilerek takibin durdurulduğu, davacı-borçlu hakkında Gebze İcra Müdürlüğü'nün 2024/32367 Esas sayılı dosyasında yapılmakta olan haciz/ihtiyati haciz sonrası icra işlemlerine karşı,
@@ -208,3 +205,27 @@ Sayılı dosyasında 14.04.2025 tarihli ara kararı ile, "1-Davacının ihtiyati
 …
 
 İhtiyati tedbir talebinin KISMEN KABULÜ ile İİK'nın 72/3. maddesine göre .. TL'nin %..si oranında belirlenen .. TL'nin davacı tarafından mahkeme veznesine nakit olarak yatırılması veya aynı miktarda kesin banka teminat mektubu sunulması mukabilinde, .. İcra Dairesinin.. Esas sayılı takip dosyasında, tedbiren icra veznesine giren paranın alacaklıya verilmemesine, …
+
+## Adana BAM 9. HD 2025/1560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159150400)
+
+Davacı vekili dava dilekçesinde özetle; davalı şirket ile müvekkil şirket arasında 26.12.2014 tarihinde ... ili ... ilçesi 914 ada 23 numaralı parsel üzerine yapılacak inşaat işlerinin yapı denetim işleri ile ilgili olmak üzere protokol tanzim edildiğini, tarafların iş bedelini 320.000,00 TL olarak belirlediklerini, protokole göre 60.000,00 TL nakit ödeme yapıldığını, bu kapsamda 160.0000,00 TL tutarlı çek keşide edildiğini, çeklerin davalı tarafa 17.01.2015 tarihli 580 nolu ödeme makbuzu ile teslim edildiğini, sözleşmenin damga vergisinin davalı tarafça üstlenildiğini ve damga vergisi bedelinin 4.122,00 TL olarak müvekkil tarafından davalı tarafa ödendiğini, iş bedelinin davalı tarafından 51.310,00 TL olarak müvekkil şirketten tahsil edildiğini, sözleşmenin fesih aşamasında 70.676,00 TL’nin müvekkil şirket tarafından mal müdürlüğüne yatırılan kısmının davalı tarafından tahsil edildiğini, davalı tarafa yapılan ödemeler toplamının 346.108,00 TL olduğunu, sözleşmenin fesih tarihi itibari ile inşaat tamamlanma seviyesi olan % 22 oranı ile davalı taraf alacağının 120.000,00 TLolduğunu, davalı tarafa 226.108,00 TL fazla ödeme yapıldığını, fazla ödemenin tahsili nedeni ile ...
+
+…
+
+Davalı ... cevap dilekçesinde özetle; Davacı tarafça hesaplanan 120.000,00 TL tutara itirazlarının bulunmadığını, ödenen damga vergisi tutarına da itirazlarının bulunmadığını, ancak 60.000,00 TL nakit ödemeye ilişkin belge bulunmadığı ve ödemenin yapılmadığını, davacı tarafından iddia edilen ilk % 10’luk hakediş 51.310,00 TL ile inşaatın gelindiği seviye esas alınarak ödenmesi gereken tutarın 70.676,00 TL’nin davacı tarafça yatırılmadığını, bu tutarın yapı sahibi ... tarafından ... Mal Müdürlüğü’ne ödendiğini, ... tarafından Mal Müdürlüğü’ne 05.01.2015 ve 23.06.2017 tarihlerinde ödenen tutarın davacı tarafından talep edilmesinin uygun olmadığını, müvekkil şirket tarafından davacıya karşı ...
+
+…
+
+Somut olayda, davalı cevap dilekçesinde davaya konu alacağa karşı takas def'i ve mahsup itirazının ileri sürüldüğü anlaşılmakta olup, ilk derece mahkemesince davalının takas ve mahsup talebine konu ... İcra Müdürlüğü'nün ... Esas ve ve ... Esas sayılı dosyaları hakkında davalının İcra Hukuk Mahkemesi'nden icranın geri bırakılmasını istediği ve buna ilişkin davanın derdest olduğu belirtilerek bu davaların takibin iptali sonucunu doğurabileceği gerekçesiyle takas ve mahsup talebinin şartları oluşmadığından reddine karar verilmiş ise de, ilk derece mahkemesince davacının sözkonusu icra takiplerine takipleri hakkında açtığı icranın geri bırakılmasına yönelik davaların neticelenmesinin beklenmesi ve bu suretle davalının takas ve mahsup talebinin oluşacak sonuca göre değerlendirilmesi gerekirken, yazılı gerekçeyle davalının takas ve mahsup talebinin reddi doğru olamış, davalı vekilin istinaf başvurusu bu sebeple yerinde görülmüştür.
+
+## Kayseri BAM 6. HD 2025/1502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167434600)
+
+Uyuşmazlığa esas teşkil eden İstanbul 31. İcra Dairesi'nin... Esas sayılı icra takip dosyasının Uyap kayıtlarının incelenmesinden, itiraz eden tarafından ihtiyati tedbir talep eden taraf aleyhine 13.250.000,00-Euro asıl alacak ve 89.392,12-Euro işlemiş faiz olmak üzere toplam 13.339.392,12-Euro alacağın tahsili için icra takibi düzenlendiğini anlaşılmıştır.
+
+…
+
+Kayseri 1.Asliye Ticaret Mahkemesi'nin 2025/355 Esas sayılı, 26/05/2025 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle itiraz eden karşı taraf davalı ... LTD. ŞTİ vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …

@@ -20,4 +20,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2025/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124173900)
+
 Kararın davacı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince, uyuşmazlığın 634 sayılı Kat Mülkiyeti Kanunu'ndan (634 sayılı Kanun) kaynaklanan aidat ve ortak giderlerin ödenmemesine dayalı başlatılan icra takibine konu borcun menfi tespiti istemine ilişkin olduğu, 634 sayılı Kanun'dan kaynaklanan bu uyuşmazlıkta, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/B maddesi uyarınca zorunlu arabuluculuğa başvurunun dava şartı olduğu, dava öncesi icra takibi başlatılmasının sonuca etkisinin olmadığı gerekçesiyle istinaf başvurusunun esastan reddine kesin olarak karar verilmiştir.

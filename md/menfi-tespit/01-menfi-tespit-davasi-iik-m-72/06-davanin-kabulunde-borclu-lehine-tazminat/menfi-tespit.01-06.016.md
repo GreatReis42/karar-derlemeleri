@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078830300)
+
 Bir kambiyo senedi düzenleyip veren ve bu senedi alan herkes, bütün hukuki işlemlerin yapılmasına temel teşkil eden bir gayeye ulaşmak istemektedir. İşte bu gaye bir kambiyo senedinde mündemiç hakkın doğumu ve devri açısından hukuki sebebi teşkil eder. Kambiyo senedi düzenlenmesi dolayısıyla ortaya çıkan ilişki “kambiyo ilişkisi” ismiyle anılmaktadır. Kambiyo senedi vermek suretiyle borç altına giren borçlu “kambiyo taahhüdü”nde bulunmuş olur. Kambiyo ilişkisinin altında esas itibariyle bir asıl /temel borç ilişkisi vardır. Kambiyo senedinden kaynaklanan talebin geçerliliği, temel ilişkiden kaynaklanan temel talebin ve bununla ilgili olarak taraflar arasında varılmış amaca ilişkin mutabakatın geçerliliğinden tamamen bağımsızdır. Kambiyo senedinden doğan talep hakkına kambiyo hukuku, temel talebe ise bu talebin ait olduğu hukuk kuralları uygulanır. Kambiyo senedinin bir illete bağlı olması gerekmez ve kural olarak ispat yükü kambiyo senedinin bedelsiz olduğunu ileri süren tarafa aittir. 2004 sayılı İcra ve İflas Kanunu'nun 72. maddesi gereğince borçlu icra takibinden önce veya takip sırasında borçlu olmadığını ispat için menfî tespit davası açabilir.
 Kural olarak, bir vakıadan kendi lehine haklar çıkaran/iddia eden taraf, o vakıayı ispat etmeye mecburdur (TMK m. 6 m.). İspat yüküne ilişkin bu genel kural, menfi tespit davaları için de geçerlidir. Yani, menfi tespit davalarında da tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, bu genel kural uygulanır. Bu davalarda da bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf o vakıayı ispat etmelidir.Menfi tespit davasında borçlu ya borçlanma iradesinin bulunmadığını ya da borçlanma iradesi bulunmakla birlikte daha sonra ödeme gibi bir nedenle ortadan kalktığını ileri sürebilir. Borçlu borcun varlığını inkâr ediyorsa, bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşer. Borçlu varlığını kabul ettiği borcun ödeme gibi bir nedenle sona erdiğini ileri sürüyorsa, bu durumda doğal olarak ispat yükü kendisine düşecektir.
 
@@ -34,8 +36,7 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 61
 
 ## Bursa BAM 5. HD 2024/1586 K.
 
-Davacılar vekili, müvekkilleri aleyhine icra takip dosyası ile alacaklı tarafça takip başlatıldığını, alacaklı tarafından takibe konu olan borcun kaynağını teşkil eden senetlerin müvekkili ile alacaklı arasında imzalanan satış sözleşmesine karşılık verilmekle birlikte takibe konu edilen dokuz adet senet bedelinin muhtelif zamanlarda ödenmiş olmasına rağmen ödemelere karşılık senetlerin müvekkillerine teslim edilmediğini ve davalı tarafça işbu davaya konu haksız takibe konu edildiğini, dilekçe ekinde sunulan Yapıkredi Bankası hesap dökümünden anlaşılacağı üzere müvekkillerinden ... hesabından ... cihaz ödemesi açıklamasıyla 30/11/2015 tarihinde 5.750 TL ve yine aynı tarihte 7.650 TL olmak üzere toplam 13.400 TL ödeme yapıldığını, ayrıca müvekkillerinden ...'ın çalışanı Dilek Korkmaz tarafından da yine cihaz ödemesine ilişkin olarak tam tarihi bilinmemekle birlikte 3.000 TL davalı şirket hesaplarına havale edildiğini, yine tam tarihi bilinmemekle ve dekontuna ulaşılamamakla birlikte müvekkili ... tarafından cihaz ödemesi açıklamasıyla davalı şirket hesaplarına 16.000 TL ödeme yapıldığını ileri sürerek müvekkillerinin davalıya borcu olmadığının tespitine karar verilmesini talep
-etmiştir.
+Davacılar vekili, müvekkilleri aleyhine icra takip dosyası ile alacaklı tarafça takip başlatıldığını, alacaklı tarafından takibe konu olan borcun kaynağını teşkil eden senetlerin müvekkili ile alacaklı arasında imzalanan satış sözleşmesine karşılık verilmekle birlikte takibe konu edilen dokuz adet senet bedelinin muhtelif zamanlarda ödenmiş olmasına rağmen ödemelere karşılık senetlerin müvekkillerine teslim edilmediğini ve davalı tarafça işbu davaya konu haksız takibe konu edildiğini, dilekçe ekinde sunulan Yapıkredi Bankası hesap dökümünden anlaşılacağı üzere müvekkillerinden ... hesabından ... cihaz ödemesi açıklamasıyla 30/11/2015 tarihinde 5.750 TL ve yine aynı tarihte 7.650 TL olmak üzere toplam 13.400 TL ödeme yapıldığını, ayrıca müvekkillerinden ...'ın çalışanı ... tarafından da yine cihaz ödemesine ilişkin olarak tam tarihi bilinmemekle birlikte 3.000 TL davalı şirket hesaplarına havale edildiğini, yine tam tarihi bilinmemekle ve dekontuna ulaşılamamakla birlikte müvekkili ... tarafından cihaz ödemesi açıklamasıyla davalı şirket hesaplarına 16.000 TL ödeme yapıldığını ileri sürerek müvekkillerinin davalıya borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
 
@@ -53,6 +54,8 @@ Mahkemece, yazılı gerekçe ile davanın reddine karar verilmiş olup davacıla
 
 ## İstanbul BAM 12. HD 2024/1571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093844600)
+
 Dava, taraflar arasındaki ticari ilişkinin teminatı olarak verildiği iddia edilen çekten dolayı borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -64,6 +67,8 @@ Davalı çek nedeniyle başkaca alacağını ispat edemediğinden,davacının bo
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/1465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093950400)
 
 Davalı vekili cevap dilekçesinde özetle; davanın 1 yıllık hak düşürücü süre içinde açılmadığını, İcra Hukuk Mahkemesi kararı nedeniyle hukuki yarar yokluğu ve kesin hükümden davanın reddi gerektiğini, imzanın davacı şirket yetkilisine ait olduğunu, İcra Hukuk Mahkemesinde alınan raporun usulüne uygun olduğunu, imzaya itiraz davasından yaklaşık 10 yıl sonra iş bu davanın açılmasının kötüniyetli olduğunu savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -81,6 +86,8 @@ Davacı takip nedeniyle menfi tespit talebinde bulunmuş olup takip çıkışı 
 
 ## İstanbul BAM 12. HD 2024/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069768600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacının dava konusu senetle ilgili bedelsizlik iddiası ileri sürdüğü, davalının ise senedin ...- .... isimli teknenin satışı karşılığı davacı şirket ortağı ve yetkilisi ... tarafından verildiği ve teknenin şirkete ait olduğu konusunda iradesinin esaslı hata ve hileye düşürüldüğünü bildirdiği, ispat yükünün bu savunma ile davalıya geçtiği, davalının moto-yat için 130.000-Euro'yu elden ve 500.000-TL'yi ...'ün hesabına havale ettiğini bildirmesine rağmen İstanbul Anadolu 3.
 
 …
@@ -90,6 +97,8 @@ Davacı takip nedeniyle menfi tespit talebinde bulunmuş olup takip çıkışı 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045966000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davaya konu çeklerin davacıdan sonra ...'a cirolandığı, bundan sonraki ciroda ise yeniden keşideci ...'na ciro edildiği, oradan da davalı şirkete geçerek lehdar davacı aleyhine takibe geçildiğini, bu aşamalarda keşidecinin parafıyla keşide tarihlerinin değiştirildiği, davalının bu şekilde lehtara karşı müracaat hakkının kullanılmasının mümkün olmadığı, aynı şekilde diğer ciranta olan dava dışı ... hakkında İzmir Bölge Adliye Mahkemesi 12.
 
@@ -102,6 +111,8 @@ Dava, icra takibine konu çeklerin ikinci kez tedavüle sokulduğundan ciranta v
 Ancak İİK 72/5.maddesi gereğince davanın borçlu lehine sonuçlanması halinde borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğunun anlaşılması halinde talebi üzerine borçlunun dava sebebi ile uğradığı zararın alacaklıdan tahsiline karar verilebileceği, somut olayda borçlunun İzmir 1. İcra Müdürlüğünün 2017/4088 Esas sayılı takibe kötü niyetli olarak giriştiği kanıtlanamadığından aleyhine icra inkar tazminatına hükmedilmesi isabetli görülmemiştir.
 
 ## İstanbul BAM 13. HD 2024/1246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051704700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 16/12/2021 tarih 2020/22 Esas - 2021/1020 Karar sayılı kararında; "Dava, İstanbul Anadolu ...İcra Müdürlüğünün ... E.sayılı takip dayanağı senet bedellerinin ödendiği iddiasıyla İİK 72.maddesi uyarınca takipten sonra açılmış menfi tespit davasıdır.
 
@@ -117,6 +128,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## İstanbul BAM 17. HD 2024/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079027200)
+
 Dava, dava konusu icra takibi sebebiyle borçlu olmadığının tespiti ve kötüniyet tazminatı istemine ilişkindir.
 
 …
@@ -130,6 +143,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin isti
 
 ## İstanbul BAM 44. HD 2024/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039566200)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince;
 "Eldeki uyuşmazlığın esasına gelecek olursa öncelikle takibin neye dayandığı ve takibe dayanak alacak iddiası doğrultusunda tarafların üzerinde bulunan ispat külfetlerini açıklamak gerekecektir.Takibin konusu alacaklısının davacı lduğu ,borçlusunun davalı (takipte alacaklı) olduğu çekin davacı tarafından tahsil edilmesine rağmen çekin karşılığı olarak vaad edildiği dile getirilen malların çek borçlusuna teslim edilmemesi ve teslim olgusu olmaması nedeniyle çek borçlusunun ödemiş olduğu çek bedelinin iadesidir.Takip alacaklısı olan dosyamız davalısının ödemiş olduğu çek bedelinin iadesini talep edebilmesi için öncelikle çekin neye ilişkin verildiğini ispat etmesi gerekmektedir.Çünkü bir kambiyo senedi olan çek illetten mücerrettir.İlletten mücerret olması nedeniyle bir ille(sebebe( bağlanacak yani talil edilecek ise medeni kanunda ifadesini bulduğu şekliyle bu vakıadan kendi lehine hak çıkaracak olan çek borçlusu yani davalının çekin verilme nedenini ispat etmesi gerekmektedir.Çekin verilme nedeni ise yalnızca yazılı delille ispat olunabilecektir.Nitekim hukukumuzda senede karşı senetle ispat kuralı geçerlidir.Eldeki dosya içeriğinde davalı (çek borçlusu) tarafından çekin taraflar
 arasındaki havlu alım satımına ilişkin verildiği yönünde herhangi bir yazılı delil sunulmadığından ,davalının ödemiş olduğu çek bedelinin iadesini talep edemeyeceği kanaatine varılmış ve çek alacaklısı (takip borçlusu) olan davacının menfi tespit talebinin yerinde olduğu" şeklindeki gerekçeleri ile; "Davanın kabulü ile; 1-Davacının İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı takip dosyasında davalıya borçlu olmadığının tespitine, 2-İİK 72/5 . Maddesi uyarınca takip konusu miktar olan 465.360,00 TL üzerinden hesaplanacak %20 kötü niyet tazminatının davalıdan alınarak davacıya verilmesine," şeklinde hüküm kurulmuştur.
@@ -139,6 +154,8 @@ arasındaki havlu alım satımına ilişkin verildiği yönünde herhangi bir ya
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf isteminin kabulü ile,2-İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 29/04/2021 tarih, 2020/417 E., 2021/380 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017343600)
 
 Dava; davaya konu icra takip dosyasına konu borçtan dolayı davacının davalıya borçlu olmadığının tespiti istemine yönelik menfi tespit davasıdır.
 
@@ -188,6 +205,8 @@ Dava, bono nedeniyle menfi tespit talebine ilişkindir.
 ..... maddesi uyarınca, menfi tespit davasının kabulü halinde borçlu lehine hükmedilecek tazminat kötüniyet tazminatı olup, davalı alacaklının bononun lehtarı olması ve senetteki imza sahteliğini bilebilecek durumda olması nedeniyle ..... kötüniyet tazminatına hükmedilmesi gerekirken davacı vekilinin bu yöndeki talebinin reddine karar verilmesi yerinde değildir. Ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden davacı vekilinin yaptığı istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kısmen kaldırılarak davanın kabulü ile davacı lehine davalı aleyhine alacağın ......si oranında kötüniyet tazminatı hükmedilmesine dair hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2024/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040850600)
 
 Davalı takip alacaklısı tarafından, davacı hakkında, İstanbul .... İcra Müdürlüğünün .. esas sayılı takip dosyasında, "20.08.2014 tarihli ... seri numaralı 205.000 TL tutarlı faturadan kaynaklı bakiye alacak" sebebine dayalı olarak 35.000 TL asıl alacak ile 16.028,57 TL işlemiş faizin tahsili istemiyle 07.09.2018 tarihinde ilamsız icra takibi başlatılmış, takip kesinleşmiştir.Davacı, takip dayanağı faturadan kalan 35.000 TLnin 03.11.2015 tarihinde ...
 

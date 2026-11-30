@@ -107,6 +107,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 12. HD 2026/1161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208277400)
+
 Dairemizin 11.02.2026 tarihli eksiklik talep yazısı ile; söz konusu menfi tespit davasına ilişkin kararın, icra takip ve satış talimat dosyasına tarandığı tarihin bildirilmesinin istendiği, icra müdürlüğünün cevabi yazısı ile söz konusu ilamın 10.12.2024 tarihinde UYAP sistemine kaydedildiğinin bildirildiği anlaşılmakla, bu durumda, İİK'nın 72/5. maddesinde yer alan yasal düzenleme uyarınca, menfi tespit davasının kabul tarihi olan 10.10.2024 tarihi itibariyle, takibin derhal durması gerekli olup, takibin durması, menfi tespit davasının kabulüne ilişkin kararın yasal ve zorunlu sonucudur. ... bir takibe ilişkin olarak da durma tarihinden sonra işlem yapılamaz. Buna göre, şikayete konu ihale tarihi 18.12.2024 olup, menfi tespit davasının kabulüne dair ilamın bu tarihten önce 03.12.2024’te kesinleştiği ve söz konusu ilamın icra dosyasına tarandığı görüldüğünden, yasanın emredici hükmü karşısında şikayete konu ihalenin feshi gerekir.
 
 …
@@ -115,6 +117,8 @@ SONUÇ: Yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'n
 
 ## Yargıtay 12. HD 2026/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201023700)
+
 Somut olayda, Ankara 13. Sulh Hukuk Mahkemesi'nin 2023/475 Esas sayılı menfi tespit dosyasında 24/03/2023 tarihli ara karar ile; “Davacının ihtiyati tedbir talebinin İİK'nun 72/3.maddesi uyarınca KABULÜ ile ... Gayrimenkul Satış Dairesi 2022/1466 Esas sayılı dosyasında borç miktarı olan 611.295,43 TL asıl alacağın %15'i oranında nakdi teminat veya kayıtsız şartsız, süresiz ve kat'i banka teminat mektubu alınmak suretiyle icra veznesindeki paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir konulmasına” karar verildiği, 27.03.2023 tarihinde 92.000,00 TL teminatın mahkeme veznesine yatırıldığı, icra dosyasına da dosya kapak hesabı doğrultusunda dosya borcunu karşılar miktarda tutar olan 787.800,00 TL'nin "teminat bedeli" açıklamasıyla 28.03.2023 tarihinde yatırıldığı, menfi …
 
 …
@@ -122,6 +126,8 @@ Somut olayda, Ankara 13. Sulh Hukuk Mahkemesi'nin 2023/475 Esas sayılı menfi t
 Alacaklının temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi'nin 28.05.2025 T. ve 2024/1463 E.,2025/692 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2025/6889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204375500)
 
 Davacı vekili dava dilekçesinde; taraflar arasında 08.01.2016 tarihinde inanç sözleşmesi adı altında imzalanan sözleşme gereğince müvekkilinin kendisine ait olan taşınmazı 1.250.000,00 USD karşılığında davalıya satmayı kabul ve taahhüt ettiğini, söz konusu arsaya konulacak haciz için 2.000.000,00 USD'lik bir bono düzenlendiğini ve davalıya inanç sözleşmesine ilişkin olarak işbu bonoyu teslim ettiğini, davalının ise müvekkiline işbu senetten dolayı herhangi bir hak ve alacağının olmadığını kabul ve taahhüt ettiğini, davalının sözleşme edimlerini yerine getirmeyerek müvekkili aleyhine işbu bonoya dayalı icra takibi başlattığını, müvekkilinin icra takibinden dolayı davalıya herhangi bir borcu bulunmadığını ileri sürerek Gaziantep İcra Müdürlüğü'nün 2016/167883 E. sayılı dosyasında başlatılan icra takibinin tedbiren durdurulması ile birlikte müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -142,6 +148,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 3. HD 2025/6354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207569500)
+
 1\.
 
 …
@@ -154,6 +162,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/6087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205893400)
+
 Bölge Adliye Mahkemesinin ilam başlığında tarih ve sayısı belirtilen kararıyla, davanın alacaklı lehine sonuçlandığı, borçlunun talebi üzerine icra veznesine giren paranın alacaklıya ödenmemesi hususunda verilen tedbir kararı nedeniyle alacaklının alacağına geç kavuşacak olması nedeniyle uğradığı zararın tazmini kapsamında alacaklı lehine %20 den az olmamak üzere tazminat takdir edilmesi gerektiği, öte yandan asıl davanın esastan reddine karar verilmesi gerekirken usulden reddine karar verildiği gerekçesiyle asıl davada davalı (....) vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, asıl davanın reddine, asıl alacağın %20si oranında icra inkar tazminatının davacıdan tahsili ile davalıya verilmesine, birleşen davanın kabulüyle 445.000 USD'nin 22.09.2017 tarihinden itibaren Devlet bankalarınca bir senelik USD mevduatına fiilen tatbik edilmiş azami mevduat faizinin işletilmesi suretiyle davalılardan alınarak davacıya verilmesine karar verilmiş, hüküm asıl davada davalı/ birleşen davada davacı (....) vekili tarafından temyiz edilmiştir.
 
 …
@@ -161,6 +171,8 @@ Bölge Adliye Mahkemesinin ilam başlığında tarih ve sayısı belirtilen kara
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204925300)
 
 Davacı vekili; müvekkilinin Ankara 15. İcra Müdürlüğünün 2007/9040 Esas sayılı dosyasıyla icra takibi başlattığı dava dışı borçlu şirketin Ankara 2. Asliye Ticaret Mahkemesinin 2009/415 Esas sayılı dosyası ile menfi tespit davası açtığını, talep üzerine Mahkemece 01.07.2009 tarihinde takibe konu alacağın tamamının borçlu-davacı tarafından icra veznesine yatırılması halinde 555.111,96 TL'nin alacaklıya ödenmemesi hususunda dava sonuna kadar ihtiyati tedbir kararı verildiğini, borçlu şirketin 21.08.2009 tarihli dilekçesiyle icra dosyasına .....bankası ......
 
@@ -179,6 +191,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183566000)
+
 Davalı vekili; azlin haksız olduğunu ve Avukatlık Kanunu gereği ücret sözleşmesinin geçerli olduğunu savunarak davanın reddini, İİK'nın 72/4. maddesine göre dava konusu miktarın %20'si oranında tazminatın davacıdan tahsilini istemiştir.
 
 …
@@ -191,6 +205,8 @@ Bölge Adliye Mahkemesinin 09.09.2022 tarihli kararıyla; İlk Derece Mahkemesin
 Dahili davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 12. HD 2025/4096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151260100)
 
 Alacaklı tarafından borçlu hakkında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden önce zamanaşımı iddiasıyla takibin durdurulmasının talep edildiği, İlk Derece Mahkemesince; Kahramanmaraş 2. Asliye Hukuk Mahkemesinin 2022/533 E. sayılı dosyasında takipten önce açılan menfi tespit davası ile zaman aşımının kesildiği gerekçesi ile davanın reddine karar verildiği, borçlunun istinaf yoluna başvurusu üzerine Bölge Adliye Mahkemesince aynı gerekçe ile istinaf başvurusunun esastan reddine karar verildiği, borçlu tarafından temyiz başvurusunda bulunulduğu görülmektedir.
 

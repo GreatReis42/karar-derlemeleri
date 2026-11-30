@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/1186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686544200)
+
 Şti. olup, müvekkil şirket ve sigortalısının olay nedeniyle sorumluluğu bulunmadığını, Sonuç olarak, Yerel Mahkeme tarafından bilirkişi raporunda belirtilen görüş doğrultusunda CMR 17/3 gereği taşıt kusuru teknik sebepten çıkan yangın sebebi ile davalıların sorumluluktan kurtulmasının söz konusu olamayacağından bahisle hüküm tesisi edilmiş ise de dava konusu hasara sebep olan yangın olayının müvekkili şirket sigortalısının herhangi bir hatalı / kusurlu eyleminden ya da ihmalinden kaynaklanmadığı, taşıyıcının kendisinden beklenebileceği, mümkün olan her türlü özeni göstermesine rağmen önleyemeyeceği, sonuçlarından kaçınamayacağı şekilde trafiğe çıkalı henüz 7 ay olmuş, yeni bir aracın gizli ayıbından kaynaklanmış olması sebebiyle Yerel Mahkeme tarafından davaya konu zarardan dolayı müvekkil şirket ve sigortalısının sorumlu olmayacağından bahisle davanın reddine karar verilmesi gerekirken davanın kısmen kabulüne karar verilmesi usul ve yasaya aykırı olduğunu, Davaya konu aynı olaya ilişkin yerel mahkemenin istinafa konu kararı ile şuan İstanbul BAM 12. Hukuk Dairesinin 2018/2437 Esas nolu dosyasından istinaf incelemesi yapılmakta olan Bakırköy 5.
 Asliye Ticaret Mahkemesinin 21/06/2018 tarih ve 2015/897 Esas 2018/748 Karar sayılı kararı arasında, taşıma sırasında meydana gelen hasardan dolayı fiili taşıyıcı diğer davalı ... Şirketinin sorumluluğuna ilişkin olarak verilen kararlar arasında taban tabana zıt çelişkiler bulunmakta olan her iki kararın mevcut halleri istinaf incelemesi neticesinde onanması mümkün olmayıp, her iki kararın da istinaf incelemesinde bu hususun da nazara alınmasını talep ettiklerini, Davaya konu aynı olayla ilgili taşımayı yapan araçta bulunan ve davaya konu yangında zarar gören diğer emtia hasarlarına ilişkin müvekkili şirket tarafından ödenen sigorta tazminatlarının, huzurdaki davada ihbar olunan ... Ltd.Şti. aleyhine Bakırköy 5.Asliye Ticaret Mahkemesi’nin 2015/897 E.sayılı dosyası ile açmış bulundukları rücuen tazminat davasının yapılan yargılaması sonucunda verilen ve dilekçemiz ekinde sunmuş oldukları (Ek:1) 21.06.2018 tarih ve 2015/897 E., 2018/748 K. sayılı kararda; "Dava ve birleşen dava itirazın iptali davalarıdır.
 
@@ -54,6 +56,8 @@ Konya ... Asliye Ticaret Mahkemesince; Davacının ... Hesabı olduğu, davalın
 
 ## İstanbul BAM 43. HD 2021/1122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693579300)
+
 …
 
 : Dava, cari hesap alacağından kaynaklı olarak başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67.maddesi uyarınca iptali davasıdır.Davacı, faturalara dayalı cari hesaptan dolayı davalıdan alacaklı olduğunu iddia etmiş, davalı ise, davacıya borcun bulunmadığını belirterek davanın reddini savunmuştur.İlk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda, davanın reddine karar verilmiş, bu karara karşı davacı vekilince süresi içerisinde istinaf başvurusunda bulunulmuştur.HMK.'nın 355. maddesi uyarınca, istinaf nedenleri ve kamu düzeni yönüyle sınırlı olmak üzere yapılan incelemede;Dava konusu icra takibin dayanağı olarak “cari hesap” alacağı gösterilmiş olup, dava dilekçesinde de, takip dayanağı cari hesaptan (açık hesaptan) kaynaklı bakiye alacağın tahsilinin istendiği, ön inceleme duruşmasında uyuşmazlık konusunun, cari hesaptan kaynaklı davacının alacağı olup olmadığı olarak tespit edildiği, nitekim taraflar vekilleri de uyuşmazlık konusunun bu olduğunu belirterek tutanağı imzaladıkları sabittir. İtirazın iptali davaları takip hukuku içinde ve takiple sıkı sıkıya bağlantılı olup, takip talebinde dayanılan borç ve borcun sebebi ile bağlılık asıldır.
@@ -62,6 +66,8 @@ O halde, işbu itirazın iptali davasında, ilk derece mahkemesince, işin esas�
 HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile, istinafa konu ilk derece mahkemesi kararının HMK.'nun 353(1)a-6. maddesi gereği KALDIRILMASINA; 2-Davanın yeniden görülmek üzere dosyanın mahkemesine GÖNDERİLMESİNE …
 
 ## İstanbul BAM 14. HD 2021/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689256200)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı birlikte değerlendirildiğinde; dava hukuki niteliği itibariyle icra müdürlüğünce yapılan icra takibine İİK 67. maddesi uyarınca itirazın iptali ile icra inkar tazminatına hükmedilmesine ilişkin olup uyuşmazlık davacı tarafından davalı hakkında yapılan takibe konu faturalardan kaynaklı ürün-hizmet verilmiş ise ödenmeyen fatura alacağı varsa miktarı noktasında toplandığı anlaşılmış olup denetime uygun ve mahkemece benimsenen raporda dikkate alınarak davalının ticari defterleri yerinde incelenmiş, defter tasdik bilgileri ve cari hesap döküm cetveline göre usulüne uygun tutulmuş muhasebe kayıtlarında, davacı ...
 
@@ -75,6 +81,8 @@ Eldeki davada, alacağın davalının ticari defterleri ile sabit olması nedeni
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davacı vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının icra inkar tazminatı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2021/1110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709345200)
 
 Dava, tacirler arası hizmet sözleşmesinden kaynaklanan fatura alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -93,6 +101,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 12. HD 2021/1100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670796200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı çekleri avans olarak iddia etmekle, mal teslim edilmediğini ispat külfeti altındayken, davalının teslim alınan çekler için mal verildiğini beyan ettiğinden davalı vekiline verilen kesin süreye rağmen malın teslim edildiğine ilişkin delil sunulmadığından mal teslimi konusunda ispat külfeti altında olan davalının mal teslimini ispat edememiş olması nedeni ile davanın kabulü ile itirazın iptaline ve davalının % 20 inkar tazminatı ile mahkumiyetine karar verilmiştir.
 
 …
@@ -105,6 +115,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2021/1096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687432400)
+
 Noterliğinin 20,07.2016 tarih ve ... yevmiye numaralı ihtarnamesi ile tebliğ edildiğini ve fatura bedelinin uhdelerinde bulunan alacaklarından mahsubu ile bakiye 22.417,69 TL'nin ödenmesinin talep edildiğini, ancak karşı davalı şirket tarafından Bakırköy ...Noterliğinin 25.07.2016 tarih ve ... yevmiye numaralı ihtarı ile faturanın iade edildiğini ve takas-mahsup sonucu kalan bakiye alacaklarının ödenmediğini belirterek, davacı-karşı davalının, takas mahsup sonucunda herhangi bir alacağı bulunmadığından haksız ve mesnetsiz olarak açılan itirazın iptali davasının reddine, karşı davalarının kabulü ile bakiye 22.417,69 TL alacaklarının, temerrüt tarihi olan 20.07.2016 tarihinden itibaren işleyecek reeskont avans faizi ile birlikte tahsiline, yargılama harç ve giderleri ile vekâlet ücretinin karşı tarafa tahmiline karar verilmesi talep edilmiştir. İlk derece mahkemesince yapılan yargılama sonunda; "Alınan bilirkişi raporunda da satıma konu düğmelerde buhar değdiğinde matlaşma olduğuna dair gizli ayıp bulunduğu bildirilmiş,bilirkişinin bu yöndeki kabulü mahkememizce de kabul edilmiştir.
 Davacı taraf söz konusu düğmelerin kendisine ait olmadığını Ancak, alıcı davacı TTK 23. madde gereğince satılanı muayene etmeye veya ettirmeye, ayıbın tespiti halinde keyfiyeti sekiz günlük süre içinde satıcıya bildirmeye mecbur olduğu halde bu süreden çok sonra ayıp ihbarında bulunduğundan, satılanı ayıpsız olarak kabul etmiş sayılması gerektiği davalı şirketin üretim öncesinde düğmelerdeki matlaşma ayıbını bile bile bu düğmelerle üretime başlamış olması sebebiyle de bu sonuca varılmıştır. Her ne kadar gizli ayıp durumlarında TBK 223. maddesinin uygulanması da söz konusu ise de davacı tarafından bu maddenin uygulanmasını gerektirecek bir husus bulunduğu ve düğmelerin davacıya ait olduğunu iddia ve ispat edilmemiştir. Bu sebeple davalı karşı davacının takas mahsup talebine dayalı alacak talebi yerinde görülmemiş davasının reddine karar vermek gerekmiştir.
 
@@ -113,6 +125,8 @@ Davacı taraf söz konusu düğmelerin kendisine ait olmadığını Ancak, alıc
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 4. Asliye Ticaret Mahkemesi'nin 26/09/2017 tarih ve 2016/692 E., 2017/907 K. sayılı kararına karşı davalı karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670798700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; takibe konu fatura ve alım-satım ilişkisine binaen verilen çekin ödendiği H.M.K.'nın 200. ve devamı maddeleri gereğince davalı tarafından ispat edilmediğinden davanın asıl alacak yönünden kabulü ile itirazın iptali ile davalının %20 tazminat ile mahkumiyetine faize ilişkin talebin reddine karar verilmiştir.
 
@@ -125,6 +139,8 @@ Yukarıda yapılan açıklamalar doğrultusunda davalı vekilinin istinaf talebi
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 14. Asliye Ticaret Mahkemesi'nin 2017/143Esas-2019/94 Karar sayılı ve 06/02/2019 tarihli hükmünün, HMK.'nun 353(1)a-6 maddesi gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davalı tarafından yatırılan 3.214 …
 
 ## İstanbul BAM 44. HD 2021/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687203600)
 
 Bilirkişi raporuna yapmış oldukları itirazların Mahkemece dikkate alınmadan karar verilmesinin hukuka aykırı olduğunu, sözlü yargılama aşamasına davet yapılmaksızın Mahkemece karar verildiğini, bu durumun usûle aykırı olduğunu, davacı defterlerinin kapanış onayının bulunmaması nedeniyle lehinde delil niteliğinin bulunmadığını, buna göre raporda yapılan değerlendirme ve Mahkeme kabulünün hatalı olduğunu, hükümde geçen mutabakat mektubunda müvekkiline ait bir imza bulunmadığını, bu mektubun bir irade beyanı içermediğini, hangi tarih itibariyle hangi bedel üzerinden mutabakata varıldığının da belli olmadığını, Bilirkişi raporunda, kendilerince borca itiraz edilmediği yönündeki değerlendirmenin temelsiz olduğunu, davacıyla bir ticari ilişkilerinin bulunmadığını, dava konusu faturalara ilişkin kendilerine teslim edilmiş bir mal bulunmadığını, sunulan 25 adet faturadan 12'sinde nakliyeci imzası bulunduğunu, nakliyeci imzasının teslim hususunu ispat etmediğini, 8'inde ise imza bulunmadığını, ancak raporda bu imzalar davalıdan sadır olmuş gibi değerlendirme yapıldığını, teslim hususunda ispat yükünün davacıda olduğunu, ancak ispat yükünün yerine getirilemediğini, ayrıca davacının
 delillerini süresinde sunmadığına ilişkin iddianın da dikkate alınmadan karar verildiğini beyanla Mahkemece verilen kararın kaldırılarak davanın reddine karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davalı her ne kadar yerel Mahkemece sözlü yargılama aşamasına davet yapılmaksızın karar verildiğini ileri sürmüş ise de;

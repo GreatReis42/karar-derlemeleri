@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2021/2428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683154700)
+
 Aş. 'ye %33 ortak olan Davacının üretmiş olduğu 300 ton 40 ambar granül mal karşılığı yaklaşık 300.000 TL mahsuben ödenecektir diye açıkça belirtildiği,müvekkili şirketin davacının üretmiş olduğu ve piyasa değeri olan ticari mala karşılık ödemeyi taahhüt ettiği, bu maddede "yaklaşık 300.000 TL." demek sureti ile teslim alınan ticari mal değerinde olan kırkambar granül ürününün satılmasıyla elde edilecek miktarın davacıya ödeneceği açıkça anlaşıldığı halde yerel mahkemenin yapılan protokolü hiç bir şarta bağlı olmadan borç ikrarı olarak kabul ederek usul ve yasalara aykırı olarak teslim alınan kırkambar granül'ün ticari değerini hesaba katmadığı, davaya konu protokol maddeleri sonunda davacıya yapılacak ödemenin, yapılabilmesi için teslim alınan ürünün ticari değeri ve piyasada satılabilir bir ürün olabilmesi şartına bağlı olduğu, yapılan itirazlarda belge olarak sundukları uluslararası standartları haiz ve akredite olmuş laboratuvar sonuçları sunulduğu halde, mahkeme yalnızca ödeme ile ilgili protokol maddelerini esas almış protokol ün özünü oluşturan müvekkillerince teslim alınan ticari değeri olmayan laboratuvar sonuçları ile sabit ürünün niteliğini dikkate almadığı, bu konuda
 bilirkişi raporu talebi olmasına rağmen değerlendirilmediği, Protokolün 3/b maddesine bakıldığında ticari ortaklık hesabından ve yine ortaklığın çeki ile 57.500 TL. ödenecektir denildiği, aynı protokolün 3/c maddesine göre müteakip ödemeler ... Aş.
 
@@ -33,6 +35,8 @@ Davaya dayanak İstanbul ... İcra Müdürlüğü'nün ... E sayılı takip dosy
 
 ## İstanbul BAM 15. HD 2021/2303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714334900)
+
 Bilirkişi raporunda belirlendiği üzere, davacı tarafından düzenlenen fatura BA formu ile davalı tarafça vergi dairesine bildirilmiş olup, davalı tarafından yapılan ödeme mahsup edildikten sonra davacının davalıdan 16.500,44 TL alacağının bulunduğu anlaşılmaktadır. Davalı taraf, iş bedelinin tamamını ödediğini yazılı belge ile ispatlamadığından, mahkemece, bilirkişi tarafından belirlenen bu miktar üzerinden itirazın iptaline karar verilmesi gerekirken, sözleşme hükmünün hatalı yorumu sonucunda davanın tümden reddine karar verilmesi doğru olmamıştır. Davacı taraf, icra takibinde takip öncesi faiz talebinde bulunmuştur. Sözleşmeden doğan davalarda alacağa temerrüt faizi yürütülebilmesi için alacağın kararlaştırılan kesin vadede ödenmemiş olması ya da kesin vade bulunmayan hallerde alacaklının usulüne uygun ihtarı ile borçlunun temerrüde düşürülmesi zorunludur. (6098 sayılı TBK 117. Maddesi). Taraflar arasında düzenlenen sözleşmede ödeme için kesin vade öngörülmediği gibi, icra takibi öncesi davacı tarafından davalının usulüne uygun şekilde temerrüde düşürülmediğinden, işlemiş faiz talebinin reddine karar verilmesi gerekmektedir.
 Davacı vekili icra takibine itiraz edilmesi nedeniyle %20 icra inkar tazminatı talep etmiştir. Mahkemece alınan bilirkişi raporuna göre, davalının davacıya ait takip konusu faturayı BA formu ile vergi dairesine bildirdiği anlaşılmaktadır. Bu durumda, davalının faturayı teslim aldığı ve vergi dairesine bildirdiğinden faturada yazılı miktarı ve yaptığı ödemeyi bildiği, dolayısıyla kalan borç miktarını bilmekte olduğundan, asıl alacağın %20'si oranında icra inkar tazminatının davalıdan tahsiline karar verilmesi gerekmektedir.
 
@@ -42,6 +46,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1-Davacı vekilinin isti
 
 ## İstanbul BAM 16. HD 2021/2078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704659100)
+
 …
 
 : Dava, İİK'nın 67.maddesine dayalı olarak açılan itirazın iptali davasıdır. Davacı yediemin ücret sözleşmesi kapsamında oluşan alacağa dayalı olarak başlattığı icra takibine itiraz üzerine itirazın iptali davası açmış; davalı, davanın haksız olduğundan bahisle reddini talep etmiştir. İlk derece mahkemesi tarafından; "... taraflar arasında saklama sözleşmesi bulunduğu, tarafların sözleşme özgürlüğü gereğince ücreti serbestçe kararlaştırabilecekleri, tarafların ücreti sözleşme ile kararlaştırmış olmaları nedeniyle Adalet Bakanlığı Yönetmelik hükümlerinin uygulanamayacağı, haczedilen malların değeri ile ortaya çıkan yedieminlik ücreti arasında açık bir nispetsizlik bulunması nedeni ile TBK 52 uyarınca hakkaniyet gereği bilirkişi tarafından tespit edilen bedel üzerinden %25 oranında hakkaniyet indirimi yapılarak alacağın 40.163,00 TL hesaplandığı buna göre bu kısım üzerinden davalı tarafın itirazının iptaline, alacağın yargılamayı gerektirmesi nedeni ile icra inkar tazminatı talebinin reddine" karar verilmiştir. Karara karşı her iki tarafça istinaf kanun yoluna başvurulmuştur.
@@ -50,6 +56,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1-Davacı vekilinin isti
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-Davalı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 3- Bakırköy 6.Asliye Ticaret Mahkemesi'nin 22/01/2019 tarih, 2017/465 E. - 2019/65 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/1874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716078100)
 
 A.Ş.’ne ait tesisatta tüketim değeri olmadığı, davalıya ait tesisatın tüketim değerinin 12/05/2014 dönemi itibari ile kayıt altına alındığı, bu dönemden sonra davacının tüketim miktarının düştüğü, taraflar arasında aynı dönem tüketim miktarı oranlarına göre dava konusu Eylül 2013-Mayıs 2014 tarihleri arası kullanılan tüketim miktarı oranlandığında, 17.159,50TL fatura toplamının 6.275,13 TL’sinin davacıya ait olduğu, 10.884,37TL' lik kısmının davalıya ait olduğu, ... tarafından gönderilen kayıtlara göre dava konusu fatura bedellerinin ödenmiş olduğu, ancak kim tarafından ödendiği bilgisinin bulunmadığı, davacı kredi kartı ödemelerinin 15.561,00 TL olduğu hususları tespit edilmiş, davacı tarafça acentelik faaliyetinin 16/09.2013- 09/07/2014 arasında devam ettiğinin, daha ileri dönemlerin baz alınmaması gerektiğinin hatırlatılması üzerine düzenlenen ek raporda, davacının faaliyet göstermediği bir dönemdeki harcamanın dikkate alınmasının doğru olmadığı, bu nedenle 13/06/2014 ve 11/07/2014 son ödeme tarihli faturaların baz alınarak yeniden hesaplama yapıldığı, buna göre davacının 1.104,93 TL ve davalının 16.054,57 TL’den sorumlu olduğu, davacının 13/06/2014 tarihinde tüketim miktarının
 önemli ölçüde düştüğü dikkate alındığında davalının 12/05/2014 tarihinde de davacıya ait tesisattan elektrik tüketimi gerçekleştirdiği sonucuna varıldığı, bu nedenle 12/05/2014 dönemi de dikkate alınarak hesaplama yapıldığı hususları belirtilmiştir. Davacı ile davalı ... Kargo A.Ş. arasındaki acentelik ilişkisinin dosya kapsamında mevcut 09/07/2014 tarihli ihtarname ile sona erdirildiği anlaşılmakla, ek raporda karşılaştırma için bu tarihe kadar olan faturaların baz alınmasında isabetsizlik görülmediği gibi, davalının tüketimi 12/05/2014 tarihinde başlamış olsa da davalı itirazına konu 1.176,40 TL bedelli faturanın son ödeme tarihinin 12/05/2014 olması, dolayısıyla bu faturaya konu tüketimin bu tarihten önceye ait olması nedeniyle söz konusu faturanın hesaplamaya dahil edilmesinde de hatalı bir yön bulunmamaktadır. Bilirkişi raporunda davacının kredi kartı ödemelerinin 15.561,00 TL olduğu belirtilmişse de ...
@@ -63,6 +71,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; A)Davacı vekilinin istinaf başvuru
 
 ## İstanbul BAM 15. HD 2021/1854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690042600)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan iş bedelinin iadesi için yapılan icra takibine vaki itirazın iptali talebine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karara karşı davalı tarafça istinaf başvurusunda bulunulmuştur.
 Davacı vekili, taraflar arasında sözleşmenin eki niteliğinde bulunan 10/09/2016 tarihli sipariş formunda ve taraflarca imzalanan teknik şartnamede belirtilen özelliklere haiz 2 adet ürünün KDV hariç 38.000,00TL karşılığı davalı yanca üretimi konusunda 10/09/2016 tarihli zirai-hava ortam simülatörü cihaz yapım sözleşmesi imzalandığını, sözleşmede cihazların üretimine 10/09/2016 tarihinde başlanacağı ve işin % 25'ine denk gelen bedelin sipariş aşamasında yani 10/09/2016 tarihinde ödeneceği kararlaştırılmasına rağmen, davalı tarafça müvekkili şirkete hitaben düzenlenen 10/09/2016 tarihli fiyat teklifinin son bölümünde, teslim süresi başlığı altında; işin teslimine ilişkin olarak " teslim; sipariş onayını müteakip 15-20 gündür" ibaresinin yer aldığını, müvekkili tarafından davalı yana 16/09/2016 tarihinde 9.000,00TL, 05/02/2016 tarihinde 9.000,00TL olmak üzere toplam 18.000,00TL ödeme yapıldığını, taraflar arasındaki sözleşme ile sipariş aşamasında sözleşme bedelinin % 25' i oranında ödeme yapılacağı şeklindeki belirleme nedeniyle, bu bedel ödenmeksizin davalı tarafın sözleşmeye konu işin yapımına başlamasında hukuki zorunluluk olmadığını, müvekkili şirket tarafından davalı tarafa
 gönderilen Kadıköy ... Noterliği'nin 21/03/2017 tarih ve ... yevmiye nolu ihtarnamesi ile davalı tarafça yapımı taahhüt olunan ürünün özel bir ürün olduğu ve bu ürünün sözleşme ve sözleşmenin eki niteliğindeki teknik şartnamaye uygun olarak üretilerek ihtarnamenin tebliği tarihinden itibaren 10 gün içinde tesliminin ihtaren bildirilmesine rağmen davalı tarafça iş bu ihtarnameye konu taleplere kayıtsız kalındığını, bu nedenle müvekkili tarafından davalıya yapılan ödemenin iadesi için davalı hakkında İstanbul Anadolu ... İcra Müdürlüğü'nün ...
@@ -70,6 +80,8 @@ gönderilen Kadıköy ... Noterliği'nin 21/03/2017 tarih ve ... yevmiye nolu ih
 Esas sayılı dosyasından takip yapıldığını ancak davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir. Davalı vekili, taraflar arasında 10/09/2016 tarihinde, farklı atmosferik ortamlarda çeşitli bitkilerin tepkilerini gözlemlemek ve en iyi ürünün ortaya çıkması amacıyla laboratuvar gözlemlerinin yapılabileceği iklimlendirme cihazının yapımı konusunda sözleşme imzalandığını, sözleşmenin ekinde yer alan sipariş formunda davacı tarafın, davalı müvekkilinden 2 adet bitki/ tohum dolabı sipariş ettiğinin görüleceğini, bahsi geçen özel teknik niteliklere sahip 2 adet dolap için tarafların KDV hariç 38.000,00 TL'ye anlaştıklarını, sözleşmenin 8.maddesine göre işe başlama tarihinin 10/09/2016, işin en geç bitirilmesi gereken tarihin ise 08/10/2016 olarak belirlendiğini, müvekkil şirket tarafından işin belirlenen sürede ve sözleşme ile ekindeki sipariş formunda yazılı ölçü ve teknik özelliklere uygun olarak tamamlandığını, sözleşmenin 12.
 
 ## İstanbul BAM 12. HD 2021/1825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708460700)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağa dayalı takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -85,6 +97,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekillinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2021/1801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712997900)
+
 İLK DERECE MAHKEMESİNİN KARARI:
 Davacı bankanın davalı şirkete rotatif kredi, kredili mevduat hesabı ve çek kredisi olmak üzere kredi kullandırdığı, genel kredi sözleşme limitinin 500.000-TL olduğu, diğer davalıların 500.000-TL limit dahilinde müteselsil kefil sıfatı ile imzaladıklarını, kat ihtarına konu alacağın 5.536,40-TL nakdi ve 44.400,99-TL gayri nakdi çek bedelinden doğan alacak olduğunu, temerrüdün kredi lehdarı şirket yönünden İİK 68/b maddesi , sözleşmenin 6/3maddesi uyarınca gerçekleştiği,davalı kefiller yönünden ise takip tarihi itibariyle oluştuğu, 17/02/2015 tarihli ihtarda 5.536,40-TL nakit borcun ;rotatif kredi borcunun 38,80-TL olduğu ve kat ihtarı ile 39,87-TL istendiği, KMH kredisinin ana para borcunun 5.189,15-TL olduğu, anılan krediye en son faiz tahakkuk tarihi 01/01/2015 ile kat tarihi 17/02/2015 tarih aralığına faiz tahakkuk ettirildiğinde 176,10-TL(5.189,15x48x24,24/36000=167,71-TL faiz ile bunun %5 bsmv 8,39-TL dahil) ile birlikte alacağın 5.365,25-TL olduğu, davacı bankanın ise kat ihtarıyla 5.355,92-TL talep ettiği,davanın davasının nakdi kredi yönünden kısmen kabulüne , gayri nakdi kredi yönünden de asıl borçlu açısından kabulüne, diğer borçlular yönünden reddine karar verilmiştir.
 
@@ -98,6 +112,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 8. HD 2021/1762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704527100)
+
 Esas sayılı dosya kapsamında davalı borçlunun yapmış olduğu İTİRAZIN İPTALİNE, takip konusu asıl alacak 1.680,00-TL olmak üzere toplam 1.680,00-TL alacak üzerinden takip tarihinden itibaren işleyecek avans faizi ile takibin devamına, fazla istemin reddine, - Davacının icra inkar tazminatı talebinin reddine karar verilmiş, verilen karara karşı davacı vekili tarafından yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri: Eksik inceleme ile karar verildiği, başka bir bilirkişiden rapor alınması taleplerinin reddedildiği, hatalı, eksik, kendi içinde çelişkili ve hukuka aykırı hesaplama yapan bilirkişi raporuna göre karar verildiği, ... numaralı direğin montajının yapıldığı, ... numaralı direğin ise kullanılmaz hale geldiğinden söküldüğü, sundukları tutanak akisinin davalı tarafça ispat edilmediği, icra inkar tazminatı taleplerinin reddine karar verilmesininde doğru olmadığı, hususlarına ilişkindir. 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince istinaf edenin sıfatına, istinafın kapsam ve nedenleriyle kamu düzenine ilişkin olup resen gözetilmesi gereken hususlarla sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 Elde ki dava, davalı şirkete ait aracın davacı ... şirketinin kurulu tesisatına zarar vermesinden kaynaklanan tazminatın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir. Dosya içeriğinden; Davalı şirketin işleteni olduğu aracın sokak arasından geçerken, kamyonun kasasının açılması nedeniyle kasanın demir elektrik direkleri arasına gerilmiş olan elektrik kablolarına takıldığı, elektrik telinin koptuğu, iki demir direğin ise toprak kısmından hafifçe yamulduğu, 1929036 numaralı direğin iş bu kaza öncesi kullanılmadığı (aktif olmadığı) kaza sonrası sökülüp kaldırıldığı, 1929039 numaralı direğin ise yenisi ile değiştirilmediği, kopan kablonun ise iki ucunun bağlandığı, yeni kablo takılmadığı, sokaktaki direklerin eski olduğu anlaşılmıştır.
 
@@ -106,6 +122,8 @@ Sonuç olarak; dosyadaki yazılara, kararın dayandığı delillerle gerektirici
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Usûl ve yasaya uygun, başlıkta yazılı ilk derece mahkemesi kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711114400)
 
 …
 

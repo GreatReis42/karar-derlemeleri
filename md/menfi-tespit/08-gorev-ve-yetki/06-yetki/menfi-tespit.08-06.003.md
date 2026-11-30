@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/10862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994932400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -42,13 +44,19 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 5. HD 2023/10345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956394300)
+
 Menfi tespit istemine ilişkin açılan davada Divriği Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesince 18.03.2015 Tarihli ve 2013/ 14 Esas, 2015/84 Karar sayılı kararıyla yetkisizlik kararı verildiği, mahkemece 24.09.2021 tarihli ek kararıyla da yetkisizlik kararının 12.07.2021 tarihinde davacı tarafa, 03.07.2021 tarihinde ise davalı vekiline tebliğ edildiği ancak tarafların dosyanın yetkili mahkemeye gönderilmesi için yasal süre içerisinde herhangi bir talepte bulunmadığı gerekçesiyle davanın açılmamış sayılmasına karar verilmiştir.
 
 ## Yargıtay 5. HD 2023/9953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953772500)
+
 Davanın tüketicinin açtığı menfi tespit talebine ilişkin olduğu, dava konusu itibariyle kesin yetkinin bulunmadığı, davalının cevap dilekçesinde yetki itirazında bulunarak icra dosyasının Mersin ilinde açıldığı nazara alınarak Mersin Nöbetçi Tüketici Mahkemesine dosyanın gönderilmesini talep ettiği, kesin yetkinin bulunmadığı hallerde davacı tarafça yetkili mahkeme usule uygun olarak seçilememişse yetkili mahkemenin seçilmesi hakkı cevap dilekçesiyle davalı tarafa geçeceğinden, seçimlik olarak düzenlenen yetkili yerlerden birinin seçilmesi halinde dosyanın yetkisizlik kararı ile davalı tarafça seçilen mahkemeye gönderilmesi gerekeceği ancak davalı tarafça yetkili mahkemelerden biri olan Mersin Nöbetçi Tüketici Mahkemesi seçilmişse de Antalya 3. Tüketici Mahkemesi tarafından dosyanın Tarsus Nöbetçi Asliye Hukuk Mahkemesince Tüketici Mahkemesi sıfatıyla bakılması gerektiği gerekçe gösterilerek gönderildiği, bu sebeple usule uygun verilmiş bir yetkisizlik kararı bulunmadığı gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 10. HD 2023/7783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942443700)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ...Orman Ürünleri Madencilik Ltd. Şti. isimli şirkette 15.10.2014 tarihli genel kurul kararı ile şirket müdürü olarak görev aldığını, 10.11.2014 tarihli genel kurul kararı ile şirket müdürlüğü görevinin son bulduğunu, aynı tarihte iş yerinden de çıkışının verildiğini, şirket müdürlüğünün sona erdiğine dair kararın Ticaret siciline gönderilmediğini bu nedenle sorumlu tutulduğunu öğrendiğini, yapılan işlemin hukuka aykırı olduğunu belirterek SGK ... İl Müdürlüğünce 2014 Ekim- 2016 Mart ayına ilişkin prim borçlarından dolayı 2015/19886, 19887, 19888, 2016/13140, 2016/13141, 2016/13142 sayılı ödeme emirlerinin iptaline ve bu döneme ilişkin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -67,9 +75,13 @@ B-Davacının davalı kurum tarafından gönderilen 2015/19886, 2015/19887, 2015
 
 ## Yargıtay 5. HD 2023/7739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941013500)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 6 ncı maddesi uyarınca genel yetkili mahkemenin davalının davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, dolayısıyla davalının yerleşim adresinin Antalya olmadığı, icra takibinin yapıldığı yerin ise İzmir 26 ncı İcra Müdürlüğü olduğu, 2004 sayılı İcra ve İflas Kanunu’nun (2004 sayılı Kanun) 50 nci maddesi uyarınca takibe esas olan akdin yapıldığı icra dairesinin yetkili olduğu, icra takibinin Antalya'da yapılmadığı için 2004 sayılı Kanun yönünden de Antalya Mahkemelerinin yetkili olmadığı gibi davacının ikamet adresinin de Antalya olmadığı, davalı vekilinin 05.01.2023 tarihli dilekçesi ile yetkisizlik itirazında bulunarak dosyanın yetkili mahkemeye gönderilmesini talep ettiği gerekçeleriyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 11. HD 2023/6579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993528600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin meşru hamili olduğu çeklerin bedelini tahsil için yasal süresi içinde muhatap bankaya ibraz etttiğini, çekler hakkında ödeme yasağı konulduğundan bahisle ödeme yapılmadığını, bunun üzerine icra takibi başlatıldığını ancak davalının Kadirli 2. İcra Hukuk Mahkemesi'nin 2018/7 E. sayılı dosyasında çeklerin Kadirli 2.
 
@@ -87,9 +99,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 5. HD 2023/4459 K.
 
-Menfi tespit ve istirdat davalarının takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi davalının yerleşim yeri mahkemesinde de açılabileceği, davalının ikametgahının Demetlale Mahallesi 407. Caddesi No:6/6 Yenimahalle/Ankara olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904102800)
+
+Menfi tespit ve istirdat davalarının takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi davalının yerleşim yeri mahkemesinde de açılabileceği, davalının ikametgahının ... olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 12. HD 2023/4400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918428000)
 
 Alacaklı tarafından 2 adet çeke dayalı olarak başlatılan kambiyo senetlerine özgü haciz yolu ile icra takibinde, borçluların icra mahkemesine başvurusunda; yetki ve imzaya itirazları ile birlikte takip konusu yapılan çeklerin dava dışı diğer borçlu ile yapılan mal alım satımından kaynaklanan protokol ile verilen çeklerden olduğu, protokol şartlarını yerine getirmeyen dava dışı borçlu.....,A.Ş.’nin alacaklı olamayacağı, menfi tespit ve çeklerin iadesi talepli dava açtıklarını ileri sürerek alacak miktarına, borca ve faize itiraz ettikleri, İlk Derece Mahkemesince, borçluların yetki itirazlarının reddine ve borçlu ...
 A.Ş.’nin imzaya itirazın kabulü ile,....., A.Ş. yönünden takibin durdurulmasına, diğer borçlu ... yönünden davanın reddine, taraflar aleyhine tazminat ve para cezasına hükmolunmasına yer olmadığına karar verildiği, taraflarca istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, tarafların istinaf nedenlerinin yerinde görülmediği ancak gerekçede kısmi hata edildiği gerekçesi ile mahkeme kararının kaldırıldığı borçluların yetki itirazının reddine, borçlu .....,A.Ş.’nin imzaya itirazın kabulü ile, ......, A.Ş. yönünden takibin durdurulmasına, diğer borçlu ... yönünden davanın reddine, taraflar aleyhine tazminat ve para cezasına hükmolunmasına yer olmadığına karar verildiği görülmüştür.
@@ -100,21 +116,31 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahk
 
 ## Yargıtay 12. HD 2023/4282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918421900)
+
 İcra tetkik merci sıfatının kanunla icra mahkemesi olarak değiştirilmesi mahkemenin özel yetkili mahkeme olmasını, görev ve yetkilerinin İİK içerisinde düzenlenmiş olması özelliğini, özel kanunda atıf yapılan hallerde HMK ve maddi hukuk kurallarına başvurulup, bunlara göre uygulama yapılacağı özelliğinde bir değişiklik oluşturmamıştır. Daha öncesinde de ismi icra tetkik merci olsa da yine mahkemedir. Anayasa Mahkemesi değişiklikten öncede 8.10.1974 gün ve 17/41 sayılı kararı ile de bunu doğrulamıştır. (Baki Kuru Hukuk Muhakemeleri Usulü 6. Baskı 2001 Cilt VI s. 5736) 2004 sayılı İİK 17.7.2003 gün 4949 sayılı Kanun ile yapılan değişiklik sırasında, ... Komisyonunun 4. maddedeki değişiklik gerekçesinde sadece İcra tetkik mercinin Anayasanın 152. md. si anlamında mahkeme olduğu açıklığa kavuşturulmuştur. Bu nedenle genel mahkemelere görevsizlikle gönderme kararı verebilmesini gerektirir durum değişikliğinden söz edilemez.
 
 ## Yargıtay 5. HD 2023/3872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893583900)
 
 Mirasın hükmen reddi davasının, alacaklılara husumet yöneltilerek görüleceği, menfi tespit davası niteliğinde olup yetkili mahkeme davalı-alacaklıların davanın açıldığı zamandaki ikametgâhı mahkemesi olduğu, birden fazla davalının bulunduğu eldeki davada, davalıların çoğunluğunun ikametgâhının İstanbul olduğu, merkezi Sakarya’da olabilecek davalı ...'nin dahi dava tarihindeki şirket merkezi adresinin Kocaeli olduğu ve cevap dilekçesi ile yetki itirazının bulunmadığı, davalılardan hiç birinin yerleşim yerinin de Sakarya olmadığı, yetkili mahkemenin Sakarya Mahkemeleri olduğunu beyan eden Sosyal Güvenlik Kurumu'nun cevap dilekçesinde itirazının dayanağı yer almadığı gibi, yerleşim yerinin de Sakarya olmadığı gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 5. HD 2023/2677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896513000)
+
 Devam eden yargılama neticesinde mahkemece, 12.05.2022 tarihli ve 2021/1487 Esas, 2022/828 Karar sayılı kararıyla somut olayda taraflar arasında yapılan paket klima satış sözleşmesinin 24.09.2016 8.2 maddesinde münhasıran İstanbul Mahkemeleri ve İcra Dairelerinin yetkili kılındığı, her iki tarafında tacir olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 5. HD 2023/2669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896490800)
+
 Menfi tespit talepli davada davalının yerleşim yeri mahkemesi veya dava takibe başlandıktan sonra açılmış ise takibin yapıldığı icra dairesinin bulunduğu yer mahkemesi yetkili olmakla ve davanın takipten önce açıldığı anlaşılmakla, yerleşim yeri Beyoğlu/İstanbul olan davalının yerleşim yeri mahkemesinin genel yetkili mahkeme olduğu ve davalı tarafından sunulan cevap dilekçesi ile usulüne uygun yetki itirazında bulunulduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 12. HD 2023/2200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897711100)
 
 …
 
@@ -127,6 +153,8 @@ yetkili mahkeme olması nedeniyle Cumhuriyet Başsavcılığınca yürütülen s
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931036400)
 
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatıldığını, müvekkilinin takibe dayanak yapılan bono nedeniyle borçlu olmamasına rağmen icra tehdidi altında davalıyla anlaşmak zorunda kaldığını, anlaşma uyarınca davalıya ödeme yapılarak ibraname alındığını, davalının müvekkiline ibraname vermesinden sonra takibe devam ederek müvekkilinin hesaplarına haciz koydurduğunu ileri sürerek takip uyarınca davalıya borçlu olunmadığının tespitine ve kötü niyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -144,6 +172,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920381700)
+
 Davacı vekili; davalı ... Alüminyum Ltd. Şti.'nin müvekkiline olan borçlarının teminatı olarak diğer davalı ...'e ait taşınmaz üzerine 140.000,00 TL bedelli ipotek tesis edildiğini, müvekkilinin cari hesap alacağının tahsili için davalılara gönderilen ihtara rağmen ödeme yapılmadığından ipoteğin paraya çevrilmesi yolu ile ilamsız takip yaptığını, davalıların takibe itiraz ettiğini, takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -155,6 +185,8 @@ Davalılar vekili; davacının ipotek veren hakkında bir mahkeme kararı almada
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile 23.10.2008 tarihinde yapılmış olup 2 yıl süreli olan ipotek sözleşmesinin sona erdiği 23.10.2010 tarihi itibariyle davacının, davalı şirketten aralarındaki açık hesap nedeniyle 108.069,37 TL ve davalı şirketin davacıya verdiği ve karşılıksız çıkan çeklerden dolayı 130.000,00 TL olmak üzere toplam 238.069,37 TL alacağının bulunduğu, davaya konu uyuşmazlıkta davacı alacağına dayanak faturaların tamamının malzeme karşılığı düzenlendiği ve bazı faturalar için ödemenin çek ile yapıldığı; ancak çekin karşılıksız çıktığı, bu itibarla karşılıksız çıkan çek tutarlarının da davacının malzeme satışından kaynaklanan alacağına ilişkin olduğu gerekçesiyle davanın kabulüne, davalıların yetki itirazlarının ve borca itirazlarının ayrı ayrı iptaline, söz konusu takibin 140.000,00 TL asıl alacak üzerinden devamına, söz konusu asıl alacağa takip tarihinden itibaren yıllık %25 oranını geçmemek üzere değişen oranlarda avans faizi uygulanmasına, asıl alacağın %20'si oranında inkar tazminatının davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920481000)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin toptan akaryakıt ürünleri pazarladığını, Kayseri İli'nde akaryakıt istasyonu işlettiklerini, davalı ile aralarında bayilik sözleşmesi yapıldığını, sözleşme gereğince müvekkilinin bayi olarak belli bir miktarda akaryakıt ürününü 1 yıl içerisinde davalıdan almayı taahhüt ettiğini, sözleşme gereğince taşınmazda da 150.000,00 TL bedelle davalı şirket lehine ipotek tesis edildiğini, davalı tarafından taahhüt edilen miktarda ürün temin edilmediğini, bu hususta Mersin 4. Sulh Hukuk Mahkemesinin 2012/17 D.iş sayılı dosyası ile tespit yapıldığını, müvekkilinin bu sebeple sözleşmeyi haklı olarak fesih ettiğini belirterek taşınmaz üzerindeki ipoteğin kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -171,6 +203,8 @@ Yargıtay (Kapatılan) 19. Hukuk Dairesinin 16.11.2015 tarih, 2015/14007 E. ve 2
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936509000)
 
 Davacı vekili dava dilekçesinde; davalı banka tarafından müvekkiline kat ihtarnamesinin gönderildiğini, müvekkilinin ihtarnamede belirtilen kredi sözleşmelerinden kaynaklanan borcunun bulunmadığını belirterek müvekkilinin hesap kat ihtarnamesine konu sözleşmeler ve dava dışı şirketten kaynaklanan başka bir borcunun bulunmadığının tespitine, %20 oranında kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -189,6 +223,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920493900)
+
 Davacı vekili dava dilekçesinde; davalının müvekkili hakkında 10.02.2010 tarihli kefaletnamedeki imzaya dayanarak ilamsız takip başlattığını, söz konusu kefaletnamedeki imzanın müvekkiline ait olmadığını Alaşehir İcra Müdürlüğünün 2010/3400 E. ve İstanbul 6. İcra Müdürlüğünün 2012/11683 E. sayılı takiplerinden dolayı müvekkilinin davalıya borçlu olmadığının tespitini ayrıca davaya konu 10.02.2010 tarihli kefaletnamenin müvekkili yönünden iptal olunmasını, davalı aleyhine %20 icra inkar tazminatına ve haksız haciz uygulanması nedeniyle 10.000,00 TL manevi tazminata karar verilmesini talep etmiş, 23.09.2014 tarihli dilekçesinde ve akabindeki açıklayıcı dilekçesinde 10.02.2010 tarihli 1.000.000,00 TL bedelli kefaletnamenin takip konusu edilen miktarların toplamı olan 658.344,55 TL yönünden iptalini talep etmiştir.
 
 …
@@ -204,6 +240,8 @@ Alaşehir 2. Asliye Hukuk Mahkemesinin 16.07.2013 tarih, 2012/353 E. ve 2013/244
 Mahkeme kararının (2) ve (3) nolu bentlerde açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868534100)
 
 Davacı vekili dava dilekçesinde, takibin yetkisiz icra müdürlüğünde başlatıldığını, Büyükçekmece İcra Müdürlüğünün yetkili olduğunu, takibe konu senedin ... tarafından müvekkiline zorla imzalatıldığını, borca ve fer'ilerine itiraz ettiklerini beyanla takibin iptaline ve tazminata karar verilmesini talep etmiştir.
 
@@ -223,6 +261,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 5. HD 2022/17440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843103700)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -230,6 +270,8 @@ Dava, menfi tespit istemine ilişkindir.
 Menfi tespit ve istirdat davaları, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının ikametgahı mahkemesinde de açılabilir. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 6. maddesinde "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." denilerek genel yetkili mahkemelerin yetkisi düzenlen olup menfi tespit davalarında yetki kesin değildir. Kesin yetki halinin kuralının bulunmadığı ve birden fazla yetkili mahkemenin bulunduğu hallerde yetkili mahkemeyi seçme hakkı davacıya aittir. Davacı, kesin yetki kuralının bulunmadığı bir davayı yetkisiz bir mahkemede açmışsa, seçme hakkı itiraz eden davalıya geçer, davalının bildirdiği yetkili mahkemede davanın görülmesi gerekir.
 
 ## Yargıtay 5. HD 2022/13566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828901100)
 
 Davacı vekili dava dilekçesi ile birlikte, müvekkili davacının, hiçbir zaman davalı şirketin abonesi olmamasına rağmen hakkında internet abonesi olduğu ve borcu bulunduğundan bahisle Kayseri Genel İcra Dairesinin 2020/192556 Esas sayılı dosyası ile icra takibi başlatıldığını, kendisine yapılmış usulüne uygun bir takip bulunmadığını ancak takibin bir şekilde kesinleştiğini, son olarak çalıştığı işyerine maaş haciz müzekkeresi gönderilerek maaşına 1.987,09-TL borç için haciz konulduğunu, işvereni tarafından da 706,50-TL maaşından kesilerek icra dosyasına yatırıldığını, müvekkili davacının ömründe Kayseri'de bulunmadığını, borca konu dönemde Hakkari'de bulunduğunu, davalının internet abonesinin olmadığını, bir tacir olarak basiretli bir iş adamı gibi davranmakla yükümlü olan davalının elinde müvekkili davacı tarafından imzalanmış bir sözleşme olmaksızın müvekkili davacı hakkında icra takibi başlatarak ve maaşına haciz uygulatarak asgari ücretle geçimini sağlamaya çalışan müvekkili davacının mağdur olduğunu belirterek müvekkili davacının maaşından kesilen 706,50-TL'nin ödeme tarihi olan 16.02.2021 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan tahsiline, icra
 dosyasına yatırılan ve istirdadını talep ettikleri miktar dışında 1.280,59-TL yönünden borçlu olmadığının tespitine, aralarında hiçbir hukuki ilişki bulunmadığı halde haksız ve kötü niyetli olarak müvekkili davacı aleyhine icra takibi başlatan ve müvekkili davacının almakta olduğu maaş üzerine haciz koyduran davalının alacağın %20'sinden az olmamak üzere kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
@@ -240,13 +282,19 @@ Dosya kendisine gönderilen ... 2. Asliye Hukuk Mahkemesince, davacının, sözl
 
 ## Yargıtay 5. HD 2022/12175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812069700)
+
 İstanbul 7. Tüketici Mahkemesince, davacının dava dilekçesinde gayrimenkul satış vaadi sözleşmesinden dönüldüğü bu nedenle borçlu olmadığının tespitini talep ettiği, celp edilen tapu kaydında sözleşmeye konu ... İli, ... İlçesi, ... Koyu, 3726 parselde gerçekleştirilecek Leiter Bodrum Modern Projesi içinde bulunan 116 m2’lik brüt alana sahip 10. Blok 4 nolu bağımsız bölümün 27/11/2017 tarih ve 20744 yevmiye nolu numarası ile davacı adına devrinin yapıldığının anlaşıldığı, davacının sözleşmeden geçerli bir şekilde döndüğünün tespiti halinde borçlu olmadığına karar verileceği ve sözleşmeden geçerli bir şekilde dönüldüğünün tespit edilmesi halinde tarafların aldıklarını vermekle yükümlü olacağı bu nedenle taşınmazın aynına yönelik bir hüküm kurulacağından HMK'daki kesin yetki kurallarının uygulanması gerektiği, somut uyuşmazlık yönünden taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğu gerekçesiyle yetkisizliğine karar verilmiştir.
 
 ## Yargıtay 5. HD 2022/10128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799121900)
+
 Antalya 3. Tüketici Mahkemesi'nce, davalı vekilinin süresinde vermiş olduğu cevap dilekçesi ile yetki itirazında bulunup, yetkili mahkemenin İstanbul Mahkemeleri olduğunu bildirdiği, İİK 72. maddesi uyarınca menfi tespit davalarında takibin yapıldığı yer mahkemelerinin ve davalının ikamet adresindeki mahkemelerin yetkili olduğunun hüküm altına alındığı, HMK'nın 6. maddesi uyarınca da genel yetkili mahkemenin davalının davanın açıldığı tarihteki yerleşim yeri mahkemesi olup, davalının adresinin İstanbul olduğu ve HMK'nın 10. madde uyarınca taraflar arasındaki sözleşmenin ifa edileceği yerin de İstanbul olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 5. HD 2022/9095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792226800)
 
 Dava, menfi tespit istemine ilişkindir.
 

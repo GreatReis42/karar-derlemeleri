@@ -49,6 +49,8 @@ Davalı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-
 
 ## İzmir BAM 11. HD 2026/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203048600)
+
 Somut olayda, davacı yanca takip konusu senedin keşideci kısmında ...A.Ş. yer aldığı, kefil kısmının ise boş olduğu dolayısı ile davacının takip konusu bonoda yer almaması sebebiyle borçlu olmayacağı, bono üzerindeki imzaların da davacıya ait olmadığı belirtilerek açılan iş bu menfi tespit davasında davalı yanca senedin ...A.Ş. ile davalı arasındaki münasebet kapsamında verildiği, davacı yanca senedin şirket kaşesi ile birlikte kendisi tarafından da imzalandığı, davacı yan imzasının aval veren sıfatıyla atıldığı, şirket arası borçlar yönünden ticari kayıtların incelenebileceği belirtilmek suretiyle savunmada bulunulması üzerine mahkemece senet üzerinde davacı yanın bulunmadığı, senedin tek imza ile geçerli olabileceği, senet üzerinde iki imza bulunmakla birlikte ikinci imzanın senedin olumsuz geçerliliğine bir etkisinin olmayacağı, senedin ön yüzündeki ikinci imza yönünden aval durumunun olmadığı, takip konusu senet yönünden davacının bir muhataplığının olmaması sebebiyle borçlu kabul edilemeyeceği değerlendirilerek davanın kabulü yönünde karar verildiği anlaşılmıştır.
 
 …
@@ -56,6 +58,8 @@ Somut olayda, davacı yanca takip konusu senedin keşideci kısmında ...A.Ş. y
 İzmir 1. Asliye Ticaret Mahkemesinin 07/07/2023 tarihli, 2023/378 esas ve 2023/551 karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 17. HD 2026/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193734400)
 
 Davacı aleyhine davalı tarafça .... ... İcra Dairesi'nin 2021/44091 E. Sayılı takip dosyası ile ilamsız icra takibi yapıldığı, bu icra dosyasının dayanağının 25 ayrı icra dosyası olduğu ve bu dosyaların dayanağını ise 43 adet kaçak tutanağının oluşturduğu, davacı vekili müvekkili şirketin fiilen ve resmen faaliyetini sürdürdüğü adresin "...
 
@@ -84,6 +88,8 @@ Davalı ... ... Şarküteri Gıda ve Temizlik Maddeleri- .... Sebze ve Mey. Dağ
 
 ## İstanbul BAM 16. HD 2025/1739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187249300)
+
 DELİLLER: İstanbul 14. İcra Müdürlüğünün ... Esas sayılı icra dosyasının incelemesinde; davalı/alacaklı ... tarafından borçlular ... ... İthalat İhr. San. Ve Tic A.Ş., ..., ... ve ... İnş. Tur. ...Profil Alüminyum Tekst. Ürün San. Tic. Ltd. Şti. aleyhlerine dava konusu çeke dayalı olarak 107.330,00 TL asıl alacak, 443,29 TL işlemiş faiz, 6.067,09 TL işlemiş faiz, 10.733,00 TL tazminat ve 321,99 TL komisyon alacağı olmak üzere toplam 124.885,37 TL alacağın tahsili amacıyla 12/05/2022 tarihinde kambiyo senedine mahsus haciz yoluyla icra takibi başlatıldığı, takip dayanağı olarak 20/12/2021 günlü, 2058 seri numaralı, 107.330,00 TL bedelli çek olarak gösterildiği ve takibin kesinleştiği anlaşılmıştır. İstanbul 14. İcra Müdürlüğünün ... Esas sayılı icra dosyasına ve davaya konu çekin incelemesinde; ... ... Bankası Kurttepe şubesine ait, İstanbul keşide yerli, ... çek seri numaralı, 20/12/2021 keşide tarihli, 110.000,00 TL bedelli, keşidecisinin ... İnş. Tur. ...Profil Alüminyum Tekst. Ürün San. Tic. Ltd Şti. olduğu, lehdarın ve 1. cirantanın ... ... İthalat İhr.
 San. ve Tic A.Ş., 2. cirantanın ..., 3. cirantanın ... ve hamilin ... olduğu, çekin karşılıksız olduğuna dair 23/12/2021 tarihinde ... ... Bankası’nın kaşe ve imzasının bulunduğu anlaşılmıştır. İstanbul 40. İcra Hukuk Mahkemesinin 2023/260 E. Sayılı dosyası UYAP üzerinden incelendiğinde; davacı tarafça dava konusu çeke ilişkin imzaya itiraz davası açıldığı, davanın kabulüne karar verildiği, kararın taraflarca istinaf edildiği, davanın istinaf aşamasında olduğu anlaşılmıştır.İnegöl Ticaret Sicil Memurluğundan gelen davacı şirkete ait ticaret sicil kaydı incelendiğinde; 22/11/2021 tarihli Genel Kurul Kararı ile ...’in şirketi münferiden temsile yetkili olduğu tespit edilmiştir. İlk derece mahkemesince grafolog bilirkişi ...'dan alınan raporda; "İnceleme konusu, ... ... Bankası T.A.O.- Kurttepe Şubesine ait, keşidecisi "...
 İNŞAAT TURİZM ...PROFİL ALİMİNYUM TEKS.ÜRÜN.SAN.TİC.LTD.ŞTİ", keşide yeri İstanbul, keşide tarihi 20.12.2021 olan, “ 110.000-Yüzonbin TL” tutarlı ... seri nolu çekte "... ... ÎTH.ÎHR.SAN.VE TÎC.A.Ş." adına atılmış l.ciro imzası ile ilgili şirkette imza atmaya yetkili ...’e ait mevcut mukayese imzalar arasında ; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, doğrultu, seyir, hız ve baskı derecesi bakımından da farklılıklar saptandığından söz konusu l. ciro imzasının mevcut mukayese imzalarına kıyasla ...’İN ELİ ÜRÜNÜ OLMADIĞI... " şeklinde görüş bildirildiği anlaşılmıştır.
@@ -93,6 +99,8 @@ San. ve Tic A.Ş., 2. cirantanın ..., 3. cirantanın ... ve hamilin ... olduğu
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekili ile davalı vekilinin yerinde görülmeyen istinaf istemlerinin ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187725100)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirkete ait 13.02.2018 keşide tarihli ... numaralı 59.400,00-TL, 22.02.2018 keşide tarihli ... numaralı 42.300 TL, 07.03.2018 keşide tarihli 0383196 numaralı 43.500 TL, 11.04.2018 keşide tarihli ... numaralı 36.500 TL, 19.04.2018 keşide tarihli ... numaralı 44.900 TL ve 25.04.2018 keşide tarihli ... numaralı 35.000 TL tutarlı ... ... A.Ş. Bankalar Caddesi şubesine ait altı adet çeklerin davalı ...
 
@@ -112,6 +120,8 @@ Bir kambiyo senedinin bedelsiz olduğu iddia edilmesi sureti ile açılan menfi 
 
 ## İstanbul BAM 44. HD 2025/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182869300)
+
 Davalı vekili cevap dilekçesinde özetle; alacağa konu kambiyo takibine dayanak çek 150.000 TL bedelli olmasına karşın davacıların Amasra Asliye Hukuk Mahkemesinin 2022/32 esas sayılı çek iptali davasında çek bedelini 3.050 TL olarak bildirerek çekin kaybolduğunu belirttiklerini, davacılar tarafından çekin çalıntı olduğunun ve bu hususunda davalı tarafından bilindiğinin, buna rağmen bile bile çekin devir alınarak tahsil için bankaya ibraz edildiğinin, dolayısıyla bir kötüniyet bulunduğunun ispatı gerektiğini, davacının işbu davayı açmakta hukuki yararı bulunmadığını, davacının söz konusu davada imzasını inkar etmeyen keşideci olup davalının ise iyiniyetli meşru hamil olduğunu, çekin aval tarafından çaldırıldığı iddiasının nispi defi olduğunu, davaya konu çekteki ciro silsilesinde bir kopukluk bulunmadığını, dava konusu çekin davalı tarafın kötü niyetle iktisap edildiği veya iktisapta ağır kusuru bulunduğu hususlarının ispatlanamadığını, çekin aval tarafından çaldırıldığı iddiası ile menfi tespit davası açmasının da mümkün olmadığını, bu nedenlerle davanın reddine, %40'dan az olmamak üzere tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -129,6 +139,8 @@ Dolayısıyla ilk derece mahkemesi tarafından İİK'nın 194. maddesi kapsamın
 Davacı vekilinin istinaf isteminin KABULÜ ile;2-İstanbul 10. Asliye Ticaret Mahkemesinin 20/02/2023 tarih, 2022/128 E. 2023/130 K. sayılı kararının HMK'nın 353/1-a-4,6. maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/1329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158529700)
 
 Davalı vekili cevap dilekçesinde özetle; somut olayda uyuşmazlığın kambiyo senedinden kaynaklanmakta olduğunu, TTK'nın 4. ve 5. maddeleri uyarınca ticari uyuşmazlıkların çözümünde asliye ticaret mahkemesinin görevli olması ve uyuşmazlığın ticari olması karşısında işbu dava zorunlu arabuluculuk dava şartı kapsamında yer aldığını, davacı taraf işbu davasını açmadan önce zorunlu arabuluculuk kapsamında herhangi bir arabuluculuk başvurusu yapmadığı gibi dava şartlarından olan işbu usul eksikliğinin de sonradan tamamlanması mümkün olmadığından davanın usulden reddi gerektiğini, dava dilekçesinde iddiaların tümü borçtan kurtulmaya yönelik olup gerçekliği olmayan soyut beyanlar olduğunu, TTK’nın 778/1-f maddesinin yollaması ile 680/1. maddesi uyarınca tedavüle çıkarılırken tamamen doldurulmamış bono düzenlenmesinin mümkün olduğunu, senedin tedavüle çıkarılırken anlaşmaya aykırı doldurulduğunu iddia eden davacının iddiasını yazılı delille ispat etmesi gerektiğini, davacının senedin anlaşmaya aykırı doldurulduğunu kanıtlamaya elverişli yazılı delil bildirmediğini, bonolarda görülen ikinci imzaların ikinci kaşenin üzerine değil kaşelerin dışına atıldığının sabit olduğunu, davacının borçtan
 kurtulmaya yönelik hukuki mesnetten uzak soyut beyanlarına itibar edilemeyeceğini, senetlere vurulan ikinci kaşelerin üzeri boş olup ikinci imzalar da bu kaşelerin dışına atıldığını, her ikinci imza da ikinci kaşenin dışına atıldığı gibi davacının ismini ve bilgilerini yazıp ikinci imzalarını hemen isminin önüne/yanına atması karşısında işbu mesnetsiz davanın reddine karar verilmesini talep etmiştir.
@@ -157,6 +169,8 @@ Davalı vekilinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Yerel
 
 ## Samsun BAM 3. HD 2025/1207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174883200)
+
 Davalı vekili 26/10/2022 havale tarihli cevap dilekçesinde özetle; hak düşürücü 1 yıllık sürenin başlangıç tarihi, takipte takip konusu borcu doğrudan alacaklıya ya da icra dairesi veznesine veya haciz sonucu ödendiği tarihten itibaren işlemeye başlandığını, davacı vekilince sunulan vekaletname de yalnızca davacı .... firmasına ilişkin vekalet söz konusu olup,avalistler yönünden herhangi bir vekaletname sunulmadığını, takibin iptali emraleri yönünden sunulan itiraz ve taleplere ilişkin olarak derdestlik itirazları olduğunu, konkordato dosyasında davacı olarak yer alan davacılardan konkordato başvurusu kabul edilen tek davacı.... firması olduğunu, avalistler yönünden böyle bir durumun söz konusu olmadığını, TTK İlgili hükümlerinde bono üzerinde yazılan tüm avalistlerin arasında zorunlu takip arkadaşlığı olduğunu, müvekkiline ipotekli ''Samsun İli, Tekkeköy İlçesi, Tekkeköy mah, .... ada ... parsel,10787,50 m2 arsa olan taşınmaz''ın 07/09/2022 tarihinde İİK madde 307 dayanak gösterilerek, borçlunun rızasıyla satışı/devri gerçekleştirildiğini ve 16.000.000,00TL ipotek alacaklarının tamamı samsun icra müdürlüğünün ....
 
 …
@@ -184,6 +198,8 @@ gerektiği, davalı şirket tarafından benimsenerek zımni onay verildiği kabu
 Davalının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157443300)
 
 İHTİYATİ TEDBİR TALEBİNİN REDDİ ARA KARARI: İlk derece mahkemesinİN18/04/2025 Tarihli ara kararında; "...Somut durumda, davacı vekili tarafından icra takibine konu senedin temsil yetkisi kötüye kullanılmak suretiyle iddiasıyla haksız şekilde takibe konu edildiği İstanbul ... İcra Dairesinin ... esas sayılı takip dosyasının menfi tespit davasının sonuna kadar tedbiren durdurulmasına karar verilmesi talep edilmiş olmakla icra takibinin eldeki menfi tespit davasından önce açılmış olması nedeniyle İİK 72/3 maddesi gereğince takibin durdurulması mümkün olmadığından tedbir talebine konu icra takibinin durdurulmasına yönelik ihtiyati tedbir talebinin reddine" Şeklinde karar vermiştir.
 

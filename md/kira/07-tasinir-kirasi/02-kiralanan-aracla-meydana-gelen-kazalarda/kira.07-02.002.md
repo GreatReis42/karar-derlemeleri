@@ -99,7 +99,7 @@ Asliye Hukuk Mahkemesince, davanın, davacının ticari amaçla rent-a car araç
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190315300)
 
-Gerek doktrinde gerekse Yargıtay'ın uygulamalarında kiracının işleten sıfatının belirlenmesinde kira sözleşmesinin uzun süreli olması, araç üzerinde fiili hakimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerekmektedir. Somut olayda, davalı ... adına kayıtlı, 28 K 8249 plakalı kazaya karışan kamyonun, davalı tarafından diğer davalı
+Gerek doktrinde gerekse Yargıtay'ın uygulamalarında kiracının işleten sıfatının belirlenmesinde kira sözleşmesinin uzun süreli olması, araç üzerinde fiili hakimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerekmektedir. Somut olayda, davalı ... adına kayıtlı, ... plakalı kazaya karışan kamyonun, davalı tarafından diğer davalı
 
 ...'ye kiralandığı dava dilekçesinde davacılar vekili tarafından ileri sürülmüş ise de Mahkemece bu husus araştırılmadan hüküm kurulmuştur. Mahkemece davalı ...'nin kaza tarihi itibariyle farazi işleten sıfatının bulunup bulunmadığının araştırılarak sonucuna göre karar verilmesi gerekirken bu husus üzerinde durulmadan, eksik inceleme ile davalı ...'nin tazminattan sorumlu tutulması suretiyle yazılı şekilde karar verilmiş olması doğru değildir.
 

@@ -38,6 +38,8 @@ Dosya içeriğine göre, itirazın iptaline konu toplam alacağın 572.107,84TL 
 
 ## İstanbul BAM 3. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203269500)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -46,6 +48,8 @@ Bilirkişi kurulu itirazlara cevaben; "Davalı şirket yetkilileri tarafından d
 Sayılı dosya üzerinden yapılan inceleme sonucu 09.03.2026 tarihli ilam ile " takip ve dava konusu 12.05.2022 tarih ... seri nolu tutanak içeriğine göre ,bilirkişi kurulunca hesaplamada ilgili Yönet- meliğin doğru hükmünün dikkate alındığı, ek raporda diğer itirazların da karşılandığı , menfi tesbit davası sözkonusu olduğundan icra inkar tazminatı değerlendirmesi yapılmayacağı ,kötüniyet tazminatı koşullarının ise mevcut olmadığı , mahkemece verilen kararda maddi vakıa ve hukuki denetim yönlerinden usul ve hukuka aykırılık bulunmadığı " gerekçesi ile ...'ın istinaf talebinin HMK 353/1-b-1 maddesi uyarınca reddine (kesin olarak) karar verilmiştir.
 
 ## İstanbul BAM 3. HD 2026/752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203225900)
 
 Davacı vekili dava dilekçesinde özetle ; Davacının, görevli elektrik tedarik şirketi olan dava dışı ...
 
@@ -62,10 +66,14 @@ Kök rapordaki hesaplamada günlük çalışma saati belirlenmesi noktasında bi
 
 ## İstanbul BAM 4. HD 2026/726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194794400)
+
 29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41. maddesi ile değişik HMK'nın 341/2 madde hükmü gereğince miktar ve değeri 3.000,00 TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, dava tarihi itibariyle kesinlik sınırı 5.880,00 TL'ye çıkartılmıştır.İstanbul 13 İcra Müdürlüğünün ... sayılı dosyasında hasarın KDV dahil 1.015,64 TL hesaplandığı, reddedilen miktarın 305.03-TL İstanbul 13 İcra Müdürlüğünün ... sayılı dosyasında hasarın KDV dahil 642,07 TL hesaplandığı, reddedilen miktarın 179.33-TL İstanbul 13 İcra Müdürlüğünün ... sayılı dosyasında hasarın KDV dahil 842,07 TL hesaplandığı,, reddedilen miktarın 232,57-TL İstanbul 13 İcra Müdürlüğünün ... sayılı dosyasında hasarın KDV dahil 918,46 TL hesaplandığı,, reddedilen miktarın 255,56 TL İstanbul 13 İcra Müdürlüğünün ... sayılı dosyasında 348,97 TL, İstanbul 13 İcra Müdürlüğünün ... sayılı dosyasında 448,32 TL olduğu, bu durumda, davacı vekilinin istinaf talebine konu red edilen miktarlar dava tarihi itibariyle kesin karar olduğundan, verilen karara karşı yasa yolu kapalı bulunmaktadır.
 Yukarıda açıklanan hususlar gereğince istinafa konu edilen maddi tazminatın kabulüne dair dava değerinin ilk derece mahkemesi dava tarihi itibarı ile öngörülen kesinlik sınırının altında kaldığı, maddi tazminat yönünden ilk derece mahkemesince verilen kararın kesin nitelikte olduğu, dolayısıyla istinaf edilmesinin mümkün olmadığı 6100 Sayılı HMK'nın 346/1. maddesi gereğince miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de temyiz (istinaf) merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davacı vekilinin istinaf dilekçesinin 6100 Sayılı HMK'nın 341/2., 346/1. ve 352/1-b. maddeleri gereğince reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2026/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208509100)
 
 İcra takibinde faize ilişkin itirazın incelenmesinde; her ne kadar davacı tarafından ticari temerrüt faizi istenilmişse de davalının temerrüde düşürüldüğüne dair dosyaya yansıyan delil bulunmadığı anlaşılmakla taraflar arasında yer alan ilişkinin ticari iş sayılması gerekmesi karşısında sözleşmenin 11. Maddesi kapsamında "Borsa veya yurtdışı araç kuruluşlar tarafından uygulanacak faizin %50 fazlası" şeklinde belirtildiği ancak bu miktarın oranının kesin olarak tespit edilemediği gibi bilirkişi raporunda belirtildiği üzere davacının sistemlerinde de açıkça yer almadığı anlaşılmakla ticari işlere uygulanan avans faizine göre karar vermek gerekmiştir.
 
@@ -74,6 +82,8 @@ Yukarıda açıklanan hususlar gereğince istinafa konu edilen maddi tazminatın
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2026/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204278000)
 
 Davalı vekili herhangi bir cevap dilekçesi sunmamıştır.
 
@@ -110,6 +120,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## Adana BAM 9. HD 2026/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203599600)
+
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere göre kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı; esas dava açısından, taraflar arasında masura alımından kaynaklı ticari ilişkinin bulunduğu, taraf defter kayıtları itibari ile davacının davalıdan takip tarihi itibari ile 102.836,78-TL(10.493,59 USD) alacaklı olduğunun itiraz dahilinde olmadığı, birleşen dava kapsamında ise, masuraların ayıplı olduğundan borçlu olunmadığı ve alacaklı bulunulduğu iddiası kapsamında; masuraların iç kısmında yer alan çökmelerin nemli uzunluk, nemli iç çap, nemli dış çap, nemli ağırlık, nemli mukavemet, sarım çıkışı nem, uzunluk, iç çap, dış çap, ağırlık, mukavemet ve nem gibi faktörlerden etkilenebileceği, birleşen davaya konu uyuşmazlıkta ayıbın hangi aşamada oluştuğu, gizli ayıp olup olmadığı kesin olarak belirlenemediği ve birleşen davada iddialar ispat edilemediğinden, esas davanın kabulüne ve birleşsen davanın reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 …
@@ -117,6 +129,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 1)-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince esas dava davalısı, birleşen dava davacısı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204385400)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Davanın REDDİNE ...
 
@@ -194,6 +208,8 @@ Ayrıca her ne kadar ödeme yapılarak davanın konusuz kalmasından sonra bahsi
 
 ## İstanbul BAM 17. HD 2026/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203498200)
+
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -201,6 +217,8 @@ Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etm
 Bu açıklamalar ve yasal düzenlemelere göre somut olayda, davanın, icra takibine konu edilen geçiş ücreti ve ceza tutarı olmak üzere toplam 233.370,00 TL üzerinden açıldığı, mahkemece 222.750,00 TL üzerinden itirazın iptali ile, takibin devamına karar verildiği, buna göre reddine karar verilen 10.620,00 TL'nin, dava tarihi itibariyle HMK'nun 341. maddesinde belirtilen kesinlik sınırının (40.000,00 TL) altında kalması sebebiyle ortada istinafı kabil bir karar bulunmadığı ve davacının istinaf hakkının olmadığı anlaşılmakla karara yönelik istinaf başvurusunun HMK'nun 341. ve 352. maddeleri uyarınca usulden reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Tekirdağ BAM 4. HD 2026/571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207566600)
 
 Davacı vekili sunduğu istinaf dilekçesinde özetle; takibe konu ipoteğin ............. firmasının ticari nitelikteki kredi borçları ile ......... ve ...................'nun bireysel nitelikteki borçlarının teminatını oluşturduğu, ipoteğin bölünmezliği ilkesi gereğince tek ipotek hakkında birden fazla takip başlatılamayacağından hem ............'un ticari nitelikteki borçları hem de şahısların bireysel nitelikte borçları hakkında tek bir ipoteğin paraya çevrilmesi yoluyla icra takibi başlatıldığını, takibe konulacak borçlar arasında davalılardan bir kısmının tüketici niteliğindeki borçlarını da kapsadığından ipoteğin paraya çevrilmesi yoluyla ilamsız icra takibi yolu seçildiğini, tüketici dava arabulucuk başvuru yapılarak tüketici arabuluculuk anlaşamama tutanağı tutulup akabinde tüketici mahkemesinde dava açıldığını, Arabuluculuk Daire Başkanlığı'nın sitesindeki görüşler bölümünde arabuluculuk sürecinin anlaşamama hali ile yani olumsuz sonuçlandığı hallerde seçilen arabuluculuk türünün bir önemi bulunmadığına işaret edildiğini, davalı borçluların borcu ödemek veya anlaşmak niyetinde olmadıklarının en baştan belli olduğunu, ticari arabuluculuk tutanağı tutulsaydı da anlaşma
 olmayacağı, anlaşamama olarak biten sürecin adı nedeni ile davanın usulden reddine karar verilmesinin hakkaniyete ve usul ekonomisine aykırı olduğunu belirterek, hükmün kaldırılmasını talep etmiştir.
@@ -210,6 +228,8 @@ olmayacağı, anlaşamama olarak biten sürecin adı nedeni ile davanın usulden
 (8) Arabulucu, görevlendirmeyi yapan büronun yetkili olup olmadığını kendiliğinden dikkate alamaz. Karşı taraf en geç ilk toplantıda, yetkiye ilişkin belgeleri sunmak suretiyle arabuluculuk bürosunun yetkisine itiraz edebilir. Bu durumda arabulucu, dosyayı derhâl ilgili sulh hukuk mahkemesine gönderilmek üzere büroya teslim eder. Mahkeme, harç alınmaksızın dosya üzerinden yapacağı inceleme sonunda en geç bir hafta içinde yetkili büroyu kesin olarak karara bağlar ve dosyayı büroya iade eder. Mahkeme kararı büro tarafından 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri uyarınca taraflara tebliğ edilir. Yetki itirazının reddi durumunda aynı arabulucu yeniden görevlendirilir ve dokuzuncu fıkrada belirtilen süreler yeni görevlendirme tarihinden başlar. Yetki itirazının kabulü durumunda ise kararın tebliğinden itibaren bir hafta içinde yetkili büroya başvurulabilir. Bu takdirde yetkisiz büroya başvurma tarihi yetkili büroya başvurma tarihi olarak kabul edilir. Yetkili büro, beşinci fıkra uyarınca arabulucu görevlendirir.
 
 ## İstanbul BAM 12. HD 2026/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204429600)
 
 Davalı, davacıya İstanbul 14. İcra Dairesi'nde icra takibi başlattığını, kendisinin davacıdan alacaklı olduğunu, fakat davacının takipten dolayı menfi tespit davası açtığını ve ayrıca davacının davaya konu takibi başlattığını savunmuştur.
 
@@ -224,9 +244,13 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Kayseri BAM 6. HD 2026/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196627200)
+
 Açıklanan nedenlerle davacının istinaf ettiği karara ilişkin ayrı ayrı dikkate alınması gereken dava konusu herbir takip yönünden reddedilen dava değerinin/miktarının kesinlik (istinaf edilebilme) sınırının altında olması nedeniyle kesin sayılan kararla ilgili işbu istinaf dilekçesinin/talebinin HMK 341/4 ve HMK 352/1-b maddeleri gereğince usulden reddine karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2026/509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201985900)
 
 GEREĞİ DÜŞÜNÜLDÜ:Dava, davalı tarafından geçiş ücretleri ödenmeksizin yapılan ihlalli geçişler nedeniyle, geçiş ücreti, para cezası, faiz ve KDV'nin tahsili için davacının başlattığı icra takibine, davalı tarafça yapılan itirazın iptali davası olup, istinaf incelemesine konu talep ise ihtiyati haciz isteminin reddine dair verilen ara karara yöneliktir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 341/2. maddesinde "Miktar veya değeri üç bin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Ancak manevi tazminat davalarında verilen kararlara karşı, miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir.", 7550 sayılı Kanunun 20. maddesi ile değişik aynı yasanın "Parasal sınırların artırılması" üst başlığı ile Ek Madde 1'de, "(1) 200 üncü, 201 inci, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırlar her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır.
 Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz. (2) 200 üncü ve 201 inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırların uygulanmasında davanın açıldığı tarihteki miktar esas alınır." hükümleri yer almaktadır.6100 sayılı Hukuk Muhakemeleri Kanunu'nun 346. maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi, bu konuda olumlu ya da olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1.b maddesi gereğince, istinaf mahkemesince karar verilir.Somut dosyada; davanın açıldığı 30/01/2026 tarihi itibariyle istinaf kanun yoluna başvuru için parasal sınır 50.000,00 TL olup, itirazın iptali ve alacak davalarının toplam dava değerinin 41.625,79 TL olması dikkate alındığında verilen kararın kesinlik sınırının altında kaldığı, bu nedenle kararın miktar yönünden kesin olduğu anlaşılmaktadır.

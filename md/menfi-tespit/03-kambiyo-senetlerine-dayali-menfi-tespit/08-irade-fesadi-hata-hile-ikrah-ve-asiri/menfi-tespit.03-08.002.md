@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/1488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115586200)
+
 Mahkemece verilen 29.01.2013 günlü direnme kararı davacıya (gerekçeli karar üzerine şerh verilmek suretiyle) 20.06.2013 günü tebliğ edilmiş ve davacı vekilince on beş günlük yasal süre içinde, 04.07.2013 günlü dilekçe ile temyiz yoluna başvurulmuştur. Yerel mahkemece 19.09.2013 günlü kararla, süresinde olmayan temyiz isteminin reddine karar verilmiş; davacı yanca bu karar da temyiz edilmiştir.
 
 …
@@ -37,6 +39,8 @@ Borçluya ait bir mal ya da hakkı elinde bulundurmayan üçüncü kişi, eğer 
 Yukarıda (3) sayılı bentte açıklanan nedenlerle davacı vekilinin esasa yönelik temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112994600)
 
 Davacı banka vekili, Karşıyaka Asliye Ticaret Mahkemesi'nin 2008/349 Esas sayılı dosyasında müvekkili ile dava dışı B. Ltd. Şti. arasında yapılan genel kredi sözleşmesini davalı H..
 
@@ -142,6 +146,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 9. HD 2025/8405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189279500)
+
 Davalı vekili cevap dilekçesinde; davacının nakde sıkışması sebebiyle müvekkiline ödünç para talebinde bulunduğunu, müvekkilinin o dönem ödünç verecek durumu olmaması sebebiyle davacının dava dışı Y.D'den borç para alması konusunda kendisine yardım etmesini müvekkilinden talep ettiğini, dava dışı Y.D'nin ancak müvekkilinin kefil olması durumunda ödünç verebileceğini beyan etmesi üzerine taraflar arasında ödünç verilen miktarlı icra takibine konu kambiyo senedi düzenlenerek vade tarihinde ödenmek üzere verildiğini, senedin zamanında ödenmemesi üzerine dava dışı Y.D. tarafından icra takibi başlatıldığını, davacı tarafın ödünç aldığı parayı icra zoruyla ödediğini, davacı iddialarının gerçeği yansıtmadığını, aksinin kabulü hâlinde dahi alacağın varlığı yargılamayı gerektirdiğinden icra inkar tazminatına hak kazanılmasının mümkün olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -153,6 +159,8 @@ Antalya 3. Asliye Ticaret Mahkemesinin 24.10.2024 tarihli 2024/420 Esas ve 2024/
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 7. HD 2025/4006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179933300)
 
 1\.
 
@@ -169,6 +177,8 @@ Mahkemenin 09.04.2019 tarihli kararının süresi içinde davacı vekili tarafı
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157553900)
 
 Davacı vekili; müvekkilinin kendisi ve yetkilisi olduğu şirket adına davalı avukatlara vekâletname verdiğini, bu kapsamda lehtarı bulunduğu 31.07.2006 keşide ve 25.08.2006 ödeme tarihli 40.000,00TL bedelli senedin kambiyo takibi yapılması amacıyla davalılara teslim edildiğini, davalıların senet borçlularına karşı kambiyo takibi başlattıklarını, gereken özenin gösterilmemesi nedeniyle icra takibinde takip alacaklısı olarak müvekkilinin değil temsil ettiği şirketin isminin yazıldığını, bunun üzerine takip borçlularının Antalya 3.
 
@@ -187,6 +197,8 @@ Davacı vekili tarafından temyiz olunan Mahkeme kararının 1086 sayılı Hukuk
 
 ## Yargıtay 11. HD 2025/1582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134376900)
+
 Davacı vekili asıl dava ve birleşen dava dilekçesinde; davalıların müvekkiline karşı kambiyo senetlerine mahsus haciz yoluyla takibe giriştiklerini, ancak bu kambiyo senetlerinin müvekkilinden hile ve aldatma yoluyla alındığını, müvekkilinin eski çalışanlarının onu şikayet ile tehdit etmeleri üzerine başvurduğu arkadaşının kocası olan davalı şahsın müvekkilinin mal varlığını olası haciz ve cezalardan korumak için kendi üzerine geçirttiğini, daha sonra ise müvekkilini kandırıp kendi üzerine geçirdiği mallara karşı bir teminat olduğunu söylediği, takibe konu senetleri imzalattığını, müvekkilinin bu senetleri ve yine protokolü alacaklı olduğunu düşünerek imzaladığını çünkü müvekkilinin Türkçe bilmediğini, davalı tarafından kandırıldığını, zira hesap hareketlerinden görüleceği üzere müvekkilin bankadaki parasının çektiği gün aynı şekilde davalı tarafından aynı miktarların kendi ve diğer davalı şirket hesabına yatırıldığını belirterek davaya konu takiplerden dolayı borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -203,6 +215,8 @@ VII. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazla
 
 ## Yargıtay 4. HD 2024/9732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139114400)
+
 Davalı ... vekili, davalı ... vekili ve davalı ... vekili davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -214,6 +228,8 @@ Aksi takdirde, takip alacaklısıyla anlaşarak veya nasıl olsa kendisinin borc
 Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin ve davalı ... mirasçıları vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/5560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071339100)
 
 Davacı asil dava dilekçesinde, davalıları tanıdığını ancak aralarında ticari bir ilişki bulunmadığını, davalı ... kardeşlerin davalı ...'e bilmediği sözde alışveriş nedeniyle borçlandıklarını ve senet verdiklerini, davalıların kendisinin yaşlılığından ve kulaklarının ağır duymasından yararlanarak senede hile ile kefil olarak imzasını aldıkları, daha sonra senede dayalı icra takibi başlatıldığını, asıl borçlunun malvarlığı bulunmasına rağmen kendisine yönelik icrai işlemlere girişildiğini kaldı ki davalı ... ile yapılan görüşmede borcun ödendiğini beyan ettiğini belirterek senet nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -232,6 +248,8 @@ Davalı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının
 
 ## Yargıtay 11. HD 2024/5521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064717600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davacının davaya konu çeklerin keşidecisi olduğu, çeklerin lehtarının ise dava dışı ... Turizm - ... ... olduğu, çeklerin lehtar tarafından faktoring sözleşmesi kapsamında davalıya temlik edildiği, davacının lehtar ile aralarında ticari ilişki bulunmadığı ve çeklerin hileli işlemlerle lehtara verildiği yönündeki bedelsizlik iddiası bulunduğu, 6361 sayılı Kanun'un 9 uncu maddesinin üçüncü fıkrası dikkate alındığında çek keşidecisi olan davacı ile lehtar arasındaki defilerin davalı ... şirketine karşı da ileri sürülebileceği, davalı tarafça dava konusu çeklerin kendisine tesliminde gerekli istihbarat çalışmasının yapıldığının ispatlanamadığı, davalının çekin keşidecisi ile lehtar arasında gerçek bir ticari ilişki bulunduğu yönünde gerekli araştırmayı yapmadığının anlaşılması karşısında davacının asıl ve birleşen davaya konu çekler nedeniyle davalıya borçlu olmadığının tespitine karar verilmesi yerinde olduğu gerekçesiyle davalının istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -239,6 +257,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072174900)
 
 Davacı vekili asıl dava ve birleşen dava dilekçesinde; davalıların müvekkiline karşı kambiyo senetlerine mahsus haciz yoluyla takibe giriştiklerini, ancak bu kambiyo senetlerinin müvekkilinden hile ve aldatma yoluyla alındığını, müvekkilinin eski çalışanlarının onu şikayet ile tehdit etmeleri üzerine başvurduğu arkadaşının kocası olan davalı asilin müvekkilinin mal varlığını olası haciz ve cezalardan korumak için kendi üzerine geçirttiğini, daha sonra ise müvekkilini kandırıp kendi üzerine geçirdiği mallara karşı bir teminat olduğunu söylediği, takibe konu senetleri imzalattığını, müvekkilinin bu senetleri ve yine protokolü alacaklı olduğunu düşünerek imzaladığını çünkü müvekkilinin Türkçe bilmediğini, davalı tarafından kandırıldığını, zira hesap hareketlerinden görüleceği üzere müvekkilin bankadaki parasının çektiği gün aynı şekilde davalı tarafından aynı miktarların kendi ve diğer davalı şirket hesabına yatırıldığını belirterek davaya konu takiplerden dolayı borçlu olmadığının tespitini talep etmiştir.
 

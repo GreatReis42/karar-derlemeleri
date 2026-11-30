@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/5568 E., 2022/4068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876444800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dosya kapsamındaki bilgi ve belgeler ile dava konusu olayla ilgili Adli Tıp Kurumunca düzenlenen bilirkişi raporunda yer alan tespitler doğrultusunda davalı idareye ait hastanede yapılan muayene, takip ve tedavilerin tıp kurallarına uygun olduğu, davalı idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -40,20 +42,24 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2019/11557 E., 2022/4066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884272800)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin … tarih ve E:…, K:…sayılı kararıyla; … 'nın her iki gözünde görme kaybı meydana gelmesi ile ilgili zararın fiilin ve failin en geç ROP hastalığı tanısının konulduğu 05/06/2013 tarihinde ortaya çıktığı, davacılar tarafından, bu tarihi izleyen günden itibaren bir yıl içinde (en geç 05/06/2014 tarihinde) 2577 sayılı Kanun'un 13. maddesi uyarınca zararın tazmini için davalı idareye başvuru yapılarak başvurunun reddi üzerine bu ret işleminin tebliğinden itibaren ya da başvurunun zımnen reddi halinde zımnen ret tarihinden itibaren altmış gün içinde dava açılması gerekirken bu süreler geçirildikten çok sonra 12/01/2018 tarihinde yapılan başvurunun zımnen reddi üzerine, 15/03/2018 tarihinde açılan davanın süresinde olmadığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
 …
 
 İdare Mahkemesi tarafından, …
 
-'nın her iki gözünde görme kaybı meydana gelmesi ile ilgili zararın, fiilin ve failin en geç ROP hastalığı tanısının konulduğu 05/06/2013 tarihinde ortaya çıktığı, davacılar tarafından, bu tarihi izleyen günden itibaren bir yıl içinde (en geç 05/06/2014 tarihinde) zararın tazmini için davalı idareye başvurulması gerekirken bu süreler geçirildikten çok sonra 12/01/2018 tarihinde yapılan başvurunun zımnen reddi üzerine 15/03/2018 tarihinde açılan davanın süresinde olmadığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmişse de; dosyada mevcut bilgi ve belgelerin incelenmesinden, prematüre doğan Hüseyin Kaya'ya yönelik olarak ROP hastalığı oluşması ihtimaline binaen Gaziantep Çocuk Hastanesinde yapılan 27/03/2013 tarihli göz muayenesi neticesinde düzenlenen konsültasyon kağıdında, "ROP yok, vaskülarizasyon zon I'den II'ye henüz geçmiş" ifadesine yer verildiği ve Gaziantep Üniversitesi Tıp Fakültesine sevk önerildiği, aynı gün anılan Üniversite hastanesinde yapılan muayenede bulguların aynı olduğu belirtilerek, 1 hafta sonra kontrol önerildiği;
-05/06/2013 tarihli "Sağlık Bakanlığı Epikriz Raporu" başlıklı evrakta, "ROP evre 4(+) teşhisi konduğu, lazer tedavisi yapıldığı, Gazi Üniversitesi göz polikliniğinden randevu alındığının" belirtildiği; buna göre Hüseyin Kaya'da ROP hastalığının bulunduğu yönünde epikriz raporu olmasına karşın hastalığın derecesini, hangi aşamada olduğunu, kesinleşip kesinleşmediğini gösteren kesin bir sağlık kurulu raporunun olmadığı, Hüseyin Kaya'da var olan rahatsızlığa yönelik olarak yapılan tedavi ve muayenelerin en azından belli bir süre boyunca devam ettiği görüldüğünden zararın tam olarak ortaya çıkıp kesinleşmediği sonucuna varılmıştır.
+'nın her iki gözünde görme kaybı meydana gelmesi ile ilgili zararın, fiilin ve failin en geç ROP hastalığı tanısının konulduğu 05/06/2013 tarihinde ortaya çıktığı, davacılar tarafından, bu tarihi izleyen günden itibaren bir yıl içinde (en geç 05/06/2014 tarihinde) zararın tazmini için davalı idareye başvurulması gerekirken bu süreler geçirildikten çok sonra 12/01/2018 tarihinde yapılan başvurunun zımnen reddi üzerine 15/03/2018 tarihinde açılan davanın süresinde olmadığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmişse de; dosyada mevcut bilgi ve belgelerin incelenmesinden, prematüre doğan ...'ya yönelik olarak ROP hastalığı oluşması ihtimaline binaen Gaziantep Çocuk Hastanesinde yapılan 27/03/2013 tarihli göz muayenesi neticesinde düzenlenen konsültasyon kağıdında, "ROP yok, vaskülarizasyon zon I'den II'ye henüz geçmiş" ifadesine yer verildiği ve Gaziantep Üniversitesi Tıp Fakültesine sevk önerildiği, aynı gün anılan Üniversite hastanesinde yapılan muayenede bulguların aynı olduğu belirtilerek, 1 hafta sonra kontrol önerildiği;
+05/06/2013 tarihli "Sağlık Bakanlığı Epikriz Raporu" başlıklı evrakta, "ROP evre 4(+) teşhisi konduğu, lazer tedavisi yapıldığı, Gazi Üniversitesi göz polikliniğinden randevu alındığının" belirtildiği; buna göre ...'da ROP hastalığının bulunduğu yönünde epikriz raporu olmasına karşın hastalığın derecesini, hangi aşamada olduğunu, kesinleşip kesinleşmediğini gösteren kesin bir sağlık kurulu raporunun olmadığı, ...'da var olan rahatsızlığa yönelik olarak yapılan tedavi ve muayenelerin en azından belli bir süre boyunca devam ettiği görüldüğünden zararın tam olarak ortaya çıkıp kesinleşmediği sonucuna varılmıştır.
 
 …
 
 Davanın süre aşımı yönünden reddine ilişkin …İdare Mahkemesi kararına yönelik olarak yapılan davacıların istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi …İdari Dava Dairesinin …tarih ve E:…, K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2021/3656 E., 2022/3889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855018400)
 
 İlk Derece Mahkemesi Kararının Özeti : … İdare Mahkemesince bozma kararına uyularak verilen kararla; davacının hizmet dışında resmi sıfatının gerektirdiği saygınlığı ve güven duygusunu sarsacak eylem ve davranışlarda bulunmak fiilini işlediğinin hukuken kabul edilebilir, somut, açık ve net delillerle ortaya konulamadığı anlaşıldığından isnat edilen fiillerin işlendiği varsayılarak Emniyet Teşkilatı Disiplin Tüzüğü'nün 6/B-5. ve 15. maddelerinin birlikte uygulanmasıyla tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -71,6 +77,8 @@ Sulh Ceza Mahkemesinin kararında yer alan adli tıp şube müdürlüğü taraf�
 
 ## Danıştay 10. D. 2022/2693 E., 2022/3711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869010200)
+
 Davalı yanında müdahillerden … tarafından, müteveffanın annesi ve kardeşi lehine hükmedilen manevi tazminat tutarının fahiş olduğu, dayısı ve iki teyzesi lehine ise manevi dünyalarının zarar gördüğüne yönelik bir delil olmaksızın manevi tazminata hükmedildiği, kişinin mevcut hastalığından kaynaklı olarak vefat etme ihtimalinin de çok yüksek olduğu, zararın ne suretle meydana geldiğinin kesin tıbbi deliller ile ortaya konması gerektiği, destekten yoksun kalma tazminatına yönelik hesapta hatalı maaş tutarının dikkate alındığı ileri sürülmektedir.
 
 TARAFLARIN_SAVUNMALARI : Davacılar tarafından, dosya kapsamındaki ön inceleme raporu ve Adli Tıp Kurumu raporu ile müteveffanın ölümünde tam ve ağır hizmet kusuru bulunduğunun sabit olduğu, uygulanan ilacın hazırlanmasında dikkatsizlik ve özensizlik gösterildiği, destek hesabında yetiştirme giderinin düşüldüğü, müteveffanın yaşasaydı annesine yapacağı destek dikkate alınarak maddi tazminatın belirlendiği, anne ve kardeş için hükmedilen manevi tazminatın fahiş olmadığı, dayı ve iki teyzenin tedavinin her aşamasında ilgilendiği belirtilerek davalı idare ile davalı yanındaki müdahilin temyiz istemlerinin reddi gerektiği savunulmaktadır.
@@ -81,6 +89,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin … İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2021/3528 E., 2022/3673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926182800)
+
 İdare Mahkemesince, olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Yeditepe Üniversitesi Tıp Fakültesi Göz Hastalıkları Ana Bilim Dalı öğretim üyelerinden oluşan üç kişilik bilirkişi heyeti tarafından düzenlenen 24/06/2019 tarihli raporda; "davacı ...'e yapılan tıbbi müdahale, teşhis ve tedavi sürecinin tıp tekniğine uygun olduğu, tıbbın kabul ettiği normal risk ve komplikasyon çerçevesinde gerçekleştiği, yapılan tıbbi müdahalelerde uygulama hatası olmadığı, tedavi sürecinde gecikme hakkında; 01.05.2012 ile 16.05.2012 tarihleri arasında ne olduğunu dosya bilgileri üzerinden anlamaya imkan olmadığı, 16.05.2012 - 21.05.2012 arasında lazer uygulamasındaki gecikmenin kimden veya nereden kaynaklandığını dosya bilgileri üzerinden bilmeye imkan olmadığı, çünkü aynı gün sağ gözüne lazer endikasyonu konulup anestezi için gerekli kan testleri istenerek ertesi gün lazer randevusu önerildiği ancak lazer uygulamasının olmadığı, adli yargıdaki temyiz sürecinde davacı tarafın Yargıtay'a iletilmek üzere verdiği dilekçenin son sayfasında yer alan 'Yine epikrizde 01.05.2012 tarihinde ROP muayenesi için randevu verildiği yazılmıştır.
 Oysa o tarihte bize bir şey söylenmedi. Bu tarihte ROP muayenesi yapılması gerektiği, yapılmadığı takdirde oluşabilecek tehlikeler tarafımıza açıklansaydı, ihmal edilmezdi, böyle bir risk karşısında hiçbir anne baba duyarsız kalmazdı. Mutlaka götürürdük...Şişli Eftal Hastanesinde 21.05.2012 tarihli muayeneye de kendimiz ne olur olmaz diyerek götürdük. Çocuğun durumunu orada bize anlattılar. İşin tehlike boyutunu orada öğrendik.' şeklinde ifadelerin dikkat çekici olduğu, muhtemelen ailenin 16.05.2012'deki muayenede durumun vehametini kavramayıp lazer tedavisi uygulatmadığı, dosya ekinde bulunan bilgi ve belgelere göre davacı ...'e yapılan teşhis ve tedavi süreci hakkında davacıların yeterince bilgilendirildiği" yönünde görüş bildirilmiştir.
 
@@ -89,6 +99,8 @@ Oysa o tarihte bize bir şey söylenmedi. Bu tarihte ROP muayenesi yapılması g
 Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/4729 E., 2022/3289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858592000)
 
 Dava konusu istem: Davacı tarafından, 1998-1999 Eğitim-Öğretim yılında Samsun ili, Merkez ilçe, …
 
@@ -114,6 +126,8 @@ sayılı kararıyla dostane çözüm nedeniyle listeden çıkarılmasına karar 
 
 ## Danıştay 12. D. 2020/3527 E., 2022/3167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939038500)
+
 Yönetmeliğin ''Tanımlar'' başlıklı 4. maddesinin birinci fıkrasının (n) bendi yönünden; Yönetmeliğin 11. maddesine göre, personelin hizmet puanının; ham puan, hizmet verimlilik katsayısı ve hizmet alanı kadro unvan katsayısının çarpılmasıyla bulunan rakamdan oluştuğu, bu yönüyle, katsayının diş hekiminin hizmet puanının belirlenmesinde doğrudan etkiye sahip olduğu, Yönetmeliğin dayanağı olan 209 sayılı Kanun’un 5. maddesinde, ek ödemeye ilişkin ölçütlerin belirlendiği, bunlar arasında verimlilik olarak anılan ve personelin daha az ilaç, malzeme kullanması veya tetkiklerden kaçınmasına değer verilmesi şeklinde anlaşılabilecek bir ölçütün bulunmadığı, tıbbi işlemlerin gerektirdiği araç gereçlerin kullanımı; diş hekimlerinin gelirlerinin önemli bir kısmını etkileyen bir ölçüt olarak belirlendiğinde, ilgililerin etik ve bilimsel tutumla, gelir arasında seçim yapmaya zorlandığı, ayrıca anılan Kanun’un 5. maddesi uyarınca, hizmetin verimliliğinin sağlanması için yapılacak kurumsal faaliyetlerin, döner sermaye gelirlerinden pay ayrılarak zaten desteklendiği ileri sürülmüştür.
 
 Yönetmeliğin ''Tanımlar'' başlıklı 4. maddesinin birinci fıkrasının (z) bendinin (ff) alt bendi yönünden; sağlık tesisi kalite katsayısının, sağlık tesisinde dağıtılabilecek toplam döner sermaye tutarının belirlenmesinde kullanıldığı, Yönetmeliğin 8. maddesinin ikinci fıkrasında, döner sermaye komisyonunun, uluslararası sağlık hizmetleri kapsamında dağıtılacak tutarı (karar alınan tutar), sağlık tesisinin o dönemde bu kapsamda elde ettiği gayrisafi hasılattan öncelikle hazine payı, 2828 sayılı Sosyal Hizmetler Kanunu’nun 18. maddesinin birinci fıkrasının (k) bendi gereğince ayrılacak pay ile Bakanlık merkez payı ayrıldıktan sonra kalan miktarı, 209 sayılı Kanun’un 5. maddesinin onuncu fıkrasında belirlenen oranı geçmeyecek şekilde belirleyeceğinin düzenlendiği, Bakanlıkça yürürlüğe konulan Sağlıkta Performans ve Kalite Yönergesi’nin 8. maddesinin ikinci fıkrasındaki, ağız ve diş sağlığı merkezlerinin ADSM hizmet kalite standartları çerçevesinde değerlendirileceğine ilişkin kural uyarınca, bu duruma ilişkin hizmet kalite standartlarının yayımlandığı, anılan belgelerde, bütünüyle sağlık kuruluşunun fiziki yapısı, teknik donanımı ve yönetimiyle ilgili ölçütlerin değerlendirildiğinin
@@ -121,11 +135,15 @@ görüldüğü, 209 sayılı Kanun’un 5. maddesinde, ek ödemenin esas ve usul
 
 ## Danıştay 12. D. 2020/1656 E., 2022/3164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939029700)
+
 Yönetmeliğin 4. maddesinin 1. fıkrası (n) bendinde, "Hizmet verimlilik katsayısı: Sağlık tesisinde hizmet veren personelin maliyet kontrolü ve verimliliğe teşviki amacıyla, sarf malzeme kullanımı, ilaç tüketimi, laboratuvar ve görüntüleme gibi tetkikler ile hasta memnuniyeti gibi kriterler dikkate alınarak usul ve esasları Bakanlıkça belirlenen 0,9 ile 1,1 arasındaki katsayıyı, (Bakanlıkça konuya ilişkin esaslar yayımlanıncaya kadar tüm personel için, hizmet verimlilik katsayısı 1 olarak kabul edilir)," ifade eder şeklinde tanımlanmıştır.
 
 209 sayılı Yasanın 5. maddesinde, ek ödemenin usul ve esaslarının, bu maddede belirtilen unsurlarla birlikte Bakanlıkça belirlenen hizmet sunum şartları ve kriterleri de dikkate alınmak suretiyle Yönetmelikle belirlenmesi öngörülmüş, iptali istenilen Yönetmelik maddesindeki düzenleme ile hizmet verimlilik katsayısı, ek ödeme tutarlarının belirlenmesi yöntemine dahil edilmiş, verimlilik katsayısının hesabında sağlık tesisinde hizmet veren personelin maliyet kontrolü ve verimliliğe teşviki amacıyla, sarf malzeme kullanımı, ilaç tüketimi, laboratuvar ve görüntüleme gibi tetkikler ile hasta memnuniyeti gibi kriterlerin dikkate alınacağı belirtilmiştir.
 
 ## Danıştay 12. D. 2020/2175 E., 2022/3152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939040400)
 
 Yönetmeliğin ''Temel esaslar'' başlıklı 5. maddesinin beşinci fıkrası yönünden;
 Personel Dağılım Cetveli'nin, bir sağlık kuruluşunda her bir branş ve uzman itibarıyla bulunması gereken personel sayısını gösterdiği, Cetvel'in belirlenmesinde, ilgili sağlık kuruluşunun yıllık ortalama ameliyat ve poliklinik sayısı, bölgede hekime başvurma sıklığı, tıbbi cihaz ve fiziki mekan kapasitesi gibi ölçütlerin dikkate alındığı ve Bakanlıkça her yıl listenin yenilendiği, sağlık kuruluşuna yapılacak atama ve görevlendirmelerin bu sayı sınırı temel alınarak yapılması öngörülmekteyse de her zaman Cetvel'de belirlenen personel sayı sınırına uyulmadığı, maddeye göre, bir sağlık kuruluşunda sayılan branşlarda Cetvel'de belirlenen sayıdan fazla personel çalışması halinde, bunlardan her birinin hak ettiklerinden daha az ek ödeme almalarının söz konusu olduğu, bu listelerin birçok uzmanlık dalı için hazırlanmasına rağmen, yalnızca enfeksiyon hastalıkları, klinik mikrobiyoloji, tıbbi biyokimya ve tıbbi mikrobiyoloji uzmanları açısından ek ödemelerin sınırlandırıldığı, maddede yalnızca askerlik, ücretsiz izin, analık izni veya geçici görev sebebiyle fiilen görev yapmayanların branş sayısına dahil edilmeyeceğinin düzenlendiği, rapor, yıllık izin, idari görev gibi nedenlerle fiilen
@@ -140,6 +158,8 @@ Yönetmeliğin 5. maddesinin altıncı fıkrasında, hekim dışı çalışan pe
 
 ## Danıştay 12. D. 2020/3733 E., 2022/3147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939037100)
+
 Anılan Kanuna dayanılarak 04/03/2020 tarih ve 31058 sayılı Resmi Gazetede yayımlanarak 01/04/2020 tarihinde yürürlüğe giren Sağlık Bakanlığına Bağlı Sağlık Tesislerinde Görevli Personele Ek Ödeme Yapılmasına Dair Yönetmeliğin "Amaç" başlıklı 1. maddesinde, "Bu Yönetmeliğin amacı, Sağlık Bakanlığınca belirlenen hizmet sunum şartları ve kriterleri dikkate alınmak suretiyle personelin unvanı, görevi, çalışma şartları ve süresi, hizmete katkısı, performansı, tetkik, eğitim, öğretim ve araştırma faaliyetleri, yapılan muayene, ameliyat, anestezi ve girişimsel işlemlerden oluşan genel tıbbi işlemler, özellikli tıbbi işlemler ile uluslararası sağlık hizmetlerinde çalışma gibi unsurlar esas alınarak, döner sermayeden yapılacak ek ödemenin oran, usul ve esaslarını belirlemek, sağlık hizmetlerini iyileştirmek, kaliteli ve verimli hizmet sunumunu teşvik etmektir." hükmü, "Dayanak" başlıklı 3. maddesinde, "(1) Bu Yönetmelik, 4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun 5 inci maddesine dayanılarak hazırlanmıştır." hükmü, "Tanımlar" başlıklı 4. maddenin birinci fıkrasının (l)
 bendinde, "Hizmet alanı-kadro unvan katsayısı: Ek-2 sayılı listede belirlenen katsayıyı", (ıı) bendinde, "Tıbbi işlemler: Hazine ve Maliye Bakanlığının uygun görüşü üzerine Bakanlıkça çıkarılacak yönerge ile belirlenen ve genel tıbbi işlemler puanına esas olan işlemler ile özellikli tıbbi işlemler puanına esas işlemleri", (ii) bendinde de, "Tıbbi işlemler puanı:
 O dönem içinde Tıbbi İşlemler Yönergesi doğrultusunda puan öngörülen tabiplerden her biri için gerçekleştirdikleri işlemler karşılığı elde edecekleri puanların toplamını" ifade ettiği, 5. maddesinde de, "(1) Sağlık tesislerinde görevli personele yapılacak ek ödemeye ilişkin temel esaslar" düzenlenmiş, "İkinci basamak sağlık tesislerinde birim performans katsayısının belirlenmesi" başlıklı 17. maddesinin 5. fıkrasının (b) bendinde ise, "Patoloji, anesteziyoloji, radyoloji, acil tıp, temel tıp bilimleri, halk sağlığı, nükleer tıp, aile hekimliği, radyasyon onkolojisi, tıbbi ekoloji ve hidroklimatoloji, sualtı hekimliği ve hiperbarik tıp, dermatoloji, kapalı psikiyatri servisi bulunmayan sağlık tesislerinde çalışan erişkin ve çocuk psikiyatri uzmanları, spor hekimleri, adli tıp, çevre sağlığı, tıbbi genetik, hava ve uzay hekimliği, askeri sağlık hizmetleri, yan dal uzmanları, pratisyen tabipler, uzman diş tabipleri, diş tabipleri, semt polikliniklerinde, yoğun bakımlarda, evde bakım hizmetlerinde, dal hastanelerinde farklı branşta konsültan olarak çalışan uzman tabipler ile sağlık tesisi puan ortalamasından ek ödeme alan tüm tabiplerin birim performans katsayısı olarak sağlık tesisi
@@ -148,6 +168,8 @@ ortalama birim performans katsayısı esas alınır." hükmü yer almakta ve Yö
 209 sayılı Kanun kapsamında yapılan ek ödemeler, performansa dayalı olarak, hizmet sunum şartları ve kriterleri dikkate alınmak suretiyle personelin unvanı, görevi, çalışma şartları ve süresi, hizmete katkısı, performansı, tetkik, eğitim, öğretim ve araştırma faaliyetleri, yapılan muayene, ameliyat, anestezi ve girişimsel işlemler ile özellik arz eden birimlerde çalışma gibi unsurlar esas alınarak belirlenmektedir. 209 sayılı Kanun'un 5. maddesinde yer alan "personelin katkısıyla elde edilen" ibaresi, her ne kadar 6428 sayılı Kanun ile madde metninden çıkarılmış ise de, ek ödemenin belirlemesinde "hizmete katkı"nın esas olduğu anlaşılmaktadır.
 
 ## Danıştay 10. D. 2017/2853 E., 2022/3020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833492800)
 
 İlk Derece Mahkemesi kararının özeti: (Kapatılan) Askeri Yüksek İdare Mahkemesi … Dairesince; davacının uğradığı zararın davalı idarece kusursuz sorumluluk ilkesi uyarınca karşılanması gerektiği, ancak davacının da olayda dikkatsiz davranması sonucu silahın patlamasına sebebiyet verdiğinden müterafik kusurunun bulunduğu, yaptırılan bilirkişi incelemesi sonucu düzenlenen 03/06/2016 tarihli bilirkişi raporu hükme esas alınarak davacının maddi tazminat hak edişinin olmadığı gerekçesiyle maddi tazminat isteminin reddine, davacının müterafik kusuru dikkate alınarak manevi tazminat isteminin kısmen kabulü ile 11.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle davacıya ödenmesine, fazlaya ilişkin manevi tazminat isteminin ise reddine karar verilmiştir.
 
@@ -166,6 +188,8 @@ sayılı raporda; meydana gelen olay sonrası davacıya yönelik çeşitli tarih
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu Kapatılan Askeri Yüksek İdare Mahkemesi …Dairesinin … tarih ve E:…, K:… sayılı kararının (… İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının), kazanç kaybına ilişkin maddi tazminat isteminin reddi ile manevi tazminatın kısmen reddi yönünden ONANMASINA …
 
 ## Danıştay 10. D. 2019/5586 E., 2022/3007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857580200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen raporda, katarakt ameliyatının tıp kurallarına uygun olduğu, ameliyat sonrası büllöz keratopati (kornea ödemi) gelişiminin komplikasyon olduğu, komplikasyon yönetiminde kusur bulunmadığı yönünde görüş bildirildiğinden, olayda davalı idarenin hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -186,6 +210,8 @@ adına düzenlenmiş adli ve tıbbi belgelerin tetkiklerinde, katarakt nedeniyle
 Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:… , K:… sayılı kararının maddi tazminat isteminin reddine yönelik istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/3044 E., 2022/2942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787749700)
 
 İdare Mahkemesinin …
 

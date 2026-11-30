@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2016/155 E., 2017/1472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501365400)
+
 Devlet Memurlarının Tedavi Yardımı ve Cenaze Giderlerine ilişkin Yönetmeli'ğinin,15. madde ve 25.
 Maddelerinde acil vakalar tanımlanmış, 15. maddede ''Acil vakalarda, .....hastanın gerekli tedavisi hastanın bizzat kendisi veya hasta ile ilgili biri tarafından derhal yaptırılacağı, bu muayene ve tedavi mümkün olduğu takdirde, memurun bağlı olduğu kurum tabibine, olmadığı takdirde hükümet tabibine veya belediye tabibine veya sağlık ocağına; mümkün olamadığı takdirde, bu Yönetmeliğin 8'inci maddesinde belirtilen hastanelerden birine veya bir sağlık merkezine; bu da mümkün olmadığı takdirde, serbest tabibe veya özel sağlık kuruluna başvurulmak suretiyle yaptırılacağı, gerekli işlemler sonradan tamamlanacağı, '' 25. maddede '' Vakanın acil olması nedeniyle, gerekli başvurma ve yollama işlemleri yaptırılmadan tedavi sağlandığı takdirde, tedavi giderlerinin ödenebilmesi için a) Lüzumlu işlem ve belgelerin usulü dairesinde tamamlanması, b) Bu tedavi, resmi sağlık kurumları veya kuruluşlarına başvurmaya imkan bulunamadan özel sağlık kurumları veya kuruluşlarında yaptırılmışsa, ayrıca, vakaya el koyan ve ilk müdahaleyi yapan tabip tarafından, vakanın acil nitelikte olduğunun ve derhal müdahaleyi gerektirdiğinin raporla belgelendirilmesi gerektiği, gerekli işlem ve belgeler tamamlanmadan
 yapılmış olan giderlerin bedeli, bunların tamamlanmasından sonra, faturalar verilmek suretiyle kurumdan alınacağının yazdığı, tedavi giderlerinin ödenmesine ilişkin olarak Maliye Bakanlığı tarafından Tedavi Yardımına İlişkin Uygulama Tebliği'nde (Sıra No : 8) amaç, kapsam ve dayanağına ilişkin açıklamalarında, tebliğin amacının kapsama giren hak sahiplerinin sağlık kurum ve kuruluşlarında yapılan tedavilerine ilişkin geri ödeme kriterlerini tespit ettiği, kapsamının ise 657 sayılı Devlet Memurları Kanunu kapsamına giren personel hakkında da uygulanacağı, dayanağında ise Devlet Memurları Tedavi Yardımı ve Cenaze Giderleri Yönetmeliği çerçevesinde düzenlendiğinin yazdığı, ''Acil Vakalarda Tedavi'' başlığı altında düzenlenen 3. maddesinde Devlet Memurları Tedavi Yardımı ve Cenaze Giderleri Yönetmeliğinin 15. ve 25. maddelerine göre vakanın acil olması nedeniyle gerekli başvurma ve yollama işlemleri yapılmadan doğrudan sağlık kurum ve kuruluşunca tedavi sağlandığı takdirde tedavi giderlerinin ödenebilmesinde acil vakalara ilişkin tedavilerde sağlık kurumu tarafından verilen hizmetlerin bedelleri Tebliğ Eki ''Paket İşlem Fiyat Listesi'nde(EK-9) yer alması durumunda bu liste fiyatları
@@ -31,6 +33,8 @@ Uyuşmazlıkta davacının sevk zinciri içinde yaşanan eksiklikler sonucu ...'
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2016/4602 E., 2017/1155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501375800)
 
 Cenin sağ doğmak kaydıyla ana rahmine düştüğü andan itibaren hak ehliyetine sahiptir. Hak ehliyetinin kazanılması Medeni Kanun'un 28. maddesinde düzenlendiği şekliyle geçmişe etkili olduğundan, ceninin ana rahminde olduğu dönem içerisinde gerçekleşen zarar doğurucu olay sebebiyle tazminat talep etmesi mümkündür. Sağ ve tam doğum gerçekleşinceye kadar, ceninin hak ehliyetini kazanıp kazanamayacağı doktrinde belirsiz olduğu için Yargıtay uygulamalarında, hakim görüş olan sağ ve tam doğumu geciktirici şart olarak nitelendirip, buna göre cenin ancak sağ olarak tamamıyla doğma şartının gerçekleşmesi halinde hak ehliyetini kazanabileceği, böyle olunca da sağ ve tam doğumun ardından, döllenmeden bu zamana kadar gerçekleşmiş olan zararların tazminini talep etmesinin mümkün olduğu, ceninin anne karnındayken meydana gelen zarar verici eylem nedeniyle tazminat talep hakkını her halde ceninin sağ ve tam olarak dünyaya gelmesini ve böylece hak ehliyetini kazanmasını gerektirdiği görüşü üzerinde yoğunlaştırmış sağ ve tam dünyaya gelememe, ölü doğumlarda hak ehliyeti ve kişilik kazanılamadığından maddi tazminat talep hakkının da doğmadığı sonucuna varılmaktadır.
 Hekimin kusurlu tıbbi müdahalesinin bedensel zarara yol açması, ana rahminde iken hekimin kusurlu tıbbi müdahalesi sebebiyle bedensel zararın doğması halinde, hekimden ve idareden tazminat talep edilmesi mümkündür. Üzerinde durulması gereken husus zarara ve dolayısıyla tazminat talebinin doğumuna yol açan olayın gerçekleştiği sırada ceninin henüz dünyaya gelmemiş, dolayısıyla hak ehliyetini de kazanmamış oluşudur. Bununla birlikte cenin sağ ve tam doğmakla hak ehliyetini geçmişe etkili olarak kazanacağından, aslında zarar verici olayın gerçekleştiği sırada da hak ehliyetine sahip olmaktadır. Böylece talep edilecek tazminatla giderilmesi istenen zarara yol açan olay idarenin kusurlu eylemi ya da idare ajanı olan hekimin hatalı tıbbi müdahalesi ile sağ ve tam doğumdan önce gerçekleşerek, sağ ve tam doğumunun önüne geçilmiş olması, sağ ve tam doğumun gerçekleşmemesi sonucunu doğuracak olmasıdır. Sağ ve tam doğumu çocuğunun tazminat talebi için mutlak şart sayarsak ölü doğumlara hekimin hatalı tıbbi müdahalesinin sebebiyet verdiği durumda çocuk ve aile için mağduriyete ve hak kaybına yol açılacağı ve hakkaniyete aykırı sonuçların ortaya çıkacağı açıktır.
@@ -44,6 +48,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 15. D. 2016/2124 E., 2017/665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/304389300)
+
 Hemşire gözlem notu ile hasta epikrizi arasındaki çelişkiler ile hastanın penisilin alerjisi geçmişine ilişkin hasta öyküsünün alındığına ilişkin kayıtların ve hastanın penisilin uygulamasının olası risklerine ilişkin bilgilendirildiğine ilişkin kayıtların sunulamamasının, sunulan kamu hizmetinin kötü işlediğini ve ortada bir hizmet kusurunun bulunduğunu gösterdiğinden davacıların bu olay nedeniyle maruz kaldıkları manevi elem ve ızdırabı giderecek şekilde olayın meydana geliş şekli de dikkate alınarak hakkaniyete uygun bir manevi tazminata hükmedilmesi gerekirken, manevi tazminatın reddedilmesinde hukuka uyarlık bulunmamaktadır.
 
 Maddi tazminat açısından ise Adli Tıp Kurumu Raporunda, hastaya konulan tanı ve uygulanan tedavilerin tıbben doğru olduğu ve penisilin grubu ilaçlara karşı alerji hikayesi olmayan kişilerde alerji için rutin deri testi önerilmemekle birlikte, alerjik reaksiyonların deri testi negatif olanların da, daha önceki kullanımlarında olmayıp sonra gelişebileceğinin tıbben bilindiği, penisilin grubu ilacın intravenöz (damar yoluyla) uygulanmasına bağlı gelişen anaflaktik reaksiyonun, her türlü özene rağmen oluşabilen herhangi bir tıbbi ihmal veya kusura izafe edilemeyen komplikasyon olarak nitelendirildiği, komplikasyon yönetiminin tıp kurallarına uygun olduğu ve ilgili sağlık personeline atfı kabil bir kusur tespit edilmediği belirtildiğinden, maddi tazminatın reddedilmesinin hukuka uygun olduğu anlaşılmaktadır.
@@ -51,6 +57,8 @@ Maddi tazminat açısından ise Adli Tıp Kurumu Raporunda, hastaya konulan tan�
 Açıklanan nedenlerle, ... İdare Mahkemesinin ... tarih ve E:...; K:... sayılı kararının maddi tazminatın reddine ilişkin kısmının ONANMASINA oyçokluğuyla …
 
 ## Danıştay 15. D. 2016/5479 E., 2016/6117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500660800)
 
 …
 
@@ -64,6 +72,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. Ma
 
 ## Danıştay 15. D. 2013/4153 E., 2016/3522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210859800)
+
 İstemin Özeti : 30.06.2009 tarihinde V......Devlet Hastanesi'nde yapılan ameliyat sırasında davacıların çocukları İ.... H.....'nın boğazında gazlı bez unutulduğundan bahisle uğradıklarını iddia ettikleri zararın tazmini talebiyle 06.11.2009 tarihinde yaptıkları başvurunun reddine dair 28.12.2009 gün ve 49724 sayılı işlemin iptali ile davacılardan her birisi için 10.000,00 TL olmak üzere toplam 30.000,00 TL manevi zararın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tazmini istemiyle açılan davada; ... 2. İdare Mahkemesi'nce, olayda davacıların çocuğu İ....... .....'nın, 30.06.2009 tarihinde V.... Eğitim Ve Araştırma Hastanesine tekrarlayan bademcik iltihabı, boğazda ağrı, şişlik ve burun tıkanıklığı şikayetleri ile başvuruda bulunduğu, burada görevli Op. Dr. S...
 T.... tarafından yapılan muayene ve tetkikler neticesinde, kronik tonsillit tanısı ile hastalığın tedavisi için cerrahi operasyon yapılmasına karar verilerek 02.07.2009 tarihinde ameliyat edildiği, ertesi gün taburcu edildiği, 06.07.2009 tarihinde kontrole geldiği, yapılan kontrolde şikayetlerinin zamanla geçeceği söylenerek gönderildiği, şikayetlerinin artması üzerine 09.07.2009 tarihinde 8 nolu Sağlık Ocağına başvurduğu, aynı gün dizanteri teşhisi ile Acil Pediatri Polikliniğine sevk edildiği, burada kendisine ilaç yazılarak gönderildiği, bu ilaçları da kullanmasına rağmen şikayetlerinin geçmediği, annesi ile birlikte 15.07.2009 tarihinde Özel D.... H....
 Hastanesine gittiği, burada oturmakta iken solunum darlığı yaşaması üzerine müdahale edildiği, havayolunu tıkayan cismin spanç olduğunun tespit edildiği, bu durumda ameliyatı yapan doktorun ve ameliyat ekibinin gerekli tıbbi dikkat ve özeni göstermediği görüldüğünden, davalı idare tarafından davacıların çocuğuna sunulan kamu hizmetinin kötü işlediği ve bu nedenle davacıların uğramış olduğu zararın idarece tazmini gerektiği sonuç ve kanaatine varılarak olayın gelişimi ve sonucu dikkate alınarak ve ilgililerin durumu itibariyle, manevi zarara karşılık olarak Mahkemece takdir edilecek manevi tazminatın, manevi tatmin aracı olmasından dolayı zenginleşmeye yol açmayacak miktarda, fakat olayın niteliği ile idarenin bu olaydaki sorumluluğunun özelliğini ve ağırlığını ifade edecek ölçüde davacılardan anne için 1.000,00 TL, baba için 1.000,00 TL ve çocuk ... için 3.000,00 TL olmak üzere, toplam 5.000,00 TL manevi tazminata hükmedilmesine, fazlaya ilişkin kısmının reddine, idari yargılama Usul Kanununun 13.maddesi uyarınca yapılan başvurunun reddedilmesi üzerine, davacılar tarafından tazminat istemi yanında söz konusu başvurunun reddine ilişkin işlemin de iptaline karar verilmesi
@@ -75,6 +85,8 @@ Açıklanan nedenlerle, temyiz isteminin reddine, ... 2. İdare Mahkemesi'nin ..
 
 ## Danıştay 15. D. 2015/7589 E., 2016/2661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222255400)
+
 Tedavi giderlerini; doğrudan tedavi giderleri, tedavi sırasında yapılması zorunlu harcamalar, tedavi sonrasında yapılması zorunlu dolaylı harcamalar ve ilerde yapılacak tedavi masrafları olarak düşünmek de mümkündür. Burada tedavi giderlerini, salt hastayı tamamen iyileştiren giderler olarak görmemek gerekmektedir. Ağrıyı azaltmak için yapılan masraflar ve iyileşme mümkün olmayacaksa kalan ömrünü daha iyi geçirebilmesi adına yapılacak bakım ve rehabilitasyon masraflarını da tedavi giderleri kalemi dahilinde düşünmek gerekecektir.
 
 …
@@ -83,6 +95,8 @@ Açıklanan nedenlerle, tarafların temyiz isteminin kısmen kabulü ile ... 1. 
 
 ## Danıştay 15. D. 2014/5674 E., 2016/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209726000)
+
 Düşüncesi :Temyiz istemine konu İdare Mahkemesi kararının özel hastanede yapılan harcamalara ilişkin maddi tazminat istemi ile manevi tazminat istemi yönüyle bozulması, diğer maddi tazminat istemi yönüyle eksik inceleme nedeniyle bozulması gerektiği düşünülmektedir …
 
 …
@@ -90,6 +104,8 @@ Düşüncesi :Temyiz istemine konu İdare Mahkemesi kararının özel hastanede 
 Açıklanan nedenlerle, 2577 sayılı Kanun'un 49. maddesine uygun bulunan davacı temyiz isteminin kabulü ile ...14. İdare Mahkemesi'nin ...tarih ve ...sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/9922 E., 2016/671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174377100)
 
 İstemin Özeti : Davacının ........Hastanesinde 04.06.2007 tarihinde yapılan omurilik ameliyatında hizmet kusuru nedeniyle oluştuğu ileri sürülen 100.000,00-TL manevi, 3.000,00-TL maddi zararın; ameliyat sonrası bir hafta hastanede kaldığı, ikinci hafta dikişler alınarak taburcu edildiği, daha sonra ameliyat yerinde iltihap oluştuğu, tekrar kliniğe yatırılığı, ameliyat sonrası rahatsızlığın geçmemesi üzerine yeniden başvuruda bulunduğu, bu sefer ameliyat bölgesinde parça unuttuklarını beyan ettikleri, bunun üzerine........Devlet Hastanesinde çekilen röntgen filminde iki adet iğne ucu kaldığının öğrenildiği, bu durumdan kendisine haber verilmediği, olayın öğrenilmesinden itibaren ölüm ve felç olma, stres ve korkuyla hayatını sürdürdüğü ileri sürülerek olay tarihinden işleyecek yasal faizi ile birlikte tazminine karar verilmesi istemiyle açılan dava sonucunda, …
 
@@ -105,6 +121,8 @@ Açıklanan nedenlerle; temyiz isteminin reddine,… 3. İdare Mahkemesi'nin …
 
 ## Danıştay 15. D. 2015/4695 E., 2016/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210668000)
+
 Düşüncesi : Temyize konu mahkeme kararının kabul ve reddedilen manevi tazminat miktarına ilişkin kısmlerının onanmasına, maddi tazminat yönüyle davacının işgücü kaybının sağlık kurulu raporu ile tespit edildikten sonra zarar tespit bilirkişi raporu ile hesaplanarak maddi tazminat istemi hakkında bir karar verilmesi gerekirken, bu yönde bir araştırma yapılmadan maddi tazminatın reddedilmesi yönüyle eksik inceleme sonucu verilen kararın bozulması gerektiği düşünülmektedir.
 
 …
@@ -112,6 +130,8 @@ Düşüncesi : Temyize konu mahkeme kararının kabul ve reddedilen manevi tazmi
 Açıklanan nedenlerle; davalı idarenin esasa ilişkin temyiz istemi ile davacının manevi tazminatın reddine ilişkin kısmına yönelik temyiz isteminin reddiyle ... 2. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının davanın esas ile kabul ve reddedilen manevi tazminata ilişkin kısmının ONANMASINA …
 
 ## Danıştay 15. D. 2015/2562 E., 2015/9159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200027500)
 
 …
 
@@ -140,6 +160,8 @@ Açıklanan nedenlerle, Danıştay Başsavcılığının kanun yararına temyiz 
 
 ## Danıştay 10. D. 2003/2606 E., 2006/2572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17318900)
+
 Dosyanın incelenmesinden; davacıların davalı idareye 1.6.2000 tarihinde başvurarak maddi ve manevi tazminat istediği,istemlerinin cevap verilmeyerek reddedildiği, Sosyal Sigortalar Genel Müdürlüğü, …
 
 …
@@ -160,6 +182,8 @@ Açıklanan nedenler ile davacıların temyiz isteminin reddiyle 2577 sayılı K
 
 ## Danıştay 10. D. 1997/37 E., 1998/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17502600)
+
 Sonuç olarak, davacının ödemek zorunda kaldığı tıbbi malzeme giderlerinin, hastanece temini mümkün olmayan ancak, zorunlu görülerek reçeteye yazılan malzemelerin dışında alınmış malzemeler olmadıkça ve davacının sunduğu faturanın kendisinin bilgisinde gerçeğe aykırı olarak düzenlendiği kanıtlanmadıkça idarece ödenmesi gerekmektedir.
 
 Öte yandan idare mahkemesince, tıbbi malzeme bedelinin bir kısmının sandıkça ödenmemesi işlemi hukuka uygun bulunarak, manevi tazminat istemi irdelenmeye gerek görülmeden dava reddedilmişse de, Dairemiz kararında belirtilen gerekçe karşısında, İdare Mahkemesince yeniden karar verilirken, niteliği ve amacı da dikkate alınarak manevi tazminat konusunda da ayrıca bir karar verilmesi gerektiği açıktır.
@@ -167,6 +191,8 @@ Sonuç olarak, davacının ödemek zorunda kaldığı tıbbi malzeme giderlerini
 Açıklanan nedenlerle, 2577 sayılı Yasa'nın 49.maddesi uyarınca davacının temyiz isteminin kabulüne, ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 10. D. 1994/3258 E., 1995/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17726400)
 
 Mahkeme; maddi zararın belirlenmesi için yaptırdığı bilirkişi incelemesi sonucu düzenlenen 7.12.1993 tarihli rapor ile 7.1.1994 tarihli ek raporun incelenmesinden, davacılardan ... lira, ... lira, ...lira maddi zararının doğduğunun anlaşılmasına karşın, istemi aşan tazminata hükmedilmesine olanak bulunmadığından, davacılardan ... için ... lira, ... için ... lira, ... için ... lira olmak üzere toplam ... lira maddi tazminata; dava konusu ölüm olayının, kuruluş amacı insanları yeniden sağlığına kavuşturmak olan hastanede, ameliyat sırasında hastaya yanlışlıkla oksijen gazı yerine karbondioksit gazı verilmesinden kaynaklanması, idarenin ağır hizmet kusurunun tartışma gerektirmeyecek derecede açık olması, yanlış gaz solutma olayından sonra hastanın 18 gün komada kaldıktan sonra ölümü, ölenin ve davacıların yaş ve meslekleri ve oluşturdukları ailenin sosyal yapısı gibi etkenlerden hareketle, takdiren ... için ...lira, ... için ... lira, ... için ...lira, olmak üzere toplam ... lira manevi tazminata, niteliği itibariyle manevi tazminata yasal faiz uygulanmasına yer olmadığına, hükmedilen maddi tazminata ilk kez adli yargıda davanın açıldığı 24.3.
 1992 tarihinden itibaren yasal faiz uygulanmasına, toplam ... lira avukatlık ücretinin davalı idareden alınarak davacılara verilmesine, ...lira avukatlık ücretinin davacılardan alınarak davalı idareye verilmesine hükmetmiştir.

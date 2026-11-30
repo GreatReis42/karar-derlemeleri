@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779831500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil Denizbank A.Ş. Körfez Şube Müdürlüğü tarafından dava dışı borçlu ... davalı borçlu kefil ... aleyhine taraflar arasında akdedilen işletme tahsisli ticari ihtiyaç kredi sözleşmesine istinaden kullandırılan kredi alacaklarından dolayı 15.716,75 TL, 1.796,00 TL, 8.767,00 TL, 40.037,97 TL tutarlarda genel haciz yoluyla ilamsız icra takipleri başlatıldığını, davalının 02/07/2019 tarihinde her bir icra dosyasında borca, faize ve ferilerine itiraz ettiğini, Kocaeli 8. İcra Müdürlüğünce de 03/07/2019 tarihinde tüm icra dosyalarının durdurulmasına karar verildiği, davalı müteselsil kefil sıfatıyla imza attığını, davalı borçlu kefil olarak imza ettiği Genel Kredi Sözleşmesinden kaynaklanan borcun ödemeleri yapılmadığından bahisle hesabı kat edildiğini ve borçluya Beyoğlu 48.
 
 …
@@ -46,6 +48,8 @@ Mahkemece; davanın kısmen kabulüne karar verilmiş olup, hüküm davalı veki
 
 ## İstanbul BAM 17. HD 2022/954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803204100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı kooperatifin 1.700,00 TL aidat alacağı bulunduğu, kooperatifin ancak yasal faizin iki katını geçmemek üzere temerrüt faizi talep edebileceği gerekçesiyle davanın kısmen kabulü ile takibin davalının 1.700,00 TL aidat alacağı ve 51,35 Tl gecikme tazminatı olmak üzere toplam 1.751,35 TL alacak yönünden takibe itirazının iptali ile bu miktar yönünden takibin devamına, fazla talebin reddine, alacağın bilirkişi incelemesi ile belirlenmesi nedeniyle davacının icra tazminatı talebinin ise reddine karar verilmiştir.
 
 …
@@ -62,6 +66,8 @@ Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun yukarıda 4. madde de belirtilen nedenler ile KABULÜ ile, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2016/499 Esas, 2018/962 Karar ve 15/10/2018 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2022/853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809942300)
 
 Davacı vekili; müvekkilinin yüklenici sıfatıyla ...
 
@@ -82,6 +88,8 @@ Bu nedenle mahkemece HMK'nın 31. maddesinde düzenlenen “hakimin davayı ayd�
 Ankara 7. Asliye Ticaret Mahkemesi'nin 08/07/2020 tarih ve 2016/542 Esas- 2020/276 Karar sayılı kararının HMK 353/1-a.4 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2022/460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771163000)
 
 Davalı vekili tarafından verilen 06/06/2016 havale tarihli cevap dilekçesinde özetle; taraflar arasında 20.01.2014 tarihinde akdedilen taşeronluk sözleşmesinde, her ne kadar işin anahtar teslim süresi için iki ay öngörülmüş olsa da, idare tarafından 4 (dört) adet cezasız ek süre ile iş bitiminin 30.06.2015'e kadar uzatıldığını, süre uzatımlarının davacı tarafa bildirildiğini ve bu hususa ilişkin davalı tarafa herhangi bir kusur yüklenemeyeceğini, taraflar arasında akdedilen taşeronluk sözleşmesinde, süre bakımından idarenin yüklenici olan davalıya vereceği sürenin esas alınacağının ve bu sürenin bağlayıcı olacağının hükme bağlandığını, davalı tarafla idare arasında imzalanan ana sözleşmenin, inşaat %80 seviyelerindeyken idare tarafından tek taraflı olarak l7.08.20l5'te feshedildiğini, sözleşmenin feshi halinde taşeronun bu feshe riayet etmesi gerektiğini, dolayısıyla davacının o vakte kadar yaptığı iş bedellerini alabileceğini, bu bedele ilişkin ödemenin zaten yapılmış olduğunu, ancak davacı tarafından iddia edilen bakiye alacağa ilişkin herhangi bir iş/teslim yapılmadığını, dolayısıyla muacceliyet kesbetmeyen bir alacak için davalı tarafa borç yüklenemeyeceğini, davacı tarafindan
 iddia edilen bakiye alacağın kesinleşmesi halinde, bu bedelin eser sözleşmesini tek tarallı haksız fesheden idare tarafından ödenmesi gerektiğini, davalı tarafından bu tarz durumlar öngörülerek, idareye karşı Ankara 8.
@@ -121,6 +129,8 @@ Bankacı bilirkişi ...'dan alınan raporda özetle; davalı ... tarafından TBK
 
 ## Ankara BAM 21. HD 2022/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758762200)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Tıp Teknolojileri İç ve Dış Tic.
 
 …
@@ -138,6 +148,8 @@ Sayfada) yapılan hesaplamada isabetli olarak açıkça nakdi kredi alacağına 
 görülmemiş, HMK'nın 355. maddesindeki kamu düzeni kuralı gereği davacı vekilinin istinafının bu sebeplerle kabulü gibi, ilk derece mahkemesince verilen hüküm HMK'nın 353/1-b-2. maddesi gereği kaldırılarak aşağıdaki şekilde yeniden karar vermek gerekmiştir.
 
 ## Ankara BAM 21. HD 2022/334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744622000)
 
 Davalı ... ... cevap dilekçesinde özetle; açılan davayı kabul etmediğini, bankanın haksız ve aşırı faiz uygulaması nedeni ile borcun tamamına itiraz ettiğini, ödediği bedelin tüm borçları karşıladığını belirterek davanın reddini istemiştir.
 
@@ -162,6 +174,8 @@ Her ne kadar mahkemece davanın davalı kefil ... İnşaat Malz. Tic. Ve San. Lt
 
 ## İstanbul BAM 12. HD 2022/291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734548500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı, davalı tarafından yapılan ödemelerin ilk olarak faiz ve ferilere ilişkin olduğundan bahisle davalı tarafından yapılan ödemenin yeterli olmadığını beyan etmiş ise de; davacı 02/09/2020 tarihinde icra dairesine yaptırdığı kapak hesabı ile gerekli ödemeyi yaptığını, davacının bu yöndeki itirazlarına itibar edilmediği, davanın hukuki yarar yokluğu sebebiyle usulden reddine karar verilmiştir.
 
 …
@@ -175,6 +189,8 @@ Takibin devamı yoluyla elde edilecek olan sonuç (alacağın tahsili), borçlun
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 23/09/2021 Tarih 2021/437 Esas 2021/830 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" Davacı tarafça yatırılan 59 …
 
 ## Ankara BAM 21. HD 2022/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749849500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Mamak şubesi müşterilerinden ... Day. Tük.
 

@@ -48,6 +48,8 @@ Bu sıra, İİK’nın 206. maddesinde gösterilmiştir (Baki Kuru, İcra ve İf
 
 ## Yargıtay HGK 2025/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180279300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, mevcut icra dosyasında borçlu ... Mühendislik Dış Tic.
 
 …
@@ -64,9 +66,13 @@ Asıl davada davacı vekili ve birleşen Konya 1. İcra Hukuk Mahkemesinin 2020/
 
 ## Yargıtay HGK 2022/1441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858638400)
+
 Sıra cetveline karşı yedi gün içinde hiçbir şikâyet ve itiraz yapılmazsa, sıra cetveli kesinleşir ve ancak bundan sonra kesinleşen sıra cetveli gereğince paraların paylaştırılmasına geçilebilir. Buna karşılık, yedi gün içinde sıra cetveline karşı icra mahkemesinde şikâyet veya mahkemede itiraz yoluna başvurulursa, paylaştırma işleminin bunların sonuçlanmasına kadar durdurulması ve sıra cetvelinin kesinleşmesinin beklenmesi gerekir.
 
 ## Yargıtay HGK 2019/1068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570955000)
 
 Mahkemece; davacılar vekilinin itirazının kendi alacaklarının işçi alacağı olduğundan bahisle alacağın esas ve miktarına yönelik olup yalnızca sıralamaya ilişkin bulunmadığı gerekçesiyle İİK’nın 142. maddesi uyarınca mahkemenin görevsizliğine, görevsizlik nedeniyle HMK’nın 20. maddesi uyarınca dava dilekçesinin reddine karar verilmiştir.
 
@@ -80,6 +86,8 @@ SONUÇ: Şikâyetçiler vekilinin temyiz itirazlarının kabulü ile direnme kar
 
 ## Yargıtay HGK 2018/1103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411393600)
+
 Yerel mahkemece sıra cetveli kesinleşip ödeme yapıldığından artık yeni bir sıra cetveli düzenlenemeyeceği, alacaklının bir alacağı olduğuna yönelik talebi hakkında genel mahkemede dava açması gerektiği gerekçesi ile şikâyetin reddine karar verilmiştir.
 
 …
@@ -91,6 +99,8 @@ Hemen belirtmek gerekir ki her sıra cetveli, bedeli paylaşıma konu para, mal 
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2015/2434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329242900)
 
 Mahkemece, uyulan bozma ilamı ve dosya kapsamına göre; İcra Müdürlüğünce 1. ve 2. sıra alacaklıları arasında 6183 sayılı Yasaya göre garame hesabı yapılıp, SGK'ya 5.827,91 TL, Vergi Dairesine 6.874,09 TL para dağıtıldığı, 3. sırada olan şikâyetçinin 1. ve 2. sıradaki şikâyet olunanlara karşı şikayette bulunduğu, şikayetçi alacaklı ...'ın 02.12.2009 tarihinde ihtiyati haciz kararı alıp, 04.12.2009 tarihinde takibe başladığı, icra takibinin 08.12.2009 tarihinde kesinleştiği, takip dayanağının bir senet olup, kambiyo takibi yapıldığı, buna göre sıranın 1. SGK, 2.
 
@@ -104,6 +114,8 @@ SONUÇ: Şikayetçi vekilinin temyiz itirazlarının kabulü ile, direnme karar�
 
 ## Yargıtay HGK 2009/223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76775300)
+
 2004 sayılı İcra ve İflas Kanunu’nun (İİK) “Sıra Cetveli” başlıklı 140.maddesinin 1.fıkrasında “Satış tutarı bütün alacaklıların alacağını tamamen ödemiye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” ve yine aynı Kanunun “ Cetvel Suretlerinin Tebliği” başlıklı 141.maddesinde “Sıra cetvelinin birer sureti icra dairesi tarafından alakadarlara tebliğ edilir.” denilmekte; “Cetvele itiraz” başlıklı 142.maddesinde de “Cetvel suretinin tebliğinden yedi gün içinde her alacaklı takibin icra edildiği mahal mahkemesinde alakadarlar aleyhine dava etmek suretiyle cetvel mündericatına itiraz edebilir. Dava basit muhakeme usuliyle görülür.İtiraz alacağın esas ve miktarına taallük etmeyip yalnız sıraya dairse şikayet yoliyle icra mahkemesine arzolunur.” Hükmü yer almaktadır.
 
 …
@@ -111,6 +123,8 @@ SONUÇ: Şikayetçi vekilinin temyiz itirazlarının kabulü ile, direnme karar�
 S O N U Ç : Şikayetçi vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen değişik nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16148600)
 
 İİK'nın 134/2. maddesinde (ihalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler, yurt içinde bir adres göstermek koşulu ile icra mahkemesinde şikayet yoluyla ihale tarihinden itibaren 7 gün içinde isteyebilirler) hükmüne yer verilmiştir.
 
@@ -265,6 +279,8 @@ Değerlendirme ve gerekçe bölümünün 2 no.lu bendinde açıklanan nedenlerle
 
 ## Yargıtay 6. HD 2026/39 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207093400)
+
 Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, yargılama şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere göre şikayet olunan ... ... vekilinin temyiz itirazları yerinde görülmemiştir.
 
 Dairemizce re'sen yapılan inceleme sonucunda, icra mahkemesi kararları diğer bir icra mahkemesi için tarafları, konusu ve sebebi aynı olan şikayette kesin hüküm teşkil eder. Somut olayda İstanbul 21. İcra Hukuk Mahkemesi'nin 20.02.2020 tarihli ve 2016/1051 Esas, 2020/268 Karar sayılı kararı ile "satış bedelinden öncelikle tasarrufun iptali davası alacaklısına takip borçlusunun borçları nedeniyle ödemenin yapılması ve artan para olması halinde ise taşınmaz kayıt malikinin borçları nedeniyle uygulanan hacizler kapsamında ödeme yapılması" gerektiği gerekçesiyle aynı taşınmaz bedeline yönelik düzenlenen sıra cetvelinin iptaline karar vermiş ve karar 20.07.2020 tarihinde kesinleşmiştir. İcra dairesi kesinleşen icra mahkemesi kararı doğrultusunda yeniden sıra cetveli yapmak durumundadır. Yapılan ikinci cetvelin şikayete konu olması halinde ikinci şikayeti inceleyen icra mahkemesinin kesinleşen ilk icra mahkemesi kararını esas alarak şikayeti sonlandırması gerekir.
@@ -274,6 +290,8 @@ Dairemizce re'sen yapılan inceleme sonucunda, icra mahkemesi kararları diğer 
 Dairemizce re'sen yapılan inceleme sonucunda sonucu itibariyle doğru olan Bölge Adliye Mahkemesi kararının gerekçesinin değiştirilerek ve düzeltilerek ONANMASINA …
 
 ## Yargıtay 6. HD 2025/4512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200681900)
 
 İlk Derece Mahkemesi kararının süresi içinde şikayet olunan SGK vekilince temyiz edilmesi üzerine Dairemizin 03.07.2025 gün, 2025/1497 E., 2025/2751 K. sayılı kararı ile şikayete konu kurum alacağının şikayetçi tarafından uygulanan idari para cezasına ilişkin olduğu ve yasal değişiklik sebebiyle bu eylemin kabahat olmaktan çıkarılması sebebiyle hacze konu alacağın terkin edildiğinden bahisle şikayette hukuki yarar kalmadığı gerekçesiyle hükmün bozulmasına karar verilmiştir.
 

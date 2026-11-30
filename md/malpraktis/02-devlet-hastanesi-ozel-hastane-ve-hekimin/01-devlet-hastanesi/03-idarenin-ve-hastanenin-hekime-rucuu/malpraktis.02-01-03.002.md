@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/10192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114365700)
+
 Davacı vekili dava dilekçesinde; davalının Sultanbeyli Devlet Hastanesinde ortopedi doktoru olarak görev yaptığını, dava dışı ... isimli hastanın ameliyatının davalı tarafından yapıldığını, operasyon sonrasında dava dışı hastanın ikinci kez başka bir yerde daha ameliyat edildiğini ve sağ kolundaki ulnar sinirde kesi olduğunun fark edildiğini, hasta ve yakını tarafından İstanbul 7. İdare Mahkemesinin 2009/829 esas sayılı dosyası üzerinden davacı idare aleyhine tazminat davası açıldığını, dava sonucunda hükmedilen tazminatın hak sahiplerine davacı idare tarafından ödendiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla ödenen bedel olan 65.664,00 TL'nin davalıdan ödeme tarihinden itibaren işleyecek yasal faizle birlikte rücuen tahsilini istemiştir.
 
 …
@@ -40,6 +42,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle, temy
 
 ## Yargıtay 4. HD 2023/8951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024787900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -49,7 +53,7 @@ Davacı vekili dava dilekçesinde; dava dışı ...'in 19.05.1997 tarihinde meyd
 …
 
 Davalı vekili cevap dilekçesinde; hastanın 19.05.1997 tarihinde acil servise müracaat ettiğini, ilk muayenesinin acil serviste yapıldığını, ardından davalıdan konsültasyon istendiğini, davalının hastayı muayene ettiğini, hiçbir felç durumu söz konusu olmadığını, şuurunun açık olduğunu ve hastanın kafasındaki yaranın kendisi gelmeden önce dikildiğini, kafa travması olduğu için bilgisayarlı beyin tomografi istediğini, aynı zamanda yan boyun filmi istediğini ve sonuçlarını incelediğini, acil serviste boyunluk olmadığı için hasta yakınlarına boyunluk reçetesi yazdığını, 19 mayıs tatil günü olduğu için temin edileceği yerlerin bile tarif edildiğini, acil serviste boyunluk olmamasının hastanenin hizmet kusuru olduğunu, hastanın servis dosyasında boyunluk reçetesinin yazıldığı ve hasta yakınlarına verildiği notunun mevcut olduğunu, hasta yakınlarının kendilerinin tercih ettiği özel bir ambulans ile hastayı Ankara’ya götürdüklerini, ceza dosyasında yakınlarının hasta götürülürken boyunluk takılmadığını söylediklerini, özel bir ambulansta boyunluğun bulunması gerektiğini, travmalı bir hastanın yanlış nakil edilmesi suçunun kendisine yüklenemeyeceğini, hastanın 19.05.1997 tarihinde beyin
-cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum Tolga Demiralp‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
+cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum ...‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
 
 …
 
@@ -60,6 +64,8 @@ Dosyadaki bilgi ve belgelerden, dava dışı şahıs tarafından davacı idareye
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/7621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929860000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın husumetten reddine karar verilmiştir.
 
@@ -81,6 +87,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan mahkeme karar
 
 ## Yargıtay 4. HD 2023/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985394300)
+
 Davacılar vekili dava dilekçesinde; müvekkili ...' in eşi müteveffa ... 'in davalının görev yapmakta olduğu Hacettepe Üniversitesinde tedavi gördüğünü ve ameliyat olduğunu, teşhis, tedavi ve ameliyatlarda hata yapılması neticesinde vefat ettiğini, eşinin ve çocuklarının müteveffanın desteğinden yoksun kaldıklarını, acı ve üzüntü içinde yaşadıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik ... için 500 TL, ... için 500 TL, ... için 1.000 TL destekten yoksun kalma tazminatına, ... için 75.000 TL manevi tazminat, ... için 75.000 TL ve ... için 100.000 TL manevi olmak üzere toplamda 252.000 TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -98,6 +106,8 @@ Davacılar vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge 
 
 ## Yargıtay 4. HD 2022/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774789700)
+
 Hükmüne uyulan Dairemizin 17/06/2020 tarihli ve 2017/3202 esas, 2020/2006 karar sayılı ilamında; davacının tüm, davalının diğer temyiz itirazlarının reddine karar verilerek, “davalı doktor aleyhine olayın mağduru olan dava dışı ... tarafından açılan ... Asliye Hukuk Mahkemesinin 2011/639 esas sayılı dosyasında Adli Tıp Genel Kurulundan alınan raporda, davalının aynı olayda 2/8 oranında kusurlu olduğunun tespit edildiği, hükme esas alınan bilirkişi raporunda ise idare mahkemesince ameliyatı gerçekleştiren doktorun 2/8 kusuruna göre kusur indirimi yapılmamış olduğu, şu durumda davacı idarenin yalnızca davalının kusuruna isabet eden miktarı rücu edebileceği gözetilerek davalının kusuruna göre oluşan zarara hükmedilmesi, ayrıca mahkemece, davalı doktorun kusur durumu, dava konusu olayın gerçekleşme biçimi, ağır çalışma koşulları ve iş yoğunluğu gözetilerek, tahsiline karar verilen zarar miktarından 6098 sayılı Türk Borçlar Kanunu’nun 51. ve 52. maddeleri (818 sayılı Mülga Borçlar Kanunu’nun 43. ve 44. maddeleri) gereğince uygun bir miktarda hakkaniyet indirimi yapılması” gereğine değinilerek karar bozulmuş, taraf vekillerinin karar düzeltme istemleri reddedilmiştir.
 
 …
@@ -105,6 +115,8 @@ Hükmüne uyulan Dairemizin 17/06/2020 tarihli ve 2017/3202 esas, 2020/2006 kara
 Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 4. HD 2020/1963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592178600)
 
 Dava; hekimin hatalı tıbbi müdahalesi nedeni ile rücuen tazminat istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
 
@@ -114,9 +126,13 @@ SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte açıklanan nedenlerle 
 
 ## Yargıtay 13. HD 2019/11953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553034100)
+
 Dava, kamu görevlisi olan hekimin hatalı tedavisine dayalı rücuen tazminat isteğine ilişkindir. Davanın açıklanan niteliğine göre hükmü temyizen inceleme görevi, yürürlükte bulunan işbölümü uyarınca Yargıtay 4. Hukuk Dairesi'nindir.
 
 ## Yargıtay 13. HD 2019/8383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564029100)
 
 Davacı vekili, davacılardan ...’in 07.02.2012 tarihinde yaptırmış olduğu ultrason neticesinde rahminde myom olduğunun tespit edildiğini, davalı doktorlar ... ve ... tarafından diğer davalı ... kuruluşunda gerçekleştirilen muayenesi neticesinde ameliyat olması gerektiği teşhisine ulaşılarak 07.03.2012 tarihinde bu iki davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası dinmeyen büyük acılar çekmesi sonucu başvurduğu davalı hastanede ameliyat sırasında vücudunun içinde gazlı bez unutulduğunun farkedildiğini ve diğer davalı doktor ...’ın da katılımı ile gerçekleşen ve davalı üç doktorun birlikte icra ettiği ikinci bir ameliyat geçirmek zorunda kaldığını, ikinci ameliyattan sonra da karın ağrısı şikayetinin sürdüğünü, yoğun bakıma alınmak zorunda kaldığını, üçüncü bir ameliyat daha geçirdiğini, taraflar arasındaki vekalet ilişkisi gereği davalıların bu yaşanılanlardan sorumlu olduğunu ileri sürerek; toplamda 490.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -136,6 +152,8 @@ SONUÇ:Yukarıda açıklanan nedenle hükmün davacılar yararına BOZULMASINA �
 
 ## Yargıtay 11. HD 2019/5048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517272300)
+
 Davacı vekili, müvekkilinin davalı ile tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigortası imzaladığını, sigorta poliçesine göre 18.09.2015 ile 18.09.2016 tarihleri arasında mesleki sorumluluğundan kaynaklanan zararlara karşı 3. kişilere verilecek zararlarda sigorta şirketinin davacıyı sorumluluk sigortası ile koruyacağını, ancak davacının 12.09.2010 tarihinde yaptığı tıbbi uygulamaya ilişkin idare aleyhine 2016 yılında Aydın 2. İdare Mahkemesi’nde tazminat davası açıldığını, davanın 27.05.2016 tarihinde davacıya ihbar edildiğini ileri sürerek, şirketin sorumluluk sigortasıyla ödemeyi taahhüt ettiği 53.090,00 TL’nin riziko tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili; tazminat davasının Kasım 2016’da davacıya ihbar edildiğini, ceza dosyasında uzlaşma teklifinin tebliğ tarihinin tazminat talebini öğrenildiği tarih kabul edileceğini, İdare Mahkemesi kararında davacı doktora ait kusur oranı tespiti yapılmadığını, davacının kusur oranı miktarınca zarardan sorumlu olduklarını, doktorun mesleki kusuru bulunup bulunmadığının Adli Tıp Genel Kurulu tarafından incelenmesi gerektiğini savunmuştur.
@@ -147,6 +165,8 @@ Ancak, yukarıdaki açıklamalardan anlaşılacağı üzere, İdare, sadece kusu
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/1391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495644600)
 
 Dava, tedavi hatasından kaynaklanan rücuen tazminat istemine ilişkindir.
 
@@ -166,6 +186,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve d
 
 ## Yargıtay 4. HD 2019/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484263100)
+
 Davalılar, davanın reddedilmesi gerektiğini savunmuştur.
 
 Mahkemece, bilirkişi raporu benimsenerek davanın davalı ... yönünden kabulüne, davalı ... yönünden esastan reddine karar verilmiştir. Davacı vekili, davalı ...’e yönelik açılan davadan feragat ettiklerini bildirmeleri …
@@ -179,6 +201,8 @@ Dosya kapsamından; davalıların doktor oldukları, dava dışı hastanın kamb
 SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403207200)
 
 Davacı, davalı doktorun ameliyat ettiği dava dışı hasta tarafından bakanlık aleyhine, yapılan operasyon sonrası kırık kaynağının kaynamaması nedeniyle oluşan zararın tazmini amacıyla açılan dava sonucu ödenen tazminatın, davalıdan rücuen tahsilini talep etmiştir.
 
@@ -196,7 +220,9 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve p
 
 ## Yargıtay 13. HD 2017/6287 K.
 
-Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr. Mete Ünal tarafından ameliyat yapıldığını, şikayetlerinin geçmemesi üzerine davalıya müracaat ettiğini, 2005 yılında ikinci ameliyatını davalıya Özel ... Hastanesinde yaptırdığını ve sağ yumurtalığının alındığını zannettiğini, 2007 yılında ... ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352973600)
+
+Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr. ... tarafından ameliyat yapıldığını, şikayetlerinin geçmemesi üzerine davalıya müracaat ettiğini, 2005 yılında ikinci ameliyatını davalıya Özel ... Hastanesinde yaptırdığını ve sağ yumurtalığının alındığını zannettiğini, 2007 yılında ... ...
 
 …
 
@@ -213,6 +239,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2017/5689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394455200)
+
 Dava, doktor hatasından kaynaklanan rücuan tazminat istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
 
 …
@@ -220,6 +248,8 @@ Dava, doktor hatasından kaynaklanan rücuan tazminat istemine ilişkindir. Mahk
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322196100)
 
 Davacı, dava dışı ... tarafından çocukları ... ameliyatı sonrasında gerekli özen ve dikkatin gösterilmemesi nedeniyle ... ölümüne sebep olunduğu iddiasıyla... 2. Asliye Hukuk Mahkemesi nezdinde açılan tazminat davasında 200.000TL manevi tazminattan sorumlu tutulduklarını, yapılan icra takibi üzerine icra dosyasına 378.410,00TL ödemede bulunduklarını ileri sürerek, davalı doktorun kusurundan kaynaklanan ölüm sebebiyle, kendilerinin ödemiş oldukları 378.410,00TL'nin ödeme tarihinden itibaren yasal faizi ile birlikte rücuan davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -234,6 +264,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalı yararına 
 
 ## Yargıtay 4. HD 2016/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/163628600)
+
 …
 
 a) Dava, doktor hatasından kaynaklanan hizmet kusuru nedeniyle rücuan tazminat istemine ilişkindir. Mahkemece, istemin kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -244,6 +276,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2/a, b ve c) nolu bentlerde açıklana
 
 ## Yargıtay 4. HD 2014/13896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94851600)
+
 Davaya konu edilen olayda, Devlet Hastanesinde doktor olan davalının, hatalı ameliyat yaparak davacının felç kalmasına neden olduğu ileri sürülmüştür. Kamu görevlilerinin görevleri kapsamında yetkisini kullanırken kusurlu eylemleri nedeniyle oluşan zarardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen koşullara uygun olarak, idare aleyhine açılabileceğine göre, somut olayda davalı doktor G.. P..'a husumet tevcih edilmesi doğru değildir.
 
 …
@@ -251,6 +285,8 @@ Davaya konu edilen olayda, Devlet Hastanesinde doktor olan davalının, hatalı 
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenle BOZULMASINA; davacının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 27/10/2014 gününde oyçokluğuyla karar verildi.
 
 ## Yargıtay 21. HD 2014/6778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107503600)
 
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -263,6 +299,8 @@ Mahkemece istemin kısmen kabulüne karar verilmiştir.
 İş kazası ile ölüm arasında çok sıkı bir bağ olduğundan, ölümün meydana gelmesinde, hekim hatası olsa bile, bu husus, müteselsil sorumlular arasındaki rücu ilişkisinde dikkate alınması gerektiğinden, sayın çoğunluğun bozma gerekçesine katılamıyorum.
 
 ## Yargıtay 4. HD 2012/16469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008462500)
 
 Davacı, dava dışı ... tarafından tazminat istemi ile açılan dava sonucunda Ankara 6.Asliye Hukuk Mahkemesi'nce verilen 14/05/2008 tarihli ve 2007/357 esas 2008/190 karar sayılı ilam ile hükmedilen tazminatı ödediğini belirterek, bu tazminatın inceleme raporuna göre kusurlu olan davalıdan alınmasına karar verilmesini istemiştir.
 
@@ -280,6 +318,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle davalı yararına B
 
 ## Yargıtay 4. HD 2012/6120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999124300)
+
 Davaya konu edilen olayda davalı bir Üniversite Hastanesinde 657 sayılı yasaya tabi profesör doktor olarak görev yapmaktadır. Anayasa'nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası'nın 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davalarının, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabileceğine, kamu görevlisi hakkında adli yargı yerinde dava açılamayacağına göre; kamu görevlisi olan davalı hakkında adli yargıda açılan tazminat davasında kast ve kusur aranmaksızın husumet nedeni ile davanın reddine karar verilmesi gerekir.
 
 …
@@ -287,6 +327,8 @@ Davaya konu edilen olayda davalı bir Üniversite Hastanesinde 657 sayılı yasa
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2011/7098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003761900)
 
 Dosya içeriğine göre; dava dışı ...........,'e doğumu sırasında devlet hastanesinde dava dışı doktor tarafından davalı ... tarafından temin edilen kan verilmiş, bu kanın AİDS virüsü taşıdığı anlaşılmış ve anne ile çocuk bu hastalığa dücar olmuşlardır. Açılan tazminat davasında davalı olan eldeki davanın tarafları eşit kusurlu bulunmuş ve müteselsilen sorumluluklarına karar verilmiştir. Davacı bakanlık kusuruna isabet eden tazminatı ödemiş ve bu bedelin sorumlu olan dava dışı doktordan tahsili için rücu davası açmış, o davada doktorun kusursuz olduğu, tüm kusurun kanı temin eden Kızılay derneğinde olduğu bildirilmiş dava reddedilerek kesinleşmiştir. Davacı eldeki dava ile tüm kusurun davalıda olduğu için kendi ödediği miktarında davalıdan tahsilini talep etmektedir.
 
@@ -296,6 +338,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA 16/06/2
 
 ## İstanbul BAM 12. HD 2026/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215525600)
+
 Davacı vekili; İstanbul 27. İcra Dairesinin... Esas sayılı dosyasına konu icra takip dosyasına vaki asıl alacak miktarı olan 59.210,94-TL.sına takip tarihinden itibaren yasal faiz işletilmesinin hukuka aykırı olduğunu, davanın niteliği itibariyle Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk sigortacısı olan davalı ...A.Ş'ne de dava açıldığından, zorunlu hekim sigortası yaptırmakla mükellef olanlar sigortaya ilişkin hükümler TTK nda düzenlendiğinden bahisle TTK'nun 4.
 
 …
@@ -303,6 +347,8 @@ Davacı vekili; İstanbul 27. İcra Dairesinin... Esas sayılı dosyasına konu 
 GEREKÇE: Dava, davacı doktor tarafından gerçekleştirilen tıbbi müdahale nedeniyle aleyhine sonuçlanan tazminat davasında aleyhine hükme bağlanan maddi ve manevi bedeli yönünden yapılan ödemenin tıbbi sorumluluk sigortasına dayalı olarak davalı sigorta şirketinden rücuen tahsili istemine ilişkindir.
 
 ## İzmir BAM 11. HD 2026/1000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214037500)
 
 3359 sayılı Sağlık Hizmetleri Temel Kanunu 18/2 maddesinde "Kamu kurum ve kuruluşları ve Devlet üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle idare tarafından ödenen tazminattan dolayı ilgilisine rücu edilip edilmeyeceğine ve rücu miktarına, ilgilinin görevinin gereklerine aykırı hareket etmek suretiyle görevini kötüye kullanıp kullanmadığı ve kusur durumu gözetilerek Mesleki Sorumluluk Kurulu tarafından bir yıl içinde karar verilir." şeklinde düzenleme olmakla birlikte 3. fıkrasında ise "İdare, kesinleşen mahkeme kararında hüküm altına alınan tazminatı ödedikten sonra hukuken sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle tazminatın ödenmesine sebep olan ve zorunlu meslekî malî sorumluluk sigortası bulunan kamu kurum ve kuruluşları ile devlet üniversitelerinde görev yapan sağlık meslek mensuplarının yerine geçer.
 Bu sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle her türlü kusuru ve görevinin gereklerini yapmakta ihmal veya gecikme göstererek verdikleri zararlardan dolayı idare tarafından ödenen avukatlık vekâlet ücreti ve yargılama masrafları dâhil tazminat sağlık meslek mensubunun kusuru oranında ve sigorta teminatı dâhilinde tıbbi kötü uygulamaya ilişkin zorunlu malî sorumluluk sigortası yaptırdığı sigorta şirketinden talep edilir." şeklinde düzenleme bulunmaktadır.

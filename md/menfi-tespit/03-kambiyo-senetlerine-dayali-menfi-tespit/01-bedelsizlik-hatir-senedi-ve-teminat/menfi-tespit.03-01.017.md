@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996252500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; " ...davacının davalı ile arasında yaptığı araç kiralama sözleşmesi yapıldığı, davaya konu bononun bu sözleşmeye teminat olarak verildiğinin davacı yanca iddia edildiği, bu hususta ispatın davacı tarafa düştüğü, senedin üzerinde ''teminat senedidir'' ibaresinin, neyin teminatı olarak verildiğine dair açıkça bir kaydın yahut ayrıca yazılı bir belgenin bulunmaması sebebiyle yine kira sözleşmesinde de senedin teminat olarak verildiğinin belirtilmediği, ayrıca davacı vekiline davaya konu bononun teminat senedi olarak verildiğine dair yazılı delillerini sunması için kesin süre verildiği, davacı tarafça bu hususu ispatlayacak bilgi ve belgenin dosyaya sunulmadığı, davacı tarafça açıkça yemin deliline de dayanmadığı anlaşılmakla davaya konu kambiyo vasfı niteliğindeki senedin teminat senedi olarak verildiği hususunun davacı tarafça ispatlanamadığı....
 
 …
@@ -35,6 +37,8 @@ Yargılama aşamasında senedin davalı tarafa teminat senedi olarak verildiğin
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Sakarya BAM 5. HD 2024/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982791300)
 
 Davalı vekili cevap dilekçesinde; müvekkili şirket ile, davacı borçlu arasında, müvekkili şirketin bir kısım inşaat işlerinin yapımı hususunda anlaşma sağlandığını, davacı taraf işi bitirmeden müvekkili şirketten işin sonunda alması lazım gelen paraları istediğini, davalıya birtakım çekler ve nakit para verildiğini, davacı borçlu da, bu çekler ve paralara karşılık teminat olarak müvekkili şirkete icra takibine konu senedi imzalayarak verdiğini, davacı borçlu işleri bitirmeden müvekkili şirketten bahse konu çekler ve nakit parayı aldığını, davacı tarafın iş bitiminden evvel faturalar kestiğini, davacı tarafın ücretini almış olduğu işleri yapmadan müvekkili şirketin şantiyesini terk ettiğini, davacının tehdit iddiasının gerçek olmadığını, davacı tarafın soruşturma dosyalarına dava dilekçesinin hukuki deliller kısmında yer vermediğinden işbu dosyaların celbine dair tesis edilen tensip tutanağının 10 nolu ara kararından rücu edilmesini talep edildiğini, davacı taraf her ne kadar, dava konusu olayın senetle ispat zorunluluğunun istisnası niteliğinde olduğunu savunmuş olsa da, müvekkili şirket ile davacı arasındaki ilişki ticari ilişki olduğundan davacının borçlu olmadığını yazılı
 delillerle ispat etmesi gerektiğini, biz bu nedenle, davacı tarafın tanık dinletme talebinin reddini talep edildiğini belirtilerek, davanın reddini, %20 tazminata, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasın karar verilmesi talep etmiştir.
@@ -73,6 +77,8 @@ Taraf vekillerinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2024/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989353400)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince ispatlanamayan davanın ve kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -84,6 +90,8 @@ verilmiş olması doğru olsa da, kararın gerekçe yönünden hatalı olduğu, 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacılar vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 8. Asliye Ticaret Mahkemesinin 27/12/2018 tarih, 2015/925 E., 2018/1285 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986553100)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; davanın kabulüne Davacının İstanbul .... İcra Müdürlüğünün ...
 
@@ -98,6 +106,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 46. HD 2023/2909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981649100)
+
 Dava; davalıların murisine teminat amacıyla verilmiş olduğu iddia edilen senedin bedelsiz kaldığının tespiti ile bu senetten dolayı borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -109,6 +119,8 @@ Yerel mahkemece yapılan yargılama sonucu;
 yemin deliline de dayanılmadığı, bu haliyle de yerel mahkemece verilen davanın reddi kararının isabetli olduğu anlaşılmıştır. Bu itibarla da; davacının istinaf talebinin dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve 6100 sayılı HMK 355. maddedeki, kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde yapılan inceleme neticesinde; özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre istinaf talebinin 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince esastan reddine karar vermek gerektiği kanaatine varılmakla, oy birliği ile aşağıdaki hükmün kurulması cihetine gidilmiştir.
 
 ## İstanbul BAM 13. HD 2023/2026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984660100)
 
 İspat yükü kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. (HMK'nın 190/1)HMK'nın 200/1. maddesine göre; Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin, yapıldıkları zamanki miktar veya değerleri ikibinbeşyüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir. Bu hukuki işlemlerin miktar veya değeri ödeme veya borçtan kurtarma gibi bir nedenle ikibinbeşyüz Türk Lirasından aşağı düşse bile senetsiz ispat olunamaz.HMK'nın 201/1 maddesine göre; Senede bağlı her çeşit iddiaya karşı ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemler ikibinbeşyüz Türk Lirasından az bir miktara ait olsa bile tanıkla ispat olunamaz. Menfi tespit davalarında ispat yükü kural olarak davalı alacaklı üzerindedir. Ancak kambiyo senedine dayalı olarak alacak talebinde bulunulması halinde ispat yükü borçlu olmadığını iddia eden davacı üzerindedir.
 Davacı dava konusu çekin davalı tarafından davacıya teslim edilecek çeşitli malzemelere karşılık avans çeki olarak verildiğini ve malzemelerin teslim edilmediğini, bu sebeple çekin bedelsiz kaldığını iddia etmiştir. Kural olarak çek bir ödeme vasıtası olup mevcut bir borcun tasfiyesine yönelik olarak verilir. Tarafların (davalı defterlerinde kayıtlı, davacı defterinde kayıtlı değil) defterinde kayıtlı olmaması da çeklerin hükümden düşürmez. Dava konusu çekin avans olarak mal teslimi karşılığında verildiği, teslimi gereken malların davalı tarafından teslim edilmediği, çekin bedelsiz olduğu yönündeki iddiaların davacı tarafından kesin deliller ile ispatlanması gerekir. (Yargıtay 11. Hukuk Dairesi'nin 2022/2251 esas ve 2023/4410 karar sayılı emsal kararı) Ancak davacı vekili tarafından söz konusu iddialar geçerli ve kesin deliller ile ispat edilememiştir. Davacı vekili tarafından dava dilekçesinde yemin deliline de açıkça dayanılmamıştır. Bu hususlar gözetilerek Mahkemece davanın reddine karar verilmesi isabetli olup, davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
@@ -136,6 +148,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973317100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 19/10/2021 tarih ve 2019/990 Esas - 2021/946 Karar sayılı kararında;"...Dava, takibe konu çekler nedeni ile borçlu olunmadığının tespiti istemine ilişkindir. İstanbul Bölge Adliye Mahkemesi 13.
 
 …
@@ -145,6 +159,8 @@ Toplanan deliller ve tüm dosya içeriğine göre, sübut bulmayan davanın redd
 Hukuk Dairesi'nin 2022/2251 Esas 2023/4410 Karar sayılı 12/07/2023 tarihli ilamı ile bozulup Dairemizce bozmaya uyularak yeniden karar verildiğinden, tarafların istinaf talebine ilişkin olarak ayrıca karar verilmeksizin, uyma kararı verilen Yargıtay bozma ilamı uyarınca davanın esası hakkında yeniden hüküm kurulmak suretiyle; davanın reddine yönelik karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2023/1772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968523900)
 
 Senedin düzenleme tarihi olarak 23.11.2018 tarihi yer almakla birlikte ay kısmında "10" rakamının üzerinden "1" yazılmak suretiyle "11" haline getirildiği, senet metninde yapılan bu değişikliğin taraflarca paraf edilmediği görülmüştür. Görüldüğü üzere 23.11.2018 tarihli sözleşmede, davacının 200.000,00 TL cayma akçesi aldığı belirtilmekle birlikte bunun için bir teminat senedi düzenlendiğine dair veya herhangi bir şekilde bono düzenlendiğine dair herhangi bir kayıt yer almamaktadır. Ayrıca bono metninde bono bedelinin "nakden" alındığı yazılıdır. İlk derece mahkemesi kararında da belirtildiği üzere, bir bononun teminat senedi olarak verildiğini ispat yükü menfi tespit talebinde bulunan davacı uhdesindedir. Davacı bu iddiasını kanıtlamak üzere 23.11.2018 tarihli sözleşmeye dayanmış ise de bu sözleşmede teminat senedi verildiğine dair bir kayıt bulunmadığı gibi senet metninde yer alan "nakden" ibaresi de davacının teminat senedi iddiasının aksini göstermektedir. Senet metninde yer alan "nakden" ibaresi senet tutarının davalıya nakit olarak ödendiğini ve senet vadesinde geri ödenmesi gerektiğini gösteren bir kayıttır.
 Senedin önünde veya arkasında teminat amaçlı verildiğine dair bir kayıt bulunmamaktadır. Senetteki "nakden" ibaresinin aksinin tanıkla ispat edilmesi mümkün değildir. Dolayısıyla dosyada dinlenmiş olan tanık beyanlarına itibar edilmesi HMK'nın 201. maddesi uyarınca hukuken mümkün değildir. Davacı, senedin vade tarihi ile sözleşmenin tanzim tarihinin aynı olduğunu ileri sürmüştür. Sözleşmenin tarih kısmında yapılan değişiklik taraflarca imzalanmamıştır. Bu durumda senedin tanzim tarihinin ve sözleşmenin tanzim tarihinin farklı olduğu davacının kendi kabulündedir. Yani davacının sunduğu sözleşme örneğine göre, sözleşme, bono verildikten sonra düzenlenmiştir. Oysa sözleşmede, teminat bonosu verildiğine dair bir kayıt yoktur. Davacı vekili, çeşitli Yargıtay kararlarına atıf yaparak senet metninde veya sözleşmede teminat olarak verildiğine dair kayıt bulunmasının zorunlu olmadığının kabul edildiğini, somut olayda teminat senedi iddiasının kanıtlandığının kabulü gerektiğini ileri sürmüştür.

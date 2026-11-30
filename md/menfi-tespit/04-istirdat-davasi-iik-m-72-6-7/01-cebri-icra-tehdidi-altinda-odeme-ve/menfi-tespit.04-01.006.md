@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2025/2000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154764900)
+
 K A R A R İstanbul 1. Tüketici Mahkemesince, "... Tarafların her iki tarafın da ticari şirket olduğu ve taraflar arasındaki ilişkinin tüketici işlemi olmadığı..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 4. Asliye Ticaret Mahkemesi ise, "...sigortalı ile davalı sigorta şirketi arasındaki ilişkinin 6502 sayılı Kanunun aradığı anlamda tüketici ilişkisi olduğu, davalının dava dışı sigortalının haklarına halef olarak icra takibi başlattığı anlaşılmakla, davanın tüketici mahkemesinde görülüp sonuçlandırılması gerekeceği..." gerekçesiyle görevsizlik yönünde karar vermiştir. Dava, davalı ... Sigorta'nın, sigortalısının konutunda meydana gelen su baskınının davcı şirketin üreticisi olduğu ... marka çamaşır makinesinden kaynaklandığı iddiasıyla, davacıya karşı rücuen başlatmış olduğu icra takibinde, cebri icra tehdidi altında ödenen paranın istirdadı istemine ilişkindir.
 Ürün Güvenliği Ve Teknik Düzenlemeler Kanunu Ürün sorumluluğu tazminatı madde 6 /1"Ürünün, bir kişiye veya bir mala zarar vermesi halinde, bu ürünün imalatçısı veya ithalatçısı zararı gidermekle yükümlüdür." Ayıplı Malın Neden Olduğu Zararlardan Sorumluluk Hakkında Yönetmelik Sorumluluk madde 6 "Ayıplı bir malın, bir kişinin ölümüne veya yaralanmasına veya bir malın zarar görmesine sebep olması halinde imalatçı/üretici doğan zararı, kusuru aranmaksızın tazmin etmekle yükümlüdür." hükümlerini amirdir. 6502 sayılı yasının 11. maddesinde ayıplı ifadan kaynaklı seçimlik hakların bir kısmının üretici/imalatçıya karşı da ileri sürülebileceği açıklanmıştır.6502 sayılı yasanın 73. maddesi bu kanunun uygulanmasıyla ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörülmüştür. 6102 sayılı TTK'nın "Halefiyet" başlıklı 1481. maddesi uyarınca sigortacı, sigorta tazminatını ödedikten sonra hukuken sigortalısının yerine geçer. Bu bir kanuni halefiyettir. Sigortalının, gerçekleşen zararın tazmininden sorumlu olanlara karşı dava hakkı varsa bu hak, tazmin ettiği bedel tutarında sigortacıya ait olur.
 22.03.1944 tarih 37/9 sayılı Yargıtay içtihadı birleştirme kararında, burada ilişkinin "Halefiyet" ilişkisi olduğu ve sigortacının, açacağı davanın, sigorta poliçesinden doğan bir dava olmayıp, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibi olduğu açıklanmıştır.Buna göre, sigorta şirketinin sigortalısının halefi olarak (meskende bulunan çamaşır makinesinin arızalanarak su baskınına neden olmasından doğan zararın rücuen tahsili amacıyla) başlattığı takibe yönelik açılan isitrdat davasında, aralarında "Evim Garantide Plus Sigorta Poliçesi" bulunan davalı sigorta şirketinin selefi olan sigortalı kişi, davacı firmaya karşı tüketici konumunda olup istirdatı talep edilen alacağın üreticinin sorumluluğuna dayalı tüketici işleminden kaynaklanıyor olmasına göre, uyuşmazlığın Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir. (Emsalen Yargıtay 17. Hukuk Dairesi esas no: 2018/4476 karar no : 2020/4520 sayılı kararı ile İstanbul BAM dosya no: 2019/2932 esas karar no: 2020/1000 sayılı kararı)
 
 ## İzmir BAM 11. HD 2025/1766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183159400)
 
 Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; kefaletin geçerli olabilmesi için yazılı şekilde yapılmasının, kefilin sorumlu olacağı azami miktar ile kefalet tarihinin ve müteselsil kefil olması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğinin kefalet sözleşmesinde kendi el yazısıyla belirtmesinin ve davacı kefilin eşinin kefalete rıza göstermesinin şart olmasına, dava dosyası kapsamında uzman bilirkişilerce düzenlenen raporda davacının eşinin eli ürünü olduğuna ilişkin optik aletler ve incelemenin gerektirdiği diğer cihazlar kullanılarak, grafolojik ve grafometrik yöntemlerle gerek incelemeye konu ve gerekse karşılaştırmaya esas belgelerdeki imza veya yazının tersim, seyir, baskı derecesi, eğim, doğrultu gibi yönlerden taşıdığı özelliklerin tam ve kuşkuya yer vermeyecek şekilde belirlenip karşılaştırılması suretiyle yapılan inceleme neticesinde; takibe dayan olan genel kredi sözleşmesinin eş rızasına ilişkin kısmında bulunandan imzanın davacının eşi ...'in eli ürünü olmadığının tespit edilmesine, bilirkişi raporunun hüküm kurmaya ve denetime elverişli olmasına, eş rızasının geçersiz olması nedeniyle söz konusu kefaletin
 de geçerli olmamasına, geçerli bir kefalet sözleşmesine dayanmayan takip nedeniyle davacının takibe konu kredi sözleşmesinden kaynaklı borçtan sorumlu olmadığının anlaşılmasına, istirdat davası için ön görülen bir yıllık hak düşürücü sürenin başlayabilmesi için borcun tamamının ödenmiş olmasının gerekmesine, dava tarihi itibariyle takip konusu borcun tamamının ödenmediğinden hak düşürücü sürenin uygulanmayacak olmasına, davacı tarafından borçlu olmadığı halde cebri icra tehdidi altında takip dosyası kapsamında ödeme yapılmış olması nedeniyle ödenen miktarın istirdat edilebilecek olmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde değildir.
@@ -37,6 +41,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 3. HD 2025/1615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154320800)
+
 Maddeye göre yapılması gerekirken İİK 97.maddeye göre yapılmasından dolayı tarafımızca İstanbul 7.İcra Hukuk Mahkemesi 2022/380 esas sayılı icra muamelesini şikayet yoluna gidildiğini, 24/05/2022 tarihinde açtığımız istihkak davası uyarınca sayın mahkeme tarafından söz konusu mallar hakkında verilmiş bir tedbir kararı olmadığı için davalı tarafın müvekkili şirket üzerinde baskı kurmak amacıyla kötü niyetli bir şekilde hareket ederek tedbir kararını beklemeden davanın açıldığı ertesi gün 25/05/2022 tarihinde tekrardan müvekkil şirketin söz konusu iş yerine hacze geldiğini, alacaklı tarafından müvekkil şirketin iş yerine daha önce 2 kez hacze gelinmiş ve malları muhafaza altına alındığını, alacaklı taraf 25/05/2022 tarihinde 3.kez müvekkil şirketin iş yerine hacze geldiğini, ala müvekkilinin cebri icra tehdidi altında borçlusu olmadığı bir borcu ödemeyi kabul ettiğini, haciz işleminin ardından 26/05/2022 tarihinde İstanbul 2.İcra Hukuk Mahkemesi tarafından ''asıl alacağın %25'i oranında nakdi teminatın veya muteber banka teminat mektubunun icra dosyasına depo edilmesi halinde, takibin mahcuz mallar yönünden karar verilinceye kadar tedbiren durdurulmasına'' karar verildiğini,
 müvekkili şirketin 24/05/2022 tarihinde istihkak davası açtığını, karşı taraf 25/05/2022 tarihinde müvekkili şirketin iş yerine hacze geldiğini, bu sebeple karşı tarafın baskıları sonucunda mahkeme tarafından 26/05/2022 tarihinde söz konusu mallar için verilen tedbir kararı hukuki olarak anlamını yitirdiği müvekkili lehine hiçbir fayda sağlamadığını, bu nedenlerle, davacı müvekkil cebri icra tehdidi altında olduğundan; hiçbir sebep şekil ve surette borcun kabulü anlamına gelmemek kaydıyla ve davacı müvekkilin gerek alacaklı görünene, gerekse diğer borçlulara karşı yasaya aykırı talep/ işlemlere ilişkin şikayet ve tazminat ile icranın iadesi, istirdat (geri alma), menfi tespit, rücu da dahil olmak üzere diğer ve fazlaya ilişkin her türlü hak, ve talep ve alacakları saklı kalmak kaydıyla 25/05/2022 tarihinde 313.500,00 TL tutarında borç ödenmek zorunda kalındığını, davacı müvekkil icra tehdidi altında borçlusu olmadığı icra takibi dosyasından mallarının üzerine haciz konulması, müvekkil şirketin ticari itibarının zedelenmesi ve çalışmalarının olumsuz etkilenmesi nedeniyle davalı şirkete hiçbir şekil ve surette borcu olmamasına rağmen icra dosyası borcu ödenmek zorunda kalındığını,
 icra dosyasına sunulan haciz kaldırma talepleri ayrıca tarafımızca açılan istihkak davası, Yargıtay ve İcra Mahkemesi kararları uyarınca ise haksız olarak ödenmek zorunda kalınan bedelin istirdadına karar verilmesini talep etme gereği hasıl olduğunu, davacı müvekkil tarafından icra tehdidi altında ödenmek zorunda kalınan 313.500,00 TL’nin ödeme tarihi olan 25.05.2022 ’den itibaren T.C.M.B.’nın kısa vadeli avanslara uyguladığı oranda avans faiziyle birlikte davalıdan istirdatına (tahsiline), yargılama giderleri ile vekâlet ücretinin davalıya yükletilmesine karar verilmesi talep etmiştir.
@@ -46,6 +52,8 @@ icra dosyasına sunulan haciz kaldırma talepleri ayrıca tarafımızca açılan
 kayıtları ,vergi kayıtları ve tarafların bildirdiği diğer deliller toplanmıştır. Dosyadaki mevcut delil durumuna göre davalı alacaklının ispat külfetini somut, inandırıcı ve kesin delillerle yerine getiremediği anlaşılmış ve davanın kabulüne karar verilmiştir. Alacaklının kötü niyeti ispatlanmadığından davacının tazminat talebinin reddine karar verilmiş, neticeten dava konusu mahcuzların takip çıkış miktarından daha az olması nedeniyle mahcuzların toplam değeri olan192.574,84 TL olduğu dikkate alınarak harç ve vekalet ücreti bu bedel üzerinden hesaplanmış ve davalı alacaklıdan tahsiline dair aşağıdaki şekilde hüküm kurulmuştur..'' şeklinde karar verilerek müvekkili şirketin açtığı istihkak davasının kabul edildiğini, müvekkil şirketle hiçbir ilgisi bulunmayan icra dosyasına dayalı yapılan haciz işlemlerinin haksız ve hukuksuz olduğunun mahkeme kararı ile sabit olduğunu, şirket adresine yapılan tüm fiili haczi süreçlerinde ve davalıyla iletişimde tek yetkilinin ... olduğunu, hacizden sonra yediemin olarak da ...'a bırakıldığını, dosya borçlusu olan müvekkili şirketin istirdata konu olan ödemeyi ...'ın yapması sebebiyle davanın reddine karar verilmesi usule ve esasa aykırı olduğunu …
 
 ## Adana BAM 17. HD 2025/1560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174735100)
 
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: İlk derece mahkemesi kararının hukuka aykırı olduğunu, davalının kontrol ve denetim görevlilerinin 07/09/2020 tarihinde yaptıkları kontrol ve denetimde ... seri nolu kaçak/usulsüz elektrik tüketim tespit tutanağı ile müvekkilinin kaçak elektrik kullandığı iddiasına dayanak davalı tarafından müvekkili ... hakkında 39.12,01 TL asıl kaçak elektrik faturasının tahakkuk edildiğini, davalı tarafından ya bu borcun tamamen peşin ödemesi veya faizi ile birlikte 6 eşit taksitle taksitlendirilmesi durumunda elektriğin açılacağının baskısı sonucunda müvekkilinin de tahakkuk edilen kaçak faturasının taksitlendirilmesi kabulü karşısında fatura borcu faizi ile birlikte 41.411,13 TL olan borcun ilk taksidini 08/09/2020 tarihinde ödemesi sonucunda elektriğin açıldığını, davalının hukuka aykırı tahakkuk ettiği 39.812,01 TL asıl ve faizi ile birlikte 41.411,13 TL taksitlendirilmesinden sonra, davalı aleyhine ....
 
@@ -67,7 +75,7 @@ Davacı vekili, davalı tarafından Bursa .... İcra Müdürlüğünün .... E. 
 
 …
 
-Davalı vekili, müvekkilinin dava konusu senedi icra dosyasında borçlu olan Turgay Özbay'dan olan alacağı karşılığında Turgay Özbay'ın keşide etmesi sonucu aldığını, dolayısıyla hem davacı hem de ...'ın müvekkiline karşı sorumlu olup borçlu konumda olduklarını, istirdat talebinin zamanaşımına uğradığını, müvekkilinin iyi niyetli 3. kişi durumunda olmasından ötürü kötüniyet tazminatından sorumlu olmadığını savunarak davanın reddini talep etmiştir.
+Davalı vekili, müvekkilinin dava konusu senedi icra dosyasında borçlu olan ...'dan olan alacağı karşılığında ...'ın keşide etmesi sonucu aldığını, dolayısıyla hem davacı hem de ...'ın müvekkiline karşı sorumlu olup borçlu konumda olduklarını, istirdat talebinin zamanaşımına uğradığını, müvekkilinin iyi niyetli 3. kişi durumunda olmasından ötürü kötüniyet tazminatından sorumlu olmadığını savunarak davanın reddini talep etmiştir.
 
 …
 
@@ -79,6 +87,8 @@ Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde
 talebinin kabulünde isabetsizlik bulunmadığı, mahkemece sehven fazla hesaplanan yargılama giderine ilişkin tavzih kararı verildiği anlaşıldığından, davalının istinaf başvurusunun HMK’nın 353/1-b-1 maddesine göre esastan reddine karar verilerek, aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2025/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174732400)
 
 Davacı vekili delil ve belgelerini ibraz etmişler, davada; İstanbul 3. İcra Müdürlüğünün ... esas sayılı takip dosyasına, ticari kayıtlar, keşif, tanık, yemin, bilirkişi incelemesi vs.deliline dayanmışlardır.Davaya dayanak İstanbul 3. İcra Müdürlüğünün ...
 
@@ -108,6 +118,8 @@ Kaldırma kararı sonrası yapılan yargılama sonucunda mahkemece, alınan bili
 
 ## Ankara BAM 21. HD 2025/1365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187446500)
+
 Davacı vekili ıslah dilekçesi kapsamında 138.769,59-TL'nin davalıdan yasal faiziyle tahsilini talep etmiştir.
 
 …
@@ -127,6 +139,8 @@ Hemen belirtmek gerekirse istirdat davası, bir borçlunun icra tehdidi altında
 
 ## İzmir BAM 17. HD 2025/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165073900)
+
 Paranın cebri icra tehdidi altında ödenmiş olması gerekir; ödeme emri kesinleşmeden yapılan ödemeler cebri icra tehdidi altında yapılan ödeme sayılmaz. Ancak takip kesinleştikten sonra, borcunu öderse istirdat davası açabilir. İhtiyati haciz tehdidi bulunması istirdat davası açabilmek için yeterli değildir.
 
 …
@@ -134,6 +148,8 @@ Paranın cebri icra tehdidi altında ödenmiş olması gerekir; ödeme emri kesi
 2 İzmir 5. Asliye Ticaret Mahkemesinin 27/05/2021 tarih, 2019/26 Esas ve 2021/415 Karar sayılı hükmünün 6100 sayılı HMK’nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182301000)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin yetkili hamili ve lehtarı olduğu 31/10/2021 keşide tarihli ve 0011232 seri nolu, 40.000,00 TL bedelli çeki kaybettiğini, İstanbul 1.
 
@@ -148,6 +164,8 @@ Asıl davada davalı vekilinin, asıl davaya yönelik istinaf talebinin HMK'nun 
 
 ## İstanbul BAM 43. HD 2025/1182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177244500)
+
 İcra Müdürlüğünün ...Esas sayılı takip dosyasında "Bakırköy 19 Noterliği 20.07.2017 tarih ve ... yev no'lu ihtarnamesine konu borçtan doğan alacak" sebebine dayalı olarak 7.348,18 TL asıl alacak ve 2.389,26 TL faizi olmak üzere toplam 9.737,44 TL alacağın tahsili için 01.08.2017 tarihinde ilamsız takip başlatılmış, İstanbul 29. İcra Müdürlüğünün ... Esas sayılı icra dosyasına davacı tarafça sunulan 16.05.2018 tarihli “ibraname” sonrasında davalı banka vekilince 13.06.2018 tarihinde icra dosyalarına haricen tahsil bildirimi yapılmıştır.Eldeki davada davacı, 2010 tarihli kredi sözleşmesinden kaynaklı borcun ifa edilerek sona erdiğini, bu sözleşmede yer alan kefilliğin devam edecek kredi sözleşmelerini kapsamayacağını belirterek icra tehdidi altında ödenen bedelin İİK'nın 72/7.maddesi uyarınca istirdatını talep etmiştir. Davacının fazlaya ilişkin hakları saklı kalmak kaydıyla imzaladığı 16.05.2018 tarihli ibraname başlıklı belgeye göre davacı, takip borçlusu...
 Parça Ticaret Limited Şirketi'nin 29.04.2010 tarihli 500.000 TL, 12.02.2013 tarihli 500.000 TL, 08.02.2017 tarihli 2.000.000 TL bedelli kredi sözleşmesine istinaden kullandığı ve müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu bulunduğunu kabul ettiği İstanbul 29. İcra Müdürlüğü'nün ... Esas sayılı icra dosyasına ve taraf olmadığı İstanbul 7. İcra Müdürlüğü'nün ...esas sayılı dosyasına konu kredi borçlarına mahsuben tarafınca muhtelif tarihlerde ödeme yapıldığını beyan etmiş, icra dosyasından maaş haczi kesintilerinden yapılan tahsilatlarla birlikte toplamı 202.467,29 TL ödeme karşılığında, kredi borçlarının icra tahsil ve cezaevi harçları hariç olmak üzere, indirimli faiz oranından tasfiye edilmiş sayılmasını, bankanın yapılan ödemenin ... Parça Tic. Ltd. Şti.'nin bankaya olan borçlarından dilediğine mahsup edilmesini kabul etmiştir.6098 sayılı Türk Borçlar Kanunu'nun (TBK) 581 ilâ 603. Maddeleri arasında düzenlenen kefalet sözleşmesiyle kefil, asıl borçlunun borcunu ödememesi durumda, söz konusu borçtan şahsen sorumlu olacağını taahhüt etmektedir. Daha yalın bir anlatımla bu sözleşme ile kefil, borçlunun asıl borcu ifa edememesi riskini üzerine alır.
 
@@ -159,6 +177,8 @@ Her ne kadar davacı tarafça icra tehdidi altında ödeme yapıldığı ileri s
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182510300)
 
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; taraflar arsında düzenlenen yapı denetim hizmet sözleşmesine konu binanın yapımı tamamlanmış olduğunu, davaya konu sözleşme kullanılarak yapı ruhsatı alındığını, davalı firma yapı denetim görevini eksiksiz olarak yerine getirdiğini, söz konusu binaya ilişkin yapı ruhsatı ve tüm belgelerin buna ilişkin imar işlem dosyasında mevcut olduğunu, dosyanın ...
 

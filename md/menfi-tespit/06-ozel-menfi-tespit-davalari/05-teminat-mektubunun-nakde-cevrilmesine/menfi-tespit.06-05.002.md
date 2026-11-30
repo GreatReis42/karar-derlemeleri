@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/1714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134405900)
+
 Davalı vekili cevap dilekçesinde; davacının ürün bedeli, cezai şart ve gayri nakdi hak bedeli borcu olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -33,6 +35,8 @@ olarak kabulünün gerektiği, bilirkişi raporları tarafların dilekçelerinde
 V.SONUÇ: Yukarıdaki bentlerde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/5316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062656200)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından düzenlenen 02.03.2015 tarih ve A-029358 seri nolu 52.081,00 TL bedelli faturada belirtilen malların müvekkiline teslim edilmediğini, müvekkili ile davalı arasında alacak borç ilişkisi bulunmadığını ileri sürerek, anılan fatura nedeniyle müvekkilinin davalıya borçlu olmadığının tespitini ve İNG Bank Mersin Şubesince düzenlenen 134 TM 117744 sayılı 10.10.2013 tarihli 150.000,00 TL tutarındaki teminat mektubunun iadesini talep etmiştir.
 
@@ -49,6 +53,8 @@ Bölge Adliye Mahkemesinin12.03.2021 tarihli 2020/201 Esas, 2021/475 Karar sayı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası ve 373 üncü maddesinin beşinci fıkraları uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064826300)
 
 Davacı vekili dava dilekçesinde, davalı banka tarafından müvekkiline gönderilen ihtarname ile toplam 958.435,20 TL borç bulunduğunun bildirildiğini, müvekkilinin böyle bir borcu bulunmadığını, müvekkilinin genel kredi sözleşmesine kefil olarak imza atmadığını, kendisine atfen atılan imzanın müvekkiline ait olmadığını belirterek Üsküdar 21. Noterliği’nin 01.09.2016 tarih ve 76723 yevmiye nolu ihtarnamesine konu 52,50 TL komisyon, 5.153,90 TL POS ücreti, 941.618,80 TL meri teminat mektubu ve 11.610,00 TL çek sorumluluk bedeli olmak üzere toplam 958.435,20 TL yönünden müvekkilinin davalı bankaya borçlu olmadığının tespitine, %20 oranında kötü niyet tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -67,6 +73,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2024/4203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063802200)
+
 Somut uyuşmazlıkta; Antalya 8. Asliye Hukuk Mahkemesi'nin 2008/22 Değişik İş dosyasından borçlular ... ve ... Madencilik ... A.Ş'nin talebi üzerine alacaklı ... aleyhine, 403.500,00 TL nakit ya da teminat mektubu sunulduğunda beş adet çekin icra takibine konu edilmemesine, icra takibine menfi tespitten sonra başlanılmış ise icra takibinin durdurulmasına, menfi tespitten önce takip yapılmışsa icra kasasına girecek paranın alacaklıya ödenmemesine dair 23.05.2008 tarihli tedbir kararının verildiği, borçlular tarafından açılan menfi tespit davasının Antalya 2. Asliye Hukuk Mahkemesi'nin 19.01.2010 tarih ve 2008/129 Esas ve 2010/7 Karar sayılı kararı ile reddedildiği ve bu kararın 22.09.2011 tarihinde kesinleştiği, bundan sonra alacaklı ... tarafından borçlular aleyhine, bahsi geçen değişik iş dosyasından verilen tedbir kararının haksız olduğundan bahisle açılan tazminat davasının Antalya 8. Asliye Hukuk Mahkemesi'nin 27.03.2018 tarih ve 2015/46 Esas 2018/88 Karar sayılı kararı ile borçlu ... Madencilik ...
 A.Ş. yönünden kabulü üzerine bu ilama dayalı olarak başlaltılan takipte, alacaklının talebi doğrultusunda değişik iş dosyasında bulunan teminat mektubuna haciz tatbik edilerek paraya çevrilmesi için şikayete konu 23.05.2022 tarihli müzekkerenin yazıldığı görülmüştür.
 
@@ -75,6 +83,8 @@ A.Ş. yönünden kabulü üzerine bu ilama dayalı olarak başlaltılan takipte,
 Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddesi uyarınca (ONANMASINA)
 
 ## Yargıtay 11. HD 2024/3437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042946700)
 
 Mahkemece 20.02.2014 tarih, 2009/820 E. ve 2014/101 K. sayılı kararı ile 13.12.2012 tarihi itibariyle işlemden kaldırılan asıl davanın 3 aylık yasal süre içerisinde yenilenmediği, birleşen dosya ile ilgili benimsenen 11.03.2013 tarihli asıl ve 12.12.2013 havale tarihli bilirkişi raporuna göre, dava dışı kredi borçlusu şirkete kullandırılan kredilerin eski borçların kapatılması için kullandırıldığı, buna ilişkin de yeni sözleşmeler yapıldığından, bu hususun yeni kredi kullandırması olarak kabul edilemeyeceği, kefillerin kefalet limiti dahilinde borçlarından sorumlu oldukları gerekçesiyle asıl davanın açılmamış sayılmasına, birleşen davanın kısmen kabulüne karar verilmiş, hüküm birleşen dava davalıları vekili ve davalı-birleşen dosyada davacı vekili tarafından temyiz edilmiştir.
 
@@ -89,6 +99,8 @@ Asıl davada davacılar-birleşen davada davalılar ... ve ... vekilleri ve birl
 
 ## Yargıtay 6. HD 2024/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086481900)
+
 İlk derece mahkemesi kararına karşı taraflar vekillerince istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nce istinaf başvularının esastan reddine karar verilmiştir.
 
 …
@@ -100,6 +112,8 @@ temyiz itirazlarının reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2024/2557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124800100)
+
 Uyuşmazlık, asıl davada, davalı tarafından davacıya akaryakıt verilmemesi nedeniyle taraflar arasındaki bayilik sözleşmesinin davacı tarafından haklı sebeple feshedildiği ileri sürülerek, davacı bayiinin davalıya borçlu olmadığının tespiti ile 50.000,00 TL bedelli teminat mektubunun hükümsüz kaldığının tespitine, birleşen davada birleşen dava davalısının vadeli ödemeli akaryakıt alımı talep etmesi karşısında, birleşen dava davalısına vadeli veya peşin satış yapılmasının taraflar arasındaki sözleşmenin 5 inci maddesi gereğince dağıtıcı şirket tarafından takdir edilebileceği, bu nedenle birleşen bayilik sözleşmesinin haksız feshedildiği ileri sürülerek, cezai şart ve ekipman bedelinin şimdilik 10.000,00 TL'nin birleşen dava davalısı bayiiden tahsili istemine ilişkindir.
 
 …
@@ -108,6 +122,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085969700)
+
 İlk derece mahkemesince, eser sözleşmesinden kaynaklanan menfi tespit davasında davacının dava konusu senetleri verirken iradesinin sakatlandığını ikraha dayandırdığı, bununla ilgili iki ayrı ceza soruşturmasının takipsizlikle ve beraat ile sonuçlandığı, her ne kadar ceza davalarının sonucu hukuk mahkemesini bağlamasa da işbu davada da davacının iddiasını delillendiremediği gerekçesiyle davanın reddine, kötüniyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmiştir.
 
 …
@@ -115,6 +131,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; menfi tespit davasına konu takip 05.07.2012 tarihinden önce yapılmıştır. İcra takibinden sonra açılan bu menfi tespit davasında tedbir talebinde bulunulmuş olup 13.01.2012 tarihinde ihtiyati tedbir kararı verilmiştir. Mahkemece tedbir kararında belirtilen teminata ilişkin 30.01.2012 tarihinde teminat mektubu sunulması üzerine aynı tarihte tedbir ile ilgili işlemin yapılması konusunda İcra Müdürlüğüne yazı yazıldığı ihtiyati tedbir kararının uygulandığı anlaşılmıştır.
 
 ## Yargıtay 11. HD 2024/1770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051016300)
 
 Davacı vekili dava dilekçesinde; Bafra İcra Müdürlüğü’nün 2010/5415 E. sayılı dosyasında davalılardan ...’ın dosya borçlusu, davalı ...’ın ise alacaklı sıfatına sahip olduğunu, bu icra dosyasından davacıya 2004 sayılı İcra İflas Kanunu’nun (2004 sayılı Kanun) 89 uncu maddesi kapsamında haciz ihbarnameleri gönderildiğini, ilgili tebligatlara davacı tarafından itirazlarda bulunulduğunu, bu nedenle Bafra İcra Hukuk Mahkemesi’nin 2013/60-144 sayılı dosyasında ve Bafra 2.
 
@@ -137,10 +155,14 @@ Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 3. HD 2024/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016317800)
+
 Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; bozma ilamı doğrultusunda ve tarafların itirazlarının değerlendirilmesi için alınan ek raporda, asıl ve birleşen davada teminat mektubunun iade edilemeyeceği, hesaptan sehven düşüldüğü görülen depozito ile ilgili gerekli düzeltmenin yapıldığı ve 15.03.2004-31.03.2006 tarihleri arasındaki dönem için kira bedeli talep edilemeyeceği, icra takip tarihi itibariyle 545.493,88 TL, iflas tarihi itibariyle 1.073.058,18 TL kiracılar borcunun hesaplandığı yönünde görüş belirtildiği, davacının davalılardan takip tarihi itibariyle 545.493,88 TL alacaklı olduğu, iflas eden davalılar yönünden davanın kayıt kabul davasına dönüştüğü ve davacının iflas tarihi itibariyle alacağının masaya kayıt ve kabulünü talep edebileceği ancak davacının dava ve yargılama sırasındaki talepleri ile bağlılık ilkesi gereği dava değeri olarak belirtilen kısım yönünden alacağın iflas masasına kayıt ve kabulüne dair hüküm tesis edildiği gerekçesiyle; asıl davanın reddine; birleştirilen 2003/87 E. sayılı davanın reddine; birleştirilen 2006/246 E. sayılı davanın reddine; birleştirilen 2004/565 Esas sayılı davanın kısmen kabulüne, mükerrer tahsil
 oluşturmamak kaydıyla; Bayındırbank A.Ş.nin Şişli 2. İcra Müdürlüğünün 2004/1135 Esas sayılı dosyasına vaki itirazının 543.320,60 TL'si asıl alacak olmak üzere toplam 545.493,88 TL için iptaline, takibin asıl alacağa takip tarihinden itibaren değişen oranlarla yasal faiz yürütülmesine, davacının fazlaya ilişkin talebinin reddine, alacak likit ve itiraz haksız olduğundan %40 oranında 218.197,55 TL inkar tazminatının davalı ...Ş'den (Bayındırbank A.Ş) tahsili ile davacıya verilmesine, mükerrer tahsil oluşturmamak kaydıyla; 618.765,86 TL kira alacağının davalılar Bayındır Holding A.Ş. iflas masası ve Erya Radyo Televizyon Yay. A.Ş. iflas masasına davacı alacağı olarak kayıt ve kabulüne karar verilmiştir.
 
 ## Yargıtay 11. HD 2024/380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016904100)
 
 Davacı vekili dava dilekçesinde; davalı ile dava dışı şirket arasında düzenlenen sözleşme gereği müvekkili tarafından verilen 14.06.2016 tarihli kesin teminat mektubunun müvekkili bankaca tazmin istemi reddedilmeksizin nakde çevrilmesi nedeniyle teminat mektubu bedeli 198.000,00 TL ile noter masrafı 466,43 TL olmak üzere toplam 198.463,43 TL üzerinden davalı tarafından icra takibi başlatıldığını, bu takibe itiraz edilmediğinden takibin kesinleştiğini, teminat mektubunun metninden talep üzerine ödemenin yapılması gerektiği anlaşıldığından ödeme yapıldığını, bu nedenle davalıya borcunun bulunmadığını ileri sürerek takip nedeniyle davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -159,6 +181,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/6410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990563400)
+
 Davalı vekili cevap dilekçesinde; iflas tasfiye dosyasında alınan kararlar gereğince menfi tespit talep edilen 1.321.000,00 TL ile ilgili olarak davacıya karşı Kadıköy 1.
 
 …
@@ -176,6 +200,8 @@ kaldırdığı, davalının da aynı gün 1.321.000,00 TL'yi davacı hesabına h
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/4165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019185300)
 
 Davalı vekili cevap dilekçesinde özetle; bugüne kadar sözleşmede belirlenen iş planına aykırı davranarak işi kesin teslime sunmayan, işin gecikmesine sebebiyet vererek davalı şirketi ciddi oranda zarara sokan davacı şirkete, davalı şirket tarafından sözleşme konusu işlerin yapımında gecikme olmasına karşın sözleşme ile belirlenen bedeller üzerinde fazlaya ilişkin hakları saklı kalmak koşulu ile 3.295.965,90 TL ödeme yapıldığını, davacı ile davalı şirket defter ve kayıtları incelendiği görüleceği üzere davacının alması gerektiği halde almadığı sarf malzemeleri, ödemesi gerektiği halde ödemediği işçilik ücretlerinin davalı şirket tarafından ödendiğini, tarafların yükümlülükleri sözleşme ile açıkça belirlenmiş olmasına karşın davacının sözleşme ile belirlenen yükümlülüklerini açıkça ihlal ettiğini, davalının davacıdan alacaklı olduğunu, sözleşme ile belirlenen sürelere riayet etmeyen, işi geçici ve kesin kabule sunmayan, yapmış olduğu iş ile ilgili hak edilen tutar üzerinde kendisine ödeme yapılan, sözleşme ile üstlenilmiş olduğu işleri davalı şirket tarafından yerine getirilen davacı tarafça hakkaniyetten uzak ikame edilen işbu davanın reddi gerektiğini, ayrıca davaya konu
 sözleşmenin 17. maddesi gereğince geciken her gün için 400,00 TL cezai şarta hükmedileceği taraflarca kararlaştırıldığını, halihazırda yükümlülüklerini yerine getirmeyerek sözleşme ile belirlenen sürenin uzamasına sebebiyet veren davacı taraf hakkında sözleşme ile belirlenen cezai şart tutarını talep etme haklarını saklı tuttuklarını belirterek, haksız davanın reddine karar verilmesini talep etmiştir.
@@ -196,6 +222,8 @@ ihtiyati haciz talebi ile ilgili karar verilmesine yer olmadığına karar veril
 
 ## Yargıtay 6. HD 2023/3818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985296000)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada yeniden hüküm kurulmasına yer olmadığına, birleşen dava yönünden kısmen kabulüne karar verilmiştir.
 
 …
@@ -215,6 +243,8 @@ O halde mahkemece yapılması gereken iş; nakde çevrilen ve iadesinin davacıy
 Taraflar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933595500)
 
 Davacı vekili dava dilekçesinde; davacı şirket ile dava dışı İkiz İnş. Ltd. Şti. arasında iş ortaklığı sözleşmesi yapıldığını, İkiz-Sigma iş ortaklığı olarak davalı bankadan teminat mektubu alındığını ve komisyonlarının ödenerek mektubun bankaya iade edildiğini, ayrıca teminat olarak da davalı bankaya 1.500.000,00 TL bedelli bono verildiğini, teminat mektubu iade edildiği halde bononun geri verilmediğini, dava dışı İkiz İnş.
 

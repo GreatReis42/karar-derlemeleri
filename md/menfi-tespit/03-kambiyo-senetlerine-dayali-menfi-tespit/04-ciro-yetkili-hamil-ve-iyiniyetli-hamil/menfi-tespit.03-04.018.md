@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904675400)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 01.06.2021 tarih ve 2020/217 Esas - 2021/373 Karar sayılı kararıyla; "... davacı ile dava dışı ...
 
 …
@@ -34,6 +36,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 12. HD 2023/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896012000)
+
 İhtiyati haciz isteyen alacaklı çekte son hamil olduğu ve talebe dayanak çekteki ciro silsilesinde kopukluğun bulunmadığı, talebe dayanak çekin, yasal süresi içinde muhatap bankaya ibraz edildiği ve karşılığının bulunmadığı; ihtiyati haciz isteyenin alacağının varlığı yolunda kanaat verici delilin sunulduğunun kabulü gerekir.İhtiyati haciz kararının karşılıksız şerhi verilmiş çeke dayalı olarak verildiği, kambiyo senetlerinin borç ikrarı niteliği taşıdığı, İİK 265. maddesinde ihtiyati hacze itiraz sebepleri tek tek sayılmış olup; buna göre, ihtiyati hacze itiraz sebepleri mahkemenin yetkisi, teminat, ihtiyati haczin dayandığı nedenlere ilişkin olduğu, ihtiyati hacze itiraz eden borçlunun ileri sürdüğü itiraz nedenleri İİK 265 maddelerinde sayılan sebeplerden olmadığı, ciro zincirinde kopukluk bulunmadığı, itiraz eden karşı yan vekilinin iddialarının açılacak bir menfi tespit davasında ileri sürülebileceği, İhtiyati hacze itiraz aşamasında tahkikat yapmak mümkün olmadığı gibi itiraz edenin iddialarının incelenmesi de mümkün değildir.
 
 …
@@ -41,6 +45,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 İhtiyati hacze itiraz eden .. Ltd. Şti. vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi gereği ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912787700)
 
 İİK'nun 258. maddesi uyarınca; ihtiyati haciz talep eden alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur.Burada aranan ölçü yaklaşık ispat ölçüdür. İİK'nun 265. maddesi hükmü gereğince, borçlu kendisi dinlenilmeden verilen ihtiyati haciz kararına yönelik haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata, huzuru ile yapılan hacizlerde haczin uygulandığı, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde itiraz edebilir. Bu durumda mahkeme, gösterilen itiraz sebepleri ile bağlı inceleme yaparak itirazı kabul veya reddeder. İİK’nun 258. maddesi uyarınca alacak davası açılmadan önce talep edilen ihtiyati hacze, İİK'nun 50. maddesine göre yetkili mahkeme tarafından karar verilir. İİK'nun 50. maddesi ise HMK'nun yetkiye ilişkin hükümlerine atıf yapmıştır. Talep dayanağı çekin son hamil ... tarafından ibraz süresi içinde muhatap bankaya ibraz edilen çekin ödeme yasağı nedeniyle tahsil edilemediği görülmüştür. Somut olayda ihtiyati haciz kararı, kambiyo senedine dayalı olarak verilmiştir.
 İtiraz eden vekili; dayanak çekin lehdara gönderilirken yolda çalındığını, ihtiyati haciz talep edenin yetkili hamil olmadığını, müvekkilinin kaçma ve mallarını kaçırma ihtimalinin bulunmadığını ileri sürmüş olup, bu itirazlar İİK'nun 265. maddesinde sınırlı olarak gösterilen itiraz sebeplerinden birini teşkil etmedikleri gibi, ihtiyati hacze itiraz yargılamasında değerlendirilebilecek hususlardan da değildir. Ayrıca dosyada davalı yönünden açılmış ve kesinleşmiş bir kararın da bulunmadığı anlaşılmıştır. Söz konusu çek hakkında çalındığı ve sahtecilik iddiasıyla soruşturma açılmış olması, ihtiyati haciz alacaklısının bu yönüyle yetkili hamil olmadığı ve çekin usulsüz bir şekilde sahte kaşe ve imza ile ciro edildiği iddiası yargılamayı gerektirip menfi tespit davasında ileri sürülebileceğinden muterizlerin itirazlarının İİK' nın 265. maddesinde sınırlı olarak sayılan itiraz sebeplerinden olmadığı, dosyada mübrez talep dayanağı çek kapsamından, İİK'nun 257/1. ile İİK'nun 258 maddesinde aranan şartların mevcut olduğu ve yaklaşık ispat koşulunun oluştuğu anlaşılmıştır.
@@ -50,6 +56,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı talep eden vekilinin istinaf başvurusunun KABULÜ ile, 2- İstanbul 15. Asliye Ticaret Mahkemesi'nin 2023/237 Esas sayılı dosyasından verilen 02/05/2023 tarihli ara kararın 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2023/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903340900)
 
 Davalı ... cevap dilekçesi sunmamış ancak 25.09.2018 tarihli duruşmada; "ben traktör alım satımı yaparım, ... otomotivde satış müdürüyüm, bizim firma, ... ve ...'e balya makinesi sattı, ... ... bankası şubesinden 42.000,00 TL kredi kullandı, 6.000,00 TL elden getirdi, 6.000,00 TL borcu kaldı, zira makineyi 54.000,00 TL bedelle satmıştık, kalan 6.000,00 TL borcu ... ve ... ödemedi, ... bizim ...merkezdeki ofisimize gelerek patronomuz olan ...'e 8.000,00 TL para getirdi, 2.000,00 Tl lik bir evrak verdi, sözleşmede yer alan 54.000,00 TL lik senedi ... teslim aldı, ... de, ...'in borcu olmadığı halde ... beyle danışıklı dövüş yaparak ...'e icra takibi başlatmış, benim de cirom olduğu için bana da takip yapıldı.
 
@@ -71,6 +79,8 @@ Dava, bedelsizlik iddiasına dayalı olarak açılan menfi tespit davasıdır.
 
 ## Bursa BAM 5. HD 2023/682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931457600)
+
 İlk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda, asıl davanın kabulüne; birleşen davanın reddine karar verilmiş, bu karara karşı davacı/karşı davalı ... ve davalı/karşı davacı ... vekilleri tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -79,6 +89,8 @@ Dava, bedelsizlik iddiasına dayalı olarak açılan menfi tespit davasıdır.
 Somut olayda, dava konusu senedin hamili olan davalı alacaklı ...’ün senedi davalı ... cirosuyla edindiği, davalı alacaklı ...’ ün üzerine atılı sahtecilik suçundan 19.07.2018 tarihli Bursa 5.Ağır Ceza Mahkemesi’nin 2015/385 E 2018/296 sayılı kararı ile beraat ettiği, anılan kararda hakkında sahtecilikten ceza verilen senet lehtarı davalı ... ile fikir ve eylem birliği içinde hareket ettiği yönünde kötü niyet ve ağır kusuru ispat edilemediğinin belirtildiği, davalı alacaklı senedi ciro yoluyla elde eden hamil olup senedin lehtarı konumunda olmadığından senetteki tahrifatı bilebilecek konumda olmadığı, dolayısıyla davalı takip alacaklısı ...’ün icra takibinde haksız ise de kötüniyetli olduğu kanıtlanamadığından davacının kötü niyet tazminatı isteminin reddinde usul ve yasaya aykırılık görülmediği gibi davalı ... takip alacaklısı olmadığından bu davalı hakkında kötü niyet tazminatı istenemeyeceğinden ilk derece mahkemesi kararına yönelik davacı/karşı davacı ... vekilinin istinaf sebeplerinin tümünün reddi gerekmiştir.
 
 ## İzmir BAM 20. HD 2023/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889687400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... isimli kişi ile askeri ihalelere girebilmek için vekaletname verilmesi konusunda anlaştıklarını ve bu amaçla ...'a 10.12.2015 tarihli vekaletnameyi verdiğini, ...'ın bu vekaletname ile müvekkili adına girdiği bir askeri ihaleyi alarak güven tesis ettiğini, daha sonra Yeni Foça'da askeri malzeme satan bir arkadaşının işyerini devretmek istediğini ve çok kar edeceğini söyleyerek müvekkilini ... isimli bir kişi ile tanıştırdığını, ...'ın bu işyerini resmi olarak arkadaşı olan davalı ... adına açtığını ve devretmek istediklerini söyleyerek müvekkilini ikna ettiğini, söz konusu işyerinin 2016 Şubat, Mart ve Nisan aylarında 3 taksit halinde ödemek şartıyla toplam 25.000,00-TL karşılığında müvekkiline devri konusunda 2016 yılı Ocak ayında sözlü anlaşma yapıldığını, işyerinin resmi işleteni olan ... ile de tanışan müvekkiline davalının da işyerinin çok karlı olduğunu ancak fazla ilgilenemediğini söylediğini, işyerini teslim alacağı gün işyerinin mal sahibi olan ...'ın işyerine geldiğini ve ...'in kendisine 5.000,00-TL kira borcu olduğunu, bu borcu ödemesi şartıyla müvekkili ile kira sözleşmesi yapacağını söylediğinden 5.000,00-TL
 eski kira borcunu ...'a müvekkilinin ödemek zorunda kaldığını, işyerinin devir alınıp kira akdi yapıldıktan sonra ...'ın bu işyerini kendisinin daha iyi işleteceğini söyleyerek müvekkilinden 01/03/2016 tarihli ikinci vekaletnameyi aldığını, bu arada ...'ın müvekkilini arayarak 5.000,00-TL'ye acil ihtiyacı olduğunu, taksitleri davalı ...'a değil kendisine ödemesi gerektiğini söylemesi üzerine müvekkilinin 5.000,00-TL nakit gönderdiğini, ...'ın müvekkiline taksitler konusunda acele etmesine gerek olmadığını, arkadaşı olan ...'la müvekkili namına devir sözleşmesi yaptığını ve senet verdiğini, bu senetleri ödediğine dair yazılı belge aldığını ve senetleri de yırtarak iptal ettiğini, işyerinin mülk sahibi olan ...'a verdiği 5.000-TL için de yazılı belge aldığını, ...'a herhangi bir borcunun kalmadığını, kalan 15.000-TL'yi kendisine ödemesi gerektiğini, dükkanda para kazandıkça peyderpey ödeyebileceğini söyleyerek bir yandan müvekkilini rahatlatırken diğer yandan müvekkilini oyaladığını sonradan öğrendiğini ve verdiği vekaletnameleri daha sonra iptal ettirdiğini, müvekkilinin ... veya ... ile hiçbir yazılı sözleşme yapmadığını, senet vermediğini, işyerinin devrinden kalan 15.000-TL borcu
@@ -108,6 +120,8 @@ Davacı vekilinin istinaf itirazlarının KISMEN KABULÜ ile; Karşıyaka Asliye
 
 ## İstanbul BAM 44. HD 2023/655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916827700)
+
 Dava; davacının çek nedeniyle açmış olduğu itirazın iptali davasında, davalının çekin bedelsiz olduğunu, eski çek olduğunu, dava konusu çek yerine başka çek verildiğini bu nedenle borçlu olmadığını ileri sürdüğü itirazın iptali davasıdır.
 
 …
@@ -124,6 +138,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun B
 
 ## İstanbul BAM 43. HD 2023/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910111200)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "İtiraz eden tarafların takibe konu çekteki ciranta imzasının sahte olduğu, ilgililer hakkında suç duyurusunda bulunulduğu yönündeki savunmaları bakımından, anılan iddiaların çek hamili hakkında açılabilecek menfi tespit ve istirdat davalarında değerlendirilebileceği, bu itirazların ihtiyati haciz kararı verilmesine engel olmadığı dikkate alındığında itirazlarının reddine, " karar verilmiştir.
 
 …
@@ -137,6 +153,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-İhtiyati hacze itira
 
 ## İstanbul BAM 16. HD 2023/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881702800)
+
 G E R E K Ç E: İmza inkarına dayalı menfi tespit davasında, ilk derece mahkemesince davanın kabulüne, davacı tarafın kötüniyet tazminatı koşulları oluşmadığından tazminat talebinin reddine karar verildiği, davacı vekilinin reddine karar verilen tazminat talebi yönünden, davalı vekilinin de kabulüne karar verilen menfi tespit hükmü yönünden istinaf başvurusunda bulunduğu anlaşılmıştır. İstinaf incelemesi Dairemizce, 6100 Sayılı HMK 355. Madde gereğince, taraf vekillerinin dilekçelerinde ileri sürülen istinaf sebepleri ile kamu düzeniyle ilgili hususlarla sınırlı olarak yapılmıştır.Davacı tarafça, dava dilekçesinde davaya konu çekte müvekkilinin yazı ve imzasının taklit edilerek borçlu hale getirildiğini ileri sürerek, borçlu bulunmadığının tespiti talebiyle dava açtığı anlaşılmıştır. İlk derece mahkemesince bilirkişi raporu alınmadan, ceza mahkemesince alınan bilirkişi raporları ile yetinilerek karar verildiği anlaşılmış bu husus davalı tarafça istinaf sebebi yapılmıştır. Bakırköy 28.
 Asliye Ceza Mahkemesinin 2018/195 Esas sayılı dosyada verilen 01/07/2021 tarihli, 2021/391 Karar sayılı kararla, senetteki ... adına atılan imzanın sahte olduğuna kanaat getirilerek davalı sanık ...'nin mahkumiyetine karar verildiği ve kararın istinaf incelemesinden geçerek 06/09/2021 tarihinde kesinleştiği anlaşılmıştır. Ceza mahkemesinde alınan bilirkişi raporlarından grafolog ... tarafından düzenlenen raporda davacı adına atılan imzanın bulunduğu kısımda tahrifat yapıldığından imzanın davacıya ait olup olmadığının incelenemediğinin beyan edildiği, tahrifattan önce çekildiği anlaşılan fotokopideki yazı ve imzalar karşılaştırıldığında, ... yazısının ...'ye ait yazılarla benzerlikler saptandığı, imza incelemesi yapılamadığının beyan edildiği, Adli Tıp Raporunda ise çekteki 4. Ciro imzasının fiziksel/kimyasal silinti nedeniyle tanı unsurlarının saçilemediğinden imza ve yazıların ... ve ...'ye ait olup olmadığının saptanamadığının beyan edildiği anlaşılmıştır.
 Bilirkişi raporlarındaki beyanlardan, çek aslında bulunan ciro silsilesinde sonradan fiziksel/kimyasal silinti yapıldığı, davacıya atfen atılan imzanın aidiyetinin saptanamadığı anlaşılmakla, mahkemece rapor alınmaması yada fotokopi belgeler üzerinde inceleme yapılmasının sonuca etkisi bulunmamaktadır. Davaya konu çekteki, ciranta isim ve imzasının davalı tarafça sahte olarak düzenlendiğine yönelik kesinleşmiş ceza mahkemesi hükmü bu davada kuvvetli delil olarak dikkate alınacaktır.
@@ -145,6 +163,8 @@ Bilirkişi raporlarındaki beyanlardan, çek aslında bulunan ciro silsilesinde 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-Davalı vekilinin yerinde görülmeyen istinaf başvurusunun 6100 Sayılı HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 53. HD 2023/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909700000)
 
 Şti. tarafından dava dışı üçüncü kişilere ciro edildiği, çeklerin keşide tarihlerinde ödenmiş olmasından anlaşıldığı, ödenen toplam tutarın 114.000,00 TL. olduğu, çekler nedeniyle yapılan ödemelerin davacının defterlerinde kayıtlı olduğu, Bakırköy 6.Sulh Hukuk Mahkemesinin 2016/126 Değ.İş sayılı tespit dosyası ile sözleşme ile davacı ve davalı ... arasında kararlaştırılan işlerin eksik olduğu ve ancak 312.045TL ye tamamlanabileceğinin tespit edildiği, dava konusu çekin bedelsiz kaldığı, çek nedeniyle davacının davalı ...'a borçlu olmadığı gerekçesi ile; Davanın kabulüne, davacının ... Bankası A.Ş. Küçükçekmece Şubesine ait 06/01/2017 keşide tarihli, ... nolu, 57.000TL bedelli çek nedeniyle davalı ... Ltd.Şti. ne borçlu bulunmadığının TESPİTİNE, karar verilmiş karara karşı davacı vekili istinafa başvurmuştur. Davacı vekili istinaf dilekçesi ile; yargılama sırasında uyuşmazlığa konu çekin yasal süre içerisinde bankaya ibraz edilerek çek bedelinin dava dışı ... Tic. Ltd.
 Şti.'ne ödendiğini, buna göre davanın konusunun dava dilekçelerinde belirtildiği üzere çek bedelinin istirdadına dönüştüğünü, ancak yerel mahkemece çekin bedelinin ödendiği hususu dikkate alınmaksızın yalnızca menfi tespit hükmü kurulduğunu, kararın bu yönü ile eksik ve hatalı olduğunu, çek bedelinin istirdadına karar verilmesi gerektiğini belirterek istinafa başvurmuştur. Dava, eser sözleşmesi kapsamında avans olarak verilen çekten dolayı borçlu olunmadığının tespiti, çek bedelinin dava sırasında ödenmesi halinde istirdadı istemine ilişkin olup davacı iş sahibi, davalı yüklenicidir. Davacı vekili taraflar arasında ... projesinin satış ofisi cephe işleri imalatlarının malzemeli olarak yapılması ile ilgili Taşeron Sözleşmesi imzalandığını, sözleşme gereğince davalıya avans çek verildiğini, davalının sözleşme ile üstlendiği işi yapmadığını, müvekkilinin bunun üzerine sözleşmeden dönerek vermiş olduğu avans çekinin iadesini talep ettiğini, davalının anılan çeki iade etmediğini belirterek davaya konu çekten dolayı borçlu olmadığının tespitine, çekin yargılama sırasında tahsil edilmesi halinde bedelinin istirdadına karar verilmesini talep etmiştir.

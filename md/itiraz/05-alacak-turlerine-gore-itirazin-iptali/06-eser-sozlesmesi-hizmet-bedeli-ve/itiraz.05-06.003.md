@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2007/6666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16106400)
+
 Davacı, davalı şirketin vekili sıfatıyla, şirket hakkında tarh edilen vergi ve cezaların terkini amacıyla, daha önce Adana Vergi Mahkemesi'nde açılan ve reddedilen davaların Danıştay'da temyiz ve takibini üstlendiğini, taraflar arasında 30.000 Doları peşin ödenmek suretiyle 300.000 Dolar üzerinden avukatlık ücret sözleşmesi düzenlendiğini, temyizi üzerine Adana Birinci Vergi Mahkemesi'nin dosyalarının Danıştay'a gittiğini, Yedinci Daire'ye giden davalar hakkında bozma kararı verildiğini, Üçüncü Daire'ye giden bazı davalar devam ederken davalının 4811 sayılı Kanun'dan yararlanmak amacıyla 25.03.2003 tarihinde vergi dairesine başvurması üzerine davaları takip etmesinin olanaksız hale geldiğini, bakiye 270.000 Dolar vekalet ücretinin ödenmediğini, tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, vekile ödenmesi öngörülen ücretin, yalnız taahhüt edilen sonuca bağlı tutulmuş olması nedeniyle vekalet ücret sözleşmesinin geçersiz olduğunu, Vergi Barışı Kanunu'ndan yararlanmak amacıyla davalardan vazgeçtiğinden, davacıya vekalet ücreti ödemekle yükümlü olmadığını, sözleşmenin 6. maddesindeki düzenlemenin de bu durumu kapsamadığını savunarak, davanın reddini dilemiştir.

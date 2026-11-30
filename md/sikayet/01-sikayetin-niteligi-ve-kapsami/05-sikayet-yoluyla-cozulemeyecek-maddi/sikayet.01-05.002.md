@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2016/774 K.
 
-Davalı alacaklı vekili, bono lehtarı Ümit Balaban’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232839600)
+
+Davalı alacaklı vekili, bono lehtarı ...’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
 
 …
 
@@ -37,6 +39,8 @@ Borçlunun sahtelik nedenine dayalı olarak açtığı menfi tespit, İİK'nun 7
 SONUÇ: Davacı-borçlu vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarda açıklanan değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113175100)
 
 Dava, İİK’nun 269/a maddesine dayalı, kesinleşen takip nedeniyle tahliye istemine ilişkindir.
 
@@ -56,6 +60,8 @@ S O N U Ç : Davalı/kiracı vekilinin temyiz itirazlarının kabulü ile, diren
 
 ## Yargıtay HGK 2014/846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84091100)
+
 Mahkemece, talebin kabulü ile haczin kaldırılmasına ve kesintilerin baştan itibaren iadesine karar verilmiştir.
 
 …
@@ -67,6 +73,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtl
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen değişik gerekçe ile Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85459000)
 
 Mahkemece, takibe dayanak yapılan bononun teminat amaçlı verildiği, TTK.688.maddede bildirilen kayıtsız şartsız bir bedelin ödenmesi unsurunu taşımadığı, alacaklı bankanın alacaklı olduğu miktarın yargılamayı gerektirdiği gerekçeleri ile davanın kabulüne dair verilen karar; Özel Daire’ce, yukarıda başlık bölümünde menti aynen alınan gerekçeler ile bozulmuş; mahkemece, ilk gerekçeler genişletilmek suretiyle davacılar Necdet . ve Hatice . yönünden önceki kararda direnilmiş, A.. B.. yönünden ise bozma ilamına uyularak şikayetin süresinde yapılmadığı gerekçesi ile talebin reddine karar verilmiştir.
 
@@ -82,6 +90,8 @@ S O N U Ç : Davalı-alacaklı vekilinin temyiz itirazlarının kabulü ile, dir
 
 ## Yargıtay HGK 2012/756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77384700)
+
 Mahkemece, şikayetin kabulü ile tahliye emrinin iptaline karar verilmiştir.
 
 …
@@ -93,6 +103,8 @@ Mahkemece, şikayetin kabulü ile tahliye emrinin iptaline karar verilmiştir.
 Yukarıda (II) numaralı bentte açıklanan nedenlerle karşı taraf/müflis K..Otelcilik ve Turizm A.Ş. İflas Masası vekili ile karşı taraf/İhale alıcısı .. İnşaat Turizm A.Ş. vekilinin tahliye emrine konu .. ada .. parsel üzerinde bulunan ...B numaralı bağımsız bölüme ilişkin temyiz itirazlarının kabulü ile, direnme kararının ...B numaralı bağımsız bölüme ilişkin kısmının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76854500)
 
 Mahkemece, 1999 tarihinden itibaren ticari faaliyeti bulunmayan davacıya 2003-2006 yılları arası dönem için aidat borcu tahakkuk ettirilmesinin yasaya uygun olmadığından sözedilerek davanın kabulü ile davacının icra takip dosyasında davalıya borçlu bulunmadığının tesbitine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
@@ -170,6 +182,8 @@ Haciz tarihinde taşınmaz borçlu adına kayıtlıdır. Yukarıda yapılan aç�
 
 ## Yargıtay 12. HD 2026/1605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209106000)
+
 İlk derece mahkemesince her ne kadar davacının yapmış olduğu imalatların karşılığı olarak belirlenen 11.423.851,52 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan arsa payları oranında tahsili ile davacı ... Ltd Şti.'ne ödenmesine karar verilmişse de, birleşen 2018/240 Esas - 2018/237 Karar sayılı dosyada, 3258 ada, 1 parsel ve 3260 ada, 1 parsel olmak üzere üzerinde bina yapılacak olan iki adet taşınmazın söz konusu olduğu, davacı vekilinin dava dilekçesinde belirttiği üzere her iki taşınmaz üzerindeki inşaatların geldiği seviyenin farklı olduğu, bu sebeple hükmedilen ESAS NO : 2025/9013
 
 …
@@ -200,9 +214,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2026/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203597200)
+
 Somut olayda ... AŞ’nin kambiyo senetlerine mahsusu haciz yolu ile başlattığı takipte kendisine örnek 10 ödeme emri gönderilen ve takibe dayanak çekte keşideci konumunda bulunan ... Petrol Doğalgaz Ltd. Şti’nin icra mahkemesine verdiği dilekçe ile borca faize imzaya yetkiye tüm ferilere itiraz ettiği 4.2.2015 tarih ve 29257 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Faktoring işlemlerinde uygulanacak esaslar hakkındaki Yönetmeliğin 8/1 maddesinde öngörülen satışların gerçekleşip gerçekleşmediğinin yargılamayı gerektirdiğini ödeme emrinin ve takibe iptal edilmesini talep ettiği görülmektedir. Uyuşmazlığın çözümü için öncelikle “Faktoring (Factoring)” kavramı üzerinde durulması ve kurum olarak nasıl islediğinin açıklanmasında fayda bulunmaktadır.
 
 ## Yargıtay 12. HD 2026/249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202379100)
 
 Şikayetçi borçlunun, ilama aykırılık şikayeti ile icra mahkemesine başvurduğu, mahkemece şikayetin kısmen kabulüne karar verildiği, iş bu karar aleyhine alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, gerekçeli istinaf dilekçesinin süresinde olmadığından bahisle kamu düzeni ile sınırlı inceleme yapıldığı ve kamu düzenine aykırılık bulunmadığı gerekçesi ile istinaf istemininin esastan reddine karar verildiği, kararın alacaklı tarafından temyiz edildiği anlaşılmaktadır.
 
@@ -211,6 +229,8 @@ Somut olayda ... AŞ’nin kambiyo senetlerine mahsusu haciz yolu ile başlattı
 Alacaklının temyiz itirazlarının kısmen kabulü ile Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 04/06/2025 tarih ve 2024/1509 E. - 2025/1032 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 371. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/7524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199022500)
 
 Davalı usulüne uygun tebliğe rağmen yasal süresi içerisinde davaya cevap vermemiş, vekilinin dosya kapsamındaki yazılı beyanlarıyla; dava konusu takibe mesnet teşkil eden çek ile ilgili olarak ...
 
@@ -224,6 +244,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 12. HD 2025/7314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185073300)
+
 İlk Derece Mahkemesince; şikayetçi/borçlu Ankara 14. Asliye Ticaret Mahkemesinin 17.02.2021 tarihli, 2019/85 E.-2021/158 K. sayılı ilamında bulunmayan alacak kalemlerinin takibe dahil edildiğini iddia etmişse de ilgili mahkemece daha sonra tashih kararıyla 467.923,14 TL tutarındaki alacak kaleminin ilama eklendiği, işlemiş faizler yönünden ilgili bankalardan gelen faiz oranları dikkate alınarak 12.07.2024 tarihli bilirkişi raporu alındığından, işlemiş faiz talebinde bir fazlalık bulunmadığı tespit edildiğinden, şikayetin tümden reddine karar verilmiştir.
 
 …
@@ -231,6 +253,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 Ankara 14. Asliye Ticaret Mahkemesinin 17.02.2021 tarihli, 2019/85 E.-2021/158 K. sayılı ilamı nedeniyle şikayetçi/borçlu aleyhine ilamlı takip yapıldığı, bu takipten ötürü eldeki şikayetin ileri sürüldüğü, tarafların şikayeti devam ederken, borçlunun dayanak ilamı temyiz etmesi üzerine Yargıtay 3. Hukuk Dairesinin 26.03.2024 tarihli, 2023/4603 E.-2024/1220 K. sayılı kararıyla hukuka, ahlâka ve kamu düzenine aykırı olması nedeniyle geçersiz olan davaya konu 12.11.2013 tarihli avukatlık sözleşmesinden dolayı davacı avukatın vekalet ücreti alacağı söz konusu olamayacağından kesin bozma kararı verilmiştir. Bu durumda, dayanak ilam tümden ortadan kalktığından ve genel mahkemece de yeni bir karar da verilmediğinden, bu şartlarda icra takibinin devamı hukuken mümkün değildir. Dolayısıyla, konusu kalmayan şikayetin esası hakkında karar verilmesine yer olmadığına hükmedilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir. Belirtilen sebeplerle; kararın bozulması gerektiği kanaatinde olduğumdan, aksi yöndeki sayın çoğunluğun onama görüşüne katılamıyorum. 18.11.2025 …
 
 ## Yargıtay 12. HD 2025/6767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186614500)
 
 Ancak anılan hükmün 4. fıkrasında tekrar esastan inceleme yapıldığı kanaatini uyandıracak şekilde "aşkın haciz şikâyetinin reddine" şeklinde hüküm kurulması hatalı olup bozma sebebi ise de anılan yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden Bölge Adliye Mahkemesi kararının düzeltilerek onanmasına karar vermek gerekmiştir.
 
@@ -240,6 +264,8 @@ Ancak anılan hükmün 4. fıkrasında tekrar esastan inceleme yapıldığı kan
 
 ## Yargıtay 12. HD 2025/6291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186390100)
+
 İlamlı icra takibinde şikayetçi borçluların icra mahkemesine başvurularında, temlik alan tarafından takip başlatılmış ise de temliknamenin geçersiz olduğunu ileri sürerek icra takibinin iptalini istedikleri, İlk Derece Mahkemesince temliknamenin geçersiz olduğu hususunun dar yetkili icra mahkemesince değerlendirilemeyeceği gerekçesi ile şikayetin reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince aynı gerekçe ile istinaf başvurusunun esastan reddine karar verildiği anlaşılmıştır.
 
 …
@@ -247,6 +273,8 @@ Ancak anılan hükmün 4. fıkrasında tekrar esastan inceleme yapıldığı kan
 Belirtilen tüm bu nedenlerle; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının ONANMASINA karar verilmesi gerektiğinden …
 
 ## Yargıtay 12. HD 2025/6206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175651100)
 
 İlk Derece Mahkemesince; "...Somut uyuşmazlıkta, tapu kayıt maliki davacının dava konusu taşınmazı 14.02.2023 tarihinde dava dışı üçüncü kişiye devrettiği, davacının dava konusu taşınmazda mülkiyet hakkının kalmadığı anlaşılmaktadır. Takibe dayanak ilam içeriğinden anlaşıldığı üzere, Ankara Bölge Adliye Mahkemesi 16.
 
@@ -257,6 +285,8 @@ Dolayısıyla, konusu kalmayan şikayetin esası hakkında karar verilmesine yer
 
 ## Yargıtay 12. HD 2025/5649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184282100)
+
 Somut olayda; davacı/alacaklı tarafından İstanbul 5. İcra Müdürlüğünün 2023/14191 Esas sayılı dosyasında davacı/alacaklı aleyhine kira alacağı olarak toplam 25.274,98 EUR'nun TL karşılığı olan 533.800,00 TL tutarlı haciz talepli örnek 7 nolu ilamsız icra takibi yapıldığı, ödeme emrinin davalı/borçluya 17.04.2023 tarihinde tebliğ edildiği, davalı/borçlunun 19.04.2023 tarihinde borca ve özellikle takip konusu aylık kira miktarına itirazda bulunduğu, davacı/alacaklı tarafından 08.06.2023 tarihinde eldeki itirazın kaldırılması davasının açıldığı, İlk Derece Mahkemesince; "...kira sözleşmesinin incelenmesinde, sözleşmenin 5. sayfasında "Aylık Asgari Kira Bedeli" ve "Hasılat Kirası" başlıkları altında kira bedellerinin sabit bedele ek ciro hesabı yapılarak da belirlendiği görülmektedir. Dar yetkili icra mahkemesince ticari defterler üzerinde inceleme yapılamayacağı nazara alındığında belirlenebilir bir kira bedelinin olmadığı anlaşılmakla uyuşmazlığın halli yargılamayı gerektirir. Uyuşmazlığın yargılamayı gerektiği gözetilerek itirazın kaldırılması istemiyle davanın reddine..." karar verildiği, bu kararın davacı/alacaklı tarafından istinafı üzerine Bölge Adliye Mahkemesince;
 “...Sözleşme bedeli ve bu sözleşmelerden kaynaklanan diğer ödeme yükümlülükleri, döviz cinsinden ve dövize endeksli olarak kararlaştırılması mümkün olmayan sözleşmelerin 32 Sayılı Karara İlişkin 2008-32/34 Sayılı Tebliğin 27. maddesinde; “Bu madde uyarınca sözleşme bedeli ve bu sözleşmelerden kaynaklanan diğer ödeme yükümlülükleri döviz cinsinden veya dövize endeksli olarak kararlaştırılması mümkün olmayan sözleşmelerde yer alan bedellerin 32 sayılı Kararın Geçici 8'inci maddesi kapsamında Türk parası olarak taraflarca yeniden belirlenmesi zorunludur.” hükmüne yer verilmiştir. Aynı kanunun 28. maddesinde;
 “Bu madde uyarınca sözleşme bedeli ve bu sözleşmelerden kaynaklanan diğer ödeme yükümlülükleri döviz cinsinden veya dövize endeksli olarak kararlaştırılması mümkün olmayan sözleşmelerde yer alan bedeller 32 sayılı Kararın Geçici 8 inci maddesi kapsamında Türk parası olarak taraflarca yeniden belirlenirken mutabakata varılamazsa; akdedilen sözleşmelerde döviz veya dövize endeksli olarak belirlenen bedeller, söz konusu bedellerin 2/1/2018 tarihinde belirlenen Türkiye Cumhuriyet Merkez Bankası efektif satış kuru kullanılarak hesaplanan Türk parası cinsinden karşılığının 2/1/2018 tarihinden bedellerin yeniden belirlendiği tarihe kadar Türkiye İstatistik Kurumunun her ay için belirlediği tüketici fiyat endeksi (TÜFE) aylık değişim oranları esas alınarak artırılması suretiyle belirlenir." hükmü düzenlenmiştir.
@@ -266,6 +296,8 @@ Somut olayda; davacı/alacaklı tarafından İstanbul 5. İcra Müdürlüğünü
 O halde, kira sözleşmesinin 5. sayfasında "Aylık Asgari Kira Bedeli" ve "Hasılat Kirası" başlıkları altında kira bedellerinin sabit bedele ek ciro hesabı yapılarak da belirlendiği görülmektedir. Dar yetkili icra mahkemesince ticari defterler üzerinde inceleme yapılamayacağı da dikkate alınarak, likit ve belirlenebilir bir kira bedelinin olmadığı da nazara alınarak uyuşmazlığın halli (aylık kira miktarı) genel mahkemede yargılamayı gerektirdiğinden, İlk Derece Mahkemesince de benimsenen bu gerekçe ile itirazın kaldırılması davasının reddine karar verilmesi usul ve yasaya uygundur. Belirtilen nedenlerle; Bölge Adliye Mahkemesince istinaf isteminin esastan reddine karar verilmesi gerekirken kamu düzeni gerekçesiyle re’sen yapılan incelemeye göre yazılı şekilde hüküm tesisi isabetsiz olup …
 
 ## Yargıtay 12. HD 2025/5515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174390900)
 
 İlk Derece Mahkemesince; şikayetçi/borçlu hakkında ilamlı icra takibi başlatıldığı, takip dayanağının Bakırköy 9. Tüketici Mahkemesinin 21.06.2022 tarihli, 2021/7 E.-2022/376 K. sayılı ilamı olduğu, şikayetçi/borçlu tarafından asıl davaya konu taşınmaza ilişkin tapu kaydının iptaliyle tescilinin talep edildiği, iş bu dosyayla birleştirilen Bakırköy 2.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858628900)
+
 Ankara 8. Asliye Ticaret Mahkemesinin 21.12.2016 tarihli ve 2014/659 E., 2016/943 K. sayılı kararı ile; davacı ile dava dışı asıl borçlu şirket arasındaki ticarî ilişkinin 27.08.2002-01.05.2003 tarihleri arasında mevcut olduğu, 21.04.2004 tarihi itibariyle davacı ... şirketinin bakiye alacağının 1.099.232,50TL, asıl ve birleşen davaya konu miktarın da bu kadar olduğu, dava dışı şirketçe 01.05.2003 tarihinde cari hesap alacağına karşılık dört adet toplam 1.549.180TL bedelli çek verildiği, bu şekilde cari hesap bakiyesinin kapatıldığı, bu dört adet çekle ilgili Ankara 1. Asliye Ticaret Mahkemesinde asıl borçlu şirket tarafından davacıya karşı menfi tespit davası açıldığı ve takip dayanağı olan çeklerle ilgili olarak, alacağın fatura veya mal ya da hizmet satışından doğduğunun belgelenemediği gerekçesiyle dava dışı şirketin 1.549.180TL için borçlu olmadığının tespitine karar verildiği, bu kararın kesinleştiği, dava konusu alacakla ilgili Ankara 1.
 Asliye Ticaret Mahkemesinde menfi tespit davasının konusu olan ve asıl borçlu şirket hakkında borçlu olmadığının tespitine karar verilerek kesinleşen karara göre, kefil olan davalıların da borcunun sona ereceği, anılan dosyanın eldeki dava için kesin delil niteliğinde bulunduğu gerekçesiyle asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -30,7 +32,9 @@ Asıl ve birleşen davada davacı vekilinin temyiz itirazlarının kabulü ile d
 
 ## Yargıtay HGK 2022/43 K.
 
-Davacı vekili 29.01.2014 tarihli dava dilekçesinde; müvekkilinin dava dışı Yaşar İnan ile Türkiye İş Bankası arasında imzalanan 20.04.2007 tarihli tüketici kredisi sözleşmesine kefil olduğunu, asıl borçlunun ödeme güçlüğü çekmesi üzerine bankanın hem asıl borçlu hem de müvekkili hakkında Samsun 4. İcra Müdürlüğünün 2009/8083 sayılı dosyasıyla icra takibi başlattığını ve maaşı üzerine haciz konulduğunu, oysa adi kefalette alacağın asıl borçludan tahsili imkânı varken kefil hakkında takip yapılamayacağını ileri sürerek takip tarihi itibariyle borçlu olunmadığının tespitine ve maaş üzerindeki haczin tedbiren kaldırılmasına karar verilmesini talep etmiş, yargılama sırasında verilen dilekçelerle taleplerinin müvekkilinden haksız kesildiği tespit edilen bedellerin istirdadı yönünde olduğunu bildirmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744304200)
+
+Davacı vekili 29.01.2014 tarihli dava dilekçesinde; müvekkilinin dava dışı ... ile Türkiye İş Bankası arasında imzalanan 20.04.2007 tarihli tüketici kredisi sözleşmesine kefil olduğunu, asıl borçlunun ödeme güçlüğü çekmesi üzerine bankanın hem asıl borçlu hem de müvekkili hakkında Samsun 4. İcra Müdürlüğünün 2009/8083 sayılı dosyasıyla icra takibi başlattığını ve maaşı üzerine haciz konulduğunu, oysa adi kefalette alacağın asıl borçludan tahsili imkânı varken kefil hakkında takip yapılamayacağını ileri sürerek takip tarihi itibariyle borçlu olunmadığının tespitine ve maaş üzerindeki haczin tedbiren kaldırılmasına karar verilmesini talep etmiş, yargılama sırasında verilen dilekçelerle taleplerinin müvekkilinden haksız kesildiği tespit edilen bedellerin istirdadı yönünde olduğunu bildirmiştir.
 
 …
 
@@ -41,6 +45,8 @@ Davalı vekili, davacının tüketici kredisi sözleşmesinde müşterek borçlu
 Samsun 2. Tüketici Mahkemesinin 14.04.2015 tarihli, 2014/1206 E., 2015/378 K. sayılı karar ile; davacının kefil olduğu tüketici kredisi çerçevesinde maaşından kesinti yapılmasının hukuka uygun bulunmadığı, dava tarihinden önce başlayan maaş haczinin yargılama sırasında tedbir kararı verilinceye kadar devam ettiği, bu süreç zarfında kesilen bedellerin davacıya iadesi gerektiği gerekçesiyle menfi tespit isteminin kabulü ile 11.718,09TL asıl alacağın 1.511,53TL işlemiş faiziyle birlikte davalıdan istirdadına karar verilmiştir.
 
 ## Yargıtay HGK 2021/1499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726611100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin oğlu ...'un hâkim ortağı ve müdürü olduğu ... Hay.
 
@@ -58,6 +64,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2018/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411967400)
+
 Davalı vekili; müvekkiline toplam 4.000-TL ödendiğini, davacının müvekkiline dosya borcunun tamamının tahsil edildiği şeklinde ibare bulunan belgeyi imzalatmak istemesi üzerine, müvekkilinin bu belge altına 4.000-TL yazarak imzaladığını, ancak davacının bu belgeye ekleme yaparak ''14.000-TL'' miktarın tahsil edildiğini yazdığını, oysa dosya borcunun 14.000-TL olmadığını belirterek, davanın reddini savunmuştur.
 
 Mahkemece toplanan deliller ve bilirkişi raporuna göre; takip dosyası borcunun 15.04.2011 tarihi itibarıyla değişen faiz oranının uygulanması halinde 13.582,13-TL, %29 sabit faiz uygulanması halinde 15.083,78-TL olduğu, davacı tarafın ibraz ettiği ve davalı tarafın imzasını kabul ettiği 15.04.2011 tarihli belgede tahrifat yapıldığına dair bulguların olmadığı, belgenin düzenlenme tarihi itibariyle dava konusu takip dosyası borcunun ödendiği, yapılan ödemeye rağmen icra takibine devam edilmesi ve davacının evinde haciz yapılması nedeniyle davalının kötü niyetli olduğu ve yine dosya borcunun ödenmesine rağmen davacının evinde 10.05.2011 tarihinde haciz yapılarak ev eşyalarının muhafazaya alındığı, İİK'nun 72/3 maddesi gereğince tedbir verilmesine rağmen icra kefili üçüncü kişiden tahsilata devam edildiği, bu nedenle davacının sosyal ve iş çevresinde saygınlığının zedelendiği, bundan dolayı manevi zarar gördüğünün anlaşıldığı gerekçesiyle davanın kabulü ile; davacının dava konusu icra takip dosyasında 15.04.2011 tarihi itibariyle borçlu olmadığının tespitine, dava konusu yapılan alacağın %40'ı oranında hesaplanan 4.400-TL kötü niyet tazminatının davalıdan alınıp davacıya verilmesine,
@@ -72,6 +80,8 @@ Davacı vekili, müvekkili aleyhine başlatılan icra takibi sırasında dosya b
 Hukuk Genel Kurulundaki görüşmeler sırasında, İİK'nın 72/5. maddesinin borçluyu menfi tespit davası açmaya zorlayan "takibin" haksız ve kötü niyetli olmasını aradığı, icra takibinin ise bir süreçten oluştuğu, bu nedenle haksız ve kötü niyetlilik olgusunun sadece icra takibinin başlangıç anına göre belirlenmesinin doğru olmadığı, alacaklının icra takibinden sonra ve fakat menfi tespit davası açılmadan önce de haksız ve kötü niyetli duruma düşebileceği, nitekim somut olayda da borcun tamamının yazılı belge karşılığında ödenmesine karşın alacaklının bu durumu icra dosyasına bildirmeyerek haksız olarak takibe devam ettiği, borçlunun evinde haciz işlemi yaptırdığı gibi icra kefilinden de tahsilat yapmaya çalıştığı, borçluyu eldeki menfi tespit davası açmaya zorlayan durumun da bu haksız tutum olduğu belirtilerek, İİK'nın 72/5. maddesi uyarınca borçlu lehine hükmedilen tazminat bakımından da yerel mahkeme kararının onanması gerektiği görüşü ileri sürülmüş ise de bu görüş yukarıda açıklanan nedenlerle kabul edilmemiştir.
 
 ## Yargıtay HGK 2015/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112994600)
 
 Davacı banka vekili, Karşıyaka Asliye Ticaret Mahkemesi'nin 2008/349 Esas sayılı dosyasında müvekkili ile dava dışı B. Ltd. Şti. arasında yapılan genel kredi sözleşmesini davalı H..
 
@@ -122,6 +132,8 @@ Bank’a kullandırılan konut kredisi nedeniyle ipotek veren sıfatının bulun
 
 ## Yargıtay 11. HD 2025/7627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199884300)
+
 Davacı vekili,.... İnş. Taah.
 
 …
@@ -138,6 +150,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2025/7621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199872600)
+
 Davacılar vekili dava dilekçesinde; müvekkili ...'un olmasıyla, ...'un da teminat/ipotek vermesiyle davalı banka tarafından dava dışı şirkete kredi kullandırıldığını, davacıların davalı bankaya noterden ihtarname çekerek kefilliklerini geri çektiklerini beyan ettiklerini ancak bankanın tek taraflı olarak davacıların sorumluluğunu ağırlaştıracak şekilde yapılandırma yolunu kullandığını, davacı tarafından ödemeler yapıldığını, davacıdan habersiz yapılandırma yapılmasaydı borcun fazlasıyla ödenmiş olacağını ileri sürerek kredilerden dolayı müvekkillerin borçlu olmadığının tespiti ile ...'a ait taşınmaz üzerindeki ipoteğin fekkine, asgari %20 kötüniyet tazminatına hükmedilmesine karar verilmesini dava etmiştir.
 
 …
@@ -153,6 +167,8 @@ Dava, hukuki niteliği itibariyle, genel kredi sözleşmesi kapsamında kefillik
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180871100)
 
 Davacı vekili dava dilekçesinde; davacı bankaca genel kredi sözleşmesi ve taşıt rehin sözleşmelerine istinaden davalılardan asıl borçlu ...'ne ticari kediler kullandırıldığını, davalılar ... ve ...'in müteselsil kefil sıfatıyla sözleşmeyi imzaladıklarını, kredi borcunun ödenmemesi üzerine .....
 
@@ -171,6 +187,8 @@ başvurusunun esastan reddine karar verilmiş, hüküm, davalılardan ... vekili
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/4758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177163900)
 
 Davacı vekili dava dilekçesinde; davalı banka ile dava dışı ... ... arasında imzalanan genel nakdi ve gayrinakdi kredi sözleşmesini davacının 5.000,00 TL limitle kefil sıfatıyla imzaladığını, davacının kefil olduğu kredi borcunun ödenerek kapandığını, daha sonra dava dışı asıl borçlu ... ... limit artırım sözleşmesi ile kredi limitini artırarak kredi kullandığını, davacının limit artırımlarında imzası bulunmadığından kefalet sorumluluğu bulunmadığını ileri sürerek davacı hakkında yapılan takip nedeniyle borçlu olunmadığının tespiti ile davacının maaşından kesilen paraların istirdatına karar verilmesini talep etmiştir.
 
@@ -193,6 +211,8 @@ V.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 11. HD 2025/4121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165215200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı asıl borçlu şirketin davalı Bankadan kullandığı ticari genel krediye müşterek müteselsil kefil olduğunu, davalıya gönderdiği 22.10.2013 tarihli ihtarnamesi ile kefalet sorumluluğunun sona erdiğini ve ihtarnamenin tebliğinden sonra kullanılacak kredi ve borçlardan sorumlu olmayacağını bildirdiğini, Bankanın bu güne kadar ihtara cevap vermediğini ve kefaleti sonlandırmadığını, davalının müvekkiline gönderdiği kat ihtarı ile 836.711,05 TL borcu olduğundan bahisle bu borcu ödemesini istediğini, söz konusu borcun asıl borçlu şirketin 2014 yılında kullandığı krediden doğduğunu, asıl borçlunun kredi sözleşmesinden sonra zarar etmeye başladığını, hakkında takipler yapıldığını ve iflas erteleme kararı bulunduğunu, 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 599. maddesindeki şartlar oluştuğundan müvekkilinin kefaletten dönme iradesini davalıya bildirdiğini, TBK 599. maddesi gereğince müvekkilinin kefaletten döndüğü için bu borçtan sorumluluğunun bulunmadığını ileri sürerek davalıya borçlu olmadığının tespitini ve banka lehine verdiği ipoteğin fekkini talep etmiş, 03.11.2016 tarihli ıslah dilekçesi ile 10.000,00 TL olarak gösterdiği dava
 değerini 836.711,05 TL olarak ıslah etmiştir.
 
@@ -210,6 +230,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili
 
 ## Yargıtay 11. HD 2024/5947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080810200)
+
 Davacı birleşen davada davalı vekili temyiz dilekçesinde özetle; asıl davada genel kredi sözleşmesi kapsamında kat ihtarının davalıya usulüne uygun tebliğ edildiğini, davalının ihtarnameye hiçbir itirazı bulunmadığını, müvekkili bankaya şifaen ve 23.06.2014 tarihinde yazılı olarak müracaatta bulunduğunu ve 100.000,00 TL ödeme talebiyle kefaletten ibra edilmesini istediğini, dolayısıyla sözleşme kapsamında kefil olduğunu, birleşen davada ise, aleyhlerine hükmedilen 3.900,00 TL'nin ve 1.500,00 TL'nin istirdadına ilişkin kararın hatalı olduğunu, kredili mevduat hesabı ve kredi kartının davalı birleşen davada davacının kefaletinin olduğu sözleşme döneminde ilk olarak bu sözleşmeye istinaden verildiğini, karşı yanın istinaf dilekçesi sunmadığından Bölge Adliye Mahkemesi kararının kötü niyet tazminatı dışındaki hususlarında müvekkili lehine usuli kazanılmış hak oluştuğunu, davalı birleşen davada davacının süresinde cevap dilekçesi sunmadığını ileri sürerek kararın bozulmasını istemiştir.
 
 Davalı birleşen davada davacı vekili temyiz dilekçesinde özetle; kötü niyet tazminatı istemlerinin reddinin doğru olmadığını, taşınmazın bedelinin tek bir sözleşme varmış gibi talepte bulunulması üzerine borca mahsup edildiğini, birleşen davada hukuki yarar yokluğu nedeniyle menfi tespit istemi yönünden müvekkili aleyhine maktu vekalet ücretine hükmedilmiş olmasına rağmen bankaya devredilen bedelin iadesi isteminin reddine ilişkin olarak nispi vekalet ücretine hükmedildiğini, bu ücretin de maktu olması gerektiğini ileri sürerek kararın bu nedenlerle bozulmasını istemiştir.
@@ -224,11 +246,13 @@ Asıl davaya yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’
 
 ## Yargıtay 11. HD 2024/5726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064769100)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
 
-Davacı vekili dava dilekçesinde; davalı ile aralarında herhangi bir ticari ilişki olmadığını, takibe konu bonoyu davalıya teminat olarak davacı şirket ortaklarından dava dışı ...’ın şahsi olarak verdiğini, ancak senede sonradan davacı şirket kaşesinin basıldığını, bononun gerçek bir borç ilişkisine dayanmadığını, tefecilik ve dolandırıcılıktan davalı hakkında soruşturma başlatıldığını ve takip konusu bonoya savcılıkça el konulduğunu, bono bedeline istinaden dava dışı Hayrullah Kutulman tarafından 390.000,00 TL ödendiğini, bakiye bono bedeli olan 280.000,00 TL'den borçlu olunmadığının tespiti ile haciz tehdidi ile ödenen 132.566,00 TL’nin istirdatına ve davalı aleyhine kötü niyet tazminatına karar verilmesini talep etmiştir.
+Davacı vekili dava dilekçesinde; davalı ile aralarında herhangi bir ticari ilişki olmadığını, takibe konu bonoyu davalıya teminat olarak davacı şirket ortaklarından dava dışı ...’ın şahsi olarak verdiğini, ancak senede sonradan davacı şirket kaşesinin basıldığını, bononun gerçek bir borç ilişkisine dayanmadığını, tefecilik ve dolandırıcılıktan davalı hakkında soruşturma başlatıldığını ve takip konusu bonoya savcılıkça el konulduğunu, bono bedeline istinaden dava dışı ... tarafından 390.000,00 TL ödendiğini, bakiye bono bedeli olan 280.000,00 TL'den borçlu olunmadığının tespiti ile haciz tehdidi ile ödenen 132.566,00 TL’nin istirdatına ve davalı aleyhine kötü niyet tazminatına karar verilmesini talep etmiştir.
 
 …
 
@@ -243,6 +267,8 @@ Dava, kambiyo senedine istinaden menfi tespit ve istirdat istemine ilişkindir. 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/5012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064826300)
 
 Davacı vekili dava dilekçesinde, davalı banka tarafından müvekkiline gönderilen ihtarname ile toplam 958.435,20 TL borç bulunduğunun bildirildiğini, müvekkilinin böyle bir borcu bulunmadığını, müvekkilinin genel kredi sözleşmesine kefil olarak imza atmadığını, kendisine atfen atılan imzanın müvekkiline ait olmadığını belirterek Üsküdar 21. Noterliği’nin 01.09.2016 tarih ve 76723 yevmiye nolu ihtarnamesine konu 52,50 TL komisyon, 5.153,90 TL POS ücreti, 941.618,80 TL meri teminat mektubu ve 11.610,00 TL çek sorumluluk bedeli olmak üzere toplam 958.435,20 TL yönünden müvekkilinin davalı bankaya borçlu olmadığının tespitine, %20 oranında kötü niyet tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 

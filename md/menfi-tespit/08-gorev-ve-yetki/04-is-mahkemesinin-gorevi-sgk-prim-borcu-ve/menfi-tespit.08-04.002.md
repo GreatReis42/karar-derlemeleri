@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412485400)
+
 Davacı, bir dönem sitede bekçilik yapan davalı tarafından açılan davada ... 3. İş Mahkemesinin 2014/795 E.-2015/289 K.sayılı ilamı ile davanın kısmen kabulüne karar verildiğini ve verilen bu karara istinaden ...
 
 …
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan kararın BOZULM
 
 ## Yargıtay 21. HD 2017/10871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393688800)
+
 Davacı, ... 1. İcra Müdürlüğünün 2016/188 sayılı takip dosyasından borçlu olmadığının tespitini istemiştir.
 
 …
@@ -59,6 +63,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebeplerde
 
 ## Yargıtay 19. HD 2017/7187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/375569800)
+
 Davacı vekili, müvekkilinin davalı şirkette işe başlarken teminat amaçlı boş bono imzaladığını, müvekkili işten ayrıldıktan sonra davalı şirkette muhasebeci olarak çalışan davalı ... tarafından bononun tanzim ve vade tarihi geçmişe dönük olarak doldurularak müvekkili hakkında icra takibi başlatıldığını ileri sürerek müvekkilinin bono nedeniyle borçlu olmadığının tespitine ve %20 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, davalı şirketin müvekkiline olan borcu nedeniyle bonoyu ciro ettiğini, müvekkilinin iyiniyetli hamil olduğunu belirterek davanın reddini istemiştir.
@@ -71,9 +77,13 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2017/6845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367857300)
+
 Somut olayda, dosya borçlus çalışmalarının İş Kanunu kapsamına girdiği, davanın özünün işçilik alacağının mevcut olup olmadığına ilişkin olduğu bu nedenle davaya iş mahkemesi sıfatıyla bakılması gerektiği, tarafından yapılan görevlendirme gereğince de açılan iş davalarına bakmak görevinin Mahkemesi'ne ait bulunduğu gerekçesiyle görevsizlik kararı verilmiş; , uyuşmazlık İcra İflas Kanununun 89. maddesinden kaynaklandığından, işçi ve iş veren arasında olan bir uyuşmazlık olmadığından iş mahkemelerinin görevli olmadığı gerekçesiyle görevsizlik ve görevli ve yetkili Gönderilmesi kararı verilmiş; Mahkemesi ise dosyanın 6100 sayılı HMK 21. vd maddeleri gereğince gereğinin ifası için iadesine kararı verilmiştir. Buna göre mahkemeler arasında karşılıklı olarak verilmiş görevsizlik ve yetkisizlik kararı bulunmamakta olup, olumsuz görev uyuşmazlığından bahsedilebilmesi için dosyanın gönderilmesine karar verildiği Mahkemesine karşı görevsizlik kararı verilmesi ve bu kararın kesinleşmesi halinde merci tayini gerekeceğinden dosyanın mahalline iadesine karar vermek gerekmiştir.
 
 ## Yargıtay 4. HD 2017/5305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372467600)
 
 Davacı vekili; ... Devlet Hastanesinde iç hastalıkları uzmanı olarak görev yaptığını, içinde yer aldığı sağlık kurulu tarafından, dava dışı diyaliz hastası olan ...’ün haftada üç kez hemodialize girmesi için ... Devlet Hastanesi ile ... köyü arasında özel oto ile gidip gelmesinin sağlığı açısından uygun olacağına dair rapor düzenlendiği; davalı kurum Teftiş Kurulu Başkanlığı tarafından bahsi geçen hastanın özel oto ihtiyacı bulunmadığının tespit edilerek, hakkında yersiz ödendiği iddia edilen meblağın tahsili için ...
 
@@ -91,6 +101,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/4874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350570200)
+
 Davacı vekili, müvekkilinin davalılardan ... . Gıda San. Tic.
 
 …
@@ -107,11 +119,15 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre
 
 ## Yargıtay 20. HD 2017/1104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/314972300)
+
 …
 
 ... 8. Asliye Hukuk Mahkemesince, dava, takip dosyasında fazla ödenen faiz miktarının istirdadına ilişkindir. Taraflar arasındaki alacak işçi işveren ilişkisinden kaynaklanmaktadır. Davanın 4857 ve 5521 sayılı Kanunların 1. maddesi gereği iş mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## Yargıtay 17. HD 2016/12180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279400000)
 
 Davacı vekili, davalı İdare tarafından dava dışı borçlu ...’nin prim borcu nedeniyle gönderilen 11.6.2012 tarihli haciz ihbarnamesinin müvekkili bankaya 18.6.2012 tarihinde tebliğ edildiğini, 7 günlük süreyi geçirerek 10.7.2012 tarihinde itiraz ettiklerini, dava dışı borçlunun müvekkili bankada herhangi bir hesabının ve dolayısıyla alacağının bulunmadığını belirterek 11.6.2012 tarihli 169.300 TL’lik haciz ihbarnamesi nedeniyle borçlu olmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -124,6 +140,8 @@ Davalı İdare vekili,Asliye Hukuk Mahkemesinin görevli olduğunu belirterek da
 SONUÇ: Yukarıda açıklanan nedenlerle davalı İdare vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 9. HD 2016/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141887400)
 
 Davacı menfi tespit ile kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -141,11 +159,15 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 20. HD 2015/10678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397550700)
+
 …
 
 ... ... 7. Asliye Hukuk Mahkemesi ise, davanın, davalı ... tarafından yapılan ödeme emrine itiraz ve borçlu olmadığının tespiti talebi olup, 5510 sayılı Kanunun 101. maddesine göre anılan kanun hükümlerinin uygulanması ile ilgili çıkan uyuşmazlıkların çözümlenmesinde iş mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vermiş, yerel mahkemelerce verilen hükümler temyiz edilmediğinden kesinleşmiştir.
 
 ## Yargıtay 20. HD 2015/1550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195292700)
 
 …
 
@@ -153,9 +175,13 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 ## Yargıtay 20. HD 2015/1300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193143200)
+
 Bu durumda, davacının davalı kuruma borçlu olmadığının tespiti davasında, bozma doğrultusunda iş mahkemesi sıfatıyla değil genel mahkeme sıfatıyla davaya bakılması gerektiğinden, görevsizlikle, genel mahkeme olarak davaya bakması gerekirken, ..... Asliye Hukuk Mahkemesine gönderilmesi yerinde görülmemekle, uyuşmazlığın, davanın ilk açıldığı ..... Asliye Hukuk Mahkemesince görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 21. HD 2014/23367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107747100)
 
 Davacı, haciz bildirilerindeki borçlulara ve süresinde cevap verilmemiş olması nedeniyle davalı Kuruma borçlu olmadığına karar verilmesini istemiştir.
 
@@ -169,10 +195,14 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/19352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380205100)
+
 Somut olayda, davalı ... Spor Klübü Derneği tarafından davacının 27.06.2009-28.08.2009 tarihleri arasında derneğin yönetim kurulu üyesi olduğunun belirtilmesi üzerine davalı ... tarafından davacının üye olduğu dönem için spor klübünün ... prim borçlarından sorumlu olduğunun belirtildiği ve davacıya 33226,00 TL borçlu olduğunun bildirildiği anlaşılmaktadır.Davacı, spor klübü aleyhine derneğin hiçbir zaman yönetim kurulu üyesi olmadığını ileri sürerek derneğe üye olmadığının tespiti ile üyeliğin iptali istemiyle Asliye Hukuk Mahkmesinde dava açmıştır. Akabinde davalı ... aleyhine, spor klübünün ... prim borçlarından sorumlu olmadığı iddiasıyla yine asliye hukuk mahkmesinde menfi tespit davası açmış ve iş bu iki dava birleşmiştir. Birleşme sonrası asliye hukuk mahkmesince görevsizlik kararı verilmesi üzerine dosyanın geldiği iş mahkemesi tarafından, davalı ... aleyhine açılan davanın tefrikine karar verilmiş ve davalı ... Spor Klübü Derneği aleyhine açılan dava yönünden görevsizlik kararı verilmiştir. Bu halde, öncelikle irdelenmesi gereken konu davacının yönetim kurulu üyesi olup olmadığının tespiti istemidir. Menfi tespit dava dosyasının, bu davayı bekletici mesele yapması gerekir.
 Hal böyle olunca; dernek aleyhine açılan ve dernek üyeliğinin tespiti ile üyeliğin iptali istemine ilişkin davanın 4721 sayılı TMK hükümlerine göre Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 22. HD 2014/17240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108603600)
 
 Davacı, Yatağan Asliye Hukuk Mahkemesi (İş Mahkemesi sıfatı ile )'nin 2007/91 esas sayılı, davalı tarafından aleyhine açılan menfi tespit davasının yargılaması sırasında alınan teminat mektuplarının, İzmir 21. İcra Müdürlüğünün 2007/16598 sayılı icra takip dosyası borcu için verildiğinin tespitini talep etmiştir.
 
@@ -185,6 +215,8 @@ Dosya içeriğine göre davacı, Yatağan Asliye Hukuk Mahkemesi (İş Mahkemesi
 SONUÇ: Hükmün yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 7. HD 2014/16129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98377300)
 
 Davalı, davanın görev yönünden reddi gerektiğini, davalı ile davacılar arasında işçi işveren ilişkisi olmadığını, davalının davacının belirtmiş olduğu B... K..T.. ve P...
 
@@ -202,6 +234,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/8470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94883200)
+
 Davacı dava dilekçesinde; davalı Sosyal Güvenlik Kurumunun 5510 sayılı Yasa'nın 56. maddesini gerekçe göstererek babasının ölümü üzerine kendisine bağlanan yetim aylığının muvazaalı boşandığı gerekçesiyle kestiğini belirterek kendisine yapılan ödemeler nedeniyle borçlu olmadığının tespitini istemiştir.
 
 …
@@ -211,6 +245,8 @@ Uyuşmazlık, Sosyal Güvenlik Kurumu tarafından davacıya bağlanan yetim ayl�
 SONUÇ: Temyiz olunan kararın, yukarıda açıklanan nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının bu aşamada incelenmesine yer olmadığına 22/05/2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 7. HD 2014/5992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98703600)
 
 Davacı davalıya ait lokanta işyerinde mesul müdür olarak 27.8.2007 tarihinde işe başladığını, davalının işyerini dava dışı Z.. D..'e devrettiğini, işyerinde bulunan demirbaşlar nedeniyle Z.. D..'den 15.11.2007 tanzim tarihli 17.600,00 TL teminat senedi aldığını, kendisininde davalının baskısı ile kefil olduğunu, senedin takibe konulduğunu bildirerek borçlu bulunmadığının tespitini talep etmiştir.
 
@@ -230,6 +266,8 @@ SONUÇ; Hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/2693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101739000)
+
 Davacı vekili, müvekkilinin SGK'dan aldığı emekli aylığına dava dışı H. İnşaat Taahhüt Nakliye ve Ticaret Ltd. Şti'nin SGK'ya ödemesi gereken sigorta primleri ve gelir vergileri borcu nedeniyle haciz konulduğunu, ancak müvekkilinin adı geçen şirkette olan hissesini davalı H..
 
 …
@@ -248,6 +286,8 @@ SONUÇ: Yukarıda açıklanan gerekçe ile davacı vekilinin temyiz itirazların
 
 ## Yargıtay 10. HD 2013/7458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448316900)
+
 Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
 
 …
@@ -260,6 +300,8 @@ S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA 
 
 ## Yargıtay 19. HD 2012/17546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819967300)
+
 Davalı vekili, söz konusu bononun işçilik alacaklarına karşılık değil müvekkilinin verdiği borca karşılık verildiğini belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda söz konusu bono miktarı ile ihbar ve kıdem tazminatı miktarının aynı olduğu, bu bononun davacı defterlerinde kayıtlı olmadığı , davalıdan davacı şirkete borç kaydı olmadığı gerekçesiyle davanın kabulüne karar verilmiş hüküm davalı vekilince temyiz edilmiştir.
@@ -270,6 +312,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/6135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806965100)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Davanın ilk açıldığı Rize 1. Asliye Hukuk Mahkemesince (İş Mahkemesi Sıfatıyla) işin esasına girilerek davanın reddine karar verilmiş, davacı vekilinin kararı temyiz etmesi üzerine Yargıtay 21. Hukuk Dairesinin 01/11/2010 gün ve 2009/14681-2010/10646 sayılı bozma ilamında, davanın 6183 sayılı Kanun’un 79. maddesine dayalı olarak açılmış menfi tespit istemine ilişkin olduğu, bu nedenle davaya iş mahkemesi sıfatıyla bakmış olan mahkeme tarafından görevsizlik kararı verilmesi gerektiği hususuna değinilmiştir.
@@ -279,6 +323,8 @@ Davanın ilk açıldığı Rize 1. Asliye Hukuk Mahkemesince (İş Mahkemesi Sı
 SONUÇ: Yukarıda açıklanan nedenlerle usul ve yasaya uygun bulunmayan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/5308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056407300)
 
 Davacı vekili, davalı tarafça 59.504,89 TL bedelli bono dayanak yapılarak davacı aleyhine 30.929,68 TL alacağın tahsili için icra takibine girişildiğini, davalının, müvekkili şirketin yönetim kurulunda iken şirketi borçlandırdığını, gerçekte olmayan bir alacağa istinaden dava konusu bononun düzenlendiğini, davacının davalıya borcunun bulunmadığını ileri sürerek, Mersin 1. İcra Müdürlüğü'nün 2009/6582 E sayılı takip dosyasına konu bono ile ilgili davalıya borçlu bulunmadığının tespitini talep ve dava etmiştir.
 
@@ -292,6 +338,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. HD 2011/5947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965775000)
+
 Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
 …
@@ -301,6 +349,8 @@ Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 21. HD 2009/16976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871994700)
 
 Davacı, ödeme emrinin iptaline, prim, gecikme zammı ve faizinden dolayı borçlu olmadığının tesbitine karar verilmesini istemiştir.
 
@@ -318,11 +368,15 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/5072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855281600)
+
 6183 Sayılı Kanun’un 30.03.2006 gün ve 5479 Sayılı Kanun’un 5. maddesi ile değiştirilen 79. maddesinde; herhangi bir nedenle haciz ihbarnamesinin muhtıra süresini geçiren 3. şahsın haciz bildirisini tebliğinden itibaren 1 yıl içerisinde genel mahkemelerde menfi tespit davası açabileceği hususu düzenlenmiştir. Bu yasal düzenleme karşısında menfi tespit davası için görevli mahkemenin iş mahkemeleri olmadığı kabul edilmelidir. Nitekim, Yargıtay 21. Hukuk Dairesi’nin 10.11.2008 gün ve 2007/23643 E. ve 2008/17190 K. sayılı kararında da aynı husus benimsenmiştir. Bu nedenle mahkemece işin esası incelenerek sonucuna uygun bir karar verilmesi yerine dava dilekçesinin görev yönünden reddedilmesi doğru olmamış, kararın bozulması uygun görülmüştür.
 
 SONUÇ: Yukarıda açıklanan sebeplerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2008/27683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16731500)
 
 Davacı vekili müvekkilinin işe başvurduğunda işe alınma şartı olarak diğer işçiler gibi boş senet imzalayıp davalı şirkete teslim etmek zorunda kaldığını, daha sonra iş sözleşmesinin haksız feshi nedeni ile davacı ve arkadaşlarının davalı şirket aleyhine işçilik alacaklarının tahsili için dava açtığını, davanın kabul edildiğini, ancak bu aşamada davacının hiç tanımadığı ve alacak verecek ilişkisi olmayan diğer davalının müvekkil işçi aleyhine boş senedi doldurarak icra takibi yaptığını, senet üzerinde iki ayrı yazı olduğunu, senetlerin teminat senedi olarak verildiğini ve davalı işveren şirket tarafından ciro edilmeksizin boş kısımları doldurularak işleme koyulduğunu, bu boş senetlerin işçilik alacakları davası açıldığında feragat etmeleri için baskı aracı olarak kullanıldığını, şirketin diğer davalıya senetleri vererek takip yaptırdığını belirterek takibin iptaline ve borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -335,6 +389,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/4471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903548500)
+
 506 Sayılı Yasanın 134. maddesine göre bu kanunun uygulanmasından ... uyuşmazlıkların iş mahkemelerinde görüleceği açık yasa hükmü olup, somut olayda uyuşmazlık taraflar arasında düzenlenen ve özel hukuk hükümlerine tabi kurum ile gözlükçü arasındaki menfi tespite ilişkin olduğu anlaşılmakla, görevli mahkeme Gaziantep 2. Sulh Hukuk Mahkemesidir.
 
 ## İstanbul BAM 43. HD 2026/1521 K.
@@ -346,5 +402,7 @@ Yargıtay'ın yerleşik içtihatlarında da istikrarlı bir şekilde vurgulandı
 Asıl ve birleşen dosyada davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-3 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2026/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202637200)
 
 Bakırköy 3.Asliye Ticaret Mahkemesince,"...teminat senedi dolayısıyla açılan menfi tespit davalarında görevli mahkeme senedin verilmesine sebep olan asıl borç ilişkisinin niteliğine bakılarak tayin edilmektedir. Söz konusu senedin verilmesine neden olan alt ilişkinin işçi-işveren ilişkisi olduğu anlaşılmaktadır. Davacı ile davalı arasındaki ilişkinin temel kaynağının iş ilişkisi olduğu açık olmakla görevli mahkemenin iş mahkemesi olması sebebiyle açılan davanın, HMK'nun 115/2.maddasi uyarınca aynı kanunun 114/1-(c) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden reddine, mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.

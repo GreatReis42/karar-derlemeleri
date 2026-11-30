@@ -150,7 +150,7 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ... ve 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238045500)
 
-Davacı vekili, müvekkili ile davalı ... ve diğer arsa sahipleri arasında düzenelenen arsa payı karşılığı inşaat sözleşemsi gereğince müvekkilinin üzerine düşen edimini yerine getirdiğini ancak müvekkiline ait olmasına rağmen kat iritfakı sırasında sehven davalı ... üzerine bırakılan, sonradan teminat daire olması kararlaştırılan 1 no'lu yerin tapu iptali ile müvekkili adına tescilini istemiş, yargılama sırasında verdiği dilekçe ile dava konusu dairenin dava sırasında Sevda Demirel'e satıldığını ileri sürerek, HMK'nın 125/1-a maddesi gereği talebini ....yöneltiğini beyan etmiştir.
+Davacı vekili, müvekkili ile davalı ... ve diğer arsa sahipleri arasında düzenelenen arsa payı karşılığı inşaat sözleşemsi gereğince müvekkilinin üzerine düşen edimini yerine getirdiğini ancak müvekkiline ait olmasına rağmen kat iritfakı sırasında sehven davalı ... üzerine bırakılan, sonradan teminat daire olması kararlaştırılan 1 no'lu yerin tapu iptali ile müvekkili adına tescilini istemiş, yargılama sırasında verdiği dilekçe ile dava konusu dairenin dava sırasında ...'e satıldığını ileri sürerek, HMK'nın 125/1-a maddesi gereği talebini ....yöneltiğini beyan etmiştir.
 
 Davalı ve dahili davalı vekilleri davanın reddini istemiştir.
 
@@ -236,4 +236,4 @@ Yüklenici davalı tarafından inşaata başlanmış ve hali hazırda inşaa edi
 
 …
 
-SONUÇ: Yukarıda açıklanna nedenlerle, davalı Eyüp Çelik ile davalı İ.. K.. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
+SONUÇ: Yukarıda açıklanna nedenlerle, davalı ... ile davalı İ.. K.. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …

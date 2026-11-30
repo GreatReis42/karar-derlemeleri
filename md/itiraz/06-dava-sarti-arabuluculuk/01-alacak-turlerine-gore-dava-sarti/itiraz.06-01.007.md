@@ -22,13 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198907600)
+
 Davacı vekili, dava dilekçesinde özetle; davalı şirketin müvekkili şirketten, 08.12.2020 tarihinde ... kablolu telefondan 60 adet, ... duvar telefonundan 100 adet satın aldığını, davalı şirketin satın aldığı malzemelerin KDV dâhil toplam bedelinin 15.080,40 TL olduğunu, müvekkilinin davalı şirkete 08.12.2020 tarihli 15.080,40 TL tutarında irsaliyeli fatura kestiğini ve malzemeler ile birlikte faturayı da teslim ettiğini, borcun ödenmemesi üzerine Bakırköy 15. İcra Müdürlüğünün ... Esas sayılı dosyası ile ilamsız takip yapıldığnı, borçlunun itirazı üzerine takibin durduğunu belirterek, davalının itirazının iptaline, takibin devamına, davalı şirket itirazını kötü niyetli ve zaman kazanmak amacı ile yapmış olduğundan %20 oranından aşağı olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı, cevap dilekçesi sunulmamıştır.
 
 …
 
-Taraflar arasındaki uyuşmazlığın; davacının 8.12.2020 tarihli faturaya dayalı olarak davalıya sattığını iddia ettiği mallar sebebiyle davalıdan alacaklı olup olmadığı varsa alacak miktarının hesaplanması istemine ilişkin, Bakırköy 15. İcra Müdürlüğü'nün ... sayılı icra takip dosyasına vaki itirazın iptali ile icra inkar tazminatı ve kötüniyet tazminatı talebine ilişkin olduğu anlaşılmıştır. Dosyanın yapılan incelemesinde; arabuluculuk dava şartının sağlandığı, itirazın iptali davasının hak düşürücü sürede açıldığı, takibin dayanağının 15.080,40 TL bedelli 08.12.2020 tarihli satış faturasına ilişkin olduğu, icra dosyasının ba ve bs kayıtlarının celp edildiği, ticari defterlerin ibrazına ilişkin taraflara ihtaratın yapıldığı, delillere toplanarak bilirkişi Tülay Sezgin'den rapor alındığı, davacı tarafın 2020 yılı ticari defterlerinin lehine delil niteliğinde olduğu, davalı tarafın ticari defterlerini ibraz etmediği, davaya konu faturayı ba bildirimi ile bildirdiği, rapora karşı itirazın olmadığı, davacının davasını kesin delil niteliğinde olan ticari defterleri ile ispat ettiği, alacağın likit olduğu değerlendirilerek..." gerekçesiyle, davanın kabulü ile davalının Bakırköy 15.
+Taraflar arasındaki uyuşmazlığın; davacının 8.12.2020 tarihli faturaya dayalı olarak davalıya sattığını iddia ettiği mallar sebebiyle davalıdan alacaklı olup olmadığı varsa alacak miktarının hesaplanması istemine ilişkin, Bakırköy 15. İcra Müdürlüğü'nün ... sayılı icra takip dosyasına vaki itirazın iptali ile icra inkar tazminatı ve kötüniyet tazminatı talebine ilişkin olduğu anlaşılmıştır. Dosyanın yapılan incelemesinde; arabuluculuk dava şartının sağlandığı, itirazın iptali davasının hak düşürücü sürede açıldığı, takibin dayanağının 15.080,40 TL bedelli 08.12.2020 tarihli satış faturasına ilişkin olduğu, icra dosyasının ba ve bs kayıtlarının celp edildiği, ticari defterlerin ibrazına ilişkin taraflara ihtaratın yapıldığı, delillere toplanarak bilirkişi ...'den rapor alındığı, davacı tarafın 2020 yılı ticari defterlerinin lehine delil niteliğinde olduğu, davalı tarafın ticari defterlerini ibraz etmediği, davaya konu faturayı ba bildirimi ile bildirdiği, rapora karşı itirazın olmadığı, davacının davasını kesin delil niteliğinde olan ticari defterleri ile ispat ettiği, alacağın likit olduğu değerlendirilerek..." gerekçesiyle, davanın kabulü ile davalının Bakırköy 15.
 İcra Müdürlüğünün ... Esas sayılı takip dosyasına yaptığı itirazın iptali ile takibin, takipte talep edilen 15.080,40 TL asıl alacak üzerinden devamına, devamına karar verilen alacağa takip talebinde geçerli olan yıllık %16,75 oranında avans faizi uygulanmasına, davalı itirazında haksız çıktığından ve alacak likit olduğundan davacının icra inkâr tazminatı talebinin kabulü ile 15.080,40 TL alacağın %20'si üzerinden hesaplanacak icra inkâr tazminatının davalıdan alınarak davacıya verilmesine, karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun es
 …
 
 ## İzmir BAM 14. HD 2026/266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202603900)
 
 Davalı tarafça dava dilekçesine karşı cevap dilekçesi sunulmadığı dosya ve UYAP kapsamından anlaşılmıştır.
 
@@ -51,6 +55,8 @@ Somut olayda tarafların tacir olduğu, uyuşmazlığın her iki tarafın da tic
 
 ## Ankara BAM 27. HD 2026/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197522100)
+
 Davalı tarafça davaya karşı cevap verilmemiştir.
 
 …
@@ -60,6 +66,8 @@ gerektiğinin düzenlendiği yine mahkemece gönderilen ihtarın gereği yerine 
 01.07.2024 tarih, 2022/5267 Esas, 2024/2376 Karar sayılı ilamı), davadan önce arabuluculuk zorunlu dava şartı yerine getirilmediğinden, davacı vekilinin sair istinaf nedenleri ve esası incelenmeksizin istinaf başvurusunun kabulüne, mahkeme kararının HMK'nın 353/1-b.2 maddesi gereğince kaldırılmasına, davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmesi gerekmiş ve buna dair aşağıdaki yeni hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2026/174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194847400)
 
 Mahkemece; itirazın iptali davasında usulüne uygun olarak başlatılmış ve itirazla durmuş bir takibin varlığının dava şartı olduğu, 6100 sayılı HMK'nın 115. maddesi uyarınca dava şartının varlığı yargılamanın her aşamasında mahkemece re'sen gözetilmesi gerektiği, somut olayda ödeme erminin tebliğ edilmeyişi ile birlikte durmuş bir takipten bahsedilemeyeceği gerekçesi ile davanın usulden reddine karar verilmiştir. Mahkeme gerekçesinin sonunda "Davanın usulden reddine karar verilmesine rağmen kısa kararda sehven icra inkar tazminatına hükmedilmiş olup, kısa karar ile gerekçeli karar arasında çelişki olmaması adına sadece bu hususa değinilmekle yetinilmiştir." ifadesine yer verilmiştir.
 
@@ -89,6 +97,8 @@ Davalı taraf davaya cevap vermemiştir.
 
 ## İstanbul BAM 13. HD 2026/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195957100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 05/02/2025 tarih ve 2024/1025 Esas - 2025/96 Karar sayılı kararı ile;"...6102 sayılı TTK' nın 547/2 maddesinde; '' Mahkeme istemin yerinde olduğuna kanaat getirirse, şirketin ek tasfiye işlemlerinin yapılması için yeniden tesciline karar verir ve bu işlemlerini yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir.'' hükmü düzenlenmiştir.
 
 …
@@ -102,6 +112,8 @@ Davalı taraf davaya cevap vermemiştir.
 
 ## İzmir BAM 11. HD 2026/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191465700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalının kredi borcunu temlik aldığı ....A.Ş'nin Mahkeme'ye hitaben 07.01.2023 tarih ve 2022-74550911 sayılı yazısıyla dava dışı ... Şti'nin ....
 
 …
@@ -113,6 +125,8 @@ Davalı taraf davaya cevap vermemiştir.
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189376500)
 
 Davacı vekili dava dilekçesinde özetle; davalıya ait ... plaka sayılı aracın firari sürücüsünün kusuru ile meydana gelen 11/06/2018 günlü trafik kazasında, vekil edeni şirketin maliki bulunduğu ... plakalı aracın hasarlandığını, müvekkili aracında meydana gelen hasar bedelinin davalıya ait aracın ZMM sigortacısı tarafından karşılanmaması üzerine araç onarımının müvekkili tarafından gerçekleştirildiğini ve bunun için 6.531,30-TL ödeme yapıldığını, ayrıca vekil edeninin kaza neticesinde 400,00-TL kazanç kaybı ve 4.100,00-TL değer kaybı zararına uğradığının da yaptırmış oldukları ekspertiz incelemesiyle belirlendiğini, müvekkilinin uğradığı zararın davalı tarafından giderilmesi gerektiğini, bu nedenle davalı aleyhine İstanbul 31.
 
@@ -139,6 +153,8 @@ Bu durumda, davalı vekilinin açıklanan hususu amaçlayan istinaf itirazının
 
 ## İstanbul BAM 43. HD 2026/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195307400)
+
 Davalı-karşı davacı vekili cevap ve karşı dava dilekçesinde özetle; Davalının Kanada'daki müşterisine 21,200 kg'lık portakal sattığını, nakliye şirketi olan davacı ile anlaşarak deniz yoluyla göndermek islediğini, taraflar arasında mail yolu ile iletişim kurulduğunu, davalının 08.12.2018 tarihti mail ile taşınacak portakalların bulunduğu konteynern +4 derece vc % 90 nem koşullarını haiz olması gereklisini belirterek davalı ile taşıma hususunda anlaşmaya varıldığını, davacı konteyner üzerine san etiketle bu koşulları yazdığını, davalının müfterisine teslim edilen portakalların yerinde yapılan inceleme sonucu zıya uğradığını, davacı tarafından paylaşılan ... + ...
 
 …
@@ -155,6 +171,8 @@ Davalı karşı davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 madde
 
 ## Sakarya BAM 7. HD 2026/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190847000)
+
 Davalı Tam Finans Faktoring vekili cevap dilekçesinde özetle; yetki itirazlarının olduğunu, davada İstanbul Mahkemelerinin yetkili olduğunu, davanın usulden reddine karar verilmesi gerektiğini, davacı, borçlu olmadığını iddia ettiği bedel üzerinden harç ikmal etmediğini, eksik harcın ikmali için davacıya kesin süre verilmesini, aksi halde davanın usulden reddine karar verilmesini, davacının davacının işbu davayı açmakta hukuki yararının bulunmadığını, dava menfi tespit davası olup bir tespit davası olduğunu, davacı huzurdaki davaya konu çekin yetkili yasal son meşru hamili olan müvekkile karşı işbu davayı ikame etmiş olup; davanın ikamesindeki hukuki menfaatini kanıtlar hiçbir belge veya delil ibraz edemediğini, müvekkil davaya konu çeki usul ve yasaya uygun şekilde ciro yoluyla iktisap etmiş olup iyi niyetli son meşru hamil olduğunu, müvekkil şirket takip konusu çeke ilişkin alacağı usul ve yasaya uygun bir şekilde Faktoring Sözleşmesi, alacak bildirim formu, fatura tavsik edilerek ... - Amt Filo Kiralama Hizmetleri'den ciro yolu ile iktisap ettiğini, müvekkilin iyi niyetli son meşru hamil sıfatıyla işbu çeki icra takibine konu etmesinde hiçbir hukuka aykırılık bulunmadığını,
 davacının mesnetsiz ve hukuki dayanaktan yoksun iddialarının reddi gerektiğini, müvekkil şirket dava konusu çeke ilişkin alacağı usul ve yasaya uygun olarak üstlenmiş olup alacaklı sıfatını kazandığını, müvekkil iyi niyetli son meşru hamil olduğunu, söz konusu çek vadesinde ve tutarında ödenmemiş olup; işbu çekin son yasal meşru hamili olan müvekkil tarafından takibe konulmasında ve çekte keşideci, lehtar ve ciranlar hakkında icra takibi yürütülmesinde usul ve yasaya aykırı hiçbir durum bulunmadığını, dava konusu çek vadesinde ve tutarında ödenmediğinden borçlular ... - Amt Filo Kiralama Hizmetleri, By Pencere Pvc Plastik Alüminyum İnşaat Taahhüt Sanayi Ve Ticaret Limited Şirketi Ve Kocaeli Adımlar Özel Eğitim Hizmetleri Tekstil Sanayi İnşaat Taahhüt Ticaret Limited Şirketi aleyhine İstanbul 13.
 
@@ -167,6 +185,8 @@ davacının mesnetsiz ve hukuki dayanaktan yoksun iddialarının reddi gerektiğ
 Davanın açıldığı tarih olan 29/03/2022 tarihi itibariyle menfi tespit davalarının arabuluculuk dava şartına tabi olmadığından davalı vekilinin arabuluculuğa başvurulmadığına ilişkin istinaf itirazı yerinde görülmemiştir.
 
 ## İstanbul BAM 43. HD 2026/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189349800)
 
 İLK DERECE MAHKEMESİ KARARI : İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " , davanın itirazın iptali davası olduğu, 7155 sayılı Kanunun 20. maddesi ile, 6102 sayılı T.T.K.'nın 5. maddesinden sonra gelmek üzere eklenen TTK nun 5/A maddesindeki düzenleme ile dava konusuna açıkça vurgu yapılarak dava konusunun bir miktar paranın ödenmesi olması şartı aranmış olduğu, sözkonusu hükmün yürürlük tarihinin 7155 sayılı Kanunun 26. maddesi ile 01/01/2019 tarihi olarak belirlendiği ve davanın 14/12/2021 tarihinde açıldığı, "dava şartı olarak arabuluculuk" kapsamında olduğu, dava dilekçesinde arabuluculuk yoluna başvurulduğuna dair herhangi bir açıklama bulunmadığı gibi, dilekçe ekinde arabuluculuk yoluna başvurulduğuna dair tutanağın mevcut olmadığı, yine UYAP sistemi üzerinde de arabuluculuk dosyasının mevcut olmadığı anlaşılmıştır.
 

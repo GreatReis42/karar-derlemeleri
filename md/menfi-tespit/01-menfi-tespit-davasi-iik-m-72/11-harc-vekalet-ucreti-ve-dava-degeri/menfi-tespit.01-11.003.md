@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/7186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089212600)
+
 Davacı vekili dava dilekçesinde; davacı ile davalı arasında 01.01.2007 tarihli sözleşmeye dayalı ticari ilişki bulunduğunu, davalının davacıyı sebepsiz zarara uğratmaya başlamasının üzerine davacının ihtarname ile sözleşmeyi tek taraflı olarak feshettiğini, davalı firmada bulunan tüm teminat senetlerinin iadesini ve müvekkiline ait taşınmazlar üzerindeki ipoteklerin fekkinin talep edildiğini, ihtarnamenin tebliğinden sonra müvekkili aleyhine icra takipleri yapıldığını, icra takiplerinin müvekkili tarafından ödenen müşteri senetlerine dayanılarak yapıldığını, müvekkili firmaya zarar verme kastı taşıdıklarını, davalı firmanın haksız olarak ihtiyati haciz kararı aldığını, ihtiyati hacze konu olan senetlerin daha önce cari hesaba karşılık müvekkili tarafından davalıya verilen ve bedellerinin de ödenen senetler olduğunu, davalı firmanın sözleşmeye dayalı olarak müvekkiline ait bir kısmı sonradan satılmış olan taşınmazlara ipotekler koyduğunu, fesih ihtarı ile birlikte ipoteklerin kaldırılmasının istenmesine rağmen kaldırılmadığını, teminat senedinin iade edilmediğini ileri sürerek davacının davalı şirkete Antalya 7.
 
 …
@@ -44,6 +46,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, tarafların temyiz istemlerinin red
 
 ## Yargıtay 3. HD 2024/4139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111492300)
+
 Davacı vekili; davalının alacaklı olduğu Bakırköy 11. İcra Müdürlüğünün 2018/5754 esas sayılı dosyası üzerinden müvekkili banka adına 2004 sayılı İcra ve İflas Kanunu'nun (2004 sayılı Kanun) 89/1 ve 89/2 maddeleri uyarınca haciz ihbarnameleri gönderildikten sonra, söz konusu ihbarnamelere herhangi bir itiraz yapılmamış gibi aynı Kanun'un 89/3 maddesi uyarınca ihbarnamesinin gönderildiğini, oysaki müvekkilinin her üç ihbarnameye de KEP üzerinden itiraz ettiğini, itirazın süresinde ve usulüne uygun olduğunu ileri sürerek; bu nedenlerle söz konusu ihbarnameler kapsamında müvekkili bankanın borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Yukarıda yer verilen YHGK ilamında da açıklandığı üzere, 2004 sayılı K
 İlk Derece Mahkemesi kararının hüküm fıkrasının (4) numaralı bendinin çıkartılarak yerine "4-Davacı vekili için AAÜT'ne göre belirlenen 18.566,49 TL nispi vekalet ücretinin davalıdan tahsiline" yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017847300)
 
 Davacı vekili; davalı ...........,.ye yönelik açtığı asıl davada, müvkkilinin davalı ile A9-43 numaralı daire için 30.09.2016 tarihinde ve A8-43 numaralı daire için 30.09.2016 tarihinde düzenleme şeklinde satış vaadi sözleşmeleri imzaladıklarını, sözleşmeye konu dairelerin 1+1 daire niteliğinde olduğunu, eşi, kendisi ve çocuklarının kullanımı amacıyla satın aldığını, aynı kapsamda Halk Bankası A.Ş. ile de ön ödemeli konut finansman sistemi kredi sözleşmesi imzlaadıklarını ve dava tarihine kadar 129.627,48 TL ödeme yaptığını, sözleşme belirlenen tarihte konutun tesliminin yapılmadığını, inşaatın atıl vaziyette olduğunu ileri sürerek; sözleşmelerden dönüldüğünün ve senetler bakımından borçlu olmadığının tespiti ve senetlerin iadesini istemiştir.
 
@@ -76,6 +82,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2023/5686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963210500)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda asıl ve birleşen davaların reddine karar verilmiştir.
 
 …
@@ -91,6 +99,8 @@ Asıl dosyada davacı vekilinin temyiz itirazlarının kabulü ile mahkeme karar
 …
 
 ## Yargıtay 11. HD 2023/3172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110997700)
 
 Davacı vekili dava dilekçesinde; müvekkil davacı şirket yetkilisi ...'ın Ahlat Cumhuriyet Başsavcılığı'nın 2015/268 soruşturma sayılı dosyasında şikayet konusu ettiği üzere davalı ..., müvekkilin iradesi dışında aralarında herhangi bir ticari faaliyet veya alacak sebebi olmaksızın 6 adet çeki müvekkilinden aldığını, ceza soruşturması devam eden çekler, davalının müvekkiline tehdit ve şantaj ederek müvekkilin iradesi dışında aldığını, davalı ...'in aldığı çeklere karşılık olası bir dava durumunda alacağı sağlama almak için 22.01.2015 tarihli protokol imzalandığını, protokol ve çeklerin birbiri ile bağlantılı olduğunu, protokol incelendiğinde, taraflar arasında ticari bir faaliyetten bahsedildiğini, taraflar arasında alacak durumunu gerektirir herhangi bir ilişkinin olmadığının ortaya çıkacağını ileri sürerek çeklere karşılık müvekkil şirketin davalıya herhangi bir borcunun olmadığının tespitini, davalının müvekkili zor durumda bırakmak için birçok yönlü müvekkili borç altına alma girişimi de davalının açıkça kötü niyetli olduğunu gösterdiğinden %20'den aşağı olmamak üzere tazminata hükmedilmesini talep etmiş, 01.07.2016 havale tarihli dilekçesi ile 30.06.2015 tarihli çek bedelinin
 dava açıldıktan sonra bankaya ibraz edilip tahsil olması nedeniyle çek miktarı olan 100.000,00 TL'lik kısım için davanın istirdat davası olarak sürüdürülmesini talep etmiştir.
@@ -112,6 +122,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980120200)
+
 Davacı; davalılardan ...Gayrimenkul Yatırım Ortaklığı A.Ş. ile 09.02.2017 tarihli gayrimenkul satış sözleşmesini imzaladığını, dairenin satım bedelinin 335.000 TL olarak belirlendiğini, sözleşmede kararlaştırılan teslim tarihi dolduğu halde projede halen kaba inşaatın bitirilemediğini ve inşaatın keyfi olarak durdurulduğunu, sözleşmenin ifasının imkansız hale geldiğini, sözleşme imzalanırken davalı inşaat firmasına 100.500 TL, diğer davalı bankadan ise geri ödemeli 234.500 TL kredi kullanıp 68.005 TL ödeme yaptığını, davalı bankaya bakiye 166.495 TL ödemesi kaldığını, kullanılan kredinin bağlı kredi niteliğinde olduğunu, zamanında teslim edilmeyen konut sebebiyle satış sözleşmesinden cayma hakkını kullandığını ileri sürerek; gayrimenkul satış vaadi sözleşmesinin ve bunun finansmanı için imzalanan kredi sözleşmenin temerrüt nedeni ile iptaline, 166.495 TL yönünden davalı bankaya borçlu olmadığının tespitine, davalılara ödenen toplam 168.505 TL'nin ödeme tarihleri esas alınarak denkleştirici adalet kuralları gereğince uyarlanıp ortaya çıkacak bedelin dava tarihinden itibaren avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiş;
 06.01.2020 tarihli dilekçesi ile dava değerini 240.347,61 TL'ye artırmıştır.
 
@@ -129,6 +141,8 @@ Bundan ayrı, davalı bankanın; kabul edilen menfi tespit istemine konu miktar 
 
 ## Yargıtay 3. HD 2015/15706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144698700)
+
 Davacı vekili dava dilekçesinde; müvekiline ait .......... ilçesi .......
 
 …
@@ -143,6 +157,8 @@ Ancak; davacı kaçak tutanağı üzerine tahakkuk ettirilen 44.237,20TL'den dol
 
 ## Yargıtay 6. HD 2014/9948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97204000)
+
 Öte yandan; Birleşen Dava Davacısı Z.. K.., Birleşen Dava Davalısı (Kiraya Veren) tarafından yapılan ve menfi tespit davasına konu icra takibinde kendisine ait aracın haczedilerek icra yolu ile satıldığını belirterek, icra dairesi tarafından belirlenen aracın değeri ile satış değeri arasındaki farkın tazminat olarak ödenmesini talep etmiş ise de; mahkemece birleşen dava davacısının söz konusu takip nedeniyle açtığı menfi tespit istemi kısmen de olsa reddediliğinden, davalının ödenmeyen alacağını haciz yolu ile tahsilini talep etmekte hakkı bulunması nedeniyle birleşen dava davacısı Z.. K..'ın tazminat talebinin reddine karar verilmesi gerekirken, kabulüne karar verilmesi de isabetli olmadığı gibi, aynı davada istirdatı gereken miktara yönelik olarak da, mahkemece yapılan hesaplamada istirdatı gereken miktar belirlenirken davacı Z..
 K..'dan tahsil edilen miktardan, borçlu olduğu tespit edilen miktara, icra dosya borcu da ilave edilerek (tahsil harcı, icra Vekalet ücreti, haciz gideri, satış masrafı, ilan gideri vs) buna göre haksız alınan miktar varsa bu miktar üzerinden istirdatına karar verilmesi gerekirken, sadece kabul edilen borç üzerine faiz, vekalet ücreti ve tahsil harcı ilave edilerek hesaplama yapılması da isabetli değildir.
 
@@ -151,6 +167,8 @@ K..'dan tahsil edilen miktardan, borçlu olduğu tespit edilen miktara, icra dos
 SONUÇ:Yukarıda 2.bentte açıklanan nedenlerle karşı davacı-birleşen dava davalısının, karşı dava ve birleşen davaya yönelik temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca karşı dava ve birleşen davaya ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/5065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103090200)
 
 Davacı, davalılardan M.. Ö..’e vekaleten diğer davalıya karşı, Ankara 18. Asliye Ticaret Mahkemesinin 2011/445 esas sayılı dosyası üzerinden menfi tespit davası açıp takip ettiğini, ne var ki davalılar arasında 16.3.2012 tarihinde sulh sözleşmesi imzalandığını, mahkemece talep üzerine davanın feragat nedeniyle reddine karar verildiğini, bu durumda Avukatlık Kanununun 165. maddesi gereğince her iki davalının da kendisine karşı gerek akdi, gerekse karşı taraf vekalet ücretinden sorumlu olduklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 33.446,50 TL vekalet ücretinin faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -166,6 +184,8 @@ SONUÇ : 1. bent gereğince, davalı M.. Ö..’in tüm temyiz itirazlarının r
 
 ## Yargıtay 23. HD 2014/2077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112595100)
+
 Mahkemece, iddia, savunma, dosya kapsamı ve benimsenen bilirkişi raporuna göre; davacının üyesi olduğu kooperatifin 26.06.2011 tarihli genel kurul toplantısına davet edilmediğinden davanın süresinde açılmış sayılacağı, genel kurulda alınan kararların Yasa, anasözleşme ve iyiniyet kurallarına aykırı olmadığı, davacının genel kurula katılmamasının oy nisabında etkili olmayacağı, davacının 23.544,35 TL gecikmiş faiz borcu olduğu, ihtarnamelerde istenilen miktarda borcu olmadığı gerekçesiyle, asıl davada genel kurul kararının iptali isteminin reddine, menfi tespit isteminin kabulüne, davacının 23.544,35 TL Gecikme faizi borcu bulunduğunun, ihtarnamede belirtilen 50.596,25 TL gecikme faizi borcunun gerçeği yansıtmadığının tespitine, birleşen davada ise, genel kurul kararının davacının katıldığı 23.04.2004 tarihli genel kurulda bildirdiği adrese tebliğ edilmediğinden usulsüz tebliğ nedeniyle bu davanın süresinde açılmış sayılacağı, ihraç kararına dayanak olarak davacıya gönderilen ihtarnamelerde davacının gecikme faizi borcu 23.544.35 TL olduğu halde 50.596.90 TL olarak daha yüksek borç gösterilmiş olduğu gibi, ikinci ihtarnamede ödeme süresi olarak bir ay yerine 30 gün verildiğinden
 ihtarnamelerin geçersiz olduğu ve geçersiz ihtarlara dayalı ihraç kararının iptali gerektiği belirtilerek, birleşen davanın kabulüne karar verilmiştir.
 
@@ -178,6 +198,8 @@ Mahkemece, davacının davalı kooperatife 23.544,35 TL gecikme faiz borcu bulun
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen davada davalı kooperatif vekilinin birleşen davaya yönelik tüm, asıl davaya yönelik diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/6904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495337200)
 
 Davacı vekili, müvekkili lehine davalı bankanın çek iştira hesabı açtığını ve bu hesaptan ... tarafından keşide edilen çek karşılığında müvekkiline 64.000 ...
 
@@ -192,6 +214,8 @@ Davalı banka vekili, 30.11.1998 tarihli belgenin "çek" ibaresini taşımadığ
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz eden taraflar davacı ve davalı banka vekillerinin temyiz itirazlarının kabulü ile kararın temyiz eden taraflar yararına; (...) numaralı bentte açıklanan nedenle de davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/3767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490613000)
 
 Davacı vekili, davalı tarafça müvekkili aleyhine, ....06.2004 tarihli borç senedine istinaden ... takibi yapılmış ise de, senetlerdeki imzanın davacıya ait olmadığını, davalı tarafın bu hususu bilerek kötüniyetle ... takibi yaptığını, müvekkilinin davalıya borcu olmadığını ileri sürerek, davacının davalıya borcunun olmadığının tespiti ile kötüniyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 

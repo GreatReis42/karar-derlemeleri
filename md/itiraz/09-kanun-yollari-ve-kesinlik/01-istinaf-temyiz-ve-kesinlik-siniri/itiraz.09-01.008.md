@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202409100)
+
 ÖNCEKİ KARARLAR:İlk derece mahkemesinin 10/09/2020 tarihli, 2019/371 esas, 2020/441 karar sayılı kararı ile; ''TTK'nın 3. maddesinde sayılan haller nazarında dava mutlak nitelikte ticari davalardan olmadığı gibi davacının tacir sıfatı bulunmamaktadır. Taraflar arasında imza edilen 09/12/2010 tarihli temlik sözleşmesine konu edilen alacağın borçlusu durumundaki tasfiye halindeki ... A.Ş. ise bu davada taraf olmadığı gibi, uyuşmazlık konusu alacak da doğrudan doğruya davalının ticari işletmesiyle ilgili değildir. Dolayısıyla yargılamanın Asliye Ticaret Mahkemesi nezdinde icra edilmesini gerektiren bir durum olmadığı gibi (emsal için bknz. Yargıtay 11. H.D 2017/1069 E. 2018/5194 K. Sayılı ilamı, İstanbul BAM 16. H.D 2018/2997 E. 2018/2194 K. Sayılı ilamı, İstanbul BAM 16. H.D 16.03.2020 tarih 2017/4320 E. 2020/684 K.
 Sayılı ilamı) görev hususu kamu düzeninden ve dava şartı olduğundan taraflarca ileri sürülmese bile resen takdir edileceğinden uyuşmazlığı çözmekte genel yetkili mahkeme olan Asliye Hukuk Mahkemelerinin görevli olduğu anlaşılmakla mahkememizin görevsizliği nedeniyle davanın usulden reddine'' karar verildiği, kararın taraf vekilleri tarafından istinaf edilmesi üzerine Dairemizin 11/02/2021 tarihli, 2021/133 esas, 2021/123 karar sayılı ilamı ile; ''Davaya konu temlik sözleşmesinde temlike konu edilen alacağın ... Kurumundan olan alacak olması, ... şirketi olması sebebiyle takibe konu alacak 6102 Sayılı TTK'nın 4/1-f maddesi kapsamında kalması nedeniyle mutlak ticari dava niteliğinde olduğundan uyuşmazlığın TTK 4/1-f ve 5/1 maddesine göre, İstanbul 10. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiğinden, davalı vekilinin istinaf talebinin kabulü ile, İstanbul 10. Asliye Ticaret Mahkemesi'nin 10/09/2020 tarih ve 2019/371 esas ve 2020/441 karar sayılı kararının 6100 sayılı HMK'nın 353/1-a/3 maddesi gereğince kaldırılmasına'' kesin olarak karar verilmesi nedeni ile dosya ilk derece mahkemesine gönderilmiştir.
 Her ne kadar dosya kapsamında davacının tacir olmadığı ve temlik sözleşmesine konu yaptığı alacağın borçlusu durumundaki ... A.Ş'nin işbu davada taraf olmadığı gibi uyuşmazlık taraflar arasındaki temlik sözleşmesinde davalının üzerine düşen edimlerini yerine getirmediği iddiasından kaynaklanmakla çözümünde 6098 sayılı TBK'nın 183. vd. maddeleri hükümlerinin uygulanacağı, böylece dava konusu uyuşmazlık mutlak yahut nispi ticari dava niteliği taşımadığından Asliye Hukuk Mahkemesinin görevli olduğu anlaşılmakla ise de Dairemizin önceki kararı kapsamında görevli mahkemeye yönelik tespitinin kesin karar ile bağlayıcı hâle geldiği tespit edilmiştir.
@@ -31,6 +33,8 @@ Her ne kadar dosya kapsamında davacının tacir olmadığı ve temlik sözleşm
 İstanbul 10. Asliye Ticaret Mahkemesinin 03/10/2025 tarih, 2021/180 E., 2025/746 K. Sayılı kararının HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206433600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalı ... ile birlikte tasfiye halindeki ... A.Ş.’ye ortak olduğunu, her ne kadar şirkette ortak olarak müvekkili ... görünse de, müvekkilinin şirketteki tüm işlerini ve diğer ortaklarla olan tüm ilişkilerini, temsilcisi ve aynı zamanda eşi olan ... vasıtasıyla yürüttüğünü, ...
 
@@ -49,6 +53,8 @@ A.Ş.'nin fesih için açılan davada ortağın şirkete verdiği borç kapsamı
 
 ## İstanbul BAM 17. HD 2026/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204040000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ...Köprüsü ve ...Otoyolunun işletme hakkı sahibi olduğunu, davalının ise bu köprü ve otoyollarını kullanan şirket olduğunu, davalının 21/12/2016 tarihi ile 18/08/2018 tarihleri arasında 92 kez geçiş ücreti ödemeksizin köprü ve otoyollarından ihlalli geçiş yaptığını, bedeli ödenmeden yapılan geçiş ücretlerinin 15 günlük sürede de ödenmediği için davalı hakkında icra takibi başlatıldığını, ödeme emri davalıya 02/10/2018 tarihinde tebliğ edildiğini, davalının ödeme emrine haksız ve kötü niyetli olarak itiraz ettiğini, bunun sonucunda takibin durduğunu ve müvekkili şirketin mağduriyetine sebep olunduğunu belirterek davanın kabulü ile takibe yapılan itirazın iptaline, davalının %20'den az olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -64,6 +70,8 @@ Dosya kapsamından davacı şirketin 18.193,10 TL geçiş ücreti ve ceza tutar�
 
 ## İstanbul BAM 15. HD 2026/471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203510800)
+
 Davacı vekilinin dava dilekçesine özetle; davacı ile davalı arasında; farklı tarihlerde sözleşme düzenlendiğini, davacının sözleşmede belirtilen üç ayrı fuarda stant kurulumunu yaptığını, bu stantlarla ilgili olarak; ... fuarı için 19.7.2023 tarih ... numaralı 96.000,00 TL. bedelli faturayı, ... İSTANBUL fuarı için 14.9.2023 tarih ... numaralı 120.000,00 TL. bedelli faturayı, ... fuarında için 12.10.2023 tarih ... numaralı 5.000 EURO bedelli 146.822,00 TL karşılığı olan faturayı düzenlediğini, davalı borçlu ..., ... İSTANBUL ve Almanya’da ... fuarlarına da katıldığını, davalı, 13.6.2023 tarihinde ... fuar için, kararlaştırılan 5.000 EURO bedelden 2500 EURO ödeme yaptığını, davalı, ... ve ...
 
 …
@@ -78,6 +86,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## Tekirdağ BAM 4. HD 2026/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205343900)
+
 Mahkemece davanın reddine karar verilmiş; karara davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -85,6 +95,8 @@ Mahkemece davanın reddine karar verilmiş; karara davacı vekili tarafından is
 HMK'nin ek 1 maddesi 2 inci fıkrasında değişiklik yapan 7531 sayılı yasa ile aynı maddeye eklenen üçüncü fıkrayı yürürlükten kaldıran 7550 sayılı yasanın yürürlük tarihi inceleme konusu ilk derece mahkemesi kararından önce olduğundan, uygulanması gerekli istinaf kesinlik sınırı dava tarihi (19/03/2025) itibarıyla geçerli istinaf kesinlik sınırı 40.000,00 TL'dir. Hâl böyle olunca inceleme konusu ilk derece mahkemesi kararı verildiği tarih itibarıyla davacının istinafına konu uyuşmazlık miktarı -.... İcra Dairesi'nin .../.... Esas sayılı dosyasına konu edilen alacak tutarı olan 38.750 TL - dava tarihi olan 2025 yılı istinaf kesinlik sınırı olan 40.000,00 TL'nin altında kaldığından kesindir.
 
 ## İstanbul BAM 17. HD 2026/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204359200)
 
 Davalı vekili cevap dilekçesinde; müvekkilinin 08.06.2015 tarihli konaklama sözleşmesinden doğan borcunun tamamını ödediğini, bu kapsamda davacıya herhangi bir borcunun bulunmadığını, 14.08.2015 tarihli, 105.000,00 TL tutarlı faturanın konaklama ile birlikte sözleşmeye dahil olmayan ekstra harcamalara ilişkin olduğu iddia edilmiş ise de, sözleşme kapsamında bulunmayan ekstra harcamaların neler olduğuna ve hangi ekstra harcamaların faturalandırıldığına dair herhangi bir açıklama yapılmadığını, bu husus destekleyecek bir belgenin de sunulmadığını, kabul anlamına gelmemek kaydıyla likit bir alacaktan bahsedilemeyeceğinden icra inkar tazminatı talebinin yerinde olmadığını belirterek davanın reddine ve davacı aleyhine %20'den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini savunmuştur.
 
@@ -107,6 +119,8 @@ Bunun dışında icra inkar tazminatının neden kabul edildiğine yönelik kara
 
 ## İstanbul BAM 43. HD 2026/441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198689600)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati tedbir/haciz talebi hakkında yapılan inceleme ve değerlendirme sonunda, "Yapılan değerlendirmede, davacı tarafından davalıya, ... plaka sayılı ikinci el aracın devri için 1.345.000,00 TL gönderdiğinin sabit olduğu, davalı vekili tarafından uyuşmazlığa konu olayın reddedilmediği ancak aracın teslim edildiği ancak tamamlayıcı merasim niteliğindeki noter devrinin yapılmadığının beyan edildiği, motorlu araçların devrinin noterlik vasıtasıyla yapılmasının satışın asli unsuru olduğu gibi aracın davacıya teslim edildiğini gösterir bir delilin de sunulmadığı, davalı borçlu tarafından itiraz konusu yapılan diğer hususların İİK m.265 hükmünde belirtilen itiraz nedenlerinin hiç birisine uygun bulunmadığından, itirazın reddine karar verilmiş ayrıca davacı alacaklı tarafın teminatın iadesi koşullarının da bulunmadığı anlaşılmakla istemin reddine...," karar verilmiştir.
 
 …
@@ -123,6 +137,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçelerinde belirti
 
 ## İstanbul BAM 16. HD 2026/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198167200)
+
 6098 sayılı Türk Borçlar Kanunu'nun 574.maddesinde "Ardiyeci, kararlaştırılmış veya alışılmış olan ardiye ücretini ve saklamadan doğmayan bakım, taşıma ve gümrük gibi bütün giderlerini isteyebilir." hükmünün yer aldığı, davacı tarafın fesih tarihinden evvel yeni tarifeyi davalı tarafa bildirdiği, davalı yanın yeni tarifeyi kabul etmemesi halinde tahliyenin söz konusu olacağının hatırlatıldığı, akdedilen sözleşmede sürenin kesin olarak kararlaştırıldığı, tarifenin sözleşme süresince geçerli olduğu, taraflar arasındaki sözleşmenin 30/10/... tarihinde kendiliğinden sona erdiği, davacının alışılmış ücreti talep hakkının bulunduğu, bu itibarla bilirkişi kök ve ek raporları ile de talep edilen bedelin fahiş olmadığının belirlendiği görüldüğünden asıl ve birleşen davaların ayrı ayrı talep konuları yönünden kabulüne, icra inkar tazminatı talepleri bulunması ve alacağın yargılama ile belirlenmesi sebebiyle bu istemin reddine karar vermek gerekmiş ve takdire bağlı aşağıdaki şekilde hüküm kurulmuştur.
 
 …
@@ -130,6 +146,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçelerinde belirti
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince asıl ve birleşen davalarda davalı vekilinin yerinde görülmeyen istinaf istemlerinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198898100)
 
 Mahkemece; davalı defterlerinde davalının davacıya 95.443,00 TL borçlu olduğu, davalının defterinin kendi aleyhine delil niteliğinde olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
 
@@ -139,6 +157,8 @@ Mahkemece; davalı defterlerinde davalının davacıya 95.443,00 TL borçlu oldu
 İstinaf kanun yoluna başvuru olanağı bulunmayan kesin nitelikteki kararlara ilişkin olarak HMK'nun 346/1 maddesi uyarınca mahkemesince bir karar verilebileceği gibi Bölge Adliye Mahkemeleri tarafından da istinaf isteminin reddine karar verilebileceği de belirtilmiştir.Bu açıklamalar ve yasal düzenlemelere göre, somut olayda davacının 131.184,50 TL alacağın tahsili için davalı aleyhine takip başlattığı, mahkemece davanın kısmen kabulü ile 95.443,00 TL asıl alacak yönünden takibe itirazın iptaline, 35.741,50 TL yönünden davanın reddine karar verildiği anlaşılmaktadır. Dava tarihi itibariyle kesinlik sınırının 40.000,00 TL olduğu nazara alındığında, davada reddedilen tutar kesinlik sınırının altında kalmaktadır. Bu nedenle ortada istinafı kabil bir karar bulunmadığı ve davacının istinaf hakkının olmadığı anlaşılmakla karara yönelik istinaf başvurusunun HMK'nun 341. ve 352/1-c maddeleri uyarınca usulden reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 22. HD 2026/419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204396500)
 
 Davacı vekili dava dilekçesinde özetle; tarafların Netsis adlı program ile server kurulumu, Microsoft ve Office kurulumları ve bilgisayar güvenliğinin sağlanması için sözlü olarak anlaştığını, taraflar arasında 03/01/2018 tarihinde sistem montajı ve ürün garanti sözleşmesi imzalandığını, müvekkilinin davalının teklif formunda yer alan ürünleri satın aldığını, ancak sözleşmenin akdedilmesinden kısa bir süre sonra, güvenlik kameralarının arızalandığını, yangın alarm sisteminin bozularak yangın tehlikesi olmamasına rağmen sık sık alarm vermeye başladığını, müvekkilinin birçok kez davalıdan bu ayıpları bildirerek giderilmesini talep etse de herhangi bir sonuç alamadığını, yangın sistemindeki sorunun giderilememesi üzerine ...
 
@@ -158,6 +178,8 @@ yapılmış olmasına, davalı tarafında fatura alacağının tahsili için ba�
 
 ## İzmir BAM 17. HD 2026/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206119200)
+
 Mahkememizin 2016/164 Esas, 2018/335 karar sayılı dosyasında, davacı .... A.Ş. tarafından, davalı hasar sorumlusu olan taşıyıcı....’e karşı, dava dışı sigortalısı olan .....Şti.’ye yapmış olduğu ödemeyi, halefiyet hükümlerine ve/veya alacağın temliki hükümlerine göre nakliyat sigorta poliçesine dayalı olarak rücuen tahsili için başlatılan takibe vaki itirazın iptali davası açtığı, yapılan yargılama neticesinde davanın reddine karar verildiği, kararın davacı .... A.Ş. tarafından istinaf edildiği, İzmir Bölge Adliye Mahkemesi 17.
 HD’nin 2018/1750 esas, 2021/297 karar sayılı 25.02.2021 tarihli kesin kararı ile istinaf isteği kabul edilerek “Davalı iddiasındaki proforma faturasındaki nakliyenin alıcıya ait olduğu hususundaki nota dayanılarak nakliye sırasında doğan hasarı kapsadığına dair bir yorum ile sonuca gidilmesinin zorlama bir yorum olduğu, genel uygulamaya göre nakliyenin alıcıya ait olması nedeni ile nakliye bedelinin alıcıya ait olduğu anlamını taşıdığı, kaldı ki dayanak gösterilen proforma faturanın bir teklif niteliğinde olduğu, davalının iddialarını ispata yeterli olmadığı gibi bu şartlarla sözleşmenin kurulduğunu kabul ve zorlama ve delilsiz bir yorum olacağı, öte yandan davalının iddiaları arasında yer alan kaza anında sözleşmenin yürürlükte olup olmadığı hususunun iş bu davanın tarafları ve olaydaki gelişmelere uygun bir iddia olmadığı, keza bu tür iddiaların sigortadan bu sözleşme gereğince tazminat talep eden sigorta ettiren veya sigortaya konu hukuki ilişki kaynaklı zarar görenin sigortadan talepleri halinde ve/veya sigortanın gerekmediği ahde ödeme yapması üzerine lehine ödeme yapılana karşı açılan rücu davalarında ileri sürülebilecek iddia ve savunmalar niteliğinde olduğu, somut olayda
 sigorta şirketinin rizikoyu kabul edip ödemede bulunduğu, sigortalananın da sigorta ilişkisinin tarafı olduğu, sigorta şirketinin kendi adına yapılan ödemeye muvafakat ederek sözleşmeye icazet verdiği, davalı cevaplarında zarar miktarına da karşı çıkmadığına göre takipteki asıl alacak yönüyle yukarıdaki gerekçe ile istinaf başvurusunun HMK 353/1-b-2 maddesi uyarınca kabulüne, davacı tarafça takipten önce borçlunun temerrüde düşürüldüğüne ilişkin bilgi belge sunulmadığından faiz talebinin reddine karar verilerek, asıl alacak yönünden itirazın iptaline kesin olarak karar verildiği görülmüştür.
@@ -167,6 +189,8 @@ sigorta şirketinin rizikoyu kabul edip ödemede bulunduğu, sigortalananın da 
 İzmir 4. Asliye Ticaret Mahkemesinin 24/05/2022 tarih, 2022/171 Esas ve 2022/488 Karar sayılı kararına karşı davacının istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2026/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197068700)
 
 Davalı vekilinin davaya karşı cevap dilekçesinde özetle; Davacı ile müvekkil Üniversite arasında 20.10.2017 tarihinde “Danışma ve Yönlendirme Sözleşmesi" imzaladığı, sözleşme gereğince; davacı, müvekkil üniversitenin belirtilen kampüslerinde danışma ve yönlendirme personel hizmeti sunulmasında ve sözleşme süresinin 01.11.2017/ 31.10.2018 tarihleri arasında geçerli olacağı konusunda mutabık kaldıkları, sözleşmenin 15.1 maddesi : “ sözleşmenin herhangi bir hükmün geçersizliği sözleşmenin hükmünü geçersiz kılmaz..” şeklinde hüküm bulunduğu,15.2 Maddesi : “ Sözleşmenin hiçbir maddesi yasalara ve ahlaka aykırı olarak yorumlanamaz. ”15.4 Maddesi : “danışma hizmeti süresince ve sözleşmenin bitiminden itibaren bir yıl süre ile her hangi bir ... personelini, her hangi bir sıfat (güvenlik görevlisi, Soför, müstahdem vb. altında kendi bünyesinde işe almayacağını" ve 15.5 maddesinde :"...sözleşmenin her hangi bir nedenle feshi veya sürenin bitimini müteakip aynı hizmeti ifa edecek bir başka kuruluşa işi vermesi halinde, ayni işverinde veya görevde çulışmış her hangi bir ... personelinin ...
 
@@ -181,6 +205,8 @@ Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk b
 
 ## Diyarbakır BAM 11. HD 2026/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200386100)
+
 İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş, hükme karşı davalılar vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -188,6 +214,8 @@ Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk b
 Somut olayda, davalı vekilinin istinaf harçlarına yönelik adli yardım talebinin reddine dair Dairemiz ara kararına yönelik itirazın itiraz merci tarafından kesin olarak reddedilmesi nedeniyle, Mahkemece 6100 sayılı HMK’nın 344. maddesinde gösterilen prosedürün uygulanması suretiyle, istinaf harçlarının davalılar tarafından yatırılması gerektiği gözetilerek, mahkemece hüküm altına alınan harç miktarının (490.450,16 TL) dörtte biri oranında 122.612,54 TL karar ve ilâm harcı ile 2.002,00 TL istinaf kanun yoluna başvuru harcının davalı . ... Ltd. Şti.'den, (255.552,64 TL) dörtte biri oranında 63.888,16 TL karar ve ilâm harcı ile 2.002,00 TL istinaf kanun yoluna başvuru harcının davalı ........ San. Tic. Ltd. Şti'den ikmali için hükmü istinaf eden davalı vekiline muhtıra çıkarılması, sonucuna göre gerektiğinde aynı madde hükmü uyarınca mahkemece bir karar verilmesi, istinaf karar harcının tamamlanması halinde ise istinaf incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için dosyanın İlk Derece Mahkemesine geri çevrilmesine karar verilerek aşağıdaki gibi hüküm kurulmuştur.
 
 ## İstanbul BAM 53. HD 2026/384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198703700)
 
 Takip öncesi temerrüt faizi talep edilebilmesi için borçlunun alacak miktarını gösterir ve ödeme talebini içerir bir ihtarla temerrüde düşürülmesi (TBK'nın 117/1) ya da borcun ödeneceği günün tarafların anlaşmasıyla kesin olarak belirlenmesi (TBK'nın 117/2) gerekir. Somut olayda, icra takibinden önce alacak miktarı gösterilmek ve ödenmesi talep edilmek suretiyle borçlu temerrüde düşürülmediğinden ve kararlaştırılmış kesin vade bulunmadığından temerrüt, icra takip tarihi ile oluşmuştur. Bu durumda, takip öncesine ait işlemiş faiz alacağına ilişkin itirazın iptali talebinin reddine yönelik mahkeme kararı doğru olup, davacı vekilinini istinaf talebi yerinde görülmemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779106000)
+
 …
 
 : Dava;davacı- alacaklı banka tarafından , davalı- asıl borçlu şirket ile ... AŞ arasında imzalanan genel kredi sözleşmesine diğer davalı- borçluların müteselsil kefil olduğu kefalet sözleşmeleri uyarınca teminat mektubu kredi hesabı bakiye alacağından kaynaklanan ''7.516,80-TL asıl alacak+ 34.599,82-TL işlemiş faiz+1.889,99-TL BSMV olmak üzere 44.001,61-TL nakit alacak ile 3.070-TL gayri nakit alacağın deposu istemiyle 26.07.2012 tarihinde başlatılan İstanbul ... İcra Dairesi'nin ... Esas sayılı ilamsız takibe karşı davalı- borçluların ödeme emrine vaki itirazının iptali istemine ilişkindir. Davalı asıl borçlu şirket tarafından imzalanan 09.07.1997 tarihli genel kredi sözleşmesi ile 05.08.1997 kredi ek sözleşmesi kapsamında davalı şirketin davacı nezdinde teminat mektubu kredisi hesabı bulunmaktadır. Diğer davalılar genel kredi sözleşmelerine ayrı ayrı müteselsil kefil sıfatıyla nakit , gayri nakit alacaklara 5.000-TL ve 5.500-TL olmak üzere toplam 10.500-TL'ye kadar müteselsil kefil olmuşlardır.
@@ -34,6 +36,8 @@ Davalı kefillerin kefalet limitleri 10.500-TL olup, kendi temerrütleri haricin
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalılar ... Ltd. Şti. ve ... vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785651700)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Taraflar arasındaki sözleşmenin 37. maddesinde düzenlenen münhasır delil sözleşmesi hükümleri uyarınca Davacı temlik eden bankanın kayıtları esas alınarak uyuşmazlık çözümüne gidilmiştir, kaldı ki davalılar herhangi bir delil sunmadıkları gibi davaya cevap da vermemişlerdir.
 
@@ -48,6 +52,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... vekilini
 
 ## Sakarya BAM 7. HD 2022/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747688200)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; kefilin asıl borçluya veya mirasçılarına ait olan ve asıl borçlunun ödeme güçsüzlüğünden doğmayan bütün def'ilerini alacaklıya karşı ileri sürme hakkına sahip olduğunu ve bunları ileri sürmek zorunda olduğunu, yanılma veya sözleşme yapma ehliyetsizliği ya da zaman aşımına uğramış bir borç sebebi ile borçlunun yükümlü olmadığı bir borca bilerek kefalet halinin bu hüküm dışında olduğunu, müteselsil kefil olan davalı ...'ın asıl borçlunun sahip olduğu, ödeme güçsüzlüğü hariç tüm def'i haklarına sahip olduğunu, bu nedenle İİK 45. maddesi uyarınca taşınmaz ipoteği ile teminat altına alınmış olan kefalet sözleşmesine dayanarak kefil veya asıl borçluya genel haciz yolu ile takip yapabilmek için öncelikle taşınmaz ipoteğine başvurulması gerektiğini, her ne kadar TBK'nın 586/1'e göre müteselsil kefile taşınmaz ipoteği olsa bile ifada gecikme ve ihtarın sonuçsuz kalması halinde başvurulabileceği belirtmiş olsa da İİK'nın alacak takibi konusunda özel-genel kanun hiyerarşisinde özel kanun sıfatına sahip olması sebebi ile uygulanacak kanun maddesinin İİK'nın 45. maddesi olduğunu, buna göre taşınmaz rehninin paraya çevrilmeden kefillere
 başvurulmasının mümkün olmadığını, davacı tarafın fahiş temerrüt faizlerini tartışmaya ve ortaklaşa bir zeminde anlaşmaya imkan vermeyecek şekilde müşterilere ve kefillere sunmasının yanlış olduğunu, kredi sözleşmesi bilgi ve bilgi formunun aynı gün taraflara verildiğini ve imzalatıldığını, içeriği hakkında okuyup anlamaları için süre verilmediğini, takip talebinde istenilen %32,5 temerrüt faizinin tam da bu şekilde kefile ve asıl borçluya dayatılmış bir oran olduğunu, faiz oranına ve borcun varlığını reddetmekle birlikte aksi kanaatte olunması halinde itiraz etmekte olduklarını, tüm bu nedenlerle; haksız ve yersiz davanın reddine, davacının asıl alacağın %20'sinden az olmamak üzere kötü niyet tazminatına hükmedilmesine, karar verilmesini talep etmiştir.
 
@@ -61,11 +67,15 @@ Eldeki davada davacı banka,dava dışı kişiyle bağıtlanan genel kredi sözl
 
 ## İstanbul BAM 14. HD 2022/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771161800)
+
 GEREĞİ DÜŞÜNÜLDÜ Davacı banka ile davalılar arasında Genel Kredi Sözleşmesi imzalandığı, sözleşme gereğince kullandırılan kredinin ödenmemesi üzerine İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasıyla icra takibi yapıldığı, borçluların takibe itiraz etmesi üzerine itirazın iptali istemi ile İstanbul 10. Asliye Ticaret Mahkemesine dava açıldığı, yapılan yargılama neticesinde davalılar yönünden davanın kısmen kabulüyle takibin 543.750,00 TL asıl alacak ve ferileri yönünden devamına, aşan istemin reddine karar verilmiştir. İlk derece mahkemesi kararını davacı vekili istinaf etmiştir.Dosya istinaf incelemesi için Dairemizde bulunduğu sırada davacı vekili Av.... 09.05.2022 tarihli dilekçesiyle, İstanbul ... İcra Müdürlüğü'nün ...
 Esas, sayılı dosyasına hitaben borçlular vekili Av. ... tarafından verilen itirazın geri çekilmesine ilişkin dilekçeyi de sunarak; tüm borçlular tarafından icra takibine yapılan itirazın geri alındığını, itirazın geri alınması sonucu davaya konu icra takibinin borçlar yönünden kesinleşmiş olması nedeniyle, konusuz kalan dava hakkında karar verilmesine yer olmadığına dair karar verilmesini talep ettiğini ve dava nedeniyle yargılama gideri, vekalet ücreti ve icra inkar tazminatı taleplerinin bulunmadığını beyan etmiştir. Davalılar vekili de 10.05.2022 tarihli dilekçesiyle, müvekkillerinin icra dosyasına sunulan itirazdan vazgeçmiş olduklarını, davacıdan herhangi bir yargılama gideri, vekalet ücreti talepleri olmadığını, davanın konusuz kaldığını beyan ederek, davacı vekilinin de müvekkillerden herhangi bir alacak talebi olmadığı beyanları doğrultusunda karar verilmesini istemiştir. Dava, İİK'nın 67. maddesi uyarınca itirazın iptali istemine ilişkin olup, ilk derece mahkemesi kararından sonra borçluların icra dosyasına yapmış oldukları itirazlarını geri aldıkları ve eldeki itirazın iptali davasının konusuz kaldığı anlaşılmıştır.
 Bu durumda, istinaf incelemesi sırasında davanın konusuz kalması nedeniyle, ilk derece mahkemesinin istinafa konu kararının kaldırılarak, konusu kalmayan davanın esası hakkında karar verilmesine yer olmadığına dair aşağıdaki hüküm verilmiştir.
 
 ## İzmir BAM 20. HD 2022/516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744966600)
 
 İlk derece mahkemesince; "...6100 sayılı HMK.nun 114/1-c maddesi delaletiyle 6100 sayılı HMK.nun 115/2 maddesi gereğince davanın dava şartı noksanlığı nedeniyle usulden reddine, mahkememizin görevsizliğine, 6100 sayılı HMK:nun 20/1 maddesi gereğince görevli ve yetkili mahkemenin Bodrum 1. Asliye Hukuk (Asliye Ticaret Mahkemesi sıfatıyla) mahkemesi olduğunun tespitine, Kararın istinaf edilmeksizin kesinleşmesi halinde; 6100 sayılı HMK.nun 21/1-c maddesi delaletiyle, 6100 sayılı HMK.nun 22/2 maddesi gereğince yargı yerinin belirlenmesi için dosyanın mahkememizce İzmir Bölge Adliye Mahkemesi 6.
 
@@ -83,6 +93,8 @@ Davacı (temlik alan) vekilinin Muğla Asliye Ticaret Mahkemesinin 11/01/2022 ta
 
 ## İstanbul BAM 12. HD 2022/471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742221900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı banka ile davalı şirket arasında 23/03/2015 tarihli genel kredi sözleşmesi akdedildiği,diğer davalının ise kredi sözleşme sini 287.500-TL limit ile kefil sıfatı ile imzaladığı, davacı ile borçlu şirket arasında tanzim edilen 11.02.2013 tarihli ticari kredi sözleşmesi kapsamında banka tarafından kredi hesabından kullandırılan 50.000-TL krediden yapılan tahsilatlar sonucu 8.992,69-TL kısım için kredi hesabının kat edildiği, 25.01.2016 tarihinde kat ihtarnamesi tanzim edilerek 27.01.2016 tarihinde tebliğ edildiği, temerrütün 01.02.2016 tarihinde oluştuğu, borcun kat tarihi itibarı ile 8.992,69-TL hesap edildiği, davalıların alacağın tamamından sorumlu olduğu gerekçesi ile İstanbul Anadolu ...
 
 …
@@ -97,6 +109,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ...'nın istinaf başvurusunun
 
 ## İstanbul BAM 43. HD 2022/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764354600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davamızın konusunun itirazın iptali olduğu açıktır. Davalı ...
 
 …
@@ -110,6 +124,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## Kayseri BAM 6. HD 2022/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730253600)
+
 Dava, ilamsız icra takibine yapılan itirazın iptali talebine ilişkindir.
 
 …
@@ -119,6 +135,8 @@ Ancak Davacının mahkemece kabul edilen 55.631,27 alacağın likit olduğunu bu
 Davacı vekili dava dilekçesinde icra inkar tazminatı talep ettiği, kabul edilen miktar yönünden kredi sözleşmesinden ve kredi kartından kaynaklanan alacaklar yerleşik Yargıtay kararları uyarınca likit kabul edildiğinden İİK'nun 67. maddesindeki %20'si oranında icra inkâr tazminatına hükmedilmesi gerekirken mahkemece icra inkar tazminatına hükm edilmemiş olması usul ve yasaya aykırı görülmüştür.Bu doğrultuda davacının istinaf talebinin kabulü gerekmekle birlikte bu husus yeniden yargılamayı gerektirmediğinden Kayseri 1.Asliye Ticaret Mahkemesinin 2020/422 Esas 2021/882 Karar sayılı ilamının kaldırılarak davacı banka yararına kabul edilen alacak miktarının yüzde yirmisi oranında icra inkar tazminatı hükm edilmek şeklinde yeniden hüküm kurmak gerekmiştir.HMK'nın 353/1-b-2 maddesi gereğince bu hususların düzeltilmesi suretiyle davacının istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının 6100 sayılı HMK 353/1-b.2 maddesi hükmü gereğince kaldırılarak bu yönden düzeltilmek suretiyle yeniden aşağıdaki şekilde hüküm kurulmasına karar verilmiştir.
 
 ## Kayseri BAM 6. HD 2022/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730016300)
 
 Davalı ... cevap dilekçesinde özetle; davacının iddia ve talepleri zamanaşımına uğradığından davanın zamanaşımından reddi gerektiğini, ayrıca adresinin Sivas olması nedeniyle Sivas Mahkemelerinin yetkili olduğunu, bu nedenle yetki itirazında bulunduklarını, ayrıca davacı banka ile yapılan kefalet sözleşmesinin kanunda yazılı şekil şartlarına uygun hazırlanmadığından geçersiz olduğunu, davaya konu somut olayda kendisi ve davacı banka arasında imzalanan sözleşmede yalnızca isim ve imzanın kendisine ait olduğunu yazılan tarih, sorumlu olunan miktar ve müteselsil ifadelerinin yer aldığı kısımların kendisi tarafından doldurulmadığını, bu sebeple yazı ve rakam hususunda inceleme yaptırılması gerektiğini bildirerek asılsız ve dayanaksız davanın reddine, takipte haksız ve kötüniyetli olan davacı hakkında %20'den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -140,6 +158,8 @@ Bilindiği üzere İİK'nun 67/1. maddesine göre "Bu davada borçlunun itirazı
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 14/12/2021 tarih ve 2019/392 E - 2021/1123 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734983700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 07/05/2014 tarihli genel kredi sözleşmesi kapsamında ... Ltd.
 

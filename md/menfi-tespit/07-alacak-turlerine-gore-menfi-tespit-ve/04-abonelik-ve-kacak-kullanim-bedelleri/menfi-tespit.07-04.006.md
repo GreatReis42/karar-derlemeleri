@@ -153,9 +153,13 @@ Davacı vekilinin istinaf isteminin KABULÜ ile; İzmir 4. Asliye Ticaret Mahkem
 
 ## Adana BAM 17. HD 2026/1094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208837000)
+
 Somut olayda ; talep edenin kaçak elektrik tespit tutanağı nedeni ile borçlu olmadığına yönelik menfi tespit istemiyle açılacak dava öncesinde elektrik enerjisinin kesilmemesine dair tedbir talep edildiği, dosya kapsamına göre geçici abonelik yolunda bir dava ve talebin bulunmadığı, dosya kapsamındaki belgelerden kaçak elektrik tespit tutanağının perakende satış sözleşmesiz elektrik kullanımı nedeniyle düzenlendiği, tedbir talep edenin talep tarihi itibari ile elektrik abonelik sözleşmesinin bulunduğuna dair beyan veya bilginin olmadığı anlaşıldığı, uyuşmazlığın yargılama yapılmasını gerektirdiği, bu nedenle talep edenin elektrik enerjisinin kesilmemesi istemine dair yaklaşık ispat koşulunun gerçekleşmediği anlaşıldığından tedbire itirazın kabulü yerine reddine karar verilmesi hukuka aykırı olup karşı yan vekilinin bu yöndeki istinaf itirazlarının kabulü gerekir.
 
 ## İstanbul BAM 3. HD 2026/816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202988800)
 
 Davacı vekili dava dilekçesinde özetle; ... hizmet/tüketim hesap numaralı abonelikle ilgili (eski dönemde ... hizmet/tüketim numaralı) kaçak elektrik kullanımından doğduğu iddia edilen alacak hakkında borçlu olmadıklarının tespiti ile yine bu kaçak elektrik kullanımından doğduğu iddia edilen alacakla ilgili gerçekleştirilen İstanbul Anadolu 10. İcra Müdürlüğü'nün ... E.
 
@@ -174,6 +178,8 @@ Maddesine göre zaten kaçak tüketim hesaplamalarında endüktif/reaktif tüket
 
 ## Adana BAM 17. HD 2026/631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200825400)
+
 Dava; kaçak elektrik kullanımı nedeniyle tahakkuk eden borçtan borçlu olunmadığının tespiti ile fazla ödenen bedelin istirdadı istemine ilişkindir.
 
 …
@@ -186,6 +192,8 @@ Mahkemece Davalı tarafın itirazları ve talepleri doğrultusunda 3 kişilik El
 EPTHY 45-1-(c) bendine göre Kaçak elektrik kullanım döneminin 31.08.2021-14.09.2021 tarihleri arasında olduğu, elektrik tüketim miktarının belirlenmesinde EPTHY'nin 44-(1) maddesi kapsamında ihtilafsız dönem günlük ortalama tüketimi baz alınarak kaçak elektrik tüketim miktarının 74.005,02 Kwh olarak hesaplandığı, dosya içerisinde daha önceden tutulmuş kaçak tutanağı bulunmadığı anlaşıldığından kaçak katsayısının 1,5 alındığı, yapılan hesaplamalarda bu tesisatın 107.310,79 TL \*KDV (19.315,94 TL) -126.626,73 TL borçlu olacağı, sonuç olarak; Menfi Tespit Davası nedeniyle davacının, davalı şirketin talep etmiş olduğu, 753.847,02 TL'nin 126.626,73 TL'sinden borçlu, 627.220,29 TL'sinden borçlu olmayacağı..." yönünde görüş bildirildiği anlaşılmıştır.
 
 ## İstanbul BAM 3. HD 2026/544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196620200)
 
 Davanın KABULÜ ile; davalı tarafından, davacı aleyhine tanzim olunan ........ sayılı kaçak tespit tutanağı nedeniyle tahakkuk edilen 22/11/2021 son ödeme tarihli 108.995,35 TL tutarlı fatura ile 22/11/2021 son ödeme tarihli 174.123,49 TL tutarlı faturalar nedeniyle davacıdan tahsil edilen 295.667,80 TL’nin 20.000,00 TL’sine dava tarihi olan 28/07/2022 tarihinden itibaren; 275.667,80 TL’sine ıslah tarihi olan 22/01/2025 tarihinden itibaren işleyecek 3095 S.K.nun 2/2. maddesine göre ticari işlerde Merkez Bankası'nın kısa vadeli avanslar için uyguladığı avans faizi oranında temerrüt faizi ile birlikte davalıdan alınarak davacıya İADESİNE, karar verilmiştir.
 Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.Davalı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; kararın gerekçesiz olduğunu, davacı borcun tamamını ihtirazi kayıt koymaksızın ödemiş olup davanın reddi gerektiğini, hükme esas alınan bilirkişi ek raporuna itirazları değerlendirilmeksizin karar verildiğini, uzaktan okuma sistemi olan OSOS okuma tarihi dikkate alınarak 90 günlük olması gereken bu süre 9 gün olarak alındığını, ek tüketim tahakkuku yönünden herhangi bir hesaplama yapılmadığını, alacağın eksik hesaplandığını ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir. Dava; davalı tarafça tahakkuk ettirilen kaçak elektrik bedelleri nedeniyle menfi tespit ve istirdat taleplerine ilişkindir. Mahkemesince taraf delileri toplanarak bilirkişi incelemesi yaptırılmıştır.18.05.2023 tarihli Bilirkişi raporunda özetle; "...Kaçak kullanım süresi, 31.10.2021-09.11.2021 tarihleri arası 9 gün olarak hesaplanmıştır...Dosya kapsamına sunulan bilgiler incelendiğinde kaçak elektrik kullanım başlangıç tarihi kesin olarak tespit edilemediği için ek tüketim hesabı yapılmamıştır. ... Dosya kapsamındaki ........

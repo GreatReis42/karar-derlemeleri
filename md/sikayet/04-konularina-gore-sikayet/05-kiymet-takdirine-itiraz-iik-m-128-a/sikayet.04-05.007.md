@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2016/24783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273513800)
+
 Her ne kadar kıymet takdiri raporuna itiraz üzerine verilen kararlar İİK'nun 128/a-son maddesi gereğince kesin ise de, ihalenin feshi şikayetlerine ilişkin yargılamada denetlenmesi mümkün olup, somut olayda kıymet takdirine süresinde itiraz edildiği halde istem sadece satışın iptali talebi yönünden incelenerek, açılmış bir kıymet takdiri davası bulunmadığı gerekçesiyle itirazın reddine karar verilmesi yerinde değildir. Böyle bir durumda satışa esas alınan kıymet takdirinin gerçeğe uygun olup olmadığının mahkemece araştırılması ve incelenmesi gerekmektedir.
 
 O halde mahkemece; fesih nedeni olarak ileri sürülen kıymet takdirine itiraza ilişkin olmak üzere konusunda uzman bilirkişiler refakate alınarak keşif yapılmak suretiyle, kıymet takdirine itiraz davasında taşınmazlar ile ilgili yapılan kıymet takdiri tarihi itibariyle tespit edilecek değerlerin, ihalede esas alınan muhammen bedellerin üzerinde olması halinde ihalenin feshine karar verilmesi, muhammen bedellerin altında olması halinde ise İİK'nun 134/8. maddesine göre zarar unsuru oluşmayacağından ihalenin feshi isteminin reddine karar verilmesi gerekirken, eksik inceleme ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
@@ -30,6 +32,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 12. HD 2016/22910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281963000)
+
 Bu hüküm uyarınca, taşınmaz üzerinde bulunan ve kıymet takdir raporunda toplam değeri 380.950,00 TL olarak belirlenen makine ve tesisatların mütemmim cüz niteliğinde olması halinde, mütemmim cüz, asıl taşınmazdan ayrı olarak tasarruf işlemine konu olamayacağından, alacaklının satış talebi ile söz konusu tesisatların satışını ihale kapsamı dışında bırakması ve icra müdürlüğünce bu talep doğrultusunda işlem yapılması yerinde değildir.
 
 …
@@ -37,6 +41,8 @@ Bu hüküm uyarınca, taşınmaz üzerinde bulunan ve kıymet takdir raporunda t
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/21656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273012200)
 
 …
 
@@ -50,6 +56,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2016/21055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/275723100)
+
 Borçlu ...'ın icra mahkemesine yaptığı başvuruda; ... Büyükşehir Belediyesi adına kayıtlı taşınmaz üzerinde bulunan 288 m²'lik meskene ilişkin olarak kendisi ile takipte taraf olmayan üçüncü kişi ... adına düzenlenmiş tapu tahsis belgesi bulunduğunu, gecekondunun kıymet takdirine ilişkin 14.12.2015 tarihli bilirkişi ek raporunun borçlu olmayan üçüncü kişiye ait kısmının çok düşük değerde hesaplandığını ileri sürerek icra müdürlüğü işleminin iptalini talep ettiği, mahkemece şikayetin kabulü ile gecekondunun menkul mal olarak haczine ve kıymet takdirine ilişkin işlemlerin iptaline karar verildiği anlaşılmıştır.
 
 Şikayet konusu yerin, tapuda belediye adına kayıtlı olduğu anlaşılmakta ise de, taşınmaz hakkında tapu tahsis belgesinin bulunup bulunmadığına bakılmaksızın gecekondunun haczi mümkün olup, menkul mal olarak enkaz niteliğinde olduğu kabul edilmelidir.
@@ -60,6 +68,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2016/19849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329514800)
+
 Şikayetçi borçlu adına çıkartılan kıymet takdir raporu ve satış ilanı tebligatlarının 'muhatap tevziat saatinde adreste bulunmadığından adreste muhatap ile birlikte sürekli ikamet ettiklerini beyan eden ehliyetli ve reşit kardeşi ... imzasına tebliğ edildi' şerhi ile tebliğ edildikleri, adı geçen ...'ın ise aynı icra takibinde borçlu olduğu görülmüştür. Bu durumda, şikayetçi borçluya yapılan tebliğ işlemleri hasma tebliğ yasağına ilişkin 7201 Sayılı Tebligat Kanunu'nun 39. maddesi hükmüne aykırı olmakla usulsüzdür.
 
 …
@@ -67,6 +77,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/16116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225498100)
 
 İİK'nun 134/7. maddesi gereğince satış ilanı tebliğ edilmemişse, şikayet süresi öğrenme tarihinden başlar. Öte yandan tebligat usulsüzlüğüne dayalı şikayet, İİK'nun 16. maddesine dayalı olup öğrenme tarihinden itibaren 7 gün içinde icra mahkemesine başvurulmalıdır.
 
@@ -78,6 +90,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile...İcra Hukuk
 
 ## Yargıtay 12. HD 2016/13133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221304200)
+
 Bu durumda, yukarıda değinilen yasal düzenlemeler uyarınca, kıymet takdiri raporu ile satış ilanının, menfi tespit davası açıp meskeniyet şikayetinde bulunmak ve ihalenin feshi talep etmek suretiyle takip safahatine katılan borçlu vekiline tebliği zorunludur. Diğer taraftan, icra dosyasına ayrıca vekaletname sunulmamış olması, menfi tespit, meskeniyet ve ihalenin feshi hakkındaki ilamların dosya arasında mevcut bulunması karşısında, borçlunun icra evresinde vekille temsil edildiği ve takibin vekille sürdürüldüğü gerçeğini ortadan kaldırmaz. Öyleyse, kıymet takdirinin ve satış ilanının vekil yerine asile tebliği usulsüzdür.
 
 …
@@ -85,6 +99,8 @@ Bu durumda, yukarıda değinilen yasal düzenlemeler uyarınca, kıymet takdiri 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/11962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238341400)
 
 Somut olayda, takip konusu edilen ipotekli taşınmazı takipten evvel satın alan ...'ın, asıl borçlu yanında borçlu olarak gösterilmeden takip yapıldığı, tapu kayıtlarının gelmesi üzerine icra müdürlüğünce durumun fark edilerek, adı geçen malik takibe dahil edilmeden sadece icra emri ve kıymet takdiri tebliğ edildiği görülmektedir. İpotek veren üçüncü kişi ile asıl borçlu arasında zorunlu takip arkadaşlığı bulunduğundan bu husus, mahkemece re'sen gözönünde bulundurulmalıdır. Ancak ipotekli taşınmaz maliki üçüncü kişiye doğrudan icra emri tebliğ edilmesi, usulsüz olan icra takibini usulüne uygun hale getirmez.
 
@@ -94,6 +110,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 12. HD 2016/6700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221052300)
+
 Satışa konu taşınmazlarla ilgili kıymet takdiri 07.02.2013 tarihinde yapılmış, bilirkişi raporu icra dairesine 04.04.2013 tarihinde sunulmuş, satış ise 27.02.2015 tarihinde gerçekleştirilmiştir. Olayda uygulanması gereken İİK'nun 128/a-2. maddesi gereğince, kesinleşen kıymet takdiri için 2 yıl geçmedikçe yeniden kıymet takdiri istenemez.
 
 …
@@ -101,6 +119,8 @@ Satışa konu taşınmazlarla ilgili kıymet takdiri 07.02.2013 tarihinde yapıl
 SONUÇ : Şikayetçinin karar düzeltme isteminin kısmen kabulü ile Dairemizin 20.10.2015 tarih ve 2015/21309 Esas, 2015/25130 Karar sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 20. HD 2016/3883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174486400)
 
 Dava, kıymet takdirine itiraza ilişkindir.
 
@@ -115,6 +135,8 @@ Dava, kıymet takdirine itiraza ilişkindir.
 Somut uyuşmazlıkta davacı Konya 3. İcra Müdürlüğünün .../... Esas sayılı dosyası ile takip yapılarak taşınmazının üzerine haciz işlemi uygulandığını, ... İcra Müdürlüğünün 2014/621 Talimat sayılı dosyası ile haczedilen taşınmazın kıymet takdirinin yapıldığını, taşınmazın haline münasip ve mesken olarak kullanılan taşınmazı olması nedeniyle taşınmaz üzerindeki haczin kaldırılmasına karar verilmesini bu talebinin kabul edilmemesi halinde de kıymet takdirinin düşük hesaplanması nedeniyle kıymet takdirine itiraz ettiklerini beyan etmiş olup buna göre davacı tarafın kıymet takdirine itirazından önce haciz işlemine yönelik olarak meskeniyet iddiasında bulunduğundan davacının bu yöndeki talebinin haciz işlemini yapan ... 3. İcra Müdürlüğünün bağlı olduğu Konya 3. İcra Mahkemesince görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 23. HD 2016/2750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237598200)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; .... sayılı kararı ile şikayetçinin haczinin düşmemiş olduğuna karar verildiği, dolayısıyla şikayet konusu taşınmaz üzerinde.... 16.372,56 TL 'lik ve....
 
@@ -133,6 +155,8 @@ SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenlerle, birleşen dosyada
 
 ## Yargıtay 12. HD 2016/2516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/187274200)
+
 Somut olayda her ne kadar, şikayetçiye İİK.'nun 89.maddesine göre gönderilen birinci, ikinci ve üçüncü haciz ihbarnamesi tebligatları usulsüz ise de, şikayetçiye gönderilen kıymet takdir raporunun 04.11.2014 tarihinde tebliğ edildiği, ancak şikayetçinin kıymet takdir raporunun usulsüz tebliğ edildiğine ilişkin şikayetinin bulunmadığı görülmektedir.
 
 Bu durumda, şikayetçinin, kıymet takdir raporunun tebliğ tarihi olan 04.11.2014 tarihinde, İİK.'nun 89.maddesine göre gönderilen birinci, ikinci ve üçüncü haciz ihbarnamesi tebligatlarından ve takipten haberdar olduğunun kabulü gerekeceğinden, 15.01.2015 tarihinde icra mahkemesine yapılan başvuru, İİK.'nun 16/1.maddesinde öngörülen yasal yedi günlük süreden sonradır.
@@ -142,6 +166,8 @@ O halde mahkemece istemin süre aşımı nedeniyle reddine karar verilmesi gerek
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2016/454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210497800)
 
 Şikayetin konusu hacizli malın kıymet takdirine itiraz olmayıp, mahkeme ilamında aynen iadesine karar verilen aracın teslim borçlusu elinde bulunmaması nedeniyle İİK. 24.maddesine göre aracın değerinin belirlenmesi talebi olup, anılan husus ilamın infazı ile ilgilidir ve İİK.m.363/1 gereği temyizi kabil kararlardandır. Bu nedenle İcra Mahkemesi'nin temyiz talebinin reddine dair 18.07.2014 tarihli kararın kaldırılmasına karar verilerek, borçlu vekilinin temyiz talebinin incelenmesine geçildi.
 
@@ -153,6 +179,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme kar
 
 ## Yargıtay 12. HD 2016/91 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159670400)
+
 İİK.nun 82/1-12 maddesinde yer alan meskeniyet iddiasına dayalı haczedilmezlik şikayeti, İİK.nun 16/1.maddesi uyarınca 7 günlük süreye tabidir. Bu süre haczin öğrenilmesi tarihinden itibaren başlar.
 
 Borçlunun meskeniyet iddiasına dayalı haczedilmezlik şikayetinde bulunduğu taşınmazına 28.06.2011 tarihinde tapuda haciz şerhi işlenmiştir. İİK'nun 103. maddesine ilişkin davetiyenin 09.08.2011, kıymet takdiri raporunun da 06.09.2011 tarihinde borçluya tebliğ edildiği, borçlunun 103 haciz davetiyesinin usulsüz tebliğ edildiğini ve kıymet takdirinin tebliği üzerine oğlunun bildirmesi neticesinde takipten ve hacizden haberdar olduğunu belirterek icra mahkemesine 09.09.2011 tarihinde başvurarak borca itiraz ettiği görülmektedir. Borçlu tarafından en geç borca itiraz ettiği 09.09.2011 tarihinde haczin öğrenildiği, buna karşın İİK'nun 82/1-12. maddesi uyarınca meskeniyet iddiasına dayalı haczedilmezlik şikayetinin bu tarihten itibaren 7 günlük süreden sonra 13.03.2014 tarihinde yapıldığı anlaşılmaktadır.
@@ -162,6 +190,8 @@ Borçlunun meskeniyet iddiasına dayalı haczedilmezlik şikayetinde bulunduğu 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/31977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184828900)
 
 Borçlu icra mahkemesine başvurusunda kıymet takdirine itirazın yanısıra meskeniyet şikayetinde de bulunmuştur. Meskeniyet şikayeti hakkında verilen kararlar, İİK. nun 363.maddesi uyarınca temyizi kabil olmakla, temyiz talebinin reddine dair ... İcra Mahkemesi'nin 19/06/2015 tarih ve 2014/891E 2015/272 K. sayılı ek kararının meskeniyet şikayeti yönünden kaldırılmasına oybirliği ile karar verildikten sonra, borçlunun, mahkemenin aynı sayılı 13/04/2015 tarihli asıl kararının meskeniyet şikayetine yönelik temyiz itirazlarının incelenmesine geçildi:
 
@@ -173,6 +203,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/30215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/163978300)
+
 Borçlunun yasal süresi içerisinde kıymet takdir raporuna itiraz etmiş ve İİK'nun 128/a maddesi gereğince mahkemece bildirilen keşif masraflarını süresinde yatırmış olması karşısında, mahkemece, yatırılmış olan keşif masrafından karşılanacak parayla keşif aracı temin edilerek ihale konusu taşınmaza gidilip taşınmazın kıymetinin belirlenmesi gerekirken, borçlu vekilinin mahkeme kaleminde hazır olmadığı gerekçesi ile davanın reddi yerinde değildir. Somut olayda, borçlu vekiline şikayetin niteliği gereği keşif masrafının yatırılması dışında yüklenecek bir sorumluluk yoktur.
 
 O halde mahkemece, fesih nedeni olarak ileri sürülen kıymet takdirine ilişkin itirazların konusunda uzman bilirkişi marifeti ile keşif yapılmak suretiyle incelenerek, taşınmazın tespit edilecek değerinin, ihalede esas alınan muhammen bedelin üzerinde olması halinde ihalenin feshine karar verilmesi, muhammen bedelin altında olması halinde ise zarar unsuru oluşmayacağından ihalenin feshi isteminin reddine karar verilmesi gerekirken, eksik inceleme ile hüküm tesisi isabetsizdir.
@@ -181,11 +213,15 @@ SONUÇ : Davacı borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme k
 
 ## Yargıtay 12. HD 2015/29523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403890500)
+
 Alacaklı tarafından başlatılan genel haciz yolu ile ilamsız takipte borçlu adına kayıtlı taşınmaza haciz konulduğu, borçlunun icra mahkemesine başvurusunda kıymet takdir raporunun usulsüz tebliğ edildiğini, öğrenme tarihinin 31/12/2014 tarihi olduğunu belirterek haczedilen taşınmaza yönelik meskeniyet şikayetinde bulunduğu, mahkemece tebligatların usulüne uygun olduğu gerekçesi ile şikayetin süre aşımı nedeni ile reddine karar verildiği görülmektedir.İİK.nun 82. maddesinin 1. fıkrasının 12. bendinde yer alan, haline münasip evin haczedilmezliği şikayeti, İİK.nun 16/1. maddesi uyarınca 7 günlük süreye tabidir.
 Bu süre öğrenme tarihinden başlar.Haciz tarihinden sonra borçluya çıkartılan kıymet takdiri raporunun tebliğine ilişkin 03.09.2014 tarihli tebligat mazbatasında; adreste kimse bulunmaması üzerine komşudan sorulduğu, verilen sözlü beyanda muhatabın işe gittiğinin belirtilmesi üzerine mahalle muhtarı ...'a teslim edilerek 2 nolu haber kağıdının kapıya yağıştırıldığı, en yakın komşusu ...'e haber verildiği şerhi yer almaktadır.Söz konusu tebligatta, muhatabın adreste bulunmadığını işte olduğunu beyan eden komşunun ismi belirtilmeden, imzası alınmadığı gibi imzadan imtina durumu da saptanmamıştır. Bu hali ile tebliğ işlemi 7201 Sayılı Tebligat Kanunu'nun 21/1 ve 23/7. maddeleri ile Tebligat Yönetmeliğinin 30 ve 35. maddeleri hükümlerine uygun yapılmamış olmakla usulsüzdür.O halde mahkemece Tebligat Kanunu'nun 32. maddesi uyarınca borçlunun usulsüz tebliği öğrendiği tarihin tebliğ tarihi olduğuna karar verildikten sonra, bu durumda da şikayetin İİK'nun 16/1. maddesinde öngörülen (7) günlük yasal sürede olduğunun kabulü ile işin esasının incelenmesi gerekirken, tebligat usulüne uygun kabul edilerek istemin süresinde olmadığından reddi isabetsizdir.SONUÇ :
 Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/28817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405194000)
 
 Sair temyiz itirazları yerinde değil ise de;İİK'nun 106-144. maddelerinde paraya çevirme ile ilgili hükümler yer almış olup, aynı Kanun'un 129/1. maddesine göre, artırma bedelinin taşınmaz için tahmin edilmiş olan kıymetin en az %50'sini bulması ve bundan başka paraya çevirme ve paylaştırma masraflarını karşılaması zorunlu kılınmıştır. Bu durumda satış bedelinin, tüm icra masraflarını değil, paraya çevirme ve paylaştırma giderlerini geçmesi gerektiğinin hüküm altına alındığı görülmekte, satış talebinden ihale tarihine kadarki paraya çevirme ve paylaştırma giderlerinin hesaplamada dikkate alınması gerekmektedir. Satışı istenen taşınmazın kıymetinin takdiri hakkındaki İİK'nun 128. maddesi paraya çevirme başlığını taşıyan III. bölümde bulunmaktadır.
 Bu nedenle taşınmazın kıymetinin belirlenmesi için yapılan keşif ve bilirkişi masraflarının da tıpkı ilan giderleri gibi paraya çevirme masrafı olarak kabulü gerekir.Birden fazla taşınmazın aynı ilanla satışa çıkarılması halinde, toplam paraya çevirme giderinden satışı yapılan her taşınmaza isabet eden miktar oranlama suretiyle tespit edilerek, ayrıca müstakil harcamalar var ise bedele eklenerek oluşacak sonuca göre İİK'nun 129. maddesindeki koşullara uygun şekilde satışın gerçekleştirilip gerçekleştirilmediğinin belirlenmesi gerekir.Somut olayda, muhammen bedeli 365.880 TL olan 42257 ada 8 parsel nolu taşınmaz, birinci ihalede 183.500 TL'ye ihale edilmiştir. Şikayete konu bu taşınmaz ile birlikte ihaleye çıkarılan diğer dört taşınmaz ve bu taşınmazın muhammen bedellerinin toplamı 1.025.880 TL olup, bu beş taşınmazın ihalesi için 4.380,75 TL ilan, 1.990 TL kıymet takdiri gideri olmak üzere 6.370,75 TL satış masrafı yapılmıştır. Oranlama sureti ile bulunan ve şikayete konu 16 parsel no'lu taşınmaz için yapılan satış masrafları toplamı 2.272,12 TL dir.
@@ -195,6 +231,8 @@ Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2015/28422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402831800)
+
 Sair temyiz itirazları yerinde değil ise de;Şikayetçi borçlu icra mahkemesine başvurusunda, sair şikayet nedenlerinin yanında, kıymet takdiri tebliğ işleminin usulsüz olduğunu, kıymet takdirine yaptıkları itirazın reddedildiğini ileri sürerek 25.05.2015 tarihinde satışı yapılan taşınmazların ihalesinin feshini istediği, mahkemece istemin reddine karar verildiği anlaşılmıştır.İhaleye esas alınan kıymet takdir raporunun 12.05.2014 tarihinde borçluya tebliğ edildiği, borçlunun kıymet takdirine itirazının ... 5. İcra Hukuk Mahkemesi'nin 27.04.2015 tarih ve 2014/1487 esas - 2015/437 karar sayılı kararı ile süre aşımı nedeniyle reddine karar verildiği görülmüştür.Kıymet takdirine itiraz üzerine mahkemece verilen kararlar kesin olmakla beraber süresinde şikayet hakkının kullanıldığı durumlarda, icra mahkemesince itirazın incelenmeksizin reddedilmesi halinde, icra mahkemesi kararının, ihalenin feshinin incelenmesi sırasında denetlenmesi mümkündür.Kıymet takdirine itiraza ilişkin ... 5.
 İcra Hukuk Mahkemesi'nin 27.04.2015 tarih ve 2014/1487 esas - 2015/437 karar sayılı kararında, şikayetçi borçluya yapılan kıymet takdiri tebliğ işlemine yönelik bir değerlendirmede bulunulmadığı belirlenmiştir.
 
@@ -202,6 +240,8 @@ Sair temyiz itirazları yerinde değil ise de;Şikayetçi borçlu icra mahkemesi
 Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/25136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137881300)
 
 Bu durumda, mahkemenin kabulünün aksine, 29.08.2013 tarihinde şikayetçi borçluya tebliğ edilen kıymet takdir raporunun meskeniyet iddiasına konu taşınmazla ilgisinin olmadığı, şikayetçi borçlunun, taşınmazla ilgili kıymet takdir raporunun, tebliğ tarihinden önce hacizden haberdar olduğuna dair icra takip dosyasında herhangi bir evraka rastlanılmadığı, dolayısı ile şikayetçi borçlunun icra mahkemesine yaptığı başvurunun, İİK'nun 16/1. maddesinde öngörülen yasal yedi günlük süre içinde olduğu açıktır.
 
@@ -211,6 +251,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/23903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179840600)
+
 Bu durumda, yukarıda değinilen yasal düzenleme ve açıklamalar uyarınca, ihale konusu taşınmazın kıymet takdiri satış memurluğunca yaptırıldığına göre; kıymet takdiri raporuna yönelik şikayet yönünden ortaklığın giderilmesine karar vermiş olan .... 1. Sulh Hukuk Mahkemesi'nin görevli olduğu kuşkusuz olup; icra mahkemesine yapılan başvuru sonucu tespit edilen değerin, satış memurluğunca gerçekleştirilen ihalede esas alınamayacağı açıktır.
 
 O halde, şikayete konu 164 sayılı parselin satış memurluğunca belirlenen ve ilgili Sulh Hukuk Mahkemesi'ne şikayet edilmeksizin kesinleşen 234.000,00 TL muhammen bedel üzerinden satışa çıkarılmasında bir isabetsizlik bulunmamaktadır. Bu itibarla, mahkemece, ihalenin feshini gerektirecek başkaca da bir fesih sebebi olmadığı gözetilerek şikayetin reddi yönünde verilen karar doğru olup, Dairemizce hükmün onanması gerekirken, bozulduğu anlaşılmakla ihale alıcısının karar düzeltme isteminin kabulü gerekmiştir.
@@ -218,6 +260,8 @@ O halde, şikayete konu 164 sayılı parselin satış memurluğunca belirlenen v
 SONUÇ: İhale alıcısının karar düzeltme isteminin kabulü ile Dairemizin 22/01/2015 tarih ve 2014/33262 Esas, 2015/1563 Karar sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2015/19871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172156700)
 
 İhale olunan taşınmaza esas olarak yapılan kıymet takdir raporunun tebliğine ilişkin tebligat parçasının incelenmesinde, icra dosyası esas numarasının ihale konusu icra dosyası ile ilgisiz İstanbul 10. İcra Müdürlüğünün 2012/5541 Esas nolu dosyası olarak yazılı olduğu ve borçluya tebliğ edilen kıymet takdir raporunun ihaleye konu taşınmaza ait bulunmadığı İstanbul 10. İcra Müdürlüğünün 18/11/2014 tarihli cevap yazısı, posta tevdi listesi ve borçlunun dava dilekçesi ekinde sunduğu ... icra müdürlüğüne talimat üzerine yapılan 01.02.2013 tarihli, rapor ile anlaşılmakla borçluya ihaleye konu kıymet takdir raporunun tebliğ edilmediğinin kabulü gerekir. Bu nedenle kıymet takdir raporunun borçluya tebliğ edilmediği anlaşıldığından kesinleştiği kabul edilemez.
 
@@ -227,6 +271,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2015/19762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172091300)
+
 Somut olayda, satış ilanının borçlu ... adına tebliğe çıkarıldığı ve 21.10.2014 tarihinde tebliğ edildiği görülmektedir. İcra dosyasının incelenmesinde ise;şikayetçi borçlunun Avukat ... vasıtasıyla ihale konusu taşınmazın kıymet takdirine yönelik şikayette bulunduğu, ... İcra Mahkemesi'nin 12.06.2014 tarih ve 2014/90-208 sayılı kararıyla şikayetin kabulüne hükmedildiği, anılan ilamın alacaklı vekili tarafından takip dosyasına ibraz edildiği anlaşılmaktadır. Bu durumda, yukarıda değinilen maddeler uyarınca, satış ilanının, kıymet takdirine itiraz etmek suretiyle takip safahatine katılan borçlu vekiline tebliği zorunludur. Öte yandan, icra dosyasına ayrıca vekaletname sunulmamış olması, kıymet takdirine itiraza ilişkin ilamın dosya arasında mevcut bulunması karşısında, borçlunun icra evresinde vekille temsil edildiği ve takibin vekille sürdürüldüğü gerçeğini ortadan kaldırmaz. Bu durumda satış ilanının vekil yerine asile tebliği usulsüz olup, İİK’nun 127.maddesi gereğince bu husus başlı başına ihalenin feshi sebebidir.
 
 …
@@ -235,6 +281,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2015/17075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178449500)
+
 İİK'nun 103.maddesi uyarınca haczin borçluya usulüne uygun olarak bildirilmediği, kıymet takdirine yönelik 13.09.2014 tarihli keşfin borçlunun yokluğunda yapıldığı, kıymet takdir tutanağında borçlu imzasının bulunmadığı, tutanakta “ikamet eden ... ve eşi ...” ibaresinin yazılı olduğu, ancak 103 ihbarnamesi yerine geçmek üzere kıymet takdir tutanağının bir örneğinin borçluya ya da eşine tebliğ edildiğine dair bir beyanın bulunmadığı görülmektedir. Ayrıca borçlunun icra müdürlüğüne sunduğu ve takip dosyasından fotokopi alma istemini içeren 16.10.2014 havale tarihli dilekçenin havale tarihinden önce 15.09.2014 tarihinde düzenlendiği kabul edilse dahi bu durum haczin daha önce öğrenildiğine karine teşkil etmeyeceğinden,sonuca etkili değildir.
 
 O halde; mahkemece, borçlunun meskeniyet şikayetinin esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, şikayetinin süreden reddi yönünde yazılı şekilde hüküm tesisi isabetsizdir.
@@ -242,6 +290,8 @@ O halde; mahkemece, borçlunun meskeniyet şikayetinin esası incelenerek oluşa
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/16913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178183200)
 
 Somut olayda ihale tarihi 02.07.2012 olup, şikayetçi ...'ün ... Sulh Hukuk Mahkemesi'nin 2012/809-1134 sayılı dosyasında 26.06.2012 tarihinde satışın durdurulmasını istediği görülmüştür. Buna göre adı geçene yapılan satış ilanı tebliğ işlemi usulsüz olsa bile, en geç satışın durdurulmasını istediği 26.06.2012 tarihinde ihaleden haberdar olduğunun kabulü gerekeceğinden, 7201 sayılı Tebligat Kanunu'nun 32. maddesi uyarınca bu tarih tebliğ tarihi sayılacaktır.
 

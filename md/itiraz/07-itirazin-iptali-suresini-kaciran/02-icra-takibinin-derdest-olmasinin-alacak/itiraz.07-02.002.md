@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920491900)
+
 Davacı vekili dava dilekçesinde; davalılar ile müvekkili arasında 04.09.2006 tarihinde taahütname ve borçlanma sözleşmeleri imzalandığını; ancak borçluların sözleşmede belirlenen tarihlerde üzerlerine düşen sorumlulukları yerine getirmediklerini, müvekkilince başlatılan icra takibinin borçluların itirazı üzerine durduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 72.875,10 TL toplam alacağın dava tarihinden itibaren işleyecek faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Somut olayda, davacının, alacak istemli bu davayı açmadan önce aynı alacak
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876019500)
 
 Davacı borçlu vekili itiraz dilekçesinde; alacaklı tarafından aynı kredi borcundan kaynaklanan alacağın daha önce de takibe konularak mükerrer takip başlatıldığını, alacağın ipotekle de teminat altına alındığını, faiz oranının fahiş olduğunu ileri sürerek hakkında başlatılan 2 adet ilamsız icra takibinin iptaline ve alacaklı aleyhine takip miktarının %20'si oranında tazminata karar verilmesini talep etmiştir.
 
@@ -60,6 +64,8 @@ Somut olayda; Şikayetçi borçlu, verdiği şikayet dilekçesinde, alacaklı ta
 
 ## Yargıtay 3. HD 2021/13011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723470300)
+
 Davalı, davacılar ile arasında 01.01.2010 tarihli avukatlık ve hukuki danışmanlık hizmeti başlıklı sözleşmenin düzenlendiğini, sürenin 1 yıl olarak belirlendiği, ancak aralarında oluşan güven ilişkisine istinaden 1 yılın bitimine müteakip çalışmaya devam ettiklerini ve sözleşmenin belirsiz süreli hale dönüştüğünü, davacıların 18.11.2013 tarihli cevabi ihtarnamesi ile uzlaşma ve uyuşmazlığın çözülmesi teklifini kabul etmediğini ve vekalet ilişkisinin haksız olarak sonlandırıldığını savunarak, davanın reddini dilemiştir.
 
 Mahkemece uyulan bozma ilamı doğrultusunda, itirazın iptali davasının kısmen kabulü ile İzmir 8. İcra Müdürlüğünün 2014/484 esas sayılı takip dosyasında davalının yapmış olduğu itirazın kısmen iptaline, takibin 226.855,35-TL asıl alacak, 3.068,75-TL işlemiş faiz üzerinden devamına, fazlaya ilişkin talebin reddine; karşı vekalet ücreti talebinin kabulü ile 133.967,00-TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -74,6 +80,8 @@ Davada dayanılan ve taraflar arasında düzenlenen 01.01.2010 tarihli Avukatlı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/6929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723394600)
 
 Davalı ... vekili; davanın tarafları bakımından dosyanın tefrik edilmesi gerektiğini, zamanaşımı taleplerini saklı tutarak davacıların dava dilekçesinde hangi davalıdan hangi nedenle ne kadar alacak talebinde bulunduklarının ve taleplerini neye dayandırdıklarını belirtmeleri gerektiğini, müvekkilinin diğer davalı bankadan davacıların alacaklarını temlik aldığını, davacıların mimarlık ve danışmanlık hizmetlerinin ne ile ilgili olduğunu ispatlamaları gerektiğini savunarak davanın reddine ve kötüniyet tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretlerinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -91,6 +99,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekili
 
 ## Yargıtay 8. HD 2021/5213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684054200)
+
 Davacı üçüncü kişi vekili tarafından İİK'nin 96. maddesi uyarınca istihkak iddiasının kabulü talebiyle açılan davada Konya 4. İcra Hukuk Mahkemesinin 09.02.2017 tarihli ve 2016/1026 Esas, 2017/115 Karar sayılı davanın reddine dair kararının, davacı vekili tarafından istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 04.07.2017 tarihli ve 2017/1211 Esas, 2017/1459 Karar sayılı kararı ile istinaf başvurusunun esastan reddine karar verildiği, bu karara karşı davacının temyiz kanun yoluna başvurduğu, Dairemizin 17.04.2019 tarihli ve 2017/14939 Esas, 2019/4262 Karar sayılı ilamı ile Bölge Adliye Mahkemesi kararının onanmasına karar verilerek kesinleştiği anlaşılmaktadır.
 
 …
@@ -100,6 +110,8 @@ Her ne kadar istihkak davalarına umumi hükümler dairesinde bakılıp, her tü
 Bu durumda takip hukukundan doğan istihkak davalarında verilen kararların maddi anlamda kesin hüküm teşkil etmeyeceği için yargılamanın iadesi yoluna da gidilemeyecektir. Bununla birlikte yargılamanın iadesine konu İcra Mahkemesi kararında yer alan davanın tarafları ile Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2019/428-2019/423 E.K. sayılı kararına konu İlk Derece Mahkeme dosyasında alacaklının taraf olmaması nedeniyle HMK'nin 375. maddede sayılan şartlar oluşmamış olduğundan, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/3467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657806700)
 
 Davacı vekili, davacı şirketin dava dışı EDT End. Tük. Mad.
 
@@ -123,9 +135,13 @@ Bu durumda, çift imza ile şirketi temsilen ciro edilen dava konusu 139.000,00T
 
 ## Yargıtay 23. HD 2020/4052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617838100)
+
 İtirazın iptali davasının açılması halinde aynı alacakla ilgili genel hükümlere göre alacak davası açılmasında hukuki yarar olmadığı, itirazın iptali davası süresinde açılmamış ise veya başka bir nedenle alacaklı davaya alacak davası olarak devam etmek istediği takdirde itirazın iptali davasını ıslah suretiyle alacak davasına dönüştürebileceği, itirazın iptaline karar verilmesi halinde ilamın icra dairesine ibrazı suretiyle duran icra takibine devam edilerek alacağın tahsilinin sağlanabileceği gözetildiğinde, itirazın iptali davasının alacağın tahsilini sağlama, bir başka deyişle bir miktar para alacağının ödetilmesi (tahsili) amacını hizmet ettiği anlaşılacaktır.
 
 ## Yargıtay 22. HD 2020/865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575687100)
 
 Davacı vekili, davalı şirket aleyhine davacının ödenmeyen kıdem tazminatı alacağının tahsili amacıyla ... İcra Müdürlüğü'nün 2015/1988 esas sayılı dosyasında icra takibi yapıldığını, davalı şirket tarafından borca itiraz edildiğini, davalı şirketin itirazının yersiz olduğunu belirterek davalının borca itirazının iptali ile icra takibinin devamına, alacağın %20 sinden az olmamak üzere davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -145,6 +161,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA 
 
 ## Yargıtay 13. HD 2019/10284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544595600)
+
 Davacı, davalıya bireysel kredi sözleşmesi ile kredi kullandırıldığını, ancak davalının geri ödemelerde temerrüde düştüğünü, yapılan ihtarın da sonuçsuz kaldığını, bu nedenle hakkında icra takibi başlattıklarını, ancak davalının takibe haksız olarak itiraz ettiğini ileri sürerek; davalının ... 1.İcra Dairesinin 2014/3645 sayılı icra dosyasına vaki itirazının iptaline, alacağın %20'sinden az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı, davanın reddini istemiştir.
@@ -161,6 +179,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/5962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520401600)
+
 Davalı, cevap dilekçesinde özetle; dava dilekçesinde kira alacağından, takipte ise faturadan bahsedildiğini, aynı zamanda kira alacağı söz konusu olsa bile bu konuda derdest olan başka bir dava söz konusu olduğundan davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece; mahkemenin 2015/408 E sayılı itirazın iptali dosyasının incelenmesinde; tarafların ve dava konusunun aynı olduğu, dosyanın halen derdest olduğu, HMK'nın 114/1-ı"- bendinde " Aynı davanın, daha önceden açılmış ve hâlen görülmekte olmaması." dava şartı olduğu, HMK'nın 115/1 maddesi gereğince mahkemece dava şartlarının davanın her aşamasında kendiliğinden araştırılması gerektiği, tarafları ve konusu ile aynı olan 2015/408 E sayılı dava dosyasının halen devam etmekte olduğu gerekçesiyle HMK 114/ ı ve 115/2 maddeleri gereğince derdestlik nedeniyle davanın reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
@@ -172,6 +192,8 @@ Her ne kadar mahkemece derdestlik dava şartı nedeniyle davanın tümden reddin
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz eden davalıya iadesine …
 
 ## Yargıtay 23. HD 2019/5403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563268100)
 
 Davacı vekili, davalının genel giderler nedeniyle kooperatife borçlu bulunduğunu, borcun tahsili için yapılan icra takibine haksız olarak itiraz ettiğini ileri sürerek ... İcra Müdürlüğünün 2009/3772 E.sayılı dosya ile başlatılan icra takibine yapılan itirazın iptalini, % 40 icra inkar tazminatına hükmedilmesini, talep ve dava etmiştir.
 
@@ -190,6 +212,8 @@ Dava, genel gider bedelinin tahsili için başlatılan icra takibine vaki itiraz
 SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/5683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451091100)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -213,6 +237,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve p
 
 ## Yargıtay 12. HD 2016/10387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221180000)
+
 Somut olayda, alacaklının borçlular, ..., ... ve .....' hakkında eser sözleşmesinden kaynaklanan alacağın tahsili için genel haciz yolu ile ilamsız icra takibi başlattığı, borçluların İİK'nun 62. maddesi kapsamında yasal sürede icra dairesine yaptıkları itiraz üzerine takibin durduğu, İstanbul 20. Asliye Ticaret Mahkemesi'nin 2011/23 E. 2012/18 K. Sayılı ve 16.02.2012 tarihli kararı ile 152.562,00 TL'ye yönelik borca itirazın iptali ile takibin bu miktar asıl alacağın takip tarihinden itibaren işleyecek avans faizi ile devamına karar verildiği, alacaklı vekilinin 07.05.2013 tarihinde icra müdürlüğüne başvurarak itirazın iptali kararı doğrultusunda bakiye borç hesabı yapılarak borçluya gönderilmesini istediği, bu talebinin icra dairesince kabul edilip 397.906,00 TL borca ilişkin 28.05.2013 tarihli muhtıranın düzenlenerek borçlulara tebliğ edildiği anlaşılmaktadır. Takibin devamına imkan veren mahkeme kararı, düzeltilmesi istenen muhtıranın tanziminden önce Yargıtay 15. Hukuk Dairesi'nin 2012/ 5307 E. 2013/3233 K.
 Sayılı ve 20.05.2013 tarihli ilamı ile borçlular .... ve ..... yönünden istemin aktif husumet yokluğu nedeniyle reddi gerektiğinden, borçlu şirket yönünden ise, hükme esas bilirkişi raporunun yetersiz olduğundan bahisle eksik inceleme nedeni ile bozulmuş; bozmaya yönelik karar düzeltme istemi ise, aynı Dairenin 2013/4868 E. 2014/389 K. Sayılı 20.01.2014 tarihli ilamı ile reddedilmiş, Yargıtay 15. Hukuk dairesinin bozma ilamı icra dosyası içerisine 01.04.2014 tarihinde, işbu mahkeme dosyasına ise 23.10.2013 tarihinde ibraz edilmiştir.
 
@@ -223,6 +249,8 @@ Hal böyle olunca, bozma ilamı, eldeki şikayetin derdest ve mahkemece görülm
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2016/5651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269254700)
 
 Davacı kefil dava dilekçesinde, davalının müvekkili hakkında ......... .... İcra Müdürlüğünün .... takip sayılı dosyası ile yapılan takibe davacı borçlunun itirazı üzerine takibin durduğunu, bu dosyada itirazın iptali veya kaldırılması talep edilmeden, davalı tarafından ......... .... İcra ...
 
@@ -237,6 +265,8 @@ Davacı kefil dava dilekçesinde, davalının müvekkili hakkında ......... ...
 SONUÇ: Yukarıda (...) No'lu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 Sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici ....madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine …
 
 ## Yargıtay 15. HD 2016/3721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217271000)
 
 Davacı yüklenici vekili dava dilekçesinde, sekiz adet bağımsız bölümün doğalgaz tesisatı ve doğalgaz ana kolon yapımı konusunda davalılar ile anlaştıklarını, iş bedelinin 23.000,00 TL olduğunu, ödemelerin taksitlere bölündüğünü ve bu ödemelere ilişkin bonolar düzenlendiğini, işi eksiksiz ve ayıpsız olarak ifa etmesine karşın iş bedelinin ödenmediğini, alacağın tahsili için yapmış olduğu icra takiplerine de itiraz edildiğini iddia ederek şimdilik 18.000,00 TL alacağının 06.08.2007 tarihinden itibaren ticari faiziyle birlikte tahsilini istemiştir. Davalılardan ..., davacı ile aralarında akdî ilişki bulunmadığını ileri sürerek hakkındaki davanın husumet nedeniyle reddine karar verilmesini istemiştir. Davalılardan ... ise, davacı tarafından aleyhine yapılan icra takiplerinin kesinleştiğini, bu nedenle davacının eldeki davayı açmakta hukuki yararı olmadığını savunmuştur.
 

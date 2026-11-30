@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889415000)
+
 Bir başka anlatımla, kambiyo senedinin mevcut asıl borç ilişkisinden doğan alacağın ifasını teminen, bu alacağın ifasının gerçekleştirilmesi uğruna düzenlenmesi esastır (Bozer, Ali/Göle, Celal: Kıymetli Evrak Hukuku, Ankara 2018, s. 68). Kambiyo senetleri mücerret kıymetli evrak niteliğine sahip olduklarından bu senetlerde yer alan hak, temel borç ilişkisinden bağımsızdır. Ancak kambiyo taahhüdünde bulunmanın temelinde -şart olmamakla birlikte- genellikle satım, bağışlama, kira, taşıma gibi bir borçlandırıcı işlem vardır. Böyle bir borçlandırıcı işlem yoksa senedin hatır için verildiği varsayılır. Temel borç ilişkisinin taraflarından birinin bir kambiyo senedi düzenleyip lehtara vermesiyle kambiyo ilişkisi diye adlandırılan ve temel borç ilişkisinden bağımsız olan ikinci bir borç ilişkisi doğar. Zira bir borç ilişkisi için kambiyo taahhüdünde bulunulması tarafların açık yenileme iradeleri olmadıkça borcun yenilenmesi sonucunu doğurmaz; kambiyo senedinin ifa yerine değil ifa uğruna verilmiş olduğu kabul edilir. Dolayısıyla bir borç hakkında kambiyo senedi düzenlendiği takdirde, taraflar arasında biri temel borç ilişkisi, diğeri kambiyo ilişkisi olmak üzere iki çeşit ilişki bulunur.
 Aynı durum, kambiyo senedinin tedavülü hâlinde de karşımıza çıkar. Bir kambiyo senedi ciro edildiği zaman ciranta ile ciro edilen kişi arasında kural olarak bir temel ilişki (asıl borç ilişkisi) bulunmaktadır. Ayrıca, bu iki kişi arasında kambiyo hukukundan doğan bir kambiyo ilişkisi de mevcuttur. Bu sebeple taraflar arasındaki temel borç ilişkisindeki bozukluklar kambiyo ilişkisini etkilemez. Temel borç ilişkisinden doğan def’îler, temel borç ilişkisi ile kambiyo ilişkisinin taraflarının aynı olması ve bile bile borçlu zararına hareket edilmesi hâlleri dışında, kambiyo ilişkisinde ileri sürülemez. Zira temel borç ilişkisi kendi hukukuna, kambiyo ilişkisi de kendi hukukuna tabidir. Borçlu, kambiyo senedi nedeniyle alacaklıya karşı, genel olarak, ya kambiyo taahhüdünün hükümsüz olduğunu ya da temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek menfi tespit talebinde bulunabilir.
 
@@ -37,12 +39,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 15. HD 2023/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890346700)
+
 Ancak mahkemece aynı taraflar arasında görülen ve istinaf incelemesi için Dairemize gönderilen İstanbul 12. Asliye Ticaret Mahkemesi'nin 2022/701 Esas sayılı dosyası ile eldeki dava arasında hukuki bağlantı bulunduğundan iki dosyanın birleştirilerek görülmesi gerektiğinin düşünülmemesi hatalı olmuştur. Şöyle ki; anılan İstanbul 12. Asliye Ticaret Mahkemesi'nin 2022/701 Esas sayılı dosyasından davacı iş sahibi ... AŞ vekili 17/08/2022 tarihli dilekçesiyle yanlar arasında akdedilen ve ihtilaf konusu olmayan sözleşme uyarınca davalı yüklenici şirket tarafından yapılan imalat ve tadilat işinde eksik ve ayıp bulunduğunu ileri sürerek davalı yanca yapılan icra takibi nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiş, mahkemece 13/12/2022 tarih, 2022/1038 Karar sayılı karar ile, bu iddianın eldeki davada ileri sürülebileceğinden dava açılmasında hukuki yarar bulunmadığı gerekçesiyle davanın reddine karar verilmiştir. Oysa, eldeki davada eksik ve ayıp iddiası süresinde ileri sürülmediğinden inceleme konusu yapılmamıştır. Dolayısıyla davacı iş sahibi tarafından açılan menfi tespit davasında mahkemece eksik ve ayıp iddiasının incelenmesi gerekmektedir.
 Nitekim Dairemizin 11/04/2023 tarih, 2023/400 Esas, 2023/444 Karar sayılı kararı ile bu hususlar açıklanmak suretiyle aralarında bağlantı bulunan iki dosyasının birleştirilerek görülmesi gerektiği gerekçesiyle mahkeme kararının kaldırılmasına karar verilmiştir.Yapılan bu açıklamalar ışığında somut olayda mahkemece eldeki dosya ile menfi tespit davasının birleştirilmesinin sağlanarak, menfi tespit davasında verilecek karara göre bu davada sonucuna uygun karar verilmesi gerekirken bu hususlar üzerinde durulmaksızın eksik inceleme sonucu yazılı şekilde karar verilmesi isabetsiz olmuştur.Açıklanan nedenlerle, davalı vekilinin istinaf talebinin kabulü ile usul ve yasaya uygun bulunmayan yerel mahkeme kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince kaldırılarak yukarıda açıklanan şekilde inceleme ve araştırma yapıldıktan sonra oluşacak uygun sonuç dairesinde bir karar verilmesi için dosyanın yerel mahkemesine gönderilmesine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul 19. Asliye Ticaret Mahkemesi'nin 23/05/2022 tarih, 2021/416 Esas, 2022/398 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889114800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "somut olayda davalı banka ile dava dışı ... San.
 
@@ -55,6 +61,8 @@ Somut olayda kredi ve kefalet sözleşmeleri 2002 yılında imzalanmış olup, d
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881691300)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 3.Asliye Ticaret Mahkemesi'nin 25.02.2021 tarih ve 2015/282 Esas - 2021/185 Karar sayılı kararıyla; "...
 
@@ -70,6 +78,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı ... vekilinin istinaf talebi
 
 ## İstanbul BAM 44. HD 2023/372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882310000)
+
 Kuruluş tarafından kullanılan faktoring programları bu uyumu gözetecek ve uyumsuzluk söz konusu olduğunda işlem yapılmasına olanak vermeyecek şekilde yapılandırılır" şeklinde düzenleme getirilmiş olup buna göre faktoring şirketlerinin 6361 sayılı Yasanın 9/2. maddesine ve yukarıda sözü edilen yönetmeliğin 8/1. maddesi hükümlerine uygun olarak temlik almadıkları kambiyo senetlerinde yetkili hamil olamayacakları anlaşılmaktadır.Yine faktoring şirketlerinin müşterilerinden ek teminat mahiyetinde olmak üzere devralınan ve fatura veya fatura yerine geçen belge ile ilişkili olmayan kambiyo senedi alabilecekleri de Yönetmeliğin 8/3. maddesinde hükme bağlanmış ancak bu nitelikteki senetlerin tahsil edilebilmesi için bir takım koşulların mevcudiyeti aranmıştır. Somut olayda takibe konu edilen bononun keşidesinin davacı olduğu, 30/04/2018 tanzim tarihli 19/03/2019 vadeli 500.000,00 TL tutarındaki senedin alacaklısının faktoring şirketi olduğu, faktoring şirketinin müşterisinden teminat niteliğinde kıymetli evrak alabileceği düzenlenmiş ise de sözleşmede bonoya açıkça atıf olmadığı gibi alacaklının da bu yönde bir kabul beyanı yoktur.
 Bu durumda, alacaklı faktoring şirketi, takip dayanağı bononun teminat olarak alınmadığını ileri sürdüğüne göre, 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketler Kanunu'nun 9/2. maddesi ve Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmeliğin 8/1. maddesi uyarınca bono yönünden alacağını ve yetkili hamil olup olmadığını fatura ile tevsik etmesi gerekmektedir. Hal böyle olunca, takibe konu edilen senedin tahsile konulabilmesi için yukarıda bahsi geçen kanun ve yönetmelikte yazılı koşulların gerçekleşip gerçekleşmediği hususlarının araştırılması gerekir.
 
@@ -81,6 +91,8 @@ Davalı vekili, davacının talebinden daha fazlasına hükmedildiği gerekçesi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 2. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2020/68 E., 2020/253 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880031900)
 
 Somut olaya uygulanması gereken 6762 sayılı Türk Ticaret Kanunu’nun (6762 sayılı TTK) 557. maddesinde kıymetli evrak “Kıymetli evrak öyle senetlerdir ki, bunlarda mündemiç olan hak senetten ayrı olarak dermeyan edilemediği gibi başkalarına da devredilemez.” şeklinde tanımlanmıştır. Borçlunun, temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek açtığı menfi tespit davası, öğreti ve uygulamada bedelsizliğe dayalı menfi tespit davası olarak adlandırılmaktadır. Bedelsizlik ise, bir kambiyo senedinin ihdasına neden olan temel alacağın herhangi bir nedenle mevcut olmamasıdır (İnan, Nurkut: Türk Hukukunda Hatır Senetleri ve Özellikle Hatır Bonoları, Ankara, 1969, s.16). Başka bir deyişle bir kambiyo taahhüdünün temel alacağı geçersizse ya da sona ermişse, o kambiyo taahhüdü bedelsiz demektir. Bu anlamda senedin bedelsiz sayılmasında esas alınan husus, temel borç ilişkisinin kendisi değil, bu temel borç ilişkisinden doğan temel alacaktır.
 Bu itibarla bedelsizliğe dayalı menfi tespit davası ile maddi hukuk bakımından borcun mevcut olup olmadığının tespiti amaçlanmakta; borçlu olmadığını iddia eden borçluya, genel hükümlere göre bu durumu tespit imkânı verilmektedir. Dava neticesinde borçlu olunmadığının tespiti hâlinde ise davacı (borçlu) hakkında bir icra takibi başlatılması engellenmiş olacak veya başlatılan ve devam eden icra takibi iptal edilerek, davacının mevcut olmayan bir borcu ödemesi engellenmiş olacaktır. Bedelsizlik iddiası, 6762 sayılı TTK’nın 599. (6102 sayılı Türk Ticaret Kanunu (6102 sayılı TTK) m.687) maddesi anlamında bir kişisel def’îdir. Bedelsizlik bir kişisel def’î olduğundan düzenleyen tarafından kural olarak ancak senet lehtarına karşı ileri sürülebilir. Ancak borçlu, hamilin senedi bilerek kendi zararına devraldığını kanıtlamak şartıyla hamile karşı da bedelsizlik def’îni ileri sürebilir. Bedelsizliğe dayalı menfi tespit davasının yasal dayanağı 818 sayılı Borçlar Kanunu’nun (BK) 61 vd. (6098 sayılı Türk Borçlar Kanunu’nun (TBK) 77 vd.) maddelerinde düzenlenen sebepsiz zenginleşmedir.
@@ -94,6 +106,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 16. HD 2023/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867800500)
+
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 1.Asliye Ticaret Mahkemesi'nin 30.09.2020 tarih ve 2016/623 Esas - 2020/653 Karar sayılı kararıyla; "Davacı davasını sahtelik iddiasına dayandırdığından davacının şikayeti üzerine davalı hakkında bedelsiz senedi kullanma suçundan açılan Bakırköy 6.Asliye Ceza Mahkemesinin 2016/644 Esas - 2018/393 Karar sayılı dosyasının beklendiği, İstanbul Bölge Adliye Mahkemesi 21.Ceza Dairesinin 17/06/2020 tarih 2018/681 Esas, 2020/848 Karar sayılı ilamıyla davalı hakkında verilen beraat kararı kaldırılarak davalı hakkında mahkumiyetine karar verildiği; buna göre dava konusu bono nedeniyle alacaklı olduğunu ispat külfeti yer değiştirerek bono alacaklısı davalı ...'a geçmiş olup, davalı tarafından savunmaları ispatlanamadığından davacının menfi tespit talebi yerinde görülmekle menfi tespit davasının kabulüne" karar verilmiştir.
 
 …
@@ -104,6 +118,8 @@ Davacının şikayeti ile başlatılan ceza soruşturması sonucunda "Bedelsiz S
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin KABULÜNE,2-Bakırköy 1.Asliye Ticaret Mahkemesi'nin 30/09/2020 tarih, 2016/623 E. - 2020/653 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2023/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863673700)
 
 Bu davadan önce hasar ve sorumluluğa ilişkin yargılama süreci olduğundan ve ilk derece mahkemesi'nin kararına göre dürüstlük kuralına aykırılık ve hakkın kötüye kullanımı olgularının tespiti yönünden olayların kronolojik sıralaması önem arz etmektedir. Davalı işletici şirket tarafından Giresun 1. Asliye Hukuk Mahkemesi'nin 2000/191 esas sayılı dosyası ile İşletme Hakkı Devir Sözleşmesinin 17. Maddesinin iptali davası açılmışken daha sonra kısmi ıslah ile gizli ayıp olması nedeniyle meydana gelen hasarın İşletme Hakkı Devir Sözleşmesinin 17. maddesi içine girmediği ve şirketlerinden 1/2 oranında masraf talep edilmesinin mümkün olmadığı hususunda ıslah edilerek 16.05.2000 tarihinde menfi tespit davası açıldığı, davalı ...'nin cevap dilekçesinde sözleşmenin 37. maddesi uyarınca tahkim itirazında bulunduğu, mahkemenin 30.03.2006 tarihli 2000/191 E.
 2006/ 211 K. sayılı ilamında davalılar tahkim itirazında bulunmuş ise de bu olayın sözleşme kapsamı içinde olup olmadığının tespiti davası olduğundan genel mahkemelerin görevli olduğu gerekçesiyle tahkim ilk itirazının reddine karar verilerek davanın kısmen kabulüne karar verildiği, dosya taraflarca temyiz edilmeden önce 20.10.2006 tarihinde iş bu alacak davasının açıldığı, bundan iki ay sonra menfi tespit davasının temyizi üzerine Yargıtay 11. HD'nin 28.09.2008 tarihli 2007/2495 esas 2008/10367 karar sayılı kararıyla davanın tahkimde görülmesi gerektiği gerekçesiyle kararın bozulduğu ve Giresun 1. Asliye Hukuk Mahkemesi'nin 2009/141 esas 2009/182 karar sayılı kararıyla Yargıtay bozma ilamına uyularak dava konusu olayda tahkim kurulunun görevli olması nedeniyle dava dilekçesinin görevsizlik nedeniyle reddine karar verildiği, Yargıtay 11. Hukuk Dairesi'nin 28.04.2011 tarihli 2009/12443 esas 2011/5168 karar sayılı kararıyla kararın onandığı ve 06.12.2011 tarihinde kesinleştiği, bu aşamadan sonra tahkim sürecinin işletildiği, .... tarafından Prof. Dr. ... ve davalılar tarafından Prof.

@@ -103,6 +103,8 @@ Bilirkişi tarafından sunulan 12/12/2019 tarihli ek raporda; davacının eksik 
 
 ## Ankara BAM 23. HD 2026/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206159700)
+
 Davalı vekili özetle: Davacı tarafça Ankara 5. İcra Müdürlüğü'nün 2024/64715 sayılı dosyasına konu edilen borcun niteliği göz önüne alındığında görevli mahkemenin sulh hukuk mahkemesi olduğunu, aynı zamanda yetkili mahkemenin ise icra takibinin yapıldığı yer olan Ankara mahkemeleri olduğunu, davacının müvekkili ile arasında mevcut ticari ilişki nedeniyle müvekkilinin kendisine borçlu olduğunu iddia ederek, müvekkili aleyhinde Ankara 5.
 
 …
@@ -137,6 +139,8 @@ Kur farkı alacağının talep edilebilmesi için taraflar arasında akdedilen s
 
 ## İstanbul BAM 12. HD 2026/785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204447200)
+
 Dava, cari (açık) bakiyesinden kaynaklanan alacağın tahsili istemine ilişkin başlatılan icra takibine vaki itirazın iptaline ilişkindir.
 
 HMK'nın 222.maddesi "Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine ibrazına karar verebilir" hükmünü haizdir. Her iki yanın ticari defterlerinin kanuna uygun tutulduğu ve sahibi lehine delil vasfında bulunduğu, davacının düzenlediği faturaların davalının ticari defterlerinde,davalının ödemelerinin davacının ticari defterlerinde kayıtlı olduğu ,her iki tarafın ticari defterlerindeki kayıtların mutabık olduğu, icra takip tarihi itibariyle, her iki tarafın ticari defterlerinde davalının davacıya 208.348,66 TL borçlandığı belirlenmiştir. TTK'nın 21/2. Maddesine göre faturaya itiraz edilmemiş ise içeriği kesinleşir ise de akdî ilişkinin yazılı delille ispatı gerekir. Fatura ticari defterlere kayıt edilmiş ise artık faturanın delil olmasıyla ilgili bu maddeye değil ticari defterlerin delil olmasıyla ilgili HMK'nın 222. maddesine bakmak gerekir. Ticari defterlere kaydedilen fatura akdi ilişkinin varlığını kanıtlar.
@@ -147,6 +151,8 @@ Faturayı teslim aldıktan sonra süresi içinde itiraz ve iade etmeyerek ticari
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2026/765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203249900)
 
 Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.
 
@@ -193,6 +199,8 @@ Bu yasal düzenleme gereğince, içtihadı birleştirme kararlarının benzer hu
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 22. HD 2026/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208102500)
 
 Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, bilirkişi raporu değerlendirildikten sonra, asıl dosya davacısı, birleşen dosya davalısı şirket tarafından fazla yatırılan alacağın bulunmadığının ispatı konusunda karşı tarafa yemin teklif edildiği, devam eden süreçte asıl dosya davalısı birleşen dosya davacısı şirket tarafından yeminin iade edildiği, bunun üzerine asıl dosya davacısı birleşen dosya davalısınca 102.000,00 TL fazla yapılan ödemenin bulunmadığına ilişkin yemin edildiği, yemin delilinin kesin delillerden olduğu, diğer yandan asıl davada davacı şirketçe kesilen 09/07/2018 tarihli ve 051746 numaralı irsaliyeli 67.299,79 TL tutarlı faturadan kalan bakiye 29.299,79 TL bedelin ödenmediğinin anlaşıldığı gerekçesiyle, asıl davanın kabulüne, birleşen davanın ise reddine karar verilmiştir.
 

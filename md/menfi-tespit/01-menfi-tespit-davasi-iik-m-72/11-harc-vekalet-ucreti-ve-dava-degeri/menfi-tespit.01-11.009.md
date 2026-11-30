@@ -44,6 +44,8 @@ Kabule göre de; Avukatlık Asgari Ücret Tarifesi'nin 7/2. maddesi gereğince .
 
 ## İstanbul BAM 43. HD 2026/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197933900)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "..Somut olayda çek bankaya ibraz edildiğidne karşılıksız çıktığından davacının yerleşim yeri olan mahkememiz yetkili hale gelmiştir. İtiraz edenin Yetki itirazlarına itibar edilmemiştir.
 
 …
@@ -56,6 +58,8 @@ Talep dayanağı çek kapsamından İİK'nun 257/1 ile İİK'nun 258 maddesinde 
 İhtiyati hacze itiraz eden ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195946800)
 
 Davacı vekili dava dilekçesinde özetle; " Davalı tarafından müvekkili aleyhine icra takibi başlatıldığını, müvekkilinin sahibi olduğu ... şirketi, ...ve davalının ortak olduklarını, Kayseri 12. Noterliğinin ... yevmiye numaralı sözleşmesi ile müvekkili ile davalının davaya konu taşınmazda ve müvekkilinin maliki olduğu arsa üzerinde 5 konuttan iki konutu arsa sahibine verme ve parsel üzerinde varsa imar, tevhit vs işlemleri yapmak üzere KKİS yaptıklarını, akabinde Kayseri 17.
 
@@ -90,6 +94,8 @@ Dosyadaki belgelere, ilk derece mahkemesi kararının gerekçesine, kararın day
 
 ## İstanbul BAM 12. HD 2026/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199268100)
+
 İLK DERECE MAHKEME KARARI VE SÜREÇ: Mahkemece, ilk olarak 2020/429 esas, 2022/291 karar sayılı ve 11/04/2022 tarihli karar ile Adli Tıp Kurumu'ndan alınan raporda, çekte davacı adına atılı 1. ciro imzası ile davacının mukayese imzaları arasında tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, imzanın mevcut mukayese imzalarına kıyasla davacının eli ürünü olmadığının tespit edildiği gerekçesiyle, davacının icra takibine konu çekten dolayı borçlu olmadığının tespitine ve çekin istirdatı talebinin reddine karar verilmiştir.Kararın davacı tarafın istinafı üzeerine, Dairemizin 2022/2331 E., 2025/890 K. sayılı ve 02/06/2025 tarihli ilamıyla, "Gerekçeli kararda çek istirdadı ile ilgili talebin gerekçesiz olarak red edildiği,menfi tesbit isteminin kabulüne ilişkin kararın istinaf edilmediği,davacının şikayeti üzerine İstanbul C.
 Başsavcılığı'nın 2020/97807 esas sayılı dosyasında soruşturma yapıldığı anlaşıldığından, davacının çek istirdadı talebine ilişkin delilleri, soruşturma dosyası içeriği incelenerek sonucuna göre gerek çek istirdadı gerekse davacının kötüniyet talebi hususunda karar verilmek "üzere kararın kaldırılmasına" karar verilmiştir. Kaldırma kararından sonra mahkemece, İstanbul CBS'nin 2020/97807 nolu soruşturma dosyasında, şüpheliler ..., ... ve eldeki davanın davalısı ... hakkında dolandırıcılık suçuna ilişkin olarak 27/02/2024 tarihinde ek takipsizlik kararı verildiği, davalının savunmasının önceki ciranta beyanlarıyla uyumlu olduğu, davalının çek lehdarının imzasının sahte olduğunu bildiğine veya davalının çek iktisabında kötü niyetli olduğuna dair somut delil bulunmadığından istirdat talebinin yerinde olmadığı; menfi tespit talebine ilişkin kararın kesinleştiği gerekçesiyle,çekin istirdatı ve kötüniyet tazminatı talebinin reddine;menfi tesbit talebi bakımından yeniden karar verilmesine yer olmadığına reddedilen istirdat talebi vekalet ücreti olarak 27.000-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine karar verilmiştir.
 
@@ -98,6 +104,8 @@ Başsavcılığı'nın 2020/97807 esas sayılı dosyasında soruşturma yapıld�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199375900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin kefaletinin geçersiz olduğunu, davalı bankanın ilki ... tarihinde ikincisini ise... tarihinde olmak üzere müvekkilinden iki kez kefalet aldığını, ilk kefalet tutarının 150,00.TL şeklinde müvekkilinin el yazısı ile yazılan tutarın davalı tarafından 150.000,00.TL olarak yazıldığını, "kefalet türü", "tarih", "adres" kısımlarının da davalı tarafından doldurulduğunu, müvekkilinin ismini yazarak imzaladığını, diğer yazıların ise müvekkiline ait olmadığını, ... tarihinde kefalet tutarının arttırıldığını, sadece isminin ve imzasının alınarak kefalet tutarının 500.000,00.TL olarak arttırıldığını, kefalet tutarındaki artış tutarı ve diğer yazıların hiç birisinin müvekkiline ait olmadığını, ... tarihinde yapılan kefalet işleminde müvekkilini eşi ...'ın da rızasının alınmadığını, davalı ... tarafından bahse konu kefalete istinaden müvekkili hakkında takip yapılması halinde müvekkilinin telafisi imkansız zarara uğrayacağını ileri sürerek ... tarihli sözleşmeye istinaden alınmış kefaletin geçersiz olması sebebiyle müvekkilinin kefil olmadığının tespitine, bu sözleşmedeki kefilliğin iptaline ve bu sözleşme ile ilgili olarak müvekkili hakkında
 icra takibi yapılmaması hususunda ihtiyati tedbir kararı verilmesini talep ve dava etmiştir.
@@ -119,6 +127,8 @@ Esas sayılı dosyasında takip miktarının 60.000,00.TL olduğu, mahkemece, ta
 
 ## Kayseri BAM 6. HD 2026/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195454500)
+
 Davalı ..., basit bir savunma ile herkese borç para verdiğini, faiz almadığını, yardım ettiğini ifade etmekte ise de miktarların bu kadar çok olması, mağdurların sayısı, mağdur kişilerin beyanı, ele geçirilen boş/imzalı senetler, davacının alacaklı olduğu icra dosyalarının taraflarının Karayollarında işçi olarak çalışan kimseler olması, her ne tesadüftür ki bütün icra takiplerinin yolu Kambiyo Senetlerine Özgü yol olması gibi haller davalının tefecilik yaptığını, tefecilik nedeniyle bu senetlerin alındığını ortaya koymaktadır.
 
 …
@@ -130,6 +140,8 @@ tarihli ara kararının kaldırılmasına ve davacıların ihtiyati tedbir taleb
 "1-Mahkemece verilmiş 03/12/2025 tarihli ihtiyati tedbir kararına ,davalı vekilince yapılan itirazın ve ihtiyati tedbirin kaldırılmasına ilişkin talebinin reddine …
 
 ## Sakarya BAM 7. HD 2026/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200527400)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Davanın 6100 sayılı HMK.'nın 150/5. maddesi uyarınca açılmamış sayılmasına, ...
 
@@ -146,6 +158,8 @@ Yukarıda açıklandığı üzere Mahkemece icra takibine konu bedeller üzerind
 Davacı davasını açarken talep sonucunda, Dava konusu senetlerin tehdit ve hileyle alınmış olması nedeniyle geçersizliğin tespitine, Taraflar arasında hiçbir borç ilişkisi bulunmadığından, borçlu olmadığımın tespitine, Davalı tarafından başlatılan icra takibinin iptaline karar verilmesini talep etmiş; Sakarya 3. İcra Dairesinin 2024/8278 Esas …
 
 ## İstanbul BAM 16. HD 2026/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195199100)
 
 Davalı ... cevap dilekçesinde özetle; müvekkilinin davacının ortağı ve yetkilisi olduğu ...A.Ş'nin uzun yıllardan beri gizli ortağı olduğunu, bunun 20.01.2012 tarihli protokol ve taahhütname başlıklı belge içeriğinden de anlaşıldığını, müvekkilinin gizli ortaklıktan ayrılma karşılığında dava konusu senedin verildiğini, davacının iddialarının gerçeği yansıtmadığını bildirerek, davanın reddini istemiştir.
 
@@ -164,6 +178,8 @@ dinlenmesinin de sonuca etkili olmayacağı, Mahkeme kararının yeterli gerekç
 
 ## İstanbul BAM 17. HD 2026/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202462600)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirketin 1998 yılından bu yana davalıya ait ....
 
 …
@@ -178,6 +194,8 @@ Kararın temyiz edilmesi üzerine Yargıtay 11 HD'nin 2024/5532 Esas 2025/4728 K
 
 ## İstanbul BAM 16. HD 2026/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195496100)
+
 Öte yandan davacı vekili ayrıca takipte faiz işletilmesinin de doğru olmadığı yolunda istinaf talebinde bulunmuş ise de dava dilekçesinde dava değerinin ipotek miktarı olan 100.000 TL olarak gösterildiği, oysa takipte toplam 130.755,79 TL'nin istendiği, dava dilekçesi içeriğinde ise davalının yaptığı takibin haksız ve kötü niyetli olup iptalinin istendiği, dava dilekçesinin netice ve talep kısmında ise takibin % 40'ından az olmamak kaydıyla kötü niyet tazminatı istenildiği, buna göre kabul şekli itibariyle de takip tutarı üzerinden peşin harcın yatırtılması gerekirken bu yön göz ardı edilerek 100.000 TL üzerinden alınan harç ile davaya devam edilmesi doğru değildir. Dolayısıyla davacı vekilinin faize ilişkin istinaf talepleri bu aşamada değerlendirilmemiştir. Ayrıca, Dairemizin yukarıda belirtilen gerekçeleri gözetildiğinde taraf vekillerinin sair istinaf taleplerinin de bu aşamada incelenmesine gerek görülmemiştir.
 
 …
@@ -185,6 +203,8 @@ Kararın temyiz edilmesi üzerine Yargıtay 11 HD'nin 2024/5532 Esas 2025/4728 K
 Davacı vekilinin ve davalı vekilinin istinaf istemlerinin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, BAKIRKÖY . ASLİYE TİCARET MAHKEMESİ'nin .../11/2024 tarihli 2021/.... E. - 2024/.... K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2026/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201465900)
 
 Davalı vekili;
 Müvekkilinin akde aykırı hiçbir eyleminin bulunmadığını, davacının taşınmazı teslim etmemesi nedeniyle dekorasyona fiilen başlanamadığını, işin bedelinin toplam 21.350,00 TL olduğunu, bunun %20'sine tekabül eden 4.270,00 TL tutarlı kısmının proje tasarım hizmet bedeli olduğunu, müvekkilinin sözleşmeye istinaden bir takım malzeme alımları yaptığını, bu malzemelerin satış bedelinin 2.818,09 TL+KDV olduğunu, davacı tarafça yapılan 6.405,00 TL ödemenin proje bedeline ve alımı yapılan malzemeye ilişkin olduğunu, icra tehdidi altında ödenen bir para bulunmadığını, bu nedenle ödemenin istirdadının talep edilemeyeceğini, projenin ve malzemeler listesinin davacının onayına sunulduğunu, davacının taşınmazı teslim etmesinin uzun bir süre beklenildiğini, taşınmazın teslim edilmeyeceğinin anlaşılması üzerine davacı yan ile mutabakat yapılmaya çalışıldığını, ancak davacının bu çağrılara cevap vermediğini, alacak bakiyesinin tahsili için senedin icra takibine konulduğunu, diğer senetlerin müvekkilinin kasasında olduğunu, sözleşmenin karşılıklı olarak sona erdirilirse hesap mutabakatı çerçevesinde davacıya teslim edilmek üzere bekletildiğini, davacının iddiaların yersiz ve kötü niyetli olduğunu

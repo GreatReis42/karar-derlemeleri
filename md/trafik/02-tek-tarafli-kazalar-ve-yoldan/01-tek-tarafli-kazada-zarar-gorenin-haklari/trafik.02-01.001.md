@@ -24,20 +24,30 @@ Görüldüğü gibi karayolları zorunlu malî mesuliyet sigortasında, sigorta 
 
 ## Yargıtay HGK 2024/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038531500)
+
 Tek taraflı trafik kazasında işletenin yüzde yüz kendi kusuru ile kendisinin ölümüne neden olması durumunda kendisinin, kendisine üçüncü kişi olması düşünülemez. Bunun yanında işleten adına motorlu aracı sevk ve idare eden ve işletenin eylemlerinden sorumlu olduğu sürücü de işletene göre üçüncü kişi değildir. Böylece işletene göre üçüncü kişi olmayan işletenin kendisi veya eylemlerinden sorumlu olduğu sürücünün ölümü veya bedensel zarara uğraması veya malının zarara uğramasından doğan zararlardan nasıl işleten sigortalı sorumlu değilse sigortacı sorumlu bulunmamaktadır. Bu durum sorumluluk sigortasının da bir gereğidir.
 
 ## Yargıtay HGK 2022/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859243000)
 
 Tek taraflı trafik kazası ile yüzde yüz kendi kusuru ile kendi ölümüne neden olan işleten ve sürücünün desteğinden yoksun kalanların işletenin sigortalısı olduğu aracın zorunlu malî sorumluluk sigortacısından destekten yoksun kalma tazminat talebinde bulunup bulunamayacağını belirleme açısından özellikle Genel Şartların A.6. maddesinin (c) ve (d) bentlerinin de incelemesi gerekmektedir.
 
 ## Yargıtay HGK 2022/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794744600)
+
 Tekrar konuya dönecek olursak KTK'nın 91. maddesi yollaması ile aynı Kanun'un 85/1., 86. ve 92. maddeleri incelendiğinde tek taraflı trafik kazası ile yüzde yüz kendi kusuru ile ölümüne neden olan sürücünün hak sahiplerinin zorunlu malî sorumluluk sigortacısından destekten yoksun kalma tazminat talep edebileceklerine ilişkin bir düzenleme bulunmamaktadır. Sürücünün yüzde yüz kendi kusuru ile ölümü durumunda hak sahipleri işletenden nasıl tazminat talep edemeyeceklerse sigortacıdan da talep edemeyeceklerdir.
 
 ## Yargıtay HGK 2020/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602861300)
+
 Şu hâle göre; işletenin ve şoförün, ister kendi kusuru ister bir başkasının kusuru ile olsun salt ölmüş olması, destekten yoksun kalanlar üzerinde doğrudan zarar doğurup; bu zarar gerek Kanun gerek poliçe kapsamıyla teminat dışı bırakılmamış olmakla, davacıların hakkına, desteklerinin kusurunun olması etkili bir unsur olarak kabul edilemeyeceğinden, destekten yoksunluk zararından kaynaklanan hakkın sigortacıdan talep edilmesi olanaklıdır.
 
 ## Yargıtay HGK 2019/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520322100)
 
 Olayın meydana geliş şekli itibariyle ölen sürücünün eylemi bir bütün olarak ele alındığında, murisin işleteni olduğu aracı kullanırken tek taraflı ve kendisinin tam kusuru ile meydana gelen desteğin eyleminin 5237 sayılı TCK'nın 89. maddesinde düzenlenen “taksirle yaralama” suçunu oluşturmaktadır.

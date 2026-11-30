@@ -64,6 +64,8 @@ Davalı vekilinin Muğla Asliye Ticaret Mahkemesi'nin 13/07/2023 tarihli 2022/58
 
 ## Adana BAM 9. HD 2026/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207446800)
+
 Davacı vekili dava dilekçesinde özetle; davalı .... ve ... ... arasında ... tarihinde imzalanmış olan Genel Kredi Sözleşmesini müvekkili ...'nün müteselsil kefil olarak imzaladığını, sözkonusu sözleşmelere istinaden şirket lehine krediler tesis edildiğini, ancak tesis edilen kredilere ilişkin geri ödemelerin yapılmaması nedeniyle davalı bankanın ... Noterliği'nden keşide ettiği ... tarih ve ... yevmiye numaralı ihtarnameyle ... ... ve kefil olan müvekkilini ihtar edildiğini, ihtarnameye rağmen borçların ödenmemesi üzerine ... İcra Müdürlüğü'nün ...
 
 …
@@ -94,6 +96,8 @@ Kanunda öngörülüp açık bir hükümle düzenlenen bu durumların dışında
 
 ## İstanbul BAM 16. HD 2026/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208870800)
+
 İstanbul 3. İcra Hukuk Mahkemesinin 03.12.2022 tarih, 2020/17 E., 2020/475 K., sayılı ilamında anılan icra müdürlüğü dosyasının işlemden kaldırıldığı, 28.10.2015 ile 09.01.2020 tarihi arasında zamanaşımının gerçekleştiği, çeklerin 03.02.2012 tarihinden önceye ait olduğu, buna göre 6 aylık zamanaşımı süresinin dolduğu hüküm altına alınmış, anılan kararın taraflarca istinaf edilmesi üzerine Bölge Adliye Mahkemesi denetiminden geçerek kesinleştiği görülmüştür. Tüm bunlara göre takibe konu çeklerin (alacağın) zamanaşımına uğradığı sabittir. Davalı, cevap dilekçesi ile alacağın 10 yıllık zamanaşımına tabi olduğunu belirtmiş ise de davacı ile davalı arasında temel ilişki bulunmamaktadır. Davalı yanca da bunun aksi iddia ve ispat olunabilmiş değildir. Eş söyleyişle taraflar arasında temel ilişki bulunmadığından somut olaya 10 yıllık zamanaşımı süresinin uygulanması olanaklı değildir. Davalı tarafça yapılması gereken alacağın zamanaşımına uğradığı 28.10.2018 tarihinden itibaren 1 yıl içinde 28.10.2019 tarihine kadar TTK m. 732 uyarınca sebepsiz zenginleşmeye dayalı olarak icra takibi başlatılması yahut dava açılmasıdır. Davalı tarafça ise icra takibi 22.03.2021 tarihinde başlatılmıştır.
 Davalı 1 yıllık sürede talepte bulunmadığından alacak zamanaşımına uğramıştır.
 
@@ -119,6 +123,8 @@ Tüm bu nedenlerle istinaf edenin sıfatı ile istinaf sebepleri ile sınırlı 
 
 ## İstanbul BAM 16. HD 2026/514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201644600)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafın müvekkiline karşı İstanbul 3. İcra Müdürlüğünün ... E. sayılı dosyası ile 25/10/2010 vade tarihli, 4.200.000.000-TL (eski TL) bedelli kambiyo vasfını yitirmiş bono ile icra takibine giriştiğini, müvekkilinin takibe konu senedin ön yüzüne kefil olarak imza atmış olduğunu, avaliste karşı sebepsiz zenginleşmeye dayanılamayacağını, müvekkilinin avalist olarak sorumluluğunun kalmadığını ileri sürerek, müvekkilinin davalıya karşı borçlu olmadığının tespiti ile takibin iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -139,6 +145,8 @@ Karar davalı vekili tarafından istinaf edilmiştir.Dosya kapsamı, mevcut deli
 Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197772000)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2025/137 esas, 2025/544 karar sayılı, 08/07/2025 tarihli kararı ile; "Somut uyuşmazlıkta, davacının icra dosya borcu için yaptığı ödemenin İİK 72/7 maddesi gereğince ödeme tarihinden itibaren 1 yıllık hak düşürücü süre içerisinde iadesinin talep edilmesi gerektiği, borcun zamanaşımına uğradığı ve zamanaşımına uğramış borcun ödendiğinin, İstanbul Anadolu 16. İcra Hukuk Mahkemesi 2022/36 Esas, 2022/128 Karar sayılı kararının İstanbul Bölge Adliye Mahkemesi 20.
 
@@ -166,6 +174,8 @@ Taraflar arasında, 2004-2008 yılları arasında ticari ilişki bulunduğu ve t
 
 ## İstanbul BAM 44. HD 2026/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192717900)
+
 Davacı vekili dava dilekçesinde özetle; İstanbul 1.İcra Müdürlüğünün ...
 
 …
@@ -184,6 +194,8 @@ Dolayısıyla davalı tarafın dayandığı deliller kapsamında, delil başlang
 
 ## İstanbul BAM 16. HD 2026/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193371500)
+
 Davacılar vekili dava dilekçesinde özetle; davacılar aleyhine, alacaklısı ... A.Ş olan İstanbul ... İcra Müdürlüğü'nün ...
 
 …
@@ -200,6 +212,8 @@ Davacıların bonodan kaynaklı takipte borçlu olmadıklarının tespiti talebi
 Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189141200)
 
 GEREKÇE : Dava, zamanaşımına uğramış bonolara dayanılarak yapılan genel haciz yolu ile icra takibi nedeniyle menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 

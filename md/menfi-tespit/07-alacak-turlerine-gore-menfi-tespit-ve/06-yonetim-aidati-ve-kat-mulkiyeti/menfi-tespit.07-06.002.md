@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058274300)
+
 İlk derece mahkemesince, genel kurul kararının iptali ve menfi tespit davası, davacıya gönderilen her iki ihtarnamedeki borç miktarının gerçek ve kişisel borç miktarını yansıtmadığı gerekçesiyle, kabul edilmiş, davalı kooperatifin 10.06.2018 tarihli 2017 yılı olağan genel kurul toplantısında davacının üyelikten ihracına ilişkin 9 ncu maddesinin iptaline, davacının talebi ile bağlı kalınarak davalıya 5.000,00TL ile borçlu olmadığının tespitine karar verilmiştir.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Somut olaya döndüğümüzde, menfi tespit davası şüphesiz ayrı bir davaya konu olabileceği gibi talep olmadan hüküm altına almak da mümkün değildir. O halde, her iki talebin birlikte görülmesi nedeniyle davaların yığılması (objektif dava birleşmesi) söz konusudur. İhraç kararının yerinde olup olmadığının denetimi bakımından yapılacak borç incelemesi ise ayrı bir konudur. Bu inceleme menfi tespit talebi olmasa da yapılacaktır. Bu nedenle ihraç kararının yerinde olup olmadığının denetimi açısından aidat borcu incelemesi nedeniyle her iki davanın birlikte değerlendirilerek miktar itibariyle kesin olan talep bakımından yasa yolu (temyiz) incelemesi yapmak yerinde olmamıştır.
 
 ## Yargıtay 5. HD 2024/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021203300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın reddine, birleştirilen davanın kısmen kabulüne karar verilmiştir.
 
@@ -50,6 +54,8 @@ Asıl dava davacısı birleştirilen dava davalısı ... vekilinin yerinde gör�
 
 ## Yargıtay 5. HD 2023/9200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987870900)
+
 Mahkemece bozma kararına uyularak yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -65,6 +71,8 @@ Yargıtay (Kapatılan) 20. Hukuk Dairesince yapılan inceleme sonucunda, davalı
 Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 5. HD 2023/8418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972323300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
 
@@ -86,6 +94,8 @@ Davalı vekilinin temyiz itirazlarının yerinde olmadığından usul ve kanuna 
 
 ## Yargıtay 8. HD 2023/4392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954291700)
+
 …
 
 ... 2. Asliye Hukuk Mahkemesince yetki yönünden davanın usulden reddine karar verilmesi sonrası talep üzerine dosyanın gönderildiği ... 6. Asliye Hukuk Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davalı ... tarafından imzalanmış 30.08.2009 tarihli üye kayıt formu bulunduğu, 06.10.2020 tarihli genel kurul hazirun cetvelinde de davacının imzasının bulunduğu, 09.10.2010 tarihindeki olağanüstü genel kurulda da yönetim kurulu asil üyeliğine seçildiği ve başkan yardımcısı olduğu, ... 8. Noterliğince düzenlenen 01.11.2011 tarihli ve 28149 ... yazı ile dernek üyeliğinden istifa ettiği, dolayısıyla birleşen dava davacısının birleşen dava davalısı derneğin üyesi olmadığı yönündeki iddiasının doğru olmadığı, istifasının derneğe tebliğ edildiği tarih olan 11.11.2011 tarihine kadar aidat ödeme yükümlülüğünün bulunduğu gerekçesiyle asıl davanın kısmen kabulüne kısmen reddine, ... 1.
@@ -96,6 +106,8 @@ Davalı vekilinin temyiz itirazlarının yerinde olmadığından usul ve kanuna 
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019226400)
 
 Davacı yüklenici vekili dava dilekçesinde özetle; müvekkili ile davalı arasında, davalıya ait konutların kuzey yönüne bakan dış cephelerinin tamamına ilişkin pencere söveleri, konsol çıkmazları, çatı saçakları ve tüm işlerinin yapımı için 01.08.2010 tarihinde sözleşme imzalandığını, sözleşme gereği müvekkili şirketin tüm edimlerini yerine getirdiğini, davalı şirket tarafından avans mahiyetinde müvekkili şirket hesabına 40.000,00 TL ödeme yapıldığını, işlerin tamamlanmasına rağmen bakiye ödemenin yapılmadığını, davalıya ihtarname gönderildiğini, ödeme yapılmaması üzerine alacağın tahsili amacı ile İstanbul 4. İcra Müdürlüğünün 2012/25993 Esas sayılı dosyası ile icra takibi başlatıldığını ve davalının itirazı üzerine takibin durduğunu ifade ederek, itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -114,12 +126,14 @@ Ağır Ceza Mahkemesinin 2017/381-2020/229 E-K sayılı dosyası incelendiğinde
 
 ## Yargıtay 6. HD 2023/3225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964069100)
+
 Davacı vekili; müvekkilinin 13.11.2007 tarihinde ödeme güçlüğü çeken davalı kooperatife 330.000 Euro borç verdiğini, borcun teminatı olarak kooperatife ait 12 dairenin davacıya devredildiğini, taraflar arasında düzenlenen 29.11.2007 tarihli ek protokol ile borca karşı teminat olarak verilen 12 adet daireden dolayı davacıdan kooperatif aidatı, yönetim gideri namı altında ücret talep edilemeyeceğinin kabul edildiğini, vadesi geldiği halde ödeme yapılmaması sebebiyle senedin zamanaşımına uğramaması için davacı tarafından Ankara 16.
 
 …
 
-Davalı vekili cevap dilekçesinde; davacının kendi şikayetleri sonucu tefecilikten hüküm giydiğini, davacının kooperatife 420.000,00 TL para verdiğini, buna karşılık kooperatif yöneticilerinden 330.000,00 Euro senet aldığını, bu senedin kooperatif kayıtlarında ve muhasebe kayıtlarında belirtilmediğini, protokol ile davacıya 12 adet dairenin teminat olarak davacıya verilmesinin kararlaştırıldığını, ancak davacının sonradan fikrini değiştirerek kooperatife ortak olduğunu, eski yöneticilerle iş birliği yaparak 29.11.2017 tarihli ek protokolü düzenleyerek icra dosyasına itiraz ettiklerini, ek protokolün aslında 2010 yılında düzenlendiğini, müvekkilinin 2008 yılı sonu itibarı ile iflas ettiğini, iflas etmesi sebebiyle hak sahibi olduğu 12 dairenin iflas dairesinin tasarrufuna geçeceği endişesi 330.000,00 Euro bedelli senedi düzenleyip iflas idaresine kayıt ettirdiklerini, ancak işbirlikçi kooperatif yöneticilerinin ceza alacaklarından korkmaları üzerine 29.12.2009 tarihli dilekçede Süleyman Tok'un iflas masasına alacak olarak kayıt ettirdikleri senetle ilgili olarak kooperatifin borcu olmadığını, bu kişiye kooperatifin 12 adet dairesinin 420.000,00 TL karşılığında şartlı üye olarak
-verildiğini beyan ettiklerini, kooperatifin 330.000,00 Euro borçlu olmadığına dair menfi tespit davası açıldığını ancak eksik inceleme sonucu kooperatif aleyhine sonuçlandığını ve Yargıtay'ın onadığını, 13.11.2007 tarihli protokolün tek ve gerçek protokol olduğunu ve kooperatifin tümüyle borç ödenene kadar sadık kaldığını ve 12 adet dairenin tasarrufunun davacıya bırakıldığını, davacının yakıt paralarını ödememesi nedeniyle icraya verildiğini, davacı yanın 330.000,00 Euro bedelli senedin ödenmesi için taraflar arasında uzlaşmaya varıldığında imzalanan 27.11.2015 tarihli protokol gereği; davacının faiz alacağından vazgeçtiğini, kooperatifin de 90.000,00 Euro bedelli açmış olduğu davadan ve aidat alacakları için açmış oldukları icra takibinden vazgeçtiklerini, lâkin müvekkilinin yakıt bedelleri için yapmış olduğu icra takibinden Kızılcahamam icra müdürlüğünün 2014/645 esas sayılı dosyasından vazgeçmediğini, uzlaşma protokolünde de bu icra dosyasına yer verilmediğini belirterek hukuki dayanaktan yoksun davanın esastan reddi ile davacının %20 tazminata mahkûm edilmesine talep etmiştir.
+Davalı vekili cevap dilekçesinde; davacının kendi şikayetleri sonucu tefecilikten hüküm giydiğini, davacının kooperatife 420.000,00 TL para verdiğini, buna karşılık kooperatif yöneticilerinden 330.000,00 Euro senet aldığını, bu senedin kooperatif kayıtlarında ve muhasebe kayıtlarında belirtilmediğini, protokol ile davacıya 12 adet dairenin teminat olarak davacıya verilmesinin kararlaştırıldığını, ancak davacının sonradan fikrini değiştirerek kooperatife ortak olduğunu, eski yöneticilerle iş birliği yaparak 29.11.2017 tarihli ek protokolü düzenleyerek icra dosyasına itiraz ettiklerini, ek protokolün aslında 2010 yılında düzenlendiğini, müvekkilinin 2008 yılı sonu itibarı ile iflas ettiğini, iflas etmesi sebebiyle hak sahibi olduğu 12 dairenin iflas dairesinin tasarrufuna geçeceği endişesi 330.000,00 Euro bedelli senedi düzenleyip iflas idaresine kayıt ettirdiklerini, ancak işbirlikçi kooperatif yöneticilerinin ceza alacaklarından korkmaları üzerine 29.12.2009 tarihli dilekçede ...'un iflas masasına alacak olarak kayıt ettirdikleri senetle ilgili olarak kooperatifin borcu olmadığını, bu kişiye kooperatifin 12 adet dairesinin 420.000,00 TL karşılığında şartlı üye olarak verildiğini
+beyan ettiklerini, kooperatifin 330.000,00 Euro borçlu olmadığına dair menfi tespit davası açıldığını ancak eksik inceleme sonucu kooperatif aleyhine sonuçlandığını ve Yargıtay'ın onadığını, 13.11.2007 tarihli protokolün tek ve gerçek protokol olduğunu ve kooperatifin tümüyle borç ödenene kadar sadık kaldığını ve 12 adet dairenin tasarrufunun davacıya bırakıldığını, davacının yakıt paralarını ödememesi nedeniyle icraya verildiğini, davacı yanın 330.000,00 Euro bedelli senedin ödenmesi için taraflar arasında uzlaşmaya varıldığında imzalanan 27.11.2015 tarihli protokol gereği; davacının faiz alacağından vazgeçtiğini, kooperatifin de 90.000,00 Euro bedelli açmış olduğu davadan ve aidat alacakları için açmış oldukları icra takibinden vazgeçtiklerini, lâkin müvekkilinin yakıt bedelleri için yapmış olduğu icra takibinden Kızılcahamam icra müdürlüğünün 2014/645 esas sayılı dosyasından vazgeçmediğini, uzlaşma protokolünde de bu icra dosyasına yer verilmediğini belirterek hukuki dayanaktan yoksun davanın esastan reddi ile davacının %20 tazminata mahkûm edilmesine talep etmiştir.
 
 …
 
@@ -130,6 +144,8 @@ Bölge Adliye Mahkemesi yukarıda tarih ve sayıları belirtilen kararı ile; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982835200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 12/09/2009 tarihli genel kurul kararına istinaden kooperatif tarafından peşin ödeme karşılığı üye kaydı yapıldığını, peşin ödemeli üye olduğunun göz ardı edilerek ve kooperatifin aidat ödemeli üyeler gibi değerlendirip borç çıkarak üyelikten ihraç kararı verildiğini, müvekkilinin kooperatife borcunun bulunmadığını ileri sürerek ihraç kararının iptaline, müvekkilinin kooperatif üyesi olduğunun tespitine karar verilmesini talep etmiştir.
 
@@ -147,6 +163,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 9. HD 2022/13006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859173400)
+
 Mahkememiz dosyası ile birleşen ... 8.... Mahkemesinin 2011/204 esas sayılı dava dosyasında bu dosyanın davacısı... sendikasının , davalı tarafça... sendikasına yönelik kambiyo senedine dayalı icra takibinde davacı sendikanın davalıya (DİSK 'e ) üyelik aidatı borcu bulunmadığından dolayı , borcu bulunmadığının tespitine ve yapılan ödemenin istirdatına yönelik olduğu , birleşen dosyada 2004 yılı Haziran ile 2009 yılı Şubat ayları arasında davacı... sendikasının , davalı DİSK 'e aidat borcundan dolayı davalı tarafça ... 3.İcra Müdürlüğünce kambiyo senedine bağlı olarak icra takibinde bulunduğu, icra takibi sonucunda ... 3.İcra Müdürlüğünün 2009/25634 esas sayılı icra dosyasında 135.127,71 TL asıl alacak ve 6.809,41 TL işlemiş faiz ve %0 30 komisyon bedeli olmak üzere 142.342,50 TL alacağın tahsil edildiği, bilirkişi tarafından yapılan hesaplamalarda yukarıda esas dosya açısından anlatıldığı şekilde 2821 sayılı kanunun 23. Maddesi ve davalı Konfederasyon tüzüğünün 28.
 Maddeleri gereğince davalı sendikanın , davacı sendikadan aidat borcu almaya hakkı olduğu , davacı... tarafından davalı sendikaya 2004 yılı Ocak ayından 2009 yılı Şubat ayları arasında toplam yapılan ödemeler mahsup edildiğinde 14.088,87 TL aidat borcu bulunduğu yapılan bilirkişi incelemesi sonucu anlaşılmakla...” gerekçesiyle asıl davanın kısmen kabulüne, birleşen davanın kabulüne karar verilmiştir.
 
@@ -155,6 +173,8 @@ Maddeleri gereğince davalı sendikanın , davacı sendikadan aidat borcu almaya
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/3804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791341000)
 
 Davacı vekili dava dilekçesinde özetle, parasal yükümlülüklerini yerine getirmediği iddiasıyla davalı kooperatif tarafından müvekkilinin üyelikten ihracına karar verildiğini, müvekkilinin yaptığı iş bedeli nazara alındığında; esasen kooperatiften alacaklı çıkacağını ileri sürerek, davalı kooperatifin 22/07/2017 tarihli genel kurul toplantısında alınan ihraç kararının iptaline, müvekkilinin kooperatife yaptığı elektrik iş bedelinin aidat borcuna mahsup edilerek yapılan iş karşılığı müvekkilinin kooperatife aidat borcu olmadığının tespitine, aidat borcu olmaması halinde davalı kooperatiften alacağı olup olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -169,6 +189,8 @@ Anılan karara karşı davacı vekilince istinaf yoluna başvurulması üzerine 
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 04.01.2021 tarih ve 2019/2575 esas 2021/2 karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının davacıyararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754813000)
 
 Davacı vekili, müvekkilinin dava dışı yükleniciye davalı kooperatife yaptığı sıhhi tesisat işi karşılığında verilen daireyi satın aldığını, davalı kooperatifin karar defterine bu hususun kaydedildiğini, devralınan daireye ilişkin kooperatife bir borç olmadığı hususunda anlaşma sağlandığını ancak davalı kooperatif tarafından davacıya daireye ilişkin aidat borçlarının ödenmediği bildirilerek kooperatif yönetim kurulunun 21.11.2013 tarih ve 82 sayılı kararı ile üyelikten ihraç edildiğini, ihraç kararının yasaya ve ana sözleşmeye aykırı olduğunu ileri sürerek, ihraç kararının iptaline, davacının davalı kooperatife borcu olmadığının tespitine, bu taleplerinin kabul görmemesi halinde fazlaya dair haklarının saklı kalmak kaydıyla üyelikten kaynaklı ödenen 17.000,00 TL’nin 29.09.2003 tarihinden itibaren işleyecek faizi ile birlikte davalı kooperatiften tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -188,6 +210,8 @@ Birleşen davayı, davacı taraf temyiz etmiş davalı taraf temyiz etmemiştir.
 
 ## Yargıtay 4. HD 2020/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592597700)
+
 Davacı vekili; müvekkili bankanın alacağının tahsili için 21/05/2015 tarihinde 4.596,838,14 TL takip miktarı üzerinden mülkiyeti dava dışı Öziçler Plastik Ürün Gıda Sanayi ve Ticaret Limited Şirketi'ne ait, davalı OSB sınırları içerisinde yer alan ve üzerinde rehin hakkı sahibi olduğu 84 ada 2 parselde kayıtlı fabrika binası ve arsa vasıflı taşınmazın satılarak paraya çevrilmesi talebiyle İstanbul 10. İcra Müdürlüğünün 2015/2450 esas sayılı dosyasında takip başlatıldığını, borçlu firmanın iki ayrı taşınmazda faaliyet gösterdiğini, sadece bir tanesinde davacı bankanın ipoteği ve satış talebi bulunduğunu, 26 Ağustos 2016 tarihinde Samsun 3.
 
 …
@@ -205,6 +229,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan Bölge Adliye Mahkemesi k
 
 ## Yargıtay 20. HD 2019/6898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548439200)
+
 Mahkemece davanın kısmen kabülü ile davacının ... 16 İcra Müdürlüğünün 2011/4623 E. sayılı dosyasında yönelik olarak 49.628,02 TL borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 Dava, menfi tespit istemine ilişkindir.
@@ -221,6 +247,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 3. HD 2019/6083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524462600)
+
 Davalı, davanın reddini istemiştir.
 
 …
@@ -232,6 +260,8 @@ Davada, aylık aidat tutarının 100 USD olduğunun belirlenmesi ile davalının
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 23. HD 2019/2797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514775800)
 
 Davacı vekili yetkisiz ... Asliye Ticaret Mahkemesine verdiği dava dilekçesinde, müvekkili kooperatifin bir dönem yöneticiliğini yapan davalının, kooperatif aleyhine, huzur hakkı alacağı, yönetim kurulu üyesi olduğu dönemde yaptığı harcamalar ve iş takip sözlemesi nedeniyle alacaklı olduğunu iddia ettiği toplam 33.144,12 TL'nin tahsili amacıyla takip başlatıldığını, usulüne uygun tebligat yapılmaması nedeniyle takibe itiraz edilmediğini, davalının huzur hakkı alacağı bulunmadığı gibi davalı ile yapılan sözleşmenin de geçersiz olduğunu ileri sürerek, takip konusu borç nedeniyle kooperatifin borçlu olmadığının tespitine ve yapılan ödemelerin istirdadına karar verilmesini talep ve dava etmiştir.
 
@@ -246,6 +276,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlar
 
 ## Yargıtay 20. HD 2019/2624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/502114400)
+
 Mahkemece 2013/1063 E. - 2015/193 K sayılı kararı ile davanın kabülü ile davalı tarafından davacı aleyhine ... 9.
 
 …
@@ -257,6 +289,8 @@ Dosyadaki bilgi ve belgelerin incelenmesinde taraflar arasındaki uyuşmazlığ�
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2019/2122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490409700)
 
 Somut olayda, davacı-karşı davalının açtığı davada itirazın iptali, davalı- karşı davacı tarafından davalı derneğe üye olmadığı ile üyelik aidatının tahsili için yürütülen icra takibinden dolayı borçlu olmadığının tespiti için ... 2. Asliye Hukuk Mahkemesinde dava açıldığı, davalı derneğin tüzüğünde merkezinin ... (... Adliyesi yargı çevresinde) olarak belirtildiği anlaşılmaktadır. Derneklerle ilgili mevzuatta dernek ile üyeler arasındaki davaların dernek merkezinin bulunduğu yerdeki Mahkemede bakılacağına dair yetki kuralı kesin nitelikte olup kamu düzenine ilişkin olduğundan Mahkemece re'sen gözönüne alınması gerekir. Bu durumda Mahkemece kesin yetki kuralı gereği derneğin merkezinin bulunduğu ... Asliye Hukuk Mahkemesinin yetkili olduğu gözetilerek dava dilekçesinin yetkisizlik nedeniyle reddine karar verilmesi yerine işin esasına girilerek asıl ve birleşen davanın kısmen kabulüne karar verilmesi doğru görülmemiştir.
 

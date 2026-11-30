@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2022/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775628200)
+
 Davacı vekili özetle; davalının yüklenicisi olduğu iş kapsamındaki gözlem kulesi makaslarının elektrikli kontrol kumandası, kablaj işleri ve elektrik panosu imalatlarının müvekkili tarafından üstlenildiğini, sözleşmeye uygun olarak tamamlandığını, davalının ürünlerin ayıplı olduğunu, testlerde problem yaşandığını öne sürdüğünü, 53.216,82 Euro (343.168,66 TL) için fatura düzenlendiğini, tahsil için başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu, müvekkilinin zorunlu arabuluculuk yoluna başvurduğunu, davalının 08.08.2019 tarihinde 268.168,66 TL ödeme yaptığını, takipten önce iş avansı olarak davalının ödediği 75.000 TL için feragat edildiğini, davalının 268.168,66 TL üzerinden tahsil harcı, başvuru harcı ve masrafları, icra vekalet ücreti ve icra inkar tazminatı ödemesi gerektiğini, icra müdürlüğünün güncel dosya hesabı çıkartılması talebine 4.371,58 TL harcın yatırılması halinde karar verilmesine karar verdiğini öne sürerek icra takibine vaki itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 Davalı vekili özetle; henüz muaccel olmamakla birlikte müvekkilinin takipten sonra 08.08.2019 tarihinde cari hesapta görünen 268.168,66 TL'yi ödediğini, davacının takip başlatırken takipten önce ödenmiş olan 75.000 TL avans ödemesini dikkate almadığını, daha sonra icra dosyasına 75.000 TL için feragat dilekçesi verdiğini, alacağın likit olmadığını, davacının dava açmakta hukuki yararının bulunmadığını, müvekkilinin takip tarihinden sonra, arabuluculuk görüşmesinden önce ödeme yaptığını, davacının tahsil ederken ihtirazi kayıt ileri sürmediğini, feri borçların sona erdiğini, faturaya konu ürünlerin tam ve eksiksiz olarak teslim edilmediğini, imalatın kurulumunun Katar'da yapılarak test edildiğini, sorunların tespit edildiğini, belirttiği e-posta yazışmalar ile tutanaklar ve cevabi ihtarnamesinde davacının eksiklik ve sorunları kabul ettiğini, sorunları gidermek için davacının Katar'a gittiğini, edimini zamanında ifa etmediğini savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -36,6 +38,8 @@ Davalı tarafça yapılan iş bu ödemenin TBK'nun 100.maddesi uyarınca önceli
 
 ## İstanbul BAM 16. HD 2022/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744310600)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 13.06.2019 tarih ve 2018/178 Esas - 2019/260 Karar sayılı kararıyla; "... yapılan yargılama, davacı tarafın iddiaları, tanzim olunan bilirkişi raporu ve tüm dosya kapsamı birlikte değerlendirildiğinde; taraflar arasında 07/05/2019 tarihli Müzik Eserleri Yayın İzin Sözleşmesi imzalandığı, sözleşmeye istinaden davacı tarafça düzenlenen faturaların ödenmemesi üzerine İstanbul ...
 
 …
@@ -48,6 +52,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf talebinin HMK'n
 
 ## İstanbul BAM 15. HD 2022/552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748688500)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:Dava, eser sözleşmesi niteliğindeki fason imalat sözleşmesinden kaynaklanan alacağın temliken tahsili için yapılan icra takibine vaki itirazın iptali, takibin devamı ve icra inkar tazminatı talebine ilişkin olup, mahkemece davanı reddine dair verilen karara karşı davacı tarafça istinaf talebinde bulunulmuştur.Davacı vekili, müvekkili şirketin dava dışı ... Tic. Ltd. Şti.'den alacaklı olduğunu, müvekkili şirketin borçlusu ...'in borcuna karşılık olmak üzere, davalı şirketten olan alacaklarını müvekkili şirkete temlik ettiğini, bu temliklerin Bakırköy ... Noterliği'nin 28/08/2015 tarih ve ... yevmiye numaralı 61.034,85 Euro bedel ve Bakırköy ...
 Noterliği'nin 27/08/2015 tarih ve ... yevmiye numaralı 54.349,88 Euro bedel ile yapıldığını ve dava konusu temliklerin davalı şirkete tebliğ edildiğini, davalı tarafça, alacağın devrine ilişkin herhangi bir itirazda bulunulmamakla beraber, tebliğden sonra 15/09/2015 tarihinde 27.111,80 Euro ve 06/10/2015 tarihinde 55.590,18 Euro ödeme yapıldığını, bu ödemelere ilişkin bir uyuşmazlık bulunmadığını, ancak bakiye 32.682,75 Euro devredilen alacağa ilişkin herhangi bir ödeme yapılmaması nedeniyle müvekkili tarafından davalı hakkında Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyasından takip yapıldığını, davalının itirazı üzerine takibin durdurulduğunu ileri sürerek itirazın iptaline, takibin devamına ve davalının icra inkar tazminatı ile sorumlu tutulmasına karar verilmesini talep ve dava etmiştir.
 
@@ -56,6 +62,8 @@ Noterliği'nin 27/08/2015 tarih ve ... yevmiye numaralı 54.349,88 Euro bedel il
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 3. Asliye Ticaret Mahkemesi'nin 08/04/2019 tarih, 2016/45 Esas, 2019/420 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2022/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749098800)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, eser sözleşmesi niteliğindeki imalat sözleşmesinden kaynaklanan yüklenici tarafından taşerona karşı eksik iş bedeli ve bu nedenle yapılan masrafın tahsili için yapılan icra takibine vaki itirazın iptali, takibin devamı ve icra inkar tazminatı talebine ilişkin olup, mahkemece davanın reddine dair verilen karara karşı davacı tarafça istinaf talebinde bulunulmuştur. Davacı vekili, taraflar arasında müvekkiline ait arsa üzerine 20 daire ile 1 dükkandan oluşan inşaatta yapılacak imalatların ifası için 04/01/2013 ve 18/03/2013 tarihlerinde iki adet sözleşme akdedildiğini, ancak davalının sözleşme ile yükümlendiği edimlerini gereği gibi yerine getirmediğini, bunun üzerine ve davalının işyerini terk etmesi nedeni ile anılan sözleşmelerin davacı müvekkili şirket tarafından sözleşmelerin Beyoğlu ... Noterliği'nin 02/05/2014 tarih, ... yevmiye numaralı ihtarnamesi ile feshedildiğini, davalı şirketin yerine getirmediği eksik işlerin tespiti için müvekkili tarafından İstanbul Anadolu 19.
 Sulh Hukuk Mahkemesi'nin 2014/40 D.İş sayılı dosyasından yaptırılan tespit akabinde hazırlanan bilirkişi raporunda eksik işlerin tamamlanması için gerekli bedelin toplam 102.000,00 TL+KDV olarak tespit edildiğini, bunun üzerine müvekkili tarafından davalı hakkında eksik iş bedelinin tahsili için İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile takip yapıldığını, davalı şirketin yetki itirazında bulunması üzerine dosyanın İstanbul Anadolu ...İcra Müdürlüğü'nün ... Esas sayılı dosyasına kayıt edildiğini, davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek itirazın iptaline, takibin devamına ve davalının icra inkar tazminatından sorumlu tutulmasına karar verilmesini talep ve dava etmiştir.
@@ -66,10 +74,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 13. HD 2022/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744280100)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: Dava, icra müdürlüğünce yapılan icra takibine İİK 67.maddesi uyarınca itirazın iptali ile icra inkar tazminatına hükmedilmesi talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda; Davanın kısmen kabulüne, davalının İstanbul Anadolu ... İcra Müdürlüğüne ... sayılı dosyasına yapmış olduğu itirazın iptali ile takibin; esnek hesap ve business kartı için 71.876,77 TL. asıl alacak, 4.984,99 TL. gecikme faizi, 222,01 TL. faiz vergisi, 643,60 TL. masraf olmak üzere aynen devamına, DBS ve diğer alacaklar için 4.273,21 TL. Asıl alacak, 319,07 TL. gecikme faizi, 15,96 TL. faiz vergisi olmak üzere aynen devamına, Fazlaya ilişkin itirazın iptali isteminin reddine, Asıl alacak 76.149,98 TL.nin %20'si İcra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir. İlk derece mahkemesi kararına karşı davacı tarafından istinaf kanun yoluna başvurulmuştur.
 29906 Sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2021 yılı için HMK'nun 341/2. maddesindeki kesinlik sınırı 5.880,00.TL olmuştur. Dava değeri 87.938,91.TL olup, mahkemece kabul edilen miktar toplam 82.335,61.TL, reddedilen miktar ise 5.603,30.TL'dir. Davacı tarafça reddedilen miktar istinaf konusu edilmekte olduğuna göre istinafa konu miktar 5.603,30.TL olup, ilk derece mahkemesi kararının istinafa konu kısmı kesin niteliktedir. Miktar olarak kesin nitelikteki karar ile ilgili olarak yerel mahkemece karara karşı kanun yolunun açık olduğunun belirtilmesinin de sonuca bir etkisi bulunmamaktadır. Bu nedenle, davacının istinaf başvurusunun 6100 sayılı HMK' nın 341 ve 352/1 maddesi gereğince usulden reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2022/533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787834000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; " ... Davacı taraf 6100 sayılı HMK'nın 145.
 
@@ -90,6 +102,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilin istina
 
 ## İstanbul BAM 12. HD 2022/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761374300)
+
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, davacının icra takibine konu ettiği cari (açık) hesaba dayanan alacağa ilişkin faturaların taraf defterlerinde kayıtlı olduğu, davacının defterlerinde takip tarihi itibariyle davacının davalı şirketten 216.657,64-TL alacaklı olduğu, davalının defterlerinde ise takip tarihi itibariyle davalının davacı şirkete 216.741,10-TL borçlu olduğu, taraf ticari defterleri arasındaki cari hesap farkının 83,46-TL olduğu, bu fark sebebinin davalının ticari defterlerine kayıtlı olan 02/08/2012 tarihli 38.976-TL tutarlı faturanın davacı ticari defterlerinde 14/08/2012 tarihinde 39.054,54-TL tutarlı olarak kaydedilmesinden kaynaklandığı, davacı defterlerindeki 216.657,64-TL alacak tutarının davalının ticari defterlerine göre davalının davacıya olan borç rakamlarının takip tarihi itibariyle birbiriyle uyumlu olduğu, davalının vadesi gelmiş bir bakiyenin olmadığı ile tam ve eksiksiz olarak ürünlerin sevkiyatının yapılmadığı savunmasında bulunmuş ise de bunun ispatlanamadığı, böylece davanın 216.657,64-TL alacak yönünden ispatlandığı gerekçesi ile itirazın asıl alacak yönünden kısmen iptaline, alacak likit olduğundan davacı lehine icra inkar tazminatı verilmesine karar verilmiştir.
 
@@ -106,6 +120,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## Kayseri BAM 6. HD 2022/471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732580600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkeme kararında "...Somut olayda, davalılara çıkarılan 17/09/2020 tarihli noter kat ihtarında borçlulara 3 günlük süre verilmiştir, davalı ...'ya 18/09/2020 tarihinde ve ... firmasına ise 22/09/2020 tebliğ edilmiştir. Anılan gerekçeler uyarınca davalı ... firması 29/08/2019 tarihinde ve davalı ... ise 22/09/2020 temerrüde düşürülmüştür.
 
 …
@@ -120,6 +136,8 @@ Bilindiği üzere İİK'nun 67/1. maddesine göre "Bu davada borçlunun itirazı
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 18/11/2021 tarih ve 2021/186 E - 2021/1022 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2022/458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728470200)
 
 İstanbul ...İcra Müdürlüğünün ... sayılı dosyasında davacı tarafından davalı hakkında 15.048,45 asıl alacak,2.686,46 TL işlemiş faiz17.734,91 TL toplam alacağın tahsiline dair yapılan ilamsız takibin itiraz üzerine durdurulduğu anlaşılmıştır. Mahkeme, OHAL KHK 2/2 hükmü uyarınca; hazineye devrolunan şirketlerin her türlü malvarlığı, hak ve alacaklarının bedelsiz hazineye devredilmiş sayılacağı düzenlenmiş olup güvence bedeli de bu kapsam dahilinde değerlendirildiği,davalı ...'ın 667 Sayılı KHK ile kapatılan ... İşletmeleri Ticaret A.Ş.'den olan alacakları için 670 sayılı KHK'nin 5. Maddesi uyarınca; KHK yayım tarihinden itibaren (17.08.2016) 60 günlük hak düşürücü süre içinde elindeki belge ve bilgiler ile başvuru yaptığına dair dosyada somut delil bulunmadığı ,davalı kuruma güvence ödenmesi yönündeki yazının 29.06.2017 tarihinde tebliğ edildiği, ödeme için 15 günlük mehil verildiği , 14.07.2017 tarihinde davalının temerrüde düştüğü,alınan bilirkişi raporunda, davalı ...'ın, KHK hükümlerine göre, kapatılan ...
 İşletmeleri Ticaret A.Ş.'nin 45.421,53-TL güvence bedelini borç olarak, bu kurumun kapatıldığı tarihten itibaren 3 ay içinde hazineye bildirmesi, yine fatura alacağına mahsup ettiği 15.048,45-TL'yi de alacak olarak Hazineye bildirmesi gerektiğini,KHK hükümlerine göre, İstanbul ...İcra Dairesi ... E. sayılı dosyasında ...'ın borca/takibe itirazının yerinde olmadığı,takip tarihi 08.07.2019 itibariyle alacaklı Maliye Hazinesi'nin borçlu .. AŞ'den 15.048,45 TL ana para, 2,686,46 TL takip öncesi faiz olmak üzere toplam 17.734,91 TL alacaklı olduğu,alacağın likit olduğu ,HUAK 18/A-(13) .madde hükümleri gereği hükümleri gereğince arabuluculuk gideri olarak Arabuluculuk Dava Şartı Dosya No: ... sayılı dosyasından arabulucuya 1320 TL tarife bedeli üzerinden kesilen davalı aleyhine arabulucuk giderlerinin de yükletilmesi gerektiği gerekçesiyle; "Davacı tarafından davalı aleyhine açılan davanın kabulü ile; İstanbul ... İcra Müdürlüğünün ... E.

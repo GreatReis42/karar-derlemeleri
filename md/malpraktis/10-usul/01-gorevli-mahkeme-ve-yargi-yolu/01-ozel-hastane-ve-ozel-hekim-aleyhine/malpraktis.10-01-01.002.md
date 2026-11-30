@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/10356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227139500)
+
 Davacılar, Gökçen ve ..., çocukları olan ... davalı hastanede, diğer davalı doktor tarafından bademcik ameliyatı yapıldığını, ameliyat sırasında çocuğun boğazında gazlı bez unutulduğunun sonradan anlaşıldığını, davalıların kusurlu olduklarını ileri sürerek, toplam 100.000,00 TL manevi tazminatın tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ Davacılar 13.05.2015 tarihinde Tüketici Mahkemesi'ne açtıkları davada, bade
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/5303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216270900)
 
 Davacılar vekili; müvekkili N.... G....'in hamileliği sürecine ilişkin olarak davalı ........ Sigorta A,Ş.
 
@@ -52,6 +56,8 @@ Yerel Mahkeme kararı açıklanan ilkelere uygun bulunduğundan kararın onanmas
 
 ## Yargıtay 4. HD 2016/1982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208004900)
+
 Dava tarihi itibari ile yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 1. maddesinde bu Kanunun amacı; kamu yararına uygun olarak tüketicinin sağlık ve güvenliği ile ekonomik çıkarlarını koruyucu, zararlarını tazmin edici, çevresel tehlikelerden korunmasını sağlayıcı, tüketiciyi aydınlatıcı ve bilinçlendirici önlemleri almak, tüketicilerin kendilerini koruyucu girişimlerini özendirmek ve bu konulardaki politikaların oluşturulmasında gönüllü örgütlenmeleri teşvik etmeye ilişkin hususları düzenlemek şeklinde açıklanmış, aynı kanunun "Tüketici Mahkemeleri" başlığını taşıyan 73/1. maddesinde; "Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir." hükmü düzenlenmiştir. 3/1-l maddesinde ise tüketici işlemi, "Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlem" olarak tanımlanmıştır.
 
 …
@@ -60,19 +66,27 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/19404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380467800)
+
 Asliye Hukuk Mahkemesi; uyuşmazlığın teşhis ve tedavi hizmetinden kaynaklanmakta olup davacıların tüketici (tedavi alıcısı), davalının ise satıcı (hizmet sunucusu) olduğu ve uyuşmazlığın çözümünde Tüketici mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Yargıtay 17. HD 2014/8141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371465400)
+
 Tüketici Mahkemesi ise, taraflar arasındahasta –doktor ilşkisi olduğu, 4077 sayılı anlamda bir uyuşmazlığın bulunmadığı ve uyuşmazlığın genel görevli mahkemelerde çözümleneceği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 17. HD 2012/8530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788367000)
 
 …
 
 ... Tüketici Mahkemesi ise güzellik ve estetik amaçlı sağlık kuruluşlarında tıbbi müdahalelerin sadece tabiplerce yapılabileceği ve davanın vekalet sözleşmesinden kaynaklanması nedeniyle genel mahkemelerde görülmesi gerektiği gerekçesi ile görevsizlik kararı vermiştir.
 
 ## İstanbul BAM 57. HD 2026/1747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219336700)
 
 Davalı ... Anonim Şirketi ve ...vekilinin cevap dilekçesi özetle; davacıya yapılan tıbbi müdahaleler vakıf üniversitesi hastanesinde gerçekleştirildiğinden huzurdaki davanın çözümünde idari yargının görevli olduğunu, ...
 
@@ -86,6 +100,8 @@ Davacının istinaf başvurusunun KABULÜ ile, BAKIRKÖY ... ASLİYE TİCARET MA
 
 ## Adana BAM 17. HD 2026/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189111800)
+
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: ... Sigorta şirketi de maddi tazminat bakımından müşterek müteselsil sorumlu olup, maddi tazminat talebinin bu sigorta yönünden tümden reddi yerinde olmadığını, her ne kadar tazminat miktarının mali mesulüyet poliçesi kapsamında kaldığı ve ihtiyarı mali mesulİyet poliçesi kapsamına girmediği gerekçesiyle reddedilmişse de delillerin değerlendirilmesinde yanılgıya düşüldüğünü, maddi tazminat hesabında 2385,65-TL tedavi gideri için yapılan yakıt giderinin dikkate alınmaması delillerin değerlendirilmesinde hukuka aykırı olduğunu, zarar görenin kurtarılmasının, sağlığının ve çalışma gücünün geri gelmesi v.b. için yapılan, yapılması gerekli olan bütün giderler zarar tutarının belirlenmesinde gözönünde bulundurulması gerektiğini, tedavi için yapılan ulaşım giderlerinin, kusurlu olan tarafa yüklenmesi gerektiğini, ...
 
 …
@@ -93,6 +109,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: ... Sigorta �
 " Somut olayda; davacılar ile davalı doktor ve özel hastane arasındaki ilişki vekalet akdi niteliğindedir. Vekalet akdi, 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanun kapsamına alınmış olup, bu tarihten sonra açılan davalarda, Tüketici Mahkemeleri görevlidir. Nitekim bu husus 6502 sayılı yasanın geçici 1. maddesiyle çözüme bağlanmış durumdadır. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip karara bağlamalıdır.
 
 ## Sakarya BAM 7. HD 2025/1077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154685800)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; görevli mahkemenin asliye ticaret mahkemesi olduğu, arabuluculuk şartının usulüne uygun olmadığı, Tabâbet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanununun açık olduğu, dava konusu kararın müvekkili yönünden bağlayıcı olmadığı, adli tıp raporunun alanının uzmanı olmayan bilirkişilerce oluşturulduğu, kusur dağılımının belirlenmeden ödeme talep edilmesini kabul etmedikleri savunmaları ile davanın reddine, karar verilmesini talep etmiştir.
 
@@ -111,6 +129,8 @@ Uyuşmazlık davacı doktor ile davalı sigorta şirketi arasında yapılan mesl
 
 ## Ankara BAM 23. HD 2024/627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018359000)
+
 Davacı vekili Asliye Hukuk Mahkemesine sunduğu dava dilekçesinde; müvekkilinin 2008 yılında ikinci çocuğuna hamile kaldığını ve hamilelik süresince gerekli muayene ve takibin ... Hastanesinde kadın doğum uzmanı olan davalı ... tarafından yapıldığını, 30.11.2008 tarihinde ise sezaryenla doğumun gerçekleştiğini, davalı doktor tarafından doğum sırasında müvekkilinin sol yumurtalığında bulunan kistin temizlendiğinin söylendiğini, müvekkilinin taburcu edildikten sonra karnında şişlik ve ağrı şikayetlerinin başladığını, gitmiş olduğu muhtelif doktorlarca bu rahatsızlıkların sebebinin teşhis edilemediğini, ... Hastanesinde 03.11.2012 tarihinde yapılan ameliyatında vücudundan etrafı zarla çevrili havlu parçası çıkarıldığını, davalı aleyhine Kayseri 2.
 
 …
@@ -122,6 +142,8 @@ Davalı ... vekili; cevap vermemiştir.
 Karara karşı davacı vekili ile davalı ... vekili tarafından istinaf yoluna başvurulması üzerine Dairemizin 11.05.2022 tarih ve 2018/2792 E., 2022/793 K. sayılı kararıyla; "Somut dava, hekim sorumluluğu ve 6102 sayılı TTK'nın 1401 vd. maddelerinde düzenlenen sigorta sözleşmelerinden doğan riziko tazminatı alacağına ilişkin olduğu gibi, davalı sigorta şirketinin sorumluluğu anılan Kanunun 1473 vd. maddelerinden kaynaklanmakla ihtilafın TTK hükümleri uygulanmak suretiyle çözülecek olması, hekim sorumluluğu açısından ise usul ekonomisi gereği iki davanın birlikte özel yetkili mahkemede görülmesi gerekliliği ve dava tarihinin 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunundan önce olması nedeniyle davaya bakma görevi Asliye Ticaret Mahkemesi'ne ait olduğu halde yerel mahkemece işin esasına ilişkin karar verilmesi doğru görülmemiştir." gerekçesiyle davacı vekili ile davalı ... vekilinin istinaf itirazları incelenmeksizin, HMK'nin 353/(1)-a.3. maddesi uyarınca, esası incelenmeden kararın kaldırılmasına ve davanın yeniden görülüp esası hakkında bir karar verilmesi için dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
 
 ## Antalya BAM 3. HD 2023/2343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980976400)
 
 Davalılar ...
 
@@ -139,6 +161,8 @@ Somut olayda; tedavi hizmetinin hatalı verildiği ve vekalet akdinin yükümlü
 
 ## Ankara BAM 23. HD 2023/1239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915551700)
+
 Davacı vekili; müvekkili ...'ın sigortalı ...'ın çalıştığı davalı şirkete ait ...
 
 …
@@ -146,6 +170,8 @@ Davacı vekili; müvekkili ...'ın sigortalı ...'ın çalıştığı davalı ş
 Somut olayda davacılar tüketici, davalı hastane işleticisi şirket ise ticari ve mesleki amaçla tüketiciye hizmet sunan sağlayıcıdır. Taraflar arasında 6502 sayılı TKHK'nın 3. maddesinde tanımlanan şekilde bir tüketici işlemi bulunduğundan, 6502 sayılı TKHK'nın 73. maddesi gereğince davaya bakma görevi Tüketici Mahkemesi'ne aittir. Görev hususu kamu düzenine ilişkin olduğu gibi HMK'nın 114. maddesine göre aynı zamanda dava şartıdır ve taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir.
 
 ## Adana BAM 5. HD 2023/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880839100)
 
 İlk derece mahkemesince; davanın reddine karar verildiği görülmüştür.
 
@@ -170,6 +196,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a-3 maddes
 
 ## İstanbul BAM 3. HD 2022/1985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784105500)
+
 İnternal nazal valfle kısmi yetersizlik bulunduğu anlaşıldı” denildiğini, yerel mahkeme ortada bir vaat ol- madığından bahisle davanın reddine karar verildiğini, ancak davalı doktorca yapılan operasyonlarda istenilen sonucun elde edilemediğini, davacının halen nefes almakta zorluk yaşadığını, burun delikle- rinin küçük olduğunu ve yumuşak üçgen deprasyonlarının bulunduğunu, Bilirkişi heyetinin “eserin kabul edilecek halde olduğu, malın ayıplı olmadığı” yönündeki yorumlarının bilirkişinin görevlerini aşar nitelikte ve subjektif bir görüş olduğunu, Davalı doktoru sonuca ilişkin vaadini yerine getiremediğini, teslim edilen eserin ayıplı ve kabul edilemez nitelikte olduğunu, aksi yöndeki bilirkişi ve mahkeme görüşünün kabul edileme- yeceğini, Ayrıca dava dilekçesinde;HMK 107. md uyarınca ilerde artırılmak üzere, 10.000,00 TL maddi ve 400,000,00 TL manevi tazminatın karar altına alınmasını talep etmelerine rağmen, maddi tazminat talebi yönünden müvekkili aleyhine 37.150,00 TL vekalet ücreti hesaplanmasının Avu- katlık Kanunu ve Asgari Ücret Tarifesi'ne aykırı olduğunu beyanla kararın kaldırılmasını talep etmiştir.
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava; estetik amaçlı tıbbi müdahaleden kaynaklanan maddi ve manevi tazminat tale- bine ilişkindir. Mahkemenin görevine ilişkin olarak; Mahkemenin görevi dava şartlarından olup yargılamanın her aşamasında re'sen göze- tilmelidir. Dava tarihi itibari ile yürürlükte olan 6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 3. maddesine göre; "Tüketici": ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, "Tüketici İşlemi": mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi" ifade eder.
 
@@ -180,6 +208,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a-3 maddes
 K A R A R: Yukarıda açıklanan nedenlerle; Davacının istinaf talebinin kabulü ile HMK 353/1-a-3 maddesi uyarınca ilk derece mah- keme kararının kaldırılmasına ve dosyanın …
 
 ## İstanbul BAM 37. HD 2020/988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578659300)
 
 K A R A R Dava, maddi manevi tazminat istemine ilişkindir. Bakırköy 2. Tüketici Mahkemesince, "...davacının manevi tazminat ile birlikte ticari kayıplarını talep ettiği, bu nedenle nitelikleri Tüketici yasasında belirtilen Tüketici sıfatını taşımadığı görülmektedir. Bir uyuşmazlığın Tüketici mahkemelerince görülüp sonuçlandırılması için, taraflardan birinin tüketici diğerinin satıcı veya sağlayıcı, aralarındaki ilişkinin de tüketici işlemi niteliğinde olması gerekmektedir. Taşıma ilişkisinin ticaret kanununda düzenlenmiş olması nedeniyle mahkememizce görülen uyuşmazlıkta ticaret mahkemelerinin görevli olduğu anlaşılmış, bu nedenlerle mahkememizin görevsizliği.." kararı verilmiştir. Bakırköy 4. Asliye Ticaret Mahkemesince ise, davacının iş adamı olduğu ve iş seyahati için anılan yolculuğa katılacağını beyan etmiş ise de;hem bu husus ıspatlanmamış olup ,bilet davacı adına kesilmiş olmakla ticari işletmesi ile ilgili hareket ettiği de sabit olmayıp yukarıda anılan içtihat gibi de karşı görevsizlik verilerek dosyanın görevli Bakırköy 4.Tüketici Mahkemesi'ne gönderilmesi gerekçesiyle görevsizliğine karar verilmiştir.
 Somut olayda, Davacının 23/01/2018 tarihinde ... sayılı Muş-İstanbul uçuşu için bilet aldığı, bir saat muş havaalanına giderek check-in işlemlerini yaptırdığı ve valizi ile ruhsatlı silahını teslim ettiği, ardından havaalanında parmağında oluşan kesik için basit tıbbi müdahale ile giderilebilecek bir sağlık sorunu nedeniyle havaalanının revir bölümünde yaklaşık on dakikalık tedavi sonucu biletin bulunduğu, bagajlarını ve ruhsatlı silahını teslim ettiği uçağa binmek için ivedi bir şekilde biniş bölümüne gittiği, Ancak THY personellerinin yolcuyu uçağa biniş kapısında 15 dk. beklettiği, herhangi bir ikaz yapılmadığı ve uçağa alınmadığı, ruhsatlı silahının acele bir şekilde uçaktan alınıp kendisine teslim edildiği, uçağı kaçıran davacının karayolu ile Elazığa gittiği, istanbul için uçak bileti aldığı ve ekstra bagaj parası ödemek zorunda kaldığı şekilde masrafa girdiği, iş adamı olan davacının istanbuldaki işletmesini ilgilendiren önemli bir toplantısına gitmek amacacıyla söz konusu bileti aldığı, bu nedenlerle meydana gelen maddi ve manevi zararlarının tazminini talep ve dava etmiştir. Dava, taraflar arasındaki havayolu yolcu taşıma ilişkisinden kaynaklı tazminat talebine ilişkindir.

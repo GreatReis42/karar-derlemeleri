@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933126500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/09/2022 tarih ve 2022/153 Esas - 2022/575 Karar sayılı kararı ile; " Dava İİK.nın 67.maddesi gereğince açılmış itirazın iptali davasıdır. Davacı vekili 09/09/2022 tarihli UYAP'tan gönderdiği e-imzalı feragat dilekçesi ile; dosyanın davalısı ile anlaşma sağlandığını, anlaşma uyarınca davadan feragat ettiklerini belirtiği, dosyadaki vekaletnameye göre feragat eden davacı vekilinin davadan feragate yetkisinin bulunduğu görülmüştür.
 
 …
@@ -40,6 +42,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 13. HD 2023/1294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929921000)
+
 Bankası A.Ş. arasında 17.11.2008 tarihli 40.000.000,00.-USD kredi limitli genel kredi sözleşmesi akdedildiğini ve kredi kullandırıldığını, ancak borçlular tarafından kredi borcunun ödenmediğini, bu sebeple alacağın tahsiline ve alacağın tahsilini temin için ihtiyati haciz kararı verilmesini talep etmiştir. Mahkemece davacı alacaklı vekilinin ihtiyati haciz talebi kabul edilmek suretiyle taleple bağlı kalınarak 2.000.000,00 TL alacak üzerinden ihtiyati haciz kararı verilmiştir. Davalı vekili tarafından Mahkemece verilen ihtiyati haciz kararına karşı, dava ve ihtiyati haciz talebine ilişkin pasif husumetinin bulunmadığı, arabuluculuk dava şartının yerine getirilmediğini, alacağın zamanaşımına uğradığını, ihtiyati haciz şartlarının oluşmadığını, sözleşmenin temlik ile teminat altına alındığını, yaklaşık ispat koşullarının gerçekleşmediğini, ihtiyati haciz kararının düşük teminat ile verildiğini, ihtiyati haciz kararının yetkisiz Mahkemece verildiğini ileri sürülerek itiraz edilmiştir. Mahkemece davalı vekilinin itirazlarının reddine karar verilmiştir. Davalı vekili istinaf sebebi olarak da aynı sebeplere dayanmıştır.
 Davalı vekili tarafından alacağın zamanaşımına uğradığı ileri sürülmüştür. 2004 sayılı İİK'nın 265. maddesi uyarınca ihtiyati hacze itiraz sebepleri mahkemenin yetkisi, teminat, ihtiyati haczin dayandığı nedenlere ilişkin olabilir. Zamanaşımı defi anılan madde uyarınca ihtiyati hacze itiraz sebebi olarak ileri sürülemez. Bu sebeple davalı vekilinin bu yöndeki istinaf sebepleri yerinde görülmemiştir. 2004 Sayılı İİK'nın 258/1 maddesi uyarınca ihtiyati hacze 50 nci maddeye göre yetkili mahkeme tarafından karar verileceği, aynı Kanunun 50. maddesine göre para veya teminat borcu için takip hususunda HUMK'un yetkiye dair hükümlerinin kıyas yolu ile tatbik olunacağı, şu kadar ki takibe esas akdin yapıldığı icra dairesinin de takibe yetkili olduğu hükümlerini düzenlemiştir. 6100 Sayılı HMK'nın 6. Maddesine (Mülga HUMK 9/1) göre genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.
 
@@ -55,6 +59,8 @@ Ancak gerçek ve tüzel kişilerin taraf ehliyeti vardır (Prof. Dr.
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924630600)
 
 …
 
@@ -85,6 +91,8 @@ Davacı/karşı davalı vekili, SMMM Bilirkişi raporu ile, davalı şirketin ic
 
 ## İzmir BAM 20. HD 2023/812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913730000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili sigorta şirketine, 79229351 numaralı sigorta poliçesi ile kasko rizikolarına karşı sigorta edilmiş bulunan sürücü ... idaresindeki “...” plakalı aracın, 10.01.2020 tarihinde ... ... istasyonu otoban karşı tarafına geçiş yapmak için tünelden geçtiği esnada aracın arıza yapması ve yakın mesafede tesise ait olan su borularından gelen suların tüneli doldurması sonucu yükselen suyun aracın motoruna sirayet etmesi sonucu maddi hasar meydana geldiğini, meydana gelen hasar sebebiyle ... plakalı araç malikine 39.631,00-TL hasar ödemesi yapıldığını, hasar gören araç için yapılan ödemeyle ilgili olarak, davalı ...
 
 …
@@ -111,6 +119,8 @@ Davacı vekilinin yukarıda açıklanan hususlara ilişkin olmak üzere istinaf 
 
 ## İstanbul BAM 53. HD 2023/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933922300)
+
 Buna göre Davacı alacaklı zaman aşımı süresi içinde alacağı için icra takibinde bulunduğundan takip tarihi itibarıyla TBK 154/2 maddesi gereğince zaman aşımı süresi kesilmiş olup takibe itiraz üzerine takibin durduğu 09/12/2016 tarihi itibarıyla zaman aşımı süresi yeniden başlamıştır. Davacı alacaklı TTK 5/A maddesi gereğince dava açmadan önce arabulucuya başvurulması dava şartı olduğundan 09/12/2016 tarihinde yeniden işlemeye başlayan 5 yıllık zaman aşımı süresi dolmadan önce 07/12/2021 tarihinde arabulucuya başvurmuş, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 15. Fıkrası ile zaman aşımı süresi bu tarih itibarıyla durmuştur. Anlaşamaya varılamadığına dair son tutanağının düzenlendiği 07/01/2022 tarihine kadar zaman aşımı süresi işlemeyecektir, Dava da zaman aşımı süresi dolmadan 07/01/2022 tarihinde açılmıştır. Mahkemece zorunlu arabuluculuk başvuru süresince zaman aşımı süresinin duracağı gözetilmeden dava tarihi itibarıyla zaman aşımı süresinin dolduğundan bahisle istinafa konu kararın verilmesi hatalı olmuştur.
 
 …
@@ -118,6 +128,8 @@ Buna göre Davacı alacaklı zaman aşımı süresi içinde alacağı için icra
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, -İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 15/12/2022 tarih, 2022/16 Esas, 2022/897 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885859800)
 
 19/12/2018 tarihli Resmi Gazetede yayımlanarak yürürlüğüne giren 7155 Sayılı Kanunun 20. maddesi ile 6102 Sayılı TTK'ya eklenen 5/A maddesi gereğince ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmasından önce arabulucuya başvurulmuş olmasının dava şartı olarak düzenlendiği, davacı tarafın Asliye Hukuk Mahkemesi'ne dava açarken arabuluculuğa başvurmadığı, dosyanın görevsiz mahkemeden mahkemelerine geldiği esnada da arabuluculuğa başvurulmadığı, davacı tarafa arabuluculuk yönünden muhtıra çıkartıldıktan sonra 08/07/2022 tarihinden sonra arabuluculuğa başvuruda bulunulduğu, 7155 sayılı kanunun 20.maddesiyle 6102 sayılı TTK'nun 5.maddesine eklenen 5/A maddesi gereğince ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvuru yapılması gerektiği, bu hususun dava şartı olduğu, söz konusu davadaki talep para alacağını içerdiğinden arabuluculuk dava şartına tabi olduğu, söz konusu eksikliğin tamamlanabilir dava şartı niteliği taşımadığı, mahkemelerine dava açıldıktan sonra arabuluculuğa başvurulduğu anlaşıldığı şeklindeki gerekçeyle görülmekte olan
 davanın Türk Ticaret Kanunu'nun 5/A, 6325 sayılı Kanunun 18/A-2, Hukuk Mahkemeleri Kanunu'nun 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğu nedeni ile usulden reddine karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri; verilen kararın usul ve yasaya aykırı olduğu, usul ekonomisine de uygun düşmediği, hak arama özgürlüğünü kısıtlar mahiyet taşıdığı, emsal nitelikteki Yargıtay 17. Hukuk Dairesinin 2020/3187 Esas - 2021/762 Karar sayılı içtihatı gözetilerek İstanbul BAM 14. Hukuk Dairesi'nce verilen 2021/321 Esas - 2021/797 Karar sayılı ilamın değerlendirilmediği, bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. Dava; trafik kazasına bağlı olarak oluşan araç hasar bedelini kasko sigorta poliçesi kapsamında ödeyen sigortacının halifiyet kuralları gereğince yaptığı ödemenin rücuen tahsili amacıyla başlattığı icra takibine vaki itirazın iptali isteğine ilişkindir.
@@ -128,6 +140,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 14. HD 2023/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887903700)
+
 Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir." düzenlemesi getirilmiştir. Bu yasal düzenlemeler gereğince 01/01/2019 tarihinden sonra konusu bir miktar paranın ödenmesi talebi ile açılan ticarî davalarda dava açılmadan önce uyuşmazlıkla ilgili arabulucuya başvurup anlaşılamaması halinde son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin dava dilekçesine eklenmesi zorunlu olup, bu zorunluluğa uyulmaması hâlinde mahkemece davacıya son tutanağın sunulması için bir haftalık kesin süre verilmesi zorunludur. Ticari nitelikteki itirazın iptali davalarında da dava açılmadan önce arabuluculuğa başvurulması zorunlu olup ve arabulucuya başvurulmuş olması 6100 sayılı HMK m. 114(2) ve 6102 sayılı TTK m. 5/A hükümleri gereği dava şartı olduğuna karar verdiğinden, eldeki itirazın iptali davasının dava şartı (zorunlu) arabuluculuk kapsamında olduğunda duraksama bulunmamaktadır.
 Somut olayda, davacı tarafça istinaf dilekçesi ekinde sunulan tutanağa göre; Büyükçekmece Arabuluculuk Bürosunun 2021/1119 büro, 2021/126352 arabuluculuk sayılı dosyasında 10.12.20212 tarihinde arabuluculuk son tutanağının düzenlendiği, UYAP sistemi üzerinden yapılan incelemede de son tutanağın elektronik imza ile imzalandığının anlaşıldığı, eldeki davanın da bu tarihten sonra 18.10.2022 tarihinde açıldığı anlaşılmaktadır. Kaldı ki, davacı vekili dava dilekçesinde, ekte sunulmamakla birlikte arabuluculuğa başvurulmasına rağmen sonuç alınamadığı da belirtilmiştir. Buna rağmen mahkemece tensip tutanağı ile davanın, dava şartı yokluğu nedeni ile usulden reddine karar verilmiştir. Mahkemece, davacı tarafa 6325 sayılı HUAK m. 18/A(2) hükmü uyarınca arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini sunmak için kesin süre verilmeden karar verilmesi doğru olmamıştır.
 
@@ -136,6 +150,8 @@ Somut olayda, davacı tarafça istinaf dilekçesi ekinde sunulan tutanağa göre
 KARAR: Yukarıda açıklanan gerekçelerle; 1- Davacı vekilinin istinaf isteminin kabulü ile HMK'nın 353/1.a.4. maddesi uyarınca İlk Derece Mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2023/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886006200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Dosyanın incelenmesinde İstanbul ...
 
@@ -150,6 +166,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 12. HD 2023/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875820800)
+
 …
 
 : Talep ; ihtiyati haciz kararına itiraza ilişkindir. İlk derece mahkemesince 31.8.2022 tarihinde verilen ihtiyati haciz kararı evrak asılları ile birlikte 8.9.2020 tarihinde uygulanmak üzere alacaklı vekili tarafından teslim alınmıştır. Aynı tarihte ihtiyati haciz kararının uygulanması istenilmiş, aynı tarihte esas takibe ilişkin takip talebi icra dosyasına verilmiştir. İİK'nın 261.maddesi uyarınca alacaklı ihtiyati haciz kararının verildiği tarihten itibaren 10 gün içinde kararı veren mahkemenin yargı çevresi içindeki icra dairesinde kararın infazını istemeye mecburdur. Aksi halde ihtiyati haciz kararı kendiliğinden kalkar. İİK'nın 264.maddesi "Dava açılmadan veya icra takibine başlanmadan evvel ihtiyati haciz yaptırmış olan alacaklı; haczin tatbikinden, haciz gıyabında yapılmışsa haciz zabıt varakasının kendisine tebliğinden itibaren yedi gün içinde ya takip talebinde (Haciz veya iflas) bulunmaya veya dava açmaya mecburdur. İcra takibinde, borçlu ödeme emrine itiraz ederse bu itiraz hemen alacaklıya tebliğ olunur. Alacaklı, tebliğ tarihinden itibaren yedi gün içinde icra mahkemesinden itirazın kaldırılmasını istemeye veya mahkemede dava açmaya mecburdur.
@@ -161,6 +179,8 @@ Ancak, ilamsız takip başlatan alacaklı bankaya borçlunun itiraz dilekçesini
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden karşı yan borçlu vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 2022/745 D.iş - 2022/752 Karar sayılı 09/11/2022 tarihli itirazın reddine ilişkin ek kararın HMK 353(1)b-2 gereği KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869718700)
 
 Yargıtay Hukuk Genel Kurulu'nun 2003/9-12E , 2003/55K,05.02.2003 Tarihli kararında"... bilirkişinin delilleri takdir yetkisinin bulunmadığı, delillerin takdir yetkisinin yalnız hakime ait olduğu, bilirkişinin sadece mahkemece tespit edilmiş olan maddi vakalar hakkında görüş bildirebileceği açıktır...Ne var ki, delillerin takdiri mahkemeye ait olup, bilirkişinin kendisine verilen görevi aşarak delilleri değerlendirmesi ve buna göre rapor düzenlemesi yukarıda açıklanan kanun hükümlerine aykırı olduğu gibi, hukuki bir sonuç da doğurmamaktadır.
 Bu nedenle mahkemenin, davacı vekilinin bilirkişi raporuna itiraz etmemesi nedeniyle davalı yararına, usulü. kazanılmış hak oluştuğu yönündeki direnmesi isabetsizdir." denildiğini, Bilirkişi raporuna karşı 11/03/2020 tarihinde itiraz ve davaya ilişkin beyanlarını içerir dilekçe sunduklarını; bu beyanlarında, müvekkili şirketin ticari defter ve belgelerinin Kartal Sosyal Güvenlik Kurumunda bulunduğunu ve bilirkişice incelenmesi için defterlerin iadesi beklenilmesinin ya da kurumdan celbinin gerektiğini belirttiklerini, buna rağmen mahkemece bilirkişi raporuna itirazları ve dosyaya sunulan beyanları dikkate alınmadan eksik inceleme ve değerlendirmelerde bulunarak davanın kısmen reddine kısmen kabulüne karar verildiğini; oysaki, T.C. Yargıtay 22. Hukuk Dairesi'nin E. 2019/5678, K.2019/20807, T. 11.11.2019 sayılı kararında " bilirkişi raporuna itiraz dilekçesinde bilirkişi tarafından dava konusu olayın yanlış değerlendirildiğini, yapılan tespitlere dosya kapsamındaki veriler değerlendirilmeden ulaşıldığını , yapılan itirazların değerlendirilerek yeniden bilirkişi raporu alınmasını talep etmiştir.

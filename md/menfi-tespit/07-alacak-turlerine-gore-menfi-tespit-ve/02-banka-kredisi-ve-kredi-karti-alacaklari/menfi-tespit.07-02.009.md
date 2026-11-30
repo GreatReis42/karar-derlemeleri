@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2026/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202297900)
+
 Davalı vekili cevap dilekçesinde özetle; davacı vekili tarafından açılan dava hukuki mahiyeti açısından menfi tespit davası olduğunu, İİK m.72 hükmüne göre icra takibinden sonra açılan bir menfi tespit davası söz konusu olduğundan borcun tamamen kapanması ve bundan sonra %15 teminatla tedbir kararının alınması gerektiğini, dava dosyasına dayanak gösterilen Kocaeli İcra Dairesi 2022/52830 dosyasına herhangi bir borç ödemesi gerçekleştirilmediği bu yüzden davacı tarafın takibin durdurulması talebinin reddi gerektiğini, davacı vekili Özgürmak Makina İnş. Taah.
 
 …
@@ -35,6 +37,8 @@ Noterliğinin 08.09.2014 tarih ve 20802 yevmiye sayılı ihtarıyla kat edildiğ
 isabetlidir.
 
 ## Ankara BAM 21. HD 2026/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041100)
 
 Davalı cevap dilekçesinde özetle; banka ile davacı şirket arasında kredi sözleşmeler akdedildiği, kredilerin teminatı olarak bir kısım taşınmazların ipotek edildiğini, kredilerin vadelerinde ödenmemesi üzerine hesabın kat edilerek Beyoğlu 48. Noterliği 26/04/2019 tarih ve 60537 yevmiye nolu ihtarnamesinin gönderildiğini, ihtarnameye rağmen kredi borcunun ödenmediğini, ilamsız takip yapılması sonucu şirket yetkilisi ve aynı zamanda kefili ...'in dosyaya icra taahhüdünde bulunduğunu, taahhüde rağmen ödeme yapılmayınca ipoteğin paraya çevrilmesi yolu ile Ankara Gayrimenkul Satış İcra Dairesi 2020/637 Esas sayılı dosyası ile takibe başlandığını, Ankara 5.
 
@@ -56,11 +60,13 @@ Ankara 2.Asliye Ticaret Mahkemesi'nin 16/11/2022 tarih ve 2021/450 Esas 2022/767
 
 ## Sakarya BAM 7. HD 2026/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200522600)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın iddialarının asılsız olduğunu davalı bankanın ...' tan olan alacağına kavuşamadığından ... aleyhine Kocaeli 5. İcra Müdürlüğü'nün 2016/9624 E.s ayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla ilamlı takip başlattığını, ... ipotek veren olduğundan icra emri 20/09/2016 tarihinde bizzat ...'ye tebliğ edildiğini, kıymet takdir raporu da 20/10/2016 tarihinde bizzat ...'ye tebliğ edildiğini hatta ... tarafından kıymet takdirine itiraz edildiğini, Kocaeli 1.
 
 …
 
-İlk derece mahkemesince;"...Davanın KISMEN KABULÜ ile, Kocaeli ili, Derince ilçesi Ş.Çınarlı mah. 2662 ada 18 parselde kayıtlı taşınmazın 23.11.2021 tarihli harita mühendisi bilirkişisi Mehmet Rıfat Baltacı’nın raporunun 4.sayfasında kırmızı renkle işaretlenen bölümdeki ipoteğin fekkine, tahsil edilen 256.000,00-TL nin davalıdan alınıp davacılara verilmesine, Fazlaya ilişkin talebin reddine ..." şeklinde hüküm kurulmuştur.
+İlk derece mahkemesince;"...Davanın KISMEN KABULÜ ile, Kocaeli ili, Derince ilçesi Ş.Çınarlı mah. 2662 ada 18 parselde kayıtlı taşınmazın 23.11.2021 tarihli harita mühendisi bilirkişisi ...’nın raporunun 4.sayfasında kırmızı renkle işaretlenen bölümdeki ipoteğin fekkine, tahsil edilen 256.000,00-TL nin davalıdan alınıp davacılara verilmesine, Fazlaya ilişkin talebin reddine ..." şeklinde hüküm kurulmuştur.
 
 …
 
@@ -68,6 +74,8 @@ Dosyanın incelemesinde; davalının, dava dışı ... ile davacı ... aleyhine 
 Mahkemece ipotek konulan taşınmazın tapuda arsa vasfında olması nedeni ile aile konutu olmadığı kabul edilmiş ve eş rızasına gerek olmadığı gerekçesiyle ipoteğin fekki yönünden de davanın reddine karar verilmiş ise de yapılan araştırma yeterli değildir.
 
 ## İstanbul BAM 12. HD 2026/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900)
 
 Mahkemece davacı ...'in davası bakımından tefrik kararı verilerek her iki davacı açısından ayrı ayrı yargılama yapılarak karar verilmiş, kararların istinafı üzerine İstanbul BAM 14. Hukuk Dairesinin 2021/1193 esas 2024/1351 karar sayılı ilamı ve Dairemizin 2022/38 esas 2024/1486 karar sayılı ilamları ile, her iki davanın birlikte görülmesi gerektiğinden bahisle ilk derece mahkemesi kararları kaldırılmış olup, mahkemece kaldırma kararları doğrultusunda davalar birleştirilerek işbu istinaf incelemesi konusu karar verilmiştir.
 
@@ -92,6 +100,8 @@ Derneğinden alacaklı olduğu, takibe konu bonoların davacının başkanlık d
 
 ## Ankara BAM 21. HD 2026/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205515500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı ...'ın taşınmazı üzerinde diğer davacının borçlarının teminatını teşkil etmek üzere müvekkili lehine ipotek tesis edildiğini, müvekkilinin çek yaprağından kaynaklanan gayri nakdi alacağı bulunduğunu, bu alacağın depo edilmesini talep etmekte hukuka aykırılık olmadığını, ipotek veren davacıyla kredi borçlusu şirket arasında icra takibinde mecburi takip arkadaşlığı olduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -103,6 +113,8 @@ Yargılama aşamasında alınan bilirkişi heyeti kök raporunda, davalı banka 
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205506600)
 
 Taraflar arasında akdedilen sözleşme, genel hükümlere göre düzenlenmiş ticari nitelikte ve süresiz bir sözleşmedir. Başka bir ifadeyle borç sıfırlandıktan sonra borçluya tekrar kredi kullandırılması yeni bir borç ilişkisi niteliğinde olmadığından sözleşmeden doğan kefalet sorumluluğunun devam edeceği kuşkusuzdur. Öte yandan davalı taraf, sözleşmenin 3.5.2.5. maddesinde “ TBK nın 598. Maddesi gereği işbu kefaletin süresiz olarak verildiği, bir gerçek kişi tarafından verilmiş olan kefaletin işbu kefalet Sözleşmesinin kurulmasından 10 yılın geçmesiyle kendiliğinden ortadan kalkacağı, 3.5.2.6. maddesinde ise Banka tarafından müşteriye açılan kredilerden dolayı kredinin açılma şekli ve nevine göre , keza Sözleşmede yer alan tüm hususlardan da kefillerin sorumlu ve yükümlü oldukları, yine Sözleşme 6.4. maddesinde Sözleşmenin imzalandığı tarihten sonra Sözleşmede yapılacak değişiklikler tarafların yazılı mutabakatı halinde hüküm ifade edeceği düzenlenmiş olup kefil geçerli bir kefalet sözleşmesinin kurulmasından sonra tek taraflı olarak kefaletini geri alamaz. Bu şekildeki bildirim akdin diğer tarafça açıkça kabul edilmedikçe hukuki sonuç doğurmaz.
 Kefaletten vazgeçme beyanında bulunulduğu tarihte cari hesap ilişkisinde borç bakiyesinin sıfır olması da sonuca etkili değildir. (HGK. 23.10.2002, 19-866/845).Genel Kredi sözleşmesi karşılıklı taahhütleri içerdiğinden, tek taraflı irade beyanıyla kefaletten vazgeçilmesi mümkün olmayıp akdin karşı tarafı olan bankanın açıkça kabulünün bulunmadığı dolayısıyla davalının kefaletinin ve sorumluluğunun devam ettiği anlaşılmakla davanın reddine karar vermek gerekmiş ve ayrıca davada ihtiyati tedbir kararı verilmediği, davalının alacağa geç kavuşmasına neden olunmadığı, icra inkar tazminatı şartları oluşmadığından bu talebin de reddine " gerekçesiyle, davanın reddine karar verilmiştir.Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
@@ -136,6 +148,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2026/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196761100)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; takip dosyasının incelenmesinde davalı kefil aleyhine İstanbul 21. İcra Dairesinin ... Esas sayılı dosyası ile 08/03/2012 tarihinde takip başlatıldığı, süreçte takip dosyasının iki kere işlemden kaldırıldığı akabinde yenilenerek ilk olarak 2017/11570 Esas, daha sonra ise ... Esas sayısını aldığı,davalı tarafından davacı aleyhine genel kredi sözleşmesinden kaynaklı olarak 08/03/2012 tarihinde takip başlatıldığı,dava dışı .....Ltd Şti. ile davalı banka arasında 05/08/2019 tarihli genel kredi sözleşmesi imzalandığı, davacının işbu sözleşmeyi kefil sıfatıyla imzaladığı, davalı banka tarafından davacı/kefil aleyhine İstanbul 21. İcra Dairesinin ... Esas sayılı takip dosyası ile 08/03/2012 tarihinde kefalet süresi içerisinde takip başlatıldığı akabinde davalı tarafından takipsiz bırakılan icra takip dosyasının en son ikinci kez 01/11/2024 tarihinde yenilenmesine rağmen 08/03/2012 ilk takip tarihinden itibaren 10 yıllık kefalet süresi içerisinde davalı tarafından açılmış bulunan bir dava bulunduğunun dosya kapsamı ile ispatlanamadığı,bu itibarla davacının kefaletinin sona erdiği anlaşılmakla davanın kabulüne, davacının İstanbul 21.
 İcra Dairesinin ... esas sayılı icra takip dosyası nedeniyle davalıya borçlu olmadığının tespitine karar verilmiştir.
 
@@ -144,6 +158,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 8. Asliye Ticaret Mahkemesi'nin 2025/257 Esas 2025/374 Karar sayılı 11/06/2025 tarihli kararının, HMK'nın 353(1)a-4-6 gereği KALDIRILMASINA;
 
 ## İzmir BAM 11. HD 2026/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196455300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarında en alt sırada atılı imzalar ile ....'ın mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu imzaların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarındaki "...." yazısı ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu yazıların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfasında "Müşterek Borçlu ve Müteselsil Kefil/Kefiller" bölümlerindeki diğer yazılar ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, söz konusu yazıların mevcut mukayese yazılarına kıyasla ....ın eli ürünü olmadığının
@@ -156,6 +172,8 @@ Açıklanan tüm bu hususlar, dosya kapsamındaki deliller ile hukuki ve maddi v
 kararda bir hukuka aykırılık bulunmadığından bu kapsamda davacı istinafı yerinde görülmemiştir.
 
 ## İstanbul BAM 17. HD 2026/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202462600)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirketin 1998 yılından bu yana davalıya ait ....
 
@@ -170,6 +188,8 @@ Hukuk Dairesinin 2022/149 Esas 2022/725 Karar sayılı kararı ile kaldırılmas
 Kararın temyiz edilmesi üzerine Yargıtay 11 HD'nin 2024/5532 Esas 2025/4728 Karar sayılı kararı ile, asıl dava onanmış olup birleşen dava bakımından yapılan incelemede ise; teminat mektuplarının nakde çevrilmesi işleminin usulsüz olduğunun iddia edilmesi sebebiyle davanın istirdat davası olarak açılması gerekirken menfi tespit davası şeklinde açmasında hukuki yarar bulunmadığından bahisle davanın reddine karar verilmesi gerekirken yazılı gerekçe ile reddinin doğru olmadığı, ancak kararın sonuç itibariyle doğru olması sebebiyle kararın gerekçesi değiştirilerek onanması ve davalı yararına hükmedilen vekalet ücretinin de aynı gerekçeyle maktu vekalet ücreti olarak takdir edilmesi gerektiğinden bahisle birleşen davanın vekalet ücreti yönünden düzeltilerek onanmasına karar verilmiştir.
 
 ## Erzurum BAM 3. HD 2026/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206047100)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava dilekçesindeki hususları kabul etmediklerini, borcun öğrenme zamanı ile dava açılış zamanları arasında çelişki olduğunu, dava konusu icra dosyasında ödeme emrinin 12/02/2007 tarihinde düzenlendiğini ve davacı tarafa tebliğ edildiğini, davacının borcu öğrendiği yıldan 2022 yılına kadar beklemesinin hayatın olağan akışına aykırı olduğunu, davanın zamanaşımına uğradığını, davacının imza konusunda icra dosyasına herhangi bir itirazı bulunmadığını, uygulanan faiz oranın yasal olduğunu belirterek davanın reddini savunmuştur.
 

@@ -164,7 +164,7 @@ Davalı- birleşen davacının bu yönlere değinen temyiz itirazları yerindedi
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833191500)
 
-Davacılar .. ve ... vekili Avukat ....vasıtasıyla verdikleri dava dilekçesinde davalı sıfatıyla ... . aleyline açtıkları davada, Asi ... Köyü Üçkuyular mevkiinde bulunan 1937 yılı 60 hesap numaralı vergi kaydı kapsamındaki 59754,5 m2 yüzölçümündeki, aynı yerdeki 71 hesap numaralı vergi kaydı kapsamındaki 82737 m2 yüzölçümündeki taşınmazın ortak muris İbrahi Akkurtan intikal ettiği ve payları eşit olduğu halde, davalının kendi paylarına da el attığından söz ederek, miras paylarına el atmasının önlenmesini istemiştir. Davacı Durmuş Akkurt 09.11.2001 günlü dilekçesiyle davalılar.....aleyhine açtığı davada, Yukarı ...
+Davacılar .. ve ... vekili Avukat ....vasıtasıyla verdikleri dava dilekçesinde davalı sıfatıyla ... . aleyline açtıkları davada, Asi ... Köyü Üçkuyular mevkiinde bulunan 1937 yılı 60 hesap numaralı vergi kaydı kapsamındaki 59754,5 m2 yüzölçümündeki, aynı yerdeki 71 hesap numaralı vergi kaydı kapsamındaki 82737 m2 yüzölçümündeki taşınmazın ortak muris ... intikal ettiği ve payları eşit olduğu halde, davalının kendi paylarına da el attığından söz ederek, miras paylarına el atmasının önlenmesini istemiştir. Davacı ... 09.11.2001 günlü dilekçesiyle davalılar.....aleyhine açtığı davada, Yukarı ...
 
 …
 
@@ -231,7 +231,7 @@ Davalı, davanın reddini savunmuş, karşı davasında da davacının ikametgah
 
 …
 
-Hükmün davacı tarafından temyiz edilmesi üzerine karar Dairemizce; "... Dava konusu taşınmaz İstanbul Beşiktaş İlçesi tapu siciline kayıtlı olup, yetkili mahkeme İstanbul Mahkemeleridir. Nitekim, daha önce davalı tarafından açılan intifa hakkının terkinine ilişkin davada İstanbul Mahkemelerinde görülmüştür ve halen de derdesttir. Mahkemece, davanın taşınmaz üzerindeki intifa hakkına ilişkin olduğu, elatmanın önlenmesi isteminin bu hakkın sağladığı yararlanma yetkisinden kaynaklandığı gözardı edilerek yetkisizlik kararı verilmesi doğru görülmemiş, kararın bozulması gerekmiştir..." gerekçesiyle bozulmuş, davalı-k.davacı ... Kasadoğlu tarafından karar düzeltme talebinde bulunulmuştur.
+Hükmün davacı tarafından temyiz edilmesi üzerine karar Dairemizce; "... Dava konusu taşınmaz İstanbul Beşiktaş İlçesi tapu siciline kayıtlı olup, yetkili mahkeme İstanbul Mahkemeleridir. Nitekim, daha önce davalı tarafından açılan intifa hakkının terkinine ilişkin davada İstanbul Mahkemelerinde görülmüştür ve halen de derdesttir. Mahkemece, davanın taşınmaz üzerindeki intifa hakkına ilişkin olduğu, elatmanın önlenmesi isteminin bu hakkın sağladığı yararlanma yetkisinden kaynaklandığı gözardı edilerek yetkisizlik kararı verilmesi doğru görülmemiş, kararın bozulması gerekmiştir..." gerekçesiyle bozulmuş, davalı-k.davacı ... tarafından karar düzeltme talebinde bulunulmuştur.
 
 Karar düzeltme dilekçesinde diğer karar düzeltme nedenleri yanında Yargıtay 14.Hukuk Dairesi heyetinin 12.02.2009 tarihli ve 2008/12954 esas ve 2009/1699 karar sayısı ile vermiş olduğu "Davaya bakmaktan çekinilmesine" kararını da gerekçe göstererek bu dava için de aynı çekinme sebeplerinin mevcut olduğunu ileri sürerek Dairemizin 07.05.2009 tarihli ve 2009/4752-5766 sayılı ilamının karar düzeltme yolu ile ortadan kaldırılmasına ve İstanbul 7.Asliye Hukuk Mahkemesinin 10.07.2008 günlü 2007/21 esas 2008/170 karar sayılı ilamının onanmasına karar verilmesini talep etmiştir.
 

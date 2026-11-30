@@ -42,6 +42,8 @@ Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile mahkemece verilen
 
 ## Adana BAM 9. HD 2026/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207538000)
+
 DAVACILAR İDDİA VE SAVUNMALARININ ÖZETİ :
 
 …
@@ -94,6 +96,8 @@ Usûl ve yasaya uygun İstanbul .... Asliye Ticaret Mahkemesi'nin .../02/2026 ta
 
 ## Adana BAM 9. HD 2026/888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207438200)
+
 Davacı şirket vekili ve diğer davacı vasisinin dava dilekçesinde özetle; müvekkili ... işletmeciliği yapmakta olduğunu, ... ili ... ilçesinde faaliyet gösterdiğini, şirketin münferit 2 yetkilisi olduğunu, birinin ... ve diğerinin ise ... olduğunu, ...'nun kısıtlı olduğunu ve hukuki ehliyetinin olmadığını, davalı şirket ... ile ... ve ... arasında hiçbir ticari ilişki söz konusu olmadığını, davalı şirket yetkilisi müvekkilinin şirket yetkilisi olan ve kısıtlı bulunan ...'yu kandırdığını, başka bir firmaya verilmek için dava konusu çeki teminat olarak istediğini ve ...nun kendisini lehtar olarak göstermek suretiyle dava konusu çeki davalı şirket yetkilisine verdiğini, her iki şirket kayıtlarının incelendiğinde görüleceği üzere müvekkili ...'nun ... şirketinden şahsi alacağının olmadığını, davalı şirket defterleri incelendiğinde ise ... ile davalı ...
 
 …
@@ -125,6 +129,8 @@ GEREKÇE:Dava; menfi tespit ve ödenen bedelin iadesi talebidir.İlk derece mahk
 Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206864500)
 
 Davacı vekili dava dilekçesinde özetle; davanın zayii nedeniyle kıymetli evrak iptali konulu olarak ikame ettikleri Balıkesir Asliye Ticaret Mahkemesi'nin 2025/646 E. Sayılı dosyasından verilen 14.01.2026 tarihli ara kararı gereği , İİK ve TTK ya dayalı olarak çekin istirdatı istemine ilişkin olduğunu, çek istirdadı davasında HMK.’nın 6. maddesine göre genel yetkili mahkemenin davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğunu, bu nedenle huzurdaki dava davalının ikametgahının bulunduğu yer mahkemesi olan İstanbul Asliye Ticaret Mahkemesinde ikame edildiğini, mahkeme tarafından verilen kesin süre içerisinde arabuluculuk başvurusu yapıldığını ve sürecin anlaşmama olarak sonlandırıldığını, davacı bankaya müşterileri tarafından teminat/tahsil amacıyla teslim edilen ve istirdatını talep ettikleri 3 adet çekin ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2011/2465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761100800)
+
 Davacı, hamileliği boyunca davalı hastahanede davalı doktorun kontrolünde bulunduğunu kendisine normal doğum yapılacağının söylendiğini, daha sonra NTS sonucuna bakılarak bebeğin dışkı yeme Ya da kordon dolanma sorunu olabileceğini belirterek sezeryanla doğum yaptırdığını, ağrılarının geçmediğini, taburcu edildiğini, ağrılarının devam etmesi nedeniyle apandist ameliyatı edileceğinin söylendiğini, davalı hastahanenin düzenlediği epikriz raporu ile Marmara Üniversitesi hastahanesine gidildiğini, burada ameliyata alındığını, ameliyat yapan doktorun bağırsağının kesildiğini kendisine söylediğini, davalı doktorun sezeryanla doğum esnasında yaralanmasına sebep olduğunu ileri sürerek 13.200,00 TL maddi ve 20.000,00 TL manevi tazminatın davalılardan tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemiştir. Davalı Doktor ... açtığı karşılık dava ile 10.000,00 Tl manevi tazminat istemiştir.
@@ -34,6 +36,8 @@ Tıp Kurumu 3. İhtisas Kurulu 16.9.2009 tarihli raporunda, 7.7.2005 tarihinde s
 Öyle olunca, Mahkemece bu hususlar üzerinde durulmalı ve Üniversitelerin ilgili bilim dalından seçilecek akademik kariyere sahip (3) kişilik kurul vasıtasıyla davacıya yapılan sezeryan ameliyatı sonrasında, ağrıların devam etmesi sonucu apandist teşhisi konularak gönderilen Marmara Hastahanesinde batının açılması sonrasında, bahsedilen bağırsak deformasyonunun kesiden mi yoksa sebebi bilinmeyen bir husustan mı olduğu açıklığa kavuşturulacak şekilde, Davacıya uygulanan teşhis ve tedavide davalı doktor ve hastaneye izafe edilecek bir kusur bulunup bulunmadığı üzerinde durulmalıdır. Açıklanan nedenlerle kararın bozulması gerekir.
 
 ## Yargıtay 13. HD 2009/13668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836714500)
 
 Davalılar, MR çekimi ile kürtaj arasında nedensellik bağı bulunmadığını, MR çekiminde röntgen ışığı kullanılmadığını, düzenlenen raporun doğru olduğunu, karaciğerde kitle görüntüsü olmasaydı BT çekilmesinin istenmeyeceğini, kusur ve ihmallerinin bulunmadığını savunarak davanın reddini dilemişlerdir.
 
@@ -53,6 +57,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların sair tem
 
 ## Yargıtay 13. HD 2009/12915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834340800)
+
 Davacılar, davacılardan ...’e, davalı ... Merkezinde diğer davalı doktor ... tarafından yapılan endoskopik biyopsi sonucunda mide kanseri teşhisi konulduğunu, bunun üzerine ... Üniversitesi Tıp Fakültesi Hastanesinde yapılan ameliyatla midesinin ¾’ünün alındığını, ancak ameliyat sonrasında ikinci kez yapılan biyopside ise kanser durumunun söz konusu olmadığının belirlendiğini, hatalı teşhis nedeniyle ...'ün midesinin büyük bir bölümünü kaybettiği gibi, maddi ve manevi zarara uğradıklarını ileri sürerek, davacı ... için 1.399,68 YTL, maddi, 25.000,00 YTL manevi, davacı ... için ise 5.000,00 YTL manevi tazminatın yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, davacı ...’den alınan biyopsi materyalinin hastanenin patoloji uzmanı tarafından laboratuar ortamında incelendiğini, konulan teşhisle ameliyattaki teşhisin birbiri ile uyumlu olduğunu, olay nedeniyle herhangi bir kusurlarının bulunmadığını savunarak, davanın reddini dilemişlerdir.
@@ -69,6 +75,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacıların karar düzeltme taleplerin
 
 ## Yargıtay 13. HD 2009/12886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834267500)
+
 Davacı, Davalı ... tarafından diğer davalı hastanede gerçekleştirilen lazer uygulanması sonucunda sağ gözünde kalıcı hasar meydana gelmiş olduğunu, ileri sürerek 25.000 YTL maddi ve 15.000 YTL manevi tazminatın davalılardan tahsilin istemiştir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -83,6 +91,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle, davacının karar düzeltme isteminin 
 
 ## Yargıtay 13. HD 2009/10460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833713700)
+
 Davacılar, Almanya’da ikamet etmekte olup, Türkiye’de tatilde oldukları sırada çocukları ...’in ağaçtan düşerek yaralanması üzerine davalı doktorun özel muayenehanesine götürdüklerini, davalının, çocuğun sol kolunun çıkık olduğunu belirterek alçıya aldığını, ağrıları devam eden çocuklarını, izin sürelerinin bitimi üzerine dönmüş oldukları Almanya'da, 30.8.2005 tarihinde tekrar doktora götürdüklerini, yapılan muayene ve çekilen film sonunda ...’in kolunda çıkık değil birden çok kırık olduğunun belirlendiğini, 31.8.2005 ve 26.9.2005 tarihlerinde iki kez ameliyat edildiğini, buna rağmen sağlığına kavuşamadığını, davalının yanlış teşhis ve tedavisi nedeniyle maddi manevi zarara uğradıklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, ... için 1.000,00 YTL maddi, 20.000,00 YTL manevi, kendileri için ise ayrı ayrı 15.000,00 YTL manevi tazminatın 30.8.2005 tarihinden itibaren yasal faizi ile birlikte ödetilmesine karar verilmesini istemişlerdir.
 
 Davalı, teşhis ve tedavide herhangi bir tıbbi hatanın söz konusu olmadığını savunarak, davanın reddini dilemiştir.
@@ -95,6 +105,8 @@ Dosyadaki mevcut delillere göre değerlendirme yapılmadan ve bilirkişi görü
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/2315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837583900)
 
 Davacı, 27.6.2000 tarihinde geçirdiği trafik kazası sonucu yaralandığını, olay günü götürüldüğü Numune Hastanesinde ön tedavisinin yapılarak taburcu edildiğini, 30.6.2000 günü ağrılarının çoğalması üzerine ambulansla davalı hastaneye götürüldüğünü, yapılan muayene sonunda ciddi bir sorun bulunmadığına dair rapor yazılarak eve gönderildiğini, ağrılarında bir azalma olmayınca 11.7.2000 günü tekrar davalı hastaneye gittiğini, yine muayene sonucu istirahat önerilerek eve gönderildiğini ancak ağrılar dayanılmaz hal alınca 4.8.2000 tarihinde başvurduğu SSK hastanesinde yapılan tetkikler sonucu sağ kalçada parçalı eklem kırığı teşhisi ile ameliyata alınarak platin takıldığını, davalı hastane ve doktorların zamanında gerekli tetkik tedaviyi başlatmayarak, yanlış teşhis koyarak tedavisinin gecikmesine neden olduklarını, 1,5 ay boyunca acılar içinde kaldığını, bu kadar süre ile iyileşmesinin ertelendiğini, maddi ve manevi zarara uğradığını ileri sürerek 10.000,00 YTL maddi, 15.000,00 YTL manevi tazminatın davalılardan tahsilini istemiştir.
 
@@ -112,6 +124,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2007/15036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843097800)
+
 Davacı, çocuğunun olmaması nedeni ile 2002 yılı haziran ayı itibariyle ... A.Ş hastanesinde, Dr....’ın hastası olarak tedaviye başladığını, davalının hatalı tedavi ve teşhisleri neticesinde başka hastanede acil olarak ameliyat olup, neticede uzun süre yoğun bakımda kaldığını, halen sağlığına kavuşamadığını ileri sürerek 10.000,00 YTL maddi, 90.000,00 YTL manevi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalılar, Davanın reddini dilemişlerdir.
@@ -127,6 +141,8 @@ O halde; Mahkemece dosyadaki tüm delillerin üniversitenin Öğretim Üyelerind
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840327200)
 
 Davacı, geçirdiği trafik kazası nedeni ile 20.9.1999 tarihinde acil olarak davalı hastaneye yatırıldığını, 15 gün süren tedavisi sonucu 4.10.1999 tarihinde taburcu edildiğini, ancak aynı gün evde ayağa kalkmak isterken bacağının vücudunu tartmaması nedeni ile düştüğünü, bilahare 5.10.1999 tarihinde davalıya müracaatında çekilen MR sonucu sağ dizde kapsül yırtığının bulunduğunun, fizik tedavi sonucu ameliyat edilebileceğinin bildirildiğini ancak fizik tedaviden sonuç alamadığını, kaza anında davalı tarafından gerekli müdahalenin yapılmaması nedeni ile davalının kusurlu ve özensiz davranışı nedeni ile ayağının sakat kaldığını ileri sürerek, fazla hakları saklı kalarak 1.000 YTL. maddi ve 25.000 YTL: manevi tazminatını ödetilmesini istemiştir.
 
@@ -146,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davacı yararına B
 
 ## İstanbul BAM 13. HD 2026/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
+
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
 tarafından düzenlenen belgenin sahte olduğunu gösterdiği, Mahkemece, Yargıtay ve BAM kararları dikkate alınmadan karar verildiği ve verilen kararın hatalı olduğuna ilişkindir.
@@ -161,6 +179,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 madde
 
 ## İzmir BAM 11. HD 2026/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214037500)
+
 3359 sayılı Sağlık Hizmetleri Temel Kanunu 18/2 maddesinde "Kamu kurum ve kuruluşları ve Devlet üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle idare tarafından ödenen tazminattan dolayı ilgilisine rücu edilip edilmeyeceğine ve rücu miktarına, ilgilinin görevinin gereklerine aykırı hareket etmek suretiyle görevini kötüye kullanıp kullanmadığı ve kusur durumu gözetilerek Mesleki Sorumluluk Kurulu tarafından bir yıl içinde karar verilir." şeklinde düzenleme olmakla birlikte 3. fıkrasında ise "İdare, kesinleşen mahkeme kararında hüküm altına alınan tazminatı ödedikten sonra hukuken sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle tazminatın ödenmesine sebep olan ve zorunlu meslekî malî sorumluluk sigortası bulunan kamu kurum ve kuruluşları ile devlet üniversitelerinde görev yapan sağlık meslek mensuplarının yerine geçer.
 Bu sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle her türlü kusuru ve görevinin gereklerini yapmakta ihmal veya gecikme göstererek verdikleri zararlardan dolayı idare tarafından ödenen avukatlık vekâlet ücreti ve yargılama masrafları dâhil tazminat sağlık meslek mensubunun kusuru oranında ve sigorta teminatı dâhilinde tıbbi kötü uygulamaya ilişkin zorunlu malî sorumluluk sigortası yaptırdığı sigorta şirketinden talep edilir." şeklinde düzenleme bulunmaktadır.
 
@@ -169,6 +189,8 @@ Bu sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yapt
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199146300)
 
 Davalı ... ... AŞ vekili cevap dilekçesinde özetle; ... şirketinin sorumluluğundan bahsedebilmek için öncelikle riskin ... şirketince teminat altına alınması gerektiğini, müvekkili şirket kayıtlarında yapılan incelemelerde hatalı uygulamayı yaptığı iddia edilen doktor ... hakkında herhangi bir tıbbi uygulamasına ilişkin poliçesi tespit edilemediğini, olay tarihinde teminat altına alan poliçeleri bulunmadığını, Adli Tıp Kurumundan rapor alınarak sonuca gidilmesi gerektiğini, izah olunan sebeple davanın reddini, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -181,6 +203,8 @@ Davalı ... ... AŞ vekili cevap dilekçesinde özetle; ... şirketinin sorumlul
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/1888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187935000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının gebelik takibinin sigortalı hekim tarafından takip edildiği dönemde, tüm test ve tetkiklerin eksiksiz yapıldığını, kaldı ki, mevcut tıbbi yöntemlerle down sendromu gibi anomalilerin %100 tespitinin mümkün olmadığını, eğer tetkiklerde düşük risk çıktıysa bu durumda hekime kusur akdedilmesinin mümkün olmadığını; testlerin tespit oranının değişiklik gösterebildiğini ve her doğum öncesi anomalinin doğumu sonlandırma endikasyonu da bulunmadığını, ayrıca gebelik takibinde hastaların birden çok hekime de gitmelerinin olağan olduğunu, bu nedenle sigortalısının dışında başka hekimlere gitmişse mahkememizce bunlarında araştırılması gerektiğini, sigortalı hekimin çalıştığı hastanede amniyosentez / kordosentez yapılıp yapılmadığının araştırılması gerektiğini, bunlar yapılmıyorsa hekimin bu araştırmaları yapan bir hastaneye davacı anneyi yönlendirip yönlendirmediğinin tespiti gerektiğini; konuya ilişkin literatürde down sendromunun tespiti yönünden yapılacak aminiyosentez işleminde de bebeğin %1 kaybedilme riskinin bulunduğunu, bu riskin ÇVS'de bir kat daha yükseldiğini belirterek, hastanenin ve hekimin sorumluluğunun doğabilmesi için
 gerçekleştirilen teşhis ve tedavi yöntemlerinde tıbbi standardın uygulanmaması halinde tazminata hükmedilebileceğinin, tıbbi standardın uygulanması ancak kötü ve beklenmeyen sonucun doğması halinde artık doktorun bir tazminatla sorumlu olmayacağının dikkate alınması gerektiğini belirterek, davanın reddine karar verilmesi gerektiğini, istenen manevi tazminatın zenginleşme aracı olarak kullanılmaması gerektiği ve davanın da HMK 64.

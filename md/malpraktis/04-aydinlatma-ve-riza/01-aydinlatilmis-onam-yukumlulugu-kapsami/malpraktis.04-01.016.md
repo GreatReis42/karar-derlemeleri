@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/13327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224896800)
+
 Davacı, makatta ağrı ve kanama şikayetiyle davalı hastaneye gittiğini ve burada ameliyat edildiğini, ameliyattan bir gün sonra davalı hastanede görev yapan hemşire tarafından iğne yapıldığını, iğneden sonra bacaklarında ağrı, hareketsizlik, güçsüzlük ve uyuşma başladığını ve sosyatik sinir lezyonu teşhis edildiğini ve sakat kaldığını beyan ederek şimdilik 10.000 tl maddi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ Somut olaya baktığımız da, mahkemece Numune Hastanesinden, daha sonra davac�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/6790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222216800)
 
 Davacılar, davacılardan ...'e davalı doktor tarafından diğer davalı hastanede bademcik ameliyatı yapıldığını, ameliyattan sonra kanama şikayetlerinin baş gösterdiğini, davalı doktor tarafından yapılan müdahalelere rağmen kanamanın durmadığını, yoğun bakıma alındığını ve son olarak sevk edildiği ... Hastanesinde sağ arterinin kesildiği şüphesinin doğduğunu geçrdiği süreç ve cerrahi müdahaleler neticesinde dilinin bir kısmının kesildiğini, dişlerinin çekildiğini, mama ile beslendiğini ve konuşma zorluğu çektiğini ayrıca vücudunun sağ tarafını normal şekilde kullanamadığını beyanla davacı ... için 20.000,00 TL maddi, 75.000,00 TL manevi, davacı ... için 10.000,00 TL manevi, davacı ... için 5.000,00 TL manevi ve davacı Şerife için 10.000,00 TL manevi olmak üzere toplam 120.000,00 TL tazminatın davalılardan avans faizi ile birlikte tahsilini istemişlerdir.
 
@@ -52,6 +56,8 @@ Dosya içinde bulunan 29.03.2010 tarihli "hasta onam formu" nun "ameliyatın ris
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/1669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/206014700)
 
 Davacı vekili dilekçesinde; müvekkilinin göğüs küçültme, karın ve basen bölgelerindeki yağlarının aldırmak üzere davalı hastanede görev yapan diğer davalı doktor ile anlaştığını, 13.12.2011 tarihinde göğüs küçültme ve karın germe ameliyatı yapıldığını, davalı doktorun sağ göğüs ucu su toplayınca müdahale edip suyu boşalttığını, ancak bölgenin kabuklanıp göğüs ucuna yapıştığını, göbek deliğinin içeri kaçtığını, yaklaşık 3 ay sonra ücret karşılığı yeniden ameliyata alındığını, bu ameliyatla gerekli düzeltmelerin ve karın ile bacak bölgesinde liposuction(yağ alma) işlemi yapıldığını, ancak işlemlerin başarısızlıkla sonuçlanması üzerine 2 ay sonra 3.kez ücretsiz olarak ameliyata alınan müvekkiline yapılan müdahale sonrası da olumsuzlukların devam ettiği (göğsünde akıntı v.s) sözkonusu ameliyatlar nedeniyle davacının bedeninin eskisinden daha kötü hale geldiğini, davacının yükümlülüğünü yerine getirdiği, ilk ameliyat için 7.000 TL, 2.ameliyat için 3.000 TL ödediğini, davalıların taahhüdünü yerine getirmediği, davacıyı uyarmadığını, müvekkilinin hayata küstüğü ve depresyon ilaçları kullandığını ileri sürerek, 10.000 TL maddi, 50.000 TL manevi tazminatın davalılardan tahsilini talep
 etmiştir.
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## İstanbul BAM 13. HD 2026/1351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215827200)
+
 2827 sayılı Nüfus Planlaması Hakkında Kanun'un “Gebeliğin sona erdirilmesi” başlıklı 5. maddesi; “Gebeliğin onuncu haftası doluncaya kadar annenin sağlığı açısından tıbbi sakınca olmadığı takdirde istek üzerine rahim tahliye edilir. Gebelik süresi, on haftadan fazla ise rahim ancak gebelik, annenin hayatını tehdit ettiği veya edeceği veya doğacak çocuk ile onu takip edecek nesiller için ağır maluliyete neden olacağı hallerde doğum ve kadın hastalıkları uzmanı ve ilgili daldan bir uzmanın objektif bulgulara dayanan gerekçeli raporları ile tahliye edilir” hükmünü haizdir. Rahim Tahliyesi ve Sterilizasyon Hizmetlerinin Yürütülmesi ve Denetlenmesine İlişkin Tüzük’ün “On Haftayı Geçen Gebelikte Rahim Tahliyesi” başlıklı 5. maddesi; “Gebelik süresi on haftayı geçen kadınlarda, rahim tahliyesi yapılamaz. Bu durumdaki kadınlarda, ancak, Tüzük'e ekli (2) sayılı listede sayılan hastalıklardan birinin bulunması halinde ve kadın hastalıkları ve doğum uzmanı tarafından rahim tahliyesi yapılabilir.
 Hastalığın, kadın hastalıkları ve doğum uzmanıyla bu hastalığın ilişkin olduğu uzmanlık dalından bir hekimin birlikte hazırlayacakları, kesin klinik ve laboratuvar bulgulara dayanan, gerekçeli raporlarla saptanması zorunludur” şeklindedir. Anılan Tüzük’e ekli (2) sayılı listede “Down Sendromu”nun da bu kapsamda sayıldığı görülmektedir.
 
@@ -81,6 +89,8 @@ olarak dünyaya gelmiş çocuk ve kendileri için maddi ve manevi tazminat talep
 Anılan hükümler hep birlikte değerlendirildiğinde, somut uyuşmazlıkta down sendromlu doğan davacı çocuk bakımından açılan davada, “doktor, aydınlatma yükümlülüğünü yerine getirseydi, belki benim yaşam hakkım elimden alınacaktı, oysa şimdi alınmadı" şeklinde yorumlanabilecek bir sebebe dayalı maddi ve manevi tazminat isteminde hukuki yarar bulunmamakta, istem özünde davacı çocuğun kişilik haklarını ihlal etmektedir. Maddi ya da manevi, neticede parasal bir değere tekabül eden bir menfaat, kişilik haklarını ihlal eder şekilde talep ve dava konusu edilemez. Sosyal devlet ilkesi çerçevesinde engelli bireylere tanınan tüm haklardan davacı çocuğun da yararlanacağı şüphesizdir..." şeklindeki içtihadı ile de bu husus kabul edilmiştir. Buna göre somut olayda, down sendromlu olarak dünyaya gelen davacı ... yönünden maddi ve manevi tazminat talep edilemeyeceğinden Mahkemece bu davacı yönünden davanın reddine karar verilmesi gerekirken kabulüne karar verilmesi isabetsiz olmuştur.
 
 ## İstanbul BAM 13. HD 2026/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
 
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
@@ -104,6 +114,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 madde
 
 ## Ankara BAM 23. HD 2026/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207985200)
+
 Davacı vekili özetle: Davacının ... olarak teşhis edilen göz hastalığı nedeni ile Hacettepe Üniversitesi Göz Hastalıkları Anabilim Dalında Prof. Dr. ...' ın hastası olarak 13.06.2012 tarihinde tedaviye girdiğini, davacının görme işlevinin azalması nedeni ile uygulanan ilacın göz tansiyonu yapacağını, göz tansiyonun hissedilmeyeceğini, sürekli kontrolü ve müdahale gerektiği konusunda kendisine bilgi verilmeyen, bunun için aydınlatılmış onamı alınmayan hastaya ilaç uygulanmasından sonra yüksek tansiyon nedeni ile göz sinirlerinin harap olduğunun öğrenildiğini ileri sürerek davanın belirsiz alacak davası olarak kabulü ile istenebilir maddi tazminat tutarının tespiti ile şimdilik 10.000,-TL çalışma gücü kaybı karşılığı maddi tazminat ile 50.000,-TL manevi tazminatın poliçe kapsamında olay tarihinden işleyecek ticari faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili: Tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigortası genel şartları uyarınca öncelikli olarak sigortalıya bir tazminat talebinde bulunulup bulunulmadığı tespit edilmesi gerektiğini, eğer dava öncesi davalıya yapılmış bir başvuru yoksa riziko tarihinin davalı şirkete ihbar tarihi olduğunu, dava konusu olayın öncelikle hekim hatasından mı kaynaklandığı yoksa komplikasyon mu gerçekleştiği araştırılması gerektiğini, davanın doğrudan sigortalı doktorun uygulamalarına ilişkin olması sebebiyle savunma imkanı tanımak için davanın sigortalı ...' a ihbar edilmesi gerektiğini ileri sürerek davanın reddine, yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini istemiştir.
@@ -117,6 +129,8 @@ Tarafların itirazlarını karşılamak için alınan 02.04.2021tarihli ek rapor
 1-) Davacı vekilinin istinaf başvurusunun HMK m. 353/1.b.1 gereğince esastan reddine …
 
 ## Ankara BAM 23. HD 2026/856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205990600)
 
 Davacı vekili özetle: Davacı Hazine'nin ileri bir yaşta müşterek çocuk ...'e gebe kaldığını, gebe kaldığında ...
 
@@ -139,6 +153,8 @@ Ankara 1. Asliye Ticaret Mahkemesi'nin 2019/658E., 2021/476K. sayılı 14/09/202
 
 ## Ankara BAM 23. HD 2026/824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208255200)
+
 Davacılar vekili 12/02/2020 tarihli ıslah dilekçesi ile; davalı ... Sigorta Şirketi'nden müvekkili küçük ... için: 360.000,00 TL iş göremezlik maddi tazminat (bakıcı ücreti dahil), 20.000,00 TL manevi tazminat, müvekkili anne ... için 10.000,00 TL manevi tazminat, müvekkili baba ... için 10.000,00 TL manevi tazminat, davalı ...Sigorta A.Ş.'den, müvekkili küçük ... için 400.000,00 TL iş göremezlik-maddi tazminat (bakıcı ücreti dahil), olmak üzere, toplam 800.000,00 TL tazminatın (her bir davalıdan 400.000,00 TL olmak üzere) dava tarihinden itibaren avans faizi ile tahsilini talep etmiştir.
 
 Davalı ...
@@ -156,6 +172,8 @@ Yukarıya özetlenen bilgi ve bulgular ışığında eldeki davaya bakıldığı
 Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2016/571E., 2020/694K. sayılı 23/12/2020 tarihli kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## İstanbul BAM 14. HD 2026/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199146300)
 
 Davalı ... ... AŞ vekili cevap dilekçesinde özetle; ... şirketinin sorumluluğundan bahsedebilmek için öncelikle riskin ... şirketince teminat altına alınması gerektiğini, müvekkili şirket kayıtlarında yapılan incelemelerde hatalı uygulamayı yaptığı iddia edilen doktor ... hakkında herhangi bir tıbbi uygulamasına ilişkin poliçesi tespit edilemediğini, olay tarihinde teminat altına alan poliçeleri bulunmadığını, Adli Tıp Kurumundan rapor alınarak sonuca gidilmesi gerektiğini, izah olunan sebeple davanın reddini, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -176,6 +194,8 @@ Davacılar vekili, istinaf başvuru dilekçesinde özetle; usulünce düzenlenmi
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/1990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187648700)
 
 Davalı ...
 

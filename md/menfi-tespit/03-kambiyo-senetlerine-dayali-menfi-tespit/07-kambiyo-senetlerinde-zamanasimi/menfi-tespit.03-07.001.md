@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686735400)
+
 4\.
 
 …
@@ -39,6 +41,8 @@ Yukarıda 15-25. paragraflarda açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay HGK 2021/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685820400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya kömür sattığını, bir kısım bedel karşılığı verilen bonoların ödenmemesi üzerine alacağın tahsili için başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına ve davalının alacağın %40’ı oranında icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -55,6 +59,8 @@ Mahkemece, takip dayanağı bonoların yasal süre içinde işleme konulmadığ�
 
 ## Yargıtay HGK 2016/775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232810300)
+
 Kambiyo senetlerine mahsus haciz yolu ile takipte mülga 6762 sayılı Türk Ticaret Kanunu (TTK)’nun 690. maddesinin göndermesi ile aynı Kanunun 661, 662 ve 663. maddelerinin uygulanması gerekmekte olup TTK’nın 661. maddesi uyarınca keşideciye karşı başlatılacak bonoya dayalı takiplerde üç yılın, cirantaya karşı başlatılacak takiplerde bir yılın geçmesi ile takip zamanaşımına uğrar. Aynı Kanunun 662. maddesi gereğince zamanaşımı; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleriyle kesilir. Borçlar Kanununun 133. maddesine nazaran daha özel nitelikte bulunan TTK.nun 662. maddesi poliçe ve bonolara uygulanan zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır. Bu sebeplerden biri de dava açılmasıdır. Alacaklı tarafından (genel mahkemelerde) açılan davaların zamanaşımını keseceği konusunda bir tereddüt mevcut değildir.
 Ancak borçlu tarafından açılan davanın zamanaşımını kesmesi için alacaklının defi yoluyla alacağını ileri sürmesi gerekir (Hukuk Genel Kurulunun 22.02.1984 tarih ve 1981/11-716 E.,1984/141 K. ve 20.1.1996 gün ve 1996/12-654 E., 1996/805 K. sayılı kararlarında da aynı hususlar vurgulanmıştır).
 
@@ -63,6 +69,8 @@ Ancak borçlu tarafından açılan davanın zamanaşımını kesmesi için alaca
 S O N U Ç : Davalı-alacaklı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma ilamında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/2802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329989700)
 
 Mahkemece toplanan delillere göre; ceza yargılamasında sanık olan davacının senetteki imzanın kendisine ait olmadığından bahisle beraatine karar verildiği, kararın temyiz edilmesi üzerine bu kez açılan davanın ortadan kaldırıldığı, senetteki tahrifatın davacı ve davalının eli mahsulü olmadığı ve sahteciliğin her iki tarafça yapılmadığı, dolayısıyla asıl davada davacı iddiasının yerinde görülmediği, bunun yanında birleşen davada da davacı tazminat isteminde bulunmuş ise de sahteciliğin davalı yanca yapıldığına dair mahkumiyetini gerektirir delil olmadığı ve tazminat isteminin bu bakımdan koşullarının oluşmadığı gerekçesiyle asıl ve birleşen davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -75,6 +83,8 @@ Asıl dava yönünden dava konusu senetteki imzanın davacıya ait olmadığı v
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ilave edilen ve Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2001/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16635000)
 
 Davalı savunmasında; takip dayanağı bonoların zamanaşımına uğradığını beyan ederek davanın reddini istemiştir.
 
@@ -128,6 +138,8 @@ Sonucu itibarıyla doğru olan Bölge Adliye Mahkemesi kararının gerekçesinin
 
 ## Yargıtay 12. HD 2025/4096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151260100)
+
 TTK'nın 662. maddesinde dava açılması ile kastedilen kambiyo senetleri hukukuna ilişkin bir talep dolayısıyla yetkili mahkeme nezdinde usulüne uygun bir davanın açılmış bulunmasıdır. Örneğin senet borçlusunun açtığı senet iptal davası zamanaşımını kesmez(TTK 669 vd. Md.). Keza ihtiyati haciz, ihtiyati tedbir, önceki davada fazlaya ilişkin hakların saklı tutulması vs. davaları da zamanaşımını kesici nitelikte değildir. Zira açılmış bulunan davanın, HUMK'nın 237. maddesindeki kesin hükme konu teşkil edecek biçimde nizalı kazaya konu edilmesi gerekir(12. H.D. 07.04.1983-1439 K.-2701 E.). Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacağı hususunda bir açıklık bulunmamaktadır. Ancak borçlu tarafından açılacak davada, alacaklı durumundaki davalının, itirazını def’i yolu ile ileri sürmesi halinde borçlu tarafından alacaklı aleyhine açılan menfi tespit davasının da bu nedenle zamanaşımını kesmesi gerekir. Nitekim, Yargıtay HGK’nın 20.01.1996 tarih 1996/12–654 Esas 1996/805 K. sayılı kararı ile de aynı ilke kabul edilmiştir.
 
 …
@@ -135,6 +147,8 @@ TTK'nın 662. maddesinde dava açılması ile kastedilen kambiyo senetleri hukuk
 Kahramanmaraş İcra Hukuk Mahkemesinin 18.07.2024 tarih ve 2024/202 E.-2024/558 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157553900)
 
 Davacı vekili; müvekkilinin kendisi ve yetkilisi olduğu şirket adına davalı avukatlara vekâletname verdiğini, bu kapsamda lehtarı bulunduğu 31.07.2006 keşide ve 25.08.2006 ödeme tarihli 40.000,00TL bedelli senedin kambiyo takibi yapılması amacıyla davalılara teslim edildiğini, davalıların senet borçlularına karşı kambiyo takibi başlattıklarını, gereken özenin gösterilmemesi nedeniyle icra takibinde takip alacaklısı olarak müvekkilinin değil temsil ettiği şirketin isminin yazıldığını, bunun üzerine takip borçlularının Antalya 3.
 
@@ -153,6 +167,8 @@ Davacı vekili tarafından temyiz olunan Mahkeme kararının 1086 sayılı Hukuk
 
 ## Yargıtay 11. HD 2024/5839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064738700)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin yerleşim yerinin Antalya ili olması nedeniyle yetkili icra dairesinin Antalya icra daireleri olduğunu, davanın yetkisiz icrada takip yapılması nedeniyle usulden reddine karar verilmesini, davacının takip ve dava konusu ettiği sebepsiz zenginleşmeye dayalı alacağının davayı kabul anlamına gelmemek kaydıyla zaman aşımına uğradığından davanın zaman aşımı nedeniyle reddine karar verilmesini, bu da kabul edilmediği takdirde davacı şirketin Konya 1.
 
 …
@@ -166,6 +182,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/3420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060120600)
+
 Davacı vekili dava dilekçesinde; müvekkili aleyhine senede dayalı takip başlatıldığını, takibe konu senet üzerindeki imzanın müvekkiline ait olmadığını belirterek müvekkilinin borçlu olmadığının tespitine ve takibin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -178,7 +196,7 @@ Mahkemece 04.12.2014 tarih, 2013/110 E. ve 2014/645 K. sayılı kararı ile topl
 
 …
 
-Mahkemenin 19.07.2023 tarih, 2022/244 E. ve 2023/236 K. sayılı kararı ile davanın Edremit 1. İcra Müdürlüğünün 2012/179 E. sayılı takibine konu alacaklısının ..., borçlusunun Fadıl Sevinç, Küçük Döviz, ...; tanzim tarihi 01.10.2000, ödeme tarihi 01.11.2003 olan 136.000,00 USD bedelli senetten dolayı davacı ...'ün borçlu olmadığının tespiti istemine ilişkin olduğu, takibe konu senette alacaklı görünen ... tarafından Turgay Perçin'e, onun tarafından da ... adlı kişiye temlik yapıldığı, Edremit İcra Hukuk Mahkemesi'nin 11.05.2017 gün ve 2017/12 E., 2017/207 K. sayılı kararı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiği ve kararın Yargıtay 12.
+Mahkemenin 19.07.2023 tarih, 2022/244 E. ve 2023/236 K. sayılı kararı ile davanın Edremit 1. İcra Müdürlüğünün 2012/179 E. sayılı takibine konu alacaklısının ..., borçlusunun ..., Küçük Döviz, ...; tanzim tarihi 01.10.2000, ödeme tarihi 01.11.2003 olan 136.000,00 USD bedelli senetten dolayı davacı ...'ün borçlu olmadığının tespiti istemine ilişkin olduğu, takibe konu senette alacaklı görünen ... tarafından ...'e, onun tarafından da ... adlı kişiye temlik yapıldığı, Edremit İcra Hukuk Mahkemesi'nin 11.05.2017 gün ve 2017/12 E., 2017/207 K. sayılı kararı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiği ve kararın Yargıtay 12.
 Hukuk Dairesi'nin 2018/9437 E., 2019/11663 K. sayılı ilamı ile 02/07/2019 tarihinde onanarak kesinleştiği, 2004 sayılı İcra İflas Kanunu'nun (2004 sayılı Kanun) 33/a maddesi uyarınca alacaklı tarafından 7 gün içerisinde genel mahkemelerde dava açılmamış olması karşısında ilgili kararın kesin hüküm teşkil ettiği, davacı vekilinin 30.09.2019 tarihli dilekçesi ile karar verilmesine yer olmadığına ilişkin karar verilmesini talep ettiği, 2004 sayılı Kanun'un 72 nci maddesi uyarınca icra dosyası kapsamında yapılan ödemelerle ilgili olarak ilgili yasa hükmü gereğince eldeki davaya istirdat yönünden devam edilmesine karar verildiği, davacı tarafından icra dosyasına yapılan ödeme miktarı olan 69.574,30 TL'nin davalılardan tahsili ile davacıya verilmesi gerektiği gerekçesiyle davaya konu Edremit 1. İcra Müdürlüğünün 2012/279 sayılı icra dosyası ile ilgili olarak takibin zamanaşımı nedeniyle geri bırakılmış olması nedeniyle menfi tespit talebi yönünden karar verilmesine yer olmadığına, Edremit 1. İcra Müdürlüğünün 2012/279 sayılı icra dosyasında davacının ödediği 69.574,30 TL'nin davalılardan tahsili ile davacıya verilmesine karar verilmiştir.
 
 …
@@ -186,6 +204,8 @@ Hukuk Dairesi'nin 2018/9437 E., 2019/11663 K. sayılı ilamı ile 02/07/2019 tar
 Bir kısım davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041093600)
 
 Davacı vekili dava dilekçesinde; davalının keşide ettiği 55.000,00 TL ve 60.000,00 TL bedelli iki adet çeki dava dışı ...’ya teslim ettiğini, bu kişinin bankaya ibrazında çeklere karşılıksızdır şerhi düşüldüğünü, arka yüzlerinde müvekkilinin cirosu olmadığından ...’nın takip başlattığını, davalının mündemiç hak sahibi ...’nın olmadığı gerekçesiyle takipleri iptal ettirdiğini, Bakırköy 3. Asliye Ticaret Mahkemesinin 2014/328 E., 2016/207 K. sayılı kararında davalının ...’ya borçlu olmadığı tespit edilmişse de borcun yokluğunun değil var olan bir borcun takip hukukundan kaynaklanan prosedürlere uyulmadığı gerekçesiyle takibin iptal edildiğini, zira davalının ...’ya değil müvekkiline borçlu olduğunu, davalının anılan çekleri dava dışı ... Oto.
 
@@ -205,6 +225,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/3175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108987100)
+
 Davacılar vekili dava dilekçesinde özetle; davacı ile davalı şirket arasında imzalanan 05.11.2013 tarihli sözleşme uyarınca, davalının halı saha yapım işini üstlendiğini, iş bedelinin 150.000,00 TL olarak kararlaştırıldığını, işin en geç 27.11.2013 tarihinde teslim edileceğini, davalıya 75.000,00 TL'nin nakit olarak ödendiğini, 15.10.2013, 15.11.2013 ve 15.12.2013 tarihli 10.000,00'er TL bedelli 3 adet çekin de ödendiğini, ayrıca davalıya 15.01.2014 tarihli 20.000,00 TL ve 15.02.2014 tarihli 25.000,00 TL bedelli 2 adet çek verildiğini, davalının sözleşmeye uygun hareket etmediğini, işi süresinde bitirmediğini, bu nedenle 24.12.2013 tarihinde davacının sözleşmeyi feshettiğini, diğer davalı ...'ın da şirket adına hareket ettiğini, bu sebeple hem davalı şirketin hem de davalı ...'ın davadan müştereken ve müteselsilen sorumlu olduğunu belirterek, 5.000,00 TL'nin temerrüt tarihinden itibaren reeskont- avans faizi ile davalılardan tahsilini, dava konusu vadesi gelmemiş olan 15.01.2014 tarihli 20.000,00 TL miktarlı ve 15.02.2014 tarihli 25.000,00 TL mktarlı 2 adet çekten dolayı davacının borçlu olmadığının tespitini, çeklerin iptaline karar verilmesini talep etmiştir.
 
 Davalılar vekili cevap dilekçesinde özetle; davalı ... yönünden husumet itirazında bulunduklarını, davalı şirket yönünden de davacının kötü niyetli olduğunu, halı sahanın tamamlanarak davacıya teslim edildiğini belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -223,6 +245,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalının
 
 ## Yargıtay 3. HD 2024/3138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095191700)
+
 Davacı vekili; davalı tarafından müvekkili davacı aleyhinde icra takibi başlatıldığını, davalının icra takibini keşidecisi ..., lehtarı ..., tediye tarihi 30.11.2011 olan 12.500,00 TL bedelli iki adet zamanaşımına uğramış bonoya dayandırdığını ancak davalının senetlerin yetkili hamili, müvekkilinin de senetlerin borçlusu olmadığını, zamanaşımına uğramış bir bononun hamilinin senet bedelinin ödenmesini ancak keşidecisinden talep edebileceğini, müvekkili tarafından bankada ciro yapıldıktan sonra davalı lehine yapılmış herhangi bir ciro bulunmaksızın davalının senetleri ele geçirdiğini, kambiyo senedi vasfını yitirmiş olan senetlerde yazılı hakkın ancak alacağın temliki yoluyla devredilebileceğini ancak alacağın temliki sonucunu doğuran bir cironun senette yer almadığını ileri sürerek; icra takibi tutarında borçlu olmadığının tespitine ve davalının tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -238,6 +262,8 @@ Dava zamanaşımına uğramış bonoya dayalı olup, zamanaşımına uğramış 
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979251700)
 
 Davacı vekili dava dilekçesinde; davalı tarafından takibe konulan bono altındaki imzanın müvekkiline ait olmadığını, senette lehdar olan dava dışı ... ile 10.05.2006 tarihinde adi ortaklık sözleşmesi yaptıklarını, bu sözleşme kapsamında dava dışı ...'a 25.000,00 TL'lik teminat senedi verildiğini, arkasına da teminat senedi olduğunun yazıldığını, takibe konu senette böyle bir ibare olmadığını, senet üzerindeki imzanın müvekkili imzasına benzetilerek atılmış olabileceğini, takibe konu senetteki imza müvekkiline ait olmadığı gibi senet arkasına teminat olduğu ve takibe konulamayacağı yazılı bulunduğunu ileri sürerek borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

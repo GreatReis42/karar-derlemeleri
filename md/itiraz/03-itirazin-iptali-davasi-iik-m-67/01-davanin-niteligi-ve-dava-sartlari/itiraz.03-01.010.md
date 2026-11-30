@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126664600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, somut olayda davacı ... Bankasıyla dava dışı ...
 
 …
@@ -38,6 +40,8 @@ Somut olayda, davacı banka ile kredi müşterisi dava dışı şirket arasında
 İzmir 6. Asliye Ticaret Mahkemesinin 12.11.2024 tarih 2024/957 Esas 2024/843 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130755000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı, dosya kapsamına uygun ve denetime elverişli 05.08.2019 tarihli asıl ve 01.09.2020 tarihli ek bilirkişi raporu birlikte değerlendirildiğinde; 08.05.2019 tarihli öninceleme duruşması sonunda verilen 6 nolu ara kara ile yetki itirazının reddine karar verildiği, alacaklı banka ile dava dışı ... Tic.
 
@@ -67,6 +71,8 @@ HMK 'nda dava şartlarının hangi sıra ile inceleneceği konusunda bir açıkl
 
 ## İstanbul BAM 13. HD 2025/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135199900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/04/2022 tarih ve 2020/394 Esas - 2022/300 Karar sayılı kararında;"Mahkememizce... sayılı dosyası celp edilmiş, dosyanın incelenmesi sonucunda, davacının davalı aleyhine takip başlattığı, davalıların yasal süresi içerisinde ödeme emrine itiraz ederek takibin durduğu görülmüştür. Mahkememizce Ağrı Tapu Müdürlüğüne müzekkere yazılarak, Ağrı ili, Merkez ilçesi, ...
 
 …
@@ -81,6 +87,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalıların istinaf başvurusunun K
 
 ## İstanbul BAM 43. HD 2025/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137859500)
+
 Aynı hususlar itirazlar üzerine alınan ek raporda da belirtilmiştir. Yöne kök ve ek raporlar ile davacının talep ettiği 13.000 Euro'luk takipteki alacak miktarının 5.000 Euro'luk kısmının takip tarihi itibarıyla muaccel olmadığı da belirlenmiştir.Davalı tarafça fuar hizmetinin ayıplı verilmesi sebebiyle fuardan beklenen faydanın sağlanamadığı iddia edilmiş ise de bu iddiasını ispat edemediği gibi bu iddiasına yönelik usulüne uygun süreside açılmış bir karşı dava yada takas mahsup defi bulunmadığından bu yöndeki savunmasına itibar edilmemiş olup bakiye fatura alacağının kabulüne dair verilen kararda bir isabetsizlik bulunmadığından davalının istinaf istemleri yerinde görülmemiştir.
 Davacı tarafın; muaccel olmayan 5.000 euroluk alacak yönünden davalının gönderdiği ihtarname ile ödeme yapmayacağını beyan etmesi karşısında artık borçluya ihtar gönderilmesinin gerekmediği, bu durumda davalın 02/10/2018 tarihinde temerrüde düştüğünün kabulü ile bu kısım yönünden de davanın kabulüne karar verilmesi gerektiği, aksinin kabulü halinde muaccel olmadan önce takip yapılan alacağın İİK 60/2 maddesinin 3/son hükmünce "alacaklının takibat icrası hakkına" yönelik bir takip engeli olduğu, bu engele aykırı icra takibine yapılan itiraz haklı sayılır ise itirazın iptali davalarında talep konusu alacağın muacceliyet bakımından takip tarihi esas alındığından bu durum HMK 114 maddesi anlamında dava şartı yokluğu oluşturduğu, HMK 115/2 gereği mahkemece dava şartı yokluğundan bu kısmın reddine karar verilmesi gerekirken fazlaya ilişkin istemin reddine şeklinde sanki esastan red edilmiş gibi hüküm kurmasının hatalı olduğuna yönelik istinaf sebepleri yönünden yapılan değerlendirmede;
 Taraflar arasındaki sözleşmede taksitlerden birinin ödenmemesi halinde diğerlerinin de muaccel olacağına ilişkin bir düzenleme bulunmadığı, takip tarihi itibarıyla talep edilen 5.000 Euro alacak kısmının henüz muaccel olmadığı sabittir. Muaccel olmayan kısım yönünden davanın Usulden reddine karar verilmesi gerekir ise de davanın reddine karar verilmesi sonucu itibarıyla doğrudur.
@@ -90,6 +98,8 @@ Taraflar arasındaki sözleşmede taksitlerden birinin ödenmemesi halinde diğe
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı ve davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127352100)
 
 Somut olayda; eldeki davada takipten ve davadan önceki ödemeler dışında kalan miktar yönünden itirazın iptaline karar verilmiş olup bu miktar alacak, kredi geri ödeme miktarlarının belli olması davalıların yaptıkları ödeme miktarlarının belli olması karşısında, likit bir alacak olup mahkeme tarafından, bu alacak miktarı üzerinden İİK'nın 67. maddesi uyarınca davacı yararına icra inkâr tazminatına hükmedilmesi yerinde olup aksi yöndeki davalılar istinaf sebebi yerinde görülmemiştir. Davalılar vekili, itirazın iptali davasından önce yapılan ödemeler yönünden davacının dava açmakta hukuki yararının olmadığını istinaf sebebi olarak ileri sürmüştür. Mahkemece hükme esas alınan bilirkişi raporunda; davalıların iskonto kredilerinin teminatında bulunan 13.01.2020 keşide tarihli, ... numaralı 70.000,00 TL bedelli, 16.01.2020 tarihli, ... numaralı 20.000,00 TL bedelli, 22.01.2020 tarihli, ... çek numaralı, 105.000,00 TL bedelli, 31.01.2020 keşide tarihli,... çek numaralı, 40.000,00 TL'lik çeklerin takipten sonra ancak davadan önce davacı yanca tahsil edildiği, buna göre takipten sonra davadan önce toplam 235.000 TL ödeme yapıldığı görülmektedir.
 Yine takipten önce 16.12.2019 keşide tarihli, 80.000,00 TL bedelli çekin tahsil edildiği ancak takip talebinde bu bedelin dikkate alınmadığı tespit edilmiş, bu kapsamda bilirkişilerce takipten önce ödenen bu miktar düşülerek davacının takipte talep edebileceği asıl alacak ve işlemiş faiz kalemleri hesaplanmıştır. Mahkemece, bilirkişi raporunda yapılan tespit ve hesaplamalar uyarınca takipten ve davadan önce yapılan ödemeler yönünden davanın kısmen reddine, kalan miktarın kabulüne karar verilmiştir.İlamsız icra takibine itiraz üzerine takip durduktan sonra ödeme yapıldığında, dava açılmadan önce ödeme miktarının tespiti ile bakiye kısım yönünden dava açılması gerekmektedir. İcra takibinden sonra ve dava açılmadan önce ödeme yapılmışsa bu miktar üzerinden itirazın iptali davası açılmasında davacının hukuki yararı bulunmamaktadır (Yargıtay HGK'nın 21.09.2011 tarih ve 2011/15-494 Esas, 2011/555 Karar, 03.05.2017 tarih ve 2017/11-80 Esas, 2017/889 Karar, 29.06.2022 tarih ve 2020/19-445 Esas, 2022/1077 Karar sayılı kararı).
@@ -103,6 +113,8 @@ Bu nedenle reddedilen 80.000 TL üzerinden davalılar lehine %20 oranında (16.0
 HÜKÜM;Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2025/225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118265300)
 
 Dava; FKS'den kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine davalı tarafından yapılan itiraz nedeniyle açılan itirazın iptaline ilişkindir.
 
@@ -132,6 +144,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İstanbul BAM 45. HD 2025/40 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108414700)
+
 HMK'nın 114/1.c maddesi uyarınca "Mahkemenin görevli olması" dava şartlarından olup, HMK'nın 138 maddesi dikkate alınarak dava şartlarının öncelikle karara bağlanması gerekmektedir. HMK'nın 115. maddesinde ise "Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir..." düzenlemesi yer almaktadır. 28/05/2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 2. maddesi; "Bu Kanun her türlü tüketici işleri ile tüketiciye yönelik uygulamaları kapsar" şeklinde düzenlenmiş, 3. maddesinde tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi olarak, tüketici işlemi ise; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlem olarak tanımlanmıştır.
 Aynı yasanın 73/1 bendinde tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu, 73/4 bendinde tüketici mahkemelerinde görülecek davalarda 12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun Altıncı Kısmında yer alan basit yargılama usulüne göre yürütüleceği belirtilmiş, 83/2 maddesinde ise taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve 6502 Sayılı Yasa'nın görev ve yetkiye ilişkin hükümlerinin uygulanmasını engelleyemeyeceğine işaret edilmiştir. Somut dava, taraflar arasında imzalanan güvenlik hizmet sözleşmesinden kaynaklanan hizmet bedellerinin tahsili için başlatılan icra takibine vaki itirazın iptali istemiyle açılmıştır.
 
@@ -141,6 +155,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istin
 
 ## İstanbul BAM 3. HD 2024/2898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085108300)
+
 Yerel mahkemece HMK 114/ç uyarınca davanın dava şartı yokluğu nedeniyle usulden reddi gerekirken yetkisizlik kararı verilmesi usul ve yasaya aykırı olduğu, zira ;taraflarca imzalanan 25/01/2023 tarihli sözleşmenin 15.1. maddesinde; işbu sözleşmeden doğacak uyuşmazlıkların çözümünde İstanbul Mahkemeleri'nin yetkili olacağı kararlaştırılmış ve başkaca bir mahkeme yetkili kılınmadığı, bu durumda HMK 17/Son uyarınca (Taraflarca aksi kararlaştırılmadıkça dava sadece sözleşmeyle belirlenen bu mahkemelerde açılır.) hükmü uyarınca dava konusu uyuşmazlıkta İstanbul Mahkemelerinin kesin yetkili olduğu, taraflar arasında imzalanan sözleşmede yalnızca İstanbul Mahkemelerinin yetkili kılındığı ve bu mahkemenin kesin yetkili olduğu dikkate alındığında; esasen davanın kesin yetki nedeniyle dava şartı yokluğundan reddi gerektiği, yerel mahkemece bu husus göz ardı edilerek yetkisizlik kararı verilmesinin usul ve yasaya aykırı olduğu, nitekim HMK 114 ve 115 hükümleriyle; yetkinin kesin olduğu hallerin dava şartı olduğu ve dava şartlarının eksik olması halinde mahkemece davanın dava şartı yokluğu nedeniyle usulden reddi gerektiğinin açık olduğu,ayrıca yerel mahkeme kararında vekalet ücretine
 hükmedilmemesinin de usul ve yasaya aykırı olduğu ileri sürülerek, kararın kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , itirazın iptali talebine ilişkindir. Davanın dayanağı olan (kapatılan )Büyükçekmece ... İcra Dairesi ... E. Sayılı dosyasının dava dosya içindeki evrakına göre ; davacı tarafça davalı şirketler hakkında yapılan ilamsız takipte ,davalılar vekilince verilen itiraz dilekçesinde ,her iki müvekkilinin de böyle bir borcunun bulunmadığı belirtilerek,borç ve fer'ilerine itiraz edildiği görülmüştür.Davalı-borçluların icra takip dosyasında icra dairesinin yetkisine itirazları bulunmamaktadır. Dosyadaki bilgi ve belgelere göre; taraflar arasında imzalanan sözleşmenin 15.1.maddesinde " İşbu sözleşmeden doğacak uyuşmazlıkların çözümünde İstanbul Mahkemeleri ve İcra Daireleri yetkilidir." şeklinde düzenleme bulunduğu görülmektedir.
 
@@ -149,6 +165,8 @@ hükmedilmemesinin de usul ve yasaya aykırı olduğu ileri sürülerek, kararı
 ve özel yetkili mahkemelerin yetkisinin devam etmesini istiyorlarsa yetki sözleşmesinde bunu ayrıca belirtmek zorundadırlar. Bu noktada tartışılması gereken husus HMK düzenlemesine göre yetki sözleşmesi ile belirlenen mahkemenin yetkisinin kesin yetki mahiyeti taşıyıp taşımadığı ve bunun sonucu olarak mahkemece resen dikkate alınmasının gerekip gerekmediğidir. 24.Yukarıda da bahsedildiği üzere; kesin yetki hâlinin kamu düzenine ilişkin ve kanun koyucunun yalnızca belirli bir mahkemede dava açılabileceğini emrettiği durumlarda söz konusu olması, yetki sözleşmesinin ise ancak tarafların üzerinde anlaşabileceği konularda yapılabilmesi ve davanın salt sözleşme ile belirlenen mahkemede açılacağına ilişkin hükmün aksinin taraflarca kararlaştırılabilmesinin mümkün bulunması, bunların yanı sıra sözleşme ile kesin yetkili mahkemelerin yetkisinin ortadan kaldırılamaması da göz önünde bulundurulduğunda yetki sözleşmesiyle yapılan belirlemenin kesin yetki olarak nitelendirilemeyeceği açıktır. Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde; taraflar arasındaki yetki sözleşmesi kesin yetki hâli teşkil etmediğinden dava şartı yokluğundan davanın reddine karar verilemez.Bu sebeple …
 
 ## İstanbul BAM 14. HD 2024/1877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105393600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...İtirazın iptali, İİK'da düzenlenen bir dava türü olduğundan İİK hükümleri de dikkate alınır. İtirazın iptali davaları icra takibine sıkı sıkıya bağlıdır.
 
@@ -168,6 +186,8 @@ Yasa ve yönetmelik kapsamında elektronik ortamda başlatılan takip talebindek
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## Kayseri BAM 6. HD 2024/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064747900)
 
 Davacı vekilinin dava dilekçesinden özetle; müvekkili kayseri ilinde konut yapı kooperatifi olarak faaliyet göstermekte olduğunu, davalının da kooperatifin üyesi olduğunu, davalı üyenin kooperatife olan borçları nedeniyle hakkında kayseri genel icra müdürlüğünün ... esas sayılı dosyası üzerinden genel haciz yoluyla ilamsız takip başlatıldığını, çıkarılan ödeme emrine davalının itirazı nedeniyle takibin durmasına karar verildiğini, davalı borçlu üyeye taşınmaz teslimi yapıldığını, davalı borçlu üyeye ... İli ...- ... ilçesi...pafta ...ada ...parsel... blok ...kat ... bağımsız bölüm numaralı taşınmazın teslim ve tescil edildiğini, Kayseri 2.
 

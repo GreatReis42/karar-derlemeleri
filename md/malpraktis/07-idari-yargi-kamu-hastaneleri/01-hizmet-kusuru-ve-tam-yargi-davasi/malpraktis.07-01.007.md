@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1410 E., 2025/2781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199020300)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -38,12 +40,16 @@ Temyiz edilen kararla ilgili dosyanın incelenmesinden; Danıştay Onuncu Daires
 
 ## Danıştay 10. D. 2021/6482 E., 2025/2664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170129200)
+
 Bunun yanında, 26/02/2013 tarih ve 28571 (Mükerrer) sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarına Dair Tebliğin "Ek-2: Güzellik Uzmanı (Seviye 4) Ulusal Meslek Standardı" başlıklı eki, 20/08/2021 tarih ve 31574 (Mükerrer) sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren 2021/10 Tebliğ Nolu Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına Dair Tebliğ'in 1. maddesiyle değiştirilmiş; "Terimler, Simgeler ve Kısaltmalar" başlıklı bölümünde, dermapen cihazınının, "Mikro iğne sistemi (0/5 0/25 0/50 iğne uzunluğu) ile cildin değerli üst tabakası epidermise zarar vermeden, soymadan, tahriş etmeden uygulama yapan kalem tipi cihazı", foto epilasyon (ıpl) cihazının ise, "Yoğunlaştırılmış atımlı ışık kaynağı kullanarak vücuttaki istenmeyen kıl ve tüyleri yok etmekte kullanılan epilasyon çeşidini" ifade edeceği belirtilmiş, "3. Meslek Profili" ana başlığı altında "3.1.Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgiler ve Uygulama Becerileri" adlı bölümün "F.
 Epilasyon/depilasyon yapmak" başlıklı kısmının "F1.Epilasyon/depilasyon yapılacak bölge ve tekniği belirlemek" satırının F.1.1. alt satırında, "Kılı (yapısına, kalınlığına, rengine, derinliğine göre) analiz ederek epilasyon/depilasyon yöntemini belirler.", F.1.2. alt satırında, "Epilasyon/depilasyon işlemi yapılacak bölgeyi, dezenfektan ürünler ve steril malzemeler kullanarak siler.", "F2. Epilasyon cihazını işleme hazır hale getirmek" satırının F.2.1. alt satırında, "Kılın kalınlığına ve işlem yapılacak bölgeye göre iğneli ve foto epilasyon cihazının akımını, akımın süresini/enerji seviyesini belirler.", F.2.2. alt satırında, "İğneli epilasyonda, kılın kalınlığına ve işlem yapılacak bölgeye göre iğneyi seçer.", "F.4.
 Foto epilasyon yapmak" satırının F.4.1. alt satırında, "İşlem yapılacak bölgeyi, derinin çizilmemesine dikkat ederek, kılın çıkış yönünde tıraşlar/tıraş edilmesini sağlar.", F.4.2. alt satırında, "İşlem yapılacak odayı işleme uygun hale (serin, ışığı çekmeyecek şekilde ve beyaz renklerin kullanıldığı, aynanın bulunmadığı bir ortam) getirir.", F.4.3. alt satırında, "Göz çevresi, kulak içi ve mukoza bölgesi dışındaki işlem yapılacak bölgeyi beyaz kalem ile çizerek belirler.", F.4.4. alt satırında, "Müşterinin gözlerini özel koruyucu gözlükle kapatarak işlem görecek bölgedeki yara izi, ben gibi işlem görmemesi gereken yerleri beyaz steril bir malzemeyle kapatır.", F.4.5. alt satırında, "İhtiyaç duyulan miktarda iletken jeli, beyaz kalemle çizilmiş işlem yapılacak bölgeye spatula kullanarak eşit şekilde yayar.", F.4.6. alt satırında, "Müşterinin ten rengi (fototip) ve kıl yapısına göre cihazda joul ve hız/atış ayarını (cihaz içeriyorsa) yapar.", F.4.7. alt satırında, "Foto epilasyon cihazının kullanma talimatına uygun olarak, hiç boşluk kalmayacak şekilde, aynı bölgeye ikinci kez işlem yapılmamasına dikkat ederek ve probu gezdirerek bölgenin tümüne yoğun ışık verir.", F.4.8. alt
 satırında, "İşlem yapılan bölgeyi, jel artığı kalmayacak şekilde cildi tahriş etmeden temizler.", F.4.9. alt satırında, "Hassasiyet giderici kozmetik ürünü, işlem yapılan bölgeye eşit oranda yayılacak şekilde sürer." düzenlemelerine yer verilmiş, "3.2. Kullanılan Araç, Gereç ve Ekipmanlar" başlıklı bölümün 12. sırasında "IPL cihazı", "dermapen" ve "ark kalemi" ibarelerine yer verilmiştir.
 
 ## Danıştay 10. D. 2021/2781 E., 2025/2618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170124800)
 
 DAVANIN_KONUSU : 24/03/2013 tarih ve 28597 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinin 4.2.14.B maddesine, 28/04/2021 tarih ve 31468 (Mükerrer) sayılı Resmî Gazete'de yayımlanan Tebliğin 14. maddesi ile eklenen ikinci fıkradaki "en az bir hematoloji veya tıbbi onkoloji uzman hekiminin yer aldığı" ibaresi ile "hematoloji, tıbbi onkoloji, iç hastalıkları veya çocuk hastalıkları uzman hekimleri tarafından" ibaresinin iptali istenilmektedir.
 
@@ -57,6 +63,8 @@ Dava konusu 24/03/2013 tarih ve 28597 sayılı Resmî Gazete'de yayımlanan Sosy
 
 ## Danıştay 10. D. 2021/2782 E., 2025/2616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170124900)
+
 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 63. maddesinde, Kurum tarafından finansmanı sağlanan sağlık hizmetleri ile bu hizmetlerin süresine dair usul ve esaslar düzenlenmiş, f) bendinde; "Yukarıdaki bentler gereğince sağlanacak sağlık hizmetleriyle ilgili teşhis ve tedavileri için gerekli olabilecek kan ve kan ürünleri, kemik iliği, aşı, ilaç, ortez, protez, tıbbî araç ve gereç, kişi kullanımına mahsus tıbbî cihaz, tıbbî sarf, iyileştirici nitelikteki tıbbî sarf malzemelerinin sağlanması, takılması, garanti süresi sonrası bakımı, onarılması ve yenilenmesi hizmetlerine yer verilmiş, ikinci fıkrasında da;
 Kurumun, finansmanı sağlanacak sağlık hizmetlerinin teşhis ve tedavi yöntemleri ile (f) bendinde belirtilen sağlık hizmetlerinin türlerini, miktarlarını ve kullanım sürelerini, ödeme usul ve esaslarını Aile ve Sosyal Politikalar Bakanlığı ile Sağlık Bakanlığının görüşünü alarak belirlemeye yetkili olduğu, ancak Aile ve Sosyal Politikalar Bakanlığının görüşünün alınmasının (f) bendinde belirtilen ortez, protez ve diğer iyileştirici nitelikteki araç ve gereçlerin miktarı, standartları, sağlanması, uygulanması, kullanma süreleri ve garanti süresi sonrası bakım, onarım ve yenilenmesi hususlarını kapsayacağı, Kurumun, bu amaçla komisyonlar kurabileceği, ulusal ve uluslararası tüzel kişilerle işbirliği yapabileceği, Komisyonların çalışma usul ve esaslarının Aile ve Sosyal Politikalar Bakanlığı, Maliye Bakanlığı ile Sağlık Bakanlığının görüşü alınarak Kurumca belirleneceği hükmü getirilmiştir.
 
@@ -68,6 +76,8 @@ Bakanlık, Maliye, Sağlık ve Kalkınma Bakanlıkları, Hazine Müsteşarlığ�
 Dava konusu 24/03/2013 tarih ve 28597 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin 4.2.14.B maddesine, 28/04/2021 tarih ve 31468 (Mükerrer) sayılı Resmî Gazete'de yayımlanan Tebliğin 14. maddesi ile eklenen ikinci fıkradaki "en az bir hematoloji veya tıbbi onkoloji uzman hekiminin yer aldığı" ibaresi ile "hematoloji, tıbbi onkoloji, iç hastalıkları veya çocuk hastalıkları uzman hekimleri tarafından" ibaresinin, göğüs hastalıkları uzmanlarına yer verilmemesi yolundaki eksik düzenleme nedeniyle İPTALİNE …
 
 ## Danıştay 10. D. 2021/5106 E., 2025/2525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170128500)
 
 Davalı Sağlık Bakanlığı tarafından, dava konusu düzenlemede kamu yararına, üst hukuk normlarına ve tıbbi gerekliliklere bir aykırılık bulunmadığından davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
@@ -84,6 +94,8 @@ Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin eki "Sadece Yatarak Tedav
 
 ## Danıştay 2. D. 2024/1544 E., 2025/2503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181280700)
+
 İlk Derece Mahkemesi kararının özeti :...
 
 …
@@ -98,6 +110,8 @@ Olayda, davacının elenme tanısının "halluks valgus" olduğu, hakem hastanen
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen... günlü, E:..., K:...sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 2/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2480 E., 2025/2339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194835200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun incelenmesinden davacıların müşterek çocuklarının ölümünde davalı idarenin hizmet kusurunun bulunduğu, olay nedeniyle uğranılan maddi ve manevi zararın davalı idare tarafından tazmini gerektiği sonucuna varıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -119,6 +133,8 @@ Davanın kabulüne ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf
 
 ## Danıştay 10. D. 2022/885 E., 2025/2287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170421600)
+
 Hükme esas alınan raporda, kişinin ölümünün over malign neoplazmı ve gelişen komplikasyonlar sonucu meydana geldiğinin kabulu gerektiği, tıbbi belgelerde kişinin 2004 yılında histerektomi olduğu, 2017 yılında pelvik kitle nedeniyle opere olduğu, 6 kür kemoterapi aldığı, erken evre over karsinomunda 2. cerrahiye gerek olmadığı, tekrar yapılacak bir cerrahinin sağ kalım sürecini değiştirmediği, retro peritoneal kitle yoksa 2. cerrahi olarak lenfadenoktomi yapılmasına gerek olmadığı, peritoneal kitleden rezidü kalmadığı, yapılan işlemler sonrası rekürrensin %20 olduğu tıbben bilindiğinden cerrahi yönetiminde ve sonrasında takip ve tedavisinin tıp kurallarına uygun olduğu, uygulanan tedavi ile ölüm olayı arasında illiyet bağının olmadığı, davalı idarenin hizmet kusuru bulunmadığı yönünde değerlendirmede bulunulmuş ise de; davacılar tarafından, Adli Tıp Kurumu heyetinde kadın hastalıkları ve doğum uzmanının bulunmadığı, hastaya ait gerek ameliyat raporunda gerekse patoloji raporunda ooferektomi dışındaki hiçbir işlemin yapılmadığı; işlem ameliyat notunda kitle eksizyonu yazarken patoloji raporunda 2 cm lik bir biyopsiden ve 2 adet lenf nodundan bahsedildiği, kitlenin eksizyonu ile
 ilgili bir ifadeden bahsedilmediği, ayrıca ilk ameliyatta frozen cihazı bozuk olduğu öne sürülürek yapılmayan standart cerrahi evreleme prosedürlerinin hiçbirinin bu operasyonda da yapılmadığı hususlarının ileri sürüldüğü, bununla birlikte olayda, ...'a yanlış ve eksik tedavi uygulanarak ölümüne sebebiyet verildiği iddiasıyla ... ve ... hakkında Mersin Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu, davalı idare tarafından 2547 sayılı Yükseköğretim Kanunu'nun 53/c-1 maddesi gereğince haklarında başlatılan soruşturma sonucu düzenlenen raporda özetle, ...'ın 26/01/2016 tarihinde Mersin Üniversitesi Araştırma ve Uygulama Hastanesine başvurduğu, kendisine yumurtalık kanseri teşhisi konularak ... tarafından tedavisine başlandığı, ilk olarak 04/02/2016 tarihinde birinci cerrah ..., ikinci cerrah ... olmak üzere özel ameliyat statüsünde opere edildiği, ...'a verilen özel ameliyat makbuzu ile sistemde yapıldığı belirtilen ameliyatların birbirini tutmadığı, hastanın 2004 yılında başka bir hastanede yapılan ameliyatının da yeni yapılmış bir ameliyat gibi gösterilerek ücretlendirildiği, hastanın ilk yapılan ameliyatında alınan parçanın ( spesimenin ) frozen cihazının bozuk olmasından
 dolayı frozena yollanamadığı fakat frozena yollanması düşünüldüğüne göre malignansi ihtimalinin düşünüldüğü, frozen sonucu olmamasından dolayı nihai pataloji sonucunun beklenmesine karar verildiğinin görüldüğü, bu yaklaşımda tıbba ve fenne aykırı bir durum olmadığı, fakat nihai pataloji raporunun overde endometrioid tip adenokarsinom grade 2 gelmesinden sonra hastaya standart evreleme yapılmamasının güncel jinekolojik onkoloji pratiğine uygun olmadığı, hastanın tedavisinin yönetiminde güncel kılavuzlara uyulmamış olduğu değerlendirilerek hastanın tüm ameliyatları ve sonrasındaki tedavisini yapan ... hakkında soruşturma yapılmasının uygun olacağı kanaatine varıldığı anlaşılmaktadır.
@@ -128,6 +144,8 @@ dolayı frozena yollanamadığı fakat frozena yollanması düşünüldüğüne 
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/717 E., 2025/2286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170422500)
 
 Çocuk Hastanesinde düzenlenmiş olduğu, 19.02.2014 tarihine dair herhangi bir tıbbi kayıt bulunmadığı, çocuğun klinik durumunun nasıl olduğuna dair bir bulgu mevcut olmadığı cihetle sorulduğu üzere 'Üsküdar Toplum Sağlığı Merkezine bağlı ... no'lu Aile Sağlığı Merkezinde yapılan tıbbi girişim, teşhis ve tedaviye ilişkin olarak müteveffa bebek ...'a yapılan veya yapılması gereken sağlık hizmetinde, çalışanlara veya sağlık merkezine izafe edilebilecek bir kusur bulunup bulunmadığı, davacıya uygulanan tedavide bir eksiklik ve/veya gerekli dikkat ve özenin gösterilip gösterilmediği, bir hizmet kusuru bulunması durumunda bunun davacıların müşterek çocuğu olan müteveffa bebeğin "ölümü" üzerindeki etkisinin ne olduğu' hususlarında değerlendirme yapılamadığı" yönünde görüş bildirildiği, bilirkişi raporunun taraflara tebliğ edilmesi üzerine, davacı vekilinin 22/01/2018 tarihli dilekçesinde;
 "-Üsküdar Toplum Sağlığı Merkezine bağlı ... no'lu Aile Sağlığı Merkezi hekimi Dr....'nın çocuğu fiziki olarak muayene etmeyip hastanın göz ve boğazına bakmamasının, ateşini ölçmemesinin, çocuğu tartmamasının, kan testlerini yaptırmamasının, muayene kaydını tutmamasının, çocuğu hastaneye sevk etmemesi yönünden kusurunun bulunup bulunmadığı, davacılarının çocuğuna uygulanan tedavide bir eksiklik ve/veya gerekli dikkat ve özenin gösterilip gösterilmediği, bir hizmet kusuru bulunması durumunda bunun davacıların müşterek çocuğu olan müteveffa bebeğin "ölümü" üzerindeki etkisinin ne olduğu hususunda değerlendirme yapılması, İstanbul İl Sağlık Müdürlüğünün "önlenebilir ölüm" raporunun idarenin hizmet kusuru ve kusursuz sorumluluk ilkeleri yönünden değerlendirme yapılması, raporda "... Hastanın ölümü akciğer enfeksiyonu, gastroenterit ve ona bağlı gelişen sıvı elektrolit kaybı" olarak belirtilmesi ve 17/02/2014 tarihinde ...
@@ -142,6 +160,8 @@ Hastanesinde ve Üsküdar Toplum Sağlığı Merkezine bağlı ... no'lu Aile Sa
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2791 E., 2025/2260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192764700)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ...tarih ve E:...
 
 …
@@ -153,6 +173,8 @@ Bu durumda, her ne kadar... İdare Mahkemesince hükme esas alınan Bilirkişi R
 2\. ... İdare Mahkemesinin manevi tazminat istemi yönünden davanın reddine ilişkin temyize konu ... tarih ve E:...
 
 ## Danıştay 10. D. 2022/8250 E., 2025/2256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222431600)
 
 Davalı idarenin davanın konusuz kaldığı yolundaki savunmasının öncelikle değerlendirilmesi gerekmektedir.
 
@@ -166,6 +188,8 @@ Ayrıca, karar tarihinde yürürlükte bulunan 03/10/2024 tarih ve 32681 sayıl�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1242 E., 2025/2198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189167500)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, Davalı idarenin mevzuatla kendisine tanınan planlama yetkisi kapsamında, mesleğini serbest olarak icra eden hekimlerin, hastalarının teşhis ve tedavilerini özel sağlık kuruluşlarında
 yapılabilmeleri hususunda sözleşme yapma (hekim ve özel sağlık kuruluşu arasında) zorunluluğu getirmesinin hukuken mümkün olduğu, dava konusu düzenlemelerin de bu yetki çerçevesinde tesis edildiği anlaşılmakla birlikte; getirilen sözleşme zorunluluğunun, süreye ve kota sınırına bağlanmasının herhangi bir bilimsel çalışma yapılmaksızın, özel hastanelerde bulunan ameliyathane sayısı veya kapasitesi gibi kriterler dikkate alınmaksızın belirlendiğinin anlaşıldığı, sağlık hizmetinin niteliği de göz önüne alındığında, davalı idarece dava konusu düzenlemenin sebep unsurunun somut olarak ortaya konulamadığı, davalı idareye tanınan takdir yetkisinin hukukun genel ilkelerine, kamu yararına ve hizmet gereklerine uygun olarak kullanılmadığı sonucuna varıldığı, …
 
@@ -174,6 +198,8 @@ Bu itibarla; Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yöne
 …
 
 ## Danıştay 2. D. 2021/17616 E., 2025/2147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181382600)
 
 DAVALI İDARELERİN SAVUNMASI :
 
@@ -190,6 +216,8 @@ DAVALI İDARELERİN SAVUNMASI :
 Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği'nin 5. maddesinin 1. fıkrasının (b) bendinin, 13. maddesinin 4. fıkrasının, 14. maddesinin 1. fıkrasının, 16. maddesinin 1. fıkrasının iptali istemi yönünden DAVANIN REDDİNE oybirliğiyle …
 
 ## Danıştay 2. D. 2021/17570 E., 2025/2146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181404400)
 
 DAVALI İDARELERİN SAVUNMASI :
 

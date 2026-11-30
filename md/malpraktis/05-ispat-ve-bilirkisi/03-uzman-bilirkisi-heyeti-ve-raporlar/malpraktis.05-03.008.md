@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/9400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112746000)
+
 Davalı ... Şirketi vekili cevap dilekçesinde; doğum tarihinde müvekkilinin doktor ...'nun mesleki sigortacısı olduğunu ancak sigorta poliçesi gereğince doktorun mesleki hatalarından kaynaklanabilecek ve üçüncü şahıslara verilecek zararların sigorta limiti çerçevesinde giderilmesini üstlendiklerini, iş bu davada davacı tarafın bilgilendirilmemeye dayandığını, oysa sigortalısı tarafından CVS yaptırıldığını, gerekli bilgilerin verildiğini, bu nedenle sigortalısına yüklenebilecek herhangi bir kusur bulunmadığından aleyhlerine açılan davanın reddine karar verilmesini istemiştir.
 
 …
@@ -30,7 +32,7 @@ Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçes
 
 …
 
-Alınan raporlar sonrasında davacılar tarafın bu kez doktor ...'in sigortacısı ... Sigorta A.Ş.ne karşı dava açılmış ve açılan yeni dava, işbu dava ile 09.02.2017 tarihinde birleştirilmiştir. Davaların birleşmesi ile dosyadaki Adli Tıp Kurumu raporlarından haberdar olan davalı ...Ş. ve feri müdahil ... beyanlarında; dosyanın içeriğine yeni vakıf olduklarını, raporlara karşı itirazlarını ve delillerini sunma imkanına sahip olmadığını, kaldı ki Adli Tıp Genel Kurulundan alınan raporun da muhalefet şerhi içerdiğini, muhalefet şerhinde sigortalısına kusur yüklenmediğini, bu haliyle raporun kabulünün mümkün olmadığı gibi savunma hakkının da kısıtlandığını belirtmiş, ayrıca tıbbi genetik uzmanı Dr. Necat Mirzalioğlu tarafından düzenlenen 31.01.2017 tarihli Bilimsel Mütalaayı dosyaya sunmuş olup, buna göre de; CVS dokusundan gerçekleştirilen kromozom analiz testleri için bilimsel çalışma ve klavuzların ışığında önerilmiş olan metodolojilerin hiçbirinin maternal kontaminasyon ihtimalini tamamen ortadan kaldırılmasının mümkün olmadığını savunarak, yeni bir bilirkişi heyetinden rapor alınmasını talep etmiştir.
+Alınan raporlar sonrasında davacılar tarafın bu kez doktor ...'in sigortacısı ... Sigorta A.Ş.ne karşı dava açılmış ve açılan yeni dava, işbu dava ile 09.02.2017 tarihinde birleştirilmiştir. Davaların birleşmesi ile dosyadaki Adli Tıp Kurumu raporlarından haberdar olan davalı ...Ş. ve feri müdahil ... beyanlarında; dosyanın içeriğine yeni vakıf olduklarını, raporlara karşı itirazlarını ve delillerini sunma imkanına sahip olmadığını, kaldı ki Adli Tıp Genel Kurulundan alınan raporun da muhalefet şerhi içerdiğini, muhalefet şerhinde sigortalısına kusur yüklenmediğini, bu haliyle raporun kabulünün mümkün olmadığı gibi savunma hakkının da kısıtlandığını belirtmiş, ayrıca tıbbi genetik uzmanı Dr. ... tarafından düzenlenen 31.01.2017 tarihli Bilimsel Mütalaayı dosyaya sunmuş olup, buna göre de; CVS dokusundan gerçekleştirilen kromozom analiz testleri için bilimsel çalışma ve klavuzların ışığında önerilmiş olan metodolojilerin hiçbirinin maternal kontaminasyon ihtimalini tamamen ortadan kaldırılmasının mümkün olmadığını savunarak, yeni bir bilirkişi heyetinden rapor alınmasını talep etmiştir.
 
 Bu durumda; davalı ...Ş. ve feri müdahil ...'in yargılamaya birleşen dosya ile katıldıkları, dosyaya katıldıkları aşama itibariyle Adli Tıp Kurumu raporunun dosyaya girmiş olduğu, tarafların rapora itirazları bulunmasına rağmen itirazlarını karşılar yeni bir rapor alınmadığı, savunma haklarının kısıtlandığı, Adli Tıp Genel Kurul'undan alınan raporda oybirliğiyle sonuca varılamadığı ve muhalefet görüşü de içerdiği, aynı şekilde davalı tarafından sunulan bilimsel mütalaa ve öğretideki görüşlerin de aksi yönde olduğu, Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortalarında sigortalının sorumluluğunun kusur sorumluluğu olduğu, sigortalı ...'in sonucun ortaya çıkmasında etkisinin bulunup bulunmadığı, hangi kusurlu hareketi ile zararın doğmasına yol açtığının tereddüte yer bırakmayacak şekilde tespiti gerektiği, alınan raporlar ile bilimsel mütalaanın çelişkili ifadeler barındırdığı da gözetildiğinde; mahkemece, üniversitelerin konunun uzmanı öğretim üyelerinden oluşturulacak yeni bir heyet oluşturularak, itirazları karşılayan, çelişkileri ortadan kaldıran ve denetime elverişli yeni bir rapor alınması gerekirken, yazılı gerekçelerle birleşen davanın kabulüne karar verilmesi
 doğru olmamış, bozmayı gerektirmiştir.
@@ -38,6 +40,8 @@ doğru olmamış, bozmayı gerektirmiştir.
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle asıl davada davacılar yanında feri müdahil olan .... Mikrogen Genetik Tanı Merkezi Ltd. Şti. vekilinin TEMYİZ DİLEKÇESİNİN REDDİNE, (2) numaralı bentte açıklanan nedenlerle birleşen davada davalı ...Ş. vekili ile feri müdahil ... vekilinin temyiz itirazlarının kabulü ile birleşen davada İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2024/5071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116961400)
 
 İlk Derece Mahkemesi kararına karşı davacı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
 
@@ -52,6 +56,8 @@ Yüklenicinin edimini ifa edip etmediği değerlendirilirken, tıbbi bir müdaha
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/5053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123538900)
 
 Davalılar vekili; şirkete ait hastaneye ve hastanede görevli hekime yükletecek bir kusur bulunmadığını, müvekkili hekimin operasyonların tamamında tıbbın gereklerine uygun davrandığını, davacı hastayı yapılan müdahaleler konusunda aydınlattığını ve onayını aldığını, davacının şikayetlerinin ameliyattan önce var olan rahatsızlıklardan kaynaklandığını belirterek, davanın reddini istemiştir.
 
@@ -69,6 +75,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2024/4506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112395600)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... ile estetik amaçlı olarak yüz ve boyun gerdirme ameliyatı olmak için anlaştıklarını, ancak ameliyattan sonra alt göz kapaklarının kapanmadığını belirterek davalıya başvurduğunu, davalının yönlendirmesi ile 2. kez ameliyat olmak zorunda kaldığını, ancak yine de istediği ve amaçladığı sonuca ulaşamadığını belirterek, maddi ve manevi tazminat talep ve dava etmiştir.
 
 Davalılar vekili cevap dilekçesinde özetle, ortaya çıkan sonucun olası bir komplikasyon olduğunu, kusurunun bulunmadığını belirterek, davanın reddini istemiştir.
@@ -84,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İlk Derece Mahkemesi kararı ile bu ka
 
 ## Yargıtay 3. HD 2024/4296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117699500)
+
 Davacı vekili; müvekkilinin ... Madencilik İşletme Ltd Şti'nin yer altı linyit madeni kömür ocağında çalışmakta iken 16.01.2006 tarihinde gözüne kömür parçası ve çamur gelmesi neticesinde iş kazası geçirdiğini, bir gözündeki görme işlevini kaybettiğini, davalı Göz Hastalığı Uzmanı tarafından yeterli dikkat ve özen gösterilmediğini, yapılan tedavinin iyileşme sağlamayarak tam tersine durumunu kötüleştirdiğini, eksik ve yanlış tedavi nedeniyle, görme kaybının önlenemediğini, görme kaybı oluşmasında kusur ve ihmali bulunan davalı doktor tarafından maddi ve manevi olarak zarara uğratıldığını ileri sürerek; fazlaya ilişkin dava ve hakları saklı tutularak 100,00 TL maddi, 100.000,00 TL manevi olmak üzere toplamda 100.100,00 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -95,6 +105,8 @@ Davalı vekili; davacının iddialarının doğru olmadığını, davacının 10
 Yargıtay (Kapatılan) 13. Hukuk Dairesinin 09.12.2019 tarihli ve 2016/28162 E., 2019/12211 K. sayılı ilamıyla; ".... Dosya içerisinde olayla ilgili Adli Tıp Kurumu tarafından alınan 20.09.2013 tarihli raporda, davalı doktorun tıbbi ihmali olmadığı belirtilmiş, Adli Tıp Kurumu İhtisas Kurulu tarafından verilen 05.05.2014 tarihli raporda da doktorun kusuru bulunmadığı hususu tekrar mütalaa olunmuştur. Davacı, alınan raporlara itiraz etmiş, özellikle üniversite hastanesinden konu ile ilgili yeniden bir rapor alınmasını mahkemeden istemişse de, bu husus Mahkemece değerlendirilmemiştir. O halde mahkemece, davacının iddiaları ve özellikle bilirkişi raporlarına yaptıkları itirazlar da değerlendirilip tartışılmak üzere üniversite öğretim üyelerinden oluşturulacak, konusunda uzman, akademik kariyere sahip yeni bir bilirkişi kurulundan nedenlerini açıklayıcı, taraf, mahkeme ve Yargıtay denetimine elverişli bir rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir. " gerekçesiyle, karar bozulmuştur.
 
 ## Yargıtay 3. HD 2024/4285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125320900)
 
 Davacı vekili; müvekkilinin 19.09.2010 tarihinde davalı hastaneye başvurarak iki yıldır sürmekte olan bel ve sol bacak ağrısı nedeniyle tedavi olmak istediğini, yapılan tetkikler sonucu acil ameliyat olmasının önerildiğini ve ertesi gün ameliyata alındığını, ameliyattan sonraki gün iyi olduğu söylenerek çelik korse ile taburcu edildiğini ancak ağrılarının artarak devam etmesi üzerine tekrar hastaneye başvurduğunu ve yapılan tetkikler sonucu ilk ameliyatın başarısız olduğu anlaşıldığından 13.10.2010 tarihinde tekrar ameliyata alındığını, ameliyattan sonraki ikinci gün daha da ağırlaşarak yürümekte zorluk çekmeye başladığını, yapılan tetkikler sonucu ilk ameliyattan önce yarım santim olan omur açıklığının ikinci ameliyattan sonra iki santime çıktığının anlaşılması üzerine 15.10.2010 tarihinde üçüncü kez ameliyata alındığını, iyileşmemesine rağmen 29.10.2010 tarihinde hastaneden taburcu edildiğini, şiddetli ağrılarının devam etmesi üzerine davalıları aradığını ve kendisine 6 ay sonra düzeleceğinin ve günde iki kez ağrı kesici ve B12 vitamini içmesinin söylendiğini, bunlara rağmen iyileşmeyen müvekkilinin Irak'ta gitmiş olduğu hastanelerde yapılan tetkikler sonucu ameliyatının
 başarısız olduğunun anlaşıldığı, Maslak ...
@@ -114,6 +126,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/4227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109147300)
+
 Yargıtay (kapatılan) 13. Hukuk Dairesinin 28.06.2016 tarihli ve 2015/12242 E., 2016/15688 K. sayılı kararıyla; "Dosya kapsamı incelendiğinde, mahkemece maddi tazminatın hesaplanması için bilirkişi raporu alındığı görülmektedir. 6100 sayılı HMK’nın 266. maddesine göre, Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Aynı Kanun’un 267. maddesi uyarınca, Mahkeme, bilirkişi olarak, yalnızca bir kişiyi görevlendirebilir. Ancak, gerekçesi açıkça gösterilmek suretiyle, tek sayıda, birden fazla kişiden oluşacak bir kurulun bilirkişi olarak görevlendirilmesi de mümkündür. Uyuşmazlığın çözümünde, bilimsel teknik inceleme gerektiği açıktır. Ne var ki mahkemece, bir adli tıp uzmanı ve bir hukukçu bilirkişi heyetinden rapor alınarak hüküm kurulmuştur. Bilirkişi raporunda, davalının itirazları karşılanmamıştır. Yetersiz bilirkişi raporu esas alınarak hüküm kurulamaz.
 Davalının itirazları da gözetilmek suretiyle, konusunda uzman üç kişilik aralarında aktüerya, tıbbi bilirkişi ve davaya konu olay ile ilgili uzmanlığı bulunan bilirkişilerden teşekkül eden yeni bir bilirkişi heyeti oluşturularak, bu heyetin hazırlayacağı, taraf, mahkeme ve Yargıtay denetimine elverişli rapor sonucuna uygun karar verilmesi gerekirken yazılı şekilde eksik inceleme ve yetersiz bilirkişi raporu ile hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir." gerekçesiyle karar bozulmuş, davacılar vekili ve davalı ... vekili tarafından karar düzeltme isteminde bulunulmuş, Yargıtay (kapatılan) 13. Hukuk Dairesinin 07.02.2018 tarihli ve 2016/26939 E., 2018/1413 K. sayılı kararıyla karar düzeltme istemlerinin reddine karar verilmiştir.
 
@@ -122,6 +136,8 @@ Davalının itirazları da gözetilmek suretiyle, konusunda uzman üç kişilik 
 davada davalılar vekilleri temyiz isteminde bulunmuşlar ve maddi tazminat hesabının hatalı olduğu, bozma sonrası tazminat hesabına yönelik hiçbir itirazlarının incelenmediği de belirtilmek suretiyle kararın bozulmasını istemişlerdir. Yargıtay (kapatılan) 13. Hukuk Dairesinin 28.06.2016 tarihli ve 2015/12242 E., 2016/15688 K. sayılı ilamında, " Davalının itirazları da gözetilmek suretiyle, konusunda uzman üç kişilik aralarında aktüerya, tıbbi bilirkişi ve davaya konu olay ile ilgili uzmanlığı bulunan bilirkişilerden teşekkül eden yeni bir bilirkişi heyeti oluşturularak, bu heyetin hazırlayacağı, taraf, mahkeme ve Yargıtay denetimine elverişli rapor sonucuna uygun karar verilmesi gerekirken yazılı şekilde eksik inceleme ve yetersiz bilirkişi raporu ile hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir." gerekçesiyle karar bozulmuştur. Mahkemece bozma ilamına uyulduktan sonra, bozma kapsamı dışına çıkılarak yeniden kusur incelemesi yapılmış ve neticede asıl ve birleşen davanın reddine karar verilmiş ise de davacı taraf yararına oluşan usuli müktesep hak gözetilmemiştir. Hal böyle olunca davalılar vekillerinin karar düzeltme taleplerinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2024/4224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109147100)
 
 Davacı vekili; davacının bel fıtığı şikayetiyle davalı hastaneye başvurduğunu ve diğer davalı doktor tarafından 04.03.2009 tarihinde ameliyatının gerçekleştirildiğini, ameliyat sonrasında bir iyileşme olmadığı gibi vücudunda kasılmalar ve belden aşağısında kısmi felçlik yaşadığını ve hiçbir iyileşme belirtisi bulunmamasına rağmen davalı hastaneden 17.03.2009 tarihinde taburcu edildiğini, fizik tedaviye başlatmadığını, durumunda bir değişiklik olmaması nedeniyle bir başka doktora muayene olması neticesinde ameliyatın yanlış yapıldığı bilgisinin verildiğini ve fizik tedaviye başlatıldığını, ancak davacının eski sağlığına kavuşamadığını, davalıların kusuru nedeniyle maddi ve manevi zarar oluştuğunu ileri sürerek fazlaya ilişkin hakkları saklı kalmak kaydıyla; 10.000,00 TL maddi ve 30.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -135,6 +151,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; operasyo
 
 ## Yargıtay 3. HD 2024/4223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107731100)
+
 Davacılar vekili; davacı ...'ya 2012 yılında davalı hastanede diğer davalı doktor tarafından fıtık ameliyatı yapıldığını, ameliyat sonrası davacının taburcu olduğunu ancak aradan geçen zamanda iyileşme gözlemlenmediği gibi ağrılarının şiddetlendiğini ve yürüyemez hale geldiğini, başka bir hastaneye başvurduklarında ilk ameliyat sırasında takılan vidaların çıkarıldığını, yapılan ameliyatın tıp kurallarına uygun olmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 3.250,00 TL maddi, 100.000,00 TL manevi tazminatın faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
 …
@@ -146,6 +164,8 @@ Davalılar vekili; müvekillerinin kusuru olmadığını savunarak, davanın red
 Bozmaya uyan mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; bozma ilamında işaret edilen hususlar doğrultusunda, yeni bir bilirkişi kurulundan rapor alındığı, bilirkişi raporunda, yapılan ameliyatın tıp bilimine ve literatüre uygun olduğu, hastanın ikinci ameliyatında cerrahın ameliyat bölgesinin açtıktan sonra vidalardaki oynamanın tespiti sonucu vidaları çıkarmasının bir tıbbi gereklilik olduğu, vidalarda oynama (füzyonun veya kaynamanın gelişmemesi) durumunun birinci ameliyatta alınan tüm önlemlere karşı gelişebilecek bir durum olduğu, bu durumun bir komplikasyon olduğu, her tür özene rağmen görülebileceği, uygulanan yöntemin güncel tıp literatürüne uygun olduğunun belirtildiği, alınan raporun denetime elverişli kabul edilerek hükme esas alındığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2024/4210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114458400)
 
 Davacı vekili; müvekkilinin sol memesindeki mastit hastalığı nedeniyle 2005 yılından, ameliyat tarihi olan 20.02.2012 tarihine kadar tedavi gördüğünü, 2012 yılı Ocak ayında davalı ...'ın Bakırköy'deki muayenehanesine gittiğini, yapılan kontrollerde, müvekkiline kansere yakalanmış olduğu, acil olarak ameliyat edilmesi gerektiği, kanserin sol memeyi sarmış olması halinde küçük bir ihtimalle göğsünün alınabileceğinin bildirildiğini, 20.02.2012 tarihinde davalı Bakırköy ...
 
@@ -169,6 +189,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/4121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107967000)
+
 Davacılar vekili; müvekkili ...'nın davalı hastanede diğer davalı doktor kontrolünde 22.05.2017 tarihinde sezeryan doğumuna alındığını, doğum sonrasında sondasının içinde aşırı kan olduğunun fark edildiğini, kanın idrar yolu enfeksiyonu ile ilgili olup olmadığını davalı doktora sorduklarında enfeksiyona tedbiren önlem aldığını söyleyerek ve sonda takarak 23.05.2017 tarihinde taburcu edildiğini, ağrılarının ve sancılarının devam ettiğini, davalı doktorun durumun geçici olduğunu belirterek yine ağrı kesici gibi bir takım ilaçlarla taburcu ettiğini, müvekkilinin tekrar fenalaştığını, bu defa Uludağ Üniversitesine başvurduğunu ve yatışının yapıldığını, yapılan kontroller sonucunda mesanesinde yaklaşık 3 cm'lik açık olduğunun tespit edildiğini ve ameliyata alındığını, kısa aralıklarla üç kez cerrahi müdahale geçirdiğini, davalı doktorun olumsuz ihtimalleri düşünmeksizin ve gerekli tedbirleri almaksızın müvekkilinin sağlığını tehlikeye attığını, bu süreçte müvekkilinin eşinin ve çocuklarının olumsuz etkilendiğini, manevi zarar gördüklerini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 200,00 TL maddi ve 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek
 yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -186,6 +208,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/4097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120214800)
+
 Davalı şirket vekili, davanın zaman aşımına uğradığını ve diğer davalı ile aynı savunmaları ileri sürerek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -197,6 +221,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117407300)
 
 Davacı vekili; davacının 25.12.2013 tarihinde bel fıtığı şikayeti ile ... Kocaeli Hastanesi polikliniğine başvurduğunu, muayene sonucunda bel fıtığı saptandığını ve ameliyat olması gerektiğinin söylendiğini, 03.01.2014 tarihinde davalı hastanede davalı doktor tarafından ameliyat yapıldığını, doktorun 2 adet sinire dokunması sebebiyle 6 gece hastanede, taburcu olduktan sonra da 225 gün istirahatli kaldığını, ameliyat sonrası 20 seans fizik tedavi yapıldığını, ameliyatın üzerinden 1 yıl geçmesine rağmen sağlığına kavuşamadığını, ameliyat nedeni ile maddi ve manevi zarara uğradığını ileri sürerek; fazlaya ilişkin hakkını saklı tutarak, 1.000,00 TL maddi ve 200.000,00 TL manevi tazminatın yasal faizi ile birlikte davalılardan tahsilini talep etmiştir.
 
@@ -217,6 +243,8 @@ Hal böyle olunca, Mahkemece; alanında uzman, üniversitede görev yapan öğre
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/3985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063618400)
 
 Davacı vekili dava dilekçesinde; dava dışı hasta ...'a hatalı teşhis ve tedavi uyguladığı iddiasıyla hastanın yakınları tarafından davacı kurum aleyhine idare mahkemesinde dava açıldığını, açılan dava sonucunda tazminata hükmedilmesi nedeniyle davacının ödeme yaptığını, davalının olay tarihinde İzmir Torbalı Devlet Hastanesi'nde pratisyen hekim olarak görev yaptığını, davalı doktorun görevini yerine getirirken kusurlu davranarak idareyi tazminat ödemek zorunda bıraktığını belirterek, fazlaya ilişkin haklar saklı kalmak kaydıyla ödenen bedel olan 117.645,03 TL'nin ödeme tarihi olan 29.12.2009 tarihinden itibaren, 39.177,98 TL'nin ödeme tarihi olan 11.08.2015 tarihinden itibaren işleyecek yasal faiziyle birlikte rücuen tahsilini istemiştir.
 

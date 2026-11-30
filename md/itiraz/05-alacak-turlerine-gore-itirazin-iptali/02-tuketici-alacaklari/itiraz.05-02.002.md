@@ -57,6 +57,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207932900)
+
 Davacı vekili; davalının, 1937/1997 hissesine malik olduğu 120 parsel numaralı taşınmazla ilgili davalar açılması için davacıya 17.10.2011 tarihli vekaletname verdiğini, taraflar arasında 02.11.2011 tarihli avukatlık ücret sözleşmesi imzalandığını, sözleşmeye istinaden davacının, Kayseri 1. Asliye Hukuk Mahkemesi 2012/66 E., 2013/144 K., Kayseri 1. İdare Mahkemesi 2013/985 E., 2015/1390 K.
 
 …
@@ -74,6 +76,8 @@ Mahkeme kararının, gerekçesinin yukarıda açıklanan şekilde değerlendiril
 
 ## Yargıtay 5. HD 2025/9582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172882000)
+
 Davalı vekili, cevap süresi içinde sunduğu cevap dilekçesinde yetki itirazında bulunarak yetkili mahkemenin ... Tüketici Mahkemeleri olduğu itirazında bulunduğu, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (634 sayılı Kanun) 6 ncı maddesine göre genel olarak yetkili mahkemenin davalı ikametgahı mahkemesi olduğu, yine 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un (6502 sayılı Kanun) 73 üncü maddesinin beşinci fıkrasına göre tüketicinin yerleşim yerinde de dava açılabileceği, huzurdaki dava bu sayılan yetkili mahkemelerde açılmadığı, bu durumda seçimlik hakkın davalı tarafa geçtiği, bu nedenle davalının adresi olan ...
 
 …
@@ -82,9 +86,13 @@ Davalı vekili, cevap süresi içinde sunduğu cevap dilekçesinde yetki itiraz�
 
 ## Yargıtay 5. HD 2025/9484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172730800)
+
 Somut olayda, davacının alacağının tahsili için ... 16. İcra Dairesinde takip başlatıldığı, davalının icra dairesinin yetkisine itiraz etmediği, böylelikle icra dairesinin yetkisinin kesinleştiği anlaşılmaktadır. İcra dairesinin yetkisine itiraz edilmemesinin o yerdeki mahkemeyi itirazın iptali yönünden yetkili hale getirmezse de haksız fiilin işlendiği kazanın Merkez/Kahramanmaraş'da meydana geldiği, dava tarihi itibarıyla; davacı ... şirketinin merkezinin .../... olduğu, davalının yerleşim yeri adresinin ise .../... olduğu anlaşılmaktadır. Dolayısıyla, davacıların birden çok mahkemenin yetkili olduğu ve kesin yetki kuralının bulunmadığı bu davada, 2918 sayılı Kanun'un 110 uncu maddesindeki seçimlik hakkını, sigorta şirketinin merkezinin bulunduğu yer mahkemelerinde dava açarak kullanmasının genel yetki kurallarına uygun olduğu anlaşılmakla, uyuşmazlığın ... 7. Tüketici Mahkemesince sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 3. HD 2025/6326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207509800)
 
 Davacı vekili, Elazığ ili.... Evlerinde bulunan A blok 17 numaralı dairenin satımına ilişkin olarak müvekkili ile davalı ... arasında sözleşme imzalandığını ancak davalının dava dışı banka tarafından kredi başvurusu reddedilince bu sefer krediyi oğlu olan diğer davalı ...’un çektiğini, bu nedenle dairenin satışının davalı ...'a yapıldığını ve faturanın onun adına kesildiğini ancak davalıların satış bedelinden kalan 48.000,00 TL'yi ödemediklerini, bu nedenle icra takibi başlatıldığını ancak kötü niyetli olarak takibe itiraz ettiklerini ileri sürerek davalıların takibe itirazlarının reddine, icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -105,6 +113,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207214800)
+
 Davacı vekili; müvekkilinin .... vatandaşı olup 2017 yılından itibaren .... ilinde ikamet ettiğini, 2022 yılında konut satın almayı amaçladığını, davalılar ile 02.12.2022 tarihinde daire satış sözleşmesi imzalayarak ..... İlçesi, .... Mahallesi, 154 41... parselde bulunan daireyi 137.000 ABD Doları kaşılığında taksitle ödeme yaparak satın aldığını, taşınmazın müvekkiline teslim edilmediğini, müvekkilinin dava tarihine kadar toplam 119.557 ABD Doları ödediğini, ancak tapunun devredilmediğini, geçersiz olan sözleşmeden dolayı müvekkilinin sözleşmeden caymak istediğini ve ödediği tutarın iadesini ihtarnameyle davalılardan talep ettiğini, ödeme yapılmaması üzerine davalılar hakkında icra takibi başlattığını, davalıların haksız itirazı üzerine takibin durduğunu ileri sürerek; itirazın iptaline ve müvekkili lehine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +128,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 3. HD 2025/4849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187866400)
+
 Dairece verilen 01.06.2022 tarihli ilamla; Mahkemece ... nolu tüketici kredisi hariç diğer tüm tüketici kredileri yönünden bozma öncesi alınan rapora göre karar verilerek bozma gereğinin yerine getirilmediği, ... numaralı tüketici kredisi, ... numaralı konut kredisi, ... numaralı konut kredisi ve ... numaralı taşıt kredisinin bozma kararında bahsedilen tüketici kredilerinden olduğu gözetilerek tüketici kredi sözleşmeleri yönünden davalı borçlunun takip tarihine kadar ödemediği taksitlerle, geç ödeme nedeniyle gecikme faizi ve ferilerinin miktarı konusunda alınan bilirkişi raporundaki miktar üzerinden sonucuna göre bir karar verilmesi gerektiği gerekçesiyle, kararın bozulmasına karar verilmiştir.
 
 …
@@ -125,6 +137,8 @@ Dairece verilen 01.06.2022 tarihli ilamla; Mahkemece ... nolu tüketici kredisi 
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177087800)
 
 Davacı vekili; davalının işlettiği restaurantta müvekkili şirket görevlilerince 10.06.2022 tarihinde yapılan kontrollerde, davalının şebeke giriş hattından ek yapmak suretiyle harici hat üzerinden enerji kullandığının tespit edildiğini, yapılan tespit üzerine EPDK mevzuatı ve ilgili Yönetmelik hükümleri uyarınca takip konusu kaçak tahakkuku ve kaçak ek tahakkuk faturalarının tanzim edildiğini, davalının takip dayanağı faturaları ödememesi üzerine aleyhine icra takibi başlatıldığını, davalının haksız itirazı üzerine takibin durduğunu, arabuluculuk görüşmelerinden sonuç alınamadığını, davalının takip sonrası 5.880,00 TL kısmi ödeme yaptığını ileri sürerek; itirazın iptaline ve müvekkili lehine inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -142,6 +156,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158465500)
+
 Davacı vekili; taraflar arasında imzalanan Konut Finansmanı Kredisi Sözleşmesine istinaden davalıya konut kredisi kullandırıldığını, sözleşme hükümlerinin yerine getirilmemesi üzerine davalıya ... 6. Noterliğinin 19.04.2019 tarihli ve ... yevmiye numaralı ihtarnamesinin gönderildiğini, buna rağmen borcun ödenmemesi üzerine davalı aleyhine ...
 
 …
@@ -158,6 +174,8 @@ Temyiz olunan İlk Derece Mahkeme kararının gerekçe kısmının yukarıda yaz
 
 ## Yargıtay 3. HD 2025/3081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158310200)
+
 Davalı ... Otel İşl.
 
 …
@@ -172,6 +190,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025300400)
+
 Davacı vekili, davalı ile davacı banka arasında kredi kartı üyelik sözleşmesinin bulunduğunu ve bu sözleşme gereğince davalıya kredi kartı düzenlenerek verildiğini ancak davalının kredi kartından kaynaklanan borçlarını ödememesi üzerine hakkında Ankara 7. İcra Müdürlüğünün 2015/16120 E sayılı dosyası gereğince yapılan icra takibine davalı tarafından haksız olarak itiraz edildiğini ileri sürerek vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 …
@@ -185,6 +205,8 @@ Gerçekten 6502 sayılı Kanunun 3 üncü maddesinde “tüketici işlemi; eser,
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/7397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990132500)
 
 Davacı vekili dava dilekçesinde; davalının müvekkilini vinç operasyonları sorumluluk sigortası ile sigortaladığını, İng Leasing adına kayıtlı, Canel Tekstil İth. İhr. San. ve Tic.
 
@@ -201,6 +223,8 @@ Davalı vekili cevap dilekçesinde; Ing Finansal Kiralama A.Ş.’nin İtalya’
 Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/5421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777867300)
 
 Davacı, davalının dava dışı ... ...'un yasal mirasçısı olduğunu, ... ...'un bankaya 03/06/2016 tarihli bireysel kredi sözleşmesi nedeniyle borçlu olduğunu, borcunu ödememesi üzerine aleyhinde Zile İcra Müdürlüğünün 2019/1048 esas sayılı dosyası ile genel haciz yoluyla icra takibi başlatıldığını, ancak ... ...'un 15/03/2019 tarihinde vefat ettiğini öğrendiklerini, dilekçe ekinde sundukları mirasçılık belgesine göre ... ...'un yasal mirasçıları olarak geriye ...'nın kaldığını, takibin devamı için mirasçılara ödeme emrinin gönderildiğini, ancak mirasçılardan davalı ... ...'nın icra takibine itiraz ettiğini, itirazın haksız ve kötü niyetli olduğunu belirterek Zile İcra Müdürlüğünün 2019/1048 esas sayılı dosyasındaki itirazının iptaline, davalı aleyhinde %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -222,6 +246,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ... Bakanlığının kanun yararına bo
 
 ## Yargıtay 13. HD 2019/6339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515135100)
+
 Davacı, emlakçılık yaptığı, davalının ofisine gelerek adına kayıtlı ... ili ... ilçesi ... Mah.
 
 …
@@ -235,6 +261,8 @@ Eldeki dava, davacı şirket tarafından, borçlu/tüketici aleyhine açılan ve
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA peşin alınan harcın istek halinde iadesine …
 
 ## Yargıtay 13. HD 2019/4615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503565200)
 
 Davacı, avukat olduğunu, davalı ile arasındaki sözlü vekalet ilişkisi devam ederken 30.11.2012 tarihinde ücret sözleşmesi yaptıklarını, davalı vekili sıfatıyla ...... 2009/138 esas sayılı ve 2006/503 esas sayılı dosyaları ile ...2013/10366 esas sayılı dosyasını takip ettiğini, ancak davalının kendisini haksız olarak azlettiğini, takip ettiği dosyalara ilişkin akti vekalet ücreti ve karşı yan vekalet ücretinin tahsili için... esas sayılı dosyası ile takip başlattığını, davalının itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile %20 icra inkar tazminatına karar verilmesini istemiştir.
 

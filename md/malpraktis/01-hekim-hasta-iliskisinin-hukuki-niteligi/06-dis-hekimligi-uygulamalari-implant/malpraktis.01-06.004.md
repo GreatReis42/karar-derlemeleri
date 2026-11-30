@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/2179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095527500)
+
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile göğüs protezi yapılması için görüştüğünü, tıbbi durumunun müsait olduğunun belirtilmesi üzerine, 20.01.2016 tarihinde yapılan operasyon sonucu takılan protezlerde sıvı birikmesi oluştuğunu, doktor tarafından protezlerin çıkarılıp temizlenip tekrar takılması gerektiğini söylemesi üzerine ikinci kere operasyon yapıldığını ve bu operasyon sonucunda da göğüslerinde sıvı biriktiğini, yaralar çıktığını ve dikişlerinin açıldığını, bunun üzerine protezlerin çıkarıldığını, davacının başına gelen olumsuzlukların davalı doktorun tıbbi hata ve ihmallerinin yanı sıra davalı hastanenin ameliyathanesinden mikrop kapılmasından ve hastanenin usulsüz işlemler yapmasından kaynaklandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin yapmış olduğu tedavi giderleri için 100,00 TL, müvekkilinin bedensel bütünlüğünün zarara uğraması sebebiyle çalışma gücünün kalıcı olarak azalmasından dolayı 100,00 TL ve müvekkilinin tedavi gördüğü süreçte tespit edilecek tedavi süresine göre tam malul sayılacağı süre için 100,00 TL olmak üzere toplam 300,00 TL tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline, müvekkilinin başarısız geçen operasyon için davalı doktora ödediği 3.000,00 TL bedelin ve 2.000,00 TL protez bedelinin 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, müvekkilinin 1. operasyon ve 2. operasyon için ödediği toplam 2.100,00 TL'nın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline, 125.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, 75.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -41,6 +43,8 @@ gözetilmesine rağmen bu hususta değerlendirme içermeyen bilirkişi raporlarl
 Aldırılan uzman heyet raporlarına göre davalıların yapılan operasyonda sözleşmeye aykırı işlemlerinin bulunmadığı olayda davalılara affedilecek herhangi bir kusur bulunmadığı ayrıca olayda kusursuz sorumluluk hallerinin de olmadığı bu haliyle davanın reddine dair verilen hükmün onanması gerektiği kanaatinde olduğumuzdan sayın çoğunluğun bozma kararına katılamamaktayız.
 
 ## Yargıtay 6. HD 2024/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003586900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -62,6 +66,8 @@ Davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 6. HD 2023/3956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989578800)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile biyonik kol yapımı konusunda 80.000,00 TL'ye anlaştıklarını, ödemeyi yaptığını, biyonik kolun davacıya teslim edildiğini, ancak davacı tarafın kolu hiç kullanamadığını, kanser tedavisi devam etmekte olan davacının bu süreç boyunca birçok kere umutlanmasına rağmen hayal kırıklığına uğrayarak acı ve ızdırap çektiğini, bu nedenlerle davacının biyonik kolun yapımı için ödemiş olduğu biyonik kol bedeli olan 80.000,00 TL'nin anlaşma tarihi olan 11.05.2018 tarihinden itibaren, çektiği sıkıntı ve acılar için ise 50.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte, yine bu süreçte biyonik kol nedeniyle yapılan yol masraflarına ilişkin olmak üzere 3.712,67 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -75,6 +81,8 @@ HMK’nın 266. maddesi gereğince, mahkeme, çözücü hukuk dışında, özel 
 
 ## Yargıtay 6. HD 2023/3216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964073800)
+
 Davacı vekili istinaf dilekçesinde: dava dilekçesinde beyan edilen hususları tekrarla, yargılama aşamasında alınan bilirkişi raporunun eksik inceleme sonucu düzenlendiğini, İngiltere'de alınan raporlara ve mektuplara incelemelerinde yer verilmediğini, davacının tedavi süreci hakkında bilgilendirilmediğini ve onamının alınmadığını, mahkemece verilen kararın kaldırılmasını ve davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -86,6 +94,8 @@ Açıklanan nedenlerle; mahkemece öncelikle uygulanan tedavide nadir de olsa g�
 Davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı lehine BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/1785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919318700)
 
 İlk Derece Mahkemesi kararı davalı ... vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 09.05.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -106,6 +116,8 @@ Davalının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve k
 
 ## Yargıtay 6. HD 2023/1500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908458900)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında 2007 yılında estetik şekilde empress diş yapılması konusunda anlaşmaya varıldığını, 6 dişin takıldığını ancak dişlerde sürekli olarak kırılma, çatlama ve çıkmalar meydana geldiğini, davalı hekimin oluşan sorunlara kalıcı çözüm getirmek yerine her seferinde yapıştırma ve yama yoluna gittiğini, dişlerden birinin iltihaplanması neticesi kanal tedavisine başlandığını, ancak kanal tedavisinin da davalı tarafça yarım bırakıldığını ve tamamlanmadığını, müvekkilinin protezleri kullanamadığını, protezlerin takılma evresinde diş etlerinin kesilmesi, dişlerinin protezler takılamayacak seviyede törpülenmesi, tedavi süresince dişlerinin iltihaplanması sebebiyle hem maddi hem de manevi zarara uğradığını beyanla, davacının şu ana kadar ayıplı işler için yaptığı 2.060,00 Euro ve 6.484,24 TL tutarındaki ödemenin iadesine, manevi tazminata ilişkin olarak100.000,00 TL nin tahsilini talep etmiştir.
 
 …
@@ -121,6 +133,8 @@ Dosya kapsamında Protez uzmanı bilirkişiden alınan rapor, Adli Tıp Kurumu B
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981753100)
 
 Davacı vekili dava dilekçesinde; müteveffa ...'ün yakınları tarafından müvekkili İdare aleyhine Konya 1. İdare Mahkemesinde açılan manevi tazminat davası neticesinde verilen 26.04.2016 tarihli 2015/1010 E., 2016/494 K.
 
@@ -139,6 +153,8 @@ Yükseköğretim Kanununun 53 üncü maddesinde yer alan soruşturma usulüne ta
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871468400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 2013 yılı sonlarında davalı ... Kardioloji Merkezi ve Sağlık Hizmetleri San.Tic. A.Ş ‘nin diş kliniğine başvurarak diğer davalı diş hekimi ... ...
 
@@ -162,6 +178,8 @@ davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı lehine BOZ
 
 ## Yargıtay 3. HD 2023/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979773500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 18.5.2007 tarihinde davalı muayenehanesine müracaat ederek dişlerine protez takılması ve tedavisi işlemlerini yaptırırken ağız içindeki sol taraftaki tükürük bezlerinin davalının dikkatsizliği ile kesilmesi ile kanama meydana geldiğini, davalının acil serviste KBB uzmanına götürdüğünü ancak müdahale edilmek istenmediğini, bunun üzerine kendi imkanları ile Uludağ Üniversitesine müracaat ettiğini, çok zahmetli ve ağrılı süreçlerin halen devam ettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL maddi ve 90.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiz ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -177,6 +195,8 @@ Mahkemenin 17.02.2015 tarihli, 2008/481 Esas, 2015/118 Karar sayılı kararı il
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2022/2509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774411800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 23.02.2011-26.07.2011 tarihleri arasında davalı ...’ın sahibi olduğu diğer davalı tıp merkezinde meme protez, büyütme ve dikleştirme, karın, yüz, kol, bacak germe, yağ aldırma, göz kapağı, burun ve genital bölge estetiği ile ilgili estetik operasyonlar geçirdiğini, karşılığında 18.000,00 Euro ödendiğini, ancak bazı operasyonların hiç yapılmadığını, yapılan operasyonların ise hatalı ve yanlış yapıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat bedeli olarak ödenen 18.000,00 Euro karşılığı 45.180,00 TL maddi tazminat ve 100.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -196,6 +216,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-birleşen dosyada dav
 
 ## Yargıtay 6. HD 2021/2027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718997700)
+
 Davacı vekili; diş hekimi olan davalı ile 28/01/2010 tarihinde 4 adet implant diş yapımı ile 26/11/2011 tarihinde 5 adet porselen diş ve çıt çıt alt köprü yapımı konusunda anlaştıklarını, implantların yapım bedeli olarak 2.000 euro (5.666 TL) ve köprü ve porselen diş yapımı için de 1.750,00 TL ödendiğini, implant dişlerin ikişer kez düşerek müvekkilinin 4 yıldır diş yapımı dışında 7-8 kez ağzından tekrar ameliyat edildiğini, müvekkilinin çok eziyet çektiğini ve halen de sıkıntılarının devam ettiğini, davalının dişleri mesleğine uygun olarak yapmayarak müvekkiline verdiği zararlar için 5.666,00 TL implant yapımı, 1.750,00 TL porselen ve çıtçıtlı köprü yapımı karşılığı ile 452,00 TL faizi ve 3.000,00 TL manevi tazminat olmak üzere toplam 11.268,00 TL.nin dava tarihinden itibaren fazlaya ilişkin hakları saklı kalmak kaydı ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -210,6 +232,8 @@ Ayrıca 5. maddede, aydınlatılmış rıza alınması zorunluluğu açık bir �
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı veklinin tüm temyiz itirazlarının reddine, 2. bent uyarınca davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/5317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655834200)
 
 Davacı vekili; 20/04/2013 tarihinde davacı sevk ve idaresindeki aracın davalı ... şirketine trafik sigortası ile sigortalı bulunan ... sevk ve idaresindeki araç ile çarpışması sonucu davacının yaralandığı, Bağ-Kur sigortalısı olduğu için Ege Üniversitesi Hastanesindeki tedavi giderlerinin SGK tarafından ödendiği, daha sonra Özel Gazi Hastanesinde tedaviye devam edildiği, SGK tarafından ödenmesinin talep edilmesine rağmen ödenmediğini, bu tedavi süresi içindeki fatura edilemeyen giderlerin 6111 sayılı Yasa ile değişik KTK 98. madde kapsamı dışında kaldığı ve davalı sigortacı tarafından ödenmesi gerektiği beyan edilerek 8.335,00 TL tedavi giderinin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -227,6 +251,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2019/3427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519475400)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Dosyanın incelenmesinde; davalının eylemi sebebiyle hakkında ceza yargılaması yapıldığı, alınan adli rapora göre davacının yaralanmasının basit tıbbi müdahale ile giderilemeyecek nitelikte olduğu ve olay sebebiyle üç dişinin kırıldığı, ceza yargılamasındaki hükmün bahsi geçen rapor doğrultusunda tesis edildiği, mahkemece alınan bilirkişi raporlarında ise davacının tedavisi için üst çene hareketli protez ve 3 diş için maddi zarar hesabının yapıldığı anlaşılmaktadır. Şu halde, hukuk hakiminin ceza yargılamasındaki maddi vakıa ile bağlı olduğu hususu ve davacının üst çene üç dişi için hareketli protez ve diş çekimi ücretine dair yapılan bilirkişi raporundaki belirleme gözetilmeksizin davacının alt-üst çenede hareketli protez ve dokuz diş tedavisinin yapıldığına ilişkin makbuz doğrultusunda hüküm kurulmuş olması doğru olmamış kararın bu sebeple bozulması gerekmiştir.
@@ -234,6 +260,8 @@ Dosyanın incelenmesinde; davalının eylemi sebebiyle hakkında ceza yargılama
 SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen sebeple BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477745800)
 
 Dava, eser sözleşmesi niteliğinde diş protez yapım sözleşmesinden kaynaklanan maddi ve manevi tazminat talebine ilişkindir. Davacı iş sahibi, davalı şahıs ise işi yapan yüklenici konumundadır.
 

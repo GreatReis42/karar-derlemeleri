@@ -51,6 +51,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## Sakarya BAM 7. HD 2026/817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206853900)
+
 Dava; menfi tespit istemine ilişkindir.
 
 İlk derece mahkemesince davanın kabulüne karar verilmiş karara karşı taraf vekilleri tarafından istinaf yoluna başvurulmuştur.
@@ -78,6 +80,8 @@ Ancak kambiyo senetleri sebepten mücerret olduğundan borçlu olunmadığının
 İSTANBUL ANADOLU 4. ASLİYE TİCARET MAHKEMESİ'nin 18/12/2020 tarih, 2014/1685 Esas, 2020/729 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2026/811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207071300)
 
 Davalı ..., kira sözleşmesine konu bonoların kendisine hiçbir zaman teslim edilmediğini, davalılar ... ve ...'ü tanımadığını, bonolarda cirosunun da olmadığını savunarak davanın husumet yokluğu nedeniyle reddine karar verilmesini talep etmiştir.
 
@@ -169,6 +173,8 @@ Davacılar vekili ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin 
 
 ## İstanbul BAM 44. HD 2026/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208862400)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesin kararıyla;...Davacımızda zaten icra takibine konu edilen senetler sebebiyle davalı tarafa borçlu olduğunu, önceden aldığı bu borcu ödemek için ve senet bedellerine karşı bu paraları ödediğini iddia etmektedir. Ortada icra takibine konan 8 senet, bu senetlerin vade tarihlerine uyumlu olarak yapılan ve tam senet bedellerine eşit bir ödeme söz konusu olup; artık bu ödemelerin icra takibine konu senetlere ilişkin olmadığının; taraflar arasındaki 2. ve 3.
 
 …
@@ -206,6 +212,8 @@ Soruşturma sayılı dosyasında davacının senet altındaki imzanın kendisine
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201861800)
 
 Davalı ... ... vekili cevap dilekçesinde özetle; öncelikle davanın açılmasında davacının hukuki yararının bulunmadığını, ayrıca bedelsizlik iddiasının sebepsiz zenginleme hükümlerine tabi olduğu hususu dikkate alınarak zamanaşımı süresinin dolması nedeniyle davanın reddinin gerektiğini, mahkeme aksi kanaatte olması halinde müvekkilinin iyi niyetli 3.
 

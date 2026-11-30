@@ -55,6 +55,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2025/6838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166088300)
+
 Davacı vekili dava dilekçesinde; davalı borçlu ... aleyhine yapılan takibin semeresiz kaldığını, borçlunun mal kaçırma amacı ile dava konusu taşınmazlarını 10.02.2016 tarihinde davalı eşi ...'a devrettiğini belirterek, bu tasarrufun iptaline karar verilmesini talep etmiştir.
 
 …
@@ -70,6 +72,8 @@ Somut olayda, dava dayanağı borç yargılama sırasında 09.07.2020 tarihinde 
 Davalılar vekili tarafından yapılan temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184441900)
 
 Davacı vekili; davalının dava dışı borçlusu aleyhine başlattığı icra takibi dolayısıyla müvekkiline 22.06.2023 tarihinde 89/1 haciz ihbarnamesinin gönderildiğini, söz konusu tebligatın müvekkiline ulaşamadığından iade edildiğini, bunun üzerine davalı alacaklının talebi ile 26.07.2023 tarihinde müvekkiline İİK'nun 89/1 haciz ihbarnamesinin Tebligat Kanunu m.21/2'ye göre tebliğe çıkarıldığını, söz konusu tebligatın 01.08.2023 tarihininde adres araştırması yapılmadan, en yakın komşuya haber verilmeden, haber alma kağıdı müvekkilinin kapısına yapıştırılmadan, usulsüz olarak muhtara yapıldığını, müvekkilinin 18.10.2023 tarihinde tebligattan haberinin olduğunu, akabinde gönderilen 89/2 ve 89/3 haciz ihbarlarının da usulsüz olduğunu ileri sürerek müvekkilinin davalıya ve icra dosyası borçlusu dava dışı ..'e karşı borcunun bulunmadığını belirterek, davaya konu 2021/885 Esas sayılı dosyasında dava dışı borçlu ..'e borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -87,9 +91,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3050 K.
 
-Yargıtay 3. Hukuk Dairesinin 06.11.2023 tarihli ve 2023/42932 E., 2023/3078 K. sayılı ilamının ilgili kısmı; "Dava dosyasının incelenmesinde; dava konusu uyuşmazlığın taraflar arasında imzalanan Toplum Yararına Proje kapsamında başka bir işte sigortalı olarak çalışmayan dava dışı Ahmet Karataş'ın 25.09.2020 tarihinde istihdam edilmesinden sonra, 05.05.2021 tarihinden itibaren sigortalı başka bir işte çalışması nedeniyle yersiz olarak ödeme yapılan 7.596,22 TL'nin iadesine ilişkin talep bakımından borçlu olmadığının tespiti istemine ilişkin olduğu, 3533 sayılı Kanun kapsamında kaldığı, uyuşmazlığın aynı Kanun'un 4. maddesi gereğince Asliye Hukuk Mahkemesince (hakem sıfatıyla) Hukuk Mahkemelerinde görevli en Yüksek Dereceli Hakim ya da Mahkeme başkanı tarafından çözülmesi gerektiği, görev hususunun kamu düzenine ilişkin olduğu anlaşılmaktadır.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155980700)
+
+Yargıtay 3. Hukuk Dairesinin 06.11.2023 tarihli ve 2023/42932 E., 2023/3078 K. sayılı ilamının ilgili kısmı; "Dava dosyasının incelenmesinde; dava konusu uyuşmazlığın taraflar arasında imzalanan Toplum Yararına Proje kapsamında başka bir işte sigortalı olarak çalışmayan dava dışı ...'ın 25.09.2020 tarihinde istihdam edilmesinden sonra, 05.05.2021 tarihinden itibaren sigortalı başka bir işte çalışması nedeniyle yersiz olarak ödeme yapılan 7.596,22 TL'nin iadesine ilişkin talep bakımından borçlu olmadığının tespiti istemine ilişkin olduğu, 3533 sayılı Kanun kapsamında kaldığı, uyuşmazlığın aynı Kanun'un 4. maddesi gereğince Asliye Hukuk Mahkemesince (hakem sıfatıyla) Hukuk Mahkemelerinde görevli en Yüksek Dereceli Hakim ya da Mahkeme başkanı tarafından çözülmesi gerektiği, görev hususunun kamu düzenine ilişkin olduğu anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2025/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154478200)
 
 Mahkemece bozmaya uyularak verilen karar davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 04.03.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -111,6 +119,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ge
 
 ## Yargıtay 3. HD 2025/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133266600)
+
 Davacı vekili; davalı şirketin diğer davalı Vergi Dairesine olan borcundan dolayı müvekkili şirkete 6183 sayılı Amme Alacakları Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79. maddesine istinaden üçüncü şahsın birinci haciz ihbarnamesinin gönderildiğini, müvekkili şirketin tebligatı 19.11.2012 tarihinde tebellüğ etmesine rağmen 7 günlük sürede sehven cevap verilemediğini, müvekkili şirketin borçlu davalı şirketten 3.288.951,00 TL alacaklı olduğunu ileri sürerek; davalı şirkete borçlu olmadıklarının tespitine ve %40 tazminata hükmedilmesine karar verilmesini istemiştir.
 
 …
@@ -128,6 +138,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 5. HD 2024/9728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121698200)
+
 Dosyada görevli mahkemelerin Asliye Ticaret Mahkemeleri olduğuna ilişkin Yargıtay kararı bulunduğu, açık kanuni düzenleme gereği davaya sonradan bakan mahkemeleri bağlayacağı, nitekim İzmir 6. Asliye Ticaret Mahkemesi'nin 2019/382 Esas ve 2022/211 Karar sayılı 07.03.2022 tarihli dosyanın görevli ve yetkili Uşak Asliye Ticaret Mahkemelerine gönderilmesine ilişkin yetkisizlik kararının temyiz incelemesinin yapıldığı Yargıtay 11. Hukuk Dairesi'nin 2022/6925 Esas ve 2022/9242 Karar sayılı kararında temyiz itirazlarının reddi ile kararın onanmasına karar verildiği, bonodan kaynaklı menfi tespit talebinin mutlak ticari dava niteliğinde bulunduğu ve davaya bakma görevinin asliye ticaret mahkemesine ait olduğu, Uşak ilinde müstakil Asliye Ticaret Mahkemesi bulunmadığı ancak Hakimler ve Savcılar Kurulu'nun 25.11.2021 gün ve 1235 sayılı ilke kararı ile 15.12.2021 tarihinden sonra Asliye ticaret mahkemesinin kurulmadığı veya yargı çevresinin bu mahkemelerin bulunduğu mahallere bağlanmadığı yerlerde asliye ticaret mahkemesinin görev alanına giren dava ve işlere Uşak 4. Asliye Hukuk Mahkemesi'nin görevlendirildiği gerekçesiyle görevsizlik kararı verilmiştir.
 
 …
@@ -136,14 +148,20 @@ Dosya kapsamından, İzmir 5. Asliye Hukuk Mahkemesince verilen görevsizlik kar
 
 ## Yargıtay 5. HD 2024/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024273300)
+
 Ankara 9. İcra Müdürlüğünün 2015/2576 sayılı icra dosyasında yürütülen icra takip dayanağı bonodan dolayı davalılara borçlu olmadığının tespiti ile lehine %20 icra inkar tazminatına hükmedilmesi istemine ilişkin açılan davada Ankara 1. Tüketici Mahkemesince, davada davalının satıcı sağlayıcı olmadığı, bu durumda davaya 6502 sayılı Tüketicinin Korunması Hakkında Kanun (6502 sayılı Kanun) hükümlerinin uygulanamayacağı, davanın Asliye Hukuk Mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik kararı verildiği; Ankara 20. Asliye Hukuk Mahkemesince, bonodan kaynaklanan uyuşmazlıkların mutlak ticari dava niteliğinde olduğu ve 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı Kanun) 5 inci maddesi gereğince bu uyuşmazlıklara bakma görevinin Asliye Ticaret Mahkemesinde olduğu, dava konusu yapılan bononun bütün zorunlu unsurları içerdiği ve icra takibine konu edildiği, davacının iddialarının ve davalı taraf itirazlarının taktir ve değerlendirilmesinin de Asliye Ticaret Mahkemesinde yapılması gerektiği gerekçesiyle görevsizlik kararı verildiği, Ankara 3.
 Asliye Ticaret Mahkemesince ise tarafların tacir olmadığı, bononun 6102 sayılı kanunda düzenlendiği ancak bonoya dayalı menfi tespit davalarında senedin ihdas sebebine göre bir görev ayırımı yapmak gerektiği, davaya konu bononun satım sözleşmesinden değil, simsarlık sözleşmesi sebebiyle simsar ... tarafından (emlakçının) müşterisinden simsarlık ücreti için aldığı bir bono olduğu ve davanın mutlak ticari dava olarak kabul edilemeyeceği, 6502 sayılı Kanun 3 ünü maddesinin l inci fıkrasında sözleşmelerinin tüketici işlemi olduğunun belirtildiği, anılan Kanuna göre dava açan kişinin tüketici vasfına haiz olması da aranmadığı, her türlü tüketici işlemi ile ilgili açılan davada Tüketici Mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı verildiği anlaşılmaktadır.
 
 ## Yargıtay 11. HD 2023/6468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984457000)
+
 2004 sayılı Kanun'un 89 uncu maddesinin üçüncü fıkrasına istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasında görevli mahkemenin; davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle Asliye Hukuk Mahkemesi olduğuna, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığına, yukarıda belirtilen Bölge Adliye Mahkemeleri arasındaki uyuşmazlığın bu şekilde giderilmesine, 06.11.2023 tarihinde 5235 sayılı Kanun’un 35 inci maddesinin dördüncü fıkrası gereğince oybirliğiyle kesin olarak karar verildi.
 
 ## Yargıtay 3. HD 2023/3822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002953600)
 
 Davacı vekili; müvekkili hakkında başlatılan icra takibinin ödeme emri usulsüz olduğu halde kesinleştiğini, kesinleşen takip sebebiyle müvekkilinin tüm menkul, gayrimenkul varlığı ve bankalarda bulunan mevduatlarının haczedildiğini, müvekkilinin tacir olduğunu ve ticari faaliyetine devam edebilmek için ferileri ile birlikte 54.050,00 TL'yi 30.05.2012 tarihinde icra dosyasına yatırdığını, usulsüz tebligata dayanarak ilamsız takibin kesinleştirilmesinin şikayet edildiğini, Mahkemece usulsüz tebligat yapıldığı ve hacizlerin kaldırılması gerektiğine dair verilen kararın kesinleştiğini, mevduatın 30.07.2013 tarihinde taraflarına geri ödendiğini, yine bu takibe karşı haczedilen mevduatın alacaklıya ödenmemesi için ihtiyati tedbir talepli menfi tespit davası açıldığını, bu davada da ihtiyati tedbir kararının teminatı olarak 28.05.2012 tarihinde 6.560,00 TL yatırıldığını, bu paranın da 18.07.2013 tarihinde geri alındığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, yatırılan 60.610,00 TL nedeniyle mahrum kalınan 6.000,00 TL mevduat faizi gelirinin davalıdan tahsilini talep etmiştir.
 
@@ -165,6 +183,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 15. HD 2018/3866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454349400)
+
 Davacı taraf, aralarında kat karşılığı inşaat yapım sözleşmesi imzalandığını, inşaatın bitmesine yakın bir tarihte davalı tarafından sözleşmedeki edim borçlarının teminatı olması için bu defa 150.000,00 TL bedelli 30.03.2008 ödeme günlü bononun davalıya teminat olarak verildiğini, teminat amacıyla verilen bonoya karşılık yapılan protokol çerçevesinde ödemelerin müvekkilince yapılmasına rağmen teminat senedinin takibe konulduğunu, belirterek 150.000,00 TL bedelli bonodan protokolde kararlaştırılan 44.500,00 TL'nin düşülmesi suretiyle bakiye miktar olan 105.500,00 TL'lik kısmından dolayı müvekkilinin davalıya borçlu olmadığının tespitini istemiştir.
 
 …
@@ -181,6 +201,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme tale
 
 ## Yargıtay 6. HD 2015/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146996300)
+
 Dava, kira alacağının tahsili için başlatılan icra takibinden dolayı borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -196,6 +218,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 6. HD 2014/8192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97587200)
+
 Dava, kiracı tarafından kiralayan aleyhine açılan menfi tespit istemine ilişkindir.
 
 …
@@ -207,6 +231,8 @@ Somut olayda, davacı kiracı, taraflar arasında kira sözleşmesi bulunduğunu
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/18077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032391200)
 
 Davacılar vekili, davalının ...1. İcra Müdürlüğü'nün 2008/4076 Esas sayılı dosyası ile icra takibi yaparak müvekkillerine ödeme emri gönderdiğini, ödeme emrinde 8.885,18 TL asıl alacak, 815,00 TL işlemiş faiz olmak üzere toplam 9.700,18 TL alacağın yasal faizi ile birlikte tahsilini talep ettiğini, borcun sebebi olarak 12/04/2007 tarihi ekspertiz raporu, tazminat makbuzları, faturalar ve iadeli taahhütlü bildirimlerin gösterildiğini, hasar miktarının yargılama ile açığa çıkacağını ileri sürerek ...1. İcra Müdürlüğü'nün 2008/4076 Esas ve icra dosyası nedeniyle borçlarının olmadığının tespitine, takibin iptaline, davalıdan %40'dan az olmamak üzere kötü niyet tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -223,6 +249,8 @@ Dava, davalı ... şirketinin sigortalısına ödediği tazminat bedelini, sigor
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/14211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530972800)
 
 Dava, kira alacağı hakkında yapılan takip nedeniyle borçlu olunmadığının tesbiti istemine ilişkindir.
 

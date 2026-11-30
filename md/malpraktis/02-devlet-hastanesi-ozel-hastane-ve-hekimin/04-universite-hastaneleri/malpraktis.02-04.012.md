@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/15339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212627200)
+
 Davacı vekili dava dilekçesinde; 14.07.2020 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacı taraf ile davalı ... şirketinin arabuluculukta anlaştığını, davalının davacıya ödeme yaptığını ancak anlaşma tarihinden sonra davacının kazadan kaynaklı yaralanmalarına ilişkin yeni operasyonlar geçirdiğini, davacının maluliyetinde artış meydana geldiğini, davalının ödemesinin eksik olduğunu, dava dilekçesinin ekinde sundukları ...
 
 …
@@ -40,6 +42,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/15164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197828100)
+
 Davacı vekili dava dilekçesinde; davalı sigorta şirketi nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı çift taraflı trafik kazası neticesinde sigortalı araçta yolcu olan davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL sürekli iş göremezlik tazminatının olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında ıslah dilekçesi ile talebini 392.37,99 TL'ye yükseltmiştir.
 
 …
@@ -57,6 +61,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2025/14926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193611800)
+
 Davacı vekili dava dilekçesinde; 08.07.2022 tarihinde davacının yolcu olarak bulunduğu araç ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı karşı aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 100,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ Açıklanan hukuki ve maddi vakıalar karşısında; davacının kaza sonrası d
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/13645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188855700)
 
 Davacı vekili dava dilekçesinde; 18.07.2015 tarihinde davacının yolcu olarak bulunduğu otomobil ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı karşı aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatının davalıya başvuru tarihi olan 16.08.2023 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -89,6 +97,8 @@ Hastanesinin 07.08.2015 tarihli genel adli muayene raporunda; kemik kırığı t
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/13281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183248700)
 
 Davacı vekili dava dilekçesinde;
 17.08.2021 tarihinde davacının yolcu olarak bulunduğu otomobil ile kaza tarihinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan başka bir otomobilin karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacının kazadan önce 2017 yılında doğuştan gelen kalça rahatsızlığından dolayı ameliyat olduğunu, kalçasına protez takıldığını, ameliyat sonrası davacının rahatsızlığının tam anlamıyla giderildiğini, kalıcı bir hasarının kalmadığını, davacının kazadan önce desteğe ihtiyaç duymaksızın ayakta durabildiğini, 17.08.2021 tarihinde meydana gelen kaza nedeniyle davacıya takılan kalça protezinin kırıldığını, kırılan proteze bağlı sinirlerinin zedelendiğini, davacının kaza sonrası ayakta desteksiz duramadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatı, 10,00 TL geçici iş göremezlik tazminatı, 10,00 TL geçici bakıcı gideri tazminatı ve 10,00 TL belgelendirilemeyen tedavi gideri olmak üzere toplam 15.030,00 TL tazminatın kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım
@@ -110,6 +120,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/11692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179235200)
+
 Davacı vekili dava dilekçesinde 10.07.2015 tarihinde sürücüsü ve plakası belirlenemeyen bir aracın müvekkilinin sürücüsü olduğu motosiklete çarptığını ve müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.000,00 TL sürekli iş göremezlik, 500,00 TL geçici iş göremezlik tazminatının ve 500,00 TL bakıcı giderinin davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini toplam 239.900,94 TL'ye yükseltmiştir.
 
 …
@@ -125,6 +137,8 @@ Açıklanan vakıalar karşısında İtiraz Hakem Heyetince; tüm tedavi evrakla
 Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/9026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175866800)
 
 Davacı vekili dava dilekçesinde; 29.04.2018 tarihinde davalıya ZMSS poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazası sonucu davacı sürücünün yaralanarak %5 oranında malul kaldığını, davalıya sigortalı araç sürücüsünün kazanın meydana gelmesinde tam kusurlu olduğunu, davalıya yapılan başvurunun reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 350,00 TL geçici ve 14.700,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 15.050,00 TL'nin 23.02.2023 başvuru tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 23.10.2023 tarihli ıslah dilekçesiyle geçici iş göremezlik tazminatı talebini 1.603,12 TL'ye ve sürekli iş göremezlik tazminatı talebini 249.786,16 TL'ye olmak üzere toplam talebini 251.389,29 TL'ye artırmıştır.
 
@@ -142,6 +156,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/8576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177464700)
+
 Davalı vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, ... Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında yargılama aşamasında yapılan sulh protokolü kapsamında davalının davacı tarafa 05.03.2015 tarihinde 38.000,00 TL asıl alacak ve ferilerinin ödendiğini, sulhun davayı sonlandıran bir hukuki işlem olduğunu, sulh ve kesin hüküm nedeniyle davanın reddine karar verilmesi gerektiğini, davacı tarafından dosyaya sunulan maluliyet raporunun hüküm kurmaya elverişli olmadığını, müterafik kusur indirimi yapılması, kusur bilirkişi raporu alınması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -155,6 +171,8 @@ edilmiş olması doğru olmamıştır. Kararın bu nedenle bozulması gerekmişt
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/6487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207719100)
 
 Davacı vekili, müvekkilinin sol kasıkta şişlik ve ağrı şikayetiyle başvurduğu davalı .... Üniversitesi Hastanesinde yapılan tetkikler sonucunda kendisine "bilateral inguinal herni (kasık fıtığı) obstrüksiyonsuz veya gangrensiz" tanısı konulduğunu, 06.07.2020 tarihinde kasık fıtığı (inguinal herni) ameliyatı olmak üzere yatışının yapıldığını, ancak müvekkiline kendisinin veya yakınının onamı alınmaksızın ayrıca göbek fıtığı ameliyatı yapıldığını, bunu göbeğindeki ağrı nedeniyle hastaneye başvurduğunda öğrendiğini, ayrıca ameliyatın özensiz yapılmış olması nedeniyle tekrar ameliyat olmak zorunda kaldığını, bu süreçte çalışamadığını iş yerinde sıkıntı yaşadığını, ileri sürerek 1.000,00 TL maddi, 20.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -171,6 +189,8 @@ Buna göre kamu tüzel kişisi olarak kanunla kuruldukları ve kamu hizmeti sund
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205002500)
 
 Davacılar vekili; ...'in 08.12.2006 tarihinde davalıya ait hastanede, davalı Dr. .....'ın gözetiminde gerçekleşen doğumla bir kız bebek dünyaya getirdiğini, hamileliği sırasında tüm kontrollerini düzenli olarak yaptırdığını, doğum için hastaneye yatırıldığı gün doğumun sorunlu olabileceği, sezeryan yapılması gerektiğinin bildirildiğini, ancak sezeryan kararı doktor tarafından geç alındığından bebeğin uzun süre oksijensiz kalarak beyin hücrelerinin hasar gördüğünü, doğumdan sonra bebeğin küveze konulmasının gerektiğini, bu sebeple ....'a nakledildiğini, daha sonra küçüğün tedavisine üniversitesi hastanelerinde devam edildiğini, burada yapılan tetkiklerde bebeğin doğum sırasında oksijensiz kalmasının beyninde yarattığı hasarın MR ile tespit edildiğini, küçüğün sakat kalmasında doğumu gerçekleştiren doktor ve hastanenin kusurlu olduğunu, hastaneye yaklaşık saat 21.00’da yattığını, ancak doğumun sabaha karşı 06:00 da gerçekleştiğini, operasyonu yürüten doktorun sezeryan kararını daha erken vermiş olsaydı, hamilelik sürecinde gayet sağlıklı gelişmiş olan bebeğin sağlıklı dünyaya geleceğini, doğumu gerçekleştiren davalı doktorun olay tarihinde uzmanlığının olmadığını, doğumdan sonra
 bebeğin hastanede iyi bakılmadığını, bu nedenle başka bir hastaneye nakil edildiğini ileri sürerek manevi tazminatana ilişkin hakları ile maddi tazminattan fazlaya ait talep hakları saklı kalmak kaydıyla şimdilik 3.000,00 TL tedavi ve bakım giderleri, 4.000,00 TL daimi işgöremezlik tazminatı olmak üzere toplam 7.000,00 TL maddi tazminatın olay tarihinden itibaren işletilecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
@@ -189,6 +209,8 @@ Temyiz olunan mahkeme kararının 6100 sayılı Kanun'un Geçici 3. maddesi atf�
 
 ## Yargıtay 4. HD 2025/5811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164923300)
+
 Davacı vekili dava dilekçesinde; 28.10.2021 tarihinde davacı yayaya davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın çarpması sonucu oluşan trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 108.000,00 TL sürekli iş göremezlik tazminatı ve 750,00 TL adli tıp raporu ücreti olmak üzere toplam 108.750,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle sürekli iş göremezlik tazminatı yönünden talebini 430.000,00 TL’ye yükseltmiştir.
 
 …
@@ -206,6 +228,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2025/5004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183627200)
+
 Davacılar vekili; ...'in, hamileliğinin ikinci haftasından doğuma kadar geçen süreçte davalı şirketin işlettiği .. ..
 
 …
@@ -222,6 +246,8 @@ Yargıtay denetimine uygun rapor alınarak bir karar verilmesi gerektiği belirt
 Mahkemece uyulan bozma kararında belirtilen hukuki esaslar gereğince hüküm verildiği, bozma ilamı doğrultusunda konusunda uzman bilirkişi kurulundan rapor alınarak davalıların kusurunun bulunmadığının belirlenmiş olduğu, verilen hüküm usul ve kanuna uygun olup, ileri sürülen karar düzeltme nedenlerine göre hükmün onanmasına dair verilen Daire kararı yerinde olduğundan davacılar vekilinin karar düzeltme talebinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2025/4971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183536000)
 
 Davacılar 22.08.2022 tarihli ıslah dilekçeleri ile; ...'nin oğlu ... için 175.000,00 TL manevi tazminatın, ...'nin eşi ... için 350.000,00 TL manevi tazminatın 22.02.2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemişlerdir.
 

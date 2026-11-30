@@ -191,7 +191,7 @@ Davalıların temyiz itirazları açıklanan nedenlerden ötürü yerindedir. Ka
 
 Davacı, maliki olduğu 11 parsel sayılı taşınmaza davalının araç yıkama binası ve otopark tesisi yaparak müdahalede bulunduğunu ileri sürerek taşınmaza yönelik elatmanın önlenmesine, muhdesatların yıkılmasına ve 6 yıl için 7.000,00TL ecrimisil bedeline hükmedilmesini istemiştir.
 
-Davalı ... Feda, taraflar arasında kira akdi olduğunu beyan ederek davanın reddini savunmuştur.
+Davalı ..., taraflar arasında kira akdi olduğunu beyan ederek davanın reddini savunmuştur.
 
 …
 

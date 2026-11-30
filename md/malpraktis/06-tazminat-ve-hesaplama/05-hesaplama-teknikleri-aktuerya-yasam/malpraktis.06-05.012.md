@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Konya BAM 3. HD 2021/1650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739540300)
+
 Davalı ... vekilinin mahkememize sunmuş olduğu cevap dilekçesinde özetle;Müvekkili ..., kaza tarihi olan 23.09.2017 tarihinde davacı ... ve dava dışı ... ile birlikte eğlenme amacı ile buluştuklarını, gece geç saatlerde eğlencenin bitmesinin ardından taraflar evlerine gitmek için müvekkiline ait araca bindiklerini, müvekkilinin alkollü olduğu hem davacı hem de dava dışı ... tarafından bilindiğini, davacı mesleğinin Polis olmasından ötürü, alkollü bir sürücünün aracına binmenin ne derece tehlikeli sonuçlar doğurabileceğini bildiğini, davacı kendi imkanları ile evine dönebilecek iken kendisini evine davalı ...'ın bırakmasını istediğini, kazanın nedeni müvekkilinin dikkatsiz ve alkollü olmasından değil yol yapım çalışması, yolun çift şeritten aniden tek şeride düşmesi ve yeteri kadar uyarıcı levha bulunmaması nedeni meydana geldiğini, müvekkilinin tespit davası açacağını davacının mesleğinin polis olmasından ötürü soruşturma geçirdiğini, açılacak bir tespit davasının içinde yer almasının mesleğini tehlikeye sokacağını beyan ettiğinden tespit davası açmadığını, davacının geçirdiği kaza nedeniyle iddia edilen maluliyeti kabul etmediklerini, davacının kaza sonrası birçok kez müvekkili
 ile görüştüğünü, davacının kendi ihmalkarlığı neticesinde meydana gelen yaralanmasında müvekkilinin kusurlu bulunması hakkaniyete aykırı olduğunu, davacının yaralanmasının kendisine kalıcı maluliyet bırakmasına elverişli olmadığını, maddi anlamda bir kayıp yaşamadığını, kanunlarımızda manevi tazminatın kişi üzerinde oluşan elem ve kederin bir nebze olsun hafifletilmesi amacı ile talep edilen bu tazminat türünün, mevcut dava konusu olaya uygulanamayacağını, bu nedenlerle; haksız olarak açılan davanın ve talep edilen ihtiyati tedbir talebinin reddine, yargılama giderleri ile ücreti vekaletin davacı üzerine yüklenmesine, karar verilmesini talep etmiştir.
 
@@ -32,6 +34,8 @@ Konya ...Asliye Ticaret Mahkemesi gerekçeli kararında özetle;
 ile davacıya verilmesine karar verilmiştir.
 
 ## Konya BAM 3. HD 2021/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737313600)
 
 Davacı vekili dava dilekçesiyle özetle; müvekkillerinin yolcusu oldukları ve davalı sigorta şirketi tarafından sigortalanan ... plakalı araç sürücüsünün kusuru sonucu trafik kazasının meydana geldiğini, kaza sonucu müvekkillerinin yaralandığını, müvekkillerinden ...'ın tedavisinin uzun sürmediğini ancak ...'nin tedavisinin devam ettiğini, bu hususta sigortaya başvuru yapıldığını ancak bir ödeme yapılmadığını ve açıkladığı nedenlerle fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkillerinin maddi zararı nedeniyle ... için tedavi masrafı olarak 200,00 TL, rapor almak için ödenen 205,00 TL, SGK tarafından karşılanmayan tedavi gideri olarak 50,00 TL, bakıcı gideri olarak 50,00 TL olmak üzere şimdilik 505,00 TL ile ... için SGK tarafından karşılanmayan tedavi masrafı olarak 250,00 TL, bakıcı gideri olarak 250,00 TL, geçici iş göremezlik tazminatı olarak 250,00 TL, sürekli iş göremezlik tazminatı olarak 250,00 TL olmak üzere şimdilik 1.000,00 TL'nin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -48,6 +52,8 @@ HD uygulaması ve içtihatlarına göre maluliyet raporlarının düzenlenmesind
 
 ## İstanbul BAM 9. HD 2021/1026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662933700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -63,6 +69,8 @@ O halde İlk Derece Mahkemesince yapılması gereken, ATK'dan ya da başka bir �
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2021/839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656052500)
 
 Davalı ...
 
@@ -82,6 +90,8 @@ Davacı ... vekilinin istinaf başvurusunun HMK.'nın 353/1-a-6.maddesi uyarınc
 
 ## Konya BAM 3. HD 2021/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728651600)
+
 Davalı ... mahkememize vermiş olduğu 20/01/2017 havale tarihli cevap dilekçesinde özetle; davaya konu kazada kendisinin kusuru olmadığını, kendisinin kurallara uygun bir şekilde park halindeyken motosikletin aşırı süratli olması nedeniyle kontrolü kaybederek kaza yaptığını ve bundan dolayı kendi aracını bahane ettiklerini; kaza sonrasında uzun süre beklemiş olmasına rağmen polisin gelmediğini; kaza tespit tutanağının kazanın oluş şekline uygun olarak tutulmadığını; aracını park ederken uyarı önlemi almadığı hususunun doğru olmadığını; kendisinin o gün miting alanına gitmekte olduğundan aracın üzerinde dev bir Türk bayrağı olduğunu; motosiklet sürücüsünün bunu görmemesinin mümkün olmadığını; kendisinin kaza yerini gösterir 5 adet fotoğraf çektiğini ve dosyaya sunduğunu; mahallinde uzman bilirkişilerle keşif yapılması halinde kendisinin olayda bir kusurunun olmadığının ortaya çıkacağını beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -89,6 +99,8 @@ Davalı ... mahkememize vermiş olduğu 20/01/2017 havale tarihli cevap dilekçe
 Anayasaya Mahkemesinin 09/10/2020 tarihli resmi gazetede yayınlanan 17/07/2020 tarih 2019/40 Esas 2019/40 karar sayılı kararı ile Karayolları Trafik Kanununun 90 ve 92.maddelerinde geçen "poliçe genel şartları" ifadesi iptal edildiğinden, davacının maluliyet durumu açısından Çalışma Gücü Ve Meslekte Çalışma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre düzenlenen Adli Tıp Kurumu 2. İhtisas Kurulunun 20/03/2018 tarihli raporundaki %7,2 maluliyet oranı, aynı rapordaki 6 aylık geçici iş göremezlik süresi, S.Ü. Adli Tıp Ana Bilim Dalı Başkanlığında düzenlenen 02/07/2018 havale tarihli raporda belirtilen 2 ay bakıcı ihtiyacı ve 3.000,00TL karşılanmayan tedavi gideri üzerinden PMF 1931 yaşama tablosuna göre davacının uğradığı zararın yeniden hesaplanması için dosya aktüerya bilirkişisi...'a tevdi edilerek rapor aldırılmıştır.
 
 ## Bursa BAM 13. HD 2021/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720700600)
 
 Davalı vekili cevap dilekçesinde, davadan önce açılan Bursa 1.
 
@@ -104,6 +116,8 @@ ATK 2. İhtisas Kurulu 11/01/2019 tarihli raporunda, davacının 2008 tarih ve 2
 
 ## Konya BAM 3. HD 2020/1272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728495600)
+
 Davacı vekili dava dilekçesinde özet olarak; 18.03.2014 tarihinde davalı ... idaresindeki .... plakalı otomobili ile davacı ... idaresindeki motorsikletin çarpması sonucu meydana gelen trafik kazasında müvekkili davacının yaralanarak % 36 oranında vücut fonksiyon kaybına uğradığını, söz konusu kazanın meydana gelmesinde davalının kusurlu olduğuna dair rapor düzenlendiğini, kazaya ilişkin olarak davalı hakkında taksirle yaralamaya neden olma suçu açısında Konya Cumhuriyet Başsavcılığımın ... Soruşturma numaralı dosyasından iddianame düzenlenerek Konya ... Asliye Ceza Mahkemesi'nin ...
 
 …
@@ -118,6 +132,8 @@ konusuz kalan dava hakkında karar verilmesine yer olmadığına, davanın manev
 
 ## Konya BAM 3. HD 2020/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714314200)
+
 Davalı ...
 
 …
@@ -131,8 +147,10 @@ Hukuk dairesinin yerleşik içtihatları gereği, kaza tarihine göre Population
 
 ## İstanbul BAM 9. HD 2020/366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577253500)
+
 Sağlık Bakanlığı İnegöl Devlet Hastanesinden verilmiş olan sağlık kurulu raporunda, davacıda 'komplikasyonsuz iyileşmiş kırık " olduğu ve bu durumun herhangi bir sürekli sakatlığa/özürlülüğe neden olmadığını, bu nedenle tazminat hesabına esas alınan %9 maluliyet oranı değerlendirme hatasına dayalı olup asla kabul edilemeyeceğini, kaldı ki, davacının söz konusu trafik kazası nedeniyle maluliyet hali oluştuğu kabul edilse dahi, hükme esas alınan raporda belirlenen tazminat miktarından hatır taşıması nedeniyle indirim yapılması gerektiğini, davacı lehine hükmedilecek vekalet ücretinin avukatlık asgari ücret tarifesinde belirlenen vekalet ücretinin 1/5'i kadar olması gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava trafik kazasından kaynaklanan sürekli maluliyet tazminatı istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İtiraz Hakem Heyeti tarafından verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
-Dosya kapsamından, 16/06/2012 günü sürücü dava dışı ... idaresindeki ... plakalı motosiklet ile karşı yönden gelen İrfan Aydemir yönetimindeki ... plakalı araç ile çarpışması sonucu meydana gelen trafik kazasında, motosiklette yolcu olan davacı yaralanmıştır.Hükme esas alınan Samsun Eğitim ve Araştırma Hastanesi düzenlenen 05/04/2017 tarihli engelli sağlık kurulu raporunda, davacının kaza nedeniyle engel oranın %9 oranında olduğunun belirtildiği, hesap bilirkişisi tarafından tazminat hesabının PMF 1931 Yaşam Tablosu ve prograsif rant esası uygulanmak suretiyle yapıldığı, tahkim sürecinde kusur raporu alınmadığı, kaza tespit tutanağındaki kusur tespiti ile yetinilerek kazanın meydana gelmesinde araç sürücüsünün %100 (tam kusurlu) olduğu kabul olunarak yapılan hesaplamaya göre karar verildiği anlaşılmaktadır.Maluliyete ilişkin alınacak raporların olay tarihlerine göre;
+Dosya kapsamından, 16/06/2012 günü sürücü dava dışı ... idaresindeki ... plakalı motosiklet ile karşı yönden gelen ... yönetimindeki ... plakalı araç ile çarpışması sonucu meydana gelen trafik kazasında, motosiklette yolcu olan davacı yaralanmıştır.Hükme esas alınan Samsun Eğitim ve Araştırma Hastanesi düzenlenen 05/04/2017 tarihli engelli sağlık kurulu raporunda, davacının kaza nedeniyle engel oranın %9 oranında olduğunun belirtildiği, hesap bilirkişisi tarafından tazminat hesabının PMF 1931 Yaşam Tablosu ve prograsif rant esası uygulanmak suretiyle yapıldığı, tahkim sürecinde kusur raporu alınmadığı, kaza tespit tutanağındaki kusur tespiti ile yetinilerek kazanın meydana gelmesinde araç sürücüsünün %100 (tam kusurlu) olduğu kabul olunarak yapılan hesaplamaya göre karar verildiği anlaşılmaktadır.Maluliyete ilişkin alınacak raporların olay tarihlerine göre;
 
 11.10.2008 tarihinden önce Sosyal Sigortalar Sağlık İşlemleri Tüzüğü, 11.10.2008 ila 31.08.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ile 31.05.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 tarihinden sonra ise Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir.Somut uyuşmazlıkta, kaza tarihi 16/06/2012 tarihli ve poliçe tanzim tarihi 27/09/2011 tarihinde olduğunda göre davacının maluliyetinin belirlenmesi için Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre maluliyetin belirlenmesi gerekir. Bu nedenle davalı vekilinin maluliyet raporuna ilişkin istinaf itirazı yerinde görülmüştür. Davalı vekilinin vekalet ücretine yönelik istinaf incelemesine gelince ise Yargıtay 17.
 Hukuk Dairesinin 01/02/2018 tarih, 2015/6820 E. ve 2018/493 K. sayılı kararında açıklandığı üzere "19.01.2016 tarihli ve 29598 Resmi Gazete'de yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasında (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir. Bu durumda Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesinin uygulanması gerektiği göz önüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken tam nispi vekalet ücretine hükmedilmesi de doğru olmamıştır.Davalı ... vekilinin hatır taşımasına ilişkin istinaf itirazının incelenmesine gelince;
@@ -142,6 +160,8 @@ Hukuk Dairesinin 01/02/2018 tarih, 2015/6820 E. ve 2018/493 K. sayılı kararın
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2020/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700098700)
 
 Davalı ..... vekili cevap dilekçesinde özetle; maddi tazminat miktarının belirlenebilir durumda olması nedeniyle belirsiz alacak şeklinde dava açılmasında hukuki yarar bulunmadığını, davacının çalışamadığı 3 aylık süre için 3.300 TL talep etmesinin hukuka aykırı olduğunu, görmüş olduğu tedavilere ilişkin harcama makbuzlarının dosyaya sunulmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -156,11 +176,15 @@ Mahkemece iddia, savunma ve dosya kapsamına göre; Davacının davasının kıs
 
 ## İstanbul BAM 9. HD 2020/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568209200)
+
 Dairemizin kararı üzerine Hacettepe Üniversitesi Adli Tıp Anabilim Dalı öğretim üyelerinden, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine göre alınan raporda, davacının çalışma ve meslekte kazanma gücü kaybı oranının %100 olduğu, başka birinin sürekli bakımına muhtaç durumda olduğu, tıbbi iyileşme süresinin 18 aya kadar uzayabileceği belirlenmiş ve aktüer bilirkişiden alınan rapor üzerine İtiraz Hakem Heyetinin 30/04/2018 tarihli kararı ile itirazın reddine karar verilmiştir. Karara karşı istinaf başvurusunda bulunan davalı ... vekili istinaf dilekçesi ile;
 Trafik Sigortası Genel Şartlar ve kanunda yapılan değişikler sonrasında, sakatlık tazminatının tüketilmesi sebebiyle artık bakıcı gideri bakımından ödenecek bir tazminatın kalmadığını, sakatlık tazminatının üst limiti olan 310.000,00 TL'nin 20/02/2016 tarihinde davacıya ödendiğini, bakıcı giderinin sakatlık teminatı kapsamında olduğunu, hükmedilen tazminatın hesabında da yaşam tablosunun TRH 2010, teknik faizin %1,8 olarak uygulanması gerektiğini, bilirkişi raporunda genel şartlardaki düzenlemelere uymadığını, ayrıca aleyhlerine hükmolunan vekalet ücretinin de 1/5 oranda olması gerektiğini belirterek kararın bozulmasını istemiştir. Dava, yaralamalı trafik kazasından kaynaklanan bakım ve bakıcı giderine yönelik tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İHH tarafından verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamından 20.02.2016 tarihinde davalıya ZMMS sigortalı ...'un sevk ve idaresindeki ... plakalı araç sürücünün direksiyon hakimiyetini kaybetmesi sonucu meydana gelen trafik kazasında araçta yolcu olarak bulunan davacının yaralandığı ve sürekli bakıcı gideri talebi ile Sigorta Tahkim Komisyonuna başvurarak tazminat talebinde bulunulduğu anlaşılmıştır. Türk Ticaret Kanunu’nun 1425. maddesine göre sigorta poliçesi genel ve varsa özel şartları içerir. Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Yeni Genel Şartları 01.06.2015 tarihinde yürürlüğe girmiştir.
 
 ## İstanbul BAM 9. HD 2019/3800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555243200)
 
 Bu doğrultuda poliçenin ve genel şartların tarafı olmayan SGK'yı yasal düzenleme olmaksızın tüm sağlık gideri teminatı kapsamındaki tazminat kalemlerinden sorumlu tutmak mümkün olmayacaktır. Ayrıca sigorta şirketleri tarafından poliçe bazında KTK 98. maddesindeki sayılanlar kapsamında SGK'ya katkı payı aktarımı yapıldığı nazara alındığında, KTK 98.madde kapsamı dışında sağlık giderleri teminatı içinde kalan tazminat kalemlerine ilişkin sigortalıdan alınan prim ücretleri sigorta şirketlerinin uhdesinde kalmaktadır. Bu doğrultuda sigorta şirketlerinin KTK 98. madde dışında kalan sağlık gideri teminatı kapsamındaki geçici bakıcı gideri tazminatından poliçe limiti ile sorumluluğu devam edecektir. Mağdurun tedavisinin tamamlanması sonrasında yetkili bir hastaneden alınacak özürlü sağlık kurulu raporu ile sürekli sakatlık oranının belirlenmesinden sonra ortaya çıkan sürekli bakıcı bakıcı giderleri sürekli sakatlık teminatı kapsamında olacaktır. Nitekim Yargıtay 17. Hukuk Dairesinin 10/10/2019 tarih, 2019/14 Esas ve 2019/9227 Karar sayılı ilamında" sürekli bakıcı giderine ilişkin talebin sürekli sakatlık teminat limiti" içerisinde sayılması gerektiği yönünde karar verilmiştir.
 Bu durumda davalı vekilinin, davacıya "sürekli sakatlık teminatı" kapsamında "sürekli sakatlık" tazminat ödemesi yapıldığı yönündeki savunması üzerinde durularak davacı başvuran tarafından sürekli sakatlık talebi için Sigorta Tahkim Komisyonu nezdinde 2017/E.3489 sayılı dosya ile yapılan başvurusuna ilişkin dosya getirtilerek ve teminat limiti gözetilerek karar verilmesi gerekirken eksik inceleme ile karar verilmesi doğru olmamıştır. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ile bir talepte bulunulması halinde zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekir. Bu belirlemenin yapılabilmesi için Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşlardan, çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden maluliyet raporu alınmalıdır. Maluliyete ilişkin alınacak raporların olay tarihlerine göre;

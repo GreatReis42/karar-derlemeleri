@@ -21,11 +21,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/5277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071044100)
+
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davalı tarafından sunulan beyan dilekçesi ile tarafların arabuluculuk görüşmesi sonucunda anlaşmaya vardığının bildirildiği, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18 inci maddesinin beşinci fıkrası gereğince arabuluculuk faaliyeti sonunda üzerinde anlaşılan hususlar hakkında taraflarca dava açılamayacağının düzenlendiği, anlaşma belgesinin taraflar arasında bağlayıcı olduğu ve dava açma yasağı teşkil ettiği gerekçesiyle davalı vekilinin itirazının kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, başvurunun reddine karar verilmiştir.
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, 6098 sayılı Türk Borçlar Kanunu'nun 49, 51 ve 54 üncü maddeleri, 2918 sayılı Karayolları Trafik Kanunu'nun (2918 sayılı Kanun'un) 85, 89, 90 ve 91 inci maddeleri, 5684 sayılı Sigortacılık Kanunu'nun 30 uncu maddesi, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18 inci maddesinin beşinci fıkrası, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları.
 
 ## Yargıtay 4. HD 2024/2779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118138900)
 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18 inci maddesi gereğince dava açılamayacak olmasına göre karar, usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
@@ -39,6 +43,8 @@ Açıklanan nedenlerle; taraflar arasındaki ihtiyari arabuluculuk dosyasının 
 
 ## Yargıtay 4. HD 2024/2676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119885800)
+
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere; davacı tarafça davacının maluliyet artışının ispat edilememesi, taraflar arasındaki uyuşmazlığın arabuluculuk yoluna başvurularak çözümlenmesi, arabuluculuğa konu olan bir hususun yeniden dava konusu yapılamaması nedeniyle ret kararı verilmesinde isabetsizlik bulunmamasına göre, karar usul ve kanuna uygun olup davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 Davacı taraf, davaya konu kazadaki yaralanmasından kaynaklanan maluliyetin zaman içinde arttığı (gelişen durum olduğu), maluliyetin % 13'ten % 23'e yükseldiği iddiasıyla eldeki davayı açmış; Hakem Heyetleri tarafından davacının arabuluculuk anlaşma belgesi ile fazlaya ilişkin haklarını saklı tutmadan davalıdan tazminatı aldığı, maluliyette gelişen duruma ilişkin bir tespitin sunulan raporda yer almadığı, arabuluculuk kapsamında anlaşma sağlanan hususlarda yeniden dava açılamayacağı gerekçesiyle davanın usulden reddine karar verilmiş; sayın çoğunluk tarafından davacının temyiz itirazlarının reddiyle İtiraz Hakem Heyeti kararının onanmasına karar verilmiştir.
@@ -51,13 +57,19 @@ Açıklanan nedenlerle; taraflar arasındaki ihtiyari arabuluculuk dosyasının 
 
 ## Yargıtay 3. HD 2024/2576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098716300)
+
 Temyizen incelenen Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişki nedeniyle ortaya çıkan uyuşmazlığa yukarıda yer verilen hukuk kurallarının doğru şekilde uygulandığı, taraflar arasında 15.04.2021 tarihli ihtiyari arabuluculuk tutanağının imzalandığı, dosyaya sunulan İstanbul 6. Sulh Hukuk Mahkemesinin 2021/613 E., 2021/720 K. sayılı kararında davacı ... tarafından davalılar Hüseyin ve Ali aleyhine taraflar arasındaki 15.04.2021 tarihli arabuluculuk tutanağına icra edilebilirlik şerhi verilmesinin talep edildiği, bu talepten davacı ... tarafından 30.09.2021 tarihli dilekçe ile feragat edildiği, Mahkemenin 14.09.2021 tarihli kararı ile feragat nedeniyle davanın reddine karar verildiği, davaya konu söz konusu 15.04.2021 tarihli ihtiyari arabuluculuk anlaşma tutanağına icra edilebilirlik şerhi verilmediği gözetildiğinde kesinleşmiş ilam niteliğinde olmadığının açık olduğu, anlaşma belgesinin irade fesadı altında imzalandığı hususunun ise davacı tarafça ispat edilemediğinin anlaşılmasına göre, davacı vekilinin temyiz itirazlarının reddi ile kararın onanmasına karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2024/1797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087026400)
+
 Dosya içeriğine göre, talep arabuluculuk tutanağına icra edilebilirlik şerhi verilmesine ilişkin olup, 6325 sayılı Arabuluculuk Kanunun 18 inci maddesinin üçüncü fıkrasına göre çekişmesiz yargı işi olduğundan temyiz edilemez.
 
 ## Yargıtay 4. HD 2023/10776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113902500)
 
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; usulüne uygun yürütülmüş bir ihtiyari arabuluculuk sürecinin mevcut olmadığı, imzalanan belgenin ibraname hükmünde olduğu, kaza tespit tutanağına göre davalıya sigortalı araç sürücüsünün kazanın meydana gelmesinde tam kusurlu olduğu, davacının sunduğu rapordaki % 17 maluliyet oranı üzerinden aktüer bilirkişi raporu ile tazminatın usulünce hesaplandığı, davalının tahkim başvurusundan önce davacıya 22.08.2019 tarihinde 76.000,00 TL sürekli iş göremezlik tazminatı ödediği, kısmi ödemenin ödeme tarihinde yetersiz olduğunun tespit edildiği, kısmi ödemenin güncelleştirilmiş halinin tazminattan mahsup edilmesi suretiyle bakiye tazminatın hesaplandığı gerekçesiyle davacı vekilinin itirazının kabulüne, kararın kaldırılmasına, başvurunun kabulü ile 49.298,78 TL sürekli iş göremezlik tazminatının 28.08.2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, 350,00 TL adli tıp rapor ücretinin makul gider kapsamında yargılama gideri olarak davalıdan tahsiline hükmedilmiştir.
 
@@ -65,6 +77,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 anlaşılmasına göre, davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
 
 ## Yargıtay 4. HD 2023/10434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114643800)
 
 07.06.2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiş, aynı Kanun’un 18 inci maddesinin 5 inci fıkrasında da “Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz.” hükmü getirilmiştir.
 
@@ -76,6 +90,8 @@ Somut olayda, davalı vekilinin temyiz dilekçesine ekli, 25.10.2021 tarihli ara
 
 ## Yargıtay 4. HD 2023/9857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025554500)
+
 07.06.2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiş, aynı Kanunu’nun 18 inci maddesinin 5 inci fıkrasında da “Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz.” hükmü getirilmiştir.
 
 Buna göre arabuluculuk faaliyeti sonunda ulaşılan anlaşma belgesinin taraflar için bağlayıcı olmasının yanı sıra dava açma yasağı teşkil etmesi etkisini doğuran bir düzenlemeye yer verilmiş olup arabuluculuk sonucunda ulaşılan anlaşma taraflar için bağlayıcı olup arabuluculuk sonucunda üzerinde anlaşmaya vardığı uyuşmazlıklar yönünden daha sonra dava yoluna gidemeyeceği anlaşılmaktadır.
@@ -86,9 +102,13 @@ Bu halde İtiraz Hakem Heyetince taraflar arasında imzalanan 10.02.2020 tarihli
 
 ## Yargıtay 4. HD 2023/7962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013497000)
+
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere; davacının alternatif uyuşmazlık çözüm yöntemlerinden arabuluculuk yöntemi ile davalı taraf ile anlaştığı görülmekle 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/5 inci maddesi uyarınca arabuluculuk faaliyeti sonucu anlaşmaya varıldığından, üzerinde anlaşılan hususlar hakkında artık dava açılamayacağından karar usul ve kanuna uygun olup davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2022/8371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825632000)
 
 Taraf vekilleri arasında, Ankara Arabuluculuk Bürosunun 26/06/2019 tarih ve 2019/6010 dosya numarası ile Arabuluculuk Anlaşma Belgesi imzalanmış, buna göre eldeki trafik kazasından kaynaklı davacının yaralanmasına ilişkin olarak 19.000,00 TL maddi tazminatın, vekalet ücretinin ve masrafların, davacı tarafa ödenmesi konusunda anlaşmaya varılmıştır. Dosya kapsamında sunulu 26/07/2019 tarihli banka dekontu ile davalı ... şirketi tarafından, davacı vekili Av. ... hesabına 20.362,00 TL'nin yatırıldığı anlaşılmıştır.
 
@@ -101,6 +121,8 @@ davacı tarafça bunların yerine getirilip getirilmediğinin veya bu tedbirler 
 
 ## Yargıtay 4. HD 2021/11349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801507100)
+
 07/06/2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiş, aynı Kanunu’nun 18. maddesinin 5. fıkrasında da “Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz.” hükmü getirilmiştir…
 
 Buna göre arabuluculuk faaliyeti sonunda ulaşılan anlaşma belgesinin taraflar için bağlayıcı olmasının yanı sıra dava açma yasağı teşkil etmesi etkisini doğuran bir düzenlemeye yer verilmiş olup arabuluculuk sonucunda ulaşılan anlaşma taraflar için bağlayıcı olup arabuluculuk sonucunda üzerinde anlaşmaya vardığı uyuşmazlıklar yönünden daha sonra dava yoluna gidemeyeceği anlaşılmaktadır.
@@ -111,9 +133,13 @@ Bu halde İtiraz Hakem Heyetince taraflar arasında imzalanan 15/03/2019 tarihli
 
 ## Yargıtay 9. HD 2016/21744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/272080200)
+
 İcra edilebilirlik şerhinin verilmesi, çekişmesiz yargı işidir ve buna ilişkin inceleme dosya üzerinden de yapılabilir. Ancak arabuluculuğa elverişli olan aile hukukuna ilişkin uyuşmazlıklarda inceleme duruşmalı olarak yapılır. Bu incelemenin kapsamı anlaşmanın içeriğinin arabuluculuğa ve cebri icraya elverişli olup olmadığı hususlarıyla sınırlıdır. Anlaşma belgesine icra edilebilirlik şerhi verilmesi için mahkemeye yapılacak olan başvuru ile bunun üzerine verilecek kararlara karşı ilgili tarafından istinaf yoluna gidilmesi hâlinde, maktu harç alınır. Taraflar anlaşma belgesini icra edilebilirlik şerhi verdirmeden başka bir resmî işlemde kullanmak isterlerse, damga vergisi de maktu olarak alınır.” Anılan yasal düzenleme karşısında arabuluculuk süreci sonunda düzenlenen anlaşma belgesine icra edilebilirlik şerhi verilip verilmeyeceğine ilişkin inceleme anlaşma içeriğinin arabuluculuğa ve cebri icraya elverişli olup olmadığı hususlarıyla sınırlıdır.
 
 ## İstanbul BAM 44. HD 2026/270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194009500)
 
 -Somut olayda yerel mahkemenin incelemesi gereken temel unsurların, sırasıyla arabuluculuk tutanağının geçerli olup olmadığı, geçerli ise tarafların yükümlülükleri, arabuluculuk tutanağının hangi kalemler açısından icra edilebileceğini incelenmesi şeklinde olması gerekirken yerel mahkemece bu unsurları taşımayan değerlendirme ile hüküm kurulduğunu, taraflar arasında imzalanan arabuluculuk anlaşması şarta bağlı olup hukuka uygun gerçerli bir anlaşma belgesi bulunmadığını, anlaşma belgesinin şarta bağlı yapılmaması gerektiği bilirkişi raporunda dahi belirtildiğini ancak ne var ki bu durum hukuki bir mesele olmasına rağmen üzerinde hiçbir tartışma yapılmadığını,-Taraflar arasında imzalanan arabuluculuk anlaşmasında, anlaşma hükümleri şarta bağlanmış olup bu hali ile icra edilebilir olmadığını, anlaşma belgesine icra edilebilirlik şerhi verilmesi çekişmesiz yargı işi olmakla kesin esası hakkında inceleme yapılmadan karar verildiği için kesin hüküm de teşkil etmediğini, Sulh Hukuk Mahkemesince dosya üzerinden verilen iş bu hatalı karar nedeni ile anlaşma belgesinin esasına girilmekten imtina edilmesi ve tek başına bu hali ile hukuka uygun olduğunun varsayılmasının açıkça hatalı
 olduğunu, sunulu Yargıtay kararları ile de şarta bağlı olarak yapılmış arabuluculuk tutanağının geçersiz olduğunun hükme bağlandığını, Taraflar arasında 20.09.2019 tarihli arabuluculuk anlaşma tutanağı düzenlendiğini, tutanakta davalı şirkete ait olan "..." isimli markanın kullanımı sebebiyle ödenmemiş olan bakiye alacağının ödenmesi ve ayrıca 2 yıl daha ... isimli markanın kullanımına ilişkin sözleşme akdedildiğini, 2 yıl için 70.000 TL + KDV ödeme yapılacağı asıl sözleşmenin 5 iş günü içerisinde hazılanıp imzalanacağı hususunda anlaşma sağlandığını, arabuluculuk anlaşmasında 5 iş günü içerisinde sözleşme yapılması kararlaştırıldığını, yani bir sözleşmenin bulunmadığı ve bunun yapılacağı kararlaştırılmış olmakla sözleşmenin yapılacak olması şartına bağlandığını, sözleşme yapma gayreti içerisinde olsalar da davalı ile herhangi bir sözleşme yapılamadığını, arabuluculuk anlaşmasında da 5 gün içerisinde sözleşme yapılamadığı takdirde davalının davacı müvekkilinden alacaklı olacağı veya davacı müvekkilinin davalı tarafı sözleşme yapmaya zorlayabileceği hüküm altına alınmadığını, -davalı şirketle sözleşme hazırlanması noktasında belirlenen 5 günlük süre içinde görüşmeler yapıldığını

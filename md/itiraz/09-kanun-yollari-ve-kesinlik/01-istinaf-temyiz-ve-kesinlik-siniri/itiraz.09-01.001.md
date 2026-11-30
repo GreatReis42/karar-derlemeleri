@@ -29,6 +29,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesine ver
 
 ## Yargıtay HGK 2026/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206117400)
+
 İlk Derece Mahkemesince verilen kararın davalılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulüyle İlk Derece Mahkemesi kararı kaldırılmak suretiyle davanın reddine karar verilmiştir.
 
 …
@@ -37,12 +39,16 @@ Somut olayda, takip ve davaya konu edilen değerin 184.667,01 TL, 6100 sayılı 
 
 ## Yargıtay HGK 2025/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157382400)
+
 İcra ve İflas Kanunu'nun 03.07.1940 tarihli ve 3890 sayılı Kanun ile değişik 363. maddesinde tefhim yeterli görülmeyerek icra mahkemesi kararının tebliğ edilmesi şartı konulmuş, icra mahkemesi kararının tebliğ tarihinden itibaren on gün içinde temyiz edilebileceği kabul edilmişti. 18.02.1965 tarihli ve 538 sayılı Kanun ile değişiklikten önce temyiz süresinin başlangıcını kararın tebliği teşkil etmekteydi. Uygulamada ilgililerin gereken özeni zamanında göstermemeleri nedeniyle kararın oluşturulmasından uzun süre geçtikten sonra kararın tebliğ edilmesi üzerine haksız çıkan tarafın temyiz etmeyebileceği bir karar için dahi temyiz yoluna başvurduğu görülüyordu. Bu nedenle de işler sürüncemede kalıyor ve bu durum doğal olarak işlerin çoğalmasına yol açıyordu. Buna son vermek için 18.02.1965 tarihli ve 538 sayılı 2004 sayılı İcra ve İflâs Kanununun Bazı Maddelerinde Değişiklik Yapılmasına ve Bu Kanuna Bazı Madde ve Fıkralar Eklenmesine Dair Kanun (538 sayılı Kanun) ile değişiklik yapılarak kararın yüze karşı açıklandığı durumlarda on günlük temyiz süresinin yüze karşı bildirme tarihinden itibaren başlayacağı düzenlenmiştir.
 Temyiz süresinin başlangıcı için yasanın kabul ettiği ölçüt karar yüze karşı açıklanmışsa açıklanma tarihi, yüze karşı açıklanmamışsa tebliğ tarihidir (E. İlhan Postacıoğlu, İcra Hukuku Esasları, İstanbul, 2010, s.930).
 
 Görüldüğü üzere tebliğin sürat isteyen icra işlerinin uzamasına, işlerin sürüncemede kalmasına ve hakkın yerine getirilmesinde gecikmelere sebep olduğu gözönünde tutularak İİK'nın 363. maddesi, 538 sayılı Kanun'un 140. maddesi ile değiştirilerek "tefhim veya tebliğ" şartı getirilerek bugünkü mevcut düzenlemedeki esasa geçilmiştir.
 
 ## Yargıtay HGK 2023/642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920523900)
 
 …
 
@@ -56,6 +62,8 @@ Borçlu şirket vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2022/1408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847948200)
+
 Uyuşmazlığın çözümünde uygulanması gereken İİK’nın “İtirazın kesin olarak kaldırılması” başlıklı 68. maddesinin 1. fıkrasında; “Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilamsız takip yapılamaz.” hükmü yer almaktadır.
 
 İtirazın kaldırılması borçlunun itirazı ile duran (İİK m. 66) ilamsız icra takibine (ilamsız icra prosedürü içinde) devam edilmesini sağlayan (İİK m. 78) bir yoldur. İtiraz ile duran ilamsız icra takibine devam edilmesini sağlamak için, alacaklının genel mahkemelerde itirazın iptali davası açması mümkündür (İİK m. 67). Para (ve teminat) alacakları için ilamlı icradan başka, ayrı bir ilamsız icra yolu kabul edilmesinin amacı, alacaklının yalnız ilâmsız icra prosedürü içinde genel mahkemeden bu konuda bir ilam almadan, çabuk ve basit bir şekilde alacağına kavuşmasını sağlamaktır. Alacaklıya, borçlunun itirazını hükümden düşürmek için yalnız itirazın iptali davası açma imkânı tanınsa idi, borçlu hiç bir haklı nedene dayanmayan bir itiraz ile alacaklıyı mahkemede dava açmaya zorlayabilir ve bununla ilamsız icra yolunu işlemez hâle getirebilirdi. İşte bu sakıncayı önlemek ve ilamsız icranın amaç edindiği çabukluk ve basitlik ilkelerini gerçekleştirmek için borçlunun itirazının ilamsız icra prosedürü içinde kaldırılmasını sağlamak üzere itirazın iptali davasından başka icra mahkemesinde itirazın kaldırılması yolu kabul edilmiştir (İİK m. 68-70).
@@ -66,6 +74,8 @@ Alacaklıya, borçlunun itirazını icra mahkemesinde çabuk ve basit bir şekil
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2022/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858613800)
 
 Mahkemece, İcra emrinin borçluya 23/08/2013 tarihinde tebliğ edildiği, şikayet ve icranın geri bırakılması talebinin ise 06/09/2013 tarihinde ileri sürüldüğü gerekçesiyle talebinin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
@@ -83,6 +93,8 @@ Mahkemece, Avukatlık Kanunu'nun 35/A maddesinde dava açılmadan önce veya dav
 
 ## Yargıtay HGK 2021/1722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744316800)
+
 Borçlu itirazında takibe dayanak kira sözleşmesindeki imzasını açık ve kesin olarak reddetmediğinden İİK’nın 269 maddesinin 2. fıkrası uyarınca kira sözleşmesinin varlığı ve içeriği, sözleşmenin hususi şartlarına göre belirlenen kira alacağı takip hukuku bakımından kesinleşmiştir. Bu durumda kira akdinin feshedildiği, kiralananın tahliye ve teslim edildiği iddiasının borçlu tarafından İİK’nın 269/c maddesinin 1. fıkrasında yazılı belgelerle ispatlanması zorunludur.
 
 …
@@ -90,6 +102,8 @@ Borçlu itirazında takibe dayanak kira sözleşmesindeki imzasını açık ve k
 Alacaklı vekilinin temyiz itirazlarının kabulü ile bozma kararının üçüncü paragrafında yer alan "ve anahtarın kiralayana teslim edilmesi" ,“ve anahtarın teslim edildiğini”, “anahtar teslimi ve”, “anahtar tesliminin ve” ifadelerinin çıkartılmak suretiyle direnme kararının bu değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734336800)
 
 Davacı, 15.08.2014 tarihinde başlatmış olduğu haciz ve tahliye istekli icra takibi ile ödenmediğini iddia ettiği mayıs, temmuz ve ağustos 2014 ayları kira paraları, aylık 3.100.00TL’den toplam 9.300TL kira alacağı ile işlemiş faiz 68.03TL'nin davalıdan tahsilini istemiştir. Ödeme emrinin 20.08.2014 tarihinde tebliğ edilmesinden sonra itiraz süresi içerisinde 26.08.2014 tarihinde davalı vekili tarafından icra takibine itiraz edilmiş, Ağustos 2014 ayı kirasının dayanak sözleşmenin 8. maddesinde belirlenen ödeme gününe nazaran muaccel hale gelmeden istenildiğini, Mayıs ve takip dışı Haziran ayları kira bedellerinin 02.05.2014 tarihinde, Temmuz 2014 ayı kirasının ise süresinden önce 18.07.2014 tarihinde davacı kiralayanın banka hesabına ödendiği beyan edilmiştir.
 
@@ -105,9 +119,13 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2021/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686449800)
+
 Borçlu itirazında takibe dayanak kira sözleşmesindeki imzasını açık ve kesin olarak reddetmediğinden İİK’nın 269/2. maddesi gereğince akdi kabul etmiş sayılır. Bu durumda 01.07.2007 başlangıç tarihli kira sözleşmesi tarafları bağlar. Kiralanan işyerinin kiracısı tüzel kişi olduğu hâlde 6217 sayılı Kanun’un geçici 2. maddesi uyarınca 01.07.2020 tarihine kadar TBK’nın 344. maddesi uygulanmayacağından ve takip talebinde istenilen kira dönemi erteleme kapsamında kaldığı için sözleşme serbestisi gereğince kira sözleşmesinin 7. maddesinde yazılı “yıllık kira artış oranı %20 olarak arttırılacaktır”şeklindeki artış şartı geçerlidir. O hâlde sözleşmenin icra takibine konu edilen kira döneminde aylık kira parasının sözleşmedeki artırım şartına bağlı olarak belirlenmesi gerekir.
 
 ## Yargıtay HGK 2013/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52039700)
 
 Davacı alacaklı vekili, Antalya 11. İcra Dairesi: 2010/15471 Esas sayılı dosyasından davalı aleyhine ipoteğin paraya çevrilmesi yolu ile takip yapıldığını, davalının itiraz ettiğini, takibin durduğunu, Borçlar Kanunu'nun 73. maddesi, İİK’nun 50. maddesi uyarınca takibin yetkili icra dairesinde yapıldığını, borçlunun yetki itirazının kaldırılması gerektiğini, Antalya 11.
 

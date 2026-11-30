@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 16. HD 2006/7605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866838500)
+
 2004 sayılı İcra ve İflas Kanunu'nun 349 ve 350.maddelerine göre İcra Mahkemesince duruşma açılarak yargılama yapılması gerekmektedir. 5271 sayılı Ceza Muhakemesi Kanunu'nun 195/1.maddesinde de "Suç, yalnız veya birlikte adli para cezasını veya müsadereyi gerektirmekte ise; sanık gelmese bile duruşma yapılabilir. Bu gibi hallerde sanığa gönderilecek davetiyede gelmese de duruşmanın yapılacağı yazılır." Diğer taraftan 2004 sayılı İcra ve İflas Kanunu'nun "Muhakeme Usulü" başlıklı 349/1. maddesinde; "Şikayet dilekçe veya şifahi beyanla yapılır. Dilekçeyi veya dava beyanını alan icra mahkemesi duruşma için hemen bir gün tayin edip şikayetçinin imzasını alır ve maznuna celpname gönderir." Aynı Kanun'un 349/5.maddesinde ise; "Maznun, şikayeti alan veya istinabe edilen icra mahkemesinin huzuruna gelmez veya müdafi göndermezse yahut bizzat bulunmasına lüzum görülürse zabıta marifetiyle getirilir. Bu suretle de bulundurulamazsa muhakeme gıyabında görülür." hükümleri karşısında, sanığa meşruhatlı davetiye gönderilmeden, savunma hakkının kısıtlanması suretiyle duruşma açılmadan evrak üzerinden mahkumiyetine karar verilmesi isabetsizdir.
 
 Bu nedenle Yargıtay C.Başsavcılığının Yazılı Emre atfen düzenlediği tebliğname yerinde görülmekle ve kanuna aykırılık halinin giderilmesinin de başkaca hallinin mümkün bulunmadığı anlaşılmakla, uygulamada birliğin sağlanması amacıyla Susurluk İcra Mahkemesinin 20/10/2006 gün ve 2005/126-132 sayılı kararının, 5271 sayılı CMK’nun 309.maddesi uyarınca BOZULMASINA …
@@ -51,6 +53,8 @@ Manisa Asliye Ticaret Mahkemesi'nin 22/12/2025 tarih ve 2025/464 Esas 2025/1176 
 
 ## İzmir BAM 11. HD 2024/1380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045902700)
+
 KALDIRMA KARARINDAN ÖNCEKİ İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece duruşma açılarak yapılan inceleme neticesinde, dosyadaki belgelere göre talebe konu çekin, ihtiyati haciz talep eden ... tarafından Akhisar 1.İcra Müdürlüğü'nün 2013/932 E. sayılı dosyası dosyası üzerinden icra takibine konu edildiği, borçlu olarak ...'nin de gösterildiği, ilgili icra dosyası kapsamında ...'nin mal varlığı hakkında hacizlerin uygulandığı, ihtiyati haciz talebine konu çekin daha öncesinde icra takibine konu edilmiş olması ve bu kapsamda hacizlerin de yapıldığı belirtilerek; itirazın kabulü ile ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -67,6 +71,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Adana BAM 9. HD 2023/1339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981344000)
+
 Davacı vekili, müvekkili şirketin posta kutusuna 27.10.2020 düzenleme tarihli senet ihbarnamesi gönderildiğini, söz konusu senedin ...
 
 …
@@ -75,6 +81,8 @@ Davacı vekili, müvekkili şirketin posta kutusuna 27.10.2020 düzenleme tarihl
 D.İş sayılı dosyada verilen 26/01/2021 tarihli hacizlerin kaldırılması ve takibin durdurulması yönündeki ihtiyati tedbir kararının kaldırılmasına karar verildiği anlaşılmıştır.
 
 ## Sakarya BAM 7. HD 2023/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886684300)
 
 Davacı vekili dava dilekçesinde özetle; ...nce 09.06.2020 tarihli ve E.48120 sayılı "İflas Borç Bildirme" konulu yazısı ile ... Müdürlüğü'ne T.H. Poyrazhan Orm.
 
@@ -88,6 +96,8 @@ Hakimler ve Savcılar Genel Kurulu 27/04/2021 tarih ve E.87742275-010.07-0076-20
 Bir başka deyişle; dava açma, başvuru, şikayet, itiraz, ihtar, bildirim ile zamanaşımı ve hak düşürücü süreler gibi yargıya ve takip hukukuna ilişkin tüm sürelerin işlemeye devam ettiği anlaşılmaktadır.
 
 ## Gaziantep BAM 12. HD 2022/2363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824046700)
 
 İİK' nın 142. maddesinin son fıkrası uyarınca alacaklının itirazı, itiraza konu ettiği alacağın esas ve miktarına ilişkin olmayıp sadece sırasına ilişkinse, bunun şikayet yolu ile icra tetkik merciine arz olunması gerekir. Ancak itiraz sıraya dahil olmakla birlikte alacağın esas ve miktarına da ilişkinse bu durumda şikayet yolu ile tetkik merciinde ileri sürülemez. Şikayet ise, takip hukukunun temel kurumlarından olup, icra dairelerinin yolsuz işlemleri hakkında ilgililere icra tetkik merciine başvurmaları ile bu yolsuz işlemlerin kaldırılması veya düzeltilmesi imkanını tanıyan İİK 16-18 ve 22.maddelerinde düzenlenmiş bir yasa yoludur.
 
@@ -111,6 +121,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin öteki istinaf sebeplerinin e
 Maddesi anlamında alacak likit (bilinebilir, belirlenebilir) nitelikte ve davalının da itirazı kısmen haksız olduğundan davacı yararına hüküm altına alınan toplam 391.193,05 TL alacak üzerinden %20 karşılığında 78.238,61 TL icra inkar tazminatına hükmedilmesine, dair davanın esası hakkında yeniden aşağıdaki şekilde hüküm kurmak gerekmiştir.
 
 ## İstanbul BAM 16. HD 2019/2190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533603900)
 
 Esas Sayılı dosyadan ‘İlamsız Takipte Ödeme Emri’ tebliğ edilmiştir. Bu olaya bir anlam veremeyen müvekkil şirket İlamsız Takibe Antalya Nöbetçi İcra Müdürlüğü talimat dosyasından itiraz etmiş ve takibi durdurmuştur. Ta ki 09.02.2016 tarihinde vekil tarafımıza tebliğ olunan İİK 103. Madde muhtıra sonrası konu ile ilgili dosyalarda araştırma yapılmış, sonuçta; olayın, el ve fikir birliği içinde gerçekleştirilmiş bir suç olabileceği kanısına varılmıştır. Bu tarihten sonra Bakırköy .... İcra Müdürlüğü ... Esas Sayılı ve Bakırköy 5. Asliye Ticaret Mahkemesi 2014 / 758 Esas Sayılı dosya yaptığımız incelemelerde suç oluşturan bir fiille karşı karşıya olunduğunun fark edilmiştir. Gelinen aşamada işbu davaya da yansıyan olay hakkında sanıkların cezalandırılması için Bakırköy Cumhuriyet Başsavcılığına şikayette bulunularak sahte imza kullanan, özel evrakta sahtecilik yapan ve müvekkili dolandıran Ber Tekstil yetkilisi ve işbirliği yapan .... cezalandırılması için şikayette bulunulmuştur.
 Soruşturma Bakırköy Cumhuriyet Başsavcılığı 2016 / 75897 Hazırlık numaralı dosyada devam etmektedir...." denilerek yargılamanın iadesi talebinin reddine dair kararın kaldırılarak yargılamanın yenilenmesine karar verilmesini talep ve istinaf etmiştir.Dava yargılamanın yenilenmesi talebinden ibarettir.Davacı vekilinin talep gerekçesi taraf teşkilinin usulüne uygun sağlanmadığı, zira takibe vekille itiraz edilmesi nedeni ile itirazın iptali davasında da tebligatın vekile yapılması gerektiği , bu yapılmadan davalı asıla yapılan tebligatın taraf teşkilini sağlamayacağı gerekçesine dayanmaktadır.Uyuşmazlığın çözümü için “itirazın kaldırılması” ve " itirazın iptali " davalarının isteminin hukuki niteliği ve usulü üzerinde durulması gerekmektedir. İtirazın kaldırılması teknik anlamda bir dava olmayıp, borçlunun itirazı ile duran ilamsız icra takibine yine ilamsız icra prosedürü içinde devam edilmesini sağlayan bir yoldur. İlamsız icranın amaç edindiği çabukluk ve basitlik ilkelerini gerçekleştirmek üzere, alacaklıya borçlunun itirazını icra mahkemesinde çabuk ve basit şekilde kaldırma olanağı tanınmak üzere düzenlenmiştir.

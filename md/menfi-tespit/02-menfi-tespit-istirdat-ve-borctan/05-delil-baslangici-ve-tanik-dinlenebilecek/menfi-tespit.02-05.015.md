@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2021/1104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693415900)
+
 Yerel mahkemece verilen karar ile; " dava konusu uyuşmazlıkla ilgili gerekli inceleme yapılmak üzere Mardin 2. Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi Sıfatıyla) aracılığı ile S.M.M.M bilirkişisi ...' na dosya tevdi olunmuş, bilirkişi raporunda; davacıya ait ticari defterlerin usulune uyun tutulduğunu açılış tasdiklerinin TTK'nın ilgili hükümlerine göre yapıldığı kapanış tasdiklerinin ... tarih ... yevmiye numarası ile Mardin 2.
 
 …
@@ -37,6 +39,8 @@ Dava, bonodan kaynaklanan menfi tespit davasıdır. Menfi tespit davalarında ku
 
 ## İzmir BAM 11. HD 2021/990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676966100)
+
 Davacı tarafça, Cumhuriyet Başsavcılığına sunulan şikayet dilekçesinde, davaya konu çekin , 2014 tarihinde vefat eden ve en son şirket temsilcisi ...'in eşi de olan, şirket temsilcisi ... tarafından kaybedilen çek olduğu, keşideci imzasının sahte olduğu gibi, çekte yazlı olan 50.000,00 TL rakamına " 7 " eklenerek, bedelin 750.000,00 TL'ye dönüştürüldüğü iddiasıyla yapmış olduğu şikayet üzerine, başlatılan soruşturmada, görevlendirilen bilirkişinin, ... ait imza örnekleri ile çekteki imzayı karşılaştırarak inceleme yaptığı ve raporunda; keşideci el yazılarının ...' ya ait olmadığının, keşideci imzasının basit tersimli, tetkik için zengin grafolojik unsurlar içermeyen kolaylıkla taklit edilebilecek imza olması nedeniyle tetkik davaya konu çekin görünüm itibari ile orjinal belge özelliği gösterdiği, sahtecilik yapıldığını gösterir nitelikte bulgular içermediği, keşidecinin imzasının son derece basit tersimli imza incelemesi için imza aidiyetinde tanıya yarayacak zengin grafolojik unsurlar içermediği ,basit karalamadan ibaret olan imza olması nedeniyle tetkik konusu imzanın aidiyeti yönünde bir kanaat kanaat bildirilmesinin mümkün olmadığı, çekteki " 7 " ve " 5 " rakamlarının farklı
 yazı karakterleri taşıması nedeniyle sonradan " 7 " rakamının eklendiği düşünülmekte ise de, VSC cihazı ile yapılacak inceleme sonucunda durumun tespit edilebileceği, çekin iğfal kabiliyetinin bulunduğunun belirtildiği, İzmir 9.Ağır Ceza Mahkemisin 2017 / 126 sayılı dosyasında, " Resmi Blegede Sahtecilik " suçu işlendiği iddiasıyla açılan kamu davasının derdest olduğu, Urla İcra Hukuk Mahkemesinin 2016 /31 sayılı dosysında açılan davada alınan bilirkişi raporunda ise şirketin en son temsilcisi ...' e ait imza ile çekteki keşideci imzasının karşılaştırılarak yapılan incelme neticesinde, imzanın ...' e ait olmadığının tespit edildiği anlaşılmaktadır.
 
@@ -49,6 +53,8 @@ Talep ve iddialarla bağlı kalınılarak yapılan değerlendirmede; çeke karş
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2021/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214947200)
 
 Davalı ... vekili cevap dilekçesinde özetle; açılan davayı kabul etmediğini, 30/12/2009 tarih 50.000,00 TL ve 30/01/2010 tarih 50.000,00 TL bedelli çeklerin karşılıksız çıkması nedeniyle bedelsiz kaldığını ve iade edilerek karşılığında 200.000,00 TL bedelli çekin alındığını, ödeme olarak ayrıca............'e ait 30/12/2009 keşide tarihli 10.000,00 TL bedelli çek ile ödeme yapıldığını, 200.000,00 TL bedelli çekin teminat olarak alınmadığından davanın reddini talep etmiştir.
 
@@ -67,10 +73,14 @@ Dava dosyası içerisindeki bilgi ve belgelere, ilk derece mahkeme kararının g
 
 ## İstanbul BAM 37. HD 2021/615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649526600)
+
 K A R A R Dava, zamanaşımına uğramış bonodan kaynaklanan ilamsız takibe karşı yapılan itirazın iptali talebine ilişkindir. Bakırköy 4. Asliye Hukuk Mahkemesince, dava kambiyo senedine dayalı takipten dolayı borçlu olmadığının tespitine ilişkin olup TTK' de "Kıymetli Evrak" başlıklı kısımda düzenlendiği ve aynı Kanunuu 5. Maddesine göre görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 6. Asliye Ticaret Mahkemesi tarafından ise, icra takip tarihinde zamanaşımına uğramış bonaya dayandığı, zamanaşımına uğramış bononun yazılı delil başlangıcı niteliğinde olduğu, davacının ticari işletme sahibi olmadığı gerekçesiyle görevsizlik kararı verilmiştir.
 Somut olayda; davacı tarafın tacir olduğuna dair bir delilin bulunmadığı gibi, uyuşmazlığın kaynağının zamanaşımına uğramış bono olması, zamanaşımına uğrayan bonoların kambiyo senedi niteliğinde olmayıp, yazılı delil başlangıcı sayılması (HGK'nın 20.02.2008 gün ve 2008/3-159 E. - 2008/158 K. sayılı ilâmı), davalı tarafından da bu hususun gözetilerek ilamsız takip başlatmış olması, davaya konu bonoların kaynağının ödünç akdi olması sebebiyle ticari dava niteliğinde bulunmayan uyuşmazlığın 6100 sayılı HMK'nın 2. maddesi uyarınca genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Trabzon BAM 4. HD 2020/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709420000)
 
 Davalılar vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, icra dosyasında asıl borçlunun davacı olduğunu, müvekkili ......'nin kefil sıfatıyla imza attığını ve hacizlere maruz kalmamak için borcu ödediğini, alacağı eşi adına temlik aldığını beyan ederek davanın reddini istemiştir.
 
@@ -84,6 +94,8 @@ Bu açıklamalar ışığında somut olay incelendiğinde, tarafların HMK'nun 2
 Diğer yandan davacı vekili yemin deliline de dayanmamış olup sonuç itibariyle davacı vekilinin tüm istinaf itirazlarının HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, davalılar vekilinin istinaf itirazlarının ise kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca kararın kaldırılarak yerine esasa dair aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2020/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576168500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacının icra takibine konu senedin teminat senedi olduğunu belirtmesine rağmen bu senedin teminat senedi olduğuna ilişkin dosyaya yazılı bir belge sunmadığı, davacı dava dilekçesinde davalıdan borç para aldığını ve icra takibine konu senedi teminat senedi olarak verdiğini belirtmiş ve akabinde aldığı borç para karşılığında borcuna karşılık davacının oğluna 94.000-TL karşılığında taşınmaz sattığını yazılı bir delille ispat edemediği, senede karşı senet ile ispat geçerli olduğundan ve davacının senede karşı yazılı bir belge sunmadığından ispat edilemeyen davanın reddine karar verilmiştir.
 
@@ -99,12 +111,16 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2020/111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574746400)
+
 GEREKÇE Dava, süresinde bankaya ibraz edilmemiş olan çekten dolayı, İİK'nın 72. maddesi uyarınca borçlu olunmadığının tespiti istemine ilişkindir. İlk derece mahkemesince, asıl dava yönünden dava açmakta hukuki yararın bulunmadığından bahisle davanın reddine karar verilmiştir. Bu karara karşı davacı vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355.maddesi uyarınca, ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Dava konusu 31.05.2014 tarihli 35.000 TL bedelli çekin keşidecisi davacı, lehtarı davalı ... Ltd. Şti. olup onun cirosuyla sırasıyla diğer davalılar ... Ltd. Şti. ve ... Ltd. Şti.’nin cirolarının bulunduğu, çekin süresi içerisinde bankaya ibraz edilmediği görülmüştür. Somut olayda, dava konusu çekin süresi içerisinde bankaya ibraz edilmediği ihtilafsız olup, bu durumda çek nedeniyle kambiyo hukukundan kaynaklanan haklar yitirilirse de hamil, aralarında temel ilişkinin bulunduğu cirantaya karşı, bu çeke yazılı delil başlangıcı olarak dayanabilir ve alacağını tanık dahil her türlü delil ile kanıtlayabilir.
 Keşideciye karşı ise uyuşmazlık tarihinde yürürlükte olan 6102 sayılı TTK'nın 732. maddesi uyarınca sebepsiz zenginleşme hükümlerine göre talepte bulunabilir. Bu açıklamalar ve anılan yasa hükmü karşısında, davalılar tarafından çeke dayalı olarak davacı aleyhine sebepsiz zenginleşme ve genel hükümler çerçevesinde alacak talebinde bulunabileceği gibi genel haciz yoluyla icra takibinde bulunabileceği gözetildiğinde, eldeki davayı açmakta davacının hukuki yararının olduğunun kabulü gerekir (Emsal Bkz. Yargıtay 19 HD, 01.06.2010 tarih, 2009/9371 E ve 2010/6779 karar sayılı ilamı). Açıklanan bu gerekçelerle, ilk derece mahkemesince, asıl dava yönünden dava şartlarına aykırı karar verildiği anlaşılmakla, HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının asıl dava yönünden kaldırılmasına ve asıl davanın yeniden görülmesi için dosyanın, kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
 
 KARAR :Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.a.4. maddesi uyarınca, işin esasına dair istinaf sebepleri incelenmeksizin, İlk Derece Mahkemesinin istinafa konu kararının asıl dava yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2019/2529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543640400)
 
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece; Kambiyo senetlerinin illetten mücerret olduğu, senetteki alacağın aksinin aynı kuvvet ve mahiyetteki delillerle kanıtlanması gerekmediği, davacı tarafça bu yönde herhangi bir delil ibraz edilemediği belirtilerek davanın reddine, davacının kötü niyetli olduğu kesin olarak tespit edilemediğinden tazminat isteminin reddine karar verilmiştir.
 
@@ -116,6 +132,8 @@ GEREKÇE:Dava, menfi tespit ve istirdat istemine ilişkindir.Mahkemece davanın 
 HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 12. Asliye Ticaret Mahkemesi'nin 15/11/2016 gün ve 2015/215 Esas, 2016/631 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2019/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500449800)
 
 K A R A R Dava menfi tespit istemine ilişkindir. İstanbul 4. Asliye Hukuk Mahkemesince, "Dava, davalı hakkında yapılan ilâmsız takibe itiraz etmesi nedeniyle 3. kişinin kira borcundan dolayı alacağın tahsiline ilişkindir. Davacının kira sözleşmesine dayalı olarak açmış olduğu" gerekçesiyle görevsizlik kararı verilmiş; karar, temyiz edilmeksizin kesinleşmiştir. İstanbul 4. Asliye Ticaret Mahkemesi tarafından ise, "Davacının dosyada fotokopisi bulunan ve süresi içerisinde bankaya ibraz edilmeyerek çek vasfını yitiren ...
 Bank Karaköy Şubesine ait ... çek nolu 18.000,00 TL. bedelli 28/03/2012 keşide tarihli çekin keşidecisi olarak davalıdan sebepsiz zenginleşme hükümleri uyarınca tahsilinin talep edildiği" gerekçesiyle karşı görevsizlik kararı verilmiş; karar, temyiz edilmeksizin kesinleşmiştir.6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan, aynı Kanunun 778/I-ı. maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılınmıştır.

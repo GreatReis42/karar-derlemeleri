@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2020/5299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605199400)
+
 Davalılar davacının ameliyatı sonrasında dosyada mevcut kayıtlara göre ayağının üzerine basmamasına ilişkin eğitimleri yapılarak taburcu edildiğini, davacının düzenli olarak pansumanlara gelmediğini, 16.07.2010 tarihinde vidanın çıkarılması sırasında uyacağı kurallar ve kontrole gelmesi konusunda bilgilendirilmesine rağmen 6-7 aylık sürede kontrole gelmediğini, 2011 yılında tekrar geldiğinde ayağında artroz geliştiği ve kırığın kaynamadığının tespit edildiğini, hastaya ayak bileğinin sabitlenmesi gerektiğinin söylenerek operasyon önerildiğini, meydana gelen durumun bir komplikasyon olduğunu, ayağa baskı yapılmamasına ilişkin önerilere uyulmamasının bu riski artırdığını, davacının ameliyat sonrası bakım sürecini aksatması nedeniyle ihmalinden kaynaklandığını savunarak, davanın reddini dilemişlerdir.
 
 Mahkemece, bozmaya uyularak yapılan yargılama sonucu davanın reddine, karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
@@ -34,6 +36,8 @@ Bu durumda mahkemece, hastane tarafından gönderilen tedavi evraklarında davac
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/3194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590982800)
 
 Davacılar vekili; davacıların murisi ...'in vefat etmeden önce Ziraat Bankası A.Ş.
 
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 13. HD 2019/12604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646030900)
+
 Davalılar, davanını reddini dilemişlerdir.
 
 …
@@ -62,6 +68,8 @@ Somut olayda yargılama sırasında, gerek dairemizin bozma ilamının öncesind
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacıların temyiz itirazlarının reddine, 2. bent gereğince hükmün temyiz eden davalılar ...Vakfı ... Hastanesi ile ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/10975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562388000)
 
 Davalılar, kusur bulunmadığını savunarak davanın reddini dilemişlerrdir.
 
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA �
 
 ## Yargıtay 13. HD 2019/10878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562918200)
+
 Davacılar, murisleri olan ... 'ın göğsünde hissettiği sertlik nedeniyle 29.12.2006 tarihinde ... Özel ... Hastanesine başvurduğunu, yapılan ultrason sonucu memede tümör bulunmadığının bildirildiğini, daha sonra başka hastanede mamografi çektiren murisin sağ memede kanserli kitlenin bulunduğunu söylediklerini, ...
 
 …
@@ -94,6 +104,8 @@ Dava, davacıların murisinin tedavisini üstlenen tıp merkezi ve istihdam etti
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/10465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549314100)
 
 Davacı, 2009 yılı Mart ayı başında geçirdiği kalp rahatsızlığı nedeniyle dava dışı özel hastaneye müracaat ettiğini ve kalp damarlarındaki tıkanıklık nedeniyle 3 adet stent takıldığını ve fakat bu işlemle istenilen sonucun elde edilemediğini, tek seçenek olarak kalp ameliyatının kaldığını, bunun üzerine davalı ... ...
 
@@ -111,6 +123,8 @@ SONUÇ: yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 11. HD 2019/7606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564840300)
+
 Davacılar vekili, müvekkili ...'nün diğer müvekkillerinin müşterek çocukları, davalının ise dava dışı doktorun Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk sigortacısı olduğunu, doktorun tıbbi kötü uygulaması sonucu müvekkili ...'nün down sendromlu olarak dünyaya geldiğini ileri sürerek, tazminat talebinde bulunmuştur.
 
 Davalı vekilleri, davanın reddini savunmuşlardır.
@@ -127,9 +141,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 4. HD 2019/6129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564995600)
+
 Dava, davalılardan ...'ın desteğini kasten yaraladığı, diğer davalı doktor ...'in de teşhis ve tedavi hatası nedeniyle hastaneye kaldırılan desteğin ölümünde katkısı olduğu iddiasına dayalı desteğin ölümüne sebebiyetten kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece davanın davalı ... yönünden taraf sıfatı yokluğu nedeniyle usulden reddine, diğer davalı yönünden kısmen kabulüne karar verilmiş; kararı, davalılar temyiz etmişlerdir.
 
 ## Yargıtay 13. HD 2019/5004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591633800)
 
 Davacılar vekili, davacılar ... ile ...'ın müşterek çocukları ... 20/06/2010 tarihinde davalı ... Hizmetlerine ait ...
 
@@ -149,6 +167,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davacıların İlk Derece Mahkem
 
 ## Yargıtay 13. HD 2019/1568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512460800)
+
 Davacılar vekili, müvekkili ...'nin 01/02/2006 tarihinde özel ... Anadolu Hastanesi'nde bir kız bebek dünyaya getirdiği, hastanede bebeğin topuğundan kan alındığını ve bu kan örneğinin hastanenin anlaşmalı olduğu Umut Tıbbi Tahlil Laboratuarı'nda teste gönderildiğini, 10/02/2006 tarihli test sonucu normal çıktığını ancak bir veya 1,5 ay sonra sağlık ocağına gidildiğinde çocukta anormallik tespit edildiğini bu konu ile ilgili ... Tıp Fakültesi'ne gönderildiğini ve kan değerleri yüksek bulunarak çocukta gecikmiş tanı hiperfenilalaninemi olduğu tespit edilerek bebek İlayda'nın testlerin ve izlemelerin yapılabilmesi için ...
 
 …
@@ -166,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacılar yarar
 
 ## Yargıtay 13. HD 2018/11768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695442500)
+
 Davacılar, kızları küçük ...'nın down sendromlu olarak dünyaya geldiğini, davalının ise gebelik takibini yapan ve doğumu yaptıran doktor olduğunu, gebelik süresince yaşları dikkate alınarak mutlaka yapılması gereken tetkiklerin davalı tarafından yapılmadığını, bebeğin down sendromlu olabileceğinin ultrason ölçümleriyle neredeyse kesin biçimde belli iken kendilerine bunun söylenmediğini ve küçük ...'nın down sendromlu olarak dünyaya gelmesine neden olunduğunu, davalının teşhiste ağır ihmali olduğunu ileri sürerek yargılama sırasında belirlenecek maddi ve 70.000,00 TL manevi tazminatın dava tarihinden işleyecek en yüksek ticari faizi ile davalıdan tahsilini istemişlerdir.
 
 Davalı, ultrason tetkiki ile down sendromunun kesin olarak anlaşılamayacağını, ense kalınlığının fazla olması nedeni ile birinci testimer kombine tarama testi yapılmasına karar verdiğini, test sonucu down sendromu riskinin düşük çıktığını, bununla yetinmeyerek ikinci testimer dörtlü tarama testi yapılmasına karar verdiğini ve bu test sonucu da riskin düşük çıktığını, amniyosentez sonrası düşük riskinin yapılmış olan testlerde bebeğin down sendromlu olma riskinden daha fazla olduğunu, gereken tüm tetkiklerin yapılıp davacı anne ve babanın yapılanlarla ilgili olarak bilgilendirildiğini, mesleğini icrada özen borcunu yerine getirdiğini savunarak davanın reddini dilemiştir.
@@ -174,7 +196,7 @@ Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından tem
 
 …
 
-Bu açıklamalar ışığında somut olaya bakıldığında, hükme esas alınan Adli Tıp Kurumu 2. İhtisas Kurulu'nun 06.07.2015 tarihli raporunda, “Raşıt kızı 1974 doğumlu ...'nın 04.02.2012 tarihinde, canlı bir kız bebek doğurduğu ve 23.02.2012 tarihinde küçüğe Down Sendrom teşhisi konulduğunun anlaşıldığı, ailenin Down tarama testleri konusunda bilgilendirilmesinin güncel tababet uygulamalarının içinde olduğu, tarama testlerinin ...
+Bu açıklamalar ışığında somut olaya bakıldığında, hükme esas alınan Adli Tıp Kurumu 2. İhtisas Kurulu'nun 06.07.2015 tarihli raporunda, “... kızı ... doğumlu ...'nın 04.02.2012 tarihinde, canlı bir kız bebek doğurduğu ve 23.02.2012 tarihinde küçüğe Down Sendrom teşhisi konulduğunun anlaşıldığı, ailenin Down tarama testleri konusunda bilgilendirilmesinin güncel tababet uygulamalarının içinde olduğu, tarama testlerinin ...
 Bakanlığı tarafından uygulanması zorunlu bir tetkik olarak bildirilmediği, bu testin yapılması durumunda doğacak bebekte Down Sendromu vardır veya yoktur şeklinde kesin bir sonuca gitmenin mümkün olmadığı, tarama testlerinde annenin yaşı, hormonal değerleri ve testin özelliğine göre USG sonuçlarını göz önüne alarak bir risk oranı belirlendiği, oranın istatistikler ışığında risk sınırının üstünde bir değer göstermesi durumunda amniosentez gibi ileri tetkikler önerilebileceği, tanı koydurucu olan bu ileri gelişimsel tetkiklerde %1 oranında düşük riski olduğu, tarama testlerinin sonuçlarının risk sınırı üzerine çıkmasının bebekte mutlaka Down Sendromu olduğu anlamına gelmeyeceği gibi risk sınırının altında olduğu durumlarda bebekte Down sendromu görülebileceği, test sonucunun yukarıda söz edilen parametrelere göre kaç gebenin birinde karşılaşılabileceğini gösterdiği, ...’nın 11.08.2011 ve 07.09.2011 tarihlerinde tarama testlerinin risk sınırının altında (1/500) olduğundan (risk sınır 1/250) kişiye Dr. Türkan (Mutafoğlu) Erden tarafından aminosentez önerilmemesinin bir eksiklik olmadığı, Dr.
 Türkan (Mutafoğlu) Erden'in eylemlerinin tıp kurallarına uygun olduğu” yönünde görüş bildirilmiştir. Davacılarca söz konusu rapora amniyosentez gibi tanı testleri hakkında hiç bir bilgi verilmediği, tüm test ve tetkiklerin eksiksiz yapılmasını istediklerini bildirmeleri karşısında tanı testleri konusunda bilgilendirilmeleri için ... Bakanlığınca uygulanması zorunlu bir tetkik olmasının gerekmediği, riski değerlendirme ve karar verme hakkının anne babaya ait olduğu, deneyimli bir hekim olarak çok boyutlu USG gibi gelişmiş cihazlarla düzenli olarak yapılan tetkiklerle elde edilen geç gelişen nazal kemik, artmış fetal ense kalınlığı, down sendromuna has kulak kepçesi gibi klinik bulguların değerlendirilmemesi ve hastadan saklanmasının tıp kurallarına aykırı olduğu gibi gerekçeler ile itiraz edilmiş ve Adli Tıp Kurumu üst kuruluna gönderilmesini istemiş olmasına karşın, Mahkemece davacıların itirazları karşılanmaksızın davanın reddine karar verilmiştir. Mahkemece, davacıların Adli Tıp Kurumu 2.
 İhtisas Kurulu'nun 06.07.2015 tarihli raporuna itirazlarının karşılanması amacı ile ve davacıların talebi doğrultusunda Adli Tıp Kurumu Genel Kurulundan rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
@@ -184,6 +206,8 @@ Türkan (Mutafoğlu) Erden'in eylemlerinin tıp kurallarına uygun olduğu” y�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/11375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480351200)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -197,15 +221,19 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASI
 
 ## Yargıtay 4. HD 2018/4642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424923900)
+
 Davalılar ayrı ayrı, uygun tedaviyi uyguladıklarını, olayın meydana gelmesinde herhangi bir kusurları bulunmadığını belirterek, davanın reddine karar verilmesi gerektiğini savunmuşlardır.
 
-Mahkemece; Genel Kurul Raporunda Dr. ...'ın gerekli sevk işlemini yapmadığı için 2/8 oranında kusurlu olduğunun belirtildiği, diğer doktorların kusur oranlarına ilişkin herhangi bir değerlendirme yapılmasa da ölüm tarihine daha yakın muayeneleri yapan davalı doktorlar ... ve Abdulkadir Yıldızın sorumlu olmamasının düşünülmeyeceğini, ancak önceki süreçlerde yer alan Dr. ...'ın sorumluluğunun bulunmadığını, Genel Kurul Raporunun son bölümünde yer alan "kişinin klinik bulguları, kusurlu eylem ile ölüm arasında geçen süre dikkate alındığında sevk işlemi gerçekleştirilmesi ve zamanında tanı konularak uygun tedavisinin yapılması durumunda dahi kurtulmanın kesin olmadığı cihetle kusurlu eylemle ölüm arasında kesin bir illiyet bağı kurulamayacağı" yönündeki tespitin, davalı doktorların vekillik sözleşmesinden kaynaklanan özen borcuna dayalı sorumluluk ilkeleri gözönüne alındığında, doktorların özen yükümlüğünden kaynaklanan sorumluluğunu ortadan kaldırmayacağı gerekçesiyle açılan davanın kısmen kabulüne karar verilmiştir.
+Mahkemece; Genel Kurul Raporunda Dr. ...'ın gerekli sevk işlemini yapmadığı için 2/8 oranında kusurlu olduğunun belirtildiği, diğer doktorların kusur oranlarına ilişkin herhangi bir değerlendirme yapılmasa da ölüm tarihine daha yakın muayeneleri yapan davalı doktorlar ... ve ... sorumlu olmamasının düşünülmeyeceğini, ancak önceki süreçlerde yer alan Dr. ...'ın sorumluluğunun bulunmadığını, Genel Kurul Raporunun son bölümünde yer alan "kişinin klinik bulguları, kusurlu eylem ile ölüm arasında geçen süre dikkate alındığında sevk işlemi gerçekleştirilmesi ve zamanında tanı konularak uygun tedavisinin yapılması durumunda dahi kurtulmanın kesin olmadığı cihetle kusurlu eylemle ölüm arasında kesin bir illiyet bağı kurulamayacağı" yönündeki tespitin, davalı doktorların vekillik sözleşmesinden kaynaklanan özen borcuna dayalı sorumluluk ilkeleri gözönüne alındığında, doktorların özen yükümlüğünden kaynaklanan sorumluluğunu ortadan kaldırmayacağı gerekçesiyle açılan davanın kısmen kabulüne karar verilmiştir.
 
 Davaya konu olayla ilgili olarak; mahkemece Adli Tıp Kurumu Genel Kurulundan alınan 28.05.2015 tarih ve 1164 sayılı raporda sonuç itibariyle; "kişinin klinik bulguları, kusurlu eylem ile ölüm arasında geçen süre dikkate alındığında sevk işlemi gerçekleştirilmesi ve zamanında tanı konularak uygun tedavisinin yapılması durumunda dahi kurtulmanın kesin olmadığı cihetle kusurlu eylemle ölüm arasında kesin bir illiyet bağı kurulamayacağı" tespit edilmiş olduğu anlaşılmakla, nedensellik bağı yokluğu nedeniyle davanın tümden reddine karar verilmesi gerekirken, yanılgılı gerekçe ile kısmen kabulüne karar verilmesi doğru görülmemiş ve hükmün bu nedenle bozulması gerekmiştir.
 
-SONUÇ : Temyiz olunan kararın, yukarıda (2) numaralı bentte açıklanan nedenlerle davalılardan ..., ... ve Abdulkadir Yılmaz yararına BOZULMASINA …
+SONUÇ : Temyiz olunan kararın, yukarıda (2) numaralı bentte açıklanan nedenlerle davalılardan ..., ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/3041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412723900)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -221,6 +249,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün temyiz eden davacılar yararına 
 
 ## Yargıtay 13. HD 2017/12914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388129000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, asıl ve birleşen davaların reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -233,6 +263,8 @@ Neticede hastanın tanısı geç konulmuş ve tedavisi uzun sürmüştür." yaz�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/10456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392148200)
 
 Davacı, ...
 
@@ -251,6 +283,8 @@ Bozma nedenine göre, tarafların diğer temyiz itirazlarının bu aşamada ince
 
 ## Yargıtay 13. HD 2017/8069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352841900)
+
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
 
 Dava, davalı doktorların sezeryan doğum sırasında yanlış teşhis ve özensiz uygulaması, beceri eksikliği ile hatalı operasyonlarından kaynaklı olarak annenin ölümüne sebebiyet verilmesi nedeniyle istenilen maddi ve manevi tazminata ilişkindir. Taraflar arasındaki ilişki vekalet sözleşmesidir. Vekil, vekalet görevini yerine getirirken yöneldiği sonucun elde edilmemesinden sorumlu değil ise de, bu sonuca ulaşmak için gösterdiği çabanın, yaptığı işlemlerin, eylemlerin ve davranışlarının özenli olmayışından doğan zararlardan sorumludur. O nedenle, vekil konumunda olan doktorların bilim ve teknolojinin getirdiği bütün imkanları kullanmak suretiyle özen borcunu yerine getirmeleri gerekir.
@@ -260,6 +294,8 @@ Dava, davalı doktorların sezeryan doğum sırasında yanlış teşhis ve özen
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352860900)
 
 Davalılar, davanın reddini dilemişlerdir.
 

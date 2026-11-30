@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/1478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713831500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda, somut olay bakımından Montreal Sözleşmesi m.35 ve TTK' nin 855. maddesi dikkate alınarak değerlendirilmiş; öncelikle yasa gereğince Montreal Sözleşmesi m.35' in uygulanması gerektiği, Montreal Sözleşmesi m.35’e göre, sorumluluğa ilişkin dava, hava aracının varma yerine geldiği veya gelmesi gerektiği tarihten veya taşımanın durduğu tarihten itibaren 2 yıl içinde açılmazsa tazminat talep hakkı sona ereceğini düzenlediği, sürenin hesaplama yöntemi ise lex fori’ye tabi olduğu, Montreal Sözleşmesi’nin 35. maddesindeki 2 yıllık sürenin zaman aşımı süresi olarak kabul edildiği, zira akdi ilişkilerde, tereddüt halinde hak düşümü süresi yerine zamanaşımı süresinin tercih edilmesi, sözleşme hukukuna egemen olan prensiplere daha uygun düştüğü, teslim tarihi 17.02.2015 olup davacının iş bu davadaki talebinin zaman aşımına uğradığı gerekçesiyle davacının davasının zamanaşımı defi nedeniyle reddine karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 12. HD 2021/1371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685993900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafından düzenlenen KDV dahil 35.499,51-TL bedelli 04.12.2017 tarihli faturanın yine 04.12.2017 tarihinde 210 nolu aynı yevmiye kaydıyla davalının l53 nolu ticari mallar hesabına kaydedildiği, davalının toplam 28.045-TL tutarındaki avansın mahsubu sonrasında, 04.12.2017 tarihi itibariyle davalının davacıya 7.454,51-TL borçlu kaydının olduğunun tespit edildiği, Beykoz İcra Müdürlüğünden ... esas sayılı icra dosyasında ödeme emrinin 03/09/2018 tarihinde davalıya tebliğ edildiği anlaşılmakla 7.454-TL alacağın 03/09/2018 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -45,6 +49,8 @@ Ankara Ticaret sicilinden gelen sicil kayıtlarına göre; borçlu şirket 14.12
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2021/1104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688359300)
 
 Davacı avukatı tarafından verilen 30.12.2015 tarihli dava dilekçesinde özetle; Müvekkillinin davalı .... ile 29.01.2014 tarihli ".... Sözleşmesi" gereğince alt yüklenici olarak işe aldığını, müvekkilinin edimini yerine getirmesine rağmen iş bedeli olan KDV dahil 731.936,87 TL'den bakiye hak ediş tutarı olan 416.868,21 TL'yi tahsil edemediğini, 08.07.2014 tarihli ihtarname ile davalıya 09.07.2014 tebliğ tarihinde geri kalan bedelin bir gün içerisinde ödenmesi için ihtar gönderildiğini, davalının ödeme yapmaması üzerine İzmir 20. İcra Müdürlüğü'nün 2014/10102 Esas sayılı dosya ile takibe geçtiği, takibe itirazla takibin durduğunu, davalı şirketin itirazının haksız ve hukuka aykırı olduğunu, müvekkilinin alacağının tamamını davalıdan tahsil edemediğini belirterek, itirazın iptali, takibin devamı ve %20 icra inkar tazminatına hükmedilmesine karar verilmesi isteğinde bulunmuştur.
 
@@ -61,6 +67,8 @@ Davalı avukatı tarafından verilen 07.02.2019 tarihli istinaf kanun yoluna ba�
 İzmir 5. Asliye Ticaret Mahkemesi'nin 10.10.2018 tarih ve 2015/1541 Esas, 2018/1010 Karar sayılı kararının, 6100 Sayılı HMK'nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668375000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 15/10/2020 tarih 2019/554 Esas - 2020/498 Karar sayılı kararında; " Davacı tarafından, taraflar arasında akdedilen 25/01/2011 tarihli mal alım satım sözleşmesi imzalanmış olup, sözleşme gereği ödeme edimini yerine getirdiğini, ancak davalı tarafından malların davacı şirkete teslim edilmediği iddiası ile 16/04/2012 tarihli belgeye dayanılarak davalıya malların karşılığı olarak ödediği bedelin iadesi amacıyla icra takibi yapılmış, davalının itirazı ile takibin durması sonucunda takibin devamı için işbu itirazın iptali davasının açılmış olduğu, davalı vekili tarafından cevap dilekçesi ile derdestlik itirazında bulunulan yargılama sırasında ise kesin hüküm itirazına konu edilen İstanbul 9.
 
@@ -82,12 +90,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 14. HD 2021/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670449900)
+
 İNCELEME VE GEREKÇE Dava, taraflar arasındaki ticari ilişki kapsamında verildiği söylenilen kambiyo senedinin tahsil edilememesinden kaynaklı alacak davasıdır.İlk derece mahkemesince yapılan yargılama sonucunda, dava itirazın iptali davası gibi değerlendirilerek, davanın kabulüne karar verilmiş; bu karara karşı, davalı vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.Dava dilekçesinde ticari ilişkiden kaynaklı 10.000,00 TL alacağın ödenmesi talep edilmiş olmakla ilk derece mahkemesi 03.05.2018 tarihli tensip tutanağın 2 nolu ara kararı gereği davacı vekilinin, 14.05.2018 tarihli dilekçe sunarak ikame edilen davanın alacak davası olduğuna ilişkin beyanda bulunduğu, 29.01.2019 tarihli duruşma zaptında da davanın alacak davası olduğu hususunu açıkça belirtildiği; buna rağmen ilk derece mahkemesince yapılan yargılama neticesi davanın kabulü ve sanki istinaf konusu dava itirazın iptali davasıymış gibi takip dosyasına konu itirazın 10.000,00 TL asıl alacak ve 3.799,86 TL işlemiş faiz bakımından iptali ile takibin devamına
 karar verildiği ve davacı lehine icra inkar tazminatına hükmedildiği anlaşılmaktadır. HMK'nın 26. maddesinde, yargılamaya hakim ilkelerden taleple bağlılık İlkesi düzenlenmiştir. Buna göre hakim, tarafların talep sonuçlarıyla bağlı olup ondan fazlasına veya başka bir şeye hükmedemez. Somut olayda davacı, davasının alacak davası olduğunu açıklamış olmasına göre, bu talep kapsamında bir karar verilmesi gerekirken, talep dışında hüküm verilmesi yerinde olmamıştır. Bu husus kamu düzenine aykırılık teşkil edip, istinaf incelemesine elverişli bir kararın varlığından söz edilemez. Bu nedenle davalı vekillerinin esasa ilişkin istinaf başvuru nedenleri incelenmeksizin, ilk derce mahkemesinin istinafa konu kararının HMK'nın 353/1.a.6 maddesi uyarınca kaldırılmasına dair aşağıdaki karar verilmiştir.
 
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, esasa dair istinaf nedenleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2021/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670159600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Davacının defter ve belgeleri ve kayıtları ile dosya üzerinden mali müşavir ve gıda mühendisi bilirkişilerce inceleme yaptırılmış, düzenlenen raporda, davacının defterinin usulüne uygun tutulduğu, davacı defterlerinde davacının davalıdan 16.319,74 TL alacaklı olduğu İzmir Halk Sağlığı laboratuvarı raporu ile davacının sattığı kapağın su üzerinde olumsuz bir etkisinin olmadığının rapor edildiğini davalının ayıp iddiasına ilişkin delil bulunmadığını rapor etmişlerdir.
 
@@ -123,6 +135,8 @@ yapılarak giderilemeyeceğini rapor ettiği, davalı tarafından ibraz edilen .
 
 ## İstanbul BAM 17. HD 2021/255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635079800)
+
 Dava, vade farkı faturalarından kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -136,6 +150,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2021/245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646780700)
+
 Bilirkişi raporunda, davacının sunduğu mailler, belgeler ve faturalara göre davacı şirketin, sözleşme başlangıç tarihinden önce de dava dışı ... A.Ş. ile davalı şirket arasında Euro, GBP ayrımı olmaksızın her iki para birimi üzerinden gerçekleşen işlemler için de komisyonculuk faaliyetlerini yürüttüğü değerlendirilmesi yapılmış ise de davalının sunduğu sipariş formları ile bu yönde tarafların ticari defter ve kayıtları incelenmemiş, davalının itirazları noktasında denetime elverişli bir değerlendirme yapılmamıştır. Bilirkişi heyetinde ticari teamül konusunda bilgi sahibi sektör bilirkişinin olmadığı da gözetildiğinde yetersiz bilirkişi raporu hükme esas alınarak yazılı şekilde hüküm tesisi doğru görülmemiştir. O halde mahkemece yapılacak iş ...
 Tekstil şirketin Euro cinsinden verilen siparişlerde davacının aracılık hizmeti verip vermediği, söz konusu siparişlerin doğrudan davalı şirket tarafından verilip verilmediği konusunda bir mali müşavir, bir finans uzmanı bir ticari teamül konusunda bilgi sahibi sektör bilirkişinden oluşacak üçlü bilirkişi heyetinden dosyaya sunulan sipariş formları, faturalar, mailler, tarafların ticari defter ve kayıtları üzerinde inceleme yaptırılarak denetime ve hüküm kurmaya elverişli olacak şekilde rapor aldırılmalıdır. Kabule göre de HMK 107. Maddesinde kapsamında belirsiz alacak davası olarak açılan dava dilekçesinde şimdilik hesaplanan alacak miktarı 5.000,00 TL olduğu belirterek davalı şirketten olan komisyon alacağının, itirazın iptaline konu asıl davada tespit edilecek miktardan düşülmek suretiyle tespit edilen alacağın, esas faturanın veya ödemeye ilişkin vadenin başladığı tarihten itibaren işletilecek ticari faizi ile birlikte davalıdan tahsilini talep etmiş, 26/04/2019 tarihli bedel artırım dilekçesinde; belirsiz alacak davası olarak 5.000,00 TL üzerinden ikame ettiği dava değerini güncel kur hesabından TL'ye çevirerek talep etmiştir.
 TBK'nın 99. maddesi "Konusu para olan borç Ülke parasıyla ödenir. Ülke parası dışında başka bir para birimiyle ödeme yapılması kararlaştırılmışsa, sözleşmede aynen ödeme veya bu anlama gelen bir ifade bulunmadıkça borç, ödeme günündeki rayiç üzerinden Ülke parasıyla da ödenebilir.
@@ -146,6 +162,8 @@ Bu durumda, davacının seçimlik hakkını ıslah yoluyla "talep arttırım gü
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istinaf başvurusunun Kabulü İle İstanbul 7. Asliye Ticaret Mahkemesinin 2016/1048 E. 2019/678 K. 24/10/2019 tarihli kararının HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598814300)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davalının ticari defterlerinin incelenmesi için Ankara Nöbetçi Asliye Ticaret Mahkemesi'ne talimat yazıldığı, davalının defterlerini ibraz etmediği, bu kez davacı yanın defter ve kayıtları üzerinde mali bilirkişi incelemesi yapıldığı, takip konusu 23.253,91-TL bedelli satış faturasının davalının kayıtlarında yer aldığı, aynı zamanda davalının getirtilerek incelenen 2017 yılı BA formundan, bu alım işleminin davalı tarafından Vergi Dairesine beyan edildiğinin anlaşıldığı, böylece davacının fatura konusu emtiayı davalıya teslim ettiğini ispat ettiği, davalının ise fatura bedelini ödediğini yazılı delil ile ispat edemediği ve yemin deliline de dayanmadığı, böylece davacının takip tarihi itibariyle davalıdan 23.253,91-TL alacaklı olduğu gerekçesiyle, itirazın iptaline, alacak likit olduğundan davalının %20 oranında inkar tazminatı ile sorumlu tutulmasına karar verilmiştir.
 

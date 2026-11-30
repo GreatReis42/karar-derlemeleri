@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/7492 E., 2021/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674650900)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; Danıştay (Kapatılan) Onbeşinci Dairesi'nin 16/05/2016 tarih ve E:2015/5886, K:2016/3597 sayılı bozma kararına uyularak, Adli Tıp Kurumu ...
 
 …
@@ -41,6 +43,8 @@ Davanın kısmen kabul, kısmen reddine ilişkin temyize konu ... İdare Mahkeme
 
 ## Danıştay 10. D. 2019/6381 E., 2021/1274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674067500)
+
 Bu nedenle, …'in 04/03/2013 tarihinde … Devlet Hastanesinde gerçekleşen doğumunun öncesi ve sonrası sürece ait hasta dosyasının aslı temin edilerek, doğum salonu gebelik müşahade formunda karalama, silinti, tahribat gibi bir durumun olup olmadığı değerlendirilerek davacıların manevi tazminat talebi hakkında karar verilmesi gerekirken eksik inceleme sonucu verilen İdare Mahkemesi kararında hukuka uyarlık görülmemiştir.
 
 Öte yandan, davacılardan …
@@ -55,6 +59,8 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu … İda
 
 ## Danıştay 10. D. 2020/2179 E., 2021/1145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674066000)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın reddi yolunda verilen kararın, Danıştay (Kapatılan) Onbeşinci Dairesinin 16/05/2018 tarih ve E:2014/1864, K:2018/4858 sayılı kararı ile maddi tazminat isteminin reddine ilişkin kısmının onanması, manevi tazminat isteminin reddine ilişkin kısmı ile reddedilen maddi tazminat yönünden idare lehine hükmedilen nispi vekalet ücretine ilişkin kısmının bozulması üzerine bozma kararına uyularak, Mahkemenin 05/11/2019 tarihli ara kararına davalı idare tarafından verilen cevabi yazıda, davalı idare tarafından davacıya enjeksiyonun sonuçları ve olası komplikasyonlarının anlatıldığına ve davacının bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınmamış olduğunun bildirildiği, bu durumda olaya göre davacının 50.000,00 TL manevi tazminat talebinin kabul edilmesi gerektiği gerekçesiyle davacının manevi tazminat isteminin kabulü ile 50.000,00 TL manevi tazminatın idareye başvuru tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesine karar verilmiştir.
 
 …
@@ -68,6 +74,8 @@ Diğer taraftan, dava dosyası kapsamında bulunan hasta dosyası incelendiğind
 Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2487 E., 2021/765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677628700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -84,6 +92,8 @@ hakkında düzenlenen adli ve tıbbi belgelerin incelenmesinde; küçüğün 29/
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin … İdare Mahkemesinin temyize konu … tarih ve E:…, K:… sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2017/4403 E., 2021/595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649677900)
 
 Davacı tarafından, rahatsızlığının organ ve sistem fonksiyonlarını bozmadığı ve tıbbi tedaviye ihtiyacı olmadığı yapılan Yönetmelik değişikliği neticesinde durumunun açık şeklide öğrenciliğe engel olmaktan çıkarıldığı ileri sürülmektedir.
 
@@ -109,6 +119,8 @@ Dava konusu, davacının Polis Amirleri Eğitim Merkezi Müdürlüğü'nden ili�
 
 ## Danıştay 10. D. 2020/3612 E., 2021/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674630400)
+
 Davacılar tarafından 24/05/2016 tarihli dilekçe ile davalı idareye başvurularak, yanlış teşhis ve tedavi nedeniyle davacı ...'ın sakat kalmasına sebebiyet verildiğinden bahisle tazminat talebinde bulunulmuş, talebin zımnen reddi üzerine bakılan dava açılmıştır.
 
 …
@@ -123,6 +135,8 @@ Davanın kısmen kabulü ile kısmen reddine ilişkin … İdare Mahkemesi karar
 
 ## Danıştay 10. D. 2019/10269 E., 2021/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674629000)
+
 İdare Mahkemesince, davacı anne ve babanın, bebeğin tetkik ve tedavisi bitmeden bebeği hastaneden aldıkları, bu nedenle tedavi sürecinin kesintiye uğradığı ve bebekte ortaya çıkan durumun tedavinin kesilmesi ve ilerlemesi dolayısıyla annenin ve babanın davranışının da etkisinin bulunduğu gerekçesiyle anne-babanın kusurlu hareketlerinin anne-babanın manevî tazminat taleplerinde dikkate alınması suretiyle karar verilmiş;
 Bölge İdare Mahkemesince ise, küçüğün doğum haftası ve kilosu gözetilerek 28. günde göz muayenesi yapılması gerekirken yapılmadığı ve 40 gün hastanede kaldığı, bu süre sonucunda aile tarafından çıkarılmak istenildiği belirtilerek rapor yazılmakla yetinilip prametüre doğumlarda en sık rastlanan ROP muayenesinin çocuğun çıkarılmasına ilişkin süreçte dahi yapılması planlanmayarak sorumluluğun aileye atıldığı, olayda aile tarafından çocuğun tedavisinin bitmeden çıkarıldığı görülmekte ise de, çocuğun taburcu olduğu tarihte ROP gelişip gelişmediğinin hekimler tarafından gerekli muayenenin yapılmamış olması nedeniyle tespitinin mümkün olmadığı, bu nedenle zararla ailenin fiili arasında doğrudan bir illiyet kurulmasına olanak bulunmadığı, planlanan en son tarihe dahi 2 gün kalmış iken çocuğun ROP taramasından geçirilmeden taburcu edilmesinin hizmet kusuru oluşturduğu, idarenin olaydaki kusur oranının %100 olduğu belirtilerek karar verilmiştir.
 
@@ -131,6 +145,8 @@ Bölge İdare Mahkemesince ise, küçüğün doğum haftası ve kilosu gözetile
 Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/4902 E., 2021/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672151700)
 
 Davalı idare yanında müdahil tarafından, usul yönünden, davanın süresi içerisinde açılmadığı, vefatın doğumsal kaynaklı kalp damar hastalığı sonucu olduğunun 15/05/2013 tarihli raporla öğrenildiği, bu tarihten itibaren bir yıl içinde başvuruda bulunulması gerekirken 29/05/2015 tarihinde yapılan başvuru üzerine bakılan davanın açıldığı, esas yönünden ise, müteveffadaki miyokardiyal köprüleşme rahatsızlığının niteliği gereği nadir görülen ve bulgu vermeyen bir rahatsızlık olduğu, bu kadar zor teşhis edilen hastalık nedeniyle ağır hizmet kusurunun bulunduğundan bahsetmenin mümkün olmadığı, spesifik bir bulgusunun olmadığı, koroner BT anjio ve anjiografi çekilen hastalarda da rastlantısal olarak karşılaşıldığı, çocuk kardiyoloji kliniğinde tedavi gördüğüne dair belgelerin bulunduğu, tanı koyucu tetkiklerin muayene bulgularının dosyada olmadığı ileri sürülmektedir.
 
@@ -141,6 +157,8 @@ KARŞI_TARAFIN_SAVUNMASI : Davacılar tarafından, usul yönünden, ön başvuru
 Yukarıda özetlenen gerekçeyle maddi tazminat isteminin kabulüne, manevi tazminat isteminin kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1516 E., 2021/393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676298400)
 
 Dava dosyasının incelenmesinden; davacıların çocuğu olan …'in 05/06/2008 tarihinde ayağına demir cisim düşmesi sebebi ile Bozova İlçe Devlet Hastanesine müracaat ettiği, o anda görevli hekim olan Dr. … tarafından sağ ayak baş parmağında kırık teşhisi ile kısa bacak ateli uygulandığı ve günlük pansumana gelmesi önerisi ile eve gönderildiği, ertesi günü pansuman için gelen hastanın Dr. … tarafından görüldüğü, kangren ön tanısı ile Şanlıurfa Devlet Hastanesine sevk edildiği, hastanın aynı gün 06/06/2008 tarihinde saat 22:50’de Şanlıurfa Devlet Hastanesi acil servisine giriş yaptığı, acil serviste nöbetçi hekim tarafından plastik cerrahi konsültasyonu istenildiği, hastanın icapçı Plastik Cerrahi Uzmanı … tarafından değerlendirildiği, parmağın siyanotik olduğu tespit edildiği, ancak nekroz oturmadığı için cerrahi olarak o anda yapılacak işlem bulunmadığından ve takip edilmesi gerektiğinden ertesi günü polikliniğe gelmesinin önerildiği, daha sonra …'in …
 Tıp Merkezinde görevli ortopedi uzmanı tarafından ayak başparmağının ampute edilmesi sonucu davacılar vekili tarafından, anılan olayda davalı idarenin hizmet kusuru bulunduğu ileri sürülerek, oluştuğu belirtilen maddi ve manevi zararın tazmini istemiyle davalı idareye başvuruda bulunulduğu, bu başvurunun … tarih ve … sayılı davalı idare işlemi ile reddi üzerine de bakılmakta olan davanın açıldığının anlaşıldığı, …
@@ -183,6 +201,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin …. İdare Mahkemesi
 
 ## Danıştay 10. D. 2019/6556 E., 2021/341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673847600)
+
 Bu durumda Mahkemece, davalı idare tarafından davacıya, 29/03/2006 tarihinde gerçekleştirilen üreterolitotomi ameliyatının sonuçlarının ve olası komplikasyonlarının anlatıldığına ve adı geçenin bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınıp alınmadığı hususu ile davacının dj stent takıldığı hususunda bilgilendirilip bilgilendirilmediği hususunun araştırılması, 2 yıllık süreçte hastaneye başvurusunun olmamasının olayda müterafik kusur teşkil edip etmeyeceğinin, oluşan zarar ile eylem arasındaki illiyet bağını kesip kesmeyeceğinin de değerlendirilmesi suretiyle davacının maddi ve manevi tazminat istemi hakkında karar verilmesi gerekirken bu durum araştırılmadan eksik inceleme ile davanın reddi yönünde verilen kararda hukuka uyarlık görülmemiştir.
 
 …
@@ -191,11 +211,15 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2020/5287 E., 2021/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788813300)
+
 TARAFLARIN SAVUNMALARI :
 Davacılar tarafından, usul yönünden, küçüğün tetkik, teşhis ve tedavisinde gecikme nedeniyle devam eden bedensel ve zihinsel zararlarının olduğu, özür durumunu ortaya koyan kesin sağlık kurulu raporunun olmadığı, bu nitelikteki raporun yargılama aşamasında temin edilebildiği, davanın süresinde açıldığı, esas yönünden ise, küçüğün doğumunu müteakiben yasal yükümlülüklere rağmen topuk kanı taramasına tabi tutulmadığı, yapılması gereken tarama ve tahlil sonuçlarının ebeveyne bildirilmediği, davalı idareyi sorumlu kılan hizmet kusurunun, hizmetin hiç işlememesi olarak belirginleştiği, bu şekilde hastalığın teşhis ve tedavisinin 8,5 ay ötelendiği, bu gecikme nedeniyle halen devam eden bedensel ve zihinsel engelin varlık kazandığı, fenilketonürinin genetik bir hastalık olduğu, yenidoğan taramasıyla saptanıp yaşamın ilk 3 ayında tedavi başlanmazsa, zihinsel engel gelişmesinin kaçınılmaz olduğu, tedavide aşı programının olmadığı, sadece diyet programı yapıldığı, ebeveynin özensizliği ve müterafik kusuru olduğunun kabul edilemeyeceği, bakıcı giderinin Danıştay ilke kararları doğrultusunda hesaplandığı, hükmedilen manevi tazminatın az olduğu, faiz başlangıcının başvuru tarihi olarak esas
 alınmasında yasal zorunluluk olduğu, Bölge İdare Mahkemesince bilirkişi raporundaki aykırılık giderildikten ve rapor yenilendikten sonra miktar artırım hakkını kullanma imkanına kavuşulduğu, temyiz isteminin reddi gerektiği savunulmaktadır.
 
 ## Danıştay 10. D. 2020/3274 E., 2021/338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673849100)
 
 TEMYİZ_EDENİN_İDDİALARI : Davacılar tarafından, hastanın İstanbul Üniversitesi Çapa Tıp Fakültesine kornea nakli için sevki gerekirken göz tansiyonu ameliyatı yapıldıktan sonra glokom ameliyatı yapıldığı, aydınlatılmış onamlarının alınmadığı, Yüksek Sağlık Şurası ve Adli Tıp Kurumunun ikinci raporunun, doktorun 5/8 oranında kusurunun bulunduğu yönünde olduğu, doktor hakkında açılan ceza davası zamanaşımı nedeniyle düşmüş ise de olayda hizmet kusurunun bulunduğu, temyize konu kararda esas alınan raporda göz hastalıkları uzman doktorunun bulunmadığı, dosya içindeki raporların çelişkili olduğu ileri sürülmektedir.
 
@@ -204,6 +228,8 @@ TEMYİZ_EDENİN_İDDİALARI : Davacılar tarafından, hastanın İstanbul Ünive
 Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 10. D. 2019/6506 E., 2020/7202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670600700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ..., K: ...sayılı kararıyla; dosyadaki bilgi ve belgeler ile Adli Tıp Kurumu 1.
 
@@ -219,6 +245,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6437 E., 2020/7028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670334900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Adli Tıp Kurumu Birinci Adli Tıp İhtisas Kurulunun … tarihli ve … karar numaralı raporunda, kişiye konulan tanıların ve uygulanan muayene, tetkik, takip, tedavi ve sevk işlemlerinin tıp kurallarına uygun olduğu, kişinin tedavisini gerçekleştiren sağlık personeline atfedilecek kusur bulunmadığının belirtildiği, bu bağlamda idarenin tazmin sorumluluğu olmadığı sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir …
 
 …
@@ -231,6 +259,8 @@ Davanın reddine ilişkin ... İdare Mahkemesinin … tarih ve E:…, K:… say�
 
 ## Danıştay 10. D. 2019/6368 E., 2020/6967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669589000)
+
 TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, bilirkişi raporuna itiraz süresinin dolması beklenmeden karar verildiği, bilirkişi heyetinde sadece bir kişinin kadın doğum uzmanı olduğu, küçüğün fiziksel muayenesi yapılarak sağlık durumunun idarenin kusuruyla ilgisinin olup olmadığı hususunda değerlendirme yapılması gerektiği, davacıların hizmetten genel olarak faydalanamama nedeniyle ilk yatıştan sonra taburcu olduğu, Hasta Hakları Kurulu kararının da bu yönde olduğu, Adli Tıp Raporunda keyfi bir taburculuk olarak değerlendirildiği, yetersiz raporun hükme esas alınamayacağı, objektif hazırlanmadığı, ebenin NST çıktısını almadığı hususunun göz ardı edildiği, bu raporun disiplin soruşturması neticesinde düzenlenen rapor ile çeliştiği, ebenin nöbetçi veya başka bir doktoru çağırmadan bebeği saatlerce doğumda beklettiği, bebeğin mekonyum nedeniyle solunum yapamaz halde doğduğu, acil olarak başka hastaneye sevk edildiği, engelli kalmasına neden olunduğu, Adli Tıp Genel Kurulundan rapor alınması gerektiği, kalp atışında düşme olan bebeğin sezaryena alınması gerekirken normal yoldan doğurtulduğu, NST yapılmadığı için de bebekteki sorunun anlaşılamadığı ileri sürülmektedir.
 
 …
@@ -238,6 +268,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, bilirkişi raporuna iti
 Yukarıda özetlenen gerekçeyle davanın reddi yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6430 E., 2020/6765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668184100)
 
 Transamin yapıldığı, 3 lü anitibiyotik başlandığı, vajinal kanamasının durmaması üzerine atoniye bağlı histerektomi riski, nedeniyle Tıp Fakültesi Hastanesi' ne sevk edildiği, mevcut tıbbi belgelere göre ilk normal doğum kararının doğru olduğu, saat 14.50’da hastada vajinal kanama tespit edilmesi, ÇKS:
 90 olması üzerine fetal distres endikasyonu ile acilen sezaryen kararının tıbben doğru olduğu, kısa süren travayda sayı belirtilerek takip edilen ÇKS ve çekilen NST göz önüne alındığında gebenin travayda yakından takip edildiğinin anlaşıldığı, çekilen NST’de bebeğin intrauterin sıkıntıda olduğunu gösteren bulguların olmadığı, sezaryen ameliyatı gözleminde uterus’da rüptür ve plasenta dekole olarak izlendiği, dekolman plasenta ve uterus rüptürü öngörülemez, önlenemez bir tablo olduğu, uterus rüptürü ve dekolman plasenta intrauterin bebek ölümünün yüksek olduğu dikkate alındığında ilgili sağlık personeline atf-ı kabil kusurun bulunmadığı" şeklinde değerlendirme yapıldığı; bilirkişi raporuna davacı tarafın itirazı üzerine, ara kararı ile "doğum şikayetiyle gelen bir hastanın yapılan gebelik muayenesinde rahim ağzının tam açık durumda olmadığının saptandığı durumlarda, hastanın karın bölgesine baskı uygulanması şeklindeki müdahale için rahim ağzının tam açık olmasının beklenip beklenmemesi gerektiği" hususu sorularak ek bilirkişi raporu istenilmiş ve ek bilirkişi raporunda da, "1975 doğumlu ...’nın 4. gebeliği olması 3 normal doğum yapması nedeniyle normal doğum kararının doğru olduğu,
@@ -248,6 +280,8 @@ ebe normal doğum takibi ve normal doğum yaptırabileceği, genel olarak normal
 Davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6359 E., 2020/6586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666772800)
 
 KARŞI_TARAFIN_SAVUNMASI: Davalı idare tarafından, kişinin şikayetlerine yönelik gerekli muayene ve tetkiklerin yapılarak ERCP işleminin uygulandığı, işlemin endikasyonunun doğru olduğu, bu işleme bağlı komplikasyonların erken dönemde fark edilerek gerekli tetkik ve tedavilerin yapıldığı, hükme elverişli rapor esas alınarak karar verildiği, temyiz isteminin reddi gerektiği savunulmaktadır.
 

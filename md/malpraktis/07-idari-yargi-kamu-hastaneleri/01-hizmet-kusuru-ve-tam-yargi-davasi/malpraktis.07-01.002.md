@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2022/5858 E., 2025/7164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222721300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyada var olan bilgi ve belgeler ile Adli Tıp Kurumu 7.
 
 …
@@ -36,6 +38,8 @@ evrakın bulunmadığının bildirildiği, doğuma ait tıbbi kayıtlar dosya i�
 
 ## Danıştay 10. D. 2023/2291 E., 2025/7163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221086200)
+
 Hükme esas alınan raporda, hastaya yapılan cerrahi müdahalenin gerekli ve yeterli olduğu, ortaya çıkan nörolojik etkilenmenin öngörülebilen fakat alınan tedbirlere rağmen önlenemeyen bir komplikasyon olduğu yönünde değerlendirmede bulunulmuş ise de; davacılar tarafından temyiz aşamasında sunulan ek beyan dilekçesinde belirtildiği üzere hastanın tedavisinde görev alan hekimler hakkında soruşturma açılması üzerine Dicle Üniversitesi Rektörlüğünün ... tarih ve ... sayılı yazısı ekinde gönderilen soruşturma dosyası ile Kurul kararına karşı itiraz edilmesi sonrasında Danıştay Birinci Dairesinin 24/12/2019 tarih ve E:2019/1899, K:2019/2007 sayılı kararıyla ;
 "Dicle Üniversitesi ve Gazi Üniversitesi dışında başka bir üniversitede görevli ve bu üniversite rektörlüğünce belirlenecek Beyin ve Sinir Cerrahisi uzmanı en az üç öğretim üyesinden oluşturulacak bilirkişi heyetinden, hastanın güncel sağlık durumu dikkate alınarak 18/10/2017 tarihli ameliyatında, ameliyattan sonra takip ve tedavisinde, ikinci kez yapılan ameliyatta dikkatsizlik veya acemilik gösterilip gösterilmediği, tıbbi kusur, uygulama veya hekim hatası veyahut eksiklik bulunup bulunmadığı, ilk ameliyat kararının tıbbi gereklere uygun olup olmadığı, hasta için zorunluluk içerip içermediği, hastanın durumuna uygun daha az riskli başka tedavi seçenekleri bulunup bulunmadığı, hastanın ameliyattan sonra neden iki ayağını kullanamadığı ve %95 oranında özürlü kaldığı, bu durumlara yol açan sebeplerin neler olduğu, ameliyatta geliştiği söylenen komplikasyonun ne suretle meydana geldiği, tıbbi kusur, hekim veya uygulama hatası, dikkatsizlik ya da acemilikten kaynaklanıp kaynaklanmadığı hususlarını kesin olarak aydınlatan bilirkişi raporu alınması, öte yandan, ...
 
@@ -47,6 +51,8 @@ Hükme esas alınan raporda, hastaya yapılan cerrahi müdahalenin gerekli ve ye
 
 ## Danıştay 10. D. 2022/258 E., 2025/6642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222776900)
+
 DAVACININ_İDDİALARI : Davacı tarafından;
 “sorumluluğunda” ibarelerine yönelik olarak, hekimlerin yetki ve sorumluluğunda bulunan kimi uygulamaların hekim olmayan sağlık çalışanlarınca gerçekleştirilmesine yönelik düzenlemeye gidildiği, dayanak Kanun’a aykırı bu düzenleme ile hekimin eşlik etmediği ve gözetimi altında yapılmayan tıbbi müdahalelerden sorumlu tutulmasının hukuka aykırı olduğu, kişinin vücut bütünlüğüne tıbbi müdahale yetkisinin münhasıran hekimlere ait olduğu, 1219 sayılı Kanun’un 3. maddesinde sadece acil durumlara yönelik olarak hekimlerin haricindeki bazı meslek mensuplarına müdahale etme yetkisi verildiği, Kanun’da acil tıp teknisyeni tanımının yer almadığı, dayanak ek 13. maddede tabip dışındaki sağlık meslek mensuplarının hastalıklarla ilgili doğrudan teşhiste bulunarak tedavi planlayamayacaklarının düzenlendiği, Yataklı Tedavi Kurumları İşletme Yönetmeliği ile Ambulanslar ve Acil Sağlık Araçları ile Ambulans Hizmetleri Yönetmeliğinin ilgili hükümlerinde tabipler ile diğer sağlık meslek mensuplarının yetki ve sorumlulukları arasındaki farkların gösterildiği, bu kapsamda tıbbi tanı ve tedavi yetkisinin sadece hekimlere ait olduğu, diğer sağlık çalışanlarının tıbbi müdahale ve uygulamalarının tabibin
 kararının uygulanmasına yönelik olduğu, her bir sağlık çalışanının eğitimini aldığı, uygulama yetkisi olan işlemlerden ayrıca sorumlu tutulması gerektiği, Yönetmelik'te hekimin eşliği ve gözetimi esas alınarak yapılan düzenlemelerin çerçevesi belirlenmeksizin “sorumluluğu” ibaresiyle değiştirildiği, bu durumun hasta haklarını da ihlal edeceği;
@@ -57,6 +63,8 @@ kararının uygulanmasına yönelik olduğu, her bir sağlık çalışanının e
 Açıklanan nedenle, Ek-2’nin “Gerontolog” bölümünün (a) bendinde yer alan “geriatrik hizmeti planlar” ibaresinin iptali istemine yönelik olarak davanın reddine karar verilmesi gerektiği oyuyla aksi yöndeki Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2022/7342 E., 2025/6100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212764900)
 
 Davalı idarenin cevap dilekçesinde; Tebliğin acil servis ve acil servis hizmetleri tanımlarında eksiklik ya da çelişki olmadığı, Dünya Sağlık Örgütü Uluslararası Acil Tıp Federasyonu (IFEM) ile Alabama, Kaliforniya, Florida, Kansas, Nebraska, New York ve Kuzey Karolina Sözleşmeleri, Gürcistan, Montana, Oklahama ve Batı Virjinya Anlaşmalarında yer alan Acil Servis tanımlarında "yatarak ve ayakta tedavi" ibaresinin mevcut olduğu, benzer yönde düzenleme yapıldığı savunulmaktadır.
 
@@ -74,12 +82,16 @@ Bu nedenlerle, 13/09/2022 tarih ve 31952 sayılı Resmî Gazete'de yayımlanan Y
 
 ## Danıştay 12. D. 2022/3683 E., 2025/6046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218813700)
+
 DAVANIN KONUSU : Ankara ... Hastanesinde doçent doktor kadrosunda kalp damar cerrahisi uzmanı ve eğitim sorumlusu olarak görev yapmakta iken kamu görevinden çıkarılan ve Olağanüstü Hal İşlemleri İnceleme Komisyonu kararı ile göreve iade edilen davacının, görevinden uzak kaldığı döneme ilişkin döner sermaye ek ödemesi yapılması talebiyle yaptığı başvurunun reddine ilişkin işlemin dayanağı olarak gösterilen, 03/02/2022 tarih ve 31739 sayılı Resmi Gazete’de yayımlanan Sağlık Bakanlığı Birinci Basamak Sağlık Kuruluşları Ek Ödeme Yönetmeliği’nin 5. maddesinin birinci fıkrasının (a) bendinde yer alan, “Ek ödeme, personele il sağlık müdürlükleri ve birimlerine fiilen katkı sağladığı sürece verilebilir…" ibaresinin iptali istenilmektedir.
 
 DAVACININ İDDİALARI :Döner sermaye ödenmesi taleplerinin, Ankara Şehir Hastanesi Başhekimliğinin ... tarihli yazısı ile, "Döner Sermaye (performansa dayalı), ek ödeme Sağlık Bakanlığı ek ödeme yönetmeliğinin ikinci bölüm sağlık tesislerinde ek ödeme hesaplama usul ve esaslarının 5. maddesinin (1) "sağlık tesislerinde fiilen katkı sağladığı sürece verilir." hükmü açıktır." denilerek reddedildiği, bu yönetmelik maddesi sebebiyle döner sermaye hakkından mahrum bırakıldığı, mülkiyet hakkı ve menfaatinin zedelendiği, 7075 sayılı Kanun’un 10. maddesinde, bu kapsamda göreve başlayanlara, kamu görevinden çıkarılma tarihlerini takip eden aybaşından göreve başladıkları tarihe kadar geçen süreye tekabül eden mali ve sosyal haklarının ödeneceğine ilişkin hükmü uyarınca ve Anayasa'nın 17., 35., 40. ve 125. maddeleri doğrultusunda haksız yere ihraç edilmesi sonucunda çalışamadığı dönemlere ilişkin olarak uğradığı döner sermaye/performansa dayalı döner sermaye alacaklarının, çalışmış sayılacağı aylara ilişkin olarak ödenmesi gereken tarihlerden itibaren ayrı ayrı işleyecek yasal faiziyle ödenmesi gerektiği, bu alacakların ödenmemesine idarece gerekçe gösterilen, Sağlık Bakanlığı Birinci Basamak
 Sağlık Kuruluşları Ek Ödeme Yönetmeliği'nin 5. maddesinin birinci fıkrasının (a) bendinde yer alan; "Ek ödeme, personele il sağlık müdürlükleri ve birimlerine fiilen katkı sağladığı sürece verilebilir" kuralının, yukarıda anılan düzenlemelere açıkça aykırı olduğu, 7075 sayılı Kanun 10. maddesi uyarınca ödenmesi gereken bazı haklarının hiç ödenmediği, bazı bedellerin eksik ödendiği, faizlerin eksik yatırıldığı, dolayısıyla Anayasa’nın 35. maddesi uyarınca mülkiyet hakkının ihlal edildiği, Yönetmeliğin "sağlık tesislerinde fiilen katkı sağladığı sürece verilir." hükmüne dayanılarak, ihraç edildiği için görev yapamadığı Eylül 2016 - Aralık 2021 tarihleri arasında (sabit) döner sermaye ve performansa dayalı döner sermaye paylarının ödenmediği, oysa ki idarenin haksız eylemi sonucu ihraç olduğundan çalışamadığı ve sağlık tesisine elinde olmayan sebeplerle fiilen katkı sağlayamadığı, bu sebeplerle döner sermayesinin ödenmemesinin hukuka aykırı olduğu, ret işlemine gerekçe gösterilen Yönetmelik maddesinin iptali gerektiği ileri sürülmektedir.
 
 ## Danıştay 12. D. 2024/1522 E., 2025/5751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222997500)
 
 DAVACININ İDDİALARI : 5502 sayılı Kanun’un 28. maddesi kapsamında eczacı olarak görev yaptığını, devlet memuru olduğu için 1 yılda 30 gün izin hakkı olduğu halde, ''...yılda toplam 12 günü geçemeyen izin süreleri, yılda 7 günü geçmeyen kısa süreli hastalık rapor süreleri, hakem hastane tarafından onaylanan heyet rapor süreleri, yılda en fazla iki defa görevlendirme suretiyle kendi alanı ile ilgili yurt içi kongre, konferans, seminer ve sempozyum gibi etkinliklere katılan personelin bir yılda toplam 10 günü geçmeyen süreleri, görevi sırasında veya görevinden dolayı sağlık bakanlığınca ilan edilmiş bulaşıcı ve salgın hastalığa yakalanan, kazaya, yaralanmaya veya saldırıya uğrayanların bu durumlarını sağlık raporuyla belgelendirmesi halinde kullandıkları hastalık izin süreleri, çalışılmış gün olarak kabul edilir ve hiçbir şekilde ek ödeme kesintisi yapılmaz..'' düzenlemesi ile izin ve rapor hakkının eşitlik ilkesine aykırı olarak ve kamu düzenine ilişkin olmaksızın kısıtlanması anlamına geleceği;
 5502 sayılı Kanun’un 28. maddesinde ek ödeme yapılması için belirlenen kriterler arasında fiilen görev yapılan sürelerle orantılı olarak ödeme yapılacağına ilişkin bir kritere yer verilmemesi ve 657 sayılı Kanun’un hastalık izinlerini düzenleyen 105. maddesinde yer alan, izinler ve hastalıklar sırasında çalışanların özlük haklarına dokunulamayacağı yolundaki hükme rağmen yılda 12 günü geçen izin sürelerinde ek ödemenin yapılmayacağı yönündeki 6. maddesinin birinci fıkrasının (c) bendinde yer alan düzenlemenin hukuka uygun olmadığı gibi eşitlik ve kamu düzeni ilkelerine de aykırı olduğundan iptalinin gerektiği; uzman tabip ve tabip ile uzman diş hekimi ve diş hekimi aynı statüde olduğu ve aynı işi yaptığı halde ek ödeme oranlarının onlardan düşük olduğu, ek ödemelerinin öncelikle uzman tabip ve uzman diş tabipleri ile aynı oranda %1.010 olması ya da en azından tabip ve diş tabipleri ile aynı oranda %855 olarak uygulanması gerekirken, eczacılar için diğer sağlık hizmetleri ve yardımcı sağlık hizmetleri sınıfları oranında ek ödeme oranı belirlendiği ve bu farklılığın haklı bir gerekçesinin de olmadığı, 5502 sayılı Kanun imkan vermesine rağmen, eczacılar için bir iyileştirme
@@ -90,6 +102,8 @@ yapılmadığı, Sosyal Güvenlik Kurumu poliklinik hizmeti veya eczane eczacıl
 Açıklanan nedenlerle, Sosyal Güvenlik Kurumu Personeline Yapılacak Ek Ödemenin Usul ve Esasları'nın 6. maddesinin birinci fıkrasının dava konusu (b) bendinin iptaline karar verilmesi gerektiği görüşüyle …
 
 ## Danıştay 10. D. 2022/5853 E., 2025/5632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211838800)
 
 İlk Derece Mahkemesi kararının özeti:...İdare Mahkemesinin... tarih ve E:...
 
@@ -104,6 +118,8 @@ Bu durumda, Mahkemece Adli Tıp Kurumundan alınacak rapor sonucunda idarenin da
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin...tarih ve E:... K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/1583 E., 2025/5546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217981900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden, davacıya dava konusu olayla ilgili olarak uygulanan tedavi işlemlerinde idarenin hizmet kusurunun bulunduğuna yönelik bir tespit bulunmadığı, başka bir deyişle kusur ile zarar arasında illiyet bağı bulunmadığından meydana geldiği ileri sürülen zarardan idarenin sorumlu tutulmasına hukuken olanak bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -120,6 +136,8 @@ tahkikatla aydınlatılması gerektiği " yönünde görüş bildirildiği ve an
 
 ## Danıştay 10. D. 2022/5590 E., 2025/5545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211688600)
+
 Mahkemece anılan raporun hükme esas alınabilecek nitelikte olduğu ve davalı idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiş ve temyize konu Bölge İdare Mahkemesi kararı ile de davacıların istinaf başvurularının reddine karar verilmiştir.
 
 …
@@ -131,6 +149,8 @@ Gebenin 25/07/2017 tarihinde başvurduğu Gazi Yaşargil Eğitim ve Araştırma 
 2\. ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/6315 E., 2025/5544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212520300)
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi... İdari Dava Dairesince; "idarenin hizmet kusuru ve maddi tazminat yönünden, Adli Tıp Kurumu raporunda (abdominal BT) çekilmemiş olmasının eksiklik olduğu belirtilmiş ise de; davacıya "rectum malign neoplazmı tanısı (bağırsak kanseri)" konulduğu ve sonrasında total kolektomi (tüm kolonun çıkarılması) yapıldığı dikkate alındığında, bu eksikliğin kanser teşhisi konulmasında ne kadarlık bir gecikmeye, tedavi sürecinde bir değişikliğe sebep olup olmadığı, bu tetkik yapılmış olsaydı kanserin önlenebileceği veya total kolektomiye gerek kalmayabileceği gibi hususlar incelenmeden maddi tazminata hükmedilmesini gerektirecek şekilde idarenin ağır hizmet kusurunun varlığından söz edilemeyeceği, kaldı ki;
 Mahkemece bu konuda hiç bir değerlendirme yapılmaksızın, idarenin olayda hizmet kusuru bulunup bulunmadığı tartışılmadan, doğrudan maddi tazminatın miktarına ilişkin (aktüerya) bilirkişi raporu özetlenerek maddi tazminatın kısmen kabulüne karar verildiğinin görüldüğü, davacının Uludağ Üniversitesine başvurusu üzerine yapılan tetkiklerde eksiklik bulunmakta ise de; davacı ...'in 07/10/2014 tarihinde ishal şikayeti ile başvurduğu Uludağ Üniversitesite Tıp Fakültesinde tedavi gördükten sonra aradan sadece dokuz (9) gün geçtikten sonra özel hastanede kanser teşhisi konulduğu dikkate alındığında, bu kadarlık az bir gecikmenin rektum kanseri gibi progresif bir hastalığın tedavi ve prognozunda olumsuz bir etkisi bulunmadığı, olayda idarenin ağır hizmet kusuru olmadığı, bu nedenle maddi tazminata hükmedilmesi şartlarının mevcut olmadığı sonucuna varılarak, ilk derece mahkemesi kararının maddi tazminatın kısmen kabulüne ilişkin (404.503,22 TL'lik) kısmında hukuki isabet görülmediği, manevi tazminat yönünden; olayda, mevcut tabloyu açıklamak için görüntüleme (abdominal BT) çekilmemiş olması, mevcut şikayetlerine yönelik tetkik tedavi ve takipleri esnasında yapılan genel cerrahi
@@ -146,6 +166,8 @@ sonucunda 48 yaşından itibaren ömür boyu kolostomi torbası ile yaşamak zor
 2\. ... Bölge İdare Mahkemesi...İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/7346 E., 2025/5538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213133300)
 
 Tebliğ'in 7. maddesinin 2. fıkrasının (j), (k) ve (l) bentleri yönünden, Tebliğin Ek-1 kısmında “psikodestek odası”nın tanımlandığı, bu odanın hastalar için kullanılan bir tetkik, tedavi odası olmadığı, hasta yakınları için bir teskin odası olduğu, Tebliğ'e göre hiçbir hastane acil servisinde psikodestek odası zorunluluğunun bulunmadığı, ihtiyaç halinde hastanelere bir opsiyon sunulduğu ve yine manevi destek personelinin de zorunlu olmamakla birlikte "manevi destek personeli dahil ilgili diğer personel arasından görevlendirme yapılabilir” ibaresine yer verildiği, Tebliğ’de “acil psikiyatri odası”nın tanımlandığı, acil psikiyatri odalarının, acil servislerde halen kullanılan ve eksitasyon, psikomotor ajitesyonlarla acil servise gelen ya da getirilen ve acil servis sarı alan, kırmızı alan veya gözlem odalarında takip edilmekte olan bu hastaların yine acil servislerde görev yapan hekimler tarafından farklı bir odada yani acil psikiyatri odasında diğer hastaları ajite etmeyecek, acil serviste karışıklığa neden olmayacak şekilde daha izole, hastaya ve sağlık çalışanlarına daha fazla konfor ve daha rahat tedavi imkanı sağlayacak odalar olduğu, Tebliğ Ek-l'de “tutuklu muayene odası”nın
 tanımlandığı ve ilk kez tanımlanmış bir alan olmadığı, yine davaya konu Tebliğ'de bu alanın da zorunlu alan olarak ifade edilmediği, tercihli alan olarak sunulduğu, özellikle yeni kurulmuş ve kurulacak olan şehir hastaneleri ile eğitim ve araştırma hastanelerinde acil servislere oldukça büyük fiziki alanların sağlandığı, tutuklu hastaların bu büyük merkezlerde muayenelerinin sağlanması amacıyla acil servis içerisinde veya komşuluğunda kurulabileceğinin ifade edildiği, hükümlü ve tutukluların muayenelerinin, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun, Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Tüzük, 30/04/2009 tarihli Sağlık Bakanlığı ile Adalet Bakanlığı arasında imzalanan Ceza İnfaz Kurumlarındaki Sağlık Hizmetlerinin Düzenlenmesi Hakkında Protokol ve 26/01/2017 tarihli Ceza İnfaz Kurumlarının Yönetim, Dış Koruma, Hükümlü ve Tutukluların Sevk ve Nakilleri İle Sağlık Hizmetlerinin Yürütülmesi Hakkında Protokol uyarınca yapıldığı, bu itibarla dava konusu düzenlemelerde hukuka ve üst hukuk normlarına aykırı bir yön bulunmadığı;

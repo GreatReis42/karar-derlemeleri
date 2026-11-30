@@ -60,7 +60,7 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 Dava, yüklenicinin temliki işlemine dayalı tapu iptali ve tescil istemine ilişkindir.
 
-Davalı, arsa sahibi Nemciye Aşan dava konusu bağımsız bölümün kendisine bırakıldığını, davanın reddini savunmuş, diğer davalı savunmada bulunmamıştır.
+Davalı, arsa sahibi ... dava konusu bağımsız bölümün kendisine bırakıldığını, davanın reddini savunmuş, diğer davalı savunmada bulunmamıştır.
 
 Mahkemece, arsa sahibi aleyhine açılan davanın husumet yönünden reddine karar verilmiştir. Davalı yüklenici Demo İnş.
 
@@ -201,7 +201,7 @@ SONUÇ: Yukarıda 1. bentte açıklanan sebeplerle taraf vekillerinin temyiz iti
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766288900)
 
-Yanlar arasında yapılan ve ...5. Noterliği’nce doğrudan düzenlenen 07.12.2005 tarih ve 14128 yevmiye numaralı Arsa Payı Karşılığı İnşaat Sözleşmesi’nin konusu olan 4446 ada ve 4 numaralı parseldeki yapının daire niteliğindeki 1 numaralı bağımsız bölümü 20.07.2007 tarihinde dava dışı ...a kayden satılarak temlik olunduğu ve onun tarafından da yine 18.03.2008 tarihinde dava dışı Ayşe Atılmış’a kayden satıldığı; 4443 ada ve 5 numaralı parsele yapılan yapıdaki 3 numaralı bağımsız bölümün ise, 07.08.2007 tarihinde dava dışı ...e, onun tarafından da 26.12.2007 tarihinde dava dışı ...a satılarak kayden temlik olunduğu, tapu kayıtlarıyla, tedavül kayıtlarının kapsamlarından anlaşılmaktadır. Dava, 18.09.2007 tarihinde açılmış olduğuna göre; az yukarıda belirtilen bağımsız bölümlerin temliki, dava tarihinden önce gerçekleşmiştir. Sözü edilen bağımsız bölümlerin dava dışı alıcılarına satılmasını davacı yüklenicinin arsa sahipleri davalılardan istediği, bu sebeple temliklerin gerçekleşmiş olduğu çekişmesizdir. O halde, belirtilen bağımsız bölümler hakkındaki davanın reddine karar verilmesi gerekirken;
+Yanlar arasında yapılan ve ...5. Noterliği’nce doğrudan düzenlenen 07.12.2005 tarih ve 14128 yevmiye numaralı Arsa Payı Karşılığı İnşaat Sözleşmesi’nin konusu olan 4446 ada ve 4 numaralı parseldeki yapının daire niteliğindeki 1 numaralı bağımsız bölümü 20.07.2007 tarihinde dava dışı ...a kayden satılarak temlik olunduğu ve onun tarafından da yine 18.03.2008 tarihinde dava dışı ...’a kayden satıldığı; 4443 ada ve 5 numaralı parsele yapılan yapıdaki 3 numaralı bağımsız bölümün ise, 07.08.2007 tarihinde dava dışı ...e, onun tarafından da 26.12.2007 tarihinde dava dışı ...a satılarak kayden temlik olunduğu, tapu kayıtlarıyla, tedavül kayıtlarının kapsamlarından anlaşılmaktadır. Dava, 18.09.2007 tarihinde açılmış olduğuna göre; az yukarıda belirtilen bağımsız bölümlerin temliki, dava tarihinden önce gerçekleşmiştir. Sözü edilen bağımsız bölümlerin dava dışı alıcılarına satılmasını davacı yüklenicinin arsa sahipleri davalılardan istediği, bu sebeple temliklerin gerçekleşmiş olduğu çekişmesizdir. O halde, belirtilen bağımsız bölümler hakkındaki davanın reddine karar verilmesi gerekirken;
 
 …
 

@@ -193,7 +193,7 @@ Hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.madd
 
 Davacı, kayden paydaş olduğu 2608 parsel sayılı taşınmazda bulunan mesken ve ahırı davalıların işgal ettiklerini, valiliğe yaptığı müracaatın da süre yönünden reddedildiğini ileri sürerek, el atmanın önlenmesi, taşınmazın tahliyesi ve 3.000.00-TL ecrimisilin davalılardan tahsilini istemiştir.
 
-Davalılar, dava konusu yerde bulunan ev ve ahırın miras bırakanları Ramazan Penbe'ye ait olduğunu bildirip davanın reddini savunmuşlardır.
+Davalılar, dava konusu yerde bulunan ev ve ahırın miras bırakanları ...'ye ait olduğunu bildirip davanın reddini savunmuşlardır.
 
 Mahkemece, davalıların taşınmazı haklı ve geçerli bir neden olmaksızın kullandıkları gerekçesiyle davanın kısmen kabulüne, dahili davalı yönünden ise karar verilmesine yer olmadığına karar verilmiştir.
 

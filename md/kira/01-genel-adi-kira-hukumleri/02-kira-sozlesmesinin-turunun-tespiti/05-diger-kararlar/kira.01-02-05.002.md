@@ -186,7 +186,7 @@ Davalı tarafından kiralanan da yapılan prefabrik binanın 33, 22 m2 olduğu, 
 
 Olayımıza gelince; Taraflar arasındaki 07/06/2007 başlangıç tarihli ve beş yıl süreli kira sözleşmesinin Borçlar Kanununun adi kiraya (Türk Borçlar Kanunu genel hükümler) ilişkin hükümlerine tabi olduğu konusunda bir uyuşmazlık bulunmamaktadır. Kira sözleşmesinde kiralayanlar iki kişi olup yukarıda açıklandığı gibi kiralayanlar arasında zorunlu dava
 
-arkadaşlığı bulunmaktadır. Kiralayanlardan ... feshi ihbar nedeniyle tahliye istediğine göre fesh edici özelliği bulunan ihbarın sonuç doğurabilmesi için her iki kiralayan tarafından birlikte keşide edilmesi gerekir. Kiralayanlardan biri tek başına fesih iradesinde bulunamaz. Feshi ihbarda kiralayanlardan dava dışı Ali Karabayır'ın fesih iradesi bulunmadığından, feshi ihbardaki noksanlık da dava sırasında giderilemiyeceğinden bu husus üzerinde durulmaması usul ve yasaya aykırı olduğundan hükmün bozulması gerekmiştir.
+arkadaşlığı bulunmaktadır. Kiralayanlardan ... feshi ihbar nedeniyle tahliye istediğine göre fesh edici özelliği bulunan ihbarın sonuç doğurabilmesi için her iki kiralayan tarafından birlikte keşide edilmesi gerekir. Kiralayanlardan biri tek başına fesih iradesinde bulunamaz. Feshi ihbarda kiralayanlardan dava dışı ...'ın fesih iradesi bulunmadığından, feshi ihbardaki noksanlık da dava sırasında giderilemiyeceğinden bu husus üzerinde durulmaması usul ve yasaya aykırı olduğundan hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2013/3920 K.
 

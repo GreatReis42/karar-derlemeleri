@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181827800)
+
 Davacı; dava dışı sigortalı ... Seyahat ve Turizm Hizmetleri Ltd.
 
 …
@@ -42,6 +44,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## Ankara BAM 27. HD 2025/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172324300)
+
 Asliye Ticaret Mahkemesinin 2021/232 esas sayılı dava dosyası ile ilgili olarak mahkemece yapılan inceleme, alınan bilirkişi raporları, taraf defter kayıtları içeriği, hakediş raporları, ihale kapsamında düzenlenen sözleşme ve hakediş ve dayanak belgeler ve tüm dosya kapsamına göre, işbu dava taraflar arasında düzenlenen sözleşmeye konu 15 ve 16. hakediş bedellerine ilişkin Ankara 10. İcra Müdürlüğünün 2021/2312 sayılı takip dosyasına konu alacağa itirazın iptali isteğine ilişkin olduğu, asıl davada dava dilekçesinde 13 ve 14 nolu hakedişler dışında 15 ve 16 nolu hakedişlerin de dava konusu edildiği belirtilerek dava açıldığı, dava dilekçesinde fazlaya ilişkin hakların saklı tutulmadığı, davanın, eser sözleşmesine konu alacak isteğine ilişkin olup belirsiz alacak davası niteliğinde olmadığı, esasen dava dilekçesinde belirsiz alacak davası veya kısmi dava olarak da belirtilmeyip tam davanın açıldığı, HMK'nın 109.maddesi kısmi dava başlıklı olup, 1.fıkra; "Talep konusunun niteliği itibariyle bölünebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir." 3.fıkra;
 "Dava açılırken talep konusunun kalan kısmından açıkça feragat edilmiş olması dışında, kısmi dava açılması, talep konusunun geri kalan kısmından feragat edildiği anlamına gelmez." hükmüne haiz olduğu, asıl davanın içeriği itibariyle belirsiz alacak davası olmayıp, kısmi dava olarak açılabilecek davalardan olduğu, ancak dava açılırken kısmi dava olarak açılmadığı, fazlaya ilişkin hakların saklı tutulmadığı bu haliyle asıl davada HMK'nın 109.madde hükmü uygulanamayacağı, kısmi dava açılması halinde talep konusunun geri kalan kısmından feragat edildiği anlamına gelmeyeceği, oysa dava dilekçesi içeriği itibariyle bu durumun olmadığı, yargılama sırasında 24/03/2021 tarihli dilekçe ile asıl davadaki talebin 13 ve 14. hakediş dönemine ait alacak olduğu belirtilmiş ise de, karşı tarafın kabulü, muvafakati olmaksızın yapılamayacağı, asıl davanın açıldığı tarihte 15 ve 16 nolu hakedişlerin düzenlendiği, birleşen Ankara Asliye 13.
 
@@ -50,6 +54,8 @@ Asliye Ticaret Mahkemesinin 2021/232 esas sayılı dava dosyası ile ilgili olar
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161296600)
 
 Kaldırma kararından sonra alınan bilirkişi raporunda, davacı yanın ticari defterlerinde, 2016 sonu itibariyle davalı şirketten alacak bakiyesinin 1.447.224,77-TL olduğu, davalı yanın ticari defterlerinde ise, 30/09/2016 tarihli senet kapanış kaydı, senet iadeleri nedeni ile Borç/Alacak bakiyelerinin-0,00 (sıfır)olduğu, oysa; davacı tarafından düzenlenen, toplam 2.646.596,87-TL'lik faturanın, davalı şirket tarafından kabul edilerek kayıtlara geçirildiği, bu faturalar sonrası, davacı şirket alacaklı hale gelmesi gerektiği, bu kayıtların toplamının, 1.925.347,77 TL olduğu dikkate alındığında, davalı şirket muhasebesinin, kabul edilen davacı faturaların davacı lehine oluşturduğu alacak bakiyesini ortadan kaldırmak amacı ile borçlandırma kaydı yaptığı, özellikle ve ilk olarak 31/08/2016 tarihli “hesap düzletme” açıklamalı 255.089,00 TL'lik kaydın dayanağının olmadığı, devamında ise, "senet kapanış kaydı ve senet iadesi" açıklamalı 269.403,69 TL, 1.218.689,72 TL, 82.165,36 TL tutarlı kayıtlara dayanak senetlerin olmadığı dikkate alındığında, bu kaydın usulüne uygun kayıt olmadığı, davacı tarafından, dava dosyasında yer verilen irsaliyeler içeriği 2.648.770,29 TL tutarında ticari emtianın
 iade faturası ile iadeye konu edildiği, teminata konu stokların iadesi ile teminat sentlerinin dayanaksız kaldığı, bu senetlerin aynı ticari emtialara bağlı olarak borç senedi şeklinde düzenlenmiş olması halinde dahi, iade faturaları ile uyumlu irsaliye içeriği ticari emtiaların iade edildiği dikkate alındığında söz konusu sentlerin iade edilerek davacının borcundan düşülmesi ya da alacağı olarak kaydedilmesi gerektiği, davalının, bu kayıtları öncesi 31/08/2016 itibariyle davacıdan 979.133,28 TL alacaklı olduğu ve esasen bu tutarın davacı şirketin üç(3) adet faturadan kaynaklı alacağından mahsup edilmesi gerekmekte olup, bu mahsup sonrası (2.646.596,87 - 979.133,28) 1.667.463,59 TL davacı şirketin alacaklı olduğu rapor edilmiştir. Faturaya sekiz günlük süre içinde itiraz edilmemişse, TTK. m 21/2'ye göre, itiraz etmeyen kimse, fatura içeriğini kabul etmiş sayılır.
@@ -63,6 +69,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Asıl dava davacısı
 
 ## İstanbul BAM 12. HD 2025/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145672000)
+
 GEREKÇE: Dava ;cari hesap alacağının tahsili istemine ilişkin alacak davasıdır. İİK'nın 67.maddesi uyarınca ;Alacaklı bir yıl içinde itirazın iptali davası açmazsa, yaptığı ilâmsız takip düşer, alacağı zamanaşımına uğramadığı sürece, genel mahkemelerde bir alacak davası açabilir. Ancak, alacaklının açacağı bu alacak davası sonucunda alacağı ilâm ile düşmüş olan icra takibine devam edilmesini isteyemez; ancak bu ilâma dayanarak ayrıca ilâmlı icra takip yapabilir.İtirazın iptali davası bir yıl içinde açılmakla, takip durmaya devam eder. Bu durumda, davayı kazanan alacaklı, “mahkemeden” alacağı ilâm ile, itiraz üzerine durmuş olan ilâmsız takibe devam edilmesini isteme, haciz isteme olanağı elde eder.(İİKnın 78/II maddesi ) Alacakla ilgili olarak daha önce icra takibi yapılması davanın alacak davası şeklinde açılmasına engel teşkil etmemektedir. İcra takibi yapan alacaklı, itirazın iptalini isteyebileceği gibi itirazın iptalini istemeden doğrudan alacağın tahsili için alacak davası açabilir.İtirazın iptali davası açılması halinde dahi ıslah yoluyla davasını alacak davasına dönüştürebilir.Dava dilekçesinde davacı talebi;
 “Davalı şirket tarafından davacı şirkete ödenmeyen 16.361,23 USD tutarındaki cari hesap alacağının, dava tarihinden itibaren TCMB tarafından ticari işlemlerde mevduat hesaplarına uygulanan en yüksek faiz oranıyla birlikte davalıdan tahsiliyle davacıya ödenmesine ” ilişkindir. Açılan alacak davasının, 1 yıllık hak düşürücü süreye tabi olmadığı düşünülmeden davanın hak düşürücü süre nedeniyle reddine karar verilmesi doğru olmamıştır. Dava açılmadan evvel davacı alacaklı tarafından aynı miktarda alacak için İstanbul ... İcra Dairesi ... Esas sayılı dosyası ile icra takibi başlatıldığı takibe itiraz edildiği tarafların itirazı nedeniyle tarafların anlaşamadıklarına ilişkin 14.11.2022 tarihinde anlaşmama tutanağı düzenlendiği,dava açılmadan evvel10.10.2024 başvuru, 18.10.2024 tarihli anlaşamama tutanağı ile ikinci kez anlaşamama tutanağı düzenlendiği anlaşılmaktadır.Arabuluculuk başvurusunda alacağın tahsili ve itirazın iptali istemi bulunmakta ise de ; davacının dava dilekçesindeki talebi alacağın tahsili istemine ilişkindir.
 Açıklanan nedenlerle; ilamsız icra takibine itiraz üzerine alacaklının dilerse itirazın iptali, dilerse alacak davası açabileceği, uyuşmazlığın konusunun değiştiği kabul edilemeyeceği gözetilerek davacı vekilinin istinaf başvurusunun kabulü ile kararın kaldırılmasına, dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -70,6 +78,8 @@ Açıklanan nedenlerle; ilamsız icra takibine itiraz üzerine alacaklının dil
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 12. Asliye Ticaret Mahkemesi'nin 26/03/2025 Tarih 2024/654 Esas 2025/228 Karar sayılı kararın HMK'nun 353(1)a-4-6 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Yatırılan 615 …
 
 ## İzmir BAM 17. HD 2025/815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145244000)
 
 İtirazın iptali davası, genel hükümlere göre harca tabidir. Alacaklının takip talebinde bulunurken yatırmış olduğu binde beş peşin harç kendisine geri verilir, veya alacaklı isterse itirazın iptali davası harcına mahsup edilir. (Harçlar Kanunu m.28/a, 29/1-III). Yargıtay Hukuk Genel Kurulunun 2005/19+-528 E., 2005/568 K. sayılı ilamı.
 
@@ -80,6 +90,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 B-Karşıyaka Asliye Asliye Ticaret Mahkemesinin 19/02/2025 tarih, 2024/810 Esas ve 2025/103 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132553800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı taraf, dava dilekçesinde dava dışı Almanya'da mukim ... şirketine yatırımcı olarak para yatırdığını, davalının şirket hesaplarını kendisine aktararak dolandırıcılık yaptığını, şirketin Almanya'da iflasına karar verildiğini, müvekkilinin alacağını tahsil edemediğini, bu nedenle müvekkilinin alacağını davalıdan tahsil etmek amacıyla icra takibi başlattığını, davalının takibe haksız olarak itiraz ettiğini beyan ederek itirazın iptaline, takibin devamına karar verilmesini talep etmiş, davalı taraf gerek icra dosyasında gerekse cevap dilekçesinde adresinin Almanya'da olduğunu beyan ederek yetki itirazında bulunmuştur.
 
@@ -108,6 +120,8 @@ Mahkemenin davanın reddi ya da kabulü yönünde verdiği karar, maddi anlamda 
 
 ## Tekirdağ BAM 4. HD 2025/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123777200)
+
 Davacı, davalı şirket ile, davalı şirkete ait fabrika personelinin taşınması konusunda anlaşma bulunduğunu, ancak davacının bu sözleşmeyi ...... tarihinde hiçbir geçerli neden olmaksızın tek taraflı olarak feshettiğini, davacının ihbarsız, ani ve haksız feshi nedeniyle uğradığı zarara karşılık 200.000 TL alacağın tahsili için .... 4. İcra Müdürlüğünün ......
 
 …
@@ -119,6 +133,8 @@ Mahkemece 11/09/2024 tarihli celsede davacı yani itirazın iptali davası konus
 Her ne kadar itirazın iptali davası, icra takibine sıkı sıkıya bağlı; itiraz üzerine duran icra takibinin devam edebilmesini sağlayan ve takip hukuku içinde olmakla birlikte maddi hukuk ilişkisinin de incelenerek uyuşmazlığı kesin hükümle sonuçlandıran bir dava olmakla birlikte, bir miktar alacağın ödenmesi konusunda uzlaşma sağlanması amacı ile icra takibinden evvel yapılan arabuculuk başvurusu ile, -takip borçlusunun, takip alacaklısı tarafından hakkında yapılan icra takibine itirazında haklı olup olmadığının belirlenmesi ile çözüme kavuşması lazım gelen ve icra takibinin devamını sağlamayı hedefleyen; takip alacaklısı davacının talebi hâlinde ve koşulları oluştuğu taktirde takip borçlusu davalının İİK 67/2. Maddesi uyarınca icra inkâr tazminatına mahkûm edilmesinin mümkün olduğu, bu yönleriyle alacak davasından ayrılarak, hukuk aleminde kendine özgü bir dava türü olarak tanımlanan- eldeki "itirazın iptali" konulu dava yönünden arabuluculuk dava şartının yerine getirildiği söylenemez.
 
 ## Ankara BAM 27. HD 2025/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118336000)
 
 Davacı vekili: Dava dışı Biga ve Çevresi ve Katı Atık Yönetim Birliği'nce ihalesi yapılan "Biçay Katı Atık Bertaraf ve Düzenli Depolama Tesisi Yapım İşi" ile ilgili davalı şirket ile müvekkili arasında 15/08/2016 tarihli alt yüklenici sözleşmesi imzalandığını, sözleşme kapsamında müvekkilinin işe başlayıp üstlendiği işi sözleşme şartlarına uygun olarak yerine getirdiğini, yapılan iş karşılığında hakedişler için davalıya muhtelif tarih ve bedelli faturalar düzenlenerek teslim edildiğini, davalının ödemeleri eksik yaptığını ve sözleşmede kararlaştırılan zamanlarda ödeme yapmayarak müvekkilinin mağduriyetine neden olduğunu, keşide olunan 04.12.2018 tarihli 41226 yevmiye sayılı ihtarnameden de bir netice alınamadığını, müvekkilinin fatura bakiyelerinden kaynaklanan cari hesap alacağına dayalı olarak davalı hakkında takip başlattığını, dava ve takip konusu 960.661,14 TL tutarındaki alacağı ödemediğini ve davalının borcu olmadığı iddiasıyla takibe itiraz ettiğini, arabuluculuk sürecinin de anlaşamama ile sonuçlandığını belirterek davalının Ankara 5.
 
@@ -132,6 +148,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 27.10.2022 tarih, 2020/112 E-2022/641 K s
 
 ## Tekirdağ BAM 4. HD 2025/193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119618500)
+
 Davalı vekilinin 13.01.2025 tarihli süresinde bulunan istinaf dilekçesinde özetle; cevap dilekçesi, bilirkişi raporuna itirazları, yargılama aşamalarındaki yazılı ve sözlü beyanlarını aynen tekrar ile, İlk Derece Mahkemesi tarafından eksik inceleme ve hatalı değerlendirme ile hükme varıldığını, kök rapora dayanıldığını, ek raporun yok sayıldığını, eksik teslimat, tamamlanmamış kurulum, mükerrer ödeme savunmalarına itibar edilmediğini, ticari deftere kayıtlı faturanın alacağın varlığını ispat için yetersiz olduğunu, teslimatın fatura ile ispatlanamayacağını, teslimin ispatında içtihatlar ve ticari hayatın olağan akışı gereği irsaliye / teslim tutanağı / kurulum raporunun varlığının aranması gerektiğini, emsal mahiyette YHGK'nun 21.02.2019 tarihli 2017/15-490 Esas - 2019/201 Karar sayılı kararında da faturanın deftere kaydedilmesinin, malın teslimi anlamına gelmediğinin, ispat yükünün satıcıda olduğunun belirtildiğini, davacı tarafından satılan emtianın tesliminin ayrıca ispatlanması gerektiğini, .... formlarının tek başına sözleşmesel ilişkiyi ve mal teslimini gösterir delil olamayacağını, bilirkişi raporunda çelişkilerin bulunduğunu, mahkemenin çelişkileri gidermediğini, üçüncü
 kişilerin ödemelerinin göz ardı edildiğini, müvekkili adına ödemede bulunan ....., ...... ve .... gibi üçüncü kişilerin olduğunu, ödemelerin davacı şirketin borçlarına mahsup edilmesi gerektiğini, aksi halde mükerrer ödeme bulunacağını, davacı tanığının taraflı olduğunu, davalı müvekkili tanıklarının beyanlarının dikkate alınmadığını, Whatsapp yazışmalarına itibar edilmesi gerektiğini ancak itibar edilmediğini, tütün işleme makinelerinin eksiksiz ve çalışır durumda teslim etmek, kurulumlarını tamamlamakla yükümlü olan davacının eksik hizmet varlığına rağmen tam hizmet vermiş gibi hükme varıldığını, icra inkar tazminatına hükmedilmemesi gerektiğini beyanla kararın kaldırılması ile davanın reddine ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -142,6 +160,8 @@ kişilerin ödemelerinin göz ardı edildiğini, müvekkili adına ödemede bulu
 
 ## İzmir BAM 17. HD 2025/131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111429900)
+
 MAHKEMECE: "...,Tüm dosya kapsamına göre; Taraf defterlerinin TTK'na göre usulüne uygun tutulduğu ve tasdiklerinin zamanında yapıldığı, yevmiye defteri ve defter-i kebir kayıtlarının karşılıklı birbirini doğruladığı, taraflar arasında cari hesap ilişkisi bulunduğu, 31/12/2018 yılsonu alacak-borç bakiyesinin 44.823,41 TL olduğu, dava konusu 25/04/2018 tarih 39369 seri nolu 920 çift poli ayakkabı tabanı için 11.431,15 TL ve 26/04/2018 tarih 39371 seri nolu 2095 çift poli ayakkabı tabanı için 23.041,53 TL tutarlı faturaların tarafların ticari defterlerinde kayıtlı olduğu, 29/08/2018 tarih 39317 seri nolu 3250 çift ayakkabı tabanı için 35.100 TL tutarlı faturanın tarafların ticari defterlerinde kayıtlı olmadığı, İzmir 22.İcra Müdürlüğü'nün 2019/3798 E sayılı dosyasında davacı şirketin davalı şirketten takibe esas alacağı cari hesap bakiyesinin 44.823,41 TL olduğu tespit edilmekle, davacının alacak davasının kabulü ile 44.823,41 TL'nin alacak davasına çevrilen (ıslah tarihi) tarih itibariyle ticari faizi ile davalıdan alınıp davacıya verilmesine, davanın alacak davasına çevrilmesi nedeniyle davalı tarafın kötü niyet tazminat talebinin reddine karar vermek gerekmiştir," gerekçesi ile;
 "Davacının alacak davasının KABULÜ ile 44.823,41 TL'nin alacak davasına çevrilen (ıslah tarihi) tarih itibariyle ticari faizi ile davalıdan alınıp davacıya verilmesine, Davanın alacak davasına çevrilmesi nedeniyle davalı tarafın kötü niyet tazminat talebinin REDDİNE," şeklinde karar verilmiştir.
 
@@ -150,6 +170,8 @@ MAHKEMECE: "...,Tüm dosya kapsamına göre; Taraf defterlerinin TTK'na göre us
 Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenlere, ilk derece mahkemesi kararının gerekçesinde dayanılan delillerle, incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, kamu düzenine herhangi bir aykırılığın da bulunmamasına, bilirkişi raporlarında her iki yan defter kayıtlarında takip tarihi itibariyle davacı şirketin davalı şirketten 44.823,41 TL alacaklı olduğunun tespit edildiğinin, aksinin davalı tarafından kanıtlanmadığının, itirazın iptali davası olarak açılan davanın, ıslah sonucu alacak davasına dönüştürülmesinin usulüne uygun olduğunun anlaşılmasına göre davalı vekilinin sair istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 13. HD 2024/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100564400)
 
 Dava, davalının dolandırıcılık haksız fiilinden kaynaklandığı iddia edilen zararın tazmini için başlatılan ilamsız icra takibine itirazın iptali ve davacı lehine icra inkar tazminatına hükmedilmesine karar verilmesi talebine ilişkindir.
 

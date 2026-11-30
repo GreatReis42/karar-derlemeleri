@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858588800)
+
 4\.
 
 …
@@ -36,6 +38,8 @@ Somut olayda taraflar arasında yapılan anlaşma gereğince davacıya estetik m
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790825800)
 
 Davacı dava dilekçesinde; 23.03.2009 tarihinde aniden rahatsızlandığını, damarlarında tıkanıklık tespit edildiğini, doktor tarafından yağlı stent takılması gerektiğinin söylendiğini, bunun üzerine 31.03.2009 tarihinde tıkalı damarlarına iki adet yağlı stent takıldığını, sağlık kuruluşuna stent bedeli olarak ödediği 5.840TL'nin kendisine ödenmesi için 24.04.2009 tarihinde Sosyal Güvenlik Kurumuna (SGK/Kurum) yaptığı başvurunun kabul edilmediğini, idare mahkemesinde açtığı davada adli yargının görevli olduğundan bahisle red kararı verildiğini ileri sürerek 5.840TL stent bedeli ile idare mahkemesindeki dava nedeniyle yaptığı giderler dahil toplam 6.587TL’nin faizi ile birlikte davalıdan tahsiline ve 10.06.2009 tarihli Kurum işleminin iptaline karar verilmesini talep etmiştir.
 
@@ -55,6 +59,8 @@ Bunun üzerine Kurum 06.08.2010 tarihli ve 27664 sayılı Resmî Gazete'de yayı
 
 ## Yargıtay HGK 2022/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
+
 4\.
 
 …
@@ -70,6 +76,8 @@ Tıbbî Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şa
 Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2021/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686500200)
 
 Davacı vekili 20.03.2009 tarihli dava dilekçesiyle; diş sağlığı problemi nedeniyle davalı diş hekimine başvuran müvekkiline 02.02.2009 tarihinde operasyon yapıldığını ancak davalının hatalı ve kötü müdahaleleri nedeniyle müvekilinin zarar gördüğünü, rahatsızlığının ise tedavi edilemediğini, davalının vekil sıfatıyla en hafif ihmal ve özensizliğinden dahi sorumlu olduğunu, iyileşme süresinin olağandışı uzaması ve çekilen ıstıraplar nedeniyle müvekkilinin maddi, manevi zarara uğradığını ileri sürerek 10.000TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslahla maddi tazminat talebini 1.965,39TL’ye yükseltmiştir.
 
@@ -87,6 +95,8 @@ Hal böyle olunca, mahkemece yapılacak iş, davacı hastanın ameliyattan önce
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661499600)
 
 4\.
 
@@ -112,6 +122,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile, direnme kararının yu
 
 ## Yargıtay HGK 2020/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602261800)
+
 4\.
 
 …
@@ -132,6 +144,8 @@ Yukarıda (13) ve devamı bentlerinde açıklanan nedenlerle; davalılar ... ve 
 
 ## Yargıtay HGK 2011/430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77079800)
+
 Davalı Sosyal Güvenlik Kurumu vekili, faturaların dava dışı şirket tarafından ibrazı sonrasında sigortalı ile yapılan görüşmede cihazların henüz teslim edilmediğinin belirlendiğini, davacının teslim almadığı cihaz bedelinin ödenmesini talep edemeyeceğini belirterek davanın reddini savunmuştur.
 
 …
@@ -148,6 +162,8 @@ S O N U Ç : Davalı SGK vekilinin temyiz itirazlarının kabulü ile, direnme k
 
 ## Yargıtay HGK 2010/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77169200)
+
 Mahkemece istemin kabulüne karar verilmiş ise de, eksik araştırma sonucu verilen karar usul ve yasaya uygun bulunmamaktadır.
 
 …
@@ -160,6 +176,8 @@ Ancak, katkı payı tutarı sigortalılarda birinci gelir basamağının birbuç
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2026/6226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230086000)
 
 Davacı vekili dava dilekçesinde; davacının 17.12.2016 tarihinde babası ...'un sevk ve idaresindeki araçta yolcu olarak bulunduğu esnada davalı ... yönetimindeki araç ile çarpışması sonucu davacının ağır yaralandığını, savcılık kusur raporuna göre araç sürücüsü ...'un asli kusurlu, araç sürücüsü davalı ...'ın tali kusurlu bulunduğunu, davacının kaza sonucu önce ... Devlet Hastanesi, daha sonra ... Eğitim Araştırma Hastanesine sevk olunduğunu, burada yapılan ameliyat sonucu yatalak ve %100 malûl kaldığını, vesayet altına alındığını, kaza tarihinde davacının 28 yaşında evli ve çocuksuz olup ...
 
@@ -180,6 +198,8 @@ Davalı ... vekilinin tüm temyiz itirazlarının reddi ile usul ve kanuna uygun
 
 ## Yargıtay 3. HD 2026/3600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230534800)
+
 Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle birbirini teyit eden ve hükme esas alınabilir nitelikteki bilirkişi raporlarında davacıya disk hernisi tanısıyla yapılan C4-5 anterior servikal mikrodiskektomi ve peek cage ile fizyon ameliyatı sonrasında cage’in yerinden kayması ve gelişen kas güçsüzlüğünün söz konusu ameliyatın komplikasyonu olduğu, davalı hekim tarafından hemen steroid tedavisi başlanılarak implantın çıkartılıp diskektomi sonrası yeni peek cage takılması ve sonrasında fizik tedaviye yönlendirilmesinin uygun bir komplikasyon yönetimi olduğu yönünde görüş bildirildiğinin, ameliyat öncesi davacıdan alınmış aydınlatılmış hasta onam belgesinin bulunduğunun anlaşılmasına göre, davacı tarafın temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 …
@@ -187,6 +207,8 @@ Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle birbir
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2026/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207818900)
 
 Davacı vekili dava dilekçesinde; müteveffa ...'e gerekli teşhis ve tedavinin uygulanmaması sebebiyle hayatını kaybettiğini, müteveffanın yakınları tarafından kurum aleyhine açılan Elazığ 2. İdare Mahkemesinin 2013/4 39... /1074 karar sayılı dosyası ile tazminata hükmedildiğini, ilamlı takip sonucu ödeme yapıldığını, ...'in hayatını kaybetmesi sebebi ile ...
 
@@ -204,6 +226,8 @@ Başvuru yapılmaması hâlinde dava usulden reddedilir. Bu durumda yargılama g
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kararının (4) numaralı bendinde yer alan "33.810,08 TL" ibaresinin çıkarılarak yerine "30.000,00 TL" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2026/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220301600)
 
 Davacılar vekili, müvekkilleri ... ile ... 'ın 15 yıldır evli olup, uzun yıllar çocuk sahibi olamadıklarını, evlenmelerinin üzerinden 14 yıl geçtikten sonra, 6.tüp bebek denemesi sonucunda müvekkillerinin bebeklerinin beklenenden erken dünyaya geldiğini, prematüre doğan ... bebeğin 2,5 ay boyunca yeni doğan yoğun bakımında kuvözde kaldığını, davalı hastanede geçirmiş olduğu bu süreçte, hastane ile davalı hekimin hatalı ve ihmali davranışları nedeniyle telafisi olmayacak surette zarara uğradığını, davalıların hatalı tıbbi uygulamaları ve ihmalleri neticesinde ... bebeğin gözlerinden birinin görme yetisini tamamen kaybettiğini, diğerinin ise çok az gördüğünü, bebeğin gözlerindeki rahatsızlık son evreye geldiğinde, davalı hastanenin gelinen aşama itibariyle herhangi bir müdahalede bulunamayacaklarını belirterek müvekkillerini başka şehirlere yönlendirildiklerini, müvekkillerinin bir çok hastaneye başvurduğunu, ancak hastalık ileri evrede olduğu için bir şey yapılamadığını ileri sürerek; bilirkişiler tarafından belirlenecek zarar miktarına ilişkin talep ve dava haklarının saklı kalınması kaydıyla şimdilik 1.000,00 TL maddi tazminat ile müvekkillerinin her biri için ayrı ayrı
 500.000,00'er TL olmak üzere toplam 1.500.000,00 TL manevi tazminatın 23.05.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 12.11.2021 tarihli dilekçe ile maddi tazminata ilişkin talebini 4.514.741,00 TL'ye yükselterek, alacağa dava tarihinden itibaren yasal faiz işletilmesini istemiştir.
@@ -223,6 +247,8 @@ Bölge Adliye Mahkemesi kararının II-2. maddesinde yer alan "dava tarihi olan 
 
 ## Yargıtay 3. HD 2026/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234311900)
+
 Davacı vekili; müvekkilinin 21.12.2021 tarihinde davalı şirket tarafından işletilen hastanede "sol total kalça protezi" ameliyatı olduğunu, geçirdiği operasyon sonrası daha fazla ve şiddetli ağrıya maruz kaldığını, çektiği acı ve ızdırabın sebebinin davalı doktorun hatalı ameliyat yapması olduğunu öğrendiğini, davalı hastane tarafından müvekkilinden tahsil edilen tedavi masrafı olan 13.292,00 TL'nin davacının banka hesabına 26.09.2022 tarihinde "... tedavi bedeli iadesi" açıklamasıyla iade edildiğini, müvekkili tarafından başka bir hastanede 11.10.2022 tarihinde ikinci ameliyatın yapıldığını, kesin tanı olarak "internal eklem protezinden dolayı enfeksiyon ve enflamatuvar reaksiyon" ve "internal eklem protezinin mekanik komplikasyonu" konulduğunu belirterek, şimdilik 200.000,00 TL maddi tazminat ile 250.000,00 TL manevi tazminatın 21.12.2021 tarihinden itibaren davalılardan müşterek ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -234,6 +260,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; AT
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2026/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220757300)
 
 Davacı vekili dava dilekçesinde; davacının 2012 yılında geçirdiği bir operasyonla silikon taktırmak suretiyle göğüslerini büyüttüğünü ancak sonuçlarından rahatsız olunca göğsündeki silikonların çıkarılması için davalı hekim ile anlaştığını, davalı tarafından müvekkilinin silikonlarının çıkarılması işleminin yapılmadığını, eskileri çıkarılıp yerine yenileri konularak neredeyse eskisi kadar büyük bir hale getirildiğini, ameliyatın yanlış planlanması nedeniyle göğüs uçlarının genişleyerek pembe renge dönüştüğünü ve etrafında çıkık kocaman bir iz kaldığını, davalının hatası nedeniyle 28.04.2014 tarihinde yeniden ameliyat olmak zorunda kaldığını, davalının tedavinin başlangıcında müvekkilini aydınlatma yükümlülüğünü yerine getirmediğini, son olarak davacının yurt dışında bir kliniğe başvurduğunu silikonlarının çıkartıldığını, davalı hekimin taahhüt ettiği neticeyi gerçekleştiremediğini belirterek; davalı tarafından uygulanan hatalı ameliyatlar nedeni ile müvekkilinin uğradığı maddi zararlardan 35.000,00 TL ile yaşadığı üzüntü ve ruhsal çöküntü nedeni ile 250.000,00 TL manevi tazminatın 11.11.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep
 etmiştir.

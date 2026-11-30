@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188094300)
+
 …
 
 :Asıl dava danışmanlık hizmetinden kaynaklanan fatura alacağının tahsili amacıyla başlatılan ilamsız takibe yönelik itirazın İİK'nın 67. maddesi uyarınca iptali istemine; birleşen dava ise davalı şirketçe davacılar hakkında çeke dayalı olarak yapılan ilamsız takip nedeniyle İİK'nın 72. maddesi uyarınca menfi tespit istemine ilişkindir.
@@ -34,6 +36,8 @@ etmesi dürüstlük kuralına aykırı değildir. Asıl ve birleşen davada dava
 HÜKÜM:Açıklanan bu gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, asıl ve birleşen davalarda davalı vekilinin asıl ve birleşen davalara yönelik istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/1953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184448300)
 
 Esas sayılı dosyası nezdinde başlatmış olduğu İlamsız İcra Takibinin 24.03.2015 tarihli olduğunu, müvekkilinin ise söz konusu ödeme emrine 31.03.2015 tarihinde itiraz ettiğini ve yasal süresi içerisinde yapılan bu itirazla ilamsız icra takibinin 31 Mart 2015 tarihinde durdurulduğunu, dolayısıyla, davacı tarafin söz konusu icra dosyasına ilişkin müvekkili aleyhine itirazın iptali davası açmak için bir (1) yıllık yasal süresi, 31 Mart 2015 tarihinde başlayıp, 31 Mart 2016 tarihinde son bulduğunu, ne var ki, asıl dosya davacısının dava dilekçesi 23 Mart 2017 tarihli olup, davacı tarafın itirazın iptali talebinin öngörülen bir (1) yıllık yasal süre içerisinde ileri sürülmediğini, asıl dosya davacısının, beyanlarında 31.03.2015 tarihli itirazın kendilerine tebliğe çıkartılmadığını ve takibe itirazı bir (1) yıl sonra 25.03.2016 tarihinde icra müdürlüğüne müracaat ederek elden tebellüğ ettiklerini belirtmişse de, hayatın olağan akışı içerisinde asıl dosya davacısının dürüstlük kuralına aykırı işbu iddiasını kabul etmenin mümkün olmadığını, nitekim itirazın asıl dosya davacısına tebliğ edilmemiş olmasının müvekkili ile ilgili bir sebepten kaynaklanmadığını;İstanbul 36.
 İcra Müdürlüğü’nün...
@@ -48,6 +52,8 @@ Birleşen davada davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-
 
 ## İstanbul BAM 13. HD 2025/1799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184206600)
+
 İİK’nın 67/1. maddesi uyarınca itirazın iptali davasının tabi olduğu bir yıllık hak düşürücü sürenin, itirazın alacaklıya tebliğinden itibaren işlemeye başlayacağının kabul edildiğini, açık kanunî düzenlemeye göre dava açma süresinin itirazın tebliği ile başlayacağını, İİK’nın 67/1. maddesindeki düzenleme dikkâte alındığında icra dosyasında alacaklının icra işlemleri yapmış olmasının itirazın tebliği anlamına gelmeyeceğini, belirtmiştir.Somut olayda; davalının borca itiraz dilekçesinin davacı/takip alacaklısına tebliğ edilmediği, bu nedenle bir yıllık hak düşürücü sürenin davanın açıldığı tarihte henüz işlemeye başlamadığı, davacı/takip alacaklısı vekilinin icra dosyasında işlem yapmış olmasının ve 12/01/2018 tarihli talep dilekçesini dosyaya sunmuş olmasının itirazın tebliği anlamına gelmeyeceği, olsa olsa borca itirazın öğrenildiği anlamına geleceği; hak düşürücü sürenin başlangıcında öğrenme tarihinin değil tebliğ tarihinin esas alınacağına dair açık kanun hükmü karşısında davalının hak düşürücü süre itirazının reddine karar verilmiştir.Öte yandan davalı vekili arabuluculuk şartının yerine getirilmediğini iddia etmiş ise de davacı tarafın dosyaya sunmuş olduğu arabuluculuk
 numarası 2019/127919 olan tutanaktan dava şartının yerine getirildiği anlaşılmıştır.Davalı vekili derdestlik itirazında bulunmuş ise de derdest olduğu iddia edilen mahkememiz dosyası 2021/405 Esas sayılı dosyanın incelemesinde; ilgili dosyada takip konu icra dosyasının farklı olduğu dolayısıyla her iki davanın konusunun farklı olduğu anlaşılmıştır.Dosya rapor tanzim etmek üzere bankacı bilirkişiye tevdi edilmiş olup bilirkişi hazırlamış olduğu raporda özetle; ... Bankası T.A.O.
 
@@ -59,6 +65,8 @@ Somut olayda; kefalete ilişkin şekil şartlarının yerine getirildiği anlaş
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181996600)
 
 Davacı vekili istinaf dilekçesinde özetle; Hükme esas alınan bilirkişi raporunda kusur dağılımı dolayısı ile tesis edilen kararın hatalı ve yanlış olduğunu; dava konusu taşımada toplam 19 adet kurşuna dayanıklı cam emtiasından sadece 4 tanesinin hasarlanmasının gerek ambalaj gerekse araç içi yükleme-bağlama-istiflemenin yüklemenin standartlara uygun yapıldığının ispat ettiğini, dosyaya mübrez fotoğraflardan açıkça camların standartlara uygun yüklendiğinin görülmekte olduğunu; Müvekkili tarafından atanan ... Sigorta Ekspertiz firmasının ekspertiz raporunda; yükleme ve istiflemenin teknik standartlara uygun olduğunun açıkça tespit edildiğini; ekspertiz raporunda "... Araç içi yükleme A tipi metal sehpalara uygun ambalajlarla yüklenen camlar gergi kayışları ile dorseye sabitlenmiştir.
 
@@ -74,6 +82,8 @@ Davacı ve davalı ... Uluslar Arası Nak. San. ve Tic. Ltd. Şti'nin istinaf ba
 
 ## İstanbul BAM 13. HD 2025/1648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177962500)
+
 Bu halde; borçlunun itirazı, alacaklıya tebliğ edilmemişse, bir yıllık dava açma süresi işlemeye başlamayacaktır. Davacının, itirazı herhangi bir şekilde öğrenip öğrenmemesi de sürenin başlamasını gerektirmez. İtirazın iptali istemine konu, İstanbul Anadolu 13. İcra Müdürlüğünün ... esas sayılı takip dosyasının incelenmesinde; davacı alacaklının, davalı borçlu aleyhine genel haciz yolu ile icra takibinde buludğu, borçlu vekili tarafından usulüne uygun olarak 15/11/2024 tarihli itiraz dilekçesinde borca ve icra dairesinin yetkisine itiraz edildiği, itiraz dilekçesinin davacı tarafa tebliğ edilmediği, icra müdürlüğünce takibin durdurulduğu anlaşılmıştır. İİK'nın 50/1. Maddesine göre, para veya teminat borcu için takip hususunda Hukuk Usulü Muhakemeleri Kanununun yetkiye dair hükümleri kıyas yolu ile tatbik olunur. Şu kadar ki, takibe esas olan akdin yapıldığı icra dairesi de takibe yetkilidir. 6100 sayılı HMK'nın 6. Maddesinde ise, genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olarak kabul edilmiştir.
 Bunun yanı sıra HMK'nın 10. maddesine göre de, sözleşmeden doğan davaların, sözleşmenin ifa edileceği yer mahkemesinde de açılabileceği düzenlenmiştir. Taraflar arasında sözleşmenin ifa edileceği yer belirlenmemişse, ifa yerinin 6098 sayılı TBK'nın 89. Maddesine göre belirleneceği izahtan varestedir.Yukarıda anılan yasal düzenlemeler değerlendirildiğinde, İcra dairesinin yetkisi İİK'nın 50. maddesinde düzenlenmiş olup, bu kapsamda icra dairesinin yetkisine itirazın HMK'daki mahkemelerin yetkisini düzenleyen hükümler çerçevesinde, ön sorun (hadise) şeklinde incelenip karara bağlanması incelenip karara bağlanması gerekir. İcra müdürlüğünün yetkisine vaki itirazın haklı olduğu sonucuna varılması halinde, mahkemece, davanın, dava şartı yokluğu nedeniyle usulden reddine karar verilmesi gerekecektir.
 
@@ -82,6 +92,8 @@ Bunun yanı sıra HMK'nın 10. maddesine göre de, sözleşmeden doğan davalar�
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188432900)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili Şirket tarafından işletilen Osmangazi köprüsü ve bağlantılı otoyolundan, davalıya ait araçlarla gerçekleştirilen ihlalli geçişler nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarı ve yasadan kaynaklı para cezasının tahsili amacıyla İstanbul 32. İcra Müdürlüğü ...Esas Sayılı dosyasından başlatılan icra takibinden gönderilen ödeme emrinin davalıya tebliğ edildiğini, davalı borcunun bulunmadığı iddiası ile borcun tamamına itiraz ettiğini beyan ederek davalının icra takibine vaki itirazın iptaline, icra takibine konu alacağın %20'sinden aşağı olmamak üzere belirlenecek icra inkâr tazminatının davalıdan tahsilinine karar verilmesini talep ve dava etmiştir.
 
@@ -105,6 +117,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 16. Asliye Ticaret
 
 ## İstanbul BAM 43. HD 2025/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182913700)
+
 Davalı vekili cevap dilekçesinde özetle;
 Tüm müvekkillerinin adresi İstanbul Anadolu yakasında olduğunu, hem yetkili icra müdürlüğü, hem de itirazın iptaline bakmaya yetkili mahkemenin İstanbul Anadolu İcra Müdürlükleri ve Mahkemeleri olduğunu, bu nedenle öncelikle yetki itirazının karara bağlanmasını, dosyanın yetkili mahkemeye gönderilmesini talep ettiklerini, davacı vekili her ne kadar genel kredi sözleşmesinde yetki hükmünün olduğunu belirtse de, genel kredi sözleşmelerinin tek taraflı sözleşme olması ve hükümleri açısından genel işlem şartları taşıması, dolayısıyla müzakereye açık olmaması nedeniyle geçersiz olduğunu, bunun yanında, şahıs olan müvekkillerinin genel kredi sözleşmesindeki kefaletten döndüklerini ve artık sözleşme onlar açısından bağlayıcılığını kaybettiğini, bu nedenle yetki sözleşmesi de geçersiz veya iptal olduğunu, bu nedenle yetki itirazının kabulünü talep ettiklerini, davanın öncelikle zamanaşımı nedeniyle reddini talep ettiklerini, huzurdaki dava 1 yıllık zamanaşımı / hak düşürücü süre içinde açılmamış olduğundan davanın esasa girmeden önce, 1 yıllık hak düşürücü süre içinde açılmamış olması nedeniyle reddi gerekmekte olduğunu, eğer istenecek bir alacak varsa da bu alacağın sahibi de KGF
 olduğunu, bu nedenle davacı kredi borcunu KGF' den tahsil ettiğinden, müvekkiline yönelteceği bir alacağı kalmadığından hem talebinin reddini, hem de bu alacak artık KGF' ye geçtiğinden aktif husumeti sona erdiğinden, davanın öncelikle husumet yokluğu nedeniyle reddedilmesi gerektiğini, davanın hem usulden hem de esastan reddi gerekmekte olduğunu savunarak davanın usulden ve esastan reddini, yargılama masrafları ile ücreti vekaletin karşı tarafa tahmiline karar verilmesini talep etmiştir.
@@ -126,6 +140,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185746800)
 
 Davalı vekili cevap dilekçesi ile; Davacı tarafça başlatılan icra takibinden önce tarihte farklı bir icra takibi daha başlattığını, müvekkilince itiraz edildiğini ve itirazın iptali davasının süresinde açılmadığını, davalının faaliyetlerinin davacının kasti eylemleri ile engellendiğini, davalı şirketin davacı şirketin Türkiye'de bulunan tek distribütörü olduğunu, davacı şirketin müvekkilinin tek mal tedarikçisi olduğunu, davacı şirketin davalı şirketin çalışma şartlarının yerine getirilmesi için hiçbir işlem yapmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 

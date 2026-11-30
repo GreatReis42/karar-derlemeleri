@@ -24,4 +24,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744280400)
+
 5953 sayılı Basın Mesleğinde Çalışanlarla Çalıştıranlar Arasındaki Münasebetlerin Tanzimi Hakkında Kanun’un (5953 sayılı Kanun/ Basın İş Kanunu) “İhbar mühletini beklemeksizin fesih hakkı ve tazminat” başlıklı 11. maddesinin 1. fıkrasına göre; “Bir mevkutenin veçhe ve karakterinde gazeteci için şeref veya şöhretini veya umumiyetle manevi menfaatlerini ihlal edici bir vaziyet ihdas edecek şekilde bariz bir değişiklik vukuu halinde, gazeteci ihbar mühletini beklemeden akdi feshedebilir”. 16. Anılan düzenlemeden de anlaşıldığı üzere, bir gazete veya süreli yayının yön ve karakterinde gazeteci için şeref veya şöhretini ya da genel olarak manevi değerlerine zarar verici açık bir değişiklik oluşursa, gazeteci bildirim sürelerini beklemeden basın iş sözleşmesini feshedebilir (Sümer, Haluk Hâdi: Bireysel Basın İş Hukuku, 3. Baskı, Ankara 2020, s.197).

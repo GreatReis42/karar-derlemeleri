@@ -197,7 +197,7 @@ Mahkemece davacılardan ... yönünden davanın açılmamış sayılmasına, di�
 
 …
 
-Bu durumda 2942 sayılı Kamulaştırma Kanununun 14. maddesinde yazılı 30 günlük hak düşürücü süre geçmiş olduğundan, kamulaştırma işlemi kendisine tebliğ edilen davacılar yönünden kesinleşmiş olup davacılar Leman Kurt ve Tülin Kamburoğlu’nun kamulaştırmasız el atma davası açma hakları bulunmadığından bu davacılar yönünden açılan davanın reddine karar verilmesi gerekirken, gerekçesi gösterilmeden kabulüne karar verilmesi, …
+Bu durumda 2942 sayılı Kamulaştırma Kanununun 14. maddesinde yazılı 30 günlük hak düşürücü süre geçmiş olduğundan, kamulaştırma işlemi kendisine tebliğ edilen davacılar yönünden kesinleşmiş olup davacılar ... ve ...’nun kamulaştırmasız el atma davası açma hakları bulunmadığından bu davacılar yönünden açılan davanın reddine karar verilmesi gerekirken, gerekçesi gösterilmeden kabulüne karar verilmesi, …
 
 …
 
@@ -219,7 +219,7 @@ Davacılar ....ve .... 156 ada 4 ve 6 parsel sayılı taşınmazların davalıla
 
 Davalılar, tapu iptal tescil isteminin reddini savunmuşlar, eldeki dava ile birleştirilen davalarında da 4, 5, 6 ve 7 parsel sayılı taşınmazlara elatmanın önlenmesi ve kal isteğinde bulunmuşlardır.
 
-Mahkemece, temliken tescil isteğinin kabulüne, birleşen dava yönünden de 5 ve 7 parsel sayılı taşınmazlara davalılar Kadir ve Şerif Kapaklı'nın elatmasının önlenmesine karar verilmiştir.
+Mahkemece, temliken tescil isteğinin kabulüne, birleşen dava yönünden de 5 ve 7 parsel sayılı taşınmazlara davalılar Kadir ve ...'nın elatmasının önlenmesine karar verilmiştir.
 
 …
 

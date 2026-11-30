@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207535100)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının dayandığı hukuki sebepler dilekçede belirtilmediğinden davanın usul yönünden reddini talep ettiğini, davacının borçtan kurtulmak adına hayal ürünü gerçek dışı iddialarda bulunduğunu, ...
 
 …
@@ -141,6 +143,8 @@ Usûl ve yasaya uygun ... .... Asliye Ticaret Mahkemesi'nin 20/11/.... tarih ve 
 
 ## Adana BAM 9. HD 2026/888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207438200)
+
 Davacı şirket vekili ve diğer davacı vasisinin dava dilekçesinde özetle; müvekkili ... işletmeciliği yapmakta olduğunu, ... ili ... ilçesinde faaliyet gösterdiğini, şirketin münferit 2 yetkilisi olduğunu, birinin ... ve diğerinin ise ... olduğunu, ...'nun kısıtlı olduğunu ve hukuki ehliyetinin olmadığını, davalı şirket ... ile ... ve ... arasında hiçbir ticari ilişki söz konusu olmadığını, davalı şirket yetkilisi müvekkilinin şirket yetkilisi olan ve kısıtlı bulunan ...'yu kandırdığını, başka bir firmaya verilmek için dava konusu çeki teminat olarak istediğini ve ...nun kendisini lehtar olarak göstermek suretiyle dava konusu çeki davalı şirket yetkilisine verdiğini, her iki şirket kayıtlarının incelendiğinde görüleceği üzere müvekkili ...'nun ... şirketinden şahsi alacağının olmadığını, davalı şirket defterleri incelendiğinde ise ... ile davalı ...
 
 …
@@ -200,6 +204,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile HMK'nın 353/1-b-2 maddesi u
 
 ## İzmir BAM 11. HD 2026/786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207621200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacıların miras haklarını almalarını engellemek amacıyla düzenlendiği ileri sürülen bono nedeniyle açılan menfi tespit istemiyle eldeki davanın açıldığını, Adli Tıp Kurumu raporuna göre senetlerdeki imzaların ....’ın eli ürünü olduğu tespit edilmesine karşın, muris ....’ın maddi durumunun çok iyi olduğunu, buna karşılık davalı oğlunun kendisine bu kadar yüksek borç verebilecek bir ekonomik gücünün bulunmadığını, senetlerin düzenleme tarihinden çok sonra (yaklaşık 27 yıl sonraki olaylara dayandırılarak) icraya konulması ve taraflar arasındaki diğer tapu iptal davaları göz önüne alındığında; senetlerin gerçek bir borç ilişkisine dayanmadığı, mirasçıların payını azaltmaya yönelik muvazaalı işlemler olduğu gerekçesiyle davacıların icra takiplerine konu bonolar nedeniyle davalıya borçlu olmadıklarının tespitine ve kötü niyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -212,6 +218,8 @@ olarak düzenlendiğinin davalı tarafından ispat edilemediği, dinlenen tanık
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688900)
 
 Davacı vekili dava dilekçesi ile; Davalının davacıdan herhangi bir alacağı olmadığı halde 77.000,00.TL alacağı olduğu iddiasıyla .... İcra Müdürlüğü’nün ... Esas sayılı dosyasından haksız ve dayanaksız icra takibi başlatıldığını, ....
 

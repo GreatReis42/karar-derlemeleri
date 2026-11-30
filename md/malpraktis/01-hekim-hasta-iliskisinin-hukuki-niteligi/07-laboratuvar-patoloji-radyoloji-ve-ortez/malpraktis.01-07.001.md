@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845505600)
+
 5\.
 
 …
@@ -37,6 +39,8 @@ Davacının temyiz itirazlarının reddi ile Yargıtay 3. Hukuk Dairesinin ilk d
 
 ## Yargıtay HGK 2022/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828862700)
+
 Davalı ...
 
 …
@@ -52,6 +56,8 @@ Adli Tıp 3 İhtisas kurulunun 30 Ocak 2002 tarihli raporunda davacının 9 Aral
 Davacının temyiz itirazlarının kabulü ile Yargıtay 3. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın usulden BOZULMASINA …
 
 ## Yargıtay HGK 2021/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686500200)
 
 Davacı vekili 20.03.2009 tarihli dava dilekçesiyle; diş sağlığı problemi nedeniyle davalı diş hekimine başvuran müvekkiline 02.02.2009 tarihinde operasyon yapıldığını ancak davalının hatalı ve kötü müdahaleleri nedeniyle müvekilinin zarar gördüğünü, rahatsızlığının ise tedavi edilemediğini, davalının vekil sıfatıyla en hafif ihmal ve özensizliğinden dahi sorumlu olduğunu, iyileşme süresinin olağandışı uzaması ve çekilen ıstıraplar nedeniyle müvekkilinin maddi, manevi zarara uğradığını ileri sürerek 10.000TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslahla maddi tazminat talebini 1.965,39TL’ye yükseltmiştir.
 
@@ -70,6 +76,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sa
 
 ## Yargıtay HGK 2011/430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77079800)
+
 Davalı Sosyal Güvenlik Kurumu vekili, faturaların dava dışı şirket tarafından ibrazı sonrasında sigortalı ile yapılan görüşmede cihazların henüz teslim edilmediğinin belirlendiğini, davacının teslim almadığı cihaz bedelinin ödenmesini talep edemeyeceğini belirterek davanın reddini savunmuştur.
 
 …
@@ -86,6 +94,8 @@ S O N U Ç : Davalı SGK vekilinin temyiz itirazlarının kabulü ile, direnme k
 
 ## Yargıtay HGK 2010/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77169200)
+
 Mahkemece istemin kabulüne karar verilmiş ise de, eksik araştırma sonucu verilen karar usul ve yasaya uygun bulunmamaktadır.
 
 …
@@ -97,6 +107,8 @@ A) Hekime muayene ettirilmesi, hekimin göstereceği lüzum üzerine teşhis iç
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2026/5592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228299000)
 
 Davacı vekili dava dilekçesinde; 21.04.2023 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı motosikletin karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 506.370,11 TL’ye yükseltmiştir.
 
@@ -115,6 +127,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2026/2829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216316300)
+
 Davacılar vekili; müvekkillerinden Mina'nın kısırlık tedavisi amacıyla tüplerinin açılması için davalı hastanede diğer davalı doktora muayene olduğunu, davalı doktorun tüplerin tıkalı olduğunu ve çocuk sahibi olabilmesi için tüplerinin ameliyatla açılması gerektiğini söylemesi üzerine, müvekkilinin 09.03.2017 tarihinde operasyona girdiğini ancak, davalı doktorun tüpleri hatalı olarak bağladığını ve bunu yaparken de müvekkilinin ince bağırsağını 0,5 cm kesmesi sonucu akut batın ve karın içi iltihabı zehirlenmesi oluşturarak hayati tehlike geçirmesine neden olduğunu, ayrıca müvekkilinin apandisinin de alındığını, operasyon ve buna bağlı gelişen tıbbi sorunların dosya özetine yazılmayarak suç delillerinin gizlenildiğini ve değiştirildiğini, ayrıca müvekkilinin hatalı ameliyat ve tedavilerinin bir sonucu olarak akciğerine pıhtı attığını, olay ile ilgili olarak davalı doktor hakkında ...
 
 …
@@ -128,6 +142,8 @@ Kadın Hastalıkları ve Doğum uzmanı Dr. ...’ün eylemlerinin tıp bilimini
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218272300)
 
 Davacılar vekili; müvekkili ...'in 04.10.2015 tarihinde baş ağrısı şikayetiyle uyandığını, aniden bayıldığını, şuurunun yerinde olmadığını, yoğun kusma şikayetiyle saat 23:30 sularında davalı Hastanenin acil servisine müracaat ettiğini, teşhis için tomografi çekildiğini, intraserebral hemoraji, subaraknoid hemoraji ve anevrizma saptantığını, 05.10.2015 tarihinde saat 00:30 sularında icapçı Beyin ve Sinir Cerrahı Uz. Prof.
 
@@ -147,6 +163,8 @@ tedaviye devam edildiği ve yoğun bakım ünitesinde takip edildiği göz önü
 
 ## Yargıtay 3. HD 2026/2790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219101600)
+
 Davacılar vekili; müvekkillerinden ...'ın dava dışı hastanede 08.01.2018 tarihinde 25 haftalık (prematüre) dünyaya geldiğini, bebeğin 1 ay 27 gün bu hastanede yenidoğan yoğun bakım ünitesinde kaldığını, müvekkillerinin bebeğin sürekli aynı kiloda kalması ve enfeksiyon kapması sebebiyle daha iyi şartlarda bakılmasını istediği için yaptıkları araştırmalar sonucu davalı hastaneye sevkini talep ettiklerini, burada durumun iyiye gittiğinin söylendiğini ancak 17.04.2018 tarihinde bebeğin koluna sargı yapıldığının fark edildiğini, sebebini sorduklarında kolunun kırık olduğunun ve bunun 16.04.2018 tarihinde görevli hemşire tarafından fark edildiğini söylediklerini, akabinde davalı doktor ile görüşüldüğünde 14.04.2018 tarihinde çekilen grafi ile kırığın tespit edildiğini, kırığın yeni değil 2 haftalık bir kırık olduğunu, 16.04.2018 tarihinde ise kolunun alçıya alındığını söylediklerini, kırığın iki hafta sonra fark edilmesi ve müvekkiline herhangi bir bilgi verilmemesi nedeniyle 19.04.2018 tarihinde bebeğin hastaneden çıkarıldığını, bu hastanedeki ilgili kişilerin ihmali davranışları sebebiyle bebeğin kolunun sürekli işlev kaybına uğradığını, hastaneye sevk esnasında böyle bir durum
 bulunmadığından mağdurun kolundaki kırığın davalı hastanede meydana geldiğini müvekkilerinin bu olay nedeniyle hem maddi hem de manevi zarara uğradıklarını ileri sürerek; davacılardan ... için 1.000,00 TL maddi ve 80.000,00 TL manevi, davacı anne ... için 25.000,00 TL, davacı baba ... için 20.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -163,6 +181,8 @@ Hükme esas alınan raporların Yargıtay denetimine elverişli bulunduğu, basi
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/1911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218926200)
 
 Davacı vekili; müvekkilinin göğsünde sertlik hissetmesi üzerine 22.06.2011 tarihinde davalı şirkete ait hastaneye başvurduğunu ve diğer davalı tarafından tetkiklerinin yapıldığını, mamografik incelemede sağ memede malin kriterler taşıyan kitlesel lejyon ve her iki aksiller bölgede benign görünümünde lenf nodları izlendiği belirtilerek histopatolojik tetkik önerildiğini, belirtilen histopatolojik tetkikler yapılmadan ve biyopsi alınmadan veya meme ultrasonu çekilmeden 23.06.2011 tarihinde sağ meme segmental mastektomi yapıldığını, operasyon sırasında cerrahi sınırları negatif geldiği ve aksiller ganglionları palpaple olduğu gerekçesiyle; level 1-2 aksiller diseksiyon yapıldığını, sol memedeki kistlerin eksize edildiğini, erken teşhis yerine acele teşhis ve tedavinin kanserin önlenmesi açısından gerekli olduğunu, müvekkiline alternatif tedavi yolları sunulmadan aceleyle cerrahi müdahale yapıldığını, bilgilendirildiğine dair onam formunun bulunmadığını, ameliyat sırasında frozen seksiyon yapıldığına ve bu safhada patolojik rapor alındığına dair herhangi bir bilgi ve belge olmadığını, gerekli dikkat ve özenin gösterilmemesi nedeniyle müvekkilinin beden ve ruh sağlığının bozulduğunu
 ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkilinden faturasız olarak elden alınan 12.000,00 TL'nin iadesini, sözleşmeye aykırılık nedeniyle 3.000,00 TL, beden zararı ve iş gücü kaybı nedeniyle 5.000,00 TL olmak üzere toplam 20.000,00 TL maddi ve 180.00,00 TL manevi tazminatın faizi ile birlikte davalılardan müştereken tahsilini talep etmiştir.
@@ -182,6 +202,8 @@ tarihli bilirkişi raporu arasındaki çelişkinin giderilmesi için üç Genel 
 
 ## Yargıtay 3. HD 2026/1910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218925800)
+
 Davalı ...
 
 …
@@ -200,6 +222,8 @@ O halde, İlk Derece Mahkemesince; dosyada mevcut raporlar arasındaki çelişki
 
 ## Yargıtay 4. HD 2026/1245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204174000)
+
 Davacı vekili dava dilekçesinde; 25.09.2022 tarihinde davacının yolcu olarak bulunduğu motosiklet ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortalı otomobilin karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 15.100,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 470.357,70 TL’ye yükseltmiştir.
 
 …
@@ -216,6 +240,8 @@ Tanıya Dayalı Değerlendirmeler kapsamında davacının %4 oranında maluliyet
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/15164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197828100)
 
 Davacı vekili dava dilekçesinde; davalı sigorta şirketi nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı çift taraflı trafik kazası neticesinde sigortalı araçta yolcu olan davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL sürekli iş göremezlik tazminatının olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında ıslah dilekçesi ile talebini 392.37,99 TL'ye yükseltmiştir.
 
@@ -234,6 +260,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2025/14926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193611800)
+
 Davacı vekili dava dilekçesinde; 08.07.2022 tarihinde davacının yolcu olarak bulunduğu araç ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı karşı aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 100,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -250,6 +278,8 @@ bildirilmesine göre; kişinin sol omzunda ağrı ve hassasiyet yakınması olup
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205565200)
 
 Davalı ....
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185751600)
+
 Davacı vekili dava dilekçesinde özetle; davalı ...Bankası tarafından müvekkili aleyhine 127.000- TL'lik icra takibi başlattığını, davalı babasının kendisini sahte belgelerle ve hukuka aykırı bir şekilde borçlandırdığını öğrendiğini, davalı babasının tanzim ettiği evrakları davalı şirketin borçlarına karşılık diğer davalı ...'e vererek ve şirketin menfaatine işlem yaptığını öğrendiğini, müvekkilinin kimseye borcunun olmadığını, söz konusu senet dava dışı ... ... tarafından şirket borçlarına karşılık olmak üzere hukuka aykırı bir şekilde düzenlenerek ...'e verildiğini, davanın kabulü ile müvekkilinin takip konusu senet sebebiyle davalılara karşı borçlu olmadığının tespitini, dava konusu senedin iptalini, takibin müvekkili açısından durdurulmasını ve iptalini, kötüniyet tazminatına, yargılama giderleri ve vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 8. Asliye Ticaret Mahkemesinin 20/12/202
 
 ## İstanbul BAM 13. HD 2025/1796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184207900)
+
 Davacı vekili dava dilekçesinde özetle; davalı bankanın müvekkili lehine teminat mektubu/işyeri kredisi vermek için kredi sözleşmesi akdettiğini, müvekkilinin aldığı krediler karşılığında ödemeler yaptığını, bu ödemeler düşülmeden takip yapıldığını, gönderilen ihtarname ile kullandırılan kredilerden doğan yükümlülüklerin yerine getirilmediğinden bahisle kredi hesaplarının kat edildiğinin ileri sürülerek Anadolu 16.İcra Müdürlüğü ... esas sayılı dosyası ile icra takibi yapıldığını, müvekkilinin bu borçlara istinaden ödemeler yaptığını, müvekkilinin ipotek borcu limitiyle sınırlı olup 500.000TL olduğunu, fazlaya ilişkin diğer kredilerin de eklenmeye çalışılması ve ödemelerin düşülmemesi nedeniyle müvekkilinin sorumlu olduğu miktarın kat kat üstünde icra takibi yapıldığını, müvekkilinin ipotek verdiği gayrimenkul ile borcu fazlasıyla karşıladığını, ödemelerden sonra 130.000,00TL borç kaldığını, başka kredilere dayanarak bu borçtan dolayı takip yapılamayacağını, yapılsa dahi icra takibinin konusu bu icra takibine konu yapılamayacağını, kötü niyetle açılan takibin durdurulmasını, ödemelerin düşülmesini, takibin iptalini, borçlu olmadıklarının tespitini, bankanın %20 'den aşağı olmamak
 üzere tazminata mahkum edilmesini, yargılama giderleri ve vekalet ücretinin karşı taraf üzerinde bırakılmasını dava ve talep etmiştir.
 
@@ -54,6 +58,8 @@ hesaplama yapılmak zorunda kalındığı, bu hesaplamalara göre; davalı T. ..
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 3. HD 2025/1724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173623500)
 
 Davacı vekili dava dilekçesi ile özetle; borçlu ... ile müvekkili ... Bankası arasında Konut Finansmanı Kapsamında Kredi Sözleşmesi akdedildiğini ve konut kredisi kullandırıldığını, Ankara 5. Tüketici Mahkemesi'nin 2009/584 E ve 2009/585E sayılı dosyalarında borçlu ... tarafından 74 ve 76 numaralı bağımsız bölümlerin hukuki ve fiili ayıplar içermesi iddiasına dayalı kötü niyetli olarak üçüncü şahıs ...
 
@@ -72,6 +78,8 @@ Dairemizin 14/03/2024 tarihli, 2023/532 Esas, 2024/641 Karar sayılı kararına 
 Noterliğinden 96171 yevmiye numaralı ihtar gönderilerek muhattaplar tarafından, kredi sözleşmesi geri ödeme planına göre ödenmesi gereken kredi taksit tutarlarının vadesinde ödenmemiş olmasından dolayı muhattabın temerrüde düştüğü belirtilmiş olup her ne kadar davacı vekilince borçlu tarafından itiraz edilmediği için kat ihtarnamesinde bildirilen borç ve kat ihtarında belirtilen faiz oranının kesinleştiği iddia edilmiş ise de; ihtarın 03.01.2011 tarihinde muhattabın gösterilen adresine gidildiği ve muhattabın muhtarlık kayıtlarında yurt dışına taşındığı belirtilerek iade edildiği ve tebliğin usulüne uygun yenilenmediği anlaşılmakla, tüm alacağın muaccel hale gelmeyeceği, icra takibine kadar doğmuş olan borçlar için hüküm kurulması gerekirken tüm alacağın muaccel olduğundan bahisle hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir."gerekçesi ile Dairemiz kararının bozulmasına karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2025/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177763000)
 
 24/11/2021 tarihli ikinci bilirkişi heyeti raporunda, davalı banka ile dava dışı ... Ltd. Şti. ile imzalanan 13/08/2013 tarihli 2.000.000-TL limitli genel kredi sözleşmesinin davacı tarafından müteselsil kefil olarak imzalandığı; davacının borçlu şirketin hissesini devrettiğinin 19/09/2013 tarihinde tescil edildiği; davacının şirket paylarını devretmeden kullanılan krediler nedeniyle 09/07/2018 hesap kesim tarihinde şirketin toplam 298.824-TL'lik nakit riski bulunduğu, davacının şirket paylarını devrinin tescil edildiği 19/09/2013 itibarıyla nakit riskinin 811.060,53-TL'ye ulaştığı, takip tarihi itibariyle değinilen kredilerden kaynaklanan riskin bakiye vermediği, ihtarnamede ve ödeme emrinde davacının yukarıda değinilen nakdi risklerinin yer almadığı; 12/08/2013 ve 26/11/2014 tarihli borçlusu . ... AŞ olan ve davayla ilgisi bulunmayan 2.000.000-TL limitli iki adet genel kredi sözleşmesinde davacının imzası bulunmadığı; 01/03/2017 tarihinde borçlu şirketin unvanının ... Dövme .... Ltd. Şti. olarak değiştirildiği; yeni unvan ile 5.000.000-TL limitli genel kredi sözleşmesi daha akdedildiği, bu sözleşmeyi dava dışı ...
 AŞ'nin ve ...'ın 5.000.000-TL limitle müteselsil kefil olarak imzaladığı, bu sözleşmede davacının imzası bulunmadığı; 01/03/2017 tarihli borçlusu .... AŞ olan ve davayla ilgisi bulunmayan 500.000-TL limitli genel kredi sözleşmesinde davacının imzasının bulunmadığı; 13/08/2013 tarihli genel kredi sözleşmesinin "Önceki Taahhütnameler ve Sözleşmelerle Bağlantı" başlıklı 29. maddesinin "İşbu kredi Sözleşmesi, müşterinin halen kapatılmamış hesaplarla ilgili bulunan kredi sözleşmeleri ile bir bütünlük oluşturmaktadır. İşbu sözleşmenin imzalanması, eski borçların ertelendiği ve yenilendiği anlamına gelmez. Teminatlarda bir azalma veya değişiklik yaratmaz." şeklinde düzenlendiği, ancak bu hükmün kefil için değil kredi asıl borçlusu müşteri için geçerli olduğu; dava dışı Uras ... Ltd. Şti.'nin 28/02/2017 tarihinde, 1.000.000-TL limitli 36 ay eşit taksitli kredi kullanımı için davalıya KGF kefaletiyle kredi talep dilekçesi ve ilgili belgeler sunduğu;
@@ -135,6 +143,8 @@ Taraf vekillerinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurular�
 
 ## İstanbul BAM 12. HD 2025/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171272800)
+
 GEREKÇE: Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takipleri nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -179,6 +189,8 @@ alacaklı olduğu tutarın tespiti gerekirken hatalı bilirkişi raporu esas al�
 Antalya 1. Asliye Ticaret Mahkemesi'nin 19/09/2022 tarih ve ... Esas - ... Karar sayılı, ... Harç sayılı Harç Tahsil Müzekkeresinin İlk Derece Mahkemesince İPTALİNE …
 
 ## İzmir BAM 11. HD 2025/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178461200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, 19.800,00-TL'ye ilişkin olarak; davacı banka tarafından davalı ...'ya ait kredi kartına chargeback kapsamında 05/09/2014 tarihinde 10.000,00-TL ödeme ve ...’a ait kredi kartına 06/09/2014 tarihinde 4.800,00-TL ödeme yapıldığı, davanın 06.02.2015 tarihinde açıldığı, davadan önce yapılmış 14.800,00-TL tutarında ödeme var iken dava menfi tespit davası açmakta hukuki yararı bulunmadığı, borcu olmadığı halde ödediği paranın geri alınması için istirdat davası açabileceği, kalan 5.000,00 TL'lik kısmı yönünden ise davalı ...'in ...
 

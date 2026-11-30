@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2020/28 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560785300)
+
 İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, davacının açtığı davada, mahkemenin yetkili olmadığı anlaşılmakla; açılan davanın, HMK'nın 115/2. maddesi uyarınca aynı kanunun 114/1-(ç) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden reddine, mahkemenin yetkisizliğine karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Bu durumda ilk derece mahkemesinin davalı ... yönünden yetki itirazının kab
 HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacılar vekillerinin istinaf istemlerinin ayrı ayrı KISMEN KABULÜNE,2-Bakırköy 7. Asliye Ticaret Mahkemesi'nin 21/09/2018 gün ve 2017/199 Esas, 2018/855 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-3 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559876800)
 
 Dava, genel kredi sözleşmesine dayalı alacağın tahsili için yapılan takipten dolayı borçlu olunmadığının tespiti davasıdır.
 
@@ -43,6 +47,8 @@ Hesap kat ihtarında belirtilen alacak miktarı dikkate alınarak ve müteselsil
 
 ## İstanbul BAM 13. HD 2019/1540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539349200)
+
 İİK 72/1 maddesinde; borçlunun icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabileceği, İİK 72/2 maddesinde ; icra takibinden önce açılan menfi tespit davasına bakan mahkemenin talep üzerine alacağın % 15'inden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebileceği düzenlenmiştir. Hukuk Genel Kurulu'nun 23/02/2000 Tarihli, 2000/12-49 Esas,2000/94 Karar sayılı kararı ile ; " ihtiyati haciz ise İİK 257 vd maddelerinde düzenlenmiş, rehinle temin edilmemiş ve vadesi gelmemiş alacaklar ile muayyen ikametgahı bulunmayan, mal kaçıran borçlular için vadesi gelmemiş alacakları temin bakımından borçlunun mallarının ve haklarının üzerine konulan tedbir niteliğinde bir işlemdir.İİK 264. Maddesinde ihtiyati haciz yaptıran alacaklının 7 gün içerisinde takip talebinde bulunması veya dava açması zorunluluğu içeren hükümlerden de anlaşılacağı üzere ihtiyati haciz ve icra takibi ayrı ayrı hukuki sonuçlar doğurur.Bu nedenle ihtiyati haciz icra takip işlemi olmayıp yapılacak icra takibinden veya açılacak davadan önce uygulanan ve HMK 101.
 Ve bunu izleyen maddelerde düzenlenen ihtiyati tedbir benzeri daha etkili bir tedbir işlemi olduğundan İİK 289. Maddesinde öngörülen takip yasağından sayılmaz.İhtiyati haczin TTK 662. Maddesinde zamanaşımın kesen sebepler arasında belirtilen takip talebi niteliğinin bulunmadığı, bu işlemlerin ayrı hukuki sonuçlar doğuracağı, dolayısıyla zamanaşımını kesmeyeceği, HGK'nun 22/06/1966 T, 805 Esas-475 Karar sayılı kararında kabul edilmiş olup uygulama bu doğrultudadır, sözü edilen karar ve zamanaşımı uygulaması da ihtiyati haczin icra takip işlemi olmadığı hususundaki görüşünün doğruluğunu kanıtlamaktadır" denilmiş, ihtiyati haczin bir icra işlemi olmadığı vurgulanmıştır. İİK 72/2' de takipten önce açılan menfi tespit davasında "icra takibinin durdurulması" hakkında ihtiyati tedbir kararı verilebileceği düzenlenmekle, ihtiyati haciz kararının icra işlemi mahiyetinde bulunmadığından ve Bakırköy 6.
 
@@ -51,6 +57,8 @@ Asliye Ticaret Mahkemesinin 2018/1160 Esas sayılı dosyasından verilen tedbir 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden borçlu ...' in istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2019/1449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547314400)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Davacı tarafça davacı ile davalı tarafın ... Mah. ... Sk. ... ada ... parselde kayıtlı inşaatta bulunan asansörün yapılması için 10/07/2018 tarihinde anlaştıklarını, anlaşma gereği müvekkiline 10.000,00 TL nakit, ... Bankası Taşdelen Şubesi 'ne ait 30/05/2019 keşide tarihli 8006264 seri nolu ve 15.000,00 TL bedelli 30/01/2019 keşide tarihli ... seri nolu 15.000,00 TL bedelli ve 26/09/2019 tarihinde 2.000,00 TL nakit olmak üzere 42.000,00 TL ödeme edimini zamanında yerine getirdiğini, ancak asansör yapım ediminin davalı tarafça yerine getirilmediğini, davanın açıldığı tarih itibariyle çeklerin ibraz edilmediğini belirterek 15/07/2019 keşide tarihli 15.000,00 TL bedelli çekin takibe konulmaması ve üçüncü kişilere devrinin önlenmesi amacıyla tedbir kararı verilmesini ve davalı tarafa borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 Mahkemece 7155 sy 23'ncü maddesi ile eklenen 6325 sy m.18/A-2 maddesi uyarınca dava dilekçesi karşı tarafa tebliğe çıkarılmamış, davacı vekiline, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dosyaya sunması için 1(bir) hafta kesin süre verilmesine, verilen kesin süre içerisinde arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğinin dosyaya sunulmaması halinde davanın usulden reddedileceği tensip zaptının tebliği ile ihtar edilmiş ve TTK nun 5/A maddesindeki düzenleme ile talep sonucuna değil dava konusuna açıkça vurgu yapılarak dava konusunun bir miktar paranın ödenmesi olması şartı aranmış olduğu, menfi tespit davalarının esas itibariyle bir miktar paranın ödemesine ilişkin olmaları da dikkate alındığında dava şartı arabuluculuk kapsamında kaldığının kabulü gerektiği gerekçesi ile dava şartı yokluğu sebebiyle davanın usulden reddine karar verilmiştir.
@@ -61,6 +69,8 @@ Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir ha
 
 ## İstanbul BAM 19. HD 2018/1136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412674500)
+
 Davacı, kimlik bilgileri kullanılarak sahte ve taklit imzalar ile tüketici kredisi sözleşmesi imzalandığını, kredi kullanıldığından ve kredi borcunu ödemediğinden bahisle davalı banka tarafından aleyhine icra takibi başlatıldığını, oysa takibe dayanak olan tüketici kredi sözleşmesini imzalamadığı gibi davalı bankadan böyle bir kredi kullanmadığını ileri sürerek borçlu olmadığının tespitini, aleyhindeki takibin iptaline, icra takibinin durdurulmasına, aleyhindeki haciz ve satış kararlarının kaldırılmasına, icra dosyasına yatan paranın alacaklıya ödenmemesi yönünde teminatsız veya teminat mukabilinde ihtiyati tedbir kararı verilmesini talep ve dava etmiştir.
 
 İstanbul 16. Asliye Ticaret Mahkemesi 02/02/2018 tarih, 2018/112 Esas sayılı "Takipten sonra açılan menfi tespit davasında takibin durdurulmasına yönelik tedbir kararı verilmesinin İİK 72 maddesi gereğince mümkün olmaması nedeniyle reddine, icra veznesindeki paranın alacaklıya ödenmesine yönelik tedbir talebinin celbi istenilen dosyaların dönüşüne müteakip değerlendirilmesine karar verildi." kararı davacı tarafından istinaf edilmiştir.
@@ -70,6 +80,8 @@ Davacı, kimlik bilgileri kullanılarak sahte ve taklit imzalar ile tüketici kr
 İstanbul 16. Asliye Ticaret Mahkemesi 02/02/2018 tarih, 2018/112 Esas sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2018/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417470600)
 
 …
 

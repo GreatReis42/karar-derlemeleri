@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/634 E., 2023/2944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015393100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın maddi tazminat bakımından reddine, manevi tazminat bakımından kısmen kabulü ile ... için 5.000,00 TL, ... için 5.000,00 TL, ... için 20.000,00 TL manevi tazminatın başvuru dilekçesinin tebliğ edildiği 22/03/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idareden alınarak davacılara ödenmesine, fazlaya ilişkin manevi tazminat talebi bakımından davanın reddine karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ Maddi tazminat istemi yönünden davanın reddi, manevi tazminat istemleri yön�
 
 ## Danıştay 10. D. 2022/1207 E., 2023/2850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010063000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dosyadaki bilgi ve belgeler ile Adli Tıp Kurumu raporundaki açıklamaların değerlendirilmesinden, sağlık hizmeti sunumunda davalı idareye atfı kabil bir kusur olmadığının, bu anlamda, meydana gelen zararlı sonuç ile idari faaliyet arasında uygun illiyet bağı tespit edilemediğinin anlaşıldığı, tazmin sorumluluğu için gerekli koşulların tahakkuk etmediği sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ Maddi tazminat istemi yönünden davanın reddi, manevi tazminat istemleri yön�
 Temyizen incelenen kararın davanın reddine yönelik kısmı usul ve hukuka uygun olup …
 
 ## Danıştay 10. D. 2021/3524 E., 2023/2428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997521200)
 
 …
 
@@ -69,6 +75,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 
 ## Danıştay 8. D. 2019/1267 E., 2023/2088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004331300)
+
 DÜŞÜNCESİ : Dava; 10/01/2019 tarihli ve 30651 sayılı Resmi Gazete'de yayımlanan Hacettepe Üniversitesi Fizik Tedavi ve Rehabilitasyon Fakültesi kurulması hakkındaki 567 sayılı Cumhurbaşkanı Kararının, Fakültenin adında yer alan “Fizik Tedavi” ibaresi yönünden iptali istemiyle açılmıştır. 1219 sayılı Tababet Şuabatı Sanatlarının Tarzı İcrasına Dair Kanun'un 1'inci maddesinde, Türkiye Cumhuriyeti'nde hekimlik yapmak ve her ne suretle olursa olsun hasta tedavi edebilmek için Tıp Fakültesinden diploma almanın şart olduğu, 8'nci maddesinde ise, Türkiye'de hekimlik yapmak için bu Kanunda gösterilen nitelikleri taşıyanların, genel olarak hastalıkları tedavi hakkının bulunduğu hükme bağlanmak suretiyle, Tıp Fakültesi mezunu hekimlerin hastaları tedavi ve buna bağlı reçete düzenleme yetkisinin kapsamı belirlenmiştir.
 
 …
@@ -76,6 +84,8 @@ DÜŞÜNCESİ : Dava; 10/01/2019 tarihli ve 30651 sayılı Resmi Gazete'de yayı
 Açıklanan nedenlerle, dava konusu Cumhurbaşkanlığı Kararının “Fizik Tedavi” ibaresi yönünden iptaline karar verilmesi gerektiği görüşüyle çoğunluk kararına katılmıyorum.
 
 ## Danıştay 10. D. 2022/1466 E., 2023/1603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993636300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
@@ -89,6 +99,8 @@ tarihinde açılan iş bu davada süre aşımı bulunduğu gerekçesiyle davanı
 Davanın süre aşımı nedeniyle reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/8550 E., 2023/1492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990137800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dosya kapsamında yer alan Adli Tıp Kurumu raporuna istinaden, davacılardan …'ya Muğla Sıtkı Koçman Üniversitesi Hastanesinde yapılan müdahale esnasında oluşan zararın davalı idarenin hizmet kusurundan kaynaklandığı ve bu zararın davalı idarece tazmin edilmesi gerektiği gerekçesiyle davacılardan … bakımından maddi tazminat isteminin kısmen kabulü ile toplam 1.238.408,88 TL maddi tazminatın davalı idareden alınarak adı geçen davacıya verilmesine, fazlaya ilişkin maddi tazminat istemi ile yol, özel ders ve tedavi giderlerine dair maddi giderim istemlerinin ise reddine, manevi tazminat istemlerinin kabulü ile davacılardan … için; 300.000,00 TL, … ve … için ayrı ayrı 100.000,00 TL, … ve … için ayrı ayrı 50.000,00 TL olmak üzere toplam 600.000,00 TL manevi tazminatın davalı idareden alınarak davacılara verilmesine karar verilmiştir.
 
@@ -122,6 +134,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin … İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2022/5357 E., 2023/1227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988346000)
+
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak Karadeniz Teknik Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen rapor hükme esas alınarak davacının rahim bölgesinde 11/02/2017 ve 27/05/2019 tarihli tomografilerde karmen kanül ucuna ait görünüme rastlanıldığı, dolayısıyla karmen kanül ucunun 11/02/2017 tarihinden önce şahsın vücuduna girdiği ve 27/11/2019 tarihine kadar şahsın vücudunda kalmış olduğu, söz konusu yabancı cismin ne zaman ve kim tarafından uygulandığı ve unutulduğu tam olarak bilinmemekle birlikte, davacının tedavi süreci dikkate alındığında, 04/09/2015 tarihli ameliyat esnasında unutulabileceği, davacının o dönemde başka bir operasyon geçirmediği, söz konusu yabancı cismin rahim bölgesine başka bir şekilde girmesine imkan ve ihtimal olmadığı, davacının unutulan yabancı cisim nedeniyle 27/11/2019 tarihine kadar bir çok defa hastanelere gitmek zorunda kaldığı, davacıya verilen sağlık hizmetinin eksiksiz olduğundan söz etmeye imkan bulunmadığı, davalı idarenin olayda hizmet kusurunun bulunduğu gerekçesiyle davacının 2.000,00 TL maddi tazminat istemiyle 40.000,00 TL manevi tazminat isteminin kabulüne,
 anılan tutarların, dava tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine, fazlaya ilişkin maddi ve manevi tazminat istemleri yönünden ise davanın reddine karar verilmiştir.
@@ -140,6 +154,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin … İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2022/8562 E., 2023/215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971909400)
+
 …
 
 adresinde bulunan evdeki çıkan yangın sonucu …
@@ -157,6 +173,8 @@ soruşturmalar sonucunda olayda sağlık hizmetlerinin yürütülmesinde hizmet 
 
 ## Danıştay 10. D. 2021/7109 E., 2023/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912807200)
+
 Davacı tarafından, dava konusu olay nedeniyle sanık … hakkında … Ağır Ceza Mahkemesi'nin E: … sayılı dosyasında açılan ceza davasında mahkumiyet kararı verildiği ve verilen kararın kesinleştiği, dava konusu olay neticesinde %37 malul hale gelmesinin askerlik hizmeti sırasında maruz kaldığı kötü muamele neticesinde gerçekleştiğinin sabit olduğu, eksik inceleme neticesinde verilen Mahkeme kararının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -169,12 +187,16 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 10. D. 2019/10560 E., 2022/5954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941038600)
+
 Sağlık Uygulama Tebliğinin 1.9.1. maddesinin 7. fıkrasındaki değişiklikle Kurumla sözleşmeli/protokollü vakıf üniversiteleri ile özel sağlık kurum ve kuruluşları tarafından yatarak tedavilerde aynı başvuru numarası altında yapılan Kurumca karşılanan sağlık hizmeti bedellerinin toplamının 100,00-TL' yi aşması halinde bu hizmetlerin Sağlık Uygulama Tebliği kodları ile ekleri de belirtilerek kurumca fiyatlar ve ilave alınan ücretlerin belirtilmesinin istendiği, bu bilgileri içeren "hastaya sunulmuş olan hizmetleri ve ilave ücreti gösterir belgenin Ek-1/B" hastaya verilmesinin zorunlu olduğu yönünde düzenleme yapıldığı, Sağlık Uygulama Tebliğinde ayakta tedavilerde bu belgenin verilme zorunluluğu söz konusu değişiklik ile kaldırıldığı davacı tarafından iddia edilse de 15/5/1987 tarihli ve 3359 sayılı Sağlık Hizmetleri Temel Kanununa ve 11/10/2011 tarihli ve 663 Sayılı Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 8 nci ve 40 ncı maddelerine dayanılarak hazırlanan "Hasta Hakları Yönetmeliğiin "tanımlar" başlıklı 4. maddesinin e) bendinde "Hasta hakları:
 Sağlık hizmetlerinden faydalanma ihtiyacı bulunan fertlerin, sırf insan olmaları sebebiyle sahip bulundukları ve Anayasa, milletlerarası andlaşmalar, kanunlar ve diğer mevzuat ile teminat altına alınmış bulunan haklarını" ifade ettiği, "bilgi isteme" başlıklı 7. maddesinde "Hasta, sağlık hizmetlerinden nasıl faydalanabileceği konusunda bilgi isteyebilir. Bu hak, hangi sağlık kuruluşundan hangi şartlara göre faydalanılabileceğini, sağlık kurum ve kuruluşları tarafından verilen her türlü hizmet ve imkanın neler olduğunu ve müracaat edilen kuruluşta verilen sağlık hizmetlerinden faydalanma usulüne öğrenme haklarını da kapsar.
 Bütün sağlık kurum ve kuruluşları, hastayı birinci fıkra uyarınca bilgilendirmek için yeterli teknik donanımı haiz birimi oluşturmak; bu birimde, hastaya kesin ve yeterli bilgi verebilecek nitelik ve ehliyete sahip personeli daimi olarak istihdam etmek ve hastanın ihtiyacı olan birimlere kolayca ulaşabilmesini temin etmek üzere, kuruluşun uygun yerlerinde bilgilendirici tabela, broşür ve işaretler bulundurmak gibi tedbirleri almak zorundadırlar." düzenlemesine yer verildiği," kayıtları inceleme" başlıklı 16. maddesinde "Hasta, sağlık durumu ile ilgili bilgiler bulunan dosyayı ve kayıtları, doğrudan veya vekili veya kanuni temsilcisi vasıtası ile inceleyebilir ve bir suretini alabilir.
 Bu kayıtlar, sadece hastanın tedavisi ile doğrudan ilgili olanlar tarafından görülebilir." düzenlemeleri kapsamında sağlık hizmetlerinden faydalanma ihtiyacı bulunan fertlerin teminat altına mevzuatla alınan haklarının düzenlendiği "Hasta Hakları Yönetmeliğine" göre hasta sağlık durumu ile ilgili bilgileri bulunan dosyasını ve kayıtlarını doğrudan veya vekili/ kanuni temsilcisi vasıtası ile inceleyip bir suret alabileceği göz önüne alındığında ayakta tedavilerde fertlerin her zaman kendilerine sunulan hizmet konusunda ayrıntılı fatura sağlık hizmeti sunucundan isteyebileceğine ilişkin yönetmelik hükmü karşısında Tebliğin dava konusu edilen bu düzenlemesinde maddelerinde dayanağı mevzuata aykırılık görülmemiştir.
 
 ## Danıştay 10. D. 2019/5514 E., 2022/5269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891510600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, davanın reddine, kararın verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca reddolunan maddi tazminat tutarı üzerinden belirlenen 10.750,00 TL ve reddolunan manevi tazminat üzerinden duruşmalı işler için belirlenen 1.510,00 TL olmak üzere toplam 12.260,00 TL vekalet ücretinin davacılardan alınarak davalı idareye verilmesine karar verilmiştir.
 
@@ -189,6 +211,8 @@ yüzeysel olduğu, onamda başka bir operasyon ile birlikte ve genel anestezi al
 Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 10. D. 2019/5545 E., 2022/4873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881612500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Adli Tıp Kurumu Başkanlığı ...
 
@@ -205,6 +229,8 @@ Bu durumda, Adli Tıp Kurumunun ilgili üst kurulundan veya üniversitelerin (An
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı tarafından yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2017/2922 E., 2022/4847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879629800)
 
 İlk Derece Mahkemesi kararının özeti: (Kapatılan) Askeri Yüksek İdare Mahkemesi … Dairesince; davacının maddi zararının tespiti için yaptırılan bilirkişi incelemesi sonucu hazırlanan ve davacının maddi tazminat hak edişi bulunmadığı yönündeki bilirkişi raporu esas alınarak davacının maddi tazminat isteminin reddine, davacının olay nedeniyle duyduğu ve ömür boyu duyacağı acı ve üzüntüyü kısmen de olsa giderebilmek amacıyla olayın meydana geliş şekli, tarihi ve zararın derecesi dikkate alınarak manevi tazminat isteminin kabulüne karar verilmiştir.
 

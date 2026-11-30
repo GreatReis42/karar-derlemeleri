@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882893600)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 15.12.2022 tarihli ek kararında; " İİK'nın 50/1. maddesine göre, para ve teminat borçlarına ilişkin icra takiplerinde yetkili icra dairesi, HMK'nın 447/2. maddesi atfıyla aynı Kanun'un yetkiye dair hükümleri kıyas yoluyla uygulanmak suretiyle belirlenir. Buna göre, bonoya dayalı takip, genel yetkili yer olan borçlunun yerleşim yerindeki icra dairesinde (HMK.
 
 …
@@ -32,6 +34,8 @@ Yetkili mahkemenin yerleşim yeri mahkemesi olduğu belirtilmiştir. Küçükçe
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun esastan reddine …
 
 ## Adana BAM 9. HD 2023/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913784500)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine Mersin 1. İcra Müdürlüğü'nün ... esas sayılı takip dosyasında ilamsız icra takibinde bulunduğunu, ödeme emrinde borcun varlığıyla iddia olunan evraktan dolayı 65.068,33.TL'nin asıl borç ve ferileri ile birlikte 102.810,26.TL borçlu bulunulduğunu iddia ettiğini, müvekkilinin, alacaklı ile hiçbir şekilde hukuki ve ticari irtibatının olmadığını, bu borcu kabul etmediğini, bu nedenle borca ve ferilerine kesin olarak itiraz ettiklerini ancak İcra Müdürlüğü tarafından süresinde itiraz yapılmadığı gerekçesi ile itirazın reddedildiğini ileri sürerek Mersin 1. İcra Müdürlüğü'nün ...
 
@@ -66,6 +70,8 @@ Hukuk Dairesi'nin 2021/7395 Esas, 2022/198 Karar sayılı kararı) Yukarıdaki m
 
 ## İstanbul BAM 16. HD 2022/2083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842948100)
+
 İLK DERECE MAHKEMESİNİN KARARI: "....Davanın kabulü ile davacıların İstanbul Anadolu ... İcra Müdürlüğünün ...
 
 …
@@ -93,6 +99,8 @@ Dosya kapsamındaki bilgi ve belgelerden; davalı alacaklı tarafından davacın
 
 ## İstanbul BAM 16. HD 2022/1932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834908800)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 4.Asliye Ticaret Mahkemesi'nin 15.01.2019 tarih ve 2014/1447 Esas - 2019/24 Karar sayılı kararıyla; "... davacı şirketi temsile yetkili olan kişilerin ... ve ... olduğu, dava konusu çekin arka yüzünde davacı şirketi kaşesi üzerinde ise sadece ...'in imzasının bulunduğu tespit edilmiştir.
 
 …
@@ -104,6 +112,8 @@ Davacı şirketin çift imza ile temsil edilmesine rağmen somut olayda çekte d
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842676800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/12/2019 tarih 2018/531Esas 2019/1421 Karar sayılı kararında;" Dava; davalı tarafından hisse devri için verdiğini iddia ettiği bedelin sebepsiz zenginleşme hükümlerine göre iadesi için başlattığı takip nedeniyle menfi tespit istemi olup, davacıya ödenen paranın miktarında uyuşmazlık olmayıp, Uyuşmazlık; bu hisse devri bedelinin hisseyi devreden davacıya mı yoksa şirkete mi yapılması gerektiği, davacının sebepsiz zenginleşip zenginleşmediği noktalarında toplanmaktadır.İcra dosyası, hisse devir sözleşmesi, şirketin pay defteri, sicil kayıtları celp ve ibraz edilmiş, bildirilen tanık dinlenmiştir.Şirketin 14/05/2015 tarihli Genel Kurul Toplantı tutanağının incelenmesinde; şirket ortakları tarafından alınan karar uyarınca şirket ortağı ...'un ve ...'un hisselerinin davalı ...'e devrine karar verildiği, bu kararın noter tasdikinin yapıldığı anlaşılmıştır.Yine şirketin 14/10/2017 tarihli,20/03/2018 tarihli Genel Kurul Toplantı tutanaklarında davalı ...'in şirket ortağı sıfatıyla imzasının bulunduğu anlaşılmıştır.
 
@@ -118,6 +128,8 @@ Menfi tespit davalarında ispat yükü kural olarak alacaklı olduğunu iddia ed
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/1864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822797100)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince 30/06/2022 tarihli ara kararında; "İİK'nun 72/3 maddesine göre icra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yoluyla takibin durdurulmasına karar verilemeyeceği düzenlenmiş olup, işbu dava icra takibinden sonra açılan menfi tespit davası niteliğinde olduğundan davacının yerinde görülmeyen takibin durdurulması talebinin reddine" karar verilmiştir.
 
@@ -165,6 +177,8 @@ Davacı vekilinin İlk Derece Mahkemesi ara kararına ilişkin istinaf başvurus
 
 ## İstanbul BAM 44. HD 2022/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811368100)
+
 Davacı tarafça, kendisine icra dosyasından kambiyo senetlerine özgü ilamsız icra ödeme emri gönderildiğini, icra takibine konu senet üzerindeki yazının da, imzanın da kendisine ait olmadığını, yapılacak yazı ve imza incelenmesi ile de gerçek durumun ortaya çıkacağını belirterek , davacının davalıya borcu olmadığının tespiti ile, öncelikle HMK 209 uyarınca teminatsız olarak takibin durdurulmasına tedbiren karar verilmesini istemiş, mahkemece takibin durdurulmasına yönelik ihtiyati tedbir talebinin İİK 72. maddesi uyarınca reddine kararı verilmiş, iş bu karar davacı vekilince istinaf edilmiştir. Davacı taraf sahte bonolara ilişkin alacaklı görünen davalıya teminat olarak ipotek alacağı tesis edildiğini ve bu ipotek alacağının daha sonra müşteri çekleri ile ödenmesi ile ipoteğin fekkedildiğini ve davalının sahte bonoları teslim etmeyerek senedin zorunlu unsurlarını kendisi doldurmak suretiyle icra takibine konu ettiğini ve mahkemece maddi vakıaların yanlış tespit edildiği iddiasında ise de, temelde mahkemece yapılan hatalı bir tespit bulunmadığı, ipoteğin fekkine yönelik iddianın yargılama gerektirdiği ve sonuç olarak sahtelik iddiasını aynı vakıada bulunduğu görülmüştür.
 6100 Sayılı HMK'nın 209. maddesi; "MADDE 209- (1) Adi bir senetteki yazı veya imza inkâr edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz. (2) Resmî senetlerdeki yazı veya imza inkâr edildiğinde, senetteki yazı veya imzanın sahteliği, ancak mahkeme kararıyla sabit olursa, bu senet herhangi bir işleme esas alınamaz. (3) Senede dayanılarak verilmiş olan ihtiyati tedbir, o senet hakkındaki sahtelik iddiasından etkilenmez ve gerektiğinde senet sahibi haklarının korunması için yeni tedbirler talep edebilir." Şeklindedir. 2004 Sayılı İİK'nın 72. maddesinin konuyla ilgili kısmı ise; "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir. İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir.
 
@@ -179,6 +193,8 @@ Bu maddeye göre “adi bir senetteki yazı veya imza inkar edildiğinde, bu kon
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 16. Asliye Ticaret Mahkemesi'nin 10/06/2022 tarih ve 2022/396 E. sayılı ara kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777147600)
 
 Yüksek Mahkeme kararlarının yerleşik kararlarının hasız ve yersiz davanın reddine karar verilmesi yönünde olduğu bilirkişi raporuyla açıklığa kavuştuğunu, Yüksek Yargıtayın yerleşik kararlarında, menfi tespit davasında;
 "haciz sırasında, borcun kabul edildiğine dair" borçlu tarafından verilen "taahhüt beyanının" gözetilerek menfi tespit davasının "reddine" karar verilmesi gerektiğini kabul ettiğini, davacı-borçlu, sonradan menfi tespit davası konusu etmeye çalıştığı borcuna mahsuben, davalı- alacaklıya birçok ödemeler yapmış olup borcunu bu şekilde de kabul etmiş olduğunun anlaşılmasına rağmen; kabul etmiş olduğu aynı borç hakkında menfi tespit davası açmaya hakkının bulunmadığı Yüksek Yargıtayın yerleşik kararlarıyla açıkça kabul edildiğini, Yüksek Yargıtayın kararları ve davacı-borçlunun "borcunun olmadığından bahisle" menfi tespit davası konusu yapmaya çalıştığı çekle ilgili birçok ödemeler yaptığına ilişkin ödeme dekontları yargılama sırasında taraflarınca Yerel Mahkemeye ibraz edildiğini, görüldüğü gibi davacı, alacaklı davalıya olan borcunu kabul ettiğinden dolayı, davalı-alacaklı vekili olan taraflarına dosyadaki borcuna mahsuben toplam 29.412,00-TL ödeme yaptığını, Yüksek Mahkemenin, aynı şekilde, kıyasen, takip hukukuna ilişkin İİK.m.

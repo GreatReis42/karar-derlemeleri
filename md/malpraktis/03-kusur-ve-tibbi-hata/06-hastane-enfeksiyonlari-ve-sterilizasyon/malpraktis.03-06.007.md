@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2012/24143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754256400)
+
 Davacılar vekili, müvekkillerinin eşi ve babaları olan müteveffa ... davalılar tarafından 26.09.2009 tarihinde endovasküler greft uygulaması yapıldığını, ameliyat sonrası CRP değerleri ve ateşi düşmediği halde 27.07.2009 tarihinde taburcu edildiğini, taburcu sonrası her geçen gün durumunun kötüleştiğini, davalılar tarafından antibiyotik tedavisine karar verildiğini, bu tedavinin hastanın hastaneye yatışı yapılmak suretiyle gerçekleştirilmesi gerektiği halde, davalılarca hastanede yatmasına gerek olmadığının söylenerek kayıtlarda yatış yapılmış gösterilerek hastaneye her gün gidilmek suretiyle bu tedavinin uygulandığını, tedavi sonucu durumun kötüleşmeye devam etmesi nedeniyle 07.08.2009 tarihinde lökosit sintigrafisi çekilmesine karar verildiğini, 17.08.2009 tarihinde hastanını fiilen hastaneye yatışının yapıldığını, 18.08.2009 tarihinde de vefat ettiğini, davalıların kusurlu eylemleri ve tıbbi hataları nedeniyle vefat ettiğini belirterek; eş için 30.000 TL çocukların her biri için 20.000 TL olmak üzere toplam 110.000 TL manevi tazminatın faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı doktorlar savunmalarında; hastaya yapılan tedavi sürecinde bir kusurlarının bulunmadığını belirterek davanın reddini dilemişlerdir.
@@ -41,6 +43,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın da
 
 ## Yargıtay 13. HD 2012/12808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755230400)
+
 Davacı, karın yağlarının alınmak sureti ile vücudunun şekillendirmek amacı ile davalı doktor ile anlaştığını, ameliyat sonrası karın örtüsü apsesine maruz kaldığını, ikinci kez ameliyat olmak zorunda kaldığını, iki ay boyunca sürekli tedavi altında kaldığını, ruhsal bunalımlar geçirdiğini ileri sürerek 10.000,00 Tl maddi ve 100.000,00 Tl manevi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -54,6 +58,8 @@ Somut olayda; alınan Adli Tıp raporunda " ..davacının daha önce kolesistekt
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624518800)
 
 Davacı, 18/05/2007 tarihinde ağrı ve mide bulantısı şikayetiyle davalı ...Hastanesine başvurduğunu, hastanenin sahibi genel cerrahi uzmanı olan Doktor ...'ın ameliyat ile hem kist hem de apandisitinin alındığını, bir gün hastanede kaldıktan sonra, 10 gün sonra dikişlerinin alınması için gelmesi söylenerek taburcu edildiğini, 3 gün sonra durumunun ağırlaştığını, tekrar aynı hastaneye gittiğini, ameliyat yerinin iltihaplandığı söylenerek geri gönderildiğini, şikayetlerinin devam etmesi üzerine SSK Kocaeli Hastanesine başvurduğunu, oradan Kocaeli Üniversitesi Tıp Fakültesi Hastanesine sevk edildiğini, burada ameliyat yerinden iltihaplı kan geldiğinin görülmesi üzerine ameliyat edildiğini ve ...
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden dav
 
 ## Yargıtay 4. HD 2011/10369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003498800)
+
 Dava, davacıların murisinin genel anestezi esnasında ölümü nedeniyle davalı doktor ve Sağlık Bakanlığından maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -82,6 +90,8 @@ Davaya konu edilen olayda davalı doktorun görevi sırasında gerekli tedaviyi 
 SONUÇ: Davalı ...’nün karar düzeltme isteğinin kabulüne, Dairemizin 2010/9888 Esas, 2011/2680 Karar sayılı 16/03/2011 günlü ilamının davalı ...’ye yönelik onama bölümünün kaldırılmasına ve kararın yukarıda gösterilen nedenle de BOZULMASINA ve karar düzeltme talep eden davalıdan peşin alınan harcın istek halinde geri verilmesine 12/10/2011 gününde oyçokluğuyla karar verildi.
 
 ## Yargıtay 13. HD 2010/5860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773089200)
 
 Davacılar, murisleri ...'ın davalı şirketin işlettiği hastanede davalı doktor Tarık tarafından mide fıtığı teşhisi ile 4.6.2004 tarihinde laparoskopik yöntemle ameliyat edildiğini, ağrıları devam ettiği halde 11.6.2004 tarihinde taburcu edildiğini, ertesi günü 12.6.2004 tarihinde yükset ateş, şiddetli karın ve başağrısı şikayeti üzerine ... Tıp Fakultesine müracaat ettiklerini, bir dizi operasyon geçirdiğini ancak ilk operasyondaki davalıların kusurları ve uygulanan hatalı tedavi sonucu mide delinmesi ve gelişen enfeksiyon nedeni ile 30.6.2004 tarihinde öldüğünü ileri sürerek, maddi ve manevi tazminatın faizi ile ödetilmesine karar verilmesini istemişlerdir.
 
@@ -99,6 +109,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle davacılar yararın
 
 ## Yargıtay 15. HD 2010/5692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778192400)
+
 Davacı, burnuna davalılardan Plastik ve Rekonstrüktif Cerrahi Uzmanı Op.Dr. .. tarafından estetik ameliyat yapıldığını, ancak adı geçen doktorun kusuru ve mesleki yetersizliği sonucu burnunun çöktüğünü ve eskisinden de çirkin bir hal aldığını, diğer davalı ...–Mesa Mesken San. A.Ş.’nin ise B.K.’nın 55. maddesi uyarınca istihdam eden sıfatıyla ortaya çıkan zarardan sorumlu olduğunu ileri sürerek 5.000,00 TL maddi, 155.000,00 TL manevi tazminatın davalılardan müştereken ve mütesessilen tahsilini istemiş, davalılar ise; davacıya yapılan ameliyatta herhangi bir kusurları olmadığını, meydana gelen olumsuz sonucun bir komplikasyon olarak değerlendirilebileceğini, gereken özen yükümlülüğünün gösterildiğini belirterek davanın reddini savunmuşlar, mahkemece, alınan Adli Tıp Kurulu raporu doğrultusunda verilen red kararı davacı vekilince temyiz edilmiştir.
 
 …
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin diğer temy
 …
 
 ## Yargıtay 13. HD 2009/12902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834716500)
 
 Davacı, gözlerindeki katarak rahatsızlığı nedeni ile 27.11.2004 tarihinde davalı doktor tarafından ameliyat edildiğini, ancak ameliyat sonrasında görme fonksiyonunu kaybettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 YTL maddi, 100.000,00 YTL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -128,6 +142,8 @@ mahkeme ve Yargıtay denetimine elverişli rapor alınarak, sonucuna göre karar
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/12665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834170400)
 
 Davacılar, davalı hastanede davacı ...'nun ikiz bebek dünyaya getirdiğini, davalı ...'ın bebeklerin tetkik ve gözetiminden sorumlu doktor olduğunu, bu bebeklerden ... bebeğin damakta çatlak ve normalden küçük olduğu, “ pierre Robin Sendromu “ ile doğduğunun tesbit edildiğini, sağılan sütün özel biberonla bebeğe verilirken solunum düzensizliği ortaya çıkınca ağızdan mideye 6 french boyutunda beslenme tüpünün takıldığını, diş hekimliği fakültesince yapılan muayenesinde prototez damak takılarak burundan tüp kullanmanın daha doğru olacağının bildirilmesi üzerine, davalı doktor Özlem tarafından davalı hastanede 6 french tüp bulunamayınca, 8 french tüpün burundan takıldığını, film çekilmeden tüpün itilerek sabitlendiğini, 18.12.2004 tarihinde huzursuzlukları devam eder şekilde taburcu edildiğini, ancak ertesi günü karında şişlik ile sarı ve yeşil renkte kusmaya başlayınca davalı doktorları telefonla aradıklarını, gaz sancısı olabileceğini bildirdiklerini, ancak şikayetler devam edince 20.12.2004 günü hastaneye götürdüklerini, ve ... bebeğin midesinin delindiği söylenip acilen ameliyata alındığını, akabinde de enfeksiyona dayalı ameliyatlar geçirdiğini, yenidoğan bebeğe büyük tüp
 takılması ve midedeki konumunun izlenmemesi ve ciddi takip edilmemesi nedeni ile davalıların kusurlu olduklarını, uygulanan hatalı tedavi sonucu zarara uğradıklarını ileri sürerek, maddi ve manevi tazminata karar verilmesini istemişlerdir.
@@ -146,6 +162,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle davacılar yararın
 
 ## Yargıtay 13. HD 2007/13689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840237400)
+
 Davacı, davalı doktor tarafından tesbit edilen gebeliğinin, talebi üzerine 20.4.2000 tarihinde kürtajla sona erdirildiğini, ancak 15.5.2000 tarihinde karın ağrısı ve tansiyon düşüklüğü şikayeti ile hastaneye kaldırıldığını, sekiz haftalık dış gebelik teşhisi ile acilen ameliyat edildiğini, davalı tarafından dış gebeliğin zamanında tesbit edilememesi nedeniyle hayati tehlike atlattığını ileri sürerek, 2.650.000.000 TL maddi, 10.000.000.000 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle birlikte ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davacıda tesbit edilen beş hafta dört günlük iç gebeliği, gerekli özeni göstererek 20.4.2000 tarihinde kürtajla sona erdirdiğini, 1.5.2000 tarihinde kontrole gelen davacının, herhangi bir şikayetinin bulunmadığını beyan ettiğini, dış gebelik ve rahim içi gebeliğin farklı tıbbi vakıalar olduğunu, davacının kendisine müracaat nedeninin rahim içi gebelik olduğunu, dış gebelik belirtilerinin yapılan kürtajdan 3-4 hafta sonra ortaya çıktığını, olayda kusur ve ihmalinin bulunmadığını savunarak, davanın reddini dilemiştir.
@@ -160,6 +178,8 @@ O halde HUMK’nun 281. maddesinde belirtilen ve Dairemize ait 16.9.2003 tarihli
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/7045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841456600)
 
 Davacılar vekili, davacı ...'nun hemoroid rahatsızlığı nedeniyle davalı doktora müracaat ettiğini, davalı doktorun muayenehanesinde hiçbir steril ortam olmadan ve gerekli tedbirleri almadan ve ateşinin yüksek olduğunuda söylemesine rağmen 24.5.1998 tarihinde ameliyat ettiğini, rahatsızlığının devam etmesi üzerine 28.5.1998 tarihinde tekrar davalı doktor tarafından ameliyat edildiğini, ancak durumunun dahada kötüleşmesi üzerine ertesi ...
 
@@ -179,10 +199,14 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklana nedenlerle; davalının temyiz
 
 ## İstanbul BAM 13. HD 2026/1351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215827200)
+
 2827 sayılı Nüfus Planlaması Hakkında Kanun'un “Gebeliğin sona erdirilmesi” başlıklı 5. maddesi; “Gebeliğin onuncu haftası doluncaya kadar annenin sağlığı açısından tıbbi sakınca olmadığı takdirde istek üzerine rahim tahliye edilir. Gebelik süresi, on haftadan fazla ise rahim ancak gebelik, annenin hayatını tehdit ettiği veya edeceği veya doğacak çocuk ile onu takip edecek nesiller için ağır maluliyete neden olacağı hallerde doğum ve kadın hastalıkları uzmanı ve ilgili daldan bir uzmanın objektif bulgulara dayanan gerekçeli raporları ile tahliye edilir” hükmünü haizdir. Rahim Tahliyesi ve Sterilizasyon Hizmetlerinin Yürütülmesi ve Denetlenmesine İlişkin Tüzük’ün “On Haftayı Geçen Gebelikte Rahim Tahliyesi” başlıklı 5. maddesi; “Gebelik süresi on haftayı geçen kadınlarda, rahim tahliyesi yapılamaz. Bu durumdaki kadınlarda, ancak, Tüzük'e ekli (2) sayılı listede sayılan hastalıklardan birinin bulunması halinde ve kadın hastalıkları ve doğum uzmanı tarafından rahim tahliyesi yapılabilir.
 Hastalığın, kadın hastalıkları ve doğum uzmanıyla bu hastalığın ilişkin olduğu uzmanlık dalından bir hekimin birlikte hazırlayacakları, kesin klinik ve laboratuvar bulgulara dayanan, gerekçeli raporlarla saptanması zorunludur” şeklindedir. Anılan Tüzük’e ekli (2) sayılı listede “Down Sendromu”nun da bu kapsamda sayıldığı görülmektedir.
 
 ## İstanbul BAM 13. HD 2026/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
 
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
@@ -197,6 +221,8 @@ Taraflar arasındaki uyuşmazlığın temeli; dava dışı sigortalı hekimin ay
 Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2026/824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208255200)
 
 Davacılar vekili 12/02/2020 tarihli ıslah dilekçesi ile; davalı ... Sigorta Şirketi'nden müvekkili küçük ... için: 360.000,00 TL iş göremezlik maddi tazminat (bakıcı ücreti dahil), 20.000,00 TL manevi tazminat, müvekkili anne ... için 10.000,00 TL manevi tazminat, müvekkili baba ... için 10.000,00 TL manevi tazminat, davalı ...Sigorta A.Ş.'den, müvekkili küçük ... için 400.000,00 TL iş göremezlik-maddi tazminat (bakıcı ücreti dahil), olmak üzere, toplam 800.000,00 TL tazminatın (her bir davalıdan 400.000,00 TL olmak üzere) dava tarihinden itibaren avans faizi ile tahsilini talep etmiştir.
 
@@ -215,6 +241,8 @@ Yukarıya özetlenen bilgi ve bulgular ışığında eldeki davaya bakıldığı
 Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2016/571E., 2020/694K. sayılı 23/12/2020 tarihli kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Antalya BAM 4. HD 2026/601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216793100)
 
 Davalı ... Sigorta vekilinin cevap dilekçesinde özetle; ... plakalı aracın ... poliçe numaralı mali mesuliyet sigorta poliçesi ile sigortalandığını, davaya konu kazanın meydana gelmesinde davacının ağır kusuru bulunduğunu, davacının kask ve kolluk gibi koruyucu teçhizatları kullanmadan seyahat ettiğini belirterek davacının müterafik kusurunun hesaplanması ile davanın reddi ile yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesini talep etmiştir.
 

@@ -127,6 +127,8 @@ Belirtilen tüm bu nedenlerle; tarafların karşılıklı iddia ve savunmaların
 
 ## Yargıtay 12. HD 2026/1772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209473400)
+
 İlamlı icra takibinde, borçluların icra mahkemesine yaptıkları başvuruda, takibe dayanak ilamın taşınmazın aynından kaynaklandığından kesinleşmeden infazının mümkün olmadığını ve icra emri gönderilmesine ilişkin 24.04.2025 tarihli müdürlük işlemi ile takibin durdurulması istemini reddeden 29.04.2025 tarihli müdürlük kararının yerinde olmadığını ileri sürerek takibin iptaline karar verilmesini istediği, İlk Derece Mahkemesince; davanın türü harici taşınmaz sözleşmesinden kaynaklı tazminat, olmadığı takdirde tapu iptal tescil davası olarak ıslah edilmiş ve mahkemece alacağa hükmedilmiş ise de, ilamın gayrimenkulün aynına ilişkin olduğu, İİK'nın 367/2 maddesi hükmü uyarınca kesinleşmeden ilamlı icra takibine konu edilemeyeceği gerekçesiyle şikayetin kabülü ile takibin iptaline karar verildiği, alacaklının istinaf başvurusu üzerine Bölge Adliye Mahkemesince; takibe dayanak ilamın verildiği davanın ıslah edildiği ve öncelikle müspet zararın ve cezai şartın tahsili, bu talebin kabul edilmemesi halinde tapu kaydının iptali ve tescil istemine ilişkin olduğu, mahkemece davanın kabulüne ve 25.589.734,60 TL'nin davalılardan avans faizi ile birlikte tahsiline, fazlaya ilişkin talebin reddine
 karar verildiği, bu haliyle ilamın hüküm fıkrasının tapu sicil kayıtlarında değil mal varlığında değişiklik oluşturacak nitelikte olduğu anlaşıldığından ilamın takibe konulabilmesi için kesinleşmesinin zorunlu olmadığı, ayrıca icra müdürlüğünün, icra emri düzenlenmesine ilişkin işlemlerinin hukuka uygun olduğu gerekçesi ile istinaf başvurusunun kabulüne, mahkeme kararının kaldırılmasına ve şikayetin reddine karar verildiği, kararın borçlular tarafından dayanak ilamın kesinleşmeden infaz edilemeyeceği ileri sürülerek temyiz edildiği anlaşılmıştır.
 
@@ -136,6 +138,8 @@ Borçluların temyiz itirazlarının kabulü ile Antalya Bölge Adliye Mahkemesi
 
 ## Yargıtay 12. HD 2026/1634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209135200)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan icra takibine karşı borçlunun, takibe konu bono üzerinde isim soy isim bilgilerinin bulunmadığı, bu şekilde icra takibi başlatılmasının hukuka aykırı olduğu, İcra müdürlüğü tarafından senet aslı dosyaya alınmadan ve incelenmeden takip talebi kabul edildiği ileri sürerek takibin iptali istemi ile İcra mahkemesine başvurduğu, İlk Derece Mahkemesince, takibe dayanak bononun üzerindeki keşideci kaşesinin yanında 2 adet imza atıldığı, keşideci imzası dışında bononun yüzüne konulan her imza aval şerhi sayılacağı ve takibe dayanak belge aslının 29.05.2023 tarihinden itibaren icra kasasında olduğu müdürlükçe tespit edilmiş olduğu gerekçesiyle davanın reddine karar verildiği, borçlu tarafından İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince; İlk Derece Mahkemesince belirtilen nedenlerle ve istinaf dilekçesindeki mükerrer takip iddiasına konu...11.İcra Müdürlüğünün 2023/22669 esas sayılı dosyasınında borçlunun taraf olmadığı gerekçesi ile istinaf başvurusunun esastan reddine karar verildiği, bu kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 …
@@ -144,6 +148,8 @@ O halde mahkemece; borçlunun bu yöndeki şikayetinin kabulü ile "senet aslın
 
 ## Yargıtay 12. HD 2026/1609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209108900)
+
 O halde; İlk Derece Mahkemesince, asıl ve birleşen dosya davacılarını imza itirazlarının kabulü ile takibin durdurulmuş olması karşısında, usulüne uygun bir takip talebinin varlığından da söz edilmez. UYAP sisteminde kayıtlı ilk takip talebinde yabancı para alacağının Türk Lirası karşılığının gösterilmediğinden hiçbir işlem yapılmaksızın anılan bu eksiklik nedeniyle "asıl ve birleşen dosya davacılarının itiraz ve şikayetlerinin kabulü ile anılan davacılar yönünden takibin iptaline, takibin iptaline karar verildiğinden esasa ilişkin sair itiraz ve şikayetlerin bu aşamada incelenmesine yer olmadığına karar verilmesi" ile yetinilmesi gerekirken, işin esasına girilerek yazılı şekilde karar verilmesi isabetsiz ise de temyiz edenin sıfatı dikkate alındığında; "Aleyhe bozma yasağı" ilkesi de gözetilerek bu husus bozma nedeni olarak görülemez.
 
 …
@@ -151,6 +157,8 @@ O halde; İlk Derece Mahkemesince, asıl ve birleşen dosya davacılarını imza
 "...Temyiz edenin sıfatına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA..." şeklinde açıklamalı onama kararı verilmesi gerekirken …
 
 ## Yargıtay 12. HD 2026/1605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209106000)
 
 İlk derece mahkemesince her ne kadar davacının yapmış olduğu imalatların karşılığı olarak belirlenen 11.423.851,52 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan arsa payları oranında tahsili ile davacı ... Ltd Şti.'ne ödenmesine karar verilmişse de, birleşen 2018/240 Esas - 2018/237 Karar sayılı dosyada, 3258 ada, 1 parsel ve 3260 ada, 1 parsel olmak üzere üzerinde bina yapılacak olan iki adet taşınmazın söz konusu olduğu, davacı vekilinin dava dilekçesinde belirttiği üzere her iki taşınmaz üzerindeki inşaatların geldiği seviyenin farklı olduğu, bu sebeple hükmedilen ESAS NO : 2025/9013
 
@@ -166,6 +174,8 @@ O halde, Bölge Adliye Mahkemesinin direnme karar gerekçesi içeriği emsal HGK
 
 ## Yargıtay 12. HD 2026/1258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209089200)
+
 Şikayetçi ipotek verenin icra mahkemesine başvurusunda, sair şikayetleriyle birlikte ipoteğin paraya çevrilmesi yoluyla ilamlı takipte, alacaklı tarafından bir yıllık sürede satış talep edilmediğinden takibin düştüğünü ve ipotek veren olarak sorumluluğunun ipotek miktarıyla sınırlı olduğunu, talep edilen tutar ile ipotek limitinin aşıldığını ileri sürerek takibin iptalini talep ettiği, İlk Derece Mahkemesince; ipotekli taşınmaz maliki üçüncü kişinin sorumluluğunun ipotek limiti ile sınırlı olduğu gerekçesi ile şikayetin kabulüne, icra emrinin iptaline karar verildiği tarafların istinaf başvurusu üzerine, Bölge Adliye Mahkemesince ipotekli taşınmaz maliki üçüncü kişi bakımından ipotek limiti olan 850.000,00 TL'yi aşan kısımla ilgili takibin iptaline karar verilmesi gerekirken, icra emrinin iptaline karar verilmesi yerinde olmadığı gerekçesi ile şikayetçinin istinaf isteminin kısmen kabulü ile mahkeme kararının kaldırılmasına, ipotek limiti olan 850.000,00 TL'yi aşan kısım yönünden takibin iptaline karar verildiği, kararın taraflarca temyiz edildiği görülmektedir.
 
 …
@@ -174,10 +184,14 @@ Borçlunun temyiz isteminin kısmen kabulü ile Kayseri Bölge Adliye Mahkemesi 
 
 ## Yargıtay 12. HD 2026/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207503000)
+
 Şikayetçi borçlu şirketlerin, icra mahkemesine yaptıkları asıl ve birleşen şikayet başvurularında; icra müdürlüğünün 09.07.2024 tarihli ret kararının kaldırılması ile takibin iptalini talep ettikleri, İlk Derece Mahkemesince, İİK’nın 58. ve 60. maddeleri gereğince asıl ve birleşen şikayetlerin kabulü ile takibin şikayetçi borçlular yönünden iptaline hükmedildiği, kararın alacaklı ve borçlu taraflarca istinaf edilmesi üzerine Bölge Adliye Mahkemesince tarafların istinaf başvurularının ayrı ayrı esastan reddine karar verildiği, kararın, şikayetçi borçlular tarafından şikayet dilekçelerinde ileri sürülen diğer nedenlerle de takibin iptali gerektiğinden bahisle temyiz edildiği görülmüş ise de; mahkemenin takibin iptali gerekçesine göre sair şikayet nedenlerinin, yeniden takip başlatılması halinde yeni takip dosyasına karşı yapılacak şikayet başvurusunda inceleneceği tabii olup, borçlular vekilinin, diğer şikayetleri nedeniyle takibin iptaline hükmedilmesi gerektiği gerekçesi ile Bölge Adliye Mahkemesi kararına ilişkin yaptığı temyiz talebinin kötüniyetle yapıldığı anlaşıldığından, HMK’nın 368. maddesi yollamasıyla aynı Yasa’nın 329/2. maddesi uyarınca kararı temyiz eden şikayetçi
 borçlular vekili Av. ...’in takdiren 5.000,00 TL disiplin para cezası ile CEZALANDIRILMASINA, para cezasının mahal mahkemesince yerine getirilmesine, 19.02.2026 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 12. HD 2025/8049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201212200)
 
 Genel haciz yolu ile örnek 7 ilamsız icra takibinde; borçlu site yönetiminin tüzel kişiliği bulunmadığından takipte taraf ehliyetinin olmadığını, takibe konu alacağın ortak alan giderlerinden kaynaklandığından bahisle kat malikleri hakkında sorumlulukları oranında takip yoluna başvurulması gerektiğini ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, İlk Derece Mahkemesince, 634 Sayılı Kat Mülkiyeti Kanunu'nun 35. maddesine göre apartman yönetimi hakkında takip yapılabileceği gibi, aynı Kanun'un 20. maddesi uyarınca da ortak giderlerin yasal sorumlusu olan kat malikleri hakkında da takip yapılabileceği, alacaklının bu konuda seçimlik hakkı bulunduğu gerekçesiyle şikayetin reddine karar verildiği, borçlunun istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince; site yönetimi aleyhine takip başlatılmadığı, aleyhine takip başlatılan ...'nin gerçek ve tüzel kişiliğe haiz bir unvana sahip olmadığı dolayısıyla aktif ve pasif takip ehliyetinin bulunmadığı gerekçesi ile istinaf talebi kabul edilerek İlk Derece Mahkemesi kararının kaldırılmasına, şikayetin kabulü ile takibin iptaline karar verildiği, bu karara karşı alacaklının temyiz talebinde bulunduğu
 görülmektedir.
@@ -187,6 +201,8 @@ görülmektedir.
 Alacaklının temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle İzmir Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 23.05.2025 tarih ve 2025/244 E. - 2025/1157 K. Sayılı kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 373/2. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2025/7239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190905600)
 
 4721 Sayılı TMK'nın 873/3. maddesinde; "Aynı alacak için birden fazla gayrimenkul üzerinde rehin tesis edilmiş ise, alacaklı bunların aynı zamanda satılmasını talep etmeye mecburdur. Bununla beraber, icra memuru ancak gerektiği kadarını satar" hükmüne yer verilmiştir. Buna göre, toplu rehin durumunda, ipotek alacaklısı, alacağı gününde ödenmemişse, açıklanan yasa hükmü gereği, üzerinde toplu (birlikte) rehin kurulmuş olan taşınmazların her birinin aynı zamanda satılmasını talep etmek zorundadır. Bu zorunluluk, alacaklının, istediği taşınmazı sattırarak keyfi davranmasını önlemeye yöneliktir.
 
@@ -199,6 +215,8 @@ Asıl ve birleşen dosyada şikayetçilerin temyiz itirazlarının kabulü ile �
 
 ## Yargıtay 12. HD 2025/7061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183480400)
+
 Kambiyo senetlerine mahsus haciz yoluyla ile başlatılan icra takibinde, borçlunun icra mahkemesine başvurusunda, konkordatonun tasdikine aykırı olarak icra müdürlüğünün takibin iptali ile hacizlerin kaldırılması talebinin reddi kararının kaldırılmasını talep ettiği, İlk Derece Mahkemesince, şikayetin kısmen kabulüne şikayetçi borçlunun takibin iptali yönündeki şikayetin reddine, konkordatonun tasdiki kararı doğrultusunda İİK'nın 308/ç maddesine göre henüz paraya çevrilmemiş olan hacizler yönünden, bu hacizlerin kaldırılması talebinin reddine dair müdürlük kararının iptaline karar verildiği, şikayetçi borçlu vekili tarafından takibin iptali talebi ile istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği, şikayetçi borçlu vekilinin temyiz talebinde bulunduğu görülmüştür.
 
 …
@@ -206,6 +224,8 @@ Kambiyo senetlerine mahsus haciz yoluyla ile başlatılan icra takibinde, borçl
 Temyize konu uyuşmazlık kısmı; 28.600,00 USD (takip tarihi olan 07.11.2018 tarihindeki Merkez Bankası USD efektif satış kuru "5.3752 TL" dikkate alınarak hesaplanan-Türk Lirası karşılığı) 153.730,72 TL asıl alacağın tahsili amacıyla başlatılan kambiyo senetlerine özgü haciz yolu ile takip nedeniyle takibin iptaline yöneliktir.
 
 ## Yargıtay 12. HD 2025/6202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186378800)
 
 İpoteğin paraya çevrilmesi yolu ile takipte icra emri tebliği üzerine borçlu şikayet edenin hesap kat ihtarı ve icra emrinin usulsüz tebliği iddiasıyla takibin iptalini talep ettiği, İcra Mahkemesince davanın reddine karar verildiği, şikayet eden borçlunun istinafı üzerine Bölge Adliye Mahkemesince; hesap kat ihtarının borçluya tebliğinin usulsüz olduğu, davacı borçluya usulüne uygun tebliğ edilmiş ihtarname bulunmadığından alacaklı tarafından ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibine geçilmesi ve borçluya İİK'nın 150/ı maddesine göre icra emri gönderilmesine yasal olanak bulunmadığı, alacaklı tarafından, kayıtsız şartsız para borcu ikrarını içermeyen limit ipoteğine dayalı olarak borçluya usulüne uygun ihtarname tebliği sağlanmadan, borçlu aleyhine ipoteğin paraya çevrilmesi yoluyla ilamlı takip yapılamayıp örnek 6 icra emri gönderilemez ise de ipoteğin paraya çevrilmesi yoluyla ilamsız takip yapılabileceği gerekçesiyle istinafın kabulü ile icra mahkemesi kararının kaldırılarak icra emrinin iptaline, takibin iptali talebinin reddine karar verildiği, iş bu kararın şikayet eden borçlu tarafından takibin iptali gerektiğinden bahisle temyiz edildiği anlaşılmaktadır.
 
@@ -217,6 +237,8 @@ Borçlunun temyiz isteminin kabulü ile Samsun Bölge Adliye Mahkemesi 4. Hukuk 
 
 ## Yargıtay 12. HD 2025/5731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175628400)
+
 Her ne kadar Bölge Adliye Mahkemesinin, alacağın yabancı para üzerinden talep edilmesi nedeniyle, takip talebinde harca esas değerin TL karşılığının gösterilmediğinden bahisle kamu düzenine ilişkin olan bu husus re'sen nazara alınarak itirazın kaldırılması isteminin reddine karar verilmesi gerektiğine yönelik gerekçesi yerinde ise de; icra mahkemesine yapılan başvuru, itirazın kaldırılması ve tahliye talebine ilişkin olup şikayet niteliğinde olmadığından, mahkemece, itirazın kaldırılması ve tahliye isteminin reddi ile yetinilmesi gerekirken, re'sen takibin iptaline de hükmedilmesi doğru bulunmamıştır. Bölge Adliye Mahkemesinin gerekçeli kararında, ödeme emrinin iptaline dair hükme esas alınan Dairemizin 2023/8594 Esas sayılı içtihadı, icra mahkemesine yapılan şikayete ilişkin olup, temyiz incelemesine konu olan iş bu itirazın kaldırılması ve tahliye talebinde uygulama yeri yoktur. Kaldı ki; borçlunun, İİK’nın 58. maddesine dayalı olarak takibin iptalini süresiz olarak şikayet etme hakkının bulunduğu da tabiidir.
 
 O halde Bölge Adliye Mahkemesince; İlk Derece Mahkemesi kararı kaldırılarak yeniden kurulan hükümle, takip talebinde yabancı para alacağının TL karşılığı gösterilmediğinden bahisle itirazın kaldırılması ve tahliye isteminin reddi ile yetinilmesi gerekirken, takibin iptaline de hükmedilmesi isabetsiz olup, bozmayı gerektirmiştir.
@@ -227,6 +249,8 @@ Alacaklının temyiz itirazlarının kısmen kabulü ile, İstanbul Bölge Adliy
 
 ## Yargıtay 12. HD 2025/4966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166413100)
+
 Her ne kadar İlk Derece ve Bölge Adliye Mahkemelerinin, her iki takip konusu alacağın aynı borç ilişkisinden kaynaklandığına ve bu suretle tercih hakkını kambiyo takibinden yana kullanan alacaklının, kambiyo takibi derdest iken ipoteğin paraya çevrilmesi yoluyla başlattığı icra takibinin mükerrer olduğuna dair gerekçesi şikayetçi ... yönünden yerinde ise de; şikayetçi ipotek borçlularından olan ... ve ... hakkında başlatılmış bir kambiyo takibi bulunmadığından, adı geçen şikayetçiler yönünden bu gerekçeye dayanılarak takibin iptali yönünde hüküm tesisi isabetsizdir. Bölge Adliye Mahkemesinin, zorunlu takip arkadaşlığı ve ipoteğin bölünmezliği ilkeleri gereğince kambiyo takibinde taraf olmayan şikayetçiler yönünden de takibin iptalinin yerinde olduğu yönündeki gerekçesi ise, şikayet nedeninin mükerrer takip olması nedeniyle yerinde görülmemiştir. Zira; söz konusu ilkeler nedeniyle ipotek borçluları tarafından takibin iptali talebinin her zaman ayrı bir şikayetin konusu yapılabileceği tabiidir.
 
 O halde; İlk Derece Mahkemesince, şikayetçiler ... ve ... yönünden, şikayete konu ipoteğin paraya çevrilmesi yoluyla başlatılan ilamlı icra takibinin mükerrer olduğuna dair şikayetin yerinde olmadığı nazara alınarak, adı geçen şikayetçiler yönünden şikayet dilekçesinde ileri sürülen sair şikayet nedenleri incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
@@ -236,6 +260,8 @@ O halde; İlk Derece Mahkemesince, şikayetçiler ... ve ... yönünden, şikaye
 Alacaklının temyiz isteminin kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 25.02.2025 tarih ve 2023/398 E. - 2025/341 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 12. HD 2025/4054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152129600)
 
 İpoteğin paraya çevrilmesi yoluyla ilamlı icra takibinde şikayetçi ipotekli taşınmaz malikinin icra mahkemesine başvurusunda; sair şikayetlerinin yanında, hesap kat ihtarının tebliğ edilmediğini ileri sürerek takibin iptalinin talep edildiği, İlk Derece Mahkemesince, şikayetin kısmen kabulü ile şikayetçi yönünden icra emrinin iptaline sair şikayetlerin reddine karar verildiği, şikayetçi ve alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, istinaf taleplerinin esastan reddine karar verildiği, kararın taraflarca temyiz edilmesi üzenine Dairemizin 17.04.2024 tarih 2023/7487 esas ve 2024/3578 karar sayılı ilamıyla ''....şikayetçi ipotekli taşınmaz maliki yönünden takibin iptaline karar verilmesi gerektiğinden'' bahisle kararın bozularak ilk derece mahkemesine gönderilmiştir.
 

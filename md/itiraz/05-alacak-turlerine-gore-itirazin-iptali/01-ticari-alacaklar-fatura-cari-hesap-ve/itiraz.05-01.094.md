@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2021/2023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699927500)
+
 Noterliği'nin 23/08/2012 tarih ve ... yevmiye numaralı ihtarnamesi ile iade ettiğinden mahiyetini kabul etmemiş olduğu; bu durum ve idarenin geçici kabulü karşısında davalı işin eksik yapılıp yapılmadığını, eksik yapılmış ise bu işin davacı dışında bir başkası tarafından yapıldığını ispat etme yükü altında olduğu; bu doğrultuda dosya kapsamıyla davalının eksik yapıldığını iddia ettiği işlerin gerçekten eksik yapıldığını ispat edemediği ve takip dayanağı faturanın davalının defterlerinde kayıtla kabul edilmiş olması ve defter kayıtlarının sahibi aleyhine mutlak delil olduğu gerekçesi ile davanın kısmen kabulü ile, davalının İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasına konu alacağa yönelik itirazının 63.000,00 TL asıl alacak ve 2.392,27 TL işlemiş faiz bakımından iptali ile takip tarihinden itibaren asıl alacağa değişen oranlarda avans faizi uygulanmak suretiyle takibin devamına, fazlaya ilişkin kısmın reddine, İİK m.67/2 kapsamında 13.078,45 TL tazminatın davalıdan alınarak davacıya verilmesine karar verilmiştir.
 Davalı vekili istinaf dilekçesi ile; taraflar arasındaki sözleşme ile işin bedelinin 79.000,00 TL olarak belirlendiğini, davacının işi yarım bıraktığını, kalan kısmın müvekkili tarafından bitirilerek geçici kabul yapıldığını, davacıya yaptığı işle ilgili ödeme yapıldığı halde iş bedelini aşan 118.000,00 TL bedelli fatura kesildiğini ve yanlışlıkla ticari defterlerine kaydettiğini, müvekkilinin 65.440,26 TL için iade faturası kestiğini; davacının eksik işler yaptığını, teknik inceleme yapılmasına rağmen mahkeme kararının bilirkişi raporları dikkate alınmadan verildiğini, davacının alacağını ispat edemediğini alacağın ispat yükünün alacaklı tarafta olduğunu, davacının edimlerini ifa ettiğini ispat edemediğini, gerekçeli kararda icra dosya bilgilerinin hatalı olduğunu, mahkeme kararının özensiz olarak düzenlendiğini belirterek kararın kaldırılmasına karar verilmesini talep etmiştir. Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili için girişilen icra takibine itirazın iptali, takibin devamı ve icra inkar tazminatının tahsili istemlerine ilişkindir.
 
@@ -30,6 +32,8 @@ Davalı vekili istinaf dilekçesi ile; taraflar arasındaki sözleşme ile işin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 1. Asliye Ticaret Mahkemesi'nin 18/09/2019 tarih, 2014/1072 Esas, 2019/695 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720437600)
 
 Dava, davalı ile ZMSS poliçesini akdeden davacının, 3'üncü kişiye ödediği hasar tazminatının, sözleşmeye aykırı davranıldığı gerekçesiyle ZMSS poliçesini akdeden sigortalı aracın işleteninden rücuen tahsili amacıyla yaptığı icra takibine itirazın iptaline ilişkindir.
 
@@ -45,6 +49,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 16. HD 2021/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701953800)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 6. Asliye Ticaret Mahkemesi'nin 08.11.2018 tarih ve 2017/185 Esas - 2018/1103 Karar sayılı kararıyla; "...
 
 …
@@ -57,6 +63,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 3. HD 2021/1950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666234900)
+
 Dava iti razın iptaline ilişkindir.
 
 …
@@ -68,10 +76,14 @@ sözleşme hükümleri kapsamında tasfiye sonrası belirlenebilecek tutarlar ol
 
 ## İstanbul BAM 15. HD 2021/1915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689262600)
+
 6100 sayılı HMK'nın 2. maddesi uyarınca dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir. Öte yandan, 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın bu maddede sayılan dava ve işlerin asliye ticaret mahkemelerince incelenerek karara bağlanacağı hükme bağlanmıştır. Somut olayda, davanın eser sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine itirazın iptali istemine ilişkin olduğu ve davalının tacir olmayıp, davanın da TTK'nın 4. maddesinde sayılan dava ve işlerden olmadığı anlaşılmaktadır. Eser sözleşmelerinden kaynaklanan dava ve işlere asliye ticaret mahkemesi tarafından bakılacağına dair özel bir yasal düzenleme de bulunmamaktadır.
 Bu nedenle, davayı görüp sonuçlandırma görevi asliye hukuk mahkemesine ait olduğundan mahkemece davanın usul yönünden reddi ile dosyanın asliye hukuk mahkemesine gönderilmesine karar verilmesi yerinde olduğundan, istinaf talebinin esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 12. HD 2021/1893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716912000)
 
 İLK DERECE MAHKEMESİNİN KARARI: Davalının akdi taşıyıcı bulunduğu emtianın hırsızlık sebebi ile zayi olduğunu, taşıyıcının sorumluktan kurtulmasını sağlayacak sebeb bulunmadığını,bilirkişi raporunda emtia tanımlamaları gözetildiğinde fatura kıymetinin CMR 23.madde gereği Türkiye satış fiyatları ile uyumlu olduğu, davacı tarafından 22/10/2015 tarihinde yapılan ödeme ve tazminat miktarı belirleme masrafı toplamı 375.789,90- TL'nin kadri maruf olduğunun tespit edildiği, davalıya keşide edilen ihtarname ile davacının 22/06/2016 tarihinden itibaren faiz isteyebileceği, bu haliyle davacının takip tarihi itibariyle 375.789,90- TL asıl alacak, 4.262,38- TL işlemiş faiz talebinde bulunabileceği anlaşılmakla açılan davanın kısmen kabulü ile Bakırköy ...
 
@@ -91,6 +103,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf b
 
 ## İstanbul BAM 3. HD 2021/1887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664639400)
+
 Şti kaşesiyle teslim alınmış ve 22.12.2016 tarihinde davacıya iade edildiğinin tespit edildiği, davaya konu faturanın 8 gün içinde davalıya iade edilmeyerek içeriğine itiraz edilmediğinden kesinleştiği, davalı tarafça faturaya süresinde itiraz edildiği, çünkü faturayı kendi şirket çalışanlarının almadığı, kendilerinin haberi olur olmaz itiraz ettikleri savunmasında bulunmuş ise de ticaret sicil müdürlüğünden getirtilen şirket kayıtlarında faturayı tebliğ alan ... Ltd. Şti ile davalı şirket adreslerinin aynı olduğu ortakların aynı olduğu görüldüğünden davalı savunmalarına itibar edilmediği, alacağın likit ve itirazın haksız olduğu gerekçesiyle; "1-Davanın kabulü ile; davalının istanbul Anadolu ... İcra Müdürlüğünün ... E sayılı icra dosyasına yapmış olduğu itirazın iptaline, takibin 31.116,60 TL üzerinden devamına, Alacağa takip tarihinden itibaren avans faizi uygulanmasına, 2-Alacak likit ve itiraz haksız olduğundan alacağın %20 'si oranındaki 6.223,30 TL icra inkar tazminatının davalıdan alınıp davacı tarafa verilmesine dair" karar verilmiştir.
 Kararı davalı vekili istinaf etmiştir.İstinaf dilekçesinde;söz konusu servis fişlerinde ismi geçen kişilerin teslim alma yetkilerinin bulunmadığını,kargo fişinde kime teslim edildiğinin de anlaşılamadığını,faturadan haberdar olunduğunda faturaya itiraz edilerek derhal faturanın iade edildiğini,yapılan hizmetin eksik ve ayıplı olması nedeniyle faturanın iade edildiğini,ayrıca faturanınservis fişlerinden çok sonra düzenlendiğini ve servis fişleri için ayrı ayrı değil toplu fatura kesilip gönderildiğinin de davacı tarafça izah edilmesi gerektiğini,vergi usul kanunu 231/5.madde gereği bu faturanın düzenlenmemiş sayılacağını,dava konusu faturanın davalı ticari defterlerinde kayıtlı olmadığının belirlendiğini, davalı ve dava dışı ... şirketi arasında organik bağ bulunmadığını,davalının vergi dairesine davacıdan mal yada hizmet aldığı bildiriminde bulunmadığını,bilirkişi raporunda eksik ve ayıplı mal teslimi iddiasının değerlendirilmediğini ve eksik inceleme yapıldığını,eksik inceleme ile hüküm kurulduğunu belirterek kararın kaldırılmasını talep etmiştir.
 
@@ -98,6 +112,8 @@ Kararı davalı vekili istinaf etmiştir.İstinaf dilekçesinde;söz konusu serv
 Dava konusu araç bakım,işçilik ve yedek parça servis hizmetine dair faturanın bu konuda yapılan işlerle orantılı olarak işin yapım tarihinde piyasa rayici ile uyumlu bedeli içerip içermediği,sunulan vinç resimleri,servis fişleri ve dayanak faturanın otomotiv konusunda uzman makina mühendisi vasıtasıyla incelenerek, takipte talep edilen alacağın kadri maruf olup olmadığının bilirkişi raporu ile belirlenmesi gerekirken,sadece taraf ticari defterleri incelenerek eksik inceleme ile hüküm verilmesi usul ve hukuka uygun bulunmamıştır. Bu nedenle makina mühendisi bilirkişiden fatura bedellerinin iş yapım tarihindeki rayice uygun olup olmadığı(faturanın servis iş emri fişlerinin tarihlerinden daha sonra düzenlendiği anlaşılmakla) konusunda bilirkişi raporu alınması gerektiğinden,davalının istinaf talebinin kabulü ile karar HMK 353/1a-6.madde gereği kaldırılarak yeniden yargılama yapılmak üzere dosyanın mahkemesine geri gönderilmesi gerekmiştir.
 
 ## İstanbul BAM 16. HD 2021/1811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690218700)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 5. Asliye Ticaret Mahkemesi'nin 12.07.2021 tarih ve 2020/960 Esas - 2021/622 Karar sayılı kararıyla; "...takip konusu faturalarda davalı şirketin yer almadığı, faturada ismi yazılı gönderen konumundaki ...
 
@@ -110,6 +126,8 @@ Husumetten red kararı, davada taraf olarak gösterilenler arasında kesin hük�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-Davalı vekilinin istinaf talebinin REDDİNE, 3-Bakırköy 5.Asliye Ticaret Mahkemesi'nin 12/07/2021 gün, 2020/960 Esas, 2021/622 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690234700)
 
 İLK DERECE MAHKEMESİ KARARI (2015/517 Esas): İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 18.04.2017 tarih ve 2015/517 Esas - 2017/414 Karar sayılı kararıyla; "...öncelikle davacının faturaya konu malları teslim ettiğini ispat etmesi gerekmektedir.
 
@@ -145,6 +163,8 @@ Davanın temelini oluşturan icra takibinin dayanağı olan faturada fiyat fark�
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1.maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2021/1791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664876600)
 
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Dava, GSM telefon aboneliği nedeniyle ödenmeyen fatura bedelinin tahsili amacıyla girişilen icra takibine itirazın iptali davasıdır.
 Uyuşmazlığın çözümünün, özel ve teknik bilgiyi gerektirdiği ve konusunda uzman bilirkişinin görüşünün alınmasının gerekli olduğu açıktır.Somut olayda, mahkemece; görüşüne başvurulan bilirkişi mali müşavir olup, telefon aboneliği-GSM ile ilgili uzmanlığının bulunduğu hususunda dosya içerisinde bir bilgiye de rastlanılamamıştır.Ayrıca davacının rapora itirazları değerlendirilmemiştir, Hükme esas alınan raporu düzenleyen bilirkişinin ayrıca GSM konusunda uzman olmadığı anlaşıldığından,sadece taraf ticari defterlerinin mali müşavir bilirkişi tarafından incelenmesi suretiyle alınan söz konusu bilirkişi raporuna dayanılarak hüküm tesisi yerinde görülmemiştir.Buna itibarla, dosyanın ayrıca GSM uzman bilirkişiye tevdii ile abonelik sözleşmesi kapsamında davacının talep edebileceği bedelin varsa hesaplanması gerektiğinden, davacının istinaf başvurusunun kabulü ile karar HMK 353/1-a-6 maddesi uyarınca kaldırılarak, yeniden yargılama yapılmak üzere ilk derece mahkemesine geri gönderilmesine karar verilmesi gerekmiştir.

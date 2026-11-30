@@ -131,6 +131,8 @@ Mahkemece 06.11.2019 tarih ve 2017/133 Esas- 2019/806 Karar sayılı kararı ile
 
 ## Ankara BAM 22. HD 2026/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206872500)
+
 Davalı ... İnş. … Ltd.Şti davaya cevap vermemiştir.
 
 …

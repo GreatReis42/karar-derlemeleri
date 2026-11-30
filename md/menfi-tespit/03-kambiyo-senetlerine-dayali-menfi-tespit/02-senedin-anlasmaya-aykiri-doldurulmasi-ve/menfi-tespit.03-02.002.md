@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/7677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990223900)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki ticaretten dolayı müvekkilinin 2018 senesi içerisinde davalıya borçlandığını ve borcun teyidi amacıyla bir adet senet verildiğini, verilen senedin üzerinde sadece adını, soyadını, lehtar yerine davalının adını, soyadını ve meblağı yazıldığını, davalının senedi aldıktan sonra senedin vade tarihi ve keşide tarihini doldurup geri kalan kısımlarını da yazarak senedi icraya koyduğunu ileri sürerek müvekkilinin kendi ismi, senet bedeli ve alacaklı ismini yazarak verdiği senedin rızası hilafına dolduran davalı tarafa davacının senetten kaynaklanan borcu olmadığı tespitini, Sakarya 4. İcra Müdürlüğünün 2019/402 E. sayılı dosyasındaki icra takibinin iptaline, davalının %20 den az olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/5976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981837300)
+
 Davacı vekili dava dilekçesinde; davalı tarafından davacı aleyhine 23.08.1984 keşide tarihli, 10.06.2013 vade tarihli 100.000 USD bedelli kambiyo senedine dayalı olarak takip başlatıldığını, takibe konu olan senedin 1980'li yıllarda müvekkilinin 3 üncü bir kişiye olan borcunun teminatı olarak verildiğini, borcun ödenmesiyle birlikte muhafaza amaçlı baba evinde bırakıldığını, müvekkilinin kardeşi olan davalının söz konusu senedi alarak yıllarca sakladıktan sonra takibe koyduğunu, açığa imzanın kötüye kullanılması nedeniyle Bakırköy 7. Ağır Ceza Mahkemesinin 2014/408 E. sayılı dosyası ile davalı ve davalının oğlu hakkında ceza davası açıldığını, düzenleme tarihi 23.08.1984 olan çekin vade tarihinin 10.06.2013 olmasının hayatın olağan akışına aykırı olduğunu belirterek davacının takip konusu bono nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -53,6 +57,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; he
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933229500)
 
 Davacılar vekili asıl dava dilekçesinde; müvekkilinin şirket çalışanı olan ...’a banka işlemlerinde kullanılmak üzere imzalı, kısmen yazılı, kısmen boş olan belge bıraktığını, ...’ın imzalı olarak bırakılan bu belgeyi bono haline dönüştürüp ağabeyi ...’a verdiğini, sahte olarak düzenlenen bono nedeniyle ... tarafından müvekkili hakkında icra takibi yapıldığını ileri sürerek, bono nedeniyle borçlu olunmadığının tespitine karar verilmesini istemiştir.
 
@@ -75,6 +81,8 @@ Mahkemenin yukarıda tarih ve sayısı belritilen kararı ile asıl davada daval
 
 ## Yargıtay 11. HD 2023/2903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932919000)
+
 Davacı vekili dava dilekçesinde; davacı aleyhine kardeşi olan davalı tarafından bono nedeniyle takip başlatıldığını, müvekkili ve davalı arasında her hangi bir alacak-borç ilişkisinin bulunmadığını, miras payı hakkının devri için imzalatılan boş senedin sonradan yapılan ödeme ile birlikte hükümsüz hale gelmesi gerekirken kötü niyetli bir şekilde senedin ilgili kısımları doldurulmak suretiyle icra takibine konu edildiğini, alacaklıya gerekli ödemeleri yaptıktan sonra müvekkilinin senedi almak istediğini belirtmesine karşın senedin davalının kendisi tarafından imha edildiğinin söylendiğini, davalının her ne kadar boş senedi tanzim ederek bu davaya konu senedi icraya vermiş ise de miras payına karşılık gelen her türlü alacağını nakden ve ayni olarak tahsil ettiğini, bahsi geçen 2.100.000,00 TL'lik bir borcun bulunmadığını, icra takibine konu senet nedeniyle davalıya 2.100.000,00 TL borçlu olmadıklarının tespitine, dava sonuçlanıncaya kadar icra takibinin durdurulması konusunda ihtiyati tedbir kararı verilmesine, davalının kötü niyetli hareket ederek müvekkilinin mağduriyetine neden olduğundan % 20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep
 etmiştir.
 
@@ -92,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/2866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946976200)
+
 Davacılar vekili; müvekkillerinin murisi ... tarafından davalı lehine keşide edilen bonoya dayalı olarak takip başlatıldığını, murislerinin davalıdan almaya ihtiyacı olmadığını, maddi durumunun iyi olduğunu, davalının murisleri ölmeden önce senedin vadesi dolunca takip yapmadığını, kötü niyetli olarak keşideci murisin vefatından sonra takip başlattığını ileri sürerek icra takibine konu bonodan borçlu olmadıklarının tespiti ile bononun iptali, aksi kanaatte olunması halinde muris terekesi borca batık olduğundan mirasın kendiliğinden reddedilmiş sayılacağını bu nedenle yapılan icra takibinin iptalini, davalı aleyhine %40 tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -103,6 +113,8 @@ Davalı vekili; bononun sebepten mücerret olduğunu, aksinin yazılı delille i
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacıların hile ile senet düzenlendiği veya senedin sahte düzenlendiği, açığa imza alındığı, sonra gerçeğe aykırı olarak doldurulduğu hususunu ispat edemediği, davacıların şikayeti üzerine davalı hakkında başlatılan soruşturma dosyası ile takipsizlik kararı verildiği, imzanın davacılar murisine ait olduğu ve senet tanzim tarihinde murisin fiil ehliyetinin bulunduğunun tespit edildiği, murisin ölüm tarihi itibarıyla terekesinin borca batık olmadığı gerekçesiyle davanın reddine, davacıların kötü niyetli oldukları ispatlanamadığından davalının kötü niyet tazminat talebinin reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/1935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967885300)
 
 Davacı ...; davalılarla 2009 yılı yaz aylarında içkili bir mekanda bir arkadaşının vasıtasıyla tanıştığını, kendisine 01.08.2009 tarihli harici belge imzalatılarak 3 adet gayrimenkulün satışının yapılmış gibi gösterildiğini, 26.05.2010 tarihli ek sözleşme ile de satış bedeli olarak 15.000.000 TL ödenmiş gibi gösterilerek alkolün de etkisi ile hile ve tehditle 8 adet toplam 15.000.000 TL bedelli senet imzalatılarak davalı ... tarafından teslim alındığını ve diğer davalı ...'a ciro edilerek aleyhine icra takibi başlatıldığını, davalıların organize işbirliği içinde hareket ettiklerini, aleyhlerindeki soruşturma dosyasının da derdest olduğunu ileri sürerek, haksız takibin iptali ile borçlu olmadığının tespitine ve % 40 tazminata karar verilmesini istemiş, ölümü üzerine mirasçıları davaya dahil edilmişlerdir.
 
@@ -125,6 +137,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 11. HD 2023/1672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931141700)
+
 Davacı vekili dava dilekçesinde; davalılardan ...'in davacı aleyhine alacaklı olduğundan bahisle 05.01.2000 tanzim tarihli 12.06.2000 vade tarihli 65.000,00 USD bedelli bonoya istinaden icra takibinde bulunduğunu, takip konusu senette alacaklı görünen davalılardan ... ile davacının hiçbir ticari ilişkisinin bulunmadığını, diğer davalılarla araç alımına ilişkin senet düzenlediklerini, keşidecinin davacı, lehtarın ise davalılardan ... olduğu bononun borç miktarının yazıldığı bölüme benzer senet parçası yapıştırıldıktan sonra bu parçanın davalılarca kaldırılıp borç bölümüne 65.000,00 USD yazıp davalı ... vasıtasıyla icra takibine konulduğunu, davalılarca dava konusu bononun sahtecilik yoluyla tanzim edildiğini, davalıların kötü niyetle hareket ettiğini belirterek takip konusu senedin iptaline, senet nedeniyle davacının borçlu olmadığının tespitine, %40 tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -145,6 +159,8 @@ Davacı vekilinin diğer temyiz itirazlarının REDDİNE,2. Mahkeme kararının 
 
 ## Yargıtay 11. HD 2023/735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939027300)
+
 Davacı vekili dava dilekçesinde; davacı ile dava dışı...'ın adi ortaklık kurduklarını, bu ortaklık nedeniyle düzenleme tarihi, lehdarı ve vadesi boş olan, 250.000,00 TL tutarlı bonoyu davacının dava dışı...'a teminat olarak verdiğini, ortaklık sona ermesine rağmen bononun iade edilmediğini, lehdar olarak davalı ...'ın adı yazılarak icra takibi başlatıldığını, davacının davalı ... ve dava dışı...
 
 …
@@ -161,6 +177,8 @@ Somut olayda, davacı tarafından bono lehtar hanesi açık bırakılarak imzala
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882838800)
 
 Davacı vekili dava dilekçesinde; müvekkili hakkında kambiyo senedine dayalı başlatılan takibin, kamulaştırma işlemleri sırasında, kamulaştırma bedellerinin kısa sürede alınacağının beyan edilmesi üzerine davalının avukatı ...’a vekâletname verilmesini isteyerek müvekkiline bir kısım belgelere imza attırdığını, sonra da dava konusu takibin yapıldığını ileri sürerek takibe konu senetten dolayı müvekkilinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -179,6 +197,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 9. HD 2022/8417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793881700)
+
 Davacı vekili dava dilekçesinde; müvekkili Şirketi ortaklarından ...'ın temsil ettiğini, davalının Şirkette 2009-2014 yılları arasında çalıştığını, davalının işçi alacakları talebiyle açtığı davanın davalı lehine bir kısım alacakların kabulü ile neticelendiğini ve ödeme yapıldığını, açığa imzalı kağıdın yetkili ...'ın sık sık şehir dışı seyahatleri sebebiyle önceden imzalayıp bıraktıklarından veya yetkili imzası için toplu getirilen evrak arasında olma ihtimallerini akla getirdiğini, davalının bu evrakı ele geçirerek kötüniyeti için birkaç yıl elinde tuttuğunu, işverene yönelteceği şantaj ifadeli taleplerle isteğine ulaşmayı umduğunu, güveni kötüye kullanma ve şantaj suçlamaları ile ...
 
 …
@@ -196,6 +216,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2022/8083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793865900)
+
 Davacı vekili dava dilekçesinde; davalının, müteveffa Y.K.'nın işvereni olduğunu, müteveffanın davalının ortağı ve yetkilisi olduğu ...Demir Çelik Ltd.
 
 …
@@ -212,6 +234,8 @@ Aynı zamanda, takip haksız olmasına rağmen davalının kötüniyetli olduğu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863441100)
 
 Davacı vekili, teminat amacı ile düzenlemiş, vade tarihi boş şekilde tanzim edilerek davalı tarafa verilen ve davalı tarafça davacının rızası hilafına vade kısmına 04/01/2013 tarih yazılarak doldurulan senedin İstanbul 2.
 
@@ -231,6 +255,8 @@ Bölge Adliye Mahkemesince tüm dosya kapsamına göre, takip ve en son dava tar
 Somut olayımızda borcun tamamı ödenmediğinden aval verenin sorumluluğu devam ettiğinden davanın reddine karar verilmesi bu gerekçe yönünden doğru olup …
 
 ## Yargıtay 11. HD 2022/5651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838159500)
 
 Davacılar vekili, davalı tarafından müvekkilleri aleyhine İstanbul Anadolu 2.
 

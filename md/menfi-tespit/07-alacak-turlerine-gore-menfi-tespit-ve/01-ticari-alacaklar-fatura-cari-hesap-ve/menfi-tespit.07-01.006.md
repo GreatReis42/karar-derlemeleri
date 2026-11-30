@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/3113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185022800)
+
 Davacı müvekkili ..., Çamlıkaltı Mevkii Filiz Sk. ... Halkalı /Küçükçekmece/İST. adresinde bulunan ... ... Atölyesini'nin devrini Ağustos 2021 tarihinde aldığını, Eylül 2021 tarihinde de ...
 
 …
@@ -40,6 +42,8 @@ menfi tespit davasında ihtiyati tedbir kararı almamış veya verilen ihtiyati 
 
 ## İstanbul BAM 3. HD 2025/3075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185021700)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin "Güven Mahallesi Yücel Sokak ...
 
 …
@@ -55,13 +59,17 @@ Asıl dosya yönünden;1-Menfi tespit talebinin KISMEN KABULÜ ile; uyuşmazlı�
 
 ## İstanbul BAM 3. HD 2025/2929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183366600)
+
 İcra Dairesi'nin ... esas sayılı icra dosyasından dolayı davacının 447.998,26-TL kaçak elektrik kullanım bedeli, 3.359,99-TL gecikmiş gün faizi, 604,80-TL faizin KDV'si olmak üzere toplam 451.963,05-TL miktarında davalıya BORÇLU OLMADIĞININ TESPİTİNE, Davacının fazlaya ilişkin isteminin reddine,b) Davalının kötü niyetli olduğu sabit olmadığından kötü niyet tazminatı talebinin reddine, karar verilmiştir.İstinaf Başvurusu: Hüküm taraflarca istinaf edilmiştir.Davacı vekili istinaf dilekçesinde: davalının ticari defterlerine göre müvekkilinin da- valıya borçlu olmadığının tespit edildiğini, hesaplama 32.854 w üzerinden yapılmış is ede , müvek- kiline atılan mesajda 21.236 kw elektrik kullanıldığının belirtildiğini, diğer yandan davacı tanıkları dava konusu işyerinde 7-8 saat çalışıldığını beyan etmesine rağmen 14 saat üzerinden hesaplama yapıldığını, İstanbul BAM 2019/2097 E., 2021/1828 E.
 Sayılı ilamı incelendiği davalının takibe koy- duğu faturaları 10 saat üzerinden hesapladığı yönündü beyanda bulunduğunu, tutanakta belirtilen kompresör, klima, şofben, havalandırma, süpürge makinesi, ahtapot makinesi, dalgıç motoru ,tazyikli su motoru ,aydınlatma için kullanılan elektriğin hangi hattan beslendiği ve bu cihazların olması gere- ken güç kapasitesi hakkında değerlendirme yapılmadığını, ayrıca müvekkili lehine kötü niyet tazmi- natına hükmedilmesinin gerektiğini beyanla kararın kaldırılmasını istemiştir.Davalı vekili istinaf dilekçesinde: Müvekkili tarafından yapılan kaçak tespit, tahakkuk ve faturalama işleminin mevzuata uygun olduğunu, bilirkişi raporunun yeterli inceleme içermediğini, itirazlarının değerlendirilmediğini beyanla kararın kaldırılmasını istemiştir. İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre; Dava, İİK 72.
 
 Maddesine dayalı menfi tespit talebine ilişkindir.Dosya kapsamından, 01.09.2022 tarihinde, BEDAŞ kaçak kontrol ekiplerince davacının kullanımında olan "Tevfikbey Mh. ..., Küçükçekmece /İstanbul" adresindeki ... hiz- met numaralı mahalde yapılan kontrolde ,tüketicinin kuruma kayıtlı sayaca ait giriş kablosu yarılarak kontaktör üzerinden "harici hat" vasıtasıyla kaçak elektrik kullanımı yaptığı tespit edilmekle davacı adın H/... seri numaralı tutanağın tanzim edildiği,İş bu tutanak gereğince, 630.718,79 TL bedelli 12.09.2022 son ödeme tarihli faturanın tahakkuk olunduğu,Faturanın son ödeme tarihinde ödenmemesi nedeniyle ,davalı tarafından davacı borçlu aleyhine İstanbul 6. İcra Müdürlüğü'nün ... E.
-Sayılı dosyası üzerinden icra takibi başlatı- larak 630.718,79 TL kaçak tüketim bedeli + 4.730,39 TL gecikmiş gün faizi + 851,47 TL faizin KDV'sinden ibaret toplam 636.300,65 TL alacağın tahsilinin talep edildiği,Borçlunun borca ve ferilerine itirazda bulunduğu,Ayrıca faturaya itirazen menfi tespit talepli eldeki davayı açtığı anlaşılmaktadır.Mahkemece davacı tarafça bildirilen tanıklar dinlenmiş, kaçak tüketim faturasına dayanak tutanak ve ekleri celp edilmiş, SMM ve elektrik mühendisi vasıtasıyla bilirkişi incelemesi yapılmıştır. SMMM ... ve Elektrik mühendisi Mustafa Kürşat Tezcan tarafından hazırlanan 05.04.2024 tarihli kök raporda;
+Sayılı dosyası üzerinden icra takibi başlatı- larak 630.718,79 TL kaçak tüketim bedeli + 4.730,39 TL gecikmiş gün faizi + 851,47 TL faizin KDV'sinden ibaret toplam 636.300,65 TL alacağın tahsilinin talep edildiği,Borçlunun borca ve ferilerine itirazda bulunduğu,Ayrıca faturaya itirazen menfi tespit talepli eldeki davayı açtığı anlaşılmaktadır.Mahkemece davacı tarafça bildirilen tanıklar dinlenmiş, kaçak tüketim faturasına dayanak tutanak ve ekleri celp edilmiş, SMM ve elektrik mühendisi vasıtasıyla bilirkişi incelemesi yapılmıştır. SMMM ... ve Elektrik mühendisi ... tarafından hazırlanan 05.04.2024 tarihli kök raporda;
 
 ## Diyarbakır BAM 10. HD 2025/2562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173734500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ......
 
@@ -80,16 +88,22 @@ sayılı Hukuk Muhakemeleri Kanunu'nun 341/2 hükmü gereğince kesin olduğu, d
 
 ## İstanbul BAM 3. HD 2025/2397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170168200)
+
 Maddesine göre hatalı olduğu max 6 aylık sürenin esas alınması gerektiği bu nedenle tahakkuk ettirilen 10-10-2022 tarihli 214.333,26 TL tutarındaki fatura tahakkukuna iştirak edilmediği heyetimizce 6 aylık süre esas alınarak yapılan hesaplamaya göre kapasite aşım faturasının 10-10-2022 ödeme tarihi itibarıyla 90.819.21 TL4+%18 KDV = 107.166,67 TL olması gerektiği..."belirtilmiştir.Bu bağlamda 18/09/2023 tarihli bilirkişi kök raporunda tesisin tüketim miktarının en fazla 124,57 m3 olduğu ve bu miktarın mevcut ... nolu sayacın ölçüm aralığı içerisinde olduğu, davacının doğalgaz tüketimi ölçümünü etkileyecek oranda kapasite aşımı yapmadığı ve hatalı tespit edilen ilave tüketim hesabına göre fatura tahakkuk edilmesinin uygun olmadığı tespitinde bulunulduğu,dosya kapsamı açısından ek rapordaki hesaplamanın hükme esas alınmamasında aykırılık bulunmadığı görülmüştür.Bu doğrultuda , davacının iş yerinde mevcut ... nolu sayacın, makineler en yüksek kapasitede çalışıyor olsalar bile doğru ölçüm yapabilecek nitelikte olduğu, davacı işyerinde kapasite aşımı yapıldığının davalı tarafça ispatlanamadığı,buna göre davalı tarafından G100 nolu sayaç eklenerek kapasite aşım faturası kesilmesi
 işleminin mevzuata uygun bulunmadığı anlaşılmıştır.Davaya konu edilen ve davalı tarafça kapasite aşımına dair düzenlenerek 5 taksite bölünen 10.10.2022 tarih ve 214.333,00 TL bedelli fatura yönünden davacının davalıya borçlu olmadığı anlaşılmakla buna dair menfi tespit davasının ispatlandığı,ödenen 214.333,00 TL'nin; 42.866,60 TL'sinin 03.12.2022 tarihinden, 42.866,60 TL'sinin 03.01.2023 tarihinden, kalan tutar için dava tarihinden itibaren avans faizi işletilerek davalıdan tahsili gerektiği açıktır.Mahkemenin kararı usul ve hukuka uygun bulunmuştur.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2025/2184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167601700)
 
 Asliye Ticaret Mahkemesi'nin 2022/678 Esas numaralı dosyası ile görülmekte olan Menfi Tespit davasında da tarafların ve dava konusu borcun ortak olması sebebiyle HMK m.166 uyarınca iş bu davamız ile söz konusu menfi tespit davasının birleştirilmesine karar verilmesini talep etmişlerdir. İlk derece mahkemesince yapılan yargılama sonunda; 1-Açılan davanın kısmen kabulü ile;-Davalı kurum tarafından davacıya tahakkuk ettirilen bedelden davacının 85.600,63-TL miktarda borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine karar verilmiştir. Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.Dairemizce yapılan istinaf incelemesi sonunda 23/06/2022 tarih ve 2022/1206 E- 2022/1936 K sayılı kararımızla özet olarak "Mahkemece 20.06.2017 havale tarihli 2. bilirkişi raporu hükme esas alınmış ise de diğer raporlara karşı üstün tutulma gerekçesi ve tespit sonrası tüketimlerdeki yükselme hususlarının açıklanmamış olduğu anlaşılmaktadır.
 Buna göre birbirinden farklı üç bilirkişi raporu olmasına rağmen itirazları ve tüketim öncesi ve sonrası tüketim miktarlarını da değerlendirir şekilde üçlü bilirkişi heyetinden rapor alınmadan, yetersiz ve denetime elverişli olmayan rapor esas alınarak karar verilmesi usul ve yasaya uygun değildir." gerekçeleriyle davalı tarafın istinaf talebinin kabulüyle HMK 353/1-a-6 maddesi uyarınca karar kaldırılmasına karar verilmiştir.İlk Derece Mahkemesi tarafından kaldırma kararı sonrasında yapılan yargılama sonunda; "Tüm dosya, kaldırma ilamı ve toplanan deliller birlikte değerlendirildiğinde açılan asıl dava, kaçak elektrik kullanımından kaynaklı tahakkuk ettirilen faturadan dolayı menfi tespit talebine ilişkindir. Birleşen Dava ise aynı faturaya dayalı olarak bedelin tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 Davalı şirket tarafından davacıya ait ... no’lu tesisatta 16.09.2014 tarihinde yapılan kontrolde “sayaç haricinde ayrı bir hattın olduğu ve bu esnada çekilen akımın R:110 A, S:108 A, T:104 A olmak üzere toplam 322 A olduğu” tespit edilerek davacılar adına ... seri no’lu tutanak tanzim edildiği ve buna dayalı olarak kaçak ve ek tüketim tahakkuku yapıldığı sabittir.
 
 ## İstanbul BAM 14. HD 2025/1958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188094300)
 
 …
 
@@ -103,6 +117,8 @@ etmesi dürüstlük kuralına aykırı değildir. Asıl ve birleşen davada dava
 HÜKÜM:Açıklanan bu gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, asıl ve birleşen davalarda davalı vekilinin asıl ve birleşen davalara yönelik istinaf başvurusunun esastan reddine …
 
 ## Adana BAM 17. HD 2025/1767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180026300)
 
 Davacı vekili 08.12.2022 tarihli dilekçe ile davalı taraf aleyhine menfi tespit/istirdat davası açmış olduğunu, davacıya ait ... Mahallesi ... Sokak No.7 ... adresindeki işletmesinde ... tesisat numaralı elektrik aboneliğinin bulunduğunu, ... görevlileri tarafından 10.11.2022 tarihinde abonelikte ‘sayaca manyetik müdahale’ yapıldığı iddiasıyla ...
 
@@ -121,6 +137,8 @@ Hükmedilen tutarın 244.882,19 TL kısmına 10.11.2022 ve 123.901,92 TL kısmı
 
 ## İstanbul BAM 3. HD 2025/1764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154832500)
+
 İlk kararın hüküm fıkrası ile ikinci davanın talep sonucu aynı ise; diğer bir anlatımla ikinci davadaki talep sonucu ilk davada kesinleşen hüküm fıkrasını etkileyecek ve ortadan kaldıracak nitelikte ise dava konusu aynı sayılır. ( Hukuk Genel Kurulu'nun 20.02.2020 tarihli, 2017/1-1264 E., 2020/192 K. sayılı kararında da aynı ilkelere yer verilmiştir.) Dosya içeriğine göre; Davacı ... A.Ş. ile borçlu şirket arasında, .. hizmet nolu abonelik sözleşmesinin imzalandığı, sözleşme gereğince, davacı tarafından davalı aboneye 10 Mbps metro ethernet internet hizmeti sunulduğu, sözleşmenin abone tarafından keşide olunan fesih ihtarnanamesi ile Ekim 2020 döneminde feshedildiği tartışmasızdır. ... tarafından Kasım 2019- Nisan 2021 dönemine ilişkin fatura bedellerinin talep edilmesi üzerine, abone tarafından (ticaret mahkemesi sıfatıyla) Diyarbakır 8.
 AHM'de ... aley- hine,14.07.2021 tarihinde açılan 2021/189 eski esas, (2022/221 yeni esas) sayılı dava açılarak "taraf- lar arasında 21.06.2019 tarihli sözleşme imzalandığı, sözleşme içeriği ile 3 yıllık 10 mpbs metro ethernet aboneliğinden aylık 1.677,25 TL karşılığı faydalanacağını akdedilmesine rağmen, kendi bilgi ve rızası dışında hızın 30 mpbs ye çıkarıldığını, faturalandırmanın aynı kalacağı taahhüt edilmişse de yerine getirilmediği " iddiası ile, "2019 yılı Kasım ayı ile 2020 Ekim ayı arasında haksız tahakkuk ettirilen faturalar toplamı olan 35.423,12 TL'den davalıya borçlu olmadığının tespiti ile, kendisinden fazladan tahsil edilen 16.134,74 TL'nin davalıdan istirdatına kararı verilmesi" nin talep edildiği, Mahkemece yapılan yargılama sonunda 2022/221 E.- 2023/104 K. Nolu 03.11.2023 tarihli ilam ile;
 "DAVACININ DAVASININ KABULÜNE,davacı ve davalı arasında akdedilen internet aboneliği sözleşmesinden dolayı davacının davalıya 2019 yılı Kasım- Aralık ayları ile 2020 yılı tüm aylara ait toplam fatura bedelinin 19.288,38 TL olduğunın tespitine, davacının 14.10.2020 (fesih tarihi) tarihinden sonra ödemiş olduğu 16.134,74 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine" karar verildiği, kararın davalı ... vekilince istinaf edildiği, …
@@ -130,6 +148,8 @@ AHM'de ... aley- hine,14.07.2021 tarihinde açılan 2021/189 eski esas, (2022/22
 iptali davasına konu olan faturaların daha önce taraflar arasında Diyarbakır 8. AHM (ATM)'de görülen menfi tespit davasında uyuşmazlık konusu edilerek kesin hükme bağlandığı anlaşılmış ise de, abonenin menfi tespit davasına konu ettiği faturalar dava dilek- çesinde açıkça " 2019 yılı Kasım ve Aralık, 2020 yılı Ocak, Şubat, Mart, Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Kasım ve Aralık aylarına ait faturalar" olarak açıklanmış ve bu faturalar hakkında karar verilmiştir. İcra takibi ise Şubat 2020, Mart 2020, Nisan 2020, Mayıs 2020, Haziran 2020, Temmuz 2020, Ağustos 2020, Eylül 2020, Ekim 2020, Kasım 2020, Aralık 2020, Ocak 2021, Şubat 2021, Mart 2021 dönem faturalarına ilişkin olup takipte dayanak gösterilen Ocak 2021, Şubat 2021, Mart 2021 dönemine ilişkin diğer faturalar menfi tespit davasına konu edilmemiş ,dolayısıyla kesin hükme bağlanmamıştır. Bu nedenle, mahkemece taraflarca gösterilen tüm delillerin celbi ile, hasıl olacak sonuç dairesinde karar tesisi gerekirken, yazılı gerekçe ile "KESİN HÜKÜM NEDENİYLE " davanın tümden reddi isabetsiz olmuştur. Açıklanan nedenlerle,davacının istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2025/1739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184185400)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda istinaf incelemesine konu 16.09.2025 tarihli ek karar ile "...Mahkememizin tarih ve 2025/1002 Değişik İş sayılı dosyasından 2025/1002 sayılı Karar ile ihtiyati haciz kararı verildiği, müterriz vekili 28.05.2025 tarihli dilekçesi ile ihtiyati haciz kararına itiraz beyanlarını sunduğu, Mahkememizce murafaa duruşma günü verilerek taraflara tebliğ edildiği, mürafaa duruşmasında hazır bulunan ihtiyati haciz talep eden vekili tarafından itirazın reddine karar verilmesi ile sunulu dilekçelerini tekrar ettiklerini bildirdiği, yasal süre içerisinde ihtiyati haciz kararına itiraz edildiği anlaşılmakla yapılan incelemede; verilen ihtiyati haciz kararının usul ve yasaya uygun olduğu gerekçesiyle itirazın reddine" karar verilmiştir.
 
@@ -146,6 +166,8 @@ Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşılmas�
 İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187197000)
 
 Davacı vekili dava dilekçesinde özetle; Davalı ile aralarında karşılıklı ticari ilişki bulunduğunu, davalıdan alınan mallar karşılığında çek verildiğini ve davacıya verilen mallar karşılığında da davalıdan çek aldıklarını, ancak kendilerinin çeklerinin günü geldiğinde çek bedellerini ödemelerine rağmen, davalının kendilerine verdiği çeklerin günü gelip bankaya ibraz edildiğinde karşılıklarının olmadığını, karşılıksız kaldığını, buna göre hali hazırda davalıdan sadır olmuş çeklerin karşılıksız kalması nedeniyle 768.771,72 TL alacaklı olduklarını, vadesi gelmeyen 2 adet çekin de karşılıksız kalması halinde davalıdan 1.018.771,72 TL alacaklı olacaklarını, davalıya verilen (birleşen dosyada davalı Foktoring şirketlerine temlik edilen fatura alacağının ödeme belgesi olarak devredilen) 4 adet (... 05.08.2018 tarihli 100.000,00 TL, ... Bankası 04.08.2018 tarihli 100.000,00 TL, ...
 

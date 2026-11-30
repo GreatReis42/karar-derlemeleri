@@ -112,6 +112,8 @@ Usûl ve yasaya uygun İstanbul Anadolu ..... Asliye Ticaret Mahkemesinin ../11/
 
 ## İstanbul BAM 3. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203269500)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -128,6 +130,8 @@ Somut uyuşmazlıkta; dava takipten sonra açılan menfi tespit davası olup bu 
 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2026/693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205989000)
 
 Dosya üzerinde yapılan bilirkişi incelemesi ile Bilirkişiler...., .... ve....’den alınan 14.06.2021 tarihli raporda; dava dilekçesinde iki adet konşimentoya dayanılarak taşıma yapıldığı, taşıyanın davacı şirket olduğu, yükleyenin emtiayı .....
 Şti.’nin iki ayrı konteynerde taze limon olarak yüklediği, bu emtianın taşınması sırasında hasar oluştuğu, ekspertiz raporunda bu durumun belirlendiği, davacının kusurlu olmadığından bahisle ödenen bedelinin iadesini istediği, gıda mühendisliği açısından yapılan incelemede erkenci tür olarak bilinen enter donat limonun niteliği itibariyle soğukta depolanması ve kontrollü sıcaklık olarak belirtilen bir sıcaklık olduğundan meyvenin 6 derecede taşınması gerektiği, bu oranın en fazla -/+ 0,5 derece yükselip azabileceği, CRLU7241593 nolu konteyner kayıtlarına ilişkin verilen data logger kayıtların dava konusu taşımayla bir ilişkisi olmadığını, ....9055879 nolu konteynere ait kayıtların ise incelendiğinde sıcaklığın bazı tarihlerde yükseldiği, bağın neminde arttığı, emtialarını konteynere yüklendiği tarihte ürünün soğukluğu hakkında bilgi verilmediği, yükleme tarihinin kesin olarak saptanmadığı, davacı taşıyanın sorumlu olup olmadığı konusunda inceleme yapıldığında alınan ekspertiz raporu ve bilirkişi incelemelerine göre zararın taşıma sırasında meydana geldiğine ilişkin bir tespit yapılamadığının taşıma sırasında geldiğinin kabul edilmesi halinde taşıyana rücunun haklı olabileceğini ve
@@ -151,6 +155,8 @@ Ardından mahkemece istinafa konu 18.12.2025 tarihli ara karar ile davalı vekil
 İstinaf başvurusu, HMK'nın 394. maddesi anlamında, süresinde yapılan itiraz üzerine verilmiş bir karara ilişkin değildir. Somut olaydaki başvuru, daha önce verilmiş olan ihtiyati tedbir kararının, değişen koşullara göre kaldırılması talebine ilişkindir. HMK'nın 396. maddesi uyarınca, durum ve koşulların değiştiği sabit olursa, talep üzerine ihtiyati tedbirin değiştirilmesine veya kaldırılmasına teminat aranmaksızın karar verilebilir. Maddenin ikinci fıkrasına göre …
 
 ## Adana BAM 9. HD 2026/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203599600)
 
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere göre kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı; esas dava açısından, taraflar arasında masura alımından kaynaklı ticari ilişkinin bulunduğu, taraf defter kayıtları itibari ile davacının davalıdan takip tarihi itibari ile 102.836,78-TL(10.493,59 USD) alacaklı olduğunun itiraz dahilinde olmadığı, birleşen dava kapsamında ise, masuraların ayıplı olduğundan borçlu olunmadığı ve alacaklı bulunulduğu iddiası kapsamında; masuraların iç kısmında yer alan çökmelerin nemli uzunluk, nemli iç çap, nemli dış çap, nemli ağırlık, nemli mukavemet, sarım çıkışı nem, uzunluk, iç çap, dış çap, ağırlık, mukavemet ve nem gibi faktörlerden etkilenebileceği, birleşen davaya konu uyuşmazlıkta ayıbın hangi aşamada oluştuğu, gizli ayıp olup olmadığı kesin olarak belirlenemediği ve birleşen davada iddialar ispat edilemediğinden, esas davanın kabulüne ve birleşsen davanın reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
@@ -201,6 +207,8 @@ YHGK'nın 24.04.2013 tarih ve 2012/9-1435 E., 2013/569 K. sayılı ilamında "Ya
 
 ## İstanbul BAM 12. HD 2026/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204429600)
+
 Davalı, davacıya İstanbul 14. İcra Dairesi'nde icra takibi başlattığını, kendisinin davacıdan alacaklı olduğunu, fakat davacının takipten dolayı menfi tespit davası açtığını ve ayrıca davacının davaya konu takibi başlattığını savunmuştur.
 
 …
@@ -213,6 +221,8 @@ Bu davada hükme esas alınmış 02/12/2021 UYAP havale tarihli bilirkişi rapor
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203540700)
 
 21/11/2025 tarihli ara karar ile icra takibinin durdurulması talebinin reddine , teminat karşılığında İstanbul Anadolu 24. İcra Müdürlüğü’nün ... sayılı dosyasında icra veznesine yatan paranın alacaklılara ödenmesinin ihtiyati tedbir yoluyla önlenmesine karar verildiği , 23/12/2025 tarihli ara karar ile, takibin ilama dayalı olduğu, tehiri icra kararı bulunduğu gerekçesiyle davalı tarafın itirazının kabulü ile 21/11/2025 tarihli tedbir kararı kaldırılmıştır.Davacı vekili tarafından bu ara karara karşı istinaf yoluna başvurulmuştur.İstinaf yoluna başvurulabilecek kararlar 02.12.2016 tarihli RG’de yayınlanan 6763 Sayılı Kanun ile değişik HMK'nın 341. maddesinde düzenlenmiş olup, düzenlemeye göre, (2) Miktar veya değeri "üç bin" Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir.
 Ancak manevi tazminat davalarında verilen kararlara karşı, miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir.Buna göre HMK 341/2 maddesindeki parasal sınır 2025 yılı için 40.000,00 TL tutarındadır.Dava 34.323,11 TL üzerinden açılmış olduğundan verilen karar, taraflar yönünden HMK'nın 341/2. maddesi gereğince miktar itibariyle kesin niteliktedir.İstinaf başvurusunun davacı tarafça kesin bir karara karşı yapıldığı açık olduğundan HMK'nın 346/1. maddesi gereği ilk derece mahkemesince istinaf dilekçesinin reddine karar verilmesi ve HMK'nın 346/2. maddesi gereği verilen istinaf dilekçesinin reddine ilişkin kararın istinafı halinde dosyanın dairemize gönderilmesi gerekirken, bu hususun yerine getirilmediği anlaşıldığından İsstinaf başvurusunun HMK 352 maddesi uyarınca reddine karar verilmesi gerekmiştir.Davacının İstinaf başvurusunun HMK 352. maddesi gereğince reddine, kesin karar verilmesi gerektiği kanaati ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.

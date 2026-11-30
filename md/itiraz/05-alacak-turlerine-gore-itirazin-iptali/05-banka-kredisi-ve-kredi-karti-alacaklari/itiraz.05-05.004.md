@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2018/4499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447517000)
+
 Davacı vekili, taraflar arasında genel kredi sözleşmesi imzalandığını, davalı borçlunun borcunu süresinde ödememesi nedeniyle hesapların kat edildiğini, davalıya ihtarname tebliğ edildiğini, borcun ödenmemesi üzerine davacının nakit ve davalı yedinde bulunan çeklere ilişkin yasal zorunluluk gereği banka tarafından ödenmesi gereken bedelin depo edilmesi talepli başlatılan takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı taraf davaya cevap vermemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme hükmünün BOZULMASINA �
 
 ## Yargıtay 19. HD 2018/4336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462579400)
+
 Davacı vekili, davacı banka ile davalı arasında imzalanan kredi kartı üyelik sözleşmesine istinaden davalıya kredi kartı verilerek kullandırıldığını, borcun zamanında ödenmemesi üzerine davalı aleyhine başlatılan takibe, davalının itiraz ettiğini ileri sürerek, itirazın iptaline ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 …
@@ -51,6 +55,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/4021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447452700)
+
 Davalı davaya cevap vermemiştir.
 
 Mahkemece yapılan yargılama ve benimsenen bilirkişi raporuna göre, davacı bankanın kredi kartı alacağına ilişkin toplam 6.906.50 TL üzerinden icra takibine geçtiği,takip öncesinde usulüne uygun çekilmiş ihtar olmadığı için temerrüdün icra takibi ile başladığı, davacı bankanın 6.203,83 TL asıl alacak, 647,40 TL işlemiş akti/temerrüt faizi, 9,28 TL BSMV alacağı olduğu gerekçesiyle davanın kısmen kabulüne,%20 icra inkar tazminatına karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
@@ -62,6 +68,8 @@ Dava, kredi kartlarından ve kredili mevduat hesabından kaynaklanan alacağın 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429847700)
 
 Davacı vekili, davalıların murisinin kredi kartı kullanımı nedeniyle borcu bulunduğunu, muris aleyhine 2009 yılında takip başlatıldığını, borçlunun vefat ettiğinin öğrenilmesi üzerine mirasçıları aleyhine davaya konu takibin başlatıldığını, davalıların itiraz ettiğini belirterek itirazın iptalini talep etmiştir.
 
@@ -77,6 +85,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424498300)
+
 Davacı vekili, davacı banka ile davalı arasında bankacılık hizmetleri sözleşmesi imzalandığını, davalının kredi kartı kullanımından doğan borcunun ödenmediğini, davalıya ihtarname gönderildiğini, alacağın tahsili için başlatılan takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı taraf, davanın reddini ve kötü niyet tazminatının davacıdan tahsilini istemiştir.
@@ -89,6 +99,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/1918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420436000)
+
 Davalı vekili, asıl borçlu ... davacı banka tarafından üretici kart isimli kredi kartı verildiğini, davalının, davacı tarafa kefaletten olan sorumluluğundan vazgeçtiğine dair ihtarname gönderdiğini, ihtarname sonrası üretici kart borcunun sıfırlandığını, bu sebeple ihtarnamenin davacı tarafa tebliğinden itibaren davalının sorumlu tutulamayacağını belirterek, davanın reddini talep etmiştir.
 
 Mahkemece, yapılan yargılama ve toplanan delillere ve benimsenen bilirkişi raporuna göre, kefil olan davalının geçerli bir kefalet sözleşmesi kurulduktan sonra tek taraflı olarak kefaletini geri alması yönünde bildirimde bulunması ile kefillikten kurtulmasının mümkün olmadığı, davalı tarafından yapılan bildirimin sözleşmenin diğer tarafı olan davacı tarafça açıkca kabul edilmediği takdirde hukuki bir sonuç doğurmayacağı gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -100,6 +112,8 @@ Alacaklının dava konusu alacağının takipte kredi sözleşmesinden kaynaklan
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/1011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409367600)
 
 Davalı vekili, davalının dava dışı ... Aydınlatma Ltd.
 
@@ -116,6 +130,8 @@ SONUÇ : Yukarıda açıklanan sebeplerle hükmün davalı lehine BOZULMASINA �
 
 ## Yargıtay 19. HD 2018/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409111400)
+
 Davacı vekili, taraflar arasında imzalanan bankacılık hizmetleri sözleşmesi uyarınca davalıya kredi kartı verildiğini, borcun zamanında ödenmemesi üzerine davalı aleyhine başlatılan takibe, davalının itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -127,6 +143,8 @@ Dava kredi kartından kaynaklanan alacağın tahsiline yönelik icra takibine ya
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/3378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351412200)
 
 Davacı vekili, tarafların eşit oranda ortağı olduğu dava dışı ... Ltd. Şti'nin ...
 
@@ -144,6 +162,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 19. HD 2017/2944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393157100)
+
 Davacı vekili, müvekkili bankanın davalı aleyhine icra takibine geçtiğini, itiraz üzerine takibin durduğunu ileri sürerek, davalının itirazının iptaline, takibin devamına, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Mahkemece toplanan delillere, benimsenen bilirkişi raporuna göre, davacının 10.063,33 TL takibe konu alacağın olduğu gerekçesiyle davanın kısmen kabulüne, kısmen reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -154,7 +174,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/1056 K.
 
-Davalı vekili, müvekkilinin babası ...'ın 18.03.2013 tarihinde 15.000,00-TL'lik taksitli kredisine kefil olduğunu,müvekkilinin Kazım Yılmaz'ın tüm borçlarından sorumlu olmadığını,bu nedenle 15.000,00-TL'lik kredinin bakiye miktarını kabul ettiğini,bir kısım taksitlerin ödendiğini,borcun takip miktarındaki kadar olmadığını,faiz oranlarının fahiş olduğunu ileri sürerek davanın reddini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393415000)
+
+Davalı vekili, müvekkilinin babası ...'ın 18.03.2013 tarihinde 15.000,00-TL'lik taksitli kredisine kefil olduğunu,müvekkilinin ...'ın tüm borçlarından sorumlu olmadığını,bu nedenle 15.000,00-TL'lik kredinin bakiye miktarını kabul ettiğini,bir kısım taksitlerin ödendiğini,borcun takip miktarındaki kadar olmadığını,faiz oranlarının fahiş olduğunu ileri sürerek davanın reddini istemiştir.
 
 Mahkemece, alınan bilirkişi raporuna göre davacı bankanın taksitli ticari krediden dolayı takip tarihi itibariyle 7.368,72-TL'si asıl alacak olmak üzere toplam 7.550,05-TL alacaklı olduğu,davalı ... 'ın kabulünde olan toplam 8.374,20-TL'nin tespit olunan 7.550,05-TL banka alacağından fazla olduğundan bu alacak için itirazın iptaline karar verilmesinin talep olunamayacağı,dava konusu ticari kredili mevduat kredisi borcunun davalının kefalet imzası bulunmayan sözleşmelerden doğduğu ve bundan dolayı sorumlu tutulamayacağı belirtilerek davanın reddine karar verilmiş, hüküm davacı vekilince süresinde temyiz edilmiştir.
 
@@ -163,6 +185,8 @@ Dava kredi sözleşmesinden kaynaklanan alacağın kefilden tahsili istemiyle ba
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/6213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213324500)
 
 Davacı vekili, müvekkili banka ile dava dışı asıl borçlu ... arasında akdedilen 05/03/2012 tarihli genel kredi sözleşmesine istinaden kredili mevduat hesabının kullandırıldığını, davalının bu sözleşmeye kefil olduğunu, borcun ödenmemesi üzerine girişilen icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -178,6 +202,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/5282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243380000)
+
 Davacı vekili, müvekkili ile dava dışı şirket arasında imzalanan genel kredi sözleşmesinin davalı tarafça müşterek borçlu müteselsil kefil sıfatıyla imzalandığını, asıl borçlunun edimini yerine getirmemesi üzerine sözleşmenin feshedilerek hesabın kat edildiğini, alacağın tahsili için girişilen icra takibinin davalının haksız itirazı ile durduğunu ileri sürerek, itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili hakkında ipoteğin paraya çevrilmesi yoluyla başlatılan takipte taşınmaz değerinin 1.000.000,00 TL'den yüksek olduğunu ve alacağı karşılayacak miktarda bulunduğunu, bu davanın dürüstlük kurallarına aykırı olarak açıldığını savunarak, davanın reddini istemiştir.
@@ -191,7 +217,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/4543 K.
 
-Davalı, davacı bankanın Adıyaman'da şubesi bulunmadığından şube görevi ve ödeme noktası yetkisine sahip ... İnan'a ait işyerinden kredi kartını aldığını, kredi kartının limitinin 2.000 TL olduğunu ve kartı bu limite kadar kullanması için dava dışı ...'e verdiğini, ancak bu kişinin ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211970900)
+
+Davalı, davacı bankanın Adıyaman'da şubesi bulunmadığından şube görevi ve ödeme noktası yetkisine sahip ...'a ait işyerinden kredi kartını aldığını, kredi kartının limitinin 2.000 TL olduğunu ve kartı bu limite kadar kullanması için dava dışı ...'e verdiğini, ancak bu kişinin ...
 
 …
 
@@ -205,6 +233,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının diğer temy
 
 ## Yargıtay 19. HD 2016/2956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231266200)
+
 Mahkemece yapılan yargılama sonucunda, davaya konu uyuşmazlıkta davacı bankanın, kredi kartı kullanıcısına karşı yaptığı icra takibine itirazın iptali istendiğinden, 5464 sayılı özel yasanın 44/2. maddesindeki hüküm nedeni ile davaya genel mahkemelerde bakılacağı (özel mahkeme olan tüketici mahkemesinde bakılamayacağı), diğer taraftan 6100 sayılı Türk Ticaret Kanunu' nun 4/1- f maddesine göre "Her iki tarafın da ticari işletmesi ile ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde öngörülen hususlardan doğan hukuk davaları ticari dava sayılır...." denildiği, işbu davanın kredi kartı üyelik sözleşmesini yapan ve kredi kartını veren banka tarafından açıldığı, yukarıdaki yasal düzenlemeler ve Yargıtay 17.
 
 …
@@ -214,6 +244,8 @@ Yukarıdaki açıklamalardan sonra somut olaya dönersek; itirazın iptali davas
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237645300)
 
 Davalılar vekili, müvekkillerinin murisi....'in kefil olduğu iddia edilen takibin tamamına, genel kredi sözleşmesindeki ve ipotek taahhüt belgesindeki...mzasına nitelik ve içeriklerine itiraz ettiklerini, davacı tarafa %40 oranında tazminata hükmedilmesi ve davanın reddini istemişlerdir.
 
@@ -229,6 +261,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 19. HD 2015/17383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193755700)
+
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, taraflar arasında düzenlenen genel kredi ve teminat sözleşmesi içerisinde bu hususlara dair açık bir hüküm bulunmadığı, genel nitelikli kredi sözleşmesinde çek hesabı açılmasına ilişkin açık bir hüküm bulunmaması karşısında bankanın tanzim edilen çek yapraklarından nakde dönüşen alacağı ile çek yaprağı depo tutarını davacı karşı davalı ...'tan talep edemeyeceği, müteselsil kefil ...'ın takip tarihinden dava tarihine kadar yaptığı ödemelerin de dikkate alınması gerektiği gerekçesi ile davacının açtığı menfi tespit davasında...
 
 …
@@ -240,6 +274,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı-birleşen davad
 
 ## Yargıtay 20. HD 2015/8746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132966300)
+
 Dava, kredi sözleşmesi nedeniyle itirazın iptali istemine ilişkindir.
 
 …
@@ -247,6 +283,8 @@ Dava, kredi sözleşmesi nedeniyle itirazın iptali istemine ilişkindir.
 Dosya kapsamından, itirazın iptalini isteyen davacı banka ile davalı anonim şirket yönetim kurulu üyelerinin banka ile genel kredi sözleşmesi imzaladıkları, ancak kredi borçlarını ödemedikleri anlaşılmış olup, davanın banka kredisinin geri ödenmemesi üzerine borçlu aleyhine başlatılan icra takibine vaki itirazın iptali niteliğinde olup, 6102 sayılı TTK'nın anonim şirketin yönetim kurulu üyelerinin sorumluluğunu düzenleyen 553. maddesi ve teselsül ilişkisini düzenleyen 7/2. maddesi uyarınca taraflar arasındaki uyuşmazlığın ticari dava niteliği taşıdığı anlaşıldığından, ticari dava niteliğindeki davanın asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 20. HD 2015/8640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/133866800)
 
 Dava, ödenmeyen kredi kartı harcama bedellerinin tahsili için başlatılan ilâmsız icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -257,6 +295,8 @@ Tüm bu nedenlerle, 5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 4
 Somut olayda, davacı banka, davalı ile aralarında üç adet kredi kartı üyelik sözleşmesi imzalandığını, sözleşmeye istinaden davalıya kullandırılan kredilerin ödenmediğinden, kredi kartı alacağının tahsili için kart hamili aleyhine başlatılan icra takibine vaki itirazın iptalini talep etmiştir. Dava tarihi itibariyle yürürlüğe girmiş olan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 3/1-k-j, 4/3, 73/1, 83/2 ve geçici 1. maddeleri uyarınca kredi kartı sözleşmelerinden kaynaklanan davalara bakma görevinin tüketici mahkemelerine ait olduğu nazara alındığında uyuşmazlığın tüketici mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Yargıtay 20. HD 2015/8102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134064600)
 
 Dava, kredi kartı borcunun ödenmemesi nedeniyle yapılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 

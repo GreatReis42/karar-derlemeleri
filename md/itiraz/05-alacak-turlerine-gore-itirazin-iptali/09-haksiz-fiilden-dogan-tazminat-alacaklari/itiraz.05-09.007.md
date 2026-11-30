@@ -42,6 +42,8 @@ Tarafların istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ayrı 
 
 ## İstanbul BAM 3. HD 2026/915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202870500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili....LTD.ŞTİ.'ye ait olan ve üretim hane olarak kullanılmakta olan Haracçı Mah. ... Sok. No:...
 
 …
@@ -64,9 +66,13 @@ sonucunda meydana geldiği, taşıyıcının eylemlerinden sorumlu olduğu sür�
 
 ## İstanbul BAM 37. HD 2026/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204381600)
+
 İstanbul 5.Asliye Ticaret Mahkemesince,"... uyuşmazlık, 6102 sayılı TTK'nın 1472. maddesi uyarınca davalı sigorta şirketi tarafından "... Poliçesi" kapsamında sigortalısına ödenen tazminatın, trafik kazasının meydana gelmesinde kusurlu bulunan davacıdan tahsilinin gerçekleştirilmesi sonrasında, davacı tarafça ödemenin istirdatı talebi ile açılan icra takibine itirazın iptali talep edilmektedir. Davalı sigorta şirketi ise de, selefi olan dava dışı sigortalı gerçek kişinin tacir olduğuna dair dosyada bir delilin bulunmadığı, sigortalıya ait aracın da ticari olmadığı, kazaya karışan araçlar arasındaki uyuşmazlığın haksız fiilden kaynaklandığı anlaşıldığından, davaya bakmak görevi asliye hukuk mahkemesine ait olduğu kanaatine varılmakla mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 3. HD 2026/871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203045300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalı şirketin ... sözleşme hesap nolu müşterisi olduğunu, davalı tarafından müvekkili aboneliğine ait usule aykırı/kaçak elektrik kullanımı yapıldığından bahisle 338.616,94 TL ve 338.981,33 TL bedelli iki ayrı ceza faturası tanzim edilmek suretiyle toplam 677.598,27-TL fatura düzenlendiğini , bu durumun açıkça hukuka aykırı olduğunu, ilgili aboneliğin bilgileri dahilinde herhangi bir kaçak elektrik kullanımı ve usule aykırı tasarrufu bulunmadığını, taraflarına tebliğ edilmiş bir kaçak kullanım tutanağı/ceza tutanağı da mevcut olmadığını, davalı kurumun kaçak elektrik nedeniyle ancak 83.475-TL ceza tahakkuku yapabileceğini, , kabul anlamına gelmemekle birlikte müvekkilinin kaçak elektrik kullandığı iddiasının doğru olması ihtimalinde dahi ,uygulanan ceza miktarının yönetmeliğe ve diğer mevzuat hükümlerine aykırı olduğunu, işletmenin kaçak elektrik tutanağı tutulduktan önceki ve sonraki dönem elektrik kullanımında hayatın olağan akışına aykırı bir değişiklik meydana gelmediğini, müvekkilinin işletmede kullandığı elektrikli cihazların oldukça az sayıda ve elektrik kullanımının da oldukça sınırlı olduğunu, aboneliğe ait taşınmazda
 müvekkilinin kiracı olarak bulunmakta ve çorap imalatı faaliyeti yürütmekte olduğunu ,kabul anlamına gelmemekle birlikte, kaçak elektrik kullanımının bulunması halinde, ne zamandan itibaren kaçak elektrik kullanıldığı ve bu dönemden sonra tahakkuk eden faturalarda neden elektrik kullanım miktarının artmadığı hususunun cevaplandırılması gerektiğini, müvekkilinin sayaca herhangi bir müdahalesi olmadığını, bir kaçak söz konusu ise bunun sebebinin müvekkil değil davalıya ait saatin bozuk olması olabileceğini, müvekkilinin dava konusu faturalar ve ceza miktarları yönünden davalı kuruma herhangi bir borcu olmadığının tespitine, bu taleplerinin kabul edilmemesi halinde tahakkuk ettirilen cezanın gerçekte ne miktar bir kaçak söz konusu ise bununla uyumlu hale getirilmesi için yeniden değerlendirmeye tabi tutularak belirlenmesini talep etmiştir.
@@ -85,6 +91,8 @@ Hukuk Dairesi'nin 2015/17172 E., 2018/9813 K. ve 30.10.2018 tarihli kararında d
 şekilde hüküm kurulmuştur. " gerekçesiyle " Davanın reddine, " şeklinde karar verilmiştir.
 
 ## Sakarya BAM 3. HD 2026/845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204080300)
 
 Davalı vekili cevap dilekçesinde; davalı taraf, davacının iddialarının asılsız ve hukuki dayanaktan yoksun olduğunu, müvekkili şirketin trafik kurallarına titizlikle uyduğunu ve çalışanlarına gerekli eğitimleri verdiğini, kazada müvekkili şirkete atfedilebilecek bir kusur bulunmadığını, kazanın dışsal nedenlerden kaynaklandığını, üstelik şirket aracının daha fazla zarar gördüğünü, ayrıca, zarar görenin dava açmadan önce sigorta şirketine başvurma yükümlülüğünü yerine getirdiğini ve poliçe kapsamında ödeme yapıldığı halde ek taleplerin haksız olduğunu bu nedenle davanın reddi ve davanın sigorta şirketine ihbarını talep etmiştir.
 
@@ -123,6 +131,8 @@ Davalı Güvence Hesabı vekili davaya cevap dilekçesinde özetle; davacılar t
 
 ## Kayseri BAM 6. HD 2026/820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203720400)
+
 Bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesi veya kaza tutanağı, alkol raporu vb.kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması halinde, sigortacının meydana gelen zararı sigortalıya rücu etme hakkı vardır." şeklinde düzenlendiğini,dava konusu olayda ise sigortalı araç sürücüsü olduğu belirtilen şahıs can güvenliği nedeniyle değil kazadan sonra durmadan olay yerini terk etmesi nedeniyle yapılan takibe davalının itirazının iptaline takibin devamına davalı borçlu aleyhine %20'den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -135,6 +145,8 @@ Eldeki dava isteminin; İtirazın İptali (Ticari Nitelikteki Haksız Fiilden Ka
 
 ## İstanbul BAM 3. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203269500)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -142,6 +154,8 @@ Davalı cevap dilekçesi sunmamıştır.
 Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2024/605 E. sayılı dosyası üzerinden görü- len itirazın iptali davasında da aynı tutanak ve faturalar dava konusu olup, mahkemece ayrıca rapor alınmamış, menfi tespit dosyasında alınan ve hükme elverişli olduğu değerlendirilen bilirkişi raporları doğrultusunda alacak hesabı yapılarak sonuca gidilmiştir.Diğer yandan dava konusu alacak haksız fiil niteliğindeki kaçak tüketim bedeline ilişkin olup alacağın varlığı yargılamaya muhtaçtır. Yapılan yargılama sonunda borçlunun bir kısım alacak yönünden itirazında haksız olduğu tespit edilmiş ise de, alacak likit olmadığından icra inkar tazmi- natına hükmedilmesi yasal olarak mümkün değildir.Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda vakıa ve hukuki değer- lendirme noktasında, usul ve esasa aykırılık tespit edilmediğinden, davacı ...'ın istinaf başvurusunun HMK 353/1-b-1 md gereğince reddine karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2026/776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206744900)
 
 Davalı Serhat Mühendislik İnşaat ve Turizm Sanayi Ticaret Limited Şirket vekili cevap dilekçesinde özetle; davacı işyeri ile davalının elektrik direği deplasesi işlemi yapmak için anlaştığı firmalardan Kayseri Metal Center San. Tic.
 
@@ -158,6 +172,8 @@ Davacı vekili cevap dilekçesinde özetle; SEDAŞ ve SEDAŞ yetkilendirilmesi i
 Somut olayda; istinaf yoluna başvuran davalı taraf, İcra Müdürlüğünün yetkisine itiraz etmiş işe de, eldeki uyuşmazlığın temelinde dosyaya gelen evraklara göre davacı ile deplase işlemini yürüten diğer davalı şirket arasında bir sözleşme ilişkisi bulunmadığı dikkate alındığında haksız fiil sorumluluğuna dayandığı, 6100 sayılı yasanın 16.maddesi gereği haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer icra müdürlüklerinin de yetkili olduğu, zararın meydana geldiği yerinde Gebze sınırlarında kaldığı anlaşıldığından davalının bu yöndeki istinaf istemleri yerinde görülmemiştir.
 
 ## İstanbul BAM 3. HD 2026/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203252200)
 
 Davacı vekili istinaf dilekçesinde: davalının kaçak elektrik tüketiminin dosyaya sunu- lan deliller ve mahkemece yapılan yargılama ile sabit olduğunu, müvekkili tarafından yapılan tespit , tahakkuk ve faturalama işleminde her hangi bir hata bulunmadığını, asıl alacak yönünden talebin kabul edildiğini, ancak müvekkilinin kaçak elektrik kullanım bedelinden kaynaklanan alacağına 6183 sayılı AATUHK gereğince gecikme zammı uygulanması gerekirken bilirkişi tarafından avans faiz uygulandığını,ayrıca icra inkar tazminatı talebinin kabulü gerekirken reddine karar verildiğini beyanla kararın kaldırılmasını istemiştir. İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre;
 
@@ -178,6 +194,8 @@ Görülmekte olan dava, trafik kazasından kaynaklanan tazminatın tahsili için
 İstinaf yasa yoluna başvuran adı geçen davalının istinaf isteğinin incelenebilmesi için istinaf başvuru harcı ile karar ve ilam harcı yatırmalıdır. Bu nedenle, ilk derece mahkemesinin kararına yönelik olarak istinaf yasa yoluna başvuran davalı sigorta şirketinden alınması gereken başvuru harcı ile nispi karar ve ilam harcının alınması için HMK'nın 344.maddesi uyarınca gerekli işlemlerin yapılması, sonucunun beklenilmesi ve değerlendirilmesi, ondan sonra dosyanın istinaf incelemesi için Dairemize gönderilmesi için dosyanın mahkemesine geri çevrilmesi gerekmiştir.Her ne kadar istinaf eden sigorta şirketi vekili harçtan muaf olduğunu iddia etmiş ise de, TMSF tarafından yönetimine el konulan istinaf eden sigorta şirketinin harçtan muaf olacağına ilişkin her hangi bir hüküm bulunmadığı, istinaf eden davalı vekili tarafından da bu hususa ilişkin bilgi ve belge sunulmadığı anlaşılmıştır.
 
 ## İstanbul BAM 3. HD 2026/762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203242400)
 
 Davacı vekili dava dilekçesinde özetle ;müvekkilinin özel okul vasıflı işletmesini İstanbul 29.
 

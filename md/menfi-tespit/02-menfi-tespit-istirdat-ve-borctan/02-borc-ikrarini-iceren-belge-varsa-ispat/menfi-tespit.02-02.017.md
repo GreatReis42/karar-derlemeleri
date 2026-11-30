@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993610200)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafça müvekkili şirket aleyhine kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatıldığını, toplam beş adet senedin icra takibine konu edildiğini, Gebze İcra dairesi 2021/24799 Esas sayılı dosyasından müvekkili şirkete tebligat yapılmadığını, müvekkili şirketin icra takibini bu nedenle öğrenemediğini, zamanında itiraz edemediğini, bu nedenle müvekkili şirketin taşınmazlarının haciz edildiğini, ilgili icra dosyasında yer alan dayanak belgelerdeki imzaların müvekkili şirketi temsile yetkili olan ...'a ait olmadığını, mahkememizce bilirkişi incelemesi yapıldığı vakit senette yer alan imzaların müvekkili şirket yetkilisinin el ürünü olmadığının ortaya çıkacağını, şirketin böyle bir borcu bulunmadığını, davalı şahıs ile şirketin geçmişe dayalı herhangi bir ticareti olmadığı gibi şirket yetkilisi ve çalışanlarının davalıyı kesinlikle tanımadıklarını, senedin asıl lehtarı olan ... ile de müvekkili şirkettin herhangi bir ticaretinin söz konusu olmadığını, bu şahsın defalarca müvekkili şirket yetkilisinden para talep ettiğini, bunun üzerine şirket yetkilisi hakkında karakola şikayetçi olduğunu, bu nedenle lehtar ...'ın senedi ...'e
 ciro ederek takip yaptığını, söz konusu bu şahısların dava dosyalarında olduğu gibi sahte senetler düzenlediğini ve mağdurlardan bu senetler karşılığında para talep ettiklerini, davalı tarafın icra takibi başlatmadan önce defalarca şirket yetkilisine ve çalışanlarına ulaşarak para talep ettiğini, ancak müvekkil şirket yetkilerinin şahsın bu talepleri ve tehditleri sonucunda karakola giderek hakkında şikayetçi olduklarını, yetkileri olmadığı halde şirket çalışanları tarafından bu senetlerin doldurulmuş olma olasılığı veya şirket kaşesinin taklit edilerek bu senetlerin doldurulduğunun muhtemel olduğunu, dolayısıyla senetlerdeki imzalar sahte olduğu gibi gerçek bir borç ilişkisi de söz konusu olmadığını, hakkında icra takibi yapılmış olmasının müvekkili şirketin ticari geleceğini olumsuz şekilde etkileyebileceğinden ve senetler üzerindeki imzaların müvekkili şirket yetkilisine ait olmaması nedeniyle telafisi güç durumların yaşanmasının muhtemel olduğunu, müvekkilinin taşınmazlarının haciz edildiğini, açıklanan nedenlerle icra veznesine yatırılan paranın alacaklı tarafa ödenmemesi için belli bir teminat karşılığında tedbir kararı verilmesini talep ettiklerini, tüm bu nedenlerle her
 türlü tazminat ve fazlaya ilişkin hakları saklı kalmak kaydıyla, davanın kabulüne, müvekkili şirketin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -44,6 +46,8 @@ Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz konusun
 
 ## İstanbul BAM 44. HD 2024/73 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987168000)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; dava ve takip konusu senet üzerindeki imzanın miras bırakan ...'e ait olduğu, senet unsurlarının tam olduğu, davacı yanın imza inkârına yönelik iddiasının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -56,6 +60,8 @@ Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeri�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2017/228 E., 2020/419 K. sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990316000)
 
 …
 
@@ -78,10 +84,12 @@ Dava; Kambiyo senedinden kaynaklı istirdat talebine ilişkindir.
 Menfi tespit ve istirdat davalarında ispat yükü kural olarak alacaklıdadır. Ancak davalının alacağı senede dayanıyorsa ispat yükü yer değiştirerek senetten dolayı borçlu olmadığı bedeli ödediğini iddia eden davacı tarafa düşer. Kambiyo senetleri sebepten mücerret olduğundan borçlu olunmadığının ispat yükü davacı borçluya aittir. Karine olarak bir kambiyo senedinin mevcut bir borcun ifası veya itfası amacıyla verildiği kabul edilir.Kambiyo senetleri birer ödeme aracıdır. Borçlu, bononun ödendiği, teminat bonosu olduğu, senedin ticari satış nedeniyle avans olarak verildiği vs... yönündeki iddialarını yazılı delillerle ispatlamalıdır. Bu konuda tanık dinletilmesi de mümkün değildir. (Yargıtay 19.Hukuk Dairesi'nin 2018/2939 Esas, 2019/4786 Karar sayılı 2017/3521 Esas, 2019/1844 Karar sayılı kararları). Ayrıca senedin geçerliliği için tarafların ticari defterlerinde kayıtlı olması zorunluluğu da bulunmamaktadır.
 
 Somut olayda davacı, davalı tarafından icra takibine konu edilen senedin mal siparişi için avans olarak davalıya verildiğini ancak teslimi gereken malların davalı yanca teslim edilmediğini iddia etmekte olup, davacı bu iddiasını yazılı ve kesin delillerle ispatlayamamıştır.
-Davacı, dosyaya fotokopisini sunduğu "SÖZLEŞMEDİR" başlıklı belgede bir kısım senetlerden dolayı davacının davalı şirkete borçlu olmadığını iddia etmekte ise de, dava ve icra takibine konu senedin bahsi geçen belgede yer almadığı, tarafların ticari defterleri üzerinde inceleme yapan bilirkişilerin dosyaya sundukları raporlarında davaya konu senedin tarafların ticari defterlerinde kayıtlı olmadığının bildirildiği, bedelsiz senedi kullanma ve dolandırıcılık suçlarından davalı şirket ile davalı şirketin temsilcisi hakkında yapılan savcılık soruşturmasında kovuşturmaya yer olmadığına dair karar verildiği ve kararın kesinleştiği, davacı, davalının senedin düzenlenme sebebini talil ettiğini iddia etmekte ise de, icra takibine konu senette davacının lehtar, davalının hamil, senedin keşidecisinin ise dava dışı İsmail Beyoğlu olduğu, davalının senedin keşidecisi veya lehtarı olmayıp keşideci ile lehtar arasında ileri sürülebilecek şahsi def'ilerin hamile karşı ileri sürülemeyeceği, senedin düzenlenme nedenine ilişkin def'inin de şahsi def'i olması nedeniyle davalı hamile karşı ileri sürülmesinin mümkün olmadığı, 26/10/2022 tarihli duruşmada davacının yemin teklifinde bulunmayacağını
-bildirmesine rağmen davalıya re'sen yemin teklifi yoluna gidilmesi hatalı ise de netice olarak davacının yemin teklifinde bulunmayacağını bildirdiği, mahkemece senette çifte talil olduğu ve ispat yükünün değişmeyeceğine ilişkin gerekçenin hatalı olduğu, ancak sonuç olarak davanın reddine karar verilmesinin yerinde olduğu anlaşılmakla, davacının istinaf talebinin kabulü ile HMK 353/1.b.2 maddesi gereğince ilk derece mahkemesi kararının gerekçesi kaldırılarak dairemizce yukarıda açıklanan gerekçelerle davanın reddine dair yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
+Davacı, dosyaya fotokopisini sunduğu "SÖZLEŞMEDİR" başlıklı belgede bir kısım senetlerden dolayı davacının davalı şirkete borçlu olmadığını iddia etmekte ise de, dava ve icra takibine konu senedin bahsi geçen belgede yer almadığı, tarafların ticari defterleri üzerinde inceleme yapan bilirkişilerin dosyaya sundukları raporlarında davaya konu senedin tarafların ticari defterlerinde kayıtlı olmadığının bildirildiği, bedelsiz senedi kullanma ve dolandırıcılık suçlarından davalı şirket ile davalı şirketin temsilcisi hakkında yapılan savcılık soruşturmasında kovuşturmaya yer olmadığına dair karar verildiği ve kararın kesinleştiği, davacı, davalının senedin düzenlenme sebebini talil ettiğini iddia etmekte ise de, icra takibine konu senette davacının lehtar, davalının hamil, senedin keşidecisinin ise dava dışı ... olduğu, davalının senedin keşidecisi veya lehtarı olmayıp keşideci ile lehtar arasında ileri sürülebilecek şahsi def'ilerin hamile karşı ileri sürülemeyeceği, senedin düzenlenme nedenine ilişkin def'inin de şahsi def'i olması nedeniyle davalı hamile karşı ileri sürülmesinin mümkün olmadığı, 26/10/2022 tarihli duruşmada davacının yemin teklifinde bulunmayacağını bildirmesine
+rağmen davalıya re'sen yemin teklifi yoluna gidilmesi hatalı ise de netice olarak davacının yemin teklifinde bulunmayacağını bildirdiği, mahkemece senette çifte talil olduğu ve ispat yükünün değişmeyeceğine ilişkin gerekçenin hatalı olduğu, ancak sonuç olarak davanın reddine karar verilmesinin yerinde olduğu anlaşılmakla, davacının istinaf talebinin kabulü ile HMK 353/1.b.2 maddesi gereğince ilk derece mahkemesi kararının gerekçesi kaldırılarak dairemizce yukarıda açıklanan gerekçelerle davanın reddine dair yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2023/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988394700)
 
 …
 
@@ -100,6 +108,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 44. HD 2023/1288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962665500)
+
 E. sayılı dosyasında alacaklı tarafından borçlu aleyhine 27.12.2017 keşide tarihli, 30.04.2017 vade tarihli 45.000,00 TL bedelli senet ve 27.12.2017 keşide tarihli, 30.05.2017 vade tarihli 49.400,00 TL bedelli senede istinaden ilamsız icra takibi başlatıldığı, takibe konu senetlerde düzenleme tarihinin vade tarihinden sonrasına ait olması sebebiyle kambiyo senedi vasfını yitirdiği ve senet üzerinde malen kaydı bulunduğu görülmüştür.Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer; fakat davacıya (borçluya) düştüğü hâller de vardır; davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukuki ilişkiyi (meselâ borcu) sadece inkâr etmekle yetinmekte ise, yani bu hukuki ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise ispat yükü davalıya düşer. Çünkü hukuki ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıya düşer (6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) md. 190; 4721 sayılı Türk Medeni Kanunu (TMK) md. 6). Fakat, alacaklının dayandığı senedin karşılıksız olduğunu ispat yükü, davacıya (borçluya) düşer.
 Bunun gibi, davacı (borçlu), davalının (alacaklının) iddia ettiği alacağın ödeme, ibra ve takas gibi bir nedenle son bulduğunu ileri sürerse, bu iddiayı ispat yükü de davacı borçluya düşer (Kuru-El Kitabı, s.370 ilâ 372). Mahkemece bilirkişi incelemesi yaptırıldığı, bilirkişi raporunda davacıya ait defterlerin HMK 222 maddesi gereğince delil vasfına haiz olduğu, dava konusu senetlerin davacı defter ve kayıtlarında bulunmadığı, davacının defter kayıtlarına göre davalıya İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -110,6 +120,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 43. HD 2023/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948471300)
+
 Bu sebepledir ki; genelde geçici hukuki korumalara, karar verilirken haksız olma ihtimalide dikkate alınarak talepte bulunandan teminat alınması öngörülmüştür.İİK 72. maddesi gereğince ihtiyati talep eden geçici hukuki koruma kararlarının genel olarak düzenlendiği HMK hükümleri uyarınca ihtiyati tedbir kararı verilebilmesinin koşulları kapsamında haklığının yaklaşık olarak ispat etmek zorundadır.6102 sayılı TTK'nın 702/2. maddesinde düzenlenen “aval veren kişinin teminat altına aldığı borç şekle ait noksandan başka bir sebepten dolayı batıl olsa da aval verenin taahhüdü geçerlidir” düzenlemesi mevcuttur.Dairemizin 2022/1174 E-2022/874 K. sayılı ilamı ile menfi tespit davalarında genel kuralın aksine senede dayalı borç ilişkilerinde ispat yükünün senet borçlusunda olduğu, dava konusu bonolarda ihtiyati tedbir isteyen ...'ın avalist, aleyhine ihtiyati tedbir istenen davalının ise lehtar konumunda olduğu, alacaklı banka ile imzalanan kredi sözleşmesine verilen kefalet ve ipoteğin geçerli olmadığı iddiası, ihtiyati tedbir isteyen davacı hakkında kefil sıfatıyla değil avalist olarak talepte bulunulmuş olması karşısında, ihtiyati tedbire konu edilen "İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyası ve bu dosyadan yazılan talimatla açılan Büyükçekmece ... İcra Müdürlüğü'nün ... talimat sayılı dosyasında sorumluluğun kaynağının kambiyo ilişkisi olması nedeniyle yerinde yerinde olmadığı gerekçesiyle ihtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun ve ihtiyati tedbire itirazın kabulü ile ihtiyati tedbirin kaldırılmasına karar verilmiştir.Bu kaldırma kararından sonra ilk derece mahkemesince yapılan yargılama sırasında ATK'dan alınan rapora göre eş muvafakatindeki imzanın kefilin eşi ... ait olmadığı görüşü bildirilmesi üzerine davacılar vekilince yeniden ihtiyati tedbir talebinde bulunması üzerine mahkemece istinaf incelemesine konu ihtiyati tedbir talebinin reddine karar verildiği görülmüştür.Menfi tespit davalarında genel kuralın aksine senede dayalı borç ilişkilerinde ispat yükü senet borçlusundadır.
 
@@ -119,6 +131,8 @@ Buna göre dosyanın geldiği aşama itibarıyla davacılar, davanın esası yö
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati tedbir talep eden davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2022/1907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838077700)
 
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili aleyhine ...... İcra Müdürlüğünün .... Esas sayılı dosyasından meblağı ....TL olan 1 adet bono ile yine .......
 

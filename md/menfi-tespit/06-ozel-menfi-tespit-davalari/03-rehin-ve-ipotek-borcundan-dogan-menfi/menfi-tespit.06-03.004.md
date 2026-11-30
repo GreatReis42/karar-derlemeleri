@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/3511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790054700)
+
 Davacılar vekili; müvekkili Remar Ltd. Şti.nin imzaladığı Genel Kredi Taahhütnamesinde, davacılar Elit Media Ltd Şti. ... ve ...’in kefil olduklarını, davacı ...’in kefalet yönünden imzası olmadığından, husumet itirazında bulunduklarını, davacı ... ise taşınmazı satış yolu ile alan kişi bulunduğunu, kredi borcu zamanında ödenmeyince davalı banka ile anlaşıldığını, 86.274,55 TL paranın yatırılması halinde ipoteğin fekedileceği ve icra işlemlerinin sona erdirileceği konusunda mutabakata varıldığını, taşınmazın satılarak kararlaştırılan bedelin davalı bankaya ödenmesine rağmen ipoteğin kaldırılmadığını ve takiplerin devam ettiğini ileri sürerek, ödeme nedeniyle borçlu olmadıklarının tespiti ile ipoteğin fekkine ve davacılar ... ile ... lehine 4.000’er TL manevi tazminata karar verilmesini talep ve dava etmiştir.
 
 …
@@ -39,6 +41,8 @@ Ancak asıl davada davacılar, davalı banka tarafından düzenlenen 25.03.2009 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacılar ve birleşen davada davalılar vekilinin tüm temyiz itirazları ile asıl davada davalı ve birleşen davada davacı banka vekilinin ise sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle asıl davada davalı ve birleşen davada davacı banka vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/1678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755524700)
 
 Davacı vekili, davalının Karşıyaka 2. İcra Müdürlüğü'nün 2015/13454 Esas sayılı dosyasından aldığı rehin açığı belgesine dayanarak Karşıyaka 4. İcra Müdürlüğü'nün 2016/11129 Esas sayılı dosyası ile müvekkili aleyhine icra takibi başlattığını, süresinde ödeme emrine itiraz edilmediğinden takibin kesinleştiğini, ipoteğin paraya çevrilmesi talepli Karşıyaka 2.
 
@@ -58,6 +62,8 @@ Somut uyuşmazlıkta, nisbi değere tabi bulunan davada, davanın kabulüne ili�
 
 ## Yargıtay 3. HD 2022/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730439500)
+
 Davacı; davalı ... Bankasından konut kredisi kullandığını, ardından daha uygun faiz oranı ile kredi vermesi nedeniyle davalı Akbanktan davalı ... Bankasındaki kredinin kapatılması amacıyla bir kredi sözleşmesi akdedildiğini, davalı ...’a 19/03/2013 tarihinde kredi kapatma tutarının 67.402,39 TL olduğu bildirilmesine rağmen kredi kapatma tutarının 24 gün gecikmeli olacak şekilde 66.500 TL olarak ödendiğini, böylece davalı ...
 
 …
@@ -74,6 +80,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı ...Ş. nin tüm,
 
 ## Yargıtay 11. HD 2022/228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741968400)
+
 Davacı vekili, davalının müvekkili aleyhine ipoteğin paraya çevrilmesi yolu ile icra takibine giriştiğini, oysa taraflar arasında herhangi bir ticari ilişkinin bulunmadığını ileri sürerek, müvekkilinin borçlu olmadığının tespitine, %40 kötü niyet tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -88,13 +96,17 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme istem
 
 ## Yargıtay 12. HD 2021/10948 K.
 
-Somut olayda 23/12/2009 tarihinde İstanbul Anadolu 20. İcra Müdürlüğünün 2009/20363 Esas sayılı dosyası ile alacaklı tarafından borçlular ... ve Ali Taşdemir aleyhine ipoteğin paraya çevrilmesi yoluyla icra takibi başlatıldığı, akabinde alacaklı banka tarafından alacağın ...'e temlik edildiği, bu takip derdest iken yine banka tarafından bu kez 10/01/2011 tarihinde tahsilde tekerrür olmamak kaydıyla İstanbul Anadolu 20. İcra Müdürlüğünün 2019/9505 Esas sayılı dosyası ile borçlu ... aleyhine kambiyo senetlerine özgü haciz yolu ile icra takibi başlatıldığı, borçlu tarafından 25/03/2014 tarihinde her iki takibe yönelik borçlu olmadığının tespiti amacıyla menfi tespit davacı açıldığı, İstanbul Anadolu 2. Asliye Hukuk Mahkemesince; İstanbul Anadolu 20. İcra Müdürlüğünün 2009/20363 Esas sayılı takip dosyası yönünden (ipotekli takip) davacının borçlu olmadığının tespitine, diğer dosya yönünden (iptali istenen) 58.188,75 TL borçlu olduğunun tespitine karar verildiği anlaşılmaktadır.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723578500)
+
+Somut olayda 23/12/2009 tarihinde İstanbul Anadolu 20. İcra Müdürlüğünün 2009/20363 Esas sayılı dosyası ile alacaklı tarafından borçlular ... ve ... aleyhine ipoteğin paraya çevrilmesi yoluyla icra takibi başlatıldığı, akabinde alacaklı banka tarafından alacağın ...'e temlik edildiği, bu takip derdest iken yine banka tarafından bu kez 10/01/2011 tarihinde tahsilde tekerrür olmamak kaydıyla İstanbul Anadolu 20. İcra Müdürlüğünün 2019/9505 Esas sayılı dosyası ile borçlu ... aleyhine kambiyo senetlerine özgü haciz yolu ile icra takibi başlatıldığı, borçlu tarafından 25/03/2014 tarihinde her iki takibe yönelik borçlu olmadığının tespiti amacıyla menfi tespit davacı açıldığı, İstanbul Anadolu 2. Asliye Hukuk Mahkemesince; İstanbul Anadolu 20. İcra Müdürlüğünün 2009/20363 Esas sayılı takip dosyası yönünden (ipotekli takip) davacının borçlu olmadığının tespitine, diğer dosya yönünden (iptali istenen) 58.188,75 TL borçlu olduğunun tespitine karar verildiği anlaşılmaktadır.
 
 …
 
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nin 24/02/2021 tarih …
 
 ## Yargıtay 11. HD 2021/4983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693039200)
 
 İlk derece mahkemesince yapılan yargılamada, asıl davanın tarafları arasında yapılan sözleşmeye göre, dava konusu çekin avans olarak verildiğinin ve davacının çek bedeli ile sorumlu olmadığının, birleşen davanın davalıları şirketler tarafından bu hususun bilindiğinin kabulü gerektiği, dava konusu çekin gizli rehin cirosu ile davalı bankanın yedinde bulunduğu, davalı bankanın dava konusu çekin yetkili hamili olmadığı gerekçesiyle asıl ve birleşen davanın kabulüne, davacının davalılara borçlu olmadığının tespitine karar verilmiş, hüküm birleşen dava yönünden, davalı Halk Bankası A.Ş. vekili tarafından istinaf edilmiştir.
 
@@ -106,6 +118,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin birleşen davaya yöne
 
 ## Yargıtay 11. HD 2021/4703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681316200)
+
 Dava, menfi tespit ve ipoteğin kaldırılması istemine ilişkin olup, yargılamanın safahatında ipotekli taşınmazın satılması nedeniyle dava, ıslah ile maddi ve manevi tazminat davasına dönüştürülmüştür. İlk derece mahkemesince asıl ve birleşen davaların ayrı ayrı reddine dair verilen karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuş olmakla, Bölge Adliye Mahkemesince, davalı bankanın ipoteğin kaldırılmasına ilişkin taahhüdünü yerine getirmediği ve ipoteğin paraya çevrilmesi yolu ile takip yaparak taşınmazın satılmasına sebep olduğu, ancak ihalenin feshi davası sonucu taşınmazın davacıya iade edildiği gerekçesiyle asıl davanın kabulü ile dava konusu taşınmaz üzerindeki ipoteğin kaldırılmasına ve davacının hesabına iade edilen 150.000,00 TL'nin davalı .... hesabına aktarılmasına, birleşen davadaki taleplerin ise reddine karar verilmiştir.
 
 …
@@ -113,6 +127,8 @@ Dava, menfi tespit ve ipoteğin kaldırılması istemine ilişkin olup, yargıla
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle Bölge Adliye Mahkemesi kararının taraflar yararına, (2) numaralı bentte açıklanan nedenlerle davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/3201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657657300)
 
 Davacı vekili, taraflar arasında 03.08.2013 tarihli mal alım sözleşmesi yapıldığını, davacının sözleşmeye istinaden davalıya bir adet araç devrettiğini, davalı için dava dışı banka lehine ipotek tesis edildiğini, iki adet 80.000 TL bedelli çek verilip ödendiğini, sekiz adet 25.000’er TL bedelli sıralı çek verilip vadesi gelen çeklerin ödendiğini, davalının ise üzerine düşen edimi yerine getirmeyip davacıya mal teslim etmediğini ileri sürerek, davalıya ödenen çeklerin, davalıya devrolunan araç ve davalı için tesis edilen ipotek bedelinin davalıdan tahsilini, ödenmeyen çekler yönünden borçlu olunmadığının tespitini talep ve dava etmiştir.
 
@@ -128,6 +144,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile
 
 ## Yargıtay 11. HD 2021/2323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652592900)
+
 Davacı vekili, davacının dava dışı Huzur Madencilik … Ltd. Şti. ortağı olduğu dönemde davalı bankadan kredi kullanıldığını, davacının taşınmazı üzerinde davalı lehine ipotek tesis edildiğini, kredi borcunun ödenmesinden sonra davacının ipotek fek yazısı almayı ihmal ettiğini ve dava dışı şirketten ayrıldığını, bu defa davalının davacı ve dava dışı şirket aleyhine 09.04.2007 tarihli genel kredi sözleşmesine dayalı genel haciz yoluyla takip yaptığını, bu sözleşmedeki kefil imzasının davacıya ait olmadığını, takip tebligatlarının davacı adına dava dışı şirket adresine yapılmış olması nedeniyle davacının takipten taşınmazların satışı sırasında haberdar olduğunu, davacının ipotekli taşınmazının takip sırasında satıldığını ileri sürerek, davacının davalıya borçlu olmadığının tespitini, satış nedeniyle maddi ve manevi tazminatın davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının kendi taşınmazı üzerinde davalı banka lehine ipotek tesis ettiğini, ipotek senedinde bildirilen davacı adresine önce kredi kat ihtarnamesinin, akabinde davalı ve diğer borçlular aleyhine başlatılan ipoteğin paraya çevrilmesi yoluyla takibine dair tebligatların yapıldığını, kesin rehin açığı belgesinin alınması nedeniyle bakiye alacak için davacı ve dava dışı borçlular aleyhine genel haciz yoluyla takip yapıldığını, davacının hem 2002 ve 2004 tarihli genel kredi sözleşmeleri hem de ipotek senedindeki beyanları ile dava dışı şirketin borçlarından müşterek borçlu ve müteselsil kefil olarak sorumlu olduğunu, davacının eşi tarafından kefalete muvafakat edildiğini savunarak, davanın reddini istemiştir.
@@ -142,12 +160,16 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalının temyiz isteminin reddi ile B
 
 ## Yargıtay 5. HD 2021/1064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634331300)
+
 …
 
 ... 6. Asliye Hukuk(Ticaret mahkemesi sıfatıyla) Mahkemesince; İİK 72/son maddesi ve İİK 150 maddelerin incelenmesinden bu tip davalarda var olması gereken ilk hususun mevcut bir takibin olması gerektiği, yetkisizlik kararında belirtilen Yargıtay 19. H.D.'nin kararlarında da icra takibine vurgu yapıldığı ancak dosyanın incelenmesinde ise davanın yapılan takipten bağımsız olarak ipoteğin irdelenmesi talebinin öncellendiği açıktır.Yani açılan davanın temelinde menfi tespitten ziyade yani açılan davadaki talebin borçlu olunmadığının tespitinden ziyade ipotek senedindeki ipotek borçlusu olan davacı ... ... ÜRÜNLERİ .... LTD. ŞTİ.'nin imzasının bulunmadığı yani mevcut halde ipoteğin hiç yer almadığı ve bu doğrultuda ipoteğin borçtan bağımsız olarak doğrudan doğruya kaldırılması talebini içerdiği anlaşılmaktadır.
 Davalı yanca her ne kadar cevap dilekçesinde yapılan akaryakıt bayilik sözleşmesi ve bu sözleşme maddeleri uyarınca davanın aralarındaki ticari ilişkinden mütevellit bir dava olduğu savunması yapılmış ise de davacının açmış olduğu dava açık bir şekilde salt ipoteğin fekki olup yine davacının da dava dilekçesinde belirtiği gibi ipotek sözleşmesi ile alacak sözleşmesinin bir birinden ayrı sözleşmeler olması ve yine salt kastın ipotek senedindeki imzanın değerlendirilmesi olması gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 11. HD 2020/4103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629707100)
 
 Davalılar vekili, kredi sözleşmesini kabul etmediklerini; zira böyle bir sözleşmenin davalılar tarafından imzalanmadığını; kesinlikle davacı tarafça var olduğu iddia edilen kredi sözleşmesi üzerindeki imzaların davalılara ait olmadığını belirterek davanın reddini talep etmiştir.
 
@@ -163,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595598300)
+
 Davalı şirket vekili, davacıların iddialarının daha önce yargılaması yapılarak kesinleşen Gaziantep Asliye Ticaret Mahkemesi’nin 2007/174 esas ve 2012/175 karar sayılı ve 08.03.2012 tarihli kararıyla sübut olduğunu, ayrıca aralarındaki sözleşme hükümleri kapsamında kiracı davacı şirketin kira bedellerini ödemekten imtina edemeyeceğini belirterek davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılama sonunda, Gaziantep Asliye Ticaret Mahkemesi’nin 2007/174 esas ve 2012/175 karar sayılı ve 08.03.2012 tarihli dava dosyasında, davacıların iddialarının gözönüne alındığı ve yerel mahkeme kararının Yargıtay denetiminden geçerek onandığı, bu nedenle takip konusu uyuşmazlık hakkında öncesinde verilmiş ve kesinleşmiş bir ilam olduğu gerekçesiyle kesin hüküm nedeniyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
@@ -176,6 +200,8 @@ Birleşen davanın konusu ise finansal kiralama sözleşmesinin haklı feshi, ki
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582827600)
 
 Davacı vekili, ... ili, ... ilçesi, ... Mevkii 116 Ada 3-4-5 parsel ve 105 ada 5-6-7 parsel sayılı taşınmazların kredi teminatı olarak davalı banka lehine ipotekli olduğunu, ipotek konusu borcun Bolu 1.
 
@@ -191,6 +217,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2019/5147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555565700)
+
 Taraflar arasındaki menfi tespit ve ipotek fekki davası hakkında Kayseri 1. Asliye Ticaret Mahkemesi’nden verilen davanın konusuz kalması nedeniyle esas hakkında karar verilmesine yer olmadığına dair 2016/32 esas ve 2017/86 karar sayılı ve 01.02.2017 tarihli hükme karşı davacı vekilince istinaf kanun yoluna başvurulması sonucunda Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi tarafından verilen davacı vekilinin istinaf başvurusunun kabulü ile yeniden hüküm kurulmasına yönelik kararın davalı vekilince temyiz edilmesi üzerine, temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği görüşülüp düşünüldü.
 
 …
@@ -198,6 +226,8 @@ Taraflar arasındaki menfi tespit ve ipotek fekki davası hakkında Kayseri 1. A
 Dosyadaki yazılara, kararın maddi hukuka ve muhakeme hukukuna uygun olmasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi 2017/413 esas ve 2017/347 karar ve 08.06.2017 tarihli hükmünün ONANMASINA …
 
 ## Yargıtay 19. HD 2019/4438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543125600)
 
 Davacılar vekili, davacıların, dava dışı...ile davalı arasında akdedilen 13.07.2007 tarihli 600.000,00 TL bedelli genel kredi sözleşmesinin kefili olduklarını,aynı krediyi teminen ... adına kayıtlı bulunan taşınmazın üzerinde 10.07.2007 tarihli 1. derecede 600.000,00 TL bedelli ipotek tesis edildiğini, davalı bankanın davacıların kefili olduğu bu krediyi tahsil edip tasfiye etmeden aynı borçlu ... lehine, ilk borçtan ipotekli bulunan taşınmaz üzerine 2.derecede 1.200.000,00 TLbedelli 2. bir ipoteğin tesis edildiğini, 2. derece ipoteğe dayanılarak taksitli yatırım kredisi açıldığını, kredi borçlusu tarafından davacıların kefili olduğu genel kredi sözleşmesinin kalan taksit tutarlarının ödenmemesi üzerine hesabın kat edildiği ve icra takipleri başlatıldığını,ipoteğin paraya çevrilmesine yönelik takipte taşınmazın 78.900,00 TL’sinin davalı bankaca borca mahsuben alındığını, 78.900,00 TL’nin ipotek kıdemi itibari ile davacıların kefili olduğu kredi borcuna mahsup edilmesi gerekirken 2.derece ipotek ve dava dışı borçlu ...’nin eşinin kefaleti ile temin edilen krediye mahsup edildiğini ileri sürerek, davacıların kefili olduğu krediyi temin eden ipotekten elde edilen parayı zaman
 bakımından sonra verilen kıdemce ve teminatları yönünden ikincil olan başka bir krediye mahsup etmesinin yasaya aykırı olduğunun tespitine, davalının taşınmazın kıymet takdirine itiraz etmeyerek borca mahsuben aldığı taşınmazın kıymet takdiri değeri olan 191.957,00 TL miktarınca davacıların kefalet sorumluluğnun kalktığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -213,6 +243,8 @@ Bu durumda mahkemece yapılacak iş yukarıda işaret edildiği gibi eksik harc�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/2226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505909000)
 
 Davacı vekili, davacının, dava dışı ... , davalı bankadan kullandığı kredilere teminat olarak maliki olduğu taşınmazı üzerinde ipotek tesis ettiğini, ipotek bedelinin sonradan 105.000 TL'ye yükseldiğini, borç ödenmediğinden ipotekli taşınmazın ipoteğin paraya çevrilmesi yolu ile takip yapılarak satıldığını ileri sürerek, halen aynı borç nedeniyle davacı aleyhine yürütülen ilamsız takip nedeniyle davacının borçlu olmadığının tespitini ve kötüniyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 

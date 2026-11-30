@@ -91,6 +91,8 @@ HMK'nın 353/1.b.1 ve 391/3 maddeleri uyarınca, ihtiyati tedbir talep edenler v
 
 ## İzmir BAM 11. HD 2026/811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207071300)
+
 Davalı ..., kira sözleşmesine konu bonoların kendisine hiçbir zaman teslim edilmediğini, davalılar ... ve ...'ü tanımadığını, bonolarda cirosunun da olmadığını savunarak davanın husumet yokluğu nedeniyle reddine karar verilmesini talep etmiştir.
 
 …
@@ -139,6 +141,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile, .. Asliye Ticaret Mahkemesi
 
 ## İstanbul BAM 3. HD 2026/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194891000)
+
 Davacı vekili dava dilekçesinde özetle ; HMK.m.109 hükmü uyarınca kısmi dava olarak, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla davacı müvekkilin, davalı şirket tarafından düzenlenen davaya konu mezkûr fatura ile tahakkuk ettirilen bedelin şimdilik 500,00-TL kısmından borçlu olmadığının tespitine karar verilmesi istenmiştir.Yargılama sırasında; huzurdaki davanın ikame edilmesinden sonra davalı tarafça, davaya konu 28.08.2025 tarihli, ... no’lu 5.942.969,80-TL bedelli kaçak elektrik faturasına dayanılarak İstanbul 35. İcra Müdürlüğü’nün ... E. sayılı icra dosyası ile icra takibi başlatıldığını ve takibe itiraz neticesinde takip durdurulduğunu, davalı tarafından talep üzerine İstanbul 1.
 
 …
@@ -152,6 +156,8 @@ E. sayılı icra dosyası ile ,davacı şirket ve yetkilisi hakkında , 12/11/20
 Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mah- kemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." hükmü mevcuttur.Bu sebeple,takipten sonra açılan menfi tespit davasında tedbiren icra takibinin durdurulması mümkün değil ise de , İİK 72/3. maddesine göre tedbir kararı verilebilecektir.Somut olayda ,davalı şirketçe ,menfi tesbit davası icra takibinden önce açılmış olup, bu sebeple ,mahkemece bu yöndeki tedbir kararının yazılı gerekçe ile reddedilmesi usul ve hukuka aykırı ise de ,dava 500,-TL üzerinden açılmış olup,kısmi dava olduğu belirtilmektedir.Takipteki toplam alacak miktarı ise 6.638.297,27 TL dir.Bu sebeple,bu aşamada talebin reddine karar verilmesinde hukuka aykırılık bulunmamaktadır.Bu sebeple ,davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İzmir BAM 17. HD 2026/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204599700)
 
 Davalı vekili cevap dilekçesinde özetle; davacının kötü niyetli olduğu, çekin geçerli olduğu, ciro silsilesinin düzgün olduğu, davalının satıma konu malı davacıya teslim ettiği ve karşılığında takibe konu çeki aldığı, fatura bedeli ile çek bedelinin uyumlu olduğu, aksini davacının ispatlaması gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -168,6 +174,8 @@ Menfi tespit ve istirdat davaları 2004 sayılı İcra İflas Kanunu’nun (İİ
 İzmir 1. Asliye Ticaret Mahkemesi'nin 15/04/2022 tarih, 2017/1281 Esas ve 2022/361 Karar sayılı hükmünün 6100 sayılı HMK’nın 355, 353/(1)-a-6. maddeleri gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/2475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185695300)
 
 Davalı vekilinin asıl dava dosyasında cevap dilekçesinden özetle; senet borçlusu ...hakkında 11.01.2016 tarihinde , Kayseri Genel İcra Müdürlüğü ...Esas sayılı dosyasına kayden kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığını, müvekkili bankanın senet keşidecisindeki imzanın keşideciye ait olup olmadığını bilecek durumda olmadığını, daha sonra adı geçen borçlunun dava açtığını, ... dilekçesinde özetle bono üzerindeki imzanın kendisine ait olmadığını iddia ederek icra takibinin iptalini talep ettiğini, iş bu iddia haksız ve yersiz olup icra takibine başlanmadan önce Çorlu 6.
 
@@ -222,6 +230,8 @@ Mahkemece yazılı gerekçeyle, davanın kabulüne karar verilmiştir.
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 17. HD 2025/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170754500)
 
 Dava; Kaçak elektrik tespit tutanağı nedeni ile borçlu olunmadığının tespiti ve ödenen bedelin istindatı istemine ilişkin olup uyuşmazlık tedbir koşullarının oluşup oluşmadığına yöneliktir.
 

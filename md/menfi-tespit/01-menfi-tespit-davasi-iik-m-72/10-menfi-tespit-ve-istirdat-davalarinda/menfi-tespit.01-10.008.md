@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2013/9412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445983200)
+
 Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/7703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54002900)
+
 Yargıtay, önceleri borçlunun açtığı menfi tespit davasının zamanaşımını kesmeyeceği görüşünde iken, daha sonra görüş değiştirerek borçlunun açtığı davanın, alacaklı durumundaki davalının iddiasının def'ini ileri sürmesi halinde zamanaşımını keseceğini kabul etmiştir.
 
 …
@@ -41,6 +45,8 @@ Yargıtay, önceleri borçlunun açtığı menfi tespit davasının zamanaşım�
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2013/7461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508088600)
 
 Davacı vekili, davalı şirketlerin içinde bulunduğu ... Grubunun Avrupa'daki Türk işçilerinden istenildiğinde her an geri alınabileceği ve karşılığında yüksek oranlarda faiz verileceği gibi garantilerle hukuka aykırı şekilde para topladığını, bu bağlamda müvekkilinin belge karşılığında davalılara ....040 DM verdiğini, davalıların aynı yöntemle binlerce gurbetçiden nakit para topladıklarını, kısa bir süre sonra müvekkilinin parasını istediğini, ancak bu güne kadar kendisine ödeme yapılmadığını, hisse senetlerinin izinsiz olarak halka arz edildiğini, ...
 
@@ -61,6 +67,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı ve mümeyyiz davalılar vekili
 
 ## Yargıtay 10. HD 2013/4845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446054900)
+
 Mahkemece, davanın kısmen kabulüne; 2003/11. ayına kadar isabet 6.436,70 TL prim aslı ve gecikme zammı alacağının zamanaşımına uğraması nedeniyle davacının borçlu olmadığının tespitine, 2003/12 ile 2004/6. aylarına ait 2.404,59 TL prim aslı ve 4.455,64 TL gecikme zammı olmak üzere toplam 6.860,23 TL’den davacının sorumlu olduğuna, bu miktarın mahsubu ile davacının yaşlılık aylığından fazla yapılan tahsilatın davacıya iadesinin tespitine karar verilmiştir.
 
 …
@@ -72,6 +80,8 @@ Fakat Mahkemece hüküm fıkrasında dikkatsizlik yapılmıştır. Ödeme emrine
 SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/4404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541475000)
 
 Davacı, davalılardan ...' un talebi ile kendisine ait özürlü aracının üzerine mahkeme kararı ile haciz konulduğunu, daha sonra hakkında ilamız icra takibi başlatıldığını ve bu takibin itirazı üzerine durduğunu, itirazın iptali davasının Emirdağ Asliye Hukuk Mahkemesince kabul edildiğini, kendisinin özürlü bir insan olduğunu ve ciddi ... problemlerinin bulunduğunu, aracının haksız ve yasal olmayan bir şekilde haczedilip muhafaza altına alınmasının etkisi ile parayı ödemek zorunda kaldığını ileri sürerek, icra tehdidi altında ödemiş bulunduğu 16.820 TL.nın davalılardan istirdadına karar verilmesini talep etmiştir.
 
@@ -90,11 +100,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55700100)
+
 Somut olayda, alacaklı, borçlu şirket tarafından Kayseri 2. Asliye Ticaret Mahkemesinin 2011/49 E.sayılı dosyası ile menfi tespit davası açıldığını belirttiği halde, sözkonusu davanın yukarıda açıklanan kurallar doğrultusunda zamanaşımını kesecek nitelikte olup olmadığı bu borçlu şirket yönünden araştırılmadan sonuca gidilmesi doğru değildir.
 
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/35532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621346900)
 
 Somut olayda, borçlu vekili ... 1. Asliye Ticaret Mahkemesi'nde 2005/252 Esas ile alacaklı kooperatif aleyhine menfi tespit davasını 03.05.2005 tarihinde açtığı, davalı alacaklı kooperatifin bu davaya cevap verdiği, davanın Yargıtay 23. Hukuk Dairesi tarafından bozulmasından sonra davanın halen derdest olduğu görülmektedir. Açılan bu davada tedbir kararı verilmemiş olsa da, davanın kesinleşmesine kadar geçen süre zarfında zamanaşımı gerçekleşmeyeceğinden, itirazın reddi yerine yazılı gerekçe ile icranın geri bırakılmasına dair karar verilmesi isabetsizdir.
 
@@ -103,6 +117,8 @@ Somut olayda, borçlu vekili ... 1. Asliye Ticaret Mahkemesi'nde 2005/252 Esas i
 SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 27.12.2011 tarih ve 2011/13280-30857 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 10. HD 2012/24460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152885500)
 
 Mahkemece, ilamında belirtildiği şekilde davanın ve birleşen davanın reddine karar verilmiştir.
 
@@ -116,6 +132,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/17374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049685900)
+
 Davacı vekili,dava dilekçesinde,taraflar arasında görülen İzmir 11. Sulh Hukuk Mahkemesinin 2010/251-416 sayılı kararı ile,muacceliyet şartı gereği muaccel hale gelen 2008 yılı Mayıs ayı ila Aralık ayları arasındaki kira paraları toplamı 21.650 TL'nin tahsiline karar verildiğini, oysa 2008 Yılı Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Kasım ve Aralık ayı kira bedellerinin süresi içerisinde davalının banka hesabına düzenli olarak ödenmiş bulunduğunu, bu hususun o zaman ki davada davacı tarafı temsil eden avukatın sağlık sorunları nedeniyle işi ile ilgilenememesinden ötürü dosyasına bildirilemediği gibi kararın temyiz edilmeksizin kesinleştiğini,kesinleşen bu ilamın İzmir 14.
 
 …
@@ -127,6 +145,8 @@ Kesinleşmiş ilama dayalı icra takipleri üzerine kural olarak menfi tespit ve
 SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2012/15542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134820400)
 
 Mahkemece, idari yargının görevli olduğu gerekçesine dayanılarak yargı yolu yanlışlığı nedeniyle davanın reddine karar verilmiştir.
 
@@ -141,11 +161,15 @@ S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA
 
 ## Yargıtay 12. HD 2012/15310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59304000)
+
 Somut olayda borçlu tarafından 18.03.2010 tarihinde Bakırköy 6. Asliye Ticaret Mahkemesi'ne 2010/500 Esas, 2010/676 Karar sayılı menfi tespit davası açıldığı ve 17.12.2010 tarihinde davanın reddine karar verildiği görülmüştür. Bu davanın açıldığı tarihe kadar da zamanaşımının gerçekleşmediği anlaşılmıştır. Menfi tespit davası zamanaşımını keseceğinden ve kararın kesinleşme tarihine kadar zamanaşımı işlemeyeceğinden mahkemece borçlu isteminin reddi yerine kabulü isabetsizdir." şeklinde yazılmasına, Dairemiz ilamının bu şekilde düzeltilmesine karar vermek gerekmiştir.
 
 SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 14.12.2011 tarih ve 2011/10543 E., 2011/28724 K. sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 11. HD 2012/14489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062622100)
 
 Davacı vekili, Pamukbank A.Ş. tarafından taşınmak üzere müvekkiline teslim edilen bilgisayarların kaybolması üzerine açılan davada 293,82 TL’nin 11.01.1992 tarihinden itibaren faizi ile birlikte müvekkilinden tahsiline karar verildiğini, ödemenin geç yapıldığı iddiasıyla davalının munzam zarar talebi ile İstanbul 1.
 
@@ -167,24 +191,30 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı TMSF vekilinin temyiz itirazlar
 
 ## Yargıtay 12. HD 2012/11155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59116600)
+
 Somut olayda, alacaklı borçlu tarafından Diyarbakır 3.Asliye Hukuk Mahkemesinin 2009/243 E.sayılı dosyası ile menfi tespit davası açıldığını belirttiği halde, sözkonusu davanın yukarıda açıklanan kurallar doğrultusunda zamanaşımını kesecek nitelikte olup olmadığı araştırılmadan sonuca gidilmesi de doğru değildir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 10. HD 2012/7802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119436000)
+
 Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
 
 …
 
 1- 6183 sayılı Kanun’un “ödeme emri” başlıklı 55’inci maddesinin ilk fıkrasında; kamu alacağını vadesinde ödemeyenlere, yedi gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları gereğinin bir ödeme emri ile tebliğ olunacağı; “ödeme emrine itiraz” başlığını taşıyan 58’inci maddesinin birinci fıkrasında; kendisine ödeme emri tebliğ olunan kişinin, böyle bir borcu olmadığı veya kısmen ödediği ya da zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren yedi gün içinde itirazda bulunabileceği belirtilmiştir. Görüldüğü gibi; “menfi tespit” niteliğindeki ödeme emrine itiraz / ödeme emrinin iptali davasının yedi günlük hak düşürücü süre içerisinde açılması zorunludur.
-Hal böyle olunca; davacı Mete Saka’ya 1999/299 sayılı takip dosyası üzerinden Kurumca tanzim edilen ödeme emrinin 05.06.2009 tarihinde tebliğ edildiği, anılan davacının ise 16.06.2009 tarihinde, yani tebliğ tarihinden itibaren yedi günlük hak düşürücü süreyi geçirdikten sonra işbu davayı açmasına, takip kesinleştikten sonra menfi tespit davası açılmasına anılan Kanun hükümlerinin cevaz vermemiş bulunmasına göre, davacı Mete Saka yönünden hak düşürücü süre nedeniyle davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması, …
+Hal böyle olunca; davacı ...’ya 1999/299 sayılı takip dosyası üzerinden Kurumca tanzim edilen ödeme emrinin 05.06.2009 tarihinde tebliğ edildiği, anılan davacının ise 16.06.2009 tarihinde, yani tebliğ tarihinden itibaren yedi günlük hak düşürücü süreyi geçirdikten sonra işbu davayı açmasına, takip kesinleştikten sonra menfi tespit davası açılmasına anılan Kanun hükümlerinin cevaz vermemiş bulunmasına göre, davacı ... yönünden hak düşürücü süre nedeniyle davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması, …
 
 …
 
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 7. HD 2012/7646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105185500)
 
 Somut olaya gelince, dosyada mevcut bilgi ve belgeler ile dava konusu ödemelerin, davacı tarafından taksitler halinde, en son 14/07/2007 günü ödendiği ve Yargıtay 6. Ceza Dairesi'nin 17/03/2009 tarihli 2006/1736 2009/5175 E.K. sayılı ilamı ile sebepsiz zenginleşmenin öğrenildiği anlaşılmıştır. Davacı, 04/11/2010 tarihinde, eldeki istirdat davasını açmıştır. Mahkemece, davacının eylemini haksız fiil olarak nitelendirmiş ve eylemin aynı zamanda T.C.K. hükümlerine göre uzamış ceza zamanaşımı süresinin esas alınması gerektiği gerekçesiyle davalının zamanaşımı defi'nin reddine, davanın kabülüne, karar verilmiştir.
 
@@ -193,6 +223,8 @@ Somut olaya gelince, dosyada mevcut bilgi ve belgeler ile dava konusu ödemeleri
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/2729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535177200)
 
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, ancak borcu olmamasına rağmen müvekkiline ve kefil olduğu iddia edilen kişilere yazı gönderilerek mevcut borcun ödenmesinin istenildiğini, ayrıca önceki yıllardan da müvekkilinin borcu bulunmamasına rağmen müvekkilinden ve kefillerden haksız yere tahsilat yapıldığını,davalı tarafından müvekkiline gönderilen yazıda fer'ileri hariç 661,46 TL. borcun 31.08.2008 tarihine kadar ödenmesi aksi takdirde icra takibi başlatılacağının bildirildiğini, ayrıca müvekkiline kefil oldukları belirtilen..., .... ve ...'e gönderilen yazıda 3.752,38 TL'yi 31.08.2008 tarihine kadar ödemelerinin istendiğini, böylece müvekkilinin kefiller ile birlikte 4.413,84 TL. borcu bulunduğu iddia edilerek ödenmesinin istenildiğini, müvekkilinin kooperatife borcu olmadığını, kendisini borç altına sokacak bir işlem yapmadını ileri sürerek, kooperatife 4.413,84 TL. borcu olmadığının tespiti ile daha önceden kendisinden ve kefillerden haksız olarak tahsil edilen 8.314,58 TL'nin davalıdan istirdatını talep ve dava etmiştir.
 
@@ -210,11 +242,15 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle, davacı
 
 ## Yargıtay 12. HD 2011/29825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68544500)
+
 Somut olayda borçlu tarafından 19.08.2008 tarihinde Şişli 2.Asliye Hukuk Mahkemesi'ne 2008/399 Esas, 2009/481 Karar sayılı menfi tespit davası açıldığı ve 08.12.2009 tarihinde davanın reddine karar verildiği, kararın Yargıtay 11. Hukuk Dairesince onanması üzerine kesinleştiği görülmüştür. Bu davanın açıldığı tarihe kadar da zamanaşımının gerçekleşmediği anlaşılmıştır. Menfi tespit davası zamanaşımını keseceğinden ve kararın kesinleşme tarihine kadar zamanaşımı işlemeyeceğinden mahkemece borçlu isteminin reddi yerine kabulü isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/16622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62772100)
 
 Mahkemece, menfi tespit davasının açıldığı Asliye Hukuk Mahkemesince icra takibinin durdurulması yönünde herhangi bir karar verilmediğinden bütün sürelerin işleyeceği, dolayısıyla bu aşamada haciz düştüğünden bahisle satışa ilişkin talebin reddi yolundaki 02/ 12 /2010 tarihli memur muamelesinin doğru olduğu gerekçesiyle şikâyetin reddine karar verilmiştir.
 
@@ -225,6 +261,8 @@ Menfi tespit davasının, takip öncesi veya sonrası açılmış olması zamana
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2011/11579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762271500)
 
 Davacı, davalı ile kredi kartı üyelik sözleşmesi imzaladıklarını, sözleşme gereği 2007 yılı içerisinde yıllık üyelik ücreti olarak davalı hesabından 40.00 TL kesinti yapıldığını, davalının Tüketici Sorunları Hakem Heyetine Başvurarak, yapılan kesintinin iadesini istediğini, ... Tüketici Sorunları Hakem Heyetinin 10.3.2010 tarihli kararı ile bu kesintinin davalıya iadesine karar verdiğini, davalı talebinin yasal dayanaktan yoksun olduğu gibi sözleşmeye aykırı olduğunu davalının talep hakkının bir yıllık zaman aşımına uğradığını belirterek Tüketici Sorunları Hakem Heyeti kararının iptalini istemiştir.
 
@@ -240,6 +278,8 @@ SONUÇ: Yargıtay Cumhuriyet Başsavcılığı kanun yararına bozma isteminin k
 
 ## Yargıtay 12. HD 2011/3149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56800500)
+
 O halde, mahkemece, borçlu tarafından açılan menfi tespit davasının kesinleşme tarihinden itiraz tarihine kadar üç yıllık zamanaşımının dolmadığı gözönüne alınarak zamanaşımı itirazının reddi ile diğer itiraz nedenlerinin incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçe ile istemin kabulü isabetsizdir.
 
 …
@@ -247,6 +287,8 @@ O halde, mahkemece, borçlu tarafından açılan menfi tespit davasının kesinl
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 15. HD 2011/2673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763732400)
 
 Sözleşme eki BİGŞ.nin “Fiyatı Belli Olmayan İşler” başlıklı 20. maddesinde keşif özetinde veya birim fiyat cetvelinde fiyatı gösterilmemiş olup da yapılması idarece istenen yapım ve hizmet işlerinin yeni birim fiyatlarının ne şekilde tespit edileceği, öncelik sırasına göre hangi analiz ve rayiçlerin uygulanacağı açıklanmıştır. Maddedeki sıralamaya göre Ticaret ve/veya Sanayi Odasınca onaylanmış fatura bedelleri esas alınarak yeni birim fiyat tespit edilmesi başvurulacak son seçenektir. Somut olayda ... pozuyla ilgili yeni birim fiyat piyasadan temin edilen fatura bedeli baz alınarak belirlenmiştir. Oysa faturalara dayalı olarak birim fiyat tespit edilebilmesi için öncelik sırasına göre BİGŞ.nin 20. maddesinin birinci fıkrasının (a), (b) ve (c) bentlerinde sayılan analizlerin ve aynı maddenin ikinci fıkrasının (1) ve (2) bentlerinde yazılı rayiçlerin bulunmaması gerekir. Yargılamada alınan birinci bilirkişi kurulu raporunda öncelikle uygulanması gereken bir analiz ve rayiç bulunup bulunmadığı araştırılmadan faturalara dayalı olarak yapılan yeni birim fiyat tespiti sözleşme ve eklerine uygun bulunmuş, ikinci bilirkişi kurulu raporunda ise benzer idarelere (...
 Bankası'na) ait analiz ve rayiçler bulunması nedeniyle sözleşme ve eklerine uygun bulunmamıştır. Her iki bilirkişi kurulu da BİGŞ.nin 20. maddesinde belirtilen sıralamayı izleyerek usulüne uygun yeni birim fiyat tespiti yapmamıştır. Dosya kapsamından; kesin hakedişte ödemelere esas alınan ... Bankası'na ait 32.014/İ.B.-13 nolu pozun tam olarak yapılan imalatı karşılamadığı anlaşıldığından bilirkişilerce BİGŞ'nin 20. maddesinde belirtilen sıralama izlenerek yöntemine uygun birim fiyat tespit edilmesi ve tespit edilen yeni birim fiyata göre değerlendirme ve hesaplama yapılarak davacının istirdat isteminde haklı olup olmadığının belirlenmesi gerekir. Sözleşme ve eklerine aykırı olarak tespit edilmiş yeni birim fiyatların idarece onaylanmış ve ara hakedişlerde uygulanmış olması bu fiyatları sözleşme eki haline getirmez ve sözleşmenin tarafları için bağlayıcı kılmaz. BİGŞ.nin 39. maddesine göre ara hakedişlerde yapılan ödemeler kesin ödeme niteliğinde bulunmadığından ve kazanılmış hak da oluşturmadığından hatalı ödemelerin zamanaşımı süresi içinde her zaman düzeltilmesi ve geri alınması mümkündür.
@@ -257,6 +299,8 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı DSİ Genel Müdürlüğü
 
 ## Yargıtay 19. HD 2010/13861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815425400)
+
 Mahkemece toplanan delillere göre, davacının takibe konu edilen vekalet ücret alacağını, davalının o tarihteki avukatına ödediği, avukatın imzaladığı belge tarihinin davalının vekilini azlettiği tarihten önce olduğu, esasen vekilin tahsil ettiği paranın Avukatlık kanununa göre vekile ait olduğu gerekçesiyle davanın kabulü ile davacının takip nedeniyle borçlu olmadığının tespitine, takip kötüniyetli olmadığından davacının tazminat talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 Dava, ilamlı icra takibinin dayanağı olan mahkeme ilamında hükmedilen vekalet ücretinin icra takibinden önce davalı vekiline ödendiği iddiasına dayalı menfi tespit davası olup uyuşmazlığın İİK 33/1.maddesi hükmüne göre çözümlenmesi gerekir. Belirtilen yasa hükmüne göre; “İcra emrinin tebliği üzerine borçlu 7 gün içinde dilekçe ile icra mahkemesine başvurarak borcun zamanaşımına uğradığı veya ihmal veya itfa edildiği itirazında bulunabilir”. Nitekim, davacı vekili tarafından itfa nedenine dayanılarak ... 1. İcra Hukuk Mahkemesi'nde takibin taliki veya iptali konusunda talepte bulunulmuş anılan mahkemece verilen kararın temyizi üzerine Yargıtay 12.HD’nin 11.5.2009 gün, 2009/2463 Esas ve 2009/10193 K sayılı bozma kararı tesis edilmiştir. Mahkemece, yukarıda belirtilen yasa hükmü ve icra mahkemesinden itfa nedeniyle talepte bulunulmuş olması gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiştir.
@@ -264,6 +308,8 @@ Dava, ilamlı icra takibinin dayanağı olan mahkeme ilamında hükmedilen vekal
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/5932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827621000)
 
 Davacı, 90.005.59-TL borç bakımından zamanaşımı nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -279,6 +325,8 @@ Hukuk Dairesi tarafından 30.10.2007 tarihinde onanarak kesinleştiği, davacı 
 SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasına 5. bent olarak “Takip konusu 10.011,85 TL asıl 79.993,74 TL gecikme zammı tutarından oluşan tüm alacağın üzerinden hesaplanacak %10 luk zamma karşılık gelen miktarın davacıdan alınarak davalıya verilmesine” rakam ve sözcüklerinin eklenerek hükmün bu düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2010/3156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772148500)
 
 Davacı, davalı elektrik şirketinin abonesi olduğunu, yanlış bağlantı nedeniyle sayacın eksik tüketim gösterdiğini, bu nedenle 940.464 YTL.lik fark faturası düzenlediğini ileri sürerek, bu fatura nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -296,11 +344,15 @@ SONUÇ: Birinci bentte açıklanan nedenlerle davacının diğer temyiz itirazla
 
 ## Yargıtay 12. HD 2009/8934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68364500)
+
 BK.nun 132/son maddesine göre; zamanaşımını tatil eden sebeplerin ortadan kaldırılmasından sonra, bir başka deyişle, menfi tespit davasının sonuçlanıp kesinleşmesinden sonra yeni bir zamanaşımı süresi işlemeye başlayacaktır. Bu nedenlerle somut olayda açılan menfi tespit davasının kesinleşmesine kadar zamanaşımı süresi işlemeyeceğinden ve halen menfi tespit davasının kesinleşmemiş olduğu anlaşıldığından zamanaşımı süresi gerçekleşmemiştir. O halde, itirazın reddine karar verilmesi gerekirken kabulüne karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/8645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67828700)
 
 Somut olayda borçlu tarafından 21.12.2004 tarihinde Bursa 2.Asliye Ticaret Mahkemesi’ne 2004/654 esas, sayılı menfi tespit davası açıldığı ve 28.05.2007 tarihinde davanın reddine karar verildiği, bu davanın açıldığı tarihe kadar da zamanaşımının gerçekleşmediği anlaşılmaktadır. Bu durumda menfi tespit davası zamanaşımını keseceğinden ve kararın kesinleşme tarihine kadar zamanaşımı işlemeyeceğinden, mahkemece borçlu isteminin reddi yerine kabulü yönünde hüküm tesisi isabetsizdir.
 

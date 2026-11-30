@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2022/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837933000)
+
 Davalı vekili, davacı ile 10.12.2013 ve 18.02.2014 günlü taşeron sözleşmeleri düzenlendiğini, ürünlerin ayıplı olması nedeniyle davacıyla anlaşılarak 385.898,48 TL bedelli kusurlu malzemenin iade edilerek ve takipten sonra alınan malzeme bedeli de dahil olarak 74.969,13 TL bedel nakit ödenerek alacağın ödendiğini, ayrıca kabul anlamına gelmemek üzere cari alacağın 407.236,62 TL olduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -45,6 +47,8 @@ Kabule göre de, icra inkar tazminatı hüküm altına alınan takip talebine ko
 
 ## İstanbul BAM 16. HD 2022/1593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812658500)
+
 …
 
 : Dava, İİK'nın 67.maddesine dayalı olarak açılan itirazın iptali davasıdır. İlk derece mahkemesi tarafından "Açılan davanın KISMEN KABUL KISMEN REDDİ İLE, - Bakırköy ... İcra Müdürlüğün'ün ... Esas sayılı dosyasında davalının 3.000.000,00-USD asıl alacak kısmı yönünden İTİRAZININ İPTALİNE, takibin 3.000.000,00-USD asıl alacak üzerinden DEVAMINA, fazlaya ilişkin talebin reddine, -Davacı tarafın icra inkar tazminat talebinin kabulü ile asıl alacağın % 20'ı oranında 2.293.364,46-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar verilmiştir. Karara karşı davacı vekili ve davalı vekili tarafından istinaf kanun yoluna başvurulmuştur. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
@@ -55,6 +59,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 15. HD 2022/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805818100)
+
 Esas sayılı dosyası ile ilamsı takip yapıldığını, ancak davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine ve davalının taşınmazlarını satarak müvekkillerinin alacaklarının tahsilini imkansız hale getirme çabası içinde olduğu tespit edildiğinden İİK'nın 257.madde hükmüne istinaden alacaklarının tahsili için davalı/borçlunun taşınır ve taşınmaz mallarıyla, üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz konulmasına karar verilmesini talep ve dava etmiştir. Birleşen davada davalı ... vekili, taraflarına yapılan ödeme tutarının 10.200.000,00 TL olduğunu. davacı tarafın fazlaya ilişkin ödeme iddialarını kabul etmediklerini, asıl sözleşmenin 14.1/g-h maddesi uyarınca tarafların sözleşmeyi fesih haklarını kullanamama nedeni ile ek sözleşme ve hükümlerinin ayakta olup hüküm ve sonuçlarını doğurduğunu, asıl sözleşmenin 3.5.
 Ve 9.21., 9.22., maddelerinin ek protokolle değiştirildiği göz önüne alındığında davaya konu alacağın ödünç ilişkisinden kaynaklanmadığı, geç teslime dayalı cezai şart olduğunun görüleceğini, davacı tarafın inşaatı sözleşme hükümleri gereği süresinde ve eksiksiz bitirdiğine ilişkin herhangi bir delil sunmadığından alacağın muaccel olmadığını, mevcut durumda müvekkilinin mağduriyetinin bulunduğunu, müvekkilinin karşı taraftan alacaklı konumda olduğunu belirterek, davanın ve ihtiyati haciz talebinin reddine karar verilmesini istemiştir. Tarafları ve konusu aynı olan ve daha önce davacı tarafça İstanbul 1. Asliye Ticaret Mahkemesi'nin 2019/1030 D.İş. Sayılı dosyası üzerinden talep olunan ihtiyati haciz talebi mahkeme tarafından reddedilmiş, bu red kararına karşı davacı tarafça istinaf kanun yoluna başvurulmuş ve Dairemizin 21/11/2019 tarih, 2019/2047 Esas, 2019/1417 Karar sayılı kararı ile davacılar vekilinin istinaf başvurusunun esastan reddine karar verilmiştir. Davacı tarafça aynı derdest davada Bakırköy 3.
 
@@ -63,6 +69,8 @@ Ve 9.21., 9.22., maddelerinin ek protokolle değiştirildiği göz önüne alın
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Asıl davada;1-Davalılar vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 3. Asliye Ticaret Mahkemesi'nin 26/05/2022 tarih, 2019/964 Esas sayılı "davalılar vekilinin ihtiyati tedbir kararının kaldırılmasına ilişkin talebin reddine" dair ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2022/1398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784718300)
 
 E.sayılı dosyasıyla takip yapıldığını, davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek itirazın iptaline, takibin devamına ve davalı yanın icra inkar tazminatı ile sorumlu tutulmasına karar verilmesini talep ve dava etmiştir. Mahkemece 22/01/2018 tarihli karar ile asıl dava yönünden; davanın KABULÜ ile, davalı tarafın İstanbul ...İcra Müdürlüğü'nün ...
 Esas sayılı icra dosyasına yapmış olduğu itirazın 24.653,00 TL asıl alacak ve takip tarihinden sonra asıl alacağa değişen oranlarda avans faizi yürütülmesine yönelik itirazın iptaline, davacı tarafın icra inkar tazminat talebinin kabulü ile (24.653.TL) nin %40' ı oranında tazminatın davalıdan alınarak davacı tarafa verilmesine, birleşen dava yönünden; davanın reddine, icra inkar tazminatı ile kötüniyet tazminat taleplerinin reddine dair verilen kararın birleşen davada davacı yüklenici vekilince istinaf edilmesi üzerine, Dairemizin18/02/2021 tarih ve 2020/1984 Esas, 2021/340 Karar sayılı kararı ile; birleşen davada, birleşen davaya konu takip dayanağı fatura konusu işlerin asıl davayla konu edilen işlerden farklı olduğuna ilişkin davacı iddiasına göre inceleme ve değerlendirme yapılması gerektiği gerekçesiyle yerel mahkeme kararının kaldırılmasına karar verilmiştir.
@@ -73,6 +81,8 @@ Dairemizin kaldırma kararı sonrasında yerel mahkemece yeni esas sayılı dosy
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Asıl davada davalı- birleşen davada davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 1. Asliye Ticaret Mahkemesi'nin 24/11/2021 tarih, 2021/243 Esas, 2021/823 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/1386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849014100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece '' ..Somut olayda davacı, icra takibine konu alacağını mal/hizmet teslimine dayandırmış, davalı ise akdi ilişkiyi ve borcu inkâr etmiştir. Bu durumda, taraflar arasındaki akdi ilişkinin varlığını ispat yükü davacı taraftadır.
 
@@ -91,6 +101,8 @@ binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/
 
 ## İstanbul BAM 3. HD 2022/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750850500)
+
 Mahkeme, davalının adresindeki işyeri için ticarethane tipi abonelik sözleşmesi yaptığı, aboneliğin başlangıcının 27/02/2006 olduğu, aboneliğin 12/02/2008 tarihinde sonlandırıldığı, davalıya abonelik dönemine ait, endeks esaslı, yasal sayacın kaydettiği tüketimler esas alınarak tahakkuk ettirilen 13 fatura düzenlendiği, 01/06/2007 tarih ... sayılı, 24/04/2008 tarih ... sayılı, 26/08/2008 tarih ... sayılı, 13/11/2008 tarih ... sayılı tutanaklarla davalının kayıtsız sayaçtan elektrik kullanımı tespit edildiği, Elektrik Piyasası Müşteri Hizmetleri Yönetmeliğinin 13.maddesine göre kayıtsız sayaçtan elektrik tüketilmesinin kaçak elektrik sayıldığı, davacı şirketin kaydedilen tüketim miktarları esas alınarak kaçak tüketime ilişkin 4 adet fatura düzenlediği, düzenlenen faturalarda elektrik enerji bedelinin kaçak tarifesinden değil normal tarifeden hesaplandığı, bu durumun davalının lehine olduğu ,bilirkişi ek raporunda , 2007/02-2008/11 dönemleri arasında her bir fatura yönünden elektriğin kesilmesi gereken tarihten icra takip tarihine kadar yıllık %9 yasal faiz oranına göre gecikme zammı hesaplandığı, 12 yıla yakın bir sürede tahsil edilemeyen elektrik borçlarının aşırı derecede artması
 nedeniyle davacının müterafik kusurlu olduğu ve yapılan hesaplamanın bu anlamda Yargıtay'ın yerleşik içtihatlarında belirlenen esaslara uygun ve hükme esas almaya elverişli olduğu, davacının asıl alacağının 8.640,60-TL, gecikme zammının 6.239,08-TL, gecikme zammı KDV’sinin 1.123,04-TL olmak üzere toplam alacağının 16.002,72-TL olduğu gerekçesiyle; 1-Davanın kısmen kabulüne, İstanbul ... İcra Dairesinin ... esas saylı takibe itirazın 16.002,72-TL üzerinden iptaline, takibin asıl alacağa yıllık %9 yasal faiz yürütülmek suretiyle devamına, Fazlaya dair talebin reddine, 2-Alacağın %20'si oranında 3.200,45-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar vermiştir. Kararı davacı vekili istinaf etmiştir. İstinaf dilekçesinde; bilirkişi raporunun "a" bendi yerine "b" bendine göre hüküm kurulmasının usul ve hukuka aykırı olduğunu,ayrıca davalının vekili olmamasına rağmen davalı lehine vekalet ücretine de hükmolunduğunu belirterek kararın kaldırılmasını talep etmiştir.
 
@@ -98,6 +110,8 @@ nedeniyle davacının müterafik kusurlu olduğu ve yapılan hesaplamanın bu an
 Abone sözleşmesinde 6183 sayılı yasa gereği belirlenecek faiz oranı yönünden gecikme zammı hesaplanacağı belirtilmiş,oran sözleşmede belirtilmemiştir.Bu nedenle ,6183 sayılı yasa gereği gecikme zammı sadece oran sözleşmede açıca belirtilmişse hesaplanmalıdır.Bu nedenle davacının bilirkişi raporu a bendine göre yapılan işlemiş faiz hesaplanması sonucu belirlenen bedel yönünden gecikme faizi taleplerinin kabulü gerektiği konusundaki istinaf talebi yerinde görülmemiştir. Hükme dayanak kök ve ek bilirkişi raporu taraf,mahkeme ve Yargıtay denetimine elverişli bulunmuştur.Yeni bilirkişi incelemesinin katkısı olmayacağı açıktır. Bu itibarla, ilk derece mahkemesince verilen kararın mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 15. HD 2022/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784822900)
 
 Davacı vekili, davalıya ait işyerinin sözleşmede belirtilen elektrik işlerinin yapımı konusunda taraflar arasında 02.05.2014 tarihli sözleşmenin düzenlendiğini, müvekkili tarafından üstlenilen tüm işlerin sözleşme ve ekindeki teknik ve idari şartnameye uygun şekilde tamamlandığını, hakedişlerin yapılıp faturaların kesilerek davalıya gönderildiğini; müvekkilinin cari hesaptan bakiye 86.785,00 Euro alacağının tahsili amacıyla İstanbul 20.
 
@@ -113,6 +127,8 @@ Maddesine göre sözlü yargılama için duruşma günü tebliğ edilerek, yapı
 
 ## İstanbul BAM 45. HD 2022/1302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838111000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, hükme esas alınan bilirkişi raporunda yapılan hesaplama neticesine göre davanın kısmen kabulü ile toplam 47.524.784,11 TL nakit alacak ile, toplam 832.147,01 TL taliki şarta bağlı alacak olmak üzere toplam 48.356.931,12 TL alacağın davalı müflis şirket iflas masasına kayıt ve kabulüne karar verilmiştir.
 
 …
@@ -126,6 +142,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Kayseri BAM 6. HD 2022/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770684300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında "...Mahkememizce Banka Hukukunda Uzman bilirkişi ile Bankacı bilirkişi heyetinden alınan 17/02/2022 tarihli raporda; banka tarafından icra dosyasına yapılan ödeme sonrasında davacı firmanın banka nezdindeki hesabında 8.400,00 TL bakiyesinin kaldığı, 20 Ocak 2020 tarih ve 31011 nolu Merkez Bankası Tebliğine göre belirlenen banka sorumluluk tutarının 2020 yılı için güncellendiğinde 4 adet çek yaprağı için bankanın 8.900,00 TL gayrınakdi riskinin bulunduğu, sonucuna varıldığının bildirildiği anlaşılmıştır.
 
 …
@@ -135,6 +153,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 Esas sayılı İcra dosyasında başlatılan takibin takip tarihi itibariyle 8.400,11 TL alacak üzerinden devamına fazlaya ilişkin talebin reddine, kabul edilen kısım alacak likid ve belirlenebilir olmadığından icra inkar tazminat talebinin reddine karar verilmesi gerekirken davaya konu 9 adet çekin henüz işlem görmediği bundan ötürü zaman aşımı süresinin başlamadığı ve bankanın 8.900 TL gayri nakdi riskinin bulunduğu belirtilerek davanın reddi şeklinde karar verilmesi usul ve yasaya aykırı görülmüştür.Açıklamalar ışığında davacının istinaf talebinin kabulü ile HMK 353/1-b-2 uyarınca,Kayseri 2. Asliye Ticaret Mahkemesinin 20217462 Esas 2022/310 karar sayılı ilamının kaldırılarak Kayseri Genel İcra Dairesinin ... Esas sayılı İcra dosyasında başlatılan takibin takip tarihi itibariyle 8.400,11 TL asıl alacak üzerinden devamına fazlaya ilişkin talebin reddine, kabul edilen kısım alacak likid ve belirlenebilir olmadığından icra inkar tazminat talebinin reddine dair düzeltilerek esas hakkında yeniden hüküm kurmak gerekmiştir.
 
 ## İstanbul BAM 12. HD 2022/1189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802684800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalı tarafından yapılan ödemenin TBK'nın 100. maddesi kapsamında değerlendirilmesi için bilirkişi tarafından sunulan 07.03.2022 alında tarihli rapor ile davacının davalıdan dava tarihi itibariyle 3.312,92-TL alacaklı olduğunun tespit edildiğini, mahkemece rapora itibar edilerek davanın kısmen kabulüne, davalı tarafından yapılan itirazın 3.312,92-TL asıl alacak yönünden iptaline, davacının talebinin cari hesap nedeni ile alacak istemine ilişkin olduğu alacağın likit olduğunu, davacı yanın icra inkar tazminatı talebinin kabulüne karar verilmiştir.
 

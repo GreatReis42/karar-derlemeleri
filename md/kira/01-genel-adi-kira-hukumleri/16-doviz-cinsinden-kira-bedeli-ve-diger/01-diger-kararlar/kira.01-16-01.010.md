@@ -71,8 +71,6 @@ HD tarafından bozulduğu, mahkemenin de sonradan verdiği kararla önceki karar
 
 ## Ankara BAM 24. HD 2021/1097 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693133000)
-
 13/09/2006 tarihli "Taşınmaz Satış ve Finansman Sözleşmesi"nin finansman sağlanan ... ve ... ... .... A.Ş. (Satıcı), finansman sağlayan ... ve ... ... İnş. San.ve Tic. A.Ş (Alıcı) arasında imzalanan sözleşmenin konusu; satıcı adına kayıtlı Ankara ili... bağımsız bölümlerin 1.900.000 USD bedelle alıcıya satımı ile satıcıya alıcının sağlayacağı 1.000.000 Euro finansmanın ve finansman maliyetinin geri ödenmesini sağlayacak teminatı teşkil etmek amacıyla ... ... A.Ş. Yönetim Kurulu kararına uygun olarak 3.maddede tanımlanan ...'a ait ... alıcıya devri olduğu, İstanbul ili, .... yüz ölçümlü .... ilçesindeki bağımsız bölümlerin tapularının alıcıya 1.900.000 USD karşılığı sağlanması ve 1.000.000 Euro finansmanın ve maliyetinin geri ödenmesinin teminatı olduğu, ... alıcıya devir tarihinden sonra kiracısı tarafından ödenecek kira bedellerinin tamamının satıcıya ait olacağı, 7.maddede ise iş yerlerinin tapusunun alıcı aldığı takdirde satıcının dilediği zamanda iş yerlerinin bedeline münasip oranda ... hissesinin iade edileceği hususlarının kararlaştırıldığı anlaşılmıştır.
 
 ## İstanbul BAM 45. HD 2021/730 K.
@@ -148,8 +146,6 @@ edilemediğinden davalılar lehine kötüniyet tazminatına hükmedilmesi mümk�
 
 ## İstanbul BAM 35. HD 2018/1939 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456479100)
-
 Yargılama konusu olayda: Davacı, taraflar arasında 21/07/2014 başlangıç tarihli yazılı kira sözleşmesinin Euro cinsinden kira bedelinin belirlendiğini, öncelikle ihtiyati tedbir kararı verilmesini, yargılama sonunda kira bedelinin Ağustos 2018 döneminden itibaren 1 Euro =4,20 TL olmak üzere ödenmesine ve bu bedel üzerinden ÜFE oranında artış yapılarak kira sözelşemesinin devamına karar verilmesini talep ettiği,…
 
 ## İstanbul BAM 17. HD 2018/2156 K.
@@ -173,7 +169,7 @@ Görevsiz mahkemece alınan bilirkişi raporuna göre davacının 06/03/2009 tar
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406599600)
 
-Öte yandan, mahkemece davacının alacağının subut bulup bulmadığı noktasında, bankacı Faysal Kara ve mali müşavir ...'dan oluşan bilirkişi heyetinden 18/04/2016 tarihli bilirkişi raporu alınmıştır. Bu raporun sonuç bölümüne göre, davalı yanın 12/06/2013 iflas tarihi itibariyle 142.884,64 EURO muaccel kira borcu, 233.921,16 EURO gecikme faizi , 11.696,06 EURO gecikme faizi B.S.M.V.' si olmak üzere 388.501,86 EURO borcu olduğu, 12/06/2013 tarihi itibariyle TCMB döviz satış kuru olan 2.5198 ile çarpılarak 978.946,99 TL borcu ve 25.877,93 TL tutarında dava harcı, senet protesto masrafı, noter masrafı vs. Müteferrik dökümü ilavesi ile toplam 1.004.824,92 TL borcu olduğu, davacı tarafın da bu tutarda davalı yandan alacaklı olduğu tespiti yapıldığı, bilirkişi raporu, dosya kapsamına uygun, teknik olarak hüküm kurmaya yeterli ve elverişli görülmüştür.
+Öte yandan, mahkemece davacının alacağının subut bulup bulmadığı noktasında, bankacı ... ve mali müşavir ...'dan oluşan bilirkişi heyetinden 18/04/2016 tarihli bilirkişi raporu alınmıştır. Bu raporun sonuç bölümüne göre, davalı yanın 12/06/2013 iflas tarihi itibariyle 142.884,64 EURO muaccel kira borcu, 233.921,16 EURO gecikme faizi , 11.696,06 EURO gecikme faizi B.S.M.V.' si olmak üzere 388.501,86 EURO borcu olduğu, 12/06/2013 tarihi itibariyle TCMB döviz satış kuru olan 2.5198 ile çarpılarak 978.946,99 TL borcu ve 25.877,93 TL tutarında dava harcı, senet protesto masrafı, noter masrafı vs. Müteferrik dökümü ilavesi ile toplam 1.004.824,92 TL borcu olduğu, davacı tarafın da bu tutarda davalı yandan alacaklı olduğu tespiti yapıldığı, bilirkişi raporu, dosya kapsamına uygun, teknik olarak hüküm kurmaya yeterli ve elverişli görülmüştür.
 
 ## İstanbul BAM 16. HD 2018/120 K.
 

@@ -20,21 +20,31 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/13580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143945900)
+
 Şu durumda İtiraz Hakem Heyetince, hasar konusunda uzman bilirkişiden hasara ilişkin olarak dava dosyası kapsamı, ekspertiz raporu, fotoğraflar, faturalar, önceki bilirkişi raporu ve diğer deliller incelenerek ayrıntılı şekilde tamamen orijinal parçalar dikkate alınarak, araçtaki hasar kalemleri ve bedeli tespit edilmek suretiyle tazminat miktarının hesaplanması hususlarında ayrıntılı, açıklamalı, denetime elverişli bir rapor alınarak sonucuna göre karar verilmesi gerekirken yazılı olduğu biçimde hüküm kurulması doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2024/10031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118912300)
 
 O halde yukarıda izah edilen maddi ve hukuki olgulara göre, dosya kapsamındaki fotoğraflar ve eksper raporu karşılaştırılarak, aracın hasar gören kısımları tek tek belirlenip gerekli yedek parçalar için ayrı ayrı fiyatlandırma yapılmak suretiyle kaza tarihindeki ikinci el değeri ile tamir masrafları karşılaştırılarak tamirinin ekonomik olup olmadığının tespiti, tamiri ekonomik değilse, perte ayrılmasının uygun olup olmayacağı, ayrıca perte ayrılması halinde sovtaj değeri de tespit edilip aracın kaza tarihindeki ikinci el piyasa rayiç değerinden sovtaj bedeli mahsup edilerek (sovtajın kimde kalacağı da netleştirilerek) gerçek zarar miktarının bulunması, şayet onarımı mümkün ise onarım bedelinin belirlenmesi için konusunda uzman 3 kişilik makine mühendislerinden oluşan bilirkişi heyetinden ayrıntılı, kaza ile illiyet bağı kuran, denetime açık rapor alınarak…
 
 ## Yargıtay 4. HD 2023/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969951500)
+
 Hasar halinde, hasar gören orijinal parça, onarımı mümkün değilse orijinal parça ile değiştirilir. Ancak, hak sahibinin onayının alınması veya hasar gören parçanın orijinal parça ile değiştirilmesine imkân olmaması halinde hasar gören parça, eşdeğer veya yeniden kullanılabilir parça ile değiştirilir.
 
 ## Yargıtay 4. HD 2022/17772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969581200)
+
 Şu durumda; yukarıda anılan Kara Araçları Kasko Sigortası Genel Şartları ve taraflar arasındaki poliçe hükümleri gereğince değişmesi gereken parçaların bedelinde eşdeğer parça fiyatlarının gözetilerek zarar kapsamının belirlenmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi doğru görülmemiş ve kararın açıklanan nedenle bozulması gerekmiştir.
 
 ## Yargıtay 17. HD 2018/7963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449810000)
 
 Bilirkişilerce araç hasarları belirlenirken yapılması gereken iş, öncelikle yedek parça bedelleri ve işçilik bedelleri ayrıntılı olarak yazılarak aracın toplam tamir giderlerinin belirlenmesi ve araç hasar bedeli olarak tespit edilmesinden ibarettir.
 
@@ -48,5 +58,7 @@ Motorlu aracın işletilmesi sırasında meydana gelen zararlardan dolayı sorum
 2011/12321 K., 28.03.2016 tarih 2015/17481 E. 2016/3833 K., 04.04.2016 tarih 2015/14700 E. 2016/4229 K., 17.03.2014 tarih 2014/4531 E. 2014/3704 K.)…
 
 ## İzmir BAM 11. HD 2026/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191454800)
 
 … davalı sigorta şirketi gerçek zarardan sorumlu olup araç hiç tamir edilmemiş olsaydı dahi zarar gören kişinin gerçek zararına göre tazminat miktarı hesaplanması gerekmesine, gerçek zararın zarar gören şeyin eski hale getirilebilmesi için gereken onarım ve işçilik giderlerini kapsamasına, zarar görenin çıkma ve eşdeğer parçalarla aracı tamir etmesi beklenemeyeceği gibi gerçek zararın ancak aracın onarımında tamamen orijinal parçalar kullanılmak suretiyle karşılanacak olmasına, hasar bedeli tespit edilirken davalı sigorta şirketiyle servis arasında yapılan anlaşma vb nedenlerle yedek parça ve işçilik bedellerinin değerinde indirim yapılmaksızın meydana gelen gerçek zararın giderilecek olmasına,…

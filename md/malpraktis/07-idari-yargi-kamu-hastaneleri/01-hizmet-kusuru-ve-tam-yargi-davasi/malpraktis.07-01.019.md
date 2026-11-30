@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/12301 E., 2023/6830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060053200)
+
 DAVALININ SAVUNMASI :
 Davalı idare tarafından, mevzuatla verilen yetki çerçevesinde Bakanlığa, üniversitelere, diğer kamuya ve özel sektöre ait sağlık tesislerinin bir bütün olarak değerlendirilmek suretiyle yerleşim yerlerinin sağlık hizmet bölgesi yapılanması içerisindeki konumları ve hizmet verilen nüfusun, sağlık hizmetlerine olan ihtiyaç ve beklentileri dikkate alınarak Sağlık Bakanlığı Yataklı Sağlık Tesisleri Rollerinin Yeniden Belirlenmesi ve Gruplandırılmasına İlişkin Kriterler uyarınca sağlık tesislerine sunacağı hizmet çerçevesini belirleyen roller verildiği, bu kriterler ile ülke genelinde bir ya da birkaç ilden oluşan sağlık hizmet bölgelerinin oluşturulduğu, sağlık hizmet bölgesi içerisinde merkez konumunu üstlenecek iller belirlendiği, bu illere kendisine bağlanan diğer illere de bütüncül sağlık hizmeti verecek düzeyde kapasite ve çeşitliliğe sahip sağlık tesislerinin planlandığı, Eğitim ve Araştırma Hastanalerine AI ve AII rolleri verildiği, AI rolü verilen sağlık tesislerinin AII rolünden farklı olarak mezkûr kriterler uyarınca, ilgili mevzuatına göre en az beş branşta eğitim yetkisinin verildiği, buna göre eğitim kadrolarının tamamlandığı, üçüncü basamak tedavi ve rehabilitasyon
 hizmetlerinin verildiği, eğitim araştırma faaliyetlerinin yürütüldüğü ve aynı zamanda uzman ve yan dal uzman tabiplerinin yetiştirildiği genel dal yataklı tedavi kurumlarının B,C,D grubu hastanelerin ise belirlenen kriterleri sağlayan, yoğun bakım dahil hizmmetlerin sunulabildiği yataklı sağlık tesisleri olması gerektiği, bunlar dışındaki hastanelerin yatak sayıları, teknolojik donanımları, uzman sayılarına bağlı olarak birinci, ikinci ve üçüncü basamak sağlık tesisleri olarak sınıflandırıldığı, Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelik kapsamındaki tıp merkezleri ve polikliniklerin ise sadece yataklı tedavi gerektirmeyen ayaktan hastalar ile belirli cerrahi müdahalelerin yapılabildiği yerler olduğu, bu merkezlerin komplikasyonu olmayan, genel durumu stabil, karmaşık olmayan vakaların tedavi edildiği merkezler olduğu, bu nedenle karmaşık vakalar ile bu merkezlerde tanı konulamayan zorluk derecesi yüksek vakaların yataklı sağlık tesisleri ile üçüncü basamak sağlık tesislerinde çözüme kavuşturulduğu, 1219 sayılı Kanun’un 13. maddesi ile mesleğini icraya yetkili olan tabiplerin, kişinin ayırtetme gücüne sahip olup olmadığının tespiti için hakkında
@@ -33,6 +35,8 @@ düzenlenmesinin uygun olduğu değerlendirilerek kurul raporlarının standartl
 Bu durumda, aynı yetki ve yetkinliğe sahip hekimler arasında yer bakımından kısıtlamaya giden ve hekimlerin anılan Kanun'dan kaynaklanan yetkilerinin kullanılmasını engelleyen dava konusu düzenlemede hukuka uyarlık görülmediğinden, dava konusu düzenlemenin iptaline karar verilmesi gerektiği oyuyla aksi yöndeki Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2019/7850 E., 2023/6825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060053800)
 
 Davacı Birlik tarafından ileri sürülen diğer iddialarda da yasal isabet bulunmamaktadır.
 
@@ -49,6 +53,8 @@ Ancak ilk on cihaz için gerekli faaliyet iznine esas personel haricinde, tabip 
 
 ## Danıştay 10. D. 2023/5342 E., 2023/6823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046626900)
+
 Uluslararası Sözleşmelerde ve Konsey Direktifinde öngörülen kriterler dikkate alınarak; demiryolu ulaştırması faaliyetlerinin ticari, ekonomik, sosyal ihtiyaçlara ve teknik gelişmelere bağlı olarak ekonomik, seri, elverişli, güvenli, kaliteli, çevreye kötü etkisi en az ve kamu yararını gözetecek tarzda serbest, adil ve sürdürülebilir bir rekabet ortamında kapsamlı olarak uygulanmasını sağlamakla yükümlü bulunan idare tarafından uygulamaya konulan, tren makinistlerinin ulusal demiryolunda çalışabilmesi için bilgi ve tecrübeye sahip, fiziksel ve ruhsal yönden sağlıklı olduklarının belgelenmesi, çalışma saatlerinin İş Kanunu hükümlerine uygun olarak belirlenmesi amacıyla, belirli aralıklarla yenileme eğitimlerinin yapılması ve belli süre sonunda ehliyetin yenilenmesi şeklinde yapılan düzenlemenin, Avrupa Birliği ve uluslararası kriterlere uygun olduğu sonucuna varılmış, dava konusu edilen Tren Makinist Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin ek-1 kısmında "Göz" başlığı altında yer alan "kırılma kusuru değerlendirilmesi" kısmının ve Demiryolu Emniyet Kritik Görevler Yönetmeliği'nin ek-2 kısmında (A) Grubu Göz kısmında yer alan "İshihara testini geçmeleri gerekir.",
 "İshihara testi sırasında renk körlüğünü giren lens ve gözlük kullanılamaz." ve "İshihara testinden geçemeyenler tren makinisti olarak çalışamazlar." düzenlemesinde üst hukuk normuna, Kanunun bu konudaki temel kurallarına ve hizmet gereklerine aykırılık görülmemiştir.
 
@@ -58,6 +64,8 @@ Uluslararası Sözleşmelerde ve Konsey Direktifinde öngörülen kriterler dikk
 
 ## Danıştay 10. D. 2019/11025 E., 2023/6821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037339700)
+
 Yönetmeliğin 5. maddesinde; tren makinist ehliyeti almak için başvuru sahipleri tarafından sağlanması gereken şartlar ve belgeler sayma suretiyle belirtilmiş, ehliyet için başvuru tarihinden en geç altmış gün önce hastanelerden alınmış Ek-1’de belirtilen sağlık şartlarını taşıdığını belgeleyen sağlık kurul raporu aranacağı kuralı, Yönetmeliğin ek-1 kısmında "Göz" başlığı altında yer alan kırılma kusuru değerlendirilmesi; "İshihara testini geçmeleri gerekir.", "İshihara testi sırasında renk körlüğünü giren lens ve gözlük kullanılamaz." kuralına bağlanmıştır.
 
 …
@@ -65,6 +73,8 @@ Yönetmeliğin 5. maddesinde; tren makinist ehliyeti almak için başvuru sahipl
 2\. 31/12/2016 tarih ve 29935 sayılı Resmi Gazete'de yayımlanan Tren Makinist Yönetmeliği'nin, 18/05/2019 tarih ve 30778 sayılı Resmi Gazete'de yayımlanan Yönetmelikle değişik Ek-1 sayılı ekinin "Göz" başlığı altındaki "Kırılma kusuru değerlendirilmesi" alt başlıklı kısmında yer alan "İshihara testini geçmeleri gerekir.", "İshihara testi sırasında renk körlüğünü gideren lens veya gözlük kullanılamaz." ve "İshihara testinden geçemeyenler tren makinisti olarak çalışamazlar." ibareleri ile Ulaştırma ve Altyapı Bakanlığı’nın bila tarih ve ... sayılı işlemi ve TCDD Taşımacılık A.Ş. Genel Müdürlüğünün ... tarih ve ... sayılı işlemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2019/8934 E., 2023/6759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047081200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak İstanbul Üniversitesi Adli Tıp Enstitüsünce düzenlenen rapor doğrultusunda, yapılan tıbbi müdahalelerde ve hizmetin işleyişinde idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -77,6 +87,8 @@ Bu nedenle, Sağlık Bakanlığı Ana Çocuk Sağlığı ve Aile Planlaması Gen
 … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/2280 E., 2023/6708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047083200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Danıştay Onuncu Dairesinin 23/10/2019 tarih ve E:2019/6107, K:2019/7074 sayılı bozma kararına uyularak, Adli Tıp Kurumu 7.
 
@@ -93,6 +105,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2021/1180 E., 2023/6672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060049400)
+
 DAVANIN KONUSU :
 Davacı tarafından, 23/09/2010 tarih ve 27708 sayılı Resmi Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesinin, 15. maddesinin, 8. maddesinin, 14. maddesiyle düzenlenen Ek-7'nin "Hizmet satın alımıyla, dışarıdan gördürülen ve hastane bünyesinde kurulanlar da ayrıca belirtilecek" ibaresinin, 10. maddesinin (a) bendinde yer alan "kadro dışı geçici çalışan" ibaresinin, 10. maddesinin (i) bendinde yer alan "kadro dışı geçici çalışma" ibaresinin, 10. maddesinin (g) bendinde yer alan "Konsültan hizmetine sürekli ihtiyaç duyulan uzmanlık dallarında bu fıkranın (e) bendinin (1) numaralı alt bendi kapsamında hekim çalıştırılabilir" ifadesinin, 10. maddesinin (e) bendinin 1 numaralı alt bendinin, 10. maddesinin (g) bendinde yer alan "Konsültan hizmet bedeli hastane tarafından hizmet sunan kuruma ödenir." ifadesinin, 10. maddesinin (ı) bendinde yer alan "Bu durumda hastalar, hastanedeki tedavi masraflarının kendileri tarafından karşılanacağı hususunda bilgilendirilir." cümlesinin, 10. maddesinin (j) bendinin, 11. maddesinin "III-Uzman Tabip" başlıklı bölümünün tamamının, 13. maddesinin hukuka aykırı olmaları nedeniyle; 6. maddesinin, 10.
 maddesinin (e) bendinin (1) numaralı alt bendinin ve (f), (g), (ı) bentlerinin eksik düzenleme nedeniyle iptali ile 1219 sayılı Kanun'un 12. maddesinin üçüncü fıkrasında yer alan "Mesleğini serbest olarak icra edenler, hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, (b) bendi kapsamında sayılan sağlık kuruluşlarında da hastalarının teşhis ve tedavisini yapabilir." hükmünün iptali için Anayasa'nın 152. maddesi uyarınca Anayasa Mahkemesine başvurulması istenilmektedir.
@@ -105,11 +119,15 @@ DAVACININ İDDİALARI : Davacı tarafından, dava konusu Yönetmeliğin 8. madde
 
 ## Danıştay 8. D. 2019/82 E., 2023/6539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047902700)
+
 Anılan Yönetmeliğin "Aile sağlığı merkezinin fiziki şartları" başlıklı 23. maddesinin 1. fıkrasında ise, "Aile sağlığı merkezlerinde aşağıda belirtilen asgari fiziki şartlar aranır. a) Binanın kolay ulaşılabilir, güvenli, uygun havalandırma, ısıtma ve aydınlatma imkânlarına sahip, toplam alanının tek aile hekimi için 60 metrekare olması gerekir. Birden fazla hekimin birlikte çalışması durumunda her aile hekimi için 20 metrekare ilave edilir. Bir aile sağlığı merkezinde 2-6 aile hekimliği birimi olmasına azami dikkat gösterilir. b) Bekleme ve danışma bölümü bulunur. Bir hekim için bekleme alanında en az 5, daha sonraki her hekim için ilaveten en az 3’er adet olmak üzere yeterli sayıda bekleme koltuğu bulundurulur. Bekleme koltuğunun kolay temizlenebilir ve ergonomik yapıda olması; ahşap, PVC veya metal malzemelerden yapılmışsa oturulan ve yaslanılan alanların bir döşeme malzemesi ile kaplanmış olması gerekir. Bekleme alanında Kurumca gönderilen güncel afiş ve broşürler düzenlenmiş panoda asılı olarak bulundurulur, panoda asılamayacak olanlar çerçeveli olarak bulundurulur.
 Hasta ve hasta yakınlarının dilek ve önerilerini kolaylıkla ulaştırılabilmesini sağlayacak dilek ve öneri kutuları (Ek ibare:RG-11/3/2015-29292) ile hijyeni sağlamaya yönelik el antiseptiği bulundurulur. c) Muayene odasının, her aile hekimi için en az 10 metrekare olması gerekir. Muayene odasında lavabo bulunur. ç) Tıbbi müdahale odası, hastaya tıbbi girişimlerin yapılabileceği büyüklükte, lavabosu bulunan bir odadır. Bu odada aşı, enjeksiyon, küçük cerrahi müdahalelerin yapılmasına uygun muayene ve müdahale masası, muayene ve acil müdahale malzemeleri, jinekolojik muayene masası ile dezenfeksiyon ve sterilizasyon cihazlarının bulunması gereklidir. d) Laboratuvar hizmetlerinin aile hekimince merkezde verilmesi planlanıyorsa bu hizmetler için uygun bir oda bulunur. e) Aile sağlığı merkezi içerisinde kullanıma hazır, bütün aile hekimliği birimlerince de kullanılabilecek mahremiyet kurallarının uygulandığı, bebek bakım ve emzirme alanı veya odası bulunur. f) Hastaların kullanabileceği tercihen kadın-erkek için ayrı olmak üzere birbirinden ayrılmış, müstakil tuvalet ve lavaboların olması gerekir.
 Her lavaboda sıvı sabun, kâğıt havlu ve poşetli çöp sepeti, her tuvalette tuvalet kâğıdı ve poşetli çöp sepeti bulundurulur. Tuvaletlerde acil çağrı butonu bulundurulur. g) Tercihen binanın giriş katında kurulurlar. Engelli ve yaşlı vatandaşların giriş ve çıkışlarını mümkün kılan, kolaylaştırıcı tedbirler alınır. ğ) Tıbbi hizmet alanları ile bekleme alanlarında iç ortam sıcaklığı 18-27 0C arasında tutulur, muayene odasının iç ortam sıcaklığı için alt sınırın 20 0C olması gerekir. Isıtma soba hariç diğer araçlarla sağlanır. h) Aile sağlığı merkezinin iç alanlarının boya ve bakımı tam olmalıdır. Dış cephe boyası ve tamiratı ile ilgili gerekli talepler belirlenerek ilgili yerlere gönderilmelidir. ı) Aile sağlığı merkezinin sağlık hizmeti sunulan alanlarına ait zemin kaplamasının kolay temizlenebilir nitelikte olması gerekir." hükmüne yer verilmiştir.
 
 ## Danıştay 10. D. 2019/8188 E., 2023/6517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053503400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -139,6 +157,8 @@ Davanın reddine ilişkin ...İdare Mahkemesi kararına karşı davacılar taraf
 
 ## Danıştay 10. D. 2020/2747 E., 2023/6458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044052300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -151,6 +171,8 @@ Mahkemece davalı idare tarafından davacıya enjeksiyonun sonuçları ve olası
 2\. ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/8345 E., 2023/6457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042805500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumu 2.
 
@@ -168,6 +190,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2022/2818 E., 2023/6450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045298300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Anayasa Mahkemesi kararı üzerine yapılan yeniden yargılama kapsamında Adli Tıp Kurumu 7.
 İhtisas Kurulunca düzenlenen rapor doğrultusunda, davacıya 25/02/2010 tarihinde uygulanan enjeksiyon işlemi öncesinde 16/02/2009, 02/09/2009 ve 09/09/2009 tarihlerinde hastaneye başvurması üzerine konulan tanı ve uygulanan tedavi yöntemleri ile 25/02/2010 tarihinde yapılan intravitreal enjeksiyonun endikasyonunun ve uygulama şeklinin tıbben doğru olduğu, enjeksiyon sonrası gelişen endoftalminin komplikasyon niteliğinde olduğu; davacıya 16/02/2009, 02/09/2009 ve 09/09/2009 tarihlerinde uygulanan lazer ve anjiyo işlemlerinden önce olası risklerin anlatılıp davacıdan yazılı muvafakatin alınmadığı, 25/02/2010 tarihli göz içi ilaç uygulamasında ise aydınlatılmış onam belgesinin alındığı, 25/02/2010 tarihinden önce davacının vücut bütünlüğüne yönelik yapılan lazer tedavisi ve anjiyo işlemlerinde müdahalenin mahiyeti gereğince tıbbi müdahale öncesinde uygulanacak tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskleri konusunda aydınlatılarak tıbbi müdahalede bulunulması gerekirken aksi yönde davranıldığı görüldüğünden uygulanan tıbbi işlemlerin
 hukuka aykırı yürütüldüğü, dolayısıyla davalı idarece yürütülen sağlık hizmetinde bu yönüyle hizmet kusurunun bulunduğu; davacıda oluşan zararın (sol gözünün görme yetisinin kaybı) 25/02/2010 tarihinde tıp kurallarına uygun olarak yürütülen tıbbi müdahaleden bir kaç gün sonra gelişen komplikasyon olduğu, dolayısıyla 16/02/2009, 02/09/2009 ve 09/09/2019 tarihlerinde yapılan müdahaleler sonucunda oluşan bir zarar olmadığı, her ne kadar 2009 yılında gerçekleştirilen tıbbi işlemlerde aydınlatılmış onam alınmaması yürütülen sağlık hizmetini kusurlandırmışsa da tespit edilen hukuka aykırılık ile davacıda oluşan zarar arasında illiyet bağı bulunmadığından maddi tazminat talebinin reddi gerektiği, 2009 yılında yapılan müdahalelerin olası sonuçlarının ve komplikasyonlarının anlatıldığı ve rızasının alındığına dair yazılı ve imzalı aydınlatılmış onam formunun bulunmadığı görülmekle bu durumun yürütülen sağlık hizmetinin gereği gibi işletilmediği konusunda davacıda şüphe, endişe ve üzüntüye yol açtığı gerekçesiyle maddi tazminat isteminin reddine, manevi tazminat isteminin kabulüne karar verilmiştir.
@@ -178,6 +202,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu ... İdare Mah
 
 ## Danıştay 10. D. 2020/6419 E., 2023/6429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044053500)
+
 Mahkemece, anılan rapor doğrultusunda yukarıda özetlenen gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -186,7 +212,7 @@ Mahkemece, anılan rapor doğrultusunda yukarıda özetlenen gerekçeyle davanı
 "kişinin sırtında ve kalçasında ciltte renk değişikliği bulunduğu, bu alanlardan genel cerrahi uzmanı tarafından biyopsi alınarak inceleme yapılmak üzere patoloji bölümüne gönderildiği, davalı Dr. tarafından sırt bölgesindeki alana intradermal nevüs, glüteal bölgedeki alana malign melanom tanısı konduğu, aynı preparatların İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi Patoloji Anabilim Dalınca incelenmesinde sırt bölgesindeki renk değişikliğine intradermal nevüs, gluteal bölgedeki renk değişikliğine ise spitz nevüs tanısı konduğu, kişinin emin olmak için Bezm-i Alem Valide Sultan Vakıf Gureba Eğitim ve Araştırma Hastanesi Patoloji Laboratuarına gittiği ve burada da Cerrahpaşa Tıp Fakültesi tanısını teyit ettirdiği, geçen bu süre içerinde kişinin malign melanom tedavisine yönelik herhangi bir tedavi almadığı, Cerrahpaşa Tıp Fakültesi Patoloji Anabilim Dalı raporunda klinik ve laboratuvar bölümdeki yazıda kişinin Haseki Eğitim ve Araştırma Hastanesindeki hekimlerince gönderildiğinin anlaşıldığı, malign melanom ve spitz nevüsün ayırıcı tanısının güç olduğunun, klinik immünohistokimya ve moleküler yöntemler gibi ek bilgilerin gerektiğinin, bunların yokluğunda teşhis zorlukları
 olabileceğinin tıbben bilindiği, kişinin kesin tanı konulabilmesi ve ayrıntılı inceleme yapılabilmesi için preparatlar ile birlikte bir üst merkeze yönlendirilmesinin uygun olduğu, patolojik inceleme sonucu ilk teşhis sonrası bu teşhisi teyid etmek için gerekli özenin gösterildiği, davalı hekim tarafından konulan tanının dışlanmasına kadar geçen süre içerisinde kişinin sağlığını olumsuz yönde etkileyecek herhangi bir tedavi uygulanmadığı, dolayısıyla kişide zarar oluşturmadığı da göz önüne alındığında Dr.... ve Dr....’nın aynı hal ve şartlarda göstermeleri gereken özeni gösterdikleri, dolayısıyla davalı idareye atfı kabil kusur tespit edilmediği" yönünde görüş bildirilmiş olup, davacıların uğradıklarını ileri sürdüğü maddi zararının oluşmasında davalı idarenin hizmet kusurunun bulunduğu açıkça ortaya konulamadığından, uyuşmazlıkta maddi tazminata hükmedilmesi koşulları oluşmamıştır.
 
-Bununla birlikte, davanın her aşamasında davacılar tarafından ileri sürülen iddialar ve tedavi süreci bir bütün olarak değerlendirildiğinde, davacılardan ...'in cilt rahatsızlığı hakkında Haseki Eğitim ve Araştırma Hastanesi'nce sol gluteal bölgedeki alanda "Malign melanom" tanısı konulmasına rağmen sonrasında gerek İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi'nin 02/07/2009 tarih ve \[TCKN] protokol numaralı patoloji raporunda gerekse Bezm-i Alem Valide Sultan Vakıf Gureba Eğitim ve Araştırma Hastanesi'nin 17/09/2009 tarih ve 12595 protokol numaralı patoloji raporunda "sol gluteal bölgedeki alanda Spitz nevüs" tanısına yer verilmesi nedeniyle ilk teşhis ile doğru tanının konulduğu süreçte kanser olduğu yönünde şüphe, endişe ve üzüntü duyduğu bu suretle manevi zarara yol açtığı sonucuna ulaşılmıştır. Bu durumda, manevi zararın karşılanmasına yönelik makul bir tutarın ödenmesine karar verilmesi gerekmekte iken, manevi tazminat isteminin reddedilmesinde hukuki isabet görülmemiştir.
+Bununla birlikte, davanın her aşamasında davacılar tarafından ileri sürülen iddialar ve tedavi süreci bir bütün olarak değerlendirildiğinde, davacılardan ...'in cilt rahatsızlığı hakkında Haseki Eğitim ve Araştırma Hastanesi'nce sol gluteal bölgedeki alanda "Malign melanom" tanısı konulmasına rağmen sonrasında gerek İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi'nin 02/07/2009 tarih ve \[TCKN] protokol numaralı patoloji raporunda gerekse Bezm-i Alem Valide Sultan Vakıf Gureba Eğitim ve Araştırma Hastanesi'nin 17/09/2009 tarih ve ... protokol numaralı patoloji raporunda "sol gluteal bölgedeki alanda Spitz nevüs" tanısına yer verilmesi nedeniyle ilk teşhis ile doğru tanının konulduğu süreçte kanser olduğu yönünde şüphe, endişe ve üzüntü duyduğu bu suretle manevi zarara yol açtığı sonucuna ulaşılmıştır. Bu durumda, manevi zararın karşılanmasına yönelik makul bir tutarın ödenmesine karar verilmesi gerekmekte iken, manevi tazminat isteminin reddedilmesinde hukuki isabet görülmemiştir.
 
 …
 

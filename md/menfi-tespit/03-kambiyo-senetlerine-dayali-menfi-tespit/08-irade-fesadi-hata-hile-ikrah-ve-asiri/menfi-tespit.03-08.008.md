@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/9033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451107000)
+
 Davalılar ... ve ... vekili, davacının kendi isteğiyle hisseleri devraldığını, hisselerin bedelinin 23.000 TL olup, davacının verdiği bonoların hisse bedelinin karşılığı olduğunu, davalı ... ile davalı ... arasındaki protokolün ise davacının ediminin teminatı olarak yapıldığını, müvekkillerinin davacıyı yanıltacak beyan ve davranışta bulunmadıklarını savunarak, davanın reddini istemiştir.
 
 Diğer davalı ... davaya cevap vermemiştir.Mahkemece, iddia, savunma, toplanan deliller, bilirkişi raporu ve tüm dosya kapsamına göre, şirketin yüzde elli hissesi için ödenmesi kararlaştırılan meblağın şirketin tamamının gerçek değerinin çok üzerinde olması karşısında, dürüstlük kuralı gereğince söz konusu hisse devır sözleşmesinin geçerli sayılmayacağı ve davacının hataya düşürülmüş olduğunun kabulünün gerektiği, dava konusu bonoların ise hisse bedeli karşılığında verildiği, taraflar arasında bonoların düzenlenmesini gerektirecek başkaca hukuki bir ilişki bulunmadığı gerekçesiyle,davalılar ... ve ... hakkında açılan hisse devrinin iptali davasının kabulüyle 15.12.2004 tarihli hisse devrinin iptaline, davacının dava konusu bonalar nedeniyle davalı ...'a borçlu bulunmadığının tespitine, davalı ... hakkında açılan hisse devri iptali davası ile davalılar ... ve ... hakkında açılan menfi tespit davasının husumet yönünden reddine karar verilmiştir.
@@ -29,6 +31,8 @@ Diğer davalı ... davaya cevap vermemiştir.Mahkemece, iddia, savunma, toplanan
 Kararı, davalılar ... ve ... vekili temyiz etmiştir.Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar ... ve ... vekilinin tüm temyiz itirazları yerinde değildir.SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar ... ve ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2013/6330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258344000)
 
 Davacı vekili dava dilekçesinde; davalı kurumun müvekkilinden fazla ödeme yapıldığı iddiası ile ....234,76 TL iade etmesini istediğini; bunun üzerine İdare Mahkemesinde açtıkları davada taleplerinin kabul edilerek işlemin iptal edildiğini ancak davalının itirazı üzerine kararın ..... bozulduğunu, müvekkilin Bölge İdare Mahkemesi kararında belirtilen vekalet ücreti ve yargılama giderlerini davalıya ödediğini ancak davalının Bölge İdare Mahkemesinin kararını dayanak göstererek müvekkili aleyhine icra takibi başlattığını belirterek; müvekkilin borçlu olmadığının tespiti ile icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -45,6 +49,8 @@ Dosya içeriğindeki bilgi ve belgelerden; döner sermaye katkı payı ödemeler
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2013/3436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532635900)
 
 Davacılar, ... ile davalı arasında eşya piyangosu çekilişinin organizasyonu için protokol düzenlendiğini, 2008 yılı ... ayı süresinde davalı adına finansman sağlamak amacı ile yapılacak eşya çekilişlerine davacı ...'ın organize edeceğini, ...'ın davalıya 170.000,00 TL teminat vereceğini ,protokole göre çekilişin ... tarafından yapılamaması veya yarıda bırakılması halinde çek bedellerinin ... tarafından ödeneceğini, eşya çekilişinin düzenlenmemesi durumunda, ...'dan alınan çeklerin ve alınan peşinatın iade edileceğini, kendisine düşen yükümlülüğü yerine getirdiğini, ancak davalının çekiliş için herhangi bir izin almadığını, bu durumda nakit alınan para ile çeklerin karşılıksız kaldığını ve müvekkiline iadesinin gerektiğini iler sürerek teminat olarak verilen çeklerin iptaline ve bu çeklerden dolayı müvekkillerinin borçlu olmadıklarının tespitine karar verilmesini talep etmiş, ıslah ile bu çekler yönünden yapılan takibin iptaline karar verilmesini istemiştir.
 
@@ -64,6 +70,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenle temyiz olunan hükmün BOZULMASIN
 
 ## Yargıtay 7. HD 2013/1856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115466900)
+
 İ.İ.K. 72. maddesi uyarınca, icra takibine itiraz etmemiş veya itirazın kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek zorunda kalan şahıs, istirdat isteminde bulunabilir. Yine B.K. 62. maddesi uyarınca, borçlu olmadığı şeyi ihtiyariyle veren kimse hataen kendisini borçlu zannederek verdiğini ispat etmedikçe onu istirdat edemez. Bu kapsamda istirdat talebinde bulunulabilmesi için, söz konusu paranın icra tehditi altında ödemek zorunda kalınması ya da kendisini borçlu zannederek hataen ödediğinin ispat edilmesi gerekir.
 
 …
@@ -71,6 +79,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenle temyiz olunan hükmün BOZULMASIN
 SONUÇ: yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/245979800)
 
 Davacı vekili dilekçesi ile; müvekkili şirketin, davalı belediye sınırları içinde bulunan gayrimenkul sahipleri ile düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi imzaladığını; bu sözleşme gereğince, gayrimenkul maliklerinin Belediyeye olan emlak vergisi borcuna karşılık ....000 TL'lik çeki belediyeye teslim ettiğini; ancak, arsa sahipleri tarafından haksız olarak satış vaadi ve kat karşılığı inşaat sözleşmesi tek taraflı olarak fesih edildiğinden; davalı belediyeden çekin iadesinin talep edildiğini, belediyenin çeki iade etmediğini; böylece, sebepsiz zenginleştiğini ileri sürerek, müvekkilinin, ....05.2010 keşide tarihli ....000 TL çek nedeniyle borçlu olmadığının tespitine ve çekin iadesine karar verilmesini talep ve dava etmiştir.
 
@@ -88,6 +98,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 12. HD 2012/35025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620270200)
+
 …
 
 emrinin 29.03.2010 tarihinde borçlu şirkete tebliğ edildiği, borçlunun 13.05.2010 tarihinde ... 8. Ticaret Mahkemesi'nde açtığı davada borçlu şirketin kaşesi ile yetkilisinin imzasını içeren antetli kağıdın hile ile ele geçirilerek, üzerinin bilgisayar aracılığı ile bonoya dönüştürülmesi yolu ile sahtecilik yapıldığı iddiası ile İİK'nun 72. maddesine göre borçlu olmadığının tespitine karar verilmesini talep ettiği bu dava dolayısı ile borçlunun takibin durdurulması isteminin icra müdürlüğünce 13.05.2011 tarihinde reddedildiği, bunun üzerine borçlu vekiline icra müdürünün red kararının iptali istemi ile icra mahkemesine şikayet dilekçesi verildiği anlaşılmaktadır. ... 8. Ticaret Mahkemesi'nde açılan menfi tespit davasının incelenmesinde, anılan mahkemece yaptırılan bilirkişi incelemesi sonucu verilen 16.05.2012 tarihli Adli Tıp Kurumu raporunda senet üzerindeki yazıların sonradan doldurulup doldurulmadığı konusunda bir tespite gidilemediği, borçlunun HMK'nun 209. maddesi uyarınca takibin durdurulması yönündeki ihtiyati tedbir isteminin mahkemece 09.12.2011 tarihinde reddedildiği davanın henüz sonuçlanmamış olduğu görülmektedir.
@@ -97,6 +109,8 @@ emrinin 29.03.2010 tarihinde borçlu şirkete tebliğ edildiği, borçlunun 13.0
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 4. HD 2012/15833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006314700)
 
 Davacı dava dilekçesinde, dava dışı takip borçlusu ... ... (... Medikal Dış Ticaret ve Sanayi Limited Şirketi) aleyhine icra takibi başlattığını, takip devam ederken takip borçlusunun menfi tespit davası açarak İİK 72/3 maddesi uyarınca tedbir isteminde bulunduğunu, mahkemece “banka teminat mektubu” karşılığında icra takibinin durdurularak “paranın alacaklıya ödenmemesi” konusunda tedbir kararı verildiğini ancak menfi tespit davasının takip borçlusu aleyhine reddedilerek kesinleştiğini, menfi tespit davasındaki “banka teminat mektubunun” icra dosyasına gönderildiğini ve icra müdürü tarafından da usulsüz olarak takip borçlusuna iade edildiğini belirterek teminat mektubunun usulsüz olarak takip borçlusuna iade edilmesi nedeniyle teminat mektubunu paraya çevirerek alacağını tahsil edebilme imkanından yoksun bırakılması nedeniyle uğradığı zararın ödetilmesini istemiştir.
 
@@ -112,6 +126,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle davalı yararın
 
 ## Yargıtay 19. HD 2012/15211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805878600)
+
 Davacı vekili, müvekkilinin 29.10.2008 tarihinde gece vakti kimliği tespit edilemeyen 3 kişinin Deniz Feneri Derneği'nden geldiklerini söyleyerek eski bir cep telefonu verip bu telefon karşılığında hile ile müvekkilinin boş bir belgeye imzasını attırdıklarını, Bandırma Cumhuriyet Başsavcılığı’nın 2008/5061 soruşturma nolu dosyasında yürütülen soruşturma sonunda takipsizlik kararı verildiğini, müvekkilinin attığı imzanın sonucundan icra takibiyle haberdar olduğunu, takip konusu senedin hile ile alınarak 85.000,00 TL bedelle doldurulduğunu, davalı ile müvekkili arasında herhangi bir ticari ilişkinin söz konusu olmadığını ileri sürerek takip konusu senet nedeniyle müvekkilinin borçlu olmadığının tespitine, takibin iptaline, %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, senedin davacıya verilen para karşılığında nakden alındığını, kıymetli evrakın hile ile alındığı durumlarda çekişmesiz yargı yoluna başvurulabileceği halde davacının bu tür bir dava açmayarak icra takibinden sonra bu davayı açmasının düşündürücü olduğunu, senedin isim, tarih ve imza kısımlarını özenle dolduran davacının boş kağıda imza ve hile iddiasına dayanmasının kötü niyetli olduğunu, olayda boş kağıdın hile ile ele geçirilip borç senedi hale getirilmesinin söz konusu olmadığını, senede bağlı iddiaların aynı nitelikte yazılı bir belge ile kanıtlanmasının gerektiğini, tanık dinlenmesine muvafakatları olmadığını, davanın reddi gerektiğini savunarak % 40 icra inkar tazminatına mahkum edilmesini talep etmiştir.
@@ -124,6 +140,8 @@ Dava, İİK'nın 72. maddesi uyarınca icra takibine konu senedin hile ile boş 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/7991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792455400)
 
 Davacı vekili, müvekkilinin trafik sigortacısı olduğu araçta gerçekleşen kazada, eşinin vefat etmesi sebebiyle davalıya 06.09.2007 tarihinde 32.207,39 TL ödeme yapıldığını, ancak davalının aracın kusurlu sürücüsü olması sebebiyle aslında tazminatı hak etmemesine rağmen sehven ödeme yapıldığını, bu paranın geri alınması için Söke İcra Müdürlüğünün 2009/4939 Esas sayılı dosyasıyla davalı aleyhine takip başlattıklarını ancak davalının takibe haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir.
 

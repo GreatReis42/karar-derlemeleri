@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016764700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; " ..Davalı sözleşmenin feshini 5.3. maddesine dayandırmış ise de davacı hakkında icra takibi yapılması, 2011 Temmuz ve Ağustos aylarının maaş ve SGK primlerini maddi sıkıntısı nedeniyle ödenemeyeceğinin bildirilmesi sözleşmenin 5.3 maddesinde düzenlenen davacının iflas etmesi veya konkordato ilan etmesi veya benzeri duruma düşmesi olarak nitelendirilmez, davacı aleyhine Kocaeli ...
 
 …
@@ -44,11 +46,13 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin isti
 
 ## İstanbul BAM 44. HD 2024/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003624800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesi 15/11/2022 tarihli yeni kararı ile;" tüm dosya ilamı birlikte değerlendirildiğinde; mahkememizce kaldırma kararındaki usulü eksiklikler tamamlanmak suretiyle ispat yükü kendisinde olan davacının diğer davalılar yönünden haklılığını ispat edemediği ve davalı ... yönünden ise davalının yazılı beyanları ile; iş küçültme maksadıyla uyuşmazlığa konu çekin alındığı anlaşılmakla; davanın kısmen kabul/kısmen reddi ile; davacıların davalı ... yönünden davasının kabulü ile ...
 
 …
 
-Davacılar tarafından açılan menfi tespit davasının müvekkili Hakan Uman yönünden davanın reddine karar verildiği, fakat gerekçesiz bir şekilde icra inkar tazminatı isteminin reddine karar verilmesinin usulsüz olduğunu, açılan bu menfi tespit davası dosyasından istenilen ihtiyati tedbir sonucu takibin durdurulmasına ve dosyaya 27.06.2016 tarihinde yatırılan paranın müvekkiline verilmemesine karar verildiğini ve tedbir sebebiyle müvekkilinin alacağına bu güne kadar kavuşamadığını ve zarar gördüğünü, müvekkili hakkında açılan davanın haklı olarak reddedilmesi ve müvekkilinin davayı kazanmasına karşın davacı borçluların likit somut bir alacak takibine karşı alınan haksız tedbiri sonucunda bu enflasyonist ortamda uğradığı zararın bir nebzede olsa telafisini sağlayacağından mahkemece verilen kararın kaldırılmasını, icra inkar taleplerinin reddi durumunda yeniden değerlendirme yapılarak karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davanın konusu, İİKK 72.mad.göre açılan menfi tespit davasıdır.
+Davacılar tarafından açılan menfi tespit davasının müvekkili ... yönünden davanın reddine karar verildiği, fakat gerekçesiz bir şekilde icra inkar tazminatı isteminin reddine karar verilmesinin usulsüz olduğunu, açılan bu menfi tespit davası dosyasından istenilen ihtiyati tedbir sonucu takibin durdurulmasına ve dosyaya 27.06.2016 tarihinde yatırılan paranın müvekkiline verilmemesine karar verildiğini ve tedbir sebebiyle müvekkilinin alacağına bu güne kadar kavuşamadığını ve zarar gördüğünü, müvekkili hakkında açılan davanın haklı olarak reddedilmesi ve müvekkilinin davayı kazanmasına karşın davacı borçluların likit somut bir alacak takibine karşı alınan haksız tedbiri sonucunda bu enflasyonist ortamda uğradığı zararın bir nebzede olsa telafisini sağlayacağından mahkemece verilen kararın kaldırılmasını, icra inkar taleplerinin reddi durumunda yeniden değerlendirme yapılarak karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davanın konusu, İİKK 72.mad.göre açılan menfi tespit davasıdır.
 Davacılar tarafından İstanbul ... İcra Müdürlüğü ... E.sayılı dosyasında takibe konu çekin tahsil cirosu ile bankaya verildiğini, daha sonra çeki takasa sunmadan geri aldığını ve davalı keşideciye iade ettiğini, çekin arkasında iptal kaşesi banka tarafından vurulduğundan çekin geçerli olmayacağı düşüncesi ile davacılar tarafından iptal şerhinin düşülmediğini, daha sonra çekin ciro silsilesi neticesinden tanımadıkları ...'ın eline geçtiğini, çek keşide tarihinin 10/10/2015 tarihi olmasına rağmen 10/03/2016 tarihi olarak değiştirildiğini belirterek menfi tespit davasının kabulünü talep ve dava etmişlerdir. Mahkemece davanın reddi üzerine verilen karanın istinaf edilmesi neticesinde Dairemizin 2020/909 E.
 
 …
@@ -56,6 +60,8 @@ Davacılar tarafından İstanbul ... İcra Müdürlüğü ... E.sayılı dosyas�
 İstanbul 7. Asliye Ticaret Mahkemesinin 15/11/2022 tarih, 2022/242 E., 2022/717 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010598400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...İstanbul 14. Asliye Ticaret Mahkemesinin 2016/562 E.
 
@@ -69,6 +75,8 @@ Hukuk Dairesinin 2014/20181 Esas, 2015/15104 Karar ve 18.11.2015 tarihli ilamı 
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 17. HD 2024/238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994235600)
 
 Dava; davaya konu çekte davacıya atfen atılan imzanın sahte olduğu iddiası ile davaya konu çekten ve takipten dolayı davacının davalıya borçlu olmadığının tespiti istemine dayalı menfi tespit davasıdır.
 
@@ -86,9 +94,13 @@ Her ne kadar, davalı alacaklı davaya konu icra takip işlemlerini vekil vasıt
 
 ## Adana BAM 15. HD 2024/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993646500)
+
 Dosya kapsamında yapılan inceleme sonucunda, menfi tespit davasında davacının borçlu olmadığının tespitini istediği fatura bedelinin ödenmesinin teminat karşılığı durdurulmasına karar verildiği, yapılan yargılama sonucunda haklılık durumunun ortaya çıkacağı bu aşama da telafisi imkansız zararın oluşmaması yönünden mahkemece verilen tedbir kararı ve alınan teminat miktarının yerinde olduğu uyuşmazlık konusu hakkında ihtiyati tedbir verilebilir kriterine uygun olmakla, somut olayda HMK'nın 389. maddesinde düzenlenen ihtiyati tedbir kararı verilmesi şartlarının mevcut olduğu anlaşılmıştır.
 
 ## İstanbul BAM 44. HD 2024/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990316000)
 
 …
 
@@ -104,10 +116,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 3. HD 2023/3935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977919300)
+
 Hukuk Dairesi'nin 04.07.208 tarih, 2017/1399 E., 2018/878 K. numaralı İlam sureti.) buna göre,kararın kaldırılmasına, muarazanın meni davası konusuz kaldığından, davacının dava tarihi itibariyle haklı olduğu ve dava ikame etmekte hukuki yararı bulunduğu nazara alınarak, davacı lehine vekalet ücretine hükmedilmesine, yargılama giderlerinin davalılara tahmiline,menfi tespit davasının kabulü ile davacının usul ve yasaya aykırı olarak ittihaz edilen tahakkuklara dayanan herhangi bir borcunun bulunmadığının tespitine karar verilmesini talep etmiştir. Katılma yoluyla davalı ... vekili istinaf dilekçesinde; ilk derece mahkemesince verilen kararda her ne kadar diğer davalı ... ve müvekkil şirket lehine tek vekalet ücretine hükmedilmiş ise de; AAÜT Md.
 3 gereği her iki şirket lehine ayrı ayrı vekalet ücretine hükmedilmesi gerektiğini, bununla birlikte; davacı yan işbu davayı muarazanın meni ve menfi tespit talepleri ile açtığını, davacının, muarazanın meni talebi yönünden her ne kadar konusuz kaldığına karar verilmiş ise de; mahkeme gerekçesinde bildirildiği üzere bu talebinin haksız olduğu sabit olduğunu, yine menfi tespit davasının da haksız olduğu belirlendiğini, bu duruma göre; davacının her iki talebinde de haksız olduğu gözetilerek ayrı ayrı vekalet ücretine hükmedilmesi gerektiğini beyanla kararının vekalet ücreti yönünden düzeltilmesine karar verilmesi talep etmiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava, eski abone borcu nedeniyle muarazanın giderilmesi ve abonelik sözleşmesi akdedilmesi ile, davacı hakkındaki kaçak tahakkuku nedeniyle menfi tespit talebine ilişkindir. Davacının bu işyerini 25/01/2017 tarihinde kiralayarak vergi kayıtlarına göre 26.01.2017 tarihinde faaliyete geçirdiği,ancak davacının bu yere eski abone borcundan dolayı abonelik sözleşmesinin yapılmadığı anlaşılmıştır.
 
 ## İstanbul BAM 3. HD 2023/3604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971919700)
 
 29.09.2021 tarihli sayın bilirkişi raporunda belirlenen kaçak tüketim miktarı hesaplamasının ilgili mevzuata uygun olmadığı değerlendirilmiştir.Ayrıca Ceza davalarında Kaçak tüketim bedellerinin hesaplanmasında kaçak kullanım tespiti durumunda dahi enerji tüketim bedelleri cezasız olarak hesaplanmakta olup, bu durumunda göz önünde bulundurulması gerekmektedir." şeklinde değerlendirme yapılmıştır.Bilirkişi kurulunca düzenlenen rapora göre , davalı tarafça yapılan tespit, tahakkuk ve faturalama işleminde hukuka aykırılık bulunmamaktadır.Bilirkişilerin taraflı olduğundan bahisle ileri sürülmüş bir "red" beyanı bulunmadığı gibi, bu yöndeki bir bilgi ve belgede bulunmamaktadır.Yukarıda özetlendiği gibi, asıl ve birleyen davanın tarafları aynı ise de, asıl dava menfi tespit, birleşen dava itirazın iptali talebine ilişkindir. Menfi tespit davası sonunda verilecek tespit hükmü itiraz üzerne duran takibin devamını sağlamayacağından takip alacaklısının itirazın iptali dava açmasında hukuki yarar,hatta zorunluluk bulunmaktadır.Ayrıca daha önce açılan menfi tespit davası, birleşen itirazın iptali davası yönünden derdestlik durumu de oluşturmayacaktır.
 Buna göre bilirkişi kurulunun raporu hükme esas alınmak suretiyle ;menfi tespite ilişkin asıl davanın tümden reddine, birleşen davada itirazın iptaline karar verilmesi yerinde ise de, takip ve dava konusu alacak "haksız fiil" niteliği arz eden kaçak elektrik tüketiminden kaynaklanmakta olup "likit alacak" değildir. Hal böyle iken birleşen davada icra inkar tazminatına hükmedilmesi isabetsiz olduğundan hükmün bu yönüyle düzeltilmesi gerekmiştir.Açıklanan nedenlerle,1-Asıl davada davacı/birleşen davada davalı ... ;A.) Asıl davaya ilişkin istinaf başvurusunun HMK 353/1-b-1 md gereğince reddine,B.) Birleşen davaya ilişkin istinaf başvurusunun kabulüne, tespit edilen eksiklik yargılama gerektirmediğinden HMK 353/1-b-2 md gereğince, esasa ilişkin olarak yeniden aşağıdaki şekilde karar vermek gerekmiştir.
@@ -116,10 +132,14 @@ K A R A R: Yukarıda açıklanan nedenlerle;Asıl davada davacı-birleşen davad
 
 ## İstanbul BAM 3. HD 2023/3036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943466800)
+
 İlk Derece Mahkemesi tarafından 07/08/2023 tarihli kararla, davacının tedbir kararının değişen şartlar nedeniyle gözden geçirilerek cebri icra takip yasağını da kapsar şekilde takdir edilmesini ve bu hususta ihtiyati tedbir kararı verilmesi talebi; "..Eldeki dava menfi tespit davası olup, menfi tespit davalarında uygulanacak tedbir İİK'nun 72. maddesinde sayılmıştır. Davalı tarafından dava konusu faturalara dayalı olarak 01/08/2023 tarihinde İstanbul ... İcra Müdürlüğü'nün ... sayılı takip dosyası ile davacı aleyhine ilamsız icra takibine başlandığı, borçlular tarafından 04/08/2023 tarihinde yapılan itiraz üzerine takibin durduğu anlaşılmıştır. Dolayısıyla icra takibi durduğundan, davacının icra takibinin durdurulması yönündeki ihtiyati tedbir talebi yönünden hukuki yararı bulunmamaktadır. İhtiyati tedbir talep eden davacının talebi "cebri icra yasağı " verilmesi istemine ilişkin olup İİK'nun 72. maddesinde bu yönde bir tedbir şekli düzenlenmediğinden ihtiyati tedbir talebinin reddine dair aşağıdaki şekilde karar verilmiştir. " gerekçesiyle davacı yanın ihtiyati tedbir isteminin reddine karar verilmiştir. 3-Bilahare davacı vekili; ... A.Ş talebi üzerine İstanbul 18.
 Asliye Ticaret Mahkemesinin 2023/269 D. İş sayılı 2023/272 Karar Numaralı 02/08/2023 tarihli İhtiyati haciz kararı verildiğini, kaçak elektrik iddiası ile haksız kazanç oluşturma maksatlı yaptığı bu eylemin yargılamayı gerektirecek, her türlü şüpheden uzak, alanında uzman teknik ekiplerce yapılacak bilirkişi incelemesi sonucu verilecek bir karar olduğunu, verilen kararın denetime açık, hukuken geçerli olması alacağın ispatının tek karinesi olduğunu aksi taktirde haksız ve mesnetsiz düzenlenen her fatura, bir alacak konusunu oluşturduğu şekli ile verilen ihtiyati haciz kararı ile sınırsız sınırsız mağduriyetlere sebep olacağını ileri sürerek ihtiyati haciz kararına itiraz etmiştir.
 
 ## İstanbul BAM 3. HD 2023/3020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955944900)
 
 Mahkemece dinlenen tanık anlatımları, elektrik şirketince sunulan olay gününe ilişkin video kaydı ve mahallinde yapılan keşif ile mahkeme gözlemi, fotoğraflar, bilirkişi raporundaki kıyaslanan tüketim miktarları dikkate alınarak , tespit tarihinden sonra dış duvarın yıkılarak dışarıdan girilmeye imkan verildiği, kontaktörün içinde bulunduğu bu alanın dışından, mahalleye dağılan yer altı kablosuna saplama suretiyle kaçak hat çekilerek kapalı alanda kontaktöre bağlandığı ve buradan da tüketim noktasına iletildiği, davacı dışında bunu yapabilecek imkana sahip birinin olmadığı, dolayısıyla bu saplama ve kullanımın davacı tarafça yapıldığı konusundaki mahkemenin kabul ve takdirinin dosyadaki delillere uygun olduğu, davacı-davalı şirketçe kaçak elektrik kullanımının sabit olduğu anlaşılmakla, bu yönlere ilişkin istinaf sebepleri yerinde görülmemiştir. Diğer istinaf sebeplerinin incelenmesiyle; Yargıtay'ın kararlılık kazanmış içtihatlarında da belirtildiği üzere gecikme zammı faiz niteliğindedir. Takip konusu alacak kaçak elektrik tüketim bedelinden eş söyleyişle haksız fiilden kaynaklanmaktadır.
 Tarafların tacir olduğu gözetilerek ,tacirler arası haksız fiil sözkonusu olmakla,alacak miktarına yasal faiz değil ,avans faizi işletilmesi gerektiğinden ,bu yöne ilişkin istinaf sebebi yerinde görülmemiştir. KDV' ye yönelik istinaf sebeplerinin incelenmesiyle ; Yargıtay 3. HD'nin benzer davalarla ilgili olarak verdiği 2021/9141 esas ve 2022/1231karar sayılı ve 05/06/2017 tarihli ve 2016/14376 Esas ve 2017/9066 Karar sayılı kararında " işlemiş faiz ile takip tarihi sonrasında işleyecek faize KDV uygulanacak şekilde hüküm tesisi gerekirken dosya içeriği ve 3065 sayılı Katma Değer Vergisi Kanunu 20. madde hükmü ve kaçak tüketim tahakkukunda KDV hesaplaması yapılması gerektiğini vurgulayan Yargıtay Hukuk Genel Kurulunun 12/10/2011 tarihli ve 2011/7-690 Esas-2011/617 Karar sayılı ilamına aykırı hüküm kurulduğu "gerekçesiyle bu hususun bozma sebebi yapıldığı içtihatları mevcuttur.Bu sebeple davalı tarafın bu yöne ilişkin istinaf sebepleri yerinde görülmemiştir.
@@ -128,6 +148,8 @@ Davacı (birleşen davalı) tarafça; menfi tesbit davasının kısmi dava nitel
 Bu itibarla, ilk derece mahkemesince verilen kararın mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacıbirleşen dosya davalısının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 4. HD 2023/2680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938970600)
 
 …
 
@@ -142,6 +164,8 @@ Asliye Ticaret Mahkemesi'nin 2014/844 E. ve 2015/673 K. Sayılı dosyasınnın d
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf talebinin yukarıda açıklanan sebeplerle USULEN KABULÜ ile, İstanbul 16. Asliye Ticaret Mahkemesi' nin 2017/195 Esas - 2021/525 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/2281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973412200)
 
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE; Arabuluculuk görüşmesi yapılmaksızın açılan iş bu dava yasaya aykırı olduğunu, müvekkili kooperatifin unvanından anlaşılacağı üzere müvekkili kooperatif toplu konut kooperatifi olup konut imalatlarını etap etap yapmadığını, dolayısıyla davacı tarafından her ne kadar 1103 sayılı Kooperatifler Kanunun Geçici 11.
 

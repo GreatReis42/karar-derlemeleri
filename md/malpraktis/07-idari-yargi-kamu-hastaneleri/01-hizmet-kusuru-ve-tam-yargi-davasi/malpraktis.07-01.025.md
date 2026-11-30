@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/5483 E., 2022/5228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913866200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, dosyadaki bilgi ve belgeler ile dava konusu olay kapsamında düzenlenen Adli Tıp Kurumu raporu doğrultusunda sağlık hizmeti sunumunda davalı idareye atfı kabil bir kusur olmadığı, meydana gelen zararlı sonuç ile idari faaliyet arasında uygun illiyet bağı bulunmadığı, olayda, tazmin sorumluluğu için gerekli koşulların oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -38,9 +40,13 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak davacı
 
 ## Danıştay 10. D. 2019/7122 E., 2022/5183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985745000)
+
 Anılan hükme dayanılarak 22/05/2014 tarih ve 29007 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmeliğin 4. maddesinin 1. fıkrasının (b) bendinde, "Sağlık meslek mensupları", tabip, diş tabibi, eczacı, hemşire, ebe ve optisyen ile 1219 sayılı Kanun'un ek 13. maddesinde tanımlanan diğer meslek mensupları şeklinde tanımlanmış; 6. maddesinde, sağlık meslek mensuplarının unvanlara göre iş ve görev tanımlarının Ek-1'de düzenlendiği belirtilmiş; Ek-1'inin "Hemşire" başlıklı bölümünde, 8/3/2010 tarihli ve 27515 sayılı Resmi Gazete’de yayımlanan Hemşirelik Yönetmeliğinde tanımlanan iş ve görevleri yapacağı belirtilmiş; Ek-1/B'sinin dava konusu Genelge tarihinde yürürlükte olan haliyle "Anestezi teknisyeni/teknikeri" bölümünde, "a) Anestezide kullanılacak tüm cihaz ve ekipmanı kontrol eder ve anestezi uygulamasına hazırlar.
 
 ## Danıştay 10. D. 2019/5317 E., 2022/5181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913927200)
 
 İlk Derece Mahkemesi kararının özeti: ….
 
@@ -58,6 +64,8 @@ Sözleşmeli ve sözleşmesiz sağlık hizmeti sunucuları, acil hallerde, sözl
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5545 E., 2022/4873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881612500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Adli Tıp Kurumu Başkanlığı ...
 
@@ -80,6 +88,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı
 
 ## Danıştay 10. D. 2018/537 E., 2022/4834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912799000)
+
 Davacı ise; polis memurlarının kardeşine "seni birine benzetiyorum" şeklinde sözlerle yaklaşarak kimlik istediğini, kardeşinin kime benzediğini sorduğunu ve aynı anda çalan telefonla ilgilendiğinde polis memurlarının "benim yanımda nasıl telefonla konuşuyorsun" diye kendisini azarladığını, polis memurlarına kendisinin kimliğini göstererek avukat olduğunu, bu şekilde kimlik sorgulaması yapılamayacağını bildirmesi üzerine "demek sen avukatsın, biz avukata yapacağımızı biliriz." sözleriyle iteklemeye başladıklarını, yumrukla yüzüne vurduklarını, daha sonra "biz senin gibi çok avukat ...., seni de ...., biz 15 yıldır bu işi yapışıyoruz bize birşey olmaz" şeklinde sözlerle hakaretlerine devam ettiklerini, polis merkezine yavaş ve dolaştırarak götürdüklerini, bu dolaştırma esnasında yumrukla yüzüne ve vücudunun muhtelif yerlerine vurduklarını ifade etmiştir.
 
 …
@@ -94,6 +104,8 @@ yeniden belirlenmesi dolayısıyla davacının manevi tazminat isteminin yeniden
 2\. ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/3467 E., 2022/4689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847750300)
 
 Polis Meslek Eğitim Merkezleri Giriş Yönetmeliği'nin 1. maddesinde; ''Bu Yönetmeliğin amacı, Polis Akademisi Başkanlığına bağlı Polis Meslek Eğitim Merkezlerine alınacak öğrencilerde aranılacak şartlar ile giriş sınavlarına ilişkin usul ve esasları düzenlemektir.'' hükmüne, 8. maddesinde; ''POMEM’lere başvuru yapacak adaylarda aşağıdaki şartlar aranır...f) Sağlık Yönetmeliğinde belirtilen şartları taşımak ...'' hükmüne, 17. maddesinde; ''(1) POMEM’lere, kesin başarı listesine göre planlanmış asıl adayların geçici kayıtları yapılır. Geçici kayıtları yapılan adayların sağlık kurulu raporları incelenmek üzere Sağlık İşleri Dairesi Başkanlığına gönderilir. İlgili Daire Başkanlığı inceleme sonucuna göre raporunda eksiklik görülen adayların eksikliklerini tamamlatır. Gerekirse öğrenciyi yeniden muayene edebilir veya ettirebilir. Sağlık Yönetmeliğine göre POMEM öğrencisi olup olamayacağına ilişkin karar verir ve bu kararı, gereği yapılmak üzere Başkanlığa bildirir.
 (2) Sağlık İşleri Dairesi Başkanlığınca “Polis Meslek Eğitim Merkezi Öğrenci Adayı Olamaz” kararı verilen adayların ilişikleri, Başkanlık onayı ile kesilir ve POMEM’lere gereği yapılmak üzere bildirilir." hükmüne, 18. maddesinde; "POMEM’lere geçici kaydı yapılan adaylar Başkanlığın belirleyeceği takvim doğrultusunda intibak eğitimine tabi tutulurlar. Bu süre içinde POMEM Müdürlükleri tarafından Sağlık Yönetmeliği hükümlerine göre sağlık kurulu raporları aldırılır. Ayrıca, intibak eğitimi başlangıcından itibaren adayların güvenlik soruşturmaları ve arşiv araştırmaları yaptırılır. Yapılan güvenlik soruşturması ve arşiv araştırması ile ilgili sonuçlar POMEM Yönetim Kurulunca değerlendirilerek karara bağlanır." hükmüne, 22. maddesinde; ''(1) Geçici kaydı yapılan adayların 8 inci maddede belirtilen esaslara göre POMEM Müdürlüklerince güvenlik soruşturması ve arşiv araştırması tamamlattırılır. Güvenlik soruşturması ve arşiv araştırması ile sağlık kurulu raporu sonucu olumlu olan adayların kesin kayıtları yapılır.
@@ -110,6 +122,8 @@ Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-9-A (Ortopedi ve Trav
 
 ## Danıştay 10. D. 2019/5497 E., 2022/4621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913148500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:… K:…. sayılı kararıyla; Adli Tıp Kurumu ...
 
 …
@@ -125,6 +139,8 @@ olağan akışına aykırı olduğu, zarar ile hekim muayenesi arasında illiyet
 
 ## Danıştay 10. D. 2019/6863 E., 2022/4540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989126800)
+
 Anılan Yönetmeliğin 2. maddesinde, bu Yönetmeliğin ayakta teşhis ve tedavi hizmeti sunulan özel sağlık kuruluşları ile bu kuruluşların işletenlerini kapsadığı, 4. maddesinde, Yönetmelikte geçen bazı kavramlar tanımlanarak ğ) bendinde, "Sağlık kuruluşu"nun "Tıp merkezi veya poliklinik statüsünde faaliyet göstermek üzere ruhsatlandırılarak ayakta teşhis ve tedavi yapılan özel sağlık kuruluşunu" ifade edeceği belirtilmiş, 5. maddesinde, bu Yönetmelik kapsamında bulunan sağlık kuruluşları "tıp merkezi, poliklinik ve muayenehaneler" olarak sayılmıştır. Yönetmeliğin “Yürürlükten kaldırılan yönetmelikler” başlıklı 39. maddesinin 1. fıkrası ile a) 09/03/2000 tarihli, 23988 sayılı Resmi Gazetede yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelik, b) 12/05/2003 tarihli, 25106 sayılı Resmi Gazetede yayımlanan Güzellik ve Estetik Amaçlı Sağlık Kuruluşları Hakkında Yönetmelik yürürlükten kaldırılmıştır.
 
 Yönetmeliğin “Güzellik ve estetik veya bu amaçla açılan merkezlerin ve ünitelerin uyumu” başlıklı Geçici 4. maddesinin 1. fıkrasında; “39 uncu maddenin birinci fıkrasının (b) bendi ile yürürlükten kaldırılan Yönetmeliğe göre açılan merkezlerin ve ünitelerin uygunluk belgelerinin geçerlilik ve faaliyet süresi, 01/01/2010 tarihinde sona erer.”, 2. fıkrasında, "Sağlık kuruluşu statüsü sona eren ve işleteni tabip olan müstakil merkezler, güzellik salonuna veya ilgili mevzuat ile belirlenen şartlar ve standartlar sağlanarak muayenehane veya polikliniğe dönüştürülür.
@@ -133,6 +149,8 @@ Yönetmeliğin “Güzellik ve estetik veya bu amaçla açılan merkezlerin ve �
 Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin “Güzellik salonları” başlıklı Geçici 5. maddesinin 1. fıkrasında; “39 uncu maddenin birinci fıkrasının (b) bendi ile yürürlükten kaldırılan Yönetmeliğe göre açılmış güzellik salonları, sağlık kuruluşu statüsünden çıkarılmıştır. Güzellik salonu adı altında açılan işyerleri, 10/08/2005 tarihli, 25902 sayılı Resmi Gazetede yayımlanan İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında belediyelerce ruhsatlandırılır.”, 2. fıkrasında, "Güzellik salonunda tıp fakültesi diploması olan biri çalışsa bile, tabip yetkisinde olan tıbbi işlemler güzellik salonunda yapılamaz. Bu hususa uymadığı tespit edilen kişiler hakkında ilgili mevzuat hükümleri uygulanır." kurallarına yer verilmiştir.
 
 ## Danıştay 10. D. 2019/5501 E., 2022/4484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896969900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dosyada yer alan bilgi ve belgeler ile hükme esas alınabilecek yeterlilikte görülen bilirkişi raporunun birlikte değerlendirilmesinden davacının tedavi sürecinde davalı idareye atfedilebilecek bir hizmet kusurunun bulunmadığı, ...'e uygulanan tedavi yöntemlerinin tıp kuralları içinde olduğunun anlaşıldığı gerekçesiyle davacıların maddi ve manevi tazminat istemlerinin reddine karar verilmiştir.
 
@@ -148,6 +166,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2019/5661 E., 2022/4365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887797100)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumu ... İhtisas Kurulu tarafından düzenlenen raporda, ortaya çıkan cauda equina sendromunun komplikasyon olarak nitelendirildiği yönünde görüş bildirildiğinden, olayda hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -160,6 +180,8 @@ Olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilir
 Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının maddi tazminat isteminin reddine yönelik İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/5590 E., 2022/4229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889391000)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; kan ve kan ürünlerinin alınması, test edilmesi, işlenmesi, depolanması ve transfüzyonunda sorumluluğun ilgili hizmet birimi, transfüzyon merkezi ve hekimde olduğu, Sağlık Bakanlığının denetim yetkisinin transfüzyonda kullanılan kanın içeriğinin (hastalık taşıyıp taşımadığı) kontrolünü kapsamadığı, söz konusu denetim yetkisinin hizmet biriminin fiziki yapısı, teknik donanımı, personel durumu, kanın temini, depolanması, dağıtımı, immunohematolojik ve mikrobiyolojik testlerde kullanılan yöntemler ile kayıtları Yönetmeliğe, Sağlık Bakanlığı tebliğlerine ve diğer mevzuata uygunluğunun kontrol edilmesini kapsadığı, transfüzyonda kullanılan kanın test edilip edilmediğinden veya eksik test yapılmasından Sağlık Bakanlığını sorumlu tutmanın mümkün olmadığı, mevzuatta belirtilen planlama ve denetimde eksiklik olursa Sağlık Bakanlığının müterafik kusurundan söz edilebileceği, bu nedenle Türkiye Kızılay Derneğinden (Kızılay) alınan virüslü kanın davacıya nakli olayında Sağlık Bakanlığı'nın denetim görevini yerine getirmediğinden bahsedilemeyeceği, dolayısıyla hukuken de sorumluluğunun
 bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -174,6 +196,8 @@ Davanın reddine ilişkin ...İdare Mahkemesi kararına yönelik olarak davacıl
 
 ## Danıştay 10. D. 2019/5574 E., 2022/4228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868237900)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -182,13 +206,15 @@ Davacılar tarafından, …'in hatalı tedavi nedeniyle engelli hale geldiği il
 
 …
 
-İdare Mahkemesince hükme esas alınan Adli Tıp Kurumu Genel Kurulu raporunda, tedavi sürecinde gelişen enfeksiyon ve psödoartroz tablosunun komplikasyon olarak nitelendirilmesi ve söz konusu komplikasyonların tedavisine yönelik gerekli girişimlerin yapılmış olduğunun belirtilmesi karşısında, davacılardan Muammer Sezmez'e ampütasyon uygulanmasının davalı idarenin hizmet kusurundan kaynaklandığı açıkça ortaya konulamadığından, uyuşmazlıkta maddi tazminata hükmedilmesi için gereken koşullar oluşmamıştır.
+İdare Mahkemesince hükme esas alınan Adli Tıp Kurumu Genel Kurulu raporunda, tedavi sürecinde gelişen enfeksiyon ve psödoartroz tablosunun komplikasyon olarak nitelendirilmesi ve söz konusu komplikasyonların tedavisine yönelik gerekli girişimlerin yapılmış olduğunun belirtilmesi karşısında, davacılardan ...'e ampütasyon uygulanmasının davalı idarenin hizmet kusurundan kaynaklandığı açıkça ortaya konulamadığından, uyuşmazlıkta maddi tazminata hükmedilmesi için gereken koşullar oluşmamıştır.
 
 …
 
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, maddi tazminat istemlerinin reddine yönelik İdare Mahkemesi kararına karşı yapılan istinaf başvurularının reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 8. D. 2019/2998 E., 2022/4165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938760600)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -201,6 +227,8 @@ BAKANLIĞI'NIN SAVUNMASI: Dava konusu Yönetmelik hazırlanırken, Birleşmiş M
 Bu haliyle; aile sağlığı merkezlerinin fiziki donanımı ve aile hekimlerinin belirtilen hususlarda ihtisas sahibi olmaması göz önünde bulundurulduğunda, okul servis araçlarında şoför veya rehber personel olmaya uygun olunduğuna dair tek hekim raporunun, düzenlemenin getiriliş amacına ulaşılması yönünden uygun bir araç olmadığı gibi bu durum aile hekimlerinin ilgili Kanun ve Yönetmelikte belirlenen mesleki iş tanımlarını aşar mahiyette görevlendirilmesi sonucunu da doğurduğundan dava konusu düzenlemede hukuka uyarlık bulunmamakta olup iptaline karar verilmesi gerektiği düşüncesiyle çoğunluk kararına katılmıyorum.
 
 ## Danıştay 10. D. 2019/5580 E., 2022/4069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877787900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 

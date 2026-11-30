@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/164 K.
 
-Dolayısıyla ilk derece mahkemesince verilen kararda ve hükme esas alınan bilirkişi raporunda, fiili ödeme tarihindeki döviz kurunun esas alınmasında hukuka ve taraflar arasındaki sözleşme ilişkisine aykırılık görülmediğinden, davacı vekilinin bu yöne ilişkin istinaf nedeni yerinde görülmemiştir. Davacı vekili davanın istirdada dönüşen menfi tespit talebi bakımından kısmen de olsa kabulüne rağmen müvekkili lehine kötü niyet tazminatına hükmedilmemesinin hukuka aykırı olduğunu iddia etmiştir. İİK'nın 72/5. maddesi uyarınca, alacaklının kötü niyet tazminatına mahkum edilebilmesi için ödemelerin icra takibinin yarattığı cebrî icra tehdidi altında yapılmış olması ve alacaklının takibinde haksız ve ayrıca kötü niyetli olması gerekir (Bu konuda ayrıntılı hukuki değerlendirmeler, Prof. Dr. Oğuz ATALAY tarafından düzenlenen uzman görüşünde ve Prof. Dr Murat ATALI tarafından düzenlenen uzman görüşünde yer almaktadır).
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042716000)
+
+Dolayısıyla ilk derece mahkemesince verilen kararda ve hükme esas alınan bilirkişi raporunda, fiili ödeme tarihindeki döviz kurunun esas alınmasında hukuka ve taraflar arasındaki sözleşme ilişkisine aykırılık görülmediğinden, davacı vekilinin bu yöne ilişkin istinaf nedeni yerinde görülmemiştir. Davacı vekili davanın istirdada dönüşen menfi tespit talebi bakımından kısmen de olsa kabulüne rağmen müvekkili lehine kötü niyet tazminatına hükmedilmemesinin hukuka aykırı olduğunu iddia etmiştir. İİK'nın 72/5. maddesi uyarınca, alacaklının kötü niyet tazminatına mahkum edilebilmesi için ödemelerin icra takibinin yarattığı cebrî icra tehdidi altında yapılmış olması ve alacaklının takibinde haksız ve ayrıca kötü niyetli olması gerekir (Bu konuda ayrıntılı hukuki değerlendirmeler, Prof. Dr. ... tarafından düzenlenen uzman görüşünde ve Prof. Dr ... tarafından düzenlenen uzman görüşünde yer almaktadır).
 Davacı banka tedbirli davranmak yükümlülüğü ve ağırlaştırılmış özen yükümlülüğü altında bulunmakla birlikte sözleşme hükümlerini ve taraflar arasındaki belgeleri farklı yorumlayarak fazladan alacak talebinde bulunmuş olması nedeniyle haksız bulunmuş ise de kötü niyetli olduğuna dair somut bir tespit de yapılmamıştır. HMK'nın 33. maddesi uyarınca hâkim Türk hukukunu kendiliğinden uygulayacak olup farklı yöndeki uzman görüşüne itibar edilmemiştir.
 
 …
@@ -31,6 +33,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarın
 
 ## İstanbul BAM 13. HD 2024/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995273000)
+
 Bankası İstoç Şubesi 01/08/2018 keşide tarihli 51.920 TL meblağlı ... seri numaralı çekler nedeniyle davacının davalıya borçlu olmadığının tespitine, 2- İİK 72/5 madde şartları oluşmadığından davacının tazminat davasının reddine 3-davacının kötüniyet tazminat talebinin yasal şartları oluşmadığından reddine,B- Birleşen Kayseri 2 ATM 2018/493 esas 2019/7 karar sayılı dava yönünden; 1- Açılan davanın reddine 2-Davacının İİK 72/5 uyarınca tazminat talebinin yasal şartları oluşmadığından reddine 3-Davalının İİK 72/4 maddesi uyarınca 55.623,93 TL’nin %20‘si üzerinden hesaplanacak tazminatın davacıdan alınacak davalıya ödenmesine, karar verilmiş ve karara karşı asıl ve birleşen davada davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -38,6 +42,8 @@ Bankası İstoç Şubesi 01/08/2018 keşide tarihli 51.920 TL meblağlı ... ser
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Asıl ve birleşen dosya davacısının asıl ve birleşen davaya yönelik istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994654700)
 
 Bu durumda taraflar arasındaki uyuşmazlık; davalı bankanın ilave teminat istemekte ve davalı bankanın davacıdan aldığı senet ve çekleri takibe koymakta haklı olup olmadığı hususunda toplanmaktadır.Mahkemece yaptırılan bilirkişi incelemesinde, davacının davalı bankadan aldığı ilk kredinin yapılandırılması amacıya kullanılan ikinci kredi ile ilgili 01.03.2016 tarihli tahsilat tablosunda kararlaştırılan taksit ödemelerinde herhangi bir gecikme olmadan taksitleri ödediği, taksit ödeme tarihlerinde asgari taksitler tutarında mevduat hesaplarında karşılıklarının bulunduğu, davalının hesaplarında karşılık bulunmasına rağmen bankaca geç tahsilat yapıldığı, davacının, taraflar arasındaki sözleşmeye ve yapılandırma protokolüne uygun olarak ödemelerini düzenli olarak yaptığı, davacının temerrüdünün oluşmadığı, davalının tahsilatları davacının hesabından geç aldığı tespit edilmiştir. Dolayısıyla muacceliyet için sözleşmenin 21. maddesi belirtilen haklı ve objektif haller gerçekleşmemiştir. Davalı banka, çeklerin bankaya temlik cirosu ile devredildiğini, davacı ise tahsil için verildiğini iddia etmektedir.
 Bahsi geçen çeklerin başka bir alacak için alındığına yönelik bir iddia ileri sürülmediği dikkate alındığında davalı bankanın çekleri kredi borcu nedeniyle aldığı açıktır. Davacının ödemelerini düzenli olarak yapmasına, hesabında taksit ödemelerini karşılamaya yetecek miktarda para olmasına, başta teminat talep etmemiş olmasına rağmen sonradan teminat açığı olduğundan bahisle ilave teminat talep edilmesi ve temerrüt gerçekleşmediği halde başlatılan ve devam eden takiplerin haksız olduğu sonucuna varılmaktadır. Bu nedenle mahkemece icra takiplerinden dolayı davacının davalı bankaya borçlu olmadığının tespitine karar verilmesinde bir isabetsizlik görülmemiştir.Asıl davanın dava dilekçesinde kötüniyet tazminatı talep edilmediği ileri sürülmüş ise de icra takibi menfi tespit davasının sürdüğü sırada da devam ettiğinden kötüniyet tazminatı talebi iddianın genişletilmesi itirazı ile karşılaşmadan yargılamanın devamı süresince ileri sürülebilir. Davacının kötüniyet tazminatı talebini birleşen Bakırköy 2.
@@ -48,6 +54,8 @@ Haksız icra takipleri nedeniyle meydana gelen maddi ve manevi zararı davacın�
 HÜKÜM:Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurularının ayrı ayrı HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985323200)
 
 G E R E K Ç E: Dava, icra takibinden sonra İİK’nun 72. maddesi uyarınca açılan borçlu olmadığının tespiti ve istirdat davasıdır. Mahkemece davanın kabulüne, kötüniyet tazminatı talebinin reddine karar verilmiş, karara karşı her iki taraf vekili de istinaf yargı yoluna başvurulmuştur.
 İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.İlk derece mahkemesince İstanbul Adli Tıp Kurumu'ndan alınan bilirkişi raporu ile davaya konu edilen çekteki imzanın davacıya ait olmadığı tespit edildiğinden, davanın kabulüne karar verilmesinde hukuka aykırılık bulunmadığı anlaşılmıştır.Her ne kadar davalı vekili arabuluculuk dava şartı yerine getirilmeden dava açıldığını belirterek davanın usulden reddine karar verilmesi gerektiği gerekçesiyle istinaf talebinde bulunmuşsa da, davanın açıldığı 08/02/2019 tarihinde menfi tespit davası için arabuluculuk dava şartı olmadığından davalı vekilinin buna ilişkin istinaf talebi kabul edilmemiştir.Davalı vekili müvekkilinin çek üzerindeki davacıya ait imzanın davacıya ait olup olmadığını bilebilecek durumda olmadığı, iyiniyetli ve kusursuz olduğunu, buna rağmen yargılama giderlerinden sorumlu tutulmasının hukuka aykırı olduğunu beyan ederek istinaf talebinde bulunmuşsa da, HMK’nun 326/1. maddesi uyarınca, yargılama giderlerinin davada haksız çıkan taraftan alınması gerektiği düzenlendiğinden, Mahkemece yargılama giderlerinin davalı üzerinde
@@ -84,6 +92,8 @@ Mahkemenin kabulüne göre ise de; davacı taraf, davada kabul edilen kısım y�
 
 ## İstanbul BAM 16. HD 2024/40 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985045700)
+
 …
 
 : Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. İlk derece mahkemesi tarafından, "Davacının davasının; A-İstanbul ... İcra Müdürlüğünün ... E. Sayılı dosyası yönünden hukuki yarar yokluğundan reddine, B-İstanbul ... İcra Müdürlüğünün ... E. Sayılı dosyası yönünden ise kabulüne; zaman aşımı nedeni ile davacının bu takip nedeni ile davalıya borçlu olmadığının tespitine, -Davacı kötü niyet tazminatı talebinin reddine, -Davalının kötü niyet tazminatı talebinin reddine." karar verilmiştir. Hüküm davacı vekili ve davalı vekili tarafından istinaf edilmiştir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Mahkemece verilen nihai kararın taraf vekillerince istinaf edildiği, ancak davalı vekilinin istinaf harcını yatırmamış olması nedeniyle mahkemenin 07.09.2023 tarihli hâkim ve katip imzalı "İstinaf kanun yoluna başvurma harcı ve istinaf karar harcını ve gider avansının yatırılmadığı anlaşılmıştır.
@@ -96,6 +106,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İzmir BAM 11. HD 2024/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983008500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacılar ... ve ...'nun TMK.605. ve 606.mad. uyarınca Aliağa İcra Müdürlüğü'nün 2019/3375 sayılı takip borçlusu da muris ...'nun mirasını kayıtsız şartsız red ettikleri tespit edilmekle murisin borcundan sorumlu tutulamayacaklarından davanın kabulü ile, davacıların Aliağa İcra Müdürlüğünün 2019/3375 ( 2012/3754 ) Esas sayılı takip dosyasında borçlu olmadıklarının tespitine, davacıların kötü niyet tazminat taleplerinin koşulları oluşmadığından reddine karar verilmiştir.
 
 …
@@ -105,6 +117,8 @@ Menfi tespit davalarını düzenleyen İİK 72.maddesinin kötüniyet tazminatı
 Takip dosyası borçlusu ...'nun 27.02.2015 tarihinde vefatı ile geriye mirasçıları olarak davacılar ... ve ...'nun kaldığı, her iki mirasçı tarafından aynı vekil görevlendirilmek suretiyle işbu menfi tespit davasının açıldığı, davacılar arasında ihtiyari dava arkadaşlığı bulunmakta olup, her bir davacı yararına ayrı ayrı vekalet ücretine hükmedilmesi gerekirken, tek bir vekalet ücretine hükmedilmesi de yerinde değildir.
 
 ## İstanbul BAM 16. HD 2024/30 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985297200)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 14/04/2022 tarih ve 2018/591 Esas - 2022/334 Karar sayılı kararıyla; "... davacı tarafça davaya konu bonolarda davacı adına atfen atılan imzanın davacıya ait olmadığından bahisle icra dosyasından borçlu olmadığının tespiti ile davacının maaşına haciz tatbik edilerek tahsil edilen 15.272,52-TL nin istirdadı talebinde bulunduğu, davalı tarafça iyiniyetli hamil olduğundan bahisle davanın reddine karar verilmesinin talep edildiği anlaşılmıştır.
 
@@ -117,6 +131,8 @@ verilmiştir.
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul Anadolu 2.Asliye Ticaret Mahkemesi'nin 14/04/2022 tarih ve 2018/591 Esas - 2022/334 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/2086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979522500)
 
 Asıl davacı, dava konusu çeki birleşen davacı olan ... AŞ'den ciro yoluyla almış, çek elindeyken kaybolmuş ve asıl davacının elinden çıkmıştır. Asıl davacı, çekte kendisine atfen atılmış olan imzanın sahte olduğunu ileri sürmüş, mahkemece asıl davacı şirket yetkililerinin imza örnekleri toplanmış, alınan 14.12.2015 tarihli bilirkişi raporuna göre çekteki asıl davacı şirket yani ciranta imzasının asıl davacı şirketin yetkilileri ... eli ürünü olmadığı tespit edilmiştir. Asıl davada davacı vekili, çekin müvekkilinin rızası hilafına elinden çıktığını ve çekteki ciro imzasının müvekkiline ait olmadığını ileri sürerek, çekin iadesini ve davacının davalılara borçlu olmadıklarının tespitini istemiştir.Düzenleyenin imzası çekin zorunlu unsurlarındandır. Bir kişinin kambiyo borcundan sorumlu tutulabilmesi için keşideci, aval veren veya ciranta sıfatıyla gerçek bir imzasının bulunması gerekir. İmza sahteliği mutlak defi olup tüm çek alacaklılarına karşı ileri sürülebilir.
 Asıl davacı cirantayı çek borçlusu haline getirecek olan imza olup, imzanın asıl davacıya ait olmadığının anlaşılması karşısında asıl davacının çek ve takip dosyası nedeniyle asıl ve birleşen davada davalı ...'a karşı borçlu olmadığı tespiti yerinde olmuştur. Ancak 6762 sayılı TTK''nın 589. maddesindeki "Bir poliçe, poliçe ile borçlanmaya ehil olmayan kimselerin imzasını, sahte imzaları, mevhum şahısların imzalarını yahut imzalayan veya namlarına imzalanmış olan şahısları herhangi bir sebep dolayısıyla ilzam etmeyen imzaları taşırsa, diğer imzaların sıhhatine bu yüzden halel gelmez" hükmü ile 6762 sayılı TTK'nın 598.maddesindeki '' Bir poliçeyi elinde bulunduran kimse, son ciro beyaz ciro olsa dahi kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde salahiyetli hamil sayılır. Çizilmiş cirolar bu hususta yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro takibederse son ciroyu imzalıyan kimse, poliçeyi beyaz ciro ile iktisab etmiş sayılır.
@@ -131,6 +147,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2. maddesi uyarı
 
 ## Kayseri BAM 6. HD 2023/1987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966075100)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLUDĞU CEVAP DİLEKÇESİNDEN ÖZETLE:Dava konusu senedin mehir senedi olduğunu, yerel örf ve adetlere uygun olarak verildiğini, senedin verilmesine hukuka ve ahlaka aykırı amaç söz konusu olmadığını, davacı tarafın iddialarını yazılı ile ispatlayamadığını, icra inkar tazminatı talep edilmesi için gereken şartların olmadığını ileri sürerek; davanın reddine, %20'den az olmamak üzere kötü niyet tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -144,6 +162,8 @@ Senedin TBK 27. maddesi uyarınca hukuka ve ahlaka aykırı olduğu ve senedin g
 Davalılar vekilinin Kayseri 1.Asliye Ticaret Mahkemesi'nin 22/06/2023 tarih ve 2022/15 Esas 2023/608 Karar sayılı ilamına karşı yaptığı istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961618000)
 
 …
 

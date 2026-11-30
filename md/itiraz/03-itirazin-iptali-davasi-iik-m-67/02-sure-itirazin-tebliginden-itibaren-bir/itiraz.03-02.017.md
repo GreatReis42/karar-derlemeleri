@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887920900)
+
 Mahkemece, sonuç olarak davanın zamanaşımı nedeniyle reddine karar verilmesi yerinde olmakla birlikte, yukarıda yer alan mevzuat hükümlerine dayalı gerekçeyle davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken, somut olaya uygun düşmeyen TTK hükümlerine dayalı gerekçeyle davanın zamanaşımı nedeniyle reddine karar verilmesi doğru olmamış, HMK7nın 33 ve 355.maddeleri uyarınca gerekçenin resen düzeltilmesi gerekmiştir. Davacı vekili, davalının takibe itirazının davacıya tebliğ edilmediğini, bu nedenle itirazın zamanaşımını kesen etkisinin ve yeniden işlemeye başladığı hususunun davacı tarafından bilinemeyeceğini, bu nedenle zamanaşımın nazara alınamayacağını istinaf sebebi olarak ileri sürmüştür. Yukarıda da belirtildiği üzere, TBK'nın 154. maddesine göre alacaklı icra takibinde bulunmuşsa zamanaşımı kesilir. 157. maddesinin 2. fıkrasına göre de zamanaşımı icra takibi ile kesilmişse ''alacağın takibine ilişkin her işlem''den sonra yeniden işlemeye başlar.
 İcra takibinin itiraz üzerine durması halinde, alacaklının kesilen ve yeniden başlayan zamanaşımı süresinin tekrar kesilmesini ve yeni bir sürenin başlamasını teminen yapabileceği tek işlem, itirazın iptalini veya kaldırılmasını dava etmekten ibarettir. Söz konusu işlemler ise i ''alacağın takibine ilişkin işlemler''dir. İİK’nın 67. maddesinde itirazın iptali davasının açılabilmesi için öngörülen bir yıllık süre ise hak düşürücü nitelikte olup itirazın tebliği tarihinden itibaren başlamakla birlikte, bu davanın itiraz alacaklıya tebliğ edilmeden de açılmasına engel bir kanun hükmü bulunmamaktadır. İtirazın alacaklıya tebliğ edilmemesi, sadece İİK’nun 67. maddesindeki sözü edilen hak düşürücü sürenin başlamasına engel teşkil eder niteliktedir.
 
@@ -33,10 +35,14 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvuru
 
 ## Ankara BAM 31. HD 2023/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883530900)
+
 Somut uyuşmazlık yukarıda yapılan genel açıklama ve Yargıtay içtihatları çerçevesinde incelendiğinde; mahkemece alınan bilirkişi raporunda davacı ticari defterlerine göre, davacının davalıdan 161.798,16 TL alacaklı olduğu, davalı ticari defterlerinde de davacıya bu miktarda borç göründüğü, taraf defter kayıtlarının birbirlerini doğruladığı, davacının getirip montajını yaptığı brandalardaki yamalar nedeniyle, sözleşmede branda bedeli olarak belirlenen 123.900,00 TL üzerinden %5 nefaset kesintisi (6.195,00) TL uygulanması gerektiği, yine kortun farklı noktalarındaki su akıntıları nedeniyle 5.000,TL nefaset kesintisi yapılmasının uygun olacağı, bu durumda davacının 150.603,16 TL alacağının bulunduğu, davacının asıl davada 20.000,00 TL üzerinden itirazın iptali talebinde bulunduğu, sonrasında 02/02/2022 tarihli ıslah dilekçesi ile 130.603,16 TL miktar için de itirazın iptalini istediği, ancak ıslah ile artırılan kısım yönünden 1 yıllık hak düşürücü dava süresinin geçtiği, bu nedenle asıl davada dava dilekçesi ile talep edilen 20.000,00 TL üzerinden itirazın iptaline ve alacağın likit olduğu gerekçesiyle icra inkar tazminatına karar verilmiştir.
 Mahkemece alınan bilirkişi raporunda ayıbın niteliği konusunda bir değerlendirme yapılmamıştır. Ancak, mahkemece dinlenen davalı tanıkları brandalar getirildiğinde davacının brandaların bir kısmının yırtık olduğunu, davacıya derhal bildirdiğini ifade ettiklerinden ayıp ihbarının süresinde yapıldığı anlaşılmaktadır. Bu nedenle taraf defterlerinin örtüştüğü miktar üzerinden nefaset uygulanarak davacının hak ettiği iş bedelinin hesaplanmasında bir hata görülmemiştir. Dava 02/11/2020 tarihinde açılmış olup, Islah 02/02/2022 tarihinde yapılmıştır. Mahkemenin ıslah ile artırılan kısım yönünden 1 yıllık hak düşürücü sürenin geçmesi nedeniyle kısmen kabul kararı vermesinde bir hata görülmemiştir. Yine birleştirilen dava 28/03/2022 tarihinde açılmakla bu dosya yönünden de 1yıllık hak düşürücü sürenin geçtiği gerekçesiyle dava şartı yokluğu nedeniyle red kararı verilmesinde de bir isabetsizlik bulunmamaktadır. Davalı vekilinin aşağıdaki bendin dışında kalan istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 17. HD 2023/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869867000)
 
 Esas sayılı dosyasında, davacı tarafından, davalıya karşı toplamda 241.034,62 TL asıl alacağın tahsili amacıyla ilamsız icra takibi başlatıldığı, borcun sebebi olarak 27 adet fatura ve cari hesap ekstresinin gösterildiği, davalının takibe ve borca karşı itirazda bulunduğu, davacının ise İİK 67. maddesi gereğince bir yıllık hak düşürücü süre içerisinde itirazın iptali davasını açtığı anlaşılmıştır.Bilirkişi heyeti 30/03/2018 tarihli raporlarında, asıl dava bakımından; davacı ile davalı arasında akdedilen 01.01.2014 tarihli Reklam Veren-Reklam Ajansı Sözleşmesi ile davalının (ajans), sözleşmede belirtilen reklam hizmetlerini vermeyi; davacının da (reklam veren), verilen hizmetlerin bedelini ödemeyi üstlendiğini, sözleşmenin 13. maddesine göre, sözleşme 01.01.2014 tarihinde itibaren 1 yıl süreli olarak akdedilmiş olup 1 yıldan sonra, taraflardan birinin diğerine yazılı bildirimi ile birlikte, bildirim tarihinden itibaren 30 günlük ihbar süresi sonunda feshedilebileceğinin düzenlendiğini, sözleşmenin 1 yılın sonunda taraflardan biri tarafından feshedilmemiş olup, tarafların cari hesap kayıtlarındaki son işlem tarihi olan 06/09.03.2015 tarihine kadar uygulanmaya devam ettiğini,
 dolayısıyla, bu sözleşmeye dayalı akdi ilişkinin, 1 yıllık sözleşme süresinin sona ermesinden sonra (yani 01.01.2015 tarihinden sonra), 06/09.03.2015 tarihine kadar, belirsiz süreli bir akdi ilişki olarak uygulanmaya devam ettiğini, davacının iddiasının; akdi ilişkinin devamı boyunca davalı/ajansın, 3. kişilerden herhangi bir hizmet alıp akdi ilişki uyarınca bu hizmeti davacıya sunmadığı halde sanki 3. kişilerden hizmet alıp davacıya sunmuş gibi bu hizmetlerin bedellerini içeren faturalar düzenleyip göndermek suretiyle haksız olarak tahsilatlar yaptığı ve ayrıca davalının, 3. kişilerden almış olduğu hizmetlerin bedelini de, gerçek bedelinden daha yüksek olarak fatura ettiği (yani gerçek bedelinden daha yüksek bedelli faturalar düzenleyip davacıya gönderdiğini ve davalının bu şekilde hareket ederek davacıdan haksız tahsilatlar yaptığı noktasında toplandığını, davacının, bu sebeple uğradığı zararın tazminini talep ettiğini, davalının ise;
@@ -46,6 +52,8 @@ dolayısıyla, bu sözleşmeye dayalı akdi ilişkinin, 1 yıllık sözleşme s�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı birleşen davalı vekilinin vekilinin asıl ve birleşen davaya yönelik istinaf başvurusunun HMK'nın 353/1b-1 bendi gereğince esastan REDDİNE, 2-Davalı birleşen davacı ... vekilinin birleşen dava yönünden yapmış olduğu istinaf başvurusunun yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, İstanbul 3. Asliye Ticaret Mahkemesinin 2015/486 Esas, 2019/91 Karar ve 07/02/2019 tarihli kararının birleşen dava yönünden HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2023/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856881600)
 
 Dava ve birleşen davalar, elektrik aboneliği sözleşmesinden kaynaklı itirazın iptali talebine ilişkindir.
 
@@ -57,6 +65,8 @@ kararın derecattan geçerek kesinleştiğinin anlaşılması karşısında dava
 İ.İ.K’nin 67/2. maddesinde itirazın iptali davasında alacaklının takibinde haksız ve kötü niyetli olması halinde alacaklı aleyhine tazminata hükmedileceği hükme bağlamaktadır. Anılan kanun hükmü uyarınca borçlu davalı lehine tazminata hükmedilebilmesi için davacı alacaklı tarafından yapılan icra takibinin haksız olmasının yanı sıra takibin kötü niyetle yapılması şarttır. Eldeki davada davacı taraf sözleşme hükümlerini kendi lehine yorumlayarak hareket ettiğinden takipte haksız ise de kötüniyetli olduğundan söz edilemeyeceğinden aleyhine kötüniyet tazminatına hükmedilmemiş olmasında da isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 13. HD 2022/1895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849380500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 15/12/2020 tarih 2020/421 Esas 2020/696 Karar sayılı kararında; " Dava hukuki niteliği itibariyle, İstanbul Anadolu ... İcra Müdürlüğünün ...
 
@@ -71,6 +81,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 13. HD 2022/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840585600)
+
 Dava, itirazın iptali davasıdır.
 
 …
@@ -84,6 +96,8 @@ Tevzi formunda dava değerinin 40.000 TL asıl alacak olarak gösterilip asıl a
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalının istinaf başvurusunun KABULÜ ile; İstanbul 10. Asliye Ticaret Mahkemesi'nin 15/06/2017 tarih ve 2015/558 Esas 2017/837 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/1489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834550200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesince yapılan yargılama sonucunda;' ... Davacı tarafından açılan dava, menfi tespit davasıdır.
 
@@ -101,6 +115,8 @@ KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarın
 
 ## İstanbul BAM 14. HD 2022/1480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834573100)
+
 Dava; Genel kredi sözleşmesi nedeniyle açılan itirazın iptali istemine ilişkindir.
 
 …
@@ -114,6 +130,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarı
 
 ## İstanbul BAM 17. HD 2022/1441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837963100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; kesinleşen İstanbul 8.
 
 …
@@ -126,6 +144,8 @@ Ayrıca mahkemece itirazın iptali davasında bir yıllık hak düşürücü sü
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KABULÜ ile, İstanbul 13. Asliye Ticaret Mahkemesinin 2022/101 Esas, 2022/356 Karar ve 10/05/2022 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 7. HD 2022/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810002900)
 
 Davalı vekili cevap dilekçesinde; 2020/49 esas sayılı dava dosyasında davalı şirketin borçlu olarak gösterildiğini ancak, Bursa 9. İcra Müdürlüğü 2012/12945 esas sayılı ilamsız icra takibinde davalı şirketin borçlu sıfatı ile gösterilmediğini, takipte borçlu gösterilen Çel-At ortak girişim grubunun tüzel kişiliği mevcut olmayıp adi ortaklık olduğunu, takipte bu ismin yer almasının husumetin Çeltikçioğlu İnş.
 
@@ -146,6 +166,8 @@ Dava, mahkemece verilen tazminat miktarının davalılar hissesine düşen kısm
 İİK7nun 67. maddesine göre itirazın iptali davasının itirazın tebliğinden itibaren bir yıl içinde açılması gerekmekte olup bu süre hak düşürücü süredir. Davacı alacaklıya borçluların itirazının tebliğinden itibaren bir yıllık hak düşürücü süre geçtikten sonra dava açıldığından bu gerekçe ile davanın reddine karar verilmesi gerekirken yazılı gerekçe ile ret kararı verilmesi yerinde görülmediğinden davacı vekilinin istinaf başvurusunun kamu düzeni açısından kabulü gerekmiş, dosya kapsamına göre bu husus yeniden yargılama yapılmasını gerektirmediğinden kazanılmış haklarda gözetilerek yeniden hüküm kurulmasına dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2022/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820042500)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, bilirkişi raporu doğrultusunda; icra dosyasının, yeki itirazı üzerine İstanbul ...
 

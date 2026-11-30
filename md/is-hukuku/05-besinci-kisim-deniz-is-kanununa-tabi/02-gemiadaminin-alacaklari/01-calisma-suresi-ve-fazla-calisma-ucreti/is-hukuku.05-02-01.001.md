@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869638000)
+
 Gemiadamları, işyerinin denizde hareket etmesi ve geminin aynı zamanda iaşe ve ikamet yeri olması sebebiyle zamanlarının çoğunu gemide geçirirler. Deniz İş Kanunu kapsamına giren ve uzak yol seferi yapan gemilerde hem iş süresi hem de bu sürelerin dışında gemide kalma zorunluluğu nedeniyle geçen diğer süreler büyük önem taşımaktadır. Yakın yol seferi yapan gemilerde ise gemiadamlarının gemide kalma zorunlulukları bulunmaz ve bu sebeple iş süreleri de özellik arz etmez (Dündar, Esra: Uluslararası Düzenlemeler ve Avrupa Birliği Çerçevesinde Deniz İş Hukukunda Gemi Adamlarının Çalışma Süreleri (Doktora Tezi, Dokuz Eylül Üniversitesi), 2010, s. 81). 27. 854 sayılı Deniz İş Kanunu kapsamındaki işyerlerinin yukarıdaki özellikleri nedeniyle işyerinde geçirilen bütün zamanın iş süresinden sayılması mümkün değildir. Bu sebeple Kanun’un 26. maddesinin 2. fıkrasında iş süresi “gemiadamının işbaşında çalıştığı veya vardiya tuttuğu süre” şeklinde tanımlanmış, fakat iş süresinden sayılan hâllere yer verilmemiştir.
 Ancak madde düzenlemesi nedeni ile gemiadamlarının çalışma süresi belirlenirken onun gemide yani işyerinde bulunduğu süre değil, işbaşında geçirdiği veya vardiya tuttuğu süre esas alınmalıdır.
 
 ## Yargıtay HGK 2017/1704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386578400)
 
 Gemide çalışanların yaptıkları işin niteliği ve özelliği gereği çalışma süreleri de diğer çalışanlara göre farklı düzenlenmiştir. Deniz İş Kanunu kapsamına giren ve uzak yol seferi yapan gemilerde hem iş süresi hem de bu sürelerin dışında gemide kalma zorunluluğu nedeniyle geçen diğer süreler büyük önem taşımaktadır. Yakın yol seferi veya iç sularda günlük sefer yapan gemilerde ise gemiadamlarının gemide kalma zorunlulukları bulunmadığından iş süreleri de fazla bir özellik göstermez. Deniz İş Kanunu’nun 26/1 maddesine göre “Genel bakımdan iş süresi, günde sekiz ve haftada kırksekiz saattir. Bu süre haftanın iş günlerine eşit olarak bölünmek suretiyle uygulanır”. Deniz İş Kanununda 4857 sayılı İş Kanunu’ndan farklı olarak hem haftalık, hem de günlük çalışma süresi belirlenmiştir.
 
@@ -38,5 +42,7 @@ Davacının 854 sayılı Kanun'a tâbi olarak çalıştığı yönündeki kabul 
 854 sayılı Kanun'un yukarıda belirtilen hükmü uluslararası düzenlemelere de uygun düşmektedir. Buna göre hesaplama % 25 zamlı ücretle yapılmalıdır.
 
 ## Yargıtay 9. HD 2022/6890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797988900)
 
 Yukarıda açıklandığı üzere fazla çalışma ücretinin hesabı noktasında özel kanun ile genel kanun arasında herhangi bir çatışma hâli söz konusu değildir. Özel Kanun gemiadamları yönünden fazla çalışma ücretinin hesabını düzenlemiş, genel kanun ise gemiadamları bakımından açık düzenlemeye yer vermemiştir. Ancak her iki kanun arasında bu konuda çatışma olduğunun kabulü hâlinde dahi, her iki düzenlemenin amacına uygun şekilde uygulama alanı belirlenmelidir. Amaçsal yorumda özel olarak her iki düzenlemenin amacı ve kanunların diğer hükümleri dikkate alınmalıdır. Salt işçi yararına yorumla hareket edilmesi de doğru olmaz.

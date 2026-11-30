@@ -134,6 +134,8 @@ Dolayısıyla kesinleşen karar da davacı ile takip borçluları arasında muva
 
 ## İstanbul BAM 3. HD 2026/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203064200)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu alacağın haksız fiilden kaynaklanması sebebiyle görevli mahkemenin Asliye Hukuk Mahkemeleri olduğunu, menfi tespit davalarının kısmi olarak açılması mümkün olmadığını, harçsız olarak ikame edilmesi de mümkün olmadığını, açılan davanın bu açıdan da usule ve hukuka aykırı olduğunu, davacı yanın dava dilekçesi incelendiğinde yapmış olduğu itirazların salt soyut iddialardan ibaret olduğunu, cevap dilekçeleri ekinde sunmuş oldukları kaçak elektrik tespit tutanakları, faturalar, video kayıtları tahakkuklandırmaya esas evraklardan da anlaşılacağını, kaçak elektrik tespit tutanaklarının hukuki niteliği gereği davacı yan davasını ispat etmekle yükümlü olduğunu, ancak davacı tarafından soyut ve hukuki olmayan beyanlar dışında davada yer alan iddialarını ispatlayıcı herhangi bir delil sunulmadığını, kaçak elektrik tutanakları, düzenlendiği tarih itibariyle maddi olgulara ilişkin tespitler içermekte olduğunu, aksi ispat oluncaya kadar geçerli olduğunu, bu nedenle ispat yükü, tutanağın aksini iddia eden ve davayı ikame davacı tarafa ait olduğunu, müvekkili kurumun çalışanlarının usulüne uygun tanzim ettiği kaçak elektrik tutanakları,
 düzenlendiği tarih itibariyle maddi olgulara ilişkin tespitler içermekte olduğunu, aksi ispat oluncaya kadar geçerli olduğunu, müvekkil şirketi tarafından ilgili mevzuat gereğince davacı tarafın kaçak elektrik kullandığı tespit edildiğini ve davacı hakkında mevzuata uygun biçimde gerekli işlemler yapılarak, kullanılan kaçak elektriğin bedeli mevzuat gereği hesaplanmak sureti ile tahakkuk ettirildiğini, açıklanan sebeple, davacı tarafın dava dilekçesinde ileri sürdüğü iddialara itibar edilemeyeceğini,mahkemenin görevsizliğine, arabuluculuk şartı yerine getirilmediğinden davanın usulden reddine, kısmi olarak açılan davanın usulden reddine, talepleri uygun görülmezse davanın esastan reddini talep etmiştir.
 
@@ -142,6 +144,8 @@ düzenlendiği tarih itibariyle maddi olgulara ilişkin tespitler içermekte old
 "Davanın KABULÜ ile, kaçak elektrik kullanım iddiası nedeniyle cebri icra tehdidi altında ödenmek zorunda kalınan 54.668,31 TL bedelin istirdatı ile davalıdan alınarak davacıya verilmesine" karar vermiştir.
 
 ## İzmir BAM 11. HD 2026/751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206485400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı banka ile davacı şirket arasında 17.03.2011 tarihli 750.000,00 TL limitli genel kredi sözleşmesi imzalandığı, davacı ... ve dava dışı ...'ın müşterek borçlu ve müteselsil kefil sıfatıyla sözleşmeyi imzaladıkları, her birinin kefalet limitinin 750.000,00 TL olduğu, davacılar ... ve ...’ın maliki bulunduğu ...İli, ... İlçesi,...
 
@@ -155,6 +159,8 @@ Davacı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-
 
 ## İstanbul BAM 13. HD 2026/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203511800)
+
 Davacı vekili istinaf dilekçesinde özetle;
 Davalı tarafça ilk sözleşmede yazılı müspet zarar tazminini içeren madde hükmüne dayana -rak icra takibine geçtiğini iddia ettiğini, ayrıca senet bedeli 75.000,00 TL olmasına rağmen "iyi niyetli" bir şekilde zararı kadarını takibe konu ettiğini beyan ettiğini, burada iyi niyetten bahsetmenin mümkün olmadığını, şayet iyi niyetli davranış iade etmesi gereken sene di takibe konu etmenin değil, kabul ettikleri satış sözleşmesindeki cezai şartın yani gecikilen her ay için 2.000 TL olarak belirledikleri kira bedelinin tahsili yoluna gitmek olacağını, davaya konu taşınmaza ait tapu kaydında görüleceği üzere taşınmazın kat irtifakı 30.11.2016 tarihinde kurulduğunu, davalı tarafa taşınmaz devri yapılabileceği söylenmesine rağmen devralmadığını, bağımsız bölümü üçüncü kişiye devredeceğini iki defa tapuda harç ödemek istemediğini beyan ettiğini sonrasında ise sonra senetleri icra takibine koyduğunu, taşınmazın devir ve teslimini kasten ve planlı bir şekilde kabul etmeyen davalı taraf icra takibi ile birlikte haksız yere kazanç elde ettiğini, Yerel mahkemece verilen kararda talep sonucundan bağımsız bir değerlendirme yapıldığını ve davalının müspet zararının hesaplanması yoluna gidildiğini,
 davanın istirdat davası olduğuınu, davalının müspet zararının tazmini davası olmadığını, gerekçeli kararda taşınmaz devir ve teslimine ilişkin herhangi bir delil bulunmadığından bahsettiğini, bu halde ise müvekkilinin taşınmazı "devretmediği" senaryosu ile karar verilmiş demek olduğunu, …
@@ -164,6 +170,8 @@ davanın istirdat davası olduğuınu, davalının müspet zararının tazmini d
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava; taraflar arasında akdedilen 30/05/2016 tarihli taşınmaz satış vaadi sözleşmesi kapsamında verilen bonoya dayalı olarak icra tehdidi altında yapılan ödemenin istirdadı talebine ilişkindir. Mahkemece yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş, karara karşı taraf vekilleri tarafından istinaf başvurusunda bulunulmuştur.
 
 ## İstanbul BAM 16. HD 2026/603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203685200)
 
 Davacı vekili dava dilekçesinde özetle; davalının şirket borcu için müvekkilinin şahsına cebri icra yolu şirket adresine değil de müvekkilinin eşinin bulunduğu adresine hacze gidildiğini, haciz baskısı altında protokol yapılarak şirket borcu için İstanbul 26. İcra Müdürlüğü ... esas sayılı dosyasına istinaden senet imzalattırıldığını, bu senetlerin ödendiğini, işbu nedenle borçlu olmadığı halde cebri icra neticesinde ödemek zorunda kaldığı 37.000,00 TL'nin ödeme tarihinden itibaren işletilecek yasal faiz ile birlikte istirdatına, %20'den aşağı olmamak üzere icra inkar tazminatına, vekalet ücreti ve yargılama giderlerinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
@@ -185,6 +193,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 15. HD 2026/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208445200)
+
 Davalı Vekili Cevap Dilekçesinde, Davacı şirketin Malta merkezli olduğunu iddia ettiğini, Türkiye’de herhangi bir şubesi mevcut olmadığını, yabancı uyruklu bir şirketle olan işbu ihtilafın yabancılık unsuru taşıdığını, 5718 sayılı MÖHUK’un 48.
 
 …
@@ -200,6 +210,8 @@ Dosya kapsamına göre davacı ... ve ... Ltd Şti nin gemi yönetim sözleşmel
 İSTANBUL ANADOLU 8. ASLİYE TİCARET MAHKEMESİ'nin 24/05/2022 tarih ve 2022/69 Esas, 2022/406 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201899200)
 
 Davacı vekili dava dilekçesinde özetle; Davalı faktoring şirketi tarafından müvekkili aleyhine İstanbul 18. İcra Dairesi’nin ... Esas sayılı dosyası ile kambiyo takibi yapıldığını, müvekkili tarafından cebri icra tehdidi altında 27/01/2023 tarihinde 177.970,52-TL ödeme yapıldığı, ancak müvekkilinin böyle bir borcu bulunmadığını, müvekkilinin keşidecisi olduğu takibe konu çek avans olarak verdiği ... firmasına, Afyonkarahisar 3.
 
@@ -224,6 +236,8 @@ Dava, istirdat talebine ilişkindir.
 
 ## İzmir BAM 17. HD 2026/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206119200)
+
 Somut olayda; davacı taşıyıcının, davalı taşıtan satıcı sigortalı şirkete karşı, taşıma sırasında gerçekleşen tek taraflı trafik kazası nedeniyle taşıdığı yükte meydana gelen hasar zararının nakliyat sigorta poliçesi kapsamında, dava dışı sigortacı .... A.Ş. tarafından davalı sigortalısına ödenmesi üzerine, ödenen hasar bedelinin zarar sorumlusu olarak kendisinden rücuen tahsili için dava dışı sigorta şirketi tarafından yapılan icra takibine konu borç nedeniyle, davalı taşıtan sigortalıya karşı borçlu olmadığının tespiti ve icra takibinin kesinleşmesi nedeniyle dava sırasında ödeme yapılması halinde ödenecek tutarın istirdadı için eldeki davayı açtığı, davalı taşıtan-sigortalı şirketin, menfi tespite konu icra takibinde alacaklı sıfatının bulunmadığı, İİK’nun 72.
 Maddesi uyarınca icra takibinin tarafı olmayan davalı şirketin eldeki menfi tespit davası yönünden pasif husumet ehliyeti bulunmadığı gibi söz konusu taşıtan sigortalı şirketin hasar zararı, dava dışı ve icra takibinde alacaklı sıfatını haiz sigorta şirketi tarafından karşılandığından ve davalı taşıyıcıya zararın karşılanması yönünde davalının bir ihbarı, ihtarı veya müraacatı da bulunmadığından bu aşamada menfi tespit davası açılmasında hukuki bir yararının da olmadığı, davacı taşıyıcı, mahkememizin 2016/164 Esas, 2018/335 karar sayılı dosyasında verilen kararın, İzmir Bölge Adliye Mahkemesi 17.
 HD’nin 2018/1750 esas, 2021/297 karar sayılı 25.02.2021 tarihli kesin kararı ile ortadan kaldırılması ve yerine yeni bir hüküm kurulması üzerine, istinaf karar gerekçesinde “sigortanın gerekmediği ahde ödeme yapması üzerine lehine ödeme yapılana karşı açılan rücu davalarında” ileri sürülebileceği hukuksal nedenine dayanılarak istirdat isteğinde bulunmuş ise de, dava tarihi itibariyle henüz ödeme yapmayan davacı taşıyanın, kesinleşen icra takibinde ileride icra tehdidi altında yapabileceği ödeme ihtimaline dayanarak, rücu davasının koşulları oluşmadan davalı sigortalıdan rücuen alacak/istirdat isteminde bulunmasında yine hukuki yararının olmadığı anlaşılmakla davacının davasının dava şartı yokluğundan usulden reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur. '' gerekçesi ile;
@@ -234,6 +248,8 @@ HD’nin 2018/1750 esas, 2021/297 karar sayılı 25.02.2021 tarihli kesin karar�
 
 ## İstanbul BAM 12. HD 2026/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199199800)
+
 GEREKÇE : Dava, davalı şirketin bayii davacının mevzuata aykırı eylemi nedeniyle davalı adına tahakkuk ettirilen idari para cezasının davacıya yansıtılarak ihtirazi kayıtla davalıya ödenen idari para cezasının istirdatı için başlatılan icra takibine itirazın iptali istemine ilişkindir. HMK'nın "Usul ekonomisi ilkesi" başlıklı 30. maddesi "(1) Hâkim, yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla yükümlüdür." ve "Hâkimin davayı aydınlatma ödevi" 31. maddesi "(1) Hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir; soru sorabilir; delil gösterilmesini isteyebilir." şeklinde düzenlenmiştir. Buna göre hakim yargılamayı makul sürede sonuçlandıracak ise de, iddia ve savunmanın sübutuna ilişkin delilleri de dosyaya kazandırmak ve denetime elverişli şekilde gerekçeli kararında irdeleyerek karar vermek durumundadır.
 
 …
@@ -241,6 +257,8 @@ GEREKÇE : Dava, davalı şirketin bayii davacının mevzuata aykırı eylemi ne
 Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul ...... Asliye Ticaret Mahkemesi'nin ...../10/2022 Tarih 2022/...... Esas 2022/...Karar sayılı kararının HMK'nın 353(1)a-6 maddesi gereği KALDIRILMASINA;
 
 ## Sakarya BAM 7. HD 2026/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199686800)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Arabuluculuk dava şartının bulunmaması sebebiyle davanın USULDEN REDDİNE ...
 
@@ -253,6 +271,8 @@ Davalı tarafça, istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 Bunun yanında, ticarî davalarda arabulucuya başvuru zorunluluğu getiren 6102 sayılı TTK'nın 5/A hükmündeki 28/03/2023 tarihli ve 7445 sayılı Kanunun 31. maddesiyle yapılan değişiklikte yer alan "istirdat davaları" ibaresinden anlaşılması gerekenin 2004 sayılı İİK'nın 72-(7) maddesinde düzenlenen cebri icra baskısı altında yapılan para ödemesine yönelik istirdat davasıdır.
 
 ## İstanbul BAM 16. HD 2026/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193596800)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ile müvekkili davalı arasında düzenlenen senetlerin "sebepten mücerret" kambiyo senetleri olup teminat senedi niteliğinde olmadığını, teminat senedinin unsurlarını taşımadığını, davacı tarafın dava dilekçesinde belirttiği vakıa ve haricen ödeme iddialarının kabul anlamına gelmemek kaydıyla takip konusu senetlerle bir ilgisinin bulunmadığını, iddia edildiği üzere müvekkiline işbu senet borçlarına dair haricen herhangi bir ödeme yapılmadığını, davacı tarafından da işbu dava açılmadan önce icra dosyasına tüm dosya borcunun yatırıldığını, ancak sonrasında kötü niyetli olarak işbu davanın ikame edildiğini savunarak davanın reddine, işbu davanın açılmasında ve borcun ödenmemesinden tamamen kötüniyetli olan davacının İİK md 72/4 uyarınca alacağın %20'sinden az olmamak üzere kötüniyet tazminatına hükmolunmasına karar verilmesini istemiştir …
 

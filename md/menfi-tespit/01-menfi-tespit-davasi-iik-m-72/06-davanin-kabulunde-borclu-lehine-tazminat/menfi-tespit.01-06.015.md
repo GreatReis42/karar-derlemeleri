@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118897000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi kararında; "Dava, genel kredi sözleşmesine ilişkin kefaletin sahteliği iddiasına dayalı menfi tespit istemine ilişkindir. Mahkememizce bankacı bilirkişiden alınan raporda; davaya konu İstanbul ...
 
 …
@@ -35,6 +37,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 …
 
 ## İstanbul BAM 45. HD 2025/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643800)
 
 Maddesi ile kabul edilen "kooperatif ortaklarının geriye dönük tüm borçları hakkında %2 faiz oranı uygulanması kararı " dikkate alınarak aylık %2 gecikme faizi uygulanmamış ise de TBK 120/2 maddesindeki sınırlamaya dikkat edilmediği görülmüştür. Ancak bu husus davacı tarafça istinaf konusu yapılmadığından eleştiri konusu yapılmıştır. Ayrıca aidat borçları yönünden ilgili dönemlere ait genel kurullarda farklı oranlarda gecikme faizi alınmasına karar verilmiş ise de en son 10/10/2021 tarihli Genel Kurul'da geriye dönük tüm borçlar hakkında %2 oranında faiz uygulanmasına karar verilmekle, söz konusu genel kurul kararı iptal edilmedikçe tüm ortakları ve davalı kooperatif yönetimini de bağlayacağından davalı kooperatifin bu yöndeki istinaf nedeni yerinde görülmemiştir.Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda somut olay değerlendirildiğinde; daire bedeli yönünden, karar defterinde herhangi bir vade belirlenmemekle birlikte davacının parasal yükümlülüklerini yerine getirmesi için Kartal 4. Noterliği'nin 11/03/2020 tarihli birinci ihtarnamesi haricinde TBK'nın 117. maddesi hükmüne uygun temerrüt ihtarı gönderildiği davalı tarafça ispatlanamamıştır.
 Davalı kooperatif vekili birinci ihtarnamenin 27/07/2020 tebliğ edildiğini ileri sürmüştür. Buna göre, hükme esas alınan bilirkişi raporundaki hesaplamaya yönelik davacı tarafın istinafı bulunmadığı gözetilerek davalı lehine olacak şekilde davacı tarafça yapılan tüm ödemeler daire bedelinden düşülmesi durumunda hatta 26.06.2016 tarihli, 2015 Yılı Olağan Genel Kurul'da, geçmiş borcu olan ortakların temmuz 2016 tarihine kadar geçmiş dönem borçlarından doğan faiz alacaklarının silinmesine karar verilmekle söz konusu karar iptal edilmediği sürece bağlayıcı olduğu göz ardı edildiğinde bile davalı kooperatifin ( 55.000 - 29.650) 25.350,00 TL daire bedeli, birinci ihtarnamenin tebliğ tarihinden takip tarihine kadar (27/07/2020 -14/01/2021 tarihleri arası 5 ay 19 gün) 2.858,10 TL daire bedelinden kaynaklanan işlemiş faiz, 6.750,00 TL aidat bedeli, 6.777,00 TL aidat bedelinden kaynaklanan işlemiş faiz alacağı hesaplanmıştır.
@@ -64,6 +68,8 @@ Davalı vekili istinaf dilekçesinde özetle; davacı tarafın; araba alım işi
 
 ## İstanbul BAM 3. HD 2024/3061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085794800)
+
 Kötü niyete dayalı işbu davanın reddine, İşbu davanın açılmasında ve borcun ödenmemesinde tamamen kötüniyetli olan davacının alacağın %20'sinden aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesine, Karşı delil ve ek delil sunma hakkımız saklı kalmak kaydıyla delil listelerinin kabulüne, Fazlaya dair her türlü talep, tazminat ve dava haklarının en geniş anlamda saklı tutulmasına, Tüm yargılama giderleri ile vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep edilmiştir. İlk Derece Mahkemesi tarafından yapılan yargılama sonunda;
 "Bilirkişi raporların da kaçak elektrik tutanaklarının usulsüz düzenlendiğinin tespit edildiği, Davacının kaçak elektrik tutanaklarının usulsüz düzenlenmesi nedeniyle borçlu olmadığı, her ne kadar elektrik tüketiminden kaynaklı borçlu bulunsa da takiplerin ve dava konusunun kaçak elektrik tutanakları olması davalının elektrik tüketimi nedeniyle fatura düzenlememesi nedeniyle davanın kabulüne karar verilerek aşağıdaki şekilde hüküm kurulmuştur." gerekçeleriyle 1-Davanın KABULÜ ile davacının ..., ...,... sayılı takip dosyalarında kaçak elektrik tutanaklarından dolayı borçlu olmadığının tespitine,2-Taraf vekillerinin kötüniyet tazminatı talebinin reddine, karar verilmiştir.
 Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.Davalı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; tahkikat aşamasını usul ve yasaya aykırı bir şekilde tamamlandığını, tahkikat aşamasının bitirilerek sözlü yargılama aşamasına geçildiğini taraflara bildirilmediğini, davacının elektrik kullanım şeklinin kaçak elektrik kullanımı olduğunu, düzenlenen kaçak elektrik tespit tutanaklarının aksi ispat edilinceye kadar geçerli olan belgelerden olup davacının kaçak elektrik kullandığı iddialarının ispatı niteliğinde olduğunu, kararın eksik inceleme ve hatalı bilirkişi raporuna dayalı verildiğini ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir. Dava, kaçak elektrik tahakkukuna dayalı başlatılan icra takipleri nedeniyle menfi tespit talebine ilişkindir...
@@ -73,6 +79,8 @@ Arasında, dava konusu yerde kurulu bulunan ... numaralı tesisatta, ...sözleş
 için Kaçak tutanağı düzenlenmiştir.Davalı tarafından, davacı aleyhine yukarıda belirtilen kaçak tutanakları nedeniyle aşağıdaki tabloda gösterilen kaçak bedelleri tahakkuk ettirilmiştir.
 
 ## İstanbul BAM 3. HD 2024/2707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073335800)
 
 E. Sayılı dosyası üzerinden takibe girişildiği anlaşılmaktadır.Davacı iş bu davada söz konusu faturalar nedeniyle borçlu olmadığını iddia ederek menfi tespit ve kötü niyet tazminatı talep etmektedir.Dava, İİK 72. Maddesine dayalıdır.Taraflar arasındaki sözleşmelerin "Sözleşmenin Süresi Ve Feshi" başlıklı 6.maddesinde; "6.1. İşbu Sözleşme, Taraflarca imzalandığı tarihte yürürlüğe girer ve Taraflar'dan birince 30 (otuz) günlük bildirimle feshedilinceye kadar geçerlidir. Bu kapsamda, ABONE, fesih talebini ....'a 30 (otuz) gün önceden yazılı olarak bildirmek ve varsa Tarife Paketi'ndeki süre ve fesih koşullarını yerine getirmek kaydıyla Sözleşme'yi her zaman sona erdirebilir. ABONE, işbu maddedeki 30 günlük bildirim süresine uymaksızın Sözleşme'yi fesih etmesi ve .... aboneliğinden çıkması halinde, abone olduğu süre boyunca tüketicinin ödediği en yüksek faturanın iki katı kadar tutarda cayma bedelini derhal ...'a cezai şart olarak ödeyecektir.
 ABONE'nin Sözleşme'yi işbu madde kapsamında tek taraflı feshetmek istemesi halinde, .... yazılı talebin kendisine ulaşmasını takiben, işpu madde kapsamında fesih için öngörülen yürürlükteki süre içinde, ABONE'nin aboneliği sona erecek şekilde ilgili mevzuat uyarınca gerekli mercilere başvuruyu yapacaktır. ve ilgili mevzuatın öngördüğü sürenin sonunda ABONE'nin aboneliği sona erecek ve sözleşme fesih olacaktır."şeklinde düzenleme yapılmıştır.Eldeki dosya kapsamından, davacının uzamış taahhüt süresi içinde davacının portfö- yünden çıktığı anlaşılmakla, sözleşmenin 6. Maddesi gereğince cezai şart tahakkuku yerindedir.Mahkemece elektrik mühendisi, mali müşavir ve nitelikli hesaplamalar uzmanından oluşan üç kişilik bilirkişi kurulunca; davacının iş yerinde tarımsal sulama .... aboneliği bulunduğu gözetilerek tek tarifeli aktif enerji tarifesi dikkate alınarak yapılan hesaplama sonucu tahsili gereken cezai şartın; ... nolu sayaç için 27.901,82 TL, .... nolu sayaç için 27.901,82 TL, .... nolu sayaç için 27.901,82 TL ve .... nolu sayaç için 27.901,82 TL olmak üzere toplam 111.607.28 TL olarak hesaplanmıştır.
@@ -84,6 +92,8 @@ Buna göre, mahkemece davacının harçlandırılan davaya esas 295.339,17 TL fa
 Burada takibin haksız olması tek başına yetmemekte, ayrıca kötü niyetli olması da gerekmekte olup, ispat yükü; takibin kötü niyetli olduğunu iddia eden davalı (borçlu)’nun üzerindedir. ( Yargıtay Hukuk Genel Kurulu'nun 2017/(19911-2837 E, 2021/1271 K. sayılı 19/10/2021 tarihli ilamı)Tüm bu açıklamalar ışığında somut olay ele alındığında; davalının abonelik sözleşmesi kapsamında tahakkuk edilen cezai şart faturalarına dayanarak ve alacaklı olduğuna inanarak yaptığı takipte kötü niyetli olduğu hususu ispat edilemediğinden davacı lehine kötü niyet tazminatına hükmedilmesi de doğru değildir.Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda maddi vakıa ve hukuki değerlendirme noktasında usul ve yasaya aykırılık tespit edilmekle, davalının istinaf başvurusunun kabulüne, tespit edilen eksiklik yargılama gerektirmediğinden HMK 353/1-b-2 md gereğince, esasa ilişkin olarak yeniden, aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İzmir BAM 11. HD 2024/2082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102708900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, İzmir 12.İcra Müdürlüğünün 2014/13828 esas sayılı takip dosyası takibe konu çeklerin aslı, davacının imza asıllarının bulunduğu evraklar, davacının imza örnekleri, dosya içerisinde mevcuttur. Davacının icra takibinde adresine usulüne uygun olarak tebligat yapıldığı görülmüştür.
 
@@ -97,11 +107,15 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile İzmir 2. Asliye Ticaret Mah
 
 ## İstanbul BAM 44. HD 2024/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105324900)
+
 Şubesine ait 29.08.2020 keşide tarihli ... çek nolu 60.000.00 TL bedelli çek nedeniyle borçlu olmadığının tespitine, Çek istirdadı talebinin reddine ,Diğer davalılar yönünden çek istirdat davasının davalıların taraf ehliyeti bulunmadığından usulden reddine, İİK 72/5 fıkrası uyarınca borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu takdir edilmekle 12.000 TL kötü niyet tazminatının davalı ...şirketinden tahsiliyle davacıya verilmesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin kısmen KABULÜ ile,2 İstanbul 11. Asliye Ticaret Mahkemesi'nin 07/03/2022 tarih, 2020/470 E., 2022/222 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2024/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217424000)
 
 Davalı vekili cevap dilekçesinde; davanın genel mahkeme olan Asliye Hukuk Mahkemesinde görülmesi gerekmekte olup; davaya karşı görev itirazlarının olduğunu, davayı kesinlikle kabul etmemekle birlikte; müvekkili şirket tarafından mahkeme ilamları dayanak gösterilmek suretiyle icra takip işlemi yapılmış olması sebebiyle davanın Adalet Bakanlığına yöneltilmesi gerektiğinden davanın husumet nedeniyle usulden reddine karar verilmesi ve davacı tarafın iş bu davaya ilişkin iddialarını idare mahkemesinde adalet bakanlığına husumet yönelterek açacağı tam yargı davasına konu etmesi gerektiğini,...
 
@@ -123,6 +137,8 @@ Ancak davacı vekilinin dava dilekçesi ile araç muayene masrafı olarak 464,45
 
 ## İstanbul BAM 44. HD 2024/1666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080115000)
+
 Şirketi'ne verilirse, telafisi imkansız zararlara sebebiyet vereceğini, çalıntı çek üzerinden kötü niyetle başlatılmış olan icra takibinde, teminatsız olarak; mahkeme aksi kanaatte ise yerel mahkeme dosyasına yatırılmış teminat göz önünde bulundurularak, icra veznesine yatırılmış olan paranın alacaklı görünen kötü niyetli ve dolandırıcılık kastıyla hareket eden davalı ... Şirketi'ne ve diğer davalı şirketlere ödenmemesi yönünde acilen davacı şirketler lehine ihtiyati tedbir kararı verilmesine, Davanın kabulü ile ... A.Ş. ... Şubesine ait, keşidecisi ... Şti olan, keşide yeri Gaziantep olan ... seri numaralı 78.770,00 TL bedelli çekten dolayı müvekkili şirketlerin kötü niyetli ve ağır kusurlu davalı şirketlere borcu olmadığının tespitine, dolayısı ile davacı şirketlerin ...
 Sayılı takip dosyasında borçlu olmadıklarının tespitine, çekin ve takibin iptaline, Davalılar aleyhine %20’den aşağı olmamak kaydıyla kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; .. sayılı dosyasında yürütülen takipten ve takibe konu ...şubesine ait, ... çek seri nolu,78.770,00-TL miktarlı çekten dolayı borçlu olmadığının tespiti, çek ve takibin iptali , icra inkar ve kötüniyet tazminatına ve para cezasına ilişkin bulunmaktadır.Uyuşmazlık; ... Şubesine ait, keşidecisi ....Şti olan ...çek seri nolu, 27.12.2019 tarihli ve 78.770,00-TL miktarlı davacı ... Şirketi emrine düzenlenen ve bu şirketin elinden rızası dışında çıktığı belirtilen çek üzerindeki 1.ciranta imzasının davacı ... Şirketi ait olmadığı, sahte kaşe üzerine taklit imza oluşturularak el değiştirdiği iddiasına dayalı olarak çekten ve takipten dolayı borçlu olmadığının tespiti ve çek ve takibin iptali konularına ilişkindir.
 Dosya içerisine alınan ... sayılı dosyasının incelenmesinde; davalı ....
@@ -133,6 +149,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 16. HD 2024/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077546500)
+
 G E R E K Ç E:Dava, imza inkarına dayanılarak, icra takibinden sonra açılan menfi tespit davasıdır. Mahkemece davanın kabulüne, %20 kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davaya konu icra takibi, imzası davacı şirket yetkilisine ait olmadığı bilirkişi raporları ile tespit edilen çeke dayanılarak başlatılan kambiyo senetlerine mahsus icra takibi olup, davacı şirketin bu çekten dolayı davalı ile kambiyo ilişkisinin bulunmadığı ve çekten kaynaklanan bir borcu olmadığının kabulüne dair mahkeme kararında bir isabetsizlik bulunmamaktadır.
 Davalı vekili istinaf dilekçesinde; davacı ile davalı arasındaki ticari ilişki nedeniyle davacının davalı tarafa borçlu olduğu, imzanın sahte olmasının davacıyı bu borçtan kurtarmayacağı gerekçesiyle de istinaf talebinde bulunmuşsa da, açılan dava ve Mahkemece verilen karar yalnızca takibe konu çekle ilgili olup, davalının varsa alacağını ilamsız icra takibi yolu ile davacı şirketten tahsil etmesine engel teşkil etmeyecektir.
 Davalı vekilinin kötüniyet tazminatıyla ilgili istinaf taleplerinin incelenmesinde ise; alınan bilirkişi raporunda da belirtildiği gibi, davaya konu çek üzerindeki keşideci imzasının davacı şirket yetkilisine ait olmadığının tespit edildiği, dava konusu çekte davalının lehtar, davacının ise keşideci oldukları, davalı ile davacının doğrudan ilişki içinde olması ve taraflar arasında yüzyüzelik bulunması nedeniyle davalının, davacının imzasının adı geçen şirket yetkilisine ait olup olmadığını bilebilecek durumda olduğu, çekteki imzanın davacı şirket yetkisinin eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan, bu çeke dayalı olarak başlatılan takipte, davalının ağır kusurlu kabul edilmesinde ve tazminat ile sorumlu tutulmasında hukuka aykırılık bulunmadığı kanaatine varılmakla, davalı vekilinin kötüniyet tazminatıyla ilgili istinaf talebinin de reddine karar vermek gerekmiştir.
@@ -140,6 +158,8 @@ Davalı vekilinin kötüniyet tazminatıyla ilgili istinaf taleplerinin incelenm
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087422900)
 
 Dava, davalı tarafından icra takibine konu edilen bono nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180319100)
+
 Davacı vekili dava dilekçesinde; davacının burnunda, çocukluk döneminde geçirmiş olduğu bir kaza neticesinde kırık oluşması nedeniyle, bu kırıktan dolayı nefes alma esnasında zorlanmaya başladığını, aynı zamanda müvekkilinin burnunda şekil bozukluğu olduğunu, bunun da düzeltilmesi için ameliyat olmayı planladığını, davacının hem burnundaki kırığın tedavi edilmesi, hem de estetik olarak burnunun küçültülerek şekillendirilmesi için davalı ...Hastanesi'ne giderek davalılardan Dr. ... ile görüştüğünü, davalı ...'nın, davacıyı muayene ettikten sonra burnundaki sağlıksal problemi gidereceğini, rahatlıkla nefes alabileceğini ve estetik olarak da istediği gibi burnunu şekillendirebileceğini beyan ettiğini, davacının muayene olduğu gün, davalı ...'nın beyanlarıyla ikna olduğunu ve aynı gün davalı ... tarafından ...Hastanesi'nde ameliyat edildiğini, davacının operasyon günü hastaneden taburcu edildiğini, taburcu edildikten sonra belli aralıklarla bayıldığını ve tansiyonunun düşüş gösterdiğini, davacının ailesinin bu durumdan rahatsız olup, bahsi geçen estetik cerrahi operasyonu yapan davalıyı arayıp durumu izah etmeye çalıştığında ise, davalının, ‘kendisinin bu şekilde rahatsız
 edilemeyeceğini’ beyan ettiğini, tedavi sonrası aydınlatma yükümlülüğüne aykırı davrandığını, ameliyattan 1 hafta sonra davacının kontrol muayenesinin yapıldığını, dikişlerinin açıldığını ve burnundaki tampon çıkarıldıktan sonra hiçbir sağlık problemi olmadığı belirtilip, muayenesi gerçekleştirilerek evine gönderildiğini, davacının geçirmiş olduğu estetik cerrahi operasyon sonrası sargılarının ve tamponunun çıkarılmasından sonra burnunun istediği gibi olmadığını gördüğünü, yine de burnunda şişlik vs. olduğunu düşünerek burnunun son halini bulmasını beklediğini, davacının ameliyat sonrasında burnundaki tampon alındıktan sonra davalı ... ile bir daha görüşemediğini, bahsi geçen cerrahi operasyon sonrasında nefes almakta güçlük yaşamaya başladığını, davacının nefes alma güçlüğünün iyileşme süreci içerisindeki geçici bir durum olduğunu düşünerek önceleri bu durumu göz ardı etmeye çalıştığını, müvekkilinin burnunun şekil olarak hiçbir şekilde düzelme göstermediğini, müvekkilinin psikolojik olarak sarsıntıya uğradığını, burnundaki şekil bozukluğunun düzeltilmesinin oldukça riskli olduğunu, davacının bu riskleri kabullenmesi durumunda dahi, ikinci bir operasyon yapılması durumunda ilerde
 hem şekil bozukluğu hem de sağlıksal problemleri tekrar yaşayacağını öğrendiğini, davacının burnundaki şekil bozukluğunun ve burnundaki kırıktan kaynaklanan nefes alamama durumlarının, davalılardan ...'nın yaptığı ameliyat neticesinde (davacıya bu şikayetlerinin giderileceği davalı ... tarafından vaad edilmiş olmasına rağmen) düzeltilemediğini belirterek, davanın kabulü ile 10.000,00 TL maddi tazminatın ve 10.000,00 TL manevi tazminatın davalılardan alınarak davacıya verilmesine karar verilmesini talep etmiştir.
@@ -42,6 +44,8 @@ Sonucun gerçekleşmemesi halinde yüklenicinin edimi ifa etmediğinin kabulü g
 
 ## Yargıtay 3. HD 2025/2683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157452600)
+
 Davalılar vekili; davacıya uygulanan ameliyat ve tedavilerde tıbbi standartlara uygun hareket edildiğini, görme kaybı ile göz tansiyonu şikayetinin ancak komplikasyon ile davacının tedaviye uygun davranmamış olmasına dayandırılabileceğini, aydınlatılmış onam formunda yüksek miyoplarda glokom gelişme riskinin fazla olduğu ve FAKİK-IOL ameliyatı ile bu riskin artabileceğinin belirtildiğini, göz tansiyonunun ICL ameliyatlarına ilişkin oluşturulan tıbbi bilgilendirmelerde ameliyattan kaçınılması gereken durumlar arasında sayılmadığını, davacının hiçbir tıbbi müdahaleyi yaptırmamış olması halinde dahi engelli raporu alabilecek düzeyde göz derecelerinin yüksek olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -60,6 +64,8 @@ Endikasyonun tersi olarak bilinen kontrendikasyon, hastaya vereceği zarar neden
 İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162465700)
 
 Davacı vekili; davacının bıçak ile iş yaparken bıçağın eline saplanması nedeniyle yaralanarak davalı hastaneye başvurduğunu, davacıya risk taşımayan bir ameliyat yapılacağının söylendiğini ve 11.09.2006 tarihinde davalı hastanede ameliyat edildiğini, lokal anestezinin yanında ağrı kesici olduğu söylenen bir de iğne yapıldığını, ameliyat sonrasında yapılan iğne ile bacağında yanma başladığını, kendisine durumun gecici olduğu söylenmesine rağmen zaman içinde bacağında uyuşma, karıncalanma, ağrı ve incelme başladığını, ayağının üstüne basamaz duruma geldiğini, maddi ve manevi olarak zarara uğradığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL maddi ve 75.000,00 TL manevi tazminatın ameliyat tarihi olan 11.09.2006 tarihinden itibaren yasal faiziyle davalıdan tahsilini talep etmiştir.
 
@@ -84,6 +90,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2025/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155528900)
+
 Davacı vekili; davacının 05.09.2018 tarihinde köpek saldırısına uğradığını ve sağ bacağının kırıldığını, özel Medigün Hastanesinde 05.09.2018 ile 08.09.2018 tarihleri arasında tedavi gördüğünü, ameliyatını davalı ...'in yaptığını, beklenen iyileşme sağlanamasa da tedavinin evde devam edeceğinin bildirildiğini, davalı hekimin kendisini evinde ziyaret edip 08.09.2018 ile 26.10.2018 arasını evde geçirmesine neden olduğunu, en ufak bir iyileşme olmadığını, gerekli tedavi ve teşhisin sağlanmadığını, ağrıları artınca Bergama Devlet Hastanesine başvurduğunu, oradaki hekimin "bu bacak kangren olmak üzere bunun sorumluluğunu alamam, kim bu hale getirdiyse o düzeltsin" diyerek tepki verdiğini, yeniden davalı doktora gittiğini, içinin rahat olmasına ve her şeyin yolunda olduğunun söylendiğini, isterse Dokuz Eylül Üniversitesine başvurabileceğinin belirtildiğini, 26.10.2018 tarihinde 20 günlük yatışlı tedaviyle hastanede kaldığını, halen iyileşemediğini, tedavi sürecinde işten çıkartıldığını ve çalışamaz duruma geldiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, 1.000,00-TL maddi tazminata, 300.000,00-TL manevi tazminata, hastaneye yatış tarihi olan 05.09.2018 tarihinden
 itibaren faiziyle davalılardan müştereken ve müteselsilen tahsilin talep etmiştir.
 
@@ -101,6 +109,8 @@ O halde Mahkemece, Adli Tıp Kurumu'ndan somut olaya uygun şekilde davacının 
 
 ## Yargıtay 6. HD 2025/1275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144268100)
+
 1\.
 
 …
@@ -116,6 +126,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; her ne kadar m
 
 ## Yargıtay 11. HD 2024/9400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112746000)
+
 Davalı ... Şirketi vekili cevap dilekçesinde; doğum tarihinde müvekkilinin doktor ...'nun mesleki sigortacısı olduğunu ancak sigorta poliçesi gereğince doktorun mesleki hatalarından kaynaklanabilecek ve üçüncü şahıslara verilecek zararların sigorta limiti çerçevesinde giderilmesini üstlendiklerini, iş bu davada davacı tarafın bilgilendirilmemeye dayandığını, oysa sigortalısı tarafından CVS yaptırıldığını, gerekli bilgilerin verildiğini, bu nedenle sigortalısına yüklenebilecek herhangi bir kusur bulunmadığından aleyhlerine açılan davanın reddine karar verilmesini istemiştir.
 
 …
@@ -124,7 +136,7 @@ Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçes
 
 …
 
-Alınan raporlar sonrasında davacılar tarafın bu kez doktor ...'in sigortacısı ... Sigorta A.Ş.ne karşı dava açılmış ve açılan yeni dava, işbu dava ile 09.02.2017 tarihinde birleştirilmiştir. Davaların birleşmesi ile dosyadaki Adli Tıp Kurumu raporlarından haberdar olan davalı ...Ş. ve feri müdahil ... beyanlarında; dosyanın içeriğine yeni vakıf olduklarını, raporlara karşı itirazlarını ve delillerini sunma imkanına sahip olmadığını, kaldı ki Adli Tıp Genel Kurulundan alınan raporun da muhalefet şerhi içerdiğini, muhalefet şerhinde sigortalısına kusur yüklenmediğini, bu haliyle raporun kabulünün mümkün olmadığı gibi savunma hakkının da kısıtlandığını belirtmiş, ayrıca tıbbi genetik uzmanı Dr. Necat Mirzalioğlu tarafından düzenlenen 31.01.2017 tarihli Bilimsel Mütalaayı dosyaya sunmuş olup, buna göre de; CVS dokusundan gerçekleştirilen kromozom analiz testleri için bilimsel çalışma ve klavuzların ışığında önerilmiş olan metodolojilerin hiçbirinin maternal kontaminasyon ihtimalini tamamen ortadan kaldırılmasının mümkün olmadığını savunarak, yeni bir bilirkişi heyetinden rapor alınmasını talep etmiştir.
+Alınan raporlar sonrasında davacılar tarafın bu kez doktor ...'in sigortacısı ... Sigorta A.Ş.ne karşı dava açılmış ve açılan yeni dava, işbu dava ile 09.02.2017 tarihinde birleştirilmiştir. Davaların birleşmesi ile dosyadaki Adli Tıp Kurumu raporlarından haberdar olan davalı ...Ş. ve feri müdahil ... beyanlarında; dosyanın içeriğine yeni vakıf olduklarını, raporlara karşı itirazlarını ve delillerini sunma imkanına sahip olmadığını, kaldı ki Adli Tıp Genel Kurulundan alınan raporun da muhalefet şerhi içerdiğini, muhalefet şerhinde sigortalısına kusur yüklenmediğini, bu haliyle raporun kabulünün mümkün olmadığı gibi savunma hakkının da kısıtlandığını belirtmiş, ayrıca tıbbi genetik uzmanı Dr. ... tarafından düzenlenen 31.01.2017 tarihli Bilimsel Mütalaayı dosyaya sunmuş olup, buna göre de; CVS dokusundan gerçekleştirilen kromozom analiz testleri için bilimsel çalışma ve klavuzların ışığında önerilmiş olan metodolojilerin hiçbirinin maternal kontaminasyon ihtimalini tamamen ortadan kaldırılmasının mümkün olmadığını savunarak, yeni bir bilirkişi heyetinden rapor alınmasını talep etmiştir.
 
 Bu durumda; davalı ...Ş. ve feri müdahil ...'in yargılamaya birleşen dosya ile katıldıkları, dosyaya katıldıkları aşama itibariyle Adli Tıp Kurumu raporunun dosyaya girmiş olduğu, tarafların rapora itirazları bulunmasına rağmen itirazlarını karşılar yeni bir rapor alınmadığı, savunma haklarının kısıtlandığı, Adli Tıp Genel Kurul'undan alınan raporda oybirliğiyle sonuca varılamadığı ve muhalefet görüşü de içerdiği, aynı şekilde davalı tarafından sunulan bilimsel mütalaa ve öğretideki görüşlerin de aksi yönde olduğu, Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortalarında sigortalının sorumluluğunun kusur sorumluluğu olduğu, sigortalı ...'in sonucun ortaya çıkmasında etkisinin bulunup bulunmadığı, hangi kusurlu hareketi ile zararın doğmasına yol açtığının tereddüte yer bırakmayacak şekilde tespiti gerektiği, alınan raporlar ile bilimsel mütalaanın çelişkili ifadeler barındırdığı da gözetildiğinde; mahkemece, üniversitelerin konunun uzmanı öğretim üyelerinden oluşturulacak yeni bir heyet oluşturularak, itirazları karşılayan, çelişkileri ortadan kaldıran ve denetime elverişli yeni bir rapor alınması gerekirken, yazılı gerekçelerle birleşen davanın kabulüne karar verilmesi
 doğru olmamış, bozmayı gerektirmiştir.
@@ -132,6 +144,8 @@ doğru olmamış, bozmayı gerektirmiştir.
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle asıl davada davacılar yanında feri müdahil olan .... Mikrogen Genetik Tanı Merkezi Ltd. Şti. vekilinin TEMYİZ DİLEKÇESİNİN REDDİNE, (2) numaralı bentte açıklanan nedenlerle birleşen davada davalı ...Ş. vekili ile feri müdahil ... vekilinin temyiz itirazlarının kabulü ile birleşen davada İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2024/8056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112881900)
 
 Davacı vekili dava dilekçesinde; 14.07.2020 tarihinde davacının yolcu olarak bulunduğu davalı nezdinde ZMSS poliçesi olan aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacı taraf ile davalı ... şirketinin arabuluculukta anlaştığını, davalının davacıya ödeme yaptığını ancak anlaşma tarihinden sonra davacının kazadan kaynaklı sakatlıklarına ilişkin yeni operasyonlar geçirdiğini, davacının maluliyetinde artış meydana geldiğini, davalının ödemesinin eksik olduğunu, dava dilekçesinin ekinde sundukları Dokuz Eylül Üniversitesi Tıp Fakültesi Araştırma Uygulama Hastanesi Adli Tıp Anabilim Dalı Başkanlığının 15.09.2021 tarihli raporuna göre davacının % 23 oranında maluliyetinin bulunduğunu, bakiye tazminat talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -149,6 +163,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 6. HD 2024/4934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112645900)
+
 İlk Derece Mahkemesince; eser sözleşmesi niteliğinde estetik amaçlı tıbbi müdahaleden kaynaklanan maddi ve manevi tazminat istemine ilişkin davada, davacıya yapılan ameliyatta davalı hastane ve davalı doktorun herhangi bir kusuru bulunmadığından tazminat koşullarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -158,6 +174,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle, Diyarbakır Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddi ile usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117699500)
 
 Davacı vekili; müvekkilinin ... Madencilik İşletme Ltd Şti'nin yer altı linyit madeni kömür ocağında çalışmakta iken 16.01.2006 tarihinde gözüne kömür parçası ve çamur gelmesi neticesinde iş kazası geçirdiğini, bir gözündeki görme işlevini kaybettiğini, davalı Göz Hastalığı Uzmanı tarafından yeterli dikkat ve özen gösterilmediğini, yapılan tedavinin iyileşme sağlamayarak tam tersine durumunu kötüleştirdiğini, eksik ve yanlış tedavi nedeniyle, görme kaybının önlenemediğini, görme kaybı oluşmasında kusur ve ihmali bulunan davalı doktor tarafından maddi ve manevi olarak zarara uğratıldığını ileri sürerek; fazlaya ilişkin dava ve hakları saklı tutularak 100,00 TL maddi, 100.000,00 TL manevi olmak üzere toplamda 100.100,00 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -170,6 +188,8 @@ Davalı vekili; davacının iddialarının doğru olmadığını, davacının 10
 Yargıtay (Kapatılan) 13. Hukuk Dairesinin 09.12.2019 tarihli ve 2016/28162 E., 2019/12211 K. sayılı ilamıyla; ".... Dosya içerisinde olayla ilgili Adli Tıp Kurumu tarafından alınan 20.09.2013 tarihli raporda, davalı doktorun tıbbi ihmali olmadığı belirtilmiş, Adli Tıp Kurumu İhtisas Kurulu tarafından verilen 05.05.2014 tarihli raporda da doktorun kusuru bulunmadığı hususu tekrar mütalaa olunmuştur. Davacı, alınan raporlara itiraz etmiş, özellikle üniversite hastanesinden konu ile ilgili yeniden bir rapor alınmasını mahkemeden istemişse de, bu husus Mahkemece değerlendirilmemiştir. O halde mahkemece, davacının iddiaları ve özellikle bilirkişi raporlarına yaptıkları itirazlar da değerlendirilip tartışılmak üzere üniversite öğretim üyelerinden oluşturulacak, konusunda uzman, akademik kariyere sahip yeni bir bilirkişi kurulundan nedenlerini açıklayıcı, taraf, mahkeme ve Yargıtay denetimine elverişli bir rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir. " gerekçesiyle, karar bozulmuştur.
 
 ## Yargıtay 3. HD 2024/3434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107607000)
 
 Yargıtay (Kapatılan) 13. Hukuk Dairesinin 13.02.2020 tarihli ve 2016/31093 E., 2020/2079 K sayılı ilamıyla; "1-... yargılama sırasında alınan Yüksek Sağlık Şurası raporu, Adli Tıp Kurumu İhtisas kurulundan alınan rapor ve Hacettepe Üniversitesi’nden alınan bilirkişi raporunun sonuç kısmında gebelikte plasenta previa tanısı olan hastada olabilecek komplikasyonları öngörmesine rağmen ameliyatı tıp merkezinde yapmasının doğru olmadığı belirtilmesine rağmen ameliyat sırasında tıp bilimine uygun işlemler yaptığı ve tam teşekküllü hastaneye sevk edilse bile komplikasyonun gelişebileceği tespiti bildirilmiştir. Ancak bilirkişi raporlarında yer alan ikinci kısım varsayıma dayalı olduğundan davalıların tam teşekküllü hastane yerine tıp merkezinde ameliyat yapılmasının doğru olmadığı, plasenta previa tanısı olan hastada bu durumları öngörüp sevk etmesi beklenebileceği anlaşılmaktadır. O halde, Mahkemece, davalı doktorun vekil olarak en hafif kusurundan dahi sorumlu olacağı değerlendirilerek sonuca uygun makul maddi ve manevi tazminata hükmedilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/7098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986024500)
+
 Davacı vekili dava dilekçesinde; 10.06.2020 tarihinde davalıya Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası (...) Poliçesi ile sigortalı ve davacının yolcu konumunda olduğu ticari taksinin karıştığı çift taraflı trafik kazası sonucu davacı yolcunun yaralanarak en az %2 oranında malul kaldığını, 2 ay geçici iş göremezlik ve 1 ay bakıcı ihtiyacı doğduğunu, maluliyetin artış hallerine ilişkin her türlü haklarının saklı tuttuklarını, davalıya trafik sigortalı araç sürücüsünün kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.800,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL geçici bakıcı gideri olmak üzere toplam 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 31.08.2021 tarihli ıslah dilekçesi ile sürekli iş göremezlik talebini 46.320,40 TL'ye, geçici iş göremezlik talebini 4.207,94 TL'ye ve geçici bakıcı gideri talebini 2.324,70 TL'ye olmak üzere toplam talebini 52.853,04 TL'ye yükseltmiştir.
 
 …
@@ -38,6 +40,8 @@ Ayrıca yine bu raporda davacının kaza sonucu yaralanmasının basit tıbbi m�
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964645300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının iddialarının haksız mesnetsiz ve her türlü hukuki ve yasal dayanaktan yoksun olduğunu, bu nedenle davanını reddine karar verilmesi gerektiğini, öncelikle davanın müvekkili hastane yönünden husumet nedeniyle reddi gerektiğini, mahkemenin aksi kanaatte olması halinde sağlık hizmeti sunan radyoloji ve ortopedi doktorlarının davaya dahil edilmesi gerektiğini, davacının, ayak bileğinin burkulması şikayeti ile müvekkili hastanenin ortopedi polikliniğine başvurduğunu, hastanın gerekli muayenesinin ve tedavisinin yapıldığını, hastanın, ameliyattan sonra gelişen enfeksiyonun ameliyatın gecikmesinden kaynaklandığını iddia ettiğini, ortopedi literatürü incelendiğinde hastanın tanısı olan aşil tendon rüptürünün tedavi seçeneklerinde konservatif tedavi (alçı, aircast vb.) ve ameliyatla tedavi sonrasında alçı ve aircast seçeneklerinin olduğunun görüleceğini, Nistor'un yaptığı araştırmada cerrahi tedavi uygulanan 2647 vakada %1 oranında derin enfeksiyon, %3 fistül, %2 deri nekrozu ve %2 terkar yırtılma olarak %8 komplikasyon oranı tespit edildiğini, buna karşın İnglis ve Scula'nun cerrahi tedavi ve konservatif tedavi karşılaştırmasında cerrahi
 tedavi ile tekrar yırtık oranını daha düşük tespit ettiğini ve cerrahi tedaviyi önerdiğini, sonuç olarak literatürde her iki yöntemin de araştırılmaya devam edildiğini, her iki tedavi yönteminin de bilimsel olarak kabul gördüğünü, müvekkili hastanenin olayda herhangi bir tıbbi ihmal ya da kusurunun bulunmadığını, hasta için en uygun şekilde ve tıbbi mesleki standartlara uygun davranıldığını, bu süreç içerisinde yapılan tıbbi tedavilerin, hasta epikriz dosyasında mevcut olduğunu beyan ederek davanın reddine karar verilmesini talep etmiştir.
@@ -56,6 +60,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı İstinaf başvurusunun es
 
 ## Yargıtay 3. HD 2023/1201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911979900)
+
 Davalı ...
 
 …
@@ -65,6 +71,8 @@ Dairenin 13.09.2022 tarihli ve 2022/3869 E., 2022/6432 K. sayılı kararıyla; '
 işlemler ve yerindeliği ile davacının mevcut durumu hakkında ayrıntılı ve açıklayıcı, mahkeme, Yargıtay ve taraf denetimine elverişli bir rapor hazırlanmak suretiyle sonucuna uygun bir karar verilmesi gerektiği'' gerekçesiyle kararın bozulmasına, 8.400 TL Yargıtay duruşması vekalet ücretinin davalı ... Hastanesinden alınıp davalıya verilmesine karar verilmiştir.
 
 ## Yargıtay 3. HD 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774845400)
 
 Davacı, sağ kol ve omzundaki bir ağrı sebebi ile Kayseri'de faaliyet gösteren davalı... Sağlık Hizmetleri Tic. ve San.
 
@@ -84,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uy
 
 ## Yargıtay 3. HD 2021/11587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723336700)
+
 Davacılar; 1990 doğumlu davacı ...'i 09/03/2007 tarihinde boğaz ağrısı şikayeti nedeniyle davalı şirkete ait hastaneye götürdüklerini, davalı doktor ...'un talimatı ile davalı sağlık memuru ...'ın sağ kalçadan yaptığı enjeksiyon nedeniyle davacının sağ bacağının diz altı kısmında felç meydana geldiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 1.000 TL maddi ve 75.000 TL manevi tazminatın davalılardan tahsilini talep etmişlerdir.
 
 …
@@ -100,6 +110,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacıların temyiz iti
 
 ## Yargıtay 3. HD 2021/11321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719596400)
+
 Davacı, bel fıtığı rahatsızlığı nedeniyle 22/10/2015 tarihinde davalı doktor tarafından ameliyata alındığını, kendine gelir gelmez yatağında çırpınmaya başladığını, tomografisinin çekilmesi sonucunda yanlışlıkla ana damarının kesildiğini öğrendiğini, daha sonra Adana Başkent Hastanesi'ne sevk edilerek ameliyata alındığını belirterek fazlaya ilişkin hakları saklı kalarak kalıcı maluliyet kaynaklı maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi nedeniyle bakıcı yardımcı gideri maddi zararının tespit ve tazmininin hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -113,6 +125,8 @@ Buna göre mahkemece, yukarıda yapılan açıklamalar ışığında hastayı ay
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/6407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618136600)
 
 Davalılar, olay günü hastaneye başvuran davacıya hayati tehlikeye ilişkin tetkik ve müdahaleleri yapıldıktan sonra hastanın durumu acil servis kapsamı dışında kaldığından ertesi gün ortopedi polikliniğine gelmesi gerektiğinin bildirildiğini, ertesi gün ise davacının kontrole gelmediğini,hasta yakınının hastaneye gelerek, davalı hastanede tedavisinin yapılmasını tercih etmediklerini, davacıya ait röntgen ve dokümanların kendisine teslim edilmesini istediğini söyledikten sonra belgelerin 24/05/2004 tarihinde davacı yakınına teslim edildiğini belirterek davanın reddini dilemişlerdir.
 
@@ -129,6 +143,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün 
 
 ## Yargıtay 17. HD 2020/5317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655834200)
+
 Davacı vekili; 20/04/2013 tarihinde davacı sevk ve idaresindeki aracın davalı ... şirketine trafik sigortası ile sigortalı bulunan ... sevk ve idaresindeki araç ile çarpışması sonucu davacının yaralandığı, Bağ-Kur sigortalısı olduğu için Ege Üniversitesi Hastanesindeki tedavi giderlerinin SGK tarafından ödendiği, daha sonra Özel Gazi Hastanesinde tedaviye devam edildiği, SGK tarafından ödenmesinin talep edilmesine rağmen ödenmediğini, bu tedavi süresi içindeki fatura edilemeyen giderlerin 6111 sayılı Yasa ile değişik KTK 98. madde kapsamı dışında kaldığı ve davalı sigortacı tarafından ödenmesi gerektiği beyan edilerek 8.335,00 TL tedavi giderinin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili; davanın reddini savunmuştur.
@@ -144,6 +160,8 @@ Dava tedavi masraflarının tazmini istemiyle açılmıştır. Mahkemece bilirki
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/3480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596291000)
 
 Davacı vekili, müvekkilinin davalı şirkete ait Liberya bandıralı gemide kaynak ustası olarak çalışırken 29.03.2008 tarihinde iş kazası sonucunda belinden sakatlandığını, gemide ağrı kesici verilmesi dışında müvekkiline hiçbir tıbbi müdahale yapılmadığını, karaya çıktıktan sonra müvekkilinin tedavi gördüğünü ancak çalışma gücünü kaybettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 4.000.- TL maddi tazminatının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +181,8 @@ SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davalı şirket/vekilinin
 
 ## Yargıtay 4. HD 2019/2834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518007900)
+
 Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
 
 Mahkemece, davalının kamu görevlisi olduğu, Anayasanın 129/5. maddesi ile 657 sayılı Devlet Memurları Kanunu'nun 13/1. maddesi gereğince kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zarardan doğan tazminatın kendilerine rücu edilmek kaydıyla ve yasada gösterilen koşullara uygun olarak idare aleyhine açılabileceği ve davalıya bu davada husumet yöneltilemeyeceği gerekçesiyle husumet yokluğu nedeniyle davanın reddine karar verilmiştir.
@@ -174,6 +194,8 @@ Dosya kapsamından; davanın kısmen kabulüne dair verilen 01/11/2007 günlü i
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484263100)
 
 Davalılar, davanın reddedilmesi gerektiğini savunmuştur.
 
@@ -189,6 +211,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen neden
 
 ## Yargıtay 13. HD 2018/5701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424077500)
+
 Davacı, 2000 yılında geçirdiği trafik kazası sonucu sol kolunu kaybettiğinden yaklaşık 12 yıldır yaşamını sağ eli ile sürdürdüğünü, 05.11.2011 tarihinde davalının sahibi olduğu kuaför dükkanına saçını yaptırmak üzere gittiğini, dükkanda kırık ayna parçaları ile yapılmış olan dekora ayağa kalkarken elini sürtmesi sonucu sağ el işaret parmağından yaralandığını, Anakent hastanesinde yanlış tedavi edildiğini ve parmağında kalıcı hasar meydana geldiğini, davalının dekor olarak kullanılan kırık ayna parçalarının köşelerinin keskinliğini ortadan kaldıracak işlemi yapmadığından kusurlu olduğunu ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000,00 TL maddi, 20,000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini dilemiş; birleşen davada ise davalı hastanede davalı doktorlar tarafından uygulanan yanlış tedavi nedeni ile parmağını hareket ettiremediğini ileri sürerek ve fazlaya ilişkin hakları haklı kalmak kaydı ile 2.000,00 TL maddi ve 100.000,00 TL manevi tazminatın davalılardan ortaklaşa ve zincirleme olarak tahsilini istemiştir.
 
 …
@@ -203,6 +227,8 @@ Mahkemece, birleşen davada alınan bilirkişi raporları arasında çelişki ol
 SONUÇ: Yukarıda 1. ve 2. bentte açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/5451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424467200)
 
 Davacı, davalı şirketin işlettiği hastanede, davalı şirket doktorlarından ... tarafından 10/09/2008 tarihinde bel fıtığı ameliyatı olduğunu ve 14/09/2008 tarihinde hastaneden taburcu edildiğini, ameliyattan iki hafta sonra başlayan şiddetli ağrı sebebi ile hemen kendisini ameliyat eden Dr. ...'a başvurduğunu, şiddetli ağrıları olduğunu, hareket edemez halde olduğunu, yürüyemediğini, eğilip doğrulamadığını, yatakta dahi yardım olmadan sağa sola dönemediğini söylediğini, ancak yapılan tetkiklerde şikayetlerinin nedeninin bir türlü bulunamadığını ve yaklaşık 6 ay boyunca böyle devam ettiğini, bu sırada davalı şirket hastanesinde görevli ortopedi doktoru Dr.... tarafından rahatsızlıklarından dolayı kalça eklemlerinde kireçlenme olabileceği düşüncesi ile her iki kalçasından iğneler yapıldığını, bu süreçten sonra ağrıların nedeni olarak enfeksiyon teşhisi konulduğunu ve enfeksiyon tedavisine başlandığını, uzun süren ilaç tedavisinden sonuç alınamayınca Dr.... tarafından 2010 Nisan ayında ...
 
@@ -223,6 +249,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/5295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430133000)
+
 Davalılar vekili; davanın reddedilmesi gerektiğini savunmuştur.
 
 Mahkemece, Adli Tıp Kurumu Genel Kurulu'nun 22/05/2014 tarihli raporu ile aktüerya bilirkişisinin 25/05/2015 tarihli raporunun hükme esas alındığı gerekçesiyle davacı ... yönünden davanın kısmen kabulüne, davaya konu kaza nedeniyle davacı ...'ın sürekli iş göremezliğinin bulunmadığı, geçici iş göremezlik süresinin 12 ay olduğu, davacı ... ve ...'ın kişi varlığı değerlerinin zedelenmediği, davacıların manevi bütünlüklerinin ihlal edilmediği gerekçesiyle de adı geçenler yönünden davanın reddine karar verilmiştir.
@@ -234,6 +262,8 @@ Dosya kapsamından, davaya konu trafik kazası neticesinde davacı ...'ın basit
 SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davacılar ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/8070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352815600)
 
 Davacı, bel ağrıları nedeni ile ... ... Tıp Merkezine başvurduğunu, muayene ve teşhisin davalı Dr.... tarafından yapılarak bel fıtığı teşhisi konulduğunu ve ameliyat olması gerektiğinin bildirildiğini, Dr....'nın el becerisi iyi olan Prof. Dr. ... ...’ı tavsiye ederek, ameliyatı davalı ... ...
 
@@ -250,6 +280,8 @@ Dava, önerilen ve uygulanan bel fıtığı ameliyatına, el becerisine güvenil
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/5225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372752300)
 
 Davacı vekili; davalının sevk idaresindeki otobüsün 28/03/2013 tarihinde trafik kazası yaptığını, davalının kusurlu olduğunu, müvekkilinin bu kazada yaralandığını, tedavi sürecinde sahibi olduğu dükkanını açamadığını, ileri sürerek 20.000,00TL manevi tazminatın davalıdan tahsilini talep etmiştir.
 

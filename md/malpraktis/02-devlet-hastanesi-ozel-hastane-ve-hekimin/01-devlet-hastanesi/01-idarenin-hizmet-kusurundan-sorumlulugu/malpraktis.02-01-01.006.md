@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/3011 E., 2025/2553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193212400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -34,6 +36,8 @@ Davacılar tarafından, her ne kadar dava konusu olay nedeniyle uğradıkları m
 Gerek olay sonrası alınan ifade tutanaklarında yer alan beyanlar gerekse hastane raporlarının da içerisinde yer aldığı dosya kapsamında bulunan bilgi ve belgelerin bir arada değerlendirilmesinden söz konusu olayın idare ajanlarının dikkatsizlik ve tedbirsizliğinden ileri geldiği anlaşıldığından oluşan zararın "hizmet kusuru" kapsamında giderilmesi gerektiğinden temyize konu ısrar kararının belirtilen gerekçeyle bozulması gerektiği düşüncesiyle çoğunluk kararına gerekçe yönüyle katılmıyorum.
 
 ## Danıştay 10. D. 2021/5106 E., 2025/2525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170128500)
 
 Davalı Sağlık Bakanlığı tarafından, dava konusu düzenlemede kamu yararına, üst hukuk normlarına ve tıbbi gerekliliklere bir aykırılık bulunmadığından davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
@@ -52,6 +56,8 @@ Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin eki "Sadece Yatarak Tedav
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2480 E., 2025/2339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194835200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun incelenmesinden davacıların müşterek çocuklarının ölümünde davalı idarenin hizmet kusurunun bulunduğu, olay nedeniyle uğranılan maddi ve manevi zararın davalı idare tarafından tazmini gerektiği sonucuna varıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -66,6 +72,8 @@ Davanın kabulüne ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2791 E., 2025/2260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192764700)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ...tarih ve E:...
 
 …
@@ -79,6 +87,8 @@ Bununla birlikte, dava dosyasında yer alan, davacıların ihbar ve şikayeti ü
 
 ## Danıştay 10. D. 2022/8250 E., 2025/2256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222431600)
+
 Davalı idarenin davanın konusuz kaldığı yolundaki savunmasının öncelikle değerlendirilmesi gerekmektedir.
 
 …
@@ -91,6 +101,8 @@ Davalı idarenin davanın konusuz kaldığı yolundaki savunmasının öncelikle
 Ayrıca, karar tarihinde yürürlükte bulunan 03/10/2024 tarih ve 32681 sayılı Resmî Gazete'de yayımlanan Avukatlık Asgari Ücret Tarifesi'nin 15. maddesinin birinci fıkrasında, Danıştayda ilk derecede görülen davalarda birinci savunma dilekçesi süresinin bitimine kadar anlaşmazlığın feragat, kabul, davanın konusuz kalması ya da herhangi bir nedenle ortadan kalkması veya bu nedenlerle davanın reddine karar verilmesi durumunda Tarife'de yazılı ücretin yarısına …
 
 ## Danıştay 2. D. 2021/17616 E., 2025/2147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181382600)
 
 DAVALI İDARELERİN SAVUNMASI :
 
@@ -110,6 +122,8 @@ Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği'nin 5. maddesinin 1. fıkras�
 
 ## Danıştay 2. D. 2021/17470 E., 2025/2142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181353300)
+
 Sağlık Hizmetleri Temel Kanunu'nun Ek 17. maddesinde; Sağlık Bakanlığı ve bağlı kuruluşlarına ait sağlık kurum ve kuruluşlarında görev yapan tabip ve uzman tabipler ile 5258 sayılı Aile Hekimliği Kanunu hükümlerine göre istihdam edilen aile hekimlerinin, her yıl Bakanlıkça uygun görülmek şartıyla yetmiş iki yaşına kadar çalışabilecekleri hükme bağlanmıştır.
 
 5258 sayılı Aile Hekimliği Kanunu'nun 3. maddesinin 2. fıkrasında; aile sağlığı çalışanlarının, aile hekimi tarafından belirlenen ve Sağlık Bakanlığı tarafından uygun görülen, kurumlarınca da muvafakatı verilen Bakanlık veya diğer kamu kurum ve kuruluşları personeli arasından seçeceği ve sözleşmeli olarak çalıştırılacakları, bu suretle eleman temin edilememesi halinde, Sağlık Bakanlığının, personelini bu hizmetler için görevlendirebileceği, ihtiyaç duyulması halinde, Türkiye'de mesleğini icra etmeye yetkili ve 657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendinin (4), (5) ve (7) numaralı alt bentlerindeki şartları taşıyan kamu görevlisi olmayan uzman tabip, tabip ve aile sağlığı çalışanlarının; Sağlık Bakanlığının önerisi, Maliye Bakanlığının uygun görüşü üzerine sözleşme yapılarak aile hekimliği uygulamalarını yürütmek üzere altmış beş yaşına kadar çalıştırılabileği hükmüne yer verilmiştir.
@@ -121,6 +135,8 @@ Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği'nin "Sözleşme yapılacak ai
 Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği'nin 8. maddesinin 1. fıkrasının (b) bendinin iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2021/1782 E., 2025/2092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169747800)
 
 DAVALILARIN SAVUNMALARI :
 Sağlık Bakanlığı tarafından; konunun, sadece evli çiftlerin çocuk sahibi olmalarına ilişkin olmadığı, aynı zamanda sağlık hizmetleri, soy bağı, özel hayata saygı kavram ve ilkeleri ile yakından ilişkili olduğu, aile ve dolayısıyla toplum üzerinde önemli etkilere sahip olduğu, bu yönüyle hukukun birçok dalının ilgi alanında bulunduğu, Türk Medeni Kanunu’nun soy bağına ilişkin düzenlemelerinin, soy bağında istikrarı sağlamayı, çocuğun çıkarlarını güvence altına almayı ve kamu düzeninin sağlanmasını amaçladığı, Türk Ceza Kanunu’nun çocuğun soy bağının değiştirilmesini veya gizlenmesini suç kabul ettiği, Bakanlığın, konuyu bu özel öneminin gerektirdiği hassasiyet çerçevesinde düzenlemesinin ve üst hukuk normlarının çizdiği sınırlar içerisinde Yönetmelikte gerekli tedbirlerin alınmasına yönelik müeyyideler öngörmesinin Anayasa’nın 2., 5., 17. ve 56. maddelerinin gereği olduğu, 30/09/2014 tarih ve 29135 sayılı Resmî Gazete'de yayımlanan Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkında Yönetmeliğin 19., 20. maddeleri ve Yönetmeliğin eki Ek/8 ÜYTE Uygulanacak Çiftlere Ait Bilgilendirilmiş Muvafakat Formu'nda yer alan düzenlemeler gereği her iki eşin
@@ -134,6 +150,8 @@ Bu nedenle, yukarıda belirtilen gerekçelerle davanın reddine karar verilmesi 
 
 ## Danıştay 10. D. 2022/197 E., 2025/2072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169842900)
+
 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun’un ek 13. maddesinin (h) bendinde, "Tıbbi görüntüleme teknisyeni/teknikeri; sağlık meslek liselerinin ve ön lisans seviyesindeki tıbbi görüntüleme programlarından mezun; tıbbi görüntüleme yöntemleri ile görüntü elde eden ve kullanıma hazır hale getiren sağlık teknisyeni/teknikeridir." şeklinde tanımlanmıştır.
 
 1219 sayılı Kanun'un ek 13. maddesi ile 11/10/2011 tarih ve 663 sayılı -dava konusu asıl Yönetmeliğin yayımı tarihi olan 22/05/2014 tarihindeki adıyla- Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin -yine aynı tarihte yürülükte olan- 40. maddesi hükümlerine dayanılarak çıkarılan "Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmelik" 22/05/2014 tarih ve 29007 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmiştir.
@@ -146,6 +164,8 @@ Anılan Yönetmeliğin 1. maddesinde, Yönetmeliğin amacının, sağlık meslek
 
 ## Danıştay 10. D. 2022/2440 E., 2025/2065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169845000)
+
 09/07/2018 tarihli mükerrer Resmî Gazete’de yayımlanan 703 sayılı Kanun Hükmünde Kararname ile mülga Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin; "Düzenleme yetkisi" başlıklı 40. maddesinde, "Bakanlık ve bağlı kuruluşlar görev, yetki ve sorumluluk alanına giren ve önceden kanunla düzenlenmiş konularda idarî düzenlemeler yapabilir." hükmü yer almıştır.
 
 10/07/2018 tarih ve 30474 sayılı Resmî Gazete'de yayımlanan 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin, Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğünün görevlerini düzenleyen 355. maddesinin 1. fıkrasının (a) bendinde; her türlü koruyucu, teşhis, tedavi ve rehabilite edici sağlık hizmetlerini planlamak, teknik düzenleme yapmak, standartları belirlemek ve bu hizmetler ile sunucularını sınıflandırmak, bununla ilgili iş ve işlemleri yaptırmak, (c) bendinde, kamu ve özel hukuk tüzel kişileri ile gerçek kişilere ait sağlık kurum ve kuruluşlarına izin vermek ve ruhsatlandırmak, bu izin ve ruhsatları gerektiğinde süreli veya süresiz iptal etmek, görevlerine yer verilmiş, aynı Kararname'nin 508. maddesinde de, Bakanlıklara görev, yetki ve sorumluluk alanına giren konularda idari düzenlemeler yapabilme yetkisi tanınmıştır.
@@ -155,6 +175,8 @@ Anılan Yönetmeliğin 1. maddesinde, Yönetmeliğin amacının, sağlık meslek
 Dava konusu 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Tıp Merkezlerinde Yapılabilecek Cerrahi İşlemler Listesi (Liste-1)" başlıklı kısmının "Göz ve Adneksleri" başlığı altında yer alan cerrahi işlemlerden 259., 260., 268., 269., 270., 271., 273., 274., 275., 276., 277., 279., 281., 282., 283., 284., 285., 286., 287., 288., 289., 290., 291., 292., 293., 294., 295., 296., 297., 298., 299., 300., 301., 302., 303., 304., 305., 306. ve 307. sıradaki işlemlerin yanında yer alan (\*) işaretinin ve anılan Yönetmeliğin 2. maddesinin İPTALİNE …
 
 ## Danıştay 10. D. 2021/5799 E., 2025/2059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169758700)
 
 Anayasanın 56. maddesinin 1. fıkrasında, herkesin, sağlıklı ve dengeli bir çevrede yaşama hakkına sahip olduğu; 3. fıkrasında, Devletin, herkesin hayatını, beden ve ruh sağlığı içinde sürdürmesini sağlamak; insan ve madde gücünde tasarruf ve verimi artırarak, işbirliğini gerçekleştirmek amacıyla sağlık kuruluşlarını tek elden planlayıp hizmet vermesini düzenleyeceği; 4. fıkrasında da, Devletin, bu görevini kamu ve özel kesimlerdeki sağlık ve sosyal kurumlarından yararlanarak, onları denetleyerek yerine getireceği hükme bağlanmıştır …
 
@@ -170,6 +192,8 @@ Dava konusu, 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Aya
 
 ## Danıştay 10. D. 2021/7387 E., 2025/2058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170120100)
+
 Sağlık hizmetleri ile ilgili temel esasları belirlemek amacıyla yürürlüğe giren 3359 sayılı Sağlık Hizmetleri Temel Kanununun 2. maddesinde, bu Kanunun, Milli Savunma Bakanlığı hariç bütün kamu kurum ve kuruluşları ile özel hukuk tüzelkişileri ve gerçek kişileri kapsadığı; 3'üncü maddesinin 1'inci fıkrasının (a) bendinde, sağlık kurum ve kuruluşlarının yurt sathında eşit, kaliteli ve verimli hizmet sunacak şekilde Sağlık ve Sosyal Yardım Bakanlığınca, diğer ilgili bakanlıkların da görüşü alınarak plânlanacağı, koordine edileceği, mali yönden destekleneceği ve geliştirileceği; (c) bendinde, bütün sağlık kurum ve kuruluşları ile sağlık personelinin ülke sathında dengeli dağılımı ve yaygınlaştırılmasının esas olduğu, sağlık kurum ve kuruluşlarının kurulması ve işletilmesinin bu esas içerisinde Sağlık ve Sosyal Yardım Bakanlığınca düzenleneceği; (e) bendinde, tesis edilecek eğitim, denetim, değerlendirme ve oto kontrol sistemi ile sağlık kuruluşlarının tespit edilen standart ve esaslar içinde hizmet vermesinin sağlanacağı;
 9'uncu maddesinin (c) bendinde, bütün kamu ve özel sağlık kuruluşlarının tesis, hizmet, personel, kıstaslarını belirlemeye, sağlık kurum ve kuruluşlarını sınıflandırmaya ve sınıflarının değiştirilmesine, sağlık kuruluşlarının amaca uygun olarak teşkilatlanmalarına, sağlık hizmet zinciri oluşturulmasına, hizmet içi eğitim usul ve esasları ile sağlık kurum ve kuruluşlarının koordineli çalışma ve hizmet standartlarının tespiti ve denetimi ile bu Kanunla ilgili diğer hususların Sağlık ve Sosyal Yardım Bakanlığınca çıkarılacak yönetmelikle tespit edileceği belirlenmiştir.
 
@@ -180,6 +204,8 @@ Sağlık hizmetleri ile ilgili temel esasları belirlemek amacıyla yürürlüğ
 Dava konusu 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Tıp Merkezlerinde Yapılabilecek Cerrahi İşlemler Listesi" başlıklı kısmının "Göz ve Adneksleri" başlığı altında yer alan cerrahi işlemlerden 268., 269., 270., 271., 273., 274., 275., 276., 277., 279., 281., 282., 283., 284., 285., 286., 287., 288., 289., 290., 291., 292., 293., 294., 295., 296., 297., 298., 299., 300., 301., 302., 303., 304., 305., 306. ve 307. sıradaki işlemlerin yanında yer alan (\*) işaretinin ve (\*) işaretli işlemlerin B ve C tipi tıp merkezlerinde yapılamayacağına dair açıklamanın İPTALİNE …
 
 ## Danıştay 10. D. 2021/5228 E., 2025/2057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182833200)
 
 Davacı tarafından, Evde Bakım Hizmetleri Hakkındaki Yönetmelik ile Geleneksel ve Tamamlayıcı Tıp Uygulamaları Yönetmeliğinin amaçlarının ortak olması birbirini tamamlayan niteliği nedeniyle evde bakım merkezi bünyesinde geleneksel ve tamamlayıcı tıp uygulaması yapılmasında bir engel bulunmadığı, geleneksel ve tamamlayıcı tıp uygulaması yapılmasında bir engel bulunmadığı, geleneksel ve tamamlayıcı tıp uygulamaları yapabilme eğitimine ve sertifikalarına sahip hekimlerin evde bakım merkezinde uygulama yapmalarına izin verilmeyerek mesleki uygulamalarının kısıtlandığı evde bakım merkezlerine dava konusu düzenlemede yer verilmemesi nedeniyle eksik düzenleme olduğu ileri sürülmektedir.
 

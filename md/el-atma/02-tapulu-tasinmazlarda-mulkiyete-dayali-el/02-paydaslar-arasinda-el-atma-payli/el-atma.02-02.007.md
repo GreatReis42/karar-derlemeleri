@@ -186,7 +186,7 @@ Mahkemece, davanın kısmen kabulü ile davalıların 124 ada 6 parsel sayılı 
 
 …
 
-Yukarıda açıklanan ilkeler ışığında somut olaya gelince; davacı tarafça davalıların, 124 ada 6 parsel sayılı taşınmaz ile komşu 5 ve 13 parsel sayılı taşınmazlar arasında bulunan dere yatağına taş doldurmak suretiyle müdahalede bulundukları ileri sürülerek müdahalenin önlenmesi ile birlikte bu taşların kaldırılması da talep edildiğinden dava konusu 124 ada 5 ve 13 parsel sayılı taşınmazların tüm kayıt maliklerinin davada davalı olarak yer alması zorunludur. Dava konusu taşınmazların ... kayıtlarının incelenmesinde ise 124 ada 5 parsel sayılı taşınmazda, davalılardan Zeynel Mutlu dışında yedi paydaşın daha bulunduğu, ancak bu paydaşların davaya katılımının sağlanmadığı anlaşılmaktadır.
+Yukarıda açıklanan ilkeler ışığında somut olaya gelince; davacı tarafça davalıların, 124 ada 6 parsel sayılı taşınmaz ile komşu 5 ve 13 parsel sayılı taşınmazlar arasında bulunan dere yatağına taş doldurmak suretiyle müdahalede bulundukları ileri sürülerek müdahalenin önlenmesi ile birlikte bu taşların kaldırılması da talep edildiğinden dava konusu 124 ada 5 ve 13 parsel sayılı taşınmazların tüm kayıt maliklerinin davada davalı olarak yer alması zorunludur. Dava konusu taşınmazların ... kayıtlarının incelenmesinde ise 124 ada 5 parsel sayılı taşınmazda, davalılardan ... dışında yedi paydaşın daha bulunduğu, ancak bu paydaşların davaya katılımının sağlanmadığı anlaşılmaktadır.
 
 …
 

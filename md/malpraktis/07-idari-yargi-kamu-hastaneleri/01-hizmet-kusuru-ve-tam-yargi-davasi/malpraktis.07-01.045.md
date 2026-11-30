@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 11. D. 2010/8603 E., 2011/4211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45472500)
+
 12.5.2006 tarihli ve 26166 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Sağlık Bakanlığına Bağlı Sağlık Kurum ve Kuruluşlarında Görevli Personele Döner Sermaye Gelirlerinden Ek Ödeme Yapılmasına Dair Yönetmeliğin 4. maddesinin 1. fıkrasının (b) bendinde; 112 acil sağlık istasyonları "kuruluş", (c) bendinde, Bakanlığa bağlı ikinci basamak (entegre ilçe hastaneleri dahil) ve üçüncü basamak yataklı tedavi kurumları "kurum" olarak tanımlanmış, 5. maddesinin (y) bendinde, kurumlarda özellik arz eden riskli bölümlerin; ameliyathane, yoğun bakım, doğumhane, yeni doğan, süt çocuğu, yanık, diyaliz, acil servis-poliklinik, ruh sağlığı ve hastalıkları hastanelerinin psikiyatri servisleri ve kemik iliği nakil üniteleri olduğu, özellik arz eden riskli birimlerde kısmi süreli çalışan personelin, çalıştığı süre kadar riskli birimler için öngörülen katsayılar üzerinden değerlendirileceği, 5. maddesinin (jj) bendinde ise, kuruluşlarda sağlık müdürlüğü, sağlık grup başkanlıkları ile 112 acil sağlık hizmetlerinde çalışan personel ve o dönem eğitim faaliyetlerinde görevli eğiticilere il performans puan ortalamasının %10'u oranında ek puan verileceği kurala bağlanmıştır.
 
 Anılan Yönetmeliğin 5. maddesinin (y) bendinde; kurumlarda özellik arz eden riskli bölümler sayma yolu ile gösterilmiş ve bu birimlerde çalışan personelin, çalıştığı süre kadar riskli birimler için öngörülen katsayılar üzerinden değerlendirileceği, 5. maddesinin (jj) bendinde ise, kuruluş niteliğinde olan 112 acil sağlık hizmetlerinde çalışan personele il performans puan ortalamasının %10'u oranında ek puan verileceği belirtilmiş olup, 112 acil sağlık hizmetlerinde çalışan personel ile kurumlarda riskli birimlerde çalışan personele ödenecek ek ödeme oranları ayrı ayrı düzenlenmiştir. Buna göre Yönetmelikte kurumlarda özellik arz eden riskli bölümler için riskli birim ek ödeme katsayısı belirlendiği halde, kuruluşlar için bu yönde bir düzenleme yapılmadığı anlaşılmaktadır.
@@ -30,6 +32,8 @@ Bu durumda, yalnız kurumların acil -servis polikliniklerinde çalışan person
 Açıklanan nedenlerle; davalı idare temyiz isteminin kabulü ile Mahkeme kararının bozulmasına …
 
 ## Danıştay 10. D. 2007/6322 E., 2010/5981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18467700)
 
 Davacı tarafından, hukuka aykırı olduğu ileri sürülerek anılan İdare Mahkemesi kararının temyizen incelenip bozulması istenilmektedir.
 
@@ -44,6 +48,8 @@ Davacı tarafından, hukuka aykırı olduğu ileri sürülerek anılan İdare Ma
 Açıklanan nedenlerle, 2577 sayılı Yasanın 49. maddesi uyarınca davacının temyiz isteminin kısmen reddi kısmen ile ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının maddi tazminata ilişkin kısmının ONANMASINA; davacının temyiz isteminin kısmen kabulü ile anılan kararın manevi tazminat isteminin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2008/2007 E., 2010/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18468200)
 
 İdare Mahkemesince; davacılardan ...'ın 13.9.2000 tarihinde ... Hastanesinde epizyotomi uygulanarak normal yolla doğum yaptığı ve taburcu edildiği; 21.9.2000 tarihinde doğum sonrası kanama şikayeti ile tekrar hastaneye başvurması üzerine plesanta retansiyonu şüphesiyle müdahale edilerek bir gün sonra taburcu edildiği; 23.9.2000 ve 25.9.2000 tarihleri arasında tekrar hastaneye yatışının yapılarak doğum sırasında uterusun tamamen temizlenmediğinin anlaşılması üzerine kürtaj yapıldığı ve taburcu edildiği; bu olaydan yaklaşık 8 ay sonra 29.5.2001 tarihinde bağırsak kaslarını tutamama şikayeti ile tekrar hastaneye başvurması üzerine yapılan muayenede vajende rektumu da içine alacak şekilde büyük bir yırtık olduğunun tespit edildiği; bu durumun düzeltilmesi amacıyla ... Hastanesinde yapılan ameliyatın sonuç vermemesi üzerine davacının …
 
@@ -75,6 +81,8 @@ Açıklanan nedenlerle, Danıştay Başsavcılığının kanun yararına temyiz 
 
 ## Danıştay 10. D. 2005/3719 E., 2007/4316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18343700)
+
 Ayrıca Adli Tıp 3. İhtisas Kurulu tarafından düzenlenen raporda; davacılar murisine uygulanan tedavinin yerinde olduğu, sağlık personeline yüklenecek bir kusur olmadığı belirtilmekle birlikte, yoğun bakım ünitesinin şartları konusunda değerlendirme yapılmamakta; ancak, ölüm olayının yoğun bakımdaki davacılar murisinin maskesini çıkarması sonucunda oluştuğu ifade edilmektedir. Bu nedenle, olayla ilgili Yüksek Sağlık Şurası kararına itibar edilmesi gerekmektedir.
 
 İdare Hukuku ilkeleri ve Danıştay'ın yerleşik içtihatlarına göre, sunulan hizmetin riskli bir nitelik taşıdığı durumlarda, idarenin tazmin yükümlülüğünün doğması için, zararın, idarenin "ağır hizmet kusuru" sonucu meydana gelmiş olması gerekmektedir. Bünyesinde risk taşıyan hizmetlerden olan sağlık hizmeti nedeniyle uğranılan zararın tazmini de, kural olarak, ancak idarenin ağır hizmet kusurunun varlığı halinde mümkündür.
@@ -84,6 +92,8 @@ Ayrıca Adli Tıp 3. İhtisas Kurulu tarafından düzenlenen raporda; davacılar
 Açıklanan nedenlerde; davacılardan …'nin temyiz isteminin kabulü ile ... İdare Mahkemesinin … tarih, E:…, K:… sayılı kararının …'nin manevi tazminat isteminin reddine yönelik kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2005/896 E., 2007/899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18310300)
 
 Düşüncesi : Sağlık hizmetinin kusurlu işletilmesinden, yani idari eylemden kaynaklanan zararın tazmini istemiyle 2577 sayılı Yasanın 13.maddesi uyarınca açılan davada, idari işlemden kaynaklanan zararlara ilişkin tazminat davalarında uygulanacak olan 2577 sayılı Yasanın 12.maddesi uyarınca süre hesabı yapılarak, davanın süre yönünden reddi yolunda verilen mahkeme kararında hukuka uyarlık bulunmamaktadır.
 
@@ -102,6 +112,8 @@ sayılı raporuyla ortaya çıktığı dikkate alındığında, davacıların ku
 Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesine uygun bulunan davacılar temyiz isteminin kabulüne, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 10. D. 2003/2606 E., 2006/2572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17318900)
 
 Davanın incelenmesinden, …
 
@@ -133,6 +145,8 @@ Açıklanan nedenler ile davacıların temyiz isteminin reddiyle 2577 sayılı K
 
 ## Danıştay 10. D. 1997/4741 E., 1999/1950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17388900)
+
 Düşüncesi : 7.3.1993 tarihinde davalı idareye bağlı hastanede görevli doktorların teşhis ve tedavideki kusurları sonucu uğranılan maddi ve manevi zararın tazmini istemiyle açılan davada; öncelikle, davalı idarenin istihdam ettiği personelince yürütülen sağlık hizmetinin işleyişindeki kusurun varlığının ortaya konulması gerekmektedir.
 
 Adli Tıp Genel Kurulunca alınan en son kararda; hastayı muayene eden üç doktorun herbirinin ayrı ayrı 2/8 oranında kusurlu bulunduğu, geriye kalan kusurun hekimlere atfedilemeyecek diğer nedenlere bağlı olduğu yolunda görüş belirtildiğinden ölüm olayının meydana gelmesindeki kusur oranları araştırılmaksızın eksik incelemeye dayalı olarak verilen kararın bozulması gerektiği düşünülmektedir.
@@ -142,6 +156,8 @@ Adli Tıp Genel Kurulunca alınan en son kararda; hastayı muayene eden üç dok
 Açıklanan nedenle, tarafların temyiz isteminin kabulü ile ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararın bozulmasına; dosyanın yeniden bir karar verilmek üzere adıgeçen Mahkemeye gönderilmesine 27.4.1999 tarihinde oybirliğiyle karar verildi.
 
 ## Danıştay 8. D. 1995/4021 E., 1998/145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17496500)
 
 İstemin Özeti : Uzman diş tabibi olan davacının kendisine tabip olmayan uzmanlar düzeyinde ödenen özel hizmet tazminatının uzman tabipler düzeyinde ödenmesi isteminin reddine ilişkin işlemin iptali ve eksik ödenen miktarın tarafına ödenmesine hükmedilmesi istemiyle açılan davada;
 1219 sayılı Tababet ve Suabatı Sanatlarının Tarzı İcrasına Dair Yasanın 30. maddesindeki, Türkiye Cumhuriyeti dahilinde dişçilik sanatını icra ve diş tabibi ünvanını taşıyabilmek için Türk olmak ve Türkiye Darülfünuna Dişçi Mektebinden diploma almak lazımdır, hükmü uyarınca diştabibi ünvanını kazanan davacının, yine aynı yasanın 8. ve 9. maddesi uyarınca çıkarılan Tababet uzmanlık Tüzüğü hükümleri uyarınca uzmanlık belgesine sahip olduğu, Tababet Uzmanlık Tüzüğünün 30. maddesinin 1. fıkrasında, uzmanlık belgesi alan tabip ve diş tabiplerinin kamu ve özel sektöre ait klinik, enstitü, labaratuvar veya diğer sağlık kurumlarında uzmanlıkları ile ilgili tıbbi faaliyette bulunmak ve mesleklerini serbest olarak uygulamak yetkisine sahip olduklarının belirtildiği, 2. fıkrasında ise hasta muayene ve tedavisi yapamayacak olan ve bu tüzük hükümlerine göre uzman olanların belirtildiği, 2. fıkra hükmü çerçevesinde hasta muayene ve tedavisi yapacak olan uzmanların tabip ve diş tabipleri olduğu, tüzüğün 6. maddesinin B bendi a fıkrasının ortodonti ve diş protezi uzmanlık eğitimi için diş hekimliği fakültesi ya da diş hekimliği yüksek okulu mezunlarını, hasta tedavi ve muayene edemeyecek olanlar
@@ -156,6 +172,8 @@ sayılı kararının; işlemde hukuka aykırılık bulunmadığı öne sürüler
 İdare Mahkemesince verilen kararın dayandığı gerekçe Usul ve Yasaya uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın onanmasına ve yargılama giderlerinin temyiz isteminde bulunan üzerinde bırakılmasına 22.1.1998 gününde oybirliği ile karar verildi.
 
 ## Danıştay 10. D. 1994/1725 E., 1995/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17727600)
 
 Davacı; Ocak 1989 - Nisan 1989 tarihleri arasındaki sürede 17 kişinin gözünü kaybettiği, kullanılan araç ve gereçlerin imha edildiği, Sağlık Şurası kararının iddialarını karşılamaktan uzak ve yetersiz olduğu, Sağlık Şurası Üyeleri içinde ... Tıp Akademisi Okul Komutanının da yer aldığı, Sağlık Şurası Kararının kendisine tebliğ edilmediği …
 

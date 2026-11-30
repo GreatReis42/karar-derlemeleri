@@ -137,6 +137,8 @@ Ankara 8. Asliye Ticaret Mahkemesi'nin 07/12/2022 tarih 2022/155 Esas 2022/660 K
 
 ## İstanbul BAM 12. HD 2026/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204854800)
+
 Dava, hisse devir sözleşmesinden kaynaklanan alacağın tahsili istemiyle başlatılan takibe yönelik itirazın iptali ile sözleşme kapsamında ilave faiz alacağının tahsili istemine ilişkindir.
 
 …
@@ -183,6 +185,8 @@ Muğla Asliye Ticaret Mahkemesi'nin 28.04.2023 tarih ve 2022/895 Esas, 2023/289 
 
 ## İstanbul BAM 3. HD 2026/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193001300)
+
 Bir yıllık süre içinde açılan dava, teknik anlamda bir itirazın iptali davasıdır ve ancak bir yıl içinde açılan davanın kazanılması hâlinde borçlunun itirazı iptal edilmiş olur. Bunun üzerine, alacaklı, itiraz ile durmuş olan icra takibine devam edilmesini (yani haciz) isteyebilir. İcra inkâr tazminatına da, yalnız bir yıl içinde açılmış olan itirazın iptali davasında hükmedilebilir. İtiraz kendisine tebliğ edilmeden alacaklının, itirazın iptali davası açması ya da itirazın kaldırılması yoluna başvurması mümkündür. İtiraz kendisine tebliğ edilmeden icra hukuk mahkemesine itirazın kaldırılması için başvuran alacaklının, artık icra hukuk mahkemesine başvuru tarihi itibariyle itirazı tam olarak öğrendiği ve itirazın iptali davası açma süresinin de bu tarihte başlayacağı,Dairemizin yerleşik içtihatları ile kabul edilmektedir. Ancak bu husus, Daire önüne gelen konuda, uyuşmazlık teşkil etmemektedir.
 Öte yandan alacaklının, borçlunun itirazının kendisine tebliğinin usulsüz olduğu iddiasıyla icra hukuk mahkemesine başvurması, itirazın tebliğinin usulsüz olduğuna karar verilmesi durumunda, alacaklının itirazı öğrendiğini beyan ettiği tarihin, itirazın tam olarak öğrenildiği tarih olarak kabul edileceğine dair kararlar da bulunmaktadır. Ancak bu husus da, Daire önüne gelen konuda, uyuşmazlık teşkil etmemektedir.Kanun hükmünde gösterilen bir yıllık süre, hak düşürücü süredir.Hak düşürücü süre, sahibinin hakkın korunması için kanun veya sözleşme ile öngörülen süre içerisinde belirlenen eylem veya işlemleri yapmaması nedeniyle hakkının sona ermesi sonucunu doğuran süredir. Hak düşürücü sürelerin kanunla düzenlenmesi asıldır.Tarafların sözleşme ile hak düşürücü süreleri belirlemeleri, bu süreleri değiştirmeleri veya ortadan kaldırmaları mümkün değildir. Hak düşürücü süreler, hakkı tamamen sona erdiren, yok eden, düşüren sürelerdir. Hak sahibi alacaklı, kanunla veya sözleşme ile belirlenen süre içerisinde öngörülen eylem veya işlemleri yapmadığı takdirde o hak tamamen ortadan kalkmakta, silinmekte, düşmektedir.
 
@@ -209,6 +213,8 @@ Bakırköy 2. İcra Dairesinin ... E. sayılı dosyası incelendiğinde; alacakl
 Açıklanan nedenlerle; ilk derece mahkemesi kararı usul ve yasaya uygun olduğundan davalı vekilinin istinaf başvurusunun HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2025/2060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188504200)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili davacı tarafından davalı ...'in müşterek ve müteselsil kefaletiyle ...Şti. lehine açılan ve kullandırıları kredi hesaplarının 30.04.2019 tarihi itibariyle kapatıldığını, kredi hesaplarının kapatıldığı ve borcun ödenmesi gerektiği hususlarını içeren ihtarın Gebze... Noterliğinin 02.05.2019 tarih ve ... yevmiye numaralı ihtarnamesi ve ekinde hesap özeti ile borçlulara tebliğ edildiğini ancak ödeme yapılmadığını, borçlular ... ve ...Şti.aleyhine İstanbul 34.
 

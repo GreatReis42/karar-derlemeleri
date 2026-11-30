@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2023/1729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899217500)
+
 Hükmün davalı tarafça istinafı üzerine dairemizce yapılan inceleme sonunda tesis olunan 2020/1248 Esas - 2021/3185 Karar nolu 29/11/2021 tarihli ilamda; "Dava, İİK 72/3 md ne dayalı menfi tespit talebine dayalıdır. Davacının ,davalıdan ... nolu tesisat ile elektrik satın aldığı, 18/02/2010 tarihinde 17 maddeden oluşan sözleşmenin imzalandığı, ... seri nolu sayaç ile elektrik almakta iken , davalı yetkilileri tarafından söz konusu sayacın incelenmek üzere söküldüğü ve yerine ... markalı ... seri nolu sayacın takıldığı, tespite istinaden 02/05/2014- 30/04/2015 tarihlerini kapsayan 101.182 kWh ilave tüketim hesabı ile 38.193,90 TL tutarında fatura tanzim edildiği, faturanın öden- memesi üzerine davacı aleyhine İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası üzerinden takibe girişildiği, takibin itirazsız kesinleştiği, Davacının eldeki dava ile, İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı dos- yası ile takibine girişilen fatura nedeniyle borçlu olmadığını, haciz baskısı altında ödeme yapmak zorunda kaldığını beyanla menfi tespit talebinde bulunduğu anlaşılmaktadır.İlk derece mahkemesince , davacıya ait abonelik sözleşmesi ile dayanak kimlik ve vergi levhası, kWh endeks kaydı, TL ekstresi , tahsilat listesi,icra ödeme bilgisi davalı kurumdan celp edil- miş dava konusu uyuşmazlığa ilişkin rapor aldırılmak üzere dosya elektrik mühendisi bilirkişi ...'na tevdi edilmiştir. Bilirkişi 25/02/2019 tarihli ön raporunda:"dava konusu sayaca ait Sayaç Değiştirme Tutanağı , sökülüp laboratuvarda incelenen sayaca ait Sayaç Muayene Talep ve Sonuç Formu, dava- cıya tahakkuk ettirilen 38.193,90 TL'ye ait hesap bülteni ve sayaç değiştirme tarihinden 24 ay geri ve 12 ay ileri tarihlerdeki gerek TL bazında ,gerekse kW-TL bazında tüketim ekstrelerinin celbinin gerektiği" belirtilmiştir.
 
@@ -30,6 +32,8 @@ Esas sayılı dos- yası ile takibine girişilen fatura nedeniyle borçlu olmad�
 ve Sonuç Formu'nun dosya celbinin gerektiği ,davalı bu belgeleri sunamadığından dava- cının takip konusu borçtan sorumlu olmaması gerektiği yönünde görüş bildirilmiş ve mahkemece bu rapor esas alınarak hüküm kurulmuştur.Ancak ,Sayaç Değiştirme Tutanağı ile sökülüp laboratuvarda incelenen ... nolu sayaca ait Sayaç Muayene Talep ve Sonuç Formu"nun dava dosyasına celp edilmediği anlaşılmaktadır. Buna göre ,davalı ... şirketi ile dava dışı dağıtım şirketi ...'a ayrı ayrı müzekkere yazılarak , davacının ... nolu tesisatında kullandığı ... seri nolu sayacın değiştirilmesine ilişkin Sayaç Değiştirme Tutanağı ile sökülüp laboratuvarda incelenen ... nolu sayaca ait Sayaç Muayene Talep ve Sonuç Formu'nun dosyaya celbi, bundan sonra dosya içeri- ğine göne davacının sayacının dava konusu dönemde eksik tüketiminin bulunup bulunmadığı, yürür- lükte bulunan mevzuat gereğince tahsili gereken eksik tüketim bedeli ve borçlu olmadığı kısmın tespiti ile hasıl olacak sonuca göre karar tesisi gerekirken eksik inceleme ve yetersiz bilirkişi rapo- runa dayalı hüküm tesisi usul ve yasaya aykırı bulunmuştur. "denilerek davalının istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964859500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 16/11/2022 tarih ve 2022/472 Esas - 2022/769 Karar sayılı kararı ile; " Dava, petrol bayili sözleşmesi ile ilgili, davacıya ait teminat mektuplarının davalı tarafça tazmin edilmesi ve bunun İstanbul 5. Asliye Ticaret Mahkemesi'nin 2014/409 Esas sayılı kesinleşen kararı ile borçtan mahsup edilmesi gerekmesine rağmen mahsup yapılmayarak İstanbul ...
 
@@ -43,6 +47,8 @@ Aynı Kanunun 115. maddesine göre Mahkeme, dava şartlarının mevcut olup olma
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 21. Asliye Ticaret Mahkemesi'nin 16/11/2022 tarih ve 2022/472 Esas - 2022/769 Karar sayılı kararının 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/1703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949294600)
 
 Toplanan deliller ve alınan bilirkişi raporları bir bütün olarak değerlendirildiğinde; sözleşme uyarınca tarafların edimlerini karşılıklı olarak ifa etmeleri gerektiği, davalı tarafından edimin kısmen ifa edildiği, kısmen ifa edilmeyen edim yükümlülüğü bakımından davalının karşı taraftan edimin ifasını beklemekte haklı olduğu, zira çeklerin sözleşme tarihinden sonraki tarihlere ve yaklaşık birer ay ara ile keşide tarihi verilmesi suretiyle bir nevi çeklere vade kazandırılarak davalıya verildiği, davalının düzenlediği faturaların tarihleri göz önüne alındığında, çeklerin vade tarihlerinden önce davalının fatura düzenlediği, fatura konusu malların usulüne uygun sevk irsaliyeleri ile davacıya teslim edildiği, davacının hukuki işlemlerine konkordato sürecinde nezaret eden konkordato komiserlerinin altında imzası bulunan görüşme tutanağına göre toplam 104.185,32-TL tutarında malın davacıya teslim edildiği sabit olup, bu tutarın davalının ticari defterlerindeki alacak tutarı ile birebir uyumlu olduğu, vadeleri yahut ibraz müddeti gelen çeklerin kısım kısım davacı tarafından ödenmesi gerektiği, karşı tarafın edimini kısmen dahi olsa yerine getirmediği bir noktada davalıdan kendisine düşen
 edim yükümlülüğünün tamamını ifa etmesinin beklenemeyeceği, davacının çekle ödemeyi taahhüt ettiği sözleşme bedelinin kısmen dahi olsa ödeme yapmaması nedeniyle davalının mal tedarikini durdurmasının ticari hayatın gereklerinden olduğu, davacının konkordato talebi kapsamında mahkemece geçici mühlet ve kesin mühlet kararı verilmesinin tek başına davalının edim yükümlülüklerinin kalan kısmını yerine getirmekten kaçınması noktasında bir gerekçe oluşturmadığı ancak kısmen de olsa, karşı edimin yerine getirilmesinin davacıdan beklenmesinin ticari hayatın sürat ve güven kuralları gereği olduğu, vadesi gelen çeklerle ilgili sözleşmesel ilişkinin devam ettirilebilmesi ve davalıdanmal tedarikinin sürdürülmesi bakımından ödeme yapılmasına konkordato komiser heyetinin gözetim ve nezareti altında devam edilmesinde yasal bir engel bulunmadığı, kaldı ki bu hususta geçici mühlet ve kesin mühlet kararı veren mahkemeden talepte bulunulabileceği gözetildiğinde, davacının verilen çekler nedeniyle borçlu olmadığının tespiti istemi yerinde olmadığı gibi mal tedarikinde yaşanan kesinti nedeniyle uğranılan zararlardan davalı tarafın sorumlu tutulmasının ve bu suretle davacının sözleşmeye aykırılık
@@ -66,6 +72,8 @@ Esas dava, menfi tespit davası olup, mahkemece, Davacının 02/10/2015 tarihli 
 
 ## İstanbul BAM 14. HD 2023/1675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963221700)
+
 Esas s ayılı dosyası ile icra takibi başlatıldığı ancak gerek keşideci gerekse ... adına mal varlığına rastlanılmadığı, alacağın tahsilinin mümkün olmadığının anlaşıldığı, araştırmalar neticesinde dava dışı ...ın tüm malvarlığını eşi davalı ... üzerine yaptığının tespit edildiği, ...'ın halen araştırma görevlisi olarak çalıştığı, fabrika binası ve arsa niteliğindeki taşınmazı edinebilmesinin mümkün olmadığına dair iddialarda bulunularak İİK 283.maddesi gereğince iptal ve tescile gerek kalmaksızın haciz ve satış istenebilmesi yönünden hüküm kurulmasını, aksi halde dava konusu taşınmazın tapusunun iptali ile ... adına tescilini talep ettiği, davacının ise iş bu menfi tespit davasını açmış olduğu anlaşılmıştır. 30.01.2019 tarihli bilirkişi raporunda; davalının 2016-2017 yıllarına ait ticari defterlerinden yevmiye ve kebir defterlerinin e-defter olarak bilgisayar ortamında açılış ve kapanışlarının yapılarak süresinde e-defter beratlarının yaptırılmış olduğu, envanter defterinin ise noter açılış onamasının süreleri içinde yaptırılmış olduğunun tespit edildiği, davalı şirketin ticari defterlerinde davacı ...-...
 PVC ile olan ticari ilişkisini 120 Alıcılar ana hesabında ve 120.07.039 kodlu "..." alt hesabında takip edildiğinin görüldüğü, açık hesap ekstresine göre; davalı ile davacının ticari ilişkilerine davalının davacıya kestiği 12.04.2016 tarih, 552.299,00 TL fatura ile başladığı, davalının faturaları ve davacının 13.04.2016 tarihindeki 972.000,00 TL çekle ödemesi, (Keşidecisi ... San. Ve Tic. Ltd. Şti olan ... Bankası Sefaköy İstanbul şubesine ait; 15.02.2017 tarihli, 194.000,00 TL bedelli, 15.03.2017 tarihli, 194.000,00 TL bedelli, 15.04.2017 tarihli, 194.000,00 TL bedelli, 15.05.2017 tarihli, 194.000,00 TL bedelli, 01.06.2017 tarihli, 196.000,00 TL çekler olmak üzere 972.000,00 TL). davacının davalıya kestiği; 03.06.2016 tarihli 14.455,00 TL ve 25.11.2016 tarih, 592.298,64 TL iade faturalarının davacının borcundan mahsubu sonrasında;
 
@@ -75,9 +83,13 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## Ankara BAM 13. HD 2023/1674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977276800)
+
 Ankara 12.Asliye Ticaret Mahkemesi ise; dava konusunun İİK 89. maddesi gereği 3. kişilere haciz ihbarnamesi göndermek sureti ile yapılan icra takibi neticesinde ödenen bedelin borçlu olmadığı gerekçesi ile istenmesine yönelik menfi tespit davası olduğu gözetildiğinde, emsal Yargıtay ve Bam İçtihatları gereğince, eldeki davada asliye hukuk mahkemesinin görevli olduğu gerekçesiyle karşı görevsizlik kararı vermiştir.
 
 ## İstanbul BAM 44. HD 2023/1663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977318100)
 
 13.10.2017 tarihli toplam 40.120,00 TL fatura alacağı yönünden yapılan incelemede, bu faturaya ilişkin olarak davacı tarafından 10.12.2017 tarihinde iade faturası düzenlendiği, bilirkişi raporunda da tespit edildiği üzere faturanın davacı defterlerine 20.10.2017 tarihinde kaydedildiği, 6102 sayılı TTK 21/2'ye göre fatura alan kişi aldığı tarihten itibaren 8 gün içinde faturanın içeriği hakkında itirazda bulunmamışsa bu içeriği kabul etmiş sayılacağı belirtildiğinden iade faturasının 8 gün geçtikten sonra düzenlendiği hususu da gözetildiğinde davacının iddiası subut bulmamıştır. Mahkemece davanın reddine dair verilen karar isabetlidir. Davalının istinafı yönünden yapılan incelemede davacı harca esas değer olarak 10.530,00 TL olarak gösterdiği, menfi tespit ve istirdat davasında nispi vekalet ücretine hükmedilmesi gerektiği, karar tarihi itibariyle AAÜT'ye göre hükmedilecek nispi vekalet ücreti maktu vekalet ücretinden az olamayacağından mahkemece 3.400,00 TL vekalet ücretine hükmedilmesi de hukuken yerindedir.
 Saptanan ve hukuksal durum bu olunca; tarafların dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşılmakla yapılan inceleme neticesinde davacı vekilinin ve davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -85,6 +97,8 @@ Saptanan ve hukuksal durum bu olunca; tarafların dayandıkları belgelere, huku
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 5. Asliye Ticaret Mahkemesi'nin 28/01/2020 tarih ve 2017/1168 E., 2020/76 K. sayılı kararına karşı davacı vekili ve davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/1575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946987500)
 
 Davacı vekili dava dilekçesinde özetle; davalının davacı aleyhine 24/12/2015 tarihinde Kayseri 6. İcra Dairesi'nin ...
 
@@ -104,6 +118,8 @@ Davacı vekili ile davalı vekilinin Kayseri 1.Asliye Ticaret Mahkemesi'nin 15/0
 
 ## İstanbul BAM 12. HD 2023/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950820000)
+
 Dava, istirdata dönüşen menfi tespit istemine ilişkin olup ipoteğin fekki de talep edilmektedir.
 
 …
@@ -119,6 +135,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2023/1462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956847800)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 5.Asliye Ticaret Mahkemesi'nin 24/03/2022 tarih ve 2011/1014 Esas - 2022/252 Karar sayılı kararıyla; "Somut olayda, davacı tarafın sahtecilik ve imza inkarı dikkate alınarak dosya imza incelenmesi için ATK gönderilmiş ve alınan 22/05/2018 tarihli ATK raporunda dava konusu 4 adet senetteki imzanın davacı ...'in eli ürünü olmadığı belirtilmiştir. Başka bir deyişle, imza inkarında bulunan ve ispat yükü üzerinde olan davacı/borçlu ... tarafından dava konusu 4 adet bono yönünden menfi tespite yönelik iddiasını ispat ettiği anlaşılmış, asıl dava yönünden davanın kısmen kabulüne, davacı-karşı davalı ...'in davalı-karşı davacı ...
 
 …
@@ -130,6 +148,8 @@ Mahkemece tarafların ticari defter ve kayıtları üzerinde yapılan bilirkişi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı/karşı davalı vekilinin istinaf talebinin KISMEN KABULÜNE, 2-İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 24/03/2022 tarih, 2011/1014 E- 2022/252 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045454200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "Mahkememizin 06.09.2023 tarih 2023/73 D. İş 2023/73 K sayılı kararı ile TTK 1352 ve devamı maddeleri gereğince 571.575,48 TL alacak ile sınırlı olmak üzere ...
 

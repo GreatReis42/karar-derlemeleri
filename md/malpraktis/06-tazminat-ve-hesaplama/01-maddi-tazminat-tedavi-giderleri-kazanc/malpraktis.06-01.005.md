@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175995300)
+
 Davacı vekili; müvekkilinin davalı hastaneye göğüs ağrısı şikayetiyle başvurusu sonucu yapılan biyopside göğsünde kitle tespit edildiği yönünde kendisine bilgi verildiğini, bunun üzerine diğer davalı doktor ... ile görüşmesinde müvekkiline acil olarak sol göğsün ameliyatla alınması gerektiği, aksi takdirde tümörün tüm vücuduna yayılacağının söylendiğini, müvekkilinin yazılan kanser ilaçlarını kullandığını, biyopsi tarihinden 6 gün sonra ameliyata alınarak sol göğsünün alındığını, organ kaybına uğradığını, vücudundan alınan parçanın patoloji incelemesi sonucunda atipik epitel bir doku olduğunun ve davalı hastanede davalı doktorlar tarafından yapılan teşhis ve ameliyatın hatalı olduğunun tespit edildiğini, müvekkilinin yanlış teşhis sonucu iş gücü kaybına uğradığını, çalışamadığı için geçim zorluğuna düştüğünü, depresyon geçirdiğini, evlilik hayatının bozulduğunu, psikolojisinin olumsuz etkilendiğini belirterek, 500.000,00 TL manevi tazminat ile fazlaya ilişkin haklar saklı kalmak kaydıyla 15.000,00 TL maddi tazminatın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş, 09.04.2024 tarihli ıslah dilekçesi ile maddi tazminat talebini, 325.690,00 TL
 maluliyet oranına göre yoksun kalınan kazanç kaybı, 2.804,00 TL çalışılamayan süredeki kazanç kaybı, 56.800,00 TL plastik cerrahi yöntem ile estetik (protez) meme operasyonu (sol meme onarımı) için gerekli olan, ameliyat ve tedavi masraf bedeli olmak üzere toplamda 385.294,00 TL olarak ıslah etmiştir.
 
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175137200)
+
 Davacılar vekili; müvekkillerinin çocukları davacı ...'in ateşlenmesi nedeni ile 08.05.2008 tarihinde davalılara müracaat ettiklerini, orada kendisine yapılan IM enjeksiyon uygulamasından sonra yürüme güçlüğü ile bacağında şiddetli ağrı oluştuğunu, başka bir sağlık kurulunda 1,5 ay süre ile tedavi gördüğünü, ancak sağ ayağı üzerine basamadığından tıp fakültesine sevk edildiğini, fizik tedavi uygulamasından da sonuç alınmadığını, bu nedenle kısmi iş göremezliğinin bulunduğu gibi, çektiği ağrı ve acılar nedeni ile yıprandıklarını ileri sürerek tedavi, yol vb. giderleri için 500,00 TL, ıslah ile 3.520,95 TL, ...'in iş göremezlik kaybı için 1.000,00 TL, ıslah ile 1.940.751,25 TL maddi, 20.000,00 TL manevi tazminat, diğer davacılar için de 5.000,00'er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 …
@@ -57,6 +61,8 @@ Davalı şirket vekili; davanın ve ıslahın zamanaşımına uğradığını, b
 
 ## Yargıtay 3. HD 2025/3635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160945700)
+
 Davacı vekili; müvekkilinin 18.08.2008 tarihinde Koroner Arter Rahatsızlığı nedeni ile davalı Hastaneye müracaat ettiğini, ilki 22.08.2008 tarihinde olmak üzere birçok defa davalı hastane ve doktorlar tarafından ameliyat edildiğini, ameliyatlar sonrası davacının ağrısı olduğunu ve ameliyat yerlerinden iltihap akıntısı geldiğini, yaklaşık 9 yıl kadar bu şekilde yaşamak zorunda kaldığını, 07.07.2017 tarihinde başka bir doktora tedavi olması sonucunda iyileştiğini, bu durumun özel hayatına olumsuz etkisi olduğunu, tedavi olmak için toplam 59.000,00 TL tedavi gideri sarf ettiğini, davacının tedavi gördüğü 01.09.2008-07.07.2017 tarihleri arası için iş göremezliğinin oluştuğunu ileri sürerek, 10.000,00 TL iş göremezlik ve 59.000,00 TL tedavi gideri olmak üzere maddi tazminata ve 200.000,00 TL manevi tazminata karar verilmesini talep etmiş; yargılama sırasında verilen 30.05.2022 tarihli ıslah dilekçesi ile iş göremezlik tazminatına ilişkin talebini 26.576,69 TL'ye yükseltmiştir.
 
 …
@@ -68,6 +74,8 @@ Hükme esas alınan 23.05.2022 tarihli hesap raporuyla tedavi gideri olarak dava
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca yukarıda 2.bentte belirtilen gerekçeyle davacı, 3.bentte belirtilen gerekçeyle davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/3579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158057500)
 
 Davacı vekili dava dilekçesinde; 23.04.2018 tarihinde davalıya ZMSS ile sigortalı aracın, davacının yolcu konumunda olduğu araçla karıştığı çift taraflı trafik kazası sonucu davacı yolcunun yaralanarak %5 oranında malul kaldığını, karşı aracın kazanın meydana gelmesinde kusurlu olduğunu, davalıya yapılan başvuruya cevap verilmediğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.000,00 TL sürekli ve 500,00 TL geçici iş göremezlik tazminatı ile 500,00 TL bakıcı gideri olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 3. HD 2025/2792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152226300)
+
 Davacılar vekili; müvekkillerinin Almanya’da yaşadıklarını, tatil için Kuşadası’na geldiklerinde 15 yaşındaki kızları ...’nın 12.08.2009 tarihinde arabanın üstünden düşerek kafasını yaraladığını, davalıyı hastaneye götürdüklerinde küçüğün kafasına dikiş atıldığını, bunun haricinde bir probleminin bulunmadığı belirtilerek taburcu edildiğini, ancak devam eden süreçte iki saat sonrasında küçüğün fenalaştığını ve devlet hastanesine kaldırıldığını, burada küçüğe beyin kanaması teşhisi konularak hemen ameliyata alındığını ve yoğun bakım da dahil olmak üzere toplam 10 gün hastanede kaldığını, sonrasında tedavisine Almanya’da devam ettiğini belirterek, davalı hastanece tedbirsiz davranılarak kontrol altında tutulması gerekirken taburcu edilmesi sebebiyle fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL maddi ve 20.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -101,6 +111,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428. maddesi gereğinc
 
 ## Yargıtay 3. HD 2025/2364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162899600)
+
 Bölge Adliye Mahkemesinin 15.09.2021 tarihli kararıyla; asıl davada yönünden, davalı vekilinin tedavi giderlerinin kısmen kabulüne dair verilen karara karşı yapmış olduğu istinaf başvurusunun, karar tarihi itibariyle karar kesin olduğundan usulden reddine, taraf vekillerinin manevi tazminatın kısmen kabulüne dair verilen karara karşı yapmış olduğu istinaf başvurularının esastan reddine; birleşen dava yönünden, taraf vekillerinin istinaf başvurularının kabulüne, birleşen davada verilen kararın kaldırılmasına, davanın yeniden görülmesi için dosyanın İlk Derece Mahkemesine gönderilmesine karar verilmiştir.
 
 …
@@ -108,6 +120,8 @@ Bölge Adliye Mahkemesinin 15.09.2021 tarihli kararıyla; asıl davada yönünde
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2025/2162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127643400)
 
 Davalı ... ... vekili cevap dilekçesinde; olayın oluş şekli ile kazada müvekkilinin kusurlu olduğu açık olup, müvekkilinin böyle bir kazaya neden olduğu için büyük üzüntü duyduğunu, tedavi giderlerinin SGK tarafından zararın ise sigorta şirketi tarafından karşılandığını, kaza nedeniyle müvekkilinin de ağır şekilde yaralandığını, kazanın oluş şekline bir itirazlarının olmadığını, müvekkilinin hız yapmadığını, araçta kaza nedeniyle oluşan değer kaybının gerçek zarar kapsamında kaldığını, kazada ... dışındakilerin basit tıbbi müdahale ile giderilebilecek şekilde yaralandığını, ...'ın ise aracının pert olması nedeniyle manevi tazminat talebinde bulunduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -122,6 +136,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacılar ... ve ... yön
 
 ## Yargıtay 3. HD 2025/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162453800)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; davalı ... vekilinin ve davalı ... vekilinin maddi tazminata yönelik istinaf başvurusunun usulden reddine davalılar vekillerinin manevi tazminata, davacı vekilinin manevi tazminata ve davalı hastane vekilinin maddi tazminata yönelik istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 353/1-b/1 maddesine göre esastan reddine, davacı vekilinin maddi tazminata yönelik istinaf talebinin kabulü ile Bursa 5. Asliye Hukuk Mahkemesinin 18.11.2021 tarihli ve 2011/615 E., 2021/468 K. sayılı kararının kaldırılmasına, 6100 sayılı Kanun'un 353/1/b/2 maddesine göre yeniden hüküm kurulmasına, davacının maddi tazminat talebinin; davalı ...Poliklinikleri A.Ş. (birleşme öncesi ...) bakımından kabulü, diğer davalılar ... ve ... bakımından kısmen kabulü ile, 78.490,89 TL iş göremezlik tazminatının;
 500,00 TL'sinin 07.04.2011 tarihinden itibaren işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen, bakiye 77,990,89 TL'sinin davalı ...Poliklinikleri A.Ş.'den 07.04.2011 tarihinden itibaren işleyecek yasal faiziyle birlikte tahsili ile davacı tarafa verilmesine, davalı ... ve ... hakkında bakiye talebin zaman aşımı nedeni ile reddine,7.750,00 TL tedavi giderinin; 500,00 TL'sinin 07.04.2011 tarihinden itibaren işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen, bakiye 7.250,00 TL'sinin davalı ...Poliklinikleri A.Ş.'den 07.11.2011 tarihinden itibaren işleyecek yasal faiziyle tahsili ile davacı tarafa verilmesine, davalı ... ve ... hakkında bakiye talebin zaman aşımı nedeni ile reddine, Manevi Tazminat Talebi Bakımından; davanın kısmen kabulü ile, 50.000,00 TL manevi tazminatın olay tarihi olan 07.04.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen alınarak davacıya verilmesine, davacı tarafın fazlaya ilişkin isteminin reddine şeklinde karar verilmiş; karara karşı, süresi içinde davacı vekili temyiz başvurusunda bulunmuştur.
 
@@ -130,6 +146,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170810200)
 
 Mahkemece bozmaya uyularak verilen karar, davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 25.03.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir …
 
@@ -151,6 +169,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/1401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162672600)
+
 Davacı vekili dava dilekçesinde; davalı ... nezdinde zorunlu mali sorumluluk sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile toplam 5.100,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini artırmıştır.
 
 …
@@ -166,6 +186,8 @@ Eldeki davada davalıya sigortalı aracın karıştığı kaza nedeniyle davacı
 Yukarıda (3) ve (4) numaralı bentlerde açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/1375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171634200)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın dava dışı araçla karıştığı trafik kazası sonucu sigortalı araçta yolcu olarak bulunan müvekkilinin yaralandığını, geçici ve sürekli iş göremezliğe uğradığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 4.000,00 TL sürekli iş göremezlik, 500,00 TL geçici iş göremezlik, 500,00 TL bakıcı giderinin davalıdan tahsilini talep etmiş, ıslah dilekçesiyle sürekli iş göremezlik yönünden talebini 62.216,24 TL'ye yükseltmiştir.
 
@@ -183,6 +205,8 @@ Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 3. HD 2025/980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142268200)
+
 Davalı vekili; ameliyatta matkap ucunun kırılması dolayısıyla müvekkiline kusur izafe edilemeyeceğini, matkap ucunun unutulmadığını, matkap ucunun kırılarak kaldığı yerden çıkartılmasının davacıya daha fazla zarar vereceği düşüncesiyle çıkartılmamasının tıbben doğru bir karar olduğunu, davacıda meydana gelen zararın iş kazası sonucu meydana gelmesi sebebiyle işvereni ve Sosyal Güvenlik Kurulu tarafından karşılanması gerektiğini savunarak, davanın reddini istemiştir.
 
 …
@@ -198,6 +222,8 @@ Dosyanın incelenmesi sonucunda, yargılama sırasında alınan bilirkişi rapor
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145479100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin eğlence sektöründe oryantal olarak çalıştığını, fiziki görünümündeki hoşnutsuzluk ve kaygıları nedeniyle kalçalarına davalı hastanede diğer davalı doktor ...’ın gerçekleştirdiği operasyonla silikon taktırdığını, ancak yapılan operasyondan sonra müvekkilinin kalçalarındaki şişme, morarma ve şiddetli ağrılardan dolayı hastanede tedavi görerek sağlığına kavuşmak için yeniden ameliyat olmak zorunda kaldığını, davalıların edimlerini gereği gibi ifa etmediklerini, ameliyattan önce müvekkiline ameliyat ve riskleri konusunda gerekli aydınlatma ve bilgilendirmeyi yapmadıklarını, davalı doktorun hiçbir teknik inceleme ve araştırma yapmaksızın müvekkilini ameliyat ederek yüksek özen yükümlülüğüne, meslek etik ve kurallarına aykırı davrandığını, her iki davalının kusurlu eylemleri nedeniyle müvekkilinin maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat, ilaç, hastane masrafları, yol vs. giderler için şimdilik 15.000,00 TL, müvekkilinin çalışamamasından kaynaklanan kazanç kaybı ve olumsuz sonuçlanan operasyon nedeniyle ekonomik geleceği sarsıldığından ileride uğraması muhtemel kazanç kaybı için
 şimdilik 8.000,00 TL, müvekkilinin eski hâline dönebilmesi için yapılacak tedavi ve her türlü tıbbî müdahale, ilaç vs. giderler için şimdilik 7.000,00 TL olmak üzere neticede 30.000,00 TL maddi tazminat ile davalıların kusurlu eylemlerinden dolayı başarısızlıkla sonuçlanan estetik operasyon nedeniyle müvekkilinin yaşadığı ciddi ruhsal sıkıntı ve bozulan psikolojisine karşılık 50.000,00 TL manevi tazminat olmak üzere toplam 80.000,00 TL’nin davalılardan müştereken ve müteselsilen tahsiline; tüm alacak kalemleri için ilk ameliyat tarihi 20.11.2010 tarihinden itibaren yasal faiz uygulanmasına karar verilmesini talep etmiştir.
@@ -216,6 +242,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2025/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142226100)
+
 Davalı ... vekili; davacı ...'in "ROP" muayenelerinin zamanında yapıldığını, kendisinin herhangi bir kusuru bulunmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -228,6 +256,8 @@ olduğu, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151321200)
 
 Davalı ...
 

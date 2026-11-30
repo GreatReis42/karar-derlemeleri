@@ -24,8 +24,12 @@ Belirli süreli iş sözleşmesi, kural olarak, herhangi bir fesih beyanına ger
 
 ## Yargıtay HGK 2025/3 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126603300)
+
 Belirli süreli iş sözleşmeleri, fesih bildirimine gerek kalmaksızın sözleşmede kararlaştırılan sürenin bitimi ile kendiliğinden sona erdiklerinden bu tür sözleşme ile çalışanlar feshe bağlı haklardan olan ihbar tazminatı talep edemeyecekleri gibi 4857 sayılı Kanun’da yer alan bildirim öneli, iş arama izni ve feshin geçersizliğinin tespiti ile işe iade davası açabilme gibi bazı haklardan da yararlanamazlar. Bu nedenle belirsiz süreli iş sözleşmeleri, feshe bağlanan hukuki sonuçlar ve iş güvencesine ilişkin hükümlerden yararlanabilme olanağı sağlamaları bakımından işçinin daha lehinedir.
 
 ## Yargıtay HGK 2022/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793832600)
 
 Feshin geçersizliğinin tespiti davasında işverenin haklı neden savunmasına rağmen yapılan yargılama sonucunda feshin geçerli nedene dayandığı kesin olarak saptanmışsa, işçi açısından kıdem ve ihbar tazminatları yönünden önemli bir ispat sorunu aşılmış olacaktır. İşçi tarafından açılacak kıdem ve ihbar tazminatlarının talep edildiği davada, feshin geçersizliğinin tespiti davasında feshin geçerli nedene dayandığı yönünde verilen karar, her iki davada taraflar aynı olsa dahi dava türünün farklılığı sebebiyle kesin hüküm teşkil etmese de unsur etkisi nedeni ile kuvvetli delil olarak kabul edilmeli ve bu yönü ile de kıdem ve ihbar tazminatlarının kabulü yönünde bağlayıcı olduğu değerlendirilmelidir.

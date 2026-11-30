@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178549600)
+
 Davalı ... vekili cevap dilekçesinde özetle; müvekkili, davalı şirketin ortaklarının aynı zamanda icra takibine konu senedin lehdarı ... inş. Mimarlık Müh, San. ve Tic.
 
 …
@@ -37,6 +39,8 @@ Dosyaya alınan bilirkişi raporları ile de davacının ticari defterlerinde al
 Asıl ve birleşen davada davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167082200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ".. takip konusu bononun teminat senedi olduğu iddia edilmişse de senet üzerinde teminat senedi olduğu belirtilmediği, ön sözleşmede de buna ilişkin bir husus bulunmadığı, ispat yükünün davacıda olduğu, kambiyo senedinin sebepten mücerret olduğu anlaşılmakla davanın reddine karar verilmiştir. Davacının kötüniyetli hareket ettiği ispatlanamadığından davalı tarafın kötüniyet tazminat talebinin de reddine" karar verilmiştir.
 
@@ -58,6 +62,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 19. HD 2025/1032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145745100)
+
 GEREKÇE: Dosya incelendiğinde, davanın İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu 15/01/2015 vadeli 38.000,00 TL bedelli bono yönünden ... İnş. Yatırım İç Ve Dış Ticaret A.ş. Aleyhine açılan menfi tespit davası ile davalı ... TİC. LTD. ŞTİ. Aleyhine açılan istirdat talebinden ibaret olduğu görülmüştür. İlk derece mahkemesince "...Davacı ile davalı ... İnş. Yatırım İç Ve Dış Ticaret A.Ş arasında Büyükçekmece ... Noterliği'nin 12/11/2014 tarih ... yevmiye numaralı İstanbul İli, Esenyurt İlçesi, ... Köyü, ... üstü mevkiinde ve ... ada, ... sayılı parselde bulunan 10. Kattaki 102 numaralı, 10. Kattaki 107 numaralı, 10. Kattaki 110 numaralı, 10. Kattaki 111 numaralı ve 9 kattaki 98 numaralı bağımsız bölümlerin tamamının 80.000,00-TL bedel ile ...'e satmayı vaad ettiği Satış Vaadi Sözleşmesi imzalandığı anlaşılmıştır. Taraflar arasındaki iş bu uyuşmazlığın davacı tarafından davalı ... İnş.
 Yatırım İç Ve Dış Ticaret A.Ş ile yapılmış olan satış vaadi sözleşmesine istinaden davaya konu senedin davacı tarafından düzenlenerek iş bu davalıya bakiye satış bedeli olarak verildiğinin iddia edildiği ancak satış vaadi sözleşmesine istinaden iş bu davalının edimini yerine getirmeyerek satış vaadi sözleşmesine konu taşınmazı davacıya devretmemesinden ötürü davaya konu senedin davalılara karşı borç doğurmayacağı iddiasından kaynaklandığı anlaşılmıştır. Satış vaadine konu taşınmazın aktif ve pasif tapu kayıtları incelendiğinde, davacı ile davalı ... İnş. Yatırım İç Ve Dış Ticaret A.Ş adına kayıtlı olmadığı anlaşılmıştır. Davaya konu satış vaadi sözleşmesi incelendiğinde ise; satış vaadine konu taşınmazın bedelinin peşinen ve nakden alındığının beyan edildiği görülmüştür.Kambiyo senedi niteliğinde olan bono, düzenlenmesine esas teşkil eden temel ilişkiden bağımsız, karşı edimin ödenmesi şartına bağlanamayan, kayıtsız şartsız bir bedelin ödenmesi taahüdünü içeren mücerret (soyut) bir borç ilişkisini ifade etmektedir. Kambiyo senetlerinde soyutluk prensibinin en önemli işlevi ispat açısından kendisini gösterir.
 Buna göre, bir kambiyo senediyle borç altına giren kimse, borçlu olmadığını iddia ediyor ise bu hususu ispat etmekle yükümlüdür.
@@ -74,6 +80,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının İstinaf talebinin KISMEN
 
 ## İstanbul BAM 12. HD 2025/1020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152396800)
+
 …
 
 : Dava; kambiyo senedine dayalı başlatılan takipde ödenen bedelin davalıdan İİK nın 72/7 maddesi uyarınca istirdadına ilişkindir. Genel olarak menfi tespit(istirdat) davalarında ispat yükü davalı alacaklıdadır. Ancak genel kuralın aksine senede dayalı borç ilişkilerinde ispat yükü senet borçlusundadır. TTK'nın 776/1-b maddesi uyarınca bono kayıtsız ve şartsız bir bedel ödemek vaadini içerir. Bonoda yer alan taahhüdün herhangi bir kayda ve şarta bağlanamaması nedeniyle bono, temel olarak TBK'nın 18. maddesi anlamında soyut borç tanıması (ikrarı) içeren bir kambiyo senedidir. Bono senedine karşı ileri sürülecek bedelsizlik iddiasında bulunan borçlu senedin bedelsiz kaldığını ispat etmek zorundadır. İspat yükü borçludadır. Ancak, senede “...” v.eya “..” kaydı yazılmışsa bu kayıtların aksinin savunulması senedin talili (nedene, illete bağlanması) anlamına gelir ki böyle bir durumda kanıt yükümlülüğü yer değiştirir. Senedi talil eden, iddiasını kanıtlamak yükümlülüğü altına girer.
@@ -84,6 +92,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının İstinaf talebinin KISMEN
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159790000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; kambiyo senedi niteliğinde bulunan bonolardan kaynaklanan alacaklarda ispat yükünün borçlu bulunmadığını iddia eden davacı borçluya düşeceği, senet asılları üzerinde yapılan incelemede teminat senedi olarak verildiğine dair bir ibarenin bulunmadığı, yine senetlerin davalılara teminat senedi olarak verildiğine dair başkaca sözleşme veya belgenin dosya içerisinde olmadığı, davaya konu senetlerin davalılara teminat senedi olarak verildiğinin ispatlanamadığı, ciro silsilesinde kopukluk bulunmadığı, yine davalıların davaya konu senetleri kötü niyetli iktisap ettiği ya da iktisabında ağır kusurunun olduğu hususlarının da ispat edilemediği gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -105,6 +115,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 3. HD 2025/991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132324800)
+
 İnşaat'ın yasal sorumluluk süresince vergi dairesi, SGK gibi kurumlardan inşaata gelebilecek vergi, ceza gibi borçlara yine inşaatın ayıp nedeniyle bakım tadilat durumu olmasına karşılık olmak üzere teminat olarak verilen 26.01.2023 tarihinde Çekmeköy Tapu Müdürlüğünde verilen 50.000 USD miktarlı senedin, illiyetten mücerret olmaması ve teminat senedi olması nedeniyle söz konusu senedin hükümsüzlüğünün ve bedelsizliğinin tespitine davalı şir- kete verilen 50.000 USD miktarlı senedin 3. kişilere devrinin önlenmesine yönelik tedbir kararı verilmesine karar verilmesini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde; teminat senedinin şartlarının oluşmadığını, senedin teminat senedi olarak kabulünün mümkün olmadığını, bir senedin teminat kapsamında verilip veril- mediğinin Yargıtay içtihatları ve doktrinde belirli çerçeve dahilinde ele alınmakta olduğunu, bilindiği üzere, teminat senedi bir anlaşma uyarınca işin, verilen sözün, mal veya hizmetin eksiksiz tamamlanacağını, taahhüdün sorun olmadan yerine getirileceğini, verilen taahhütlerin yerine getirilmediği takdirde, nasıl bir sorumlulukla karşı karşıya kalacağını beyan eden tarafın imzaladığı şartlı-bedeli senede denmekte
 olduğunu, yani teminat senedinin; bir işin, taahhüdün, alım-satımın veya hizmetin kararlaştırıldığı şekilde tamamlanacağının, aksi halde senette yazan parasal miktarın ödeneceğinin taahhüt edildiği yazılı belge olduğunu, bir senedin teminat senedi vasfını taşıyabilmesi için; ya senet metninde açık olarak teminatın hangi hususta verildiği belirtilmesinin ya da ayrı bir sözleşmeyle söz konusu teminat senedine atıf yapılarak senedin teminat senedi olduğunun belirlenebilir olması sağ- lanması gerektiğini, senet üzerine yazılacak olan ‘’teminattır’’ ibaresinin tek başına senede teminat senedi olma hüviyetini kazandırmadığını, teminat senedidir, devredilemez, ciro edilemez ibarelerinin tek başına geçersiz, hiç yazılmamış kabul edildiğini, bu hususlarda Yargıtay Hukuk Genel Kurulunun ilamlarının mevcut olduğunu, Davacının, 50.000 USD lik bir senedin varlığını ve bu senedin teminat olarak veril- diğini iddia etmekte olduğunu, davacının iddiasını destekler yazılı delil bulunmadığını, Huzurdaki davanın menfi tespit talepli iddia olunan senedin hükümsüzlüğüne ilişkin olduğunu, senedin teminat senedi olduğunun iddia eden taraf Hukuk Muhakemeleri Kanunu’na göre iddiasını ispatlamakla mükellef
 olduğunu, Yargıtay 15.
@@ -117,6 +129,8 @@ arasında yapılan ortaklık ve inşaat sözleşmelerinde yapılacak işlerin ta
 taraflar arasındaki sözleşme kapsamında oluşacak her türlü sorun, SGK, maliye vs borçları teminen 22.03.2027 tarihli senet vereceği belirtilmiştir.Davalı taraf, eldeki menfi tespit davasına konu senedin 22.03.2027 tarihli senet ile ilgili olduğunu, takip konusu senet ile aynı olmadığını beyan etmektedir.Ancak mahkemece talep edilmesine rağmen davalı taraf 22.03.2027 tarihli senet aslı veya fotokopisi dosyaya sunmamıştır.Davalı vekili 09.04.2025 tarihli dilekçesinde; "15.11.2022 tarihli sözleşme uyarınca davacı tarafından müvekkile verilen 22.03.2027 vade tarihli senet tüm araştırmalara ve çabalara rağmen müvekki- limizce bulunamamıştır. Zira bu hususta tarafımızca işbu senedin kaybolması/çalınmış olması sebebine dayalı olarak İstanbul Anadolu 7. Asliye Ticaret Mahkemesi 2025/313 E. sayılı dosya nezdinde senedin zayi olması nedenine dayalı dava açılmıştır." şeklinde beyanda bulunarak zayi nedeniyle iptal davasının bekletici mesele yapılmasını istemiştir.Tarafların iddia ve savunmaları yargılamaya muhtaç olup, dosyanın bulunduğu aşama ve mevcut delil durumuna göre takibin durdurulması yönünde verilen tedbirin kaldırılmasına ilişkin itiraz yerinde görülmemiştir. Açıklanan nedenlerle …
 
 ## Ankara BAM 22. HD 2025/982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170357400)
 
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili aleyhine bonoya dayalı icra takibi başlattığını, bonodaki el yazısıyla yazılan kısım ile bononun altındaki imzaların müvekkiline ait olmadığını, müvekkilinin okuma yazma bilmediğini, imza atamadığını, tüm resmi işlemlerini parmak iziyle yaptığını, taraflar arasında hiçbir hukuki ilişki bulunmadığını, hayvancılık ile uğraşan müvekkilinin yılın belli zamanlarında yaylada göçebe olarak yaşadığını, 2016 yaz aylarında 3-4 aile ile ve hayvanlarla birlikte ... köyüne gittiklerini, bölgeden korucubaşı olarak sorumlu olan ve halk arasında ağa olarak bilinen davalı alacaklı ...'un o bölgede göçebe kalanları yanına çağırdığını, müvekkilinin arkadaşlarıyla birlikte davalının yanına gittiğini, davalının müvekkili ve arkadaşlarının kimliklerini alarak ayrıldığını, biraz zaman geçtikten sonra karakola bildirmek için müvekkilinden ve arkadaşlarından elindeki kağıdı imzalanmasını istediğini, müvekkilinin okuma yazması olmadığını söylemesine rağmen imzalaması istendiğinden kağıdı karalayıp vermek zorunda kaldığını, belgenin senet niteliğinde olmadığını, daha sonra kötüniyetli olarak müvekkili adına bono düzenlenip icraya konulduğunu,
 yapılan inceleme sonucunda imzanın müvekkiline ait olmadığının tespit edileceğini belirterek müvekkilinin icra dosyası nedeniyle borçlu olmadığının tespitine, bononun iptaline ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.

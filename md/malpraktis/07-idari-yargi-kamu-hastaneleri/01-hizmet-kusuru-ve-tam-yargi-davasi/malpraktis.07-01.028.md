@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2020/7422 E., 2022/1888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787412800)
+
 Davacının İddiaları: Maddi tazminat taleplerine yönelik İdare Mahkemesince bilirkişi incelemesi yaptırılmamış olmasının bozma sebebi olduğu, 19.04.2011-10.01.2012 arası dönem yönünden, iptal edilen işlemin uygulanmaya başlandığı tarihten önce davacının gelir getirici faaliyetinin bulunmadığı tespitine dayanılmış ise de; SGK’dan emekli olduktan sonra …
 
 …
@@ -39,6 +41,8 @@ Ağız ve Diş Sağlığı Hizmeti Sunulan Özel Sağlık Kuruluşları Hakkınd
 
 ## Danıştay 8. D. 2020/4333 E., 2022/1872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788543000)
+
 İlk Derece Mahkemesi kararının özeti: ....
 
 …
@@ -54,6 +58,8 @@ Davacının temyiz isteminin kabulü ile ...Bölge İdare Mahkemesi .... İdari 
 
 ## Danıştay 13. D. 2022/1960 E., 2022/1842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799433300)
+
 2577 sayılı Kanun'un 32. maddesinin 1. fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla, bu Kanun'da veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması hâlinde yetkili idare mahkemesinin, idarî işlemi veya idarî sözleşmeyi yapan idarî merciin bulunduğu yerdeki idare mahkemesi olduğu; 36. maddesinin 1. fıkrasında ise idari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkemenin sırasıyla; "a) Zararı doğuran idarî uyuşmazlığı çözümlemeye yetkili, b) Zarar, bayındırlık ve ulaştırma gibi bir hizmetten veya idarenin herhangi bir eyleminden doğmuş ise, hizmetin görüldüğü veya eylemin yapıldığı yer, c) Diğer hâllerde davacının ikametgâhının bulunduğu yer" idare mahkemesi olduğu belirtilmiştir.
 
 …
@@ -62,6 +68,8 @@ gerçekleştirilmesi yönünde düzeltici işlem belirlenmesine" karar verildiğ
 
 ## Danıştay 10. D. 2021/6606 E., 2022/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848365700)
+
 TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, küçüğün kan değişimine alerjisi olduğunun tespit edilmesine rağmen bu hususa ameliyatta dikkat edilmediği, ileri tetkik için donanımlı bir sağlık kuruluşuna acilen sevki gerekirken sevk edilmediği, yaklaşık 9 saat sonra sevk edildiği, bu eksikliklerin küçükteki durumu ağırlaştırdığı, hesap bilirkişi raporundaki tazminat miktarlarının ceza yargılamasında alınan rapordaki kusuru oranları nispetinde indirilmesinin hakkaniyete aykırı olduğu, defin ve tedavi giderleri açısından ise, belgelendirilemediği gerekçesiyle Mahkemece reddedilmiş olduğu fakat defin giderleri için belge ispatı şartı aranmadığı, mahkemece araştırılarak ölüme bağlı olarak ortaya çıkan masrafların ve söz konusu yerin gelenek ve göreneklerine uygun düşecek defin ve cenaze masraflarının makul bir ölçüde belirlenmesi gerektiği ileri sürülmektedir.
 
 …
@@ -69,6 +77,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, küçüğün kan deği�
 Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvuruları neticesinde davacıların başvurularının düzeltilerek reddi, davalı idare ve müdahillerin başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5445 E., 2022/1626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847494900)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; idarenin hizmet kusurunun tespiti amacıyla alınan Adli Tıp Kurumu raporu ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; akut apandisit tablosunun hangi tarihte ortaya çıktığının belirsiz olduğu, başvurularından yedi gün sonra ameliyat olmasına bağlı olarak doğduğu ileri sürülen zararın, gerekli müdahalelerin zamanında yapılamamasından kaynaklandığı yolunda bir tespit bulunmadığı gibi şikayetlerinin devamı halinde tekrar acil servise başvurması önerilmiş olmasına rağmen, davacının belirtilen süre içinde herhangi bir sağlık kuruluşuna başvurmadığı, bununla birlikte acil servis tıbbi kayıtlarında ayrıntılı muayene bulgularının mevcut olmaması nedeniyle sağlık hizmetinin, davacının muayenelerinde akut batın bulguları bulunup bulunmadığına ilişkin kayıt tutulmaması yönünden kusurlu işletildiğini gösterdiği, söz konusu kayıt eksiklikliğinin sebep olduğu üzüntü ve sıkıntının kısmen de olsa giderilmesi gerektiği gerekçesiyle davanın kısmen kabulü ile, 10.000,00 TL manevi tazminatın davalı idare tarafından davacıya ödenmesine, fazlaya ilişkin tazminat isteminin ise reddine karar verilmiştir.
 
@@ -85,6 +95,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin … İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2019/5447 E., 2022/1622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810690600)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ... tarihli ve E:...,K:... sayılı kararıyla; idarenin hizmet kusurunun bulunup bulunmadığının tespiti için alınan ve ...
 
 …
@@ -100,6 +112,8 @@ Davanın reddine ilişkin .... İdare Mahkemesi kararına yönelik olarak davac�
 
 ## Danıştay 10. D. 2019/8104 E., 2022/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831694300)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E…, K:… sayılı kararıyla; olayda hizmet kusurunun olup olmadığının tespiti maksadıyla dosyanın Adli Tıp Kurumu'na gönderildiği, Adli Tıp Kurumu 3.
 
 …
@@ -111,6 +125,8 @@ Daire kararının özeti: Davalı idarenin temyiz başvurusu üzerine Danıştay
 Davanın kısmen kabulüne, kısmen reddine ilişkin … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyize konu manevi tazminat isteminin kısmen kabulüne ilişkin kısmının 2577 sayılı Kanun'un 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 10. D. 2022/1337 E., 2022/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808134600)
 
 Devam eden süreç sonunda hastada kompartman sendromu oluşmuştur. Bunun üzerine davacılar tarafından, küçük …'ün götürüldüğü Yalova Devlet Hastanesinde uygulanan tıbbi müdahale ve tedavinin hatalı uygulanmasından dolayı uzuv kaybı yaşamasında davalı idarenin hizmet kusurunun bulunduğu iddiasıyla bakılan dava açılmıştır.
 
@@ -130,6 +146,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 
 ## Danıştay 2. D. 2017/2735 E., 2022/1425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797086000)
+
 DAVALI İDARENİN SAVUNMASI :
 
 …
@@ -141,6 +159,8 @@ Adli ve idari makamlara yansımayan, Sağlık Bakanlığı İletişim Merkezi gi
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/931 E., 2022/1389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799406700)
+
 KARŞI TARAFIN SAVUNMALARI :
 Davacılar tarafından, ...'ın gözüne plastik mermi isabet etmesi üzerine gözünü kaybettiği, diğer davacı ...'ın ise, müdahale neticesinde biber gazına maruz kaldığı, davacılardan ...'ın gözünü kaybetmesinden ötürü yeni ameliyatlar geçirdiği, uğradığı zararın halen devam ettiği, Adli Tıp Kurumu tarafından belirlenen maluliyet oranının düşük olduğu, buna rağmen davanın uzamaması adına ısrar kararına karşı temyiz isteminde bulunulmadığı, davalı idarenin yasaların kendisine yüklediği görevleri yerine getirdiği gerekçesine dayanarak temyiz isteminde bulunduğu, oysa dosya kapsamında bulunan önceki beyanlarında da ifade edildiği üzere, Savcılıkça gerçekleştirilen soruşturmadan davalı idarenin kusurlu olduğunun açıkça anlaşıldığı, istinaf incelemesinde Savcılık dosyasının getirtilerek detaylı inceleme yapıldığı, dosya kapsamında bulunun görüntülerin maddi gerçekliği yansıtmadığı, davalı idarenin ölçülülük ilkesi sınırlarını aştığı, AİHM'nin verdiği kararlarda, izinsiz gösterilerde polisin göz yaşartıcı kapsüllerle yaptığı müdahalelerin haklı olmadığına hükmedildiği, davacılardan ...'ın gözünü kaybetmesi eyleminin davalı idarenin uygulamasından kaynaklandığı, Adli Tıp Raporu ve ameliyat
 esnasında kayıt altına alınan görüntülerin bu durumu doğruladığı, davalı idarenin temyiz taleplerinin haksız ve hukuka aykırı olduğu belirtilerek, ısrar kararının onanması gerektiği savunulmuştur.
@@ -150,6 +170,8 @@ esnasında kayıt altına alınan görüntülerin bu durumu doğruladığı, dav
 Davanın kısmen kabulü yolundaki ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5451 E., 2022/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810120400)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; dava konusu işlemin ön karar niteliğinde olduğu, idari davaya konu edilemeyeceği gerekçesiyle davanın bu kısmının incelenmeksizin reddine, olayla ilgili olarak Adli Tıp Kurumu 2.
 
@@ -162,6 +184,8 @@ Davanın kısmen kabulü yolundaki ...Bölge İdare Mahkemesi .... İdari Dava D
 Davanın reddine ilişkin .... İdare Mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurularının reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdare Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2017/3012 E., 2022/1182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808200100)
 
 İlk Derece Mahkemesi kararının özeti: Askeri Yüksek İdare Mahkemesi ....
 
@@ -180,13 +204,17 @@ Davanın görev yönünden reddine ilişkin Kapatılan Askeri Yüksek İdare Mah
 
 ## Danıştay 10. D. 2021/333 E., 2022/1120 K.
 
-İdare Mahkemesince, "...dosyadaki bilgi belgelere göre somut ve net olarak sebebi ortaya konulmaksızın sezaryen ameliyatı için beklenildiği, bu nedenlerle davacının durumu dikkate alınmak suretiyle acil yapılması gereken sezaryen ameliyatının zamanında yapılmadığı ve sağlık hizmetinin gereği gibi ifa edilmediği..." tespitine de yer verilerek davacıların duyduğu üzüntü ve sıkıntının giderilebilmesi için davacıların manevi zararlarının karşılanması gerektiği gerekçesiyle manevi tazminat isteminin kısmen kabulü yolunda karar verilmişse de; olayla ilgili olarak düzenlenen bilirkişi raporu doğrultusunda Muhammet Kazak'ta meydana gelen zararın doğmasında idarenin hizmet kusurunun bulunduğunun ortaya konulamadığı ve eylem ile sonuç arasında illiyet bağı kurulamadığı görüldüğünden, Mahkemenin gerekçeli kararında yer alan yukarıdaki tespitin yerinde olmadığı, davacıların uğradığı manevi zararın, idarenin tıbbi kayıtları düzgün tutmaması sebebiyle davacıların maddi gerçeğe hiçbir zaman erişemeyecek olmasından ve bu durumun davacılarda sağlık hizmetinin yetersiz yürütüldüğüne dair şüphe oluşturmasından kaynaklandığı görülmektedir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819832400)
+
+İdare Mahkemesince, "...dosyadaki bilgi belgelere göre somut ve net olarak sebebi ortaya konulmaksızın sezaryen ameliyatı için beklenildiği, bu nedenlerle davacının durumu dikkate alınmak suretiyle acil yapılması gereken sezaryen ameliyatının zamanında yapılmadığı ve sağlık hizmetinin gereği gibi ifa edilmediği..." tespitine de yer verilerek davacıların duyduğu üzüntü ve sıkıntının giderilebilmesi için davacıların manevi zararlarının karşılanması gerektiği gerekçesiyle manevi tazminat isteminin kısmen kabulü yolunda karar verilmişse de; olayla ilgili olarak düzenlenen bilirkişi raporu doğrultusunda ...'ta meydana gelen zararın doğmasında idarenin hizmet kusurunun bulunduğunun ortaya konulamadığı ve eylem ile sonuç arasında illiyet bağı kurulamadığı görüldüğünden, Mahkemenin gerekçeli kararında yer alan yukarıdaki tespitin yerinde olmadığı, davacıların uğradığı manevi zararın, idarenin tıbbi kayıtları düzgün tutmaması sebebiyle davacıların maddi gerçeğe hiçbir zaman erişemeyecek olmasından ve bu durumun davacılarda sağlık hizmetinin yetersiz yürütüldüğüne dair şüphe oluşturmasından kaynaklandığı görülmektedir.
 
 …
 
 2\. ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının, maddi tazminat isteminin reddi ile manevi tazminat isteminin kısmen reddine ilişkin kısımlarının ONANMASINA oy birliğiyle …
 
 ## Danıştay 10. D. 2021/7391 E., 2022/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845811200)
 
 Bakanlığı tarafından, olayla ilgili olarak açılan ceza davasının sonucunun beklenilmesi gerektiği, idarenin ağır hizmet kusuru halinde sorumluluğunun bulunduğu, olay terör eyleminden kaynaklandığından idarenin sorumluluğunun bulunmadığı, sağlık kurulu raporunun Adli Tıp Kurumu'ndan alınmadığı, hükme esas alınan hesap raporunun hatalı olduğu iddialarıyla kararın aleyhlerine olan kısımlarının bozulması gerektiği ileri sürülmektedir.
 
@@ -195,6 +223,8 @@ Bakanlığı tarafından, olayla ilgili olarak açılan ceza davasının sonucun
 2….Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı temyize konu kararının, davacının maddi zararlarının karşılanması isteminin zımnen reddine ilişkin işlemin iptali isteminin incelenmeksizin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 12. D. 2018/6350 E., 2022/1004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945357000)
 
 DAVALI İDARENİN SAVUNMASI : Kırıkkale Halk Sağlığı Müdürlüğünün talebi üzerine Kırıkkale Valiliğine gönderilmiş olan mütalaa niteliğindeki yazıya karşı açılmış olan davanın, Danıştayın görev alanına girmediği belirtilerek, davanın öncelikle görev yönünden reddi gerektiği; kaldı ki idari davaya konu edilebilecek kesin ve yürütülmesi zorunlu bir idari işlem niteliği taşımayan yazıya karşı açılmış olan davanın incelenmeksizin reddine karar verilmesi gerektiği; uyuşmazlığın esasına gelince;
 11/05/2000 tarih ve 24046 sayılı Resmi Gazete’de yayımlanarak yürürlüğe konulan Acil Sağlık Hizmetleri Yönetmeliği'nin “İstasyonlar” başlıklı 10. maddesinde, acil sağlık hizmetleri kapsamında A, B ve C tipi istasyonların açılabileceği, birinci basamak sağlık kuruluşları ile entegre olan istasyonların (B2) tipi istasyon olarak adlandırılacağı ve (B) tipi istasyonlarda çalışan personelin görev ve sorumlulukları ile idari hususların Bakanlıkça çıkarılacak yönerge ile belirleneceğinin düzenlendiği; mülga Temel Sağlık Hizmetleri Genel Müdürlüğünün 2005/7 sayılı Genelgesine ekli “İl Ambulans Servisi Çalışma Yönergesi”nin “Temel Esaslar” başlıklı 4. maddesinin (j) bendinde, “(B) tipi entegre hizmet veren birimlerde çalışan personelin döner sermaye ek ödeme miktarlarına esas olacak olan Net Performans Puanları, tabipler için fiilen çalıştığı kurum ve kuruluşlarda hesaplanan Muayene ve Girişimsel İşlemler Puanı, diğer personel için ise fiilen çalıştıkları kurum ve kuruluşların Performans Puan Ortalamasına göre hesaplanır.

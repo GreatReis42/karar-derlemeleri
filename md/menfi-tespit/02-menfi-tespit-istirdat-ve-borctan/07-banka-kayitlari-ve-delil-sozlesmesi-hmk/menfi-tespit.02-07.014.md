@@ -52,12 +52,16 @@ Davacının ve davalılar ... A.Ş., ... A.Ş. ve ... ... A.Ş.'nin İlk Derece 
 
 ## İstanbul BAM 57. HD 2024/2351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106476200)
+
 Normal kat, ... numaralı bağımsız bölümün satışından bakiye kalan 125.000,00-TL ile toplamda 775.000,00-TL'nin kaldığı, bu bedel için biri 700.000,00-TL diğeri 75.000,00-TL olan iki ayrı bono tanzim edildiği, eldeki menfi tespit davasına konu olan icra takibine dayanak yapılan bononun 700.000,00-TL bedelli 29/05/2019 tarihli "Kapora ve Alım Satım Sözleşmesi"nde açıkça ifade edilen bono olduğunun anlaşıldığı, davaya konu işlemlerin rakamları ile dava değeri dikkate alındığında kesin delillerle ispatı gerektiğinden bu konuda davacı tarafın tanık dinletme talebinin ilk derece mahkemesince reddinde usul ve yasaya aykırılık bulunmadığı, menfi tespit davası bakımından ispat yükünün davalı üzerinde bulunduğu ve davalının alacağını takibe dayanak yaptığı imzası inkar edilmeyen bono ve taraflar arasındaki taşınmaz alım satımına ilişkin sözleşmeler ve banka kayıtları ispat ettiği, davalının ticari defter ve kayıtları üzerinde inceleme yaparak rapor sunan bilirkişi tarafından da neticede davalının alacaklı olduğu hususunun ayrıca tespit edildiği, davalı tarafından dosyaya sunulan 04/09/2019 tarihli "Tutanak" başlıklı belgenin 11/06/2019 tarihli sözleşmelerin iptalinden bahsetmesine rağmen
 yukarıda yer verilen sözleşmelerin bu tarihli olmadığı, belgenin son üç satırının başka bir el yazısı ile ve satır araları farklı olacak şekilde yazılı bulunduğu, yukarıda ifade edilen sözleşmelerin de tercüman vasıtasıyla yapıldığının her iki tarafın kabulüne olmakla birlikte aynı zamanda sözleşmelerde tercümanın isim ve imzasının da yer aldığı anlaşılmıştır.Davalı lehine kötü niyet tazminatına hükmedilmesi yerinde değilse de davacı tarafça bu konuda münferit bir istinaf nedeni olmadığından bu husus sadece eleştirilmekle yetinilmiştir.Tüm bunlara göre davacı vekilinin istinaf başvurusunda ileri sürdüğü sebeplerin yerinde olmadığı anlaşılmakla davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi uyarınca oybirliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere ;1.Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun m.353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/2228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103356300)
 
 Davacı vekili, müvekkilinin ve dava dışı olan kardeşi ... aleyhine .... İcra Müdürlüğü'nün ... E.
 
@@ -76,6 +80,8 @@ Somut olayda, mahkemece gerekçeli kararın gerekçe kısmında ".. sigorta söz
 
 ## Adana BAM 9. HD 2024/2014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095754400)
+
 Davalı vekili cevap dilekçesinde özetle; Dava'nın yetkisiz mahkemede açıldığını, müvekkil banka ile dava dışı ... İnş.San.T.C A.Ş arasında 11/02/2015 tarihinde 10.000.000,00.TL tutarında Genel Kredi Sözleşmesi imzaladıklarını, sözleşmede kefil sıfatı ile ... ve ... borçlu olduğunu, her ne kadar davacı taraf dilekçesinde kendisinin kefil olduğunu iddia etse de yalnızca ipotek veren sıfatıyla ...
 
 …
@@ -92,6 +98,8 @@ Bu durumda ilk derece mahkemesince alanında uzman bankacı bilirkişiye davalı
 
 ## İstanbul BAM 14. HD 2024/1899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104370100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde Dava; davacı borçlunun ... (Eski ...) ve ...
 
 …
@@ -106,6 +114,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvuru n
 
 ## İstanbul BAM 14. HD 2024/1776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100350800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava, İstanbul ... İcra Müdürlüğünün ...
 
 …
@@ -118,6 +128,8 @@ Asliye Ticaret Mahkemesinin 2014/1718 Esas, 2016/432 Karar sayılı ilamı itira
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davacı vekilinin istinaf başvuru nedenleri yerinde görülmemekle birlikte, ilk derece mahkemesinin istinafa konu kararının resen düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2024/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099091200)
 
 Dava; icra takibinden ve takip dayanağı olan çekten borçlu olunmadığının tespiti, ihtiyati haciz baskısı ile ödenen bedelin iadesi ve çekin istirdatı istemine ilişkindir.
 
@@ -178,6 +190,8 @@ Karar sayılı ilamında da ifade edildiği üzere çeke uygulanacak poliçe hü
 
 ## Bursa BAM 5. HD 2024/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217692800)
+
 Davacı vekili beyanlarında; davacı tarafından davalıya ... USD bedelli çek verildiğini, bu çekin davalı ... tarafından tahsile verilerek tahsil edildiğini, çekin veriliş amacının davacının dava dışı ... Ltd.
 
 …
@@ -189,6 +203,8 @@ Davacı vekili beyanlarında; davacı tarafından davalıya ... USD bedelli çek
 Bu itibarla davacı şirket tarafından eldeki davada yine aynı ... tarihli ... USD bedelli çek nedeniyle borçlu olmadığının tespiti ve ödenen bedelin istirdatı talep edilmiş ise de; dava konusu çekte yer alan imzasını inkar etmediğinden, davacının, çekin dava dışı .... şirketine olan borç için yapılan ödeme olduğu ve bu şirketin yetkilisi ... adına yapılan cironun şirket borcunun ödenmesi için yapıldığı iddiasını HMK 201. maddesi uyarınca senede karşı ileri sürülen her türlü iddianın senetle ispatı gerektiğinden yazılı delille ispat yükü altındadır. Bununla birlikte davacının ileri sürdüğü iddiaların itirazın iptali davasında ,dairemizin ... karar sayılı kararı ile de tartışıldığı, kararın Yargıtay 19. Hukuk Dairesi incelemesinden geçtiği ve maddi olguların kesinleştiği, davacı şirket tarafından çekin dava dışı ... ... şirketine olan borç için yapılan ödeme olduğu ve bu şirketin yetkilisi ... adına yapılan cironun şirket borcunun ödenmesi için yapıldığı iddiasının davacı tarafça yazılı belge ve kesin delillerle ispatlanamadığı, değerlendirilmiştir.
 
 ## Samsun BAM 3. HD 2024/1606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069646000)
 
 Davalı tarafından davaya cevap verilmediği anlaşılmıştır.
 

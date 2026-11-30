@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2022/2451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849768200)
+
 Davalı ... Belediye Başkanlığı vekili, kazaya karışan araç davalı belediyeye ait olmakla birlikte sürücü ...’un dava dışı ....
 
 …
@@ -35,6 +37,8 @@ Davacılar vekili ile davalı ... Belediye Başkanlığı vekilinin istinaf baş
 
 ## Ankara BAM 26. HD 2022/2413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847125200)
+
 Davalı...
 
 …
@@ -46,6 +50,8 @@ Davacı vekili faiz başlangıcı ve manevi tazminatın düşüklüğüne; daval
 Bu durumda mahkemece davacının kaza nedeniyle malulen emekli olup olmadığının çalıştığı kurum ve SGK’dan sorularak gerekli belgelerin getirtilmesi, gerektiğinde bu konuda doktor bilirkişiden rapor alınarak bu yöndeki davacı iddiasının değerlendirilmesi, davacının kaza tarihi olan 10.01.2016 tarihinden altı ay öncesine ait maaş bodroları, ikramiye –yan ödeme belgelerinin çalıştığı kurumdan getirtilerek davacının gelirinin net şekilde tespiti, ikramiye–yan ödemelerin bulunması halinde bunların süreklilik arzedip etmediği de değerlendirmek suretiyle (süreklilik arz etmesi halinde gelirinin bunlara göre belirlenmesi) yargılama sırasında davalı sigorta şirketi tarafından yapılan ödeme de tenzil edilerek yeni bir aktüer bilirkişiden rapor alınarak davacının sürekli işgöremezlik zararının tespiti ile sonucuna göre karar verilmesi gerekirken (davacının çalıştığı kurumun 22.07.2017 tarihli yazısında davacıya ilave yan ödeme yapılmadığı belirtilmiş olmasına rağmen davacı tarafından sunulan 2016 yılı Ocak ayı maaş bodrosunun altına elle aylık 930,00-TL ikramiye ödendiği yazılmış olup çelişki giderilmemiştir) eksik inceleye dayalı hüküm tesis isabetli görülmemiştir.
 
 ## İzmir BAM 20. HD 2022/1907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851120200)
 
 Davacı vekili dava dilekçesinde özetle; davalı ...
 
@@ -73,6 +79,8 @@ Davalı .... Şti. vekili ve ... Sigorta A.Ş. vekilinin istinaf itirazlarının
 
 ## Konya BAM 3. HD 2022/1819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800108800)
+
 Davalı tarafa usulüne uygun olarak davetiye tebliğ edilmiş, davalı ... vekili cevap dilekçesinde özetle;
 Müvekkili şirketin sorumluluğunun karayolları trafik kanunu’nun 85/1. ve trafik poliçesi genel şartlarının 1. maddesi gereğince sigortalı araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğunu, davaya konu kazaya karışan ... plaka sayılı aracın müvekkili .... nezdinde ... numaralı Trafik Sigorta Poliçesi ile 05.07.2011/2012 tarihleri arasında sigortalı olduğunu, müvekkil şirketin Zorunlu Mali Sorumluluk Sigortası gereğince dava konusu zararlara ilişkin olarak sorumluluğu poliçe limiti ile (ölüm-s.sakatlık şahıs başına 200.000,00 TL) sınırlı olup sigortalı araç sürücüsünün kusuru oranında ve zarar nispetinde olduğunu, kazaya sebep olan olayda öncelikle kusur durumunun net ve kesin olarak tespitinin gerektiğini, sigortalının araç sürücüsüne raci kusur ve zararı kanıtlanması gerektiğini, zararın kanıtlanamaması halinde müvekkili şirketin sorumluluğunun olmadığını, sigorta şirketinin sigortalısının kusuru oranında tazminat ödemesi yapmakla yükümlü olduğu gözönüne alınarak öncelikle davacı tarafından müvekkil şirket sigortalısı araç sürücüsünün kusuru bulunduğunun ispat edilmesi gerektiğini, davacının sürekli sakatlık durumu Adli Tıp Kurumu 3.
 
@@ -87,6 +95,8 @@ Davacı vekilinin ve davalı ...'in istinaf başvurusunun açıklanan sebeplerle
 
 ## Bursa BAM 13. HD 2022/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809968300)
+
 Davalılar ... ve ... vekili cevap dilekçesinde, dava konusu trafik kazasında inşaat çukuru dolayısıyla aracından inen müvekkilinin mağdurenin alnındaki kanı görünce şok olduğunu, kazanın meydana geldiği yer mağdurun evinin yanı olması dolayısıyla ailesi ve komşuları hemen kaza yerine geldiğini ve çocuğu hastaneye götürdüklerini, kazanın şokunun üstünden mağdur ...'ın evine geçmiş olsun ziyaretine gidildiğini ve çocuğun tedavisini kusura bakılmaksızın ellerinden geldiğince yaptırmaya çalışacaklarını ve bu konuda kendilerine anlayışlı ve yardımcı olunması talebinde bulunulduğunu, ancak aile tarafından işbu durumun bir fırsat gibi görülecek para pazarlığına girildiğini, müvekkillerinin ailenin etik olmayan bu yaklaşımından dolayı çaresiz kaldıklarını, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -98,6 +108,8 @@ Mahkemece, davacı tarafın maddi tazminat talebinin kısmen kabulü ile, 342,00
 ATK 2 İhtisas Dairesi 27/08/2019 tarihli raporda davacı ... için sürekli maluliyet tayinine mahal olmadığı ve iyileşme süresinin 21 güne kadar uzayabileceği belirtilmiş olup, bakım ihtiyacı bulunup bulunmadığı yolunda değerlendirme yapılmamıştır. Kural olarak, davacının iyileşme süresi boyunca , bakım ihtiyacı bulunup bulunmadığının , bu ihtiyacı varsa hangi sebeple ve hangi yaşamsal faaliyetleri için bakım ihtiyacının olduğu, bu ihtiyacın günlük kaç saatlik süre için söz konusu olduğu ve süresi hususlarında ATK'dan ek rapor alınmalıdır (Yargıtay 17 HD, 2021/1932 E- 2021/3168 K sayılı ilam). Ancak, ATK raporunda sürekli maluliyet tayinine mahal olmadığı belirtilen ve yaralanmasının yüzünde meydana gelen Fırat'ın, iyileşme süresi boyunca bakım ihtiyacı bulunmadığı aşikardır. Aktüerya bilirkişi ve Uzman Doktor bilirkişi tarafından düzenlenen 15/04/2020 tarihli raporda, davacı ...'ın, geçirdiği tramva nedeniyle iyileşme dönemi içinde ailesinin bakımında kalacağı ve bakıcı gideri zararının 535,50 TL olacağı yolundaki değerlendirmeye itibar edilmesi isabetsiz olmuştur. Kaldı ki, davacı ... kaza tarihinde 5 yaşındadır. Davalı ... AŞ vekilinin bu yoldaki istinaf sebebi yerindedir.
 
 ## İstanbul BAM 12. HD 2022/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771219800)
 
 Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -116,6 +128,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ve feri müdahil vekilinin ist
 
 ## Trabzon BAM 4. HD 2022/852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763785400)
+
 Davalı vekili cevap dilekçesinde özetle;
 Karayolları Motorlu Araçlar ZMSS Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar, Ek 6'da tazminat taleplerinde istenecek belgeler sıralanmış olup zarara uğradığını iddia eden tarafın bu belgeleri sigorta şirketine ulaştırmakla yükümlü olduğunu, davacının bu belgeleri müvekkili şirkete ulaştırmadığını, davacı tarafından talep edilen alacağın zamanaşımına uğradığını, davacının geçirdiği kaza sebebiyle 4 aydan uzun bir süre iş göremez durumda olduğunun gerçek dışı olduğunu, müvekkili şirketin Poliçe Genel Şartları düzenlemesi gereği bir sorumluluğu olmadığını, davacının usulüne uygun bir başvuruda da bulunmadığını, davacı faiz başlangıç tarihi olarak kaza tarihini belirtmesinin hukuka aykırı olduğunu, sigorta şirketine karşı tazminat talebinde bulunabilmek için sigorta şirketinin temerrüde düşürülmesi gerektiğini, faizin kaza tarihinden itibaren değil de temerrüt tarihinden itibaren işlemesi gerektiğini, müvekkili şirketin temerrüte düşürülmediği için faiz başlangıç tarihinin dava tarihi olması gerektiğini, dava şartı yokluğu nedeniyle davanın usulden reddine, davanın esastan reddine, yargılama gideri ile vekâlet ücretinin davacı tarafa yükletilmesine karar verilmesini
 talep ettiği görülmüştür.
@@ -130,6 +144,8 @@ Davalının Trabzon Asliye Ticaret Mahkemesinin 07/10/2021 tarih, 2019/320 Esas,
 
 ## Ankara BAM 35. HD 2022/711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859249700)
+
 Davacı vekili dava dilekçesinde; 03/10/2017 günü müvekkilinin sevk ve idaresindeki kamyonetle seyir halinde iken, davalı tarafından ZMMS ile sigortalı araçla çarpışması sonucu müvekkilinin yaralandığını, müvekkilinin kazanın oluşunda kusurunun bulunmadığını, zararından davalının sorumlu olduğunu, davalıya dilekçe ile başvuruda bulunulduğunu, dilekçenin eksiklikler tamamlandıktan sonra davalı şirket tarafından 29/08/2018 tarihinde teslim alındığını, taleplerine yanıt verilmediğini, ileri sürerek ve fazlaya ilişkin haklarını saklı tutarak 28.000,00 TL kalıcı iş göremezlik, 1.500,00 TL geçici iş göremezlik, 500.00 TL bakıcı gideri tazminatı olarak toplam 30.000,00 TL'nin kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini istemiştir.
 
 …
@@ -143,11 +159,15 @@ verilmek üzere dosyanın ilk derece mahkemesine gönderilmesine, davalı vekili
 
 ## Konya BAM 6. HD 2022/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782638000)
+
 Olayla ilgili Menderes ... Asliye Ceza Mahkemesi'nin ... E.-... K. Sayılı dosyası ile yapılan yargılamada alınan İstanbul Adli Tıp Kurumu Başkanlığı 2.İhtisas Kurulu'nun 28/01/2015 tarihli raporunda;
 "Katılan mağdur ...'ın sanık tarafından 07/08/2011 tarihinde koter kullanılarak sünnet edildiği,sünnet esnasında kullanılan kotere bağlık peniste yanık oluştuğu,oluşan bu yanık nedeniyle peniste dolaşım bozukluğu ve sonunda da nekroz oluştuğu,katılan mağdurda kotere bağlı peniste yanık ve sonrasında oluşan nekroz nedeniyle penis rekonstrüksiyonu ameliyatı yapıldığının tıbbi belgelerde kayıtlı olduğu,sünnetin monopolar koter ile yapıldığının anlaşıldı,uçlarda monopolar koter uygulamanın sakıncalarının cerrahi biliminde bilinen bir durum olduğu,sünnette de bu tür koter kullanımının önerilmediği,penis kaybı ile sonuçlanan sünnet işleminde monopolar kullanılmasının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olmadığına oy birliği ile karar verildiği", ceza dosyasına sunulan Yüksek Sağlık Şurası'nın 09/10/2014 tarih ... nolu kararında, "... uçlarda kullanıldığı zaman oluşacak doku hasarının derinşiği ve genişliği öngörülemeyeceğinden kullanımı önerilmeyen monopolar koteri sünnet işlemeninde kullanarak yaralanmaya neden olduğundan Dr....'nın kusurlu olduğuna şuramızca oy birliği ile karar verildiği", ceza mahkemesince yapılan yargılama sonucu sanık ...'nın katılana yönelik
 subut bulan taksirle yaralama suçundan, eylemine uyan TCK'nun 89/1.maddesi gereğince 540 gün karşılığı APC cezalandırılmasına, sanığa verilen 540 gün karşılığı adli para cezasının TCK'nun 52/2.maddesi uyarınca takdiren 1 günü 20 TL'den hesaplanarak, sanığın 10.800 TL APC ile cezalandırılmasına karar verildiği, kararın İzmir BAM ... Ceza Dairesi'nin ... E.-... K. Sayılı kararıyla istinaf başvurusunun düzeltilerek esastan reddine, kesin olarak karar verildiği, İlk derece mahkemesince, ceza dosyasında ihbar olunan hekim hakkında düzenlenen kusur raporu ve kesinleşmiş mahkumiyet kararı dikkat alınarak yeniden kusur raporu alınmadan, hekimin kusurlu olduğu kabulüyle, ... Hastanesinden 11/10/2008 tarih ve 27021 sayılı Resmi Gazetede yayınlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri uyarınca maluliyet raporu alındığı, iş bu raporda tespit edilen %18 sürekli iş görememezlik oranı üzerinden alınan aktüer hesap bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verildiği, görülmüştür.
 
 ## Ankara BAM 35. HD 2022/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828138300)
 
 Davacılar vekili dava dilekçesinde; 21/08/2015 tarihinde davalı ...'un kullandığı aracın davacı ...'nin kullandığı motosiklete çarptığını, kaza anında davacı ... ve motosiklette bulunan diğer davacı ...'nın yaralandığını, kazadan sonra her iki davacının hastaneye kaldırıldığını, yapılan tetkikte davacı ...'nin dalağının patladığının belirtildiğini ve dalağının alındığını, davacı ...'nin kazadan sonra yapılan nihai tedavisinden sonra %10 oranında daimi iş göremez olduğunun belirlendiğini, davacı ...'nın da kazadan sonra ruh sağlığının bozulduğunu belirterek davacı ... yönünden 1.000 TL maddi tazminatın davalılardan müştereken ve müteselsilen, davacı ... için 50.000 TL, davacı ... için 20.000 TL manevi tazminatın davalı ...'dan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile maddi tazminat talebini 136.065,32 TL olarak arttırmıştır.
 
@@ -165,13 +185,15 @@ anlaşılmıştır.
 
 ## Bursa BAM 13. HD 2022/30 K.
 
-Davacılar vekili dava dilekçesinde, 15/10/2014 tarihinde davalı Eray Kaya' nın sevk ve idaresindeki 16 L 8943 Plakalı araç ile yaya kaldırımında yürümekte olan müvekkili davacıya çarparak yaralanmasına neden olduğunu belirterek, hak ve alacaklarının belirsiz olduğu dikkate alınarak müvekkil Bekir Ceylan lehine; çalışma kayıpları ve birtakım tedavi giderleri için maddi zararının değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda artırılmak üzere fazlaya ilişkin hakları saklı tutularak geçici talep olmak üzere 1.000,00-TL maddi tazminatın haksız filin gerçekteştiği tarih olan 15.10.2014 tarihinden itibaren yasal faizi ile birlikte davalılar Tacim Kaya, Eray Kaya ve davalı sigorta şirketinden tahsiline ve 5.000,00-TL manevi tazminatın davalılar Tacim Kaya ve Eray Kaya'dan tahsiline, davalı Tülin Ceylan lehine; 5.000,00-TL manevi tazminatın davalılar Tacim Kaya ve Eray Kaya'dan tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816850600)
 
-Davalılar Tacim Kaya ve Eray Kaya vekili cevap dilekçesinde, Bursa 16 Asliye Ceza Mah. 2015/875 esas sayılı dosyada yapılan ceza yargılamasının dosyamız yönünden bekletici mesele yapılmasını, esas yönünden ise, kazanın meydana gelişinde müvekkilin kusurunun bulunmadığını, sürücü belgesinin bulunmamasının kazanın oluşumuna etkisinin olmadığını, davacı yanın tedavi giderleri SGK tarafından karşılandığından tedavi giderine yönelik maddi tazminat talebinde bulunamayacağını, davacının kaza sonrasında herhangi bir maluliyetinin bulunmadığı gibi kaza öncesinde gelirinin de bulunmadığını belirterek davanın reddini talep etmiştir.
+Davacılar vekili dava dilekçesinde, 15/10/2014 tarihinde davalı ...' nın sevk ve idaresindeki ... Plakalı araç ile yaya kaldırımında yürümekte olan müvekkili davacıya çarparak yaralanmasına neden olduğunu belirterek, hak ve alacaklarının belirsiz olduğu dikkate alınarak müvekkil ... lehine; çalışma kayıpları ve birtakım tedavi giderleri için maddi zararının değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda artırılmak üzere fazlaya ilişkin hakları saklı tutularak geçici talep olmak üzere 1.000,00-TL maddi tazminatın haksız filin gerçekteştiği tarih olan 15.10.2014 tarihinden itibaren yasal faizi ile birlikte davalılar ..., ... ve davalı sigorta şirketinden tahsiline ve 5.000,00-TL manevi tazminatın davalılar ... ve ...'dan tahsiline, davalı ... lehine; 5.000,00-TL manevi tazminatın davalılar ... ve ...'dan tahsilini talep etmiştir.
+
+Davalılar ... ve ... vekili cevap dilekçesinde, Bursa 16 Asliye Ceza Mah. 2015/875 esas sayılı dosyada yapılan ceza yargılamasının dosyamız yönünden bekletici mesele yapılmasını, esas yönünden ise, kazanın meydana gelişinde müvekkilin kusurunun bulunmadığını, sürücü belgesinin bulunmamasının kazanın oluşumuna etkisinin olmadığını, davacı yanın tedavi giderleri SGK tarafından karşılandığından tedavi giderine yönelik maddi tazminat talebinde bulunamayacağını, davacının kaza sonrasında herhangi bir maluliyetinin bulunmadığı gibi kaza öncesinde gelirinin de bulunmadığını belirterek davanın reddini talep etmiştir.
 
 …
 
-Mahkemece, davacı Bekir Ceylan'ın maddi tazminat talebinin kabulü ile; 27.785,51-TL maddi tazminatın davalılardan Sompo Japan Sigorta A.Ş. yönünden dava tarihi olan 13/07/2015 tarihinden itibaren yasal faizi ile birlikte, diğer davalılar Tacim Kaya ve Eray Kaya yönünden kaza tarihi olan 15/10/2014 tarihinden itibaren yasal faizi ile birlikte müştereken ve müteselsilen alınarak davacıya verilmesine, davacı Bekir Ceylan'ın manevi tazminat talebinin kabulü ile; 5.000,00-TL manevi tazminatın kaza tarihi olan 15/10/2014 tarihinden itibaren yasal faizi ile birlikte davalılar Tacim Kaya ve Eray Kaya'dan müştereken ve müteselsilen alınarak davacıya verilmesine, davacı Tülin Ceylan'ın manevi tazminat talebinin kısmen kabulü ile; 2.000,00-TL manevi tazminatın kaza tarihi olan 15/10/2014 tarihinden itibaren yasal faizi ile birlikte davalılar Tacim Kaya ve Eray Kaya'dan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, davacı vekilinin tedavi giderine ilişkin talebinin feragat nedeniyle reddine karar verilmiştir.
+Mahkemece, davacı ...'ın maddi tazminat talebinin kabulü ile; 27.785,51-TL maddi tazminatın davalılardan Sompo Japan Sigorta A.Ş. yönünden dava tarihi olan 13/07/2015 tarihinden itibaren yasal faizi ile birlikte, diğer davalılar ... ve ... yönünden kaza tarihi olan 15/10/2014 tarihinden itibaren yasal faizi ile birlikte müştereken ve müteselsilen alınarak davacıya verilmesine, davacı ...'ın manevi tazminat talebinin kabulü ile; 5.000,00-TL manevi tazminatın kaza tarihi olan 15/10/2014 tarihinden itibaren yasal faizi ile birlikte davalılar ... ve ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine, davacı ...'ın manevi tazminat talebinin kısmen kabulü ile; 2.000,00-TL manevi tazminatın kaza tarihi olan 15/10/2014 tarihinden itibaren yasal faizi ile birlikte davalılar ... ve ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, davacı vekilinin tedavi giderine ilişkin talebinin feragat nedeniyle reddine karar verilmiştir.
 
 …
 
@@ -179,4 +201,4 @@ Kabule göre de, Bursa 5 HD 2018/1847 E-2020/869 K sayılı kaldırma ilamı son
 
 …
 
-Davalılar Tacim Kaya ve Eray Kaya vekilinin istinaf talebinin KABULÜ ile Bursa 2.Asliye Ticaret Mahkemesinin 23/02/2021 tarih, 2020/612-2021/155 sayılı kararının KALDIRILMASINA …
+Davalılar ... ve ... vekilinin istinaf talebinin KABULÜ ile Bursa 2.Asliye Ticaret Mahkemesinin 23/02/2021 tarih, 2020/612-2021/155 sayılı kararının KALDIRILMASINA …

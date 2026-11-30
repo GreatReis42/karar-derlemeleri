@@ -36,6 +36,8 @@ HMK'nun 353/1.a-6 maddesi uyarınca Denizli 2. Asliye Ticaret Mahkemesi 24/06/20
 
 ## Diyarbakır BAM 11. HD 2026/364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202694200)
+
 Davacı vekili; davalı tarafından müvekkili aleyhine 11/03/2021 tarihinde Diyarbakır İcra Müdürlüğü’nün 2021/22848 E. sayılı dosyası ile kambiyo senedine dayalı olarak icra takibi başlatıldığını, takibinin dayanağı olan 20/02/2021 düzenlenme, 05/03/2021 vade tarihli 55.000,00TL tutarındaki bononun müvekkili tarafından tanzim edilmediğini, seneteki kaşenin müvekkili tarafından bonoya basılmadığını, bono üzerindeki imzaların da müvekkiline ait olmadığını, ödeme emrinin müvekkiline tebliğ edilmesi üzerine müvekkilinn 25/03/2021 tarihinde Diyarbakır 1.
 
 …
@@ -56,6 +58,8 @@ Davalı taraf davaya cevap vermemiştir.
 
 ## Sakarya BAM 7. HD 2026/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199686800)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Arabuluculuk dava şartının bulunmaması sebebiyle davanın USULDEN REDDİNE ...
 
 …
@@ -67,6 +71,8 @@ Davalı tarafça, istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 Bu itibarla, davacının açtığı çek istirdadı istemine yönelik davanın zorunlu arabuluculuğa tabi olduğu yeni yasal değişiklikle açıktır. Bunun yanında parasal değeri olan bir şeyin aynen iadesi talebini içeren istirdat davalarının da mevcut değişiklik sonrası dava şartı (zorunlu) arabuluculuk kapsamında olduğu, dava konusu çekin de üzerinde yazılı meblağ kadar parasal değer içerdiği ve çek istirdadı davasının aynı zamanda konusunun bir miktar para olduğu anlaşılmakla dava şartı arabuluculuğa tabi olduğu anlaşılmaktadır (Yargıtay 11. HD. 25/12/2024 tarih, 2024/1595 K., 2024/9423 K.).
 
 ## Ankara BAM 21. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199758700)
 
 Davalı .... Genel Müdürlüğü vekili cevap dilekçesinde özetle; yetkili mahkemenin Asliye Ticaret Mahkemeleri olduğunu, davanın dava şartı olan arabuluculuk başvurusu yapılmadan açıldığını, davaya konu edilen alacağın miktarının belli olmasından dolayı belirsiz alacak davası olarak açılamayacağını, Gölbaşı 1.
 
@@ -96,6 +102,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İstanbul BAM 13. HD 2026/295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194565900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 17/10/2025 tarih ve 2025/719 Esas- 2025/626 Karar sayılı kararında; dava açılmadan önce arabuluculuk dava şartına başvurulmadığı gerekçesiyle davanın usulden reddine karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -108,6 +116,8 @@ Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhan
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197046000)
 
 Davacı vekili dava dilekçesinde özetle; alacak iddiası ile davalı tarafça icra takibi başlatıldığını, müvekkilinin davalı tarafa herhangi bir borcu bulunmadığını, usulsüz kesinleştirilen takip nedeniyle haciz baskısı altında kaldığını, menfi tespit davasının alacağın tahsili istemini içerdiğinden TTK.
 
@@ -129,6 +139,8 @@ Açıklanan nedenlerle; taraf vekillerinin istinaf başvurularının 6100 sayıl
 
 ## İstanbul BAM 12. HD 2026/283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196761400)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece;TTK nın 5/A.maddesinde 28/03/2023 tarihli ve 7445 sayılı kanunun 31 inci maddesiyle “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirildiği, menfi tespit davaları da dava açılmadan önce zorunlu arabuluculuk başvurusu yapılması gereken davalardan olduğu, dava dilekçesinde arabulucuya başvurulduğuna dair bir beyanda bulunulmadığı, mahkemece tensip ara kararı ile, dava şartı olan arabuluculuk başvurusu yapılıp yapılmadığı bakımından arabulucu anlaşmama tutanağının sunulması için davacı vekiline ihtaratlı kesin süre verildiği,anlaşamama tutanağının sunulmadığı gerekçesiyle, davanın usulden reddine karar verilmiştir.
 
 …
@@ -145,6 +157,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 12. Asliye Ticaret 
 
 ## İstanbul BAM 12. HD 2026/269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196758400)
+
 Davanın açıldığı tarih itibariyle menfi tespit davaları arabuluculuk dava şartına tabi olmadığından davalının arabuluculuk dava şartının yerine getirilmediği itirazı yerinde değildir. İİK m.72/son gereğince menfi tespit davalarında takibin yapıldığı icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi davalının yerleşim yeri mahkemesinde de açılabilir. Dava, davalının yerleşim yeri itibariyle yetkili mahkemede açıldığından davalının yetkiye yönelik itirazı yerinde görülmemiştir.Genel olarak menfi tespit davalarında ispat yükü davalı alacaklıdadır. Ancak genel kuralın aksine senede dayalı borç ilişkilerinde ispat yükü senet borçlusundadır. TTK'nın 776/1-b maddesi uyarınca bono kayıtsız ve şartsız bir bedel ödemek vaadini içerir. Bonoda yer alan taahhüdün herhangi bir kayda ve şarta bağlanamaması nedeniyle bono, temel olarak TBK'nın 18. maddesi anlamında soyut borç tanıması (ikrarı) içeren bir kambiyo senedidir. Bono senedine karşı ileri sürülecek bedelsizlik iddiasında bulunan borçlu senedin bedelsiz kaldığını ispat etmek zorundadır.
 Ancak, senede “malen” veya “nakden” kaydı yazılmışsa bu kayıtların aksinin savunulması senedin talili (nedene, illete bağlanması) anlamına gelir ki böyle bir durumda kanıt yükümlülüğü yer değiştirir. Senedi talil eden, iddiasını kanıtlamak yükümlülüğü altına girer. (YHGK'nın 17.12.2003 gün 2003/19-781 esas, 2003/768 karar sayılı ilamı) Somut olayda, dava konusu senette ihdas nedeni "malen" olarak gösterilmiş olup, davalı şirketin o dönemde mali durumunun kötü olması nedeniyle para karşılığında alındığını beyan ederek senedin düzenleniş nedenini talil ettiğinden davalı ispat yükünü üzerine almıştır. Bu durumda davalı davacıya borç para verildiğini kesin delillerle ispat etmelidir. Bilirkişi tarafından davacının defterleri üzerinde yapılan incelemede bahsi geçen senetle ilgili kayıt tespit edilememiştir. Davacıya borç para verildiğine ilişkin dosyada bir delil bulunmamaktadır. Davacıya teklif edilen yemin davacı tarafından eda edilmiştir. Her ne kadar davalı, imzanın yetkiliye ait olup olmadığı hususunda davacının yetkilisine yemin eda ettirilmediği ileri sürülmüş ise de dava konusu bonodaki imzanın keşide tarihindeki şirket yetkilisine aidiyetine dair bir uyuşmazlık bulunmamaktadır.
 Yemin davetiyesinde yemin ettirilecek konuların bulunmadığı belirtilmiş ise de bu husus yemini icabet edilmemesinin sonuçları bakımından önem arz etmekte olup davacı yetkilisi duruşmaya geldiğinden bu husus da sonuca etkili görülmemiştir. İspat yükü üzerine olan davalı, senet nedeniyle davacı şirketten alacaklı olduğunu ispat edememiştir.Açıklanan nedenlerle; davanın kabulünde isabetsizlik bulunmadığından, davalı vekilinin yerinde görülmeyen istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -154,6 +168,8 @@ Yemin davetiyesinde yemin ettirilecek konuların bulunmadığı belirtilmiş ise
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2026/266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202603900)
 
 Davalı tarafça dava dilekçesine karşı cevap dilekçesi sunulmadığı dosya ve UYAP kapsamından anlaşılmıştır.
 
@@ -166,6 +182,8 @@ Somut olayda tarafların tacir olduğu, uyuşmazlığın her iki tarafın da tic
 İzmir 4. Asliye Ticaret Mahkemesi'nin 18.11.2025 tarih ve 2024/597 Esas, 2025/1027 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacı vekilinin istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193483500)
 
 MAHKEME KARARI: İstanbul 21.Asliye Ticaret Mahkemesi'nin 09.10.2025 tarihli 2024/621E. - 2025/653K. sayılı kararıyla; "...Somut olayda, dava dilekçesi ve ekleri incelendiğinde; 7455 sayılı yasanın 31. Maddesi ile değişik TTK'nın 5/A maddesinin 1. Fıkrası uyarınca, 01/09/2023 tarihinden itibaren menfi tespit davalarında arabuluculuğa başvurmuş olmanın dava şartı olduğu, Bakırköy 12.Asliye Hukuk Mahkemesi 202/332 esas sayılı ve 11/09/2024 tarihli yetkisizlik kararı ile dosyanın İstanbul 19.Asliye Hukuk Mahkemesi'ne tevzi edildiği, İstanbul 19.Asliye Hukuk Mahkemesi'nin 24/09/2024 tarihli görevsizlik kararının 24/10/2024 tarihinde kesinleştiği ve 25/10/2024 tarihinde mahkememize gönderildiği anlaşılmakla; davacının 24/09/2024 ile 24/10/2024 tarihleri arasında arabuluculuk dava şartını yerine getirmesi gerektiği, ancak mahkememizce verilen kesin süreye rağmen son tutanağın sunulmadığı; bu haliyle dava şartı eksik olduğu anlaşıldığından, davanın 6325 sayılı yasasının 18/A maddesinin 2. Fıkrası uyarınca usulden reddine..." karar verildiği görülmüştür.
 
@@ -216,6 +234,8 @@ Hukuk Dairesi'nin 21/11/2022 tarih, 2021/4438 Esas - 2022/8135 Karar sayılı il
 
 ## Kayseri BAM 6. HD 2026/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191233100)
+
 Davalı vekilinin cevap dilekçesinden özetle; arabuluculuk görüşmesi yapılmadan açılan huzurdaki davanın usul eksikliği nedeniyle öncelikle usulden reddine karar verilmesi gerektiğini, dava dilekçesinde yer alan 20.000,00 TL para gönderilmesi ve bunun 7.500,00 TL sini ödediği borç ile senetli borç aynı borç olmadığını, müvekkilinin öncesinde elden borç para verdiğini ve bu miktarın 50.000,00 TL olduğu için senet aldığını, bu senetteki 50.000,00 TL rakamla ve yazı ile bizzat kendisi yazdığını, müvekkilinin kendisinde para olmadığı için ... isimli arkadaşından emanet para istemiş ve bu arkadaşının hesabından 20.000,00 TL gönderildiğini, daha sonra ifade verildiğinde davacı bu paranın 7.500,00 TL sini sonra kalan bu miktarın kalanını dava dilekçesinde belirtildiği şekilde ödediğini, 50.000,00 TL senetli borç ile 20.000,00 TL havale ve sonrasındaki borç farklı olup müvekkilinin ifadesinde ayrıca senetli alacağı olduğunu beyan etmiş ancak ifadeye senedim de var şeklinde kısaca yazıldığını, kambiyo senetleri temeldeki ilişkiden bağımsızdır olup senede karşı …
 
 …
@@ -231,6 +251,8 @@ Davacı davalıdan aldığı 20.000 TL karşılığı olarak bahse konu senedin 
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/07/2025 tarih ve 2023/618 E - 2025/632 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı tarafın istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197363700)
 
 Davacı vekili asıl davada dava dilekçesinde özetle; müvekkilinin ticari ilişki kapsamında dava dışı keşideci ... Madencilik Petrol İnşaat Haritacılık Tic.
 
@@ -259,6 +281,8 @@ Davalı taraf davaya cevap vermemiştir.
 Somut olayda, davacı tarafından dava konusu çek sebebiyle davalıya borçlu olmadığının tespiti ile sözkonusu çekin davalıdan istirdadı talep edilmiş ise de, 6102 sayılı Türk Ticaret Kanunu 5/A maddesi uyarınca işbu çek istirdadı davası, aynı zamanda menfi tespit istemini de içerdiğinden, davanın arabuluculuğa tabi olduğu, davacı tarafından dava şartı olan arabuluculuğa başvurulmadan dava açıldığı, bu nedenle mahkemece, davanın, dava şartı yokluğundan usulden reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İstanbul BAM 15. HD 2026/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194714600)
 
 72/2 uyarınca icra takibi öncesinde menfi tespit davası açabilmek adına (Arabulucu sürecinde müvekkilin hacizle karşılaşmaması adına sayın mahkemeden tedbir talebinde bulunduklarını Tedbir sonrasında menfi tespit davası için dava şartı zorunlu arabulucuya başvurulacak ve dava ikame edilecek ve mahkemeye bildirimde bulunulacağını Taraflar arasındaki 23.05.2025 tarihli ... Hastanesi ....Montaj İşleri Birim Fiyat Sözleşmesi kapsamında davalıya verilmiş olan; 10.000.000-TL bedelli 23.05.2025 tanzim tarihli tanzim yeri İstanbul olan borçlusu .......... Şti., ... ve ...'ın ise müştereken ve müteselsil kefil olduğu vade tarihi boş olarak verilmiş bono ve 4.000.348-TL bedelli 23.05.2025 tanzim tarihli tanzim yeri İstanbul olan vade tarihi boş bırakılmış borçlusu ...... Şti., ... ve ...'ın ise müştereken kefil olduğu vade tarihi boş olarak verilmiş bono hakkında Duruşma yapılmaksızın İcra takibi başlatılmasının yasaklanması yönünde İHTİYATİ TEDBİR verilmesini talep ve dava etmiştir.Mahkemece 30/06/2025 tarihli 2025/...
 Değişik İş karar ile, Dosyaya sunulan çek sureti ve ekli belgeler incelendiğinde dosyanın mevcut durumu itibariyle tedbir için gerekli olan yaklaşık ispat şartının gerçekleştiği, mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağı ya da tamamen imkânsız hâle geleceği, bu nedenle İİK'nın 72/2. Maddesi gereğince tedbir şartlarının oluştuğu, ancak davanın tarafı olmayan dava dışı üçüncü kişileri bağlayacak nitelikte ihtiyati tedbir verilmesinin mümkün olmayacağı (HMK m. 27), buna karşın çek hesabının bulunduğu banka şubesinin keşideci adına ödeme yaptığı ve zorunlu karşılık bedeli ile ilgili olarak da keşideciye rücu hakkının bulunduğu nazara alındığında banka tarafından keşidecinin çek hesabından ödeme yapılmaması yönünde tedbir verilmesi koşullarının oluştuğu, İİK'nun 72.maddesinde; ''...

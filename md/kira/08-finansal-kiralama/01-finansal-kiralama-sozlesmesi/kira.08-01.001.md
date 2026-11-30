@@ -98,7 +98,7 @@ Bahsi geçen 2008-32/34 sayılı Tebliğin (8.) maddesinin (28.) fıkrası "Bu m
 
 İstinabe talebinden aradan geçen zamana göre bir sonuç alınamadığı anlaşılmakla birlikte, geminin halen var olduğuna dair bir emare bulunmadığı, gemi sicilinde finansal kiralamadan sonra hiç bir kayıt yapılmaması, asliye ceza mahkemesi karar içeriği, İstanbul 11.Vergi Mahkemesinin 2017/423 Esas ve 2017/2339 Karar sayılı kesinleşmiş kararı ile
 
-geminin re'sen terkin koşullarının gerçekleştiğinin tesbit edildiği, davacıya vekâleten araştırma yapan Avinash Kumar'ın noter tasdikli beyanı ve Yeni Delhi Büyükelçiliği tarafından belgeler üzerindeki mührün Hint yetkili makamlarına ait olduğunun tesbit edildiği gözetildiğinde, davacının maliki olduğu M/V ALTAY gemisinin adının JANLIN olarak değiştirilip, Hindistan'ın Mumbai şehrinde söküm izni alınarak hurdaya çevrildiği belirlenmekle tamir kabul etmez hale gelen geminin resen sicilden terkin edilmesi gerektiğinin kabulü ile adı geçen geminin sicilden terkinine karar verilmesinde isabetsizlik görülmediğine,…
+geminin re'sen terkin koşullarının gerçekleştiğinin tesbit edildiği, davacıya vekâleten araştırma yapan ...'ın noter tasdikli beyanı ve Yeni Delhi Büyükelçiliği tarafından belgeler üzerindeki mührün Hint yetkili makamlarına ait olduğunun tesbit edildiği gözetildiğinde, davacının maliki olduğu M/V ALTAY gemisinin adının JANLIN olarak değiştirilip, Hindistan'ın Mumbai şehrinde söküm izni alınarak hurdaya çevrildiği belirlenmekle tamir kabul etmez hale gelen geminin resen sicilden terkin edilmesi gerektiğinin kabulü ile adı geçen geminin sicilden terkinine karar verilmesinde isabetsizlik görülmediğine,…
 
 ## Yargıtay 11. HD 2024/1617 K.
 

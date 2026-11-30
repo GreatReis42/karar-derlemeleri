@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/7337 E., 2023/8546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066882800)
+
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesinin .. tarih ve E:.., K:… sayılı kararıyla; başvurulan bilirkişi incelemesi sonucunda düzenlenen Adli Tıp Kurumu raporunda; davacıya konulan teşhis ve uygulanan tedavilerde kusur bulunmadığının belirtildiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ Kişilerin maddi ve manevi varlığını koruma hakkının tıbbi ihmal nedeniyl
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin .. tarih ve E:.., K:… sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/5659 E., 2023/8405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067800700)
 
 Davacılar tarafından, anneleri …'ün ölümünün davalı idarenin hizmet kusurundan kaynaklandığı iddiasıyla bakılmakta olan davanın açıldığı, …
 
@@ -62,6 +66,8 @@ hakkında düzenlenmiş adli ve tıbbi belgelerde bulunan veriler değerlendiril
 
 ## Danıştay 10. D. 2021/7663 E., 2023/8349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067796700)
+
 Tedaviye ilişkin olarak sekiz yıl beklenilmesinin sonuca etkisi, ilk teşhis üzerine yapılacak ameliyatın hastanın durumuna etkisinin ne olacağı, ilk ameliyat kararından sonra ailenin insiyatif alarak (annenin hamile olması nedeniyle doğumdan sonra ameliyatın yapılmasını istediklerini belirterek) hastaneden ayrıldıkları, sekiz yıl boyunca hastanın tıbbi girişim yapılmadan bekletilip bekletilmediği, bekletilmiş ise bu durumun aileden mi sağlık hizmetinden mi kaynaklandığı, bu sekiz yıllık süreçte ailenin tedavi için başvurularının olup olmadığı, Adli Tıp Kurumu raporlarında tedavi yapılıp yapılmadığı belli olmayan sekiz yıllık sürecin sonuca etkisinin irdelenmediği, hastaya ilk olarak 01/07/2008 tarihinde açık kalp ameliyatı yapıldığı, daha sonra unutulan materyalin alınması için bir ay sonra yeniden açık kalp ameliyatı yapıldığı, unutulan cismin neden olduğu sıvı birikmesinin başka yollarla tahliyesi sağlanıp sağlanmayacağı, sağlanabiliyorsa hastanın rahatlatıldıktan sonra iğnenin hareket etmediği ve kanamaya neden olmadığı raporda belirtildiğinden yabancı cismin alınması için bu kadar kısa sürede zaten riskleri olan açık kalp ameliyatının ertelenmesinin sonuca etkisinin ne olacağı,
 ikinci cerrahi girişimin tıbbi zorunluk olup olmadığı, zorunlu ise açık kalp ameliyatı yerine başka girişimler tercih edilip edilemeyeceği, bu kadar kısa sürede iki kez açık kalp ameliyatı yapılmasının sonuca etkisi, tıbben zorunluluk olup olmadığı, ölümün post perikardiyotomi sendromu ve gelişen komplikasyonlar sonucu meydana geldiğinin vurgulandığı, hastadan ikinci ameliyat esnasında ciddi bir oranda mayi boşaltıldığından ameliyat sonrası unutulan iğnenin bu tabloyu ne kadar etkilediği, eğer yabancı cisim unutulmamış olsa idi sonuca etkisinin ne olacağına ilişkin olarak dosyada eksik bırakılan bu hususların geniş katılımın olduğu Adli Tıp Üst Kurulundan alınacak rapor ile netleştirilmesi, öte yandan hastanın ailesinin ilk ameliyat kararının alındığı 2000 yılından itibaren 2008 yılına kadar geçen sürede bir eylemsizliği olup olmadığı da araştırılarak bu noktada müterafik kusur değerlendirmesinin de yapılması suretiyle maddi tazminat istemi hakkında yeniden karar verilmesi gerektiği sonucuna varılmıştır.
 
@@ -70,6 +76,8 @@ ikinci cerrahi girişimin tıbbi zorunluk olup olmadığı, zorunlu ise açık k
 Davanın kısmen kabulü, kısmen reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının manevi tazminat istemlerinin kabulüne ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/12384 E., 2023/8269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063008700)
 
 DAVANIN KONUSU : 24/03/2013 tarih ve 28597 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin, 09/10/2019 tarih ve 30913 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ'in 1. maddesi ile değişik 2.4.4.I maddesinin dördüncü, beşinci ve altıncı fıkralarının iptali istenilmektedir.
 
@@ -84,6 +92,8 @@ Dava konusu Tebliğin diğer kısımları yönünden DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2021/6316 E., 2023/8123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060823200)
+
 Ceza İnfaz Kurumu psikiyatri doktorunun A.B.nin suisidal düşüncelerinin bulunduğunu, psikiyatri polikliniğine sevkinin uygun olduğunu çeşitli tarihlerde düzenlediği sevk kağıtlarında belirtilmesi ve A.B.ye uyum bozukluğu ve depresif bozukluk teşhisi koyması karşısında yetkililerin A.B.nin kendini öldürme riski olduğunu bilmedikleri söylenemez. Daha önce de bir kere intihara teşebbüs ettiğinin koğuş arkadaşlarınca ifade edildiği dikkate alındığında A.B.nin kendisine zarar vermemesi için yetkililerin önleyici tedbirler alması gerektiği ortadadır.
 
 Bu durumda Ceza İnfaz Kurumu yetkililerinin A.B.nin sağlık durumunu takip ederek kontrol altında tutmaya çalışmaları ve bir hastanenin psikiyatri polikliniğine sevkini uygun görüldüğü şekilde gecikmeksizin sağlamaları, A.B.yi kendi iradesine bırakmadan kendisine zarar vermesini önlemek amacıyla koğuş ve havalandırma bölümünün belirli aralıklarla infaz ve koruma memurlarınca kontrol edilmesi, A.B.nin tutum ve davranışlarının takip edilmesi gerektiği anlaşılmaktadır.
@@ -94,6 +104,8 @@ Bu durumda Ceza İnfaz Kurumu yetkililerinin A.B.nin sağlık durumunu takip ede
 
 ## Danıştay 10. D. 2022/1437 E., 2023/7924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060066700)
+
 TALEP_EDENLERİN_İDDİALARI:
 Davacı tarafından, mevcut sağlık sorunlarının 28/07/2010 tarihinde yapılan operasyon ile düzeltildiği, operasyon sırasında sol akciğerde başka bir sağlık sorunu görülmediğinden kapatma işlemi yapıldığı, bu operasyon sırasında sol akciğerde maluliyete sebep olabilecek ölçüde bir sağlık sorunu görülmediğinden operasyonun sonlandırıldığı ve sonrasında da genel durumunun iyi olması nedeniyle taburcu edildiği, bu rahatsızlığının herhangi bir maluliyete sebebiyet vermeksizin iyileştiği, ancak operasyon sırasında unutulan gazlı bezin enfeksiyona sebep olduğu, geçmeyen enfeksiyon sebebi ile büyük akciğer hasarına ve bununla birlikte sol akciğer alt lobunun kaybına ve maluliyete sebebiyet verildiği, bu hususlar gözetilmeden eksik inceleme ile karar verildiği, faiz bakımından yapılan incelemede ise miktar artırım dilekçesi ile artırılan miktara işletilen faizin başlangıç tarihi bakımından bozma kararı verilmesinin hukuka aykırı olduğu, tüm alacak kalemleri bakımından idareye başvuru tarihinden itibaren faiz işletilmesi gerektiği, alacak kalemlerine uygulanacak faizin başlangıç tarihleri bakımından da bozma ilamının kaldırılması gerektiği ileri sürülerek Danıştay Onuncu Dairesince verilen
 kararın düzeltilmesi istenilmektedir.
@@ -103,6 +115,8 @@ kararın düzeltilmesi istenilmektedir.
 İdare Mahkemesi kararının kısmen kabule ilişkin kısmının bozulmasına yönelik Daire kararı uyarınca yeniden yapılacak yargılamada …
 
 ## Danıştay 10. D. 2021/4124 E., 2023/7915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054142500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Adli Tıp Kurumu raporunda belirtilen hususlar ile dava dosyasında bulunan tüm bilgi ve belgeler bir bütün olarak değerlendirildiğinde; davacının eşine yapılan ameliyat ve uygulanan tedavinin hatalı olduğuna ilişkin somut ve kesin delil bulunmadığı, kişiye konulan tanı, yapılan ameliyatların ve oluşan komplikasyonların yönetiminin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, olayda davalı idarenin hizmet kusurunun bulunmadığı, maddi ve manevi tazminat isteminin reddi gerektiği sonucuna ulaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -119,6 +133,8 @@ Dava konusu olayda davacının, tıbbi kayıtların eksik tutulması ve ameliyat
 Davanın reddi yolundaki temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının manevi tazminat isteminin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/11674 E., 2023/7616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056012200)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; hükme esas alınan bilirkişi raporunda, total tiroidektomi ameliyatı sonrası meydana gelen rekürren laringeal sinir yaralanmasının ameliyat tekniği açısından özen eksikliği olarak değerlendirildiğinin belirtildiği ayrıca hastanın tıbbi müdahale öncesi bilgilendirilmesine ilişkin formun ameliyatı gerçekleştirilecek hekimce imzalanmadığı ve hastanın rıza gösterdiğine dair imzasının da alınmadığı bu nedenle olayın meydana gelmesinde idarenin hizmet kusurunun bulunduğu gerekçesiyle, davacının maddi tazminat isteminin kabulü ile, 254.100,85 TL'lik maddi tazminatın 20.000,00 TL'sinin adli yargıda davanın açıldığı 25/11/2011 tarihinden, miktar artırım dilekçesi ile artırılan 234.100,85 TL'sinin ise miktar artırım dilekçesinin davalı idareye tebliğ edildiği 06/03/2017 tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine, davacının manevi tazminat isteminin kısmen kabulü ile, 50.000,00 TL manevi tazminatın 20.000,00 TL'sinin adli yargıda davanın açıldığı 25/11/2011 tarihinden, miktar artırım dilekçesi ile artırılan 30.000,00 TL'lik manevi tazminatın ise miktar artırım dilekçesinin davalı idareye tebliğ edildiği
@@ -150,6 +166,8 @@ Bölge İdare Mahkemesi ... İdari Dava Dairesi kararında hukuki isabet bulunma
 
 ## Danıştay 10. D. 2019/8572 E., 2023/7515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082029700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
 …
@@ -162,6 +180,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına karşı davacılar tara
 
 ## Danıştay 10. D. 2020/3865 E., 2023/7452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098169800)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin... tarih ve E:... K:... sayılı kararıyla, dosyada yer alan Adli Tıp Kurumu 2.
 
 …
@@ -173,6 +193,8 @@ Tüm dosya kapsamından, davacı ...'ın 18/01/2010 tarihinde ...Kadın Doğum �
 Davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/3453 E., 2023/7443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056048800)
 
 İlk Derece Mahkemesi kararının özeti: Davanın reddi yolunda verilen ilk kararın Danıştay Onuncu Dairesinin 10/12/2019 tarih ve E:2019/6265, K:2019/9688 sayılı kararı ile 2577 sayılı Kanun'un 26. maddesinin 1. fıkrası hükmünün uygulanmasını teminen bozulması üzerine bozma kararına uyularak, ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dosyanın işlemden kaldırılmasına karar verilmiş, müteveffa ...'nın mirasçılarının davaya devam etme talebinde buluması üzerine dosya yeniden işleme alınmış, Adli Tıp Kurumu 2.
 
@@ -198,19 +220,27 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 4. D. 2023/9423 E., 2023/7376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053936500)
+
 DAVACININ_İDDİALARI : Davacı tarafından, Anayasa'nın 17. maddesi ile koruma altına alınan yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına aykırı olduğu, tıbbi zorunluluklar ve kanunda yazılı haller dışında, kişinin vücut bütünlüğüne dokunulamayacağı, rızası olmadan bilimsel ve tıbbi deneylere tabi tutulamayacağı, Genelge'nin örtülü olarak zorunlu aşı yaptırmayı amaçladığı, 1593 sayılı Umumi Hıfzıssıhha Kanunu'nda da koronavirüsle mücadeleye ilişkin bir hükme yer verilmediği, Genelgenin, hukuki belirlilik, hukuki kesinlik ve eşitlik ilkelerine aykırı olduğu gibi yetki, şekil, konu ve amaç unsurları yönünden de hukuka aykırı olduğu ileri sürülmektedir.
 
 ## Danıştay 4. D. 2023/9421 E., 2023/7374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051122000)
+
 DAVACININ_İDDİALARI : Davacı tarafından, düzenlemenin, Anayasa'nın 17. maddesi ile koruma altına alınan yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına aykırı olduğu, tıbbi zorunluluklar ve kanunda yazılı haller dışında, kişinin vücut bütünlüğüne dokunulamayacağı, rızası olmadan bilimsel ve tıbbi deneylere tabi tutulamayacağı, Anayasa'nın 15. maddesine göre temel hak ve özgürlüklerin durdurulabileceği durumlarda dahi kişinin yaşama hakkına, maddi ve manevi varlığının bütünlüğüne dokunulamayacağı, Anayasa'nın 13. maddesine göre temel hak ve hürriyetlerin, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabileceği, Avrupa İnsan Hakları Sözleşmesi'nin 8. maddesinde düzenlenen özel ve aile hayatına saygı hakkına, Evrensel Tıp Hukuku açısından tıbbi müdahalenin hukuka uygunluk şartlarına aykırı olduğu ileri sürülmektedir.
 
 ## Danıştay 4. D. 2023/9349 E., 2023/7229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055135900)
 
 T.C. Anayasasının 17'nci maddesinde; Herkesin, yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına sahip olduğu, 56'ncı maddesinde de, Herkesin sağlıklı ve dengeli bir çevrede yaşama hakkına sahip olduğu, çevreyi geliştirmek, çevre sağlığını korumak ve çevre kirlenmesini önlemenin Devletin ve vatandaşların ödevi olduğu, Devletin, herkesin hayatını, beden ve ruh sağlığı içinde sürdürmesini sağlamak; insan ve madde gücünde tasarruf ve verimi artırarak, işbirliğini gerçekleştirmek amacıyla sağlık kuruluşlarını tek elden planlayıp hizmet verilmesini düzenleyeceği, Devletin, bu görevini kamu ve özel kesimlerdeki sağlık ve sosyal kurumlarından yararlanarak, onları denetleyerek yerine getireceği, hükümlerine yer verilmiştir.
 
 Öte yandan, 1593 sayılı Umumi Hıfzıssıhha Kanununun 1'inci maddesinde; "Memleketin sıhhi şartlarını ıslah ve milletin sıhhatine zarar veren bütün hastalıklar veya sair muzır amillerle mücadele etmek ve müstakbel neslin sıhhatli olarak yetişmesini temin ve halkı tıbbi ve İçtimai muavenete mazhar eylemek umumi Devlet hizmetlerindendir.” hükmüne yer verilmiş; 27'nci maddesinde ise; "Umumi hıfzıssıhha meclisleri mahallin sıhhi ahvalini daima nazarı dikkat önünde bulundurarak şehir ve kasaba ve köyler sıhhi vaziyetinin ıslahına ve mevcut mahzurların izalesine yarayan tedbirleri alırlar. Sari ve salgın hastalıklar hakkında istihbaratı tanzim, sari ve içtimai hastalıklardan korunmak çareleri ve sıhhi hayatın faideleri hakkında halkı tenvir ve bir sari hastalık zuhurunda hastalığın izalesi için alınan tedbirlerin ifasına muavenet eylerler.” hükmüne yer verilmiştir.
 
 ## Danıştay 10. D. 2019/12762 E., 2023/7109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068490100)
 
 DAVANIN KONUSU : Davacı tarafından, 26/04/2017 tarihinde yolda düşmesi üzerine başvurduğu …
 
@@ -224,6 +254,8 @@ Davanın reddine ilişkin …. İdare Mahkemesi kararına karşı davacı taraf�
 
 ## Danıştay 10. D. 2019/12537 E., 2023/7104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063842400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 
 …
@@ -235,6 +267,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, yakınlarının, plasen
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/2397 E., 2023/7023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064161700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla olay kapsamında bilirkişiliğine başvurulan Adli Tıp Kurumu Başkanlığı 7.
 
@@ -249,6 +283,8 @@ karşısında, hipotermi uygulanmış olsaydı durumunda kısmen de olsa bir dü
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurusunun kısmen reddi ile kısmen kabulü yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyize konu kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/4365 E., 2023/7010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063841700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 

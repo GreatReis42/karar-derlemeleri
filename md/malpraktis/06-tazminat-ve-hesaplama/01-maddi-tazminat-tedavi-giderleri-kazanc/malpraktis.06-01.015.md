@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2025/877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165576700)
+
 Davalılar .... ve ....'ın vekili 14/03/2018 tarihli cevap dilekçesinde özetle; müvekkilinin anayola çıkmadan evvel sağa sinyal verdikten sonra soldan gelip olup olmadığını kontrol etmiş ve sonrasında yola çıktığını, müvekkilinin dönüşünü tamamladığı motorsikletin arkadan çarptığını, davacının çok süratli olması kazanın oluşunda ana etken olduğunu, davacının ehliyetinin olmadığı ve motorsikletin trafiğe çıkabilmek için ruhsatının da olmadığı, kaza sırasında kask takmaması davacı adına müterafik kusuru oluşturacağını, sgk tarafından bağlanan gelir vs. varsa kuruma rücu edilebilir ödeme yapılıp yapılmadığının sorulması ve tazminattan indirilmesinin gerektiğini, talep edilen manevi tazminat miktarının fahiş olduğunu, müvekkillerin kazanın olmasından itibaren davacıya destek olduklarını ve hastane aşamasında davacının sürekli takip ediliğini, ameliyat sırasında ailesinin yanında olduklarını ayrıca müvekkillerinin davacının hastane fark masrafları, kazada zarar gören motosikletin sigorta harici kalan tutarını, motosikletin çekici ve servise ulaştırılma işlemlerini, davacı ve araç sahibinin ruhsatsız araç kullanma ve ehliyetsiz motor kullanmaktan kaynanan trafik cezalarını ödediğini,
 davacının süreç boyunca maddi ve manevi yanında olduklarını beyanla, davanın reddine karar verilmesini talep ettiği anlaşılmıştır.
 
@@ -31,21 +33,25 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde; istinaf edenin sıfatı ve 
 
 ## İstanbul BAM 43. HD 2025/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152275500)
+
 Somut olayda, bilirkişi heyeti 15/04/2020 tarihli 2. Ek raporunda, küçüğe Down sendrom teşhisi konulduğunun anlaşıldığı, tarama testlerinin Sağlık Bakanlığı tarafından uygulanması zorunlu bir tetkik olarak bildirilmediği, bu testin yapılması durumunda doğacak bebekte Down Sendromu vardır veya yoktur şeklinde kesin bir sonuca gitmenin mümkün olmadığı, dosyaya ekli Akhisar Mustafa Kirazoğlu Devlet Hastanesi'nin 16/08/2013 tarihli kadın hastalıkları ve doğum polikliniği epikrizinde "Sonuç:18 hafta, kalp atımları mevcut, hastaya 3'lü tarama testi önerildi. Yaptırmak istemedi.” kayıtlı olduğu, anne ...tan 3'lü test tetkikinin istendiği ancak yaptırmak istemediği anlaşılmakla; ilgili gebelik takibindeki uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu kanaati bildirilmiştir. Yukarıda anılan HGK kararında da açıklandığı gibi gebelik takibi yapan hekim tarafından gerekli tarama testlerinin önerilmesi, tarama testleri hakkında hastanın aydınlatılması gereklidir. Kadın hastalıkları ve doğum polikliniği epikrizinde "Sonuç:18 hafta, kalp atımları mevcut, hastaya 3'lü tarama testi önerildi.
-Yaptırmak istemedi.” şeklinde bir kayıt var ise de, epikriz hekim tarafından hastaya ilişkin ve sürece dair hastalık, teşhis, tedavi gibi bilgilere dair hazırlanan bir belge olup, aydınlatmaya ilişkin bir belge niteliğinde olmaması nedeniyle söz konusu epikriz tek başına davalı anne Şenay Iğırcık'a bahsi geçen üçlü tarama testinin önerildiği ve davalının bu testi yaptırmak istemediğini ispata elverişli değildir.Hekimin sorumluluğunun tıp biliminin genel kabul görmüş ilke ve kurallarına göre belirlenmesi gereklidir. Sağlık Bakanlığı tarafından yayınlanan gebelik takibine ilişkin rehber, hastaya sunulan hizmetlerin genel çerçevesini oluşturmak üzere düzenlenmiş olup, bağlayıcı değildir.2827 sayılı Nüfus Planlaması Hakkında Kanun'un “Gebeliğin sona erdirilmesi” başlıklı 5. maddesi; “Gebeliğin onuncu haftası doluncaya kadar annenin sağlığı açısından tıbbi sakınca olmadığı takdirde istek üzerine rahim tahliye edilir.
+Yaptırmak istemedi.” şeklinde bir kayıt var ise de, epikriz hekim tarafından hastaya ilişkin ve sürece dair hastalık, teşhis, tedavi gibi bilgilere dair hazırlanan bir belge olup, aydınlatmaya ilişkin bir belge niteliğinde olmaması nedeniyle söz konusu epikriz tek başına davalı anne ...'a bahsi geçen üçlü tarama testinin önerildiği ve davalının bu testi yaptırmak istemediğini ispata elverişli değildir.Hekimin sorumluluğunun tıp biliminin genel kabul görmüş ilke ve kurallarına göre belirlenmesi gereklidir. Sağlık Bakanlığı tarafından yayınlanan gebelik takibine ilişkin rehber, hastaya sunulan hizmetlerin genel çerçevesini oluşturmak üzere düzenlenmiş olup, bağlayıcı değildir.2827 sayılı Nüfus Planlaması Hakkında Kanun'un “Gebeliğin sona erdirilmesi” başlıklı 5. maddesi; “Gebeliğin onuncu haftası doluncaya kadar annenin sağlığı açısından tıbbi sakınca olmadığı takdirde istek üzerine rahim tahliye edilir.
 
 Gebelik süresi, on haftadan fazla ise rahim ancak gebelik, annenin hayatını tehdit ettiği veya edeceği veya doğacak çocuk ile onu takip edecek nesiller için ağır maluliyete neden olacağı hallerde doğum ve kadın hastalıkları uzmanı ve ilgili daldan bir uzmanın objektif bulgulara dayanan gerekçeli raporları ile tahliye edilir” hükmünü haizdir. Yine Rahim Tahliyesi ve Sterilizasyon Hizmetlerinin Yürütülmesi ve Denetlenmesine İlişkin Tüzük’ün “On Haftayı Geçen Gebelikte Rahim Tahliyesi” başlıklı 5. maddesi; “Gebelik süresi on haftayı geçen kadınlarda, rahim tahliyesi yapılamaz. Bu durumdaki kadınlarda, ancak, Tüzük'e ekli (2) sayılı listede sayılan hastalıklardan birinin bulunması halinde ve kadın hastalıkları ve doğum uzmanı tarafından rahim tahliyesi yapılabilir. Hastalığın, kadın hastalıkları ve doğum uzmanıyla bu hastalığın ilişkin olduğu uzmanlık dalından bir hekimin birlikte hazırlayacakları, kesin klinik ve laboratuvar bulgulara dayanan, gerekçeli raporlarla saptanması zorunludur” şeklindedir. Anılan Tüzük’e ekli (2) sayılı listede “Down Sendromu”nun da bu kapsamda sayıldığı görülmektedir.
 Dolayısıyla down sendromu tespit edildikten sonra, bir kurul tarafından düzenlenecek rapor neticesinde, on haftadan sonra da gebelik sonlandırılabilmektedir. 2827 sayılı Kanunun 5/2. Maddesine göre yapılacak rahim tahliyesinde Kanunu 6. Maddesine göre gebe kadının iznine bağlıdır.
 
-Eğer hekim aydınlatma yükümlülüğüne aykırı davranmaz ve gerekli hususları kadına açıklar ise davacı ebeveynlerin Kanun tarafından tanınan bu hakkı kullanması mümkün olabilecektir.Down sendromunu anne karnında tespitine yönelik olarak gerekli olan tarama ve tanı testleri bakımından usulünce aydınlatıldığı ispatlanamadığından davacı anne ve baba'nın gerekirse gebeliği sonlandırma imkanı elinden alınmış olduğundan ihbar olunan-doktor Tibet Koyuncu tarafından tıbbi kötü uygulamada bulunulduğunun kabulü gerekir.1219 sayılı Tababet Ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'un Ek Madde 12 ile Kamu veya özel sağlık kurum ve kuruluşlarında çalışan veya mesleklerini serbest olarak icra eden tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanlara, tıbbi kötü uygulama nedeniyle kendilerinden talep edilebilecek zararlar ile kendilerine yapılacak rüculara karşı sigorta yaptırma zorunluluğu getirilmiştir.
+Eğer hekim aydınlatma yükümlülüğüne aykırı davranmaz ve gerekli hususları kadına açıklar ise davacı ebeveynlerin Kanun tarafından tanınan bu hakkı kullanması mümkün olabilecektir.Down sendromunu anne karnında tespitine yönelik olarak gerekli olan tarama ve tanı testleri bakımından usulünce aydınlatıldığı ispatlanamadığından davacı anne ve baba'nın gerekirse gebeliği sonlandırma imkanı elinden alınmış olduğundan ihbar olunan-doktor ... tarafından tıbbi kötü uygulamada bulunulduğunun kabulü gerekir.1219 sayılı Tababet Ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'un Ek Madde 12 ile Kamu veya özel sağlık kurum ve kuruluşlarında çalışan veya mesleklerini serbest olarak icra eden tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanlara, tıbbi kötü uygulama nedeniyle kendilerinden talep edilebilecek zararlar ile kendilerine yapılacak rüculara karşı sigorta yaptırma zorunluluğu getirilmiştir.
 Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın A.1. maddesi, "Bu sigorta sözleşmesi, 1219 sayılı Kanunun Ek 12 nci maddesi çerçevesinde, serbest ya da kamu veya özel sağlık kurum ve kuruluşlarında çalışan tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanların poliçe kapsamındaki mesleki faaliyeti ifa ederken, sözleşme tarihinden önceki on yıllık dönemdeki veya sözleşme süresi içinde mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak sözleşme süresi içinde kendisine yapılan tazminat taleplerine, bu taleple bağlantılı yargılama giderleri ile hükmolunacak faize ve sigortalı aleyhine ileri sürülen tazminat talebine ilişkin makul giderlere karşı poliçede belirlenen limitler dahilinde teminat sağlar." şeklindedir. Genel şartların B.5. maddesinde de zarar görenin doğrudan dava hakkı düzenlenmiştir.Davalının sigortalısının tıbbi kötü uygulaması nedeniyle davacı anne ... ve davacı baba ...'a karşı manevi tazminat istemi bakımından TBK'nın 58. maddesi kapsamında sorumludur.
-Bu nedenle, ilk derece mahkemesince davacı anne Şenay Iğırcık ve davacı baba ... yönünden manevi tazminat davasının kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Buna karşın, 2827 sayılı Kanunun 5/2.
+Bu nedenle, ilk derece mahkemesince davacı anne ... ve davacı baba ... yönünden manevi tazminat davasının kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Buna karşın, 2827 sayılı Kanunun 5/2.
 
 …
 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2025/594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126160100)
 
 Davalı vekili cevap dilekçesinde; dava konusu kaza sonrası maluliyeti sebebiyle SGK tarafından 82.473,79 TL peşin sermaye değeri tazminat ödemesi yapıldığını, davanın kabulü anlamına gelmemek kaydıyla mükerrer ödemeye mahal verilmemesi için işbu ödemenin nazara alınmasını talep ettiklerini, maluliyetin tespiti konusunda adli tıp kurumudan rapor alınmasını talep etiklerini, kaza anında müvekkili şirkete sigortalı ... plakalı araç sürücüsünün herhangi bir kusuru bulunmadığını, bu sebeple kusur oranlarının belirlenmesi için Adli Tıp Kurumu Trafik İhtisas Dairesinden rapor alınmasını, sürekli sakatlık tazminatı hesaplaması güncel 2918 sayılı KTK da yer alan kural ve ilkelere göre yapılmasını, TRH 2010 yaşam tablosu ve aktüeryal yöntemin kullanılması gerektiğini, geçici iş göremezlik süresinde geçici iş göremezlik ve bakıcı gideri zararına ilişkin talepleri tedavi gideri kapsamında olup tedavi gideri talepleri trafik sigortası yeni genel şartları gereği teminalı dışı olduğunu, davalı şirketin sorumluluğunun poliçede yazılı limitle sınırlı olduğunu, mağdurun bahse konu müterafik kusurlu davranışının hesaplanacak tazminattan TBK 52. ve 53. maddeleri gereği; hakkaniyet indirimi yapılması
 gerektiğini beyanla, davanın reddini talep etmiştir.
@@ -56,13 +62,17 @@ Bu çerçevede; hükme esas 23.08.2023 tarihli aktüer raporunda tazminat hesab�
 
 ## İstanbul BAM 9. HD 2025/562 K.
 
-TBK'da manevi tazminata ilişkin hükümler uygulanacaktır. TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir." Dosyada bulunan maluliyet raporuna göre karşı davacı Sadettin Tunç'un kaza nedeniyle basit tıbbi müdahale ile giderilemeyecek şekilde bedensel zarara uğradığı anlaşıldığından TBK'nın 56/1.maddesi gereğince lehine manevi tazminat talep edebileceğinden aksi yöndeki karşı davalı istinaf talebi yerinde görülmemiştir. TBK'nın "manevi tazminat" başlıklı 56/2.maddesinde "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir.” şeklinde düzenleme yer almaktadır.Bu yasal hüküm gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137780900)
+
+TBK'da manevi tazminata ilişkin hükümler uygulanacaktır. TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir." Dosyada bulunan maluliyet raporuna göre karşı davacı ...'un kaza nedeniyle basit tıbbi müdahale ile giderilemeyecek şekilde bedensel zarara uğradığı anlaşıldığından TBK'nın 56/1.maddesi gereğince lehine manevi tazminat talep edebileceğinden aksi yöndeki karşı davalı istinaf talebi yerinde görülmemiştir. TBK'nın "manevi tazminat" başlıklı 56/2.maddesinde "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir.” şeklinde düzenleme yer almaktadır.Bu yasal hüküm gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.
 TBK’nın 56/2. maddesi ve 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararında benimsenen manevi tazminatın belirlenmesine ilişkin ilkeler nazara alınarak tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, davalıların sorumluluğunun niteliği ve özellikle caydırıcı bir etki doğuracak düzeyde ve meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla olay tarihindeki paranın alım gücüne uygun düşen tutarda tazminata hükmedilmesi gerekecektir. Manevi tazminatın belirlenmesinde kriterlerden biri de tarafların kazanın meydana gelmesinde kusur oranlarıdır. Daire kararının kapsam ve şekline göre kusur oranları konusunda bilirkişi raporları arasında çelişki bulunduğu ve çelişkinin giderilmesi için rapor alınması gerektiğinden kusur durumu netleşmeden manevi tazminatın belirlenmesi eksik incelemeye dayalı olduğundan manevi tazminatın miktarına ilişkin istinaf itirazları da yerinde görülmüştür.
 Açıklanan nedenlerle, davacı - karşı davalılar ..., ..., ... vekili ile davalı - karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a/6. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılmasına, dosyanın yukarıda belirtilen şekilde işlem yapılmak üzere mahkemesine gönderilmesine karar verilmiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı - karşı davalılar ..., ..., ... vekili ile davalı- karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144052700)
 
 Davacı vekili dava dilekçesinde özetle; 10.05.2023 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacının idaresindeki ... plakalı araca tamamen kusurlu olarak çarpması sonucunda meydana gelen kazada davacının yaralandığını, yüzüne aldığı darbe nedeniyle tüm dişlerinin kırıldığını, diş tedavisi nedeniyle pek çok masraf yaptığını, davacının bir kısım tedavi giderleri Devlet hastanesince karşılanmış ise de kaza geçirdiği tarihten tamamen iyileşinceye kadar geçen sürede pek çok masraf yaptığını, iyileşme giderleri çok kapsamlı olduğundan belgelenmesinin mümkün olmadığını, davalı tarafça davacıya herhangi bir ödeme yapılmadığını, sigorta şirketine başvurudan ve arabuluculuk görüşmesinin sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10,00 TL tedavi giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -83,6 +93,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 
 
 ## Sakarya BAM 3. HD 2025/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125756700)
+
 Davacı vekili dava dilekçesinde; 04.02.2019 tarihinde davacının trafikte seyir halinde iken arka sol şeridinde seyreden davalı ...'in yönetimindeki ... plakalı aracı ile kendi şeridinde seyir halinde olan davacıya arkadan çarptığını, kaza neticesinde davacı ...’ın basit tıbbi müdahale ile giderilemez biçimde ve yaşam fonksiyonlarını ağır derecede etkiler nitelikte yaralandığını, meydana gelen kazada davalı sürücü olan ...’in tam kusurlu olduğunu, davacının ise kusursuz olduğunu, davacının iş gücü kaybından doğan zararlarının ve ileride ekonomik olarak karşılaşılacak olan mahrumiyetten doğan zararlarını ve sair hak ve alacaklarının maddi zararı sebebi ile şimdilik 1.000,00 TL maddi tazminatın davalılardan tahsiline, 100.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -96,6 +108,8 @@ hareketi ile neden olduğunun ispatlanamamış olduğu gözetilerek müterafik k
 
 ## Antalya BAM 13. HD 2025/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164196400)
+
 Davacı vekili dava dilekçesinde özetle; 12/10/2017 tarihinde, davalı ...
 
 …
@@ -107,6 +121,8 @@ Davalı ... davaya cevap dilekçesinde özetle; kazadan dolayı üzüldüğünü
 3-)Geçici iş göremezlik tazminatından, bakıcı giderinden ve davacı tarafça belgelendirilemeyip SGK tarafından karşılanmayan tedavi giderlerinden, kaza ve dava tarihi itibariyle yürürlükte bulunan mevzuat hükümleri uyarınca sigorta şirketi de sorumlu olduğundan, davalı sigorta şirketi vekilinin geçici iş göremezlik tazminatı, bakıcı gideri ve tedavi giderlerinden sorumlu olmadıkları yönündeki istinaf talebi yersizdir.
 
 ## Denizli BAM 4. HD 2025/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126043800)
 
 Davalı .... vekili cevap dilekçesinde özetle; davacı tarafın 19.08.2014 tarihinde, .... plakalı aracın karıştığı iddia edilen, kaza sonucu davacının yaralanmış olması sebebi ile, maddi tazminat talepli bu davayı açtığını, kazaya karışan ....
 
@@ -120,6 +136,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle gerektirici nedenlere gör
 
 ## Adana BAM 3. HD 2025/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117013400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacı ...'ün maddi tazminat talepli davasının kabulü ile; 4.163,40 TL geçici iş göremezlik tazminatı ve 325.386,60 TL kalıcı iş göremezlik tazminatı olmak üzere toplam 330.000,00 TL alacağın 16/06/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, davacı ...'ün maddi tazminat talepli davasının reddine karar verilmiştir.
 
 …
@@ -132,6 +150,8 @@ Adana 1. Asliye Ticaret Mahkemesinin 22.10.2024 tarih ve 2021/181 Esas, 2024/800
 
 ## İstanbul BAM 12. HD 2025/277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119994600)
+
 …
 
 :Dava; Davacı ...'in metro yürüyen merdiven içine düşerek yaralanması nedeniyle davacıların maddi ve manevi, tazminat talebine ilişkindir.Davacı ;mahkemece geçici, kalıcı iş göremezlik hali var ise tespiti için Adli Tıp Kurumu'na sevk edilerek yapılan muayenesi ve tıbbi evrakları incelenerek verilen ATK 2. İhtisas Kurulu'nun 20/07/2023 tarihli raporunda; "...’in 27/02/2018 tarihinde geçirdiği kazaya bağlı gelişen yaralanmasının, 30/03/2013 tarih ve 28603 sayılı RG de yayımlanan Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik Hükümleri kapsamında fonksiyonel araz bırakmadan iyileşmiş olduğu dolayısıyla; Kişinin tüm vücut engellilik oranının %0 (yüzdesıfır) olduğu, iyileşme (iş göremezlik) süresinin kaza tarihinden itibaren 18 (onsekiz) aya kadar uzayabileceği ,geçici iş göremezlik döneminde başkasının yardımına muhtaç olmayacağı .." mütalaa edilmiştir. Davacı ...'in; kardeşi davacı yaralandığında hastanede başında durduğu iş ve gücünden geri kaldığı ileri sürülerek; maddi tazminat talep edilmiş ise de; yaralanan kardeşi için hastanede bulunması ahlaki bir ödev olduğu gibi;
@@ -142,6 +162,8 @@ ATK raporunda yaralı davacının başkasının bakımına muhtaç olmayacağı 
 HÜKÜM:Yukarıda açıklanan nedenlerle:Taraf vekillerinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125369200)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -161,6 +183,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili, davalı ...
 
 ## Konya BAM 3. HD 2025/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118345000)
+
 Davalı ........... vekilinin cevap dilekçesinde özet olarak; 30.09.2022 tarihinde sürücü ...........'in sevk ve idaresindeki ........... plakalı kamyoneti ile ........... Caddesinden ...........
 
 …
@@ -169,6 +193,8 @@ Dava, trafik kazasından kaynaklı, sürekli, geçici iş göremezlik tazminatı
 
 ## Kayseri BAM 3. HD 2025/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107316500)
+
 İlk Derece Mahkemesi Kararının Özeti: ilk derece mahkemesince yapılan yargılama sonunda; davacının davalı ... A.Ş.'ye karşı ikame etmiş olduğu davasının pasif husumet yokluğu nedeniyle usulden reddine, Davacı ...'ın maddi tazminat davasının kısmen kabulü ile 450,00 TL kaçınılmaz tedavi giderinin davalılar ..., ...
 
 …
@@ -176,6 +202,8 @@ Dava, trafik kazasından kaynaklı, sürekli, geçici iş göremezlik tazminatı
 2-) Davacı ...'ın maddi tazminat davasının kısmen kabulü ile 450,00 TL kaçınılmaz tedavi giderinin davalılar ... SANAYİ VE TİCARET A.Ş., ..., ... A.Ş.ve ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine, sigorta şirketinin poliçe limiti ile sınırlı tutulmasına, alacağa ... SANAYİ VE TİCARET A.Ş., ... ve ... yönünden kaza tarihi olan 24/04/2018 tarihinden itibaren ... A.Ş.yönünden ise 22/06/2020 tarihinden itibaren faiz işletilmesine, ... A.Ş.hakkında avans faiz, diğer davalılar aleyhinde yasal faiz uygulanmasına, fazlaya ilişkin istemin reddine, …
 
 ## Konya BAM 3. HD 2025/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117973700)
 
 Davalı vekili cevap dilekçesinde özet olarak; müvekkili şirketin sorumluluğunu kabul anlamına gelmemek şartıyla ....... plaka sayılı araç, müvekkil şirket nezdinde, ....... poliçe numaralı, 20.11.2018-2019 vade tarihleri olmak üzere Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk ( Trafik ) Sigorta Poliçesi ile sigortalı olduğunu, müvekkilinin ancak sigortalısının kazadaki kusuru oranında ve maddi zararın varlığı ispat edildiği takdirde, (sigorta poliçesinde teminat dışı olmayan) maddi zarardan sorumluluğunun poliçe azami teminat limitiyle sınırlı olarak söz konusu olabileceğini, öncelikle davacı yan sigortalının kusurunu, davacının kaza ile illiyet bağı bulunan maluliyetini ve maddi zararın ispatının gerektiğini, davacı tarafın kaza tarihinden faiz talebinin haksız olduğunu, temerrüt tarihinden faize hak kazanılabileceğini belirterek; davanın reddine, yargılama giderleri ile vekalet ücretinin davacılar üzerine bırakılmasına karar verilmesini talep ve beyan etmiştir.
 

@@ -95,6 +95,8 @@ Eldeki davada; davacı tarafından dava dilekçesi ekinde arabuluculuk tutanağ�
 
 ## Ankara BAM 25. HD 2026/899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204674900)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “arabuluculuk” müessesesi benimsenmiştir.
 
 Hukuk uyuşmazlıklarının arabuluculuk yöntemi ile çözülmesi ihtiyari olmakla birlikte, 6325 sayılı Kanun’da 06/12/2018 tarihli ve 7155 sayılı Kanun ile yapılan değişiklikle, mahkemelerin iş yükünün azaltılması için bazı tür uyuşmazlıklar için mahkemeye başvurmadan önce bir dava şartı olarak “zorunlu arabuluculuk” şartı getirilmiştir.

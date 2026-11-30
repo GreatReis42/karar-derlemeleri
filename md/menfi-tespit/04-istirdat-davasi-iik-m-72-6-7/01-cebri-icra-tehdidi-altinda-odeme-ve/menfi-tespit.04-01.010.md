@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2023/1156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949991400)
+
 Davacı vekili; davacı firma ile davalı idare arasında 29.06.2017 tarihli sözleşme imzalandığını, sözleşmede iş bitimi için belirlenen sürenin 360 gün olduğunu, davacı firmadan kaynaklanmayan sebeplerle sürenin uzatıldığını, davacıya 58 gün gecikme cezası uygulanacağının bildirildiğini, itiraz üzerine 28.08.2020 tarihli karar ile davacı firmaya 58 gün gecikme cezasının kesinleştiğini ve bu şekilde uygulanacağı yönünde karar alındığının tebliğ edildiğini, idarenin bu cezayı sözleşmenin 25.1 maddesine göre kestiğini, sözleşmenin 25. maddesine göre, davacı, süresinde işi bitiremez ise 10 gün süreli bir ihtarname ile süre verilmesi, aksi halde davacıya ceza kesileceğinin bildirilmesi ve akabinde aykırılık giderilmez ise cezanın uygulanmasının gerekeceğini, idarenin, davacı firmaya böyle bir süreyi tanımadığını, bu nedenle idarenin ceza uygulayamayacağını ileri sürerek, 50511804-755.03.05-E.300423 sayılı, 28.08.2020 tarihli kararının iptaline, kesilen 315.456,20 TL cezanın ödeme tarihinden işleyecek mevduata uygulanan en yüksek faizi ile birlikte müvekkiline iadesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -61,6 +63,8 @@ Mahkemece yazılı gerekçeyle, Antalya 8.İcra Müdürlüğü'nün ... Esas say
 
 ## İstanbul BAM 16. HD 2023/1003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911882600)
+
 DELİLLER: İstanbul ... İcra Müdürlüğünün ... Esaslı dosyası incelendiğinde; alacaklı ... Faktoring Anonim Şirketi tarafından, borçlular ... ve ... Ticaret Anonim Şirketi aleyhine 44.000,00 TL asıl alacak, 95,33TL ve 45,47 TL faiz, 4.400,00 TL tazminat, 132,00 TL komisyon olmak üzere toplam 48.672,80 TL için takip yapıldığı, anlaşılmıştır. Dosya kapsamında bulunan 10/02/2020 tarihli haciz tutanağından; "... Mah. ... Cad. ... No:... Şişli/İstanbul (... Otel) " adresinde haciz yapıldığı, haciz sırasında hazır bulunan ... A.Ş. Yetkilisinin istihkak iddiasında bulunduğu anlaşılmıştır. Dosya kapsamında bulunan 30/01/2020 tarihli haciz tutanağından; "... Mah. ... Cad. ... No:... Şişli/İstanbul (... Otel) " adresinde yapılan haciz sırasında hazır bulunan 3. Şahıs vekili Av. ...'in söz alarak "Haciz tehdidi ve baskısı altında, 10/02/2020 tarihinde, açacakları istihkak davasına teminat olmak üzere, alacaklıya tahsilat olarak ödenmesi koşuluyla ihtirazi kayıt olarak ödeme yapıldığının" beyan edildiği, 3. Şahıs tarafından bakiye borç olarak gösterilen kapak hesabının 3.
 Şahıs vekili tarafından haciz esnasında dosyaya sunulduğunun zapta geçirildiği anlaşılmıştır.İlk derece mahkemesince alınan 22/03/2022 tarihli bilirkişi raporunda; "...Huzurdaki davada hukuki ihtilaf, davacı yanın asıl borçlular hakkında yapılan takibin haczi sırasında malları kaldırtmamak için ödemek zorunda kaldıkları 67.468,65 TL borçtan dolayı borçlu olmadıkları ve ödedikleri tutarın ödeme tarihinden itibaren reeskont faizi ile davalıdan tahsiline karar verilmesi üzerine çıkmış bulunduğu, davacı defterlerinin, 6102 sayılı TTK.m.64/3, VUK. M 182 uyarınca tutulması zorunlu olan 2019 yılında E-Defter uygulamasına geçmiş olduğu, 2019, 2020 ve 2021 yılları defter beratlarının usulüne uygun ve süresinde verildiği, Neticeten, davacının incelenen ticari defterlerinde, davacının dava dışı ... Tic. A.Ş. ile cari hesap yönünden ticari ilişkisinin mevcut olduğu, cari hesap ilişkisinin 01.11.2018 tarihinde başlamış olup, 26.06.2019 tarihi itibariyle sona erdiği, davacının dava dışı ... Tic.
 A.Ş.’den 26.06.2019 tarihi itibariyle borç ve alacağının bulunmadığı bakiyenin sıfır olduğu görüldüğü, mahkemeniz davacının davasında haklı olduğu yönünde karar vermesi durumunda davacının davalı yana yapmış olduğu ödemeden kaynaklı olarak 67.648,65 TL asıl, 4.320,25 TL işlemiş faiz olmak üzere toplam 71968,90 TL alacaklı olacağı," görüş ve kanaatinde raporunu sunmuştur.
@@ -92,6 +96,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 21. HD 2023/811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909525500)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacının dava dilekçesinde dava dışı ... A.Ş.’ye kefil olduğunu beyan ve kabul ettiğini, davacı şirketin müvekkili banka nezdinde dava dışı şirkete kefil olduğu hususunda taraflar arasında bir ihtilaf olmadığını, hatta davacı şirketin dava dışı ...
 
 …
@@ -108,6 +114,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 3. HD 2023/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865889100)
+
 Dava, İİK 72 maddesine dayalı menfi tespit ve istirdat talebine ilişkindir.
 
 …
@@ -116,6 +124,8 @@ Davalı taraf dosyaya sunduğu yazılarda dosyanın istirdat davası olduğu, da
 Bir işletmede kaçak elektrik önemli miktarda elektrik enerjisinin sayaçta kaydedilmesi için yapılır. Rapor içinde açıklandığı şekilde ... marka mekanik sayacın gövde kapağı sürekli açılarak iç mekanizmaya müdahale edilerek sayaca eksik tüketim kaydettirilebilir. Bu durumda yeni sayaç döneminde yeni elektronik ... marka sayacın kaydettiği tüketimlerin belirgin bir şekilde yükselmesi ve bu şekilde yüksek devam etmesi gerekmektedir. Tüketim eğrisinin seyrine bakıldığında işletmenin tüketimleri tutanak tarihine kadar sürekli yükselmiştir. Oysa, işletmede kaçak kullanım olsa tüketim eğrisi bu şekilde olmaması gerekmektedir. Tüketim eğrisinin bu seyri işletmede kaçak elektrik kullanılmadığını göstermiştir. Sayacın mühürleri eski tarihlerde müdahaleli olabilir. Bu durum ile davacı arasında kaçak elektrik kullanıldığını gösterir uygun illiyet bağı kurulamaz. Zaten ...'ın bu sayacı 10 senelik periyoda göre 1999 +10=2009 senesinde değiştirmesi gerekirdi. Neticede, davacı hakkında yapılan kaçak işlemlerinin iptal edilmesi gerekmektedir.
 
 ## Ankara BAM 21. HD 2023/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877699600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin keşidecisi olduğu 28.12.2012 düzenleme tarihli 15.01.2020 vade tarihli 200.000,00 TL bedelli bonoya dayalı olarak 90.700,00 TL üzerinden müvekkili aleyhine icra takibi başlatıldığını, müvekkili şirket takip konusu bono sebebiyle borçlu olmadığı halde cebri icra bakısından kurtulmak için 106.038,88 TL olarak dosya borcunun tamamını ihtirazi kayıtla ödemek zorunda kaldığını, uzun yıllardır ... traktörlerinin bölge bayiliğini yapan müvekkilinin bu senet karşılığında kredi kullanmadığını, senedin tanzim tarihi olan 28.12.2012 tarihinden 4 gün önce 24.12.2012 tarihinde senet lehtarı/ciranta borçlu olarak gösterilen ...'ın müvekkili şirketten 41.500,00 TL'ye satın aldığını, 28.12.2012 tarihinde de adı geçenin davalı bankadan bu traktör için 5 yıl süreli 30.000,00 TL kredi aldığını, dava konusu senedin de müvekkilinin bu krediye kefaleti niteliğinde alındığını, senetteki düzenleme tarihi ile dava dışı ...'ın kredi kullandırım tarihinin aynı olduğunu, müvekkilinin kredi borçlusu lehtar ...'a da borcunun bulunmadığını, senet lehtarının işbu kredi borcunu ödemiş olduğunu, dolayısıyla senedin bedelsiz hale geldiğini, davalı bankanın
 bedelsiz hale gelen senedi protesto ettirip icra takibine koyduğunu, bedelsiz senedin bu şekilde protesto ettirilerek ihtiyati haciz kararı alınıp müvekkili aleyhine icra takibine konulması sebebiyle müvekkilinin kredibilitesinin ve itibarının sarsıldığını ileri sürerek müvekkilinin senede dayalı olarak başlatılan icra takibinde ödenen 106.038,88 TL'ye karşılık fazlaya ilişkin hakları saklı kalmak kaydıyla bu aşamada 5.000,00 TL'nin ödeme tarihi olan 31.01.2020 tarihinden itibaren avans faizi ile davalıdan tahsiline, ayrıca 15.000,00 TL manevi tazminatın 31.01.2020 tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -135,12 +145,16 @@ Somut olayda davacı vekili dava dilekçesinde; İİK'nın 72/6. Maddesi uyarın
 
 ## İstanbul BAM 16. HD 2022/2104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843403200)
+
 İNCELEME VE GEREKÇE Dava, istirdat istemine ilişkindir.İlk derece mahkemesince davanın kabulüne karar verilmiştir. Bu karara karşı davalı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Somut uyuşmazlıkta Dairemizin kaldırma kararından sonra icra dosyaları getirtilerek bilirkişiden rapor alınmış olup bilirkişi raporu ve yeni gelen icra dosyalarına göre; davacı adına İİK 89 maddesine göre hacir ihbarnameleri gönderilmediği, maaş haczine ilişkin yazılar gönderilmiş olduğu, borçlunun 10.04.2018 tarihinde işten ayrıldığı, 04.07.2018 tarihinde yeniden işe girdiği, davacının bu tarihten sonraki maaş kesintilerini icra dosyasına gönderdiği gibi, dava dilekçesinde tablo 2'de yer alan 18 dosyanın 17'sinde davalı tarafça aynı gün maaş haczi konulduğu, davacı tarafça bu dosyalar yönünden borçlunun 04.07.2018 Tarihi itibarı ile çalışmakta olduğuna yönelik olarak cevap verildiği, İstanbul Anadolu ...İcra Müdürlüğü'nün ..., ..., ...
 Esas sayılı takip dosyalarının UYAP'tan incelenmesinde ise maaş haczi için yazılmış müzekkerelere rastlanmadığı görülmekle, raporda da cebri icra tehdidi altına yapılan 11.694,00TL ödemenin istirdadının mümkün olduğu belirtilmiş olmakla mahkemenin kararında usul ve esas yönünden hukuka aykırılık bulunmadığından davalı vekilinin istinaf isteminin reddine karar vermek gerekmiştir.
 
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2022/1985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841177300)
 
 Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde Davacının İzmir 21. İcra Müdürlüğü'nün 2017/5219 E. Sayılı dosyasının borcun sebebi olarak, Antalya 9. İcra Müdürlüğü'nün 2015/3979 E. Sayılı dosyasına icra tehdidi altında ödenmek zorunda kalınan dosya kapanma bedeli olarak gösterildiği anlaşılmakla bu talebin icra tehdidi altında ödenen bedelin istirdadı niteliğinde olduğunun kabulü gerekmiştir. Davanın İzmir 21. İcra Müdürlüğü'nün 2017/5219 E. Sayılı dosyası ile yapılan takibe yapılan itirazın iptali davası olduğu dikkate alındığında icra müdürlüğünün yetkisininde İstirdat davası kapsamında değerlendirilmesi gerekmiştir. İ.İ.K md. 72/son "Menfi tespit ve istirdat davaları, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının yerleşim yeri mahkemesinde de açılabilir." hükmünü içermektedir. Bir davada birden fazla genel ve özel yetkili mahkeme varsa davacı bu mahkemelerden birinde dava açma hususunda bir seçimlik hakka sahiptir.
 Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa o zaman seçme hakkı davalı tarafa geçmektedir, (aynı yönde Yargıtay 17.Hukuk Dairesi'nin 23/09/2013 tarih 2013/9042 Esas 2013/12620 Karar). Davalı İcra takibine yapmış olduğu yetki itirazında Antalya İcra Müdürlüklerinin yetkili olduğundan bahisle yetki itirazında bulunmuştur. Buna göre istirdattan kaynaklanan eldeki davada yetkili icra dairesi ile mahkemelerin Antalya icra dairleri ve mahkemeleridir.
@@ -150,6 +164,8 @@ Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz v
 sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/1801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826283400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili hakkında davalı tarafça Gebze 4.
 
@@ -167,6 +183,8 @@ e)Davalı hakkında düzenlenen 15.10.2021 tarihli ve 508,57 TL bedelli harç ta
 
 ## İstanbul BAM 16. HD 2022/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810479800)
+
 İLK DERECE MAHKEMESİNİN KARARI İlk derece mahkemesince yapılan yargılama sonucunda; "....Tüm dosya kapsamı, taraf iddia ve savunmaları, toplanan deliller ve hükme kısmen esas alınan ek bilirkişi raporundaki tespitler kapsamında, davacı tarafından gayrimenkul satış bedelinin bir kısmının tediyesi amacıyla 14.07.2011 düzenleme, 30.09.2013 vade tarihli 50.000,00 TL bedelli bononun düzenlenerek davalıya verildiği, davalının söz konusu bonunun 22.000,00 TL tutarındaki kısmının ödenmediği iddiasıyla davacı aleyhine İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 
 …
@@ -178,6 +196,8 @@ Bu durumda yapılması gereken, davada dayanılan diğer delillerin ve ceza dosy
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE,2- 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul Anadolu 5. Asliye Ticaret Mahkemesi 2016/547 Esas, 2020/288 Karar sayılı, 16.06.2020 tarihli kararının KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2022/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804105300)
 
 Davacı vekili, müvekkilinin alacaklı olduğunu, davalılar aleyhine ... İcra Müdürlüğünün .... esas sayılı dosyası ile fazlaya ilişkin hakları saklı kalmak kaydıyla ... TL icra takibi başlattığını, borçlulardan ...'un iş bu dosya borcunu ferileri ile birlikte ödeyerek dosyayı kapattığını, fazlaya ilişkin hakların saklı tutulması nedeninin icra müdürlüğünün senet arkasına ....
 

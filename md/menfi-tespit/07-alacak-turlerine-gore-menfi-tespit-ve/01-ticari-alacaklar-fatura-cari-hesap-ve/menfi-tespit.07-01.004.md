@@ -29,6 +29,8 @@ A.Ş. şirketi ile aktif ticari ilişkisinin mevcut olduğu ve davaya konu topla
 
 ## İstanbul BAM 3. HD 2026/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196446400)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının iddialarının mesnetsiz olduğunu, yapılan kontrolde ayrı bir hat çekmek sureti ile sayaçtan geçirilmeksizin elektrik enerjisi tüketimi yapıldığının tespit edildiğini, tespit anının video kaydının dosyaya sunulacağını, ... mevzuatına uygun şekilde fatura tahakkukunun yapıldığını, elektrik piyasası tüketici hizmetler yönetmeliğinin kaçak elektrik kullanımını düzenleyen dava konusu maddelerinin 42,44,45.maddeleri olduğunu ve bu maddelerin cevap dilekçesinde detayları ile yazıldığını belirterek davanın reddini talep etmiştir.Birleşen İstanbul 11 Asliye Ticaret Mahkemesinin 2023/451 esas sayılı dosyada;Davacı vekili İstanbul 11 Asliye Ticaret Mahkemesinin 2023/451 esas sayılı dosyasında dava dilekçesinde özetle; davalının dağıtım sistemine müdahale ederek ayrı bir hat çekmek sureti ile sayaçtan geçirmeksizin kaçak elektrik kullandığının tespit edildiğini, bunun üzerine ... yönetmeliğine uygun şekilde fatura tahakkuk ettirildiğini, kaçak elektrik bedelinin gecikmiş gün faizi ve faizin KDV'si uygulanarak tahsili için davalı hakkında Küçükçekmece İcra Dairesinin ... esas sayılı doyası ile takip başlatıldığını, davalı tarafın haksız
 olarak borca ve ferilere itiraz ettiğini ve takibin durdurulduğunu belirterek itirazın iptaline ve takip miktarının %20'sinden az olmamak koşulu ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -45,6 +47,8 @@ istinaden davalı ... tarafından kaçak elektrik tüketimi yapan davacı abone 
 
 ## Sakarya BAM 5. HD 2026/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200816500)
+
 Davalı vekili herhangi bir cevap vermemiştir.
 
 …
@@ -54,6 +58,8 @@ Mahkeme tarafından dosyanın esası hatalı olarak değerlendirilerek, taraflar
 sözleşmesinden kaynaklı davacı yanın ayıp iddiası bulunması halinde dahi ,basiretli tacir olarak davacı yanın ayıp ihbarını derhal yapması gerekirken, bu hususta süresi içerisinde bir bildirim yapmadığını ve eseri mevcut haliyle kabul etmiş sayıldığını, istinaf başvurularının kabulü ile, usule ve yasaya aykırı olan yerel mahkeme kararının kaldırılması ile davanın reddine karar verilmesini talep etmiştir.
 
 ## İstanbul BAM 3. HD 2026/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193032000)
 
 İstanbul 18. Asliye Ticaret Mahkemesi'nin 14/12/2023 tarih ve 2022/715 E - 2023/910 K sayılı dosyasının UYAP üzerinden incelenmesinde davanı n kısmen kabülü ile,Davalının Bakırköy 9 . İcra Müdürlüğünün ...s sayılı icra dosyasına yapmış olduğu itirazın kısmen iptali ile takibin 1.604.646,38TL asıl alacak, 7.702,30TL gecikmiş gün faizi, 1.386,41TL faizin KDV'si olmak üzere toplam 1.613.735,09TL alacak üzerinden takibin devamına, asıl alacağa takip tarihinden itibaren yıllık %19,2 oranında gecikme faizi ve gecikme faizinin %18 oranında KDV uygulanmasına, karara karşı davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verildiği, kararın Yargıtay 3. Hukuk Dairesinin 24.09.2025 tarih ve 2025/785 E- 2025/4286 K sayıl ıilamıyla onanmak suretiyle kesinleştiği görülmüştür. 6100 sayılı HMK'nın 114/1 maddesine göre; davacının, dava açmakta hukuki yararının bulunması, dava şartlarındandır. HMK 115. maddesine göre; Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır.Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler.
 Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir.Somut olayda,İstanbul 18. Asliye Ticaret Mahkemesi'nin 2022/715 Esas, 2023/910 Karar sayılı itirazın iptali davasına konu takip ve faturalar ile menfi tespite ilişkin takip ve faturaların aynı olduğu gibi tarafların da aynı olduğu, eldeki davanın itirazın iptaline ilişkin davadan sonra açıldığı, mahallinde keşif yapılması gerekip gerekmediği ile raporun hükme yeter olup olmadığının anılan dosyanın temyiz incelemesi sırasında değerlendirileceği, menfi tespit davası açılmasında davacının hukuki yararının bulunmadığı ( Y. 11 HD 2025/1177- 2025/4934 ) anlaşılmasına göre mahkemece kararda belirtilen sebeplerle yazılı şekilde karar verilmesi isabetlidir. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirilmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
@@ -70,6 +76,8 @@ Yukarıda yapılan açıklamalar takip hukukuna ilişkin olup, ihtiyati haciz ko
 Somut olayda; aleyhine ihtiyati haciz talep edilenin mallarını kaçırdığını veya kaçırma ihtimali bulunduğunu yaklaşık düzeyde ispata yarar somut delil sunmadığı anlaşılmış olup, mahkemece muaccel olmayan alacak bakımından İİK'nun 257/1 fıkrası koşullarının oluşmadığı, müeccel alacak bakımından ise İİK'nun 257/2 fıkrası koşullarının oluştuğunun yaklaşık düzeyde ispat olunamadığı gerekçesiyle itirazın kabulü gerekirken, mahkemece yanılgılı gerekçe ile itirazın reddedilmesi isabetsiz olmuş, itiraz eden vekilinin istinaf başvurusu yerinde bulunmuştur.
 
 ## İstanbul BAM 17. HD 2026/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197453300)
 
 Davacı vekili dava dilekçesi ile; müvekkili ... ...A.Ş'nin iş güvenliği uzmanlığı ve iş yeri hekimliği hizmet sözleşmesi kapsamında davalıdan aldığı hizmet bedelini ödediğini, ancak davalının, müvekkilinin yüklenicisi olan dava dışı ... şirketine düzenlediği faturalar nedeniyle, müvekkili ve ... hakkında İstanbul Anadolu 1. İcra Dairesi'nin ... Esas sayılı dosyasında takip başlattığını, itiraz süresi geçtiğinden takibin kesinleştiğini, davalı ile ... arasındaki sözleşmenin 38. maddesinde; "hesaplanan ücret ... ...A.Ş.'ye fatura edilecektir.
 
@@ -92,11 +100,15 @@ Sonuç olarak ilk derece mahkemesinin davacının yüklenicisi dava dışı ...'
 
 ## İstanbul BAM 44. HD 2026/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197136500)
+
 A.Ş.’den çeklerin teslim alındığına ilişkin 05/10/2022 tarihli tahsilat makbuzları düzenlenmesi, bu makbuzların yevmiye defterine 02/10/2022 tarihinde kaydedilmiş olması karşısında çekler henüz takas için bankada bulunmakta iken davalı defterine işlenmiş görünmesi, faaliyeti terk etmiş şirket adına sonradan fatura düzenlenmesi, e-arşiv faturaların fiili düzenlenme tarihi ile üzerindeki tarih arasındaki uyumsuzluklar ve davalı ...’un kendisinden önceki cirantaya borçlu olduğu halde yüksek bedelli çekleri devralmış olmasının ticari hayatın olağan akışına aykırı olduğu açıktır. Diğer yandan, TTK m. 792’nin uygulamasında ispat yükü kural olarak çeki rıza dışı kaybeden tarafa ait olmakla birlikte, Yargıtay ve Bölge Adliye Mahkemelerinin yerleşik kararlarında, çok sayıda benzer hırsızlık/ kargoda kaybolma olayı, aynı veya benzer ciro zincirleri, aynı kişiler veya şirketler üzerinden tekrarlanan iktisaplar bulunması halinde, yeni hamilin artık iyi niyet karinesinden yararlanamayacağı, bu durumda ağır kusurun varlığının kabulü gerektiği benimsenmiştir.
 
 ( Örneğin İstanbul Bölge Adliye Mahkemesi 12. H.D'nin 08/07/2021 Tarih ve 2020/1236 E.- 2021/1120 K. Sayılı kararı, İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesinin 2021/1268 Esas – 2023/386 Karar sayılı kararı, Dairemizin 2022/1634 Esas – 2022/1626 Karar sayılı kararı ile Yargıtay 11. Hukuk Dairesinin 26/05/2021 tarih, 2020/5570 Esas – 2021/4450 Karar sayılı ilamı) UYAP ortamında yapılan incelemeden; davalı ... ve kendisinden önceki ciranta ...'un resmi belgede sahtecilik, dolandırıcılık, menfi tespit, istirdat konulu çok sayıda dava ve soruşturmaya muhatap oldukları, davalı ...’un, dava konusu çekleri iktisap ederken, basiretli bir tacirden beklenen dikkat ve özeni göstermediği, bilirkişi raporuyla tespit edilen usulsüz ve çelişkili kayıt ve belgeler de göz önüne alındığında davalının TTK m. 792 anlamında iktisapta ağır kusurlu olduğu iyiniyetli meşru hamil olarak kabul edilemeyeceği , ilk derece mahkemesinin bu yöndeki kabulünün dosya kapsamındaki delillere ve hukuka uygun olduğu, davalı vekilinin istinaf talebinin reddi gerektiği sonucuna varılmıştır. ...
 
 ## İstanbul BAM 3. HD 2026/249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191503900)
 
 Maddesine dayalı menfi tespit,birleşen dava ise İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.Dosya içeriğinden;...çalışanları tarafından borçlu ...'in kullanımında bulunan"...Zeytinburnu/İstanbul" adresindeki işyerindeki tesisatta 25.07.2022 tarihinde yapılan kontrollerde "...sayaç giriş nötrünü izoleli bir şekilde nötr klemensinde birleştirildiği, nötr üzerinden tersten doğru gerilim verilerek sayacın eksik kayıt yapar hale getirildiği" tespit edilmekle borçlu adına 25.07.2022 tarih ve ... seri numaralı kaçak elektrik kullanım tespit tutanağı tanzim edildiği,Tespit sırasında borçlunun mahalde hazır bulunduğu ve imzadan imtina ettiği, taspit anının video görüntüsü olarak kayıt altına alındığı,Bilahare söz konusu tutanağa istinaden borçlu adına 08.06.2022 - 25.07.2022 tarihleri esas alınarak 05.08.2022 son ödeme tarihli, 117240 kwh karşılığı 802.955,13 TL tutarında kaçak elektrik kullanım faturası düzenlendiği,Faturanın son ödeme tarihinde ödenmemesi nedeniyle ...tarafından ... aleyhine İstanbul 37.
 İcra Müdürlüğü’nün .... sayılı dosyası üzerinden icra takibine giri- şilerek 802.955,13 TL enerji bedeli / asıl alacak+ 6.691,29 TL gecikme faizi + 1.204,43 TL faizin KDV'si olmak üzere toplam 810.850,85 TL alacağın tahsilinin talep edildiği, borçlunun itirazı nede- niyle takip durduğundan itirazın iptali talebiyle birleşen davanın açıldığı anlaşılmaktadır.EPTHY'nin 42/1c maddesinde sayaca müdahale suretiyle elektrik enerjisi kullanımı "kaçak" kullanım olarak tanımlanmıştır.Eldeki dosyada borçlunun işyerinde yapılan denetimler sonucu " ...sayaç giriş nötrünü izoleli bir şekilde nötr klemensinde birleştirildiği,nötr üzerinden tersten doğru gerilim verilerek sayacın eksik kayıt yapar hale getirildiği" tespit edilmiş ,bu tespite istinaden EPTHY hükümlerine uygun tutanak düzenlenmiştir.
@@ -110,6 +122,8 @@ Tutanağın geçerliliği açısından borçlunun imzasını içermesi şart de�
 
 ## İstanbul BAM 44. HD 2026/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197138400)
+
 Somut olayda, dava konusunun menfi tespit davası olduğu, mahkemece taraflara ticari defter ve belgelerinin ibraz edilmesine ilişkin oluşturulan ara kararın davalıya tebliğ edildiği ve davalı tarafından davacıdan takibe konu olan alacağının olduğunu ispat edemediği gerekçesi ile davanın kabulüne karar verilmiş ise de, davacı adına duruşma gününün usulüne uygun tebliğ edildiği, Mahkemece 14/02/2023 tarihli (1) nolu ara kararı ile bilirkişiye yerinde inceleme yetkisi verildiği, ve (3) nolu ara kararı ile taraflara ticari defter ve belgelerinin ibrazı için kesin mehil verildiği, davacı tarafa ihtaratın yapıldığı, davalı tarafa ara kararının tebliğine karar verildiği, davalı tarafa yapılan tebligatın Tebligat Kanununu ve Tebligatın Uygulanmasına Dair Yönetmeliğe göre usulüne uygun olmadığı, bu nedenle kesin mehilin sonuçlarını doğurmayacağından davalıya savunma hakkı ve ispat etme hakkı tanınarak sonucuna göre hüküm kurulması gerekir iken anılan gerekçe ile davanın kabulüne dair verilen karar yerinde değildir.Tüm bu nedenlerle davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına dosyanın esastan incelenmesi için
 ait olduğu mahkemeye iadesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -118,6 +132,8 @@ ait olduğu mahkemeye iadesine karar verilmesi gerektiği kanaat ve sonucuna var
 İstanbul 10. Asliye Ticaret Mahkemesi'nin 11/04/2023 tarih, 2022/535 E. 2023/239 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2026/220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193755100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, davacı ... vekili tarafından davalı ...Ş aleyhine, davalı banka tarafından ... ile ... aleyhine İzmir 4. İcra Dairesinin 2018/4853 esas sayılı dosyasıyla başlatılan icra takibine ...'ın 18/04/2018 tarihinde itiraz ettiği, davalı banka tarafından İzmir 3.
 
@@ -139,6 +155,8 @@ Karşıyaka 5.Noterliği'nin 21.09.2020 tarih 27932 yevmiye nolu mirasçılık b
 İzmir 6. Asliye Ticaret Mahkemesinin 08.06.2023 tarih 2022/749 Esas 2023/526 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873200)
 
 Davacı vekili, dava dilekçesinde özetle; davacı şirket ile ihbar olunan ... Ltd.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/2900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159220400)
+
 Mahkemece bozmaya uyularak verilen karar, davalılar vekilleri tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 20.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir …
 
 …
@@ -38,6 +40,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2025/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142226100)
+
 Davalı ... vekili; davacı ...'in "ROP" muayenelerinin zamanında yapıldığını, kendisinin herhangi bir kusuru bulunmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -50,6 +54,8 @@ olduğu, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101120800)
 
 Davacılar vekili dava dilekçesinde;
 24.08.2017 tarihinde müvekkillerinden ..., ... ve ...'ın davalı şirkete ait otobüste yolcu olarak bulunduğunu, sürücünün direksiyon hakimiyetini kaybetmesi sonucu tek taraflı trafik kazası meydana geldiğini, kazada 8 kişinin öldüğünü, 35 kişinin de yaralandığını, kaza neticesinde müvekkillerinden ...'ın çene kemiğinin kırıldığını, yüzünde sabit eser kaldığını, ...'in basit tıbbi müdahale ile giderilemeyecek derecede yaralandığını, ...'in ise çok ağır surette yaralandığını, uzun süre yoğun bakımda kaldığını, konuşma yeteneğini yitirdiğini, motor değerlerinin halen çok düşük olduğunu, epilepsi nöbetleri olduğunu, bakıcı olmaksızın yaşamasının mümkün olmadığını, bu süreçte müvekkillerinin yüksek miktarda harcama yaptığını, manevi zarara uğradığını, davacılardan ...'nın da annesinin bakımını üstlenip anne sevgi ve şefkatinden yoksun kalması nedeniyle büyük üzüntü yaşadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere müvekillerinin maddi zararları nedeniyle herbiri için şimdilik 1.000,00'er TL olmak üzere toplam 3.000,00 TL'nin ve manevi tazminat olarak ... için 50.000,00 TL, ... için 100.000,00 TL, ... için 100.000,00 TL ve ... için 600.000,00 TL'nin kaza tarihinden
@@ -70,6 +76,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2024/4061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114359700)
+
 Davacı vekili; müvekkilinin 2016 yılında davalı hastanedeki KBB servisine müracaat ettiğini, bu servisin müvekkilini davalı doktorun bulunduğu beyin ve sinir cerrahisi servisine sevk ettiğini, davalı hekimin müvekkiline boyun fıtığı teşhisi koyduğunu ve ameliyata ikna ettiğini, müvekkilinin ameliyatın riskleri ve olası sonuçları hakkında bilgilendirilmediğini, yapılan ilk ameliyattan sonra şiddetli ağrılarının devam etmesi üzerine üç ameliyat daha geçirdiğini, omurgasına plak ve vidalar takıldığını, yapılan işlemlerin tıp bilimi kurallarına ve etiğe aykırı olduğunu, davalıların kusurlu olduklarını ileri sürerek; şimdilik 1.000,00 TL iş göremezlik tazminatının, 1.000,00 TL tedavi giderinin, 500,00 TL kazanç kaybının, 200,00 TL bakıcı giderinin ve 70.000,00 TL manevi tazminatın ilk ameliyat tarihinden itibaren işleyen yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 22.11.2022 tarihli ıslah dilekçesi ile maddi tazminat talebini toplam 160.468,27 TL'ye yükseltmiştir.
 
 …
@@ -86,6 +94,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112759100)
 
 Davacı vekili asıl dava dilekçesinde; 25.10.2014 tarihinde ticari otobüsün sebep olduğu tek taraflı kazada davacının ağır yaralanarak malul kaldığını, otobüs sürücüsünün %100 kusurlu olduğunu ve yolcu olan müvekkilinin kusursuz olduğunu, kaza tarihi itibariyle ticari otobüsün Ferdi Kaza Koltuk Sigortası ile davalı ... nezdinde sigortalanmış olduğunu, maluliyet oranında oluşan zararın davacıya ödenmesi gerektiğini ileri sürerek, 175.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ Bakıcı giderlerinin zorunlu karayolu taşımacılık mali sorumluluk sigorta p
 
 ## Yargıtay 3. HD 2024/2349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096325200)
+
 Davacılar vekili birleşen davada; İskenderun 1.Asliye Hukuk Mahkemesinde işgücü kaybı tazminatı, yapılan ameliyata ilişkin tedavi gideri ve manevi tazminata ilişkin açmış oldukları davada davalıların kusurlu olduklarının tespit edildiğini, bu nedenle Küçük ... için yaşam boyu bakıcı gideri tazminatının talebinin gerektiğini, davanın kabulü ile 1.699.355,07 TL bakıcı giderinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -120,6 +132,8 @@ Tüm bu açıklamalar ile yukarıda yer verilen Hukuk Genel Kurulu kararı ve Da
 Yukarıda 5. bentte yazılı gerekçelerle Bölge Adliye Mahkemesi kararının hüküm fıkrasının 2 ve 3 numaralı bentlerinin hükümden çıkartılarak, yerine; ''Harçlar Kanunu gereğince alınması gereken 231.892,03 TL istinaf karar harcından davalı ... tarafından peşin yatırılan 57.973,00 TL ve davalı ... Hastanesi A.Ş. tarafından peşin yatırılan 57.918,60 TL'nin mahsubu ile bakiye 173.851,03 TL'nin (davalı ... 173.796,63 TL'sinden sorumlu olmak üzere) davalılardan müştereken ve müteselsilen tahsili ile Hazineye irat kaydına'' ibarelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087032400)
 
 Davacılar vekili asıl davada; müvekkili ...'nın rahatsızlanarak davalı hastaneye müracaat ettiğini, yapılan muayeneler sonucunda davalı doktor tarafından ameliyat edildiğini, ancak sağlık durumunda hiçbir iyileşme olmadığını, aksine daha kötüye gittiğini, davalı doktar tarafından müvekkiline birkaç başka müdahale yapıldığını, yine iyileşme olmadığını, en sonunda katater takıldığını, halen bununla dolaştığını, davalı hastane müvekkilini tedavi edemeyince Kocaeli Araştırma ve Uygulama Hastanesine sevk edildiğini, tedavisinin burada devam ettiğini, ne kadar da süreceğinin belli olmadığını, davalı hastanenin tedavide özensiz davrandığını, müvekkilinin 38 yaşında olduğunu, davalı hastaneye ayakta sadece ağrısı olduğu için gittiği halde tek başına yürüyemez, dolaşamaz, yaşamını tek başına sürdüremez hale geldiğini, iyi bir işi varken çalışamaz duruma geldiğini, ...
 
@@ -136,6 +150,8 @@ Davalı ... vekilinin faiz türüne ilişkin temyiz itirazlarının kabulü ile 
 
 ## Yargıtay 4. HD 2024/924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113864300)
+
 Davacılar vekili dava dilekçesinde; 07.09.2016 tarihinde dava dışı.....ın idaresindeki aracı ile davacının kullandığı motosiklete çarpması sonucunda yaralamalı trafik kazası meydana geldiğini, kazanın meydana gelmesinde davalı ... şirketine sigortalı aracın sürücüsü.....ın kusurlu olduğunu, her ne kadar kaza tespit tutanağında davacıya asli kusur verilmiş ise de kazanın meydana gelmesinde diğer araç sürücüsünün kusurlu olduğunu, kaza neticesinde davacının basit tıbbi müdahale ile giderilemez şekilde yaralandığını, kazaya sebep olan aracın davalı ...
 
 …
@@ -151,6 +167,8 @@ Uyuşmazlık; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali
 Davacılar vekilinin tüm temyiz itirazlarının reddiyle temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018727300)
 
 Davalı vekili; müvekkili hastaneye ve doktorlarına yükletilecek bir kusurun mevcut olmadığını, yapılan tüm müdahalelerin tıp literatürüne uygun olup her hangi bir ihmalin veya sorumsuzluğun mevcut olmadığını, bebeklerin oksijen tedavisi görerek tedavi süreçlerinin geçtiğini, bebeklerin hayati tehlikeyi atlatmaları sonrasında bebeklere hidrosefali, kalça çıkıklığı kontrolü yapıldığını, her iki bebeğin de gözlerinde gözle görünür bir bulguya rastlanmadığını, ancak oksijen tedavileri bittikten sonra ROP kontrolü için göz doktoruna gönderildiklerini, doğar doğmaz ağır hastalıklar geçiren ve oksijen tedavisi görmeye başlayan bebeklerin oksijen maskelerinin çıkarılarak göz muayenelerinin yapılmasının mümkün olmadığını, bebeklere yapılan muayenede gözlerinde alerjik konjonktivitin dışında bir bulguya rastlanmadığını, bahsedilen rahatsızlığın ilk kontrolden sonra oluşmuş olma ihtimalinin yüksek olduğunu, ayrıca iddia edildiği gibi bahsi geçen rahatsızlığın %100 tedavi şansı olduğu beyanının tıp literatürüyle bağdaşmadığını, davacı tarafından imzalanan aydınlatılmış rıza formunda önlenemeyen, istenmeyen durumlar nedeniyle ekip elemanları ve Gelişim hastanesinden hak talep etmeyeceğinin
 beyan edildiğini savunarak, davanın reddine karar verilmesini istemiştir.
@@ -170,6 +188,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108748600)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin yolcu olarak bulunduğu davalıya zorunlu trafik sigortalı aracın 23.08.2016 tarihinde yaptığı kazada yaralandıklarını, davacı ...'ın tedavisinin uzun sürmediği ancak davacı ...'in halen tedavi gördüğünü, fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ... için şimdilik SGK tarafından karşılanmayan tedavi gideri için 250,00 TL, bakıcı gideri için 250,00 TL, geçici iş göremezlik tazminatı 250,00 TL, sürekli iş göremezlik tazminatı 250,00 TL olmak üzere toplam 1.000,00 TL, davacı ... için şimdilik 200,00 TL tedavi masrafı, rapor almak için ödenen 205,00 TL, SGK tarafından karşılanmayan tedavi gideri için 50,00 TL, bakıcı gideri 50,00 TL olmak üzere toplam 505,00 TL'nin sigortaya müracaat tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 
 …
@@ -186,6 +206,8 @@ Hukuk Dairesinin yerleşik içtihatları gereği, Population Masculine Et – Fe
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan nedenlerle davalı ...Ş. vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/13855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115755200)
 
 Davalı ...-. vekili cevap dilekçesinde; davalı ... şirketinin doğan zarardan sorumluluğu olmadığını, davaya konu zararın, aracın park edilmesi için diğer davalı olan İspark A.Ş.'nin çalışanının sevk ve idaresinde iken gerçekleştiğinin sabit olduğunu, diğer davalı İspark A.Ş.'nin mali sorumluluk poliçesi olup olmadığının araştırılması gerektiğini, husumetin yalnızca İspark A.Ş.'ne yönetilmesi gerektiğini, ayrıca özel bakım ve bakıcı giderlerinden, özel eğitim giderlerinden de davalı ... şirketinin sorumluluğu bulunmadığını, davacı yanın başvurusu üzerine maluliyet tazminatının hesaplandığını ve 61.705,75 TL'nin davacılara ödendiğini, bu ödeme üzerine davalı ... şirketinin ibra edildiğini, yapılan ödemelere rağmen halen ve kötü niyetli olarak huzurdaki davayı açan davacı yanın kötü niyetli olduğunu, davalının sigortalısının kazanın oluşumunda kusuru olmadığını, davacı yanın maluliyet oranını tayinin gerekli olduğunu, faiz talebinin de kabulünün mümkün olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 

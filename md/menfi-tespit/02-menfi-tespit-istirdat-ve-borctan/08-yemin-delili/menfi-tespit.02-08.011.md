@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155920800)
+
 Davalı tarafın cevap dilekçesi sunmadığı görülmüştür.
 
 …
@@ -54,6 +56,8 @@ Davacının istinaf başvurularının KABULÜ ile Manisa Asliye Ticaret Mahkemes
 
 ## İzmir BAM 17. HD 2025/1200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163990300)
+
 Davacı vekili, taraflar arasında düzenlenen 06.09.2016 tarihli sözleşme gereğince davalı tarafça davacıya teslim edilecek mallar karşılığında toplam 155.000 TL bedelli 8 adet senedin davacı tarafça davalıya teslim edildiğini, bu senetlerden toplam 77.500 TL'lik ilk 4 tanesi karşılığında malların teslim edildiğini, sözleşme kapsamında davacı tarafça davalıya teslim edilen 25.02.2017 vade tarihli 18.750 TL, 25.03.2017 vade tarihli 18.750 TL, 25.04.2017 vade tarihli 20.000 TL ve 25.05.2017 vade tarihli 20.000 TL olmak üzere toplam 77.500 TL'lik senetler karşılığında malların teslim edilmediği gibi ayrıca daha sonradan davalı ile yapılacak alışverişlere ilişkin olarak davacı tarafça davalıya teslim edilen her biri 10.000 TL'lik 15.01.2017 vadeli, 15.02.2017 vadeli ve 15.03.2017 vadeli olmak üzere toplam 30.000 TL'lik senetler karşılığı da malların davalı tarafça davacıya teslim edilmediğinden bahisle toplam 107.500 TL'lik 7 adet senetten dolayı davacının davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili ise, taraflar arasındaki sözleşme kapsamında toplam 155.000 TL'lik 8 adet senedin davacı tarafça davalıya teslim edildiği hususunun çekişmesiz olduğu, ayrıca daha sonrasında taraflar arasındaki ticari ilişki sırasında davalı tarafça davacı adına düzenlenen 25.11.2016 tarihli 17.037,49 TL ve 25.11.2016 tarihli 12.883,26 TL'lik faturalara istinaden davacı tarafça davalıya her biri 10.000 TL'lik 15.01.2017 vade tarihli, 15.02.2017 vade tarihli, 15.03.2017 vade tarihli toplam 30.000 TL'lik senetlerin verildiği ve fatura muhteviyatı malların davalı tarafça davacıya teslim edildiği, iş bu senetlerden 15.01.2017 ve 15.02.2017 vade tarihli olanlarla ilgili olarak ödenmemesi nedeniyle İzmir 4.
@@ -79,6 +83,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 16. HD 2025/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171710300)
+
 Davacılar vekilinin 22/09/2021 Tarihli dava dilekçesinde özetle; Davalının alacaklısı olduğu Büyükçekmece 1. İcra Müdürlüğü'nün ... Esas sayılı dosyası ile dava dışı borçlu ...
 
 …
@@ -97,6 +103,8 @@ Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESAST
 
 ## Kayseri BAM 6. HD 2025/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143995100)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 …
@@ -112,6 +120,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 10/02/2025 tarih ve 
 
 ## İstanbul BAM 12. HD 2025/1020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152396800)
+
 İLK DERECE MAHKEME KARARI : Dava, davanın İİK 72.maddesi uyarınca takipten sonra açılan menfi tespit davası olduğu, menfi tespit davasına konu bononun "..." şeklinde bedel kaydı içerdiği, davacının söz konusu bonolardaki bu kayıtlardaki malın teslim edildiğini ikrar etmiş sayıldığı, davalının bonolardaki bedel kaydını ta'lil etmediği, davacı tarafın ileri sürdüğü bedelsizlik iddiasını senede karşı senetle ispat kuralı gereği ispat etmesi gerektiği, davacının yemin deliline başvurmadığı, davada senede karşı tanıkla ispat yasağı kuralı gereği tanık dinlenmesinin mümkün olmadığı, davacı tarafın bonodan dolayı borçlu olmadığı iddiasını ispatlayamadığından davanın reddine karar verilmiştir.
 
 …
@@ -119,6 +129,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 10/02/2025 tarih ve 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140812200)
 
 Davalı ... Vekili istinafa cevap dilekçesinde özetle; İstinafa cevap dilekçesinde arz ve izah edilen ve mahkemece re'sen nazara alınacak nedenlerle; davacı tarafın istinaf başvurusunun esastan reddine, Kayseri 2.
 
@@ -132,6 +144,8 @@ Dosyaya ibraz edilen 11.10.2023 tarihli protokol başlıklı adi yazılı belged
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/02/2025 tarih ve 2022/1435 E. - 2025/189 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla asıl ve birleşen davada davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160561500)
 
 31.07.2015 tarihli ... no.lu 5.200,00 TL bedelli çeklerle ödendiğini iddia etmişse de çeklerin icra takibine konu edilen faturaya ilişkin olarak ödendiği konusunda davacı ticari defter ve kayıtlarında bulunmadığı, çeklerin ciro silsilesinin incelemesinde ... tarafından davalıya çeklerin ciro edildiği, çekleri ciro edenin davacı şirket olmadığı anlaşılmakla icra takibinin ferilerinin belirtilen çeklerle ödendiği hususu sabit olmamakla birlikte davacı tarafça yemin deliline dayanıldığından davacı vekiline davacı vekiline .... A.Ş Büyükçekmece Şubesi 26/06/2015 tarihli ... no lu 10.000,00 TL bedelli, ... A.Ş .... Şubesi 28/01/2016 tarihli ....no lu 12.133,60 TL bedelli, .... A.Ş ... Şubesi 28/04/2016 tarihli ... no lu 15.000,00 TL bedelli, ... A.Ş /... şubesi 28/08/2016 tarihli .... no lu 21.140,00 TL bedelli, ...bank Merter şubesi 30/09/2015 tarihli ... no lu 15.000,00 TL bedelli, ...bank Merter şubesi 30/10/2015 tarihli ....000,00 TL bedelli, ...
 Bankası 31/07/2015 tarihli ... no lu 5.200,00 TL bedelli çekler yönünden ödeme defi noktasında yemin hakkı hatırlatıldığı, yemin deliline dayanılmadığı anlaşılmakla davacı tarafça icra takibine konu edilen asıl alacağın ödendiği Mahkememizce kabul edilerek davanın kısmen kabulü ile davacının .... Sayılı icra takibine konu fatura alacağından kaynaklı 71.366,40 TL asıl alacaktan dolayı İİK 72. Maddesi uyarınca davalıya borçlu olmadığının tespitine, takibin işlemiş faiz alacağı ve asıl alacağın ferileri yönünden devam ettiğinden icra takibinin iptali isteminin reddine, koşulları oluşmadığından davacının kötüniyet tazminatı talebinin reddine dair aşağıdaki şekilde karar verilmiştir."gerekçesi ile, ''1-Davanın KISMEN KABULÜ ile davacının .... Sayılı icra takibine konu fatura alacağından kaynaklı 71.366,40 TL asıl alacaktan dolayı İİK 72. Maddesi uyarınca davalıya BORÇLU OLMADIĞININ TESPİTİNE, takibin işlemiş faiz alacağı ve asıl alacağın ferileri yönünden devam ettiğinden icra takibinin iptali isteminin reddine, 2-Koşulları oluşmadığından davacının kötüniyet tazminatı talebinin reddine,' karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -154,6 +168,8 @@ edemediği, HMK'nın 226/1-c maddesi uyarınca yemin edecek kimsenin namus ve on
 Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151171500)
 
 MAHKEME KARARI: İstanbul 11.Asliye Ticaret Mahkemesi'nin 21/09/2023 tarihli 2023/95 E. - 2023/655K. sayılı kararıyla; "...somut olayda; davacı taraf her ne kadar takip ve dava konusu çekin baskı ve zorla alındığını ileri sürerek menfi tespit isteminde bulunmuş ise de; çekin düzenlenme tarihi ile takip tarihi dikkate alındığında dava tarihine kadar geçen 4 yıllık sürede herhangi bir suç duyurusunda bulunulmamış olması karşısında davacının bu yöndeki iddialarının samimi ve inandırıcı olmadığı anlaşılmaktadır. Bu durumda bir ödeme aracı olan, yasal unsurları tam olan takip ve dava konusu çekten dolayı davacı tarafın borçlu olmadığından söz edilemeyeceği anlaşıldığından davacı tarafça HMK. 200 ve izleyen maddeleri hükümleri uyarınca yasal delillerle kanıtlanamayan ve iddia edilen vakıalar hakkında da HMK'nın 226/1-c md. gereğince yemin deliliyle kanıtlanamayacak olan davanın reddine; takip durdurulmadığından ve bu nedenle koşulları oluşmadığından davalı tarafın tazminat isteminin de reddine" karar verilmiştir.
 
@@ -190,6 +206,8 @@ olmakla davalının cevap dilekçesinde yemin deliline dayanmış olduğu gözet
 Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2025/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170613700)
 
 Davacı vekili, müvekkilinin, kreş, okul ve okul öncesi eğitim için gerekli olan tüm araç ve gereçleri satan imalatını yapan bir firma olduğunu, davalı taraf ile, yine davalı firmanın işletmesine yapılacak olan mobilya vb. işlerin yapılması için aralarında sözlü anlaşma yaptıklarını, davalı yanın müvekkili şirketten fiyat teklifi istediğini ve müvekkilinin de fiyat listesini sunduğunu ve anlaşmanın sağlandığını, davalı yana mal verildiğini ancak bu malların bedellerinin bir kısmının müvekkiline ödenmediğini, yapılan işin bedeli olan 20.11.2017 tarih 015604 sıra no.lu faturanın kesilerek davalı şirkete kargo ile gönderildiğini, 05.12.2017 tarihinde tebliğ edildiğini, verilen mal ve imalatların toplam bedelinin 248.441,34 TL olduğunu, davalı yanın bu miktarların bir kısmını 15.07.2017 tarihli 4.000,00 TL'lik, 15.08.2017 tarihli 1.500,00 TL'lik senet, 28.07.2017 tarihli 9.097,20 TL, 30.09.2017 tarihli 17.995,00 TL'lik çek, 29.07.2017tarihli 20.000,00 TL'lik çek, 26.07.2017 tarihli ...
 

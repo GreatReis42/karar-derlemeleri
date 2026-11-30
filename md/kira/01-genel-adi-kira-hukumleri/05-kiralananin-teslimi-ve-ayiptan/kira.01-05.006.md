@@ -194,7 +194,7 @@ Gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinde
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233114800)
 
-Diğer taraftan gecikme tazminatı, kural olarak sözleşmede kararlaştırılan teslim tarihinden, (teslim edilmesi gereken tarihten) eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde fiilen teslim edildiği tarihe kadar ya da iş sahibinin bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye oturulabilir şekilde kiraya verdiği ya da (teslim edilmesi gereken tarihten sonra) sattığı tarihe kadar istenebilir. Somut olayda, birleşen davada davacılardan Hayrunnisa Üstündağ'ın, kendisine düşen zemin kat 17 nolu bağımsız bölümü 24.01.2013 tarihinde sattığı anlaşılmış olup, mahkemece bu tarihten sonra anılan bağımsız bölüm için gecikme tazminatı istenemeyeceğinin gözetilmemesi hatalı olmuştur.
+Diğer taraftan gecikme tazminatı, kural olarak sözleşmede kararlaştırılan teslim tarihinden, (teslim edilmesi gereken tarihten) eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde fiilen teslim edildiği tarihe kadar ya da iş sahibinin bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye oturulabilir şekilde kiraya verdiği ya da (teslim edilmesi gereken tarihten sonra) sattığı tarihe kadar istenebilir. Somut olayda, birleşen davada davacılardan ...'ın, kendisine düşen zemin kat 17 nolu bağımsız bölümü 24.01.2013 tarihinde sattığı anlaşılmış olup, mahkemece bu tarihten sonra anılan bağımsız bölüm için gecikme tazminatı istenemeyeceğinin gözetilmemesi hatalı olmuştur.
 
 ## Yargıtay 6. HD 2016/3515 K.
 

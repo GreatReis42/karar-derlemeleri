@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2020/5604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625992700)
+
 Davacılar, müşterek çocukları...nin davalı ... kuruluşunda diğer davalı olan doktor tarafından tedavi edildiğini, uygulanan tedaviden kısa bir süre sonra çocuğun sağ bacağında hareket zorluğu ile takip eden uyuşukluk oluştuğunu, ... Cerrahpaşa Tıp Fakültesinde yapılan tetkik ve incelemeler sonrasında sorunun tedavi yönteminden ve uygulanan enjeksiyonlardan kaynaklı sinir hasarına dayalı olduğunu öğrendiklerini ileri sürerek; ... için 1.000 TL maddi, 100.000 TL manevi; davacı ... için 70.000 TL manevi; davacı ... için 70.000 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmişlerdir.
 
 Davalı ... ,diğer davalı ...’ın yataklı tedavi kurumu olmadığını,bu kurumda hastayı muayene ettiğini, akciğer enfeksiyonu, raşitizm ve fimozis teşhisi koyarak reçetesini yazdığını, davacıların çocuklarına acilde iğne yaptırdıklarını,kendisinin iğne yapmadığını belirterek davanın reddini dilemiştir.
@@ -38,6 +40,8 @@ O halde mahkemece yapılacak iş, üniversitelerin ana bilim dallarından seçil
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560659000)
 
 Davacılar, murisleri ...’nın şiddetli baş ağrısı nedeniyle 28.03.2011 tarihinde davalının işletmekte olduğu hastaneye kaldırıldığını, burada çekilen beyin tomografisi sonucuna göre murisin beyninde sol tarafta kanama olduğu ve acilen ameliyata alınması gerektiği belirtilerek Göztepe Eğitim ve Araştırma Hastanesine sevkedildiğini, sevkedilen hastanede mevcut tomografi sonucuna itibar edilerek murisin ameliyata alındığını, ancak ameliyat esnasında kanamanın sol tarafta olmadığının tespit edilmesi üzerine kafatasının kapatıldığını ve yeniden çekilen tomografi ile kanamanın sağ tarafta olduğunun anlaşıldığını, ikinci kez ameliyata alınan hastanın iyileşemeyerek vefat ettiğini, hastane çalışanlarının gereken özen ve dikkati göstermediğini, hastanın ikinci ameliyata alınarak direnci kırıldığından ve mevcut kanamanın durdurulması geciktiğinden hayatını kaybettiğini ileri sürerek destekten yoksun kalma tazminatına karşılık şimdilik 10.000,00 TL, manevi tazminat olarak 10.000,00 TL olmak üzere 20.000,00 TL tazminatın vefat tarihinden işleyecek yasal faizi ile davalıdan tahsilini istemişlerdir.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA �
 
 ## Yargıtay 13. HD 2019/12291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645984400)
+
 Davacı boyun fıtığı rahatsızlığı olduğunu, davalılardan Dr. ... ... televizyon programında izlediğini, ve adı geçen doktora ulaşarak MR'larını gönderdiğini, davalı doktorun kendisine boyun bölgesinde 3 adet boyun fıtığı olduğunu ve ameliyat olması gerektiğini söylediğini, ücret olarak da 10.000,00 TL istediğini, sonrasında davacının 06/09/2007 tarihinde davalı Özel ...
 
 …
@@ -67,6 +73,8 @@ Bu genel açıklamalardan sonra somut olaya bakılacak olursa; dairemizin bozma 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645917400)
 
 Davacı, burnundaki rahatsızlık nedeniyle davalılardan ...
 
@@ -89,6 +97,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün davac�
 
 ## Yargıtay 13. HD 2019/11197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645890000)
+
 Davacı, dava dışı bir hastanede kronik sinüzüt ile uyumlu bulgular ve nazal septumda sola deviasyon teşhisi konduğunu, bir an önce ameliyat olması gerektiğinin bildirildiğini, ameliyat olmadan deviasyon probleminin halledilemeyeceğinin söylendiğini, bunun üzerine davalı hastaneye başvurup diğer davalı Dr. ... tarafından yapılan muayenede aynı teşhisin konduğunu ve ameliyat olması gerektiğinin söylendiğini, bu ameliyat sırasında burnun üst kısmında bulunan kemiği de düzeltip düzeltemeyeceklerini sorduğunda doktorun yeterince bilgi vermediğini, törpüleme istediğini ancak çok derin törpü nedeniyle içe çökük ve kötü bir görüntü oluştuğunu, asıl problemin de ortadan kaldırılmadığını, tekrar ameliyat olmak zorunda kalacağını, eksik ve yanlış bilgilendirme ve ameliyat sonrası kontrollerin yapılmaması sebebiyle istediği dışında burnunun şeklinin bozulduğunu, hekimin aydınlatma yükümlülüğünün yerine getirilmediğini, olası sonuçlar hakkında yeterince aydınlatılmadığını, hastanenin doğan zararları engellemek için gerekli özeni göstermediğini, bu sebeple fazlaya ilişkin hakları saklı kalmak üzere, 1.500,00 TL maddi ve 50.000,00 TL.manevi tazminatın davalılardan müştereken ve müteselsilen
 tahsilini talep etmiştir.
 
@@ -106,6 +116,8 @@ O halde, mahkemece; üniversiteden, davacının itirazları karşılayan, konusu
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/8751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554567900)
 
 Davacı vekili, 03/05/2010 tarihinde davalıların sürücüsü, işleteni ve trafik sigortacısı olduğu aracın davacıya çarpması neticesinde davacının hayati tehlike geçirecek şekilde ağır yaralandığını, davacının defalarca ameliyat olduğunu uzun süre boyunca değnek ile ayakta durabildiğini ve çalışamadığını, meslekte kazanma gücünü yüksek oranda yitirdiğini, halen tedavi gördüğünü ve süregelen zararı mevcut olduğunu, trafik kazası tespit tutanağı ve bilirkişi raporunda davalı sürücünün asli kusurlu olduğunun belirtildiğini, tedavi giderlerine ilişkin 1.000,00 TL, kazanç kaybına ilişkin 1.000,00 TL, çalışma gücünün azalmasından ve meslekte kazanma gücünü kaybettiğinden ötürü 3,000,00 TL talep ettiklerini beyanla 5.000,00 TL maddi ve 10.000,00 TL manevi tazminatın kaza tarihinden itibaren faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -125,6 +137,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... İleti
 
 ## Yargıtay 13. HD 2019/8403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535501700)
+
 Davacı, 29.12.2011 tarihinde “Laparaskopik Lap Kese Ameliyatı” yapıldığı ve ameliyata davalılar ... ve ...'in birlikte girdiğini, ameliyat esnasında safra kesesi alınırken safra kesesinin bağlı olduğu ana kanalın yanlışlıkla kesildiğini ve bu nedenle ameliyat sonrasında fenalaştığını, bu nedenle ikinci kez ameliyata alındığını ve ameliyatın başarılı olduğu söylenerek taburcu edildiğini ancak rahatsızlığının devam etmesi nedeniyle başka bir hastaneye başvurduğunu, görevli hekim tarafından ilaç verildiğini ve ameliyattan sonra hastanın bu ilacı kullanması gerektiğinin söylendiğini, taburcu edilmesinden yaklaşık 2 ay sonra vücudunda şiddetli kaşıntılar başladığını, Mart 2012 tarihinde yapılan tetkiklerde karaciğer enzimlerinin artmaya başladığı ve davalılar tarafından yapılan kanalın artık işlemediğini, yeniden ameliyat olması zorunluluğun doğduğunu, Haziran 2012 tarihinde kanalın tıkanması üzerine acilen hastaneye kaldırıldığını ve ameliyat edildiğini, üçüncü ameliyatı olduğunu ve tıkanan safra kanalının yerine yenisinin yapıldığını, her zaman kanalın yeniden tıkanma olasılığı bulunduğunu ileri sürerek maddi ve manevi tazminatın, olay tarihinden itibaren işleyecek avans faizi
 birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -142,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASI
 
 ## Yargıtay 13. HD 2019/6218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514827800)
+
 Davacı, davalı ... hastanede, diğer davalı doktor tarafından kendisine, tiroit rahatsızlığı sebebiyle, guatr ameliyatı yapıldığını, daha sonradan yaptığı araştırmalara göre ameliyatının gereksiz olduğunu öğrendiğini ve ameliyat sonrası iyileşme sürecinin davalı doktorun hatalı işlemi nedeniyle normalden çok uzun sürdüğünü, bankada yönetici olarak çalışmakta iken ameliyat sonrası uzun dönem çalışamaz hale gelmesi nedeniyle işten çıkarıldığını ileri sürerek, 50.000,00 TL maddi 50.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -157,6 +173,8 @@ O halde, mahkemece; üniversiteden, az yukarıda anılan hususlar ile davacını
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/12079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495046500)
 
 Davacılar, murisleri müteveffa... geçirmiş olduğu iş kazası sonucu vücudunda yanıklar oluştuğunu ve ilk önce Gebze Devlet Hastanesine kaldırıldığını, bu merkezde yanık servisi olmadığı için aynı gün ... Eğitim ve Araştırma Hastanesine oradan da ... Tıp Fakültesi Hastanesine sevkinin yapıldığını, ...
 
@@ -177,6 +195,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ... Rektörlüğünü
 
 ## Yargıtay 13. HD 2018/11768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695442500)
+
 Davacılar, kızları küçük ...'nın down sendromlu olarak dünyaya geldiğini, davalının ise gebelik takibini yapan ve doğumu yaptıran doktor olduğunu, gebelik süresince yaşları dikkate alınarak mutlaka yapılması gereken tetkiklerin davalı tarafından yapılmadığını, bebeğin down sendromlu olabileceğinin ultrason ölçümleriyle neredeyse kesin biçimde belli iken kendilerine bunun söylenmediğini ve küçük ...'nın down sendromlu olarak dünyaya gelmesine neden olunduğunu, davalının teşhiste ağır ihmali olduğunu ileri sürerek yargılama sırasında belirlenecek maddi ve 70.000,00 TL manevi tazminatın dava tarihinden işleyecek en yüksek ticari faizi ile davalıdan tahsilini istemişlerdir.
 
 Davalı, ultrason tetkiki ile down sendromunun kesin olarak anlaşılamayacağını, ense kalınlığının fazla olması nedeni ile birinci testimer kombine tarama testi yapılmasına karar verdiğini, test sonucu down sendromu riskinin düşük çıktığını, bununla yetinmeyerek ikinci testimer dörtlü tarama testi yapılmasına karar verdiğini ve bu test sonucu da riskin düşük çıktığını, amniyosentez sonrası düşük riskinin yapılmış olan testlerde bebeğin down sendromlu olma riskinden daha fazla olduğunu, gereken tüm tetkiklerin yapılıp davacı anne ve babanın yapılanlarla ilgili olarak bilgilendirildiğini, mesleğini icrada özen borcunu yerine getirdiğini savunarak davanın reddini dilemiştir.
@@ -185,7 +205,7 @@ Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından tem
 
 …
 
-Bu açıklamalar ışığında somut olaya bakıldığında, hükme esas alınan Adli Tıp Kurumu 2. İhtisas Kurulu'nun 06.07.2015 tarihli raporunda, “Raşıt kızı 1974 doğumlu ...'nın 04.02.2012 tarihinde, canlı bir kız bebek doğurduğu ve 23.02.2012 tarihinde küçüğe Down Sendrom teşhisi konulduğunun anlaşıldığı, ailenin Down tarama testleri konusunda bilgilendirilmesinin güncel tababet uygulamalarının içinde olduğu, tarama testlerinin ...
+Bu açıklamalar ışığında somut olaya bakıldığında, hükme esas alınan Adli Tıp Kurumu 2. İhtisas Kurulu'nun 06.07.2015 tarihli raporunda, “... kızı ... doğumlu ...'nın 04.02.2012 tarihinde, canlı bir kız bebek doğurduğu ve 23.02.2012 tarihinde küçüğe Down Sendrom teşhisi konulduğunun anlaşıldığı, ailenin Down tarama testleri konusunda bilgilendirilmesinin güncel tababet uygulamalarının içinde olduğu, tarama testlerinin ...
 Bakanlığı tarafından uygulanması zorunlu bir tetkik olarak bildirilmediği, bu testin yapılması durumunda doğacak bebekte Down Sendromu vardır veya yoktur şeklinde kesin bir sonuca gitmenin mümkün olmadığı, tarama testlerinde annenin yaşı, hormonal değerleri ve testin özelliğine göre USG sonuçlarını göz önüne alarak bir risk oranı belirlendiği, oranın istatistikler ışığında risk sınırının üstünde bir değer göstermesi durumunda amniosentez gibi ileri tetkikler önerilebileceği, tanı koydurucu olan bu ileri gelişimsel tetkiklerde %1 oranında düşük riski olduğu, tarama testlerinin sonuçlarının risk sınırı üzerine çıkmasının bebekte mutlaka Down Sendromu olduğu anlamına gelmeyeceği gibi risk sınırının altında olduğu durumlarda bebekte Down sendromu görülebileceği, test sonucunun yukarıda söz edilen parametrelere göre kaç gebenin birinde karşılaşılabileceğini gösterdiği, ...’nın 11.08.2011 ve 07.09.2011 tarihlerinde tarama testlerinin risk sınırının altında (1/500) olduğundan (risk sınır 1/250) kişiye Dr. Türkan (Mutafoğlu) Erden tarafından aminosentez önerilmemesinin bir eksiklik olmadığı, Dr.
 Türkan (Mutafoğlu) Erden'in eylemlerinin tıp kurallarına uygun olduğu” yönünde görüş bildirilmiştir. Davacılarca söz konusu rapora amniyosentez gibi tanı testleri hakkında hiç bir bilgi verilmediği, tüm test ve tetkiklerin eksiksiz yapılmasını istediklerini bildirmeleri karşısında tanı testleri konusunda bilgilendirilmeleri için ... Bakanlığınca uygulanması zorunlu bir tetkik olmasının gerekmediği, riski değerlendirme ve karar verme hakkının anne babaya ait olduğu, deneyimli bir hekim olarak çok boyutlu USG gibi gelişmiş cihazlarla düzenli olarak yapılan tetkiklerle elde edilen geç gelişen nazal kemik, artmış fetal ense kalınlığı, down sendromuna has kulak kepçesi gibi klinik bulguların değerlendirilmemesi ve hastadan saklanmasının tıp kurallarına aykırı olduğu gibi gerekçeler ile itiraz edilmiş ve Adli Tıp Kurumu üst kuruluna gönderilmesini istemiş olmasına karşın, Mahkemece davacıların itirazları karşılanmaksızın davanın reddine karar verilmiştir. Mahkemece, davacıların Adli Tıp Kurumu 2.
 İhtisas Kurulu'nun 06.07.2015 tarihli raporuna itirazlarının karşılanması amacı ile ve davacıların talebi doğrultusunda Adli Tıp Kurumu Genel Kurulundan rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998734800)
+
 Davacı vekili dava dilekçesinde özetle; davacının saç ekimi için 1 no.lu ... Hastanesi güvencesi ile 2 nolu davalının işlettiği ... saç ekimi- saç analizi ile görüşerek saç ekimi yaptırmaya karar verdiğini, davacıya saç ekiminin ... Hastanesi garantisinde/ bünyesinde yapılacağının taahhüt edildiğini, davacının görüşmeler de ekimin ...Hastanesinde yapılmasını istediğini, tüm bu görüşmelerden sonra saç ekimi gerçekten 1 no.lu davacı ...'in ...
 
 …
@@ -39,6 +41,8 @@ Estetik Plastik ve Rekonstrüktif cerrahisi konusunda uzman 3 kişilik bilirkiş
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105025300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -60,6 +64,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan mahkeme ka
 
 ## Yargıtay 3. HD 2024/239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021494600)
+
 Davacı vekili; müvekkilinin 03.02.2014 tarihinde kolonoskopi yaptırdığını ve polibin alındığını, taburcu edilmesinin akabinde yaşadığı rahatsızlıklar sebebi ile ertesi gün tekrar hastaneye gittiğini, yapılan muayene sonucunda bağırsağının kesilmesi (delinmesi) sebebiyle bağırsak içerisinde bulunan maddelerin iç organlarına yayıldığının tespit edildiğini ve hemen ameliyata alındığını, ameliyatına sebebiyet veren durumun davalı doktorun hatasından kaynaklandığını belirterek; harca esas değer 5.000,00 TL gösterilip bu değer üzerinden harç ödenmek suretiyle, davacı tarafından harcanan 1.789,00 TL hastane masrafı, iş görmezlikten kaynaklı 290.358,00 TL maddi tazminat, vücut bütünlüğü yaşam boyu zarar gördüğünden 100.000,00 TL manevi tazminat olmak üzere toplam 392.147,00 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 06.06.2016 tarihli cevaba cevap dilekçesinde, fazlaya ilişkin haklarını saklı tutarak; 1.789,00 TL hastane masrafının, 100.000,00 TL manevi tazminatın ve 5.000,00 TL maddi tazminatın dava tarihinde işleyecek faizi ile tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -73,6 +79,8 @@ düzeltilmesine, davacının sair istinaf taleplerinin reddine karar verilmişti
 Davacı vekilinin vekalet ücreti yönünden temyiz itirazlarının kabulü ile, temyiz olunan İlk Derece Mahkemesi kararının hüküm fıkrasının üçüncü bendinde yer alan Davalılar vekili yararına maddi tazminat yönünden takdir olunan 43.650,12 TL vekalet ücretinin davacıdan alınarak davalı tarafa ödenmesine ibaresinin çıkartılarak yerine 3- Kendisini vekil ile temsil ettiren davalılar lehine maddi tazminat yönünden karar tarihinde yürürlükte bulunan AAÜT gereğince hesaplanan 4.600,00 TL vekalet ücretinin davacıdan tahsil edilerek davalılara ödenmesine ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021492300)
 
 1\.
 
@@ -90,11 +98,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2024/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104858100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda, davanın reddine karar verilmiştir.
 
 …
 
-Davacı vekili dava dilekçesinde; 24.06.2009 tarihinde meydana gelen trafik kazasında davalı ... tarafından Zorunlu Mali Sorumluluk Sigorta poliçesi düzenlenen aracın yaya konumundaki ...a çarpması neticesinde davacının eşi olan ...ın vefat ettiğini, bu kazanın meydana gelmesinde araç sürücüsü Rıfat Özdemir'in kusurlu olduğunun kaza yeri terk bildirim tutanağı, ilgili ceza dosyası ve tanık beyanları ile sabit olduğunu, müteveffanın bu kazanın meydana gelmesinde hiçbir kusurunun olmadığını, davacıların müteveffanın desteğinden mahrum kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL destekten yoksun kalma tazminatının 24.06.2009 kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesini talep etmiş; 13.03.2015 tarihli ıslah dilekçesiyle talebini 52.709,80 TL'ye artırmıştır.
+Davacı vekili dava dilekçesinde; 24.06.2009 tarihinde meydana gelen trafik kazasında davalı ... tarafından Zorunlu Mali Sorumluluk Sigorta poliçesi düzenlenen aracın yaya konumundaki ...a çarpması neticesinde davacının eşi olan ...ın vefat ettiğini, bu kazanın meydana gelmesinde araç sürücüsü ...'in kusurlu olduğunun kaza yeri terk bildirim tutanağı, ilgili ceza dosyası ve tanık beyanları ile sabit olduğunu, müteveffanın bu kazanın meydana gelmesinde hiçbir kusurunun olmadığını, davacıların müteveffanın desteğinden mahrum kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL destekten yoksun kalma tazminatının 24.06.2009 kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesini talep etmiş; 13.03.2015 tarihli ıslah dilekçesiyle talebini 52.709,80 TL'ye artırmıştır.
 
 …
 
@@ -111,6 +121,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 3. HD 2024/230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033196800)
+
 Davalı vekili; davacı ...'nin şirket hastanesinde prematüre bir bebek dünyaya getirdiğini ve doğumdan sonra sağlıklı bir şekilde taburcu edildiğini, prematüre bebeğin gelişme geriliği nedeniyle daha sonra yoğun bakıma alındığını ve uzun süre tedavi gördüğünü, 1360 gram ağırlığında doğan bebekte beyin içi kanama ve devamında hidrosefali olayının geliştiğini, bu üzücü gelişmelerde hastane ile hekimlerin kusur, ihmal ve hatalarının bulunmadığını savunarak davaların reddini dilemiştir.
 
 …
@@ -126,6 +138,8 @@ Dairece verilen 06.04.2021 tarihli ve 2020/12051 E., 2021/3701 K. sayılı karar
 Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005714300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -148,6 +162,8 @@ Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371 inci madd
 
 ## Yargıtay 3. HD 2024/195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007833300)
+
 Davacı vekili; müvekkilinin bacağında bulunan bir rahatsızlık nedeni ile davalı doktorun çalışmakta olduğu hastaneye müracaat ettiğini, davalı hekimin, ameliyat olması gerektiğine karar verdiğini, 17.06.2015 tarihinde ameliyat edildiğini, ameliyat esnasında, pek çok tıbbi makale ve bilimsel çalışma raporlarına göre yapılması gereken kan inceltici iğnenin (trombosit iğnesi) müvekkiline yapılmadığını, bunun neticesinde müvekkilin bacağındaki yaraların daha da büyüdüğünü, ameliyatın sonuçsuz kalmakla birlikte ameliyat öncesinden daha ağır bir duruma geldiğini, yaraların halen açık olduğunu ve kapanmadığını, gerek Türkiye'de gerekse de yurt dışında tedavi olduğunu ama tüm tedavilerin sonuç vermediğini, bunun sebebinin ise yapılmayan trombosit iğnesi olduğunu, davalının ihmali olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 44.539,82 TL maddi, 10.000,00TL manevi tazminatın davalıdan taahsiline karar verilmesini talep etmiştir.
 
 …
@@ -164,11 +180,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2023/13973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116917000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
 
-Davacı vekili dava dilekçesinde; davacının 27.02.2002 tarihinde Akdeniz Üniversitesi Tıp Fakültesi göz polikliniğinde sol göz katarakt ameliyatı olduğunu, sağ gözünde de katarakt belirlenmesi üzerine aynı hastanenin göz servisinde teşhis ve tedavinin yapılması amacıyla 03.01.2005 tarihinde bu bölümde görevli Pr. Dr. Güler Aksu muayeneden sonra sağ gözündeki kataraktın daha önce sol gözün katarakt amaliyatını yapan Ana Bilim Dalı Başkanı Prof.
+Davacı vekili dava dilekçesinde; davacının 27.02.2002 tarihinde Akdeniz Üniversitesi Tıp Fakültesi göz polikliniğinde sol göz katarakt ameliyatı olduğunu, sağ gözünde de katarakt belirlenmesi üzerine aynı hastanenin göz servisinde teşhis ve tedavinin yapılması amacıyla 03.01.2005 tarihinde bu bölümde görevli Pr. Dr. ... muayeneden sonra sağ gözündeki kataraktın daha önce sol gözün katarakt amaliyatını yapan Ana Bilim Dalı Başkanı Prof.
 
 …
 
@@ -183,6 +201,8 @@ Dairenin 11.02.2021 tarihli ve 2020/2665 Esas, 2021/623 Karar sayılı ilamıyla
 ... miras şirketi temsilcisi ...'ın yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/13755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117260000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonunda; davanın usulden reddine karar verilmiştir.
 
@@ -201,6 +221,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan
 
 ## Yargıtay 4. HD 2023/9453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049408400)
+
 Davalı vekili cevap dilekçesinde; davacıların iddiaları bir an için kabul edilse dahi davacıların hayat sigortası poliçesinde lehtar dain-i mürtehin kaydıyla ING Bank A.Ş. Kayseri Şubesi'nin gösterildiğini, mürtehin kaydının rehinli alacak anlamına geldiğini, hak sahibine mal üzerinde doğacak tüm hak ve menfaatlerde öncelikle hak sahibi olmayı sağladığını hayat sigortası poliçesinde de dain-i mürtehin kaydı ile ING Bank A.Ş.
 
 …
@@ -214,6 +236,8 @@ bankanın şartsız muvafakatı gerekeceği nazara alınarak davacıların aktif
 Taraf vekillerinin tüm temyiz itirazlarının reddi ile temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/8159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965205800)
 
 Davacı vekili, davalı ... yönetimindeki kamyonet ile davalı ... yönetimindeki aracın 21.11.2015 tarihinde çarpışması şeklinde meydana gelen trafik kazası sonucu davacı ...’in eşi, diğer davacılar...ve ...’un babaları ...’ün 05.02.2016 tarihinde vefat ettiğini, davacıların müteveffanın desteğinden yoksun kaldıklarını, davalı....., sigorta şirketinin davalı ... yönetimindeki aracın, davalı ... şirketinin davalı ... yönetimindeki aracın ... şirketi olduğunu, ......, yönetimindeki aracın davalı ......, Diyaliz Merkezleri Ltd.
 
@@ -231,7 +255,9 @@ Somut olayda; davacıların desteği olan ... hakkında İstanbul ATK 1. Adli T�
 
 ## Yargıtay 11. HD 2023/4180 K.
 
-Davacılar vekili; müvekkili Nimet Güler'in hamileliği sürecine ilişkin olarak davalı ...Ş.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003605900)
+
+Davacılar vekili; müvekkili ...'in hamileliği sürecine ilişkin olarak davalı ...Ş.
 
 …
 
@@ -243,6 +269,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davalının, uygul
 olarak hesaplandığı, davalının tacir olması nedeniyle avans faizine hükmedileceği, davalının dava dışı sigortalının kusuru ile oluşan maddi ve manevi zararların sorumluluğunu sigorta poliçesindeki şartlar dâhilinde teminatla sınırlı olarak yüklendiği gerekçesiyle davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 6. HD 2023/4081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989747900)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacının 20/04/2016 tarihinde popo bölgesine hacim kazandırmak, popo dolgunlaştırmak amacıyla müvekkili hekimin kliniğine başvurduğunu, davacı ile karşılıklı yapılan görüşmeler neticesinde her iki popoya toplam 500 gr Aquafilling uygulanması yapılmasına karar verildiğini, uygulama ile davacının iddialarının aksine bir gamzenin yok edilmesi değil poponun büyütülmesi ile dolgun hale getirilmesinin amaçlandığını, davacının iddia ettiği şekilde bir gamzesinin bulunmadığını, davacıya yapılan uygulamanın genel anestezi altında değil lokal anestezi ile yapılan ameliyatsız bir dolgu işlemi olduğunu, davacıya yapılacak işlem ile ilgili gerekli tüm tedbirlerin alındığını, uygulama sonrası yapılan kontrolde hiçbir problem görülmediğini, uygulama sonrası gerçekleştirilen ikinci kontrolde muayenesinde, davacının poposunun şeklini beğenmediğini, yeterli dolgunlukta olmadığını, tam olarak istediği alanların dolmadığını belirttiğini ve bunun için Dora Hospital' de muayene olup tekrar aynı dolgu olan Aquafilling dolgusunu yaptıracağını belirttiğini, müvekkili tarafından davacıya dolgu işlemi sonrası üç ay süreyle beklenmesi gerektiğinin, yeni bir
 dolgunun yapılması için dokuların yumuşamasının gerektiğinin, aşırı miktarlarda yapılacak dolgunun uygun görülmeyeceğinin izah edildiğini, davacının kendi isteği ile müvekkili hekim ile arasındaki tedavi ilişkisine son verdiğini ve müvekkilinin müdahale imkanının ortadan kaldırıldığını, ancak davacının tedavi ilişkisine son vermeden önceki dönemde yeterli hacim kaygısı haricinde hiçbir şikayeti bulunmadığını beyanla davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.

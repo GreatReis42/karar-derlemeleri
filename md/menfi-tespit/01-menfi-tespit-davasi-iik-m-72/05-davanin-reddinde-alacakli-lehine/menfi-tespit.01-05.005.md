@@ -197,6 +197,8 @@ B-İzmir 7. Asliye Ticaret Mahkemesinin 10/11/2022 tarih, 2022/420 Esas ve 2022/
 
 ## Adana BAM 9. HD 2026/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207538000)
+
 DAVACILAR İDDİA VE SAVUNMALARININ ÖZETİ :
 
 …
@@ -220,6 +222,8 @@ Davacı vekili tarafından, dava dışı .... şirketinin şikayeti kapsamında 
 Buna dair hükmün kesinleşmesi halinde alacaklı ihtiyati tedbir dolayısıyla alacağını geç almış bulunmaktan doğan zararlarını gösterilen teminattan alır. Alacaklının uğradığı zarar aynı davada takdir olunarak karara bağlanır. Bu zarar herhalde yüzde yirmiden aşağı tayin edilemez." şeklinde düzenlenmiş olup ilk derece mahkemesi tarafından yargılama sırasında teminat karşılığında icra takibinin tedbiren durdurulmasına karar verildiği ve fiilen tedbir kararının uygulandığı anlaşılmakla, davalı lehine tazminata hükmedilmesi gerekirken bu yönde hüküm kurulmaması hatalı bulunmuştur.
 
 ## Adana BAM 9. HD 2026/892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204245700)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın davasında delil olarak dayandığı ... tarihli senet teslim tutanağında özel belgede sahtecilik suçunu işlediğini, buna ilişkin olarak suç duyurusunda bulunduklarını, davacının, delillerinin sonunda ibraz ettiği senet teslim tutanağı incelendiğinde görüleceği üzere, müvekkilin imzası, kendi el yazısı ile yazdığı ''Senet aslını elden teslim aldım'' yazısı altında bulunmakta olup, davacı belge üzerine kendi el yazısı ile davasına dayanak yapabileceği beyanı yazdığı, altını da kendisi imzaladığını.
 

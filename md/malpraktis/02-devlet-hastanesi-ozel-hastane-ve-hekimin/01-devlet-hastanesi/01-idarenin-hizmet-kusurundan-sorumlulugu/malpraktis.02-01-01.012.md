@@ -23,12 +23,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/7094 E., 2022/1419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936610200)
+
 Anayasanın 56. maddesinin 1. fıkrasında, herkesin, sağlıklı ve dengeli bir çevrede yaşama hakkına sahip olduğu; 3. fıkrasında, Devletin, herkesin hayatını, beden ve ruh sağlığı içinde sürdürmesini sağlamak; insan ve madde gücünde tasarruf ve verimi artırarak, işbirliğini gerçekleştirmek amacıyla sağlık kuruluşlarını tek elden planlayıp hizmet vermesini düzenleyeceği; 4. fıkrasında da, Devletin, bu görevini kamu ve özel kesimlerdeki sağlık ve sosyal kurumlarından yararlanarak, onları denetleyerek yerine getireceği hükmüne yer verilmiştir.
 
 Bakılan davada, 3359 sayılı Sağlık Hizmetleri Temel Kanununun 9 uncu maddesinin (c) bendine ve Ek 11 inci maddesine, 11/10/2011 tarihli ve 663 sayılı Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 8 inci maddesinin birinci fıkrasının (a) ve (i) bentlerine ve 40 ıncı maddesine dayanılarak, uluslararası sağlık turizmi ve turistin sağlığı kapsamında uluslararası düzeyde sunulan sağlık hizmetlerinin asgari hizmet sunum standartlarının belirlenmesi, uluslararası sağlık turizmi hizmetlerinde faaliyet yürütecek sağlık kuruluşları ile aracı kuruluşların yetkilendirilmesi ve bu faaliyetlerin denetlenmesine ilişkin usul ve esasları düzenlemek amacıyla hazırlanarak 13/07/2017 tarih ve 30123 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında yönetmeliğin tamamının; bu talebin kabul görmemesi halinde anılan Yönetmeliğin 4. maddesinin (ğ) bendinde yer alan ''ve Bakanlıkça uluslararası sağlık turizmi yetki belgesi verilen'' ibaresinin; 5. maddesinin (1) nolu paragrafında yer alan ''sağlık tesisinin ve'' ibaresinin ve (2) nolu paragrafının; 6. maddesinin 2. fıkrasının; 10. maddesinin;
 EK-1 'de yer alan (1) ve (5) nolu bentlerinin; EK-5 'te yer alan (1) nolu müeyyidesinin iptali istenilmektedir.
 
 ## Danıştay 12. D. 2018/3005 E., 2022/1296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944867900)
 
 Van Eğitim ve Araştırma Hastanesinde yardımcı hizmetler sınıfında görev yaptığı, 17/04/2006 tarih ve 2006/10344 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Devlet Memurlarına Ödenecek Zam ve Tazminatlara İlişkin Karar'ın 7. maddesinde öngörülen ek özel hizmet tazminatından (bölge tazminatından) yararlanma isteminin reddedildiği; söz konusu tazminatın, kalkınmada öncelikli yörelerde görev yapan personele ödenmesinin amaçlandığı, kalkınmada öncelikli yörelerde görev yapan personel arasında, ek özel hizmet tazminatı ödenmesi yönünden ayrım yapılmasının haklı ve kabul edilebilir bir nedeni bulunmadığı gibi bu durumun Anayasa'nın 10. maddesindeki eşitlik ilkesine aykırı olduğu ileri sürülmektedir.
 
@@ -38,9 +42,13 @@ Van İli Kamu Hastaneleri Birliği Genel Sekreterliğinin … tarih ve … sayı
 
 ## Danıştay 12. D. 2018/6350 E., 2022/1004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945357000)
+
 DAVACININ İDDİALARI : Sağlık Bakanlığı ve Bağlı Kuruluşları Personeline Ek Ödeme Yapılmasına Dair Yönetmeliğin 13. maddesinin (m) bendinde, 112 acil sağlık hizmetlerinde çalışan personele il sağlık müdürlüğü il birim performans puan ortalamasının %40’ı oranında ek puan verileceğinin düzenlendiği; 2014 - 2015 yıllarını kapsayan 2. Dönem ve 2016 - 2017 yıllarını kapsayan 3. Dönem Toplu Sözleşmede, söz konusu Yönetmelik hükmünün "B tipi 112 istasyonları" için de uygulanacağının vurgulandığı; buna rağmen dava konusu yazıda, Halk Sağlığı Müdürlüğüne bağlı B tipi 112 acil sağlık hizmetleri istasyonlarında görevlendirilen personelin, il ambulans servisi başhekimliğince yönlendirilen vakalara hizmet vermekle yükümlü olduğu ve anılan personele sadece görev yaptığı vaka günleri için (kıst olarak) il birim performans puan ortalamasının %40’ı oranında ek puan verileceğinin belirtildiği; oysa, dayanak düzenlemelerde herhangi bir kısıtlamaya ve istisnaya yer verilmediği, toplu sözleşmenin kanun hükmü niteliğinde olduğu, alt düzenleyici işlemlerle kısıtlayıcı hükümler getirilemeyeceği ileri sürülmektedir.
 
 ## Danıştay 10. D. 2021/208 E., 2022/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813956100)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararıyla; olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması için alınan Adli Tıp Kurumu raporları ve ilgili hekim hakkında açılan ceza yargılamasında yer alan tespitlerin birlikte değerlendirilmesi neticesinde, tıbbi müdahalede yeterli özenin gösterilmemesi sebebiyle olayda hizmet kusuru olduğu, davacıların maddi tazminat istemlerinin belirlenmesi için yaptırılan bilirkişi incelemesi sonucunda dosyaya sunulan raporda toplam 115.027,00 TL maddi tazminatın hesaplandığı, söz konusu raporun hükme esas alınabilir nitelikte olduğu gerekçesiyle davanın kısmen kabulü ile 115.027,00 TL maddi tazminatın 100.000,00 TL'lik kısmının davalı idareye başvuru tarihinden, arttırılan 15.027,00 TL'lik kısmının miktar artırım dilekçesinin davalı idareye tebliğ edildiği tarihten itibaren işletilecek yasal faiziyle birlikte davalı idare tarafından davacıya ödenmesine, olay nedeniyle duyulan üzüntüye karşılık olarak ise, 100.000,00 TL manevi tazminatın davalı idareye başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalı idarece davacıya ödenmesine, fazlaya ilişkin 200.000,00 TL manevi
 tazminat isteminin reddine karar verilmiştir.
@@ -54,6 +62,8 @@ Bu durumda, hastanın şikayetlerinin içeriği konusunda tarafların beyanları
 Davanın kısmen kabulüne, kısmen reddine ilişkin …İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu …Bölge İdare Mahkemesi …İdare Dava Dairesinin …tarih ve E:…, K:…sayılı kararının, manevi tazminat istemine ilişkin kısmının oy birliğiyle BOZULMASINA …
 
 ## Danıştay 10. D. 2016/3730 E., 2022/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754039200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; davacının gezi olayları esnasında gözüne gaz fişeği isabet etmesi sonucu yaralandığını somut bilgi ve belgelerle ortaya koyamaması karşısında, meydana gelen zararda idarenin hizmet kusuru bulunduğundan söz edilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -71,6 +81,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 13. D. 2016/1618 E., 2022/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752290900)
+
 25/08/2017 tarih ve 30165 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 694 sayılı Kanun Hükmünde Kararname'nin 203. maddesi ile 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na ekli (I) sayılı cetvelde yer alan "Türkiye Kamu Hastaneleri Kurumu" ibarelerinin yürürlükten kaldırıldığı ve diğer mevzuatta "Türkiye Kamu Hastaneleri Kurumu"na yapılmış olan atıfların Sağlık Bakanlığı'na yapılmış sayılacağı kuralına yer verildiği, 184. maddesinde ise anılan Kurumun "Kamu Hastaneleri Genel Müdürlüğü" adıyla Sağlık Bakanlığı'nın hizmet birimi olarak teşkilatlandırıldığı belirtilmiştir.
 
 …
@@ -78,6 +90,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 1\. ... İdare Mahkemesi'nin ... tarih ve E:..., K: sayılı temyize konu kararının hüküm fıkrasında yer alan "A.A.Ü.T. uyarınca belirlenen ...-TL avukatlık ücretinin davacı şirketten alınarak davalı idareye verilmesine" ilişkin kısmının, "Avukatlık Asgari Ücret Tarifesi uyarınca ...-TL vekâlet ücretinin davacı şirketten alınarak davalı idareye verilmesine" şeklinde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 10. D. 2019/6713 E., 2021/6278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751560200)
 
 Karar veren Danıştay Onuncu Dairesince, 31/07/2016 tarih ve 29787 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 669 sayılı "Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması ve Milli Savunma Üniversitesi Kurulması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Hükmünde Kararname"nin, "Devredilecek kurumlar" başlıklı 106. maddesinin 1. fıkrasında, "Gülhane Askeri Tıp Akademisine bağlı eğitim hastaneleri ve Türk Silahlı Kuvvetleri Rehabilitasyon ve Bakım Merkezi ile asker hastaneleri, dispanser ve benzeri sağlık hizmet birimleri ile Jandarma Genel Komutanlığına ait sağlık kuruluşları her türlü hak ve yükümlülükleri, alacak ve borçları, sözleşme ve taahhütleri, taşınırları ve taşıtlarıyla birlikte, Sağlık Bakanlığına devredilir ve bunlara tahsisli taşınmazlar Bakanlığa tahsis edilir.
 Devredilen sağlık kuruluşlarından müstakil olanların taşınmazları müştemilatı ile birlikte ve bütün olarak tahsis edilir; başka hizmet birimleri ile aynı yerleşke içerisinde bulunanlardan ifrazı mümkün olanların ifrazı ve tahsisi yapılır." yönünde düzenleme yapıldığı; bu düzenlemenin 24/11/2016 tarih ve 29898 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6756 sayılı "Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması ve Milli Savunma Üniversitesi Kurulması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesi Hakkında Kanun" ile aynı şekilde kabul edildiği anlaşıldığından Denizli Askeri Hastanesinde (Hastanenin adı Denizli Devlet Hastanesi Mehmetçik Ek Binası olarak değişmiştir.) yürütülen sağlık hizmetinin kusurlu işletildiğinden bahisle açılan dava dosyası Sağlık Bakanlığı husumetiyle ele alınarak Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 17. maddesi 2. fıkrası uyarınca davacıların duruşma istemi yerinde görülmeyerek işin gereği görüşüldü:
@@ -87,6 +101,8 @@ Devredilen sağlık kuruluşlarından müstakil olanların taşınmazları müş
 Davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının, hüküm fıkrasında yer alan "4.600,00 TL" ibaresinin "2.000,00 TL" şeklinde, "3.600,00 TL" ibaresinin "1.000,00 TL" şeklinde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 10. D. 2019/6664 E., 2021/5956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731998300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacı Kurumun usulsüz reçete düzenlenmek suretiyle zarara uğratılmasında idarenin ajanı olan doktorun ihmalinin bulunduğu, ancak üçüncü kişi konumunda olan eczacının ve yanında çalışanların eylemlerinin davalı idarenin eylemi ile zarar arasındaki illiyet bağını kestiği, bu nedenle davalı idareye yöneltilen tazminat talebinin reddi gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -104,6 +120,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 
 ## Danıştay 10. D. 2019/6692 E., 2021/5902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797341900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen rapor ve ek raporda, davalı idare bünyesinde görev yapan davacılar yakını ...'in çalışma şartlarının söz konusu sağlık sorunlarını yaşamasında ve buna bağlı hayatını kaybetmesinde etkili olduğunun ortaya konulamadığı, hastalığın teşhis ve tedavisinde davalı idarenin ihmal ve kusurunun bulunmadığı, olayın niteliği gereği idarenin kusursuz sorumluluk esaslarına göre de tazminle sorumlu tutulamayacağı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -120,6 +138,8 @@ Yukarıda özetlenen gerekçeyle davanın reddi yolundaki ... İdare Mahkemesini
 
 ## Danıştay 8. D. 2020/5551 E., 2021/5236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728680800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... kararda; davacının hakem hastane olarak belirlenen Ankara Numune Eğitim ve Araştırma Hastanesine sevk edilmesi üzerine anılan Hastane tarafından muayene edilmesi sonucu düzenlenen ... tarihli ve ... sayılı sağlık kurulu raporunda, "Sol böbrek taşları Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-V-B-II'ye uymaktadır.
 
 …
@@ -132,6 +152,8 @@ POMEM öğrencisi olamaz" kararı verildiği, sağlık kurulu raporlarının Sa�
 Olayda; Arnavutköy Polis Meslek Eğitim Merkezi'ne geçici kaydı yapılan davacı hakkında aldırılan sağlık kurulu raporunda " böbrek taşı" teşhisi konularak "POMEM öğrenci adayı olamaz" şeklinde karar verildiği, bu raporlar üzerinde Sağlık İşleri Dairesi Başkanlığı Sağlık Komisyonunca yapılan inceleme sonucunda davacının Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-V-A maddesine uymadığından "Polis Meslek Eğitim Merkezi Öğrencisi olamaz" kararı verilerek Polis Akademisi Başkanlığına bildirilmesi üzerine 09/05/2016 tarihli Başkanlık onayı ile dosyasının işlemden kaldırılmasına ve okuldan ilişiğinin kesilmesine karar verildiği …
 
 ## Danıştay 8. D. 2018/4985 E., 2021/5040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722091000)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -146,6 +168,8 @@ Davacının ...Polis Meslek Yüksek Okulu Müdürlüğü'nde eğitime başladı�
 
 ## Danıştay 10. D. 2019/6738 E., 2021/4893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729064900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olaya yönelik olarak Adli Tıp 3.
 
 …
@@ -159,6 +183,8 @@ Tam yargı davalarında, öncelikle zarara yol açtığı öne sürülen idari i
 Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6854 E., 2021/4887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791685200)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesince; dosyadaki bilgi belgelere göre, Avcılar Sağlık İstasyonunun, İstanbul Mehmet Akif Ersoy Göğüs Kalp ve Damar Cerrahisi Eğitim ve Araştırma Hastanesine bağlandığı 2009 yılından sonraki görev süreci içerisinde davacının lisanslı yerlerde çalıştırıldığı, kişisel olarak gerekli ölçüm ve takiplerinin yapıldığı, davacının bu tarihten sonra mevzuata uygun olmayan bir şekilde ve ortamda çalıştığına dair dosyada herhangi bir bilgi belge bulunmadığı; ancak davacının 2001 yılının başlarından 2010 yılının sonlarına kadar görev yaptığı Avcılar Sağlık İstasyonunun, 2009 yılının ortalarında Mehmet Akif Ersoy Göğüs Kalp ve Damar Cerrahisi Eğitim ve Araştırma Hastanesine bağlanana kadar radyasyon mevzuatına uygun bir lisansının bulunmadığı, davalı idarece 2007 yılında alınmış bir lisans örneği sunulmuş ise de, 2007 yılı öncesine ilişkin herhangi bir lisans sunulamadığı, 2007 yılında lisans verilen cihazdan başka lisanssız bir başka cihazın da 2007 yılından sonra kullanılmaya devam edildiğinin kuvvetle muhtemel olduğu, diğer yandan, davacının Avcılar Sağlık İstasyonunda çalıştığı bir dönemde günlük 5 saatten fazla çalıştırılmaya başlanması üzerine İdare Mahkemesinde açtığı davada
@@ -176,6 +202,8 @@ kusurundan, hele de ağır hizmet kusurundan bahsedilemeyeceği, hükmedilen man
 
 ## Danıştay 10. D. 2019/12377 E., 2021/4701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719581700)
+
 DAVALININ SAVUNMASI :
 Dava konusu Yönetmeliğin 1. maddesinde yer alan "evli" ibaresi ile 4. maddesinin (ğ) bendinde yer alan "kocanın" ibaresi ve "Anne adayının yumurtası ile kocanın sperminin" ibareleri yönünden, üremeye yardımcı tedavi yöntemlerinin evli çiftlere uygulanmasının amacının evlilik dışı doğan çocukların korunması olduğu, donasyonun yasaklanmasının soybağının ve nesillerin korunması açısından önemli olduğu; 9. maddesinin 2. fıkrasında yer alan "Müstakil merkez açılamaz." ibaresi yönünden, mülga Yönetmelik ile planlama hükümlerinin getirildiği, bu Yönetmelik ile de bu hükümlerin korunduğu, yeni açılacak ÜYTE merkezlerinin kamu hastaneleri ve özel hastaneler bünyesinde ünite olarak açılması öngörülerek, kamu hastaneleri ve özel hastaneler bünyesinde halihazırda mevcut bulunan personel ve tıbbi cihazlarla en üst seviyede hizmet sunulmasının (özellikle ameliyathane ve yoğun bakım yönünden) amaçlandığı; 13. maddesinin 1. fıkrasının (a) bendinin 3 numaralı alt bendi yönünden, verilen spermin vakit kaybı olmadan güvenilir bir şekilde çekmece ile laboratuvara ulaşmasının numunelerin karışmasını önleyeceği, mahremiyeti sağlayacağı, ortamın yarı steril olmasından dolayı uygulamanın bu şekilde
 sürdürüldüğü, beş yıldır Bakanlığa herhangi bir şikayetin ulaşmadığı; 19. maddesinin 7. fıkrası yönünden, düzenlemenin faaliyeti sona eren kuruluşta yer alan belgelerin saklanmasına yönelik bir tedbir olduğu, kişisel verilerin işlenmesine ilişkin olmadığı, ileride doğacak hukuki durumlar için bu verilerin saklanmasının önem arz ettiği; 26. maddesinin 3. fıkrasında yer alan "Merkezler, bu Yönetmeliğin öngördüğü form ve dokümanları en az otuz yıl saklar" ibaresi yönünden, söz konusu hükmün mülga Yönetmelikte de aynı şekilde olduğu ve mülga Yönetmeliğin hazırlık aşamasında sürenin otuz yıl olmasının Adalet Bakanlığınca önerildiği; 28. maddesinin 1. fıkrasında yer alan "Ek-17’de yer alan müeyyideler uygulanır." ibaresi ile "Müeyyide Formu" başlıklı EK-17 yönünden, 3359 sayılı Kanun’un ek 11. maddesinde, sağlık hizmeti sunumu ile ilgili tüm iş ve işlemlerin Sağlık Bakanlığınca denetleneceğinin ve düzenleneceğinin belirtildiği, düzenlemenin üst hukuk normlarına uygun olduğu belirtilerek davanın reddi gerektiği savunulmuştur.
@@ -185,6 +213,8 @@ sürdürüldüğü, beş yıldır Bakanlığa herhangi bir şikayetin ulaşmadı
 1\. 30/09/2014 tarih ve 29135 sayılı Resmî Gazete'de yayımlanan Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkında Yönetmeliğin 1. maddesinde yer alan "evli" ibaresi, 4. maddesinin (ğ) bendinde yer alan "kocanın" ve "Anne adayının yumurtası ile kocanın sperminin" ibareleri, 9. maddesinin 2. fıkrasında yer alan "Müstakil merkez açılamaz." ibaresi, 13. maddesinin 1. fıkrasının (a) bendinin 3 numaralı alt bendi, 19. maddesinin 7. fıkrası, 26. maddesinin 3. fıkrasında yer alan "Merkezler, bu Yönetmeliğin öngördüğü form ve dökümanları en az otuz yıl saklar" ibaresi, 28. maddesinin 1. fıkrasında yer alan "Ek-17'de yer alan müeyyideler uygulanır." ibaresi ve "Müeyyide Formu" başlıklı EK-17 yönünden DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2021/5617 E., 2021/4549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718819600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararıyla; davanın kısmen kabulü ile davacının 175.000,00 TL'lik manevi tazminat isteminin kabulüne, kabul edilen manevi tazminatın idareye başvuru tarihi olan 16/08/2017 tarihinden itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesine, 75.000,00 TL manevi tazminat istemi yönünden ise davanın reddine karar verilmiştir.
 
@@ -201,6 +231,8 @@ TARAFLARIN_SAVUNMALARI : Davacı tarafından, davalı idarenin ağır hizmet kus
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2020/2950 E., 2021/4220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716070800)
 
 İSTEMLERİN_KONUSU : Davacıların eşi/annesi olan …
 
@@ -229,5 +261,7 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, bozma kararında belirt
 Davanın kısmen kabulü, kısmen reddi yolundaki … İdare Mahkemesinin … tarih ve E: …, K: … sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 12. D. 2020/157 E., 2021/4060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735945800)
 
 DAVANIN KONUSU : Davacıların murisi ...'e Dr. ... Kalp, Damar ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesinde başhekim olarak görev yaptığı dönemde yersiz ödendiği iddia edilen 12.458,69 TL' nin Kamu Zararlarının Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca tahsili yolunda tesis edilen işlem ve bu işleme yapılan itirazın reddine ilişkin işlem ile anılan işlemlerin dayanağı olarak gösterilen Sağlık Bakanlığı Strateji Geliştirme Başkanlığınca düzenlenen; 12/05/2006 tarih ve 2006/56 sayılı Genelge'nin 2. maddesinin, 29/08/2007 tarih ve 2007/78 sayılı Genelge'nin 16. maddesinin ve 27/03/2008 tarih ve 2008/22 sayılı Genelge'nin 4. maddesinin iptali istenilmektedir.

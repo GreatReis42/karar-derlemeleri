@@ -244,7 +244,7 @@ Ecrimisile hükmedilmesi için taşınmazın bulunduğu mevkideki diğer arsalar
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207141000)
 
-Hemen belirtilmelidir ki, davalıların savunmasına esas teşkil eden davalı ...'ün eski eşi ..............'in davacı bayiinin murisi ................ Anke ile yaptığını belirttiği nam-ı müstear ve kira sözleşmesinin davacıyı bağlamayacağı gözetilerek ( 4721 sayılı TMK. nun 683. maddesinden kaynaklanan davacının mülkiyet hakkına değer verilerek) davalıların elatmasının önlenmesine karar verilmesi doğru olduğu gibi Manavgat 3. Asliye Hukuk Mahkemesinin 2011/678 E. sayılı davanın davacısının farklı olduğu belirlenmekle eldeki davada ecrimisil hesap yöntemi bakımından bilimsel verilere uygun şekilde hazırlanan rapor esas alınarak ecrimisile hükmedilmesinde de bir isabetsizlik yoktur. Davalılar vekilinin işin esası hakkındaki tüm temyiz itirazları yerinde değildir. Reddine.
+Hemen belirtilmelidir ki, davalıların savunmasına esas teşkil eden davalı ...'ün eski eşi ..............'in davacı bayiinin murisi ................ ile yaptığını belirttiği nam-ı müstear ve kira sözleşmesinin davacıyı bağlamayacağı gözetilerek ( 4721 sayılı TMK. nun 683. maddesinden kaynaklanan davacının mülkiyet hakkına değer verilerek) davalıların elatmasının önlenmesine karar verilmesi doğru olduğu gibi Manavgat 3. Asliye Hukuk Mahkemesinin 2011/678 E. sayılı davanın davacısının farklı olduğu belirlenmekle eldeki davada ecrimisil hesap yöntemi bakımından bilimsel verilere uygun şekilde hazırlanan rapor esas alınarak ecrimisile hükmedilmesinde de bir isabetsizlik yoktur. Davalılar vekilinin işin esası hakkındaki tüm temyiz itirazları yerinde değildir. Reddine.
 
 ## Yargıtay 18. HD 2016/8759 K.
 

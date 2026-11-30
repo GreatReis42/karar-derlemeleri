@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2019/1794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493089300)
+
 …
 
 ... Sulh Hukuk Mahkemesi 2015/323 Esas, 2015/394 Karar sayılı kararıyla davanın kabulüne, davacının ... 1. İcra Müdürlüğünün 2004/5150 sayılı icra takip dosyasında borçlu olmadığının tespiti ile bu dosyada icra tehdidi ile borçluyu temsilen icra müdürlüğüne ödenen 2.210,00 TL'nin davacıya geri verilmesine karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine Yargıtay 20. Hukuk Dairesi 2017/1827 Esas - 2017/5410 Karar sayılı ilamıyla; "dava icra takibine konu aidat alacağı sebebiyle açılmış menfi tespit ve istirdat davası olup, davaya konu alacakla ilgili ... Sulh Hukuk Mahkemesinin kesinleşen 01.06.2005 tarihli ve 2004/1323 E.-2005/5150 K. sayılı kararında, eldeki dava konusu aidat alacağından dolayı davacının borçlu olduğuna ve icra dosyasına yapmış olduğu itirazın iptaline karar verildiğine göre, söz konusu karar bu dosyada HMK'nın 303. maddesi anlamında kesin hüküm teşkil etmektedir. Davacı tarafça söz konusu itirazın iptali davasına ilişkin yargılamanın yenilenmesini talep ettiği ... Sulh Hukuk Mahkemesi 2013/25 Esas sayılı dosyasının incelenmesinde, 27/02/2013 tarihinde davanın reddedildiği ve bu kararın temyiz edilmeksizin kesinleştiği anlaşılmıştır.
@@ -33,9 +35,11 @@ Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde b
 
 ## Yargıtay 20. HD 2019/1791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493528000)
+
 …
 
-... 4. Sulh Hukuk Mahkemesi 2012/1164 Esas - 2013/1326 Karar sayılı kararıyla davanın, Güleröz apartmanı yönetimine karşı yöneltildiği, ancak apartman yönetiminin tüzel kişiliği bulunmaması nedeniyle davada taraf olamayacağı, mahkemece davacıya HMK'nın 124/3 maddesi gereğince, davayı yönetim temsilcisine yöneltmek üzere süre verilmesine rağmen, davacı tarafından gereğinin yerine getirilmediği gerekçesiyle davanın husumet nedeniyle reddine karar verilmiş, hükmün davacı vekili tarafından temyiz edilmesi üzerine Yargıtay 18. Hukuk Dairesinin 2014/16820 Esas - 2014/14871 Karar sayılı ilamıyla “...Dava konusu taşınmazda kat mülkiyetinin kurulduğu, davacının bağımsız bölüm maliki olduğu ve 30.04.2011 tarihli kat malikleri kurul kararı ile davalı yönetim tarafından Uğur Nisa İşisağlam'ın yönetici seçildiği anlaşılmıştır. Davaya konu alacaklarla ilgili davacı hakkında ... 6. İcra Müdürlüğünün 2012/968 Esas sayılı dosyası ve ... 2.
+... 4. Sulh Hukuk Mahkemesi 2012/1164 Esas - 2013/1326 Karar sayılı kararıyla davanın, Güleröz apartmanı yönetimine karşı yöneltildiği, ancak apartman yönetiminin tüzel kişiliği bulunmaması nedeniyle davada taraf olamayacağı, mahkemece davacıya HMK'nın 124/3 maddesi gereğince, davayı yönetim temsilcisine yöneltmek üzere süre verilmesine rağmen, davacı tarafından gereğinin yerine getirilmediği gerekçesiyle davanın husumet nedeniyle reddine karar verilmiş, hükmün davacı vekili tarafından temyiz edilmesi üzerine Yargıtay 18. Hukuk Dairesinin 2014/16820 Esas - 2014/14871 Karar sayılı ilamıyla “...Dava konusu taşınmazda kat mülkiyetinin kurulduğu, davacının bağımsız bölüm maliki olduğu ve 30.04.2011 tarihli kat malikleri kurul kararı ile davalı yönetim tarafından ...'ın yönetici seçildiği anlaşılmıştır. Davaya konu alacaklarla ilgili davacı hakkında ... 6. İcra Müdürlüğünün 2012/968 Esas sayılı dosyası ve ... 2.
 İcra Müdürlüğünün 2011/6124 sayılı dosyası ile yönetim tarafından icra takibi yapıldığı ve yönetim tarafından avukata verilen vekaletname ile iş bu davada yönetimin kendisini temsil ettirdiği tüm dosya kapsamından anlaşılmış olup dava dilekçesinde davalı olarak yönetimin gösterilmiş ve yönetici isminin belirtilmemiş olması davanın reddini gerektirmez. Dosya kapsamından yönetime tebligat yapıldığı ve yönetiminde temyize konu davada avukat vasıtasıyla kendisini temsil ettirdiği anlaşıldığına göre tarafların tüm delilleri toplanıp oluşacak sonuç doğrultusunda karar verilmesi gerekirken, yazılı gerekçe ile davanın reddi yolunda hüküm kurulması doğru görülmemiştir..." denilerek kararın bozulmasına hükmetmiştir.
 
 …
@@ -43,6 +47,8 @@ Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde b
 12\. katlara kadar ayrı bir yönetim tarafından idare edileceği anagayrimenkulün ortak alanlarıyla giderlerinde her iki yönetimce karşılanacağı hükmü düzenlenmiş olmasına rağmen anataşınmazdaki bloklarda blok kat malikleri kurulunun olabileceği fakat bir blok içinde iki ayrı yönetimin olması Kat Mülkiyeti Kanunu hükümleri dikkate alındığında mümkün olmadığı tespit edilmekle ayrıca dava konusu anagayrimenkulün yönetim planının 31. maddesinde asansör giderlerine kat maliklerinin arsa payı oranında katılacağı, 34. maddesinde kat maliklerinden hiçbiri ortak yer veya kendi bağımsız bölümün durumu dolayısıyla bunlardan faydalanmaya lüzum ve ihtiyaç bulunmadığını ileri sürmek suretiyle gider ve avans payını ödemekten kaçınamayacağı, 2. bendinde ise ancak zemin kattaki ve birinci kattaki bağımsız bölüm maliklerinin asansörün bakım ve işletim giderlerine katılmayacağı hükmü yer almakta olup davacının malik olduğu katların ara kat olarak tapuda tescilli olduğu saptanmakla bu hükümden yaralanamayacağı anlaşılmakla dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2019/1043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495702100)
 
 Davacı, ... ...... ilçesinde bulunan 102 adet bağımsız villa üzerinde malik ...... şirketi ile 99 yıllık mülk kullanım sözleşmeleri yapıldığını, ...... şirketinin iflası üzerine bahsi geçen gayrimenkullerin davalı şirkete ihale edildiğini, davalı şirketin malik ve site yöneticisi olduğunu, davalı şirketin yönetime el koyduktan sonra sözleşmenin 7/5 maddesine göre aylık 100 USD olarak belirlenen katılım payını 800 TL'ye çıkardığını, aidatın tek taraflı belirlendiğini ayrıca yapılan işlerle ilgili hesap verilmediğini, davalı şirket tarafından başlatılan icra takibinde yıllık 9.600,00 TL aidat bedeli ile yıllık 960,00 TL emlak vergisi ve 750,00 TL SPA bedelinin talep edildiği, 2.700,00 TL dışında talep edilen kısımdan borçlu olmadığını, 03/12/2010 tarihinde 2.700,00 TL'nin de ödendiğini belirterek talep edilen 8.610,00 TL'lik kısım için borçlu olmağının tespitine, fazlaya ilişkin talep yönünden takibin iptaline, kötü niyetle takip yapan alacaklı tarafın %40 kötü niyet tazminatı ödemeye mahkûm edilmesine karar verilmesini talep etmiştir.
 
@@ -57,6 +63,8 @@ O halde mahkemece yapılacak iş; dava konusu sitenin içinde bulunduğu benzer 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 23. HD 2019/882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495714700)
 
 Davacı vekili, müvekkili hakkında......sayılı icra dosyası ile alacaklı olduğunu iddia eden ..... tarafından "Tasfiye Kurulu tarafından 15/02/2012 tarihinde alınan karar gereğince müvekkilinin hissesine isabet ettiği iddia edilen bedel nedeniyle icra takibi başlatıldığını, icra takibi dolayısı ile borcu olmadığını, borç ödeme yükümlülüğü bulunmadığı halde müvekkili hakkında başlatılan takip çerçevesinde haciz işlemleri yapıldığını, almakta olduğu maaşına haciz konulduğunu, müvekkilinden talep edilen alacak konusu yapılan borcun müvekkilinden talep edilmesinin hukuk ve usule aykırı olduğunu ileri sürerek ...... sayılı dosyasına intikal edecek paranın alacaklı davalıya ödenmemesi için ihtiyati tedbir kararı verilmesini, ..... sayılı dosyası nedeniyle borçlu olmadıklarının tespitine, haksız ve kötü niyetli başlatılan icra takibi dolayısı ile alacaklı davalının %20 'den aşağı olmamak üzere icra inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
@@ -74,6 +82,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün, davalı yararına BOZULMASINA
 
 ## Yargıtay 20. HD 2019/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482880800)
+
 Mahkemece davacının aktif dava ehliyeti bulunmadığından bu sebeple davanın reddine karar verilmiş, hüküm davacı tarafından temiz edilmiştir.
 
 …
@@ -85,6 +95,8 @@ Dosya içerisindeki bilgi ve belgelerin incelenmesinde ... 13. İcra Müdürlü�
 SONUÇ: Yukarıda açıklanan nedenlerle; davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478447500)
 
 Mahkemece davanın kabulü ile davacının ... 2.
 
@@ -101,6 +113,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; temyiz itirazlarının kabulü ile 610
 
 ## Yargıtay 20. HD 2019/13 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478765500)
+
 Mahkemece; davanın reddine karar verilmiş, hükmün davacılar vekili tarafından temyiz edilmesi üzerine; Yargıtay 18. Hukuk Dairesi 2012/8094 E. - 2012/9795 K. sayılı ilamıyla, "Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
 
 …
@@ -112,6 +126,8 @@ Dosya içindeki bilgi ve belgelerin incelenmesinden; davacılar hakkında daval�
 Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2018/18963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464406300)
 
 Davacı vekili, tarafların ... 3 parsel sayılı taşınmazda bulunan binada kat maliki olduklarını, davalının müvekkilinin ortak kullanım alanlarından elde ettiği kira bedellerinden arsa payı oranında hissesine düşen 2.336,50 TL ecrimisilin tahsili amacıyla davacı hakkında icra takibi başlattığını,itiraz süresinden sonra yapıldığından takibin devamına karar verildiğini, söz konusu taşınmazda kiraya verilebilecek ortak kullanım alanı bulunmadığını, müvekkilinin kira geliri elde etmediğini belirterek borçlu olmadığının tespitine kararı verilmesini talep etmiştir.
 
@@ -125,6 +141,8 @@ Davalı dava konusu yerlerin davacı tarafından kiraya verildiğini kanıtladı
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının yerinde olduğundan kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/12870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477107100)
 
 Davacı vekili, davalı şirketin sigortalısının işyerinde çıkan yangın sonucu meydana gelen hasar nedeni ile zararı tazmin ettikten sonra meydana gelen yangında kusur tespiti yaparak dava açması gerekirken müvekkilinin kusurunun olmadığı halde tazmin ettiği 30.934,61 TL'nin tahsili için ... İcra Müdürlüğünün 2012/7654 sayılı dosyası ile takip başlattığını, müvekkilinin takibe itiraz etmemesi nedeni ile takibin kesinleştiğini, bu nedenle menfi tespit davası açmak zorunda kaldıklarını, müvekkilinin meydana gelen haksız fiilde bir kusurunun olmadığını, takibin haksız ve kötü niyetli yapıldığını belirterek müvekkilinin ... İcra Müdürlüğünün ... sayılı dosyası ile yapılan 30.934,61 TL'den ve dolayı faiz ve ferileri ile birlikte borçlu olmadığının tespitine, davalının kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -141,6 +159,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMAS
 
 ## Yargıtay 12. HD 2018/11588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465397700)
+
 Borçluların dayanak ilamda belirtilen istirdat alacağı ... 1. İcra Müdürlüğünün 2007/3886 E. sayılı icra takip dosyasına iade edildiğinden takibin mükerrer olduğu, icra takibinde talep edilen 536 TL aidat alacağının ... 8. İcra Müdürlüğünün 2004/943 E. sayılı dosyasında ödendiğinden takibin mükerrer olduğu, takipte davalı lehine hükmedilen ilam vekalet ücretinin asıl alacaktan tenzil edildiği şikayetleri hakkında mahkemece olumlu veya olumsuz bir karar verilmemesi de doğru görülmemiştir.
 
 …
@@ -148,6 +168,8 @@ Borçluların dayanak ilamda belirtilen istirdat alacağı ... 1. İcra Müdürl
 SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/8330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470293500)
 
 Davacı vekili dava dilekçesinde; müvekkili hakkında ..... İcra Müdürlüğünün 2012/1715 Esas sayılı dosyası ile davalı/alacaklı tarafından icra takibi yapıldığını, bu takibin müvekkilinin kat maliki olduğu anataşınmazının çatısının tamiri sebebiyle olduğunu, ancak elinde olmayan nedenlerle müvekkilinin icra takibine itiraz edemediğini, takibin kesinleşerek tahsilatın yapıldığını, davalının müvekkilinden tahsil ettiği bedelin arsa payından fazla olduğunu, müvekkilinin sorumluluğunun sadece arsa payı ile sınırlı oduğunu beyan ederek; itiraz süresini kaçıran müvekkilinin, bu icra takibi açısından borçlu bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -159,6 +181,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın, eksik ve yet
 
 ## Yargıtay 20. HD 2018/7853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466037900)
+
 Davacı vekili 07.11.2013 havale tarihli dava dilekçesi ile özetle; davalılar aleyhine bağımsız bölüm numaralarına ait ödenmeyen aidatların tahsili amacı ile ... İcra Müdürlüğünün 2012/83 E. sayılı dosyası ile ilamsız takip başlatıldığını, davalı borçluların haksız itirazı nedeniyle takibin durdurulduğunu, davalı borçluların ... ili, ... ilçesi, İskele mahallesi, Mutludede mevkii 4489, 4562 ve 4563 parsel sayılı taşınmazlar üzerinde bulunan dubleks mesken ve kısım işyerlerinde kat maliki olduklarını, site yönetim kurulu kararları gereği aidat ödemelerinin ev sahipleri tarafından ödeneceğinin imza altına alındığını beyanla davalıların itirazının iptali ile takibin devamına, davalılardan icra inkar tazminatının müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -169,6 +193,8 @@ Sulh Hukuk Mahkemesinin 2010/76 Esas saylı menfi tespit davası dosyası da get
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ve davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/7549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469056900)
 
 Davalı vekili; davanın reddedilmesi gerektiğini savunmuştur.
 
@@ -184,6 +210,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/7243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461591100)
+
 Mahkemece; sözkonusu kıdem alacağının görevlinin görevini ifa etmesi ve iş akdinin icrası ile doğan bir alacak olduğu, kıdem tazminatına konu hizmetin verildiği dönemin alacağın doğum dönemi, akdin feshi tarihinin ise bu alacağın ödenme tarihini ifade ettiği nazara alındığında kat malikinin anılan borçtan sorumlu olup olmadığı hususunun tespitinde iş akdinin fesih tarihinin göz önünde tutulması zorunluluğu bulunmaktadır.
 
 …
@@ -193,6 +221,8 @@ Mahkemece; sözkonusu kıdem alacağının görevlinin görevini ifa etmesi ve i
 dönemlere ait apartman görevlisinin hizmet görevi nedeniyle kıdem tazminatı alacağı olduğu ve bu dönemde davacının malik olmadığı dolayısıyla anılan borçtan sorumlu olmadığı anlaşılmış olup mahkemece yazılı şekilde karar verilmesinde isabetsizlik bulunmayıp dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2018/7230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465035300)
 
 Mahkemece; ...13. İcra Müdürlüğünün 2011/22891 sayılı dosyadaki takip borcunun site yönetimi tarafından ödendiği, takibin iptal edildiği ve böylelikle davalıya çıkartılmış bulunan muhtıranın konusuz kaldığı gerekçesiyle ...13.
 
@@ -205,6 +235,8 @@ edilmiş icra müdürlüğü tarafından yasa prosedürüne uygun bulunan istemi
 
 ## Yargıtay 20. HD 2018/6454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445190000)
+
 Mahkemece davanın kısmen kabulü ile; ... 13.
 
 …
@@ -214,6 +246,8 @@ Dosyadaki bilgi ve belgelerin incelenmesinden davalının mantolama işlemine ba
 SONUÇ: Yukarıda açıklanan nedenlerle; davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/6101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444465300)
 
 Mahkemece kesin hüküm nedeniyle dava şartı yokluğu sebebiyle davanını HMK’nın 114. maddesi uyarınca davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -226,6 +260,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 20. HD 2018/5523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445714400)
+
 Mahkemece davanın kısmen kabulü ile.......sayılı dava dosyasına yönelik 9.180,40 TL onarım ve bakım borcu ile 1.801 TL aidat borcu olmak üzere toplam 10.981,40 TL borçlu olduğunun tespitine, fazlaya ilişkin talebin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 Dava, ......... 2012/25341 Esas sayılı ilamsız icra takibi dosyasındaki 33.000,00 TL’lik dış cephe izolasyon alacağına yönelik borçtan dolayı sorumlu olmadığına yönelik menfi tespit davası olup, mahkemece dava konusu izolasyon kararının alındığı kat malikleri kurulu toplantısının toplantı tutanağının içinde bulunduğu taşınmaza ait karar defteri getirtilerek, tapu kayıtlarına göre hisseli malik olan davacının taşınmazın fiilen kullanıcısı olup olmadığının tespiti, yapılan işin oluşa uygun olup olmadığının tespiti ve varsa ödeme belgeleri de incelenerek icra takibindeki borç yönünden tarafların delillerinin ayrıntılı değerlendirildiği uzman bilirkişilerden rapor alınıp taleple bağlılık ilkesi gereğince değerlendirme yapılarak sonucuna göre hüküm kurulması gerekirken, taleple bağlılık ilkesinin dışına çıkılarak yetersiz inceleme ile aidat borçlarından sorumlu olmadığına ve 9.180,40 TL’lik onarım borcundan dolayı borçlu olduğunun tespitine karar verilmesi doğru görülmemiştir.
@@ -233,6 +269,8 @@ Dava, ......... 2012/25341 Esas sayılı ilamsız icra takibi dosyasındaki 33.0
 SONUÇ: Yukarıda açıklanan nedenlerle davacı ve davalı vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/4964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423336200)
 
 Davacı; davaya konu taşınmazda kiracı iken kiralananı tahliye ettiğini, davalıya sözleşme uyarınca 70.000 USD bedellli senet verdiğini, davalının senedi geri vermediğini ileri sürerek, teminat senedinin iadesi ile davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.Davalı; davacının ortak gider borcu olduğunu, kira bedellerini de eksik ödediğini savunarak, davanın reddine karar verilmesini istemiştir.
 
@@ -244,6 +282,8 @@ Davalının temyiz taleplerinin incelenmesine gelince; Mahkemece, bozma ilamına
 Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz talebinin REDDİNE, ikinci bentte açıklanan nedenlerle hükmün HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 10.05.2018 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2018/3661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426548200)
 
 Davacı vekili asliye hukuk mahkemesine verdiği dilekçesinde; müvekkilinin davalı sitede kat maliki olduğunu, site genel giderlerinin tahsili için ... 6.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6380 E., 2020/3241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636818300)
+
 Davacı, İzmir Bozyaka Eğitim ve Araştırma Hastanesine 21/09/2010 tarihinde cinsel organındaki rahatsızlık şikayetiyle başvurmuş ve diabete bağlı erektil disfonksiyon tanısı konulması üzerine penil protez takılmak isteği ile 22/10/2010 tarihinde ameliyat için hastaneye yatırılmış ve protez takılmış, daha sonrasında davacının isteği ile protezin fonksiyonel parçalarına dokunulmadan revizyon ameliyatı planlanmış ve 20/12/2010 tarihinde ameliyat gerçekleştirilerek 22/12/2010 tarihinde davacı taburcu edilmiş, davacı tarafından, rahatsızlığının devam ettiği, yapılan ameliyatlar neticesinde kılcal damarlarının zedelenip hasar gördüğü, cinsel organının fonksiyonunu tamamen yitirmiş olması sebebiyle cinsel yaşamının da tamamen sona erdiği, bu sebeple manevi yönden büyük bir üzüntüye uğradığı ileri sürülerek manevi tazminat istemiyle adli yargıda açılmış olan davanın usulden reddedilmesi üzerine bakılmakta olan dava açılmıştır.
 
 …
@@ -35,6 +37,8 @@ Davanın reddine ilişkin … İdare Mahkemesinin … tarih ve E: …, K: … sa
 
 ## Danıştay 15. D. 2013/11423 E., 2018/3871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413938500)
+
 İstemlerin Özeti : Davacılardan ’nin kolunun kesilmesinin hizmet kusurundan kaynaklandığından bahisle, uğranıldığı ileri sürülen maddi ve manevi zararın karşılığı için 41.884,00 TL maddi, 5.000,00 TL manevi, annesi için 1.500,00 TL manevi, babası için de 1.500,00 TL manevi tazminatın, olay tarihinden itibaren işleyecek faiz ile birlikte taraflarına ödenmesi istemiyle açılan dava sonucunda, ... İdare Mahkemesi'nce; davacılar ile ’nın oğlu 1990 doğumlu davacı .............’nin 26.07.1997 tarihinde düşme sonucu sağ kolunun kırılması sebebiyle SSK .........
 Hastanesine getirildiği, burada ilk tetkiklerin Dr........... tarafından yapıldıktan sonra tedavinin Ortopedi Uzmanı olan Dr. ........... tarafından yapılarak taburcu edildiği, sağlık durumun iyi gitmemesi nedeniyle sevk edildiği .............Tıp Fakültesi Hastanesi’nde 28.07.1997 tarihinde sağ kolda dirsek üstü ampütasyon yapıldığı (sağ kolun dirsek üstünden kesildiği), bu olay nedeniyle davacılar tarafından SSK Genel Müdürlüğü, Dr....... ve Dr ............. aleyhine adli yargıda açılan tazminat davasında davanın görüm ve çözümünde idari yargının görevli olduğu gerekçesiyle görevsizlik kararı verildiği, bu kararın kesinleşmesi üzerine 19.01.2012 tarihinde davanın açıldığı, olayda, adli yargıdaki yapılan yargılama sırasında, Adli Tıp Genel Kurulu’nun 25.11.2004 günlü ...........5 sayılı kararında da, özetle, “Dr. ............’in poliklinikte pratisyen hekim olarak nöbetçi şefin talimatları doğrultusunda görev yaptığı, grafi çektirdikten sonra kendisine verilen talimatları yerine getirdiği, bu nedenle kendisine atf-ı kabil kusur bulunmadığı, Dr.......... ’nin kişinin muayenesini yaptığı 28.07.1997 günü kolun şiş, morarmış ve soğuk, hareketsiz olup nörovasküler patoloji saptanmasına
 rağmen Dr........... ’nin erken saatlerde sadece alçısının gevşetilerek açılmasının talimatını verdiği kişiyi muayene etmesi halinde dolaşım bozukluğunu saptayıp tedavisi cihetine gitmesi gerekirken bu işlemi yapmadığı, kişiye gerekli önem ve dikkati göstermemesi nedeniyle 4/8 oranında kusurlu olduğu, davalı SSK Genel Müdürlüğü’ne atf-ı kabil kusur olmadığına oyçokluğuyla karar verildiği” değerlendirilmelerine yer verilmesi ve % 76 maluliyet tespiti neticesinde, adli yargıda yaptırılan hesap bilirkişi incelemesi de esas alınarak Adli Tıp ve Yüksek Sağlık Şurası Raporları ile dosya kapsamındaki bütün bilgi ve belgeler birarada değerlendirildiğinde; ’nin sağ kolunun dirsek üstünden ampüte edilmesinde tıp kurallarına uygun olmayan hekim eyleminden doğan hizmetin kötü işlemesinden kaynaklanan açık ve ağır hizmet kusurunun var olduğu sonucuna varılmakta olup, adli yargıdaki hesap bilirkişisi raporu da hükme esas alınabilir nitelikte bulunarak taleple bağlı kalınıp dava açılırken istenilen için 41.884,00 TL maddi, çocuğun hayati öneme sahip bir uzvunu yitirdiği ve bu şekilde daha yedi yaşında engelli hale getirildiği nazara alındığında, kendisi ile anne ve babasının duyduğu manevi acı ve
@@ -46,12 +50,16 @@ Açıklanan nedenlerle; temyiz istemlerinin reddine,… İdare Mahkemesi'nin …
 
 ## Danıştay 15. D. 2016/4982 E., 2017/1471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386441500)
+
 Uyuşmazlıkta 2577 sayılı Kanunun 13. maddesindeki düzenlemesi ile tam yargı davalarına ilişkin olarak 1 yıllık ve 5 yıllık sürelerin düzenlendiği, 1 yıllık sürenin Danıştay yerleşik içtihatlarında kabul edildiği üzere eylemin idariliğinin, zararın öğrenilmesi üzerine başlayacağı, dosya kapsamından davacının zararı ne zaman öğrendiğinin anlaşılamadığı, bu süreçte sorumlu hekim ya da hekimler hakkında açılan bir ceza davası ya da adli yargıda açılmış bir hukuk davasının olup olmadığının belirsiz olduğu, sürenin kamu düzeninden olması nedeniyle davanın süresinde olup olmadığının tespiti için bu hususların Mahkeme tarafından netleştirilmesi gerektiği, aksi halde eylemin idariliği konusunda bir kanaate varamayan davacının 13. maddede yer alan ve işlemeye devam eden 5 yıllık genel dava açma süresi içinde idari başvuruda bulunarak davayı açtığının kabul edilmesi gerekse bile 2008 yılında gerçekleşen olay üzerinden 5 yıl geçtikten sonra 6. yıl olan 2014 yılında başvuruda bulunulduğu için dava açma süresinin geçirilmiş olacağı, davacının bu süreçte hareketsiz kalıp kalmadığı adli yargıda sorumlular hakkında yapılan bir şikayet ya da açılmış bir ceza davasının ya da hukuk davasının bulunup
 bulunmadığı, eylemin idariliğinin ne zaman öğrenildiği hususlarının Mahkeme tarafından açıklığa kavuşturulması davanın süresinde olup olmadığının değerlendirilmesi için gerekli olduğundan, bu yönlerden eksik incelemeye dayalı Mahkeme kararında hukuka uyarlık bulunmadığı görülmüştür.
 
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/7308 E., 2017/555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/311078700)
 
 Uyuşmazlık konusu olayda; ....Asliye Hukuk Mahkemesinde açılan davada hasımın idare değil tıbbi müdahaleyi gerçekleştiren kamu görevlileri olduğu açıktır. Mahkeme tarafından verilen kararın da davada idari yargı yerlerinin görevli olduğu belirtilmek kaydıyla verilen bir husumet yokluğundan davanın reddi kararı olduğu hüküm fıkrasından açıkça anlaşılmaktadır. Bu kararın, niteliği itibariyle bir yargı yolu görevsizlik kararı olmayıp, doğru hasımın idare olduğunu da belirten bir husumet yönünden davanın reddi kararı olduğu dikkate alındığında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun, “görevli olmayan yerlere başvurma” halini düzenleyen 9'uncu maddesinin somut olaya uygulanmasında hukuki isabet bulunmamaktadır. Bu madde hükmünün uygulanabilmesi için görevsiz yargı yerine yapılan başvuruda husumetin idareye yöneltilmiş olması gerekmektedir.
 
@@ -60,6 +68,8 @@ Uyuşmazlık konusu olayda; ....Asliye Hukuk Mahkemesinde açılan davada hasım
 Açıklanan nedenlerle, .... İdare Mahkemesinin ... tarih ve E:...; K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2013/4062 E., 2016/3523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355478300)
 
 …
 
@@ -71,6 +81,8 @@ Açıklanan nedenlerle, 2577 sayılı Kanun'un 49. maddesine uygun bulunan davac
 
 ## Danıştay 15. D. 2016/1886 E., 2016/2092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180224900)
+
 Uyuşmazlık; davacılar tarafından, davacı 'ın ........................
 Devlet Hastanesinde, 21.11.2012 tarihinde yapılan bel fıtığı ameliyat sonrasında yatalak olmasında idarenin hizmet kusuru bulunduğundan bahisle 150.000,00-TL maddi(fazlaya ilişkin hakları saklı kalmak üzere) ve 700.000,00-TL manevi zararın yasal faiziyle birlikte tazmini isteminden oluşmakta olup, Mahkeme tarafından davanın incelenmeksizin reddi yönünde verilen kararında hasım mevkine tıbbi uygulamayı yapan hekimin de alındığı, idari eylem ve işlemlerden dolayı kişisel hakları doğrudan muhtel olanlar tarafından idari yargı yerlerinde açılan tam yargı davalarında, husumetin kamu idarelerine yöneltilmesi gerekmekte olup, idari yargı yerlerinde istisnai durumlar hariç olmak üzere gerçek kişiler aleyhine açılan davaların görülmesine olanak bulunmadığı, böyle bir durumda, zarar gören kişilerin, idarenin personeline karşı değil, onları çalıştıran idareye karşı dava açmaları gerektiği, gerçek kişi hasım gösterilerek açılan davalarda, gerçek kişinin hasım mevkiinden çıkarılarak onun yerine, mahkemece tespit edilen idarenin davalı konumuna alınması gerekmekle birlikte sadece davacı tarafça temyiz isteminde bulunulduğu görüldüğünden davalı idarenin husumet itirazı ayrıca incelenmemiştir.
 
@@ -80,9 +92,13 @@ Açıklanan nedenlerle; temyiz isteminin reddine,... 3. İdare Mahkemesi'nin ...
 
 ## Danıştay 15. D. 2016/1040 E., 2016/1699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209559700)
+
 İstemin Özeti :...................Doğumevi Kadın ve Çocuk Hastalıkları Hastanesi'nde dünyaya gelen 'nin doğumu sırasında hizmet kusuru sonucunda yaralandığından bahisle uğranıldığı öne sürülen zarar karşılığında, için 20.000-TL maddi ve 30.000-TL manevi, anne için 15.000-TL maddi ve 15.000-TL manevi, baba için 5.000-TL maddi ve 10.000-TL manevi olmak üzere toplam 40.000-TL maddi ve 55.000-TL manevi tazminatın faizi ile birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda, ... 12. İdare Mahkemesi'nce; İdari Yargılama Usulü Kanunu'nun 9. maddesinin 1. fıkrası ve 13. maddesinin birlikte değerlendirilmesinden, davacının adli yargıda ve hekimlere karşı açmış olduğu tazminat davasında verilen görevsizlik kararının kesinleştiği 30.01.2015 tarihinden itibaren 30 gün içinde dava açması gerekirken, bu süre geçirildikten sonra 26.06.2015 tarihinde açılan davanın süreaşımı nedeniyle inceleme olanağı bulunmadığı gerekçesiyle reddi yolunda verilen kararın, davacılar tarafından hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
 ## Danıştay 15. D. 2015/9942 E., 2016/1698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386440900)
 
 Davacı tarafça; usul ve hukuka aykırı olduğu ileri sürülen İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -100,6 +116,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... günlü, ... sayılı karar
 
 ## Danıştay 15. D. 2015/9907 E., 2016/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191224700)
+
 İstemin Özeti: ....... Bakanlığı-........ Üniversitesi Eğitim ve Araştırma Hastanesinde 2012 yılında uygulanan böbrek taşı kırma tedavisi sırasında yanlış teşhis ve tedavi nedeniyle belinin kırılması sonucu uğranıldığı ileri sürülen zararın karşılığı olarak şimdilik 238,20-TL maddî ve 100.000,00-TL de manevî olmak üzere toplam 100.238,20-TL tazminatın; olayda davalı idarenin ağır hizmet kusurunun bulunduğu iddiasıyla tedavi tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda, ... İdare Mahkemesi'nce;
 Adli yargıda Sağlık Bakanlığı'na karşı açılan tazminat davasında, idarenin hizmet kusurundan kaynaklanan tazminat davalarının idare aleyhine idari yargıda açılması gerektiği gerekçesiyle verilen görevsizlik kararının temyiz edilmeksizin 19.03.2015 kesinleştiği bu tarihten itibaren itibaren İdari Yargılama Usulü Kanununun 9. maddesi 1. fıkra gereği 30 gün içinde dava açılması gerekirken bu süre geçirildikten sonra 17.09.2015 'de açılan davanın süresinde olmadığı, Öte yandan Adli yargıda Sağlık Bakanlığı'na davanın açıldığı 21.05.2014 tarihi itibariyle idari eylemden ve zarardan haberdar olduğu aşikar olan davacının anılan tarihten itibaren (2577 sayılı Kanunun 13/1. maddesinde öngörülen) 1 yıllık süreyi geçirdikten sonra dava açtığı hususu da dikkate alınınca davanın esasını inceleme olanağı bulunmadığı, gerekçesiyle davanın süreaşımı yönünden reddi yolunda verilen kararın, davacı tarafından hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -108,6 +126,8 @@ Adli yargıda Sağlık Bakanlığı'na karşı açılan tazminat davasında, ida
 Açıklanan nedenlerle; temyiz isteminin reddine,… İdare Mahkemesi'nin … tarih ve … sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2016/245 E., 2016/1455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355474300)
 
 Davacı tarafça; usul ve hukuka aykırı olduğu ileri sürülen İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -120,6 +140,8 @@ Olayda her ne kadar Mahkeme tarafından hekimler aleyhine adli yargıda açılan
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... günlü, E:...; K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2001/5294 E., 2003/479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18260600)
 
 Davacılar, askerlik görevini ifa etmekte iken hastalanan ve daha sonra askerliğe elverişli olmadığına karar verilen oğullarının gerekli tetkik ve tedavinin yapılmaması sebebiyle vefat ettiğini ileri sürdüklerinden, tıbbi bilgi gerektiren ve hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olmayan bu konuda bilirkişi incelemesi yaptırılmadan karar verilmesinin usul yönünden hukuka aykırı olduğu açıktır.
 

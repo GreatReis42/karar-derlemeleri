@@ -51,6 +51,8 @@ Davalı vekilinin ../01/2026 tarihli itirazın reddi kararına yönelik istinaf 
 
 ## Kayseri BAM 6. HD 2026/991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206119100)
+
 Mahkemece yapılan yargılama sonucunda hükme esas alınan rapora göre takip dayanağı çekteki keşideci imzasının davacıya ait olmadığı, davacının çek bedeli ile sorumlu tutulamayacağı gerekçesiyle davanın kabulüne, davacının çek nedeniyle davalılara borçlu olmadığının tespitine karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
 
 …
@@ -74,6 +76,8 @@ Mahkemece; HMK'nın ihtiyati tedbir konusunda yaklaşık ispat ölçütünü kab
 Bu genel açıklamalardan sonra somut olay değerlendirildiğinde; davacının dava konusu ...A.Ş. ... Şubesi (Ankara) 07.09.2025 tarihli, 900.000TL tutarlı ... seri nolu çek nedeniyle davacının borçlu olmadığını talep ettiği, aynı zamanda çek iptali davası açıldığı, dava konusu çekle ilgili suç duyurusunda bulunulduğu, davacının iddiasını ortaya koyar delillerin sunduğu, dosya arasında yer alan bilgi ve belgeler ile davacının iddiasını yaklaşık olarak ispat ettiği kanaatine varılmıştır. İİK m.72/3 şartlarının olması karşısında İİK'nun 72/3. maddesi uyarınca alacağın %15'i oranında teminat karşılığında icra veznesine yatacak paranın alacaklıya verilmemesi yönünde ihtiyati tedbir kararı verilmesi gerekirken yasaya aykırı olarak reddine karar verilmesi doğru olmadığından davacı vekilinin istinaf başvurusu kabul edilmekle HMK'nun 353/1-b-2 maddesi gereğince kararın düzeltilmek suretiyle yeniden esas hakkında karar vermek gerekmiştir.
 
 ## Adana BAM 9. HD 2026/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207538000)
 
 DAVACILAR İDDİA VE SAVUNMALARININ ÖZETİ :
 
@@ -201,6 +205,8 @@ Usûl ve yasaya uygun İstanbul .... Asliye Ticaret Mahkemesi'nin .../01/2026 ta
 
 ## Adana BAM 9. HD 2026/854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204365400)
+
 Davacılar vekili dava dilekçesinde özetle, dava konusu bono ve icra takibi sebebiyle müvekkilinin davalıya borçlu olmadığının tespiti ile icra takibinin durdurulması yönünde ihtiyati tedbir kararı verilmesini talep etmiş olup, mahkemece verilen ara karar ile icra takibinin durdurulması talebinin reddine karar verilmiştir. İşbu ara karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 …
@@ -240,6 +246,8 @@ Menfi tespit davalarında 2004 sayılı İİK 72/IV ve 72/V maddeleri uyarınca 
 Usûl ve yasaya uygun İstanbul Anadolu ..... Asliye Ticaret Mahkemesinin ../11/2023 tarih ve 2018/.... E. 2023/.... K. sayılı kararına karşı, asıl davada davalı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207700300)
 
 İlk derece mahkemesince 19/11/2025 tarihli ek karar ile; "... Mahkememizin 20/10/2025 tarihli 2025/418 D.iş 2025/419 karar sayılı ihtiyati tedbir kararına ... vekilince yapılan itirazların reddine,..." şeklinde hüküm kurulmuştur.
 

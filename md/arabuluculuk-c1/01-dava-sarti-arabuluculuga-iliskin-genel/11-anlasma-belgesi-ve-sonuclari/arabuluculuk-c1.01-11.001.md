@@ -41,9 +41,13 @@ Temyiz eden davalı vekili Avukat ... tarafından dosyaya sunulan 03.08.2024 e-i
 
 ## Yargıtay 4. HD 2026/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204311600)
+
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere ve 6235 sayılı Arabuluculuk Kanunu 18/(5) inci maddesi uyarınca arabuluculuk anlaşması yapılması sebebiyle dava açılamayacağı düzenlenmesi ve ayrıca davacının dava dilekçesinde eksik ödeme yapıldığı iddiasında bulunduğu anlaşıldığından davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2026/1886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201459100)
 
 Vekâletnamesinde kanun yollarından feragat yetkisi bulunan davalı vekili Avukat ... 09.12.2025 tarihli dilekçesi ekinde "Arabuluculuk Anlaşma Belgesi" sunarak davacı taraf ile sulh olunduğunu belirtmiş ve temyizden feragat ettiğini açıkça, kayıtsız ve şartsız olarak bildirmiştir.
 
@@ -57,6 +61,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 
 ## Yargıtay 4. HD 2025/16419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203053600)
+
 Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; taraflar arasında 12.12.2022 tarihli ihtiyari arabuluculuk tutanağı imzalandığı, 6325 sayılı Arabuluculuk kanunu 18/5 inci maddesinde yer alan "Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz" hükmü gereği davacının yeniden başvuruda bulunamayacağı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davacı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; ihtiyari arabuluculuk anlaşması imzalandığından dava açılamayacağı gerekçesiyle davacının itirazının reddine karar verilmiştir.
@@ -65,21 +71,31 @@ Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, da
 
 ## Yargıtay 4. HD 2025/15720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189384800)
+
 Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18. maddesinin 5. fıkrasında arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamayacağının açıkça düzenlenmiş olmasına ve davacının dava dilekçesinde arabulucuk anlaşma tutanağı tanzim tarihinden sonra davacının artan maluliyeti olduğu iddiasına veya gelişen durum olduğu iddiasında bulunmamasına, kararda belirtilen gerekçelere göre karar usul ve kanuna uygun olup davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2025/15660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204802000)
 
 İtiraz Hakem Heyeti kararı davalı vekili tarafından temyiz edilmekle yapılan ön incelemede; 1-Arabuluculuk Anlaşma Belgesinin ve ödeme dekontunun…
 
 ## Yargıtay 4. HD 2025/15354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188517900)
+
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, 6235 sayılı Arabuluculuk Kanunu'nun 18/5 hükmü uyarınca arabuluculuk anlaşması yapılması sebebiyle dava açılamayacağının düzenlenmesine göre davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2025/13377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192365800)
+
 Dosya içerisinde 28.08.2020 tarihinde taraflar arasında düzenlenen arabuluculuk anlaşma tutanağı olduğu anlaşılmakla bu hususun araştırılarak 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/5. maddesi kapsamında değerlendirme yapılarak sonuca gidilmesi gerektiğinden kararın bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2025/13168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198251000)
 
 … b-) Destekten yoksun kalma tazminatına esas zararın tespitinde, destekten yoksun kalanlara, ölenin sağlığında sağlamış olduğu desteğin miktarı doğru şekilde belirlenmelidir. Dosya kapsamından destek ... ile davacının 03.01.2005 doğumlu ... adında müşterek çocukları bulunduğu, müşterek çocuk ...'ın Arabuluculuk Anlaşması'nın tarafı olmadığı, hükme esas alınan bilirkişi raporunda bu desteğin payının değerlendirilmediği anlaşılmaktadır. Bu durumda, İtiraz Hakem Heyetince, davacı ile desteğin müşterek çocukları ...'ın da payı gözetilerek davacının destekten yoksun kalma tazminat tutarının belirlenmesi gerekirken anılan yön gözetilmeden eksik inceleme sonucu verilen kararın bozulması gerekmiştir.
 
@@ -90,11 +106,15 @@ Bu durumda; hükme esas alınan aktüer bilirkişi raporunda 2023 yılı Zorunlu
 
 ## Yargıtay 4. HD 2025/12646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177250300)
+
 2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; temyiz incelemesi sırasında davalı vekili Av. ... tarafından 08.05.2024 tarihli dilekçeyle taraflar arasında ihtiyari arabuluculuk yoluna başvurulduğu belirtilerek dosyaya 08.05.2024 tarihli arabuluculuk son toplantı tutanağının sunulduğu, arabuluculuk anlaşma belgesinin ise dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
 
 Bu itibarla sözü geçen arabuluculuk anlaşma belgesine ilişkin eksiklik giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
 
 ## Yargıtay 4. HD 2025/9138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156763600)
 
 Dairenin 27.01.2025 tarih, 2022/15104 Esas ve 2025/964 Karar sayılı kararı ile davaya konu kaza nedeni ile taraflar arasında düzenlendiği kabul edilen arabuluculuk anlaşmasına ilişkin tutanağın aslı ya da onaylı örneğinin (anlaşma içeren son tutanağı ile birlikte tamamının) gönderilmesi istendiği halde arabuluculuk numarası, uyuşmazlık konusu olayı dahi içermeyen bir sayfadan ibaret son tutanağın gönderilmesi ile yetinildiği, söz konusu eksikliğin tam olarak giderilmediği anlaşılmıştır.
 
@@ -102,21 +122,31 @@ Bu itibarla sözü geçen eksiklik (arabuluculuk anlaşmasına ilişkin tutanağ
 
 ## Yargıtay 4. HD 2025/7748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202996300)
+
 Davaya konu edilen davacının maluliyetinin doğmasına neden olan kaza nedeni ile davacının daha önce arabuluculuğa başvurduğu, 30.04.2021 tarihli anlaşma tutanağı ile 130.000,00 TL tazminatın hüküm altına alındığı ve davacıya ödendiği anlaşılmıştır. Davacı tarafından her ne kadar maluliyetinde meydana gelen artış nedeni ile tazminat talebinde bulunulmuşsa da maluliyetin belirlenmesine ilişkin sağlık kurulu raporunda davacının maluliyetinde artış olduğuna dair bir belirleme yapılmadığı anlaşıldığından, davanın tümden reddi gerekirken kabul kararı verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 5. HD 2025/6840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174546700)
 
 Dosya kapsamında yapılan incelemeye göre uyuşmazlık konusunda arabuluculuk anlaşma belgesine icra edilebilirlik şerhi verilmesi isteminin taşınmazların bulunduğu yer Sulh Hukuk Mahkemelerinden talep edilebileceği anlaşıldığından, uyuşmazlığın Simav Sulh Hukuk Mahkemesince sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 5. HD 2025/6788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150774600)
+
 Dosya kapsamından, uyuşmazlığın taşınmazın devrine ilişkin anlaşma ile sona eren arabuluculuk faaliyetinde anlaşma belgesinin icra edilebilirliğine ilişkin şerhin verilmesi istemine ilişkin olduğu, 6325 sayılı Kanun'un 17/B maddesinin dördüncü fıkrası gereğince söz konusu şerhin taşınmazın bulunduğu yer sulh hukuk mahkemesinden alınacağının düzenlendiği, dosya kapsamından taşınmazın devri konusunda tarafların anlaştıkları taşınmazın Iğdır ili Tuzluca ilçesinde bulunduğu anlaşıldığından, uyuşmazlığın Tuzluca Sulh Hukuk Mahkemesince sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 4. HD 2025/4902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159187400)
+
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, tarafların tahkim başvurusundan önce 20.09.2019 tarihli arabuluculuk anlaşması kapsamında davaya konu uyuşmazlık konusunda anlaşmaya vardığı, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun “Tarafların Anlaşması” başlıklı 18 inci maddesinin 5 inci fıkrasında; “Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz.” hükmünün düzenlendiği, bununla birlikte dosya kapsamında 20.09.2019 tarihli arabuluculuk anlaşmasından sonra davacının maluliyetinde artış olduğuna ilişkin delilin bulunmadığı, dava dilekçesinde de davanın maluliyet artışına ilişkin olduğunun belirtilmediğinin anlaşılmasına göre, usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 12. HD 2025/4589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164174200)
 
 Borçlu hakkında arabuluculuk anlaşma tutanağına dayanılarak başlatılan ilamlı takipte, borçlu vekilinin icra mahkemesine başvurusunda;sair şikayetleri ile birlikte icra emrinde, yapılması istenen iş için işin mahiyetine göre başlama ve bitirme zamanının tayin edilmediğini, icra emrinin usul ve yasaya uygun olmadığını ileri sürerek icra takibinin iptalini talep ettiği, İlk Derece Mahkemesince; takibin dayanağı olan arabuluculuk tutanağında borçlunun yapacağı işler için açıkça bir süre tayin edildiği gerekçesi ile şikayetin reddine karar verildiği, borçlu vekili tarafından istinaf kanun yoluna başvurulması üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği görülmektedir.
 
@@ -126,6 +156,8 @@ Buna göre; takip dayanağı Arabuluculuk Anlaşma Tutanağı’nda işin yapıl
 
 ## Yargıtay 4. HD 2025/2536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132568800)
+
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18 inci maddesinin 5 inci fıkrasında arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamayacağının açıkça düzenlenmiş olmasına göre karar usul ve kanuna uygun olup davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2024/7145 K.
@@ -133,6 +165,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 ## Yargıtay 4. HD 2024/6614 K.
 
 ## Yargıtay 1. HD 2025/1955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148162300)
 
 Dava, vekalet görevinin kötüye kullanılması hukuki nedenine dayalı tapu iptali ve tescil, olmadığı takdirde bedel istemine ilişkin olup İlk Derece Mahkemesince davanın kabulüne; kararın davalılar tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davalıların istinaf isteminin esastan reddine karar verilmiştir. Bölge Adliye Mahkemesi kararı davalılar tarafından temyiz edildikten sonra tarafların 10.03.2025 tarihli “ihtiyari arabuluculuk anlaşma son tutanağı” başlıklı belgeyi dosyaya göndererek eldeki davada karar verilmesine yer olmadığına karar verilmesini talep etmişlerdir.
 
@@ -144,6 +178,8 @@ Somut olayda, tarafların 10.03.2025 tarihli “ihtiyari arabuluculuk anlaşma s
 
 ## Yargıtay 4. HD 2025/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172666500)
+
 Uyuşmazlık Hakem Heyetince, başvuruya konu trafik kazası sebebiyle daha önce arabuluculuk yolu ile davalı tarafından davacıya ödeme yapıldığı, arabuluculuk yoluyla anlaşılan tazminat tutarının davacıya ödendiği, anlaşma belgesinin kesin hüküm niteliğinde olduğu, arabuluculuk yoluyla sona erdirilen bir uyuşmazlığın anlaşmanın zararı tam olarak karşılamadığı gerekçesiyle tekrar yargılama konusu yapılmasının ve yerindelik denetimi talep edilmesinin hukuka aykırı olduğu gerekçesiyle başvurunun reddine karar verildiği, davacı vekilinin karara itiraz etmesi üzerine İtiraz Hakem Heyetince 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18 inci maddesinin 5 inci fıkrası uyarınca arabuluculukta anlaşma sağlanan hususlarda dava açılamayacağı gerekçesiyle davacı vekilinin itirazının reddedildiği, kararın davacı vekilince temyiz edildiği anlaşılmıştır.
 
 Somut olayda, 04.05.2018 tarihinde meydana gelen trafik kazası nedeniyle davacının yaralanarak malul kaldığı, davacı ile davalı ... arasında 23.05.2022 tarihinde arabuluculuk anlaşmasının imzalandığı, söz konusu anlaşma gereğince davalının davacıya 04.06.2020 tarihinde 152.400,00 TL tazminat ödemesi yaptığı, dava dilekçesinde 23.05.2022 tarihli arabuluculuk anlaşma belgesinin düzenlendiği tarihten sonra davacının maluliyetinde artış olduğu gerekçesiyle bakiye tazminat talep edildiği, ancak davacı tarafça dosyaya sunulan ... Üniversitesi Tıp Fakültesi Araştırma Uygulama Hastanesi Adli Tıp Anabilim Dalı Başkanlığının 27.09.2021 tarihli raporunda davacının maluliyetinin arabuluculuk anlaşmasının düzenlendiği 23.05.2022 tarihinden sonra arttığına ilişkin bir değerlendirmenin yapılmadığı anlaşılmıştır.
@@ -152,6 +188,8 @@ Somut olayda, 04.05.2018 tarihinde meydana gelen trafik kazası nedeniyle davac�
 hesaplanması gerekirken yazılı olduğu şekilde hüküm tesis edilmiş olması doğru olmamıştır. Kararın bu nedenle bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2025/197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157314500)
 
 Davacı taraf, davaya konu kazadaki yaralanmasından kaynaklanan maluliyetin zaman içinde arttığı (gelişen durum olduğu), arabuluculuk anlaşmasından sonraki artıştan kaynaklanan zarardan da davalının sorumlu olduğu iddiasıyla eldeki davayı açmış; Hakem Heyetleri tarafından davacının arabuluculuk anlaşma belgesi ile davalıdan tazminatı aldığı, maluliyette gelişen duruma ilişkin bir tespitin sunulan raporda yer almadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
@@ -163,26 +201,38 @@ Açıklanan nedenlerle; taraflar arasındaki ihtiyari arabuluculuk dosyasında %
 
 ## Yargıtay 4. HD 2024/12591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139367300)
+
 Dosyaya sunulan İhtiyari Arabuluculuk Tutanağına göre, tarafların Sigorta Tahkim Komisyonu'nun 2021.E.287303 sayılı tahkim dosyası nedeniyle anlaştığı ve 22.06.2022 tarihli anlaşma belgesinin düzenlendiği, taraflar arasında evvelce uyuşmazlığın arabuluculuk yoluyla çözümlendiğinin anlaşılmasına göre bu hususun İtiraz Hakem Heyetince değerlendirilmesi gerekirken yazılı olduğu şekilde hüküm tesisi doğru görülmemiş, kararın bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2024/10427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114544500)
 
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, ihtiyari arabuluculuk anlaşma tutanağında başvuran tarafça ömür boyu bakıcı gideri haklarının saklı tutulmasına, başvurunun usulüne uygun olmasına, maluliyet raporunun mevzuata uygun düzenlenmesine, hesaplama yönteminde hata bulunmamasına, müterafik kusur ile hatır taşıması indirimi uygulanmamasında ve vekalet ücreti takdirinde isabetsizlik bulunmamasına, göre usul ve kanuna uygun olup temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2024/10082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101983900)
+
 Arabuluculuk anlaşma belgesi, arabuluculuk tutanağı ödeme belgeleri ve ekleri evrakların dosya arasında bulunmadığı görülmektedir.
 
 ## Yargıtay 4. HD 2024/8495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097295100)
 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, tarafların arabuluculuk faaliyeti sonunda anlaşmaya varmış olmaları ve anlaşmaya varılan hususlar hakkında dava açmanın mümkün olmamasına, dosyaya sunulan Tepecik Eğitim ve Araştırma Hastanesinden alınan 22.03.2021 tarihli maluliyet raporunda davacının artan maluliyetine dair bir tespitin bulunmamasına göre karar usul ve kanuna uygun olup davacı vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2024/8195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115128300)
+
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; tahkime başvuru öncesi arabuluculuk yoluna başvurulduğunu ve arabuluculuk faaliyeti neticesi bir anlaşma sağlandığını, anlaşma gereği davalı tarafça o anki başvuran vekiline 11.000,00 TL ödeme yapıldığı konularında taraflar arasında bir ihtilaf mevcut olmadığını, başvuru dilekçesinde başvuran vekili maluliyet artışından söz etmeksizin oluşan kaza sebebiyle müvekkilinin yaralandığını ve oluşan maluliyeti nedeniyle davalıdan sürekli ve geçici iş göremezlik tazminatı talep ettiklerini, fakat davalı tarafça sunulan cevap dilekçesine karşı sunduğu beyan dilekçesinde, arabuluculuğa başvurulduğunda alınan raporda başvuru sahibinin maluliyet oranının %2 olarak saptanmış olduğunu, sundukları maluliyet raporunda ise %5 maluliyet oranı, %7,2 meslekte kazanma gücü kaybı oranı ve 120 gün geçici iş göremezlik süresi tespit edildiğini, müvekkilinin artan zararı mevcut olup zararın yargılama sırasında ortaya çıkacağını ileri sürerek talepte bulunduğunu, başvuran tarafça başvuru dilekçesinde ileri sürülmeyen artan maluliyet dayalı zararın cevaba cevap dilekçesinde ileri sürüldüğünü, dosyaya başvuran tarafça ibraz edilmiş olan
 maluliyet raporunun artan maluliyet oranını değil, başvuru sahibinde kaza sebebiyle oluşan maluliyet oranını tespit eder nitelikte olduğunu, ayrıca, Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18 inci maddesinin 5 inci fıkrasındaki yeni düzenlemeye göre, arabuluculuk faaliyeti sonunda anlaşmaya varılması halinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamacağından, tarafların kabulünde olduğu üzere sürekli iş göremezlik ve geçici iş göremezlik tazminatı konusunda, öncesinde arabuluculuğa başvurulmuş olup, anlaşma sağlanmış ve davalı tarafça 11.000,00 TL tazminat ödemesi yapılmış bulunduğundan, ilam niteliğindeki anlaşma belgesi uyarınca, getirilen dava açma yasağı gözetilerek, dava şartlarından olan hukuki yarar yokluğu nedeniyle davalı ... şirketinin Uyuşmazlık Hakem Heyeti kararına yaptığı itirazın kabulüne, itiraza konu kararın kaldırılmasına, başvurunun usulden reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/8056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112881900)
 
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile, itiraza konu kararda belirtildiği üzere taraflar arasında 04.11.2020 tarihinde ilam niteliğinde Arabuluculuk Son Oturum Tutanağının düzenlendiği, tarafların geçici ve sürekli iş göremezlik, tedavi giderleri, diğer tüm maddi zararlar ve ferileriyle yargılama gideri üzerinde anlaştığı, tutanakta davacının engel oranına yer verilmediği, davacının dosyaya sunduğu Dokuz Eylül Üniversitesi Tıp Fakültesi Araştırma Uygulama Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan 15.09.2021 tarihli rapora göre davacının kazadan kaynaklanan maluliyetinin %23 oranında olduğu, tarafların anlaştığı tarihte engel oranının %23’ten daha az olduğunun ve uzlaşma tarihinden sonra davacının maluliyetinin arttığının somut olarak ispatı gerektiği, buna ilişkin somut delilin davacı tarafça sunulmadığı gerekçesiyle davacı vekilinin itirazının reddine karar verilmiştir.
 
@@ -195,5 +245,7 @@ Somut olayda, 14.07.2020 tarihinde meydana gelen trafik kazası nedeniyle davac�
 Şu durumda İtiraz Hakem Heyeti'nce; davacının 04.11.2020 tarihli arabuluculuk anlaşmasından önceki ve sonraki eksik tüm tedavi evrakları temin edilerek, Dokuz Eylül Üniversitesi Tıp Fakültesi Araştırma Uygulama Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan 15.09.2021 tarihli rapor da irdelenerek, davacının 03.12.2020 tarihinde geçirdiği ameliyat sonrasında maluliyetinde gelişen bir durum olup olmadığının değerlendirilmesi için Adli Tıp Kurumu veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümlerinden davacının güncel muayenesi de yapılmak suretiyle olay tarihinde yürürlükte olan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun ayrıntılı, gerekçeli ve denetime elverişli rapor alınarak sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesis edilmiş olması doğru değildir. Kararın bu nedenle bozulması gerekir.
 
 ## Yargıtay 4. HD 2024/5644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107985600)
 
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, 6235 sayılı Arabuluculuk Kanunu 18/(5) inci maddesi uyarınca arabuluculuk anlaşması yapılması sebebiyle dava açılamayacağı düzenlenmesine göre davacılar vekilince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.

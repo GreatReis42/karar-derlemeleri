@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638618700)
+
 İİK’nın 134. maddesinin 2. fıkrasında “…İhalenin feshini, Borçlar Kanununun 226 ncı maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler. İlgililerin ihale yapıldığı ana kadar cereyan eden muamelelerdeki yolsuzluklara en geç ihale günü ıttıla peyda ettiği kabul edilir. İhalenin feshi talebi üzerine tetkik icra mahkemesi talep tarihinden itibaren yirmi gün içinde duruşma yapar ve taraflar gelmeseler bile icap eden kararı verir…” hükmü yer almaktadır.
 
 İhalenin feshi şikâyet yolu ile istendiğinden ve şikâyet bir dava olmadığından ihalenin feshinde davadaki anlamda "davacı" ve "davalı" taraf yoktur. İhalenin feshi talebinde, (ihalenin feshini isteyen dışındaki) ilgililerin (özellikle borçlunun, alacaklının, alıcının) karşı taraf olarak gösterilmesi gerekir. Fakat, ihalenin feshi talebi bir dava olmadığından, ihalenin feshi talebinde diğer ilgililerin tümünün karşı taraf olarak gösterilmemiş olması, ihalenin feshi talebinin reddini gerektirmez. İcra mahkemesi diğer ilgilileri de duruşmaya davet ederek onlara savunma (görüşlerini bildirme) imkânını vermelidir (Kuru, B.: İcra ve İflas Hukuku El Kitabı, Ankara 2013, s. 716,717).
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Şikâyette karşı tarafın, medeni usul hukuku anlamında taraf niteliğine sahip olmaması nedeniyle tarafların yanlış belirtilmiş veya hiç belirtilmemiş olmasının bir önemi yoktur. İcra mahkemesi şikâyet üzerine takip dosyasını getirerek şikâyetle ilgili olan kişileri belirlemeli ve gerektiğinde bu kişileri duruşmaya çağırıp görüşlerini almalı ve varsa delillerini incelemelidir. Şikâyet konusu işlem hakkında bazı iddia ve defilerde bulunabilecek veya belge ibraz edebilecek kişiler şikâyetle ilgilidirler. Bu kişilerin belirlenmesi ise icra mahkemesine aittir. Bu nedenle şikâyette Hukuk Muhakemeleri Kanunu (HMK)’nun 124. maddesinde düzenlenen iradi taraf değişikliğinin de uygulama alanı bulması mümkün değildir (Pekcanıtez, H./ Simil, C.: İcra İflas Hukukunda Şikâyet, İstanbul 2017, s. 263).
 
 ## Yargıtay HGK 2019/837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520463000)
 
 Yerel Mahkemece; şikâyete konu menkul malların haczine ilişkin prosedürün İİK'nın 78 ve devamı maddelerine göre sürdürüldüğü, İİK'nın 85. maddesinin 1. fıkrası gereğince menkullerin haczedilebilmesi için ya borçlunun kendi yedinde veyahut üçüncü şahıs nezdinde bulunmasının zorunlu olduğu, bu iki koşul tahakkuk etmeden borçluya ait olduğundan bahisle menkul haczinin gerçekleştirilemeyeceği, malın borçluya ait olması hâlinde icra müdürünün İİK'nın 85. maddesinin 1. fıkrası gereği borcu karşılayacak şekilde ve silsileyi izleyerek haciz gerçekleştirebileceği, malın borçluya ait olmaması hâlinde ise icra müdürlüğünün mülkiyet hakkını ağır bir şekilde çiğneyerek olur olmaz ve hukuka aykırı hacizler yaparak bireyi gereksiz yere mahkemelere başvurarak hak aramak zorunda bırakmasının mümkün olmadığı, anılan Yasa'nın üçüncü kişilere istihkak sav ve dava hakkını bahşetmiş olmasının üçüncü kişilere ait olduğu sunulan bir çok kanıt veya argümanla sabit olan menkullerin talep gibi haczine olanak tanımadığı, istihkak iddiası ve haciz talebi arasındaki dengenin veya yarışın sunulan belgeler üzerinden icra müdürlüğü tarafından sağlıklı ve sabırlı bir şekilde yönetilmesinin zorunlu olduğu, haciz
 tutanağı ile de sabit olduğu üzere üçüncü kişinin sunmuş olduğu bilgi ve belgelerin dikkate alınıp değerlendirilmek suretiyle alacaklının haciz talebini reddeden memurluk işleminin yerinde olduğu gerekçesiyle şikâyetin reddine evrak üzerinden karar verilmiştir.
@@ -38,6 +42,8 @@ tutanağı ile de sabit olduğu üzere üçüncü kişinin sunmuş olduğu bilgi
 İcra daireleri icra hâkimliklerinin daimi gözetimi ve denetimi altında olup, işlemlerine karşı icra mahkemelerine şikâyet yoluna başvurulur. Şikâyet, icra dairelerinin icra hukukuna aykırı olan ve hadiseye uygun bulunmayan işlemlerinin iptali ve düzeltilmesini veya yerine getirilmeyen ya da sebepsiz sürüncemede bırakılan bir hakkın yerine getirilmesini sağlamak için kabul edilmiş bir kanun yoludur. Müdürlük kararlarının değiştirilmesi ya da iptali şikâyet yoluyla icra mahkemesinin kararıyla olanaklı kılınmıştır. İİK'nın 5. maddesi uyarınca icra memurlarının görevleri sırasında ve görevleri nedeniyle kusurlarından doğan tazminat davaları idare aleyhine açılır. Devlet zararın meydana gelmesinde kusuru bulunan görevlilere rücu edebilir.
 
 ## Yargıtay HGK 2019/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520454300)
 
 Üçüncü kişi, ikinci haciz ihbarnamesinin kendisine tebliğinden itibaren yedi gün içinde bu ihbarnameye itiraz edebilir (m.89/III c.2). Bu itirazın yapılması da, birinci haciz ihbarnamesine itirazdaki gibidir. Üçüncü kişi haciz ihbarnamesine süresi içinde itiraz ederse İİK'nın 89. maddesinin 4. fıkrasına göre alacaklı üçüncü kişinin verdiği cevabın aksini icra mahkemesinde ispat ederek üçüncü kişinin aynı Kanun'un 338. maddesinin 1. fıkrasına göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Üçüncü kişi, tebliğinden itibaren yedi gün içinde ikinci haciz ihbarnamesine de itiraz etmez ise borcun zimmetinde sayılması kesinleşir (Kuru, s. 465 vd.) ve üçüncü kişiye üçüncü haciz ihbarnamesi gönderilir. Üçüncü haciz ihbarnamesi, ikinci haciz ihbarnamesine süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü kişiye onbeş günlük süre içinde menfi tespit davası açması aksi takdirde zimmetinde sayılan borç ile yedinde sayılan malı zorla alınacağının bildirilmesidir.
 Haciz ihbarnamesi ile haczedilemeyecek hak ve alacakların haciz ihbarnamesine yazılması durumunda üçüncü kişi 1. ve 2. haciz ihbarnamelerine itiraz etmemiş olsa dahi borç zimmetinde sayılamaz ve üçüncü kişiye üçüncü haciz ihbarnamesi gönderilemez.
@@ -51,6 +57,8 @@ SONUÇ: Şikâyetçi üçüncü kişi vekilinin temyiz itirazlarının kabulü i
 
 ## Yargıtay HGK 2019/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520424400)
+
 İlk haciz sahibi alacaklının koydurmuş olduğu ilk hacze ondan sonra aynı malı haczettiren alacaklılar, kanunun aradığı şartlar var ise iştirak edebilirler. Hacze iştirak iki çeşit olup, hacze adi iştirak İİK’nın 100. maddesinde, hacze imtiyazlı iştirak ise İİK’nın 101. maddesinde düzenlenmiştir. Hacze adi iştirak talebi hakkında ilk haczin konulduğu takibin yapıldığı icra müdürü, İİK’nın 100. maddesindeki hacze iştirak şartlarının mevcut olup olmadığını inceleyerek bir karar verir. İcra müdürünün kararı olumsuz ise iştirak talebinde bulunan alacaklı, icra müdürünün kararı olumlu ise ilk haciz sahibi alacaklı buna karşı şikâyet yoluna başvurabilir. Hacze iştirake rağmen diğer alacaklılar alacaklarını tamamen alabiliyorlar ise şikâyet yoluna başvurmakta hukuki yararları yoktur. Bu alacaklılar ancak pay cetveli düzenlendikten sonra alacaklarına kavuşamamış iseler hacze iştirak talebinin kabul kararını şikâyet etme hakkına sahiptirler (İİK m.142/son). Bu nedenle haciz koyduran alacaklıların sıra cetveli düzenlenmesinde hukuki yararları vardır.
 
 …
@@ -58,6 +66,8 @@ SONUÇ: Şikâyetçi üçüncü kişi vekilinin temyiz itirazlarının kabulü i
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2019/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387700)
 
 Yerel Mahkemece;
 Yargıtay’ın yerleşik içtihatları ve görüşüne göre, bir senedin teminat senedi vasfını taşıyabilmesi için ya senet üzerinde neden teminat verildiği ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirleneceği, aksi hâlde senedin teminat senedi vasfını taşımayacağı, bu nedenledir ki; teminat senedi vasfını taşımayan senedin bono niteliğinde olacağı ve kambiyo senetlerine özgü haciz yolu ile takip konusu edilebileceği, senette ya da başka bir belge ile teminatın ne için verildiğinin belirlenmesi durumunda teminat senedinin kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilemeyeceği, genel haciz yolu ile takip yapılabileceği ya da bir alacak davasına konu edilebileceği, somut olayda takip dayanağı belgenin kambiyo senedi vasfında olduğu, takip alacaklısı ve takip borçlusu arasında ipotekli bir borç ilişkisi mevcut bulunsa da alacaklının tahsilde tekerrüre meydan vermemek kaydı ile isterse bonoyu kambiyo senetlerine mahsus takip yolu ile takipte icra takibine konu edebileceği veya ipoteğin paraya çevrilmesi yolu ile icra takibi başlatabileceği, aradaki kredi borcu ilişkisinin münhasıran takip dayanağı belgeyi kambiyo
@@ -75,6 +85,8 @@ Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düz
 
 ## Yargıtay HGK 2015/1135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113418900)
+
 İcra ve İflas Kanunu'nun 16 ncı maddesine göre (Kanunla çözümü genel veya özel mahkemelere bırakılmış dava ve işler ayrık tutulmak üzere) icra ve iflas dairelerinin yaptığı muameleler hakkında, bunların kanuna aykırı olmasından veya olaya uygun bulunmamasından dolayı icra mahkemesine şikâyet yolu ile müracaat edilebilir. Müracaat hakkı kural olarak icra dosyasının tarafları olan alacaklı ve borçluya aittir; istisnai durumlarda hakları haleldar olan üçüncü kişilerin şikâyet yoluna başvurmaları da mümkündür.
 
 …
@@ -82,6 +94,8 @@ Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düz
 S O N U Ç : Şikâyetçi Y.. S.. vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2010/107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76712100)
 
 Yerel Mahkemece; borçlu tarafın aracı tevdii mahallinden alması konusunda bir karar bulunmadığını borçlunun yedieminden aracı alma mükellefiyeti bulunmadığı gibi yediemine teslim eden tarafın da davalılar olmadığı gerekçeleri ile icra müdürlüğü işlemine yönelik şikayetin reddine karar verilmiş; Özel Daire metni yukarıda bulunan ilamla, bu kararı bozmuştur.
 
@@ -222,6 +236,8 @@ Otel lehine tesis edilmiş 2. derece 10.000.000 Euro bedelli ipotek bulunduğu, 
 Davalı/borçlunun temyiz isteminin kısmen kabulü ile Denizli Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 15.10.2025 tarih ve 2025/31 E.-2025/321 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2026/1509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208859100)
 
 12.09.2018 tarihli Resmi Gazete'de yayınlanan Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Kararda Değişiklik Yapılmasına Dair Cumhurbaşkanı Kararı, 06.10.2018 tarihli Resmi Gazete'de Yayınlanan Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Karara İlişkin Tebliğ'de Değişiklik Yapılmasına Dair Tebliğ, 16.11.2018 tarihli Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Karara İlişkin Tebliğ'de Değişiklik Yapılmasına Dair Tebliğ ile T.C. Hazine ve Maliye Bakanlığı'nın 13.10.2020 tarihli Duyurusu ve meri yasal mevzuat birlikte değerlendirilmelidir…” şeklindeki gerekçe kamu düzeni nedeniyle re’sen dikkate alınmışsa da bu hususun borçlu tarafından süresiz şikayet yoluyla ya da itiraz dilekçesiyle ileri sürülmesi gerekir ve beklenir. Somut olayda borçlunun böyle bir şikayeti ve itirazı yoktur. Bu yön süresiz şikayete tabi ise de mahkemece kamu düzeni nedeniyle re'sen dikkate alınamaz(Zira Dairemizin 23.10.2024 tarih, 2024/3543 Esas-2024/8975 Karar, 23.10.2024 tarih, 2024/3544 Esas-2024/8974 Karar, 25.06.2025 tarih, 2025/3586 Esas-2025/4882 Karar, 25.09.2025 tarih, 2025/3664 Esas-2025/5651 Karar sayılı kararları benzer niteliktedir.).
 

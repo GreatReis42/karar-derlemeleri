@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/2653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116854500)
+
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; dosyaya sunulan fotoğraflardan davacının bir dönem araç kiralama işi yaptığı anlaşılmakta ise de dosyaya sunulan bilgi ve belgelerden aracın kaza sırasında kiralık olarak kullanıldığının somut olarak anlaşılmadığı, kazayı yapan kişinin araç bakım servisi işi ile iştigal ettiği, aracın davacı tarafından kazayı yapan kişiye kiralanmış olduğuna dair somut delil bulunmadığından poliçe gereğince muafiyet uygulanamayacağı, davacı vekilinin itirazının bu nedenle yerinde olduğu, davacının kısmi dava açmakta hukuki yararının bulunduğu, Sigorta Tahkim Komisyonuna başvuru için arabuluculuk şartının söz konusu olmadığı, davalının KDV'den sorumlu olduğu, hükme esas alınan bilirkişi raporunun ayrıntılı, gerekçeli ve denetime elverişli olduğu, davacının ekspertiz ücreti talebi bulunmadığı, Uyuşmazlık Hakem Heyetince vekaletname harcına hükmedilmediği, avans faizine hükmedilmesinin yerinde olduğu, davacı yararına tam ve nispi vekalet ücretine hükmedilmesi gerektiği gerekçeleriyle davalı vekilinin itirazının reddine, davacı vekilinin itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının kaldırılmasına, başvurunun kabulü ile
 45.231,99 TL hasar bedeli ve 2.625 TL ikame araç bedeli olmak üzere toplam 47.856,99 TL maddi tazminatın 15.01.2021 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 

@@ -44,6 +44,8 @@ Yukarıda yapılan açıklamalar ışığında; bedelsizlik definin lehtara kar�
 
 ## İzmir BAM 11. HD 2026/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201794300)
+
 Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; davanın bedelsizlik iddiasına dayanan menfi tespit istemine ilişkin olmasına, senede karşı ileri sürülen her türlü iddia ve def'inin yazılı delille kanıtlanması zorunlu olup ispat külfeti davacı üzerinde ise de senedin ihdas nedeninin talil edilmiş olması nedeniyle ispat külfetinin davalı üzerine geçmiş olmasına, davalı tarafça ispat külfetinin davacı hesabına gönderilen paralara ilişkin delillerle kısmen yerine getirilmiş olmasına, 3.kişiler hesabına gönderilen paralar nedeniyle davacının sorumlu tutulmamasında bir isabetsizlik olmamasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, taraf vekillerinin istinaf itirazları yerinde görülmemiştir.
 
 …
@@ -51,6 +53,8 @@ Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; davanın bed
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208352400)
 
 Davacı vekili; Müvekkili ile davalı arasında 10.07.2012 tarihli protokol imzalandığını, taraflar arasında daha önceden kurulan ... (... ile ... arasında) Adi ortaklığı tarafından ...'nin Rize ...'daki ...
 
@@ -66,12 +70,16 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 3. HD 2026/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192999400)
+
 Soruşturma sayılı dosyası yönünden şikayetin bedelsiz senedin kullanılması suçuna ilişkin olduğu, çekin bedelsiz olup olmadığının eldeki davanın konusu olduğu, Ankara Batı CBS'deki soruşturma yönünden ise şikayetin motora zorla el konulması nedeniyle hırsızlık suçundan yapıldığı ve yine bedelsiz çekin kullanılmasına ilişkin olduğu, belirtildiği gibi davacının iddiasının çekin ödenen avans bedeli karşılığında verildiği yönünde olduğu bu sebeple davalının kendisine ait olduğu anlaşılan motora/araca zorla el konulmasının çekin bedelsizliğini gerektirmeyeceği, tanık beyanlarının da dava konusu çekin bedelsiz olduğu yönünde bir sonuca gidilmesine katkısının bulunmadığı, tüm bu sebeplerle davacının dava konusu çekin bedelsiz olduğunu ispatlayamadığı..." gerekçeleriyle davanın reddine karar verilmiştir.Karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur.Davacı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; kararın hatalı değerlendirme sonucu verildiğini, dosya kapsamından da görüleceği üzere davalı taraf belinde silahla birlikte yanında getirdiği bir kaç kişi ile beraber müvekkilinin dükkanına gelerek müvekkilinin kendilerine borcu olduğunu
 belirterek aynı gün ödemesi için müvekkilini tehdit ettiklerini, müvekkilinin yanında silah bulunması sebebiyle tehlikeyi savuşturabilmek adına teminat çekini zorla vermek durumunda kaldığını, ertesi gün çekin bedeli dosyadaki tanık ve müvekkilinin iş arkadaşı olan ...'in hesabından davalının hesabına EFT işlemi yapılarak ödendiğini, olayla ilgili soruşturmanın devam ettiğini, çekin müvekkilinin iradesi sakatlanarak (tehdit) zorla alındığını, dava dilekçemizdeki "davalıdan avans ödemesi karşılığında teminat olarak verilen çek" beyanından kastın tarafların arasındaki araç tamiri işi anlaşmasının bozulmasından sonra davalının başta verdiği avansı geri iade istemesi sebebiyle müvekkilinin dükkanını silahla basıp tehdit ederek aldığı çekten ibaret olduğunu, delillerin değerlendirilmediğini ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir.Dava, davacı tarafından ciro edilerek davalıya verilen 210.000,00 TL bedelli çekten çekin bedelsiz olduğu iddiasına dayalı menfi tespit talebine ilişkindir.Davacı, davalıya ait motorun tamiri ve tadilat tamirat ve yenilemesi için anlaşma yapıldığını, davalıya dava konusu çekin teminat olarak verildiğini, aralarında ihtilaf doğduğunu,
 davalının ödemenin iadesi ile aracın teslimini talep ettiğini, davalıya ödeme yapıldığını, davalının yanındaki kişilerle beraber gelerek araç ve motoru zorla aldığını,davalıya banka havalesi yoluyla 199.500,00 TL ödeme yapıldığını, çekin iade edilmediğini, çekin teminat amacıyla verilmiş olduğunu ileri sürmektedir.Davalı ise, araç tamiri için davacı ile anlaşma yapıldığını, davacının bu iş için 300.000,00 TL civarında hem para aldığını hem de belirlediği 3.kişilere göndertmek suretiyle paralar harcattığını, aracın tamir edilmediğini, birçok parçanın aracın üstünde olmadığını, aralarında hesap gördüklerini, hem gönderilen paralar hem de araçta bulunmayan parçaların ederinin yaklaşık 500.000,00 TL'yi bulduğunu, anlaşma yoluna giderek199.500,00 TL para iadesi yaptığını, kalan zarar için de ilgili çeki cirolayarak verdiğini savunmaktadır.Dosya kapsamından davacının dava dilekçesinde çekin davalıya tamir sözleşmesi ile teminat olarak verildiğinin ileri sürüldüğü, bilahare bu beyanın davalının yanındakilerle gelerek çekin zorla alındığı şeklinde değiştirildiği, çek bedeli ile davalının çek karşılığı yaptığını ileri sürdüğü ödemenin miktar olarak örtüşmediği, çekin teminat senedi olarak
 verildiğinin ispat edilemediği, bedelinin ödenmek suretiyle bedelsiz kalıdğı noktasında da tanık beyanı hariç delil sunulamadığı anlaşılmış olmakla mahkemesince kararda belirtilen sebeplerle yazılı şekilde karar verilmesi isabetlidir.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirilmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 16. HD 2026/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196104900)
 
 MAHKEME KARARI: Gebze Asliye Ticaret Mahkemesi 21/02/2024 tarihli 2017/918E. - 2024/146 K. sayılı kararıyla; "...Gebze .... İcra dairesinin ... Esas ve ...
 Esas sayılı dosyalarında takibe konu 25.000,00 TL miktarlı, 28/02/2017 tanzim tarihli, 28/04/2017 vade tarihli senetlerden birinin bedelsiz kaldığı-sözleşmeye aykırı olarak kullanıldığı, diğerinin ise teminat amaçlı olduğu davacı tarafça iddia edilmekte olup, davacı tarafın bu iddialarını ispat yükünün yine davacı üzerinde olduğu ve iddialarının ancak yazılı delille ispatlanabileceği, davacı tarafın ispat yükünü yerine getirmediği, dosyada iddiaları ispatlar nitelikte yazılı delil bulunmadığı, bekletici mesele yapılan, davalıların şüpheli olduğu soruşturma dosyasının kovuşturmaya yer olmadığına yönelik karar ile sonuçlandığı ve kesinleştiği, Mahkememizce davacı tarafa yemin delili hatırlatılmış olup, davacı vekili tarafından sunulan 22/11/2023 tarihli yemin metni tebliğ edilerek, duruşmada hazır bulunan davalı ... duruşmaya katılarak yemini eda etmiş olup, sonuç itibariyle davacının iddiasını kesin delillerle ispat edemediği dikkate alınarak davanın reddine, davacının davayı kötü niyetli olarak açtığı davalılar tarafından ispat edilemediğinden, davalıların kötüniyet tazminatı istemlerinin reddine..." karar verildiği görülmüştür.
@@ -81,6 +89,8 @@ Esas sayılı dosyalarında takibe konu 25.000,00 TL miktarlı, 28/02/2017 tanzi
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195745100)
 
 Davacı vekili istinaf dilekçesinde özetle; davaya konu olan İstanbul 30.İcra Müdürlüğünün ... E.takibinin alacaklısı ... olarak takibe geçildiğinden davada muhatabın ... olduğunu, ... adına açılan takibin mesnedi ...
 
@@ -121,6 +131,8 @@ Somut olayda; kural olarak bononun bedelsizliği iddiasını ispat yükünün bo
 
 ## İstanbul BAM 16. HD 2026/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193702700)
+
 Davacı vekili istinaf dilekçesinde; mahkemece ispat külfetinin hatalı değerlendirildiğini, para alışverişi olmadığını, ilişkiyi kabul etmediklerini, davalı alacaklı olduğunu ispatlayamadığını beyanla ilk derece mahkeme kararının kaldırılmasını talep etmiştir.
 
 …
@@ -159,6 +171,8 @@ Davacıların İlk Derece Mahkemesi kararına ilişkin istinaf başvurularının
 
 ## İstanbul BAM 16. HD 2026/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192337200)
+
 MAHKEME KARARI: İstanbul ... Asliye Ticaret Mahkemesi.../06/2024 tarihli 2022/... E. - 2024/... K. sayılı kararıyla; "...Menfi tespit davasında davacı borçlunun senetteki ihdas nedenini değiştirmesi (taliletmesi) durumunda ispat yükü davacı borçlu üzerindedir. İnkar edilmeyen ve fakat başka bir nedenle hukuki ilişkinin geçersizliğine yahut son bulduğuna dair iddialarla açılan menfi tespit davasında ispat yükü davacı borçluya aittir. Hata, hile, tehdit, bedelsizlik, ödeme, ibra, takas, avans, teminat iddiasının davacı borçlu tarafından ispat edilmesi gerekir. Kambiyo senedi hamiline karşı kötü niyetli iktisabın ispatından evvel, lehtar yönünden bedelsiz olduğunun senede karşı senetle ispat kuralı çerçevesinde davacı borçlu tarafından ispatı gerekir. Kısaca senedin anlaşmaya aykırı doldurulduğunu iddia eden davacı borçlunun iddiasını ispat etmesi gerekir. Dosyada bulunan taraf beyanları, soruşturma ve kovuşturma dosyalarındaki taraf ve tanık beyanları göz önüne alındığında davacının aksine iddialarını ispat edecek dosya içerisinde başkaca bir delil ve belge mevcut değildir. Bu nedenlerle, davacı tarafın ispat edilmeyen davasının reddine..." karar verildiği görülmüştür.
 
 …
@@ -173,6 +187,8 @@ Zira bir kambiyo senedine bağlı her çeşit iddiaya karşı ileri sürülen ve
 
 ## Sakarya BAM 7. HD 2026/63 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190572700)
+
 Davalı ... vekili cevap dilekçesi ile; müvekkilinin iyi niyetli üçüncü kişi olduğunu, çekin karşılıksız olduğunu, çekin Mümsan şirketine ait olmadığını, kambiyo senedinin mücerretlik ilkesi gereğince sebepten müjerret olduğunu beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -186,6 +202,8 @@ Somut olayda; dosyaya gelen bilirkişi raporuna göre davacının tek ortağı v
 hatırlatılmasına rağmen anılan delili kullanmadığı da anlaşıldığından davacının iddiasını ispat edemediği anlaşıldığından mahkemece davanın reddine karar verilmesi isabetlidir.
 
 ## Adana BAM 9. HD 2026/28 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191446900)
 
 Davacı vekilinin dava dilekçesinde özetle; Müvekkilinin ev hanımı olduğunu, müşterek evini internet üzerinden satışa çıkardığını, kendisini emlakçı olduğunu söyleyen ... isimli şahısın emlakçı dükkanına giderek ev ile ilgili görüşme yaptıkları esnada ...'ın eşi ... hanımla da tanıştıklarını, ... hanım'ın eşi ile boşanma aşamasında olduğunu, çocuğu evlatlık vermek istediğini söylediğini, bunun üzerine başka bir gün ...’ın eşinin kullanıldığı telefonu konuşmak için aradığında telefona ...'ın bu telefonu kendisinin kullandığını belirttiğini ve sohbet esnasında durumundan eşinin kendisine bahsettiğini, üzüldüğünü belirten ...'ın bu konu ile ilgili olarak kendisine yardımcı olabileceğini belirttiğini, tanıdığı hastane ve doktor olduğunu, kendisinin çocuğu alacak bir aile bulması halinde ölüm raporu alabileceğini ve sonra aileye çocuğu verebileceğini, ancak bunun masrafları olduğunu, masrafları karşılaması gerektiğini, alacak kişilerin vazgeçmesi halinde doktorlar ve işi yapanların güvence istediğini, bu ne denle senet vermeleri gerektiğini söylediğini bunun üzerine kendisinin boş senet imzalayarak verdiğini, dava sonra ...'ın kendisi hakkında ....
 

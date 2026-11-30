@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/1369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145812100)
+
 13.04.2023 son ödeme tarihli ek tüketim fatura bedelinin 577.144,62.-TL olarak hesaplandığı, bu hesaplamanın kaçak elektrik tüketimi miktarı ve tahakkuk hesabına ilişkin Yönetmelikte tanımlanan yöntemlere uygun olduğu anlaşılmakla bilimsel, denetime açık ve hüküm kurmaya elverişli bilirkişi raporu doğrultusunda davanın kısmen kabul kısmen reddi ile davalıların... sayılı takip dosyasına yapmış olduğu itirazın kısmen iptali ile takibin (82.704,63+577.144,62) 659.849,25 TL asıl alacak, 341,01-TL gecikme faizi ve 61,38-TL KDV olmak üzere toplam 660.251,64-TL üzerinden devamına, asıl alacağa takip tarihinden itibaren avans faizi uygulanmasına, fazlaya ilişkin istemin reddine, asıl alacak likit olmayıp, alacak miktarının tespiti yargılama yapılmasını gerektirdiğinden icra inkar tazminat isteminin reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçeleriyle davanın kısmen kabul kısmen reddi ile,1-Davalıların ... sayılı takip dosyasına yapmış olduğu itirazın kısmen iptali ile takibin (82.704,63+577.144,62) 659.849,25 TL asıl alacak, 341,01-TL gecikme faizi ve 61,38-TL KDV olmak üzere toplam 660.251,64-TL üzerinden devamına, asıl alacağa takip tarihinden itibaren
 avans faizi uygulanmasına, …
 
@@ -45,6 +47,8 @@ Taraf vekillerinin istinaf başvurularının ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182520500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "İstanbul BAM 43 Hukuk Dairesinin karar ilamı doğrultusunda, ...an ek rapor alınmıştır.
 
 …
@@ -63,6 +67,8 @@ Davacı vekilinin katılma yolu ile sunduğu istinaf başvurusunun HMK'nın 353(
 
 ## İstanbul BAM 13. HD 2025/1345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170353700)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka ile davalılar arasında akdedilen genel nakdi ve gayri nakdi kredi sözleşmesine istinaden davalı tarafa kredi kullandırıldığını, davalı borçluların ödemekle yükümlü olduğu tutarları ödemeyerek sözleşme hükümlerine aykırı davrandığını,bu nedenle davalıların kredi hesaplarının kat edilerek Eyüp 8 Noterliğinin 21.04.2014 tarih ve ... yevmiyeli ihtarnamesinin davalılara tebliğ edildiğini, tebliğe rağmen borcun ödenmediğini, borçlular aleyhine İstanbul 8 İcra Müdürlüğünün ...
 
 …
@@ -75,6 +81,8 @@ Esas sayılı dosyasında tahsilde tekerrür olmamak üzere 35.840,00 TL asıl a
 Davalıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2025/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183476700)
 
 Hukuk Dairesinin 2020/1735 E., 2021/1078 K., sayılı 01.06.2021 tarihli kararın da belirtildiği üzere davanın terekeye yöneltilmesi gerektiği, davanın husumet yönünden tümüyle reddi gerektiği, davacı yanın dayandığı "kabul anlamına gelmemek kaydıyla" en son hakediş tarihinin 24.07.2007 olduğu, 25.06.2007 tarihli ile 24.07.2007 tarihli hak ediş raporlarında bedeller farklı olasa da; bilirkişi tarafından 24.07.2007 tarihli hakediş üzerinden değerlendirme yapıldığını, 5 yıllık zaman aşımı süresinin dolduğunu, icra takibine karşı 19.07.2013 tarihli itiraz dilekçesinde ve devamındaki dilekçelerde açıkça zamanaşımı definde bulundukları halde; bu açık definin hukuki sonucuna yönelik sağlıklı bir değerlendirme yapılmadığını, hak ediş belgelerinde bulunan imzaların kime ait olduğu veya bu kişilerin merhum ... tarafından yetkilendirilip yetkilendirilmediği hususunun netleştirilmediğini, hakediş tutarının belirlendiği tarih ve piyasa koşulları bakımından piyasa rayiçleri araştırılmaksızın, doğrudan davacının tek taraflı sunduğu belge üzerinden değer tespiti yapıldığını, temerrüde esas alınabilecek usulüne uygun bir ihtar olmadığını, icra inkar tazminatının mirasçı sıfatıyla davalılardan talep
 edilemeyeceğini, alacak likit olmayıp yargılamayı gerektirdiğini belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur.Davalılardan ... vekili istinaf dilekçesi ile; alacağın davalı mirasçıdan talep edilmesinin mümkün olmadığını, tereke temsilcilerine karşı başlatılmış bir takip söz konusu olmadığından ve işbu itirazın iptali davasına sonradan dahli mümkün olmadığından; davanın husumet bakımından reddi gerektiğini, dava konusu inşaatın mülkiyetinin 2/8'inin terekeye ait olmayıp müşterek maliklerden Nurten ve ...'ya ait olduğunu, bu bakımdan sorumluluklarının ayrıca değerlendirilmesi gerektiğini, davacı tarafın, dosyaya sunmuş olduğu dilekçelerde var olduğunu iddia ettiği alacağı terekeye yazdırmış olduğunu belirterek; alacağın mükerrer olduğunu ikrar ettiğini, ilk hakedişin 25.06.2007 tarihli olduğu ve ikinci hakedişin 24.07.2007 tarihli olduğunun anlaşıldığını, iddia olunan alacağın sebebi olarak ise 24.07.2007 tarihli hak edişin gösterildiğini, bu durumda 24.07.2012 tarihinde 5 yıllık zamanaşımının dolduğunu, hakediş belgelerinde murisin imzası veya kabul beyanı olmadığını, İmzası bulunduğu ifade edilen kişilerinde muris tarafından
@@ -89,11 +97,15 @@ A)1-Davalılar vekilinin istinaf talebinin KABULÜNE 2-İSTANBUL 12. ASLİYE Tİ
 
 ## İstanbul BAM 12. HD 2025/1334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169477500)
+
 Bu durumda 16/12/2020 tarihli rapora itibarla davacının davalıdan 104.151,63-TL alacaklı olduğu sonucuna varılmakla, davalının itirazının bu tutar üzerinden iptali gerekir. Diğer taraftan davacının fatura ve ticari defterlere dayalı olarak hesap edilen alacağı likit ve belirlenebilir nitelikte olduğundan icra inkar tazminatı koşulları da gerçekleşmiştir.Açıklanan nedenlerle; mahkemece 104.151,63-TL yönünden itirazın iptali gerekirken, itirazın daha az tutar üzerinden iptali doğru olmadığından, davacı vekilinin istinaf başvurusunun kabulüne, kararın kaldırılmasına, yapılan hata nedeniyle yeniden yargılama yapılmasına gerek bulunmadığından kararın kesinleşen yönleri dikkate alınarak , davalının itirazının 104.151,63-TL asıl alacak üzerinden kısmen iptaline, hükmedilen asıl alacağın % 20'si oranında icra inkar tazminatının davalıdan tahsiline, fazla talebin reddine, davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK.'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185980800)
 
 Davacı vekili; Müvekkili tarafından davalı şirkete karşı Ankara 5. İcra Müdürlüğü'nün 2015/28016 sayılı dosyasından ilamsız icra takibi yapıldığını, davalının takibe itiraz dilekçesinde; alacaklı firmanın adres ve güncel sicil kayıt bilgileri yer almadığından takibin usulüne uygun olmadığını, faturanın ilgili hakediş metrajları ile şantiye metrajları arasındaki uyumsuzluktan kaynaklı iade edildiğini, sözleşme dairesinde alacağın muaccel hale gelmediğini, faturayı kabul etmediklerini, alacaklı görünen tarafa borç olmadığını belirterek takibe itiraz ettiğini, takibin UYAP sistemi üzerinden açıldığını, sistem yeni ünvana yer vermediğinden sistemin kendiliğinden müvekkili şirketin eski ünvanıyla takip açtığını, kaldı ki eski ünvanla takip açılmasına engel bir durum söz konusu olamayacağından ileri sürülen hususların hukuka aykırı olduğunu, takip dayanağının taraflar arasında akdedilen ...
 
@@ -115,6 +127,8 @@ Taraflar arasındaki sözleşme kapsamında 3 adet hakediş düzenlendiği, dava
 
 ## İstanbul BAM 15. HD 2025/1324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183536600)
+
 Esas sayılı icra dosyasına yaptığı itirazın iptali ile takibin devamına, asıl alacağa takip tarihi itibari ile aylık % 2 oranında faiz uygulanmasına, asıl alacağa (7.052,32 TL) % 20 oranında (1.410.464 TL) icra inkar tazminatına hükmedilmesine; birleşen 2017/1078 esas sayılı dosya açısından; davanın kabulü ile, davalı borçlunun İstanbul Anadolu 17.İcra Müdürlüğünün ... Esas sayılı icra dosyasına yaptığı itirazın 10.744,01 TL açısından iptali ile takibin bu miktar üzerinden devamına, asıl alacağa takip tarihi itibari ile aylık % 2 oranında yasal faiz uygulanmasına, asıl alacağa (10.744,01 TL ) % 20 oranında (2.148,802 TL) icra inkar tazminatına hükmedilmesine karar verilmiştir. Yerel mahkemece verilen karar davalı yanca istinaf edilmiştir. Dairemizin 20/12/2022 tarih 2020/247 esas 2022/2068 karar sayılı ilamı ile, dava tarihinde yürürlükte olan 6100 sayılı HMK’nın 1/1. maddesi uyarınca mahkemelerin görevi, kanunla düzenlenir ve göreve ilişkin kurallar, kamu düzenine ilişkindir. Dava tarihinde yürürlükte olan 6102 sayılı TTK'nın 4. maddesi uyarınca Ticaret Kanunu'nda düzenlenmiş olan hususlardan doğan hukuk davaları ticari dava sayılır.
 TTK’nın 5/1 maddesi uyarınca, ticari davalar ile ticari nitelikteki çekişmesiz yargı işleri dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesinde görülür. TTK'nın 5/3. Maddesine göre, asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır.
 
@@ -122,6 +136,8 @@ Somut olayda, taraflar arasında imzalanan 14.01.2013 tarihli araç takip ve fil
 davanın kabulüne karar verilmesi hatalı olduğu gerekçesi ile yerel mahkeme kararının kaldırılmasına karar verilmiştir. Mahkemece dairemiz kaldırma kararı doğrultusunda inceleme yapılmıştır.
 
 ## İstanbul BAM 15. HD 2025/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183488600)
 
 Esas sayılı dosyası ile cari hesap alacağından dolayı ilamsız icra takibi başlattıklarını, ancak davalı şirketin haksız olarak takibe itiraz ettiğini belirterek; itirazın iptali ile %20 icra inkar tazminatına hükmedilmesini talep ve dava etmiş, davalı vekili iş sahibi vekili; davacının satış temsilcisi ...'nın 04/04/2018 tarihinde firmalarına gelerek kayıtlar üzerinde mutabık olduğu 23.600,00 TL ve 2.565,00 TL'yi kabul edildiği, bakiye 49.054,69 TL içinde çek verildiği ve karşılıklı carinin sıfırlandığını, taraflar arasında mutabık kalındığını ve bakiye için 40.000,00 TL'lik ve 9.054,69 TL'lik çekler ile ödemelerin yapıldığını, karşı taraf şirketinin işyeri temsilcisi olan ...'nın çek tahsilat makbuzu ile çekleri teslim alırken, cari mutabakata varılarak kalan bakiye kadar çek aldığını, mutabakat ve ödemelerden sonra karşı tarafça tekrar iade faturaları kesilmiş olmasının ticari etik kurallarla bağdaşmayacağını, karşı tarafın mallarında gizli ayıplar ortaya çıktığını ve bunu derhal bildirildiklerini, bu bildirimler sonrası kendileri ile görüştüklerini ve davacı yanın da bu ayıpları kabul ettiğini, belirterek; davanın reddini ve davacı aleyhine kötü niyet tazminatına hükmedilmesini
 talep etmiş, Mahkemece; davacının; davalı için yaptığı kumaş boyama işinden kaynaklı alacağını talep ettiği, davalının ise, davacı şirket çalışanı ile mutabakata varıldığı, çek ile ödeme yapıldığı ve hizmetin ayıplı yapıldığı sebeplerine dayandığı, davalı şirketin; mutabakat yapıldığını iddia ettiği davacı şirket çalışanının; şirket adına mutabakat yapmaya yetkili olduğuna veya bu konuda yetkilendirildiğine ilişkin dosyaya sunulu herhangi bir evrak bulunmadığı; bu nedenle davalının bu itirazının yerinde görülmediği, çekle yapılan ödemelere ilişkin de davacı şirket çalışanı adına teslim tutanağı düzenlendiği, taraf defterleri arasında yer alan farklılıkların sebebinin üç adet faturaya dayandığı, buna göre davalı tarafından iki adet reklamasyon faturası kesildiği, karşılığında davacı tarafından reklamasyon iade faturasının düzenlendiği, reklamasyon faturası kesilebilmesi için ürünlerin ayıplı olarak teslim edildiğine ilişkin bir tespitin yapılması veya karşı tarafın ayıplı ürün teslimini kabul etmesi gerektiği, buna ilişkin ispat yükünün davalıda olmasına rağmen davalı tarafından buna ilişkin yazılı bir delil sunulamadığı, davacı tarafından, davalı adına düzenlenen vade farkı

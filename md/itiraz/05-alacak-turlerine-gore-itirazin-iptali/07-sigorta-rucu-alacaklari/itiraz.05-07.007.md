@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181977700)
+
 2004 sayılı İİK 'nun 67. maddesinde takip talebine itiraz edilen alacaklının, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebileceği düzenlenmiştir.Davacı tarafından davalı aleyhine İstanbul 30. İcra Dairesi'nin... takip sayılı dosyası ile "07.01.2021 tarihinde muaccel rücuya dayalı anapara 431.204,76 TL " açıklaması ile 431.204,76 TL asıl alacak ve 49.866,17 işlemiş faiz olmak üzere toplam 481.070,93 TL alacak için ilamsız icra takibine başlandığı, ödeme emrinin 23/09/2021 tarihinde davalı yana tebliğ edildiği, davalı borçlu vekili tarafından sunulan 24/09/2021 tarihli dilekçe ile takibe yasal sürede itiraz edildiği, takibin durduğu, itirazın davacı alacaklıya tebliğ edilmeksizin 29/12/2021 tarihinde eldeki itirazın iptali davasının açıldığı anlaşılmıştır. Davacı tarafından sigortalısı ... İnşaat Hafriyat... AŞ'ye nezdinde 16/09/2020-16/09/2021 tarihleri arasında makine kırılması poliçesi ile sigortalı olan Vibro Çekiç makinesinin çekiç ünitesinin arızalanması nedeni ile ödenen bedelin rücuen tahsili talep edilmektedir.
 Davacıdan gelen 10/01/2022 tarihli müzekkere ekinde sunulan ve dava dışı sigortalı şirket yetkilisinin imza ve kaşesini içeren " Tazminat Makbuzu ve Temlikname" başlıklı belge ile sigorta poliçesi kapsamında dava dışı sigortalıya 365.427,76 TL ödeme yapıldığı, sigortalı tarafından %18 KDV'si ile davacı yana 431.204,76 TL meblağlı fatura düzenlendiği anlaşılmaktadır. 6102 Sayılı Türk Ticaret Kanununun "Halefiyet" başlıklı 1472. maddesinde " (1) Sigortacı, sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçer. Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder. Sorumlulara karşı bir dava veya takip başlatılmışsa, sigortacı, mahkemenin veya diğer tarafın onayı gerekmeksizin, halefiyet kuralı uyarınca, sigortalısına yaptığı ödemeyi ispat ederek, dava veya takibi kaldığı yerden devam ettirebilir. (2) Sigortalı, birinci fıkraya göre sigortacıya geçen haklarını ihlal edici şekilde davranırsa, sigortacıya karşı sorumlu olur.
 
@@ -33,6 +35,8 @@ Sigortacı zararı kısmen tazmin etmişse, sigortalı kalan kısımdan dolayı 
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184093000)
 
 İLK DERECE MAHKEMESİ KARARI : İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " , ...Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılarak davanın esası hakkında yeniden hüküm kurulmasına ve davanın pasif husumet yönünden reddine dair aşağıdaki hüküm kurulmuştur." İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi de 2021/866 E., 2021/1492 K.
 
@@ -47,6 +51,8 @@ Maddesi uyarınca itirazın iptali davası, aleyhine icra takibi yapılan ve bor
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182118600)
 
 Davacı vekili, istinaf başvuru dilekçesinde özetle; davalılardan tazmini gereken hasar tutarının 12.912,63 EURO olduğunu, davanın tam kabulü gerektiğini, ekspertiz raporunun hukuken delil niteliğini haiz olduğunu, icra inkar tazminatının, fiili ödeme tarihindeki kur üzerinden hesaplanması gerektiğini, ancak takip tarihindeki kurdan hesaplandığını, müvekkili lehine 10.546,94.-TL kanuni vekalet ücretine hükmedildiğini, ancak yerel mahkeme tarafından kabul edilen kısım olan 12.271,11 Euro'nun karar tarihindeki TL karşılığı (12.271,11 x 13.72 \[23/11/2021 tarihli Euro kuru]) 168.359,62 TL olup hesaplanacak vekalet ücretinin de AAÜT gereği 19.944,16 TL olması gerektiğini, bu nedenlerle ilk derece mahkemesinin istinafa konu kararının usul ve yasaya aykırı olduğunu belirterek, kararın kaldırılmasına ve davanın tümden kabulüne karar verilmesini istemiştir.
 
@@ -64,6 +70,8 @@ Davacı vekilinin istinaf başvurusunun reddine; HMK'nın 353/1.b.2.maddesi uyar
 
 ## İstanbul BAM 43. HD 2025/1630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184087800)
+
 …
 
 :Dava; emtia nakliyat sigorta poliçesi kapsamında uluslararası taşıma esnasında meydana geldiği iddia edilen hasarı gönderilene ödeyen sigortacının akti ve fiili taşıyıcıdan rücuen tahsili istemiyle başlattığı icra takibine vaki itirazın iptaline ilişkindir.İlk derece mahkemesince dosyaya toplanan deliller ve bilirkişi raporu esas alınarak davanın reddine karar verilmiş, karara karşı davacı vekili tarafından yukarıda yazılı sebepler ile istinaf başvurusunda bulunmuşlardır.İstinafa konu uyuşmalık temelde; davanın ispatlanıp ispatlanmadığı noktasındadır.Davaya konu taşıma Slovakya-Türkiye arasında gerçekleştiğinden somut uyuşmazlığın ... Konvansiyonu hükümlerine göre çözümlenmesi gerekmektedir. Sigorta hukukundan kaynaklanan halefiyet ve rücu konularında TTK hükümleri esas alınacaktır.6102 sayılı TTK.'nun 1472. maddesi uyarınca; sigortacının, sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir.
@@ -74,6 +82,8 @@ Sigortacı; ancak, sigortalısının meydana gelen zarardan dolayı üçüncü k
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183951400)
 
 İLK DERECE MAHKEMESİ KARARI : İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " Dosyada bulunan SZIST2304995 numaralı konşimento kayıtları incelendiğinde, konşimentonun dava dışı ... International Forwarding(Guangzhou) Limitad tarafından ZIM acentesi sıfatı ile imzalandığı, davalının unvanının konşimentoda malların teslimi için başvurulacak bilgisi altında belirtildiği, dosyaya celp edilen gümrük kayıtlarına göre de yük teslim talimat formunun davalı tarafından gümrüğe verildiği anlaşılmıştır.
 
@@ -89,6 +99,8 @@ Ltd., davalının ise teslimat acentesi olduğu ve teslim tarihinde acente olara
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183952800)
 
 Davalı ... ... ... ... A.Ş. vekili cevap dilekçesinde özetle; hak düşürücü süre ve zamanaşımı itirazları bulunduğunu, davanın dayanağı olan icra takibinde açık ve net bir şekilde yanlış taraflara husumet yöneltildiğini, dava konusu taşımada müvekkili ... ... ... ...
 
@@ -110,10 +122,12 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 43. HD 2025/1555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183740300)
+
 …
 
 :Dava; davacı tarafından emtia nakliyat sigorta poliçesi ile sigortalanan ve davalı tarafından taşınan emtianın, trafik kazasında hasarlanması sonucunda sigortalı satıcıya ödenen hasar bedelinin, davalıdan rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. İlk derece mahkemesince davanın reddine karar verilmiş, karara karşı davacı vekilince istinaf yasa yoluna başvurulmuşturDavacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul Anadolu 20. İcra Müdürlüğünün ... Esas sayılı takip dosyasında, "TTK 1472.maddesi uyarınca rücuen tazminat " sebebine dayalı olarak 17.880,63TL alacağın tahsili istemiyle 10.12.2019 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Somut olayda; dava dışı satıcı ... Boya San. ve Tic.
-A.Ş. adına 26.01.2019-30.12.2019 tarihlerini kapsayan 16.01.2019 tanzim tarihli Nakliyat Abonman Sözleşmesi tahtında 08.02.2019 tarihli Emtia Nakliyat Sigorta Poliçesi ile 08.02.2019 tarihinde 08 K 6590 / 08 K 7549 plakalı araç ile taşınan 26.000 kg brüt ağırlığındaki boya, vernik, polyester türü emtianın Eskişehir/Türkiye’den Azerbaycan’a taşınması sırasında meydana gelecek rizikolara karşı teminat sağlandığı, dava dışı sigortalı satıcı ... Boya San. ve Tic. A.Ş. tarafından Azerbaycan'da bulunan ... ... ...
+A.Ş. adına 26.01.2019-30.12.2019 tarihlerini kapsayan 16.01.2019 tanzim tarihli Nakliyat Abonman Sözleşmesi tahtında 08.02.2019 tarihli Emtia Nakliyat Sigorta Poliçesi ile 08.02.2019 tarihinde ... / ... plakalı araç ile taşınan 26.000 kg brüt ağırlığındaki boya, vernik, polyester türü emtianın Eskişehir/Türkiye’den Azerbaycan’a taşınması sırasında meydana gelecek rizikolara karşı teminat sağlandığı, dava dışı sigortalı satıcı ... Boya San. ve Tic. A.Ş. tarafından Azerbaycan'da bulunan ... ... ...
 Oğlu'na satışı yapılan emtianın, taşıyıcı olan davalı tarafından taşınması sırasında Azerbaycan'da yaşanılan 13.02.2019 tarihli trafik kazası sonucunda hasara uğradığının iddia edildiği, emtia nakliyat sigorta poliçesini tanzim eden davacı tarafından tespit edilen 17.880,63 TL hasar bedelinin, 08.05.2019 tarihinde sigortalıya ödendiği, davacının ödediği hasar bedelinin tahsili istemiyle davalı şirket aleyhine başlatılan ilamsız icra takibine itirazı nedeniyle 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67.maddesi uyarınca itirazın iptaline karar verilmesi istemiyle bu davanın açıldığı anlaşılmaktadır.Davaya konu taşıma, emtianın Eskişehir'den Azerbaycan'a taşınmasına ilişkin olup, Türkiye ile Azerbaycan ülkeleri arasındaki taşıma sözleşmesi ... hükümlerine tabidir. Uyuşmazlığın çözümünde taşıyıcının sorumluğu yönünden ...
 
 Konvansiyon hükümlerinin, sigorta hukukundan kaynaklanan halefiyet ve rücu konularında TTK hükümlerinin esas alınması gereklidir. ...'nin 31. maddesinde "Bu Sözleşmeye göre yapılan taşımalardan ortaya çıkan davalarda davacı, taraflar arasında anlaşma ile belirlenmiş, akit taraf mahkemelerinde dava açılabilir. Ayrıca şu ülke mahkemelerinde de dava açılabilir.a) Davalının mutaden ikamet ettiği veya taşıma mukavelesinin akdedildiği esas iş yerinin veya şubesinin veyahut da acentasının bulunduğu yerlerde, b) Taşımacının yükü aldığı veya teslim yeri olarak gösterilen yerlerde ve başka mahkemelerde dava açılamaz." hükmü mevcuttur.Türk Ticaret Kanunu'nun (TTK) 1472. maddesi uyarınca; sigortacının, sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için, sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir. Sigortacı; ancak, sigortalısının meydana gelen zarardan dolayı üçüncü kişilere karşı dava hakkı varsa bu hakka, ödediği bedel oranında halef olacaktır. Anılan maddede düzenlenen halefiyet yasal, sınırlı ve cüzi halefiyet niteliğindedir.
@@ -127,6 +141,8 @@ Taşımaya konu eşyanın hasar ve ziya halinde taşıyıcının sorumluluğu s�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179331400)
 
 Davalı... vekili cevap dilekçesinde özetle; müvekkili şirketin davacı ... Sigorta'nın sigortalısı olduğunu, 30/11/2019 tarihli yangınla sonuçlanan taşıma işlemini de kapsayan 24109/2019 tarih ve ...-0 numaralı poliçeyle Yurtiçi Taşıyıcı Mali Mesuliyet Sigortası yaptırdığını, yangın olayının poliçenin geçerlilik süresi içinde meydana geldiğini, tırın alev alıp yanması ve taşinan malların zarar görmesi olayının, hem Üçüncü Şahıslara Karşı Mali Mesuliyet Sigortası Genel Şartları hem de ... ...
 

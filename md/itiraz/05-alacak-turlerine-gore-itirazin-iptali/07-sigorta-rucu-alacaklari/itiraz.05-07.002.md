@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/9769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106437600)
+
 Davacı vekili, müvekkili tarafından trafik sigorta poliçesi ile sigortalanan ve davalılardan C.. L..’e ait bulunan aracın karıştığı 10/11/2012 tarihli kazada hasarlanan dava dışı aracın hasarının müvekkili tarafından ödendiğini, trafik sigortalı aracın davalıların oğlu R. L. tarafından ehliyetsiz olarak kullanıldığından davalıların hasar bedelinden sorumlu olduğunu, 3.533,51 TL asıl alacağın 74,93 TL işlemiş faiziyle birlikte davalılardan tahsili için başlatılan icra takibine itiraz edildiğini ileri sürerek itirazın iptalini, % 20'den az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı C.. L.., davanın reddini istemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalıların temyiz itirazlarının k
 
 ## Yargıtay 17. HD 2014/5784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106492700)
+
 Davacı vekili müvekkiline trafik sigortalı davalıya ait aracın dava dışı üçüncü. kişiye ait araca çarpması sonucu hasarlanan dava dışı aracın hak sahiplerine hasar bedelinin ödendiğini belirtip, kaza sırasında sigortalı araç sürücüsünün alkollü olması nedeniyle dava dışı araç için ödenen hasar bedelinin rücuen tahsili için yapılan icra takibine vaki itirazın iptaliyle takibin devamına ve icra inkar tazminatına karar verilmesini istemiştir …
 
 Mahkemece tüm dosya kapsamına göre davanın halefiyet ilkesine dayalı olarak haksız fiil sorumlusu üçüncü kişiye karşı rücuen açılmış tazminat talepli itirazın iptali davası olduğu belirtilip davanın genel görevli mahkeme sıfatı ile Asliye Hukuk Mahkemesi’nde görülmesi gerektiği bildirilerek mahkemenin görevsizliğine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -54,11 +58,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2012/20274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489995200)
+
 Dosyadaki bilgi ve belgelerden; davacı ...'un 26.10.2004 tarihli Oto Alım Satım Devir Sözleşmesi başlıklı adi yazılı belge ile aracını davalı ...'a sattığı, davalı ...'un aracı harici olarak ...'a sattığı, ...'un aracı kullanması için verdiği ...'un araçla kaza yaptığı, kaza nedeniyle zarar görenlere ödeme yapmak zorunda kalan sigorta şirketinin alacağını rücuen tahsil için davacı araç maliki aleyhine icra takibi başlattığı, itiraz üzerine açılan iptal davası sonucu mahkemece davanın kısmen kabulüne karar verildiği, davacının bu dava sonucu sigorta şirketine ödemek zorunda kaldığı paranın rücuen tahsili için ..., ... ve ...aleyhine icra takibi başlattığı, davalı ...'ın takibe itirazı üzerine davacının temyize konu itirazın iptali davasını açtığı anlaşılmaktadır.Dava, trafik kazası nedeniyle oluşan hasar bedelini sigorta şirketine ödeyen araç malikinin rücuen alacağını tahsil için başlattığı icra takibine vaki itirazın iptali istemine ilişkindir.Davacı ile davalı arasındaki 26.10.2004 tarihli araç satışına ilişkin sözleşme; 2918 sayılı Karayolları Trafik Kanununun 20/d maddesinde öngörüldüğü şekilde resmi biçimde düzenlenmediği için geçersizdir.
 Araç devrini amaçlayan bu sözleşme şekle aykırılık nedeni ile geçersiz olduğu için davacı aracını davalıya teslim etmesine rağmen hala aracın maliki ve işleteni sıfatına haizdir.2918 Sayılı Karayolları Trafik Kanunu'nun 85/1 maddesi gereğince; bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebep olursa, motorlu aracın işleteni bu zarardan sorumlu olur. Bu hükme göre, sorumluluk, motorlu taşıt aracının işletilmesine bağlanmıştır. İşletilme halindeki bir motorlu aracın neden olduğu zararlardan dolayı işletenin sorumluluğu tehlike sorumluluğu olup kusurunun bulunup bulunmaması sorumluluğunu etkilemez. Bu itibarla işleten, hiç bir kusuru bulunmasa bile, aracın işletilmesinin sebep olduğu zararları tazmin etmek zorundadır. Aynı yasanın 107. maddesinde ise aracın çalınması ya da gasbedilmesinde işletenin veya eylemlerinden sorumlu olduğu kişilerin kusurlu olmamaları halinde zarardan işletenin sorumlu tutulamayacağı öngörülmüştür. Somut olayda araç davacının elinden rızası ile çıkmıştır. Bu nedenle davacı aracın işleteni sıfatıyla yapılacak ödemeden sorumludur.
 Sürücü ise haksız fiilinden dolayı davacı ile birlikte sigorta şirketine karşı müteselsil sorumludur. Ancak davalının sorumluluğunu gerektiren somut bir neden bulunmadığından mahkemece davanın reddi gerekirken, yazılı gerekçelerle davanın kabulü doğru görülmemiş, bu husus bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 17. HD 2012/14230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795604300)
 
 Samsun 1.Sulh Hukuk Mahkemesince ,sigorta şirketinin açtığı rücu davalarında yetkinin kamu düzenine ilişkin olup mahkemece resen gözönüne alınması gerektiği,davalının da yetki itirazında bulunduğu, rizikonun gerçekleştiği yer,sigortalı ve davalının adresinin Korgan olması nedeniyle yetkisizlik kararı verilmiştir.
 
@@ -90,7 +98,7 @@ Mahkemece alınan kusur raporuna göre davalı şirkete ait araç sürücüsün�
 
 …
 
-Dava, kasko sigorta sözleşmesine dayalı rücuen alacak istemine ilişkindir. Davacı, sigortalısının halefi olarak işbu davayı açmıştır. Sigorta şirketi ancak sigorta poliçesi hükümleri çerçevesinde ödeme yapmakla yükümlü olduğu tazminatı ödedikten sonra bunu 6102 sayılı TTK'nın 1472. Maddesi (6762 sayılı TTK madde 1301) gereğince rizikonun gerçekleşmesine neden olan kimseye rücu edebilecek, olup 43 ABC 472 plakalı araç işleteni olan davalıya husumet yöneltilmesinde bir yanlışlık bulunmamaktadır. Husumete yönelik itiraz yerinde değildir.
+Dava, kasko sigorta sözleşmesine dayalı rücuen alacak istemine ilişkindir. Davacı, sigortalısının halefi olarak işbu davayı açmıştır. Sigorta şirketi ancak sigorta poliçesi hükümleri çerçevesinde ödeme yapmakla yükümlü olduğu tazminatı ödedikten sonra bunu 6102 sayılı TTK'nın 1472. Maddesi (6762 sayılı TTK madde 1301) gereğince rizikonun gerçekleşmesine neden olan kimseye rücu edebilecek, olup ... plakalı araç işleteni olan davalıya husumet yöneltilmesinde bir yanlışlık bulunmamaktadır. Husumete yönelik itiraz yerinde değildir.
 
 ## Konya BAM 3. HD 2026/2182 K.
 

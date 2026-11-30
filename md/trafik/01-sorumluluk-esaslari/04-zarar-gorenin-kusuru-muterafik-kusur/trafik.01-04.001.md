@@ -24,10 +24,14 @@ Eğer olayda failin veya onun hareketinden sorumlu olan şahsın, mesela istihda
 
 ## Yargıtay HGK 2022/1760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862968400)
+
 Zarar görenin kendi kusurunda, kişinin kendisine zarar veren bir hareket tarzı söz konusudur. Zarar görenin kendi kusuru, akıllıca iş gören, mantıklı bir kişinin, kendi yararı gereği zarara uğramamak için kaçınacağı veya kaçması gereken bir eylemi olarak nitelendirilmelidir. Zarar görenin kusuruna ortak kusur, birlikte kusur veya müterafik kusur da denilmektedir (Tandoğan, ...: Türk Mesuliyet Hukuku, Ankara 1961, s. 318). 40. Müterafik (ortak) kusur, makul bir kimsenin kendi yararına sakınmak zorunda olduğu düşüncesiz, dikkatsiz bir hareket tarzıdır. Müterafik (ortak) kusur kasdi olabileceği gibi, ihmal şeklinde de ortaya çıkabilir. Zarar görenin müterafik (ortak) kusuru tespit edilirken, aynen zarar verenin kusurunda olduğu gibi objektif kusur kriterlerine başvurulmalı, yani objektifleştirilmiş kusur kavramı esas alınmalıdır. Zarar görenin müterafik kusuru illiyet bağını kesecek yoğunlukta ise zarar veren sorumluluktan kurtulacak ve tazminat ödemeyecektir. Buna karşılık zarar görenin müterafik (ortak) kusuru bu yoğunlukta değilse ortak sebep olarak tazminattan indirim sebebi teşkil edecektir.
 Zira bu hâlde zarar görenin kusuru, diğer ortak sebepler arasında kısmi bir sebep olarak zararın doğmasına veya artmasına katkıda bulunmuştur (..., s. 791). 41. Başka bir deyişle zarar görenin kusurunun illiyet bağını kesecek yoğunlukta olup olmadığı tespit edildikten sonra zarar görenin müterafik (ortak) kusuru belirlenerek sorumluluk paylaştırılıp tazminattan indirim yapılacaktır.
 
 ## Yargıtay HGK 2022/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762440400)
 
 Sorumluluktan kurtulamayan işleten veya araç işleticisinin bağlı olduğu teşebbüs sahibi, kazanın oluşunda zarar görenin kusurunun bulunduğunu ispat ederse, hakim, durum ve şartlara göre tazminat miktarını indirebilir.”…
 
@@ -45,17 +49,25 @@ Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması h
 
 ## Yargıtay 4. HD 2025/2097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132860600)
+
 Şu durumda, davacının kaza sırasında emniyet kemerini takmadığı anlaşılmakla Dairemiz yerleşik uygulamalarına göre hesaplanan tazminattan %20 oranında müterafik kusur indirimi yapılması gerekirken, indirim yapılmamış olması doğru görülmemiştir. Kararın bu nedenle bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2024/13316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128420000)
 
 2918 sayılı Karayolları Trafik Kanunu’nun 78 inci ve Karayolları Trafik Yönetmeliği’nin 150 nci maddesi uyarınca emniyet kemeri takılması zorunluluğu bulunan araçlar düzenlenmiştir. Yönetmelik'in 19.02.2014 tarih ve 28918 sayılı Resmi Gazete'de yayımlanan ve kaza tarihinde yürürlükte olan değişik 150 inci maddesinde;…
 
 ## Yargıtay 4. HD 2021/11395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801495400)
+
 Burada kanun koyucu zarar görenin kusuru nispetinde indirim yapılabileceğini öngörmüş ve indirimi zorunlu tutmayarak hâkimin taktirine bırakmıştır. Uygulama ve öğretide de (S. Ünan, “Ergün A. Çetingil ve Rayegan Kender’e 50. Birlikte Çalışma Yılı Armağanı 2007”, s. 1180) bu husus kabul edilmektedir.
 
 ## Yargıtay 17. HD 2014/3284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106273100)
 
 … b-)Davacının yaralanma şekli itibariyle, kaza sırasında zararın artmasını önleyecek güvenlik tedbiri olan kask takmamış olmasının müterafik kusur oluşturup oluşturmayacağının, buna göre BK.nun 44.maddesi uyarınca maddi tazminattan makul oranda hakkaniyete uygun indirim gerekip gerekmediğinin irdelenip tartışılmasından sonra sonuca göre karar verilmesi gerektiğinin gözetilmemiş olması da isabetli değildir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2023/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961498700)
+
 Davacı vekili, müvekkilinin kardeşi olan ... ...'ın 05/04/2016 tarihinde vefat ettiğini, müvekkilinin kardeşinin borçlarından sorumlu olmamak için yasal süresi içinde mirası reddettiğini, alacaklı banka tarafından mirası red süresi dolmadan mirasçılar hakkında icra takibi başlatıldığını, müvekkiline gönderilen ödeme emrinin, tebligat üzerinde mernis şerhi olmamasına rağmen TBK 21 gereği muhtara tebliğ edildiğini, müvekkili yönünden takibin usulsüz olarak kesinleştirildiğini, davalı bankanın mirası red süresi geçmeden takip başlattığını, müvekkilinin icra dosyasından habersizken mirası reddettiğini ve borçlu olmadığını, dava konusu icra dosyasının davalı ... ...
 
 …
@@ -37,6 +39,8 @@ Yerel mahkemece verilen karar ile; " davacının murisi olan ... ...'ın kulland
 Menfi tespit davası, icra takibinden önce açılabileceği gibi, takipten sonra açılmasına engel bir durum da bulunmamaktadır. Davacının süresi içerisinde takibe itiraz etmemesi ve bu nedenle takibin kesinleşmiş olması menfi tespit davası açılmasına engel teşkil etmediği gibi,menfi tespit davasında itirazın iptali veya istirdat davası gibi, zamanaşımı veya hak düşürücü bir süre de bulunmamaktadır. Somut olayda, davacının murisinin 05/04/2016 tarihinde vefat ettiği, davacı tarafından 25/07/2016 tarihinde mirasın reddi davası açıldığı, mahkemece davanın kabulüne karar verildiği, kararın 29/06/2017 tarihinde kesinleştiği, davalı tarafından, mirasın reddi kararının 7 günlük takibe itiraz süresi içerisinde takip dosyasına sunulması gerektiği iddia edilmiş ise de, yasal olarak böyle bir zorunluluk olmadığı, davacı tarafından, kredi borçlusu murisin mirası reddedildiğinden, davacının murisin borçlarından bir sorumluluğu kalmadığı, ilk derece mahkemesince davanın kabulüne ve davacının borçtan sorumlu bulunmadığına dair verilen kararda, usul ve yasaya aykırı bir yön bulunmadığı, davalı vekili tarafından ileri sürülen istinaf sebeplerinin y erinde olmadığı anlaşılmıştır.
 
 ## Trabzon BAM 4. HD 2023/964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057247800)
 
 Davacı vekili dava dilekçesinde özetle; davalı aleyhine Trabzon İcra Müdürlüğünün 2020/12900 Esas sayılı dosyası üzerinden icra takibi yapıldığını, söz konusu takibin davalının haksız ve kötü niyetli itirazı uyarınca durduğunu, arabuluculuk görüşmelerinden sonuç alınamadığını ileri sürerek icra takibine vaki itirazın iptali ile takibin devamına karar verilmesini, davalı aleyhine icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -68,6 +72,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Adana BAM 9. HD 2023/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914911200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından davalı ... Adana Kağıt San. Ve Tic.
 
 …
@@ -82,6 +88,8 @@ Her ne kadar davalı vekili tarafından, takibe dayanak belgeler icra dosyasına
 
 ## İstanbul BAM 15. HD 2023/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893344000)
+
 T.T.K m.64,66 ve V.U.K. m.220-226’ya göre açılış ve kapanış tasdiklerinin usulüne uygun olarak yaptırıldığı, defterlerin birbirini teyit ettiği, bilirkişi raporunda yapılan tespitler doğrultusunda davacı şirketin davalı şirketten olan faturalı alacaklarının bir kısmını dava dışı faktoring şirketlerine temlik ettiği ve aldığı çekleri teminat olarak devir ettiği, davacının davalıdan olan alacağı muhasebe kayıtlarına göre 113.503,42 TL alacaklı olduğu, faktoring şirketlerine verilen temliklerle birlikte davalıdan borca karşılık olan çeklerin teminat olarak verilmesi sebebiyle kredinin teminat olarak verilen çeklerin tahsili ile tasfiye edildiği, faktoring şirketlerinin teminat çeklerini tahsil etmeleri ile krediyi kapattıklarından ve davacı tarafça ödeme yapılmasının söz konusu olmadığından fatura alacağında değişiklik olmayacağı, taraflar arasında bulunan ve davalı tarafça da inkar edilmeyen sözleşme hükümlerine göre ödemelerin % 25'inin peşin, %75'inin fatura tarihinden itibaren 60 gün içinde yapılması gerektiği, her ne kadar davacı vekili tarafından işlemiş faiz takip talebinde 26.276,13 TL talep edilmiş ise de bilirkişi raporunda denetime açık yapılan hesaplamada davacının talep
 edebileceği işlemiş faiz miktarının toplam 24.355,98 TL olduğunun tespit edildiği, her ne kadar davalı vekili tarafından takip dosyasında davalı şirketin vekili aracılığıyla itiraz edilmesi sebebi ile tebligatların usulsüz olduğundan bahisle bir takım itirazlar ileri sürülmüş ve dilekçe ekinde itirazlarını destekler mahiyette Yargıtay kararları sunulmuş ise de, icra dosyası ve dava dosyasının ayrı birer dosya olması, icra dosyasındaki vekaletin dava dosyasına sirayet etmeyeceği, dava açılış tarihi göz önünde bulundurulduğunda 16/07/2016 tarihine kadar borçlunun vekil ile temsil edildiğine dair herhangi bir bilgi ve belgenin dosya kapsamında mevcut olmadığı, tarafın icra dosyasındaki yer alan vekaletlerin açılan davada mahkemeyi bağlamayacağı, vekilin umumi vekaletname ile yetkilendirilmiş olmasının müvekkilinin talimatı olmadan kendiliğinden tüm davaları takip etme yetkisinin kendisine yüklenemeyeceği, dolayısıyla borçlunun takip aşamasında tayin ettiği vekilin dava açılışında davayı takip edip etmeyeceğinin belli olmadığı, nitekim somut olayda da takip aşamasında itirazı eden vekil ile daha sonradan dosyaya vekalet sunan vekillerin farklı oluşunun bu duruma da örnek teşkil
 ettiğinden davalı vekilinin sunmuş olduğu Yargıtay kararlarındaki görüşlere iştirak edilmediği ayrıca şirket defterlerinin bilirkişi incelemesine hazır edilmesinin vekillerden beklenilmesinin olağan olmayıp yükümlülüğün davalı şirkete ait olduğu kaldı ki, 10/04/2018 tarihli celsenin 5 nolu ara kararı uyarınca defter incelemesi ara kararına ilişkin tebligatın davalı vekili ile davalı şirket merkezine ayrı ayrı tebliğe çıkarıldığı ve bu tebligatlara rağmen inceleme gün ve saatinde hazır bulunulmadığı hususları da göz önünde bulundurularak yapılan tebligatların ve usul ve yasaya uygun olduğundan davalı vekilinin itirazlarının reddinin gerektiği, davalı tarafından dava konusu sözleşmelerin içeriği ve altındaki imzaya ilişkin herhangi bir itirazda bulunulmadığı gibi borcun bulunmadığını destekler mahiyette bir delilin de dosya kapsamına sunulmadığı gerekçesiyle, davalının İstanbul Anadolu ...
@@ -91,6 +99,8 @@ Esas sayılı dosyasına müvekkilinin o tarihte vekili bulunan Av.... tarafınd
 Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı yüklenici, davalı ise iş sahibidir. Taraflar arasında ihtilaf konusu olmayan ticari ilişki kapsamında davalının cari hesap ekstresine ilişkin borcunu ödememesi üzerine davacı tarafından davalı hakkında İstanbul Anadolu ...
 
 ## İzmir BAM 17. HD 2023/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870447600)
 
 MAHKEMECE:
 "...Dosyada yapılan yargılama ve toplanan delillere göre, davacı tarafça davalılar ile yapılan sözleşme uyarınca davalılara gösterilen taşınmaz üzerinde davalı şirket tarafından inşaat başlatıldığı ve bu nedenle de imzalanan sözleşme uyarınca davalıların sorunu olduğu gerekçesi ile davalılar aleyhine başlatılan icra takibine itiraz edildiği, davacı tarafından imzalanan sözleşmenin davalılardan sadece ... tarafından imzalandığı, T.B.K md 520/son uyarınca sözleşmenin yazılı olması halinde geçerli olduğu, diğer davalılar ile davacı şirket arasında usulüne uygun şekilde düzenlenerek imzalanmış sözleşme olmadığı, davalıların kendi aralarındaki hukuki ilişki ve sorumluluk noktasındaki uyuşmazlığın davacı taraf yönünden bağlayıcı olmadığı, davacının edimini ... yönünden yerine getirdiği ve iş bu davalı yönünden sözleşmede gösterilen bedel ve bu bedelin vergisi dahil edilmek sureti ile alacaklı olduğunun kabulü gerektiği, diğer davalılar ... yönünden davacının alacağının doğduğunun ispatlanamadığı, davalı ... yönünden ise, husumet yöneltilmesi hususunun gereğinin ispatlanamadığı, bu nedenle de husumet yönünden reddine karar verilmesi gerektiği, davalı ...'in aleyhine başlatılan icra takibi
@@ -111,6 +121,8 @@ Davalılar davanın reddini savunmuştur.
 İzmir 5. Asliye Ticaret Mahkemesi'nin 16/07/2018 tarih, 2017/239 Esas - 2018/814 Karar sayılı kararın 353/1-a-6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875678300)
 
 Davalı vekili cevap dilekçesinde özetle; Ankara 9.
 
@@ -133,6 +145,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 19/11/2020 tarih ve 2019/193 Esas 2020/63
 
 ## İstanbul BAM 14. HD 2022/1788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848193800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dosya ve tüm deliller birlikte değerlendirildiğinde; davacının yabancı para alacağının tahsili amacıyla davalılar hakkında icra takibi başlattığı; dosyamız arasına celp edilen icra dosyasının incelenmesinde takip talebinde ve ödeme emrinde yabancı para alacağının Türk parası karşılığının gösterilmediği tespit edilmekle itirazın iptali davasına konu usulüne uygun bir icra takibinin olmadığının kabulü ile (aynı yönde Yargıtay 19. Hukuk Dairesi'nin 2014/12593 E., 2015/9366 K. ve 24/06/2015 tarihli kararı; İstanbul BAM 17.
 
 …
@@ -143,12 +157,16 @@ Bu yönüyle anılan madde, 818 sayılı Borçlar Kanunu'nun 83. maddesinden far
 
 ## İstanbul BAM 16. HD 2022/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802820300)
+
 GEREKÇE Dava, İİK 67.maddesine dayalı olarak açılan itirazın iptali istemine ilişkindir. İlk derece mahkemesince davanın usulden reddine karar verilmiştir. Bu karara karşı her iki taraf vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. İtirazın iptali davasında takibe sıkı sıkıya bağlılık kuralı esastır. Davaya esas icra dosyasında takip talebi incelendiğinde; " ihtarname eki hesap özeti kredi sözleşmesi" yazılı ise de, takip talebine eklenen ihtarnamenin charge back alacağı iddiasına ilişkin olduğu açıktır. Takip talebi ekleriyle birlikte küllen incelendiğinde; bu durumun itirazın iptali davasında takibe sıkı sıkıya bağlılık ilkesine aykırılık oluşturduğundan bahsedilemeyecektir.
 Açıklanan nedenle taraf vekillerinin istinaf isteminin kısmen kabulüne, sair hususların bu aşamada incelenmesine yer olmadığına, ilk derece mahkemesinin kararının HMK 353/1-a-6.md gereğince kaldırılmasına, mahkemece bilirkişi raporu, taraf beyan ve itirazları, icra dosyası ile birlikte değerlendirilerek esas hakkında karar verilmesi için dosyanın ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
 
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı ve davalı vekilinin istinaf istemlerinin KISMEN KABULÜNE, İlk derece mahkemesinin kararının HMK 353/1-a-6 md gereğince KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2022/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847049900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilince kullandırılan krediden kaynaklı alacağın tahsili için davalı şirket aleyhine Trabzon İcra Müdürlüğünün 2020/... Esas sayılı dosyası üzerinden ilamsız icra takibine başlandığını, söz konusu takibin davalının haksız ve kötü niyetli itirazı uyarınca durduğunu ileri sürerek davalının icra takibine vaki itirazının iptali ile takibin devamına karar verilmesini ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -161,6 +179,8 @@ Davalı vekili cevap dilekçesinde özetle; aynı alacak nedeniyle Trabzon İcra
 Ancak davacı tarafından başlatılan icra takibi sırasında sadece asıl alacak talebinde bulunulmuş, bunun yanı sıra işlemiş faize yönelik talepte bulunulmamıştır. İtirazın iptali davaları takip hukukuna sıkı sıkıya bağlı olup takip talebinde gösterilmeyen veya talep edilmeyen bir alacak kalemine ilişkin karar verilmesi olanak dahilinde değildir.
 
 ## İstanbul BAM 17. HD 2022/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813653800)
 
 Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
@@ -176,6 +196,8 @@ Açıklanan sebeplerle davalı vekilinin istinaf başvurusunun kabulü ile yenid
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere, 1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2- İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2015/407 Esas, 2018/828 Karar ve 06/11/2018 tarihli kararının HMK 353/1b-2.maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 25. HD 2022/876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759827400)
 
 Davalı ... İnşaat Taahhüt Petrol Madencilik Gıda Nak.
 
@@ -193,6 +215,8 @@ Dosyadaki bilgi ve belgeler, icra dosyası ve bilirkişi raporlarından, davalı
 
 ## Bursa BAM 5. HD 2022/838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805810800)
+
 Davalı vekili cevap dilekçesinde; açılan davayı kabul etmediklerini, yetkili mahkeme ve icra dairelerinin Kütahya mahkemeleri olduğunu, kefaletlerinin geçersiz olduğunu belirterek, davanın reddine karar verilmesini talep etmişlerdir.
 
 …
@@ -201,7 +225,7 @@ Mahkemece, davacı banka ile dava dışı Acar Karavan Gıda İnş.Mad.Tem.Teks.
 
 …
 
-Dava konusu ilamsız icra takip dosyasına sunulan kredi genel sözleşmesi örneğine göre davacı bankanın Kütahya Şubesi ile dava dışı asıl borçlu Acar Karavan Ltd. Şti. arasında 09.05.2017 tarihli 3.500.000,00 TL kredi limitli genel kredi sözleşmesi imzalanmış olup; davalı Hüseyin Acar'ın 5.000.000,00 TL. müteselsil kefil sıfatıyla imzalamış kefaletnamede "kefalet tarihi 05.05.2017", "kefalet olunan azami miktar olan 5.000.000,00 TL ve "müteselsil kefil" ibarelerinin elle yazılı ve 6102 sayılı TBK'nın 583. maddesindeki nitelikli şekil şartına uygun düzenlendiği, …
+Dava konusu ilamsız icra takip dosyasına sunulan kredi genel sözleşmesi örneğine göre davacı bankanın Kütahya Şubesi ile dava dışı asıl borçlu Acar Karavan Ltd. Şti. arasında 09.05.2017 tarihli 3.500.000,00 TL kredi limitli genel kredi sözleşmesi imzalanmış olup; davalı ...'ın 5.000.000,00 TL. müteselsil kefil sıfatıyla imzalamış kefaletnamede "kefalet tarihi 05.05.2017", "kefalet olunan azami miktar olan 5.000.000,00 TL ve "müteselsil kefil" ibarelerinin elle yazılı ve 6102 sayılı TBK'nın 583. maddesindeki nitelikli şekil şartına uygun düzenlendiği, …
 
 …
 

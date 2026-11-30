@@ -93,7 +93,7 @@ O halde; mahkemece; davalının yedieminliği döneminde kullanılmaz hale gelen
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452616400)
 
-Bütün bu açıklamalar ışığında, mahkemece; davalının yönetici ortak olduğu ve sözleşmede 09 D 7041 plaka nolu aracın davacı tarafından alındığı belirtildiği ve davalının bu duruma karşı çıkmadığı da dikkate alınarak, taraflar arasında geçerli bir adi ortaklık ilişkisinin kurulduğunun kabulü ile talebe konu geçmiş yıllara ilişkin ödenmeyen tamir ve bakım masrafları olup olmadığının tespiti ile tasfiyeye ilişkin uyuşmazlığın yukarıda açıklanan ve maddeler halinde belirtilen sıra ve yöntem izlenerek çözümlenmesi suretiyle hasıl olacak sonuç dairesinde bir hüküm tesis edilmesi gerekirken, bu şekilde bir inceleme ve değerlendirme yapılmadan, eksik inceleme ile yazılı şekilde hüküm tesisi usul ve yasaya uygun görülmemiş, bozmayı gerektirmiştir.
+Bütün bu açıklamalar ışığında, mahkemece; davalının yönetici ortak olduğu ve sözleşmede ... plaka nolu aracın davacı tarafından alındığı belirtildiği ve davalının bu duruma karşı çıkmadığı da dikkate alınarak, taraflar arasında geçerli bir adi ortaklık ilişkisinin kurulduğunun kabulü ile talebe konu geçmiş yıllara ilişkin ödenmeyen tamir ve bakım masrafları olup olmadığının tespiti ile tasfiyeye ilişkin uyuşmazlığın yukarıda açıklanan ve maddeler halinde belirtilen sıra ve yöntem izlenerek çözümlenmesi suretiyle hasıl olacak sonuç dairesinde bir hüküm tesis edilmesi gerekirken, bu şekilde bir inceleme ve değerlendirme yapılmadan, eksik inceleme ile yazılı şekilde hüküm tesisi usul ve yasaya uygun görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2017/14224 K.
 

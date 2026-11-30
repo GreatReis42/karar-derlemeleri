@@ -29,6 +29,8 @@ Kılınç; 2004 sayılı Kanun’un 45 inci maddesinin birinci fıkrası uyarın
 
 ## Yargıtay HGK 2018/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457002700)
+
 Davacı vekili, davalılardan ..... Stor ve Ahşap Parke San. ve Tic. Ltd.
 
 …
@@ -50,6 +52,8 @@ Asliye Ticaret Mahkemesinin 2012/104 E. sayılı dosyasında da derdestlik itira
 S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu Geçici 3’üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16591400)
 
 Davalı Tasarruf Mevduatı Sigorta Fonu vekili, 12.10.2004 tarihli cevap dilekçesinde, taraflar arasında herhangi bir vekalet sözleşmesi bulunmadığını, davacıların 31.01.2002 tarihli vekaletnameye istinaden yasal takipleri yürüttüklerini, bilahare, vekalet ücreti talebi ile davalıya karşı dava açtıklarını, bunun Avukatlık Kanunu'na açıkça aykırılık teşkil etmesi ve meslek kurallarıyla bağdaşmaması nedeniyle 19.04.2004 tarihinde vekaletten azledildiklerini bildirmiştir.
 
@@ -88,6 +92,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 6. HD 2026/18 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206936400)
+
 Davacı vekili dava dilekçesinde; taraflar arasında tabela yapım işine ilişkin anlaşma yapıldığını, anlaşma gereğince davalının tabelayı yaparak montajladığını ancak tabelanın ayıplı olduğundan çöktüğünü, davalı tarafça tabelanın sökülerek tamir edildiğini, ancak sonrasında yağmur yağmasına bağlı tabeladaki su sızıntısı nedeniyle iş yerine giriş çıkışı imkânsız hale getirdiğini, bu hususa ilişkin davalıya ihtarname çekilerek tabelanın yeniden tamir edilmesinin istenildiğini, tabela tamir edilmediğinden Antalya 4.
 
 …
@@ -104,6 +110,8 @@ Adalet Bakanlığı'nın 6100 sayılı Kanun’un 363/1 hükmüne dayalı kanun 
 
 ## Yargıtay 3. HD 2025/6087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205893400)
+
 Bölge Adliye Mahkemesinin 04.10.2022 tarihli kararıyla; dava konusu alacak hakkında davalı aleyhine takibe girişildiği, davalı borçluya ödeme emrinin tebliğ edildiği ve icra takibinin kesinleştiği, davalının kesinleşmiş takip hakkında 2014/443 Esas sayılı menfi tespit davasını açtığı ve bu davanın henüz derdest olduğu, söz konusu davada eldeki davanın da konusunu oluşturan belgenin geçerliliği ile alacağın varlığı hususunun yargılama konusu yapıldığının anlaşıldığı; takip alacaklısı durumundaki davacının menfi tespit davasında verilen tedbirin kaldırılması veya menfi tespit davasının red hükmü ile sonuçlanması halinde eldeki derdest ve kesinleşmiş takibe devam ederek haciz talep etmesi mümkün olduğundan davacının aynı alacak hakkında alacağın tahsili davası açmasında korunmaya değer hukuki yararı bulunmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş, hüküm davacı (.....) vekili tarafından temyiz edilmiştir.
 
 …
@@ -111,6 +119,8 @@ Bölge Adliye Mahkemesinin 04.10.2022 tarihli kararıyla; dava konusu alacak hak
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064738700)
 
 Davalı vekili cevap dilekçesinde; müvekkilinin yerleşim yerinin Antalya ili olması nedeniyle yetkili icra dairesinin Antalya icra daireleri olduğunu, davanın yetkisiz icrada takip yapılması nedeniyle usulden reddine karar verilmesini, davacının takip ve dava konusu ettiği sebepsiz zenginleşmeye dayalı alacağının davayı kabul anlamına gelmemek kaydıyla zaman aşımına uğradığından davanın zaman aşımı nedeniyle reddine karar verilmesini, bu da kabul edilmediği takdirde davacı şirketin Konya 1.
 
@@ -131,6 +141,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/1354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060994500)
+
 Davacılar vekili; Antalya İli, ........
 
 …
@@ -150,6 +162,8 @@ Asıl dava yönünden temyiz olunan Bölge Adliye Mahkemesi kararının 6100 say
 
 ## Yargıtay 3. HD 2023/3489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003709200)
+
 Davacı vekili; borçlu/davalı... ile dava dışı ... .... arasında kredi kartı sözleşmeleri imzalandığını, davalının kredi kartı kullanımından kaynaklanan borçlarını süresi içinde ödememesi sebebi ile temerrüte düştüğünü, davalının temerrütü sonrasında ... .... ile müvekkili arasında temlik sözleşmesi akdedildiğini ve ... .... davalıdan olan alacaklarını müvekkiline temlik ettiğini, ancak gelinen aşamada davalı tarafın müvekkiline de herhangi bir ödeme yapmadığını, davalı ile ... .... arasında akdedilen sözleşmelerin tarafların karşılıklı olarak anlaşması üzerine imza altına alındığını, dava dışı bankanın defter ve kayıtlarının bilirkişilerce incelenmesi neticesinde de bu hususun kolayca belirlenebilecek olduğunu, davalının temlik alan müvekkiline olan borcunu ödemekten imtina etmesinin haksız ve kötü niyetli olduğunu, her geçen gün müvekkilinin zararına sebebiyet verdiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 16.324,76 TL asıl alacağın icra takip tarihi olan 03.07.2014 tarihinden itibaren işleyecek yıllık % 30,24 oranından başlamak üzere değişen oranlarda temerrüt faizi ile birlikte davalı/borçludan tahsilini talep etmiştir.
 
 …
@@ -162,6 +176,8 @@ Dava dosyasının incelenmesinde; dava konusu alacağa ilişkin dava dışı ban
 
 ## Yargıtay 11. HD 2023/3084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947398900)
+
 Davalı ... vekili cevap dilekçesinde; davanın tarafları bakımından dosyanın tefrik edilmesi gerektiğini, zamanaşımı taleplerini saklı tutarak davacıların dava dilekçesinde hangi davalıdan hangi nedenle ne kadar alacak talebinde bulunduklarının ve taleplerini neye dayandırdıklarını belirtmeleri gerektiğini, müvekkilinin diğer davalı bankadan davacıların alacaklarını temlik aldığını, davacıların mimarlık ve danışmanlık hizmetlerinin ne ile ilgili olduğunu ispatlamaları gerektiğini savunarak davanın reddini ve kötü niyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -173,6 +189,8 @@ Dairemizin 07.12.2021 tarih, 2020/3236 E. ve 2021/6929 K. sayılı kararıyla...
 Bir kısım davacılar vekili ve davalı ... vekili yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963535200)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -195,6 +213,8 @@ Temyiz olunan Mahkeme kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/1202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060086900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiş, yapılan ikinci temyiz incelemesi sonucunda, Dairece Mahkeme kararının yine bozulmasına karar verilmiştir.
 
 …
@@ -214,6 +234,8 @@ Mahkemenin 26.12.2006 tarihli ve 2005/789 Esas, 2006/891 Karar sayılı kararı 
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981056900)
 
 Davalı; davacının aynı sözleşmeden kaynaklı açtığı davanın reddine karar verildiğini, aynı konuda yeniden dava açılamayacağından kesin hüküm itirazında bulunduğunu, eksik yatırılan harcın tamamlattırılmasını, dava konusu alacağın üç ayrı icra takibine konu edilerek ilk icra takibinin 15.05.2013 tarihinde başlatıldığını, davanın ise 16.03.2016 tarihinde açıldığını, bu itibarla zamanaşımı süresinin dolması nedeniyle davanın reddini, aynı alacakla ilgili birden fazla icra takibi başlatılması ve dava açılması bakımından davacının aktif husumet ehliyeti bulunmadığını, mükerrer talepte bulunulduğunu, ihale sonucunda imzalanan kira sözleşmesinin 3. maddesinde verilen peşinatın teminat olarak kabul edileceği ve herhangi bir nedenden dolayı iade olunmayacağının kararlaştırıldığını, ihaleye teklif vermeden önce kiralanan alana ilişkin izinlerin alınmadığından davacının haberdar olduğunu, davacının tek taraflı olarak sözleşmeyi feshetme yetkisi bulunmadığını savunarak, davanın reddini ve davacı aleyhine kötü niyet tazminatına hükmedilmesini istemiştir.
 

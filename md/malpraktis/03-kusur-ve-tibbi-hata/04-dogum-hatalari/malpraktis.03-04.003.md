@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104763600)
+
 Davalı ... vekili; davalının davacılardan ...'e uyguladığı tedavinin tıbbi ve deontolojik kaidelere uygun olduğunu, kusurlu ve hukuka aykırı bir fiilinin mevcut olmadığını, yapılan muayene, gözlem, teşhis, müdehale ve tedavi işlemlerin tıp biliminin gereklerine uygun olduğunu davaya konu edilen doğum süreci ile ilgili davalının kusurundan bahsedilemediğini, davaya konu edilen doğum süreci ile ortaya çıktığı iddia edilen zarar arasında tıbben nedensellik bağı mevcut olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -38,6 +40,8 @@ Hal böyle olunca, Mahkemece tam teşeküllü üniversite hastanelerinde görev 
 
 ## Yargıtay 3. HD 2024/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060972300)
+
 1\.
 
 …
@@ -53,6 +57,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; Ma
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108390700)
 
 Davalı vekili cevap dilekçesinde; davacının sağlık sigorta poliçesi ile müvekkili sigorta şirketinde sigortalı olduğunu, dava konusu taleplerin doğum giderleri kapsamında yer aldığını ve doğum teminatının tükendiğini ve Özel Şartlar C.l maddesi uyarınca doğum teminatı dışında diğer teminatlardan yararlandırılmayacağından teminat dışı olduğunu, davacının mesane yer değişmesinin bağımsız bir hastalık olduğuna dair iddialarının tek yanlı olup maddi dayanaktan yoksun ve davacının mesanesinde meydana gelen rahatsızlığın kendi beyanlarından anlaşıldığı üzere tamamen gebelik kaynaklı olduğunu, Özel Şartların C.l maddesinin, "Teminatın Kapsamı" başlıklı paragrafta, doğum giderleri teminatına gebelik ve doğumun neden olduğu rahatsızlıklara ilişkin giderlerin dahil olacağı hususunun açıkça belirtilmiş olduğunu, davacının gebeliği ile mesane rahatsızlığı arasında illiyet bağı bulunduğundan ve davacı gebe kalmasaydı mesane rahatsızlığının ortaya çıkmayacağını, davacının yaptığı giderlerin tamamen gebelikten kaynaklı bir hastalık nedeniyle ve teminat dışı olduğunu, yapılacak bilirkişi incelemesi ile ortaya çıkacağı gibi mesanenin kesilerek uterusa ulaşılmasının olağan bir işlem olmadığını,
 meydana gelen bu durumun sezaryen ameliyatının komplikasyonu olduğunu, açıklanan nedenle mesanede yapılan işlemin doğumdan ayrı kabul edilemeyeceğini, sezeryan işleminin açık olarak komplikasyonu olduğunu ve aynı teminat içinde değerlendirilmesi gerektiğini, dava konusu talepler doğum teminatında yer aldığından ve diğer teminatlar bakımından teminat dışı olduğundan davanın reddini savunmuştur.
@@ -71,6 +77,8 @@ Dosya kapsamında alınan bilirkişi raporunda davacıda meydana gelen mesane r�
 
 ## Yargıtay 3. HD 2023/2859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994466700)
+
 Davacılar vekili; müvekkili ...'ın ... ... Hastanesinde doğum yaptığını, doğumun davalı doktor ... ve davalı ebe ... tarafından yaptırıldığını, doğumdan sonra çocuğun ise oksijensiz kalması nedeniyle ... ...Çocuk Hastanesine sevk edildiğini, doğum esnasında zorlamaya bağlı olarak çocuğun kafatasında çökme meydana geldiği, ayrıca oksijensiz kalmaktan dolayı da beyin hasarı oluştuğu ve buna bağlı olarak özür meydana geldiğini, bebek ...'ın tüm hayatı boyunca tedavi ve rehabilitasyon ihtiyacı olacağını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla baba Mazlum yönünden 1.000 TL maddi tazminat, davacı ... yönünden işgücü kaybı için 1.000 TL maddi tazminat, 1.000 TL bakım, bakıcı ücreti, 1.000 TL tedavi gideri ve rehabitasyon ücreti, davacılar için ayrı ayrı 150.000 TL manevi tazminata karar verilmesini talep etmiştir.
 
 …
@@ -88,6 +96,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; Ma
 
 ## Yargıtay 3. HD 2023/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924271800)
+
 Davacı; 15.11.2007 tarihinde davalı şirkete ait hastanede davalı doktor ... tarafından sezaryanla doğum yaptırıldığını ve 17.11.2007 tarihinde taburcu olduğunu, loğusalık dönemi sona erdikten sonra kanamaları devam ettiğinden başkaca hastanelerde muayene olduğunu ve söz konusu kanamaların doğum esnasında yapılan hata sonucu yırtılma ve delinmeden kaynaklandığını, bunun da tedavi ya da ameliyat yolu ile düzelemeyeceğini, ayrıca bundan sonraki doğumlarında da hayati riske neden olacağını, kanamaların ancak rahminin alınması halinde kesileceğini öğrendiğini, ayda 20-25 gün kanaması olduğunu ve bu durumdan rahatsızlık duyduğunu ileri sürerek hatalı doğum nedeni ile uğradığı cismani zarar nedeni ile 50.000 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 …
@@ -101,6 +111,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; bozma ilamı doğr
 
 ## Yargıtay 3. HD 2022/8942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854383600)
+
 İlk derece Mahkemesince; davanın reddine karar verilmiş, karara karşı davacılar tarafından istinaf başvurusunda bulunulmuştur.
 
 Bölge Adliye Mahkemesince;’..Davacının bilirkişi raporuna itirazında bebeğin kilolu olması nedeniyle sezeryan yapılması gerektiği, bu konuda uyarılmadığı iddiasında ise de, Adli Tıp Kurumu raporunda bebeğin doğum öncesi muayene ve fiziksel gelişimi açısından normal yoldan doğum yaptırılmaz sınırları içerisinde değerlendirildiğinde, davalı doktorun onam belgesi alınırken sezaryen alternatifinin tartışılmasını gerektirir bir durum söz konusu değildir. Bu nedenlerle, davanın reddine karar verilmesi usul ve yasaya uygundur....’ gerekçesiyle ‘..davacı tarafın istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince esastan reddine ‘ karar verilmiştir.
@@ -110,6 +122,8 @@ Bölge Adliye Mahkemesince;’..Davacının bilirkişi raporuna itirazında bebe
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/7359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829443300)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -126,6 +140,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar ... ve ... Sağlı
 
 ## Yargıtay 3. HD 2022/5157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792537900)
+
 Davalılar özetle; mesleğin tüm gereklerinin yerine getirildiğini, çocuğun doğum kanalından kurtarılarak yaşamasını sağlamak için omuzları kurtarmaya yönelik tıbben gerekli standart manevraları uyguladığını, çocukta meydana gelen omuz distosisisinin bir komplikasyon olsuğunu savunarak, davanın reddini dilemişlerdir.
 
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda, ’..Son alınan bilirkişi kurulu raporunda açıklandığı üzere, davacı anne ... ...'nun boyu ve kilosunun vajinal doğum için uygun olduğu, gebelik diabeti tanısı olmadığı, bebeğin doğum kilosunun da vajinal doğum için uygun olduğu, normal doğum yapıldığı esnada bebeğin omuzunun takıldığı, bu durumun önceden öngörülemeyeceği, davalı ... tarafından uygulanan manevraların doğru ve uygun olup kısa zamanda doğumun gerçekleştirildiği, aksi halde bebeğin doğum kanalında kalarak ölüm riskinin olabileceği, omuzu takılan bebeğin kendiliğinden doğması mümkün olmadığı için hayatını kurtarmak için gerekli tıbbi uygulamanın davalı ... tarafından yapıldığı, bu nedenle doktora kusur izafe edilemeyeceği anlaşılmaktadır.
@@ -140,6 +156,8 @@ Hal böyle olunca, mahkemece; manevi tazminat isteminin koşullarının oluşmad
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair karar düzeltme taleplerinin REDDİNE, ikinci bentte açıklanan nedenlerle davcının karar düzeltme talebinin kabulü ile Yargıtay 3. Hukuk Dairesi’nin 29/11/2021 tarih ve 2021/3023Esas, 2021/12141 Karar sayılı bozma ilamının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/4162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774181500)
 
 Davacılar; bebek sahibi olabilmek için davalı ... (A.Ş.nin işlettiği) ... Merkezi'ne başvurduklarını, üç başarısız denemeden sonra evlat edinmeyi düşünmeye başladıklarını, bu aşamada davalı doktorun kendilerine ...
 
@@ -159,6 +177,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara 
 
 ## Yargıtay 3. HD 2022/3191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774222200)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece davanın reddine dair verilen ilk kararın temyiz edilmesi üzerine, Kaptılan 13. Hukuk Dairesinin 27/11/2018 tarihli ilamı ile bozulmuş, mahkemece, bozma ilamına uyularak davanın reddine karar verilmiş, hüküm, davacılar tarafından temyiz edilmiştir.
@@ -173,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacılar yarar
 
 ## Yargıtay 3. HD 2022/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751447800)
+
 Davacılar vekili, anne ...’un 26.05.2012 tarihinde doğum için davalı şirkete ait...Med hastanesinde yatışının yapıldığını, normal doğum sırasında doğumun zor bir şekilde seyretmesi üzerine anne tarafından sezaryen talep edildiğini ancak davalı doktorlarca normal doğum önerildiğini ve sonrasında doğumun bir türlü gerçekleşmemesi üzerine vakum yöntemi ile bebeğin doğurtulmaya çalışıldığını ve bu şekilde bebek ...'un doğduğunu, çocuğun doğar doğamaz beynine oksijen gitmediği ve beyninde ödem oluştuğundan yeni doğan yoğun bakım ünitesine alındığını, davacı bebek ...'un doğduğu günden itibaren bir çok hastanede tedavi gördüğünü ve en son Şanlıurfa ...
 
 …
@@ -182,6 +204,8 @@ Bu nedenle daha somut rapor tanzim edilebilmesi için öncelikle; davacı ...’
 SONUÇ: Yukarıda açıklanan nedenle hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751020200)
 
 Davalı şirket; doğumun gerçekleştiği tarih ile davanın açıldığı tarih arasında haksız fiil için öngörülen iki yıllık zamanaşımı süresinin geçtiğini savunarak, davanın reddini istemiştir.
 
@@ -198,6 +222,8 @@ Dava, davalı şirket tarafından işletilen hastanede çalışan davalı doktor
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/13790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730720600)
 
 Davacılar; davacılardan Yeşim’in 35 hafta 4 günlük gebeliği sırasında bebeğin hareketlerinde azalma olduğunu fark ederek davalı hastaneye 30/05/2014 tarihinde müracaat ettiğini, gebeliğin başından bu yana kendisini takip eden diğer davalı doktorun özensiz muayene ve davranışları ile sorun olmadığı belirtilerek eve gönderildiğini, 31/05/2014 tarihinde yeniden hastaneye başvurduğunu, sekiz saat bekletildikten sonra akşam saatlerinde sezeryan ile doğumun gerçekleştiğini, zamanında müdahale edilmemesi nedeniyle bebeğin refleksleri olmayan şekilde dünyaya geldiğini, 119 gün boyunca kuvezde kaldığını, bebeğin %100 malul olduğunu, davalı doktorun kusurlu olup sorumluluğu bulunduğunu, davalı hastanenin de adam çalıştıran sıfatı ile sorumlu olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla bebek için yapılan/yapılacak tüm masraflar, iş göremezlik tazminatı, bakıcı/bakım harcamaları, hastane giderleri, sağlık ve kontrolleri için yapılacak masraflar, gider kaybı vb. zararlar karşılığı şimdilik 50.000 TL maddi tazminatın, davacılardan anne için 150.000 TL, baba ./..
 
@@ -216,6 +242,8 @@ Bu genel açıklamalardan sonra somut olaya bakılacak olursa; dosya arasında b
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/10540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706618200)
 
 Davacılar; davacı ...’in Özel ... Hastanesinde 15.12.2013 tarihinde sezeryan doğum ile bir erkek çocuğu dünyaya getirdiğini, ancak doğumdan 15 gün sonra kendisinde iç ve dış kanama oluştuğunu, telaşla doğumu yaptıran davalı doktor ...'a başvurduğunu ve kendisine ilaç tedavisi uygulandığını, doktor ile görüştüğünde hamile kalmasını engelleyecek şekilde önlem alınmasını istediğini, doktorun ise kanama ve çocuk emzirme sebebiyle korumanın erken olduğunu söylediğini, yaklaşık üç ay sonra kanama nedeni ile yapılan kontrolde sekiz haftalık ve ikinci kez hamile olduğunu öğrendiğini, sonrasında başlayan kanamanın durmaması üzerine ikinci kez Özel ... Hastanesinde davalı doktor ...'a başvurduğunu ve ...
 

@@ -25,6 +25,8 @@ Geçici iş göremezlik zararı Türk Borçlar Kanununda bedensel zararlar başl
 
 ## Yargıtay HGK 2024/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039013900)
+
 Bilindiği üzere iş kazası sonucu sürekli iş göremezlik nedeniyle uğranılan zararın giderilmesi amacıyla açılan maddi ve manevi tazminat davalarında; zamanaşımı süresi gerek olay tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 125. maddesi ve gerekse yürürlükteki 6098 sayılı Türk Borçlar Kanunun 146. maddesi gereğince haksız fiilin meydana geldiği tarihten itibaren 10 yıldır.
 
 ## Konya BAM 3. HD 2026/2638 K.

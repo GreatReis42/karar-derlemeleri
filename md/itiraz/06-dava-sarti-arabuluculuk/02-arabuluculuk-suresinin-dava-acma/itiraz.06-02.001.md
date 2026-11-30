@@ -21,9 +21,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/6421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089252600)
+
 C.İstanbul Bölge Adliye Mahkemesinin 43. Hukuk Dairesi'nin 18.01.2024 tarihli, 2023/1538 E. ve 2024/41 K. sayılı kararında; "...Haricen öğrenme veya arabuluculuğa başvurma, itirazın iptali davası için kanunda düzenlenen bir yıllık dava açma süresini başlatmayacağından mahkemece işin esasına girilmesi gerekirken, davanın hak düşürücü süre nedeniyle reddine karar verilmesi doğru olmamıştır..." denilerek İlk Derece Mahkemesince, icra takip dosyasında itirazın davacı alacaklıya tebliğ edildiğine dair bir belge bulunmadığı, davacının dava şartı zorunlu arabuluculuğa başvurması ile birlikte artık itirazı ve içeriğini bildiğinin kabul edilmesi ve itirazın tebliğ edilmiş sayılması gerektiği, buna göre arabuluculuk tarihinden itibaren 1 yıllık hak düşürücü sürenin başlayacağı, dava tarihi itibariyle 1 yıllık sürenin geçtiği gerekçesiyle verilen usulden ret kararının kaldırılmasına kesin olarak karar verilmiştir.
 
 ## Yargıtay 3. HD 2022/8936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854370800)
 
 Davacı; internet abonesi olan davalının aldığı hizmet nedeniyle tahakkuk ettirilen faturayı ödemediği gibi bu amaçla başlattığı takibe de itiraz ettiğini, akabinde yaptığı zorunlu arabuluculuk başvurusunda da davalı ile uzlaşma sağlanamadığını ileri sürerek, takibe vaki itirazın iptalini talep etmiştir.
 
@@ -39,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının 6100 sayılı H
 
 ## Yargıtay 3. HD 2022/7530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843173100)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece; davanın kabulüne, davalının, takip dosyasına bildirdiği itirazın iptaline ve takibin aynen devamına, alacağın %20'si oranında belirlenen 69.206,33 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine, davalının takip kesinleştikten sonra yapmış olduğu ödemelere ilişkin iddiaların infaz aşamasında ilgili icra müdürlüğü tarafından değerlendirilmesine karar verilmiştir.
@@ -53,6 +59,8 @@ Eldeki dosyada arabuluculuk sürecinin başladığı 11/05/2020 tarihi ile bitti
 SONUÇ: Yukarıda 1. ve 2. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uyarınca temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/6884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865115200)
 
 Davacı vekili, Tarımsal Amaçlı Kooperatiflere Kullandırılacak Kredilere İlişkin Yönetmelik kapsamında Tarım ve Köyişleri Bakanlığı bütçesine konan ödenekten ortakların mülkiyetinde uygulanmak üzere...-...T.T.K.
 
@@ -116,6 +124,8 @@ Somut olayda ; arabuluculuk son tutanağın düzenlendiği 08/12/2023 tarihi iti
 
 ## İstanbul BAM 12. HD 2026/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200360600)
+
 GEREKÇE: Dava; genel kredi sözleşmesine dayalı başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.6098 sayılı TBKnın 598/3. Maddesine göre, bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak on yılın geçmesiyle kendiliğinden ortadan kalkar. Anılan Kanuni düzenlemeye göre 10 yılın geçmesiyle kefalet ortadan kalkacağına göre, maddi anlamda hak sona erdiğinden bu 10 yıllık süre hak düşürücü süre niteliğindedir. Zamanaşımını kesen ve durduran sebepleri 6098 sayılı TBKnın153, 154’üncü maddelerinde düzenlenmesine karşın hak düşürücü süreye ilişkin bu şekilde bir düzenleme getirmemiştir. Zamanaşımına ilişkin bu düzenlemelerin kıyas yoluyla hak düşürücü sürelere uygulanması mümkün değildir.Hak düşürücü süre kefalet sözleşmesinin kurulmasından başlamaktadır.Kefalete konu borcun muacceliyeti hak düşürücü sürenin başlamasına etkili değildir. Kefalet tarihinden itibaren on yıllık hak düşürücü süre içinde kefil hakkında borçtan dolayı takip başlatılmaması halinde kefalet sözleşmesi kendiliğinden sona erecektir.Somut olayda kefalet sözleşmesinin 16/12/2011 tarihinde akdedildiği belirlenmiştir.
 Bu tarihte başlayan hak düşürücü süre 10 yıl sonunda 17.12.2021 tarihinde dolacaktır.İcra takibinin 19/04/2022 tarihinde başlatıldığı, arabulucuya hak düşürücü süreden sonra 19/07/2022 tarihinde başvurulduğu,pandemi nedeniyle de hak düşürücü süreler 13 mart 2020 tarihinden 15 haziran 2020 tarihine kadar 92 gün süreyle durmuş olup , bu süre ilave edildiğinde icra takibinden evvel 18 mart 2022 tarihinde dolduğu hesaplanmıştır.Davacı vekili; müflis bankanın tasfiyesinin Fon tarafından yürütüldüğü, Fona tanınan hükümlerden yararlandığı ve Fon alacaklarına uygulanan 20 yıllık zamanaşımı süresinin uygulanması gerektiği ileri sürülmüştür. Ancak; elde ki dava zamanaşımı nedeniyle reddi sözkonusu olmayıp ,10 yıllık hak düşürücü süre dolduğundan kefaletin sona ermesi nedeniyle davalı müteselsil kefil gerçek kişilere başvurulamayacağından reddedilmiştir.Açıklanan nedenlerle;5411 sayılı kanunun 141. maddesinde öngörülen zamanaşımı süresinin elde ki davada uygulanma olanağı bulunmadığından davanın reddine ilişkin kararda hukuka aykırılık bulunmamış, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -125,11 +135,15 @@ Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESAS
 
 ## İstanbul BAM 3. HD 2026/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193001300)
+
 2004 sayılı Kanun'un 67 nci maddesinin birinci fıkrasında açıkça itirazın iptali davasının, itirazın tebliğ tarihinden itibaren bir yıl içinde açılması gerektiği düzenlenmiştir. Yukarıda açıklandığı üzere hak düşürücü süre niteliğinde olan bu bir yıllık sürenin başlangıcını, genişletici yoruma tabi tutarak alacaklı aleyhine, anlaşamama tutanağının imzalandığı tarih olarak tespit etmek isabetli değildir.Dava açma süresi, itirazın tebliği ile başlar. İtirazın tebliğ edilmediği bir durumda, dava açma süresi işlemeye başlamayacağından talep olunan konuda aşağıda açıklandığı şekilde uyuşmazlığın giderilmesine karar vermek gerekmiştir. "hususları belirtilmiştir.
 
 Bu halde, haricen öğrenme veya arabuluculuğa başvurma, itirazın iptali davası için kanunda düzenlenen bir yıllık dava açma süresini başlatmayacağından mahkemece işin esasına girilmesi gerekirken, davanın hak düşürücü süre nedeniyle reddine karar verilmesi doğru olmamıştır.Açıklanan nedenlerle, davacının istinaf başvurusunun kabulüne, HMK 353/1-a-6 md g ilk derece mahkemesi kararının kaldırılmasına, işin esası incelenerek hasıl olacak sonuca göre karar verilmek üzere dosyanın ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2026/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202584100)
 
 Davalı ... A.Ş. vekili dosyanın yetkili mahkemeye gönderilmesinden sonra sunduğu cevap dilekçesinde; müvekkili şirket hakkında derdest İstanbul Anadolu 2.
 
@@ -143,6 +157,8 @@ Kabul şekline göre ise, davacı tarafından davanın yasal süresinde açılma
 Somut olayda, davacı arabuluculuk yoluna başvurmuş ise de, kamu düzeni ile ilgili olması sebebiyle iflas davaları zorunlu arabuluculuğa tabi olmadığından arabuluculuk aşamasında geçen süre dava açma süresinin hesabında dikkate alınamayacak olup buna göre iflas ödeme emri davalı borçlu şirkete 18/02/2021 tarihinde tebliğ edilmesine rağmen davanın İİK'nun 176. maddesinin atfı ile 156/son fıkrası uyarınca iflas ödeme emrinin tebliğ edildiği bu tarihten itibaren yasal bir yıllık hak düşürücü süre geçtikten sonra 18/03/2022 tarihinde açıldığı dikkate alındığında davanın yasal süresinde açılmadığı anlaşılmıştır.
 
 ## İstanbul BAM 12. HD 2025/1457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172314200)
 
 İstanbul Anadolu 7. İcra Dairesinin ... esas sayılı dosyası ile davalı tarafından davacıya icra takibi başlatılmış, 16.08.2023 tarihinde 32.001,40 TL, 18.08.2023 tarihinde 3.704,58 TL ve 21.08.2023 tarihinde 13.406,66- TL olmak üzere davacı tarafından toplam 49.112,64- TL ödeme yapılmıştır. İİK'nın 72/7. maddesine göre: "Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını isteyebilir."Davacı son ödemeyi 21.08.2023 tarihinde yapmıştır. Davacı tarafın ödemeyi yaptığı gün arabulucuya başvurduğu son tutanağın tarihi 29.08.2023 tarihi ise de dava dosyasına ekli arabuluculuk dosyasının incelenmesinde arabulucu tarafından son tutanağın 06.09.2023 tarihinde onaylandığı anlaşılmaktadır.
 Bu halde arabulucuda geçen süre hakdüşürücü sürenin işlemesi duracağı gibi; son tutanak arabulucu tarafından onaylanmadığı müddetçe tutanak düzenlenmiş sayılamayacağı ,böylelikle hak düşürücü süre yeniden işlemeye başlamayacağı gözetilmeden davanın açıldığı tarih olan 09.09.2024 tarihi itibariyle hak düşürücü sürenin dolduğu gerekçesiyle davanın reddine karar verilmesi doğru olmamıştır.Açıklanan nedenlerle; hak düşürücü süreler adli tatilde kesilmediğinden davacı vekilinin adli tatil nedeniyle hakdüşürücü sürenin durduğuna ilişkin istinaf nedeni yerinde değil ise de son ödeme tarihi itibariyle başlatılan arabulucu sürecinde arabulucu tutanağının arabulucu tarafından onaylandığı tarih olan 06.09.2023 tarihine kadar hakdüşürücü sürenin durduğu, 09.09.2024 tarihinde açılan istirdat davasının süresinde açıldığı anlaşılmakla davacı vekilinin istinaf başvurusunun kabulüne kararın kaldırılmasına dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -168,6 +184,8 @@ Yukarıda içeriğine yer verilen 6325 sayılı kanunun 18/A maddesinin 15. fık
 
 ## İstanbul BAM 15. HD 2025/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183701700)
+
 12/03/2021 tarihli Bilirkişi Raporunda özetle, davacı ile davalı arasında 12.07.2017 tarihinde Asansör Temin ve Tesisi Sözleşmesi imzalanmış olduğu, davacı tarafından 60.000,00 USD + KDV fatura düzenlenmiş olduğu, davacının alacağın bir kısmını tahsil ettiği, 10.840,91 USD tutarın hala alacaklı olduğu, davalı ticari defterlerinin davacı ticari defterlerini teyit ettiği, davalı yan kayıtlarına göre de davacının 10.840,91 USD alacaklı olduğu, dava konusu asansörlerin sorunsuz ve kusursuz olarak çalıştığının davalı vekili tarafından beyan edildiği belirtilmiştir.Davalı vekili her ne kadar itirazın iptali davasının 1 yıllık sürede açılmadığını iddia etmiş ise de, icra takibine yönelik itirazın davacıya tebliğ edilmediği, davacı beyanına göre arabuluculuğa başvurulduğunda itirazın öğrenildiği, davacının bu beyanının aksini gösterir bir delilin dosyada bulunmadığı, Covid-19 salgını nedeniyle 7226 Sayılı Kanunla dava açma sürelerinin 13.3.2020-30.4.2020 tarihleri arasında durdurulduğu, sonrasında yapılan düzenlemeler ile bu sürelerin 01.5.2020-15.06.2020 tarihleri arasında da uzatıldığı, dolayısıyla arabuluculuk son tutanağından itibaren başlayan dava açma süresinin 13.3.2020-15.6.2020
 tarihleri arasında durması nedeniyle duran bu sürelerin 16.6.2020 tarihinden itibaren yeniden işlemeye başladığı, davanın 02.9.2020 tarihinde açıldığı, dolayısıyla davanın süresinde olduğu anlaşılmıştır.Diğer taraftan davalı vekili Türk Parasını Koruma Hakkında 32 sayılı Karar ilişkin Tebliğ'de değişiklik yapılmasına dair 2018-32751 Nolu Tebliğ'in uygulanması gerektiğini, emredici düzenleme gereğince müvekkil şirketin davacı şirket ile ilgili sözleşmeden kaynaklı borç bulunması halinde Tebliğ’de belirtilen ve 2/1/2018 tarihinde gösterge niteliğindeki TCMB efektif satış kurunun esas alınması gerektiğini ve bu nedenle takip talebindeki döviz kuruna itiraz ettiklerini belirtmiş ise de, söz konusu Cumhurbaşkanlığı Kararnamesi Anayasa Mahkemesi tarafından iptal edildiğinden bu yönüyle de davalı istinaf gerekçesine itibar edilmemiştir.Davalı tarafça, her ne kadar ayıp ve eksik iş iddiası ileri sürülmüş ise de, buna ilişkin ispat edici bir delil dosyaya sunulmamıştır.
 
@@ -175,6 +193,8 @@ Davalı tarafça keşif sırasında bilirkişiye söz konusu ayıbın kendi taş
 Öte yandan alacağın para borcu olduğu görülmekle nispi vekalet ücretine hükmedilmesinde de bir usulsüzlük görülmemiştir.Tüm bu nedenlerle davalı istinafının reddine karar verilmesi gerektiği anlaşılmıştır.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 14. HD 2025/1164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159410300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; dosyanın incelenmesinde; davacının ödemeyi 11.08.2022 tarihinde yaptığı, davayı ise 31.08.2023 tarihinde açmış olduğu, davanın kanunda belirtilen hak düşürücü sürede açılmadığı gerekçesiyle, davanın reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -187,6 +207,8 @@ Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 hükmü uyarınca dosya üzerin
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Adana BAM 9. HD 2025/646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134900600)
 
 Davacı vekili, müvekkili şirket nezdinde sigortalı olan emtiaların Türkiye'den İngiltere'ye taşınması işinin davalı taşıyıcı tarafından yerine getirildiğini, ancak eşyaların taşıma sırasında zarara uğradığını ve zararın müvekkili sigorta şirketi tarafından karşılandığını, işbu zararın davalıdan tahsili amacıyla başlatılan icra takibine de haksız olarak itiraz edildiğini belirterek itirazın iptali ile takibin devamına karar verilmesini talep etmiş, davalı ise zamanaşımı definde bulunarak davanın reddine karar verilmesini talep etmiş olup, neticede mahkemece yazılı gerekçeyle davanın zamanaşımı sebebiyle reddine karar verilmiştir. İşbu karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 

@@ -36,11 +36,15 @@ davanın kabulüne ilişkin kararda kamu düzenine aykırı herhangi bir husus b
 
 ## İstanbul BAM 16. HD 2024/1704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084117200)
+
 GEREKÇE: Dava, menfi tespit ve alacak talebine ilişkindir. Dairemiz önüne gelen somut uyuşmazlık, davacılar vekilinin ihtiyati tedbir ve ihtiyati haciz taleplerinin reddine dair 03/09/2024 tarihli ara karara ilişkindir. Karar davacılar vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, ihtiyati tedbir talep edilen senetlerin suretlerinin ibraz edilmediği, ihtiyati tedbir ve ihtiyati haciz verilebilmesi için gerekli olan yaklaşık ispatın, sözleşmenin haklı olarak feshinin ispatına bağlı olduğu, sözleşmenin haklı olarak feshedilip edilmediği hususunun yargılamayı gerektirdiği anlaşılmakla, davacılar vekilinin yerinde görülmeyen istinaf isteminin reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089863000)
 
 Dava, havayolu taşıması nedeniyle taşımaya konu kargonun kaybı üzerine fazladan ödenen bedelin istirdatı istemine ilişkindir.
 
@@ -61,6 +65,8 @@ HÜKÜM: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin is
 
 ## İstanbul BAM 16. HD 2024/1528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079733300)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 10.Asliye Ticaret Mahkemesi'nin 08/12/2022 tarih ve 2021/695 Esas - 2022/818 Karar sayılı kararıyla; "...
 
 …
@@ -73,6 +79,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 …
 
 ## Ankara BAM 21. HD 2024/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110499200)
 
 Davalı tarafa dava dilekçesinin tebliğ edildiği, davaya karşı cevap verilmediği görülmüştür.
 
@@ -96,6 +104,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 12. HD 2024/1491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076291700)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece; takibe dayanak bonoda keşidecinin davacı, lehtarın ..., davalının da hamil olduğu, bonoda bedelin nakden ahzolunduğunun yazıldığı, davacı tarafından sunulan tellaliye ve komisyon ücret sözleşmesinde emlak komisyoncusunun ve taşınmaz sahibinin dava dışı kişiler olduğu, sözleşmenin 5. maddesinde alıcının bu satışa mahsuben satıcıya cayma akçesi olarak 10.000-TL senedi kapora olarak verdiğinin yazıldığı, ancak senede ilişkin bilgilerin sözleşmeye dercedilmediği, kambiyo senetlerinin illetten mücerret olduğu, senedin aksini iddia eden tarafın iddiasını ispatla yükümlü olduğu, takibe konu senet metninde senedin teminat niteliğinde olduğuna dair herhangi bir ibare bulunmadığı, bu yönde delil ibraz edilmediği, sözleşmenin nisbiliği ilkesi uyarınca sözleşme içeriğinin sözleşmenin tarafı olmayan kişilere karşı ileri sürülemeyeceği, teminat ilişkisinin varlığı halinde de bu iddianın tarafları arasında ileri sürülebileceği, davalı takip alacaklısının bonoyu ciro yoluyla devralan yetkili hamil olduğu, TTK'nın 687. maddesi gereğince davacının şahsi def'i ve savunmaları iyi niyetli hamile karşı ileri süremeyeceği, davalı tarafın bilerek davacının zararına hareket ettiğine dair
 herhangi bir delil mevcut olmadığı, davacı tarafın açıkça yemin deliline dayanmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -105,6 +115,8 @@ herhangi bir delil mevcut olmadığı, davacı tarafın açıkça yemin deliline
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065240500)
 
 Dava İİK 72/1 maddesi uyarınca icra takibinden sonra açılan menfi tespit istemine ilişkindir.
 
@@ -119,6 +131,8 @@ Sonuç olarak , dosya kapsamında iddia ve savunmaya, saptanan dava niteliğine 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2024/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074391800)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -138,6 +152,8 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde; davacı ile dava dışı Sa
 
 ## Adana BAM 9. HD 2024/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050038000)
+
 Davalı vekili tarafından sunulan cevap dilekçesi ile; Davacı tarafın haksız ve kötüniyetli olarak başkasına devrettiği taşınmazları ve aracı davalıya olan borcuna mahsup etmeye çalıştığını, davaya konu çek hakkında .... İcra Müdürlüğü'nün ...
 
 …
@@ -153,6 +169,8 @@ Bu sebeple davacı tarafın bu konudaki delilleri değerlendirilerek ve dava dil
 
 ## İstanbul BAM 17. HD 2024/1226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079739300)
+
 İLK DERECE MAHKEME KARARI İlk derece mahkemesi 07.06.2024 tarihli ara kararı ile; takdiren 580.000,00 TL tutarında nakdi teminatın mahkeme veznesine yatırılması kaydıyla, icra veznesindeki paranın icra müdürlüğünce depo edilerek alacaklıya verilmemesi yönünde ihtiyati tedbir kararı verilmiştir.Davalının tedbir kararına itirazı üzerine mahkemenin 16.07.2024 tarihli ara kararı ile; menfi tespit davalarında ispat külfetinin davalı alacaklıda olduğu, taraflar arasında hizmet alımı hususundaki sözleşme geçerli kabul edilse de, verilen hizmete ve yapılan ödemelere nazaran icra takibine konu alacağın ne miktar olduğunun yargılamayı gerektirdiği, bu nedenle şu aşamada dosyaya sunulan mesajlaşma şeklindeki yazışmalardan hizmetin ne oranda verildiğinin anlaşılamadığı, bu yüzden ihtiyati tedbirin devam etmesinde fayda bulunduğu, kaldı ki duruşmada belirtildiği üzere icra dosyasının ulaştığı alacağın da teminat mektubu yolu ile icraya ibraz edildiği, hal böyle olunca davalı alacaklının haklı çıkması halinde alacağını tahsil edememe gibi bir durumun söz konusu olamayacağı, davalı vekilinin tedbire itirazının yerinde olmadığı gerekçesiyle ihtiyati tedbire itirazın reddine karar verilmiştir.
 
 …
@@ -160,6 +178,8 @@ Bu sebeple davacı tarafın bu konudaki delilleri değerlendirilerek ve dava dil
 72/1. fıkrasında; borçlunun icra takibinden önce veya takip sırasında borçlu bulunmadığının ispatı için menfi tespit davası açabileceği belirtilmiştir. İİK 72/3. fıkrası ise; "İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini istiyebilir." hükmünü düzenlemektedir. Somut davada HMK'ya göre özel kanun niteliğinde olan İİK'nın 72/3 maddesi uygulanması gerekmektedir. Buna göre mahkemece İİK'nın 72/3 fıkrası gereği, davacı borçlunun gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesine dair kararında isabetsizlik bulunmamaktadır. Açıklanan nedenlerle ilk derece mahkemesi ara kararında hukuka aykırılık görülmediğinden davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2024/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040850600)
 
 Davalı takip alacaklısı tarafından, davacı hakkında, İstanbul .... İcra Müdürlüğünün .. esas sayılı takip dosyasında, "20.08.2014 tarihli ... seri numaralı 205.000 TL tutarlı faturadan kaynaklı bakiye alacak" sebebine dayalı olarak 35.000 TL asıl alacak ile 16.028,57 TL işlemiş faizin tahsili istemiyle 07.09.2018 tarihinde ilamsız icra takibi başlatılmış, takip kesinleşmiştir.Davacı, takip dayanağı faturadan kalan 35.000 TLnin 03.11.2015 tarihinde ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2026/40 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188871700)
+
 Davacı vekili:
 Müvekkilinin "Çöp Şutu Sistemi Kontrol Panosu ve Yardımcı Kartların Tasarımı" üretimini ve AR-GE'sini de gerçekleştiren bir şirket olduğunu, taraflar arasında farklı tarihlerde yazılı ve şifahi yapılan anlaşmalar neticesinde davalı tarafından söz konusu ürünlerle ilgili siparişlerin iletildiğini, davalı tarafından verilen siparişler ve ürün talepleri birden fazla olduğu için davalı ile açık hesap şeklinde çalışıldığını, müvekkilinin üretimini ve satımını yaptığı belirtilen ürünlere ilişkin olarak 31.03.2020 tarihli 169.925,90 TL., 06.08.2020 tarihli 191.797,20 TL.ve 12.08.2020 tarih ve 117.174,00 TL. bedelli üç adet fatura düzenlediğini, davalı tarafından farklı tarihlerde bazı ödemelerin gerçekleştirildiğini, son faturaya ilişkin olarak ödemesi yapılmayan miktar üzerinden davalı aleyine Ankara 22.İcra Müdürlüğünün 2021/4641 sayılı dosyası üzerinden ilamsız icra takibi başlatıldığını, ancak davalının haksız şekilde takibe itiraz ettiğini, itiraz neticesinde başvurulan arabululuculuk görüşmelerinde de anlaşma sağlanamadığını belirterek, davanın kabulü ile davalının icra takibine itirazının iptaline, takibin devamına, en az %20 oranında icra inkar tazminatına karar verilmesini talep
 etmiştir.
@@ -52,6 +54,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## İstanbul BAM 12. HD 2026/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188438700)
+
 Dava; iki adet faturaya dayalı itirazın iptali davasına ilişkindir.
 
 Davacı, ... esas sayılı icra takip dosyasında, davacının, davalı adına düzenlediği 08.02.2024 tarih ve ... Nolu E-Fatura 409.419,46-TL., 08.03.2024 tarih ve ... Nolu E-Fatura 20.220,05-TL olmak üzere toplam 429.639,51-TL asıl alacak ile 39.687-TL işlemiş faizin tahsili talebinde bulunmuştur.İcra takibinden evvel davalı temerrüde düşürülmemiştir.Davacı vekili ...nın 1530 maddesi gereği davalının temerrüde düştüğünü ileri sürsede ...nın 1530 maddesi tedarik sözleşmeleri için uygulanabilecek bir hüküm olup tarafların münferit iki fatura ile alım satım yaptığı davalı takip ile temerrüde düştüğünden takipten evvel ki işlemiş faiz isteğinin reddine karar verilmesi yerindedir.
@@ -64,6 +68,8 @@ Ancak; davalı taraf fatura ile alıp ticari defterlerine kayıt ettiği fatura 
 
 ## İstanbul BAM 3. HD 2025/3272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185022300)
+
 Mahkeme; tüm dosya muhteviyatına göre davalı tarafça davacıya sabit fiyat taahhüdünde bulunmasına rağmen davacıdan fazla tahsilatlar yaptığı, ödenmesi taahhüt edilen miktarın mail yazışmalarında açıkça 1.140,00-TL olduğunun görüldüğü ,buna rağmen fatura bedellerinin fazla tanzim edilerek davacıdan talep edildiği, davalının sabit fiyat taahhüdüne rağmen davacıdan fazladan 30.367,2-TL tahsilatta bulunulduğu, davacı tarafça sözleşmenin feshedilmesinin haklı sebebe dayandığı anlaşıldığından davalının davacıdan cayma bedeli ödemesi talep edemeyecek olmasına rağmen cayma bedeli faturası keşide ettiği anlaşılmakla 15.697,53-TL'yi da davalı yandan talep edebileceği,alacağın likid olduğu gerekçesi ile;"1-Davanın kabulü ile, davalının İstanbul Anadolu 18. İcra Dairesinin... Esas sayılı icra dosyasına yapmış olduğu itirazın iptali ile; takibin 46.064,73-TL asıl alacak 181,73-TL işlemiş faiz olmak üzere toplam 46.246,46-TL alacaklı olduğunun tespiti ile bu miktara vaki itirazının iptaline, takibin diğer kayıt ve şartlarla aynen devamına, 2-Likit alacağa vaki haksız itiraz nedeniyle İİK. 67/2.
 Maddesi uyarınca takdiren asıl alacağın %20’si oranında hesaplanan 9.212,95-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar vermiştir.Kararı davalı vekili istinaf etmiştir.İstinaf dilekçesinde; davanın takibin yapıldığı İstanbul Anadolu ATM de açılması gerektiği,yapılan tahakkuk ve faturalama işleminde hesap hatası bulunmadığı ve mevzuata uygun düzenlendiğini,hükme esas ek raporun eksik inceleme ve hatalı değerlendirmeye dayandığı,ihtirazi kayıt ileri sürmeden faturaların ödendiğini,icra inkar tazminatına hükmedilmemesi gerektiğini belirterek kararın kaldırılmasını talep etmiştir.6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Dava,fazladan ödendiği ileri sürülen tutarın tahsiline yönelik yapılan takibe karşı itirazın iptali ve icra inkar tazminatı talebine ilişkindir.İstanbul Anadolu 18 İcra Müdürlüğü'nün...
 
@@ -71,6 +77,8 @@ E. sayılı dosyasında davacı alacaklı tarafından davalı borçlu hakkında 
 Taraflar arasında akdedilen sözleşmeye göre davacı şirketin her ay ödemesi gerekli fatura bedelinin 1.140,00-TL olması gerekmekte iken 2022 Eylül ayı için 2.152,7-TL ile Ekim ayı için 4.858,3-TL, Kasım ayı için 7.580,7-TL, Aralık ayı için 5.311,30-TL, 2023 Ocak ayı için 10.464,20-TL fatura keşide edildiği görüldüğünden; davalı tarafından toplam 30.367,2-TL fazla tahsilat yapıldığı hesaplanmaktadır.
 
 ## İstanbul BAM 3. HD 2025/3269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185025200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı/borçlu ... arasında yıllardan beri süre gelen iş ortaklığı bulunduğunu, taraflar tüm resmi işlemlerin müvekkili üzerinden olacak şekilde uzun yıllar ticaretle uğraştıklarını, 2020 yılı içerisinde işbu ortaklıklarını sona erdirme kararı almaları neticesinde 01.09.2020 tarihli protokolü imza ederek iş ortaklıklarını sonlandırdığını, protokolün 3. ve 5. maddeleri gereğince ödemeyi taahhüt ettiği 146.500-TL'yi ödeme günü olan 31.12.2020 tarihinde ödememesi nedeniyle 5. maddede düzenlenmiş olan cezai şartın devreye girdiğini, bu kapsamda müvekkiline 200.000-TL ödeme yapması gereken borçlunun borcunu ödemediğini, davalı/borçlunun protokole ve tüm şifahi vaatlerine rağmen ödeme yapmaması sonucunda İstanbul 36. İcra Müdürlüğü'nün...
 
@@ -83,6 +91,8 @@ Maddesi gereğince ödemeyi taahhüt ettiği 100.000,00 TL'nin 80.000,00 TL'sini
 İran dan olan alacaklardan sebep olan herhangi bir mahkeme masraflarından ... sorumlu olacaktır...." şeklinde düzenlenmiştir.Buna göre taraflar arasındaki protokolde kararlaştırılan ödemelerin yapılmadığı, anılan protokolde vergilerin ödenme koşuluna bağlı olduğunun belirtilmediği, alacağın sözleşmede belirtilmesi nedeniyle likit olduğu, mahkemece kaldırıma kararı doğrultusunda yargılama yapılarak yazılı şekilde karar verilmesinde isabetsizlik bulunmamaktadır.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirilmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2025/2975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183390000)
 
 Davacı vekili dava dilekçesinde özetle;davalı (borçlu) ile müvekkili şirket arasında davalının sayacına ilişkin olarak imza altına alınan 925054 nolu Elektrik Abonelik Sözleşmesinden kaynaklanan cayma bedeline ilişkin olmak üzere 1 adet cayma faturası bedelinin ödenmemesi sebebiyle,T.C. Merkezi Takip Sistemi'nin ... E.
 
@@ -99,6 +109,8 @@ Plastik Sanayi ve Ticaret Limited Şirketi hakkında 308.156,36 TL cayma bedeli,
 
 ## İstanbul BAM 3. HD 2025/2940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182875000)
+
 Davacı vekili dava dilekçesinde özetle; ... San. A.Ş, ..Perakende Satış A.Ş ve ...
 
 …
@@ -114,6 +126,8 @@ Somut olayda ,alacağın niteliğine göre (mükerrer tahsilat iddiası bulundu�
 
 ## İstanbul BAM 3. HD 2025/2678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174171700)
+
 Davacı vekili dava dilekçesinde özetle;Davacı vekili dava dilekçesinde özetle;müvekkilinin ütü paket işi ile uğraştığını, davalı şirket tarafından kendisine tahakkuk edilen elektrik fatura bedellerini düzenli ödediğini, müvekkiline ait iş yerine gelen davalı şirket çalışanlarının iş merkezinde bulunan bütün elektrik sayaçlarına rutin kontrol yapacaklarını beyan ettiklerini, akabinde iş merkezinde bulunan diğer bütün iş yerleri hakkında kaçak elektrik kullanım tutanağı düzenlendiğini, sayaç incelemesine müvekkilinin davet edilmediğini, müvekkilinin kaçak elektrik enerjisi kullanmadığını, davalı şirketin usul ve yasalara aykırı olarak iki adet kaçak elektrik faturasının toplam bedeli olan 118.653,99 TL'yi müvekkili üzerinden kesme baskısı oluşturarak tahsil etmeye çalıştıklarını, müvekkilinin dava konusu edeli ödemeye gücünün olmadığını, ancak bedelin ödenmemesi halinde de davalı şirketin müvekkilinin iş yerinde kullanılan elektrik enerjisini keseceğini, elektriğin kesilmesi sebebi ile müvekkilinin iş yerini kapatmak zorunda kalacağını, işbu nedenle nedenle elektrik enerjisinin kesilmesi işlemlerinin tedbiren durdurulmasına karar verilmesini dava ve talep etmiştir.
 
 …
@@ -123,6 +137,8 @@ Zira takibe konu faturaların dayanağı, davalının kaçak elektirik kullandı
 
 ## İstanbul BAM 3. HD 2025/2659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179004200)
+
 Perakende Satış A.Ş. 'ye ödenip ödenmediği araştırılmadan kaçak tüketim miktarından düşümü hatalı olup eksik incelemeye dayalı kararın bu yönüyle de kaldırılması gerektiğini,hükme esas alınan raporda Enerji Fonu, TRT payı ve BTV bedeli ve dolayısıyla buna bağlı olarak hesaplanan KDV bedeli hatalı hesaplanmış olup eksik inceleme sonucunda verilen kararın kaldırılması gerektiği, hükme esas alınan bilirkişi raporunda kaçak ve ek tüketim hesabı hatalı olduğundan işbu hatalı fatura hesaplamaları üzerinden yapılan gecikme zammı ve KDV hesabı yönünden verilen kararın hatalı olduğu,amme alacaklarının tahsiline ilişkin faiz hükümleri uygulanması gerekirken yasal faiz uygulanmasının hatalı olduğunu,icra inkar tazminatı konusunda da eksik hüküm verildiğini,alacağın likit olduğunu,alacağın tahsilini temin için ihtiyati haciz kararı verilmesinin de yerinde olmadığını ve verilmesi gerektiğini,asıl davanın tümden reddine,birleşen davanın ise tümden kabulüne karar verilmesi için asıl ve birleşen kararın kaldırılmasını talep etmiştir.6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Asıl dava kaçak ve ek tüketim bedeli nedeniyle menfi tespit,birleşen
 dava aynı kaçak tespit tutanağı gereği düzenlenen kaçak tahakkuk bedellerinin tahsiline yönelik yapılan takibe karşı itirazın iptali ve icra inkar tazminatı talebine ilişkindir.İstanbul 6.İcra Müdürlüğünün ... esas sayılı dosyasında ... tarafından... ... ... Sanayi Limited Şirketi aleyhine 1.202.273,15 TL kaçak ... bedeli, 10.259,39 TL gecikmiş gün faizi, 1.846,67 TL faizin kdvsi olmak üzere toplam 1.214.379,23 TLnın tahsiline yönelik yapılan ilamsız takibin itiraz üzerine durdurulduğu görülmüştür.Taraf vekillerince asıl ve birleşen davada ayrı ayrı uzman görüş içerir raporlar dosyaya sunulmuştur.
 
@@ -131,6 +147,8 @@ Piyasaları Tüketici Hizmetleri Yönetmeliğinin 44.maddesine göre 26/09/2018 
 Sanayi Ticaret Limited Şirketi'ne 26/07/2021 son ödeme tarihli 554.675,58 TL tutarlı kaçak ... faturasının tahakkuk ettirildiği ancak ... tarafından yapılan kaçak tüketim hesabının ...
 
 ## İstanbul BAM 3. HD 2025/2648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178827200)
 
 Noterliğinin ... yevmiye no.lu ihtarnamesi ile iade edildiğini, tüm bu nedenlerle; davacının dava konusu haksız ve mesnetsiz icra takibine ilişkin itirazlarının kabulü ile birlikte takibin iptalini, yine davacının haksız ve hukuki dayanaktan yoksun davasının reddini, davacının tazminata mahkum edilmesini talep etmiştir.Mahkeme, davalının sözleşme süresi bitmeden tedarikçi değiştirdiği, bu kapsamda davalıya tahakkuk ettirilen cezai şart konulu takibe konu faturaların usulüne uygun düzenlendiği, davalılardan ...'ın kefaletinin TBK'daki şekil şartlarını taşıyıp geçerli olduğu, bu kapsamda alacağın tahsili için yapılan icra takibine yönelik davalı itirazının haksız olduğu gerekçesi ile;"1-Davacının davasının KABULÜ İLE, Davalıların ...'nin 2021/1020346 esas sayılı dosyasına yaptığı itirazın iptali ile, takibin 70.384,20-TL asıl alacak+taleple bağlı kalınarak 633,70-TL işlemiş faiz olmak üzere toplam 71.017,93-TL üzerinden devamına, 2-Asıl alacak miktarı olan 70.384,20-TL'nin %20'si oranında icra inkar tazminatının davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine" karar vermiştir.Kararı davalılar vekili istinaf etmiştir.İstinaf dilekçesinde; bilirkişi raporlarına
 yapıkları itirazlarınını değerlendirilmeden eksik inceleme ile karar verildiğini,ayrıca davalı ... yönünden kefalet hükümleri açısından kefaletin gerçekleşmediğini,bu davalı kefilliğin geçerli olmadığını ve davanın reddi gerektiğini,ayrıca davacı temsilcisi ...'nun borçlandırıcı işlem yetkisinin olup olmadığının sorulması taleplerinin de dikkate alınmadığını,davacının başka tedarikçiye geçmesinden sonra geç ödenen fatura nedeniyle davacının sözleşmeyi feshettiğini,cayma bedeli alınmayacağının davacı temsilcisi Bekir tarafından kendilerine sözlü olarak bildirildiğini,davacının cayma bedeli talep edemeyeceğini,yetkili icra dairesinin Ankara olduğunu,yeniden rapor alınmasını ve davanın reddine karar verilmesi için kararın kaldırılmasını talep etmiştir.6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Dava,cayma bedeli faturalarının tahsiline yönelik yapılan takibe karşı itirazın iptali ve icra inkar tazminatı talebine ilişkindir.

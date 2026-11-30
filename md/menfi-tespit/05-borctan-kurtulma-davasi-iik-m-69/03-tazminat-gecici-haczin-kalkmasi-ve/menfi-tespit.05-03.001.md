@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759678600)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin dava dışı üçüncü kişi ...’nun geçirmiş olduğu trafik kazasındaki kusursuz sorumluluğu nedeniyle, ...'ye, "Harici Sulh, İbra, Feragat ve Alacak, Dava ve Dava Haklarının Temliki Sözleşmesi" ile 10.000TL ödeme yaptığını, ...’nun bu sözleşme ve ödemeden önce müvekkili şirket aleyhine, Antalya 2. Asliye Hukuk Mahkemesinin 1999/983 E. sayılı dosyasında ve bu dosya ile birleşen Antalya Asliye 4.
 
 …
@@ -33,6 +35,8 @@ Hukuk Genel Kurulunda yapılan görüşmeler sırasında; davanın tazminat öde
 ile bozulması gerektiği yönünde görüş ileri sürülmüş ise de; bu görüş yukarıda açıklanan nedenlerle Kurul çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2015/1352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115868800)
 
 Davalı vekili, davacı tarafın sigortalısının tüm zararlarının karşılandığını belirterek davanın reddini savunmuştur.
 
@@ -69,6 +73,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 4. HD 2025/8699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167581300)
+
 Davacı vekili dava dilekçesi ile; sürücü olan davacı ile davalıya sigortalı araç sürücüsü arasındaki 17.11.2018 tarihli kazada müvekkilinin malul kaldığını, tedavi masrafları ve faturalandırılan diğer giderlerinin olduğunu belirterek fazlaya ilişkin hakları saklı kalmak ve sonradan artırılmak kaydı ile şimdilik 500,00 TL alacağın 13.12.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 29.05.2019 tarihli açıklama dilekçesi ile 500,00 TL tazminat miktarının, 200,00 TL'sinin sürekli iş göremezlik tazminatı, 200,00 TL'sinin geçici iş göremezlik tazminatı, 100,00 TL'sinin bakıcı gideri talebi olduğunu beyan etmiştir.
 
 …
@@ -86,6 +92,8 @@ bu durumda CMK'nın 253/19. maddesindeki uzlaşmanın sağlanması nedeniyle "so
 
 ## Yargıtay 9. HD 2025/7455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204027200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 29.10.2016 tarihinde ... ve ... kardeşlerin işini yapmaya başladığını, Şirketin o dönemdeki unvanının ... Turz. İnş.
 
 …
@@ -102,6 +110,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/12263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155371500)
+
 Davacı vekili dava dilekçesinde; davalı ... nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan araç ile davacı motorsiklet sürücüsü arasında meydana gelen çift taraflı trafik kazası sonucu davacının yaralandığını ve % 5 oranında malul kaldığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 5.100,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; ıslahla talebini yükseltmiştir.
 
 …
@@ -117,6 +127,8 @@ Uyuşmazlık Hakem Heyeti kararına süresi içinde davalı vekilince itiraz edi
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının (3) nolu bendinde yer alan "56.000,00 TL" ibaresi çıkartılarak yerine "17.900,00 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043639300)
 
 Davacı vekili dava dilekçesinde; müvekkili hakkında kambiyo senetlerine mahsus takip başlatıldığını, takip konusu bono tanzim edilirken bononun, müvekkiline dini inançları üzerine yemin ettirildiğini ve zorla imzalattırıldığını ileri sürerek takibe konu bono nedeni ile borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -135,6 +147,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/3484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109180700)
+
 İlk derece mahkemesince; arsa payı karşılığı inşaat sözleşmesine dayalı asıl ve birleşen alacak davalarında, sözleşmeye göre verilmesi gereken 4. kat 8 numaralı daire yerine, 3. kat 7 numaralı dairenin tahsis edildiği, sözleşmede belirtilen katın bir alt katı olması nedeniyle dairede değer eksikliği yaratacağı, müteahhidin Kültür Tabiat Koruma Kurulu kararı gereği imara yasak olduğu yönündeki mücbir sebebe dayanmasının mümkün olmadığı, oluşan zarardan mesleki bilgi ve tecrübesi nedeniyle müteahhidin sorumlu olduğu gerekçesiyle, asıl ve birleşen davaların kabulüne karar verilmiştir.
 
 …
@@ -146,6 +160,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesinin ilk derece mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/13611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115258900)
 
 Davacı vekili dava dilekçesinde; 18.09.2019 tarihinde davalının trafik sigortacısı olduğu aracın davacının sürücüsü olduğu araca çarpması neticesinde meydana gelen trafik kazasında davacının yaralandığını, davalının kaza nedeniyle davacıya eksik ödeme yaptığını, belirsiz alacak davası açtıklarını belirterek şimdilik 5.000,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -162,6 +178,8 @@ Davalı vekili cevap dilekçesinde; kaza nedeniyle açılan soruşturma dosyası
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/8521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015560400)
 
 Davacı vekili dava dilekçesinde; davacının yolcu olduğu davalıca zorunlu mali sorumluluk sigortası (...) poliçesi ile sigortalı aracın 18.08.2015 tarihinde karıştığı trafik kazası sonucu davacının yaralandığını, davalının %12 maluliyet oranına dayanarak ödeme yaptığını, ancak davacının maluliyetinde gelişen durum nedeniyle artış olduğunu, %43.2 oranında artan maluliyeti olduğunu belirterek, fazlaya dair hakları saklı kalmak kaydı ile şimdilik 20.000,00 TL bakiye sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla talebini 93.778,00 TL'ye yükseltmiştir.
 
@@ -180,6 +198,8 @@ Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici 
 
 ## Yargıtay 12. HD 2023/3865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935952000)
+
 Borçlunun itiraz dilekçesinde kira sözleşmesini ve imzasını inkar etmediği, takip konusu borcu ödediğini İİK'nın 269/c maddesinde yazılı belgelerle kanıtlaması gerektiği, bu nitelikte bir belge sunmadığı gerekçesi ile istemin kabulü ile itirazın kaldırılmasına, borçlunun Kayseri İli, Pınarbaşı İlçesi, ....., Mah. bulunan ...Erişim numaralı 59257 sicil numaralı maden sahasından tahliyesine, asıl alacak miktarı olan 399.129,60 TL'nin % 20'si oranında 79.825,92 TL'nin borçludan alınarak alacaklıya verilmesine, borçlu borçtan kurtulma, menfi tespit veya istirdat davası açarsa hükmolunan tazminatın tahsilinin dava sonuna kadar tehir olunmasına ve dava lehine sonuçlanırsa daha önce hükmedilmiş olan tazminatın kalkmasına karar verilmiştir.
 
 …
@@ -187,6 +207,8 @@ Borçlunun itiraz dilekçesinde kira sözleşmesini ve imzasını inkar etmediğ
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/3250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933229500)
 
 Davacılar vekili asıl dava dilekçesinde; müvekkilinin şirket çalışanı olan ...’a banka işlemlerinde kullanılmak üzere imzalı, kısmen yazılı, kısmen boş olan belge bıraktığını, ...’ın imzalı olarak bırakılan bu belgeyi bono haline dönüştürüp ağabeyi ...’a verdiğini, sahte olarak düzenlenen bono nedeniyle ... tarafından müvekkili hakkında icra takibi yapıldığını ileri sürerek, bono nedeniyle borçlu olunmadığının tespitine karar verilmesini istemiştir.
 
@@ -209,6 +231,8 @@ Mahkemenin yukarıda tarih ve sayısı belritilen kararı ile asıl davada daval
 
 ## Yargıtay 11. HD 2022/6642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838711100)
+
 Davacı vekili, davacı ile davalı arasındaki ticari ilişki nedeniyle davacı tarafından 122 adet fatura düzenlendiğini, bu faturaların 80 adetini davalıya satılmış ve teslim edilmiş mallara ilişkin olduğunu, 40 adetinin davalı tarafından taraflar arasındaki anlaşmaya ve ticari teamüllere aykırı olarak düzenlenen ve davacı tarafından tekrar iade edilen faturalara ilişkin olduğunu, davalı tarafından bu faturalara itiraz edilmediğini, 2 adet faturanın ise vade farkı alacağından kaynaklandığını, söz konusu faturaların bedelinin ödenmemesi üzerine başlatılan takibe davalı tarafından haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, yetki itirazıyla birlikte davalının sözleşmeden kaynaklanan edimlerini yerine getirdiğini, ancak davacının sözleşmeden kaynaklanan borçlarını ifa etmediğini ve davalının alacaklarını şirket defter ve kayıtlarına işlemediğini belirterek, davanın reddini ve kötüniyet tazminatına karar verilmesini istemiştir.
@@ -222,6 +246,8 @@ primi, tedarik zinciri primi ve fiyat farkı faturası olarak tahakkuk ettirilip
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2022/5927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794360300)
 
 Davacı; işlettiği ücretli yoldan davalının aracıyla geçmesine rağmen geçiş ücretini ödemediği, ihlalli geçiş ücretinin cezalı olarak tahsili amacıyla başlattığı icra takibine davalının haksız olarak itiraz etmesiyle takibin durduğu ileri sürerek; takibe vaki itirazın iptalini ve lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -237,6 +263,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının kanun yararına
 
 ## Yargıtay 21. HD 2020/3003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587781900)
+
 Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.Hükmün davacılar ile davalılardan ... Mirasçıları ... vs. vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
 
 …
@@ -247,6 +275,8 @@ Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazmin
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585431900)
 
 Davacılar vekili, davalı ...'ın, davacılar hakkında, 21/08/2013 tarihinde, davacılardan aldığı 30.000,00 USD bedelli bonoya dayanarak ...İcra Müdürlüğü'nün 2013/7744 Esas sayılı dosyası ile 60.200,21 TL'lik icra takibi başlattığını, davacı ...'ın bu borçtan doğan asıl alacağı ve fer'ilerini, ...'ın .... şubesi nezdindeki hesabına 15.06.2015 tarihinde 88.000,00 TL EFT yapmak suretiyle ödediğini, borcun ödenmesinden sonra davalı ...'ın takibe son verip takibe konu olan bonoyu teslim edeceğini beyan etmesine rağmen, davacıları oyaladığını, takipten kaynaklanan alacağını 10.09.2015 tarihinde diğer davalı ...'e devrettiğini, davalı ...'in icra takibine devam ettiğini, ödeme tarihi ile devir tarihi dikkate alındığında, EFT aracılığı ile ödeme işlerinin alacak devredilmeden önce yapıldığını, davacılar ile ... arasında bu bono dışında başka herhangi bir alışveriş de olmadığını, devrin kötüniyetli ve haksız kazanç elde etme amaçlı olduğunu ileri sürerek, takibe konu alacağın davacı ... tarafça ödendiğinin ve davalılara borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmişlerdir.
 

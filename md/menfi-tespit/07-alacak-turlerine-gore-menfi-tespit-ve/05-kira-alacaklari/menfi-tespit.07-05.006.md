@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/2334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657430200)
+
 İlk derece mahkemesince; yargılama sırasında ve ilamdan önce hazırlanan mutabakatnameye dayanarak ilamdan sonra menfi tespit ve istirdat davası açılmasının usulen mümkün olmadığı ve mutabakatnamenin yerine getirilip getirilmediğinin de belgelendirilmediği gerekçesiyle davanın reddine karar karar verilmiştir.
 
 …
@@ -35,11 +37,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 373/1 maddesi 
 
 ## Yargıtay 5. HD 2021/1392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645101700)
+
 …
 
 ... ... 15. Asliye Hukuk Mahkemesince, 6100 sayılı HMK'nın 4/a maddesinde kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar" ın Sulh Hukuk Mahkemesinin görev alanında olduğu belirtildiği, dava konusu alacağın hasılat kira alacağına ilişkin olduğu, kira alacağı kapsamına giren davalara 6100 sayılı HMK'nın 4/a maddesi gereğince Sulh Hukuk Mahkemesinin bakmakla görevlendirildiği, davacının talebininde bu kapsama girdiği gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 3. HD 2020/6481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614921900)
 
 Davacı, davalı ile aralarında kira sözleşmesi bulunduğunu, 2012 yılı kira bedelinin tahsili için davalı tarafından Marmaris 1.
 
@@ -59,6 +65,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı tarafın sair ka
 
 ## Yargıtay 11. HD 2020/4627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626942800)
+
 Davalı asil beyanında, şirketteki tüm hisselerini davacıya devrettiğini, bu devir ile alakalı bir de protokol yapıldığını, protokol gereği dükkanların demirbaşlarını ve iki kamyonu davacıya teslim ettiğini, davacının kamyonların devrini almak istemediğini, dükkanların kira olduğunu ve davacının babasına teslim ettiğini belirterek davanın reddini istemiştir.
 
 İlk derece mahkemesince, taraflar arasında imzalanan protokole göre davacıya devredileceği belirtilen iki adet aracın trafik tescil kayıtlarına göre 3. kişilere ait olduğu ve davacıya devredilmediği, taşınmaz mülkiyetinin devrinin resmi şekilde yapılan satım sözleşmesi ile mümkün olduğu ancak mülkiyet devrinin gerçekleştirilmediğinin anlaşıldığı gerekçesiyle davanın kabulü ile davacının davalıya vermiş olduğu toplamı 70.000,00 TL olan senetlerden dolayı davalıya borçlu olmadığının tespitine karar verilmiş, hükme karşı davalı vekilince istinafa başvurulmuştur.
@@ -69,6 +77,8 @@ Bölge adliye mahkemesince dosya kapsamı ve istinaf aşamasında alınan bilirk
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2020/3384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626502100)
 
 Davacı, taraflar arasında geçerli 21/08/2009 tarihli kira sözleşmesine göre davalı kiracının 2011 yılı Mayıs ayına ilişkin eksik ödenmiş kira bedeli borcu ile Haziran ve Temmuz aylarına ilişkin ödenmemiş kira bedeli borcunun bulunduğunu, belirtilen alacağın tahsili için davalı aleyhine ... 11. İcra Müdürlüğünün 2011/7994 esas nolu dosyası üzerinden ilamsız takibe geçildiğini, davalının borca ve takibe itiraz ettiğini belirterek itirazın iptaline, takibin devamına ve icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -87,6 +97,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2020/2628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620681300)
+
 Davacı, 25/03/1994 başlangıç tarihli 10 yıl süreli kira sözleşmesi ile ... Otogarında bulunan iki adet işyerinin kiracısı olduğunu, uzayan dönemde kira bedellerini %10 olarak artırarak ödediği halde davalı belediyenin tek yanlı olarak kira bedellerini belirleyerek kira farkı ve gecikme zammı toplamı 54.234,20 TL yönünden borçlu olduğunu bildirdiğini, bahse konu borcun zamanaşımına uğradığını; öte yandan yapılan ödemelerin itirazsız olarak kabul edildiğinden fark kira bedelleri yönünden talepte bulunulamayacağını belirterek davalıya 54.238,20 TL borcunun olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, uyuşmazlığın 2005-2010 yılları arasındaki kira farklarından meydana geldiğini, davalı kiracının belediye encümenince belirlenen kira bedellerini ödemediğini belirterek davanın reddini savunmuştur.
@@ -102,6 +114,8 @@ kiraya veren tarafından, davacıya 2005, 2006, 2007, 2008, 2009 ve 2010 yıllar
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/1778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646558600)
 
 Davacı; dava konusu taşınmazda 20/08/2009 başlangıç tarihli ve aylık 3.250,00 TL bedelli kira sözleşmesi ile kiracı olduğunu, davalının ise yeni malik olduğunu, davalı tarafça yapılan tek taraflı kira artışını kabul etmediklerini, aleyhine Küçükçekmece 4. İcra Müdürlüğünün 2011/6325 esas sayıl icra dosyası ile başlatılan takibe kısmi itirazda bulunarak, 2011 yılı Ağustos ve Eylül ayları kira bedeli farkı olmak üzere toplam 573,80 TL asıl alacak ve 207,27 TL ücreti vekalet ve harçlar olmak üzere toplam 781,07 TL borcun kabul edildiğini ve kısmi ödeme yapıldığını, işbu takip dosyasına dayanılarak davalı tarafça açılan tahliye davasının reddedildiğini ancak temyiz sonucu red kararının Yargıtayca bozulduğunu, bunun üzerine Küçükçekmece 1.
 
@@ -119,6 +133,8 @@ SONUÇ: Yukarıda birinci bentte yazılı gerekçeler ile davalının karar düz
 
 ## Yargıtay 3. HD 2020/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620308900)
+
 Davacı; Kayseri 2. İcra Müdürlüğünün 2013/7636 esas sayılı dosyası ile aleyhine icra takibi yapıldığını, sözkonusu icra dosyası ile talep edilen alacağın kiralananın tahliye edilmesi nedeniyle haksız olduğunu belirterek, Kayseri 2. İcra Müdürlüğünün 2013/7636 esas sayılı dosyasında borçlu olmadığının tespiti ile %20 kötüniyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -135,6 +151,8 @@ SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davacının sair temyiz i
 
 ## Yargıtay 3. HD 2020/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646571200)
+
 Davalı, cevap dilekçesinde özetle; dava konusu taşınmazın Maliye Hazinesine tescil edilmeden önce Değirmenköy Belediye Başkanlığı tarafından dükkanlar inşa ettirildiğini, davalı tarafından yaptırılan dükkanların kiraya verilmesinde hukuka aykırı bir durum olmadığını, kiraya verenin malik olması gerekmediğini, davacının sözleşmenin feshine dair bir irade göstermediğini, kira sözleşmesinin halen ayakta olduğunu, hazinenin talep ettiği ecrimisil bedelinin belediye tarafından yaptırılan dükkanlar için değil arazi nedeniyle talep edildiğini, davacı ile düzenlenen kira sözleşmesinin arsaya ilişkin olmayıp dükkana ilişkin olduğunu beyanla davanın reddini savunmuştur.
 
 …
@@ -146,6 +164,8 @@ Davalı, cevap dilekçesinde özetle; dava konusu taşınmazın Maliye Hazinesin
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan kararın davalı taraf yararına HUMK'nın 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/1218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595598300)
 
 Davalı şirket vekili, davacıların iddialarının daha önce yargılaması yapılarak kesinleşen Gaziantep Asliye Ticaret Mahkemesi’nin 2007/174 esas ve 2012/175 karar sayılı ve 08.03.2012 tarihli kararıyla sübut olduğunu, ayrıca aralarındaki sözleşme hükümleri kapsamında kiracı davacı şirketin kira bedellerini ödemekten imtina edemeyeceğini belirterek davanın reddini talep etmiştir.
 
@@ -160,6 +180,8 @@ Birleşen davanın konusu ise finansal kiralama sözleşmesinin haklı feshi, ki
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574309800)
 
 Davacı, davalı ile aralarında 19/12/2016 tarihli on yıl süreli kira sözleşmesi bulunduğunu, aylık 7.250TL olan kira bedelinin her ay düzenli olarak banka kanalıyla ödendiğini, buna rağmen davalı tarafından kötü niyetli olarak 2017 yılı Haziran ayı ile 2018 yılı Ocak aylarına ilişkin toplam yedi aylık kira bedelinin tahsiline yönelik icra takibi başlatıldığını, takibe konu aylara ilişkin kira borcu takip tarihi öncesinde ödenmiş olduğundan takibe itiraz edildiğini, belirterek takip nedeniyle borçlu olmadığının tespiti ile lehlerine asıl alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesini talep etmiştir.
 
@@ -176,6 +198,8 @@ Somut olayda, hükme esas alınan kira sözleşmesinde; davalı ... dışında .
 SONUÇ: Yukarıda açıklanan nedenlerle Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesinin kararı kaldırılarak, Bölge Adliye Mahkemesi kararındaki " B- Davanın kabulüne, davacının Bursa 13. İcra Müdürlüğü'nün 2018/1294 Esas sayılı takip dosyası nedeniyle davalıya borçlu olmadığının tespitine," ifadesinden sonra " asıl alacağın %20'si oranında olan 11.955TL haksız takip tazminatının davalıdan alınarak davacıya verilmesine" ifadelerinin yazılması suretiyle hükmün düzeltilmesine ve Bölge Adliye Mahkemesi kararının 6100 sayılı HMK’nun 370/2. maddesi uyarınca, davacı yararına düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 3. HD 2019/10556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561337200)
 
 Davacı; davalı kiraya veren ile imzalanan 01.06.2012 başlangıç tarihli 10 yıl süreli kira sözleşmesiyle kiralanan binanın iskan ruhsatının davalı tarafından, 4 ay gecikmeli olarak Ekim/2012 başında teslim edildiğini, 07.08.2012 tarihli iskan belgesinde birinci ve ikinci bodrum katların da otopark olarak tahsis olunduğunun anlaşıldığını, davalı kiralayanın Eylül 2012 başlarında birinci ve ikinci bodrum katlar ofis olarak düzenlenmiş ise de; bu değişikliğin belediyeden izin alınmadan yasaya aykırı olarak yapıldığının anlaşıldığını bu durumda ruhsat alınamayacağı ve amaçlanan kullanım şekline göre en az 60-100KW enerji ihtiyacı olduğu halde binada sadece 18 KW lık bir enerji kapasitesi bulunduğunu, bu eksikliğin de davalı tarafından giderilmediğini, davalı/kiralayanın TBK' nın 301. maddesinde düzenlenen ve aksi kararlaştırılamayacak nitelikte olan “amaca elverişli teslim” yükümlülüğünü yerine getirmediği için, TBK'nun 304.
 
@@ -195,6 +219,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle karar düzeltme isteminin kabulü ile; 
 
 ## Yargıtay 3. HD 2019/9425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569951500)
+
 Davacı, davalı ile aralarında belediye sınırları içinde kalan arsanın kullanımına ilişkin kira sözleşmesi bulunduğu, ancak kiralananın fiilen hiç kullanılmadığını, sadece evrak üzerinde kiracı olarak göründüklerini, davalı tarafından ... 3. İcra Müdürlüğü'nün 2010/8132 Esas sayılı dosyası ile aleyhine başlatılan takipte birikmiş kira alacağı toplamı 7.319.18 TL 'nin tahsiline yönelik talebin haksız olduğunu belirterek takibe konu alacak nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, takibin 2008 yılına ait kira bedelinin tahsili amacıyla başlatıldığını, takip talebinde 2008 yılı aylık kira bedeli olarak 9 aylık kira bedeli istenmesi gerekirken 11 aylık kira bedelinin takibe konu edildiğini, kira borcunun aylık 375,70TL den toplam 3.381,30 TL olduğunu bildirerek davanın reddini dilemiştir.
@@ -210,6 +236,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 3. HD 2019/8976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565418900)
+
 Davacı, dava dilekçesinde özetle; davalı ile aralarında 2014 yılında imzalanan kira sözleşmesi ile davalıya ait taşınmaz üzerine yapı yapılması ve işletilmesi için anlaştıklarını, sözleşmede taşınmaz üzerinde sözleşme anında mevcut bulunan binanın yıkılacağının ve yerine apart otel inşa edileceğini, inşaat süresinin sözleşmenin imzalandığı tarihten itibaren 3 yıl olduğunun belirlendiğini, davalının sözleşme gereğince belirlenen sürede yer teslimini gerçekleştirmediğini ve bu nedenle teslim alınamayan kiralananda inşaata başlayamadığını, kusuru olmadığını belirterek kira borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı, cevap dilekçesinde özetle; taraflar arasında imzalanan sözleşmede işin süresinin ve kira ödemelerinin sözleşme tarihi itibariyle başlayacağının açıkça düzenlendiğini, kira bedelleri ve ödemeye ilişkin hükümde de davacının imza tarihinden itibaren kira bedeli ödeyeceğinin düzenlendiğini, eski kiracı taşınmazı işgal ettiğinden henüz teslimin gerçekleşmediğini, taşınmaz tahliye edildiğinde davacıya teslim edileceğini belirterek davanın reddini talep etmiştir.
@@ -223,6 +251,8 @@ Bozma ilamı sonrası, mahkemece bozma ilamına uyulmasına karar verilerek; sö
 SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle 6100 sayılı HMK' ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'un 428.maddesi uyarınca hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/8307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557818300)
 
 Davacı, dava konusu mecurda kiracı olduğunu, 15.10.2015 tarihli kira sözleşmesine dayanılarak Karşıyaka 4. İcra Müdürlüğü'nün 2014/449 Esas sayılı icra takip dosyası ile 1.1.2011-31.12.2013 dönemi 34 ay eksik ödenen ve hiç ödenmeyen toplam 59.772,50 TL kira borcu olduğundan bahisle hakkında takip yapıldığını, oysa taraflar arasında 02/01/2011 tarihli aylık 550 TL kira bedellli bir kira sözleşmesi daha yapıldığını, alacaklı sahte olduğunu iddia etse de bu sözleşmenin sahte olmadığını ve kira bedellerinin düzenli olarak ödendiğini, kira borcu bulunmadığını belirterek borçlu olmadığının tespiti ile takibin iptalini, % 20 tazminata hükmedilmesini talep ve dava etmiştir.
 

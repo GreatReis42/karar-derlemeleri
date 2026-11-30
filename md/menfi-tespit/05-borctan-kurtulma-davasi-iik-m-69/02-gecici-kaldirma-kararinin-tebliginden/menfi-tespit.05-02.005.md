@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2021/1838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684727100)
+
 Mahkemece, davanın kısmen kabulü ile, 740.935,22-TL asıl alacak ve işleyecek faiz oranı ile yetkiye itirazların da iptaline, 37.543-TL açısından davanın reddine, 740.935,22-TL'nin % 20 oranında olan 148.187,04-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine, kısmen reddedilen miktar açısından kötü niyet tazminatının reddine karar verilmiştir. Davacı vekili istinaf dilekçesinde, mahkemece davanın kabulüne karar verilmesinin isabetli olduğunu, ancak işlemiş faiz talebinin reddine karar verilmesinin hatalı olduğunu, yine buna bağlanan yargılama giderine dair hüküm yönünden sınırlı olmak üzere istinaf ettiklerini, sözleşmelerin 5.
 
 …
@@ -40,6 +42,8 @@ HÜKÜM: Gerekçesi açıklandığı üzere; 1-Davacı vekilinin istinaf başvur
 
 ## Trabzon BAM 4. HD 2021/1709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717039200)
+
 Davalı vekili cevap dilekçesinde özetle; davanın yetkili mahkemede açılmadığını, müvekkilinin yerleşim yerinin Ankara olduğunu, Trabzon Mahkemelerinin yetkili olmadığını, icra dairesinin yetkisine itiraz ettiğini, yetkisizlik nedeniyle davanın reddi gerektiğini. Esasa ilişkin beyanlarında ise; 30/12/2017 tarihli fiyat farkı faturası ile taraflar arasında cari hesaptan kaynaklanan alacak borç kalmadığını, müvekkilinin davacıya borcu olmadığını, davanın reddini talep ettiği görülmüştür.
 
 …
@@ -56,6 +60,8 @@ Somut olay incelendiğinde; davacı ile davalı arasında yapılan ticari alış
 
 ## İstanbul BAM 16. HD 2021/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667879900)
+
 MAHKEME KARARI; İstanbul 10.Asliye Ticaret Mahkemesi, 09.05.2018 gün ve 2016/252 E., 2018/616 K.sayılı kararıyla; "Adli Tıp Kurumu Fizik İhtisas Dairesinden alınan 21/06/2016 tarihli 4074 sayılı ATK raporunda gerekse bu rapora yapılan itiraz sonucu ATK Genişletilmiş Uzmanlar Kurulundan aldırılan 24/01/2018 tarih 424/375 sayılı ATK raporları dikkate alındığında davaya konu senet altındaki imzanın davacı ... eli ürünü olduğunun tespit edildiği...davacının ele geçirilen imzasının üzerine senet oluşturulduğu iddiaları ve bu iddiaların yargısal süreç içerisinde sürekli değişkenlik göstermesi de dikkate alındığında davacının bu iddialarının borçtan kurtulmaya matuf olduğu ,davaya konu senet altındaki imzanın bilimsel ve teknik olarak davacı eli ürünü olduğunun tespit edildiği" gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -63,6 +69,8 @@ MAHKEME KARARI; İstanbul 10.Asliye Ticaret Mahkemesi, 09.05.2018 gün ve 2016/2
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalılar vekillerinin istinaf başvurularının 6100 sayılı HMK 353/1-b-1 maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İzmir BAM 17. HD 2021/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670267900)
 
 Davacı vekili,müvekkili şirketin her türlü bina alışveriş merkezleri ile devlet bazlı kurumların her türlü alt yapı faaliyetlerini yürüttüğünü, ... tarafından kendilerine ihale olunan işte hak edişlerin ödenmesinde kaymalar olması nedeniyle müvekkilinin acze düştüğünü , borca batık duruma geldiğini , ancak sunulan iyileştirme projesinin uygulanması halinde şirketlerin mali durumunun ıslahının mümkün olduğunu ileri sürerek, müvekkili şirketin iki yıl süreyle iflasının ertelenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -79,6 +87,8 @@ niyetli olarak hareket ettiği kanaati oluştuğundan ve iflasının ertelenmesi
 
 ## İstanbul BAM 17. HD 2021/60 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626145600)
+
 İLK DERECE MAHKEME KARARI:Mahkemece, tarafların karşılıklı iddia ve savunmaları, alınan ve benimsenen bilirkişi kurulu raporu, tüm delillere göre, bilirkişi kurulu raporunda ayrıntılı olarak dayanaklarıyla açıklandığı üzere, davalı şirketin ekonomik açıdan zor durumda olması nedeniyle fesih ve tasfiyesine karar verildiği, davalı şirket ve tasfiye memuruna gönderilen tebligatların adresin bilinmesine rağmen tebliğ edilemediği, bir başka anlatımla davalı şirketin borç ve taahhütlerinden kurtulma amacıyla sürekli adres değiştirdiği, hileli davranışlarda bulunduğu, diğer yandan muaccel ve çekişmesiz borçlarında ödeme güçlüğü çektiği gibi bu durumun süreklilik arzettiği, bu nedenle İİK ‘nın 177/2. maddesinde sayıldığı üzere borçlunun ödemelerini tatil ettiği, borçtan kurtulmaya çalışan davalı şirketin alacaklılarının durumunun daha da kötüleşebileceği, alacaklıların daha da risk altında bulunduğu gerekçesiyle davanın kabulü ile davalı şirketin iflasına karar verilmiştir.
 
 …
@@ -86,6 +96,8 @@ niyetli olarak hareket ettiği kanaati oluştuğundan ve iflasının ertelenmesi
 gerekse de tasfiye memurundan alacaklarının tahsiline kavuşamaması nedeni ile davalı şirketin İİK 177/1-2 maddeleri gereğince doğrudan doğruya iflas talep ettiği, borçlu şirket ve tasfiye memurunun yerleşim yerlerinin belli olmasına rağmen yerleşim yerlerinin belirsiz hale geldiği tebligatların muhataplara tebliğ edilemediği, borçlunun belirsiz tutum ve davranışları belirgin taahhütlerinden kurtulmaya çalıştığı, borçlunun ödemeleri bir nevi tatil etmiş eğiliminde olduğu, bu nedenle davalının İİK 177. madde gereğince doğrudan doğruya iflas talebinin, yerinde olduğu belirtilmiştir.Davacı vekili, rapora beyan dilekçesinde, davalının ödemelerini tatil ettiği ve ödeme yapmaktan kaçındığının tespit edildiğini, davanın kabulü ile İflas kararı verilmesini istemiştir.Davalı vekili rapora beyan dilekçesinde, salt tebligatların yapılış şeklinden hareketle davacının haklı olduğundan söz edilemeyeceğini, tespitlerin somut duruma uymadığını savunarak ek rapor alınarak, davanın reddine karar verilmesini istemiştir.Mahkemece yukarıda yer verilen gerekçeye istinaden davanın kabulü ile davalı şirketin iflasına karar verilmiştir.Dava tarihinde yürürlükte bulunan 2004 sayılı İİK ‘nun 177.maddesinde …
 
 ## İstanbul BAM 14. HD 2020/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581522700)
 
 İNCELEME VE GEREKÇE Dava, davacıların ortak olduğu şirketin davalıların yönetici oldukları dönemde haksız eylemleri neticesi zarara uğratılması sebebiyle tazminat istemine dayalı olarak açılmıştır. Yani, TTK'nın 553-561. maddeleri arasında düzenlenen yönetim kurulu üyelerinin ve yöneticilerinin sorumluluğu kapsamında açılan tazminat davasıdır. İstinaf incelemesi HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. TTK'nın 553. maddesine göre, yönetim kurulu üyeleri ve yöneticilerin kanun ve esas sözleşmeden doğan yükümlülüklerine aykırı olarak kusurlu fiil ve işlemleri sonucunda şirketin doğrudan uğradığı zarar sebebiyle şirkete, pay sahiplerine ve alacaklılara karşı zarardan sorumludurlar. Dava dilekçesindeki anlatımdan davalı banka yöneticilerinin bir dönem şirket yönetim kurulunda bulunduğunun iddia edildiği anlaşılmakla davacıların bankaya karşı açmış oldukları davada aktif dava ehliyetini haiz olup olmadıklarının ilk derece mahkemesince denetlenmediği görülmektedir. Zira davalı banka cevap dilekçesinde husumet itirazında bulunmuştur.
 Her ne kadar ilk derece mahkemesince, davalıların ibra edildikleri gerekçesiyle sorumlu olmadıklarına karar verilmiş ise de davalılar hakkında verilen ibra kararının ilgili zarar kaleminin tüm açıklığı ile genel kurulda tartışılması halinde gerçek anlamda borçtan kurtulma olarak değerlendirilebileceği, oysa ki gerekçeli kararda davalılar hakkındaki ibra kararının verildiği genel kurul tutanaklarının içeriğine ilişkin herhangi bir değerlendirme bulunmadığı sadece sözkonusu genel kurul kararlarına tarih belirtilerek atıfta bulunulduğu anlaşılmakla bahsi geçen ibra kararları içerik itibariyle denetlenerek dava dilekçesinde ileri sürülen zarar kalemlerinin de genel kurulda ne şekilde tartışıldığı ilk derece mahkemesince tespit edilmemiştir.
@@ -107,11 +119,15 @@ Davalı vekili davaya cevap dilekçesinde özetle; davacı şirketin tamamen kö
 
 ## İstanbul BAM 14. HD 2019/24 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471633300)
+
 Talep, İİK'nın 257 vd. maddeleri gereğince ihtiyati haciz istemine ilişkindir.Davacı, taraflar arasındaki ticari ilişki kapsamında bakiye cari hesap alacağı bulunduğu ve davalının mallarını kaçırma hazırlığında olduğu iddiasıyla ihtiyati haciz talebinde bulunmuş, ilk derece mahkemesince talep reddedilmiştir. Alacaklı vekili bu ret kararına karşı, yasal süresi içinde istinaf başvurusu yapmıştır. İİK'nın 257. Maddesi uyarınca, "Rehin ile temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir" .Kural olarak, muaccel olmayan bir alacak için ihtiyati haciz istenemez ise de İİK'nın 257/2. maddesine göre, alacaklının alacağını tahsil yönünden ciddi bir tehlikeye düştüğüne veya düşmekte olduğuna delalet edecek hallerin varlığı halinde ihtiyati haciz istenebilir. Bu haller, borçlunun belli bir yerleşim yerinin olmaması, borçlunun taahhütlerinden kurtulmak amacıyla mallarını gizlemeye, kaçırmaya hazırlanması veya kendisinin kaçması veyahut da alacaklının haklarını ihlal eden hileli işlemlerde bulunması halleridir.
 Böyle bir durumda alacaklının, alacağı ve ihtiyati haciz sebeplerinin varlığı, özellikle borçlunun borçtan kurtulmak amacıyla mallarını gizlemeye veya kaçırmaya hazırlandığı hakkında, mahkemeye kanaat verecek deliller göstermesi gerekir. Buradaki ispat, esas davadaki gibi tam bir ispat değildir. Mahkemenin alacağın ve ihtiyati haciz sebeplerinin varlığına kanaat getirmesi yeterlidir.İİK'nın 258.maddesi uyarınca, alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeğe mecburdur. Somut olayda, davcının alacağının bulunup bulunmadığı, alacak varsa muaccel olup olmadığı, alacak muaccel değilse davalının mallarını kaçırma hazırlığı içinde olup olmadığı hususları yaklaşık olarak ispat edilmemiştir.Dava dışı ... İşi. Ltd. Şti. ile borçlu şirket arasında organik bağ bulunduğuna ilişkin iddiayı destekleyen belgeler sunulmuş olsa da bu iki bağlı şirket gibi hareket ettiklerine, anılan şirketin mallarını kaçırdığına, borçlu şirketin de onunla birlikte hareket ettiğine dair yeterli kanıt sunulmamıştır.
 Tüm bu açıklamalara göre, ilk derece mahkemesince ihtiyati haczin reddine dair karar isabetli olup, alacaklı vekilinin istinaf sebep ve gerekçeleri yerinde görülmediğinden, istinaf başvurusunun reddine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 3. HD 2018/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450555800)
 
 Davalı vekili cevap dilekçesinde özetle; ödeme emrinde belirtilen faturaların müvekkiline tebliğ edilmediğini, müvekkili şirketin borçlu olduğu iddia edilen faturalardan haberdar edilmediğini, anılan faturaların verilen hizmetin karşılığı veya konuşma ücretleri olmadığını, müvekkilinin bir ihlalde bulunmadığını, cezai bir yaptırımı da hak etmediğini, davacının tebliğ etmediği faturanın gecikme faizlerini talep ettiğini, bu durumun yasal olmadığını, haksız ve kötü niyetli olarak müvekkili şirket aleyhine icra takibi başlatıldığını bildirmek suretiyle, şirket aleyhine açılan davanın reddi ile itirazının kabulüne, haksız ve kötü niyetli olarak müvekkili aleyhine başlatılan icra takibi nedeniyle davacı yanın %40'tan az olmamak kaydı ile kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 

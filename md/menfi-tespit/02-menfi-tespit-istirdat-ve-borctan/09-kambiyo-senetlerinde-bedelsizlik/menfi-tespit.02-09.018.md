@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 5. HD 2022/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771616300)
+
 Davacı vekili dava dilekçesi ile; Bursa 2. İcra Dairesinin 2018/9396 sayılı dosyasıyla davacı aleyhine kambiyo takibi başlatıldığını, ancak takibe konu bononun teminat amacıyla verildiğini, muaccel bir borcu göstermediğini, bononun arkasında teminat için verildiğine dair şerh bulunduğunu, bononun esasen 11 plakalı aracın kiralanmasına yönelik olarak sözleşme kapsamında verildiğini, davalı tarafın sözleşmeyi ihlal ettiğini ve edimlerini yerine getirmediğini buna rağmen takip başlattığını ileri sürerek borçlu olmadıklarının tespitine ve takibin iptaline, davacı tarafın haksız takip tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesi ile; davanın reddini istemiş davacının uzun zamandır servis işiyle uğraştığını ve davacıyla internet sitesindeki ve çevresinden edindiği bilgilerden yola çıkarak iletişime geçtiğini ve bir araç kiraladığını, servis araçlarının plakalarının araç malikleri üzerine kayıtlı olduğunu bu nedenle aracın ve plakanın birbirinden bağımsız alınıp satılamadığını, plaka sahibi kimse servis aracının mülkiyetinin de ona ait olması gerektiğini, aracın mülkiyetinin güvence altına alınması için senet düzenlendiğini, kira sözleşmesi sona erdiğinde araç sahibinin plakayı trafikten çekme belgesiyle sökerek araç satışını tamamladığını, bu sözleşmenin de benzer mahiyette yapıldığını, davacının 38.000,00 TL'lik araç satış bedeline karşılık bu bonoyu düzenleyip verdiğini, bononun arkasındaki yazının da davacı tarafından yazıldığını, davalının aracı aldıktan sonra bir çok masraf yaptığını, kira bedellerini de ödediğini, belirtilen kira miktarının da gerçeğe uygun olmadığını, ancak daha sonra araç mülkiyetini almak istediklerinde araç sahibinin 20.000,00 TL fatura kesmeyi teklif ettiğini bunun üzerine davalının bu bedel üzerinden satışı kabul etmediğini, aracı çekici vasıtasıyla
@@ -40,6 +42,8 @@ Davacı vekilinin istinaf isteminin 6100 sayılı HMK. 353/1-b-1 maddesi gereği
 
 ## İstanbul BAM 43. HD 2022/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749930400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece toplanan delillere göre, tarafların ağaçtan mandalina satışı konusunda anlaştıkları, yazılı bir sözleşme yapmadıkları, davacı taraf her ne kadar ürünün kendisine tesliminin yapılmadığını iddia etmiş ise de, İstanbul Büyükşehir Belediye Başkanlığı Hal Müdürlüğü'nden getirtilen sevk irsaliyeleri karşısında mandalina ürününün davacı tarafça teslim alındığı gerekçesiyle davanın reddine karar verilmiştir. Bu karara karşı, davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -50,6 +54,8 @@ GEREKÇE: Dava, İİK 72. maddesi kapsamında, bedelsizlik iddiasına dayalı me
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744505600)
 
 Davacı vekili dava dilekçesinde özetle; davacı şirket ile davalı Uras Dövme ve Metal San. Tic. Ltd.
 
@@ -124,6 +130,8 @@ Davacıların istinaf taleplerinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644335900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 12/02/2019 tarih ve 2015/110 Esas - 2019/95 Karar sayılı kararı ile; "....Davacı yan, davalının taşınmaz alımına bir kısım emlakçı arkadaşları ile aracı olduğunu, davalının satın aldığı taşınmazın niteliğinde yanılgıya düşürüldüğünü bildirerek aile ve arkadaş ortamlarında kendini rahatsız etmesinin önüne geçmek için bu taşınmaza satış bedelinden yüksek fiyatta alıcı bulduğunu, davalının vekalet vermesi halinde taşınmazın satışını gerçekleştirip zararını karşılayabileceğini, bu kapsamda taşınmazın vekaleten devrini teminen davalı tarafça vekalet vermek konusunda şart koşulan davaya konu senedi taraflar arasındaki uzun süredir devam eden arkadaşlığa ve güvene dayanarak verdiğini iddia etmiş ise de davalı yan davaya konu senedi taraflar arasındaki nakit para borcuna istinaden aldığını savunmuştur.
 
 …
@@ -134,6 +142,8 @@ Dosya kapsamı ile davacı, dava konusu senedin teminat senedi olduğu yönünde
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/90 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631393400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 21/10/2020 tarih ve 2020/499 Esas sayılı ara kararında;
 "....Yukarıda bahse konu hukuki ilke ve yasal düzenlemelere göre somut olay değerlendirildiğinde; -Taraflar arasında sözleşme ilişkisi bulunup bulunmadığı, -Davalının sözleşmeden kaynaklı edimini yerine getirip getirmediği, -Davacının sözleşme kapsamında davalıya çeki teslim edip etmediği, -Çeklerin bedelsiz kalıp kalmadığı, -Bu çekten dolayı davacının davalıya karşı borcunun bulunup bulunmadığı, -Çekin davacıya iade koşullarının veya bedelinin davacıya ödenmesi koşulunun gerçekleşip gerçekleşmediği hususlarında yaklaşık ispat şartını sağlayacak herhangi bir delile talebin değerlendirilmesi tarihi itibari ile rastlanmadığı ve ihtiyati tedbir talep eden vekilinin iddialarının bu haliyle yargılamayı gerektirir nitelikte olduğu anlaşılmakla, ihtiyati tedbir talebinin reddine..."gerekçesi ile, Davacı vekili iddiaları kapsamında uyuşmazlık konusu çeklerin avans için verildiği hususunun ve malların teslimi yönlerinin yargılama gerektirmesi anlaşılmakla davacı vekilinin ödemeden men kararı verilmesi ve icra takiplerinin girişilmemesine yönelik ihtiyati tedbir talebinin değerlendirme tarihi itibari ile REDDİNE karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda

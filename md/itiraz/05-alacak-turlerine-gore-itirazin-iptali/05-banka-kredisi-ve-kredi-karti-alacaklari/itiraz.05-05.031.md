@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2019/69 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473132300)
+
 Davacı vekili dava dilekçesinde özetle; davacı banka ile davalılar arasında temel bankacılık hizmet sözleşmesi ve kefalet sözleşmeleri imzalandığını, bu sözleşmeye istinaden kredi kullandırıldığını, borçların ödenmemesi üzerine ihtarname keşide edildiğini, ihtarnameye rağmen borçların ödenmemesi üzerine İstanbul Anadolu ...
 
 …
@@ -39,6 +41,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin ve davalılar vekilleri
 
 ## İstanbul BAM 37. HD 2018/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454350700)
+
 Dava, kredi kartı borcu nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -46,6 +50,8 @@ Dava, kredi kartı borcu nedeniyle başlatılan icra takibine vaki itirazın ipt
 İstanbul 10. Asliye Ticaret Mahkemesince ise, "... taraflar arasındaki temel ilişkinin kredi kartı üyelik sözleşmesinden kaynaklandığı, davalı ...'nin kredi kartı üyelik sözleşmesinden kaynaklanan borcunu ödemediği iddiasıyla, davalı hakkında icra takibi yapıldığı ve söz konusu icra takibine yapılan itiraz üzerine itirazın iptali davası açıldığı, davalının tacir olmadığı gibi, 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 3.maddesinin k bendinde belirtilen tüketici konumunda olduğu, tacir olmadığı gibi, kredinin de ticari işletme kredisi olmadığı, bireysel kredi konumunda olduğu, bu itibarla 6502 sayılı yasanın 3, 73 ve 83/2 maddesi uyarınca davaya bakma görevinin Tüketici Mahkemesinde olduğu..." gerekçesiyle görevsizlik kararı vermiştir.
 
 ## İstanbul BAM 37. HD 2018/1286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423566700)
 
 Dava, ödenmeyen kredili mevduat hesabından kaynaklı alacak nedeniyle başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -55,6 +61,8 @@ Dava, ödenmeyen kredili mevduat hesabından kaynaklı alacak nedeniyle başlat�
 Bu hususlar gözetildiğinde mahkememiz görevli olmayıp, mahkememize görevsizlik kararı veren Asliye Hukuk Mahkemesi görevli olduğundan mahkememizin görevsizliği nedeniyle" gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2018/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456563000)
 
 Davalı ... vekili cevap dilekçesi ile; takipte ve davada İstanbul Mahkeme ve İcra Dairlerinin yetkili olduğunu, müvekkilinin nakit blokaj rehni teminatı karşılığında davacı bankadan 6196085/35/1 no.lu kredi hesabı üzerinden nakit kredi kullandığı, bu krediyi 18/02/2015 tarihinde nakit blokaj serbest bırakılarak kredinin kapatıldığını, TBK 121 m. ile 3095 sayılı K’nun 3.
 
@@ -69,6 +77,8 @@ Bakırköy ....İcra Müdürlüğünün ... Esas sayılı dosyasına konu 1.364,
 Davalılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2018/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397177700)
 
 Davacı vekili dava dilekçesinde özetle, davalının temlik öncesi alacaklı banka ...Bank A.Ş'den kredi kartı aldığı, harcamaları bankanın ...bank A.Ş. Tarafından devralınmasından sonra da devam ettiği, davalı borcunu ödemediğinden hesabın kat edildiğini, alacağın davacıya temlik edildiğini, davalı hakkında İstanbul .. İcra Müdürlüğünün ...
 

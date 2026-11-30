@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Trabzon BAM 4. HD 2022/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846119300)
+
 Davacı vekili dava dilekçesinde özetle;
 Müvekkili banka ile borçlu şirket arasında 31/10/2016 ve 11/07/2017 tarihli genel kredi sözleşmesi imzalandığını, bu sözleşmeye istinaden davalı borçluya kredi kullandırıldığını, davalılardan ......’ün iş bu sözleşmeyi kefil sıfatıyla imzalamış olup, borçtan müşterek ve müteselsil olarak sorumlu olduğunu, söz konusu kredi borcunun ödenmemesi üzerine müvekkili banka tarafından hesap kat edilmiş ve 10/10/2018 tarih ve 31656 yevmiye numaralı ihtarname ile durumun borçlulara bildirildiğini, ihtara rağmen borcun ödenmemesi üzerine, borçlular aleyhine Trabzon İcra Müdürlüğü’nün 2020/9977 Esas numaralı dosyası ile icra takibine geçildiğini, davalı borçlular aleyhinde devam eden icra takibine itiraz etmiş ve takibin durmasına sebebiyet verdiğini, davalı borçluların bu itirazlarında kötü niyetli olduklarını, borçluların söz konusu kredi sözleşmesinde imzalarının olduğunu, ödemelerin yapılmadığını ve bu nedenle de borçlu olduklarını bildiklerini, davanın kabulü ile davalıların itirazlarının iptaline ve takibin devamına, davalıların alacağın %20’sinden az olmamak üzere kötü niyet tazminatına mahkum edilmelerine karar verilmesini dava ve talep ettikleri görülmüştür.
 
@@ -34,6 +36,8 @@ Davalı vekili cevap dilekçesinde özetle; Davacı banka tarafından dava konus
 Bu noktada hemen belirtmek isteriz ki; her ne kadar bankacı bilirkişi raporunda BSMV'nin kamu alacağı olması nedeni ile bilirkişi tarafından yapılan faiz hesaplaması sonucu çıkan rakamlara BSMV uygulanmış ise de, takip talebinde davacı banka BSMV kalemi altında herhangi bir talepte bulunmamış olup, taleple bağlılık ilkesi gereği alacaklı - davacı banka tarafından talep edilmeyen BSMV alacağının takip talebine eklenmesine veya Mahkememizce hükme dahil edilmesine yasal olanak yoktur. BSMV kamu alacağı olmakla birlikte kamu yani maliye BSMV'yi kredi kullandıran bankadan tahsil etmekte, sonrasında maliyeye BSMV ödeyen banka bunu isterse kredi borçlusuna yansıtmaktadır, yani kamu alacağı her halükarda tahsil edilmektedir ve ancak ödemeyi yapan bankanın talebi halinde kredi müşterisine yansıtılmaktadır. Somut olayımızda ise davacı - alacaklı banka, davalı - borçludan BSMV talep etmediği için bankacı bilirkişi tarafından BSMV dahil edilerek bulunan alacak miktarından BSMV çıkarılarak 714.899,43 TL'si asıl alacak, 17.029,86 TL'si işlemiş faiz olmak üzere toplam 731.929,29 TL tutarlı kısım yönünden davanın kısmen kabulü bakiye kısım yönünden ise davanın reddi gerekmiştir.
 
 ## Samsun BAM 3. HD 2022/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762567600)
 
 Davalı vekilinin cevap dilekçesinde özetle; Davacı banka ile akdedilen üye işyeri sözleşmesi kapsamında davacı banka tarafından verilen pos cihazının kullanıldığını ancak tahsis edilen kredi kartı üzerinden herhangi bir harcama yapılmadığını, davacı bankaya kredi kartı harcamalarından dolayı herhangi bir borçlarının bulunmadığını, davalı ile davacı banka arasında akdedilmiş herhangi bir işletme kredi kartı sözleşmesi/kredi sözleşmesi bulunmadığını, davacı banka tarafından borcun kaynağının tam ve net olarak belirtilmeyip ihtarnamede kredi borcu, dava dilekçesinde ise kredi kartı harcamalarından doğan borç şeklinde çelişkili beyanlarla açılan davanın haksız, hukuka aykırı ve yasal dayanaktan yoksun olduğunu beyanla davanın reddine, yargılama giderleri ile vekalet ücretinin davacıya tahmiline karar verilmesini talep ettiği anlaşılmıştır.
 
@@ -58,6 +62,8 @@ Dosya üzerinde yapılan incelemede, davacı alacaklı bankanın .... tarihli ta
 Dosyanın içerisinde bulunan Konya .... İcra Müdürlüğü'nün .... Esas sayılı takip dosyasının incelenmesinde; davacı şirketin alacaklı, davalı şirketin ise borçlu olduğu, takibin 25/09/2017 tarihinde, 31.350,00 TL asıl alacak, 462,41 TL işlemiş faiz olmak üzere toplam 31.812,41 TL üzerinden başlatıldığı, takip dayanağı olarak 26/07/2017 tarihli ... nolu 31.350,00 TL'lik faturaya dayanıldığı, fatura örneğinin takip talebine eklendiği, incelenmesinde; davacı tarafından davalı borçlu adına açık fatura olarak tanzim edildiği, ödeme emrinin davalı borçlu şirkete 03/10/2017 tarihinde tebliği üzerine aynı gün, şirket vekilinin borcu olmadıklarından bahisle takibe, borca, ödeme emrine, faiz oranına, işlemiş faize ve tüm ferilerine itiraz ettikleri, süresinde yapılan itiraz üzerine icra müdürlüğünce İİK 62/1 ve 62 maddeleri gereğince takibin durdurulduğu, itiraz dilekçesinin veya durma kararının davacı alacaklıya tebliğ edildiğine dair dosyada bilgi ve belge bulunmadığı, bu nedenle iş bu itirazın iptali davasının 1 yıllık hak düşürücü süre içerisinde açıldığı anlaşılmıştır.
 
 ## Adana BAM 9. HD 2022/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747609200)
 
 Davalı vekili cevap dilekçesi ile; takip doyasında 03/09/2018 tarihli ve seri A sıra nolu ... olan faturanın mükerrer olarak takibe konulduğunu, taraflar arasında dolar kuru üzerinden anlaşma yapılmadığını, davacının birim fiyatları kötü niyetli olarak dolar kuruna çevirdiğini, bu nedenlerle davanın reddini, davacının %20 icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
@@ -103,6 +109,8 @@ Dava konusu Ankara 25. İcra Müdürlüğü'nün 2021/9040 Esas sayılı icra ta
 
 ## İstanbul BAM 14. HD 2022/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728341200)
+
 Dava, satım sözleşmesi kapsamında davalıya yapılan avans ödemesinin, satım konusu emtianın teslim edilmemesi nedeniyle istirdadı amacıyla başlatılan takibe yönelik itirazın İİK'nın 67. maddesi uyarınca iptali ve icra inkar tazminatının tahsili istemine ilişkindir. İlk derece mahkemesince yapılan yargılama soncunda davanın kısmen kabul- kısmen reddine karar verilmiş; bu karara karşı, taraf vekillerince, yasal süreleri içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı takip dosyasının incelenmesinde; davacı tarafından, davalı aleyhine, cari hesap alacağı olan 123.765,35 Euro'nun tahsili amacıyla takip başlatıldığı, davalının itirazı üzerine takibin durduğu, borca itiraz ve davanın süresinde olduğu anlaşılmıştır.
 Davalı taraf itirazında, davacı tarafından ödenmeyen satım bedeli alacağı bulunduğu, sipariş edilen ürünlerin bir kısmının üretildiği, bir kısmının üretimine devam edildiğini, siparişlerin davacı tarafından iptal edilmediğini ve bu aşamadan sonra iptalinin mümkün olmadığını, bu nedenle takip tarihi itibariyle davacının muaccel bir alacağının bulunmadığını belirtmiştir. Taraflar arasında satım sözleşmesi ilişkisi bulunduğu ve sözleşme kapsamında davacı tarafından sipariş edilen ürünlerin bedelinin peşin ödendiği, davalının ödemeden sonra ürünleri hazırlayarak davacıya teslim ettiği, satım sözleşmesinin bu şekilde süre geldiği anlaşılmıştır. Davacı tarafından keşide edilen Kartal ... Noterliğinin 14.04.2015 tarihli ihtarıyla, davacı tarafından düzenlenen 25.12.2014 tarih ve ... sıra nolu 39.854,11 TL bedelli faturaya konu ürünlerin davacıya teslim edilmediği halde faturanın davacı kayıtlarına sehven işlendiği belirtilerek, fatura iade edilmiş ve 13.04.2015 tarihli aynı miktarda iade faturası düzenlenerek davalıya tebliğ edilmiştir. Davalı tarafından keşide edilen Kadıköy ... Noterliğinin 17.04.2015 tarihli cevabi ihtarda davacı tarafından keşide edilen fatura iade edilmiştir.
 
@@ -115,6 +123,8 @@ Davacı tarafından siparişin verilmesi ve ödeme yapılmasıyla, davalı taraf
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1.maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## Sakarya BAM 7. HD 2021/1989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711950400)
 
 Davacı vekili dava dilekçesinde özetle; davacı ile davalı arasında sözlü olarak yapılmış bulunan ve Pelin Balıkçılık Gıda Mad. Turz. San.
 

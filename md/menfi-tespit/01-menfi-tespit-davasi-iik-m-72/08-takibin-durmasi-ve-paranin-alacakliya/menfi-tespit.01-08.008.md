@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190569600)
+
 G E R E K Ç E : Dava, icra takibinden sonra açılan menfi tespit davasıdır.Dairemizin önüne gelen uyuşmazlık ise davacının icra takibinin durdurulmasına dair ihtiyati tedbir kararı verilmesi talebinin reddine dair karara ilişkin olup, karara karşı davacı vekili istinaf yargı yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dosya incelendiğinde; davacının İİK’nın 72/2. maddesi uyarınca icra takibinin durdurulmasına dair ihtiyati tedbir kararı verilmesini talep ettiği tespit edilmiştir.
 Ancak icra takibinden sonra açılan menfi tespit davasında İİK’nın 72/3. maddesi gereğince ihtiyati tedbir yolu ile icra takibin durdurulmasına karar verilemeyeceğinden, Mahkemece davacının icra takibinin durdurulmasına yönelik ihtiyati tedbir talebinin reddine karar verilmesinde hukuka aykırılık yoktur.Davacı tarafça yargılama sonuçlanıncaya kadar her zaman İİK’nın 72/3. maddesi uyarınca icra veznesine yatacak paranın alacaklıya ödenmemesi için ihtiyati tedbir talebinde bulunulabileceği ve bu talebin Mahkemece her aşamada değerlendirilmesi mümkün olduğundan, davacı vekilinin istinaf talebinin reddine karar verilmiştir.
 
@@ -38,6 +40,8 @@ Menfi tespit davalarında, davalı alacaklı yararına tazminata hükmedilebilme
 Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194519000)
 
 Davacı vekili dava dilekçesinde özetle; davalının , İstanbul 2. İcra Müdürlüğün ... E. esas sayılı dosyası kapsamında müvekkili şirket temsilcisi tarafından imzalandığı iddia edilen 15.01.2018 düzenleme tarihli senede dayanarak müvekkili hakkında 90.000$ üzerinden kambiyo senetlerine özgü icra takibi başlattığını, taraflarınca borca ve imzaya itiraz edildiğini, İstanbul 13.
 
@@ -57,6 +61,8 @@ Davanın konusu, İstanbul 2,İcra Müdürlüğü'nün ... sayılı dosyasına i
 Usûl ve yasaya uygun İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 15/06/2023 tarih ve 2021/768 E., 2023/502 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190538800)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından davacı aleyhine 20.000 USD bedelli bonoya dayalı olarak İstanbul 5.İcra Müdürlüğü’nün... sayılı dosyası ile icra takibine geçildiğini, davacının takip alacaklısı şahsa böyle bir borcunun bulunmadığını, davalı Yatırım Barter isimli firmanın sahibi olup elindeki senetin bu nedenle alındığını, davacının senet imzalatıldığı zaman alacaklı kısmı boş bırakıldığını, daha sonra doldurularak icra işlemi başlatıldığını, takibin haksız ve kötüniyetli olduğunu ileri sürerek, davacının davalıya borcu olmadığının tespitine, davalının haksız ve kötü niyetli takip yapmış olması nedeni kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -78,6 +84,8 @@ Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## Tekirdağ BAM 4. HD 2026/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192941000)
+
 Davacı vekili ......... tarihli talep dilekçesinde; dava konusu çeklerin üçüncü kişilere ödenmemesi ve İİK 72/2. Maddesi gereği gereği, çeklerle ilgili icra takiplerinin durdurulması/başlatılmaması yönünde ihtiyati tedbir kararı verilmesini ve ödeme yasağı konulması yönündeki ihtiyati tedbir taleplerini yinelediği, Mahkemenin ............ tarihli ara kararı ile, 'davacı yanın ihtiyati tedbir talebinin kısmen kabulü ile, dava konusu iki adet ........'er TL bedelli çeklerin, çek bedellerinin %15'i oranında (......... TL) teminat mukabilinde, davalı tarafından dayanak yapılarak davacı aleyhine icra takibine konu edilmesi hâlinde davacı yönünden takibin durdurulmasına; Üçüncü gerçek ve tüzel kişiler ile cirantalar yönünden ödeme yasağı ve takibin durdurulması yönündeki tedbir taleplerinin reddine' karar verildiği; ........... günü mahkemece belirlenen ...............
 
 …
@@ -88,6 +96,8 @@ ispat şartları oluşmakla ve aleyhine ihtiyati tedbir kararı verilen tarafın
 
 ## Kayseri BAM 6. HD 2026/120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188182200)
+
 İhtiyati tedbir talebinin KABULÜ ile davaya konu çek bedelinin takdiren %20'i oranında nakdi teminatın veya süresiz banka teminat mektubunun ihtiyati tedbir isteyen tarafından verilmesi halinde, ... A.Ş. ... şubesine ait ... Numaralı 490.000,00 TL bedelli 02.07.2025 ödeme tarihli çekin İCRA TAKİBİNE KONU EDİLMESİ HALİNDE TAKİBİN DURDURULMASINA, …
 
 …
@@ -95,6 +105,8 @@ ispat şartları oluşmakla ve aleyhine ihtiyati tedbir kararı verilen tarafın
 Kayseri 2. Asliye Ticaret Mahkemesi'nin 01/12/2025 tarihli, 2025/490 Esas sayılı ara kararının hukuka uygun olduğunun anlaşılması nedeniyle ihtiyati tedbire itiraz eden davalı ...ANONİM ŞİRKETİ - vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2026/111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189353000)
 
 Davacı vekilinin 06/06/2023 tarihli dava dilekçesinde özetle; müvekkilinin Çorum ili Alaca ilçesinde .... işletmesinin sahibi olduğunu, unlu mamuller için kullandığı unları 2019 yılından sonra davalı şirketten tedarik etmeye başladığını ve bu tarihten sonra davalı şirketin Çorum bölge temsilcisi olarak çalışan .... tarafından organize edildiğini, bu kişinin covid döneminde unların bedelini şirket hesabına değil satış temsilcisi hesabına yapılacağını, unları ise ...
 
@@ -119,6 +131,8 @@ Menfi tespit davasının reddine karar veren mahkemenin, borçluyu tazminata mah
 Taraf vekillerinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/78 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192402000)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine bonoya dayalı icra takibi başlatıldığını, ancak müvekkilinin davalıya borçlu olmadığını, zira bonodaki imzanın müvekkiline ait olmadığını, taraflar arasında her hangi bir alacak borç ilişkisi bulunmadığını, bono üzerinde tahrifat yapıldığını ve alacağın zamanaşımına uğradığını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiş olup, davalı vekili ise davanın reddine karar verilmesini talep etmiştir. Neticede mahkemece yazılı gerekçeyle davanın reddine karar verilmiş olup, işbu karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuş olup, davalı vekili ise katılma yoluyla istinaf başvurusunda bulunmuştur.
 
@@ -151,6 +165,8 @@ Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesinin 16/01/2024 tarih 
 
 ## Diyarbakır BAM 11. HD 2026/54 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188835600)
+
 Davacı vekili 15/10/2025 tarihli dilekçesinde; 2004 sayılı İİK m. 72/3 hükmü uyarınca, Diyarbakır İcra Dairesinin 2025/80732 E. sayılı icra takibi bakımından, takibin durdurulması ve icra dosyasına yapılan ödemenin alacaklı hesabına aktarılmaması yönünde ihtiyati tedbir kararı verilmesini talep etmiştir.
 
 …
@@ -168,6 +184,8 @@ Yargıtay'ın sonraki kararlarında, takibe karşı açılan menfi tespit davas�
 
 ## İstanbul BAM 16. HD 2026/24 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188674100)
+
 Davacı vekili tarafından sunulan 19/09/2025 tarihli talep dilekçesi ile; İstanbul Anadolu 24. İcra Müdürlüğü’nün ... E. sayılı dosyasının ve İstanbul Anadolu Gayrimenkul Satış İcra Dairesi ...Esas sayılı dosyasının yargılama sonuna kadar tedbiren teminatsız aksi halde uygun teminat karşılığında durdurulmasına karar verilmesini talep etmiştir.
 
 …
@@ -180,6 +198,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## Diyarbakır BAM 6. HD 2026/6 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186332500)
+
 İlk Derece Mahkemesince 23/10/2025 tarihli karar ile özetle; ihtiyati tedbir talebinin kabulü ile, talep eden tarafından 52.000,00 TL teminatı nakit olarak mahkeme veznesine yatırdığı veya bedelli kesin ve süresiz teminat mektubunu mahkemeye ibraz ettiği taktirde, İstanbul Anadolu 18. İcra Dairesi'nin 2024/20217 E. sayılı takip dosyasında icra veznesine girecek paranın alacaklıya ödenmesinin İİK'nun 72/3. maddesi gereğince tedbiren durdurulmasına, talep eden vekilinin sair taleplerin reddine karar verilmiştir.
 
 …
@@ -191,6 +211,8 @@ Bu durumda İlk Derece Mahkemesince, ihtiyatî tedbir talebinin takibin durdurul
 1-) Aleyhine ihtiyati tedbir verilen (tedbire itiraz eden) vekilinin ihtiyati tedbire itirazının KABULÜNE, İlk Derece Mahkemesinin 23/10/2025 tarihli asıl kararı ve 23/10/2025 tarihli tashih şerhi ile verilen İHTİYATİ TEDBİRİN KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2026/3 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185517000)
 
 Davacı vekili 20.10.2025 havale tarihli dilekçesinde özetle; müvekkili şirketin ilgili icra dosyasına ödeme yapması durumunda olası dava sonucunda alacağını tahsil etme durumunun zorlaşacağını, müvekkilinin aktif bir şekilde ticari hayatını devam ettirdiğini ve şirket aleyhine icra takibi başlatılarak mal varlığına haciz konulması tüm ticari işlerini durma noktasına getirdiğini, müvekkili şirket hesaplarında haciz olmasından dolayı bankalarda kredi ve teminat işlemlerini dahi gerçekleştiremediğini, ortada bir sözleşme olmaması, ayıplı hizmet iddiasının süresinde bildirilmemesi ve ilgili tutanakta müvekkil şirketin sorumluluğuna dair bir ibare bulunmaması durumu gözetildiğinde yargılamanın ilerleyen aşamalarında mahkemece de takdir edileceği üzere müvekkilinin icra dosyası tutarında bir borcu bulunmadığının açıklığa kavuşacağını, bu sebepler ile borcun kaynağı ve miktarının yargılamayı gerektirdiği, Ankara 3.
 
@@ -207,6 +229,8 @@ Mahkemenin 22.10.2025 tarihli ara kararında davacının 20/10/2025 tarihli dile
 Esas sayılı ara kararının HMK'nın 353/1-a.6 maddesi gereğince kaldırılmasına …
 
 ## İstanbul BAM 3. HD 2025/3311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184873600)
 
 Davacı vekili iş bu davadan önce değişik iş yolu ile elektriğin kesilmemesi ve takibin durdurulması yönünden tedbir kararı verilmesini istemiş, İstanbul Anadolu 4. Asliye Ticaret Mahke- mesi'nin 2024/508 D.İş sayılı dosyası üzerinden verilen 25.04.2025 tarihli değişik iş kararı ile tedbir talepleri kabul edilmiştir.
 

@@ -113,7 +113,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225450300)
 
-Davacılar, muris Şahin Kendirli'nin davalı yüklenici ...'den 16.10.1997 tarihinde ..... Noterliğinin 36543 yevmiye no'lu satış vaadi sözleşmesi gereği kendisine düşecek olan Konyaaltı 6854 ada 5 sayılı parsel üzerinde .... Blok 1 no'lu dükkanı satın aldığını, bedelinin peşin olarak yükleniciye ödendiğini, o tarihten bu yana taşınmazın kendileri tarafından zilyet ve tasarruf edildiğini, ancak tapunun bugüne kadar devredilmediğini ileri sürerek, tapu iptal ve tescil mümkün olmaz ise taşınmazın dava tarihindeki rayiç bedelinin yasal faiziyle tahsilini istemişlerdir.
+Davacılar, muris ...'nin davalı yüklenici ...'den 16.10.1997 tarihinde ..... Noterliğinin 36543 yevmiye no'lu satış vaadi sözleşmesi gereği kendisine düşecek olan Konyaaltı 6854 ada 5 sayılı parsel üzerinde .... Blok 1 no'lu dükkanı satın aldığını, bedelinin peşin olarak yükleniciye ödendiğini, o tarihten bu yana taşınmazın kendileri tarafından zilyet ve tasarruf edildiğini, ancak tapunun bugüne kadar devredilmediğini ileri sürerek, tapu iptal ve tescil mümkün olmaz ise taşınmazın dava tarihindeki rayiç bedelinin yasal faiziyle tahsilini istemişlerdir.
 
 Davalı yüklenici, dava konusu taşınmazın davacı tarafa teslim edildiğini ve halen davacı tarafından kullanıldığını, ancak arsa malikleri ile arasında çıkan uyuşmazlıklar nedeniyle .... Asliye Hukuk Mahkemesinin 2007/304 Esas sayılı dosyasında davanın devam ettiğini, bu nedenle tapunun davacı tarafa devredilemediğini, anılan davanın karara bağlandığını, kararda .....
 

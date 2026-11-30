@@ -8,7 +8,7 @@ konu:
   - "II. KREDİ VE BORÇLARIN HESABA KATILMASI"
 bolum: "03-02"
 parca: "4/5"
-sira: "2293-2323"
+sira: "2294-2324"
 karar_sayisi: 31
 onceki: "mal-rejimi.03-02.003.md"
 sonraki: "mal-rejimi.03-02.005.md"
@@ -18,13 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # II. KREDİ VE BORÇLARIN HESABA KATILMASI
 
-> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §3. KATILMA ALACAĞI › II. KREDİ VE BORÇLARIN HESABA KATILMASI · parça 4/5 · sıra 2293-2323. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 8. HD 2016/8618 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238184700)
-
-Dinlenen tanık beyanları, delil olarak sunulan banka dekontları ve geri çevirme sonucu ... ve ...'tan getirtilen kredi belgelerine göre 64 LK 028 plakalı aracın anılan ...'den alınan 15.000-TL ve ...'tan alınan 9.000-TL krediler kullanılarak dosya arasında bulunan araç satış sözleşmesine göre 33.500-TL'ye alındığı, boşanma davasının açıldığı 13.10.2011 tarihinde bu aracın davalı tarafından 3.kişiye satıldığı anlaşılmaktadır. Mal rejiminin sona erdiği tarih olan boşanma dava tarihine kadar 36 ay taksitli bu kredilerin 15'er taksidinin ödendiği, boşanma dava tarihinden sonraya 21'er taksidinin kaldığı anlaşılmaktadır. HMK'nun 230/2.maddesi uyarınca, her borç ilişkin olduğu mal kesimini yükümlülük altına sokar. Bu nedenle mal rejiminin sona erdiği tarih itibariyle kalan kredi borçlarının edinilmiş mal olan 64 LK 028 plakalı aracın borcu olarak kabul edilerek denkleştirilmesinin yapılması gerekir.
+> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §3. KATILMA ALACAĞI › II. KREDİ VE BORÇLARIN HESABA KATILMASI · parça 4/5 · sıra 2294-2324. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 8. HD 2016/7611 K.
 
@@ -110,7 +104,7 @@ Dava konusu... numaralı mesken taraflar arasında edinilmiş mallara katılma r
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98820400)
 
-Dava konusu taşınmazın 20.04.2004 tarihinde 44.000 TL bedelle M. D. adlı şahıstan satın alındığı, satış bedelinin 16.000 TL'sinin banka kredisi ile ve kalan kısmının davacı adına kayıtlı 195 ada 2 parsel sayılı parselin satımından elde edilen 28.000 TL bedelle karşılandığı, dosya kapsamı ve özellikle satıcı Mehmet Dudu'nun beyanları ile banka ve tapu kayıtlarından saptanmış olmakla, mahkemenin evlilik birliği içinde kapatılan kredi nedeniyle davacı lehine katılma alacağına hükmetmesi doğrudur. Ancak, 195 ada 2 parselin satımından elde edilen 28.000 TL'nin davalı kadına bağış yapıldığına dair bir beyan veya bağış anlamına gelebilecek bir ifade bulunmadığına, ailede eşlerin birbirlerine olan karşılıklı güvenleri esas olduğuna göre 28.000 TL'nin davalıya bağışlandığının kabul edilmesi doğru değildir.
+Dava konusu taşınmazın 20.04.2004 tarihinde 44.000 TL bedelle M. D. adlı şahıstan satın alındığı, satış bedelinin 16.000 TL'sinin banka kredisi ile ve kalan kısmının davacı adına kayıtlı 195 ada 2 parsel sayılı parselin satımından elde edilen 28.000 TL bedelle karşılandığı, dosya kapsamı ve özellikle satıcı ...'nun beyanları ile banka ve tapu kayıtlarından saptanmış olmakla, mahkemenin evlilik birliği içinde kapatılan kredi nedeniyle davacı lehine katılma alacağına hükmetmesi doğrudur. Ancak, 195 ada 2 parselin satımından elde edilen 28.000 TL'nin davalı kadına bağış yapıldığına dair bir beyan veya bağış anlamına gelebilecek bir ifade bulunmadığına, ailede eşlerin birbirlerine olan karşılıklı güvenleri esas olduğuna göre 28.000 TL'nin davalıya bağışlandığının kabul edilmesi doğru değildir.
 
 ## Yargıtay 8. HD 2014/16369 K.
 
@@ -217,3 +211,10 @@ Davalı da aynı oturumda geçen celse ara kararında yazılı olduğu üzerine 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437710400)
 
 Yine kural olarak, edinilmiş mallara katılma rejiminden kaynaklanan katılma alacağı bakımından TMK'nun 232. maddesi uyarınca aracın sürüm değerinin belirlenmesi gerekir ise de, araç, edinilmiş mallara katılma rejiminin geçerli olduğu dönemde ve boşanma tarihi olan 23.08.2007 tarihinden önce 16.08.2007 tarihinde üçüncü şahsa devredilerek elden çıkartıldığına göre, TMK'nun 235/2. fıkrası gereğince devir edildiği tarihteki sürüm değerinin belirlenmesi ve hesaplamada göz önünde tutulması gerekir. Davacı çalıştığı ve belirli bir gelire sahip olduğu bir gerçektir. Bu nedenle davacının somut olaydaki davranış (tutumu) taraflar arasındaki olayın özelliği ve önemi, çekilen tüm kredilerde borçlu durumunda bulunması, bazı kredilerin taksitlerinin hala devam ediyor olması, karşı karşıya kaldığı borç miktarı vb. durumlar gözetilerek TMK'nun 234/1. fıkrasının (özel haller gerektirdiği takdirde hesaplanan değer, uygun bir miktarda artırılabilir). Somut olayda, uygulanıp uygulanmayacağının mahkemece değerlendirilmesi gerekmektedir.
+
+## Yargıtay 8. HD 2013/7397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435731100)
+
+...'den 1.500 TL değerinde bilezik ve ...'tan 20.000 ABD Doları borç alıp almadığı ve alınan bu borçların edinilen taşınmaza harcanıp harcanmadığı hususunun hiçbir duraksamaya yer vermeyecek şekilde aydınlatılması, bu konuda TMK'nun 6. maddesi ile 222/1. maddesinin gözönünde tutulması, davalıya cevap dilekçesinin 13 nolu bendinde açıklanan 20.000 TL konut kredisinin hangi bankadan çekildiği, davalı ve vekilinden sorulmak suretiyle belirlendikten sonra krediye ait ana para ve faizler ile taksitleri gösterir belgelerin ilgili bankadan getirtilerek hesaplamada değerlendirilmesi, çekilen bu kredinin 30.000 TL olarak ödendiği, son taksitin Mayıs 2010 tarihinde biteceği ve bu krediden sadece 11.500 TL'nin evin alımı için kendilerinden borç aldığı kişilere verildiğini ifade ettiklerine göre bu konu üzerinde de durulması 11.500 TL'nin gerçekten evin alımı için alınan borçlara harcanıp harcanmadığının açıklığa kavuşturulması, hakkaniyet ve fedakarlığın denkleştirilmesi kuralının hak kaydına neden olunmaması için gözetilmesi, daha önce taşınmaz için belirlenen sürüm değerinin güncelliğini yitirmiş olması nedeniyle yeniden verilecek karar tarihine en yakın tarihteki gerçek sürüm değerinin
+TMK'nun 232 ve 235. maddeleri gereğince konunun uzmanı bir inşaat mühendisi ve bir emlakçı aracılığıyla belirlenmesi, taşınmaza ilişkin borçlar varsa belirlenecek hesaptan düşürülmesinin gözetilmesi, daha önce alınan bilirkişi raporunun yöntemine uygun bir biçimde hazırlanan bir rapor olmadığı anlaşıldığından dosyanın tomarı ile birlikte mal rejimlerinden uzmanlığı bilinen bir hukukçu ya da akademisyen bilirkişi ile bir mali müşavir ya da muhasebeciden oluşan ikili bilirkişi kuruluna verilmek suretiyle hükme esas alınacak tarafların ve Yargıtay'ın denetimine açık rapor alınması, ondan sonra TMK'nun 231 ve 236. maddeleri gereğince davacıya ait katılma alacağının saptanması ve hüküm altına alınması gerekirken eksik araştırma ve inceleme sonucu hüküm kurulmuş bulunması usul ve kanuna aykırıdır.

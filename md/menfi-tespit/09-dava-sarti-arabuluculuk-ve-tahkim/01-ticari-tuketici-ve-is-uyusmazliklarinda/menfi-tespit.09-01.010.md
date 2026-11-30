@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161775800)
+
 Davacılar vekili bilirkişi raporuna karşı beyan ve itiraz dilekçelerinde; davanın menfi tespit davası olduğunu, takip konusu banka dekontuna dayalı borcun müvekkilleri tarafından eksiksiz ödendiği ve borcun tahsil edildiğinin açıkça ikrar edildiğini, müvekkillerinin borçlu olduğu iddiasının asılsız olduğunu, davalı tarafça zarar olarak gösterilen garanti fonu adı altında ödenen bir ödeme olduğunu, bir nevi devlet teşviki olduğunu, müvekkillerinin ticari katkıları ile bu teşvikin alındığını, tevkifat işlemlerinden ötürü uğranıldığı iddia edilen %7 zararın tamamen asılsız olduğunu, tevkifatlı fatura kesildiği için %1 + %7 olarak fatura kesildiğini ve davalı tarafça KDV iadesi olarak geri alındığını,d avalının zarara uğradığını iddia etmesi durumunda neden zarara ilişkin dava açmadığının sorulması gerektiğini, taraflar arasındaki ticari ilişkiye konu makinelerin Azerbaycan ilgili mevzuatında meydana gelen değişiklik dolayısıyla getirtilemediğini, bilirkişi tarafından davalının kur farkı taleplerinin incelemeyeceğini,icra takibinin davalı tarafından gönderilen 50.000,00 USD değerindeki dekonta ilişkin olduğunuf, geri ödendiğinin ispat edildiğini belirterek, davanın reddi ile kötü niyet
 tazminatına karar verilmesini talep etmiştir.Davalılar vekili rapora karşı beyan ve itiraz dilekçesinde; bilirkişi tarafından alacak olan kur farkının tespit edildiğini, davalı tarafından 2016 Kasım - 2017 Nisan dönemlerinde 197.000,00 USD ödeme yapıldığı, belirlenen makinenin teslim edilmemesi üzerine imzalanan sözleşme gereği davacının davalı tarafın zararının karşılayacağının imza altına alındığından 197.000,00 USD - 153.896,29 USD = 43.103,71 USD kur farkından kaynaklı alacak olacağının tespit edildiğini, davacının müvekkiline borcu bulunduğunu bu konudaki haklılıklarının tespit edildiğini, davacı defterlerinde elden yapılan ödemelerin kayıt altına alınmadığının tespit edildiğini, davacının 197.000,00 USD ödemeyi elden aldığını kabul ettiğini ama defterlerine yansıtmadığını, sözleşmeden süreç içerisinde şirketin görmüş olduğu zarar olarak belirlenen senet ödemeleri bittikten sonra ... tarafından ödeneceğinin taahhüt edildiği şeklinde düzenleme karşısında alacaklı olduklarının ortaya konulduğunu belirterek ,rapora itiraz etmişlerdir.Mahkemece, yukarıda yer verilen gerekçelere istinaden bilirkişi raporundaki tespitler doğrultusunda, davalının alacaklı olduğu tespit edilen
 bedelden takip konusu bedelin mahsubu sonucunda, davanın kısmen kabulüne karar verilmiştir.
@@ -36,6 +38,8 @@ Açıklanan bu gerekçelerle, HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca 
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca, davacılar vekilinin istinaf başvurusunun kabulüyle ve resen gözetilen sebeplerle, ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## Sakarya BAM 7. HD 2025/1232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158530900)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı ...'nun senetleri ödediğini açıklarken, bono keşidecisi şirketinin protesto edilmediğinden lehtar ... hakkında kambiyo hukuku gereğince davalı ciranta hamilin takip hakkı bulunmadığını ileri sürmesinin çelişkili davranış olduğunu, TMK.
 
@@ -133,6 +137,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2025/1105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177298700)
+
 Esas icra dosyalarında (Toplam asıl alacak çek bedeli 566.000 TL) müvekkilleri yönünden banka veya nakti teminat mukabilinde yahut teminatsız olarak takibin durdurulmasını, bu taleplerinin kabul görmemesi halinde banka veya nakti teminat mukabilinde yahut teminatsız olarak ihtiyati tedbir kararı verilerek icra veznesine girecek paranın karşı taraf davalı alacaklıya ödenmemesini, vekâlet ücreti ve sair yargılama giderlerinin karşı tarafa alacaklı davalıya yükletilmesine karar verilmesini talep etmiştir.İlk derece mahkemesince 30/01/2025 tarih, 2025/39 D.İş, 2025/39 D.İş karar sayılı kararı ile; "...Somut olayda, ihtiyati tedbir talep eden taraf kaybolduğu iddia olunan çekler nedeni ile haklarında başlatılan takiplerde takibin durdurulmasını, bu taleplerinin kabul görmemesi halinde İİK m.72/3 hükmü uyarınca icra veznesine giren paranın alacaklıya ödenmemesine karar verilmesini talep etmiş olup İhtiyati tedbir talep eden vekilinin tedbir yoluyla icra takibinin durdurulması talebi yönünden İİK 72/3 maddesi 1.
 Cümlesi gereğince icra takibinden sonra açılan davalarda ihtiyati tedbir yoluyla takibin durdurulmasına karar verilemeyeceğinden ihtiyati tedbir yoluyla icra takibinin durdurulması talebin reddine, İhtiyati tedbir talep eden vekilinin72/3 hükmü uyarınca icra veznesine giren paranın alacaklıya ödenmemesi yönünden talebin İİK m.72 kapsamında açılan menfi tespit davası ile birlikte ileri sürülmesi gerektiği hususu düzenlenmiş ise de, İİK m. 72 hükmünde menfî tespit davaları hakkındaki tedbirlerin özel olarak düzenlenmiş olmasının HMK 389 hükümlerinin uygulanmasına engel teşkil etmediği, ayrıca işbu talep tarihi itibariyle menfi tespit davasında zorunlu arabuluculuğun dava şartı olmasına ilişkin düzenlemenin yürürlükte olması nedeniyle arabuluculuk sürecinde tedbir kararı verilmemesi halinde hakkın elde edilmesinin önemli ölçüde zorlaşacağı ve bu sebeplerle ihtiyati tedbir koşullarının oluştuğu anlaşılmakla ihtiyati tedbir talebinin kabulü ile teminat mukabilinde; "Davacının İhtiyati Tedbir Talebinin KISMEN KABUL, KISMEN REDDİ İLE, ihtiyati tedbir talep eden vekilinin tedbir yoluyla icra takibinin durdurulması talebinin İİK 72/3 maddesi 1.
 
@@ -166,6 +172,8 @@ davacı tarafından davalı aleyhine açılan işbu menfi tespit davası yönün
 
 ## İstanbul BAM 16. HD 2025/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159085200)
+
 …
 
 : Dava, menfi tespit talebine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde davanın kabulüne karar verilmiştir.
@@ -188,6 +196,8 @@ Mahkemece, yapılan bilirkişi incelemesi ile imzaların davacı şirket yetkili
 7445 sayılı İcra İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun hükümleri (7445 sayılı Kanun) ile 6102 sayılı Kanun'un 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olmasının 01 Eylül ... tarihinden itibaren dava şartı olduğu, eldeki davanın 06/09/... tarihinde, ilgili değişiklikten önce açıldığı, ilgili değişiklikten önceki döneme ilişkin Yargıtay 19 HD'nin 04/.06.... tarih .../237-805 sayılı kararında da; ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabuluculuğa gidilmesinin zorunlu olmadığına ve arabulucuya gidilmiş olmasının bir dava şartı olmadığına karar verildiği görülmekle, bu yöndeki istinaf sebebi yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2025/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160260500)
 
 Davalı vekili cevap dilekçesinde özetle; Dubai merkezli ... şirketinin davacı üzerine kayıtlı iken, müvekkiline devredildiğini, şirketin %98 hissesinin müvekkiline, %2'lik hissesinin davacı üzerinde bırakıldığını, müvekkilinin yalnızca şirketin önceki dönem borçlarının kendisine karşı şahsen üstenilmesi kaydı ile şirketi devraldığını, davacının üstlenme tarihi öncesi borçlardan müvekkiline karşı şahsen borçlu olduğunu, bu nedenle davacı aleyhine icra takibi başlatıldığını bildirerek davanın reddini istemiştir.
 

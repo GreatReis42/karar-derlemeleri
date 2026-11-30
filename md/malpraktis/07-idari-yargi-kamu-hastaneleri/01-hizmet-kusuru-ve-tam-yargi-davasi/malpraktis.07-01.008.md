@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/7395 E., 2025/2074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169841100)
+
 Davalı idarenin cevap dilekçesinde; uygulamada yaşanılan sıkıntıları bertaraf edebilmek ve sağlık hizmetlerinin sürdürülebilirliğini temin etmek amacıyla, sağlık hizmet sunumunun geliştirilmesine ve iyileştirilmesine esas olmak üzere dava konusu bentlerin yeniden düzenlendiği, dava konusu edilen bu düzenlemenin, kanundaki tanıma uygun olarak yapıldığı, tıbbi görüntüleme teknisyeni/teknikerlerinin aldıkları eğitim müfredatının incelendiği ve Kanun'da yapılan tanıma uygun olarak tüm görüntüleme ve görüntülemeye yardımcı yöntemlerle ilgili eğitimi aldıklarının tespit edildiği, hazırlık aşamasında alınan görüşler neticesinde tıbbi görüntüleme teknisyeni/teknikerlerinin uzman gözetiminde radyonüklid görüntüleme ve floroskopi yapabilecekleri sonucuna varılarak (f) bendinin düzenlendiği, sağlık meslek liselerinin radyoloji teknisyenliği eğitim müfredatında kontrast madde uygulamaları dersinin bulunduğu, üniversitelerden gelen görüşlerde “hekim eşliğinde”, “bilgisi dahilinde veya onayı alınarak” veya “hekim sorumluluğunda” ibarelerinden birine yer verilmesinin uygun olacağı yönünde değerlendirmelere yer verildiği, (g) bendinde yer alan düzenlemede radyoopak madde enjeksiyonunun hekim
 kontrolünde ve sorumluluğunda yapılmasının belirtildiği, buna göre sorumluluğun hekimlere, uygulamanın ise teknisyen/teknikerlere verildiği, bu durumun sağlık alanındaki uygulamalı işlemlerin birlikte yapılarak kolaylaştırılması amacını taşıdığı savunulmaktadır.
 
@@ -41,6 +43,8 @@ Danıştay Onuncu Dairesinin 26/05/2022 tarihli, E:2021/7395 ara kararı ile, Mi
 
 ## Danıştay 10. D. 2022/197 E., 2025/2072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169842900)
+
 DAVANIN_KONUSU : 22/05/2014 tarih ve 29007 sayılı Resmi Gazete'de yayımlanan Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmeliğin Ek-1/B'sinde yer alan "Tıbbi görüntüleme teknisyeni/teknikeri" başlıklı bölümünün 20/11/2021 tarih ve 31665 sayılı Resmî Gazete'de yayımlanan Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 2. maddesi ile yeniden düzenlenen (f) ve (g) bentlerinin iptali istemiyle açılmıştır.
 
 DAVACININ_İDDİALARI : Yargı kararını etkisiz kılacak şekilde düzenleme yapıldığı, yeni getirilen kavramların tıbbi görüntüleme teknisyeni/teknikerlerinin yaptığı işi değiştirmediği, düzenlemenin önceki haliyle yeni halinin özü itibarıyla aynı olduğu, doğrudan doğruya hekim tarafından yapılması gereken işlemlerin teknisyen/teknikerler tarafından yapılmasının öngörüldüğü, bu durumun dayanak Kanun'da yer alan meslek tanımına aykırı olduğu, hasta haklarına aykırı bir durum yaratıldığı, söz konusu meslek mensuplarının bu tip işlemleri yapabilecek tıbbi bilgiye sahip olmadığı, kontrast madde kullanılan çekim yöntemleri uygulanırken radyoloji uzmanının hastanın başında bulunmadığı, raporlama odası ile çekim yapılan yerin başka binalarda bulunabildiği, uzman doktorun olmadığı saatlerde ilaçlı çekim randevusu verilebildiği, intravenöz radyolojik ilaç uygulamalarında gelişen reaksiyonlar sonucunda tek başına hukuki olarak sorumlu tutulabilen teknisyen/teknikerlerin hastaya damar yolu açma ve enjeksiyon eğitimi almadığı ileri sürülmektedir.
@@ -51,6 +55,8 @@ DAVACININ_İDDİALARI : Yargı kararını etkisiz kılacak şekilde düzenleme y
 
 ## Danıştay 10. D. 2022/2862 E., 2025/2068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170120300)
+
 "Tıp merkezinde cerrahi müdahale ve gözlem hizmetleri" konusunda Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin 23. maddesinde yapılan düzenlemeyle, cerrahi uzmanlık dalında hizmet veren tıp merkezinde gerçekleştirilecek cerrahi müdahale vakasının ve bu vakaya uygulanacak yöntemin seçimine ilişkin getirilen zorunluluklar, cerrahi müdahalenin niteliği konusunda genel bir çerçeve oluşturulmuştur.
 
 Sağlık hizmetlerinin verilmesi konusunda ortaya çıkan teknolojik gelişmeler ve bilimsel ilerlemeler, hekim, bina ve teçhizat kapasitesindeki iyileşmelerden yararlanmak suretiyle sağlık hizmet sunumunun kalitesini yükseltmeye dönük, sağlık hizmeti sunumunda bütüncül bir yaklaşım gösterilerek, tıp merkezlerinde gerçekleştirilecek cerrahi müdahalenin niteliğine dair oluşturulan genel çerçeveyle uyumlu olarak, farklı statülerdeki (A, B ve C gibi) tıp merkezlerinde yapılabilecek ve dolayısıyla yapılamayacak müdahaleler ekli listelere işlenmek suretiyle gösterilmiştir. B ve C tipi tıp merkezleri yönünden de üstlendikleri hizmet gruplarına göre zorluk derecesi düşük olan küçük cerrahi işlemlerin yapılmasına izin verilmesi yolunda dava konusu düzenleme yapılması ilkesinin benimsendiği görülmektedir.
@@ -60,6 +66,8 @@ Sağlık hizmetlerinin verilmesi konusunda ortaya çıkan teknolojik gelişmeler
 Dava konusu 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Tıp Merkezlerinde Yapılabilecek Cerrahi İşlemler Listesi (Liste-1)" başlıklı kısmının "Göz ve Adneksleri" başlığı altında yer alan cerrahi işlemlerden 259., 260., 268., 269., 270., 271., 273., 274., 275., 276., 277., 279., 281., 282., 283., 284., 285., 286., 287., 288., 289., 290., 291., 292., 293., 294., 295., 296., 297., 298., 299., 300., 301., 302., 303., 304., 305., 306. ve 307. sıradaki işlemlerin yanında yer alan (\*) işaretinin ve anılan Yönetmeliğin 2. maddesinin İPTALİNE …
 
 ## Danıştay 10. D. 2022/2665 E., 2025/2066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169846500)
 
 DAVANIN_KONUSU : Davacı tarafından, 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliklerin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Tıp Merkezlerinde Yapılabilecek Cerrahi İşlemler Listesi (Liste-1)" başlıklı kısmının "Göz ve Adneksleri" başlığı altında yer alan cerrahi işlemlerden 259., 260., 268., 269., 270., 271., 273., 274., 275., 276., 277., 279., 281., 282., 283., 284., 285., 286., 287., 288., 289., 290., 291., 292., 293., 294., 295., 296., 297., 298., 299., 300., 301., 302., 303. ve 307. sıradaki işlemlerin yanında yer alan (\*) işaretinin ve anılan Yönetmeliğin 2. maddesinin iptali istenilmektedir.
 
@@ -76,6 +84,8 @@ Dava konusu 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayak
 
 ## Danıştay 10. D. 2021/7297 E., 2025/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169750400)
+
 DAVANIN_KONUSU : 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Açıklamalar" kısmında yer alan "(\*) işaretli işlemler B ve C tipi olarak ruhsatlandırılmış olan tıp merkezlerinde yapılamaz." cümlesinin ve anılan Yönetmeliğin 2. maddesinin iptali istenilmektedir.
 
 DAVACININ_İDDİALARI : Davacı tarafından, dava konusu Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Açıklamalar" kısmında yer alan "(\*) işaretli işlemler B ve C tipi olarak ruhsatlandırılmış olan tıp merkezlerinde yapılamaz." yönündeki cümlesine ilişkin olarak, ...
@@ -89,6 +99,8 @@ Dava konusu 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayak
 
 ## Danıştay 10. D. 2021/7387 E., 2025/2058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170120100)
+
 DAVANIN KONUSU: 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Tıp Merkezlerinde Yapılabilecek Cerrahi İşlemler Listesi" başlıklı kısmının "Göz ve Adneksleri" başlığı altında yer alan cerrahi işlemlerden 268., 269., 270., 271., 273., 274., 275., 276., 277., 279., 281., 282., 283., 284., 285., 286., 287., 288., 289., 290., 291., 292., 293., 294., 295., 296., 297., 298., 299., 300., 301., 302., 303., 304., 305., 306. ve 307. sıradaki işlemlerin yanında yer alan (\*) işaretinin ve (\*) işaretli işlemlerin B ve C tipi tıp merkezlerinde yapılamayacağına dair açıklamanın iptali istenilmektedir.
 
 DAVACININ İDDİALARI :Davacı tarafından, dava konusu değişiklik ile göz hastalıkları branşındaki uzman hekimlerin, şaşılık ameliyatlarını, excimer lazer kornea tedavilerini, katarakt ve türevi olanların lens cerrahi işlemlerini, glokom cerrahilerini, retina - vitreus cerrahilerini, orbita ve oküler onkoloji cerrahilerini B ve C tipi tıp merkezlerinde yapmalarının yasaklandığı, sayılan tıbbi girişimlerin yapılabileceği yerlerin, A tipi tıp merkezleri, tıp merkezleri ve özel hastaneler ile sınırlandırıldığı, B ve C tipi tıp merkezlerinde öteden beri yapılagelen bu tıbbi girişimlerin, ülkemizde yaygın bir şekilde görülen göz hastalıklarına yönelik olduğu, göz hastalıkları uzmanlarının ve bu uzmanların çalıştığı B ve C tipi tıp merkezlerinin iş yükünün çok büyük bir bölümünü oluşturduğu, dava konusu değişikliklerin tıbbi ve bilimsel bir gerekliliğinin bulunmadığı, Ek-9 sayılı listenin kısa sürede pek çok kez değiştirildiği göz önünde bulundurulduğunda, davalı idareyi anılan düzenlemeyi yapmaya iten etkenlerin sağlık hizmetlerinin gerekleri olmadığı, değişikliğin hukuki veya fiili objektif durum ya da nedene dayanmadığı, idari istikrarı ortadan kaldıran değişiklikte kamu yararı amacının
@@ -99,6 +111,8 @@ olmadığı, dava konusu düzenlemeler ile hekim emeğine dayalı özel sağlık
 Dava konusu 22/05/2021 tarih ve 31488 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 sayılı ekinin "Tıp Merkezlerinde Yapılabilecek Cerrahi İşlemler Listesi" başlıklı kısmının "Göz ve Adneksleri" başlığı altında yer alan cerrahi işlemlerden 268., 269., 270., 271., 273., 274., 275., 276., 277., 279., 281., 282., 283., 284., 285., 286., 287., 288., 289., 290., 291., 292., 293., 294., 295., 296., 297., 298., 299., 300., 301., 302., 303., 304., 305., 306. ve 307. sıradaki işlemlerin yanında yer alan (\*) işaretinin ve (\*) işaretli işlemlerin B ve C tipi tıp merkezlerinde yapılamayacağına dair açıklamanın İPTALİNE …
 
 ## Danıştay 10. D. 2021/5228 E., 2025/2057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182833200)
 
 Davacı tarafından, Evde Bakım Hizmetleri Hakkındaki Yönetmelik ile Geleneksel ve Tamamlayıcı Tıp Uygulamaları Yönetmeliğinin amaçlarının ortak olması birbirini tamamlayan niteliği nedeniyle evde bakım merkezi bünyesinde geleneksel ve tamamlayıcı tıp uygulaması yapılmasında bir engel bulunmadığı, geleneksel ve tamamlayıcı tıp uygulaması yapılmasında bir engel bulunmadığı, geleneksel ve tamamlayıcı tıp uygulamaları yapabilme eğitimine ve sertifikalarına sahip hekimlerin evde bakım merkezinde uygulama yapmalarına izin verilmeyerek mesleki uygulamalarının kısıtlandığı evde bakım merkezlerine dava konusu düzenlemede yer verilmemesi nedeniyle eksik düzenleme olduğu ileri sürülmektedir.
 
@@ -112,6 +126,8 @@ Açıklanan nedenlerle, dava konusu düzenlemede eksik düzenleme yapılmış ol
 
 ## Danıştay 10. D. 2021/2640 E., 2025/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182832700)
+
 DAVALININ_SAVUNMASI :
 Davalı idare tarafından, usul yönünden, dava konusu Genel Yazı'nın 81 il valiliğinin bilgilendirildiği bir iç yazışma olduğu, konuya ilişkin itiraz ve taleplere dair açıklamalar yapılarak ilgililere bilgi verildiği, icrai niteliğinin olmadığı, tek başına idari davaya konu edilemeyeceği; esas yönünden, Kayıt Dışı Ekonomiyle Mücadele Eylem Planının (2019-2021) Sağlık Bakanlığınca yürütülen 27 nolu eyleminin, “Özel muayenehanesi olan doktorların özel hastanelerde yapmış olduğu işlemlere (tedavi, muayene, ameliyat vb.) ait Özel Hastaneler Yönetmeliği gereğince tutulması ve bildirilmesi gereken kayıt ve bilgilerin, Sağlık Bakanlığı tarafından kurulacak elektronik sistemlere girişlerinin yapılması ve bu şekilde kurulan sistemlerin ilgili kurumların bilgi sistemleri ile entegrasyonu sağlanacaktır.” şeklinde açıklandığı, özel muayenehanesi bulunan hekimlerin, 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun’un 12. maddesi kapsamında muayenehanesine başvuran hastaların tedavilerini (tedavi, ameliyat vb.) özel poliklinik, tıp merkezi veya özel hastanelerde yapabildikleri, bu kuruluşlarda yapılan işlemlerin ise işlemin yapıldığı kuruluş tarafından kaydedilmesi ve
 Bakanlığa gönderilmesi gerektiği, Bakanlık tarafından, birinci basamak sağlık kuruluşlarında yapılan muayene, reçete, aşı, izlem vs. sağlık hizmetlerini kayıt altına almak ve takibini yapmak için Muayene Bilgi Yönetim Sisteminin (MBYS) geliştirildiği, MBYS'nin toplum sağlığı merkezleri, göçmen sağlığı merkezleri, yetkilendirilmiş aile hekimliği birimleri, diş hekimleri ve bazı işyeri hekimleri tarafından kullanıldığı, dava konusu düzenleme ile özel muayenehaneler, özel diş muayenehaneleri, özel ağız ve diş sağlığı poliklinikleri ve özel ağız ve diş sağlığı merkezlerinin MBYS sistemine entegre olmalarının ve sağlıklı veri gönderilmesinin sağlanmasının, buna uygulamayanlar hakkında, 3359 sayılı Sağlık Hizmetleri Temel Kanunu’nun ek 11. maddesi hükümleri çerçevesinde işlem yapılması gerektiğinin 81 İl Valiliğine bildirildiği, dava konusu işlemde hukuka aykırılık bulunmadığı, Anayasa'nın 20. maddesinin üçüncü fıkrasında kişisel verilerin işlenebilmesi için “kanunda öngörülen haller” veya “kişinin açık rızası” şeklinde iki durum öngörüldüğü, bu iki durumdan herhangi birinin sağlandığı hâllerde kişisel verilerin işlenmesinin hukuka uygun kabul edileceği, 6698 sayılı Kanun'da kişisel
@@ -124,6 +140,8 @@ Belirtilen açıklamalar çerçevesinde, dava konusu Genel Yazı'nın iptaline k
 
 ## Danıştay 10. D. 2021/6694 E., 2025/2045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220317200)
+
 DAVANIN KONUSU : Davacılar tarafından, murisleri olan müteveffa ...'ın 07/03/2017 tarihinde fenalaşması üzerine kaldırıldığı ... Devlet Hastanesinde bakım ve gözetim hizmetinin yerine getirilmemesi, yeterli ve uygun tedavi uygulanmaması sebebiyle vefat ettiğinden bahisle uğranıldığı ileri sürülen manevi zararlara karşılık her biri için ayrı ayrı 50.000,00 TL olmak üzere toplam 200.000,00 TL manevi tazminatın müteveffanın ölüm tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -131,6 +149,8 @@ DAVANIN KONUSU : Davacılar tarafından, murisleri olan müteveffa ...'ın 07/03
 2 ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2021/6460 E., 2025/2043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219688000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla davanın reddine karar verilmiştir.
 
@@ -144,6 +164,8 @@ Tıp Merkezindeki hekimin çocuğu bir cerrahın görmesi gerektiğini söylemes
 3\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 2. D. 2023/4360 E., 2025/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171737300)
 
 POMEM öğrencisi olamaz" yönünde tıbbı kanaat bildirildiği, bunun üzerine İdare Mahkemesince, 03/01/2018 tarihli Yönetmelik hükümleri ve Ankara Şehir Hastanesince açıklanan tıbbi kanaat esas alınmak suretiyle dava konusu işlemin iptaline karar verildiği; söz konusu karara karşı 03/01/2018 tarihli Yönetmeliğin Ek-3-8-A-1 hükümleri gereği her böbreğin ayrı ayrı yapısal ve fonksiyonel yönden tam ve sağlam olması gerektiği iddiasıyla istinaf kanun yoluna başvurulduğu, Dairenin 24/03/2021 tarihli ara kararı ile "Ankara 29 Mayıs Devlet Hastanesi ve Ankara Gülhane Eğitim ve Araştırma Hastanesince düzenlenen sağlık kurulu raporları ile davacıya 'Total Böbrek Fonksiyonuna %35 Katılan Hafif Küçük Boyutlarda ve Fonksiyonları Azalmış Sol Böbrek, Hidronefroz' teşhisi konulduğu, adıgeçenin İdare Mahkemesince sevk edildiği Ankara Şehir Hastanesince düzenlenen sağlık kurulu raporunda ise "2 yaşında sol up darlık nedeniyle opere olmuş, aktif şikayet yok sol flank kesi skarı + cre:0,68 gfr:122 Usg: Sol böbrekte grade 1 hidronefroz mevcut olup, pelvis AP çapı 25 mm'dir.
 Operasyon öncesi sol böbrek katkısı %35 şuan sol böbreğin fonksiyona katkısı %33 hastanın mevcut durumda başarılı olarak geçirilmiş sol up darlık operasyonu" tanısı konularak "03/01/2018 tarihli ve 30290 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Emniyet Teşkilatı Sağlık Şartları Yönetmeliği Ek-3, 8-C-3-b'ye uyar.

@@ -31,7 +31,7 @@ Ne var ki, ...'un terekesi ölüm tarihi itibariyle elbirliği mülkiyetine tabi
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620785600)
 
-Adi ortaklığın ortaklarından davalı ... icra takibine itiraz etmiş olduğundan icra takibi adi ortaklık açısından durmuş kabul edilir. TBK’nun 637 ve 638. maddelerine göre adi ortaklar aleyhine birlikte dava açılmalıdır. Davada diğer ortak olan dava dışı Mehmet Emin Dursun bulunmamaktadır. Bu nedenle HMK 124/4. maddesi gereğince taraf yönünden eksiklik tamamlanarak davaya devam edilmesi gerekirken yazılı şekilde hüküm tesisi doğru olmamıştır.
+Adi ortaklığın ortaklarından davalı ... icra takibine itiraz etmiş olduğundan icra takibi adi ortaklık açısından durmuş kabul edilir. TBK’nun 637 ve 638. maddelerine göre adi ortaklar aleyhine birlikte dava açılmalıdır. Davada diğer ortak olan dava dışı ... bulunmamaktadır. Bu nedenle HMK 124/4. maddesi gereğince taraf yönünden eksiklik tamamlanarak davaya devam edilmesi gerekirken yazılı şekilde hüküm tesisi doğru olmamıştır.
 
 ## Yargıtay 15. HD 2020/2487 K.
 

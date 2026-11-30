@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2012/9299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013878500)
+
 Dava kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri ile ilgili kurum aleyhine açtıkları tazminat davasıdır.
 
 …
@@ -33,6 +35,8 @@ Yerel mahkemece açıklanan yasal düzenlemeler gözetilerek, davalı doktorlar 
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte açıklanan nedenle davalı ..., ..., ..., ..., ... ve ... yönünden husumet nedeniyle, (1) nolu bentte açıklanan nedenle davalı ... yönünden görev nedeniyle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 24/05/2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2012/9094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013821500)
 
 Davacı, gözlerindeki rahatsızlık nedeniyle Çorlu Devlet Hastanesine başvurduğunu, davalı doktorun gözlerini ameliyat ettiğini, ameliyattan sonra şiddetli ağrılar yaşaması nedeniyle başka bir hastaneye sevk edilerek ikinci kez operasyon geçirdiğini, ancak ilk ameliyat hatalı yapıldığından gözünün görme yetisini kaybettiğini belirterek davalılardan maddi ve manevi tazminat talebinde bulunmuştur.
 
@@ -52,6 +56,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2/a,b) numaralı bentlerde açıklanan
 
 ## Yargıtay 4. HD 2012/6179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/502443100)
+
 Davaya konu trafik kazası sonucunda davacı ... ve diğerlerinin anneleri olan davacı ... sağ gözünde görme kaybı oluşacak şekilde, araçta bulunan diğer davacıların ise basit tıbbi müdahale ile iyileşebilecek şekilde yaralandıkları anlaşılmıştır. Davacı ... hakkında mahkemece kaza sırasında araçta bulunmaması nedeniyle manevi tazminat isteminin reddine karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ Davaya konu trafik kazası sonucunda davacı ... ve diğerlerinin anneleri olan 
 SONUÇ : Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davacı ... yararına BOZULMASINA; davacılar ...
 
 ## Yargıtay 13. HD 2012/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745912000)
 
 Davacılar, müşterek murisleri ...’ın 24.08.1998 tarihinde davalı şirkete ait özel hastanede sezeryan ameliyatı ile doğum yaparken beyin fonksiyonlarının durup komaya girdiğini, anestezi uzmanı olan davalı doktorun kusurlu davranışı nedeniyle komadan çıkamayıp 04.09.1998 tarihinde vefat ettiğini, bu nedenle maddi ve manevi zarara uğradıklarını ileri sürerek, toplam 100.000.000.000 TL maddi ve manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini istemişlerdir.
 
@@ -74,6 +82,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının tüm, 
 
 ## Yargıtay 4. HD 2011/13072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003727000)
+
 Davaya konu edilen olayda, Devlet Hastaneleri doktorları olup 657 sayılı yasa hükümlerine bağlı olan davalıların, davacıların ikiz bebeklerinin erken doğumundan sonra küvezde kaldıkları süre içinde gözlerinin zarar görmemesi için gerekli önlemleri almamış olmaları nedeni ile küçüklerin görme kaybına uğradıkları ileri sürüldüğüne göre, Anayasa'nın 129/5. maddesi ile 657 sayılı Devlet Memurları Yasası'nın 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davalarının, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabileceğine, kamu görevlisi hakkında adli yargı yerinde dava açılamayacağına göre; kamu görevlisi hakkında adli yargıda açılan tazminat davasında kast ve kusur aranmaksızın husumet nedeni ile davanın reddine karar verilmesi gerekir.
 
 …
@@ -81,6 +91,8 @@ Davaya konu edilen olayda, Devlet Hastaneleri doktorları olup 657 sayılı yasa
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/6570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755002600)
 
 Davacı, sol güzündeki rahatsızlık nedeniyle davalı şirkete ait hastahanede diğer davalı doktor tarafından 19.11.2003 tarihinde ameliyat edildiğini, ancak başarısız olduğunu ve korneanın delindiğini, sevk edildiği başka hastanede yapılan tedavinin ve kornea naklininde sonuç vermediğini ve sol gözünün görme yetisini kaybettiğini, davalıların kusurlu olduklarını büyük acı elem yaşadığını ileri sürerek, fazlası saklı kalmak üzere 30.000 TL maddi, 20.000 TL manevi taminatın tahsilini istemiş, 10.5.2010 tarihli ıslah dilekçesi ile 156,00 TL maddi, 60.000 TL manevi tazminat talep etmiştir.
 
@@ -96,6 +108,8 @@ Davacı 10.5.2010 tarihli ıslah dilekçesi ile talepte bulunduğu için, 25.7.2
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalıların tüm, davacının diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/5581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762663900)
 
 Davacı, hamileliği sırasında davalı doktorun kontrolünde olduğunu, 2003 yılında yapılan testlerde bebekte down sendromu olması nedeniyle tahliyenin önerildiğini ve gerçekleştirildiğini, akabinde 2004 yılında yeniden hamile kaldığını, bu süre zarfında da aynı doktorun kontrolü altında bulunduğunu, diğer davalı doktor ... tarafından da ultrasonografi incelemeleri yapıldığını, davalı doktor tarafından sorun olmadığının açıklanmasına ve son muayenede de sağlıklı bir çocuk olacağının kendilerine bildirilmesine karşın 15.4.2005 de gerçekleşen doğum sonrasında microsefali, microgzathi, kafa arka kemik düzlüğü, düşük kulak, yüksek damak, burun kökü basıklığı, böbrekte hipronefroz, ayaklarda neckerbettomfeet, beyincikte küçüklük ve sıvı geldiği vs. bulunduğunu ve halen hemşire gözetiminde bakıldığını, gelecekte umutları ve beklentilerinin kalmadığını ileri sürerek 25.000,00 TL maddi ve 50.000 TL manevi tazminat istemişlerdir.
 
@@ -114,6 +128,8 @@ SONUÇ:Yukarıda birinci bentde açıklanan nedenle davalı ... lehine yönelik 
 
 ## Yargıtay 13. HD 2011/3140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752105100)
+
 Davacı, müteveffa babasına davalı doktor tarafından daha önceleri stent uygulaması yapıldığını, 06.02.2005 günü tekrar rahatsızlandığını, davalı doktor ...'in takip ve kontrolünde diğer hastaneye yatırıldığını ve tedaviye başladığını, başlayan beyin kanamasının davalıların ihmal ve kusuru ile ilerlediğini, müteveffanın üniversite hastanesine nakledilmesine rağmen kurtarılamadığını ileri sürerek 60.000,00 TL manevi tazminatın tahsilini istemiştir.
 
 Davalı ..., müteveffanın bilgisi dışında hastaneye yatırılmış olup, hastane doktor ve personeli tarafından tedavisinin yürütüldüğünü savunarak davanın reddini dilemiştir.
@@ -127,6 +143,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 15.04.2010 tarih ve 2009/153
 
 ## Yargıtay 21. HD 2011/1644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825842800)
+
 Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -138,6 +156,8 @@ Somut olayda, davacılardan Mine'nin’ın kocası olan davacı ...'ın, geçird
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2010/7228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007193300)
 
 Davacı, kabızlık şikayeti ile başvurduğu davalı tarafından 25.06.2004 günü ameliyat edildiğini, ameliyattan sonra şikayetlerinin farklı bir durum aldığını, sağlığının ameliyat öncesine göre daha kötüye gitmesi nedeni ile yeniden başvurduğu davalının muayenehanesinde ücret ödeyerek ikinci kez ameliyat olduğunu, ikinci ameliyattan sonra muayene olduğu profesörlerin tüm kas ve sinirlerini kesip organ kaybına yol açıldığını söylediklerini belirterek, davalının maddi ve manevi tazminat ile sorumlu tutulmasını istemiştir.
 
@@ -155,6 +175,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davacı yararın
 
 ## Yargıtay 13. HD 2010/3171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771266700)
+
 Davacı, göz kanallarının kapalı olması nedeniyle,göz akıntısı şikayetinin olduğunu,bu nedenle davalı doktor tarafından ameliyat edilerek, akıntıyı giderici tüpler takıldığını, taburcu edilip evine gönderildiğini,evinde istirahatlı iken ameliyat ipinin ucunun gözünden çıktığını,davalıyı aradığında ipi çekmesini söylediğini,ipi çektiğinde düğüm yerinin takıldığını,tekrar davalıyı aradığını,davalının evine başka bir doktor gönderdiğini,eve gelen doktorun tüpü burnundan çıkardığını,bu nedenle yeniden ameliyat olduğunu ileri sürerek 5.000,00 TL maddi ve 20.000,00 TL manevi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalı, kusurunun bulunmadığını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -169,6 +191,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2009/15515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835966200)
+
 Davalılar, olayda kusurlarının bulunmadığını belirterek davanın reddini dilemişlerdir.
 
 Mahkemece, Adli Tıp Raporuna itibar edilerek davanın reddine karar verilmiştir. Ne var ki, itibar edilen bilirkişi raporunun hükme dayanak yapmaya yeterli ve açıklıkta olduğundan söz edilemeyeceği gibi, mahkemece yapılan araştırmanın da yeterli olduğundan sözetmeye olanak yoktur.
@@ -178,6 +202,8 @@ Mahkemece, Adli Tıp Raporuna itibar edilerek davanın reddine karar verilmişti
 seçilecek akademik kariyere sahip üçlü bilirkişi kurulu aracılığıyla inceleme yaptırmak ve özellikle, Davacı’nın doğum odasına alındığı saat gözetilerek doğurtulma aşamasında sezaryen gerekip gerekmediği, gerekliyse hangi aşamadan itibaren gerektiği ve bunun bilimsel dayanakları, sezeryan gerekmiyorsa, bunun bilimsel dayanakları açıklanmalı, tarafların az yukarıda değinilen itirazları da nazara alınmalıdır. ... Üniversitesi Öğretim Üyelerinden alınan ve “…bu durumun doğum sonrası oluşmuş bir süreçten çok doğum sırasında meydana meydana gelen asifiksi sonucu yenidoğan döneminde geçirilmiş olan nöbetler ve ağır hipoksik iskemik ensefalopati sekeli olarak ortaya çıktığı…” şeklinde değerlendirme üzerinde durulmalı, doğum kanalının genişliği ve amniyo sıvısının boşalması zamanı ile İddia ve savunmalar değerlendirilmeli ve özellikle kayıtların tutulmasında hastanenin sorumlu olduğu da gözetilmek suretiyle hastane ve doktorun var ise; kusuru belirlenmelidir. Noksan soruşturmaya dayalı olarak verilen kararın bu nedenle bozulması gerektiğinden sayın çoğunluğun onama yönündeki kararına katılamıyoruz.
 
 ## Yargıtay 13. HD 2009/13100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834873200)
 
 Davacı, astiğmat miyop rahatsızlığı olduğunu,4.10.2006 tarihinde davalıya başvurduğunu, hiçbir tetkik ve muayene yapılmadan doğrudan Lasik ameliyatın yapıldığını, sağ gözünde çok ağrı olunca sol gözünü yaptırmak istemediğini, buna rağmen davalının ısrarla sol gözünü de ameliyat ettiğini, gözlerinin hiç görmediğini, 2 gün sonra doktoru aradığını, 8.10.2006 da 2. ve sonrasında 3. kez ameliyat edildiğini, körlük durumu geçmeyince özel bir göz kliniğine gittiğini, gözlerinin geri dönülmez şekilde hasar gördüğünün tespit edildiğini, ancak kornea nakli ile düzeleceğinin bildirildiğini, bunun tamamiyle doktor hatasından kaynaklandığını, ameliyatın hijyenik koşullarda yapılmadığını, işlerini yapamayacak hale geldiğini ileri sürerek 1.000,00 YTL Maddi, 300.000,00 YTL manevi tazminatın faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -195,6 +221,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle kararın temyiz eden davacı 
 
 ## Yargıtay 13. HD 2009/12902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834716500)
+
 Davacı, gözlerindeki katarak rahatsızlığı nedeni ile 27.11.2004 tarihinde davalı doktor tarafından ameliyat edildiğini, ancak ameliyat sonrasında görme fonksiyonunu kaybettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 YTL maddi, 100.000,00 YTL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı, olayda herhangi bir kusurunun söz konusu olmadığını savunarak, davanın reddini dilemiştir.
@@ -211,6 +239,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davac
 
 ## Yargıtay 13. HD 2009/8830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834574500)
+
 Davacı, davalı hastanede 3.7.2005 tarihinde doğum sırasında küçük Efecan’ın sağ kolunun sakatlandığını, yanlış müdahale sonucu bu sakatlığın meydana geldiğini ileri sürerek eldeki davayı açmıştır.
 
 Davalı, davanın reddini dilemiştir.
@@ -221,6 +251,8 @@ Somut olay incelendiğinde; Davacı ...’in ikinci çocuğunun doğumu için 3.
 Adli Tıp Kurulu’nun yetersiz raporuna dayanılarak hüküm tesisi usul ve yasaya aykırı olup mahkeme kararının bu nedenle bozulması düşüncesinde olduğumuzdan kararın onanması yönündeki sayın çoğunluğun görüşüne katılamıyoruz.
 
 ## Yargıtay 13. HD 2009/8315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833331900)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -241,6 +273,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... ve davacıla
 …
 
 ## Yargıtay 13. HD 2008/9675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837841200)
 
 Davacı, gözlerindeki rahatsızlık nedeniyle davalı doktora başvurduğunu, sol gözüne kornea nakli, sağ gözüne lazer tedavisi amacıyla operasyon yapılıp aynı gün taburcu edildiğini,ertesi gün dayanılmaz ağrı ile doktora gittiğini, gözde ağır enfeksiyon tespit edilip tedavi edilmeye çalışıldığını ancak sol gözünü tümden kaybettiğini, bunun davalıların kusurundan kaynaklandığını ileri sürerek fazlasını saklı tutarak 10.000,00 YTL manevi tazminat, 500,00 YTl iş güç kaybı, 3.000,00 YTL ameliyat parasının 24.10.2004 tarihinden faizi ile tahsiline karar verilmesini istemiştir.
 

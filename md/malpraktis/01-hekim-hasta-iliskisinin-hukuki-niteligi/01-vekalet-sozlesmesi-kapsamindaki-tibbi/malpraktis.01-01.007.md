@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744498500)
+
 Davacı, şirketin özel hastane işlettiğini ve davalının da doktor olduğunu, dava dışı hasta ...’a ortopedik operasyon gerçekleştirdiğini ve daha sonra dava dışı hasta tarafından gerçekleştirilen operasyonun hatalı olduğu iddiası ile davacıya karşı Kadıköy 4. Asliye Ticaret Mahkemesi’nin 20025/245 esas sayılı dosyasında tazminat davası açıldığını ve karara bağlandığını, kendileri tarafından dava dışı şahsa tazminat ödendiğini, oysaki ödenen bu tazminata sebebiyet verenin davalı doktorun hatalı operasyonu olduğunu ileri sürerek dava dışı hastaya ödenen tazminatın davalıdan rücuen tahsiline karar verilmesini istemiştir.
 
 …
@@ -34,6 +36,8 @@ O halde mahkemece, Yargı ve taraf denetimine elverişli, davalı vekilinin itir
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751020200)
 
 Davalı şirket; doğumun gerçekleştiği tarih ile davanın açıldığı tarih arasında haksız fiil için öngörülen iki yıllık zamanaşımı süresinin geçtiğini savunarak, davanın reddini istemiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 3
 
 ## Yargıtay 3. HD 2022/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742524100)
+
 Davacı, 2003 yılı içerisinde beyin ve sinir cerrahi uzmanı davalı doktorun kliniğine bacak ve bel ağrısı nedeniyle müracaat ettiğini, 01.08.2003 tarihinde ...... yatışının sağlandığını, 01.08.2003 tarihinde bel bölgesinden ameliyat edilip 3 gece 4 gün tedavisinin devam ettiğini, baston yardımıyla yürüyebildiğini, hiçbir iyileşmenin olmadığını, ağrılarının daha da şiddetlendiğini, bunun üzerine 19.07.2004 tarihinde ... Hastanesinde ikinci ameliyatın gerçekleştiğini, ameliyat sonrasında dört gün boyunca Hayat Hastanesi'nde tedavi gördüğünü, ancak durumunda bir düzelme olmadığı gibi ayağa kalkamadığını, idrar ve dışkısını tutamayacak bir halde ... Hastanesi'nden Av. ...
 
 …
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalıların tüm, davacını
 
 ## Yargıtay 3. HD 2021/13761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730721300)
+
 Davalılar; kusurlarının bulunmadığını savunarak, davanın reddini istemişlerdir.
 
 İlk derece mahkemesince;
@@ -88,6 +96,8 @@ Dava, davalı doktorun ve çalıştığı hastanenin özen yükümlülüğüne a
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/11321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719596400)
 
 Davacı, bel fıtığı rahatsızlığı nedeniyle 22/10/2015 tarihinde davalı doktor tarafından ameliyata alındığını, kendine gelir gelmez yatağında çırpınmaya başladığını, tomografisinin çekilmesi sonucunda yanlışlıkla ana damarının kesildiğini öğrendiğini, daha sonra Adana Başkent Hastanesi'ne sevk edilerek ameliyata alındığını belirterek fazlaya ilişkin hakları saklı kalarak kalıcı maluliyet kaynaklı maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi nedeniyle bakıcı yardımcı gideri maddi zararının tespit ve tazmininin hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2021/9450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700709400)
+
 Davacı; bel ağrısı şikayetiyle gittiği davalı hastanede kendisine fıtık teşhisi konulduğunu ve lazerle tedavi önerisini kabul ettiğini, diğer davalı doktorun 17/02/2014 tarihinde kendisini ameliyat ettiğini ve lokal anestezi uygulandığını, ameliyat sırasında bilincini kaybettiğini, dışarıda bekleyen akrabalarına bilgi verilmediğini ve daha sonra açık ameliyat yapıldığını bildirdiklerini, hiçbir muvafakati olmaksızın ameliyatın gerçekleştirdiğini, ameliyat sonrasında ağrılarının devam etmesi nedeniyle tekrar davalı doktora müracaat ettiğini, davalı doktorun kendisini tekrar ameliyat ettiğini, bu kez iki adet platin takacağını bildirmesine rağmen on adet platin takıldığını öğrendiğini, ...
 
 …
@@ -126,6 +138,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 373/1 maddesi 
 
 ## Yargıtay 3. HD 2021/5775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691001400)
+
 Davacı, doğuştan sağ ayağın dış yan kısmında deformite bulunduğunu, genç kız olması ve yaşamında dış görünüşünü etkileyen ve üzerinde psikolojik baskı oluşturan bu durumu nedeniyle davalı şirketin işlettiği özel hastaneye başvurduğunu, diğer davalı doktorun ise bunun çok basit bir operasyon olduğunu, ayağındaki deformitenin düzeleceğini ve iki ay içinde hiçbir şeyi kalmayacağını belirttiğini, 29.08.2006 tarihinde ameliyat edildiğini, 1,5 ay rapor verildiğini, bu dönemi evde ayağının üstüne basmadan annesi ve ablasının yardımı ile ihtiyaçlarını karşılayarak geçirdiğini, üç ay sonra koltuk değnekleri ile evlerine 400 metre uzakta olan okuluna servis ile gidip gelmeye başladığını ancak doktorunun 2 ay sonra hiçbir şey kalmaz demesine rağmen ayağındaki ağrıların geçmediğini, ayaktaki deformitenin daha da arttığını, şikayetlerinin artarak devam etmesi üzerine başka bir doktor ile görüşüldüğünü ve yeni bir operasyon önerildiğini, davacının bir yıl aradan sonra tekrar aynı operasyonu geçirmek zorunda kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000 TL maddi, 50.000 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline
 karar verilmesini istemiştir.
 
@@ -141,6 +155,8 @@ Davacı, dava dilekçesinde, fazlaya ilişkin haklarını saklı tutarak, 1.000,
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/4974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687121000)
 
 Davacı, ... 2005 yılında safrayı bağırsağa boşaltan kanalının tıkanması nedeniyle taş çıkarma işlemi uygulanarak taburcu edildiğini, bu işlemden sonra, takibini davalı doktorun yaptığını, devam eden süreçte sağ lob anterior segmentte 40.5x27.5x20 mm.lik alanda safra yolları lezyonun zamanla büyüdüğünü, başka hastanelerde yapılan tetkiklerde safra yolları kanseri ile uyumlu görünüm ve lenf bezlerine yayılımın tespit edildiğini, davalının ihmali ile hatalı teşhis ve tedavisi nedeniyle gelişip büyüyen bu lezyon nedeniyle, hem maddi kayba uğradığını hem de manevi olarak acı çektiğini ileri sürerek şimdilik davacı ... için 200.000 TL manevi, 50.000 TL maddi,davacı ... için 200.000 TL manevi, davacı ... için 100.000 TL manevi, davacı ... için 100.000 TL manevi tazminat olmak üzere toplam 650.000 TL tazminatın davalıdan faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -158,6 +174,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararın
 
 ## Yargıtay 3. HD 2020/6301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618289500)
+
 Davacı, 11.05.2012 tarihinde parmağını bıçak kesmesi nedeni ile davalı hastaneye gittiğini, orada acil doktoru olan diğer davalı Dr. ...’ın kendisi estetik plastik cerrahı olmadığı halde, kesikle ilgili hiçbir inceleme ve araştırma yapmadan, estetik plastik cerraha yönlendirmeden hatalı müdahale ederek kesiği diktiğini, tendon bağlarının kesik olup olmadığına bakmadığını, ilk müdahaleyi tendon bağlarının tedavisine yönelik yapmayarak tendon bağları kopukluğun giderilemez hale gelmesine sebebiyet vermiş olduğunu, dikişler alınınca tendon bağlarının kopuk olduğunun anlaşıldığını, parmağını oynatamaz ve hissedemez hale geldiğini, daha sonra ameliyat olduğunu ancak tedavi yapılamadığını, tendonun tutmadığını, halen fizik tedavisinin yeni sonuçlandığını ileri sürerek , fazlaya ilişkin hakları saklı kalmak kaydı ile, 1.000,00 TL maddi, geçici ve sürekli iş göremezlik ve tedavi giderleri ile 30.000,00 TL manevi tazminat olmak üzere toplam 31.000,00 TL tazminatın 11.05.2012 tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline, 6098 sayılı Borçlar Kanunu 76. madde gereğince davalıların 20.000,00 TL geçici ödeme yapmalarına karar verilmesini
 istemiştir.
 
@@ -173,6 +191,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 15. HD 2020/3086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622335600)
+
 …
 
 kazanılmış hak oluşturacağından uyulan bozma ilamı uyarınca inceleme yapılıp karar verilmesi zorunlu hale gelir. Davacı ile davalı arasındaki sözleşme, estetik-niteliği itibariyle güzelleşme amaçlı olarak kurulduğundan hekim ile hasta arasında tedaviye ilişkin vekâlet sözleşmesinden farklı olduğu ve eser sözleşmesi hükümlerinin uygulanması gerektiği anlaşılmaktadır. Eser sözleşmesini düzenleyen TBK'nın 470. maddesi uyarınca yüklenicinin edimi, bir eser meydana getirmeyi, iş sahibinin edimi ise karşılığında bedel ödemeyi üstlenmesidir. Eser sözleşmesinin bu vasfı gereği yüklenici sonucu garanti etmektedir. Davacı, karın bölgesindeki yağlarını aldırmak suretiyle güzelleşme amaçlı davalıya başvurmuş olduğuna göre, estetik ameliyat yapılmak suretiyle istenilen ve kararlaştırılan amaca uygun güzel bir görünüm sağlanmasının taraflar arasındaki eser sözleşmesinin konusu olduğu açıktır. Burada sözleşme yapılmasının nedeni belli bir sonucun ortaya çıkmasıdır. Eser yüklenicinin sanat ve becerisini gerektiren bir emek sarfı ile gerçekleşen sonuç olup, yüklenici eseri iş sahibinin yararına olacak şekilde ve ona hiçbir zarar vermeden meydana getirmek yükümlülüğü altındadır.
@@ -182,6 +202,8 @@ kazanılmış hak oluşturacağından uyulan bozma ilamı uyarınca inceleme yap
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/1130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579248600)
 
 Davacılar, ...’nun 15.05.2010 tarihinde davalı hastanede, ... isminde bir kız çocuğunun dünyaya geldiğini, doğumu gerçekleştiren doktorun çocuğun sağ kolunda uyuşma olduğunu, iki gün sonra düzeleceğini belirttiğini, ancak çocuğun kolunda düzelmenin olmadığını, bunun üzerine davalı hastaneye başvurulduğunu, ancak hastanede fizik tedavi olmadığı gerekçesi ile geri çevrildiklerini, bunun üzerine ...
 
@@ -202,6 +224,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacılar yara
 
 ## Yargıtay 13. HD 2019/12282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645971500)
+
 Davalılar davanın reddini dilemişlerdir.
 
 Mahkemece, davacıların maddi tazminat taleplerinin reddine, davacıların davalı ... ... Hiz.
@@ -216,6 +240,8 @@ Müvekkil durumundaki hasta, doktor olan vekilden, titiz, dikkatli ve özenli da
 SONUÇ: Yukarıda açıklanan birinci bent gereğince, davacıların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/11630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566265300)
 
 Davacı, eşi ...'in rahatsızlanarak davalı şirketin işlettiği Özel ... Hastanesi'ne müracaat ettiğini, bunun üzerine, davalı hastanede kontrolleri yapılan eşine diğer davalı doktor ... tarafından böbrek taşı teşhisi konulduğunu, eşi ...'ın sağlığına kavuşmak umuduyla 15.06.2013 tarihinde ameliyat olduğunu, ameliyat sonrasında ciddi şikayetleri bulunan eşi ...'ın taburcu edildiği gece daha da kötüleştiğini, daha sonra eşine yapılan tetkikler sonucunda davalı doktor tarafından akut böbrek yetmezliği teşhisi konulduğunu, akut böbrek yetmezliği teşhisi konulan eşinin davalılar tarafından ...
 

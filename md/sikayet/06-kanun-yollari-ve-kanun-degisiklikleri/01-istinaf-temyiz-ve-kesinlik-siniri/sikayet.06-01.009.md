@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2013/31180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54366500)
+
 HUMK’ nun 443/4. maddesi gereğince gayrimenkule ve buna müteallik ayni haklara ve aile ve şahsın hukukuna mütedair hükümler kesinleşmedikçe infaz olunamaz. Ayrıca, İİK’ nun 363 ve sonraki maddelerinde, icra mahkemesince verilecek kararlardan temyizi kabil olanlar belirlenmiş, bunların infaz edilebilmesi için kesinleşmesi gerektiğine dair bir hükme yer verilmemiştir. Bir başka deyişle, icra mahkemesi kararlarının infazı için kesinleşmesi zorunlu bulunmamaktadır.
 
 Bu durumda, ilgili icra hukuk mahkemesi kararının kesinleşmesi şart olmadığından takibin iptal edilmesi sebebiyle şikayetin kabulü ile hacizlerin kaldırılmasına karar verilmesi gerekirken yazılı gerekçeyle hüküm tesisi isabetsizdir.
@@ -28,6 +30,8 @@ Bu durumda, ilgili icra hukuk mahkemesi kararının kesinleşmesi şart olmadı�
 SONUÇ :Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/17818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52522000)
 
 İİK.363. maddesine göre icra mahkemesinin kararlarına karşı temyiz yoluna başvuru süresi kararın tefhim veya tebliğinden itibaren on gündür. Buna göre borçlunun temyiz başvurusu yasal sürededir. Dairemizin 27.11.2012 tarihli, 2012/600 E, 2012/358 K sayılı temyiz dilekçesinin mahkeme kararının kesin nitelikte olduğundan reddine ilişkin kararının, İİK'nun 106-110. maddeleri gereğince haczin düştüğüne ilişkin şikayete yönelik mahkeme kararı İİK'nun 363. maddesine göre kesin nitelikte bulunduğundan Dairemizin bu yöne ilişkin temyiz dilekçesinin reddine dair kararı yerinde ise de; Şikayetçinin takip sonrasına ilişkin zamanaşımı şikayeti temyizi kabil kararlardan olduğundan, Dairemizin borçlunun bu şikayeti hakkında ki temyiz isteminin reddine ilişkin kararının kaldırılarak, mahkemenin 13.04.2012 tarih ve 2012/600E.'012/358K sayılı kararına yönelik temyiz itirazlarının incelemesine geçildi;
 
@@ -37,11 +41,15 @@ SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 27.
 
 ## Yargıtay 12. HD 2012/1449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58381500)
+
 İİK'nun 363 ve devamı maddelerinde icra mahkemesince verilecek kararlardan temyizi kabil olanlar belirlenmiş; bunların infaz edilebilmesi için kesinleşmesi gerektiğine dair bir hükme yer verilmemiştir. Bu nedenle icra mahkemesi kararlarının infazı için kesinleşmesi zorunlu bulunmamaktadır. Bu durumda, mahkemece şikayetin kabulüne karar verilmesi gerekirken aksine düşüncelerle reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/13235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71493700)
 
 Üçüncü kişi bankaya gönderilen haciz yazısındaki borç tutarı 101.806 YTL olup, bu nedenle kesinlik sınırı üstünde olup, mahkemece üçüncü kişinin temyiz itirazının kesinlik sınırında kaldığından bahisle reddine dair karar verilmesi doğru görülmediğinden Antalya 4. İcra Mahkemesi'nin 05.04.2006 tarih 2006/214 esas-199 karar sayılı ek kararının oybirliğiyle kaldırılmasına karar verildi. Üçüncü kişi vekilinin temyiz incelemesine geçildi.
 
@@ -93,6 +101,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 43. HD 2025/1859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187948500)
+
 Davalılar vekili cevap dilekçesinde özetle; kefalet sözleşmesi kaynaklı sorumluluklarının 10 yıllık hak düşürücü sürenin sona ermiş olması nedeniyle söz konusu olmadığını, borcun sebebinin takip talebinde açıkça gösterilmediğini, icra dairesine sunulmayan takip dayanağı bir belgeye dayanmanın mümkün olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -108,6 +118,8 @@ Borçlu tarafından ödeme emrinin takip talebine uygun olmadığı gerekçesiyl
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 24. HD 2025/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126634200)
 
 Ankara 13. İcra Ceza Mahkemesi'nin, 12/05/2022 tarih, 2020/320 E.- 2022/137 K. sayılı ilamında, müştekinin Büyük Şişmanlar Yumurta ve Gıda Maddeleri Ticaret Limited Şirketi, sanığın ise Hüma Elektrik Üretim Anonim Şirketi, suçun ise hakikate muhalif beyanda bulunmak olduğu, Mahkemece, şikâyet dilekçesinde gerçek kişi gösterilmediğinden İİK'nun 345. maddesi gereğince davanın reddine, tazminat talebine yönelik olarak; davanın kabulü ile 115.808,77 TL tazminatın davalıdan alınarak davacıya verilmesine karar verildiği, Ankara Bölge Adliye Mahkemesi 23. Ceza Dairesi'nin 18/01/2023 tarih ve 2022/1512 E, 2023/150 K sayılı kararı ile istinaf talepleri yerinde görülmemiş olmakla, Ceza Muhakemesi Kanunu 280/1 madde mucibince istinaf başvurusunun esastan reddine kesin olarak karar verildiği görülmüştür.
 

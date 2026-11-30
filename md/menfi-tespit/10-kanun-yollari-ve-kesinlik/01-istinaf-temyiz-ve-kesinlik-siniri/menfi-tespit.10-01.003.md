@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/3020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971751800)
+
 Davacı alt yüklenici vekili birleşen dava dilekçesinde; davacı ile davalı şirket arasında 13.03.2009 tarihli sözleşme imzalandığını ve sözleşmedeki edimini tamamlayarak davalıya teslim hale getirildiğini, faturaların da davalıya tebliğ edildiğini, 12.10.2009 ve 13.10.2009 tarihlerinde müvekkilinin, işin tamamlandığını ve teslime hazır olduğunu bildirerek geçici kabul çağrısında bulunmuş ise de davalı şirketin, geçici kabulü yapmadığını, Pendik 1. Sulh Hukuk Mahkemesi 2009/334 D. İş sayılı dosyada, işin tamamlanma oranının %99 seviyesinde olduğunun tespit edildiğini, asıl işveren TSKB-GYO'ya geçici kabulün yaptırıldığını, davalının nakit teminat kesintilerini iade etmemesi üzerine Üsküdar 5.
 
 …
@@ -37,6 +39,8 @@ Birleşen davaya ilişkin temyiz itirazlarına gelince; miktar veya değeri kesi
 Asıl dava yönünden 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2020/3763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598228300)
 
 Davacı vekili; dava konusu 42226 ada 8 parsel sayılı taşınmazda vekil edeninin ½ paydaş olduğunu, davalının 1/2 pay sahibi ...’ın mirasçısı olduğunu, vekil edeninin taşınmazda sadece kendisine düşen payı kullandığını, davalı tarafın 150.000,00 TL tutarında ecrimisilin ödenmesi istemini içeren ihtarname gönderdiğini belirterek, müvekkilinin davalıya geçmişe dönük Ankara 63. Noterliği'nin 30.04.2014 tarihli ve 13133 yevmiye numaralı ihtarnamede bildirilen 150.000,00 TL ecrimisil borcu bulunmadığının tespiti ile %20 kötü niyet tazminatının davalıdan tahsilini talep etmiştir.
 
@@ -55,6 +59,8 @@ Bu durumda Mahkemece davacının menfi tespit davası açmakta hukuki yararı bu
 SONUÇ: Açıklanan nedenlerle, davacı vekilinin temyiz itirazları yerinde olduğundan kabulü ile Yerel Mahkeme hükmünün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/6287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557793700)
 
 5219 Sayılı Kanun ile yapılan değişiklik sonucu Hukuk Muhakemeleri Usulü Kanunu'nun (HUMK) 427.maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanunun 19 uncu maddesiyle HUMK’a eklenen Ek-Madde 4’te öngörülen yeniden değerleme oranı da dikkate alındığında 2012 yılı için 1.690,00 TL’dir. HUMK'nun, 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/4 ncü madde hükmüne göre alacağın tamamının dava edilmiş olması halinde, asıl istemin kabul ve reddedilen miktarı, anılan kesinlik sınırını geçmeyen tarafın, temyiz hakkı bulunmamaktadır. Somut olayda, birleşen dosyada bulunan dava dilekçesinde, 2.105,00 TL miktarlı senet nedeniyle davacının borçlu bulunmadığının tespiti istenilmiş olup, mahkemece, davacının, senette yazılı miktardan 1.105,00 TL için borçlu bulunmadığı, 1.000,00 TL için borçlu olduğuna dair verilen karar, kabul ve reddedilen miktarlar yönünden taraf vekillerince temyiz edilmiş ise de; istemin kabul ve reddedilen kısımları, yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığından, taraf vekillerinin temyiz istemlerinin reddine karar verilmesi gerekmiştir.
 

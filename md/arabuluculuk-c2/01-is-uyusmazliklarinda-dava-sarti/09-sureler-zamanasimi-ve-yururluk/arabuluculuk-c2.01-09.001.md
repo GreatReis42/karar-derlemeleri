@@ -108,9 +108,13 @@ Bu hâlde, kadroya geçiş aşamasında imzalanan iş sözleşmesinde ücretin h
 
 ## Yargıtay 9. HD 2025/9756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198978200)
+
 Somut dosyada, iş sözleşmesinin feshedildiği 04.03.2016 tarihinden itibaren işlemeye başlayan üç yıllık zamanaşımı süresi, 04.03.2019 tarihinde dolmaktadır. Ne var ki 7036 sayılı İş Mahkemeleri Kanunu'nun 3/17 hükmü uyarınca arabuluculuk süreci boyunca zamanaşımı durur ve arabuluculukta geçen süre zamanaşımı süresine eklenmez. Dosya içeriğinden davacının 19.02.2019 tarihinde arabuluculuğa başvurduğu, taraflar arasında anlaşma sağlanamaması üzerine sürecin 12.03.2019 tarihinde son bulduğu anlaşılmakta olup arabuluculuk sürecinin devam ettiği bu dönem toplam 22 gündür. Söz konusu 22 günlük durma süresi gözetildiğinde üç yıllık zamanaşımı süresinin dolduğu tarih 26.03.2019 olarak belirlenmektedir. Dava ise bu tarihten sonra, 03.04.2019 tarihinde açılmış olup dava tarihi itibarıyla ... Medeni Kanunu'nun 129/1 hükmünde öngörülen üç yıllık zamanaşımı süresi dolmuş bulunmaktadır.
 
 ## Yargıtay 9. HD 2025/9204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194168500)
 
 Öte yandan, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) "Arabuluculuk sürecinin başlaması ve sürelere etkisi" kenar başlıklı 16. maddesi;…
 
@@ -124,13 +128,19 @@ Yukarıda açıklanan maddi ve hukuki olgulara göre İlk Derece Mahkemesince 72
 
 ## Yargıtay 9. HD 2025/7721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178966400)
+
 Hükme esas alınan bilirkişi raporunda; davacının 01.01.2023 tarihi ve sonrasındaki dönem için fark alacakları tespit edilirken 05.06.2023 imza tarihli ve 01.01.2023-31.12.2024 yürürlük süreli toplu iş sözleşmesinin “Ücret Zammı” başlıklı 33. maddesi doğrultusunda hesaplama yapıldığı görülmektedir. Oysa sözü edilen toplu iş sözleşmesi, arabuluculuğa başvuru tarihi olan 16.05.2023 tarihinde henüz imzalanmamıştır. Bu hâlde arabuluculuk başvuru tarihindeki koşullar göz ardı edilerek 01.01.2023 tarihinden sonraya ilişkin fark alacakların hesabında 05.06.2023 imza tarihli toplu iş sözleşmesinin ilgili maddelerindeki düzenlemelerin dikkate alınması isabetli değildir.
 
 ## Yargıtay 9. HD 2025/7098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203198100)
+
 Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık, arabuluculuk dava şartı, fazla çalışma alacağının hesabı ile zamanaşımı hususlarına ilişkindir.
 
 ## Yargıtay 9. HD 2025/6401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201938200)
 
 Öte yandan, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Arabuluculuk sürecinin başlaması ve sürelere etkisi" kenar başlıklı 16. maddesi;…
 
@@ -139,6 +149,8 @@ Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki u
 Şu hâlde Bölge Adliye Mahkemesince; 08.05.2018 olan dava tarihi itibarıyla bir yıllık zamanaşımı süresinin dolmadığı, iş sözleşmesinin sona ermesine bağlı alacakların sözleşmenin sona erdiği tarihten itibaren, iş sözleşmesinin sona ermesine bağlı olmayan dönemsel alacakların ise her bir aya ait alacağın muaccel olduğu tarihten itibaren bir yıllık sürenin geçmesiyle zamanaşımına uğrayacağı ve arabuluculuk sürecince duran sürenin de davalı tarafından ileri sürülen zamanaşımı def'i kapsamında değerlendirilmesi gerektiği gözetilerek dava zamanaşımının değerlendirilmesi gerekirken yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2025/2926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133405400)
 
 Öte yandan, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) "Arabuluculuk sürecinin başlaması ve sürelere etkisi" kenar başlıklı 16 ncı maddesi;
 
@@ -152,9 +164,13 @@ Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki u
 
 ## Yargıtay 9. HD 2025/2109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133216200)
+
 Davacı iş sözleşmesini 13.04.2018 tarihi itibarıyla feshetmiş olup dava tarihi 29.05.2023'dür. Davalı vekili süresinde verdiği cevap dilekçesinde zamanaşımı def'i ileri sürmüştür. Buna göre 4857 sayılı Kanun'un ek madde 3 hükmüne göre davacının kıdem tazminatı alacağının zamanaşımına uğrayıp uğramadığı değerlendirildiğinde; 26.03.2020 tarihli ve 31080 (Mükerrer) sayılı Resmî Gazete’de yayımlanan 7226 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un geçici 1. maddesi, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Arabuluculuk sürecinin başlaması ve sürelere etkisi" kenar başlıklı 16. maddesi ve 7036 sayılı İş Mahkemeleri Kanunu'nun "Dava şartı olarak arabuluculuk" kenar başlıklı 3/17 hükmü gereğince COVID-19 salgın hastalığı nedeni ile 13.03.2020-15.06.2020 tarihleri arasında 95 gün ile arabuluculuk süreci nedeniyle 27.04.2018-18.05.2018 olmak üzere toplam 117 gün durduğu anlaşılan sürelerin zamanaşımı hesabında dikkate alınması gerektiğinden, davacının kıdem tazminatı alacağının zamanaşımına uğramadığı görülmektedir.
 
 ## Yargıtay 9. HD 2024/14505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092942100)
 
 Ankara Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 20.10.2022 tarihli kararı ile; taraflar arasında imzalanmış belirsiz süreli iş sözleşmesi ile uygulanan toplu iş sözleşmesinin ilgili hükümleri dikkate alındığında, davalı tarafından taraflar arasındaki bireysel iş sözleşmesine aykırı ödeme yapılması nedeniyle İlk Derece Mahkemesince ödenmeyen fark alacakların kabulüne ilişkin değerlendirmenin yerinde olduğu, arabuluculuğa başvuru tarihi itibarıyla 01.01.2021 - 31.12.2022 yürürlük tarihli toplu iş sözleşmesi henüz imzalanmadığından talep konusu alacakların 01.01.2021 tarihine kadar hesaplanmasında hukuka aykırılık bulunmadığı gerekçeleriyle taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -164,9 +180,13 @@ Ankara Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 20.10.2022 tarihli kararı il
 
 ## Yargıtay 9. HD 2024/12761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086802400)
+
 Uyuşmazlık, talep konusu alacaklar bakımından arabuluculuk dava şartının gerçekleşip gerçekleşmediği, davacının taleplerinin zamanaşımına uğrayıp uğramadığı, çıplak ve giydirilmiş ücretinin miktarı, ücretin brütleştirilmesi, iş sözleşmesinin fesih şekli ile davacının kıdem ve ihbar tazminatına hak kazanıp kazanmadığı hususlarına ilişkindir.
 
 ## Yargıtay 9. HD 2024/10480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070958000)
 
 7036 sayılı Kanun'un 3 üncü maddesinin birinci fıkrasında; kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulması dava şartı olarak kabul edilmiş olup maddenin ikinci fıkrasında ise arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın dava şartı yokluğu sebebiyle davanın usulden reddine karar verileceği düzenlenmiştir.
 
@@ -177,6 +197,8 @@ Diğer yandan, ilgili işyerinde 01.01.2019-31.12.2020 tarihleri arasında yür�
 6356 sayılı Kanun'un 36 ncı maddesi uyarınca, 01.01.2019 tarihinden arabuluculuk son tutanak tarihine kadar olan talep konusu dönem bakımından; davacının, 01.01.2017-31.12.2018 yürürlük süreli toplu iş sözleşmesinin art etkisi nedeniyle iş sözleşmesi hükmü olarak sadece akçalı alacaklardan yararlanması mümkün olup yürürlüğü sona eren toplu iş sözleşmesinin art etkisi kapsamında ücret zammı talep edilemeyeceğinden, zamlı ücret hesabı ile zamlı ücrete göre fark alacakların hesaplanıp hüküm altına alınması da hatalı olmuştur.
 
 ## Yargıtay 9. HD 2024/9743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054634900)
 
 Temyizen incelenen İlk Derece Mahkemesi kararının bozmaya uygun olduğu, kararda ve kararın gerekçesinde hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik bulunmadığı, bozmaya uyulmakla karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin ise yeniden incelenmesine hukukça imkân bulunmadığı ve özellikle 01.01.2021 tarihi ile arabuluculuk son tutanak tarihi arasındaki 08.09.2021 tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu iş sözleşmesinden kaynaklı ödendiği anlaşılan bir kısım fark ödemelerin mahsubu hususunun infaz sırasında dikkate alınmasının mümkün olduğu anlaşılmakla; temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
@@ -192,6 +214,8 @@ Temyizen incelenen İlk Derece Mahkemesi kararının bozmaya uygun olduğu, kara
 
 ## Yargıtay 9. HD 2024/9310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053759600)
+
 Uyuşmazlık, dava şartı olarak arabulucuya başvuru şartının gerçekleşip gerçekleşmediği ile talep konusu ücret alacağının zamanaşımına uğrayıp uğramadığı konularına ilişkindir.
 
 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası şöyledir:
@@ -200,9 +224,13 @@ Uyuşmazlık, dava şartı olarak arabulucuya başvuru şartının gerçekleşip
 
 ## Yargıtay 9. HD 2024/9112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053702000)
+
 Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık, arabuluculuğa başvuru tarihinde henüz imzalanmamış olan 01.01.2023 - 31.12.2024 yürürlük süreli 19. Dönem Toplu İş Sözleşmesi hükümleri dikkate alınmadan alacakların hesaplanmasına ilişkindir.
 
 ## Yargıtay 9. HD 2024/7320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043941300)
 
 Somut uyuşmazlıkta hükme esas alınan bilirkişi raporu incelendiğinde; 08.09.2021 imza tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu iş sözleşmesinin “Ücret Zammı” başlıklı 33 üncü maddesi hükmü uyarınca, bireysel iş sözleşmesi doğrultusunda belirlenen 01.01.2021 tarihindeki temel ücrete %12 oranında ücret zammı uygulandığı anlaşılmaktadır. Ancak arabuluculuğa başvuru tarihinin 2021 yılının Ocak ayı olduğu dikkate alındığında, bu tarih itibarıyla henüz 01.01.2021-31.12.2022 yürürlük süreli toplu iş sözleşmesi imzalanmamıştır.
 
@@ -210,12 +238,16 @@ Somut uyuşmazlıkta hükme esas alınan bilirkişi raporu incelendiğinde; 08.0
 
 ## Yargıtay 9. HD 2024/1952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005731500)
+
 Somut uyuşmazlıkta, hükme esas alınan bilirkişi raporu incelendiğinde, 08.09.2021 imza tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu ... sözleşmesinin “Ücret zammı” başlıklı 33 üncü maddesi hükmü uyarınca, ... ... sözleşmesi doğrultusunda belirlenen 01.01.2021 tarihindeki temel ücrete %12 oranında ücret zammı uygulandığı anlaşılmaktadır. Ancak arabuluculuğa başvuru tarihinin 2021 yılının Nisan ayı olduğu dikkate alındığında, bu tarih itibarıyla henüz 01.01.2021-31.12.2022 yürürlük süreli toplu ... sözleşmesi imzalanmamıştır. Açıklanan sebeple 08.09.2021 tarihinde imzalanan toplu ... sözleşmesinin somut davada uygulanması mümkün değildir. Ayrıca dava dilekçesinde de bu toplu ... sözleşmesinde öngörülen ücret zammının uygulanmasına yönelik bir talep bulunmamaktadır. Şu hâlde arabuluculuk başvuru tarihindeki koşullar değerlendirilmeksizin ve dava dilekçesinde talep de mevcut olmadığı hâlde 01.01.2021 tarihinden sonraya ilişkin ücretin hesaplanmasında, ... ... sözleşmesi doğrultusunda belirlenmiş temel ücrete %12 oranında ücret zammı uygulanması ve dava konusu alacakların buna göre belirlenmesi hatalı olup bozmayı gerektirmiştir.
 Kaldı ki ücretin tespitine ilişkin bozma nedeni bulunmamasına rağmen Mahkemece bozma ilâmı kapsamı dışında kalan husus hakkında yazılı şekilde karar verilmesi davalı lehine oluşmuş usuli kazanılmış hakkın da ihlali niteliğindedir.
 
 ## Yargıtay 9. HD 2024/1951 K.
 
 ## Yargıtay 9. HD 2024/867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017756600)
 
 Uyuşmazlık; ihtiyari arabuluculuk tutanağının iptali ile davalılar lehine hükmedilen avukatlık ücretine ilişkindir.
 
@@ -231,9 +263,13 @@ Uyuşmazlık; ihtiyari arabuluculuk tutanağının iptali ile davalılar lehine 
 
 ## Yargıtay 9. HD 2023/16719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029374100)
+
 Kabule göre de somut uyuşmazlıkta; talep konusu olan ve davalı ... ile ...Sendikası arasında imzalanan 01.01.2017-31.12.2018 yürürlük süreli toplu iş sözleşmesinin sona ermesinden sonra ... Sağlık ve Sosyal Hizmet İşçileri Sendikası ile 10.08.2020 tarihinde imzalanan 01.01.2019-31.12.2020 yürürlük süreli toplu iş sözleşmesinin bulunduğu anlaşılmaktadır. Arabulucuya başvuru tarihi itibarıyla anılan toplu iş sözleşmesi henüz imzalanmadığından, bu toplu iş sözleşmesinden doğacak alacaklar bakımından muacceliyet de gerçekleşmemiştir.
 
 ## Yargıtay 9. HD 2023/16080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956450000)
 
 Keza 6325 sayılı Kanun'un ve 7036 sayılı Kanun'un İlgili Hukuk kısmında belirtilen hükümleri gereğince, arabuluculuk sürecinde geçen sürelerin de zamanaşımı hesabında gözetilmesi gereklidir.
 
@@ -241,15 +277,21 @@ Netice itibarıyla, Bölge Adliye Mahkemesince Covid-19 nedeniyle getirilen durm
 
 ## Yargıtay 9. HD 2023/16079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956448000)
+
 Keza 6325 sayılı Kanun'un ve 7036 sayılı Kanun'un İlgili Hukuk kısmında belirtilen hükümleri gereğince, arabuluculuk sürecinde geçen sürelerin de zamanaşımı hesabında gözetilmesi gereklidir.
 
 Netice itibarıyla, Bölge Adliye Mahkemesince Covid-19 nedeniyle getirilen durma süreleri ile arabuluculuk süreci için öngörülen durma süresi gözetilmeksizin zamanaşımı hesabı yapılarak yazılı şekilde sonuca gidilmesi isabetsiz olmuştur.
 
 ## Yargıtay 9. HD 2023/9512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925273000)
+
 Somut uyuşmazlıkta hükme esas alınan bilirkişi raporu incelendiğinde, 08.09.2021 imza tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu ... sözleşmesinin “Ücret zammı” başlıklı 33 üncü maddesi hükmü uyarınca, ... ... sözleşmesi doğrultusunda belirlenen 01.01.2021 tarihindeki ... ücrete %12 oranında ücret zammı uygulandığı anlaşılmaktadır. Ancak arabuluculuğa başvuru tarihinin 23.08.2021 tarihi olduğu dikkate alındığında, bu tarih itibarıyla henüz 01.01.2021-31.12.2022 yürürlük süreli toplu ... sözleşmesi imzalanmamıştır. Açıklanan sebeple 08.09.2021 tarihinde imzalanan toplu ... sözleşmesinin somut davada uygulanması mümkün değildir. Şu hâlde arabuluculuk başvuru tarihindeki koşullar değerlendirilmeksizin 01.01.2021 tarihinden sonraya ilişkin ücretin hesaplanmasında, ... ... sözleşmesi doğrultusunda belirlenmiş ... ücrete %12 oranında ücret zammı uygulanması ve dava konusu alacakların buna göre belirlenmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2022/11105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828116400)
 
 Dava tarihi itibarı ile yürürlükte olan 7036 sayılı yasanın 3/1 maddesi “Kanuna, bireysel veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava Şartıdır” hükmünü haiz olup, dava konusu taleplerden biri de yıllık izin ücret alacağıdır. Davalı taraf istinaf dilekçesinde yıllık izin alacağı için arabuluculuğa başvurmamış olduğu, dosyada mübrez 30.05.2018 tarihli zorunlu arabuluculuk son (anlaşamama) tutanağı ve Dairemiz tarafından ... Arabuluculuk Bürosundan getirtilen arabuluculuk başvuru dilekçesinden anlaşılmıştır.
 
@@ -257,10 +299,14 @@ Bu itibar ile 7036 sayılı ... Mahkemeleri Kanunu madde 3/1-2 gereğince dava �
 
 ## Yargıtay 9. HD 2022/6521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791870200)
+
 Keza 6325 sayılı Kanun'un ve 7036 sayılı Kanun'un ilgili hukuk kısmında belirtilen hükümleri gereğince de arabuluculuk sürecinde geçen sürelerinde zamanaşımı hesabında gözetilmesi gereklidir.
 
 Netice itibarıyla, Bölge Adliye Mahkemesince davanın türü (belirsiz alacak) dikkate alınmadan, yine Covid-19 nedeniyle getirilen durma süreleri ile arabuluculuk süreci için öngörülen durma süresi gözetilmeksizin zamanaşımı hesabı yapılarak yazılı şekilde sonuca gidilmesi isabetsiz olmuştur.
 
 ## Yargıtay 9. HD 2022/6468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792135600)
 
 " Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez."

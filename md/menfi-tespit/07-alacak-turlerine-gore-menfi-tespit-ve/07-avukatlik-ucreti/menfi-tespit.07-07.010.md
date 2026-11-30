@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2024/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991341100)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; davacıların Çorlu İcra müdürlüğünün ... E. sayılı dosyası ile başlatılan takip nedeniyle borçlu olmadıkları iddiasına dayalı menfi tespit davası açıldıktan sonra davacıların patronu dava dışı ... tarafından davalı tarafa ödeme yapıldığından davaya istirdat olarak devam edilmesini talep ettiklerini, dava dışı şahıs tarafından yapılan ödeme yönünden davacıların istirdat isteminde aktif husumet ehliyetinin bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Ancak dava, davacıların istirdat isteminde aktif husumet ehliyetinin bulunmad�
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KISMEN KABULÜNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince Tekirdağ Asliye Ticaret Mahkemesi'nin 24/11/2023 tarihli gün ve 2023/382 Esas 2023/503 Karar sayılı EK KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007263900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... alacaklı olduğu istanbul ... icra müdürlüğü’nün ... E. sayılı dosyasına yapılan itiraz dolayısıyla istanbul 8.
 
@@ -46,6 +50,8 @@ E. sayılı icra dosyasına vaki itirazının 25.803,33 TL asıl alacak üzerind
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-İstanbul 15. Asliye Ticaret Mahkemesi'nin, 2017/732 Esas, 2020/518 Karar sayılı ve 29/09/2020 tarihli kararının HMK'nin 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993205600)
 
 Davacı vekili İzmir 3.ATM'nin 2015/341 Esas sırasına kaydolan dava dilekçesinde özetle; Davalı şirket ile müvekkili şirket arasında var olan ticari ilişki nedeniyle cari hesap ekstresi borcu 6.636,80 USD' nin (17/09/2014 takip tarihi itibariyle Merkez Bankası döviz kuruna göre 14.662,04 TL) ödenmediğini, davalıya karşı İzmir 9. İcra Müdürlüğü'nün 2014/12170 Esas sayılı icra takibine girişildiğini, davalının haksız borca itirazı nedeniyle takibin durduğunu, davalının borcunun ticari defterler ile sabit olduğunu ileri sürerek davalının İzmir 9. İcra Müdürlüğünün 2014/12170 Esas sayılı takibinde borca itirazın iptaline, takibin devamına %20 den az olmamak üzere inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -66,6 +72,8 @@ b-Birleşen 3. Asliye Ticaret Mahkemesinin 2014/229 esas sayılı dosyası yön�
 
 ## İstanbul BAM 14. HD 2023/2071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987431500)
+
 HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2. maddesi uyarınca davalı ... vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm verilmesine, bu doğrultuda;1-Dava ve takip konusu ... Bankası AŞ Bakırköy/İstanbul Şubesine ait, 15.05.2017 tarihli, ... sayılı ve 49.250,00 TL bedelli çek yönünden: a-Davalı ... yönünden bu çekle ilgili davanın reddine, b-Bu çekle ilgili olarak davalılar ... İnş. Elek. İç ve Dış Tic. AŞ aleyhindeki davanın kabulü ile davacıların ... Bankası AŞ Bakırköy/İstanbul Şubesine ait, 15.05.2017 tarihli, ... sayılı ve 49.250,00 TL bedelli çek nedeniyle davalı ... İnş. Elek. İç ve Dış Tic. AŞ'ne borçlu olmadığının tespitine, 2-Dava konusu ... AŞ Yenibosna Çarşı Şubesine ait, 15.05.2017 tarihli, ... sayılı, 49.250,00 TL bedelli çek yönünden davanın her iki davalı yönünden yukarıdaki gerekçeyle kabulü ile davacıların, ... AŞ Yenibosna Çarşı Şubesine ait, 15.05.2017 tarihli, ... sayılı, 49.250,00 TL bedelli çek nedeniyle davalılara borçlu olmadıklarının tespitine, 3-Davalı ...'in ...
 AŞ çeki yönünden davanın açılmasına sebebiyet vermemesi, diğer çek yönünden de açılan davanın reddine karar verilmesi nedeniyle, bu davalının yargılama giderlerinden ve bu kapsamda avukatlık ücretinden sorumlu tutulmamasına, 4-Harçlar Kanunu uyarınca alınması gereken 7.089,63 TL nispi karar harcının peşin alınan 1.772,41 TL harçtan mahsubu ile eksik 5.317,22 TL harcın davalı ... İnş. Elek. İç ve Dış Tic. AŞ'den alınarak Hazineye irad kaydına, 5-Dava harç gideri olan toplam 1.803,81 TL harcın davalı ... İnş. Elek. İç ve Dış Tic. AŞ'den alınarak davacılara verilmesine, 6-Davacılar tarafından yargılama esnasında yapılan toplam 414,80 TL yargılama giderinin davalı ... İnş. Elek. İç ve Dış Tic. AŞ'den alınarak davacılara verilmesine, 7-Davalı ... kendisini vekille temsil ettirdiğinden, reddedilen kısım (bir adet çek bedeli 49.250,00 TL) üzerinden karar tarihinde yürürlükte bulunan AAÜT uyarınca hesaplanan 17.900,00 TL vekalet ücretinin davacılardan alınarak davalı ...'e verilmesine, 8-Davacılar kendilerini vekille temsil ettirdiklerinden, karar tarihinde yürürlükte bulunan AAÜT uyarınca kabul edilen değer üzerinden hesaplanan 17.900,00 TL vekalet ücretinin davalı ... Elek.
 İç ve Dış Tic. AŞ'den alınarak davacılara verilmesine, 9-Taraflarca yatırılan ve kullanılmayan bakiye gider avanslarının, karar kesinleştiğinde, yatıran taraflara taraflara iadesine, 10-İstinaf aşamasındaki harç ve yargılama giderleri yönünden: a-Davalı ... tarafından yatırılan istinaf başvuru harcının Hazineye gelir kaydına; 1.772,40 TL istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince, davalı ...'e iadesine, b-Davalı ... tarafından harcanan 148,60 TL başvuru harcı gideri ve ayrıntısı UYAP'ta kayıtlı 48,50 TL posta gideri olmak üzere toplam 197,10 TL kanun yolu giderinin davacılardan alınarak davalı ...'e verilmesine, 11-Gerekçeli kararın ilk derece mahkemesince taraf vekillerine tebliğine, 12-Dosyanın, kararı veren ilk derece mahkemesine gönderilmesine dair; HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinde yapılan istinaf incelemesi sonucunda, oybirliğiyle ve kesin olarak karar verildi. 20.12.2023 …
@@ -84,6 +92,8 @@ Ancak, her ne kadar Konya .. İcra Müdürlüğü'nün ...Esas nolu dosyasında 
 
 ## Kayseri BAM 6. HD 2023/1451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935852600)
+
 Davalı vekili cevap dilekçesinden özetle; davacılar tarafından dosyaya sunulan protokolün incelendiğini, müvekkilinin imzasının bulunmadığını, ayrıca davacıların sözleşmenin tarafı olduğuna dair isim, imza ve şirket kaşeleride sözleşme üzerinde mevcut olmaması sebebiyle sözleşmenin müvekkil ve davacılar yönünden bağlayıcılığının bulunmadığını, senedin teminat senedi olduğuna dair gerek senet üzerinde herhangi bir ibare yer almadığını, icraya konu senedin teminat senedi olmadığını, dava dilekçesinde psikoteknik merkezinin davacı şirkete ait olduğunun belirtildiği, diğer davacı ...'ın iddia edilen sözleşmenin tarafı dahi olmadığnı, davacıların beyan ve iddialarında herhangi bir tutar bulunmadığını, davacılar tarafından sunulan protokolün 24.
 
 …
@@ -97,6 +107,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 23/03/2023 tari
 
 ## İstanbul BAM 16. HD 2023/1364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939430200)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 15. Asliye Ticaret Mahkemesi'nin 26/04/2023 tarih ve 2022/399 Esas - 2023/399 Karar sayılı kararıyla; "Somut olayda davacı ticari defter ve belgelere dayanmış olup, ticari defter ve belgelerin incelenmesine ilişkin 25.11.2022 tarihli arar karar gereği karar duruşmasına kadar davacı yanca yerine getirilmemiş ve başkaca delil de sunulmamış olduğundan, ispatlanamayan davanın reddine, davanın niteliği gereği davalı yararına vekalet ücreti takdirine yer olmadığına" karar verilmiştir.
 
 …
@@ -107,6 +119,8 @@ Somut olayda mahkemece davanın reddine karar verildiği göz önüne alındığ
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 15.Asliye Ticaret Mahkemesi'nin 26/04/2023 tarih ve 2022/399 Esas - 2023/399 Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2023/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934180200)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ile davacı arasında nakliye işinden doğan cari hesap ilişkisinin çok eskiye dayalı olarak sürmekte iken, 31.12.2019 tarihi itibariyle ticari ilişkinin davacının ödemelerini aksatması nedeniyle sona erdiğini ve o tarihten itibaren davalı tarafından nakliye işlemi yapılmadığından davacıya fatura kesilmediğini, ticari kayıtlarda kesilen faturalardan dolayı davacıdan 01.01.2020 tarihi itibariyle 39.102,30-TL borcun kısa sürede ödeneceği belirtilmiş olmasına rağmen, müvekkilinin 1 yılı aşkın süre beklemesine rağmen borcun davacı tarafça ödenmediğini, 12.01.2021 tarihinde icra takibi başlatıldığını, kesilen fatura ve cari hesap alacağının takip eden ay içinde ödenmesi zaruri iken 1 yılı aşkın süre ödenmemesi ve bu nedenle takipte yasal faiz talep edilerek icraya konulmasında hukuka aykırı bir durum söz konusu olmadığını, cari hesabın alacak sütununa yazılan tutarlar için, sözleşme ve ticari teammüller gereğince kaydolundukları tarihten itibaren faiz işleyeceği TTK'nın 90. maddenin (e) fıkrasında hüküm altına alınmış olup davacının bu yöndeki itirazlarının yersiz olduğunu, borcu ödemeyerek ödemeyerek icra takibine neden olan davacının her ne
 kadar icra tebligatı gelmeden bir şekliyle takipten haberdar olup borcu başka şirket kanalı ile müvekkilinin hesabına yatırmış ise de, tebligat ellerine geçtikten sonra da borca süresinde itiraz etmeyerek, takibin kesinleşmesine ve icrai işlemlerin devam etmesine neden olduklarını, davacı tarafın süresinde itiraz etmeyerek kesinleşen dosyada ilgili kalemlerden sorumlu tutulmayacakları yönündeki savunmalarının hukuken kabul edilemeyeceğini, borcun haricen 3. bir şirket tarafından ödendiğinin taraflarına mail yolu ile ödeme dekontu atılarak, davacı şirket vekili tarafından 29.03.2021 tarihinde bildirildiğini ve taraflarınca aynı gün bu durum dosyaya bildirilerek haricen tahsil harcı yatırılarak kalan bakiye yönünden takibe devam edildiğini, yapılan tüm işlemlerin kanun ve mevzuata uygun olup, davacı tarafın taleplerinin yerinde olmadığını beyanla davanın reddine karar verilmesini talep etmiştir.
@@ -123,6 +137,8 @@ Harçları adlı I–3. maddesindeki tahsil harcının, ancak ödeme emrinin teb
 
 ## Ankara BAM 24. HD 2023/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913675200)
+
 Davacı vekili istinaf dilekçesinde, kararın dosyadaki 20/09/2021 tarihli kök ve 21/02/2022 tarihli ek rapora göre verildiğini, raporlara itirazların değerlendirilmediğini, dosyada farklı uzmanlardan 3 ayrı bilirkişi raporu alındığını, ilk iki bilirkişi raporunda asıl davanın talep konusu 407.581,71 TL'nın haklılığının net olarak ortaya konulduğunu, son bilirkişi raporunda ise sayacın idare tarafından kusurlu olarak söküldüğü, bu sebeple kaçak kullanım üzerinden ceza-i işlem uygulanmasının yönetmelik hükümleri ile bağdaşmadığı gerekçesi ile 266.656,15 TL’lik ceza-i bedel hesaba katılmadan sonuca varıldığını, ancak kararın gerekçeden yoksun olduğunu, yönetmeliğin hangi hükmüne istinaden bu yönde karar verildiğinin belirtilmediğini, 21/02/2021 tarihli ek bilirkişi raporunun sonuç bölümünün çelişkili bir durum oluşturması nedeni ile hata yapıldığını ileri sürerek, kararın kaldırılmasına karar verilmesini talep etmiştir.
 
 …
@@ -137,6 +153,8 @@ Hazine ve Maliye Bakanlığına bağlı tahsil dairelerince tahsili gerektiği h
 1-)Ankara 2. Asliye Ticaret Mahkemesinin, 27/04/2022 tarih, 2018/414 E., 2022/297 K. sayılı KARARININ KALDIRILMASINA …
 
 ## Ankara BAM 16. HD 2023/1013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896375300)
 
 Davalı borçlu ... Ltd.
 
@@ -154,6 +172,8 @@ Kooperatifi hakkında açılan davanın geri alındığı ve davalı Kooperatif 
 Konya Asliye 2. Ticaret Mahkemesinin 09/03/2022 tarihli, 2020/498 Esas, 2022/174 Karar sayılı kararı usul ve yasaya uygun bulunduğundan davalılar ... ve...'ın istinaf taleplerinin 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 353,1/b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2023/757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933944900)
 
 Davalı vekili cevap dilekçesi ile; Davacı-Borçlunun 10.10.2017 vade tarihli 60.000,00 TL tutarındaki bono ile sorumlu olduğunu, bononun vadesi geçmiş olmasına rağmen borçlularca herhangi bir ödeme yapılmadığını ve bankanın anlaşma sağlamaya yönelik tüm çabalarının sonuçsuz kalması üzerine icra takibi başlatıldığını, borçlularca borca ve imzaya itiraz edilmediğini, aksine borçlularca taksitlendirme talep edildiğini, imzanın da bu suretle ikrar edildiğini ,borca ve imzaya itiraz etmeyen davacı-borçlunun huzurdaki haksız ve mesnetsiz işbu davayı açtığını, borçlunun aynı zamanda bono imzalamasının, ipotek tesisine engel teşkil etmeyeceği gibi, ipotek tesisinin de senedin geçerliliğine veya geçersizliğine yönelik hiçbir şey ifade etmediğinin açık olduğunu, kambiyo senetlerinin illetten mücerret olduğunu, senedin tüm koşullarının tamam ve geçerli bir bono olarak takibe konu edildiğini, banka alacağının tahsili talebiyle Bursa 4.
 

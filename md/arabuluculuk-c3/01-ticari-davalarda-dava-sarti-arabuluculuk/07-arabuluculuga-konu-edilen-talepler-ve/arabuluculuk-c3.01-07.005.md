@@ -57,12 +57,16 @@ Yerel Mahkemesince, Hazine bütçesinden karşılanan arabuluculuk gideri hakkı
 
 ## İstanbul BAM 13. HD 2026/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203468800)
+
 ''1-Davanın, 6325 sayılı Arabuluculuk Kanunu'nun 18/A-2 maddesi, Türk Ticaret Kanunu'nun 5/A. maddesi ve Hukuk Muhakemeleri Kanunu'nun 114/2. maddesi ile 115/2. maddeleri gereğince dava şartı yokluğundan usulden REDDİNE,…
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava, 6102 sayılı TTK'nun 792 maddesi uyarınca davacının rızası dışı elden çıktığı ve kötüniyetli olarak iktisap edildiği ileri sürülen çekin istirdadı, çek bedelinin tahsil edilmesi halinde ise bedelinin istirdadı talebine ilişkindir. Mahkemece yapılan yargılama sonucunda davanın arabuluculuk dava şartı yokluğu sebebiyle usulden reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.7155 sayılı Kanun ile 6102 Sayılı TTK’na eklenen ve 01/01/2019 tarihinde yürürlüğe giren TTK.'nun dava şartı olarak arabuluculuk başlıklı 5/A maddesi ile; “Kanunun 4 üncü maddesi ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. ....” hükmü uyarınca konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkındaki ticari davalarda dava açmadan önce arabuluculuğa başvurmak zorunlu hale getirilmiştir.
 28/03/2023 tarihli ve 7445 sayılı kanunun 31 maddesi ile yapılan değişiklik ile; 6102 sayılı Kanunun 5/A maddesinin birinci fıkrasında yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir.
 
 ## İstanbul BAM 43. HD 2026/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201160600)
 
 İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:Davacılar vekili istinaf dilekçesinde özetle;
 Davadaki asıl talebin tapu iptali ve tescili , fer'i talebin de tapu iptali olmadığı takdirde tazminat talebi olduğunu,tapu İptali ve tescili talepleri tarafların üzerinde serbestçe tasarruf edebilecekleri iş veya işlemlerden olmadığını,Devletin (mahkemelerin) karar vermesi gereken tarafların tasarrufuna bırakılmamış işlemlerden olduğunu, terditli taleplerde asıl talep tarafların tasarrufunda olmayan, mutlaka mahkemelerin karar vermesi gereken tapu iptali-tescili talebi olduğunda arabuluculuğa başvurulmasının zorunlu olmadığını beyanla Tekirdağ Asliye Ticaret Mahkemesi'nin 2024/27 Esas, 2025/557 Karar, 21/10/2025 tarihli kararının, davada esastan inceleme yapılması için kaldırılmasına, yargılama giderlerinin davalılar üzerine bırakılmasını karar verilmesini talep ve istinaf etmiştir.Davalı ... vekili istinaf dilekçesinde özetle;Davacılar ile davalı müvekkil arasında yapılan inanç sözleşmesinin dava yoluna gidebilmesi için öncelikle sözleşme hükümlerine göre taraflar arası mutabakat şartı arandığını, davada asıl talebin tapu iptal olması mümkün olmadığını, zira davaya konu inanç sözleşmesi imzalandığında dava konusu edilen taşınmazın ne müvekkili adına, ne de şirket adına olduğunu,
@@ -99,6 +103,8 @@ Davacı tarafça işbu davadan önce Denizli Asliye Ticaret Mahkemesi'nin ... Es
 
 ## Sakarya BAM 7. HD 2026/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199686800)
+
 Dosyanın incelemesinde; davacı, kızı ... ile birlikte ortak konut alımı amacıyla birden fazla çek düzenlendiğini, dava konusu çekin de bu kapsamda kendisine teslim edildiğini, çeklere hamil iken çekin kaybolduğunu, bu nedenle zayi nedeniyle iptal davası açtığını, çekin davalı tarafından dosyaya ibraz edilmesi halinde gerçek ve meşru hamile iadesine karar verilmesini talep ettiği, ilk derece mahkemesince 7155 sayılı Kanun ile getirilen dava şartı arabuluculuk hükümleri gereği uyuşmazlığın konusu itibarıyla ara buluculuğa tabi olduğu; ancak dava açılmadan önce arabuluculuk yoluna başvurulmadığı gerekçesiyle davanın usulden reddine karar verildiği, verilen karara karşı davacı vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 Ticarî davalarda arabulucuya başvuru zorunluluğu getiren 6102 sayılı TTK'nın 5/A-(1) maddesi hükmü 28/03/2023 tarihli ve 7445 sayılı Kanunun 31. maddesiyle bu fıkrada yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir.
@@ -117,10 +123,14 @@ Hal böyle olunca düzenlemedeki istirdat davasının konusu rıza dışı elden
 
 ## İstanbul BAM 3. HD 2026/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193785700)
+
 6100 sayılı Yasanın 20/1 maddesi delaletiyle kararın kesinleşmesinden itibaren 2 hafta içinde Mahkememize başvurularak dosyanın görevli İstanbul Nöbetçi Tüketici Mahkemesine gönderilmesinin talep edilmesi gerektiği, aksi durumda davanın açılmamış sayılmasına karar verileceğinin kararın tebliği ile birlikte ihtarına, karar verilmiştir.Karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur.Davacı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; dava dilekçesinde açıkça davalının tacir olması ve söz konusu aracı ticari faaliyetleri kapsamında kullanıyor olmasından ötürü Ticari Dava Şartı Arabuluculuk süreci de yürütüldüğünün belirtildiğini, davalının tacir olduğuna dair en temel ve açık emare, delilin cevap dilekçesinde aracını ticari olarak kullanmakta olduğunun belirtilmesi olduğunu, davalının tacir olduğunun vergi dairesi kayıtlarından da anlaşılmakta olduğunu, davalının 02.12.2022 tarihinden itibaren "..." alanında ticaret yaptığının vergi levhası ile de belli olduğunu, sigorta şirketi tarafından "..." gerekçe gösterilerek %80 oranında muafiyet uygulandığı aracın kullanım şekli klozunun içeriği sigortalanan aracın ticari amaçla kullanılıyor
 olması olduğunu, mahkemenin görevli olduğunu ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir. Dava, araç tamir ücretinin tahsili tahsili talebiyle başlatılan takibe vaki itirazın iptali istemine ilişkindir. İstinafa gelen uyuşmazlık ise; açılan davada, Ticaret Mahkemesinin görevli olup olmadığı noktasında toplanmaktadır.
 
 ## İstanbul BAM 18. HD 2026/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198641600)
 
 Dava, 2024/132587 ihtiyari arabuluculuk dosya nolu dosyası ile oluşan arabuluculuk anlaşma belgesinin usulsüz ve hukuka aykırı bir şekilde oluştuğunun tespiti ile iptali talebine ilişkindir.
 
@@ -128,6 +138,8 @@ HD, 13.02.2019 tarih, 2017/12019E., 2019/1050 K.) Mahkemece Asliye Hukuk Mahkeme
 Ağır Ceza Mahkemesi 2018/135 Esas sayılı dosyasından tedbir konmuş olduğunu, bundan kaynaklı mağduriyetin giderilmesi için davalıdan aracı satın almalarını istediğini ve bu konuda mezkur arabuluculuk tutanağının düzenlendiğini, davacının aldatıldığını iddia ettiği anlaşılmaktadır.HMK 355.maddesi uyarınca istinaf sebepleri ile ve kamu düzeni ile yapılan incelemeye göre; davacı şirketin İTO internet adresinden yapılan sorgulamasında faaliyet alanının "47.40.02-Telekomünikasyon teçhizatının perakende ticareti" olduğu, bu itibarla sağlayıcı olarak yönlendirilemeyeceği, davalının tacir de olmaması nedeni ile genel yetkili mahkeme olan Asliye Hukuk Mahkemelerinin görevli olduğu, bu nedenle davalı istinafının reddi gerektiği kanaatine varılmıştır.
 
 ## İzmir BAM 11. HD 2026/277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195062800)
 
 TTK'nun 1420. Maddesine göre, "Sigorta sözleşmesinden doğan bütün istemler, alacağın muaccel olduğu tarihten başlayarak iki yıl ve 1482. madde hükmü saklı kalmak üzere, sigorta tazminatına ve sigorta bedeline ilişkin istemler her hâlde rizikonun gerçekleştiği tarihten itibaren altı yıl geçmekle zamanaşımına uğrar." hükmünün bulunduğu, Devlet Destekli Bitkisel Ürün Sigortası Genel Şartları tazminatın ödenmesi başlıklı B7 maddesine göre hasar dosyasının tamamlanmasından sonra, kesinleşmiş olan tazminat miktarının en geç 30 gün içinde sigortalıya ödeneceği, aynı maddenin 3. Fıkrasında ise "Tazminat, her halükarda, hasat tarihinden önce ödenmez." hükmüne haiz olduğu, davalı vekilince dava ve ıslaha dilekçesine karşı ileri sürülen zaman aşımı defi konusunda herhangi bir inceleme yapılmadığı, davacı tarafından alacağın tahsili amacıyla davadan önce açılan dava veya yapılan icra takibinin veya borcun kısmen ifasının TBK'nun 154.
 Maddesi gereğince zamanaşımını keseceği, diğer taraftan 7226 sayılı Kanun, 6325 sayılı Kanun ve 7036 sayılı Kanun'un zamanlaşımının durmasına ilişkin amir hükümleri gereğince Covid-19 salgın hastalığı nedeni ile 13.03.2020-15.06.2020 tarihleri arasında 95 günlük süre ile arabuluculuk sürecinde geçen sürede zamanaşımı süresinin duracağı, bu şekilde zamanaşımını kesen ve durduran nedenler de dikkate alınarak davalı vekilinin dava ve ıslah dilekçesine karşı ileri sürdüğü zamanaşımı defi konusunda olumlu veya olumsuz bir karar verilmesi gerekirken bunun yapılmadığı, bu şekilde eksik inceleme ile verilen kararın kaldırılması gerektiği anlaşılmıştır.

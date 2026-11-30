@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/10772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88632600)
+
 Davalılar,davanın reddini dilemişlerdir.
 
 Mahkemece,alınan adli tıp raporu doğrultusunda,davalılara atfedilecek bir kusur bulunmadığı gerekçeleri ile davanın reddine karar verilmiş,hüküm davacıtarafından temyiz edilmiştir.
@@ -41,6 +43,8 @@ SONUÇ:Yukarıdaki bentlerde açıklanan nedenlerle temyiz edilen kararın davac
 
 ## Yargıtay 4. HD 2014/9111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94685100)
+
 Davacı idare, davalının fiili ile yaralanan dava dışı polis memuruna 2330 sayılı Yasa gereğince ödediği tazminatın rücuen tahsilini talep etmiştir.
 
 Davalı, davanın reddi gerektiğini savunmuştur.
@@ -54,6 +58,8 @@ Mahkemece, ceza davası dosyasında düzenlenen iki rapor arasında çelişki bu
 SONUÇ: Temyiz olunan kararın, yukarıda açıklanan nedenlerle BOZULMASINA 02/06/2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2013/21129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101621100)
 
 Davacı, 13.12.2006 tarihinde davalı hastanede burun ameliyatı olduğunu, ameliyat sırasında kullanılan koter cihazının yanlış kullanılması sonucunda bacağında derin yanıklar oluştuğunu, 2.03.2007 tarihinde yaranın iyileşmemesi üzerine yeniden ameliyat olduğunu, ameliyatla doku transferi yapıldığı için kalıcı iz kaldığını, sinirlerinin tahrip edilmesi sonucu bacağının bu kısımlarını eskisi gibi hissedemediğini, maddi ve manevi yönden zarara uğradığını ileri sürerek fazlası saklı kalmak kaydıyla 5000 TL maddi ve 45.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini dilemiştir.
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 4. HD 2013/19259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/265029100)
+
 Dava, rücuen tazminat istemine ilişkindir.
 
 …
@@ -87,6 +95,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerde BOZULMASINA 05/.
 
 ## Yargıtay 13. HD 2013/11334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568473000)
+
 Davacılar, çocuklarının boğazına demir para kaçması nedeniyle davalı hastaneye götürdüklerini, yapılan kusurlu müdahale sonrası çocuğun vefat ettiğini belirterek; fazlaya ilişkin hakları saklı kalmak üzere 1.000 TL destekten yoksun kalma tazminatı ve 100.000 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle davalılardan tahsilini talep etmiştir.
 
 Davalılar savunmalarında kusurlarının bulunmadığını belirterek davanın reddini dilemişlerdir.
@@ -102,6 +112,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden dav
 
 ## Yargıtay 13. HD 2013/10659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567893000)
+
 Davacılar, 3 Yıllık evli olduklarını, ...'in ilk hamileliliğinin Dr. ... tarafından takip edildiğini, doğumun davalı hastanede gerçekleştirildiğini, yapılan tüm tedavi ve takip sırasında eşlere kan uyuşmazlığı olduğunun söylenmediğini, anneye koruyucu aşı yapılmadığını, davacı annenin ikinci kez hamile kalması üzerine gittiği başka bir hastahanede eşler arasındaki kan uyuşmazlığının tespit edildiğini, bu şartlarda gebeliğin riskli olup özel merkezde takip edilerek özel tedavi uygulanması gerektirdiğini, tüm bu işlemleri yaptırmaya maddi güçlerinin olmadığı ve doğacak çocuğun geleceğini riske atmamak için kürtaj yapılmasına muvafakat etmek zorunda kaldıklarını, ikinci çocuğun abort sonucu alındığını, davalıların birinci hamilelik ve doğum sırasında aşı yapılmadığını kendilerine bu olaylar sonucunda bildirdiğini, davalıların kusurlu olduğunu, yaşananlar nedeniyle maddi külfetlere katlanmak ve psikolojik tedavi görmek zorunda kaldıklarını ileri sürerek 1.000.00.TL maddi, 50.000.00.TL manevi tazminatın davalılardan tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, davacı annenin hamileliğinin tıp kurallarına uygun olarak takip edildiğini, 23.12.2007 tarihinde sağlıklı bir doğum yapmasının sağlandığını, bir kusur ve ihmallerinin olmadığını, anne ...'e hastahaneye girişinde kan grubunun sorulduğunu, davacının kan grubunu yanlış bildirdiğini, kan grubunun yanlış bildirilmesinin sorumluğunun kendilerine yüklenmeyeceğini, kan uyuşmazlığının ikinci bebeğin sağlığı ile ilgili sorunlara yol açmasının mutlak olmadığını ve kürtajın doktor tavsiyesi ve davacıların muvafakati ile yapıldığını savunarak davanın reddini dilemişlerdir.
@@ -116,6 +128,8 @@ Her ne kadar Adli Tıp raporu davalı doktor ve hastanenin işlemlerinin tıp ku
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/5023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536814900)
 
 Davacılar, ...'in hamile kalması neticesinde hamilelik sürecinde periyodik tıbbi tetkiklerin yapılması için davalıların doktor olarak çalıştığı Fatih Üniversitesi Hastanesine başvurduğunu, 14./02/2007 tarihinden itibaren bu sürecin davalılar tarafından izlenmeye başlandığını, hamileliğin devamının normal seyirde olduğu ve bebeğin gelişiminde herhangi bir anormal duruma rastlanmadığı, herhangi bir sorun olmadı bebeğin fiziksel olarak tam olduğunun kendisine söylendiğini, 22.11.2007 tarihinde doğum yaptığını ve bebeğin sol ön kolunun dirsekten aşağısının olmadığının görüldüğünü, bu durumun kendilerinde derin bir manevi elem, acı hissedilmesine neden olduğunu ve müvekkillerini psikolojik olarak çöküntüye uğrattığını, bebeğin (... ) psikolojik ortopedik ve diğer tedavi giderleri ile engelli doğumun hayatı boyunca neden olacağı diğer maddi zararlarının karşılanması için şimdilik10.000,00 TL maddi tazminat, 150.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve mütesilsilen tahsiline karar verilmesini istemişlerdir.
 
@@ -141,6 +155,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz edilen karar
 
 ## Yargıtay 3. HD 2012/22507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487549200)
+
 Davacı vekili; müvekkilinin burnundaki kırılma nedeniyle Almanya’da ameliyat olduğunu, aradan geçen sürede burun ucundaki kıkırdakta eksilme olması nedeniyle meydana gelen düşüklüğün giderilmesi için anlaştığı davalı doktor tarafından diğer davalı hastanede estetik ameliyat yapıldığını, ancak davalı doktorun kusuru ve mesleki yetersizliği sonucu burnu eğrilen, kırılan ve incelen kemik nedeniyle yüz ifadesi değişerek çirkinleşen müvekkilinin halen nefes almakta da zorlandığını, bu nedenle sağlığına ve eski görünüşüne sahip olmak isteyen müvekkilinin yeniden ameliyat olması gerektiğini ileri sürerek; yeniden yapılacak ameliyat için 8.000 TL maddi, müvekkilinin duyduğu acı ve ıstırap içinse 30.000 TL manevi olmak üzere toplam 38.000 TL tazminatın ameliyat tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.Davalılar vekili; davacıya yapılan ameliyatın başarı ile gerçekleştiğini ve amaçlanan sonucun elde edildiğini, davalıların ise gereken özen yükümlülüğünü gösterdiklerini savunarak; davanın reddini dilemiştir.Mahkemece, Adli Tıp Kurulu 3.
 
 …
@@ -155,6 +171,8 @@ Buna göre, davacının daha önce burun ameliyatı geçirdiği davalı tarafça
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK. nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/16469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008462500)
 
 Dava, rücu yoluyla tazminat istemine ilişkindir.
 
@@ -176,6 +194,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle davalı yararına B
 
 ## Yargıtay 4. HD 2012/6852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999688900)
+
 Dava, Devlet hastanesinde tedavi hatası sonucu zarar gören hastaya, davacı idare tarafından ödenen tazminatın rücu yoluyla ödetilmesi istemine ilişkindir.
 
 Davacı, davalı doktor ve hastane görevlisi tarafından, dava dışı ...'in burnuna yapılan müdahale sonrasında vazelin içinde bekletilmiş tampon uygulanması gerekirken formül isimli kimyasal sıvıda bekletilmiş tampon uygulanması nedeniyle ortaya cıkan zararın, açılan dava sonucunda hizmet kusuruna bağlı olarak davacı bakanlıkça ödendiğini, bu ödemenin davalıların kusurundan kaynaklandığını, zararın rücuen davalılardan tahsilini istemiştir.
@@ -194,6 +214,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/14750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760263800)
+
 Davalılar davanın reddini savunmuşlardır.
 
 …
@@ -205,7 +227,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin k
 
 ## Yargıtay 15. HD 2011/676 K.
 
-Yargılama sırasında Adli Tıp Kurumu 3. İhtisas Kurulu'ndan, İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyelerinden ve İstanbul Tıp Fakültesi K.B.B Hastalıkları Anabilim Dalı Öğretim Üyesi İsmet Aslan'dan raporlar alınmış, davacı tarafça özel klinikten alınan rapor dosyaya konulmuştur. İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyeleri tarafından verilen 30.03.2009 tarihli raporda davalı doktor tarafından yapılan burun ameliyatlarının estetik amaçlı olduğu belirtilmiş, BK'nın 360. maddesi uyarınca değerlendirme yapmalarının mümkün olmadığı görüşüne yer verilmiştir. Adli Tıp Kurumu 3. İhtisas Kurulu tarafından verilen 14.05.2008 günlü raporda, bir plastik cerrahi uzmanı da heyete katılmış, çok sayıda burun ameliyatı geçirenlerde, buruna ilk ameliyat yapılmış olanlardaki gibi iyi sonuçlar elde edilmesinin mümkün olamayabileceği görüşüne yer verilmiş, doktorun kusurunun olmadığı açıklanmıştır. Özel klinik raporunda ise, davacının yeni operasyona ihtiyacı olduğu belirtilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765561900)
+
+Yargılama sırasında Adli Tıp Kurumu 3. İhtisas Kurulu'ndan, İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyelerinden ve İstanbul Tıp Fakültesi K.B.B Hastalıkları Anabilim Dalı Öğretim Üyesi ...'dan raporlar alınmış, davacı tarafça özel klinikten alınan rapor dosyaya konulmuştur. İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyeleri tarafından verilen 30.03.2009 tarihli raporda davalı doktor tarafından yapılan burun ameliyatlarının estetik amaçlı olduğu belirtilmiş, BK'nın 360. maddesi uyarınca değerlendirme yapmalarının mümkün olmadığı görüşüne yer verilmiştir. Adli Tıp Kurumu 3. İhtisas Kurulu tarafından verilen 14.05.2008 günlü raporda, bir plastik cerrahi uzmanı da heyete katılmış, çok sayıda burun ameliyatı geçirenlerde, buruna ilk ameliyat yapılmış olanlardaki gibi iyi sonuçlar elde edilmesinin mümkün olamayabileceği görüşüne yer verilmiş, doktorun kusurunun olmadığı açıklanmıştır. Özel klinik raporunda ise, davacının yeni operasyona ihtiyacı olduğu belirtilmiştir.
 
 …
 

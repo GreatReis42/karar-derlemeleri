@@ -63,6 +63,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğin
 
 ## İstanbul BAM 13. HD 2026/896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207008400)
+
 Davacı taraf her ne kadar maddi ve manevi tazminat talebinde bulunmuş ise de; davalı şirketin faturalar karşılığında aldığı vadeli çekler ile ilgili ihtiyati tedbir kararını mahkeme kararı ile takibe konu ettiği, süreç dahilinde takip ve icrai işlem yapıldığı, davacının iş yerlerinde icrai işlem esnasında icra tespitine konu olan emtianın işyeri dışına çıkarılmadığı, taşınmadığı, satışa konu olmadığı, icrai işlemlerin satışa veya el koyma şeklinde mağduriyet doğurmadığı, davacı tarafın maddi-manevi zararı ile ilgili somut belge, zarar –ziyan tespiti-manevi zarar etkisi olarak raporlar gibi somut evrak ve belgeler de sunmadığı gerekçesi ile davacının menfi tespit ve istirdat taleplerinin kabulüne, davalı aleyhine kötü niyet tazminatına ve maddi-manevi tazminat taleplerinin reddine karar verilmiş, karara karşı taraf vekilleri istinaf başvurusunda bulunmuşlardır.
 
 …
@@ -78,6 +80,8 @@ Davacı taraf, davalının haksız olarak başlattığı icra takibi nedeniyle m
 bozulduğu, ticari hayatı ile ilgili söylentilerin olduğu ve kişilik haklarının zedelen -diğine dair somut bir delil olmadığı, bu itibarla Mahkemece şartları oluşmayan manevi tazminat talebinin reddine karar verilmesinin de usul ve yasaya uygun olduğu, yine Mahkemece reddolunan maddi ve manevi tazminat talepleri yönünden ayrı ayrı vekalet ücretine hükmedilmesi, manevi tazminat talebi tümü ile reddedildiğinden karar tarihinde yürürlükte olan AAÜT'nin 10/3. maddesi uyarınca aynı tarifenin ikinci kısmının ikinci bölümünde yer alan maktu vekalet ücretine hükmedilmesinde bir isabetsizlik bulunmadığı ancak tümü ile reddolunan maddi tazminat talebi yönünden de karar tarihinde yürürlükte bulunan AAÜT'nin 13/4. maddesi gereğince maktu vekalet ücretine hükmedilmesi gerekirken, tarifenin üçüncü kısmı uyarınca hesaplanan nispi vekalet ücretine hükmedilmesinin hatalı olduğu anlaşılmış, davacı vekilinin yalnız bu yöndeki istinaf sebebi haklı bulunmuştur.
 
 ## İstanbul BAM 3. HD 2026/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203065300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin ticarethane grubu sözleşmeli abonesi olarak ... tesisat numaralı kullanım yerinde ...
 
@@ -95,6 +99,8 @@ bir süre ile doğru bağlantılı sayaç takmak suretiyle farkı izleyerek de n
 
 ## İstanbul BAM 3. HD 2026/764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202828400)
+
 Davacı vekili dava dilekçesinde; davalının iş yerinde kaçak elektrik tüketimi nedeniyle ... ve ... nolu tutanakların düzenlendiğini, bu tutanaklara dayalı olarak tahakkuk olu- nan 196.913,04 TL, 73.609,75 TL ve ve 217.555,50 TL tutarlı toplam 488.078,29 TL bedelli kaçak elektrik tüketim borcu ödenmediğinden İstanbul 4.İcra Dairesi'nin ... Esas ve ... Esas sayılı dosyaları üzerinden icra takibi başlatıldığını, davalının itirazı nedeniyle takiplerin durduğunu beyanla; itirazın iptali ile takibin devamına, davalının %20 den az olmamak üzere icra inkâr tazminatı ile mahkumiyetine, yargılama masrafları ve vekalet ücretinin davalıya yükletilmesine karar veril- mesini dava ve talep etmiştir.
 
 Davalı ,cevap dilekçesi sunmamıştır.
@@ -107,6 +113,8 @@ müvekkilinin kaçak elektrik kullanmadığını, elektrik aboneliğine ilişkin
 başladığını, bu durumda bu tarihten öncesine ilişkin geriye doğru yaklaşık bir yıllık tüketimin ek tüketim süresi olarak kabulüyle fatura düzenlenmesinin doğru olmadığını, İş bu davaya konu uyuşmazlık hakkında birleşen İstanbul 15. Asliye Ticaret Mahkemesi 2023/498 E. dosyası kapsamında 02.01.2024 tarihli bilirkişi raporu alındığını, davalı şirketin müvekki- line yönelik ihbarı sonrasında başlatılan karşılıksız yararlanma suçuna ilişkin İstanbul Cumhuriyet Başsavcılığı 2023/2125545 soruşturma numaralı dosyası kapsamında alınan 20.10.2023 tarihli rapor uyarınca yapılan hesaplamalara göre kaçak elektrik bedelinin 22.563,66 TL olarak belirlendiğini, dosya kapsamında kök ve 2 adet ek rapor bulunduğunu, raporlar arasında fahiş farklar bulunduğunu, çelişkileri giderilmeden hüküm kurulduğunu, …
 
 ## İstanbul BAM 3. HD 2026/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203015700)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu sayacın bulunduğu ... Mahallesi ... Cd.
 
@@ -145,6 +153,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 Davacılar vekili ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204129900)
 
 Davacı vekili dava dilekçesinde özetle; Türkiye İş Bankası Maltepe Şubesi ile Amasyalı Yapı İnşaat San. ve Tic. Ltd Şti. arasında 15.12.2009 tarihinde ... referans numarası ile 830.980,00.-TL için Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalanarak Krediler kullandırıldığını; davacı, eşi ... ve oğlu ...'nın söz konusu sözleşmeye kefil olarak imza attığını, faiz oranlarının tek haneli yıllık rakamlara düşmesi nedeniyle alacaklı bankanın borç muaccel olmadan kredilerin ivedi geri ödenmesini talep ettiğini, devamında müvekkiline ve diğer borçlulara Kartal 11.nci noterliğinin 27.08.2010 gün ... yevmiyeli numaralı ihtarnamesi ile Türkiye İş Bankasına olan borçların ödenmesini istediğini, alacaklı İş Bankasının kötü niyetli olduğunu, Kadıköy 2.
 

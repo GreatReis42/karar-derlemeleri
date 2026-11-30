@@ -34,6 +34,8 @@ Buna göre ilk derece mahkemesince, davanın İİK'nın 89/5.c.2. ve 72. maddele
 
 ## İzmir BAM 11. HD 2024/1955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088710800)
+
 Davalı ...
 
 …
@@ -51,6 +53,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 12. HD 2024/1931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107508200)
+
 İLK DERECE MAHKEME KARARI:Mahkemece; İstanbul 15. ATM'nin 2015/1137 esas sayılı asıl dava dosyasında; davacı ...Ltd Şti menfi tespit ve iade istediği 15.000-TL bedelli, 15/01/2016 tarihine kadar süreli teminat mektubunun süresi dolduğu için hükümsüz kaldığı, asıl dosya davalısı ... AŞ tarafından nakde çevirilmediği, hükümsüz kaldıktan sonra muhatap bankaya iade edildiği, bu nedenle asıl dava dosyasındaki talebin konusuz kaldığı, birleşen dava dosyasında; davacı ...
 A.Ş. ile davalı ..Ltd Şti arasında 13/04/2015 imza 30/08/2015 yürürlük tarihli 5 yıllık süreli, "Otogaz Bayilik Sözleşmesi" ve "İstasyonlu Bayilik Sözleşmesi" ile 30/08/2015 tarihli, 5 yıllık süreli çerçeve yürürlük sözleşmelerinin geçerli olduğu, sözleşmelerin bağıtlanmasının Rekabet Kurulunun 05/03/2009 tarih ve 09-09/187-56 ile 09-09/187-57 sayılı kararlarına aykırı olmadığı, sözleşmelerin belirli süreli olması nedeniyle hükümlerinin kurul kararlarına aykırılık taşımadığı, davalı...Ltd Şti'nin sözleşme hükümlerinin geçersizliği iddialarının TTK 20/2 gereği basiretli tacir tanımı çerçevesinde kabul edilemeyeceği, TBK kapsamında yanılma veya aldatmanın koşullarının incelenen sözleşme metinlerine ve Akyazı Noterliği'nin 05/08/2015 tarih ve ... yev. no'lu ihtarnamesi içeriğine göre oluşmadığı, davalı ...Ltd Şti'nin Beyoğlu ...Noterliği'nin 09/09/2015 tarih ve ... sayılı ihtarnamesi ile başka bir dağıtım şirketi ile anlaşma yapılacağından bahisle bayilik sözleşmesini fesih etmekte kusurlu olduğu, bu kusuru nedeniyle sözleşmenin davalı tarafından haksız olarak fesih edildiği, sözleşmenin haksız fesih edilmesi nedeniyle davacı ...
 AŞ'nin mahrum kaldığı kârı isteyebileceği, ancak bakiye sözleşme süresi olan 56 ay olarak talepte bulunulamayacağı, yeni bir bayilik kurulabilmesi, akaryakıt istasyonunun işletmeye açılması ve işletme ruhsatının alınabilmesi için makul sürenin belirlenmesi gerektiği, makul sürenin Yargıtay içtihatlarına göre en fazla 6 ay olabileceği, ... ve EPDK'nın 16/09/2020 tarihli yazısı bilgilerine göre davacı ... AŞ'nin 09/09/2015 tarihinde ... ile anlaşması sona erdikten sonra .... Şti ile 18/09/2015 başlangıç tarihli, ... AŞ ile 18/09/2015 başlangıç tarihli bayilik sözleşmelerini akdettiği, her iki bayinin de Sakarya/Akyazı ilçesi idari sınırları içinde olduğu, bu durumda davacı ...
@@ -61,6 +65,8 @@ AŞ'nin imzaladığı bayilik sözleşmesi tarihleri dikkate alınarak makul sü
 HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl davada davacı birleşen davada davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/1706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078747900)
 
 Davalı vekili cevap dilekçesinde özetle; ....İcra Müdürlüğü'nün ... esas sayılı dosyasında borçlu ... hakkında girişilen çeke dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığını ve takip dolayısıyla borçluya gönderilen icra takibine ilişkin karşı tarafça borca itirazda bulunulmadığını ve takibin kesinleştiğini, anılan takibe dayanak senetteki imzaya itiraz edilmediğini, ilgili icra takibinin 03/04/2018 tarihinde başladığını borçlunun bu süre boyunca itirazda bulunmayıp yaklaşık 5 yıl sonunda imza incelemesi ve borcun tespitini talep etmesinin borcun ödenmesini ertelemeye yönelik, haksız ve kötü niyetli bir talep olduğunu bu nedenle davanın reddine karar verilmesini talep etmiştir.
 
@@ -76,6 +82,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## İstanbul BAM 12. HD 2024/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084665400)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece; dava dışı asıl borçlu ile davalı banka arasında genel kredi sözleşmesi imzalandığı, dava dışı asıl borçlunun sözleşmedeki adresine kat ihtarı tebliğe çıkarıldığı, sözleşmenin ilgili maddesi uyarınca tebligat her ne kadar iade edilmiş ise de tebliğ edilmiş sayılacağı ve davalı banka tarafından davacı kefile başvurulabileceği, davacının bu krediye kefil olduğu, davacının kefaletinin gerekli şartları taşıdığı, davacının sözleşme tarihinde dava dışı asıl borçlunun eşi olduğu, bu halde eş rızasının aranmayacağı, davacının banka çalışanlarının hileli davranışlarda bulunduğunun ispatlanamadığı, davacı tarafından davalı bankaya kefalet sözleşmesinin feshini ve kefaletten istifa talebini içeren 17.10.2019 tarihli ihtarname gönderilmiş ise de davacı kefilin tek taraflı irade beyanı ile kefalet sözleşmesinden dönemeyeceği, bu halde davacının davalı bankaya bildiriminin geçerli olmadığı, davacının geçerli kefaleti kapsamında davalı bankaya nakit borcunun arabuluculuk son tutanağında belirtildiği şekilde ödendiği, ancak gayrinakit borcunun bulunduğu, bu halde davacının kefalet sözleşmesinin geçersizliği talebinin reddinin gerektiği; bono yönünden ise, 6102 sayılı TTK'nın 778. maddesi
 göndermesi ile, bonolar hakkında da uygulanması gereken TTK'nın 676. maddesine göre, bono bedelinin hem yazı hem de rakamla gösterilmesi ve her iki bedel arasında fark bulunması halinde yazı ile gösterilen bedelin üstün tutulacağı, dava konusu bonoda bono bedelinin rakam ile 250.000-TL olarak, yazı ile ise "ikiyüzelli TürkLirası" olarak belirtildiği, bu halde yasanın amir hükmü gereğince yazı ile belirtilen bedelin bono bedeli olarak kabul edilmesi gerektiği, bu nedenle davacı borçlunun dava konusu bono yönünden 249.750-TL borçlu olmadığının tespitine karar verildiği, davacı tarafından davalının icra takibinde kötü niyetli olduğu kanıtlanamadığından davacının 04/07/2017 tarihli kefalet sözleşmesinin hükümsüzlüğünün tespiti talebinin reddine, davacının menfi tespit isteminin kabulü ile dava konusu bono nedeniyle davacının davalıya 249.750-TL yönünden borçlu olmadığının tespitine, davacının kötü niyet tazminatı talebinin reddine karar verilmiştir.
@@ -85,6 +93,8 @@ göndermesi ile, bonolar hakkında da uygulanması gereken TTK'nın 676. maddesi
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK.'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/1530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095607400)
 
 Davacılar vekili, müvekkilleri aleyhine davalı tarafından Eskişehir 1. İcra Müdürlüğü'nün 2021/988 Esas sayılı dosyası ile icra takibi başlatıldığını, icra dosyasındaki senedin incelenmesi sonucunda senetteki yazıların ve imzaların muris ...'e ait olmadığının tespit edildiğini, muris ...'in ne eşi ne de çocuklarının davalıyı tanımadığını, iş bu davanın açıldığı gün itibari ile de iddia edilen bu borcun kaynağının ne olduğunun bilinmediğini, dava konusu senedin sahte düzenlendiğini, senetteki imza gerçek dahi olsa ilgili şahıs ile davacıların veya dava dışı vefat eden ...'in herhangi bir alacak verecek ilişkisi olmadığı gibi davalıyı tanımadığını, olaylar sonrası yapılan araştırmada dava dışı ...'in bir işi sebebiyle ...
 
@@ -98,12 +108,16 @@ Taraflar arasındaki uyuşmazlık Eskişehir 1. İcra Müdürlüğü’nün 2021
 
 ## İstanbul BAM 16. HD 2024/1460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065987300)
+
 G E R E K Ç E: Dava, icra takibinden sonra açılan menfi tespit davasıdır.Mahkemece HMK’nun 84. maddesi uyarınca hükmedilen teminat tutarına ve davacının talebi üzerine verilen ihtiyati tedbir kararına davalılar tarafından itiraz edilmiş, Mahkemece itirazın reddine karar verilmiş, karara karşı davalılar vekili tarafından istinaf yargı yoluna başvurulmuştur. stinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. HMK’nun 341. maddesi uyarınca, HMK’nun 84. maddesi gereğince teminat ödenmesine dair verilen kararlara karşı istinaf yoluna başvurulamayacağından, davalı vekilinin teminat tutarına ilişkin istinaf talebinin usulden reddine karar verilmiştir. Davalı vekilinin ihtiyati tedbir kararına itirazının reddine ilişkin istinaf talebi incelendiğinde;
 İİK’nun 72/3. maddesi uyarınca, icra takibinden sonra açılan menfi tespit davasında borçlunun gecikmeden doğan zararları karşılamak ve alacağın %15’inden az olmamak üzere göstereceği teminat karşılığında Mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya ödenmemesini talep edebileceği düzenlenmiş olup, somut olayda davacı takibe konu senedin hile ile imzalattırıldığını iddia ettiğinden ve bu husus tarafların sunacakları delillerin değerlendirilmesi ve yargılama sonucunda açıklığa kavuşabileceğinden, bu aşamada davacının telafisi imkansız zarara uğramaması için Mahkemece İİK’nun 72/3. maddesine uygun olarak alacağın %15’i tutarında teminat karşılığında icra veznesindeki paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı vermesinde usul ve yasaya aykırılık bulunmadığından, davalılar vekilinin istinaf talebinin reddine karar verilmiştir.
 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-Davalılar vekilinin HMK’nun 84. maddesi gereğince davacının ödemesine hükmedilen teminat tutarına dair istinaf talebinin USULDEN REDDİNE, 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalılar vekilinin ihtiyati tedbir kararına itirazın reddi kararına ilişkin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097522100)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... tarafından müvekkili aleyhine senede dayalı kambiyo yoluyla icra takibi başlatıldığını, senet üzerindeki imzanın müvekkiline ait olmadığını, icra hukuk mahkemesinde imzaya itiraz edildiğini, icra hukuk mahkemesinde henüz bilirkişi incelemesi yapılmadığını, davalılar hakkında suç duyurusunda bulunulduğunu, savcılık dosyasında alınan bilirkişi raporunda, "senet üzerine muhtemelen çift taraflı bant ile yapıştırılarak hileli yollarla isim yazısı ve imzasının alınması suretiyle elde edilmiş bir senet olduğu kanaatine ulaşıldığının" belirtildiğini, her nekadar savcılık dosyasında takipsizlik kararı verilmiş ise de karara itiraz edildiğini, müvekkilinin davalıları tanımadığını, dolandırıcılık çetesinin hedefi haline geldiği düşüncesinde olduğunu, davacının avukat olmakla birlikte fiilen avukatlık yapmadığını, senet üzerine sanki avukatlık yapıyormuş izlenimi uyandırmak ve senedi müvekkili ile ilişkilendirmek üzere avukat kaşesi basıldığını, müvekkilinin hiçbir zaman kaşe kullanmadığını, senet ile alakalı olarak detaylı şekilde bilirkişi incelemesi yapılmasını, davalıların ekonomik durumlarının araştırılmasını, icra hukuk mahkemesi
 dosyasının bekletici mesele yapılmasını talep ettiklerini belirterek müvekkilinin senet ve takip nedeniyle borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
@@ -118,6 +132,8 @@ Ankara Cumhuriyet Başsavcılığının 2020/180343 Soruşturma Sayılı dosyas�
 imzanın davacıya ait olduğu, bilirkişi tarafından yapılan yorumun hukuki görüş niteliğinde olduğu gerekçesiyle takipsizlik kararı verildiği, takipsizlik kararına davacı tarafın itirazı sonucu Ankara 2.Sulh Ceza Hakimliğinin 21/12/2021 tarih 2021/6013 D.İş sayılı kararı ile davacının bağlantılı olduğunu iddia ettiği savcılığın 2021/63062 soruşturma dosyasının incelenmesi bakımından takipsizlik kararının kaldırılmasına karar verildiği, takipsizlik kararının kaldırılması üzerine savcılığın 2022/9069 soruşturma sayılı dosyasında bağlantılı olduğu iddia edilen savcılık dosyasında takipsizlik kararı verildiği, bağlantının bulunmadığı gerekçesiyle tekrar 12/01/2024 tarihinde takipsizlik kararı verildiği görülmüştür.
 
 ## Adana BAM 9. HD 2024/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049802400)
 
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 
@@ -136,7 +152,7 @@ Her ne kadar kısa kararın 2. Maddesinde sehven yapılan hata neticesinde icra 
 
 ## Bursa BAM 5. HD 2024/1235 K.
 
-Davacılar vekili, dava dışı Selim Yumak'ın gizli ortak olarak ...'e paravan şirket kurdurduğunu ve ...'i şirketine müdür olarak tayin ettiğini, Ağustos 2016 döneminde ...'in müvekkilinin oğlu ...'a ulaştığını ve sıkıntısı nedeniyle hatır çeki vermesini talep ettiğini, ....'ın her biri 30.000 TL bedelli ve toplamda 180.000 TL tutarında 6 adet Finansbank Bursa-Küçük Sanayi Şubesine ait çekleri keşideci olmak suretiyle tanzim ettiğini, mezkur çeklerin her iki şüpheli tarafından piyasaya sürüldüğünü ve en sonunda davalıya ulaştığını, davalı tarafından 30/04/2016 keşide tarihli çekin takibe konu edildiğini, 30/06/2017 tarihinde söz konusu takibe istinaden hukuksuz olarak ...'ın babası olan müvekkili ...'ın işyerine hacze gelindiğini, hukuki bilgiden yoksun ....'ın babası, annesi ve kız kardeşi olan müvekkillerine icrai işlem yapılacağından ve komşulara rezil edileceğinden bahisle tehdit edilerek haciz sırasında konuyla alakaları olmadığı halde 45.500 TL bedelli ve 01/07/2017 vadeli senedin tanzim ettirildiğini, müvekkilleri ile davalı arasında herhangi bir ticari ilişki olmadığını, daha sonra söz konusu senede istinaden icra takibi başlatıldığını ve müvekkilinin işlettiği markete hacze
+Davacılar vekili, dava dışı ...'ın gizli ortak olarak ...'e paravan şirket kurdurduğunu ve ...'i şirketine müdür olarak tayin ettiğini, Ağustos 2016 döneminde ...'in müvekkilinin oğlu ...'a ulaştığını ve sıkıntısı nedeniyle hatır çeki vermesini talep ettiğini, ....'ın her biri 30.000 TL bedelli ve toplamda 180.000 TL tutarında 6 adet Finansbank Bursa-Küçük Sanayi Şubesine ait çekleri keşideci olmak suretiyle tanzim ettiğini, mezkur çeklerin her iki şüpheli tarafından piyasaya sürüldüğünü ve en sonunda davalıya ulaştığını, davalı tarafından 30/04/2016 keşide tarihli çekin takibe konu edildiğini, 30/06/2017 tarihinde söz konusu takibe istinaden hukuksuz olarak ...'ın babası olan müvekkili ...'ın işyerine hacze gelindiğini, hukuki bilgiden yoksun ....'ın babası, annesi ve kız kardeşi olan müvekkillerine icrai işlem yapılacağından ve komşulara rezil edileceğinden bahisle tehdit edilerek haciz sırasında konuyla alakaları olmadığı halde 45.500 TL bedelli ve 01/07/2017 vadeli senedin tanzim ettirildiğini, müvekkilleri ile davalı arasında herhangi bir ticari ilişki olmadığını, daha sonra söz konusu senede istinaden icra takibi başlatıldığını ve müvekkilinin işlettiği markete hacze
 gelindiğini, haciz esnasında müvekkili ...'dan icra taahhüdü alındığını, müvekkilinin icra taahhüdüne istinaden 9.000 TL ödeme yaptığını, ortada gerçek bir alacak olmadığını ileri sürerek Bursa 4.
 
 …
@@ -167,6 +183,8 @@ KALDIRMA SONRASI YEREL MAHKEME KARARI: Mahkemece, ...her ne kadar davacı taraf�
 
 ## Adana BAM 9. HD 2024/1156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044656300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 2006 yılında kimliğini kaybettiğini, buna dair kimliğin pasif hale getirilmesi işlemlerini yerine getirdiğini ancak müvekkili adına kaybedilen kimlik ile usulsüz birçok işlemin yapıldığını, buna dair suç duyurusunda bulunuduğunu, kimliğindeki resmin ... ... isimli şahıs tarafından değiştirilerek kullanıldığının ... ...'nın ifadesi ile sabit olduğunu belirterek müvekkilinin ... 13. İcra Müdürlüğü'nün ...
 
 …
@@ -191,6 +209,8 @@ Davacı vekili, davaya konu senette müvekkili firma yetkilisi ... imzasının b
 Somut uyuşmazlığa gelince, davacı İİK’nın 72. maddesi kapsamında hakkındaki icra takibine geçilmesinden sonra açtığı menfi tespit davasında, ….. hile, tehdit, bedelsizlik, imza inkarı, tahrifat …. gibi sebeplerle borçlu olmadığının tespitini isteyebilmektedir. Davacı aynı zamanda hakkında yürüyen bir icra takibi ile de karşı karşıyadır. Bunlardan, hile, tehdit, bedelsizlik, sahtecilik iddiaları ceza yargılamasını da gerektirmektedir. Davacının bu gibi durumlarda hakkında bir icra takibine girişilmeden alacak iddiasında bulunan kişiyi tespitle İİK’nun 72/2. maddesinde düzenlenen takip öncesi menfi tespit davasını açması da fiilen mümkün olmamaktadır. Bu fiili imkansızlık özellikle hakkındaki takip bir kambiyo senedine dayalı ise daha net bir şekilde ortaya çıkmaktadır.
 
 ## İzmir BAM 20. HD 2024/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031691600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının ödeme yaptığı iddiası ile sunmuş olduğu dekontların hiçbirinde müvekkilinin isminin olmadığını ve ödemelerin müvekkili şirkete yapılmadığını, ... isimli kişinin şirketiyle alakası olmadığını, şirketin müdürünün ... olduğunu, davacını ödeme yaptığını iddia ettiği 3.
 

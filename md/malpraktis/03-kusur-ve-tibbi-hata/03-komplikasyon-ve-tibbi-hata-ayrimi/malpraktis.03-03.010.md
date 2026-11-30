@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135035200)
+
 Davacılar vekili; vekil edenlerin müşterek çocukları müvekkili ...'un ağrıları nedeniyle gittiği davalı hastanede ağrı kesici iğne yapılması sonrasında sağ bacağında uyuşma ve his kaybı yaşandığını, davalı hastane doktorları tarafından yapılan muayenede iğnenin hatalı yapıldığının tespit edildiğini, yapılan hatalı enjeksiyon sonucunda çocuğun sakat kaldığını ileri sürerek; ... için maluliyeti nedeniyle 10.000,00 TL maddi, 70.000,00 TL manevi tazminatın davacı anne ... ve baba ... için 10.000,00'er TL manevi tazminatın olay tarihinden itibaren yasal faizleriyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135750100)
+
 Davacı vekili, taraflar arasında diş tedavisi ve estetiği konusunda anlaşmaya varıldığını, davalıların tıbbi uygulama hatası nedeniyle, davacının çene, diş ve dudak yapısında geri dönülemez şekilde anatomik bozulmalar meydana geldiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, sözleşmenin feshi nedeniyle davalı tarafa ödenen 12.500,00 TL'nin iadesine, yarım kalan işi tamamlama ve tedavi masrafları için 10.000,00 TL maddi tazminatın ve ihlal edilen kişilik hakları ve bozulan vücut bütünlüğü nedeniyle 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -55,6 +59,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155316500)
+
 Davacı vekili; müvekkilinin prostat rahatsızlığı nedeniyle davalı ürolog Prof. Dr. ...'a muayene olduğunu, davalının müvekkilin rahatsızlığı için en uygun tedavi yönteminin "buharlaştırma yöntemi" adı verilen ameliyat olduğunu söylediğini, ancak ameliyatın olası risklerinden bahsetmediğini, müvekkilinin davalının ameliyatın yüzde yüz başarılı olacağı yönündeki sözüne güvenerek 01.10.2013 tarihinde ...
 
 …
@@ -66,6 +72,8 @@ Komplikasyon, tıbbi standarda uygun bir müdahale yapılmasına rağmen, ortaya
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140128500)
 
 Davacı vekili dava dilekçesinde; Almanya'da çalışan ve yaşayan müvekkilinin 15.09.2014 ve 18.09.2014 tarihlerinde davalının hastanesinde karın ve göğüs bölgesinde estetik operasyon geçirdiğini, karşılığında 6.750,00 Euro ve şirketin ortağına 1.250,00 Euro olmak üzere 8.000,00 Euro ödendiğini, karın ve göğüs bölgesinde sorunlar yaşanması üzerine görüşmelere rağmen sorunun devam ettiğini, davacının Almanya'ya dönmek zorunda kaldığını, ... isimli sağlık kuruluşunun 07.10.2014 tarihli belgesi ile yara iyileşmesinde komplikasyon ve sütur açılması, karın germe ameliyatından sonraki duruma ilişkin rapor verildiğini, davalı şirketin kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat bedeli olarak ödenen 8.000,00 Euro karşılığı 22.500,00 TL'nin, Almanya'da yapılmakta ve yapılması gereken sağlık giderleri için şimdilik 5.000,00 TL'nin, çalışamadığı günler için gelir kaybı açısından şimdilik 5.000,00 TL'nin ve 1.000,00 TL manevi tazminat olmak üzere toplam 132.500,00 TL'nin hakkın doğum tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -85,6 +93,8 @@ Adli Tıp Kurumundan ve bilirkişi heyetinden alınan raporlarda bozma ilamında
 
 ## Yargıtay 6. HD 2025/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139032700)
+
 Davalılar vekili cevap dilekçesinde: söz konusu müdahaleden müvekkili şirketin mesul tutulmaması gerektiğini bu yönde husumetten reddini talep ettiklerini, esasa ilişkin olarak da yapılan tevdi ve müdahalelerin tıbbi gereklere uygun olduğunu, dava dilekçesinde anlatılan olay şeklinin tıbbi gerçeklikten uzak olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -97,6 +107,8 @@ sonuç ve komplikasyonların meydana gelebileceği bilgisinin detaylı şekilde 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127202100)
 
 Davacı vekili, müvekkilinin 31/08/2012 tarihinde davalıya ait Özel ... Hastanesine tedavi olmak için gittiğini ancak tedavi kapsamında aynı tarihte yapılan iğne sonucunda sağ ayağının felç olduğunu, yanlış müdahale nedeniyle ömrünün sonuna kadar sakat kaldığını ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatı, 2.000,00 TL geçici iş göremezlik tazminatı, 100,00 TL tedavi masrafı 2.900,00 TL bakıcı gideri olmak üzere toplam 10.000,00 TL maddi tazminat ile 60.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -114,6 +126,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2025/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142089900)
+
 Davacı vekili; davacının, davalı doktor tarafından diğer davalı hastanede ameliyat edildiğini, davalıların ayıplı ve kusurlu hizmetleri nedeniyle ameliyattan sonra davacının şikayetlerinin daha çok arttığını, gerekli özeni göstermediklerini, yanlış tedavi uygulandığını, davacının aydınlatılmadığını ve %40 işgöremez hale geldiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 1.000,00 TL maddi tazminatın ve 500.000,00 TL manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -130,6 +144,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2025/161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141176900)
+
 Davacı vekili; müvekkilinin doğuştan sağ ayağının dış yan kısmında deformite bulunduğunu, tedavi için davalı doktorun çalıştığı davalı şirketin işlettiği özel hastaneye başvurduğunu, davalı doktorun bunun basit bir operasyon olduğunu, ayağındaki deformitenin düzeleceğini ve iki ay içinde hiçbir şeyinin kalmayacağını belirtmesi üzerine 29.08.2006 tarihinde ameliyat olduğunu ancak ayağındaki ağrıların geçmediğini, ayaktaki deformitenin artarak devam etmesi üzerine başka bir doktor tarafından olaydan bir yıl sonra tekrar aynı operasyonu geçirmek zorunda kaldığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi, 50.000,00 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan tahsilini istemiş, 23.05.2012 tarihli ıslah ile maddi tazminat talebini 14.644,47 TL'ye yükseltmiştir.
 
 …
@@ -145,6 +161,8 @@ Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/7148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109887700)
 
 Davacı vekili dava dilekçesinde; davalıya sigortalı aracın, yaya haldeki müvekkiline çarpması sonucunda davacı çocuk Ada'nın yaralandığını, davadan önce sigorta şirketine başvurduklarını ancak ödeme yapılmadığını, bu sebeple fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 15.001,00 TL sürekli iş göremezlik tazminatının faizi ile birlikte davalı taraftan tahsilini talep etmiştir.
 
@@ -164,6 +182,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 4. HD 2024/6033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108463100)
+
 Davacılar vekili dava dilekçesinde; davacıların murisi müteveffa ...’in Ziraat Bankası A.Ş.'den kullanmış olduğu kredilerini güvence altına almak amacıyla davalı Ziraat Hayat Emeklilik A.Ş. ile akdedilen ..., ...,..., ..., ..., ..., ..., ... ve ....poliçe numaralı kredi hayat sigortaları imzalandığını, ...’in poliçe süresi içerisinde 15.04.2019 tarihinde vefat etmesi nedeniyle kredi hayat sigorta bedellerinin müteveffanın mirasçılarına ödenmesi gerektiğini, mirasçı davacıların davalı sigorta şirketine başvurduklarını, ancak davalı sigorta şirketince müteveffanın kanser hastası olduğu, hastalığını gizlediği, bu hastalık nedeniyle vefat ettiği ve bu nedenle ödeme yapılmayacağı gerekçesi ile talebin reddedildiğini, davalı sigorta şirketinin iddiasının gerçeği yansıtmadığını, müteveffanın gerek Ziraat Bankası ile kredi sözleşmesi imzalarken gerekse davalı ile hayat sigortası sözleşmesi imzalarken ya da imza tarihinden önce herhangi bir şekilde kanser veya başkaca bir hastalığı bulunmadığını, müteveffanın kanser rahatsızlığının daha sonradan ortaya çıktığını, davacıların müteveffanın Ziraat Bankası A.Ş.'ye olan kredi borçlarını yapılandırıp borcunu kapattıklarını, bu nedenle davalı
 sigorta şirketinin poliçe numaraları yazılı söz konusu kredi hayat sözleşmeleri bedellerini davacılara ödemesi gerektiğini belirterek şimdilik 1.000,00 TL hayat sigortası tazminatının 15.09.2019 başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tazmini ile davacılara ödenmesine karar verilmesini talep etmiştir.
 
@@ -182,6 +202,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/5071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116961400)
+
 İlk Derece Mahkemesi kararına karşı davacı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
 
 …
@@ -196,6 +218,8 @@ Yüklenicinin edimini ifa edip etmediği değerlendirilirken, tıbbi bir müdaha
 
 ## Yargıtay 6. HD 2024/4934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112645900)
+
 İlk Derece Mahkemesince; eser sözleşmesi niteliğinde estetik amaçlı tıbbi müdahaleden kaynaklanan maddi ve manevi tazminat istemine ilişkin davada, davacıya yapılan ameliyatta davalı hastane ve davalı doktorun herhangi bir kusuru bulunmadığından tazminat koşullarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -205,6 +229,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle, Diyarbakır Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddi ile usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130678800)
 
 Davalı ... vekili asıl dava dosyasına sunmuş olduğu cevap dilekçesinde; dava dışı Dr. ...'ın 04.08.2014–04.08.2015 tarihleri arasında Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı olduğunu, dava dışı sigortalının tıbbın gerektirdiği azami beceriyi gösterdiğini ve yapılabilecek en iyi tedaviyi yaptığını, aksini davacının kanıtlaması gerektiğini, davacı tarafın tazminat taleplerinin dayanaksız ve fahiş olduğunu, tazminat hakkının doğabilmesi için hukuka aykırı eylem, bu eylem sonucu ortaya çıkmış zarar, illiyet bağı ve kusur unsurlarının bir arada bulunması gerektiğini, manevi tazminat talebinin zenginleşme aracı olarak kullanılmaması gerektiğini belirterek davanın reddini istemiştir.
 
@@ -217,6 +243,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, z
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112395600)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... ile estetik amaçlı olarak yüz ve boyun gerdirme ameliyatı olmak için anlaştıklarını, ancak ameliyattan sonra alt göz kapaklarının kapanmadığını belirterek davalıya başvurduğunu, davalının yönlendirmesi ile 2. kez ameliyat olmak zorunda kaldığını, ancak yine de istediği ve amaçladığı sonuca ulaşamadığını belirterek, maddi ve manevi tazminat talep ve dava etmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 24. HD 2025/772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141985200)
+
 Davalı ... vekili cevap dilekçesinde; öncelikle görev itirazında bulunduklarını, esas bakımından ise davalı ...'ın, davaya konu edilen ve davacı ile diğer davalı ... arasındaki ortaklığın giderilmesi konulu olduğu söylenen tutanaktan habersiz olduğunu, davacı tarafından kendisine ihtarname gönderildiğinde konudan haberdar olduğunu, davalının kendisine mesaj atarak ne olursa olsun senedi ...'a vereceğini söylediği ve ihtarı teslim alan davalı ...'ın davacıyı arayarak söz konusu senedi ...'a teslim ettiğini ve bildiği kadarıyla da ...'ın bu senedi avukatına vererek İngiltere'ye döndüğünü söylediğini iddia ettiğini, ancak bu iddiaların kesinlikle doğru olmadığını, davalı ile davacı arasında bu şekilde hiçbir konuşma geçmediğini belirterek, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -31,6 +33,8 @@ temyiz itirazlarının incelenmesinde ise " İİK'nun 169/a-6. maddesine göre a
 
 ## İstanbul BAM 13. HD 2025/501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130067900)
+
 YARGITAY HUKUK GENEL KURULU E. 2017/12-357 K. 2021/824 T. 22.6.2021 "Takibe dayanak bononun üzerinde teminata ilişkin bir kayıt olmadığından borçluların başvurusu İİK'nın 169/a maddesi kapsamında borca itiraz olup, dayanak belgenin hangi ilişkinin teminatı olduğunun yazılı belge ile kanıtlanması gerekir. İİK'nın 169/a maddesi uyarınca belgede takip dayanağı senede açıkça atıf yapılması zorunlu olup, açıkça atıf yapıldığının kabulü için senedin, vade ve tanzim tarihleriyle miktarlarının belirtilmesi gerekli olup mahkemece, borçlunun teminat iddiası ile ilgili belirttiği belgeler incelenerek karar verilmesi gerekir." YARGITAY HUKUK GENEL KURULU E. 2017/12-350 K. 2021/152 T. 23.2.2021 "Bononun teminat senedi olduğu senet metninden anlaşılamıyor ise İİK'nın 169/a maddesi kapsamında bononun sözleşme ile bağlantısı kanıtlanmalıdır. Sözleşmede senedin vade, tanzim tarihi ve miktarlarına açık bir şekilde atıf bulunmalıdır. Senede açıkça atıf bulunan sözleşmede senedin teminat amacıyla verilmiş olduğu belirtilmiş olabilir. Nitekim bu hususlar Hukuk Genel Kurulunun 15.09.2020 tarihli ve 2017/12-269 E., 2020/591 K. sayılı kararında da benimsenmiştir."
 
 …
@@ -38,6 +42,8 @@ YARGITAY HUKUK GENEL KURULU E. 2017/12-357 K. 2021/824 T. 22.6.2021 "Takibe daya
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacılar vekili ve davalı vekilinin istinaf başvurusunun KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesi'nin 14/03/2022 Tarih ve 2021/245 Esas - 2022/215 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Samsun BAM 2. HD 2025/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174779200)
 
 Davacı vekili dava dilekçesi ile özetle; Samsun İcra Müdürlüğünün .... sayılı dosyası üzerinden müvekkili davacılar aleyhinde kambiyo takibi başlatıldığını, fakat takibe dayanak senetteki imzaların davacılara ait olmadığını beyanla, imzaya itirazın İİK'nın 170. maddesi uyarınca kabul edilip icra takibinin durdurulmasını ve davalının %20 kötüniyet tazminatı ile %10 para cezasına mahkum edilmesini talep etmiştir.
 
@@ -47,10 +53,14 @@ Somut olayda dava, .... E. Sayılı dosyasında yapılan kambiyo senetlerine mah
 
 ## İzmir BAM 6. HD 2024/1819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050516800)
+
 (Değişik: 9/11/1988-3494/31 md.) Takip müstenidi kambiyo senedindeki imza kendisine ait olmadığı iddiasında ise bunu beş gün içinde açıkça bir dilekçe ile icra mahkemesine bildirmesi; aksi takdirde kambiyo senedindeki imzanın bu fasıl gereğince yapılacak icra takibinde kendisinden sadır sayılacağı ve imzasını haksız yere inkar ederse sözü edilen senede dayanan takip konusu alacağın yüzde onu oranında para cezasına mahküm edileceği ve icra mahkemesin den itirazının kabulüne dair bir karar getirmediği takdirde cebri icraya devam olunacağı ihtarı.5. (Değişik: 6/6/1985-3222/21 md.) Borçlu olmadığı veya borcun itfa edildiği veya mehil verildiği veya alacağın zaman aşımına uğradığı veya yetki itirazını sebepleri ile birlikte beş gün içinde icra mahkemesine bir dilekçe ile bildirerek icra mahkemesinden itirazın kabulüne dair bir karar getirmediği takdirde cebri icraya devam olunacağı ihtarı.6. (Değişik:
 17/7/2003-4949/45 md.) İtiraz edilmediği ve borç ödenmediği takdirde on gün içinde 74. maddeye, itiraz edilip de reddedildiği takdirde ise üç gün içinde 75. maddeye göre mal beyanında bulunması ve bulunmazsa hapisle tazyik edileceği, mal beyanında bulunmaz veya hakikate aykırı beyanda bulunursa ayrıca hapisle cezalandırılacağı ihtarı 60. maddenin son iki fıkrası burada da tatbik olunur.
 
 ## İzmir BAM 11. HD 2023/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897986800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacıların murisi olan ...'ın keşidecisi olduğu davaya konu ... ... Şubesi'ne ait 01.10.2018 keşide tarihli ve 39.000,00 TL bedelli çekten dolayı çekte lehdar durumunda bulunan davalı şirket tarafından keşidecinin yasal mirasçıları sıfatıyla davacı borçlular hakkında 08.10.2018 tarihinde icra takibi başlatılmış ise de davacı borçlular tarafından icra takibinin başladığı tarihten önce mirasın reddi amacıyla 26.09.2018 tarihinde İzmir 12.
 
@@ -65,6 +75,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 17. HD 2022/1588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819611900)
+
 Davalı ... (TC.
 
 …
@@ -76,6 +88,8 @@ Bononun teminat senedi olduğunun senet metninden anlaşılamadığı hâllerde 
 İzmir 1. Asliye Ticaret Mahkemesi'nin 07/01/2022 tarih ve 2020/164 Esas 2022/15 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davalı (...) ... vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824314400)
 
 Mahkemece; "...İİK 169/a-5 ve devamı maddeleri kapsamında yasal koşulların mevcut olmadığı..." gerekçesiyle "...ihtiyati tedbir talebinin reddine..." şeklinde hüküm kurulmuştur.
 
@@ -91,6 +105,8 @@ Davaya konu İzmir 4. İcra Dairesinin 2019/15737 Esas sayılı dosyasının inc
 
 ## İstanbul BAM 16. HD 2022/1502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802956900)
+
 DELİLLER; ... tarafından davacı ve davalı aleyhine senede dayalı olarak toplam 70.210, 96 Euro'nun tahsili için kambiyo senetlerine özgü yolla takip başlatıldığı, takip dayanağı senedin 11/06/2020 tanzim 10/09/2020 vade 70.000 Euro bedelli nakden kaydıyla düzenlenmiş keşidecisinin davacı, lehtarın ..., hamilin ise ... olduğu görülmüştür. İstanbul Anadolu 24. İcra Hukuk Mahkemesi'nin 2020/256 Esas 2021/120 Karar sayılı ilamının incelenmesinde; davacı tarafından ... aleyhine imzaya ve borca itiraz davası açıldığı, mahkemenin imzanın davacıya ait olduğu yolunda bilirkişi raporu ile İİK 169/a maddesi kapsamına göre davayı reddettiği görülmüştür. İstanbul Cumhuriyet Başsavcılığının 2020/1113662 Soruşturma Sayılı dosyasında, Kişilerin Huzur ve Sükununu Bozma, Hakaret, Tehdit ve Yağma suçlarından verilen 03/02/2021 tarihli 2021/14646 Sayılı Kovuşturmaya Yer Olmadığına dair karara müştekiler ... ve ... tarafından itiraz edilmesi üzerine; İstanbul 7.
 Sulh Ceza Mahkemesinin 07/02/2022 tarihli kararında, Kişilerin Huzur ve Sükununu Bozma ve yağma suçlarından verilen Kovuşturmaya Yer Olmadığına dair kararın usul ve yasaya uygun olduğu, şüphelinin üzerine atılı tehdit ve hakaret suçundan verilen Kovuşturmaya Yer Olmadığına dair kararın kaldırılması gerektiği gerekçesiyle itirazın kabulüne, kararın kaldırılmasına karar verilmiştir. Asıl dosyada talep edilen ihtiyati tedbirin mahkemece reddedilmesi üzerine, davacı vekilinin istinaf başvurusunda bulunduğu, Dairemizin 16/03/2022 tarihli 2022/53 Esas-2022/411 Karar sayılı kararı ile ihtiyati tedbir talebi yönünden HMK 389. Madde gereğince, yaklaşık ispat koşullarının oluşmadığı gerekçesiyle istinaf başvurusunun reddine karar verildiği anlaşılmıştır.
 
@@ -99,6 +115,8 @@ Sulh Ceza Mahkemesinin 07/02/2022 tarihli kararında, Kişilerin Huzur ve Sükun
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2022/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804105300)
 
 Davacı vekili, müvekkilinin alacaklı olduğunu, davalılar aleyhine ... İcra Müdürlüğünün .... esas sayılı dosyası ile fazlaya ilişkin hakları saklı kalmak kaydıyla ... TL icra takibi başlattığını, borçlulardan ...'un iş bu dosya borcunu ferileri ile birlikte ödeyerek dosyayı kapattığını, fazlaya ilişkin hakların saklı tutulması nedeninin icra müdürlüğünün senet arkasına ....
 
@@ -113,6 +131,8 @@ Mahkemece, davalılardan ...'nın duruşmada senedin kendi gözü önünde diğe
 Ancak yapılan ilk (.... Müdürlüğ ...E. sayılı) kısmi kambiyo takibinde örnek no 10 ödeme emri ....'a.... tarihinde tebliğ edilmiş olup, İİK'nın 168. maddesine göre 5 gün içerisinde kambiyo senedi altındaki imzaya itiraz ederek icra mahkemesine şikayet yoluna gidilmediği gibi dosya borcu infazen kapatılırken herhangi bir ihtirazi kayıt ileri sürülmemiştir. Öte yandan, Davalı borçlu ...'a muhtıra 21/09/2017 tarihinde sehven iade muhtırası çıkartılana kadar imza inkarı yönünden hiç ses çıkarmadığı gibi, çekincesiz olarak kısmi takipteki kapak hesabını... tarihinde ödeyerek infazen dosya kapatılmıştır. Kaldıki, UYAP sistemi üzerinden davalı avalist ... açısından icra takibi ve dava dosyaları incelendiğinde ödeme tarihi .... tarihinden bu yana İİK 72/5 anlamında 1 yıllık hak düşürücü süre içerisinde istirdat davası açtığına dair dava (ya da takip) bilgisi de bulunmamaktadır. Davalı ....'un bu eylemleri TMK'nın 2. maddesi gereğince çelişkili davranış yasağı kapsamında kalmaktadır. Bu nedenle bu davalı yönünden imza inkarı mesmu görülmemiştir. İlk derece mahkemesinin bu davalı açısından dayanağı yerindedir. Dolayısıyla davalı .... yönünden istinaf başvurusunun reddi gerekir.
 
 ## Sakarya BAM 5. HD 2022/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804449200)
 
 İlk derece mahkemesince yapılan yargılama sonucunda; ""İhtiyati haciz talebinin kısmen kabul kısmen reddi ile; kabul edilen alacak miktarı 325.000,00-TL'nin % 15'i oranında nakdi teminatın mahkeme veznesine depo edilmesi yada teminat mektubu ibraz edilmesi halinde borçlunun taşınır ve taşınmaz malları ile üçüncü şahıslar üzerindeki hak ve alacaklarının borca yetecek miktarının İcra ve İflas Kanunu'nun 257 maddesi gereğince ihtiyaten haczine, alacaklının ihtiyati haciz kararının verildiği tarihten itibaren on gün içinde kararın verildiği yer icra dairesine kararın infazı için başvurabileceğine, bu süre içinde kararın infazı talep edilmediği takdirde İcra ve İflas Kanunu' nun 261.
 
@@ -140,6 +160,8 @@ Davalı yan vekillerinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince 
 
 ## İstanbul BAM 15. HD 2021/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677153600)
+
 Genel mahkemede açılan sahtelik davası gibi Cumhuriyet Savcılığına aynı nedenle yapılan şikâyet ve ceza mahkemesinde açılan dava da kendiliğinden icra takibini durdurmaz. HMK’nın 209. maddesi genel mahkemelerde açılan davalarla ilgili olarak senedin hiçbir işleme esas alınamayacağını öngörmekte olup, icra takibine etkisi yoktur. ( bkz. Yargıtay Hukuk Genel Kurulu' nun 30.03.2021 tarih, 2017/12-364 Esas, 2021/384 Karar sayılı kararı) Yargıtay 12.Hukuk Dairesi, İcra Ve İflas Kanunu'nda bir düzenleme bulunmadığından HMK'nun 209. maddesinin uygulanması gerektiği görüşünde iken, daha sonra içtihat değişikliğine giderek, senet üzerinde bulunan yazıdaki sahtelik iddiası borca itiraz niteliğinde olup, bu konunun da İİK'nun 169/a maddesinde düzenlenmiş olması nedeniyle, HMK'nun 209. maddesinin bu yönden de uygulama yerinin olmadığı görüşünü benimsemiştir.Yukarıda açıklanan ilke ve kurallar ışığında, takibin kesinleşmesi öncesi veya sonrasında takibe konu senedin sahteliğinin iddia edilmesi, HMK'nun 209. maddesi uyarınca takibin durdurulması sonucunu doğurmaz.
 Anılan hüküm, genel mahkemelerde açılan davalarla ilgili olarak senedin hiçbir işleme esas alınamayacağını, başka bir anlatımla delil olarak kullanılamayacağını öngörmekte olup, icra takibine etkisi yoktur. Sahtelik nedeniyle Cumhuriyet Savcılığı'na yapılan şikayet ve ceza mahkemesinde açılan dava da kendiliğinden icra takibini durdurmaz ve bekletici mesele yapılamaz. Ancak Cumhuriyet Savcılığı veya ceza mahkemesince tedbir kararı verilirse icra takibi durdurulabilir. ( bkz. Yargıtay 12.Hukuk Dairesi' nin 26.01.2015 tarih, 2014/29212 Esas, 2015/1782 Karar sayılı kararı) Bu açıklamalar ışığında somut olay incelendiğinde; alacaklı yüklenici tarafından davacı borçlu aleyhinde İstanbul 12. İcra Müdürlüğü'nün ...
 Esas sayılı dosyasından 01/09/2016 tarihinde 3 adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı, takibin kesinleştiği, davacı borçlu tarafından 18/12/2020 tarihinde istinafa konu ara kararın verildiği mahkemede takibe dayanak bonolarda hafriyat yapıldığı ileri sürülerek menfi tespit davası açıldığı ve davacı yanca yapılan sahtecilik şikayeti davalı aleyhinde İstanbul Cumhuriyet Başsavcılığı tarafından 2019/81922 numarası ile soruşturma başlatıldığı anlaşılmaktadır.Davacının dava dilekçesindeki iddiaları; İİK’nın 168. maddesinin 5. fıkrası kapsamında borca itiraz niteliğindedir.Takip hukuku açısından HMK’ya göre özel Kanun olan İİK’da yer alan düzenlemeler karşısında somut olayda HMK’nın 209. maddesinin 1. fıkrasının uygulama olanağı bulunmamaktadır.
@@ -150,6 +172,8 @@ O halde, davacı borçlu tarafından yasal süresinde icra mahkemesinde borca it
 İstanbul 7. Asliye Ticaret Mahkemesi'nin 24/03/2021 tarih, 2020/729 Esas sayılı ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2018/680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415653300)
 
 Alacaklı vekili beyanları kapsamında bonoya dayalı olarak kambiyo senetlerine özgü yolla başlatılıp kesinleşen takip üzerine borçlu aracına haciz konulduğu, ancak borçlunun İstanbul 1. İcra Mahkemesine itirazı üzerine icra dairesinin yetkisizliğine karar verildiği ve bu karara karşı istinaf başvurusunda bulunulduğu anlaşılmaktadır. İstanbul 1. İcra Mahkemesi kararı yönünden İstinaf incelemesi sonucu verilecek karara göre takibin hangi icra dairesinde devam edeceği belirlenecektir. Talep eden alacaklı vekilinin icra mahkemesinin icra müdürlüğünün yetkisiz olduğunun tespiti kararı üzerine icra dairesince İİK 169 maddesi kapsamında yasaya aykırı şekilde konulan hacizlerin fekkine karar verildiği iddiası ise buna yönelik icra müdürlük işleminin şikayet yolu ile ilgili mahkemece verilecek karar ile çözüme kavuşması gerekecektir.
 

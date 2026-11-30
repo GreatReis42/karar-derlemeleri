@@ -21,4 +21,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2026/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198660200)
+
 854 sayılı Deniz İş Kanunu'nun (854 sayılı Kanun) yıllık ücretli izne yönelik düzenlemesi 40. maddede yer almaktadır ve "Aynı işveren emrinde veya aynı gemide bir takvim yılı içinde bir veya birkaç hizmet aktine dayanarak en az altı ay çalışmış olan gemiadamı, yıllık ücretli izine hak kazanır.

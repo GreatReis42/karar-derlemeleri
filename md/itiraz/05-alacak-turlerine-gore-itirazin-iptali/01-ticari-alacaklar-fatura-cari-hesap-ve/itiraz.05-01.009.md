@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2014/2079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105733100)
+
 Bu durumda, asıl dava yönünden takip dayanağı hakediş tutanakları ve faturalardaki imalâtların gerçekleştirilip gerçekleştirilmediği ve hakedilen imalat bedelinin ne miktarda olduğu ihtilaflı olduğundan, mahkemece dayanak olarak gösterilen hakediş tutanakları ve bunların düzenlenmesine ilişkin olan belge ve tutanaklar dava dışı idareden getirtilip gerekirse konusunda uzman teknik bilirkişiler eşliğinde mahallinde keşif de yapılarak faturalarda yapılan imalatların gerçekleştirilip gerçekleştirilmediği, sözleşme eki birim fiyat listesine göre davacı taşeronun faturalarda yazılı işler nedeni ile ne miktar bedele hak kazandığı konusunda gerekçeli ve denetime elverişli rapor alınıp bu işler ve takip dayanağı faturalar sebebi ile davalı yüklenicinin kanıtladığı ödemeler ve mahsup itirazı değerlendirilerek mahsubu gereken yüklenici alacağı varsa bunun da hakedilen iş bedelinden düşülmek sureti ile sonucuna uygun ve ödemeler icra takibi ve davadan sonra yapıldığından ödeme tarihleri belirtilerek yapılan ödemelerin 818 Sayılı BK'nın 84. maddesi hükmünce icra müdürlüğünde infaz aşamasında dikkate alınmasına denilerek, itirazın iptaline karar verilmesi gerekirken eksik inceleme ve yanlış
 değerlendirme sonucu asıl davada yazılı şekilde hüküm tesisi doğru olmamıştır.
 
@@ -32,6 +34,8 @@ Birleşen dava ile ilgili olarak; takip tarihinden önce temerrüde düşürüc�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/1847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101524500)
 
 Davacı vekili, müvekkili firmanın uluslararası alanda taşımacılık lojistik hizmeti verdiğini, bu kapsamda davalı ile olan ticari ilişkiye bağlı cari hesap ilişkisi oluştuğunu, düzenlenen fatura bedelinden kalan miktar olan 103.571,20 Euro (225.112,00 TL) ödenmemesi üzerine davalı aleyhine başlatılan icra takibine itiraz edildiğini ileri sürerek, haksız itirazın iptaline, takibin devamına, davalıdan icra inkar tazminatı alınmasına karar verilmesini istemiştir.
 
@@ -49,6 +53,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin temy
 
 ## Yargıtay 19. HD 2013/19069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488416500)
+
 Davalı mahkemeye vermiş olduğu cevap dilekçesinde, davacı tarafa borcunun olmadığını belirtmiştir.
 
 Mahkemece, davacı şirketin davalı aleyhine ... İcra Müdürlüğünün 2010/1258 esas sayılı takip dosyası ile takip başlattığı, davalının takibe itiraz ettiği, davacı şirketin aynı zamanda ...
@@ -60,6 +66,8 @@ Mahkemece, davacı şirketin davalı aleyhine ... İcra Müdürlüğünün 2010/
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/18985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488414200)
 
 Davacı vekili, müvekkil banka ile davalı arasında akdedilen bankacılık işlemleri sözleşme gereğince davalıya kredili mevduat hesabı açıldığını, hesaptan kredi kullanıldığını, borcun ödememesi üzerine hesabın kat edilerek noter marifetiyle davalı borçluya ihtarname keşide edildiğini, alacağın tahsili için davalı hakkında başlatılan icra takibinin davalının itirazı sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -75,6 +83,8 @@ SONUÇ : Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/17996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484970500)
+
 Mahkemece yapılan yargılama sonucunda toplanan delillere göre davalının defter ibrazından kaçındığı, davacının ticari defterleri üzerinde yapılan bilirkişi incelemesi sonucunda davalı yanca davalıya verilen çeklerin vadelerinde tahsil edildikleri kabul edildiğinde şeklindeki hesaplamanın hükme esas alınması gerektiği, davalı yanca davacıya verilen çeklerin davacı defterlerine işlendiği tarihte tahsil edildiğinin kabul edilmesinin mümkün olmadığı, zira çek ile ilgili yasal düzenlemeler ve yasal düzenlemenin aksinin taraflar arasında geçerli olacağına dair dosya kapsamına delil ibraz edilmemiş olduğu, ek rapordaki sonuç kısmında 2/a da belirtilen söz konusu ihtimale göre rapor çerçevesinde kısmen sübuta erdiği, ancak söz konusu bakiye borç olarak belirlenen bedel içinde diğer ...
 
 …
@@ -85,6 +95,8 @@ Bu durumda mahkemece yukarıdaki açıklamalar doğrultusunda ve somut olayda ay
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/16731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260824500)
 
 Davacı vekili dava dilekçesinde; tarımsal sulama abonesi olan davalının, elektrik tüketimi nedeniyle tahakkuk ettirilen faturaları ödemediği gibi bu amaçla başlatılan takibe de haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, %40 icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -104,6 +116,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2013/15696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260906100)
+
 Mahkemece, davanın kabulü ile icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -111,6 +125,8 @@ Mahkemece, davanın kabulü ile icra inkar tazminatının davalıdan tahsiline k
 Diğer taraftan, icra takibinde filo müşteri sözleşmesi ve 10 adet faturaya dayanan davacı şirket, davalı aleyhine icra takibi başlatmadan önce bu faturaları davalı şirketi temerrüde düşürecek biçimde usulüne uygun tebliğ ettiğine dair dosyaya her hangi bir delil ibraz etmemiştir. Bu durumda davalı şirketin icra takibi öncesi temerrüde düşürüldüğünün kabulü mümkün değildir. Hal böyle iken mahkemece, takip tarihine kadar işlemiş faize yönelik olarak da davanın kabulü yönünde hüküm tesisi usul ve yasaya uygun görülmemiş, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, davalı vekilinin bu yöne ilişkin temyiz itirazının kabulü ile hükmün 1.fıkrasındaki "....sayılı takip dosyası ile yürütülen asıl alacak ve işlemiş faiz miktarı olmak üzere toplam 7.629,79 TL'ye itirazın iptaline, takibin devamına," ifadesinin hükümden çıkartılarak yerine, "....dosyasında takibin 6.236,84 TL asıl alacak yönünden devamına, bu miktara takip tarihinden itibaren faiz yürütülmesine" cümlesi yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 339.90 TL bakiye temyiz harcının temyiz edene yükletilmesine, 11.11.2013 tarihinde oybirliği ile karar verildi.
 
 ## Yargıtay 19. HD 2013/13532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522867100)
 
 Davalı davaya cevap vermemiştir.
 
@@ -122,9 +138,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın hüküm fıkrasının 2 nolu b
 
 ## Yargıtay 17. HD 2013/11144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784361400)
+
 Samsun Asliye Ticaret Mahkemesi ise,davanın dayanağını 3167 ve 5941 Sayılı Çek Kanununun oluşturduğu,davacı bankanın çek hamiline ödediği 1.000,00 TL yasal sorumluluk bedelinin tahsiline ilişkin yaptığı takibe borçlunun itirazı üzerine itirazın iptalinin istendiği,davacının banka olmasının davayı ticari dava niteliğine sokmadığı, uyuşmazlığın genel hükümler uyarınca Asliye Hukuk Mahkemesince bakılması gerektiğinden karşı görevsizlik yönünden hüküm kurulmuş;anılan hüküm davacı bankanın temyizi üzerine Yargıtay 19 .Hukuk Dairesinin 29.4.2013 tarih 2013/6037 Esas 2013/7629 Karar sayılı ilamı ile mahkeme hükmünün miktar yönünden kesin olması nedeniyle reddedilmiştir.
 
 ## Yargıtay 17. HD 2013/10558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618181700)
 
 Davacı vekili, müvekkili şirketin trafik sigortacısı olup, davalının maliki olduğu aracın 01/08/2011 tarihinde tek taraflı yaptığı kazada vefat eden yolcular ...,... varislerine müvekkilinin toplam 47.414,00 TL ödeme yaptığını, sigortalı araç sürücüsünün ehliyetsiz olması nedeniyle sigortalı davalı hakkında başlatılan icra takibine itiraz edildiğini ileri sürerek, itirazın iptalini talep ve dava etmiştir.
 
@@ -142,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2013/10375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533798200)
+
 Davalı vekili; taraflar arasındaki alışverişte ödemenin nakit yapıldığını, davacının talep ettiği alacağın makinenin vergisine ilişkin olduğunu, teşvikli satış sözleşmesi nedeniyle bu alacağın Hazine Müşteşarlığı Teşvik ve Uygulama Genel Müdürlüğü’nden talep edilmesi gerektiğini belirterek davanın reddini istemiştir.
 
 Mahkemece; davacı defterleri üzerinde inceleme yapılarak düzenlenen bilirkişi kök ve ek raporunun denetime açık, hüküm kurmaya elverişli olduğu davalının itirazında haksız ve kötüniyetli olduğunun anlaşılmadığı gerekçesiyle davanın kabulüne, davalının takibe itirazının iptaline, takibin devamına, davacının tazminat talebinin reddini karar verilmiş hüküm taraf vekillerince temyiz edilmiştir.
@@ -153,6 +175,8 @@ Dava İİK.nun 67. maddesi uyarınca açılan itirazın iptali davası olup, icr
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/9196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570621400)
 
 Dava, faturaya dayalı alacağın tahsili için başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
@@ -168,6 +192,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 19. HD 2013/8084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557106000)
+
 Davalı vekili; taraflar arasında 2009 yılında akdi ilişki olduğunu, onun da tüccar plasiyer dava dışı ... ile olduğunu, 2010 yılında ise akdi ilişki olmadığını, kaldı ki davacının 3.000,00 TL bedelli fatura dışında akdi ilişkiyi, ayrıca müvekkiline mal teslimini kanıtlayamadığı, ...'e teslim edilen avans çeklerinden 8.500,00 TL ödeme yapıldığının sabit olduğunu, bu durumda dahi davacının müvekkiline 5.500,00 TL borçlu olacağını, dava konusu faturaların hayali olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -177,6 +203,8 @@ Davalı vekili; taraflar arasında 2009 yılında akdi ilişki olduğunu, onun d
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, 2 nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/7849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806800100)
 
 Davalı vekili; müvekkilinin davacıdan satın aldığı mal bedellerini düzenli bir şekilde ödediğini, hatta müvekkilinin alacaklı durumda olduğunu savunarak davanın reddini istemiştir.
 
@@ -189,6 +217,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 23. HD 2013/7536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523172300)
+
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, asıl davanın reddine, karşı davanın kabulü ile 60.592,51 TL 'nin davalıdan tahsiline karar verilmiştir.
 
 …
@@ -198,6 +228,8 @@ Asıl ve karşı dava, sözleşmenin feshi nedeniyle cezai şart alacağının t
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl davada davacı-karşı davada davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/4231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491077500)
 
 Davacı vekili, müvekkili şirket ile davalı arasında ....05.2009 tarihinde sözleşme imzalandığını, sözleşme uyarınca davalı şirketin ....06.2009 - ....08.2009 tarihleri arasında 1000 oda gecelemesini gerçekleştirmeyi garanti ve taahhüt ettiğini, 1000 oda geceleme bedeli olarak ... çek verildiğini, ancak davalının taahhüt ettiği edimini yerine getirmediğini, bunun üzerine müvekkilinin çekle tahsil ettiği ....822,07 TL'lik faturanın davalıya gönderildiğini, davalının ... ay sonra faturayı iade etmek istemesine rağmen noter ihtarı ile faturanın davalıya geri gönderildiğini, davalı ile ...-...
 
@@ -217,6 +249,8 @@ SONUÇ: Yukarıda (...) no'lu bentte açıklanan nedenlerle, asıl davada daval�
 
 ## Yargıtay 11. HD 2013/1117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257418400)
+
 Davacı vekili, müvekkili ile davalı arasında taşıma ilişkisi bulunduğunu ve 3.747,87 TL bedelli 26.09.2008 tarihli navlun faturasının davalı tarafından ödenmediğini, alacağın tahsili için 07.06.2009 tarihinde başlatılan takibe davalının itiraz ettiğini ileri sürerek, itirazın iptalini, %40’tan aşağı olmamak üzere icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalı vekili, 1.647,00-TL dışında kalan borcu kabul etmediklerini davacının emtiayı gecikmeli olarak teslim ettiğini, gecikmeden dolayı zarara uğradıklarını ve davacıya 09.01.2009 tarihli 2.187,72 TL reklamasyon faturasının gönderildiğini savunarak, davanın reddini, %40 kötü niyet tazminatına hükmolunmasını istemiştir.
@@ -235,6 +269,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 19. HD 2012/18073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818081000)
+
 Davalı vekili, faturaya konu malların müvekkiline teslim edilmediğini, teslim fişlerindeki imzanın müvekkiline ait olmadığını belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davacı tarafça davalı adına fatura kesilmesinin ve bunun defterlerinde kayıtlı olmasının tek başına akdi ilişkiyi kanıtlayamayacağı, bu durumun davalıyı bağlamayacağı, akdi ilişkinin ispatlanamadığı gerekçesiyle davanın reddine karar verilmiş hüküm davacı vekilince temyiz edilmiştir.
@@ -244,6 +280,8 @@ Dava faturaya dayalı olarak başlatılan icra takibine davalı tarafça yapıla
 SONUÇ:Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/17706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752737100)
 
 Davacı, taraflar arasında 07.02.2004 tarihli sözleşmeye istinaden ... 1. Asliye Ticaret Mahkemesinin 14.05.2009 tarih ve 2008/91 Esas 2009/347 Karar sayılı gerekçeli kararında alacağının 400.000.USD bölümünün ispat edildiğinin hüküm altına alındığını ve Yartgıtay tarafından temyiz incelemesindende geçtiğini bu tutardanfazlaya ilişkin hakları saklı tutarak istediği 15.000.USD tutarındaki kısım yönünden ...
 

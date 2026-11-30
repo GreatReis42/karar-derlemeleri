@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Diyarbakır BAM 6. HD 2026/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193052400)
+
 Davalı vekili; dava dilekçesinde davacı tarafın davasının konusu olmayan müvekkiline ait aynı icra dairesinde mevcut başka icra dosyalarının olduğunun beyan edildiğini, bu türden ifşaların KVKK ve TCK kapsamında olduğunu, bu sebeple her türlü hukuki haklarını saklı tuttuklarını, kaldı ki davanın konusu ile müvekkiline ait diğer alacakların ilgisi olmadığını, mahkeme tarafından da işbu dosyaların dava dosyasına gönderilmesinin herhangi bir netice sağlamayacağını, dosyaya alındığında da davacının kumar iddialarının kanıtlanmasının mümkün olmadığını, işbu menfi tespit davasının teknik bir dava olduğunu, davacı tarafından senede karşı senet ile ispat dışında, tanık da dahil hiç bir delile dayanmasına muvafakat etmediklerini önemle beyan ettiklerini, davacı tarafın dava dilekçesinde icra takibine ve davaya konu senet altındaki mevcut imzasını ikrar ettiğini, imzası ikrar edilmiş bono hakkındaki tüm hukuk kurallarının iş bu dosyada da geçerli olduğunu, imzası ikrar edilmiş bir senet hakkında her türden itirazın kabul edilebilmesi için yine imzası ikrar edilmiş başkaca yazılı bir belgenin gerektiğini, hiç bir şekilde kabul etmemekle birlikte davacının kumar borcu iddiasını da ispatlamakla
 yükümlü olduğunu, davacının borç ödemekten kaçmak maksadı ile asla ve asla kabul edilmediği şekilde borcunu kumar borcu kılıfına sokmaya çalıştığını, 6100 sayılı HMK'nun 200 ve 201. maddelerinin uygulanması yönünden Yargıtay'ın yerleşik içtihatlarının olduğunu, senede karşı senetle ispat zorunluluğunun olduğunu, dolayısı ile davacının iddialarını senet ile ispat etmediği sürece açıkça tanık fotoğraf ve sair delillere dayanmasına muvafakatlerinin olmadığını, davaya ve icra takibine senedin açıkça bir borç ikrarını içeren illetten mücerret ve nakde karşılık olarak düzenlenen bir senet olduğunu, aksini iddia edenin yine senet ile ispata zorunlu olduğunu, kumar borcu iddialarını kabul etmediklerini, esasen senedin nakden verilen bir bedel için düzenlendiğini, senedin borçlu davacının müvekkili alacaklıdan bono üzerindeki miktarda parayı aldığını ispat ettiğini, ispat yükünün bu paranın verilmediğini iddia eden tarafa ait olduğunu ileri sürerek, davacının mesnetsiz ve kanunlara aykırı tüm talep ve iddialarının reddine, haksız ve kötü niyetle açılmış hukuki mesnetten yoksun davanın reddine, davacı aleyhine dava değerinin %20'sinden aşağı olmayacak oranda icra inkâr tazminatına ve %10u
 miktarında para cezasına hükmedilmesine karar verilmesini talep etmiştir.
@@ -42,6 +44,8 @@ miktarında para cezasına hükmedilmesine karar verilmesini talep etmiştir.
 
 ## İstanbul BAM 16. HD 2026/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188660000)
+
 MAHKEME KARARI: İstanbul 12.Asliye Ticaret Mahkemesi 14/05/2024 tarihli 2022/783E. - 2024/379K. sayılı kararıyla; "...Toplanan delillere göre dosyanın bir bütün olarak incelenmesi neticesinde: Davacı yanın da kabulün olduğu üzere, dava ve takip konusu senet, davacı yanca tanzim edilerek davalı yana verilmiştir.
 Tüm dosya kapsamında tarafların yazılı ve sözlü beyanları ve senet üzerinden yapılan incelemede, davacının beyaza imza niteliğinde senet düzenleyerek davalı yana verdiği, senedin metninden takip konusu senedin teminat için verildiğine dair bir kaydın mevcut olmadığının anlaşıldığı ve yine senet metninden teminat kaydının mevcut olduğu anlaşılmasa da taraflar arasında akdedilmiş bir sözleşme ve bu sözleşme gereğince verilmiş bir teminat mektubunun mevcudiyetinin ispat yükü üzerinde olan davacı yanca ispatlanamadığı, bu noktada senede karşı senetle ispat kuralı gereğince yazılı bir belge sunulamadığı gibi, tarafların boşanmalarının kesinleşmesinden sonra dava konusu senetlerin düzenlendiğinin anlaşıldığı bu sebeple davacının tanık dinletme talebinin reddi gerektiği, davacının verilen sürede yemin metni sunmayarak bu delile dayanmaktan vazgeçmiş sayıldığı, dolayısı ile ispat yükü üzerinde bulunan davacının iddialarını ispat edemediği sübut bulduğundan davacının sübut bulmayan davasının reddine..." karar verildiği görülmüştür.
 
@@ -50,6 +54,8 @@ Tüm dosya kapsamında tarafların yazılı ve sözlü beyanları ve senet üzer
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186198400)
 
 Davacı vekili dava dilekçesinde özetle; Davacı ... A.Ş.'nin ... A.Ş. ...
 
@@ -68,6 +74,8 @@ Kayseri Genel İcra Müdürlüğü'nün ... sayılı dosyasında takibe konulan 
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 15/10/2025 tarih ve 2022/833 E - 2025/854 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla Davalı ... Anonim Şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186006500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin kardeşi olan davalı ... tarafından müvekkili ... aleyhine; 06/10/2013 Tanzim Tarihli, 07/02/2022 Vade Tarihli 150.000,00 TL miktarlı, bonoya dayanılarak Kayseri Genel İcra Müdürlüğünün ... E. sayılı dosyası ile, 24/01/2012 Tanzim Tarihli, 07/02/2022 Vade Tarihli 100.000,00-TL miktarlı diğer bonoya dayanılarak Kayseri Genel İcra Müdürlüğünün...Esas sayılı dosyası ile kambiyo senetlerine mahsus yolla iki ayrı icra takibi başlatılmış olup iş bu takipler kesinleşmiş ve müvekkilinin mallarına hacizler işlendiğini, takibe konu senetlerin bir borç senedi olmayıp bankaya kredi borcuna kefalet amacıyla verilmiş bir teminat senedi/hatır senedi hükmünde olduğunu, müvekkilinin takibe konu senetlerden dolayı davalıya hiçbir borcu bulunmadığını belirterek müvekkilinin Kayseri Genel İcra Müdürlüğü'nün ... Esas ve ...
 
@@ -88,6 +96,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 15/09/2025 tarih ve 
 
 ## Sakarya BAM 7. HD 2025/2240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190366600)
+
 Davacı vekilinin dava dilekçesinde özetle; davacı aleyhine davalı tarafından Sakarya 3. İcra Dairesi 2023/3945 esas numaralı dosya ile haksız şekilde icra takibi başlatıldığını, davacı aleyhine başlatılan söz konusu haksız icra takibinde takibe konu edilen 25.000,00 euro bedelli senetten dolayı davacının, davalıya borçlu olmadığını, işletilmiş olan faiz ve talep edilen faiz oranlarının yüksek olduğunu ve itiraz ettiğini, Takibe konu 25.000,00 Euro bedelli 31.03.2023 vade tarihli senet içeriği incelendiğinde senet bedelinin nakten ödendiği yazıldığını; senet metninde bedelin nakden ödendiği yazılı olduğu için ispat yükünün nakden verdiği para karşılığı senet aldığını ileri süren davalı - alacaklıda olduğunu, Sakarya 3.
 
 …
@@ -104,6 +114,8 @@ Bilindiği üzere, kambiyo senetleri soyut borç ikrarı niteliğinde olup, sene
 
 ## İstanbul BAM 12. HD 2025/2209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197239900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davalının ticari defter ve kayıtlarında takip konusu faturaların kayıtlı olduğu, davacının defter ve kayıtlarında ise takip konusu faturaların kayıtlı olmadığı, menfi tespit davalarında ispat yükünün davalı alacaklıda bulunduğu, davalı taraf yemin deliline dayandığından davacıya usulüne uygun yemin metni tebliğ edilerek yemin yaptırıldığı, davalı tarafça malzemelerin hasarlı/eksik teslimi veya davacının taşıma işinden kaynaklanan zarara dair ve takip konusu faturalarının davacıya tebliği hususunda taşımadan kaynaklı zararın oluşup oluşmadığı hususunda ispata yönelik yeterli delil ibraz edilmediği gerekçesiyle, davanın kabulü ile davacının takip dosyasında davalıya borçlu olmadığının tespitine, şartları oluşmadığından davacının kötü niyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -112,6 +124,8 @@ Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul .....Asliye Ticaret
 
 ## İstanbul BAM 12. HD 2025/2037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186641000)
+
 İLK DERECE MAHKEME KARARI : Mahkemece, davaya konu senette teminat senedi olduğuna dair bir kayıt bulunmadığı, nakden kaydı içeren bononun yasal unsurlarının bulunduğu, eldeki menfi tespit davasında ispat yükünün davacı borçluda olduğu, senedin sebepten mücerret olduğu, davacının teklif ettiği yeminin davalı tarafından eda edildiği, yemin metninde senedin teminat olarak verilmediğinin saptandığı, davacının iddiasını yazılı delille ispatlayamadığı ve miktar itibariyle tanıkla ispatın mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -119,6 +133,8 @@ Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul .....Asliye Ticaret
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187439600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı tarafından davacı aleyhine kambiyo senedine dayalı olarak başlatılan icra takibinde dayanak olarak gösterilen senedin açığa imza atılması sureti ile elden edilen belgenin senede dönüştürülerek takibe konduğu, senedin tanzim tarihinde davacının İzmir sınırları içinde olmadığı iddiası ile davacının borçlu olmadığının tespitinin talep edildiği, takibe dayanak belgenin kambiyo senedi vasfında bono olduğu, bonoda keşideci yerindeki imzanın davacıya ait olduğunun davacının da kabulünde olduğu, davacı tarafça dava konusu bonodaki imzanın açığa imza olarak değerlendirilmesi gerektiği belirtilmiş ise de kambiyo senedi niteliğini taşıyan bu nevi bir belgenin hangi amaçla düzenlendiği, teminat senedi olduğu, açığa imza olduğu iddialarının da yine aynı kuvvette yazılı bir delil ile ispatlanması gerektiği; davacı tarafından keşideci kısmında kendisine ait olduğu kabul edilen kambiyo senedinden dolayı borçlu olmadığını ispatlar nitelikte bir delil sunamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -133,6 +149,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Kayseri BAM 6. HD 2025/1874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174105800)
+
 Davalı ... Vakfı vekilinin 09/01/2020 tarihli cevap dilekçesi özetle; müvekkili tarafından, davacı borçlu ... aleyhine, düzenleme tarihi 09.02.2016, vadesi 27.02.2017 olan 28.000 Euro'luk bonoya dayalı olarak, Kayseri 6.
 
 …
@@ -145,6 +163,8 @@ KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 19/01/2025 tarih
 
 ## İzmir BAM 11. HD 2025/1864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184455000)
+
 Eldeki dava, İİK'nun 72. Maddesi uyarınca kambiyo senetlerinin bedelsizliğine dayalı menfi tespit davası olup, davacının bonodaki imzalara itirazı bulunmadığı gibi, bonolardan kaynaklı borcun ödendiği yönünde herhangi bir yazılı delil sunmadığı, davalının da bu yönde bir kabulünün bulunmadığı anlaşılmaktadır.
 
 Menfi tespit davalarında kural olarak davalı alacaklı alacağını ispatla yükümlüdür. Ancak dava ve takip konusu bonolar kambiyo senedi vasfında olup illetten mücerrettir. Bu durumda mahkemece, dava konusu senetlerin kambiyo senedi vasfında olup sebepten mücerret olduğu ve davacının söz konusu senetler nedeniyle borçlu bulunmadığını kesin delille ispat yükü altında bulunduğu gözetilerek, ispat yükü kendisinde bulunan davacının delilleri toplanıp değerlendirilerek, gerektiğinde davacının dava dilekçesinde yemin deliline de dayandığı gözetilerek, son olarak HMK'nun 225 ve devamı maddeleri gereğince yemin deliline dayanıp dayanmayacağı da hatırlatırlarak, sonucuna göre bir karar verilmesi gerekirken, ispat yükünün tayininde yanılgıya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir.
@@ -154,6 +174,8 @@ Menfi tespit davalarında kural olarak davalı alacaklı alacağını ispatla y�
 Muğla Asliye Ticaret Mahkemesinin 11/04/2023 gün ve 2022/981 Esas 2023/245 Kararsayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185751600)
 
 Davacı vekili dava dilekçesinde özetle; davalı ...Bankası tarafından müvekkili aleyhine 127.000- TL'lik icra takibi başlattığını, davalı babasının kendisini sahte belgelerle ve hukuka aykırı bir şekilde borçlandırdığını öğrendiğini, davalı babasının tanzim ettiği evrakları davalı şirketin borçlarına karşılık diğer davalı ...'e vererek ve şirketin menfaatine işlem yaptığını öğrendiğini, müvekkilinin kimseye borcunun olmadığını, söz konusu senet dava dışı ... ... tarafından şirket borçlarına karşılık olmak üzere hukuka aykırı bir şekilde düzenlenerek ...'e verildiğini, davanın kabulü ile müvekkilinin takip konusu senet sebebiyle davalılara karşı borçlu olmadığının tespitini, dava konusu senedin iptalini, takibin müvekkili açısından durdurulmasını ve iptalini, kötüniyet tazminatına, yargılama giderleri ve vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -173,7 +195,9 @@ Usûl ve yasaya uygun İstanbul Anadolu 8. Asliye Ticaret Mahkemesinin 20/12/202
 
 ## Sakarya BAM 7. HD 2025/1730 K.
 
-Davalı vekili cevap dilekçesinde özetle; senedin teminat senedi olmadığını, davacının iddialarının soyut olduğunu, 09/03/2021 tarihli 8.000,00 TL bedelli ödemenin dekontunda "Nadir Bilmez ile olan senet bedeli" açıklaması bulunduğunu, ayrıca teminat senedi için ödeme yapmış olmanın teminat senedinin mantığına aykırı olup davacının bu iddiayı kendi kendine çürüttüğünü, müvekkilinin davalıya verdiği bütün veresiye akaryakıtlar için senet alabilmiş olmadığını, yapılan ödemenin Temmuz 2020 öncesinde verilen akaryakıt bedellerine ilişkin olduğunu beyan ederek, davanın reddine ve kötü niyet tazminatına hükmedilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177574200)
+
+Davalı vekili cevap dilekçesinde özetle; senedin teminat senedi olmadığını, davacının iddialarının soyut olduğunu, 09/03/2021 tarihli 8.000,00 TL bedelli ödemenin dekontunda "... ile olan senet bedeli" açıklaması bulunduğunu, ayrıca teminat senedi için ödeme yapmış olmanın teminat senedinin mantığına aykırı olup davacının bu iddiayı kendi kendine çürüttüğünü, müvekkilinin davalıya verdiği bütün veresiye akaryakıtlar için senet alabilmiş olmadığını, yapılan ödemenin Temmuz 2020 öncesinde verilen akaryakıt bedellerine ilişkin olduğunu beyan ederek, davanın reddine ve kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
 

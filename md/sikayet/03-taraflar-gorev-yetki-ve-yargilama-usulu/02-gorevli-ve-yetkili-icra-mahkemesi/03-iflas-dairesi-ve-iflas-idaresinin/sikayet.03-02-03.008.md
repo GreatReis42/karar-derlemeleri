@@ -31,6 +31,8 @@ Davalı vekili cevap dilekçesinde özetle; İcra ve İflas Kanununun 142. madde
 
 ## İstanbul BAM 17. HD 2026/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195225600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili tarafından İstanbul .. İcra Müdürlüğü'nün ... E.(Eski İstanbul .......
 
 …
@@ -44,6 +46,8 @@ A.Ş. ‘ye İİK'nın 89'uncu maddesi kapsamında her iki icra dosyasından 1. 
 Kişiye gönderilen haciz ihbarnameleri kesinleştikten sonra, 3. Kişinin iflas etmesinin ve takiplerin düşmesinin 3. kişinin borcunu söndürmeyeceği anlaşıldığından haciz ihbarnamesinde kesinleşen davacı alacağının iflas eden 3. kişinin iflas masasına kaydının yapılması gerektiği yönündeki ilk derece Mahkemesi kararında bir isabetsizlik görülmediğinden davalı iflas idaresinin istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2026/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195363200)
 
 Davalı vekili cevap dilekçesinde; davanın hak düşürücü süre geçtikten sonra açıldığından süre yönünden reddinin gerektiğini, müflis şirketin İstanbul Anadolu ....... Asliye Ticaret Mahkemesinin 2013/..... esas sayılı dosyasından verilen ....11.2013 tarihli kararla 06.11.2013 tarihinden itibaren iflasına karar verildiğini, davacı tarafından müflis şirket aleyhine İstanbul Anadolu .....
 
@@ -93,6 +97,8 @@ Yukarıda yer verilen İİK'nun 237. Maddesinde, alacaklıların tespitinin ifla
 
 ## Sakarya BAM 7. HD 2025/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186763000)
+
 Davacı vekili dava dilekçesinde özetle; davacı SGK'nın Sakarya 4.İcra Müdürlüğünün 2019/1 İflas sayılı dosyasında düzenlenen 24/08/2022 tarihli sıra cetveline karşı açtığı davada işçi alacaklarının imtiyazlı alacak olmak için gerekli şartları taşımadığı halde sıra cetvelinde imtiyazlı alacak olarak yer verilmesinin usul ve yasaya aykırı olduğu gerekçesi ile iptalini talep etmiştir.
 
 …
@@ -137,6 +143,8 @@ Dosya kapsamına uygun görülerek hükme esas alınan her iki rapora göre ; da
 
 ## İstanbul BAM 45. HD 2025/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182516000)
+
 Davacı vekili dava dilekçesinde; iflas idaresince tanzim edilen sıra cetvelinin 51. sırasında yer alan alacaklarından 179.929,10 TL tutarlı kıdem tazminatının kabulüne, geri kalan 1.220.846,39 TL alacağın yargılamayı gerektirdiği gerekçesiyle reddine karar verildiğini, müvekkilinin müflis şirket ve alt işverenliğini yapan iştiraki olan çeşitli grup şirketlerinde 25.08.1995 tarihinden 15.06.2022 tarihine kadar çalıştığını, müvekkilinin yurt içindeki hizmetleri dolayısıyla müflis şirketten 565.776,00 TL yurt içi çalışma ücreti alacağı, 8.000,00 TL harcırah alacağı, müflis şirketin yurt dışı şantiyelerinde yaptığı görev karşılığında müvekkiline ödenmesi gereken 34.540,00 USD yurt dışı ücret alacağının mevcut olduğunu, ayrıca müflis şirket tarafından mauritus şantiyesinde görevlendirilen müvekkil şantiyeye gitmek için kişisel kredi kartıyla 4.680,39 TL uçak bileti masrafı yapasına rağmen şirket tarafından kendisine ödeme yapılmadığını, müflisin USD cinsinden alacağının iflas tarihi olan 08.12.2022 tarihi itibariyle 18,62 TL tutarlı USD/TL kuru üzerinden hesaplandığında (34500 x 18,62 = 642.390) 642.390 TL olup buna göre iflas tarihi itibarıyle toplam alacağının Türk Lirası cinsinden
 1.400.775,49 TL tuttuğunu beyanla sıra cetveline itirazlarının kabulü ile sıra cetvelinin 51. sırasında yer alan kısmi kabul kararına ilişkin red kısmının iptali ile, müvekkil alacağının toplam 1.400.775,49 TL olduğunun tespitine ve sıra cetvelinde tamamının kabulüne karar verilmesini talep etmiştir.
 
@@ -156,6 +164,8 @@ Bu durumda duruşma esnasında davacı vekili tarafından mazeret dilekçesinin 
 Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 1. Asliye Ticaret Mahkemenin 2023/569 E. 2025/104 K. sayılı 13/02/2025 tarihli kararının 6100 sayılı HMK'nun 353/1.a.5 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159444300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; ''-Davacı tarafın iflas masasına alacak kaydı isteminde bulunduğu alacağın Niğde İş Mahkemesinin 2020/215 Esas, 2022/337 Karar sayılı ilamına dayandığı, ilgili kararın para alacağı istemine ilişkin olduğu ve bu haliyle ilamın kesinleşmesinin alacağın tahsili yönünden zorunlu bir unsur olmadığı görülmektedir. İcra ve İflas Kanunu'nun 230'uncu maddesine göre iflas idaresi müflisten alacaklı olduğunu iddia edenlerin bu iddialarını, müflisin de beyanını almak suretiyle inceleyerek kabul veya reddedebilir.
 
@@ -177,6 +187,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Ankara BAM 23. HD 2025/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171448700)
+
 Davalı ...'ne usulüne uygun davetiye tebliğine rağmen, cevap dilekçesi verilmemiştir.
 
 …
@@ -184,6 +196,8 @@ Davalı ...'ne usulüne uygun davetiye tebliğine rağmen, cevap dilekçesi veri
 Yapılması gereken malik tarafından icra mahkemesine başvurularak, taşınmazın müflisin mal varlığından, dolayısıyla iflas masasından çıktığı da gözetilerek şerhin kaldırılması isteminde bulunmaktan ibarettir. İcra mahkemesi bu şikayet üzerine artık masaya dahil olmayan mal üzerindeki şerhin silinmesine karar verecektir. Bu karar iflas idaresi işleminin düzeltilmesi (benzer örnekte haczin kaldırılması) niteliğindedir.
 
 ## Sakarya BAM 7. HD 2025/721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134772400)
 
 İİK'nın 254. maddesinde; ''Paralar dağıtıldıktan sonra idare iflasa hükmeden mahkemeye son bir rapor verir. Mahkeme iflasın idaresinde hata ve noksan görürse icra mahkemesine bundan haber verir. Mahkeme tasfiyenin bittiğini anladıktan sonra kapanma kararı verir. İflas dairesi kapanmayı ilan eder.'' düzenlemesi mevcuttur. İflas idaresi, bu talebini ticaret mahkemesine vereceği bir son rapor ile yapar (İİK. m. 254/1). İflas idaresi, ticaret mahkemesinden iflasın kapatılmasını isteyebilmesi için iflas tasfiyesini bitirmiş olması gerekir. Yani masaya ait bütün mal ve haklar satılmış, elde edilen paralar alacaklılara kesin olarak dağıtılmış ve alacağını tamamen alamamış olan alacaklılara aciz belgelerinin verilmiş olması gerekir. İflas tasfiyesi bitmiş sayılabilmesi ve iflasın kapanmasının istenebilmesi için iflas masasının taraf olduğu bütün davaların sonuçlanmış ve kararların kesinleşmiş olması gerekir (Prof. Dr. Baki Kuru İcra ve İflas Hukuku s.1374).
 
@@ -205,6 +219,8 @@ Konya.... İcra Müdürlüğünün 20/12/2024 tarih ve ... iflas esas sayılı y
 İlk Derece Mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığından davacı vekili ve davalı vekilinin istinaf başvurusunun HMK'nun 353/1-b-1 maddesi gereği ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2025/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152020400)
 
 Davalı; cevap vermemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2025/11563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170725600)
+
 …
 
 ödeme emrindeki borçların dava dışı ... Yapı ve Yatırım Anonim Şirketine ait ... sicil sayılı işyerinin 2022/5 – 2023/9 aylarına ilişkin prim ve işsizlik prim borçları olduğu anlaşılmış, davacı ...’ın dava konusu prim ve işsizlik prim borcu olan anonim şirketin prim borçlarının tahakkuk ve ödenmesi gereken 30.06.2022 – 31.11.2023 tarihleri arasında şirketi temsile yetkili ... Müdürü olarak atandığına dair ticari sicil kayıtlarının bulunması ve ödeme emrine konu prim ve işsizlik prim borçlarının ödeme tarihleri döneminde davacı tarafın şirketteki görevini sürdürmüş olduğu, (24.01.2020 tarih ... sayılı Ticaret Sicil Gazetesi ilanı, 20.06.2023 tarih .... sayılı Ticaret Sicil Gazetesi ilanı, ...
@@ -34,6 +36,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 10. HD 2025/10560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178815600)
+
 Dosya kapsamı incelendiğinde, davanın yasal dayanaklarından olan Borçlar Kanunu'nun 125., 128. maddeleri, 6183 sayılı Kanun'un 55., 58., 102. maddesi, 506 sayılı Kanun'un 80. maddesi, 5510 sayılı Kanun'un 88., 93. maddeleri hükümleri ile dava konusu ödeme emirleri takip dosyaları, ticaret sicil kayıtları, tebligat tutanakları ile tüm dosya kapsamı dikkate alındığında kararın yerinde olduğu anlaşılmıştır.
 
 …
@@ -41,6 +45,8 @@ Dosya kapsamı incelendiğinde, davanın yasal dayanaklarından olan Borçlar Ka
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/7385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198651400)
 
 Davacı vekili dava dilekçesinde; tarafların 23.07.2018 tarihinde bir okulun öğrenci servis taşımacılığı hizmetini yürütmek adına okul servis taşıması alt işveren sözleşmesi akdettiklerini, sözleşme uyarınca müvekkilinin (tedarikçi) bir eğitim yılı için bu işi yüklendiğini, tarafların ayrıca 07.08.2018 tarihinde imzaladıkları bir protokol ile taşıma işi sonrası elde edilecek gelirin nasıl bölüşüleceğini düzenlediklerini, bu protokolde gelirin %20'sinin davalıya, kalanın ise tedarikçiye ödeneceğinin kararlaştırıldığını, ayrıca tedarikçiye ödenecek bedellerden hangi kalemlerde indirim yapılacağının düzenlendiğini, kesilen fatura toplamı ile ödenen tutar arasındaki farktan dolayı müvekkilinin davalıdan 100.379,36 TL bakiye fatura alacağı bulunduğunu, ödenmeyen fatura bedeli alacaklarının yanı sıra gerçek tahsilat üzerinden de 26.565,28 TL'lik bir bakiye alacaklarının kaldığını, bu sözleşmesel ilişkiden dolayı müvekkili tarafından verilen teminat senedinin de müvekkiline iade edilmediğini ileri sürerek 100.379,00 TL alacağın fatura tarihlerinden itibaren, 26.560,00 TL alacağın ise son kesinti tarihi olan 20.06.2019 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan
 tahsiline, 500.000,00 TL bedelli teminat senedinin iptaline karar verilmesini talep etmiştir.
@@ -60,6 +66,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar�
 
 ## Yargıtay 10. HD 2025/7264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168939100)
+
 Davacı vekili, dava dilekçesinde özetle; dava dışı ... Turizm Otel İşletmeciliği Ltd. Şti.'nin davalı Kuruma 2012/014935, 2012/030898, 2012/014990, 2012/015960, 2012/015959, 2013/052271 takip sayılı dosyalarından takip edilen borçların tahsili amacıyla davacı adına mezkur dava dışı şirket ortağı olan ...
 
 …
@@ -77,6 +85,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının sair hususlar incelenmeksizin yu
 
 ## Yargıtay 3. HD 2025/6302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207460600)
+
 Davacı vekili; eczane sahibi ve mesul müdürü olan müvekkili aleyhine, davalı Kurum tarafından 2016 yılı Protokolünün (5.3.5.) maddesinin ihlal edildiği gerekçesiyle 09.10.2018 tarihli işlem ile uyarı cezası ve 11.851,25 TL davalı Kurum zararı, 23.702,50 TL cezai şart olmak üzere toplam 35.553,75 TL’nin yasal faizi ile tahsiline karar verildiğini, sahte olduğu iddia edilen reçetenin oluşumunda müvekkilinin bir katkısının bulunmadığını, müvekkilinin bir reçete karşıladığını, davalı Kurumun müvekkili hakkında suç duyurusunda bulunmadığını, 2016 eczane sözleşmesinin reçete rapor sahteciliğine ilişkin (5.3.10.) maddesinden işlem yapmadığını, 2016 yılı Protokolünün (5.3.5.) maddesinin uygulandığının belirtildiğini, ancak (5.3.2.) maddesinin uygulandığını belirterek; davalı Kurumun 09.10.2018 tarihli işleminin iptali ile müvekkilinin borçlu olmadığının tespiti ile muarazanın giderilmesi, davalı Kurum tarafından tahsilatın yapılması halinde tahsil edilen miktarın tahsil tarihinden itibaren faiziyle müvekkiline iadesine karar verilmesini talep etmiştir.
 
 …
@@ -92,6 +102,8 @@ Uyuşmazlık, 2016 yılı Sosyal Güvenlik Kurumu Kapsamındaki Kişilerin Türk
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195113900)
 
 Davacı vekili; müvekkilinin ...
 
@@ -109,6 +121,8 @@ Davalı vekili; Mahkeme tarafından verilen kararın gerekçesinin bir bütün o
 
 ## Yargıtay 10. HD 2025/5555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157201400)
+
 Davalı Kurum vekili cevap dilekçesinde özetle;
 6100 sayılı HMK'nın 119. maddesi gereğince talep sonucunun açık olması hususuna riayet edilmeyerek hangi ödeme emirlerinin ve bunların toplam ne kadarlık kısmının iptalinin talep edildiğinin açıklanmadığını, davanın istirdat davası olması nedeniyle bu davalarda hak düşürücü sürenin 1 yıl olduğunu, buna göre davanın 1 yıllık hak düşürücü süre içerisinde açılmadığından süre yönünden reddi gerektiğini, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 88/20. maddesi gereğince limited şirket müdürlerinin görev yaptıkları süre içerisinde tahakkuk eden şirket borçlarının tamamından Kuruma karşı şirket tüzel kişiliği ile birlikte müştereken ve müteselsilen sorumlu olduğunu, hacizlerin davacılara tebliğ edilmemiş veya usulsüz tebliğ edilmiş olduğu iddialarının mesnetsiz olduğunu, davacı ... adına 2010 yılında muhtelif tarihlerde düzenlenen ödeme emirlerinin bizzat kendisi ya da davacı ... tarafından tebliğ alındığını, davacı ...'in her iki şirketin borcunu 6111 sayılı Kanun ve 5510 sayılı Kanun kapsamında yapılandırdığını, yine şahsın icraya intikal eden borçları için 26.01.2017 tarihinde adına ilanen tebligat yapıldığını, dolayısıyla 6183 sayılı Kanun'un 103. maddesi
 gereğince zamanaşımını kesen haller mevcut olduğundan Kurum işlemlerinin hukuka ve mevzuata uygun olduğunu beyanla; davanın reddini talep etmiştir.
@@ -125,6 +139,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 3. HD 2025/5190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183871400)
+
 Uyuşmazlık, asıl davada, davalı eczacı hakkında 2009 yılı Sosyal Güvenlik Kurumu Kapsamındaki Kişilerin Türk Eczacılar Birliği Üyesi Eczanelerden İlaç Teminine İlişkin Protokol uyarınca uygulanan cezai şart alacağının ve reçete bedelinin tahsili; birleşen 2015/328 E. sayılı davada ise, davacı eczacı hakkında uygulanan cezai şart işlemi nedeniyle davalı Kuruma borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -132,6 +148,8 @@ Uyuşmazlık, asıl davada, davalı eczacı hakkında 2009 yılı Sosyal Güvenl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180210900)
 
 Davacı vekili; davalı İdare tarafından dava dışı kamu borçlusu .. İnş. Tic.
 
@@ -150,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175655800)
+
 Davacı vekili; davalı İdarenin, dava dışı amme borçlusunun müvekkili şirketteki alacağının devam ettiği iddiası ile vadesi geçmiş borcu bulunan dava dışı şirketin alacağına 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79. maddesi uyarınca haciz uygulayarak alacağın kendisine ödenmesini talep ettiğini, müvekkili şirketin dava dışı amme borçlusuna hizmet teslimi yaptırdığını, bu nedenle her zaman alacaklı durumda olduğunu, davalı İdarece e-tebligat yoluyla iletilmesi gereken haciz ihbarnamesinin usulüne uygun olarak yapılmadığını ileri sürerek; müvekkili şirketin davalı İdareye karşı herhangi bir borcunun bulunmadığının tespitini talep etmiştir.
 
 …
@@ -166,6 +186,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 10. HD 2025/4012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167157100)
+
 Davacı vekili dava dilekçesinde özetle; davacının ortağı olduğu şirketin prim vs. borçlarından adına düzenlenmiş olan 2014/... takip numaralı ödeme emrinin tarih ve tahakkuk aşamaların atlanmış olduğu, takibe konu alacağın asıl borçlu olan dava dışı ... İnş. A.Ş'ye ait olduğu ve şirketten tahsiline ilişkin işlemlerin yerine getirilmemiş bulunduğu, ...
 
 …
@@ -181,6 +203,8 @@ Davalı Kurum vekili cevap dilekçesinde özetle; ödeme emrine ve hacze itiraz 
 Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158718900)
 
 Davacı vekili; dava dışı borçlu ... Boya Tekstil San. ve Tic. A.Ş. nin ...
 
@@ -201,6 +225,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 10. HD 2025/3291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157090200)
+
 Davacılar vekili dava dilekçesinde özetle; davacıların ... İlçesi ... Mahallesi 277 ada 4 parsel sayılı taşınmazı kat karşılığı inşaat yapmak üzere ...
 
 …
@@ -216,6 +242,8 @@ Diğer taraftan 6183 sayılı Kanunun 54. maddesi hükmü uyarınca da süresind
 Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147208300)
 
 Davacı vekili; davalı tarafça gönderilen ve 03.07.2019 tarihinde tebliğ edilen 28.06.2019 tarihli haciz bildirisi ile borçlu üçüncü şirketin müvekkil şirketten olan alacaklarına haciz tatbik edildiğinin bildirildiğini, ancak amme borçlusu olan dava dışı şirketten 4.320.596,56 TL değerinde alınan mal ve hizmet karşılığının, aynı tarihli ve 68 numaralı yevmiye kaydı ile defterlere intikal ettirilmek suretiyle, 12.07.2019 tarihli ve C1-2536102 numaralı, 4.320.596,00 TL tutarlı çek ile ödenerek amme borçlusu olan firmaya borcun kapatıldığını, bahse konu çekin tevdi edilmesi sonucunda 22.04.2019 tarihli ve 69 numaralı yevmiye kaydı ile muhasebe kayıtlarına intikal ettirildiğini, alınan bu mal ve hizmete karşılık olarak ödemenin alacaklı amme idaresinin haciz bildirisinden önce gerçekleştiğini ileri sürerek; müvekkilinin amme borçlusuna herhangi bir borcunun bulunmadığının tespitini talep etmiştir.
 
@@ -233,6 +261,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/1707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170260800)
+
 Davacı daha önce dava dışı borçlu şirketin müdürü iken önce şirket müdürlüğünden azledildiğini, daha sonra da ortaklıktan iskat edilmesine ilişkin ortaklar kurulu kararı alındığını, Turhal Asliye Hukuk Mahkemesinin 2004/637 Esas sayılı dosyasında açılan davada alınan ortaklar kurulu kararının hükümsüz olduğunun tespitine karar verildiğini ve Turhal Ticaret Odasında yayınlatılarak işlemlerin üçüncü şahıslara bildirdiğini, şirketin kurulduğu 20.11.2003 tarihi ile şirketin başına mahkeme kararı neticesi döndüğü Ağustos 2007 tarihleri arasında şirket adına yapılan işlemlerin iyi niyetli ve kusursuz olan şahsını bağlamayacağını, ancak SGK ... tarafından hakkında haciz işlemleri başlatıldığını ileri sürerek; şirketin amme borcuna yönelik yapılan ve şahsına ait mal ve maaşlarına yönelik başlatılan haciz işlemlerinin durdurulması ile borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -248,6 +278,8 @@ Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145499200)
 
 Davacı vekili; davalı tarafından gönderilen ödeme emrinin 12.09.2019 tarihinde davacıya tebliğ edildiğini, davacının herhangi bir vergi borcunun bulunmaması nedeni ile konunun araştırılması neticesinde, 27.08.2019 tarihinde davacıya haciz ihbarnamesinin tebliğ edildiğinin ve bu ihbarnameye cevap verilmemesi nedeni ile dava konusu edilen ödeme emrinin gönderildiğinin anlaşıldığını, davacı tarafından sehven bu haciz ihbarnamesine itiraz edilmediğini, davalı tarafından gönderilen 29.08.2019 tarihli bir haciz bildirisinin de 02.09.2019 tarihinde tebliğ edildiğini, davacı tarafından bu haciz ihbarnamesine karşı süresi içinde cevap verilerek, borçlu şirkete 575.415,37 TL borcunun bulunduğunu ancak bu borcun 15.11.2019 ve 13.12.2019 tarihlerinde ödeneceğinin kararlaştırıldığını, alacağa haciz uygulandığı ve aynı vadelerde vergi dairesine ödeme yapılacağının 09.09.2019 tarihli ve 59 sayılı yazıyla bildirildiğini ileri sürerek; süresi içinde cevap verilmeyen 11.341.640,20 TL’lik ödeme emri nedeni ile herhangi bir borcunun bulunmadığının tespitini talep etmiştir.
 
@@ -266,6 +298,8 @@ Davacı tarafın yargılama giderlerine yönelik temyiz itirazının kabulü ile
 …
 
 ## Yargıtay 10. HD 2025/918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128057700)
 
 Davalı Kurum vekili cevap dilekçesinde özetle; talebin haksız ve yersiz olduğunu, müvekkil kurum tarafından yapılan işlemlerin usul ve yasaya uygun olduğunu, davacının iddialarının gerçeği yansıtmadığını belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
 

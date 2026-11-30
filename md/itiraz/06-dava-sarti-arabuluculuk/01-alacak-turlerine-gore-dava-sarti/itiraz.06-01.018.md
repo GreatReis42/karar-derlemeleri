@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758712600)
+
 Dava, İİK 155 vd maddelerde düzenlenen iflas yoluyla başlatılan adi takibe karşı itirazın kaldırılması ve iflas istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ Alacaklı tarafın iş bu davadaki talebi, takibe konu ettiği alacağına borç
 Yasanın açık hükmü ile birlikte iflas davasının kendine özgü nitelikleri yukarıda açıklandığı üzere buna imkan vermemektedir. Somut dava da; davacı vekili tarafından 28/10/2021 tarihli duruşmada davalarını alacak davası olarak ıslah edeceklerini beyan ettiği, HMK'nun 180.
 
 ## İstanbul BAM 3. HD 2022/458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728470200)
 
 İstanbul ...İcra Müdürlüğünün ... sayılı dosyasında davacı tarafından davalı hakkında 15.048,45 asıl alacak,2.686,46 TL işlemiş faiz17.734,91 TL toplam alacağın tahsiline dair yapılan ilamsız takibin itiraz üzerine durdurulduğu anlaşılmıştır. Mahkeme, OHAL KHK 2/2 hükmü uyarınca; hazineye devrolunan şirketlerin her türlü malvarlığı, hak ve alacaklarının bedelsiz hazineye devredilmiş sayılacağı düzenlenmiş olup güvence bedeli de bu kapsam dahilinde değerlendirildiği,davalı ...'ın 667 Sayılı KHK ile kapatılan ... İşletmeleri Ticaret A.Ş.'den olan alacakları için 670 sayılı KHK'nin 5. Maddesi uyarınca; KHK yayım tarihinden itibaren (17.08.2016) 60 günlük hak düşürücü süre içinde elindeki belge ve bilgiler ile başvuru yaptığına dair dosyada somut delil bulunmadığı ,davalı kuruma güvence ödenmesi yönündeki yazının 29.06.2017 tarihinde tebliğ edildiği, ödeme için 15 günlük mehil verildiği , 14.07.2017 tarihinde davalının temerrüde düştüğü,alınan bilirkişi raporunda, davalı ...'ın, KHK hükümlerine göre, kapatılan ...
 İşletmeleri Ticaret A.Ş.'nin 45.421,53-TL güvence bedelini borç olarak, bu kurumun kapatıldığı tarihten itibaren 3 ay içinde hazineye bildirmesi, yine fatura alacağına mahsup ettiği 15.048,45-TL'yi de alacak olarak Hazineye bildirmesi gerektiğini,KHK hükümlerine göre, İstanbul ...İcra Dairesi ... E. sayılı dosyasında ...'ın borca/takibe itirazının yerinde olmadığı,takip tarihi 08.07.2019 itibariyle alacaklı Maliye Hazinesi'nin borçlu .. AŞ'den 15.048,45 TL ana para, 2,686,46 TL takip öncesi faiz olmak üzere toplam 17.734,91 TL alacaklı olduğu,alacağın likit olduğu ,HUAK 18/A-(13) .madde hükümleri gereği hükümleri gereğince arabuluculuk gideri olarak Arabuluculuk Dava Şartı Dosya No: ... sayılı dosyasından arabulucuya 1320 TL tarife bedeli üzerinden kesilen davalı aleyhine arabulucuk giderlerinin de yükletilmesi gerektiği gerekçesiyle; "Davacı tarafından davalı aleyhine açılan davanın kabulü ile; İstanbul ... İcra Müdürlüğünün ... E.
@@ -56,6 +60,8 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde, mahkemenin istinaf inceleme
 Davalı vekilinin istinaf başvurusunun HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739554400)
 
 Davalı vekili cevap dilekçesinde özetle; rücuen tazminat taleplerinin, tazminatın ödenmesi tarihinden itibaren 2 yıllık süre içinde, sorumlulara yöneltilmesi gerektiğini, bu sebeple davanın esasa girmeksizin zamanaşımı sebebi ile reddi gerektiğini, geçici iş görmezlik tazminatlarının sağlık gideri teminat kapsamında olduğunu, davalı şirketin KTK 98. maddesi gereğince sorumluluğunun bulunmadığını, geçici iş görmezlik tazminatının teminat kapsamı dışında olması sebebi ile davanın reddine karar verilmesi gerektiğini; icra inkar tazminatı talebinin reddi gerektiği, somut olayda, likit bir alacağın varlığından söz edilememesi ve müvekkilin sorumluluğunun sigortalı araç sürücüsünün kusuruyla sınırlı olması sebebi ile kusur durumunun ve müvekkil sorumluluğunun değerlendirilmesinin yargılamayı gerektirmesi sebebiyle davacı tarafın hukuki dayanağı bulunmayan icra inkar tazminatı talebinin reddine karar verilmesine, bu sebeple davanın kabulü halinde dava tarihinden itibaren yasal faize hükmedilmesine, yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -129,6 +135,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 17. HD 2021/1864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715357900)
+
 Mahkemece; "...Davacının arabulucuya başvurmadan eldeki davayı açtığı, 6325 sayılı yasanın 18/A-2. bendi uyarınca arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddileceğinin öngörüldüğü, davacının arabuluculuk dava şartını yerine getirmeksizin huzurdaki davayı açmış olduğu, ayrıca kanunun emredici hükmü gözetildiğinde bu eksikliğin sonradan giderilmesinin mümkün olmadığı anlaşıldığından davanın dava şartı yokluğundan usulden reddine karar vermek gerekmiştir. (Aynı doğrultuda İzmir 20 HD.
 
 …
@@ -160,6 +168,8 @@ Ancak menfi tespit davaları sonucunda verilen hükümler esasa yönelik olarak 
 
 ## İstanbul BAM 45. HD 2021/1170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710826800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''Tarafların ve davacının halefi olduğu sigortalısının tacir sıfatları gözetildiğinde mahkememizin görevli olduğu anlaşılmış fakat taraflar arasındaki rücu ilişkisinde temel olan hukuki ihtilafın bir haksız fiilden kaynaklandığı ve kesin yetki kurallarının bulunmadığı anlaşılmıştır. Kesin olmayan yetki itirazı bir ilk itiraz hükmünde olup ancak cevap dilekçesi ile birlikte ileri sürülebilmeli ve usule uygun şekilde yetkili olduğu belirtilen mahkemenin seçenek tanınmaksızın belirtilmesi gerekmektedir.
 
 …
@@ -177,6 +187,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın isti
 
 ## İstanbul BAM 14. HD 2021/1106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678716400)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava dilekçesinin tetkikinde davalının adresinin belirtilmediği anlaşılmakla 05/05/2021 tarihli ara kararı uyarınca davacı vekiline HMK'nun 119/1-b ve 119/2 maddesi gereğince adres eksikliği tamamlamak üzere 1 haftalık kesin süre verildiği, aksi takdirde davanın açılmamış sayılacağının ihtar edildiği ancak davacı vekilince adresin bildirilmediği, bu durumun HMK'nun 119/1-b fıkrasına aykırı olduğu gibi ileride verilecek hükmün infaz kabiliyetinin de bulunmadığı, verilen kesin sürede istenilen hususun yerine getirilmediği anlaşılmakla HMK'nun 119/1-b ve 2.maddeleri gereğince..." davanın HMK'nın 119/1-b, ve 119/2. maddeleri uyarınca açılmamış sayılmasına karar verilmiştir.
 
 …
@@ -193,6 +205,8 @@ Mahkemece davalının dosya kapsamından anlaşılan adresi UYAP sistemine işle
 HMK'nın 353/1.a.5. maddesi uyarınca, işin esası incelenmeksizin, İlk Derece Mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2021/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665381000)
 
 Hukuki uyuşmazlık, sözleşme hükümleri uyarınca davacı tarafın başarı prim alacağına hak kazanıp kazanmadığı noktasında toplanmaktadır.Görevsiz mahkemede alınan bilirkişi raporunda; sözleşmenin 7. maddesinde sermaye artırım sürecinin yönetilmesinin başarılı bir şekilde tamamlanması halinde davalının davacıya 275.000 USD başarı primi ödemeyi taahhüt ettiğini, davacının 135.000 USD alacağının kaldığı, başarı primi şartının sermaye artırımı meblağına veya mevcut sermayenin belirli bir oranına bağlanmadığı belirtilmiştir.Taraflar arasında düzenlenen sözleşmenin 7. maddesinde şirketin sermaye artırım sürecinin yönetilmesinin başarılı bir şekilde tamamlanması halinde davacıya 275.000 USD başarı primi ödenmesinin kararlaştırıldığı, bu primin 20.000 USD'lik kısmının peşin, kalan 225.000 USD'nin ise Nisan ayından itibaren 17 eşit taksitle ödeneceği belirtilmiştir. Sözleşmede belirtilen başarı primi şartının sermaye artırımı meblağına veya mevcut sermayenin belirli bir oranına bağlanmadığı, sadece sermaye artırımı şartına bağlandığı görüldüğünden, davacının başarı primi almaya hak kazandığının kabulü gerekir.
 Nitekim davalının başarı priminin peşinatı ile bir kısım taksitlerini ödediği dosya kapsamından ve sunulan raporlardan anlaşılmakta olup, başarı primi ödemelerinin bir kısmı yapıldıktan sonra başarısız olunduğu gerekçesinin ileri sürülmesi doğru görülmemiştir.Hernekadar davalı taraf arabulucuk yoluna başvurulmadan dava açıldığını belirterek davanın usulden reddi gerektiğini ileri sürmüşse de, dava şartı olan arabuluculuğa dair TTK'nın 5/a maddesinin 2019 yılında yürürlüğe girdiği ve eldeki davanın daha önce açıldığı gözetildiğinde savunmaya itibar edilmemiştir.Bunun yanında davalı taraf döviz cinsinden ödeme talebinde bulunulamayacağını ileri sürerek karara karşı istinaf yoluna başvurmuştur. İİK'nın 58/3 maddesine göre, icra takibinde, alacağın Türk parası ile tutarının, alacak yabancı para ise hangi tarihteki kur üzerinden alacağın talep edildiğinin gösterilmesi gerekir. Ancak uygulamada yabancı para alacağını gösteren ve ayrıca Türk Parası karşılığını belirten takip talepleri de geçerli kabul edilmektedir.

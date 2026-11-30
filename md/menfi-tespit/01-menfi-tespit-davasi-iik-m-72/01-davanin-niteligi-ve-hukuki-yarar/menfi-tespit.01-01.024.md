@@ -32,6 +32,8 @@ Mahkeme, yargılamanın iadesi talebini kabul ettikten sonra, talebe konu menfi 
 
 ## Diyarbakır BAM 6. HD 2023/1908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966911900)
+
 Davacı vekili; davalı şirket tarafından, .... Diyarbakır ... Şubesine ait ... seri numaralı ... keşide tarihli ve ....
 
 …
@@ -72,6 +74,8 @@ Bu durumda yargılama sırasında davacının takipten kaynaklı borçluluk sıf
 
 ## Kayseri BAM 6. HD 2023/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945251700)
+
 Davalı vekilinin cevap dilekçesinden özetle; davacının davasını kooperatifler kanununa eklenen geçici 11.
 
 …
@@ -100,6 +104,8 @@ Davacı vekilinin istinaf talebinin KABULÜ ile; Konya .. Asliye Ticaret Mahkeme
 
 ## Kayseri BAM 6. HD 2023/1677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952180400)
+
 Davalı vekili cevap dilekçesinde özetle; Müvekkili kooperatifin, 05.05.2019 tarihli olağan genel kurul toplantısının 8. maddesi gereğince, ortaklar arası eşitlik ilkesi doğrultusunda, her üyenin yaptığı ödemelerin 125.000 TL'ye tamamlanması kararlaştırıldığını, davacının bu ödemeyi yapmaması sonucu, Kayseri Genel İcra Dairesinden ... E. numaralı icra takibi başlatıldığını, davacı tarafça borca itiraz edilmiş ve icra takibi durduğunu, daha sonra Kayseri 1.
 
 …
@@ -112,6 +118,8 @@ Asliye Ticaret Mahkemesinin 2022/13 Esas 2022/824 Karar sayılı dosyasından he
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 15/06/2023 tarih ve 2022/1377 Esas - 2023/586 sayılı nihai kararın KALDIRILMASINA …
 
 ## Bursa BAM 7. HD 2023/1640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206878200)
 
 Davalı usulüne uygun dava dilekçesi tebliğine rağmen cevap dilekçesi sunmamış, yargılamaya katılmamıştır.
 
@@ -129,6 +137,8 @@ Somut olayda, davalı elinde hiçbir yazıl delil veya delil sayılabilecek belg
 
 ## İstanbul BAM 13. HD 2023/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941888800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 17/12/2019 tarih 2013/32 Esas - 2019/1169 Karar sayılı kararında;"Dava, davaya konu çeklerin davacı tarafından boş ve imzasız halde davalı ....Ltd Şti'ye verildiği, bu davalı tarafından çeklerin doldurularak 3. kişilere verildiği iddiasıyla açılan davacının davalılara borçlu olmadığının tespitine ve dava konusu çeklerin iptali talebine ilişkindir. Mahkememizce İstanbul ....
 
 …
@@ -143,12 +153,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... A.Ş.'nin istinaf başv
 
 ## İstanbul BAM 37. HD 2023/1404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896123500)
+
 Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir.
 Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, Kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez. Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
 
 Somut olayda, davacı davalıya havale yolu ile borç olarak gönderilen bedelin tahsili talebine ilişkin olduğu; dava konusunun TTK'nın 4/1. maddesinde bentler halinde sayılan davalardan yani mutlak ticari dava niteliğinde olmadığı, davalı gerçek kişinin tacir olduğuna dair bir delilin dosyada yer almadığı, harici olarak senede ilişkin menfi tespit davasının mevcut hukuki alacak ile ilgili olduğuna dair yeterli delilinde bulunmadığı ve dava konularının da farklı olduğu, davalının tacir olmaması nedeniyle davanın nispi ticari dava niteliğinde de bulunmadığı, dava dışı şirket yetkilisi ile yaptığı sözleşme bakımından senedin tahsili ve buna karşı açılmış menfi tespit davasının haricen yargılamasının yapılıyor olması nedeni ile davaya konu uyuşmazlığın İstanbul Anadolu 31. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 12. HD 2023/1364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933408300)
 
 …
 
@@ -159,6 +173,8 @@ Davacı vekiline talep sonucunu açıklayıp, dava değerini belirtmek ve eksik 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 14/06/2023 Tarih 2023/234 Esas - 2023/692 Karar sayılı hükmün HMK'nın 353(1)a-4-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafından yatırılan 269 …
 
 ## İzmir BAM 14. HD 2023/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945065500)
 
 Davacı vekili tarafından verilen 17/05/2023 tarihli ihtiyati tedbir istemli dilekçesi ile özetle; Müvekkilinin borçlu olmadığının tespitine ilişkin açtıkları menfi tespit davası sonuçlanıncaya kadar; cebr-i icra tehdidi altında icra veznesine yatırmış oldukları dosya alacağının tamamının alacaklı tarafa ödenmemesi yönünde ihtiyati tedbir kararı verilmesini istediklerini, İİK'nın 72/3. maddesinde "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemeyeceği ancak borçlunun gecikmeden doğan zararları karşılamak ve alacağın % 15'inden aşağı olmamak üzere göstereceği teminat karşılığında mahkemeden ihtiyati tedbir yolu ile icra veznesindeki paranın alacaklıya ödenmemesini isteyebileceği" hususunun düzenlendiğini belirterek, İzmir 22.
 
@@ -176,6 +192,8 @@ Dava, taraflar arasındaki eser sözleşmesi kapsamında iş sahibi davacı tara
 
 ## İstanbul BAM 14. HD 2023/1188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920304200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; Menfi tespit ve ipoteğin yapılan ödemelerle sınırlandırılması tespiti istemine ilişkindir. Taraflar arasındaki uyuşmazlığın; davacının taşınmazlardaki ipoteğin davacının yaptığı ödemelerle sınırlandırılması tespiti hususlarından kaynaklandığı tespit edilmiştir.
 
 …
@@ -189,6 +207,8 @@ Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6. maddesi uyarınca, dosya üzer
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Sakarya BAM 7. HD 2023/1156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915873900)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... -Dava konusuz kaldığından KARAR VERİLMESİNE YER OLMADIĞINA ... " karar verilmiştir.
 

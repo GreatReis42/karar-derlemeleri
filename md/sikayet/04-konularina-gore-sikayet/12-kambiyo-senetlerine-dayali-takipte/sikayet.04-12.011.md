@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2011/2431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604747000)
+
 Dava, İtirazın kabulü ve takibin iptali istemine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ Bu durumda, İİK. nun 168/3.maddesi gereğince takibin dayanağı olan senedin 
 
 ## Yargıtay 23. HD 2011/1200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562575600)
+
 Kesin hacizler infaz tarihleri itibariyle dikkate alınırlar. İhtiyati hacizlerin ne şekilde kesinleşeceği de İcra ve İflas Kanunu'nun 264. maddesinde açıklanmıştır. Alınan bilirkişi raporunda kambiyo senetlerine mahsus haciz yolu ile girişilen takiplerde konulan ihtiyati hacizlerin 10 günlük ödeme süresinin dolması ile icrai (kesin) hacze dönüşeceği ilkesinin gözden kaçırılarak bu sürenin şikayet için belirlenen 5 gün olarak dikkate alınması doğru olmamıştır.
 
 …
@@ -39,6 +43,8 @@ Kesin hacizler infaz tarihleri itibariyle dikkate alınırlar. İhtiyati hacizle
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunanlardan ... Alış Veriş Hizmetleri San. Tic. AŞ ile ... vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/30729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57051600)
 
 İhtiyati haciz kararını alan alacaklı bu kararı İİK.un 261. maddesi uyarınca 10 günlük süre içerisinde icra ettirir ve İİK.un 264/1. maddesi uyarınca yasal 7 günlük süre içerisinde genel haciz yolu ile takibini başlatması gerekir.Bu yasal süre içerisinde takibe geçilmez ise alınan ihtiyati haciz kararı kendiliğinden kalkar.Borçlu bu takibe karşı süresiiçerisinde icra müdürlüğüne itirazda bulunur ise bu itiraz ile takip duracağı için alacaklı yasal süre içerisinde duran takibin devamını sağlayabilmek için icra mahkemesinde itirazın kaldırılmasını ister, şayet bu istem icra mahkemesince rededilir ise reddin tebliği tarihi itibarı ile 7 günlük süre içerisinde alacak davası açar ise ihtiyati haciz devam eder aksi halde ihtiyati haciz düşer.Yukarıda belirttiğimiz gibi yasa koyucu bunu genel haciz yolu ile yapılan takibe ilişkin olarak bu yasal düzenlemeyi yapmıştır.Somut olayımızda yapılan takip kambiyo senetlerine mahsus haciz yolu ile başlatılmış olup alınan ihtiyati haczin devamlılığını sağlıyan bu takip icra mahkemesince iptal edilmiş olup ihtiyati haczin dayanağı kalmadığından ihtiyati haciz düşer.Zira,kambiyo senetlerine özgü yol ile yapılan takipte itiraz İİK.un 169. maddesi
 uyarınca takibi durdurmayacağı için İİK.un 264/2. maddesinde belirtilen prosedürün bu takipte uygulanması düşünülemez …
@@ -52,15 +58,19 @@ durdurmayacaktır. Bu nedenle 18 kez değiştirilmiş olan İİK.unda 168. 169.1
 
 ## Yargıtay 12. HD 2010/22889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58492800)
+
 Sair temyiz itirazları yerinde değil ise de; Alacaklı tarafından borçlular aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takibe karşı borçlular, sözkonusu çekin yasal süresinde ibraz edilmediğinden bahisle takibin iptalini talep etmişlerdir.
 
 İİK.nun 168/3.maddesi uyarınca, yapılan takibin şekline göre, borçlunun, senedin kambiyo senedi vasfını haiz olmadığına yönelik şikayetini yasal (5) günlük süre içerisinde icra mahkemesine bildirmesi gerekir. Sözkonusu süre kesin olup, başvurulmaması halinde hak düşürücü süre sebebiyle uzatılması mümkün değildir.
 
 Somut olayda yapılan takiple ilgili olarak gönderilen (10) örnek ödeme emri, borçlulardan B.B.'e 10.03.2009 tarihinde tebliğ edilmiştir. Bu durumda şikayetin yasal (5) günlük süre içinde, en geç 16.03.2009 tarihinde yapılması gerekir. Aynı borçlunun şikayet dilekçesinde açıkça tebligatın usulsüzlüğüne ilişkin şikayetinin bulunmadığı da gözetilerek, 17.03.2009 tarihinde yapılan başvuru re'sen süre aşımından reddedilmelidir. Mahkemece aksine düşüncelerle ve borçlu yönünden de işin esası incelenerek istemin kabulü yönünde hüküm tesisi isabetsizdir.
 
-SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle Burhan Bozgeyik'e hasren İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle ...'e hasren İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/18935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66727300)
 
 İİK’nun “Borçlunun kambiyo hukuku bakımından şikayeti” başlıklı 170/a maddesinin ikinci fıkrasında, icra mahkemesinin, şikayet veya itiraz dolayısıyla kendisine intikal eden işlerde, takip dayanağı kambiyo senedinin bu vasfı taşımadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını resen nazara alarak takibi iptal edebileceği düzenlenmiştir.
 
@@ -70,6 +80,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 19. HD 2010/10863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813513000)
+
 Sıra cetveline yönelik şikayetlerde, şikâyet olunanın hasım gösterilmesi gerektiği gibi, İcra ve İflas Kanunu'nun 18 inci maddesindeki takdir hakkının duruşma açılmak yönünde kullanılması, şikâyet olunanın savunma hakkına riayet edilmesi bakımından uygun görülmektedir. Bu durumda İcra Mahkemesi'nce taraf teşkili sağlanarak yargılama yapılmaması doğru görülmemiştir.
 
 Şikayetçi tarafından kambiyo senetlerine mahsus yolla ve ihtiyati haciz kararına müsteniden takip başlatılmıştır. İhtiyati haciz İcra ve İflas Kanunu'nun 264 üncü maddesine göre kesin hacze dönüşür. Bu durumda İcra Mahkemesi'nce şikayetçinin ihtiyati haczinin hangi tarihte kesin hacze dönüştüğü ve şikâyet olunanın haczinin hangi tarihte konulduğu; bu çerçevede şikâyet olunan vergi dairesi alacağının Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 21/I inci maddesindeki şartları taşıyıp taşımadığına bakılarak bir karar verilmek gerekirken, hatalı değerlendirmelerle yazılı şekilde hüküm oluşturulması bozmayı gerektirmiştir.
@@ -77,6 +89,8 @@ Sıra cetveline yönelik şikayetlerde, şikâyet olunanın hasım gösterilmesi
 SONUÇ: Yukarıda 1 ve 2 sayılı bentlerde yazılı nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/8033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65115700)
 
 Borçluya kambiyo senetlerine özgü takip yoluna ilişkin olarak (10) örnek ödeme emri 21.1.2009 tarihinde tebliğ edilmiştir. İİK.nun 168/3.ve 5.fıkralarına göre, borçlunun, takip müstenidi olan senedin, kambiyo senedi vasfını haiz olmadığına yönelik şikayeti ile borca ve yetkiye itirazlarını yasal (5) günlük sürede icra mahkemesine bildirmesi gerekir. Sözkonusu süre "hak düşürücü kesin süre" niteliğinde olup, süresinde başvurulmaması halinde uzatılması mümkün değildir. Diğer taraftan borçlunun, ödeme emri tebligatının usulsüz tebliğ edildiğine yönelik bir şikayeti de bulunmamaktadır.
 
@@ -86,11 +100,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/6308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693229300)
+
 Alacaklı tarafından 2.4.2009 tarihinde başlatılan kambiyo senetlerine mahsus haciz yolu ile takipten önce 5.2.2009 tarihinde borçlu tarafından açılan iflasın ertelenmesi davasında borçlu hakkında ....hiçbir takip yapılmamasına, evvelce yapılmış takiplerin durdurulmasına ilişkin tedbir karar verildiği görülmüştür.Borçlunun icra mahkemesine başvurusu sözkonusu tedbir kararı nedeniyle hakkında başlatılan takibin iptaline yönelik olup, anılan şikayet İİK.nun 16/2.maddesi kapsamında bulunup süreye tabi olmadığından borçlunun isteminin kabulü yerine şikayetin sürede olmadığı gerekçesiyle istemin reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/1260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64131000)
 
 Kambiyo senetlerine mahsus haciz yolu ile yapılan takipte, borçluya 10 örnek ödeme emri 09.05.2008 tarihinde tebliğ olunmuştur. İİK.nun 168/3. maddesine göre, takibin müstenidi olan senedin kambiyo senedi vasfını haiz olmaması nedeniyle genel haciz yoluyla takip yapılması gerektiğine ilişkin şikayetin yasal 5 günlük süre içinde yapılması zorunludur.
 
@@ -100,11 +118,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 19. HD 2010/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811563300)
+
 Kambiyo senetlerine özgü takip yollarında icra müdürü, senedin kambiyo senedi olup olmadığını ve vadesinin gelip gelmediğini re’sen incelemek zorundadır (İİK.m.168). Somut olayda aleyhine şikâyet olunanın takip dayanağı kıldığı belgedeki keşide tarihi vade tarihinden sonra olduğu için bu durum senedi bono olmaktan çıkartmıştır. Hal böyle iken şikâyet olunan tarafından girişilen kambiyo senetlerine özgü yolla takip yasaya aykırıdır. Bu durumda şikâyetin kabulü ile sıra cetvelinin iptaline karar verilmek gerekirken yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 12. HD 2009/25589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69018800)
 
 Mahkemece yapılan inceleme sonucu itirazın kabulüne karar verilmiş, ödeme emri tebliğ tarihi de 26.11.2008 tarihi olarak düzeltilmiştir.
 
@@ -116,6 +138,8 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2009/24910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68246900)
+
 Alacaklı tarafından borçlu A.Ltd. Şti. aleyhine kambiyo senetlerine mahsus haciz yoluyla takip yapılması üzerine, şikayetçilerin İstanbul 12. Asliye Ticaret Mahkemesi’ne başvurarak istirdat davası açtıkları ve anılan mahkemece İİK.nun 72/3 maddesi uyarınca %40 teminat karşılığında, takdiren taraflar arasında hüküm ifade etmek koşuluyla, icra veznesine yatacak paranın davalıya (alacaklıya) ödenmemesi yolunda ihtiyati tedbir kararı verildiği, bu karardan sonra 3. kişi konumunda olan A. M.San. A.Ş. tarafından takip konusu edilen borcun takip dosyasına yatırıldığı, bunun üzerine borçlu A.Ltd. Şti. vekilinin icra müdürlüğüne başvurarak, yatan bu paranın alacaklıya ödenmemesini istediği, icra müdürlüğünce bu istemin reddi üzerine, sözü edilen müdürlüğün işleminin iptali için şikayetçilerin icra mahkemesine başvurdukları görülmektedir.
 
 …
@@ -124,6 +148,8 @@ SONUÇ : Şikayetçiler vekilinin karar düzeltme isteminin kabulü ile Dairemiz
 
 ## Yargıtay 12. HD 2009/21353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67849800)
+
 Kambiyo senetlerine özgü haciz yolu ile takipte, icra mahkemesi itiraz ve şikayet yolu ile kendisine gelen işlerde senedin kambiyo senetleri niteliğinde olup olmadığını, alacaklının kambiyo senetlerine özgü yol ile takip hakkının bulunup bulunmadığını tespit etmesi halinde diğer itiraz nedenlerini incelemeksizin İİK.nun 170/a maddesi uyarınca kendiliğinden takibin iptaline karar vermesi gerekir.
 
 …
@@ -131,6 +157,8 @@ Kambiyo senetlerine özgü haciz yolu ile takipte, icra mahkemesi itiraz ve şik
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2009/11871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888943300)
 
 Mahkemece aynı sıra cetveline yönelik şikayet dosyaları birleştirilerek yapılan yargılama sonucunda, sözleşmeden kaynaklanan vekalet ücretinin önceliğinin bulunmadığı, kesin haciz ile ihtiyati haczin hangisinin önce konulduğunun tespitinin mümkün olmaması nedeniyle garameten yapılan paylaştırmanın usule uygun olduğu belirtilerek her iki şikayetin reddine karar verilmiş, hüküm şikayet eden ... ve ... vekili tarafından temyiz edilmiştir.
 
@@ -148,11 +176,15 @@ SONUÇ: Yukarıda açıklanan (1) numaralı nedenle şikayet eden ...’ın, (2)
 
 ## Yargıtay 12. HD 2009/7889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67913700)
+
 Borçluya kambiyo senetlerine mahsus takip yoluna ilişkin olarak (10) örnek ödeme emri 29.09.2008'de tebliğ edilmiştir. İİK'nun 168/3.maddesine göre borçlunun takibin müstenidi olan senedin kambiyo senedi vasfını haiz olmadığına yönelik şikayetini yasal (5) günlük sürede yapması gerekir. Somut olayda, anılan bu süre geçirilerek 08.10.2008 tarihinde icra mahkemesi nezdinde şikayetin yapıldığı görülmektedir. Icra mahkemesince şikayetin süre aşımı nedeniyle reddi gerekirken işin esasının incelenmesi yerinde değil ise de sonuçta istem reddedildiğinden kararın onanması gerekmiştir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 16. HD 2009/4770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864025400)
 
 Şikayete konu Tuzla İcra Müdürlüğünün 2007/5581 esas sayılı dosyasının incelenmesinde ise, borçlu ... aleyhine toplam 26.734,54 YTL meblağlı borcu için "Kambiyo Senetlerine (Çek, Poliçe ve Emre Muharrer Senet) Özgü Haciz Yoluyla Yapılacak Takipte Ödeme Emri-Örnek No:10 sayılı 27.07.2007 tarihli ödeme emri düzenlendiği, ödeme emrinin son paragrafında özetle; "... İtiraz edilmediği ve borç ödenmediği takdirde (10) gün içinde İc.İf.K.74. maddesi gereğince itiraz edilip de reddedildiği takdirde ise (3) gün içinde İc. İf. Kan.75. maddesi gereğince mal beyanında bulunmanız, bulunmazsanız, hapisle tazyik olunacağınız, hiç mal beyanında bulunmaz veya hakikate aykırı beyanda bulunursanız ayrıca hapisle cezalandırılacağınız ihtar olunur. İc. İf. K.168 şeklinde ihtaratta bulunulduğu borçlu tarafından süresi içinde İcra Müdürlüğüne sunulan 01.08.2007 havale tarihli mal beyanında geçimini ne şekilde sağladığını belirtmediği, anlaşılmaktadır.
 
@@ -165,11 +197,15 @@ Ne varki somut olaya bakıldığında, borçlu tarafından Tuzla İcra Müdürl�
 
 ## Yargıtay 12. HD 2008/13715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70215800)
+
 İİK.nun 168/3. maddesi gereğince takibin dayanağı senedin kambiyo senedi vasfını taşımaması nedeniyle takibin iptalini istemenin "şikayet"niteliğinde bulunduğu ve 5 günlük süreye tabi olduğu açıklanmıştır. İİK.nun 168/1. maddesinde icra müdürüne senedin kambiyo vasfında olup olmadığına ilişkin verilen inceleme ve takdir yetkisinin doğru olarak kullanılmamasına ilişkin şikayet İİK.nun 168/3. ve İİK.nun 170/a maddelerinin açık hükmü karşısında takibin iptali sonucu doğurmaz. Çünkü 168/1. madde hükmüne aykırı davranılması halinde dahi borçluya İİK.nun 168/5. maddesi itiraz hakkı tanımıştır. Aksinin düşünülmesi İİK.nun 168. maddedeki 5 günlük hak düşürücü süreyi 7 gün olarak değiştireceğinden kabulü mümkün değildir. Mahkemece şikayetin sürede yapılmadığı nazara alınarak reddi yerine, işin esasına girilerek yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/9851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72781800)
 
 Alacaklı bankaya ibraz etmediği 29.5.2006 keşide tarihli çeke istinaden borçlular hakkında örnek 1. nolu takip talebi ile haciz istemli olarak icra takibinde bulunmuştur. İcra müdürlüğünce tüm borçlulara örnek 10 nolu ödeme emri gönderilmiş, dosyada ise ilamsız takiplere ilişkin örnek 7 nolu ödeme emrinin bulunduğu görülmektedir. Aldığı ödeme emrine göre yasal 5 günlük sürede icra mahkemesine başvuran borçlu Muammer dilekçesinde, böyle bir borcunun olmadığını, çek cirosundaki imzanın kendisine ait bulunmadığını, bu nedenlerle hakkındaki icra takibinin durdurulmasını istediği anlaşılmaktadır. İİK.nun 168.nci maddesinin ilk fıkrası aynen "icra müdürü senedin kambiyo senedi olduğunu ve vadesi geldiğini görürse, borçluya senet sureti ile birlikte hemen bir ödeme emri gönderir." yasal düzenlemesini içermektedir. Takip konusu belge kambiyo senedi vasfını taşımadığından borçluya örnek 7 nolu ödeme emri yerine örnek 10 nolu ödeme emrinin gönderilmesi yukarıda yazılı yasa maddesine uygun bulunmamaktadır.
 Dilekçenin hukuki tavsifi de hakime ait olması nedeniyle, bu başvurunun şikayet olarak değerlendirilip örnek 10 nolu ödeme emrinin iptaline karar verilmesi gerekirken, mahkemece başvurunun itiraz olarak vasıflandırılıp, seçilen takip şekline göre de itirazın icra dairesine yapılması gerekçesi ile reddi isabetsizdir.
@@ -180,13 +216,17 @@ Mahkemece yapılması gereken iş borçluya çıkarılan ödeme emrine göre do�
 
 ## Yargıtay 12. HD 2007/8331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74134400)
+
 İİK.’nun 170/a-2 maddesi gereğince icra mahkemesince müddetinde yapılan şikayet ve itiraz dolayısıyla usulüne uygun olarak kendisine intikal eden işlerde alacaklının kambiyo hukuku gereğince takip hakkına sahip bulunup bulunmadığının re’sen incelemesi gerekir.
 
 …
 
-SONUÇ : Borçlular vekilinin temyiz itirazlarının borçlu H. E. yönünden kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca Hatice Edis yönünden (BOZULMASINA)
+SONUÇ : Borçlular vekilinin temyiz itirazlarının borçlu H. E. yönünden kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca ... yönünden (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/7947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73775000)
 
 Kabule göre de; İİK.nun 170/a-son maddesinde (her ne suretle olursa olsun, .....borç kısmen veya tamamen kabul edilmiş ise) takip dayanağı belgenin kambiyo senedi vasfını taşımadığı nedeni ile takibin iptal edilemeyeceği hükmüne yer verilmiştir. Somut olayda borçlu vekili İcra Mahkemesine başvurusunda “...borcun 13.000,00-YTL. olmasına rağmen 42.000,00-YTL. üzerinden takibe konulduğu...” şeklindeki beyanıyla borcu kısmen kabul ettiğinden Mahkemece borçlunun borcu kısmen kabulü dikkate alınarak, İİK’ nun 170/a-son maddesi uyarınca şikayetin reddi gerekirken takibin iptaline karar verilmesi doğru değildir.
 
@@ -194,11 +234,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2006/12977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69896500)
+
 Ayrıca İİK'nun 168. maddesi uyarınca da kambiyo senetlerine mahsus haciz yolu ile yapılan takiplerde itiraz ve şikayetler 5 günlük yasal süreye tabi bulunmaktadır. Her iki yasal düzenleme karşısında mahkemece borçlu .................'in şikayetinin süre aşımından reddi yerine, işin esasına girilerek olayda uygulama alanı bulunmayan İİK'nun 16/2. maddesi uyarınca istemin süresiz şikayete tabi bulunduğundan bahisle onun yönünden de takibin iptaline karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/4373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74225400)
 
 İİK'nun 168/1. maddesi (icra müdürü senedin kambiyo senedi olduğunu ve vadesinin geldiğini görürse, borçluya senet sureti ile birlikte hemen bir ödeme emri gönderir) hükmünü içermektedir. İİK'nun 168/3. maddesinde ise borçlunun (takibin dayanağı olan senedin kambiyo senedi vasfını taşımadığı) yönündeki şikayetini 5 gün içinde icra mahkemesine sunması gerektiği ifade edilmiştir. Bir başka deyişle, dayanak belgenin kambiyo senedi vasfını taşımamasına rağmen icra müdürünce borçluya anılan özel yola ilişkin ödeme emri gönderilmiş ise, borçlunun bu konudaki başvurusu şikayet niteliğindedir. O halde, mahkemece bu istek yönünden taraflar takip etmeseler bile başvurunun esası hakkında karar verilmesi gerekli ise de; şikayet süresi geçirildiği için mahkemenin ret kararı sonucu itibariyle doğrudur. Bu durumda, dava dilekçesinin 2 numaralı bendinde yer alan kısma hasren yapılan temyiz itirazları yerinde görülmemiştir.
 
@@ -232,6 +276,8 @@ DELİLLER:İstanbul Anadolu 21. İcra Müdürlüğünün ... sayılı dosyası i
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2026/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202405900)
 
 Davacı vekili; davalılar ... ile ...'in davacı müvekkilinin öz çocukları olduğunu, müvekkilinin eşinin vefatından sonra mal varlığını yöneterek çocukları ile paylaştığını, davalı ...'ın iflas ettiğini, davalı ...'ın okuma yazma bilmeyen müvekkilinin el ürünü olduğunu iddia ettiği bono karşılığında müvekkilinden para istediğini, müvekkilinin vermemesi üzerine bonoyu kız kardeşi olan diğer davalı ...'e ciro ile icra takibine konu edildiğini, müvekkilinin davalı ...'a herhangi bir borcunun olmadığını, okuma yazma bilmediğini ve böyle bir senet imzalamadığını, davalı ... hakkında yağma ve evrakta sahtecilik suçlamasından dolayı ağır ceza mahkemesinde dava açıldığını, belirterek müvekkilinin borçlu olarak göründüğü 300.000.000.000 TL (300.000,00 YTL) bedelli 10/01/2004 tarihli 25/02/2004 vadeli Ankara 11.İcra Müdürlüğünün 2004/8096 esas sayılı takip dosyasına konu bono nedeniyle davalılara borçlu olmadığının tespitine, tahsil olunan paraların avans faizi ile birlikte tahsiline, müvekkilinin uğradığı maddi zarardan dolayı 1.000,00 YTL, manevi zarardan dolayı 20.000,00 YTL'nin davalılardan yasal faizi ile birlikte müştereken ve müteselsilen tahsiline, haksız ve kötü niyetli takip
 alacaklısı davalı ...'in alacağın %40'dan az olmamak üzere icra inkar tazminatına mahkum edilmesini, talep ve dava etmiştir.

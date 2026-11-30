@@ -39,6 +39,8 @@ Somut olayda; davacı şirket ile davalı banka arasında imzalanan genel kredi 
 
 ## İstanbul BAM 43. HD 2025/1515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182912700)
+
 Davalı tarafa çıkarılan tebligatın davalıya usul ve yasaya uygun şekilde tebliğ edilmesine rağmen davalı taraf davaya cevap vermeyerek ve duruşmalara katılmayarak HMK 128. maddesi gereğince davacının iddialarının tamamını inkar etmiş sayılmıştır.
 
 …
@@ -58,6 +60,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Sakarya BAM 7. HD 2025/1510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169923400)
+
 Davalı sunmuş olduğu cevap dilekçesinde özetle; davalı şirketin adresi Tokat İli Niksar ilçesi olduğunu, yetki itirazında bulunduklarını, davalı tarafından Akyazı İcra Müdürlüğünün 2022/1051 Esas sayılı dosyasında davalı şirkete karşı icra takibi yapıldığını, takibe itiraz ettiklerini, davanın reddini talep ettiklerini, dava dilekçesinde davalıya 06/10/2022 tarihinde 60.000 TL ön ödeme yapıldığından bahsedildiğini, davalı şirket tarafından davacıya bu paranın 15.000,00 TL'sinin geri ödendiğinden ve kalan 45.000,00 TL paranın iade edilmediğinden bahsedildiğini, şirket kayıtlarının incelenmesinde şirket hesaplarımıza 60.000,00 TL havaleye rastlanmadığı gibi yine şirketimiz tarafından iade 15.000,00 TL'lik bir işlem de yapılmadığını, davacıya borcu olmadığını bu sebeple davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -71,6 +75,8 @@ Dava; alım satım sözleşmesinden kaynaklanan alacak için yapılan icra takib
 Gerekçeli karar başlığında dava başlığının "İtirazın İptali" şeklinde yazılması gerekirken uyuşmazlığa uygun düşmeyecek şekilde "Alacak (Cari Hesap Veya Ticari Kredi Sözleşmesi Kaynaklı)" şeklinde yazılması 6100 sayılı HMK'nın 297. maddesine aykırı ise de, bu eksiklik mahallinde her zaman düzeltilebileceğinden eleştirilmekle yetinilmiştir.
 
 ## İstanbul BAM 13. HD 2025/1482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173533500)
 
 2022/659 E, 2022/639 K., Y.12.HD.10.11.2022, 2022/5500 E, 2022/11856 K.), yine aynı mahkeme tarafından tüm evrak asılları ve suretlerinin detaylıca incelendiğini, ihtiyati haciz taleplerinin kabul edildiğini ve 23.05.2018 tarihinde borçlular hakkında 2018/ 489 D.İŞ sayılı dosyasından ihtiyati haciz kararı verildiğini ve itiraza konu takip dosyasından uygulandığını; ihtiyati haciz kararına davalılarca itiraz da edilmediğini; işbu dava dosyası içerisinde bu ihtiyati haciz dosyası, evraklar ve kararın da yer almakta olduğunu; ihtiyati haciz kararının infazı sonrasında, esas takibe geçildiği aşamada da tüm evrak suretlerinin icra müdürlüğüne ibraz edilmek suretiyle takip başlatıldığını; İcra Müdürlüğünden dosya celp edilmiş olsaydı bu durumun açıkça da anlaşılacağını, Evrak asıllarının süresi içerisinde mahkemesine sunulduğunu ve yapılan bilirkişi incelemelerinde de takibe konu edilen kredi alacaklarının varlığı, davalı kefillerin sorumluluğunun açıkça tespit edildiğini, mahkeme kararının yine kendi içerisinde çelişmekte olduğunu; 08.08.2018 tarihinde dava dilekçelerinin sunulduğunu ve ekinde ayrıntılı delil listelerinin ibraz edildiğini;
 20.12.2018 tarihli duruşma tutanağı 2.maddesinde taraflarına belgelerin asıllarının ibrazı için 2 haftalık kesin süre verildiğini; 26/12/2018 tarihli dilekçeleri ekinde belge asıllarının, 27.12.2018 tarihinde mahkemeye ibraz edildiğini; 04.07.2019 tarihinde verilen arar karar ile bilirkişi ataması yapıldığını ve dosyanın günsüz olarak bilirkişiye tevdiine karar verildiğini, 03.09.2019 tarihli bilirkişi raporu oluşturulduğunu ve raporda, ilave olarak bir takım bilgi ve belgelerin de hazır edilmesinin talep edildiğini; raporun sonuç kısmında maddi bir değerlendirme yapılmadığından ve 04.07.2019 tarihli ara kararda bilirkişiye yetki verilmişse de mahkeme tarafından bir inceleme günü tayin edilmediğinden, bilirkişinin taraflarına ulaşamadığını ve talep ettiği ilave bilgi ve belgeler kendisine ulaştırılamadığından taraflarınca itiraz edildiğini;
@@ -87,6 +93,8 @@ değerlendirme ve oluşturulan gerekçeli kararın usul ve yasa aykırı olduğu
 Davacının istinaf başvurusunun KABULÜ ile; İstanbul 8. Asliye Ticaret Mahkemesi'nin 03/11/2022 tarih ve 2018/747 Esas ve 2022/692 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188176400)
 
 Davacı vekili dava dilekçesinde; davalı ile müvekkili banka arasında imzalanan kredi sözleşmesine istinaden davalının kredi kullandığını, diğer davalılar ... ve ...'un davalı şirketin müşteri sıfatıyla imzaladığı kredi sözleşmelerini müşterek borçlu müteselsil kefil sıfatıyla imzaladıklarını, kredilerin ödenmemesi üzerine borçlulara kredi hesaplarının kat'ı ile borcun ödenmesinin ihtar edildiğini, keşide edilen bu ihtara rağmen borçların ödenmemesi nedeniyle borçlular aleyhine ihtiyati haciz kararı alındığını ve genel haciz yoluyla İstanbul 7. İcra Dairesi'nin ... E. sayılı dosyası ile ilamsız icra takibi başlatıldığını, davalıların haksız olarak itiraz ettiklerini beyanla, itirazın iptali ile icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -117,6 +125,8 @@ ATM'nin 2018/669 esas sayılı dosyası üzerinden verilen ret kararının 11.11
 
 ## İstanbul BAM 43. HD 2025/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182905900)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "..davacının kredi sözleşmesinden kaynaklı alacağın tahsili için davalı hakkında icra takibi yaptığı, takibe itiraz edilmesi üzerine eldeki davanın açıldığı, davaya konu Vdf Kredi Sözleşmesinin 21/05/2009 tarihinde imzalandığı, TBK m.598'e göre davalının kefaletten kaynaklanan sorumluluğunun 21/05/2019 tarihinden itibaren kendiliğinden ortadan kalktığı, davacı tarafça İstanbul 34.İcra ...
 
 …
@@ -134,6 +144,8 @@ KARAR : Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin is
 
 ## İstanbul BAM 13. HD 2025/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175196500)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... Bankası A.Ş. ile dava dışı ...'in kredi sözleşmesi yaptıklarını ve bu kişiye kredi kullandırdıklarını, kendisinin de sözleşmeye müteselsil kefil olduğunu, dava dışı ...'in kredi borcunu ödememesi üzerine şirketin kredi hesaplarının kat edildiğini, bankanın alacağının tahsili için kendisi aleyhine İstanbul 14.
 
 …
@@ -146,6 +158,8 @@ Nin 2007/7319 Esas, 2008/9068 Karar sayılı içtihadında ve yerleşik yargıta
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151723900)
 
 Davacı vekili 25/01/2022 tarihli dilekçesi ile müvekkilinin mahkememiz dosyasında alacağının tamamını ...'ne devir ettiğini, işlemlerin ... adına devam etmesini talep etmiştir.
 
@@ -168,6 +182,8 @@ Yukarıdaki açıklamalardan sonra somut olaya gelindiğinde, temlik eden davac�
 
 ## İstanbul BAM 13. HD 2025/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161444300)
+
 Hesabın kat edildiği ve ihtarnamenin keşide edildiği tarihte yürürlükte bulunan 6098 sayılı TBK.'nın 586. maddesinde "Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir." hükmü düzenlenmiştir. Buna göre müteselsil kefilleri takip edebilmek için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması gereklidir. Hesap kat ihtarı asıl borçluya tebliğ edilemediğinden TBK'nın 586. maddesinde öngörülen şartlar gerçekleşmemiştir. Bu nedenle alacaklı banka müteselsil kefillere ... Yaylalı) karşı icra takibinde bulunamaz. Davacı bankanın ihtarın sonuçsuz kalacağına dair bir iddia ve isbatı da yoktur. Resen mahkememizce uyap ve basın ilan kurumundan yapılan kontrolde asıl borçlu şirketin iflas/iflas erteleme, konkordato gibi ihtarın sonuçsuz kalacağı bir süreçte olduğunu gösteren bir dava da bulunamamıştır. Bu nedenle TBK.nun 586.
 Maddesine göre, davalı kefiller yönünden takibe itiraz haklı olduğundan itirazın iptali davası davalı kefiller yönünden reddedilmiştir. (Y, 19.HD, 2018/988 E-2019/5620 K; Y. 19. HD 2017/5438 E- 2019/5518 k; İst. BAM 12 HD, 2021/457 E, 1105 K sayılı, Ankara 21 HD, 2019/1577 E,2020/1200 K sayılı kararlar da aynı yöndedir)Bilirkişi raporunun, hesaplama metoduna dair hususlar usul ve yasaya uygun olduğu anlaşılarak hükme esas alınmıştır. Asıl borçlu şirket yönünden rapor gibi karar oluşturulmuş, alacağın likit olması sebebiyle de asıl alacak üzerinden icra inkar tazminatına hükmedilmiştir. Reddedilen kısım için kötüniyet tazminatı koşulları oluşmamıştır. Davalı kefiller içinse yukarıdaki gerekçelerle davanın reddine karar verilmiştir."gerekçesi ile, '' Davanın KISMEN KABULÜNE; 1-... sayılı takibe itirazın davalı...Kontrol ve Haberleşme Sistemleri .. A.Ş yönünden KISMEN İPTALİ ile takibin davalı …
 
@@ -179,6 +195,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 610
 
 ## Ankara BAM 21. HD 2025/1138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172319600)
+
 Mahkemece, dosyada davalıların borçlarının muacceliyetini gösterir ihtarname ve tebliğ evraklarının bulunmadığı, bu evrakların karardan sonra sunulduğu, alacağın yargılamayı gerektirdiği gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -189,6 +207,8 @@ Bu durumda mahkemece davalı ... yönünden, İİK'nun 258. maddesi kapsamında 
 Öte yandan davacı banka tarafından davalı ... yönünden ihtiyati haciz talep edilerek, anılan davalının 632.989,37 TL limit ile müteselsil kefil sıfatıyla imzasının bulunduğu 27/09/2023 tarihli destek kredisi sözleşmesi, hesap kat ihtarnamesi ile tebliğ evrakı talep ve dava dilekçesi ekinde dosyaya ibraz edilmiş ise de, anılan davalının nüfus kayıtlarından kefalet tarihinde evli olduğu anlaşılmıştır. Dosyada mübrez eş rızasına ilişkin belge bulunmadığı gözetildiğinde, kefaletin gerçeklik koşulunun oluştuğunun ve bu aşamada ispatlanamadığı, kefalete ilişkin TBK'nun 584. maddesinde düzenlenen kefaletin geçerlilik koşulunun gerçekleştiğine dair ise bu aşamada dosyaya ibraz edilen bir bilgi ve belge bulunmamaktadır.
 
 ## İstanbul BAM 43. HD 2025/1091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164968300)
 
 İNCELEME VE GEREKÇE: Dava genel kredi sözleşmesine dayalı alacağa ilişkin olarak başlatılan icra takibine vaki itirazın iptali davasıdır. Mahkemece davanın kısmen kabulü ile İstanbul Anadolu ... İcra müdürlüğünün ... esas sayılı takip dosyasına yapılan itirazın iptali ile, takibin 33.3212,89 TL nakdi alacak üzerinden devamına, fazlaya dair istemin reddine ve davalı şirket yönünden 24.637,06 TL gayri nakdi alacağın depo edilmesine, depo talebinin davalı ... yönünden reddine karar verilmiştir. 04/6/2025 tarihinde yürürlüğe giren 7550 sayılı Kanunun 20. Maddesi ile değiştirilen 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK)'nu Ek Madde 1/2'deki düzenleme ile; 200 üncü ve 201 inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırların uygulanmasında davanın açıldığı tarihteki miktarın esas alınacağı düzenlenmiştir. 7550 sayılı Kanun'un 20. maddesi ile HMK'nın Ek 1. maddesinde yapılan değişikliğin ne şekilde uygulanacağı yönünden bir geçiş hükmü öngörülmemiştir.
 Öte yandan verildiği anda yürürlükte bulunan kanun hükümlerine göre miktar itibariyla kesin olan yani temyiz yolu kapalı bulunan bir kararın sonradan yürürlüğe giren kanuni düzenleme kapsamında değişen parasal sınırlara göre kesin olup olmadığının değerlendirilmesine olanak bulunmamaktadır. Zira ortada tamamlanan ve miktar yönünden kesin olmakla bir taraf yararına kesin hüküm etkisi ya da usuli kazanılmış hak yaratan bir hukuksal durum doğmuştur; oluşan bu hukuki durumun değişmezlik ve dokunulmazlık niteliklerini zedeleyecek şekilde yeni düzenleme çerçevesinde tekrar değerlendirmeye tâbi tutulmasının kazanılmış haklara saygı, hukuki güvenlik, belirlilik ilkelerinin yanı sıra adil yargılanma hakkı kapsamında silahların eşitliği ilkesine de aykırı olacağı açıktır. Hukuk yargılamasında ceza yargılamasında olduğu gibi lehe-aleyhe düzenleme değerlendirmesi yapılması mümkün olmadığı gibi yargılamanın taraflarının aynı haklara aynı ölçüde sahip olmasına göre kararın verildiği tarih itibarıyla her iki taraf açısından geçerli olan öngörülebilir koşullara göre değerlendirme yapılması gerekmektedir.

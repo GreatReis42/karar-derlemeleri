@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2020/3232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582620000)
+
 Davacı, davalı Belediyenin açmış olduğu yeşil alanların bakım hizmetine ilişkin ihaleyi kazanarak davalı ile 04.03.2011 tarihinde sözleşme imzaladıklarını, bu sözleşme kapsamında 03.03.2011 tarih ve 506.000.00 TL tutarlı teminat mektubunu davalıya teslim ettiğini, ancak davalı tarafından sözleşmenin haksız olarak feshedildiğini, bunun üzerine açtığı dava neticesinde sözleşmenin haksız feshedildiğinin ve teminat mektubu nedeni ile borçlu olmadığının ... 1.
 
 …
@@ -45,6 +47,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle Bölge Adliye Mahkemesi k
 
 ## Yargıtay 15. HD 2020/3079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622331200)
+
 Menfi tespit davasının itirazın iptâli davasından sonra açılması halinde, itirazın iptâli davasında borçlunun borçlu bulunup bulunmadığı zorunlu olarak inceleneceğinden bu halde borçlunun menfi tespit davası açmakta hukuki yararının bulunmadığı kabul edilmekle birlikte, menfi tespit davası icra takibinden önce ya da sonra açılmış olsa dahi, icra takibine yapılan itiraz üzerine duran takibe devam edilebilmesi ve alacaklının cebri icra işlemlerini sürdürebilmesi için itirazın iptâli ya da alacak davası açması zorunludur. Derdestlik oluşturmayacağı gibi menfi tespit davası sonucunda borçlunun davasının reddine karar verilmiş olması alacağın cebri icra işlemlerine devam etmesine olanak sağlamayacağından alacaklının menfi tespit davasından sonra dahi olsa itirazın iptâli ile alacak davası açmakta hukuki yararı bulunmaktadır.
 
 …
@@ -52,6 +56,8 @@ Menfi tespit davasının itirazın iptâli davasından sonra açılması halinde
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dosya davacısı yüklenicinin diğer karar düzeltme taleplerinin reddine, 2. bent uyarınca kabulü ile Dairemizin 05.12.2019 gün 2018/4850 Esas 2019/5026 Karar sayılı bozma ilamının kaldırılarak yerel mahkemece asıl ve birleşen davada kurulan hükmün yukarıda 2. bentte belirtilen değişik gerekçe ile davacı-birleşen dosya davalısı iş sahibi yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/1048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595146400)
 
 Davacı vekili, davacının 17/04/2013 tarihinde kredi çekerken dava dışı ...'ın kendisine kefil olması üzerine 35.000,00 TL kredi kullandığını, davacının da kendisine kefil olan ...'a 18/04/2013 tarihinde eşinin de rızasıyla kefil olduğunu ve ...'ın 30.000,00 TL kredi kullandığını, davalı banka tarafından davacıya ihtarname gönderildiğini, ihtarnamede davacının müşterek borçlu ve müteselsil kefil sıfatı taşıdığından borcun 275.000,00 TL'lik kısmı ve diğer masraflarıyla birlikte bir gün içinde ödenmesinin ihtar edildiğini, daha sonra icra takibi başlatıldığını, icra takibine itirazda bulunmaları üzerine icra takibinin durduğunu ancak davacının halen icra tehdidi altında olduğunu ileri sürerek Samsun 8.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Samsun Bölge Adliye Mahkemesi 3. Hukuk
 
 ## Yargıtay 17. HD 2019/7989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541173700)
+
 Davacı vekili, müvekkili bankanın müşterilerinden olan ve davalı idareye borcu bulunan ... Elektronik İnş. Ltd.
 
 …
@@ -86,6 +94,8 @@ Menfi tespit davalarının kamu düzeninden olması, mahkemece resen araştırma
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 4. HD 2019/5780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556494700)
 
 Dava, menfi tespit ve istirdat istemine ilişkindir.
 
@@ -107,6 +117,8 @@ SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle davacı yararın
 
 ## Yargıtay 8. HD 2019/5099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646827900)
+
 Davacı üçüncü kişi vekili, borçlu ile ilgisi bulunmayan davacıya ait işyerindeki menkullerin haczedildiğini ileri sürerek,davanın kabulü ile haczin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı alacaklı vekili, davanın reddi gerektiğini savunmuştur.
@@ -116,6 +128,8 @@ Davalı alacaklı vekili, davanın reddi gerektiğini savunmuştur.
 Bu bilgiler ışığında, istihkak davalarında geçerli bir haczin ve dolayısıyla geçerli bir takibin bulunmasının bu davaların görülmesi için gerekli ön koşul olduğu ve Mahkemece de menfi tespit davasının kabulüne karar verildiği hususu da nazara alındığında, menfi tespit davasının sonucunun istihkak davasının sonucuna etki edecek mahiyette olduğu ve bu doğrultuda menfi tespit davası sonucunun istihkak dava dosyası için bekletici mesele yapılması gerektiği anlaşılmakla, hükmün bozulmasına karar vermek gerekirken Dairemizce maddi hata yapılarak kararın onandığı anlaşıldığından, onama kararının kaldırılarak hükmün bozulmasına karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2019/5026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558376900)
 
 Davalı-birleşen dosya davacısı vekili; müvekkili şirket tarafından sözleşme gereği tersanede tadilatı yapılan geminin tadilat bedelinin 965.875 USD olduğunu, yabancı uyruklu armatörün tadilat bedelini ödemeden gitmek istemesi üzerine 965.875 USD bedelli faturaya dayanarak ...1. İcra Müdürlüğü'nün 2014/17166 Esas sayılı dosyası üzerinde gemi üzerine hapis hakkı uygulatılarak geminin yediemine teslim edildiğini ve alacağın tahsili için rehnin paraya çevrilmesi yoluyla icra takibine geçildiğini, müvekkilinin davalı şirketten olan alacağının haklı ve sabit olduğunu ancak takibe kötü niyet ile itiraz edildiğini ileri sürerek, davalının...
 
@@ -132,6 +146,8 @@ Bu genel açıklamalar ışığında somut olaya bakıldığında; asıl davada 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-birleşen dosya davalısının diğer temyiz itirazlarının reddine, 2. ve 3. bent uyarınca hükmün temyiz eden davacı-birleşen dosya davalısı iş sahibi yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/4832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567653300)
 
 Davacı vekili, davacı banka ile davalı ... arasında akdedilen kredi sözleşmesine diğer davalı ...’ın kefaleti ile kredi kullandırıldığını,kullanılan krediye ilişkin borcun ödenmediğini, hesabın kat edilerek ihtarname keşide edildiğini, alacağın tahsili için girişilen icra takibine davalılar tarafından haksız olarak itirazda bulunulduğunu ileri sürerek, itirazın iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -151,6 +167,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde belirtilen sebeplerle hükmün BOZUL
 
 ## Yargıtay 19. HD 2019/4483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554488200)
+
 Davalı ... ve ... mirasçıları vekili, davalıların 13.05.2005 tarihinde hisse devri ile borçlu şirket ortaklığından ayrıldıklarını, takip konusu kredilerin bu tarihten sonraya ait olması nedeniyle davalıların sorumluluklarının bulunmadığını, takip dayanağı sözleşmenin kefalete ilişkin bölümünde rakam ve yazı kısmında tahrifat yapılması nedeniyle kefaletin geçerli olmadığını, bu sebeple menfi tespit davasının açıldığını belirterek davanın reddini istemiştir.
 
 …
@@ -169,6 +187,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/4444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520062400)
+
 Davalı, asıl ve birleşen davada süresinde cevap dilekçesi sunmamış, davaya cevap vermemiştir. Ancak asıl dava ile önce birleştirilen daha sonra da tefrik edilerek İstanbul Anadolu 6.
 
 …
@@ -180,6 +200,8 @@ Buna göre; temyiz incelemesine konu asıl ve birleşen dava kapsamında uyuşma
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK’ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK’nın 428.maddesi uyarınca hükmün davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2019/3714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514303800)
 
 Davacı vekili, davalı tarafından keşide edilen ve ciro yoluyla davacıya geçen 4 adet çeke dayalı başlattığı kambiyo senetlerine mahsus haciz yolu ile icra takibinin İcra Hukuk Mahkemesince çeklerin ibraz şerhinde tarih bulunmadığından iptal edildiğini, söz konusu çekler nedeniyle davalı tarafından çeklerin zayi nedeniyle iptali kararı alan dava dışı 3. kişiye ödeme yapıldığı gerekçesiyle açılan menfi tespit davasının, son aşamada davalının imza inkarında bulunmasının çelişkili davranış yasağının ihlali niteliğinde görüldüğünden imza incelemesi dahi yapılmaksızın reddedildiğini, bunun üzerine bahse konu çeklere dayalı olarak ilamsız takip başlattığını, davalının bu takibe itiraz ettiğini, takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -194,6 +216,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 17. HD 2019/2759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506992400)
+
 Mahkemece,asıl dosya açısından yapılan değerlendirmede ...'nın takip konusu senetlerin düzenlenme tarihi yani borcun doğum tarihi olan 18/02/2013 tarihinden sonra 25/03/2013 tarihinde dava konusu taşınmazlardaki hisselerini kardeşi ...'e devrettiği dolayısıyla ...'nın yapmış olduğu bu tasarrufların İİK'nın 278/3-1 maddesi gereğince iptale tabi olduğu, diğer davalılar yönünden yapılan değerlendirmede ise ...'nın satış sözleşmesinde taraf olmaması sebebiyle hakkında açılan davanın husumet nedeniyle reddine, ... ve ... açısından ise alacaklı tarafından alınmış geçici veya kesin aciz belgesi bulunmaması sebebiyle haklarında açılan davanın reddine karar vermiş, birleşen dosya açısından yapılan değerlendirmede ise takip konusu yapılan senetlerin, çalınan altın bedellerine istinaden düzenlendiğinin alacaklı tarafından ispat edildiği, borçlu olarak gösterilen ... dışındaki kişilerin tamamının senetleri kefil sıfatıyla imzaladıkları dolayısıyla borçtan sorumlu olacakları menfi tespit davasının reddine karar verilmiş, hüküm asıl davada davalı ... ve asıl davada davalı-birleşen davada davacı ... vekili tarafından süresi içerisinde temyiz edilmiştir.
 
 Dava İİK'nun 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemi ile ayrı bir dava olarak açılmış menfi tespit istemine ilişkindir.
@@ -206,6 +230,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle re’sen hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/2680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514713000)
+
 Dava, eser sözleşmesinden kaynaklanan icra takibi nedeniyle borçlu bulunulmadığının tespiti istemine ilişkindir.
 
 …
@@ -217,6 +243,8 @@ Borcun tamamının ödenmesinden sonra ve ödeme davadan sonra yapılmış olmad
 SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin kabul edilerek Dairemizin 31.05.2018 gün, 2017/2220 Esas, 2018/2295 Karar sayılı onama ilamının kaldırılarak yerel mahkeme hükmünün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/2134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518689400)
 
 Davalı vekili, davacının dava açmakta hukuki yararının olmadığını, zira davacıya karşı aynı konuda açılmış bir itirazın iptali davasının bulunduğunu, davalının hesabının 1 günlük mevduat hesabı olduğunu, o dönem birçok bankanın yüksek faiz ödediğini, davacı bankanın fahiş faiz ödemesi yapmadığını, gabinin yasal unsurlarının oluşmadığını savunarak davanın reddini istemiştir.
 
@@ -232,6 +260,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle 2011/164 esas sayılı 
 
 ## Yargıtay 19. HD 2019/1413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501984300)
+
 Davacılar vekili, davalının davacılar aleyhine bonoya dayalı takip yaptığını, takip dayanağı bononun davacı şirketin imzaladığı genel kredi sözleşmesinde kefil olan diğer davacılar tarafından teminat amaçlı olarak davalıya verildiğini, davalının kredi hesabıyla ilgili işlem veya takip yapmaksızın bonoyu takibe konu ettiğini, bono nedeniyle davacıların borçlu olmadıklarını ileri sürerek, davacıların bono nedeniyle davalıya borçlu olmadıklarının tespitini ve kötü niyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, takip konusu bononun davacılar tarafından kredi sözleşmesi borcunun ödenmesinin sağlanması için verildiğini, kredi borcunun süresinde ödenmemesi nedeniyle kredi hesabının kat edildiğini, davacı olan borçlu ve kefillere ihtarname gönderildiğini, davalının kredi sözleşmesinden kaynaklı alacaklı olduğunu savunarak, davanın reddini ve icra inkar tazminatının davacılardan tahsilini istemiştir.
@@ -245,6 +275,8 @@ Dava, menfi tespit davası olup menfi tespit davalarında haklılık durumu dava
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle yerel mahkeme hükmünün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481002300)
 
 Davacı vekili, davalının eşi ...'ın müvekkili şirketin ortağı olduğunu, davacı şirketin müdürü... görünse de 22/08/2009 tarihine kadar fiilen müdürlüğü ...'ın yürüttüğünü, davalının eşi ... ve oğlu ...'in şirketlere ait hesaplarda oynamalar yaptığının tespit edildiğini ve haklarında nitelikli dolandırıcılık, görevi kötüye kullanma, resmi ve özel belgelerde sahtecilik ve tehdit suçlarından soruşturma yürütüldüğünü, davalının eşi ...'ın davacı şirketi zararlandırmak için kira alacağını bahane ederek davacı şirket aleyhine icra takibine giriştiğini, dava konusu iş yerini davalının dava dışı ... ... Taşımacılık Şirketi'ne kiraladığını, taraflar arasında kira sözleşmesi akdedilmiş ise de, sözleşmeye konu edilen iş yerinin davalı tarafından müvekkili şirkete teslim edilmediğini, bu iş yerinde 22/08/2009 tarihine kadar davalının eşinin müdürlüğünü yaptığı ... ...
 

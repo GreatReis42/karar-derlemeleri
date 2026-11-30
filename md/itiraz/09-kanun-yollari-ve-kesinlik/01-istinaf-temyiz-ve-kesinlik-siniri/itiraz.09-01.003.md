@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2026/598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198353000)
+
 B. İstanbul Bölge Adliye Mahkemesi 43.
 Hukuk Dairesi'nin 26.06.2025 tarih ve 2025/702 E., 2025/874 K. sayılı kararıyla, hesap kat tarihi itibariyle davacı bankanın varlığını iddia ettiği alacağın muaccel olduğu, davacı banka tarafından davalıya gönderilen ihtarnamenin, bir muacceliyet yahut erteleme ihbarnamesi değil, 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 117/1. maddesi ile 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 18/3. maddesi kapsamında gönderilmiş bir temerrüt ihtarnamesi olduğu, muaccel bir borcun borçlusu alacaklının ihtarı ile temerrüde düşecek olup kat tarihinde muaccel hale gelen borç bakımından temerrüdün henüz gerçekleşmediği, buna göre temerrüt ihtarında verilen mehilin dolmasını beklemeksizin takip başlatılmasının sonucunun, bu süre dolana dek temerrüt faizi talep edememekten ibaret olduğu, aksinin kabulünün, temerrüt ve muacceliyet kavramları arasındaki farkın ortadan kalkmasına, muaccel borcun müeccel hale gelmesi sonucu doğurmasına neden olacağı, davacı banka tarafından hesabın kat edilmesinin, icra takibine geçilmesi için yeterli olduğu, keşide edilen ihtarname ile verilen atıfet süresi sona ermeden icra takibine geçilmesinin ve takibe itiraz üzerine itirazın iptali davası açılmasının usule uygun
 olduğu, Yargıtay Hukuk Genel Kurulu'nun 24.05.2017 tarih ve 2017/19-815 E., 2017/1007 K. sayılı kararının, Yargıtay 19. Hukuk Dairesi'nin 13.02.2014 tarih ve 2013/18783 E., 2014/2861 K. sayılı kararının, Yargıtay 11. Hukuk Dairesi'nin 11.02.2025 tarih ve 2024/2446 E., 2025/760 K. sayılı kararında yazılı karşı oy yazısının da bu yönde olduğu, bu durumda işin esasına girilerek bir karar verilmesi gerekirken Mahkemece takip tarihi itibariyle davalının muaccel hale gelmiş bir borcu bulunmadığı gerekçesiyle davanın reddine karar verilmesinin yerinde görülmediği gerekçesiyle davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, davanın yeniden görülmesi için dosyanın kararı veren Mahkemeye gönderilmesine kesin olarak karar verilmiştir.
@@ -35,6 +37,8 @@ Birleşen davalara ilişkin davacı vekili ve davalı ... vekilinin temyiz itira
 (3) numaralı bendinin çıkarılarak yerine "3-Asıl dosyada davalı ... harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin yatırılan istinaf harcının istek halinde davalı ...'ne iadesine" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2025/7273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198826000)
 
 Davalı vekili cevap dilekçesinde; sözleşmenin 6.1 ve 6.3. maddeleriyle İngiliz Hukukunun uygulanacağı ve İngiliz Mahkemelerinin yetkili olduğunun kararlaştırıldığını, davacının kendi yükümlülüklerini yerine getirmediğini, davacının proje şirket 1’e 6 ay içerisinde 10.000.000,00 USD transfer etmekle yükümlü olduğunu, davacının ödediği meblağ oranında azınlık hissesine sahip olması hususunda tarafların mutabık kaldığını, aradan 5 yıl geçtikten sonra dava açılmasının kötüniyetli olduğunu savunarak davanın reddini istemiştir.
 
@@ -52,6 +56,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 6. HD 2025/3787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192375400)
+
 Taraf vekillerinin asıl ve birleşen 2018/863 Esas sayılı dosyalara ilişkin temyiz itirazlarının incelenmesinde; miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-(b) hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir. Dosya içeriğine göre hüküm altına alınan ve temyize konu edilen asıl dava değeri 121.709,15 TL ve birleşen davada asıl alacak miktarı yönünden 345.505,77 TL olup, Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 378.290,00 TL’nin altında kalmaktadır. Bu durumda işbu asıl ve birleşen dosyaya ilişkin Bölge Adliye Mahkemesi kararı kesin olup, inceleme yapılamayacağından temyiz dilekçelerinin kararın miktar itibariyle kesin olması nedeniyle ayrı ayrı reddi gerekmiştir.
 
 Taraf vekillerinin karşı davaya yönelik temyiz itirazlarının incelenmesinde; temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup, taraflar vekillerince temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
@@ -61,6 +67,8 @@ Taraf vekillerinin karşı davaya yönelik temyiz itirazlarının incelenmesinde
 (2) numaralı bentte açıklanan nedenlerle temyiz olunan karşı davaya ilişkin Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/10045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132379500)
 
 Davacı vekili dava dilekçesinde; davacının borçlu Sabey Turizm Ltd.
 
@@ -78,6 +86,8 @@ Bu durumda sözü edilen itirazın iptali davasının kesin olarak sonuçlanıp 
 
 ## Yargıtay 12. HD 2024/7461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106884100)
+
 02.03.2005 tarih ve 5311 sayılı Kanun'un 24. maddesi ile değişik 2004 sayılı İİK'nın 363/1. maddesine göre; istinafı kabil olan icra mahkemesi kararlarına karşı, ait olduğu alacak, hak veya malın değer veya miktarı 1.000,00 TL’yi geçmesi şartıyla istinaf yoluna başvurulabilir. Anılan hükümdeki kesinlik sınırının, aynı Kanunun ek (1). maddesi dikkate alındığında, 20.07.2016 tarihinden itibaren 2.190,00 TL, 02.12.2016 tarih ve 6373 sayılı Kanunun 3. maddesi ile yapılan değişiklik sonucu 02.12.2016 tarihinden itibaren 7.000,00 TL, yine aynı Kanunun ek (1). maddesi uyarınca da 01.01.2024 tarihinden itibaren de 66.090,00 TL …
 
 …
@@ -85,6 +95,8 @@ Bu durumda sözü edilen itirazın iptali davasının kesin olarak sonuçlanıp 
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 17.04.2024 tarih ve 2024/543 E. - 2024/528 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2024/1781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085838200)
 
 Davalı vekili cevap dilekçesinde özetle; kendisinin dava dışı yüklenici ...'tan alacağını temlik alan olduğunu, faturaya konu işlerin sözleşme dışı fazla iş olarak dava dışı yüklenici ... tarafından yapıldığını belirterek davanın reddini istemiştir.
 
@@ -98,6 +110,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 
 ## Yargıtay 11. HD 2024/1485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020281300)
+
 Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Kanun'un 362 nci maddesi uyarınca temyiz edilemez.
 
 Somut olayda davalı aleyhine İzmir 12. İcra Müdürlüğünün 2015/17996 sayılı dosyasında başlatılan takipte talep edilen 224.542,64 TL'dir. İtirazının iptaline karar verilen miktar ise 93.091,94 TL olup, davacı vekilinin talebine göre reddedilen miktar 131.450,70 TL'ye tekabül ettiğinden istinaf mahkemesi karar tarihi itibarı kesinlik sınırını aştığı anlaşıldığından Bölge Adliye Mahkemesinin 12.07.2022 tarihli ek kararın kaldırılmasına; her ne kadar kabul edilen miktara göre davalı temyizi kesinlik sınırının altında kalmakta ise de davalı temyiz başvurusu katılma yoluyla yapıldığından, 6100 sayılı Kanun'un 366 ncı maddesi atfıyla 348 ... maddesinin birinci fıkrası uyarınca kabul veya red miktarına bakılmayacağından, taraf vekillerinin gerekli şartları taşıdığı anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra, dosyadaki belgeler incelenip gereği düşünüldü:
@@ -107,6 +121,8 @@ Somut olayda davalı aleyhine İzmir 12. İcra Müdürlüğünün 2015/17996 say
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950118600)
 
 Davalı vekili cevap dilekçesinde; alacağın zamanaşımına uğradığını, müvekkilinin icraen satışı yapılan taşınmaz üzerinde tasarruf yetkisinin olmadığını, bu kapsamda taşınmazın davacıya devredileceği ve/veya taşınmaz kaydında yer alan ipotek/haczin fek edileceği yönünde protokol kapsamında herhangi bir beyanının ve taahhüdünün bulunmadığını, protokol tarihi itibari ile taşınmazın TMSF mülkiyetinde olduğunu, müvekkilinin protokole aykırı davranmadığını, bilakis davacı tarafından müteaddit defalar açılan davalar nedeniyle protokolün ihlal edildiğini, dürüstlük kuralına açık surette aykırı davranıldığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -122,6 +138,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 5. HD 2021/14190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711234900)
+
 Davacı vekili, 2014 yılı Haziran, Temmuz, Ağustos, Ekim, Kasım, Aralık ayları aidat borçları ... ile ... 15. İcra Müdürlüğü'nün 2015/8562 E. sayılı dosyasından 2.975,00TL ana para, 1.589,00 TL işlemiş faiz olmak üzere toplam 4.564,00 TL'lik icra takibine itirazın ve 2015 yılı Ocak, Şubat, Mart, Nisan, Mayıs, Haziran ayları aidat borçları 2.550 TL asıl alacak 318,75 TL faiz olmak üzere 2.868,75 TL'lik ...
 
 …
@@ -134,6 +152,8 @@ Her bir itirazın iptali davasında temyize konu miktar, karar tarihi itibariyle
 
 ## Yargıtay 5. HD 2021/14188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712687900)
+
 Davacı vekili, ... 12.İcra Müdürlüğünün 2014/7194 esas sayılı takip dosyasına itirazın iptalini, birleştirilen davada ise ... 4.
 
 …
@@ -145,6 +165,8 @@ Mahkemece, asıl davanın kısmen kabulüne, Yargıtay onaması ile kesinleşen 
 6100 sayılı HMK'nın 362/1-b bendinde Bölge Adliye Mahkemelerinin, 23/6/1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunundan doğup taşınmazın aynına ilişkin olan davalar haricindeki özel kanunlarda sulh hukuk mahkemesinin görevine girdiği belirtilen davalarla ilgili kararlarına karşı temyiz yoluna başvurulamayacağı düzenlenmiştir. Kat Mülkiyeti Kanunu'nun uygulanmasından doğan ve Kanunun Ek-1 maddesi gereğince sulh hukuk mahkemesince bakılan itirazın iptali davası taşınmazın aynından kaynaklanmamaktadır.
 
 ## Yargıtay 5. HD 2021/7377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692579900)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -159,6 +181,8 @@ HMK'nın 391/3. ve 394/5. maddelerinde ihtiyati tedbire dair belirtilen (ilk der
 Dosya kapsamından, dava itirazın iptali istemli olarak 16/01/2017 tarihinde Susurluk İcra Hukuk Mahkemesinde açılmış ve mahkemece 24.01.2017 gün, 2017/2 Esas, 2017/4 Karar sayılı kararıyla itirazın iptaline ilişkin davalarda genel yetkili mahkeme görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir. İlgili karara karşı davalı vekili tarafında istinaf kanun yoluna başvurulmuş …
 
 ## Yargıtay 3. HD 2021/110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655842200)
 
 Davacı, avukat olduğunu, davalının bünyesinde Hukuk Müşavirliği Yönetmeliğine tabi sözleşmeli avukat olarak 1997-2008 yılları arasında çalıştığını, Hukuk Müşavirliği Yönetmeliğinin 31. maddesine göre, görevi sırasında sonuçlanan ancak tahsil edilmeyen dosyaların sonradan tahsili halinde 5 yıllık süre içinde hissesine düşen bedelin ödeneceğini, 5 yıllık süre geçtiğinde bu hakkın düşeceğini, çalıştığı dönem içinde sonuçlandırdığı dava ve icra takip dosyalarından doğan ve görevinden ayrıldığı 15.08.2008 tarihinden sonra dava dışı borçlulardan tahsil edilen ve davalı şirkette biriken vekalet ücretinden 2009-2013 yılları arasında yıllık olarak hissesine düşen toplam 39.030,12-TL vekalet ücretinin ödenmemesi üzerine davalı aleyhine icra takibi yaptığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek, vaki itirazın iptaline ve %20 icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -179,6 +203,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2020/10022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623759600)
+
 492 Sayılı Harçlar Kanuna ekli I sayılı tarifenin icra iflas harçları B bölümünün I-3. maddesindeki tahsil harcının, ancak ödeme emri veya icra emri tebliğinden sonraki işlemler nedeniyle alınacağı öngörülmüştür (12. HD 10.03.2003 T 1505 - 4760 Sayılı ilamı).
 
 2004 sayılı İcra ve İflas Kanunu'nun 264. maddesinin son fıkrasında; “Borçlu müddeti içinde ödeme emrine itiraz etmez veya itirazı icra mahkemesince kesin olarak kaldırılır veya mahkemece iptal edilirse, ihtiyati haciz kendiliğinden icrai hacze inkılabeder” hükmüne yer verilmiştir. Bu hükme göre; genel haciz yoluyla yapılan takipte, ödeme emrinin tebliğinden sonra borçlu tarafından yasal süre içerisinde ödeme emrine itiraz edilmemesi ya da itirazın icra mahkemesince kesin olarak kaldırılması veya mahkemece iptal edilmesi halinde ihtiyati haciz kendiliğinden kesin hacze dönüşecektir …
@@ -188,6 +214,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 04/12/2019 tarih ve 2019/1856 E. - 2019/3071 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddeleri uyarınca KALDIRILMASINA …
 
 ## Yargıtay 8. HD 2018/15731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451933400)
 
 Davacı alacaklılar vekili 07.09.2016 tarihinde başlattığı icra takibi ile 01.05.2005 tarihli yazılı kira sözleşmesine dayanarak ödenmediği iddia edilen kira bedellerinin tahsili ile tahliye talebinde bulunmuştur. Ödeme emri borçluya tebliğ edilmiş, borçlu süresi içinde alacaklı tarafa herhangi bir borcu olmadığından bahisle itiraz etmiştir. Bunun üzerine davacılar vekili icra mahkemesine başvurarak itirazın kaldırılması ve tahliye talebinde bulunmuştur.
 
@@ -201,6 +229,8 @@ SONUÇ: Yukarıda açıklanan nedenler ile davacı vekilinin temyiz itirazların
 
 ## Yargıtay 8. HD 2018/10697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419925300)
+
 Davacı vekili dava dilekçesinde; taşınmazın tapuda dernek adına kayıtlı olduğunu ve bu sebeple kira alınmasında hukuka aykırılık bulunmadığını ve davalının önceki kira dönemlerinde kira ödemelerini gerçekleştirdiğini ve takibe konu kira bedellerini ödememek adına ....İşleri Başkanlığı’na ait lojmanlardaki gibi işlem uygulanmasını istemesinin dürüstlük kuralına aykırı olduğunu ve hakkın kötüye kullanıldığını belirterek davalı borçlunun haksız itirazının kaldırılmasına ve kiralananın tahliyesi ile asıl alacağın %20'si oranında icra inkar tazminatına karar verilmesini istemiştir. Davalı, oturduğu yerin lojman olduğunu ve kira istenemeyeceğini belirterek davanın reddini talep etmiştir.
 
 …
@@ -213,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenle,davacı vekilinin temyiz itirazlarının k
 
 ## Yargıtay 20. HD 2018/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405413700)
+
 Mahkemece; yönetim planına göre her kat malikinin kat malikleri kurulunda kararlaştırılan ortak giderlere katılmak zorunda olduğu, konut başına dayalı değil arsa payına göre katılım payının ödeneceğinin kararlaştırıldığı, nitekim diğer kooperatif üyelerinin de buna uygun şekilde ödeme yaptıkları, dolayısıyla davalı üyenin de iki ayrı arsa payından dolayı iki ayrı aidat ödeme zorunluluğunun bulunduğu, talep edilen aidat ve gecikme tazminatının da usul ve yasaya uygun olduğu kanaatiyle davanın kabulüne, davalının yapmış olduğu itirazın iptaline, inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Dava; kat mülkiyetinden kaynaklı ortak giderin ödenmemesine bağlı yürütülen icra takibine yapılan itirazın iptal edilmesi istemine ilişkindir.
@@ -220,6 +252,8 @@ Dava; kat mülkiyetinden kaynaklı ortak giderin ödenmemesine bağlı yürütü
 İcra takibine ve temyize konu edilen asıl alacak miktarı 1.195,65 TL olup, karar tarihi itibariyle 2.080,00 TL'lik temyiz kesinlik sınırının altında olduğu anlaşılmıştır. 6100 sayılı Kanunun geçici 3. maddesi yollaması ile HUMK'nın 5219 sayılı Kanun ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 2.080,00 TL'yi geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE, temyiz harcının istek halinde iadesine 17/01/2018 gününde oy birliği ile karar verildi.
 
 ## Yargıtay 17. HD 2017/6380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/349661800)
 
 Davacı vekili, davacı ... şirketine kasko sigortalı aracın seyir halindeyken, uyarıcı ikaz levhası ya da işaretleme bulunmaksızın karayolunda yapılan kazı çalışması nedeniyle hasara uğradığını, davalı İdarenin kusurlu olduğunu, meydana gelen trafik kazasındaki hasar bedeli 1.955,36 TL.nin sigortalıya ödendiğini, ... 18. İcra Müdürlüğünün 2014/11044 E sayılı dosyası ile takibe geçildiğini, davalı İdarenin yetkiye ve borca itiraz ettiğini belirterek itirazın iptali ile tekibin devamına karar verilmesini istemiştir.
 
@@ -234,6 +268,8 @@ Dava, kasko sigorta poliçesinden kaynaklanan rücuen tazminat istemine ilişkin
 6100 Sayılı HMK'nın geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nın 427. maddesinde öngörülen kesinlik sınırı 01.01.2015 tarihinden itibaren 2.080,00 TL’ye çıkarılmıştır. Kesinlik sınırı kamu düzeni ile ilgilidir. Temyiz sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz. Temyize konu kararda, 1.564,00 TL yönünden itirazın iptaline karar verilmiş olup; karar, anılan yasanın yürürlüğünden sonra verildiğinden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebileceğinden; davalı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 8. HD 2017/1616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318332700)
 
 Dava, kira alacağının tahsili için başlatılan takibe itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir.
 
@@ -250,6 +286,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2016/9649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221903700)
+
 Alacaklı ile borçlu .... arasında yapılan ve takip dayanağı olan yukarıda belirtilen sözleşme İİK'nun 68/1. maddesinde belirtilen ve itirazın kesin olarak kaldırılmasını sağlayacak nitelikte belgelerden değil ise de, anılan borçlu, mahkemeye sunduğu cevap dilekçesinde dayanak sözleşmeden kaynaklanan borcu ödediğini iddia ettiğine göre, alacaklının, artık alacağını kanıtlaması için İİK'nun 68/1. maddesindeki belgelere dayanması gerekmez. Bu durumda, borçlu tarafından borcun ödendiğinin İİK.nun 68/l. maddesinde yazılı nitelikte belgelerle ispatlanması gerekir. Borçlu tarafından sunulan 35.000 TL ödemeye ilişkin dekont tarihi 25.08.2014 olup, araç satış sözleşmesi tarihinden öncedir. Bu nedenle, anılan dekontun, takibe konu borca ilişkin olduğunu söyleyebilme olanağı yoktur. Öte yandan borçlu tarafından 36.000 TL nin elden verildiğine dair belgede sunulmamıştır.
 Ayrıca 27.08.2014 tarihli noterde düzenlenen araç satış sözleşmesinde, bedelin alındığı belirtilmiş ise de, bu sözleşmeye göre toplam araç satış bedelinin 35.000 TL olduğu, borçlu ise araçları 110.000 TL'ye satın aldığını 39.000 TL'sini peşin, geri kalan ve takibe konu edilen 71.000 TL'sini ise sonradan ödediğini iddia ettiğinden, artık bu sözleşmelere dayanarak borcun ödendiğinin kabulü mümkün değildir .
 
@@ -258,6 +296,8 @@ O halde mahkemece, ödeme iddiasının usulünce ispat edilememesi nedeniyle ala
 SONUÇ : Alacaklının, borçlu ....'ne yönelik temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/9391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396902700)
 
 Borçlunun, hakkında başlatılan genel haciz yolu ile ilamsız takipte süresinde yetkiye ve borca itiraz ettiği, alacaklı tarafından itirazın kaldırılması istemi ile icra mahkemesine başvurulduğu, mahkemece borçlunun yetki itirazının kabulü ile ... İcra Dairesi'nin İİK'nun 50/1. maddesi gereğince yetkisizliğine, 6100 sayılı HMK'nın 20/1. maddesi uyarınca kararın kesinleşmesinden itibaren iki hafta içinde talep edilmesi halinde ... İcra Müdürlüğü'nün 2014/110 takip sayılı dosyasının yetkili ... İcra Dairesi'ne gönderilmesine, aksi halde takibin yapılmamış sayılmasına karar verildiği görülmektedir.
 

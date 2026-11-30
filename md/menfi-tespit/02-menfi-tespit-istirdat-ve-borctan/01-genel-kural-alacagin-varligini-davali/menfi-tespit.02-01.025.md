@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 14. HD 2023/636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878354900)
+
 Davacı vekili dava dilekçesinde, davacı ile davalı arasındaki ticari ilişkinin uzun zamandır devam ettiğini, davacı tarafından üretilip davalıya gönderilen bir kısım malda üretim hatası, ayıklama ve rütuş işçiliğinin 3.kişilere yaptırıldığı iddiasıyla iade faturaları düzenlenmeye başladığını, davacının uzun yıllardır çok çeşitli firmalara üretim yapması, davalı ile devam eden uzun süreli üretim döneminde de üretilen malların çeşidine göre son iki aylık dönemle kıyaslanamayacak kadar az kalite sorunu yaşanmasına rağmen üretim kalitesi sebep gösterilerek kesilen iade faturalarının davacının cari hesap alacağının azaltılması yönünde girişimler olduğunun tespit edildiğini, bunun üzerine davalıya gönderilen ihtarname ile iade faturalarının hangi koşullarda kabul edileceği açıklanıp davalının ücret karşılığı başka şirkete yaptırdığı ayıklama ve rötuş işçiliklerinin kabul edilmeyeceğinin bildirilerek ticari ilişkinin sona erdirileceğinin ihtar edildiğini, bu ihtarname ile ticari ilişkinin sona erdirilmesi ve davalının hatalı olduğunu ileri sürdüğü ürünlere ilişkin yeni kalıp yaptırması nedeniyle yeni kalıp bedeli faturalarını icra takibine konu yaptığını, bu icra takibine yapılan itiraz
 üzerine 2010/117 Esas sayılı dosya ile itirazın iptali davası açıldığını, cari hesap alacağının ödenmemesi nedeni ile yapılan icra takibine davalının itirazı üzerinde de 2010/373 Esas sayılı dosya ile itirazın iptali davası açıldığını, her iki davanın birleştirildiğini, davalı şirket tarafından aradaki ticari ilişkinin/kalıp imalatı nedeni ile verilen peşinatın teminatı olarak verilen 33.380 EURO bedelli senet ile ilgili olarak 2011/377 d.iş sayılı dosyası ile ihtiyati haciz kararı alınarak icra takibine …
 
@@ -45,6 +47,8 @@ Menfi tespit davalarında kural olarak ispat yükü karşı tarafta ise de sened
 
 ## İstanbul BAM 12. HD 2023/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883084200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; tüm dosya kapsamı, dosya içerisinde yer alan bilgi ve belgeler hep birlikte değerlendirildiğinde yaklaşık ispat koşullarının gerçekleşmediği gerekçesiyle davacı vekilinin ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -55,6 +59,8 @@ Menfi tespit davalarında kural olarak ispat yükü karşı tarafta ise de sened
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbir talep eden davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888485600)
 
 Mahkemece; Ankara BAM 22.Hukuk Dairesinin 2017/1377 esas 2018/242 karar sayılı 23/02/2018 tarihli kabul kaldırma kararı doğrultusunda; bilirkişi rapor ve ek raporları ile dosya kapsamı bütün olarak değerlendirildiğinde; davacı ve davalı şirket arasında herhangi bir ticari ilişkinin bulunmadığı, dava konusu iki adet çekin davacı şirket tarafından keşide edildiği, lehtar hanesinde davalı şirketin isminin bulunduğu, davalı şirketin usulünce tutulmakla sahibi yararına delil olma özelliği taşıyan ticari defter ve kayıtlarında söz konusu iki adet çeke ilişkin kaydın ve yine dava dışı ....
 
@@ -89,6 +95,8 @@ Mahkemece tüm bu hususlar gözetilerek davanın kabulüne karar verilmesi gerek
 
 ## Trabzon BAM 4. HD 2023/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056680300)
+
 Davacı vekili dava dilekçesinde özetle; davalı alacaklı tarafından müvekkili aleyhine Trabzon İcra Müdürlüğünün 2018/342 Esas sayılı dosyası üzerinden icra takibi başlatıldığını, takibin kesinleştiğini, takibin faturaya dayandırıldığını, ne var ki takip dayanağı olarak gösterilen faturaların tek taraflı düzenlendiğini, müvekkilinin bu faturalardan haberdar olmadığı gibi faturalara konu mal alışverişinin de bulunmadığını ileri sürerek icra takibi uyarınca davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -105,6 +113,8 @@ Kambiyo senetlerine dayanılması hali hariç olmak üzere menfi tespit davalar�
 
 ## İstanbul BAM 44. HD 2023/429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889228900)
+
 Dava; davacının çekin zayii/ çalındığı ve ciroda imza inkarı (sahtelik) iddiası ile, davacının davalıya takibe konu çek sebebiyle borçlu olmadığının tespiti ve çekin davalıdan istirdadı istemine ilişkindir.
 
 …
@@ -118,6 +128,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 15. HD 2023/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889517500)
+
 İcra Müdürlüğü'nün ... esas sayılı dosyasında davalı ...'ın alacaklı, davacı ...'un borçlu olduğu 12/01/2014 tanzim, 12/03/2014 vade tarihli, 40.000,00 TL bedelli bonodan kaynaklı kambiyo senetlerine özgü haciz yolu ile takip yapıldığı, davacının, takibe konu bononun davalının sahibi ve hissedarı bulunduğu taşınmaz üzerine inşaat yapılması için dava dışı ... ile sözleşme yapıldığı ve davacının bu inşaatın yapım işi ile görevlendirildiği, bu nedenle bononun teminat senedi olarak düzenlenerek davalıya verildiğini iddia etmiş ise de, davalı tarafça kat karşılığı inşaat sözleşmesi ile bononun hiçbir ilgisi olmadığı, nitekim bonoda da teminat ibaresi bulunmadığı belirtilerek savunmada bulunulduğu, ispat yüküne ilişkin genel kuralın menfi tespit davaları için de geçerli olduğu, yani, menfi tespit davalarında da, tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, genel kuralın uygulanması gerektiği, kendi lehine haklar çıkaran tarafın o vakıayı ispatla yükümlü olduğu, ispat yükünün kambiyo senedinden dolayı borçlu olmadığının tespitini isteyen davacıya ait olduğu, davacı takibe konu keşidecisi ..., lehtarı ... olan, 12/01/2014 düzenlenme,
 12/03/2014 vade tarihli 40.000,00 TL bedelli senedin teminat senedi olduğunu iddia etmiş ise de, bu iddiasına ilişkin yazılı bir delil sunamadığı gibi yemin delilline dayandığı halde yemin metnini sunması için verilen kesin süre içerisinde yemin metnini sunmadığı, bu durumda yemin deliline dayanmaktan da vazgeçmiş sayıldığı gerekçesiyle, ispatlanamayan davanın reddine karar verilmiştir. Davacı vekili istinaf dilekçesiyle, takibe konu senedin arka yüzünde "teminat senedidir" ibaresi bulunduğunu, takip konusu senetle teminat altına alınan borcun ödendiğini, senedin Tekirdağ ilinde müvekkili tarafından yapılan bir inşaatın teminatı olarak verildiğini, inşaatın bitirilip teslim edildiğini, Tekirdağ 2.
 
@@ -125,6 +137,8 @@ Asliye Hukuk Mahkemesinin 2016/783 Esas sayılı dosyası ile eksik işler bedel
 Noterliğinin 19 Ağustos 2013 tarihli ... yevmiye nolu kat karşılığı inşaat sözleşmesi düzenlenmiştir. Davacı taraf bu sözleşmenin teminatı olarak 12/01/2014 tanzim tarihli senedi davalıya verdiğini, senedin arkasında teminat senedi ibaresinin yer aldığını iddia etmiş ise de mahkemece senet aslı incelenmiş olup senet arkasında teminat senedidir ibaresini olmadığı tespit edilmiştir. Dava konusu senet teminat senedi olmayıp senet borçlusu ve alacaklısı sözü edilen kat karşılığı inşaat sözleşmesinin de tarafı değildir. Dolayısıyla davacı tarafın iddia ettiği gibi Bakırköy ... İcra Müdürlüğünün ... Esas sayılı takip dosyasında takibe konu edilen 12/01/2014 tanzim tarihli 40.000,00 TL bedelli senedin teminat senedi olmadığı anlaşıldığından mahkemenin davanın reddine dair verdiği kararda herhangi bir isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 53. HD 2023/396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892766700)
 
 Menfi tespit davalarında ispat yükü kural olarak alacaklıdadır. Ancak kambiyo senetleri sebepten mücerret olduğundan borçlu olunmadığının ispat yükümlülüğü davacı borçluya aittir. Borçlu bononun tarafların iradesi dışında düzenlendiğini veya teminat bonosu olduğunu yazılı delil ile ispatlamalıdır.Bono, bağımsız borç ikrarını içeren bir senet olmakla, illetten mücerrettir. Bu nedenle bir illete bağlı olması gerekmez ve kural olarak ispat yükü senedin bedelsiz olduğunu ileri süren tarafa aittir. Ancak, senede “malen” veya “nakden” kaydı yazılmışsa, artık buna uyulmak gerekir. Bu kayıtların aksinin savunulması senedin talili (nedene, illete bağlanması) anlamına gelir ki, böyle bir durumda kanıt yükümlülüğü yer değiştirir. Senedi talil eden, iddiasını kanıtlamak yükümlülüğü altına girer. (YHGK 17.12.2003 gün 2003/19-781 esas, 2003/768 karar sayılı ilamı) Somut olayda, davaya konu bonoda nakden kaydı mevcuttur. Bonoda nakden kaydı bulunduğundan kural olarak bu kayda itibar edilmesi gerekmektedir.
 Ancak davalı vekili cevap dilekçesinde davaya konu bononun tarafların uzun zamandan beri birlikte iş yaptıklarını, bu iş ilişkisi nedeniyle doğan borca karşılık olarak bononun keşide edilerek müvekkiline teslim edildiğini belirterek bono metninde yer alan nakden kaydını talil etmiştir. Buna göre ispat yükü bonoyu talil eden davalı tarafa geçmiştir. Davalının bononun taraflar arasındaki ticari ilişkiden kaynaklanan borca karşılık keşide edildiğini ispatlaması gerekir. Her iki tarafta delil olarak tarafların ticari defter ve belgelerine dayanmıştır. Mahkemece de taraf ticari defter ve belgeleri üzerinde bilirkişi incelemesi yaptırılmasına dair ara karar verilmiş ise de gerekçe belirtilmeden bu ara karardan vazgeçilmiştir.
@@ -134,6 +148,8 @@ Mahkemece yapılacak iş davalı tarafça bono talil edildiğinden ispat külfet
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 14/12/2021 tarih, 2014/1079 Esas, 2021/1009 Karar sayılı kararının KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2023/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887966400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin davalı şirketle aralarında yapılan anlaşma gereği pamuk alımına karşılık olarak .....
 
@@ -153,6 +169,8 @@ Menfi tespit davalarında davalının alacağı kambiyo senedine dayanıyorsa is
 Tarafların ticari defterlerinde çekle ilgili herhangi bir kaydın bulunmaması sözleşme konusu malların teslim edilmediğini ya da senedin bedelsiz veya avans olarak verildiğini ispatlamaz. Davacı sunduğu delillerle iddiasını ispatlayamamıştır. Bu nedenle mahkemece davanın reddine karar verilmesi usul ve yasaya uygun olup, davacının istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2023/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893158900)
 
 Dava, rıza dışı elden çıkan çekin istirdatı ile çek nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 

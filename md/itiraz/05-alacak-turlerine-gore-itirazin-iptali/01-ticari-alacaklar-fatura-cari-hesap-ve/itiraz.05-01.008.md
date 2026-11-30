@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2014/16981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107282700)
+
 Mahkemece yapılan yargılama sonunda toplanan delillere ve benimsenen 21.12.2009 tarihli kök bilirkişi raporuna göre; davalının usulüne uygun tutulmayan defterlerine göre davalının davacıya bir borcu olmadığı, davalı tarafça düzenlenen mukabil alacak istemleri ve faturaların ise, ticari defterlerin yöntemince düzenlenmemesi sebebiyle mahkemece yerinde görülmediği, kaldı ki iade faturası, kalite cezası gibi isimler altında düzenlenen mukabil faturaların sözleşmeye uygun dayanaklarının da ortaya konulamadığı, icra takibine konu davacı tarafça düzenlenen 2 adet vade farkı faturasının taraflar arasındaki sözleşmede bu konuda bir hüküm bulunmadığı gibi taraflar arasında süregelen ticari ilişkide de bu yönde bir teamül oluşmadığının tespit edildiği, bu durumda bu iki faturadan dolayı alacak talebinde bulunmayacağı, takip konusu alacak miktarından bu iki adet vade farkı faturası indirildiğinde davacının 83.080 TL alacaklı olduğu gerekçesiyle davanın kısmen kabulüne, dava konusu icra takip dosyasında davalı yanca yöneltilen itirazın kısmen iptaline ve 83.080 TL üzerinden takibin devamına, fazlaya ilişkin istemin reddine, İİK'nın 67.maddesi uyarınca kabul olunan alacağın % 20'sine tekabül
 eden 16.600,16 TL inkar tazminatının davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
@@ -33,6 +35,8 @@ O halde Mahkemece yapılacak iş icra takip dosyasının konusu faturalarla sın
 SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin bütün, davalı vekilinin öteki temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/16226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107323800)
 
 Davacı vekili, müvekkili şirketin davalıdan olan alacağını tahsil için giriştiği icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 17. HD 2014/15889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372774900)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -55,6 +61,8 @@ Asliye Ticaret Mahkemesi ise, uyuşmazlığın kredi kartı sözleşmesinden kay
 6102 Sayılı Türk Ticaret Kanunu'nun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.Somut olayda işin esası hakkındaki uyuşmazlık, kredi kartından kaynaklanan borcun tahsili amacıyla yapılan icra takibine vaki itirazın iptaline ilişkin olup taraflar arasındaki ilişkinin bankacılık işleminden kaynaklandığı, dava tarihi itibariyle yürürlükte olan 6102 sayılı Kanunun 4/f maddesi gereğince davanın mutlak ticari dava niteliğinde olduğu anlaşıldığından, itirazın iptali hakkındaki uyuşmazlığın TTK hükümleri çerçevesinde Asliye Ticaret Mahkemesinde görülmesi gerekmektedir.
 
 ## Yargıtay 19. HD 2014/15647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107286500)
 
 Davacı vekili; müvekkilinin davalıdan satın aldığı kumaşların gizli ayıplı olduğunu, ayıbın davalıya derhal bildirildiğini, müvekkilinin siparişleri yetiştirmek için ilave kumaş almak zorunda kaldığını, ayıplı kumaşlar nedeniyle bir kısım siparişin yerine getirilemediğini ve kazanç kaybına uğranıldığını, ayrıca kumaş ayıplı olduğu için satılamayan t-shirtler nedeniyle zarar doğduğunu, davalının cari hesap alacağı için icra takibi başlattığını belirterek takas mahsup talebinin kabulüyle müvekkilinin takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiş, karşı davanın da reddini istemiştir.
 
@@ -70,12 +78,16 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı-karşı davalı
 
 ## Yargıtay 6. HD 2014/11852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97397700)
+
 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun sulh hukuk mahkemelerinin görevini düzenleyen 4. maddesinin 1 / a bendi gereğince kiralanan taşınmazların İcra ve İflas Kanunu'na göre ilamsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar sulh hukuk mahkemesinin görevine girmektedir. Mülga 1086 Sayılı HMUK'dan farklı olarak bu düzenlemede miktar ayırımı yapılmaksızın tahliye, alacak, tazminat, kiracılık sıfatının tespiti gibi tüm kira ilişkisinden kaynaklanan uyuşmazlıkların çözüm yeri sulh hukuk mahkemesi olarak gösterilmiştir. Davadaki uyuşmazlık da,hasılat kirasının bir türü niteliğinde olan rödovans sözleşmesinden kaynaklanan cari hesap alacağının tahsiline yönelik icra takibine yapılan itirazın iptali ve icra inkar tazminatına ilişkin olup, dava 6100 Sayılı HMK'nun yürürlüğe girmesinden sonra 21.06.2012 tarihinde asliye ticaret mahkemesinde açılmıştır.
 Bu durumda mahkemenin yukarıda belirtilen yasal düzenleme gereği dava dilekçesini görev yönünden ret ederek, görevsizlik kararı ile dosyayı görevli sulh hukuk mahkemesine göndermesi gerekirken, işin esasının incelenerek yazılı şekilde karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir …
 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/11313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107294300)
 
 Davacı vekili, davalının keşide ettiği her biri 10.000 TL değerinde sırası ile 30.06.2010, 31.08.2010, 30.09.2010, 31.10.2010 keşide tarihli çeklerin dava dışı N. C..'a verilen nakit para karşılığında müvekkiline ciro edildiğini, çeklerin süresinde bankaya ibraz edildiğini ancak Kadıköy 5. Asliye Ticaret Mahkemesi'nin 2010/1229 E. sayılı menfi tespit davasında verilen tedbir kararı gereğince çeklerin ödenmediğini, müvekkilince İstanbul 14.
 
@@ -94,6 +106,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin katı
 
 ## Yargıtay 17. HD 2014/11171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365541700)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -103,6 +117,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Somut olayda uyşmazlığın, 3167 sayılı Kanun'un 3/1. maddesi (yürürlükte bulunan 5941 SayılıKanunun 3/3-a maddesi) gereğince muhatap bankanın her çek yaprağı için belirli bir miktarı ödeme yükümlülüğü bulunmasına rağmen davalı bankanın ödemekle yükümlü olduğu miktarı ödemediği iddiası ile borcun tahsili amacıyla yapılan icra takibine vaki itirazın iptaline ilişkin olup, taraflar arasındaki ilişkinin esası bankacılık işleminden kaynaklandığı, dava tarihi itibariyle yürürlükte olan 6102 sayılı Kanunun 4/f maddesi gereğince davanın mutlak ticari dava niteliğinde olduğu anlaşıldığından, itirazın iptali hakkındaki uyuşmazlığın TTK hükümleri çerçevesinde Asliye Ticaret Mahkemesinde görülmesi gerekmektedir.
 
 ## Yargıtay 19. HD 2014/10935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107264600)
 
 Davalı vekili, M. D.. isimli kişinin davacı şirketin tahsilatını yapan kişi olduğunu, müvekkilinin borcunun 130.000 TL'lik kısmının 9 adet gerek müşteri çeki gerekse şahsi çeklerini teslim ederek ödediğini, söz konusu çeklerin tamamının Koçbank Kayseri Şubesine ibraz edilerek M.D.. tarafından tahsil edildiğini, öte yandan 5 adet fatura ile müvekkilince davalıya toz şeker satıldığını, bu satıştan doğan 43.092 TL'lik alacakları için takas def'inde bulunduklarını, M.
 
@@ -118,6 +134,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle taraf vekillerinin diğe
 
 ## Yargıtay 19. HD 2014/9881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107228500)
+
 Davacı banka vekili, dava dışı asıl borçluyla imzalanan kredi sözleşmelerine davalının kefil olduğunu, kredi borcunun ödenmemesi üzerine yapılan icra takibine itiraz edildiğini belirterek itirazın iptaline ve tazminata karar verilmesini istemiştir.
 
 …
@@ -130,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/8689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107024400)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; davacı şirket ile davalı şirket arasında cari hesap şeklinde yürüyen ticari satım akdinin bulunduğu, davalılardan M.. Y..'ın diğer davalı şirketin yetkilisi olup, davacı şirket ile şahsi bir ticaretinin bulunmadığı, diğer davalı şirketin de icra takip tarihi itibariyle davacıya ticari ilişkiden dolayı 72.554,00 TL tutarında bakiye borcunun bulunduğu gerekçesiyle davalı M..
 
 …
@@ -139,6 +159,8 @@ Davanın temelini oluşturan icra takibinde 31 adet faturaya dayanılarak alacak
 SONUÇ : Yukarıda (1) no.lu bentte açıklanan nedenlerden dolayı davalılar vekilinin sair temyiz itirazlarının reddine, (2) no.lu bentte açıklanan nedenden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/8664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107023400)
 
 Davalı vekili cevap dilekçesi ile 30.12.2011 tarihli beyan dilekçesinde; yetki itirazında bulunmuş ve müvekkili ile davacı arasında komisyonculuk ilişkisi olduğunu, müvekkilinin dava konusu malları davacı hesabına satmaya çalıştığını, ancak malların ayıplı olması nedeniyle satılamadığını, müvekkilinin ayıpla ilgili ihbar yükümlülüğünü yerine getirdiğini, müvekkilince ödenen 18.000 Euro'nun borçtan düşülmeden takip yapıldığını belirterek davanın reddini savunmuştur.
 
@@ -151,6 +173,8 @@ Dava faturaya dayalı alacağın tahsili için başlatılan takibe vaki itirazı
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/6591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/298264800)
 
 Dava, eser sözleşmesinden kaynaklanmış olup temlik alacaklısı tarafından iş sahibi aleyhine yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir.
 
@@ -165,6 +189,8 @@ Asliye Ticaret Mahkemesi'nin 2009/161 esas sayılı dosyasını getirerek incele
 
 ## Yargıtay 19. HD 2014/6574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106867100)
+
 Davacı vekili, davalı borçlunun 19.04.2010 tarihli faturaya konu makineyi 56.050,00 TL'ye satın aldığını, borcun 23.750,00 TL'sini ödediğini, bakiye borç ödenmediği için girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki yazılı sözleşmeye uygun olarak makinenin süresinde teslimi ve kurulumunun yapılmadığı gibi eğitim hizmetinin de verilmediğini, haksız olarak icra takibine girişildiğini, icra takibindeki işlenmiş faiz isteminin de yerinde olmadığını, iş bu dava açıldıktan sonra davacı şirketin 12.01.2011 tarihli ibranameyi imzaladığını, bu ibraname gereğince müvekkilince 13.01.2011 tarihinde davacıya 32.501,20 TL ödeme yapıldığını, davacının ibraname gereği faiz icra ve dava masraflarını, vekalet ücretini talep edemeyeceğini, bu ödemeden sonra davacı yanın davadan feragat etmesi gerekirken bunu yapmadığını belirterek haksız davanın reddini istemiştir.
@@ -173,13 +199,15 @@ Mahkemece yapılan yargılama, toplanan deliller neticesinde, takip tarihi itiba
 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle imzası inkar edilmeyen 12.01.2011 günlü ibraname başlıklı belgede tazminatla ilgili bir ibralaşma bulunmadığından davalı yanın icra inkar tazminatı ile sorumlu tutulmasında bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
 
-Dava; İİK'nun 67. maddesi hükmü gereğince açılan itirazın iptali davasıdır. Özelliği itibariyle takibe sıkı sıkıya bağlıdır. Dava konusu, takipte davacı alacaklı 225642 nolu faturaya dayanmıştır. Nitekim bu fatura ile ilgili olarak anılan ibranamede ''A.. A..'den 30.04.2010 tarihli satış faturasından sebep açılmış icra ve dava masraflarını (Vekalet Ücreti-Harçlar), kalan bakiyenin 13.01.2011 tarihinde ödenmesi halinde talep etmeyeceğimizi bildirir A.. A..'yi ibra ederiz'' denilmiştir. Söz konusu ibranamede davacı şirket kaşesi ve genel müdür Rasim Turan'ın imzasının bulunduğu görülmüştür.
+Dava; İİK'nun 67. maddesi hükmü gereğince açılan itirazın iptali davasıdır. Özelliği itibariyle takibe sıkı sıkıya bağlıdır. Dava konusu, takipte davacı alacaklı 225642 nolu faturaya dayanmıştır. Nitekim bu fatura ile ilgili olarak anılan ibranamede ''A.. A..'den 30.04.2010 tarihli satış faturasından sebep açılmış icra ve dava masraflarını (Vekalet Ücreti-Harçlar), kalan bakiyenin 13.01.2011 tarihinde ödenmesi halinde talep etmeyeceğimizi bildirir A.. A..'yi ibra ederiz'' denilmiştir. Söz konusu ibranamede davacı şirket kaşesi ve genel müdür ...'ın imzasının bulunduğu görülmüştür.
 
 …
 
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/6129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107221000)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; takibe konu senetlerin işyerinin eski maliki olan davacıya davalı tarafından verildiği, senetlerdeki imzaların inkar edilmediği, senetlerin delil başlangıcı olarak kabul edilmesi durumunda dinlenen tanık anlatımlarına göre de işyerinin devri karşılığında senetlerin davacıya verildiği, buna karşılık davalı tarafından senet bedellerinin ödendiği hususunun kanıtlanamadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
@@ -188,6 +216,8 @@ Dava zamanaşımına uğramış bono nedeniyle taraflar arasındaki temel ilişk
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/6103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107008000)
 
 Davacı vekili, un satışından kaynaklanan faturaya dayalı alacağın tahsili için girişilen icra takibine davalı tarafından haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ve takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -203,6 +233,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2014/5771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107124800)
+
 Mahkemece yapılan yargılama sonucunda, takibe konu 4 adet faturadaki malların davalıya teslim edildiğinin ve taraflar arasındaki işyeri devir sözleşmesi uyarınca iki adet çekin davalı tarafından davacıya verilip ödendiğinin tartışmasız olduğu, ancak davalı tarafın işyeri devri sözleşmesine göre teslim edilmeyen mallar olduğunu, bu nedenle çeklerle fazladan ödeme yapmış olduğunu beyan ettiği, davacının ise tüm malların devredildiğini, davaya konu faturadaki malların sonraki tarihte yapılan alım-satım ilişkisiyle ilgili olduğunu ileri sürdüğü, ancak davacının sözleşmedeki tüm malların teslim edildiğine dair herhangi bir belge ibraz edemediği, bu durumda sözleşmedeki teslim edilmeyen malların bedeline ilişkin ödemenin davalıya iadesi gerektiği, ancak sözleşmeyle ilgisi olmayan ve takibin konusunu oluşturan 4 adet faturanın bedeli olan 39.312,02-TL'nin 113.000-TL'lik çekin ödemesinden düşülmesi halinde dahi davalının davacıdan alacaklı olduğu, 4 adet fatura bedelinin takipten ve davadan önce ödenmiş olduğu gerekçeleriyle, davanın ve davalının tazminat isteminin reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 İtirazın iptali davaları, icra takibine sıkı sıkıya bağlı davalardandır. Davaya konu icra takibinde 4 adet faturaya dayanılmıştır. Dolayısıyla; davanın takip ve dava konusu yapılan bu faturalardaki alacakla sınırlı olarak uyuşmazlığın çözümlenmesi gerekmektedir. Dava konusu faturaların davalı defterlerinde kayıtlı olduğu toplanan delillerle sabittir. Her ne kadar davalı taraflar arasında işyeri satış sözleşmesi yapıldığını ve bu sözleşmeye dayalı edimlerini yerine getirdiğinden davacıya borcu olmadığını savunmuş ise de, davacı, dava konusu faturalardaki alacağın savunmada belirtilen sözleşme ile ilgisi olmayıp anılan sözleşme tarihinden sonraki mal satışından kaynaklandığını, nitekim dava konusu faturaların da sözleşme tarihinden sonra düzenlenmiş olduğunu iddia etmiş ve temyizinde de bu hususların mahkemece gözetilmemiş olmasının bozmayı gerektirdiğini belirtmiştir.
@@ -213,6 +245,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2014/3638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105779100)
+
 Sözleşmenin "ödeme şartları" başlıklı 6. maddesinde; alt yüklenicinin yaptığı işlerde dahil yüklenici her ay hakediş düzenleyip İstanbul Büyükşehir Belediyesine sunacaktır. Hak edişlerin İstanbul Büyükşehir Belediyesince Besa İnşaat ve Taahhüt Limited Şirketine ödenmesini müteakip alt yüklenici tarafından hakedişlere dahil edilen işlerin bedelinden yüklenicinin %10 danışmanlık bedeli düşülerek geri kalan kısmı alt yüklenicinin yaptığı çalışmaları için fatura karşılığında 5 gün içinde alt yüklenicinin banka hesabına ödenecektir, düzenlemesine yer verilmiştir. Davacı alt yüklenici eldeki davada, İstanbul Büyükşehir Belediyesi tarafından 4 ve 8 numaralı hak ediş tutanaklarına göre kendileri tarafından yapılan tesisat işlerinin hakedişe girmesine karşın iş bedelinin bir kısmı ile sözleşmeye dayalı olarak ödenmesi gereken fiyat farkının düzenlemiş oldukları faturaya rağmen ödenmediğini belirterek davalı aleyhine icra takibi başlattıklarını, takibe itiraz edilmesi nedeniyle durduğunu belirterek itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
 …
@@ -220,6 +254,8 @@ Sözleşmenin "ödeme şartları" başlıklı 6. maddesinde; alt yüklenicinin y
 SONUÇ: Yukarıda 1. bentte açıklanan sebeplerle davalı vekilinin sair temyiz itirazlarının reddine, 2. ve 3/a,b bentleri uyarınca diğer temyiz itirazlarının kabulüyle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/3593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107053600)
 
 Dava, bir adet faturadan doğan alacağın tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

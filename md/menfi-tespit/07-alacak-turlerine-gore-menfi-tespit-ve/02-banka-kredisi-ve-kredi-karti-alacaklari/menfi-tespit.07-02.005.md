@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/18837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487225900)
+
 Mahkemece, icra takibine konu alacağın dayanağı olan genel kredi sözleşmesinde davacının kefil olarak imzasının bulunmadığı, davacının kefil olduğu sözleşmenin yenilendiği ve başka kefillerin imzasıyla yeni bir kredi sözleşmesi imzalandığı, borcun bu yeni sözleşmeden kaynaklandığı gerekçeleriyle asıl davanın kabulüne, birleşen davanın reddine karar verilmiş, kararı taraflar vekilleri temyiz etmiştir.
 
 …
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalı-birleşen dav
 
 ## Yargıtay 17. HD 2011/1937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604588300)
+
 Dava, davacının bankaya yatırdığı paranın, bilgisi dışında hesabından alındığı iddiasına dayalı menfi tespit ve alacak istemine ilişkindir.
 
 …
@@ -43,6 +47,8 @@ Dava, davacının bankaya yatırdığı paranın, bilgisi dışında hesabından
 
 ## Yargıtay 19. HD 2010/8439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817126100)
+
 Mahkemelerin görevi kamu düzenine ilişkin olup resen gözetilerek dikkate alınır. 5464 Sayılı Yasadaki düzenlemeye göre kredi kartı hamili veya kredi kartına kefalet eden tarafından açılan davaların Tüketici Mahkemesinde görüleceği, banka tarafından açılan davanın ise genel yetkili mahkemelerde görülmesi öngörülmüştür. Hal böyle olunca kefil tarafından açılan menfi tespit davasının Tüketici Mahkemesinde banka tarafından açılan itirazın iptali davasının tefrik edilerek genel mahkemede görülmesi gerekirken, mahkemece yazılı şekilde itirazın iptali davasının Tüketici Mahkemesi sıfatıyla sonuçlandırılması doğru görülmemiştir.
 
 …
@@ -50,6 +56,8 @@ Mahkemelerin görevi kamu düzenine ilişkin olup resen gözetilerek dikkate al�
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı-birleştirilen davacı ... A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812786600)
 
 Davalı vekili, davacıların iddialarının doğru olmadığını, bankaya bir ödemede bulunulmadığı gibi ipoteğin fekkine dair bir yazının da davacılara verilmediğini bildirerek, davanın reddini savunmuştur.
 
@@ -64,6 +72,8 @@ Asıl davada davacı ... tarafından kredi kartı borcu nedeniyle menfi tespit i
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832032800)
 
 Davacı, davalı tarafından kuryeyle gönderilen kredi kartının kendisine teslim edilmediğini, kartı kullanmadığı için harcama bedellerinden sorumlu olmadığını, davalının harcama bedellerinin tahsili için başlattığı icra takibinden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -80,6 +90,8 @@ Dava kredi kartı harcamalarından dolayı borçsuzluğun tespitine ilişkin men
 SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının avukatlık ücreti ile ilgili 5. paragrafının ikinci satırında yazılı bulunan “798,88” rakamlarının hükümden çıkarılarak yerine “399,44” rakamlarının yazılmasına, hükmün düzeltilmiş bu hali ile ONANMASINA …
 
 ## Yargıtay 13. HD 2007/7544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842861100)
 
 Davacı, davalı bankadan aldığı kredi kartı ile harcama yaptığını, kart borcunu ödemesine rağmen hakkında icra takibi başlatıldığını ileri sürerek borçlu olmadığının tespitine karar verilmesini istemiştir.
 

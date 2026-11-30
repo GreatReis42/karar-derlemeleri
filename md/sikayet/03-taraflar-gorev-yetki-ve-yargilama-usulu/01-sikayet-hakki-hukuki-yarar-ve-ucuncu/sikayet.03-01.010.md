@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157328300)
+
 Temlik alacağının tahsili için ikame edilen dava neticesinde Mahkemece temliknamenin icra dosyasına sunularak kabul görmemesi halinde İcra Hukuk Mahkemesinde şikayet konusu edilebileceğinden dava yolu ile görülmesinde hukuki yarar bulunmadığından bahisle davanın usulden reddine karar verildiğini, dava konusu icra işlemi şikayeti değil temlik alacağının tahsiline ilişkin olduğunu, Mahkemece yanlış değerlendirme yapılarak konunun icra işlemine yöneltilip buna mecbur bırakılması anlamına gelen mahkeme kararı yanlış olup usul ve kanuna aykırı olduğunu, hak sahibi ister dava yoluyla isterse icra yoluyla hak talebinde bulunabileceğinden mahkemece önce İcra Hukuk Mahkemesine başvuru gerektiğine ilişkin tespit ve kararı yanlış olup hukukta böyle bir mecburiyet olmadığını ve davacının buna zorlanması hukuka ve hak arayışına aykırı olduğunu, dava dosyası kapsamından da anlaşılacağı üzere temlik alacağı sahibi müvekkilinin alacağını tahsil amacıyla netice itibariyle dava yoluna gittiğini, dosyada tüm deliller toplanmış ve davanın ispatlandığını davanın usulden reddi yanlış olup kararın kaldırılmasını ve davanın kabul edilmesi gerektiğini belirterek istinaf talep etmiştir.
 Dava, temlik bedelinin ödenmesi istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, 21/04/2009 tarihinde sürücüsü ve plakası tespit edilemeyen aracın sebep olduğu trafik kazasında dava dışı ...'nın yaralanması nedeniyle davalı aleyhine açtığı maddi tazminat davasının İstanbul 2.Asliye Ticaret Mhk.nin 2016/137 E. ve daha sonra 2021/285 E.sayısıyla devam edilerek davanın kabulü ve kesinleşmesi ile Adana ...İcra Dairesinin ...
 
@@ -34,6 +36,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## Ankara BAM 21. HD 2025/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131174100)
+
 Mahkemece; Tasfiye Halinde ... Halıcılık Tekstil Gıda İnşaat Oto Kiralama Elektrik Elektronik Turizm Pazarlama Sanayi ve Ticaret Limited Şirketinin 05/05/2023 tarihli genel kurul kararı ile tasfiye kapanışı yapılarak sicilden terkin edildiği, terkin edilen şirket hakkında İstanbul 5.
 
 …
@@ -42,6 +46,8 @@ Somut davada, dava dışı şirketin 05/05/2023 tarihli genel kurulunda tasfiye 
 İcra Hukuk Mahkemesi'nin 2023/77 esas sayılı dosyasıyla sınırlı olmak üzere ihyasına karar verilmesi gerektiği gözetilerek şirketin dava dosyası ile sınırlı olmak üzere ihyasına ve şirkete tasfiye memuru atanmasına karar verilmesi gerekirken ek tasfiyenin hangi konuda yapıldığı belirtilmeksizin, infazda tereddüt yaratacak şekilde karar verilmesinde isabet görülmemiştir.
 
 ## İzmir BAM 20. HD 2024/1761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102756500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı-borçluya da ödeme emri ve icra takibine dayanak çek suretinin usulüne uygun tebliğ edildiğini ve ..., kanunda belirtilen 5 gün içerisinde bir girişimde bulunmayarak çekteki imzanın kendisine ait olmadığı yönünde icra hukuk mahkemesine başvurmadığını yani davacı yanın imzanın kendisine ait olduğunu pek ala bilmekte olup bu sebeple de imzanın sahteliği hususunda ne icra hukuk mahkemesinde itiraz davası açtığını ne de imzanın kendisi tarafından atılmadığından bahisle ilgili kişi/kişiler hakkında suç duyurusunda bulunmadığını, davacının 9 yıl gibi çok uzun bir süre sonra çekteki imzanın kendisine ait olmadığı yönünden iddiada bulunması ve işbu davayı açmasında herhangi bir hukuki yarar ve iyi niyet bulunmadığını, çekte bulunan imzaların ismi yazan kişiler tarafından atıldığının esas olduğunu ve hamil konumunda bulunan müvekkili şirketin imzaların kime ait olduğu hususunu araştırma yükümlülüğünün bulunmadığını, davanın reddine karar verilmesini talep ettiği görülmüştür.
 

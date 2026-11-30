@@ -62,6 +62,8 @@ Yargıtay'ın yerleşik uygulamalarına göre icra takibinden sonra dava tarihin
 
 ## İzmir BAM 20. HD 2024/1476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089689900)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile dava dışı ... A.Ş ... Şubesi arasında imzalanan genel kredi sözleşmesine istinaden, davalı şirkete kredi açılıp kullandırıldığını, müvekkilinin bu genel kredi sözleşmesinin kefili olup ...
 
 …
@@ -87,6 +89,8 @@ Asıl davada davacı ... vekilinin, Birleşen İzmir 8. Asliye Hukuk Mahkemesi'n
 
 ## İstanbul BAM 43. HD 2024/1414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068046700)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Kur farkı alacağının fatura tarihi ile ödeme tarihi arasındaki farktan kaynaklanan alacak olduğundan ancak Türk Lirası olarak istenebileceği, nitekim davacının kur farkından kaynaklı olarak kur farkı faturası düzenlemediği, davacının Amerikan doları üzerinden icra takibi başlatıp alacak talebinde bulunmasının mümkün olmadığı,İİK.
 
 …
@@ -100,6 +104,8 @@ Maddesindeki ihtarlar yapılarak davacı ve davalıdan ticari defterlerinin ibra
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076173000)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava ve takip, yetki sözleşmesinde kararlaştırılmış olan mahkemede ya da icra dairesinde açılacağından taraflara arasında İstanbul Mahkemeleri ve icra daireleri yetkili kılındığı halde Bilecik İcra Müdürlüğü'nde takibin başlatıldığı anlaşılmıştır.
 
@@ -133,6 +139,8 @@ Diğer yandan itirazın iptali davalarında, usulüne uygun başlatılmış bir 
 
 ## İstanbul BAM 43. HD 2024/1216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065877500)
+
 Dava, ticari satım sözleşmesine dayalı bakiye alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.
 
 …
@@ -143,6 +151,8 @@ HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçes
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı ve davalı vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2024/1206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030037500)
 
 Tarafından, taraflar arasındaki sözleşmenin 10.2 maddesinde sözleşmenin, sona erme tarihinden 2 ay önce yapılacak ihbar ile fesih yapılabileceği, aksi halde işbu süre harici yapılan fesihlerin haksız olarak yapılması halinde son fatura bedeli kadar cezai şart bedeli ödeneceği kararlaştırılmış olmasına ve davalıların ekli cari hesap kayıtlarına göre yüklüce borçlarının olmasına rağmen Büyükçekmece ...Noterliğinin 07.09.2023 tarih ve ... yevmiye nolu ihtarname ile sözleşmenin tek taraflı haksız sonlandırıldığını, davalıların iddia ettiği fesih nedenlerinin haksız ve gerçekle bağdaşmadığı gibi, işbu iddialara ilişkin sözleşme süresince müvekkiline herhangi bir ihbar ve/veya uyarıda da bulunulmamış olduğunu, aslen davalılar üzerine düşen hizmet bedellerinin haksız olarak ödemekten kaçınmak amacıyla sözleşmeyi feshetmiş olduklarını, ancak müvekkilinin hak edişlerinin ödenmediğini, bunun üzerine sözleşmenin fesih tarihi itibariyle müvekkili davacının davalı nezdinde ekli cari hesap kayıtlarına göre doğan hizmet bedelleri alacaklarına istinaden Büyükçekmece ...
 İcra Müdürlüğünün ... esas sayılı dosyasında icra takibi açıldığını, davalılar tarafından icra takibine haksız olarak itiraz edilmiş olduğunu ve takibin durduğunu, bu nedenlerle öncelikle, dava sonuçlanıncaya kadar davalılrın mal varlıkları ve banka hesapları üzerine teminatsız /mahkemece takdir olunacak teminat karşılığında ihtiyati tedbir konulmasına, yapılan yargılama sonunda davanın kabulüne, davalıların Büyükçekmece ...İcra Müdürlüğünün ... esas sayılı takip dosyasına yapılan itirazın iptaline takibin devamına, alacağın likit olması da dikkate alınarak davalıların %20 icra inkar tazminatına mahkum edilmesine, yargılama giderleri ile ücreti vekaletin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir. Bakırköy 1. Asliye Ticaret Mahkemesi 06/02/2024 tarih, 2024/114 Esas, 2024/108 Karar sayılı "Davacının açtığı davada,mahkememizin görevli olmadığı anlaşılmakla;açılan davanın, HMK'nun 115/2.maddasi uyarınca aynı kanunun 114/1-(c) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden reddine, mahkememizin görevsizliğine" Kararı davalı ... Limited Şirketi tarafından istinaf edilmiştir.
@@ -156,6 +166,8 @@ HÜKÜM: Yukarıda açılanan nedenlerle: Davalılardan ... Site Yönetim Ve Dan
 
 ## İstanbul BAM 13. HD 2024/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048234800)
+
 TBK'nın 99. maddesinde "Konusu para olan borç Ülke parasıyla ödenir. Ülke parası dışında başka bir para birimiyle ödeme yapılması kararlaştırılmışsa, sözleşmede aynen ödeme veya bu anlama gelen bir ifade bulunmadıkça borç, ödeme günündeki rayiç üzerinden Ülke parasıyla da ödenebilir. Ülke parası dışında başka bir para birimiyle belirlenmiş ve sözleşmede aynen ödeme ya da bu anlama gelen bir ifade de bulunmadıkça, borcun ödeme gününde ödenmemesi üzerine alacaklı, bu alacağının aynen veya vade ya da fiilî ödeme günündeki rayiç üzerinden Ülke parası ile ödenmesini isteyebilir." Düzenlemesi bulunmaktadır. Maddenin son fıkrasında Ülke parası dışında, başka bir para birimiyle belirlenmiş para alacaklarının aynen ödenmesine imkan tanınmıştır. Bu yönüyle anılan madde , 818 sayılı Borçlar Kanunu'nun 83. maddesinden farklı bir düzenleme içermektedir. Gerçekten de 818 sayılı BK'nın 83. maddesinin son fıkrasında, "Yabancı para borcunun vadesinin ödenmemesi halinde alacaklı, bu borcu vade veya fiili ödeme günündeki rayice göre Türk Parası ile ödenmesini isteyebilir. " düzenlemesi bulunmaktaydı.
 İlk derece mahkemesince gerekçeli kararda belirtilen Hukuk Genel Kurulu kararı 818. sayılı BK'nın yürürlükte bulunduğu dönemde verilmiştir. Yargıtay 19. Hukuk Dairesinin 20.06.2013 tarih ve 2013/7875 - 11547 E- K sayılı kararı da benzer niteliktedir. Bu kararlardan sonra TBK'nın 99. maddesi ile getirilen düzenleme dikkate alındığında, döviz alacağının aynen ödenmesinin talep edilebileceği anlaşılmaktadır. Bu durumda davacı, fatura ve sözleşmedeki kayıt nedeniyle aynen ödeme talep edebilir. İİK'nın 58. maddesindeki düzenleme, icra takip harcın belirlenmesine ilişkin olup UYAP ortamında başlatılan takiplerde harcın sistem tarafından otomatik olarak hesaplanıp tahsil edildiği anlaşılmaktadır. Takip bu nedenle geçerli olduğundan, Mahkemece işin esası incelenerek bir karar verilmesi gerekir. İlk derece mahkemesince dava şartı yanlış değerlendirilerek karar verildiğinden, istinafa konu kararın HMK'nın 353/1.a.4 maddesi uyarınca kaldırılmasına dair aşağıdaki karar verilmiştir." şeklindedir . İstanbul BAM 14.
 Hukuk Dairesi'nin gerekçesinde de belirttiği üzere, Mahkeme kararında yer verilen Hukuk Genel Kurul Kararı ve sonrasında bu doğrultuda verilen Yargıtay Daire kararlarından sonra TBK'nın 99. maddesi ile getirilen düzenleme dikkate alındığında, döviz alacağının aynen ödenmesinin talep edilebileceği anlaşılmaktadır. Bu durumda davacı, fatura ve sözleşmedeki kayıt nedeniyle aynen ödeme talep edebilir. İİK'nın 58. maddesindeki düzenleme, icra takip harcın belirlenmesine ilişkin olup UYAP ortamında başlatılan takiplerde harcın sistem tarafından otomatik olarak hesaplanıp tahsil edildiği anlaşılmaktadır. Takip bu nedenle geçerli olduğundan, Mahkemece işin esası incelenerek bir karar verilmesi gerekirken dava şartı yanlış değerlendirilerek yukarıdaki şekilde karar verilmesi yerinde görülmemiştir.Kaldı ki; davaya konu takip talebinde ve ödeme emrinde 30.532,60 USD yabancı para alacağının Türk Lirası karşılığı gösterilmemiş ise de takip talebi ve ödeme emrinde yabancı para ( 30.532,60 US) talebi yanında 516.264,79 TL. Alacak talebininde bulunduğu, TL.
@@ -164,6 +176,8 @@ Alacak talebine de borçlunun itirazı üzerine 516.264,79 TL. ile 30.532,60 USD
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 1. Asliye Ticaret Mahkemesi'nin 22/02/2024 tarih ve 2023/611 Esas - 2024/114 Karar sayılı kararının HMK'nın 355, 297 353/1-a4 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2024/1004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015575900)
 
 Somut olayda ; yukarıda da açıklandığı üzere taraflar arasında ,adi ortaklık ilişkisi bulunduğu,icra takibinin dayanağının ise "cari hesap alacağı " olarak gösterildiği görülmektedir. Bilirkişi kurulunca raporda "davacının alacağını davalı ile arasındaki adi ortaklık sözleşmesine dayalı olarak ileri sürmeye imkanı bulunmakla birlikte, cari hesaba dayalı olarak açılan itirazın iptali davasında bu hususun incelenmesinin davanın niteliğine uygun olmadığı" şeklinde yapılan değerlendirme ve görüşün davanın niteliğine uygun düşmediği açıktır.Zira ;bir ortak tarafından adi ortaklığa ilişkin olarak, kar payının talep edilmesi; aynı zamanda ortaklığın feshini ve tasfiyeyi de kapsar.
 Bu sebeple ;uyuşmazlık, bu bağlamda değerlendirilip, çözüme kavuşturulmalıdır.O halde ; taraflar arasında adi ortaklık ilişkisinin bulunduğu şeklinde hukuki ilişki tesbit edilmekle ;davanın niteliği,dosya kapsamı ,taraf beyanlarına göre; davacının davalıdan varsa tasfiye alacağının, adi ortaklık hükümlerine göre, üçüncü kişiye yapılan satışlar sonucu elde edilen bedel ile tarafların maliyetleri dikkate alınarak yapılacak hesaplama sonucu ortaya çıkabilecektir.Ayrıca ,fesih protokolü ile yükümlenilen ve yerine getirildiği tesbit edilen hususların da tasfiyede dikkate alınması gerekecektir.Bu durumda, mahkemece; 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanununun 620 ve devamı maddelerinde düzenlenen adi ortaklık hükümleri dikkate alınmalı, Türk Borçlar Kanununun 642.madde ve devamı hükümlerine göre tasfiye işlemi gerçekleştirilmelidir. Zira, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun 1.maddesine göre;

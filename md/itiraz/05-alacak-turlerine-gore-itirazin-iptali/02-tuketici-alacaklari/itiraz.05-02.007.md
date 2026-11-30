@@ -112,6 +112,8 @@ Somut olayda; davacı, kaçak elektrik tüketim bedelinden kaynaklı olarak dava
 
 ## İstanbul BAM 3. HD 2026/1006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203100000)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili firmanın 01.01.2011 tarihinde işyerini kiraladığını, işyerinin bulunduğu sanayi bölgesindeki transformatörün 11 tane fabrikaya enerji verdiğini ve trafonun gücü yetmediği için talep etmesine karşın müvekkili firma ile sözleşme yapılmadığını ve sayaç takılmadığını, müvekkilinin işyeri dahil olmak üzere üç işletmenin (..., ... ve ... işletmlerinin) ...
 
 …
@@ -120,6 +122,8 @@ b) Doğru tüketim kaydetmediğinin tespit edilmesi halinde, 3) (1) ve/veya (2) 
 usule uygun bulunmuştur.
 
 ## İstanbul BAM 3. HD 2026/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203083400)
 
 Davalı vekili cevap dilekçesinde özetle; davacı şirketin sözleşmede belirlenmiş olan ve kendisinin edimi olan hiç bir indirim ve faydalanmadan davalı şirketi yararlandırmadığını, davacı şirketin mevcut sözleşme uyarınca aboneliği gereği davalı şirketten genel dağıtıcı olan ... fiyatlandırması üzerinden %20 oranında indirim yapacağını taahhüt ettiğini, bu indirimi hiç bir fatura döneminde yapmadığını, davalı şirketin kendi yaptığı araştırmada ödenen faturaların ... fiyatlandırmasından % 20 oranında fazla olduğunu tespit ettiğini, davacı şirket ile iletişime geçildiğini, davacı şirket her seferinde bu hatanın düzeltileceği taahhüdünde bulunduğunu, bu taahhüdün hiç bir zaman yerine getirilmediğini, buna ilişkin tüm başvuru ve kayıtların davacı şirketin sesli başvuru sisteminde kayıtlı olduğunu, davalı şirketçe söz konusu sözleşme davacının edimini ifa etmemesi sebebiyle haklı nedenle feshedildiğini, davacının iddia ettiği gibi herhangi bir haksız fesih söz konusu olmadığından davalıya bu sebeple borç atfedilmesinin usul ve yasaya aykırı olduğunu belirterek; davanın reddine karar verilmesini talep etmiştir.
 
@@ -164,6 +168,8 @@ Somut olayda; davacı tarafça, yurtdışı gezi hizmeti satın alan davalının
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul Anadolu .... Asliye Ticaret Mahkemesi'nin 2020/... E. 2021/.... K. sayılı .../11/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.3 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2026/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202875500)
 
 Davalı tarafça davaya cevap verilmemiştir.
 

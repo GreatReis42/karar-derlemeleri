@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169996500)
+
 Sanayi Ticaret ve Pazarlama A.Ş. arasında Finansal Kurumlar Birliği nezdinde 02.01.2018 tarih ... tescil numarası ile tescilli 29.12.2017 tarihli ... sözleşme numaralı finansal kiralama sözleşmesinin akdedilmiş olduğu, sözleşmenin müteselsil kefil sıfatıyla diğer davalı ... tatafından imzalandığı, müteselsil kefilin sorumlu olduğu azami kefalet tutarının 180.942,33 'tl olarak belirlenmiş olduğu, davacı şirketin ticari defterlerinde; davalı kiracının, davacıya takip tarihi olan 09.06.2021 tarihi itibariyle temerrüt faizi hariç; 668,64 tl sigorta borcu bulunduğu, rapor içerisinde açıklandığı üzere, davacı şirketin takip tarihi itibariyle davalılardan 668,64 TL asıl alacak + 13.634,40 TL akdi faiz alacağı olmak üzere toplam 14.303,04 TL talep edebileceği bildirilmiştir.Bilirkişi raporunun davacı ticari defter kayıtları sözleşme hükümleri ve dosya kapsanı değerlendirilerek denetime elverişli ve gerekçeli düzenlendiği hükme esas alınmasında bir isabetsizlik bulunmadığı görülmüştür. Davacı ...Ş. ile davalı ...
 Sanayi Ticaret ve Pazarlama A.Ş. arasında 29.12.2017 tarihli finansal kiralama sözleşmesinin imzalandığı, diğer davalı ...’un da bu sözleşmeye müteselsil kefil sıfatıyla imza attığı, sözleşme kapsamında bir adet 2017 model pet şişirme makinesi alındığı, ancak davalı şirketin ödeme planındaki borçlarını ödememesi nedeniyle Beyoğlu 24.
 
@@ -44,6 +46,8 @@ Antalya Banka Alacakları İcra Müdürlüğü'nün ... Esas sayılı dosyasın�
 
 ## İstanbul BAM 45. HD 2025/1004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169928700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; ''...davalının davacı kooperatif üyesi olduğu, davacı kooperatif genel kurulunca üyelerin aidat ödemesine karar verildiği, genel kurul kararlarının usulüne uygun yapıldığı, davalı tarafından aksi iddia edilmiş ise de bu hususta genel kurul kararının iptaline ilişkin herhangi bir dava açılmadığı ve genel kurul kararının geçerli olduğu, davalının kooperatifte bulunan taşınmazı devretmesi nedeniyle aidat borcundan sorumlu olmayacağı şeklindeki savunmasına da itibar edilemeyeceği, zira taşınmaz devri ile üyeliğin son bulmayacağı ve davalının sorumluluğunun devam edeceği, hükme esas alınan denetime elverişli bilirkişi raporunda da davalının 20.816,00 TL asıl alacak 8.755,92 TL işlemiş faiz borcu olduğunun belirlendiği anlaşıldığından, bu değer üzerinden davanın kısmen kabulüne karar verilmiş, davalının itirazının haksız olduğu ve alacağın likit olduğu anlaşıldığından %20 icra inkar tazminatına hükmedilmiştir."
 
 …
@@ -63,6 +67,8 @@ binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/
 
 ## İstanbul BAM 14. HD 2025/957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151004800)
+
 …
 
 :Dava, davacı banka tarafından davalı asıl kredi borçlusuna kullandırılan kredi borcunun, asıl borçlu ve müteselsil kefillerden tahsili için başlatılan ilamsız takibe yönelik itirazların İİK'nın 67. maddesi uyarınca iptali ve inkâr tazminatının tahsili istemlerine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.
@@ -77,6 +83,8 @@ Birinci fıkrada, hâkimin tarafların talep sonuçları ile bağlı olduğu ve 
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2025/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160443000)
 
 Davalılar vekili cevap dilekçesinde özetle; davalı şirketin herhangi bir borcu bulunmadığını, işleyecek ve işlemiş faize ve faiz oranına da itirazda bulunulduğunu, davacı tarafın talep ettiği faizin fahiş olduğunu, davacı tarafın iddiasının aksine %20ı oranında icra inkar tazminatı şartlarının oluşmadığını, davalıların dava konusu alacaklardan kaynaklı herhangi bir borcunun mevcut olmadığını, hesap kat ihtarının usulune uygun gönderilmediğinden verilen sürenin yasaya aykırı olduğunu, talep edilen temerrüt faizinin fahiş olduğunu, kefalet sözleşmesinin bağımsız ayrı bir sözleşme olup, huzurdaki davada da kefalet sözleşmesinin ticari niteliği bulunmadığını, dolayısıyla huzurdaki davada TTKnın faize ilişkin ilgili hükümlerinin uygulanma alanı olmadığını, çek yapraklarıyla ilgili keşide tarihi, bedeli, ibraz edilip edilmediği ve sair hususların açıklanmamış olup bu bedellerin tamamına itiraz ettiklerini, kefiller yönünden genel kredi sözleşmesinde kefilin sorumlu olduğu bedelin ne kadar olduğunun açıklanmadığı gibi kefaletin düzenlenmesine dair maddenin MKmaddesi ve BKnun 484.maddesi ve Yargıtay kararları gereğince geçerliliğinin de araştırılması gerektiğini, davacı tarafın
 taleplerinin haksız olduğunu beyanla, haksız davanın reddine karar verilmesini talep etmiştir.
@@ -94,6 +102,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KAB
 …
 
 ## İstanbul BAM 45. HD 2025/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165878300)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "...Somut olayda davalı tarafın da ticari defterlerini incelenmek üzere sunduğu, dava konusu icra takip dayanağı hesap ilişkisinin 2018 ve 2019 yıllarındaki faturaların her iki tarafın ticari defterlerinde kayıtlı olduğu ve birbiriyle örtüştüğü, faturalar karşılığında mal veya hizmet verildiğine ilişkin ispat yükünün davacı tarafça yerine getirildiği, bu kez ispat yükünün davalı tarafa geçtiği dosya kapsamında davalının ispat yüküne ilişkin somut bir delil bulunmadığı HMK 222/3.
 
@@ -115,6 +125,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı tarafın istina
 
 ## İstanbul BAM 43. HD 2025/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158835200)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Tarafların uyuşmazlığının halli için dosyanın mali müşavir bilirkişiye tevdine karar verilmiş, bilirkişi, 16.06.2021 tarihli raporunda özetle; davacı tarafın davaya konu irsaliyeli faturalar muhteviyatı malların davalıya teslim edildiğini ispat etmesinin gerektiğini, aksi takdirde davaya konu alacak tutarına hak kazanamayacağı ve mevcut şekliye takibin devamına imkan olmadığını, davacı ve davalının bağlı bulundukları Vergi Dairelerine verdikleri 2016-2020 yıllarına ait BA-BS Form bildirimleri yönünden birbirlerini teyit ettiğini, davacının 23.09.2016 tarih ...
 
 …
@@ -127,6 +139,8 @@ Diğer yandan davalı tarafça icra takibinde yer alan işlemiş faizin talep ed
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2025/843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176584100)
 
 Davacı vekili tarafından verilen dava dilekçesinde özetle; Müvekkili tarafından davalı şirket adına 17.03.2022 tarihli 1.108.000,00 TL bedelli, 13.04.2022 tarihli 554.000,00 TL bedelli, 13.06.2022 tarihli 3.316.570,86 TL bedelli e-faturaları düzenlemiş olduğunu, faturaların davalıya tebliğ edilmiş olduğunu, davalı şirket tarafından faturalara itiraz edilmediğini, davalı şirketin ödeme yükümlülüğünü yerine getirmemesi üzerine müvekkili şirketin 295.695,98 TL bakiye alacağına kavuşmak için Ankara 16.
 

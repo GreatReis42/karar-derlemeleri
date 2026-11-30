@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Konya BAM 5. HD 2026/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199265500)
+
 Davacılar vekili dava dilekçesinde özetle; davalı ........'ın müvekkilleri ........ ve ........'in kızları, diğer müvekkillerinin kardeşi olan ........'ın ameliyatı sırasında komplikasyon yönetiminde tıbbi hata sonucu ölümüne sebebiyet verdiğini, olay neticesinde Konya .... Asliye Ceza Mahkemesinin ...
 
 …
@@ -35,6 +37,8 @@ Adli Tıp İhtisas Kurulunun 30/10/2019 tarihli raporunda, davalı hekime kusur 
 olarak nitelendirildiği belirtilmiştir. Anılan her üç raporda da ölüm nedenin laparoskopik over kist eksizyonu ameliyatı sırasında gelişen büyük damar yaralanmasına bağlı iç kanama ve gelişen komplikasyonlar sonucu meydana gelmiş olduğu anlaşılmıştır.
 
 ## Adana BAM 9. HD 2026/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194864900)
 
 Davacı vekili dava dilekçesi ile; davalı taraf aleyhine belirsiz alacak ve manevi tazminat davası açtığını, ..., 06.02.2012 tarihinde davalı ... tarafından ...Devlet Hastanesi Ortopedi bölümünde ameliyat edildiğini, ameliyattan sonra davacının rahatsızlığı azalacağına arttığını, ameliyat sırasında davacının sinirlerine zarar verilmesi nedeniyle davacı, GATA'da 2 kez operasyon geçirdiğini ancak sağlığına kavuşamayınca görevli olduğu TSK tarafından 06.03.2014 tarihinde görev yapamaz kararı verildiğini, yaşadığı olaylar nedeniyle depresyona giren davacıda intihar eğilimi geliştiğini, davalı doktorun ağır kusurlu hatası nedeniyle davacının çalışamaz duruma düşmüş ve büyük manevi sıkıntı yaşadığını, diğer davalı ... şirketi ... numaralı poliçe ile Tıbbi Kötü Uygulamaya İlişkin Mali Sorumluluk Sigortasıyla davalı doktoru sigortaladığını, davalının sigorta teminatı nedeniyle zarardan sorumlu olduğu ileri sürülerek davacı ... için maddi tazminat istemi yönünden fazlaya ilişkin haklar saklı olmak üzere 5.000,00.TL ve 200.000,00.TL manevi, davacı eş Sibel için 50.000,00.TL manevi davacılar ..., ... ve ... için ayrı ayrı 15.000,00.TL manevi tazminatın müteselsil olarak davalılardan tahsiline
 karar verilmesini talep etmiştir.
@@ -51,6 +55,8 @@ Somut olayda; davacılardan ...’nın başvurusu üzerine ... Devlet Hastanesin
 
 ## İstanbul BAM 9. HD 2025/2221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185559700)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -64,6 +70,8 @@ Davacılar vekili, davalı ... Sigorta A.Ş. ve davalı ... vekili vekilinin yuk
 
 ## İstanbul BAM 12. HD 2025/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179029800)
+
 GEREKÇE VE SÜREÇ :Davacılar vekilinin istinaf başvurusu Dairemizin 2023/2231 Esas, 2023/1987 Karar sayılı ilamı ile; "Somut olayda; davacı annenin Bucak Devlet Hastanesinde gebeliği boyunca kontrollerinin yapıldığı,anne Dilara ...’un 04/10/2019 tarihinde yapılan ikili tarama testi sonuçlarında; Kombine risk \<1:10000 Cut off değerinin altında, Yaş riski 1:966, Trisomy 13/18+NT \<1:10000 Cut off değerinin altında şeklinde raporlandığı, kişinin 15/03/2020 tarihinde doğum yaptığı, doğan bebeğe daha sonra Down Sendromu teşhisi konulduğu anlaşılmaktadır.
 Hasta kayıtlarının incelenmesinde tıbbi kayıtlar arasında hasta tarafından imzalanmış herhangi bir onam formu yer almadığı, dosyadaki mevcut tıbbi kayıtlardan hastanın genetik hastalıklar konusunda bilgilendirildiğine dair yazılı bir belge (aydınlatma formu) düzenlenmediği, bu durumda davacı annenin, uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskleri konusundaki bilgilendirmenin, davalının sigortalısı olan dava dışı uzman doktorlar tarafından davacı hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılmadığı, bu şekilde aydınlatma yükümlülüğünün mevzuata ve usule uygun şekilde yerine getirildiğinin ispatlanamadığı sonucuna varılmıştır.
 
@@ -72,6 +80,8 @@ Hasta kayıtlarının incelenmesinde tıbbi kayıtlar arasında hasta tarafında
 Davacılar vekilinin istinaf başvurusunun kabulüne; İstanbul 4. Asliye Ticaret Mahkemesi'nin 2020/419 Esas - 2023/140 Karar sayılı 21/02/2023 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davacıların maddi ve manevi tazminat davasının reddine" İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 615 …
 
 ## İstanbul BAM 13. HD 2025/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135322300)
 
 Bu durumda hekim üçlü tarama testi sonucunda elde edilen sonucu kesin tanı için başvurulabilecek yöntemleri, bu yöntemlerin risklerini, yukarıda açıklanan mevzuat hükümleri gereğince ve üsülünce anneye açıklamalı, onu aydınlatmalıdır..." denilerek davacı annenin tarama testleri sonuçlarının anlamı, down sendromunu tespitte kesin olup olmadığı ve bu arada down sendromunu kesin olarak tespit eden kesin tanı yöntemleri ve riskleri konusunda aydınlatma yapılması gerektiğinin ayrıntılı olarak belirlendiğini;Yargıtay 11. HD'nin mahkemenin yarattığı “genel bilgilendirme” kavramını değil yöntemler, riskler, sonuçlar konusunda “ayrıntılı bilgilendirme" kavramını benimsediğini, ömür boyu down sendromlu sakat bir çocuk sahibi olmak konusunda karar verirken şüphesiz ebeveynin down sendromunun ne olduğu, bunu tespit eden testler, kesin olarak tespit eden testler ve down sendromunun saptanması halinde süreye bağlı olmaksızın gebeliğin sonlandırma imkânı olup olmadığını bilmeksizin doğru karar verebileceğinden söz edilemeyeceğini;İstanbul Bölge İstinaf Mahkemesi Mahkemesi 12.
 Hukuk Dairesi kararlarının da aydınlatmanın genel değil ayrıntılı olarak yapılması gerektiği ilkesini benimsemiş durumda olduğunu, Dairenin 2021/920 Esas, 2022/327 Karar sayılı 04/03/2022 tarihli kararı ve yine aynı dairenin 2021/630 Esas, 2022/350 Karar sayılı 03/03/2022 tarihli kararında; “...Diğer bir ifade ile dosyadaki mevcut tibbi kayıtları yaptırması istendiği, ancak hastanın Down sendromu konusunda bilgilendirildiğine dair yazılı bir belge (aydınlatma formu; düzenlenmediği anlaşılmaktadır.
@@ -89,6 +99,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacıların istinaf başvurusunun 6
 
 ## Konya BAM 3. HD 2025/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129766800)
+
 Davalı vekili 20.01.2023 tarihli cevap dilekçesinde özetle; davalı, davanın yetkisizlikten reddini talep etmiş ve davacı tarafın delillerinin taraflarına tebliğini istemiştir. Müteveffa ...'ın vefatı ile dava konusu kaza arasında illiyet bağı kurulamadığını, bu sebeple davanın reddini talep etmiştir.
 
 …
@@ -96,6 +108,8 @@ Davalı vekili 20.01.2023 tarihli cevap dilekçesinde özetle; davalı, davanın
 Somut olayda; davacının desteği olan ... hakkında ATK 1. Adli Tıp İhtisas Kurulu raporunda kaza ile ölüm arasında illiyet bağı olduğu belirtildiğinden, davalı sigortanın kaza ile ölüm arasında illiyet bağının tam olmadığı ve yarışan illiyetin söz konusu olduğu itirazları yerinde değildir. Ancak diabet, KOAH, koroner arter rahatsızlıkları bulunan destekte ölümün mevcut hastalıklara ilaveten trafik kazasına bağlı yaralanma sonucu gelişen çene kemiği, 3.bel omur kırığı ve gelişen komplikasyonlar neticesinde meydana geldiği belirtilmiştir. Desteğin ölümüne kaza dışındaki hastalıkların da etki ettiği anlaşılmasına göre davacı yönünden hesaplanan tazminattan 6098 sayılı TBK'nın 51. maddesi gereği hakkaniyet indirimi yapılması (benzer Y.4.HD'nin 2022/15021 E.- 2023/8159 K.sayılı kararı) gerektiği, yapılacak indirimin yargıtay kararları çerçevesinde %20 oranında olacağı anlaşılmakla, itirazın kabulü gerekmiştir.
 
 ## Adana BAM 3. HD 2024/2671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084087300)
 
 Davalı ... vekili cevap dilekçesinde özetle; dava dilekçesinde davacı tarafın müvekkili hakkında ileri sürdüğü iddiaların gerçekle uzaktan yakından hiçbir ilgisi bulunmadığını, öncelikle zamanaşımı itirazında bulunduklarını, davacı, davacı tarafın yapılan ceza yargılamasında şikayetçi olmadığını beyan etmiş bulunduğundan manevi tazminat davası açma hakkı bulunmadığını, kazanın oluşumunda müvekkilinin hiçbir kusurunun bulunmadığını, her ne kadar kaza tutanağında müvekkiline de tali kusur izafe edilmiş ise de bu tespiti kabul etmediklerini, kaza tutanağında müvekkiline atfedilen kusurun davacının uğradığı zarara neden olan kusur olmadığını, kazanın oluşumuna asıl etkenin davacının direksiyon hakimiyetini kaybederek spin atması olduğunu, bunun sonucunda davacının refüje çıkarak direğe çarptığını, davacının yaralanmasının bu anda gerçekleşmiş olduğunu, müvekkilinin ise davacıya çarpmamak için manevra yaparak kendisinin de refüje çıktığını, ancak davacının aracına çarpmasının söz konusu olmadığını, bu halde davacının tamamı ile kendi kusuru nedeni ile yaralanmış olduğunu, müvekkilinin aracı arkadan geldiğini ve davacı aracına müdahalesi bulunmadığını, bu nedenle kusur durumunun tam
 anlamı ile tespiti için Adli Tıp Kurumu Trafik İhtisas Dairesinden veya Karayolları Fen Heyetinden kusur raporu alınmasını gerektiğini, davacının Adli Tıp Kurumu 3.
@@ -109,6 +123,8 @@ anlamı ile tespiti için Adli Tıp Kurumu Trafik İhtisas Dairesinden veya Kara
 Bu raporda da, osteomiyelitin tedavisi mümkün bir kırık komplikasyonu olduğu, tedavi edilmesi durumunda maluliyetinin yeniden değerlendirilmesinin uygun olacağı görüşü bildirilmiştir. Kazanın gerçekleşme tarihinin 2010 yılı olduğu her iki rapor düzenlenme tarihleri arasında yaklaşık 2 yıl geçmesine rağmen bir iyileşme sağlanmadığı da dikkate alında, ilk derece maskesince davacının kalıcı maluliyetten kaynaklı maluliyet oranının %59 olarak kabul edilmesi yerinde görülmüştür.
 
 ## Ankara BAM 35. HD 2024/1590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097310600)
 
 Davacı ... vekili dava dilekçesinde; davalılardan ...'nin ... plakalı aracı ile kırmızı ışık ihlali yaparak karşıdan karşıya geçmeye çalışan davacıya çarptığını, çarpma neticesinde davacıda ağır yaralamalar ve kırıklar oluştuğunu, davacının bu yaralanmalar ve kırıklar nedeniyle 40 seans ozon tedavisi gördüğünü, 65 gün hastanede yattığını, refakatçi bulmak zorunda kaldığını, davacının halen iyileşemediğini, bu olay nedeniyle Eskişehir 3.
 
@@ -131,6 +147,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1.
 
 ## Ankara BAM 26. HD 2024/1555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100915900)
+
 Davalı ... ... AŞ vekili, kazaya karışan ... plakalı aracın 24.08.2009 - 24.08.2010 tarihleri arasında ZMMS poliçesi ile davalı şirkete sigortalı olduğunu, dava zamanaşımının dolduğunu, davacı tarafın başvurusu üzerine 05.05.2014 tarihinde %3 maluliyet %75 kusur oranına göre 6.105 TL tazminat ödemesi yapıldığından ibraname nedeniyle sorumluluklarının kalmadığını, aksi halde kusur ve maluliyet yönünden ATK’dan ,bakiye zarar yönünden aktüer bilirkişiden rapor alınmasını, avans faiz talebinin yerinde olmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -152,6 +170,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi gereğince ES
 
 ## Ankara BAM 26. HD 2024/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095219200)
+
 Davacılar vekili, 19.03.2020 tarihinde davalılardan ... Kargo Yurtiçi Yurtdışı Taşımacılık AŞ' nin çalışanı davalı sürücü ...' nın idaresindeki, davalı ... Sigorta AŞ nezdinde zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacıların desteği yaya ...'a çarparak ölümüne sebebiyet verdiğini belirterek, kısmi dava olarak, davacı eşi ... için 1.000TL destekten yoksun kalma tazminatının davalılardan müştereken ve müteselsilen tahsili, davacı eş için 35.000,00 TL, diğer davacılar için ayrı ayrı 13.000,00 TL olmak üzere 113.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen olmak üzere, kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş, yargılama sırasında destekten yoksun kalma tazminat talebini 124.124,66TL’ye artırmıştır.
 
 Davalı sigorta vekili, dava öncesi dava şartı arabuluculuğa başvurulmadığını, ve ayrıca davacı tarafın Karayolları Trafik Kanunu gereğince usulü yükümlülüğü olan başvuru şartını eksiksiz olarak yerine getirmeksizin dava açıldığından davanın usulden reddi gerektiğini, Anayasa Mahkemesi' nin 17.07.2020 tarihli ve E.2019/40; K.2020/40 sayılı Kararı ile iptal edilen maddelerin işbu uyuşmazlık bakımından dikkate alınmaması gerektiğini, davayı kabul manasına gelmemek kaydıyla kusur oranı tespiti bakımından dosyanın ATK trafik ihtisas dairesine gönderilmesini, müteveffanın gelirinin resmi belgelerle kanıtlamasını, aksi takdirde asgari ücret üzerinden hesaplama yapılmasını, davacının kaza sebebiyle elde ettiği gelir ve tazminatların mahsubunu, re'sen gözetilecek müterafik kusurun tespiti halinde hesaplanan tazminattan indirim yapılması gerektiğini, ZMSS poliçesinin gerçek ve doğrudan olan zarar kalemleri için teminat verdiğini, davacı tarafın taleplerinin bu kapsamında değerlendirilmesi gerektiğini, davalı şirketin sorumluluğunun teminat limitiyle sınırlı olduğunu, faiz başlangıç tarihinin dava tarihi, türünün yasal faiz olması gerektiğini belirterek davanın reddini talep etmiştir.
@@ -166,6 +186,8 @@ Ankara Cumhuriyet Başsavcılığı'nın 2020/66245 soruşturma sayılı dosyas�
 
 ## İzmir BAM 11. HD 2024/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051506200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, Ege Üniversitesi Adli Tıp Ana Bilim Dalı tarafından hazırlanan raporda davacının %44 oranında sürekli iş göremezliğinin oluştuğunun tespit edildiği, trafik bilirkişisinden alınan 24/01/2021 tarihli raporda kazanın meydana gelmesinde dava dışı sürücü ...'ın KTK'nın 47/1-B maddesini ihlal etmesi nedeniyle tam kusurlu olduğunun tespit edildiği, aktüerya bilirkişisi ... tarafından düzenlenen 28/04/2021 tarihli ayrıntılı ve gerekçeli bilirkişi raporunda, davacının 6.016,63 TL geçici iş göremezlik ve 219.368,53 TL sürekli iş göremezlik zararının oluştuğu, davacı tarafça daha önce açılan İzmir 1.
 
 …
@@ -179,6 +201,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 45. HD 2024/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077385300)
+
 Sigortalılara ömür boyu yenileme garantisi verilmiştir.Poliçe özel şartlarında "Teminat Dışı Kalan Haller" başlıklı 13.maddesinde; ....Poliçe başlangıç tarihinden önce varolan ve beyan edilmeyen mevcut rahatsızlıklar/hastalıklar ile ilgili (tanı ve/veya tedavi yapılmış olsun olmasın) her türlü sağlık gideri,B.Poliçe başlangıç tarihinden sonra belirlenmiş olsa dahi doğumsal (Konjenital) anomali ve hastalıklar, genetik hastalıklar ve her türlü genetik hastalık/durum araştırılması, taranması ile ilgili tetkikler (kabul edilen hamilelik takibi hariç) büyüme ve gelişme bozukluklan, 18 yaşından önceki kasık fıtığı, mevcut sakatlıklar ve komplikasyonları, her türlü omurga eğrilikleri (kifoz, skolyoz gibi), yapısal bozukluklara (septum deviasyonu, nazal valv yetmezliği, hallux valgus gibi) obeziteye ilişkin tanı, tedavi komplikasyon ve kontrol giderleri..." teminat kapsamı dışında olduğu belirtilmiştir.Somut olayda ihtilaf; davalı tarafından poliçe kapsamında olmadığı gerekçesiyle reddedilen tedavi giderlerine konu hastalığın "doğumsal anomali, doğuştan gelen hastalık" olup olmadığı, bu nitelikte ise poliçe özel şartları gereği teminat kapsamında olup olmadığı, hastalığın hangi tarihte
 teşhis edildiği, davalı ... şirketi tarafından daha önce ödemesi gerçekleştirilen tedavi giderleri ile dava konusu tedavi giderlerinin aynı hastalığın tedavisi için yapılan giderler olup olmadığı, aynı hastalıktan kaynaklanan tedavi giderleri ise davalı tarafça söz konusu tedavi giderlerinin daha önceki tarihlerde karşılanmasına rağmen sonradan ödeme talebinin reddedilmesinin dürüstlük kuralına aykırılık teşkil edip etmediği yada sigorta şirketi yönünden lütuf ödemesi olup olmadığı, dava konusu tedavi giderlerden poliçe gereği davalının sorumlu olup olmadığı noktalarında toplanmaktadır. Kalp ve damar cerrahisi uzmanı Opr. Dr. ...., banka ve sigortacılık öğretim üyesi Doç. Dr. ...ve hukuk fakültesi öğretim üyesi Doç. Dr. ... tarafından düzenlenen 01/04/2016 tarihli bilirkişi heyet raporunda;
 
@@ -187,6 +211,8 @@ teşhis edildiği, davalı ... şirketi tarafından daha önce ödemesi gerçekl
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 2014/223 E. 2021/122 K. Sayılı 08/02/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2024/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020211600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece "04/12/2016 tarihinde meydana gelen ve davacının yaralanması ile sonuçlanan trafik kazasının oluşumunda davalı sigorta şirketine sigortalı ... plaka sayılı hususi otomobil sürücüsü ...'ın %75 oranında asli kusurlu olduğu, yaya ...'un ise %25 oranında tali kusurlu olduğu, yaya ...'ın ise kazaya etken kural ihlalinin olmadığı, davacı vekilince her ne kadar davacının 04/12/2016 tarihinde meydana gelen trafik kazasında yaralanması ve tedavisinin devamında meydana gelen komplikasyonlar nedeniyle ex olduğu belirtilmiş ise de; ... Şehir Hastanesinden celp edilen bilgi ve belgeler ve hekim görüşüyle, .... ... ...'nin görüş yazısı ile ...
 

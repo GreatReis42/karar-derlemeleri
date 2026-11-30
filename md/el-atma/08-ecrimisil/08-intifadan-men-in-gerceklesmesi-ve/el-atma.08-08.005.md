@@ -315,7 +315,7 @@ SONUÇ : Davacı vekilin karar düzeltme isteminin KABULÜNE, Dairemizin İstanb
 
 Davacı, yurt dışında yaşadığını, kayden paydaşı bulunduğu 2400 ada 114 ve 115 parsel sayılı taşınmazların yaklaşık 3 yıldır davalılar tarafından fabrika ve şirket merkezi olarak işyeri şeklinde kullanılmak suretiyle işgal edildiğini öğrendiğini, davalılarla aralarında yazılı veya sözlü herhangi bir akit bulunmadığını ileri sürüp elatmanın önlenmesi ve son 3 yıllık ecrimisil bedelinin davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
-Davalılar, dava konusu taşınmazların Bileşim Elektrik Limited Şirketi tarafından davacının eşi olan diğer paydaş Nesrin Mahmutoğlu'ndan kiralandığını, kira bedellerinin düzenli olarak bu kişiye ödendiğini, uzun yıllar sessiz kalan davacının eşinin yaptığı kira sözleşmesine, muvafakat ve icazet vermiş sayılacağını, sözleşmenin davacıyı bağlayacağını, İstanbul Elektrik Limited Şirketinin dava konusu yerle ilgisi bulunmadığını bildirip davanın reddini savunmuşlardır.
+Davalılar, dava konusu taşınmazların Bileşim Elektrik Limited Şirketi tarafından davacının eşi olan diğer paydaş ...'ndan kiralandığını, kira bedellerinin düzenli olarak bu kişiye ödendiğini, uzun yıllar sessiz kalan davacının eşinin yaptığı kira sözleşmesine, muvafakat ve icazet vermiş sayılacağını, sözleşmenin davacıyı bağlayacağını, İstanbul Elektrik Limited Şirketinin dava konusu yerle ilgisi bulunmadığını bildirip davanın reddini savunmuşlardır.
 
 Mahkemece, davacının kira sözleşmesinden haberi olduğu ve muvafakat ettiği gerekçesiyle davanın reddine karar verilmiştir.
 

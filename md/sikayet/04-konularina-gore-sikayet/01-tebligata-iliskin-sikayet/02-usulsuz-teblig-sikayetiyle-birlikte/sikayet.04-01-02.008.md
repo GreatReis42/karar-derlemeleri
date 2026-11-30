@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2015/26745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402672800)
+
 Alacaklı tarafından borçlu aleyhinde başlatılan kambiyo senetlerine özgü haciz yolu ile takipte, şikayetçi borçlunun icra mahkemesine yaptığı başvuruda ödeme emri tebliatının usulsüz olduğunu, tebliğ tarihinin öğrenme tarihi olarak düzeltilmesi şikayeti ile birlikte borca ve imzaya itirazda bulunduğu görülmektedir.Mahkemenin öncelikle ödeme emri tebligatı usulsüzlüğü şikayetini incelemesi, tebligatın usulsüz olduğu ve öğrenme tarihine göre İİK'nun 16. maddesinin birinci fıkrasına göre süresinde şikayet yapıldığını tespit etmesi halinde tebliğ tarihinin öğrenme tarihi olarak düzeltilmesi ve öğrenme tarihine göre İİK'nun 168/5 fıkrasında yazılı 5 günlük itiraz süresi içinde borca ve imzaya itirazda bulunulmuş ise bu itirazların incelenmesi ödeme emri tebligatının usulüne uygun olduğu kanısına varılması durumunda anılan maddede yazılı 5 günlük itiraz süresi dolduğundan istemin süreden reddine karar verilmesi gerekirken ödeme emri tebligatının usulsüz olduğuna yönelik şikayet incelenmeksizin işin esasına girilip yazılı şekilde karar verilmesi isabetsizdir.SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/15085 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170470300)
 
 Borçluya ödeme emrinin 16/11/2007 tarihinde tebliğ edildiği, borçlunun ilk olarak icra mahkemesine müracaatı ile usulsüz tebligat şikayeti ile birlikte ödeme emrinin iptali ve zamanaşımı iddiası ile icranın geri bırakılmasını talep ettiği, ... İcra Hukuk Mah.nce yapılan yargılama sonucunda borçlunun diğer talepleri hakkında inceleme ve değerlendirme yapılmadan sadece zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiği, bu kararın sadece alacaklı tarafından temyiz edildiği, değerlendirilmeyen şikayet konularına ilişkin borçlunun bir temyizinin olmadığı, alacaklının temyizi doğrultusunda zamanaşımı itirazının süresinde olup olmadığının değerlendirilmesi açısından öncelikle usulsüz tebligat şikayeti hakkında karar verilmesi gerektiği belirtilerek bozma kararı verildiği, .... İcra Hukuk Mahkemesinin 2013/ 459 – 916 E.K. sayılı kararı ile bozmaya uyularak usulsüz tebligat şikayeti yönünden yapılan inceleme sonucunda tebliğ tarihinin 22/10/2010 olarak düzeltildiği, buna göre zamanaşımı itirazının 5 günlük sürede yapılmadığı gerekçesiyle reddine karar verildiği, bu kararın temyiz ve karar düzeltme aşamalarından geçerek kesinleştiği anlaşılmıştır.
 
@@ -36,6 +40,8 @@ SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme karar�
 
 ## Yargıtay 12. HD 2015/14429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182717600)
+
 Borçlunun kendisine gönderilen ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek, tebliğ tarihinin düzeltilmesi ve bu tarihe göre icra dosyasına yapılan itirazın süresinde olması nedeniyle takibin durdurulması için icra mahkemesine başvurması “şikayet” niteliğindedir. İİK’nun 16/1. maddesi gereğince şikayetin öğrenme tarihinden itibaren yedi günlük sürede yapılması zorunludur (HGK. 05.06.1991 tarih ve 1991/12-258 E., 1991/344 K.).
 
 …
@@ -43,6 +49,8 @@ Borçlunun kendisine gönderilen ödeme emri tebliğ işleminin usulsüz olduğu
 SONUÇ :Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2015/13572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173689100)
 
 O halde, mahkemece borçlunun usulsüz tebligat şikayetinin reddine karar verilmesi gerekirken tebligat yapılan şahsın ticaret sicili kayıtlarına göre şirket yetkilisi olmadığından bahisle şikayetin kabulü yönünde hüküm tesisi isabetsizdir.
 
@@ -52,6 +60,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/12485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/168758700)
+
 O halde mahkemece, borçlunun usulsüz tebligat şikayetinin reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile şikayetin kabulü yönünde hüküm tesisi isabetsizdir.
 
 Öte yandan, İİK'nun 269. maddesinde; takibin adi kiralara veya hasılat kiralarına ilişkin olması halinde borçluya gönderilen ödeme emrinin tebliği üzerine, borçlunun, ödeme emrinin tebliğinden (yada usulsüz tebligat nedeniyle takipten haberdar olduğu tarihten) itibaren 7 gün içinde, itiraz nedenlerini 62. madde hükümleri dahilinde icra dairesine bildirmesi ile (usulsüz tebligat nedeniyle geç yapılmış itirazlarda icra mahkemesine yapmış olduğu usulsüz tebligat şikayetinin kabulü halinde) icra takibinin durdurulmasına karar verileceği düzenlenmiş olup, mahkemece, usulsüz tebligat şikayetinin kabulü ile birlikte icra takibinin durdurulmasına da karar verilmesi doğru bulunmamıştır.
@@ -60,11 +70,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2014/23791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85827100)
+
 O halde mahkemece, İstanbul 6. İcra Mahkemesi'nin 2014/31 E.-30 K. sayılı dosyasında görülen ve henüz kesinleşmediği anlaşılan usulsüz tebligat şikayetinin kesinleşmesi beklenerek sonucuna göre muttali olduğu tarihten itibaren itirazın İİK'nun 168/3-5 maddesi uyarınca süresinde yapılıp yapılmadığı değerlendirilip, şikayetin süresinde olduğunun kabulü halinde ise işin esası incelenmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/13649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86902800)
 
 Borçlunun icra mahkemesine başvurusu; sair itirazları ile birlikte, usulsüz tebligat şikayeti ve İİK'nun 71. maddesine dayalı takibin kesinleşmesinden sonraki döneme ilişkin zamanaşımı şikayetidir. Mahkemece usulsüz tebligat şikayeti esastan, sair itiraz ve şikayetleri de süre yönünden reddedilmiştir.
 
@@ -76,6 +90,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2014/13139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86150800)
+
 Mahkemece, icra dosyasında şirketin TTK'nun 179. maddesi uyarınca sona erdiğine veya icra takibinin semeresiz kaldığına ilişkin bir belge bulunmadığı, borçlunun ticaret sicil kayıtlarına göre borçlu şirket ortağı olduğu, bu nedenle borçlu yönünden haciz yapılmasının yasal olmadığı, bu durumun kanuna açıkça aykırı olması nedeniyle süresiz şikayete tabi olduğundan bahisle borçlu R. Ç. hakkında yapılan haciz işlemlerinin iptaline karar verilmiştir.
 
 Borçlu R.. Ç.’ın icra mahkemesine başvurusu, usulsüz tebligat şikayeti ve borca itiraz niteliğinde olup, takip şekli itibariyle her iki hususunda yasal hak düşürücü süre içerisinde icra mahkemesi nezdinde ileri sürülmesi gerekmektedir. O halde; mahkemece öncelikle usulsüz tebligat şikayeti üzerinde durulması, tebligat usulsüzlüğü şikayetinin karara bağlanmasından sonra borca itirazın süresinde olduğunun anlaşılması halinde borca itirazın esastan incelenmesi, söz konusu itirazın süresinde olmadığının tespiti halinde ise süre yönünden reddi gerekirken itirazın süresiz şikayete tabi olduğundan bahisle yazılı şekilde hüküm tesisi isabetsizdir.
@@ -83,6 +99,8 @@ Borçlu R.. Ç.’ın icra mahkemesine başvurusu, usulsüz tebligat şikayeti v
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/38090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54061500)
 
 İstanbul 9. İcra Hukuk Mahkemesi'nin 01.04.2013 tarih ve 2013/113E.-2013/312K. sayılı ilamı ile borçlunun mevcut başvurusuna konu olan istemi ile aynı mahiyetteki istemi hakkında HMK'nun 119/son maddesi uyarınca davanın açılmamış sayılmasına karar verildiği, bu ilamın kesin hüküm niteliğinde olmadığı ve aynı konuda yeniden başvuruda bulunulmasını engellemediği anlaşılmakta ise de, Hukuk Genel Kurulu'nun 05.06.1991 tarih ve 1991/112-258 Esas-1991/1344 Karar sayılı ilamında da vurgulandığı üzere, seçilen takip şekline göre borçlunun icra dairesine itiraz etmesinden ayrı olarak (7) günlük şikayet süresi içinde tebliğ tarihinin düzeltilmesi için icra mahkemesine de başvurması gerekmektedir. Bir diğer anlatımla, borçlunun kendisine gönderilen ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek icra mahkemesine başvurması "şikayet" niteliğinde olup, İİK.nun 16/l.maddesi gereğince şikayetin, işlemi öğrenme tarihinden itibaren (7) günlük sürede yapılması zorunludur. İcra müdürünün, borçluya çıkarılan ödeme emrinin usulüne uygun tebliğ edilip edilmediğini tespit yönünde bir takdir yetkisi bulunmamaktadır. İstanbul 9.
 İcra Hukuk Mahkemesi'nin 01.04.2013 tarih ve 2013/113E.-2013/312K. sayılı kararına ilişkin başvuru tarihi olan 28.01.2013 tarihine göre borçlunun ödeme emrinin usulsüz tebliğ edildiğine dair şikayetinin yasal (7) günlük süreden sonra yapıldığı anlaşılmaktadır.
@@ -92,6 +110,8 @@ Bu durumda mahkemece borçlunun ödeme emrinin usulsüz tebliğ edildiğine ili�
 SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2013/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55496600)
 
 Mahkemece, şikayetin reddine dair verilen karar, dairemizin 28.12.2011 tarih ve 2011/31305-31135 sayılı kararı ile, “ödeme emri tebligatı, "tebligat adresinde muhatabın işyerinde bulunmadığı belirlenmeden işyerinde çalışan işçisi tebliğ edildiği, borçlunun işyerinde bulunup bulunmadığına dair bir açıklamanın yer almadığı tebligat yapılan yerin işyeri olduğu anlaşılmasına rağmen, muhatabın işyerinde bulunmadığı şerhi olmadığından tebliğ işlemi yasada ve tüzükte belirtilen hususları içermediğinden usulsüzdür.
 
@@ -105,11 +125,15 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 ## Yargıtay 12. HD 2012/11285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59250800)
+
 Alacaklı H.Ö. (yetkili hamil) tarafından, keşideci ve avalist aleyhinde, 10.01.2007 tanzim tarihli, 10.05.2007 vade tarihli ve lehtar Hakkı Ö. tarafından beyaz ciro edilen iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatılmış, borçlu A.K. icra mahkemesine yaptığı başvuruda usulsüz tebligat şikayeti ile birlikte zamanaşımı itirazı ve diğer itirazları nedeniyle takibin iptalini istemiş, mahkemece usulsüz tebligat şikayetinin yerinde olduğu belirtilerek takip iptal edilmiştir. Usulsüz tebligat şikayetinin kabulü halinde Tebligat Kanunu'nun 32. maddesi gözetilerek borçlunun usulsüz tebligatı öğrendiği tarihin tebliğ tarihi olarak tespitine karar verilip, borçlunun sair itiraz ve şikayetlerinin incelenerek oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/27988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66784200)
 
 İİK’nun 65. maddesi gereğince gecikmiş itirazda bulunabilmek için; tebligatın usulüne uygun olarak yapılmış olması, ancak muhatabın bir engel nedeniyle süresinde itiraz edememesi gerekir. Bu durumda, kişinin mazeretini gösterir delillerle birlikte, esasa ilişkin itirazlarını ve dayanaklarını, engelin kalktığı günden itibaren üç gün içinde icra mahkemesine bildirilmesi gerekir. Maddeden de anlaşılacağı üzere gecikmiş itirazın ön koşulu, usulüne uygun bir tebligatın yapılmış olmasıdır. Mahkemece tebligatın usulüne uygun yapıldığı tespit edildiği takdirde, verilen dilekçe de tebligatın usulsüz tebliğ edildiği deyimi kullanılsa da, esasa ilişkin gecikmiş itirazları da bildirmiş ise, HUMK.nun 76. maddesi uyarınca hukuki tavsif hakime ait olduğundan, başvurunun usulsüz tebligat şikayeti değil, gecikmiş itiraz olarak kabul edilerek çözümü gerekir (HGK'nun 5.6.1991 tarih ve 1991/12-258 Esas 1991/344 karar sayılı kararı).
 
@@ -119,6 +143,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2010/9121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66223300)
+
 Borçlunun icra mahkemesine başvurusu iki konudan ibaret olup, birincisi şikayet niteliğinde olan ödeme emri tebliğ tarihinin düzeltilmesi, diğeri ise imzaya itirazdır.
 
 Bu durumda mahkemece, imzaya itiraz yönünden dosyanın önce işlemden kaldırılıp daha sonra davanın açılmamış sayılmasına karar verilmesi yerinde ise de, şikayet niteliğindeki istem yönünden duruşma sürdürülüp, mevcut delil durumuna göre tebliğ tarihinin düzeltilip düzeltilmeyeceği hususunda bir karar verilmesi gerekirken, İİK.nun 18.maddesine aykırı şekilde anılan istem yönünden dosyanın önce müraacata bırakılıp daha sonra da açılmamış sayılmasına karar verilmesi isabetsizdir.
@@ -126,6 +152,8 @@ Bu durumda mahkemece, imzaya itiraz yönünden dosyanın önce işlemden kaldır
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16486100)
 
 7201 sayılı Yasanın 32. maddesi gereğince muhatabın usulsüz tebliği öğrendiği tarihten itibaren takibin şekline göre icra dairesine itiraz etmemiş olması, tebligatın usulsüzlüğünün tespiti halinde mal beyanında bulunma tarihi ve takip kesinleşmeden haciz konulamayacağı cihetle uygulanan hacizlerin kaldırılacağı sonucunu doğuracağından borçlunun şikâyette hukuki yararının bulunması nedeniyle, mercii nezdinde yapılan tebligatın usulsüzlüğüne ilişkin şikâyetin incelenmesine engel teşkil etmez(Hukuk Genel Kurulu'nun 27.06.2001 tarih ve 2001/12-543 esas 2001/560 karar sayılı kararı).
 
@@ -135,6 +163,8 @@ Sonuç: Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme k
 
 ## İstanbul BAM 16. HD 2026/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193681900)
+
 DELİLLER: Bakırköy .... İcra Müdürlüğü'nün ..... Esas sayılı takip dosyası incelendiğinde; davalı tarafından davacı aleyhine kambiyo senetlerine özgü haciz yolu ile ..../11/2/13 ödeme tarihli, 630.000,00-TL bedelli bonoya dayalı olarak icra takibi başlatıldığı, takibin kesinleştiği, davacı adına kayıtlı araç üzerine haciz konulduğu, borçlunun ..../02/2017 tarihinde Bakırköy ...İcra Hukuk Mahkemesine usulsüz tebligat ve imzaya itiraz nedeniyle dava açtığı, mahkemece 11/09/2017 tarih 2017124 Esas, 2017/690 Karar sayılı ilamı ile davacı-borçlunun usulsüz tebligat şikayetinin yetkiye ve imzaya itirazının süre aşımı nedeniyle usulden reddine karar verildiği anlaşılmıştır.
 
 …
@@ -142,6 +172,8 @@ DELİLLER: Bakırköy .... İcra Müdürlüğü'nün ..... Esas sayılı takip d
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 20. HD 2025/2406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185829300)
 
 Davalı ... vekili, hacizli malların davacı nakliye şoförleri tarafından araçlardan indirilmediğini, tırların yüklü olarak yediemin olarak bırakılan adreste bırakıldığını, davacıların kötü niyetli olarak malları araçlardan indirmemeleri sebebiyle oluşan nakliye ücretinden müvekkilinin sorumlu olmadığını ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını ve davanın reddini istemiştir.
 
@@ -152,6 +184,8 @@ maddesi gereği isteyebileceğinden itirazın iptali davası açmasında hukuki 
 
 ## İzmir BAM 17. HD 2024/2270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110843800)
+
 İzmir 1. İcra Hukuk Mahkemesinin 11/12/2019 tarihli, 2017/67 Esas, 2019/1072 Kararı ile " İzmir 7. İcra müdürlüğünün 2015/19409 esas sayılı takip dosyasından davacı-borçlu şirkete gönderilen ödeme emrinin tebliğinin usulsüz olduğunun tesbitine, ödeme emrinin öğrenme tarihinin 08/02/2016 olarak düzeltilmesine," karar verildiği, İzmir BAM 12. Hukuk Dairesinin 2020/821 esas 2021/236 karar sayılı kararı ile "borçlu şirkete kayyım atandığından davalı vekilinin davacıların aktif husumet ehliyeti bulunmadığı yönündeki iddiası yerinde görülmeyerek istinaf başvurusunun reddine karar verildiği, bu kararında temyiz edilmesi üzerine Yargıtay 12. Hukuk Dairesinin 2021/3397 esas 2021/7783 karar sayılı karar ile onandığı, usulsüz tebligat ve gecikmiş itiraz davası kararının kesinleştiği, icra takibinin durdurulduğu görülmüştür.
 
 …
@@ -159,6 +193,8 @@ maddesi gereği isteyebileceğinden itirazın iptali davası açmasında hukuki 
 İzmir 5. Asliye Ticaret Mahkemesi'nin 15/11/2023 Tarih,2022/852 Esas 2023/915 Karar sayılı kararın 353/(1)-a-4 ve 6. maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2023/1504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958919900)
 
 Davalı vekili cevap dilekçesinde özetle; takibe konu faturalardaki malların satımı için taraflar arasında anlaşma olmadığını, malların teslim edilmediğini savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -172,6 +208,8 @@ Dayanak Ankara 12.İcra Müdürlüğünün 2018/11250 Esas sayılı takip dosyas
 
 ## Sakarya BAM 7. HD 2023/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934078200)
+
 Davalı tarafından süresi içerisinde davaya cevap verilmemiştir.
 
 …
@@ -184,6 +222,8 @@ Davaya konu icra takibindeki ödeme emrinin usulsüz olduğu ve borca itiraz edi
 
 ## İstanbul BAM 17. HD 2023/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954919000)
+
 İSTANBUL 5. ASLİYE TİCARET MAHKEMESİNİN 20/04/2018 TARİH, 2016/916 ESAS VE 2018/465 KARAR SAYILI KARARI İLE; Mahkemece; davanın, davacının davalı hakkında sözleşme ve faturaya dayalı olarak yapmış olduğu icra takibine, davalının itirazı üzerine açılan itirazın iptali ve icra inkar tazminat talepli dava olduğu, takip dosyası incelendiğinde, takip tarihinin 29/07/2015, ödeme emri tebliğ tarihinin 07/09/2015 olduğu, ödeme emrine itiraz süresinin kaçırıldığı, İstanbul 11 İHM'nin 02/10/2015 tarihli kararı ile ödeme emrini öğrenme tarihinin 08/09/2015 tarihi olduğuna dair karar verildiği, bu tarihe göre itiraz süresinin bitim tarihinin 14/09/2015 olduğu, UYAP üzerinden yapılan kontrolde bu kararın 02/06/2016 tarihinde onanmış bulunduğu, davalı tarafça talimat icra müdürlüğü dosyasına kapak hesabına göre 16/09/2015 tarihinde 8.266,00 TL ödeme yapıldığı ve bu ödemenin alacaklı vekilince talimat haczi sırasında kabul edilerek haciz işlemine son verildiği halde davacı ticari defterlerine bu hususun işlenmediği, dava tarihi itibariyle davalı tarafça dosya borcunun ödendiği, bu ödemenin de alacaklı vekilince kabul edildiği gerekçesiyle davanın reddine karar verilmiştir.
 İş bu karar davacı vekili tarafından istinaf edilmiştir.
 
@@ -192,6 +232,8 @@ Davaya konu icra takibindeki ödeme emrinin usulsüz olduğu ve borca itiraz edi
 DELİLLERİN TARTIŞILMASI VE HUKUKİ GEREKÇE: Dava, sözleşme kapsamında sunulan hizmete ilişkin alacağın davalıdan tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir. Dosya kapsamından; davacı tarafından davalı aleyhine 6.374,17 TL'nin tahsili amacıyla icra takibi başlatıldığı, davalının itirazı üzerine takibin durduğu ve yasal süresi içerisinde iş bu itirazın iptali davasının açıldığı, yapılan yargılama neticesinde davanın kısmen kabulü ile itirazın iptaline …
 
 ## İzmir BAM 11. HD 2023/767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894462900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, genel kredi sözleşmesine dayalı yapılan icra takibinde, borçluya gönderilen ödeme emrinin şikayete konu edilip ödeme emrinin tebliği işleminin iptali sağlandığı, geçerli bir icra takibinin söz konusu olması için, geçerli bir ödeme emrinin bulunması gerektiğini, tekrar talepte bulunmak suretiyle yeni bir ödeme emri çıkartılmadan itirazın iptali davasının açılmasında usul ve yasaya aykırı olduğu, belirterek; davanın dava şartı yokluğundan reddine karar verilmiştir.
 

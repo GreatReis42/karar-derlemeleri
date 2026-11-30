@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078960400)
+
 GEREKÇE: Dava, ipoteğin paraya çevrilmesi yolu ile yapılan icra takibine vaki itirazın iptali talebine ilişkindir. Taraflar arasında 14.7.2017 tarihli bayilik sözleşmesi nedeniyle verilen bonolara dayalı olarak davacının önce İstanbul ... İcra Dairesinin ... esas sayılı dosyası ile 119.716,48-TL, İstanbul ... İcra Dairesinin ... sayılı dosyasında 206.827,57-TL asıl alacak için kambiyo senetlerine mahsus haciz yoluyla takip yaptığı, sonrasında davaya konu İstanbul ... İcra Dairesinin .. esas sayılı dosyası ile ipoteğin paraya çevrilmesi yolu ile 723.827,57-TL alacak için icra takibi başlatıldığı, ipotekli takipden sonra da vadesi dolan senetler kambiyo takibine kanılmuştur. İİK nın 167 maddesi hükmü gereği ipoteğin varlığına rağmen kambiyo senedine dayalı takip yapılabilir ise de yargı uygulamasında takip yollarından birinin tercih edilmesi gerektiği kabul edildiğinden ilk derece mahkemesince tercih hakkı kambiyo senedinden yana kullanıldığı kabul edilerek itirazın iptali davası red edilmiştir.
 Yargıtay İBBBGK nun 20.01.2023 tarihli ve 2021/2 esas, 2023/1 karar sayılı içtihadı birleştirme kararı ile "Rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda ve sıra gözetmeksizin hem rehnin paraya çevrilmesi yolu ile, hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı " na karar verilmiştir. Yargıtay HGK nın 27.9.2023 gün, 2023/12-335 esas, 857 karar sayılı kararı ile de; İİKnın 45/1.md uyarınca kural olarak alacağı rehinle temin edilmiş olan alacaklı öncelikle rehnin paraya çevrilmesi yolu ile takip yapmak zorundadır, ancak İİK 45/3 maddesinde bunun istisnası getirilmiş olup İİK 167/1. Md uyarınca alacağın kambiyo senedine bağlı olması durumunda alacak rehinle temin edilmiş olsa bile doğruca kambiyo senedine mahsus haciz yoluna başvurabilir. Alacak hem rehinle, hem kambiyo senedi ile teminat altına alınmış ise sıra gözetilmeksizin bu takip yollarından birini seçebilir.
 Ancak İİKnın 45 maddesi gereği önce rehne başvurulması kuralı olup sonra istisnasına yer verildiğinden tahsilde tekerrür olmamak kaydıyla da olsa aynı anda aynı alacaktan dolayı aynı borçluya karşı her iki takibe birden başvuruda bulunulamaz. Bu durumda alacaklının her iki takip yolundan birini tercih etmesi gerekmektedir...Takip türleri farklı da olsa takiplerdeki para alacağı aynı hukuki ilişkiden doğduğundan mükerrer takip yapılması söz konusu olacaktır. Bu durumda borçlu şikayet yolu ile İcra Mahkemesinden ikinci takibin iptalini isteyebilir, bu kamu düzeni ile ilgili olduğundan şikayet süreye tabi değildir." denilmiştir.
@@ -30,6 +32,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2024/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061385200)
+
 GEREKÇE: Bonolara dayalı verilen ihtiyati haciz kararına karşı yan borçlu eşi tarafından itiraza ilişkindir.İİK'nın 265. Maddesi hükmüne göre "borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.
 Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder.Menfaati ihlâl edilen üçüncü kişiler de ihtiyatî haczi öğrendiği tarihten itibaren yedi gün içinde ihtiyatî haczin dayandığı sebeplere veya teminata itiraz edebilir.İİK'nın 265. maddesinde ihtiyati haciz kararına karşı gerek borçlu ,gerekse üçüncü şahıs bakımndan itiraz sebepleri sınırlı şekilde sayılmıştır.İtiraz eden eş vekili Anayasa Mahkemesi kararına göre eşin üçüncü şahıs kabul edilemeyeceğini ileri sürmekte ise de ;ihtiyati haciz kararına itiraz bakımından, itiraz eden kişi borçlu dışında ki her kişinin kanundaki tanımı üçüncü şahıstır.İtiraz eden eş vekili; ihtiyati haciz kararına itirazları olmadığını, ihtiyati haciz kararının uygulandığı taşınmazın aile konutu olduğu iddiasıyla itiraz etmiştir. İİK'nın 265/2 maddesinde "üçüncü şahsa itiraz hakkı" sadece ihtiyati haczin dayandığı sebebler ve teminat ile sınırlı tutulmuştur. İhtiyati haciz kararının uygulandığı dosyada esas takibe geçildiği, ihtiyati haciz uygulaması bakımından yapılacak tüm şikayetlerin icra hukuk mahkemesine yapılması gerekir.
 İhtiyati haciz uygulamasına karşı şikayet yoluna başvurulabileceği,ileri sürülen itiraz sebebi kanunda yazılı " ihtiyati haciz kararının dayandığı sebeblere ve teminata ilişkin olmadığı" itirazın reddine ilişkin ek kararda isabetsizlik bulunmadığından, ihtiyati hacze itiraz eden borçlu eşi ... vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -38,9 +42,13 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden borçlu e
 
 ## Diyarbakır BAM 2. HD 2024/785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039925500)
+
 İİK'nın 16. maddesine göre icra dairesinin, sıra cetvelini yaparken takip hukukuna ilişkin hükümlere aykırı davranması ve yapılan işlemin olaya uygun olmaması halinde İİK'nın 142/son maddesine göre sıraya ilişkin olarak şikayet yoluna gidilebilir. (Bilgen Mahmut, İcra İflas Hukuku'nda sıra cetveli, Ankara 2016, 3. Baskı, s.373). Nitekim Yargıtay 19. HD. 30/03/2000, tarih 2000/963 Esas ve 2000/2278 Karar sayılı ilamında da "İİK'nın 142/son maddesinde sadece sıraya yönelik itirazların tetkik merciinde görülebileceği hükme bağlanmışsa da icra müdürünün sıra cetveli düzenlerken takip hukuku hükümlerine aykırı hareket etmesi hali de madde kapsamında olup şikayet yoluyla tetkik mercinde görülmesi gerektiği" ifade edilmiştir.
 
 ## Erzurum BAM 3. HD 2024/780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025106000)
 
 Davalılar vekili cevap dilekçesinde özetle; davacının, müvekkiller aleyhine Erzurum ... İcra Müdürlüğü’nün 2019/...
 
@@ -50,6 +58,8 @@ Davalılar vekili cevap dilekçesinde özetle; davacının, müvekkiller aleyhin
 Bu nedenle davacının bu davalı borçlu yönünden itirazın iptaline karar verilmesine yönelik talebinde hukuki yararının bulunmadığı anlaşılmakla, davalı ... aleyhine açılan davanın dava şartı yokluğundan reddine karar vermek gerekmiştir.
 
 ## Adana BAM 9. HD 2024/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012454100)
 
 Davalı vekili cevap dilekçesi ile; hak düşürücü süre, görev ve yetki yönünden itirazlarının bulunduğunu, davanın ispat yükünün davacıda olduğunu,davacı takip borçlusu ...'nın ablası olduğunu, davalı borçlu ... alacaklılardan mal kaçırmak için davacı ile birlikte hareket ettiğini, borçlu mal kaçırmak amacıyla davacı ile birlikte iş yaptığını, tapu kayıtları, emniyet kayıtları vs. incelendiğinde ortak taşınmazlarının olduğunun görüleceğini, davacı aleyhine en az %20 tazminata hükmedilebileceğini, mahkeme aksi kanaatte ise davanın açılmasına davalının sebep olmadığından yargılama gideri ve vekalet ücreti davacı üzerinde bırakılması gerektiğini, davacı taraf kendisine gönderilen 89/1 ve 89/2 haciz ihbarnamelerine süresinde itiraz etmediğini bu sebeple kendisine 89/3 haciz ihbarnamesi gönderildiğini, bunun üzerine davacının huzurdaki davayı ikame ettiğini, davanın hak düşürücü süre yönünden reddine, davanın görev ve yetki yönünden reddine, davanın esastan reddine, davacı aleyhine en az %20 tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -98,6 +108,8 @@ Davalı ... vekili ile davalı ... Şirketi vekilinin istinaf başvurularının 
 
 ## Adana BAM 5. HD 2023/1855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968548400)
+
 İlk derece mahkemesince; Talebin kabulüne, 2004 sayılı İİK.nun 257 vd. maddeleri gereğince borçluların 442.964,39TL'lik borcuna ve masraflarına yeter miktarda menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz konulmasına, Adana 1. Genel İcra Müdürlüğüne ait ... esas sayılı dosyası üzerinden ihtiyati haciz kararının tatbikine, karar verilmiştir.
 
 …
@@ -114,6 +126,8 @@ Emsal nitelikli Yargıtay 12. Hukuk Dairesi'nin 2010/21994-2011/2230, 2010/20610
 
 ## İstanbul BAM 43. HD 2023/1338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969151400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece 11.07.2023 tarihli ara karar ile "...dava dosyasında fazladan ödenen paranın iadesi talebi olup icra müdürlüğünce çıkarılan muhtıranın mahkememiz davası ile ilgili olmayıp, ipoteğin paraya çevrilmesi yoluyla yapılan takip nedeniyle ancak İstanbul Anadolu 24.
 
 …
@@ -125,6 +139,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-İhtiyati tedbir talep eden davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2022/1332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783988300)
 
 Davalı .... vekili cevap dilekçesinde özetle: Elazığ ... İcra Müdürlüğü'nün 2017/....
 
@@ -144,6 +160,8 @@ H.D., 2021/6479 E.- 2021/11721 K.) Somut uyuşmazlıkta; kıymet takdiri raporun
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606116800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 18/07/2017 tarih ve 2016/324 Esas - 2017/633 Karar sayılı kararı ile; ...Gebze İcra Hukuk Mahkemesi'nin 2015/331 Esas - 2015/366 Karar sayılı kararın incelenmesinde; TCDD Genel Müdürlüğü' nün Gebze ....İcra Müdürlüğü' nün ...
 

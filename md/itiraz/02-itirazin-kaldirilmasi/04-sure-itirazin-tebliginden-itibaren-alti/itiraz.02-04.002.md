@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2018/16288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454674800)
+
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir.
 
 …
@@ -35,12 +37,16 @@ SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 8. HD 2018/15733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452105300)
+
 Somut olayda, davacı kira alacağının tahsili istemi ile genel haciz yolu ile icra takibi başlatmış, ödeme emrinin tebliği üzerine 27.04.2015 tarihinde davalı borca itiraz etmiştir. Davacı alacaklı tarafından 23.09.2016 tarihinde itirazın kaldırılması talep edilmiştir. Her ne kadar Bölge Adliye Mahkemesince eldeki davanın borçlunun itirazı üzerine bir yıldan fazla bir süre geçtikten sonra açıldığı gerekçesi ile istinaf başvurusunun kabulü ile davanın reddine karar verilmiş ise de, icra takip dosyasından itiraz dilekçesinin alacaklıya tebliğ edilmediği anlaşılmaktadır. Borca itiraz henüz kendisine tebliğ edilmeyen alacaklı yönünden itirazın kaldırılmasını istemek için yasada öngörülen 6 aylık süre başlamayacağından, alacaklının 23.09.2016 tarihinde itirazın kaldırılması istemi ile icra mahkemesine yaptığı başvurusunun yasal sürede olduğunun kabulü gerekir.
 O halde, Bölge Adliye Mahkemesince, itirazın kaldırılması istemi ile icra mahkemesine başvuru için öngörülen altı aylık sürenin itirazın alacaklı tarafa tebliği tarihinden itibaren işlemeye başlayacağını hükme bağlayan İİK'nun 269/3 maddesinin emredici hükmü gözardı edilmek suretiyle davanın reddine karar verilmesi yerinde görülmemiştir.
 
 SONUÇ: Yukarıda açıklanan nedenler ile davacı vekilinin temyiz itirazlarının kabulü ile 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesinin göndermesiyle uygulanması gereken 6100 HMK'nin 373/2. maddesi uyarınca, ... Bölge Adliye Mahkemesi 36. Hukuk Dairesi'nin 05.06.2017 tarih ve 2017/653 Esas - 2017/832 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/13464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446205400)
 
 Davacı alacaklı 01.05.2014 başlangıç tarihli yazılı kira akdine dayanarak 12.09.2014 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile 20.06.2014 tarihli bakiye kira alacağı 7.411,50 USD, 20.07.2014 tarihli kira alacağı 50.000,00 USD kira alacağı, stopaj alacağı, damga vergisi, cezai şart alacağı, gecikme tazminatı ve işlemiş faizi ile birlikte toplam 182.332,50 TL’nin tahsilini talep etmiş, ödeme emri davalı borçlu kefiller şirket ve ...’a 24.09.2014 tarihinde tebliğ edilmiş, diğer borçlu davalı kiracı adına gönderilen tebligat bila tebliğ iade edilmiştir.
 
@@ -61,6 +67,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalılar ve
 
 ## Yargıtay 8. HD 2018/11924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422174100)
+
 Davacı alacaklı 20/03/2013 başlangıç tarihli sözlü kira sözleşmesine dayanarak davalı borçlu hakkında haciz ve tahliye istekli olarak başlattığı icra takibi ile ödenmeyen 107.802,63 TL asıl kira alacağı ile 1.617,04 TL işlemiş faiz alacağının tahsilini istemiştir. Borçlu örnek 13 ödeme emrine süresinde yaptığı itirazında, borca itiraz etmiştir. Davacı alacaklının itirazın kaldırılması istemi ile 20/03/2014 tarihinde açtığı davada, İstanbul 21.
 
 …
@@ -73,6 +81,8 @@ SONUÇ: Yukarıda açıklanan nedenle,davacı alacaklı vekilinin temyiz itirazl
 
 ## Yargıtay 8. HD 2018/9917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419446900)
+
 Davacı alacaklı 15/03/2011 başlangıç tarihli ve dört yıl süreli yazılı kira sözleşmesine dayanarak 16/02/2016 tarihinde başlattığı icra takibi ile 15.007,40 TL kira alacağının tahsilini talep etmiş, davalı borçlu süresinde verdiği itiraz dilekçesinde; davacı ile 2011 yılında yapmış oldukları kira sözleşmesinin 15/06/2015 tarihinde sona erdiğini, bu tarihten sonra davacının kendisinden kira bedeli talep edemeyeceğini belirterek borca itiraz etmiştir.
 
 İİK 269/d maddesi göndermesi ile kira alacaklarında da uygulanacak İİK’nın 68. maddesinde “Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dâhilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir.” İİK’nın 269/2 maddesinde “Borçlu itirazında kira akdini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse akdi kabul etmiş sayılır.”, İİK’nın 269/c maddesinde “Borçlu akdi reddetmeyip kiranın ödendiğini veya sair bir sebeple istenemiyeceğini bildirerek itiraz etmiş veya takas istemişse, itiraz sebeplerini ve isteğini noterlikçe re'sen tanzim veya imzası tasdik edilmiş veya alacaklı tarafından ikrar olunmuş bir belge yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya vesika ile ispat etmeğe mecburdur. ” düzenlemesi bulunmaktadır.
@@ -83,6 +93,8 @@ SONUÇ: Yukarıda açıklanan nedenle, davacının temyiz itirazlarının kabul�
 
 ## Yargıtay 12. HD 2018/7315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432501100)
+
 Alacaklı tarafından bonoya dayalı olarak genel haciz yoluyla başlatılan ilamsız icra takibinde, borçlunun borca ve ferilerine itirazı ile birlikte takibin durduğu, alacaklının icra mahkemesine başvurusunda, itirazın kaldırılmasını talep ettiği, borçlunun ise verdiği cevap dilekçesinde zamanaşımı itirazında bulunduğu, mahkemece, takibe dayanak bononun ibraz tarihine göre 6 aylık zamanaşımı süresine tâbi olduğu, zamanaşımı süresinden sonra takip başlatıldığı anlaşılmakla, itirazın kaldırılması talebiyle açılan davanın reddine karar verildiği görülmektedir.
 
 …
@@ -91,6 +103,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2018/5283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428222300)
+
 İİK'nun 68/1. maddesine göre; alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye dayanmakta ise, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Ancak, borçlu, borç doğuran ilişkiyi kabul etmişse, alacaklının, artık İİK'nun 68/1. maddesinde belirtilen belgelere dayanmasına gerek yoktur.
 
 …
@@ -98,6 +112,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2018/2833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410101000)
 
 Davacı alacaklı, 01/12/2014 başlangıç tarihli ve üç yıl süreli yazılı kira sözleşmesine dayanarak 21/07/2015 tarihinde başlattığı icra takibi ile ödenmeyen sekiz aylık ve muaccel hale gelen altı aylık kira bedeli olmak üzere toplam 140.000,00 TL kira alacağının tahsilini talep etmiş, davalı borçlu süresinde verdiği itiraz dilekçesi ile borca itiraz etmiştir.
 
@@ -108,6 +124,8 @@ Takip dayanağı kira sözleşmesinde kira bedelinin zamanında ödenmemesi hali
 SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenle,davalı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410070900)
 
 Davacı alacaklı 15.07.2014 başlangıç tarihli sözlü kira akdine dayanarak 22.06.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 500,00 TL’den 2014 yılı Ekim ayından 2015 yılı Haziran ayına kadarki kira alacağı 4.500,00 TL’nin faiziyle tahsilini talep etmiştir. Davalı borçlu 01.07.2015 tarihli itiraz dilekçesinde, kira bedelinin 250,00 TL olduğunu, dükkan sahibi vefat ettikten sonra Ekim ayında 1.800,00 TL 7 aylık kira bedeli verdiğini, borcu olmadığını, bu borcu kabul etmediğini bildirerek borca ve takibe itiraz etmiştir. Ödeme emrine davalı borçlu tarafından itiraz edilmesi üzerine, davacı alacaklı icra mahkemesine başvurarak davalı kiracının hakkında başlatılan takibe haksız olarak itiraz ettiğini, bunun üzerine itirazın iptali istemi ile ...
 
@@ -121,11 +139,13 @@ Alacaklı kiraya veren, borçlunun itirazı üzerine icra mahkemesinden "tahliye
 
 ## Yargıtay 3. HD 2018/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403302600)
+
 Davacı; murisi olan babasının 01.08.2001 tarihinde davalıya devrettiği dükkânın bu tarihten itibaren davalı tarafından işletildiğini, 2005 yılına ait ödenmeyen su faturalarının tahsili için ilgili belediye tarafından murisi aleyhine takip başlatıldığını, başlatılan takibe murisin ölümünden sonra mirasçıları yönünden devam olunduğunu, icra dosyasına konu borcu kendisinin ödemek zorunda kaldığını, ödenen bedelin rücuen tahsili amacıyla davalı aleyhine icra takibi başlattığını, davalının haksız itirazı nedeniyle takibin durdurduğunu savunarak, itirazın iptali ile takibin devamına ve %20 icra inkâr tazminatına karar verilmesini istemiştir.
 
 Davalı; davanın süresinde açılmadığını, alacağın zamanaşımına uğradığını, dava konusu dükkânı kullanmadığından takibe konu faturalar ile ilgisinin olmadığını savunarak, davanın reddini dilemiştir.
 
-Mahkemece; ... köylü pazarında bulunan dükkan vasıflı taşınmazın 01.08.2001 tarihinde davacının murisi ... Güleç tarafından davalı ...... ’e devredildiği, ilgili Belediyeden getirtilen kayıtlarda su kullanımının devir tarihinden sonraki döneme ilişkin olduğu gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Mahkemece; ... köylü pazarında bulunan dükkan vasıflı taşınmazın 01.08.2001 tarihinde davacının murisi ... tarafından davalı ...... ’e devredildiği, ilgili Belediyeden getirtilen kayıtlarda su kullanımının devir tarihinden sonraki döneme ilişkin olduğu gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
 …
 
@@ -136,6 +156,8 @@ Yukarıda belirtilen yasal hükümler ve açıklamalar çerçevesinde; İtirazı
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, davalının temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz eden davalıya iadesine …
 
 ## Yargıtay 8. HD 2017/16850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386616500)
 
 Davacı alacaklı 29.11.2010 başlangıç tarihli yazılı kira akdine dayanarak 29.05.2014 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile 2012 yılı Şubat ayından 2014 yılı Mayıs ayına kadarki kira alacağı 9.415,00 TL’nin faiziyle tahsilini talep etmiş, ödeme emri davalı borçluya 12.06.2014 tarihinde tebliğ edilmiştir. Davalı borçlu 17.06.2014 tarihli itiraz dilekçesinde, isnat edilen borca karşılık 2013 yılında Belediyeye ait 6.900,00 TL elektrik faturalarını ödediğini, bunların kiraya mahsup edileceğini ileri sürerek takibe ve borca itiraz etmiştir. Borçlunun yasal sürede borca itirazda bulunması üzerine icra müdürlüğünce takibin durdurulmasına karar verilmiştir.
 
@@ -155,6 +177,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 8. HD 2017/16362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385051000)
+
 Davacı alacaklı 01.11.2014 başlangıç tarihli yazılı kira akdine dayanarak 07.08.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile 2015 yılı Temmuz ve Ağustos ayları kira bedeli 3.000.00 TL ve muaccel hale gelen kira bedeli 13.500.00 TL olmak üzere toplam 16.500.00 TL kira alacağının faiziyle tahsilini talep etmiş, ödeme emri davalı borçlular..... ve ...ye 08.08.2015 tarihinde ayrı ayrı tebliğ edilmiştir. Davalı borçlu.... 10.08.2015 tarihli itiraz dilekçesinde, müvekkili şirketin alacaklı olarak görünen kişiye herhangi bir borcu bulunmadığı, ödeme emrine konu kira bedellerinin ödendiğini, ayrıca muaccel hale gelen kira alacağının talep edilemeyeceği gibi bu alacağa faiz işletilmesinin de hukuka aykırı olduğunu bildirerek borca, faize ve ferilerine itiraz etmiştir.
 
 …
@@ -171,6 +195,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 8. HD 2017/15908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382434100)
+
 Davacı alacaklı 02.06.2004 başlangıç tarihli yazılı kira akdine dayanarak 29.06.2012 tarihinde başlattığı icra takibi ile 05.11.2008 tarihinden 05.12.2011 tarihine kadarki kira alacağı 464.100,00 TL kira alacağının faiziyle tahsilini talep etmiş, ödeme emri davalı borçlu ...’a 13.07.2012 tarihinde davalı borçlu ...’a 19.07.2012 tarihinde, davalı borçlu ...’a 18.07.2012 tarihinde tebliğ edilmiştir. Davalı borçlular itiraz dilekçelerinde, dava konusu zeytinliklere ilişkin kira sözleşmesinde kendisinin kiracı olduğunu, kira ilişkisinden dolayı ...
 
 …
@@ -183,11 +209,15 @@ Taraflar arasında 02.06.2004 başlangıç tarihli ve 9 yıl 6 ay 29 gün sürel
 
 ## Yargıtay 8. HD 2017/15255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382555400)
+
 Davaya dayanak olan takip dosyasının incelenmesinde, tahliye emrinin davalı borçluya 12/01/2015 tarihinde tebliğ edildiği, davalının 16/01/2015 günlü dilekçe ile takibe itiraz ettiği görülmektedir. Ancak işbu itiraz dilekçesinin davacı alacaklıya tebliğ edildiğine ilişkin tebliğ belgelerine dosya içerisinde rastlanmamıştır. Bu durumda, İİK.nun 68/1 ile İİK.nun 67/4.maddesi gereğince itirazın kaldırılması için öngörülen 6 aylık süre itirazın alacaklıya tebliğ tarihinden başlayacağından, olayımızda ise itiraz dilekçesi davacı kiraya verene tebliğ edilmediğinden, mahkemece davanın süresinde açıldığının kabulü ile işin esasının incelenmesi gerekirken, mahkemece tahliye emrinin davalı kiracıya tebliğ tarihinin, itiraz dilekçesinin davacı tarafa tebliğ edildiğine ilişkin tebliğ tarihi olarak kabul edilerek süresinde açılmadığından bahisle davanın reddine karar verilmesi doğru değildir.
 
 SONUÇ:Yukarıda açıklanan nedenle,davacı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/11792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371564900)
 
 Genel haciz yoluyla takipte, İİK'nun 62. maddesine göre yapılan itiraz ile İİK'nun 66. maddesi gereğince takip durur. Alacaklı, takibin devamı için, İİK'nun 68. maddesi kapsamında itirazın kendisine tebliğinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde, yeniden ilamsız takip yapılamaz. İtirazın kaldırılması için öngörülen altı aylık süre, yasadan kaynaklanan hak düşürücü süre olup, bu sürenin mahkemece res'en gözetilmesi gerekir.
 
@@ -196,6 +226,8 @@ Genel haciz yoluyla takipte, İİK'nun 62. maddesine göre yapılan itiraz ile �
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2017/9996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354660700)
 
 Davacı alacaklı, 16.03.2012 başlangıç tarihli yazılı kira akdine dayanarak 01.04.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile 16.03.2015 tarihli 18.000,00 TL kira alacağının faiziyle tahsilini talep etmiş, ödeme emri davalı borçluya 23.05.2015 tarihinde tebliğ edilmiştir. Davalı borçlu 06.05.2015 tarihli itiraz dilekçesinde, ödeme emrinden 30.04.2015 tarihinde haberdar olduğunu, takibe konu 18.000,00 TL kira alacağını, ....Sulh Hukuk Mahkemesinin 2015/16 D.İş sayılı dosyasında 06.04.2015 tarihli tevdi mahalli tayin kararı gereğince 16.04.2015 tarihinde bildirilen hesaba yatırdığını, alacaklıya hiçbir borcu bulunmadığını ileri sürerek borca, faize ve ferilerine itiraz etmiş, davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Davalı, davanın reddini savunmuştur.
 
@@ -213,6 +245,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 8. HD 2017/7977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/346133400)
+
 Davacı alacaklı 15.11.2013 başlangıç tarihli yazılı kira akdine dayanarak 12.09.2014 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 475,00 TL’den 2013 yılı Aralık ayından 2014 yılı Ağustos ayına kadarki 9 aylık kira alacağı 4.275,00 TL’nin faiziyle tahsilini talep etmiş, ödeme emri davalı borçluya 14.09.2014 tarihinde tebliğ edilmiştir. Davalı borçlu 16.09.2014 tarihli itiraz dilekçesinde, ... ile kira sözleşmesi bulunmadığını, kendisi ile yapılmış bir sözleşmesi olmadığı gibi kendisini tanımadığını da, kontratta yer alan imzanın ...’a değil ... isimli şahsa ait olduğunu, kendisinin bu evi ... adli şahıstan kiraladığını, ...’ın vekili olduğunu söylemekte olduğunu, iki yıldan bu yana kira ödemelerini ... adli şahsa düzenli olarak elden ödediğini ileri sürerek borca ve faize itiraz etmiştir.
 
 …
@@ -226,6 +260,8 @@ Olayımıza gelince; tahliye ihtarlı ödeme emri borçluya 14.09.2014 tarihinde
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının temyiz itirazlarının REDDİNE, 2 nolu bentte yazılı nedenle davacı vekilinin tahliyeye ilişkin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın alacağa hasren BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/7902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388964500)
 
 Davalı vekili, davanın süresinde açılmadığını, müvekkilinin davacıdan iki adet daire satın aldığını, karşılığında inşaat malzemesi verildiğini, davacının taşınmazı süresi içinde bitirip devir ve teslim etmediğini,yarım kalan dairenin dava dışı ...'e 120 bin TL 'ye satılması konusunda anlaştıklarını, davacı alacaklıya herhangi bir borcunun bulunmadığını savunarak, davanın reddine ve davacı aleyhine %20 oranında kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -241,6 +277,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2017/7791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362637000)
+
 Davacı, 20.12.2013 tarihinde başlatmış olduğu icra takibi ile ödenmediği iddia olunan kira bedellerinin davalılardan tahsilini talep etmiştir. Davalılara ödeme emrinin 23.12.2013 tarihinde tebliğ edilmesinden sonra, borçlular vekili tarafından süresinde ve 27.12.2013 tarihinde takibe itiraz edilmiştir. Davaya dayanak icra takip dosyası içerisinde, davalı borçluların, itiraz dilekçelerinin, davalı alacaklıya tebliğ edildiğine dair herhangi bir bilgi ve belgeye rastlanmamıştır.
 
 …
@@ -250,6 +288,8 @@ Bu durumda 01.06.2015 tarihinde açılan davanın süresinde açıldığının k
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/7696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387795400)
 
 Davalılar vekili, müvekkilinin icra takibine yaptığı itirazın kaldırılması için davacı tarafından dava açıldığını ve davanın derdest olduğunu, davacının gönderdiği kat ihtarına itiraz edildiğini, kat ihtarının kesinleşmediğini, icra takibi ile talep edilen akdi faiz ve temerrüt faizlerinin fahiş olduğunu ve başlangıç tarihlerinin tespit edilemediğini, alacak likit olmadığını savunarak davanın reddi ile davacı aleyhine %40 icra inkar tazminatına karar verilmesini istemiştir.
 

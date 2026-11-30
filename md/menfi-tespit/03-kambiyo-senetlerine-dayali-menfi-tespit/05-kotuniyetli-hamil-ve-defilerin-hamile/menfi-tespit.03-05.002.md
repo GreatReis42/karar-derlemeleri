@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/4944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687108800)
+
 Davacı; davalılardan ... ile imzaladığı 14.07.2012 tarihli adi yazılı gayrımenkul satış sözleşmesi uyarınca kalan 17.900 TL borcu için 20.000 TL bedelli ve diğer kısımları boş olan senet imzalatıldığını, davalı ... tarafından aleyhine bu bonoya dayalı olarak icra takibi başlattığını, davalı ... ile arasında herhangi bir hukuki ya da ticari ilişki olmadığını, takibe konu senedin teminat senedi olduğunu, senette lehtar olarak ismi yazılı davalı ...’in davalı ... ile gizli ortak olduğunu, ...’e sözleşme borcu için 6.000 TL daha ödeme yaptığını ve bunun senede yazıldığını, daha sonra kardeşinin senet borcundan mahsup edilmek üzere bu davalının hesabına toplamda 10.000 TL yatırdığını, kalan 1.900 TL borcun ise elden ödendiğini, iyiniyetli olarak .... senedi geri istemediğini, senedin Mehmet tarafından kötüniyetli doldurulduğunu ve ciro edildiğini, ... ile ... arasında vekalet ilişkisi olduğunu, lehtar kısmı boş bırakılan senedin geçersiz olduğunu belirterek senet nedeniyle borçlu olmadığının tespitine ve lehine kötüniyet tazminatına hükmedilmesini istemiştir.
 
 Davalı ...; iyi niyetli hamil olduğunu, keşideci ile lehtar arasındaki ilişkiyi bilemeyeceğini, senet bedelinin senette adı olmayan kişiye ödendiği savunmasının kendisini bağlamayacağını, senedin kambiyo senedi olmakla bu definin kendisine karşı ileri sürülmesinin mümkün olmadığını belirterek davanın reddini istemiştir.
@@ -38,6 +40,8 @@ Bu durumda her ne kadar mahkemece; senedin geçersiz olduğu gerekçesiyle hamil
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı ...’in temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle davalı ...’nın temyiz itirazlarının kabulü ile ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/3833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663532800)
 
 Davalı ... vekili, davalının tacir olmaması nedeni ile davanın görevsiz mahkemede açıldığını, davacının kötüniyetli davayı açtığını, iddialarının farazi olduğunu, davalının bono borçlularından alacaklı olduğunu savunarak davanın reddini, alacağın %20'sinden az olmamak üzere kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı ... vekilinin temyiz isteminin r
 
 ## Yargıtay 19. HD 2019/5332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567210900)
+
 Davacı vekili, davalılardan ...'ın hileli davranışlarla davacıya davaya konu 250.000,00 TL'lik senedi imzalattığını, davalıların birlikte hareket ederek iyiniyetli 3. kişi savunmasından yararlanmak amacıyla davalı ...'ın senedi diğer davalı ...'ye cirolayarak icra takibine konu ettiklerini, davacının kendisi hakkında yapılan takibi öğrendiğinde hemen Cumhuriyet Başsavcılığı'na suç duyurusunda bulunduğunu ileri sürerek davacının davaya konu senet ve bu senede dayalı başlatılan takip nedeniyle davalılara borçlu olmadığının tespiti ile % 40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, davalı ...'nün diğer davalıdan alacağı borcu nedeniyle bu senedi aldığını ve davacı ile diğer davalı hakkında icra takibi başlattığını ve işlemleri devam ettirdiğini, davalı ...'nün iyiniyetli 3. kişi durumunda olduğunu, davacının muvazaa ve kötüniyet iddialarının gerçek olmadığını, bononun sebepten mücerret olduğunu, davacının kötü niyet iddiasını ispat etmesi gerektiğini savunarak, davanın reddi ile % 40 tazminata karar verilmesini istemiştir.
@@ -71,6 +77,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2018/4658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474351100)
+
 6762 sayılı TTK'nın 599. maddesi (6102 sayılı TTK md.687) uyarınca keşideci ile lehtar arasındaki hukuki ilişkiden kaynaklanan şahsi defilerin hamile karşı ileri sürülebilmesi, hamilin bu çeki keşidecinin borçlu olmadığını bile bile devralması koşuluna bağlıdır. Başka bir anlatımla hamilin çeki kötü niyetle iktisap ettiği kanıtlanmadıkça keşidecinin lehdara karşı ileri sürebileceği şahsi defileri iyiniyetli hamile karşı ileri sürmesi mümkün değildir. Somut olayda davacılardan ... Ürünleri San. Tic. Ltd. Şti. tarafından davalının davaya konu çeki kötü niyetle iktisap ettiği iddia ve ispat edilmiş değildir.
 
 …
@@ -78,6 +86,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 24/11/2016 tarihli ve 2016/4219-2016/15081 E.-K. sayılı onama kararının kaldırılarak, hükmün belirtilen gerekçelerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409276800)
 
 Davacı vekili, davalı ... Turizm AŞ tarafından davacı hakkında başlatılan icra takibine dayanak senedin bir kısım unsurları eksik olarak diğer davalı ... Turizm Ltd.
 
@@ -98,6 +108,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173387000)
+
 Davacı vekili, müvekkili aleyhine davalılardan.... tarafından bonoya dayalı olarak icra takibine girişildiğini, müvekkilinin bonoda keşideci, davalı ....in lehtar, ...in ise hamil olduğunu, müvekkilinin davalıları tanımadığını, imzalı boş bononun ele geçirilerek doldurulduğunu, bononun bedelsiz olduğunu ileri sürerek icra takibine konu bonodan dolayı borçlu olmadığının tespitine ve %40 tazminata karar verilmesini talep ve dava etmiştir.
 
 …
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2016/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148485600)
+
 Davacı, davalı şirketin yapımını üstlendiği İnşaatında mantolama işlerini yaptığını, bu sözleşme nedeniyle 50.000,00 TL bedelli teminat senedi verdiğini, senedin defalarca istenmesine rağmen verilmediğini ve şirket yetkilisi Ö..'ın arkadaşı olan tarafından İcra Müdürlüğü'nün 2010/ Esas sayılı takip dosyası ile icra takibi başlatıldığını, her iki davalının işbirliği ile davalı şirkete teminat mukabilinde verilmiş bono için daha sonra ciro yoluyla devir edilmiş gibi gösterilerek takip yapılıp tahsili cihetine gidildiğini belirterek, bono ve takip sebebi ile borçlu olunmadığının tespitine, %40'tan aşağı olmamak üzere tazminata hükmedilmesini istemiş, davalılar davanın reddini savunmuş, mahkemece takibe konu senedin teminat senedi olduğunun ispatlandığı, buna yönelik def'inin davalı S..'i de bağlayacağı gerekçesiyle borçlu olunmadığının tespitine karar verilmiştir.
 
 Menfi tespit ve istirdat davası İcra İflas Kanunu (İİK) 72. maddede düzenlenmiştir. Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir (72/1. madde). Zaman bakımından uygulanacak olan 6762 sayılı Türk Ticaret Kanunu'nun (TTK) 690/1. maddesi yollamasıyla bonolar hakkında da uygulanması gereken TTK'nın 599. maddeye göre hamilin bonoyu iktisap ederken bile bile borçlu zararına hareket ettiği kanıtlanmadıkça, lehdara karşı ileri sürülebilecek def'iler hamile karşı ileri sürülemez. Bu nedenle şahsi def'ilerin ileri sürülebilmesi için hamilin bile bile keşideci zararına hareket ettiğinin yani iktisabında kötüniyetli olduğunun ispatlanması gerekmektedir.
@@ -121,6 +135,8 @@ Menfi tespit ve istirdat davası İcra İflas Kanunu (İİK) 72. maddede düzenl
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı şirketin tüm temyiz itirazlarının reddine, 2. bent uyarınca hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/4008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171596300)
 
 Mahkemece, tüm dosya kapsamına göre, ihtiyati haciz talebine konu çekle ilgili İstanbul Anadolu 2. Asliye Ticaret Mahkemesince çekin keşidecisi ...
 
@@ -132,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyatiz haciz talep eden vekilinin te
 
 ## Yargıtay 19. HD 2015/3045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190730700)
+
 Davacılar vekili, müvekkilleri tarafından imzalanan, ölü ... tarafından parmak basılan boş senedin 1970'li yıllarda arazi satışı sebebiyle davalı ...'a verildiğini, arazi satışından herhangi bir borç kalmadığı halde adı geçen davalı tarafından senedin ...'e ciro edilerek sahte olarak doldurulup takibe konulduğunu, senedin keşidecilerinden ... 1993 yılında ölmüş olduğundan 30.12.2003 tarihinde senedi tanzim etmesinin mümkün olmadığını ileri sürerek, müvekkillerinin davalılara takibe konu senet nedeniyle borçlu olmadıklarının tespitine, kötü niyetli icra takibi nedeniyle her bir davacı için ayrı ayrı takip miktarının %40'ı oranında kötü niyet tazminatının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -142,6 +160,8 @@ Hal böyle olunca, davacılar vekiline davalı ...'in senedi iktisap ederken kö
 SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenlerle davacılar vekilinin diğer temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166520000)
 
 Davacı vekili,müvekkilinin dava dışı ... firmasından akaryakıt almak üzere sezon öncesi avans çekleri verdiğini, ancak anılan firmanın kendilerine akaryakıt vermediğini, bu şirket aleyhine açmış oldukları menfi tespit davasında çeklerin bedelsiz kaldığının tespit edildiğini, buna rağmen 03.10.2010 keşide tarihli 24.100 TL ve 04.11.2010 keşide tarihli 19.700 TL bedelli çeklerin temlik alan davalı firmaya ödendiğini alacaklıya karşı haiz olunan defilerin temlik alan davalıya karşı da ileri sürülebileceğini, ileri sürerek, bedelsiz kalan çekler sebebiyle davalı şirkete ödenen 43.800 TL'nin tahsilini talep ve dava etmiştir.
 
@@ -159,6 +179,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 19. HD 2014/16755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107498800)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; dava konusu senedin davacı tarafından aralarında ticari ilişki bulunan davalı U...A.Ş.'ye teminat olarak verildiği, karşılığında herhangi bir mal alınmadığı, söz konusu senedin U...A.Ş. tarafından D.. Bilgisayar...Ltd.
 
 …
@@ -169,6 +191,8 @@ Mahkemece bu hususlar gözetilmeden, bu yöndeki deliller toplanıp değerlendir
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı banka yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107265800)
 
 Davalı; davanın reddini istemiştir.
 
@@ -182,11 +206,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına B
 
 ## Yargıtay 19. HD 2011/14317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810931700)
+
 Yapılan bu açıklamalardan da anlaşılacağı üzere davacı keşideci, temlik eden davalı hamile karşı çek nedeniyle sahteciliğe dayalı olarak borçlu olmadığının tespiti istemiyle davalı hamile karşı işbu menfi tespit davasını açmasında hukuki yarar bulunmaktadır. Ne var ki; mahkemece davanın sahtecilik iddiasına dayalı olduğu gözetilerek konusunda uzman bilirkişi kurulundan veya Adli Tıp Kurumu’ndan dava konusu çekteki imza üzerinde inceleme yaptırılıp bir rapor alınarak karar verilmesi gerekirken eksik incelemeyle İcra Hukuk Mahkemesinde alınmış olan bu yöne ilişkin raporla yetinilerek karar verilmesinde isabet bulunmadığı gibi, davanın menfi tespit davası olduğu dikkate alınarak imzanın davacıya ait olmadığının saptanmasında ise sadece borçlu olmadığının tespitine karar vermekle yetinilmesi gerekirken 3.kişilerin haklarını ihlal edecek biçimde çekin iptaline de karar verilmesi doğru değildir. Ayrıca; davalı hamilin çeki ciro yoluyla iktisap ettiği, bu nedenle kötüniyetli hamil olduğu da kanıtlanamadığı gözetilerek tazminatla sorumlu tutulmaması gerekirken aksine %40 tazminatla sorumlu tutulması da doğru değildir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/13074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811990300)
 
 Davalı vekili, davacının çekteki imzasını haksız ve kötüniyetli olarak inkar ettiğini, davaya konu çeki müvekkilinin ciro yolu ile iktisap ettiğini, imzanın davacıya ait olup olmadığını bilebilecek durumda olmadığını bildirerek davanın reddini istemiştir.
 
@@ -200,6 +228,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 19. HD 2010/7992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813434100)
+
 Davalı ... duruşmadaki beyanında bono teminat amacıyla düzenlenmiş ise de, taşınmaz satımı nedeniyle halen alacağı bulunduğunu ve bu nedenle bononun iade edilmediğini, kendisinin ...’a olan borcu nedeniyle bonoyu bu şahsa ciro ettiğini bildirerek davanın reddini savunmuştur.
 
 Yargılama sürerken davacı yanca aynı bonoyla ilgili olarak bu kez son ciranta ... aleyhine kötüniyetli hamil olduğu gerekçesiyle ... 1.Asliye Hukuk Mahkemesinde menfi tespit davası açılmış ve anılan mahkemece birleştirme kararı verilerek bu dosya esası kapatılmıştır.
@@ -209,6 +239,8 @@ Yargılama sürerken davacı yanca aynı bonoyla ilgili olarak bu kez son cirant
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2007/11163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890786500)
 
 Davacı vekili, lehtarı dava dışı ... A.Ş., keşidecisi müvekkili şirket olan 22.07.1999 keşide tarihli 500.000.000.-TL. bedelli, 21.08.1999 keşide tarihli 500.000.000.-TL. bedelli 18.09.1999 keşide tarihli 432.360.000.-TL. bedelli çeklere dayalı olarak davalının icra takibine giriştiğini ileri sürerek çeklerden dolayı müvekkilinin davalıya borçlu olmadığına karar verilmesini talep ve dava etmiştir.
 

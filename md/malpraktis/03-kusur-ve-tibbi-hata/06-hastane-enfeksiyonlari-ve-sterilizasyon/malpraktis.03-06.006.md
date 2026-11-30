@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2017/11661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382691900)
+
 Davalı ... Sağlık Hizmetleri ...Ltd.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün temyiz eden davacılar yarar�
 
 ## Yargıtay 13. HD 2017/10075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/375564800)
+
 Davalılar, yapılan tedavinin usulüne uygun olduğunu savunarak davanın reddini dilemiştir.
 
 Mahkemece, Adli Tıp raporlarına dayanılarak davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
@@ -50,6 +54,8 @@ Somut olayda, davacılar, murisleri babalarına uygulanan tedavide gereken özen
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/4016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354628700)
 
 Davacı, 08.10.2010 tarihinde öğretmen olarak görev yaptığı okulda öğrencilerin oynadığı topun üzerine basarak düşmesi üzerine ayağını beton zemine çarptığından ayağında kırık meydana geldiğini, davalı doktor tarafından 09.10.2010 tarihinde ameliyat edildiğini, 12.10.2010 tarihine kadar hastanede kaldığını, taburcu olurken davalı doktorun 2 günde bir pansumana gelmesi gerektiğini söylediğini, 45 gün boyunca pansumana gidip gelmesine rağmen yaranın iyileşmediğini, sonrasında aynı hastanede dermatoloğa gittiğini bir süre daha tedavi uyguladığını, ancak yaranın iyileşmediğini, yaranın iyileşmemesi üzerine ... üniversitesine, ... el mikro cerrahi ortopedi ve travmatoloji hastanesine muayene ve tedavi için gittiğinde bu tür yaranın bir dakika bile açık kalmaması gerektiği, kemiğin enfeksiyon kapması halinde ayağının kesilme riskinin olduğunun söylendiğini, bunun üzerine 2 kez ameliyat olduğunu ve kolundan alınan dokunun yaranın olduğu bölgeye nakledildiğini, halen enfeksiyonun geçmediğini ve yaranın kapanmadığını ileri sürerek, 1.000,00 TL maddi 20.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -68,6 +74,8 @@ SONUÇ: Yukarıda 1 no'lu bentte açıklanan nedenlerle temyiz olunan kararın d
 
 ## Yargıtay 15. HD 2017/3417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367596400)
+
 Dava, tıbbi kurallara aykırı diş tedavisinden kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, mahkemece davanın kısmen kabulüne, kısmen reddine dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
 …
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların tüm, davacın�
 
 ## Yargıtay 15. HD 2017/3393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367596000)
+
 Davacı vekili, müvekkilinin karın yağlarını alması hususunda davalı doktor ile anlaştığını, ameliyat sonrası karın örtüsü apsesine maruz kaldığını, ikinci kez ameliyat olmak zorunda kaldığını, iki ay boyunca sürekli tedavi altında kalması nedeniyle ruhsal bunalım geçirdiğini ileri sürerek maddi ve manevi tazminat isteminde bulunmuştur.
 
 …
@@ -91,6 +101,8 @@ hususların yüklenicinin genel ihbar zorunluluğu kapsamında olduğu açıktı
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2016/10944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269150700)
 
 Davacı idare; davalının ... Çocuk Hastanesinde görevli doktor olduğunu, yüksek ateş şikayeti ile getirilen dava dışı bebeğin muayenesinin davalı doktor tarafından yapılarak evine gönderildiğini, ilerleyen saatlerde bebeğin ateşinin yükselmeye devam ettiğini ve neticesinde yaşamını yitirdiğini, bebeğin yakınları tarafından ... 1.
 
@@ -110,6 +122,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle davalı yararı
 
 ## Yargıtay 13. HD 2016/10662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229301800)
+
 Davacı, davalı doktor ... tarafından hemeroid rahatsızlığı nedeniyle muayene edildiğini, kendisine daha önce zaten başka bir hastanede 1. derece hemeroid tanısı konulduğunu ancak tavsiye edilen sağlıklı yaşam metodlarını uyguladığı halde tam olarak iyileşemediğinden davalıya başvurduğunu, ameliyat olmak istemediği halde davalının kendisine ertesi gün iyileşeceği konusunda teminat vermesi ve yoğun ikna çabaları sonucunda ameliyat olmaya karar verdiğini, davalının muayenehanesinde geçirdiği ameliyat sonrasında işine geri döndüğünü ancak karın ağrısı ve kanama şikayetlerinin başgösterdiğini, işyerindeki doktorun kendisine en az 1 hafta istirihat etmesini telkin ettiğini, ancak davalıyı aradığında davalının buna gerek olmadığını söylediğini ve 09.12.2010 tarihinde kanama ve şiddetli ağrı şikayetleri ile acile kaldırıldığını, kan nakli yapılması gerektiğini, 5 gün hastanede yattığını ve sonrasında da 10 gün rapor aldığını, ameliyat öncesinde davalı doktorun tüm bu yaşananlar ile ilgili kendisini bilgilendirmeyip tam tersi ertesi gün işine dönebileceği ve ameliyatın hiç risk barındırmadığı konusunda kendisine garanti verdiğini beyanla 20.000,00 TL manevi tazminatın 06.12.2010 tarihinden
 itibaren işleyecek yasal faizi ile ve davalıya ameliyat için ödediği 450,00 TL ile ihtarname gideri olan 120,00 TL nin de davalıdan yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -128,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2015/19001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139419000)
+
 Davalı Esteworld Sağlık Hizm. A.Ş.vekili cevap dilekçesinde; davacının yaşı, mesleği, eğitim durumu ve dünya tecrübesi gereği her ameliyatın bir komplikasyon riski olduğunu ve olabileceğini bilecek durumda olduğunu, müvekkili firma ve doktorun ne kontrol için ne de sonrasında kendisine ulaşıp muayeneye ve kontrole gelmesini sağlayamadıklarını, davacının kendi üzerine düşen yükümlülüklerini yerine getirmediğini, gerekli kontrolleri tam ve zamanında yaptırmadığını, bu nedenle iddia ettiği durumun neden kaynaklandığının dahi incelenemediğini, kendi rızası ile Bükreş'e döndüğünü, amacının maddi menfaat sağlamak olduğunu bildirerek, davanın reddini istemiştir.
 
 …
@@ -141,6 +157,8 @@ Adlı Tıp Kurumu Başkanlığı 2.İhtisas Kurulu'nun 14/05/2014 tarihli raporu
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2015/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170715000)
 
 Davacı, 16.08.2005 tarihinde şiddetli bel ve sırt ağrısı şikayetiyle davalı ...ne başvurduğunu, bel fıtığı teşhisiyle davalı doktor ... tarafından ameliyat edildiğini, 17.08.2005 tarihinde taburcu olduğunu, taburcu olduğu günün gecesi yüksek ateş ve ağrı nedeniyle tekrar davalı hastaneye başvurduğunu, ilaç tedavisine rağmen şikayetleri geçmeyince .....ne müracaat ettiğini, yapılan kontrollerde ve çekilen .... sonucunda operasyon bölgesinde hematom saptandığını, bu nedenle 20.08.2008 tarihinde ikinci kez operasyon yapıldığını ancak aynı şikayetlerin tekrar başlaması nedeniyle ...ne başvurduğunu, yapılan tahliller sonucunda sinir uçlarında operasyona bağlı enfeksiyon geliştiği sonucuna varıldığını, orada da 3. bir ameliyata alındığını, davalı hastanede doktorlar ve teknik ekip tarafından gerekli özen gösterilmediğinden enfeksiyon kaptığını, tarifi imkansız ağrılar çektiğini ve 25 gün içinde iki kez operasyon geçirdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 1.000-TL maddi tazminat ve 100.000-TL manevi tazminat olmak üzere toplam 101.000-TL tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -159,6 +177,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 13. HD 2014/22576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103019900)
+
 Davacı,11.05.2008 tarihinde dişindeki ağrı üzerine tedavi için davalıya başvurduğunu, davalının bir adet morfin iğnesi yaptığını,fenalaşıp çenesinin kilitlenerek normal fonksiyonunu göremediğini,davalının kas gevşetici yazarak başkaca bir tedavi uygulamadığını,bir hafta kas gevşeticiyi kullanmaya devam ettiğini ancak,hiç bir gelişme göstermemesi üzerine davalıya yeniden müracat ettiğini,davalının kas gevşetici kullanmaya devam etmesini önermesi üzerine ikna olmayarak Kocaeli S..
 
 …
@@ -175,6 +195,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına
 
 ## Yargıtay 13. HD 2014/794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102646000)
+
 Davacı, 14.7.2009 tarihinde düşme sonucu bilinci kapalı vaziyette davalı hastaneye müracaat edildiğini, yoğun bakım sonrası iki kez ameliyat edildikten sonra taburcu olduğunu, ancak ağrıları artınca başka bir hastaneye müracaat ettiğini ve Uludağ Tıp Fakültesine sevk edilerek takılan tüm platinlerin söküldüğünü ileri sürerek, davalının kusuru nedeni ile maddi ve manevi tazminata karar verilmesini istemiştir.
 
 Davalı, davacının tedavisinde ve ameliyatında yapılması gereken her türlü tıbbi işlem ve müdahalenin yapıldığını, hiçbir kusurun bulunmadığını savunarak davanın reddini dilemiştir.
@@ -189,19 +211,23 @@ SONUÇ; Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2013/13976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761637000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, Adli Tıp Kurumu 3.İhtisas Kurulu ve itiraz üzerine Adli Tıp Kurumu Genel Kurulunun düzenlemiş olduğu raporlarda küçüğün ameliyat ve tedavisi sırasında yapılan işlemlerin tıp kurallarına uygun olduğu, davalı hekim ve hastanenin küçüğün ölümünde herhangi bir kusurlarının olmadığının tespit edildiği gerekçeleri ile davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
 
 …
 
-Ayrıca davalı doktorlardan KBB Hastalıkları Uzmanı Dr. ... ve Anestezi ve Reanimasyon Uzmanı Dr. Ercüment Ozan hakkında davacı baba ... tarafından ... Tabip Odasına yapılan şikayet başvurusu üzerine, ... Tabip Odası ... Kurulu’nun almış olduğu kararda; “Ameliyatta gelişen durum bir komplikasyon olarak kabul edilmekle beraber ortaya çıkan komplikasyonun yönetiminde yeterli ve gerekli özenin gösterilmediği ve bu özensizliğin hastanın vefatına neden olduğu” kanaatiyle her iki hekime 15 gün meslekten alıkoyma cezası verilmiştir. Yapılan itiraz üzerine hekim ... hakkındaki ceza bozulsa bile, hekim Ercüment Ozan hakkındaki ceza onanmıştır.
+Ayrıca davalı doktorlardan KBB Hastalıkları Uzmanı Dr. ... ve Anestezi ve Reanimasyon Uzmanı Dr. ... hakkında davacı baba ... tarafından ... Tabip Odasına yapılan şikayet başvurusu üzerine, ... Tabip Odası ... Kurulu’nun almış olduğu kararda; “Ameliyatta gelişen durum bir komplikasyon olarak kabul edilmekle beraber ortaya çıkan komplikasyonun yönetiminde yeterli ve gerekli özenin gösterilmediği ve bu özensizliğin hastanın vefatına neden olduğu” kanaatiyle her iki hekime 15 gün meslekten alıkoyma cezası verilmiştir. Yapılan itiraz üzerine hekim ... hakkındaki ceza bozulsa bile, hekim ... hakkındaki ceza onanmıştır.
 
 …
 
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden davacılar yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2013/11915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568423000)
 
 Davalı Hastane, operasyonun başarıyla gerçekleştiğini, ameliyat hakkında davacılara bilgi verildiğini, Bakanlıkça zorunlu tutulan ''sterilizasyon izin belgesi" denilen ve yapılacak uygulamanın öncesi ve sonrası hakkında bilgi veren ve operasyonu yaptıracak kişi tarafından bu operasyona izin verildiğini gösteren belgenin davacılar tarafından imzalandığını, sadece tüplerin bağlatılması değil hiçbir doğum yönteminin %100 gebeliği önleyemeyeceğini, nitekim tüplerin bağlatılması yönteminde de ortalama 150-200 kadından birinin gebe kalma durumunun ortaya çıkacağını savunarak davanın reddini dilemiştir.
 
@@ -216,6 +242,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacılar yararına BOZULMASI
 
 ## Yargıtay 13. HD 2013/4018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539118300)
+
 Davacı, geçirdiği trafik kazası sonucunda bacağının kırıldığını ve ameliyat olduğunu, kontrollerinin davalı hastanede görevli davalı doktor tarafından yapıldığını, platinleri çıkarılırken bacağının tekrar kırıldığını, yeniden ameliyat olmak zorunda kaldığını, yanlış tedavi nedeniyle bacağının kısaldığını, sakat kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 100.000-TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -229,6 +257,8 @@ Anılan raporda, soyut bir ifadeyle davacıda meydana gelen açık kırığın s
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/3351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531967600)
 
 Davacı, davalı hastanenin reklamlarında şeker hastalarının iyileşmeyen yaralarının “Hiperbarik Oksijen tedavisi” ile iyileştirildiğini görerek davalı hastaneye başvurduğunu, ortopedi doktoru olan diğer davalı tarafından muayene edilerek oksijen tedavisine başlandığını, ancak her geçen gün bacağındaki ağrılarının arttığını, buna rağmen doktorun tedaviye devam ettiğini, sol ayak orta parmağının kangren olduğunu ve ameliyatla alındığını, buna rağmen doktorun ısrarla tedaviye ettiğini, kesilen parmağının enfeksiyon kaparak uzun süre iyileşmediğini, ayağının gittikçe kötüleşmesi üzerine başka bir hastaneye başvurduğunu, orada diğer ayak parmaklarının da alındığını, kendisine yanlış ve bilinçsizce bir tedavi uygulandığını, hastanenin bu tedaviyi uygulamak için ruhsatının bulunmadığını ve doktorun da konunun uzmanı olmadığını, tedavi nedeniyle hastaneye seans başı ücret ödediğini, araçla gidip gelmek hatta bazen şoför tutmak zorunda kaldığını, yeme içme vs harcamalarda bulunduğunu ileri sürerek, fazlaya ve manevi tazminata ilişkin hakları saklı kalmak üzere 7.000-TL maddi tazminatın faizi ile davalılardan tahsiline karar verilmesini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943711000)
+
 Dava, iş güvenliği uzmanlığı hizmeti verilmesine ilişkin sözleşmeden kaynaklı hizmet bedelinin tahsili istemiyle başlatılmış icra takibinin İstanbul Çalışma ve İş Kurumu Müdürlüğü tarafından kesilen idari para cezası kadar olan kısmına davalı tarafça itiraz edilmesi sebebi ile açılan itirazın iptali davasıdır.
 
 …
@@ -38,6 +40,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 15. HD 2023/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974847100)
+
 Tüm dosya kapsamına göre, davacı taraf 133.337,26 TL alacak için icra takibi başlatmış olup, davalı taraf takip borcunun 50.717,21 TL'lik kısmına itiraz etmiş, yargılama aşamasında da bu bedelin 8.799,29 TL'lik kısmını ödemiştir. Bu durumda, davacının bakiye alacağının 41.917,92 TL kaldığı, davalı tarafından kesilen 40.000,00 TL cezai şart bedel alacağı düşüldüğünde davacının 1.917,92 TL alacaklı kaldığı, davacı kayıtlarında bulunan ancak davalı ticari defterlerinde bulunmayan bu miktar itibariyle 3 adet fatura alacağının davacı tarafından ispat edilemediği anlaşıldığından, davacının bakiye alacağının bulunmadığı anlaşılmıştır. Mahkemenin davacının alacağı bulunmadığından bahisle davanın reddine karar vermiştir. Ancak davalı taraf 8.799,29 TL ödemeyi iş bu davanın açılmasından sonra ödemiş olması sebebiyle ödenen miktar için davanın konusuz kalması sebebiyle karar verilmesine yer olmadığına dair karar verilmesi gerekirken, mahkemenin tüm alacak miktarı yönünden davanın reddine karar vermesi hatalı olmuştur. Yargıtay Hukuk Genel Kurulu'nun 27/04/2005 tarih 2005/19-286 E., 2005/268 K. Sayılı kararında da vurgulandığı üzere;
 İcra ve İflas Kanunu’nun 67. maddesinde düzenlenen ve uygulamada “kötüniyet tazminatı” olarak adlandırılagelen tazminat türü, sadece ve ancak, takibe girişmekte kötüniyetli bulunduğu borçlu tarafından açıkça kanıtlanmış olan ya da öyle olduğu ayrıca kanıtlanmasına gerek bulunmaksızın dosya kapsamından açıkça anlaşılabilen alacaklıya yönelik bir yaptırım niteliğindedir. Alacağının varlığına maddi hukuk kuralları çerçevesinde inanarak icra takibine girişen, ancak bunu usul hukuku kurallarına uygun şekilde kanıtlayamadığı için itirazın iptali istemi reddedilen bir alacaklı, İ.İ.K.nun 67. maddesi anlamında “haksız” ise de, kötüniyetli olarak kabul edilebilmesine ve dolayısıyla, bu iki koşulun birlikte gerçekleşmesini açıkça şart koşan söz konusu hüküm çerçevesinde tazminatla sorumlu tutulmasına hukuken olanak yoktur. Alacaklının anılan tazminata mahkum edilebilmesi, açıkça, takibin kötü niyetle yapılmış olması koşuluna bağlanmıştır.
 
@@ -47,6 +51,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davalı vekilinin ist
 
 ## İstanbul BAM 37. HD 2023/1297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892699200)
+
 Madde gereği "Hakimin yargılamanın makul sürede yürütülmesi yükümlülüğü" nazara alınarak (Mahkememize gönderilen dosyalarının yargılaması sırasında tahkikatın tamamlanmış olduğu dosyaları yönünden ise "hakimin tarafsızlığı" ilkesine aykırı hareket etmeme ve dosyalar açısından kayırma yapılma şeklinde algı oluşmaması hususu da birlikte değerlendirilerek) görev dava şartı yokluğu nedeniyle davanın usulden reddine, devir kararı veren Mahkeme tarafından görevsizlik ve devir kararı verilmesi nedeniyle olumsuz görev uyuşmazlığı oluştuğu kanaatine varılarak kararın kanun yoluna başvurulmaksızın kesinleşmesi halinde uyuşmazlığın giderilmesi için dosyanın ilgili Bölge Adliye Mahkemesi'ne gönderilmesine, buna göre tanzim edilen ara karar "2" nolu bentteki "Verildiği anda kesin olan kararlarda kararın tebliği tarihinden itibaren iki hafta içinde taraflarca müracaat edildiğinde dosyanın görevli Tekirdağ Nöbetçi Asliye Hukuk Mahkemesine (Asliye Ticaret Mahkemesi Sıfatıyla) GÖNDERİLMESİNE," ibarelerinin kaldırılarak yerine "Görevli mahkemenin Tekirdağ Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi Sıfatıyla) olduğunun tespitine ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 Dava, kooperatif üyesinin alacağını tahsili amacıyla kooperatif yöneticileri aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.1163 sayılı Kooperatifler Kanunu’nun 59/3. maddesinde; "Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur" hükmüne yer verilmiş, 62/1. maddesinde ise yönetim kurulu üyelerinin görevleri belirtilmiş, yönetim kurulunun, kooperatif amaçlarının gerçekleşmesi ve ortakların çıkarlarının korunması ile ilgili olarak yasalara, anasözleşme hükümlerine ve genel kurul kararlarına göre işleri titizlikle yürütecekleri ve kooperatifin başarısı ve gelişmesi yolunda gereken çabayı göstermekle görevli oldukları açıklanmıştır. 62/3. maddesinde ise; "Yönetim Kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar" hükmüne yer verilmiştir.
 
@@ -54,6 +60,8 @@ Aynı Kanun'un 98. maddesi yollaması ile TTK'nın 336. maddesi uyarınca, genel
 Hukuk Dairesi ESAS NO: 2013/6611 -KARAR NO: 2013/7768) Açıklanması gereken diğer bir husus ise; davanın açıldığı tarihte Tekirdağ İli'nde ayrı bir Ticaret Mahkemesi bulunmaması nedeniyle Asliye Hukuk Mahkemesinde (ticaret mahkemesi sıfatı ile) açılan davanın, yargılama sırasında Tekirdağ İli'nde ayrı bir Asliye Ticaret Mahkemesi kurulması nedeniyle bu mahkemeye devredilmesi gerekip gerekmediği noktasında toplanmaktadır. Konu ile ilgili Yargıtay 3.HD'nin 2022/1991 E., 2022/3857 K. Sayılı kararı "Dava konusu edilen hukuki uyuşmazlığın meydana geldiği tarihte yürürlükte olan yasalara göre kurulmuş bulunan mahkemelerin uyuşmazlığı çözmesi ana kural olmakla birlikte bazen yasal düzenlemelerle böyle bir uyuşmazlığın çözümü yeni kurulan mahkemelere de verilebilmektedir (Yargıtay Hukuk Genel Kurulu'nun 18/05/2011 tarihli ve 2011/11-233 E. 2011/330 K., 04/04/2019 tarihli ve 2017/11-10 E. 2019/401 K. sayılı kararları ile Yargıtay 5. Hukuk Dairesi'nin 21/02/2022 tarihli ve 2022/1073 E.
 
 ## İstanbul BAM 12. HD 2023/1280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925015300)
 
 …
 
@@ -64,6 +72,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden/ davacı ve
 
 ## İstanbul BAM 12. HD 2023/1259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943489500)
+
 …
 
 : Talep, ticari ilişki sonucunda oluşan cari açık hesap bakiyesinin tahsili istemiyle başlatılan icra takibine itirazın iptali davasında ihtiyati haciz kararı verilmesine ilişkindir. İİK'nın 257/1. maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı ihtiyati haciz talebinde bulunabilir. İİK'nın 258/1. maddesinin 2. cümlesine göre: "İhtiyati haciz kararı verilebilmesi için alacaklı, alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecburdur." Bu madde uyarınca İhtiyati haciz talep eden,para borcunun alacaklısı olduğunu, borcun rehinle temin edilmediğini ve vadesinin geldiğini mahkemeye kanaat getirecek tarzda ispat etmek durumundadır. İİK 257. maddesi hükmü uyarınca ihtiyati haciz kararı verilebilmesi için muaccel bir para alacağının bulunması ön koşuldur. Varlığı ihtilaflı ve tespite muhtaç olan bir alacak talebi yönünden ortada muaccel veya müeccel bir para alacağı bulunduğu söylenemeyecektir. Somut olayda; davacı tarafından davalı adına düzenlenen e-faturalar ve cari hesap ekstresi, mutabakat metni ve ayrıca mutabakat metninin gönderildiği mail ibraz edilmiştir.
@@ -72,6 +82,8 @@ Faturaların e-fatura olarak düzenlendiği, e-faturalara ve e-irsaliyelere itir
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 22. HD 2023/1245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913463200)
 
 Davacı vekili, müvekkili firmanın davalı ile, davalıya ait ... İli, ... İlçesi, ...
 
@@ -94,6 +106,8 @@ Bu duruma göre; İzmir 21. İcra Dairesinin 2017/12735 Esas sayılı dosyasınd
 
 ## İstanbul BAM 43. HD 2023/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979261600)
+
 …
 
 : Dava; cari hesap ilişkisinden kaynaklanan bakiye borç nedeniyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali davasıdır.Davacı tarafından davalı hakkında İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasında 14/05/2013 tarihinde fatura ve cari hesap ekstresi alacağına ilişkin 44.342,42 TL asıl alacak, 1.257,00 TL işlemiş faiz olmak üzere toplam 45.600,42 TL üzerinden iflas yolu ile icra takibi başlatılmış, borçlunun 39.529,00 TL'lik kısma, faize ve tüm ferilerine itiraz etmesi üzerine itiraz edilen kısım üzerinden takip durmuş, akabinde davacı 20/03/2014 tarihinde aynı dosya üzerinden fatura ve cari hesap ekstresi alacağına ilişkin ilamsız icra takibi başlatmış, borçlunun 39.529,00 TL'lik kısma (4.813,42 TL hariç), faize ve tüm ferilerine itiraz etmesi üzerine itiraz edilen kısım üzerinden takibin durdurulmasına karar verilmiştir. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Davalı borcunun bulunmadığını savunmuştur.
@@ -103,6 +117,8 @@ Bu duruma göre; İzmir 21. İcra Dairesinin 2017/12735 Esas sayılı dosyasınd
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2023/1225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975651700)
 
 Davacı vekili özetle; taraflar arasında akdedilen 28.02.2008 tarihli taşeron sözleşmesiyle müvekkilinin davalının yüklenicisi olduğu Ankara Turkuaz Vadisi 2. Etap 426 Konut ile Ada İçi ve Çevre Düzenlemesi İnşaatı işi kapsamındaki B2, B2-2, B2-6, B2-8, B2-9, AK ve AK-2 tipi blokların pencere, kör kasa, merdiven korkuluğu, ferforje ve muhtelif demir doğrama işlerini malzemeli olarak belirlenen birim fiyatlarla yapmayı üstlendiğini, 30.06.2008 tarihli ek sözleşmeyle birim fiyatların değiştirildiğini, müvekkilinin işi eksiksiz yapmasına rağmen davalının süresinde ödeme yapmadığını, müvekkilinin zarara uğradığını, vade farkı faturası düzenlediğini, davalının teminatları da iade etmediğini, vade farkı ve teminatların tahsili için başlatılan Ankara 32.
 
@@ -117,6 +133,8 @@ Buna göre, her ne kadar davacı tarafından SGK Ankara Sosyal Güvenlik İl Mü
 
 ## İstanbul BAM 17. HD 2023/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964986300)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, alacağın tahsili, davalı şirketin iflası nedeniyle kayıt kabul davasıdır. 2004 sayılı İcra ve İflas Kanunun 194. maddesi gereğince, maddede belirtilen davalar haricinde, iflasın açılmasından sonra, müflisin davalı olduğu hukuk davalarının ikinci alacaklılar toplantısından on gün geçinceye kadar duracağı düzenlenmiştir. İkinci alacaklılar toplantısında alacağın kabul edilmemesi halinde husumet İflas idaresine yöneltilerek davaya kayıt kabul davası olarak devam edilmelidir. Mahkemece, bu hükme uygun şekilde yargılama gerçekleştirilmiştir. Dosya kapsamından, davacı şirket tarafından, 25.07.2008 tarihinde, 51.235,65 TL cari hesap borcundan kaynaklanan alacağın tahsili amacı ile 25.07.2008 tarihinde Kadıköy ... İcra Müdürlüğünün ... Esas sayılı dosyasında davalı hakkında İcra takibi başlattığı, davalı borçlu şirketin İcra Dairesinin yetkisine itiraz ettiği, alacaklının bu kez 06.11.2008 tarihinde, Eyüp ... İcra Müdürlüğünün ...
 Esas sayılı dosyasında ilamsız icra takibi başlattığı, davalı borçlu şirketin takibe, borca itiraz ettiği, takip dosyasına davacı şirketin, toptan satış faturası adı altında yazılı alacak miktarlarını gösterir, cari hesap çıktısını ve davacı şirketin davalı borçlu adına düzenlemiş olduğu 30.05.2008 tarihli borç bakiyesinin 51.235,23 TL olduğunun belirtildiği, davalı borçlu şirketin kaşesi ve parafının yer aldığı üst kısımda “50.994,27 YTL mutabık değiliz “ ifadelerinin yer aldığı belgeyi ibraz ettiği, davacı şirketin 13.07.2009 tarihli dava dilekçesi ile İstanbul 6. Asliye Ticaret Mahkemesinin 2009/547 Esas sayılı dosyasında İtirazın iptali davasını açtığı, davacı vekilinin 22.09.2010 tarihli duruşmaya katılmaması ve davalı vekilinin davayı takip etmeyeceklerine dair beyanı üzerine davanın HUMK 409. maddesi gereğince işlemden kaldırıldığı, İstanbul 6.
 
@@ -129,6 +147,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davalı müflis şirke
 
 ## İstanbul BAM 14. HD 2023/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919164500)
+
 Söz konusu faturaların davacı tarafından davalı adına kesilen mal satışı ve nakliye ile sigorta bedelini içeren faturalar olduğu görülmektedir. Davacı ve davalı şirkete ait İstanbul Ticaret Sicil Müdürlüğü nezdindeki sicil kayıtlarına göre; davacı şirketin 27/03/2007 tarihinde kurulduğu, ...'in çoğunluk hisse sahibi ve aynı zamanda şirketin münferit imza yetkilisi olduğu, davalı şirketin ise 21/02/2014 tarihinde kurulduğu, ortaklarının 1/2'şer hisse ile ... ve ... olduğu, her ikisinin de münferit imza ile şirketi temsile yetkili oldukları görülmektedir. Her ne kadar davalı taraf, fatura konusu ilişkinin gerçek bir ilişki olmadığını, davacının, davalı şirketteki ortağı ... aracılığı ile kasten davacı şirkete borçlandırıldığını ileri sürmüş ise de, her iki şirket de ayrı tüzel kişiliğe sahip olduğundan ve eldeki dava da itirazın iptali olduğundan bu yöndeki savunması yerinde değildir. Eldeki dava faturaya dayalı itirazın iptali davası olup davacı fatura konusu malları davalıya teslim ettiğini ispat etmekle yükümlüdür.
 Somut olayda davalı tarafça malların teslim edilmediği yönünde bir savunma ileri sürülmediği gibi davacı tarafça sunulan sevk irsaliyelerine de bir itiraz ileri sürülmemiştir. Bu durumda davacı taraf fatura konusu malları teslim ettiğini ispatlamıştır.Hükme esas alınan bilirkişi raporunda, taraf defterlerinde söz konusu takip konusu faturaların kayıtlı olduğu, taraflar arasında açık cari hesap şeklinde işleyen bir ilişki bulunduğu, muavin hesap ekstrelerinden cari hesap mutabakatına göre tarafların 489.570,68 TL davalının borcu bulunduğu konusunda mutabık oldukları belirtilmiştir. Buna göre dava konusu edilen dört adet faturanın davalı şirket kayıtlarında yer aldığı, herhangi bir itiraz ileri sürülmediği, fatura konusu malların teslim edildiği anlaşıldığından davalı vekilinin aksi yöndeki istinaf sebepleri yerinde değildir.Davacı ve davalı şirkette hissedar olan dava dışı ...'in davalı şirkete karşı İstanbul Anadolu 3.
 
@@ -137,6 +157,8 @@ Somut olayda davalı tarafça malların teslim edilmediği yönünde bir savunma
 HÜKÜM:Yukarıda açıklanan gerekçelerle; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 27. HD 2023/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971130500)
 
 Davacı vekili özetle; müvekkili lehine davalı ...... Şirketi ile akdedilen sözleşmeyle davalının müvekkiline ait lisanssız elektrik üretim izinlerini güneş enerjisi santraline dönüştürmesinin ve belirlenen santrallerin kendisine devrinin kararlaştırıldığını, davalının hiçbir ödeme ve gider almaksızın anahtar teslim yapmayı taahhüt ettiğini, davalı ...... Şirketinin tam hisse sahibi olan dava dışı ...'in sözleşme kapsamında müştereken ve müteselsilen sorumlu olmayı kabul ettiğini, sözleşme gereğince davalı ......
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205555500)
+
 Davacılar vekili, müvekkillerinin murisi ... ile davalı banka arasında 24.07.2017 tarihli konut finansmanı sözleşmesi imzalandığını, aynı gün ... Emeklilik ve ...
 
 …
@@ -39,6 +41,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2025/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157528300)
+
 Taraflar arasındaki menfi tespit ve maaş blokesinin kaldırılması davasından dolayı yapılan yargılama sonunda; İstanbul Anadolu 4. Tüketici Mahkemesince davanın reddine dair verilen 15.06.2022 tarihli ve 2021/1116 Esas, 2022/609 Karar sayılı karar davacı tarafından istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 46. Hukuk Dairesinin 23.02.2023 tarihli ve 2022/3314 Esas, 2023/309 Karar sayılı kararı ile istinaf başvurusunun kabulü ile, İlk Derece Mahkemesi kararı kaldırılarak yeniden hüküm kurulmak suretiyle davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmesi üzerine, Yargıtay 3. Hukuk Dairesinin 06.06.2024 tarihli ve 2023/3823 Esas, 2024/1858 Karar sayılı kararı ile karar bozulmuştur. Bölge Adliye Mahkemesince yeniden yapılan yargılama sonucunda önceki kararda direnilmiştir.
 
 …
@@ -46,6 +50,8 @@ Taraflar arasındaki menfi tespit ve maaş blokesinin kaldırılması davasında
 Direnme kararının yukarıda gösterilen usulî nedenden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2025/369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163277400)
 
 Davacı vasisi vekili; davalı bankanın müvekkilinin annesi ... ...’a emekli maaşından mahsup edilmek üzere 6.191,03 TL kredi kullandırdığını ancak kredi sözleşmesi tarihinde ... ...’un akli dengesinin yerinde olmadığını, müvekkilinin kız kardeşinin bir şekilde annesini bankaya götürerek kredi çektirdiğini, ... ...’un maaşından kesinti yapılınca durumdan haberdar olunduğunu ve açılan vesayet davasında müvekkilinin vasi tayin edildiğini, kredi kullandırma yaş sınırı altmış beş iken yetmiş altı yaşında kullandırılan kredinin geçersiz olduğunu ileri sürerek kredi sözleşmesinin iptali ile maaş kesintilerinin iadesine karar verilmesini talep etmiştir.
 
@@ -59,6 +65,8 @@ Davalı vekili; müvekkili bankanın yetkililerinin kredi kullanımı sırasınd
 
 ## Yargıtay HGK 2024/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103187500)
+
 Davalı Ebcin Ltd.
 
 …
@@ -71,6 +79,8 @@ Yalova 3. Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi Sıfatıyla) 12.10.2020
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/619 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919403500)
 
 Davacı dava dilekçesinde; davalı banka tarafından iki adet kredi kartından kaynaklanan alacak istemine dayalı olarak aleyhine icra takibi başlatıldığını, icra takibi başlatılan kredi kartına %52,68 akdi faiz ile anaparayla birleştirilerek %61,68 temerrüt faizi uygulandığını, ayrıca kendisi ve eşi aleyhine de tüketici kredisi sözleşmesinden doğan alacak istemine yönelik ikinci bir icra takibi daha yapıldığını, kredi kartı alacağına dayalı şekilde girişilen takipte istenilen temerrüt faiz oranlarının fahiş olduğunu, öte yandan ikinci icra takibi kapsamında eşine ait Emekli Sandığı ikramiyesinden mükerrer biçimde 5.250,00 TL tahsilat yapıldığını ileri sürerek, ilk takipte (Nazilli 1.
 
@@ -89,6 +99,8 @@ Bozma kararı üzerine mahkemece; Özel Daire bozma kararında belirtilen asıl 
 
 ## Yargıtay HGK 2022/1556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861704600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine kredi kartı borcu nedeniyle icra takibi başlatıldığını belirterek, dosyanın zamanaşımına uğraması nedeniyle müvekkilinin borcunun olmadığının tespitine; bu iddia reddedilirse, ilgili faiz ve avukatlık ücretinin 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un (TKHK) 5. maddesine aykırı olması sebebi ile geçersiz sayılmasına ve yasal faiz uygulanarak borcun tespitine; bu talep de kabul edilmez ise 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 120. ve 88. maddeleri uyarınca faiz hesaplaması yapılarak borcun tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -101,6 +113,8 @@ Direnme kararı yukarıda açıklanan sebeplerle TBK 88. ve 120. maddeleri uygul
 Ancak davacı tüketici TBK 88. ve 120. maddelerinin uygulanmasına yönelik direnme kararını temyiz etmediğinden ve uygulanan faiz oranı kamu düzenini ilgilendiren hükümlerden olmayıp resen inceleme konusu yapılamayacağından mahkeme kararının bu durumda yukarıda açıkladığımız sebeplerle temyiz edenin sıfatına göre onanması düşüncesindeyim.
 
 ## Yargıtay HGK 2022/1381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846861400)
 
 4\.
 
@@ -117,6 +131,8 @@ Davalı vekili; davacının dava konusu krediyi 08.02.2010 ve 11.01.2012 tarihle
 Bu usul bozması sonrasında mahkemece bu kez önceki hükümde direnilmeyerek özel dairenin ilk bozma kararına uygun biçimde davanın reddine karar verilmiştir.
 
 ## Yargıtay HGK 2022/895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791607600)
 
 Davalı temlik alan vekili cevap dilekçesinde; davanın reddine karar verilmesi gerektiğini savunmuştur.
 

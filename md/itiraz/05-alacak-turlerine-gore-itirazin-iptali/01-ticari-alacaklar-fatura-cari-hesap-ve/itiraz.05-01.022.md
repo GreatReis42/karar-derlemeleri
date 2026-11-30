@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190270400)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkilinin antrepolarda ardiye ve gümrük işlemleri hizmeti verdiğini, davalının 25/06/2002 tarihinde 6.415 kg/130 kap ağırlındaki eşyasını müvekkili antreposuna teslim ettiğini ve aynı tarihte özet beyanın verildiğini, 282,10 kg kısmının ithal işlemlerinin tamamlanarak 27.06.2002 tarihli gümrük giriş beyannamesi kapsamında antrepodan çekildiğini, kalan kısmın 25.06.2002 tarihinden itibaren müvekkili antrepoda muhafaza altında olduğunu, müvekkilinin 25.06.2002-31.05.2005 dönemini kapsayan ardiye ücretinin tahsili için davalı aleyhine açtığı davanın müvekkili lehine sonuçlandığını, kararın temyiz aşamasından geçerek kesinleştiğini, bu kez 31.05.2005-30.03.2012 dönemini kapsayan alacağı için açtığı davanın karar aşamasında olduğunu, antrepoda bulunan davalı şirkete ait emtia hakkında gümrük müdürlüğünce 18.04.2012 tarihinde imha kararı alındığını, imha komisyonu gözetiminde 28.09.2012 tarihinde davalıya ait ürünlerin imha edildiğini, imha masraflarının müvekkili tarafından karşılandığını, bu bedelin davalı adına düzenlenen 17.10.2012 tarihli fatura ile davalıya yansıtıldığını, bunun yanında emtianın imha tarihine kadar antrepoda muhafaza
 altında tutulduğundan bu dönem için doğmuş olan ardiye ücretinin de aynı tarihli başka bir fatura ile davalıdan istendiğini, ödenmeyen 2 adet faturadan kaynaklı alacağın tahsili için davalı aleyhine başlatılan icra takibinin itiraz sonucu durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -44,6 +46,8 @@ Davacının kabulünde olduğu üzere, aynı gün itibari ile birden fazla şirk
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 22. HD 2026/31 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194528700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin mağaza işlettiğini, davalının davacı şirketin işlettiği mağazaya gelerek on beş (15) adet TV sehpası ile on beş (15) adet farklı çeşitlerde sehpa aldığını, bu kapsamda satışa konu malların müvekkil şirketçe 08/10/2019 tarihinde tamamlandığını ve davalı borçluya aynı tarihte fatura düzenlenmek suretiyle söz konusu ürünlerin teslim edildiğini, davalı borçlunun ürünlerin bedelini kredi kartı ile ödediğini, ne var ki 25/09/2019 tarihinde yapmış olduğu ödemeyi banka aracılığı ile iptal ettiğini, bunun üzerine ödenmeyen borcun tahsili amacıyla davalı borçlu hakkında Ankara 3.
 
@@ -74,6 +78,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 40. HD 2026/24 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194774400)
+
 Davacı vekili dava dilekçesinde özetle; gerçekleşen trafik kazası nedeniyle,%75 kusur oranında 73.875 TL hasar tazminatının olduğunu, ödeme nedeniyle bakiye 44.460 TL hasar tazminatının icra dosyasında talep edildiğini, kaza sonucu aracın çekim, otopark, garaj işletme bedellerinin %75 kusur oranından icra takibine konu kısmının 873 TL olduğunu belirterek itirazın iptalini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde, davanın reddini savunmuştur.
@@ -95,6 +101,8 @@ Dava, satış sözleşmesine dayalı itirazın iptali istemine ilişkindir.
 
 ## İstanbul BAM 55. HD 2025/4244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180682200)
+
 Davacı vekili, takibe konu ... no'lu 9.440,00 TL bedelli, ... no'lu 8.260,00TL bedelli, ... no'lu 9.440,00 TL bedelli, ... no'lu 8.260,00 TL bedelli, ... no 28.792,00 TL bedelli faturalara ilişkin ödemenin müvekkili firmaya yapılmadığını, tarafların aralarında anlaştığı üzere verilen hizmetin karşılığı olarak müvekkiline ödenmeyen yukarıdaki fatura tutarının toplam 64.192,00 TL olduğu sabit olmakla birlikte fazlaya ilişkin tüm haklarının saklı olduğunu, davalı tarafın yapılan uyarılara ve gönderilen ihtarnameye rağmen ödeme yapmadığını, bunun üzerine Bakırköy 3. İcra Müdürlüğü’nün ... Es sayılı dosyasıyla alacağın tahsili amacıyla icra takibi başlatıldığını, davalı şirket tarafından 28.04.2023 tarihli dilekçe ile borca itiraz edilmiş olup haklı takibin durdurulduğunu belirterek, icra takibine davalının yaptığı itirazın iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -111,6 +119,8 @@ Davalının istinaf başvurusunun değişik gerekçe KABULÜNE,2-İlk derece mah
 
 ## İstanbul BAM 37. HD 2025/3361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185136400)
+
 Dava, İtirazın İptali (Ticari Satımdan Kaynaklanan) talebine ilişkindir.
 
 İstanbul 1.Asliye Ticaret Mahkemesince,"... Mahkememizin 2025/263 Esas sayılı dosyasında görülen davasının basit yargılama usulüne tabi olduğu, birleştirilen İstanbul 16. Asliye Ticaret Mahkemesinin 2025/317 Esas sayılı dosyasında görülen itirazın iptali davasının yazılı yargılama usulüne tabi olduğu, yerleşik Yargıtay içtihatlarına göre farklı yargılama usulüne tabi davaların birleştirilerek görülmesinin mümkün olmadığı anlaşılmakla, Mahkememizin 2025/263 Esas sayılı dosyası ile birleştirilen İstanbul 16. Asliye Ticaret Mahkemesinin 2025/317 Esas dosyası tefrik edilerek Anayasa'nın 37. maddesinde yer alan " doğal hakim " ilkesi gereği dosyanın ilk tevzi edildiği mahkeme olan İstanbul 16. Asliye Ticaret Mahkemesine gönderilmesine..." gerekçesiyle gönderme kararı verilmiştir. İstanbul 16. Asliye Ticaret Mahkemesince,"... Mahkememizin işbu dava dosyasında mahkememizce yapılan birleştirme ile, İstanbul 1 ATM’nin birleştirilen üye hakim tarafından yürütülen 2025/403-438 sayılı dava dosyası arasında önce birleştirilen İstanbul 1.
@@ -121,10 +131,14 @@ alınarak, kesin nitelikteki mahkememiz kararı ile İstanbul 1 ATM’nin kararl
 
 ## İstanbul BAM 3. HD 2025/3316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185024200)
+
 Öte yandan; davacının yaptığı işlemlere ilişkin bedelin sigorta firmasına bildirilmemesi veya eksik bildirilmesinden kaynaklanan bir zarar söz konusu olmuş ise bu zarar davacının kendi kusuru nedeniyle oluştuğundan müvekkilinden talep edilemeyeceğini,Kaldı ki; kaza anına ilişkin fotoğraf incelendiğinde araçta davacı tarafın faturaya konu ettiği işlemlerin hepsinin yapılmasını gerektirecek derece zarar bulunmadığını, Davacı tarafın müvekkilinin aracına takıldığı iddia edilen parçaların tedarik faturalarını verilen kesin süre içerisinde sunmadığını, dosya kapsamında tedarik faturalarına ilişkin kayıtlar bulunmadığı için de gerekçeli kararda "monte edilen parçalara ilişkin fotoğrafların bulunması" şeklinde kabüle yer verildiğini, Bununla birlikte; hükme esas alınan bilirkişi raporunda da parçaların orijinal olup olmadığının kutu fotoğrafları ile tespit edilemeyeceği tespiti de yer almakta iken mahkemece kutuların fotoğrafına dayanılarak davanın kabulüne karar verildiğini,Bilirkişi raporuna itirazlarının giderilmediğini beyanla kararın kaldırılmasını istemiştir.
 İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre;Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.Dosyanın tetkikinde;Davalının maliki olduğu ... plakalı aracın karışmış olduğu kaza sonucu maddi hasara uğradığı ve söz konusu hasarın onarımı ve aracın bakımı için davacının işyerine getirildiği,Davacının onarım gerçekleştirilmiş olmasına rağmen,onarım bedeline ilişkin faturanın ödenmediğinden bahisle Kartal 8. Noterliği vasıtası ile 06.12.2022 tarih ve ... yevmiye nolu ihtar- name keşide ederek 141.189,60 TL alacağın tahsilini talep ettiği, …
 
 ## İstanbul BAM 3. HD 2025/3301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185023300)
 
 Davacı vekili dava dilekçesinde özetle ; davalının, Merkez Mahallesi Direk Sokak ...Arka Zemin Dükkan Kağıthane/İstanbul adresinde kullandığı ... numaralı sayaç üzerinde R ve T fazların kablo ile körleyerek sayacın bu fazlarda kayıt yapmaz hale getirip bilinçli şekilde direkt bağlı kaçak enerji kullanıldığının tespit edildiğini, görevlilerce ... tahakkuk numaralı kaçak elektrik tüketim tahakkuku düzenlendiğini, kaçak elektrik kullanımının karşılığı faturaların bedellerinin ödenmemesi üzerine alacağının tahsili amacıyla İstanbul 29.
 
@@ -137,6 +151,8 @@ Detaylı bir şekilde izaha çalıştığımız üzere; bilirkişi tarafından y
 Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği 42. Maddesine göre; Perakende satış sözleşmesi mevcutken tüketimin doğru tespit edilmesini engellemek suretiyle, eksik ölçüm yapılması kaçak elektrik tüketimi sayıldığından dava konusu olay kaçak elektrik tüketimidir. Davalının daha önce de kaçak elektrik kullandığı 26.08.2020 tarih ve H/335032 sayılı kaçak elektrik tutanağıyla tespit edildiğinden dava konusu olay mükerrer kaçak elektrik tüketimidir. Davacı şirketin icra takip tarihi itibariyle asıl alacağı 41.501,71TL Gecikme zammı 809,41 TL Gecikme zammı KDV 145,69 TL olmak üzere , toplam alacağı 42.456,81 TL olarak hesaplanmış olduğu " görüş ve kanaatini bildirmiştir. Kullanım yerinin kurulu gücü tutanak tanıklarınca Elektrik Piyasası Tüketici HizmetleriYönetmeliği 43.
 
 ## İstanbul BAM 3. HD 2025/3252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185025600)
 
 Davacı vekili dava dilekçesinde özetle ; davalının EPDK Tüketici Hizmetleri Yönetmeliği 42.maddesine göre ilgili kullanım yerinde mevzuatlara uygun şekilde kesilen elektrik enerjisini kendi imkanlarıyla mühür sökerek elektrik enerjisi kullanıldığı tespit edildiğini, davalının ticarethanesinde kaçak elektrik kullandığı tespit edildiğini, bu kapsamda kaçak elektrik tespit tutanağı tutulduğunu ve usulüne uygun olarak tahakkuk düzenlendiğini, kaçak elektrik sebebiyle düzenlenen tahakkuka rağmen davalı tarafından herhangi bir ödeme olmaması sebebiyle kaçak elektrikten kaynaklanan ödenmeyen elektrik kullanım bedelinin tahsili için İstanbul 9.İcra Müdürlüğü'nün ...
 

@@ -8,8 +8,8 @@ konu:
   - "II. GEÇİT VE İRTİFAK HAKLARI"
 bolum: "05-02"
 parca: "4/5"
-sira: "1358-1382"
-karar_sayisi: 25
+sira: "1359-1382"
+karar_sayisi: 24
 onceki: "el-atma.05-02.003.md"
 sonraki: "el-atma.05-02.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1GHPDJqIk8VpBFaT41bxJtvhVlCTxoY0O/view"
@@ -18,19 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # II. GEÇİT VE İRTİFAK HAKLARI
 
-> Av. Hakan Dimdik, "El Atmanın Önlenmesine İlişkin Emsal Kararlar" › §5. ÖZEL HUKUKİ İLİŞKİLERDE EL ATMA › II. GEÇİT VE İRTİFAK HAKLARI · parça 4/5 · sıra 1358-1382. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 18. HD 2015/18172 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195469600)
-
-Davacı vekili dava dilekçesinde,davalı idare tarafından direk dikilmek ve irtifak geçirilmek suretiyle el atıldığını ileri sürerek el atmanın önlenmesi talep etmiş, mahkemece davanın kabulüne karar verilmiştir.
-
-…
-
-Enerji nakil hattının davacının arazisi üzerinde ve açıktan geçirilmiş olması nedeniyle el atma gününde yürürlükte olan 743 sayılı Türk Kanunu Medenisi'nin 653/son maddesine göre idare lehine davacının taşınmazı üzerinde irtifak hakkı kurulmuş sayılır.Bu durumda kamu yararı kararı alınmamış olsa bile, irtifak kurulmuş sayılacağından idarenin o taşınmaza el atmasının önlenmesi istenmeyip, sadece irtifak hakkı karşılığı ve pilon yeri bedeli istenebilir. Bu husus nazara alınmadan yazılı gerekçeyle davanın kabulü doğru görülmemiştir.
-
-Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
+> Av. Hakan Dimdik, "El Atmanın Önlenmesine İlişkin Emsal Kararlar" › §5. ÖZEL HUKUKİ İLİŞKİLERDE EL ATMA › II. GEÇİT VE İRTİFAK HAKLARI · parça 4/5 · sıra 1359-1382. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 18. HD 2015/15957 K.
 

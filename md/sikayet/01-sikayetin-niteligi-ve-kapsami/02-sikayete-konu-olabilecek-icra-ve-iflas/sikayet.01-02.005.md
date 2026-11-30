@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/4123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925052800)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davalı alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, borçluların şikayeti üzerine ... 9. İcra Hukuk Mahkemesi'nin 2021/601 E.- 2021/611 K. sayılı ilamı ile takibin iptaline karar verildiği, şikayetçi borçluların bu kararı ibraz ederek hacizlerin kaldırılmasını talep ettiği, talebin icra müdürlüğünce reddedilmesi üzerine memur muamelesinin iptali istemi ile icra mahkemesine başvurdukları, HMK’nın 350. maddesine göre, kişiler hukuku, aile hukuku ve taşınmaz mal ile ilgili ayni haklara ilişkin kararların kesinleşmedikçe yerine getirilemeyeceği, İİK'nın 363 ve sonraki maddelerinde ise, icra mahkemesince verilecek kararlardan temyizi kabil olanların belirlendiği, ancak bunların infaz edilebilmesi için kesinleşmesi gerektiğine dair bir hükme yer verilmediği, bir başka deyişle, icra mahkemesi kararlarının infazı için kesinleşmesinin zorunlu olmadığı, ... 9.
 İcra Hukuk Mahkemesi'nin 2021/601 E.-2021/611 K. sayılı ilamı ile şikayetçi borçlular hakkındaki takibin iptaline karar verildiğine göre, icra müdürlüğü işleminin iptaline karar verilmesi gerektiği, şikayetçilerin kendilerini vekille temsil ettirmesi, şikayet konusu işlemin dayanağı olan hacizlerin davalı alacaklının talebi üzerine konulmuş olması ve neticeten şikayetin kabulüne karar verilmesi karşısında, şikayetçi taraf lehine vekalet ücretine hükmedilmesinde hukuka aykırı bir yön bulunmadığı gerekçesi ile istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -31,6 +33,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/4068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927529100)
+
 Somut olayda, şikayetçi alacaklının işlemlerinin her türlü harçtan muaf olduğunu beyanla icra memur işlemini şikayet ile icra mahkemesine başvurduğu, İstanbul ... İcra Hukuk Mahkemesi'nin 19.07.2022 tarih ve 2022/456 E. 2022/375 K. sayılı kararı ile talebin reddine karar verildiği, şikayetçi tarafından, talebin reddine dair ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nin 25.10.2022 tarih ve 2022/3633 E. 2022/3094 K. sayılı kararı ile istinaf başvurusunun İİK’nun 365/3. maddesi gereği reddedildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
 …
@@ -38,6 +42,8 @@ Somut olayda, şikayetçi alacaklının işlemlerinin her türlü harçtan muaf 
 SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi’nin temyiz talebinin reddine dair son kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2023/4025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919023300)
 
 Taraflar arasındaki memur muamelesini şikayetten dolayı yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulüne, 26/08/2021 tarihli memur işleminin iptaline karar verilmiştir.
 
@@ -47,6 +53,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/3895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919165200)
+
 Taraflar arasındaki İİK'nın 16. maddesine dayalı icra memur işlemini şikayet ve İİK'nın 94/2. maddesi uyarınca düzenlenen yetki belgesinin iptali isteminden dolayı yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulüne, yetki belgesinin iptaline karar verilmiştir.
 
 …
@@ -54,6 +62,8 @@ Taraflar arasındaki İİK'nın 16. maddesine dayalı icra memur işlemini şika
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938776300)
 
 30.05.2014 tarihli müdürlük kararına yönelik şikayetle ilgili bozma sonrasında verilen kararda bilirkişi raporundaki asıl alacağın faizi ile tahsili gerektiği belirtilerek şikayetin kabul edildiği, buna göre bakiye borç muhtırası gönderilmesine dair 01.02.2021 tarihli icra müdürlüğü kararında usul ve yasaya aykırılık olmadığı gerekçesi ile şikayetin reddine karar verilmiştir.
 
@@ -63,6 +73,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/3760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931259700)
+
 Taraflar arasındaki memur işlemini şikayetten dolayı yapılan inceleme sonunda, İlk Derece Mahkemesinc şikayetin kabulü ile İcra Müdürlüğü' nün verilen 07.03.2022 tarihli kararının kaldırılmasına karar verilmiştir.
 
 …
@@ -70,6 +82,8 @@ Taraflar arasındaki memur işlemini şikayetten dolayı yapılan inceleme sonun
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929266600)
 
 Her ne kadar şikâyet icra dairesinin işlemine yönelik olması nedeniyle, şikâyetin karşı tarafı icra dairesi gibi gözükse de şikâyetin karşı tarafının, şikâyet konusu işlem lehine olan takibin diğer tarafı (alacaklı veya borçlu) yada üçüncü kişi olduğu, icra müdürlüğünün, şikâyette hasım olarak kabul edilemeyeceği, ancak İİK'nın 18/3. maddesi gereğince, hâkimin gerek görmesi halinde şikâyet konusu işlemi yapan icra dairesinden açıklama isteyebileceği tabi olup, borçlunun husumete yönelik temyiz isteminin yerinde olmadığının anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre, borçlunun yerinde bulunmayan temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
 
@@ -79,6 +93,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/3602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928161500)
+
 Taraflar arasındaki icra müdürlüğü işlemini şikayet nedeniyle yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulüne, haczin kaldırılmasına karar verilmiştir.
 
 …
@@ -87,6 +103,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/3575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928185600)
+
 Taraflar arasındaki icra memur işlemini şikayetten dolayı yapılan inceleme sonunda, İlk Derece Mahkemesince şikayetin kısmen kabulü ile; icra müdürlüğünün 03.03.2021 tarihli kararının kaldırılmasına, karar verilmiştir.
 
 …
@@ -94,6 +112,8 @@ Taraflar arasındaki icra memur işlemini şikayetten dolayı yapılan inceleme 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/3512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918793000)
 
 Davalı Vakıflar Genel Müdürlüğü İstanbul Vakıflar 2.
 
@@ -107,6 +127,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/3503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918430700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ; ilk derece mahkemesinin gerekçesine ek olarak icra müdürlüğünce, geçerli ihaleye dayalı olarak yapılan işlemlerin usulüne uygun olduğu, memur işlemlerinde isabetsizlik bulunmadığı, sonradan aynı menkulle ilgili başka bir icra dosyasında tekrar ihale yapılması şikayet konusu icra dosyasında yapılan ihaleyi konusuz bırakmayacağı gerekçesi ile istinaf başvurusunun esastan reddine hükmedilmiştir.
 
 …
@@ -114,6 +136,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ; 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918894300)
 
 Davalı alacaklı cevap dilekçesinde; faize faiz işletilmediğini, takip talebinin usulüne uygun olarak düzenlendiği, icra müdürlüğü tarafından Uyapta yapılan maddi hata sonucu alacak kalemlerinin toplam tek kalem olarak belirtildiği, taraflarınca gönderilen takip talebi ve icra emri yerine tek alacak kalemi olarak icra emrinin borçluya gönderildiği, maddi hata olduğunun sehven gönderildiğinin açık olduğu, diğer kat malikleri tarafından da aynı şekilde davalar açıldığı, ilk gönderilen hatalı icra emrine karşın hiçbir işlem yapılmadığı ve icra emrinin düzeltildiği beyanıyla davanın reddine karar verilmesini talep etmiştir.
 
@@ -131,6 +155,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/3347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932533500)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; somut olayda borçlu...' nın mirası reddettiği, onun miras hissesinin diğer mirasçılara geçeceği, borçlu adına miras hissesi kalmayacağı, mahkemece şikayetin kabulü ile borçlunun hissesi üzerine konulmuş bulunan haczin kaldırılmasına karar verilmesi gerekirken yazılı şekilde sonuca gidilmesinin usul ve yasaya uygun bulunmadığı belirtilerek istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, yeniden esas hakkında; şikayetin kabulüne, Ankara 16. İcra Müdürlüğünün 2017/12096 Esas sayılı dosyasından verilen 29.10.2021 tarihli icra müdürlüğü kararının iptaline, takip dosyasından şikayetçi üçüncü kişinin murisi ...'ya ait ... ili, ....., ilçesi, ....., mahallesi, 2923 ada, 58 parsel sayılı taşınmaz üzerine konulan haczin kaldırılmasına karar verilmiştir.
 
 …
@@ -138,6 +164,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; s
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932224300)
 
 Davalı alacaklı cevap dilekçesinde; şikayetçi üçüncü kişi haciz alacaklısı tarafından dava açılırken maktu harç yatırmasının hatalı olduğunu, ipotek bedeli üzerinden yatırılması gereken nispi harcın tamamlanması için şikayetçiye kesin süre verilmesi, yatırılmaması halinde dava şartı yokluğundan şikayetin reddine karar verilmesi gerektiğini, rehin hakkının tapu sicilinin aleniliği ve tapuya güven ilkeleri gereğince herkese karşı ileri sürülebileceğini, taşınmaz üzerine ipotek tesis edildiği tarihte şikayetçinin haciz şerhinin bulunmadığını, ipotekli taşınmazın satışı sonrası elde edilen ihale bedelinin takip miktarını karşılamadığından sıra cetveli yapılmasına gerek olmadığını savunarak şikayetin reddini talep etmiştir.
 
@@ -151,6 +179,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; �
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932150200)
 
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
 
@@ -169,6 +199,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/2980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927450000)
+
 Taraflar arasındaki icra memur işlemini şikayetten dolayı yapılan inceleme sonunda, İlk Derece Mahkemesince şikayetin kısmen kabulüne, Davacının faize itirazları yönünden şikayetin reddine, vekalet ücretine itirazları yönünden şikayetin kabulü ile takip dosyasında davacı borçludan nisbi vekalet ücreti alınması işleminin iptali ile vekalet ücretinin maktu alınması gerektiğinin tespitine karar verilmiştir.
 
 …
@@ -177,6 +209,8 @@ Taraflar arasındaki icra memur işlemini şikayetten dolayı yapılan inceleme 
 
 ## Yargıtay 12. HD 2023/2837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918913300)
+
 Taraflar arasındaki icra memur işlemini şikayet ve muhtıranın iptalinden dolayı yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulü ile; 13. İcra Dairesinin 2019/10097 Esas sayılı dosyasında verilen 01.04.2019 tarihli müdürlük kararı ve 01.04.2019 tarihli muhtıranın iptaline karar verilmiştir.
 
 …
@@ -184,6 +218,8 @@ Taraflar arasındaki icra memur işlemini şikayet ve muhtıranın iptalinden do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919187700)
 
 Şikayetçiye, yazılı sözleşme ile kiralanan taşınmazın kira süresinin bitmesi durumuna özgü örnek 14 tahliye emri düzenlenip gönderildiği, tahliye emrinin İİK'nın 135/2 maddesi gereğince düzenlenmeyip buna ilişkin ihtarları içermediğinden, şikayetçinin tahliye emrinin iptali ile tarafına yeniden tahliye emri gönderilmesi gerektiği hususundaki şikayetinde haklı olduğu, İİK'nın 135/2 maddesine göre usulünce düzenlenmeyen tahliye emrinin aynı maddede yazılı sonuçları doğurmasının mümkün olmadığı, kesinleşen ihale üzerine şikayetçiye bu madde hükmünce usulüne uygun tahliye emri gönderilmesinin İcra Müdürlüğünün görevinde olduğu, mevcut hali ile şikayet bir hakkın yerine getirilmemesine dair memur işlemi niteliğinde olduğundan, süresiz şikayete tabi olacağı, mahkemece şikayetin esası incelenerek, şikayetin kabulüne karar verilmesi gerekirken, reddedilmesinin isabetli olmadığı gerekçesi ile şikayetçinin istinaf başvurusunun kabulü ile mahkeme kararının kaldırılmasına, şikayetin kabulü ile Marmaris 1.
 İcra Müdürlüğünün 2019/2037 Esas sayılı dosyasından verilen 19.10.2020 tarihli memurluk kararının ve şikayetçiye gönderilen 28.09.2020 tarihli "örnek 14" tahliye emrinin iptaline, şikayetçiye İİK'nın 135/2 maddesince tahliye emri tebliği yönünde işlem yapılmasına karar verilmiştir.
@@ -194,11 +230,13 @@ Alacaklının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararı
 
 ## Yargıtay 12. HD 2023/2797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925364900)
+
 Davalı borçluya usulüne uygun meşruhatlı davetiye tebliğine rağmen savunma dilekçesi vermediği görülmüştür.
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; şikayete konu haczin yapıldığı mahalde faaliyet gösteren şirketin yetkilisinin haciz mahallinde hazır olan ve beyanda bulunan ... olmadığı, cevap dilekçesi ekinde sunulan 10.12.2019 tarih ve 36793 yevmiye nolu vekaletnamede...Cerrahi Sağlık Hizmetleri Tıp Merkezi Ltd. Şti tarafından Servet Yenitürk adlı kişiye verilen vekaletnameye dayalı olarak adı geçen şahsın ...'e bir takım yetkiler verdiğinin görüldüğü, vekaletname içeriğine bakıldığında verilen yetkilerin niteliği itibariyle ...'in ticari mümessil olarak atandığını söylemenin mümkün olmadığı, dolayısıyla ...'in,........... Bilgi Cerrahi ... Ltd. Şti'yi temsilen istihkak iddiasında bulunamayacağı, haciz sırasında da mahcuzların sunulan kira sözleşmesi gereğince ...... İnşaat Temizlik ... Ltd. Şti'den kiralandığının iddia edildiği, dolayısı ile istihkak beyanında bulunan ... adı geçen kiralayan şirketin yetkilisi olmadığı gibi borçlu ile birlikte mahcuzu elinde bulunduran ve istihkak iddiasında bulunma hakkına sahip kişilerden de olmadığı ve mahcuzların mülkiyetinin...Cerrahi Ltd.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; şikayete konu haczin yapıldığı mahalde faaliyet gösteren şirketin yetkilisinin haciz mahallinde hazır olan ve beyanda bulunan ... olmadığı, cevap dilekçesi ekinde sunulan 10.12.2019 tarih ve 36793 yevmiye nolu vekaletnamede...Cerrahi Sağlık Hizmetleri Tıp Merkezi Ltd. Şti tarafından ... adlı kişiye verilen vekaletnameye dayalı olarak adı geçen şahsın ...'e bir takım yetkiler verdiğinin görüldüğü, vekaletname içeriğine bakıldığında verilen yetkilerin niteliği itibariyle ...'in ticari mümessil olarak atandığını söylemenin mümkün olmadığı, dolayısıyla ...'in,........... Bilgi Cerrahi ... Ltd. Şti'yi temsilen istihkak iddiasında bulunamayacağı, haciz sırasında da mahcuzların sunulan kira sözleşmesi gereğince ...... İnşaat Temizlik ... Ltd. Şti'den kiralandığının iddia edildiği, dolayısı ile istihkak beyanında bulunan ... adı geçen kiralayan şirketin yetkilisi olmadığı gibi borçlu ile birlikte mahcuzu elinde bulunduran ve istihkak iddiasında bulunma hakkına sahip kişilerden de olmadığı ve mahcuzların mülkiyetinin...Cerrahi Ltd.
 Şti'ye ait olduğunun iddia edilmediği, bu nedenle geçerli bir istihkak iddiasından söz edilemeyeceği gerekçesiyle alacaklının istinaf başvurusu kabul edilerek İlk Derece Mahkeme kararının kaldırılmasına, şikayetin kabulü ile; 13.07.2020 tarihinde uygulanan haczin İİK'nın 99. maddesine göre yapılmış sayılmasına dair memur işleminin iptaline ve haczin, istihkak iddiası bulunmaksızın yapılmış sayılmasına karar verilmiştir.
 
 …
@@ -206,6 +244,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; �
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898162100)
 
 Somut olayda, davacıların; mehil belgesi düzenlenmesi amacıyla İİK’nın 36. maddesi uyarınca depo edilen nakit teminatın nemalandırılması talebinin reddine dair memur işleminin iptali istemi ile icra mahkemesine başvurduğu, ... 5. İcra Hukuk Mahkemesi'nin 31/10/2022 tarih ve 2022/274 E. 2022/573 K. sayılı kararı ile şikayetin reddine karar verildiği, davacılar tarafından ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 7.Hukuk Dairesi'nin 03/03/2023 tarih ve 2023/346 E. 2023/366 K sayılı kararı ile istinaf başvurusunun İİK’nun 363 ve 365.maddeleri gereği reddedildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
@@ -215,6 +255,8 @@ SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belg
 
 ## Yargıtay 12. HD 2023/2518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918897500)
+
 Taraflar arasındaki İcra Müdürlüğü işleminin şikayeti nedeniyle yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulüne ve Çerkezköy İcra Müdürlüğünün 2019/1950 Talimat sayılı dosyasındaki 19.03.2021 tarihli Tekirdağ ili Çerkezköy ilçesi GMK Paşa Mah. 920 ada 21 parsel 21 nolu bağımsız bölümün ihalesinin kaldırılmasına dair kararın kaldırılmasına karar verilmiştir.
 
 …
@@ -222,6 +264,8 @@ Taraflar arasındaki İcra Müdürlüğü işleminin şikayeti nedeniyle yapıla
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918835200)
 
 Taraflar arasındaki İcra Müdürlüğü işleminin şikayeti nedeniyle yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulüne ve takip dosyasında 28.12.2020 tarihli icra memur muamelesinin iptali ile borçlu adına kayıtlı taşınmazlara konulan hacizlerin kaldırılmasına ve bakiye borç muhtırasının iptaline karar verilmiştir.
 
@@ -231,6 +275,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/2387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898466100)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; ödeme emrinin usulüne uygun tebliğ edilmediği iddiasının borçlu tarafından icra mahkemesinde şikayet konusu yapılması halinde incelenebilecek bir husus olduğu, icra müdürlüğünce bu durumun re'sen değerlendirilmesinin mümkün olmadığı, borçlunun, ödeme emri tebliğ işleminin usulsüz olduğu iddiasına dayalı olarak tebliğ tarihinin düzeltilmesi istemiyle icra mahkemesine yaptığı başvurunun Ankara 4. İcra Hukuk Mahkemesi'nin 17.09.2020 tarih ve 2020/412 Esas 2020/403 Karar sayılı kararı ile şikayetin yasal sürede olmadığı gerekçesiyle reddedildiği, yine bu karara yönelik borçlunun istinaf başvurusunun da Ankara Bölge Adliye Mahkemesi 19.
 Hukuk Dairesi'nin 15.12.2021 tarih ve 2020/1960 Esas 2021/2418 Karar sayılı kararı ile esastan reddedildiği, bu durumda, icra mahkemesi kararlarının uygulanması için kesinleşmesi aranmayacağından takibin kesinleşmediği hususunun istinaf incelemesine konu dosyada tartışılmasının imkanı olmadığı, takibin kesinleşmesinden sonra alacaklı tarafından talep edilmesi üzerine haciz uygulanmasında usul ve yasaya aykırılık bulunmadığı, icra müdürlüğünce haczin kaldırılmasının doğru olmadığı gerekçesi ile istinaf başvurusunun kabulüne ilk derece mahkemesi kararının kaldırılmasına, şikayetin kabulü ile Ankara 16. İcra Müdürlüğü'nün 2019/16165 Esas sayılı dosyasında, borçlunun Vakıflar Bankası Genel Müdürlüğü'ne yazılan haczin kaldırılmasına ilişkin 30.12.2019 tarihli icra müdürlüğü işleminin iptaline karar verilmiştir.
 
@@ -239,6 +285,8 @@ Hukuk Dairesi'nin 15.12.2021 tarih ve 2020/1960 Esas 2021/2418 Karar sayılı ka
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924690300)
 
 Davacı üçüncü kişi; borçlunun adresinde haciz yapılmadığını, kendisine ait menkullerin haczedildiğini, yapılan haczin taşkın olduğunu, Maden Kanunu'na göre haczedilmezlik itirazının değerlendirilmesi gerektiğini ileri sürerek haciz işleminin İİK 99 uncu maddesi uyarınca yapılmış sayılmasına, haczedilmezlik ve taşkın haciz itirazlarının kabulüne karar verilmesini talep etmiştir.
 
@@ -252,6 +300,8 @@ Davalı cevap dilekçesinde; menkulleri borçlu ile üçüncü kişinin birlikte
 
 ## Yargıtay 12. HD 2023/2331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904480900)
+
 Taraflar arasındaki şikayetten dolayı yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulü ile Antalya 8. İcra Müdürlüğünün 2017/2725 Esas sayılı dosyasındaki 12.04.2021 tarihli memur işleminin iptali ile bu doğrultuda düzenlenen icra emrinin iptaline karar verilmiştir.
 
 …
@@ -259,6 +309,8 @@ Taraflar arasındaki şikayetten dolayı yapılan yargılama sonunda İlk Derece
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904777200)
 
 Davacı vekili dava dilekçesinde; alacaklının borçlu aleyhine kira alacağına ilişkin ilamsız takip başlatması üzerine, borçlunun 2021 yılı Temmuz ayında kiralananı tahliye ettiğini, tahliye tarihine kadarki kira borcundan sorumlu olacağını takipte belirtilen aylara ilişkin sorumluluğunun bulunmadığını iddia ederek takibe itiraz etmesi üzerine takibin durduğunu, borçlunun itirazında kira sözleşmesi ile imzasını kabul ettiğini, davalının alacaklı/müvekkiline Temmuz ayında taşınmazı tahliye edeceğini ve kira sözleşmesini feshedeceğine ilişkin ihtar ve ihbarda bulunmadığını, itirazının haksız olduğunu belirterek, davalının taşınmazdan tahliyesine, itirazın kaldırılmasına, davalı aleyhine %20’den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -272,6 +324,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/2329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893190700)
+
 Şikayetçi alacaklının, 13.08.2021 tarihli memur işleminin iptali ile ihalesi yapılan taşınmaz ile ilgili olarak fazla ödenen Katma Değer Vergisi’nin iadesini talep ettiği, mahkemece; şikayetin reddine karar verildiği, şikayetçinin istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince istinaf talebinin esastan reddine karar verildiği, kararın şikayetçi alacaklı tarafından temyiz edildiği anlaşılmıştır.
 
 …
@@ -279,6 +333,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, temyiz olunan İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 13.6.2022 tarih ve 2022/239 E. - 2022/1326 K. sayılı kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2023/2283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883705600)
 
 Somut olayda, davacının; talimat icra müdürlüğünce verilen satışın düşürülmesi ve yeniden hazırlanmasına ilişkin 19/10/2022 tarihli icra memur işleminin iptali istemi ile icra mahkemesine başvurduğu, Kırkağaç İcra Hukuk Mahkemesi'nin 26/10/2022 tarih ve 2022/40 E 2022/30 K. sayılı kararı ile şikayetin reddine karar verildiği, davacı tarafından, talebin reddine dair ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 8.Hukuk Dairesi'nin 27/01/2023 tarih ve 2023/90 E. 2023/216 K sayılı kararı ile istinaf başvurusunun İİK’nun 365/3. maddesi gereği reddedildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
@@ -288,6 +344,8 @@ SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belg
 
 ## Yargıtay 12. HD 2023/2107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890144300)
+
 Taraflar arasındaki şikayet üzerine yapılan yargılama sonunda İlk Derece Mahkemesince şikayetin kabulü ile ... İcra Müdürlüğünün 2021/213 E sayılı takip sayılı dosyasında 31.03.2021 tarihli takibin durdurulmasına ilişkin icra memur işleminin iptaline karar verilmiştir.
 
 …
@@ -295,6 +353,8 @@ Taraflar arasındaki şikayet üzerine yapılan yargılama sonunda İlk Derece M
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893143700)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, İİK'nun 367. maddesi uyarınca icra veya iflas dairelerinin borçlunun mevcuduna dair isteyeceği bütün malumatı hakiki ve hükmi her şahıs derhal vermeye ve talep halinde mevcudu bu dairelere teslime mecbur olduğu, Tapu Müdürlüğünden istenilen ipotek resmi senedi ve ipotek belgesi suretinin takip dayanağı olan 14.06.2013 tarih ve 22619 yevmiye numaralı ipotek resmi senedi olduğu ve belirtilen takip dayanağı belgelerinin suretlerinin ilgili tapu müdürlüğünden istenilmesinde İİK'nun 367. maddesine aykırı bir yön bulunmadığı, belirtilen yasal düzenlemenin de ilgili tapu müdürlüğüne hatırlatılarak takip dayanağı belgelerin onaylı suretlerinin istenilebileceği gerekçesi ile alacaklının şikayetinin kabul edilerek icra müdürlüğü işleminin iptaline karar verilmesi gerekirken, yerinde olmayan bir gerekçeyle şikayetin reddine karar verilmesi isabetsiz bulunarak şikayetçi alacaklının bu yöne ilişkin istinaf başvurusunun kabulü ile HMK'nın 353/1-b.2. maddesi gereğince İlk Derece Mahkeme kararının kaldırılmasına, şikayetinin kabulü ile takip dosyası üzerinden tesis edilen 17.09.2019 tarihli işlemin iptali ile takip dayanağı
 ipotek resmi senedi ve ipotek belgesinin onaylı suretinin ilgili tapu müdürlüğünden adı geçen icra dairesince istenilmesine karar verilmiştir.
@@ -304,6 +364,8 @@ ipotek resmi senedi ve ipotek belgesinin onaylı suretinin ilgili tapu müdürl�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887404800)
 
 Davalı borçluya, şikayet dilekçesi tebliğ edilmemiş, cevap dilekçesi sunulmamıştır.
 
@@ -317,6 +379,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888167300)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; haczedilmezlik iddiasının İİK’nin 16. maddesi kapsamında şikayet olduğu, şikayetin öğrenme tarihinden itibaren aynı maddenin 1. fıkrası uyarınca yedi günlük sürede borçlu tarafından icra mahkemesine yapılması gerektiği, bu nedenle icra müdürlüğüne yapılan başvurunun sonuç doğurmayacağı gibi icra müdürlüğünce de haczedilmezlik iddiası değerlendirilerek haczin kaldırılmasına karar verilemeyeceği, mahkemece şikayetin kabulü ile icra müdürlüğü işleminin iptaline karar vermek gerekirken yazılı şekilde hüküm tesisinin isabetsiz olduğu belirtilerek istinaf başvurusunun HMK'nin 353/1-b-2 maddesi uyarınca esastan kabulüne, ilk derece mahkemesi kararının kaldırılmasına, şikayetin kabulü ile ... İcra Müdürlüğü’nün 07.01.2021 tarihli ve 2020/5585 Esas sayılı kararının iptal edilmesine karar verilmiştir.
 
 …
@@ -324,6 +388,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; h
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884504900)
 
 Taraflar arasındaki icra memur işlemini şikayetten dolayı yapılan inceleme sonunda, İlk Derece Mahkemesince şikayetin kabulü ile davacı borçlu aleyhine ... ... 17. İcra Müdürlüğünün 2021/17859 Esas sayılı dosyası ile başlatılan icra takibinin iptaline …
 

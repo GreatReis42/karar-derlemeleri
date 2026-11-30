@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642236300)
+
 Beyoğlu ...Noterliği'nin 14.01.2013 tarih, ... yevmiye no.lu hesapkat ihtarı hem kredi borçlusuna hem de kefil davacı ...'a keşide edildiği, Yine ödeme olmaması üzerine, İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı dosyası ile icra takibine geçildiği, Davacı tarafın takibe konu 10.02.2012 tarih, ... sözleşme no.lu Genel Kredi ve Teminat Sözleşmesinde davacının müşterek borçlu ve müteselsil kefil olarak imzası bulunduğu, Daha sonra İstanbul 7.İcra Hukuk Mahkemesi'nin 2015/271 Esas sayılı dosyasıyla takibe konu kredi sözleşmesinde adı ve imzası bulunmadığı gerekçesi ile takibin iptalini talep ettiği, mahkeme tarafından ilamsız takibe itiraz süresi geçtiği" gerekçesi ile söz konusu davanın reddine karar verildiği, Usul ve yasalara uygun başlatılan ve huzurdaki dava açılmadan çok önce kesinleşen icra takibinin iptali ve borçlu olmadığının tespiti talepli açılan davanın bu nedenle reddi gerekirken kısmen kabul edilmesi usul ve yasaya aykırı olduğu, Yargıtay’ın emsal kararlarında belirtildiği üzere, müvekkili ...
 AŞ'nin temlik alıcısı olması ve takibin temlik öncesi dönemde başlatılması sebebiyle müvekkili temlik alıcısının kötü niyet tazminatından sorumlu olmayacağı, bu sebeple kötü niyet tazminatına hükmedilmesi yasa ve usule aykırı olduğunu, İleri sürerek istinaf kanun yoluna başvurusunun kabulü ile, ilk derece mahkemesi kararının istinaf incelemesi sonucunda kaldırılmasına, davanın reddine, müvekkili aleyhine hükmedilen % 20 kötü niyet tazminatının kaldırılmasına, borcunu ödememek için her yolu deneyen davacının haksız ve kötü niyetli davası nedeniyle %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -45,6 +47,8 @@ kararının kaldırılmasına, HMK'nın 353/1.b.2.maddesi gereğince yeniden kar
 
 ## İstanbul BAM 13. HD 2021/270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633591900)
+
 Davaya konu 04/08/2014 tanzim, 30/12/2014 vade tarihli 100.000,00-USD bedelli senede ilişkin delil olarak dosyaya sunulan ... Bankası'na ait 11/07/2017 tarihli dekont örneğinin incelenmesinde 115.000,00-TL'nin 30/12/2014 vade tarihli 100.000,00-USD bedelli senede istinaden ödendiğinde dair açıklama içerdiği görülmüş olup, dosya kapsamına, mevcut delil durumuna göre bu ödemenin anılan senede ilişkin olduğu ve mahsubunun gerektiği kabul edilmiştir. Bu durumda davacının senet bedelinden kalan kısım yönünden borçlu olmadığını yazılı deliller ile kanıtlaması gerekmekte olup, bu hususta dosyaya yazılı delil sunmamıştır. Bu nedenle yemin teklif etme hakkı hatırlatılmıştır. Davacı taraf yemin teklifinde bulunmayacağını beyan etmiştir. Yukarıda özetlenen bilirkişi raporundan mahsup işlemi ile davacının davaya konu 04/08/2014 tanzim, 30/12/2014 vade tarihli 100.000,00-USD bedelli senet yönünden davalıya 48.954,92-USD borçlu olmadığı anlaşılmakla anılan senet yönünden davanın kısmen kabulüne dair aşağıdaki şekilde karar vermek gerektiği kanaatine varılmıştır.
 İİK'nun 72/5 maddesi hükmüne göre menfi tespit davasının borçlu lehine sonuçlanması halinde davalı alacaklının tazminattan sorumlu tutulabilmesi için borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötüniyetli yapılması gereklidir. Somut olayda 04/08/2014 tanzim, 30/12/2014 vade tarihli 100.000,00-USD bedelli senet yönünden yapılan kısmî ödemeye ilişkin banka dekontu nazara alındığında bu kısım yönünden davalının icra takibine girişmekte kötüniyetli olduğu kabul edilerek davanın kabul edilen kısmı yönünden davacı lehine tazminata karar verilmiştir. İİK 72/4 maddesi hükmüne göre menfi tespit davasının alacaklı lehine sonuçlanması halinde davacı borçlunun tazminattan sorumlu tutulabilmesi için mahkemece İİK 72 maddesi kapsamında verilmiş ve davacı tarafından teminatı yatırılmak sureti ile infaz edilmiş bir tedbir kararının bulunması gerekmektedir. Somut olayda mahkememizin 27/07/2017 tarihli tedbir kararı ile "İstanbul ...
 
@@ -66,6 +70,8 @@ Netice olarak mahkeme kararı yukarıda belirtilen kısa kararla gerekçeli kara
 
 ## İstanbul BAM 44. HD 2021/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629040100)
+
 Dava; kambiyo senedinden kaynaklı menfi tespit istemine ilişkin olup, uyuşmazlık senedin teminat olarak alınıp alınmadığı, senedin kötü niyetli olarak icra işlemine konu olup olmadığı hususlarına ilişkindir.
 
 …
@@ -83,6 +89,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin isti
 
 ## İstanbul BAM 44. HD 2021/2 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625234900)
+
 İcra Dairesi'nin ... esas sayılı dosya ve dosya kapsamındaki kambiyo senetleri yönünden borçlu olmadığının tespitine ...'' şeklinde değerlendirmede bulunulduğu, esasen hükmün gerekçesini de bu değerlendirmenin oluşturduğu, eldeki davada avans olarak verilen çeklerden dolayı borçlu olunmadığının tespiti talep edilmiş olup, ispat yükünün davacıda olduğu ancak bu hususun mahkemece gözden kaçırıldığı görülmüştür.Mahkeme kabulüne göre, davacının davalıya 30.933,14 TL borçlu olduğu, bu miktarın dava konusu miktar olan 91.561,64 TL'den mahsubu ile bakiye 60.628,50 TL yönünden davacının davalıya borçlu olmadığı, takip ve dava tarihinden sonra yapılan ödemeler nedeniyle davanın istirdat davasına dönüştüğü, 60.628,50 TL davalıdan alınarak davacıya verilmesi gerektiği belirtilmiş ise de, hangi ödemelerin istirdadın konusunu oluşturduğu, ödemelerin davacının borçlu olduğu kısıma mı mahsup edildiği, yoksa borçlu olunmadığı tespit edilen ve dolayısıyla istirdadına karar verilen kısıma mı mahsup edildiğinin karar yerinde belirtilmediği, hükme esas alınan 21.10.2016 tarihli ek raporda belirtilen 12.300,00 TL, 17.000,00 TL ve 14.907,82 TL miktarlı ödemeler toplamının istirdadın konusunu oluşturduğu
 kabul edilse dahi, ödemeler toplamının, istirdadına karar verilen miktardan az olduğu, mahkemece davacının borçlu olmadığı tespit edilen 60.628,50 TL yönünden tamamen ödemede bulunduğuna ilişkin dosyaya yansıyan bir delil olmadığı halde, hangi nedenlerle bu miktarın tamamının istirdadına karar verildiğinin karardan anlaşılamadığı, Kabule göre de, hükmün gerekçesinde, ''...likit nitelikte olmayan alacağa yahut borca ilişkin inkar tazminatı yahut kötü niyet tazminatına hükmedilmesinin uygun olmayacağı kanaatine varılmış...'' şeklinde değerlendirmede bulunulduğu, ancak hüküm kısmında bu yönde bir karar verilmediği, tazminat talebinin inkâr tazminatı mı yoksa kötüniyet tazminatı olarak mı değerlendirildiğinin karardan anlaşılamadığı, kötüniyete ilişkin hiç bir değerlendirme yapılmadığı, bu haliyle kararın da denetlenemediği görülmüştür.Anayasa’nın 138 ve 141. maddeleri uyarınca Hakimler, Anayasaya, kanuna ve hukuka uygun olarak vicdanı kanaatlerine göre hüküm verirler ve bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır.
 
@@ -91,6 +99,8 @@ kabul edilse dahi, ödemeler toplamının, istirdadına karar verilen miktardan 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul 2. Asliye Ticaret Mahkemesi'nin 28.03.2017 gün ve 2014/586 E., 2017/343 K. sayılı kararının 6100 Sayılı HMK'nın 353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/1191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618805000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacı adına düzenlenen akaryakıt kaydı bulunmadığı, akaryakıtı satın ve teslim alanın davacı olmadığı, ...'e yapılan satışlarında veresiye değil nakit olarak yapıldığı, davalı ticari defterlerinde kayıtlı olduğu, davacının defterlerinde ise 1.474-TL hariç davacının davalıdan aldığı akaryakıt bedellerinin ödendiği, Kocaeli ... İcra Müdürlüğü' nün ... esas sayılı dosyasında davacının takipten sonra 33.556,12-TL ödediği, Kocaeli ...
 
@@ -105,6 +115,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf b
 
 ## İstanbul BAM 16. HD 2020/1012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579375900)
+
 Bilişim Güvenlik Dış Tic.Ltd.Şti.'ne iade edildiğini ve müvekkili şirket cirosunun iptal edildiğini, bildirerek müvekkili aleyhinde açılan davanın öncelikli olarak pasif dava husumeti yokluğundan aksi halde esas yönünden reddine, davacının kötü niyet tazminatına mahkumiyetine karar verilmesini talep etmiştir. Davalı ... Telekominasyon Elektronik San. Tic. Ltd Şti. vekili cevap dilekçesinde; davacının işbu menfi tespit davasını açmakta herhangi bir güncel hukuki yararı bulunmadığından davanın esasına girilmeden davanın usulden reddine karar verilmesi gerektiğini, davacının borçlu olmadığının hemen tespitinde korunmaya değer bir hukuki menfaati bulunduğunu ispat etmesi gerektiğini, beyanla davanın reddine kötü niyetli davacının %20'den az olmamak üzere kötüniyet tazminatının davacıdan alınarak müvekkiline ödenmesine karar verilmesini talep etmiştir. Davalı ... Bilişim Güv. Dış Tic. Ltd. Şti vekili cevap dilekçesinde; davalı ... Elektronik Şirketi ile ticari bir ilişki kurduğunu, bu ilişki hasebiyle de 08.12.2015 tarihinde, 10.02.2016 vade tarihli çeki borcu karşılığı ... Elektronik Şirketi’ne ciro ederek, teslim ettiğini, çek bedelinin vade tarihinden önce ...
 Elektronik Şirketi’nin banka hesabına ödendiğini, çekin davanın açıldığı tarihten sonra yapılan ödemeye istinaden geriye ciro yoluyla ... şirketine iade edildiğinden, iade tarihi itibariyle müvekkili yönünden dava konusuyla ilgili olarak husumet yöneltilmesinin hukuken imkânsız hale geldiğini bildirerek işbu davanın reddine, davanın müvekkili ... yönünden pasif husumet yokluğu sebebiyle reddedilmesine, %20’den az olmamak üzere kötüniyet tazminatının davacıdan alınarak müvekkiline ödenmesine karar verilmesini talep etmiştir. İstanbul 5. Asliye Ticaret Mahkemesi'nin 03/05/2017 tarihli 2016/118 E -2017/324 Karar sayılı kararıyla; " sahte olarak düzenlendiği sabit olan dava konusu ...
 
@@ -114,6 +126,8 @@ HÜKÜM / Yukarıda açıklanan nedenlerle: 1-Davalı ...Ltd. Şti. vekilinin is
 
 ## İstanbul BAM 3. HD 2020/912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596131100)
+
 İcra Müdürlüğünün ... esas sayılı dosyasının iptaline, icra takibi yapılmaması veya muhtemel icra takbinin durdurulması yönünde ihtiyati tedbir kararı verilmesine, İİK md 72/5 kapsamında takip alacağı miktarının %100'ü miktarında ( %20'sinden aşağı olmamak üzere) kötüniyet tazminatına, takibin başladığı 13/01/2015 tarihiden itibaren karşılıklılık hakkaniyet, hak ve nesafet gereği takip alacaklısının takip borçlusundan talep ettiği yıllık %16.80 faiziyle birlikte davalıya yükletimesine, 6098 sayılı TBK'nun 58 md gereğince kötüniyetli ve hukuka aykırı olarak yapılan bu takibin davacı müvekkilinin ticari itibarını olumsuz etkilemesi, kişilik haklarına saldırı mahiyetinde olması ve sosyal çevresinde küçük düşürecek bir algı yaratılması sebebiyle davalı kurum aleyhine uygun görüllecek 5.000.00 TL'nin manevi tazminata karar verilmesini talep ve dava etmiştir. Davalı ... ve ... davaya cevap vermemiştir. Davalı ... A.Ş. usulüne uygun meşruhatlı davatiyeye rağmen davaya cevap vermemiş, ancak duruşmalarda kendilerini vekil ile temsil ettirmişlerdir.
 Davacı vekili yokluğunda karar verilmesi talepli mazeret dilekçesinde taraflar arasındaki borç ilişkisinin haricen tahsilden dolayı sona erdiğini ve davanın sonuçsuz kaldığını, bu yönde karar verilmesini talep etmiştir. Mahkeme dava, borçlu bulunmadığının tespiti istemine ilişkin olup, davacı vekiline hazır bulunduğu 06/07/2018 tarihli celsede peşin harcı ve başvuru harcını yatırmak üzere iki haftalık kesin süre verilmiş ve verilen kesin sürenin sonucunda ihtar edilmiş olup, davacı tarafça verilen kesin süreye rağmen eksik harcın tamamlanmadığı gerekçesiyle "Davanın eksik harç tamamlanmadığından usulden reddine" karar vermiştir. Karara karşı davacı vekili istinaf talebinde bulunmuştur.İstinaf dilekçesinde;talepleri gibi karar verilmesi gerekirken eksik inceleme ile karar verildiğini,davacının tüketici olduğunu,davanın ve tüm taleplerinin kabulüne karar verilmesi için kararın kaldırılmasını istemiştir.
 
@@ -122,6 +136,8 @@ Tüketici mahkemesinde açılan davada Asliye Ticaret Mahkemesini görevli oldu�
 Bu şekilde harç verilerek yenilenen dava, eski davanın devamı sayılır. "hükmüne yer verilmiştir.
 
 ## İstanbul BAM 16. HD 2020/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577351100)
 
 Davacı vekilinin süresinde ibraz ettiği istinaf dilekçesinde; davalının, müvekkilinin Eskişehir İller Bankasından hakedişlerinin dava devam ederken İİK 89/1 maddesi gereğince, haczederek müvekkilini zarara uğrattığını, kötüniyetli olduğunu, 22.03.2016 tarihinde davayı takip dosyasından çekilen 66.680,02 TL'nin faizi ve kötüniyet tazminatı ile birlikte istirdatı talepli olarak ıslah ettiklerini, mahkemenin ıslahı değerlendirmeden istirdata ilişkin hüküm kurmadan eksik karar verdiğini, kötüniyet tazminatı talebinin reddedilmesinin de gerekçesiz olduğunu beyanla mahkeme kararının düzeltilerek onanması veya bozulmasına karar verilmesini talep etmiştir.
 
@@ -133,6 +149,8 @@ alacak miktarı dikkate alındığında HMK 200/1 maddesi gereğince teslim husu
 İcra dosyasında 13.03.2014 tarihinde davalı alacaklıya 17.375,40 TL 18.06.2014 tarihinde de 49.304,62 TL ödendiği anlaşılmakla, davacı vekilinin davasını istirdat davasına dönüştürdüğü de göz önüne alınarak, istirdat talebinin kabulüne karar verilmesi gerekirken menfi tespit kararı yerinde görülmediğinden, davacı istinaf başvurusunun kabulüne, mahkeme kararının HMK 353/1-b-2 maddesi gereğince kaldırılmasına, davanın kötüniyet tazminatı dışında kabulüne, davacı vekilinin ıslah dilekçesi de dikkate alınarak, davacının takibe konu fatura nedeniyle borçlu bulunmadığının tespitine, davacıdan tahsil edilen tutarların, tahsil tarihinden itibaren faiziyle birlikte davalıdan tahsil edilerek davacıya ödenmesine karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2020/737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595225500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; tahrifat incelemesi sonucunda çekin ibraz tarihinin 10/08/2015 değil 10/02/2015 olduğu, ay kısımında tahrifat yapıldığı, dosyaya sunulan muavin defter kayıtlarına göre çekin yetkili hamilinin davacı taraf olduğu, çekin cirantaları arasındaki ... çeklerin tamamının nasıl geçmiş olduğunun ve ne sebeple ...'a ciro yoluyla devredildiğinin ispat edilemediği, ...'ın tahrif edilmiş çeki takibe koyarak kötü niyetle hareket ettiğinin sabit görüldüğü gerekçesiyle, çekin istirdatına ve davacının meşru hamil olduğunun tespitine, çek bedeli olan asıl alacak üzerinden % 20 oranında kötüniyet tazminatının davalıdan tahsiline karar verilmiştir.
 

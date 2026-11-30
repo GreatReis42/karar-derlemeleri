@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2010/5195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812671300)
+
 Davacı vekili, davalı bankanın 3167 Sayılı Kanun’un 10.maddesi gereğince her çek yaprağı için sorumlu olduğu 1.230.00.-TL’nin tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı banka vekili, çeklerin süresinde müvekkili bankaya ibraz edilmediği gibi çeklerin asıllarının da teslim edilmediğini beyan ederek davanın reddini savunmuştur.
@@ -36,6 +38,8 @@ Bu bakımdan mahkemenin açılan davayı kabul ederek itirazın iptaline karar v
 
 ## Yargıtay 19. HD 2010/2913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814924300)
+
 Davalı cevap ve karşı dava dilekçesinde, davacı banka ile aralarındaki avukatlık sözleşmesi gereğince yaptığı iddialarla ilgili olarak 2.193.-TL. vekalet ücreti alacağı bulunduğunu, bu miktar faizi ile ve % 40 inkar tazminatı ile davacıdan tahsiline karar verilmesini, vekalet ücreti alacağının bankaya olan kredi kartı borcu ile takas edilmesini talep etmiştir.
 
 Mahkemece, yargılama esnasında davalı-davacının 4822 Sayılı Kanun kapsamında davacı-karşı davalıya borcunu ödediğini, davacının davasının konusuz kaldığı, benimsenen bilirkişi raporuna göre karşı davanın kısmen kabulü ile 1.565.73.-YTL. alacağın takip tarihinden işleyen yasal faizi ile davacı-karşı davalıdan tahsiline, asıl alacağın % 40 icra inkar tazminatına, davacı-karşı davalıdan tahsiline karar verilmiş, hüküm davacı banka vekilince temyiz edilmiştir.
@@ -47,6 +51,8 @@ Mahkemece, yargılama esnasında davalı-davacının 4822 Sayılı Kanun kapsam�
 SONUÇ : Yukarıda (1) sayılı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) sayılı bentte açıklanan nedenlerle hükmün dördüncü satırında yer alan “...1.565.73.-YTL. alacağın takip tarihinden ...” sözcüklerinin kaldırılarak yerine “1.565.73.-YTL. alacağın talep tarihi 7.10.2004 tarihinden” sözcüklerinin yazılmasına, yedinci satırındaki “asıl alacağın % 40 icra inkar tazminatın davacı karşı davalının hükmedilmesine” sözcüklerinin hükümden çıkartılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2010/2436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772613900)
 
 Davacı, davalıdan harici sözleşme ile iki adet taşınmaz satın aldığını, satış bedeline mahsuben 10.000 YTL ödediğini, tapuda devir yapılmadığı içinödediği paranın iadesi amacıyla davalı hakkında icra takibi yaptığını, davalının bu takibe itiraz ettiğini ileri sürerek, itirazın iptaline karar verilmesini istemiştir.
 
@@ -61,6 +67,8 @@ Kabule görede İİK.nun 67/1 maddesi gereğince, itirazın iptali davalarında 
 SONUÇ: Yukarda açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/1216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812832700)
 
 Davacı vekili müvekkili tarafından davalıya satılıp teslim edilen mal bedeli bakiyesinin tahsili için girişilen takibin davalının itirazı ile durduğunu iddia ederek itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -78,6 +86,8 @@ SONUÇ: Yukarıda 1 sayılı bentte açıklanan nedenle davalı-birleşen dosya 
 
 ## Yargıtay 3. HD 2009/19910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16893500)
+
 Davacı tarafından davalı Belediye Başkanlığı aleyhine açılan itirazın iptali davasında yapılan yargılama sonucu 447,93-TL.na itirazın iptaline karar verilmiş; davalı vekiline 26/1/2009 tarihinde karar tebliğ edilmiş, 30/1/2009 tarihli dilekçe ile kanun yararına kararın bozulmasını istemiştir. Pendik Cumhuriyet Başsavcılığının 17/2/2009 tarihli dilekçesi Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğüne gönderilmiş, hükmün Yargıtay'ca incelenmesi Yargıtay Cumhuriyet Başsavcılığının 16/9/2009 gün ve 2009/205606 sayılı tebliğnamesi ile HUMK.nun 427/6. maddesi gereğince kanun yararına bozulması istenilmiş olmakla dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü.
 
 …
@@ -87,6 +97,8 @@ Davacı tarafından davalı Belediye Başkanlığı aleyhine açılan itirazın 
 Yargıtay Cumhuriyet Başsavcılığının Hukuk Usulü Muhakemeleri Kanununun 427/6. maddesine dayalı kanun yararına bozma isteğinin yukarıda açıklanan nedenle kabulü ile hükmün sonuca etkili olmamak üzere kanun yararına bozulmasına …
 
 ## Yargıtay 13. HD 2009/8278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833303400)
 
 Davacılar, dava dışı .... isimli şahsa ait taşınmazı satın almak için ... vekili olarak hareket ettiğini bildiren davalı emlakçı ile sözleşme yaparak davalıya 20.000 YTL cayma akçesi verdiklerini, kredi kullanmak için bankaya müracat ettiklerinde de binanın projeye aykırı yapılması nedeniyle hakkında yıkım kararı bulunduğunun öğrendiklerini öte yandan ...'nin ölü olmasına rağmen davalının ... vekili olduğunu bildirerek sözleşme yaptığını, sözleşmenin geçersiz olduğunu, ödedikleri bedelin tahsili için yapılan takibe itiraz edildiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemiştir.
 
@@ -104,6 +116,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının tüm t
 
 ## Yargıtay 13. HD 2009/4171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832437700)
+
 Davacı, davalıdan satın aldığı bilgisayarda üretim hatası bulunduğunu, bu nedenle ödediği bedelin iadesi için yaptığı icra takibine davalının itiraz ettiğini öne sürerek, itirazın iptaline karar verilmesini istemiştir.
 
 Davalı, davanın reddini savunmuştur.
@@ -119,6 +133,8 @@ Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, her iki tarafça
 SONUÇ: Birinci bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının 1.bendindeki (davacının tazminat isteminin reddine) cümlesinin çıkartılarak, yerine aynen (Hükmedilen asıl alacağın %40'ı oranındaki icra inkar tazminatının davalıdan tahsili ile, davacıya verilmesine) cümlesinin yazılmasına, kararın değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2009/2051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837150000)
 
 Davacı, davalıların vekili olarak murislerinden kalan taşınmazlarla ilgili 4 dava takip ettiğini, bir kısım parsellere ilişkin davaların kabul edildiğini, kadastro mahkemesinde aleyhe açılan davaların redle sonuçlandığını, davaların uzun sürmesi nedeniyle avukatlık ücret sözleşmelerinin sürekli yenilendiğini, son sözleşmenin 7.4.1999 tarihli olduğunu, bu sözleşme gereğince taşınmazların rayiç değerinin %10 unu ödemeyi kabul ettiklerini, bedelin taksit ve satış şartına bağlandığını ancak 926 parselin satıldığı halde ücretinin ödenmediğini, bir kısım davalıların azilname gönderdiğini, diğerlerinin de aynı düşüncede olduklarını, ihtara rağmen ücretini ödemediklerini, davalılar aleyhine 494 900 YTL üzerinden yapılan icra takibine itiraz edildiğini ileri sürerek, fazlasını saklı tutarak 150.000,00 YTL üzerinden itirazın iptali ile %40 inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -136,6 +152,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerden dolayı tarafların sair temy
 
 ## Yargıtay 13. HD 2008/9458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836364600)
+
 Davacı, davalı ile aralarında 1998 yılında 29 yıl süreli irtifak hakkı sözleşmesi düzenlendiğini, 2005 yılı irtifak hakkı ve kullanım bedelinin ödenmediğini, yaptığı icra takibine itiraz edildiğini ileri sürerek itirazın iptaline %40 tazminata karar verilmesini istemiştir.
 
 Davalı davanın reddini dilemiştir.
@@ -147,6 +165,8 @@ Mahkemece, yargılama sırasında borç ödendiğinden konusuz kalan dava hakkı
 SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 2.bendinin hükümden çıkarılarak yerine 2.bent olarak “Asıl alacağın %40’ı oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine” 5.bentte bulunan “nispi avukatlık ücretinin kararın mahiyetine, karar aşamasına ve tarifeye göre yarısı olan 7.155 YTL” sözlerinin hükümden çıkarılmasına “25.085.00 YTL” sözlerinin yazılmasına hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2008/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832626200)
 
 Davacılar, sahibi oldukları 3 numaralı dubleks villanın davalıya satışına dair davalıyla sözleşme yaptıklarını, ayrıca villanın satışına dair davalıya vekaletname verdiklerini, davalının bu vekaletnameye dayanarak villayı dava dışı üçüncü şahsa sattığını, ancak davalının yazılı sözleşmede kararlaştırılan 35.000 paunt satış bedelini ödemediği gibi icra takibinede haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemişlerdir.
 
@@ -164,6 +184,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının diğer
 
 ## Yargıtay 13. HD 2007/13305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839942400)
+
 Davacı kendilerine sevk edilen davalı personelinin tüberküloz incelemelerinin yapıldığını, bedeli ödenmediği için hakkında yapılan icra takibine davalının itiraz ettiğini öne sürerek, itirazın iptaline karar verilmesini talep etmiştir.
 
 Davalı taraf, davanın reddini savunmuştur.
@@ -180,6 +202,8 @@ yerine aynen (Hükmedilen asıl alacağın, %40'ı oranındaki icra inkar tazmin
 
 ## Yargıtay 19. HD 2007/10169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16127900)
+
 Davalı, davaya cevap vermemiştir.
 
 …
@@ -191,6 +215,8 @@ Sonu ç: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına
 
 ## Yargıtay 15. HD 2007/2497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16078700)
+
 Davalı taraf yanlar arasındaki sözleşmenin 1. maddesinin 3. fıkrası ve 6. maddesine göre büroların görüntü bozukluğu yaratmayacak şekilde boyanacağı, boya kalitesi veya uygulanmasından kaynaklanan hataların yüklenici firma tarafından bedelsiz olarak giderileceğinin kararlaştırıldığını ileri sürerek rapora itiraz etmiştir. Bilirkişi kurulundan alınan ek rapor itirazları karşılar nitelikte değildir. Bir işin sözleşme dışı iş sayılması için sözleşmede yer almayan ve işin mahiyetine göre yapılması gereken işlerden olmaması gerekir. Yüklenici işi sözleşme ve eklerine, iş sahibinin beklentisi ile fen ve sanat kaidelerine uygun yapmak zorunda olduğundan, işin ayıplı imali nedeniyle yeniden yapılmış olması fazla iş olarak nitelendirilemez.
 Bu durumda, mahkemece yeniden oluşturulacak uzman bilirkişi kurulu marifetiyle mahalline gerekirse yeniden keşif yapılarak aynı yerin 2 ve 3. kez boyanması nedeni araştırılıp sözleşme dışı fazla iş olup olmadığı, sözleşme dışı iş ise BK'nın 410 ve devamı maddeleri uyarınca yapıldığı yıl mahalli rayiçlerine göre bedel konusunda denetime elverişli gerekçeli rapor alınarak davanın sonuçlandırılması gerekirken eksik inceleme ve yanlış değerlendirme sonucu yazılı şekilde hüküm tesisi doğru olmamıştır.
 
@@ -200,11 +226,15 @@ Sonuç: Yukarıda 1. bentte yazılı nedenlerle davalının diğer temyiz itiraz
 
 ## Yargıtay 12. HD 2006/23654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64638700)
+
 İpoteğin paraya çevrilmesi yolu ile yapılan takibe karşı borçluların itiraz etmeleri üzerine alacaklının İcra Mahkemesinden itirazın kaldırılmasını veya Asliye Ticaret Mahkemesinden itirazın iptalini istemesi mümkündür. Somut olayda gözlendiği gibi alacaklının, alacak davası niteliğinde bulunmayan sadece icradaki itirazın iptali ile ilgili olan Asliye Ticaret Mahkemesinin 19.10.2004 tarihli ilamı ile duran takibin ilamda belirtilen miktar üzerinden devamı sağlanmıştır. Bu nedenle İcra Mahkemesinin icra inkar tazminatı ve mahkeme masrafları dışında kalan alacak ile ilgili takibin mükerrer olduğundan bahisle icranın geri bırakılmasına karar verilmesi yerinde ise de, mahkemece ilamın hüküm bölümü ile bağlı kalınarak infaz edilmesi zorunludur. Bir başka anlatımla yorum yapılmak sureti ile ilam hükmünü değiştirir biçimde mahkeme masrafları ve icra inkar tazminatı ile ilgili kalemlere ilişkin tefrik yapılarak ilamda yer almayan biçimde davalı borçluların sorumluluğunu belirlemek sureti ile takibe devam imkanı tanıması doğru görülmediğinden mahkeme kararının bu nedenle bozulması gerekmiştir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda 2 nolu bentte yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2006/11062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841184100)
 
 Davacı,davalı ile aralarında alım-satım ilişkisi olduğunu bu nedenle davalı tarafından kendisine iki adet kambiyo senedi verildiğini, bu senetleri teminat olarak bankaya verip kredi aldığını, senetlerin ödenmemesi nedeni ile krediyi ödeyip senetleri bankadan aldığını, senet bedelleri için başlattığı takibe vaki itirazın iptaline karar verilmesini istemiştir.
 
@@ -220,6 +250,8 @@ SONUÇ: Birinci bentte açıklanan nedenlerle, davalının diğer temyiz itirazl
 
 ## Yargıtay 13. HD 2006/8359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850494900)
+
 Davacı, telefon abonesi olan davalının konuşma bedelini ödemediğini, yapılan icra takibine de itiraz ettiğini öne sürerek itirazın iptaline karar verilmesini istemiştir.
 
 Davalı, davaya cevap vermediği gibi ilk oturuma katılıp delillerini bildirmek için mehil talep etmesine rağmen delil getirmemiş ve sonraki oturumlarada katılmamıştır.
@@ -231,6 +263,8 @@ Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafça
 SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 1.bendindeki (alacak likit olmadığından %40 icra inkar tazminatına hükmedilmemesine) cümlesinin çıkartılarak, yerine aynen (asıl alacağın %40.ı oranında icra inkar tazminatının davalı tarafdan alınarak, davacıya verilmesine) cümlesinin yazılmasına kararın değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 15. HD 2006/5007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859787800)
 
 Mahkemece, (2.142.300.000) TL asıl alacak üzerinden davalının itirazının iptaline, bu miktarın %40 oranındaki icra-inkâr tazminatının davalıdan alınıp davacıya verilmesine, fazla istemin reddine karar verilmiştir.
 
@@ -245,6 +279,8 @@ Bilindiği gibi, İcra ve İflas Kanunu’nun 67/1.maddesi hükmüne göre, taki
 SONUÇ:Yukarıda (1.)bentte belirtilen nedenlerle davalının sair temyiz itirazlarının reddine, (2.)bentte açıklanan sebeplerle temyiz itirazlarının kabulüne ve kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/4917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889312400)
 
 Davalı şirket temsilcisi, açılan davayı kabul etmediğini, sadece 08.05.2000 tarihli irsaliyedeki imzanın kendisine ait olduğunu, diğer irsaliye ve faturalardaki malların kendilerine teslim edilmediğini, borcun tahsilat makbuzuyla ödendiğini bildirerek davanın reddini istemiştir.
 

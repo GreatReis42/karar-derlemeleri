@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/1219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691645400)
+
 Bulunması taktirde tarafıma teslim edilmesini istiyorum....' beyanında bulunduğu, Bu beyandan ...'in çekin nasıl çalındığı ya da kaybolduğu yönünde bir bilgisinin bulunmadığının anlaşıldığı, oysa, soruşturmanın yürütüldüğü Bakırköy Cumhuriyet Savcılığı'nın 2020/107482 nolu dosyasından 18/01/2021 tarihinde '...kayıp çekler üzerinde tasarrufta bulunulduğuna dair dosyada herhangi bir delilin bulunmadığı....' gerekçesiyle kovuşturma yapılmasına yer olmadığına karar verilmesi üzerine, çeki nasıl kaybettiğini dahi bilmeyen ...'in her nasılsa çeki kimlerin çaldığını birden öğrendiği ve çekte cirosu dahi bulunmayan ..., ... ve ... isimli şüphelilerin 20/01/2021 tarihinde karakola giderek ifade verdikleri, çeki nasıl kaybettiğini bilmeyen davacının, kovuşturmaya yer olmadığına yönelik karardan tam iki gün sonra bu şüphelilerin çekte cirosu dahi yokken çeki çalan kişileri nasıl öğrendiği, bu nedenlerle tedbire itirazlarının reddine ilişkin ara kararın kaldırılarak itirazlarının kabulüne karar verilmesini talep etmişlerdir.
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, çekten dolayı borçlu olmadığının tespiti davasıdır. İstanbul 18. ATM'nin 2021/183 Esas sayılı dosyasında verilen ihtiyati haciz kararı doğrultusunda yapılan icra takibi sonucunda davalıların haciz baskısı altında kapak hesabıyla birlikte toplam 493.463,00 TL ödeme yapıldığı, davacılarca dava konusu çekin ellerinden rızaları ihlafına hırsızlık sonucu çıktığını, bu nedenle davalıya karşı borçlu olmadıklarını, İstanbul ... İcra Müdürlüğünün ...
 
@@ -33,6 +35,8 @@ Dosya kapsamına göre, ihtiyati tedbir kararının davalının yokluğunda veri
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 2. Asliye Ticaret Mahkemesi'nin 14/09/2021 tarih ve 2021/270 E., 2021/791 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/1212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696536500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Toplanan deliller ile dosyadaki bilgi ve belgelere göre davacı ile davalının yasal temsilcisi olduğu dava dışı şirket arasında ticari alım-satıma ilişkin akdi ilişki bulunduğu, davacının sunduğu mal karşılığı satış bedelinin davalının şahsına ait ve şirketin vereceği çeklerle ödeneceğinin taahhüt edildiği, davalı tarafça verilen üç adet çekten biri olan ve bu davaya konu olmayan 28/06/2008 tarihli, 25.000,00 TL bedelli çekin piyasaya ciro edildiği ve yetkili hamil tarafından tahsil edildiği, davalının şahsi hesabına tanımlı olup meçhul şahsa imzalatılarak davacıya verilen dava konusu 13/07/2018 tarihli 20.000,00 TL bedelli ve 26/07/2008 tarih, 20.000,00 TL bedelli iki adet çekin ise ibrazında kar- şılıksız çıktığı, bu çeklerle ilgili olarak Bakırköy ...
 
@@ -73,6 +77,8 @@ Dosya kapsamına göre, ihtiyati tedbir kararı verilmesi için yaklaşık ispat
 
 ## İstanbul BAM 16. HD 2021/1031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659844400)
+
 …
 
 : Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. Dairemiz önüne gelen uyuşmazlık ise ihtiyati tedbire yöneliktir. Davacı taraf, davalının takip dayanağı yaptığı belgenin sahtecilikle oluşturulduğunu ileri sürmüş, davalı taraf ise davanın reddini savunmuştur. Takip dayanağı bononun keşidecisinin davacı, lehtarının ise davalıların murisi ... olduğu, bedelin ise 670.000,00 USD olduğu görülmüştür. Mahkemece, başlangıçta 25/12/2020 tarihinde İİK'nun 72/3 maddesi uyarınca icra veznesine yatan paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir kararı verildiği, işbu kararın davacı vekilince istinaf edildiği, daha sonra davacı tarafın 13/01/2021 tarihli dilekçesiyle teminat alınmaksızın takibin durdurulması ya da önceki ara karardan rücu edilmesinin istenildiği, mahkemenin ise 26/01/2021 tarihli inceleme sonunda ara karardan rücu talebinin reddine karar verildiği, işbu ara kararın da davacı vekilince istinaf edildiği görülmüştür. Somut olayda davacı tarafın iki tane istinaf talebi vardır. Birincisi, mahkemenin 25/12/2020 tarihli kararına yönelik istinaf talebi, diğeri ise mahkemenin 26/01/2021 tarihli kararına yönelik istinaf talebidir.
@@ -84,10 +90,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin 26/01/2021 tarihl
 
 ## İstanbul BAM 3. HD 2021/1029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643204300)
+
 İİK'nun 73/2. maddesi " İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın % 15'inden aşağı olmamak üzere gösterilecek teminat mukabilinde icra takibinin durdurulmasın hakkında ihtiyati tedbir kararı verilebilir " şeklinde, 72/3. fıkrasında ise " icra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurumasına karar verilemez, Ancak borçlu gecikmesinden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir" şeklinde düzenleme mevcuttur. İİK'nın 72. Maddesinde düzenlenen tedbirler HMK'nın 389. vd düzenlenmiş olan Geçici Hukuki Koruma mahiyetinde olup, HMK 389.maddesiyle birlikte değerlendirilmesi gerekmektedir. HMK 394/2.
 Maddesinde 'İhtiyati tedbirin uygulanması sırasında karşı taraf hazır bulunuyorsa, tedbirin uygulanmasından itibaren; hazırbulunmuyorsa tedbirin uygulanmasına ilişkin tutanağın tebliğinden itibarenbir hafta içinde, ihtiyati tedbirin şartlarına, mahkemenin yetkisine veteminata ilişkin olarak, kararı veren mahkemeye itiraz edebilir.' şeklinde düzenleme mevcut olup, ihtiyati tedbire itiraz sebepleri sınırlı olarak sayılmıştır. İlk Derece Mahkemesi 18/02/2021 tarihli ara karar ile; ihtiyati tedbire itiraz eden-davalı vekili tarafından HMK 394/2. Maddesinde belirtilen itiraz sebeplerinden birini ileri sürmediği ve mahkememizce verilen ihtiyati tedbir kararının usul ve yasaya uygun olduğu, ayrıca karşı tarafın işbu tedbir sebebiyle uğrayacağı zararlar teminat altına alınmış olup, teminat miktarı da uygulamada istikrarlı şekilde ilk derece mahkemelerinde karar altına alınan ve üst mahkemeler tarafından da uygun bulunan oranlar olup yerinde görülmeyen ihtiyati tedbir kararına itirazın reddine" dair gerekçesyle karar verilmiştir. Söz konusu ara kararı davalı vekili istinaf etmiştir.
 
 ## İstanbul BAM 45. HD 2021/998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692043200)
 
 Davacı tarafından, icra takibinden sonra takibin durdurulması yönünde ihtiyati tedbir talep edildiğinden İİK'nın 72/2 ve 72/3 maddeleri gereğince icra takibinden sonra tedbir yolu ile icra takibinin durdurulması yönünde karar verilemeyeceği anlaşılmış olup, mahkemece bu yönde verilen kararda bir isabetsizlik yoktur. Ancak takipten sonra açılan menfi tespit davasında tedbiren icra takibinin durdurulması mümkün değil ise de; davacı vekilinin talebinin "çoğun içinde az da vardır" kuralı gereğince İİK'nun 72/3. maddesindeki "icra veznesindeki paranın alacaklıya verilmemesi" yönündeki tedbiri de kapsadığının kabulü gerektiğinden, İİK 72/3. maddesine göre tedbir kararı verilmemesi hatalıdır. İİK'nun 72/4. maddesindeki tedbir nedeniyle alacağın geç alınmasından kaynaklı tazminat hükmündeki miktar da gözetilerek, İİK'nun 72/3. maddesi uyarınca davacı vekilinin ihtiyati tedbir talebinin kabulü ile %20 teminat karşılığı icra veznesindeki paranın alacaklıya ödenmemesi yönünde tedbir kararı verilmesi gerekmektedir.
 
@@ -98,6 +108,8 @@ HÜKÜM:Yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurus
 …
 
 ## İstanbul BAM 44. HD 2021/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681343800)
 
 Dava, menfi tespit davasıdır.
 
@@ -111,6 +123,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin isti
 
 ## İstanbul BAM 44. HD 2021/932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683369400)
+
 İcra Hukuk Mahkemesi'nin 2017/801 Esas sayılı dosyası ile imzaya, borca itiraz ederek takibin iptalini istediği, mahkemece alınan 13/09/2018 havale tarihli grafoloji uzmanı bilirkişi raporu ile takibe ve davaya konu senet üzerindeki imzanın ... eli ürünü olmadığının tespit edildiği, davanın takip edilmediği ve 15/02/2019 tarihinde açılmamış sayılmasına karar verildiği, davacı vekilinin; müvekkili aleyhindeki icra takip işlemlerinin devam etmesi sebebiyle 26/06/2019 tarihinde, Bakırköy 7. İcra Hukuk Mahkemesi'nin 2017/801 Esas sayılı imzaya itiraz dosyasındaki mahkemece alınan 13/09/2018 havale tarihli grafoloji uzmanı bilirkişi raporunu eklenerek imzanın ... eli ürünü olmadığının tespiti, takibin iptali istekli olarak Bakırköy 1. Asliye Ticaret Mahkemesi'nin 2019/453 esas sayılı davasını açtığı, 03/07/2019 tarihli tensip zaptının 8. maddesi ile İİK 72/3.maddesi uyarınca icra veznesine yatırılacak paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı verildiği, 22/07/2019 tarihli İcra Dairesi yazısından tedbirin uygulandığı tespit edilmiştir.
 İİK 72/3. maddesi uyarınca icra takibinden sonra açılan menfi tespit davasında; borçlunun gecikmeden doğan zararları karşılamak ve alacağın %15'inden aşağı olmamak üzere göstereceği teminat karşılığında icra veznesine yatırılacak paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı verilebilir ve 72/4.maddesi uyarınca dava alacaklı lehine neticelenirse ihtiyati tedbir kalkar, buna dair hükmün kesinleşmesi halinde alacaklı ihtiyati tedbir dolayısı ile alacağını geç almış bulunmaktan doğan zararlarını gösterilen teminattan alır, alacaklının uğradığı zarar aynı davada takdir olunarak karara bağlanır, bu zarar her halde %20'den aşağı tayin edilemez. Tazminata hükmedilmesi için, icra takibinden sonra açılan menfi tespit davasında tedbir kararı verilerek uygulanması ve yargılama sonunda davanın alacaklı lehine kesinleşmesi yeterli olup, kötü niyet tazminatında olduğu gibi, dava açılmasında davacı tarafın iyi yada kötü niyetli olması sonuca etkili değildir.
 
@@ -119,6 +133,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin isti
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin KABULÜ ile, 2- Bakırköy 1. Asliye Ticaret Mahkemesi'nin 19/04/2021 tarih ve 2019/453 E. 2021/468 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. hükmü gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672591300)
 
 72/3 uyarınca icra veznesindeki paranın ödenmemesine tedbir yoluyla karar verebileceğini, mahkemeden talepleri bu yönde iken İİK 72 açıkça yazılmadığından mahkemenin taleplerini anlamadığının düşünüldüğünü, Mahkemece icra veznesine yatırılan paranın ödenmemesi hususunda tedbir vermesi talep edilirken, mahkemenin bu talebi göz ardı ederek red kararı verdiğini,2- Mahkemenin, yaklaşık ispat koşulu da gerçekleşmediğinden bahisle tedbirin reddi için gerekçe oluşturduğunu, murisin senedi imzaladığı tarihten önce ikame edilmiş vasi ataması dosyası olduğunu, kullandığı ilaçların isimlerinin bile küçük bir araştırma ile alzheimer hastalığı olduğunu gösterecekken iddialarının yaklaşık olarak ispatlanmadığı hususunu kabul etmediklerini, izah edilen nedenlerle, mahkemenin ara kararının kaldırılarak, İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 Sayılı icra takibinde icra veznesine yatırılan paranın ödenmemesi hususunda tedbir kararı verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 6100 Sayılı (HMK)'nın 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davacı tarafça; İstanbul Anadolu ... İcra Müdürlüğü'nün ... takip sayılı müvekkillerinin murisi ... aleyhine başlatılan icra takibine konu senedin, muris tarafından kefil olarak imzalandığı 21/07/2020 tarihinde alzheimer hastası olması sebebiyle vasi atanması için, İstanbul Anadolu 2. Sulh Hukuk Mahkemesi'nin 2020/81 esas sayılı dosyasının 21/01/2020'de ikame edildiği, murisin senet tanzim tarihi itibariyle fiil ehliyetine sahip olmadığının tespiti ve icra takibinin muris yönünden iptaline karar verilmesi, kefilliğin iptali, İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı icra takibinin öncelikle teminatsız olarak durdurulması, bu talep yerinde görülmezse %15 teminat ile takibin durdurulması yönünde ihtiyati tedbir kararı verilmesini talep etmiştir. Mahkemece;
@@ -135,10 +151,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 13. HD 2021/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657809700)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; taraflar arasında ticari ilişki bulunmaksızın takibe konu bonolardan imzada sahtecilik iddiasına istinaden İİK 72. maddesi uyarınca borçlu olmadığının tespiti ve ihtiyati tedbir talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümü kararlarından İstanbul Bölge Adliye Mahkemesi için düzenlenen iş bölümünün Ortak Hükümler 3. bendine göre; " Asıl davayla ilgili ihtiyati haciz ve ihtiyati tedbir taleplerine ilişkin kararların inceleme görevi, asıl davaya bakacak olan daireye aittir. " 16. ve 44. Hukuk Daireleri iş bölümü 2/c bendine göre; Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; c) İİK' nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 16. ve 44. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 16. ve 44.
 Hukuk Dairesi' ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2021/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645969600)
 
 …
 

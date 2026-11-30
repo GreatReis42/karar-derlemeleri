@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/1537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717009000)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Satıcının ayıptan sorumluluğu TBK'nın 219-231.maddeleri arasında düzenlenmiştir. TBK'nın 229.maddesi düzenlemesi ile de ayıp halinde alıcının seçimlik hakları düzenlenmiş olup bu kapsamda davalı alıcı Beşiktaş ...
 
 …
@@ -41,6 +43,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı - Karşı Davalı vekilinin is
 
 ## İstanbul BAM 43. HD 2021/1516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714742600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Mahkememizce ticari defterlerini sunmaları için taraflara süre verilmiş olup davacı defterleri üzerinde yapılan inceleme sonucu alınan bilirkişi raporu ile talep edilen alacağın varlığı kanıtlanmıştır.
 
 …
@@ -53,11 +57,15 @@ KARAR :Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 37. HD 2021/1499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686119700)
+
 K A R A R Dava, iflastan sonra açılmış itirazın iptali ile rehnin paraya çevrilmesi yoluyla takibin devamına ilişkindir. İstanbul Anadolu 3. Asliye Ticaret Mahkemesince, "... Eldeki davada borçlu aleyhinde ipoteğin paraya çevrilmesi yolu ile takibe başlanmasından sonra, borçlu 01/07/2020 tarihinde iflas etmiş olup, alacaklı, İİK.nun 193/son maddesi hükmü uyarınca tercih hakkını, borçlu aleyhinde başlattığı ipoteğin paraya çevrilmesi yolu ile takibe devam etme yönünde kullanmıştır. Bu nedenle dava itirazın iptali davası niteliğinde olup İİK.nun 235. Maddesine dayalı kayıt kabul davası olarak nitelendirilemeyecektir. (Y, 23 HD, 2016/3486 E, 2019/1461 K;23 HD, 2015/880 E,2016/1761 K,2015/881 E, 2016/3823 K ) Bu sebeple dosyanın kayıt kabul, iflas, konkordato davalarında aradaki ilişki görev ilişkisi olduğundan bahisle dosya mahkememize gönderilmiş ise de, dava kayıt kabul davası olmadığı ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 9.
 Asliye Ticaret Mahkemesince, "...Tüm dosya kapsamı incelenip birlikte değerlendirildiğinde, müflis şirket hakkındaki iflas kararının 01/07/2020 tarihinde verildiği, eldeki iş bu davanın iflas kararından sonra 11/09/2020 tarihinde mahkememize açıldığı, anılan düzenleme karşısında davanın iflas ve konkordato konusunda uzman Asliye Ticaret Mahkemelerinde açılması gerektiği, mahkememizin eldeki iş bu davaya bakmakta görevli olmadığı anlaşıldığından dava dosyasının Hakimler ve Savcılar Kurulu Birinci Dairesinin 03/04/2018 tarihli 538 sayılı Kararına uygun olarak İstanbul Anadolu 1-2-3- Asliye Ticaret Mahkemelerine uygun olarak tevzii edilmek üzere Tevzii Bürosuna iadesi gerektiği ..." gerekçesiyle görevsizlik niteliğinde gönderme kararı verilmiştir.
 5 Nisan 2018 tarih 30382 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren HSK Birinci Dairesinin 03/04/2018 tarih 538 sayılı kararı ile, iflas ve konkordato hukukuna ilişkin davalarda üçten fazla asliye ticaret mahkemesi bulunan yerlerde 1. 2. ve 3. numaralı asliye ticaret mahkemeleri ihtisas mahkemesi olarak belirlenmiş olup derdest davaların bu mahkemelere gönderilemeyeceği, kararın resmi gazetede yayınlandığı tarihten sonra açılan davaların anılan mahkemelere tevziine karar verileceği düzenlenmiştir. Somut olayda, davacı, davalı borçlu aleyhine iflas kararından önce başlatmış olduğu takibe itirazın iptalini talep etmiş olup, alacağın iflas kararından önce doğmuş olmasına , şahsi hapis hakkına dayalı olarak taşınır rehninin paraya çevrilmesi yoluyla takip yapılmış bulunulmasına göre iflas ve konkordato hukukuna ilişkin uyuşmazlığın, davanın açıldığı tarih itibariyle ihtisas mahkemede görülmesi gerektiğinden davanın İstanbul Anadolu 3. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 12. HD 2021/1441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685729700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece alınan bilirkişi raporunda taraflar arasındaki 5 yıllık ticari ilişki irdelenerek taraflar arasında mal siparişine ilişkin yazılı kayıt usulü bulunmadığı, önceki yıllar fatura ve sevk irsaliyelerinden davalının açık talimatı olmadan üçüncü kişilere mal teslimi yaptığı ve davalının bu teslimlerin bedellerini ödediği ve bu şekilde bir teamül oluştuğu değerlendirilerek 67.561,68-TL üzerinden itirazın iptaline ve takibin devamına takip tarihinden itibaren asıl alacağa %10 yasal faiz uygulanmasına, alacağın %20' si oranında inkar tazminatının davalılardan alınarak davacıya ödenmesine karar verilmiştir.
 
@@ -73,6 +81,8 @@ AVM imzasına teslim edildiği anlaşılmaktadır. Davalı şirket , icra takibi
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun KABULÜNE, İstanbul 13. Asliye Ticaret MAhkemesil'nin 2017/308 Esas-2018/1054 Karar, 23/11/2018 tarihli kararının HMK.'nın 353(1)b-2 maddesi gereği KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2021/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715611300)
 
 Davacı vekili, davasında özetle; müvekkilinin pencere, PVC ile cam ve dekorasyon işi yaptığını, bunun karşılığında davalıya fatura düzenlendiğini, bu şekilde iş yapılıp davalıya teslim edildiğini, fatura bedellerinin ödenmemesi sebebiyle ilamsız icra takibi başlatıldığını, davalı borçlunun haksız olarak takibe itiraz ettiğini belirterek; itirazının iptaline, %20 oranındaki icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -92,6 +102,8 @@ Ayrıca dava tarihindeki haklılık durumu da buna göre belirlenerek davadan ö
 
 ## İstanbul BAM 12. HD 2021/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686893700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece,davalının ayıba yönelik savunmalarını ispatlayamadığı ,takipden sonra da kısmi ödemede bulunduğu ,davanın kabulü ile davalının İstanbul ... İcra Müdürlüğünün ...
 
 …
@@ -104,6 +116,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 17. HD 2021/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713843100)
+
 …
 
 : Dava; kiracı reklam katkı payı bedellerine dair faturaların tahsili amacıyla başlatılan icra takiplerine karşı itirazın iptali davasıdır.Taraflar arasında; tanıtım çalışmalarına yönelik sözleşmenin mevcut olduğu, davalının davacının yönetmiş bulunduğu AVM'de kiracı olarak bulunduğu konularında herhangi bir uyuşmazlık yoktur. Uyuşmazlık mahkemenin davalı kiracının mecuru tahliye ettiği tarihe yönelik kabulünün ve kararının usul ve yasaya uygun bulunup bulunmadığına ilişkindir.
@@ -114,6 +128,8 @@ Alış Veriş Merkezi içerisinde yer aldıkları işletmenin kira sözleşmeler
 Esas sayılı dosyasında, 5.637,72 USD asıl alacak, 2.032,04 USD işlemiş faiz olmak üzere toplam 7.669,76 USD'nin tahsili amacıyla 22/04/2014 tarihinde ilamsız icra takibi başlattığı, takibe konu alacakların 13/10/2011 ve 10/04/2014 tarihleri arasında yer alan reklam katkı payına dair fatura alacakları olduğu, davacı şirket tarafından davalı şirket adına kiracı reklam katkı payı adı altında değişik tarihli ve aylara ilişkin faturaların düzenlendiği, davalının takibe yasal süresinde itiraz ettiği, davacının davalı hakkında İstanbul... İcra Müdürlüğünün... Esas sayılı dosyasında 15/08/2014 tarihinde 512.52 USD asıl alacak, 4,84 USD işlemiş faiz olmak üzere toplam 517,36 USD alacağın tahsili amacıyla icra takibi başlattığı, takip konusu alacağın dayanağının 10/07/2014 açıklamalı reklam katkı payı alacağı olduğu, davalı borçlunun takibe itiraz ettiği, yine davacının davalı hakkında İstanbul ... İcra Müdürlüğünün...
 
 ## İstanbul BAM 16. HD 2021/1432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670059300)
 
 DELİLLER: Beykoz İcra Müdürlüğü'nün ... Esas sayılı dosyasının incelenmesinde; 1.205,79 TL cari hesap bedeli alacağı, 44,40 TL işlemiş faiz, 337,62 TL gecikme zammı, 1.468,80 TL 200 kg bedelsiz çiğ köfte alacağı, 5.000,00 TL franchising sözleşmesi 8.10 maddesi ceza bedeli alacağı, 10.000,00 TL franchising sözleşmesi 8.2 maddesi ceza bedeli alacağı olmak üzere toplam 18.056,61 TL alacak için icra takibi başlatıldığı anlaşılmıştır.
 

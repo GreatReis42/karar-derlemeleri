@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2018/1591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464799500)
+
 İlk derece mahkemesince yapılan yargılama sonucunda; Bakırköy ... İcra Müdürlüğünün ....
 
 …
@@ -39,6 +41,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacının istinaf başvurusunun esastan
 
 ## İstanbul BAM 15. HD 2018/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433213500)
+
 Davacı vekili, taraflar arasında Karayolları Antalya 1. Grup Asfalt Sathi Kaplama ve Temel Takviye yapma işi konusunda anlaşma yapıldığını, müvekkilinin işi yapıp fatura düzenleyerek icra takibi yaptığını, takibe itiraz sebebinin belirtilmediğini, faturanın fazla yazıldığı iddiasının yerinde olmadığını ileri sürerek, İstanbul Anadolu ... İcra Müdürlüğü'nün..... sayılı icra takibine yapılan itirazın iptaline, takibin devamına, %20'den az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı ile sözleşme imzalanmışsa da davacı şirketten herhangi bir mal ve hizmet almadıklarını, takip konusu faturanın kayıtlarında yer almadığını, fatura konusu işin davacı tarafça yapılmadığını, faturanın iade edildiğini savunarak, davanın reddine, %20 kötüniyet tazminatının davacıdan tahsiline karar verilmesini istemiştir.
@@ -54,6 +58,8 @@ Somut olayda, davacı tarafça faturaya dayalı olarak yapılan icra takibine it
 Açıklanan nedenlerle, yerel mahkeme kararı usul ve yasaya uygun bulunduğundan, davalı vekilinin istinaf talebinin esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 14. HD 2018/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401620400)
 
 Davacı, davalı kurum nezdindeki 8030 numaralı menkul değerler emanet hesabında bulunan ... Bankası A.Ş.’ne (TSKB) ait hisse senetlerinin bulunduğunu, bu hisse senetleri için 2009 - 2010- 2011 ve 2012 seneleri için ödenen temettü bedellerinin tarafına verilmediğini, bunun üzerine alacağın tahsili için davalı aleyhine İstanbul ....İcra Müdürlüğünün ... ve İstanbul....İcra Müdürlüğünün ... Esas sayılı dosyaları üzerinden icra takiplerine girişildiğini, davalının haksız itirazı sonucu takiplerin durduğunu ileri sürerek itirazların iptaliyle icra takiplerinin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -73,6 +79,8 @@ Dava, hisse senedinden dolayı ödenmeyen temettü alacaklarının tahsili için
 
 ## İstanbul BAM 19. HD 2018/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395356400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalıarasında 25/05/2001 tarihinde tıbbi malzeme, tıbbi cihaz, protez ve vücut organ protezlerinin temin, teslim ve bedellerinin ödenmesi hususunda sözleşme imzalandığını, sözleşme uyarınca müvekkilinin edimlerini yerine getirerek hizmet verip ilgili faturalarını düzenleyip davalıya tebliğ ettiğini, davalının fatura bedellerini ödemediğini, bunun üzerine fatura alacağı olan 267.305,92 TL tahsili için Şişli... İcra Dairesinin ... Esas sayılı icra dosyasında takip başlattıklarını fakat davalı tarafın takibe itiraz ederek takibi durdurduğunu belirterek davanın kabulü ile takibe yapılan itirazın iptaline, davalının %40'tan az olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle, davacı firma aleyhine fazla fiyat uygulaması nedeniyle borçlar çıkarıldığını, davacı firmanın takip konusu yaptığı asıl alacağın borcundan mahsup edildiğini, bakiye borç nedeniyle Ankara 2. Asliye Hukuk mahkemesinin 2005/2002 Esasına dava açtıklarını, davalı kurumun tacir olmaması nedeniyle faturanın kabulü veya itirazı gibi bir uygulamanın bulunmayacağını, davalı kuruma fatura edilen tıbbi malzemelerin incelendiğini, fiyat farklarının değerlendirildiğini, yapılan uygulamanın hukuka uygun olduğunu, davanın reddini savunmuştur.
@@ -88,6 +96,8 @@ Bunun yanında davalı kurumun tacir olmaması nedeniyle uygulanacak faizin yasa
 İstanbul 12. Asliye Ticaret Mahkemesi 2014/311 Esas, 2016/622 Karar sayılı 31/03/2017 tarihli EK KARARIN KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2018/33 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393140000)
 
 İtirazın iptaline ilişkin hükümde ;davacı yararına icra inkar tazminatına hükmedilmiş ise de ;davanın hava taşıması sırasında meydana gelen hasarın giderimine yönelik bulunduğu , alacak yargılama ile belirlendiğinden İİK'nın 67. Maddesinde öngörülen icra inkar tazminatı koşulları oluşmadığının da dikkate alınmadığı ,icra inkar tazminatı isteminin reddine karar verilmesi gerekirken kabulune karar verilmesi de doğru olmadığından;Davalı taşıyıcının yukarıda açıklanan miktar kadar hasarı giderim yükümlülüğü olduğu halde ,davacı tarafından ödenen bedelin tamamından sorumlu olacak şekilde itirazın iptaline karar verilmesi doğru olmamış ,ancak hükümde ki eksiklikler yeniden yargılama yapılmasına ihtiyaç göstermediğinden HMK 353-b-2 gereği hükmün kaldırılmasına ; itirazın kısmen iptali ile koşulları bulunmayan icra inkar tazminatı isteminin reddine karar verilmiştir.
 

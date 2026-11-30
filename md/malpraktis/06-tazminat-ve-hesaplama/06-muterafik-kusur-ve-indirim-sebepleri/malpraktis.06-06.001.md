@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
+
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
 
@@ -42,6 +44,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay 4. HD 2026/5592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228299000)
+
 Davacı vekili dava dilekçesinde; 21.04.2023 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı motosikletin karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 506.370,11 TL’ye yükseltmiştir.
 
 …
@@ -57,6 +61,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217621900)
 
 Davacı vekili; müvekkilinin solunum zorluğu çekmesi nedeniyle 12.12.2007 tarihinde ameliyat olduğunu, ameliyat sonrası burnunda bulunan sargı yanında göz alt kapaklarının da sargılı olduğunu gördüğünü, göz alt kapağındaki kırışıklıkların da giderildiğini ve bunun davalı doktorun jesti olduğunun söylendiğini, talebi ve bilgisi dışında yapılan işlem nedeniyle ameliyattan sonra göz kapaklarından kaynaklı acılar duyduğunu, bunun normal olduğu, daha basit bir işlemle yapışan göz kaslarının açılabileceğinin söylendiğini, şikayetlerinin devam etmesi üzerine yeniden ameliyat edildiğini, doktorun ilk ameliyatta hata yaptığını gözaltını iki milim fazla kestiğini, çektiği acılardan kurtulmak ve kusurlu ameliyatın tedavisi için birçok doktor ve hastaneye gittiğini, yanlış uygulamalar yapıldığının söylendiğini, davalıların kusuru nedeniyle görme işlevinin sürekli zayıflamasına, yüz simetriğinin bozulmasına neden olduğunu belirterek 200.000,00 TL manevi, 150.000,00 TL maddi tazminatın davalılardan tahsilini istemiştir.
 
@@ -76,6 +82,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216313200)
+
 Davalı ... vekili; müvekkilinin tıbbi kusurunun ya da ihmalinin bulunmadığını, davacı küçüklerin muayene ve kontrollerinin zamanında yapıldığını, ROP gelişiminin başladığı noktada tedavinin yapılabilmesi için derhal sevk edildiklerini, sevk tarihinden sonra sevk edilen birimlerce gerekli müdahalenin yapılmaması halinde illiyet bağının kesilmiş olduğunu, taleplerin fahiş olduğunu savunarak; davanın reddini istemiştir.
 
 …
@@ -84,6 +92,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayılı belirtilen kararıyla; da
 alınıp asgari ücret üzerinden hesaplama yapıldığı, tazminat miktarlarının belirlenmesinden sonra asıl davada talep edilen miktarı aşan kısımlar yönünden ek dava açıldığı, bilirkişi raporunda asgari ücret miktarının esas alınmasında hata olmadığı gibi bu yöndeki raporun tebliğine rağmen süresinde davacılar tarafından rapora yapılan bir itiraz olmadığı, hüküm altına alınan manevi tazminat miktarında hukuka aykırılık bulunmadığı, davalı şirket vekili ile davalı ... vekili ek dava yönünden zamanaşımı itirazında bulunmuşlar ise de zamanaşımı süresinin zarar miktarının öğrenilmesi ile başlayacak olması, davacıların zarar miktarını 14.02.2024 tarihli bilirkişi raporu ile öğrenmeleri dikkate alındığında ek davanın süresinde açıldığı, davalıların hakkaniyet indirimi yapılmasına ilişkin istinaf sebeplerinin yerinde olmadığı gerekçesiyle; taraf vekillerinin istinaf başvurularının esastan reddine karar verilmiş; karara karşı, süresi içinde davacılar vekili, davalı ... A.Ş. vekili ile ... vekili temyiz isteminde bulunmuşlardır.
 
 ## Yargıtay 4. HD 2025/16538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203197800)
 
 Davacı vekili dava dilekçesinde; davalının ... Üniversitesi Tıp Fakültesi Hastanesinde uzman hekim olarak çalışmakta iken dava dışı ...’e 19.11.1997 tarihinde bel fıtığı ameliyatı yaptığını, ameliyat esnasında yanlış müdahalede bulunduğundan hastanın sakatlanmasına neden olduğunu, adı geçen hastanın İzmir İdare Mahkemesinde hizmet kusuruna dayalı olarak açtığı maddi ve manevi tazminat davasında müvekkili kurum aleyhine tazminata hükmedildiğini, Niğde 1. İcra Müdürlüğünün 2009/1182 esas sayılı takip dosyası ile ilgililere ödeme yapıldığını belirterek 118.077,34 TL'nin her bir ödemenin yapıldığı tarihten itibaren işletilecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -100,6 +110,8 @@ Dairenin 17.06.2020 tarih, 2020/1117 - 2020/1963 sayılı kararı ile; "...Şu h
 Açıklanan sebeple davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/13281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183248700)
 
 Davacı vekili dava dilekçesinde;
 17.08.2021 tarihinde davacının yolcu olarak bulunduğu otomobil ile kaza tarihinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan başka bir otomobilin karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacının kazadan önce 2017 yılında doğuştan gelen kalça rahatsızlığından dolayı ameliyat olduğunu, kalçasına protez takıldığını, ameliyat sonrası davacının rahatsızlığının tam anlamıyla giderildiğini, kalıcı bir hasarının kalmadığını, davacının kazadan önce desteğe ihtiyaç duymaksızın ayakta durabildiğini, 17.08.2021 tarihinde meydana gelen kaza nedeniyle davacıya takılan kalça protezinin kırıldığını, kırılan proteze bağlı sinirlerinin zedelendiğini, davacının kaza sonrası ayakta desteksiz duramadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatı, 10,00 TL geçici iş göremezlik tazminatı, 10,00 TL geçici bakıcı gideri tazminatı ve 10,00 TL belgelendirilemeyen tedavi gideri olmak üzere toplam 15.030,00 TL tazminatın kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım
@@ -119,6 +131,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2025/5164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183849900)
+
 Davacı vekili asıl davada; müvekkilinin akciğer grafisi çektirmek üzere 15.07.2017 tarihinde davalı E..... Görüntüleme Merkezine müracaat ettiğini, akciğer grafisi çekildiğini, grafi raporunda akciğerinin temiz olduğunu, bu rapora istinaden işyeri hekiminin çalışabilir raporu verdiğini, davacının rahatsızlığı nedeniyle 20.10.2017 tarihinde ...
 
 …
@@ -134,6 +148,8 @@ Dava dosyasının incelenmesinde; ... tarafından grafide görülen olgunun rapo
 İlk Derece Mahkemesi kararının manevi tazminat yönünden davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/2349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175129000)
 
 Davacılar vekili dava dilekçesinde; davalı tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı tek taraflı trafik kazası neticesinde sigortalı araçta yolcu olan davacıların desteği ...'ın vefat ettiğini ve davacıların ölenin desteğinden yoksun kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile davacı eş ... yönünden 8.000,00 TL ve diğer davacı ölenin kızı ... yönünden 2.000,00 TL olmak üzere toplam 10.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; yargılama sırasında ıslah dilekçesi ile davacı eş ... yönünden talebini 500.000,00 TL'ye yükseltmiştir.
 
@@ -151,6 +167,8 @@ Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2025/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142226100)
+
 Davalı ... vekili; davacı ...'in "ROP" muayenelerinin zamanında yapıldığını, kendisinin herhangi bir kusuru bulunmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -163,6 +181,8 @@ olduğu, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/4095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112844900)
 
 Davalı ... vekili cevap dilekçesinde; olay günü anjio laboratuarında işlemci hemşire olarak çalıştığını, hasta ...'yu anjio işlemine hazırladığını, bu arada anjio cihazını kullanan ...’ın hastanın üzerini steril örtü ile örttüğünü, ameliyathane içerisinde belli bir görev paylaşımlarının olmaması nedeniyle teknisyenlerin de hasta hazırlamada yardımcı olduğunu, olay günü ...'ın temizlik görevlisi ...'tan oradaki kaba serum fizyolojik dökmesini istediğini, ...’un da döktüğünü, bu sırada kendisinin de hasta başında EKG elektrotlarını taktığını, davalı Dr. ...'un da anjioya başladığını, bu sırada sheath (kılıf) yerleştirdiğini, serum fizyolojik çekerek damara verdiğini, hastanın bağırdığını, bu işlem tekrarlanınca hastanın tekrar bağırdığını ve işlemin sonlandırıldığını, bu sırada kendisinin de kumanda odasında olduğunu, davalı doktor ...'un sıvıda bir problem olduğunu düşündüğünü, serum fizyolojiği kimin döktüğünü sorduğunu, hizmetli ...'un “Ben döktüm” dediğini, hizmetliden şişe istendiğinde alkol koktuğunun anlaşıldığını, kendisinin kardiyoloji bölümünde 17.10.2005 tarihinde göreve başladığını, göreve başladığında kendisine hangi işi yapacağı konusunda bir şey tebliğ edilmediğini,
 görev bölümü yapılmadığını, olay günü serum fizyolojik dökülmesi konusunda kendisinin bir talimatının olmadığını ve tarafına kusur atfedilemeyeceğini belirterek davanın reddine karar verilmesini istemiştir.
@@ -183,6 +203,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle taraf
 
 ## Yargıtay 3. HD 2024/3590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107659700)
+
 Davacı vekili; müvekkillerinin çocuğu olan davacı ...'ın 22.09.2013 tarihinde davalı şirkete ait Hastanede 28 haftalık ve 1.500 gr olarak dünyaya geldiğini, 80 gün küvezde kaldığını, 09.12.2013 tarihinde taburcu olurken ... bebeğin sağlıklı olduğu bilgisinin verildiğini ve bebeğin hastanede kaldığı süre boyunca herhangi bir şekilde göz muayenesinin yapılmadığını, 20.12.2013 tarihinde yapılan göz muayenesinde göz iltihabı teşhisi konularak evlerine gönderildiklerini, ... Üniversitesi Hastanesinin önerisi ile 25.12.2013 tarihinde ...
 
 …
@@ -200,6 +222,8 @@ yaşına kadar efor tazminatı olarak hesaplanmasında ve görme yetisi kaybı n
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097345200)
 
 Davacı vekili; müvekkilinin prostat şikayetiyle davalı şirkete bağlı özel hastaneye gittiğini, tedavi sırasında baş ağrısı şikayetiyle hemşirelerin sol kalçasından iğne yaptığını, hatalı iğne nedeniyle engelli bir birey haline döndüğünü ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi ve 40.000,00 TL manevi tazminat talep etmiş, 15.06.2015 tarihli ıslah dilekçesiyle maddi tazminat talebini 47.172,46 TL'ye yükseltmiştir.
 

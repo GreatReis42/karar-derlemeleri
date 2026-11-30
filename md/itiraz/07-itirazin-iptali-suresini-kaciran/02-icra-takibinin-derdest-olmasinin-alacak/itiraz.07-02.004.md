@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2026/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194896900)
+
 Davalı vekili cevap dilekçesinde; davacı işbu davayı hak düşürücü süre geçtikten sonra açtığından dava şartı yokluğu nedeniyle davanın reddinin gerektiğini, esas icra dosyasının İstanbul 32. İcra Müdürlüğü'nün ...
 
 …
@@ -43,6 +45,8 @@ Davalı " bu adresten taşındıktan sonra, işyeri kapalı halde olduğunu hald
 zammı uygulanamayacağı gözetildiğinde takip konusu asıl alacak için AATUHK gereğince gecikme zamının uygulanması doğru olmayıp tarafların sıfatına göre avans faizi işletilmesi gerekmektedir.Hal böyle olunca, dairemizce davalının ödemekle yükümlü olduğu toplam 23.420,75 TL tutarındaki 6 adet faturanın her birinin son ödeme tarihinden takip tarihi olan 12.04.2016 tarihine kadar ayrı ayrı avans faizi ve bu faize % 18 oranında KDV hesabı yapılmış neticede,23.420,75 TL asıl alacak + 13.477,23TL işlemiş faiz+ 2.425,90 TL faizin KDV'sinden ibaret toplam 39.323,88 TL alacağın tahsilinin gerektiği sonucuna ulaşılmıştır.Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda maddi vakıa ve hukuki değerlendirme noktasında usul ve yasaya aykırılık tespit edilmekle, davacının ve davalının istinaf başvurusunun kabulü, kararın kaldırılması, tespit edilen eksiklik yargılama gerektirmediğinden HMK 353/1-b-2 md gereğince, esasa ilişkin olarak yeniden aşağıdaki şekilde karar verilmesi gerekmiştir.
 
 ## Ankara BAM 21. HD 2026/425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205375700)
 
 Davacı vekili dava dilekçesinde özetle; bankanın ... Şubesi ile ... Oto.
 
@@ -71,6 +75,8 @@ Ankara 7.Asliye Ticaret Mahkemesi'nin 08/06/2023 tarih ve 2022/273 Esas 2023/450
 
 ## Ankara BAM 21. HD 2026/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199617200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... A.Ş.'nin davalı borçlulardan olan 445.621,00 TL alacağını takibe dayanak Beyoğlu 48. Noterliğinin 117762 yevmiye numaralı temlik sözleşmesiyle temlik aldığını, temlik sözleşmesi gereğimce önce ipoteğin para çevrilmesi için takip başlatıldığını, Ankara 4.
 
 …
@@ -89,6 +95,8 @@ Buna göre alacaklı, borçlunun itirazının kendisine tebliğinden itibaren 6 
 
 ## İstanbul BAM 13. HD 2026/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196319000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece; davanın davalı ... yönünden 2004 sayılı İcra İflas Kanunu' nun 67. maddesine dayalı itirazın iptali, davalı ... yönünden ıslahla birlikte alacak isteminden ibaret olduğu, davacı şirket tarafından davalılar aleyhine 59.820,23 TL asıl alacak ile 21.204,89 TL faizsiz esas alacak olmak üzere 81.025,12 TL toplam alacağın takip tarihinden itibaren işleyecek faizi ile tahsilinin talep edildiği, dava konusu miktarın 81.025,12 TL olduğu, takibe konu davalı ... adına kayıtlı taşınmaz üzerindeki ipotek Vezirköprü 2.
 
 …
@@ -102,6 +110,8 @@ sebeple kararın kaldırılması gerektiğine ilişkindir.Davalılar vekilince i
 Tarafların istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195338800)
 
 Davacı vekili dava dilekçesinde; Dava dışı ... tarafından davacı aleyhine Kocaeli 2. İş Mahkemesi'nin 2011/171 Esas - 2020/24 Karar sayılı dosyasında iş kazasından kaynaklı maddi tazminat davası ikame edildiğini, Kocaeli 2. İş Mahkemesi'nin 2011/171 Esas - 2020/24 Karar Sayılı dosyası kapsamında davacı aleyhine hüküm tesis edildiğini ve alacaklı tarafça Kocaeli 8.
 
@@ -135,6 +145,8 @@ Davaya konu alacağa ilişkin olarak daha önce davacı tarafından merkezi taki
 
 ## İstanbul BAM 13. HD 2025/1799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184206600)
+
 İİK’nın 67/1. maddesi uyarınca itirazın iptali davasının tabi olduğu bir yıllık hak düşürücü sürenin, itirazın alacaklıya tebliğinden itibaren işlemeye başlayacağının kabul edildiğini, açık kanunî düzenlemeye göre dava açma süresinin itirazın tebliği ile başlayacağını, İİK’nın 67/1. maddesindeki düzenleme dikkâte alındığında icra dosyasında alacaklının icra işlemleri yapmış olmasının itirazın tebliği anlamına gelmeyeceğini, belirtmiştir.Somut olayda; davalının borca itiraz dilekçesinin davacı/takip alacaklısına tebliğ edilmediği, bu nedenle bir yıllık hak düşürücü sürenin davanın açıldığı tarihte henüz işlemeye başlamadığı, davacı/takip alacaklısı vekilinin icra dosyasında işlem yapmış olmasının ve 12/01/2018 tarihli talep dilekçesini dosyaya sunmuş olmasının itirazın tebliği anlamına gelmeyeceği, olsa olsa borca itirazın öğrenildiği anlamına geleceği; hak düşürücü sürenin başlangıcında öğrenme tarihinin değil tebliğ tarihinin esas alınacağına dair açık kanun hükmü karşısında davalının hak düşürücü süre itirazının reddine karar verilmiştir.Öte yandan davalı vekili arabuluculuk şartının yerine getirilmediğini iddia etmiş ise de davacı tarafın dosyaya sunmuş olduğu arabuluculuk
 numarası 2019/127919 olan tutanaktan dava şartının yerine getirildiği anlaşılmıştır.Davalı vekili derdestlik itirazında bulunmuş ise de derdest olduğu iddia edilen mahkememiz dosyası 2021/405 Esas sayılı dosyanın incelemesinde; ilgili dosyada takip konu icra dosyasının farklı olduğu dolayısıyla her iki davanın konusunun farklı olduğu anlaşılmıştır.Dosya rapor tanzim etmek üzere bankacı bilirkişiye tevdi edilmiş olup bilirkişi hazırlamış olduğu raporda özetle; ... Bankası T.A.O.
 
@@ -146,6 +158,8 @@ Somut olayda; kefalete ilişkin şekil şartlarının yerine getirildiği anlaş
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2025/1353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186616700)
 
 Davacı vekili özetle; davalı şirketin 13.06.2006 tarihli mutabakat yazısı ile davacı şirkete 31.12.2005 tarihi itibariyle 669.285,09 TL borcu olduğunu bildirdiğini ve davacı şirketin mutabık kaldığı miktarı süresinde ödediğini, takip eden aylara ilişkin faturaları da gününde ödediğini, tüm fatura bedellerin ödenmesine rağmen davalı tarafın fatura borcu olduğundan bahisle 1.473.602,82 TL talep ettiğini, talep edilen bedelin ticari ilişkilerin bozulmaması ve faiz yürütülmemesi için ihtirazi kayıtla 28.03.2007 tarihinde ödendiğini, davalının daha sonra ödeme tarihine kadar fahiş miktarda hesapladığı 2.287.772,92 TL gecikme zammı bedelini de 02.04.2007 tarih 2195 sayılı yazı ile ayrıca talep ettiğini ancak davalıya hiçbir borçları olmadığını ileri sürerek, bu bedel yönünden davalıya borçlu olmadığının tespiti ile ihtirazi kayıtla davalıya ödenen 1.473.602,82 TL'nin ödeme tarihi olan 28.03.2007 tarihinden itibaren avans faizi ile istirdadına, davalının %40'dan aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -159,11 +173,15 @@ Davacı vekili özetle; davalı şirketin 13.06.2006 tarihli mutabakat yazısı 
 
 ## İstanbul BAM 15. HD 2025/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177979000)
+
 Uyuşmazlık, 6098 Sayılı Türk Borçlar Kanunu'nun 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı yüklenici, davalı iş sahibidir. Dava şartlarının sıralandığı 6100 sayılı Hukuk Muhakemeleri Kanununun 114. maddesinin 1. fıkrasının (i) bendi uyarınca, “Aynı davanın, daha önceden kesin hükme bağlanmamış olması” dava şartı olarak sayılmıştır.6100 sayılı Hukuk Muhakemeleri Kanununun 303. maddesi kesin hükmü düzenlemekte olup, maddenin 1. fıkrası; “Bir davaya ait şeklî anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir” hükmünü içermektedir.Dosya kapsamında; istinafa konu dava dosyasından önce açılmış olan İstanbul 6.
 Asliye Ticaret Mahkemesinin 2022/237 Esas 2024/390 Karar sayılı önceki birleşen dosya incelendiğinde, davacının her iki dava dilekçesinde de alacağın tespiti ile itirazın iptalini talep ettiği, birleşen dosyada davacı tarafından ilk açılan asıl davanın alacağın ispat edilememesi nedeniyle davanın reddine karar verildiği, yine davacı tarafından açılmış birleşen dava yönünden ise ikinci davanın da asıl dava ile konusu, tarafları ve miktarı aynı olduğu belirtilerek birleşen davanın derdestlik nedeniyle usulden reddine karar verildiği, bunun üzerine davacının istinafa konu işbu alacak davasını açtığı anlaşılmıştır. İlk derece mahkemesi, alacak davasına dayanak teşkil eden hukuki vakıanın önceki mahkeme kararındaki vakıa ile aynı olduğunu gözeterek dosya hakkında daha önce kesin hüküm verilmiş olması nedeniyle davanın usulden reddine karar vermiştir.
 Hem birleşen dosyadaki dava dilekçelerinin talep sonucu, hem son açılan istinafa konu dava konusu incelendiğinde, yerel mahkeme kararının yerinde olduğu görülmekle davanın usulden reddine karar verilmesi isabetli olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## Ankara BAM 23. HD 2025/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142702600)
 
 İlk derece mahkemesince "İstanbul 11. Asliye Ticaret Mahkemesinin 28/12/2023 tarihli ilamıyla davalı ...
 
@@ -180,6 +198,8 @@ Alacaklı eğer alacağını masaya yazdırmak için iflas idaresine başvurmuş
 HMK m. 353/1-a.3 gereğince Ankara 11. Asliye Ticaret Mahkemesi'nin 2025/58 E., 2025/64 K sayılı dava dosyasında verdiği 28/01/2025 tarihli kararın, ESASI İNCELENMEDEN KALDIRILMASINA ve davanın görülmesi için dosyanın kararı veren mahkemeye GÖNDERİLMESİNE.
 
 ## İstanbul BAM 13. HD 2025/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123518600)
 
 Davalı-borçlu şirketin takibe itirazı üzerine itirazın iptali davası derdest edildiğini,Yerel mahkemece yapılan yargılamada düzenlenen bilirkişi raporunda, müvekkili şirket ticari defter ve belgelerinin usulüne uygun tutulduğunun, takip tarihi itibariyle müvekkili şirketin davalılardan 13.034,15 TL cari hesap alacağı bulunduğunun, taraflar arasında 01/04/2019 tarihli Satış Noktası Sözleşmesi'nin imzalanmış bulunduğunun, sözleşmeye göre davalının aylık 50 kasakoli, toplamda 1800 kasakoli ürün satışı taahhüdü altına girdiğinin, davalı şirketin toplamda 213,5 kasa koli ürün satışını yerine getirmek suretiyle sözleşmenin özen borcu maddesine aykırı davrandığının ve kota dolmadan ürün alımını kestiğinin, 14/03/2019 tarih ... seri numarası ile 38.135,00 TL + 6.864,30 TL KDV olmak üzere toplamda 44.999,30 TL tutarlı Münhasır Satış ve Reklam Yeri Bedeli faturasının düzenlenmiş olduğunun, davalı tarafın sözleşmeye aykırı davranmasından ötürü almış olduğu rakamı iade ile yükümlü olduğunun, kıstelyevm hesabına göre iade ile yükümlü olunan rakamın 33.611,77 TL olduğunun, taraflar arasında imzalanan Satış Noktası Sözleşmesi maddelerine göre sözleşmenin sona erme şartları izah edilerek
 belirtildiğini, haklı davalarını ispat eder durumda olan bilirkişi raporunda takip tarihi itibari ile davalının cari hesap borcunu ödemediğinin, 44.999,30 TL bedelli Münhasır Satış ve Reklam Yeri Bedeli'nin davalıya ödendiğinin, Satış Noktası Sözleşmesi'nin özen borcu maddesinde belirlenen aylık 50 kasakoli ürün satışının gerçekleştirilemediğinin ve kota dolmadan ürün alımının kesildiğinin tespit edildiğini, Yargılama kapsamında toplanan delillere rağmen yerel mahkemenin 13.034,15-TL cari hesap alacağı yönünden davanın kabulüne, 38.135,00-TL Münhasır Satış ve Reklam Yeri Bedeli alacağı yönünden reddine karar verdiğini, buna gerekçe olarak; Dava konusu 01/04/2019 tarihli satış noktası sözleşmesinin “Sözleşmenin Süresi” başlıklı maddesinde; "a)Sözleşme'nin süresi Sözleşme'de belirtilen tarihten başlayarak 3 (üç) yıl süreli ve 1800 (bin sekiz yüz) koli kotalıdır. Süre dolmuş olmasına rağmen henüz belirlenen kotaya ulaşılmamış ise Sözleşme kota doluncaya kadar devam eder.

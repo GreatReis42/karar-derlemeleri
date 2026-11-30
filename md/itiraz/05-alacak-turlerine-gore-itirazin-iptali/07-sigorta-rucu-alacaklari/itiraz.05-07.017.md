@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813349300)
+
 …
 
 : Açılan dava, taşıma sözleşmesi uyarınca hasarlanan emtiaların bedelinin sigorta poliçesi kapsamında ödenerek halefiyet ilkesi kapsamında rücuen tahsili için başlatılan icra takibine vaki itirazın iptali davasıdır. Davacının sigortalısı ... Pazarlama A.Ş. İle Davalı ... A.Ş. arasında " Nakliye Sözleşmesi " imzalandığı, Davacı tarafından nakliyat abonman blok sigorta sözleşmesi ve sigorta poliçesi düzenlendiği, 31/12/2013-31/12/2014 tarihleri arasında geçerli olmak üzere Avrupa'dan Türkiye'ye, gelen ... otomobil yedek parçalarının nakliyatı ve dağıtımının teminat altına alındığı, dava dışı taşıtan şirketin 2014 yılı nisan ve mayıs aylarında farklı tarihlerde bayilerine gönderdiği oto yedek parçalarının taşımasının davalı ... A.Ş tarafından yapıldığı, diğer davalı ... Sigorta şirketinin taşıyıcı davalının Yurt içi taşıyıcı mali ve mesuliyet sigortacısı olduğu, 2014 yılı nisan ve mayıs aylarında hasarlandığı iddia edilen emtialar için davacının 31/07/2017 tarihli makbuzla 5.682,68- TL tazminatı sigortalıya ödediği, TTK 1472 madde uyarınca halefiyet ilkesi çerçevesinde bedelin rücuen tahsili için davalı taşıyıcı şirkete ve taşıyıcı şirketin sigortacısına karşı İstanbul Anadolu ...
@@ -34,6 +36,8 @@ Ayrıca yine sözleşmenin 6.maddesine göre ambalajlama işinin davacının sig
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785416600)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin tahsili için yapılan takibe itiraz üzerine itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -67,6 +71,8 @@ olmadığı, alacağın TL cinsinden olmasına rağmen icra takibinin EURO cinsi
 
 ## İstanbul BAM 43. HD 2022/779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046384600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:
 İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu sonucunda, emtiadaki hasarın nakliyenin hangi aşamasında meydana geldiğinin belirlenemediği, konişmentodaki "Shıppers Load, Stowage And Cound" klozundan sigortalı emtianın konteyner içerisine yüklenmesi, istiflenmesi ve sabitlenmesi işleminin sigortalı dava dışı yükleyen ... firması tarafından yapıldığı ve konteynerin gemiye kapalı halde yüklendiği konteyner içerisindeki yükün ne şekilde yüklendiğinin gemi kaptanı tarafından bilinmesinin söz konusu olamayacağı, ayrıca konteynerin limanda tahliye edilmesi sırasında hasarlı olduğunu gösteren bir raporun dosyada mevcut olmadığı, konteynerin gümrük sahasından çıkarılması sırasında veya gemiden indirilmesinde dış görünüm itibariyle konteynerin hasarlı olduğuna dair herhangi bir tutanağında dosyada olmadığı nedenle davacı tarafından hasarın emtiaların taşıyanın hakimiyetinde iken meydana geldiğinin ispatlanamadığı, konteyner mühürlü olarak teslim alınıp mühürlü teslim alınan konteynerde TTK'nun 1091.maddesi gereğince kaptanın özel yükümlülüğünün de söz konusu olamayacağı, emtiadaki hasarın konteyner içine yüklenmesinin, istifinin ve sabitlenmesinin yeterince düzgün ve
 özenli yapılmamış olmasından dolayı oluştuğu gerekçesiyle davanın reddine karar verilmiştir.
@@ -81,6 +87,8 @@ Buna göre, konteyner, yükleme işlemi yükletenin kendi adamları tarafından 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046396300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava konusu uyuşmazlıkta konteyner içerisinde taşınan lazer kesme makinesinin yağmur suyundan ıslanarak hasara uğraması bakımından ekspertiz raporundaki ve teknik bilirkişi raporundaki değerlendirmeler gereği; hasara, konteyner çadırının yırtık olmasının, bu sebeple yağmur suyunun konteyner içine sızarak emtiayı ıslatmasının sebep olduğu bu haliyle de emtianın paketlenmesi ve sabitlenmesindeki eksikliklerin hasara neden olduğu kanaatine ulaşılmıştır.
 
@@ -102,6 +110,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin isti
 
 ## İstanbul BAM 17. HD 2022/753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782717800)
+
 İLK DERECE MAHKEMESİ KARARI VE EK KARARI Mahkemece, yağan yoğun yağmurun bina içine sızarak sigortalı bulunan emtianın zarar görmesine sebebiyet vermesi olayında çatı tadilatını yapan davalıların sorumlu bulunduğu, sigorta ekspertiz raporunda belirtilen hasar bedelleri tutarının olay tarihi itibariyle piyasa rayiçlerine uygun olduğu gerekçesiyle davanın kabulü ile davalıların takibe itirazlarının iptaline, takibin 2.090,00 USD alacak (ödeme tarihindeki TL karşılığı) üzerinden devamına karar verilmiştir.
 
 …
@@ -113,6 +123,8 @@ Davalıların üstlendiği çatı yapım işi sırasında yağış sonucu sızan
 
 ## İstanbul BAM 8. HD 2022/740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766191000)
+
 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava, zorunlu mali sorumluluk sigorta poliçesinden kaynaklanan rücuan tazminat istemine ilişkin itirazın iptali davasıdır. Dava tarihi olan 07.09.2016 tarihinden önce, 28.05.2014 tarihinde yürürlüğe giren 6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 3/k bendinde ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi "tüketici", 3/ı bendinde ise mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlem "tüketici işlemi" olarak tanımlanmıştır.
 Aynı yasanın 73/1. maddesinde tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu belirtilmiş, 83/2. maddesinde ise taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceğine değinilmiştir. HMK'nın 1. maddesinde de görev hususunun kamu düzenine ilişkin olduğu, mahkemece yargılamanın her aşamasında re'sen gözetileceği düzenlenmiştir. Somut olayda, davacıya zorunlu mali mesuliyet sigortası ile sigortalı bulunan davalının sigortalısı olduğu aracın karıştığı kaza sebebi ile zarar gören dava dışı 3. kişiye ödenen maluliyet tazminatının dava dışı sürücünün alkollü olduğu gerekçesiyle davalıdan rücuen tahsili amaçlanmaktadır. Yukarıda açıklanan yasa maddeleri ve düzenlemeler ışığında, somut uyuşmazlıkta davacı sigorta şirketi ile davalı sigortalı arasında akdedilen sigorta sözleşmesi bir tüketici işlemidir. O halde, tüketici işleminden kaynaklanan bu uyuşmazlığın Tüketici Mahkemesi tarafından görülmesi gerekir.
 (Yargıtay 17.HD'nin 2015/11178E.,2015/11271 K.;2014/21976 E.,2015/2233 K.;
@@ -122,6 +134,8 @@ Aynı yasanın 73/1. maddesinde tüketici işlemleri ile tüketiciye yönelik uy
 HÜKÜM: Gerekçe uyarınca; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile, istinaf talebine konu Bakırköy 7. Asliye Ticaret Mahkemesi'nin 06/03/2019 tarih ve 2016/ 847 Esas, 2019/262 Karar sayılı Kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a-3. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777335300)
 
 İlk derece mahkemesinin daha önce ki, davanın zamanaşımı nedeniyle reddi kararının İstanbul Bölge Adliye Mahkemesi'nin kararıyla HMK'nın 353/1-a/6.maddesi hükümü gereğince kaldırıldığı, bu suretle eldeki davada zamanışımının gerçekleşmediğinin istinaf mahkemesi kararı ile kesinleştiği, buna rağmen ilk derece mahkemesince üst mahkemenin kararına aykırı olarak yeniden; davanın zamanaşımı nedeniyle reddine karar verilmesinin usul ve yasaya aykırı olduğu, davaya konu olayda zamanaşımı süresinin geçmediği, MK'nın 2.maddesi anlamında dürüstlük kuralına aykırı bir durumun söz konusu olmadığı, hak düşürücü süre geçmeden hak düşürücü süre içinde alacağın zamanaşımı süresinin işlemeye devam edeceği görüşünün alacaklıya hak düşürücü süre ile tanınan dava açma hakkını ortadan kaldırılması sonucunu doğurduğundan bu durumun hukuki güvenlik ilkesine aykırı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
 Dava, trafik kazasında hasara uğrayan araçta ki hasar bedelini sigortalısına ödeyen sigorta şirketinin, ödediği bu bedelin; kusurlu olduğunu iddia ettiği aracın işleteni ve sigortacısından rücuen tahsili için başlattığı icra takibine itirazın iptali istemine ilişkindir. Dosya içeriğinden; davacıya kasko sigorta poliçesiyle sigortalı ... plakalı araç ile davalı ...'a ait ... plakalı aracın karıştığı trafik kazasında, davacıya sigortalı araçta maddi hasar meydana geldiği, davacının sigortalısına hasar bedeli ödediği, hasar bedelinin davalılar tarafından ödememesi üzerine haklarında İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyasında 05/09/2013 tarihinde icra takibine geçildiği, ödeme emrinin davalı borçlu ...'a 08/11/2013 tarihinde, davalı borçlu .. Sigorta A.Ş'ye 04/11/2013 tarihinde tebliğ edildiği, davalı borçlu ...'ın 14/11/2013 havale tarihli dilekçesi ile davalı borçlu ... Sigorta A.Ş'nin ise 06/11/2013 havale tarihli dilekçesi ile borcun tamamına itiraz ederek takibi durdurdukları, borçluların itirazlarının alacaklıya tebliğ edilmediği, alacaklının 28/12/2016 tarihinde itirazın iptali davasını açtığı anlaşılmıştır.

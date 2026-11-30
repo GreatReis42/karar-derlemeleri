@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478545700)
+
 Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklanan maddi ve manevi tazminat talebine ilişkin olup, mahkemece bozmaya uyularak yapılan yargılama sonucu verilen hüküm davalılar vekillerince temyiz olunmuştur.
 
 …
@@ -29,6 +31,8 @@ Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklan
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478041000)
 
 Davacı vekili, müvekkilinin 28.04.2012 tarihinde burnunda yıllar önce meydana gelen kırık nedeniyle estetik ameliyat ile düzeltilmesi konusunda davalı hastaneye başvurarak diğer davalı doktor ile görüştüğünü, burun ameliyatının yanı sıra yüzünü gerdirmek ve karnındaki yağları alması konusunda anlaştıklarını, bu operasyonlarının aynı anda yapılarak davacının 04.05.2012 tarihinde taburcu olduğunu, ne var ki, yüz germe ameliyatı neticesinde sağ ve sol yüzü arasında orantısızlık oluştuğunu, sağ göz kapağının her zaman diğerine oranla ve normale göre açık daha açık bir görünüme kavuştuğunu ve bu durumun son derece rahatsız edici olduğunu, sağ gözünde sürekli olarak yaşarma meydana geldiğini ve bu yüzden sokağa çıkamaz hale geldiğini, karnından yağ alma operasyonu sonucunda da davacının karnının son derece şekilsiz bir görünüme dönüştüğünü, yamukluk ve tümsekler meydana geldiğini, bu durumun davalı doktora bildirilmesine rağmen ilgilenilmediğini ve 2 hafta içerisinde iyileşeceğinin söylenmesine karşın zamanla şikayetlerinin arttığını davacının bedeninde güç kaybı ve hasar oluştuğundan yaklaşık 1 yıl boyunca çalışamadığını iddia ederek 10.000,00 TL maddi ve 50.000,00 TL manevi tazminatın
 davalılardan tahsilini istemiştir.
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477745800)
+
 Dava, eser sözleşmesi niteliğinde diş protez yapım sözleşmesinden kaynaklanan maddi ve manevi tazminat talebine ilişkindir. Davacı iş sahibi, davalı şahıs ise işi yapan yüklenici konumundadır.
 
 …
@@ -53,6 +59,8 @@ Dava, eser sözleşmesi niteliğinde diş protez yapım sözleşmesinden kaynakl
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/46 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477651400)
 
 Dava, eser sözleşmesi niteliğinde bulunan estetik amaçlı tıbbi müdahaleden kaynaklanan zararın tahsili istemiyle açılmış olup, mahkemece bozmaya uyularak yapılan yargılama sonucu davanın ... yönünden kabulüne, diğer davalılar ... ve ... Özel ... Hastanesi yönünden ise reddine dair verilen karar, davacı ve davalı ... vekilince temyiz olunmuştur.
 
@@ -62,6 +70,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar vekilinin tüm, da
 
 ## Yargıtay 15. HD 2018/3529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444856200)
+
 Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklanan maddi ve manevi tazminat talebine ilişkindir. Davacı ameliyat edilen iş sahibi, davalı doktor ise yüklenicidir.
 
 …
@@ -69,6 +79,8 @@ Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklan
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/3025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432459100)
 
 Davacı, gerçekleştirilen birinci ameliyatın usulüne uygun yapılmadığı ve ameliyata dair yeterince aydınlatılmaması nedeniyle maddi ve manevi zararlarının tazmini talebinde bulunmuş olup, Adli Tıp Kurumu 2.
 
@@ -81,6 +93,8 @@ Eser sözleşmesi niteliği gereği tam iki tarafa borç yükleyen bir sözleşm
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/2123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425997100)
 
 Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup mahkemece davanın reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
 
@@ -105,6 +119,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına 
 
 ## Yargıtay 15. HD 2018/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405645800)
+
 Dava, eser sözleşmesi kapsamında hatalı olarak yapıldığı ileri sürülen estetik müdahaleden kaynaklanan maddi ve manevi tazminata ilişkin olup, mahkemece maddi tazminatın reddine, manevi tazminatın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz olunmuştur.
 
 …
@@ -118,6 +134,8 @@ Eser sözleşmelerini, diğer iş görme sözleşmelerinden ayıran önemli husu
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/5818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360236300)
 
 Davacı vekili,müvekkilinin 1999 yılında estetik burun ameliyatı olduğunu, zaman içerisinde burnunun sağ üst tarafında hafif iki ince çizgi oluştuğu , görüntü bozukluğuna yol açan kırışıklığın giderilmesi için davalıya müracat ettiğini, müvekkilinin müdahale konusunda tam anlamıyla aydınlatılmadığı, ameliyat için randevu aldığını,bununla birlikte ameliyata dakikalar kala davalı doktorun davacıya dudaklarının çok ince olduğunu , hafif dolgu yapıp hiç belli olmayacağını ileri sürerek, bu ek operasyon için de davacıyı ikna ettiğini, yapılan ameliyat sonrasında arzu ettiği neticenin gerçekleşmediği gibi burun ve dudak bölgesinde deformasyonların oluştuğu, bir yıl içinde tamamen iyileşmenin gerçekleşmiş olacağının kendisine bildirilmiş olmasına rağmen düzelmenin gerçekleşmemesi üzerine davalı tarafından defalarca pansumanlar yapıldığı yine düzelmeyince dudağı için başka bir doktor tarafından ikinci bir operasyon yapıldığı buna rağmen görünüşte tam olarak bir iyileşme olmadığı gibi, telafisi imkansız hasarların meydana geldiği iddia edilerek şimdilik 3.000 TL maddi ve 100.000-TL manevi tazminatın ilk operasyon tarihinden itibaren uygulanacak reeskont avans faizi ile davalıdan tahsiline
 karar verilmesini talep ve dava etmiştir.
@@ -136,6 +154,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2017/3401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367612000)
+
 Davacı vekili, müvekkilinin diş hekimi olan davalının 2011 yılı Kasım ayında tanışmaları sonucunda dişlerine protez yapmaya başladığını, davlının dişlerini yanlış ve eksik yapması sebebiyle müvekkilinin büyük bir üzüntü ve maddi çözüntü içerisine girdiğini ileri sürerek 20.000,00 TL manevi tazminatın hüküm altına alınmasını istemiştir.
 
 …
@@ -147,6 +167,8 @@ Bu nedenlerle mahkemece yapılacak iş, dosyanın kül halinde Adli Tıp Kurumu'
 SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerince temyiz olunan hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/13962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327849400)
 
 Davacı dava dilekçesinde; davacının, 2007 yılının Eylül ayında davalı ile davacıya yapılacak implant montajı ile porselen dişten oluşan alt/üst çene damak montajı için anlaştıklarını, davacının tedavinin tamamlanmasının ardından, çenesinde ağrı ve rahatsızlık hissettiğini ve alt çenesindeki protezlerin implantlarıyla beraber çıktığını, davalının, davacının şikayetlerini çenenin alışma süresinde olduğu ve şikayetlerinin zamanla geçeceğine yönelik beyanlarıyla geçirdiğini, ancak 2011 yılı Nisan ayında alt protezin 2 adet implantıyla beraber yerinden çıktığını, yapılan tetkiklerde davacının alt çene kemiklerinin zamanla ufalandığından bahisle davalının garantiyi üstlenmediğini, alt protezi iki adet implantlarıyla beraber yeniden çıkan davacının 2 ayrı diş hekimine kontrole gittiğini ve her iki hekiminde alt ve üst çeneye çakılan implantların eğik olarak çakıldığından dolayı alt çene protezinin 3 yıl gibi kısa bir sürede üzerinde 2 implantla beraber yerinden çıktığını belirttiklerini, davacının davalı hakkında...Diş Hekimleri Odasına şikayette bulunduğunu, yapılan tespit sonucunda, davalının uyguladığı implant tedavi ve montajının hatalı olduğuna ilişkin görüş bildirildiğini, davalının
 söz konusu uygulama için gerekli ve yeterli planlamayı yapmadığını, uygulama için davacının bütün doğal dişlerinin davalı hekim tarafından çekildiğini, ayrıca estetik açıdan uygulama öncesinden daha kötü duruma geldiğini, sosyal güvenini kaybettiğini ileri sürerek fazlaya ilişkin her türlü talep ve dava hakları saklı kalmak kaydıyla 20.000 TL maddi, 20.000 TL manevi olmak üzere toplam 40.000 TL tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -163,6 +185,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2016/5642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207445500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin sağ yirmilik dişinin dolgusunun kırılıp diş etine batması şikayeti ile 04/01/2012 tarihinde tavsiye üzerine davalı diş hekimine başvurduğunu, davalı hekim tarafından yapılan fiziki muayene sonucu, alt-üst çene kemiklerinde çok büyük kemik erimesi olduğu, dişlerinin hepsinin çekilip komple protez damak yapılması gerektiği, başka bir tedavi şansının olmadığının bildirildiğini, müvekkili tarafından implant uygulamasının yapılıp yapılamayacağı sorulduğunda ise, mevcut çene kemiğine implant yapılamayacağının söylendiğini, müvekkilinin başka seçenek olmadığına inandırılması üzerine 6.000,00 TL karşılığında 24 dişinin çekilip protez damak yapıldığını, üst damak protezi damağa uygun yapılmadığı için 21/12/2012 tarihinde ... Ü...
 
 …
@@ -178,6 +202,8 @@ Davaya dayanak yapılan maddi olgu, gerekli tedavi yapılmak suretiyle dişlerin
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/5505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207484900)
 
 Davacı vekili, dava dilekçesi ile; davacının 2007 yılında davalı hekim tarafından burnundan estetik ameliyat olduğunu, ameliyattan 10 gün sonra burnunda göçük bulunduğunu ve nefes darlığı çektiğini, 2-3 ay sonraki kontrolde davalı tarafından yeni bir ameliyat kararı alınarak 1 yıl sonra tekrar ameliyat olduğunu, ameliyattan sonra burnundaki göçüklerin ve nefes darlığının düzelmediğini ve yeni bir ameliyat kararı daha alındığı, 2009 yılında üçüncü ameliyatını olduğunu, sağlık sorunlarının düzelmediğini burnunda kanamalar olduğunu, sonrasında hekimin dördüncü ameliyat kararı aldığını ve 2011 yılında tekrar ameliyat olduğunu, sıkıntıları geçmeyen davacıya beşinci ameliyatı öneren davalı hekimin önerisinin reddedildiğini, hala nefes problemlerinin bulunduğunu, inşaatta demirci olarak çalışması sebebi ile rahat çalışamadığını, ameliyatlar sonucunda yıprandığını, psikolojik olarak sorunlar yaşadığını, toplam süreç boyunca yaklaşık 5.000,00 TL masrafı olduğunu, davalının özen yükümlülüğünü yerine getirmediğini ve kusurlu olduğunu ileri sürerek dört ameliyattan manevi olarak yıpranması sebebi ile 50.000,00 TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik
 5.000,00 TL maddi tazminatın yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -200,6 +226,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2016/4827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213805000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin arkadaşının estetik ameliyatı sonrasında kendisini ziyarete gittiğini ve davalı doktor ile tanıştığını, doktorun telkinleri ile ameliyata teşvik eden konuşmaları sebebiyle müvekkilinin karın germe ameliyatı yaptırmaya karar verdiğini ve davalı doktorun tavsiyesi ile diğer davalı Nişantaşı Hospital'e başvurarak davalı doktor başkanlığında karın bölgesinde estetik ameliyatı yaptırmak istediğini, söz konusu karın germe ameliyatı için davalıların ameliyat öncesi gereken tetkikleri yaptığını ve bu sonuçlara göre müvekkilin ameliyata girmesinde hiçbir sakınca olmadığına kanaat getirilerek 16/03/2012 tarihinde ameliyat yapıldığını, müvekkilinin ameliyattan sonra nefes darlığı, kalp sıkışması, üşüme titreme ve baygınlık geçirmesi üzerine müvekkile müdahalede bulunularak ilerleyen aşamada müvekkiline büyük tüplerle kan verildiğini, tansiyonun tehlike sınırlarına dayandığı, kritik aşama nedeniyle müvekkilinin yeniden acilen ameliyata alındığını, estetik operasyonun dışında gerçekleşen bu beklenmedik ameliyatın saatlerce sürdüğünü ve müvekkilinin de bu durum nedeniyle ölümle burun buruna geldiğini, 2 ay …
 
 …
@@ -221,6 +249,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2016/2393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207541600)
+
 Davalı-karşı davacı vekili cevap dilekçesinde; tarafların 2 diş çekimi, peryodontal tedavi,22 adet veneer porselen kron ve 3 dişe dolgu tedavisi için toplam 8.350 Euro üzerinden anlaştıklarını, davacının belirlenen bedelin sadece 4.350 Euro'luk kısmını ödediğini, kalan kısmı ödemediği için davalının ihtarname keşide edilerek temerrüde düşürüldüğünü, davacının kendisine fazla enjeksiyon ve hatalı uygulama yapıldığı yönündeki iddialarının gerçeği yansıtmadığını, davacının tedavi sırasında ve sonrasında gerekli yükümlülüklerini yerine getirmemesi nedeniyle meydana gelen olayda kendisinin kusurlu olduğunu, yaşadığı mide rahatsızlığının bu olayla ilgisi olmadığını savunarak, davacının maddi ve manevi tazminat taleplerinin reddi gerektiğini belirtmiş; karşı dava olarak ise, fazlaya ilişkin haklar saklı kalmak üzere şimdilik davacının tedavi bedelinden kalan 4.000 Euro'nun fiili ödeme günündeki kur üzerinden ihtarname tarihi olan 14.09.2010 tarihinden itibaren döviz hesaplarına uygulanan en yüksek banka faizi ile davacı-karşı davalıdan tahsilini ve 5.000 Euro manevi tazminatın fiili ödeme günündeki kur üzerinden dava tarihinden itibaren döviz hesaplarına uygulanan en yüksek banka faizi
 ile davacı-karşı davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -233,6 +263,8 @@ Taraflar arasındaki sözleşmeye göre davacı-karşı davalının diş tedavi 
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/19759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162779600)
 
 Davacı vekili 11.11.2013 havale tarihli dilekçesi ile; talep ettiği maddi tazminatın 4.000 TL'nin ameliyat ücreti, 500,00 TL'nin ulaşım masrafları, kalan miktarın da ilaç masrafları ve zorunlu giderler kaleminden olduğunu açıklamıştır.
 
@@ -252,6 +284,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/19069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143286100)
+
 Davacı vekili dava dilekçesiyle; müvekkiline davalı Tıp Merkezinde diğer davalı doktor tarafından estetik burun ameliyatı yapıldığını, vekalet sözleşmesinin tarafı olan doktorun özen görevini verine getirmeyip yanlış uyguladığı tedavi sonucu davacının burnunda kalıcı izler meydana geldiğini ileri sürerek, 7.000,00 TL maddi ve 93.000,00 TL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı Tıp Merkezi vekili cevap dilekçesinde; olayda hastanenin kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -269,6 +303,8 @@ Dava; estetik amaçlı burun ameliyatı sonrası (eser sözleşmesi) uğranılan
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/6389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143577000)
 
 Davalılar vekili cevap dilekçesinde; davacıların iddialarının doğruyu yansıtmadığını, davacı Gülseren ile yapılan sözlü anlaşma gereği alt çeneye 6 implant ve alt full implant destekli porselen yapımı hususunda; davacı Yusuf ile alt çene 8 implant üst çene 8 implant olmak üzere 16 implant ve alt üst implant destekli porselen yapımı hususunda mutabakata varıldığını, anlaşma gereğince her iki davacının da üstlenilen işlerinin özen ve itina ile tamamlandığını, ayıplı iş bulunmadığını, davacı Yusuf ile 8.550 Euro'ya, davacı Gülseren ile 3.550 Euro'ya anlaşmaya varıldığını, davacılar tarafından 15/08/2011 tarihinde 1.000,00 TL ödeme yapıldığını, geri kalan bedelin ödenmediğini, savunarak davanın reddini istemiştir.
 

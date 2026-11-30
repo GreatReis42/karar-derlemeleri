@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 23. HD 2023/915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909060300)
+
 Davacı vekili müvekkilinin davalı kooperatifin ... numaralı paylarına sahip olduğunu, bu ortaklıkları nedeniyle kooperatife olan herhangi bir borcunun bulunmadığını ve yeni yönetim tarafından tahakkuk ettirilmiş olan faiz borcunun da zamanaşımına uğramış olması nedeniyle müvekkilinden tahsil edilemeyeceğini ileri sürerek müvekkili tarafından kooperatife haksız olarak ödenen ve kooperatif nezdinde sebepsiz zenginleşmeye yol açan 169 numaralı pay için 2.186,-TL ve 173 numaralı pay için 1.510,-TL tutarın ödeme tarihinden itibaren yasal faizi ile birlikte müvekkiline iadesine karar verilmesini talep ve dava etmiştir.
 
 Davalı yetkilisi davacının 30.01.2012 tarihinde ...'tan 169 numaralı payı, ...'tan ise 173 numaralı payı satın aldığını, borçların ortaklık paylarının satın alınmasından önce mevcut olduğunu ve bu hususun kooperatif kayıtları gösterilmek suretiyle davacıya tebliğ edildiğini, satış tarihinden sonraki borçları ödemekte temerrüde düşmeyen borçlunun önceki maliklerin borçlarından da sorumlu olduğunu; ne var ki önceki yöneticilerin yakınlarına ait bu payların satışı aşamasında davacıyı borçlar konusunda bilgilendirmediğinin anlaşıldığını ve davacının bunlardan haberdar olmamasında kusurunun bulunmadığını belirtilerek davanın reddini istemiştir.
@@ -43,6 +45,8 @@ Ankara 12. Asliye Ticaret Mahkemesi'nin 2018/72 E., 2019/152 K sayılı dava dos
 
 ## İstanbul BAM 17. HD 2023/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881549600)
+
 İLK DERECE MAHKEME KARARI: İlk derece mahkemesince; asıl davanın kısmen kabulü ile, Küçükçekmece ... İcra Müdürlüğünün ...Esas sayılı takip dosyasına yapılan itirazın kısmen iptali ile 12.260,00 TL aidat alacağı ve 15.181,16 TL aidata işlemiş faiz olmak üzere takip tarihi itibariyle aylık %1,5 üzerinden faiz uygulanmak suretiyle takibin devamına, fazlaya ilişkin talebin reddine, asıl dava itirazın iptali davası olup bu davada alacaklılık ve borçluluk durumu tartışıldığından ayrıca menfi tespit davasının görülmesinde bir hukuki yarar bulunmadığından bahisle birleşen davanın reddine dair karar verilmiştir.
 
 …
@@ -52,6 +56,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı birleşen dava
 …
 
 ## Samsun BAM 5. HD 2023/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858109400)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından davacı aleyhine Samsun İcra Müdürlüğü'nün .... E. sayılı dosyası takip tarihi itibari ile 1.927,00-USD alacak talepli ilamsız icra takibi başlatıldığını, ödeme emrinin Tebligat Kanunu 21. maddeye göre muhtara bırakıldığından davacının ücretine haciz gelmesi üzerine davacı tarafından öğrenildiğini, davacı adına ilamsız icra takibi başlatılmış ise de davacının böyle bir borcu olmadığını, borcun sebebi ile olarak "15/09/2020 tarihli .... Sitesi ....
 
@@ -69,6 +75,8 @@ Somut olayda, davalı şirketin davacının kat maliki olduğu siteye verdiği k
 
 ## Kayseri BAM 6. HD 2022/2232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824074600)
+
 Davalı tarafın cevap dilekçesi sunmadığı bu şekilde HMK 128 md gereği bütün vakaları inkar etmiş sayıldığı anlaşılmıştır.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Davacının dava konusu alacağının kaydı için iflas idaresine başvuruda bulunduğu, sıra cetveline kaydının yapıldığı ve alacak talebinin iflas idaresi tarafından kabul edilmediği anlaşılmıştır.
@@ -81,6 +89,8 @@ Bununla birlikte davacı dava dilekçesinde faiz talebinde bulunmuş olup bu ist
 
 ## Ankara BAM 23. HD 2022/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825070300)
+
 Davacı vekili 18.10.2019 tarihli dava dilekçesinde; harca esas değeri 80.000,00 TL. olarak göstererek, müvekkilinin kooperatife karşı tüm parasal yükümlülüklerini yerine getirdiğini, davalı kooperatifin bir kısım ortaklara konutlarını teslim ettiğini, bu ortakların içinde oturmak veya kiraya vermek suretiyle konutlarından faydalanmaya başladıklarını, konutların çoğunun ferdi tapularını verdiğini, peşin bedelli ortaklardan alınması gereken ödemeler yönünden parasal yükümlülüklerini yerine getirdiğinin Ankara Batı Asliye Ticaret Mahkemesinin 27.11.2018 tarih ve 2017/750 E., 2018/761 K. sayılı kararı ile belirlendiğini, müvekkiline tahsis edilen konutun tapu devrinin yapılmamasının 1163 sayılı Kooperatifler Kanununun 23. maddesine ve genel hukuk ilkelerine uygun olmadığını, Ankara Batı Asliye Ticaret Mahkemesinin 19.06.2012 tarih ve 2011/294 E., 2012/158 K. sayılı kararıyla davalı kooperatifin iflasına karar verildiğini, iflas masasının tapuların müflis kooperatif adına kayıtlı olması nedeniyle üzerlerine "İflas Şerhi" koyduğunu ve satış işlemlerine başladığını, tapuların devri için 70.000,00 TL. istediğini, iflas masasının hem ortaklardan ek ödeme almaya yetkisinin olmadığını, hem de
 müvekkilinin böyle bir borcu olmadığını, iflasın açılmasından önce bu konutun davacıya tahsis edildiğini, iflas açılmadan önce ortaklara tahsis edilmiş olan hakların masaya girmeyeceğini, bu bağımsız bölümün masadan çıkarılacak mal ve haklar arasında olduğunu, bu taşınmazın satışının mümkün olmadığını, satılsa bile rayiç konut bedelinin hak sahibi davacıya ait olması gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere ... nolu bağımsız bölümün tapu kaydının iptali ile müvekkili adına tapuya tesciline, tapu kaydı üzerindeki iflas şerhinin ve diğer müdahalelerin kaldırılmasına karar verilmesini talep ve dava etmiş; 20.12.2020 tarihinde taşınmazın keşifte belirlenen değeri 325.000,00 TL. üzerinden eksik harcı tamamlamıştır.
 
@@ -92,6 +102,8 @@ Davalı kooperatif iflas idaresi vekili cevap dilekçesinde; öncelikle davacın
 doğmadığı, 70.000,00 TL. aidat toplanması ile ilgili kararın alındığı 28.05.2017 tarihli genel kurulun iptal edildiğine dair bir tespitte bulunulmadığı görüşü bildirilmiştir.
 
 ## Gaziantep BAM 11. HD 2022/1617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823313500)
 
 Davacı vekili, davalı kooperatifin ....tarih ve ........ yevmiye nolu ihtarname ile müvekkilini üyelikten çıkardığını, davalı tarafça müvekkilinin kooperatife olan borçlarının ihtara rağmen ödenmediğinin iddia edildiğini, ancak usulüne uygun bir ihtarat yapılmadığını, davalının gönderdiği ilk ihtarnamede borç miktarının ....... TL olarak talep edildiği, ikinci olarak gönderilen ihtarnamede ise ......
 
@@ -106,6 +118,8 @@ Davacının davalı kooperatife üyeliğinin devam ettiğinin tespitine, davacı
 
 ## İzmir BAM 11. HD 2022/1597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822471900)
+
 Davacı vekili 04.11.2014 havale tarihli dilekçesi ile, müvekkilinin 30.10.2014 tarihinde icra baskısı altında icra takip dosyasına ihtirazı kayıt ile borcun tamamını ödemek zorunda kaldığını beyan ederek, davaya istirdat davası olarak devam edilmesini talep etmiştir.
 
 …
@@ -117,6 +131,8 @@ GEREKÇE :Dava, kooperatif aidat alacağından kaynaklanan istirdat istemine ili
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817987400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacıların kooperatifçe istenen 63.310,00 TL tutarından ödedikleri aidat tutarları düşüldüğünden daha az borçlu olmaları sebebiyle ihtarnamelerde istenilen parasal hükümlülüklerin gerçeği yansıtmadığı, yasal dayanağı bulunmayan alacak talebini içeren ihtarnamenin usulsüz olacağı, usulsüz ihtarnamelere dayalı çıkarma kararının iptal edilmesi gerektiğinden bahisle davanın kabulüne ve davacıların davalı kooperatif üyeliğinden çıkarılmalarına ilişkin davalının 10.11.2017 tarih ve 16 sayılı çıkarma kararının iptaline karar verilmiştir.
 
@@ -130,11 +146,15 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 17. HD 2022/1225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822022700)
+
 DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME: Dava, kooperatif aidat alacağı için yapılan icra takibinden dolayı borçtan sorumlu olunmadığına ilişkin menfi tespit istemidir. Davacının davalı kooperatif üyesi olduğu konusunda uyuşmazlık bulunmaktadır. Öncelikle bu ihtilafın çözülmesi gerekmektedir. 1163 sayılı Kooperatifler Kanunu'nun Ortaklığın sona ermesi üst başlığı altında Ortaklıktan çıkma serbestisi - tazminat alt başlığında 10 uncu maddesinin "Her ortağın kooperatiften çıkma hakkı vardır. Çıkma keyfiyetinin kooperatifin mevcudiyetini tehlikeye düşürmesi halinde ayrılmak istiyen ortağın, muhik bir tazminat ödenmesine dahi hüküm anasözleşmeye konulabilir.", Ortaklıktan çıkmanın sınırlandırılması alt başlığında 11 nci maddesinin "Kooperatiften çıkma hakkının kullanılması, anasözleşme ile en çok 5 yıl için sınırlandırılabilir. Haklı ve önemli sebeplerle bu süreden evvel çıkabileceği hususunda Anasözleşmeye hüküm konulabilir. Bir ortağın hiçbir suretle kooperatiften çıkamıyacağına dair bağlamalar hükümsüzdür.", Bildirme süresi ve çıkma zamanı alt başlığında 12 nci maddesinin "Çıkış, ancak bir hesap senesi sonu için ve en az 6 ay önceden haber verilerek yapılır.
 Anasözleşmede daha kısa bir süre belirtilip hesap senesi içinde çıkışa müsaade edilebilir." ve Ortaklıktan çıkmayı kabulden kaçınma alt başlığında 13 ncü maddesinin "Yönetim kurulu, anasözleşmeye uygun olarak yapılacak isteğe rağmen, bir ortağın kooperatiften istifasını kabulden kaçınacak olursa, ortak çıkma dileğini noter aracılığı ile kooperatife bildirir. Bildiri tarihinden itibaren çıkma gerçekleşir." hükmünü düzenlemiştir. Konut Yapı Kooperatifi Ana sözleşmesinin Ortaklıktan Çıkma başlıklı 13 ncü maddesinin "Her ortak, hesap senesi sonundan en az 1 (Bir) ay önce yönetim kuruluna yazı ile başvurmak suretiyle ortaklıktan çıkabilir. Yönetim kurulu bu hükme uygun olarak yapılacak isteğe rağmen, yazılı başvurunun kooperatif kayıtlarına girişinden itibaren 1 (Bir) ay içinde kabulden kaçınırsa, ortak, çıkma dileğini noter aracılığı ile yönetim kuruluna bildirir. Bildiri tarihinden itibaren çıkma gerçekleşir." hükmünü düzenlemiştir. Davacı taraf, Kooperatifler Kanunu ve Ana sözleşme gereği kooperatiften çıkma iradesini yazılı olarak Üsküdar ...
 Noterliği'nin 26/03/2012 tarihli ihtarnamesiyle kooperatife bildirmiş, kooperatif yönetim kurulu çıkma talebini reddetmiş olup bunun üzerine davacı taraf Kooperatifler Kanunu ve Ana sözleşmeye uygun şekilde noter aracılığı ile yani Üsküdar ... Noterliği'nin 17/04/2012 tarih ve ... yevmiye nolu ihtarnamesini göndererek çıkma dileğini yönetim kuruluna bildirmiştir. Davacının kooperatiften çıkmak için uyguladığı usulün Kooperatifler Kanunu ve ana sözleşmeye uygun olduğu, ana sözleşmede Kanun'da düzenlenen ayrıksı durumların bulunmadığı, bu suretle davacının 17/04/2012 tarihi itibariyle davalı kooperatiften çıktığının kabulünün gerekeceği, davacının kooperatif üyesi olmadığı dönemlere ilişkin (30/06/2012 - 30/08/2016 tarihleri arası) aidat alacağı için başlatılan icra takibinde davacının borçlu olmadığının tespitine yönelik ilk derece mahkemesi kararının usul ve yasaya uygun olduğu anlaşıldığından davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş ve aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2022/1165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795511300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, 308 konut ve 24 iş yeri olmak üzere toplam 9 bloktan oluşan inşaat yapıp, hak sahiplerine teslim etmek olduğu, davacının ise 31/07/1998 tarihinde kooperatif üyesi olduğu, davalı kooperatifin 9 bloktan oluşan inşaatları peyderpey yapıp, çekilen kuralar sonucu yapılan konut ve iş yerlerinin kooperatif üyesi hak sahiplerine teslim edildiği, asıl dosya davacısı, birleşen dosya davalısı ...'a isabet eden E bloktaki konutların hak sahiplerine 2012 yılı Temmuz ayında teslim edilmesine rağmen, davacıya konutunun ise 2013 yılı Kasım ayında teslim edildiği, davacı ile aynı konumdaki hak sahiplerine konutların 2012 yılı Temmuz ayında teslim edilmesine rağmen, davacıya konutunun teslim edilmemesi ve davacının konutu teslim alması hususunda temerrüde düşürüldüğüne veyahutta davacının konutu almaktan çekindiğine dair delil sunulmadığından, davacıya konutu geç tesliminden dolayı davacının 5.430,00 TL'si kira kaybı zararının oluştuğu, eşitlik ilkesi gereği işbu zararın davalı kooperatifçe karşılanması gerektiği kanaatine varılmakla, asıl davanın kabulüne karar verilmiş olup, yine birleşen dosya yönünden yapılan
@@ -158,10 +178,14 @@ Davacı vekilinin istinaf talebinin KABULÜ ile, Konya ... Asliye Ticaret Mahkem
 
 ## İstanbul BAM 45. HD 2022/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749281600)
+
 GEREĞİ DÜŞÜNÜLDÜ: Asıl dava, kooperatif üyeliğinden kaynaklanan İİK 72 maddesinde düzenlenen menfi tespit ile birleşen dava, kooperatif üyeliğinden ihraca ilişkin yönetim kurulu kararının iptali istemine ilişkindir. İlk derece mahkemesinin 16/06/2020 tarihli kararı ile; asıl davanın kabulü ile, davacının asıl dava tarihi olan 09/05/2017 tarihi itibariyle davalıya aidat borcu bulunmadığının tespitine, davacı tarafından davalıya fazla ödenen 58.869,35 TL nin ıslah tarihi olan 05/12/2019 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, birleşen davanın kabulü ile davalı kooperatifin 09/05/2017 tarihli yönetim kurulunun davacının ihracına yönelik kararının iptaline karar verilmiştir. Karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine dosya Dairemize gönderildikten sonra davacı tarafından davadan feragat ettiğini bildirir usulüne uygun kimlik kontrolü yapılmış imzalı dilekçe mahkemesine sunulmuştur. 7251 sayılı Kanun'un 29.maddesiyle değişik HMK'nun 310. maddesinde "(1) Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir.
 (2) (Ek:22/7/2020-7251/29 md.) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir." hükmü yer almaktadır. Buna göreFeragat, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesince feragat doğrultusunda ek karar verilir. Yasal düzenleme uyarınca, davacı vekilinin davadan feragat talebinin değerlendirilmesi gerektiğinden, bu hususta karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesine, geri çevirme sebebine göre davalı tarafın istinaf başvurusunun incelenmesine yer olmadığına dair aşağıdaki şekilde karar verilmiştir.
 
 ## İzmir BAM 20. HD 2022/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749380500)
 
 Davalı vekili cevap dilekçesinde özetle; İzmir 17.
 
@@ -182,6 +206,8 @@ Bu açıdan bakıldığında Yürürlük Kanunu’nun “görülmekte olan dava�
 Taraf vekillerinin istinaf itirazlarının kısmen KABULÜ ile, İzmir 3. Asliye Ticaret Mahkemesi'nin 26/12/2017 tarihli 2014/156 Esas ve 2017/1496 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729850500)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından, davacı aleyhine, Gölcük İcra Müdürlüğü'nün 2013/1538 esas sayılı dosyası üzerinden icra takibi başlatıldığını, ödeme emrinin davacıya usulüne uygun tebliğ edilmediğinden takipten haberdar olunamadığını, takibin kesinleştiğini ve kıymet takdiri yapıldığını, tebligat iptali için Gölcük İcra Mahkemesi nezdinde dava ikame ettiklerini, davacının, daha önce davalı kooperatif üyesi olan ...'nın dairesini bedelini peşin ödemek suretiyle satın aldığını, davalıya hiçbir borcu bulunmadığını, ödemeleri önce üyeliğini devralacağı ... adına kooperatif hesabına, kalan borcunu da kooperatif yöneticilerinin gösterdiği TEMKAY şirketinin ING Bank Gölcük Şubesindeki hesaba gönderdiğini, davacının gerekli ödemeleri yapıp kooperatife herhangi bir borcu kalmadığından kooperatif üyeliğinden çıkmak için istifa dilekçesi verdiğini ve 2009/86 sayılı kararı ile istifasının kabul edildiğini, bu halde davalı tarafa hiçbir borcu olmamasına rağmen aleyhine icra takibi başlatılmış ve icra takibi ile diğer işlemlerden de haberi olmadığını, davacının tüm bu olanları kıymet takdiri için halen kirada bulunan evine gelinmesi sonrası kiracısının haber vermesi
 ile öğrendiğini, kendisinin kooperatife herhangi bir borcu olmamasına rağmen icra işlemi ile karşı karşıya kalmasının haksız ve mesnetsiz olduğunu ileri sürerek davalıya borçlu olmadıklarının tespitine ve % 20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini talep ve dava etmiştir.

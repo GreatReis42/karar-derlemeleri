@@ -37,11 +37,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2021/15204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705295200)
+
 Somut uyuşmazlıkta dava tarihi 13.06.2014 olup dava şartı olarak zorunlu arabulucuk hükümleri 25.10.2017 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu’nda düzenlenmiş ve aynı Kanun’un 38. maddesi gereği sözü edilen hükümler 01.01.2018 tarihinden itibaren uygulanmaya başlanmıştır. Açıklanan sebeple davada arabulucuk gideri bulunmadığı halde Mahkemece, 680,00 TL giderin davalıdan tahsili ile Hazineye gelir kaydedilmesi hatalı olup bu husus bozma sebebi ise de, yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, mahkeme hükmünün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
 
 “Adalet Bakanlığı bütçesinden ödendiği anlaşılan Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağı sebebiyle 680,00TL arabuluculuk ücretinin davalıdan tahsili ile hazineye irat kaydına” şeklindeki son fıkrasının hüküm yerinden tamamen çıkartılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 01/11/2021 tarihinde oybirliği ile karar verildi.
 
 ## Yargıtay 9. HD 2021/15108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700397100)
 
 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 11,12,13 ve 14. fıkraları;…
 
@@ -69,6 +73,8 @@ SONUÇ: Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurus
 
 ## Yargıtay 9. HD 2021/15104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704516800)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 11,12,13 ve 14. fıkraları;…
 
 Somut uyuşmazlıkta, tarafların zorunlu arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları ve sürecin sonunda anlaşamadıkları görülmektedir. Mahkemece yapılan yargılama sonunda arabuluculuk masrafının davalının harçtan muaf olduğu gerekçesiyle hazine üzerinde bırakılmasına karar verilmiş ise de yukarıda belirtilen mevzuat uyarınca arabuluculuk giderinin yargılama gideri olduğu, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun yargılama giderlerinden sorumluluk başlıklı 326. maddesinin 1. fıkrasına göre yargılama giderlerinin aleyhine hüküm verilen taraftan alınması gerektiği dikkate alındığında arabuluculuk masrafının yazılı şekilde hazine üzerinde bırakılması hatalıdır. Açıklanan husus bozma sebebi ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına ihtiyaç duyulmadığından, kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
@@ -81,17 +87,23 @@ Dava açılmadan önce yapılan 680,00 TL arabuluculuk giderinin davalıdan tahs
 
 ## Yargıtay 9. HD 2021/15050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699944600)
+
 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 11,12,13 ve 14. fıkraları;…
 
 Somut uyuşmazlıkta, tarafların zorunlu arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları ve sürecin sonunda anlaşamadıkları görülmektedir. Mahkemece yapılan yargılama sonunda arabuluculuk masrafının davalının harçtan muaf olduğu gerekçesiyle hazine üzerinde bırakılmasına karar verilmiş ise de yukarıda belirtilen mevzuat uyarınca arabuluculuk giderinin yargılama gideri olduğu, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun yargılama giderlerinden sorumluluk başlıklı 326. maddesinin 1. fıkrasına göre yargılama giderlerinin aleyhine hüküm verilen taraftan alınması gerektiği dikkate alındığında arabuluculuk masrafının yazılı şekilde hazine üzerinde bırakılması hatalıdır. Açıklanan husus bozma sebebi ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına ihtiyaç duyulmadığından, kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
 
 ## Yargıtay 9. HD 2021/12380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691135600)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesi ile 7036 sayılı Kanun'un 3. maddesinin 14 ve 16. fıkralarında; tarafların anlaşamamaları halinde iki saatlik arabuluculuk ücret tutarının Adalet Bakanlığı bütçesinden ödeneceği, Adalet Bakanlığı bütçesinden ödenen arabuluculuk ücretinin yargılama giderlerinden sayılacağı, yine bu madde uyarınca arabuluculuk bürosu tarafından yapılması gereken zaruri giderlerin anlaşmaya varılamaması halinde ileride haksız çıkacak taraftan tahsil olunmak üzere Adalet Bakanlığı bütçesinden karşılanacağı düzenlenmiştir.
 
 Devlet bütçesinden karşılanan zorunlu arabuluculuk ücreti yargılama giderlerinden olup, kamu düzeni gereğince resen dikkate alınması gerekir. İlk Derece Mahkemesince arabuluculuk ücreti ile ilgili herhangi bir hüküm kurulmaması, Bölge Adliye Mahkemesince de bu eksikliğin mahallinde düzeltilebilecek bir husus olarak değerlendirilmesi bu sebeple yerinde değildir.
 
 ## Yargıtay 9. HD 2021/9999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685321700)
 
 Taraflar arasındaki uyuşmazlık davalı üniversitenin harçtan muaf olup olmadığı ve zorunlu arabuluculuk giderinin nasıl hüküm altına alınacağı noktalarındadır.
 
@@ -101,9 +113,13 @@ Somut uyuşmazlıkta, taraflar zorunlu arabuluculuk kapsamında arabulucuk faali
 
 ## Yargıtay 9. HD 2021/5554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655295400)
+
 İnceleme konusu dava, bir dava şartı olarak arabuluculuğa tabi olmadığından ve taraflar arasında da arabuluculuk yolu işletilmediğinden, mahkemece yargılama gideri olarak arabuluculuk ücretine hükmedilmesi hatalı ise de bu husus yeniden yargılamayı gerektirmediğinden, temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
 
 ## Yargıtay 9. HD 2021/5080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654470000)
 
 7036 sayılı İş Mahkemeleri Kanunu'nun 3.üncü maddesine göre; kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi-işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda Arabuluculuğa başvurulmasının dava şartı olduğu, belirtilmiştir.
 
@@ -114,6 +130,8 @@ Dosya içeriğine göre yukarda belirtilen düzenlemeler gözönünde bulundurul
 SONUÇ: Yukarıda yazılı sebepten, Bölge Adliye Mahkemesi kararının hüküm fıkrasında yer alan yedinci maddeden sonra gelmek üzere sekinci madde olarak; "Adalet Bakanlığı bütçesinden ödenen 280,00 TL arabuluculuk ücretinin davacıdan tahsili ile Hazineye İrat Kaydına," cümlesinin eklenmesine, hükmün önceki sekinci maddesinde yer alan "kararın taraflara tebliğine" cümlesinin dokuzuncu madde olarak eklenmesine, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, dava dosyasının İlk Derece Mahkemesine gönderilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 25.02.2021 tarihinde oybirliği ile karar verildi.
 
 ## Yargıtay 9. HD 2021/5079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654480600)
 
 7036 sayılı İş Mahkemeleri Kanunu'nun 3.üncü maddesine göre; kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi-işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda Arabuluculuğa başvurulmasının dava şartı olduğu, belirtilmiştir.
 
@@ -177,6 +195,8 @@ Bunun yanında, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 
 
 ## Sakarya BAM 7. HD 2026/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200499800)
+
 … c)Kocaeli Arabuluculuk Bürosu tarafından ileride haksız çıkacak taraftan alınmak üzere suçüstü ödeneğinden ödendiği anlaşılan 1.440,00-TL arabuluculuk ücretinin davalıların sorumluluk oranları dikkatte alınarak;…
 
 ## Konya BAM 3. HD 2025/3042 K.
@@ -187,9 +207,13 @@ Arabuluculuk görüşmelerinden dolayı Hazine tarafından (suçüstü ödeneği
 
 ## Erzurum BAM 3. HD 2025/1409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194660200)
+
 7-) Dava konusu uyuşmazlıkta dava şartı olan zorunlu arabuluculuğa başvurulduğu ve arabuluculuğun usulünce sonlandırıldığı görülmüştür. Taraflar arasına uzlaşma sağlanamamış olup süreç itibariyle Bakanlık bütçesinden ödenen arabuluculuk ücreti yargılama giderlerinden sayılır. Bu nedenle yargılama giderinden ilgili tarafın sorumluluğa hükmedilmesi gerekirken bu hususta herhangi bir belirleme yapılmaması hatalı olmuştur. . (Yargıtay 3. H.D'nin 28/02/2022 tarihli ve 2022/501 E., 2022/1576 K.)…
 
 ## İstanbul BAM 17. HD 2025/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144358900)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE:Dava, hizmet alım sözleşmesi kapsamında davacı tarafından dava dışı işçiye ödenen işçilik alacağının rücuen tazmini istemine ilişkindir.İstinaf incelemesi 6100 sayılı HMK'nun 355. maddesi uyarınca istinaf başvurusunda ileri sürülen istinaf sebepleri ile sınırlı olarak ve kamu düzeni gözetilerek yapılmıştır.Davacının, davalı hakkında ... sayılı dosyasında 15.000,00 TL kıdem tazminatı ve 551,25 TL arabuluculuk ücreti olmak üzere toplam 15.551,25 TL'nin tahsili amacıyla ilamsız icra takibi başlattığı, davalının takibe ve borca karşı itirazda bulunduğu, itirazın davacı alacaklıya tebliğine dair bir belgeye rastlanmadığından işbu itirazın iptali davasının yasal süresi içerisinde açıldığı anlaşılmıştır.Bilirkişi heyeti tarafından sunulan 07/06/2021 tarihli raporda; dava dışı işçi ...'ın 04/06/2007-31/01/2008 tarihleri arasında davacı şirket;
 01/02/2018-17/12/2010 tarihleri arasında davalı şirket bünyesinde çalıştığı, hizmet cetveline göre aldığı son brüt ücretin 4.024,38 TL olduğu, işçinin davacı şirkette çalıştığı 04.06.2007-31.01.2008 döneminde (7 ay 28 gün) kıdem tazminatına hak kazanmadığı, ancak bu dönemde dahil edildiğinde tüm çalışma süresinin 3 yıl 6 ay 14 gün olduğu, buna göre 14.239,69 TL brüt/14.131,61 TL net kıdem tazminatı ve 882,00 TL net arabuluculuk ücreti hesaplandığı,Uyuşmazlık, davacı tarafından dava dışı işçiye ödenen kıdem tazminatı alacağının davalıya rücu edilip edilemeyeceği ve miktarı noktasında toplanmaktadır."...Hizmet alım sözleşmeleri; ihale şartları ile belirlenen işin sözleşmede kararlaştırılan bedel ile yapılmasının üstlenildiği sözleşmelerdir.Bu sözleşme türünde yüklenicinin edimi, hizmetin kendi işçisi ile yerine getirilmesi, işverenin edimi ise sözleşme bedelinin ödenmesidir. Sözleşme kapsamında yapılması gereken iş yüklenici işçisi tarafından yerine getirilecektir. İş aktinin yüklenici ile işçi arasında yapıldığı hususu ihtilaflı değildir....kayıtları da bu hususu doğrulamaktadır.

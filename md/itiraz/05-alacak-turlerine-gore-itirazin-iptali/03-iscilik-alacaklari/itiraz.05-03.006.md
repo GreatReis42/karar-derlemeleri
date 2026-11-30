@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2024/1656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075769100)
+
 Davalı cevap beyanında bulunmamıştır.
 
 …
@@ -37,7 +39,7 @@ Somut olayda, davacı ile davalı şirket arasındaki hizmet alımına dair söz
 
 ## Bursa BAM 5. HD 2024/988 K.
 
-Davacı vekili, ........ Ticaret AŞ ile davalı arasında 07/08/2013 tarihli hizmet alım sözleşmesi akdedildiğini, Şaypa firmasının ise tüm hak ve borçlarıyla müvekkiline devredildiğini, esasen davalı şirketin sigortalı çalışanı olan Rüştü Şimşek tarafından iş mahkemesinde dava açıldığını ve dava dışı işçi tarafından Bursa .... İş Mahkemesi'nin ..
+Davacı vekili, ........ Ticaret AŞ ile davalı arasında 07/08/2013 tarihli hizmet alım sözleşmesi akdedildiğini, Şaypa firmasının ise tüm hak ve borçlarıyla müvekkiline devredildiğini, esasen davalı şirketin sigortalı çalışanı olan ... tarafından iş mahkemesinde dava açıldığını ve dava dışı işçi tarafından Bursa .... İş Mahkemesi'nin ..
 
 …
 
@@ -51,6 +53,8 @@ Dava dışı işçinin 01/09/2008-06/08/2013 tarihleri arasında ... Ltd.Şti.de
 
 ## İstanbul BAM 45. HD 2024/927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055146800)
+
 DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE HMK'nin 355. ve 357. maddeleri gereğince istinaf dilekçesinde belirtilen sebeplerle bağlı olarak ve kamu düzenine aykırılık hususlarını da gözetilerek yapılan inceleme neticesinde; Dava, taraflar arasında imzalanan hizmet alım sözleşmeleri kapsamında çalıştırılan işçiye ödenen kıdem tazminatının, ücret alacağının sözleşme hükümleri kapsamında davalıların sorumlu olduğu iddiası ile icra dairesine ödenen bedelin davalılardan tahsili istemine ilişkindir. İcra takip dosyasının incelenmesinde, dava dışı işçinin Lüleburgaz .... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında davacı ve davalı ... aleyhine takip yaptığı, 31.294,36-TL'nin tamamının 3107/2019 tarihinde davacı vekili tarafından ödendiği görülmüştür. Lüleburgaz İş Mahkemesi'nin 2016/185 Esas sayılı dosyasının incelenmesinde, davacı ... tarafından davalılar ... A.Ş., ... aleyhine işçilik alacaklarının tahsiline ilişkin dava açıldığı, dosya kapsmaında ...Tic Ltd Şti, ... Tic Ltd Şti, ...
 Tic Ltd Şti'ye davanın ihbar olunduğu, davanın kısmen kabulü ile 17.096,25-TL kıdem tazminatının ve ücret alacağı olarak net 1.057,79 TL'den 1.000,00-TL'sinin davalılardan tahsiline karar verildiği görülmüştür. Sözleşmenin incelenmesinde; davalı ...Tic. A.Ş. (...) ile ... A.Ş. (firma) arasında 01/03/2015 tarihinden itibaren geçerli olmak üzere 28/02/2015 tarihinde Güvenlik Hizmet Alım Sözleşmesi akdedildiği, Sözleşmenin 1. Maddesinde sözleşmenin taraflarının belirtildiği, 2. Maddesinde sözleşmenin konusunun belirtildiği, söz konusu maddelere göre davalı ... Tic. AŞ’nin alt işverenlerden Güvenlik Hizmeti alımı yapıldığı anlaşılmıştır.
 
@@ -59,6 +63,8 @@ Tic Ltd Şti'ye davanın ihbar olunduğu, davanın kısmen kabulü ile 17.096,25
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı ... A.Ş, vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2024/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039981100)
 
 Davalı vekili; Ankara 9. Asliye Ticaret Mahkemesinin 2014/291 E. - 2016/766 K. sayılı dosyasının temyiz aşamasında olduğunu, ...'in 02/04/2016 tarihinde emeklilik gerekçesiyle işten ayrıldığını, 28.065,51 TL kıdem tazminatı hak ettiğinin hesaplandığını, yasal kesintilerden sonra kalan tutarın ödendiğini, ödenen tazminatın 22.569,47 TL kısmının taraflar arasındaki sözleşme uyarınca davacı tarafın yükümlülüğünde olduğunu, yapılan kesintinin dava dışı işçinin davacı şirket bünyesinde çalıştığı döneme dair olduğunu, davacı tarafın ticari faiz talebinin yersiz olduğunu, işçi alacağı için ancak yasal faiz talep edilebileceğini savunarak, davanın reddine karar verilmesini talep etmiştir.
 
@@ -72,6 +78,8 @@ Mahkememizce yapılan yargılama ve toplanan deliler usul ve yasaya uygun hükü
 HMK m. 353/1,b,1 gereğince; Ankara 1. Asliye Ticaret Mahkemesi'nin 2017/561E., 2019/593K. sayılı dava dosyasında verdiği 01/07/2019 tarihli kararına yönelik davalı ...Genel Müdürlüğü vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 14. HD 2024/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029437300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Sakarya 1. İş Mahkemesi'nin 2015/252 E.
 
@@ -101,6 +109,8 @@ Dosya kapsamı, delil durumu itibariyle Antalya 1. Asliye Ticaret Mahkemesi ....
 
 ## İstanbul BAM 17. HD 2024/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031584200)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davalının cevap dilekçesinde zamanaşımı definde bulunduğu, rücu tazminatının ödeme tarihinden itibaren bir yıllık zamanaşımı süresinde talep edilmesi gerektiği, davacının iş mahkemesinde hükmolunan alacağı 10/02/2016 tarihinde ödediği, davalı aleyhine takibin ise bir yıllık süre geçtikten sonra, 24/08/2017 tarihinde başlatıldığı gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
 …
@@ -113,6 +123,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## Ankara BAM 31. HD 2024/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027280000)
+
 İşverenlerin sorumluluğuna ilişkin Yargıtay 6. Hukuk Dairesi'nin 21/04/2022 tarih ve 2021/2157 Esas, 2022/2344 Karar sayılı kararında "Hizmet alım sözleşmeleri; ihale şartları ile belirlenen işin sözleşmede kararlaştırılan bedel ile yapılmasının üstlenildiği sözleşmelerdir. Bu sözleşme türünde yüklenicinin edimi, hizmetin kendi işçisi ile yerine getirilmesi, işverenin edimi ise sözleşme bedelinin ödenmesidir. Sözleşme kapsamında yapılması gereken iş yüklenici işçisi tarafından yerine getirilecektir. İş aktinin yüklenici ile işçi arasında yapıldığı hususu ihtilaflı değildir. SGK kayıtları da bu hususu doğrulamaktadır. Hizmet alımı tip sözleşmelerinde işverenin, yüklenici tarafından çalıştırılan işçinin ücretinin ödenmesi, sosyal haklarının takibi gibi denetim dışında işçiye karşı bir sorumluluğu yoktur. İşveren ile yüklenicinin İş Kanunu’na göre işçiye karşı müteselsilen sorumlu olmasına rağmen rücu ilişkisinde taraflar arasında imzalanan sözleşmenin uygulanması sözleşme hukukunun en temel ilkelerindendir.
 İşçilik alacakları işveren tarafından ödenen işçinin; yüklenici işçisi olması, sözleşme ücretine işçinin ücret ve sosyal haklarının dahil olması, işverenin işçilik alacaklarından sorumlu olacağına dair sözleşmede bir hüküm bulunmaması hususları nazara alındığında davacı işverenin işçiyi çalıştıran yüklenicilerden ödediği bedeli ve ferilerinin tamamını talep etme hakkı bulunduğunun kabulü gerekir. Hizmet alım ihaleleri aynı yüklenici tarafından alındığı gibi, değişik yükleniciler tarafından da alınabilmektedir. Bu halde işyeri devri suretiyle işçiler yeni yükleniciye devredildiği için hizmet akitleri kesintiye uğramadan devam etmekte ve işçilik alacakları da bu doğrultuda hesaplanmaktadır. İşçiye ödenen kıdem tazminatı iş sözleşmesinin feshedildiği tarihteki giydirilmiş ücret üzerinden hesaplanmakta olup bu kıdem tazminatının tamamından işçiyi çalıştırdıkları dönemle orantılı olarak yükleniciler işverene karşı sorumludurlar. İhbar tazminatından son işveren sorumludur. Bunların dışında hafta tatil ücreti, ücret alacağı, fazla mesai ücreti gibi işçiye ödenen tazminatlardan yükleniciler işverene karşı işçiyi çalıştırdıkları dönemle sınırlı olarak sorumlu olacaklardır.
 İşveren tarafından bu ödemelerin feri mahiyetinde yapılan ödemeler de ayrı esasla yüklenicilerden tahsil edilebilecektir. Yükleniciler aleyhine açılan rücu davalarında ayrı sözleşmelerle hizmet ifa eden yükleniciler mecburi dava arkadaşı olmadığı gibi borçtan müteselsilen sorumlu olacaklarına ilişkin kanun hükmü veya sözleşme bulunmamaktadır. Bu nedenle alacak davalarında her davalı aleyhine ayrı tahsil hükmü kurulmalıdır. Davanın itirazın iptali şeklinde açılmış olması durumunda ise takibin hangi davalı açısından hangi miktarla devam edeceği ayrı ayrı belirlenmelidir.
@@ -124,6 +136,8 @@ Karar sayılı kararı ile ; ilk derece mahkemesince tarafların yarı yarıya s
 
 ## İzmir BAM 11. HD 2024/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998851700)
+
 Dosya davalısı olan ...'in yine ... Kargo A.Ş. aleyhine acentelik sözleşmesinin muvazaalı bulunduğunun tespiti ve işçilik alacaklarının tahsili istemiyle açtığı davada yapılan yargılama sonucunda İzmir 8. İş Mahkemesi'nin 2015/161 Esas 2016/403 sayılı kararı ile taraflar arasında düzenlenen acentelik sözleşmesinin muvazaalı olduğunun ve davacının baştan itibaren davalının işçisi sayılması gerektiğinin tespitine ve kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla çalışma ve genel tatil ücretlerine yönelik kısmen kabul, fazlaya ilişkin talebin reddine dair 26.09.2016 tarihinde karar verildiği, işbu kararın istinaf edilmesi üzerine İzmir BAM 3. Hukuk Dairesi'nin 13.12.2016 tarih 2016/151 Esas 2016/139 sayılı kararı ile ilk derece mahkemesinin acentalık sözleşmesinin muvazaalı olduğuna ilişkin kararı isabetli bulunarak tazminatlar yönünden davanın kısmen kabulüne ilişkin hüküm kurulduğu, kararın davalı vekili tarafından temyiz edilmesi sebebiyle Yargıtay 22.
 Hukuk Dairesi'nin 08.07.2020 tarih 2017/8173 Esas 2020/9138 Karar sayılı ilamı ile Bölge Adliye Mahkemesi'nin kararında isabetsizlik bulunmadığından temyiz itirazlarının reddi ile kararın onanmasına dair karar verildiği, iş bu ilamla taraflar arasında acentelik ilişkisinin bulunmadığı, davalının davacının işçisi olduğu, taraflar arasında hizmet ilişkisinin bulunduğuna ilişkin kararın kesinleşmiş olduğu, davacının dava dilekçesinde cari hesap alacağına ilişkin davalıdan 103.021,34 TL harçlandırılmış miktar yönünden alacak isteminde bulunduğu anlaşılmakla, İlk Derece Mahkemesi'nin acentelik sözleşmesinin muvazalı olduğunun kesinleşmiş mahkeme kararı ile sabit olduğu, davanın taraflar arasında acentelik sözleşmesinden kaynaklanan cari hesap bakiyesi alacağının tahsili için yapılan icra takibine vaki itirazın iptalini davası olduğu, mahkemece daha önce görevsizlik kararı verilmiş olsa da, davanın İş Mahkemelerinin görevine giren bir dava olmadığı, icra takibine konu alacağın muvazalı bir sözleşmeye dayandığından, davacının muvazaa nedeniyle geçerli olmayan bir sözleşmeye dayanan alacağı talep edilemeyeceğinden gerekçesiyle davanın reddine dair verilen kararda herhangi bir usul ve
 yasaya aykırılık görülmemiştir. Bu nedenle davacı vekilinin istinaf istemi yerinde değildir.
@@ -134,6 +148,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile İzmir 4. Asliye Ticaret Mah
 
 ## İzmir BAM 17. HD 2024/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992324900)
+
 Teknik şartname, sözleşme ve incelenen icra dosyası üzerinden bilirkişiye yaptırılan incelemede taraflar arasında 13/02/2015 tarihli sözleşme bulunduğu, sözleşmenin 22/1 maddesinini "yüklenicinin sözleşme konusu iş ile ilgili çalıştıracağı personele ilişkin sorumlulukları ilgili mevzuatın konuyu düzenleyen emredici hükümleri ve genel şartnamenin 6. Bölümünde belirlenmiş olup, yüklenici bunlara aynen uymakla yükümlüdür." ve yine teknik şartnamenin 3-a)10. Maddesinin ise "...yüklenici güvenlik hizmetinin görülmesinde çalıştırdığı elemanların 4857 sayılı yasadan doğan haklarının tamamen ödemekle yükümlüdür" hükmünün bulunduğu son alt işveren olan davacı şirketin iş sözleşmesi feshedilen 22 güvenlik personeline karşı olan sorumluluğun temelinde iş sözleşmesinin bulunduğu, asıl işveren olan ... Büyükşehir Belediyesi ... İnş. San. Tic. A.Ş. İle kıdem tazminatları davacı şirket tarafından ödenen 22 işçi arasında sözleşmesel bir ilişki bulunmadığından son alt işverenin ödediği işçilik alacaklarının asıl işverenden isteyemeyceği, ayrıca uyuşmazlık bakımıdan iş hukuku açısından konunun değerlendirilmesi gerektiği rapor edilmiştir.
 
 …
@@ -141,6 +157,8 @@ Teknik şartname, sözleşme ve incelenen icra dosyası üzerinden bilirkişiye 
 İzmir 1. Asliye Ticaret Mahkemesi'nin 04/10/2019 tarih ve 2018/760 Esas 2019/1011 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2023/1984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974737900)
 
 Ancak rücu ilişkisine dair 21.02.2019 tarihli Resmi Gazete'de yayımlanan 7166 sayılı Kanun'un 11. maddesi ile 4857 Sayılı İş Kanunu’nun 112. Maddesine ek fıkra ile “4734 sayılı Kanunun 62 nci maddesinin birinci fıkrasının (e) bendi uyarınca alt işverenler tarafından çalıştırılan işçilere, 11/9/2014 tarihinden sonra imzalanan ihale sözleşmeleri kapsamında, kamu kurum ve kuruluşlarına ait işyerlerinde 11/9/2014 tarihinden sonra geçen süreye ilişkin olarak kamu kurum ve kuruluşları tarafından yapılan kıdem tazminatı ödemeleri için sözleşmesinde kıdem tazminatı ödemesinden ötürü alt işverene rücu edileceğine dair açık bir hükme yer verilmemişse alt işverenlere rücu edilmez.” hükmü uyarınca taraflar arasındaki sözleşme 11.09.2014 tarihinden sonra imzalandığından, söz konusu sözleşme dönemi ile ilgili değerlendirmenin taraflar arasında yapılan sözleşmede kıdem tazminatı ödemelerinin alt işverene rücu edileceğine dair açık bir hüküm bulunmadığı, bu nedenle, davalı kurumun, davacı ... Tic. Ltd. Şti.
 İle 27/l2/2016 tarihinde imzaladığı 01.01.2017 - 31.12.2019 tarihleri arası dönemi kapsayan sözleşme kapsamında çalıştırdığı dava dışı işçiye yaptığı kıdem tazminatı ödemesini, alt işveren davacı ... Tic. Ltd. Şti.'ne rücu edemeyeceği, dava dışı işçi ...'a davalı kurum tarafından ödenen tutardan davacı şirketin sorumlu olmadığı, davalı kurum tarafından dava dışı işçiye ödenen tutarın 30.207,32 TL'lik kısmının şirketin payına düşen pay düşüldükten sonra kalan tutar (27.291,96 TL) ve talepten fazlaya hükmedilemeyeceğinde talep nazarak davacı firmanın hakedişinden yaptığı kesinti kadar davacı şirketin davalı kurumdan alacaklı olduğu Ankara 13. İcra Müdürlüğünün 2018/12043 başlatılan ica takibine itiraz üzerine duran takibin iptaline ilişkin süresinde açılan iş bu davanın kabulüne karar vermek; dava tarihinden sonra yürürlüğe giren ancak;
@@ -156,6 +174,8 @@ Kıdem tazminatı açısından asıl işveren alt işveren ilişkisinin sona erm
 Bu bağlamda; dava dışı Yurtkur tarafından dava dışı işçilere ödenen ve son taşeron firma olan davacı şirkete rücû edilen toplam kıdem tazminatı tutarı içerisinde dava dışı işçilerin önceki taşeron firma olan davalı şirkette geçen çalışma süresi ve ücreti ve kendi dönemi dikkate alınarak davalının sorumlu olduğu kıdem tazminat tutarına hükmedilmesine usul ve yasaya aykırılık olmadığı gibi alacak likit ve bilinebilir olduğundan icra inkar tazminatına karar verilmesinde de isabetsizlik bulunmadığından davalı vekilinin istinaf talebinin HMK.'nun 353/1-b.1 maddesi gereğince esastan reddi gerekmiştir (Emsal Yargıtay 6. HD, 22.05.2023 tarihli ve 2022/1092 E.-2023/1948 K. sayılı ilamı).
 
 ## Ankara BAM 23. HD 2023/1809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964358300)
 
 Davacı vekili; müvekkili şirketin Devlet Hava Meydanları'nın sağlık işlerinin hizmet alımı ihalesi ile aldığını, işe 01.10.2009 tarihinde başlandığını, davalı kurumun hizmet ihalesini tek taraflı olarak feshettiğini, aradaki ilişkinin Ankara 5. İdare Mahkemesi'nin 2014/1659 Esas sayılı dosyası ile muvazaalı sayıldığını, böylece sağlık hizmetinin ihale ile yüklenici personele yaptırılmasının mümkün olmadığını, sözleşmenin süresinden önce 27.11.2014 tarihinde sonlandırıldığını, işçi ... tarafından Bakırköy 31. İş Mahkemesi 2013/65 Esas sayılı dosyada işçi alacaklarının tahsiline karar verildiğini, ilamın Şanlıurfa 3.
 

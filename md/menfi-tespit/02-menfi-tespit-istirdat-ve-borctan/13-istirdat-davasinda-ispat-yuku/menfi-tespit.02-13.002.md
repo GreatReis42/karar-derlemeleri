@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/3717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989407900)
+
 Davalı vekili cevap dilekçesinde özetle; istirdat davasının koşullarının oluşmadığını, hak düşürücü sürenin 1 yıl olduğunu ve zamanaşımı nedeniyle davanın reddine karar verilmesi gerektiğini, davalının kooperatif üyesi olmadığını, davalının alacağını tahsil etmeye çalışan 3. kişi konumunda olduğunu, başlatılan takip sonrası davacı tarafından kısmi ödemeler yapıldığını ve borcun kapandığını, davacı kooperatif başkanı tarafından elden yapılan ödemenin dahil edilmediği iddiası üzerine davalı tarafından bu ödemenin teyit edildiğini ve 10.000,00-TL'nin kooperatifin hesabına gönderilerek dosya borcu konusunda gayrikabili rücu ile ibralaştıklarını, ayrıca dava ve şikayet haklarından vazgeçtikleri hususunda belge imzaladıklarını, öncelikle davanın zaman aşımı ve aktif husumet yokluğu nedeniyle usulden reddine, esasa girilmesi durumunda ise esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ka
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980318900)
 
 Davacı vekili; davalı tarafından aleyhine ... 8. İcra Müdürlüğünün 2016/11215 E. sayılı dosyasından yapılan takip nedeni ile davalıya borcunun bulunmadığını, davalı tarafın icra dosyasına dayanak olarak sunduğu ...
 
@@ -54,6 +58,8 @@ Davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 20. HD 2019/3652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513753100)
+
 2004 sayılı İcra ve İflas Kanunu (İİK)'nın “Menfi tespit ve istirdat davaları” başlıklı 72/I. maddesi, “Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir.” düzenlemesini içermektedir. Madde hükmünden anlaşılacağı üzere borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispatı için menfi tespit davası açabilir ve takip konusu alacağın borçlusu olmadığının tespitini isteyebilir. Dava İİK'nın 72. maddesi gereğince açılmış menfi tespit davası olduğu ve menfi tespit davasın da, kambiyo senetine bağlı olması gibi istisnai durumlar hariç, ispat külfetinin davalıda olduğu dikkate alınarak değerlendirme yapılması gerekir. Borçlu borcun varlığını inkar ediyorsa, bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşer. Borçlu varlığını kabul ettiği borcun ödeme gibi bir nedenle düştüğünü ileri sürüyorsa, bu durumda doğal olarak ispat yükü kendisine düşecektir.
 
 Görülmektedir ki, menfi tespit davasında kural olarak, hukukî ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve alacaklı hukukî ilişkinin (borcun) varlığını kanıtlamak durumundadır.
@@ -63,6 +69,8 @@ Görülmektedir ki, menfi tespit davasında kural olarak, hukukî ilişkinin var
 SONUÇ: Yukarıda açıklanan nedenlerle, Yargıtay Cumhuriyet Başsavcılığının temyiz itirazlarının kabulü ile hükmün HUMK'nın 427. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA ve gereği yapılmak üzere kararın bir örneği ile dosyanın Yargıtay Cumhuriyet Başsavcılığına gönderilmesine …
 
 ## Yargıtay 19. HD 2016/9876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231674900)
 
 Davalı vekili, yanlar arasında ticari ilişki bulunduğu gibi arkadaşlık nedeniyle borç para verilmesi konusunda da ilişki bulunduğunu, takibe dayanak senetlerin de müvekkilince davacılara verilen borç paralara karşılık alındığını ve bedellerinin ödenmediğini bildirerek, davanın reddi gerektiğini savunmuştur.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı (karşı davac�
 
 ## Yargıtay 11. HD 2016/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214829100)
+
 Davacı vekili, müvekkilinin aralarındaki ticari ilişki nedeniyle alacağına binaen dava dışı ... Gayrimenkul Geliştirme Yapı ve Yatırım A.Ş'den devraldığı, ...Çarşı Şubesi'ne ait 5.11.2012 tarihli 24.583,04 TL bedelli çekin müvekkilinin iş yerinde meydana gelen hırsızlık olayı neticesinde çalındığını, söz konusu çekin iptali için açılan dava sırasında dava konusu çekin davalı tarafından tahsil amacıyla ibraz edildiğinin anlaşıldığını, davalının dava konusu çekin yasal ve meşru hamili olmadığını, çeki kötü niyetli ve ağır kusurlu olarak iktisap ettiğini ileri sürerek ... Çarşı Şubesi'ne ait .... hesap, ...çek numaralı, 05.11.2012 tarihli, 24.583,04 TL bedelli çekin istirdatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, dava konusu çekin müvekkilince aralarındaki ticari ilişki nedeniyle dava dışı .... Hiz Tic.
@@ -102,6 +112,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 6. HD 2015/9727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395434400)
+
 Davalı alacaklı, 15/07/2010 tarihinde davacı borçlu aleyhine başlattığı icra takibi ile 8.750 TL bedelli ... Bankası Arapsuyu Şubesi hesabına ait 6642 seri numaralı 20.01.2010 tarihli hamiline yazılı bir çekin tahsilini talep etm... davacı borçluya ödeme emri tebliğ edilemem..., davacı borçlu açtığı menfi tespit ve istirdat davasında ise davacının böyle bir borcu bulunmadığını, araçları kullanamadan iade ettiğini belirterek davanın reddini ve ödediği çek bedellerinin istirdadını talep etm...tir. Davalı vekili ise davacının araçların bir kısmının 44 gün bir kısmının 30 gün kirada kaldığını ancak davacı tarafından kira bedellerinin ödenmediğini, kiracı davacının borçlu olduğunu, savunmuştur. HMK’nun 190.maddesi uyarınca ispat yükü, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Somut olayda ispat külfeti ters çevrilm...tir. Davacı kiracının araçları davalıya teslim ettiğini ispat etmesi gerekir. Mahkemece anılan hususlar değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı gerekçeyle davanın kısmen kabulüne karar verilmesi doğru değildir.
 
 …
@@ -109,6 +121,8 @@ Davalı alacaklı, 15/07/2010 tarihinde davacı borçlu aleyhine başlattığı 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/7411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131725600)
 
 Davalı vekili, müvekkili aleyhine açılan davayı kabul etmediğini, istirdadı istenilen çekin müvekkiline ciro silsilesi ile geçtiğini, ayrıca davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemesi olduğunu belirterek davanın reddini savunmuştur.
 
@@ -123,6 +137,8 @@ Kabule göre de; dava 6762 sayılı TTK 704. maddesinde düzenlenen çek istirda
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile, yerel mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838190100)
 
 Davacı, davalıdan 2000 yılı içerinde borç para istediğini,kıymetli bir taşınmazın üzerine 2 kat haciz konulması ve aylık faizi ödenmesi şartıyla borç para vermeyi kabul ettiğini, İcra Müdürlüğünde bir kısım evrakları imzalayıp, tapudaki taşınmaz üzerine haciz konulmasına dair yazının imzalanıp davalıya verildiğini, tapudaki işlem yapıldıktan sonra paranı vereceğim diyerek ayrıldığını, 10.000.000.000 Tl. yerine 500.000.000 Tl. verdiğini icra takibinin kesinleşip haciz işlemlerinin sonucunda taşınmazının satışının gerçekleşip bedelinin davalıya ödendiğini, halen de dosyaya borçlu bulunduğunu, icra dosyasından borçlu olmadığının tespiti ile alacaklıya ödenen bedelin tahsilini, duyduğu üzüntü ve elem karşılığı manevi tazminata hükmedilmesini dilemiştir.
 

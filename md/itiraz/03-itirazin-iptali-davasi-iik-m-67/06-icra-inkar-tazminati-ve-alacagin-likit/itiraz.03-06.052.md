@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2022/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724873400)
+
 Yukarıda da belirtildiği üzere, tapulu bir taşınmazın mülkiyetinin devrini öngören her türlü sözleşmenin resmi şekilde yapılması geçerlilik şartı olup, söz konusu geçerlilik şartını taşın- mayan yani resmi şekilde yapılmayan tapulu taşınmazların harici satım sözleşmeleri geçersizdir. Bu durumda taraflarca geçersiz sözleşmeye dayanılarak menfi ve müspet zarar talep edilemeyip, sadece, sebepsiz zenginleşme hükümlerine dayanarak tarafların birbirlerine verdikleri talep edebileceğinden davacı da ödediği kapora ile satış bedelini sebepsiz zenginleşme hükümlerine göre isteyebilir. (Yargıtay 3. HD 2020/6633 E., 2021/9448 K. Nolu 06/10/2021 tarihli ilam) ASIL DAVADA; Asıl alacak yönünden; Tarafların ticari defter ve kayıtları üzerinde ...
 Bağımsız Denetçi- SMMM ... tarafından yapılan inceleme sonucu; davacının dava konusu sözleşme kap- samında davalıya 40.000,00 TL kapora ve 315.000,00 TL satış bedeli ollam üzere toplam 355.000,00 TL ödeme yaptığı, bu ödemenin davacının defterlerinde kayıtlı olduğu, davalı defterlerine göre davacıdan 205.000,00 TL tahsilat yapıldığı, 3 adet çekle yapılan 150.000,00 TL tutarındaki ödemenin davalı defterlerinde kayıtlı olmadığı ancak, bu ödemenin başka bir hukuki ilişki kapsamında yapıldığına dair delil elde edilme- diği anlaşılmakla 355.000,00 TL satış bedelinin davacıya iadesine karar verilmesi gerekmektedir. Takip öncesi işlemiş faiz yönünden; Borçlar Kanunu'nun"Borçlunun Temerrüdü/Koşulları" başlıklı 117.m.de "Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer. Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle; haksız fiilde fiilin işlendiği, sebepsiz zenginleşmede ise zenginleşmenin gerçekleştiği tarihte borçlu temerrüde düşmüş olur.
 Ancak sebepsiz zenginleşenin iyi niyetli olduğu hâllerde temerrüt için bildirim şarttır" denilmektedir.
@@ -37,6 +39,8 @@ uyarınca alınması gereken 24.586,89 TL karar harcından yatırılan 4.357,19T
 …
 
 ## İstanbul BAM 13. HD 2022/317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732936600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 23/05/2019 tarih ve 2018/742 Esas - 2019/584 Karar sayılı kararında; "...Davalı ... vekili her ne kadar eş rızası olmadığından bahisle davanın reddini talep etmiş ise de dosyada mübrez 31.08.2012 tarihli 3 adet ..., ..., ...' ait muvafakatnameler incelendiğinde kefalet için sözleşme tarihi itibari ile aranan eş rızası şartının tamam olduğu tespit edildiğinden bu savunma hükme esas alınmamıştır.Bilirkişi raporu bilimsel denetlenebilir olduğundan hükme esas alınmış davanın kısmen kabul kısmen reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur. ..."gerekçesi ile, Davanın kısmen kabul kısmen reddi ile; davalıların İstanbul Anadolu ...
 
@@ -57,6 +61,8 @@ Davacı vekilinin lehlerine icra inkar tazminatı hükmedilmediğine yönelik is
 HÜKÜM: Yukarıda açıklanan nedenlerle; A) Davalılardan ... SANAYİ VE TİCARET LİMİTED ŞİRKETİ ve ...'ün istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736721900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece '' ...Mali müşavir bilirkişi marifeti ile taraf kayıtları üzerinde yapılan incelemeye göre davacı defterlerinin TTK 64 ve devamı maddeleri gereğince usulüne uygun olarak tutulduğu V.U.K ve HMK 222 maddeleri gereğince delil niteliğinde olduğu, davalı tarafından verilen inceleme günü ve kesin süreye rağmen kayıt ve defter sunulmadığı, taraflar arasında 28.04.2014 tarihli sözleşme imzalandığı sözleşmenin davalı tarafından inkar edilmediği yalnızca borcu bulunmadığını bildirdiği, taraflar arasındaki sözleşme gereğince aylık olarak hizmet bedelinin ödenmesi gerektiği, 2014 yılında başlayan hizmet ilişkisi nedeni ile davalının bir süre ödemesini yaptığı toplamda 45.725,00 TL alacak miktarından 19.175,00 TL nin davalı tarafından ödendiği ancak bakiye 26.550,00 TL'nin ödenmediği, davalı tarafından ödemeye dair belge de sunulmadığı bu miktar üzerinden davalının itirazının iptali gerektiği, davacı tarafından her ne kadar takip tarihine kadar işlemiş faiz talebinde bulunulmuş ise de taraflar arasında faturalardaki ödemeye ilişkin ve temerrüde ilişkin bir anlaşma bulunmadığı takip tarihine kadar işlemiş faiz talebine yönelik itirazın iptali talebinin reddi
 ile, inkar edilen alacak fatura alacağı likit olmakla davalının İİK 67/2 maddesi gereğince asıl alacak 26.550,00 TL'nin % 20 si oranında tazminat ile mahkumiyetine karar verilmesi gerektiği '' dair karar verilmiştir.
@@ -80,6 +86,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın isti
 
 ## İstanbul BAM 12. HD 2022/298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732882200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasındaki alt ilişki nazarında davalı KDV indiriminden faydalanmışken davacı satış işleminin gerçekleşmemesi nedeniyle fazladan KDV ödemesi yapmak durumunda kaldığı, o halde davacıyı icra takibi yapmaya iten sebebin haklı olduğunun kabulü ile dava esnasında davalı tarafından iade faturası düzenlenerek davacı tarafından yersiz ödenen KDV asıl alacak bedeline yönelik uyuşmazlığın esasının ortadan kalktığı, davacı tarafça takip öncesi işlemiş faiz talebinde bulunulmuş ise de davalı adına tanzim edilen ihtarnamede davalının KDV yükü altında olduğu beyan edilmekle birlikte ödeme yapıldığından bahsedilmediği takip öncesi işleyen faiz istemi yerinde görülmediği, davalının faturayı kendi ticari defterlerine işlemiş olmakla fatura bedeli ve KDV miktarından haberdar olduğu, likit olduğunun kabulü gerekeceği gerekçesiyle davacının davasının kısmen kabulüne, davalının İstanbul ...
 
 …
@@ -95,6 +103,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekillerinin istina
 
 ## İstanbul BAM 3. HD 2022/286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723903100)
+
 Dava kaçak elektrik tahakkuk bedellerinin tahsiline dair yapılan takibe itirazın iptali ile icra inkar tazminatı talebine ilişkindir.
 
 …
@@ -106,6 +116,8 @@ K A R A R: Yukarıda açıklanan nedenlerle; Davalıların istinaf taleplerinin 
 
 ## İstanbul BAM 3. HD 2022/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723886600)
+
 İcra Müdürlüğünün ... sayılı dosyasında ilamsız icra takibi yapıldığı.alınan bilirkişi raporunda 2016 yılında davacı nezdinde, davalı için tutulan cari hesap dökümüne göre takip tarihi olan 21.11.2016 tarihi itibariyle davalının, davacıya 59.875,10 TL borçlu bulunduğu, davalı şirket tarafından ticari defter ve belgeler sunulmadığı ,anılan durum karşısında davacının davalıdan 59.875,10 TL alacağı mevcut olup itirazın iptali gerektiği, takip konusu alacağın likit ve hesap edilebilir nitelikte olduğu gerekçesiyle; "Davanın kabulü ile İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile başlatılan takibe yönelik itirazın iptali ile takibin takip koşulları ile devamına,davalının likit ve muaccel alacağa itirazı ile takibin durmasına sebebiyet verdiği anlaşılmakla alacağın %20 si olan 11.975,02-TL icra inkar tazminatının davalılardan alınarak davacıya verilmesine" karar vermiştir.
 Davalılar vekili istinaf dilekçesinde yapılan takibe borçlular vekili olarak itiraz edilmesi nedeniyle takibin durdurulduğu ancak itirazın iptaline yönelik açılan davadan vekil olarak davalılar vekili sıfatıyla haberi olmadığını,itirazın iptali davasının itiraz eden borçlu vekiline tebliği gerekirken bu konuda borçlu vekiline tebliğ yapılmadığını,usulsüz tebligat nedeniyle kararın kaldırılması gerektiğini, bu konuda emsal kararı sunduklarını belirterek kararın kaldırılmasını talep etmiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Davada kullanılan elektrik nedeniyle ödenmeyen kullanım faturalarının tahsiline yönelik yapılan takibe itirazın iptali ve icra inkar tazminatı talep edilmiştir. Medeni Yasa'nın 6. maddesine göre "Kanunda aksine bir hüküm bulunmadıkça taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür." Medeni Yasa'nın bu hükmü 6100 sayılı Hukuk Yargılama Yasası'nın 190. maddesi 1. fıkrasında bir başka biçimde yinelenmiş olup; " İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir" denilmiştir.
 
@@ -113,6 +125,8 @@ Bu bağlamda kural olarak davanın taraflarından her biri iddiasını dayandır
 Vekil ile takip edilen davada, asil duruşmada bizzat bulunsa dahi tebliğin vekiline yapılması zorunludur. Vekile çıkarılan tebligat, kendisine veya kendisi yerine sekreteri veya kâtibine tebliğ edilmelidir. Ancak isticvap, yemin gibi şahsa bağlı işlemlerde, tebligatın vekile değil, bizzat bu işlemi yapacak asile yapılması yasal zorunluluktur. Vekilin umumî vekâletname ile yetkilendirilmiş olması, müvekkilin talimatı olmadan tüm davaları takip etme yetki ve zorunluluğunu ona yüklemez. Örneğin, hakkında icra takibi yapılan borçlu, vekili aracılığıyla takibe itiraz etmiş olsa dahi, alacaklının açtığı “itirazın iptali davası” bakımından, borçlunun takibe itiraz aşamasında tayin ettiği vekilin, bu davada da yetkili bulunup bulunmadığı davanın açılması sırasında belirli olmadığından, dava dilekçesinin vekil yerine asile tebliği gerekir. Aksi takdirde usulüne uygun şekilde taraf teşkili sağlanmış olmaz. Bu itibarla bir davada vekilin temsil yetkisinin olup olmadığı mahkemece kendiliğinden araştırılmalıdır. (Yargıtay 15.
 
 ## İstanbul BAM 12. HD 2022/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787851900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, takipden ve itirazdan sonra davalı tarafından 18.09.2020 tarihinde 1.000.165,07-TL ve 29.09.2020 tarihinde 500.000-TL olmak üzere toplamda 1.500.156,07-TL kısmi ödeme yapıldığı, davacının 10.09.2020 tarihli icra takibinde asıl alacağına 31.481,58- TL işlemiş faiz talep ettiği, işlemiş faiz talep edebilmesi için davalı borçluyu icra takibinden önce temerrüde düşürmesi gerektiği, faturada vade tarihinin 17.04.2020 olduğu, 17.06.2020 vade tarihi ile 10.09.2020 takip tarihi arası davacının 31.481,58- TL işlemiş faiz alacağı olduğu, davacının takip tarihi itibariyle davalıdan cari hesap olarak 1.502.062,51 -TL, takip tarihinden sonra yapılan ödemelerin mahsubu sonucu ise 31.12.2020 tarihi itibariyle davalı yandan 1.897,44 -TL cari hesapdan, toplam 1.533.544,09- TL alacakdan takipten sonra yapılan toplam 1.500.156,07- TL ödemenin mahsubuyla 33.388,02- TL alacaklı olduğu gerekçesiyle davanın kabulü ile davalının itirazının iptali ile takibin 33.388,02- TL üzerinden devamına, takipten sonra bu miktara yasal faiz uygulanmasına, fazla istemin reddine, 6.677-TL icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
 
@@ -127,6 +141,8 @@ O halde, işlemiş takipden evvel faiz alacağa ilave edilerek itirazın iptalin
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 14. Asliye Ticaret Mahkemesi'nin 2021/94 Esas 2021/854 Karar sayılı 12/10/2021 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulüne …
 
 ## İstanbul BAM 3. HD 2022/276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724299800)
 
 Davada sözleşmenin erken feshi sebebiyle alacağın tahsiline dair yapılan takibe itirazın iptali ve icra inkar tazminatı talep edilmiştir. İstanbul ... İcra Müdürlüğünün ... sayılı icra dosyasında; davacı- alacaklı tarafından, davalı- borçlu hakkında 39.924,00 TL fatura alacağı, 4.790,88 TL icra cezai şart, 658,75 TL takip öncesi faiz olmak üzere toplam; 45.373,63 TL nın tahsiline yönelik yapılan ilamsız takibin itiraz üzerine durdurulduğu görülmüştür. Taraflar arasındaki 07.09.2018 tarihli sözleşme kapsamında uyuşmazlıkta İstanbul mahkeme ve icra dairelerinin yetkili kılındığı görülmekle,davalının takibe yetki itirazı ile yetkili mahkeme gösterilmediğinden mahkemenin yetkisine itirazlarının reddine karar verildiği anlaşılmıştır. Mahkeme, taraflar arasında, elektrik tedarik sözleşmesinin imzalanmasına ve bu sözleşmenin süresinden önce feshedilmesine ilişkin bir uyuşmazlık bulunmadığını,alınan bilirkişi heyet raporunda , takip tarihi itibarı ile davacının davalıdan sözleşmenin 7.1 maddesi gereği 39.924,00 TL cezai şart, sözleşmenin 4.2 maddesi gereği 4.790,88 TL icra ceza bedeli ve 721,91 TL gecikme zammı-faizi olmak üzere toplam;
 45.436,79 TL alacaklı olduğunun hesaplandığı takip talebindeki toplam alacak tutarı ve faiz talebi daha az olmakla birlikte taleple bağlılık kuralı gereği davacının takip tutarı kadar alacaklı olduğu ve alacağın belirlenebilir olduğu gerekçesiyle; "Davanın kabulü ile; 1-Davalı borçlunun İstanbul ... İcra Müdürlüğünün ... esas sayılı icra takip dosyasının vaki itirazının iptali, takibin takip talebindeki şartlarla aynen devamına, 2-Hükmonulan 45.373,63TL alacağın %20 sine tekabül eden 9.074,72 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar vermiştir.

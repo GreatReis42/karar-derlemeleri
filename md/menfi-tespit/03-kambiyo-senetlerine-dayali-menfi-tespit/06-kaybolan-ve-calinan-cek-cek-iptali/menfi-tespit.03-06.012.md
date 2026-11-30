@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2022/1932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834908800)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 4.Asliye Ticaret Mahkemesi'nin 15.01.2019 tarih ve 2014/1447 Esas - 2019/24 Karar sayılı kararıyla; "... davacı şirketi temsile yetkili olan kişilerin ... ve ... olduğu, dava konusu çekin arka yüzünde davacı şirketi kaşesi üzerinde ise sadece ...'in imzasının bulunduğu tespit edilmiştir.
 
 …
@@ -50,6 +52,8 @@ Davacı vekili istinaf dilekçesinde özetle; çekin bankaya ibrazından sonra d
 
 ## İstanbul BAM 12. HD 2022/1721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834334600)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, 19/12/2018 günü Resmi Gazete'de yayımlanarak yürürlüğe giren 7155 sayılı Kanun'un 20. Maddesi ile 6102 Sayıl TTK'nın 5. Maddesine eklenen 5/A maddesi uyarınca ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olması nedeni ile davacı vekiline 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A (2) Maddesi gereğince;
 Arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorunda bulunması nedeni ile bu tutanak aslını sunmak üzere kesin süre verildiği ve bu zorunluluğa uyulmaması hâlinde mahkemece davanın usulden reddedileceği ihtarını içeren davetiye davacı vekiline gönderildiği, ancak; davacı vekili tarafından mahkemeye sunulan cevab-i yazının tetkiki ile davadan önce zorunlu arabuluculuk yoluna başvurulmadığı anlaşıldığı, Arabuluculuk yasasının 18/A maddesi gereğince ihtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir, düzenlemesi kapsamında arabulucuya başvurulmadan mahkemeye davacının zayi olduğunu iddia ettiği çekten dolayı borçlu bulunmadığının tespiti istemi ile dava açıldığının anlaşılması ve davacı isteminin esasa geçilerek incelenmesi halinde menfi anlamda alacak borç ilişki doğuracağının anlaşılması nedeni ile herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
@@ -71,6 +75,8 @@ Belirtilen hükümden anlaşılması gereken, zayi nedeniyle iptali istenilen ç
 
 ## İstanbul BAM 16. HD 2022/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810197200)
+
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; ".... bilirkişi raporu dikkate alındığında davacıya atfen atılan imzaların şirket yetkilisine ait olmadığı belirlenmekle, bilirkişi raporu dikkate alınarak davanın kabulüne ve davacının senet nedeniyle borçlu olmadığının tespitine karar vermek gerektiği kanaat ile aşağıdaki gibi hüküm kurulmuştur. Diğer yandan davacı vekili kötü niyet tazminatı talebinde bulunmuş ise de davalının dava konusu çeki lehtardan ciro yolu ile devir aldığı, çekteki imzanın keşideciye ait olmadığını bilebilecek konumda olmadığı dikkate alınarak kötü niyet tazminatı talebinin reddine..." şeklinde karar verilmiştir.
 
 …
@@ -82,6 +88,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davalı vekil
 
 ## İstanbul BAM 16. HD 2022/1415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800831000)
+
 HMK 303/1 maddesinde; "Bir davaya ait şekli anlamda kesinleşmiş olan hükmün diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir." hükmü düzenlenmiştir.Dosya kapsamında bulunan İstanbul 14. Asliye Ticaret Mahkemesinin 2021/114 Esas-2021/180 Karar sayılı gerekçeli karar ve dava dilekçesinden, İstanbul 21.İcra Dairesi'nin ... Esas nolu icra dosyasına konu, ...
 Bankası Şehremini Şubesi'ne ait 26/12/2020 tarih 200.000 TL seri no 0132073 nolu ve 26/01/2021 tarih 200.000 TL seri no 0132072 nolu iki adet çekin çalındığından bahisle borçlu bulunmadığının ileri sürülerek, icra takibinin iptalinin talep edildiği, aynı davacılar tarafından bu davada da aynı çeklerin çalındığından bahisle borçlu olmadığının ileri sürüldüğü anlaşılıyorsa da, bu davada yine aynı şekilde çalındığı ancak henüz icra takibine konu edilmediği beyan edilen ...Bankası Şehremini Şubesi'ne ait 19/02/2021 tarihli 95.000 TL bedelli 0132071 seri numaralı çek yönünden de talepler ileri sürüldüğü, dava değerinin 500.000 TL olarak gösterilerek, harcın bu miktar üzerinden yatırıldığı ancak bu çeke yönelik olarak tedbir talep edilmekle birlikte neticei talebin tam anlaşılamadığı görülmekle, ilk derece mahkemesince davacı vekiline bu çeke yönelik neticei talebi açıklattırılarak, hasıl olacak sonuca göre her bir talep yönünden kesin hüküm dava şartının ayrı ayrı değerlendirilerek karar verilmesi gerekirken, önceki davada bu çekin dava konusu olmadığı gözetilmeksizin yazılı şekilde karar verilmesi yerinde görülmediğinden, davacı vekilinin istinaf başvurusunun kabulüne, mahkeme
 kararının kaldırılmasına, dosyanın Dairemizin kararında işaret edilen hususlarda yargılamaya devam edilmek üzere mahkemesine gönderilmesine karar verilmiştir.
@@ -91,6 +99,8 @@ kararının kaldırılmasına, dosyanın Dairemizin kararında işaret edilen hu
 Davacılar vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-4-6 maddesi gereğince, İSTANBUL 15. ASLİYE TİCARET MAHKEMESİ'nin 19/04/2022 tarihli 2021/153 E. - 2022/328 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/1300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782694600)
 
 İLK DERECE MAHKEMESİNİN KARARI: İstanbul 5. Asliye Ticaret Mahkemesi 01/03/2022 tarih ve 2021/827 Esas, 2022/134 Karar sayılı kararı ile; "...Dava konusu alacağın dayanağı temel işlem 4077 sayılı Kanun’un 3. maddesi kapsamında bir tüketici işlemi olduğundan tüketici işlemlerine yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevli bulunduğundan eldeki davaya bakmakla görevli mahkeme tüketici mahkemeleri görevli olacağından..." görevsizlik nedeniyle davanın usulden reddine karar verilmiştir.
 
@@ -102,6 +112,8 @@ Takip konusu senet; kambiyo senedi vasfına haiz olduğundan asliye ticaret mahk
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KABULÜNE, 2- İstanbul 5. Asliye Ticaret Mahkemesi'nin 01/03/2022 Tarihli, 2021/827 E, 2021/134 K. sayılı kararının HMK 353/1-a-3 maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2022/1242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816793000)
 
 İlk derece mahkemesince yapılan yargılama sonucunda, dava konusu çekin iptaline karar verildiği, bu iptal kararı ortadan kaldırılmadan keşideciye yeniden müracaat hakkı bulunmadığı, zira kıymetli evrakın iptaline ilişkin ilamın iptali davasında meşru hamilin davalı mı yoksa kıymetli evrakı zayi ettiğini iddia eden ilam nedeniyle hak sahibi olan dava dışı Teknosan Endüstriyel Donanım Ltd.
 
@@ -115,6 +127,8 @@ Somut olayda, dava konusu çekin lehtarı dava dışı Teknosan Endüstriyel..Lt
 
 ## Sakarya BAM 7. HD 2022/1175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782766400)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu yapılan Yapı Kredi Bankası A.Ş.
 
 …
@@ -127,6 +141,8 @@ Dosyanın incelemesinde; davacı tarafından keşide edilen 10.07.2019 keşide t
 
 ## İstanbul BAM 43. HD 2022/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815415000)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ara kararı veren ilk derece Mahkemesince eldeki talep hakkında yapılan yargılama sonunda, "Celp ve tetkik olunan ve tedbire konu çek ile ilgili tedbir kararının verildiği Dörtyol 3 Asliye Hukuk Mahkemesi'nin 2020/207 esas sayılı dosyasının incelenmesinde davanın çek iptali davası olduğu ve tedbire konu çekin 3. Kişi elinde bulunduğu anlaşıldığından işbu çek ile ilgili konusuz kalma nedeni ile karar verilmesine yer olmadığına ve bu çek yönünden ödeme yasağının devamına karar verildiği ayrıca ilk tedbir kararının da işbu dosya üzerinden verildiği görülmüş olup, mahkememiz dosyası davacısı ...
 
 …
@@ -138,6 +154,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-İhtiyati Tedbirin Kaldırılmasını İsteyen Üçüncü Kişi vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/1048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779823400)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava konusu çeki müvekkiline mal karşılığı verdiğini, çekin karşılıksız çıktığını, çekin ön yüzüne bakıldığında çek keşidecisinin Kld Danışmanlık şirketi olduğu halde keşideci imzasının Karaduman -1 Makine isimli şirket tarafından atıldığını, çekin arka yüzündeki 1.200,00 TL'lik bankanın ödemekle yükümlü olduğu kısmının Citibank İstanbul şubesince 12/05/2015 tarihinde ödendiğini, konu ile ilgili olarak Ankara C. Başsavcılığına suç duyurusunda bulunduklarını belirterek davanın usul ve esas bakımından reddine ve icra takibini sürüncemede bırakmaya yönelik kötü niyetli itirazı sebebiyle icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -152,6 +170,8 @@ Eldeki davada; ilk derece mahkemesince; taraf beyanları, Kocaeli 6. İcra Müd�
 
 ## Erzurum BAM 3. HD 2022/1016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769584200)
+
 Mahkemece yapılan yargılama sonucunda; "Tüm dosya kapsamından; Davacı ...' nın 09/04/2014 havale tarihli dilekçesi ile davalı ... Ecza Deposu aleyhine; davacı müvekkilinin Eczacı olduğunu davalının ise medikal ürünler satan bir şirket olduğunu, ancak davalı şirketin iflas aşamasında olup Ordu 3.
 
 …
@@ -165,6 +185,8 @@ Alınan bilirkişi raporu ve ek rapora göre davacı beyanları ve tüm dosya ka
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803791200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Tüm dosya kapsamı ve davacının iddiası ile dava konusu çekin davacının çek hesabına ait olduğu ve davacının işbu davayı keşideci (hesap sahibi) sıfatı ile açtığı anlaşılmıştır. (hamil sıfatı ile açmadığı anlaşılmıştır.) Mahkememizce de benimsenen birçok yerleşik Yargıtay kararında belirtildiği gibi TTK nun 651. maddesinde genel hüküm ve özel hüküm niteliğindeki TTK. nun 818/s maddesi yollamasıyla 757. maddesi uyarınca ancak hamilin zayi nedeniyle çek iptal davası açabileceği ve keşideci olan davacının dava açma (aktif husumet) ehliyeti olmadığı anlaşılmıştır.
 
@@ -193,6 +215,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1.m
 
 ## Adana BAM 9. HD 2022/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778699800)
+
 Davalı ... vekili cevap dilekçesi ile; müvekkilinin alacağına karşılık Mersin 1.İcra Müdürlüğü'nün ...
 
 …
@@ -200,6 +224,8 @@ Davalı ... vekili cevap dilekçesi ile; müvekkilinin alacağına karşılık M
 Mersin 2. Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ... Karar sayılı kararı ile; Mersin 1.Ağır Ceza Mahkemesi'nin ... Esas sayılı dosyasında birleştirilerek yapılan ceza yargılaması sonucunda "bahse konu davanın takip konusu 59.500,00.TL ve 50.000,00.TL bedelli 2 adet bono ile ilgili 02/05/2016 tarihli ... karar sayılı kararı dikkate alındığında" davacı kooperatifin borçlu olmadığı halde, o günkü kooperatifi borçlandırmak amacıyla sahte olarak ... Pazarlama ..Şti adına(lehine) 2 adet bononun tanzim edilip önceden anlaştıkları ve kooperatifle herhangi bir borç ilişkisi bulunmayan diğer sanık ...'a verilmiş olduğu şeklindeki zaman aşımına uğramış olmakla birlikte cezayı müstelzim suç olarak değerlendirme yapılıp tespit edilen fiiller sebebiyle davaya konu 2 adet senet bedelinden dolayı davacı kooperatifin davalılara Mersin 1.İcra Müdürlüğü'nün ... Esas sayılı takip dosyasından ... takip tarihi itibariyle borçlu olmadığı dava konusu bonoların bedelsiz kaldığı gerekçesi ile davanın kabulüne karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 12. HD 2022/877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779142600)
 
 ARA KARAR: Mahkemece 16/11/2021 tarihli ara kararla, İİK'nın 72/2 maddesi gereğince icra takibinden önce açılacak menfi tespit davalarında talep üzerine alacağın %15'den aşağı olmamak üzere gösterilecek teminat karşılığı icra takibinin durdurulmasına karar verilebileceğinden davanın taraflarıyla sınırlı olmak ve işbu davadan önce açılan bir icra takibi bulunmamak kaydıyla davaya konu çekler ile ilgili olarak icra takibinde bulunulmasının durdurulmasına; hasımsız olarak açılıp görülen zayi nedeniyle kıymetli evrak iptali davasına özgü ödemeden men durumunun ise bu davada söz konusu olmayacağı, yargılamaya muhtaç durumlarda veya davanın yada uyuşmazlığın esasını halleder şekilde ihtiyati tedbir kararı verilemeyeceği gerekçesiyle davaya konu çeklerin ödenmesinin yasaklanması talebinin reddine karar verilmiştir. Kararın davacı vekilince istinaf üzerinde Dairemizin 31/12/2021 tarihli kararı ile mahkemenin 16/11/2021 tarihli ara kararının kaldırılmasına, davanın tarafları ile sınırlı olmak üzere; ...
 Bankası Soğanlı Bahçelievler Şubesine ait 20/11/2021 tarih, ... nolu, 100.000-USD bedelli çek ibraz edildiğinden bu çek hakkında bir karar verilmesine yer olmadığına, ancak çekin icra takibine konu edilmemesine; davacının ihtiyati tedbir talebinin kabulü ile davaya konu 25/12/2021 tarih, ... nolu, 126.000-USD bedelli, 19/03/2022 tarih ve ... nolu 100.000-USD bedelli, 11/12/2021 tarih ve ... nolu 912.000-TL bedelli çeklerin ibraz eden karşı yana ödenmemesi ve işbu davanın açıldığı 15/11/2021 tarihinden önce açılan bir icra takibi de bulunmamak kaydı ile talebe konu çeklerden dolayı davalı tarafından davacı aleyhine icra takibi yapılmasının tedbiren durdurulmasına, ancak işbu tedbir ve yasağın dava dışı 3.kişiler yönünden ise geçerli bulunmamasına karar verilmiştir.

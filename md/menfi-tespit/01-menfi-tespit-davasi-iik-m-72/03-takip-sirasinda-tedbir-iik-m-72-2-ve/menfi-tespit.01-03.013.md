@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184213300)
+
 Davalı vekili cevap dilekçesinde özetle; davacı ile aralarında süregelen bir ticari ilişki bulunduğunu, bu ticari ilişki çerçevesinde iplik alım satımı gerçekleştiğini, davacı yanın uyuşmazlığa konu 08/10/2022, 10/10/2022, 11/10/2022 fatura tarihli malların sevkiyatından tam 17 gün sonraya tekabül eden 27/10/2022 tarihinde satılan ipliklerde ayıp niteliğinde lekelenmeler olduğunu ileri sürerek borcunu ödemekten imtina ettiğini, yine de ispat külfetini yerine getirmek maksadıyla İstanbul teknik Üniversitesi Tekstil Teknolojileri ve Tasarımı Fakültesi Tekstil ve Konfeksiyon Kalite Kontrol ve Araştırma Laboratuvarı'ndan söz konusu örnek kumaştan inceleme yapılmasını ve hatanın kaynağının belirlenmesi için başvuruda bulunduğunu, müvekkilinin başvurusu üzerine düzenlenen 14/11/2022 tarihli 1. raporun özeti itibariyle "kumaştaki hataların birden çok iplik üzerinde damlama sonucu lekeleme" ve "hatanın örme ve sonrası işlemlerden kaynaklandığı" yönünde olduğu, rapor sonrası dahi davacının ikna olmadığını ve kendisinin de yine İTÜ laboratuvarlarına 21/11/2022 tarihinde aynı kumaş ve uyuşmazlık için başvuruda bulunduğunu, davacı yanın başvurusu üzerine 07/12/2022 tarihinde verilen raporun
 özetinin ise: "laboratuvarımızda 2.5 g/L yağ sökücü ile 60 derecede yapılan yıkama neticesinde kumaştaki lekelerin çıktığı tespit edilmiştir." yönünde olmakla "hatanın boya terbiye ve sonrası işlemlerden kaynaklandığı kanaatine varıldığının beyan edildiğini, sonrasında tarafların ek rapor talebinde bulunduğu, ortak düzenlenen ek raporda hatanın kumaştan kaynaklandığının tespit edildiğini, hatanın boya terbiye işlemleri sırasında gerçekleştiğini, boya terbiye işlemlerinin iplik değil kumaşa uygulandığını, ayıp/lekelenmenin davacının hatalı işlemleri sonucu ortaya çıktığını, taraflar arasında anlaşma olmaksızın yahut davacı tarafından hatanın müvekkiline ait olduğu ispatlanmaksızın düzenlenen reklamasyon faturasının gerçeğe aykırı olduğunu ve tek başına ayıbı kanıtlamaya yeterli olmadığını, davacının davalı tarafından düzenlenen e-faturalara itiraz etmediğini, Türk Ticaret Kanunu'nun 21. maddesinin ikinci fıkrasına göre faturayı alan kişinin aldığı tarihten itibaren 8 gün içinde herhangi bir itirazının olmaması halinde bu durumun faturayı kabul etmek anlamına geleceğini beyanla haksız ve mesnetsiz işbu davanın reddi ile müvekkilinin alacaklı olduğunun tespitine, Bakırköy 4.
 
@@ -51,6 +53,8 @@ Kanun koyucu, ihtiyati tedbir hakkında karar verecek olan hakime geniş bir tak
 
 ## İstanbul BAM 13. HD 2025/1730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180271700)
+
 Davacı vekili dava dilekçesi ile;Müvekkil şirketin, davalılardan ... ... Teks. San. ve Tic.
 
 …
@@ -75,6 +79,8 @@ A-Davalı... A.Ş.'nin istinaf başvurusunun KABULÜ ile; İstanbul 7. Asliye Ti
 
 ## Adana BAM 3. HD 2025/1681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154497000)
+
 Dava, davalı tarafından davacı aleyhine başlatılan icra takibi nedeniyle borçlu olmadığının tespitine ve icra takibinin tedbiren durdurulması istemine ilişkindir.
 
 …
@@ -82,6 +88,8 @@ Dava, davalı tarafından davacı aleyhine başlatılan icra takibi nedeniyle bo
 Buna göre dosyamız davacısı tarafından hakkında açılan icra takibinden sonra açılan menfi tespit davasında devam etmekte olan icra dosyasındaki yatırılacak olan paranın davalı alacaklıya ödenmesinin engellenmesi niteliğinde ihtiyati tedbir talep etme hakkı bulunmaktadır. Eldeki dosyaya baktığımızda davalı tarafından başlatılan takip talebinde belirtilen takip senetlerine ilişkin olarak dosyada yaklaşık ispata yarar delil bulunmadığı, alacak talebinde bulunan davalının alacağını hiçbir sebebe dayandırmadığını anlaşılmakla, davacının ihtiyati tedbir isteminin kabulü ile Mersin 4. İcra Müdürlüğünün ... Esas sayılı dosyasında takip çıkış miktarı olan 800.000,00 TL miktarın %15 tutarında nakit teminatın yada kesin banka teminat mektubunun mahkeme veznesine depo edilmesi kaydı ile icra veznesine girecek olan paranın alacaklıya ödenmesinin tedbiren durdurulmasına karar verilmesi gerekirken yazılı şekilde karar verilmesi hatalı olmuştur. Bu yönü ile davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar vermek gerekmiştir.
 
 ## İzmir BAM 13. HD 2025/1661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169050700)
 
 Mahkemece; talep edenin iş yerine ait 0700674588 tesisat numaralı elektrik aboneliğine ilişkin elektrik enerjisinin kesilmemesi, kesilmiş ise elektrik enerjisinin yeniden sağlanması yönünde ihtiyati tedbir talebinin teminat karşılığı kabulü ile; kararın tedbir isteyen tarafa tefhim veya tebliğinden itibaren 1 hafta içinde, uyuşmazlığa konu fatura bedeli olan 1.656.461,93TL'lik tutarın takdiren % 20'si oranında hesaplanan 331.292,39 TL teminatın mahkememiz veznesine yatırılması veya aynı bedelde kesin ve süresiz banka teminat mektubunun mahkememize sunulması ve talep edilmesi halinde, tedbir kararının infazı için... Anonim Şirketi'ne müzekkere yazılmasına dair karar verilmiştir.
 
@@ -104,6 +112,8 @@ Davacı vekilinin istinaf isteminin sair istinaf sebepleri incelenmeksizin KABUL
 
 ## İstanbul BAM 16. HD 2025/1626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187046100)
+
 G E R E K Ç E : Dava, icra takibinden sonra açılan, imza inkarına dayalı borçsuzluğun tespiti davasıdır.Dairemizin önüne gelen uyuşmazlık ise, davacının ihtiyati tedbir talebine ilişkindir.
 Mahkemece ihtiyati tedbir talebinin kısmen kabulüne, %20 teminat karşılığında icra dosyasına yatırılacak paranın alacaklıya ödenmemesine dair ihtiyati tedbir kararı verilmiş, karara karşı davacı vekili tarafından istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Her ne kadar davacı vekili, icra takibinin durdurulması yönünde tedbir kararı verilmesi gerektiğini belirterek istinaf talebinde bulunmuşsa da, İİK’nın 72/3. maddesi uyarınca icra takibinden sonra açılan menfi tespit davasında takibin durdurulmasına dair ihtiyati tedbir kararı verilemez.Yine davacı vekili müvekkilinin mali durumu nedeniyle teminat yatıramayacak halde olduğundan teminatsız veya teminat adli yardımdan karşılanacak şekilde tedbir kararı verilmesini talep etmişse de, davacının adli yardım talebinin Mahkemece reddedildiği, bu karara yaptığı itiraz da reddedilmekle kararın kesinleştiği, bu nedenle teminatın adli yardımdan karşılanmasına dair karar verilemeyeceği gibi, İİK’nın 72/3. maddesinde, alacağın %15’inden aşağı olmamak üzere gösterilecek teminat karşılığında icra veznesindeki
 paranın alacaklıya verilmemesine dair tedbir kararı verilebileceği belirtildiğinden, teminatsız olarak tedbir kararı da verilemeyeceğinden, davacı vekilinin istinaf talebi kabul edilmemiştir.
@@ -113,6 +123,8 @@ paranın alacaklıya verilmemesine dair tedbir kararı verilebileceği belirtild
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2025/1615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154320800)
 
 Maddeye göre yapılması gerekirken İİK 97.maddeye göre yapılmasından dolayı tarafımızca İstanbul 7.İcra Hukuk Mahkemesi 2022/380 esas sayılı icra muamelesini şikayet yoluna gidildiğini, 24/05/2022 tarihinde açtığımız istihkak davası uyarınca sayın mahkeme tarafından söz konusu mallar hakkında verilmiş bir tedbir kararı olmadığı için davalı tarafın müvekkili şirket üzerinde baskı kurmak amacıyla kötü niyetli bir şekilde hareket ederek tedbir kararını beklemeden davanın açıldığı ertesi gün 25/05/2022 tarihinde tekrardan müvekkil şirketin söz konusu iş yerine hacze geldiğini, alacaklı tarafından müvekkil şirketin iş yerine daha önce 2 kez hacze gelinmiş ve malları muhafaza altına alındığını, alacaklı taraf 25/05/2022 tarihinde 3.kez müvekkil şirketin iş yerine hacze geldiğini, ala müvekkilinin cebri icra tehdidi altında borçlusu olmadığı bir borcu ödemeyi kabul ettiğini, haciz işleminin ardından 26/05/2022 tarihinde İstanbul 2.İcra Hukuk Mahkemesi tarafından ''asıl alacağın %25'i oranında nakdi teminatın veya muteber banka teminat mektubunun icra dosyasına depo edilmesi halinde, takibin mahcuz mallar yönünden karar verilinceye kadar tedbiren durdurulmasına'' karar verildiğini,
 müvekkili şirketin 24/05/2022 tarihinde istihkak davası açtığını, karşı taraf 25/05/2022 tarihinde müvekkili şirketin iş yerine hacze geldiğini, bu sebeple karşı tarafın baskıları sonucunda mahkeme tarafından 26/05/2022 tarihinde söz konusu mallar için verilen tedbir kararı hukuki olarak anlamını yitirdiği müvekkili lehine hiçbir fayda sağlamadığını, bu nedenlerle, davacı müvekkil cebri icra tehdidi altında olduğundan; hiçbir sebep şekil ve surette borcun kabulü anlamına gelmemek kaydıyla ve davacı müvekkilin gerek alacaklı görünene, gerekse diğer borçlulara karşı yasaya aykırı talep/ işlemlere ilişkin şikayet ve tazminat ile icranın iadesi, istirdat (geri alma), menfi tespit, rücu da dahil olmak üzere diğer ve fazlaya ilişkin her türlü hak, ve talep ve alacakları saklı kalmak kaydıyla 25/05/2022 tarihinde 313.500,00 TL tutarında borç ödenmek zorunda kalındığını, davacı müvekkil icra tehdidi altında borçlusu olmadığı icra takibi dosyasından mallarının üzerine haciz konulması, müvekkil şirketin ticari itibarının zedelenmesi ve çalışmalarının olumsuz etkilenmesi nedeniyle davalı şirkete hiçbir şekil ve surette borcu olmamasına rağmen icra dosyası borcu ödenmek zorunda kalındığını,
@@ -148,6 +160,8 @@ Yine İİK 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit dava
 
 ## İstanbul BAM 44. HD 2025/1381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182886800)
+
 Davacı vekili dava dilekçesinde özetle; İstanbul 18.Asliye Ticaret Mahkemesi'nin 2024 D.İş ,2024/561 sayılı kararı ile alınmış olan ihtiyati tedbirin devamına karar verilmesini ve dava sürecinin sonuna kadar teminatsız olarak İstanbul Anadolu 6.İcra Müdürlüğü'nün ... Es.sayılı dosyasının icra takibin durdurulmasına karar verilmesini talep etmiştir.
 
 …
@@ -173,6 +187,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 28/05/20
 
 ## İstanbul BAM 44. HD 2025/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182874800)
+
 İstanbul Bölge Adliye Mahkemesi 16. H.D. 2021/962 E.-2021/1418 K. Sayılı 08.07.2021 tarihli kararında belirtildiği üzere Menfi Tespit Davalarında her durumda, teminat karşılığında tedbir kararı verilemeyeceğinin öngörüldüğü; ayrıca İhtiyati tedbirin şartları, tedbir talebi , ihtiyati tedbir kararında bulunması zorunlu olan hususlar ve diğer hususların Hukuk Muhakemeleri Kanununda düzenlendiği;
 
 …
@@ -180,6 +196,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 28/05/20
 Usûl ve yasaya uygun Bakırköy 3. Asliye Ticaret Mahkemesi'nin 05/12/2022 tarih ve 2021/767 E., 2022/1194 K. sayılı kararına karşı davalı ... ... Tekstil Sanayi Ticaret Limited Şirketi vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183630400)
 
 Mahkemece ihtiyati tedbir talebinin kabulüne karar verilmiştir.
 

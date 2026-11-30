@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2017/3248 E., 2022/2891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831693300)
+
 Davacı tarafından, Erzincan 59. Top. Eğt.
 
 …
@@ -40,6 +42,8 @@ Temyize konu (Kapatılan) Askeri Yüksek idare Mahkemesi … Daire Başkanlığ�
 
 ## Danıştay 10. D. 2021/2816 E., 2022/2859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854350500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Adli Tıp Kurumunun … tarih ve … karar numaralı raporunda, davacıda meydana gelen sol hemiparezinin ameliyatın komplikasyonu olarak nitelendirildiği, davacıya uygulanan tıbbi müdahalede hizmet kusuru bulunduğunun ve davacının geçirdiği ameliyat sonrası oluşan zararın bu kusura bağlı olarak meydana geldiğinin ortaya konulamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ KARŞI_TARAFIN_SAVUNMALARI : Davalı idare tarafından, Adli Tıp Kurumundan rap
 2\. ... İdare Mahkemesinin davanın reddine ilişkin kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…
 
 ## Danıştay 10. D. 2019/6943 E., 2022/2847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857180500)
 
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumunca hazırlanan raporda, bebeğin ölümü nedeniyle ilgili hekimlere atfedilebilecek bir kusurun bulunmadığı yönünde görüş bildirildiğinden, olayda davalı idarelerin hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -72,6 +78,8 @@ Davanın reddi yolundaki temyize konu …. İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/7093 E., 2022/2796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941934100)
+
 3.2.5. maddesinin ilk cümlesi bakımından; hasta tarafından eczaneye ibraz edilen ve ödemeye esas olan tüm belgelerin fatura ekinde teslim edilmesi gerektiği, reçete işlemlerine ilişkin olarak saklanması gereken tek evrakın hasta işlem formu olduğu, bu formun kağıt veya bilgisayar ortamında saklanabildiği, bu formun saklanmasının eczacıların muhtemel maddi kayıpları için ikinci bir garanti teşkil ettiği, …
 
 3.2.9. maddesi, 4.2.6. maddesi, 4.3.5. maddesinin (f) bendi, 5.2.3. maddesi, 6.2.2. maddesi bakımından; Türkiye İlaç ve Tıbbi Cihaz Kurumunca ürün takip sisteminden ürün takibinin henüz yapılamadığı, ilaç takip sistemi ile her bir kutu ilacın üretimden son kullanıcıya kadar izlenebildiği, bu sayede eczane kanalı ile hastalara ulaşan ilaçlarda sahtecilik şüphesi bulunmadığı, ancak tıbbi malzemeler için böyle bir düzenleme olmadığı, satılan ürünlere yönelik sahtecilik şüphesinin ortadan kaldırılabilmesi için, satılan ürünün üretici ya da distribütör firması tarafından eczanenin satış bayisi olarak tescillenmesi gerektiği, bayilik onayı bulunmasının hasta sağlığı ve ürün güvenliği açısından önem arz ettiği, …
@@ -79,6 +87,8 @@ Davanın reddi yolundaki temyize konu …. İdare Mahkemesinin … tarih ve E:�
 4.2.3. maddesi bakımından; dava konusu düzenlemenin esasının Sağlık Uygulama Tebliğine dayandığı, Sosyal Güvenlik Kurumu Başkanlığı tarafından değerlendirilmesinin uygun olacağı, …
 
 ## Danıştay 10. D. 2019/5446 E., 2022/2711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856720900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 1.
 
@@ -91,6 +101,8 @@ Davanın reddi yolundaki temyize konu …. İdare Mahkemesinin … tarih ve E:�
 Anılan kararın, İdare Mahkemesi kararının, manevi tazminat isteminin kısmen kabulüne, kısmen reddine yönelik kısmına karşı yapılan istinaf başvurularının reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/5477 E., 2022/2710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850509800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dava konusu olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması amacıyla ceza soruşturması kapsamında Adli Tıp Kurumu 1.
 
@@ -112,6 +124,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2017/2458 E., 2022/2695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825971600)
+
 İlk Derece Mahkemesi kararının özeti: (Kapatılan) Askeri Yüksek İdare Mahkemesi …
 Dairesince; olayın hizmetin ifası sırasında meydana gelmiş olması nedeniyle olay ile hizmet arasında illiyet bağı bulunduğu ve davacının zararının kusursuz sorumluluk ilkesi gereğince tazmini gerektiği, davacının olayın meydana gelmesinde herhangi bir kusuru bulunmadığı, davacının olay sebebiyle maruz kaldığı meslekte kazanma gücü kayıp oranının belirlenmesi için sevk edildiği GATA Adli Tıp Başkanlığı'nca düzenlenen … tarih ve … sayılı raporda, %32,2 oranında meslekte kazanma gücü kaybettiğinin belirlendiği, Mahkemelerince yaptırılan aktüerya bilirkişisi incelemesi sonucu hazırlanan bilirkişi raporunda, davacının çalışma gücü kaybı nedeniyle uğramış olduğu maddi zarar toplamının 8.757,00 TL olarak hesaplandığı ve raporun hükme esas alınabilecek nitelikte olduğu gerekçesiyle davanın kısmen kabulüne, kısmen reddine, 8.757,00 TL maddi tazminatın Sosyal Güvenlik Kurumu tarafından maaş bağlandığı 15/04/2014 tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine, fazlaya ilişkin maddi tazminat talebinin reddine, davacının çektiği acı ve ıstıraplara karşılık olarak 40.000,00 TL manevi tazminatın olay tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar
 verilmiştir.
@@ -126,6 +140,8 @@ Davanın kısmen kabulü, kısmen reddi yolundaki (Kapatılan) Askeri Yüksek İ
 
 ## Danıştay 8. D. 2020/4432 E., 2022/2622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789476500)
+
 İlk Derece Mahkemesi kararının özeti: ..... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Ankara Şehir Hastanesi'nce düzenlenen sağlık kurulu raporuna göre, Polis Meslek Eğitim Merkezi öğrencisi olmasını engelleyen herhangi bir durumu bulunmadığı anlaşılan davacının, Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinin Ek:3-9-A maddesi uyarınca ilişiğinin kesilmesine ilişkin dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -138,6 +154,8 @@ Davanın kısmen kabulü, kısmen reddi yolundaki (Kapatılan) Askeri Yüksek İ
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6851 E., 2022/2569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848797100)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; hizmet kusurunun tespiti açısından Uludağ Üniversitesi Tıp Fakültesinden alınan rapor ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesi neticesinde, davalı idareye bağlı sağlık kuruluşunda görevli sağlık personelinin davacıların yakınına gerekli takip ve tedavilerini yapmakta özensiz ve dikkatsiz davranması ve hastayı tam olarak iyileşmeden taburcu etmesi nedeniyle olayda davalı idarenin hizmet kusuru ve tazmin sorumluluğu bulunduğu, davacıların yakınının vefatı neticesinde uğranılan destekten yoksun kalma zararının tespiti için alınan bilirkişi raporunun hükme esas alınabilir nitelikte görüldüğü gerekçesiyle maddi tazminat isteminin kabulü ile eş … için 91.627,05 TL, kızı … için 19.515,77 TL, oğlu …için 28.873,90 TL olmak üzere toplam 140.016,72 TL maddi tazminatın ödenmesine, manevi tazminat istemlerinin kısmen kabulü ile her bir davacı için 50.000,00 TL olmak üzere toplam 150.000,00 TL manevi tazminatın davacılara ödenmesine, hükmedilen toplam 290.016,72 TL maddi tazminatın 180.000,00 TL'lik kısmının …
 Asliye Hukuk Mahkemesindeki dava tarihi olan 18/12/2013 tarihinden itibaren, 110.016,72 TL'lik kısmının ise miktar artırım tarihi olan 25/11/2015 tarihinden itibaren hesaplanacak yasal faiz işletilmesine, fazlaya ilişkin manevi tazminat ve faiz isteminin ise reddine karar verilmiştir.
@@ -158,6 +176,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu … İdare Mah
 
 ## Danıştay 10. D. 2017/2857 E., 2022/2547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823045400)
+
 İlk Derece Mahkemesi kararının özeti:
 (Kapatılan) Askeri Yüksek İdare Mahkemesince; davacının dava konusu olay nedeniyle vücudunun üç ayrı bölgesinden yaralandığını iddia ettiği, bu kapsamda işitme kaybına uğradığını, dizinden ve omuz bölgesinden yaralandığını söylediği, olaydan sonra işitme kaybı ve omuz bölgesinden yaralanmasına ilişkin muayene ve kayıtların bulunduğu, ancak dizindeki rahatsızlıkla ilgili olarak 18/06/2012 tarihinde yapılan muayenesine kadar bir beyanı olmadığı gibi kayıtlarda bu yönde bir bilgi de bulunmadığı, öte yandan davacının yaralanmasına ilişkin düzenlenen ve Tugay Komutanınca da onaylanan 16/12/2011 tarihli olay tutanağında da davacının dizinde rahatsızlık bulunduğuna ilişkin bir hususun belirtilmediği, ancak işitme kaybının bulunduğunun belirtildiği, davacının dizindeki rahatsızlığı konusunda bilgisi olduğunu söylediği Tabip Yüzbaşı ...'nun yazılı beyanında bu hususu doğrulayacak bir ifade kullanılmadığı, dolayısıyla davacının dizindeki rahatsızlığın 17/08/2011 tarihindeki görev sırasında maruz kaldığı saldırıdan kaynaklandığı konusunda bir kanaat edinilemediği, davacının kulağındaki rahatsızlık nedeniyle olaydan sonra muayene ve tedavilerinin yapıldığı, bu kapsamda ...
 Hastanesinin .... tarihli raporunda rahatsızlığa ilişkin kesin tanı konularak 6 ay süre ile odyolojik test takibi önerildiği ve GATA Adli Tıp Ana Bilim Dalı Başkanlığınca düzenlenen raporda da davacının rahatsızlığına ilişkin tanının teyit edildiği, hatta bu rahatsızlığına binaen kendisine Milli Savunma Bakanlığı Nakdi Tazminat Komisyonunun 13/04/2012 tarih ve 2012/143 sayılı kararı ile 9.431,65 TL nakdi tazminat ödenmesine karar verildiğinin anlaşıldığı, her ne kadar davacı, kulağındaki rahatsızlığının tespitine ilişkin birbirini teyit eden kesin tıbbi raporlardan sonra, yaklaşık 6 aylık sürelerde birkaç kez odyoloik test yaptırmış ise de, bu testlerin davacının bilinen rahatsızlığının varlığını tespite yönelik olduğu, herhangi bir tedavi içermediği, zira davacının olayın meydana geldiği tarihten dava açılma tarihine kadar odyolojik test dışında kulağına yönelik herhangi bir tedavi görmediği, kaldı ki davacı hakkında GATA Sağlık Kurulunca düzenlenen 13/03/2014 tarihli raporda da kulak rahatsızlığına ilişkin yine aynı tanının konulduğu, bu geçen süreçte davacının rahatsızlığına tanı koyma veya söz konusu rahatsızlığı nedeniyle TSK'da görev yapıp yapamayacağının tespiti için ayrı
@@ -168,6 +188,8 @@ bir tedavi, hava değişimi, istirahat vb. uygulamaların da yapılmadığı, bu
 Davanın süre aşımı yönünden reddine ilişkin (Kapatılan) Askeri Yüksek İdare Mahkemesi ... Dairesinin ... tarih ve E:..., K:.... sayılı temyize konu kararının (... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının) BOZULMASINA …
 
 ## Danıştay 10. D. 2019/8160 E., 2022/2302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856481600)
 
 Davacı tarafından, üremeye yardımcı tedavi (ÜYTE) merkezlerinde laboratuvar sorumlusu olabilmek için sertifikalı eğitim programına katılmak isteyen biyologların doktora yapmalarının zorunlu kılındığı, evvelki düzenlemelerde yüksek lisans şartı yeterli iken hiçbir geçiş hükmüne yer verilmeden doktora şartının getirilmesinin hukuki öngörülebilirlik ilkesini ihlal ettiği, önceki düzenlemeye güvenerek birçok biyoloğun üniversitelerin Klinik Embriyoloji Anabilim Dalı’nda yüksek lisansa başladıkları veya tamamladıkları, bunların haklı beklentilerinin ihlal edildiği, hiçbir geçiş süreci öngörülmeden getirilen doktora şartının telafisi imkânsız zararlara sebebiyet vereceği, bu düzenleme sonrası biyologların doktora şartını tamamlamadan ÜYTE merkezlerinde çalışamayacağı, düzenleme ile çalışma koşullarına ek şartlar getirildiği iddia edilerek anılan düzenlemede yer alan ''tıp fakültelerinin histoloji ve embriyoloji anabilim dalında doktora programını tamamlamış olan'' koşulunun biyolog ve veteriner hekimler yönünden iptali istenilmektedir.
 
@@ -182,11 +204,15 @@ Açıklanan nedenlerle, dava konusu düzenlemede önceki düzenlemeler sebebiyle
 
 ## Danıştay 10. D. 2019/9998 E., 2022/2295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943341100)
+
 DAVACININ_İDDİALARI :
 Davacı tarafından, dava konusu Genelgeyle, ülkemizdeki muayenehaneler de dahil olmak üzere bütün özel ve kamu sağlık kuruluşlarında hekim ve diş hekimlerinin yazacakları her türlü reçetenin Sağlık Bakanlığı tarafından oluşturulan merkezi bilgisayar programında elektronik ortamda düzenlenmesi ve yazılması gerektiğinin şart koşulduğu, mevzuatımızda, buna yönelik yasal bir kural bulunmadığı, kanunun yetki vermediği bir hususta düzenlenen ve hasta ile hekimi açıkça mağdur edici nitelik taşıyan dava konusu Genelge'nin usul ve hukuka aykırı olduğu, merkezi bir program üzerinden reçete yazılmasının istenmesinin, son derece hassas bir konu olan "kişisel verilerin işlenmesi" niteliğinde olduğu, hastanın muvafakati alınmaksızın e-reçete ile yazılan hastalığın tanısı ve ilaca ilişkin bilgilerin kaydedilmesinin Genelge ile düzenlenmesinin hukuka aykırı olduğu, dava konusu Genelge ile uygulanması zorunlu kılınan işlemlerin, hastanın tedaviden kaçınmasına sebep olabileceği gibi, sistemin arıza vermesi halinde sorumluluk altına girmek istemeyecek olan hekimin de tedavi etme ödevinde çekincelere ve aksamalara sebebiyet vereceği, zorunlu kılınan e-reçete sisteminin sadece eczacılara kolaylık
 sağlayacağı, doktorlar için hiçbir avantajının olmadığı, aksine doktorların iş yükünü artıracak bir durum olduğu, çünkü sisteme tek tek ilaçları ve tanıları girmenin vakit alacak bir uygulama olduğu, düzenlemenin, hekimlik gibi kutsal bir mesleği sanal hale getireceği, hasta muayene etmeden, hastayı dahi görmeden sistem üzerinden reçete yazılmasına ve malpraktise sebep olacağı, ülkemizde özellikle acil servislerin yoğunluğu karşısında ve hastanın klinik tablosunun sürat gerektirdiği hallerde dahi e-reçete yazılmasının zorunlu kılınmasının hizmet gereklerine aykırı olduğu, e-reçete sistemi zorunluluğu ile doktorun şifresini öğrenen herkesin kolayca istediği reçeteyi yazabileceği ve tüm sorumluluğun hiçbir şeyden haberdar olmasa dahi doktora ait olacağı, bu açıdan imza ve gerçek el yazısının çok daha güvenilir olduğu, e-reçete sisteminin zorunlu değil ihtiyari olması gerektiği, bu nedenlerle dava konusu düzenlemenin iptali gerektiği iddia edilmektedir.
 
 ## Danıştay 10. D. 2019/7069 E., 2022/2291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943295700)
 
 DAVANIN_KONUSU : Davacılar tarafından, çocukları ... için "..." isimli ilacın kullanılması talebiyle yapılan başvurunun Türkiye İlaç ve Tıbbi Cihaz Kurumunca reddine ilişkin 21/12/2017 tarihli işlem ile 05/07/2017 tarih ve 30115 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğin 1. maddesiyle 24/03/2013 tarih ve 28597 sayılı Resmî Gazete’de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğine eklenen 4.2.49 numaralı maddenin iptali istenilmektedir.
 
@@ -196,6 +222,8 @@ makalede SMA hastalığının her tipinde Nusinersen etkin maddeli ilaç kullan�
 (Nusinersen) isimli ilacın Tip-2 hastalarınca da kullanılmasına izin verildiği ve devlet tarafından karşılandığı, hastalığın en ağır şekli olan Tip-1'in tedavisinde kullanılan ilacın hastalığın bir kademe daha hafif şekli olan Tip-2 hastalarında kullanılmasının hastaya evleviyetle fayda sağlayacağı; ...'in hekimlerinin, hastalığın tedavisi ve hastalarının selameti için gerekli olan ilaç ve diğer tıbbi malzeme ile tedavi biçimini belirlemek ile reçete etmek yetkisinin bulunduğu; davaya konu idari işlemler ile, ilacın alınmaması halinde hızlı bir şekilde motor fonksiyonlarını kullanma yeteneğini yitirmesine, mental gelişiminin durmasına, hareket edemez, beslenemez ve destek olmadan soluk alamaz hale gelmesine, dolayısıyla da engelli olmasına ya da ölmesine neden olabilecek ciddi bir hastalığa sahip ...’in tedavi şansının elinden alındığı ve yaşamının tehlikeye atıldığı, dava konusu işlemlerin iptaline karar verilmesi gerektiği iddia edilmektedir.
 
 ## Danıştay 10. D. 2019/11270 E., 2022/2245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823963400)
 
 Bu durumda, İdare Mahkemesince; öncelikle davacının tedavi süreci ile ilgili tüm bilgi belgelerin davacıdan ve ilgili hastaneden ara kararı ile istenilmesi, davacının celbini talep ettiği .... İdare Mahkemesinin E:... sayılı dosyasından ilgili bilgi ve belgelerin dava dosyasına aktarılması için .... İdare Mahkemesine yazı yazılması, ayrıca davacının çalışma gücü kaybı oranını gösteren detaylı sağlık raporunun temin edilebilmesi için Adli Tıp Kurumu'na sevk edilmesi gerektiği, davacının sağlık durumunu gösterir tüm bu bilgi ve belgeler ile hükme esas alınabilir nitelikte görülmesi halinde Adli Tıp Kurumu raporunun birlikte değerlendirilmesi suretiyle maddi tazminat kalemlerinden kazanç ve güç (efor) kaybı konusunda bir karar verilmesi gerekmektedir.
 

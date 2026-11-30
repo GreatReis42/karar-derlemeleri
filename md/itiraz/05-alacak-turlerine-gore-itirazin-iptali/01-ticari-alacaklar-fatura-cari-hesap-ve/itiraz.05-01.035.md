@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152172200)
+
 Buna göre, vakıf üniversiteleri, kazanç amacı olmamak şartı ile mali ve idari konular dışında akademik çalışmalar, öğretim elemanlarının sağlanması ve güvenlik yönlerinden Devlet eliyle kurulan yükseköğretim kurumları için Anayasa'da belirtilen hükümlere tabi olarak,Yükseköğretim Kurulunun görüş ve önerisi üzerine kanunla, tüzelkişiliği haiz olmak üzere kurulmakta olup; bu tüzel kişiliğin de, gerek 2809 sayılı Kanun hükümleri ve gerekse Anayasa Mahkemesi kararları uyarınca kamu tüzel kişiliği niteliğinde olduğu tartışmasızdır. (Yargıtay Hukuk Genel Kurulu'nun 13/05/2015 Tarihli, 2014/13-566 Esas ve 2015/1339 Karar sayılı kararı)Türk Ticaret Kanunu'nun 4. maddesinde; tacir olan her iki tarafın ticari işletmesiyle ilgili hususlardan doğan hukuk davaları nispi ticari dava olarak tanımlandıktan sonra, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalar belirlenmiş ve son olarak yalnızca bir tarafın ticari işletmesini ilgilendirmesi koşulu ile havale, vedia ve fikri haklara ilişkin davaların da ticari dava olduğu kabul edilmiştir.
 TTK'nın 5. maddesinde "Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir" hükmü getirilerek görev hususunun kapsamı düzenlenmiştir. HMK'nın 114/1-c maddesi uyarınca mahkemenin görevli olması dava şartı niteliğinde olup, bu husus mahkemece davanın her aşamasında re'sen dikkate alınmalı, dava şartının bulunmaması halinde HMK'nın 115/2. maddesi uyarınca davanın usulden reddine karar verilmelidir.Taraflar arasındaki uyuşmazlık, davacı tarafından ... Üniversitesi adına düzenlenen mal alım satımına ilişkin faturalardan kaynaklanmaktadır. Takip ... Üniversitesi İktisadi İşletmesi adına başlatılmıştır. İtirazın iptali davaları icra takibine sıkı sıkıya bağlı davalardan olup, icra takibinde borçlu ve takibe itiraz eden kim ise davanın ona karşı açılması gerekir. İtirazın iptali davasında Mahkemece HMK'nın 124. maddesi uyarınca takibin tarafının değiştirilmesi mümkün değildir.
 
@@ -31,6 +33,8 @@ Bir davada HMK'nın 124. maddesi uyarınca taraf değişikliği yapılması hali
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun KABULÜ ile;İstanbul 15. Asliye Ticaret Mahkemesi'nin 24/05/2022 Tarihli, 2020/322 Esas ve 2022/423 Karar sayılı kararının HMK'nın 353/1-a4 ve 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2025/843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151938000)
 
 Davacı vekili dava dilekçesinde özetle ; Müvekkilinin tamir ve parça hizmeti veren ... isimli işletmenin sahibi olduğunu, davalı şirketin, bozulan, arızalan araçlarını müvekkiline ait işletmede tamir ettirdiklerini, taraflar arasında süreklilik arz eden bir ticaret söz konusu olduğunu, taraflar arasında cari hesap bulunduğunu, son aşamada davalı şirketin müvekkiline olan 19.997,31-TL borcu ödemediğini, ödenmeyen borçtan dolayı davalı tarafa İzmir 13. İcra Müdürlüğünün 2019/9271 sayılı dosyası ile takip başlatıldığını, davalının iş bu takibe haksız olarak itiraz ettiğini, açıkladığı nedenlerle İzmir 13. İcra Müdürlüğünün 2019/9271 sayılı dosyasında borçlunun haksız itirazın iptaline, takibin devamına, haksız itiraz eden borçlunun %20’den az olmamak üzere icra inkar tazminatına ödemesine, yargılama gideri ile vekalet ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -52,6 +56,8 @@ Somut olayda; davacı yüklenici ile davalı iş sahibi arasında araç bakım v
 
 ## İstanbul BAM 45. HD 2025/839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159436600)
+
 Dava, davalı aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -67,6 +73,8 @@ LTD şirketinin unvanının yazılı olduğu , icra takibinin ve davanın ise da
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun sair istinaf sebepler incelenmeksizin KABULÜ ile İstanbul 10. Asliye Ticaret Mahkemesi'nin 2023/594 E. 2025/7 K. sayılı 07/01/2025 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2025/827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175800700)
 
 Davalı-karşı davacı vekili cevap dilekçesinde özetle; Takibe konu faturanın müvekkili tarafından kabul edilmediğini, bu faturanın müvekkiline tebliğ edilmediğini, müvekkilinin davacıya yurtdışı siparişi için yıkanmak üzere teslim ettiği ürünlerin davacının hatalı işlemi sonucunda bozulduğunu, yapılan işlemin ayıplı olduğunu, ekonomik değeri olmadığı gibi, ürünün bozulmasına ve müvekkilinin hatalı ürün nedeniyle zarara uğramasına neden olduğunu, taraflar arasındaki mail yazışmalarında görüleceği üzere davacının esasen ayıplı hizmet yaptığını kabul ettiğini ve müvekkiline bu nedenle %50 indirim yapmayı teklif ettiğini ancak davacının ayıplı hizmetinin müvekkilince kabul edilmediğini belirterek, asıl davanın reddini talep etmiştir.
 
@@ -89,6 +97,8 @@ Taraflar arasında kot yıkama işini konu alan sözlü eser sözleşmesi ilişk
 
 ## Adana BAM 17. HD 2025/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142608600)
+
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
 …
@@ -101,6 +111,8 @@ Davacı ... görevlileri tarafından davalı hakkında 05/10/2019 tarihli kaçak
 İcra Müdürlüğünün 2020/1050 Esas sayılı icra dosyasına yaptığı itirazının 137.554,79-TL asıl alacak ve 5.627,90-TL gecikme faizi olmak üzere toplam 143.182,69-TL alacak yönünden iptaline, takibin iş bu alacaklar ve takip tarihinden itibaren asıl alacağa işleyecek takip talebinde belirtilen faiz oranı üzerinden devamına, fazlaya ilişkin istemin reddine, İİKnun 67/2 maddesi uyarınca hükmolunan alacak üzerinden %20 oranında takdir edilen 28.636,53-TL icra inkar tazminatının davalı-borçludan tahsili ile davacı-alacaklıya verilmesine" karar verildiği, karara karşı davacı vekili ve davalı vekili tarafından süresi içinde ayrı ayrı istinaf kanun yoluna müracaat edilerek ilk derece mahkemesi kararının kaldırılması isteminde bulunulduğu, davalı vekilinin 08/05/2023 tarihli dilekçesi ile istinaf başvurusundan feragat ettiği anlaşılmıştır.
 
 ## Ankara BAM 22. HD 2025/788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156691300)
 
 Davalı vekili cevap dilekçesinde özetle; faturaya konu malların müvekkiline teslim edilmediğini savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -118,6 +130,8 @@ Ankara 16. Müdürlüğünün 2021/4144 Esas sayılı takip dosyasının yapıla
 
 ## İstanbul BAM 12. HD 2025/784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142163200)
+
 Davacının 15.03.2023 tarihli faturası (480-e bedelli ... ihracat navlun bedeli açıklamalı 9.772,66-TL)10.8.2023 tarihinde icra takibinden sonra davalı defterlerine kayıt edilmiş, olup davalı ile davacının ticari defterlerinin mutabık olduğu anlaşılmaktadır. Bu halde; taraflar arasında taşıma ve depolama hizmeti verildiği ihtilafsız olduğu, davalının davacının bütün faturalarını alarak ticari defterlerine kayıt ettiği belirlenmiştir.İcra takip tarihi itibariyle davacının düzenlediği; ödenmeyen faturalar tutarının 3.390-Euro olduğu, davalının faturalara itiraz etmeden alıp ticari defterlerine kayıt ettiği; taşıma ilişkisinin ve teslim engelinin varlığında bir ihtilaf olmadığı,alıcısına teslim edilemeyen malın davacı taşıyıcı deposuna alındığı, davalının ticari defterlerine itirazsız kayıt ettiği navlun ve depolama ücretlerinden sorumlu tutulması gerektiği anlaşılmakla navlun ve depolama giderlerinden oluşan alacak bakımından itirazın iptaline karar verilmek gerekirken itirazın kısmen iptaline karar verilmesi doğru olmamıştır.
 İstinafa konu karar ile; takipten evvel ki işlemiş faiz istemi bakımından talebin reddine ilişkin karar davacı tarafça istinaf edilmeyerek kesinleşmiştir.CMR nin 27 maddesi hükmü gereği alacağa %5 i geçmemek üzere faiz işletilmesi gerekir. Ancak icra takibinde TCMB uygulanacağı bildirilen en yüksek mevduat faizi talep edildiği, mahkemece de bir belirleme yapılmadan icra takibinde talep edilen faizin işletilmesine karar verildiği, yabancı para alacaklarına uygulanabilecek böyle bir faiz türü olmadığından kararın infaz kabiliyeti olmadığından bu kısım resen incelenerek %5 oranında faiz işletilmesine karar verilmiştir.
 
@@ -127,10 +141,14 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 37. HD 2025/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126678200)
+
 KARAR Dava,İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) talebine ilişkindir. Bakırköy 11.Tüketici Mahkemesince,"... Türk Ticaret Kanunu'nda düzenlenen hususlardan olması nedeniyle, dava, TTK 4/1-a maddesi gereği mutlak ticari dava olup, 5/1 maddesi gereği Asliye Ticaret Mahkemesi tarafından görülüp sonuçlandırılması gerekmektedir.HMK'nın 1.maddesinde belirtildiği gibi mahkemelerin görevi, kanunla belirlenir. HMK'nın 114. maddesine göre mahkemelerin görevi, kamu düzenine ilişkin olup, yargılamanın her aşamasında bir dava şartı olarak re'sen nazara alınması gerekir. Bunun yanında HMK'nın 115. maddesine göre dava şartlarının mevcut olup olmadığı, mahkemece davanın her aşamasında kendiliğinden araştırılmalıdır. Görev konusunda taraflar için kazanılmış hak doğmaz ve yeni bir Kanunla kabul edilecek görev kuralları (yasada aksine bir hüküm bulunmadıkça) geçmişe de etkili olarak uygulanmalıdır. (HGK 14.04.2004 tarih 2004/19-218 Esas 2004/221 sayılı kararı).Bu nedenle mahkememizin görevsizliğine,..." gerekçesiyle görevsizlik kararı verilmiştir.
 Bakırköy 3.Asliye Ticaret Mahkemesince,"... davacı sigorta şirketi tarafından davalı adına düzenlenmiş zorunlu mali mesuliyet sigortası kapsamında 3. kişiye ödenen bedelin tahsili istemli olarak huzurda görülen dava açılmıştır. Her ne kadar İstanbul 11. Tüketici Mahkemesi tarafından huzurda açılan davanın mutlak ticari davalardan olduğu gerekçesi ile görevsizlik kararı verilmiş ise de söz konusu davanın mutlak ticari davalardan olmadığı gibi davalının tacir olduğuna dair dosyada herhangi bir iddia ya da delil olmaması nedeni ile davanın nispi ticari dava olarak da kabulü mümkün olmadığından mahkememizin görevli olmadığı açıktır.
 
 ## Sakarya BAM 5. HD 2025/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143696600)
 
 Davalı vekili cevap dilekçesinde; davacının usulüne ve hukuka uygun başlattığı bir icra takibi bulunmadığının BAM ve Yargıtay kararları ile sabit olduğu, davacı yanın bu gelişmeler üzerine bu kez Gebze İcra Müdürlüğünün 2020/39486 E. Sayılı dosyasından takip başlattığı, haksız başlatılan bu takibe de usul ve esastan itiraz edildiğini beyanla davanın reddine karar verilmesini talep etmiştir.
 
@@ -148,6 +166,8 @@ Taraflar arasında 10/07/2012 tarihli "Procon Bathtube Kaynak Otomasyon Sistemi 
 
 ## İstanbul BAM 15. HD 2025/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159327400)
+
 Şti.için 4.000,00 TL' nin muacceliyet tarihinden itibaren işleyen ticari faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir. Birleşen İstanbul 8. Asliye Ticaret Mahkemesi' nin 2015/879 Esaslı dosyasında bu sefer birleşen dosyanın davacıları ( ...-... Adi Ortaklığı) ... İnşaat A.Ş ve ... İnşaat A.Ş vekilleri dava dilekçesinde; ... - ... Adi Ortaklığı ile davalı ... Ltd. Şti.arasında 01/10/2014 tarihli Taşeron Sözleşmesi yapıldığını, bu sözleşmedeki iş nedeniyle davalıya banka havalesi yolu ile 02/10/2014 tarihinde 75.000,00 TL ödeme (avans) yapıldığını, davalı tarafın yaptığı işin bedeli olarak 07/11/2014 tarihli ... nolu 38.098,87 TL tutarlı fatura kesildiğini ve davacı adi ortaklığa gönderildiğini, geriye kalan 36.901,13 TL ' nin ( toplam avanstan geriye kalan) iade edilmediğini, bu miktarın tahsili için İstanbul ... İcra Müdürlüğü' nün ... Esaslı dosyasında ilamsız icra takibi yapıldığını, davalının bu takibe itiraz ettiği için takibin durduğunu, itirazın iptali ile %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir. Davalı ...
 İnşaat vekili cevap dilekçesinde; yetki itirazında bulunduklarını, dava dışı Karayolları Genel Müdürlüğü' nün Erzurum Aziziye - Çat - Karlıova Bingöl ( 2.Kısım) km: 51+340-90+655 arasındaki toprak işleri sanat yapıları, köprü ve üst yapı işlerinin yapım işini davalı ...-... İş Ortaklığına ( Adi Ortaklık) yüklenici firma sıfatıyla Ankara ... Noterliği' nin 15/02/2021 tarih ... yevmiye numaralı sözleşme ile verildiğini, davanın sadece ... İnşaat A.Ş ' ye yöneltildiğini, ayrıca ... isimli firmaya da yöneltilmesi gerektiğini, husumet yönünden davanın reddi gerektiğini, davacılardan ... ve ... ile davacı ...
 
@@ -156,6 +176,8 @@ Taraflar arasında 10/07/2012 tarihli "Procon Bathtube Kaynak Otomasyon Sistemi 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacılar ve davalılardan ... İnşaat ve ... İnşaat vekillerinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE, 2-İSTANBUL 11. ASLİYE TİCARET MAHKEMESİ'nin 14/01/2025 tarih, 2016/816 Esas, 2025/25 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155708800)
 
 2019 ve 2020 yılları yasal defterlerinin açılış ve kapanış tasdiklerinin yasal süresinde yaptırıldığı, raporun “4.5-değerlendirmeler” kısmında detaylarına yer verildiği üzere davacının davalıdan icra takibine kadar talep edebileceği alacak tutarlarının asıl alacak yönünden 48.000 TL, işlemiş faiz yönünden 6.271,29 TL olmak üzere toplamda 54.271,29 TL olarak hesaplandığı, davacı tarafça icra takibinde 48.000 TL fatura alacağı, 6.331,13 TL işlemiş faiz olmak üzere toplamda 54.331,13 TL üzerinden icra takibi başlatıldığı, davalı tarafça icra takibinden sonra, ancak ödeme emrinde belirtilen 7 günlük süre içerisinde haricen davacının banka hesabına 25.000 TL ödendiği, söz konusu ödemenin haricen ve ödeme emrinde belirtilen süre içerisinde yapılması nedeniyle ödeme tarihine kadar herhangi bir hesaplama yapılmadığı, söz konusu ödemenin icra müdürlüğünce dikkate alınarak kapak hesabının yapılmasının gerektiği belirtilmiştir.Davacı vekili rapora karşı itiraz dilekçesinde; davalı tarafından fatura ve cari hesap borcunun ödenmediğini, müvekkilinin alacaklı olduğunun tespit edildiğini, raporda değinilmesi gereken önemli hususlardan birinin müvekkiline haricen yapılan 25.000,00 TL'ye ilişkin
 ödemeye dair olduğunu belirterek, davanın kabulüne karar verilmesini talep etmiştir.Davalı vekili rapora karşı itiraz dilekçesinde; cevap dilekçesinde ayrıntılı şekilde belirttikleri üzere akıllı tahtaların montajından sonra bir koruyucuya ihtiyaç olduğunun düşünüldüğünü, daha sonra davacı firma tarafından müvekkili şirkete gösterilen emaye sürgülü akıllı tahta koruyucuları için firma ile anlaşıldığını, ödeme ile ilgili tarihin konuşulmadığını, bir takvim belirlenmediğini belirterek rapordaki aleyhe hususlara itiraz ettiklerini ifade etmiştir.Mahkemece, bilirkişi raporu kapsamında davalı tarafın davadan önce itiraz süresi içinde ödemiş olduğu miktara ilişkin açılan davanın hukuki yarar yokluğu nedeniyle reddine, bakiye alacak yönünden ise itirazın iptaline dair hüküm tesis edilmiştir. Dava, İİK'nın 67.maddesi gereğince açılmış olan itirazın iptali istemine ilişkindir.

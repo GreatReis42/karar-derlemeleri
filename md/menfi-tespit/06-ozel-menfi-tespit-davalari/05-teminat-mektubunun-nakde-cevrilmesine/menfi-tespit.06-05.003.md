@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005884900)
+
 Davacı vekili; davalı tarafın dava dışı takip borçluları ... ... Tic. Ltd.
 
 …
@@ -38,6 +40,8 @@ açılmasına davacı sebebiyet vermediğinden harç ve vekalet ücretinden dava
 Davacının temyiz itirazının kabulü ile; temyiz olunan Mahkeme kararının hüküm fıkrasının 6 nolu maddesinin hükümden çıkartılmasına, yerine "Davacı kendisini bir vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT hükümleri uyarınca hesaplanan 15.587,50 TL vekalet ücretinin davalıdan tahsili ile davacı vekiline verilmesine" rakam ve ifadelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900093600)
 
 İlk Derece Mahkemesi kararı asıl ve birleşen davada davacılar vekili ve davalı -davacı ... Genel Müdürlüğü vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 11.04.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -59,6 +63,8 @@ Birleşen 2005/183 Esas sayılı dava bakımından, davacı yüklenicilerin tüm
 
 ## Yargıtay 11. HD 2023/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895873900)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki doğalgaz satış sözleşmesi sona ermesine rağmen satıcı olan davalının sözleşmede dayanağı bulunmadığı hâlde gaz fiyat farkı, dengesizlik cezası, iletim bedeli ve dengesizlik ücreti adı altında müvekkilinden alacaklı olduğu iddiasında bulunup teminat mektubunu nakde çevirerek tahsil ettiğini, bononun arkasına eklemeler yaptığını, Dotaş firmasının Armadaş firması lehine verdiği bir kefalet ya da teminatın söz konusu olmadığını, davalı tedarikçi Gazport firmasının 6.730.000,00 TL bedelli kesin teminat mektubunu paraya çevirdiğini ve 1.653.659,00 TL bedelli teminat senedini tahsil amacıyla bankaya ibraz ettiğini iddia ederek anılan senet nedeniyle davacı müşteri Dotaş firmasının davalı tedarikçi Gazport firmasına borçlu olmadığının tespitine, senedin hükümsüzlüğüne ve davacıya iadesine, Dotaş firmasının anılan teminat mektubunun paraya çevrilmesi yolu ile tahsil edilen 692.243,40 TL asıl ve işlemiş faizinden oluşan tutar ve istenebilecek başka miktarlardan dolayı davalı yana borçlu olmadığının tespitine, teminat mektubunun paraya çevrilmesi yolu ile davacı müşteri Dotaş firmasından tahsil edilen 692.243,40 TL tutarın tahsil gününden
 başlamak üzere işletilecek en yüksek ticari faizi ile birlikte davalıdan istirdadına, davacının uğradığı ticari itibar kaybının manen tazmini amacıyla 50.000,00 TL manevi tazminat ödenmesine karar verilmesini talep etmiştir.
 
@@ -76,6 +82,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2023/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885915900)
+
 Davacı taşeron vekili asıl dava dilekçesinde özetle; taraflar arasında akdedilen sözleşme gereğince müvekkilinin 202 adet konteyner imalatını yaparak davalıya teslim ettiğini, 08.12.2014 tarihli 2 adet fatura düzenlendiğini, davalının söz konusu fatura bedellerinden 428.644 TL'lik kısmını ihtarname tebliğine rağmen ödemediğini, bunun üzerine Ankara 25. İcra Müdürlüğünün 2015/18672 Esas sayılı dosyası ile davalı hakkında takip başlattığını, davalının haksız itirazı sonucu takibin durduğunu öne sürerek itirazın iptaliyle, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -92,6 +100,8 @@ davanın hukuki yarar yokluğu nedeniyle HMK 114/1- h madde yollamasıyla 115/2 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899759300)
 
 Davacı vekili dava dilekçesinde, dava dışı şirketin sözleşmeye aykırı davranması nedeniyle müvekkiline verilen teminat mektubu bedelinin ödenmemesi üzerine davalı aleyhine icra takibi başlatıldığını ve bedelin icra takibi neticesinde gecikmeli ödendiğini ve 28.03.2003 tarihinde icra dosyasının kapatılarak işlemden kaldırıldığını, aradan 13 yıl 7 ay geçtikten sonra davalının gayri kabili rücu olarak ödediği teminat mektubu bedelinin iadesini talep ettiğini, davalının mektup bedelini dava dışı Orüs A.Ş.'den 1993 yılında tahsil ederek riskini tasfiye ettiğini, davalının mükerrer tahsilat yapma gayreti içinde olduğunu, davalı talebinin zamanaşımına uğradığını ileri sürerek davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -111,6 +121,8 @@ Davacı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının
 
 ## Yargıtay 11. HD 2023/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899828100)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile asıl dava bakımından davacı yararına usuli kazanılmış hak oluştuğu, birleşen dava yönünden ise davacı tanıkları ..., ... ve ...'ın birbirini doğrulayan ve somut vakıa anlatımlarından senet lehtarı asıl dava davalısı ... ile senedi ciro ile devralan birleşen dosya davalısı hamil ...'in ortak işyeri açan iş ortakları olduğu, bu ortaklığın da iki şahsın ortaklığı şeklinde adi ortaklık olduğu anlaşıldığından senedin bedelsizliğini birleşen davalı ...'in bilebilecek durumda olduğu, davalı alacaklı ...'in senedi iktisap anında davacı zararına hareket ettiğinin sabit olduğu, davacının işbu senet nedeniyle davalı ...'e borçlu olmadığının kabulü gerektiği, davacı tarafça icra dosyasına ilk etapta nakdi olarak yatan sonradan teminat mektubuna çevrilen nakit ve teminat mektuplarının davacıya iadesine karar vermek gerektiği ayrıca davalı alacaklı ...'in senedi iktisap anında davacı zararına hareket ettiği sabit olduğundan 2004 sayılı İcra ve İflas Kanunu'nun (2004 sayılı Kanun) 72 nci maddesi uyarınca takip ve ilk dava tarihindeki şekline göre hükmedilen alacak bedeli olan 349.042,00 TL'nin %40'ı oranında olmak üzere 139.616,80 TL icra
 inkar tazminatına hükmedilmesi gerektiği gerekçesiyle asıl dava yönünden davanın kısmen kabulü ile İstanbul 8. İcra Müdürlüğünün 2004/9698 E. sayılı dosyasında takibe konulan 160.000,00 euroluk senetten dolayı davacının davalıya borçlu olmadığının tespiti ile davacı tarafça icra dosyasına önce nakit olarak yatırılan sonra teminat mektubuna çevrilen bedel ve teminat mektuplarının davacıya iadesine, davacının tazminat talebinin reddine, birleşen davanın kabulü ile İstanbul 8. İcra Müdürlüğünün 2004/9698 E. sayılı dosyasında takibe konulan 160.000,00 euroluk senetten dolayı davacının davalıya borçlu olmadığının tespiti ile yine davacı tarafça icra dosyasına ilk etapta nakdi olarak yatan sonradan teminat mektubuna çevrilen nakit ve teminat mektuplarının davacıya iadesine, davacı yararına 139.616,80 TL icra inkar tazminatına hükmedilmesine, bunun davalı ...'ten alınarak davacıya verilmesine karar verilmiştir.
 
@@ -119,6 +131,8 @@ inkar tazminatına hükmedilmesi gerektiği gerekçesiyle asıl dava yönünden 
 Birleşen davada davalı ... vekilinin temyiz itirazının kabulü ile mahkeme kararının hüküm fıkrasının (4) numaralı bendinde yer alan "Davalı alacaklı ...'in senedi iktisap anında davacı zararına hareket ettiği sabit olduğundan İİK 72/4. Maddesi uyarınca takip ve ilk dava tarihindeki şekline göre hükmedilen alacak bedeli olan 349.042,00 TL'nin %40'ı oranında olmak üzere 139.616,80 TL icra inkar tazminatına hükmedilmesine, bunun davalı ...'ten alınarak davacıya verilmesine,” ibaresinin çıkartılarak yerine “Davalı alacaklı ...'in senedi iktisap anında davacı zararına hareket ettiği sabit olduğundan 2004 sayılı Kanun'un 72 nci maddesinin beşinci fıkrası uyarınca takip çıkış miktarı 283.759,10 TL'nin (283.759.905.000 eski TL) % 40'ı oranında olmak üzere 113.503,64 TL icra inkar tazminatına hükmedilmesine, bunun davalı ...'ten alınarak davacıya verilmesine," ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2023/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979968300)
 
 Davacı; davalı ile imzaladığı 20.04.2010 başlangıç tarihli kira sözleşmesini 26.01.2012 tarihli ihtarname ile feshettiğini, kiralananın anahtarlarını 04.05.2012 tarihinde notere teslim ettiğini, kiralanan hasarsız ve borçsuz olarak davalıya teslim edildiği halde sözleşmeye istinaden verilen 5.000 Euro nakit ve 42.800 Euro bedelli teminat mektubunun iade edilmediğini, teminat mektubunun her an nakde çevrilmek üzere bankaya ibraz edilebilme riski bulunduğunu ileri sürerek; davalıya borçlu olmadığının tespiti ile depozito mahiyetinde verilen 5000 Euro nakit ve 42.800 Euro bedelli teminat mektubunun iade edilmesini talep etmiş; yargılamada davalı tarafından teminat mektubunun bankaya ibraz edilmesi üzerine 42.800 …
 
@@ -132,6 +146,8 @@ Dairemizin, 21.06.2022 tarihli ve 2022/4223 E., 2022/6018 K. sayılı ilamıyla;
 
 ## Yargıtay 3. HD 2022/6018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794956800)
+
 Davacı, davalı ile aralarında bulunan 20/04/2010 başlangıç tarihli kira sözleşmesinin 26/01/2012 tarihli ihtarname ile feshedildiğini, kiralananın anahtarlarının da 04/05/2012 tarihinde notere teslim edildiğini, kiralanan hasarsız ve borçsuz olarak davalıya teslim edildiği halde sözleşmeye istinaden verilen 5000 ... nakit ve 42.800 ... bedelli teminat mektubunun şirkete iade edilmediğini, teminat mektubunun her an nakde çevrilmek üzere bankaya ibraz edilebilme riski bulunduğunu ileri sürerek; davalıya borçlu olmadığının tespiti ile depozito mahiyetinde verilen 5000 ... nakit ve 42.800 ... bedelli teminat mektubunun şirkete iade edilmesini talep etmiş, 30/05/2012 tarihli dilekçe ile davalı tarafından teminat mektubunun bankaya ibraz edilmesi üzerine 42.800 ... karşılığının ödendiğinden bahisle menfi tespit talepli davanın istirdat davası olarak devamına karar verilmesi istemiş, 17/09/2012 tarihli dilekçe ile de 5000 ... nakit para hakkındaki talebini atiye bıraktığını bildirmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -143,6 +159,8 @@ Davanın açıldığı asliye ticaret mahkemesince; 5000 ... nakit alacağına i
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının (2) numaralı bendinde yer alan " 42.800 ...’nun İSTİRDADINA," ifadesi çıkartılarak yerine " 42.800 ...'nun 25/02/2012 tarihinden itibaren 3095 sayılı Kanunu'un 4/a maddesi uyarınca Devlet Bankalarının ... ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı ile birlikte istirdatına" ifadesinin eklenmesine, hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 3. HD 2022/5222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792504600)
 
 Davacı; davalı ile imzaladığı 01/10/2007 tarihli kira sözleşmesi ile alışveriş merkezindeki dava konusu mağazayı kiraladığını ancak haklı sebepler ile sözleşmeyi feshetmek durumunda kaldığını, kiralananın bulunduğu alışveriş merkezinde davalının kusurlu yönetimi sebebiyle beklenen müşteri potansiyeline ulaşamadığını, iş merkezinin öngörülen tarihten çok sonra faaliyete geçebildiğini, uzun süre ısı sisteminin, asansörlerin ve yürüyen merdivenlerin çalışmadığını, sinemanın uzun süre açılmadığını ve bir çok dükkanın boş olduğunu, tüm bunların müşteri potansiyelini olumsuz etkilemesi sebebiyle kira sözleşmesini haklı olarak feshettiğini, kiralananın kullanıldığı süreye ait kira bedelini ödediğini, kiralananın ise davalı tarafından ihtirazı kayıtsız teslim alınıp 3. kişiye kiraya verildiğini, davalı tarafından sözleşme gereği ceza bedeli açıklaması ile gönderilen 10.519,19 TL ve 96.835,03 TL tutarlı iki adet faturaya itiraz ederek geri gönderdiğini, haklı sebepler ile sözleşmeyi feshetmesi karşısında davalının sözleşme gereği ceza bedeli talep edemeyeceğini, ayrıca sözleşmeden doğan borçların teminatı olarak davalıya verdiği, teminat mektubunun iade edilmediğini, ileri sürerek; kira
 sözleşmesi sebebiyle davalıya borçlu bulunmadığının tespiti ile davalıya verilen 14.300 USD bedelli teminat mektubunun hükümsüzlüğünün tespitini talep etmiş, yargılama sırasında teminat mektubunun hükümsüz kalması nedeniyle bu yönden davanın konusuz kaldığını bildirmiştir.
@@ -156,6 +174,8 @@ Her ne kadar mahkemece; dava konusu teminat mektubunun, 31/10/2013 tarihinde sü
 SONUÇ: Yukarıda belirtilen nedenlerle hükmün HUMK'nın 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/5140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794376100)
 
 Davalı vekili; müvekkilinin davalı şirkete 2012 yılı sonuna kadar ortak olduğunu, bu tarihten sonra şirket hisselerini diğer hissedarlardan ...'e devretmek suretiyle şirketteki ortaklığının sona erdiğini, davacı şirketin Giresun Seka Aksu Kağıt Fabrikasının sahibi olduğunu, aylık elektrik faturaları yüksek olduğundan davacı şirketten Çoruh Elektrik A.Ş. tarafından 306.240,00 TL teminat mektubu istendiğini, müvekkilinin işbu teminat mektubu için davacı şirkete kefil olduğunu, Çoruh Elektrik A.Ş.'nin daha sonra teminat mektubunu nakde çevirdiğini, işbu borçtan dolayı müvekkilinin hesabından banka tarafından 31/07/2012 tarihinde 66.397,84 USD ve 52.868,90 TL tahsilat yapıldığını, davacı şirketin bu bedeli ödememesi üzerine ilamsız takip yoluna başvurulduğunu savunarak davanın reddine, kötü niyetli olan davacının takip miktarının % 20 oranından aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesine karar verilmesini istemiştir.
 
@@ -172,6 +192,8 @@ Davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararın�
 
 ## Yargıtay 11. HD 2022/4130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792724000)
+
 Davacı vekili, taraflar arasında 26/01/2012 tarihli Akaryakıt İstasyonu Bayilik Sözleşmesi’nin akdedildiğini, ticari ilişki devam ederken sözleşmenin teminatı olarak davalı şirkete davaya konu 150.000,00 TL tutarlı banka teminat mektubunu verdiklerini, sözleşme ilişkisi devam ederken 14/02/2014 tarihinde davalı tarafından teminat mektubunun nakde çevrilerek tahsil edildiğini, oysa davalıya cari hesaptan kaynaklanan bir borçlarının bulunmadığını, haksız yere paraya çevrilen teminat mektubu bedelinin iadesi için icra takibi başlattıklarını itiraz üzerine takibin durduğunu ileri sürerek davalının itirazının iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında bayilik sözleşmesinin akdedildiğini, müvekkili şirketin 24.02.2014 tarihi itibari ile 19.710 USD tonaj taahhüdünden kaynaklanan cezai şart alacağı, 111.000 USD sözleşmenin haksız ve tek taraflı feshinden kaynaklalanan cezai şart alacağı ve bayilik protokolünün 15.maddesi kapsamında 300.000 USD alacağı bulunduğunu, davacının akaryakıt sözleşmesi kapsamında verdiği banka teminat mektubunun bu alacak kalemlerine mahsuben paraya çevrildiğini, davanın haksız olduğunu savunarak davanın reddini istemiştir.
@@ -184,6 +206,8 @@ Davalı vekili, taraflar arasında bayilik sözleşmesinin akdedildiğini, müve
 Bununla birlikte bu ihtarnamenin davalıya 28.01.2014 tarihinde tebliğinden (Sözleşmede ikinci yılın dolmasından) sonra bir aydan daha kısa bir zaman dilimi içerisinde, verilen süre nedeniyle borç muaccel (istenebilir) hale gelmeden, bu defa davalı tarafın 14.02.2014 tarihinde davacının başlangıçta verdiği 150.000.-TL’lik teminat mektubunu paraya çevirdiği, böylelikle davacının seçimlik borucunu yerine getirmesine imkan ve fırsat vermeden, bildirimde bulunmaksızın ve kendi taahhüdüne aykırı olarak teminat mektubunu TBK’nın 92. Maddesi hükmüne aykırı şekilde haksız olarak paraya çevirmesi nedeniyle, Bölge Adliye Mahkemesi tarafından menfi tespit ve istirdat davasının kabulüne karar verilmesini isabetli bulduğumdan, bu kararı bozan Dairemiz çoğunluk görüşüne katılmıyorum.
 
 ## Yargıtay 11. HD 2022/3482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790119600)
 
 Davacı vekili, müvekkili ile davalı arasında 02.05.2011 tarihinde 5 yıl süreli akaryakıt bayilik sözleşmesi imzalandığını, sözleşme neticesinde; 04.05.2011 - 04.05.2012 tarihleri arasında geçerli olan, her sene süresi uzatılan 100.000.-TL’lik süreli teminat mektubu verildiğini, bu protokol ile satmayı taahhüt ettiği ürünlerden hedefleri tutturamadığı gerekçesiyle, davalının ihtarname keşide ederek, eksik satış yapıldığı gerekçesiyle cezai şarttan doğan alacağı olduğunu iddia ettiğini, ihtardan sonra davalı şirketin davacıya 19.866,31 TL’lik fatura düzenleyerek davacı şirkete gönderdiğini ileri sürerek, davalı şirkete borçlu olmadığının tespitine ve teminat mektubunun paraya çevrilmesinin ihtiyati tedbir yolu ile önlenmesine karar verilmesini istemiştir.
 

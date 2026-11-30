@@ -25,6 +25,8 @@ Uygulamada sürekli iş göremezlik oranının tespit edilirken yeksenaklığın
 
 ## Yargıtay HGK 2019/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510561400)
+
 Bu yönüyle davanın yasal dayanağı 5510 sayılı Yasa’nın 19. maddesidir. Anılan maddeye göre iş kazası veya meslek hastalığı sonucu oluşan hastalık ve özürler nedeniyle Kurumca yetkilendirilen sağlık hizmeti sunucularının sağlık kurulları tarafından verilen raporlara istinaden Kurum sağlık kurulunca meslekte kazanma gücü en az %10 oranında azalmış bulunduğu tespit edilen sigortalının sürekli iş göremezlik gelirine hak kazanacağı, iş kazası ve meslek hastalığı sonucu sürekli iş göremezlik hallerinde meslekte kazanma gücündeki kayıp oranının belirlenmesine ve bu maddenin uygulanmasına ilişkin diğer usul ve esasların Kurum tarafından çıkarılacak yönetmelikle düzenleneceği bildirilmiştir. Bu yasal düzenleme gereğince düzenlenen Sosyal Sigorta İşlemleri Yönetmeliğinin 45. maddesinde sürekli iş göremezlik gelirinin iş kazası veya meslek hastalığı sonucu oluşan hastalık ve özürler nedeniyle Kurumca yetkilendirilen sağlık hizmeti sunucularının sağlık kurulları tarafından verilen raporlara istinaden Kurum Sağlık Kurulunca meslekte kazanma gücü en az %10 oranında azalmış bulunduğu tespit edilen sigortalıya bağlanacağı bildirilmiştir.
 
 ## Yargıtay 10. HD 2026/5980 K.

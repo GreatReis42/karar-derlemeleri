@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650236600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, TBK 586. maddesi uyarınca, alacağın teslime bağlı olmayan taşınır rehni veya alacak rehni ile teminat altına alınması halinde rehin takibi yapılmadan evvel kefile başvurulamayacağı gibi benimsenen 19/02/2018 tarihli bilirkişi raporunda, dava tarihi itibarıyla davacının bankaya borcunun olmadığı zira rehin takip dosyasında yapılan tahsilatlarla borcun kapatıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜNE; ilk derece mahkemesinin karar
 
 ## İstanbul BAM 44. HD 2021/288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644180900)
+
 2004 Sayılı İcra ve İflas Kanunu'nun 72. maddesi gereğince borçlu icra takibinden önce veya takip sırasında borçlu olmadığını ispat için menfî tespit davası açabilir. Kural olarak, bir vakıadan kendi lehine haklar çıkaran/iddia eden taraf, o vakıayı ispat etmeye mecburdur (TMK m. 6 m.). İspat yüküne ilişkin bu genel kural, menfi tespit davaları için de geçerlidir. Yani, menfi tespit davalarında da tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, bu genel kural uygulanır. Bu davalarda da bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf o vakıayı ispat etmelidir. Diğer bir değişle, alacaklı olduğunu iddia eden kişi borcunun dayandığı hukuki sebebi ve onun geçerli olduğunu ispat etmek zorundadır. Ancak alacaklı bonoya dayalı alacağını talep ettiğinde ispat soyutluğu karinesi nedeniyle sebep göstermek zorunda değildir. Alacağını bonoyu sunarak iddiasını ispatlamış kabul edilmektedir. Artık borcunun olmadığını ispatlamak zorunda olan borçludur. İspat yükü borçluya geçmiştir.
 Ancak alacaklı bono üzerinde borcun sebebine ilişkin bir açıklama varken başka bir düzenleme sebebine ilişkin beyanda bulunursa yani bonoyu talil ederse artık ispat soyutluğu nedeniyle elde ettiği avantajı kaybeder. Bu durumda borçlu ile aralarında olan borç ilişkisinin dayandığı hukuki sebebi ve bu sebebin geçerliliğini ispatlamak zorundadır. Diğer bir deyişle bononun üzerindeki bedel kaydının aksinin savunulması bononun talili anlamına gelir ve böyle bir durumda ispat yükü yer değiştirir. Bonoyu talil eden savının kanıtlamak yükümlülüğü altına girer. Dosya kapsamında tartışılması gereken husus bononun talil edilip edilmediği, ispat yükünün hangi tarafta olduğu ve iddiasını hangi delillerle ispat edebileceğidir. Dava konusu bonoda davacı ... için düzenleyen, davalı ... lehtar olup, ihdas nedeni olarak “nakten” kaydı bulunmaktadır. Somut olayda, davalı davacıya ait taşınmazı satın almak için anlaştığını, para verdiğini, davacının satışı gerçekleştirememesi üzerine yaptığı ödemelere istinaden takibe konu senedin imzalanarak kendisine verildiğini savcılıktaki beyanında savunmaktadır.
 Buna göre, davalı taşınmaz satışı için davacıya ödeme yapmış ve taşınmazın satış işlemleri gerçekleştirilemeyince ödediği bedele karşılık olarak davacı tarafından dava konusu bononun verildiğinini ileri sürmüş olduğundan, nakden kaydı bulunan bononun davalı tarafça talil edilmiş olduğundan söz edilemez. Senet son aşamada ödenen paranın geri iadesi amacıyla yani nakden düzenlenmiş olup, beyan talil niteliği taşımamaktadır. Her ne kadar davacı vekili, dava konusu bononun davalı tarafından mal satışına dayandırılması nedeniyle senedin davalı tarafça talil edildiğini bu nedenle de ispat yükünün yer değiştirdiğini ileri sürmekte ise de, söz konusu istinaf sebepleri yerinde görülmemiştir. Zira, ancak davalı satın aldığı taşınmaz karşılığında kendisinin borçlu olarak, satıcının da alacaklı olarak yer aldığı ve nakden kaydı olan bir senet karşısında bu yönde beyanda bir beyanda bulunmuş olsaydı, nakden kaydı bulunan senedi talil ettiğinden söz edilebilirdi.
@@ -46,6 +50,8 @@ Oysaki somut olayda davalı, tapuda satış işleminin gerçekleştirilememesi n
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 10/10/2017 tarih ve 2016/355 E., 2017/993 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634246500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 18/12/2018 tarih ve 2017/1123 Esas - 2018/1309 Karar sayılı kararında;"...Davacının iddiası ve davalı tarafın savunması , dosyadaki bilgi ve belgeler ve dava konusu konusu uyuşmazlık ile sınırlı olarak yapılan yargılama sonunda ;taraflar arasındaki resmi kayıtlara yansıyan ticari ilişkiye göre, dava konusu senedin -davacının iddiasının aksine-ifa uğruna veya sipariş senedi olarak düzenlenmediği, kıymetli evrak vasfı taşıyan senedin "illetten mücerret olduğu ve kayıtsız şartsız borç ikrarı içerdiği, bedelinin ödendiğine dair delil sunulmadığı gözetilerek,bedelsizlik nedeniyle menfi tespit /istirdat talebini içerir iş bu davanın reddine karar verilip..."gerekçesi ile, Davacının her iki davalı aleyhine açtığı DAVANIN REDDİNE, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -59,6 +65,8 @@ Ancak bu kuralın bazı istisnaları bulunmaktadır. Örneğin menfi tespit dava
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629033700)
 
 Dava; kambiyo senedinden dolayı borçlu olunmadığının saptanması istemine ilişkin olup,uyuşmazlık hem kambiyo hem de ispat hukuku açısından ispat yükünün kimde olduğu, takibe konu bononun davalı tarafça talil edilip edilmediği hususlarında toplanmaktadır.
 
@@ -74,6 +82,8 @@ Zira davacı borçlu, senedin varlığını kabul etmekle birlikte bir hukuki il
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 11/05/2017 tarih ve 2014/969 E., 2017/492 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/90 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631393400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 21/10/2020 tarih ve 2020/499 Esas sayılı ara kararında;
 "....Yukarıda bahse konu hukuki ilke ve yasal düzenlemelere göre somut olay değerlendirildiğinde; -Taraflar arasında sözleşme ilişkisi bulunup bulunmadığı, -Davalının sözleşmeden kaynaklı edimini yerine getirip getirmediği, -Davacının sözleşme kapsamında davalıya çeki teslim edip etmediği, -Çeklerin bedelsiz kalıp kalmadığı, -Bu çekten dolayı davacının davalıya karşı borcunun bulunup bulunmadığı, -Çekin davacıya iade koşullarının veya bedelinin davacıya ödenmesi koşulunun gerçekleşip gerçekleşmediği hususlarında yaklaşık ispat şartını sağlayacak herhangi bir delile talebin değerlendirilmesi tarihi itibari ile rastlanmadığı ve ihtiyati tedbir talep eden vekilinin iddialarının bu haliyle yargılamayı gerektirir nitelikte olduğu anlaşılmakla, ihtiyati tedbir talebinin reddine..."gerekçesi ile, Davacı vekili iddiaları kapsamında uyuşmazlık konusu çeklerin avans için verildiği hususunun ve malların teslimi yönlerinin yargılama gerektirmesi anlaşılmakla davacı vekilinin ödemeden men kararı verilmesi ve icra takiplerinin girişilmemesine yönelik ihtiyati tedbir talebinin değerlendirme tarihi itibari ile REDDİNE karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda
@@ -91,6 +101,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 44. HD 2021/29 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622632200)
+
 İcra İflas Kanunu 72. Md uyarınca takip sırasında borçlu olunmadığının ispatı için açılabileceği gibi icra takibinden önce de açılabilir. Takipten sonra açılan menfi tespit davası da icra takibini kendiliğinden durdurmaz. "İİK'nın 72/3 maddesine göre; ''İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yoluyla takibin durdurulmasına karar verilemez.'' Bu nedenle davacının talebi haksız ve yasal dayanaktan yoksundur. Davacı kambiyo takibine karşı yasal itiraz ve şikayet yollarına başvurmamış olup, aleyhinde açılan İstanbul .... İcra Dairesinin ... E. sayılı icra takibi kesinleşmiş bulunmaktadır. Davalının kambiyo takibine yönelik itirazlarının da herhangi bir geçerliliği yoktur. Bu nedenle davacı vekilinin Mahkemenin ihtiyati tedbir talebinin reddine dair karara karşı yaptığı istinaf başvurusunun reddi gerektiğini belirtmiştir.Dava, icra takibinden sonra açılan menfi tespit talebine ilişkindir.
 Davanın hukuki niteliği itibariyle takipten sonra açılan menfi tespit davası olduğu, davacı vekilinin dava dilekçesinde tedbirin durdurulmasını talep ettiği ancak icra veznesindeki paranın alacaklıya ödenmesinin durdurulmasına yönelik bir talebinin olmadığı, ilk derece mahkemesince talebin reddine karar verildiği ve iş bu karara karşı davacı vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır. 2004 sayılı İİK'nın 72/3 maddesinde "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir", hükmü yer almaktadır. 2004 sayılı İİK.'nın 72/3 maddesi ile ilgili düzenlemenin gerekçesi "...Borçlu, takip konusu olan alacağın haddizatında mevcut olmadığı hakkında her zaman yani takibin her safhasında menfi tespit davası açabilecektir. Menfi tespit davası başlı başına takibin seyrine tesir etmez.
 
@@ -102,6 +114,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 16. HD 2020/1465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593452200)
+
 …
 
 : Dava; çeke dayalı ve icra takibinden önce açılmış menfi tespit ve çek iptaline ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Mahkemece ceza yargılaması neticesi de beklenmek suretiyle bilirkişi raporu alınarak; davacı yanın kandırılmak sureti ile davalı yana verdiği üç çek hakkında borçlu bulunmadığının tespitine karar vermiştir. Davacı yanın her üç çekin de iptaline ilişkin talebi hakkında hüküm kurulmadığı görülmüş ve davacı yan da bu hususta istinaf etmiştir. Çek iptali; hasımsız olarak çek hamili tarafından açılması gereken bir dava olup; çekin kimin elinde olduğu bilinmediği ve rıza dışı elden çıktığı hallerde açılabilen bir dava türüdür. Eldeki davada çekin rıza dışı elden çıkması ve kimin elinde olduğunun bilinmemesi gibi bir durum sözkonusu değildir. Davacının çekin istirdadına karar verilmesi yönünde de bir talebi bulunmamaktadır.
@@ -110,6 +124,8 @@ Bu nedenle davacı yanını bu talebi hakkında çek iptali talebinin reddine da
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince KABULÜNE ; İlk derece mahkemesi kararının KALDIRILMASINA 2- İlk derece mahkemesine açılan davada A- Davacının davasının KISMEN KABULÜNE …
 
 ## İstanbul BAM 12. HD 2020/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619399300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davalının süresi içinde yetki itirazında bulunmuş olduğu, davalının adresinin Akdeniz/Mersin olduğu davacı şirketin adresinin ise Fatih olduğu ve Mahkemenin yargı sınırları içinde olmadığı, davaya bakmakla Mersin Asliye Ticaret Mahkemesi yetkili olduğu gerekçesiyle mahkemenin yetkisizliğine karar verilmiştir.
 
@@ -121,6 +137,8 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvu
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577959100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İİK 72/son fıkrası gereğince menfi tespit ve istirdat davalarının takibi yapan icra dairelerinde açılabileceği gibi davalının yerleşim yeri mahkemesinde de açılabileceği hüküm altına alınmış olup, davanın İİK 72. maddesi uyarınca açılmış menfi tespit davası olduğu, davalının yerleşim yerinin "... Karşısı No:...
 
@@ -135,6 +153,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 …
 
 ## İstanbul BAM 44. HD 2020/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611417900)
 
 İstanbul BAM 16. HD 2020/919 Esas ve 2020/937 Karar) Dava menfi tespit davası olup, mahkemenin 2020/385 Esas sayılı dosyası davalısı ... ile ayrıca ... ve ... aleyhine Bakırköy 4. Asliye Ticaret Mahkemesinde açılmış ve bu mahkemece yapılan yargılama sonucunda 22/07/2020 tarih 2020/469 Esas, 2020/369 Karar sayılı karar ile iş bu dava dosyasının mahkemenin 2020/385 Esas sayılı dosyası ile birleştirilmesine karar verilmiştir.
 Birleşen dosyada, 05/07/2020 ödeme tarihli 14.000 USD meblağlı, 05/08/2020 ödeme tarihli 4.000 USD meblağlı, 05/09/2020 ödeme tarihli 4.000 USD meblağlı, 05/10/2020 ödeme tarihli 6.000 USD meblağlı ve 05/01/2021 ödeme tarihli 30.000 USD meblağlı bonolar yönünden ihtiyati tedbir talebinde bulunulmuş ve mahkemenin 24/07/2020 tarihli ara kararı ile ihtiyati tedbir talep olunan 05/07/2020 ödeme tarihli 14.000 USD meblağlı bono yönünden ihtiyati tedbir talebinin İK'nun 72/3.maddesi uyarınca bu bononun takibe konulduğu icra takip dosyasında icra veznesine girecek paranın alacaklıya ödenmemesine yönelik tedbir kararı verilmiş, ihtiyati tedbir talep olunan diğer bonolar yönünden ise İİK'nun 72/2.maddesi uyarınca açılacak icra takibinin taraflarla sınırlı olmak üzere durdurulmasına karar verilmiştir. Dava, dava konusu 05/07/2020 vade tarihli 14.000 USD bedelli bono yönünden İİK'nun 72/3.maddesi uyarınca icra takibinde sonra açılmış bulunan menfi tespit davasıdır. Talep konusu bu bono ile ilgili, Bakırköy .... İcra Müdürlüğü'nün ... sayılı takip dosyası ile 07/07/2020 tarihinde (birleşen davanın dava tarihi olan 21/07/2020 tarihinden önce) icra takibi başlatıldığı anlaşılmıştır.

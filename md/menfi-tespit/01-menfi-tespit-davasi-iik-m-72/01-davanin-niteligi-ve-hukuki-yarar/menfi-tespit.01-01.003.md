@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/3175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108987100)
+
 Davacılar vekili dava dilekçesinde özetle; davacı ile davalı şirket arasında imzalanan 05.11.2013 tarihli sözleşme uyarınca, davalının halı saha yapım işini üstlendiğini, iş bedelinin 150.000,00 TL olarak kararlaştırıldığını, işin en geç 27.11.2013 tarihinde teslim edileceğini, davalıya 75.000,00 TL'nin nakit olarak ödendiğini, 15.10.2013, 15.11.2013 ve 15.12.2013 tarihli 10.000,00'er TL bedelli 3 adet çekin de ödendiğini, ayrıca davalıya 15.01.2014 tarihli 20.000,00 TL ve 15.02.2014 tarihli 25.000,00 TL bedelli 2 adet çek verildiğini, davalının sözleşmeye uygun hareket etmediğini, işi süresinde bitirmediğini, bu nedenle 24.12.2013 tarihinde davacının sözleşmeyi feshettiğini, diğer davalı ...'ın da şirket adına hareket ettiğini, bu sebeple hem davalı şirketin hem de davalı ...'ın davadan müştereken ve müteselsilen sorumlu olduğunu belirterek, 5.000,00 TL'nin temerrüt tarihinden itibaren reeskont- avans faizi ile davalılardan tahsilini, dava konusu vadesi gelmemiş olan 15.01.2014 tarihli 20.000,00 TL miktarlı ve 15.02.2014 tarihli 25.000,00 TL mktarlı 2 adet çekten dolayı davacının borçlu olmadığının tespitini, çeklerin iptaline karar verilmesini talep etmiştir.
 
 Davalılar vekili cevap dilekçesinde özetle; davalı ... yönünden husumet itirazında bulunduklarını, davalı şirket yönünden de davacının kötü niyetli olduğunu, halı sahanın tamamlanarak davacıya teslim edildiğini belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalının
 
 ## Yargıtay 6. HD 2024/2424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085707700)
+
 İlk derece mahkemesince, eser sözleşmesinden kaynaklanan bakiye imalat bedeli nedeniyle borçlu olunmadığının tespiti, teknenin teslimi ve kar kaybı taleplerine ilişkin davada, davacının, davalıya karşı tekne satış bedelinden borçlu olmadığına yönelik iddiaları yönünden; aynı mahkemenin 2018/96 Esas, 2018/1016 Karar sayılı dosyasında davalının açmış olduğu aynı sebepten kaynaklanan alacağı için görülen itirazın iptali davasında; davacının satış sözleşmesinde taraf olmadığından husumet yokluğundan usulden davanın reddine karar verildiğinden, davacının bu yöndeki menfi tespit talepleri yönünden dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş, davacının kar kaybı talebi yönünden yapılan değerlendirmede ise; davacı tarafça belirlenen para ödenmediğinden teknenin teslim edilmesine yönelik davasında haklı olmadığı, ayrıca davacının kendi üzerine düşen bedel edimini yerine getirmediğinden teknenin teslim edilmemesinden kaynaklanan bir zararı var ise davalının sebebiyet vermediği anlaşıldığından, davacının kar kaybına yönelik tazminat talebinin reddine, davacının davaya konu teknenin teslimi talebinin reddine karar verilmiştir.
 
 …
@@ -48,6 +52,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararına ilişkin taraf vekillerinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 12. HD 2024/1810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022489400)
 
 Somut olayda, alacaklı tarafından borçlular hakkında başlatılan Büyükçekmece 2. İcra Müdürlüğü'nün 2019/25561 Esas sayılı kambiyo takibinde borçluların kambiyo vasfına şikayet, yetkiye ve borca itiraz ettikleri, Büyükçekmece 2. İcra Hukuk Mahkemesi'nin 02/12/2019 tarih, 2019/1257 Esas- 2019/1249 Karar sayılı kararı ile şikayetin kabulü ile takibin iptaline karar verildiği, karara karşı alacaklı tarafından istinaf kanun yoluna başvurulması üzerine İstanbul BAM 23. Hukuk Dairesi'nin 20/09/2021 tarih, 2020/919 Esas- 2021/1970 Karar sayılı kararı ile alacaklının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararı kaldırılmakla "Davacıların şikayet, yetkiye ve borca itirazlarının reddine, İİK'nın 169/a-6. Maddesi uyarınca takibe konu 2.000.000- TL asıl alacağın %20'si oranında tazminatın davacılardan alınarak davalıya verilmesine" dair karar verildiği, alacaklı tarafından iş bu ilamın şikayete konu Bursa 8.
 İcra müdürlüğünün 2021/9847 esas sayılı dosyası ile 05.11.2021 tarihinde takibe konulduğu, şikayetçi borçluların borçlu olmadıklarının tespiti amacıyla Bakırköy 7.Asliye Ticaret Mahkemesi’nin 01.07.2021 Tarihli 2019/621 Esas sayılı dosyası ile menfi tespit davası açtığı görülmektedir.
@@ -59,6 +65,8 @@ O halde, kanunun yazılı amir hükmü kapsamında borçlular tarafından kambiy
 Borçluların temyiz itirazlarının kabulü ile, Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 14.12.2022 tarih ve 2022/1063 E.-2022/2988 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nun 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2024/1449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020216400)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki sözleşmenin feshi üzerine malların karşı yana iade edilmesine rağmen, müvekkiline ait 5 çekin iade edilmediğini ileri sürerek çeklerin iptaline ve çeklerden dolayı borçlu olunmadığının tespitine, ayrıca davalı aleyhine tazminata karar verilmesini talep etmiştir.
 
@@ -78,6 +86,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının hüküm
 
 ## Yargıtay 4. HD 2023/13250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115931000)
+
 Davalı vekili cevap dilekçesinde; bir yıllık zamanaşımı süresinin dolduğunu, gecikme cezasının haksız ve hukuka aykırı olması nedeniyle Ankara 5.
 
 …
@@ -95,6 +105,8 @@ Taraf vekillerinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Ad
 
 ## Yargıtay 12. HD 2023/8879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993261700)
+
 Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte borçlu şirketin icra mahkemesine başvurusunda; takibe konu senedin, borçlu tarafından imzalanan başka bir belgedeki imza kısmının üstü doldurularak senet haline getirilmek suretiyle sahte olarak oluşturulduğunu ve alacaklı hakkında savcılığa suç duyurusunda bulunulduğunu ileri sürerek takibin iptalini talep ettiği, mahkemece davanın reddine karar verildiği, Dairemizin 19.10.2009 tarih ve 2009/17915 E. - 2009/19605 K. sayılı ilamı ile, asliye ticaret mahkemesinde açılan menfi tespit davasının sonucunun beklenmesi gerektiğinden bahisle kararın bozulduğu, alacaklının bozma kararına karşı karar düzeltme talebinin de Dairemizce reddedildiği, mahkemece bozmadan sonra verilen karar ile Dairemizin değişen içtihatları gerekçe gösterilmek suretiyle menfi tespit davasının beklenmesine gerek olmadığı belirtilerek istemin reddine hükmedildiği, borçlu tarafından temyiz yasa yoluna başvurulması üzerine Dairemizin 17.03.2022 tarih 2022/689 E.- 2022/3472 K.
 Sayılı ilamı ile, bir önceki bozma ilamımız ile menfi tespit davasının sonucunun beklenmesi gerektiğinden bahisle ilamın bozulmasına karar verildiği ve yerel mahkemece de anılan bozma kararına uyulduğu, Dairemizin değişen içtihat değişikliği gerekçe gösterilerek usuli kazanılmış hakkın ihlaline sebep olacak şekilde menfi tespit davasının sonucunun beklenmesine ilişkin karardan dönülmesinin doğru olmadığı, menfi tespit davasının kabulü ile takibe konu senetten dolayı davacının davalılara borçlu olmadığının tespitine karar verildiğinden İİK’nın 72/2 maddesi gereğince takibin derhal durdurulmasına karar verilmesi gerektiği gerekçesi ile ilamın bozulduğu, mahkemece bozmaya uyulmasına karşın alacaklı tarafından takipten feragat edildiğinden konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verildiği, kararın borçlu ile alacaklı tarafından temyiz edildiği görülmüştür.
 
@@ -105,6 +117,8 @@ Sayılı ilamı ile, bir önceki bozma ilamımız ile menfi tespit davasının s
 Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 4. HD 2023/6023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978278300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -130,6 +144,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 11. HD 2023/5686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963210500)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda asıl ve birleşen davaların reddine karar verilmiştir.
 
 …
@@ -145,6 +161,8 @@ Asıl dosyada davacı vekilinin temyiz itirazlarının kabulü ile mahkeme karar
 …
 
 ## Yargıtay 11. HD 2023/3940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933651300)
 
 Davacı vekili dava dilekçesinde; davalı şirket tarafından dava dışı Mardin Su ve Kanalizasyon Genel Müdürlüğü aleyhine Mardin İcra Müdürlüğünde başlatılan icra takip dosyasından müvekkili bankaya 1 inci ve 2 nci haciz ihbarnamelerinin gönderildiğini, müvekkili bankanın süresi içinde haciz ihbarnamelerine cevap verdiğini ve itiraz edildiğini, ancak itirazlara rağmen ilgili icra dosyasından 2004 sayılı İcra ve İflas Kanunu'nun (2004 sayılı kanun) 89 uncu madde hükmüne aykırı olarak 21.06.2019 tarihli üçüncü haciz ihbarnamesinin gönderildiğini, haciz ihbarnamelerine karşı Mardin İcra Hukuk Mahkemesinde şikayet yoluna gidildiğini, akabinde menfi tespit davası açılmadan önce zorunlu dava şartı olan arabuluculuk yoluna 08.07.2019 tarihinde başvuru yapıldığını ancak sonuç alınamadığını, davalı tarafından hukuka aykırı olarak gönderilen haciz ihbarnameleri nedeniyle iş bu menfi tespit davasını açma zorunluluğu doğduğunu ileri sürerek İcra Müdürlüğü dosyasından gönderilen haciz ihbarnamelerine konu olan borca ilişkin müvekkilinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -163,6 +181,8 @@ Menfi tespit davasının konusu 6102 sayılı Türk Ticaret Kanunu'nun 5/A madde
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987826500)
 
 Davacı ... vekili; davalı şirket tarafından Belediye Başkanlığının su pompasına ait elektrik sayacının 544.259,00 TL asıl alacak, 149.243,00 TL gecikme zammı borcu bulunduğuna ilişkin yazı gönderildiğini, su pompasının muntazam çalıştığını ve aylık kullanım bedelinin 7.000,00 TL - 8.000,00 TL olduğunu, kullanım bedelinin yanlış hesaplandığını, davalı şirkete ödenmeyen elektrik borcunun 220.000,00 TL civarında olup gecikme faizi ile birlikte toplam 300.000,00 TL civarında olduğunu ileri sürerek, davalı şirkete 393.502,00 TL borcunun bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -184,6 +204,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/3183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995875600)
+
 Davacı vekili; davalının tarımsal sulama abonesi olup kaçak elektrik kullandığı gerekçesi ile toplam 107.956 TL üzerinden davalı aleyhine icra takibi başlattıklarını, davalının takibe itiraz ettiğini ileri sürerek; itirazın iptaline takibin devamına ve lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -196,6 +218,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 12. HD 2023/2870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926667100)
+
 Takip dayanağı belgeler kambiyo senedi niteliğindeki çekler olduğundan, uyuşmazlıkta, çeklerin keşide tarihlerine göre ibraz sürelerinin bitim tarihi itibariyle 6762 sayılı TTK'nın 730/18. maddesi uyarınca çekler hakkında da uygulanması gereken aynı Kanun'un 662. maddesi, zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır. Bu sebeplerden biri de dava açılmasıdır. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacak bir dava olduğu hususunda bir açıklık bulunmamaktadır. Ancak borçlu tarafından açılacak davada, alacaklı durumundaki davalının savunmalarını def'i yolu ile ileri sürmesi halinde, açılan menfi tespit davasının da zamanaşımını keseceğinin kabulü gerekir. Nitekim Yargıtay HGK'nın 20.01.1996 tarih ve 1996/12-654 E. - 1996/805 K. sayılı kararı ile de aynı ilke kabul edilmiş olup, alacaklı durumundaki davalının savunmalarını def'i yolu ile ileri sürdüğü menfi tespit davası, zamanaşımını keser ve kararın kesinleşme tarihine kadar zamanaşımı işlemez.
 
 Menfi tespit davası sonuçlanıp kesinleşinceye kadar alacaklının takip dosyasında işlem yapma zorunluluğu bulunmadığından 6 aylık zamanaşımı süresi, menfi tespite ilişkin kararın kesinleştiği tarihten itibaren yeniden işlemeye başlar.
@@ -205,6 +229,8 @@ Menfi tespit davası sonuçlanıp kesinleşinceye kadar alacaklının takip dosy
 Temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre alacaklının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve Kanun'a uygun sonucu doğru olan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931175400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin hakkında Kırıkhan 2. Asliye Hukuk Mahkemesinin 2018/374 E. sayılı dosyasından açılan itirazın iptali davasından sonradan haberdar olduğunu ve bu nedenle takip edemediğini, o davanın kabul edildiğini, müvekkilinin istinaf yoluna başvurduğunu, takibe ve davalara konu kefalet sözleşmesinde yer alan ve müteselsil kefil kısmındaki ad ve soyad kısımları ile T.C.
 
@@ -223,6 +249,8 @@ Kırıkhan 2. Asliye Hukuk Mahkemesinde açılan ve henüz kesinleşmemiş olan 
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/8530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843178700)
 
 Davacı, alacak iddiası ile davalının İstanbul 18.
 

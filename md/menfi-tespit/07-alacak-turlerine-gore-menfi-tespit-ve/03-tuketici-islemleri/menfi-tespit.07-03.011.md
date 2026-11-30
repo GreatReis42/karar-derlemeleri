@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2025/1484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146167700)
+
 K A R A R İstanbul Anadolu 1. Asliye Hukuk Mahkemesince, "...Somut uyuşmazlıkta UYAP üzerinden yapılan sorgulamada kaza tarihinde davacının maliki olduğu aracın davalı ... nezdinde sigortalı olduğu, dolayısıyla istemin taraflar arasındaki sigorta sözleşmesinden kaynaklandığı yani istemin Türk Ticaret Kanunun'da düzenlenmiş olan sigorta hukukuna dayandığı..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 10. Asliye Ticaret Mahkemesi ise, "... 04/04/2021 tarihinde davacı ...'in maliki, dava dışı ...'in sürücü, davalının da sigortacısı olduğu ... plakalı aracın karıştığı trafik kazası dolayısıyla davalının dava dışı kişilere tazminat ödediği, bu ödeme sonrası araç malikine karşı alacak iddiasında bulunduğu, davacının da iş bu davada borçlu olmadığının tespiti için dava açtığı, Yargıtay'ın yerleşik içtihatlarına göre sigorta şirketinin halefiyete dayanan rücu istemlerinin sigorta poliçesi kapsamında olmadığı, davacı araç maliki ile davalı ... arasında herhangi bir sigorta ilişkisinin de bulunmadığı bu nedenle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 6502 sayılı Kanunun 2. maddesinde, kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır. Kanunun “Tanımlar” başlıklı 3/1-(k) maddesinde de, tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi; Tüketici işlemi ise mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmelerde dahil olmak üzere her türlü sözleşme ve hukuki işlem şeklinde tanımlanmıştır. Dava, davalı ... şirketinin, zarar gören üçüncü kişiye ödediği tazminatı, taraflar arasında münakid bulunan zorunlu mali mesuliyet sigorta sözleşmesine istinaden, olay yeri terk sebebine dayalı olarak davacı sigortalıdan rücuen tahsili talebiyle başlatmış olduğu takibe yönelik menfi tespit istemine ilişkindir. Bu durumda, taraflar arasındaki sigorta sözleşmesinin tüketici sözlemesi olup olmamasına göre görevli mahkeme tayin edilecektir.
 Davacı sigortalının gerçek kişi tacir olduğuna ve sigortalı aracın da ticari işletmesi kapsamında kullanıldığında dair dosya kapsamında bir bilgi ve belge bulunmadığına ve taraflar arasındaki sigorta sözleşmesine konu aracın kullanım amacı da hususi olduğuna göre, davacı sigortalının tüketici konumunda olduğu, giderek sigorta sözleşmesinin tüketici işlemi niteliğinde bulunduğu, dolayısıyla tüketici mahkemesinin görevli olduğunun kabulü gerekmektedir. Her ne kadar tüketici mahkemesi tarafından verilen görevsizlik kararı yoksa da, görev kurallarının kamu düzeninden olması nedeniyle, uyuşmazlık çıkaran mahkemelerce sınırlı olmaksızın yargı yeri belirlenmesi gerektiği anlaşılmakla, uyuşmazlığın Nöbetçi Tüketici Mahkemesinde görülüp sonuçlandırılmasına karar verilmiştir.
@@ -45,6 +47,8 @@ Esas dosyası ile icra takibine girişildiği, A blok villanın bu dosyada hacze
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ANTALYA 3. ASLİYE TİCARET MAHKEMESİ'nin 21/06/2022 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 17. HD 2025/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171656900)
 
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ:Davalının Yeni Mahalle ... Bulvarı ... Sok.
 
@@ -86,6 +90,8 @@ Bankası'nın 06.01.2022 tarihli müzekkere cevabı ekinde davalı banka ile ...
 
 ## Ankara BAM 22. HD 2025/1288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178569500)
+
 Davacı vekili, davalılardan ... Turz. A.Ş. adına 2011 yılında telefonla arandığını ve Haymana'daki ...
 
 …
@@ -98,14 +104,18 @@ Ankara 4. İcra Müdürlüğü'nün 2015/12109 Esas sayılı dosyasının incele
 
 ## Sakarya BAM 5. HD 2025/1260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167686900)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
 
 Yukarıda sözüedilen yasal düzenlemeler ve tüm dosya kapsamı birlikte değerlendirildiğinde; davacı birleşen dosyalarda davalı olan Zekioğulları Mimarlık Ltd. Şti.'ye ait, Kocaeli ili Başiskele ilçesi ... Mahallesi, ... Sokak No:1 adresindeki inşaat şantiyesinde Zekioğulları Mimarlık Ltd. Şti adına tutulan dava ve takip konusu 23.12.2022 tarihli ... seri numaralı 535.378,37-TL, 31.03.2023 tarihli ... seri numaralı 79.786,37-TL 31.03.2023 tarihli ... seri numaralı 35.585,98-TL bedelli tutanaklara istinaden davacı birleşen dosyalarda davalı olan Zekioğulları Mimarlık Ltd. Şti nin perakende satış sözleşmesi veya ikili anlaşma olmaksızın elektrik enerjisi tüketmek suretiyle kaçak elektrik kullandığının mahkemece toplanan delillerle sabit olduğu, davalı birleşen dosya davacısı dağıtım şirketince her ne kadar kaçak tahakkuk tutanaklarına esas tüketim miktarına göre Zekioğulları Mimarlık Ltd.
-Şti aleyhine borç tahakkuk ettirilmişe de, mahkemece hükme esas alınan ve bir önceki bilirkişi Emrullah Çevirme tarafından düzenlenen rapordaki çelişkileri giderici mahiyette olup heyet halinde düzenlenen ve Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği hükümlerine uygun şekilde hesaplama içeren 22.11.2024 tarihli bilirkişi heyet raporunun gerekçeli ve denetlemeye elverişli mahiyette olduğu, buna göre, Zekioğulları Mimarlık Ltd. Şti nin 23.12.2022 tarihli ... seri numaralı tutanağa istinaden 73.554,55-TL, 31.03.2023 tarihli ... seri numaralı tutanağa istinaden 78.329,66-TL, 31.03.2023 tarihli ... seri numaralı tutanağa istinaden 34.934,68-TL sorumluluğunun bulunduğu anlaşıldığından mahkemece bu miktarlar ve ferileri esas alınmak suretiyle Zekioğulları Mimarlık Ltd. Şti yönünden asıl ve birleşen davaların kısmen kabulüne, asıl dosya davacıları ... ve ...’ın ise adlarına tutulmuş tutanak bulunmayıp yukarıda yer verilen mevzuata uygun bir kaçak tahakkukunun bulunmadığı anlaşıldığından bu davacılar yönünden de asıl davanın kabulüne dair verilen kararlar yerinde görülmüştür.
+Şti aleyhine borç tahakkuk ettirilmişe de, mahkemece hükme esas alınan ve bir önceki bilirkişi ... tarafından düzenlenen rapordaki çelişkileri giderici mahiyette olup heyet halinde düzenlenen ve Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği hükümlerine uygun şekilde hesaplama içeren 22.11.2024 tarihli bilirkişi heyet raporunun gerekçeli ve denetlemeye elverişli mahiyette olduğu, buna göre, Zekioğulları Mimarlık Ltd. Şti nin 23.12.2022 tarihli ... seri numaralı tutanağa istinaden 73.554,55-TL, 31.03.2023 tarihli ... seri numaralı tutanağa istinaden 78.329,66-TL, 31.03.2023 tarihli ... seri numaralı tutanağa istinaden 34.934,68-TL sorumluluğunun bulunduğu anlaşıldığından mahkemece bu miktarlar ve ferileri esas alınmak suretiyle Zekioğulları Mimarlık Ltd. Şti yönünden asıl ve birleşen davaların kısmen kabulüne, asıl dosya davacıları ... ve ...’ın ise adlarına tutulmuş tutanak bulunmayıp yukarıda yer verilen mevzuata uygun bir kaçak tahakkukunun bulunmadığı anlaşıldığından bu davacılar yönünden de asıl davanın kabulüne dair verilen kararlar yerinde görülmüştür.
 
 ## İstanbul BAM 18. HD 2025/1224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158005500)
 
 Bu fıkra hükümlerine aykırı olarak düzenlenen senetler tüketici yönünden geçersizdir." hükmüne yer verildiği, bu düzenlemeye göre düzenlenecek senedin sadece nama yazılı düzenlenmesi gerektiği belirtilmekle somut olayda TTK.654. maddesine göre nama yazılı düzenlenmediği, bu suretle davacılar yönünden senedin geçersiz olduğu anlaşılmakla takip dayanağı senet emre yazılı olarak düzenlendiğinden geçersiz olup, geçersiz bu senet dayanak alınarak takip başlatıldığından keşidecisi ... ve ... lehdarı ... A.Ş. olan, 16/09/2014 düzenleme, 16/10/2014 ödeme tarihli, 190.000,00 TL bedelli bono ve İstanbul ... İcra Müdürlüğü'nün ... esas sayılı kambiyo senetlerine özgü haciz yolu ile takip nedeniyle davacıların davalıya karşı borçlu olmadığının tespitine, keşidecisi ... ve ... lehdarı ... Yatırımları A.Ş. olan, 16/09/2014 düzenleme, 16/10/2014 ödeme tarihli, 190.000,00 TL bedelli bononun davacılar yönünden geçersizliğinin tespitine karar verilmiştir.
 Yukarıda belirtilen gerekçelerle; davalının istinaf başvurusunun usulen kabulüne, HMK m.353/1-b-2 uyarınca ilk derece mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmesi sonuç ve kanaatine oybirliğiyle varılmakla aşağıdaki hüküm kurulmuştur.
@@ -113,6 +123,8 @@ Yukarıda belirtilen gerekçelerle; davalının istinaf başvurusunun usulen kab
 HÜ K Ü M: Gerekçesi yukarıda açıklandığı üzere; A.İstinaf Başvurusu Yönünden; 1.Davalının istinaf başvurusunun usulen KABULÜNE, HMK m. 353/1-b-2 uyarınca İSTANBUL 6. ASLİYE TİCARET MAHKEMESİ'NİN 28/04/2022 tarih, 2019/371 Esas, 2022/342 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 21. HD 2025/1061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144364300)
 
 Davacı vekili, davacının işletmecisi olduğu tıp merkezi işletmesinde, davalı kurum personeli tarafından, yerinde yapılan kontrolde mevcut sayacın dışarıdan elektromanyetik sağlayan şok cihazı ile mevcut sayaç devre dışı bırakılarak kaçak enerji kullandığının tespit edildiği, Covid-19 pandemi sebebi ile cihaz etiket değerleri alınmasına izin verilmediği iddiasıyla sonradan geriye dönük olarak 29.01.2021 tarihli ve K-069213 nolu kaçak/usulsüz elektrik kullanım tespit tutanağı tanzim edilip 31.01.2021 tarihli fatura 194.020,19TL elektrik tüketim bedeli tahakkuk ettirildiğini, düzenlenen faturanın haksız ve yasal mevzuata aykırı olduğunu, sayacın kurulu bulunduğu tıp merkezinin dönüşüm çalışmaları nedeniyle 15.09.2020 tarihinden itibaren tadilata başlandığını ve tadilatın halen devam ettiğini, tadilat süresince sadece kliniğin acil müdahale bölümü aktif durumda olduğunu, acil bölümde de sadece 1 salon tipi klima, 2 bilgisayar, 1 buzdolabı ve 1 derin dondurucu bulunduğunu, bu cihazlar dışında elektrikli cihaz kullanılmadığını ileri sürerek; davacının borçlu olmadığının tespiti ile yasa ve yönetmeliklere aykırı olarak düzenlenen 31.01.2021 tarih ve ... nolu 194.020,19TL bedelli ve
 15.02.2021 son ödeme tarihli faturanın iptaline ve ödenen 51.626,93 TL'nin istirdadına karar verilmesini istemiştir.
@@ -123,6 +135,8 @@ Davacı vekili, davacının işletmecisi olduğu tıp merkezi işletmesinde, dav
 Nolu 194.020,29TL bedelli kaçak/usulsüz elektrik tüketim faturası tahakkukunun Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'ne uygun hazırlanmadığı anlaşılmakla davanın kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, …
 
 ## İstanbul BAM 13. HD 2025/1028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161436900)
 
 Davalı vekili cevap dilekçesinde özetle;
 Davalılardan ... vekili sunmuş olduğu dilekçede özetle; ihtiyati haciz kararının kaldırılması gerektiğini, TTK madde 553 gereğince müvekkilinin sorumlu tutulamayacağını, müvekkilinin şirketle belirtilen biçimde bir ilişkisinin bulunmadığını, kurucu ortak veya yönetim kurulu üyeliğinin hiç olmadığını, bir dönem şirkette dışarıdan yöneticilik yaptığını, davacının sözleşme yaptığı süreçte böyle bir görevinin olmadığını, esasa cevap hakları saklı kalmak kaydıyla itirazın kabulü ile mahkemenin usul ve kanuna aykırı olan ihtiyati haciz kararının kaldırılmasına karar verilmesini savunmuştur.Davalı ... vekili sunduğu cevap dilekçesinde özetle; müvekkilinin dava konusu şirketin genel kurul kararı ile hisselerinin ...'e devrettiğini, yönetim kurulu başkanlığı görevini ...'e verilmiş olduğunu, bu nedenle müvekkili adına husumet itirazında bulunduklarını, müvekkilinin söz konusu projeye ilişkin hiçbir evrakta ya da sözleşmede imzası bulunmadığını, davacı vekili tarafından davacı ile davalı şirket arasında akdedilen sözleşmede davacı ...'den 80.000,00.-TL teslim alınmasına ilişkin belgede müvekkilinin imzasının olmadığını, TTK 4. ve 5. maddeleri gereğince her iki tarafın tacir olması durumunda
@@ -140,11 +154,15 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacı vekili ve davalılardan ..., 
 
 ## İstanbul BAM 3. HD 2025/1028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135712600)
+
 Kullanım yerinde EK-5’te yer alan kaçak elektrik tespit tutanağı düzenlenir ve kullanım yerinin elektriği kesilir. (2) 42 nci maddenin birinci fıkrasının (c) bendi kapsamında sayaca müdahale edildiğine ilişkin şüpheye sebep olacak bir bulguya rastlanılması halinde aşağıda belirtilen kaçak tespit süreci başlatılır;a) Sayaç sökülerek yerine uygun bir sayaç takılmak sureti ile mevcut sayaç incelemeye alınır.b) Sökülen ve takılan sayaçlarla ilgili EK-6’da yer alan sayaç değiştirme tutanağı düzenlenir. c)İnceleme sonucunda sayaca müdahale edilerek tüketimin doğru tespit edilmesinin engellenmesi suretiyle elektrik enerjisinin eksik veya hatalı ölçülerek veya hiç ölçülmeden tüketildiğinin laboratuvar raporu ile tespiti halinde EK-5’te yer alan kaçak tespit tutanağı düzenlenir.ç) Laboratuvar raporu, kaçak elektrik tespit tutanağı ve ödeme bildirimi beraber tüketiciye bildirilir ve aynı süre içerisinde kesme bildirimi düzenlenmek suretiyle kullanım yerinin elektriği kesilir. (3) 42 nci maddenin birinci fıkrasının (ç) bendi kapsamında kullanım yerinde EK-5’te yer alan kaçak elektrik tespit tutanağı düzenlenir ve kullanım yerinin elektriği kesilir.
 (4) Dağıtım lisansı sahibi tüzel kişi, kaçak tespit süreci sonucunda kaçak elektrik enerjisi tüketimi tespit edilen gerçek veya tüzel kişiler ile ilgili Cumhuriyet Savcılığına suç duyurusunda bulunur.(5) Kaçak elektrik enerjisi tüketiminin tespit edilmesinde, ilgili tüzel kişinin tespitini doğru bulgu ve belgelere dayandırması ve tüketici haklarının ihlal edilmemesi esastır.(6) Bu madde kapsamında düzenlenen kaçak elektrik tüketim faturası en geç 3 iş günü içerisinde tüketiciye gönderilir.(7) Bu madde kapsamında yapılan tespit ve işlemler kullanım yerini de içerecek şekilde fotoğraflanır ve iletişim bilgilerinin bulunması halinde kalıcı veri saklayıcısıyla da tüketiciler bilgilendirilir.” Buna göre, " kaçak elektrik enerjisi tüketiminin tespit edilmesinde, ilgili tüzel kişinin tespitini doğru bulgu ve belgelere dayandırması ve tüketici haklarının ihlal edilmemesi esastır.” şeklindeki düzenleme ile menfi tespit davalarındaki genel kural birlikte değerlendirildiğinde; ispat yükünün, kaçak elektrik kullandığı yönündeki tespite dayanarak davaya konu bedeli talep eden davalı şirkete ait olduğu, davalı tarafça süre yönünden iddianın doğru bulgu ve belgeye dayandırılmadığı, bilirkişinin
 hesaplamasının tutanak tarihinde yürürlükte olan 30 Mayıs 2018 tarihli ve 30436 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği’ne göre yapılmış olduğu anlaşılmakla mahkemece yazılı şekilde karar verilmesi isabetli bulunmuştur.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İzmir BAM 6. HD 2025/1003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132801200)
 
 Somut olayda; Dava, davalı bankada bulunan davacıya ait hesaptan ve kredi kartından bilgisi dışında yapıldığı belirtilen para çekme , eft işlemleri nedeniyle takipten önce açılan menfi tespit istemine ilişkindir. Davacı tacir olmadığı, davalı banka ile arasında hesap ve artış karta bağlı sözleşme ilişkisi olduğu, davalı bankanın sözleşmeye ile üzerine düşen yükümlülüğü yerine getirmediği iddiası ile dava açılmıştır. Davacı ile davalı banka arasındaki hukuki ilişki tüketici işlemi olduğundan , uyuşmazlığın, tüketici mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
@@ -158,6 +176,8 @@ elektrik kullanımı bulunup bulunmadığı hususunda bir bilgiye rastlanmadığ
 İncelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşılmakla; taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanununun 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2025/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175491400)
 
 Davacı vekili, müvekkili şirketin ... Rüzgar Enerjisi Santralini işlettiğini, davalı idare ile müvekkili şirket arasında 29.11.2011 tarihli Rüzgar Enerjisi (RES) Katkı Payı Anlaşması imzalandığını, bu anlaşmanın ... Genel Müdürlüğü tarafından onaylanarak 05.12.2011 tarih ve 039113 sayılı yazı ile müvekkili şirkete bildirildiğini, anlaşmanın 3. maddesi ve anlaşma dayanağı Yönetmeliğin 9. maddesinde belirtilen esaslara göre, katkı payının hesaplanması gerektiğini, davalı tarafça anlaşmaya ve yönetmeliğe aykırı olarak yapılan hesaplama sonucu 20.01.2017 tarih ve 7.796.892,90 TL bedelli faturanın düzenlenerek müvekkili şirkete gönderildiğini, müvekkili şirketçe Ankara 20.
 

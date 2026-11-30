@@ -57,6 +57,8 @@ Buna göre; karar tarihi olan 09/04/2025 tarihi itibariyle kesinlik sınırı 40
 
 ## Ankara BAM 23. HD 2026/1094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209579000)
+
 Davalı vekili özetle: Müvekkilinin kooperatiften istifa ettiğini ve bir bağı kalmadığını, istifasından çok önce de kooperatif dairesini sattığını, değişik gider kalemleri adı altında kooperatif harcamaları olarak adlandırdıkları harcama kalemlerinin hukuka aykırı ve geçersiz olduğunu, kooperatifin tasfiye sürecine girdiğini, genel kurul kararını ve yönetim kurulunu bertaraf edecek şekilde tasfiye memurlarının aldığı karar ve uygulamalarının batıl olduğunu, konuya ilişkin suç duyurusunda bulunulduğunu savunarak davanın reddi ile kötüniyet tazminatına hükmedilmesini istemiştir.
 
 İlk derece mahkemesince "....Davacı kooperatifin defterleri tam olarak sunulmadığından defterlerin incelenmesi suretiyle davanın çözüme kavuşturulması mümkün olmamış, karar defteri incelendiğinde üyelerin doğmuş ve doğacak borçları ile ilgili farklı zamanlarda kararlar alındığı ancak kararların bir kısmının Genel Kurul Kararına dayanmadığı, davacı kooperatifin 2011 yılından sonra genel kurullarını 3 yılda bir yapmış olduğu ve yapılan her genel kurulda üyelerden alınması gerekecek aidat tutarı ile ilgili belirleme yapılmadığı, kooperatifin amacına ulaşması nedeniyle tasfiyeye girdiği, tasfiye giderlerini davalının da ödemesinin yasal zorunluluk olduğu bu nedenle tasfiye giderlerinin karşılanması amacıyla genel kurullarda kararlaştırılmış tutarların ödenmesinin gerektiği, genel kurul kararı alınmadan yönetim kurulunun üyelerden aidat talep edemeyeceği, 28/02/2016 tarihinde yapılmış 2015 yılı genel kurulundan bir daha ki genel kurula kadar üyelerden bir defaya mahsus olmak üzere 500,00 TL ve aylıkta 50,00 TL aidat toplanmasına karar verilmiş olması nedeniyle, bu genel kurul kararında belirlenen tutarın davalı tarafça da ödenmesinin gerektiği yine genel kurulda alınan karar gereği %5
@@ -88,6 +90,8 @@ Eldeki davada, tüm dosya kapsamı, tarafların iddia ve savunmaları, icra dosy
 Dosya kapsamında alınan 26/12/2023 tarihli bilirkişi raporunda; araç üzerinde bulunduğu belirtilen cihazın dosyaya sunulan faturalardan hangisine konu olduğunun tespit edilemediği, ayrıca araç üzerinde takılı olduğu belirtilen ... numaralı ID'ye sahip cihazın kim tarafından ve hangi tarihte monte edildiğinin belirlenemediği, söz konusu cihazın araç üzerinde yaklaşık 6 yıl boyunca herhangi bir yaşanmaksızın kullanıldığı, bu nedenle yangının cihazdan kaynaklanmış olması halinde dahi bunun cihazın üretiminden değil, montaj hatasından kaynaklanabileceği ihtimalinin bulunduğu, ancak montajın km tarafından gerçekleştirildiğinin de tespit edilemediği, yine bilirkişi raporunda, yangının araçta bulunan takip cihazından kaynaklanıp kaynaklanmadığının kesin olarak belirlenemediği, montaj hatasına ilişkin iddianın teknik olarak doğrulanmadığı ve yangının başka bir sebepten kaynaklanıp kaynaklanmadığının da ortaya konulamadığının belirtilmiş olduğu görülmektedir.
 
 ## İstanbul BAM 57. HD 2026/1023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206621000)
 
 Davalı vekili cevap dilekçesinde özetle; mahkeme huzurunda ikame edilen davanın esasına ilişkin itirazlarının müvekkili şirketin dava konusu meblağı ödeme yükümlülüğü bulunmadığını, İstanbul Elektrik Tramvay ve Tünel İşlet. Genel Müdürlüğü tarafından müvekkili firmanın aylık hak edişlerinden kesilmekte ve sözleşme sonunda işçilere ödenmek üzere ... nezdinde oluşturulan havuza aktarıldığını, asıl işveren İstanbul Elektrik Tramvay ve Tünel İşlet.
 
@@ -130,6 +134,8 @@ Somut olayda mahkemece, davacı kooperatifin ek aidat alacağı ve takip tarihin
 
 ## Adana BAM 17. HD 2026/944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205336400)
+
 Davacı ile davalı arasında "... Mah. ... Blv.
 
 …
@@ -137,6 +143,8 @@ Davacı ile davalı arasında "... Mah. ... Blv.
 Buna göre;dava tarihi olan 11/08/2023 itibariyle kesinlik sınırı 17.830,00 TL olup davacının dava dilekçesinde dava değerini 54.667,10 TL olarak gösterdiği, Merkezi Takip Sistemi ... sayılı dosyasında talep edilen toplam alacak miktarının da 54.359,34 TL olduğu, mahkemece 42.842,56 TL üzerinden davanın kısmen kabulüne karar verildiği, fazlaya ilişkin 11.824,54 TL bakımından davanın reddine karar verildiği, davanın kısmen reddine yönelik kararın dava tarihi olan 2023 yılı itibariyle davacı yönünden istinaf sınırının altında kaldığı ve davacı yönünden kesin nitelikte olduğu, gerekçeli kararda sehven istinaf kanun yolunun açık olduğunun gösterilmesinin kesin olan karar hakkında taraflara istinaf yoluna başvurma hakkı sağlamayacağı anlaşılmıştır.
 
 ## Ankara BAM 25. HD 2026/905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204675700)
 
 Mahkemece, davanın reddine karar verilmiştir.
 
@@ -182,6 +190,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ES
 
 ## İstanbul BAM 13. HD 2026/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208456800)
+
 Davacı vekili dava dilekçesinde özetle; Davalı aleyhine, ....İcra Müdürlüğü’nün ...
 
 …
@@ -199,6 +209,8 @@ Dava itirazın iptali davası olup, yetkili icra dairesinde başlatılmış geç
 Maddesine göre davalıların icra müdürlüğünün yetkisine yapılan itirazlarının reddine karar verilmiştir.
 
 ## Adana BAM 9. HD 2026/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204260800)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı asıl borçlu ....'nin davacının .... imzalamış olduğu Genel Kredi sözleşmesine istinaden kullandırılmış olan ... nolu taksitli ticari kredi alacaklarından kaynaklı borcu bulunmakta olduğunu, davalı ... ise söz konusu genel kredi sözleşmelerini müşterek borçlu-müteselsil kefil sıfatıyla imzaladığını, kefil ...'ın sorumlu olduğu miktarların 2.000.000,00.TL ve 500.000,00.TL olup toplamda 2.500.000,00.TL olduğunu, arabuluculuğa başvurulduğunu ancak anlaşma sağlanamadığını, borçlu .... tarafından söz konusu krediler çekildikten sonra taksit tutarlarını ödemede geciktiğini ve taksit tutarları asıl borçlu .... ve kefil ...'a gönderilen .... Noterliğinin ... tarihli ... yevmiye nolu ihtarnameye rağmen ödenmediğini, taksit tutarlarının ödenmemesi üzerine kredi hesabı kat edildiğini, ....
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998704000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsen bilirkişi raporu ve tüm dosya kapsamına göre, kazaya karışan davacıya ait ... plaka sayılı aracın kaza tespit tutanağında 0,56 promil alkollü olduğu belirtilen araç malikinin oğlu ... tarafından kullanıldığı, araç sürücüsünün kazanın oluşumunda birinci derecede etken ve %100 (yüzde yüz) oranında tam kusurlu olduğu, kazanın oluşumunda başkaca etken kusur bulunmadığı, hadise esnasındaki sürücününü tespit edilemediği ve belirli olmadığı, araç sürücüsünün olay yerini terk ettiği, kaza anında kaza yerinde olmayan bir kişinin haricen daha sonra kaza anında olduğunun kaza tespit tutanağı dışında ispatının mümkün olmadığı, belirtilerek; davanın reddine, karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Diğer bir anlatımla, sürücünün alkollü olması tek başına hasarın temi
 İzmir 6.Asliye Ticaret Mahkemesinin 13.04.2022 tarih 2019/601 E. 2022/339 K. sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 4. HD 2023/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938288300)
 
 Davalı ... A.Ş. vekilinin cevap dilekçesinde; ... plaka sayılı aracın müvekkili şirket nezdinde 1833-K-1005329-000 nolu ZMMS poliçesi ile sigortalı olduğunu, poliçeye göre teminatın 100.000,00 TL ile sınırlı olduğunu müvekkili şirketin poliçeden kaynaklı sorumluluğunun gerçek zarar ve sigortalı araç sürücüsünün kusur oranı ile sınırlı olduğundan davanın reddini savunmuştur.
 
@@ -51,6 +55,8 @@ Davalılardan ... vekilinin tüm istinaf nedenleri yerinde görülmediğinden 61
 
 ## Konya BAM 3. HD 2023/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935701400)
+
 Davacı vekilinin sunmuş olduğu bedel arttırım dilekçesinde özetle; Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik Hükümlerine göre maluliyet oranı tespit edilmesini talep etmiş ve bu kapsamda maluliyet tespit edildiğini, tespit edilen maluliyet oranına göre Aktüer hesaplama yapılmış olup buna göre harcı tamamlamamız gerektiğini, dava dilekçesinde toplamda 100,00 TL'nin davalıdan tahsili ile müvekkile verilmesine karar verilmesi talep edildiğini, dosyada alınan raporlar sonrası dosyada müvekkil için yeniden rapor alındığını ve bu rapor doğrultusunda harcı tamamlama gereği gereğinin hasıl olduğunu, bilirkişi raporu doğrultusunda fazlaya ilişkin hakları eksik belirlenen haklarına yönelik itiraz, istinaf ve temyiz hakkımız saklı kalmak koşuluyla; Geçici iş göremezlik maddi tazminat : 9.169,26 TL, Tedavi gideri maddi tazminatı: 3.825,00 -TL, Bakıcı gideri : 2.501,55 TL, Sürekli İş Göremezlik tazminatı :
 179.029,44 TL olmak üzere toplam 194.525,25 TL'nin davalıdan temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte (geçerli teminat limiti ile sınırlı olmak üzere) davalılardan müştereken ve müteselsilen tahsili ile müvekkie ödenmesine, yargılama giderleri ile ücreti vekaletin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -65,6 +71,8 @@ Müterafik kusur indirimi değerlendirilmesinde; davalının davacının trafik 
 Davacı ve davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının HMK.nın 353/1-a.6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913036700)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -83,6 +91,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 17. HD 2023/847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936331700)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davacı sigorta şirketine sigortalı ... Hastanesinde 14/08/2016 tarihinde meydana gelen yangın olayında davalılar tarafından sigortalı hastaneye satılan hava temizleme cihazı ile anestezi cihazının herhangi bir etkisinin olmadığı, rücu davasında zararın meydana gelmesinde davalı tarafın sorumlu olduğunun ispat külfetinin davacı tarafa ait olduğu, olay sonrasında İtfaiye Müdürlüğü tarafından düzenlenen yangın raporu ve bilirkişi heyeti tarafından düzenlenen 17/05/2019 tarihli raporlarda yangının çıkmasında ameliyathanede kullanılan priz ve çoklu fişlerin etkili olduğu, bu nedenlerle davacı tarafından davalılar aleyhine açılan davanın sübuta ermediğinden davanın reddine karar verilmiştir.
 
 …
@@ -90,6 +100,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 vadeli elektronik cihaz sigortası ile sigortalı olduğu, 14/08/2016 tarihinde gerçekleşen yangın nedeniyle sigortalı hastanede hasar meydana geldiği ve davacı sigorta şirketince sigortalıya 2.935.440,23 TL ve 200.000 USD tazminat ödendiği, davacı sigorta şirketince yangının çıkmasına davalı ... A.Ş tarafından satılmış olan anestezi cihazı ile diğer davalı ... Şirketi tarafından sigortalıya satılan hava temizleme cihazının sebebiyet verdiği, dolayısıyla ödenen tazminattan sorumlu oldukları iddiasıyla, ödenen bedelin her iki davalıdan rücuen tahsili talebini içeren eldeki davayı açtığı anlaşılmaktadır. Mahkemece alınan bilirkişi raporu ve itfaiye yangın raporu ile yangının çıkış sebebinin davalılarca sigortalıya satılan cihazlardan kaynaklanmadığı, aynı hattan beslenen 4 adet prize takılı ve ameliyathane içinde kullanımı ve devamında çoklu priz kullanımı ile ısınma artacağı bu da kablo ve priz ve çoklu priz girişlerinde, yerine tam oturmamış priz gevşek bağlantı ve hareketli cihazların ileri geri itilerek priz ve fişlerin yerinden oynaması daha fazla akım çekimine ve dolayısıyla priz başı ve fiş yuvalarında yangın başlangıcına neden olduğu gerekçesiyle davanın reddine karar verilmiş …
 
 ## Ankara BAM 26. HD 2023/816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963662800)
 
 Davacı vekili, 29.08.2014 tarihinde davalı ... şirketine zorunlu mali mesuliyet sigortası ile sigortalı, davalı ...'ya ait ve davalı ... idaresindeki ... plakalı araç ile davacı yayalara çarpması sonucu davacıların yaralandıklarını, yaralanmalarının basit tıbbi müdahale ile giderilemeyecek nitelikte olduğunu, davalı sürücünün kazanın meydana gelmesinde tam kusurlu olduğunu, davacıların kaza nedeniyle gördüğü tedavi ve bakım giderlerini, kaza nedeniyle uğradıkları kazanç kabı, geçici-sürekli iş göremezlik, çalışma gücünün azalmasından doğan efor kaybı ve ekonomik geleceklerinin sarsılmasından dolayı uğradıkları ekonomik zararlarının giderilmesi için fazlaya ilişkin talep ve dava hakkı saklı kalmak kaydıyla davacılar için ayrı ayrı 5.000,00TL toplamda 10.000,00-TL maddi tazminatın kaza tarihinden itibaren işleyecek reeskont avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini (sigorta şirketi teminat limiti dahilinde) davacıların bedensel zararları nedeniyle duyduğu acı, ızdırap ve elemden dolayı ayrı ayrı 20.000,00TL toplamda 40.000,00TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...’dan ve araç sahibi ...’dan tahsilini
 talep etmiş, 28.10.2019 tarihli açıklama dilekçesi ile her bir davacı için talep ettiği 5.000,00TL maddi tazminatın, 500,00TL'sinin tedavi ve bakım gideri, 2.200,00TL'sinin geçici iş göremezlik tazminatı, 2.200,00TL'sinin sürekli iş göremezlik tazminatı, 100,00TL'sinin efor kaybı tazminatı olduğunu belirttiği, 28.07.2020 tarihli bedel artırım dilekçesi ile davacı ... için talebini 850,50TL tedavi ve bakım gideri, 2.200,00TL geçici iş göremezlik tazminatı, 28.051,19TL sürekli iş göremezlik tazminatı, olmak üzere toplam 31.201,69TL'ye, davacı ... için talebini 1.701,01TL tedavi ve bakım gideri, 5.167,06TL geçici iş göremezlik tazminatı, 52.660,52TL sürekli iş göremezlik tazminatı, olmak üzere toplam 59.628,58TL'ye yükseltmiştir.
@@ -113,6 +125,8 @@ Davacılar vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1
 
 ## Trabzon BAM 4. HD 2022/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761582300)
+
 Davacı vekili dava dilekçesinde özetle; davacının 28/08/2012 tarihinde 14 yaşındayken Karadeniz Teknik Üniversitesi Farabi Hastanesinde geçirmiş olduğu kalça ameliyatı sonucunda sağ ayağı ile sağ ayak bileği sağa doğru eğilmesi suretiyle en az %73 oranında sakat kaldığını, ihbar olunan doktorun davalı sigorta şirketinin Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk sigortalısı olduğunu, davacının zararın doğduğunu 27/09/2016 tarihinde öğrendiğini, davalı sigorta şirketinin ise davacının sakatlık halinden dava tarihi itibariyle öğrendiğini, tüm bu nedenlerle davalarının kabulü ile davacı için 5.000,00 TL sürekli sakatlık tazminatının ve 200.000,00 TL manevi tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden tazminine karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -129,6 +143,8 @@ Zararın sebebi malpraktis olduğu takdirde hekim meydana gelen zarardan sorumlu
 
 ## Ankara BAM 21. HD 2021/923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669099100)
+
 Davacı vekili dava dilekçesinde özetle; merkez adresi Ankara'da bulunan lojistik firması olan davacı şirket adına kayıtlı çekici tır ve çekici tira takılı dorseli aracın Ankara ilinden Gaziantep ili istikametine doğru E-90 karayolunda ... köyü mevkiinde araç sürücüsü ...’ın dikkatsizliği ve tedbirsizliği neticesinde 26.03.2018 tarihinde gerçekleşen trafik kazasında deterjan yüklü olan dorsenin, çekicinin taşınan yükün hasarlandığını, dorsedeki hasarın tazmini için davalı sigorta şirketine yapılan başvurunun haksız ve hukuki dayanaktan yoksun bir gerekçe ile kaza yerini terk ettiği gerekçesiyle reddedildiğini , müvekkiline ait araç sürücüsünün can güvenliğini düşünerek kaza yerinden uzaklaştığını, araç sürücüsünün kendi imkanlarıyla gittiği hastaneden alkolsüz olduğuna dair rapor aldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 4.000,00 TL tazminatın rizikonun gerçekleşme tarihi olan 26/03/2018 tarihinde itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 …
@@ -144,6 +160,8 @@ Davalı vekili cevap dilekçesinde özetle; davanın davalı şirket nezdine kas
 İstinafa başvuran davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Konya BAM 3. HD 2019/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741082700)
 
 Davalı vekili 23/10/2017 havale tarihli cevap dilekçesinde özet olarak; davaya konu poliçe tanzim edilmeden önce 26.04.2016 tarihinde yürürlüğe giren 6704 Sayılı Kanun ile 2918 Sayılı Karayolları Trafik Kanunu'nun 97. maddesi değiştirilmiş, trafik kazasından doğan dava yoluna gitmeden önce ilgili sigorta şirketine yazılı olarak başvurunun bir dava şartı haline getirildiğini, anılan mevzuat gereği davacı tarafça müvekkili şirkete yapılan başvuruya istinaden istinaden şirket nezdinde 2017 T ... numaralı hasar dosyasının açıldığını, ibrazı zorunlu evrakların kendilerine sunulmadığını, evrakların eksik olması nedeniyle yeterli bir değerlendirmenin yapılamadığını, müvekkili şirkete yapılan başvurunun geçerli bir başvuru sayılmasının mümkün olmadığığından davanın şartı yokluğundan reddine karar verilmesinin gerektiğini, öncelikle kusur durumunun kesin ve net olarak tespititin gerektiğini, müvekkili şirket nezdindeki sigorta poliçesinin 22/06/2017 tarihinde tanzim edildiğini, bu poliçenin 01/06/2015 tarihli Trafik Sigorta Poliçesi Genel Şartlarına tabi olduğunu, kabul anlamına gelmemek kaydıyla mevzuat gereği maluliyet tazminatına ilişkin hesaplamanın güncel hesaplama tabloları esas
 alınmak suretiyle yapılmasının gerektiğini, davacının geçici iş göremezlik talebinden müvekkilinin sorumlu tutulamayacağını, dava konusu olayda hatır taşıması olup olmadığı hususunun tespitinin gerektiğini, olayda hatır taşıması var ise tazminatta indirim yapılmasının gerektiğini, faize hükmedilmesi halinde de dava tarihinden itibaren faize hükmedilmesinin gerektiğini belirterek; davanın reddine, yargılama giderleri ile ücreti vekaletin davacıya yükletilmesine karar verilmesini talep ve beyan etmiştir.

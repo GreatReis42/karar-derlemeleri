@@ -111,6 +111,8 @@ Gerçekten 4389 sayılı Kanun’un 15/3 maddesinin ilk cümlesi Kanun’un diğ
 
 ## İzmir BAM 17. HD 2026/1744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227756500)
+
 Sözleşmeyle bağlı olmama bildiriminde (iptal hakkı) bir yıllık kısa süre, iradeyi sakatlayan sebeplerin öğrenilmesi veya korkunun etkisinin ortadan kalkmasıyla başlar. Bir yıllık hak düşürücü sürenin, daha uzun bir süre ile de sınırlandırılıp sınırlandırılmayacağı doktrinde tartışmalıdır. İradesi bozulan kimse, sözleşmeyi yaptıktan 5, 10 veya 30 yıl sonra yanılma veya aldatmayı öğrenmişse, öğrenme tarihinden bir yıllık süre içerisinde sözleşmeyi iptal edip edemeyeceği konusunda görüş birliği bulunmamaktadır. Bir görüş, sözleşme tarihinden itibaren 10 yıl geçmesi halinde, iptal hakkının son bulacağını ileri sürmekte, diğer görüşe göre ise, TBK'nun 39. maddesinde kanun koyucunun daha uzun bir süreyi bilerek koymadığı, kanunun açık hükmü karşısında yorum yoluyla yeni kural konulamayacağı, böyle bir süre konulmasının kanun koyucunun amacına aykırı olacağı ve anılan maddenin açık hükmüne aykırı olacağı belirtilmektedir (Eraslan Özkaya, Yanılma, Aldatma Korkutma Davaları, sf, 437-438).
 
 ## Ankara BAM 26. HD 2026/754 K.
@@ -120,7 +122,5 @@ Sözleşmeyle bağlı olmama bildiriminde (iptal hakkı) bir yıllık kısa sür
 Amaçsal Yorum ve tarihsel yorum açısından, Yönetmelik hükmü değerlendirildiğinde, tanzim edilen poliçelerde, aracın şehirlerarası ya da uluslararası taşımacılık faaliyeti çerçevesinde çalışan bir araç olduğu ve bu nedenle gerek sözleşme ilişkisi bulunanların, gerekse de 3. Kişilerin zararları açısından limitlerin 2 katı uygulanacağı belirtilmediği gibi limitler poliçede iki katı olacak şekilde de, gösterilmemiştir. Nitekim primlerin 2 kat olacak şekilde belirlendiğine yönelik poliçece açık bir hükümde bulunmamaktadır. Bu durum karşısında, Yönetmelikte 28/A maddesindeki "Karayolu Taşıma Kanunu kapsamında şehirlerarası ve uluslararası taşımacılık yapan araçlar için" ibresinin, önceki yasal durum, Yönetmelik geçici maddesindeki geçiş hükümleri, Yönetmelikteki düzenleme şekli ve tanzim edilen poliçedeki hükümler nazara alındığında, 4925 Sayılı Yasa Kapsamında taşınan yolcuların zararı yönünden iki katı uygulanacağı kabul edilebilir.
 
 ## Gaziantep BAM 11. HD 2025/662 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143779700)
 
 2004 sayılı İİK, usul hukukumuzun icra ve iflas hükümlerini düzenleyen temel kanunudur. Usul hukuku kurallarının maddi hukuk kurallarından en önemli farkı usul hukuku kurallarının yargılamada eşitlik ilkesinin sağlanması için yorum farklılığı yaratmayacak şekilde kazuistik yöntemle hazırlanmış olmalarıdır. Bu nedenle usul hukuku hükümlerinin mefhumu muhalifinden istinbat edilmesi / karşı yorum yoluyla genişletilmesi mümkün değildir. Usul hukuku hükümlerinde açıkça tanınmamış bir hak bu yorum yöntemiyle taraflara tanınamaz.

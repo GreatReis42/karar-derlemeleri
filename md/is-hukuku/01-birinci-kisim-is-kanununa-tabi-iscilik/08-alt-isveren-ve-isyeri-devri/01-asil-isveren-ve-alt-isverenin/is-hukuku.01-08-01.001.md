@@ -25,19 +25,27 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163530400)
+
 Muvazaa ise 6098 sayılı Kanun'da düzenlenmiş olup tarafların üçüncü kişileri aldatmak amacıyla, kendi gerçek iradelerine uymayan, aralarında hüküm ve sonuç meydana getirmesini arzu etmedikleri, görünüşte bir anlaşma olarak tanımlanabilir. Muvazaada, taraflar arasında üçüncü kişileri aldatma kastı bulunmakta ve sözleşmedeki gerçek amaç gizlenmektedir. Muvazaa genel ispat kuralları ile ispat edilebilir. Bunun dışında işverenler arasında muvazaalı biçimde asıl işveren alt işveren ilişkisi kurulmasının önüne geçilmek amacıyla 4857 sayılı Kanun'un 2 nci maddesinin sekizinci fıkrasında bazı muvazaa kriterlerine de yer verilmiştir. Maddenin sekizinci fıkrasına göre, asıl işverenin işçilerinin alt işveren tarafından işe alınarak çalıştırılmaya devam ettirilmesi suretiyle hakları kısıtlanamaz veya daha önce o işyerinde çalıştırılan kimse ile alt işveren ilişkisi kurulamaz. Aksi hâlde ve genel olarak asıl işveren alt işveren ilişkisinin muvazaalı işleme dayandığı kabul edilerek alt işverenin işçileri başlangıçtan itibaren asıl işverenin işçisi sayılarak işlem görürler.
 İşletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işler dışında asıl iş, bölünerek alt işverenlere verilemez.
 
 ## Yargıtay HGK 2024/42 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007539600)
+
 İşverenler arasında muvazaalı biçimde asıl işveren-alt işveren ilişkisi kurulmasının önüne geçilmek amacıyla 4857 sayılı Kanun'un 2’nci maddesinde bazı muvazaa kriterlerine yer verilmiştir. Muvazaa Borçlar Kanunu'nda düzenlenmiş olup, tarafların üçüncü kişileri aldatmak amacıyla, kendi gerçek iradelerine uymayan, aralarında hüküm ve sonuç meydana getirmesini arzu etmedikleri, görünüşte bir anlaşma olarak tanımlanabilir. Muvazaada, taraflar arasında üçüncü kişileri aldatma kastı bulunmakta ve sözleşmedeki gerçek amaç gizlenmektedir. Muvazaa genel ispat kuralları ile ispat edilebilir. Bundan başka 4857 sayılı Kanun'un 2’nci maddesinin yedinci fıkrasında sözü edilen hususların, aksi kanıtlanabilen adi kanuni karineler olduğu kabul edilmelidir.
 
 ## Yargıtay HGK 2023/1083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978432300)
 
 Alt işveren, bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik sebeplerle uzmanlık gerektiren işlerde iş alan ve görevlendirdiği işçileri sadece bu işyerinde çalıştıran diğer işveren olarak tanımlanabilir. Alt işverenin iş aldığı işveren ise, asıl işveren olarak adlandırılabilir. Bu tanımdan yola çıkıldığında asıl işveren-alt işveren ilişkisinin unsurları, iki ayrı işverenin olması, mal veya hizmet üretimine dair bir işin varlığı, işçilerin sadece asıl işverenden alınan iş kapsamında çalıştırılması ve tarafların muvazaalı bir ilişki içine girmemeleri gerekir. 4857 sayılı Kanun'un 2. maddesinde asıl işveren-alt işveren ilişkisini sınırlandırılması yönünde kanun koyucunun amacından da yola çıkılarak asıl işin bir bölümünün alt işverene verilmesinde “işletmenin ve işin gereği” ile “teknolojik sebeplerle uzmanlık gerektiren işler” ölçütünün bir arada olması gerektiği belirtilmektedir.
 4857 sayılı Kanun'un 2. maddesinin 6. ve 7. fıkralarında tamamen aynı biçimde “işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işler” sözcüklerine yer verilmesi bu kararlılığı ortaya koymaktadır.
 
 ## Yargıtay HGK 2021/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685836000)
 
 4857 sayılı İş Kanunu’nun 2/6. maddesinde “…Bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir….” şeklinde tanımlanmakta olup, işveren niteliği işçi çalıştırmanın doğal sonucudur. Yasanın tanımından hareketle, “asıl işveren-alt işveren” ilişkisi için, işyerinde iş sahibinin de işçi çalıştırıyor olması koşulu aranır. Sigortalı çalıştırmayan “işveren” sıfatını kazanamayacağı için, bu durumdaki kişilerden iş alanlarda aracı sayılmayacak ve anılan madde kapsamında dayanışmalı sorumluluk doğmayacaktır.
 
@@ -56,6 +64,8 @@ Ancak bu gibi durumlarda işçilik alacakları hesabı noktasında hizmetlerin d
 İcra takiplerinde tahsilinden vazgeçilen kısma ilişkin olarak harç alınmaksızın düşme kararı verilir, takip giderleri ile vekâlet ücreti taraflar üzerinde bırakılır. Ancak, bu kapsamda alt işverene rücu edilerek takip ve tahsil edilmiş olan tutarlar, alt işverenler lehine hiçbir şekilde alacak hakkı doğurmaz ve tahsil edilmiş tutarlar iade edilmez.” hükmü düzenlenmiştir. 4734 sayılı yasanın 62/1-e bendinin yollamasıyla 5018 sayılı yasa kapsamındaki 5018 sayılı yasaya ekli (1), (2), (3), (4) sayılı cetvellerde sayılan kuruluşlar arasında davacı bulunmadığından bu kanun değişikliğinin eldeki dosyada uygulanamayacağı değerlendirilmiştir.
 
 ## Diyarbakır BAM 6. HD 2025/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186730800)
 
 Anayasa Mahkemesinin 27/12/2023 tarih ve 2018/96 Esas, 2023/222 Karar sayılı kararında belirtildiği üzere; dava konusu kural ile kamu kurum ve kuruluşlarında istihdam edilen işçilere 4857 sayılı Kanun’un 21. maddesi uyarınca yapılan ödemelerin rücu edilemeyeceği düzenlenmektedir. Söz konusu ödemenin rücu edilmeyeceği kişiler ise ilgili idare adına hareket eden kişilerdir. Nitekim kuralın gerekçesinde kamu kurum ve kuruluşlarında çalışanların iş sözleşmesinin feshinin mahkeme veya özel hakem tarafından geçersiz sebebe dayandığına hükmedilmesi hâlinde ödenen tazminatın ilgili idaredeki kişilere yükletilemeyeceği belirtilmektedir. Kuralın gerekçesinde tazminat lafzı yer almakla birlikte kuralda böyle bir sınırlamaya yer verilmediğinden 21. madde gereği yapılan tüm ödemelerin ilgili idaredeki kişilere rücu edilememesi sonucu doğmaktadır. Bu sayede feshin geçersizliği durumunda işe iadesine hükmedilen kişinin başlatılmaması durumunda ortaya çıkan tazminat, çalışılmayan süreye ilişkin ücret ve diğer haklar ile bildirim süresine ait ücret ödemeleri ilgili idaredeki kişilere rücu edilemeyecektir. Bu nedenle;
 375 sayılı Kanun Hükmünde Kararnameye eklenen ek madde 21'deki düzenlemenin somut olayda uygulama yeri bulunmamakta olup, davacı asıl işveren tarafından ödenmek zorunda kalınan tazminat, alacak ve fer'ilerinin tamamının alt işverenlerden talep edilmesine yasal bir engel bulunmamaktadır.

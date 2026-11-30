@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/7781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931121100)
+
 Davacı vekili, davacıya davalı kurum tarafından 8 adet ödeme emri düzenlenerek tebliğ edildiğini, ödeme emirlerinin 2002 yılına ait işsizlik sigorta primlerine ilişkin olduğunu, talep edilen alacakların zamanaşımına uğradığını belirterek ödeme emirlerinin iptalini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 10. HD 2023/7661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933185400)
+
 2019/24227 takip nolu (2016/5-12 dönemine ait 177,77 TL damga vergisi ve 111,29 TL gecikme zammı olmak üzere) 289,06 TL bedelli, toplam 414.647,18 TL tutarındaki ödeme emirlerinin 19/12/2019 tarihinde tebliğ edildiği, 6183 sayılı Kanun'un (7061 sayılı Kanunun 9 uncu maddesiyle değişik) 58/1 inci maddesinde kendisine ödeme emri tebliğ olunan şahsın ödeme emrine karşı tebliğ tarihinden itibaren 15 gün içinde itiraz edebileceğinin düzenlendiği, davanın 23.12.2019 tarihinde yasal süresinde açıldığı anlaşılmıştır.
 
 …
@@ -47,6 +51,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/7521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930933500)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -63,6 +69,8 @@ Davalı vekili cevap dilekçesinde özetle; ödeme emirlerinin iptaline ilişkin
 Hükmün 5-numaralı bendinin tamamen silinerek hüküm fıkrasından çıkarılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/7468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933060900)
 
 İlk Derece mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne dair karar verilmiştir.
 
@@ -86,6 +94,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/6980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928389900)
+
 Davacı dava dilekçesinde özetle; dava dışı Italygaz Otom. İnş. Pet.
 
 …
@@ -101,6 +111,8 @@ Tüm dosya kapsamı, toplanan deliller, konu ile ilgili yasal mevzuat ve alınan
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/6904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928165100)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -123,6 +135,8 @@ Hüküm fıkrasının 10 no’lu bendinin silinerek yerine “Davalı kendisini 
 
 ## Yargıtay 10. HD 2023/6903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939025100)
+
 Mahkemece bozma doğrultusunda yeniden yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
 
 …
@@ -138,6 +152,8 @@ Dairenin 26.05.2014 tarih ve 2014/5023 Esas, 2014/12723 Karar sayılı ilamı il
 Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/6873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953009100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -161,6 +177,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/6556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952864500)
+
 Davacı vekili, davacının sakatlık indirimi kapsamında 27.02.2010 tarihinde vermiş olduğu dilekçe ile emeklilik talep ettiğini, davalı kurumun emeklilik talebini kabul ederek emekliye ayırdığını ve davalı kuruma başvuru tarihi olan 27.02.2010 tarihinden beri emeklilik aylığı aldığını ancak davalı Kurumun Maluliyet ve Sağlık Kurulları Daire Başkanlığı'nca tüm vücut kaybı oranının %36 olduğuna karar verildiğinden, emekli aylığının kurum hatası olarak iptal edilmiş olduğunu, son 5 yıl içinde alınmış emekli aylığı olan toplam 67062,48 TL'nin geri ödenmesini, ayrıca davacıya tekrar emekli aylığının bağlanması için 175 gün daha prim ödemesi gerektiğinin bildirildiğini, ancak davacının, prim gün borcu bulunmadığı gibi, hizmetini tam olarak yerine getirdiğini beyan ederek davacının emeklilik maaşının 27.02.2010 tarihinden itibaren başlatılmasına, talep edilen 67.062.48 TL borçlu olmadığının tespitine, davalı kurum tarafından tahakkuk ettirilen prim borcuna ilişkin 175 günlük prim borcu ve faizinin iptaline, bugüne kadar ödenmemiş olan maaşlarının davacıya ödenmesine ve fazlaya ilişkin haklarının saklı tutulmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -179,6 +197,8 @@ tarihli ve 18156 sayılı raporunda; davacı ...’ın engel durumuna göre tüm
 
 ## Yargıtay 10. HD 2023/6334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915955100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kabulüne, birleşen davanın reddine karar verilmiştir.
 
 …
@@ -195,6 +215,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; davacı ve eski e�
 Davalı kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/6185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978421000)
 
 İlk Derece Mahkemesince, (kapatılan) 21. Hukuk Dairesinin bozma kararına uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -216,6 +238,8 @@ Davalı kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 10. HD 2023/5415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926068700)
+
 Davacı vekili dava dilekçesinde özetle; davacının 2009-2019 yılları arasında Alpu Belediye Başkanı olarak görev yaptığını, görev yaptığı dönemde kanun değişikliği ile belediyelerin hizmet alımı yoluyla gerçekleştirdiği temizlik, güvenlik vb bazı işlerin belediye başkanlıkları eli ile yürütülmesine karar verildiğini, bu nedenle Alpubel Enerji Üretim Tarım Hayvancılık Danş. İnş. Tic.
 
 …
@@ -232,6 +256,8 @@ Bu bağlamda; İcra ve İflas Kanunu’nun 179 uncu maddesi uyarınca iflasını
 
 ## Yargıtay 10. HD 2023/5303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943229200)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabul kısmen reddine dair, karar verilmiştir.
 
 …
@@ -240,7 +266,7 @@ Davalı kurum vekili cevap dilekçesinde özetle; davacının tebliğ edilen öd
 
 …
 
-Yukarıda belirtilen esaslar dahilinde, borçlunun 7 günlük itiraz süresi zarfında dava açması halinde, davanın esası hakkında bir değerlendirme yapılacağı hususunda bir tereddüt bulunmamaktadır. Bu sürenin geçirilmesi halinde ise, davacının kamu borçlusu olup olmadığı incelenecektir. Kamu borçluları açısından 7 günlük sürenin geçirilmesi halinde menfi tespit davası açma hakkı bulunmamaktadır; ancak 3. kişiler bakımından menfi tespit davası açma süresi 6183 sayılı Kanunu 79 uncu maddesi uyarınca 1 yıldır. Somut durumda, Mahkemece yukarıda açıklanan maddi ve hukuki olgulara göre, davacının, Yönetim Kurulu Başkanı olduğu ve tek başına temsil ilzama yetkili kılındığı 04.07.2006 tarihinden sonrasına ait prim borçlarından sorumlu olduğu; davacının 21.07.2005 tarihinde ise 3 yıl için Yönetim Kurulu üyesi seçildiği, Yönetim Kurulu Başkanı Şahin Torun'un tek imza ile şirketi temsil ve ilzama yetkili kılındığı anlaşılmakla;
+Yukarıda belirtilen esaslar dahilinde, borçlunun 7 günlük itiraz süresi zarfında dava açması halinde, davanın esası hakkında bir değerlendirme yapılacağı hususunda bir tereddüt bulunmamaktadır. Bu sürenin geçirilmesi halinde ise, davacının kamu borçlusu olup olmadığı incelenecektir. Kamu borçluları açısından 7 günlük sürenin geçirilmesi halinde menfi tespit davası açma hakkı bulunmamaktadır; ancak 3. kişiler bakımından menfi tespit davası açma süresi 6183 sayılı Kanunu 79 uncu maddesi uyarınca 1 yıldır. Somut durumda, Mahkemece yukarıda açıklanan maddi ve hukuki olgulara göre, davacının, Yönetim Kurulu Başkanı olduğu ve tek başına temsil ilzama yetkili kılındığı 04.07.2006 tarihinden sonrasına ait prim borçlarından sorumlu olduğu; davacının 21.07.2005 tarihinde ise 3 yıl için Yönetim Kurulu üyesi seçildiği, Yönetim Kurulu Başkanı ...'un tek imza ile şirketi temsil ve ilzama yetkili kılındığı anlaşılmakla;
 Mahkemece, 21.07.2005 – 04.07.2006 tarihleri arasında davacının kamu borçlusu olup olmadığı (temsil ilzam yetkisi bulunup bulunmadığı) araştırılmalı, davacının kamu borçlusu olmaması halinde itiraz süresiyle bağlı olmadığı gözetilerek, açılan dava menfi tespit davası olarak kabul edilip davanın esasına girilmeli ve oluşacak sonuca göre karar verilmelidir..." denilerek karar bozulmuştur.
 
 …
@@ -248,6 +274,8 @@ Mahkemece, 21.07.2005 – 04.07.2006 tarihleri arasında davacının kamu borçl
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/5302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927140900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kısmen kabulüne, birleşen davanın ise, feragat nedeniyle reddine dair, karar verilmiştir.
 
@@ -263,7 +291,7 @@ Davalı Sosyal Güvenlik Kurumu Başkanlığı vekili cevap dilekçesinde özetl
 
 Mahkememiz asıl dosyası davacı ... ... hakkında verilen karar bozma ilamına konu edilmediğinden 2015/596 K. sayılı ilama göre “Toplanan deliller ve tüm dosya kapsamına göre: Türk Loydu vakfı iktisadi işletme ve germanisher services GMBH ortaklığı BOTAŞ petrol boru hattı şirketi Bakü Tiflis Ceyhan proje müdürlüğü ile BTC boru hattı Türkiye kesimi yurt içi ve yurt dışı imalat işleri ile ilgili 3. taraf denetim hizmetleri sözleşmesi aks etmiştir. Türk loydu vakfı ile Botaş arasındaki sözleşmede yapılan işleri yapmak üzere Türk loydu vakfı ile davacıların ortağı olduğu kontek isimli şirket arasında 27.01.2003 tarihinde yürürlüğe girmek üzere serbest sözleşmeli sörveyör sözleşmesi aktedilmiştir. davalı ... kontek isimli şirketten belgeleri incelemek için defter ve belgeleri istemiş istenilen belgelerin süresinde ödenmemesi üzerine davalı toplam hak ediş tutarı üzerinden %54 işçilik oranı tespiti ile 103.902,75 TL prim borcu tahakkuk ettirilmiştir. Alınan bilirkişi raporunda belirtildiği üzere müfettiş raporunun eksik incelemeye dayandığı anlaşılmıştır.
 Ayrıca 29.09.2005 tarih 25951 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Asgari İşçilik tespit komisyonunca belirlenen çeşitli iş kollarına ait asgari işçilik oranlarını gösterir tebliğle önceki tebliğin hükümlerinin kaldırıldığı ve 2005 yılından evvel başlayıp biten ancak kesinleşmiş bir asgari işçilik uygulaması yoksa bu tebliğ hükmünün uygulanacağı hükmü gereği %54 asgari isçilik oranı uygulaması mümkün değildir. 2010 ve sonrası yıllarda asgari işçilik tespit komisyonunca yapılan tespitler gereği yeni durumlara uygun asgari işçilik oranları belirlenmiş, 2005 yılı tebliğinde mevcut olan asgari işçilik oranı müşavirlik hizmetleri sırasında müşavirlik mühendislik kontrollük hizmetleri olarak yeniden tespit edilerek aynı asgari işçilik oranı olan %10 takdir edilmiştir. Bu sebeple inceleme konusu işin de %10 asgari işçilik oranı üzerinden incelenmesi gerekirdi böyle incelendiğinde 17.686,85 TL noksan SPEK olduğu belirlenmiştir. Yargılama devam ederken davacı ...'ın payına mahsuben 73.320,00 TL ödediği sgk dan gelen belgelerden anlaşılmıştır. Davacı ... vekili de yargılama sırasında ödeme yaptıklarını ve davaya istirdat olarak devam ettiklerini beyan etmiştir.
-Davacıların şirket ortağı olarak %10 oranı üzerinden belirlenen noksan işçilik alacağı olarak toplam 17.686,85 TL den hisseleri oranında sorumlu oldukları anlaşılmış, davacı Burhanın yargılama sırasında ödeme yapmış olması sebebiyle belirlenen 17.686,85 tlden hissesine düşen miktar üzerinden ödenen gecikme zammı da mahsup edilerek bakiyesinin davacı ...'a iadesine” dair verilen karar aynen kalmış, davacı ... Zinnar Güllü'nün ise 25.11.2016 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından birleşen dava yönünden davanın feragat nedeni ile reddine karar verilmiştir.
+Davacıların şirket ortağı olarak %10 oranı üzerinden belirlenen noksan işçilik alacağı olarak toplam 17.686,85 TL den hisseleri oranında sorumlu oldukları anlaşılmış, davacı Burhanın yargılama sırasında ödeme yapmış olması sebebiyle belirlenen 17.686,85 tlden hissesine düşen miktar üzerinden ödenen gecikme zammı da mahsup edilerek bakiyesinin davacı ...'a iadesine” dair verilen karar aynen kalmış, davacı ... ...'nün ise 25.11.2016 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından birleşen dava yönünden davanın feragat nedeni ile reddine karar verilmiştir.
 
 …
 
@@ -271,7 +299,9 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 10. HD 2023/5028 K.
 
-Davacı vekili, müvekkilleri Hülya Sarıoplu'nun ve Yakup Adnan Sarıoğlu'nun prim ve cezaların asıl muhatabı olan diğer müvekkili Ber-Sem Tekstil Çorap Tekstil Örme San. ve Tic. A.Ş.'nin eski ortakları olduğunu, primlerin ve idari para cezasının zamanaşımına uğradığını, 6183 sayılı Kanun'un 102 nci maddesi gereğince alacakların tâbi olduğu 5 yıllık zamanaşımı süresinin dolduğunu beyanla; Denizli Sosyal Güvenlik İl Müdürlüğü'nün 2017/15671, 15672, 15673, 15674, 15675, 15676, 15677, 15678, 15679, 15680, 15681, 15682 no.lu icra takipleri sebebiyle müvekkillerine tebliğ edilen ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952074500)
+
+Davacı vekili, müvekkilleri ...'nun ve ...'nun prim ve cezaların asıl muhatabı olan diğer müvekkili Ber-Sem Tekstil Çorap Tekstil Örme San. ve Tic. A.Ş.'nin eski ortakları olduğunu, primlerin ve idari para cezasının zamanaşımına uğradığını, 6183 sayılı Kanun'un 102 nci maddesi gereğince alacakların tâbi olduğu 5 yıllık zamanaşımı süresinin dolduğunu beyanla; Denizli Sosyal Güvenlik İl Müdürlüğü'nün 2017/15671, 15672, 15673, 15674, 15675, 15676, 15677, 15678, 15679, 15680, 15681, 15682 no.lu icra takipleri sebebiyle müvekkillerine tebliğ edilen ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
 …
 

@@ -259,7 +259,7 @@ SONUÇ: Davalı vekilinin yazılı temyiz itirazları yukarıda gösterilen nede
 
 Davacı vekili dava dilekçesinde, 1155 ada 9 parsel sayılı taşınmaz üzerindeki 1 numaralı bağımsız bölümü müvekkilinin 29.07.2016 tarihinde satın aldığını, ancak davalının hiçbir akdi ilişkiye dayanmadan kullandığını belirterek, elatmanın önlenmesini ve ecrimisil talep etmiştir.
 
-Davalı yargılama sırasındaki beyanında, taşınmazı dava dışı Mehmet Dağar’a sattığını, kullanımının iyiniyetli olduğunu belirterek, davanın reddini savunmuştur.
+Davalı yargılama sırasındaki beyanında, taşınmazı dava dışı ...’a sattığını, kullanımının iyiniyetli olduğunu belirterek, davanın reddini savunmuştur.
 
 …
 

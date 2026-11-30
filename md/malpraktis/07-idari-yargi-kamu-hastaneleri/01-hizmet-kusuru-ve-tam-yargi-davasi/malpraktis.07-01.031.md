@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6920 E., 2021/5893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777644800)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce; Adli Tıp Kurumundan alınan rapor ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; davacıya yönelik teşhis ve tedavilerde hizmet kusuru bulunduğuna yönelik bir saptama bulunmadığından, manevi tazminat koşullarının gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2019/6915 E., 2021/5889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754038100)
+
 TEMYİZ_EDENİN_İDDİALARI : Davacı tarafından, Mahkemece hükme esas alınan raporun maddi gerçeği ortaya çıkarmaya yeterli olmadığı, raporda her ne kadar tedavi sonucunda ortaya çıkan durum komplikasyon olarak değerlendirilmiş ise de söz konusu raporda bu tür komplikasyonlara hangi sıklıkta rastalanıldığına, doğabilecek komplikasyonlara karşı hastanın bilgilendirilip bilgilendirilmediğine yer verilmediği, tıbbi müdahale nedeniyle oluşan her türlü olumsuz sonucun komplikasyon olarak değerlendirilemeyeceği, yeni bir bilirkişiden rapor alınması gerektiği, meydana gelen durum bir an için komplikasyon olarak kabul edilse dahi; bu komplikasyonun iyi yönetilmediği, toplamda 7 ameliyat geçirildiği, tüm bu süreçte idarenin hizmetinin kusurlu işletildiğinden davanın reddine dair kararın bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -47,6 +51,8 @@ TEMYİZ_EDENİN_İDDİALARI : Davacı tarafından, Mahkemece hükme esas alınan
 3\. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesi, 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 (on beş) gün içinde karar düzeltme yolu açık olmak üzere, 29/11/2021 tarihinde temyize konu Mahkeme kararının davanın reddine ve reddedilen manevi tazminat miktarı üzerinden davalı idare lehine maktu vekâlet ücretine hükmedilmesine ilişkin kısımları yönünden oy birliğiyle …
 
 ## Danıştay 10. D. 2019/6594 E., 2021/5887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777649700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; tüm dosya içeriği ve alınan bilirkişi raporundaki görüşlerin birlikte değerlendirilmesinden, gerek doğum öncesi, gerek doğum süreci, gerekse doğum sonrası bakımından davalı idare tıbbi personelinin tıp biliminin uygulama ve literatürüne göre herhangi bir ihmal yahut kusurları olduğuna dair hiçbir somut tespit ve bulgu olmadığı gibi, bu yönde bir kusur bulunmadığı yolunda bilimsel saptamanın varlığı karşısında, davalı idareye atfı kabil bir hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -66,6 +72,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2019/6591 E., 2021/5885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778179800)
+
 TEMYİZ_EDENLERİN_İDDİALARI :
 Davacılar tarafından, normal bir hamilelik dönemi geçirildiği, hamilelik döneminde tüm kontrollerinin yapıldığı, doğumdan yaklaşık üç buçuk ay önce çekilen USG'de her şeyin normal olduğunun söylendiği, doğumdan sonra çocukta saptanan anomali nedeniyle hemen ameliyata alındığı, ameliyat sırasında çocuğun organlarına müdahale edilirken dalağın da alındığı, gebeliği boyunca bütün takiplerin Zekai Tahir Burak Kadın Sağlığı Eğitim ve Araştırma Hastanesi'nde yapıldığı, bu sırada bilirkişi raporunda da belirtildiği gibi batın organlarının yer değiştirmesinin takibi yapan doktorlar tarafından görülmediği, hamile takibinde yeterli dikkatin gösterilmemesi nedeniyle söz konusu anomalinin hamilelikte tespit edilerek müdahale edilmediği, ve doğum sonrası küçük çocuğa konan "diyafragma hernisi" tanısı nedeniyle yapılan ameliyat ile ilgilisi olmayan dalağın da alındığı, ameliyat sonrası çocuğun herhangi bir cerrahi müdahaleye artık maruz kalmayacağının söylendiği, ancak Nisan 2012 tarihinde öksürmeye başlayan çocukta yeniden aynı yerde sıkıntı saptanarak ameliyata alındığı, dalağı alındığı için ömrü boyunca 21 günde bir ilaç kullanmak zorunda kalacağı, günümüz teknolojisinde gebe takipleri
 sırasında iki boyutlu, üç boyutlu, dört boyutlu ve renkli ultrason görüntülemeleri ile kafa tası çeperi kemik uzunlukları, organların çalışması ve boyutları, göbek bağındaki besin akışının hızı gibi durumlar tespit edilebilmekte, hatta anne karnında bebeğe müdahaleler yapılabilmekte iken, organların yer değiştirmesinin atlanmasının hekim kusuru dışında bir kavramla açıklanmasının mümkün olmadığı, organların yer değiştirmesinin hamileliğin hangi haftasında gerçekleştiğinin tıbben bilinemeyeceği bilirkişiler tarafından belirtilmiş ise de bilirkişilerin raporunda atladığı durumun hamilelik takipleri belirli bir periyot dahilinde yapıldığından, takibi yapan hekimlerin işlerini özenli yapmadığı, tüm bu eksikliklerin hizmet kusurunu ortaya koyduğundan davanın reddine dair kararın bozulması gerektiği ileri sürülmektedir.
@@ -75,6 +83,8 @@ sırasında iki boyutlu, üç boyutlu, dört boyutlu ve renkli ultrason görünt
 3\. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesi, 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 (on beş) gün içinde karar düzeltme yolu açık olmak üzere, 29/11/2021 tarihinde temyize konu Mahkeme kararının davanın reddine ve reddedilen manevi tazminat miktarı üzerinden davalı idare lehine maktu vekâlet ücretine hükmedilmesine ilişkin kısımları yönünden oy birliğiyle …
 
 ## Danıştay 10. D. 2019/6884 E., 2021/5864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778076000)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince, Adli Tıp Kurumu 1.
 
@@ -90,6 +100,8 @@ Davanın reddine ilişkin temyize konu ...İdare Mahkemesinin ...tarih ve E:...,
 
 ## Danıştay 10. D. 2019/6858 E., 2021/5863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739036600)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; dava dosyasında mevcut bilgi ve belgelerin birlikte değerlendirilmesinden, sağ ayağına odun düşmesi sonucunda yaralanan davacının sağ bacağının ampute edilmesinde, davalı idare görevlisi olan uzman doktorun kusurunun bulunduğunun olaya yönelik olarak başlatılan ceza soruşturması kapsamında Adli Tıp 2.
 
 …
@@ -101,6 +113,8 @@ KARŞI_TARAFIN_SAVUNMASI :Davacı tarafından, dosyada bulunan Adli Tıp Kurumu 
 1.2577 sayılı Kanun'un 26. maddesinin 1. fıkrası hükmünün uygulanmasını teminen, … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6790 E., 2021/5854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748392400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olaya yönelik olarak Adli Tıp 2. İhtisas Kurulunca hazırlanan … tarih ve … sayılı rapor ile küçüğün iş gücü kayıp oranına yönelik olarak Adli Tıp 3.
 
@@ -115,6 +129,8 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 10. D. 2019/6819 E., 2021/5851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748410300)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olaya yönelik olarak Adli Tıp 1. İhtisas Kurulunca hazırlanan … tarih ve … sayılı rapor doğrultusunda davacıların çocuğu ...'a uygulanan teşhis ve tedavide davalı idarenin hizmet kusuru bulunmadığından, …'ın özürlü kalması ve sonrasında ölümü sebebiyle meydana geldiği iddia olunan zararın davalı idarece tazminine hukuki olanak bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 TEMYİZ_EDENİN_İDDİALARI : Davacılar tarafından, Adli Tıp Kurumunca denetime elverişsiz bir rapor hazırlandığı, hastane koşulları ve koğuş sisteminin müteveffayı yıprattığı, müteveffanın enfeksiyonlu bir hasta ile izole edilmeyen üç kişilik odada yatırıldığı, hava ambulansı ile sevki gerekirken kara ambulansı ile sevk edildiği, hasta dosyasının bulunamadığı, kendilerinin yanlış bilgilendirildiği, yanlış beslenme programı nedeniyle diyabet hastalığına yakalandığı, Ankara Üniversitesi Tıp Fakültesi Hastanesinin tek hekim raporuna göre, çölyak, tiroidit, OPS hastalığının olmadığı, yanlış tanı, tedavi ve ilaç uygulamasının yıllarca devam ettiği, ailenin aydınlatılmış onamının alınmadığı, verilen ilaçların müteveffanın bağışıklık sistemini zayıflattığı ileri sürülmektedir.
@@ -125,6 +141,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2016/14168 E., 2021/5826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797324900)
+
 Davacı da dahil olmak üzere Hakkari ilinde yaşayan bazı sivil kişilerin, 08/11/1984 tarihinde sekiz jandarma erinin ölüm olayından sorumlu tutulmaları nedeniyle askerler tarafından Çukurca ilçesinde gözaltına alındığı, helikopter ile Hakkari il merkezinde bulunan 118 Fatih Kışlası olarak bilinen yerde 15 gün gözaltında tutulduktan sonra tekrar Çukurca ilçesine götürüldüğü, davacı tarafından kendisine gözaltında tutulduğu sırada bir takım işkence yöntemlerinin uygulandığı iddia edilmiştir.
 
 Bu olayla ilgili yakalanıp gözaltında tutulduğu sırada davacının ayak parmaklarının donmaya bağlı olarak kangren olması sebebiyle askeri hastaneye sevkinin yapıldığı, söz konusu Askeri Hastanece 19/03/1985 tarihinde düzenlenen "Hasta Kabul ve Taburcu Teskeresinde"; davacının siyasi tutuklu olduğu, tutuklu olarak gelmiş olduğu yere teslimen taburcu edilmesi gerektiği, sağ ve sol ayak parmaklarında donmaya bağlı kangren ampütasyonu yapıldığı beyanına yer verilmiş, hastaneden taburcu edildikten sonra suçsuz olduğunun anlaşılması üzerine serbest bırakılmıştır.
@@ -134,6 +152,8 @@ Bu olayla ilgili yakalanıp gözaltında tutulduğu sırada davacının ayak par
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu .... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının, manevi tazminat isteminin kısmen kabulüne, kısmen reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6928 E., 2021/5692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748382500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 2. İhtisas Kurulunca düzenlenen raporlarda, kalça protezi uygulaması sonrası siyatik sinir felci gelişiminin komplikasyon olarak değerlendirildiği dikkate alındığında, davalı idareye atfedilebilecek bir hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -159,6 +179,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6916 E., 2021/5645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775646300)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; Adli Tıp Kurumundan alınan raporlar ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; davacıların yakınına uygulanan teşhis ve tedavi yöntemlerinde tıbbi tekniklere ve yöntemlere ve genel kabul görmüş teşhis ve tedavi ilkelerine aykırı davranıldığına dair bir bulguya rastlanılmadığı anlaşıldığından, davalı idarenin üzerine atfı kabil hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -177,6 +199,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6850 E., 2021/5641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780365300)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesi'nce; Mersin Üniversitesi Tıp Fakültesi'nden alınan rapor ve dava dosyasındaki bilgi ve belgelerin birlikte incelenmesinden, davacı …'in engelli doğmasının komplikasyon olduğu ve sağlık hizmetini yürüten kamu personeline yüklenebilecek bir kusurun olmadığı, bu nedenle davacıların maddi ve manevi tazminat taleplerinin idarece tazminine hukuken olanak bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -187,14 +211,16 @@ Davacılar tarafından, gebe …'in 08/08/2013 tarihinde 38 hafta 4 günlük ham
 
 Öte yandan; Mahkemece, bilirkişilere, bebeğin doğduktan sonra fetal kalp atımının olmaması üzerine gerekli tedavi yönteminin ne olduğunun açıklanarak doğumu yapan ilgili doktor tarafından gerekli yöntemlerin uygulanıp uygulanmadığı ya da zamanında müdahale edilip edilmediği hususunun açıklığa kavuşturulması istenilmiş; bilirkişi raporunda, Kadın Hastalıkları ve Doğum bölümü açısından, kalp atımı olmayan yenidoğan bebek için hemen çocuk sağlığı ve hastalıkları uzmanının çağrılması gerektiği, dava konusu vakada da çocuk sağlığı ve hastalıkları uzmanının çağrıldığı, gerekli müdahale ve tıbbi uygulamaların yapılıp yapılmadığının ilgili branş olan çocuk sağlığı ve hastalıkları uzmanlarına sorulmasının uygun olacağı belirtilerek kalp atımı olmayan ve yeniden canlandırma işlemi yapılan çocuğa doğduktan sonra yapılan müdahale hakkında tıbbi bir irdeleme yapılamamıştır.
 
-Bu durumda, uyuşmazlığın çözümü için; gebe Nadire Güzel'in hastaneye başvurduğunda suyunun gelmiş olduğu dikkate alındığında, bu saatten normal doğumun gerçekleştiği zamana kadar açıklık sağlanması için bekletilmesinin doğru bir yaklaşım olup olmadığı, bekleme süresinin anne ve bebeğin sağlığına olumsuz etkisinin olup olmadığı, suyu gelen davacının olayın koşulları çerçevesinde sezaryene alınması gerekip gerekmediği, gerekiyorsa olayda sezaryen endikasyonunun tam olarak ne zaman oluştuğu ve sezaryenle doğum halinde zararlı sonucun (bebeğin engelli olmasının) engellenip engellenemeyeceği, normal doğum için bekletilmesi tıbben uygun ise, suni sancının zamanında verilip verilmediği, normal doğumu bekleme sürecinde amniyon sıvısı seviyesinin kontrolünün sağlanıp sağlanmadığı, normal doğum için gebeye verilen suni sancı ilacının davacılar tarafından vajinadan verildiği iddia edildiğinden, damardan mı vajinadan mı verildiği, vajinadan verilmişse ilacın bebeğin sağlığına etkisinin olup olmadığı, bebeğe uygulanan vakum yönteminin en fazla kaç kez denenebileceği, olayda kaç defa uygulandığı ve çocukta meydana gelen özür durumuna etkisi, normal doğum için bekletilen davacıda ateş
-yükselmesinin nedeni, ateş yükselmesinin çocuğun mevcut durumuna etkisi ve buna yönelik uygulanan tedavinin yerinde olup olmadığı, bebeğin anne karnındaki sağlık durumunun takibi amacıyla ÇKS (Çocuk Kalp Sesi), NST (Non Stres Test) ile amniyon sıvısının takibine yönelik USG tetkiklerinin her birinin ayrı ayrı yapılmasının gerekip gerekmediği, bu tetkiklerin ne kadarlık sürelerle tekrarlanması gerektiği, olayda bu tetkiklerin ve kayıtlarının bulunup bulunmadığı, mevcutsa doğum için yatıştan doğumun yapıldığı zamana kadar uygun sürede tekrarlanıp tekrarlanmadığı ve düzenli tutulup tutulmadığı, ayrıca doğduğunda kalp atımı olmayan çocuğa müdahale eden çocuk sağlığı ve hastalıkları uzmanının uygulamalarının da irdelenerek bunların yerinde olup olmadığı hususlarının açıklığa kavuşturulması gerekmektedir.
+Bu durumda, uyuşmazlığın çözümü için; gebe ...'in hastaneye başvurduğunda suyunun gelmiş olduğu dikkate alındığında, bu saatten normal doğumun gerçekleştiği zamana kadar açıklık sağlanması için bekletilmesinin doğru bir yaklaşım olup olmadığı, bekleme süresinin anne ve bebeğin sağlığına olumsuz etkisinin olup olmadığı, suyu gelen davacının olayın koşulları çerçevesinde sezaryene alınması gerekip gerekmediği, gerekiyorsa olayda sezaryen endikasyonunun tam olarak ne zaman oluştuğu ve sezaryenle doğum halinde zararlı sonucun (bebeğin engelli olmasının) engellenip engellenemeyeceği, normal doğum için bekletilmesi tıbben uygun ise, suni sancının zamanında verilip verilmediği, normal doğumu bekleme sürecinde amniyon sıvısı seviyesinin kontrolünün sağlanıp sağlanmadığı, normal doğum için gebeye verilen suni sancı ilacının davacılar tarafından vajinadan verildiği iddia edildiğinden, damardan mı vajinadan mı verildiği, vajinadan verilmişse ilacın bebeğin sağlığına etkisinin olup olmadığı, bebeğe uygulanan vakum yönteminin en fazla kaç kez denenebileceği, olayda kaç defa uygulandığı ve çocukta meydana gelen özür durumuna etkisi, normal doğum için bekletilen davacıda ateş yükselmesinin
+nedeni, ateş yükselmesinin çocuğun mevcut durumuna etkisi ve buna yönelik uygulanan tedavinin yerinde olup olmadığı, bebeğin anne karnındaki sağlık durumunun takibi amacıyla ÇKS (Çocuk Kalp Sesi), NST (Non Stres Test) ile amniyon sıvısının takibine yönelik USG tetkiklerinin her birinin ayrı ayrı yapılmasının gerekip gerekmediği, bu tetkiklerin ne kadarlık sürelerle tekrarlanması gerektiği, olayda bu tetkiklerin ve kayıtlarının bulunup bulunmadığı, mevcutsa doğum için yatıştan doğumun yapıldığı zamana kadar uygun sürede tekrarlanıp tekrarlanmadığı ve düzenli tutulup tutulmadığı, ayrıca doğduğunda kalp atımı olmayan çocuğa müdahale eden çocuk sağlığı ve hastalıkları uzmanının uygulamalarının da irdelenerek bunların yerinde olup olmadığı hususlarının açıklığa kavuşturulması gerekmektedir.
 
 …
 
 Davanın reddine ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6835 E., 2021/5639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779168900)
 
 TEMYİZ_EDENLERİN_İDDİALARI :
 Davacı tarafından, Adli Tıp Kurumu raporunun eksik incelemeye dayalı olarak düzenlendiği, aydınlatılmış onam kuralının ihlal edildiği, hastanın öyküsünü alan hekimlerin uygulamalarının eksik olduğu, alkol yazılırken uyarıcı madde kullanımının irdelenmediği, hasta hakkında düzenlenen epikrizde soy geçmişi bölümünün hemen altında kötü alışkanlıkla ilgili bir bölüm olmasına karşın bu bölümün boş bırakıldığı , yatışı sırasında bu konuda hastaya soru sorulmadığının anlaşıldığı, "Anestezi Öncesi Değerlendirme Formu" başlıklı belge üzerinde de sistem sorgularının en alt kısmında diğer başlıklı bölümde hastanın madde kullanımına ilişkin soru sorulduğuna dair bir kayıt bulunmadığı, bu nedenle doktorların polisteki ifadelerinin çelişkili olduğu, ameliyat esnasında anestezi sonrası kardiak arrest gelişince hasta yakınlarına sorularak kandaki uyarıcı madde durumunun netleştirildiği, hem plastik cerrahi uzmanı hemde anestezi ve reanimasyon uzmanı tarafından hastaya madde bağımlılığı kötü alışkanlık konusunda, hiçbir soru sorulmadığı ve formlara bu konuda bir kayıt düşülmemesinin tıbbi uygulama hatası olduğu, hastaya soru sorulsaydı alınan cevap üzerine kanda uyarıcı madde tespit edilerek
@@ -205,6 +231,8 @@ aciliyeti olmayan bu ameliyata girilmeyeceği ve yeterli süre beklendikten sonr
 Davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6841 E., 2021/5618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743717600)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesi'nce; olayda annenin çok sayıda doğum yapmış olması ve ileri yaşı, amniyotik sıvının azalmış olması gibi incelmiş rahim duvarına neden olabilecek yüksek risk faktörlerinin bulunduğu, sezaryen kararının acil koşullarda plansız olarak ve bebek sağlığı açısından alındığı, ailenin yüksek risk faktörleri konusunda ve genel olarak sezaryen ile doğum risklerinden olan bebekte cilt kesisi ve sıklığı konusunda bilgilendirilip yazılı rızalarının alındığı, bebek sağlığı açısından kesi riski nedeniyle ameliyat kararının değiştirilemeyeceği, dosyada da yer alan bilimsel görüş ve yayınlara göre söz konusu yaralanma türüne sezaryen yöntemi ile yapılan doğumlarda %3'e kadar yükselebilen oranlarda karşılaşıldığı, acil yapılan ameliyatlarda bu tip yaralanmaların daha sık görüldüğünün ifade edildiği hususları ile doğum sonrası bebekte tespit edilen yüzeysel 2 cm'lik kesinin sütüre (dikiş) edildiği, bebeğin çocuk ve beyin cerrahisi ve sonrasında plastik cerrahi kliniğine sevki sağlanıp konsülte edilerek değerlendirildiği ve dikiş yapılan kesinin muayenesinde sütür hattı iyileşmesinin normal olduğunun tespit edildiği, saçla kaplı deride iz kalmayacağı hususları ile birlikte
@@ -220,9 +248,13 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2021/6633 E., 2021/5565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887823200)
+
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 32. maddesi, 1. fıkrasında, göreve ilişkin hükümler saklı kalmak şartıyla bu Kanunda veya özel kanunlarda yetkili idare mahkemesinin gösterilmemiş olması halinde, yetkili idare mahkemesinin, dava konusu idari işlemi veya idari sözleşmeyi yapan idari merciin bulunduğu yerdeki idare mahkemesi olduğu; 36. maddesinde, "İdari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkeme, sırasıyla: a) Zararı doğuran idari uyuşmazlığı çözümlemeye yetkili, b) Zarar, bayındırlık ve ulaştırma gibi bir hizmetten veya idarenin herhangi bir eyleminden doğmuş ise, hizmetin görüldüğü veya eylemin yapıldığı yer, c) Diğer hallerde davacının ikametgahının bulunduğu yer, İdari mahkemesidir.'' hükümlerine yer verilmiştir.
 
 ## Danıştay 10. D. 2019/6931 E., 2021/5534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743524300)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; olaya yönelik olarak Adli Tıp Kurumu 2. İhtisas Kurulunca hazırlanan …tarih ve …sayılı rapor dikkate alındığında, olayda davalı idareye yüklenebilecek herhangi bir hizmet kusuru bulunmadığından, davacıların tazminat isteminin reddi gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 

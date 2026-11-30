@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872613300)
+
 …
 
 : Asıl ve birleşen dava çeke dayalı menfi tespit isteminden ibarettir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davacı yan istinafı açısından; somut davada davacının öncelikle kambiyo senedinin bedelsiz kaldığını ve sonra da kambiyo senedini ciro yolu ile temlik alanların iktisabında kötüniyetli olduklarını ispatlaması gerekir. Dosyanın incelenmesinde, davalı ... şirketinin sunduğu deliller dikkate alındığında bir önceki cirantalarla hukuki ilişkinin faturalarla tesis edildiği ve temlik edilen alacak tutarının çek tutarlarını aşmadığı görülmektedir. Faturaların gerçek bir mal ve hizmet satışına ilişkin olup olmadığının denetiminin ancak davacının da hukuki işlemin tarafı olması halinde mümkündür. Asıl ve birleşen davaya konu çekler davacı tarafından davalı ... AŞ emrine düzenlenmiş, bu şirketinde çekleri cirolayarak dava dışı ... İnş. Taah. Dan. Dış Tic. Ltd şirketine verdiği, davalı ... şirketinin ise çekleri bu şirketten aldığı anlaşılmaktadır.
@@ -34,6 +36,8 @@ B-BİRLEŞEN DAVADA; a-Davacının, davalı ... AŞ ye karşı açmış olduğu 
 …
 
 ## İstanbul BAM 43. HD 2023/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879015900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu 27/10/2022 tarihli(karar başlığına 01/11/2022 yazılmış) ara kararı veren ilk derece Mahkemesi tarafından ihtiyati tedbire itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "Davalılar arasında organik bağ bulunduğuna ve iyi niyetli hamil iddiası yönünden tarafların birbirlerinin ekonomik durumunu bilebilecek kişiler olduğuna dair sunulan deliller HMK md. 389 uyarınca mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağı veya gecikme sebebiyle bir ciddi bir zararın doğacağı anlaşılmakla İİK md.
 
@@ -50,6 +54,8 @@ Yaklaşık ispat durumunda ise hâkim o iddianın ağırlıklı/kuvvetli ihtimal
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;İhtiyati tedbir isteyen davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870437700)
 
 Davacı; İzmir 5. İcra Müdürlüğünün 2011/429 Esas (Eski Esas 20018/470) dosyası ile işleme konulan senetlerin davacı firma tarafından imzalanarak diğer borçlu ... Elektrik firması ile şirketleri arasında yapılan elektrik işleri sözleşmesine istinaden verildiğini, işin bitirilmemesi nedeni ile senetlerin bedelsiz kaldığını, davalı ile senet lehtarının senetlerin tahsili için birlikte hareket ettiklerini belirtmiştir.
 
@@ -69,6 +75,8 @@ Menfi tespit davalarında ispat yükümlülüğü kural olarak davalı alacaklı
 
 ## İzmir BAM 13. HD 2023/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863298800)
+
 Davacı avukatı tarafından verilen dava dilekçesinde özetle; davacının gayrimenkul alım satımı ve ticaret işleri ile iştigal ettiğini, davacının bu vesile ile davalı ile tanışıklığı olduğunu, davacının bir zaman sonra maddi durumunun kötü olması nedeniyle ...'dan borç istediğini, ... tarafından davacıya 01/04/2016 tarihinde 100.000,00 Euro, 20/04/2016 tarihinde 100.000,00 Euro, 11/05/2016 tarihinde 10.000,00 Euro ve 31/05/2016 tarihinde 70.000,00 Euro olmak üzere toplamda 280.000,00 Euro gönderildiğini, davacının gönderilen paranın 30.000,00 Euro'sunu 02/05/2016 tarihinde, 40.000,00 Euro'sunu 23/05/2016 tarihinde, 2.000,00 Euro'sunu da 01/05/2016 tarihinde olmak üzere 72.000,00 Euro'sunu iade ettiğini, davacıya gönderilen ve davacının gönderdiği tüm para alışverişinin banka hesabı üzerinden yapıldığını, hesap dökümü ve banka kayıtlarından anlaşılacağı üzere davacının davalıya senet ve banka kanalıyla gönderilen paralar dahil olmak üzere toplamda 208.000,00 Euro borcu bulunduğunu, davacının davalıdan banka kanalıyla gönderilen paradan başka bir para almadığı gibi, başkaca bir borcuda bulunmadığını, davacının borcunu ödemek ve konuşmak üzere davalı ile İzmir ili ... semtinde
 09/09/2016 tarihindeki buluştuğunu, davalının davacıdan paranın geç ödenmesi nedeniyle faiz talebi adı altında 525.000,00 Euro talep ettiğini, davacının davalıya borcunun bu kadar olmadığını , 4 aylık sürede bu kadar faiz talep edilmesinin uygun olmadığını belirttiğini ancak davalının davacıdan 525.000,00 Euro değerinde senedi aldığını, ayrıca senedi alırken 208.000,00 Euroyu ödediği takdirde senedi iade edeceğini beyan ettiğini ancak buna rağmen senedi Karşıyaka 3.
 
@@ -83,6 +91,8 @@ Menfi tespit davasında kural olarak ispat yükü davalıdadır. Ancak davalın�
 Davacının İzmir 1.Asliye Ticaret Mahkemesi'nin 11/04/2019 Tarih ve 2017/744 Esas, 2019/341 K. Sayılı dosyasına yaptığı istinaf başvurusunun 6100 sayılı HMK 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865323700)
 
 Davacı 29/05/2018 tarihli duruşmada alınan beyanında davalı cevaplarında geçen eşi ile davalının oğlunun iş kurma ve ortak olmaya yönelik iddialarını doğrulamış ancak senet vermediğini bildirmiş, tanık dinletme talebi H.M.K. 200 ve 201 maddeleri gereğince dava konusu miktar dikkate alınarak reddedilmiştir.
 
@@ -102,6 +112,8 @@ Kural olarak menfi tespit davalarında ispat yükü davalı tarafta ise de; somu
 
 ## İstanbul BAM 44. HD 2023/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853134700)
+
 Bütün mücerret alacaklarda olduğu gibi kambiyo senedi alacağı da kural olarak, uygun bir asıl borç ilişkisine, bir illî ilişkiye dayanır. Bir kambiyo senedi düzenleyip veren ve bu senedi alan herkes, bütün hukukî işlemlerin yapılmasına temel teşkil eden bir gayeye ulaşmak istemektedir. Kambiyo senedinden kaynaklanan talebin geçerliliği, temel ilişkiden kaynaklanan temel talebin ve bununla ilgili olarak taraflar arasında varılmış amaca ilişkin mutabakatın geçerliliğinden tamamen bağımsızdır. Kambiyo senedinden doğan talep hakkına kambiyo hukuku, temel talebe ise, bu talebin ait olduğu hukuk kuralları uygulanır. Bu genel açıklamadan sonra, hemen belirtmelidir ki, bono; ödeme vaadi niteliğinde bir kambiyo senedi olup, bağımsız borç ikrarını içerir. Menfi tespit davasında İİK m.72 uyarınca ispat yükü kural olarak davacıda olup paranın sebep davalıya verilmesi lazım gelmediğini ispatlamalıdır. Kıymetli evrak ilişkisinin varlığı halinde ispat yükü açısından değerlendirme yapıldığında: bonoda kural olarak ispat yükü senedin bedelsiz olduğunu iddia eden tarafa aittir. Davacı senedin teminat senedi olduğu iddiasında olup, temel olarak bedelsizlik iddiasında bulunmuştur.
 Davacı ispat yükü altında olup, senet illetten mücerret olduğundan ve senet üzerinde nakden yazılı olduğundan, davalı tarafın ticari defter ve kayıtlarının incelenmemiş olmasında hukuka aykırılık bulunmamıştır.Somut davada, HMK 200. maddesi gereğince senetle ispat zorunludur. HMK 201 maddesi gereğince senede karşı tanıkla ispat yasağı, HMK m.202 delil başlangıcının varlığı halinde tanık dinlenebileceği, HMK m.203 ise senetle ispat zorunluluğunun istisnaları düzenlenmiştir. Yazılı delille ispat sınırının altında kalan miktar için tanık dinlenebileceği gibi, tespiti istenen miktar sınırı aşsa dahi varlığı iddia edilen çalışmanın öncesine ve sonrasına ait delil başlangıcı sayılabilecek belgeler bulunuyorsa tanık dinlenmesi mümkündür.
 
@@ -110,6 +122,8 @@ Davacı ispat yükü altında olup, senet illetten mücerret olduğundan ve sene
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesi'nin 02/05/2019 tarih ve 2015/1037 E., 2019/652 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855768000)
 
 6102 sayılı TTK’nın 780. maddesi esas alınarak, senet metninde “çek” sözcüğünün ve eğer senet Türkçe’den başka bir dilde yazılmış ise o dilde “çek” karşılığı kullanılan sözcüğü, kayıtsız ve şartsız belirli bir bedelin ödenmesi için havaleyi, ödenecek kişinin ve “muhatabın” ticaret unvanını, ödeme yerini, düzenleme tarihinin ve yerini, düzenleyen imzasını içeren; ödeme aracı niteliğinde emre yazılı senettir şeklinde tanımlanmıştır. Bu havalenin yazılı şekilde yapılması, belli şekil şartlarını içermesi ve kayıtsız şartsız bir ödeme yetkisi biçiminde olması gerekir. Diğer kambiyo senetlerinde olduğu gibi çekte de sıkı sıkıya şekle bağlılık esası geçerlidir. Zorunlu unsurlardan birinin bile eksikliği çekin bu niteliğini ortadan kaldırır. Çekin zorunlu unsurları, mülga 6762 sayılı eTTK’nın 692-693. maddelerinde gösterilmiştir (6102 sayılı TTK m.780, 781). 6102 sayılı Türk Ticaret Kanunu’nun “Elden çıkan çek” başlıklı 792. maddesi (eTTK’nın 704. maddesi) ise;
 “(1) Çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790 ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür” hükmünü içermektedir.İstirdat davası olarak nitelenen bu dava özü itibariyle menkullerin iadesini sağlamak için açılan menkul davası niteliğindedir. Medeni hukukta bu dava gasp, çalınma veya ziya hâllerinde sadece kötü niyetli değil, iyi niyetli hamile karşı da açılmakta ise de, kambiyo senetleri yönünden bir sınırlama getirilmiş ve aynî haklardaki genel prensipten ayrılmak suretiyle, söz konusu davanın yalnızca kötü niyetli veya senedi iktisabında ağır kusuru bulunan kimselere karşı açılabileceği esası benimsenmiştir. Bu tür davalarda, davacının senedin rızası hilafına elinden çıktığını ve senedi elinde bulunduran şahsın kötü niyetli veya iktisabında ağır kusurlu olduğunu ispat etmesi gerekir (Öztan, Fırat: Kıymetli Evrak Hukuku, Ankara 2000, s. 294). TTK m.818/1-d atfı ile çekte ciro hakkında TTKm.
@@ -124,6 +138,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 46. HD 2022/2914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846526200)
+
 Dava; satış vaadi sözleşmesinin teminatı için verilen senede dayalı takip nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -134,10 +150,14 @@ Ancak, davalı yapamadığı eksik işler için 50.000-TL indirime gittiklerini 
 
 ## İstanbul BAM 46. HD 2022/2768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839456500)
+
 2020-55 K. sayılı, 30.01.2020 tarihli dosyasından verilen kararın Bölge Adliye Mahkemesi'ne taşındığını, gecikmiş itiraz talepleri kabul edilirse takibin duracağını ileri sürmüş ise de; takiplerin mükerrer olmadığı, zaman aşımına uğramış çekten dolayı temel ilişkiye dayalı ilamsız takip yapılacağı, çekin de delil başlangıcı oluşturacağı şüphesizdir. YARGITAY 19. HUKUK DAİRESİ E. 2017/4024 K. 2019/2267 T. 4.4.2019: "..Dava zamanaşımına uğramış çeklerden kaynaklanan alacağın tahsiline yönelik itirazın iptaline ilişkindir. Zamanaşımına uğramış kambiyo senetlerinde taraflar arasında temel ilişkininin bulunması halinde senetler yazılı delil başlangıcı teşkil edeceğinden davacı davasını tanık dahil her tür delil ile ispatlama imkanına sahiptir. Davalının dava konusu çeklerin hatıra binaen verildiği savunması ispat yükünü değiştirmez.
 Mahkemece açıklanan bu ilkeler çerçevesinde taraf delilleri toplanarak varılacak uygun sonuca göre bir karar verilmesi gerekirken, davacının sair delilleri toplanmadan alacağın varlığının sübutu için sadece zamanaşımına uğramış çeklerin yeterli görülmesi ve ispat yükü tayininde hataya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir..." şeklindeki kararı da bu yöndedir. Menfi tespit davaları, takipten önce veya sonra açılabildiğine göre davacının itiraz nedenleri yerinde değildir. TTK.732. Maddesi gereğince kambiyo senedi vasfını yitiren çek nedeniyle sebepsiz zenginleşmediğinini ispat etmedikçe keşideci zamanaşımı süresince borçlu kalmaya devam edeceğinden ve davacı yan sebepsiz zenginleşmediğini kanıtlamadığı gibi yemin deliline de başvurmadığından mahkeme kararında bir isabetsizlik görülmemiştir.
 
 ## İzmir BAM 4. HD 2022/2729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844533300)
 
 Davalı vekili cevap dilekçesinde özetle; davanın zaman aşımına uğradığını, davacı tarafın hile iddiasında bulunduğunu, bu durumda davanın BK’nın 39. maddesine göre öğrenme tarihinden itibaren 1 yıl içinde açılması gerektiğini, davacının ödeme emrini 18/10/2016 tarihinde tebellüğ ettiğini, davayı 1 yıllık süreden sonra 10/01/2018 tarihinde açtığını, İzmir 10.
 
@@ -164,6 +184,8 @@ bakmakla yükümlü olduğu eşi, kızı, annesi ve babası ile birlikte ikamet 
 Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf isteminin 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/2102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836813200)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu senetlerin iyi niyetli hamili 3. kişi konumunda olduğunu, davacı ile doğrudan bir ticari ilişki içinde olmadığını, esasen bilindiği üzere, kambiyo evraklarının da sebepten mücerret olduğunu, ...'in, senedin lehdarı olan ... ... ile arasındaki ticari ilişkiye istinaden iş bu senetleri ciro yoluyla adı geçenden teslim aldığını, senetler vadesinde ödenmediğinden, taraflarınca 13.07.2017 tarihinde kambiyo senetlerine özgü takip yoluna başvurulduğunu, takibin kesinleşmesi üzerine borçlunun adresine birden fazla kez hacze gidildiğini ancak borçlu ...'in mal kaçırarak ve alacağın tahsilini geciktirerek davalının mağdur olmasına neden olduğunu, davacının düzenlenen senetlerden üçünün üzerinde ...'in adının yazılı olmadığını, dolayısıyla davacının iş bu borçtan sorumlu olmadığını ileri sürdüğünü, bu iddianın kambiyo hukukuna aykırı olduğunu, Kambiyo Hukukuna göre, senet borçlusu tüzel kişinin senette mücessem borçla sorumlu olması için senet metni üzerine tek imza atılmasının yeterli olduğunu, somut olayda, davacı ...'in senet metni …
 

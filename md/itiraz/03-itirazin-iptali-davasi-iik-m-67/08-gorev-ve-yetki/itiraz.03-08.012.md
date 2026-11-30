@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2025/3359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185167100)
+
 Dava, İtirazın İptali (Ticari Satımdan Kaynaklanan) talebine ilişkindir.
 
 Küçükçekmece 8. Asliye Hukuk Mahkemesince,"... Davacı ...'nin dava dilekçesine ekli 28/01/2023 tarihli Kaçak Su Kullanım Tutanağı ve dosya kapsamındaki belgelerden de anlaşıldığı üzere, kaçak su kullanıldığı iddia edilen yerin 7821517 işyeri nolu ticari aboneliğini bulunduğu ve yemekhane olarak kullanılan iş yeri olduğu, dava konusu iş yerinde kolon sistemine ilave yapılmak suretiyle kaçak su kullanıldığı iddiasına dayalı olarak davalı hakkında kaçak su kullanım bedelinin tahsiline yönelik eldeki davanın açıldığı, kaçak su kullanımının davalının ticari aboneliğinin olduğu iş yeri için yapıldığı, Yargıtay 3.
@@ -33,6 +35,8 @@ Nitekim davacının ve davalı tarafların her ikisinin de davalının tacir old
 
 ## İstanbul BAM 13. HD 2025/1826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184213100)
+
 Maddesi uyarınca yetkili Mahkemenin taraflarca belirlenmesi dikkate alınarak Mahkememizin görevli ve yetkili olduğu, itirazın iptali davasının takip, itiraz tarihi, itirazın tebliğ edilmediği de dikkate alınarak hak düşürücü sürede açıldığı, taraflar arasındaki sözleşme tarihi, takip tarihi, arabuluculuk tutanak tarihi ve dava tarihleri de dikkate alındığında zamanaşımı süresinin dolmadığı, Taraflar arasında 03.09.2021 tarihli sözleşme olduğu, bu sözleşmenin tarafların kabulünde olduğu ve ihtilafa konu olmadığı, sözleşmenin konusunun taşınmazın kiralanmasına ilişkin aracılık hizmetine yönelik olduğu, süresinin iki ay olduğu, süre bitiminde yenilenmediği bu sürenin uzatılmadığı, taşınmaz bedeline kira sözleşmesinin akdedilmesi ile hak kazanılacağının belirtildiği, 03.09.2021 tarihinde ön protokolün imzalandığı, taşınmazın kiracı olarak ... Otomotiv İletişim Organizasyon Pazarlama Sanayi ve Ticaret Anonim Şirketine kiralanmasına karar verildiği, ön protokolde davalılara kiralayan sıfatıyla, ... şirketinin ise kiracı sıfatıyla isminin yer aldığı, 03.09.2022 tarihli whatsup mesajında "...
 
 …
@@ -40,6 +44,8 @@ Maddesi uyarınca yetkili Mahkemenin taraflarca belirlenmesi dikkate alınarak M
 Davalıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 18. HD 2025/1692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182492400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin resim sanatçısı olup halen Kanada Concondia Üniversitesi bünyesinde elektronik sanat alanında eğitim gördüğünü, taraflar arasındaki anlaşmaya göre 150 cm çapındaki eserlerin her biri için ayrı ayrı 18.000,00 TL, 100 cm Çapındaki eserlerin herbiri için ise ayrı ayrı 12.000,00 TL satış fiyatı belirlendiğini, buna göre teslim edilen dört adet tablonun satımı için belirlenen toplam değerin 60.000,00 TL olup bedelin %50'sinin müvekkiline ödenmesinin kararlaştırıldığını, bu anlaşma üzerine müvekkilinin 2 adet 150 cm çapında, 2 adet 100 cm çapında toplam dört adet eseri satılması için 2015 yılının Kasım ayında davalıya teslim ettiğini, ancak aradan 1,5 yıllık süre geçmesine rağmen müvekkiline herhangi bir ödeme yapılmadığını ve eserlerin satılıp satılmadığı hususunda bilgi verilmediğini, müvekkilinin cayma hakkını kullanarak davalıya ihtarname gönderdiğini ancak ihtarnamenin sonuçsuz kaldığını, bunun üzerinde müvekkili tarafından davalı aleyhine İstanbul 3.
 
@@ -60,12 +66,16 @@ Tarafların istinaf başvurularının usulen kabulüne, HMK m. 353/1-a-3 uyarın
 
 ## İstanbul BAM 15. HD 2025/1316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183532100)
+
 Maddesinde yetkisizlik kararı üzerine taraflardan birinin gönderme talebinde bulunabileceği belirtildiğinden, davalı-karşı davacı tarafından gönderme talebinde bulunulsa bile, dosya bir bütün olduğundan, her iki davanın da yetkili mahkemeye gönderildiği kabul edileceği, Bakırköy 1. Asliye Ticaret Mahkemesinin 21/12/2022 tarih ve 2022/673 esas, 2022/1186 karar sayılı kararında, itirazın iptali davasının kendisine gönderilmediği kabul edilerek, sadece ... AŞ tarafından açılan karşı dava yönünden karar verildiği, oysa dosya bir bütün olarak geldiğinden yetkisizlik kararı ile gönderilen asıl dava olan itirazın iptali davası hakkında da bir karar verilmesi gerektiği, itirazın iptali davası hakkında karar verilirken, icra takibinde icra dairesinin yetkisine itiraz edildiği gözetilerek, bu hususun da değerlendirilmesi gerektiği, bu durumda, 6100 Sayılı HMK'nın 294. ve 297. Maddeleri gözetildiğinde Ankara 12. Asliye Ticaret Mahkemesi'nde açılan asıl davadaki itirazın iptali talebi bakımından bir karar verilmemiş olması hatalı olduğu, bu sebepler göz önüne alınarak, Asıl davadaki ...
 AŞ tarafından açılan karşı dava ve birleşen davadaki asıl ve karşı davaya ilişkin istinaf itirazları hususunda bu aşamada bir değerlendirme yapılamadığından istinaf talebinin kabulü ile yerel mahkemece verilen kararın kaldırılmasına karar verilmiştir. Mahkemece dairemiz kaldırma kararı doğrultusunda inceleme yapılmıştır. Mahkemece, taraflar arasında 03/01/2012 tarihli Otoport projesi Yangın algılama sistemi, Seslendirme ve anons sistemi, 40 Kanal Head+end+digitürk+d smart sistemi, CCTV Sistemi, Acil çıkış yönlendirme armatürleri malzeme temini ile süpervizörlük test ve devreye alma işi konulu sözleşme imzalandığı, ... ... Elektrik Elektronik San. Ve Tic. Ltd. Şti.'nin (satıcı) yüklenici, ...'nin (alıcı) iş sahibi olduğu, ihtilafın asıl dosyada asıl dava yönünden Ankara 8.
 
 İcra Müdürlüğü'nün ... sayılı icra dosyasına davalı tarafça yapılan itirazın iptali, karşı dava yönünden bu sözleşmeden kaynaklı cezai şart ve eksik ifa nedeniyle tazminat; birleşen asıl dava yönünden ise eser sözleşmesinden kaynaklanan iş bedelinin tahsili, karşı dava yönünden sözleşmeden kaynaklı cezai şart ve eksik ifa nedeniyle tazminat istemlerinden kaynaklandığı, asıl dosyada asıl dava konusunun kamu düzenine ilişkin kesin yetkiye tabi uyuşmazlıklardan bulunmadığı, olası çekişmelerde tarafların açık ve kesin bir şekilde münhasıran Bakırköy İcra Daireleri ve Mahkemelerinin yetkisini kabul etmiş oldukları, HMK'nın 17. maddesi gereğince Bakırköy İcra Daireleri'nin münhasıran yetkili olduğu, Ankara İcra Dairesinin yetkisinin bulunmadığı, buna göre yetkili icra dairesinde yapılmış geçerli bir takip bulunmadığı anlaşıldığından davanın yetkili icra dairesinde takip yapılmasına ilişkin özel dava şartı noksanlığı nedeniyle HMK'nun 114/2 ve 115/2.
 
 ## İstanbul BAM 13. HD 2025/1138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160775900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 05/10/2022 tarih ve 2019/420 Esas -2022/804 Karar sayılı kararında;"....Davalının tacir olduğu, kendisine yapılan ödemenin bir dayanağı yok ise bunu iade etmesi gerektiği, davalının ödemenin başka kişinin borcu için yapıldığına dair savunmasını kanıtlayamadığı, böylece iyi niyetli olduğundan söz edilemeyeceği anlaşılmış, resen yapılan faiz hesabı doğrultusunda faize yapılan itirazın da kısmen iptaline karar verilmiştir.Son olarak; davacının alacaklı olduğu miktar belirlenebilir nitelikte olduğundan davacı lehine icra inkar tazminatına hükmedilmesine dair aşağıdaki şeklide hüküm tesis edilmiştir. (Yargıtay 19.
 
@@ -79,6 +89,8 @@ neticesinde yerel mahkemenin davanın kısmen kabulü kısmen de red edilmesi y�
 HÜKÜM:Yukarıda açıklanan nedenlerle; A-Davalının istinaf başvurusunun KABULÜ İLE, İstanbul 11. Asliye Ticaret Mahkemesi'nin 05/10/2022 Tarih ve 2019/420 Esas - 2022/804 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 6. HD 2025/963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158180800)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Kurulumdan itibaren yaklaşık 6 ay sonra gizli ayıpların çoğaldığını, davacıya şifahen uyarılarda da bulunulduğunu, havalandırma sisteminin tamir edilmediğini, fatura tutarının % 90'ının ödenmiş olup dava konusu faturanın dayanağı olan havalandırma ve iklimlendirme tesisinin sağlıklı çalışmamasından ötürü ayıp itirazı uyarınca muhtemel ayıp oranında bedel indirimi yapılması gerektiğinden ötürü söz konusu ödemenin yapılmadığını, kalan miktarın gizli ayıp oranında mahsup edildiğini belirterek, davanın reddine karar vermesini talep etmiştir.
 
@@ -95,6 +107,8 @@ Dava, taraflar arasında düzenlenen sözleşmenin 9. maddesinde belirtilen, iş
 Taraflar arasında düzenlenen sözleşmenin 9. maddesi uyarınca, ödenmeyen bakiye alacağın tahsili amacıyla yüklenici tarafından yapılan icra takibine yönelik itirazın iptali amacıyla açılmış işbu davaya bakmakla yetkili mahkeme Adana Mahkemeleri olup, ilk derece mahkemesinin yetkisizlik kararı usul ve yasaya aykırıdır.
 
 ## İstanbul BAM 15. HD 2025/738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156572800)
 
 Asliye Ticaret Mahkemesi’nin 2014/1692 Esas sayılı dosyası ile davalı şirket aleyhine itirazın iptali davası açıldığını, anılan mahkemece verilen 15/09/2015 tarihli, 2014/1692 E. ve 2015/660 K. sayılı kararda; taraflar arasında akdedilen 15/06/2013 tarihli sözleşmenin 16. maddesinde ihtilaf halinde İstanbul Mahkemeleri’nin yetkili kılındığı, 6100 sayılı HMK.’nun 17. maddesi uyarınca tacir olan tarafların serbest iradeleriyle belirlenen İstanbul Mahkemeleri’nin yetkili olduğu gerekçesiyle dava dilekçesinin mahkemenin yetkisizliği nedeniyle reddine karar verildiğini, bu kararı temyizen inceleyen Yargıtay 15.
 Hukuk Dairesi tarafından 25/05/2016 tarihinde verilen 2016/1591 E. ve 2016/2985 K. sayılı kararla; yetkili icra dairesinin İstanbul İcra Müdürlüğü, yetkili mahkemenin İstanbul Asliye Ticaret Mahkemesi olduğu, buna karşın icra takibinin İstanbul Anadolu İcra Dairesi’nde, davanın ise İstanbul Anadolu Mahkemeleri’nde açıldığı, ortada yetkili icra dairesinde başlatılmış bir icra takibi bulunmaması nedeniyle mahkemece işin esasına girilmeden davanın reddine karar verilmesi gerektiği gerekçesi ile bozulduğunu, huzurdaki davada itirazın iptali istenen icra dosyasının ise yeni bir icra takibi olmayıp, yetkisiz icra dairesinde başlatılan takibin devamı niteliğinde olduğunu, dosyanın yetkili İstanbul ...
@@ -127,6 +141,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 4. HD 2025/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110017900)
+
 …
 
 : İnceleme, 6100 sayılı H 'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; Haksız eylemden kaynaklanan alacağa yönelik itirazın iptali davasıdır.Mahkeme her ne kadar yargı yolu bakımından görevsizlik kararı vermiş ise de İcra takibinin 25/08/2017 tarihinden sonra başlatılmış olması ve itirazın iptali davası açılması halinde ise; "... İİK' nun 42/son hükmü gereğince idari yargı yerinde "itirazın iptali" biçiminde ilamsız takip yoluna başvurulamaması sebebiyle yasada böyle bir dava yolu düzenlenmediğinden adli yargı yerinde açılan bu tür davalar yönünden yargı yolu bakımından görevsizlik kararı verilemez (Emsal Yargıtay 4.HD'nin 22/12/2016 gün, 2016/15205 esas, 2016/12512 karar sayılı ilamı, Yargıtay 4.HD 06/03/2018 gün, 2018/320 E - 2018/1551 K sayılı ilamı). Öte yandan Dairemizin aynı nitelikteki davalarda istikrarlı bir biçimde vurguladığı üzere; Davalı kamu kurumu olup kamu hizmeti niteliğindeki çalışmalarını özel hukuk kuralları kapsamında yapmaktadır.
@@ -139,6 +155,8 @@ Mahkemece açıklanan olgular gözetilerek, işin esası incelenip varılacak so
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf talebinin yukarıda açıklanan sebeplerle KABULÜ ile, İstanbul 12. Asliye Ticaret Mahkemesi'nin 2022/423 Esas 2022/490 Karar sayılı, 26/04/2022 günlü kararının 6100 Sayılı HMK'nın 353/1-a/4. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2025/273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123022200)
 
 İlk derece mahkemesince; davanın davacının taraflar arasında ticari ilişki nedeniyle düzenlediği faturaların tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkin olduğu, mahkemenin yetkisine itiraz edildiği, davalı vekilinin icra dairesinin ve mahkememizin yetkisine dair itirazlarının bilirkişi raporu ile teyit edildiği üzere taraflar arasındaki ticari ilişkinin mevcut olduğu dikkate alınmakla TBK'nun 89. maddesi uyarınca ayrı ayrı reddine karar verildiği, taraflar arasındaki uyuşmazlığın; mahkemenin ve icra dairesinin yetkili olup olmadığı, taraflar arasında ticari ilişkinin mevcut olup olmadığı, davacının faturaya konu alacağının olup olmadığı varsa miktarının tespiti, davalının itirazda haklı olup olmadığı, icra inkar tazminatı ve kötü niyet tazminatının şartları, faizin başlangıcı ve oranına ilişkin olduğu, mahkemenim 2020/463 Esas sayılı dosyasında; davanın reddine dair karar verildiği, davacı vekili ve davalı vekilinin istinaf talebi üzerine Ankara Bölge Adliye Mahkemesi 27.
 

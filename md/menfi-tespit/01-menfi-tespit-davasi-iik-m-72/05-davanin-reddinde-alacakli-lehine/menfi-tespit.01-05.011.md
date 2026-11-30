@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2025/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145985900)
+
 İlk Derece Mahkemesince; "...Tüm deliller birlikte değerlendirildiğinde, dava Erzurum ... İcra Müdürlüğü 2021/...
 
 …
@@ -54,6 +56,8 @@ Davalı taraf ise, davacı tarafın, senedin sonradan doldurulduğundan bahisle 
 
 ## İzmir BAM 14. HD 2025/726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151596400)
+
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle;
 Taraflar arasında 3 adet sipariş sözleşmesinin ve son olarak 20/01/2017 tarihli “cephe ve alüminyum-pvc işleri sözleşme zeyilname” başlıklı zeyilnamenin imzalandığını, bu sözleşmeler ve zeyilnameye göre müvekkiline ait olan “.....” adresindeki “....” isimli konut projesinde özellikleri sözleşme ve zeyilname ile belirlenmiş olan işlerin yapımı, alüminyum güneş kırıcı, apartman giriş kapısı yapılması, malzeme alımı, işlenmesi, ebatlanması ve montajlanıp kapsam dahilinde anahtar teslimi olarak işin tesliminin davacı tarafından yüklenildiğini, davacının sözleşmelerde kararlaştırılan süre içerisinde işleri tamamlamaması üzerine müvekkili ile davacı arasında 20/01/2017 tarihli zeyilnamenin imzalandığını ve bu zeyilnameye göre de belirtilen işlerin nihai teslim tarihinin taraflarca 01/03/2017 olarak kararlaştırıldığını, müvekkilinin 3 adet sözleşme nedeniyle davacıya toplam 181.469,00 TL’yi nakden ve defaten ödediğini, daha sonra 21/12/2016 tarihli sözleşme gereğince 14/02/2017 tarihinde 22.500,00 TL, 14/03/2017 tarihinde 22.500,00 TL ve 14/04/2017 tarihinde 20.000,00 TL olmak üzere toplam 65.000,00 TL daha ödeme yaptığını, son olarak 20/01/2017 tarihli zeyilname ile ise müvekkili
 tarafından davacıya diğer ödemelere ek olarak 74.070,00 TL daha ödeme yapıldığını, böylece müvekkilinin yaptığı ödemeler toplamının 320.539,00 TL’ye ulaştığını, müvekkilinin sözleşmeler gereği üzerine düşen yükümlülüğü yerine getirmiş olmasına ve davalının işi 01/03/2017 tarihinde teslim edecek olmasına rağmen işi zamanında teslim etmediğini, bunun üzerine davacıya İzmir 20.
@@ -80,6 +84,8 @@ tazminata hükmedilmediği, yine her ne kadar dava ... yönünden kabul edilmiş
 
 ## İstanbul BAM 3. HD 2025/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124462500)
+
 Ek tüketim faturası yönünden, kaçak tespiti tarihinden geriye dönük 1 yıllık günlük ortalama tüketim değeri ile kaçak tespiti tarihi sonrası günlük ortalama tüketim değeri incelendiğinde günlük ortalama tüketimlerde yaklaşık 2 katlık farkın olması doğru bulgu olarak kabul edilebileceğinden ve geriye dönük en fazla 12 ay (365 gün) hesap yapılacağından, 180 gün kaçak tüketim süresi de çıkarıldığında dolayı davacı adına geriye dönük 365 - 180 = 185 günlük normal tüketim hesabı yapılabileceği, davalı kurumca; E=6,5 x 14 x 185 = 16835 kWh normal tüketim miktarı hesaplanarak davacı tarafa 16.01.2023 son ödeme tarihli 47.661,49 TL bedelinde kaçak elektrik ek tüketim tahakkuku düzenlenmiş olmasının Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'ne uygun olduğu anlaşılmıştır.
 Davalı tarafça düzenlenen davaya konu faturaların Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'ne uygun olduğu anlaşıldığından davacının faturalar nedeniyle borçlu olmadığının tespiti davasının reddine ve davalının tedbir nedeniyle alacağını geç alması söz konusu olmadığından İİK 72/4 fıkrasında düzenlenen tazminata hükmedilmemiştir." gerekçeleriyle 1-Davanın REDDİNE 2-17/01/2024 tarihli davaya konu faturalar nedeniyle elektirk kesme işmeli yapılmaması yönündeki tedbir kararının İİK 72/4 uyarınca karar verilmekle kendiliğinden kalktığının tespitine, karar verilmiştir. Karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur.
 
@@ -95,6 +101,8 @@ Menfi tespit davalarında, davalı alacaklı yararına tazminata hükmedilebilme
 
 ## İzmir BAM 11. HD 2025/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137366900)
+
 Somut olayda, ilk derece mahkemesince tüm deliller toplanıp takip dosyası da getirtildikten sonra konusunda uzman bilirkişiden asıl ve ek rapor aldırtılmıştır. Aldırılan asıl ve ek rapor ile tüm dosya kapsamı ve icra takip dosyası birlikte değerlendirildiğinde mahkemenin de kabulünde olduğu gibi, özellikle denetime ve karar vermeye elverişli bilirkişi asıl ve ek raporları ve tüm dosya kapsamına göre takibe konu davacıya ait taşınmazlar ve ipoteklerin iş bu davaya konu kredi sözleşmeleri için verilmediği, takibe konu sözleşmeyi kapsamadığı ve buna göre davacının takibe konu kredi sözleşmelerine yönelik sorumluğunun bulunmadığı açıklığa kavuşmuş bulunmaktadır. Aynı şekilde dava devam ederken takibe konu sözleşmeyi kapsamadığı halde icra-i satışı gerçekleştirilen taşınmazlar yönünde ise dava kendiliğinden istirdat davasına dönüşmüş olup, satış bedeli yönünden ödenen tüm bedelin davalıdan istirdadına, diğer taşınmazlar yönünden ise menfi tespit davasına devam olunarak kabulüne karar verilmesinde anılı nedenlerle bir isabetsizlik bulunmadığından davalı tarafın istinaf istemi yerinde görülmemiştir.
 
 İİK'nun 72/5 maddesi uyarınca borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olması durumunda talep üzerine alacak miktarının %20'sinden az olmamak üzere borçlunun dava nedeniyle uğradığı zararın alacaklıdan tahsil edileceğinin belirtildiği, yerel mahkemece davalı bankanın kredi işlemlerinde gerekli dikkat ve özeni göstermediği, usulsüz yapılan kredi kullandırma işlemi neticesinde davacının daha önce vermiş olduğu ve iş bu kredinin teminatı olarak verilmediği bilinen ipoteklere müracaat edilmiş olması nedeniyle davalı bankanın takibe girişmekte haksız ve kötü niyetli olduğu sonucuna varıldıktan sonra davanın kısmen istirdat davasına dönüştüğü de nazara alınarak, menfi tespit istemine ilişkin kısım yönünden takip çıkış miktarından istirdada karar verilen miktar mahsup edilerek bu miktar üzerinden davacı lehine takdiren %20 oranında kötü niyet tazminatına hükmedilmesinde isabetsizlik bulunmadığı, taraf vekillerinin bu yöndeki istinaf itirazlarının yerinde olmadığı değerlendirilmiştir.
@@ -107,6 +115,8 @@ belirlenirken, taktir hakkı kullanılarak kötü niyet tazminatının asıl ala
 Taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151167500)
 
 Dava; icra takibi nedeniyle borçlu olmadığının tespiti ile ipoteğin fekkine ilişkindir.
 
@@ -153,6 +163,8 @@ Bununla birlikte 2004 sayılı icra iflas Kanunun 72/5 maddesi gereğince; Borç
 
 ## İstanbul BAM 16. HD 2025/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133475500)
+
 Davalı vekili cevap dilekçesinde; davacının ciroya ilişkin tüm iddiaları reddedilmiş ve kesin hüküm oluşmuş olduğunu, takip dayanağı çekin ciro yolu ile iktisap edildiğini, davacı ile doğrudan bir ticari ilişkisi bulunmadığını, cirosu kabil bir çeki elinde bulunduran kimse son ciro beyaz ciro olsa bile kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı taktirde salahiyetli hamil sayıldığını, çizilmiş cirolar bu hususta yazılmamış hükmünde olduğunu, bir beyaz ciroyu diğer bir ciro takip ederse bu son ciroyu imzalayan kimse çeki beyaz ciro ile iktisap etmiş sayılacağını, vadeden sonra yapılan ciro alacağın temliki hükümlerini doğurduğunu, vadeden sonra yapılan ciro senedin kambiyo senedi olma niteliğini kaybettirmeyeceği gibi kambiyo senetlerine mahsus takip yapılmasına da etkili olmayacağınıu, Hamile yazılı bir çekin, bankaya ibrazından sonra ciro edilmeksizin başkasına elden devri olanaksız olduğunu, haksız davanın reddine, alacağın %20 sinden aşağı olmamak kaydı ile tazminata karar verilmesini talep etmiştir.
 
 …
@@ -166,6 +178,8 @@ Hukuk Dairesi'nin 2021/2921 esas, 2021/7706 karar sayılı kararı ile onandığ
 
 ## İstanbul BAM 44. HD 2025/509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128760600)
+
 MAHKEME KARARI; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 04/02/2025 tarihli 2024/55 E- 2025/94 K sayılı kararıyla; Davanın KABULÜ ile, davacının İstanbul Anadolu ... İcra Dairesi'nin ... Esas sayılı dosyasında ve takibe konu ... Pendik Güzelyalı Şubesi'ne ait, ... seri numaralı, 10/04/2022 keşide tarihli, keşide yeri İstanbul olan 95.000,00 TL bedelli çekten kaynaklı olarak davalıya borçlu olmadığının TESPİTİNE, 2-Takip konusu asıl alacağın (95.000,00 TL) yüzde 20'sine karşılık gelen 19.000,00 TL kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -173,6 +187,8 @@ MAHKEME KARARI; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 04/02/2025 tar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile; 2-İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 04/02/2025 tarih, 2024/55 E. 2025/94 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-4. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2025/486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144130400)
 
 Davalı ... ve Müflis ... inşaat şirketi, dava konusu yapılan 20.000,00 TL bedelli çekin teminat çeki olmasına ve taraflar arasındaki sözleşmenin fesih edilmiş olmasına rağmen diğer davalı bankaya ciro ile devir ettiği, davalı yükleniciler itibariyle edimlerini yerine getirmedikleri ve çekin konusuz kalmasına rağmen iade etmedikleri anlaşılmış olup, mahkemece davalılar ... ve Müflis ... inşaat şirketine yönelik davanın kabulü ile borçlu olmadıklarının tespitine yönelik kararı doğru olmuştur. Dairemiz kaldırma kararı doğrultusunda mahkemece bilirkişi incelemesi yaptırmış olup, sunulan deliller itibariyle, dava konusu teminat çeki 25.04.2012 tarihinde davalı bankaya geçtiği, davalı banka kredi borcuna karşılık çek'i aldığı, davalı banka temsilcisi ile davacı şirket temsilcilerinin piknikte yaptıkları 01.05.2012 tarihli konuşmalarından önce çekin bankaya teslim edildiği, 14.01.2014 tarihli davalı şirketin iflas etmiş olduğu hususu banka tarafından bilindiği hususunda dava dosyasında ispat edilemediği anlaşıldığından, davalı ... Bankasına yönelik davanın reddine karar verilmesi doğru olmuştur.
 Bununla birlikte mahkemece İİK 72/4 maddesi gereğince 20.000,00 TL'nin %20 'sinin oluşturan kötüniyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmiştir. Borçlu, alacaklının harekete geçmesini beklemeden borçlu olmadığının tespitinde korunmaya değer bir yararı bulunması hâlinde borçlu olmadığının tespiti için dava açabilir (İİK) m. 72/2] ve yine alacaklının takibe girişmesinden sonra, hatta takip kesinleştikten sonra da borçlunun, borçlu olmadığının tespitini mahkemeden istemesi mümkündür (İİK. m. 72/3). Borçlu, belirtilen şekilde takipten önce veya sonra alacaklıya karşı bir menfi tespit davası açarak bu davayı kazanırsa, hakkındaki icra takibi iptal edilir ve borcu ödemekten kurtulur. 2004 sayılı İcra ve İflas Kanunu'nun 72/5 maddesinde,“Dava borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir.

@@ -38,6 +38,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2023/141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875060200)
+
 Dava şartı olarak arabuluculuğun, sürecinin başından sonuna kadar detaylı kurallara bağlanması, yaşanması muhtemel hak kayıplarının önüne geçilmesi açısından gereklidir. Şüphesiz arabulucuğun en önemli aşamalarından biri başvurunun yapılması, diğeri ise arabuluculuk tutanağı düzenlenmesidir. Anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri ... ... belirtilmelidir.
 
 Dairemizce; dava şartı arabuluculuk uygulamalarında başlangıçta hem talepte bulunanlar ve hem de arabulucular tarafından yapılan hatalar tarafların mağduriyetlerine sebebiyet verdiği gibi arabuluculuk uygulamasının amaçlandığı gibi uygulanmasına engel olduğundan, 6325 sayılı Kanun’a dayanılarak çıkartılan ve 02.....2018 tarihinde yürürlüğe giren Yönetmelik’in ve aksaklıkları gidermek amacı ile uygulamaya sokulan arabuluculuğa hangi konularda başvurulduğuna ilişkin başvuru formu uygulamasının başladığı 02.....2018 tarihine kadar, arabuluculuk anlaşamama tutanağında arabuluculuğa konu alacaklar ... ... belirtilmeden işçilik alacakları veya işçi-işveren uyuşmazlığı gibi soyut ifadeler kullanılmış ise taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiğinin kabul edilmesi gerektiği görüşü benimsenmiştir (Yargıtay 9. Hukuk Dairesi, 26.09.2022 tarihli, 2022/7742 Esas, 2022/10403 Karar sayılı; 30.....2022 tarihli, 2022/6390 Esas, 2022/8656 Karar sayılı kararları).
@@ -49,9 +51,13 @@ Bu durumda; Yönetmelik yürürlük tarihinden sonraki dönemde yapılan başvur
 
 ## Yargıtay 9. HD 2023/57 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864611900)
+
 Dava açılmadan önce dava konusu işçilik alacaklarıyla ilgili arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 05.12.2019 tarihli son tutanak dava dilekçesine eklenerek 17.12.2019 tarihinde dava açılmıştır. Bununla birlikte hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplamalar dava tarihi nazara alınarak yapılmış, Mahkemece zamanaşımı def'i yönünden resen yapılan hesaplama sırasında da bu durum korunmuştur. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra ihtilaf konusu olan ve son tutanak tarihi ile hesaplamaya esas alınan dava tarihi arasında kalan talep dönemi için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalıdır.
 
 ## Yargıtay 9. HD 2022/17688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861039200)
 
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrasına göre "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." Maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
@@ -60,6 +66,8 @@ Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anl
 Somut uyuşmazlıkta Mahkemece davacının fazlaya ilişkin hakları saklı tutulmak suretiyle ıslah dilekçesiyle bağlı kalınarak karar verilmiştir. Ancak dosya içerisinde arabuluculuk son tutanak tarihini gözetir şekilde hesaplama yapılan bilirkişi raporu bulunmadığı gibi Mahkeme gerekçesinde de bu yönde bir hesaplama bulunmamaktadır. Mahkemenin hüküm fıkrasında arabuluculuk son tutanak tarihini aşar şekilde dava tarihine kadar hesaplama yapılan hatalı bilirkişi raporu doğrultusunda davacının alacakları talep edilmiş, ancak ıslah dilekçesiyle bağlı kalınarak karar verilmiştir. Bu hâlde Mahkemece, arabuluculuk son tutanak tarihi itibarıyla dava konusu yapılan alacak miktarları tespit edildikten sonra sonucuna göre ıslah dilekçesi de göz önüne alınarak hüküm kurulmalıdır. Arabuluculuk son tutanak tarihi itibarıyla henüz ödeme günü gelmeyen fark alacaklar yönünden hesaplama yapılmamalıdır.
 
 ## Yargıtay 9. HD 2022/17687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860654300)
 
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrasına göre "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." Maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
@@ -72,6 +80,8 @@ Yine bu hususla bağlantılı olarak Mahkemece gerekçeli kararda, yukarıda de�
 
 ## Yargıtay 9. HD 2022/17676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861730000)
+
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası; "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesine yer verilmiştir.
 
 Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine son tutanak dava dilekçesine eklenerek dava açılmıştır. Arabuluculuk faaliyeti tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Somut uyuşmazlıkta mahkemece alınan bilirkişi raporlarında fark ikramiye ve fark ilave tediye alacakları yönünden henüz ödeme tarihi arabuluculuk son tutanak tarihi itibarıyla muaccel hâle gelmeyen alacaklar yönünden oranlama yapılarak hesaplama yapılması doğru olmamıştır.
@@ -80,6 +90,8 @@ Ayrıca davacının fazlaya ilişkin hakları saklı tutularak ıslah dilekçesi
 
 ## Yargıtay 9. HD 2022/17675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861727800)
+
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası; "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesine yer verilmiştir.
 
 Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine son tutanak dava dilekçesine eklenerek dava açılmıştır. Arabuluculuk faaliyeti tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir.
@@ -87,6 +99,8 @@ Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anl
 Somut uyuşmazlıkta hükme esas alınan bilirkişi raporunda, arabuluculuk son tutanak tarihi dikkate alınarak hesaplama yapıldığı belirtilmiştir. Ancak bilirkişi raporu incelendiğinde; arabuluculuk son tutanak tarihi itibarıyla henüz ödeme günü gelmeyen fark ilave tediye alacağı yönünden ödeme gününe göre oranlama yapılmak suretiyle hesaplama yapıldığı, davacı vekilinin de bu hesaplama doğrultusunda ıslah dilekçesi sunduğu görülmüştür. Arabuluculuk son tutanak tarihi itibarıyla henüz ödeme günü gelmemiş olan fark ilave tediye alacak miktarı yönünden hesaplama yapılması hatalı olup ödeme günü arabuluculuk son tutanak tarihinden sonra olan ve bilirkişi raporunda hesaplama yapılan fark ilave tediye alacağının dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalı olmuştur.
 
 ## Yargıtay 9. HD 2022/17668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861080700)
 
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası, "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
@@ -99,6 +113,8 @@ Somut uyuşmazlıkta hükme esas alınan bilirkişi raporunda, arabuluculuk son 
 ## Yargıtay 9. HD 2022/17666 K.
 
 ## Yargıtay 9. HD 2022/17665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860053400)
 
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrasına göre "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." Maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
@@ -116,6 +132,8 @@ Somut uyuşmazlıkta, Mahkemece hükme esas alınan bilirkişi raporunda arabulu
 
 ## Yargıtay 9. HD 2022/17664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860050300)
+
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrasına göre "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." Maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
 Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine son tutanak dava dilekçesine eklenerek dava açılmıştır. Arabuluculuk faaliyeti, tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir.
@@ -128,6 +146,8 @@ Somut uyuşmazlıkta Mahkemece fark ücret alacağı yönünden fazlaya ilişkin
 
 ## Yargıtay 9. HD 2022/17661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860046900)
+
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrasında; "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." Maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
 Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine son tutanak dava dilekçesine eklenerek dava açılmıştır. Arabuluculuk faaliyeti tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir.
@@ -138,9 +158,13 @@ Somut uyuşmazlıkta mahkemece hükme esas alınan bilirkişi raporunda arabuluc
 
 ## Yargıtay 9. HD 2022/17232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854041500)
+
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 22.12.2020 tarihli son tutanak dava dilekçesine eklenerek dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplamalar 15.01.2021 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra ihtilaf konusu hâline gelen son tutanak tarihi olan 22.12.2020 tarihi ile hesaplama yapılan 15.01.2021 tarihi arasında kalan dönem için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması yerinde değildir.
 
 ## Yargıtay 9. HD 2022/17231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851192100)
 
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 22.12.2020 tarihli son tutanak dava dilekçesine eklenerek dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplamalar 31.12.2020 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra, ihtilaf konusu olan 22.12.2020 son tutanak tarihi ile hesaplama yapılan 31.12.2020 tarihi arasında kalan dönem için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması yerinde değildir.
 
@@ -156,11 +180,15 @@ Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonu�
 
 ## Yargıtay 9. HD 2022/17229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851184100)
+
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 30.12.2020 tarihli son tutanak dava dilekçesine eklenerek dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplamalar 31.12.2020 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra, ihtilaf konusu olan 30.12.2020 son tutanak tarihi ile hesaplama yapılan 31.12.2020 tarihi arasında kalan dönem için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması yerinde değildir.
 
 ## Yargıtay 9. HD 2022/17228 K.
 
 ## Yargıtay 9. HD 2022/17227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851178100)
 
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 28.12.2020 tarihli son tutanak dava dilekçesine eklenerek dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplamalar 31.12.2020 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra, ihtilaf konusu olan 28.12.2020 son tutanak tarihi ile hesaplama yapılan 31.12.2020 tarihi arasında kalan dönem için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması yerinde değildir.
 
@@ -174,6 +202,8 @@ Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonu�
 
 ## Yargıtay 9. HD 2022/16671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860372000)
+
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası; "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
 Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine son tutanak dava dilekçesine eklenerek dava açılmıştır. Arabuluculuk faaliyeti tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir.
@@ -181,6 +211,8 @@ Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anl
 Somut uyuşmazlıkta hükme esas alınan bilirkişi raporunda, arabuluculuk son tutanak tarihi dikkate alınarak hesaplama yapıldığı belirtilmiştir. Ancak bilirkişi raporu incelendiğinde, arabuluculuk son tutanak tarihi itibarıyla henüz ödeme günü gelmeyen fark ikramiye alacağı yönünden ödeme gününe göre oranlama yapılmak suretiyle hesaplama yapıldığı, davacı vekilinin de bu hesaplama doğrultusunda ıslah dilekçesi sunduğu görülmüştür. Arabuluculuk son tutanak tarihi itibarıyla henüz ödeme günü gelmemiş olan fark ikramiye alacak miktarı yönünden hesaplama yapılması hatalı olup ödeme günü arabuluculuk son tutanak tarihinden sonra olan ve bilirkişi raporunda hesaplama yapılan fark ikramiye alacağının dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalı olmuştur.
 
 ## Yargıtay 9. HD 2022/16670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860369800)
 
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası; "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
@@ -200,6 +232,8 @@ Somut uyuşmazlıkta hükme esas alınan bilirkişi raporunda, arabuluculuk son 
 
 ## Yargıtay 9. HD 2022/16668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860364100)
+
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası; "Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup maddenin ikinci fıkrasında ise "... Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi yer almaktadır.
 
 Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine son tutanak dava dilekçesine eklenerek dava açılmıştır. Arabuluculuk faaliyeti, tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir.
@@ -210,9 +244,13 @@ Fark ücret alacağı yönünden fazlaya ilişkin hakların saklı tutulmasına 
 
 ## Yargıtay 9. HD 2022/16598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860517200)
+
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 24.12.2020 tarihli son tutanak dava dilekçesine eklenerek dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplamalar 31.12.2020 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra, ihtilaf konusu olan 24.12.2020 son tutanak tarihi ile hesaplama yapılan 31.12.2020 tarihi arasında kalan dönem için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması yerinde değildir.
 
 ## Yargıtay 9. HD 2022/16597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860515200)
 
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 21.12.2020 tarihli son tutanak dava dilekçesine eklenerek dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplamalar 31.12.2020 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra, ihtilaf konusu olan 21.12.2020 son tutanak tarihi ile hesaplama yapılan 31.12.2020 tarihi arasında kalan dönem için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması yerinde değildir.
 
@@ -222,17 +260,23 @@ Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonu�
 
 ## Yargıtay 9. HD 2022/16563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860340300)
+
 Bu açıklamalara göre Mahkemece talep edilen alacakların hesabında izlenmesi gereken ... şöyledir: Toplu ... sözleşmesinde öngörülen son ücret zammına (%4 oranındaki) göre belirlenen Temmuz 2020 ücretinin 01.01.2021 tarihine kadar korunacağı dikkate alınmalı, 01.01.2021 tarihine kadar hak kazanılan fark alacaklarının hesabında bu ücret miktarı esas alınmalıdır. 01.01.2021 tarihi ile son arabuluculuk tarihi olan 20.01.2021 tarihi arasındaki alacaklarının hesabında ise davacının 2021 yılı asgari ücretinin belli oranda fazlası üzerinden belirlenecek yeni ücret miktarı dikkate alınmalıdır. Bu şekilde belirlenecek ücrete, sona ... toplu ... sözleşmesinde öngörülen %4 zammın da ayrıca ilave edilmesi hatalı olup bozma sebebidir.
 
 7036 sayılı Kanun'un kararın İlgili hukuk bölümünde yer verilen 3 üncü maddesine göre arabuluculuk dava şartıdır. Somut olayda; davacı vekili tarafından aylık ücretin ve ilave tediye alacağının eksik ödendiği iddiasıyla arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 20.01.2021 tarihli son tutanak dava dilekçesine eklenerek 26.03.2021 tarihinde dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporundaki hesaplamalar 01.01.2019 tarihi ile dava tarihi olan 26.03.2021 tarihleri arasındaki dönem esas alınarak yapılmıştır. Ne var ki, arabuluculuk faaliyeti tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Şu hâlde ihtilaf konusu yapılan; arabuluculuk son tutanak tarihi olan 20.01.2021 tarihi ile dava tarihi olan 26.03.2021 tarihi arasında kalan talep dönemi için arabuluculuk dava şartının yerine getirilmediği anlaşılmaktadır. Bu durumda davanın, söz konusu döneme ilişkin olarak dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekmekte olup bu yön gözetilmeden yazılı şekilde hüküm tesis edilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2022/16311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859942800)
+
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 29.11.2021 tarihli son tutanak dava dilekçesine eklenerek dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, ilave tediye alacağına ilişkin hesaplama 17.12.2021 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra, ihtilaf konusu olan 29.11.2021 son tutanak tarihi ile hesaplama yapılan 17.12.2021 tarihi arasında kalan dönem için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması yerinde değildir.
 
 ## Yargıtay 9. HD 2022/16310 K.
 
 ## Yargıtay 9. HD 2022/16299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861030500)
 
 Davacı vekilince dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine son tutanak dava dilekçesine eklenerek dava açılmıştır. Arabuluculuk faaliyeti tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Mahkemece hükme esas alınan bilirkişi raporlarında arabuluculuk son tutanak tarihi itibarıyla henüz ödeme tarihi gelmeyen fark ikramiye ve fark ilave tediye alacakları yönünden oranlama suretiyle hesaplama yapıldığı anlaşılmaktadır. Arabuluculuk son tutanak tarihinde henüz muaccel olmayan alacakların oranlama yapılarak hüküm altına alınması yerinde değildir.
 

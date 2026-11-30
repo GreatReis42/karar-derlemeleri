@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2022/13459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923126300)
+
 Bozmaya uyularak yapılan yargılama neticesinde; hükme esas alınan bilirkişi raporunda incelenen ticari defter kayıtlarına göre; davadışı ... Kalkan Ltd. şirketinin davacı ... Nak. Ltd. şirketinden alacağı olmadığı tespit edilmiş olduğu gerekçesiyle davacının davasının kabulü ile; Nizip Vergi Dairesi tarafından gönderilen 8 Mayıs 2014 tarih 20140508665040000001 sayılı haciz ihbarnamesi yönünden davacının borçlu olmadığının tespitine karar verilmiş, karar, davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -30,6 +32,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğe
 
 ## Yargıtay 4. HD 2022/12817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922522700)
+
 Hükmüne uyulan bozma ilamında özetle; Denizli 1. İcra Müdürlüğünün 2012/6263 esas sayılı takip dosyasının incelenmesinde alacaklısının davalı ..., borçlusunun davalı ... olduğu, davacı (üçüncü şahıs) ...’a 1. haciz ihbarnamesinin 03/04/2013 günü tebliğ edildiği ve birinci haciz ihbarnamesine süresinde itiraz edilmediği için, 2. haciz ihbarnamesi düzenlendiği ve 14/05/2013 günü davacıya tebliğ edildiği, bu ihbarnameye de itiraz edilmemesi üzerine 3. haciz ihbarnamesin düzenlenerek 06/09/2013 tarihinde tebliğ edildiğine, eldeki menfi tespit davasının ise 26/12/2013 tarihinde açıldığı gözetildiğinde, ikinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen üçüncü şahsın on beş gün içinde menfi tespit davası açması gerekeceğinden, süresinde açılmayan davanın hak düşürücü süre nedeniyle reddi gerekirken, uyuşmazlığın esastan incelenerek yazılı şekilde hüküm tesisi usul ve yasaya uygun düşmediğine değinilmiştir.
 
 …
@@ -37,6 +41,8 @@ Hükmüne uyulan bozma ilamında özetle; Denizli 1. İcra Müdürlüğünün 20
 Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 21 …
 
 ## Yargıtay 11. HD 2022/9205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871916600)
 
 Davacı vekili, davalı alacaklı tarafından dava dışı borçlu hakkında Malatya 3.
 
@@ -55,6 +61,8 @@ Bölge Adliye Mahkemesince, ilk derece mahkemesi kararının gerekçesinde dayan
 İlk Derece Mahkemesince verilen karara yönelik olarak yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai karada, dosya kapsamına göre saptanan somut uyuşmazlık bakınından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına, davacının usulüne uygun düzenlenen ticari defterlerine ve yapılan araştırma sonuçlarına göre davacının dava dışı şirkete borçlu olduğunun ispat edilememesine, dava dışı şirketin ticari defterlerinde yapılacak tek taraflı incelemenin davacı aleyhine sonuç doğurmayacak olmasına, davacının dava dışı şirkete borçlu olduğu hususunun başkaca yasal delillerle ispat edilememiş bulunmasına, Bölge Adliye Mahkemesince tesis olunan hükmün 6100 sayılı HMK 353/6-b maddesi gereğince usulüne uygun kurulmuş olmasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar verilmesi gerekirken Bölge Adliye Mahkemesi kararının bozulmasına ilişkin sayın çoğunluk görüşüne karşıyım.
 
 ## Yargıtay 11. HD 2022/9035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858981000)
 
 Davacı vekili, borçlu Hadid Metal Temizlik Hiz. İnş. Gıda San.
 
@@ -77,6 +85,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/3193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770778100)
+
 Davacı vekili, müvekkiline, İstanbul Anadolu 15.
 
 …
@@ -96,6 +106,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/2904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758745600)
+
 Davacı vekili, davalının, icra takibi dosyası üzerinden dava dışı borçlu hakkında gönderdiği haciz bildirisinin müvekkilinin sigortalı çalışanına tebliğ edildiğini, temsilciye yapılmayan tebligatın usulsüz olduğunu, 2. ve 3. haciz bildirisinin de yetkisiz çalışana teslim edildiğini, bildirim hataen maaş haczi olarak algılandığından maaş haczinin sıraya konulduğunun icra dosyasına bildirildiğini, ancak davalı bankanın icra dosyasına müvekkilini borçlu olarak kaydettiğini, banka hesaplarına bloke koyduğunu, takip borçlusunun müvekkilinden maaş dışında bir alacağının bulunmadığını ileri sürerek müvekkilinin banka borçlusunun bankaya olan borçları sebebiyle 15.05.2017 tarihli haciz bildirisi ile davalı bankaya (dolayısıyla ismi geçen borçluya) borçlu olmadığının tespitini, kötüniyet tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacıya gönderilen ve 3. haciz ihbarnamesi olduğu açık olan ihbarnamede 15 gün içinde menfi tespit davası açılabileceğinin ihtar edildiğini, beyanlardan da anlaşılacağı üzere davacının en geç 02.11.2017 tarihinde ihbarnameden haber aldığını, menfi tespit davasının İİK’nın 89/3. maddesindeki süreden sonra açıldığını, dava dışı borçlunun çalışan görünmesine rağmen ticari ilişkisinin de bulunduğunu savunarak davanın reddini istemiştir.
@@ -113,6 +125,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748893100)
 
 Davacı vekili; davalı tarafından dava dışı borçlu... aleyhine Trabzon İcra Müdürlüğü'nün 2015/90817 Esas sayılı (eski esası Trabzon 3. İcra Müdürlüğü'nün 2012/1802) dosyası üzerinden icra takibi yapıldığını, kesinleşen takip uyarınca müvekkili adına İİK'nun 89. maddesine istinaden 1., 2. ve 3. haciz ihbarnamelerinin gönderildiğini, haciz ihbarnamelerine süresinde itiraz edilmesine karşın icra memuru hatasından kaynaklı sebeplerle itirazlarının yok sayıldığını, bu suretle yedinde sayılan borç nedeniyle müvekkilinin mal varlığı üzerine haciz konduğunu, müvekkilinin takip borçlusuna herhangi bir borcu bulunmadığı gibi haciz ihbarnamelerinin kesinleşmesinde de kusuru bulunmadığını ileri sürerek müvekkilinin Trabzon İcra Müdürlüğü'nün 2015/90817 Esas sayılı dosyasında borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -132,6 +146,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 4. HD 2022/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794823500)
+
 Davacı vekili; davalı ... tarafından müvekkilinin ortağı olduğu ... Petrol Ürünleri Ltd. Şti.'ne gönderilen 26/06/2013 tarihli haciz bildirisinde ticari iş yaptığı ...
 
 …
@@ -150,6 +166,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen Bölge Adliye Mahkemesi k
 
 ## Yargıtay 4. HD 2021/6622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711869400)
+
 Davacı vekili; davalı takip alacaklısının dava dışı takip borçlusu ... Mimarlık İnşaat Ticaret ve Turizm İşletmeleri Limited Şirketi olan 133.900,77 TL alacağı için İİK'nin 89/1'inci maddesi uyarınca davacıya haciz ihbarnamesi gönderdiğini, süresinde itiraz edilmemesi üzerine 2'nci haciz ihbarnamesi gönderildiğini, bu ihbarnameye de itiraz edilmediğinden 3'üncü haciz ihbarnamesi gönderildiğini ancak müvekkili davacının takip borçlusuna herhangi bir borcu bulunmadığını ileri sürerek müvekkilinin dava dışı takip borçlusu ... Mimarlık İnşaat Ticaret ve Tur.
 
 …
@@ -165,11 +183,13 @@ Dosyadaki yazılara, kanuna uygun gerektirici nedenlere göre davalı vekilinin 
 
 ## Yargıtay 11. HD 2021/6573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714515200)
+
 Davacı vekili, Antalya 7. İcra Müdürlüğü'nün 2016/12161 esas sayılı dosyasında davalı tarafından dava dışı borçlu Acaroğlu Termal Tur. İnş.
 
 …
 
-Bölge Adliye Mahkemesi’nce, davacının haciz ihbarnamelerinin kendisine usulsüz tebliğ edildiğine ilişkin icra hukuk mahkemesine memur işlemini şikayet davası açtığına ilişkin bir iddia olmadığı gibi UYAP'ta kayıtlı bir dava da bulunmadığı, bu durumda davacıya İİK'nın 89. maddesince çıkartılan haciz ihbarnamelerindeki adreslerin davacının bilinen adresleri olduğu, keza üçüncü haciz ihbarnamesinden sonra yasal 15 günlük süre içerisinde eldeki menfi tespit davasını açtığı da nazara alınarak haciz ihbarnamelerinin usulsüz tebliğine ilişkin davacı istinaf nedenlerinin yerinde olmadığı, öte yandan borçlu Acaroğlu Termal Turizm... Ltd. Şti'nin yazı cevabında ticari defterlerinin adresinin bildirilmiş olduğu, alınan SMMM bilirkişi raporuna göre, dava dışı borçlu Acaroğlu Termal... Ltd. Şti'nin 2016 yılı defter kayıtlarının incelenmesinden davacının Musa Acar'dan bu şirketin 3960 payını devraldığı, hisse devrinin 11.11.2016 tarihi ile yevmiye defterine işlendiği, davacının bu şirkete çeşitli vade ve tutarlarda toplam 12.214.809,66 TL tutarında senet verdiği ve Acaroğlu Termal... Ltd.
+Bölge Adliye Mahkemesi’nce, davacının haciz ihbarnamelerinin kendisine usulsüz tebliğ edildiğine ilişkin icra hukuk mahkemesine memur işlemini şikayet davası açtığına ilişkin bir iddia olmadığı gibi UYAP'ta kayıtlı bir dava da bulunmadığı, bu durumda davacıya İİK'nın 89. maddesince çıkartılan haciz ihbarnamelerindeki adreslerin davacının bilinen adresleri olduğu, keza üçüncü haciz ihbarnamesinden sonra yasal 15 günlük süre içerisinde eldeki menfi tespit davasını açtığı da nazara alınarak haciz ihbarnamelerinin usulsüz tebliğine ilişkin davacı istinaf nedenlerinin yerinde olmadığı, öte yandan borçlu Acaroğlu Termal Turizm... Ltd. Şti'nin yazı cevabında ticari defterlerinin adresinin bildirilmiş olduğu, alınan SMMM bilirkişi raporuna göre, dava dışı borçlu Acaroğlu Termal... Ltd. Şti'nin 2016 yılı defter kayıtlarının incelenmesinden davacının ...'dan bu şirketin 3960 payını devraldığı, hisse devrinin 11.11.2016 tarihi ile yevmiye defterine işlendiği, davacının bu şirkete çeşitli vade ve tutarlarda toplam 12.214.809,66 TL tutarında senet verdiği ve Acaroğlu Termal... Ltd.
 Şti'nin bu senetleri vadesinde tahsil edemediğinin anlaşıldığı, bu durumda davacının hisse devraldığı dava dışı takip borçlusu Acaroğlu Termal Turizm... A.Ş'ye verdiği senetlerin bedellerini ödemediği, bu şekilde borçlu şirketin davacıdan alacaklı olduğunun anlaşıldığı gerekçesiyle davacının istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -179,6 +199,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 …
 
 ## Yargıtay 11. HD 2021/4193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667630600)
 
 Davacı vekili, davacıya Kocaeli 1. İcra Müdürlüğünün 2010/13550 sayılı dosyasında İİK'nın 89. maddesine göre birinci, ikinci ve üçüncü haciz ihbarnamelerinin gönderildiğini, yapılan tebligatların usulsüz olması nedeniyle davacının itiraz edemediğini, üçüncü haciz ihbarnamesini davacının 10/05/2012 tarihinde öğrendiğinden tebliğ tarihinin bu tarih olarak kabul edilmesi gerektiğini, bahsedilen takip borçlusunun davacının eski eşi olup 30 yıldır görüşmediklerini ve takip borçlusunun davacıda hiçbir alacağı bulunmadığını ileri sürerek davacının takip borçlusuna ve davalıya borçlu olmadığının tespit ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -194,6 +216,8 @@ Bu itibarla Bölge Adliye Mahkemesi kararının harç yönünden bozulması gere
 SONUÇ: Yukarıda açıklanan (1) numaralı bent uyarınca davalının sair temyiz itirazlarının REDDİNE, (2) numaralı bent uyarınca davalının temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının "1/1- Davalı ... şirketinin harçtan muaf olması nedeniyle kendisinden harç alınmamış olduğundan bu hususta hüküm kurulmasına YER OLMADIĞINA," bendinin hükümden çıkartılarak yerine "1/1-Harçlar Kanunu uyarınca alınması gereken 44,40 TL maktu istinaf harcının davalıdan alınarak hazineye irat kaydına" sözcük ve rakamlarının yazılmasına, ve yine hüküm fıkrasındaki "2/2- Davalı ... harçtan muaf olduğundan harç alınmasına YER OLMADIĞINA," bendinin hükümden çıkartılarak yerine "2/2-Harçlar Kanunu uyarınca alınması gereken 44,40 TL maktu karar ve ilam harcının davalıdan alınarak hazineye irat kaydına" sözcük ve rakamlarının yazılmak suretiyle kararın bu şekliyle HMK'nın 370/2. maddesi uyarınca düzeltilerek ONANMASINA …
 
 ## Yargıtay 4. HD 2021/2163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682463400)
 
 Davacı vekili; davalı şirketin alacaklısı olduğu Bakırköy 12. İcra Müdürlüğünün 2016/12645 sayılı takip dosyasında, dava dışı ... Gıda Sanayi ve Ticaret Limited Şirketi ile ...
 
@@ -213,6 +237,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair
 
 ## Yargıtay 12. HD 2021/1514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641918500)
+
 Somut olayda; borçlu tarafından ... 8. Asliye Ticaret Mahkemesinde açılan davada mahkemece davanın İİK'nun 89/3. maddesi kapsamında açılan menfi tespit davası olduğu değerlendirilerek yasada öngörülen 15 günlük süre geçtikten sonra dava açıldığı tespit edilmek suretiyle davanın süreden reddine karar verildiği, Bölge Adliye Mahkemesince ise; davanın süresinde açılmadığı gerekçesiyle menfi tespit davasının İİK'nun 89/3. maddesi kapsamında olmayıp İİK'nun 72. maddesi kapsamında olduğu değerlendirilerek sonuca gidildiği, oysa İİK'nun 89/3. maddesine göre açılan menfi tespit davasında; davanın red veya kabulü yönünde kanunda bir ayrım olmadığı, aksine her halükarda, cebri icra işlemlerinin kararın kesinleşmesine kadar duracağının belirtildiği, genel mahkemede menfi tespit davasında tedbir kararı verilmesi için teminat alınmasının da sonuca etkili olmadığı anlaşılmıştır.
 
 …
@@ -220,6 +246,8 @@ Somut olayda; borçlu tarafından ... 8. Asliye Ticaret Mahkemesinde açılan da
 SONUÇ : Davalı borçlunun temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi’nin 03.06.2020 tarihli, 2018/3507 E.- 2020/876 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2021/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637704400)
 
 Davacı vekili, Ankara 14. İcra Müdürlüğünün 2013/13557 sayılı dosyasından İİK'nın 89. maddesine göre gönderilen birinci ve ikinci haciz ihbarnamelerine süresi içinde Ankara Nöbetçi İcra Müdürlükleri aracılığıyla itiraz edilmesine rağmen üçüncü haciz ihbarnamesi gönderilerek 812.941,80 TL'nin davacı zimmetinde sayılarak ödenmesinin istenildiğini, haciz ihbarnamelerinin tebliğ edildiği tarih itibariyle takip borçlusu Koç Mühendislik İnş. Tur.
 
@@ -238,6 +266,8 @@ Somut olayda, kendisine haciz ihbarnameleri gönderilen davacı, haciz ihbarname
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2020/5458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630187400)
 
 Davacı vekili, davalı tarafından Malatya 3. İcra Dairesi'nin 2013/37 sayılı dosyası üzerinden dava dışı Askal İnşaat firması aleyhine icra takibi başlatıldığını, davacı ... ortaklığına birinci, ikinci ve üçüncü haciz ihbarnamelerinin gönderildiğini ancak tebligatların, davacı ... ortaklığının adresi dışında bir adrese çıkartılması nedeniyle davacıya ulaşmadığını; davacı ... ortaklığının tüzel kişiliğinin bulunmadığını ve kendisine haciz ihbarnamesi gönderilemeyeceğini, alacaklının ancak borçlunun adi ortaklıktaki kar payı yahut tasfiye payına haciz konulmasını isteyebileceğini, davacı ... ortaklığının takip borçlusu dava dışı Askal inşaat firmasına borcunun da bulunmadığını ileri sürerek, davacı ... ortaklığının ,dava dışı-takip borçlusu Askal İnşaat Tesisat Ltd. Şti’ye borçlu olmadığının tespitine 89/3 haciz ihbarnamesinin iptaline ve tazminata karar verilmesini talep ve dava etmiştir.
 

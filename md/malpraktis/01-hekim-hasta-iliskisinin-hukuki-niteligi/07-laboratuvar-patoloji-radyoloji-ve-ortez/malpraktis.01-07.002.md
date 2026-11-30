@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184446900)
+
 Davalı şirket vekili; davalı ile birlikte açılan bu davaya dahil edilmelerinin mümkün olmadığını, davacı vekili dilekçesinde doktor ...’yi istihdam eden hastane ve davalının çalıştığı hastane şeklinde ifadeler kullanarak doktor ...’nin müvekkil hastane doktorlarından olduğu izlenimi oluşturmaya çalıştığını, oysaki doktor ...'nin kendi muayenehanesinde çalışmakta olan ve sadece ameliyatları/doğum için müvekkil hastanenin ameliyathanesini kullanan bir doktor olduğunu, bu nedenle müvekkil şirketin bu davada davalı olması mümkün olmadığını ve husumet itirazında bulunduklarını, davacı ...'nin müvekkil hastanede hamilelik süresince hiçbir kontrol, muayene vs. olmadığını, sadece 25.11.2014 tarihinde doğum için müvekkil hastaneye başvurduğunu, dava konusu olayda, doktor hastanın anlaştığı doktor olduğundan, hastane için doktor hastanenin çalışanı veyahut ifa yardımcısı olmadığı için sorumluluk hiçbir şekilde doğmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -34,6 +36,8 @@ alınmak suretiyle ve işbu rapora itiraz edilmesi halinde ise itirazları karş
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183133700)
 
 Davacılar vekili; davacılardan ..’in gebelik takibinin davalı hastanede yapıldığını, muayeneleri ve kontrollerini gerekli zamanlarda gerçekleştirdiklerini, gerekli testleri ve uygulamaları yaptırdıklarını, müvekkilinin 03.11.2018 tarihinde obstetrik ultrasonografi incelemeye alındığını, detaylı inceleme yapıldığını ve kalple ilgili bir sıkıntı olmadığının söylendiğini, bebek doğduğunda büyük arterlerin transpozisyonu, VSD ve aort koarktasyonu teşhisi konulduğunu, bu olaylara tamamen hazırlıksız yakalandıklarını, müvekkillerin maddi ve manevi zararlarının tazmini gerektiğini ileri sürerek, 100.000,00 TL manevi tazminatın, yapmış oldukları ekstra yol masrafları, tedavi masrafları ve ilaç masrafları olarak fazlaya dair hakları saklı kalmak kaydıyla şimdilik 100,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
 
@@ -53,6 +57,8 @@ gerekçesinde kısmen hata olduğu gerekçesiyle istinaf başvurusunun kabulü i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180398300)
 
 Davacılar vekili; 12.02.2016 tarihinde davalı hastanede bebeklerinin doğumun gerçekleştiği sırada bebeğin saçlı başının görünmesine rağmen davalı hastane çalışanı ...'in ilgili doktorun gelmediği gerekçesi ile doğumu başlamış olan bebeği davacı anne ...’in uyarısına rağmen önce eli ile itekleyerek bebeğin rahim içinde kalmasına neden olduğunu, tampon yaparak bebeğin ana rahminden çıkışını engellediğini, bebeğin uzunca bir süre bu şekilde kaldığını ve doktorun gelmesinin beklendiğini, bilahare doktorun gelmesi ile bebeğin başının serbest bırakıldığını ve doğumun gerçekleştiğini, bebeğin yaklaşık onbeş dakika kadar ana rahmine geri itilmesi ile havasız kaldığını, bu durumdan dolayı bebeğin yoğun bakım ünitesine alınması gerektiği davalı hastanede de yoğun bakım ünitesi bulunmadığından ...
 
@@ -74,6 +80,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 371. madde
 
 ## Yargıtay 3. HD 2025/3719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159038300)
+
 2\.
 
 …
@@ -89,6 +97,8 @@ ameliyat öncesi davacıya ait radyoloji görüntüleri incelenerek, onodi hücr
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163709300)
 
 Davacılar vekili; çocukları ...'ın doğumunun, 27.11.2009 tarihinde ... ...
 
@@ -106,6 +116,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2025/1089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133312900)
+
 Davalı ... Tic.
 
 …
@@ -117,6 +129,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla, da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129106400)
 
 Davacı vekili, müvekkilinin 04.08.2010 tarihinde davalı şirkete ait Gaziantep ...
 
@@ -135,6 +149,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/9400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112746000)
+
 Davalı ... Şirketi vekili cevap dilekçesinde; doğum tarihinde müvekkilinin doktor ...'nun mesleki sigortacısı olduğunu ancak sigorta poliçesi gereğince doktorun mesleki hatalarından kaynaklanabilecek ve üçüncü şahıslara verilecek zararların sigorta limiti çerçevesinde giderilmesini üstlendiklerini, iş bu davada davacı tarafın bilgilendirilmemeye dayandığını, oysa sigortalısı tarafından CVS yaptırıldığını, gerekli bilgilerin verildiğini, bu nedenle sigortalısına yüklenebilecek herhangi bir kusur bulunmadığından aleyhlerine açılan davanın reddine karar verilmesini istemiştir.
 
 …
@@ -148,6 +164,8 @@ Ancak raporda aynı zamanda üç kişinin imzasıyla sunulan muhalefet şerhinin
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle asıl davada davacılar yanında feri müdahil olan .... Mikrogen Genetik Tanı Merkezi Ltd. Şti. vekilinin TEMYİZ DİLEKÇESİNİN REDDİNE, (2) numaralı bentte açıklanan nedenlerle birleşen davada davalı ...Ş. vekili ile feri müdahil ... vekilinin temyiz itirazlarının kabulü ile birleşen davada İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2024/4210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114458400)
 
 Davacı vekili; müvekkilinin sol memesindeki mastit hastalığı nedeniyle 2005 yılından, ameliyat tarihi olan 20.02.2012 tarihine kadar tedavi gördüğünü, 2012 yılı Ocak ayında davalı ...'ın Bakırköy'deki muayenehanesine gittiğini, yapılan kontrollerde, müvekkiline kansere yakalanmış olduğu, acil olarak ameliyat edilmesi gerektiği, kanserin sol memeyi sarmış olması halinde küçük bir ihtimalle göğsünün alınabileceğinin bildirildiğini, 20.02.2012 tarihinde davalı Bakırköy ...
 
@@ -171,6 +189,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/4061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114359700)
+
 Davacı vekili; müvekkilinin 2016 yılında davalı hastanedeki KBB servisine müracaat ettiğini, bu servisin müvekkilini davalı doktorun bulunduğu beyin ve sinir cerrahisi servisine sevk ettiğini, davalı hekimin müvekkiline boyun fıtığı teşhisi koyduğunu ve ameliyata ikna ettiğini, müvekkilinin ameliyatın riskleri ve olası sonuçları hakkında bilgilendirilmediğini, yapılan ilk ameliyattan sonra şiddetli ağrılarının devam etmesi üzerine üç ameliyat daha geçirdiğini, omurgasına plak ve vidalar takıldığını, yapılan işlemlerin tıp bilimi kurallarına ve etiğe aykırı olduğunu, davalıların kusurlu olduklarını ileri sürerek; şimdilik 1.000,00 TL iş göremezlik tazminatının, 1.000,00 TL tedavi giderinin, 500,00 TL kazanç kaybının, 200,00 TL bakıcı giderinin ve 70.000,00 TL manevi tazminatın ilk ameliyat tarihinden itibaren işleyen yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 22.11.2022 tarihli ıslah dilekçesi ile maddi tazminat talebini toplam 160.468,27 TL'ye yükseltmiştir.
 
 …
@@ -186,6 +206,8 @@ O halde mahkemece, davalıların itirazları ve özellikle davalıların radyolo
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095291400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -207,6 +229,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 4. HD 2024/2934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115268400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -227,6 +251,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2024/2171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088181300)
+
 Davacılar vekili; davacı ...’ın sindirim sistemindeki rahatsızlıktan ötürü davalı ... Hizm. Ltd.
 
 …
@@ -242,6 +268,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; h�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016493100)
 
 Davalılar vekili; davacının iddia ettiği şikayetlerin hem dejeneratif miyop olması hem de geçmişte lasik ameliyatı yaptırması sonucu gözünde oluşan değişikliklerle alakalı olduğunu, davacıya konulan tanı ve uygulanan tedavilerin hatalı olmadığını, davacının tedavisinde ve sonrasındaki uygulamalarda hastanenin ve doktorun herhangi bir hatası veya kusuru bulunmadığını, davanın haksız ve hukuki dayanaktan yoksun olduğunu savunarak reddini istmeiştir.
 
@@ -259,6 +287,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 
 ## Yargıtay 4. HD 2023/13755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117260000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonunda; davanın usulden reddine karar verilmiştir.
 
 …
@@ -275,6 +305,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan
 
 ## Yargıtay 4. HD 2023/12018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118793600)
+
 Davalı vekili cevap dilekçesinde, maluliyet raporunun kabul edilemez olduğunu zira kaza ile illiyet bağı olmadığını, tazminat hesabının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz esasına göre yapılması gerektiğini, geçici iş göremezlik tazminatından sorumlu olmadıklarını, rapor ücretinden sorumlu olmadıklarını, avans faizi talep edilemeyeceğini , davacı lehine vekalet ücretinin nispinin 1/5'i oranında verilebileceğini beyanla davanın reddi gerektiğini savunmuştur.
 
 …
@@ -286,6 +318,8 @@ Açıklanan nedenlerle; davacının kazadaki yaralanmasına ilişkin olup da dos
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995425400)
 
 Davalılar ... ve ...; Op.
 
@@ -302,6 +336,8 @@ Dava dosyasının incelenmesinde; müteveffa davacının 27.05.2016 tarihli pato
 Davacıların tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965285000)
 
 2\.
 

@@ -183,6 +183,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itiraz
 
 ## Yargıtay 11. HD 2026/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203860900)
+
 Davacı vekili dava dilekçesinde; davalı şirket tarafından müvekkiline karşı ...İcra Müdürlüğünün 2023/12798 E. sayılı dosyasıyla çeke dayalı takip başlatıldığını, takibe dayanak çek üzerindeki zorunlu unsurlardan olan ödeme tarihi üzerinde oynama yapıldığını, müvekkilinin çek bedeli olan 670.000,00 TL'yi asıl çek günü olan 31.07.2023 tarihinde aldığını, kendi adını soyadını yazarak ciroladığını ve kendi şirketini de yazarak ciroladıktan sonra çekin bedelinin tamamını ...Otomotiv İnşaat Turizm Hayvancılık San. Tic. Ltd.
 
 …
@@ -210,6 +212,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; İ
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
 
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 

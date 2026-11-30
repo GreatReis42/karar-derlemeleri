@@ -35,10 +35,14 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## İstanbul BAM 37. HD 2022/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738800600)
+
 K A R A R Dava, haksız eylemden kaynaklanan zarar nedeniyle itirazın iptali ilişkindir. İstanbul 23. Asliye Hukuk Mahkemesince, "... Tüm dosya kapsamına göre; dava güvence hesabı tarafından yapılan ödemenin rücuen tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir. Davacının ödediği tazminatın tahsili amacıyla zarar sorumlularına karşı rücu hakkı 5684 sayılı Sigorta Kanunu 14. 16. ve 17. maddelerinde düzenlenmiş olup, TTK.nun 4.maddesi uyarınca bu kanundan doğan uyuşmazlıkların ticari dava sayılacağı belirtilmiştir. Uyuşmazlık her ne kadar haksız fiile dayalı ise de, davacının rücu hakkının sigorta hukukundan kaynaklandığı anlaşılmakla dava konusunun Asliye Ticaret Mahkemesinin görev alanına girdiği, Asliye Hukuk Mahkemeleri ile Asliye Ticaret Mahkemeleri arasında görev ilişkisi olduğu ve görev kamu düzenine ilişkin olup, yargılamanın her aşamasında resen dikkate alınması gerektiğinden mahkememizin görevsizliğine, ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 5. Asliye Ticaret Mahkemesi ise, "... Tüm dosya kapsamı bir bütün olarak değerlendirildiğinde;
 TTK m.4 ve m.5 hükümlerine göre mahkememizin görevsiz olduğu, davaya bakmakla görevli mahkemenin HMK m.2 gereğince İstanbul 23. Asliye Hukuk Mahkemesi olduğu sonucuna varılmıştır. 6102 sayılı TTK'nın yürürlüğü ve uygulama şekli hakkındaki kanunda değişiklik yapılmasına dair Kanun'un 2. maddesinde Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemeleri ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu, bu durumda göreve ilişkin usul hükümlerinin uygulanacağı düzenleme konusu yapılmıştır. Görev kamu düzenine ilişkin olup, mahkemece yargılamanın her aşamasında resen dikkate alınacağından HMK m.114/1-c hükmü uyarınca, mahkememizin görevsizliğine, görevsizlik nedeniyle davanın usulden reddine, aynı konuda İstanbul 23. Asliye Hukuk Mahkemesi tarafından verilmiş ve kesinleşmiş görevsizlik kararı bulunması nedeniyle olumsuz görev uyuşmazlığı oluştuğundan, mahkememiz kararı istinaf yoluna başvurulmaksızın kesinleşmesi halinde;
 
 ## İstanbul BAM 17. HD 2022/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762183000)
 
 …
 
@@ -60,6 +64,8 @@ Dava, 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 1472 (6762 sayılı TTK'nın 
 
 ## İstanbul BAM 14. HD 2022/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749404800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...İncelenen tüm dosya kapsamına, tarafların iddia ve savunmalarına, bilirkişi raporlarına göre; davalı ...'nun dava konusu kazanın gerçekleşmesinde asli ve tam kusurlu olduğu, davalı ...'ın vinç kiralama hizmeti verdiği tespit edildiği ve bu nedenlerle iddialarının kanıtlanmış olmasıyla pasif husumet yokluğu tespit edilmiştir. Davalılar icra dosyasına yapmış oldukları itirazlarında alacaklıya böyle bir borcu bulunmadıklarını yasal itiraz süresi içerisinde beyan etmişlerdir.
 
 …
@@ -73,6 +79,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı ... vekilinin ist
 
 ## İstanbul BAM 8. HD 2022/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727125300)
+
 Kaza meydana geldikten sonra asli kusurlu araç sürücüsünün olay yerinden ayrılması noktasından hareketle, denetlenebilir başka hiçbir somut veriye dayanmadan firari sürücünün münhasıran alkolün etkisiyle tartışılan kazaya sebep olduğu sonucuna ulaşılamaz." denilmek suretiyle rücu şartlarının oluşmadığı görüşünden hareketle davanın reddine karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri; kaza tespit tutanağında açıkça "Görgü şahitlerinin beyanına göre firari araç sürücüsünün aşırı derecede alkollü olduğu ve bu yüzden olay yerinden firar ettiği" yazılı olduğu, bu durumda kazanın sigortalı araç sürücüsünün ağır kusuru altında gerçekleştiği ve sürücünün firari olduğu kabul edilerek, davanın kabulüne karar verilmesi gerekirken, görgü tanıklarının ifadeleri dahi alınmadan rücu şartlarının oluşmadığından bahisle reddine karar verilmesinin hatalı olduğu, bu nedenle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 Dava; maddi hasarlı trafik kazası sonucunda hak sahibi kişinin kasko sigortacısına, ZMM sigortacısı tarafından yapılan ödemenin, firari araç sürücüsünün alkollü sevk nedenine dayanılarak sigortalıdan rücuan tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir. Kaza tarihinde yürürlükte bulunan Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4 maddesinde; sigorta şirketinin, sigortalısına rücu edebileceği haller düzenlenmiş olup, rücu hakkı doğduğu ve maddede sayılan hallerin somut olayda mevcut bulunduğunun ispat yükü sigorta şirketine aittir.Davacı vekili dava dilekçesinde; sigortalı araç sürücüsünün firar ettiğini ve kaza tespit tutanağında aşırı derecede alkollü olduğunu görgü tanıkları tarafından beyan edildiğini bildirerek, rücu hakkının doğduğunu ileri sürmüştür.
 
@@ -84,6 +92,8 @@ HÜKÜM: Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkt
 
 ## İstanbul BAM 8. HD 2022/153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731167100)
+
 Yukarıda açıklanan nedenler, ilgili yasal düzenlemeler, icra dosyası ve tüm dosya kapsamına göre, davacı tarafça 13/12/2010 tarihinde gerçekleşen kaza nedeniyle 15.01.2011 tarihinde sigortalısına ödeme yapıldığı, davacının ödediği bedelin tahsili için 10/08/2012 tarihinde davalılar aleyhine icra takibi başlattığı, icra takip dosyasında son işlem tarihinin borçlunun mernis adresinin UYAP sisteminden güncellenmesine yönelik talep tarihi olan 17/07/2013 tarihi olduğu, bu tarih esas alınsa dahi davacı tarafından davalılar aleyhine sigorta alacağına yönelik açılacak davanın en son, 2 yıllık zamanaşımı süresi olan 17/07/2015 tarihinde açılması gerektiği, oysa huzurdaki davanın 24/12/2015 tarihinde açıldığı, davacı tarafça itirazın kendisine tebliğ edilmediği ve itirazın iptali davasının açılması için gereken 1 yıllık hak düşürücü süre dolmadığı yönündeki itirazının ise itirazın iptali davasının açılmasındaki süre ile sigortaya dayalı rücuen tazminat davasındaki 2 yıllık zamanaşımı süresini etkilemediği, zira bu süre zarfında davacının doğrudan rücuen tazminat davası olarak davalılar aleyhine dava açabileceği, zamanaşımı definde bulunan tek davalının sigorta şirketi olduğu, diğer
 davalıların zamanaşımı defiinde bulunmadığı hususu ile usul ekonomisi ilkeleri birlikte değerllendirildiğinde davalı ... Sigorta A.Ş.'nin zamanaşımı itirazının kabulü ile davalı ... Sigorta A.Ş. aleyhine açılan davanın zamanaşımı nedeniyle reddine, diğer davalılar işleten ve araç sürücüsü aleyhine açılan davanın bu dosyadan tefrik edilerek mahkememizin ayrı bir esasına kaydedilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur." gerekçesi ile; Davalı .. Sigorta vekilinin zamanaşımı itirazının kabulü ile davalı ... Sigorta A.Ş yönünden davanın reddine karar verilmiş, verilen karara karşı, davası iş bu davadan tefrik edilen ... Ltd. Şti. vekili tarafından istinaf kanun yoluna başvurulmuştur. ... Ltd. Şti. vekilinin istinaf sebepleri; Davalıları müvekkil şirket ve ... olan, tefrikle oluşturulan İstanbul 5.
 
@@ -92,6 +102,8 @@ Hukuk Dairesinin 14.11.2019 tarih ve 2019/4352 esas, 2019/3870 karar sayılı ka
 esas hükümle birlikte karara bağlanması gerekirken tefrik kararı verilerek davanın zamanaşımı nedeniyle reddine karar verilmesinin hatalı olduğu, müvekkillerin hukuki yararı nedeniyle tefrikine karar verilen dosyada müdahale talebinde bulunacaklarından kararın kaldırılması gerektiği, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasından kaynaklanan tazminatın rücuen tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 ## İstanbul BAM 17. HD 2022/90 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725564100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; yangının neden kaynaklandığının kesin olarak tespit edilemediği, kopan iletkenlerin oluşturduğu kıvılcımların yangına neden olabileceği, kopan iletkenlerin ...
 
@@ -107,6 +119,8 @@ H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere, 1-Davalı vekilinin ist
 
 ## İstanbul BAM 9. HD 2021/2193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715007300)
+
 Davalı adına kayıtlı ... plakalı aracın davacı şirket nezdinde ZMMS poliçesi ile sigortalı olduğu, 08.08.2017 tarihinde park halindeki ... ve ... plakalı araçlara çarptığı, ... plakalı aracın da çarpmanın etkisiyle ... plakalı araca çarpması neticesinde maddi hasarlı trafik kazası meydana geldiği, davacı şirketin, ... ve ... plaka sayılı araçlarda meydana gelen hasar nedeniyle 3.557,35 TL ve 7.813,00 TL olmak üzere toplam 11.370,35 TL tazminat ödediği, kazadan sonra davalıya ait olan davacı şirket nezdinde sigortalı ... plaka sayılı araç sürücüsünün kaza mahallini terk ettiği, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında "ağır kusur" ve “olay yerini terk etme” hallerinin sigortacının sigortalısına rücu etme nedenleri arasında sayılmış olduğu belirtilerek ödenen tazminatın rücuen tazmini için davalı aleyhine İstanbul ... İcra Müdürlüğü’nün ... E. sayılı ve İstanbul ... İcra Müdürlüğü’nün ... E. sayılı dosyaları ile yapılan ilamsız icra takibine itiraz nedeni ile itirazın iptali talep edildiği anlaşılmıştır.
 Karayolları Motorlu Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın " Zarar Görenlerin Haklarının Saklı Tutulması ve Sigortacının Sigortalıya Rücu Hakkı" başlıklı B.4.f maddesine göre, bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin tedavi ve yardım amaçlı sağlık kuruluşuna gitme can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere olay yerini terk etmesi veya kaza tutanağı alkol raporu vb. kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması halinde ödemede bulunan sigortacı sigortalıya rücu edebilir. a) bendi "Tazminatı gerektiren olay, sigortalının veya eylemlerinden sorumlu olduğu kişilerin kasti bir hareketi veya ağır kusuru sonucunda meydana gelmiş ise," de davacının sigortalısına rücu edebileceğini hüküm altına almıştır. Kaza tespit tutanağından anlaşıldığı üzere davalı şirkete ait araç sürücüsü park halindeki araçlara çarpmış maddi hasar oluşmuştur. Olayda yaralanan olmamıştır. Ancak dava dilekçesinde hem olay yeri terk hem de ağır kusura dayanarak rücu talep edilmiştir.
 
@@ -116,6 +130,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 37. HD 2021/2122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709764200)
+
 K A R A R Dava, itirazın iptali talebine ilişkindir. Tüketici Mahkemesince , "... davacının ticari veya mesleki olmayan amaçlarla hareket eden bir kişi olmadığı, satın almış olduğu aracın ticari araç olduğu, yolcu taşımak üzere satın alındığı, davacının ticari amaçla hareket ettiği, Yargıtay 20. Hukuk Dairesi de 13/02/2017 tarih, 2017/185 esas, 2017/1099 karar numaralı kararında ve pek çok kararında belirttiği üzere bu tip davalara Asliye Ticaret Mahkemelerinin bakması gerektiği.." gerekçesi ile görevsizlik kararı verilmiştir.
 Asliye Ticaret Mahkemesince, "... huzurdaki davada davacı sigorta şirketinin zarar gören 3. kişilere ödediği tazminatın, davalı sigortalısından tahsili amacı ile başlattığı icra takibine vaki itirazın iptali isteminde bulunulduğu, davalının tacir olmadığı gibi davalıya ait sigortalı aracın özel kullanımlı kamyonet olup tescil kayıtlarının tetkikinde aracın gayrı ticari vasıfta kayıtlı olduğunun görüldüğü, aracın ticari olduğuna ilişkin dosya kapsamında herhangi bir belge bulunmadığı, bu durumda davacı sigorta şirketi ile tüketici konumunda olan sigortalısı arasında rücuen alacağın tahsili için başlatılan takibe itirazın iptali davasının, açıldığı tarih itibari ile tüketici davası vasfında olup tüketici mahkemelerinin görev alanına girdiği..." gerekçesiyle görevsizlik yönünde hüküm kurulmuştur. 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde, Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır.
 Kanunun “Tanımlar” başlıklı 3/1-(l) maddesinde de, tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.” biçiminde tanımlanmıştır. 6502 sayılı TKHK'nın 73. maddesi uyarınca, tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda, tüketici mahkemesi görevli kılınmıştır. Bunun yanında, Kanunun 83. maddesinde de, taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
@@ -123,6 +139,8 @@ Kanunun “Tanımlar” başlıklı 3/1-(l) maddesinde de, tüketici işlemi, �
 Her ne kadar karşı görevsizlik veren mahkemeler arasında Asliye Hukuk Mahkemesi bulunmasa da görev hususunun kamu düzeninden olduğu, görevli mahkemenin resen belirlenebileceği anlaşıldığından, uyuşmazlığın genel hükümler çerçevesinde asliye hukuk mahkemesinde görülmesi gerekmektedir.
 
 ## İstanbul BAM 13. HD 2021/1681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046179400)
 
 Davalı vekili cevap dilekçesi ile, davanın reddi ile İstanbul Anadolu . İcra Müdürlüğü'nün ...
 
@@ -137,6 +155,8 @@ Türk Ticaret Kanunu’nun 1472 maddesi, sigortacıya ödediği tazminatı haks�
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714864300)
 
 Dosya kapsamından, davacı sigorta şirketine sağlık sigortalı olan ve yurt dışında yaşayan ... ‘nun 03.07.2006 tarihinde, davalı ...’in kullandığı ... plakalı araç içinde yolcu iken ...’nin sürücüsü olduğu ... plakalı araçların karıştığı trafik kaza sonucu yaralandığı, Denizli 6. Asliye Ceza Mahkemesinin 2007/213 Esas, 2008/405 Karar ve 26.06.2008 tarihli karar ile katılan ... ve sanık ...’in ayrı ayrı cezalandırıldığı, kararın temyiz edilmeksizin kesinleştiği , davacı sigorta şirketi tarafından, dava dışı sigortalı ... ‘nun yurt dışında gerçekleştirilen tedavi bedellerinin karşılanması sonucunda, alacağın rücuen tahsili amacı ile İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında 24.06.2014 tarihinde davalılar hakkında, 14.722,96 Euro asıl alacak (42.940,99 TL ) alacağın tahsili amacı ile ilamsız icra takibi başlatıldığı, davalıların takibe karşı itirazı üzerine İş bu itirazın iptali davasının açıldığı anlaşılmıştır.
 20.07.2017 tarihli bilirkişi heyet raporunda sonuç olarak, davacı sağlık sigortası kapsamında, 03.07.2006 tarihinde meydana gelen trafik kazası İle ilgili sigortalısı ...’nun tedavi giderlerini ödenmesi sonucunda halefiyet hakkı kazandığı, sigortalısının zarar sorumlusuna karşı olan haklarını halefiyet yolu ile kazandığından olayda zamanaşımı süresinin 8 yıl olduğu, trafik kazasına bağlı olarak sarf edilen tedavi giderine İlişkin harcamanın 6111 sayılı yasanın 59. maddesi ve geçici 1. madde ile değişik 2918 sayılı Yasanın 98. maddesi gereğince ( olay tarihinde yürürlükte olan şekliyle ) SGK sorumluluğunda olacağı, sigorta şirketlerinin araç malikleri ve sürücülerin talep edilen tazminattan KTK 98/2.madde gereğince sorumluluğunun kalmayacağı , dava konusu olayla ilgili talep edilen trafik kazasından kaynaklanan tedavi giderlerinin belgeli giderler olduğu ,rücua tabi olan gider toplamının 13.533,50 Euro olduğu, SUT uygulamasına tabi olmadığı yaralamanın boyut ve uygulanan tedavi ve sarf edilen tıbbi malzemelerin uyumlu olduklarının tespit edildiği belirtilmiştir.

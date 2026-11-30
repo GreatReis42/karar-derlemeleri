@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay İBK 20.05.2004 tarihli, 2003/1 E., 2004/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16203700)
+
 MK.nun 81/B (TMK.nun 117). maddesi geriye doğru yürüyemeyeceği için, bu değişikliğin yeni kanunun yürürlük gününe kadar oluşan kazanılmış hakları etkilemesi mümkün değildir. O halde 903 sayılı Kanunun yürürlüğe girdiği 13.7.1967 tarihine kadar kazanma koşulları oluşmuş ise zilyed; kazandırıcı zamanaşımından yararlanabileceği görüşü ifade edilmiştir. (Oğuzman / Seliçi, Eşya Hukuku, 1988, sh:428, Ozanalp, A.N., Tapulama Kanunu Şerhi, 1976, sh: 383, Prof Dr. Hatemi, Hüseyin, Medeni Hukuk Tüzel Kişileri, İstanbul, 1979 c: 1, sh: 729 vd., HGK. 5.2.1975 gün, 1972/7-1424 E, 1975/127 K). Bu konuda gerek uygulamada ve gerekse öğretide görüş birliği olduğu söylenebilir.
 
 ## Yargıtay HGK 2026/260 K.
@@ -128,6 +130,8 @@ Anayasa’nın 153. maddesindeki “İptal kararları geriye yürümez” kural�
 
 ## İzmir BAM 20. HD 2026/1160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1224069600)
+
 Yapılan açıklama ve ilkelere uygun olarak 6100 sayılı Kanun'un “Zaman bakımından uygulanma” başlığını taşıyan 448/1. maddesi de “Bu Kanun hükümleri, tamamlanmış işlemleri etkilememek kaydıyla derhâl uygulanır” hükmünü içermektedir. Bu madde hükmüne göre kanunda aksine bir düzenleme getirilmediği takdirde, yeni usul hükümlerinin tamamlanmış usul işlemlerine bir etkisi olmayacak, önceki kanuna veya hükümlere göre yapılmış ve tamamlanmış olan işlemler geçerliliğini koruyacaktır. Buna karşın, tamamlanmamış usul işlemleri yeni kanun hükümlerine göre yapılacaktır.
 
 ## Ankara BAM 21. HD 2026/601 K.
@@ -137,8 +141,6 @@ Yapılan açıklama ve ilkelere uygun olarak 6100 sayılı Kanun'un “Zaman bak
 6101 sayılı Türk Borçlar Kanunu Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 1. maddesinde geçmişe etkili olmama kuralı düzenlenmiş, hak düşürücü süreler ve zamanaşımı sürelerini ise 5. maddede düzenlemiştir. 5. maddede "(1) Türk Borçlar Kanununun yürürlüğe girmesinden önce işlemeye başlamış bulunan hak düşürücü süreler ile zamanaşımı süreleri, eski kanun hükümlerine tabi olmaya devam eder. Ancak, bu sürelerin henüz dolmamış kısmı, Türk Borçlar Kanununda öngörülen süreden uzun ise, yürürlüğünden başlayarak Türk Borçlar Kanununda öngörülen sürenin geçmesiyle, hak düşürücü süre veya zamanaşımı süresi dolmuş olur.
 
 ## Ankara BAM 31. HD 2022/31 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725293600)
 
 Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralının istisnaları da vardır. Bunlardan birini, beklenen (ileride kazanılacağı umulan) haklar oluşturmaktadır. Diğerini ise; kamu düzeni ve genel ahlaka ilişkin kurallar oluşturmaktadır. Bu iki halde kanunların geriye yürümesi söz konusudur. Ayrıca; Yargılama Hukukunu düzenleyen (usul hukukuna ilişkin) kanunlar da, ilke olarak geçmişe etkilidir (Prof. Dr. Necip Bilge, Hukuk Başlangıcı, 14. Bası, Turhan Kitabevi, Ankara 2000, sh: 193-194; Prof. Dr. A.Şeref Gözübüyük, Hukuka Giriş ve Hukukun Temel Kavramları, 18. Bası, Turhan Kitabevi, Ankara 2003, sh: 73). Yargıtay Hukuk Genel Kurulu'nun 09.03.1988 tarih ve 1987/2-860 E, 1988/232 K; 13.10.2004 tarih ve 2004/10-528 E, 2004/533 K; 06.04.2005 tarih ve 2005/10-183 E, 2005/241 K; 06.02.2008 gün ve 2008/3-60 E, 2008/94 sayılı kararları da aynı yöndedir..." (HGK. 20.02.2008 T. 2008/13-160 E, 2008/147 K.).
 

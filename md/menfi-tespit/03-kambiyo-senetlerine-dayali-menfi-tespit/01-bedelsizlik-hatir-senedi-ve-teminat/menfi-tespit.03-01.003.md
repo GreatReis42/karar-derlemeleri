@@ -168,6 +168,8 @@ Davacılar vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusu
 
 ## Adana BAM 9. HD 2026/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201861800)
+
 Davalı ... ... vekili cevap dilekçesinde özetle; öncelikle davanın açılmasında davacının hukuki yararının bulunmadığını, ayrıca bedelsizlik iddiasının sebepsiz zenginleme hükümlerine tabi olduğu hususu dikkate alınarak zamanaşımı süresinin dolması nedeniyle davanın reddinin gerektiğini, mahkeme aksi kanaatte olması halinde müvekkilinin iyi niyetli 3.
 
 …
@@ -191,6 +193,8 @@ Bedelsizliğe dayalı menfi tespit davasının yasal dayanağı 6098 Sayılı T�
 1)- Mersin 2. Asliye Ticaret Mahkemesi'nin 12/09/2022 tarih, 2022/... Esas ve 2022/... Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203577700)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2022/255 esas, 2022/826 karar sayılı, 18/10/2022 tarihli kararı ile; "Tüm dosya kapsamına göre davacı vekilinin 01.06.2020 tanzim tarihli, 28.08.2020 vade tarihli 172.000,00-TL tutarlı bono sebebiyle başlatılan icra takibinde, davacı ile davalı İstanbul ili Ümraniye İlçesi ... Mevkii 4434 parsel sayılı 12/100 arsa paylı 2.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/1953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051089000)
+
 Davacı vekili dava dilekçesinde; müvekkilleri aleyhine 24.07.2017 keşide tarihli 150.000,00 TL bedelli iki adet emre muharrer senet kambiyo senet ile icra takibi başlatıldığını, bu senetlerin kambiyo senet vasfına haiz senet olmadığını, keşideci kısmında BRB Gayrimenkul İnşaat San. ve Tic. Ltd. Şti.
 
 …
@@ -39,6 +41,8 @@ yetkiler verildiği, söz konusu vekâletname içeriği dikkate alındığında 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020344100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket borçlandırmaya yetkisi olmayan davalılardan ... tarafından keşide edilen 25.05.2012 tanzim, 23.12.2012 vade tarihli, 300.000,00 TL bedelli bonoyu imzalayarak diğer davalı ...'e verdiğini, verilen bonoya ilişkin davalı takip alacaklı tarafından İstanbul Anadolu 6. İcra Müdürlüğü'nün 2014/15838 E. sayılı dosyası ile müvekkili şirket aleyhine takibe geçildiğini, müvekkili şirket borçlandırmaya yetkili olmayan takibe konu edilen senedin sahte olması ve müvekkil şirketin davalı takip alacaklısına böyle bir borcunun bulunmadığını ileri sürerek, takip alacaklısı davalıya borçlu olmadığının tespiti ile senedin sahte olduğunun ve hiçbir işleme esas alınmamasının tespitine karar verilmesini, kötüniyet tazminatına hükmedilmesini, yargılama giderler ile vekalet ücretinin davalılara yükletilmesine karar verilmesini talep etmiştir.
 
@@ -58,6 +62,8 @@ Davacı temsilcisi ile davalı ... vekilinin yerinde görülmeyen tüm temyiz it
 
 ## Yargıtay 10. HD 2023/7783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942443700)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ...Orman Ürünleri Madencilik Ltd. Şti. isimli şirkette 15.10.2014 tarihli genel kurul kararı ile şirket müdürü olarak görev aldığını, 10.11.2014 tarihli genel kurul kararı ile şirket müdürlüğü görevinin son bulduğunu, aynı tarihte iş yerinden de çıkışının verildiğini, şirket müdürlüğünün sona erdiğine dair kararın Ticaret siciline gönderilmediğini bu nedenle sorumlu tutulduğunu öğrendiğini, yapılan işlemin hukuka aykırı olduğunu belirterek SGK ... İl Müdürlüğünce 2014 Ekim- 2016 Mart ayına ilişkin prim borçlarından dolayı 2015/19886, 19887, 19888, 2016/13140, 2016/13141, 2016/13142 sayılı ödeme emirlerinin iptaline ve bu döneme ilişkin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -74,6 +80,8 @@ ve 10 ucnu ay borçlarına denk gelmesi nedeniyle bunun infazda gözetilebilece�
 B-Davacının davalı kurum tarafından gönderilen 2015/19886, 2015/19887, 2015/19888 sayılı takipler nedeni ile 2014 yılı 9 ve 10 uncu aylar hariç olmak üzere davalı kuruma borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine, ” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003549900)
 
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; davalı tarafından müvekkili aleyhine avalist olarak gözüktüğü bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığını, takibin usulsüz olarak kesinleşmesini müteakip müvekkiline ait iş makinesinin 26.06.2012 tarihinde haczedildiğini ve 06.09.2012 tarihinde yapılan açık artırmayla da 122.000,00 TL bedelle alacağına mahsuben davalıya ihale edildiğini, ancak müvekkilinin davalıya senet verilmesini gerektirir bir borcu bulunmadığını gibi senette müvekkili adına atılan imzanın da geçersiz olduğunu, zira davaya konu bononun müvekkili adına ...
 
@@ -92,6 +100,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/7585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015647400)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalının dava dışı SÖ-ŞA Ltd. Şti'nin %50 'şer hissedarı olduklarını, davalının 04.09.2018 keşide tarihli 3.500.000,00 TL bedelli çeke dayalı olarak müvekkili ile dava dışı tasfiye halindeki anılan şirket aleyhine icra takibi başlattığını, imzalı ve boş çekin davalı tarafından gizlice ele geçirildiğini, çek keşide tarihinde müvekkilinin yetkili olmadığını ve davalının bu durumu gayet iyi bildiğini, müvekkilinin çekten dolayı sorumluluğuna gidilemeyeceğini ileri sürerek aleyhine başlatılan icra takibinde müvekkilinin borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -109,6 +119,8 @@ Somut olayda, şirketin 25.06.1990 tarihinde kurulduğu, şirketi kuruluşundan 
 
 ## Yargıtay 10. HD 2023/5303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943229200)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabul kısmen reddine dair, karar verilmiştir.
 
 …
@@ -117,7 +129,7 @@ Davalı kurum vekili cevap dilekçesinde özetle; davacının tebliğ edilen öd
 
 …
 
-Yukarıda belirtilen esaslar dahilinde, borçlunun 7 günlük itiraz süresi zarfında dava açması halinde, davanın esası hakkında bir değerlendirme yapılacağı hususunda bir tereddüt bulunmamaktadır. Bu sürenin geçirilmesi halinde ise, davacının kamu borçlusu olup olmadığı incelenecektir. Kamu borçluları açısından 7 günlük sürenin geçirilmesi halinde menfi tespit davası açma hakkı bulunmamaktadır; ancak 3. kişiler bakımından menfi tespit davası açma süresi 6183 sayılı Kanunu 79 uncu maddesi uyarınca 1 yıldır. Somut durumda, Mahkemece yukarıda açıklanan maddi ve hukuki olgulara göre, davacının, Yönetim Kurulu Başkanı olduğu ve tek başına temsil ilzama yetkili kılındığı 04.07.2006 tarihinden sonrasına ait prim borçlarından sorumlu olduğu; davacının 21.07.2005 tarihinde ise 3 yıl için Yönetim Kurulu üyesi seçildiği, Yönetim Kurulu Başkanı Şahin Torun'un tek imza ile şirketi temsil ve ilzama yetkili kılındığı anlaşılmakla;
+Yukarıda belirtilen esaslar dahilinde, borçlunun 7 günlük itiraz süresi zarfında dava açması halinde, davanın esası hakkında bir değerlendirme yapılacağı hususunda bir tereddüt bulunmamaktadır. Bu sürenin geçirilmesi halinde ise, davacının kamu borçlusu olup olmadığı incelenecektir. Kamu borçluları açısından 7 günlük sürenin geçirilmesi halinde menfi tespit davası açma hakkı bulunmamaktadır; ancak 3. kişiler bakımından menfi tespit davası açma süresi 6183 sayılı Kanunu 79 uncu maddesi uyarınca 1 yıldır. Somut durumda, Mahkemece yukarıda açıklanan maddi ve hukuki olgulara göre, davacının, Yönetim Kurulu Başkanı olduğu ve tek başına temsil ilzama yetkili kılındığı 04.07.2006 tarihinden sonrasına ait prim borçlarından sorumlu olduğu; davacının 21.07.2005 tarihinde ise 3 yıl için Yönetim Kurulu üyesi seçildiği, Yönetim Kurulu Başkanı ...'un tek imza ile şirketi temsil ve ilzama yetkili kılındığı anlaşılmakla;
 Mahkemece, 21.07.2005 – 04.07.2006 tarihleri arasında davacının kamu borçlusu olup olmadığı (temsil ilzam yetkisi bulunup bulunmadığı) araştırılmalı, davacının kamu borçlusu olmaması halinde itiraz süresiyle bağlı olmadığı gözetilerek, açılan dava menfi tespit davası olarak kabul edilip davanın esasına girilmeli ve oluşacak sonuca göre karar verilmelidir..." denilerek karar bozulmuştur.
 
 …
@@ -125,6 +137,8 @@ Mahkemece, 21.07.2005 – 04.07.2006 tarihleri arasında davacının kamu borçl
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933677200)
 
 Davacı vekili dava dilekçesinde; davalı şirket tarafından müvekkili şirket aleyhine Adıyaman İcra Müdürlüğünün 2017/1605 E. sayılı dosyası ile icra işlemi başlatıldığını, davacı şirket aleyhine kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde belirtildiği şekilde müvekkili şirketin davalı şirkete herhangi bir borcu bulunmadığını, müvekkili şirketin yetkilisi tarafından...'nin şirketin genel işlerini yürütmek amacıyla yetkili kılındığını, verilen vekaletname gereğince...'nin sadece şirketin genel işlerini yürütmekle yetkilendirildiğini, ancak... tarafından kendisine verilen vekaletnamedeki yetkinin dışına çıkılarak Halkbank isimli bankadan çek koçanı talep edildiğini, Halkbank tarafından da yeterli inceleme yapılmadan...'ye çek koçanı verildiğini, ...'nin bankadan aldığı çekleri kendi kişisel borçları için alacaklılarına düzenleyerek yazdığını, davalı şirket ile davacı müvekkili şirket arasında herhangi bir ticari ilişki olmadığını ileri sürerek Adıyaman İcra Müdürlüğünün 2017/1605 E. sayılı dosyasında takibin durdurulmasına, müvekkili şirketin davalıya borçlu olunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -142,6 +156,8 @@ Davalı vekili cevap dilekçesinde; keşidecisi Ortaç Plast. İnş.
 
 ## Yargıtay 11. HD 2023/3030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111093600)
+
 Davacı vekili dava dilekçesinde; davalı ...'in müvekkili şirketin ortağı iken şirket ortaklığından çıkma davası açtığını, şirketin taşınmazlarına ihtiyati tedbir koydurduğunu, davacı şirketi çalışamaz duruma soktuğunu, ...'in şirketi tek imzayla temsil ve imza yetkisinin 16.03.2016 tarihinden itibaren kaldırıldığını, ancak davalının şirket adına eski bir tarihte düzenlenmiş gibi 200.000,00 USD tutarlı senet düzenleyip imzalayıp kaşeleyerek ...'e verdiğini, ...'in bu senedi icra takibine konu ettiğini, müvekkili şirketin davalı ...'e borçlu olmadığını ileri sürerek borçlu olmadığının tespitine, haksız ve kötü niyetli takip nedeniyle alacaklı görünen ...'in %20'den az olmamak üzere tazminata mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -157,6 +173,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885322200)
 
 Davacılar dava dilekçesinde özetle; ... isimli işletmenin sahibi olan davalı ...'den kooperatif adına aldıkları yem karşılığında birçok bono verdiklerini, bono bedellerini ödemelerine rağmen son iki senedin çeşitli bahanelerle iade edilmesiğini, aradan 3 yıl süre geçtikten sonra bu senetlerin banka tarafından icraya konulduğunu ileri sürerek takibe konu senetler yönünden borçlu olmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -176,6 +194,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2022/1404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755592000)
+
 Davalı ... vekili; çekteki imza ve kaşeye bir itiraz olmadığını, çekin yönetici tarafından keşide edildiğini, yöneticinin iş merkezi genel kurul kararı ile çek keşide etme yetkisinin bulunduğunu, buna dair imza sirküleri de olduğunu, müvekkilinin, davacı yönetimin banka hesabına 19/08/2011 tarihinde 48.430,00 TL ve 26.600,00 TL toplam 75.030,00 TL para yatırmış olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -193,6 +213,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 11. HD 2021/6585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723528300)
+
 Davalı ..., davalı ...'un çek borçlusu olduğunu, bu kişiyle aynı tarafta olmasının usulen mümkün olmadığını, ayrıca takibe konu iki adet bonoyu ...'un davacı şirketin yönetim kurulu başkanlığı yaptığı zamanda yetkili olarak imzaladığını, davalı ...'nin bu yetkisinin esas sözleşmede bulunduğunu, şirketin faaliyetlerinden kaynaklanan borçlara ilişkin olarak bu bonoların verildiğini, hatta 18.000 TL'sinin de ödendiğini, bonoların geçerli olduğu ve illeten mücerret olduğunu, davalı ...'un borçlarının teminatı olmak üzere, babasının evi üzerine ipotek konulduğunu, kendisinin bu taşınmazı satın almak için Ankara 18 İcra Müdürlüğü'nün 2006/1023 esas sayılı takip dosyasındaki ...'un borcunu temlik aldığını ve borcu ödeyerek alacaklı bankanın yerine halef olduğunu, ancak Sezai'nin bu taşınmazı 3. kişiye sattığını, bu nedenle evin borcu için ödenen para nedeniyle takip konusu bonoların verildiğini, bonoların verilmesi ile Sezai ile yapılan anlaşma gereği, banka yerine devraldığı alacak hakkını şirkete devrettiğini, bu nedenle davanın reddinin gerektiğini belirterek davanın reddi ile %40 kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -204,6 +226,8 @@ Mahkemece yapılan yargılama sonucunda, davaya konu her iki bonoda davalı ...'
 Somut olayda Daire çoğunluğunca, davalı anonim şirket yöneticisi Sezai’nin aleyhine açılan menfi tespit davasının kabulüne karar verilmesi gerektiği gerekçesiyle mahkeme kararı bozulmuş ise de, şirket temsilcisi Sezai ile davacı şirket arasında bir borç ilişkisi bulunmamaktadır. Her ne kadar aval keşidecinin lehine verilse de, aval; aval veren ile hamil arasında, senet borçluları (önceki ciranta ve keşideci) dışında, senede konu borcun hamile ödenmesini garanti eden ayrı ve bağımsız bir sözleşme (garanti sözleşmesi) niteliğindedir. Bu anlamda, Sezai’nin davaya konu senetler nedeniyle senette aval veren konumunda olan davacı şirkete borç çıkarması, senet bedelini ödemesi nedeniyle ona rücusu veya müracaatı söz konusu olmadığından Sezai hakkında menfi tespit isteminin reddine karar verilmesi yerindedir. Temsil yetkisinin istismarı olsa olsa, yöneticinin haklı sebeple azli ve sorumluluk davasına konu olur.
 
 ## Yargıtay 11. HD 2021/3699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659595100)
 
 Davacı vekili, davacı şirketin davalı şirketin bayisi olarak faaliyette bulunduğunu, noter yoluyla davalıya keşide ettiği 20.07.2015 tarihli ihtarnamesiyle bayilik sözleşmesini haklı nedenle feshettiğini davalıya bildirdiğini, davalının, dava konusu 03.08.2015 tarihli, 206.947,00 TL bedelli çekin de dahil olduğu çeklerin bedelini elinde bulundurduğu 600.000,00 TL bedelli banka kesin teminat mektubunu paraya çevirmek suretiyle tahsil ettiğini, buna rağmen dava konusu çeki davacı aleyhine icra takibine konu ettiğini, ayrıca çekin keşide tarihi itibariyle davacı şirketin imza yetkilisinin ...olduğunu, oysaki çeki imzalayan...’ın yetkisinin 17.06.2014 tarihinde sona erdiğini, ayrıca takipte istenen çek tazminatının %10 olmayıp %5 olduğunu iddia ederek icra takibine konu çekten dolayı borçlu olmadığının tespitine ve % 20 oranında kötü niyetli takip tazminatına karar verilmesini talep ve dava etmiştir.
 

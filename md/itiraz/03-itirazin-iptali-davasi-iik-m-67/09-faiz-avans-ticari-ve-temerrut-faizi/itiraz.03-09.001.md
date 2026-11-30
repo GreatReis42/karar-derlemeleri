@@ -82,6 +82,8 @@ Her ne kadar İlk Derece Mahkemesince; davanın kısmen kabulü ile alacağın t
 
 ## Yargıtay 12. HD 2025/2575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156384800)
+
 Ankara 16. İcra Müdürlüğünün 2017/23383 Esas numaralı takip dosyasının incelenmesinde; 350.000,00 TL asıl alacak oluşan toplam 350.000,00 TL alacağın yıllık %9,75 avans faiz oranı ile tahsili için genel haciz yolu ile takibe başlandığı, borçlunun süresinde yaptığı itiraz üzerine takibin durduğu, Ankara 7. Asliye Ticaret Mahkemesinin 2018/255 Esas-2019/577 Karar sayılı ve 17.07.2019 tarihli kararı ile “Açılan davanın kabulü ile, itirazın iptali ile takibin devamına, alacağa takip tarihinden itibaren avans faiz uygulanmasına, icra inkar tazminatı talebinin reddine, ...26.950,00 TL vekalet ücreti,... 956,35 TL yargılama gideri.... 4.268,23 harcın davalıdan alınarak davacıya verilmesine..” karar verildiği, karara ESAS NO : 2024/8215 …
 
 …
@@ -89,6 +91,8 @@ Ankara 16. İcra Müdürlüğünün 2017/23383 Esas numaralı takip dosyasının
 Ankara 15. İcra Hukuk Mahkemesinin 13.06.2024 tarih, 2024/559 E.-2024/775 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/8109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103171100)
 
 Davalı vekili cevap dilekçesinde; davalının söz konusu genel kredi sözleşmesini ... Şirketi'nin ortağı olduğu dönemde imzaladığını, ortaklıktan 01.11.2013 tarihinde ayrıldığını ve bankaya bu durumun bildirildiğini, müteselsil kefaletin sona erdirilmesi ve bu krediden kaynaklanan risklere karşı teminat olarak verilen ipoteğin kaldırılması amacıyla şirket ile banka arasındaki ilişkilerin yeniden düzenlenmesinin istendiğini, bu doğrultuda ...
 
@@ -111,6 +115,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz itirazları
 
 ## Yargıtay 11. HD 2023/7276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990071600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -131,6 +137,8 @@ Ancak Mahkemece 10.470,38 USD işlemiş faiz üzerinden takibin devamına ve iti
 
 ## Yargıtay 23. HD 2014/1849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111051100)
+
 Davacı vekili, taraflar arasında imzalanan teknik müşavirlik hizmet alımı sözleşmesine göre hizmet süresinin 02.02.2009 tarihinde başlayıp 02.09.2009 tarihinde biteceğini, sözleşmeye konu işin uzaması halinde bu sürenin 02.12.2009 tarihine kadar üç ay daha hizmet bedeli artırılmaksızın devam edeceğini, Ocak 2010 yılına kadar müvekkilinin sözleşme gereği üstlendiği edimleri yerine getirdiğini, beş adet 4.000,00 TL bedelli senetler ile toplam 20.000,00 TL hizmet bedeli ödeneceğinin kararlaştırıldığını, davalının sözleşmede belirtilen süreden yaklaşık yedi ay sonra ödemelerin bir kısmını gerçekleştirdiğini, ancak bakiye ve KDV alacağı toplamı 10.100,00 TL'nin müvekkiline ödenmediğini, müvekkili tarafından gönderilen ihtarnameye ekli faturayı davalının kabul etmemesi üzerine 10.100,00 TL asıl alacak, 97,40 TL işlemiş faiz olmak üzere toplam 10.197,40 TL'nin tahsili için başlattıkları icra takibinin davalının haksız itirazı ile durduğunu ileri sürerek,itirazın iptali ile %40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
@@ -149,6 +157,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 7. HD 2013/21039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098918700)
+
 Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
 
 …
@@ -163,6 +173,8 @@ Hal böyle olunca, mahkemece az yukarıda açıklanan maddi ve hukuki olgular di
 
 ## Yargıtay 7. HD 2012/4239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100670500)
+
 Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
 
 Mahkemece davanın kısmen kabulüne karar verilmiş ise de, varılan sonuç ve oluşturulan hüküm davanın niteliğine, tarafların sıfatına ve yasal düzenlemelere uygun düşmemiştir.
@@ -176,6 +188,8 @@ Hal böyle olunca, mahkemece yukarıda açıklanan maddi ve hukuki olgular dikka
 SONUÇ :Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/2423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532598600)
 
 Davacılar vekili, davalı aleyhine 75.000,00 TL asıl alacağın tahsili amacıyla icra takibi yapıldığını, takip tarihinden hemen sonra 74.000,00 TL' nin davalı tarafından ödenmesine rağmen bakiye 1.000,00 TL ile 28.05.2006-14.04.2008 tarihleri arası yasal faiz, icra vekalet ücreti ve icra masrafları olmak üzere toplam 19.657.80 TL 'nin ödenmediğini, davalının borca itirazının kısmen haksız olduğunu ileri sürerek, takibin devamına % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -194,6 +208,8 @@ Dava, çıkma alacağının tahsili için başlatılan başlatılan icra takibin
 SONUÇ : Yukarıda ( 1 ) no'lu bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının reddine, ( 2 ) no'lu bentte aıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle kararın davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2010/876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111336700)
 
 Dava, haksız fiilden bir başka deyişle kaçak elektrik kullanmadan kaynaklanan alacağın tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
 

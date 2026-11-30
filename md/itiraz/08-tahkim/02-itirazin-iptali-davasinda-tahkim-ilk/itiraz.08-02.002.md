@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/3024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147082900)
+
 Davacı vekili dava dilekçesinde; dava konusu hakem heyeti karanının açıkça hukuka aykırı olduğunu, ipotek veren 3. kişi ...İnş. Tur. San. ve Tic.
 
 …
@@ -40,6 +42,8 @@ V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 3. HD 2025/1584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163696000)
+
 Davacı vekili; müvekkili ... ile davalı arasında, müvekkilinin dava dışı profesyonel futbolcu ...'un ...'a transferi ve tescili sırasında menajerlik hizmeti vermesi ve karşılığınında da ...spor'un müvekkiline ücret ödemesi ile ilgili olarak 31.07.2017 tarihinde "Temsilcilik Sözleşmesi" imzaladığını, sözleşme uyarınca müvekkilinin futbolcunun transfer ve tescilinde menajerlik hizmeti verdiğini ve transfer işlemlerinin tamamlandığını, davalı Kulüp'ün taraflar arasında imzalanan sözleşmenin 2. maddesi uyarınca, müvekkiline toplam 150.000 Euro ödemeyi kabul ve taahhüt ettiğini, ancak davalının kendine yapılan ihtara rağmen müvekkiline ödeme yapmadığını belirterek, müvekkilinin alacağı için başlatılan icra takibine vaki itirazın iptalini ve takibin devamını, icra inkar tazminatına hükmedilmesini istemiştir.
 
 …
@@ -55,6 +59,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109179200)
 
 Davacılar vekili; müvekkilleri ile yüklenici dava dışı ... İnşaat Nakliye Gıda Turz. San. ve Tic.
 
@@ -84,6 +90,8 @@ SONUÇ: Yukarıda (1) numaralı paragrafta açıklanan nedenlerle, davalılar ve
 
 ## Yargıtay 11. HD 2024/2039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051151000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin satın aldığı hayvan yeminin davalıya ait gemiye Rusya'dan hasarsız şekilde yüklendiğini, temiz konişmento düzenlendiğini, yükün Samsun Limanı'nda tahliyesi anında kullanılmaz halde hasarlandığının tespit edildiğini, hasarın taşıma esnasında meydana geldiğini, yükün hasarlı şekilde satıldığını, müvekkilinin 210.391,40 USD zarara uğradığını, hasar nedeniyle oluşan zararın tahsili için başlatılan takibe davalının itiraz ettiğini ileri sürerek itirazın iptaline, inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -100,6 +108,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2024/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094853400)
+
 İlk derece mahkemesince, itirazın iptali davasında uyuşmazlığın HMK’nın 408. maddesi gereğince tahkime elverişli olduğu gibi sözleşmenin 19. maddesinde tereddüte yer bırakmayacak şekilde tahkim şartı getirildiği, davalı tarafça da süresinde tahkim itirazında bulunulduğu gerekçesiyle davanın tahkim şartı nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -110,6 +120,8 @@ kapsamında olduğu hususunda tereddüt bulunmadığı, Dairemizin yeknesaklık 
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2024/429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016929900)
 
 Mahkemece 14.05.2016 tarih, 2015/95 E., 2015/459 K. sayılı kararı ile taraflar arasında davacı-karşı davalıya ait gemiye yedek parça alımına ilişkin alım satım sözleşmesi kurulduğu, genel şartların uygulanacağı ibaresinin sipariş teklif formunun içerisinde yer aldığı, genel şartların taraflar arasında kurulan sözleşmenin bir parçası olduğu, davalı-karşı davacı tarafından kendisine gönderilen sipariş formunda yer ... genel şartlara itirazının veya çekincesinin olmadığı ve kendi edimini kısmen de olsa yerine getirmesinin sözleşmenin benimsenmesi anlamını taşıdığı, böylelikle alım satım sözleşmesinin genel şartlar çerçevesinde kurulduğu, genel şartlar hükümleri arasında yer ... tahkim şartının gerek şekil gerek içerik olarak geçerli olup tarafları bağladığı, bu kapsamda davalı-karşı davacı tarafından ileri sürülen tahkim itirazının kabulü gerektiği, aynı uyuşmazlığa ilişkin karşı dava açan davalı-karşı davacının karşı davasının, asıl davayla aynı koşullarla birlikte görülmesi zorunlu olduğu gerekçesiyle asıl ve karşı davanın usulden reddine karar verilmiş, taraf vekillerince temyiz edilmiştir.
 
@@ -122,6 +134,8 @@ Yargıtay (kapatılan) 19. Hukuk Dairesinin 30.01.2018 tarih, 2016/10552 E., 201
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993538700)
 
 Davacı vekili dava dilekçesinde; davalı şirket ile dava dışı temlik eden şirket arasında imzalanan satış sözleşmesi gereğince davalıya teslim edilen ürünlerin bedellerinin ödenmediğini, bu arada alacağın davacı tarafından temlik alındığını, borcun ödenmemesi üzerine başlatılan icra takibine davalı tarafça haksız olarak itiraz edildiğini belirterek, itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -138,6 +152,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ya
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966149500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -161,6 +177,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989642100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalı şirket ve dava dışı iki kişi arasında akdedilen kat karşılığı inşaat sözleşmesinden kaynaklanan anlaşmazlıkların çözümü için sözleşmenin 18.maddesindeki tahkim şartına dayanılarak davalı şirket tarafından davacının aleyhine tahkimde açılan 2014/1, 2015/1 ve 2020/1 sayılı dosyalar ile davacılar tarafından açılan 2019/1 sayılı dosyaların birleştirilerek görüldüklerini, dört davanın da cezai şart talebine ilişkin olduğunu, tahkim yargılaması sonunda yüklenici tarafından açılan 2014/1 Esas, 2015/1 Esas ve 2020/1 Esas sayılı dosyalar için kısmi kabul kısmi ret, müvekkileri tarafından açılan 2019/1 Esas sayılı dosya için ise ret kararı verildiğini, tahkim sözleşmesinin yapılabilmesi için vekaletnamede açıkça ve özel olarak tahkim yetkisinin verilmiş olması gerektiğini, sözleşmeyi imzalayan kişilere verilen vekaletnamelerde vekillere tahkim sözleşmesi yapmak için herhangi bir özel yetki verilmediğini, bu nedenle sözleşmenin 18.maddesinde yer alan tahkim şartının geçersiz olduğunu, ayrıca HMK'nın 427.
 
 …
@@ -178,6 +196,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2023/2504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109993000)
+
 Davacılar vekili dava dilekçesinde; davalının taraflar arasında akdedilen 13.05.2015 tarihli münferit hisse satış sözleşmeye aykırı davrandığını, cezai şart ödemesi gerektiğini, alacağın tahsili için başlatılan takibe itiraz ettiğini ileri sürerek itirazın iptalini istemiştir.
 
 …
@@ -193,6 +213,8 @@ Bu itibarla davalının tahkim itirazının değerlendirilmesi ve varılacak son
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933425200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin deniz yük sigorta poliçesi ile Habaş Sınai ve Tıbbi Gazlar İstihsal Endüstrisi A.Ş. tarafından İspanya'da kurulu Aceros Jose Agustin Ormazabal SA firmasına satılan galvanizli rulo cinsi yükü nakliye rizikolarına karşı sigortaladığını, yükün alıcısına teslimi amacıyla Aliağa İzmir'den teslim yeri Bilboa İspanya'ya deniz yolu ile taşınmasının davalının donatanı olduğu M/V Polarnet gemisi aracılığıyla gerçekleştirildiğini, gemi kaptanı adına acentesi Mertaş Turizm Denizcilik İşletmeciliği Nakliyat ve Tic.
 
@@ -211,6 +233,8 @@ Somut olayda Türk olan taraflar arasındaki tahkim şartını içeren çarter p
 
 ## Yargıtay 6. HD 2023/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890088100)
+
 Davalı vekili cevap dilekçesinde özetle; yetki yönünden davanın reddini talep ettiklerini, sözleşmelerin ihtarname ile feshedildiğini, davacının davalıdan talep ettiği alacağın zamanaşımına uğradığını, müvekkilinin davacı tarafa borcu olmadığını, icra dairesi dosyasında bahsi geçen hizmetin satın alınmadığını, davalının muhasebe kayıtlarında davacı şirketin alacağının gözükmediğini, aksine müvekkilinin yüksek miktarda alacağının bulunduğunu, bu nedenle fatura asıllarının ihtarname ile davacı tarafa iade edildiğini, taraflar arasındaki sözleşmeler gereği fazla ödemeler yapıldığını, buna rağmen davacının yükümlülüklerini yerine getirmediğini, malzeme aldığı firmalara ve inşaatta çalışanlara yapması gereken ödemeleri ve SSK prim ödemelerini yapmadan işi yarım bırakarak inşaat mahallini terk edip gittiğini, davacı tarafından gıyaplarında Küçükçekmece Asliye Hukuk Mahkemesinin 2008/203 Değişik iş sayılı dosyası ile usul ve yasaya aykırı tespit yaptırıldığını, düzenlenen bilirkişi raporunda davalı tarafın davacıya hakedişlerinin dışında 1.444.076,00 TL fazla ödeme yaptığının da tespit edildiğini, bunun için davacı şirket aleyhine İstanbul 5.
 
 …
@@ -223,6 +247,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885888500)
+
 Davacı vekili dava dilekçesinde özetle; davalının fatura alacağı talebiyle toplam 56.143,18 TL'nin tahsili için müvekkili aleyhine icra takibi başlattığını, müvekkili şirketin takibe itirazı üzerine takibin durduğunu, davalının İstanbul Tahkim Merkezine başvurduğunu, tahkim yargılamasından hakemin takibe itirazın kısmen iptaline karar verdiğini, uyuşmazlığın tahkimde görülemeyeceğini, tek hakemin yetkili olmadığını, davalı lehine icra inkar tazminatına hükmetmesinin ve müvekkili lehine ise kötüniyet tazminatına hükmetmemesinin hatalı olduğunu, hakemin vekalet ücretini kabul ve ret oranına göre belirlemesine rağmen kabul ve ret oranına göre yargılama giderine hükmedilmediğini, davalının tahkim yargılamasında iddiasını genişlettiğini, hakemin bilirkişi incelemesi yapmadığını, tarafların eşitliği ilkesinin gözetilmediğini ileri sürerek İstanbul Tahkim Merkezi'nin 2021/DA-650 Esas ve 17/02/2022 tarihli hakem kararının iptalini talep etmiştir.
 
 …
@@ -234,6 +260,8 @@ Davalı vekili cevap dilekçesinde özetle; tarafların 2018 yılında yeni söz
 Somut olayda; davacı, diğer tarafla aralarındaki tahkim sözleşmesine rağmen fatura alacağı için icra takibi yapmış, takibe vaki itiraz üzerine hakem nezdinde itirazın iptali davası açmıştır. Yukarıda izah ettiğimiz gibi, davacının tahkim sözleşmesine rağmen icra takibi yapması doğru olmadığı gibi, takibe vaki itiraz üzerine itirazın iptalinin “mahkeme” yerine hakemden talep edilmesi ve hakemin kendisini yetkili ve görevli kabul ederek itirazın iptaline ve inkar tazminatına hükmetmesi HMK.m.439/2-ç bendine açıkça aykırılık teşkil ettiğinden doğru olmamıştır. Bu nedenlerle Bölge Adliye Mahkemesi kararının bozulması gerekirken onanmasına dair Sayın çoğunluğun kararına muhalifim.
 
 ## Yargıtay 11. HD 2022/8966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848461200)
 
 Davacı vekili, dava dışı Desiba Enerji İnşaat Gayrımenkul Sanayi ve Ticaret A.Ş. ile davacı arasında 28/02/2018 tarihinde temlik sözleşmesi akdedildiğini, davacının, temlik eden şirketin davalı şirketten alacağı olan 46.151,86-USD'yi temlik aldığını, davalı şirket ile dava dışı temlik eden şirket arasında Recom model 270 watt polkristal ürünün satımı ile ilgili 22/08/2017 tarihli satış sözleşmesi akdedildiğini, dava dışı şirket tarafından ürünlerin davalı şirkete teslim edilmesine rağmen davalı şirketin ürün bedellerini ödememesi üzerine başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve davalı aleyhine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

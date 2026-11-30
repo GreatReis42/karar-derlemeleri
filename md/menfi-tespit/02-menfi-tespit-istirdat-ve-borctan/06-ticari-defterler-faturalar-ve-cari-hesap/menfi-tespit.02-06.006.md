@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207438200)
+
 Davacı şirket vekili ve diğer davacı vasisinin dava dilekçesinde özetle; müvekkili ... işletmeciliği yapmakta olduğunu, ... ili ... ilçesinde faaliyet gösterdiğini, şirketin münferit 2 yetkilisi olduğunu, birinin ... ve diğerinin ise ... olduğunu, ...'nun kısıtlı olduğunu ve hukuki ehliyetinin olmadığını, davalı şirket ... ile ... ve ... arasında hiçbir ticari ilişki söz konusu olmadığını, davalı şirket yetkilisi müvekkilinin şirket yetkilisi olan ve kısıtlı bulunan ...'yu kandırdığını, başka bir firmaya verilmek için dava konusu çeki teminat olarak istediğini ve ...nun kendisini lehtar olarak göstermek suretiyle dava konusu çeki davalı şirket yetkilisine verdiğini, her iki şirket kayıtlarının incelendiğinde görüleceği üzere müvekkili ...'nun ... şirketinden şahsi alacağının olmadığını, davalı şirket defterleri incelendiğinde ise ... ile davalı ...
 
 …
@@ -157,6 +159,8 @@ Davacı ... San. ve Tic. Ltd. Şti.'nin İlk Derece Mahkemesi kararına ilişkin
 
 ## Sakarya BAM 7. HD 2026/611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204760600)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı taraf vekil eden tarafından davacı ... aleyhine Gebze İcra Müdürlüğünün 2022/31675 Esas sayılı dosyası ile başlatılan takibin, usulüne uygun şekilde kesinleştiğini, davacının Kuğu Tasarım Mobilya Mimarlık İnş. Nakl.
 
 …
@@ -168,6 +172,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı taraf vek
 Eldeki davada, tüm dosya kapsamının değerlendirilmesi neticesinde, dosya kapsamındaki bilirkişi raporu ve toplanan delillere göre, davacının ticari defterlerinin ilgili yıllar bakımından sahibi lehine delil olma niteliğini haiz olmadığı, davalı şirketin ticari defterlerinin ise usulüne uygun tutulduğu ve sahibi lehine delil niteliğinde bulunduğu, davacının ödeme iddiasını yazılı delillerle ispat edemediği, aksine davalı defterlerine göre davalının davacıdan 338.184,62 TL alacaklı olduğu anlaşılmakla, ilk derece mahkemesince davacının menfi tespit talebinin kısmen kabulüne karar verilmesi gerekirken davanın reddine karar verilmesi doğru olmadığından, davacının istinaf isteminin kısmen kabulüne davanın (Takipte talep edilen 356.753,00 TL - 338.184,62 TL) 18.568,38 TL üzerinden davanın kısmen kabulüne karar verilmesi, şartları oluşmadığından davacının kötü niyet tazminatı talebinin reddine karar verilmesi gerekmiştir.
 
 ## Sakarya BAM 7. HD 2026/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203720200)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, davalı ile aralarında kömür teslimi ve nakliyesi konusunda satım sözleşmesi ile anlaştıklarını iddia ettiğini, davada ispat yükünün ise borçlu olmadığını iddia eden borçluya ait olduğunu ancak dava dilekçesinde söz konusu sözleşme sunulmadığı gibi davacının soyut beyanlarından öteye geçmediğini, davalı ile davacı taraf arasında hiçbir şekilde kömür alım satımına ve nakliyesine ilişkin olarak sözleşme yapılmadığını, davalının, davacıya hiç bir şekilde ve hiç bir nedenden kaynaklanan borcu da bulunmadığını, davacı tarafın kötü niyetli ve hukuki dayanaktan yoksun haksız kazanç sağlamak amacıyla iş bu davayı açtığını, yine davacı tarafça kömür alım satımına ilişkin sözleşme sunulmamasının yanında, 15 ton kömürün kendilerine teslim edildiğine dair dosyaya ne bir irsaliye ne de bir fatura ibraz etmediğini, davalı ile aralarında iddia edildiği gibi bir ticari alış veriş ya da taahhüt bulunmadığını, davanın reddine karar verilmesi durumunda alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -192,6 +198,8 @@ Davacı vekili; dava dışı iş sahibi Emniyet Genel Müdürlüğü'nün, asayi
 İhtiyati tedbir talep eden davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204995700)
 
 İLK DERECE MAHKEME KARARI:
 Mahkemece; davalının, sözleşmeyi fesih sürecinde davacıya ihtar ettiği hususların davacının bayi olarak işlettiği istasyonda yeterli sayıda kalifiye eleman bulundurmadığı, sigortasız işçi çalıştırdığı ve personelin firma logosunu taşımayan kıyafetler giymemelerine dayandırdığı, davacının istasyonda kafi sayıda ve yeterlilikte eleman çalıştırmadığı, işlerin aksadığına dair dosyada delil bulunmadığı, davacının sigortasız işçi çalıştırdığına ilişkin hakkında bir ihbar yada iş davası mevcut olmadığı, davacının kıyafet talebini ...portalından yapması kararlaştırılmış ise de, davacının kıyafet talebini telefon mesajı ile davalı şirket saha sorumlusuna ilettiği, Utku isimli sorumlunun da davacıyı portala yönlendirmediği ve ilgileneceği yönünde beyanda bulunduğu, davalının sözleşmeyi fesih için gösterdiği hususlarla ilgili davacı bayi hakkında tutulmuş bir tutanak ve somut belge bulunmadığı, taraflar arasında karşılıklı keşide edilmiş ihtarname kapsamları, taraflar arasındaki bayilik sözleşmesi hükümlerine göre sözleşmeye aykırılık tespit ve delillendirilmesi yapılmadığı, dosya kapsamı ve taraf kayıtlarındaki tespitler bir bütün olarak değerlendirildiğinde davalının Akaryakıt Bayilik

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/1754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124432700)
+
 Davalı vekili cevap dilekçesinde; davacı tarafın dava dilekçesinde ilk olarak banka görevlileri tarafından çeşitli sözleşmelere imza atılırken aradan alınana boş bir belgeye bilgisi ve rızası dışında imza atıldığını iddia ettiğini, bir paragraf sonra ise bankaya boş halde verdiği belgenin anlaşmaya aykırı olarak banka tarafından doldurulduğunu iddia ederek çelişkiye düşmüş olduğunu, davacının icraya koydukları senette tahrifat yapıldığına dair gerçek dışı bir çok iddiasının bulunduğunu, davalı bankaca herhangi bir tahrifat yapılmadığını, sadece senedin vade tarihinde borçlu tarafından yada muvafakatiyle düzeltme yapıldığını, senette tahrifat yapıldığın iddiasını asla kabul etmediklerini, senetteki vade tarihinde düzeltme yapılırken hem rakamla hem de yazı ile yazılan bölümde düzeltme yapılarak borçlunun da bilgisi dahilinde ve lehine olarak vade tarihinin 02.12.2015 olarak belirlendiğini, senedin düzeltmeler öncesi vade tarihinin 01.12.2015 olarak kabul edilmesi halinde de senedin bono vasfını yitirmeyeceğini savunarak davanın reddine, davacı borçlunun takibe konu alacağa haksız itirazdan dolayı asıl alacağın %20'sinden az olmamak kaydıyla icra inkâr tazminatına hükmedilmesine,
 karar verilmesini istemiştir.
 
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/1753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086944700)
+
 Davacı vekili; dava dışı kamu borçlusu ... Tahin Helva Gıda San ve Tic. Ltd.
 
 …
@@ -54,6 +58,8 @@ Dosyanın gönderildiği İlk Derece Mahkemesinin yukarıda tarih ve sayısı be
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371 inci maddesi uyarınca usulden BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050999900)
 
 Davacı vekili dava dilekçesinde; davalının bono alacağı olduğunu iddia ederek müvekkili aleyhine icra takibi başlattığını, takibe konu bononun müvekkili tarafından düzenlenmediğini ve imzalanmadığını, bonoda müvekkiline ait olan tek şeyin bono üzerindeki kaşe olduğunu, müvekkili ile davalı arasında hiçbir hukuki ilişki bulunmadığını, müvekkilinin davalıdan borç almadığını ve davalıya 250.000,00 TL'lik bonoyu da vermediğini ileri sürerek müvekkilinin 295.126,70 TL borçlu bulunmadığının tespitine ve tazminata karar verilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/1623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046995000)
+
 Davacı vekili dava dilekçesinde; davacı vekili dava dilekçesinde; müvekkili şirketin lehtarı olduğu 31.10.2008 vade tarihli 300.000,00 TL bedelli senedi ciro ederek tahsil için davalı bankaya verdiğini, bankanın aynı senet borçluları CHN Hamle-2 Mühendislik Isı Tesisat Taah. Tic. Ltd.
 
 …
@@ -91,6 +99,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının hüküm
 
 ## Yargıtay 11. HD 2024/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016979500)
+
 Davacılar vekili dava dilekçesinde; davacıların ... kız olduğunu, davacı ... ile davalı ...'ın evli iken boşandıklarını, davalı ...'ın davacı ...'ye zorla protokol imzalattırarak çocukların velayetini aldığını, ayrıca kendisine yönelik şikayet ve davaları önlemek için takibe konu bonoyu davacılara zorla ve tehditle imzalattığını, bu hususta Antalya Cumhuriyet Başsavcılığının 2017/85149 soruşturma sayılı dosyasıyla soruşturma yürütüldüğünü, tehdit ile alınan bononun Antalya 13.
 
 …
@@ -107,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/7541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015637700)
+
 Davacı vekili; müvekkilinin işyerini devretmek istediğini, davalı ... ve beraberindeki dava dışı kişilerin işyeri ile ilgilendiklerini belirttiklerini ve devirle ilgili işlemlerin yürütülmesi için müvekkilinden vekaletname istediklerini, müvekkilince davalı ...'e vekaletname verildiğini, müvekkilinin vekaletnameyi incelemek istediğinde fotokopi çekmek üzere dışarıya gönderildiğini, döndüğünde vekaletnameyi inceleyemeden imzaladığını, daha sonra müvekkili ile davalının bir çay bahçesinde oturduklarını, müvekkilinin bu sırada vekaletname içeriğinde davalı ...'e kendisi adına çek ve senet yetkisinin verildiğini görünce kandırıldığını anladığını ve aynı gün bir bahane ile müvekkilinin çay bahçesinden ayrılarak vekaletname ile aynı tarihli azilnameyi adı geçen davalıya gönderdiğini, daha sonra tarafların aynı gün akşam saat 22.00'ye kadar çay bahçesinde oturduklarını, vekaletnamenin geçersiz ve hükümsüz olduğunu ancak davalı ...'in bu yetkisini kötüye kullanarak 05.10.2009 tanzim tarihli, tanzim yeri Antalya olan 06.10.2009 ve 07.10.2009 vadeli 80.000,00 TL ve 50.000,00 TL bedelli iki adet bono düzenleyerek diğer davalıya verdiğini, davalıların birlikte hareket ettiklerini, konuyla
 ilgili suç duyurusunda bulunduklarını belirterek müvekkilinin takibe konu senetler nedeniyle davalılara borçlu olmadığının tespitine ve %40 oranında kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -120,6 +132,8 @@ Mahkemenin yukarıda belirtilen tarih ve sayılı kararı ile bozma ilamına uyu
 niyetli olduğu saptanan davalı ...'ın takip konusu asıl alacağın takdiren %40'ı oranında kötü niyet tazminatı ile sorumlu tutulmasına ve davalı ... takip alacaklısı konumunda olmadığından bu davalıya yönelik kötü niyet tazminatı talebinin reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/7118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003111600)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili şirketle dava dışı Aktürk Yapı..A.Ş. arasında ...
 
@@ -136,6 +150,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile us
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981723000)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinden ... ile davalı şirket arasında ... plaka sayılı MAN marka 2006 model çekici ile ... plaka sayılı SERİN marka 2012 model yarı römorkun (açık kasa) satımını konu alan bir satış sözleşmesi yapıldığını, taraflar 17.07.2012 tarihinde yarı römork nitelikli araç için .... Noterliği 4368 yevmiye numaralı ve çekici nitelikli araç için ise ....
 
@@ -155,6 +171,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/6698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981678500)
+
 Dairemizin 09.05.2019 tarih, 2017/3819 E. ve 2019/3069 K. sayılı kararı ile hükme esas alınan raporun eksik ve hüküm kurmaya elverişli olmadığı, eksik inceleme ile karar verildiği, mahkemece yapılacak işin banka kayıtları ve dosya üzerinde konusunda uzman bir bilirkişiye inceleme yaptırılarak asıl davada davacı-kredi müşterisi şirketin hesaplarındaki usulsüz çıkış işlemleri dolayısıyla sorumlu olmadığı ve ancak ödemek zorunda kalınan miktarı fer’ileri ile birlikte belirlemek, asıl davada buna göre, birleşen davada ise davalı bankanın, davacı-kredi müşterisi şirketin hesabından usulsüz para çıkışı işlemleri dışında itirazın iptali davasına dayanak takip kapsamında talep edebileceği başkaca bir alacağının olup olmadığını belirlemek ve birleşen davada buna göre karar vermekten ibaret olduğu gerekçesi ile karar bozulmuştur.
 
 …
@@ -162,6 +180,8 @@ Dairemizin 09.05.2019 tarih, 2017/3819 E. ve 2019/3069 K. sayılı kararı ile h
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015619200)
 
 Davacı vekili dava dilekçesinde; davalılardan ...'in müvekkilinin milletvekili olduğu dönemde danışmanlığını yaptığını, bazı yakışıksız davranışları nedeniyle müvekkili tarafından uzaklaştırıldığını, müvekkili aleyhine sahte bonoya dayalı takip başlatıldığını, imzanın müvekkiline ait olduğu tespit edilmiş ise de senedin başka işler için altı imzalı olarak verilen boş bir kağıdın kambiyo senedine dönüştürülmek suretiyle elde edildiğini, ceza yargılaması devam ederken derdest icra takibinden yapılan maaş haczi nedeniyle toplamda 59.792,54 USD tahsilat yapıldığını, kalan dosya bakiyesinin 37.517,15 USD olduğunu, icra dosyasında takip konusu alacağın davalı ...'e temlik edildiğini, yaşanan olayların müvekkilinin ruh dünyasında ağır ve onarılmaz hasara neden olduğunu ileri sürerek, müvekkilinin 37.517,15 USD üzerinden borçlu olmadığının tespitine, haksız yere tahsil edilen toplam 59.792,54 USD 'nin tahsil tarihlerinden itibaren avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 100.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte ödenmesine, takip sahte senede dayalı olarak yapıldığından ve davalılar haksız ve kötü niyetli
 olduğundan takip tutarının %40'ı oranında kötü niyet tazminata karar verilmesini talep etmiştir.
@@ -182,15 +202,17 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6170 K.
 
-Davacı vekili dava dilekçesinde; müvekkiline banka tarafından 2007 yılında kefil olduğu gerekçesi ile borcunu yapılandırarak protokole imza attırılmak zorunda bırakıldığını, müvekkilinin imzayı atarken rahatsızlığının bulunduğunu, bankadan kefalet ve asıl borçlu ile yapılan sözleşmenin istendiğini, banka tarafından sadece kefalet sözleşmesinin verildiğini, asıl sözleşmenin verilmediğini, kendisine fotokopi olarak verilen kefalet sözleşmesindeki imzanın kendisine ait olmadığı, üzerindeki yazıların sonradan doldurulduğunu, müvekkilinin 2007 yılında kefil olarak kabulü ve ekonomik hayatıyla orantısız (büyük) bir meblağa kefil olmasının hayatın olağan akışına aykırı olduğunu, kefil olduğu iddia edilen Ali Rıza Özyurt'un kredi sözleşmesi ile ilgili de müvekkiline hiçbir ihtarname gönderilmediğini, 20.000,00 TL (kredi kefaletinden kaynaklanan) borcu olmadığının tesbitini, müvekkili lehine %40 tazminatın davalıdan alınmasına karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981298500)
+
+Davacı vekili dava dilekçesinde; müvekkiline banka tarafından 2007 yılında kefil olduğu gerekçesi ile borcunu yapılandırarak protokole imza attırılmak zorunda bırakıldığını, müvekkilinin imzayı atarken rahatsızlığının bulunduğunu, bankadan kefalet ve asıl borçlu ile yapılan sözleşmenin istendiğini, banka tarafından sadece kefalet sözleşmesinin verildiğini, asıl sözleşmenin verilmediğini, kendisine fotokopi olarak verilen kefalet sözleşmesindeki imzanın kendisine ait olmadığı, üzerindeki yazıların sonradan doldurulduğunu, müvekkilinin 2007 yılında kefil olarak kabulü ve ekonomik hayatıyla orantısız (büyük) bir meblağa kefil olmasının hayatın olağan akışına aykırı olduğunu, kefil olduğu iddia edilen ...'un kredi sözleşmesi ile ilgili de müvekkiline hiçbir ihtarname gönderilmediğini, 20.000,00 TL (kredi kefaletinden kaynaklanan) borcu olmadığının tesbitini, müvekkili lehine %40 tazminatın davalıdan alınmasına karar verilmesini talep etmiştir.
 
 …
 
-Davalı vekili cevap dilekçesinde; davacı aleyhine icra takibi başlatıldığını, davacının borca ve ferilerine itiraz ettiğini, davacının borcunun kefil olmasından kaynaklandığını, imza sirküleri, kredi kartı kefalet sözleşmesi davacı tarafından imzalanmış olup sözleşme gereğince davacının 20.000,00 TL miktarla sınırlı olmak üzere Ali Rıza Özyurt'un borcuna kefil olduğunu, davacının iddia ettiği gibi sözleşme sonradan doldurulmamış olup maktu sözleşme metninin tarafların anlaşmasına göre düzenlendiğini, davacı tarafından imzalandığını, davacının 27.08.2009 tarihinde 5464 sayılı Yasadan yaralanmak amacıyla müvekkili bankaya müracaat ettiğini, borcu yapılandırarak taksitlere bağladığını, bu nedenle davacının iyi niyetli olmadığını, davayı açmakta hukuki menfaatinin olmadığını, davacının icra takibine yasal süre içerisinde itiraz ettiğini, davacı aleyhine yürütülecek takip durduğundan bu davanın yararı kalmadığını, davacının bu davada hukuki menfaati bulunmadığından davanın reddine karar verilmesi istemiştir.
+Davalı vekili cevap dilekçesinde; davacı aleyhine icra takibi başlatıldığını, davacının borca ve ferilerine itiraz ettiğini, davacının borcunun kefil olmasından kaynaklandığını, imza sirküleri, kredi kartı kefalet sözleşmesi davacı tarafından imzalanmış olup sözleşme gereğince davacının 20.000,00 TL miktarla sınırlı olmak üzere ...'un borcuna kefil olduğunu, davacının iddia ettiği gibi sözleşme sonradan doldurulmamış olup maktu sözleşme metninin tarafların anlaşmasına göre düzenlendiğini, davacı tarafından imzalandığını, davacının 27.08.2009 tarihinde 5464 sayılı Yasadan yaralanmak amacıyla müvekkili bankaya müracaat ettiğini, borcu yapılandırarak taksitlere bağladığını, bu nedenle davacının iyi niyetli olmadığını, davayı açmakta hukuki menfaatinin olmadığını, davacının icra takibine yasal süre içerisinde itiraz ettiğini, davacı aleyhine yürütülecek takip durduğundan bu davanın yararı kalmadığını, davacının bu davada hukuki menfaati bulunmadığından davanın reddine karar verilmesi istemiştir.
 
 …
 
-Mahkemece 25.03.2015 tarih, 2019/317 E. ve 2015/149 K. sayılı kararı ile, davacının kefil olduğu iddia olunan dava dışı Ali Rıza Özyurt ile davalı işbankası arasında imzalanan kredi kartı sözleşmesinin aslının dosyaya sunulamadığı, kredi kartı sözleşmesi ile kredi kartı kefalet sözleşmelerinin tarihlerinin birbirinden farklı olduğu, kredi kartı sözleşmesinin aslının sunulması halinde üzerinde kefalete ilişkin miktarın ve maddelerinin olup olmadığının denetlenmesi gerektiği kanaatine varıldığı, protokol eki ve ayrılmaz bir cüz'ü sayılan kredi kartı kefalet sözleşmesine hukuken değer atfedilebilmesi için öncelikle kredi kartı sözleşmesinin bulunması gerektiği gerekçesi ile davanın kısmen kabulüne, davacının 20.000,00 TL ile borçlu olmadığının tespitine, kötü niyet tazminatının reddine karar verilmiştir.
+Mahkemece 25.03.2015 tarih, 2019/317 E. ve 2015/149 K. sayılı kararı ile, davacının kefil olduğu iddia olunan dava dışı ... ile davalı işbankası arasında imzalanan kredi kartı sözleşmesinin aslının dosyaya sunulamadığı, kredi kartı sözleşmesi ile kredi kartı kefalet sözleşmelerinin tarihlerinin birbirinden farklı olduğu, kredi kartı sözleşmesinin aslının sunulması halinde üzerinde kefalete ilişkin miktarın ve maddelerinin olup olmadığının denetlenmesi gerektiği kanaatine varıldığı, protokol eki ve ayrılmaz bir cüz'ü sayılan kredi kartı kefalet sözleşmesine hukuken değer atfedilebilmesi için öncelikle kredi kartı sözleşmesinin bulunması gerektiği gerekçesi ile davanın kısmen kabulüne, davacının 20.000,00 TL ile borçlu olmadığının tespitine, kötü niyet tazminatının reddine karar verilmiştir.
 
 …
 
@@ -202,6 +224,8 @@ sözleşmesinden kaynaklanan borcunun bulunup bulunmadığı ve varsa miktarın�
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981837300)
 
 Davacı vekili dava dilekçesinde; davalı tarafından davacı aleyhine 23.08.1984 keşide tarihli, 10.06.2013 vade tarihli 100.000 USD bedelli kambiyo senedine dayalı olarak takip başlatıldığını, takibe konu olan senedin 1980'li yıllarda müvekkilinin 3 üncü bir kişiye olan borcunun teminatı olarak verildiğini, borcun ödenmesiyle birlikte muhafaza amaçlı baba evinde bırakıldığını, müvekkilinin kardeşi olan davalının söz konusu senedi alarak yıllarca sakladıktan sonra takibe koyduğunu, açığa imzanın kötüye kullanılması nedeniyle Bakırköy 7. Ağır Ceza Mahkemesinin 2014/408 E. sayılı dosyası ile davalı ve davalının oğlu hakkında ceza davası açıldığını, düzenleme tarihi 23.08.1984 olan çekin vade tarihinin 10.06.2013 olmasının hayatın olağan akışına aykırı olduğunu belirterek davacının takip konusu bono nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

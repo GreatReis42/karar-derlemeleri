@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
+
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
 
@@ -38,6 +40,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2022/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845505600)
+
 5\.
 
 …
@@ -53,6 +57,8 @@ Adli Tıp Kurumu Genel kurulunun 24 Ekim 2002 tarihli raporunda; Dr ... in sempt
 Davacının temyiz itirazlarının reddi ile Yargıtay 3. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın ONANMASINA …
 
 ## Yargıtay HGK 2021/1588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734282500)
 
 4\.
 
@@ -70,6 +76,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724731300)
+
 Davacı vekili; müvekkilinin makatta ağrı ve kanama şikayeti ile geldiği davalı hastanede, 14.10.2009 tarihinde ameliyat edildiğini, ertesi gün hemşire tarafından ağrı kesici iğne yapılarak taburcu edildiğini, taburcu olmasından sonra bacağında ağrı, hareketsizlik, güçsüzlük ve uyuşma başladığını, bunun üzerine gittiği görüntüleme merkezinde 30.10.2009 tarihli rapor ile siyatik sinir lezyonu teşhis edildiğini, adam çalıştıran sıfatıyla sorumlu olan davalı hastanenin kusuru nedeniyle sakat kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -81,6 +89,8 @@ Davalı vekili; davacının öncelikle zarara uğradığını ispatla yükümlü
 Bunun üzerine Ankara Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığından 17.01.2012 tarihli rapor alınmıştır. Özel Daire bozma kararında değinilmeyen bu raporda, düşük ayak sekelinin enjeksiyonun komplikasyonu olarak değerlendirildiği ve malpraktis teşkil etmediği mütalaa edilmiştir. Sonrasında dosya Adli Tıp Kurumuna sevk edilmiş ise de Kurum öncelikle davacının son tarihli tetkiklerinin alınması ve nörolojik muayenesinin yapılarak rapora bağlanması için hastaneye sevkini gerekli görmüştür. Bu kapsamda Ankara Üniversitesi Tıp Fakültesi öğretim üyelerinden alınan 25.02.2013 tarihli raporda “solda siyatik sinirinin peroneal dalının ağır, tibial dalının kronik, kısmi etkilenmesiyle uyumlu bulgular” ın mevcut olduğu belirlenmiştir.
 
 ## Yargıtay HGK 2021/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720124200)
 
 Mahkemece 07.04.2004 tarihli duruşmada SSK ile davalı doktorlar hakkındaki davanın mahkemenin görevsizliği nedeniyle reddine, davalı şirket hakkındaki davanın ise tefrikine karar verilmiş olup eldeki davaya davalı şirkete karşı devam edilmiştir.
 
@@ -100,6 +110,8 @@ Davalı .... İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi vekil
 
 ## Yargıtay HGK 2021/961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685291900)
+
 Eldeki hukuk davasında ise mahkemece dosya Adli Tıp Kurumu Genel Kuruluna gönderilmiş, 11.07.2013 tarihli raporda tıbbî süreç anlatılmış, herhangi bir gerekçe ve değerlendirme yapılmaksızın sonuç kısmında uterus ve bağırsak perforasyonunun kürtaj işleminin görülebilecek komplikasyonu olduğu, zamanında tanısının ve tedavisinin yapıldığı, sevk kararının da uygun olduğu, kürtaj işlemi ile ölüm arasında illiyet bağı var ise de kişinin muayene, takip ve tedavisine katılan hekim ve ... personeline atfı kabil kusur bulunmadığından ölüm olayından sorumlu tutulamayacakları mütalaa edilmiştir.
 
 …
@@ -107,6 +119,8 @@ Eldeki hukuk davasında ise mahkemece dosya Adli Tıp Kurumu Genel Kuruluna gön
 Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan genişletilmiş gerekçe ve Özel Daire bozma kararında açıklanan nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686500200)
 
 Davacı vekili 20.03.2009 tarihli dava dilekçesiyle; diş sağlığı problemi nedeniyle davalı diş hekimine başvuran müvekkiline 02.02.2009 tarihinde operasyon yapıldığını ancak davalının hatalı ve kötü müdahaleleri nedeniyle müvekilinin zarar gördüğünü, rahatsızlığının ise tedavi edilemediğini, davalının vekil sıfatıyla en hafif ihmal ve özensizliğinden dahi sorumlu olduğunu, iyileşme süresinin olağandışı uzaması ve çekilen ıstıraplar nedeniyle müvekkilinin maddi, manevi zarara uğradığını ileri sürerek 10.000TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslahla maddi tazminat talebini 1.965,39TL’ye yükseltmiştir.
 
@@ -124,9 +138,13 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sa
 
 ## Yargıtay HGK 2020/346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602823300)
+
 Tüm bu açıklamalar ışığında somut olay incelendiğinde; davacılar murisi ...’ın 2007 yılı Şubat ayında kalp krizi geçirdiği, Haziran ayında davalı hastanede stent takıldığı, bu operasyonun hemen öncesinde anemi sorunu nedeniyle davalı hastane bünyesindeki kan merkezinden iki ünite kan verilen müteveffanın taburcu olduktan yaklaşık üç ay sonra eklem ağrıları, bulantı, hâlsizlik şikâyeti ve sarılık belirtilerinin oluşması nedeniyle hastaneye başvurduğu, yapılan tetkiklerde müteveffada Hepatit-B virüsünün tespit edildiği ve müdahalelere rağmen kurtarılamayarak hayatını kaybettiği, ölüm nedeninin dosyadaki Ali Tıp Kurumu raporunda Hepatit-B virüsüne bağlı olarak gelişen fulminar hepatit ve karaciğer yetmezliği olarak mütalaa edildiği çekişmesizdir. Özel Daire ve Yerel Mahkeme arasındaki uyuşmazlık söz konusu hastalığa bağlı ölümün davalı hastaneden temin edilen kan nedeniyle gerçekleştiğinin ve bu nedenle davalının sorumlu olduğunun kabul edilip edilemeyeceği noktasında toplanmaktadır.
 
 ## Yargıtay HGK 2011/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17065500)
 
 Davalılar, kendilerine yüklenecek herhangi bir kusur bulunmadığını savunarak davanın reddine karar verilmesini dilemişlerdir.
 
@@ -141,6 +159,8 @@ Mahkemece, alınan Adli Tıp 3.İhtisas Kurulu raporu Yüksek Sağlık Kurulu ra
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında yer alan ve ayrıca yukarda açıklanan ilave nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2026/4869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235775800)
 
 Davacılar vekili dava dilekçesinde; müvekkili ...'nın diğer müvekkilleri ... ve ...'nın müşterek çocuğu olduğunu, davalı ...
 
@@ -158,6 +178,8 @@ değişikliğine izin verilmesi talebinin kabul edilerek davalı ... Sigorta A.�
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı .... vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -178,9 +200,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/4135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231586900)
+
 Adli Tıp Kurumu ve bilirkişi heyet raporunda hastanın klinik durumuna göre yatarak tedavi edilmesi gerektiği vurgulanmış, bu tedavi yöntemine müracaat edilmeden birinci epikriz çerçevesinde taburcu edildiği kabul edilirse hekimin kusurlu olduğunun kabulü gerektiği, bu halde hastanın tedaviyi reddederek çıkmak istemesi halinde yazılı olarak belgelendirilmesi gerektiği halde gereğinin yapılmadığı, yatış gerektiğine ilişkin 2 epikrizde, 1 epikrizden 5 dakika sonra çıkış gösterildiği imzası alınarak taburcu edilebilecek hastanın hiç yatırılmadığı, hekimin tıbbi gereklere uygun davranmadığı için kusurlu olduğu,hastanenin de çelişik epikriz raporlarının düzenlenmesi nedeniyle tibbi tedavi organizasyonunda kusurlu olduğu anlaşılmakla ve İlk Derece Mahkemesinin direnme kararındaki gerekçelerine dayalı olarak maddi tazminat davalarının kabulüne, manevi tazminat davalarının kısmen kabulüne ilişkin hükmün onanmasına karar verilmesi gerektiği kanaati ile sayın çoğunluğun Hukuk Genel Kuruluna gönderme kararına iştirak edilmemiştir.
 
 ## Yargıtay 3. HD 2026/4076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231803800)
 
 Davacı vekili; müvekkilinin 31.03.20davalı doktor... arasında yapılan mail yazışmalarında ameliyat esnasında müvekkilinin toplardamarının yanlışlıkla kesildiğinin belirtildiğini, müvekkilinin davalı doktorun yanlış müdahalesi sonucu böbrek fonksiyonlarını ciddi oranda yitirdiğini, haftanın 3 günü diyalize girmek zorunda kaldığını, tansiyon hastalığının ortaya çıktığını ileri sürerek, fazlaya dair hakları sakla kalmak kaydıyla, şimdilik 10.000,00 TL maddi ve 100.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -201,6 +227,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231585600)
+
 Davacılar vekili; müvekkillerinin bebeği ....'in 08.09.2015 tarihinde dava dışı devlet hastanesinde dünyaya geldiğini, 17.09.2015 tarihinde bir kısım şikayetlerle aynı hastaneye başvurmaları üzerine davalı şirket hastanesinin yeni doğan çocuk yoğun bakım bölümüne sevk edildiğini, 18.09.2015 tarihinde aort damarlarında darlık olduğu belirtilerek, davalı ... tarafından ameliyat edildiğini, ardından yoğun bakım sorumlusu diğer davalı ... gözetiminde yoğun bakıma alındığını, ameliyatı yapan davalı ...'in ameliyatın sonuçları hakkında müvekkillerine herhangi bir açıklama yapmadığını, ameliyatın ertesi günü böbreklere kan gitmediği belirtilerek, diyalize takıldığı ve damarlar için ikinci kez ameliyat yapıldığını, 19.10.2015 tarihinde davalı hastaneden hava ambulansı ile...
 
 …
@@ -217,6 +245,8 @@ değerlendirilip, yapılması gerekenle yapılan müdahale ve işlemlerin ne old
 Davacılar vekili tarafından temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230540900)
 
 Dosyadaki yazılara, kararın dayandığı bilgi ile belgelere ve özellikle bozma ilamı doğrultusunda işlem yapılmış olmasına, bozma dışında kalan hususların kesinleşmiş bulunmasına göre ve bozma sonrası alınan 01.09.2025 tarihli bilirkişi raporunda davalı hekimin gebeliğin 34. haftasında (uterus ruptürü olayından 1 hafta önce) düzenli kontraksiyonları olması nedeniyle müteveffayı hastaneye yatırarak erken doğum tehdidine ve bebeğin ciğer gelişimine yönelik tedavi vermesinin kontraksiyonların azalması üzerine kontrole gelmek üzere taburcu etmesinin tıbben uygun bir yaklaşım olduğu, verilen sezaryen tarihinin tıbbi klavuza uygun olduğu, doğumun jinekolojik onkoloji alanında hekim nezaretinde gerçekleştirilmesinin gerekmediği, sağlık hizmetinin kesintisiz olarak devam ediyor olması nedeniyle acil durumda herhangi bir sağlık kurumuna başvurulmasının mümkün olması nedeniyle hekimin planlanan sezaryen tarihinden kısa bir süre önce izne çıkmasının hekimin özensiz davranışı olarak kabul edilemeyeceği, hekimin mevcut riskler kapsamında gereken tedaviyi ve planlamayı yaptığı yönünde görüş bildirilmiş olmasına göre davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan
 kararın onanmasına karar verilmiştir.

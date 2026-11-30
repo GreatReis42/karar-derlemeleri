@@ -182,7 +182,7 @@ Bir ortak tarafından adi ortaklığa ilişkin olan sermaye payının istenmesi,
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146520600)
 
-Yargılama sırasında Hukukçu Av. Aydın Erusta, Mali Müşavir Adem Coşar ve Büfeci bilirkişi Okan Köse'den müteşekkil heyetçe düzenlenen 28/06/2013 havale tarihli Bilirkişi Raporu ile; taraflar arasında yapılan 24/03/2011 tarihli adi ortaklık sözleşmesi uyarınca maliye/vergi kaydı davacı ortak adına iken, davalı ortak adına oluşturulan ve davalı ortak tarafından işletilen BÜFE'nin aktifinin 7.800,00 TL olduğu, dosya kapsamına yansıyan pasifi bulunmadığı, davacı ortağın adi ortaklığın tasfiye edilmesinden doğan 1/2 oranındaki hissesine isabet eden tasfiye alacağının 3.900,00 TL, davalı tarafından sermaye olarak konulması gerekirken konulmayan sermaye alacağının ise 15.000,00 TL olduğu, davacının toplam alacaklı olduğu miktarın ise 18.900,00 TL olarak hesaplandığı belirtilmiştir.
+Yargılama sırasında Hukukçu Av. ..., Mali Müşavir ... ve Büfeci bilirkişi ...'den müteşekkil heyetçe düzenlenen 28/06/2013 havale tarihli Bilirkişi Raporu ile; taraflar arasında yapılan 24/03/2011 tarihli adi ortaklık sözleşmesi uyarınca maliye/vergi kaydı davacı ortak adına iken, davalı ortak adına oluşturulan ve davalı ortak tarafından işletilen BÜFE'nin aktifinin 7.800,00 TL olduğu, dosya kapsamına yansıyan pasifi bulunmadığı, davacı ortağın adi ortaklığın tasfiye edilmesinden doğan 1/2 oranındaki hissesine isabet eden tasfiye alacağının 3.900,00 TL, davalı tarafından sermaye olarak konulması gerekirken konulmayan sermaye alacağının ise 15.000,00 TL olduğu, davacının toplam alacaklı olduğu miktarın ise 18.900,00 TL olarak hesaplandığı belirtilmiştir.
 
 ## Yargıtay 3. HD 2015/5084 K.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964653400)
+
 Taraflar arasında, İlk Derece Mahkemesinde görülen hakem heyeti kararına itiraz davasında davanın kısmen kabulüne, Yeşilyurt İlçe Tüketici Hakem Heyetinin 24.07.2020 tarih ve 017920200002948 sayılı kararının “Tüketicinin 07.12.2019 tarihli fatura gereği Evkur Alışveriş Merkezleri Tic. A.Ş.’ye 5.171,96 TL borçlu olduğu ve bakiye 2.266,03 TL için borçlu olmadığının tespitine,” şeklinde düzeltilerek onanmasına, fazlaya ilişkin talebin reddine, 16.11.2019 tarihli tüketici finansman sözleşmesinin iptaline, karar verilmiştir.
 
 …
@@ -29,6 +31,8 @@ Taraflar arasında, İlk Derece Mahkemesinde görülen hakem heyeti kararına it
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz istemlerinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936427900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı banka ile dava dışı asıl borçlu arasında imzalanan 20.000,00 TL limitli tüketici kredisini müteselsil kefil sıfatıyla imzaladığını, davalı banka tarafından başlatılan icra takibiyle müvekkilinden asıl borçlu tarafından kullanılan tüm kredilerden dolayı talepte bulunulduğunu ancak müvekkilinin kefaletinin zikredilen tüketici sözleşmesinden ibaret olduğunu, tüketici sözleşmesinden kaynaklanan borcun ise asıl borçludan yapılan tahsilatlarla sona erdiğini ileri sürerek müvekkilinin dava konu icra takibi nedeniyle davalıya borçlu olmadığının tespitine ve kötü niyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -45,6 +49,8 @@ Davalı vekili cevap dilekçesinde; davacının müvekkili bankayla dava dışı
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935603000)
 
 Davacılar vekili; murisleri ...'un 22.03.2018 tarihinde Türk Ekonomi Bankası A.Ş.'den ipotek teminatlı 48 ay vadeli 80.000 TL bedelli kredi kullandığını, krediyi teminen müteveffanın maliki olduğu taşınmazlar üzerine ipotek tesis edildiğini, murisin okuma yazma bilmediğini, bankanın boşluk doldurma şeklinde sözleşme imzalattığını, murisin 19.11.2018 tarihinde vefatı üzerine davalılardan sigorta kapsamında vefat tazminatı talep edildiğini, bankaların sigorta yapmış olması koşuluyla tüketiciye kredi kullandırdığını ileri sürerek; krediye bağlı hayat sigortası sözleşmesi kapsamında borçlu olmadığının tespiti, vefat teminatının davalılardan tazmin edilmesini, taşınmazlar üzerinde ipoteğin fekkini ve dava neticeleninceye kadar kredi ödemelerinin durdurulmasını, tüm alacaklar için fazlaya dair hakları saklı kalmak kaydıyla sigortalının ölüm tarihi olan 19.11.2018 tarihinden itibaren işleyecek avans faizi ile birlikte vefat tazminatının davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -63,6 +69,8 @@ Davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve 
 
 ## Yargıtay 3. HD 2023/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980629300)
+
 Davacı; bir konut projesi kapsamında dava dışı yüklenici şirketle 09.05.2018 tarihli Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve İnşaat Yapım Sözleşmesi imzaladığını ve toplam 1.250.000 TL olan satış bedelinin 500.000 TL'sini peşin ödediğini, kalan 750.000 TL için 15.12.2018, 15.05.2019 ve 15.11.2019 vade tarihli 3 adet 250.000'er TL bedelli bono düzenlediğini, 15.05.2019 vade tarihli bononun davalıya ciro edildiğini, tüketici senedinin nama yazılı olmaması sebebiyle geçerli olmadığını ileri sürerek; 250.000 TL bedelli ve 15.05.2019 vade tarihli bononun geçersizliğinin tespiti ile iptaline ve davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -80,6 +88,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980341400)
+
 Davalılar, davaya cevap vermemişlerdir.
 
 …
@@ -94,6 +104,8 @@ Davacı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının
 
 ## Yargıtay 12. HD 2023/654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873961200)
+
 Davacı vekili dava dilekçesinde; müvekkili aleyhine İstanbul ... 25. İcra Müdürlüğü'nün 2019/1976 Esas sayılı dosyasında takip başlatıldığını, yapılan takibin hukuka aykırı olduğunu, gönderilen icra emrini 15.02.2021 tarihinde tebliğ aldıklarını, takibe konu mahkeme kararının kesinleşmeden infazının mümkün olmadığını, dava konusunun istirdata dönüşmüş bir menfi tespit davası olduğunu, 27.11.2020 tarihinde istinaf yoluna başvurduklarını, verilen kararın kesinleşmediğini ileri sürerek takibin iptalini talep etmiştir.
 
 …
@@ -106,13 +118,19 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 5. HD 2022/12175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812069700)
+
 İstanbul 7. Tüketici Mahkemesince, davacının dava dilekçesinde gayrimenkul satış vaadi sözleşmesinden dönüldüğü bu nedenle borçlu olmadığının tespitini talep ettiği, celp edilen tapu kaydında sözleşmeye konu ... İli, ... İlçesi, ... Koyu, 3726 parselde gerçekleştirilecek Leiter Bodrum Modern Projesi içinde bulunan 116 m2’lik brüt alana sahip 10. Blok 4 nolu bağımsız bölümün 27/11/2017 tarih ve 20744 yevmiye nolu numarası ile davacı adına devrinin yapıldığının anlaşıldığı, davacının sözleşmeden geçerli bir şekilde döndüğünün tespiti halinde borçlu olmadığına karar verileceği ve sözleşmeden geçerli bir şekilde dönüldüğünün tespit edilmesi halinde tarafların aldıklarını vermekle yükümlü olacağı bu nedenle taşınmazın aynına yönelik bir hüküm kurulacağından HMK'daki kesin yetki kurallarının uygulanması gerektiği, somut uyuşmazlık yönünden taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğu gerekçesiyle yetkisizliğine karar verilmiştir.
 
 ## Yargıtay 5. HD 2022/10128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799121900)
+
 Antalya 3. Tüketici Mahkemesi'nce, davalı vekilinin süresinde vermiş olduğu cevap dilekçesi ile yetki itirazında bulunup, yetkili mahkemenin İstanbul Mahkemeleri olduğunu bildirdiği, İİK 72. maddesi uyarınca menfi tespit davalarında takibin yapıldığı yer mahkemelerinin ve davalının ikamet adresindeki mahkemelerin yetkili olduğunun hüküm altına alındığı, HMK'nın 6. maddesi uyarınca da genel yetkili mahkemenin davalının davanın açıldığı tarihteki yerleşim yeri mahkemesi olup, davalının adresinin İstanbul olduğu ve HMK'nın 10. madde uyarınca taraflar arasındaki sözleşmenin ifa edileceği yerin de İstanbul olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 3. HD 2022/9154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846420300)
 
 Taraflar arasında ilk derece mahkemesinde görülen tüketici tarafından açılan sözleşmenin feshi, bedel iadesi ve menfi tespit davasının kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davalıların istinaf başvurularının esastan reddine yönelik olarak verilen hükmün, süresi içinde davalı ...Ş. vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
 
@@ -121,6 +139,8 @@ Taraflar arasında ilk derece mahkemesinde görülen tüketici tarafından açı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi’nin 21/03/2022 tarih ve 2019/1411 Esas, 2022/613 Karar sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/8989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854894400)
 
 Davalılar; ... ve ... İnşaat A.Ş. yönünden sözleşmeye taraf olmadıklarından davanın husumet nedeniyle reddi gerektiğini, davacının kötüniyetli olduğunu, yüklenici şirketten kaynaklanmayan ruhsat gecikmelerinden sorumlu tutulamayacağını ve ayrıca sözleşmede geç teslimin sonuçlarının da düzenlendiğini, davanın haksız olduğunu savunarak davanın reddini istemişlerdir.
 
@@ -136,6 +156,8 @@ uygun olduğu gerekçesiyle, tarafların istinaf başvurularının esastan reddi
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/8971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843221400)
 
 Davacı, davalı ..., ile 18/08/2019 tarihli, 17.850,00 TL bedelli "Devre Tatil Üyelik Sözleşmesi" imzalandığını, sözleşmenin konusunu "... İli, ... İlçesi, ...
 
@@ -158,6 +180,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itira
 
 ## Yargıtay 3. HD 2022/8804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864786000)
+
 Davacı, davalılardan ...
 
 …
@@ -178,6 +202,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların tüm temyi
 
 ## Yargıtay 3. HD 2022/8102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826314900)
+
 Taraflar arasında ilk derece mahkemesinde birleştirilerek tahliye talebine ilişkin asıl davanın ve feshin geçersizliği ile menfi tespit talebine ilişkin birleşen davasının yapılan yargılaması neticesinde; asıl davanın reddine, birleşen davanın kabulüne dair verilen karara karşı davacı/birleşen davada davalının istinaf yoluna başvurulması üzerine asıl davada davacı, birleşen davada davalı olan Seha İnş. A.Ş. vekilinin hem asıl, hem de birleşen dava yönünden istinaf itirazının kabulüne, 6100 sayılı HMK'nın 353/1-b- 2. maddesi gereğince asıl davada kararın gerekçesinde yapılan hatanın düzeltilmesi, birleşen davada ise kanunun olaya uygulanmasında yapılan hatanın yeniden esas hakkında karar verilmek üzere Konya 1. Tüketici Mahkemesinin 05/10/2021 tarihli, 2019/868 E. - 2021/627 K. sayılı kararının kaldırılmasına, asıl davanın reddine, birleşen davanın kabulüne, yönelik olarak verilen kararın süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
 
 …
@@ -185,6 +211,8 @@ Taraflar arasında ilk derece mahkemesinde birleştirilerek tahliye talebine ili
 Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2021/12882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715947000)
 
 Davacı, Eskişehir 1.
 
@@ -204,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının HMK'nın 363 ü
 
 ## Yargıtay 3. HD 2021/11400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714677700)
+
 Davacı, davalının bankadan kullanmış olduğu kredi nedeniyle kendisinden tahsil edilen masrafların iadesi için T.C.
 
 …
@@ -220,6 +250,8 @@ SONUÇ: Yukarıda birinci bentte ve ikinci bentte açıklanan nedenlerle Adalet 
 
 ## Yargıtay 12. HD 2013/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55223600)
+
 Mersin Tüketici Mahkemesi'nin 2011/336 E.- 2012/46 K. sayılı ilamı ile kooperatifin açmış olduğu menfi tespit-istirdat davasının kısmen kabul edildiği, borçlu kefile karşı açılan itirazın iptali davası hakkında ise borcun ödenmiş olması gerekçesi ile karar verilmesine yer olmadığına karar verildiği anlaşılmaktadır. Bu durumda, Mersin Tüketici Mahkemesi tarafından itirazın iptali talebinin reddine karar verilmemiştir. HGK.nun. 08.10.1997 tarih ve 1997/12-517 E, 1997/776 K. sayılı kararında vurgulandığı üzere “ilamların infaz edilecek kısmı hüküm bölümüdür. Hükmün içeriğinin aynen infazı zorunludur.” Bu nedenle borçlu, hakkındaki itirazın iptali talebinin reddine ilişkin hüküm bulunmadığı için, anılan “karar verilmesine yer olmadığına” dair ilam ile hakkındaki takipte hacizlerin kaldırılmasını istemesine yasal imkan yoktur.
 
 Öte yandan, menfi tespit- istirdat kararının şikayetçi borçlu yönünden de sonuç doğuracağı kabul edilse bile İİK'nun 72/5. maddesi uyarınca menfi tespite ilişkin karar kesinleşmeden dosyadaki hacizlerin kaldırılması da istenemeyecektir.
@@ -229,6 +261,8 @@ Mersin Tüketici Mahkemesi'nin 2011/336 E.- 2012/46 K. sayılı ilamı ile koope
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2010/8439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817126100)
 
 Mahkemelerin görevi kamu düzenine ilişkin olup resen gözetilerek dikkate alınır. 5464 Sayılı Yasadaki düzenlemeye göre kredi kartı hamili veya kredi kartına kefalet eden tarafından açılan davaların Tüketici Mahkemesinde görüleceği, banka tarafından açılan davanın ise genel yetkili mahkemelerde görülmesi öngörülmüştür. Hal böyle olunca kefil tarafından açılan menfi tespit davasının Tüketici Mahkemesinde banka tarafından açılan itirazın iptali davasının tefrik edilerek genel mahkemede görülmesi gerekirken, mahkemece yazılı şekilde itirazın iptali davasının Tüketici Mahkemesi sıfatıyla sonuçlandırılması doğru görülmemiştir.
 

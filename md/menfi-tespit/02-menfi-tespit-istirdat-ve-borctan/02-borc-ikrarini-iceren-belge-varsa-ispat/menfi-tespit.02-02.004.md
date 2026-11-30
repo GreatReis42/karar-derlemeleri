@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117974400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, davalılardan yaptığı alışverişe karşılık imzaladığı tip sözleşmenin altındaki imzalı kısımlarının kesilerek sonradan üzerinin doldurulduğunu ve senet haline getirilen belge ile müvekkili aleyhine takip başlatıldığını, İstanbul 3. Ağır Ceza Mahkemesi 2017/341 E. sayılı dosyası ile kamu davası açıldığını, bu dosyada alınan raporda, örnek olarak ibraz edilen belgenin alt tarafındaki boş bulunan matbu senedin koparılarak sonradan doldurulmasıyla hazırlanmış olduğunun belirtildiği, sözleşme altını keserek oluşturulan senet mukabilinde müvekkil aleyhine takip başlatıldığını ileri sürerek icra takibine konu senet nedeniyle davalılara borçlu olunmadığının tespitine, davalıların kötüniyet tazminatına mahkûmiyetine karar verilmesini talep etmiştir.
 
 …
@@ -45,6 +47,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazın
 
 ## Yargıtay 3. HD 2025/359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127212500)
+
 Davacı vekili; davalı şirket tarafından müvekkilinin tarımsal sulama aboneliğine fahiş ve hatalı borç tahakkuk ettirildiği ve kaçak kullanıma ilişkin icra takipleri başlatıldığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkilinin icra dosyalarından şimdilik 10,00 TL borçlu olmadığının tespitine ve davalı aleyhine kötü niyet tazminatına karar verilmesini istemiş, yargılama sırasında Şanlıurfa 2. Müdürlüğü 2019/20232 Esas sayılı dosya yönünden talebini 57.053,99 TL, Şanlıurfa 2. Müdürlüğü 2019/13982 Esas sayılı dosya yönünden 46.046,31 TL, Şanlıurfa 4.
 
 …
@@ -61,6 +65,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2025/3 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123280300)
+
 İlk Derece Mahkemesince, kredi sözleşmesi ve kredi borç senetleri kapsamında menfi tespit davasında, Menderes İcra Hukuk Mahkemesi' nin 2019/125 Esas sayılı dosyasında icra takibinin iptaline karar verildiği, ancak verilen kararın niteliği göz önüne alındığında sözleşme ve senetler yönünden davacıların açtıkları menfi tespit davasını devam ettirmelerinde hukuki yararlarının bulunduğu, İstanbul Adli Tıp Kurumu raporunda; kredi sözleşmesinde ... adına atılı imzalar ile ...'in mukayese imzaları arasında kıyaslamada ...'in eli ürünü olmadığı, ... adına atılı imzaların ...'in eli ürünü olup olmadığının tespit edilemediği, 6 adet senette ... adına atılı imzalar ile ...'in mukayese imzaları arasında ...'in eli ürünü olmadığının belirtildiği, sahtelik iddiasının belgelerin hükümsüzlüğüne yönelik olup mutlak def'i mahiyetinde olduğu bu nedenle iyiniyetli dahi olsa belgeleri elinde bulunduranlar da dahil olmak üzere herkese karşı ileri sürülebileceği, kredi sözleşmesindeki imzaların davacılar ... ile ...'e ait olmaması ve icra takibine konu senetlerdeki imzanın da davacı ...'e ait olmaması sebebiyle davacıların kredi sözleşmesi ve senetleri dolayısıyla borçlu olmadığının tespitine karar
 verilmiştir.
 
@@ -72,7 +78,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 11. Huku
 
 ## Yargıtay 11. HD 2024/8709 K.
 
-Davacı vekili asıl dava dilekçesinde; düzenlenen 10 maddelik protokole göre davalı ...’in davalı ... Bolluk adına kayıtlı bir adet villayı davacıya satacağını, müvekkilinin davalı ...’e “malen” yazılı 300.000,00 TL bedelli senedi verdiğini, senedin ... ve ... tarafından da imzalandığını, ... ve ...’in müvekkiline karşı işbirliği yaptığını, villayı müvekkiline haricen sattıkları halde ve 300.000,00 TL bedelli senedi satış bedeli olarak almalarına karşılık villanın tapusunu müvekkiline geçirmediklerini, davalı ...’ün senede sonradan davalı ... ismini de ilave ettiğini, ardından Adana 6.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105760200)
+
+Davacı vekili asıl dava dilekçesinde; düzenlenen 10 maddelik protokole göre davalı ...’in davalı ... adına kayıtlı bir adet villayı davacıya satacağını, müvekkilinin davalı ...’e “malen” yazılı 300.000,00 TL bedelli senedi verdiğini, senedin ... ve ... tarafından da imzalandığını, ... ve ...’in müvekkiline karşı işbirliği yaptığını, villayı müvekkiline haricen sattıkları halde ve 300.000,00 TL bedelli senedi satış bedeli olarak almalarına karşılık villanın tapusunu müvekkiline geçirmediklerini, davalı ...’ün senede sonradan davalı ... ismini de ilave ettiğini, ardından Adana 6.
 
 …
 
@@ -90,6 +98,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, asıl ve birleşen davalarda davacı
 
 ## Yargıtay 11. HD 2024/8295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112740600)
+
 Davalı ... vekili cevap dilekçesinde, davacının imzayı kabul ettiğini, iddiaların kurguya dayalı olduğunu, başka dava dosyalarında da benzer iddialarda bulunmuş olup mahkeme ve savcılık tarafından iddiaların yerinde görülmediğini, Malatya CBS 2016/11183 Soruşturma ve Malatya 2.
 
 …
@@ -105,6 +115,8 @@ Bölge Adliye Mahkemesince, menfi tespit davalarında ispat yükünün kural ola
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı mirasçılarının temyiz itirazının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101066400)
 
 Davacı vekili dava dilekçesinde; dava konusu ... Bankası Anadoluhisarı Şubesi nezdindeki hesaptan keşide ettiği; toplamda 600.000,00 TL tutarlı 8 adet çekin, işbu davaya konu edilemeyen başka çekler ile birlikte, sunulacak mal ve hizmetlere karşılık davalıya verildiğini, davalının ise davacı adına satış faturaları tanzim etmesine rağmen, fatura konusu ürünleri irsaliyesiz biçimde başka şirketlere teslim ettiğini, dava konusu edilmeyen bedelsiz çeklerden doğduğu iddia olunan alacağın davalı tarafından ipotek takibine konu edildiklerini, işbu davaya konu bedelsiz çeklerin de takibe konu edilmesi tehdidi altında olunduğunu, çekler dolayısıyla borçlu olmadığının tespitine, söz konusu çeklerin iptaline karar verilmesini talep etmiştir.
 
@@ -127,6 +139,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemlerini
 
 ## Yargıtay 11. HD 2024/7564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092921800)
+
 Davacı vekili asıl dava dilekçesinde; davalının müvekkiline nakit ödeme yapmadığı halde toplam bedeli 442.223,53 TL olan 20 adet bono ile İzmir 3. İcra Müdürlüğünün 2019/3541 E. sayılı dosyası ile takibe konu edilen toplam bedeli 245.000,00 TL tutarındaki 16 adet bononun müvekkilince düzenlendiğini, bonoların tamamının “nakit” nedeniyle 23.08.2016 tarihinde düzenlendiğini, senetlerin bedelsiz olarak davalı elinde bulunduğunu ileri sürerek toplam bedeli 442.223,53 TL olan toplam 20 adet takibe konulmamış ve toplam bedeli 245.000,00 TL olan toplam 16 adet takibe konulmuş bonolar nedeniyle müvekkilinin borçlu olmadığının tespitini, takibe konu edilen bonolar nedeniyle takip konusu alacağın %20’sinden az olmamak üzere tazminatın ödenmesini, takibe konulmamış senetlerin de takibe konu olması halinde takip rakamları üzerinden %20 oranında tazminatın tahsilini talep etmiştir.
 
 …
@@ -147,6 +161,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davacın
 
 ## Yargıtay 11. HD 2024/7562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095029100)
+
 Davacılar vekili dava dilekçesinde; davacı ... ile davalı arasında ticari ilişki kurulmasının öngörüldüğünü, davalının müvekkiline 200.000,00 TL tutarında mal vermesi, müvekkilinin de teminat göstermesi hususunda anlaştıklarını, bu şifahi anlaşma gereği davacı ...’in taşınmazı üzerine 200.000,00 TL bedelli üst limit ipoteği tesis ettiğini, ancak ticaretin gerçekleşmediğini, ipoteğin teminat/ üst sınır ipoteği niteliği taşıdığını, bağlı bulunan şartın/ ticari münasebetin gerçekleşmemesi sebebiyle alacağın doğmadığını, davalının alacağı ispatlaması gerektiğini, sebebe bağlılık ilkesi gereği ipoteğin geçerli bir hukuki ilişkinin varlığında hüküm ifade edeceğini ileri sürerek davacı ...’in davalıya 200.000,00 TL borçlu olmadığının tespitini, davacı ... yönünden dava konusu taşınmaz üzerindeki ipoteği kaldırılmasını talep etmiştir.
 
 …
@@ -163,6 +179,8 @@ V.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 1. HD 2024/6322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114682200)
+
 Davacı vekili; dava konusu 2716 ada 3 parsel taşınmazın davacı ...'e veraseten intikal ettiğini, bu taşınmazda davalı ...'in de ½ oranında paydaş ve taşınmazın kiracısı olduğunu, davalı ...'in davacının ehliyetsiz olduğunu ve davacıyı kolayca kandırıp aldatabileceğini bildiğini, taşınmazda araç yıkama işletmeciliği sebebiyle kiracı durumunda olduğunu, anılan davalının davacı aleyhine 200.000,00 TL borçlu olduğundan bahisle Tokat 1.
 
 …
@@ -178,6 +196,8 @@ Hemen belirtmek gerekir ki, İcra İflas Kanunu’nun 72. maddesi çerçevesinde
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/6207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088868700)
 
 Davacı vekili dava dilekçesinde; davaya konu olan ...
 
@@ -201,6 +221,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin 
 
 ## Yargıtay 11. HD 2024/6000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075751600)
+
 Davalı vekili cevap dilekçesinde; dava dilekçesinde 6100 sayılı Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun)'nun 119/1-b maddesinde belirtildiği üzere davacının açık adresinin bulunmasının zorunlu olduğunu, bu eksikliğin giderilmesi gerektiğini, icra takibinin konusu oluşturan kambiyo senedinin 255.000,00 TL bedelli olduğunu, davanın 10.000,00 TL üzerinden açılmasının usule aykırı olup, eksik harcın tamamlattırılması gerektiğini, takibin dayanağının kambiyo senedi olduğunu, davacının müvekkili şirket ile aralarındaki ticari ilişkiyi kabul ettiğini, davacının belirtmiş olduğu iddiaların soyut olduğunu, taraf olmadığı bir ilişkiyi öne sürerek hak iddia etmeye çalışmasının kanunen kabul edilmesinin mümkün olmadığını, 6100 sayılı Kanun'un 200 üncü maddesi gereğince davacının ödemelerin yapıldığına dair soyut iddialarını ispata yarar hiçbir somut belge ve evrak sunmadığını, bu konuda tanık dinletmesinin mümkün olmadığını, bu nedenle davanın reddine, davacının %20 oranından aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesi istemiştir.
 
 …
@@ -213,6 +235,8 @@ kaldırılmasına, yeninden hüküm kurularak davanın reddine, tarafların kar�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064987700)
 
 Davalı vekili cevap dilekçesinde; davacı tarafın belirttiği bütün hususların soruşturma dosyasında da belirtildiğini, savcılığın yürüttüğü soruşturma neticesinde de kovuşturmaya yer olmadığına kararı verildiğini, davacı tarafça yapılan itirazların da reddedildiğini, davacı tarafın babasının hayattayken kendisine senedi zorla imzalattığı beyanının doğru olmadığını, davacının savcılığa verdiği dilekçede babasının tehditle değil rızası ile danışıklı dövüş şeklinde imzaladığını ifade ettiğini, davacının babasının söz konusu senetlerin tahsili için, müvekkilinin başlattığı icra takiplerine hiçbir itiraz etmediğini ve borcu kabul ettiğini, evinde yapılan haciz işlemlerinde de bizatihi kendisinin imzasının bulunduğunu, davacı tarafın, babasının ticaretle uğraşmadığını, böyle bir nakit alışverişinin olmadığını ve müvekkilinin mali durumunun bunu karşılayacak durumda olmadığı beyanlarının da gerçeği yansıtmadığını savunarak davanın reddi ile icra takiplerindeki miktar üzerinden %20 icra inkar tazminatının davacıdan alınarak taraflarına ödenmesine karar verilmesini istemiştir.
 
@@ -230,6 +254,8 @@ gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar veri
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063842100)
 
 Davacılar vekili dava dilekçesinde; davalı ile davacı ...'ın iki adet dükkanın 10.500.000,00 TL'ye satışı hususunda anlaşarak sözleşme imzaladıklarını, sözleşme tarihinde 17.11.2018 düzenleme tarihli, 10.500.000,00 TL bedelli, keşidecisi ..., aval vereni ... ve lehtarı davalı olan bono düzenlendiğini, bonoda herhangi bir vade tarihi bulunmadığını ve bononun esasen teminat amaçlı düzenlendiğini, satışa konu dükkanların ise 26.12.2018 tarihinde tapuda devrinin yapıldığını, her ne kadar bonoda vade tarihi boş bırakılmış ise de sözleşmede ödeme tarihinin 30.07.2020 olarak belirlendiğini, daha sonra bu tarihin tarafların anlaşması üzerine 31.12.2020 tarihine ertelendiğini, ilerleyen süreçte davacı ...'ın davalıya toplamda 5.560.000,00 TL ödeme yaptığını fakat davalı tarafça sanki hiç ödeme yapılmamışcasına hareket edilerek, her iki davacı aleyhinde söz konusu bonoya dayalı olarak takip başlatıldığını, takip talebinde bono bedelinin tamamı ile bu bedele işletilen faizin tahsili istenildiğini, bu anlamda davalının kötü niyetle hareket ettiğini ve davacı ... tarafından yapılan ödemelerin yok sayıldığını ileri sürerek davacıların davalıya takipten önce ödenen 5.560.000,00 TL tutar oranında
 borçlu olmadığının tespitini ve davalının tazminata mahkum edilmesine karar verilmesini talep etmiştir.

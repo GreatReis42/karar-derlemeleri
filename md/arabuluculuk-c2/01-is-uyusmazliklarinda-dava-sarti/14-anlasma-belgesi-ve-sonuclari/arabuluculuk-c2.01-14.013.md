@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2019/13044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546123000)
+
 Taraflar arasında, dava öncesinde ihtiyari arabuluculuk sürecinin usulüne uygun olarak tamamlanıp tamamlanmadığı, arabuluculuk anlaşma tutanağının geçerli olup olmadığı ve bağlayıcılığı noktalarında uyuşmazlık bulunmaktadır.
 
 Dava 20.11.2017 tarihide açılmış olup, dava tarihinden sonra 01.01.2018 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu'nun 3/1.maddesinde "kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinde ise "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk esasları belirlenmiştir. Davaya konu ihbar ve kıdem tazminatı ile yıllık izin ücretleri bakımından dava şartı olarak arabuluculuk sürecinin işletilmesi gerekli olmasa da ihtiyari olarak arabuluculuk sürecinin işletilip işletilmediği uyuşmazlık konusudur.
@@ -49,6 +51,8 @@ Bütün bu işlemlerin davalı şirketin kayden avukatının arabuluculuğunda g
 Tüm bu tespitler karşısında; dava tarihi itibariyle taraflar arasında 6325 sayılı Kanun hükümleri dikkate alındığında, yapılan işlemler geçerli ihtiyari arabuluculuk faaliyeti olarak nitelendirilemez. Kanun hükümlerine göre usulüne uygun bir başvuru olmadığı, arabuluculuk görüşmelerinin hiç yapılmadığı ve mevzuat hükümleri çerçevesinde usulüne uygun, geçerli bir tutanak düzenlenmediği ve dava tarihi itibari ile zorunlu arabuluculuk şartının henüz yürürlüğe girmediğide dikkate alınarak, davaya konu ihbar ve kıdem tazminatı ile yıllık izin ücreti yönünden işin esasına girilerek sonuca gidilmesi gerekirken, hukuken geçerli bir anlaşmanın varlığı kabul edilerek "arabuluculuk faaliyeti sonunda anlaşmaya varılan konularda dava açılamayacağı" yönündeki gerekçeyle davanın usulden reddi hatalı olup, bu yönde ilk derece mahkemesi ile Bölge Adliye Mahkemesi kararlarının BOZULMASINA karar vermek gerekmiştir.
 
 ## Yargıtay 9. HD 2019/13043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546116600)
 
 Taraflar arasında, dava öncesinde ihtiyari arabuluculuk sürecinin usulüne uygun olarak tamamlanıp tamamlanmadığı, arabuluculuk anlaşma tutanağının geçerli olup olmadığı ve bağlayıcılığı noktalarında uyuşmazlık bulunmaktadır.
 
@@ -78,6 +82,8 @@ Tüm bu tespitler karşısında; dava tarihi itibariyle taraflar arasında 6325 
 
 ## Yargıtay 9. HD 2019/13042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546102000)
+
 Taraflar arasında, dava öncesinde ihtiyari arabuluculuk sürecinin usulüne uygun olarak tamamlanıp tamamlanmadığı, arabuluculuk anlaşma tutanağının geçerli olup olmadığı ve bağlayıcılığı noktalarında uyuşmazlık bulunmaktadır.
 
 Dava 20.11.2017 tarihide açılmış olup, dava tarihinden sonra 01.01.2018 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu'nun 3/1.maddesinde "kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinde ise "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk esasları belirlenmiştir. Davaya konu ihbar ve kıdem tazminatı ile yıllık izin ücretleri bakımından dava şartı olarak arabuluculuk sürecinin işletilmesi gerekli olmasa da ihtiyari olarak arabuluculuk sürecinin işletilip işletilmediği uyuşmazlık konusudur.
@@ -105,6 +111,8 @@ Bütün bu işlemlerin davalı şirketin kayden avukatının arabuluculuğunda g
 Tüm bu tespitler karşısında; dava tarihi itibariyle taraflar arasında 6325 sayılı Kanun hükümleri dikkate alındığında, yapılan işlemler geçerli ihtiyari arabuluculuk faaliyeti olarak nitelendirilemez. Kanun hükümlerine göre usulüne uygun bir başvuru olmadığı, arabuluculuk görüşmelerinin hiç yapılmadığı ve mevzuat hükümleri çerçevesinde usulüne uygun, geçerli bir tutanak düzenlenmediği ve dava tarihi itibari ile zorunlu arabuluculuk şartının henüz yürürlüğe girmediğide dikkate alınarak, davaya konu ihbar ve kıdem tazminatı ile yıllık izin ücreti yönünden işin esasına girilerek sonuca gidilmesi gerekirken, hukuken geçerli bir anlaşmanın varlığı kabul edilerek "arabuluculuk faaliyeti sonunda anlaşmaya varılan konularda dava açılamayacağı" yönündeki gerekçeyle davanın usulden reddi hatalı olup, bu yönde ilk derece mahkemesi ile Bölge Adliye Mahkemesi kararlarının BOZULMASINA karar vermek gerekmiştir.
 
 ## Yargıtay 9. HD 2019/13041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546085900)
 
 Taraflar arasında, dava öncesinde ihtiyari arabuluculuk sürecinin usulüne uygun olarak tamamlanıp tamamlanmadığı, arabuluculuk anlaşma tutanağının geçerli olup olmadığı ve bağlayıcılığı noktalarında uyuşmazlık bulunmaktadır.
 
@@ -134,6 +142,8 @@ Tüm bu tespitler karşısında; dava tarihi itibariyle taraflar arasında 6325 
 
 ## Yargıtay 9. HD 2019/13040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546074500)
+
 Taraflar arasında, dava öncesinde ihtiyari arabuluculuk sürecinin usulüne uygun olarak tamamlanıp tamamlanmadığı, arabuluculuk anlaşma tutanağının geçerli olup olmadığı ve bağlayıcılığı noktalarında uyuşmazlık bulunmaktadır.
 
 Dava 20.11.2017 tarihide açılmış olup, dava tarihinden sonra 01.01.2018 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu'nun 3/1.maddesinde "kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinde ise "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk esasları belirlenmiştir. Davaya konu ihbar ve kıdem tazminatı ile yıllık izin ücretleri bakımından dava şartı olarak arabuluculuk sürecinin işletilmesi gerekli olmasa da ihtiyari olarak arabuluculuk sürecinin işletilip işletilmediği uyuşmazlık konusudur.
@@ -161,6 +171,8 @@ Bütün bu işlemlerin davalı şirketin kayden avukatının arabuluculuğunda g
 Tüm bu tespitler karşısında; dava tarihi itibariyle taraflar arasında 6325 sayılı Kanun hükümleri dikkate alındığında, yapılan işlemler geçerli ihtiyari arabuluculuk faaliyeti olarak nitelendirilemez. Kanun hükümlerine göre usulüne uygun bir başvuru olmadığı, arabuluculuk görüşmelerinin hiç yapılmadığı ve mevzuat hükümleri çerçevesinde usulüne uygun, geçerli bir tutanak düzenlenmediği ve dava tarihi itibari ile zorunlu arabuluculuk şartının henüz yürürlüğe girmediğide dikkate alınarak, davaya konu ihbar ve kıdem tazminatı ile yıllık izin ücreti yönünden işin esasına girilerek sonuca gidilmesi gerekirken, hukuken geçerli bir anlaşmanın varlığı kabul edilerek "arabuluculuk faaliyeti sonunda anlaşmaya varılan konularda dava açılamayacağı" yönündeki gerekçeyle davanın usulden reddi hatalı olup, bu yönde ilk derece mahkemesi ile Bölge Adliye Mahkemesi kararlarının BOZULMASINA karar vermek gerekmiştir.
 
 ## Yargıtay 22. HD 2018/21254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446680400)
 
 Davacı vekili tarafından 26.09.2018 ve davalı vekili tarafından 27.09.2018 tarihli dilekçeler ile dava konusu uyuşmazlık ile ilgili ihtiyarı arabuluculuk yolu ile anlaşıldığı ve sulh olunduğu bildirilmiş olup dilekçe ekinde 20.09.2018 tarihli hukuk uyuşmazlıklarında arabuluculuk anlaşma belgesinin sunulduğu anlaşılmaktadır.
 

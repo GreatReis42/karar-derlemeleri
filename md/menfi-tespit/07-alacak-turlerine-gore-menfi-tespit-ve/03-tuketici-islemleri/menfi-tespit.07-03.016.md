@@ -21,13 +21,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 13. HD 2022/1720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843521700)
+
 Somut olayda, menfi tespit istemi ile davanın tüketici mahkemesine açıldığı, Ankara 8.Tüketici Mahkemesince de Ankara Asliye Hukuk Mahkemesine görevsizlik kararı verildiği, Ankara 21.Asliye Hukuk Mahkemesince de davanın ticari dava olduğu kabul edilerek Asliye Ticaret Mahkemesine görevsizlik kararı verildiği ancak Ankara 4.Asliye Ticaret Mahkemesince verilmiş bir görevsizlik kararı bulunmadığı anlaşılmaktadır. Ankara 8.Tüketici Mahkemesi ile Ankara 21.Asliye Hukuk Mahkemesinin karşılıklı görevsizlik kararı bulunmadığı böylece mahkemeler arasında karşılıklı verilmiş ve kesinleşmiş görevsizlik ve yetkisizlik kararları bulunmaması nedeniyle merci tayini koşulları oluşmadığından dosyanın Mahkemesine iadesine karar vermek gerekmiştir.
 
 ## Ankara BAM 13. HD 2022/1453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829411400)
+
 Tüketici Kanunundaki görev ile ilgili hükümler ve İcra ve İflas Kanununun 235.maddesi birlikte değerlendirildiğinde tüketici işlemi ile ilgili davalarda tüketici mahkemesi görevlidir. Ancak kayıt kabul davasının ise iflas ile alakalı özel durum olup mutlaka ticaret mahkemesinde görülmesi gerekmektedir. (Yargıtay 14.Hukuk dairesinin 2015/4233 Esas-2017/5789 karar sayılı emsal ilamı)
 
 ## Ankara BAM 13. HD 2022/1412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827172300)
 
 Somut olayda; davacı ile iflasına karar verilen davalı ... A.Ş. arasında imzalanan devremülk satış sözleşmesi nedeniyle verilen ve davalı ... şirketinin davalı ... A.Ş. ye ciro ettiği kambiyo senetlerinden doyalı borçlu olunmadığının tespiti istemi ile dava açılmıştır. Dava, devremülk satış sözleşmesi kapsamında verilen bonolar nedeni ile başlatılan icra takibine karşı açılmış menfi tespit davasıdır. Davada alacak talep edilmemiştir. Muflise karşı açılan menfi tespit davasında müflisi İİK. 229 maddesi gereğine iflas idaresi temsil eder. Ancak bu nitelikteki dava sıra cetveline kayıt kabul davası niteliğinde değildir. Bu nedenle temel ilişkideki uyuşmazlığın niteliğine göre görevli mahkemenin belirlenmesi gerekir. Bu nedenle, dava konusu uyuşmazlığa neden olan senetlerin 6502 Sayılı Kanunun 50. maddesine göre davacı ile davalılardan ... ... A.Ş. arasında yapılan tatil amaçlı devremülk sözleşmesi için verildiği, davacı tüketici sıfatına sahiptir. Davacının tüketici, davalının ise tüketici işleminin tarafı olmasından dolayı, taraflar arasındaki uyuşmazlık tüketici işlemi niteliğindedir.
 Tüketici işleminden kaynaklanan uyuşmazlığın 6502 Sayılı Kanunun 73/1. maddesi uyarınca tüketici mahkemesinde görülüp sonuçlandırılması gerekmektedir.
@@ -43,6 +49,8 @@ Tüketici Mahkemesinde görüldüğü, ödemeler yönünden davanın kısmen kab
 
 ## İstanbul BAM 16. HD 2022/1300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782694600)
+
 İLK DERECE MAHKEMESİNİN KARARI: İstanbul 5. Asliye Ticaret Mahkemesi 01/03/2022 tarih ve 2021/827 Esas, 2022/134 Karar sayılı kararı ile; "...Dava konusu alacağın dayanağı temel işlem 4077 sayılı Kanun’un 3. maddesi kapsamında bir tüketici işlemi olduğundan tüketici işlemlerine yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevli bulunduğundan eldeki davaya bakmakla görevli mahkeme tüketici mahkemeleri görevli olacağından..." görevsizlik nedeniyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -53,6 +61,8 @@ Takip konusu senet; kambiyo senedi vasfına haiz olduğundan asliye ticaret mahk
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KABULÜNE, 2- İstanbul 5. Asliye Ticaret Mahkemesi'nin 01/03/2022 Tarihli, 2021/827 E, 2021/134 K. sayılı kararının HMK 353/1-a-3 maddesi gereğince KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2022/1264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846426400)
 
 Davacı vekili dava dilekçesinde özetle;
 Trabzon İcra Müdürlüğünün 2018/5000 numaralı dosyasından kambiyo senetlerine özgü haciz yolu ile tarafına icra takibine girişildiğini ve ödeme emri gönderildiğini, takibin konusunun 30/10/2015 tarihli 6.000,00.-TL bono olduğunu, iş bu bono nedeniyle 17/09/2015 tarihinde 2.250,00.-TL, Bonus kartı ile ödeme yaptığını, kalan 3.750,00.-TL ise devlet tarafından teşfik kapsamında Yeşilirmak Cihangir Özel Eğitim Tes.İşlt.Tic.A.Ş.ye ödendiğini, bu nedenle davalıya herhangi bir borcunun olmadığını, kendisine gönderilen ödeme emrine, takibe konu borca ve faiz ve ferilerine itiraz ettiğini, ancak Trabzon İcra Hukuk Mahkemesinin 2018/218 esas sayılı dosyası ile itirazının reddine karar verildiğini, söz konusu dosyada hiçbir inceleme yapılmadığını, kendisinin hiçbir borcunun olmadığını beyan ederek, öncelikle takibin tedbiren ve teminatsız olarak durdurulmasına karar verilmesini, akabinde yargılama yapılarak ödeme/ifa nedeniyle Trabzon İcra Müdürlüğünün 2018/5000 esas sayılı dosyasındaki alacak nedeniyle davalıya borçlu olmadığının tespiti ile takibin iptaline, asıl alacağın %20.si oranında tazminatın davalıdan alınarak tarafına verilmesini dava ve talep ettikleri görülmüştür.
@@ -75,6 +85,8 @@ Davalının istinaf kanun yolu başvurusunun kabulüyle Trabzon Asliye Ticaret M
 
 ## Erzurum BAM 3. HD 2022/987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771552600)
+
 Davanın konusunun devremülk satışından kaynaklanan senetler nedeniyle borçlu olunmadığının tespiti ile bu senetler nedeniyle ödenen paranın istirdatı istemine ilişkin olmakla taraflar arasında tüketici ilişkisinin bulunduğu anlaşılmaktadır.
 
 …
@@ -83,6 +95,8 @@ Davacının istinaf isteminin KABULÜ ile, yerel mahkeme kararının, HMK’nın
 
 ## Adana BAM 9. HD 2022/885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779311600)
+
 Davalı vekili cevap dilekçesi ile; davacı şirketin davalı aleyhine açmış olduğu menfi tespit davasının haksız ve mesnetsiz olduğunu, zira davacının davalı şirkete ait banka uhdesinde bulunan mevduat hesabından izni ve onayı olmadan para çekildiğini, ve davalı şirketin kusuruna bağlı olarak davacının zarara uğratıldığını, müvekkilinin 07.08.2019 tarihinde saat 13.30-15.57 saatleri arasında telefon numarasının başka bir numaraya yönlendirildiğinin whatsaptan arkadaşlarının seni aradığımızda başka biri çıkıyor demeleri üzerine fark ettiğini ve saat 15.57 de telefonunun ayarlar kısmından iptal kodunu girerek yönlendirmeyi iptal ettiğini, Banka mevduat hesaplarını kontrol ettiğinde davalı Bankada mevcut ...
 
 …
@@ -90,6 +104,8 @@ Davalı vekili cevap dilekçesi ile; davacı şirketin davalı aleyhine açmış
 Mersin 2. Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ... Karar sayılı kararı ile; yapılan incelemede alacaklı ... tarafından Erdemli İcra Müdürlüğü'nün ... Esas sayılı dosyası ile davacı banka aleyhine ilamsız icra takibi başlatıldığı ve kesinleşen takip dosyasından bankaya hacze gidilerek alacağın tahsil edildiği, akabinde davacının davalıya borçlu olmadığından bahisle eldeki davanın açıldığı, mahkememizce celp edilen icra dosyası, ceza dosyası, banka kayıtları ve alınan bilirkişi raporu birlikte değerlendirildiğinde mahkememizin iş bu davaya bakmakla görevli olmadığı zira davalı ...'in davacı banka nezdinde 4 adet vadeli ve vadesiz hesabının bulunduğu ancak bu hesapların ticari hesap olmadığı, hesapların bireysel müşteri hesabı olduğu, bu itibarla eldeki davaya bakma görevinin mahkememize değil Tüketici Mahkemesi'ne ait olduğu, görev hususunun mahkemece yargılamanın her aşamasında resen nazara alınacağı anlaşılmakla mahkemenin görevsizliğine, iş bu davaya bakmakla görevli olan mahkemenin aynı yargı çevresinde bulunan Mersin Tüketici Mahkemesi olduğuna karar verildiği anlaşılmıştır.
 
 ## İzmir BAM 14. HD 2022/777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761546100)
 
 Davacı vekili tarafından verilen dava dilekçesinde özetle; müvekkilinin 2011 yılında davalı ... 'a plastik doğrama yaptırdığını, karşılığında 7.000,00 TL bono verdiğini, bilahare borcunu iki taksit şeklinde ödediğini, alacaklıdan bono istediğini fakat bulamadığını bahane ederek senedin iade edilmediğini, müvekkiline 2016 yılında İzmir 17.
 
@@ -125,6 +141,8 @@ sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664003700)
+
 Sayılı dosya ile icra takibi başlatıldığı, bahse konu senetler için icra dairesine 271.643,33 TL yatırıldığı, davacı tarafından İstanbul Anadolu 4. Asliye Ticaret Mahkemesi 2014/2046 E. Sayılı dosya ile davalı ... aleyhine, takibin iptali için dava ikame edildiği, bahse konu davanın huzurdaki dava ile birleştirildiği, ( dava konusu edilen 200.000,00 TL menfi tespit davasının 271.643,33 TL bedelli istirdat davası olarak ıslah edildiği) hususlarında bir ihtilaf bulunmamaktadır.Tuzla Sulh Hukuk Mahkemesinin 2012/58 D.İş dosyasında alınan tespit raporunda;
 "Tespit söz konusu üretim hattına ait işlerin, şu anki hali hazır durumu ile tüketici koruma kanununda yer alan mad.4 Ambalajında, etiketinde, tanıtma ve kullanma kılavuzunda yada reklam ve ilanlarında yer alan veya satıcı tarafından bildirilen veya standardında veya teknik düzenlemesinde tespit edilen nitelik veya niteliği etkileyen niceliğine aykırı olan yada tahsis veya kullanım amacı bakımında değerini veya tüketicinin ondan beklediği faydaları azaltan veya ortadan kaldıran maddi, hukuki veya ekonomik eksiklikler içeren mallar, ayıplı mallar olarak kabul edilir.Bu sebeple tespit söz konusu imalat işlerin, gerek istenilen standartta olmadığından taraflar arasında yapılan sözleşmeyle, şu anki mevcut hali ile istenilen standardı sağlamaması söz konusu imalat hattına ait işlerin, kullanıma uygun olmadığı ve ayıplı mal olarak kabul edilmesi gerektiği,Ancak; taraflar arasında yapılan sözleşmeye göre, sözleşmedeki yapılacak işlerin bitiş süresinin 31.08.2012 olması sebebiyle yaklaşık 60 gün bir süresi olduğu ve sözleşme konusu üretim hattına ait işlerin bu süre içinde istenilen standarda uygun anahtar teslimatının yapılabileceği,Tespit söz konusu üretim hattına ait işlerin, yukarıda
 listelenmiş yapılmış ve eksik işlerle ilgili listede yer alan makine ve ekipman ve tesisat ve kontrol panoları ve işçilik maliyetlerinin sağlıklı hesaplanması için, varsa tarafların Sayın Mahkemeye hak ediş metraj fiyat listelerini sunduktan sonra, tarafımdan hazırlanacak ek raporla maliyet ve zamanla ilgili tespitlerimi yapmam daha uygun olacağı Davalının vermiş olduğu dilekçede ki tespit söz konusu ekipmanların 22.06.2012 keşif tarihinde taşınıp, keşif bittikten sonra tekrar yerine konduğu resimlerle izah edilmiş, ancak tespiti yapılan işlerin fazla olması sebebi ile 01.07.2012 tarihinde tekrar söz konusu keşif yerine 2.
@@ -135,6 +153,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı- birleşen dos
 
 ## İstanbul BAM 13. HD 2020/1520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619948500)
+
 Maddesi ile ismen aldırılan PSH bedellerinin nihai fiyat içinde yer aldığı, nihai fiyat içinde PSH bedelinin ne miktarda yer aldığının belirlendiği anlaşılmıştır.Somut olayda taraflar arasında satıma konu elektirk enerji birim fiyatının nasıl tespit edileceği protokol ile kararlaştırılmış olup protokolde yer alan açık düzenlemeye göre parakende satış hizmetleri (PSH) bedelleri birim fiyatın belirlenmesinde hesaplamaya dahil edilmeyecektir. 2015 yılı ve öncesi elektrik enerjisi fiyatlarının tespitinde PSH bedelleri ayrı bir kalem halinde belirlenerek fiyatlar içine dahil edilirken tüketicilerin açtığı davalar sonucunda nihai tüketici fiyatlarına bu bedellerin yansıtılmasının haksız olduğuna mahkemelerce karar verilmiş olup, enerji fiyatlarının içinde ayrı bir kalem olarak PSH bedellerinin yer alması uygulamasına 2016 yılından itibaren son verilmiştir. Ancak PSH bedelleri fiyat tespitinde ismen kaldırılmış ise de elektrik enerjisi birim fiyatları içinden bu bedeller tamamen çıkartılmamış olup, nihai fiyat içinde örtülü olarak yer almaya devam etmiştir. EPDK tebiliğinin geçici 3. Maddesinde de PSH bedellerinin nihai fiyat içinde yansıma oranları belirtilmiştir.
 Buna göre taraflar arasında imzalanan protokolle belirlenen fiyat içinde PSH bedelinin yer almayacağı açıkça kararlaştırıldığından. 2016 yılından itibaren düzenlenen faturalarda nihai bedel içinde yer almaya devam eden ve tebliğin geçici 3 maddesinde belirlenen PSH bedeline tekabul eden kısmın davalı tarafça düzenlenen fatura bedellerinden indirilmesi gerekmektedir.Bilirkişilerce tebliğ ile belirlenen PSH katsayısı davalı tarafça düzenlenen fatura bedellerinden düşülmüş ve davacıdan fazladan tahsil edilen miktar belirlenmiştir. Mahkemece de dava belirlenen bu bedel üzerinden kabul edilmiştir.Davalının 2016 yılı enerji bedellerinden PSH bedelinin düşülmesi gerekmediğine ilişkin istinaf sebebi yerinde değildir. İİK 72. Maddesinde borçlunun takipten önce de borçlu olmadığının tespiti davası açabileceği düzenlenmiştir. Menfi tespit davasının açılması için borçlu hakkında takip yapılmış olması şart değildir.
 
@@ -143,6 +163,8 @@ Hukuki menfaatinin bulunması halinde borçlu hakkında takip yapılmadan önce 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577350500)
 
 Hukuk Dairesi'nin kararlarının usul ve yasaya uygun olmadığının görüleceğini, mahkeme kararı doğru kabul edilirse ticari hayatta herkesin almış olduğu bono ve çeki araştırmak zorunda kalacağını, beyanla mahkeme kararının kaldırılmasına karar verilmesini talep etmiştir.Davacı vekili istinaf dilekçesine karşı cevap vermemiştir.Bakırköy ....İcra Dairesinin ... esas sayılı takip dosyasının incelenmesinde, davalı alacaklı tarafından, davacı borçlu ve dava dışı ....şirketi aleyhine, kambiyo senedine dayalı olarak başlatılan takip olup, takip dayanağı 09/10/2012 tanzim ve 20/02/2014, 20/03/2014, 20/04/2014, 20/05/2014, 20/06/2014, 20/07/2014, 20/08/2014, 20/09/2014, 20/10/2014, 20/11/2014 vade tarihli her biri 3.075 TL bedelli 10 adet kambiyo senetlerinde davacının keşideci, ...San.ve Tic.AŞ'nin lehtar olduğu, davacı borçlunun, ihtirazi kayıtlara, kapak hesabına göre dosya borcunu ödediği anlaşılmıştır. İstanbul 7.Tüketici Mahkemesinin 2013/716 esas sayılı dava dosyasının incelenmesinde, dosyamız davacısı tarafından, senet lehtarı dava dışı ...
 İnşaat şirketi aleyhine, açılan menfi tespit davası olduğu, Mahkemece yapılan yargılama sonucunda, taraflar arasında akdedilen sözleşmenin feshi talebinin kabulüne, takip dayanağı bonoların da içinde bulunduğu senetler nedeni ile davacının davalıya borçlu olmadığının tespitine ve senetlerin iptaline karar verildiği, kararın temyiz edilmeksizin kesinleştiği görülmüştür. İcra dosyası içerisinde bulunan Bakırköy 7.İcra Hukuk Mahkemesi'nin 04/12/2015 tarihli 2015/602 Esas-2015/259 Karar sayılı kararıyla ; senetler nama düzenlenmediği için kambiyo senedi niteliğine sahip olmadıklarından İİK 170/1-a-2 maddesi gereğince alacaklının kambiyo hukukuna dayalı takip hakkına sahip olmadığı , bu hususun resen dikkate alınması gerektiği gerekçesiyle Bakırköy .... İcra Müdürlüğü'nün....Esas sayılı takibin iptaline karar verildiği görülmüştür.

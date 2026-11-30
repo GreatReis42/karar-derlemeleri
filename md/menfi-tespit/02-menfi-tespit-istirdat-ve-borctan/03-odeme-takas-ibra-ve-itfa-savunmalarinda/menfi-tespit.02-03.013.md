@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127461400)
+
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkiline karşı borcu olmadığı ve müvekkilinin senedi davacıdan zorla aldığı iddiasını hiçbir şekilde kabul etmediklerini, müvekkilinin davacıdan hiçbir şekilde zorla senet almadığını, takibe konu edilen senedi müvekkilinin hukuki ve yasal olarak elinde bulunduran hamil olarak icra takibine koyduğunu, senet yağmasının iftira olduğunu, iki tarafın da ticaretine ilişkin olarak defterlerinde senede konu alışverişin yer almadığı hususunu da kabul etmediklerini, senedin illetten mücerret bir evrak olduğunu, senede konu borcu doğuran hukuki ilişkiden bağımsız olduğunu, defterlerde yer almamasının senedin niteliğine etki etmediği gibi davacıyı da borçtan kurtarmayacağını, defter incelemesine muvafakat etmediklerini, davacının ve firmasının müvekkiline vermiş olduğu başkaca çek ve senetler de olduğunu, müvekkilli ile ticaretler yaptıklarını belirterek fazlaya ilişkin her türlü dava ve talep hakları saklı kalmak kaydı ile davanın reddini, öncelikle tedbirin kaldırılmasını, davacının haksız ve kötüniyetli olarak dava açması sebebiyle asıl alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesini, yargılama giderleri
 ve vekalet ücretinin davacıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 03/12/2024 tarih ve 
 
 ## Sakarya BAM 7. HD 2025/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133155300)
+
 Davacı vekili dava dilekçesinde özetle; Akyazı İcra Dairesinin 2019/242 E. sayılı dosyası alacaklısına davacı şirketin hiç bir borcu bulunmadığını, alacağın fatura dayandığı iddia edilmiş olmasına rağmen dosyaya herhangi bir fatura ibraz edilmediğini, davalı şirketin o dönemdeki davacı şirket yetkilisiyle birlikte hareket ederek davacı şirketi usulsüzce borçlandırma çabası içine girdiklerini ve davacı şirketin o tarihteki yetkilisinin bu amaçla takibe konu borca itiraz etmeyerek takibin kesinleştirildiğini ve davacı şirketin malların cebri icra yoluyla satıldığını ve bedellerinin davalı tarafından tahsil edildiğini, icra takibine konu yapılan borcun bulunmadığını, borcun varlığını ispat külfetinin davalıya ait olduğunu, davalının taraflar arasında bir ticari ilişkinin varlığını ve bu ilişkiden kaynaklı olarak davacıdan alacaklı olduğunu ispatlaması gerektiğini, belirterek davacının davalıya Akyazı İcra Dairesinin 2019/242 E. sayılı dosyasına konu yapılan borcunun bulunmadığının tespiti ile davalı tarafından cebri icra yoluyla haksız olarak tahsil edilen bedellerin istirdadına karar verilmesini ve kötüniyet tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalı tarafından cevap dilekçesi sunulmadığı anlaşılmıştır.
@@ -56,6 +60,8 @@ Ancak;
 süre nedeniyle reddine karar verilmesi doğru olmadığından hükmün gerekçesi değiştirilmek suretiyle, yeniden hüküm kurulmasına karar vermek gerekmiştir. (Benzer yönde Yargıtay 19. HD'nin 20/02/2020 tarih, 2019/3488 Esas ve 2020/561 Karar sayılı ilamı)
 
 ## İstanbul BAM 16. HD 2025/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129179700)
 
 MAHKEME KARARI: İstanbul 12.Asliye Ticaret Mahkemesi'nin 22/06/2023 tarihli 2022/497E. - 2023/560 K. sayılı kararıyla; "...davacı tarafa dava dilekçesinde dayanak iddialarını ispata yarar yazılı belge ve delillerini sunması için kesin süre verilmiş davayı ispatlar nitelikte bilgi ve belgenin davacı tarafça süresi içinde sunulmadığı anlaşılmış olup davacı vekili davacı aleyhine başlatılan 3 adet bonoya dayalı takipte bonoların bedelsiz olduklarını iddia ederek menfi tespit isteminde bulunmuş olup ayrıca senet metinlerinde malen kaydı bulunmakta ve inançlı işlem ile senetlerin tanzim edildiği iddiasında bulunmaktadır davalı şirket dava konusu bonolarda lehtar konumunda olup davacı keşidecidir dava konusu bono kambiyo vasfında olup senedin tanzim sebebinde talil yapan davacı bedelsizliğe yönelik iddiasını yazılı delil karşısınında kesin deliller ile ispat etmelidir.
 Davacı tarafa delillerini ibraz etmesi için kesin süre verilmiş ve mevcut delil durumuna göre karar verileceği hususu ihtar edilmiş davacı tarafından iddiasını ispatlaması gereken davacının bildirdiği deliller toplanmış olup dava konusu bonoların bedelsiz olduğu iddiasının davacı tarafından yazılı ve kesin deliller ile ispatlanamaması nedeni ile davanın sübut bulunmadığından reddine" karar verilmiştir.
@@ -80,6 +86,8 @@ Rektörlük binası yapım işine ilişkin olmadığı şeklinde bir tespit yap�
 
 ## Adana BAM 9. HD 2025/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126891200)
+
 Davalı vekili cevap dilekçesinde özetle; gerek hukuk mahkemesinde, gerekse ceza mahkemesinde müvekkilinin iyi niyetli hamil olduğu tartışmasız bir şekilde tespit edildiğini, Adana 12.İcra Dairesinin 2016/... E. sayılı dosyası kesinleştiğini, davacı şirketin; müvekkiline Adana 12.İcra Dairesinin 2016/...
 
 …
@@ -96,6 +104,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 Asliye Ceza Mahkemesi'nce verilen karar kesinleştiği, kararın kesinleşmesinden sonra 14.08.2020 tarihinde ... tarafından çekin bankaya ibraz edilmesi üzerine davacının hesabından ödendiği, kesinleşen ceza mahkemesi kararı ile çek aslını elinde bulunduran dava dışı ... 'a ödemede bulunan davacı keşidecinin hile veya ağır kusurlu olduğu da ispatlanamadığından dava ve takip konusu çekten borçtan kurtulduğunun kabulü gerektiği, bu durumda mahkemece meşru hamile karşı ödemede bulunan davacının dava konusu çek ve icra takibi nedeniyle borcu kalmadığı kabul edilerek davanın kabulüne karar verilmiş olmasının usul ve yasaya uygun olduğu, davalı vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Sakarya BAM 7. HD 2025/410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129304700)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; Yapı Tek asansör firması yetkilisi ... isimli şahıstan 75.000,00 TL karşılığında icra dosyasına konu olan malları satın almış söz konusu tutarı ... tarafından hesaplarında haciz olması üzerine elden istemesine rağmen davalı kabul etmemiş bunun üzerine ... şirket çalışanlarının hesap bilgisini vermiş ve ödemenin bu hesaplara yapılmasını istediğini, 40.000,00 TL'sini ...
 
@@ -114,6 +124,8 @@ Diğer yandan, takip dayanağı fatura içeriği malların Gaziosmanpaşa Cumhur
 
 ## Ankara BAM 21. HD 2025/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146158200)
+
 Davacılar istinaf dilekçesinde özetle; asılda yönünden, davanın tam kabulü gerektiğini, protokolden kaynaklanan tüm borçlar ödendiği halde davalının kötüniyetle senetleri elinde tutarak iade etmediğini, birleşen dava yönünden ise, taleplerinin mahkemece TTK'nın 553. maddesi kapsamında değerlendirilmesinin hatalı olduğunu, davalının, haksız rekabete konu şirketin resmi ortağı olarak görünmemekle birlikte gerçekte şirketin fiilen sahibi olduğunu, Ankara 10.İcra Müdürlüğü'nün 2023/7502 Esas sayılı takibinin talimat yoluyla yaptırılan haciz işlemlerinde, davalının, söz konusu ... Endüstri isimli şirkette makam odası bulunduğunun görüldüğünü, şirket yetkilisi nerede diye sorulduğunda " ... beş dışarıda " cevabı verildiğini, protokol hükümleri gereği davacının hisselerini bedelsiz devrettiğinin kabulü gerektiğini, davanın reddine karar verilmesinin hatalı olduğunu ileri sürmüştür.
 
 …
@@ -126,6 +138,8 @@ Endüstri isimli bir şirket bulunup bulunmadığı, bu şirketin gerçekte dava
 Ankara Batı Asliye Ticaret Mahkemesi'nin 24/05/2023 tarih ve 2022/71 Esas 2023/610 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125659100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı aleyhine başlatılan icra takibinde takibe dayanak olarak gösterilen 5 adet çek olduğu, davacı tarafça davalıya 80.000,00 TL'den fazla ödeme yapıldığının beyan edildiği görülmüş olmakla davalıya yapılan ödemelerin takibe konu çeklere ilişkin olduğu hususunu ispatlar ve ödeme miktarının şüpheye mahal bırakmayacak şekilde belirlenmesini sağlar kayıt ve delillerin davacı tarafça dosyaya sunulmadığı, dava dilekçesine ekli ödeme belgelerinin takibe dayanak çeklere ilişkin olduğunu gösterir herhangi bir kaydın dosyada mevcut olmadığı, dava konusu icra takibi kambiyo senetlerine mahsus icra takibi olup, dayanılan kayıtların kambiyo senedi olması nedeni ile davacı tarafından borçlu olunmadığına ilişkin iddianın da aynı ispat değerinde deliller ile ispatlanması gerektiği, davacının yaptığını iddia ettiği ödemelerin takibe dayanak çeklere ilişkin olup olmadığını gösterir kayıt tespit edilememekle birlikte başkaca yan delillerle de bu hususun belirlenemediği, davalının takibe konu çeklere dayalı alacağın tahsil edildiğine ilişkin kabulünü içerir herhangi bir delilin de davacı tarafça dosyaya sunulmadığı, bu haliyle yapıldığı iddia
@@ -149,6 +163,8 @@ Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; ilk derece mahkemes
 
 ## Adana BAM 9. HD 2025/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123935800)
+
 Davalı vekilinin cevap dilekçesinde özetle; tarafınca başlatılan icra takibi ...'ın protokolde belirtilen kendisine ait yükümlülükleri yerine getirmemesi nedeniyle ... ... Yayıncılık Ltd.
 
 …
@@ -160,6 +176,8 @@ Davacı yan; davalı tarafın davacı aleyhine 31.07.2013 tarihinde 20.935,00.TL
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı; dava konusu edilen bononun davalı tarafından dava dışı şirkete ödendiğinin ispat edilemediği, ödendiği iddia edilen bono aslının da ibraz edilemediği, taraflara arasında düzenlenen tasfiye protokolünde dava konusu edilen bononun adi ortaklığın işletmesinin borçları arasında belirtilmediği gibi aksine şirketin 20.01.2013 tarihi itibariyle bono borcu olduğu iddia edilen ... Yayıncılıktan 3.000,00.TL alacağının olduğu, takip dayanağı bononun vade tarihinin 25.01.2013 olduğu, vadesinden önce borcun ödenmemesi halinde bu bononun adi ortaklığın işlettiği şirketin borç kalemleri arasında belirtilmesi gerektiği, aksine yukarıda belirtildiği üzere böyle bir borçtan protokolde hiç bahsedilmediği, dolayısıyla protokol tarihi itibariyle ortaklığın işlettiği şirketin dava dışı ... Yayıncılık Ltd. Şti'ne borcunun bulunmadığına dair mahkemece isabetli şekilde değerlendirilme yapıldığı anlaşılmakla, davalı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2025/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121087700)
 
 GEREKÇE: Dava, İİK'nin 67. Maddesine dayalı olarak açılan itirazın iptali davasıdır. İlk derece mahkemesi tarafından, "Konusuz kalma nedeniyle davanın esası hakkında KARAR VERİLMESİNE YER OLMADIĞINA, Alacağın %20'sine tekabül eden 10.576,00 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar verilmiştir. Hüküm, davalı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dairemiz önüne gelen uyuşmazlık, davanın konusuz kalması nedeniyle davada haklılık haksızlık durumunun tespiti, icra inkar tazminatı şartlarının bulunup bulunmadığı yargılama gideri ve vekalet ücretinden kimin sorumlu olacağı noktalarında toplanmaktadır.
 İstinaf incelemesine konu davada her ne kadar ilk derece mahkemesi tarafından davacının takip dayanağına konu olan banka hesabında bulunan paraya hangi nedenlerle bloke konulduğuna dair belgeler talep edilmişse de; verilen kesin süre içerisinde davalı banka tarafından daha önceki savunmaları kapsamında ... kararı nedeniyle bloke işlemi tesis edildiği tekrarlanmış olup söz konusu ... kararlarının varlığını ispatlayacak herhangi bir belge dosyaya ibraz edilmemiştir. Bununla birlikte davadan sonra davacının hesaplarındaki bloke davalı banka tarafından kaldırılmıştır. Taraflarca getirilme ilkesi hukuk yargılamasında egemen ilke olması ve yalnızca özel olarak kanunda belirtilen istisnai koşullarda re'sen araştırma ilkesine başvuru olanağının mevcut olması karşısında; davaya konu olayda davalı tarafça iddia edilen ... kayıtlarının mahkemeye sunulmasının önünde herhangi bir hukuki engel bulunmamaktadır. Bu itibarla davalı davanın açılmasına sebebiyet vermiş olup alacak likit bulunmakla icra inkar tazminatından ve yargılama gideri ile vekalet ücretinden davalı sorumlu olduğundan davalının istinaf başvurusunun esastan reddine dair aşağıdaki şekilde hüküm kurulmuştur.
@@ -182,6 +200,8 @@ Konya... İcra Müdürlüğünün .....Esas sayılı dosyasında yer alan 24.10.
 Kalan meblağ olan 40.127,64 TL yönünden yapılan değerlendirmede ise ; fazla ödendiği iddia edilen meblağın ödemesine ilişkin ispat külfeti TMK'nun 6. maddesi uyarınca davacı borçlu üzerindedir. Davacı borçlu tarafından davalıya, davalı adına dava dışı 3. Kişi ve şirket hesabına gönderildiği söylenilen toplam 158.400,00 TL …
 
 ## İstanbul BAM 16. HD 2025/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119817800)
 
 KALDIRMA KARARI: Dairemizin 09.12.2022 tarihli 2022/615E.- 2022/2093 K.sayılı ilamıyla; "...Somut olayda takip ve dava konusu bonoların tanzim tarihlerinin 18/03/2015, vade tarihlerinin ise 22/09/2016 ve 22/12/2016 olduğu, davacının ödemelerinde ise herhangi bir açıklama bulunmamakla birlikte ödeme tarihlerinin 24/11/2016 ve 07/12/2016 olup, bu tarihler gerek her iki bononun tanzim tarihinden sonra gerekse takibe konu edilen 22/09/2016 vadeli bononun vadesinden sonradır. Bu tarihler dikkate alındığında; davalı taraf yapılan ödemeyi kabul etmekle birlikte bunun başka bir alacağına ilişkin olduğunu savunduğundan ispat külfeti davalı tarafa geçer.
 Mahkemece ispat külfetinin tayininde yanılgıya düşülerek yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.Mahkemece yapılacak iş davalıya ileri sürdüğü ticari ilişki kapsamında alacaklı olduğuna dair delilleri ibraz için imkan tanınarak ve sunulacak olan bu deliller doğrultusunda yargılamaya devam edilerek varılacak uygun sonuç dairesinde bir karar vermekten ibarettir.Açıklanan bu hususlar gözetildiğinde davacı vekilinin istinaf talebinin kabulü gerekmiştir.Davalı vekilinin istinaf talebi ise, lehlerine kötü niyet tazminatı hükmedilmesine ilişkin olup, bu aşamada davacı vekilinin istinaf talebi kabul edildiğinden yargılamaya devam edileceğinden incelenmesine gerek görülmemiştir.Yukarıda yapılan açıklamalar gözetildiğinde davacı vekilinin istinaf talebinin kabulü, davalı vekilinin istinaf talebinin ise şimdilik incelenmesine yer olmadığına" karar verilmiştir.

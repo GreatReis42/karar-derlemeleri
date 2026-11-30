@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/1374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174728100)
+
 GEREKÇE : Dava, taşıma sırasında meydana gelmiş emtiadaki hasar bedelinin nakliyat emtia sigorta poliçesi kapsamında davacı sigorta şirketi tarafından sigortalıya ödenen bedelin davalılardan rücuen tahsili için başlatılmış icra takibine itirazın iptali istemine ilişkindir.Davaya konu taşıma yurt içi ticari kara yolu taşıması olduğuna göre olaya 6102 TTK'nın 856 vd. maddeleri uygulanacaktır.TTK'nın 875 ve 879. maddeleri uyarınca taşıyıcı, eşyanın taşınmak üzere teslim alınmasından teslim edilmesine kadar geçecek süre içinde, eşyanın ziyaından, hasarından veya teslimindeki gecikmeden doğan zararlardan; kendi adamlarının, taşımanın yerine getirilmesi için yararlandığı kişilerin görevlerini yerine getirmeleri sırasındaki fiil ve ihmallerinden, kendi fiil ve ihmali gibi sorumludur. Yine TTK'nın 876. maddesi uyarınca ziya, hasar ve gecikme, taşıyıcının en yüksek özeni göstermesine rağmen kaçınamayacağı ve sonuçlarını önleyemeyeceği sebeplerden meydana gelmişse, taşıyıcı sorumluluktan kurtulur.
 Diğer yandan "Sorumluluk sınırları" başlıklı 882 maddesinde, (1. fıkra) gönderinin tamamının ziya veya hasarı halinde taşıyıcının sorumluluğu, gönderinin brüt ağırlığının kg başına 8,33 özel çekme hakkı ile sınırlı olduğu; (2. fıkra) gönderinin münferit parçalarının zıyaı veya hasarı hâlinde taşıyıcının sorumluluğunun, (a) gönderinin tamamı değerini kaybetmişse tamamının, (b) gönderinin bir kısmı değerini kaybetmişse, değerini kaybeden kısmının, net olmayan ağırlığının her bir kilogramı için 8,33 özel çekme hakkını karşılayan tutar ile sınırlı bulunduğu; (4. fıkra) özel çekme hakkının, eşyanın taşıma amacıyla taşıyıcıya teslim edildiği tarihteki veya taraflarca kararlaştırılan diğer bir tarihteki, TCMB tarafından belirlenen değerine göre TL'ye çevrileceği kabul edilmiştir.
 
@@ -30,6 +32,8 @@ Diğer yandan "Sorumluluk sınırları" başlıklı 882 maddesinde, (1. fıkra) 
 HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 14/04/2022 Tarih 2016/777 Esas 2022/339 Karar sayılı kararın HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulü ile İstanbul Anadolu 5. İcra Dairesi'nin ... esas sayılı dosyasına davalılar tarafından yapılan itirazın 732 …
 
 ## İstanbul BAM 8. HD 2025/1338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167411600)
 
 Genel Şartları'nın B.4 madde hükmü gereğince ancak sigortalıya rücu edilebileceği hususlarına ilişkindir.Dava, ... poliçe ve genişletilmiş kasko poliçesinde yer alan ihtiyari mali mesuliyet teminatına bağlı olarak hak sahibine ödenen tazminatın, sigortalıdan rücuen tahsiline yönelik başlatılan takibe itirazın iptali istemine ilişkindir.Dosya kapsamında yer alan bilgi ve belgelerin incelenmesinde; davacı ile davalı şirket arasında ... plaka sayılı araç için 24.11.2014 ila 24.11.2015 tarihlerini kapsar şekilde zorunlu mali mesuliyet sigorta poliçesi ve 03.07.2014 ile 03.05.2015 tarihlerini kapsar şekilde genişletilmiş kasko poliçesi düzenlendiği, kaza tarihi itibariyle aracın davalı şirket adına tescilli olduğu, akabinde 24.02.2015 tarihinde aracın devredildiği ve davacı sigorta şirketi nezdindeki trafik sigortası ve kasko sigorta poliçesine yönelik olarak zeyilname düzenlendiği anlaşılmıştır.2918 sayılı KTK'nın 95.maddesi ile; "Sigorta sözleşmesinden veya sigorta sözleşmesine ilişkin kanun hükümlerinden doğan ve tazminat yükümlülüğünün kaldırılması veya miktarının azaltılması sonucunu doğuran haller zarar görene karşı ileri sürülemez.
 
@@ -41,6 +45,8 @@ dayanan rücu davasının ancak kendisiyle sözleşme yapan akidine karşı aça
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 06/02/2025 tarih ve 2024/336 Esas 2025/102 K. sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175755400)
 
 Davacı vekili dava dilekçesi ile; ... Ticaret AŞ'ne ait işyerinin 12.05.2014 başlangıç, 12.05.2015 bitiş tarihli müşterek sigorta sözleşmesi ile müvekkilinin de yer aldığı sigortacılar tarafından sigortalandığını, poliçede davacı ... şirketinin sorumluluk oranının % 5 olarak belirlendiğini, davalı ...AŞ'ye ait binada ... Lojistik firmasının kiracı olarak bulunduğunu, sigortalı ...
 
@@ -64,6 +70,8 @@ Davalı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin 
 
 ## İstanbul BAM 45. HD 2025/1278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183299500)
+
 Davacı vekili dava dilekçesinde; dava dışı ... Bilişim A.Ş.'nin Fulya Mahallesi Aytekin Kotil Caddesi ... Şişli/ İstanbul adresindeki işyerinin ...-1 poliçe numaralı 13/04/2023-2024 vade tarihli Ticari Paket Sigorta Poliçesi ile müvekkili şirket nezdinde sigortalı olduğunu, 26.10.2023 tarihinde sigortalı iş yerinin üst katında yer alan davalının ...
 
 …
@@ -81,6 +89,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## Adana BAM 9. HD 2025/1264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155921700)
+
 Davalı vekili tarafından verilen istinaf dilekçesi ile; davacının hasarının meydana geldiği yer bir akaryakıt istasyonu olduğunu, Türk Standardına göre bu tür işletmeler 30.11.2000 tarihli, 24246 sayılı Resmi Gazete ile yürürlükte olan Elektrik Kuvvetli Akım Tesisleri Yönetmeliği hükümleri kapsamında olduğunu, bu yönetmelikte belirtilen özellikle yüksek voltaj tehlikelerini kapsayan tesis ve tesisatlar ile bir kısım koruma önlemleri almak zorunluluğu olduğunu, müvekkili şirketçe yapılan hesaplamalar gelir idaresi başkanlığının yayınlamış olduğu amortisman oranları tablosuna göre yapıldığını, hesaplamanın fahiş olduğunu, zarar hesabı alanında uzmanlığı olmayan bilirkişilerce yanlış esaslar üzerinden yapmış oldukları hesaplamaları içeren bilirkişi raporunun hükme esas alınarak usul ve yasaya aykırı olarak karar verildiğini belirterek, ilk derece mahkemesi kararının kaldırılmasını beyan etmiştir.
 
 …
@@ -96,6 +106,8 @@ cihazların yenilendiği, bu nedenle amortisman oranlarının uygulanması gerek
 
 ## İstanbul BAM 8. HD 2025/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158740200)
+
 Sigorta şirketi ilgiliye karşı sahip olduğu rücu hakkını ilgili risk için sigorta teminatının bulunmadığı durumda kullanabilir. Sigorta ettiren ve sigortalı, sigortacının açabileceği davaya veya takibe yararlı ve elde edilmesi mümkün belge ve bilgileri vermeye zorunludur. "hükmünü amirdir hüküm gereği, davacının rücu talebini öncelikli olarak zarara sebep olan aracın trafik sigortacısına yöneltmesi gerekmektedir. (-bkz..Yargıtay 17. Hukuk Dairesi'nin 2015/9080 E. - 2016/3878 K. sayılı kararı-)Davacı taraf istinaf talebinde kazanın kara yolu dışında meydana geldiği, dava dışı ... Sigorta Şirketine yapılan başvurunun bu nedenle reddedildiği ve davanın bu nedenle davalılara yöneltildiği iddia edilmiş olmakla bu husustaki uyuşmazlığın açıklığa kavuşturulması gerekmektedir. 2918 sayılı Karayolları Trafik Kanunu (KTK)’nun 2. maddesinde bu Kanunun, karayollarında uygulanacağı belirtildikten sonra, bu kural biraz daha genişletilerek aynı maddenin (a) ve (b) fıkralarındaki durumlarda da uygulanabileceği öngörülmüş; karayolu tanımına girmediği halde genel trafiğin kullanımına açık olan yerler “karayolu gibi” kabul edilmiştir.
 Bu bağlamda, karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile, erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, bu Kanun hükümlerinin uygulanacağı; bu haliyle, toplu trafiğin bulunduğu yerler ile karayoluyla bağlantısı olan yerlerin de bu kapsama alındığı belirtilmiştir. Anılan yasal düzenlemeler gereğince kamunun yararlandığı tüm yollar karayolu tanımı içindedir. Bu açıdan karayolunda taşıt trafiğine kamu yönetimince izin verilip verilmemesi önemli olmayıp fiilen bu amaçla kullanılması yeterlidir.
 
@@ -108,6 +120,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-İstanbul 19. Asliye Ticaret Mahkem
 
 ## İstanbul BAM 8. HD 2025/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157620300)
+
 İstinaf nedenleri; talep edilen alacakların zamanaşımına uğradığı, itirazın iptali davasının hak düşürücü sürede açılmadığı, kazaya karışan aracın müvekkili şirket tarafından dava dışı ... şirketine kiralandığı, kazanın da kiralanan şirketin taşeron işçisi olan ...'ın kusuru nedeniyle meydana geldiği, dolayısıyla müvekkil şirketin herhangi bir sorumluluğu olmadığı, mahkemece davanın kabulüne karar verilmesinin de hatalı olduğu hususuna yöneliktir.Dava, kasko poliçesi kapsamında sigortalıya ödenen tazminatın zarar sorumlusundan rücuen tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir. 2918 sayılı Karayolları Trafik Kanununun 3. maddesinde aracı uzun süreli kira, ariyet ve rehin ilişkisine dayanarak kiracı, ariyet ve rehin alan sıfatıyla işleten kişiler gerçek işleten sayılmıştır. “Kiracının işleten sıfatının belirlenmesinde, kira sözleşmesinin uzun süreli olması,araç üzerinde fiili hakimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerekmektedir”. Kısa süreli kiracılık, rehin veya ariyet almak kişiyi işleten haline getirmez.
 Bu takdirde işleten sıfatı kira veya ariyet verende kalır.Somut olayda, davalı tarafından yapılan itiraz dilekçesinin davacı alacaklıya tebliğ edildiğine dair belge bulunmadığı bu nedenle davanın süresinde olduğu, kaza tarihi 20/05/2016 olmakla takip tarihi itibariyle (07/03/2018) alacağın zaman aşımına uğramadığı anlaşılmakla davalı tarafın bu hususlara dair istinaf itirazı yerinde değilse de, dosyadaki bilgi ve belgelere göre kazaya karışan aracın kaza tarihinde, ihbar olunan şirket ...
 Şirketinin fiili kullanımında bulunduğu, araç üzerindeki fiili hakimiyetin ve ekonomik açıdan yararlanmanın ihbar olunana geçmesi nedeni ile araç maliki olan davalı yönünden, işleten sıfatının yer değiştirdiğinin kabulü ile davalı aleyhine açılan davanın husumet yokluğu nedeniyle reddine, bununla birlikte, zarar gören davacının, davasını açmadan önce işletenin trafik kaydında adı yazılı kişi olup olmadığı konusunda bir araştırma yapmakla yükümlü olmadığı, olağan olanın, davanın trafik kaydında adı yazılı kişiye yöneltilmesi olduğu, davacının, araç maliki olan davalıya karşı dava açmasında kusuru bulunmadığı göz önünde bulundurularak davalı lehine vekalet ücretine hükmedilmesine yer olmadığına (Bkz. Yargıtay 17.HD'nin 2014/21009 Esas, 2014/17379 Karar sayılı ilamı) karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi isabetsiz olup davalı şirket vekilinin bu hususa isabet eden istinaf istemi yerindedir.Yukarıda açıklanan nedenlerle davalı vekilinin istinaf talebinin kabulü ile ilk derece mahkemesi kararının kaldırılmasına, ne var ki Dairece tespit edilen hukuka aykırılık yeniden yargılama yapılmasını gerektirmediğinden, davalı ...
@@ -117,6 +131,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-İstanbul 12. Asliye Ticaret Mahkem
 
 ## İstanbul BAM 9. HD 2025/1107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159801700)
+
 Müvekkili ...'nın, T.C.İçişleri Bakanlığı, İstanbul İl Emniyet Müdürlüğü bünyesinde görevini icra ettiği 17.07.2010 tarihinde, İstanbul ili sınırları içerisinde ekip arkadaşı... ile motorsiklet üzerinde seyir halindeyken ... idaresindeki ticari aracın motorsikletin sol tarafından çarpması ve müvekkili ... ile ekip arkadaşı...'ı yere savurması üzerine yaralandığını, ticari araç sürücüsü ...'ın sigorta şirketinin (eski adı ... Sigorta A.Ş. yeni adı ... Sigorta A.Ş.) zorunlu mali trafik sigortası kapsamında müvekkili ...'nın ekip arkadaşı...'a yapmış olduğu ödemenin rücu edilmesi istendiğini, işbu davanın davacısı...'a yapmış olduğu ödemenin kusur oranlarına binaen müvekkilden tahsili amacıyla takip başlatmış ise de başlatılan takibe haklı ve hukuka uygun olarak itiraz edildiğini, bahse konu kazanın müvekkili ve ekip arkadaşının motorsikletle trafikte ''görevlerini icraa ettikleri'' bir zaman diliminde gerçekleştiğini, zorunlu mali trafik sigortası kapsamında, müvekkilinin ekip arkadaşı...'a yapılan ödemenin ...'ın sigorta şirketi tarafından doğrudan müvekkilinden rücu edilebilmesi isteminin hukuka aykırı olduğunu, rücu isteminde bulunabilecek kurumun kesinlikle ...
 Sigorta A.Ş. olmadığını, müvekkilinin kamu görevlisi ve bahse konu kazanın müvekkil görevini yerine getirdiği esnada gerçekleştiğini, idare aleyhine açılacak tazminat davalarında da görevli yargı yolunun idari yargı olduğunu belirterek bu itirazın iptali davasının esastan reddine, takibinde haksız ve kötü niyetli olan alacaklı hakkında takip konusu alacağın %20’sinden az olmamak üzere tazminata mahkûm edilmesine karar verilmesini talep etmiştir. Mahkemece yapılan yargılama sonucunda, "Asıl dava yönünden: açılan davanın kabulü ile, Birleşen dosya ile tahsilde tekerrür olmamak kaydıyla, İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 
@@ -125,6 +141,8 @@ Sigorta A.Ş. olmadığını, müvekkilinin kamu görevlisi ve bahse konu kazan�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş. vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE 2-a)Harçlar Yasası'na göre alınması gereken 6.163 …
 
 ## İstanbul BAM 9. HD 2025/1028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157339400)
 
 Karayolları motorlu araçlar zorunlu mali sorumluluk sigorta poliçesinin kazaya karışan aracı sigorta ettiren davalı taraf ile yapıldığını, KTK m.95 gereği, ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda sigorta ettirene başvurabileceğini, huzurdaki dava, müvekkili şirket tarafından sadece sigorta sözleşmesinin tarafı olan davalı aleyhine açılabileceğini, pasif husumet yokluğu nedeniyle davanın reddine karar verilmesinin hatalı olduğunu, taraflar arasında imzalanan 27.04.2021 tarihli protokol ve 12.03.2021 tarihli sözleşme incelendiğinde uzun süreli kiralayan firmanın “kendi hesabına ve tehlikesi kendisine ait olmak üzere” şartını sağlamadığının görüldüğünü, sigortacı zorunlu trafik sigortası gereği zarar görenlere, sigorta ettiren sigortalısının gerçek işleten sayılmayacağı gerekçesi ile ödeme yapmayı reddedemeyeceğini, sigortacının, zarar görenlere ödeme yaptığında da zorunlu trafik sigortasının sigorta ettireninin araç sahibine, genel şartlarda yer alan rücu sebeplerinden biri gerçekleşmişse rücu edebileceğini, taraflar arasında imzalanan sözleşmelerde kiralayan
 firmaların, aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiğine dair herhangi bir emare bulunmadığını, kiralayan firmaların işleten sıfatı doğmayacağını belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.

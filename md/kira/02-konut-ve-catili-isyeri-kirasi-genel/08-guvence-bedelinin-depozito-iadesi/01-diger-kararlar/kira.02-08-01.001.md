@@ -227,7 +227,7 @@ Mahkemece, sözleşme hükmü ve bahsedilen Kanun maddeleri gereğince, inceleme
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359423700)
 
-Davada dayanılan ve hükme esas alınan 01.03.2006 tarihli, 3 yıl 4 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davalı tarafından dosyaya sunulan sözleşmenin özel şartlar kısmına ‘’3.kat 3 nolu işyerinin kiralanmasına dair teminat amaçlı ödeme (kira depozitosu) 200.000-YTL nakit olarak Ali Sungur ile ... a ödenmiştir. İadesi; kiralayan ... ihtiyacına dair tebligat gönderdiğinde sözleşme bitiminden bir ay önce 200.000-YTL’nin nakit alındığı 03.04.2006 tarihinden paranın ticari iskonto faizi tutarı ile birlikte ödeyecektir. Depozito iade edilene kadar kiracı tahliye yapamaz, kira ödemez.’’ Şeklinde düzenlemenin yazılı olduğu anlaşılmaktadır.
+Davada dayanılan ve hükme esas alınan 01.03.2006 tarihli, 3 yıl 4 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davalı tarafından dosyaya sunulan sözleşmenin özel şartlar kısmına ‘’3.kat 3 nolu işyerinin kiralanmasına dair teminat amaçlı ödeme (kira depozitosu) 200.000-YTL nakit olarak ... ile ... a ödenmiştir. İadesi; kiralayan ... ihtiyacına dair tebligat gönderdiğinde sözleşme bitiminden bir ay önce 200.000-YTL’nin nakit alındığı 03.04.2006 tarihinden paranın ticari iskonto faizi tutarı ile birlikte ödeyecektir. Depozito iade edilene kadar kiracı tahliye yapamaz, kira ödemez.’’ Şeklinde düzenlemenin yazılı olduğu anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2017/3140 K.
 

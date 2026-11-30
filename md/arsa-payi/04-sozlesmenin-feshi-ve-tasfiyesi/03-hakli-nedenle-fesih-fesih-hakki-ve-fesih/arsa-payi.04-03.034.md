@@ -24,7 +24,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859341700)
 
-Dava konusu 16.08.1994 tarihli sözleşmenin feshi için Yusuf Salman tarafından yüklenici ... aleyhine açılan davanın ..... Sulh Hukuk Mahkemesi’nin 2006/41 Esasında kayıtlı olduğu anlaşılmaktadır. Fesih davası aynı sözleşmeyle ilgili olup eldeki davayı doğrudan etkileyeceğinden mahkemece fesih davasının sonucunun beklenmesi ve gerektiğinde şartları varsa birleştirilerek istem sonuçlandırılmalıdır. Bu hususlar üzerinde durulmadan mahkemece tapu iptâl ve tescil kararı verilmesi bozmayı gerektirmiştir.
+Dava konusu 16.08.1994 tarihli sözleşmenin feshi için ... tarafından yüklenici ... aleyhine açılan davanın ..... Sulh Hukuk Mahkemesi’nin 2006/41 Esasında kayıtlı olduğu anlaşılmaktadır. Fesih davası aynı sözleşmeyle ilgili olup eldeki davayı doğrudan etkileyeceğinden mahkemece fesih davasının sonucunun beklenmesi ve gerektiğinde şartları varsa birleştirilerek istem sonuçlandırılmalıdır. Bu hususlar üzerinde durulmadan mahkemece tapu iptâl ve tescil kararı verilmesi bozmayı gerektirmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 

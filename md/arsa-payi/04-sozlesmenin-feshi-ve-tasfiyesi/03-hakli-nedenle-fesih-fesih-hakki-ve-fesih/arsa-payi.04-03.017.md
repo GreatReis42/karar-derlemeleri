@@ -214,7 +214,7 @@ Mahkemece davanın reddine dair verilen karar Yargıtay 15. Hukuk Dairesince, y�
 
 Dava arsa payı karşılığı inşaat sözleşmesinin feshinin tespiti ile müdahalelerinin men'i ve muarazanın önlenmesine ilişkindir. Mahkemece bozma ilamlarına uyulmasına rağmen gereklerinin yerine getirilmediği açıktır. " İnşaatın muhtemelen davalı tarafça" tamamlandığı gerekçesinin dosyada dayanağı olmadığı gibi, bu hususun tesbiti, dava açısından öneme haizdir. Arsa payı karşılığı inşaat sözleşmeleri ifa ile sonuçlanmışsa tasfiye edilerek ileriye etkili feshedilir, aksi halde geriye etkili feshe karar verilir. Bu tür davaların konusuz kalması mümkün değildir. Bu nedenle önceki bozma ilamlarında işaret edilen noktalarda gerekli incelemeler yapılarak sonucuna göre bir karar verilmesi gereirken yazılı gerekçe ile karar verilmesine yer olmadığına karar verilmesi doğru görülmemiştir.
 
-SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar ..., Zeynep İmre Aytuna vekili, davalı ... vekili ve davalı ... vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacılar ..., Zeynep İmre Aytuna vekili, davalı ... vekili ve davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, anılan davacılar vekili, davalı ... vekili ve davalı ... yararına BOZULMASINA …
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar ..., ... vekili, davalı ... vekili ve davalı ... vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacılar ..., ... vekili, davalı ... vekili ve davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, anılan davacılar vekili, davalı ... vekili ve davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/56 K.
 

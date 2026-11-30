@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 17. HD 2026/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197687900)
+
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
 …
@@ -38,11 +40,15 @@ Davalı ... görevlileri tarafından davacı hakkında 22/10/2018 tarihli kaçak
 
 ## İstanbul BAM 3. HD 2026/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194744100)
+
 Cafe'de 64,25 kW kurulu elektrik gücü olmadığının anlaşıldığı, ...’ın hesapladığı şekilde 64,25x14=899,5 kWh/gün (0,6 kullanım faktörü dikkate alınırsa 899,5x0,6=539,7 kWh/gün) tüketimin yapılmasının mümkün olmadığı, ...’ın hesapladığı tüketim seviyesini ortalama tüketim eğri skalasına yerleştirmek bile mümkün olmadığı, ancak, yapılan mukayesede tutanak sonrası tüketimlerin bir miktar yükseldiğinin görüldüğünü, bu durumda şalter kapatmak suretiyle tutanaktaki sayacın tüketim kaydettiğinin engellenmesi şeklinde kaçak elektrik kullanıldığı kanaatine varıldığı, Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin 42-c) maddesi uyarınca perakende satış sözleşmesi veya ikili anlaşması mevcutken sayaçlara veya ölçü sistemine müdahale ederek, tüketimin doğru tespit edilmesini engellemek suretiyle, eksik veya hatalı ölçüm yapılması veya hiç ölçülmeden veya yasal şekilde tesis edilmemiş sayaçtan geçirilerek, mevzuata aykırı bir şekilde elektrik enerjisi tüketildiği, buna göre eksik tüketim hesabı yapmak gerektiği, yapılan mukayeselerde ve keşifte işletmenin kurulu gücünün 43,2 kW olabileceğinin anlaşıldığı, bu gücün 30.09 - 31/10 2024 döneminde (325 gün) yapılan demant güç okumasından elde
 edildiği, buna göre işletmede 64,25 kW kurulu güç olamayacağı olamayacağı, eğri mukayeselerinde ise işletmede 31.01.2023 tarihinden itibaren tüketimleri düştüğü ve tutanak tarihinden sonrası ise yükseldiği, 31.01.2023 – 22.12.2023 tarihleri arası tutanakta belirtilen sayaç tesisatına eksik tüketim olmak üzere müdahale edildiğinin anlaşılmış olduğu, söz konusu sayacın tutanak günü ise tesisatta bırakıldığı, bunun anlamının sayaca müdahale olmadığı, sayacın tüketimi doğru kaydettiğini, bu durumda 31.01.2023 – 22.12.2023 tarihleri arasında kayıtlı demant güç ortalaması 13,29 kW hesaplandığını, bu dönemde olması gereken demant gücün 25,92 kW (30.09-31/10 2024 dönemi) olduğu, aradaki farkın 25,92 - 13,29 = 12,63 kW gücün belirtilen tarihler arasında sayaçta kayıtlı olmadığı, buna karşılık gelen enerji ise 325 günx12,63 kWx14 h/gün= 57.466,50 kWh hesaplandığı, yönetmeliğin 45-c) 42 nci maddenin birinci fıkrasının (c) bendi çerçevesindeki tespitlerde; son endeks okuma ile tutanak düzenlenmiş olması kaydıyla kontrol, mühürleme, kesme-bağlama, sayaç değiştirme işlemleri gibi, sayaç mahallinde dağıtım şirketince gerçekleştirilmiş olan en son işlem tarihi ile kaçak tespitinin yapıldığı tarihe
 kadar olan süredir ve bu süre 90 günü geçemez. maddesine göre aşağıda ...’ın düzenlendiği şekilde ancak 90 güne karşılık 1,5 ceza katsayısı ile kaçak elektrik, geriye kalan 325-90=235 güne karşılık ek tahakkuk faturası düzenlenebileceğinin anlaşıldığı, netice olarak, davacı tarafın dava dilekçesinde kaçak elektrik kullanımı olmadığından kaçak elektrik tutanağının, bu tutanağa istinaden kendilerine tahakkuk ettirilen 1.494.942,21 TL kaçak ve 700.463, 47 TL meblağlı ek tahakkukların iptal edilmesinin menfi tespitini talep etmiş ise de yerine yapılan keşif, Tesisat Endeks Dökümü ve tüm dosya içeriğine göre sayacın eksik tüketim kaydettiği, ancak tutanakta belirtilen kaçak hattın mevcut olmadığı, davacı tarafın yönetmeliğe göre borcunun 110.253,42 + 170.355,63 = 280.609,05 TL olarak hesaplandığı, anlaşılmakla, 22.12.2023 Tarih ve ...
 
 ## İstanbul BAM 3. HD 2026/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194892800)
 
 Davacı vekili dava dilekçesinde; Müvekkilinin '' Katip Kasım Mah. ... Sokak ...
 
@@ -53,6 +59,8 @@ Mevzuat madde 44 - (3) hükmü gereği, tutanak içeriği harici hat çekerek el
 Mevzuatça da desteklendiği üzere kaçak tahakkuk hesaplamalarında, CD kayıtlarında yer alan harici hat üzerinde çekilen akım değerlerine göre belirlenen 7919,48 watt güç değeri dikkate alınarak hesaplama yapılması hakkaniyetli değerlendirme olacaktır.Yukarıda yapılan değerlendirmeler doğrultusunda borçlunun 133.661,27 TL tutarındaki kaçak tahakkuku + 81.811,31 TL. tutarındaki kaçak EK tahakkuku olmak üzere toplam 215.472,58 TL. Sorumlulu- ğunun olabileceği, 987.375,16 TL. - 215.472,58TL= 771.902,58 TL. menfi tespit talebinin olabileceği, …
 
 ## İstanbul BAM 3. HD 2026/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194897000)
 
 Davalı vekili cevap dilekçesinde; 2560 sayılı ... Kanunu madde 23 hükmü gereği, su satışı ve kullanılmış suların uzaklaştırılması ile çevreyi kirletmeyecek tedbirlerin alınması ve aldırılması ile ilgili tarifelerin hangi kriterlere göre saptanacağı ve bu şekilde saptanan bedellerin hangi usul ve esaslara göre tahsil edileceğini belirlemek üzere Tarifeler Yönetmeliği 'nin düzenlendiğini, Yapılan incelemede, IR-... numaralı sözleşmeye ait 19.12.2022 tarihinde abo- nelik yapıldığı, 30 m3'lük teminat bedeli 3 taksit şeklinde fatura edildiğinin görüldüğü, ...
 
@@ -67,6 +75,8 @@ Maddesinde ;"Abonelik teminat bedelleri her bir birim için tarifesindeki birim 
 Her ikisi de aynı gün düzenlenmiş bu faturalardaki farklılığın hukuken her hangi bir haklılığı bulunmadığı aşikardır.” yönündeki beyanı incelendiğinde;Raporda yer verilen tabloya göre, davacı şirkete Temmuz 2023 dönemine ait 2841864096 numaralı faturada su birim fiyatı 43.23 TL/m3 olarak tahakkuk edilmesi gerekirken ilgili faturada 33,25 TL (su) + 16,61 TL (KSUB) = 41.61 TL üzerinden hesap yapılarak davacı şirkete tahakkukta bulunulmadığı yönündeki takdir sayın mahkemeye bırakılmıştır.
 
 ## İstanbul BAM 3. HD 2026/425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194887300)
 
 Davacı vekili dava dilekçesinde özetle ; davacının , davalı şirket ile yaptığı abonelik sözleşmesi neticesi adına kayıtlı olan ... sözleşme no’lu tesisatla uzun süredir enerji kullandığını, faturalarını düzenli olarak ödediğini,ancak müvekkili şirkete gelen davalı çalışanlarının müvekkilinin tesisatında kaçak kullanım olduğu gerekçesiyle 219.506,80-TL'lik fatura tahakkuk ettirdiklerini ve bu fatura borcundan kaynaklı Bakırköy 17.İcra Müdürlüğünün ...
 
@@ -100,12 +110,16 @@ HMK'nun 353/1.a-6 maddesi uyarınca Denizli 2. Asliye Ticaret Mahkemesi 24/06/20
 
 ## İstanbul BAM 3. HD 2026/378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192999900)
+
 Davanın KABULÜ ile; davalı tarafından, davacı aleyhine tanzim olunan ..... sayılı kaçak tespit tutanağı nedeniyle tahakkuk edilen 01.08.2022 son ödeme tarihli 40.122,24 TL tutarlı fatura ile 01.08.2022 son ödeme tarihli 38.750,01 TL tutarlı faturalar nedeniyle davacıdan tahsil edilen 70.292,00 TL’nin 100,00 TL’sine ödeme tarihi olan 04/08/2022 tarihinden itibaren; 70.192,00 TL’sine ıslah tarihi olan 17/12/2024 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya İADESİNE, karar verilmiştir.Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.Davalı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; davacının kaçak elektrik kullandığı hususunun sabit olduğunu, hükme dayanak alınan bilirkişi raporu eksik ve hatalı incelemeye dayalı olarak hazırlandığını, avans faizine hükmedilmesinin hatalı olduğunu ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir.Dava; davalı tarafça tahakkuk ettirilen kaçak elektrik bedelleri nedeniyle menfi tespit ve istirdat taleplerine ilişkindir.Mahkemesince taraf delileri toplanarak bilirkişi incelemesi yaptırılmıştır.Bilirkişi raporunda özetle; "... ....07.2022 Tarihli .....
 Seri Numaralı Kaçak Elektrik Tüketimi Tespit Tutanağı ile ... A.Ş. görevlileri tarafından .... Mah. ... Sokak No:......adresi için ......... Şti. adına .....07.2022 tarihli .... seri numaralı Kaçak Elektrik Tüketimi Tespit Tutanağı düzenlendiğini, bu tutanakta; laboratuvar sonucuna istinaden sayacın hafıza okumalarında yüksek frekans veya sinyal ile uyutularak kayıt yapmasının engellendiğinin tespit edildiği, müdahale sonucunda tarih-saat bilgisinin geride kaldığı ve hafıza pilinin bittiği, sayacın ... seri numaralı ... marka olduğu, Kullanım amacının ticarethane ..... olduğu tespitleri yapıldığını, dosya kapsamında ....07.2022 tarihli Sayaç Değiştirme Tutanağı bulunduğunu, Bu sebeple dava konusu olaya, 42-1. maddenin c bendi ile ilgili hesaplama yöntemlerinin tatbik edilmesi gerektiğini, yönetmeliğin 44. Maddesinin 1-a bendine göre öncelikle tüketimi doğru olarak kaydetmiş olan sayaç değerine göre hesaplama yapılacağı belirtilmiştir fakat müdahale edilmiş sayaç üzerinden elektrik kullanımı yapıldığı için kurulu güç üzerinden hesaplama yapılmasının uygun olacağı değerlendirmesi yapıldığını, tutanakta toplam güç bilgisi bulunmadığını, Dosya kapsamındaki ... A.Ş.
 Perakende Satış Sözleşmesi'nde kurulu gücün 8.35 kw olarak belirtildiğini, Kaçak elektrik hesaplamalarında ticarethaneler için günlük çalışma süresi 8 saat olarak alınacağını, bu bakımdan dava konusu olayda günlük çalışma saati 8 saat olarak alındığını, dosya kapsamındaki Kaçak Tahakkuk Hesap Bülteni incelendiğini, kaçak kullanım süresinin 17.06.2022-07.07.2022 tarihleri arası 20 gün üzerinden hesaplandığının görüldüğünü, 20.07.2022 Tarihli ........ seri numaralı kaçak elektrik tüketimi tespit tutanağı için tüketim bedelinin 3.346,93 TL olarak hesaplandığını, dosya kapsamındaki bilgilerden kaçak elektrik kullanım başlangıç tarihi kesin olarak tespit edilmediği için kaçak elektrik ek tüketim hesabı yapılmadığını..." mütalaa etmiş, ek raporunda ise, "Dosya kapsamına davalı vekili tarafından sunulan 09.01.2024 tarihli dilekçe ekinde ...Merkezi adına düzenlenmiş 23.03.2022 tarihli kaçak elektrik tespit tutanağı sunulmuştur.
 Yönetmelikte üketicinin aynı veya başka bir kullanım yerinde mükerrer kaçak elektrik enerjisi tükettiğinin tespiti edilmesi durumunda, kaçak elektrik enerjisi tüketiminin tespit edildiği tarihte yürürlükte olan ve birinci fıkrada kapsamı belirtilen tarifenin 2 katı göz önüne alınarak hesaplama yapılacağı belirlendiğinden .....07.2022 Tarihli ...... seri numaralı kaçak elektrik tüketimi tespit tutanağı için tüketim bedeli 8.579,95 TL olarak hesaplanmıştır." şeklinde hesaplama yapılmıştır. 30.05.2018 tarihli ''Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği" nde;Kaçak ve Usulsüz Elektrik Enerjisi TüketimiKaçak elektrik enerjisi tüketimi halleri …
 
 ## Sakarya BAM 5. HD 2026/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197571200)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -148,6 +162,8 @@ Dava hukuki niteliği itibariyle davalı şirket tarafından kaçak elektrik kul
 Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıda olup, davalı alacaklı, hukuki ilişkinin (borcun) varlığını usulüne uygun ve süresinde sunduğu delillerle kanıtlamak durumundadır. Dosya kapsamına göre somut olayda; davacı taraf, davalı şirket tarafından kaçak elektrik kullandığından bahisle borç tahakkuk ettirilerek aleyhine haksız olarak icra takibi başlatıldığını, icra takibine konu borçtan dolayı sorumlu olmadığını iddia etmiştir. Davalı taraf ise davacının kaçak elektrik kullandığının ekiplerince tespit edilerek kaçak/usulsüz elektrik kullanım tespit tutanağı tanzim edildiğini, davaya konu borcun bu sebeple tahakkuk ettirildiğini savunmuştur. Bu durumda davacı borçlu, açıkça davaya ve takibe konu borcun varlığını inkar ettiğinden, ispat yükü davalı alacaklıya düşmektedir.
 
 ## Adana BAM 17. HD 2026/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193734400)
 
 Dava; kaçak elektrik kullanımından kaynaklanan faturanın tahsili istemi ile başlatılan ilamsız icra takip dosyası nedeni ile davalı şirkete borçlu olunmadığının tespiti istemine ilişkindir.
 

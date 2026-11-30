@@ -46,6 +46,8 @@ Davacıların İlk Derece Mahkemesi kararına ilişkin istinaf başvurularının
 
 ## İzmir BAM 11. HD 2026/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192454200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı 26/01/2021 tarihli sözleşmesinde belirtilen çek bedelinin 100.000,00 TL, dava konusu takip dosyasının dayanağı olan çek bedelinin ise 102.500,00 TL olduğu, bedel farklılığına yönelik açıklama yapılmadığı, bu hali ile takip dosyasının dayanağı olan çek ile iddiaya konu çekin aynı olmadığı kanaatine varılmakla ispat yükü üzerinde olan davacının kanıtlanamayan davasının reddine karar verilmiştir.
 
 …
@@ -57,6 +59,8 @@ TMK'nun 6. Maddesi gereğince kural olarak, bir vakıadan kendi lehine haklar ç
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191465700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalının kredi borcunu temlik aldığı ....A.Ş'nin Mahkeme'ye hitaben 07.01.2023 tarih ve 2022-74550911 sayılı yazısıyla dava dışı ... Şti'nin ....
 
@@ -76,6 +80,8 @@ Zira bir kambiyo senedine bağlı her çeşit iddiaya karşı ileri sürülen ve
 
 ## İstanbul BAM 3. HD 2026/106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189429000)
+
 Davalı vekili cevap dilekçesinde ;Davacının kullanımında bulunan 6512891000 hizmet numaralı tüketim noktasına ait tesisatta müvekkili şirketin personelleri tarafından yapılan kontrollerde; H/S47676 seri numaralı kaçak elektrik tespit tutanağına ile sayacın gövdesinin arkadan delinerek "S" ve "T" fazlarına ait baskı devreleri üzerinde yer alan ölçüm dirençlerinin söküldüğünü ve sayacın bu fazlarda kayıt yapmadığı hususlarının tespit olunduğunu, söz konusu tutanak doğrultusunda 22.08.2022 son ödeme tarihli, 3722kWh karşılığı 18755.32-TL tutarında kaçak elektrik kullanım faturası ve 22.08.2022 son ödeme tarihli, 122744kWh karşılığı 150785,99-TL tutarında kaçak ek tüketim faturası düzenlendiğini, Yasal mevzuat gereğince davacı hakkında mevzuata uygun biçimde gerekli işlemlerin yapılarak, kullanılan kaçak elektriğin bedeli mevzuat gereği hesaplanarak davacı aleyhine tahakkuk ettirildiğini, bu nedenlerle öncelikle davanın usulden reddine, mahkeme aksi kanaatte ise haksız ve yersiz davanın esastan reddine karar verilmesini istemiştir.
 
 …
@@ -90,6 +96,8 @@ dosya davacısı ... istinafı da yerinde görülmemiştir.Böylece mahkemece ve
 
 ## İzmir BAM 11. HD 2026/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189146900)
+
 Mahkemenin kabulüne göre de, davalı banka tarafından davacıların murisine ve dava dışı kefillere 19.09.2017 tarihli kat ihtarnamesi gönderilerek kat tarihi itibariyle 31.098,95 TL anapara, 10.170,47 TL faiz, 660,50 TL komisyon, 1.082,23 TL KKDF, 360,75 TL BSMV olmak üzere toplam 43.372,96 TL alacağın ödeme tarihine kadar işleyecek %60 temerrüt faizi ile birlikte tebliğ tarihinden itibaren 1 gün içinde ödenmesinin ihtar olunduğu, borcun ödenmemesi üzerine davalı banka tarafından davacılar aleyhine İzmir 14. İcra Müdürlüğünün 2019/3478 Esas sayılı dosyasında 04.03.2019 tarihinde, ipoteğin paraya çevrilmesi yoluyla 43.372,96 TL asıl alacak, 217,83 TL ihtar masrafı, 38.385,07 TL işlemiş faiz olmak üzere toplam 81.975,86 TL üzerinden icra takibi başlatıldığı anlaşılmaktadır.
 İlk derece mahkemesince alınan bilirkişi raporunda, davaya konu tarımsal kredi hesabına yıllık bazda %26,82 akdi ve %60 temerrüt faizi talep edilebileceği, 15.000,00 TL anapara tutarı, 6.314,35 TL akdi faiz (18.08.2016-18.08.2018 dönemi %26,82) ve 315,72 TL BSMV tutarı anaparaya eklenmek suretiyle takibe esas asıl alacak tutarının 21.630,07 TL olduğu, 04.03.2019 takip tarihi itibariyle 21.630,07 TL asıl alacak, 8.758,35 TL temerrüt faizi (18.08.2017-04.03.2019 dönemi %60), 437,92 TL BSMV %5 ve 217,83 TL ihtar tutarı olmak üzere toplam 31.044,17 TL alacak hesaplandığı, ancak takip talebinde BSMV talep edilmemiş olması nedeniyle davalı bankanın takip talebinde toplam 30.606,25 TL alacaklı olduğu yönünde görüş bildirilmiştir. Taraf vekillerinin itirazları üzerine alınan ek raporda, kat ihtarnamesinde ve takip talebinde banka alacağının üç ayrı krediden kaynaklanmakta olduğuna dair açıklama bulunmadığı, cevap dilekçesi ekinde sadece 15.000,00 TL anapara tutarlı tarım kredisine ilişkin belge sunulduğu, ihtiyaç kredisi ve tarım kart kredisine ilişkin belge ve bilgi sunulmadığı, bu nedenle sadece 15.000,00 TL asıl alacak üzerinden hesaplama yapıldığı bildirilmiştir.
 İlk derece mahkemesince bilirkişi asıl ve ek raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir. Ne var ki, gerek 19.09.2017 tarihli kat ihtarnamesinde ve gerekse takip talebinde asıl alacak miktarı 15.000,00 TL ve 6.100,05 TL'lik iki ayrı ihtiyaç kredisi ile 9.998,90 TL tarım kart olmak üzere toplam 31.098,95 TL ana para ve bu tutara eklenen birikmiş faiz, komisyon, kaynak kullanımı destekleme fonu kesintisi ve BSMV tutarı olmak üzere toplam 43.372,96 olarak gösterilmiş olup, mahkemece bilirkişiye gerekirse banka kayıtları üzerinde inceleme yetkisi verilerek, bankanın icra takibine dayanak olarak gösterdiği tüm alacak kalemleri yönünden değerlendirme yapılarak davalı bankanın davacılardan alacaklı olup olmadığı, alacaklı ise tutarı konusunda hüküm kurmaya ve denetime elverişli bilirkişi raporu alınarak sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ve hatalı değerlendirme içeren bilirkişi raporuna dayanılarak hüküm kurulması hatalı olmuştur. Taraf vekillerinin bu yöndeki istinaf sebebi de yerindedir.
@@ -99,6 +107,8 @@ Mahkemenin kabulüne göre de, davalı banka tarafından davacıların murisine 
 İzmir 7. Asliye Ticaret Mahkemesinin 10.01.2023 tarih 2021/742 E. - 2023/11 K. sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2026/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188123200)
 
 Davalı vekili cevap dilekçesinden özetle; Davalı vekili cevap dilekçesinde özetle davacı iddia ve taleplerinin usul ve yasaya aykırı olduğunu, icra takibine konu senedin sebepsiz borç ikrarı niteliği taşıdığını ve davacının borçlu olduğunu, davacının iddia ettiği hususların gerçeği yansıtmadığını, emsal niteliğindeki Yargıtay kararlarını dosyaya sunduklarını, emsal niteliğindeki kararlardan da görüleceği üzere icra takibine konu senedin borçlusunun davacı olduğunu, ödeme yapmaması sebebiyle gerekli işlemler yapıldığını belirterek davanın reddine karar verilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
@@ -111,6 +121,8 @@ Dosya kapsamında toplanan deliller, somut olayın özelliklerine uygun bilirki�
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 18/11/2025 tarih ve 2024/1003 E - 2025/977 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186006500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin kardeşi olan davalı ... tarafından müvekkili ... aleyhine; 06/10/2013 Tanzim Tarihli, 07/02/2022 Vade Tarihli 150.000,00 TL miktarlı, bonoya dayanılarak Kayseri Genel İcra Müdürlüğünün ... E. sayılı dosyası ile, 24/01/2012 Tanzim Tarihli, 07/02/2022 Vade Tarihli 100.000,00-TL miktarlı diğer bonoya dayanılarak Kayseri Genel İcra Müdürlüğünün...Esas sayılı dosyası ile kambiyo senetlerine mahsus yolla iki ayrı icra takibi başlatılmış olup iş bu takipler kesinleşmiş ve müvekkilinin mallarına hacizler işlendiğini, takibe konu senetlerin bir borç senedi olmayıp bankaya kredi borcuna kefalet amacıyla verilmiş bir teminat senedi/hatır senedi hükmünde olduğunu, müvekkilinin takibe konu senetlerden dolayı davalıya hiçbir borcu bulunmadığını belirterek müvekkilinin Kayseri Genel İcra Müdürlüğü'nün ... Esas ve ...
 
@@ -131,6 +143,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 15/09/2025 tarih ve 
 
 ## Sakarya BAM 7. HD 2025/2240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190366600)
+
 Davacı vekilinin dava dilekçesinde özetle; davacı aleyhine davalı tarafından Sakarya 3. İcra Dairesi 2023/3945 esas numaralı dosya ile haksız şekilde icra takibi başlatıldığını, davacı aleyhine başlatılan söz konusu haksız icra takibinde takibe konu edilen 25.000,00 euro bedelli senetten dolayı davacının, davalıya borçlu olmadığını, işletilmiş olan faiz ve talep edilen faiz oranlarının yüksek olduğunu ve itiraz ettiğini, Takibe konu 25.000,00 Euro bedelli 31.03.2023 vade tarihli senet içeriği incelendiğinde senet bedelinin nakten ödendiği yazıldığını; senet metninde bedelin nakden ödendiği yazılı olduğu için ispat yükünün nakden verdiği para karşılığı senet aldığını ileri süren davalı - alacaklıda olduğunu, Sakarya 3.
 
 …
@@ -147,6 +161,8 @@ Bilindiği üzere, kambiyo senetleri soyut borç ikrarı niteliğinde olup, sene
 
 ## Sakarya BAM 7. HD 2025/2219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188197300)
+
 Davalı vekili cevap dilekçesinde özetle; davacının davalı 0010853 Seri numaralı, 15.04.2022 basım tarihli, 456.901,00.-TL bedelli Kuveyt Türk Bankasına ait, 13.10.2022 tarihli çekten dolayı davalı şirkete herhangi bir borcu bulunmadığının tespitini istemiş olduğunu, davalı tarafında bahse konu çekle ilgili Gebze İcra Müdürlüğü'nde 2022/26194 Esas sayı ile takip başlattıklarını, davacı tarafın bu takipten dava dilekçesinde bahsetmediğini, dava konusu çekin ticari borcun ifası olarak alındığını, yine bahse konu çekin teminat çeki olmadığını, davacının iade edeceği hammaddelerin kabülü mümkün olmadığını beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -158,6 +174,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının davalı 0010853 Seri num
 Somut olay yukarıdaki açıklamalar ile birlikte değerlendirilirse; davacının menfi tespit talebine konu ettiği kambiyo senetleri çek olup, az yukarıda detaylandırıldığı üzere çeklerin bedelsiz kaldığını ispat yükü, anılan senetlerin kambiyo senedi olması ve 6102 sayılı yasanın 780/1-b maddesi gereği illetten mücerret olması nazara alındığında davacı borçlu üzerindedir. Davacı borçlu anılan iddiasını 6100 sayılı yasanın 200 ve 201.maddeleri gereği kesin delillerle ispatlaması gerekmektedir.
 
 ## Kayseri BAM 6. HD 2025/2183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180910000)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket arasında ...Mahallesi, ... Cadde, No: ..., ... No: ..., .../ Kayseri adresinde bulunan iş yeri kirasına ilişkin sözleşme 2021 yılının 6. ayında taraflar arasında imzalandığını, davalı ile davacı müvekkili şirket arasında ticari tanışıklık oluştuğunu, yetkilisi olduğu ...Limited Şirketi'nin bir çok yerde maden ocağı sahibi olduğunu, müvekkilinin üretimini yaptığı bazalt cinsli taşları çıkardığını, müvekkili şirketin ise ham olarak çıkarılan işbu taşı işleyip ihracat yaptığını ve ülke içerisinde bir kaç firmaya sattığını, tarafların ticari hayatı devam ederken müvekkili şirketin ihracata konu üretimini yapmış olduğu bazalt cinsli doğaltaşa ilişkin ham madde ihtiyacının karşılanması adına taraflar arasında şifahen anlaşma yapıldığını, müvekkillerden ...
 
@@ -190,6 +208,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle: Bononun tanzim tarihinin,
 Açıklanan nedenlerle dosyadaki belgelere, ilk derece mahkemesi kararının gerekçesine, kararın dayandığı delillerle, takibe konu bono üzerinde limited şirket devri sözleşmesi nedeniyle teminat olarak verildiğine dair kayıt bulunmadığı gibi limited şirket devri sözleşmesinde de bonoya yapılmış bir atıf bulunmamasına, bu durumda davacı tarafça icra takibine konu bononun teminat senedi olduğunun kesin delille ispat edilememesine, mahkemenin ispat yüküne dair tespitinin yerinde olmasına göre ilk derece mahkemesi karar ve gerekçesinin usul ve yasaya uygun olduğu, kanunun olaya uygulanmasında hata edilmediği, ihtilafın doğru tanımlandığı anlaşılmakla; davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2025/1864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184455000)
 
 Menfi tespit davalarında kural olarak davalı alacaklı alacağını ispatla yükümlüdür. Ancak dava ve takip konusu bonolar kambiyo senedi vasfında olup illetten mücerrettir. Bu durumda mahkemece, dava konusu senetlerin kambiyo senedi vasfında olup sebepten mücerret olduğu ve davacının söz konusu senetler nedeniyle borçlu bulunmadığını kesin delille ispat yükü altında bulunduğu gözetilerek, ispat yükü kendisinde bulunan davacının delilleri toplanıp değerlendirilerek, gerektiğinde davacının dava dilekçesinde yemin deliline de dayandığı gözetilerek, son olarak HMK'nun 225 ve devamı maddeleri gereğince yemin deliline dayanıp dayanmayacağı da hatırlatırlarak, sonucuna göre bir karar verilmesi gerekirken, ispat yükünün tayininde yanılgıya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir.
 

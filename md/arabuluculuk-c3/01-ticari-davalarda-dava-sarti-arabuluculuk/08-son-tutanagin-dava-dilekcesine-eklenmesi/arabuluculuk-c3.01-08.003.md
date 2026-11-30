@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/4451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779428100)
+
 Kararın kesinleşmesi üzerine dosyanın gönderildiği asliye ticaret mahkemesince; arabuluculuk başvurusu sonunda anlaşmaya varılamadığına ilişkin son tutanağın dava tarihinden önce düzenlenmediği gerekçesiyle, dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
 
 01/01/2019 tarihinde yürürlüğe giren 7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı TTK'nın 5. maddesinden sonra gelmek üzere "Dava şartı olarak arabuluculuk" başlıklı 5/A maddesinde; "Bu Kanununun 4. üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuğa başvurulması dava şartıdır. " hükmü mevcuttur.
@@ -35,6 +37,8 @@ Yapılan bu açıklamalar ile yasal düzenlemeler ışığında; eldeki davanın
 Buna göre ilk derece mahkemesince; davacı tarafça asliye hukuk mahkemesine dava açılmadan önce arabuluculuğa başvurulmadığı ancak görevsiz mahkeme aşamasında arabuluculuğa başvurularak eksikliğin giderildiği ve görevli mahkeme olan ticaret mahkemesinde esasa girilmeden önce arabuluculuk işleminin tamamlandığı ve usul ekonomisi de gözetildiğinde dava şartının yerine getirildiği kabul edilip işin esasına girilerek hasıl olacak sonucu göre karar verilmesi gerekirken, dava şartı yokluğundan davanın reddine karar verilmiş olması doğru görülmemiştir.
 
 ## Yargıtay 3. HD 2022/2962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751253000)
 
 Adalet Bakanlığının 15/11/2021 tarihli yazısında; mahkemece, dava şartı olan arabuluculuğa başvurulmamış olması dikkate alınarak davanın dava şartı yokluğu nedeniyle reddi gerekirken işin esasına girilmesi, kabule göre de arabulucuk dava şartı yerine getirilmemiş olmasına rağmen hükmün 5 numaralı bendinde davalı taraf aleyhine arabuluculuk bedeline hükmedilmesi doğru bulunmadığı gibi karar tarihi itibariyle yürürlükte olan HMK’nın 186 ıncı maddesi uyarınca taraf vekillerine 28/01/2021 tarihli celsede sözlü yargılamaya geçilip yokluklarında hüküm verilebileceği ihtar edilmeksizin, tahkikata son verilip aynı celse yargılamanın sona erdirilmesinin usul ve kanuna aykırı bulunduğu ileri sürülerek; hükmün, kanun yararına bozulması talep edilmiştir.
 
@@ -52,6 +56,8 @@ Bu itibarla, mahkemece; arabuluculuğa başvurulmamış olması dikkate alınara
 
 ## Yargıtay 3. HD 2021/10586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701707500)
+
 Adalet Bakanlığının 25/06/2021 tarihli yazısında; kaçak elektrik kullanımından doğan alacağa ilişkin itirazın iptali istemli davanın 6102 sayılı Kanun’un 4 üncü maddesinde ve diğer özel kanunlarda sayılan uyuşmazlıklardan olmadığı, ayrıca davalının gerçek kişi olduğu, bu nedenlerle dava konu uyuşmazlığın mutlak veya nispi ticari dava niteliğinde bulunmadığı, davanın ticari dava niteliğinde olmaması nedeniyle 6102 sayılı Kanun gereğince arabuluculuğa başvuru şartının aranmayacağı, asliye hukuk mahkemesinde davanın görülüp sonuçlandırılması gerektiği gözetilmeksizin yazılı şekilde karar verilmesinin usul ve kanuna aykırı bulunduğu ileri sürülerek; hükmün, kanun yararına bozulması talep edilmiştir.
 
 Aynı Kanun’un “Dava şartı olarak arabuluculuk” başlıklı 5/A maddesinin birinci fıkrası;…
@@ -61,6 +67,8 @@ Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılmadığına ilişkin so
 Bu durumda yukarıda yapılan açıklamalar ile somut olaya ilişkin maddi ve hukuki olgular bir arada değerlendirildiğinde; davalının tacir olmadığı ve davanın ticarî dava olarak kabul edilemeyeceği açık olduğuna göre, davanın açılmasından önce arabulucuya başvurulması gerektiğinden bahsedilemez.
 
 ## Yargıtay 3. HD 2021/9906 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719557100)
 
 Davalı; davacının arabuluculuk son tutanağını bir haftalık kesin süre içerisinde sunmadığını, davacıya karşı böyle bir borcun bulunmadığının ticari defterlerle sabit olduğunu belirterek, süresi içerisinde arabuluculuk tutanağının sunulmaması nedeniyle davanın usulden reddine, mahkeme aksi kanaatte ise davanın esastan reddine ve davacı aleyhine kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -75,6 +83,8 @@ Bu açıklamalar ışığında yapılan incelemede; uyuşmazlık, ödünç sözl
 Bu itibarla ilk derece mahkemesince; tarafların sunacağı delillerden ve ilgili Ticaret Odasından davacının işletmesini ticaret siciline tescil ettirerek durumu ilan etmiş olup olmadığı ve vergi dairesinden bilanço esasına göre defter tutup tutmadığı araştırılmak suretiyle davacının tacir olup olmadığı hususu tespit edilerek, zorunlu arabuluculuk hükümlerinin somut olaya uygulanıp uygulanmayacağı belirlendikten sonra sonucuna göre karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde karar verilmesi usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 4. HD 2021/5854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734542300)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesi, "(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.
 
@@ -92,6 +102,8 @@ O halde, mahkemece taraf delilleri toplanıp işin esasına girilerek sonucuna g
 
 ## Yargıtay 17. HD 2021/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665421700)
+
 06.2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiştir.
 
 Hukuk uyuşmazlıklarının arabuluculuk yöntemi ile çözülmesi ihtiyari olmakla birlikte, 6325 sayılı Kanun’da 06.12.2018 tarihli ve 7155 sayılı Kanun ile yapılan değişiklikle, mahkemelerin iş yükünün azaltılması için bazı tür uyuşmazlıklar için mahkemeye başvurmadan önce bir dava şartı olarak “zorunlu arabuluculuk” şartı getirilmiştir. Bu bağlamda aynı kanun ile 6102 sayılı TTK’nın 5/A maddesi ile getirilen düzenlemede, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulması bir dava şartı olarak kabul edilmiştir.
@@ -105,6 +117,8 @@ Dava açılmadan önce arabulucuya hiç başvurulmamış olması dava şartı yo
 Somut olayda davacı vekili tarafından 28.05.2019 tarihinde asliye hukuk mahkemesinde dava açılmış, yargılama devam ederken 12.07.2019 tarihinde arabulucuya başvurulmuş ve tarafların uzlaşmadığına dair 06.08.2019 tarihinde tutanak düzenlenmiştir. İstanbul Anadolu 14.Asliye Hukuk Mahkemesi 2017/539 Esas sayılı dosyasında ticaret mahkemesinin görevli olduğunu belirterek görevsizlik kararı vermiştir. İstanbul 12.Asliye Ticaret Mahkemesi 2020/358 Esas sayılı dosyasında 13.02.2020 tarihinde tensip düzenlemiştir. Elde ki dosyada istisnai olarak görevsiz mahkeme aşamasında bu eksikliğin giderildiği ve görevli mahkeme olan ticaret mahkemesinde davanın esasına girilmeden arabuluculuk işleminin tamamlandığı anlaşıldığından Mahkemece esasa girilerek karar verilmesi gerekirken tekrar davacıdan arabuluculuk Yasası gereklerini "anlaşmazlık tutanağının getirilmesi" istemek Yasanın uygulanmasındaki amacına da uygun düşmeyeceği, somut olayda HMK'nin 115/3. Maddesinde gözönüne alındığında dava şartı yokluğundan red kararı verilmesi doğru görülmemiştir.
 
 ## Yargıtay 19. HD 2020/454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582771200)
 
 Bakırköy 3. Asliye Ticaret Mahkemesi Başkanlığı tarafından İstanbul Bölge Adliye Mahkemesi Başkanlığı’na yazılan 09.12.2019 tarihli ve 2019/755 muhabere sayılı yazıyla; Antalya BAM 11. Hukuk Dairesi’nin 2019/2414 esas, Sakarya BAM 7. Hukuk Dairesi’nin 2019/907 esas, İstanbul BAM 16. Hukuk Dairesi’nin 2019/2568 esas, Konya BAM 6. Hukuk Dairesi’nin 2019/1683 esas, İstanbul BAM 19. Hukuk Dairesi’nin 2019/1734 esas, İstanbul BAM 12. Hukuk Dairesi’nin 2019/1121 esas, Adana BAM 9. Hukuk Dairesi’nin 2019/274 esas, Erzurum BAM 3. Hukuk Dairesi’nin 2019/531 esas ve İstanbul BAM 14. Hukuk Dairesi’nin 2019/521 esas sayıları dosyalarında verilen kesin nitelikteki kararlar arasında ticaret mahkemesinin görev alanına giren menfi tespit davalarında 7155 sayılı kanunla 6102 sayılı TTK’na eklenen 5/A maddesi uyarınca arabuluculuğa başvurunun dava şartı olup olmadığı hususunda çelişki bulunduğu belirtilerek; bu çerçevede uyuşmazlığın giderilmesi ve içtihat birliğinin sağlanmasının gerektiği gerekçesiyle İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulu’nca uyuşmazlığın giderilmesi için Yargıtay’ın ilgili Dairesi’nden karar alınması için gereğinin yapılması talep edilmiştir.
 

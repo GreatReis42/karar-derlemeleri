@@ -161,7 +161,7 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16749400)
 
-Dava konusu dairenin dosyada mevcut protokole göre dava dışı müteahhit Nevzat Akdoğan’ın talimatıyla devredildiği anlaşılmaktadır. Davanın sonucu kendisini de etkileyeceğinden mahkemece öncelikle müteahhit hakkında ayrıca dava açılarak bu dava ile birleştirilmesi ve sonucuna göre karar verilmesi gerekirken bu husus üzerinde durulmadan davanın sonuçlandırılması yerinde görülmediğinden kararın bozulması uygun bulunmuştur...) gerekçesiyle bozularak dosya yerine geri çevrilmekle yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
+Dava konusu dairenin dosyada mevcut protokole göre dava dışı müteahhit ...’ın talimatıyla devredildiği anlaşılmaktadır. Davanın sonucu kendisini de etkileyeceğinden mahkemece öncelikle müteahhit hakkında ayrıca dava açılarak bu dava ile birleştirilmesi ve sonucuna göre karar verilmesi gerekirken bu husus üzerinde durulmadan davanın sonuçlandırılması yerinde görülmediğinden kararın bozulması uygun bulunmuştur...) gerekçesiyle bozularak dosya yerine geri çevrilmekle yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
 
 …
 

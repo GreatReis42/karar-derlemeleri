@@ -20,8 +20,12 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2023/3640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900729900)
+
 Toplu işçi çıkarmanın da geçerli bir nedene dayanması gerekir. 4857 sayılı Kanun'un 29 uncu maddesinde, toplu işçi çıkarmaya konu fesihlerin ekonomik, teknolojik, yapısal ve benzeri işletme, işyeri veya işin gereklerine dayanması yasal bir zorunluluk olarak hükme bağlanmıştır. Bunun anlamı toplu işçi çıkarma kapsamındaki fesihlerde de, işletmesel kararın sonucunda feshin zorunlu ve kaçınılmaz hâle gelip gelmediğinin araştırılmasının gerekmesidir.
 
 ## Yargıtay 22. HD 2017/14887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354095900)
 
 Bu hüküm ile, bireysel fesihlerden farklı olarak, toplu işçi çıkarma, kendine özgü belirli bir usule bağlanmıştır. Madde metninde, ilk olarak toplu işçi çıkarmanın nedensel koşulları, “ekonomik, teknolojik, yapısal ve benzeri işletme, işyeri veya işin gerekleri” şeklinde belirlenmiş; ardından sayısal koşula ilişkin olarak, işyerinde çalışan toplam işçi sayısına göre ne miktarda işçi çıkarmanın toplu işçi çıkarma sayılması gerektiği düzenlenmiştir. Maddenin devamında ise, toplu işçi çıkarmada uyulması gereken prosedüre yer verilmiştir.

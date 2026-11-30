@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2021/11376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728792200)
+
 Bu durumda, hacze konu kimyasal madde hakkında taşınır mal hükümleri uygulanacağından, davacı 3. kişinin, kendisine ait kimyasal maddeye haciz konulmasına ilişkin icra müdürlüğü işleminin iptali ile haczin kaldırılması yönündeki istemi istihkak iddiası niteliğinde olup, istihkak davasının konusunu teşkil eder.
 
 O halde mahkemece, davacı 3. kişinin istemi istihkak davası kapsamında değerlendirilerek, taraf teşkili sağlanmalı, varsa eksik peşin nispi harç ikmal ettirilmeli, tarafların gösterecekleri deliller toplanmalı ve oluşacak sonuca göre karar verilmesi gerekirken istemin şikayet olarak nitelendirilip yazılı şekilde hüküm tesisi isabetsiz olup, kararın bu nedenle bozulmasına karar vermek gerekmiştir.
@@ -29,6 +31,8 @@ O halde mahkemece, davacı 3. kişinin istemi istihkak davası kapsamında değe
 SONUÇ: Davacı 3. kişi vekilinin temyiz itirazlarının kısmen kabulü ile, yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi’nin istinaf talebinin esastan reddine ilişkin 19/03/2021 tarih ve 2019/2263 E. - 2021/709 K. sayılı kararının KALDIRILMASINA ve ... 4. İcra Hukuk Mahkemesi'nin 17/07/2019 tarih ve 2019/462 Esas -2019/387 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2021/9464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700788900)
 
 Takip dosyası incelendiğinde; kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, 19.02.2020 tarihinde yapılan haciz işlemi esnasında üçünci kişi ... İnşaat Makine San. Ve Tic. Ltd. Şti. tarafından mahcuzlar üzerinde istihkak iddiasında bulunulduğu, mahkemece 24/02/2020 tarihli takibin devamı kararı üzerine açılan istihkak davasında da 26/02/2020 tarihli tensip tutanağı ile tedbir talebinin reddine karar verildiği, akabinde 10/03/2020 tarihinde aynı adreste yapılan hacizde şikayet eden üçüncü kişi tarafından dosya borcunun icra dosyasına ihtirazi kayıtla yatırıldığı ve alacaklının talebiyle 11/03/2020 tarihinde alacaklıya ödendiği anlaşılmaktadır. Daha sonra 17/03/2020 tarihinde alacaklıya gönderilen muhtıra ile istihkak davasına bakan İstanbul 24. İcra Hukuk Mahkemesince 13/03/2020 tarihinde verilen ara karar ile üçüncü şahıs tarafından icra dosyasına yatırılan bedelin dava sonuçlanıncaya kadar alacaklı tarafa ödenmemesine karar verildiği gerekçesiyle İİK.'nın 361. maddesi gereğince ödenen paranın iadesi talep edilmiştir.
 
@@ -42,6 +46,8 @@ SONUÇ: Alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerle
 
 ## Yargıtay 12. HD 2021/9337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696887800)
+
 İpoteğin paraya çevrilmesi yoluyla ilamlı icra takibinde şikayetçi 3. kişinin, 5 parsel sayılı taşınmaza ilişkin ihalenin feshi istemi ile icra mahkemesine başvurduğu, İlk Derece Mahkemesi’nce şikayetin aktif husumet yokluğundan reddine karar verildiği, bu hükme karşı şikayetçi tarafından istinaf yoluna başvurulması neticesinde, Bölge Adliye Mahkemesi’nce istinaf başvurusunun esastan reddine hükmedildiği, kararın şikayetçi yanca temyizi üzerine Bölge Adliye Mahkemesi’nce verilen ek karar ile; temyiz harçlarının tamamlatılması konusunda şikayetçiye çıkartılan muhtıra tebliğine rağmen yasal süre içerisinde temyiz harçları tamamlanmadığından HMK’nun 434/3. maddesi gereğince şikayetçinin temyiz isteminden vazgeçmiş sayılmasına karar verildiği, söz konusu ek kararın şikayetçi tarafından temyiz edildiği görülmektedir.
 
 …
@@ -50,11 +56,15 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 
 ## Yargıtay 12. HD 2021/9278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704409000)
+
 Buna göre şikayete konu taşınmaz muhammen bedelin üzerinde ihale edilmişse de; ihalenin feshi davasının zarar unsurunun gerçekleşmemesi nedeniyle usulden reddinin istisnalarından birini oluşturan kıymet takdiri işlemlerinin usulsüzlüğü nedeniyle taşınmazların düşük bedelle ihalesinin yapıldığı ve takdir edilen değerin düşük olduğu iddiasında da bulunulduğu ve mahkemece yapılan yargılamada yeniden keşif ve bilirkişi incelemesi yapılarak bu iddianın esastan değerlendirildiği nazara alınarak ihalenin feshi talebinin reddi ile birlikte ihale bedeli üzerinden para cezasına hükmedilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının reddi ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK' nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK' nun 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin Gaziantep Bölge Adliye Mahkemesi 12.Hukuk Dairesi' nin 24.05.2021 tarih ve 2021/936 E.-2021/1125 K. sayılı kararının KALDIRILMASINA ve Malatya 1. İcra Hukuk Mahkemesi’ nin 18.03.2021 tarih ve 2021/35 Esas- 2021/148 K. sayılı kararının resen BOZULMASINA …
 
 ## Yargıtay 12. HD 2021/9181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699452900)
 
 Şikayetçi borçlunun, ihalenin feshi istemi ile icra mahkemesine başvurduğu; mahkemece, şikayetin esası incelenmek suretiyle reddedildiği, kararın borçlu tarafından temyiz edilmesi üzerine Dairemizin 01/12/2016 tarih ve 2016/18652 E.- 2016/24672 K. sayılı kararı ile; "... 13. İcra Hukuk Mahkemesi'nin 08.01.2014 tarih ve 2013/1252 E. - 2014/38 K. sayılı kararı ile yetkisizlik kararı verildiği, İİK’nun 134/4. maddesi hükmüne göre verildiği anda kesin olan bu karara ilişkin olarak, yetkili mahkemeye gönderme talebinde bulunma süresinin kararın verildiği 08.01.2014 tarihinden itibaren başlayacağı, şikayetçi vekilinin ise, yetkisizlik kararı tarihinden itibaren yasada öngörülen iki haftalık yasal süre dolduktan sonra 07.04.2014 tarihinde gönderme talebinde bulunduğu anlaşıldığından, davanın açılmamış sayılmasına karar verilmesi gerektiği" gerekçesiyle bozulduğu, mahkemece Dairemizin bozma kararına uyularak davanın açılmamış sayılmasına karar verildiği görülmektedir.
 
@@ -63,6 +73,8 @@ SONUÇ : Borçlunun temyiz itirazlarının reddi ile yukarıda yazılı nedenler
 SONUÇ: Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA)
 
 ## Yargıtay 12. HD 2021/8598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699458900)
 
 Borçlu şirket ile 3. kişi ...’nın, 18 Parsel sayılı taşınmaza ilişkin ihalenin feshi istemiyle icra mahkemesine başvurdukları, İlk Derece Mahkemesi’nce; borçlu şirkete yapılan satış ilanı tebligatının usulüne uygun olduğu tespit edildikten sonra ihale bedelinin İİK’nun 129. maddesine uygun olmadığı gerekçesiyle şikayetin tümden kabulüne ve ihalenin feshine hükmedildiği, alacaklı yanca istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesi’nce, şikayetçilerden ...’nın ihalenin feshini istemekte aktif husumet ehliyeti bulunmadığı belirtilerek mahkeme kararının kaldırılmasına ve yerine; şikayetçi 3. kişi yönünden davanın aktif husumet ehliyeti yokluğundan reddine, borçlu şirket yönünden ise İlk Derece Mahkemesi’nin gerekçesinin yerinde olduğuna işaret edilerek, İİK’nun 129. maddesi gereğince şikayetin kabulü ile ihalenin feshine karar verildiği, kararın alacaklıca temyiz edildiği görülmektedir.
 
@@ -74,11 +86,15 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile, Adana Bölge Adliye Ma
 
 ## Yargıtay 12. HD 2021/7758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699472700)
+
 İİK'nun 134/2. maddesi uyarınca ihalenin feshi talebinin reddine karar verilmesi halinde mahkeme davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Somut olayda şikayetin esasa ilişkin nedenlerle reddine karar verildiği anlaşılmakla, yasanın bu hükmü, taşınır ve taşınmaz satışlarını kapsayan emredici nitelikte bir düzenleme olup kamu düzenine ilişkin olduğundan mahkemece resen gözetilmelidir. Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 esas sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma ilkesi nazara alınamayacağından, mahkemece ihalenin feshi istemi reddedilen borçlu aleyhine para cezasına hükmedilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Şikayetçi borçlunun temyiz itirazlarının reddi ile İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 25.02.2021 tarih, 2020/1131 E. - 2021/639 K. sayılı kararının yukarıda yazılı kamu düzeni nedeniyle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2021/7381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696474400)
 
 Şikayetin reddine ilişkin ilk kararın Dairemizin 12.06.2017 tarih ve 2017/3914-9098 E-K. sayılı ilamı ile hükmün 6100 sayılı HMK'nun 297/1-b maddesi ile aynı maddenin 2. fıkrasına aykırılık teşkil ettiği gerekçesi ile bozulduğu, mahkemece bozma ilamına uyulmasına karar verildiği halde şikayet dilekçesinde ileri sürülen fesih nedenleri incelenmeksizin kıymet takdir raporunun borçlu şirket vekili yerine borçlu şirkete tebliğ edilmesinin usulsüz olduğu gerekçesi ile ihalenin feshine karar verildiği, alacaklının temyiz başvurusu üzerine Dairemizin 22.01.2019 tarih ve 2019/12802 E. 2019/737 K. sayılı ilamı ile müflis borçluya satış ilanı tebliği zorunluluğunun bulunmadığı, kıymet takdiri raporu tebliğinin usulsüz olduğunun ilgilisince ileri sürülmediği ancak şikayetçinin ihalenin feshi davası açmakta hukuki yararının bulunduğu gerekçesiyle şikayet dilekçesinde ileri sürülen diğer iddiaların tek tek tartışılarak sonucuna göre karar verilmek üzere kararın yeniden bozulduğu, mahkemece son olarak bozmaya uyulmasına karar verildiği halde yine şikayet
 
@@ -90,11 +106,15 @@ SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 ## Yargıtay 12. HD 2021/6490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668348000)
+
 İİK'nun 134. maddesinin ikinci fıkrasının son cümlesinde; işin esasına girilmeden ihalenin feshi talebinin reddi halinde, şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir. Buna rağmen Bölge Adliye Mahkemesince, şikayetçi aleyhine ihale bedelleri olan 3.175.000-TL'nin %10’u olan 317.500-TL oranında para cezasına hükmolunması isabetsiz olup bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Bölge Adliye Mahkemesi kararının düzeltilerek onanması gerekmiştir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi’nin 28.01.2021 tarih ve 2020/1964 E. - 2021/154 K sayılı kararının hüküm bölümünün 3. fıkrasında yer alan; “İhale bedeli olan 3.175.000,00 TL'nin %10'u oranında (317.500,00 TL) para cezasının şikayetçi borçludan alınarak Hazineye gelir kaydına” kısmının karar metninden silinerek tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2021/6224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665897300)
 
 Borçlu şirketin 27.3.2019 havale tarihli şikayet dilekçesinin incelenmesinde; borçlu şirkete yapılan satış ilanı tebliğ usulsüzlüğünün açıkça fesih nedeni olarak ileri sürülmediği, sadece satış ilanının taşınmazların hissedarlarının tümüne ve yasada belirtilen kişilere usulüne uygun tebliğ edilmediğinin iddia edildiği, borçlu şirket adına çıkartılan ilan tebligatının usulsüz olduğunun ilk kez 18.11.2019 tarihli beyan dilekçesi ile ileri sürüldüğü, tebligatın neden usulsüz olduğuna ilişkin açıklamanın ise 24.02.2020 tarihli beyan dilekçesi ile yapıldığı anlaşılmaktadır. Bu durumda, 18.11.2019 ve 24.02.2020 tarihli beyan dilekçeleri, 7 günlük ihalenin feshi şikayet süresi içerisinde olmadığından mahkemece değerlendirilemeyeceğinin kabulü gerekmekte olup, Bölge Adliye Mahkemesi'nce, yanılgılı değerlendirme ile borçlu şirkete yapılan satış ilanı tebligatının usulsüz olduğu gerekçe gösterilerek ihalenin feshi yönünde hüküm tesisi doğru bulunmamıştır.
 
@@ -103,6 +123,8 @@ Borçlu şirketin 27.3.2019 havale tarihli şikayet dilekçesinin incelenmesinde
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nin 19.3.2021 tarih ve 2021/344 E.- 2021/445 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2021/5557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666000400)
 
 Muris ..’nın satış kararının verildiği 19.11.2019 tarihinden önce vefat etmesi nedeni ile Av ... ile olan vekalet sözleşmesi kendiliğinden sona erdiğinden ve şikayetçi mirasçıların şikayet dilekçesi ekinde yer alan ... 3. Noterliği 13538 yevmiye no 18.11.2019 tarihli Av. ...’e verilen vekaletnameyi icra takip dosyasına sunmadıkları,vekaletname ibrazı ile birlikte takip dosyasında başka bir işlem yapılmadığı ve takiple alakalı bır ilamın da (satışın durdurulması,kıymet takdir raporuna itiraz vs) dosyada bulunmadığı anlaşıldığından, şikayetçi mirasçıların takipte Av ... tarafından temsil edildiklerinin kabulü mümkün değildir.
 
@@ -114,6 +136,8 @@ SONUÇ: Şikayetçilerin temyiz itirazlarının kabulü ile, ... Bölge Adliye M
 
 ## Yargıtay 12. HD 2021/4249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656656600)
+
 İİK'nin 80. ve müteakip maddeleri uyarınca icra müdürü, borçlunun gösterilen adresinde talep üzerine gerektiğinde kilitli yerlerin (ev ya da işyeri kapısı) çilingir vasıtasıyla açtırılması suretiyle haciz işlemini yapmak zorundadır. Bir başka anlatımla, anılan yasal düzenlemelerde, icra müdürüne alacaklının haciz isteminin yerine getirilip getirilmemesi konusunda takdir yetkisi tanınmamıştır. Bu durumda icra memuru haczi ve gerektiğinde evrak araştırmasını yapmak durumda olup, haciz yapılan yerde 3. kişi bulunduğu ve istihkak iddia edildiği takdirde, icra müdürü tarafından beyanlar zapta geçirilip, İİK'nin 96. ve bunu izleyen maddelerdeki prosedürün uygulanması gerekmektedir.
 
 Somut olayda, icra memurunun gösterilen adreste haciz işlemini gerçekleştirdiği, adreste hazır bulunan kişinin; bu adresten borçlu şirketin daha evvel ayrıldığını, işyerini kendilerinin kiraladıklarını, farklı bir şirket olduklarını ve adreste bulunan malların kendilerine ait olduğunu belirterek istihkak iddiasında bulunduğu, alacaklı vekilinin haciz mahallinde kapalı yerlerin açılarak evrak araştırması yapılmasını talep ettiği ancak icra memurunun gerekçe göstermeden talebin reddine karar verdiği görülmektedir. İİK’nin 80. maddesi borçluyu hedef almakta olup, yapılan işlemler borçlu hakkında gerçekleştirilmiştir. Yukarıda da belirtildiği gibi eğer 3. kişi haciz yapılan yerin borçluya ait olmadığı iddiasında ise icra müdürü tarafından iddialar zapta geçirilerek, İİK'nin 96. ve bunu izleyen maddelerdeki prosedür uygulanmalıdır. İcra müdürünce İİK’nin 96. ve 99. maddelerine göre işlem yapılıp yapılmayacağı hususu ancak evrak araştırması sonucunda netleşmektedir. Gerek İİK’nin 96. ve 99. maddelerine ilişkin şikayet ve gerekse istihkak iddiası ayrı bir dava konusu olduğundan hali hazırda borçluya ait olduğu iddia edilen yerde evrak araştırması …
@@ -124,6 +148,8 @@ SONUÇ : Alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerl
 
 ## Yargıtay 12. HD 2021/3202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653279900)
+
 Yukarıda yer verilen mevzuat hükümleri ile birlikte yapılan açıklamalar değerlendirildiğinde; davanın geri alınması müessesinin niteliği gereği, ihalenin feshi şikayetinde uygulanmasının önünde engel olmadığı anlaşılmaktadır. Kaldı ki; Dairemiz yerleşik uygulamalarına göre şikayet niteliğinde olmasına rağmen ihalenin feshi talebinde davadan feragat, davayı kabul müesseseleri de uygulanmaktadır.
 
 …
@@ -131,6 +157,8 @@ Yukarıda yer verilen mevzuat hükümleri ile birlikte yapılan açıklamalar de
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi’nin 29/01/2021 tarih ve 2020/1763 E. - 2020/2142 K. sayılı ek kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2021/2189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653258300)
 
 O halde, İlk Derece Mahkemesince; şikayetin kısmen kabulü ile 29-36-42-27-34-39-38-26-13-20-8-6-3-17-23-31-22-10-11-15-45-16-4-1 numaralı bağımsız bölümlere ilişkin ihalelerin feshine karar verilmesi gerekirken, anılan taşınmazlarla ilgili istemin de reddi yönünde hüküm tesisi ve Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddi isabetsizdir.
 
@@ -140,11 +168,15 @@ SONUÇ : Borçlunun temyiz isteminin kısmen kabulü ile yukarıda yazılı nede
 
 ## Yargıtay 12. HD 2020/11109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623823900)
+
 İİK'nun 134. maddesinin ikinci fıkrasının son cümlesine göre; işin esasına girilmeden ihalenin feshi talebinin reddi halinde, davacının para cezasına mahkûm edilemeyeceği öngörülmektedir. Bu durumda, şikayetçi ...'ün ihalenin feshi isteminin, süre aşımı nedeniyle ve işin esasına girilmeden reddine karar verildiğinden aleyhine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
 
 SONUÇ: Şikayetçi-borçlunun temyiz itirazlarının kısmen kabulü ile Küçükçekmece İcra Hukuk Mahkemesi'nin 22.5.2002 tarih ve 2001/225 E. - 2002/559 K. sayılı kararının hüküm bölümünün para cezasıyla ilgili 2. bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2020/9800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620722200)
 
 Şikayetçi borçlunun, sair sebepler yanında satış ilanı tebliğinin usulsüz olduğunu ileri sürerek ihalenin feshi istemiyle icra mahkemesine başvurduğu, ilk derece mahkemesi tarafından şikayetin reddi ile % 10 para cezasına hükmedildiği, borçlu vekili tarafından ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi gereğince esastan reddine karar verildiği, karara karşı borçlu vekilinin temyiz yoluna başvurusu üzerine; bölge adliye mahkemesince; “HMK’nın 366 maddesi yollamasıyla HMK 343-349 maddeleri gereğince 267,80 TL temyiz yoluna başvurma harcı, 54,40 TL temyiz maktu karar harcının yatırılmadığı anlaşıldığından iş bu tebligatın tebliğ tarihinden itibaren bir haftalık kesin süre içinde tamamlanması aksi halde temyiz talebinden vazgeçmiş sayılacağına karar verileceği hususu ihtar ve tebliğ olunur.” ihtarınının tebligat mazbatasına yazılmak suretiyle tebliğ edildiği, ancak borçlu yanca gider avansının süresinde yatırılmadığından bahisle temyiz başvurusunun yapılmamış sayılmasına dair ek karar verildiği, ek karara karşı borçlu vekilinin temyiz yoluna başvurduğu anlaşılmaktadır.
 
@@ -153,6 +185,8 @@ SONUÇ: Şikayetçi-borçlunun temyiz itirazlarının kısmen kabulü ile Küç�
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 370. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2020/9022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614594200)
 
 Mahkemece, Dairemizin 22.12.2016 tarih ve 2016/31672 E. - 2016/25863 K. sayılı bozma ilamı gereğince, şikayete konu her bir taşınmaz yönünden ihale bedelinin, İİK’nun 129. maddesindeki koşulları karşılayıp karşılamadığı değerlendirilerek, şikayetin kısmen kabulü ile 153 Ada - 3 Parsel sayılı taşınmaz yönünden ihalenin feshine, diğer taşınmazlar yönünden istemin reddine karar verilmiş ise de; şikayete konu taşınmazlardan 142 Ada - 1 Parsel sayılı olanın satış bedelinin de taşınmaz için tahmin edilmiş olan kıymetin % 50'si ve paraya çevirme ve paylaştırma masraflarını karşılamadığı görülmektedir. Bu nedenle mahkeme kararının 142 Ada - 1 Parsel sayılı taşınmaza hasren bozulması gerekmiştir.
 
@@ -164,6 +198,8 @@ SONUÇ : Şikayetçi borçlunun temyiz itirazlarının kısmen kabulü ile mahke
 
 ## Yargıtay 12. HD 2020/8398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614681000)
+
 Satış dosyasının incelenmesinde; ortaklığın giderilmesi sureti ile 22.10.2018 tarihinde yapılan ihalede hissedarlardan şikayetçi ...’in en yüksek pey sürerek taşınmazı satın aldığı, ihale bedelini yatırmaması üzerine 2. en yüksek pey sürene muhtıra tebliğ edildiği, kabul edilmemesi üzerine İİK’nın 133. maddesine göre yapılan ihale öncesi, satış memurluğunca şikayetçinin kötüniyet ve suistimalinin önlenmesi açısından ihalede teklif ettiği miktar uyarınca peşin para veya banka teminat mektubu sunması halinde ihaleye girmesi yönünde karar verildiği görülmektedir.
 
 İcra dairesi süresinde satış bedelini ödemediği için ihalenin feshine sebebiyet veren ilk ihale alıcısının tamamlayıcı ihaleye katılmamasına karar verebileceği gibi adı geçenin ihaleye peşin para ile girebileceğine de karar verebilir. İcra dairesi, ilk ihale alcısının, peşin para veya teminatla ihaleye katılmasına karar verirse; bunun bu ihaleye katılabilmesi için teminat göstermesi gerekir. Çünkü birinci alıcının, daha önceki ihalenin feshine sebebiyet verdiği gözetildiğinde İİK’nun 133/2. maddesi gereğince iki ihale arasındaki farktan sorumlu olacağından teminat talep edilmesine dair 08.01.2019 tarihli satış memuru kararında usul ve yasaya aykırılık bulunmayıp ihalenin usulüne uygun olduğu anlaşılmıştır.
@@ -173,6 +209,8 @@ Satış dosyasının incelenmesinde; ortaklığın giderilmesi sureti ile 22.10.
 SONUÇ : Davalının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin 02/04/2020 tarih ve 2019/1374 E. - 2020/578 K. sayılı istinaf talebinin reddine ilişkin kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nun 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nun 373/1. maddesi uyarınca KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2020/8262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610151400)
 
 Diğer taraftan, İİK'nun 129/1. maddesinde de; “Birinci ve ikinci ihale icra memuru tarafından, ilanda belirlenen yer, gün ve saatte, elektronik ortamda verilen en yüksek teklif üzerinden başlatılır. Taşınmaz üç defa bağırıldıktan sonra, elektronik ortamda verilen en yüksek teklif de değerlendirilerek, en çok artırana ihale edilir” düzenlemesi mevcuttur.
 
@@ -184,6 +222,8 @@ SONUÇ : Şikayetçi 3. kişinin sair temyiz itirazlarının bu aşamada incelen
 
 ## Yargıtay 12. HD 2020/7897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604344900)
+
 Şikayetçi borçlunun icra mahkemesine başvurusunda, İİK'nun 133. maddesine göre yapılan ihalenin feshini talep ettiği, mahkemece işin esası incelenerek istemin reddine ve şikayetçi borçlunun para cezası ile mahkûmiyetine hükmedildiği, borçlu tarafından ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu ve Bölge Adliye Mahkemesi’nce borçlunun istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu yanca temyiz edildiği, Bölge Adliye Mahkemesi’nin ek kararı ile muhtıra gereğince ödenmesi gereken temyiz posta masrafının süresinde ödenmediğinden bahisle temyiz başvurusunun yapılmamış sayılmasına karar verildiği, borçlu tarafından ek kararın da temyiz edildiği görülmektedir.
 
 …
@@ -192,6 +232,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye
 
 ## Yargıtay 12. HD 2020/7749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598816200)
+
 Yerleşik Yargıtay uygulamasına göre, satış bedelinin, muhammen bedelin üzerinde olması halinde, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir. Bu durumda, şikayetçinin ihalenin feshini istemekte hukuki yararları yoktur. Ancak İİK'nun 134. maddesinin ikinci fıkrasının son cümlesinde işin esasına girilmeden ihalenin feshi talebinin reddi halinde şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir.
 
 Somut olayda 192 parselin muhammen bedeli 28.500 TL olup ihale bedelinin 33.000 TL olduğu dolayısıyla bu taşınmaz için şikayetçinin ihalenin feshi isteminin zarar unsuru yokluğu nedeniyle ve işin esasına girilmeden reddi gerektiğinden, mahkemece, aleyhine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
@@ -199,6 +241,8 @@ Somut olayda 192 parselin muhammen bedeli 28.500 TL olup ihale bedelinin 33.000 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi’ nin 13.09.2019 tarih ve 2018/2344 E., 2019/1501 K. sayılı kararının hüküm bölümünün 1. fıkrasının 3 nolu bendinde yer alan; "...ihale bedellerinin toplamı olan 172.500 TL nin %10'u oranında 17.250 para cezası...” kısmının hüküm fıkrasından silinerek çıkartılmasına yerine “...ihale bedellerinin toplamı olan 139.500 TL nin %10'u oranında 13.950 para cezası...” ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2020/5869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615586000)
 
 Dava, yolsuz tescil hukuksal nedenine dayalı tapu iptali-tescil isteğine ilişkindir.
 
@@ -217,6 +261,8 @@ Mahkemece, ortaklığın giderilmesi ve satış dosyalarındaki işlemlerin usul
 Asıl ve birleşen davanın davacılarının yerinde bulunan temyiz itirazlarının kabulüyle, hükmün (6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla) 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 1. HD 2020/4339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600929100)
 
 Dava, yolsuz tescil hukuksal nedenine dayalı tapu iptali ve tescil; olmadığı taktirde bedel isteğine ilişkindir.
 

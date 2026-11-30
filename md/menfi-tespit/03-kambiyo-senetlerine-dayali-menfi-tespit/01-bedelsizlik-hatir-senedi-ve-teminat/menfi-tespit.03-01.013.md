@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2024/1967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099418800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda;
 ATK'dan alınan raporda dava konusu olan 250.000-TL ve 450.000-TL bedelli senetler üzerindeki imza muris ...'na ait olduğunun tespit edildiği, alınan bu raporun yeterli görüldüğü, davacı taraf, murisin senet tarihlerinde davalıdan borç para almasını gerektirir bir durum olmadığı yönünde beyanlarda bulunarak senetlerin muvazaalı şekilde düzenlendiğini iddia etmişse de, muris ...'na adına olan bankalarda bulunan hesaplarındaki yüklü miktarda para giriş çıkışlarının, kendisine vasi tayin edilmiş durumda bulunan murisin hangi işlem ve faaliyetleri dolayısıyla gerçekleştiğinin ortaya konulamamış olması, bu miktardaki para giriş çıkışlarının sadece murisin ailesinin ve eşinin durumunun iyi olduğu iddiası ile açıklanamayacağı, davacı tarafın bu iddiaları, murise ait hesaplardaki para giriş çıkışları, davalı hesaplarından muris hesaplarına karşılıklı yapılan işlemler, davalı tarafın paraların kendisine ait olduğu yönündeki beyanları, davacının ödeme emri tebliğ edildikten sonra icra takibine itirazda bulunmadığı ve takip kesinleştiği hususları ile birlikte bütün halinde değerlendirildiğinde, davacının dava konusu senetlerin düzenlenmesi ve takibe konulmasında muvazaa olduğuna yönelik
 iddialarını ispatlayamadığı, dava dilekçesinde yemin deliline de dayanmadığı gerekçesiyle, ispatlanamayan davanın reddine karar verilmiştir.
@@ -39,6 +41,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 13. HD 2024/1870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093350900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 18/02/2022 tarih ve 2021/627 Esas - 2022/149 Karar sayılı kararında; "....Davacı vekili, davacı aleyhine başlatılan bonoya dayalı takipte bononun teminat olarak verildiğini ve ayrıca bono nedeniyle kısmi ödeme yapıldığını iddia etmiş olup davalı vekilince davacının takipte borcu kabul ettiğini ve iddianın yerinde olmayıp davanın yersiz olduğunu savunmuştur. Davalı dava konusu bonoda lehtar konumunda olup davacı keşidecidir.
 
 …
@@ -55,6 +59,8 @@ sebebi yerinde bulunmuştur. (Yargıtay 11.
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; Tekirdağ Asliye Ticaret Mahkemesi'nin 18/02/2022 tarih ve 2021/627 Esas - 2022/149 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/1709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074862200)
 
 Noterliği'nin .... yevmiye numaralı ihtarnamesi ile beyan ettiklerini ve davalı şirketin bu durum karşısında sözleşmeyi yeniden düzenlemek ya da vadeleri ertelemek yerine Beşiktaş .....
 Noterliği'nin .... yevmiye numarası ile ihtarnameye karşı cevap vererek sözleşmeyi yeniden düzenlemek ya da vadeleri ertelemek gibi bir durumun söz konusu olmadığını, kendilerini kapsamadığını beyan ettiğini ve daha sonrasında da sözleşmeyi tek taraflı feshettiklerini, davalı şirketin sözleşmede belirtilen kira bedelinin zamanında ödenmemesi gerekçesiyle sözleşmeyi tek taraflı feshettiğini ve müvekkili ...'un finansal kiralamaya konu olan malı teslim ettikten sonra davalı şirketin sözleşmeye devam ediyormuş gibi ayrıca finansal kiralama sözleşmesinde verilen bonolar nedeniyle 06.05.2019 tarihinde davacı müvekkillerine karşı....sayılı dosyası ile kambiyo senetlerine mahsus icra takibi başlatıldığını, takibin dayanağı olarak her biri 11.12.2015 düzenleme tarihli ve 2.637 Euro bedelli olan ve vade tarihlerinin 11.01.2019, 11.02.2019, 11.03.2019, 11.04.2019, 10.05.2019, 11.06.2019, 11.07.2019, 09.08.2019, 11.09.2019, 11.10.2019 ve 11.11.2019 olan toplamda 11 bonoyu gösterdiğini, davacı müvekkillerinin herhangi bir borcununu bulunmadığını, bononun genel olarak kayıtsız şartsız ödeme vaadini içerdiğini ve davalı şirket tarafından kira sözleşmesi bitmesine rağmen ve özellikle taraflar
@@ -83,6 +89,8 @@ Somut olayda davacılar dava konusu bono bedellerine karşılık davalıya otel 
 
 ## İstanbul BAM 43. HD 2024/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089385900)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "Mahkemenin 2024/233 D.İş sayılı kararı ile dava konusu 24/04/2023 düzenleme, 24/04/2023 ödeme tarihli 500.000-USD bedelli bono aslına dayalı olarak ihtiyati haciz talep eden alacaklı lehine ve borçlu aleyhine alacağını alabilmesi için ihtiyati haciz kararı verilmiştir.
 
 …
@@ -94,6 +102,8 @@ Maddesinde ise, Mahkemenin, gösterilen sebeplere hasren tetkikat yaparak itiraz
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083636700)
 
 …
 
@@ -109,6 +119,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Asıl ve birleşen davada davacı vek
 
 ## İstanbul BAM 14. HD 2024/1509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086626400)
+
 28.03.2018 tarihli ve 2017/12-1140 E., 2018/563 K. sayılı ile 11.02.2020 tarihli ve 2017/12-743 E., 2020/129 K. kararlarında da vurgulandığı üzere, bononun teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin ya bononun önündeki veya arkasındaki yazılar veya ayrı bir belge ile teminat senedi olduğunun kanıtlanması gerekir. Bononun sözleşmenin teminatı olarak verildiği iddiası kişisel def'i olup, TTK’nın 778/a bendinin göndermesi ile uygulanması gereken TTK’nın 687. maddesinin 1. fıkrası uyarınca kişisel defiler temel ilişkinin tarafları arasında ileri sürülebilir. Senedin üçüncü kişiye ciro veya teslim yolu ile devredilmesi hâlinde bu definin iyi niyetli üçüncü kişilere karşı ileri sürülmesi mümkün değildir. Eldeki davada davacılar vekili, takibe konu edilen senedin bedelsiz kaldığını ileri sürerek menfi tespit talebinde bulunmuştur. Senedin teminat senedi olmadığı, arsa satımı karşılığında ifa amacıyla verildiği, davacı beyanı ile cevap dilekçesinin 3. maddesindeki açıklamalardan anlaşılmaktadır.
 Davalı vekili, ...'nın arsa parasının ödenmemesine rağmen bu kişiden ibra alındığını, müvekkilinin de arsa sahiplerini temsil ettiğinden ...'ya isabet eden bir kısım paranın, müvekkiline yatırılan paradan ödendiğini, bu nedenle senedin 33.000,00 TL'lik kısmı yönünden takip başlatıldığını savunmuştur. Bu durumda bononun arsa bedelinin tahsili amacıyla verildiği anlaşılmaktadır. Uyuşmazlık, arsa bedelinin tamamının davacılar tarafından ödenip ödenmediğine ilişkindir. Davalı ...'nın bir kısım parasının kendisi tarafından ödendiğini savunmaktadır. Davacılar ise tüm ödemenin kendilerince yapıldığını ve ibraname aldığını ileri sürmektedirler. Dosya içerisinde bulunan ibranamede davacılardan ...'e satılan arsa bedelinin alındığı kabul edilmiştir. Ayrıca ... ve ... tarafından da ibraname verilmiştir. Cevap dilekçesindeki açıklamalara göre uyuşmazlığın sadece ...'nın bir kısım satım bedelinden kaynaklanması nedeniyle ...'nın kısıtlanmasına ilişkin bir değerlendirme yapılmasına gerek görülmemiştir.
 
@@ -117,6 +129,8 @@ Davalı vekili, ...'nın arsa parasının ödenmemesine rağmen bu kişiden ibra
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2024/1354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075560900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; ...bank ...Şubesine ait 30/07/2018 keşide tarihli, ... nolu 40.000,00 TL bedelli çekin rıza dışı kaybolması nedeniyle davalı ... A.Ş.'nden istirdatı ve işbu çek yönünden davacıların davalılara borçlu olmadığının tespiti talebine ilişkindir.
 
@@ -131,6 +145,8 @@ Açıklanan bu gerekçelerle, HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca 
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca dosya üzerinden yapılan inceleme sonucunda, davacılar vekillerinin istinaf başvuru nedenleri yerinde görülmemekle birlikte, davacı ...'in aktif husumet ehliyetinin bulunmaması, davalılar ... ve ... şirketlerinin pasif husumet ehliyetlerinin olmaması nedeniyle ilk derece mahkemesinin istinafa konu kararının resen düzeltilmesi gerektiğinden, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İzmir BAM 11. HD 2024/1213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044788600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, ceza davası kaspsamında bononun davacıdan tehdit ve hile ile alındığına dair delil bulunmadığı gibi unsurları itibariyle geçerli bir bono olduğunun gerekçe yapılarak ...’in üzerine atılı nitelikli dolandırıcılıktan dolayı beraatine karar verildiği, ancak ceza dosyasında mevcut sanık savunmalarında, bononun sanığın işlettiği... isimli işyerine ortak olmak amacıyla senedin alındığı beyan edilmiş olduğu, bu savunma ve dosya kapsamından anlaşıldığı üzere bononun davalıya iş yeri ortaklığı (adi ortaklık) için verildiği, ancak adi ortaklık gerçekleşmediğinden bononun karşılıksız kaldığı, bonodan dolayı davacının davalıya borcu bulunmadığı, belirtilerek; davanın kabulüne karar verilmiştir.
 

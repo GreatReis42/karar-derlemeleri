@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2022/1306 E., 2025/3931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190796000)
+
 Dosyanın incelenmesinden; davacı ...'nun, 27/01/2002 tarihinde yüksekten düşme, sağ kol dirsek kırığı nedeniyle Manisa Devlet Hastanesine götürüldüğü, yapılan muayenesinin ardından sağ kolunda "humeris kırığı" teşhisi konulan davacının ortopedi servisine yatışının yapıldığı, davacıya 04/02/2002 tarihinde cerrahi operasyon yapıldığı, operasyon sonrası 11/02/2002 tarihinde taburcu edilen davacının sağ dirseğinde ve sağ elinde hareket kısıtlılığı meydana geldiği, uygulanan tedaviye cevap vermemesi üzerine Dokuz Eylül Üniversitesi Tıp Fakültesi Hastanesine sevk edilen davacıya ilk önce fizik tedavi önerildiği, sağ kolunda ve elinde oluşan hareket kısıtlılığının giderilememesi üzerine iki kez cerrahi operasyon yapıldığı, bu arada sağlık hizmetini sunan doktor hakkında ...Asliye Ceza Mahkemesinin E:... sayılı dosyası (bozmadan sonrası E:... sayılı esasa kaydedilen) ile yapılan yargılama neticesinde ceza kovuşturmasının zamanaşımı nedeniyle düşürülmesine karar verildiği, adli yargıda doktor aleyhine açılan tazminat davasında zararın kamu idaresinin hizmet kusurundan kaynaklandığı, davanın kamu idaresi aleyhine açılması gerektiği gerekçesiyle davanın husumet yokluğu sebebiyle reddine karar
 verildiği, redde ilişkin Asliye Hukuk Mahkemesi kararının 20/01/2016 tarihinde kesinleşmesinin ardından yapılan 14/03/2016 tarihli maddi ve manevi tazminat talepli başvurunun zımnen reddi üzerine, davacılar vekili tarafından, müvekkili ...'nun, 27/01/2002 tarihinde yüksekten düşme, sağ kol dirsek kırığı nedeniyle başvurduğu Manisa Devlet Hastanesinde yapılan hatalı müdahale ve tedavisinde davalı idarenin hizmet kusurunun bulunduğundan bahisle uğranıldığı iddia edilen zararlara karşılık maddi ve manevi tazminat ödenmesine karar verilmesi istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
@@ -34,6 +36,8 @@ geliştiğinin anlaşıldığı, bunun bir komplikasyon olduğu, ancak bu kompli
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin...tarih ve E:..., K:... sayılı temyize konu kararının manevi tazminat istemi yönünden ONANMASINA …
 
 ## Danıştay 10. D. 2024/2976 E., 2025/3930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183324500)
 
 Mahkemece, bozma kararı doğrultusunda yeniden bilirkişi incelemesi yaptırılmış, bu kapsamda olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu Üçüncü Üst Kurulu tarafından düzenlenen ... tarih ve ... karar numaralı raporda; "Kişinin 20/02/2013 tarihinde Sakarya Kadın Doğum ve Çocuk Hastanesine yatırılarak spontan normal doğum kararı verilmesinin tıbben uygun olduğu, 21/02/2013 günü saat 13.30’da vajinal muayene bulgularının değişmemesi, oligohidramniyos ve baş pelvis uygunsuzluğu nedeni ile sezaryen yapılmasına karar verildiği, sezaryen ile doğum endikasyonunun bulunduğu ve tekniğinin tıbben uygun olduğu, post op (ameliyat sonrası) 21/02/2013 günü saat 15.00 ile 23/02/2013 tarihi saat 07.00 arasında yapılan izlemlerde vücut ısısının yüksek olmadığı (36.2-36.7 C arasında), post op dönemde tedavi edici dozda antibiyotik (...
 
@@ -49,6 +53,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2024/841 E., 2025/3911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183128300)
+
 Davanın reddi yolunda verilen ilk kararın Dairemiz kararı ile eksik inceleme nedeniyle bozulması üzerine İdare Mahkemesince bozmaya uyularak olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Atatürk Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan ... tarih ve ... sayılı raporda;
 "Dr. ... tarafından 28/11/2012 tarihinde anne ...'a yapılan vajinal muayenede servikal açıklığın 6 cm olduğu, efasmanın 660 olduğu ve daha önce iki kez iri bebek doğum yapmış olan hastada fetal başın doğum yolunda aşağıya inmiş olduğu, pelviste değerlendirilen ve üç komponentten ikisi olan pelvis girimi ve orta pelvis engellerini geçmiş olduğu, hastanın gözlem kâğıdı incelendiğinde travayda herhangi bir duraksama, ilerlemeyen doğum eylemi tanısı olmadığı, şahsın daha önce iki kez iri bebek doğum öyküsü olmasına rağmen doğum süresince rutin doğum takiplerine devam etmiş olduğuna dair aile hekimliği veya herhangi bir hastane tarafından düzenlenmiş tıbbi belgenin dosya içeriğinde mevcut olmadığı, ayrıca hekim-hasta ilişkisinde tıbbi müdahalelerde ve tıbbi takiplerde hastanın da en az hekim kadar kendi durumuyla ilgili riayet etmesi gereken hususların olduğu, şahsın daha önceki doğumlarına ait herhangi bir doğum komplikasyon bilgisinin de bulunmadığı, yukarıda literatür bilgisi bölümünde ayrıntılı olarak açıklandığı gibi sezaryen doğumun annenin ve bebeğin hayatını kurtaran değerli bir obstetrik girişim olmakla birlikte, diğer majör cerrahi girişimler gibi anesteziye ve cerrahi işleme
 bağlı birçok riskinin olduğu ve doğum sonu dönemde bazı fiziksel ve psikososyal sorunları ve komplikasyonları beraberinde getirdiği, sezaryen doğuma bağlı maternal mortalitenin 4-8/10000 arasında olduğu ve bunun da vajinal doğuma göre 26 kat fazla olduğu, sezaryen doğumda, cerrahi komplikasyonlar, enfeksiyon, kanama, postoperatif respiratuar komplikasyonlar, hastane ücretlerinin vajinal doğuma oranla çok daha yüksek olduğu, ayrıca sanıldığının aksine sezaryen doğum yapmakla zor bir vajinal doğumun neden olabileceği nörolojik defisit insidansının azaltılması ya da mental performansın yükseltilmesi arasında kanıtlanmış bir ilginin olmadığı, ayrıca omuz distozisinin bilinen majör ve minör risk faktörleri olsa da, halen öngörülemez ve engellenemez bir obstetrik acil olduğu, omuz takılmalarının normal ve düşük doğum ağırlıklı bebeklerde de görülebileceği, %l0’nunda pleksus brakialis zedelenmelerinin birlikte olduğu, genelde iyileşme bir sekel olmaksızın gerçekleştiği, omuz distozilerinde görülen sinir lezyonlarının tıp literatüründe komplikasyon olarak tanımlandığı, tıbbi olarak oluşma ihtimali tahmin edilemeyen, oluşma ihtimali öngörülemeyen, önlenemeyen sonuçlar olduğu tıbben
@@ -59,6 +65,8 @@ bilinmekle birlikte;
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ...tarih ve E:..., K:... sayılı kararının, maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/3065 E., 2025/3887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228442300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -73,6 +81,8 @@ Eğitim Araştırma Hastanesinde yapılan operasyonların yine davalı idareye b
 
 ## Danıştay 10. D. 2024/2019 E., 2025/3764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183129200)
+
 İlk Derece Mahkemesi kararının özeti: ... idare Mahkemesince, Anayasa Mahkemesinin 29/09/2020 tarih ve 2017/18236 başvuru numaralı kararıyla davacının adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine karar verilmesi üzerine yeniden yapılan yargılama sonucunda, dava konusu olay kapsamında bilirkişiliğine başvurulan Adli Tıp Kurumu 7.
 
 …
@@ -85,6 +95,8 @@ Davanın reddi yolundaki ... İdare Mahkemesinin... tarih ve E:..., K:... sayıl
 
 ## Danıştay 8. D. 2022/1503 E., 2025/3724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219384200)
+
 1136 sayılı Avukatlık Kanunu'nun 27/A maddesinde, Türkiye Barolar Birliği nezdinde sosyal güvenlik, sosyal yardım ve dayanışma hizmetlerinde kullanılmak üzere kaynağı bu Kanunun 27 nci maddesinin ikinci fıkrasında gösterilen gelirlerin yarısı olan "Sosyal Yardım ve Dayanışma Fonu" kurulduğu, bu fondan yapılacak harcamaların esas ve usulleri ile diğer hususların Türkiye Barolar Birliği Yönetim Kurulunca hazırlanacak ve Adalet Bakanlığınca onaylanacak yönetmelikte gösterileceği belirtildiğinden, davalı idarenin Sosyal Yardım ve Dayanışma Fonundan yapılacak olan tedavi yardımı esaslarını, çıkaracağı yönetmelikle düzenlemesi gerekmektedir.
 Bu kapsamda, 1136 sayılı Kanun'un 27/A maddesine dayanılarak hazırlanan, "Türkiye Barolar Birliği Sosyal Yardım ve Dayanışma Fonu Yönetmeliği", 13/12/2011 tarih ve 28141 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş ise de; mezkur Yönetmeliğin "Yardımlardan yararlanma yöntemi" başlıklı 18. maddesinin 1. fıkrasında, "Sosyal yardımların hangilerinin ve ne nispetle olacağı, kimlerin hangi yardımlardan ne oranda faydalanacakları ve yararlanma yöntemleri, aidata bağlı yardımların tespiti ve aidat miktarı ile ödemelerinin ne şekilde yapılacağı, sosyal yardım ve dayanışma yönergelerinde düzenlenir." hükmüne yer verildiği, anılan düzenleme gereği de tedavi yardımı esasları konusunda, dava konusu Yönergenin düzenlendiği anlaşıldığından amacı, kapsamı ve düzenleme alanı göz önünde bulundurulduğunda davalı idarenin bu konudaki düzenleme yetkisini yönetmelik çıkarmak veya mevcut yönetmelikte değişiklik yapmak suretiyle kullanması gerekirken, yönerge şeklinde düzenleme yapmasında hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
@@ -95,6 +107,8 @@ Bu kapsamda, 1136 sayılı Kanun'un 27/A maddesine dayanılarak hazırlanan, "T�
 Dava konusu ... tarih ve ... sayılı Türkiye Barolar Birliği Sosyal Yardım ve Dayanışma Fonu Müdürlüğü işleminin İPTALİNE …
 
 ## Danıştay 10. D. 2022/2779 E., 2025/3663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184805300)
 
 İlk derece Mahkemesince, olay kapsamında düzenlenen bilirkişi raporu hükme esas alınmak suretiyle olayda davalı idarenin hizmet kusurunun bulunmadığı sonucuna varılarak davanın reddine karar verilmiş, Bölge İdare Mahkemesince de davacıların istinaf başvuruları reddedilmiştir.
 
@@ -112,6 +126,8 @@ muayene formunda kayıt altına alınmasının gerekip gerekmediği, hastanın d
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2417 E., 2025/3585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221156600)
+
 Davalı idare tarafından verilen cevapta; özel muayanehanesi bulunan hekimlerden tıp merkezi ve özel hastaneler ile sözleşme imzalayan hekim sayısının 4075, sözleşme imzalamayan muayenehane hekimi sayısının ise 6709 olduğu, ilgili Yönetmelik değişikliği yapılırken ameliyathane sayıları ve kullanım kapasiteleri ile kadro dışı geçici çalışan hekimler bazında herhangi bir çalışma yapılmadığı, sadece ilgili kuruluşlarda mevcut olan kadro sayılarının baz alındığı, ilgili branşta üçten az uzman hekim kadrosu varsa, bu branşta 1 (bir) muayenehane hekimi ile sözleşme imzalanabileceği, ayrıca, 07/04/2023 tarihinde yapılan Yönetmelik değişikliğiyle birlikte 07/01/2023 tarihi öncesinde muayenehanesi olan hekimlerin iki kuruluşta kadro sınırlamasından muaf tutulduğu, vaka bazlı izne ilişkin olarak ise, ilgili muayenehane hekimi tarafından vaka bazlı veya acil durumlar için Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden başvuru yapılacağı, İl Sağlık Müdürlüklerinde yetki verilen başkan, başkan yardımcısı veya ilgili personel …
 
 …
@@ -125,11 +141,15 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2410 E., 2025/3584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214894900)
+
 Yukarıda yer verilen mevzuat hükümleri uyarınca, bütün sağlık kurum ve kuruluşları ile sağlık personelinin ülke sathında dengeli dağılımı ve yaygınlaştırılması esasına dayalı olarak, sağlık kurum ve kuruluşlarının kurulması ve işletilmesi ile bunlara ait sağlık insan gücü, tıbbi hizmet birimleri ve nitelikleri ile teknoloji yoğunluklu tıbbi cihaz dağılımı alanlarında kamu ve özel sektörü kapsayacak şekilde planlama yapma konusunda Sağlık Bakanlığının takdir yetkisi bulunmakla birlikte, sağlık hizmetlerinin planlanması konusunda verilen söz konusu yetkinin mutlak ve sınırsız olmadığı, hukukun genel ilkelerine, kamu yararına ve hizmet gereklerine uygun olarak kullanılması gerektiği, bu gerekliliğe uyulup uyulmadığına yönelik denetimin ise idari yargı yerlerince yapılacağı, zira idarelerin düzenleme yetkilerini kullanırken kendilerine Anayasa ve yasalarla çizilen çerçeve içerisinde hareket etmek zorunda oldukları ve bu yetkilerini eşitlik, kamu yararı, hizmet gerekleri ile hak ve nesafet ilkeleri açısından hukuka uygun olarak temellendirmekle yükümlü oldukları, …
 
 Buna göre; Yönetmeliğin 1. maddesi ile değiştirilen Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin ek 1. maddesinin on ikinci fıkrasının birinci cümlesinde yer alan "Muayenehanesi bulunan hekimler, 1219 sayılı Kanunun 12 nci maddesinin üçüncü fıkrası gereğince hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, muayenehanesine müracaat eden hastalarının teşhis ve tedavisini ... tıp merkezlerinde yapabilirler." ibaresinin, 1219 sayılı Kanun'un 12. maddesinin üçüncü fıkrasının tekrarından ibaret olduğu, bu sebeple anılan ibarenin üst hukuk normlarına ve hukuka uygun olduğu, …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2018 E., 2025/3532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214562200)
 
 Davalı idare tarafından ara kararına cevap verilmediği, bununla birlikte dava konusu düzenlemenin yayımlandığı tarihte Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte benzer yönde yapılan değişikliklerin iptali istemiyle açılan başka bir dava dosyasında Dairelerince verilen ara kararına davalı idarece verilen cevapta, özel muayanehanesi bulunan hekimlerden tıp merkezi ve özel hastaneler ile sözleşme imzalayan hekim sayısının 4075, sözleşme imzalamayan muayenehane hekimi sayısının ise 6709 olduğu, yönetmelik değişikliği yapılırken ameliyathane sayıları ve kullanım kapasiteleri ile kadro dışı geçici çalışan hekimler bazında herhangi bir çalışma yapılmadığı, sadece ilgili kuruluşlarda mevcut olan kadro sayılarının baz alındığı, ilgili branşta üçten az uzman hekim kadrosu varsa, bu branşta 1 (bir) muayenehane hekimi ile sözleşme imzalanabileceği, ayrıca, 07/04/2023 tarihinde yapılan yönetmelik değişikliğiyle birlikte 07/01/2023 tarihi öncesinde muayenehanesi olan hekimlerin iki kuruluşta kadro sınırlamasından muaf tutulduğu, vaka bazlı izne ilişkin olarak ise, ilgili muayenehane hekimi tarafından vaka bazlı veya acil durumlar için Muayene Bilgi Yönetim
 Sistemi (MBYS) üzerinden başvuru yapılacağı, İl Sağlık Müdürlüklerinde yetki verilen başkan, başkan yardımcısı veya ilgili personel …
@@ -141,6 +161,8 @@ Yönetmeliğin 2. maddesi ile eklenen geçici 20. maddesinde yer alan "sözleşm
 Yönetmeliğin 2. maddesi ile, Özel Hastaneler Yönetmeliği'ne "Bu maddenin yayımlandığı tarihten önce muayenehanesi bulunan hekimler, sözleşme yapacakları hastanelerin birinde ek 5 inci maddenin birinci fıkrasının (ı) bendindeki kadro sınırlamasından muaf tutulur." şeklindeki geçici 20. maddenin eklendiği, böylece 07/01/2023 tarihinden önce muayenehane işletmekte olan hekimlere, hastalarının teşhis ve tedavilerini yapabilmeleri için sözleşme imzalayacakları özel hastanelerden biri için kota sınırlamasından muafiyet tanındığı,Yönetmeliğin 1. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin birinci cümlesinde yer alan "yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan" ibaresi ile aynı bendin üçüncü cümlesinde yer alan "sözleşme yaptığı hastanelerin birinde" ibaresi ile aynı bendin ikinci ve beşinci cümlelerinin sebep unsuru yönünden hukuka aykırı olduğu tespit edildiğinden, söz konusu düzenlemeler ile getirilen kadro sınırlamasından muaf tutulmaya yönelik geçici maddede de hukuka uygunluk bulunmadığı gerekçesiyle, …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1432 E., 2025/3498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231249300)
 
 Davalı idare tarafından ara kararına cevap verilmediği, bununla birlikte dava konusu düzenlemenin yayımlandığı tarihte Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte benzer yönde yapılan değişikliklerin iptali istemiyle açılan başka bir dava dosyasında Dairelerince verilen ara kararına davalı idarece verilen cevapta, özel muayanehanesi bulunan hekimlerden tıp merkezi ve özel hastaneler ile sözleşme imzalayan hekim sayısının 4075, sözleşme imzalamayan muayenehane hekimi sayısının ise 6709 olduğu, yönetmelik değişikliği yapılırken ameliyathane sayıları ve kullanım kapasiteleri …
 
@@ -158,6 +180,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/1594 E., 2025/3474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214519600)
+
 Davalı idare tarafından verilen cevapta; özel muayanehanesi bulunan hekimlerden tıp merkezi ve özel hastaneler ile sözleşme imzalayan hekim sayısının 4075, sözleşme imzalamayan muayenehane hekimi sayısının ise 6709 olduğu, ilgili Yönetmelik değişikliği yapılırken ameliyathane sayıları ve kullanım kapasiteleri ile kadro dışı geçici çalışan hekimler bazında herhangi bir çalışma yapılmadığı, sadece ilgili kuruluşlarda mevcut olan kadro sayılarının baz alındığı, ilgili branşta üçten az uzman hekim kadrosu varsa, bu branşta 1 (bir) muayenehane hekimi ile sözleşme imzalanabileceği, ayrıca, 07/04/2023 tarihinde yapılan Yönetmelik değişikliğiyle birlikte 07/01/2023 tarihi öncesinde muayenehanesi olan hekimlerin iki kuruluşta kadro sınırlamasından muaf tutulduğunun ifade edildiği ve %15 oranını ile 1/3 oranının belirlenmesi sürecinde hukuken geçerli somut bilgi ve belgelere dayanan herhangi bir bilimsel çalışma yapılıp yapılmadığına ilişkin olarak ise herhangi bir cevap verilmediği, …
 
 …
@@ -167,6 +191,8 @@ Yönetmeliğin 4. maddesi ile Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık K
 Yönetmeliğin 2. maddesi ile değiştirilen Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin ek 1. maddesinin on ikinci fıkrasının birinci cümlesinde yer alan "... yıllık sözleşme yapmak suretiyle ve ilgili branşta boş uzman hekim kadrosu olması halinde..." ibaresi ile aynı fıkranın ikinci, üçüncü ve dördüncü cümlelerinin sebep unsuru yönünden hukuka aykırı olduğu tespit edildiğinden, söz konusu düzenlemelere istinaden sözleşme ibrazına yönelik getirilen geçici maddede (Yönetmelik değişikliğinin 4. maddesinde) ve anılan kurallara aykırı hareket edenler açısından idari müeyyide barındıran Yönetmeliğin 5. maddesinin dava konusu edilen kısmında iptaline karar verilen düzenlemeler yönünden hukuka uygunluk bulunmadığı gerekçesiyle;
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2389 E., 2025/3440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215855700)
 
 Özel Hastaneler Yönetmeliği'nin 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi ile değiştirilen ek 5. maddesinin birinci fıkrasının (ı) bendinin dava konusu dördüncü cümlesinin, "... Muayenehane hekimiyle yapılan sözleşmenin taraflarca imzalanmış nüshası, özel hastane tarafından SKYS’ye eklenir ve müdürlüğe gönderilir. ..." şeklinde düzenlendiği, …
 

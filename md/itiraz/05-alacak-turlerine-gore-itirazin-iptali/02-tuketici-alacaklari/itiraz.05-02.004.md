@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2006/6883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903956300)
+
 Dava, tedavi masrafından kaynaklanan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …

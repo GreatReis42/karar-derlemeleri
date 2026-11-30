@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2022/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744244000)
+
 Davacı vekili; müvekkili şirketi ile davalı şirket arasında Ankapark giriş kapısı, vip katı ve toplantı salonlarının iç mimarı tasarım ve detay çizimleri konusunda 31.10.2014 tarihli sözleşme yapıldığını, belirtilen tüm taahhütlerin yerine getirilmesi durumunda iş bedeli olarak 15.000,00-TL+KDV olmak üzere toplam 17.700,00-TL'nin ödeneceğinin kararlaştırıldığını, sözleşmede kararlaştırılan bedel olan 17.700,00-TL ve sözleşme kapsamı dışında proje için avans olarak yatırılan 16.300,00-TL (Toplam 36.000,00-TL) muhatap şirketin hesabına aktarıldığını, davalı şirkete ait sözleşmeden kaynaklı borcun ödendiğini, Ankara 4.
 
 …
@@ -40,6 +42,8 @@ Dairemizce bu hususlar gözetilerek konusu kalmayan dava hakkında karar verilme
 
 ## İstanbul BAM 43. HD 2022/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748360400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davalının 21.06.2017 tarihinde Davacının banka hesabına EFT yoluyla yaptığı 10.767,00-TL lik ödeme öncelikle işlemiş faizden mahsup edildiğinde (10.767,00 TL -161,59 TL =) 10.605,41 TL’nin anapara borcundan mahsup edilebileceğinin hesaplandığı, Bu çerçevede, 22.06.2017 tarihi itibariyle Davalının Davacıya (12.76,22 TL -10.605,41 TL=) 1.570,81 TL anapara borcunun kaldığı, Davacı tarafın, dosyadaki dilekçelerinde, Davalıdan 767.46-TL anapara borcu talep ettiği, Bakiye anapara borcunun oluştuğu 22.06.2017 tarihinden Dava tarihine (24.08.2017) kadar, dosyada talep edilen 767,46-TL anapara ile sınırlı olarak, 64 gün için hesaplanan faiz 13,30-TL olmak üzere, bu faiz ve anaparanın toplamı olarak alacak toplam miktarının 780,76 -TL kaldığı belirlenmiştir.
 
 …
@@ -49,9 +53,13 @@ Her ne kadar İlk derece Mahkemesince verilen karara karşı istinaf yoluna baş
 
 ## İstanbul BAM 17. HD 2022/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719179900)
+
 Sİ VE HUKUKİ NİTELENDİRME: Davacı tarafında davalı aleyhine 6.846,16 TL alacağın tahsili amacıyla icra takibi başlatıldığı, davalının itirazı üzerine takibin durduğu, davacının icra takibine konu alacak kalemlerinde 3.540,00 TL'lik fatura alacağının sehven eklendiği, bu tutarın mahsubu ile bakiye 3.306,16 TL alacak üzerinden itirazın iptalini talep ettiği, ilk derece mahkemesince, dava dilekçesinin yetki yönünden kesin olarak reddine karar verdiği, bu karara karşı davacının istinaf kanun yoluna başvurduğu, mahkemece 26/11/2021 tarihli karar ile dava değerinin istinaf sınırı altında kaldığı gerekçesiyle istinaf başvurusunun reddine karar verdiği anlaşılmıştır. Davacı 26/11/2021 tarihli red kararına karşı istinaf kanun yoluna başvurmuştur. HMK'nın 341/2 maddesi gereğince miktar veya değeri 3.000,00 TL'yi geçmeyen mal varlığı davalara ilişkin kararlar kesindir. Bu miktar, yeniden değerleme oranı ile hüküm tarihi olan 2021 yılı itibariyle 5.880,00 TL'ye ulaşmıştır. Dolayısıyla ilk derece mahkemesince verilen karar hüküm tarihi itibariyle kesin niteliktedir.
 
 ## İstanbul BAM 3. HD 2021/2626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686414300)
 
 Dava kaçak elektrik kullanımı nedeniyle davalı hakkında yapılan takibe itirazın iptaline ilişkindir.
 
@@ -65,6 +73,8 @@ Somut davada sözleşmesiz elektrik kullanan davalı yönünden kaçak elektrik 
 
 ## Kayseri BAM 6. HD 2021/1862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691965900)
+
 6100 sayılı HMK'nın 341. maddesinde istinaf edilebilecek kararlar başlığı altında hangi kararlara istinaf yolu açık olduğu hüküm altına alınmış olup “Alacağın bir kısmının dava edilmiş olması durumunda üç bin Türk Liralık kesinlik sınırı, alacağın tamamına göre belirlenir.” şeklindeki 3, fıkrası uyarınca Yerel Mahkemece reddedilen kısım için verilen kesin nitelikteki kararın usul ve yasaya aykırı olduğunu, hükme esas alınan bilirkişi raporunda ve yerel mahkemece verilen kararın gerekçesinde ibralaşmaya ve özellikle mahkeme önündeki ikrara dayalı savunmamıza yer verilmemiş olması yerel mahkemece verilen kararın eksik ve hatalı olduğunu, mahkeme huzurunda yapılan ikrar kesin delil niteliği taşıdığını, ancak yerel mahkeme kararında bu delile hiçbir şekilde yer verilmemiş olması hiçbir gerekçe gösterilmemiş olması usul ve yasaya aykırı olduğunu, müvekkilimizin de aralarında bulunduğu 310 üyenin karşılıklı ibralaşma neticesinde tapularını da alarak kooperatif üyeliğinden ayrıldığını, davada bir tarafça ileri sürülen bir vakıa iddiasının, mahkeme önünde karşı taraf ya da vekili tarafından ikrar edilmesiyle artık o vakıa, taraflar arasında çekişmeli olmaktan çıkacağını ve bunun sonucu
 olarak ispatı gerekmeyeceğini, ispatı gerekmediği bir halde ise, delilden söz edilemeyeceğini, ikrar, tek taraflı usuli bir işlem olarak, delil ikame faaliyetini ve ispat ihtiyacını ortadan kaldıran bir taraf beyanı olduğunu, mahkeme içi ikrarın bir kesin delil olduğunu, önemle vurgulanmalıdır ki; bir davada yapılan mahkeme içi ikrar başka bir davada da geçerli olup kesin delil teşkil edeceğini, Kayseri Asliye Ticaret Mahkemesi'nin 2014/1370 E - 2015/30 K sayılı dosyasında yapılan ikrar bilirkişice değerlendirmeye alınmadığı gibi savunmalarının temel dayanaklarından birisi olmasına rağmen yerel mahkemece de hiçbir şekilde dikkate alınmadığını, oysa bir davada yapılan mahkeme içi ikrarın, derdest diğer davalarda da geçerli olup kesin delil teşkil edeceğini, yerel mahkemece savunmaların ve itirazların dikkate alınmadan karar verilmiş olmasının usul ve yasaya aykırı olduğunu, kaldırılması gerektiğini, müvekkilinin istifasının geçerliliği ile davacı kooperatifin yönetim kurulu kararı ile ilişiğinin kesildiğine ilişkin bilirkişi raporunda herhangi bir tespite yer verilmediğini, bilirkişi raporunda sadece yüklenici firma ve davacı kooperatif arasında yapılan iki blok yapım sözleşmesinin
 yorumlanması yoluyla hesaplama yapıldığı sabit olmasına rağmen yerel mahkemece dikkate alınmamasının usul ve yasaya aykırı olduğunu, müvekkili kooperatif üyeliğinin sonlanmasının ardından yani ferdileştirilmiş vaziyetteki tapusunu almasından itibaren yasal 5 yıllık zamanaşımı süresinin de geçmiş olduğunu, bu halde müvekkilinin herhangi bir borçtan sorumlu tutulmasının söz konusu olduğunu, 6100 sayılı HMK'nın 355.maddesi gereğince re'sen gözetilecek nedenlerden dolayı eksik inceleme sonucu usule, yasaya, kamu düzenine, kanunun emredici hükmüne aykırı olarak verilen Yerel Mahkeme'nin 13.07.2021 tarihli kararının, istinaf incelemesi neticesinde kaldırılarak, talebimiz doğrultusunda davanın tamamen reddine; daireniz aksi kanaatteyse eksikliklerin tamamlanması için adil yargılanma hakkının kapsamında savunmaların ve itirazların da dikkate alınmak suretiyle yeniden inceleme yapılmak üzere dosyanın mahal mahkemesine iadesine karar verilmesini talep etmiştir.
@@ -74,6 +84,8 @@ yorumlanması yoluyla hesaplama yapıldığı sabit olmasına rağmen yerel mahk
 Davalı vekilinin Kayseri 1. Asliye Ticaret Mahkemesi'nin 25/08/2021 tarihli 2019/519 E - 2021/684 K sayılı EK KARARINA karşı yaptığı istinaf başvurusunun, ek kararın usul ve yasa yönünden hukuka uygun olması nedeniyle HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708676800)
 
 DELİLLERİN DEĞERLENDİRİLMESİ: Dava; satış sözleşmesinden kaynaklanan faturaya dayalı alacağın tahsili için başlatılan icra takibine yapılan itirazın iptaline ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda; davanın kısmen kabulü ile, davalının İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasına yapmış olduğu itirazın kısmen iptali ile, takibin 5.599,69TL asıl alacak üzerinden devamına, asıl alacağa takip tarihinden itibaren değişen oranlarda işleyecek avans faizi uygulanmasına, alacağın % 20 si olan 1.119,93TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir. Karara karşı davalı tarafından istinaf başvurusunda bulunulmuştur. 29906 Sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2 madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2021 yılı için HMK'nun 341/2. maddesindeki kesinlik sınırı 5.880,00-TL olmuştur.
 İstinafa konu edilen davanın 5.599,69.TL üzerinden açıldığı, davacı vekilinin 15/09/2021 tarihli duruşma beyanında, asıl alacak ve faiz yönünden itirazın iptalini talep ettiklerini beyan ederek ve faiz yönünden eksik harcı tamamlayarak dava değerinin 6.423,15.TL 'ye artırıldığı, mahkemece kabul edilen miktarın 5.599,69.TL olduğu ve davalı tarafından istinaf başvurusunda bulunulan miktarın ise (kabul edilen miktar) 5.599,69.TL olduğu anlaşılmıştır. Bu hali ile, istinafa konu miktar 5.599,69.TL olup, ilk derece mahkemesince verilen karar davalı yönünden kesin niteliktedir. Miktar olarak kesin nitelikteki karar ile ilgili olarak yerel mahkemece karara karşı istinaf kanun yolunun açık olduğunun belirtilmesinin de sonuca bir etkisi bulunmamaktadır. Bu nedenle, davalının istinaf başvurusunun 6100 sayılı HMK' nın 341 ve 352/1 maddeleri gereğince usulden reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
@@ -89,6 +101,8 @@ Somut uyuşmazlıkta, davacı \*\*\*\*\*\*\*\*\* Tarafından davalı aleyhine Ad
 İlk Derece Mahkemesince usule ilişkin verilen kararın istinafı kabil olup olmadığının belirlenmesinde kesinlik sınırı ve dava değerinin dikkate alınması gerekmektedir. Davacı tarafın itirazın iptaline konu ettiği alacak miktarının (MİKTAR).-TL. olup Hukuk Muhakemeleri Kanunu 341/2. Maddesi gereğince karar tarihi dikkate alınarak miktar veya değeri 4.400,00.-TL'yi geçmeyen davalara ilişkin kararlara karşı istinaf yoluna başvurulmasının hukuken mümkün bulunmadığı anlaşılmıştır.
 
 ## İstanbul BAM 9. HD 2021/1613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691712000)
 
 Dava, kasko poliçe kapsamında sigortalıya ödenen hasar bedelinin rücuen tahsili istemi ile yapılmış takibe itiraz üzerine açılan itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -106,10 +120,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-A-1.İlk Derece Mahkeme
 
 ## İstanbul BAM 8. HD 2021/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679397700)
+
 E. sayılı takip dosyasına davalıların yapmış olduğu itirazın iptali ile takibin 2.500,00 TL değer kaybı - asıl alacak ve 340,14 TL işlemiş faiz olmak üzere toplam 3.029,14 TL üzerinden devamına, 189,00 TL muadil taşıt kiralama bedeli yönünden davalı ... A.Ş. Ve ... yönünden yapılan itirazın iptaline, Asıl alacağa takip tarihinden itibaren yıllık %9 yasal faiz işletilmesine, Asıl alacak likit ve hesaplanabilir olduğundan asıl alacağın %20'si oranında 500,00 TL icra inkar tazminatının davalılardan alınıp davacıya verilmesine, karar verilmiş, verilen karar davalılar ... A.Ş. ve ... vekili tarafından istinaf edilmiştir. Davalılar ... A.Ş. ve ... vekilinin istinaf sebepleri; mahkeme tarafından belirtilen değer kaybının fahiş derecede yüksek olduğu, muadil taşıt kiralama bedelinin davacının ticari defterleri incelenmeden belirlenmiş olup eksik incelemeye dayalı olduğu, kusur oranının hatalı tespit edildiği hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
 Dava, trafik kazası nedeniyle araçta meydana gelen değer kaybı ve iş durmasından kaynaklı zararın araç maliki sürücü ve sigortacıdan tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir. İstinaf eden davalılar hakkında mahkemece, asıl alacak ve 340,14-TL işlemiş faiz olmak üzere 3.024,14-TL üzerinden takibin devamına karar verildiği, anlaşılmıştır. 29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2 madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, hüküm tarihi itibariyle kesinlik sınırı 5.390,00-TL'ye çıkartılmıştır. Bu durumda, davalıların istinaf talebine konu olan ve kabule ilişkin bulunan, toplam 3.024,14-TL miktar itibariyle kesin olup, davalılar bakımından yasa yolu kapalı bulunmaktadır. HMK.nun 346/1 madde hükmü uyarınca, miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de; temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davalılar ...
 
 ## İstanbul BAM 45. HD 2021/964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696179400)
 
 Dava, hizmet sözleşmesinden kaynaklı fatura alacağının tahsili talepli davalı aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -120,6 +138,8 @@ Aynı yasanın parasal sınırların artırılması 'üst başlığı ile ek mad
 
 ## İstanbul BAM 44. HD 2021/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672597100)
+
 Dava dosyası münderecatı itibariyle taraflar arasındaki ticari ilişkinin varlığının ihtilafsız olmakla birlikte, 592,97 TL'lik ve 885,00 TL'lik alacak dayanağı fatura konusu emtia /hizmetin davalıya teslim edildiğine dair dosyada belge olmadığından bahisle bu alacak kalemleri ile ilgili davalı borçlu lehine değerlendirme yapılarak hüküm tesis edilmesinin doğru olmadığını, davalının itiraz ve cevap dilekçelerinde alacak dayanağı fatura içeriği emtia/hizmeti almadığına dair itirazda bulunmadığını, sadece borçlu olmadıklarını, cari hesap mutabakatı sağlanamadığına dair itiraz ettiklerini, emtia/hizmet alımı noktasında bir ihtilaf bulunmadığını, davalının ödemeyi ispat etmesi gerektiğini, davalının takip öncesi ve sonrası yaptığı ödeme olmadığından, itirazın soyut, afaki, zaman kazanma amaçlı ve kötüniyetli olduğunu, bilirkişi raporunun da aksi yönde bir değerlendirme içermediğini,Davalının, ticari defter ve kayıtlarını inceleme gününden haberdar olduğu halde hazır bulundurmadığından ibrazdan kaçınmış olduğunun kabulü ile aleyhine delil olarak değerlendirilmesi gerektiğini,İhtilaf konusu alacak dayanağının E - Fatura olarak kesildiğini, davalı tarafından fatura ve içeriğine de herhangi
 bir itiraz edilmediğini, gerek görülmesi halinde yazılı belgeye yansımayan maddi vakıa niteliğindeki hususlarda bildirdiği tanıkların dinlenerek neticesine göre bir karar verilmesi gerektiğini, aksi düşünce ve değerlendirme ile red kararı verilmesi ve davalı lehine icra inkar tazminatına hükmedilmesinin hukuk ve hakkaniyete aykırı olduğunu, mahkeme kararının aleyhe olan kısımlarının kaldırılarak davanın kabulüne karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davacı tarafın talebi; davalı şirkete UPS ( Güç Kaynağı) cihazı, SMPS Kartı, Fan Salyangoz satılıp servis hizmeti sunulması karşılığında düzenlenen fatura alacakları ödenmediğinden bahisle başlatılan İstanbul ...
 
@@ -127,6 +147,8 @@ bir itiraz edilmediğini, gerek görülmesi halinde yazılı belgeye yansımayan
 "İstinaf dilekçesi kanuni süre geçtikten sonra verilir veya kesin olan karara ilişkin olursa, kararı veren mahkemece istinaf dilekçesinin reddine karar verir." HMK 352. maddesinde; "Bölge adliye mahkemesi hukuk dairesince dosya üzerinde yapılacak ön inceleme sonunda; incelemenin başka bir dairece yapılması gerektiği, kararın kesin olduğu, başvurunun süresi içinde yapılmadığı, başvuru şartlarının yerine getirilmediği, başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle gerekli karar verilir." düzenlemeleri mevcuttur.Alacağın fer'i durumunda olan, icra inkar tazminatı, vekalet ücreti ve yargılama giderleri, asıl alacağın istinaf sınırına tabi olduğundan, kesinlik sınırının tespitinde dikkate alınmaz ise de (Yargıtay 9.
 
 ## İstanbul BAM 45. HD 2021/383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649342400)
 
 İLK DERECE MAHKEMESİ KARARI İstanbul 7. Asliye Ticaret Mahkemesinin 2018/510 E.
 
@@ -148,6 +170,8 @@ Tarafların yaptığı takip giderleri kendi üzerlerinde bırakılır. (3) 20/7
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 7. Asliye Ticaret Mahkemesinin 2018/510 E. 2020/888 K. sayılı 17/12/2020 tarihli kararı kararının 6100 sayılı HMK'nun 353/1.a.6 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633184000)
 
 Dava, taraflar arasında düzenlenen hizmet sözleşmesinin ifa imkansızlığından kaynaklanan ödenen hizmet bedelinin iadesi için başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 

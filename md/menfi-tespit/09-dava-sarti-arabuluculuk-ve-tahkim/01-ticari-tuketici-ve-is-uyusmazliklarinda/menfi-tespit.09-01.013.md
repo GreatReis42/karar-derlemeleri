@@ -37,6 +37,8 @@ Menfi tespit istemine ilişkin eldeki davada, dava tarihi 26.10.2022 tarihi olup
 
 ## Sakarya BAM 5. HD 2024/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021998800)
+
 Davalı cevap dilekçesinde özetle; davacı ile aralarında 3 ayrı atık su abonelik sözleşmesi bulunduğunu, davacının faaliyeti gereği atık su ürettiğini, arıtılmış olmasının sonucu değiştirmediğini, çevre kanunun ve ilgili yönetmelik gereğince atık su bedelinin tahsilinin zorunlu olduğunu ve arıtma tesisi olduğu da gözetilerek tarife gereğince yapılan ücretlendirmenin doğru olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -52,6 +54,8 @@ Dava, Menfi Tespit talebine ilişkindir.
 Davanın açıldı tarihte menfi tespit davası zorunlu arabuluculuk dava şartına tabi olmadığı halde davacı tarafça zorunlu arabuluculuğa başvurulduğundan, Sakarya Arabuluculuk Bürosunun 2021/508 büro no (2021/108024 Arabuluculuk no) sayılı dosyasından yapılan ve Hazineden karşılanan 1.320,00 TL giderin davacıdan alınarak Hazineye gelir kaydına, (ilk derece mahkemesince harç tahsil müzekkeresi yazıldığından yeniden yazılmasına yer olmadığına)
 
 ## İstanbul BAM 43. HD 2024/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040850600)
 
 Davalı takip alacaklısı tarafından, davacı hakkında, İstanbul .... İcra Müdürlüğünün .. esas sayılı takip dosyasında, "20.08.2014 tarihli ... seri numaralı 205.000 TL tutarlı faturadan kaynaklı bakiye alacak" sebebine dayalı olarak 35.000 TL asıl alacak ile 16.028,57 TL işlemiş faizin tahsili istemiyle 07.09.2018 tarihinde ilamsız icra takibi başlatılmış, takip kesinleşmiştir.Davacı, takip dayanağı faturadan kalan 35.000 TLnin 03.11.2015 tarihinde ...
 
@@ -95,6 +99,8 @@ Taraf vekillerinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Bursa BAM 5. HD 2024/639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217569100)
+
 Davacılar vekili dava dilekçesinde özetle; Balıkesir 4. İcra Müdürlüğü'nün 2023/225 esas sayılı ve Balıkesir İcra Müdürlüğü’nün 2023/64270 esas sayılı icra takip dosyaları ile muvazaalı icra takibi yapılmış olması sebebiyle ... Ticaret Anonim Şirketi'nin borçlu olmadığının tespit edilerek muvazaalı olarak herhangi bir alacak olmadan, herhangi bir hukuki belge sunulmadan, alacaklı ve borçlu sıfatlarının aynı olduğu düşünülmeden, takip alacaklısı olarak görünen ...'nun ve ...’nun borçlu olarak gösterilen yönetim kurulu üyesi ve başkanı olduğu hususu göz ardı edilen, pay sahibi/ortağı olduğukları ... hakkında yapılan takipler ile ilgili davanın kabulüne Balıkesir 4.
 
 …
@@ -137,6 +143,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Ankara BAM 22. HD 2024/392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018770000)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -144,6 +152,8 @@ Dava, menfi tespit istemine ilişkindir.
 Buna göre Mahkemece, yargılamanın HMK'da düzenlenen usul kurallarına uygun olarak yapılmış olmasına, kamu düzenine aykırılık hallerinin bulunmamasına, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirilip yasal düzenlemelere uygun isabetli, yeterli gerekçeyle karar verilmiş olmasına ve özellikle ticari davalarda menfi tespit istemi yönünden zorunlu arabuluculuk dava şartının 01.09.2023 tarihinde getirilmiş olmasına, davacının bu tarihten önceki başvurusu üzerine belirlenen arabuluculuk ücretine kendisinin katlanması gerekmesine, takip haksız ise de kötüniyetle yapılmış olduğunun kanıtlanamamasına; dava konusu senedin arka tarafında atılı beş imza sahibinin birlikte senedi lehdardan 1/5 hak sahibi olarak ciro almalarına, birbirlerine kambiyo senedi yönünden icra takibi hakları olmamasına, birbirlerine karşı genel hükümlere dayalı talepte bulunabilecek olmalarına göre ileri sürülen istinaf sebepleri dikkate alındığında mahkeme kararında usul ve esas yönünden hukuka aykırılık olmadığından taraf vekillerinin istinaf başvurusunun HMK'nin 353/1.b.1. maddesi uyarınca esastan reddine karar verilmesi gerekmiştir.
 
 ## Bursa BAM 5. HD 2024/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211233500)
 
 Davacılar vekili, müvekkili ... Mühendislik...AŞ'nin ısıtma ve soğutma sistemleri, satış ve pazarlaması yaptığını, diğer müvekkili ... ... AŞ'nin de Koçoğlu Mühendislik AŞ'nin grup şirketlerinden biri olduğunu, her iki müvekkili şirketin davalı taraf markasının bayiliğini ayrı ayrı yaptığını ve ticari ilişkinin sona erdiğini, ...
 
@@ -179,6 +189,8 @@ Davacı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995589200)
+
 Davacı dava dilekçesinde özetle; davalı tarafından İzmir 6. İcra Dairesinin 2021/13717 Esas sayılı dosyası ile aleyhine 350.000,00-TL bedelli bono ile kambiyo senetlerine özgü haciz yolu ile takip başlatıldığını, bono üzerindeki imzanın kendisine ait olmadığını belirterek borçlu olmadığının tespitine, İzmir 6. İcra Dairesi'nin 2021/13717 Esas sayılı icra takibinin iptaline ve %20 kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -205,6 +217,8 @@ Davacının İzmir 7. Asliye Ticaret Mahkemesi'nin 14/09/2023 tarihli 2023/666 E
 
 ## Sakarya BAM 7. HD 2024/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993620800)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; ticari bir alacağın tartışıldığı menfi tespit davasında arabulucuya başvurulmuş olmasının dava şartı olarak kabul edilmesi ve bunun sonucu olarak davanın dava şartı yokluğu nedeniyle usulden reddini, huzurdaki davada borçlu şirketten icra dairesi veznesine borcun tamamının yatırılmasını istemeden sadece %15 teminat karşılığında tedbir kararı verildiğini, bu nedenle tedbir kararının kaldırılmasını yahut icra dosyasına borcun tamamının depo ettirilmesine, karar verilmesini talep etmiştir.
 
 …
@@ -214,6 +228,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; ticari bir alaca�
 Bu hükümde 7445 sayılı Kanun'un 31. maddesi ile değişiklik yapılmadan önce, menfi tespit davalarında arabuluculuğa başvurulmuş olması dava şartı olmadığından (Yargıtay 19. HD., 13/02/2020 tarih, 2020/85 E. 2020/454 K.; Sakarya BAM 7. HD., 20/11/2019 tarih, 2019/907 E., 2019/1226 K.) ve eldeki dava da anılan değişikliğin yürürlüğe girdiği tarihten önce açıldığından davalının bu yöndeki istinaf isteminin reddi gerekmiştir.
 
 ## İstanbul BAM 16. HD 2024/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985323200)
 
 G E R E K Ç E: Dava, icra takibinden sonra İİK’nun 72. maddesi uyarınca açılan borçlu olmadığının tespiti ve istirdat davasıdır. Mahkemece davanın kabulüne, kötüniyet tazminatı talebinin reddine karar verilmiş, karara karşı her iki taraf vekili de istinaf yargı yoluna başvurulmuştur.
 İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.İlk derece mahkemesince İstanbul Adli Tıp Kurumu'ndan alınan bilirkişi raporu ile davaya konu edilen çekteki imzanın davacıya ait olmadığı tespit edildiğinden, davanın kabulüne karar verilmesinde hukuka aykırılık bulunmadığı anlaşılmıştır.Her ne kadar davalı vekili arabuluculuk dava şartı yerine getirilmeden dava açıldığını belirterek davanın usulden reddine karar verilmesi gerektiği gerekçesiyle istinaf talebinde bulunmuşsa da, davanın açıldığı 08/02/2019 tarihinde menfi tespit davası için arabuluculuk dava şartı olmadığından davalı vekilinin buna ilişkin istinaf talebi kabul edilmemiştir.Davalı vekili müvekkilinin çek üzerindeki davacıya ait imzanın davacıya ait olup olmadığını bilebilecek durumda olmadığı, iyiniyetli ve kusursuz olduğunu, buna rağmen yargılama giderlerinden sorumlu tutulmasının hukuka aykırı olduğunu beyan ederek istinaf talebinde bulunmuşsa da, HMK’nun 326/1. maddesi uyarınca, yargılama giderlerinin davada haksız çıkan taraftan alınması gerektiği düzenlendiğinden, Mahkemece yargılama giderlerinin davalı üzerinde

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2008/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832558100)
+
 Davacı, gözlerindeki katarak rahatsızlığı nedeni ile davalı doktora başvurduğunu, 27.11.2004 tarihinde davalının muayenehanesinde katarak ameliyatı olduğunu, davalı doktorun kusuru nedeni ile görme fonksiyonunun kaybettiğini ileri sürerek fazlaya ilişkin haklarını saklı tutarak 1.000,00 YTl maddi , 100.000,00 YTL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile tahsilini istemiştir.
 
 Davalı, kasıt ve ihmalinin söz konusu olmadığını ileri sürerek davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ Somut olayda,mahkemece davacının çalışma gücünün kaybı olup olmadığı
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/7045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841456600)
 
 Davacılar vekili, davacı ...'nun hemoroid rahatsızlığı nedeniyle davalı doktora müracaat ettiğini, davalı doktorun muayenehanesinde hiçbir steril ortam olmadan ve gerekli tedbirleri almadan ve ateşinin yüksek olduğunuda söylemesine rağmen 24.5.1998 tarihinde ameliyat ettiğini, rahatsızlığının devam etmesi üzerine 28.5.1998 tarihinde tekrar davalı doktor tarafından ameliyat edildiğini, ancak durumunun dahada kötüleşmesi üzerine ertesi ...
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklana nedenlerle; davalının temyiz
 
 ## Yargıtay 13. HD 2006/13842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16516800)
+
 Davacı, rahatsızlığı nedeniyle 13.9.2003 tarihinde davalı hastahanede diğer davalı doktor tarafından muayene edilip, tahlil ve filim sonuçlarına göre reçete yazılıp, ilaçların kullanılarak on gün sonra kontrole gelmesinin söylendiğini, ancak 9.günde kullandığı ilaçlar nedeniyle mide kanaması geçirdiğini, ardından ameliyat olmak durumunda kaldığını ileri sürerek 2.850.000.000 TL maddi 10.000.000.000 TL manevi tazminatın davalılardan tahsilini istemiştir.
 
 Davalılar, davacıya idrar tahlili sonrası iltihap yada taş teşhisi konulup kombine olarak 10 günlük bir ilaç tedavisine başlandığını, antienflamatuar ilaçların mide hassasiyeti olan hastalarda ekşime, yanma ve ağrı yapabildiğini, ancak bu tür etkilerin tedavinin erken döneminde ortaya çıktığını ve mide kanaması için hastanın hassasiyetinin son seviyesinde olmasının gerektiğini, 9 gün boyunca doktora gidilmemesinde davacının ihmalinin olduğunu, ayrıca kendisine mide şikayeti olup olmadığının sorulduğunu, ancak davacının böyle bir şikayet olduğunu bildirmediğini, mide kanaması geçirmesinde kusurlarının olmadığını savunarak davanın reddini dilemişlerdir.
@@ -68,6 +74,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı temyiz edilen hükmün davacı
 
 ## İstanbul BAM 8. HD 2026/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209351400)
+
 Davalı ... A.Ş. vekili tarafından sunulan cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -76,6 +84,8 @@ a-Dosya içerisindeki bilgi ve belgelere, mahkemenin; gerekçeli kararını daya
 3/2 gereğince ayrı ayrı vekalet ücretine hükmedilmiş olmasında yasaya aykırılık bulunmamasına, zararlandırıcı eylemin tarihi (2013), olayın meydana geliş şekli ve sonuçları, davacı ...'un maluliyetinin bulunmaması, kaza tarihindeki paranın alım gücü, tarafların dosyaya yansıyan sosyo-ekonomik durumları ile manevi tazminatın bir sebepsiz zenginleşme aracı olmaması sadece manevi huzuru sağlayabilecek kadar olması gerekliliği birlikte değerlendirildiğinde, yaralanma ile sonuçlanan taksirli bir eylem nedeniyle, davacılar yararına hüküm altına alınan manevi tazminat miktarının yukarıda açıklanan ilkelere ve 4721 sayılı Türk Medeni Kanunu'nun 4. maddesinde düzenlenen takdir hakkının kullanmasına ilişkin kurala göre; az olmadığının anlaşılmasına göre davacılar vekilinin bu hususlara temas eden istinaf taleplerinin reddine karar vermek gerekmiştir.
 
 ## Ankara BAM 23. HD 2026/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200918500)
 
 Davacılar vekili özetle: Davacı ...'nun doğum yapmak için Ankara Dr. Sami Ulus Hastanesine başvurduğunu, davacı ile ilgili tüm takip işlemlerinin bu hastanede görevli ve davalıya sigortalı hekim Dr. ... tarafından gerçekleştirildiğini, davacının uzun süre suni sancı verilerek normal doğuma zorlandığını, 13/08/2013 tarihinde doğumun gerçekleştiğini, kötü tıbbi uygulama nedeni ile oksijensiz kalan küçük ...'nun özürlü olarak hayatını sürdürmek zorunda kaldığını beyan ederek; her bir davacı için ayrı ayrı 75.000,00 TL manevi tazminat ile 1.000,00 TL maddi tazminatın davalıdan alınmasına karar verilmesini istemiştir.
 
@@ -94,6 +104,8 @@ Sami Ulus Eğitim ve Araştırma Hastanesi Yenidoğan Yoğun Bakım Servisine ş
 Ankara 9. Asliye Ticaret Mahkemesi'nin 2017/888E., 2020/752K. sayılı 21/12/2020 tarihli kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Antalya BAM 14. HD 2026/413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226946400)
 
 Davalı ...
 
@@ -122,6 +134,8 @@ kazanılmış hak da dikkate alınarak bir karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 9. HD 2025/2007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili davacı Derya'nın 17/12/2016 tarihinde babası Ferhat'ın kullandığı ... plakalı araçta yolcu olarak bulunduğu esnada Ankara'dan dönüş esnasında Bolu Gerede yolunda aracın Çamlıdere istikametine girdiği sırada davalı... yönetimindeki... plakalı araç ile çarpışması sonucu yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, kazanın meydana gelmesinde savcılık kusur raporuna göre ... plakalı araç sürücüsü ...'un asli kusurlu, ... plakalı araç sürücüsü davalı...'ın tali kusurlu bulunduğunu, davacının kaza sonucu önce Kızılcahamam Devlet Hastanesi, daha sonra Ankara Eğitim Araştırma Hastanesine sevk olunduğunu, burada yapılan ameliyat sonucu yatalak ve %100 maluliyetli kaldığını, vesayet altına alındığını, kaza tarihinde müvekkilinin 28 yaşında evli ve çocuksuz olup Gebze adliyesinde zabıt katibi olarak görev yaptığını, devlet memuru olduğunu, kaza sebebiyle kesin ve geçici maluliyetten kaynaklı tazminat talepleri, SGK tarafından karşılanmayan tedavi giderleri taleplerinin olduğunu, kaza sebebiyle tarif edilemez nitelikte acılar ve ameliyatlar geçirdiğinden davalı...'dan 100.000 TL manevi tazminat talepleri olduğunu, ömür boyu
 bakıcı ihtiyacı bulunduğunu, konuşamadığını, tek başına yürüyemediğini ve bilincinin kapalı olduğunu, davalı ...
 
@@ -146,6 +160,8 @@ A-Davacı vekili, davalı ... Sigorta A.Ş. vekili ile davalı... vekilinin isti
 
 ## İstanbul BAM 43. HD 2025/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187933700)
+
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.1.
 
 …
@@ -169,6 +185,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca 
 
 ## Sakarya BAM 3. HD 2025/1737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172891300)
+
 Davalı ...
 
 …
@@ -180,6 +198,8 @@ Davacı vekili ıslah dilekçesinde; davayı ıslah etme zarureti hasıl olduğu
 Toplumsal hayatın bir parçası olarak hakim, manevi tazminat talepleriyle ilgili karar verirken; kendi yaşantısını ve gözlemlediği sosyolojik vakaları da birlikte değerlendirerek; nesnel bakış açısını da kaybetmeden hakkaniyete uygun bir kar vermelidir. Bu esaslar çerçevesinde, dosyaya kazandırılan soruşturma kayıtları ile tıbbi belgelere göre, davalının tam kusurlu eylemi nedeniyle davaya konu trafik kazasında eş ve babalarını kaybeden davacıların duyacağı üzüntü açık ve anlaşılırdır. Bu nedenle davalı vekilinin manevi tazminata ilişkin istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 35. HD 2025/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182494700)
 
 Davalı ...
 
@@ -198,6 +218,8 @@ Faturalandırılamayan tedavi giderine ilişkin olarak ise, HMK 31. maddesi uyar
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 2. Asliye Ticaret Mahkemesi tarafından verilen, 01/11/2024 tarihli, 2023/571 Esas - 2024/603 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Samsun BAM 3. HD 2025/877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165576700)
 
 Davalılar .... ve ....'ın vekili 14/03/2018 tarihli cevap dilekçesinde özetle; müvekkilinin anayola çıkmadan evvel sağa sinyal verdikten sonra soldan gelip olup olmadığını kontrol etmiş ve sonrasında yola çıktığını, müvekkilinin dönüşünü tamamladığı motorsikletin arkadan çarptığını, davacının çok süratli olması kazanın oluşunda ana etken olduğunu, davacının ehliyetinin olmadığı ve motorsikletin trafiğe çıkabilmek için ruhsatının da olmadığı, kaza sırasında kask takmaması davacı adına müterafik kusuru oluşturacağını, sgk tarafından bağlanan gelir vs. varsa kuruma rücu edilebilir ödeme yapılıp yapılmadığının sorulması ve tazminattan indirilmesinin gerektiğini, talep edilen manevi tazminat miktarının fahiş olduğunu, müvekkillerin kazanın olmasından itibaren davacıya destek olduklarını ve hastane aşamasında davacının sürekli takip ediliğini, ameliyat sırasında ailesinin yanında olduklarını ayrıca müvekkillerinin davacının hastane fark masrafları, kazada zarar gören motosikletin sigorta harici kalan tutarını, motosikletin çekici ve servise ulaştırılma işlemlerini, davacı ve araç sahibinin ruhsatsız araç kullanma ve ehliyetsiz motor kullanmaktan kaynanan trafik cezalarını ödediğini,
 davacının süreç boyunca maddi ve manevi yanında olduklarını beyanla, davanın reddine karar verilmesini talep ettiği anlaşılmıştır.

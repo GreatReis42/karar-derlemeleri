@@ -9,7 +9,7 @@ konu:
   - "3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR"
 bolum: "04-02-03"
 parca: "22/44"
-sira: "9193-9231"
+sira: "9194-9232"
 karar_sayisi: 39
 onceki: "bosanma.04-02-03.021.md"
 sonraki: "bosanma.04-02-03.023.md"
@@ -19,13 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR
 
-> Av. Hakan Dimdik, "Boşanma Davalarına İlişkin Emsal Kararlar" › §4. KUSUR › II. KARŞILIKLI KUSURLU DAVRANIŞLARIN DEĞERLENDİRİLMESİ › 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR · parça 22/44 · sıra 9193-9231. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 2. HD 2016/13600 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269810700)
-
-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı kadının erkeğin yeğeniyle kaçtığı ve aynı gün otobüs terminalinde yakalandığı bu şekilde güven sarsıcı davranış içine girdiği, davalı erkeğin de mahkemenin de kabulünde olduğu gibi küfür ve hakaret ettiği, birlik görevlerini yerine getirmediği, eşine sürekli fiziksel şiddet uyguladığı, alkol içip buna bağlı olarak huzursuzluk çıkardığı, bu haliyle boşanmaya sebep olan olaylarda erkeğin ağır kusurlu olduğunun anlaşılmasına göre davalı erkeğin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yersizdir.
+> Av. Hakan Dimdik, "Boşanma Davalarına İlişkin Emsal Kararlar" › §4. KUSUR › II. KARŞILIKLI KUSURLU DAVRANIŞLARIN DEĞERLENDİRİLMESİ › 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR · parça 22/44 · sıra 9194-9232. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 2. HD 2016/13489 K.
 
@@ -259,3 +253,9 @@ Mahkemece davacı erkeğin eşine fiziksel şiddet uyguladığı ve fiili ayrıl
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210123800)
 
 Mahkemece, boşanmaya neden olan olaylarda, davalı-karşı davacı kadının ağır kusurlu, davacı-karşı davalı erkeğin ise az kusurlu olduğu belirtilerek, kadının boşanma davasının reddine, erkeğin davasının kabulüne karar verilmiş ise de; yapılan yargılama ve toplanan delillerden; davacı-karşı davalı erkeğin de eşine karşı fiziksel şiddet uyguladığı, güven sarsıcı davranışta bulunduğu ve aşağıladığı anlaşılmaktadır. Bu durumda, taraflar arasında ortak hayatı temelinden sarsacak derecede ve birliğin devamına imkan vermeyecek nitelikte bir geçimsizlik mevcut ve sabittir. Olayların akışı karşısında davalı-karşı davacı kadın da dava açmakta haklıdır. Bu şartlar altında eşleri birlikte yaşamaya zorlamanın artık kanunen mümkün görülmemesine göre, davalı-karşı davacı kadının boşanma davasının da kabulüne karar verilmesi gerekirken, yetersiz gerekçe ile reddi doğru olmamıştır.
+
+## Yargıtay 2. HD 2016/8320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216626100)
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı-davalı kadının, eşinin ailesini küçümsediği, davalı-davacı erkeğin ise ailesinin müdahalesine sessiz kaldığı, güven sarsıcı davranışlarda bulunduğu ve eşini eve almak istemediği anlaşılmaktadır. Gerçekleşen bu olaylara göre davalı-davacı erkeğin ağır kusurlu olduğunun anlaşılması karşısında yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, peşin alınan harcın mahsubuna ve 136.00'şar TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 25.04.2016 (Pzt)…

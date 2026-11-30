@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2026/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203628000)
+
 Davacı vekili dava dilekçesinde özetle; ...sermayesinde bulunan %40 hissenin ...'e satışına ilişkin 30/03/1998 tarihli sözleşmeye ek 21/04/1999 tarihli sözleşme uyarınca 30/03/2000 tarihinde ödenmesi gereken toplam 16.643.000,00-USD ana para+faiz tutarındaki ikinci taksit bedelinin alıcı tarafından 03/04/2000 tarihinde, 4 gün gecikmeli olarak ödendiğini, vadesinde ödenmeyen taksit borcu için tahakkuk ettirilen 226.950,00-EUR cezai şart ve 16.811,00-USD gecikme faizinin, müvekkili idarenin 18/04/2000 tarihli yazısı ile alıcı ...'den istenildiğini, ancak ...'in 24/04/2000 tarihli yazısında taksit bedeline ilişkin havalenin 30/03/2000 tarihinde yapıldığını, dolayısıyla herhangi bir gecikmenin olmadığını ileri sürerek bu tutarları ödemediğini, müvekkili idare tarafından ...'e gönderilen 03/05/2000 tarihli yazıda söz konusu tutarların ödenmemesi halinde yasal yollara başvurulacağının bildirildiğini, bu yazıda verilen sürenin sona erdiği 16/05/2000 tarihine kadar yine bir ödeme yapılmadığını, bunun üzerine müvekkili idarenin, toplam 243.761,00-USD alacağının banka tarafından düzenlenen teminat mektubundan tazmini için 02/06/2000 tarihinde bankaya bildirimde bulunulduğunu, ancak banka
 tarafından teminat mektubunun 30/03/2000 tarihinde ödendiği belirtilerek, herhangi bir ödeme yapılamayacağının bildirildiğini, müvekkili idare tarafından bankaya 09/06/2000 tarihinde tekrar yazı yazıldığını, ancak banka tarafından herhangi bir işlem tesis edilmediğini, bunun üzerine davalı banka aleyhine 250.273,00-USD'nin tahsili için ....
 
@@ -43,6 +45,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 16. HD 2026/501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201877700)
+
 Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmeliğinin 8/1. maddesinde öngörülen şartın gerçekleşip gerçekleşmediği dolayısı ile alacaklının yetkili hamil olup olmadığı, alacağın miktarı ve tahsilinin gerekip gerekmediği yargılamayı gerektirdiğinden davanın kabulü ile İstanbul 11. İcra Dairesinin ... Esas sayılı takibin davacı/borçlular yönünden İİK md. 170/a-2 gereğince iptaline karar verilmiştir.
 
 …
@@ -50,6 +54,8 @@ Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmeliğinin 
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince ihtiyati hacze itiraz eden vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2026/200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196293000)
 
 Davacı vekili özetle: Müvekkili tarafından Ankara 32. İcra Müdürlüğü'nün 2015/3537 sayılı dosyası ile dava dışı ... Yapı A.Ş.'ye (...) karşı kambiyo senedine dayalı icra takibi başlatıldığını ve takibin kesinleştiğini, söz konusu takip dosyası kapsamında borçlu ...'nın dava dışı ...
 
@@ -66,6 +72,8 @@ Borçluya ait mahcuzun satış bedeli bütün alacaklıların alacağını karş
 Ankara 6. Asliye Ticaret Mahkemesi'nin 2023/316 E., 2024/150 K. sayılı 20.03.2024 tarihli kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Ankara BAM 23. HD 2026/61 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191072700)
 
 Davacı vekili özetle: Davaya konu icra dosyası incelendiğinde görüleceği üzere 89/2 ve 89/3 haciz ihbarnamelerinin doğrudan müvekkilinin m.TK 21/2 gereğince mernis adresine çıkarıldığını, ancak doğrudan m.21/2 ye göre tebligat çıkartılmasının usulsüz olduğunu, usulsüz tebligat gönderildiği için ihbarnamelerin tebliğ tarihinin müvekkilinin icra dosyasını öğrenme tarihi olan 17.05.2022 tarihi olarak düzeltilmesi gerektiğini, borçlu şirketin müvekkili nezdinde herhangi bir alacağının olmadığını, takibe konu senetlerin geçersiz olduğunu iddia ederek müvekkilinin dava dışı takip borçlusu ...
 
@@ -102,6 +110,8 @@ Her ne kadar dava dilekçesinde, daha önce icra mahkemesine dava açıldığı 
 
 ## İstanbul BAM 13. HD 2025/1896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184220100)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava; İstanbul Anadolu 15. İcra Müdürlüğü'nün ... esas sayılı kambiyo takibine dayanak bonodan ötürü davalıya borçlu olmadığının tespiti istemli menfi tespit davasıdır. Davacı tarafından eldeki menfi tespit davası ikam edilmeden önce İstanbul Anadolu 5 Asliye Ticaret Mahkemesi'nin 2025/327 D.İş sayılı dosyası üzerinden, icra veznesine yatacak paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı verilmesi talep edilmiş, mahkemece 2025/327 D.İş, 2025/288 Karar sayılı ve 11/03/2025 tarihli karar ile istemin %15 teminat mukabilinde kabulüne karar verilmiştir. Bu karara karşı aleyhine ihtiyati tedbir kararı verilen tarafından itiraz kanun yoluna başvurulmuştur.
 Davacı tarafından ihtiyati tedbir kararı akabinde, arabuluculuk süreci tamamlanarak 21/04/2025 tarihinde eldeki menfi tespit davası ikame edilmiş, mahkemece, menfi tespit davasının eki sayılan ihtiyati tedbir dosyasına sunulan itiraz duruşmalı olarak değerlendirilmiş ve 18/07/2025 tarihli ara karar ile tedbire itirazın reddine karar verilmiştir. Davalı yanca tedbire itirazın reddine dair bu karara karşı istinaf kanu yoluna başvurulmuştur. İstanbul Anadolu 15. İcra Dairesi'nin ... esas sayılı takip dosyası kapsamından; davalının davacı aleyhine, 250.000,00-Euro bedelli, 02/10/2024 tanzim tarihli, 05/02/2025 vadeli bonoya dayalı olarak toplam 250.000,00-Euro alacağın tahsili talebiyle kambiyo senetlerine özgü icra takibi başlattığı anlaşılmıştır.İİK'nın 72/3. maddesi uyarınca; icra takibinden sonra açılan menfi tespit davasında tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak borçlu gecikmeden doğan zararları karşılamak ve alacağın %15'inden az olmamak kaydıyla göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yolu ile icra veznesindeki paranın alacaklıya verilmemesini isteyebilir.
 6100 Sayılı HMK'nın 389/1 fıkrası uyarınca; mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. Yine 6100 Sayılı HMK'nın 390/3 maddesine göre, tedbir talep eden, öncelikle tedbir istemine ilişkin dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden haklılığını yaklaşık olarak ispat etmek zorundadır. Buradaki ispatın ölçüsü, “yaklaşık ispat” kuralına göre belirlenir.Somut olayda, dosya içeriği delillere göre, HMK.
@@ -112,6 +122,8 @@ Davacı tarafından ihtiyati tedbir kararı akabinde, arabuluculuk süreci tamam
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 1. HD 2025/1631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183856700)
 
 Davacı Vekili İddia ve Beyanlarında Özetle; alacaklı olduğu iddia edilen tarafa 7.500,00TL borcu ve borcun vadesinin de 17/11/2022 tarihi olmasına rağmen açığa atılan imzanın kötüye kullanılarak bedelin ve vade tarihinin farklı doldurulduğunu, bu nedenle ... İcra Müdürlüğünün 2022/.... Esas sayılı takip dosyasındaki takibe ve borca itiraz ettiklerini, ayrıca kambiyo senedindeki rakam ile yazılan bedel ve yazı ile yazılan bedel arasında farklılık olduğunu, yazı ile belirtilen bedelin belirsiz olması sebebiyle yazıdaki bedele de itibar edilemeyeceğinden takibe konu senedin kambiyo senedi vasfında olmadığını beyan ederek öncelikle takibin durdurularak takibin iptali ve İİK gereğince lehine tazminat hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -129,6 +141,8 @@ Usulüne uygun şekilde icra mahkemesinde açılan itirazın kaldırılması dav
 
 ## İstanbul BAM 13. HD 2025/1499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179347400)
+
 Davacı vekili 15/07/2025 tarihli talep dilekçesinde özetle; daha önce dava dilekçesinde açıklamış oldukları hususlar doğrultusunda Mahkemece 30.05.2025 tarihinde ve 26.06.2025 kurulan ara kararlar neticesinde talepte bulundukları İhtiyati Haciz için kısmen kabul kısmen red kararı verildiğini, 26.06.2025 tarihinde verilen ara kararın UYAP sistemine 08.07.2025 tarihinde yüklenmiş olup daha öncesinde taraflarınca karara ulaşılamadığını, 10.07.2025 tarihinde Mahkeme dosyasına sundukları beyan dilekçesi ile Davalı/Borçlular aleyhine açmış oldukları İstanbul Anadolu 8. İcra Dairesi'nin ...
 
 …
@@ -141,6 +155,8 @@ Davalı ... Ali ... ve Ümit ...'ın istinaf başvurusunun 6100 sayılı HMK' n�
 
 ## İstanbul BAM 37. HD 2025/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143022100)
+
 İcra Hukuk Mahkemesi Esas-Karar No: değerlendirmeleri yapmıştır:"Somut olayda şikayete konu edilen ihtiyati haciz kararı İİK'nun 264/3. maddesine göre verilmiş olup, gerçekte ihtiyati tedbir niteliğinde bir karar olduğu, henüz herhangi bir icra takibinin başlatılmadığı, sadece genel mahkeme yargılaması sırasında verilen ihtiyati haciz kararının infaz edildiği görülmüştür. O halde; ilk derece mahkemesince, ihtiyati haciz hakkında bir takibin bulunmadığı, ihtiyati haczin ihtiyati tedbir niteliğinde olduğu değerlendirilerek ihtiyati haczin infazına ilişkin şikayetlerin de kararı veren Konya 4. İş Mahkemesince incelenmesi gerektiği gerekçesiyle davanın görevsizlik nedeniyle usulden reddine karar verilmesi gerekirken işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir."İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi 2020/2224 E., 2022/1032 K. Sayılı kararında da aynı yönde şu değerlendirmeleri yapmıştır:"İcra mahkemesi, genel mahkemelerce verilen tedbir ya da takibe bağlı olmayan ihtiyati haciz kararlarının infaz ve denetim makamı değildir.
 İhtiyati haciz işlemlerinin icra müdürlüğünce yerine getirilmesi kararı, infazının icra mahkemesince denetlenmesi sonucunu doğurmaz. Zira, bu hallerde icra memuru ihtiyati haciz kararını yerine getirme görevlisidir. Borçlu hakkında bir takip başlatılmaksızın, genel mahkemelerce verilen tedbir niteliğindeki ihtiyati haciz kararlarının infazına ilişkin şikayetler ile teminat karşılığında haczin kaldırılması taleplerinin icra mahkemesince incelenmesi mümkün değildir. Yine İİK'nın 261/3. maddesinde yazılı; ihtiyati haczin infazı ile ilgili şikayetlerin infazı yapan icra dairesinin bağlı olduğu icra mahkemesine yapılacağı yolundaki hüküm yalnızca infaza yönelik şikayetlerde İcra Mahkemesini görevli kılmakta ise de; henüz esas takibe geçilmemiş olduğu hallerde teminat karşılığında haczin kaldırılması, teminat miktarının belirlenmesi, teminatın icra müdürlüğünce belirlenip belirlenmeyeceğine ilişkin uyuşmazlıkların çözümünde İİK'nın 266. maddesinde yazılı ayrıksı hüküm nedeniyle icra mahkemesini görevli kılmamaktadır.
 
@@ -149,6 +165,8 @@ Fıkrasının (c) bendi uyarınca görevin dava şartı olduğu ve resen gözeti
 Maddesi kapsamında takibe başlanması niteliğinde olmaması nedeniyle usul ekonomisi açısından iki mahkeme tarafından karşılıklı verilen kesinleşmeyen görevsizlik kararının bu şekilde değerlendirilerek ihtiyati haciz aşamasında olan ve ihtiyati haczin infazına yönelik talep nedeniyle görevli mahkemenin genel mahkeme olan mahkeme olarak belirlenmesi gerektiği anlaşılmıştır.(İSTANBUL BÖLGE ADLİYE MAHKEMESİ 18.
 
 ## İstanbul BAM 44. HD 2025/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182854100)
 
 Rent A Car kaşeli dava dışı ... ismi e imzası bulunan tarihsiz belge içeriğinde , "15/04/2011 tarihli sözleşmeye istinaden kiralamış olduğunuz ... plakalı aracı 30/04/2011 tarihinde ...'ın eşi ... tarafından teslim alınmıştır . Bu nedenle kira sözleşmesinin teminatı olarak alınan (araç hasarı-trafik cezası , belli olmadığından boş imzalı olarak alınan ) ... tarafından imzalanmış bono ...'a 30/04/2014 tarihinde elden geri verilmiştir. " şeklinde olduğu görülmüştür. Dosyada mevcut Üsküdar 5. Noterliğince tanzim edilen 23.03.2012 tarih ve ... yevmiye numaralı vekaletnamede , davacının davalı şirket işlerini takip etme konusunda yetkili kılındığı, vekaletnamede davalı şirketi temsilen ... 'ın yer aldığı, dayanak olarak Üsküdar 5. Noterliğinin 08.03.2011 tarihli ... y.nolu tercüme tasdik belgesinden davalı şirketi ...'ın temsile yetkili olduğunun belirtildiği görülmüştür. Aynı şekilde dosyada mevcut Beyoğlu 27.Noterliği 14.02.2005 tarihli ve ... nolu vekaletname, Üsküdar 5.Noterliği 2012/11158 nolu imza sirkülerine göre alacaklı ... ... AG’nin yetkilisi ... olduğu anlaşılmıştır.
 Somut olayda , davacı ve davalı şirket temsilcisi arasında sulh protokolü tanzim edildiği, davacının dava dilekçesinde senet nedeniyle borçlu olmadığının ispatı bakımından delil olarak bu belgeye dayandığı dikkate alındığında bu protokolün eldeki davaya etkisi üzerinde durulması gerekmektedir. Taraflar ve avukatlarının huzurunda düzenlenip imza edilen "ANLAŞMA BELGESİ" başlıklı protokol incelendiğinde, Taraflar arasında evlilik, müşterek çocuk, karşılık şikâyete tabi suç duyuruları, açılmış ceza davası, maddi konularda uyuşmazlık bulunduğu ve tarafların bu uyuşmazlıklar hakkında anlaşarak sonlandırdıkları belirtilerek anlaşılan hususlar protokole yansımıştır. Söz konusu protokolün 7.maddesinde "... Türkiye de temsilcisi olduğu ... ... AG'n şirketinin açmış olduğu İstanbul 7.İcra Müdürlüğü ... E. Sayılı dosyasından mütevellit ...'ın malvarlığına konulan tüm haciz ve takibatlar kaldırılacaktır. İcraya konulmuş senet tahsil harcı istenmeden takibin kaldırılmasına müteabiken senet ...'a iade edilecektir. ... gerek kendisi gerekse ... ... Ag yedinde başkaca senet bulunmadığını taahhüt eder.

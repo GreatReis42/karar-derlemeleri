@@ -189,7 +189,7 @@ Bu genel bilgilerden sonra, somut olaya baktığımızda; taraflar arasında adi
 
 Adi ortaklıklarda idareci ortak olağan şirket işlerini yürütmeye yetkilidir. Olağanüstü işler için ise bütün ortakların ittifakı şarttır (818 sayılı BK. 525). Diğer bir deyimle idare hakkı olağan işleri kapsar. Dava açmanın olağan işlerden olup olmadığı hususuna gelince, 818 sayılı BK'nın 530. maddesi hükmü gereğince idareci ortak ile diğer ortaklar arasındaki ilişkiler, vekalet hükümlerine tabidir. Oysa BK'nın 388/3. maddesine göre özel yetki olmadıkça vekil dava açamaz. 818 sayılı BK'nın 388/3. maddesinde yazılı işler için ortaklık kararı gerekir. Davada böyle bir ortaklık kararı mevcut olmadığından ve vekil durumunda olup vekaletname vermiş olan idareci ortağın bu durumda dava açma hakkı bulunmadığının kabulü gerekir.
 
-Diğer yandan, adi ortaklığın tüzel kişiliği mevcut değildir. Bu itibarla adi ortaklık adına davayı da bütün ortakların (gerçek kişilerin) veya diğer ortaklardan bu konuda açık yetki almış idareci ortağın açması gerekir. Bu nedenle davada taraf olmayan ve davacı ile aralarında elbirliği ile mülkiyet hükümleri uygulanacak bulunan Ali Suat Sılalıoğlu'nun davaya dahil edilerek taraf teşkili sağlanmadan işin esasına girilerek karar verilmesi doğru görülmemiştir …
+Diğer yandan, adi ortaklığın tüzel kişiliği mevcut değildir. Bu itibarla adi ortaklık adına davayı da bütün ortakların (gerçek kişilerin) veya diğer ortaklardan bu konuda açık yetki almış idareci ortağın açması gerekir. Bu nedenle davada taraf olmayan ve davacı ile aralarında elbirliği ile mülkiyet hükümleri uygulanacak bulunan ...'nun davaya dahil edilerek taraf teşkili sağlanmadan işin esasına girilerek karar verilmesi doğru görülmemiştir …
 
 ## Yargıtay 13. HD 2011/7625 K.
 

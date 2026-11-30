@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163306600)
+
 Uyuşmazlıkların çözümü konusunda temel olarak iki sistem bulunmaktadır. Birincisi, yargı yoluyla uyuşmazlıkların çözümü, diğeri ise yargılama yapılmadan uyuşmazlıkların çözümüdür. Arabuluculuk kurumunu da içine alan bu ikinci sistem, alternatif uyuşmazlık çözüm yöntemi olarak adlandırılmaktadır.
 
 Ülkemizde hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak arabuluculuk, ilk defa 07.06.2012 tarihli ve 6325 sayılı Kanun ile kabul edilmiştir. Daha sonra başta 12.10.2017 tarihinde kabul edilen 7036 sayılı İş Mahkemeleri Kanunu (7036 sayılı Kanun) olmak üzere bazı kanunlarla arabuluculuk, dava şartı hâline getirilmiştir.
@@ -112,6 +114,8 @@ Somut uyuşmazlıkta dava dilekçesinde, davalı olarak "... Bakanlığına izaf
 
 ## Yargıtay 9. HD 2025/9608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189962800)
+
 Uyuşmazlık, husumet, ücret, dava konusu tazminat ve alacaklara hak kazanılıp kazanılmadığı ile alacakların hesabına ve arabuluculuk anlaşma belgesinin dava konusu işçilik alacaklarına etkisine ilişkindir.
 
 Arabuluculuk, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 2/1-(b) hükmünde "Sistematik teknikler uygulayarak, görüşmek ve müzakerelerde bulunmak amacıyla tarafları bir araya getiren, onların birbirlerini anlamalarını ve bu suretle çözümlerini kendilerinin üretmesini sağlamak için aralarında iletişim sürecinin kurulmasını gerçekleştiren, tarafların çözüm üretemediklerinin ortaya çıkması hâlinde çözüm önerisi de getirebilen, uzmanlık eğitimi almış olan tarafsız ve bağımsız bir üçüncü kişinin katılımıyla ve ihtiyarî olarak yürütülen uyuşmazlık çözüm yöntemini ..." olarak tanımlanmıştır. Uyuşmazlık ise tarafların üzerinde serbestçe tasarruf edebilecekleri çıkar aykırılığından doğan ve özel hukuktan kaynaklanan her türlü anlaşmazlıktır.
@@ -126,13 +130,19 @@ Anlaşma belgesinde ayrıca davacı işçinin çalıştığı süre boyunca ücr
 
 ## Yargıtay 9. HD 2025/8378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179768200)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davacının taraf değişikliğine ilişkin talebi üzerine davalı Site Yönetimi taraf olmaktan çıkartılarak davacının çalıştığı Sitede kat maliki olan ve arabuluculuk görüşmelerine katılan \[...]'nun bizzat davalı sıfatı ile davaya dâhil edildiği, davacının çalıştığı binanın hangi dönemde kömür kaloriferiyle ve hangi dönemde doğalgaz ile ısındığı hususunun araştırıldığı, davacının işyeri çalışma düzeninin ortaya çıkartılması amacı ile yine İlk Derece Mahkemesine talimat yazılarak davacının çalışmasının geçtiği apartmanda keşif yaptırıldığı, davacının toplam 7 yıl 1 ay 13 gün hizmet süresinin bulunduğu, iş sözleşmesinin işverence haklı neden olmaksızın feshedildiği, davacının kapıcı olarak çalıştığı dönemde fazla çalışmasını ispat edemediği, ancak binada tadilat yapılan dönem yönünden davacının çalışma düzeninin farklılaştığı, davacının bu döneme ilişkin olarak haftalık 18 saat fazla çalışmasının tanık beyanları ile ispatlandığı gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/5820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173086800)
+
 Uyuşmazlık, asıl işveren alt işveren ilişkisinin kanuna uygun kurulup kurulmadığı ve muvazaaya dayanıp dayanmadığı, buna bağlı olarak davacının ilave tediye alacağına hak kazanıp kazanmadığı ve bu alacağın hesaplanması ile arabuluculuk dava şartına ilişkindir.
 
 ## Yargıtay 9. HD 2025/5683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172918900)
 
 Uyuşmazlık, işçilik alacaklarının tahsili için açılan alacak davası ile ihtiyari arabuluculuk anlaşma belgesinin iptali davasının birlikte görülüp görülemeyeceği noktasında toplanmaktadır.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645742300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, çek aslına ulaşabilmek amacıyla yazılan müzekkerelerden sonuç alınamadığını, çek aslının ibrazı yükümlülüğü ve ispat yükünün temlik alan davalıda bulunması nedeni ile çek aslının ibrazı için davalı vekiline 1 aylık kesin süre verildiği, ancak davalı vekili tarafından beyan dilekçesinin 12/11/2019 tarihli celsede tetkiki ile de çek aslının ibrazı için bankaya müzekkere yazılması talep edildiği, mahkemece de temlik eden davalı bankaya tahkikat aşamalarında müteaddit defalar yazılan müzekkerelere rağmen çek bulunamadığından yeniden müzekkere yazılması talebinin reddine karar verildiği ve davalının çek üzerinde bulunan imzanın davacı eli mahsulü olduğunu bu ispat edememesi nedeni ile davacının uyuşmazlık konusu çekten ve bu çeke dayalı girişilen icra takibinden borçlu bulunmadığı gerekçesiyle, davacının davalıya 10/03/2016 düzenleme tarihli 25.500-TL bedelli çekten ve çeke dayalı başlatılan takip dosyasından dolayı davalıya borçlu olmadığının tespitine, davacının kötüniyet tazminatı isteminin İİK 72/5 maddesi gereğince reddine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2020/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617631200)
+
 Senet ödemesi " açıklaması ile yapıldığının anlaşıldığı, dava konusu senede ilişkin ödeme iddiasının bu şekilde ispat edildiği, 04/11/2015 tarihinde senedin son ve yetkili hamili olan ve senedi Protesto ettiren ...'ya yapılan ödemenin geçerli olup, davacı taraf bu ödeme ile bu senede ilişkin borçtan kurtulmuş olduğundan anılan senedin ödenmediği iddiası ile yeniden önceki ciranto lehtar ...'ye iade edilip ... tarafından yaklaşık 1 yıl kadar sonra 06/09/2016 tarihinde yeniden icra takibine konu edilmesinin davalı taraflar bakımından kötü niyet oluşturacağı, davacının senet bedelini ödemesi nedeniyle hakkında yeniden İcra takibi başlatılmasının yerinde bulunmadığı gerekçesiyle; "Davacının davalılar ... ve ...'ya Bursa .... İcra Müdürlüğü'nün ... esas sayılı icra takibine konu 25/10/2015 tarihli 6.000,00 TL bedelli senetten dolayı borçlu bulunmadığının TESPİTİNE, Davacının Kesinleşen İcra takibi nedeniyle ödemek durumunda kaldığı Fazlaya ilişkin kısmı saklı tutularak 6.000,00 TL nin davalı ...'den İSTİRDATINA," karar verilmiş, karara karşı davalı ... tarafından istinaf yoluna başvurulmuştur. Davalının istinaf sebepleri;
 Davanın ödeme sebebiyle istirdat davasına dönüşmüş olmasına rağmen davaya menfi tespit davası olarak devam edilmesinin hatalı olduğu, 04/11/2015 tarihinde yapılmış olan ödemenin tarafına değil ...'ya yapılmış olduğu, bu ödemenin kendisini bağlamadığı, davacının aynı taleple açmış olduğu İcra Hukuk Mahkemesi'ndeki davanın reddine karar verildiği, takibin kötü niyetli olarak başlatılmadığı, davanın reddine karar verilmesi gerekirken kabulüne karar verilmesinin hatalı olduğu hususlarına ilişkindir. İnceleme, 6100 Sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek duruşmasız olarak yapılmıştır. Dava, 2004 Sayılı İİK'nın 72/3. maddesi gereğince menfi tespit talebine ilişkin bulunmaktadır.
 
@@ -41,6 +45,8 @@ Davanın ödeme sebebiyle istirdat davasına dönüşmüş olmasına rağmen dav
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun Bursa 1. Asliye Ticaret Mahkemesi'nin 11/07/2017 tarih ve 2017/86 E., 2017/796 K. sayılı kararına karşı davalı ... tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2019/2357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538014200)
 
 …
 

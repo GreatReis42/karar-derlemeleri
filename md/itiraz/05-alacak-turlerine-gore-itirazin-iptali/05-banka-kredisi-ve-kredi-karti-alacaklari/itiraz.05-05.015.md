@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040684100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 07/12/2023 tarih ve 2023/135 Esas - 2023/851 Karar sayılı kararı ile; " Dava, ilamsız icra takibine vaki itirazın İİK'nın 67/1. maddesi uyarınca iptali ile İİK 67/2.maddesi uyarınca icra inkar tazminatı istemlerine ilişkindir. Dosyada tarafların bildirdiği belgeler, İstanbul ...
 
 …
@@ -40,6 +42,8 @@ Taraflar arasında sözleşmenin ifa edileceği yer belirlenmemişse, ifa yerini
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074277200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ... Şubesi ile dava dışı ... Mob.
 
@@ -65,6 +69,8 @@ olarak gösterildiği, yapılan hesaplamada asıl alacak 537.983,21 TL olarak te
 
 ## İstanbul BAM 43. HD 2024/856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058263600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " Tüm dosya ve deliller birlikte değerlendirildiğinde açılan dava, itirazın iptali davası olup davacı banka ile dava dışı
 
 ...
@@ -80,6 +86,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 12. HD 2024/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041328400)
+
 …
 
 : Dava,genel kredi sözleşmesinden doğan alacağın tahsili için yapılan icra takibine vaki itirazın iptaline ilişkindir. Davalı alacaklı banka tarafından icra takibinde ,ticari kredi ve kredi kartı alacağı ayrıştırılmadan 85.173,65 -TL asıl alacak olmak üzere 227,61 -TL ihtarname gideri , 606- TL ihtiyati haciz vekalet ücreti ,121-TL ihtiyati haciz masrafı, 10.080,83- TL takipten evvel işlemiş faiz, 504,04- TL BSMV olmak üzere toplam 96.713,13TLnin tahsili için 31.10.2019 tarihinde icra takibi başlatılmıştır. İcra dosyasında mevcut ihtiyati haciz kararında 606- TL vekalet ücreti ile 117,50- TL yargı giderine hükmedilmiştir. İhtiyati haciz kararı her iki davalının sorumlu olduğu borç miktarı 36.500,71 -TL için verildiğinden her iki borçlu bakımından hesaba katılması gerekmektedir. Davalı alacaklı banka ; 19.9.2019 tarih ... yevmiye nolu ihtarname ile her iki borçluya ihtarname keşide ederek 6090 -TL 3 adet çek tazmin bedeli 27.028,18 -TL rotatif krediden olmak üzere 36.500,71- TL alacak talebinde bulunmuş,hesap kat ihtarı asıl borçluya sözleşmedeki adresine gönderilmiş ise de ;20.9.2019 tarihinde yapılamadığından iade edilmiştir.
@@ -90,6 +98,8 @@ Davacı vekilinin yargı gideri bakımından istinafı konusuz kalmış ise de; 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 14. Asliye Ticaret Mahkemesi'nin 2020/100 Esas - 2021/553 Karar sayılı 21/06/2021 tarihli kararının, HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Erzurum BAM 3. HD 2024/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024603700)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin en başta akdedilen Genel Kredi Sözleşmesine sadece imzalarını attıklarını, iradeleri 30.000,00-TL - 35.000,00-TL tutarında çıkması düşünülen krediye kefil olmak olduğunu, ancak kredi çıkmadığını ve kefilliklerinin son bulduğunu, sonraki ayda ise 35.000,00-TL civarında bir kredi çıktığını, bu kredinin de ödenerek kapatıldığını, dolayısıyla müvekkilinin hiç bir şekilde davacı bankaya borcu olmadığını, davanın reddi ile takibin iptalini, alacağın % 20'sinden aşağı olmamak üzere kötüniyet tazminatı ödenmesine karar verilmesini talep etmiştir.
 
@@ -112,6 +122,8 @@ Dosya kapsamı itibariyle, davacı banka ile dava dışı asıl borçlu ... Hafr
 
 ## Ankara BAM 21. HD 2024/787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046249100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile dava dışı asıl kredi borçlusu ...Şti. arasında davalının müteselsil kefaleti ile genel kredi ve teminat sözleşmesi imzalandığı, sözleşme uyarınca kredi hesapları açıldığı ve krediler kullandırıldığı, dava dışı kredi borçlusunun, kredi borçlarını ödememesi üzerine kredi hesapları kapatılarak davalı ile dava dışı asıl borçlu ile müteselsil kefil borçlulara Bartın 1.
 
 …
@@ -132,6 +144,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 05/10/2022 tarih ve 2021/365 Esas 2022/73
 
 ## İstanbul BAM 43. HD 2024/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048365600)
+
 …
 
 : Dava; genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibine borçlunun itirazının iptali davasıdır. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, davalılar vekili tarafından yasal süresi içinde yukarıdaki nedenler ile istinaf kanun yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde; yapılan yargılamada eksik inceleme bulunup bulunmadığı, davalının temerrüte düşüp düşmediği, müteselsil kefile başvuru şartlarının gerçekleşip gerçekleşmediği ve icra inkar tazminat koşullarının oluşup oluşmadığı noktalarındadır. Davacı alacaklı ... A.Ş tarafından davalı müteselsil borçlu hakkında İstanbul ...İcra Müdürlüğünün ... Esas sayılı dosyası ile alacağın tahsili istemiyle ilamsız icra takibine özgü takip başlatıldığı, borçlu vekilince süresi içinde borca itiraz edildiği, takibin durduğu, itiraz dilekçesinin tebliğe çıkarılmadığı ve eldeki itirazın iptali davasının açıldığı görülmektedir.
@@ -148,6 +162,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davalı vekilinin ist
 
 ## İstanbul BAM 13. HD 2024/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026911000)
+
 Noterliği'nin 08.10.2019 tarihli kat ihtarnamesinde alacağın dayanağının Ticari Yapılandırma Kredisi ve referans numarasının ... olduğu, davacı banka ile dava dışı asıl borçlu arasında imzalanan 15.03.2019 tarihli Yeniden Yapılandırma Protokolünün 2. maddesinde protokolün konusunun, taraflar arasında imzalanan 04.12.2017 tarihli genel kredi sözleşmesinden kaynaklanan borçların tespiti, yeniden yapılandırılması olarak açıklandığı ve 3. maddesi ile protokolün, davacı bankanın dava dışı asıl borçluya kullandırılan ..., ..., ..., ..., ..., ... ve ... ve ... risk nolu krediler sebebiyle 15.03.2019 tarihi itibariyle 2.675.001,86 TL alacağı için yapıldığının kabul edildiği, bilirkişi kök raporunda protokolde referans numaraları belirlenen tüm kredilerin hangi genel kredi sözleşmesi kapsamında kullandırıldığının tespit edildiği, buna göre protokole dahil edilen tüm kredilerin ve kredi kartlarının davalının kefil imzasının bulunmadığı 04.12.2017 ve 13.04.2018 tarihli genel kredi sözleşmeleri kapsamında kullandırıldığı, davalı tarafın bilirkişi raporuna itiraz ve istinaf dilekçesinde beyan ettiği ve davalının imzasının bulunduğu genel kredi sözleşmeleri kapsamında kullandırılan diğer
 kredilerin ise protokole dahil edilmediği, bu minvalde davalının, kefil olmadığı genel kredi sözleşmeleri uyarınca kullandırılan ticari kredi ve tahsis edilen ticari kredi kartı borcu nedeniyle davacı bankaya karşı herhangi bir sorumluluğunun bulunmadığı, Mahkemece davanın reddine karar verilmesinin usul ve yasaya uygun, davacı vekilinin aksi yöndeki tüm istinaf sebeplerinin ise haksız olduğu anlaşılmıştır. Öte yandan davalı tarafça süresi içerisinde davaya cevap verilmemiş ise de, davalı vekili tarafından bilirkişi raporuna karşı beyan dilekçesi sunulmuş ve bu dilekçede davacı aleyhine kötü niyet tazminatına hükmedilmesi talep edilmiştir. İİK'nın 67. maddesi uyarınca açılan itirazın iptali davalarında davanın reddine karar verilmesi halinde davalı borçlu lehine kötü niyet tazminatına hükmedilebilmesi için davacı alacaklının takibinde kötü niyetli olduğunun dosya kapsamı itibariyle ortaya konması gerekir.
 
@@ -158,6 +174,8 @@ Somut olayda her ne kadar davalı taraf borçtan sorumlu değilse de, dosya kaps
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı bankanın istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040645600)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın müşterilerinden olan dava dışı ... Müh. … A.Ş’ye, davalılar ... ve ...’in müşterek borçlu müteselsil kefil olarak imzaladıkları genel kredi sözleşmesine dayalı olarak kredi kullandırıldığını, şirketin kredi borcunu ödememesi üzerine hesap kat ihtarının asıl borçlu ve kefillere keşide edildiğini, sonrasında borcun ödenmemesi nedeniyle Ankara 12.İcra Müdürlüğü'nün 2016/15224 Esas sayılı dosyası ile nakdi-gayrinakdi alacağa ilişkin ilamsız icra takibi yapıldığını, ancak davalıların haksız itirazı sonucunda takibin durduğunu iddia ederek davalıların haksız itirazlarının iptali ile takibin devamına, İİK’nun 67/2.maddesine göre %20’den az olmamak üzere tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -178,6 +196,8 @@ Ankara 12.İcra Müdürlüğü'nün 2016/15224 Esas sayılı dosyasının incele
 Asıl ve birleşen davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031840800)
 
 Davalılar vekili tarafından, "....Dava dilekçesi ve tensip zaptının usulüne uygun olarak müvekkillerine tebliğ edilmediğini, her ne kadar Tebligat Kanunu 21. maddesine göre muhtara tebligat yapıldığı belirtilmiş ise de, davalı müvekkilleri açısından bina kapısına herhangi bir haber kağıdının yapıştırılması ve komşulardan birine haber verilmesinin söz konusu olmadığını, buna ilişkin tebligat parçasının da dosya içerisinde bulunmadığını, haliyle müvekkillerinin aleyhinde açılan bu davadan haberi olmamakla birlikte 24/02/2021 tarihli ön inceleme duruşmasının 1 nolu ara kararında bahsi geçen 'yokluklarında yargılamaya devam olunabileceği' ihtarından da haberleri olmasının beklenemeyeceğini, müvekkillerinin işbu davadan tebliğ edilen bilirkişi raporu ile haberdar olduğunu, adil yargılanma hakları ve hukuki dinlenilme haklarının ihlal edildiğini, dava dilekçesine cevap veremediklerini ve duruşmalarda hazır bulunamadıklarını, mahkemenin, usulüne uygun olarak tarafı duruşmada hazır etmedikçe elverişli bir hüküm vermesinin beklenemeyeceğini, müvekkillerinin icra takibine borçlu olmadıklarına dair itirazda bulunmalarına ve takibin durdurulmasına rağmen alınan bilirkişi raporunda borçlu
 olmadıklarına dair hiçbir değerlendirme yapılmadan sadece davacı taraf lehine rapor hazırlanmasının kabul edilemeyeceğini, hazırlanan bilirkişi raporunda hatalı ve yanılgılı bir değerlendirme ile hesap tablosu oluşturulduğunu, bilirkişi raporunda da görüleceği üzere kredi kartı borcuna ilişkin olarak 12/09/2019 tarihli ihtarnamenin kendilerine tebliğ edilmediğini, iade edildiğini, müvekkilleri kredi kartı borcuna ilişkin ihtarnameden haberdar olmadığından belirtilen bir haftalık süre içerisinde ödeme halini de bilmelerinin beklenemeyeceğini, aleyhe kabul anlamına gelmemek kaydıyla temerrüt tarihinin takip tarihi itibariyle esas alınarak hesaplama yapılması gerektiğini, açıklanan nedenlerle müvekkillerinin savunma hakkı kısıtlanmış olmakla birlikte itirazlarının değerlendirilmediğini, eksik inceleme ile oluşturulan bilirkişi raporu esas alınarak verilen hükmün usul ve yasaya aykırı olduğunu..." beyanla, mahkeme kararı istinaf kanun yoluna getirilmiştir.

@@ -34,6 +34,8 @@ Tarafların iddia ve savunmaları, ticari defter kayıtları ile bilirkişi rapo
 
 ## İstanbul BAM 44. HD 2024/1716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083097700)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; ispatlanamayan davanın reddine karar verilmiştir.
 
 …
@@ -45,6 +47,8 @@ Açıklanan sebeplerle, 6100 Sayılı HMK'nın 353/1-b/2. maddesine göre İlk D
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 14. Asliye Ticaret Mahkemesinin 21/12/2021 tarih, 2020/446 E., 2021/1134 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099091200)
 
 Dava; icra takibinden ve takip dayanağı olan çekten borçlu olunmadığının tespiti, ihtiyati haciz baskısı ile ödenen bedelin iadesi ve çekin istirdatı istemine ilişkindir.
 
@@ -63,6 +67,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı ve davalı v
 
 ## İstanbul BAM 13. HD 2024/1572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072765500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/10/2023 tarih ve 2023/492 Esas - 2023/787 Karar sayılı kararında; "......Tüm dosya kapsamı birlikte değerlendirildiğinde; Dava; Davacılar aleyhine başlatılan .... sayılı icra dosyasındaki takibe esas teşkil eden bonodan dolayı borçlu olunmadığının tespitine yönelik menfi tespit davası ve icra dosyasından çekilen para ile makbuz karşılığı ödenen paranın tahsiline yönelik olarak açılan istirdat davasıdır.... esas sayılı dosyası incelendiğinde, takip tarihinin 08.10.2013 tarihi olduğu, 12.03.2013 keşide tarihli, 12.05.2013 vade tarihli 250.000 TL miktarlı bono sebep gösterilerek kambiyo senetlerine özgü haciz yoluyla takip yapıldığı, 150.000 TL asıl alacak üzerinden takibe geçildiği, iş bu bono nedeniyle aynı bonoya dayalı İstanbul 35.
 
 …
@@ -80,6 +86,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 61
 
 ## Adana BAM 9. HD 2024/1516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069646400)
+
 Davacı vekili dava dilekçesi ile; davalı ...'nun 31/10/2016 tarih ve 20.000,00.TL bedelli çekten dolayı ....İcra Müdürlüğü'nün ... esas sayılı dosyası ile 31/08/2016 tarih ve 20.000,00.TL Bedelli çek için ise ....İcra Müdürlüğü'nün ... esas sayılı dosyası ile icra takibi yaptığını, müvekkilinin söz konusu çeklerden dolayı, davalıya hiçbir borcunun olmadığı, davalıdan almayı düşündüğü mallara karşılık olarak 3 adet çek verdiğini, bu çeklerden 30/06/2016 tarih ve 15.000,00.TL bedelle çekin ... Bankası ...
 
 …
@@ -96,6 +104,8 @@ Somut olayda, davacı tarafından davalıya üç adet çek verildiği, mal alım
 eksik mal gönderildiği iddiasını ise faturaların davacının ticari defterlerinde kayıtlı olması karşısında usulüne uygun deliller ile ispat edilemediği, davacı tarafından dosya kapsamına sunulan belgelerin iddiayı ispatlar nitelikte de olmadığı, bilirkişi raporunun gerekçeli ve denetime elverişli olduğu, ilk derece mahkemesince yazılı gerekçe ile davanın reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## Sakarya BAM 5. HD 2024/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074391800)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -115,6 +125,8 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde; davacı ile dava dışı Sa
 
 ## İstanbul BAM 43. HD 2024/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076261500)
+
 …
 
 :Dava, İcra ve İflas Kanunu'nun (İİK) 72. Maddesi uyarınca açılan menfi tespit davasıdır.İstinafa gelen uyuşmazlık temelde, davanın arabuluculuk dava şartına tabi olup olmadığı, davacının hukuki yararı bulunup bulunmadığı, takibe konu faturaların muaccel olup olmadığı ve davalı aleyhine kötüniyet tazminatına hükmedilmesinin yerinde olup olmadığı noktasındadır.06.12.2018 tarihinde yürürlüğü giren 7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı Türk Ticaret Kanuna (TTK) 'na eklenen "dava şartı olarak arabuluculuk" başlıklı 5/A maddesinde; "(1) Bu kanunun 4'üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi getirilmiştir. Bu düzenlemeye göre Yasa Koyucu bilinçli olarak menfi tespit davalarını arabuluculuk dava şartına tabi tutmamıştır.(Yargıtay 11.
@@ -132,6 +144,8 @@ Maddesine göre ifa zamanının taraflarca kararlaştırılmadıkça veya hukuki
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076183700)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili tacir olmadığı için görevli mahkemenin Asliye Hukuk Mahkemeleri olması sebebiyle göreve; takibi yapan icra dairesinin ve müvekkilinin yerleşim yeri Torbalı olduğundan yetkili mahkemenin Torbalı Mahkemeleri olması sebebiyle yetkiye;
 239.600,71 TL bakiyenin 01/07/2019 tarihinde dosyaya ödendiği ve bu sebeple dava tarihinde 1 yıllık süre geçtiği için hak düşürücü süreye itiraz ettiklerini, davacı/borçlu tarafça icra dosyasına kısmi ödeme yapıldığını, borcun tamamı ödenmeden istirdat davası açılamayacağını, şirketin eski yönetim kurulu başkanı ve üyelerinin hileli olarak kambiyo senetleri düzenlediği iddiasının müvekkili ile hiçbir ilgisi bulunmadığını, müvekkilinin alacağına karşılık keşide tarihinde şirket yetkilisi tarafından müvekkiline senet verildiğini, şirket yetkililerinin şirkete ait alacakları kendi uhdelerinde tutmaları ihtimali durumunda bunun müvekkili ile bir bağlantısı olmayacağını, müvekkilinin, şirket ile iş yaptığı düşüncesiyle hareket etmiş olup yetkililerin kötü niyetli olduğu iddia edilen davranışlarından mesul olmadığını, davacı tarafın bu iddialarını eski şirket yetkililerine yöneltmesi gerektiğini, ancak buna rağmen eski şirket yetkililerine karşı açılmış bir dava yahut yapılmış bir suç duyurusu bulunmadığını, müvekkilinin şirket yetkililerinden aldığı senede dayalı olarak takip başlattığını ve senede dayalı olarak başlattığı takibin kötü niyetli/haksız hiçbir yanı bulunmadığını,
@@ -152,6 +166,8 @@ Dosya kapsamındaki bilgi ve belgelerin incelenmesinde; davalının davacıya ka
 Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2020/312 Esas - 2021/713 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049802400)
 
 …
 

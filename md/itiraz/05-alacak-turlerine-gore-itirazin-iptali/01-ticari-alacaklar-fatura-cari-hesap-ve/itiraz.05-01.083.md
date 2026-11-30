@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 5. HD 2022/1292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848718500)
+
 Davacı - karşı davalı vekili dava dilekçesi ile; davacı ile davalı arasında hizmet sözleşmesi bulunduğunu, bu hizmet sözleşmesi kapsamında verilen hizmetler karşılığında bakiye kalan 8.880,34 TL alacağa ilişkin icra takibi yapıldığını, takibin yetkisizlikle Bursa 10.İcra Müdürlüğünün 2017/11739 esasına kaydedildiğini, buradaki takipte de borca itiraz edildiğini, hizmetin verildiği halde bedelinin ödenmemesi ve takibe de itiraz edilmesinin haksız olduğunu, bu sebeple itirazın iptali ile %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmişler, karşı davanında taraflar arasındaki sözleşmenin sözlü şekilde yapılabileceğini, 5.000,00 TL ödeme yapılmasının ve hizmet verilmediğinin iddia edilmesinin çelişkili olduğunu, süre içerisinde davacının sözleşme gereğince yüklendiği edimleri yerine getirdiğini, davalının ise sözleşmeye aykırı davrandığını belirterek karşı davanında reddine karar verilmesini talep etmişlerdir.
 
 Davalı - karşı davacı vekili cevap dilekçesinde; taraflar arasında hizmet sözleşmesi bulunduğunu ancak davacı tarafın edimlerini yerine getirmediğini, sözleşme kapsamında davacı tarafa 5.000,00 TL tutarında avans ödemesi yapıldığını, ancak hizmetin yerine gelmemesi ve bu miktarda alacaklarının bulunduğunu, bu sebeple davacının davasının reddine ve karşı davanın kabulü ile 5.000,00 TL alacağın davacı karşı davalıdan tahsilini, %20'den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesini talep etmişlerdir.
@@ -31,6 +33,8 @@ Davalı - karşı davacı vekili cevap dilekçesinde; taraflar arasında hizmet 
 Yerel mahkemece davacı ve davalıya ait BS/ BA formları celp edilmiş, her iki tarafın 13.880,34 TL tutarındaki faturayı bildirmiş olduğu, tarafların ticari defter ve kayıtları üzerinde yapılan bilirkişi incelemesinde ise davacının düzenlediği 13.880,34 TL'lik faturanın davalı defterlerinde kayıtlı olduğu, yine her iki tarafın defterlerinde de davalının 5.000,00 TL ödeme yaptığı, taraf defterlerine göre davacı davalıdan 8.880,34 TL alacaklı olduğunun tespit edildiği, mahkemece bu tespitler kapsamında itirazın iptaline, karşı davanın reddine karar verildiği, ancak maddi hata sonucu takibin 8.880,34 TL. bakiye borç üzerinden kabulüne karar vermesi gerekirken sehven maddi hata sonucu takibin 8.830,34 TL. asıl alacak üzerinden devamına karar verildiği, davalının istinafı ve miktar düşünüldüğünde bu hususun sadece eleştiri olarak dile getirilebileceği tüm dosya kapsamından anlaşılmaktadır.
 
 ## İstanbul BAM 43. HD 2022/1267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873722200)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; "tüm dosya kapsamında davalının aksine bir delilinin bulunmadığı, neticeten davacının faturalardan dolayı takip tarihi itibariyle davalıdan olan asıl alacağının 7.862,97-TL olduğu gerekçesiyle, davanın kısmen kabulü ile takibin 7.862,97-TL açısından iptaline, takibin asıl alacağa takip tarihinden itibaren alacaklının talebi aşılmamak koşuluyla değişen oranlarda işleyecek avans faizi ile devamına, dava İİK'nun 67.maddesi uyarınca açılan itirazın iptali davası olup, icra takibi faturadan kaynaklanan alacağın tahsiline yönelik olduğu, bu durumda açılan itirazın iptali davasında hüküm altına alınan alacak belirlenebilir, bir başka deyişle likit olduğundan hükmedilen toplam alacağın %20'si oranında İİK'nun 67.maddesi uyarınca davacı yararına tazminata hükmedilmesine karar verilmiştir.
 
@@ -45,6 +49,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İstanbul BAM 17. HD 2022/1263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825252700)
+
 …
 
 : Dava; cezai şart ve cari hesap alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Davacı tarafça davalı hakkında İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında 47.236,77 TL'nin tahsili amacıyla 21/08/2013 tarihinde ilamsız icra takibi başlattığı, davalının takibe ve borca karşı itirazda bulunduğu, davacının ise İİK 67. maddesi gereğince bir yıllık hak düşürücü süre içerisinde itirazın iptali davasını açtığı anlaşılmıştır.
@@ -58,6 +64,8 @@ bu borcunu 31.12.2013 tarih ... yevmiye maddesi kaydıyla 8.831,32 TL olarak öd
 aykırı davrandığından bahisle davacı tarafından davalıya düzenlenen davaya konu edilen 20.03.2013 tarihli, ... seri numaralı, "servis ceza bedeli" açıklamalı, 17.700,00 TL, 29.07.2013 tarihli,... seri numaralı, "21.03.2013-30.04.2013 arası mühür iade ceza bedeli" açıklamalı, 24.714,44 TL ve 29.07.2013 tarihli, ... seri numaralı, "01.05.2013-08.05.2013 arası mühür iade ceza bedeli" açıklamalı, 4.822,33 TL bedelli toplam 47.236,77 TL bedelli faturaların davacı defterlerinde kayıtlı olsa da davalı defterlerinde kayıtlı olmadığı, zaten bir önceki paragrafta açıklandığı üzere davalının söz konusu sözleşmeyle bağlı olmadığı kabul edilmiş olmakla davalının söz konusu sözleşmeye aykırı davrandığından bahisle bu faturaların düzenlenmesi mümkün değildir. Geçerli ve usulüne uygun bir rızası bulunmadığı için sözleşme ile bağlı olmayan davalının, düzenlenen bu faturalar sebebiyle davacıya borçlu olduğu söylenemez. Mahkemece tesis edilen karar isabetli olduğundan davacı tarafın istinaf sebepleri yerinde görülmemiştir. Açıklanan nedenlerle ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davacı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2022/1262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822961700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı taraf inkar tazminatı talep etmiş olup, alacağın genel kredi sözleşmesine dayalı olduğu, tarafların borç miktarını belirleyebilecekleri ve buna göre de davacı alacağının likit olduğuna kanaat getirildiğinden, davacının kabul edilen 692.582,08 TL asıl, %18 akdi faiz üzerinden hesaplanan 52.636,24 TL işlemiş akdi faiz, 2.631,81 TL işlemiş akdi faizin %5 BSMV'si olmak üzere bulunan 747.850,13 TL dava değeri üzerinden takdiren %20 oranında hesaplanan 149.570,02 TL'nin davalı ... yönünden ,diğer davalılar ...
 
@@ -75,6 +83,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1.maddesi uyarı
 
 ## İstanbul BAM 12. HD 2022/1260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804358300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar tacir olup delil olarak ticari defterlere dayandıklarından; tarafların ticari defter ve kayıtları üzerinde bilirkişi incelemesi yapılmasına karar verildiği, davalının defterlerini sunduğu, davacının ise sunamadığı, davalının sunmuş olduğu ticari defter ve kayıtların usulüne uygun tutuldukları ve delil niteliği taşıdıkları, davacı tarafından düzenlenen faturaların davalı defterlerinde kayıtlı olduğu, takip tarihi itibariyle davalının davacıya 15.100,46-TL borçlu olduğunun tespit edildiği, takibe dayanak yapılan cari hesabın davalı defterlerinde aynen yer aldığı, tespit edilen borcun davalı tarafından ödendiğini gösterir bir belgenin bulunmadığı gerekçesiyle davanın davanın kabulüne, davalının icra dosyasına yapmış olduğu itirazın iptaline, takibin 15.100,46-TL üzerinden devamına, alacağa takip tarihinden itibaren avans faizi uygulanmasına, alacak likit ve itiraz haksız olduğundan alacağın %20 'si oranındaki icra inkar tazminatının davalıdan alınıp davacı tarafa ödenmesine karar verilmiştir.
 
 …
@@ -86,6 +96,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 1. HD 2022/1240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796449000)
+
 Maddesi uyarınca kararın kesinleşme tarihinden itibaren taraflardan birinin 2 hafta içerisinde mahkememize başvurması halinde dosyanın görevli İstanbul Anadolu Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine” şeklinde değiştirilerek hükmün tavzih yolu ile değiştirilmesinin mümkün olmadığı düşünülmeden karar verilmesi hatalı olmuştur. Buna göre, tavzihle taraflara yüklenen haklar ve borçlar değiştirilmeyeceğinden istinafa konu kararın tavzih yoluyla değiştirilmiş olması sebebiyle İlk Derece Mahkemesinin 16/02/2022 tarihli tavzihe ilişkin ek karar hukuki sonuç doğurmaz, başka bir ifadeyle yok hükmündedir.Bu durumda, davalı vekilinin tavzih kararına yönelik istinaf başvurusunun HMK'nın 353/(1).a.4 maddesi gereğince kabulü ile tavzihe ilişkin ek kararın kaldırılmasına karar verilmesi gerektiği sonucuna varılmıştır. II- Görevsizlik kararınınn kamu düzenini ilgilendirmesi nedeniyle 06/12/2021 tarihli karara yönelik re'sen yapılan incelemede ise; Dairemizin 01/03/2021 tarih ve 2020/1549 Esas - 2021/262 Karar sayılı ilamında da belirtildiği üzere; somut olayda dava; ecrimisile ilişkin fatura dayanak yapılmak suretiyle başlatılan ilamsız takibe itirazın iptali isteğine ilişkindir.
 Bilindiği üzere; 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanununun (TTK) 6335 Sayılı Yasa ile değişik 4. maddesinde ticari davalar tanımlanmıştır. Buna göre; her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile maddenin devamı fıkralarında belirtilen davalar ticari dava olarak nitelendirilmiştir. Yine aynı yasanın 5/3.maddesinde “Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır” hükmüne yer verilmiştir. Anılan yasal düzenlemeler uyarınca Asliye Ticaret Mahkemelerinin özel mahkeme niteliğinde olduğu, bu niteliği gereği görev alanının 6102 sayılı Türk Ticaret Kanunu hükümlerine göre belirleneceği ve genel mahkemeler ile arasındaki ilişkinin önceki kanunun aksine görev ilişkisi olduğu açıktır.
 
@@ -94,6 +106,8 @@ Bilindiği üzere; 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk 
 HÜKÜM: Yukarıda açıklanan gerekçelerle; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.a.3 maddesi gereğince kabulüne,İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 06/12/2021 Tarih, 2021/226 Esas-2021/1295 Karar sayılı kararının kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2022/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839440600)
 
 Dava, hizmet sözleşmesinden kaynaklı olarak davacı tarafça davalı aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -111,6 +125,8 @@ HÜKÜM:Yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 14. HD 2022/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812296200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda; davanın itirazın iptaline ilişkin olduğu, davacının fatura ve cari hesaba dayalı olarak 151.178,11TL asıl alacak, 1.776,86 TL işlemiş faiz olmak üzere toplam 152.954,97-TL'lik ilamsız icra takibi başlattığı, davalının süresinde itirazı doğrultusunda takibin durduğu, davanın, takibe yapılan itirazın 75.785,74 TL'lik kısmının iptali ve takibin bu tutar üzerinden devamı istemi ile açıldığı, davalı tarafından icra müdürlüğünün yetkisine yönelik yetki itirazı ileri sürüldüğü, dava konusu icra takibinin faturaya dayanması para borcunun ifa yerinin TBK'nın 89.maddesine göre alacaklının ikametgahı olması ve İİK'nın 50 ve HMK'nın 10.maddesi gereğince icra dairesinin yetkili olduğu, taraflar arasında imzalanan sözleşmede anlaşmazlıkların çözümünde Kartal icra daireleri ve mahkemelerinin yetkili olarak belirlendiği, bu nedenle davalı tarafın icra müdürlüğünün yetkisine yönelik yetki itirazının reddine karar verildiği, mali müşavir bilirkişi tarafından tarafların defter ve kayıtları üzerinde inceleme yapıldığı, tarafların her ikisinin de defterlerinin kendisi lehine delil vasfına haiz olduğu, alınan
 bilirkişi raporunda, davacı tarafın defterlerine göre takip tarihi itibariyle davalı taraftan151.178,11TL alacaklı olduğu, iade makine bedeli olan 75.392,37TL düşüldükten sonra davacının talep edebileceği tutarın 75.785,74 TL olduğu, davalı tarafın defterlerine göre 31/12/2015 tarihi itibariyle davacının davalıdan 149.444,31TL alacaklı olduğu, davalı tarafın 2016-2017 yıllarına ait defterlerinin de incelendiği ek raporda, davalı ticari defter ve kayıtlarına göre takip tarihi itibariyle davalının davacıya 151.344,11 TL borçlu bulunduğunun tespit edildiği, iki tarafın usulüne uygun tutulmuş ticari defterleri üzerinde yapılan inceleme sonucu tanzim edilen bilirkişi raporunda da belirtildiği üzere, davacı tarafından tanzim edilen faturaların davalının defterlerinde kayıtlı olduğu, faturaların davalı tarafından kabul edildiği, davalı tarafından davacıya 75.392,37 TL değerindeki iki adet makinenin iade edildiği, itirazın iptali davasının bu tutar ve işlemiş faiz kısmı düşülerek açılmış olduğu, davalı tarafından makinelerin kendisine geç teslim edildiği iddia edilerek teslimin kabul edildiği, ancak geç teslim nedeni ile haklarının saklı tutulduğunun belirtildiği, davalı tarafından her ne
 kadar makinelerin taahhüt edilen şartlarda olmadığı beyan edilmişse de bu hususta makinelerin satışına dair sözleşmeden dönüldüğü yönünde bildirim yapıldığına dair bir belge sunulmadığı, davalı tarafından davacının dava dilekçesinde sözleşmeye dayandığından bahsedilmiş ise de itirazın iptali davasının icra takibi ile sıkı sıkıya bağlı olduğu, davacı tarafından icra takibindeki alacak dayanağı olarak, fatura, cari hesap ve ihtarnamenin gösterildiği birlikte değerlendirildiğinde, davacının takip tarihi itibari ile davalıdan 75.785,74 TL alacaklı olduğu, davacı tarafından talep edilen faiz oranının yasaya uygun olduğu, alacağın likit olduğu, davalının takibe yapmış olduğu itirazın haksız olduğu gerekçesiyle davanın kabulüne, davalının itirazının kısmen iptali ile takibin 75.785,74 TL alacak üzerinden devamına, kabul edilen tutar üzerinden hesaplanacak %20 oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.Bu karara karşı, davalı vekilince istinaf başvurusunda bulunulmuştur.
@@ -125,6 +141,8 @@ ancak kalan cari hesap bakiyesinin davalı tarafça ödenmediğini iddia ederek 
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 17. HD 2022/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783014700)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkili adına servis hizmetini taşere ettiğini, davacının yapılan bu hizmet karşılığında müvekkiline fatura kestiğini, müvekkili firmanın da bu faturaya karşılık davacıya aynı gün bakiyeyi kapattığını, ancak takibe ve davaya konu faturalara ait hizmetin müvekkil firmaca hiç alınmadığını, zaten davacının da beyan ettiği üzere bu nedenle faturalara itiraz edildiğini, davacı tarafından verilmeyen bir hizmete karşılık fatura kesip müvekkili firmaya ihtar çekildiğini, müvekkili tarafından söz konusu faturalara itiraz edilmesine rağmen haksız olarak takibe geçilip dava açıldığını, davacı yanca ödenmediği iddia edilen 30/06/2019 ve 10/07/2019 tarihli faturaların hizmetinin müvekkilince hiç alınmadığını, ancak fatura içeriklerini kabul anlamına gelmemek üzere; söz konusu faturaların kapalı fatura olarak davacının imzasını ihtiva edecek şekilde düzenlendiğini, yargıtayın istikrar kazanmış kararlarında kapalı faturaların karşılığının karine olarak ödendiği yönünde olduğunu, söz konusu kesilen ve takibe konu edilen her iki faturanın da kapalı fatura olduğunu, bu nedenlerle haksız açılan davanın reddine karar verilmesini ve haksız ve kötü
 niyetli olarak icra takibi yapan alacaklı aleyhine % 20 den az olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini talep ettiğini beyan etmiştir.

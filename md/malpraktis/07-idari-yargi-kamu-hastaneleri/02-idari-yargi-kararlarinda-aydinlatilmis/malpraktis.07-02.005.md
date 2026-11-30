@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/1290 E., 2023/5649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044051800)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -37,6 +39,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin ... İdare Mahkemesi kararın
 
 ## Danıştay 10. D. 2019/10649 E., 2023/5638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063023600)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla;5.000,00 maddi tazminat ödenmesi istemine yönelik olarak davanın reddine, 500.000,00 manevi tazminat ödenmesi isteminin kısmen kabulü ile 30.000,00 manevi tazminatın davalı idareye başvuru tarihi olan 27/08/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine, fazlaya ilişkin 470.000,00 TL'lik manevi tazminat ödenmesi istemine yönelik olarak davanın reddine karar verilmiştir.
 
 …
@@ -46,6 +50,8 @@ Dosya kapsamında yer alan "Tıbbi Müdahalelerde Hastanın Bilgilendirilmesi ve
 Açıklanan nedenle, İdare Mahkemesi kararının, manevi tazminat isteminin kabulüne yönelik kısmına davalı idare tarafından yapılan istinaf başvurusunun gerekçeli olarak reddine ilişkin Bölge İdare Mahkemesi kararının yukarıda belirtilen gerekçe ile bozulması gerektiği oyuyla temyize konu kararın onanmasına yönelik Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2019/11080 E., 2023/5598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063023800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacıların maddi tazminat taleplerinin reddine, manevi tazminat istemlerinin kısmen kabulü ile, davacılar … için 5.000,00 TL, … için 5.000,00 TL manevi tazminatın idareye başvuru tarihi olan 11/04/2016 tarihinden itibaren işletilecek yasal faizi ile davacılara ödenmesine karar verilmiştir.
 
@@ -59,6 +65,8 @@ Bu itibarla, temyize konu Bölge İdare Mahkemesi kararının, İdare Mahkemesi 
 
 ## Danıştay 10. D. 2019/12985 E., 2023/5362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047534100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, olayla ilgili olarak Adli Tıp Kurumu tarafından hazırlanan raporlar doğrultusunda davalı idareye atfedilebilecek herhangi bir hizmet kusurunun bulunmadığı sonucuna varılarak davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +74,8 @@ Bu itibarla, temyize konu Bölge İdare Mahkemesi kararının, İdare Mahkemesi 
 Dosyanın incelenmesinden, "Teşhis ve Tedavi Ayrıntılı Onay Belgesi" başlıklı tıbbi evrakın dışında davacıda sinir hasarının meydana gelmesine neden olan enjeksiyon uygulamasına yönelik olarak, doğrudan bu tıbbi müdahaleyle ilgili fayda ve riskleri içeren aydınlatılmış onamın mevcut olmadığı anlaşılmaktadır. Bu nedenle, davacının meydana gelen siyatik sinir hasarı ile ilgili olarak yukarıda aktarılan mevzuat hükümlerinde öngörülen biçimde aydınlatıldığından söz edilemeyecektir.
 
 ## Danıştay 10. D. 2019/12289 E., 2023/5322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058735400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:.., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -87,6 +97,8 @@ Dosya kapsamındaki tıbbi evrak incelendiğinde ise, 'tıbbi müdahalelerde has
 
 ## Danıştay 10. D. 2019/11518 E., 2023/4987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037529800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, dava konusu olay kapsamında düzenlenen Adli Tıp Kurumu raporu doğrultusunda davacıya uygulanan laparoskopik kolesistektomi cerrahisinin tıp kurallarına uygun olduğu, ameliyat sonrasında gelişen durumun bu tür cerrahilerin bir komplikasyonu olduğu, gerçekleştirilen teşhis tedavi ve ameliyatlarda hekime ve davalı kuruma atfedilecek bir hizmet kusuru bulunmadığı, öte yandan davacıların tedavi ve ameliyatlara yönelik gerekli bilgilendirmenin yapılmadığı yolundaki iddiasına, davacı eşin onam formunu imzalaması karşısında itibar edilmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -98,6 +110,8 @@ Bölge İdare Mahkemesi kararının temyize konu manevi tazminata ilişkin kısm
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurusunun kısmen kabulü, kısmen reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyize konu kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5699 E., 2023/4682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047533700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -111,6 +125,8 @@ Onam formunda belirtilen "karın içi diğer organlar" ibaresinden, damar yarala
 
 ## Danıştay 10. D. 2019/2711 E., 2023/4592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039237800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olay kapsamında bilirkişiliğine başvurulan Adli Tıp Kurumu 2.
 
 …
@@ -122,6 +138,8 @@ Onam formunda belirtilen "karın içi diğer organlar" ibaresinden, damar yarala
 Davanın kısmen kabulü, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak taraflarca yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının İdare Mahkemesince manevi tazminat isteminin kısmen reddi yolunda verilen karara karşı davacı tarafından yapılan istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/10612 E., 2023/4591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039825500)
 
 İlk Derece Mahkemesi kararının özeti: Davanın reddi yönünde verilen ilk kararın Danıştay (Kapatılan) Onbeşinci Dairesinin 31/03/2016 tarih ve E:2013/4290, K:2016/2243 sayılı kararı ile bozulması üzerine bozma kararına uyularak verilen … İdare Mahkemesinin … tarih ve E:…, K:.. sayılı kararıyla; dosyada bulunan bilgi ve belgeler ile olay kapsamında bilirkişiliğine başvurulan Adli Tıp Üçüncü Üst Kurulu raporu bir bütün olarak değerlendirilerek ...'a yapılan tıbbi müdahalenin yerinde olduğu, ...'a tıbbi müdahalede bulunan sağlık personelinin kusurunun bulunmadığı, söz konusu olayda sağlık hizmetinin kusurlu olarak yürütülmediği, dolayısıyla olayda davalı idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -135,6 +153,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/8794 E., 2023/4441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047533900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın maddi tazminat istemi yönünden reddine, manevi tazminat istemi yönünden kısmen kabulüne, kısmen reddine ve toplam 55.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davacılara ödenmesine karar verilmiştir.
 
 …
@@ -147,6 +167,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2021/5140 E., 2023/4291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037513600)
+
 Diğer taraftan, alınacak rapor sonrası davalı idarenin sağlık hizmetini yürütmesinde kusuru bulunmadığı kanaatine varılsa bile, davalı idare tarafından müteveffaya enjeksiyonun sonuçlarının ve olası komplikasyonlarının anlatıldığına ve bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınmadığı dosya kapsamından anlaşıldığından, yukarıda aktarılan mevzuat hükümleri uyarınca müteveffanın aydınlatılarak onay verme hakkının elinden alınmış olması ve bu yükümlülüğün yerine getirilmemesinden kaynaklı olarak davacıların uğradığı manevi zararın, manevi tazminatın yukarıda belirtilen niteliği gözetilerek makul bir miktarın ödenmesine hükmedilmesi suretiyle karşılanması gerekmektedir.
 
 …
@@ -156,6 +178,8 @@ Temyize konu Konya Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih 
 … sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5666 E., 2023/2801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008140900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla davanın reddine karar verilmiştir.
 
@@ -168,6 +192,8 @@ Uyuşmazlıkta; davacılar tarafından müşterek çocuklarına yönelik yapıla
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2019/7688 E., 2023/2648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004029900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -186,6 +212,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı
 
 ## Danıştay 10. D. 2019/5681 E., 2023/2626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002410700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -202,6 +230,8 @@ Açıklanan nedenle, İdare Mahkemesi kararının, manevi tazminat isteminin red
 
 ## Danıştay 10. D. 2019/5678 E., 2023/2399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955841900)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararıyla davanın reddine karar verilmiştir.
 
 …
@@ -210,6 +240,8 @@ Uyuşmazlıkta, hastanın kök hücre nakli işleminden önceki sağlık durumu 
 davalı idarenin hizmet kusurunun bulunup bulunmadığının değerlendirilmesi gerekmektedir.
 
 ## Danıştay 10. D. 2019/5672 E., 2023/2310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998737500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:…. sayılı kararıyla davanın reddine karar verilmiştir.
 
@@ -222,6 +254,8 @@ davalı idarenin hizmet kusurunun bulunup bulunmadığının değerlendirilmesi 
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı tarafından yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 10. D. 2022/6616 E., 2023/2167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998180800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -237,6 +271,8 @@ araştırılmadan eksik inceleme ile manevi tazminat talebinin reddine karar ver
 
 ## Danıştay 10. D. 2022/898 E., 2023/1620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993636000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; başta Adli Tıp Kurumu raporu olmak üzere dosyadaki bilgi ve belgelerin incelenmesinden, dava konusu olayda idareyi sorumlu tutmaya elverişli maddi ve hukuksal bir durumun var olmadığı, gerçekleşen zararda idareye yüklenebilecek kusurlu bir halin bulunmadığı, gerek yapılan tıbbi müdahale gerekse hastanenin kamu hizmetinin yürütülmesi bağlamında genel işleyişi açısından kusurlu bir tutum ve davranıştan söz etme imkanı da bulunmadığı görüldüğünden, davacıların maddi ve manevi tazminat taleplerinin reddi gerektiği sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
 Bölge İdare Mahkemesi kararının özeti:… Bölge İdare Mahkemesi ...
@@ -248,6 +284,8 @@ yönelik istinaf başvurusunun reddine, davacıların manevi tazminata yönelik 
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının davacıların maddi tazminat istemlerinin reddi ile ... ve ...'ın manevi tazminat istemlerinin kısmen kabulüne kısmen reddine yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/8462 E., 2023/1619 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991541500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -263,6 +301,8 @@ Temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 10. D. 2019/1320 E., 2023/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990473100)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:…sayılı kararıyla; olayla ilgili düzenlenen bilirkişi raporu doğrultusunda, uygulanan bel eğriliği cerrahisi takip yönetiminin tıp kurallarına uygun olduğu, ameliyat sonrasında ortaya çıkan parapleji, gaita ve üriner inkontinansın bu tür ameliyatlardan sonra ortaya çıkabilen herhangi bir tıbbi kusur ya da ihmale izafe edilemeyen komplikasyon olduğu, hastanın, davalı sağlık kuruluşunda gerçekleştirilen tedavisinde görev alan sağlık çalışanlarına atfedilecek bir hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi … İdari Dava Dairesince; sunulan sağlık hizmetinde hizmet kusuru tespit edilmediğinden maddi tazminat ödenmesi için gerekli şartların oluşmaması ile beraber davalı idare tarafından davacı tarafa operasyonun sonuçlarının ve olası komplikasyonlarının anlatıldığına ve ilgililerin bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınmadığı/sunulmadığı görüldüğünden, olayda manevi tazminat ödenmesini gerekli kılan şartların oluştuğu gerekçesiyle davacının istinaf başvurusunun maddi tazminat yönünden reddine manevi tazminat yönünden kabulüne, …. İdare Mahkemesi kararının manevi tazminata ilişkin kısmının kaldırılmasına, manevi tazminat isteminin kısmen kabulüyle 80.000,00 TL manevi tazminatın başvuru tarihi olan 25/03/2015 tarihinden itibaren işletilecek yasal faiziyle birlikte davacılara ödenmesine, fazlaya ilişkin 220.000,00 TL manevi tazminat isteminin reddine karar verilmiştir.
@@ -272,6 +312,8 @@ Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi … İda
 Davanın reddine ilişkin …. İdare Mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurusunun kısmen kabulü, kısmen reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, davacıların manevi tazminat isteminin kısmen kabulüne ilişkin kısmı ile davacıların maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/656 E., 2023/1307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097932800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; daha önce verilen dava konusu işlemin incelenmeksizin reddi, maddi tazminat isteminin kısmen kabulü, kısmen reddi ve manevi tazminat isteminin kabulü yolundaki kararın Danıştay (Kapatılan) Onbeşinci Dairesinin 26/09/2017 tarih ve E:2014/10186, K:2017/4873 sayılı kararıyla eksik inceleme nedeniyle bozulması üzerine bozma kararına uyularak yapılan yargılama sonucunda, dava konusu işlemin incelenmeksizin reddine, maddi tazminat isteminin reddine ve manevi tazminat isteminin kabulüne karar verilmiştir.
 

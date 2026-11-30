@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/2001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184357800)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili ... Akaryakıt Ürünleri İnş. Oto Paz.
 
 …
@@ -39,6 +41,8 @@ bildirmesine de muvafakatlarının olmadığını) dikkate alarak davacı taraf�
 Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191649300)
 
 Davalılar vekili cevap dilekçesinden özetle; davaya konu İstanbul 9. İcra Müdürlüğü'nün ...
 
@@ -60,6 +64,8 @@ A.Ş. üzerine kayıtlı olan ... , ... , ..., ..., ...Plakalı araçların sat�
 Taraf vekillerinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185876100)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket yetkilisine ait olmayan kaşe ve imzalı 28/05/2016 ödeme tarihli, 2332 numaralı, 30.000,00 TL tutarlı çeki İstanbul 32. İcra Müdürlüğünün ... E sayılı dosyası ile icra takibine koyduğunu, bunun üzerine imzaya itiraz davası açtıklarını ve İstanbul Cumhuriyet Başsavcılığının 2017/21176 Soruşturma numaralı dosyası ile nitelikli dolandırıcılık yapıldığına dair suç duyurusunda bulunulduğunu ileri sürerek müvekkili şirket yetkilisine ait olmayan imza ve kaşe kullanılarak icra takibine konulan çek yönünden müvekkilinin davalıya borçlu olmadığının tespitine, takip konusu miktarın %20'sinden aşağı olmamak üzere kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -128,6 +134,8 @@ HD'nin 12/03/2019 tarih ve 2017/3602 Esas, 2019/1582 Karar) ilk derece mahkemesi
 
 ## Adana BAM 9. HD 2025/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159008800)
+
 Davalı vekili cevap dilekçesinde özetle; öncelikle tebligattaki usulsüzlük nedeni ile genel mahkemelerde tapu iptal ve tescil davasının açılamayacağını, ödeme emrinin usulsüz tebliğ edildiği hususunun icra mahkemelerinin görevi olduğunu ayrıca davacının iddialarının yerinde olmadığını, davacının ticaret sicil gazetesindeki adresinin tebligat adresi olduğunu, müvekkili şirketin icraen yapılan ihale ve taşınmazın borcuna mahsuben alan taraf olduğunu , icra takibinin haklı ya da haksız olmasının ya da borcun gerçekten var olup olmamasının ihale ile taşınmazı alan müvekkilin şirketin iktisabına etkisinin bulunmadığını bu nedenlerle davanın reddi ile vekalet ve yargılama giderlerinin davacı üzerinde bırakılmasını talep etmiştir.
 
 …
@@ -142,6 +150,8 @@ Lojistik Hizmetleri A.Ş.'ye ait ticaret sicil dosyaları getirtilerek bu şirke
 Kabule göre de, 6100 sayılı HMK'nın 115/1.maddesi uyarınca dava şartları yargılamanın her aşamasında re'sen dikkate alınır. Birleşen menfi tespit davasında, davacı tarafından dava değerinin 102.000,00 TL olduğu açıklandığı, buna karşın birleşen dava dilekçesinde Mersin 1.İcra Müdürlüğü'nün ... Esas sayılı takip dosyasından dolayı davacının davalıya borçlu olmadığının tespitine karar verilmesinin talep edildiği, mahkemece talep gibi davanın kabulüne karar verildiği anlaşılmaktadır. Kaldı ki, takibe konu alacağı borçlu olmadığı görüşünde olan borçlunun, bu alacağın bir kısmının taşınmazının cebri icra yoluyla paraya çevrilmesi sonucunda kendisinden tahsil edilmesi durumunda, bu kısım yönünden artık menfi tespit davası açmakta hukuki yararı da yoktur. Bu durumda, mahkemece, davacı tarafa, açtıkları menfi tespit davasına konu borcun miktarını açıklaması ve açıklanan dava değerine göre gerektiğinde peşin harcı tamamlaması için usulüne uygun süre verilmemesi de doğru olmamıştır.
 
 ## İstanbul BAM 15. HD 2025/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187413400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı şirket arasında ticari ilişki olduğunu davalı tarafın düzenlediği 12.10.2020 tarihli 33.156,23 TL lik faturayı kayıtlarına almadıklarını noter kanalı ile faturayı iade ettiklerini çünkü davalı tarafın fatura içeri ürünleri teslim etmediğini, buna rağmen davalı tarafın cari hesap alacağına istinaden 39.627,55 TL lik İstanbul Anadolu 12. İcra Dairesi ... E. sayılı icra takibi başlattığını yasal süresi içinde takibe itiraz ettiklerini, davalı tarafla aralarında derdest olan bir dava ( İstanbul Anadolu 11.
 
@@ -191,6 +201,8 @@ Dosyanın tetkikinde; eldeki davanın icra takibinden sonra açılan menfi tespi
 1-....... Mahkemesi'nin ....... Esas sayılı dosyasında verilen ....... tarihli ara karara karşı davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179313800)
 
 Davacı/karşı davalı vekili dava dilekçesinde özetle; müvekkilinin, davalı borçlu şirketten olan cari hesap alacağına ilişkin olarak İstanbul 26. İcra Müdürlüğünün ... E.
 

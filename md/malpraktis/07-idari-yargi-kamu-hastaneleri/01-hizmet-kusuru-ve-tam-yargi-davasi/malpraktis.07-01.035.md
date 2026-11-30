@@ -22,14 +22,18 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/2211 E., 2021/2715 K.
 
-İsmail Mutafoğlu'nun ise hasta erken doğum eyleminde ise ve hastaya acil koşullarda sezaryen kararı alınmamış ise acil serviste yaklaşık 6 saat geçiren bir hastaya tokoliz ve steroid tedavisi başlamasının gerekeceği yönünde, görüş bildiren rapora istinaden adı geçen doktorlar hakkında soruşturma izni verilmesi üzerine başlatılan ceza soruşturması kapsamında hazırlanan bilirkişi raporunda, çekilen USG'de 31 haftalık gebelik ve ileri derecede amnion mayinin azlığının tespit edildiği, erken doğum eylemi bulgularına ait kayıt olmadığı için ve genel durum bozukluğu nedeniyle Pamukkale Üniversitesi tarafından hazırlanan raporda hastanın doğum ağrısı çekmesi durumunda kasılmaları önlemek için yapılması gerektiği belirtilen tedavilerin uygulanmadığı, Meddem Hastanesindeki sezaryendan sonra da açıkça görüldüğü üzere doğum ağrısı ile ilişkilendirilebilecek ne bir uterus rüptürü, ne bir tuba rüptürü, ne de over patolojisi olmadığının görüldüğü, hastanın genel durum bozukluğunun dört kez sezaryen olmuş bir hastanın beşinciye hamile kalması, şeker hastalığı bulunması, nefes darlığı problemine rağmen gebeliği süresince de aktif sigara içicisi olması ve bundan bir hafta önce akciğer embolisi
-geçirmesi nedeniyle clexane kullanmasına bağlı risk faktörleri nedeniyle intra abdominal kanama ile izah edilebileceği, burada bir doğum eyleminden bahsedilemeyeceği, tokoliz ve steroid tedavisinin doğum ağrısı şartına göre önerildiği, doktorun bir kusurunun bulunmadığı, hastanın acil serviste sevki kabul edecek bir sağlık kurumu bulunamadığı için 6 saat bekletildiği, anlatılan hususların sevk sisteminde yaşanan olumsuzluklarla alakalı olduğu yönünde, anılan raporlar arasında çelişki bulunduğundan kusur durumunun net olarak tespiti amacıyla Adli Tıp 1. İhtisas Kurumu tarafından hazırlanan ...tarih ...sayılı raporda ise, rahim içi 30-31 haftalık gelişim gösteren bebeğin ölü olarak doğmuş olduğu, mevcut verilerle rahim içi ölüm sebebi ve mekanizmasının bilinemediği, anne ...'ın 13/01/2017 tarihinde Uşak Devlet Hastanesinde Op. Dr.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789294800)
+
+...'nun ise hasta erken doğum eyleminde ise ve hastaya acil koşullarda sezaryen kararı alınmamış ise acil serviste yaklaşık 6 saat geçiren bir hastaya tokoliz ve steroid tedavisi başlamasının gerekeceği yönünde, görüş bildiren rapora istinaden adı geçen doktorlar hakkında soruşturma izni verilmesi üzerine başlatılan ceza soruşturması kapsamında hazırlanan bilirkişi raporunda, çekilen USG'de 31 haftalık gebelik ve ileri derecede amnion mayinin azlığının tespit edildiği, erken doğum eylemi bulgularına ait kayıt olmadığı için ve genel durum bozukluğu nedeniyle Pamukkale Üniversitesi tarafından hazırlanan raporda hastanın doğum ağrısı çekmesi durumunda kasılmaları önlemek için yapılması gerektiği belirtilen tedavilerin uygulanmadığı, Meddem Hastanesindeki sezaryendan sonra da açıkça görüldüğü üzere doğum ağrısı ile ilişkilendirilebilecek ne bir uterus rüptürü, ne bir tuba rüptürü, ne de over patolojisi olmadığının görüldüğü, hastanın genel durum bozukluğunun dört kez sezaryen olmuş bir hastanın beşinciye hamile kalması, şeker hastalığı bulunması, nefes darlığı problemine rağmen gebeliği süresince de aktif sigara içicisi olması ve bundan bir hafta önce akciğer embolisi geçirmesi
+nedeniyle clexane kullanmasına bağlı risk faktörleri nedeniyle intra abdominal kanama ile izah edilebileceği, burada bir doğum eyleminden bahsedilemeyeceği, tokoliz ve steroid tedavisinin doğum ağrısı şartına göre önerildiği, doktorun bir kusurunun bulunmadığı, hastanın acil serviste sevki kabul edecek bir sağlık kurumu bulunamadığı için 6 saat bekletildiği, anlatılan hususların sevk sisteminde yaşanan olumsuzluklarla alakalı olduğu yönünde, anılan raporlar arasında çelişki bulunduğundan kusur durumunun net olarak tespiti amacıyla Adli Tıp 1. İhtisas Kurumu tarafından hazırlanan ...tarih ...sayılı raporda ise, rahim içi 30-31 haftalık gelişim gösteren bebeğin ölü olarak doğmuş olduğu, mevcut verilerle rahim içi ölüm sebebi ve mekanizmasının bilinemediği, anne ...'ın 13/01/2017 tarihinde Uşak Devlet Hastanesinde Op. Dr.
 
 …
 
 Davanın kısmen kabulü, kısmen reddine ilişkin .... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdare Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının, İdare Mahkemesi kararının davanın reddine ilişkin kısmına karşı yapılan istinaf başvurularının reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2020/2558 E., 2021/2714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683561300)
 
 Davacılar tarafından, davanın reddi yolunda verilen ve temyiz ve karar düzeltme incelemesinden geçerek kesinleşen …
 
@@ -50,6 +54,8 @@ Yukarıda özetlenen gerekçesiyle davanın kabulüne ilişkin temyize konu … 
 
 ## Danıştay 8. D. 2018/2974 E., 2021/2685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676503200)
+
 DAVALI İDARELERİN SAVUNMALARI …
 
 …
@@ -62,6 +68,8 @@ Bu durumda eksik düzenleme nedeniyle Emniyet Teşkilatı Sağlık Şartları Y�
 
 ## Danıştay 10. D. 2019/6589 E., 2021/2676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685962200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; olaya ilişkin olarak … Cumhuriyet Başsavcılığı'na yapılan şikayet üzerine alınan Adli Tıp Kurumu 1. İhtisas Kurulu'nun … tarih ve … sayılı raporundaki eksiklikler nedeniyle yeniden alınan Adli Tıp Kurumu 1.
 
 …
@@ -73,6 +81,8 @@ Tam yargı davalarında, öncelikle zarara yol açtığı öne sürülen idari i
 Davanın reddine ilişkin temyize konu … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6999 E., 2021/2673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687256600)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -88,6 +98,8 @@ Davanın reddine ilişkin, ... İdare Mahkemesi'nin … tarih ve E:…, K:… sa
 
 ## Danıştay 2. D. 2021/17664 E., 2021/2621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919609200)
+
 Davacı … vekili Av. … tarafından; müvekkilinin, İstanbul ili, ... Aile Sağlığı Merkezinde "Aile Hekimi" olarak görev yaptığı dönemde, aile hekimliği sözleşmesinin feshine ilişkin işlemin iptali istemiyle açılan davanın iptal kararı ile sonuçlandığından bahisle, sözleşmesinin feshedildiği tarih ile emekli olduğu tarih arasındaki dönemde, fesih nedeniyle uğradığı ileri sürülen maddi zarara karşılık olarak fazlaya ilişkin hakları saklı kalmak suretiyle 5.000,00-TL tazminatın ödenmesine karar verilmesi istemiyle İstanbul Valiliğine karşı açılan davada; İstanbul 13.
 
 …
@@ -95,6 +107,8 @@ Davacı … vekili Av. … tarafından; müvekkilinin, İstanbul ili, ... Aile S
 2577 sayılı Kanun'un 36. maddesinin 1/a fıkrasında, "İdari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkeme, sırasıyla: a) Zararı doğuran idari uyuşmazlığı çözümlemeye yetkili, ... İdare mahkemesidir." hükmü yer almaktadır.
 
 ## Danıştay 10. D. 2019/5983 E., 2021/2503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682254800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:.., K:… sayılı kararıyla; hatalı sağlık uygulamasından kaynaklı olduğu ileri sürülen zararın 03/01/2014 tarihinde gerçekleşen ameliyattan kaynaklandığı, dava dilekçesinde de belirtildiği üzere davacının hastanede kaldığı 18 günlük dönem içerisinde üroloji servisine sevkinin yapıldığı, burada görevli doktor tarafından sözlü olarak davacıya ve ailesine geçirmiş olduğu ameliyatta böbreklerine zarar verildiğinin söylenmesi sonucu zararın öğrenildiği, kaldı ki davacının oğlu tarafından Van Bölge Eğitim ve Araştırma Hastanesinde davacının geçirmiş olduğu ameliyatı yapan doktor hakkında il sağlık müdürlüğüne 31/01/2014 tarihli şikayet başvurusunda bulunulduğu da göz önüne alındığında, zararın meydana geldiğinin en geç 31/01/2014 tarihi itibarıyla öğrenildiğinin kabulüyle, zararın meydana geldiği tarihten itibaren bir yıllık süre içerisinde başvuru yapılıp verilen cevaba göre dava açılması gerekirken daha sonraki bir tarih olan 09/04/2015 tarihinde yapılan başvuru üzerine açılan davanın süresinde olmadığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
@@ -108,6 +122,8 @@ tarihinde idareye maddi ve manevi tazminat istemiyle yapılan başvurunun zımne
 Davanın süre aşımı nedeniyle reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu …Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/1773 E., 2021/2430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789087700)
 
 Dava konusu istem: Davacı tarafından, ortağı ve temsilcisi olduğu ...Ltd. Şti. adlı şirkete ait ...plaka numaralı araç ve sürücüsünün 11/07/2014 tarihinde cezai işlem uygulanmak üzere polis merkezine götürüldüğünü öğrenmesi üzerine gittiği ...Polis Merkezinde görevli polis memurları tarafından darp edildiği ve hayati tehlike geçirmek suretiyle yaralandığı, olaya karışan polis memurları hakkında ...Asliye Ceza Mahkemesi'nin E:...sayılı dosyası ile kamu davası açıldığı, Mahkemece polis memurları tarafından gerçekleştirilen eylemin işkence suçu kapsamında kaldığı değerlendirilerek görevsizlik kararı verilmesi üzerine yargılamaya ....
 Ağır Ceza Mahkemesinin E:...sayılı dosyası üzerinden devam edildiği, Ağır Ceza Mahkemesi tarafından aldırılan 20/12/2017 tarihli Adli Tıp Kurumu raporunda, yaşamının tehlikeye sokulduğu, yaralanmanın basit tıbbi müdahale ile giderilemeyecek ve yüzde sabit eser niteliğinde olduğu hususlarının belirtildiği, uzun süre yoğun bakımda kaldığı ve günlük yaşamını idame ettiremediği, ayağa kalkamadığı, konuşamadığı ve bakıcı olmadan hayatını sürdüremeyeceği, meydana gelen olay nedeniyle çalışamadığından şirketinin zarar ettiği, kendisine malullük aylığı bağlandığı, oluşan zararın giderilmesi talebiyle yapmış olduğu 14/05/2018 tarihli başvuruya idare tarafından herhangi bir cevap verilmediği ileri sürülerek; iş gücü kaybı, bakıcı gideri, şirkete ait ticari kayıp ve tedavi giderlerinden oluşan zararların tazmini amacıyla fazlaya ilişkin hakları saklı tutularak; 10.000,00 TL (miktar artırım dilekçesiyle 1.086.017,00 TL) maddi, 50.000,00 TL (miktar artırım dilekçesiyle 100.000,00 TL) manevî tazminatın olay tarihi olan 11/07/2014 tarihinden itibaren işletilecek yasal faizi ile birlikte ödenmesine karar verilmesi istenilmektedir.
@@ -125,6 +141,8 @@ Davacı tarafından, ortağı ve temsilcisi olduğu ...Ltd. Şti. adlı şirkete
 Davalı idarenin temyiz isteminin kısmen reddi ile ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının; .... İdare Mahkemesi kararının, maddi tazminat isteminin kabulü yolundaki kısmına karşı davalı idarece yapılan istinaf başvurusunun reddi yönündeki kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6739 E., 2021/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685960100)
 
 'un 2/8, servis sorumlusu Dr.
 
@@ -172,6 +190,8 @@ Davanın kabulüne ilişkin temyize konu … İdare Mahkemesi'nin … tarih ve E
 
 ## Danıştay 10. D. 2019/6714 E., 2021/2421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685967200)
+
 TEMYİZ_EDENLERİN_İDDİALARI : Davalı idare tarafından, harçtan muaf olunduğu yargılama giderleri içerisinde yer alan başvuru harcı, vekalet harcı, nisbi karar harcından sorumlu tutulamayacağı, acil serviste yeterli imkan olmadığından gelişebilecek olası durumlara karşı ileri tedavi için sevk kararı alındığı, olayda hizmet kusuru bulunmadığı ileri sürülmektedir. Müdahil …
 
 …
@@ -187,6 +207,8 @@ tarafından, Adli Tıp Genel Kurulu raporu ve 2013 tarihli Adli Tıp İhtisas Ku
 Davanın kabulüne ilişkin temyize konu …. İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6718 E., 2021/2270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687261200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacıya uygulanan endoskopi işlemi sırasında davacının kalp hastası olması nedeni ile kullanmış olduğu … isimli ilaç kesilmeden biyopsi işlemi yapıldığı, … isimli ilaca ara verilmeden yapılan biyopsi işleminin tıp kurallarına aykırı olduğunun yapılan ceza soruşturması aşamasında Adli Tıp Kurumu 3.
 
@@ -207,6 +229,8 @@ Davanın kısmen reddi ile kısmen kabulüne ilişkin temyize konu … İdare Ma
 
 ## Danıştay 8. D. 2018/3352 E., 2021/2219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673297500)
+
 Davacı meslek kuruluşunun, 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun'un eki Ek-1 sayılı Eczacılıkta Uzmanlık Dalları ve Eğitim Süreleri başlıklı çizelgenin 2. satırının Anayasa'ya aykırılık iddiası yerinde görülmemiştir.
 
 …
@@ -216,6 +240,8 @@ Davacı meslek kuruluşunun, 6197 sayılı Eczacılar ve Eczaneler Hakkında Kan
 Dünyada ve ülkemizde sağlık hizmetleri sunumunda yaşanan gelişmelere bağlı olarak, tıbbi bitkisel ürünlerin hastalıkların tedavisinde kullanılmasını sağlamak amacıyla Eczacılar ve Eczaneler Hakkında Kanunun 1. maddesinde değinilen tanım içerisinde belli bir standart ve güvenliğin sağlanması açısından fitofarmasi eczacılık uzmanlık programı (branşı) oluşturulması büyük bir önem taşımaktadır.
 
 ## Danıştay 10. D. 2019/6606 E., 2021/1989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686047200)
 
 1981 doğumlu, olay anında 32 yaşında olan davacıların yakınının 03/04/2013 tarihinde araç içi trafik kazasında yaralandığı, aynı araçta eşi ve arkadaşı ...'ında bulunduğu,18.00 civarı Bornova Türkan Özilhan Devlet Hastanesine sevk edildikleri, burda davacı yakınlarına genel cerrahi muayenesi yapılması akabinde belinde kırık, batında sağ alt kadranda maksimum hassasiyet, karında ağrı tespitlerine yer verildiği, hayati tehlikesinin olduğu tespit edilen hastaya laparotomi yapılmak gerektiği söylenerek durumunun ileri tetkik gerektirmesi nedeni ile hasta yakınlarının isteği üzerine Ege Üniversitesi Tıp Fakültesi Hastanesi acil servisine sevk edildiği, …
 
@@ -228,6 +254,8 @@ yapılamadığı, saat 13:00'te öldüğü, aynı tarihte İzmir Cumhuriyet Baş
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesi'nin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6794 E., 2021/1973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686999000)
 
 Bu durumda Yargıtayın bozma kararında da belirtilen ve resen tespit edilen eksiklikler neticesinde, en son alınan …
 
@@ -247,6 +275,8 @@ Davanın reddine ilişkin temyize konu …İdare Mahkemesi'nin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6680 E., 2021/1972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789014300)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; Adlî Tıp 2.
 
 …
@@ -260,6 +290,8 @@ Yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu .... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/3184 E., 2021/1908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724887800)
+
 Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin 2.3. maddesinin 3. fıkrası ile 1.7. maddesi uyarınca, kişilerin sözleşmesiz sağlık hizmeti sunucusuna tanımı yapılan acil haller nedeniyle müracaatı sonucu oluşan sağlık giderlerinin geri ödemesinin, müdahale yapılmasını zorunlu kılan durumun müdahaleyi yapan hekim tarafından imzalanmış bir belge ile belgelendirilmesi ve Kurumca kabul edilmesi şartına bağlanmasının, 5510 sayılı Kanun'un 63. ve 73. maddelerine aykırı bir yönünün bulunmadığı; davalı idarenin sunulan sağlık hizmetine ilişkin geri ödeme açısından belirlediği acil hâl tanımının, Kanun'a aykırı olmadığı gibi benzer yöndeki acil sağlık hizmetleri mevzuatında yer alan tanımlarla da benzerlik gösterdiği, dava konusu düzenlemelerin, üst norm kuralları ile kamu yararı ve hizmet gereklerine uygun olduğu, …
 
 …
@@ -269,6 +301,8 @@ Yukarıda özetlenen gerekçeyle, dava konusu düzenleyici işlem yönünden dav
 …
 
 ## Danıştay 10. D. 2019/6448 E., 2021/1885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675834600)
 
 KARŞI TARAFIN_SAVUNMASI :
 Davalı idare tarafından, davacının karın ağrısı şikayetiyle başvurduğu davalı idareye ait hastanede yapılan tetkik, tedavi, ameliyat ve ameliyat sonrası takip ve klinik uygulamaların tıp kurallarına uygun olduğu, laparatominin açık ameliyat, laparaskopinin kapalı ameliyat olduğu, kapalı ameliyatın çok daha düşük riskleri olduğu, nitekim davacıya bu işlemin uygulanmadığı, apandisit ameliyatından üç ay sonra karın ağrısı yakınmasıyla başvurduğu, ağrının geçmemesi üzerine yatarak takip edildiği, bu sürede pek çok genel ve özel tetkiklerin yapıldığı, devam eden karın ağrısını açıklayıcı müspet bir veri elde edilemediği, bazı tetkikleri ayaktan yaptırmak üzere de kendi isteğiyle taburcu edildiği, öngörülen laparaskopik incelemenin hastanın velisinin müdahalesiyle başlatılamadığı, çıkış imzası dahi atmadan hastaneyi terk ettikleri, Hacettepe Üniversitesi Tıp Fakültesi Hastanesine gittiklerinde de hastaya yatış verilerek 14 günlük sürede incelemeler yapıldıktan sonra aynı noktaya gelindiği, laparatomide de şikayetleri açıklayıcı herhangi bulguya rastlanmadığı, hastanın şikayetlerinin kalın bağırsak rezeksiyonu yapılmadan düzelmesinin de bu şikayetlerin dava konusu olaydan bağımsız

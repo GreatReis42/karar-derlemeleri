@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2020/1350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588818800)
+
 Davacı vekili, davacı şirketin eski yöneticileri olan davalı... ile davalı ...'un temsil yetkileri sona erdikten sonra diğer davalı ...'ya gerçek bir borç bulunmamasına rağmen 255.000,00 TL bedelli bir bono verdiklerini ve bonodaki düzenlenme tarihinin davalıların yetkili olduğu dönem içeresinde kalan 31.01.2007 tarihi olarak yazıldığını, bu bononun davalı lehtar ... tarafından takibe konulduğunu, icra dosyasında davalıların davacı şirkete ait 25.000,00 TL değerindeki sağlam aracı parçalayarak gayrifaal şekilde haczedilip 2.450,00 TL'ye satılmasına neden olduklarını bu şekilde davacı şirketi zarara uğrattıklarını ileri sürerek davacı şirketin icra dosyasına konu bono nedeniyle davalılara borçlu olmadığının tespiti ile %40'dan az olmamak üzere kötüniyet tazminatına ve 25.000,00 TL araç bedelinin davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... ve ... vekili, dava konusu bononun davacı şirketin de içinde yer aldığı aile şirketlerinin mali krize girmesi nedeniyle davacı ... tarafından davalı ...'dan alınan borç para karşılığı verildiğini, paranın aile şirketleri için kullanılması nedeniyle davacı şirketin senet üzerinde avalist olarak yer aldığını bu bakımdan davacının alacaklı ile ticari ilişkisinin bulunmadığını savunmasının anlamsız olduğunu, davacının davalılar hakkındaki suçlamaları nedeniyle .... Asliye Ceza Mahkemesi'nde açılan ceza davasında beraat kararı verildiğini davanın haksız olduğunu savunarak davanın reddini istemiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekillerinin
 
 ## Yargıtay 19. HD 2020/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595063500)
+
 Davacı vekili, davacı şirket ile davalılardan ... İnş... AŞ ile...
 
 …
@@ -58,6 +62,8 @@ Bölge adliye mahkemesince yapılan yargılama neticesinde, dava konusu çeki ci
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...Ş vekilinin temyiz isteminin reddine, (2) nolu bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (3) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2020/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580888100)
 
 Davacı vekili, davalı alacaklı tarafından ... 1. İcra Müdürlüğünün 2013/1232 esas ve ...
 
@@ -77,6 +83,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda açıklanan nedenlerle BOZULMASINA ve 
 
 ## Yargıtay 19. HD 2017/6513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369767400)
+
 Davacı vekili, davalı tarafından müvekkili aleyhine icra takibine geçildiğini, takip dayanağı çekte müvekkilinin keşideci yada ciranta olmadığını, keşidecinin dava dışı ... Ltd. Şti. olup davalı ile olan ticari ilişkisi nedeniyle şirket adına çekin davalıya keşide edildiğini, çekin borçlusunun şirket olup müvekkilinin şirket yetkilisi olduğunu ileri sürerek, müvekkilinin borçlu bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -91,6 +99,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/4670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350456100)
+
 Davalı vekili, müvekkilinin bankadan kredi çekmek amacıyla kayın pederine kooperatif tarafından verilen taşınmazı üzerine ipotek tesis ettirmek istediğini, taşınmaz üzerinde TOKİ kredisi nedeniyle borç gözüktüğünü, kooperatif başkanı...'ın yönlendirmesi ile taşınmaz üzerindeki kredi borcunun kooperatif adına müvekkili tarafından ödendiğini, yapılan bu ödemeye binaen kooperatif başkanı... tarafından takibe konu edilmiş olan bononun tanzim edilerek verildiğini, müvekkilinin yapmış olduğu ödeme ile kooperatifi borcundan kurtardığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, davacının ... Bankasına olan borcunun davalı tarafça kapatıldığının banka kayıtları ile anlaşıldığı, davacı kooperatifin kayıtlarında da bu ödemenin göründüğü, ancak davaya konu senedin kayıtlarında görülmediği, davalının davacı kooperatiften alacaklı olduğu, söz konusu senedin dayanaktan yoksun olmadığı, her ne kadar kooperatif için çift imza kuralı varsa da bu durumun iyiniyetli 3. kişileri bağlamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
@@ -100,6 +110,8 @@ Dava, kambiyo senedine karşı açılan menfi tespit istemine ilişkindir.İcra 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/4146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395366200)
 
 Davacı vekili, davaya konu çeki müvekkilinin çekte keşideci olarak gözüken şirketi temsilen ve şirket adına düzenlediğini, söz konusu çekte müvekkilinin ayrıca şahsi cirosunun bulunmadığını, bu sebeple şirketin tüzel kişiliğinin sorumluluğu yanında müvekkili aleyhine de takip yapılmasının mümkün olamayacağını ileri sürerek, icra takibine konu çekten dolayı davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -117,6 +129,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/4357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212164800)
+
 Davalı vekili, davacının adının bononun tanzimi sırasında yazıldığını, davacının hem yetkilisi olduğu şirket adına hem de kefil olarak imza attığını, kaldı ki imzalardan birinin kaşenin altındaki boşluğa atıldığını, davacının benzer şekilde imzaladığı dava konusu dışındaki bir bonoya dayalı olarak başlattıkları icra takibinde davacının icra müdürlüğüne borcu kabul edip ödeme taahhüdünde bulunduğu, davacının kötüniyetli olduğunu bildirerek, davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre, borçlu şirket temsilcisi davacının bonodan dolayı şahsen sorumlu olması için borçlu şirket kaşesi dışında senet üzerinde açığa atılmış bir imzanın bulunması gerektiği, dava konusu bonoda keşideci şirket yetkilisi olan davacının her iki imzasının da şirket kaşesi üzerine atıldığı, bu itibarla davacının şahsen sorumlu olmadığı, imzaların şirket adına atılmış olduğu, davalının iddia ettiği diğer icra dosyasındaki senetle ilgili kabul beyanı olmasının dava konusu takibi etkilemeyeceği gerekçeleriyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -128,6 +142,8 @@ Takip ve dava konusu bononun keşidecisi dava dışı ...., lehtarı davalı ...
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/14111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191734700)
 
 Davalı ... vekili, müvekkilinin alacağına karşılık davacı şirket yetkilisinin imzaladığı senedi verdiğini, icra takibinde borcun kabulü ile ihtirazi kayıtsız ödemeler yapıldığını, icra tehdidinin söz konusu olmadığını ileri sürerek davanın reddini istemiştir.
 
@@ -141,6 +157,8 @@ Dava, icra takibine konu tanzim tarihi 20.09.2011, vade tarihi 28.02.2012, ihdas
 SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/4988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/96005400)
 
 Davacı, davalının sahte bono düzenleyerek kendisine karşı icra takibi başlattığını, takibin kesinleşerek, otomobilinin haczedildiğini ve muhafaza altına alındığını, bu süre içinde aracını kullanamadığını, açmış olduğu menfi tespit davasını kazandığını beyanla, uğradığı zararın davalıdan tahsilini talep etmiştir.
 
@@ -158,6 +176,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının gerekçesinin
 
 ## Yargıtay 19. HD 2013/14965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527250000)
+
 Davacılar vekili, icra takibine konu 20.04.2010 tanzim tarihli toplam 750.000,00 TL. meblağlı 3 adet bonodaki borçlu imzasının müvekkili iş ortaklığının yetkili temsilcisine ait olmadığını, imzaların iş ortaklığının ortaklarından ... İnş. Tic.
 
 …
@@ -174,6 +194,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle hükmün temyiz eden davacılar yararı
 
 ## Yargıtay 19. HD 2010/5043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17005400)
+
 Davalı vekili, davacının aynı zamanda şirket yetkilisi olduğunu bildirerek davanın reddini savunmuştur.
 
 Mahkemece toplanan delillere göre, dava konusu senedin keşidecisinin A...- T...Ltd.Şti., kefilinin ise davacı olduğu, senedin ön yüzünde borçlu şirket kaşesi üzerinde tek bir imzanın bulunduğu, bu imzanın aynı zamanda şirket yetkilisi olan kefile ait olduğu, her iki sıfatı da kapsayan tek imzanın davacının borçtan sorumlu olması için yeterli bulunduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -183,6 +205,8 @@ Dava, takibe konu senet nedeniyle borçlu olmadığının tespiti istemine iliş
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/6958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839091900)
 
 Davacı, davalı bankanın kredi kartı borcu nedeni ile aleyhine icra takibi yaptığını, 4822 sayılı yasa gereğince yaptığı müracaat ile belirlenen borcunu ödediğini ancak davalının önceki icra dosyası üzerinden yeniden borç çıkararak, takibe devam ettiğini ileri sürerek, borçlu olmadığının tesbiti ile fazla ödemenin istirdadına karar verilmesini istemiştir.
 

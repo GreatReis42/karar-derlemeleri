@@ -54,7 +54,7 @@ Dosyada mevcut tapu kayıtlarının ve hazırun cetvelinin incelenmesinde, iptal
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797023800)
 
 Kat Mülkiyeti Yasası'nın 69. maddesine göre; anataşınmazda bulunan blok yapılar yalnız o bloka ait ortak yerlere ve o bloka ait yapılara ilişkin olmak üzere kendi sorunlarının çözümü için o blokta bulunan bağımsız bölüm maliklerinden oluşan blok kat maliklerince yönetilir. Buna göre, (C) ve (D) blokların bitişik nizam inşa edilmiş oldukları da dikkate alındığında, sadece bu iki bloku ilgilendiren işlerin yapılması konusunda bu bloklardaki bağımsız bölümlerin kat maliklerince yasalara uygun şekilde karar alınması yeterlidir. Ayrıca, Kat Mülkiyeti Yasasının 34. ve 41. maddelerinde yönetici ve denetçinin kat maliklerinin sayı ve arsa payı çoğunluğu ile seçilmesi ve denetçinin malikler arasından seçilmesini öngörmüştür. Dava konusu 09.01.2010 günlü kat malikleri kurulu toplantısında sayı ve arsa payı çoğunluğunun sağlandığı anlaşılmakla yönetici seçimine ilişkin kararda bir isabetsizlik bulunmamaktadır. Ancak, Yasası’nın 41. maddesinde; kat maliklerinin denetim işini, kendi aralarından seçecekleri bir denetçiye veya denetim kuruluna verebilecekleri öngörülmüştür.
-Buna göre denetçilerin kat malikleri arasından seçileceğine ilişkin yasanın bu hükmü de nazara alınarak iptali istenen 09.01.2010 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan ... Bayoğlu'nun denetçi seçilmesine dair kararın iptaline hükmedilmesi, diğer kararlar yönünden ise davanın reddine karar verilmesi gerekirken, yerinde olmayan gerekçelerle 09.01.2010 tarihli toplantıda alınan tüm kararların iptaline karar verilmesi doğru görülmemiştir.
+Buna göre denetçilerin kat malikleri arasından seçileceğine ilişkin yasanın bu hükmü de nazara alınarak iptali istenen 09.01.2010 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan ...'nun denetçi seçilmesine dair kararın iptaline hükmedilmesi, diğer kararlar yönünden ise davanın reddine karar verilmesi gerekirken, yerinde olmayan gerekçelerle 09.01.2010 tarihli toplantıda alınan tüm kararların iptaline karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 18. HD 2013/13388 K.
 
@@ -92,7 +92,7 @@ Kat Mülkiyeti Yasasının 34. ve 41. maddelerinde yönetici ve denetçi atanmas
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794730100)
 
-2-634 sayılı Kat Mülkiyeti Yasası’nın 41.maddesinde; kat maliklerinin denetim işini, kendi aralarından sayı ve arsa payı çoğunluğu ile seçecekleri bir denetçiye veya denetim kuruluna verebilecekleri öngörülmüştür. Denetçilerin kat malikleri arasından seçileceğine ilişkin yasanın bu hükmü de nazara alınarak iptali istenen 17.01.2010 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan Emre Kırıcıoğlu'nun denetçi seçilmesine dair kararın iptaline hükmedilmemiş olması,…
+2-634 sayılı Kat Mülkiyeti Yasası’nın 41.maddesinde; kat maliklerinin denetim işini, kendi aralarından sayı ve arsa payı çoğunluğu ile seçecekleri bir denetçiye veya denetim kuruluna verebilecekleri öngörülmüştür. Denetçilerin kat malikleri arasından seçileceğine ilişkin yasanın bu hükmü de nazara alınarak iptali istenen 17.01.2010 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan ...'nun denetçi seçilmesine dair kararın iptaline hükmedilmemiş olması,…
 
 ## Yargıtay 18. HD 2013/5144 K.
 

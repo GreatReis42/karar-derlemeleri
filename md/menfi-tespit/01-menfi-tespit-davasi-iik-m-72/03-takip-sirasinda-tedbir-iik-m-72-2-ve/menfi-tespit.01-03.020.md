@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047502800)
+
 …
 
 : Dava, takibe konu bonodan dolayı borçlu olmadığının tespiti talebine ilişkindir. İstanbul ... İcra Müdürlüğü ... sayılı dosyası ile keşidecisi davacılar, lehtarı ... Tic. Ltd. Şti olup davalıya ciro edilen 28.3.2013 tanzim, 20.3.2018 vade 55.550-USD'lik bonoya dayanılarak 25.800-USD bono bedeli, 1.564,96-USD işlemiş faiz, 51.60-USD bono komisyonu toplamı 27.416,56-USD için davacılar aleyhine kambiyo takibi yapıldığı,bononun bedelsiz olduğunun ileri sürüldüğü, bilahare kendilerini dolandıran ...'in davalı şirketin gizli ortağı olup lehtar ... makinenin da tek sahibi olduğunu, ... Ltd. Şti.'nin de %50 ortağı olup hisse devri için 172.000 USD ve 13.7.2018 tarihinde 58.000-TL para ödenmesine rağmen şirket hissesini vermediğini, bunun dışında ticari ilişkinin olmadığını, suç duyurusunda bulunduklarını, İstanbul C. Savcılığı 2018/213024 sayılı soruşturma dosyası olduğunu, hisse satın alma vaadi ile dolandırıldıklarını, Akalite şirketinde %25 er ortaklıklarının olduğunu bildirmişlerdir. Davacı ...'nin 28.2.2020 tarihli dilekçesi ile bononun ... model ... seri nolu makine satışı için verildiğini, makinenin halen kullanılmakta olup Bakırköy ... İcra Dairesinin ... Tal.
@@ -33,6 +35,8 @@ Buna dair hükmün kesinleşmesi halinde alacaklı/davalı ihtiyati tedbir dolay
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ... vekilinin istinaf başvurusunun kabulüne, İstanbul 10. Asliye Ticaret Mahkemesi'nin 2018/1165 Esas - 2021/286 Karar sayılı 06/04/2021 tarihli kararının, HMK'nın 353(1)b-2 gereği KALDIRILMASINA; kararın kesinleşen kısımların tekrarı ile; "Davanın reddine …
 
 ## Ankara BAM 22. HD 2024/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038048700)
 
 Mahkemece; Ankara 2. Asliye Ticaret Mahkemesi'nin 2023/141 D.İş sayılı kararı ile talebe konu bonoya ilişkin yapılan icra takibinin durdurulması hususunda ihtiyati tedbir kararı verildiği, davalı vekilinin itirazının 28/12/2023 tarihli duruşma açılarak değerlendirildiği, Ankara 2.
 
@@ -60,6 +64,8 @@ Davanın İİK’nın 72/3 maddesine göre açılan bir menfi tespit davası olm
 
 ## Kayseri BAM 6. HD 2024/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999770100)
+
 Davacı vekili tarafından 704,50 TL ihtiyati tedbir harcı mahkememiz veznesine yatırılmış olup,dilekçesinde özetle; öncelikle teminatsız mahkeme aksi kanaatte ise mahkeme tarafından belirlenecek teminatın taraflarınca yatırılmasını takiben ihtiyati tedbir kararı verilmesini arz ve talep etmiştir.
 
 Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...HMK'nun 389/1. maddesine göre mevcut durumda meydana gelebilecek bir değişme nedeniyle bir hakkın elde edilmesinin önemli ölçüde zarlaşacak yada tamamen imkansız hale gelecek ise veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hallarendi uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. İhtiyati tedbir, kesin hükme kadar devam eden yargılama boyunca tarafların dava konusu ile ilgili olarak hukuki durumlarında meydana gelebilecek zararlara karşı öngörülmüş geçici nitelikte hukuki korumadır. HMK'nun 390/3.maddesinde; “tedbir talep eden taraf dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır.” şeklindeki düzenlemesi yer almaktadır. İhtiyati tedbir talebinin kabul edilebilmesi için yaklaşık ispat yeterli olup çekişmeli olan vakıanın gerçeğe yakın bir derecede ispatlanması gerekir. Mahkeme tarafından mevcut delillere göre tedbir isteyen tarafın hakkını muhtemel görmeli ve tedbir verilmesini gerektirir sebeplari de varit görmelidir.
@@ -72,6 +78,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 09/02/2024 tari
 
 ## İstanbul BAM 44. HD 2024/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017867400)
+
 Asliye Ceza Mahkemesinin 2013/101 Talimat sayılı dosyasında vermiş olduğu ifadesinde “ Ben sanıktan aldığım borcu zaten faizi ile ödedim, her ödediğinde kendisinden makbuz alıyordum” ve dava dilekçesinde senetlerin borç karşılığı alındığının ve taşınmazların ise teminat amaçlı verildiğinin ifade edildiği, taraflar arasında sadece gayrimenkul satışı yapılmadığı, aralarında başkaca ticari işleri ve aralarında hesap ilişkisinin bulunduğu sonucuna varıldığı, bu durumda, davacının ödemeyi ispat yükü altında olduğu ve ödemeyi de kanıtlayamadığından davanın 31/12/2008 Tanzim 15/01/2009 vade tarihli 43.000-TL bedelli ve ayrıca aynı tanzim tarihli 15/02/2009, 15/03/2009, 15/04/2009 vade tarihli 70.000'er TL bedelli senetler yönünden reddine karar verilmesi gerekirken kabulüne karar verilmesi doğru olmadığından davalı ... vekilinin istinaf başvurusunun kısmen kabulü HMK 353/1.b.2 maddesi gereğince, ilk derece mahkemesinin kararının kaldırılmasına, davanın kısmen kabulüne, davanın kabul edilen kısmı yönünden kötüniyet tazminatı talebinin reddine, takipten sonra açılan menfi tespit davasında ilk derece mahkemesince ihtiyati tedbir kararı ile İİK 72/3 maddesi gereğince, icra veznesine yatacak
 paranın alacaklıya ödenmemesine karar verilerek ihtiyati tedbir kararı infaz edildiğinden, davalı lehine alacağını geç almasından dolayı İİK 72/5 maddesi gereğince takip tarihine göre %40 oranında tazminata hükmedilmesine, diğer davalı vekilinin istinaf başvurusunun HMK 353/1.b.1.maddesi uyarınca esastan reddine karar verilmiştir.
 
@@ -80,6 +88,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... ve ....A
 …
 
 ## Sakarya BAM 7. HD 2024/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014517300)
 
 Davacı vekili dava dilekçesinde özetle;
 Davalı tarafın, müvekkili hakkında Gebze İcra Müdürlüğü 2020/32423 Esas sayılı dosyası ile Kambiyo Senetlerine Özgü haciz yolu ile icra takibi başlattığını, müvekkili davalı taraftan 2012-2013 yıllarında araç kiraladığı zaman, kazalara karşı teminat olarak davalı tarafa boş senet verdiğini, müvekkili davalı taraftan kiraladığı aracı kazasız ve hasarsız şekilde teslim etmesine rağmen, müvekkilinin senedi istediğinde davalı taraf senedin kaybolduğunu, bulamadığını bahane ederek senedi iade etmediğini, müvekkilinin sadece imza attığı diğer kısımları tamamen boş olan senedi davalı tarafa verdiğini, davalı taraf bahse konu senedin boş kısımlarını daha sonra doldurarak icra takibi başlattığını, hukuka aykırı şekilde sonradan doldurulan senet sebebiyle müvekkilinin davalı tarafa herhangi bir borcu olmadığını, senet üzerinde bulunan imza ve diğer yazıların bilirkişi marifetiyle incelendiğinde farklı zamanlarda senede dahil edildiği ortaya çıkacağını, incelenmesi mümkün ise senette bulunan imza ve diğer yazıların yaşının, hangi tarihlerde yazıldığının bilirkişi marifetiyle incelenerek ortaya çıkarılmasını talep ettiklerini, davalı taraf birçok kişiye de bu şekilde icra takibi başlattığını,
@@ -102,6 +112,8 @@ Eldeki davada; İcra İflas Kanunu'nun 72/4. maddesi gereğince, menfi tespit da
 
 ## İstanbul BAM 44. HD 2024/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003514100)
+
 …
 
 ; Davanın bonoya dayalı menfi tespit davası olduğu, ilk derece mahkemesince davanın reddine karar verildiği, davalı tarafın tazminat talebi hakkında karar verilmediği anlaşılmıştır. Dosyanın incelenmesinde mahkemenin 26/09/2013 tarihli 2013/247 E. Sayılı kararı ile davaya konu 15/11/2001 tanzim, 15/06/2007 vade tarihli 75.000,00 USD bedelli senetle ilgili ihtiyati tedbir talebinin HMK 209. Maddesi kapsamında teminatsız olarak kabulüne karar verildiği, senedin işleme konulduğu, İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı icra takibinin dava sonuna kadar durdurulmasına karar verildiği, kararın davacılar vekili tarafından infazının talep edilerek mahkemenin 26/09/2013 tarihli yazısı ile icra müdürlüğüne uygulanmak üzere gönderildiği anlaşılmıştır. 6100 sayılı HMK 305/a maddesinde "Taraflardan her biri, nihai kararın tebliğinden itibaren bir ay içinde, yargılamada ileri sürülmesine veya kendiliğinden hükme geçirilmesi gerekli olmasına rağmen hakkında tamamen veya kısmen karar verilmeyen hususlarda ek karar verilmesini isteyebilir.
@@ -111,6 +123,8 @@ Maddelerinin uygulanarak talebin reddine karar verilmesi yerinde görülmediğin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalılar vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 18. Asliye Ticaret Mahkemesi'nin 24/11/2023 tarih, 2022/305 E. 2023/40 K. sayılı Ek Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Gaziantep BAM 13. HD 2024/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998510100)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin, davalı şirket nezdinde ...... sözleşme, ....... tesisat numaralı aboneliği kullandığını, müvekkiline ait ..... olarak işletilen işyerinde yapılan incelemede usulsüz elektrik kullanımından bahisle kaçak elektrik tutanağı tutulduğunu ve ....... TL tutarında kaçak elektrik faturası düzenlendiğini, küçük bir pansiyon niteliğindeki otel işletmesine bu kadar yüksek bir faturanın yükseltilmesinin hayatın olağan akışına uymadığını, tutulan tutanağın hukuka ve hakkaniyete aykırı olduğunu, kaçak tutanağı sonrası davalı şirket tarafından müvekkiline ait tesisin elektriklerinin kesildiğini, müvekkilinin elektrik kullanımını açmak için kendisine yöneltilen bedeli ......
 
@@ -123,6 +137,8 @@ Mahkemece 10/10/2023 tarihli ara karar ile, dava konusu mahallin işyeri/ ticare
 Davacı taraf davalı şirket tarafından yapılan tahakkukun fahiş olduğu iddiasıyla borçlu olmadığının tespiti konusunda açtığı dava sırasında ihtiyati tedbir talebinde bulunmuş ve mahkemece de talep kabul edilerek borç nedeniyle elektrik enerjisinin kesilmemesi yönünde ihtiyati tedbir kararı verilmiş ve davalı vekili tarafından yapılan itiraz mahkemece reddedilmiş ise de, olayda borç miktarına göre HMK'nın 389/1 maddesindeki ihtiyati tedbir verilebilmesi için gerekli şartların bulunmadığı gibi açılan menfi tespit davasına ilişkin herhangi bir delil ve belge ibraz edilmediğinden HMK'nın 390/3 maddesinde yer alan davanın esası bakımından haklılığın yaklaşık olarak ortaya konulmasına yönelik koşulun da oluşmadığı gözetildiğinde mahkemece verilen kararın usul ve yasaya aykırı olduğu sonucuna varılmakla davalı vekilinin istinaf başvurusunun kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca aşağıdaki hüküm kurulmuştur.
 
 ## Bursa BAM 5. HD 2024/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211233500)
 
 Davacılar vekili, müvekkili ... Mühendislik...AŞ'nin ısıtma ve soğutma sistemleri, satış ve pazarlaması yaptığını, diğer müvekkili ... ... AŞ'nin de Koçoğlu Mühendislik AŞ'nin grup şirketlerinden biri olduğunu, her iki müvekkili şirketin davalı taraf markasının bayiliğini ayrı ayrı yaptığını ve ticari ilişkinin sona erdiğini, ...
 
@@ -148,6 +164,8 @@ Davacı tarafça dava açılmadan önce arabuluculuk bürosuna başvurulmuş ise
 
 ## İzmir BAM 14. HD 2024/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999552000)
+
 Davalı vekili cevap dilekçesi ile özetle ; Dava ve takip konusu bono ile ilgili icra takip işleminin kesinleşmesi, kıymet takdirinin yapılması, kıymet takdiri ve satış ilanının tebliği üzerine alacağın tahsilini engellemek için kötü niyetli olarak ihtiyati tedbir kararı alındığını ve bu davanın açıldığını, dava konusu bononun iddia edilen kat karşılığı inşaat sözleşmesine bağlı ve/veya teminatı niteliğinde olmadığını, bağımsız bir alacak borç ilişkisi olduğunu, sözü edilen inşaat sözleşmesinde bu kambiyo senedinden bahsedilmediğini, öte yandan dava şartı arabuluculuk yoluna başvurulmadığını bildirerek davanın reddine, %20 kötü niyet tazminatının tahsiline, ... İli, ...
 
 …
@@ -165,6 +183,8 @@ Davalı tarafın istinaf sebebi İİK 72/4 maddesinde düzenlenen alacaklının 
 
 ## İstanbul BAM 44. HD 2024/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003624800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesi 15/11/2022 tarihli yeni kararı ile;" tüm dosya ilamı birlikte değerlendirildiğinde; mahkememizce kaldırma kararındaki usulü eksiklikler tamamlanmak suretiyle ispat yükü kendisinde olan davacının diğer davalılar yönünden haklılığını ispat edemediği ve davalı ... yönünden ise davalının yazılı beyanları ile; iş küçültme maksadıyla uyuşmazlığa konu çekin alındığı anlaşılmakla; davanın kısmen kabul/kısmen reddi ile; davacıların davalı ... yönünden davasının kabulü ile ...
 
 …
@@ -177,6 +197,8 @@ Küçükbakkalköy şubesine ait ... seri numaralı 20.000,00-TL bedelli çekten
 İstanbul 7. Asliye Ticaret Mahkemesinin 15/11/2022 tarih, 2022/242 E., 2022/717 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005954500)
 
 Şirketi ile imzalanan 19/04/2018 tarihli ikinci GKS'de davacının kefaletinin bulunmadığı gibi ikinci GKS'de önceki GKS ile bağlantı bulunduğuna dair sözleşme hükmünün yer almadığı, nitekim davalı banka tarafından teminat açığının kapatılmasına ilişkin çekilen 18/05/2018 tarihli ihbarnamenin davacı dışındaki 19/04/2018 tarihli GKS'deki kredi sorumlulularına çekilmiş olması nedeniyle davacının ortaklıktan ayrılarak 20/08/2014 tarihli GKS nedeniyle kefaletinin kalmadığına dair beyanının davalı bankaca zımnen kabul edildiği, bu nedenle 500.000 TL'lik sözleşmeye istinaden kullandırılan kredi nedeniyle davacının sorumlu tutulması mümkün değil ise de, davalı bankanın takipte sebepten soyut kıymetli evraka ilişkin olarak talepte bulunduğu, takip dayanağı senet bedeli ile GKS'deki meblağ aynı (350.000,00 TL) ise de, davacının kefaletinin bulunduğu GKS'de takip konusu senede bu senedin teminat olarak alındığına dair bir somut bir atıfta bulunulmadığı, senette de teminat senedi olduğuna ilişkin herhangi bir açıklama olmadığı, 6100 sayılı HMK’nın 201. maddesi hükmüne göre senede karşı ileri sürülen her türlü iddianın ve def’inin yazılı delille kanıtlanmasının gerektiği, her ne kadar menfi
 tespit davalarında ispat yükü alacaklı olan davalıda ise de, iş bu davanın konusunun kayıtsız şartsız borç ikrarını içeren kambiyo senedi olması nedeniyle ispat yükünün yer değiştirdiği, davacının dava konusu senedin önceki GKS gereğince teminat senedi olarak verildiğini ve senetteki ödeme tarihinin anlaşmaya aykırı olarak doldurulduğu hususunu yazılı delille ispatla mükellef olduğu, dosya kapsamında alınan ilk bilirkişi raporunda yer verilen bilirkişi ile banka çalışanı arasındaki yazışmada banka çalışanının senetlerin teminat girişi olarak kaydedildiğine dair beyanının senedin teminat senedi olduğunun kabulüne yeterli olmadığı, davacı tarafça senedin teminat senedi olduğuna dair iddialarının yazılı delille ispatlanamadığı gibi yemin delilline de dayanılmadığı, davacının 21/03/2017 tarihli kefillikten dönmeye ilişkin ihtarnamesi ile kambiyo senedindeki keşideci sıfatı ile ilgili yükümlülüklerinden kurtulması mümkün olmadığından yerinde görülmeyen davanın reddine, ihtiyati tedbir kararı verilmediğinden davacı aleyhine tazminat takdirine yer olmadığına dair açıklanan gerekçelerle aşağıdaki şekilde karar vermek gerekmiştir."gerekçesi ile, Davanın REDDİNE,İhtiyati tedbir kararı

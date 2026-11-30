@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/4011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054598300)
+
 Taraflar arasındaki 6183 sayılı Kanun'un 79 uncu maddesinden kaynaklanan menfi tespit davasından dolayı yapılan yargılama sonunda, mahkemece davanın kabulüne karar verilmiş, kararın davalı vekili tarafından temyizi üzerine Yargıtay (Kapatılan) 17. Hukuk Dairesinin 11.02.2019 gün, 2016/9999 Esas ve 2019/1200 Karar sayılı ilamı ile kararın bozulmasına karar verilmiştir.
 
 …
@@ -29,6 +31,8 @@ Taraflar arasındaki 6183 sayılı Kanun'un 79 uncu maddesinden kaynaklanan menf
 Mahkemece verilen son kararla; bozmaya uyularak yapılan yargılama neticesinde davacının davasının kabulü ile; Nizip Vergi Dairesi tarafından gönderilen haciz ihbarnamesi yönünden davacının borçlu olmadığının tespitine karar verilmiş, kararın; davalı vekili tarafından temyiz edilmesi üzerine Dairenin 31.10.2022 tarih, 2022/10152 Esas ve 2022/13459 Karar sayılı ilamı ile hükmün düzeltilerek onanmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2024/3882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107826000)
 
 Davacı vekili; davalı Kurum tarafından başlatılan soruşturma sonrasında, 01.01.2006 - 31.12.2006 dönemi için ödenen 1.415.872,11 TL, 30.01.2007 - 31.12.2007 dönemi için ödenen 1.140.486,60 TL, 01.01.2008 - 22.05.2008 dönemi için ödenen 532.422,00 TL olmak üzere toplam 3.088.780,71 TL'nin hizmet alınan dava dışı ... Tarım ve Turizm San ve Tic. A.Ş.nin dal ruhsatı bulunmaması nedeniyle alacaklarından mahsup edileceğinin 16.06.2021 tarihli yazı ile davacıya bildirildiğini, oysaki o dönemde Sağlık Bakanlığınca belirlenen hizmet alınabilecek kaplıcalar listesinde dava dışı ...
 
@@ -48,6 +52,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138363800)
+
 Davacı vekili; davalı ... tarafından müvekkiline gönderilen 09.04.2018 tarihli haciz bildirisi ile dava dışı ... Nakliye San. ve Tic. Ltd.
 
 …
@@ -63,6 +69,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; so
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/2813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056286700)
 
 Davalı Kurum vekili cevap dilekçesinde özetle; hak düşürücü süre, derdestlik, husumet, görev ve yetki itirazında bulunduklarını, davacının talebi ile ilgili Kurumun yaptığı işlemin doğru olduğunu, herhangi bir eksiklik bulunmadığını, Akasya Eğitim Hizmetleri Ticaret A.Ş.
 
@@ -81,6 +89,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2024/2795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112865400)
+
 Davalı vekili cevap dilekçesinde; kanun ve halen yürürlükte olan tüm mevzuat incelendiğinde kamu alacağının, örneğin vergi alacağının borca karşılık temlik edilemeyeceğine yönelik herhangi bir yasaklayıcı kanun hükmü bulunmadığını, temlik sözleşmesinin yapılabilmesinin sözleşme hürriyeti kapsamında olduğunu, dava dilekçesinde dava ile ilgisi ve alakası olmayan kanun maddeleri ile mahkemenin yanıltılmaya çalışıldığını, yorum yolu ile kamu alacağının temlik edilemeyeceğinin anlatılmaya çalışılarak borçlu bulunmadığının tespitinin iyi niyet ile bağdaşmadığını, temlik sözleşmesinin tarafı olan belediye başkanlığının hukuka aykırı temliknameden rücu etmesini ileri sürmesinin de doğru olmadığını, temliknameden rücu şartları oluşmadan yapılan rücuların geçersiz olduğunu ve belediye başkanlığının tek taraflı olarak temliknameden rücu edemeyeceğini belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -93,6 +103,8 @@ Belediye Başkanlığının 10.05.2019 tarihli Meclis Kararı ile dava konusu al
 Davalı vekilinin tüm temyiz itirazlarının reddiyle temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096415600)
 
 Davacı vekili; davalı idare tarafından dava dışı kamu borçlusu ... aleyhine vergi borcu nedeniyle icra takibi başlatıldığını, borçlunun hak ve alacaklarının vergi dairesine ödenmesi için de müvekkiline haciz ihbarnamesi gönderildiğini, borcun haciz ihbarnamesinin tebliğ tarihinden önce kamu borçlusuna ödediğini ileri sürerek; müvekkilinin haciz bildirisine konu alacak sebebiyle davalı idareye borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -112,6 +124,8 @@ Temyiz olunan, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089553800)
+
 Davacı vekili; davalı Kurum tarafından iş yeri ortaklarından ...'ın hissesine düşen gelirlerin haczedilerek ödenmesi gerektiğinden bahisle davacı şirkete 14.03.2016 tarihinde ihtarlı ödeme emri tebliğ edildiğini, ...'ın şirket ortağı olmayıp işçi olduğunu, şirkette hissesinin bulunmadığını, davacı şirket yetkililerine bahsi geçen ödeme emrine konu haciz bildiriminin yapılmadığını, bu durumun ödeme emri ile öğrenildiğini, davayı kabul anlamına gelmemekle birlikte davalı Kurumun sadece işçinin hak ettiği maaşın 1/4 ünü talep edebileceğini, bunun da yaklaşık 7.000,00 TL olduğunu ileri sürerek; haksız talep edilen 251.234,46 TL miktarlı ödeme emrinin iptali ve davalı Kuruma borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -127,6 +141,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; 61
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/2145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010628400)
 
 Davalı Kurum vekili cevap dilekçesinde özetle; davalı Kurumda .... sicil sayılı dosyada işlem gören Eskişehirspor Kulübü Derneği işyerine ait borçlardan dolayı yönetim kurulu üyesi davacı aleyhine takibe başlandığı, Spor Kulüpleri dernek statüsünde olduklarından, temsil ve idare yetkisi de yönetim kuruluna ait olduğundan, Kulüpten alacakların tahsil imkanı bulunmaması nedeniyle derneğin üst düzey yöneticileri, yönetim kurulu üyesi olması sebebiyle de 5510 sayılı Kanun'un madde 88 gereği sorumluluk nedeniyle davacıya yönetim kurulu üyeliği yaptığı döneme ait borçlar nedeniyle ödeme emri gönderildiği savunmasıyla davanın reddine karar verilmesini talep etmiştir.
 
@@ -146,6 +162,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 10. HD 2024/1980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043174600)
+
 Davacı şirket vekili dava dilekçesinde özetle; davacı şirketin, Bursa ili... beldesi, H21B25D4C Pafta, 519 ada ve 12 parsel sayılı taşınmaz üzerinde hem konut hem de AVM bulunan bir inşaat yaptığını, bu inşaata ilişkin 28.04.2006 tarihinde 4 4120 01 01 1119856 016 13-43 sicil numaralı dosya açıldığını, eski unvanı Toray İnşaat San. ve Tic.
 
 …
@@ -164,6 +182,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086977600)
+
 Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; bozma ilamı sonrası asıl davada davalı şirketin iflas etmesi nedeniyle taraf teşkili yeniden sağlanarak, bozma ilamına uyulmasına karar verilmiş, bozma kapsamı dışında bırakılan asıl ve birleşen 2006/121 E. sayılı davalar yönünden bozma öncesi gerekçelere iştirak edildiği belirtilmiş, birleşen 2006/1 E. sayılı dava yönünden ise; icra tetkik merci kararlarının maddi anlamda kesin hüküm oluşturmaması ve kira bedelinden 1/3 oranında indirim yapılmış olması gözetilerek alınan bilirkişi raporu doğrultusunda; asıl davanın kısmen kabulü ile 14.944,70 TL maddi zarar, 3.310,68 TL elektrik bedeli alacağı olmak üzere toplam 18.255,38 TL'nin 19.04.2002 dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, birleşen 2006/1 E. sayılı davanın kısmen kabulü ile davacının 163.138,83 USD asıl alacak ve 32.946,22 USD icra inkar tazminatı yönünden borçlu olmadığının tespitine, kötü niyet hususu ispatlanamadığından kötü niyet tazminatı ödenmesine yer olmadığına, birleşen 2006/121 E. sayılı davanın kısmen kabulü ile 84.107,83 TLnin (23.124,38 TL'nin 04.04.2001, 28.357,98 TL'nin 05.07.2001, 32.625,47
 TL'nin 05.10.2001 tarihinden itibaren) 6183 sayılı Kanun'da belirtilen faiz oranları kullanılmak sureti ile belirlenecek faizi ile birlikte, davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -172,6 +192,8 @@ TL'nin 05.10.2001 tarihinden itibaren) 6183 sayılı Kanun'da belirtilen faiz or
 konu edilmediğinden onandığını, bu kısımlar yönünden yeniden karar verilmesinin doğru olmadığını, "yeniden karar verilmesine yer olmadığına" dair hüküm kurulması gerektiğini, lehe olan kısımlar saklı kalmak kaydıyla aleyhe olan kısımlar yönünden bu hükümlerin temyiz edildiğini, asıl davada hükme esas alınan bilirkişi raporunun hatalı olduğunu, hem asıl hem de birleşen 2006/121 Esas sayılı dosyada talebinden aşağı bedele hükmedilmesinin doğru olmadığını, bozma doğrultusunda dosyaya kazandırılan bilirkişi raporunun eksik incelemeye dayandığını, hesaplamaların hatalı ve düşük olduğunu, sonucun kabul edilemeyeceğini, kesinleşen mahkeme kararına istinaden yapılan mahsupta TBK 84 üncü maddenin gözetilmesi gerektiğini, kira bedelininin tenzili kararının İcra Müdürlüğü'nden talep edildiğinin gözardı edildiğini, bu nedenle eldeki menfi tespit davasının açılmasında hukuki yarar bulunmadığını, davanın hukuki yarar yokluğundan reddini, karşı taraf lehine tüm dosyalar hakkında kabul ve red durumuna göre hükmedilen vekalet ücretleri ve yargılama giderlerinin usul ve kanuna aykırı olduğunu belirterek kararın düzeltilmesini ve Mahkeme kararının bozulmasına karar verilmesini talep etmiştir.
 
 ## Yargıtay 3. HD 2024/1747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086929300)
 
 Davacı vekili; davacının A101 markası ile Türkiye çapında zincir market sektöründe faaliyet gösterdiğini, davalı SGK tarafından diğer davalı şirketin hak ve alacaklarının haczi için 2.040.000,00 TL bedelli haciz bildirisinin davacı şirkete gönderildiğini, asıl borçlu davalı şirketin önceki ünvanının... Plastik Amb. Ür.
 
@@ -191,6 +213,8 @@ Davalı SGK vekili; diğer davalı şirketin yapmadığı bir iş için, davalı
 
 ## Yargıtay 10. HD 2024/1540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031877600)
+
 Davalı Kurum vekili cevap dilekçesinde özetle;
 Amasya İl Emniyet Müdürlüğünün 12.06.2019 tarihli yazısı ile Amasya SGK da işlem gören davacı iş yerinde yapılan denetimde 2019/05 tarihinde kayıt dışı çalışanlar bulunduğunun tespit edilerek müvekkili Kuruma bildirildiğini, 4 çalışanın 2019 yılının 5. ayı kazancının eksik bildirildiğinin tespit edildiğini, davacı iş verenden Kurum yazısı ile adı geçen şahıslara ait 03.05.2019 tarihi işe giriş bildirgeleri ve ve belirtilen aya ilişkin A.P.H bildirgesi düzenlenerek kurumlarına gönderilmesinin istenilmesine, davacı şirketin Kurumlarına söz konusu çalışanlara ait ek olarak düzenlediği aylık prim hizmet bildirgelerini ibraz ettiğini, yapılan incelemeler sonucunda 2019/05-06-07-08-09-10-11 dönemlerinde asgari ücret desteğinden yararlanıldığı tespit edildiğinden yararlanmış bulunduğu destek gecikme zammı dahil toplam 46.847,78 TL prim borcu tahakkuk ettirildiğini, bu hususa karşı davacı şirket itirazının 2019-8 sayılı genelgenin 2.3.4 maddesine istinaden reddedildiğini beyanla yukarıda arz ve izah edilen nedenlerle davanın reddini, Kurum lehine amme alacağının %10 u oranında tazminatına hükmedilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar
 verilmesini vekalet ücretinin davacı yandan tahsilini talep etmiştir.
@@ -205,6 +229,8 @@ Amasya İl müdürlüğünce yapılan 10.02.2020 tarih ve 30437225-202.01.01-E.2
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081033000)
 
 Davacı vekili; davalı Kurum tarafından müvekkili şirkete 09.08.2020 tarihinde 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79 uncu maddesi uyarınca tebliğ edilen haciz bildirisi ile dava dışı Karadeniz Hafriyat Taş. İnş. San. ve Tic.
 
@@ -222,6 +248,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/1437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080944300)
+
 Davacı vekili; davalı İdare tarafından, dava dışı mükellefin alacağının bulunduğu belirtilerek müvekkili şirkete 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79 uncu maddesine göre haciz bildirimi gönderildiğini, sehven haciz bildirimine itiraz edilmemesi üzerine ödeme emri tebliğ edildiğini, müvekkilinin ilgili şirkete borcun bulunmadığını, toplamda 3 adet fatura karşılığı 12.095,00 TL'nin ödendiğini ileri sürerek; takibe konu asıl alacak ve fer'ileri yönünden davalı Kuruma borçlu olmadığının tespitine ve takibin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -238,6 +266,8 @@ tarihi itibariyle davalıya borçlu olmadığının tespitine, davanın niteliğ
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076154000)
 
 Davacı vekili; davalı kurumun dava dışı şirketin borcu nedeniyle müvekkil şirkete haciz ihbarnamesi gönderdiğini, dava dışı şirkete herhangi bir borcunun bulunmadığını, aksine alacağının bulunduğunu ileri sürerek; haciz bildiriminin iptaline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2026/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204556500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı taraf ile ... plakalı ... Model . . motor,... şase nolu ve ... plakalı ..
 
 …
@@ -40,6 +42,8 @@ Asliye Ticaret Mahkemesi'nin 2018/1004 esas sayılı dosyası yönünden; daval�
 
 ## İstanbul BAM 44. HD 2026/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197956500)
+
 …
 
 -İst.19.Asliye Ticaret Mhk. 2019/6078 Esas sayılı dosyası ile Malın İadesi (İstirdat) davası Açıldığı; Mahkemece davanın kabul edilerek 15.10.2020 tarih 2019/607 Esas, 2020/570 Karar No'lu kararı ile "... Sözleşmesine konu olan; 1 Ad. 2017 model; ... tescil plaka no'lu; ... tipi; ... şasi seri no'lu; ... motor seri no'lu; ... Marka Lastikli Kanal Kazıcı ve Yükleyici, 1 adet 2018 model ... tescil plaka nolu, ... tipi; ... şasi seri no'lu: ... motor seri no'lu ... Marka Lastikli Kanal Kazıcı ve Yükleyici ve 1 adet 2017 model ... Kırıcı ... Ataşman Seri No:... No'lu Malların aynen İADESİNE, ihtiyati tedbirin karar kesinleşinceye kadar DEVAMINA karar verildiği, -3.10.2019 Hesap Kat tarihi itibariyle Davalı ... Şirketinin her iki sözleşmeden kaynaklanan alacağının;
@@ -50,6 +54,8 @@ Asliye Ticaret Mahkemesi'nin 2018/1004 esas sayılı dosyası yönünden; daval�
 İstanbul 6. Asliye Ticaret Mahkemesi'nin 14/11/2024 tarih, 2021/285 E. 2024/721 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201578100)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında genel kredi sözleşmeleri imzalandığını, sözleşmelerin bir kısmı rehin ile teminat altına alındığını, bir kısmının ise teminatsız olarak kullanıldığını, ekonomik olarak sıkıntıya düşen müvekkilinin konkordato talebinde bulunduğunu, müvekkili lehine geçici ve kesin mühlet kararları verildiğini, konkordato sürecinde borçların ödenmesi ve bankalarla yapılan yapılandırma görüşmeleri sonrasında ekonomik durumu düzelince müvekkilinin konkordato talebinden feragat ettiğini, konkordato talebinde bulunulduğu süreçte davalının kredilerin dönemsel faizlerinin ödenmemesi halinde rehnin paraya çevrilmesi yoluyla takip yapılacağı ve akdi faizin temerrüt faizine dönüşeceği tehdidiyle yapılandırma teklifi sunduğunu, müvekkilinin protokolleri imzalamak zorunda kaldığını, protokollerde belirlenen borca hangi oran ve miktarda faiz dahil edildiğinin ortaya konulmadığını, geçici mühlet tarihinden itibaren rehinle temin edilmemiş alacaklar için faiz işletilemeyeceğini, davalının ise rehinle teminat altına alınmamış borçlara işlememesi gereken faizi de alacağına dahil ettiğini, rehinli malların satışı sonrası yapılan toplu ödemelerin taksitlere
 mahsup edilmesi gerektiğini, davalının ise taksitlerin ödenmediğinden bahisle faiz ilavesiyle müvekkiline ödeme yapmaya mecbur bıraktığını belirterek davalının haksız olarak işlettiği ve ödenen faiz miktarları yönünden davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiş, yargılama aşamasında talebini davasını ıslah ederek davanın istirdat davası olduğunu, 31.607,00 TL'nin kredi borcunun tamamen kapatıldığı 02/06/2022 tarihinden itibaren işlemiş ticari faiziyle birlikte davalıdan tahsili yönünde karar verilmesini talep etmiştir.
@@ -74,6 +80,8 @@ Hal böyle olunca, mahkemece davacının işbu davadaki dayanağının geçici m
 
 ## İstanbul BAM 4. HD 2025/4549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182881400)
+
 Davacı vekili dava dilekçesinde; Müvekkilinin davadışı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü'nün "2020 YILI Avrupa 1.
 
 …
@@ -93,6 +101,8 @@ Usûl ve yasaya uygun İstanbul 20. Asliye Ticaret Mahkemesi'nin 2022/616 Esas 2
 
 ## Sakarya BAM 7. HD 2025/2153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187754800)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı taraf her ne kadar davalı şirket ile hiçbir ticari münasebetinin olmadığını ileri sürmüş ise de davalı şirket, davacı şirkete Ege Birlik Grup B.V. ile yapacağı ticarette aracı ihracatçı konumunda avans ödemesi gönderdiğini, davacı şirket ile Ege Birlik Gurup B.V.'nin proforma faturaya ilişkin ihracat işlemini aracı-ihracatçı şirket olmaksızın kendi aralarında ticari münasebet gerçekleştireceklerini ve davalı şirketin bu ticari münasebette olmayacağını beyan etmeleri üzerine davalı şirket, gönderdiği avans ödemesinin davacı şirketten iadesini talep ettiğini, davacı şirket, söz konusu ihracat yapacağı firmadan ödemeyi alamadığını, buna karşılık Ege Birlik Gurup B.V. firmasına hukuki yollara başvurduklarını belirttiğini, davalı şirket yetkilisi, bu ticari münasebette taraf sıfatının olmadığını gönderilen avansa ilişkin herhangi bir mal veya hizmet almadığını yahut herhangi bir ihracat-ithalat vb. ticari münasebetin olmadığını davacı şirkete beyan ettiğini, davalı şirket işbu alacağına karşılık Gebze İcra Müdürlüğü 2022/18720 esas numaralı icra takibi başlattığını, davalı vekili borca itirazda bulunduğunu, İcra
 müdürlüğünün 19.08.2022 tarihli tensip zaptından da anlaşılacağı üzere takip talebinde icra takibine esas değerinin belirtilmemesi, bu hususun kamu düzeninden kaynaklanması sebebiyle takibin durdurulması gerektiği konusunda hüküm tesis edildiğini, davalı şirket işbu sebeple icra dosyasının vazgeçme nedeniyle kapatılmasını talep ettiğini akabinde tensiple icra dosyası vazgeçme sebebiyle kapandığını, davacı şirket, kötü niyetli olarak istirdat davasına konu tutara ilişkin hukuki bir dayanağı olmaksızın davalı şirkete öncelikle icra takibi açtığını, takibe itiraz edilmesi sonucunda takip durduğunu akabinde istirdat davası açtığını, bu nedenlerle ve mahkemenin resen göz önüne alacağı sebeplerle yargılama sonucunda haklılığı anlaşılacağından davacı tarafın açmış olduğu haksız ve hukuki dayanaktan yoksun işbu davanın reddine, karar verilmesini talep etmiştir.
 
@@ -110,12 +120,16 @@ Tüm bu hususlar birlikte değerlendirildiğinde; davacının, borçlu olmadığ
 
 ## İstanbul BAM 14. HD 2025/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184648600)
+
 POS hesaplarındaki hak ve alacakların temlikine ilişkin sözleşmelerin ve Beyoğlu 43. Noterliğinin 02.05.2018 tarihli ...
 Y sayılı işlemi ile onaylanan temliknamenin hükümsüzlüğünün tespiti taleplerinin reddine, 2-Dava dışı ...'ın şahsi kefaletinden kaynaklı bir sorumluluğunun kalmadığının tespiti talebinin aktif husumet ehliyeti bulunmadığından reddine, 3-Konusu kalmayan ipoteğin fekki talebi hakkında karar verilmesine yer olmadığına, 4-Menfi tespit davasından istirdat davasına dönüşen davada, istirdat talebinin kabulü ile 2.856.143,97 Euro asıl alacak, 20.04.2020 tarihine kadar işlemiş 282.966,00 Euro temerrüt faizi olmak üzere toplam 3.139.107,97 Euro alacağın, asıl alacak bölümüne 20.04.2020 tarihinden itibaren işletilecek ve 3095 sayılı kanunun 4/a maddesi uyarınca hesaplanacak temerrüt faizi ile birlikte davalıdan alınıp davacıya verilmesine, 5-Davacının yasal koşulları oluşmayan kötü niyet tazminatı talebinin reddine,6-Hüküm altına alınan istirdat miktarının dava tarihindeki kur karşılığı üzerinden Harçlar Kanunu I Sayılı Tarife uyarınca hesaplanan 1.162.696,45 TL nispi karar ve ilam harcından, peşin ve tamamlama harcı olarak alınan toplam 539.530,79 TL harcın mahsubu ile bakiye 623.165,66 TL nispi karar ve ilam harcının davalıdan tahsiline, Hazineye gelir kaydına,7-Davacı tarafından yatırılan
 toplam 573.721,69 TL harç giderinin davalıdan alınarak davacıya verilmesine, 8-Davacı, kendisini avukatla temsil ettirdiğinden, hüküm altına alınan istirdat tutarı üzerinden karar tarihinde yürürlükte bulunan A.A.Ü.T.'ne göre hesaplanan 1.210.417,64 TL nispi vekalet ücretinin davalıdan alınıp davacıya verilmesine,9-Davacı kendisini avukatla temsil ettirdiğinden, HMK'nın 331/1 ve karar tarihinde yürürlükte bulunan A.A.Ü.T.'ne göre ve harçlandırılan ipotek bedeli üzerinden hesaplanan 1.256.000,00 TL nispi vekalet ücretinin davalıdan alınıp davacıya verilmesine,10-Davalı kendisini avukatla temsil ettirdiğinden, reddedilen temliknamelerin iptali talebi bakımından A.A.Ü.T.'ne göre hesaplanan 102.037,31 TL nispi avukatlık ücretinin davacıdan alınıp davalıya verilmesine, 11-Davacı tarafından harç dışında yapılan 97.098,51 TL yargılama giderinin, davadaki haklılık oranlarına göre takdiren belirlenen 85.000,00 TL'lik bölümünün davalıdan alınıp davacıya verilmesine; bakiye kısmın davacı üzerinde bırakılmasına, 12-Davalı tarafından yapılan 1.970,00 TL yargılama giderinin, davadaki haklılık oranlarına göre takdiren belirlenen 470,00 TL'lik bölümünün davacıdan alınıp davalıya verilmesine;
 bakiye kısmın davalı üzerinde bırakılmasına,13-Taraflarca yatırılan ve kullanılmayan gider ve delil avansları bakiyelerinin, karar kesinleştiğinde, resen taraflara iadesine;
 
 ## Adana BAM 9. HD 2025/1826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172914900)
 
 Davalı vekili cevap dilekçesi ile; davanın ödeme tarihi olan 03/07/2009 tarihinden sonra 1 yıl içinde açılması gerektiğini, hak düşürücü süre nedeniyle usulden reddine karar verilmesini, takip konusu para borcunun itfa nedeniyle sona ermediğini, bu nedenle istirdat davasının açılamayacağını, davacı tarafın müvekkili bankaya ve icra dosyasına yatırdığı paraların borcu karşılamadığını, Mersin 4.Noterliği'nce çıkartılan ihtarnamenin davacılara bizzat 22/05/2007 tarihinde tebliğ edildiğini ve takiplerin kesinleştiğini, davanın bu yönden konusuz kaldığını ve reddine karar verilmesi gerektiğini, davacı borçluların bu davayı açma sebeplerinin borcun tamamını ödemekten kaçınmak ve derdest olan ihalenin feshi davasının tekrar görülebilmesini sağlamak olduğunu, bu nedenlerle haksız davanın reddini, yargılama giderleri ve vekalet ücretinin davacı taraf üzerine yükletilmesini talep etmiştir.
 
@@ -134,6 +148,8 @@ Mahkemece hükme esas alınan ve Dairemizce'de benimsenen bilirkişiler ..., ...
 dava tarihinden sonra 17.12.2011 tarihine kadar icra takip dosyasına yatan toplamda 14.907,17 TL fazla ödemede bulundukları görülmüştür.Açıklanan sebeplerle davacılar vekilinin bu yöndeki istinaf sebeplerinin ve davalı banka vekilinin istinaf sebeplerinin yerinde olmadığı anlaşılmıştır. Hesaplanan rapor dosya kapsamına uygun bulunmakla mahkemece bu rapor göz önüne alınarak dava tarihine kadar yapılan ödemeler göz önüne alınarak 26.240,66 TL yönünden davanın kabulüne karar verilmesi yerinde ise de dava istirdat davası olup dava tarihinden sonra da yapılan ödemelerin bulunduğu belirlendiğinden mahkemece dava tarihinden sonra yapılan toplam 14.907,17 TL'nin isdirdatına karar verilmemiş olması hatalı görülerek davacılar vekilinin bu yöndeki istinaf sebebi yerinde bulunmuştur.
 
 ## İstanbul BAM 16. HD 2025/1543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187046700)
 
 Davalı vekili cevap dilekçesinde özetle; arabuluculuk dava şartının usulüne uygun yerine getirilmediğini,, görevsizlik kararının kesinleşmesi akabinde yasal süre içinde dosyanın görevli mahkemeye gönderilmesine yönelik bir talebin olmadığını, itirazın iptali davasında icra inkar tazminatına hükmedilmesi şartlarının bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -156,6 +172,8 @@ Davacı vekilinin istinaf isteminin KABULÜNE, 2-Davalı vekilinin istinaf istem
 
 ## İstanbul BAM 43. HD 2025/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180662200)
+
 GEREKÇE : Dava, sözleşmeden dönme nedeniyle, ödenen sözleşme bedelinin istirdatı davasıdır.İstinafa gelen uyuşmazlık temelde, temerrüt faizin işlemeye başlayacağı tarih noktasındadır.Davacı tarafından davalı muhatabına çekilen Beyoğlu 56. Noterliğinin 17/09/2024 Tarih ve ... YN'lu ihtarnamesi ile, sözleşmeden dönme hakkını kullandıkları ve ödenen 188.514,00 TL'nin 10/10/2022 tarihinden itibaren işleyecek avans faizi birlikte iade edilmesi ihbar ve ihtar edilmiştir.
 Bu ihtarname muhatabına 22/09/2024 tarihinde tebliğ edilmiştir.6098 sayılı Türk Borçlar Kanunu(TBK)'nun 212/1. maddesinin atfı ile uygulanacak olan TBK'nın 125/2. maddesinde, alacaklının, borcun ifasından ve gecikme tazminatı isteme hakkından vazgeçtiğini hemen bildirerek, borcun ifa edilmemesinden doğan zararın giderilmesini isteyebileceği veya sözleşmeden dönebileceği; üçüncü fıkrada ise sözleşmeden dönme hâlinde tarafların, karşılıklı olarak ifa yükümlülüğünden kurtulacakları ve daha önce ifa ettikleri edimleri geri isteyebilecekleri düzenlenmiştir.Somut olayda, davacı sözleşmeden dönmüş olup dönme beyanı karşı tarafa ulaşınca sonuç doğuracağından ve satıcının bedel iade borcu bu beyanın kendisine ulaşmasıyla birlikte doğacaktır. Bu nedenle, davalı satıcının bedel iade borcu yönünden temerrütü ihtarnamenin tebliğ edildiği 22/09/2024 tarihi itibariyle gerçekleşmiştir. Hal böyle iken, proforma fatura tarihi itibariyle bedel iade borcuna temerrüt faizi uygulanması mümkün değildir.
 Ancak, ilk derece mahkemesince de, ihtarnamenin tebliğ tarihinden itibaren faize karar verilmesi gerekirken dava tarihinden itibaren faize karar verilmesi doğru görülmemiştir.HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesince dava tarihinden itibaren faize karar verilmesi verilmesi isabetli görülmemiş, bu nedenle davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından Dairemizce ilk derece mahkemesi kararı düzeltilerek yeniden esas hakkında aşağıdaki şekilde karar verilmiştir.
@@ -165,6 +183,8 @@ Ancak, ilk derece mahkemesince de, ihtarnamenin tebliğ tarihinden itibaren faiz
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144484000)
 
 Davacı tarafından talep edilen tazminat miktarı likit (muayyen, belirli) olmayıp, gerçek zarar miktarının tespiti ile davacının davalı tarafa rücusu için gerekli şartların oluşup oluşmadığının saptanması, yargılamayı gerektirmektedir.Bu nedenle, icra inkar tazminatı talebinin reddine karar verilmesi gerekirken kabulüne karar verilmiş olması doğru olmamıştır. 6098 sayılı TBK'nın 117. maddesi "Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer" şeklindedir. TBK'nun 117/2.maddesine göre ise sebepsiz zenginleşmede zenginleşmenin gerçekleştiği tarihte borçlu temerrüde düşmüş olur.Ancak sebepsiz zenginleşenin iyiniyetli olduğu hallerde temerrüt için bildirim şarttır.Davacı ..., davalı ...na 13/06/2012 tarihinde ödeme yapmış olup, icra dosyasında ödeme tarihinden icra takip tarihine kadar işlemiş faiz talep edilmiştir. Dava dışı ... tarafından davalı olarak ..., ... ve diğer mirasçılar aleyhine Ümraniye 1. Asliye Hukuk Mahkemesinin 2008/101 Esas sayılı dosyasından açılan tazminat davasının kabulüne karar verilmiş olup bu kararın temyizi üzerine bozulması ve bozmadan sonra İstanbul Anadolu 12.
 Asliye Hukuk Mahkemesinin 16/03/2017 tarih, 2014/104 Esas ve 2017/98 Karar sayılı kararı ile ... ve ... yönünden husumet yokluğu sebebiyle davanın reddine dair kararın kesinleşmesi ile davalı ... geri verme borcunu öğrendiğinden iyiniyetlidir.Zira ilk verilen kararda taraflar tazminattan müteselsilen sorumlu tutulmuşlardır. Bu durumda iyiniyetli olan davalının temerrüdü için ihtar gönderilmesi şarttır.Davalı ... vekilinin istinaf dilekçesinde de belirttiği gibi ödeme talebini içeren Bakırköy ... Noterliğinden düzenlenen 05/02/2018 tarihli ihtarname davalıya 09/02/2018 tarihinde tebliğ edilmiştir (ihtarnamenin icra dosyasında bulunduğu görülmüştür).

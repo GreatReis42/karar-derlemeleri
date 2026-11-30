@@ -37,6 +37,8 @@ Davacıların istinaf başvuru taleplerinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200721200)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " , ...İhtiyati tedbir talep eden tarafından sunulan talep dilekçesi ve ekleri ile tüm dosya kapsamı mahkememizce incelendiğinde; davacı iddialarının yargılama sürecinde incelenecek olması, davacı tarafça sunulan deliller, tedbir kararının uygulanmaması halinde davacının iş bu dava sonunda haklı çıkması halinde ödenen bedelin geri ödenmek zorunda kalınacağı, bu durumda yeni hukuki işlemler gerçekleştirilmek üzere yeni iş yükünün doğacağı, öte yandan miktar itibariyle davacının telafisi imkansız zarara uğrayabileceği, belirlenen teminat miktarı ile davalının var ise alacağına kavuşmamasından doğan zararlarının garanti altına alınacağı, tedbirde paraya bloke konulmasına karar verildiğinden doğması ihtimali bulunan alacağın da garanti altına alındığı değerlendirilerek davalı vekilinin tedbire yaptığı itirazın reddine," karar verilmiştir.Bu karara karşı ihtiyati tedbire itiraz eden vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -52,6 +54,8 @@ Davalı vekilinin ihtiyati tedbire itirazının KABULÜ ile, İstanbul 21. Asliy
 
 ## Tekirdağ BAM 4. HD 2026/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207825800)
+
 Davacı vekili istinaf başvuru dilekçesinde özetle; yerel mahkemece verilen ihtiyati tedbirin reddi kararının usul ve yasaya aykırı olduğunu, ......İcra Müdürlüğü’nün ...... Esas sayılı dosyasına konu 10.000.000,00 TL bedelli senedin taşınmaz satış sürecinde teminat olarak verildiğini, davalının ......Cumhuriyet Başsavcılığı’nın ...... soruşturma sayılı dosyasındaki çelişkili ifadeleri ve bilirkişi raporuyla sabit ses kayıtları ile yaklaşık ispat koşulunun gerçekleştiğini, ...... İcra Hukuk Mahkemesi’nin ......
 
 …
@@ -61,6 +65,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; yerel mahkemece verilen i
 Eldeki davanın, icra takibinden sonra açıldığı, İİK'nın 72.maddesi hükmüne bağlanan özel bir tedbir çeşidi olarak ancak açılacak bir menfi tespit davası içerisinde talep edilebileceği, alacaklı tarafından borcun ödenmemesi üzerine icra takibi başlatıldığı, İİK'nın 72/3 maddesi uyarınca icra takibinden sonra takibin durdurulması yönünde ihtiyati tedbir kararı verilemeyeceğinden, mahkemece ihtiyati tedbir talebinin reddine karar verilmesinde isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 13. HD 2026/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197817400)
 
 Davacı vekili ihtiyati tedbir talepli dilekçesinde özetle; borçlu, hakkında takip yapılmış olduğunu ancak kendisine tebliğ edilen ödeme emriyle anlayacağını, dolayısıyla kendisine icra takibi yapıldığına ilişkin tebligat gelmeden önce menfi tespit davası açan borçlunun durumunu takipten önce olarak değerlendirmek gerektiğini, menfi tespit davası; sadece borçlunun açabileceği, borçlu yararına getirilmiş bir dava türü olduğunu, bundan borçlu yararlanacağına göre borçlunun hukuki durumu baz alınması gerektiğini, sonuç olarak tedbirin icra takibini durdurma yönündeki etkisi, davanın takip açılmadan önceki durumundaki gibi değerlendirileceğini, kanaatince bu durumda takip durdurulması gerektiğini, davalılar bakımından; talep edilen meblağın yüksekliği ve bilhassa dava Konusu yapılan Çekin İİK 68/1 Kapsamında Borç İkrar Belgesi -kasamında ...
 
@@ -73,6 +79,8 @@ Davacı vekili ihtiyati tedbir talepli dilekçesinde özetle; borçlu, hakkında
 İhtiyati tedbir kararına itiraz eden davalı ... ...Şirketi'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2026/418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194891000)
 
 Davacı vekili dava dilekçesinde özetle ; HMK.m.109 hükmü uyarınca kısmi dava olarak, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla davacı müvekkilin, davalı şirket tarafından düzenlenen davaya konu mezkûr fatura ile tahakkuk ettirilen bedelin şimdilik 500,00-TL kısmından borçlu olmadığının tespitine karar verilmesi istenmiştir.Yargılama sırasında; huzurdaki davanın ikame edilmesinden sonra davalı tarafça, davaya konu 28.08.2025 tarihli, ... no’lu 5.942.969,80-TL bedelli kaçak elektrik faturasına dayanılarak İstanbul 35. İcra Müdürlüğü’nün ... E. sayılı icra dosyası ile icra takibi başlatıldığını ve takibe itiraz neticesinde takip durdurulduğunu, davalı tarafından talep üzerine İstanbul 1.
 
@@ -100,6 +108,8 @@ Dairemizce Yargıtay 12. H.D'nin görüşüne iştirak edilmiştir. Zira İİK'n
 
 ## İstanbul BAM 14. HD 2026/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208938400)
+
 Davalı vekili, istinaf başvuru dilekçesinde özetle; davanın bir yıllık hak düşürücü süre içinde açılmadığını, davacının istinaf sebeplerinin yerinde olmadığını, istinaf talebinin her hâlükârda reddine karar verilmesi gerektiğini, ancak ikinci cevap dilekçesinde davacının gerçeğe aykırı beyanları ve kötü niyetli eylemleri gözetilerek icra inkar tazminatına mahkum edilmesi talepleri konusunda mahkemece karar verilmediğini, kararı bu yönden istinaf ettiklerini, davacı borçlunun takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesi gerektiğini, bu nedenlerle ilk derece mahkemesinin istinafa konu kararının usul ve yasaya aykırı olduğunu belirterek, davacının istinaf başvurusunun reddine, kararın icra inkâr tazminatı bakımından düzeltilmesine karar verilmesini istemiştir.
 
 …
@@ -116,6 +126,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı ve davalı vekillerinin istinaf b
 
 ## İstanbul BAM 45. HD 2026/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196150300)
+
 Davacı vekili tarafından sunulan dava dilekçesinde Davalı ile davacılardan İdealist.... A.Ş. arasında 30.05.2024 imza tarihli bir sözleşme imzalandığı ve bu sözleşmenin Kadıköy 19. Noterliğinin 25.04.2025 tarih ve ... yevmiye numaralı ihtarnamesiyle feshedildiği, ancak bu sözleşmeye dayalı olarak 138.412,00 TL bedelli ve 15.05.2025 tarihli e fatura tanzim edildiği ve davacılar aleyhine İstanbul 1.
 
 …
@@ -131,6 +143,8 @@ Yukarıda açıklandığı üzere, İcra İflas Kanunu’nun 72/3 maddesi uyarı
 İhtiyati tedbir talep eden eden davacı ... vekilinin istinaf başvurusunun KABULÜ ile İstanbul 6. Asliye Ticaret Mahkemesi'nin 2025/932 E. sayılı doyasında verilen 25/12/2025 tarihli ara kararının 6100 sayılı HMK'nın 353/1.b.2 bendi uyarınca KALDIRILMASINA ve TEDBİR İSTEMİ YÖNÜNDEN YENİDEN KARAR VERİLEREK …
 
 ## İstanbul BAM 45. HD 2026/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195257000)
 
 Davalı vekilinin 11.11.2025 tarihli ihtiyati tedbire itiraz dilekçesinde; ihtiyati tedbire dair yapılan gerekçe ve tedbir konusunun niteliği hatalı değerlendirilmiş olup takdiren belirlenen teminat son derece cüzi olduğundan tedbirin kaldırılmasını ve teminatın artırılmasını talep ettiklerini, ihtara cevap verilmediği kesin olarak kabul edilerek tedbir kararı verilmesinin hukuka aykırı olduğunu, bu bağlamda menfi tespit davasının tabiatı gereği alacağın varlığı için tahkikat yapılması gerekirken yalnızca davacı beyanı üzerine tedbir kararı verilmesinin adil yargılanma hakkının ve muhtelif anayasal hakların açıkça ihlali niteliğinde olduğunu, somut olayda davacının haklı olduğunu asla kabul manasına gelmemekle müddeabihin elde edilmesini zorlaştıracak yahut imkansız hale getirecek bir husus söz konusu olmadığından tedbir talebinin reddi gerektiğini savunarak ihtiyati tedbirin kaldırılması aksi kanaate ise teminatın arttırılmasını istemiştir.
 

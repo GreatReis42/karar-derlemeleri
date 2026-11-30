@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/5837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064704500)
+
 Davalı vekili cevap dilekçesinde; davacıların dilekçelerinde kabul ettikleri borç ile takip konusu borç arasında asıl alacak yönünden sadece 30.685,78 TL fark olduğunu, bu farkın da muhtemelen davacıların farklı bir tarihteki rakamları baz alarak borcu hesaplamalarından kaynaklanmakta olup esasen borç miktarlarının incelendiğinde birebir örtüştüğü görüleceğinden kabul edilen miktarlar karşısında işbu davanın haksız yere açıldığının görüleceğini, takibe konu senedin davacılar tarafından keşide edilerek tahsilinde borçlarına mahsup edilmek üzere ödeme aracı olarak davalıya verildiğini, kayıtsız şartsız muayyen bir bedeli ödeme vaadini içeren bir kambiyo senet olduğunu, teminat senedi olmadığını, senetlerde davacıların keşideci sıfatına haiz olup, kambiyo senedinin niteliği gereği sorumluluklarının müştereken ve müteselsilen olduğunu, davacıların tahrifat iddialarının ileri sürülemeyeceğini, takibe konu senette davacıların birlikte keşideci olarak imzaları bulunduğundan aralarında müşterek ve müteselsil sorumluluk olduğunun açık olduğunu, davacıların grup kredisi kullandıklarını ve genel kredi sözleşmesini hep birlikte imzalayarak müşterek ve müteselsilen borçlu sıfatıyla bankaya
 karşı sorumluluk altına girdiklerini, davacıların gecikmeleri olmadığı konusundaki iddialarının asılsız olduğunu, ödemelerin geciktiğini, icra takibi başladıktan sonra geçen 6 aylık süre zarfında dahi davacıların, davalının talep ettiği borcun tamamını neredeyse kabul ettikleri halde, hiçbir ödeme yapmadıkları gibi, senedin bedelsizliğini ileri sürdüklerini savunarak davanın reddini istemiştir.
 
@@ -41,6 +43,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/5121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062657500)
+
 Davalı vekili cevap dilekçesinde; 300.000,00 TL borcun davacıya verildiğini, davacı tarafına ödeme yapılmadığını, bu suretle davanın reddi ile icra inkâr tazminatına hükmedilmesini istemiştir.
 
 …
@@ -52,6 +56,8 @@ Bölge Adliye Mahkemesinin 27.12.2020 tarih, 2020/162 E. ve 2020/427 K. sayılı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111749800)
 
 İlk derece mahkemesince, boru hattının kurutulması işlemi (pig atma) ile havaya vent (verilen) edilen gaz bedellerinin karşılanması için davalı tarafından haksız olarak nakde çevrilen teminat bedeline ilişkin alacak davasında davanın kabulüne karar verilmiştir.
 
@@ -66,6 +72,8 @@ bulunan teminat mektubundan 05.01.2015 tarihinde teminat mektubunun nakde çevri
 SONUÇ: Yukarıda açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi kararına ilişkin davacı yüklenici vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054668300)
 
 Davacı vekili dava dilekçesinde; davacının davalıdan 15.10.2015 tarihli sözleşmeye istinaden 1.200.000,00 TL tutarında kilosu 2,785 TL+KDV olmak üzere toplam 500 ton pirinç satın aldığını ve karşılığında her biri 150.000,00 TL bedelli 8 adet çek verdiğini, davalının 13.11.2015 tarihinde 70.220,25 TL tutarında pirinç teslim ettiğini ve 02.12.2015 tarihinde de davacıya müşteri çeki verdiğini, son teslimat sonrası davacının davalıdan 901.286,53 TL alacağı kaldığını, daha önce her ay düzenli olarak mal teslimi yapan davalının 13.11.2015 tarihinden itibaren teslimat yapmadığını, davalının acze düşmesi nedeniyle kalan malı teslim edemeyeceğinin anlaşıldığını ileri sürerek davacının dava konusu 8 adet çek nedeniyle davalıya borçlu olmadığının tespitine, çeklerin iptaline karar verilmesini talep etmiştir.
 
@@ -83,9 +91,13 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2024/3990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111723200)
+
 Dairemiz (Yargıtay Kapatılan 15. Hukuk Dairesi'nin) 2019/2672 Esas, 2020/1099 Karar sayılı dosyası ile yeni bir rapor alınarak, çelik aksam ile cephe ve çatı kaplamasının hasarsız sökülüp sökülemeyeceği, yüklenicinin özen yükümlülüğünü yerine getirip getirmediğini, Yapım İşleri Genel Şartnamesi'nin 14. maddesinde ki sorumluluk hükümleri de gözetilerek temlik eden yüklenicinin sonuç ve zarardan sorumlu olup olmadığı konusunda inceleme yapılması, asıl davanın istirdat davasına dönüştüğünün göz önünde bulundurulması ve birleşen davada talep edilen alacağın miktarı içerisinde asıl davada dava konusu edilen alacağın bulunduğu da gözetilerek mükerrer ödemeye neden olmayacak şekilde kazanılmış haklarda göz önüne alınarak hüküm kurulması gerektiği belirtilerek kararın bozulmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2024/3780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111494700)
 
 Davacı vekili; müvekkili aleyhine davalı tarafından haksız yere ilamsız icra takibi başlatıldığını, müvekkilinin davalıya herhangi bir borcu bulunmadığını, müvekkiline gönderilen ödemelerin geçmişten kaynaklanan davalının borcuna ilişkin olduğunu, ödemelerin farklı zamanlarda yapıldığını, davalının neden ve hangi sebeple bu ödemeleri yaptığını ispat etmesi gerektiğini, ispat yükünün alacaklı tarafta olduğunu ileri sürerek; aleyhine başlatılan icra takibinden dolayı borçlu olmadığının tespiti ile müvekkili lehine kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -103,6 +115,8 @@ yapıldığı, bu miktar yönünden istirdat hükmü kurulması gerekirken fazla
 Sayın çoğunluk tarafından, "... taraflar arasında ticari ilişkinin bulunduğu, söz konusu ticari ilişki nedeniyle davalı şirket tarafından davacıya banka havalesi yoluyla değişik tarihlerde ve miktarlarda para gönderildiği, davaya konu icra takibinde borcun sebebinin cari hesap alacağı olarak belirtildiği ve davalı tarafından davacıya gönderilen havalelere ilişkin banka dekontlarının delil olarak dosyaya sunulduğu görülmüştür. Bu durumda Bölge Adliye Mahkemesince; taraflar arasındaki ilişkinin ticari olup davalının tacir ve defter tutmakla yükümlü olduğu, delil listesinde şirket defterlerine dayandığı gözetildiğinde ispat yükü üzerinde olan davalının ticari defterleri incelenmeksizin karar verilmesi yerinde görülmemiş" denilerek, kararın bozulmasına karar verilmiş ise de; bu sonuca iştirak edilmemiştir.
 
 ## Yargıtay 11. HD 2024/3378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042751000)
 
 Davacı vekili dava dilekçesinde; davacı aleyhine 26.06.2009 tanzim, 15.08.2013 vade tarihli ve 195.000,00 TL bedelli bono nedeniyle takip başlatıldığını, müvekkili imzası yanında müşterek borçlu müteselsil kefil açıklaması olduğunu, müvekkilinin aslen dava dışı
 
@@ -122,6 +136,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/3016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039572900)
+
 Davacı vekili dava dilekçesinde, davalının 27.01.2014 tarihli devir sözleşmesi ile müvekkili şirketteki hissesinin tamamını diğer ortak olan dava dışı...'a devrettiğini, bu sözleşmede şirketten alacağının kalmadığını beyan ettiğini, şirketten ayrıldıktan sonra şirket aleyhine ihtiyati haciz kararı aldığını ve 10.01.2014 tanzim, 03.02.2014 vade tarihli 330.000,00 TL bedelli bonoya dayanarak icra takibi başlattığını, bu dosyada haciz işlemi yapıldığını, takibe konu bononun müvekkili şirket kayıtlarında yer almadığını, davalının bonoyu kötü niyetli olarak düzenleyerek şirketten kendisini alacaklı gibi gösterdiğini, davalı hakkında savcılığa suç duyurusunda bulunduklarını iddia ederek, takibe konu bono nedeniyle müvekkilinin davalıya borçlu olmadığının tespiti ile davalı aleyhine kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -139,6 +155,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/2866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104719700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; dava dilekçesinde terditli olarak ileri sürülen taleplerin kısmi ıslah yoluyla her ikisinin birden istenmesi mümkün olmadığından davacı vekilinin ıslah dilekçesine itibar edilmemesi gerektiği, 07.08.2020 tarihli kredi sözleşmesi haksız yere davalı banka tarafından feshedildiğinden davacının, önceki konut kredisi sözleşmesinde kararlaştırılan daha düşük orandaki faiz oranının uygulanarak sözleşmenin bu haliyle uyarlanması yönündeki talebinin haklı ve yerinde olduğu, davacının muarazanın giderilmesine ilişkin talebi, aynı zamanda 19.08.2020 tarihli konut kredisinde öngörülen faiz ile 07.08.2020 tarihli konut kredisi sözleşmesinde hüküm altına alınan faiz oranı arasındaki fark kadar borçlu olmadığının tespiti istemini de içerdiği, davacının menfi tespit talebinin, yargılama sürecinde ödemeye devam ettiği kredi taksitleri yönünden fazladan ödemek zorunda kaldığı faiz tutarları kadar kendiliğinden istirdat davasına dönüşeceği, buna rağmen mahkemece 19.08.2020 tarihli konut kredisi sözleşmesinin halen taraflar arasında geçerli ve yürürlükte olduğu, sözleşmeye konu kredinin davacıya kullandırılması ve bir kısım kredi
 taksitlerinin davacı tarafından ödenmesi suretiyle sözleşmenin icra safhasına geçildiği de gözden kaçırılarak 19.08.2020 tarihli sözleşme hakkında olumlu veya olumsuz bir karar da verilmeden haksız bile olsa feshedilerek ortadan kaldırıldığı her iki tarafın kabulünde bulunan 07.08.2020 tarihli sözleşmeye geçerlilik tanıyarak infazda tereddüte meydan verecek şekilde sözleşmenin aynen ifasına karar verilmesinin isabetli görülmediği gerekçesiyle; davalı vekilinin istinaf talebinin kabulüne, İlk Derece Mahkemesi kararının düzeltilerek, esas hakkında yeniden hüküm kurulmak suretiyle davanın kısmen kabul kısmen reddine, 19.08.2020 tarihli konut kredisi sözleşmesinin 15.kredi taksidi (bu taksit dahil) ve sonraki taksitlerini aylık % 0,64 oranına göre davacının aylık 3.589,39 TL olarak ödemesi gerektiğinin tespiti ile sözleşmenin bu haliyle uyarlanmasına, davacının 14.kredi taksidi dahil ödediği kredi taksitleri yönünden fazladan ödemek zorunda kaldığı tespit edilen 6.281,52-TL'nin 14.08.2020 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -150,7 +168,9 @@ Temyiz olunan, Bölge Adliye Mahkemesi Kararının 6100 sayılı Hukuk Muhakemel
 
 ## Yargıtay 3. HD 2024/2374 K.
 
-Davacılar vekili; müvekkillerinin murisi Halit Yanar’ın 11.01.2010 tarihinde davalı banka şubesinden 47.000,00 TL konut kredisi kullandığını, davalı bankanın sözleşme gereği muris lehine davalı Ziraat Hayat ve Emeklilik A.Ş.den hayat sigortası yaptırdığını, her yıl hayat sigortasının yenilendiğini, murisin 10.05.2014 tarihinde vefat ettiğini, davalı bankanın 10.06.2014 tarihli yazı ile murisin 9.649,28 TL borcu olduğunu, hayat sigortasının 23.01.2014 tarihinde dolduğunu ve yenilenmediğini, banka mevzuatı gereği 70 yaş üstü kişilere hayat sigortası yapılmadığının ve bu konuda sms yolu ile bilgilendirme yapıldığını bildirdiğini, ancak bankanın sözleşme tarihinde murisin 69 yaşında olduğunu bildiğini, kredi sözleşmesinin 16. maddesinde sigortanın hangi hallerde sona ereceğinin belirtildiğini, dolayısıyla sigorta poliçesinin yenilenmemesi nedeniyle ortaya çıkan bakiye borçtan sorumlu tutulamayacaklarını ileri sürerek; borçlu olmadıklarının tespitine karar verilmesini istemişlerdir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089523300)
+
+Davacılar vekili; müvekkillerinin murisi ...’ın 11.01.2010 tarihinde davalı banka şubesinden 47.000,00 TL konut kredisi kullandığını, davalı bankanın sözleşme gereği muris lehine davalı Ziraat Hayat ve Emeklilik A.Ş.den hayat sigortası yaptırdığını, her yıl hayat sigortasının yenilendiğini, murisin 10.05.2014 tarihinde vefat ettiğini, davalı bankanın 10.06.2014 tarihli yazı ile murisin 9.649,28 TL borcu olduğunu, hayat sigortasının 23.01.2014 tarihinde dolduğunu ve yenilenmediğini, banka mevzuatı gereği 70 yaş üstü kişilere hayat sigortası yapılmadığının ve bu konuda sms yolu ile bilgilendirme yapıldığını bildirdiğini, ancak bankanın sözleşme tarihinde murisin 69 yaşında olduğunu bildiğini, kredi sözleşmesinin 16. maddesinde sigortanın hangi hallerde sona ereceğinin belirtildiğini, dolayısıyla sigorta poliçesinin yenilenmemesi nedeniyle ortaya çıkan bakiye borçtan sorumlu tutulamayacaklarını ileri sürerek; borçlu olmadıklarının tespitine karar verilmesini istemişlerdir.
 
 …
 
@@ -170,6 +190,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 11. HD 2024/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059841600)
+
 Davacı vekili dava dilekçesinde; davalı bankanın, dava dışı Genç Katırcıoğlu Ltd. Şti'nin kredi borcu nedeniyle kredi sözleşmesinin kefili olan davacı hakkında ipoteğin paraya çevrilmesi yolu ile icra takibi başlattığını, ayrıca ilamsız takip ve taşınır rehninin paraya çevrilmesi yoluyla icra takipleri de yaptığını, yapılan takipleri ve tahsilatları tahsilat yapılmayan dosyalara bildirmeyerek takipleri birbirinden bağımsız alacaklarmış gibi devam ettirdiğini ileri sürerek davacının davalıya borçlu olmadığının tespiti ile %40'tan az olmamak üzere kötü niyet tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -185,6 +207,8 @@ Mahkemenin 22.01.2019 tarih, 2015/208 esas ve2019/54 karar sayılı kararı ile 
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020344100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket borçlandırmaya yetkisi olmayan davalılardan ... tarafından keşide edilen 25.05.2012 tanzim, 23.12.2012 vade tarihli, 300.000,00 TL bedelli bonoyu imzalayarak diğer davalı ...'e verdiğini, verilen bonoya ilişkin davalı takip alacaklı tarafından İstanbul Anadolu 6. İcra Müdürlüğü'nün 2014/15838 E. sayılı dosyası ile müvekkili şirket aleyhine takibe geçildiğini, müvekkili şirket borçlandırmaya yetkili olmayan takibe konu edilen senedin sahte olması ve müvekkil şirketin davalı takip alacaklısına böyle bir borcunun bulunmadığını ileri sürerek, takip alacaklısı davalıya borçlu olmadığının tespiti ile senedin sahte olduğunun ve hiçbir işleme esas alınmamasının tespitine karar verilmesini, kötüniyet tazminatına hükmedilmesini, yargılama giderler ile vekalet ücretinin davalılara yükletilmesine karar verilmesini talep etmiştir.
 
@@ -204,6 +228,8 @@ Davacı temsilcisi ile davalı ... vekilinin yerinde görülmeyen tüm temyiz it
 
 ## Yargıtay 3. HD 2024/1142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025068900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -215,6 +241,8 @@ Mahkemenin 25.06.2015 tarihli ve 2014/649 E., 2015/443 K. sayılı kararı ile d
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanununa uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019471000)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabul kısmen reddine karar verilmiştir.
 

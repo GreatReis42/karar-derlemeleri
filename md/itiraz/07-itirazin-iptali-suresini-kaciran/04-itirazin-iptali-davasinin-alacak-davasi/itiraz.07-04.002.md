@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182185300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen Ortak Transit Sistemi Sözleşmesi kapsamında davalının taşıyıcı müvekkiline ücreti mukabilinde kendi sisteminde üzerinden Ortak Transit Sistemini kullanmasına izin verdiğini, müvekkilinin dava dışı gönderici ile taşıma anlaşması yaptığını, emtiaları belirlenen şart ve koşullarda İspanya’daki alıcısına teslim ettiğini, davalının dava dışı İspanya Gümrük Müdürlüğü’ne yaptığı ödemelerden müvekkiline husumet yöneltilemeyeceğini, taşıyıcı müvekkilinin gümrük işlemlerini yapmadığını bu işlemlerin gönderici ve alıcı tarafından yapıldığını, hakem kurulu kararının kamu düzenine aykırı olduğunu, tahkim davasına konu talebin zamanaşımına uğradığını, itirazın iptali davasının tahkim yargılamasına konu edilemeyeceğini, itirazın iptali olarak açılan davada talep sonucunun değiştirilmesinin mümkün olmadığını, davalı hakkında kötüniyet tazminatına hükmedilmesi gerekirken reddedilmesinin hatalı olduğunu, bilirkişi raporunda yapılan hesaplamalarda hatalar yapıldığını, davalının sigorta şirketinden tüm zararını tazmin etmesine rağmen aynı bedelleri hakkı olmamasına rağmen mükerrer olarak talep ettiğini ileri sürerek; ....
 
 …
@@ -39,6 +41,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 6. HD 2025/2531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187618300)
+
 Birleşen İstanbul 49. Asliye Ticaret Mahkemesi'nin 2011/69 Esas sayılı dosyasında, asıl davada talep edilen alacağın tahsili talebiyle açılan alacak davası, davalı şirket hakkında verilen iflas kararı ile birlikte kanun gereği kayıt kabul davasına dönüştüğünden, davacı yüklenici tarafından açılan birleşen İstanbul 49. Asliye Ticaret Mahkemesi'nin 2011/69 Esas sayılı dava dosyası, asıl davaya konu aynı alacakla ilgili İİK’nın 235. maddesi uyarınca açılmış sıra cetveline itiraz (kayıt-kabul) davası olduğundan, söz konusu davanın tarafları ve davadaki talepler asıl dava ile aynı olduğundan bu dava yönünden HMK’nın 114/1-ı maddesine göre "aynı davanın önceden açılmış ve görülmekte olmaması"na ilişkin dava şartı nedeniyle, HMK'nın 114/1-ı ve 115/2 maddeleri uyarınca usulden reddine karar verilmiştir.
 
 …
@@ -46,6 +50,8 @@ Birleşen İstanbul 49. Asliye Ticaret Mahkemesi'nin 2011/69 Esas sayılı dosya
 Asıl dava davacı, karşı ve birleşen dava davalı .... vekili ve asıl dava davalı, karşı ve birleşen 2001/1646 Esas sayılı davada davacı, birleşen 2011/69 Esas sayılı davada davalı ... ... AŞ. vekilinin yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160481200)
 
 Birleşen 2023/389 E. sayılı dosyada davacı yüklenicinin bakiye kâr kaybı alacağına ilişkin icra takibi başlattığı, takibin iptali istemiyle açılan davada İlk Derece Mahkemesince takibin iptaline karar verilmesi üzerine davanın alacak davası olarak açıldığı, takibin iptaline ilişkin kararın Bölge Adliye Mahkemesince kaldırılması ve şikayetin reddine karar verilmesi üzerine alacak davasının ıslahla itirazın iptali davasına dönüştürüldüğü sabittir. Buna göre, alacak davasının açıldığı sırada mevcut bir takibin olması nedeniyle ıslahla itirazın iptali davasına dönüştürülmesinde hukuka aykırılık görülmemiştir. Yine takibin iptaline ilişkin şikayetin reddine ilişkin kararın Yargıtay 12. Hukuk Dairesinin 16.04.2025 tarihli, 2025/1232 E., 2025/3280 K. sayılı kararı ile onandığı anlaşılmakla bu davanın bekletici mesele yapılması yönündeki temyiz itirazının da reddi gerekmiştir.
 
@@ -55,6 +61,8 @@ Davacı 04.11.2024 tarihli tam ıslah dilekçesi ile alacak davacının itirazı
 
 ## Yargıtay 6. HD 2025/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152146000)
+
 Asıl dava, itirazın iptali davası olarak açılmış, ıslah ile alacak davasına dönüştürülmüştür. Davalının icra takip tarihi olan 24.05.2016 tarihi itibariyle temerrüde düştüğü gözetilerek, asıl davadaki alacağa bu tarihten itibaren faiz uygulanmasına karar verilmesi gerekirken, ıslah tarihinden itibaren faize hükmedilmesi doğru olmamıştır.
 
 …
@@ -62,6 +70,8 @@ Asıl dava, itirazın iptali davası olarak açılmış, ıslah ile alacak davas
 (1-b) no.lu bentte açıklanan sebeplerle, birleşen davada davacı ... vekilinin diğer temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının “B” bendinin “Birleşen Dava Yönünden” bölümünün 2. bendinde yer alan “131.600,80” ibaresinin çıkarılmasına, yerine “17.900,00” ibaresinin yazılmasına, (2-b) nolu bentte açıklanan sebeplerle, asıl davada davacı ... vekilinin diğer temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının “A-4” no'lu bentte yer alan “21.10.2021” ibaresinin çıkarılmasına, yerine “24.05.2016” yazılmasına, sonucu itibarıyla doğru olan Bölge Adliye Mahkemesi kararının hüküm fıkrası bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145509400)
 
 Davalı vekili; davaya konu borç ilişkisinin 2019/18248 Esas sayılı icra dosyasından kaynaklandığını, bu icra dosyasında davacı borçluya ödeme emrinin 07.11.2019 tarihinde tebliğ edildiğini, borçlu davacı tarafından 10.11.2019 tarihinde borca itiraz edildiğini, icra dosyasında görüleceği üzere 13.01.2022 tarihinde icra müdürü tarafından icranın durdurulmasına karar verildiğini, vaki itiraz ve icranın durdurulmasına ilişkin icra müdürlüğü kararının borçluya 21.01.2022 tarihinde e-tebliğ edildiğini ve 23.01.2022 tarihinde mevzuat gereği belirlenen süre sonunda otomatik olarak okundu sayıldığını, bu durumda borçlunun itirazının iptalini isteyebilecekleri bir yıllık sürenin 26.01.2022 tarihinde başlamış olup 26.01.2023 tarihinde bu sürenin sona erdiğini, bu tarihten sonra davaya konu takip için itirazın iptali istenemeyeceğinden davacının eldeki davayı açmakta hukuki yararı bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -74,6 +84,8 @@ Davacı vekili; müvekkilinin icra dosyasında iddia edilmiş olan borç ilişki
 Somut olayda; her ne kadar Bölge Adliye Mahkemesince, davalının 1 yıllık hak düşürücü sürede itirazın iptali davası açmadığından bahisle davacının eldeki menfi tespit davasını açmakta hukuki yararının bulunmadığı gerekçe gösterilerek, davanın dava şartı yokluğundan usulden reddine karar verilmişse de, davalı alacaklının 2004 sayılı Kanunun 67/4 maddesi uyarınca umumi hükümler dairesinde alacağını eda davası niteliği ile alacak davası olarak dava edebilmesi her zaman mümkün olup borçlunun bu dava tehdidinden bir an önce açacağı menfi tespit davasıyla kurtulmak istemesinde hukuki yararının bulunduğunun kabulü gerekir.
 
 ## Yargıtay 6. HD 2025/783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140199200)
 
 Davacı yüklenici vekili dava dilekçesinde özetle; taraflar arasında 18.02.2013 tarihinde 175 adet SGSS tipi vagon şasisi imalatına dair sözleşme akdedildiğini, müvekkilinin davalının istediği şekilde numuneyi hazır hale getirdiğini, numunenin uygun bulunarak seri üretime geçildiğini, davalının kötü niyetli olarak müvekkiline yaptırdığı imalatın şartlarını değiştirdiğini ve müvekkilini zor durumda bıraktığını, alacağından 31.08.2013 ve 31.12.2013 tarihli faturalar ile toplam 544.745,25 TL gecikme cezası kestiğini, haksız kesilen gecikme cezasının tahsili için şimdilik 8.000,00 TL ve kesin teminat mektubu bedeli için şimdilik 2.000,00 TL’nin tahsili istemiyle Sivas 1.
 
@@ -91,6 +103,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı HMK’nın 370/1
 
 ## Yargıtay 7. HD 2025/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117142400)
+
 Davacı vekili dava dilekçesinde, davalı tarafça müvekkiline ait dava konusu 42 parsel numaralı taşınmazın haksız şekilde 2019 yılı Şubat ayından itibaren işgal edildiğini, Bakırköy 33. Noterliğinin 14.06.2019 tarihli ve 24281 yevmiye numarası ile davalı tarafa taşınmazın tahliyesi için ihtarname gönderildiğini, Bakırköy 6. Sulh Hukuk Mahkemesinin 2019/202 D.
 
 …
@@ -106,6 +120,8 @@ Mahkemenin 12.05.2022 tarihli ve 2021/181 Esas, 2022/202 Karar sayılı kararıy
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2024/13309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093917300)
 
 Davacı vekili dava dilekçesinde; davalının, müvekkili olduğu Banka nezdinde çalıştığını, bankamatik ikmalleri sırasında zimmetine geçirdiği paralardan dolayı Bankanın zarara uğramış olduğunu, bu nedenle iş sözleşmesinin müvekkili işverence haklı nedenle feshedildiğini, davalı hakkında suç duyurusunda bulunulduğunu ve hakkında ceza davası açılmış olduğunu, davalı borçlunun zimmetine geçirdiği paralar için Erzurum 1.
 
@@ -123,11 +139,13 @@ Somut olayda davacı Banka, itirazın iptali ile takibin devamına ve davalı bo
 
 ## Yargıtay 4. HD 2024/7312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110571400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davalı ... hakkındaki davanın husumet yokluğundan reddine, diğer davalı ... mirasçıları yönünden açılan davanın kabulüne karar verilmiştir.
 
 …
 
-Davacı vekili dava dilekçesinde; davacı şirket nezdinde zorunlu mali sorumluluk sigortalı, davalı ...'a ait, diğer davalı ...'nin sürücüsü olduğu aracın 11.08.2015 tarihinde karıştığı kaza sonucu yaya konumundan bulunan Mustafa Kaytan'ın vefat ettiğini, araç sürücüsü olan davalı ...'nin alkollü şekilde araç kullandığının tespit edildiğini, davacı ... şirketi tarafından ölen kişinin hak sahiplerine 15.371,00 TL ödendiğini, bu ödemenin rücuen tahsili amacı ile takip başlatıldığını, davalının haksız şekilde icra takibine itiraz ettiğini belirterek itirazın iptali ile 15.271,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davacı vekili dava dilekçesinde; davacı şirket nezdinde zorunlu mali sorumluluk sigortalı, davalı ...'a ait, diğer davalı ...'nin sürücüsü olduğu aracın 11.08.2015 tarihinde karıştığı kaza sonucu yaya konumundan bulunan ...'ın vefat ettiğini, araç sürücüsü olan davalı ...'nin alkollü şekilde araç kullandığının tespit edildiğini, davacı ... şirketi tarafından ölen kişinin hak sahiplerine 15.371,00 TL ödendiğini, bu ödemenin rücuen tahsili amacı ile takip başlatıldığını, davalının haksız şekilde icra takibine itiraz ettiğini belirterek itirazın iptali ile 15.271,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
 
@@ -144,6 +162,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 9. HD 2024/6945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029801200)
+
 Davacı vekili dava dilekçesinde; davacının dava dışı ... Belediye Spor Kulübü ile arasında imzalanan sözleşme gereğince 2017-2018 basketbol sezonunda kulübün sözleşmeli sporcusu olarak görev aldığını, davacı sözleşmeden doğan yükümlülüklerini eksiksiz olarak yerine getirmişse de, dava dışı Kulübün sözleşmeden doğan ödeme yükümlülüğünü yerine getirmediğini, davacının 52.400,00 USD ücret alacağı bulunduğunu, her ne kadar dava konusu sözleşmenin davacı ve dava dışı ... Belediye Spor Kulübü arasında imzalanmış olsa dahi spor kulübü ile davalı ... arasında hukuki ve organik bağ bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davalının borçtan sorumlu olduğunun tespiti ile itirazın iptaline, %20 oranından az olmamak kaydıyla icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -159,6 +179,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064738700)
 
 Davalı vekili cevap dilekçesinde; müvekkilinin yerleşim yerinin Antalya ili olması nedeniyle yetkili icra dairesinin Antalya icra daireleri olduğunu, davanın yetkisiz icrada takip yapılması nedeniyle usulden reddine karar verilmesini, davacının takip ve dava konusu ettiği sebepsiz zenginleşmeye dayalı alacağının davayı kabul anlamına gelmemek kaydıyla zaman aşımına uğradığından davanın zaman aşımı nedeniyle reddine karar verilmesini, bu da kabul edilmediği takdirde davacı şirketin Konya 1.
 
@@ -178,6 +200,8 @@ Asliye Ticaret Mahkemesinin 2005/487 E. sayılı dosyasındaki menfi tespit dava
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075724500)
 
 Davacı vekili dava dilekçesinde; müvekkili kooperatifin davalı bankada hesabı bulunduğunu, bu hesaptan faks yoluyla 37 kez başka kişilere müvekkilinin bilgisi ve onayı olmaksızın havale yapıldığını, talimat ve iş emirlerinin aslının istenmediğini, gereken dikkat ve özenin gösterilmediğini, müvekkili kooperatif çalışanının imza yetkisi bulunan Yönetim Kurulu üyelerinin imzalarını kesip fotokopi ile birleştirmek suretiyle bankaya çektiği fakslarla yakınlarına kooperatif hesabından havale gönderdiğini, faks asıllarının istenmemesi sonucu bu işlemlerin sürekli hale geldiğini ileri sürerek, 235.391.190.000 TL’sının haksız fiil tarihinden itibaren reeskont faizi ile tahsilini talep ve dava etmiştir.
 
@@ -199,6 +223,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/3891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045842300)
+
 Davacı vekili dava dilekçesinde; dava dışı borçlu ... Otomotiv Turizm İnşaat Gı. Opt.
 
 …
@@ -216,6 +242,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/2579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101452600)
+
 Taraflar arasında birleştirilerek görülen itirazın iptali/alacak davasından dolayı yapılan yargılama sonunda İlk Derece Mahkemesince asıl davanın kabulüne birleşen davanın reddine karar verilmiştir.
 
 …
@@ -223,6 +251,8 @@ Taraflar arasında birleştirilerek görülen itirazın iptali/alacak davasında
 Temyiz olunan Bölge Adliye Mahkemesi kararının, birleşen dosya yönünden 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051161400)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı banka arasında 14.02.2013 tarihli, 500.000,00 TL bedelli genel kredi sözleşmesi imzalandığını, temlik eden bankanın işbu krediden kaynaklı alacak iddiası ile müvekkili aleyhine İstanbul 10. Asliye Ticaret Mahkemesinin 2017/24 D. İş sayılı dosyasından alınan ihtiyati haciz kararı üzere İstanbul 2.
 
@@ -241,6 +271,8 @@ ile davacının, İstanbul 2. İcra Müdürlüğünün 2017/1892 E. sayılı tak
 Davalı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının (3) ve (4) numaralı bentleriyle (7) numaralı bendinin (a) ve (b) alt bentlerinin tamamen hükümden çıkarılarak; (3) numaralı bent olarak "Davalı temlik alan şirket yargı harçlarından istisna tutulduğundan davacının yatırdığı 31,40 TL başvuru harcı, 4,60 TL vekalet harcı ve 7.253,13 TL peşin harcın karar kesinleştiğinde ve talep halinde davacıya iadesine" ibaresinin; (4) numaralı bent olarak "Davacı tarafından yapılan 134,50 TL davetiye giderinin temlik alan davalıdan tahsiliyle davacıya verilmesine" ibaresinin; (7) numaralı bendinin (a) alt bendi olarak "Davalı şirket yargı harçlarından istisna tutulduğundan davacı tarafından yatırılan 121,30 TL başvuru harcı ve 44,40 TL istinaf karar harcının karar kesinleştiğinde ve talep halinde davacıya iadesine"; ibaresinin aynı bendin (b) alt bendi olarak ise "Davacı tarafından harcanan 64,80 TL posta giderinin temlik alan davalıdan alınıp davacıya verilmesine" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092290100)
 
 Taraflar arasında İlk Derece Mahkemesinde birleştirilerek görülen ve istinaf incelemesinden geçen itirazın iptali- alacak davasından dolayı yapılan yargılama sonunda, Mahkemece bozmaya uyularak asıl davanın kısmen kabulüne, birleşen davanın kabulüne karar verilmiştir.
 

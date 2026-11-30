@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642835400)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu sonucunda, taraflar arasında üretim kalıpları satımı konusunda ticari iş ilişkisi bulunduğu, tarafların ticari defter ve belgelerinde davalının davacıya 58.197,00 TL borçlu olduğu, davalının kendi defterlerine işleyip süresi dahilinde itiraz etmediği 58.197,00 TL'lik fatura alacağı yönünden davacının teslim edimini yerine getirdiğinin kabulü gerektiği bakiye alacak miktarına yönelik olarak ise davacının sözleşmeye ve buna bağlı şekilde düzenlenen fatura alacağına dayalı teslim edimini yerine getirdiğinin ispatlayamadığı gerekçesiyle davanın kısmen kabulüne, davalının takibe itirazının 58.197,00-TL asıl alacak üzerinden iptali ile takibin devamına, fazlaya ilişkin istemin reddine ve davacı yararına icra inkar tazminatına karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Bu durumda, ispat yükü üzerinde olan davalının kendi ticari defterlerindeki
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun kabulüne, istinafa konu ilk derece mahkemesinin kararının HMK.'nın 353(1)b-2 maddesi gereği KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625447700)
 
 Bir makinenin imal edilmesi veya malların iadesi için ya da fazla ödemeye ilişkin davacı yana herhangi bir ihtar, takip, dava vs şekillerde başvurusu bulunmadığını, Davalının kötüniyetli olduğunu, borçtan kurtulmak amacıyla başka borç için yaptığı ödemeleri bu borcuna saydırmaya çalıştığını ve davacının imzası olmayan malların davacıya teslim edildiğini iddia ettiğini, tacir olan davalının, davacıya yönelik bu dava açılıncaya kadar böyle bir talebi olmadığını, bu durumda alacaklı/davacının kötüniyetli olduğu ve %20 oranında davalıya tazminat ödemesi yönünde karar oluşturulmasının usul ve yasaya aykırı olduğunu, -Delil sunma suresinden sonra sunulan evrakların delil olarak kabulü usul hukukunun temel prensiplerine aykırı olduğunu, Davalı yanca kanunda belirtilen süreler geçtikten sonra, 15/11/2016 tarihli dilekçe ekinde bir takım evraklar sunulduğunu, bu deliller değerlendirilerek verilen rapor ve bu raporun hükme esas alınmasının usul ve yasaya aykırı olduğunu,-Davalının ödeme beyanında bulunduğunu, ispat külfetinin davalı yanda olduğunu, savunmanın genişletilmesine de muvaffakatları olmadığını, davalının, davaya verdiği 12/03/2015 tarihli cevap dilekçesinin (A) bendi
 3.paragrafında "müvekkilim bu faturalara ilişkin borcunu davacı/alacaklıya banka kanalıyla ödemiştir” dendiğini, davalının “ ödemeyi yaptığını” yazılı delille ispat yükümlülüğü altında olduğunu, bunun dışında yeniden başkaca delil ve fatura sunması, ödeme defi dışında iddia ve savunma yapması savunmanın genişletilmesi olup, davacı yan olarak muvafakatları olmadan savunmanın genişletilmesi usul hukukuna ve maddi hukuka aykırı olduğunu, yerel mahkeme kararının kaldırılmasını talep etmiştir.Dava, satım sözleşmesini konu alan faturadan kaynaklanan alacağın tahsili talebi ile başlatılan takibe itiraz üzerine açılan itirazın iptali davasıdır. Uyuşmazlık faturadan kaynaklanan davacı alacağının bulunup bulunmadığı noktasında toplanmaktadır. İnceleme, 6100 Sayılı HMK’nin 355. maddesi uyarınca istinaf dilekçesinde ileri sürülen sebeplerle sınırlı, ancak kamu düzenine ilişkin nedenler resen göz önünde tutularak yapılmıştır.Satış sözleşmesi Türk Borçlar Kanunu'nun 207 ve devamı maddelerinde düzenlenmiştir.
@@ -48,6 +52,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istin
 
 ## İstanbul BAM 12. HD 2020/1403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632296900)
+
 …
 
 : Asıl davada; davacı tarafından İstanbul .... icra Müdürlüğü’nün ... esas sayılı dosyası ile ibraz edilmeyen bir adet çek için ilamsız icra takibi nde davalıların itirazının iptali talep edilmiştir.Birleşen dava da ise , İstanbul .... İcra Müdürlüğü'nün ... esas sayılı dosyası ile faturalara dayalı olarak başlatılan takibe vaki itirazın iptali davasıdır.Asıl davaya ve icra takibine konu edilen 05/11/2014 tarihli, ...1474222 numaralı, 550.000-TL bedelli çekin, keşidecisi ... Ltd. Şti. lehtarı ise davalı ... A.Ş. 'dir. ... çek alan .... A.Ş. bu çeki davacıya ciro etmiştir.Davalı ... çeki ciro alan davacı ile aralarında temel ilişki bulunduğu temel ilişkin in birleşen dosyada faturalı alacak nedeniyle başlatılan takibe itirazın iptali dosyasında kanıtlandığı ,birleşen dosyada tesbit edilen borcun bir kısmına karşılık olmak üzere asıl dosyada takibe konu çekin verildiği anlaşılmaktadır.
@@ -58,6 +64,8 @@ Bu durumda davalı keşideci, keşide ettiği çekten dolayı sebebsiz zenginle�
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 13. Asliye Ticaret Mahkemesi'nin 01/03/2018 Tarih 2015/751 Esas 2018/138 Karar sayılı dosyada ASIL DAVAYA İLİŞKİN hükmün HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; hükmün kesinleşen kısımlarının tekrarı ile;"Asıl davada; davanın kısmen kabulüne ; davalıların İstanbul .... İcra Müdürlüğü'nün ... esas sayılı dosyasında davalıların ( İstanbul ... İcra Dairesinin... sayılı takip dosyası ile tahsilde tekerrür olmamak üzere ) itirazlarının 550.000-TL asıl alacak …
 
 ## İstanbul BAM 12. HD 2020/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597352200)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; davacı tarafça uyuşmazlıklara ait olmak üzere, düzenlenen faturalarda malın teslim edildiği, üçüncü kişiler tarafından yapılan ödemelerin davalı adına yapıldığı ispatlanamadığı, davacı alacağının 47.374,69-TL'lik kısmının davalı kayıtlarında yer aldığı, kalan kısma ilişkin olmak üzere ödemeye dair davalı tarafça belge sunulamadığı gerekçesiyle, davanın kabulü ile, davacı yararına icra inkar tazminatına hükmedilmesine karar verilmiştir.
 
@@ -71,6 +79,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2020/471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621297900)
+
 Söz konusu imzanın zorla attırıldığını ve eşinin korkması nedeniyle şikayette bulunmadıklarını iddia eden davalının, bu iddiasını ispatla yükümlü olduğu, ancak dosyaya yansıyan bilgi, belge ve delillere göre davalının bu iddiasını ispatlayamadığı görülmüştür. Gerek usûlüne uygun tutulan davacı ticari defterlerine göre davacının davalıdan 10.000,00 TL alacaklı bulunması, gerek bu durumun bilirkişi raporu ile sabit olması ve gerekse fatura altında ''teslim alan'' kısmına zorla imza attırıldığına yönelik iddiaların davalı tarafça ispatlanamamış olması hususları birlikte değerlendirildiğinde, mahkeme kararında bir isabetsizlik bulunmadığı, dolayısıyla davalının borçlu bulunmadığına yönelik istinaf başvurusunun yerinde olmadığı sonucuna varılmıştır. Davalının, davanın kısmen kabul edilmiş olmasına rağmen tarafına vekalet ücretine hükmedilmediğine yönelik istinaf sebebine gelince;
 Mahkemece her ne kadar hüküm kısmında davanın kısmen kabulüne karar verilmiş ise de; davanın 10.000,00 TL üzerinden harçlandırıldığı, mahkemece 10.000,00 TL üzerinden itirazın iptaline karar verildiği ve mahkeme iradesinin tam kabulden yana olduğuna ilişkin gerekçe kısmında değerlendirmede bulunulduğu dikkate alındığında, Dairemizce bu husus, kısa karar ile gerekçe arasında bir çelişki olarak görülmemiş, maddi hata olarak değerlendirilmiştir. Dolayısıyla ortada kısmen kabul kararı bulunmadığına göre davalının bu yöndeki istinaf başvurusu da yerinde görülmemiştir.
 
@@ -79,6 +89,8 @@ Mahkemece her ne kadar hüküm kısmında davanın kısmen kabulüne karar veril
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 22/06/2017 tarih ve 2015/870 E.2017/565 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2019/2261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556076100)
 
 DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME:Mahkeme kararının davacıya 27/05/2017, davalıya 26/05/2017 tarihinde tebliğ edildiği, istinafın yasal 2 haftalık süre içerisinde yapıldığı, harcın tamamlandığı anlaşılmıştır.Dava, hizmet sözleşmesinden kaynaklı alacağın tahsili amacıyla davalı aleyhine girişilen icra takibine vaki itirazın iptali istemine ilişkindir.Bakırköy ....
 İcra Müdürlüğünün... esas sayılı takip dosyası incelendiğinde, davacının dayanak fatura gereğince davalı aleyhinde 8.300 TL asıl, 243,54 TL faiz olmak üzere toplam 8.543,54 TL üzerinden takip başlattığı, davalının takibe itiraz ederek durdurduğu, davanın bir yıllık süre içerisinde açıldığı anlaşılmıştır.Yerel mahkemece tarafların ticari defter ve belgelerinin lehlerine delil vasıtası taşıdığını, davacı tarafından düzenlenen toplam 65.800,00 TL tutarlı 5 adet faturanın davacı defterlerinde, 64.620,00 TL tutarlı 4 adet faturanın davalı defterlerinde kayıtlı olduğunu, davacı defterinde kayıtlı bulunan 1.180,00 TL'lik faturanın davalı defterlerinde kayıtlı bulunmadığını, davalı ödemelerinin banka havalesi yoluyla 57.882,00 TL olduğunu, 1.180,00 TL'lik fatura yönünden ispat yükünün davacıda olduğunu, yemin davetiyesine rağmen duruşmaya katılmadığını belirterek, toplam 7.918,00 TL'lik kısım yönünden itirazın iptaline karar verilmiştir.Yanlar arasında sözleşme ilişkisi çekişmesiz olup, taraflarca yazılı sözleşme ibraz edilememiştir.Tarafların lehlerine delil teşkil eden ticari defter ve belgeleri üzerinde yapılan incelemede, davacı tarafça toplam 65.800,00 TL'lik 5 adet fatura tanzim
@@ -89,6 +101,8 @@ tesisi gerektiği sonuç ve kanaatine varılmış aşağıdaki hüküm tesis olu
 HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere;1-Davalı vekilinin istinaf başvuru talebinin HMK 353/1-b.2 maddesi gereğince KABULÜ İLE HMK' nın 353/1-b-2 maddesi uyarınca Bakırköy 2. Asliye Ticaret Mahkeme'sinin 2015/957 Esas, 2016/1102 Karar, 27/12/2016 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 13. HD 2019/1701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546870800)
 
 Dava; satıma dayalı açık hesap ticari ilişki nedeniyle ödenmeyen alacağın tahsili için yapılan takibe itirazın iptali davasıdır.
 
@@ -109,12 +123,16 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KA
 
 ## İstanbul BAM 14. HD 2019/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490434700)
+
 Uyuşmazlığa konu çekin, taraflar arasındaki protokolden sonra düzenlenmiş olduğu gözetildiğinde, çekin mutabakata varılan borcun ödenmesi amacı ile verildiğinin kabulü gerekir. Bu durumda, ispat yükü üzerinde olan davacının sözkonusu çekin protokolden önceki borcun ödenmesi amacıyla verildiğini, protokoldeki borcun tasfiyesini kapsamadığını yazılı delillerle ispatlamakla yükümlü olup, bu iddiasını ispat edemediğinden çekle yapılan ödemenin borçtan mahsubunda isabetsizlik bulunmamaktadır.Ne var ki, davalı borçlu şirket icra takibinde takibe konu asıl alacağın 2.387,00 Euro kısmını kabul etmiş, ana para borcunun kalan kısmı ile işlemiş faize itirazda bulunmuştur. İlk derece mahkemesince, 2.354,84 Euro asıl alacağa hükmedildiğine göre, dava konusu olmayan ve davalı borçlu tarafından icra takip dosyasında da kabul edilen asıl alacağa ilişkin itirazın reddine karar verilmesi doğru değildir. Kesinleşen bu kısım için itirazın iptali davası açılmasında hukuki yarar bulunmamaktadır. Hukuki yarar 6100 sayılı HMK'nun 114/1-h maddesi uyarınca dava şartı olup aynı Kanunun 115. Maddesine göre mahkemece yargılamanın her safhasında kendiliğinden gözetilmelidir.
 Bu durumda, ilk derece mahkemesince davalı şirket yönünden davanın, takibe itirazda kabul edilen 2.387,00 Euro kısım yönünden dava şartı noksanlığından usulden, bu kısmı aşan miktar yönünden ise esastan reddine karar verilmesi gerekirken yazılı şekilde kararı verilmesi usul ve yasaya aykırıdır.HMK'nın 33. maddesi uyarınca hakim Türk hukukunu resen uygular. Aynı Kanun'un 355. maddesi uyarınca kamu düzenine ilişkin hususlar istinaf mahkemesince resen dikkate alınır. Açıklanan bu gerekçe ile HMK'nın 355 ve 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin kararının bu yönden resen düzeltilmesi zorunlu görülerek tarafların istinaf sebepleri ve usulü kazanılmış haklar da gözetilerek yeniden hüküm kurulmuştur. Açıklanan bu gerekçelerle, davacı ... davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1.b.1.maddesi uyarınca esastan reddine, aynı Kanun'un 33,355 ve 353/1.b.2. maddeleri uyarınca ilk derece mahkemesi kararının düzeltilerek yeniden esas hakkında hüküm kurulmasına dair aşağıdaki karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A) Davacı ... davalı ... vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 13. HD 2019/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478123300)
 
 Davalının borca itirazı üzerine duran takibin devamını sağlamak üzere İstanbul Anadolu 6. Asliye Ticaret Mahkemesinde iş bu itirazın iptali davasını açmıştır.HMK'nın 6. maddesine göre genel yetkili mahkeme davanın açıldığı tarihteki davalının yerleşim yeri mahkemesidir. Davalının yerleşim yeri Ümraniye olup genel yetki kuralına göre mahkeme yetkilidir. Takibin başka bir yer icra dairesinde yapılmış olması genel yetkili mahkemenin yetkisini ortadan kaldırmaz. Bu nedenle davalının bu yöne ilişkin istinaf başvurusunun reddi gerekir.6100 Sayılı Hukuk Muhakemeleri Kanunu’nun (HMK) ispat yükü başlıklı 190/1 fıkrasında "İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir.” hükmü düzenlenmiştir.Somut olayda, davacı açık hesap şeklinde işleyen ticari ilişki nedeniyle alacağın tahsili için yaptığı takibe itirazın iptalini talep etmektedir. Davacı, davalı adına düzenlediği fatura bedellerinin bir kısmının ödendiğini, bir kısmının ise ödenmediğini, davalı ise teslim aldığı fatura bedellerini ödediğini borcu olmadığını ileri sürmektedir.
 Dosyada bilirkişi incelemesi yaptırılmış, davacı ticari defter ve belgeleri üzerinde yapılan inceleme sonucunda alınan rapora göre davacı faturalarının ve davalı ödemelerinin davacı defterlerinde kayıtlı olduğu ve buna göre takip tarihi itibarıyla davacının davalıdan takipte talep edilen asıl alacak tutarı olan 9.436,19 TL alacaklı olduğu belirtilmiştir. Davalı taraf ticari defter ve belgelerini bilirkişi incelemesi için sunmamıştır. Takip dayanağı faturalar, sevk irsaliyeleri dosyaya sunulmuş, davalıya ilişkin SGK kayıtları ilgili kurumdan getirtilmiştir.Taraflar arasındaki uyuşmazlık davacı tarafından davalı adına düzenlenen bir kısım fatura içeriği malların davalıya teslim edilip edilmediği konusunda çıkmaktadır.Davaya ve takibe konu faturalar sevk irsaliyelerine dayanılarak düzenlenmiştir. Sunulan faturaların dayanağı sevk irsaliyelerinin bir kısmında teslim alan imzasının bulunmadığı, bir kısmındaki imzaların ise davalı tarafından reddedildiği anlaşılmaktadır.

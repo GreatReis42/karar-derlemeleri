@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 153-160.). Bunda amaç özel hukuk alanında kalan kamu düzenini ilgilendirmeyen, üzerinde serbestçe tasarruf edilebilecek uyuşmazlık konularında tarafların kendi iradeleriyle çözüme ulaşmalarıdır. Başlıca alternatif çözüm yolları ise; müzakere, arabuluculuk, uzlaşma, tahkim, tarafsız ön değerlendirme yöntemi, vakıaların saptanması yöntemi , kısa yargılama yöntemi, seri jüri yargılaması yöntemi ve çevrim içi uyuşmazlık çözümü gibi yöntemlerdir. Ülkemizde arabuluculuk ve tahkim uygulaması en fazla olan alternatif uyuşmazlık çözüm yöntemlerindendir. Tarafların üzerinde serbestçe tasarruf edebilme olanağının bulunması kaydıyla, özel hukuk uyuşmazlıkları, yabancı unsur taşıyor olup olmamasına bakılmaksızın arabuluculuk kapsamında kalır (6325 sk m.1/2). Bir uyuşmazlığın arabuluculuğa elverişli olması için; özel hukuka dair bir uyuşmazlık olması, tarafların üzerinde serbestçe tasarrufta bulunabileceği iş veya işlemlerden doğması, aile içi şiddet iddiası içermemesi, koşullarını sağlaması gerekir.
 Taraflar, arabuluculuğa elverişli bir uyuşmazlığın çözümü bağlamında, uyuşmazlık henüz mevcut değilken veya dava açılmadan önceki evrede veyahut dava açıldıktan sonra mahkemenin teşvikiyle uyuşmazlığın arabuluculukta çözüleceğine dair irade ortaya koyabilirler. Tarafların arabuluculuğa başvuru konusunda karşılıklı ve birbirine uygun irade beyanlarını içerir şekilde arabuluculuk sözleşmesi yapılabilecektir. Türk hukukunda arabuluculuk konusunda en temel ve en önemli düzenleme 2012 tarihli 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ve bu kanuna dayanılarak çıkarılan Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'dir. Ayrıca mevzuatımızda Hukuk Muhakemeleri Kanunu 137/1, 140/2-3- 312/2, 320/2 maddelerinde arabuluculuğun yargılamayla ilişkisine dair düzenlemelerde mevcuttur.
 Başlangıçta arabuluculuk ihtiyari iken daha sonra bir kısım kanun değişiklikleriyle belli konularda (7036 sayılı kanunla iş uyuşmazlıklarında, 7155 sayılı Kanunla ticari davalarda, 7251 sayılı Kanun ile Tüketici uyuşmazlıklarında, 6325 sayılı Kanuna 7155 sayılı Kanunla eklenen 18/A maddesiyle genel bir düzenleme haline getirilmiş, 7445 sayılı Kanunla ise 6325 sayılı Kanuna eklenen 18/B maddesiyle kira uyuşmazlıkları ile diğer belli uyuşmazlıklar için) dava şartı arabuluculuk benimsenmiştir.
@@ -43,11 +45,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişk
 
 ## Yargıtay 3. HD 2025/5472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205953300)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Dava şartı olarak arabuluculuk" başlıklı 18/A maddesinin on birinci fıkrası "Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur. (Değişik ikinci cümle: 07.11.2024-7531/25 md.) Ayrıca bu taraf lehine Avukatlık Asgari Ücret Tarifesine göre belirlenen vekâlet ücretinin yarısına hükmedilir. Her iki tarafın da ilk toplantıya katılmaması sebebiyle sona eren arabuluculuk faaliyeti üzerine açılacak davalarda tarafların yaptıkları yargılama giderleri kendi üzerlerinde bırakılır." hükmünü havidir.
 
 Eldeki uyuşmazlık hakkında düzenlenen 17.08.2021 tarihli arabuluculuk son tutanağının incelenmesi neticesinde; davalı Tab A.Ş.'nin ilk ve son oturuma katılmadığı görülmüştür.
 
 ## Yargıtay 3. HD 2025/5240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204986000)
 
 153-160.). Bunda amaç özel hukuk alanında kalan kamu düzenini ilgilendirmeyen, üzerinde serbestçe tasarruf edilebilecek uyuşmazlık konularında tarafların kendi iradeleriyle çözüme ulaşmalarıdır. Başlıca alternatif çözüm yolları ise; müzakere, arabuluculuk, uzlaşma, tahkim, tarafsız ön değerlendirme yöntemi, vakıaların saptanması yöntemi , kısa yargılama yöntemi, seri jüri yargılaması yöntemi ve çevrim içi uyuşmazlık çözümü gibi yöntemlerdir. Ülkemizde arabuluculuk ve tahkim uygulaması en fazla olan alternatif uyuşmazlık çözüm yöntemlerindendir. Tarafların üzerinde serbestçe tasarruf edebilme olanağının bulunması kaydıyla, özel hukuk uyuşmazlıkları, yabancı unsur taşıyor olup olmamasına bakılmaksızın arabuluculuk kapsamında kalır (6325 sk m.1/2). Bir uyuşmazlığın arabuluculuğa elverişli olması için; özel hukuka dair bir uyuşmazlık olması, tarafların üzerinde serbestçe tasarrufta bulunabileceği iş veya işlemlerden doğması, aile içi şiddet iddiası içermemesi, koşullarını sağlaması gerekir.
 Taraflar, arabuluculuğa elverişli bir uyuşmazlığın çözümü bağlamında, uyuşmazlık henüz mevcut değilken veya dava açılmadan önceki evrede veyahut dava açıldıktan sonra mahkemenin teşvikiyle uyuşmazlığın arabuluculukta çözüleceğine dair irade ortaya koyabilirler. Tarafların arabuluculuğa başvuru konusunda karşılıklı ve birbirine uygun irade beyanlarını içerir şekilde arabuluculuk sözleşmesi yapılabilecektir. Türk hukukunda arabuluculuk konusunda en temel ve en önemli düzenleme 2012 tarihli 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ve bu kanuna dayanılarak çıkarılan Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliğidir. Ayrıca mevzuatımızda Hukuk Muhakemeleri Kanunu 137/1, 140/2-3- 312/2, 320/2 maddelerinde arabuluculuğun yargılamayla ilişkisine dair düzenlemelerde mevcuttur.
@@ -69,16 +75,22 @@ Temyiz olunan Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişk
 
 ## Yargıtay 3. HD 2025/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155477200)
+
 Dava dosyasının incelenmesinde; davacının her iki davalı hakkında da ödenen 60.000,00 USD'nin ve diğer ödemelerin iadesi için arabuluculuk dava şartını yerine getirdiği, davalı ...nin cevap süresinden sonra cevap dilekçesi verdiği ve bu dilekçede de yetki itirazında bulunmadığı, davacı tarafından 03.06.2021 tarihinde sunulan para makbuzuna karşı davalı ...Ş. vekili tarafından 23.06.2021 tarihinde sunulan beyan dilekçesiyle "Müvekkil şirket Hayatpark Gayrimenkul A.Ş., yabancı yatırımcıların ve davacının mağdur olmaması ve şirketin yabancı müşteriler nezdinde olumlu bir izlenim bırakmak amacıyla şirketin zararına dahi olsa ... İnşaat şirketinin mağdur etmiş olduğu kişilerden iletişime geçmiş olanlara yapıcı tekliflerde bulunmuştur. Davacı da yapılan teklifi kabul ederek müvekkile belirlenen şekilde bir kısım ödeme yapmış, ancak daha sonra vazgeçmiş ve ödeme yapmayı durdurmuştur. Ancak ödeme yapılmasına rağmen taraflar arasında sözleşme imzalanmamıştır. Müvekkil şirket yalnızca almış olduğu bedelle sınırlı olarak sebepsiz zenginleşme hükümlerince sorumludur. " şeklinde beyanda bulunulduğu, söz konusu beyan ile davalı ...
 A..nin kendisine yapılan ödemeyi ve davacı ile anlaşma yaptığını kabul ettiği, bu anlamda davalılar arasında organik bağ olduğunun somut olay özelinde ispat edildiği, ... İnşaat ve Ticaret Limited Şirketi yönünden kararın kesinleşmesinden sonra iflas kararı verildiği, bu anlamda karar başlığında bu hususun gösterildiği anlaşılmakla davalı ...Ş. vekilinin tüm temyiz itirazlarının reddi ile kararın onanması gerekir.
 
 ## Yargıtay 6. HD 2024/828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058182100)
 
 6325 Sayılı Hukuk Uyuşmazlılarında Arabuluculuk Kanununun 18/A/11 inci maddesi uyarınca; “Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile yargılama giderinin tamamından sorumlu tutulur. Ayrıca bu taraf lehine vekâlet ücretine hükmedilmez. Her iki tarafın da ilk toplantıya katılmaması sebebiyle sona eren arabuluculuk faaliyeti üzerine açılacak davalarda tarafların yaptıkları yargılama giderleri kendi üzerlerinde bırakılır.” düzenlemesi getirilmiştir.
 
 Somut uyuşmazlıkta; 14.06.2021 tarihli Arabuluculuk Son Tutanağında, sadece başvurucunun ilk oturuma katıldığı, karşı tarafa yurtiçi kargo gönderisiyle davet mektubu gönderilmesine rağmen oturuma katılmadığı, bu nedenle müzakere sağlanamadığı belirtilmiştir. Davalının mazeretsiz olarak arabuluculuk oturumuna katılmadığı anlaşıldığından mahkemece az yukarıda belirtilen madde uyarınca lehine vekalet ücretine hükmedilmesi doğru olmadığı gibi davacı aleyhine yargılama giderlerine hükmedilmesi de doğru olmamıştır.
 
 ## Yargıtay 4. HD 2021/8899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896148100)
 
 Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A-2 maddesi gereğince arabuluculuğa başvuru dava şartı olduğundan açılan davanın usulden reddine dair verilen hükme karşı davalı vekili ve katılma yoluyla davacı vekili tarafından istinaf kanun yoluna başvurulması üzerine Bölge Adliye Mahkemesince davacı vekili ve davalı vekili tarafından yapılan istinaf talebinin HMK’nun 353/1-b/1 maddesi gereğince esastan reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
 
@@ -101,6 +113,8 @@ Fikri ve Sınai Haklar Mahkemesinin 2012/375 Esas sayılı davası nedeniyle der
 
 ## Tekirdağ BAM 4. HD 2026/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207566600)
+
 B-)MAHKEMENİN KARAR ÖZETİ: "...davacının tüketici uyuşmazlıklarında arabuluculuk başvurusunun ticari dava şartı olan ticari uyuşmazlıklarda görevli ve yetkili ara buluculuk dava şartını karşılamadığı ve ya görevsilik kararı akabinde dava dosyası mahkememize tevzi edilmeden evvel ticari arabuluculuk yoluna başvurulmadığı, davacının zorunlu ticari arabuluculuk sürecini tamamlamadan eldeki davanın mahkememize tevzi olunduğu anlaşılmakla; Mahkememizce, re'sen gözetilmesi gereken ve sonradan tamamlanabilir nitelikte olmayan dava şartına ilişkin 6102 sayılı TTK m. 5/A(1) ve 6325 sayılı HUAK m. 18/A(2) hükümleri gözetilerek; davanın dava şartı yokluğu sebebiyle usulden reddine..." karar verildiği görülmüştür.
 
 Davanın ilk olarak ............ ASHM'de (Tüketici Mahkemesi) sıfatı ile açıldığı, davalıların cevap sunmadığı, Mahkemece davacının ve davalıların TTK kapsamında tacir olması ve tacirlerin yaptıkları işin ticari iş olduğu kanaati ile ............ ASTCM'ye görevsizlik kararı verildiği, .......... ASTCM'nin ise uyuşmazlıkta daha önce tüketici arabuluculuğuna gidilse de bunun ticari arabuluculuk şartını yerine getirmediğinden bahisle usulden ret kararı verilmiş, hükme karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.
@@ -115,6 +129,8 @@ Bu durumda yapılacak iş; dava şartı zorunlu arabuluculuğun yerine getirildi
 
 ## İzmir BAM 13. HD 2025/703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144568100)
+
 Yine 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Dava şartı olarak arabuluculuk" başlıklı 18/A maddesi;…
 
 Tüketici uyuşmazlıklarında zorunlu arabuluculuk şartı getiren 7251 sayılı Kanun, 22.07.2020 tarihinde onaylanıp 28.07.2020 tarihinde yürürlüğe girmiştir. 6502 sayılı Tüketicinin Korunması Hakkında Kanun'a 73. Maddesinden sonra gelmek üzere eklenen 73/A maddesine göre (aynı maddede sayılan istisnai hususlar hariç olmak üzere) tüketici mahkemelerinde görülen uyuşmazlıklarda, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.
@@ -125,10 +141,14 @@ Gerçekten de 2024/702 başvuru sayılı Manisa arabuluculuk bürosunun 2902 Say
 
 ## İstanbul BAM 13. HD 2024/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992657500)
+
 İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: DAVACI VEKİLİ İSTİNAF DİLEKÇESİNDE ÖZETLE; Yerel mahkeme kararının üç ayrı yönden istinafen incelenerek ortadan kaldırılmasını talep ettiklerini, - H.U.A.K. m 18/A'nın sehven uygulanmaması suretiyle davacı müvekkil aleyhine yargılama giderlerine hükmolunacak şekilde hatalı hüküm kurulmasına ilişkin olarak; Dava dilekçelerinin gerek "Açıklamalar" kısmı "A" bendinde, gerekse de "Sonuç ve İstem" kısmı "2" numaralı taleplerinde belirttikleri üzere, davalı yanın zorunlu arabuluculuk görüşmesine mazeretsiz olarak katılmamış olduğunu, bu hususun çekişmeli olmadığını, aksi yönde beyan, tutanak vs olmadığını, bu durumu dilekçelerinde detaylıca açıkladıklarını, H.U.A.K. m. 18/A-11 "Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile YARGILAMA GİDERİNİN TAMAMINDAN SORUMLU TUTULUR. AYRICA BU TARAF LEHİNE VEKÂLET ÜCRETİNE HÜKMEDİLMEZ" amir hükmünü haiz olduğunu, Şu halde:
 Davacı olarak hiçbir yargılama giderinden sorumlu tutulmamaları ve ayrıca aleyhlerine vekalet ücretine hükmolunmaması gerekirken, Gerekçeli kararın 4, 5 ve 6 nolu fıkralarında bu hususta hata yapıldığını, davacının çeşitli yargılama giderlerinden sorumlu tutulduğunu, aleyhlerine vekalet ücreti yazıldığını, bu hususun kararın istinafen ortadan kaldırılmasını gerektirdiğini, - Davalı yan yönünden miktar itibariyle istinaf kanun yoluna kapalı karar verilmesi gerekirken hatalı şekilde hüküm kurulmasına ilişkin olarak; Davanın kabul edilen kısmının toplam 2.832 TL olduğundan davalı yönünden miktar itibariyle istinaf yolu kapalı hüküm kurulması gerekirken hatalı şekilde hüküm kurulmasının ikinci istinaf sebebi olduğunu, - Esasa ilişkin yanılgılı değerlendirme ile davanın kısmen reddedilmesine ilişkin olarak;…
 
 ## İstanbul BAM 13. HD 2023/1591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044901100)
 
 2021/65 K. Sayılı kararının kaldırılmasına, yapılacak inceleme neticesinde davanın reddine karar verilmesini talep etmiştir.İlk Derece Mahkemesi'nin 26/03/2021 tarih ve 2020/50 Esas - 2021/65 Karar sayılı ek kararında; "6200 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 18/A-14. Bendinde " bu madde uyarınca Arabuluculuk Bürosu tarafından yapılması gereken zaruri giderler; Arabuluculuk faaliyeti sonunda anlaşmaya varılması halinde anlaşma uyarınca taraflarca ödenmek, anlaşmaya varılmaması halinde ise, ileride haksız çıkacak taraftan tahsil olunmak üzere Adalet Bakanlığı bütçesinden karşılanır." hükmüne, Hukuk Uyuşmazlıklarında Arabuluculuk kanunu Yönetmeliğinin 26/2. Maddesinde " Arabuluculuk faaliyeti sonunda tarafların anlaşmamaları halinde iki saatlik ücret tutarı Tarifenin Birinci Kısmına göre Bakanlık bütçesinden ödenir... Bakanlık bütçesinden ödenen ve taraflarca karşılanan Arabuluculuk ücreti, yargılama giderinden sayılır. Dava açılması halinde mahkeme tarafından dava incesi ödenen Arabuluculuk ücreti makbuz dosyaya eklenir..." hükmüne yer verilmiştir. HMK 6100 sayılı 326. Maddesinde yargılama giderlerinden sorumluluk halleri düzenlemiştir.
 Bu halde yasa ile ilgili yönetmelikte dava şartı olan rabuluculukda tarafların anlaşmaması halinde Bakanlık bütçesinden karşılanan iki saate kadar ki arabuluculuk ücretinin yargılama gideri olarak 6183 sayılı kanuna göre tahsil edileceği düzenlenmiş olmakla bu kapsamdaki arabuluculuk ücretinin resen dikkate alınması gerekmektedir. Mahkememizce yukarıda izah edilen nedenlerden dolayı dava şartı olan arabuluculuk ücretinden sorumluluğa ilişkin Gerekçeli kararın hüküm kısmında hüküm kurulmadığından bu konuda resen ek karar alınmış ve aşağıdaki şekilde hüküm kurulmuştur. (Nitekim İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 2019/3105 Esas ve 2019/1827 karar sayılı ilamı da bu doğrultudadır.) gerekçesi ile;

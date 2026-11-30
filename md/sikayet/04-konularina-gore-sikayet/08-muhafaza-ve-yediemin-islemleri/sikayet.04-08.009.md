@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887111400)
+
 GEREKÇE: Talep, finansal kiralama konusu malların ihtiyati tedbir yoluyla iadesi talebine ilişkindir. Dairemizin önüne gelen uyuşmazlık ise, mahkemece verilen ihtiyati tedbir kararına yönelik itiraz ve şikayetin reddi kararının istinafı istemidir. İlk derece mahkemesince davacının finansal kiralama sözleşmesinden kaynaklanan taşınmaz malların iadesi yönündeki tedbir isteminin kabulüne karar verildiği, müdahale talep eden/şikayet eden ... Turizm A.Ş. vekilinin ihtiyati tedbirin uygulanmasına yönelik itiraz ve şikayet yoluna gittiği, mahkemece 09/01/2023 tarihli ara karar ile şikayetin reddine karar verildiği görülmüştür. Karar müdahale talep eden/şikayet eden ... Turizm A.Ş. vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. 6361 Sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu uyarınca finansal kiralama konusu malın mülkiyeti davacı finansal kiralama şirketine aittir. Sözleşmenin sona ermesiyle davacının malın iadesini isteme hakkı mevcuttur.
 Davacının, davalının aralarındaki finansal kiralama sözleşmesine aykırı davranması nedeniyle sözleşmeyi fesih bildiriminde bulunduklarını beyanla işbu davada sözleşmeye konu taşınmazın iadesini talep ettiği; mahkemece "Taşınmazın tedbiren davalıdan alınarak yediemin sıfatıyla davacıya teslimine" dair ihtiyati tedbir kararı verildiği, verilen ihtiyati tedbir kararının infazı sırasında ihtiyati tedbir kararının yerine getirilmesi kapsamında verilen icra müdürlüğü kararının üçüncü kişi (müdahale talep eden/şikayet eden ... Turizm A.Ş.) tarafından kaldırılması (şikayet) isteminin mahkemece reddedildiği anlaşılmıştır. İcra İflas Kanunu'nun 276.maddesinde, "Tahliyesi istenen yerde kiracıdan başka bir şahıs bulunur ve işgalde haklı olduğuna dair resmi bir vesika gösteremezse derhal tahliye olunur. Şu kadar ki, bu şahıs resmi bir vesika gösterememekle beraber daireye ibraz olunan mukavele tarihinden evvelki bir zamandan beri orayı işgal etmekte bulunduğunu beyan eder ve bu beyanı icra memuru tarafından mahallinde yapılacak tahkikatla teeyyüt ederse memur, tahliyeyi tehirle üç gün içinde keyfiyeti icra mahkemesine bildirir.
 İcra mahkemesi, tarafları dinliyerek icabına göre tahliyeyi emreder veya taraflardan birinin yedi gün içinde mahkemeye müracaat etmesi lüzumuna karar verir. Bu müddet içinde mahkemeye müracaat edilirse, davanın neticesine göre hareket olunur. 36 ncı madde hükümleri burada da uygulanır. Dava etmiyen taraf iddiasından vazgeçmiş sayılır." düzenlemesi dikkate alındığında; şikayet eden tarafından sunulan beyan ve dilekçelerden ... Turzim A.Ş. ile davalı arasında akdedildiği belirtilen kira sözleşmesinin tarihinin 01.10.2018 olduğu ve 24.06.2016 tarihli Finansal Kiralama Sözleşmesi'nden sonraki tarihli olduğundan şikayetin reddine dair ilk derece mahkemesinin isabetli olduğu anlaşıldığından müdahil ... Turizm A.Ş. vekilinin istinaf isteminin reddine karar verilmiştir.
@@ -28,6 +30,8 @@ Davacının, davalının aralarındaki finansal kiralama sözleşmesine aykırı
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Müdahale talep eden/şikayet eden ...Turizm A.Ş. vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762953800)
 
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ:Dava, davacılar adına tapuda kayıtlı taşınmazın tapu kaydına İflas Masası tarafından işlenen iflas şerhinin hukuka aykırı olduğunun tespiti ile bu iflas şerhinin kaldırılması istemine ilişkindir. İnceleme, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava konusu taşınmazın davacılar tarafından 22/01/2020 tarihinde dava dışı ... Yapı Kooperatifi'nden satın alındığı, taşınmazın satın alınmasından yaklaşık iki ay sonra İflas İdaresinin 11.10.2019 tarih 20 nolu kararı gereğince davalı ... Grup Yatırım A.Ş’nin iflası nedeniyle taşınmazın tapu kaydına iflas şerhi işlendiği, söz konusu işleminin hukuka aykırı olduğu gerekçesiyle söz konusu kararın kaldırılması amacıyla davacılar tarafından 15.10.2020 tarihinde Kayseri 3. İcra Hukuk Mahkemesi ... E.
 Sayılı dosyasıyla açılan davanın 31.03.20201 tarihinde “İflas idaresinin iflas masasının kanuni temsilcisi sıfatıyla iflas masasının menfaatlerini korumak ve masaya ait mal ve alacakların muhafazası için her türlü tedbiri almak zorunda olması sebebi ile tapu kaydına iflas şerhi işlenmesinde hukuka aykırı herhangi bir yön görülmediğinden şikayetin reddine” karar verildiği, söz konusu kararın Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesi 2021/851 E., 2021/826 K. sayılı kararıyla, mahkemenin kararının kesin kararlardan olduğundan istinaf başvurusunun usulden reddine karar verildiği, bunun üzerine davacılar tarafından eldeki davanın açıldığı, davalı Tasfiye Halinde ... Grup Yatırım A.Ş ile dava dışı ... Yapı Kooperatifi arasında kat karşılığı inşaat sözleşmesi düzenlendiği, ... Yapı Kooperatifi tarafından davalı şirket aleyhine Ankara 23. Asliye Hukuk Mahkemesi'nde açılan dava nedeniyle davalı İflas İdaresi tarafından tedbiren tüm taşınmazlar üzerine iflas şerhi konduğu, ancak işlem tarihi itibarıyla taşınmazın ...
@@ -38,6 +42,8 @@ Yapı Kooperatifi adına kayıtlı olmadığı, alacaklıdan mal kaçırıldığ
 HMK'nun 353/1-a.3 maddesi gereğince KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 17/01/2022 tarih ve 2021/567 E - 2022/33 K sayılı nihai kararının esası incelenmeksizin KALDIRILMASINA …
 
 ## İzmir BAM 13. HD 2022/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771828000)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ: İlk derece mahkemesince; davacının davalıya karşı açtığı menfi tespit davasının kesin hüküm bulunması nedeniyle HMK 114/1-i maddesi gereği dava şartı yokluğundan usulden reddine karar verilmiştir.
 
@@ -80,6 +86,8 @@ Yasa metninden anlaşılacağı üzere, yediemine teslim olunan hacizli malları
 
 ## İstanbul BAM 12. HD 2019/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547058000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda, tarafların serbest iradeleriyle imzaladıkları yedieminlik sözleşmesi hükümleri geçerli olup, 01/05/2008 ile 06/09/2016 tarihleri arasında toplam 3049 günlük günlüğü 5 TL olarak kararlaştırılan yedieminlik ücretinin takip miktarıyla uyumlu olarak 15.245- TL olduğu, takibe konu sözleşmeyi davalı vekilinin imzaladığı, sözleşme serbestisi içinde düzenlenen yedieminlik ücretine ilişkin bu hükmün tarafları bağladığı, icra dosyasında davalı tarafça yediemin değişikliği talebinde bulunulduğu, talebin reddi üzerine icra hukuk mahkemesine yapılan şikayetin kabulüne karar verildiği, yediemin değişikliği kararına rağmen sözleşmeye konu kitapların davacıdan teslim alınmadığı, bu şekilde sözleşmenin ayakta tutulduğu ve davalının sözleşmeyle bağlı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -91,12 +99,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2019/1339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508993200)
+
 G E R E K Ç E : Davacı vekilinin İİK'nın 89/3 maddesine dayanarak üçüncü haciz ihbarnamesi nedeniyle borçlu bulunmadığının tespiti davası açtığı, davacı tarafça açılan İstanbul 7.
 İcra Hukuk Mahkemesi'nin 26/12/2016 tarihli 2016/955 Esas - 2016/1112 Karar sayılı kesin kararıyla; şikayetin kabulüne, davacı ....'ye gönderilen İİK'nın 89/3 haciz ihbarnamesinin iptaline karar verdiği, ilk derece mahkemesinin kararının gerekçesinde isabetli şekilde açıklandığı üzere davanın açıldığı 10/08/2016 tarihinde üçüncü haciz ihbarnamesinin iptaline karar verilip verilmeyeceği bilinmediğinden ve menfi tespit davası açılması için de 15 günlük hak düşürücü süre bulunduğundan bu davanın açılmasında hukuki yararının bulunduğu, yargılama giderlerinin davanın açılmasına sebebiyet veren davalıya yükletilmesinde usulsüzlük bulunmadığı ancak dava ön önceleme duruşması yapılarak tutanağın taraflarca imzalanmasından önce konusuz kaldığından, davacı lehine 1/2 oranda vekalet ücretine hükmedilmesi gerekirken tam vekalet ücretine hükmedilmesi yerinde görülmediğinden, davalı vekilinin istinaf başvurusunun kısmen kabulü ile mahkeme kararının kaldırılmasına, hükmün diğer kısımlarının aynen muhafazası ile davacı lehine 1/2 oranda vekalet ücretine hükmedilmesine karar verilmiştir.
 
 H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-Davalı vekilinin istinaf isteminin kısmen kabulüne, kısmen reddine, 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 12. Asliye Ticaret Mahkemesi'nin 14.02.2018 tarihli, 2016/861 Esas, 2018/99 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2018/1991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431521600)
 
 Davalı vekilinin cevap dilekçesinde; Bursa 7.
 

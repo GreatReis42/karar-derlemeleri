@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729408200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının her iki kredi lehdarı için toplam 130.000-TL limitli, sözleşmeden kaynaklanan kefalet sorumluluğunun bulunduğu, davacının tarafı olduğu kefalet sözleşmelerinin; 22.11.2011 tarihli kefalet sözleşmesinden dolayı sözleşme tarihinden itibaren süresiz, ya da yeni TBK’ya göre azami 10 yıl süreli olarak, 26.11.2012 ve 27.06.2014 tarihli kefalet sözleşmelerinden dolayı ise sözleşme tarihlerinden itibaren azami 10 yıl süreli olarak ya da kredi lehdarlarının kredi ilişkileri ile risklerinin sona ermesine kadar devam edeceği gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -65,6 +67,8 @@ Ankara Batı Asliye Ticaret Mahkemesince ise; davanın İ.İ.K.’nun 89/III mad
 
 ## İstanbul BAM 37. HD 2021/999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662464600)
+
 K A R A R Dava, simsarlık sözleşmesinden kaynaklanan alacak istemine ilişkindir.Bakırköy 6. Tüketici Mahkemesince, "...Dosya kapsamından, talep dayanağı senedin kambiyosenedi olduğu, senet üzerinde açıkça teminat senedi olduğuna dair ibare bulunmadığına göre ticari dava niteliğinde olan uyuşmazlığın ticaret mahkemesinde görülüp sonuçlandırılması gerektiği ..." gerekçesiyle görevsizlik kararı vermiştir. Bakırköy 5. Asliye Ticaret Mahkemesince ise, "...Eldeki davada uyuşmazlık konusu, tüketici işlemi olup, davacı tarafından alınan emlak komisyonculuğu hizmeti karşılığı bono alındığını ve borçlu olmadığının tespiti ileri sürülmüştür. Davalı taraf duruşmada; temel ilişki olan emlak komisyonculuğu sözleşmesini ve imzayı kabul etmiş olup buna göre temel ilişki kapsamında değerlendirme yapılması gerekmektedir. Söz konusu sözleşmenin Tüketici Kanunundan kaynaklandığı, buna göre bonoda özel şekil şartı bulunmakta olup gerek bononun şekil şartına uygun şekilde düzenlenip düzenlenmediği gerekse sözleşme ilişkisinin Tüketici Kanunu kapsamında değerlendirilmesi gerektiğinden görevli mahkeme Tüketici Mahkemesidir.
 " gerekçesiyle görevsizlik kararı vermiştir.Dava tarihi itibariyle yürürlükte bulunan 6502 sayılı Kanunun 2. maddesinde;
 "Bu Kanun her türlü tüketici işleri ile tüketiciye yönelik uygulamaları kapsar.” denilmekte, aynı Kanunun 3. maddesinde “Tüketici işlemi; eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere kurulan her türlü sözleşme ve işlemi ifade eder.” şeklinde yeniden tanımlanmıştır.Aynı Kanunun 83/2. maddesi ise "Taraflardan birini tüketicinin oluşturduğu işlemler ile diğer kanunlarda düzenleme yapılması bu işlemin tüketici işlemi sayılmasını ve bu kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemez." hükmündedir.Dosya kapsamından; davacı ve davalı arasında 15/12/2019 tarihli simsarlık sözleşmesi imzalandığı ve bu sözleşme gereğince davacı tarafından davalıya icra takibine konu bononun verildiği, söz konusu bononun simsarlık sözleşmesi gereğince verildiğinin hem davacı hem de davalının kabulünde olduğu, davacının 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesinde belirtildiği şekilde tüketici konumunda olduğu anlaşılmakla, aynı Kanunun 83/2 maddesi gereğince uyuşmazlığın Tüketici Mahkemesince çözümlenmesi gerekmektedir.
@@ -83,6 +87,8 @@ Somut olayda, davacının miras bırakanı ile davalı banka arasında tüketici
 
 ## İstanbul BAM 37. HD 2020/1984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600930500)
+
 …
 
 -K A R A R- Dava, kambiyo senedine dayalı menfi tespit talebine ilişkindir. Büyükçekmece 1. Asliye Hukuk Mahkemesince, "... taraflar arasında yapılan sözleşme uyarınca taraflar arasında düzenlenen senet sebebiyle menfi tespit davası olup; mahkememizde tüketici mahkemesi sıfatıyla dava açıldığı oysaki mahkememizin Tüketici Mahkemesi sıfatı bulunmadığı , bu mahkememiz görevsiz olduğundan davanın usulden reddi ile, HSYK 19/03/2014 tarih ve 129 sayılı kararı ile Bakırköy Tüketici Mahkemesinin yargı alanı Bakırköy Ağır Ceza Mahkemesi yargı alanıyla aynı olduğuna karar verildiğinden ve mahkememiz yargı alanı Bakırköy Adli yargı sınırında kaldığı Bakırköy Tüketici Mahkemesi görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 6. Tüketici Mahkemesince, "...
@@ -93,12 +99,16 @@ Somut olayda; davalı ... namına düzenlenen davacı ... ın 30/03/2018 vade ta
 
 ## İstanbul BAM 37. HD 2020/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589818600)
+
 İstanbul Anadolu 4. Tüketici Mahkemesince, "Dava dosyamızda davacı kar elde etmek gayesi ve ticari amaçla anaokulu işletmeciliği yaptığı, davacının ...ve Yayıncılık Hizmetleri Ltd.Şti.nin sahibi olduğu, davalının ise anaokulundaki bir takım eşya ihtiyaçları için alışveriş yapılan tacir olduğu, taraflar arasında tacirler arasında mevcut olan cair hesap ilişkisinin mevcut olduğu anlaşılmıştır. Mesleki ve ticari amaçlarla hareket eden kişi tüketici vasfı taşımaz. Tüketici mahkemelerinde satıcı sıfatı kanunda anlatıldığı şekilde yorumlanır. Tüketici olan kişi alım satım işlerinde ticari gaye veya kar amacı güdemez. Kar amacı güderek ticari faaliyet gösteren kişi kanun kapsamında tüketici değildir. Dosyamız davacısı 4077 sayılı kanun ve 6502 sayılı kanun kapsamında tüketici vasfı taşımamaktadır. Dosya kapsamı dikkate alındığında taraflar arasındaki ilişki tüketici kanununda tanımlanan tüketici ve satıcı ilişkisi değildir. Mahkememizin görevsizliğine dair karar vermek gerekmiş." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 3.
 Asliye Ticaret Mahkemesince ise, "...dava konusu somut olayda, davacı şahsın davalı tacirden satın almış olduğu buzdolabı ve televizyonun bedelinin ödenmesi amacıyla ödeme planı düzenlendiği, ödeme planının altında davacının adının, soyadının ve imzasının bulunduğu, davacının işletilen faizin fahiş olduğu iddiası ve borçlu olmadığının tespiti talebiyle menfi tespit davası açtığı, davacının tacir olmadığı ve dava konusu uyuşmazlığın ticari işletme ile ilgili olmadığı anlaşılmaktadır.
 Yukarıda yer verilen düzenlemeler ve dava konusu somut olay birlikte değerlendirildiğinde, taraflar arasındaki ilişki 6502 Sayılı Kanun kapsamında tüketici işlemi olup uyuşmazlığa bakmakla görevli mahkeme Tüketici Mahkemesidir." gerekçesiyle görevsizlik kararı verilmiştir.6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder. 6502 sayılı Kanunun 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.Bir hukukî işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez.
 Uyuşmazlığın 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.Dosya kapsamına göre; taraflar arasında üç ayrı taksitle satış sözleşmesi bulunduğu, davanın mutlak ticari dava olmadığı gibi davacının tacir kaydının bulunmadığı, söz konusu sözleşmeleri davacının kendi adına imzaladığı, işletmiş olduğu ve kanunu temsilcisi bulunduğu ...Yayıncılık Hizmetleri Ltd.Şti. adına sözleşme imzalamadığı, davacı gerçek kişi olduğundan mutlak ve nispi ticari dava niteliğinde bulunmayan uyuşmazlığın Tüketici Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## İstanbul BAM 37. HD 2020/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577324300)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -118,23 +128,33 @@ işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici
 
 ## İstanbul BAM 37. HD 2019/1318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499029400)
+
 K A R A R Dava, menfi tespit istemine ilişkindir.Bakırköy 3. Tüketici Mahkemesince, dosya içindeki bilgi ve belgeler incelendiğinde, davanın kıymetli evraka dayalı yapılan icra takibinden kaynaklanan alacak davası olduğu, kambiyo senetlerinin TTK'nın da 645 ve devamı maddelerinde düzenlendiği,bu nedenle, buna ilişkin davaların mutlak ticari dava olduğu anlaşılmakla, eldeki dava ile ilgili olarak mahkememizin yargılama yapmaya görevli olmadığı, yargılama yapma görev ve yetkisinin Bakırköy Asliye Ticaret Mahkemelerine ait olduğu ..." gerekçesiyle görevsizliğine karar verilmiştir. Bakırköy 5. Asliye Ticaret Mahkemesince ise ; Eldeki davada uyuşmazlık konusu, tüketici işlemi olup, davacı tarafından alınan eğitim hizmeti karşılığı bono alındığı ileri sürülmüştür. Bireysel ihtiyaçları için alınan eğitim hizmetinin tüketici işlemi olduğu konusunda şühpe bulunmadığı gibi yapılan bir hukuki işlem nedeni ile bono düzenlenmesi davayı ticari dava şekline getirmez.
 Taraflar arasındaki ticari ilişkide bononun eğitim hizmeti karşılığında düzenlendiği sabit olup, tüketici işlemi nedeni ile düzenlenen bonoların iptali gerekip gerekmediği olgusunun sözleşmenin feshi olgusu ile birlikte değerlendirilmesi gerekmektedir. Tüketici kanunundan kaynaklanan bonoda özel şekil şartı bulunmakta olup, gerek bononun şekil şartına uygun şekilde düzenlenip düzenlenmediği ve gerekse bonoların bedelsiz kalıp kalmadığı hususunun tüketici kanunu kapsamında değerlendirilmesi gerektiğinden görevli mahkeme Tüketici Mahkemesidir. Bu nedenle mahkememizce göreve ilişkin dava şartı yokluğu sebebiyle davanın usulden reddine, görevli mahkemenin Bakırköy Tüketici Mahkemesi olduğu, gerekçesiyle görevsizliğine karar verilmiştir.Dosya kapsamından, talep dayanağı senedin kombiyo senedi vasfına haiz olduğu, senet üzerinde açıkça teminat senedi olduğuna dair ibare bulunmadığına göre ticari dava niteliğindeki uyuşmazlığın ticaret mahkemesinin görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 15. HD 2019/924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513971100)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Dava, davalıya ait konutta tadilat ve tamiratı konu alan eser sözleşmesi kapsamında verilen teminat senedi nedeniyle menfi tespit istemine ilişkin olup, mahkemesince verilen karara karşı davacı vekilince istinaf talebinde bulunulmuştu. Dava tarihi 21/09/2018'dir. 28/05/2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun’un 3/k maddesinde tüketici “Ticari veya mesleki olmayan amaçla hareket eden gerçek veya tüzel kişi” olarak tanımlanmış; 3/l maddesinde “Eser sözleşmesinden kaynaklanan tüketici işlemleri” bu kanun kapsamında sayılmış; 73/1 maddesinde de “ Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu” düzenlenmiştir. Yine 6100 sayılı HMK’nın 1. Maddesi gereğince de göreve ilişkin düzenlemeler kamu düzeninden olup, taraflarca yargılamanın her aşamasında ileri sürülebileceği gibi mahkemelerce de resen dikkate alınmak zorundadır. Bu açıklamalar kapsamında istinafa konu dosyanın incelenmesinde; dava, davalıya ait konutta tadilat ve tamiratı konu alan eser sözleşmesinden kaynaklanan menfi tespit istemine ilişkindir.
 Davalı tüketici konumunda olup sözleşmeye konu iş tüketici işlemi niteliğindedir. Mahkemesince verilen görevsizlik kararı dosya kapsamına usül ve yasaya uygun olmakla davacı vekilinin istinaf taleplerinin reddine karar verilmesi gerektiği kanaatine varılmış, aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 37. HD 2019/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464032400)
+
 İstanbul 5. Asliye Ticaret Mahkemesince ise; Taraflar arasında uyuşmazlık senet iptaline ilişkin olup dava ve takip konusu senedin davalıdan satın alınmış olan ev eşyaları kapsamında düzenlenmiş olan sıralı senetler olduğu, senedin dayanağı olan temel ilişkinin tüketici işleminden kaynaklandığı , 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı yasadan sonradavaya bakmaya tüketici mahkemelerinin görevli olduğu, aynı yasanın 73/1 ve 83/2 maddeleri uyarınca, uyuşmazlığın tüketici işlemi sayılması ve kanunun göreve ve yetkiye ilişkin hükümlerinin uygulanması gerektiği..." gerekçesi ile görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2019/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464920000)
+
 İstanbul 1. Asliye Ticaret Mahkemesi tarafından ise, dava dışı ...'nın maliki, davalının da sigortacısı olduğu... plakalı araç ile ... plakalı aracın karıştığı trafik kazası dolayısıyla davalının dava dışı ... plakalı araç malikine tazminat ödediği, bu ödeme sonrası araç malikinin haklarını temlik aldığı ve halefiyete dayanarak sürücü - davacı ...'e karşı takip başlattığı, davacının da başlatılan takipte borçlu olmadığının tespiti için dava açtığı, Yargıtay'ın yerleşik içtihatlarına göre sigorta şirketinin halefiyete dayanan rücu istemlerinin sigorta poliçesi kapsamında olmadığı, davacı sürücü ... ile davalı ... şirketi arasında herhangi bir sigorta ilişkisinin de bulunmadığı bu nedenle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu, aralarında sigorta ilişkisi bulunsa idi bile dava tarihi itibariyle görevli mahkemenin 6502 sayılı yasanın 3/l maddesi uyarınca Tüketici Mahkemesi olabileceği, ... plakalı aracın hususi otomobil olduğu, davalının da tacir olmadığı, bu durumda uyuşmazlığın haksız fiilden kaynaklandığı ve genel mahkeme olan İstanbul 23. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiğine karar verilmiştir.
 
 ## İstanbul BAM 19. HD 2018/1792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443561900)
 
 Vekalet alacağına konu edilen takip edilen işin verasetten intikal eden taşınmazların tapuda işlemlerini yapmak üzere verildiği anlaşılmıştır. Dolayısıyla taraflar arasındaki uyuşmazlık ticari mahiyette değildir. Ancak ilk derece mahkemesince taraflar arasındaki uyuşmazlığın tüketici işlemi olarak kabul edilmesi de yerinde değildir. Tüketicinin tanımı mesleki ve ticari amaçla hareket etmeyen kişidir, Her vekalet ilişkisinin tüketici mahkemesinin görev alanına girmez taraflardan birinin tüketici olması mesleki ve ticari amaçla hareket etmemiş olması gerekir. Verasetten intikal eden taşınmazların tapuda işlemlerinin yapılması için kurulan vekalet ilişkisinde davacının tüketici sıfatı bulunmadığı gibi vekalete konu işleminde tüketici işlemi olarak kabulü mümkün değildir. Bu nedenle taraflar arasındaki uyuşmazlığın çözümünde ticaret ve tüketici mahkemeleri değil asliye hukuk mahkemeleri görevlidir. Bu nedenle taraflar arasındaki uyuşmazlığın çözümünde ticaret ve tüketici mahkemeleri değil asliye hukuk mahkemeleri görevlidir. Bu nedenle tüketici mahkemesine verilen görevsizlik kararının kaldırılması, görevli mahkemenin asliye hukuk mahkemelerinin olduğunun tespiti gerekir.
 Açıklanan tüm bu nedenlerle aşağıdaki şekilde hüküm tesisi usul ve yasalara uygun görülmüştür.
@@ -144,6 +164,8 @@ Açıklanan tüm bu nedenlerle aşağıdaki şekilde hüküm tesisi usul ve yasa
 İstanbul Anadolu 5. Asliye Ticaret Mahkemesinin 2017/770 Esas 2017/754 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 19. HD 2018/1707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437049900)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu olayda davacı ile müvekkil arasında anahtar teslim satış bedeli olarak kararlaştırılan tek ve nihai bedelin içinde kdv de vardır fakat oranı ve tutarı belli olmadığını, KDV oranı ve tutarı kaç olursa olsun, müvekkil ödeyeceğini ve davacıdan hiçbir talepte bulunmayacağını, yani müvekkil ..., KDV’nin artması halinde davacıdan ayrıca bir bedel tahsil etmeyeceğini, müvekkil şirket 08.09.2016 ila 30.09.2017 arasında yaptığı satışlarda %18 KDV ödediğini ancak bunu müşterilerine yansıtmadığını, davacının ödediği 368.340 TL toplam bedelin 1.798,80 TL’lik kısmı beyaz eşya ve onun %18’lik KDV’ si olduğunu, beyaz eşya bakımından %10 oranında KDV indirimi söz konusu olmadığını, bu nedenle hiçbir surette kabul anlamına gelmemek kaydıyla, davacının ödediği toplam bedelden beyaz eşya bedelleri çıkarıldıktan sonra KDV iadesine karar verilmesi gerekmekte olduğunu, bu nedenlerle öncelikle Hukuk Muhakemeleri Kanunu’nun 268/3.maddesi hükmü doğrultusunda dosyanın bir örneğinin Gelir İdaresi Başkanlığı İstanbul Vergi Dairesi Başkanlığı Mükellef Hizmetleri Katma Değer Vergisi Grup Müdürlüğü’ne gönderilmesini ve beyanlarımızın doğruluğu hakkında görüş
 alınmasına, müvekkil şirket aleyhine haksız ve dayanaksız olarak ikame olunan işbu davanın reddine, yargılama giderleri ve vekâlet ücretinin davacıya tahmiline karar verilmesini talep etmiştir.
@@ -157,6 +179,8 @@ GEREKÇE: Dava taraflar arasındaki 11/02/2016 tarihli gayrimenkul satış vaadi
 Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk bakımından incelemeye tabii tutarak yapmış olduğu istinaf incelemesinde; İstinafa konu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından HMK 353/1-b maddesi gereğince istinaf kanun yolu başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2018/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412674500)
 
 Davacı, kimlik bilgileri kullanılarak sahte ve taklit imzalar ile tüketici kredisi sözleşmesi imzalandığını, kredi kullanıldığından ve kredi borcunu ödemediğinden bahisle davalı banka tarafından aleyhine icra takibi başlatıldığını, oysa takibe dayanak olan tüketici kredi sözleşmesini imzalamadığı gibi davalı bankadan böyle bir kredi kullanmadığını ileri sürerek borçlu olmadığının tespitini, aleyhindeki takibin iptaline, icra takibinin durdurulmasına, aleyhindeki haciz ve satış kararlarının kaldırılmasına, icra dosyasına yatan paranın alacaklıya ödenmemesi yönünde teminatsız veya teminat mukabilinde ihtiyati tedbir kararı verilmesini talep ve dava etmiştir.
 

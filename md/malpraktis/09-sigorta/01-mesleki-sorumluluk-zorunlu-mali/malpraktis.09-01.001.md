@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
+
 4\.
 
 …
@@ -42,6 +44,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay 4. HD 2026/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207818900)
+
 Davacı vekili dava dilekçesinde; müteveffa ...'e gerekli teşhis ve tedavinin uygulanmaması sebebiyle hayatını kaybettiğini, müteveffanın yakınları tarafından kurum aleyhine açılan Elazığ 2. İdare Mahkemesinin 2013/4 39... /1074 karar sayılı dosyası ile tazminata hükmedildiğini, ilamlı takip sonucu ödeme yapıldığını, ...'in hayatını kaybetmesi sebebi ile ...
 
 …
@@ -58,6 +62,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 11. HD 2026/1597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211861100)
+
 Davalı vekili cevap dilekçesinde; zamanaşımı itirazlarının olduğunu, hekimin yapılan işlem sonucu sorumluluğunun doğabilmesi için hukuka aykırı eylem, kusur, zarar, nedensellik bağı şartlarının birlikte gerçekleşmesi gerektiğini, manevi tazminat taleplerinin fahiş olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -69,6 +75,8 @@ Dava, davalı nezdinde Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumlulu
 V. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile İlk Derece Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2026/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230859600)
 
 Davacı vekili dava dilekçesinde; davalı ...'in olay tarihinde ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalında görevli doktor, davalı ...'ın ise ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalı Başkanı olarak görevli olduğunu, 01.12.2005 tarihinde dava dışı ... isimli kişinin ...
 
@@ -85,6 +93,8 @@ Davalı ... vekili cevap dilekçesinde; açılan davayı kabul etmediklerini, me
 kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/13281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183248700)
 
 Davacı vekili dava dilekçesinde;
 17.08.2021 tarihinde davacının yolcu olarak bulunduğu otomobil ile kaza tarihinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan başka bir otomobilin karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacının kazadan önce 2017 yılında doğuştan gelen kalça rahatsızlığından dolayı ameliyat olduğunu, kalçasına protez takıldığını, ameliyat sonrası davacının rahatsızlığının tam anlamıyla giderildiğini, kalıcı bir hasarının kalmadığını, davacının kazadan önce desteğe ihtiyaç duymaksızın ayakta durabildiğini, 17.08.2021 tarihinde meydana gelen kaza nedeniyle davacıya takılan kalça protezinin kırıldığını, kırılan proteze bağlı sinirlerinin zedelendiğini, davacının kaza sonrası ayakta desteksiz duramadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatı, 10,00 TL geçici iş göremezlik tazminatı, 10,00 TL geçici bakıcı gideri tazminatı ve 10,00 TL belgelendirilemeyen tedavi gideri olmak üzere toplam 15.030,00 TL tazminatın kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım
@@ -103,6 +113,8 @@ Uyuşmazlık, kaza tarihinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumlul
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/7608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199841000)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinden ...'ın gebelik takibinin en az 12 farklı tarihte Dr. ... tarafından yapıldığını, davalı ... şirketinin Dr. ...'ın Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi'ni tanzim ettiğini, davalının sigortalısı doktorun genel olarak tıbbi kötü uygulaması sonucu down sendromunun hamilelikte teşhis edilemediğini ve müvekkillerinden ...'ın down sendromlu olarak doğduğunu, sigortalı doktorun müvekkilini gebelikte olabilecek hastalıklar, yaptığı tarama testleri, down sendromu ve benzeri hastalıkların teşhis ve tespitleriyle ilgili seçenekler konusunda bilgilendirmediğini, ileri testleri önermediğini, CVS/Amniyosentez yapmadığı gibi bilgilendirme de yapmadığını, aydınlatılmış rızasını almadığını, bir kaç basit test ile saptanabilecek down sendromunu gebelikte saptamayarak sakat bir çocuğun doğmasına neden olduğunu, vekalet sözleşmesi kapsamında doktorun hastanın müterafik kusuru bulunmadıkça en hafif kusurdan dolayı bile gerçekleşen zararın tamamından sorumlu olduğunu, müvekkili...'ın hayat boyu devam eden iş göremezlik hali olacağını ve maddi zarara uğradığını, müvekkilleri anne ve babanın ise hayat boyu çocuklarını
 down sendromlu olarak görerek acı çekmeye devam edeceğini, doktorun tıbbi kötü uygulaması sonucu bebeğin down sendromlu olduğunun saptanamadığını ve doğumdan sonra down sendromlu olduğunun anlaşıldığını ileri sürerek davacı ... için 15.000,00 TL iş göremezlik (bakıcı gideri dahil) ve 20.000,00 TL manevi tazminat, davacılar ... ve ... için 10.000,00'er TL manevi tazminat olmak üzere şimdilik toplam 55.000,00 TL tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -124,6 +136,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazl
 
 ## Yargıtay 3. HD 2025/5431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205565200)
+
 Davalı ....
 
 …
@@ -135,6 +149,8 @@ Dairemizin 09.05.2023 tarihli ilamı ile, müteveffa için 2 farklı epikriz dü
 İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/4950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178217900)
 
 Davacılar vekili dava dilekçesinde; tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesi bulunan hekimin kusurlu tıbbi uygulaması sebebiyle ....'ın vefat ettiğini, ....'ın vefatı sonucu müvekkilerinin uğramış olduğu destekten yoksun kalma zararına ilişkin tazminattan davalı ... şirketinin sorumlu olduğunu, bu zararın tazmini adına sigorta şirketine yazılı olarak başvuruda bulunduklarını ancak zararlarının karşılanmadığını ileri sürerek belirsiz alacak davası olarak fazlaya ilişkin haklar saklı tutarak başvuru dilekçesinde belirtmiş oldukları zarar kalemlerinden şimdilik 3.000,00 TL'nin davalı ... şirketinden tahsiline karar verilmesini talep etmiştir.
 
@@ -152,6 +168,8 @@ Yukarıda açıklanan nedenlerle, temyiz olunan Sigorta Tahkim Komisyonu İtiraz
 
 ## Yargıtay 11. HD 2025/3897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165198800)
+
 Davacılar vekili dava dilekçesinde; müvekkil küçük ...'nın, diğer müvekkillerinin müşterek çocuğu olduğunu, müvekkil ...'ın hamileliği boyunca davalı şirket sigortalısı doktor ... tarafından takip edildiğini ancak sigortalının tıbbi kötü uygulaması sonucu küçük ...'nın down sendromu hamilelikte tespit edilmediğini, sigortalının kötü uygulamalarının bilgilendirmeme, onam almama, teşhiste kusur, ileri testleri önermeme ve amniyosentez yapmama olarak sayılabileceğini, hasta hekim ilişkisinde sigortalının vekalet sözleşmesi kapsamında özen borcu altında olduğunu, küçüğün down sendromlu olarak doğumu nedeniyle hayat boyu işgöremez durumda olacağını, bu nedenle ayrıca müvekkillerinin zarara da uğradıklarını, tıbbi kötü uygulama nedeniyle hekimin kusurlu olduğunu ileri sürerek müvekkili ... için 15.000,00 TL iş göremezlik tazminatı ve 20.000,00 TL manevi tazminatın, müvekkili ... için 10.000,00 TL manevi tazminatın, müvekkili ... için 10.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -168,6 +186,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 4. HD 2025/2162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127643400)
+
 Davalı ... ... vekili cevap dilekçesinde; olayın oluş şekli ile kazada müvekkilinin kusurlu olduğu açık olup, müvekkilinin böyle bir kazaya neden olduğu için büyük üzüntü duyduğunu, tedavi giderlerinin SGK tarafından zararın ise sigorta şirketi tarafından karşılandığını, kaza nedeniyle müvekkilinin de ağır şekilde yaralandığını, kazanın oluş şekline bir itirazlarının olmadığını, müvekkilinin hız yapmadığını, araçta kaza nedeniyle oluşan değer kaybının gerçek zarar kapsamında kaldığını, kazada ... dışındakilerin basit tıbbi müdahale ile giderilebilecek şekilde yaralandığını, ...'ın ise aracının pert olması nedeniyle manevi tazminat talebinde bulunduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -179,6 +199,8 @@ Uyuşmazlık; davalı sürücünün karıştığı ve davalı ... tarafından Ka
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davacılar ... ve ... yönünden davacılar vekilinin, davalı ...Ş. ve davalı ... vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170806000)
 
 Davacı vekili; müvekkili ...'ün, diğer müvekkilleri ... ile ...'nin müşterek çocuğu olduğunu, müvekkil ...'nin hamileliği boyunca davalı Sigortacı ile arasında Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi bulunan (ihbar olunan) Kadın Doğum Uzmanı Dr. ... tarafından takip edildiğini, doktorun hatası nedeniyle down sendromunun hamilelikte teşhis edilmediği için küçük ...'ün down sendromlu olarak doğduğunu, doktorun yeterli bilgilendirmeyi yaparak aydınlatılmış rızalarını almadığı, doğru teşhis yapamadığı, ultrason bulgularını değerlendiremediği, konsültasyon istemediği ve CVS/amniyo sentez yapmadığı için kusurlu olduğunu, Down sendromunun hayat boyu devam eden bir iş görememezlik hali olup, küçük ...'ün maddi ve manevi zarara uğradığını, bu kapsamda anne ... ile baba ...'in de hayatları boyunca çocuklarını down sendromlu olarak görerek acı çekmeye devam edeceklerini, ...'ün işgöremezlik (engellilik) oranının, gerçekte daha yüksek olmakla birlikte, İzmit ...
 
@@ -201,6 +223,8 @@ Davalı vekilinin temyiz talebinin kabulü ile İlk Derece Mahkemesi kararının
 
 ## Yargıtay 11. HD 2025/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130301900)
+
 Davalı vekili cevap dilekçesinde; zamanaşımı itirazlarının olduğunu, hekimin yapılan işlem sonucu sorumluluğunun doğabilmesi için hukuka aykırı eylem, kusur, zarar, nedensellik bağı şartlarının birlikte gerçekleşmesi, sorumluluğun belirlenebilmesi için konusunda uzman bilirkişilerden rapor alınması, davacının maddi zararını ve sebebini somut delillerle kanıtlaması gerektiğini, ayrıca manevi tazminat taleplerinin zenginleşmeye sebep olacak yükseklikte ve fahiş olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -212,6 +236,8 @@ Uyuşmazlık, davalı nezdinde Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali S
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin, davacılar ... ve ...'a yönelik temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128094300)
 
 Davalı vekili cevap dilekçesinde; davacının gebelik takibinde sigortalı hekim tarafından takip edildiği döneme ilişkin tüm test ve tetkiklerin eksiksiz yaptırıldığını, kaldı ki mevcut tıbbi yöntemlerle down sendromu vb. anomalilerin %100 tespiti mümkün olmadığı gibi eğer test ve tetkiklerde düşük risk çıktı ise bu durumda da hekime kusur atfedilmesinin mümkün olmadığını, davacı tarafından davacı küçüğün down sendromlu doğduğundan söz edilmişse de kimi kromozomal bozukluklar doğrudan rahim tahliyesi sebebi teşkil etmediği gibi bazı durumlarda ise iddia edilen fiziksel ve bilişsel arazlara doğum sırasında bebeğin oksijensiz kalması, fetal stres vs. hususlarının neden olabildiğini, bu nedenle davacı küçüğün down sendromlu olup olmadığının ve maluliyet oranının tespitinin gerektiğini, davacıların tazminat taleplerinin dayanaksız ve fahiş olduğunu, dava konusu olayda davalı hekimin herhangi bir kusuru bulunmadığı gibi iddia edilen zarar ve gerçekleştirilen tedavi arasında illiyet bağı da bulunmadığını, mevzuat ve tıbbi standarda uygun olarak gerçekleştirilmiş bulunan teşhis ve tedavi işlemlerinin hukuka aykırı eylem niteliğini de taşımadığını, kabul anlamına gelmemek üzere talep edilen
 tazminat miktarının davacı yanı zenginleştireceğinin açık olduğunu savunarak davanın reddine karar verilmesini istemiştir.
@@ -225,6 +251,8 @@ Dava, gebelik takibi neticesinde bebeğin down sendromlu olarak doğması nedeni
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/2843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112759100)
 
 Davacı vekili asıl dava dilekçesinde; 25.10.2014 tarihinde ticari otobüsün sebep olduğu tek taraflı kazada davacının ağır yaralanarak malul kaldığını, otobüs sürücüsünün %100 kusurlu olduğunu ve yolcu olan müvekkilinin kusursuz olduğunu, kaza tarihi itibariyle ticari otobüsün Ferdi Kaza Koltuk Sigortası ile davalı ... nezdinde sigortalanmış olduğunu, maluliyet oranında oluşan zararın davacıya ödenmesi gerektiğini ileri sürerek, 175.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -242,6 +270,8 @@ Zorunlu Koltuk Sigortası, ölüm ve yaralanmalar yönünden bir "can sigortası
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051015200)
 
 Davacılar vekili dava dilekçesinde; müvekkili ...'nün 40 yaşında müşterek çocuk ...'ya gebe kalarak gebelik takibini Konya Eğitim ve Araştırma Hastanesi'nde düzenli olarak yaptırdığını, ...'nın down sendromlu olarak dünyaya geldiğini, kontrolleri yapan Dr. ...'ın davalı ... şirketince sigortalandığını, müvekkili ...' in davalının sigortalısı doktor tarafından gebeliği boyunca defalarca muayene edilmiş olmasına rağmen ...'nın down sendromlu olup olmadığının tespit edilmesi ve tespiti halinde istenmeyen gebeliği sonlandırabilmesi mümkünken bu imkandan yararlanamadığını, doktor tarafından aydınlatma yükümlülüğünü yerine getirmediğini, doktorun kusurlu olduğunu, davacı ...'nın down sendromlu olması nedeniyle maddi ve manevi olarak zorlukla mücadele etmek zorunda kalacağını ileri sürerek şimdilik ... için 10.000,00 TL maddi tazminat, 50.000,00 TL manevi tazminat, anne ... için 50.000,00 TL manevi tazminat, baba ... için 50.000,00 TL manevi tazminat olmak üzere toplam 160.000,00 TL tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak müvekkillerine verilmesini talep etmiştir.
 

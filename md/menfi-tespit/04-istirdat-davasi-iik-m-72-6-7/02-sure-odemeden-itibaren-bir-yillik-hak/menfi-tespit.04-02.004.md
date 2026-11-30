@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2015/13559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155601100)
+
 Davacı vekili, müvekkilinin diğer davalıların borçlusu olduğu 75.000 TL bedelli gayri nakdi kredi sözleşmesine aynı miktarda kefil olduğunu ve bu kefaletin güvencesini teşkil etmek üzere 01.10.2004 tarihinde düzenlenen ipotek sözleşmesi ile taşınmazını ipotek olarak verdiğini, davalı bankanın bu gayrimenkul üzerindeki ipoteği 06.06.2005 tarihinde kredi sözleşmesindeki kefaletine ilişkin risk sona erdiğinden fek ettiğini, ancak 3 yıl sonra davalı bankanın diğer davalıların başkaca gayri nakdi kredi sözleşmelerinin kat edilmiş olması nedeniyle müvekkili hakkında icra takibi yaptığını, oysa müvekkilinin davalı bankaya her hangi bir borcunun olmadığını ancak icra tehdidi altında 75.000 TL daha para ödediğini ileri sürerek şimdilik 10.000 TL'nin davalılardan tahsilini talep ve dava etmiştir.
 
 Davalı ... Bankası vekili, süresiz kredi sözleşmelerinde kefaletinde süresiz bulunması nedeniyle kredi limitinin arttırılması ve yeni kredi kullandırılması halinde kefilin sorumluluğunun sona ermeyeceğini savunarak davanın reddini istemiştir.
@@ -35,6 +37,8 @@ Dava, İİK'nun 72/7. maddesi uyarınca açılan istirdat istemine ilişkin olup
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı banka vekilinin temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle hükmün davalı banka yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/13050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198906400)
 
 Davacı vekili, müvekkili şirket aleyhine davalı yanca kambiyo senetlerine dayalı olarak icra takibine girişildiğini, müvekkilinin icra dosyasındaki borcu taksitler halinde ödediğini, icra müdürlüğünce takip tarihinden ödeme tarihine kadar “%27” olarak sabit faiz hesaplandığını, oysaki kambiyo takiplerinde faiz oranlarının değişkenliği nazara alınarak faizin hesaplanması gerektiğini, buna göre müvekkilinden fazla para tahsil edildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 11.135,48 TL’nin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -50,6 +54,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/7544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192281700)
+
 Davacı vekili, dava dışı ...'nın müvekkili şirketin kurucusu olduğunu, şirketi temsil yetkisinin şirket müdürü olan ...'da bulunduğunu, ...'nın psikolojik sorunlar yaşaması nedeniyle bedelsiz birçok çek ve senet düzenleyerek muhataplara verdiğini, düzenlediği çeklerin bir kısmının hatır çeki olduğunu, dava konusu çekteki keşideci imzasının şirket yetkilisine ait olmadığını, söz konusu çekin davalıya hatır çeki olarak verildiği, çekin hatır çeki olarak alındığına,bedelini bizzat kendisinin ödeyeceğine ilişkin davalının yazılı beyanının bulunduğunu, bu beyana rağmen dava konusu çek bedelinin müvekkil şirketin hesabından 15/09/2009 tarihinde çekilmesi üzerine davalı hakkında başlatılan icra takibine itiraz edildiğini iddia ederek, itirazın iptali ile takibin kaldığı yerden devamı ile davalının %40 oranında icra inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin davacı şirketten hatır çeki aldığına olduğuna dair beyanının dava konusu çeke ilişkin olmayıp, başka çekler için söz konusu olduğunu, davacının dava konusu çekin hatır çeki olduğu ve çekteki keşideci imzasının kendilerine ait olmadığı yönündeki iddialarının birbiriyle çelişir mahiyette bulunduğunu, çek bedelinin sebepsiz olarak ödendiği iddiasına dayalı istirdat isteminde yasada öngörülen sürenin geçtiğini, bu nedenle davanın zamanaşımı yönünden reddedilmesi gerektiğini savunarak davanın reddini talep etmiştir.
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 6. HD 2015/5513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131150400)
+
 İİK’nun 72/7 nci maddesi gereğince, borçlu olmadığı bir parayı ödemek mecburiyetinde kalan kişi, ödediği tarihten itibaren bir yıl içinde, genel hükümler gereğince mahkemeye başvurarak ödediği paranın istirdatını isteyebilir. Bu süre hak düşürücü süre olup, mahkemece resen nazara alınmalıdır. Davacı icra takibi sebebiyle icra dosyasına 05/06/2012 tarihinde ödeme yapmış olup, dava bir yıllık hak düşürücü süre içerisinde 11/06/2012 tarihinde açılmıştır. Asliye Hukuk Mahkemesince verilen görevsizlik kararı üzerine Sulh Hukuk Mahkemesine gönderilen dava yeni ve farklı bir dava olmayıp görevsiz mahkemede açılan davanın devamı niteliğindedir. Mahkemece yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
 
 …
@@ -69,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2015/5339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/154579100)
 
 Davacı, davalı tarafından aleyhine İcra Müdürlüğü'nün 2008/6202 sayılı dosyası ie yapılan ilamsız icra takibinde ödeme emri tebligatı ve sonrasında yapılan tüm tebligatların usulsüz yapıldığını, alacağın hiç bir belgeye dayanmadığını beyanla davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -85,6 +95,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte gösterilen nedenle BO
 
 ## Yargıtay 19. HD 2015/4746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191214300)
+
 Davalı vekili; davanın reddini istemiştir.
 
 Mahkemece; alınan Adli Tıp Kurumu raporu ile takip dayanağı genel kredi sözleşmesindeki imzanın davacı eli ürünü olmadığının tespit edildiği, borcun icra takibi sırasında cebri icranın gerçekleşeceği ve mallarının haczedileceği endişesiyle ödendiği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -96,6 +108,8 @@ Somut olaya gelindiğinde, davacı aleyhine yapılan icra takibi nedeniyle 16.01
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396564200)
 
 Davalı .... Faktoring A.Ş. vekili, davanın 1 yıllık zamanaşımı süresinden sonra açıldığını bildirerek davanın reddini istemiştir.
 
@@ -110,6 +124,8 @@ Dava, davacı ile davalı ... San. A.Ş. arasındaki bayilik sözleşmesi ve dav
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/35255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103229500)
 
 Davacı, davalı bankaya ait kredi kartını ele geçiren dava dışı Mustafa'nın harcama yaptığını, davalı bankanın bildirimde bulunmadığını, ağır kusurlu olduğunu, kredi kartı borcunun kendisine ait olmadığını, haciz yapılacağının ihbarı edilmesi üzerine ihtirazı kayıtla 8.500.00 TL'sını 25.09.2012 tarihinde ödemek zorunda kaldığını, yapılan tahsilatın haksız olduğunu ileri sürerek 8.500.00 TL'nin istirdadına ve bu harcamaların ferilerinden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -126,6 +142,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına
 
 ## Yargıtay 19. HD 2014/17143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107533600)
+
 Davalı M.. Ö.. vekili; davanın İİK'nun 72. maddesi gereğince 1 (bir) yıllık sürede açılmadığını belirterek, davanın reddini savunmuş, diğer davalılar davaya cevap vermemiştir.
 
 Mahkemece yapılan yargılama ve toplanan delillere göre; davalılardan M.. Ö..'ün İstanbul 21.
@@ -137,6 +155,8 @@ Mahkemece yapılan yargılama ve toplanan delillere göre; davalılardan M.. Ö.
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2014/14332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98362000)
 
 Davacı, müvekkilin davalı şirketin yanında çalışırken kendisinden alınan senedin, diğer davalı A.. Y..’e verildiğini ve onun da icra takibi başlattığını, müvekkilinin haciz işlemlerinden kurtulmak için 15.000,00 T’ yi alacaklı vekiline ödediğini bu ödemenin de ceza davası nedeni ile olduğunu ödeme makbuzuna şerh verildiğini, müvekkilinin ceza dosyasından da beraat ettiğini, sebepsiz zenginleşen davalılardan bu paranın tahsili talep etmiştir.
 
@@ -154,6 +174,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/13537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107382700)
+
 Davalı vekili, istirdat davasının 1 yıllık hak düşürücü sürede açılmadığını, İİK' nun 72. maddesine göre davanın reddi gerektiğini, yapılan ödemelerin kambiyo senetlerine yönelik bulunduğunu belirterek davanın reddini savunmuştur.
 
 Mahkemece, taraflar arasında akdi ilişki olup, hesap kesim tarihinin 01.10.2004 olması nedeniyle zamanaşımının dolmadığı ticari defterler üzerinde yapılan incelemeye göre davalının kestiği faturaların 18 adetinin davalı defterlerinde kayıtlı olduğu, bir kısım çek ve senetlerin de davalı defterine kaydedildiği gerekçeleriyle davanın kabulüne karar verilmiş, hükmü davalı vekili temyiz etmiştir.
@@ -168,6 +190,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalı vekilinin sai
 
 ## Yargıtay 19. HD 2014/13495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107375500)
+
 Davalı vekili, davanın süresinde açılmadığını, satılan mal karşılığı çeklerin alındığını belirterek davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre, icra takibinin kesinleşmesinden itibaren 1 yıl içinde davanın açılmadığı gerekçesiyle davanın zamanaşımından reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -177,6 +201,8 @@ Dava, çek nedeniyle borçlu olmadığının tespitine ilişkin olup yasal dayan
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/11549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97453500)
 
 Davacı vekili dava dilekçesinde; Müvekkilinin eski eşi R.. ile davalı H.. arasında 30/07/2008 başlangıç tarihli kira sözleşmesi düzenlendiğini müvekkilinin kiracı veya kefil olmadığı halde sözleşmeye kendisinin de imzasının alındığını, aylık kira bedeli 400 TL olduğu halde davalı tarafından başlatılan icra takibinde 2009 yılının Ocak ve Temmuz ayları arasındaki 7 aylık kira alacağı için 4000 TL talep edildiğini, 1200 TL fazla talepte bulunulduğunu, müvekkilinin 3.905-TL ödeme yapmak zorunda kaldığını belirterek borçlu bulunmadığının tespiti ile ödediği miktarın istirdatına karar verilmesini istemiştir. Davalı vekili ise 30/07/2008 ila 30/07/2009 tarihleri arasındaki kira bedellerinden sadece 800 TL sinin ödendiğini, icra takibinde kira alacaklarının sehven 7 aylık yazıldığını, kiralananın 18/05/2010 tarihinde tahliye edildiğini, belirterek davanın reddine karar verilmesini savunmuştur.
 
@@ -190,6 +216,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin 2 nolu 
 
 ## Yargıtay 19. HD 2014/9804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107217600)
+
 Davalı vekili; davanın 1 yıllık hak düşürücü süre içinde açılmadığını, davacının kötüniyetli olarak bu davayı açtığını savunarak davanın reddini istemiştir.
 
 Mahkemece toplanan delillere göre; takibe konu çekteki imzanın davacı eli ürünü olmadığının tespit edildiği, davalının söz konusu icra dosyasına icra zoru ile 31/10/2008 tarihinde 5.500,00 TL ödeme yaptığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir …
@@ -199,6 +227,8 @@ Dava İİK'nın 72.maddesine dayalı istirdat davasıdır. Anılan yasa hükmün
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/7612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/305759200)
 
 Davada başlangıçta yazılı kira sözleşmesi ibraz edilmemekle birlikte taraflar arasında kira ilişkisi bulunduğu hususu uyuşmazlık konusu değildir. Bununla birlikte aylık kira parası miktarı ihtilaflı olup davacı taraf aylık kira parasının 300 TL olduğunu iddia ederken, davalı 2.000 TL olduğunu belirtmektedir. Nitekim davalı, sözlü kira sözleşmesine dayanarak davacılar hakkında Eyüp 3. İcra Müdürlüğü'nün 2008 / 4085 ve 2008 / 9028 sayılı dosyalarında aylık 2.000 TL'den Mayıs 2007 – Ekim 2008 arası ayları kira paralarının tahsili için iki ayrı icra takibi yapmış, davacı da açmış olduğu işbu dava ile sürelerin kaçırılması nedeniyle icra takiplerine itiraz edilemediğini, aylık kira parasının 300 TL olmasına karşın haciz baskısı altında icra dosyalarına talep edilen miktardan ödeme yapılmak zorunda kalındığını belirterek, menfi tespit ve istirdat davaları açmıştır.
 Davacı tarafından yargılama sırasında 01.01.1993 başlangıç tarihli, bir yıl süreli ve aylık 300 TL bedelli kira sözleşmesi ibraz edilmesi ve davalının teklif ettiği yemin üzerine davacının aylık kira bedelinin 300 TL olduğuna dair yemin eda etmesi üzerine, mahkemece asıl ve birleşen davaların kabulü ile aylık kira parasının 300 TL'den hesaplanması suretiyle davacı yanın fazla ödediği kira parasının istirdadına karar verilmiştir. Hükmün davalı tarafından temyiz edilmesi üzerine Dairemizin 04.12.2013 gün ve 2013 / 6250 Esas 2013 / 16243 Karar sayılı ilamı ile kararı asıl davada davanın menfi tespit davası mı, istirdat davası mı olduğunun değerlendirilmemesi, davacının borçlu olmadığı kısım ve istirdadı gereken kısım varsa, bunların kararda ayrı ayrı gösterilerek hüküm kurulması gerekirken,infazda tereddüt oluşturacak şekilde karar verilmesi, birleşen davada ise, davacı yanın icra dosyasına 11.02.2010 tarihinde ödeme yapmasına karşın davanın İcra ve İflas Kanunu'nun 72 / VII maddesine aykırı şekilde bir yıllık hak düşürücü sürenin geçirilmesinden sonra 05.04.2011 tarihinde açılması nedeniyle birleşen davanın reddine karar verilmesi gerektiğine işaretle bozulmuştur.
@@ -214,6 +244,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme iste�
 
 ## Yargıtay 23. HD 2014/2192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113510400)
+
 Davacı vekili, müvekkilinin davalı kooperatiften 18.885,00 TL kredi çektiğini, kredi taksitlerini ödeyemeyince davalı kooperatif tarafından aleyhine icra takibi yapıldığını, daha sonra 31.03.2009 tarihinde taraflar arasında imzalanan yapılandırma sözleşmesine göre borç tutarının 18.899,01 TL'ye indirildiğini, bu bedelin taksitlerle ödeneceğinin kararlaştırıldığını, ancak bu taksitleri de ekonomik güçlükler nedeniyle gününde ödeyemediğini, sonrasında yaptığı toplam ödemenin 43.681,00 TL olduğunu, yapılandırma sözleşmesinde kararlaştırılan miktardan çok daha fazlasını ödediğini, uygulanan faiz miktarının fahiş olduğunu, protokolde taksitlerin gününde ödenmemesi halinde yapılandırmanın geçerli olmayacağına ilişkin hüküm bulunmadığını ileri sürerek, 16.861,00 TL'nin ödeme tarihinden itibaren kısa vadeli kredi avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın istirdat istemine ilişkin olup bir yıllık zamanaşımına tabi olduğunu, ayrıca davacı tarafla yapılan borç yapılandırma sözleşmesinin TESKOMB Genelgesi uyarınca yapıldığını, bu genelgede üstüste üç taksidin ödenmemesi halinde yapılandırmanın iptali ile borcun tahsiline devam edileceğinin düzenlendiğini, sözleşmenin 3. maddesinde borçlu hakkındaki icra takibinin ödemenin devamı müddetince duracağının belirtildiğini, davacının borcuna uygulanan faizlerin TESKOMB'un Halk Bankası ile yaptığı sözleşmeye göre ve bankaca uygulanan faiz oranlarına göre tespit edildiğini savunarak, davanın reddini ve %40'dan aşağı olmamak üzere kötüniyet tazminatının tahsilini istemiştir.
@@ -228,6 +260,8 @@ TESKOMB'un 10.03.2009 tarih ve 2009/1 sayılı genelgesine istinaden düzenlendi
 SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2014/1584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380953900)
 
 Davalı şirket vekili, davanın istirdat davası olup, 1 yıllık hakdüşürücü süre içerisinde açılmadığını, müvekkilinin iddia edildiği gibi davacılarla mal alımına ve avans verilmesine dair bir anlaşmasının olmadığını, müvekkili ile davacıların kardeşi arasında da ticari bir ilişki bulunmadığını, müvekkili ile davadışı ... arasındaki ticari ilişki nedeniyle bu şahsın müvekkiline doğmuş cari hesap borçlarının tahsili ile ilgili olarak başlatılan takiple birlikte, ...'ın fırınını davacılara devrettiğini ve davacıların düzenlediği 3 adet bononun da ... tarafından müvekkiline teslim edildiğini, davacı tarafın icra dosyalarında borcu kabul ve ödeme taahhütlerine, icra kefili olmalarına, ihtirazi kayıtsız olarak kısmi ödemeler yapmalarına rağmen, icra dosyalarının kapanmasından 5 yıl gibi bir zaman geçtikten sonra işbu davayı açmalarının kötüniyetli olduğunu belirterek, davanın reddini talep etmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2021/1127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696007800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında 4 adet taşınmazın satışı konusunda tapuların satış bedeli üzerinden toplam 207.168,00.TL'ye anlaşma yapıldığını, bu bedelin ödeme şeklinin senet ile yapıldığını ve senetler vadesinde ödendikten sonra tapu devrinin yapılacağının kararlaştırıldığını, bu senet bedellerinin davalı tarafa ödendiğini, bu ödemelerin tamamı yapıldıktan sonra davalı yanın tapu devirlerini yapmaktan sürekli kaçtığını ve müvekkilini dolandırma saiki ile hareket ettiğini, müvekkili tarafından ödenen 150.000,00.TL bedelli senetlerin halen davalının elinde bulunduğunu ileri sürerek davalarının kabulü ile ... tanzim,.... vade tarihli, 10.000,00.TL bedelli, ... tanzim, .... vade tarihli, 20.000,00.TL bedelli, ...... tanzim,.... vade tarihli, 100.000,00.TL bedelli, ... tanzim, ... vade tarihli, 10.000,00.TL bedelli, ...... tanzim, .... vade tarihli, 10.000,00.TL bedelli senetler nedeniyle müvekkilinin borcunun olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile davacı tarafın..... yılları arasında ticari ilişkisinin bulunduğunu, müvekkilinin davacıdan araç alım satımları, taşınmaz alım satımlarından, inşaat yapımından kaynaklı sermaye ve yapılan ortaklıktan kaynaklı alacaklarının bulunduğunu, aralarında sorun çıkması üzerine..... yılında karşılıklı hesaplaşmaya oturduklarını, müvekkilinin 340.000,00.TL alacaklı olduğu hususunda mutabakata vardıklarını, davacı tarafından Adana Pozantı Şubesi'ne ait ...... çek numaralı ..... tarihli ve 250.000,00.TL bedelli çek, ...
@@ -55,6 +57,8 @@ Kambiyo senetlerine dayanan menfi tespit davalarında kural olarak davacı taraf
 
 ## İstanbul BAM 13. HD 2021/270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633591900)
+
 Davaya konu 04/08/2014 tanzim, 30/12/2014 vade tarihli 100.000,00-USD bedelli senede ilişkin delil olarak dosyaya sunulan ... Bankası'na ait 11/07/2017 tarihli dekont örneğinin incelenmesinde 115.000,00-TL'nin 30/12/2014 vade tarihli 100.000,00-USD bedelli senede istinaden ödendiğinde dair açıklama içerdiği görülmüş olup, dosya kapsamına, mevcut delil durumuna göre bu ödemenin anılan senede ilişkin olduğu ve mahsubunun gerektiği kabul edilmiştir. Bu durumda davacının senet bedelinden kalan kısım yönünden borçlu olmadığını yazılı deliller ile kanıtlaması gerekmekte olup, bu hususta dosyaya yazılı delil sunmamıştır. Bu nedenle yemin teklif etme hakkı hatırlatılmıştır. Davacı taraf yemin teklifinde bulunmayacağını beyan etmiştir. Yukarıda özetlenen bilirkişi raporundan mahsup işlemi ile davacının davaya konu 04/08/2014 tanzim, 30/12/2014 vade tarihli 100.000,00-USD bedelli senet yönünden davalıya 48.954,92-USD borçlu olmadığı anlaşılmakla anılan senet yönünden davanın kısmen kabulüne dair aşağıdaki şekilde karar vermek gerektiği kanaatine varılmıştır.
 İİK'nun 72/5 maddesi hükmüne göre menfi tespit davasının borçlu lehine sonuçlanması halinde davalı alacaklının tazminattan sorumlu tutulabilmesi için borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötüniyetli yapılması gereklidir. Somut olayda 04/08/2014 tanzim, 30/12/2014 vade tarihli 100.000,00-USD bedelli senet yönünden yapılan kısmî ödemeye ilişkin banka dekontu nazara alındığında bu kısım yönünden davalının icra takibine girişmekte kötüniyetli olduğu kabul edilerek davanın kabul edilen kısmı yönünden davacı lehine tazminata karar verilmiştir. İİK 72/4 maddesi hükmüne göre menfi tespit davasının alacaklı lehine sonuçlanması halinde davacı borçlunun tazminattan sorumlu tutulabilmesi için mahkemece İİK 72 maddesi kapsamında verilmiş ve davacı tarafından teminatı yatırılmak sureti ile infaz edilmiş bir tedbir kararının bulunması gerekmektedir. Somut olayda mahkememizin 27/07/2017 tarihli tedbir kararı ile "İstanbul ...
 
@@ -63,6 +67,8 @@ Davaya konu 04/08/2014 tanzim, 30/12/2014 vade tarihli 100.000,00-USD bedelli se
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/1229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615716100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, karine olarak çek bir ödeme aracı olup avans olarak verildiğinin yazılı delillerle iddia edilen tarafından ispat edilmesi gerektiği, alınan bilirkişi raporunda her ne kadar davaya konu çek davacı ticari defterlerinde kayıtlı olsa da davacı defterlerinde çekin kayıtlı olması tek başına dayanak belgelerle doğrulanmadığı takdirde söz konusu çekin avans olarak verildiğini, ispata yeterli olmadığı, tüm dosya kapsamından davacının davalıya çeki avans olarak verdiğini yazılı delillerle ispatlayamadığı, mahkemece verilmiş herhangi bir ihtiyati tedbir bulunmadığından davalı tarafın kötü niyet tazminatı şartlarının oluşmadığı gerekçesiyle ispatlanılamayan davanın reddine karar verilmiştir.
 
@@ -75,6 +81,8 @@ O halde davacının avans iddiasını kanıtlayamadığının kabulü gerekmiş 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı asilin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2020/987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709419800)
 
 Davacı dava dilekçesinde özetle; davalı tarafından Trabzon İcra Müdürlüğünün 2016/32310 Esas sayılı dosyasında aleyhine kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığını, takibe konu çekin taraflar arasındaki ticari ilişki uyarınca verildiğini, çekin verilmesine dayanak yapılan ticari ilişki ve anlaşma doğrultusunda davalının taahhüt ettiği malları teslim etmediğini, bu nedenle çekin bedelsiz kaldığını ileri sürerek takibe konu çek uyarınca davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -92,6 +100,8 @@ O halde mahkemece; davanın çeke dayalı menfi tespit davası olduğu, bu neden
 
 ## İstanbul BAM 14. HD 2020/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601558300)
+
 Menfi tespit davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı alacaklıdadır. Menfi tespit davasında borçlu ya borçlanma iradesinin bulunmadığını ya da borçlanma iradesi bulunmakla birlikte daha sonra ödeme gibi bir nedenle düştüğünü ileri sürebileceği gibi borçlu borcun varlığını inkar da edebilir. Bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşmektedir. Borçlu varlığını kabul ettiği borcun ödeme gibi bir nedenle düştüğünü ileri sürüyorsa, bu durumda doğal olarak ispat yükünün davacı borçludadır. Az yukarıda anlatılanlar ışığında somut olayda icra takibinin iki adet bonoya dayandığı, bonolardan birinin üzerinde nakden ibaresinin bulunduğu, her ne kadar davacı vekili dava dilekçesinde ihdas sebebini talil ederek teminat senedi iddiasına dayanmış olsa da daha sonra davacı asil duruşma sırasında senetlerin davalı yandan almış olduğu borca karşılık kendisi tarafından davalıya verildiğini ikrar etmiştir.
 Bu durumda özetle davacı hisse satın alımı neticesi davalının kendisine borçlandığını ve kendisinin takas mahsup hakkını kullanarak davalının bu borcundan senetler dolayısıyla kendisinin borçlu olduğu miktarın indirilmesi neticesi kalan bakiyenin dava konusunu oluşturduğunu öne sürmektedir. Hiç şüphesiz ki davacı vekilinin bu iddiasını HMK'nın 200 ve devamı maddeleri gereğince yazılı delille ispatlanması gerekmektedir.
 
@@ -100,6 +110,8 @@ Bu durumda özetle davacı hisse satın alımı neticesi davalının kendisine b
 kısmının boş olarak imzalandığına dair belge örneği sunmuştur. Davalının savunmaları ve davacının bedel konusundaki çelişkili beyanları, bu belgeyi tartışmalı hale getirmiştir. Sözleşmede bu haliyle bile, davacının bakiye devir bedeli alacağı kaldığına dair bir kayıt bulunmadığından, davacının ispat yükünü yerine getirdiğinden söz edilemez. Davacının, senetlerle ilgili menfi tespit talebinde, senetlerin hisse devir işlemlerinde teminat olarak verildiğini beyan ettikten sonra, aşamalardaki beyanlarında bu iki senedi, davalıdan aldığı borç para karşılığında verdiğini kabul etmiştir. Bu durumda, davacının bu senetler nedeniyle borçlu olduğu, kendisinin de kabulündedir. Senetlere karşı açılan menfi tespit talebinin kabul edilebilmesi için, davacının dava dilekçesinde ileri sürdüğü takas iddiasına konu bakiye hisse bedeli alacağının bulunduğunu kanıtlaması gerekir. Diğer taraftan, davacının kendisine ait olmaya hisse bedellerini, senetlerden doğan borcuna takas etmesi de hukuken mümkün görülmemektedir. Açıklanan bu gerekçelerle, ilk derece mahkemesinin istinafa konu kararının kaldırılarak, davadaki tüm talepler yönünden davanın reddine karar verilmesi gerektiği kanaatinde olduğumdan …
 
 ## İstanbul BAM 43. HD 2020/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620911100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, menfi tespit davası açan davacının senetteki imzayı inkar etmeyip, bedel dışındaki diğer unsurların sonradan doldurulduğunu, taraflar arasında bir hukuki ilişki bulunmayıp, senedin dava dışı şirkete cari hesaptan olan borcunun teminatı olarak verildiğini ileri sürdüğü, senedin ihdas kısmının boş olduğu, ispat yükünün davacıda olduğu, senedin teminat senedi olduğu konusunda yazılı bir belge ibraz edemediği, cari hesap borcunun 6 ay vadeli olarak ödenmesine ilişkin belgenin imzasız olduğu gibi dava konusu senetle ilgili teminat olarak verildiği yönünde bir ibarenin de olmadığı davacının iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf yoluna başvurulmuştur.
 
@@ -115,6 +127,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 12. HD 2020/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577633300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; imzalanan şirket hisse devri sözleşmesinden kaynaklı ilişki kapsamında davacı tarafça 15 adet çek teminat amaçlı olarak davalılara verilmiş ise de davalıların hisselerini davacıya devretmedikleri, bu sebeple davacı tarafça yapılan feshin haklı sebebe dayandığı ve teminat olarak verilen davaya konu çekten dolayı davalılar ... ile ...'a borçlu olmadığının tesbitine,davalı ...ltd.Şti. yönünden ise davaya konu çekin ... şirketi tarafından ciro edilerek davalıya verildiği, bu davalının davacı ile diğer davalılar arasında imzalanan sözleşmenin tarafı olmadığı,sözleşmedeki şirketin üçüncü kişilere karşı olan borçlarının ödenmesi aşamasında teminat amaçlı verileceği düzenlenmesinin sözleşmenin tarafı olan davalılara ait olacağı, davalı şirketin sözleşmeden haberdar olduğunun davacı tarafça ispat edilemediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -126,6 +140,8 @@ Soyut borç ilişkisi doğuran kambiyo senetlerinde keşideci ,hamile karşı an
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576168500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacının icra takibine konu senedin teminat senedi olduğunu belirtmesine rağmen bu senedin teminat senedi olduğuna ilişkin dosyaya yazılı bir belge sunmadığı, davacı dava dilekçesinde davalıdan borç para aldığını ve icra takibine konu senedi teminat senedi olarak verdiğini belirtmiş ve akabinde aldığı borç para karşılığında borcuna karşılık davacının oğluna 94.000-TL karşılığında taşınmaz sattığını yazılı bir delille ispat edemediği, senede karşı senet ile ispat geçerli olduğundan ve davacının senede karşı yazılı bir belge sunmadığından ispat edilemeyen davanın reddine karar verilmiştir.
 
@@ -140,6 +156,8 @@ Davacı taşınmaz devretmek suretiyle senet bedelini ödendiği iddia etmiş ve
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2019/1517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515202200)
 
 …
 

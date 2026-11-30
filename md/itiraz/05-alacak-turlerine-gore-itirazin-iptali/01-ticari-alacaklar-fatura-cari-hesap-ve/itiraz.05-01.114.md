@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2019/378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492590000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece,davacı yanın dava dosyasına sunmuş olduğu fatura ve irsaliye evraklarının altında teslim alan imzasının bulunduğu, buna göre söz konusu faturaların davalıya teslim edildiği davalı tarafça da kabul edildiği anlaşılmış olup, davanın ispat edildiği gerekçesiyle itirazın iptali ile takibin aynen devamına ve asıl alacağın likit olması nedeniyle davacı lehine icra inkar tazminatı hükmedilmesine karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ kendiliğinden araştırmak zorunda olduğu, davaya konu itirazın iptali davala
 
 ## İstanbul BAM 15. HD 2019/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486650300)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için girişilen icra takibine itirazın iptali, takibin devamı ve icra inkar tazminatının tahsili istemlerine ilişkindir.
 
 …
@@ -55,6 +59,8 @@ HÜKÜM: Gerekçesi açıklandığı üzere;A) 1- Davacı vekilinin istinaf tale
 
 ## İstanbul BAM 14. HD 2019/304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484534600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 20/04/2018 tarihli, 2018/110 Esas - 2018/356 Karar sayılı kararında, "...Uyuşmazlığın Türk Ticaret Kanununda düzenlenen bir hususa ilişkin olması veya davanın ticaret mahkemesinde görüleceğine dair açık bir yasal düzenlemenin bulunması halinde mutlak ticari dava söz konusu olup mahkememizin görev alanı içinde kalacaktır. TTK.4. maddesinde ya da başka bir yasada davanın ticaret mahkemesinde görüleceğine dair bir hüküm yoktur.
 
 …
@@ -66,6 +72,8 @@ KARAR : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.6. madde
 
 ## İstanbul BAM 12. HD 2019/267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479526000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece tensibin 14.nolu bendine ilişkin ara kararı ile davacının ihtiyati haciz ve tedbir talebinin yargılamayı gerektirdiği nedenle reddine karar verilmiştir.
 
 …
@@ -76,6 +84,8 @@ KARAR : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.6. madde
 HÜKÜM: Yukarıda açıklanan nedenlerle,Davacı vekilinin ihtiyati tedbir yönündeki istinaf başvurusunun HMK 'nun 353(1)b-1 ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475353900)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesinin 14/11/2018 tarihli ara kararı ile, faturanın tek başına malın teslim edildiğinin kabulü için yeterli olmadığı, faturalara konu alacağın muaccel olup olmadığı, borçlunun mal kaçırma girişimi içinde olup olmadığı hususunda dosya kapsamında başka bir delilin bulunmadığı, muaccel alacağın varlığı ve miktarının yapılacak yargılamayla belirleneceği gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -90,6 +100,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;İhtiyati haciz isteyen/davacı vekili
 
 ## İstanbul BAM 14. HD 2019/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479075600)
+
 Davacı tarafından davalıya verilen taşıma hizmetinden kaynaklı takibe konu dokuz fatura alacağının tahsili için başlatılan takibe yöneltilen itirazın iptali için dava açıldığı, mahkemece davanın kısmen kabulüne karar verildiği, karara karşı davacı vekilince istinaf başvurusunda bulunulduğu anlaşılmıştır. İstinaf incelemesi HMK'nın 355. maddesi uyarınca istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Davalının üst taşıyıcı davacının ise alt taşıyıcı olup, taşımanın dava dışı fiili taşıyıcı tarafından gerçekleştirildiği, taşıma sonucu taşımaya konu 22 kap malların çalınmak suretiyle eksik teslim edilidiği anlaşılmaktadır. Mahkeme gerekçeli kararında da işaret edildiği üzere, taşımanın tabi olduğu CMR 3. maddesi hükmüne göre, "Bu sözleşmenin uygulanması bakımından taşımacı, çalıştırdığı kişilerin ve taşımanın yapılması için hizmetlerinden yararlandığı diğer kimselerin görevleri sırasında hareket ve ihmallerinden sanki bu hareket ve ihmalleri, kendisi yapmış gibi sorumlu olacaktır." Davacı alt taşıyıcı taşıma işini devrettiği fiili taşıyıcıların yardımcılarının fiillerinden de sorumlu olacaktır.
 Yine CMR 17. maddesi hükmüne göre, taşımacı yükü teslim aldığı andan, teslim edinceye kadar bunların kısmen ve ya tamamen kaybında ve doğacak hasarlardan sorumludur. Somut olayda yükün çalınması yüklü taşıtın şöforü içinde uyusa bile herkese açık yerde, gece bırakılması halinde taşıyıcının sorumlu olacağı, şöförün tırı güvenlikli park alanına çekerek yükün güvenliğini sağlaması gerekirken herkese açık yerde tırın bırakılması ve gerekli tedbirler almadığından dolayı hırsızlık sonucu teslim edilemeyen mallar nedeniyle taşıyıcının ağır kusurlu kabulü ile sonuca gidilmesinde yasaya aykırılık yoktur. Buna göre davacı vekilinin hırsızlık olayı nedeniyle meydana gelen zarardan sorumlu görülmemesi, görülse bile müterafık kusurun düşünülmemesinin yerinde olmadığı yönündeki istinaf nedenleri yerinde değildir. Davacı vekilince takas mahsup talebi yönündün zamanaşımı itirazlarının reddinin yerinde olmadığı ileri sürülmüştür.
 Öncelikle davacı vekilince davalının cevap dilekçesi ile ileri sürdüğü takas mahsup define karşı, cevaba cevap dilekçesi ile zaman aşımı defi ileri sürmediği, daha sonra sunduğu beyan dilekçesi ile zamanaşımı defi ileri sürdüğü, davalının da davacının bu şekilde süresinden sonra ileri sürdüğü zamanaşımı define muvafakat etmediğini belirttiği, davacı yanca bu konuda ıslah dilekçesi de sunulmadığı anlaşıldığından, davacının takas mahsup istemine karşı zaman aşımı defisinin bu nedenle reddi gerekecektir. Kaldı ki mahkemece bilirkişi raporundaki tespitlere dayanarak, hırsızlık sonucu teslim edilemeyen mallar yönünden taşıyıcının ağır kusurlu kabulü nedeniyle CMR 32. maddesi kapsamında takas mahsup talebinin üç yıllık zamanaşımı süresi içinde yapıldığı anlaşıldığından davacı vekilinin bu yöndeki istinaf nedeni de yerinde değildir. Davacı vekilince, davalının takas mahsuba konu alacağının kendilerinin davalıdan olan total alacağı dikkate alınmaksızın değerlendirildiği ileri sürülmüştür. Davacı takibe dayanak gösterdiği faturalardan ötürü alacak iddia ederek dayanak icra takibini başlatmıştır. İtirazın iptali davası takibe bağlı davadır.
@@ -99,6 +111,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. ma
 
 ## İstanbul BAM 15. HD 2019/153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471731000)
+
 Davacı vekili, davalının .. Soho projesinin yüklenicisi olduğunu, müvekkilinin ise 15/03/2013 tarihli sözleşme gereği davalının taşeronu olarak ahşap parke işini üstlendiğini, sözleşmenin 13 ve 14. Maddesi kapsamında iş süresi boyunca 58.996,31 TL'lik %5 nakit teminat kesintisi yapıldığını, işin tamamlandığını ancak geçici kabul konusunda anlaşmaya varılamadığını, ihtarla 10 gün süre verilmesine rağmen ödeme yapılmadığını ve asıl iş sahibi ... firması tarafından kendilerine teminat iadesi yapılmadığından müvekkiline teminat iadesi yapılmayacağının bildirildiğini, SGK'ya müracaat edilerek ilişiksiz belgesi alındığını, İstanbul ...
 
 …
@@ -107,6 +121,8 @@ Maddesi gereğince davacının hakedişlerinden aylık avans kesintileri yanınd
 teminat kesintisinden dolayı davalıdan 17/11/2014 itibariyle 30.186,06 TL asıl ve 208,91 TL faiz olmak üzere toplam 30.394,97 TL alacaklı olduğu belirtilmiştir. Somut olayın incelenmesinde, davacı taşeron tarafından davalıya karşı %5 nakit teminat kesintilerinin tahsili için girişilen icra takibine itirazın iptali, takibin devamı ve icra inkar tazminatının tahsili istenmiş, mahkemece davanın kısmen kabulüne karar verilmiştir. Bilirkişi heyetine yaptırılan inceleme sonucunda dava konusunun aylık hakedişlerden yapılan %5'lik kesintilerin iadesine ilişkin olduğu anlaşılmaktadır. Raporda bu şekilde yapılan kesintilerin miktarının 58.996,28 TL olduğu belirlenmiştir. Taraflar arasında düzenlenen sözleşmenin 13. Maddesinde taşeronun aylık hakedişlerinden sözleşme bedelinin %5'i tutarında nakit teminat kesintisi yapılacağı ve bu kesintilerin geçici kabul sonrasında iade edileceği hükme bağlanmıştır.
 
 ## İstanbul BAM 15. HD 2019/152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471720200)
 
 Davacı vekili, taraflar arasında imzalanan 29/05/2014 tarihli sözleşme ile Atatürk Havalimanı yeni kargo binası soğuk hava tesisinin panel izolasyon işini müvekkilinin üstlendiğini, davalının 12/06/2014 tarihinde alanı panel montajına hazır hale getirmediğini, buna rağmen işi süresinde bitirmek için çaba gösterdiklerini, sahada çalışan diğer ekipler ve personel tarafından müvekkili şirkete ait panellere ve montaj işlerine zarar verildiğini, bu zararın giderimi için taraflar arasında 22/07/2014, 26/08/2014 ve 02/10/2014 tarihli ek sözleşmeler düzenlenip faturalarının davalıya gönderildiğini, müvekkilinin işi eksiksiz olarak bitirerek 29/06/2014 tarihinde davalıya teslim ettiğini, davalı tarafça hakediş hesabı yapılmadığını ve fatura kesilmesinin önlenmeye çalışıldığını, müvekkilince düzenlenen 31/07/2015 tarihli 605.442,48 TL bedelli faturanın iade edildiğini, bakiye 55.168,33 TL alacak için girişilen Bakırköy ...
 
@@ -121,12 +137,16 @@ Bakırköy 4. Asliye Ticaret Mahkemesi'nin 14/07/2017 tarih, 2015/758 Esas, 2017
 
 ## İstanbul BAM 13. HD 2019/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471478800)
+
 Asıl dava itirazın iptali davasıdır. Karşı dava ise bu davaya karşı aynı sebepten açılmış tazminat davasıdır. Her iki dava açısından da uyuşmazlık konusu, davaya yol açan çatma olayında kusurun kimde ve ne oranda olduğu, bu bağlamda davacının doğduğunu öne sürdüğü zararı ve takip konusu alacak tutarlarının yerinde olup olmadığı, davalı-karşı davacı açısından da aynı şekilde uğradığını öne sürdüğü zararın miktarı ile davacı-karşı davalının bundan sorumlu olup olmadığı noktalarındadır. İstinaf açısından uyuşmazlık konusu asıl dava yönünden çatmadaki kusur durumu ve oranı, davacı-karşı davalı ... gemisinin zararı ve zarar hesabının kadri maruf olup olmadığı, karşı davaya yönelik davacı-karşı davalı istinafı açısından ise aynı şekilde karşı davada kabul edilen tutarın oluşa, dosya içeriğine uygun olup olmadığı noktalarındadır. 17/01/2013 tarihinde 02.55 sularında taraf gemiler arasında Ahırkapı önlerinde çatma olayının gerçekleştiği sabittir.
 Olayın nasıl gerçekleştiğine ilişkin her iki geminin konumlarını belirten VTS kayıtları, çatmanın oluş öncesi ve sonrasına ait konuşmaları içeren VTS kayıtları ve buna ilişkin tüm kayıt ve belgeler dosyaya alınmış ve birden fazla bilirkişi incelemesi yaptırılmıştır. 09/02/2015 tarihli bilirkişi raporunda çatma olayında ... gemisi % 90, ... gemisi ise % 10 kusurlu bulunmuştur. Daha sonra alınan 01/02/2016 tarihli rapor ile 18/11/2016 tarihli raporlarda ise olay bölgesine daha sonra gelip demirleyen .. gemisinin kendisinden önce orada bulunan ... gemisindenolay esnasındaki hava durumunu da gözönüne alarak yeterli mesafede demirlemediği, VHF kayıtlarına göre ... gemisinin çatmadan 3 dakika önce ... gemisiyle irtibat kurmaya çalıştığı, yarım saat kadar üzerine sürüklenen gemiyi görmesine rağmen hiçbir manevra yapmadığı böylelikle Uluslararası Denizde Çatışmayı Önleme Tüzüğünün 2 ve 8. no.lu kurallarını ihlal ettiği, ...gemisinin ise olayı algılayacak gözcülük kurallarını ihlal ederek Uluslararası Denizde Çatışmayı Önleme Tüzüğünün 5.
 Maddesini ihlal ettiği ve STCW adlı demir vardiyasına ilişkin hükümlere aykırılık gerekçeleriyle ... gemisinin olayda % 75, ... gemisinin ise % 25 kusurlu olduğu ifade edilmiş ve mahkeme son iki bilirkişi raporunda teyit edilen raporu esas almıştır. 6100 sayılı HMK'nın 198.maddesine göre kanuni istisnalar dışında hakim delilleri serbestçe değerlendirir ve aynı kural dahilinde HMK'nın 282.maddesine göre de hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir. Mahkemenin son iki bilirkişi raporunda yapılan kusur analiz ve değerlendirmesinde vardığı sonuç dosya içeriğine ve sunulan belgelere uygun bulunmuştur. İkinci çözülmesi gereken husus ise her iki tarafın çatma dolayısıyla uğradığı zarar miktarıdır. Gemilerin uğradığı hasara ilişkin olarak ... gemisi üzerinde İstanbul 52. ATM'nin 2013/10 D.İş sayılı dosyasında hasar tespiti yaptırılmış bulunmaktadır. Bunun dışında onarım için yapılan harcamalar ilişkin fatura ve belgeler ile klas survey raporları birlikte değerlendirilmek suretiyle çatmadan dolayı gemiye yapılan masraflar ayrıntılı olarak değerlendirilmiş ve kadri maruf olanlar da mahkemece dikkate alınmıştır.
 Bunun dışında ... gemisinin çatma nedeniyle onarım süresinde maruz kaldığı işletme zararı da bilirkişilerce değerlendirilmiş olup, çatma nedeniyle 13/01/2013 tarihli bağlantı özetinde belgelenen navlun sözleşmesinden yükleme için 17/01/2013 tarihinde Köstence limanında bulunması gerekirken Ahırkapı'da demirlemiş olması karşısında Köstence limanına varış süresi gözönüne alındığında kançello tarihi olarak belirtilen nihai tarihte zaten Köstence limanına varışının mümkün olmadığı, bu itibarla ... gemisinin navlun kaybının oluşan çatma ile ilişkilendirilemeyeceği ayrıntılı olarak raporlarda ve mahkeme kararında tartışılmış olup buna yönelik istinaf nedenleri de yerinde değildir. ...gemisinin çatma nedeniyle uğradığı zararı kanıtlamak üzere sunduğu fatura ve survey hizmet bedeli ile onarım için gerekli süre zarfında oluşan işletme kaybı ayrıntılı olarak bilirkişiler tarafından değerlendirilmiş ve mahkemece de aynı şekilde tartışılarak hüküm kurulmuştur.
 
 ## İstanbul BAM 15. HD 2019/122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469488800)
 
 Davacı vekili, taraflar arasında imzalanan 21/08/2014 tarihli sözleşme ile müvekkilinin Bodrum İş Merkezi Projesi Asansör İşleri kapsamında 2 adet asansör ve 6 adet yürüyen merdiven yapımını üstlendiğini, sözleşme konusu malzemelerin 29/11/2014, 06/12/2014, 13/12/2014 tarihlerinde gümrüğe geldiğini ve hu hususun bildirilmesine rağmen davalı şirketin gümrük ödemesini yapmaması nedeniyle malzemelerin gümrükte beklemesinden kaynaklı olarak 40.000 USD demuraj ve 20.632 USD liman ardiye masraflarının müvekkilince ödendiğini, bu kapsamda 20/04/2015 tarihli 162.621,09 TL bedelli fatura düzenleyerek 22/04/2015 tarihli ihtarla davalıya gönderildiğini, ödenmemesi üzerine İstanbul ... İcra Müdürlüğü'nün .. esas sayılı dosyası ile yapılan icra takibine davalı tarafça itiraz edildiğini, sözleşmenin 8.
 

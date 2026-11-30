@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159410300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; dosyanın incelenmesinde; davacının ödemeyi 11.08.2022 tarihinde yaptığı, davayı ise 31.08.2023 tarihinde açmış olduğu, davanın kanunda belirtilen hak düşürücü sürede açılmadığı gerekçesiyle, davanın reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
 …
@@ -39,6 +41,8 @@ KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınc
 b) "İİK'nun 72.maddesinde düzenlenen istirdat davasının icra hukukuna ilişkin ön koşulu, icra tehdidi altında ilamsız takibe konu borcun ödenmesidir. Somut olayda ise, ilama dayanan takip sözkonusu olup borçlunun, HUMK'nun 443.maddesi ve İİK'nın 36.maddesi hükümlerine göre Yargıtay'dan icranın geri bırakılması-tehiri icra-kararı alarak, ilamın icrasını durdurma imkanı varken bu aşamada ödeme yaptığı anlaşılmaktadır. Dolayısıyla cebri icra tehdidi altında bir ödemenin varlığı ve bu ödemenin geri istenmesi sözkonusu değildir.
 
 ## Ankara BAM 21. HD 2025/930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173389000)
 
 Davalılar cevap dilekçesinde özetle; açılan davayı kabul etmediklerini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -67,6 +71,8 @@ Ancak, hükme esas alınan bilirkişi raporunun uyuşmazlığı çözmeye elveri
 
 ## İstanbul BAM 16. HD 2025/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157740800)
+
 Şubesine ait, ..., ...,... seri nolu 35.000,00-TL, 40.000,00-TL ve 40.000,00-TL bedelli çek borçlarına istinaden iş bu davaya konu 9 adet bononun herhangi bir ihtirazi kayıt olmaksızın davalıya verildiği anlaşılmıştır. ... sayılı dosyasının incelenmesinde; alacaklısının ...Şti., borçlusunun ... olduğu, davaya konu 9 senede istinaden 133.750,00 TL asıl alacak, 96,06 TL takip öncesi faiz, 401,25 TL komisyon olmak üzere toplam 134.247,31 TL üzerinden 13/03/2020 tarihinde kambiyo senetlerine mahsus takip başlatıldığı tespit edilmiştir.İstirdat talebiyle ilgili dosyaya sunulan belge örnekleri incelendiğinde; "MAKBUZ" başlıklı belgede, ... sayılı dosyasına istinaden ...'den 5.000,00 TL elden alındığının yazılı olduğu,06/02/2020 tarihli dekontta ise, ... tarafından davalının vekili ... hesabına ...s sayılı dosyasına ödeme yapıldığı belirtilerek 5.000,00 TL para gönderildiği,22/01/2020 tarihli dekontta ise, ... tarafından davalının vekili ... hesabına ... sayılı dosyasına ödeme yapıldığı belirtilerek 16.000,00 TL para gönderildiği tespit edilmiştir.Davacı tanığı ... talimatla alınan beyanında:
 "Davacı benim yengem olur, yengem kuş kafesi imalatı işiyle uğraşır, kendisine ait olan bir kısım çekleri kaybetmiştir, daha sonra çeklerin iptali için ilgili başvurular yapılmıştır, ödemeden men kararı alındı diye biliyorum ancak bu konuda net bir bilgim yoktur, birgün davalının vekili elinde ihtiyati haciz kararı ile iş yerine geldi, iş yerinde kaba ve tehditvari bir üslupla çeklerin ellerinde olduğunu, çeklerin bedellerinin ödenmesini istedi biz kendilerine mahkeme kararını gösterdik ancak benim işimi bana mı öğretiyorsunuz diyerek bize çıkıştı, sonra iş yerindeki makinaların tespitine geçildi, makinaları ve ihracat ürünlerini götürmek ile tehdit etti, makinaları götürülmesi halinde iflas edeceğimiz korkusuyla davacıya gösterilen bonoları imzaladı, bunun üzerine haciz işlemine son verildi, bonolar bu sebeple imzalanmıştır." şeklinde beyanda bulunmuştur.Davacı tanığı ... beyanında:
 "Eşim kendisine ait olan çekleri kaybetmiştir, çekler boş vaziyette kaybedilmiştir, çeklere ilişkin kayıp başvurusunu kolluğa yaptık dava açılması gerektiğini bilmiyorduk, çekler ile ilgili davalı taraf fiili hacizden önce evimize geldi çekleri gösterdi, alacaklı olduklarını söyledi, biz kendilerine durumu anlattık, takip işlemlerini durdurmalarını söyledik, benim teminat senedi ve bir miktar nakit vermem karşılığında işlem yapmayacaklarını söylediler ancak yaklaşık 15 gün sonra yeni bir icra takibi ile yeniden iş yerine geldiler, iş yerinde bulanan makineleri ve üretim malzemelerini haciz edip boşaltmakla bizi tehdit ettiler, biz senet verdiğimizi nakit verdiğimizi ayrıca senetlerin kayıp olduğunu belirtmemize ve kolluğa yaptığımız başvuruyu göstermemize rağmen işleme devam ettiler, benden alınan senedin ayrı bir senet olduğunu söylediler, eşimin ayrı bir protokol ve sıralı senet yapması durumunda işlemleri durduracakları söylediler, hatta davalı vekili müvekkiline ait kamyonu ve 5-6 tane işçiyi getirip iş yerindeki malları alacağına ilişkin telefon görüşmesi yaptı, bizde malların gitmemesi ve kaporalarını aldığımız siparişlerin yetişmesi için taleplerini kabul etmek zorunda
@@ -87,6 +93,8 @@ Ankara 9. Asliye Ticaret Mahkemesinin 23.01.2024 gün ve 2021/455 Esas -2024/56 
 
 ## Adana BAM 9. HD 2025/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134268400)
+
 Yerel mahkemece verilen karar ile; " ibranamenin iki taraflı bir sözleşme olduğu, dosyaya sunulan ibranamede ise sadece ...'in imzasının yer aldığı, bununla birlikte ibranamenin mahiyeti itibarı ile alacaklı tarafından borçluya hitaben düzenlenmesi gereken iki taraflı bir sözleşme olduğu, dosyaya sunulan "belgedir" başlıklı tarihsiz belgenin de açıklanan nedenle geçerli bir ibraname olarak kabul edilemeyeceği, davacı vekili tarafından dava değeri olarak 70.665,00.TL talep edilmiş ise de, davalı tarafa 67.400,00.TL ödeme yapıldığı, TBK m.79 gereğince sebepsiz zenginleşenin, zenginleşmenin geri istenmesi sırasında elinden çıkmış olduğunu ispat ettiği kısmın dışında kalanı geri vermekle yükümlü olduğu, dolayısıyla kooperatifin icra müdürlüğünden yapmış olduğu tahsilatın iadesi gerektiği, davanın ticari bir dava olduğu ve davacının ticari faiz talep ettiği anlaşılmakla davanın kısmen kabulü ile kabul edilen değere ödeme tarihinden itibaren avans faizi işletilmesine" şeklinde karar verilmiştir.
 
 …
@@ -102,6 +110,8 @@ Maddesi gereğince, sebepsiz zenginleşmeden doğan talep hakkının, hak sahibi
 
 ## Ankara BAM 31. HD 2025/552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150029400)
+
 Davacı vekili; taraflar arasında11/02/2016 tarihinde Ankara ili sınırları içerisinde bulunan parklar, refüjler, yan bantların yeşil alanları, piknik alanları, rekreasyon alanları, mezarlar, havuzlar ve göletler ile belediyeye ait tesislerin bitkisel , inşaat, tesisat, elektrik bakım ve onarımişi bünyesinde bulunan 2016/67 bölge bitkisel, inşaat, tesisat elektrik bakım ve onarım işi hakkındaki sözleşme aktedildiğini, söz konusu sözleşmenin iş sahibinin dava dışı ...
 
 …
@@ -114,6 +124,8 @@ Somut olay ele alındığında; taraflar arasında akdedilen sözleşmeye konu y
 Dava dışı idarenin davalı ... hakedişinden yaptığı kesintilerin, davacı firmanın sorumluluğunda olduğuna diğer bir anlatımla yersiz ödeme iddiasının davacı firmanın üstlendiği iş kısmından kaynaklandığına veya davacı firma tarafından bir usulsüzlük yapıldığına yönelik somut bir savunma ileri sürülmediği gibi dosya kapsamınca bu yönde somut bir olguya da rastlanılmamıştır. Bu itibarla salt dava dışı idarece yürütülen teftiş süreci nedeniyle davalı tarafından teminatın tutulmasının taraflar arasındaki sözleşmenin bütününe aykırı düşeceği değerlendirilmiştir. Hal böyle olunca davalının savunmasına konu istirdat davasının bekletici mesele yapılması talebi de yerinde olmadığı, taraflar arasındaki sözleşme kapsamında emanet kesintilerinin iadesi koşullarının oluştuğunu, takibin devamı talebinin yerinde olduğu" gerekçesi ile, davanın kabulüne, takibe konu alacağın likit olması nedeniyle davalı aleyhine kabul edilen alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak, davacıya verilmesine karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2025/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133155300)
 
 Davacı vekili dava dilekçesinde özetle; Akyazı İcra Dairesinin 2019/242 E. sayılı dosyası alacaklısına davacı şirketin hiç bir borcu bulunmadığını, alacağın fatura dayandığı iddia edilmiş olmasına rağmen dosyaya herhangi bir fatura ibraz edilmediğini, davalı şirketin o dönemdeki davacı şirket yetkilisiyle birlikte hareket ederek davacı şirketi usulsüzce borçlandırma çabası içine girdiklerini ve davacı şirketin o tarihteki yetkilisinin bu amaçla takibe konu borca itiraz etmeyerek takibin kesinleştirildiğini ve davacı şirketin malların cebri icra yoluyla satıldığını ve bedellerinin davalı tarafından tahsil edildiğini, icra takibine konu yapılan borcun bulunmadığını, borcun varlığını ispat külfetinin davalıya ait olduğunu, davalının taraflar arasında bir ticari ilişkinin varlığını ve bu ilişkiden kaynaklı olarak davacıdan alacaklı olduğunu ispatlaması gerektiğini, belirterek davacının davalıya Akyazı İcra Dairesinin 2019/242 E. sayılı dosyasına konu yapılan borcunun bulunmadığının tespiti ile davalı tarafından cebri icra yoluyla haksız olarak tahsil edilen bedellerin istirdadına karar verilmesini ve kötüniyet tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -130,6 +142,8 @@ Ancak;
 süre nedeniyle reddine karar verilmesi doğru olmadığından hükmün gerekçesi değiştirilmek suretiyle, yeniden hüküm kurulmasına karar vermek gerekmiştir. (Benzer yönde Yargıtay 19. HD'nin 20/02/2020 tarih, 2019/3488 Esas ve 2020/561 Karar sayılı ilamı)
 
 ## Ankara BAM 23. HD 2025/438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138750300)
 
 Davacı şirketin iddialarının kabulünün, davacı ile birlikte teklif veren şirketler arasındaki rekabet şartlarının da etkileneceğini, …
 
@@ -149,14 +163,16 @@ Davalı vekili cevap dilekçesinde özetle; davaya konu olan işlem taşımacıl
 
 …
 
-Mahkemece yapılan yargılama sonucunda, her ne kadar kambiyo senedi üzerindeki kefil kısmında bulunan imzaların davacı borçlu kefil ...'a ait olmadığı tespit edilse de, takibe konu kambiyo senedi üzerinde davacının işyeri kaşesinin olması, davacının kaşesinin kayıp olduğuna dair dosya kapsamında bir beyanının olmaması, takibin asıl borçlu Mehmet Umut Demircan ve kefil Borçlu ... hakkında başlatılması, borçluların takibe ve yapılan hacizlere itiraz etmemeleri takibe konu borcun, fiili olarak yapılan hacizden çok sonra, haciz baskısı altında olmaksızın davacı tarafından kendi isteği ile icra dosyası alacaklısına ödendiğinin anlaşılması , davacının ödeme emrine itiraz,hacizde istihkak iddiası veya borçlu olmadığına ilişkin menfi tespit davasını açma imkanı var iken bu yolların hiçbirini kullanmayıp, dosya borcunu kendi isteği ile ödemesi göz önünde tutulduğunda, davacının aslında her ne kadar imzanın kendisine ait olmadığını iddia etse de, senet borcunu kabul etmiş olduğu, imza inkarının MK 2' deki iyiniyet ve dürüstlük kuralı ile bağdaşmadığı anlaşılmaktadır.Ayrıca davacının icra dosyasında kefil olduğu, kendi isteği ile yaptığı ödemeyi, iç ilişkide ancak senet asıl borçlusu oğlu
-Mehmet Umut Demircan'dan isteyebileceği gerekçesiyle davanın reddine karar verilmiştir.
+Mahkemece yapılan yargılama sonucunda, her ne kadar kambiyo senedi üzerindeki kefil kısmında bulunan imzaların davacı borçlu kefil ...'a ait olmadığı tespit edilse de, takibe konu kambiyo senedi üzerinde davacının işyeri kaşesinin olması, davacının kaşesinin kayıp olduğuna dair dosya kapsamında bir beyanının olmaması, takibin asıl borçlu ... ve kefil Borçlu ... hakkında başlatılması, borçluların takibe ve yapılan hacizlere itiraz etmemeleri takibe konu borcun, fiili olarak yapılan hacizden çok sonra, haciz baskısı altında olmaksızın davacı tarafından kendi isteği ile icra dosyası alacaklısına ödendiğinin anlaşılması , davacının ödeme emrine itiraz,hacizde istihkak iddiası veya borçlu olmadığına ilişkin menfi tespit davasını açma imkanı var iken bu yolların hiçbirini kullanmayıp, dosya borcunu kendi isteği ile ödemesi göz önünde tutulduğunda, davacının aslında her ne kadar imzanın kendisine ait olmadığını iddia etse de, senet borcunu kabul etmiş olduğu, imza inkarının MK 2' deki iyiniyet ve dürüstlük kuralı ile bağdaşmadığı anlaşılmaktadır.Ayrıca davacının icra dosyasında kefil olduğu, kendi isteği ile yaptığı ödemeyi, iç ilişkide ancak senet asıl borçlusu oğlu ...'dan
+isteyebileceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
 
 Somut olay da bu izahata örnek teşkil edecek niteliktedir. Davacının daha baştan itibaren imza inkarı yapmasına bir engel yoktur. Bonoyu imzalayıp imzalamadığı insanların sonradan aklına gelmez. İtiraz süresi kaçmış ve takip kesinleşmiş olsa da menfi tespit davası açılabilir. Elbette elimizdeki dosyada olduğu gibi makul sebeplere binaen ödeme yaptıktan sonra istirdat davası açmak da mümkündür. Ancak fiili haciz esnasında imzaya yönelik bir itiraz dile getirilmemiş, haciz yapılmış ve yediemin olarak davacıya bırakılmıştır. Haciz sırasında davacı sözlü olarak dahi imza inkarında bulunmamıştır. Davacı haciz sırasında muhatap olduğu işlemin farkındadır. Üstelik haciz anında değil, sonradan ve kendi isteği ile, müzayaka kalktıktan sonra ödeme yapmıştır. İhtirazi kayıtla ödeme yapması lehine sonuç doğurmaya yeterli ise de, vakıanın geneline bakıldığında davanın dürüstlük kuralına aykırı bir hak kullanımı mahiyetinde olduğu kabul edilmelidir.
 
 ## Ankara BAM 23. HD 2025/179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118445800)
 
 Davacı vekili; müvekkili ile davalı arasında ilgili kanun ve yönetmelik uyarınca 03.01.2017 tarihli RES Katkı Payı Anlaşması imzalandığını, Enerji ve Tabii Kaynaklar Bakanlığı tarafından Manastır-Esenköy RES'in ilk olarak 13.10.2017 tarihinde geçici kabulünün yapıldığını ve RES Katkı Payı bedelinin faturalanmaya başlandığını, davalı tarafından 2021 yılı RES Katkı Payı bedeline ilişkin 21.01.2022 tarihli 258.549,33 TL (KDV Dahil) bedelli fatura düzenlenerek müvekkiline tebliğ edildiğini, katkı payı bedelinin mevzuat ve Katkı Payı Anlaşması hükümlerine aykırı olarak hesaplanmış olması nedeniyle fatura bedelinin ihtirazi kayıtla ödendiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, fatura bedelinin fazla ödenen KDV dahil 168.951,29 TL'lik kısmının ödeme tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -184,6 +200,8 @@ Bir kimsenin, gerçekte var olmayan bir borç nedeniyle hâlihazırda icra tehdi
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ANTALYA 3. ASLİYE TİCARET MAHKEMESİ'nin 09/09/2021 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 7. HD 2024/2546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096443300)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava, komşuluk hukukuna dayalı olarak davalı tarafça, davacı aleyhine başlatılan ... sayılı icra takip dosyasına cebri icra tehdidi altında ödenen 1.033.698,21 TL'nin avans faizi ile birlikte istirdadına ilişkindir.İhtiyati haciz müessesesi İİK'nin 257. ve devamı maddelerinde düzenlenmiş olup, İİK'nin 257.maddesinde "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacakları ile diğer haklarını ihtiyaten haczettirebileceği, borçlunun muayyen ikametgâhının bulunmaması veya taahhütlerinden kurtulmak maksadı ile mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunması halinde vadesi gelmemiş borçtan dolayı da ihtiyatî haciz istenebileceği", 258.maddesinde "Alacaklının alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecbur olduğu, ihtiyati haciz talebinin reddi halinde alacaklının kanun yoluna başvurabileceği" hükmüne yer verilmiş, 265.maddesinde ise ihtiyati haciz kararına karşı itiraz ve kanun yollarına
 başvuru düzenlenmiştir. İİK’nin 257.maddesinde hem vadesi gelmiş hem de henüz vadesi gelmemiş para alacakları için ihtiyati haciz şartları düzenlenmiştir. Muaccel alacaklar için alacağın vadesinin gelmiş olması ve alacağın rehinle temin edilmemiş olması, müeccel (vadesi gelmemiş) alacaklar yönünden ise, borçlunun belli bir adresinin bulunmaması veya borçlunun taahhütlerinden kurtulmak amacıyla hileli işlemlerde bulunması koşullarının varlığı halinde ihtiyati haciz kararı verilebileceği öngörülmüştür. 2004 sayılı İcra İflas Kanunun 72 maddesi"...Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını istiyebilir. Menfi tesbit ve istirdat davaları, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının yerleşim yeri mahkemesinde de açılabilir.

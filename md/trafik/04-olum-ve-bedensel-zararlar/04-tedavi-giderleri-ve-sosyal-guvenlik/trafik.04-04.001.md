@@ -20,13 +20,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737142900)
+
 28.08.2008 tarihli ve 26981 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Sosyal Sigorta İşlemleri Yönetmeliğinin (Yönetmelik) "Peşin sermaye değeri tabloları" başlıklı 50. maddesinde, "Kurumca, Kanun'un ilgili maddelerinde belirtilen giderlerin, yaş, kesilme veya yeniden bağlanma ya da hak sahipliği nedeniyle sonradan gelir veya aylık bağlanma ihtimalleri ve yüzde beş iskonto oranı dikkate alınarak hesaplanacak tutarı tespit etmek amacıyla peşin sermaye değeri tabloları hazırlanır. Hazırlanan tablolar demografik ve ekonomik değişiklikler nedeniyle Kurumca gerekli görülen hâllerde güncellenir. İlk peşin sermaye değeri, gelir veya aylığın başlangıç tarihinde yürürlükte olan peşin sermaye değeri tablolarına göre belirlenir. Peşin sermaye değeri hesaplamalarıyla ilgili usul ve esaslar Kurumca çıkarılacak tebliğ ile duyurulur" yönünde düzenleme yapılmıştır. Bu Yönetmeliği yürürlükten kaldıran 12.05.2010 tarihli ve 27579 sayılı Resmî Gazete'de yayımlanan Sosyal Sigorta İşlemleri Yönetmeliğinin 46. maddesinde de aynı yönde düzenlemeye yer verilmiştir.
 
 ## Yargıtay HGK 2019/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520386400)
+
 Uyuşmazlığın II numaralı bendinde belirtilen 6111 sayılı Kanun'un yürürlüğe girdiği 25.02.2011 tarihinden önce meydana gelen trafik kazası nedeni ile sigortalıya yapılan tedavi giderlerinden dolayı Güvence Hesabının, Sosyal Güvenlik Kurumu’na karşı sorumluluktan kurtulabilmesi için 6111 sayılı Kanun’un 59. ve Geçici 1. maddelerinde belirtilen tutarları Sosyal Güvenlik Kurumuna aktarmasının zorunlu olup olmadığı noktası yönünden yapılan incelemede;…
 
 ## Yargıtay HGK 2018/1554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470189500)
 
 “Üçüncü bir kişinin kastı nedeniyle malûl veya vazife malûlü olan sigortalıya veya ölümü hâlinde hak sahiplerine, bu Kanun uyarınca bağlanacak aylığın başladığı tarihteki ilk peşin sermaye değerinin yarısı için Kurumca zarara sebep olan üçüncü kişilere rücû edilir.
 
@@ -36,13 +42,19 @@ Sosyal Güvenlik Kurumu tarafından vefat edenin yakınlarına bağlanan aylığ
 
 ## Yargıtay 4. HD 2025/16388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189592800)
+
 2918 sayılı Kanun'un 98 inci maddesinin değişiklikten önceki ve sonraki metinleri karşılaştırıldığında 2918 sayılı Kanun kapsamında trafik kazası nedeni ile oluşan yaralanma sonucu yapılan tedavi giderlerinden sigorta şirketinin sorumluluğunun sınırlandırılmış olduğu anlaşılmaktadır. Buna göre üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedellerinden SGK sorumlu olarak belirlenmiştir. Burada tedavi giderinin oluşan yaralanma ile illiyet bağının bulunması gerektiği ve bu sağlık kurum ve kuruluşları tarafından tedaviye yönelik olarak yapılan sağlık hizmetlerinin kapsamda olduğunu söylemek gerekir. Bunun dışındaki tedavi giderlerinden yani SGK'nın sorumluluğunda olmayan tedavi giderlerinden yine sürücü, işleten ile araç işleticisinin bağlı olduğu teşebbüs sahibi ve bunların sorumluluğunu poliçe kapsamında üstlenen sigorta şirketinin sorumluluğu devam edecektir. Bu kapsamda 6111 sayılı Kanun’un yürürlüğe girdiği 25.02.2011 tarihi itibariyle Kanun kapsamındaki tedavi giderlerinden sorumluluk SGK'ya geçtiğinden bu konudaki tedavi giderlerine yönelik taleplerin de muhatabının SGK olması gerekmektedir.
 
 ## Yargıtay 4. HD 2025/15481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204684100)
+
 Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98. maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden eldeki davada yasal hasmın "Sosyal Güvenlik Kurumu" olması gerekir.
 
 ## Yargıtay 4. HD 2024/8360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115197200)
 
 Şu durumda, ileride yapılacak protez giderleri 2918 sayılı Kanun'un 98 inci maddesinde belirtilen tedavi giderlerinden olmadığından SGK sorumlu olmayıp işleten, sürücü ve trafik sigorta şirketinin sorumluluğunda olmakla davalı ...Ş.’nin bu zarar kaleminden sorumlu olduğu gözetilerek karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
 

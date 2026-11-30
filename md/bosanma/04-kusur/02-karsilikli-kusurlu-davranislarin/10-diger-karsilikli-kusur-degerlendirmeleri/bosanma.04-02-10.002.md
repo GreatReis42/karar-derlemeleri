@@ -98,7 +98,7 @@ Bu husus gözetilmeden, bozmadan sonra davacı-davalı yararına maddi tazminat 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329987400)
 
-Dosya içeriği ve özellikle dinlenen davalı tanığı Haydar Bozdoğan’ın beyanına göre, davacı ...'ün iş yerindeki muhasebeci ile ilişkisi olduğu, davacı kadının bir yıl kadar önce kızının adına bir kafe açtığı, davacının kızının, işletmenin muhasebecisinin, davacı ...'ün sevgilisi olduğunu öğrendiği, öğrendikten sonra dükkanı sattırdığı anlaşılmaktadır. Bu durumda; gerek davacı kadının gerekse davalı kocanın evlilik birliğinin temelinden sarsılmasına neden olan olaylarda eşit kusurlu bulunduğunun kabulü gerekeceğinden, TMK’nın 174. maddesi uyarınca eşit kusurlu eş yararına maddi ve manevi tazminata hükmedilmesine yasal olanak bulunmamaktadır.
+Dosya içeriği ve özellikle dinlenen davalı tanığı ...’ın beyanına göre, davacı ...'ün iş yerindeki muhasebeci ile ilişkisi olduğu, davacı kadının bir yıl kadar önce kızının adına bir kafe açtığı, davacının kızının, işletmenin muhasebecisinin, davacı ...'ün sevgilisi olduğunu öğrendiği, öğrendikten sonra dükkanı sattırdığı anlaşılmaktadır. Bu durumda; gerek davacı kadının gerekse davalı kocanın evlilik birliğinin temelinden sarsılmasına neden olan olaylarda eşit kusurlu bulunduğunun kabulü gerekeceğinden, TMK’nın 174. maddesi uyarınca eşit kusurlu eş yararına maddi ve manevi tazminata hükmedilmesine yasal olanak bulunmamaktadır.
 
 ## Yargıtay HGK 2014/858 K.
 

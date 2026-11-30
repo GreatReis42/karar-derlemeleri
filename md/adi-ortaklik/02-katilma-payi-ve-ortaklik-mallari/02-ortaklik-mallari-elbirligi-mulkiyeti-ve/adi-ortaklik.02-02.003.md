@@ -42,6 +42,8 @@ A.Ş' nin istinaf talebi hakkında HMK 353/1-a-3.-6. Maddeleri uyarınca duruşm
 
 ## Bursa BAM 14. HD 2024/1696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217590000)
+
 Dava, eser sözleşmesinden kaynaklı fatura alacağının tahsili talebi için başlatılan icra takibine vaki itirazın iptali ile icra inkar tazminatının tahsili talebine ilişkindir.
 
 …
@@ -123,8 +125,6 @@ Bilirkişi heyet raporunda ve Mali Müşavir ... tarafından düzenlenen uzman r
 28.01.2021 tarihli teknik bilirkişi raporunda harca esas değer olarak belirlenen 279.259.869,06 TL, kat karşılığı inşaat sözleşmeleri uyarınca davalı adi ortaklığa düşen bağımsız bölümlerin o aşamaya kadar tamamlanmış hâlleri itibariyle değerleri toplamını vermektedir. İnşaat mühendisi, işletme mühendisi ve gayrimenkul değerleme uzmanı tarafından düzenlenen 20.04.2020 tarihli uzman raporunda, inşaat proje maliyetinin 310.335.772,50 TL olduğu belirtilmiştir. Bu maliyete inşaatı yapan davalı ...- ... Adi Ortaklığını oluşturan şirketlerin katlandığı dikkate alındığında, teknik bilirkişi raporundaki harca esas değerden hareketle muvazaa iddiasının kabulü mümkün görülmemiş, açıklanan bu nedenlerle davacılar vekilinin tüm istinaf nedenlerinin reddi gerekmiştir. Davalı ... ve ... İnşaat şirketleri vekilinin istinaf nedenlerinin incelenmesinde: Davalılar vekilinin istinaf başvurusu sadece ihtiyati tedbire yöneliktir. İlk derece mahkemesindeki yargılama sürecinde, dava konusu bir kısım bağımsız bölümler üzerine ihtiyati tedbir konulmuştur. İhtiyati tedbir kararı istinaf denetiminden de geçmiştir.
 
 ## Konya BAM 4. HD 2022/3652 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854676100)
 
 Konya ... Asliye Ticaret Mahkemesince; uyuşmazlığın şirket ortaklığı ilişkisi içinde çözülmesi gerektiğinden bahisle görevsizlik kararı verilmiş ise de; davada tacir olmayan taraflar arasında adi ortaklığın tasfiyesine ve tasfiyeye konu malların tapu iptal tescil ve tahsiline yönelik bir uyuşmazlık söz konusu olduğunu ve TBK 520. Maddesi kapsamında kalan bu uyuşmazlıkta mahkemenin görevli olmayıp, asliye hukuk mahkemesi görevlidir gerekçesiyle karşı görevsizlik kararı vererek, olumsuz görev uyuşmazlığı nedeniyle merci tayini için yargı yerinin belirlenmesi amacıyla dosya dairemize gönderilmiştir.
 

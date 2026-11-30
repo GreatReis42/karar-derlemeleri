@@ -21,8 +21,10 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630572500)
+
 Dr. ... ve sigorta uzmanı ... tarafından düzenlenen 20/09/2016 tarihli heyet raporunda özetle; bronkoskopinin ucunda ışık olan ince bir tüp aracılığıyla doğrudan doğruya soluk borusunu ve büyük hava yollarını görmeye, biyopsi yapmaya, yabancı cisim çıkartmaya, darlıkları genişletip stent koymaya ve hava yollarını yıkayıp temizlemeye olanak sağlayan bir teknik olduğu,Tanı ve tedavi amaçlı olarak iki şekilde yapıldığı, akciğer tümörü düşünülen durumlar (film veya tomografi bulgusuna göre), uzun süre devam eden öksürük, balgamda kan görülmesi, muayene sırasında akciğerin sadece belli bölgesinde hışıltılı solunum sesinin duyulması, nefes borusuna yabancı cisim kaçması, travma ve yaralanmalardan sonra bronş yaralanmasını görmek için tanı amaçlı olarak, hava yollarında biriken ve hastanın atamadığı aşırı ifrazatı temizlemek, hava yollarına kaçan yabancı cisimlerin çıkarılması, nefes borusu ve hava yollarını daraltıp tıkayarak hastanın nefes almasını zorlaştıran iyi veya kötü huylu tümörlerin kesilerek, yakılarak veya dondurularak çıkarılması ve sonrasında yeniden darlık oluşmaması amacı ile stent konması için tedavi amaçlı olarak uygulandığı, Bronş lavajının fileksible bronkoskopi ile
-uygulanan ve çeşitli akciğer hastalıklarının etiyopatogenezine ulaşmak için kullanılan, broşa sıvı verip almaya yarayan bir tanı yöntemi olduğu,Bronkoskopik biopside ucunda ufak bir pens bulunan bükülebilir bir telle görülen hastalıklı bir odaktan ufak bir doku parçası alınarak ve alınan bu doku parçasının laboratuvara gönderilerek mikroskopla tetkik edildiği, elde edilen patolojik bulgunun özellikle akciğer kanserinin teşhisi açısından önem taşıdığı, Davacıya uygulanan bronkoskopi, bronkoskopik lavaj ve bronskopik biyopsi işlemlerinin, sol akciğerdeki nodülün etiyopatogenezini araştırmak üzere tanı amaçlı olarak yapıldığı, poliçede ileri tanı yöntemleri teminatı bulunmadığından poliçe kapsamında olmadığı yönünde görüş ve kanaat sunulmuştur. Göğüs cerrahisi ve sağlık hukuku uzmanı Op. Dr. ... ve sigorta uzmanı Vedat Aykırı tarafından düzenlenen 18/07/2017 tarihli heyet raporunda özetle;
+uygulanan ve çeşitli akciğer hastalıklarının etiyopatogenezine ulaşmak için kullanılan, broşa sıvı verip almaya yarayan bir tanı yöntemi olduğu,Bronkoskopik biopside ucunda ufak bir pens bulunan bükülebilir bir telle görülen hastalıklı bir odaktan ufak bir doku parçası alınarak ve alınan bu doku parçasının laboratuvara gönderilerek mikroskopla tetkik edildiği, elde edilen patolojik bulgunun özellikle akciğer kanserinin teşhisi açısından önem taşıdığı, Davacıya uygulanan bronkoskopi, bronkoskopik lavaj ve bronskopik biyopsi işlemlerinin, sol akciğerdeki nodülün etiyopatogenezini araştırmak üzere tanı amaçlı olarak yapıldığı, poliçede ileri tanı yöntemleri teminatı bulunmadığından poliçe kapsamında olmadığı yönünde görüş ve kanaat sunulmuştur. Göğüs cerrahisi ve sağlık hukuku uzmanı Op. Dr. ... ve sigorta uzmanı ... tarafından düzenlenen 18/07/2017 tarihli heyet raporunda özetle;
 
 Bronkoskopi işlemleri, hem Türk Tabipler Birliği Asgari Ücret Tarifesinde, hem Sosyal Güvenlik Kurumu Sağlık Uygulamaları Tebliğinde, hem de Sağlık Bakanlığı Girişimsel İşlemler Yönergesinin Cerrahi Uygulamalar bölümünde yer alsa da, bu işlemin yapılış amacı ile birlikte değerlendirilmesinin gerektiği, davacıya uygulanan işlemin tanı amaçlı olduğu, Biyopsi işlemi cerrahi bir işlem olmakla birlikte poliçe özel şartları 2.1.2 maddesinde küçük cerrahi işlem şartının "bir cilt kesisi yapılarak uygulanan tedaviler" olarak düzenlendiği, bronkoskopide ise cilt kesisinin olmadığı, Poliçe özel şartları 2.2.2 maddesinde "karaciğer biyopsileri ve lezyonun tamamen çıkartılarak yapılması halinde eksizyonel biyopsiler tarifedeki birimi dikkate alınarak ameliyat veya küçük cerrahi teminatları kapsamında karşılanır" şartı gereğince davacıya uygulanan işlem nodülden parça alınma şeklinde olup lezyonun tamamen çıkartılmamış olması sebebiyle teminat dahilinde olmadığı,Yine poliçe özel şartları 2.2.2 maddesinde "...gastroskopi, sistoskopi, bronkoskopi gibi endoskopik tetkikler (yapılan biyopsi ile gerekli ilaç ve tıbbi malzemeler dahil), ağr tedavileri (yapılan işlemlerin tarifedeki birimi dikkate
 alınmadan) ile ilgili giderler hastanede yatarak veya yatmadan yapılmasına bakılmaksızın ileri tanı yöntemleri ve tıbbi gözlem-tedavi teminatı kapsamında karşılanır" düzenlemesi yer almakla birlikte, davacının imzaladığı poliçede ileri tanı yöntemleri ve tıbbi gözlem-tedavi teminatının bulunmadığından, davalının masraflardan sorumluluğun ve ödeme yükümlülüğünün olmadığı yönünde görüş ve kanaat sunulmuştur.Taraflar arasında düzenlenen poliçede ayakta tedavi teminatı ve ileri tanı yöntemleri ve tıbbi gözlem-tedavi teminatı bulunmamaktadır. Konusunda uzman doktor bilirkişiler tarafından tanzim edilen her iki heyet raporunda da, davacıya uygulanan işlemin tanı amaçlı olduğu tespit edilmiştir.
@@ -37,6 +39,8 @@ ise de poliçede hangi işlemlerin teminat kapsamında olduğu tablo halinde ve 
 
 ## İstanbul BAM 40. HD 2020/4101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626567000)
+
 Dava; davalı hastane ve davalı hastanede görev yapan davalı doktorun özen yükümlülüğüne aykırı davrandığı iddiasıyla açılan maddi ve manevi tazminata istemlerine ilişkindir.
 
 …
@@ -50,6 +54,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... AŞ. vekilini
 
 ## İstanbul BAM 17. HD 2020/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581732700)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma, Adli Tıp Kurumu Raporu ve tüm dosya kapsamına nazaran; ölümün düşmeye bağlı kaza sonucu gerçekleştiği, rizikonun teminat kapsamında olduğundan bahisle davanın kabulü ile 121.000,00 TL'nin 14/09/2015 tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ... , 121.000,00 TL'nin 14/09/2015 tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ... verilmesine karar verilmiştir.
 
 …
@@ -61,6 +67,8 @@ Tıbbi belgelerde; kişinin 18/1/2015 tarihinde merdivenden düştüğü, Tokat 
 Sözleşmede öngörülen rizikolardan herhangi birinin veya bazılarının sigorta teminatı dışında kaldığını ispat yükü sigortacıya aittir”.
 
 ## Konya BAM 3. HD 2020/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713093500)
 
 Davalı ... cevap dilekçesinde özet olarak; Her ne kadar kendisine dava açılmış ise de kazaya ilişkin olarak kendisine atfı kabil bir kusurun bulunmadığını, kendisinin kurallara uygun şekilde park yapmasına rağmen motosiklet sürücüsünün süratli şekilde gelerek kaza yaptığını, kendisinin hiçbir kusurunun bulunmadığını, kazanın oluş şekline göre tutanağın tanzim edilmediğini, mahkemece yeniden keşif yapılmak suretiyle kusur raporu alındıktan sonra kusurunun olmadığının ortaya çıkacağını, istenilen tazminat miktarının çok fahiş olduğunu belirterek; davanın reddine karar verilmesini talep ve beyan etmiştir.
 
@@ -75,6 +83,8 @@ Sigorta şirketinin, işleten ve sürücünün yasadan ve sözleşmeden doğan b
 
 ## İstanbul BAM 19. HD 2020/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561148300)
+
 GEREKÇE :Taraflar arasındaki uyuşmazlık, davacının gemi adamı olarak çalıştığı dönemde gemi seferdeyken geçirdiği rahatsızlık nedeniyle sağ gözünün kapanması ve gözünün görme yetisini kaybetmesi arasında nedensellik bağının bulunup bulunmadığı, davalının söz konusu rahatsızlığın meydana geldiği tarihteki tutum ve davranışları nedeniyle zararın artıp artmadığı, bu nedenle davacının tazminat talebinin yerinde olup olmadığı hususundadır. İlk derece mahkemesince, tarafların sunmuş oldukları deliller, rahatsızlığa ilişkin olay tarihinden önce ve sonraki hastane kayıtları celp edilerek adli tıp kurumundan ve yine itirazlar üzerinden adli tıp genel kurulundan rapor alındığı anlaşılmıştır. İlk derece mahkemesince, " .... açılan davanın davacısının, davalının gemisinde çalıştığı esnasında meydana gelen kaza neticesinde malul kaldığı iddiasına dayalı tazminat ve gemi üzerinde kanuni rehin hakkı tanınmasına ilişkin olduğu, mahkememizce Adli Tıp 3.
 İhtisas Dairesi' nden ve Adli Tıp Genel Kurulundan aldırılan rapor içeriklerine göre, davacıda mevcut arızalarının olay tarihinden (10.06.2009)' den önce kendinde mevcut olduğu cihetle iddia edilen iş kazası ile illiyet kurulamadığının ifade edilmesi karşısında, alanında uzman bilirkişi heyetlerinden alınan raporlara itibar olunarak davacının maluliyetinin olay tarihinden önce de kendisinde bulduğu, iş kazası ile uygun illiyet bağı bulunmadığı..." gerekçesiyle davacının davasının reddine karar verildiği görülmüştür. Tespit edilen uyuşmazlık noktaları ile istinaf sebepleri birlikte incelendiğinde, tazminata esas teşkil eden olayla meydana gelen zarar arasında illiyet bağının kurulması gerekir. Alınan adli tıp raporlarının içeriğinde, açıkça kişide mevcut arazların olay tarihinden önce kendinde mevcut olduğu ve iş kazası ile illiyet kurulamadığı bu nedenle de maluliyet tayinine mahal bulunmadığı belirtilmiştir.
 Dosyada alınan bilirkişi raporları ve toplanan delillere göre çalıştıranın iş yerinde işletme tehlikesine karşı yeterli koruma önlemlerini almak, uygun ve sağlıklı çalışma yeri sağlamakla yükümlü olduğu gibi çalışanın da işi özenle ifa etmek iş sağlığı ve güvenliği konusunda alınan her türlü önleme uymakla yükümlü olduğu sabittir. Davacının tazminata konu ettiği olayla meydana gelen zarar arasında alınan bilirkişi raporları ile illiyet bağı kurulamadığı tespit edildiğinden ilk derece mahkemesince verilen ret kararı yerinde olduğundan davacının istinaf talebinin reddi gerekmiştir. Açıklanan tüm bu nedenlerle aşağıdaki şekilde hüküm tesisi usul ve yasalara uygun görülmüştür.
@@ -82,6 +92,8 @@ Dosyada alınan bilirkişi raporları ve toplanan delillere göre çalıştıran
 HÜKÜM: Yukarıda açıklanan nedenlerle:Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk bakımından incelemeye tabii tutarak yapmış olduğu istinaf incelemesinde; İstinafa konu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından HMK 353/1-b maddesi gereğince istinaf kanun yolu başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/3704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555641700)
 
 Dava, tek taraflı yaralamalı trafik kazasından kaynaklanan sürekli iş göremezlik, geçici iş göremezlik, bakıcı gideri ve tedavi giderlerine yönelik tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -96,6 +108,8 @@ oranında müterafik kusur indirimi yapılması ve bu hususun resen gözetilmesi
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## Konya BAM 3. HD 2019/1061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704668300)
 
 Davacı vekili 12/09/2017 tarihli dilekçesiyle; müvekilinin ... İl Özel İdaresinde yol yapım ve asfalt ekibinde işçi olarak görev yapmakta iken trafik kaza tarihi olan 11/08/2010 günü saat 16:45 sıralarında servis aracı ile çalışmakta olduğu işyerinden Konya'ya dönerken davalılardan ...'ın sevk ve idaresindeki ... plakalı aracın, müvekkilinin sevk ve idaresindeki ... plakalı servis aracına arkadan çarpmak suretiyle meydana gelen kazada müvekkilinin yaralandığını ve aynı servis aracında bulunan 3 kişinin hayatını kaybettiğini, kaza nedeniyle Konya ... Ağır Ceza Mahkemesi'nin 28/12/2010 tarih ve ...
 

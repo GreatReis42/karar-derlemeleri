@@ -65,6 +65,8 @@ Davacı vekili istinaf dilekçesinde özetle; ilk derece mahkemesince davalı ba
 
 ## İstanbul BAM 15. HD 2026/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208326400)
+
 Davalı vekili, davacının sözleşme kapsamında meydana getirdiğini ileri sürdüğü eseri ayıplı ayıplı meydana getirdiğini ve üstelik taahhüt etiği sürelere de uymadığını, davacının üstlendiği edimlerini sözleşmenin özel şartlar saşlıklı 14.2. Maddesi uyarınca 10/12/2012 tarihinde bitirmeyi taahhüt ettiğini, ancak bu tarihte edimlerini yerine getirmediğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -104,6 +106,8 @@ Davalılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğin
 
 ## Ankara BAM 22. HD 2026/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203624900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin tekel dükkanı işlettiğini, şirketin müdürünün ve tek yetkilisinin ... olduğunu, bunun dışında davacı şirket tarafından bir başka kişiye verilen herhangi bir yetkinin bulunmadığını, ...'in 11/01/2023 tarihinde muhatabının ...
 
 …
@@ -138,6 +142,8 @@ Sonuç olarak ... plaka sayılı aracın kayden ve fiilen halen davalıda olduğ
 
 ## İstanbul BAM 3. HD 2026/342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192975900)
+
 Davacı; davalı ile aralarındaki 01.06.2022 tarihli elektrik enerjisi satış sözleşmesi kapsamında indirimli tarifeden fatura tahakkuk ettirileceğinin kararlaştırıldığını, ancak davalının... ve sözleşmeye kurallarına aykırı fatura düzenlemesi sebebiyle sözleşmenin haklı olarak feshedildiğini, davalının buna rağmen cayma bedeli faturası tahakkuk ettirdiğini , haksız şekilde tahakkuk ettirilen söz konusu fatura açısından borçlu olmadığını iddia ve beyan etmiştir.
 
 Davalı ise, sözleşmede faturalamanın nasıl yapılacağının açıkça belirtildiğini, dolayısıyla... tarifeleri üzerinden faturalandırma yapmak gibi bir zorunlulukları olmadığını, cayma bedeli faturasının da sözleşmede belirlenen usulle tahakkuk ettirilmiş bir fatura olduğunu savunmuştur.
@@ -157,6 +163,8 @@ Maddesi uyarınca yeni dava dilekçesini dosyaya sunması için 1 haftalık kesi
 
 ## İzmir BAM 21. HD 2026/255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201522700)
+
 78.596,83-70.227,28=8.369,55 TL'lik bölümünden borçlu olmadığı, 70.227,28 TL üzerinden 19 gün ve %13,75 oranında temerrüt faizi ile yapılan hesaplama sonucu 529,11 TL işlemiş faiz miktarından sorumlu olduğu, davacıdan 309,28 TL fazladan işlemiş faiz talep edildiği, icra dosyasında 18.10.2023 tarihinde tahsilat yapılması üzerine davanın istirdat davasına dönüştüğü ayrıca haksız fiilden kaynaklanan bu olay nedeni ile KDV Kanunun 24/c maddesi gereğince haksız fiilden kaynaklanan faiz alacağına faiz uygulanması mümkün olamayacağından KDV'den de sorumlu tutulmaması gerektiği, İİK 72.maddesi gereği takibin yapılmasında haksız ve kötüniyetli olduğu husususu ispat edilemediğinden davacının kötüniyet tazminat talebinin reddine karar verilmesi gerektiği kanaati ile tüm bu açıklamalar doğrultusunda davanın kısmen kabulüne karar vermek gerekmiştir. " gerekçesiyle, …
 
 …
@@ -164,6 +172,8 @@ Maddesi uyarınca yeni dava dilekçesini dosyaya sunması için 1 haftalık kesi
 Kötüniyet tazminatı istemi istemi yönünden verilen hükme yönelik davalı vekilinin istinaf başvurusunun ise HMK'nin 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193596800)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ile müvekkili davalı arasında düzenlenen senetlerin "sebepten mücerret" kambiyo senetleri olup teminat senedi niteliğinde olmadığını, teminat senedinin unsurlarını taşımadığını, davacı tarafın dava dilekçesinde belirttiği vakıa ve haricen ödeme iddialarının kabul anlamına gelmemek kaydıyla takip konusu senetlerle bir ilgisinin bulunmadığını, iddia edildiği üzere müvekkiline işbu senet borçlarına dair haricen herhangi bir ödeme yapılmadığını, davacı tarafından da işbu dava açılmadan önce icra dosyasına tüm dosya borcunun yatırıldığını, ancak sonrasında kötü niyetli olarak işbu davanın ikame edildiğini savunarak davanın reddine, işbu davanın açılmasında ve borcun ödenmemesinden tamamen kötüniyetli olan davacının İİK md 72/4 uyarınca alacağın %20'sinden az olmamak üzere kötüniyet tazminatına hükmolunmasına karar verilmesini istemiştir …
 
@@ -199,6 +209,8 @@ Davacı vekilinin istinaf talebinin KABULÜ İLE; ... Asliye Ticaret Mahkemesi'n
 
 ## Sakarya BAM 7. HD 2026/136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196092800)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; senede karşı senetle ispat zorunluluğu olduğunu, davacının iddia ettiği hususun tahrifat değil açığa imza olduğunu, davalı hakkında açılan soruşturmanın takipsizlik ile kapatıldığını, ispat yükünün davacıda olduğunu beyan ederek davanın reddine ve tazminata hükmedilmesine, karar verilmesini talep etmiştir.
 
 …
@@ -231,6 +243,8 @@ Davacı vekili, davalı ... Ticaret Ltd Şti'ye sipariş verdiği iplikler için
 
 ## İstanbul BAM 13. HD 2025/2227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188953700)
+
 Davalı vekili cevap dilekçesinde özetle; iş bu dosya ve birleşen 2019/252 Esas sayılı dosyada davaya konulan çeklerin Balıkesir ...
 
 …
@@ -248,6 +262,8 @@ Asıl ve birleşen 2019/252 esas sayılı dosya davacıları ... ..., ... .../bi
 
 ## Sakarya BAM 7. HD 2025/2141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186754800)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirket ile davalı arasındaki ticari ilişkide, davalı şirketin taşımacılığını üstlendiği sözleşmede belirtilen müşterilere personel taşımacılığı hizmeti verdiğini, davalı tarafça Gebze İcra Müdürlüğü'nün 2023/17662 E. sayılı dosyasından 29.11.2022 tarihli ve ... nolu toplam 23.630,11 TL bedelli faturanın takibe konu edildiğini, tal yasal süresi içinde itiraz edilemediğinden takibin kesinleştiğini, davacı şirketin borcu olmadığı halde icra dosyasına ferileri ile beraber toplam 30.132,75 TL ödeme yapıldığını, cebri icra tehdidi altında ödenen bedelin istirdadı için işbu davanın ikame edildiğini, faturanın kendilerine tebliğ edilmediğini, davalı ile 31.12.2022 tarihi itibari ile cari hesap mutabakatı sağlanmış olup, söz konusu borcun bir kısmının davalıya, bir kısmının da Gebze İcra Dairesi 2023/5178 E. sayılı dosyasına ödenerek kapatıldığını, davalıya yapılan ödemelerin dekontların dilekçe ekinde yer aldığını, davalıdan faturaya konu hizmet alınmadığını, davalının söz konusu faturayı hangi müşteri, hangi güzergah ve taşımacılık faaliyetine ilişkin düzenlediği de anlaşılmadığını, faiz taleplerine de itiraz ettiklerini, huzurdaki dava
 açılmadan davalı ile zorunlu arabuluculuk süreci de tamamlanmış olup anlaşma sağlanamadığını, icra dosyasına toplamda 30.132,75 -TL ödeme yapıldığından, izah edilen nedenler ile davacı şirketin icra tehdidi altında ödediği 30.132,75 -TL ödemelerinin, ödeme tarihinden itibaren işleyecek ticari faizi ile istirdadını talep ettiklerini beyan ile yargılama gideri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -262,6 +278,8 @@ Davalı vekili cevap dilekçesinde özetle; davacı şirket, dava dışı DYO Bo
 Borçlu, menfi tespit davası açmamış ve borcu cebri icra tehdidi altında ödemiş ise, ödemiş olduğu paranın kendisine geri verilmesi için alacaklıya karşı İİK’nın 72. maddesinin 7. fıkrasına göre istirdat davası açabilir. Borçlu, istirdat davası sonucunda (lehine) almış olduğu ilamı hemen icraya koyabilir (m. 32). Bunun için, ilamın kesinleşmesi şart değildir; çünkü, ilamın konusu bir para alacağıdır (HUMK m. 443/1; İİK m. 36). Fakat, İİK’nın 72/6. maddesi gereğince istirdat davasına dönüşen menfî tespit davasının (yeni hâli ile istirdat davasının) kabulüne ilişkin ilamda yer alan alacak, ilam kesinleşmeden takip konusu yapılamaz (Kuru, s. 399). Hukuk Genel Kurulunun 11.02.2020 tarihli ve 2018/8-55 E., 2020/130 K. sayılı kararında da bu ilkeler vurgulanmıştır.
 
 ## İstanbul BAM 12. HD 2025/1990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186647100)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; davalının inceleme günü ticari defterlerini sunmadığı, davalının ticari kayıtlarını sunmayarak karşı tarafın iddiasını kayıtları üzerinde teyit etme imkanı tanımadığı, davalının davacıya teslimini gösteren sevk irsaliyesi veya tesellüm belgelerini de dosyaya sunmadığı, fatura içeriği serumu davacıya teslim ettiğini ispatlayamadığı, davacının kayıtlarına göre davaya konu iki adet çeki avans kabilinde değil davalının düzenlediği 40.039,92-TL bedelli serum faturasına karşılık davalıya verdiği, davalının kestiği faturayı ticari defterlerine kaydettiği, 40,039,92-TL bedelli faturayı 31/12/2020 tarihinde iade ettiği, teslim edilmeyen seruma karşılık verilen çekler nedeniyle davacının davalıya karşı borçlu olmadığı, 25/01/2021 vadeli 6964422 çek numaralı 20.000-TL bedelli çekin davalı tarafından 25/01/2021 tarihinde ödendiği gerekçesiyle davanın kabulüne, davacının davalıya ...
 6964422 nolu 25/01/2021 tarihli 20.000-TL bedelli çek ile ... nolu 25/02/2021 tarihli 20.000-TL bedelli çekler yönüyle borçlu olmadığının tespitine, 25/01/2021 vadeli 6964422 çek numaralı 20.000-TL bedelli çekin davalı tarafından 25/01/2021 tarihinde ödendiği ve istirdat davasına dönüşmesi nedeniyle 20.000-TL'nin ödeme tarihi olan 25/01/2021 tarihinden itibaren işleyecek reeskont faiziyle birlikte davalıdan istirdadına karar verilmiştir.

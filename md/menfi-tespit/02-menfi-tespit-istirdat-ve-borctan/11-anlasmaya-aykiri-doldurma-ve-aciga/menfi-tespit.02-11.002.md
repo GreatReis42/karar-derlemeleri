@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/6697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713764400)
+
 Davacı vekili, davalı ... ile davacının annesine ait dairenin satışı için 26.10.2002 tarihinde sözleşme düzenlendiğini, davalının davacıya 10.000,00 TL ödeme yaptığını, bunun karşılığında davacı tarafından davalıya teminat olmak üzere boş olarak imzaladığı senedi verdiğini, taşınmaz devrinin gerçekleşmediğini, davalının boş senedi 100.000,00 TL olarak doldurup icra takibi başlattığını ve alacağın diğer davalıya temlik edildiğini, davacının davalıya borcu bulunmadığı gibi takipte istenen faiz ve faiz oranının fahiş olduğunu ileri sürerek, Antalya 4. İcra Müdürlüğünün 2016/3290 Esas sayılı dosyasına konu senet ve işlemiş faiz miktarı ve işleyecek faiz oranı ile ilgili borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, müvekkilinin takibi davalı ...'dan temlik aldığını, davacının iddiasını yazılı belge ile ispatlaması gerektiğini, müvekkilinin davacının dava dilekçesi ile ikrar ettiği ödemeleri nedeniyle sebepsiz zenginleşmeye dayalı davacı aleyhine Antalya 11. İcra Müdürlüğü'nün 2011/4018 Esas sayılı dosyası ile takip başlatıldığını, davacı tarafından itiraz edilmesi üzerine takibin durduğunu belirterek haksız açılan davanın reddini talep etmiştir.
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 
 ## Yargıtay 11. HD 2020/5681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626658000)
+
 Davacı vekili, davalının davacı aleyhine iki adet bonoya dayalı takip yaptığını, takip dayanağı bonoların vade haneleri açık olarak, davalı Efe Medikal ... Ltd.Şti. emrine tanzim edildiğini, bononun, davalı şirketin kredi borcuna istinaden teminat amaçlı olarak davalı bankaya teslim edildiğini, davacının lehtar davalı şirkete borcunun olmadığını, teminat senetlerinin boş kısımlarının doldurularak takibe konu edilemeyeceğini ileri sürerek, davacının bonolar nedeniyle borçlu olmadığının tespitini, bonolara dayalı takibin iptalini ve kötü niyet tazminatının davalılardan tahsilini talep ve dava etmiştir.
 
 Davalı banka vekili, davalı Efe Medikal ...Ltd. Şti.’nin davalı bankanın kredi borçlusu, davacının bu kredinin müşterek borçlu müteselsil kefillerinden biri olduğunu, borçlu şirketin kredi borcunun ödnememesi nedeniyle kredi hesabının kat edilerek borçlulara ihtarname gönderildiğini, banka alacağının tahsili için dava ve takip konusu bonoların temlik cirosu ile davalı bankaya verildiğini, bankanın alacağının tahsili için takip başlattığını savunarak davanın reddini ve kötü niyet tazminatının davacıdan tahsilini istemiştir.
@@ -57,6 +61,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2020/727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587904900)
+
 Davalı vekili, davalı banka ile dava dışı ... Takı ve Mücevherat San. ve Tic.
 
 …
@@ -70,6 +76,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2019/3863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515464100)
+
 Davalı vekili, davacıların takip konusu bonoları teminat amaçlı düzenlemediğini, davacılara verilen borca karşılık alındığını, davacılardan ...'ndan alınan senete mukabil kısmi ödeme yapıldığından bu miktar düşürülerek icra takibi başlatıldığını savunarak davanın reddine karar verilmesini istemiştir.
 
 Mahkemece yapılan yargılama ve toplanan delillere göre, davacı ... ile dava dışı (tarafların babası olan) ... arasında düzenlenen 07.05.2012 tarihli "Protokol" başlıklı adi yazılı sözleşmede davalının taraf olmadığı, bu sözleşmeye dayanarak takip konusu bonoların teminat amaçlı düzenlendiğinin ve bedelsiz kaldığının davalıya karşı ileri sürülemeyeceği, davacılar takibe konu senetlerin tanzim tarihi, bedeli ve imzası dışındaki yerlerin sonradan doldurulmasının sahtecilik olduğunu ileri sürmüş ise de, bu şekilde verilen senetlerin sonradan doldurulmasının mümkün olması, senetlerin anlaşmaya aykırı olarak doldurulduğunun iddia ve ispat edilememesi, senetlerin teminat amaçlı verildiği ve bedelsiz kaldığı iddiasını ispatlayamaması karşısında davalının da yemin eda ettiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından istinaf edilmiştir.
@@ -79,6 +87,8 @@ Bölge Adliye Mahkemesince, takibin dayanağını teşkil eden bonoda bulunan "n
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2018/6604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465792500)
 
 Davacı vekili, dava dışı ...'in yine dava dışı ...'e olan borcuna karşılık verdiği 25/07/2007 tanzim, 30/09/2009 vadeli 6.500.-Euro ve 25/07/2007 tanzim, 30/09/2010 vadeli 6.500.- Euro tutarında iki adet bonoyu, davacı ve dava dışı ...'in kefil sıfatıyla imzaladıklarını, iki adet bononun bedelsiz kaldığını, bonoların alacaklısı ... tarafından bonoların gerçek borçlusu ...'e iade edildiğini, bonolar iade edildiği halde, temel ilişki ile hiç ilgisi olmayan davalı adının bonoların lehdar hanesine yazılması suretiyle ... 7. İcra Müdürlüğü’nün 2011/6921 E. sayılı dosyası ile başlatılan takip nedeniyle, davacının, davalıya borçlu olmadığının tespiti ile davalı aleyhine tazminata hükmedilmesine karar verilmesini dava ve talep etmiştir.
 
@@ -94,6 +104,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295799400)
+
 Davacı vekili, davalı tarafından müvekkili aleyhine 85.000 TL bedelli bonodan dolayı icra takibi başlatıldığını, senedin tanzim tarihi, ödeme tarihi, bedel ve borcun doğum nedenini içeren yazıların birbirinden farklı olduğunu ve senet metninde tahribatın açıkça anlaşılacağını, söz konusu senedin beyaza imza sureti ile 2009 yılı Mayıs ayında müvekkili tarafından çalıştığı ...
 
 …
@@ -108,6 +120,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2015/11431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191558600)
+
 Davacı vekili, davalının müvekkilinin eski kayınpederi olduğunu, 2001 yılında aldığı kredinin ödemesinde güçlüğe düştüğünden o dönemde müvekkilinin kredi borcunu davalının ödediğini, buna karşılık davalıya boş senet verildiğini, borcun ödenmesine karşın davalı tarafından senedin iade edilmeyip sonradan doldurulmak suretiyle icra takibine konulduğunu, taraflar arasında 40.000 TL borçlanmayı gerektirecek bir alışveriş olmadığını ileri sürerek takibe konulan senetten dolayı borçlu olmadığının tespitini ve davalının alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında müvekkilinin alacaklı, davacının borçlu olduğu bir senet düzenlendiğini, davalının senede dayanarak takip başlattığını, davacının borcu ödediğine dair belge sunmadığını savunarak davanın reddini istemiştir.
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı yararına hükmün BOZULMASINA 
 
 ## Yargıtay 19. HD 2013/8625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567951600)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; senetlerde tanzim ve vade tarihi ile yetkili mahkeme yerinin kaşe basılmak suretiyle, diğer kısımların ise el yazısı ile doldurulduğu, senetlerde ödeyecek kişi sütununda bulunan telefonlardan 286 85 70 numaralı telefonun 2002 tarihinde kapatılmış olduğu, oysa bu senedin tanzim tarihinin 25/11/2008 tarihine takaddüm ettiği, sayılan hususların senetlerin kambiyo vasfını kaybettirmediği bilinmekle birlikte bunların senet hakkında tereddütleri ortaya koyduğu, ayrıca her iki tarafın da kabulüne göre 2001 yıllarına takaddüm eden bir alacak borç ilişkisinden kaynaklanan senetlerin yenilendiği iddia edilse dahi söz konusu alacağın 2008 yılında düzenlendiği bildirilen senetle istenmesinin hayatın olağan akışına uygun olmadığı, son olarak davalı tarafın tacir olmasına rağmen defter sunmaktan kaçındığı ve HMK'nın 222/5. maddesine göre davacının davasını kanıtlamış olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Takip konusu bonolardan iki tanesinde malen kaydı bulunup birinde ise herhangi bir kayıt yer almamaktadır. Davacı bonoların verilmesine neden olan malların ayıplı olması nedeniyle iade edildiği ve bonoların bedelsiz kaldığı yolundaki iddiasını ispatla mükellef olmakla birlikte bonoların tanzim ve vade tarihleri boş bir şekilde davalıya verildiği ve sonradan davalı tarafından bu tarihlerin anlaşmaya aykırı doldurulduğu iddiasını da yazılı olarak kanıtlaması gerekir. Mahkemece davacının bu iddialarını usulüne uygun delillerle kanıtlayamadığı gözetilmeksizin somut olaya uygun düşmeyen gerekçelerle yazılı şekilde hüküm kurulması doğru görülmemiştir.
@@ -127,6 +143,8 @@ Takip konusu bonolardan iki tanesinde malen kaydı bulunup birinde ise herhangi 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/3113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811059600)
 
 Davacılar vekili, müvekkili ...’ın davalı şirketten toplam 9.107.00.-TL.lik malzeme alıp, boş senet imzalayarak verdiğini, diğer müvekkili ...’ın ise toplam 15.570.50.-TL.lik malzeme alıp, davacı ...’ın kefil olarak imza koyduğu boş senedi davalı şirkete verdiğini, ayrıca davacı ...’in davalı şirkete 15.05.2005 keşide tarihli 7.250.-TL.lik çekin verildiğini ve çekin iade edilmediğini, böylece davacı ...’ın aldığı mal nedeniyle davalıya bakiye 2.360.00.- TL.borcu kaldığını, davacıların toplam borcu 17.935.50.-TL.olmasına rağmen davacı ...’in boş olarak imzaladığı senede 31.000.00.-TL.olarak doldurulup, protesto ettirildiğini, diğer senedin henüz ortaya çıkarılmadığını iddia ederek 31.000.00.-TL.lik senedin 13.065.50.- TL.lik kısmından borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -187,6 +205,8 @@ Usûl ve yasaya uygun İstanbul ... .... Asliye Ticaret Mahkemesi'nin ..../12/20
 
 ## Adana BAM 9. HD 2026/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688900)
+
 Davacı vekili dava dilekçesi ile; Davalının davacıdan herhangi bir alacağı olmadığı halde 77.000,00.TL alacağı olduğu iddiasıyla .... İcra Müdürlüğü’nün ... Esas sayılı dosyasından haksız ve dayanaksız icra takibi başlatıldığını, ....
 
 …
@@ -204,6 +224,8 @@ Karar sayılı ilamı ile esastan ret kararı verildiği ve kararın kesinleşti
 1)-.... Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas ... Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201463600)
 
 Davalı vekili cevap dilekçesinde özetle; davacı-borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, (2022/3878 - Manisa 1. İcra Dairesi - İcra Dosyası) öncelikle dava dilekçesinde belirtilen iddialarının tümünün geçersiz olduğunu, kambiyo senetleri illetten mücerret senetler olduğunu asıl borç ilişkisinden bağımsız bir borcu ifade ettiğini, davaya konu somut olayda imzaların Borçlu-Davacıya ait olduğunu, gerçek bir kambiyo borç ilişkisini içerdiğini, dava dilekçesinde bahsedilen İzmir 17.
 

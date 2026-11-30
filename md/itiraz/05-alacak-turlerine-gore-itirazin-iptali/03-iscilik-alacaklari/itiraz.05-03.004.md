@@ -93,6 +93,8 @@ Açıklanan nedenler ile ilk derece mahkemesinin asıl dava ya ilişkin kararın
 
 ## İstanbul BAM 15. HD 2026/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208323900)
+
 Davalı vekili, taraflar arasında 3 adet yüklenici sözleşmesinin imzalandığını, bu sözleşmelerin tarih ve konularına ilişkin cevap dilekçesinde açıklama yaptıklarını, bu sözleşmelerin 10/A maddesinde teminat kesintisi başlığı ile "aylık hakedişlerden %6 oranında teminat kesintisi yapılıp, işin kesin kabulünü takiben (garanti süresi sonunda) herhangi bir sorun söz konusu olmadığının tespiti ile ödenecektir" denildiğini, yine sözleşmenin 26.maddesinde işçi hakları başlığı altında "yüklenici çalıştırdığı işçilerin gündelik, aylık ve götürü haklarını aynı zamanda ödemeye zorunludur, işçilerin ihbar, kıdem tazminatı, fazla mesai, yıllık ücretli izin, bayram ve genel tatil ücretleri vb Mahalli İş Kanunu'ndan ve meri mevzuattan doğan haklarını yüklenici tediye ile mükelleftir" denildiğini, bu hükümlerden açıkça anlaşılacağı üzere işçilerin ihbar, kıdem tazminatı gibi İş Kanunu'ndan kaynaklanan tüm haklarından yüklenicinin yani davacının sorumlu olduğunu, sözleşmenin 10/A maddesinde de "herhangi bir sorun olmadığında" ödeneceğinin açıkça belirtildiğini, hem müvekkili şirket hemde davacı aleyhine açılmış işçilik alacaklı talepli davalar bulunduğunu, bunun listesinin cevap dilekçesinde
 verildiğini, taraflar arasındaki sözleşme maddeleri uyarınca yapılan teminat kesintisinin, işçilerin ücret ve tazminatlarının ödenmediği yani davalar devam ettiği sürece müvekkilinin uhdesinde tutmakta haklı olduğunu, söz konusu dosyalardan talep edilen alacak miktarı ve faizlerin tutulan teminat miktarından bile fazla olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -133,6 +135,8 @@ Taraflar arasında imzalanan " Özel Güvenlik ve Hizmet Sözleşmesi" kapsamın
 
 ## İstanbul BAM 17. HD 2026/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202347500)
+
 Davalılar cevap dilekçesi sunmamıştır.
 
 …
@@ -146,6 +150,8 @@ Mahkemece; somut olaya bakıldığında dava dışı ...'nun hizmet alımı kaps
 İcra Müdürlüğünün ... nolu icra dosyasındaki toplam 44,98 TL yargılama giderleri işlemiş faizinin 38,75'e denk gelen kısmı olan 17,43 TL sinden davalılardan ... Sistemlerinin sorumlu olduğu, geri kalan %61,25'lik bölüm olan 27,55 TL'den davalılardan ... A.Ş.nin sorumlu olabileceği yönünde görüş bildirilmiştir.
 
 ## İstanbul BAM 17. HD 2026/331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198429000)
 
 Davalı vekili cevap dilekçesinde özetle; davanın tamamen kötü niyetli olarak davacıdan Mahkeme kararı ile olan alacaklarını engellemek için açıldığını, alt ve asıl işveren ilişkisi kurulduğu tarihten itibaren tüm kıdem, ihbar ve tüm işçilik alacaklarının davacı tarafa fatura edildiğini ve ödendiğini, hatta taraflar arasındaki sözleşme fesih olduktan sonra dahi davacıya geçen işçilere yapılan işçilik ödemelerinin hiçbirinin davalıya rücu edilmediğini, buna karşılık davalının davacıdan olan alacağını takip edip mahkeme kararı çıkarınca davacının kötü niyetli olarak tam da davalının alacağı miktarda gerçek olmayan bir alacak iddiası ile ortaya çıktığını, taraflar arasındaki alt işverenlik sözleşmesi ve taraflar arasındaki uygulamalar/teamüller gereğince davalının işçilik alacaklarından sorumlu olmadığını, taraflar arasındaki sözleşmede feshe bağlı işçi alacaklarından davalının sorumlu olacağına dair bir maddenin bulunmadığını, davalının hem alt işveren olduğu dönemde hem de alt işverenlik sözleşmesinin sona ermesinden sonra işten ayrılan tüm işçilerin kıdem, ihbar ve feshe bağlı alacakların davacı asıl işverence ödendiğini, işçilerin sözleşmenin başından beri asıl işi yaptıklarını ve
 asıl işveren olan davacının işçisi sayılması gerektiğini, bu nedenle müvekkilinin sorumlu olmayacağının açık olduğunu, davacı vekilinin Kocaeli Asliye Ticaret Mahkemesinin 2016/57 Esas sayılı dosyasına verdiği cevap dilekçesi ve deliller incelendiğinde ödemelerin kendi yükümlülüklerinde olduğunun açıkça ikrar edildiğini, iş akdinin işçiler tarafından değil ikale yolu ile sonlandırıldığını, bu halde müvekkiline yüklenecek bir ödemenin söz konusu olmadığını, işçi tarafından haklı nedenle fesih hakkı bulunmadığını, davacının kendi iradesi ile işçilere yaptığı ödemeyi müvekkilinden talep edemeyeceğini, işçilere zorla imzalatıldığı anlaşılan (tazminatların ödenmesi için zorunlu tutulan) temlik sözleşmesini de kabul etmediklerini, işçi alacağının bu şekilde temlik edilmesinin muvazaalı bir işlem olduğunu, Yargıtay kararlarına göre feshe bağlı alacaklardan son işverenin sorumlu olduğunu, bu nedenle ihbar ve ödenmiş ise kullanılmayan izin haklarından davalının sorumlu olmadığını, kabul anlamına gelmemek üzere bir an müvekkilinin ödenen kıdem tazminatlarından devir tarihindeki ücret üzerinden kendi dönemi ile sorumlu olduğu düşünülse bile Yargıtay'ın yerleşik kararlarına göre davalının
@@ -169,6 +175,8 @@ Tarafların istinaf başvuru taleplerinin KABULÜ ile; Konya .... Asliye Ticaret
 
 ## İstanbul BAM 17. HD 2026/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190564900)
+
 Davalı müflis... San.
 
 …
@@ -189,6 +197,8 @@ Açıklanan nedenlerle; ilk derece mahkemesi kararı esas ve usul yönünden huk
 
 ## Adana BAM 9. HD 2025/1864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175169600)
+
 Davacı ... Nakliyat Petrol Sanayi ve Ticaret Anonim Şirketi vekili Av. ... 2013/110 Esas sayılı dosyasına sunmuş olduğu dava dilekçesinde özetle; davacı şirket alacağının tahsili için ....
 
 …
@@ -201,6 +211,8 @@ Yukarıdaki açıklamalar ışığında yapılan değerlendirmede, taraflar aras
 alacaklarından ödemeler yapıldığı, buna göre davalının anılan sözleşme hükümlerine göre davacının hakediş alacağı talebine karşı ödemezlik def'ini kullanma hakkının bulunduğu anlaşıldığından, ilk derece mahkemesince yazılı şekilde asıl ve birleşen davaların reddine karar verilmesinin usul ve esas yönünden hukuka uygun olup, asıl ve birleşen davalardaki davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 20. HD 2025/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168305200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamından, taraflar arasındaki akdi ilişkinin inkar edilmediği nazara alınarak TBK 89, ve HMK nın 10. maddelerine göre sözleşmenin ifa yeri Ankara olduğundan davalının yetki itirazının reddedildiği, mali müşavir bilirkişi ...'un 17/02/2025 tarihli raporunda, davacı ...
 

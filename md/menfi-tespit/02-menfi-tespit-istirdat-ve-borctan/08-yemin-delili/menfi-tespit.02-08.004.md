@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017474400)
+
 Davacı vekili dava dilekçesinde; davalı ...’ın Genç Gama Sağlık Hizmetleri Ticaret Ltd. Şti.’ndeki %0,50 oranındaki hissesi ile diğer davalı ...’ın Batıkent Bilgi Sağlık Hizmetleri Tur. İnş. ve Tic.
 
 …
@@ -40,6 +42,8 @@ gerekçesiyle davalı ... ... yönünden cezai şart talebinin reddi gerekirken 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017323000)
 
 Davacılar vekili dava dilekçesinde; müvekkilinin inşaat malzemeleri alım satım işleri ile uğraştığını, davalının ''Bims Blok'' duvar blok üretimi yaptığını, müvekkilinin bir dönem davalının Antalya'da bayiliğini yaparak davalıya ait blokların satışını gerçekleştirdiğini, taraflar arasında varılan 28.05.2004 tarihli anlaşma neticesinde davalıya 01.07.2004 vade- 25.06.2004 (daha sonra 25.07.2004 olarak düzeltilmiştir.) tanzim 25 milyar TL ve 25.08.2004 vade- 01.08.2004 tanzim 25 milyar TL iki adet bono verdiğini, fakat bu mutabakat bazı nedenlerle tam olarak uygulanamadığını, müvekkilin verdiği bono karşılığında 16.056,00 TL tutarında mal teslim alabildiğini, bu tutarda mal bedeli karşılığında müşterilerden aldığı 4 adet çeki davalıya verdiğini, bu çeklerin davalı tarafından tahsil edildiğini, bonoların bedelsiz kaldığını, bu iki bonodan dolayı borcu olmadığını, davalının bu bonoları iade etmediğini, bunları takip konusu yaptığını belirterek müvekkilin iki adet bonodan dolayı borçlu olmadığının tespitine, bonoların iptaline, icra takiplerinin iptaline, %40 icra inkar tazminatına hükmedilmesini, cevaba cevap dilekçesi ile de ihtiyati tedbir talebinin kabul edilmemesi sebebiyle
 davalının dava konusu bonolar nedeniyle müvekkilinden icra yoluyla tahsil ettiği 7.277,91 YTL'nin 16.11.2007 tarihinden ve 45.912,09 YTL'nin 12.11.2007 tarihinden itibaren işlemiş avans faizi ile istirdatına da karar verilmesini talep etmiştir.
@@ -62,6 +66,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2014/5786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97283300)
+
 Dava, davacı kiracı ve davacı kefil tarafından açılmış, davalı kiraya verenin kiracı ve kefile karşı kira alacağının tahsili için başlattığı icra takibinde borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -78,6 +84,8 @@ SONUÇ:Yukarıda (2), (3) nolu bentlerde açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 6. HD 2014/3965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97397500)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -93,6 +101,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2013/8733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568098400)
+
 Mahkemece, toplanan delillere göre davacının yemin deliline dayandığı, davalı vekilinin yemin teklifini kabul ettiği, yemin davetiyesinin davalı asile çıkarılması gerektiği, ancak davalı asilin yurt dışında olduğu beyan edildiğinden davalı vekiline davalıyı duruşmada hazır etmesi için süre verildiği, davalının duruşmada hazır edilmediği, devam eden duruşmadan bir gün önce davalı vekilinin verdiği dilekçesinde yemin için usulüne uygun işlem yapılmadığını öne sürdüğü, duruşmada ise davalı asili hazır ederek yemin yaptırılmasını talep ettiği, davalı vekilinin bu davranışının TMK 2. maddesinde öngörülen iyiniyet kuralına açıkça aykırılık teşkil ettiği, TMK 2/2 maddesine göre davalının yeminden kaçınmış ve davacıdan alacaklı olmadığını ikrar etmiş sayıldığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Menfi tespit davasını açan davacı iddiasını başka delillerle kanıtlayamadığından 12.10.2011 tarihinde duruşmada yemin teklifinde bulunmuştur. Yemin teklif edilen kimse duruşmada hazır bulunmadığı takdirde kendisine yemin için bir davetiye çıkarılır. Yemin teklif edilen tarihte yürürlükte bulunan 1086 sayılı HUMK.nun 337.maddesine göre yemin için çağrılacak kimseye geçerli bir özürü olmaksızın yemin için tayin edilen günde gelmediği takdirde, yeminden kaçınmış ve yemin edeceği vakıaların sabit olmuş sayılacağına karar verileceği, çıkarılacak davetiyede yazılmak suretiyle bildirilir. Mahkemece yemin teklif edilen davalıya anılan hüküm uyarınca davetiye çıkarılmadan davalı vekilinin müvekkilini yemin etmesi için hazır bulundurmadığı, bu davranışın M.K.nun 2.maddesinde öngörülen iyiniyet kurallarına aykırılık teşkil ettiği gerekçesiyle davanın kabulüne karar verilmesi isabetsiz olup, bozmayı gerektirmiştir.
@@ -100,6 +110,8 @@ Menfi tespit davasını açan davacı iddiasını başka delillerle kanıtlayama
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı lehine BOZULMASINA …
 
 ## Yargıtay 20. HD 2009/7004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897582700)
 
 Davacı ..., davaya konu ...
 

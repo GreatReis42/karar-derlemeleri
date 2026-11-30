@@ -171,7 +171,7 @@ mektupla toplantı sebebi de bildirilmek şartıyla, kat malikleri kurulu her za
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802034600)
 
-İptali istenen 05.06.2011 tarihli kararın alındığı toplantıya çağrı için C2 blok kat maliklerinden ... ve M. Alpan Namlı adına çıkarılan çağrı belgelerinin apartman yönetiminden getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.11.2012 gününde oybirliğiyle karar verildi.
+İptali istenen 05.06.2011 tarihli kararın alındığı toplantıya çağrı için C2 blok kat maliklerinden ... ve M. ... adına çıkarılan çağrı belgelerinin apartman yönetiminden getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.11.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 18. HD 2012/11385 K.
 

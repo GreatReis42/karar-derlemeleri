@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/17731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484024900)
+
 Davalı vekili; davacının faiz talebinin haksız olduğunu, zira müvekkilinin iyiniyetli hamil olduğunu,ayrıca davacı zamanında kendisine tanınan kanun yollarına başvurmadığı için faiz işlemesine kendi kusuruyla neden olduğunu, kaldı ki bahse konu istirdat davasının henüz kesinleşmediğini, her davanın açıldığı tarihteki şartlara göre değerlendirilmesi gerektiğini, davacının o davada faiz talep etmemesi ve fazlaya ilişkin haklarını saklı tutmamasının faiz alacağından zımnen vazgeçtiği anlamına geldiğini savunarak davanın reddini istemiştir.
 
 Mahkemece toplanan delillere göre; davanın menfi tespit ve istirdat davasında istirdadına karar verilen miktarın ödeme tarihinden itibaren işleyecek faizinin davalıdan tahsili istemine ilişkin olduğu, davacının menfi tespit ve istirdat davasında faiz talebinin bulunmadığı, ancak uğranılan zararlara ilişkin dava ve talep haklarının saklı tutulduğu, davanın kabulüne ilişkin kararın kesinleştiği, asıl alacağın ödenmesi için açılan davada faiz isteme hakkı saklı tutulmamış olsa bile daha sonra faiz için ayrı dava açılabileceği, BK'nın 113/2 maddesine göre asıl borç için dava açılması sırasında değil asıl borcun ödenmesi sırasında işlemiş faizleri isteme hakkı saklı tutulmamış ise artık faizin istenemeyeceği, ancak mahkeme kararı kesinleşmeden iş bu dava açıldığından İİK'nın 72/5 maddesi de gözetilerek davacının artık bu hakkını saklı tuttuğu ve faize ilişkin bu davayı açabileceğinin kabul edildiği, ödeme tarihinden itibaren faize hükmedildiği, faiz alacağının hesabında avans faiz oranı uygulandığı, buna göre davacının faiz talebinde haklı olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -32,6 +34,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 6. HD 2013/16243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520781600)
+
 İstirdat davasının, İcra ve İflas Kanunu'nun 72. maddesinin 7. fıkrasında öngörülen, ödeme tarihinden itibaren 1 (bir) yıllık hak düşürücü süre içinde açılması gerekir. Davacı tarafından takibe konu icra dosyasına 11.02.2010 tarihinde ödeme yapılmış, görülmekte olan dava ise bir yıllık hak düşürücü sürenin geçirilmesinden sonra, 05.04.2011 tarihinde açılmıştır. Hal böyle olunca; Yerel Mahkemece, ödeme tarihi itibariyle İcra ve İflas Kanun'unun 72/VII. maddesinde öngörülen bir yıllık hak düşürücü süre geçirildikten sonra açılan davanın reddine karar verilmesi gerekirken, bu husus üzerinde durulmaksızın yazılı şekilde karar verilmesi doğru değildir.
 
 …
@@ -39,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 SONUÇ:Yukarıda (1) ve (2) no'lu bentlerde yazılı nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/10198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533770200)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; aleyhine yürütülen takipte ödeme taahhüdünde bulunan davacının fazla ödeme yaptığı iddiasıyla dosyaya sunduğu dekontların takip borcuyla bir ilgisinin olmadığı, dekontlarda ödemelerin icra takip borcuna mahsuben yapıldığına dair bir açıklamanın yer almadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -49,6 +55,8 @@ Somut olayda davacının istirdatını talep ettiği ödemelerin 2008 yılının
 SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerden dolayı davacı vekilinin sair temyiz itirazlarının reddine, (2) no.lu bentte açıklanan nedenden dolayı hükmün gerekçesi değiştirilerek ve belirtilen gerekçeyle düzeltilerek ONANMASINA …
 
 ## Yargıtay 1. HD 2013/6819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/249242400)
 
 Davacı, kayden paydaş olduğu dava konusu taşınmazlara teminat amacıyla ipotek tesis edildiğini, alacaklı Şükrü'nün ipoteği paraya çevirmek için takip başlattığını, takip sırasında alacağı ....ye temlik etiğini, onun da cebri icra yoluyla taşınmazları satın aldığını, takibe konu 2002/7832 sayılı dosyada alacak miktarınca borçlu olmadığını ileri sürerek, bunun tespiti ile takibin iptalini ve 4, 5, 6, 7, 3 ve 11 parsel sayılı taşınmazlardaki M.Remzi adına kayıtlı 1/2 payın iptali ile adına tescili isteğinde bulunmuştur.
 
@@ -61,6 +69,8 @@ Davanın, istirdat ve tapu iptal tescil davası olduğu, 1 yıllık hak düşür
 Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacının temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/6429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510523300)
 
 Davacı vekili, müvekkilinin davalılardan 1283 sayılı ...
 
@@ -80,6 +90,8 @@ SONUÇ: Yukarıda (...) numaralı bentlerde açıklanan nedenlerle, 1283 sayıl�
 
 ## Yargıtay 6. HD 2013/5855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404279200)
+
 Davada dayanılan ve hükme esas alınan 23.2.2010 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile, sözleşme konusu alan baz istasyonu kurulmak üzere yıllık peşin ödenmek koşulu ile yıllık 15.000 TL + KDV bedelle davacıya kiralanmıştır. Sözleşmenin özel şartlar bölümü 4/e maddesinde, tarafların kira süresinin bitiminden üç ay öncesinden kira sözleşmesini yenilemek istemediklerini noter aracılığı ile açık bir şekilde bildirmedikleri takdirde sözleşmenin aynı şartlarla ve aynı süre için uzamış sayılacağı, 6 / b maddesinde ise kiracının işbu sözleşmeyi üç ay önceden yazılı bildirimde bulunmak şartıyla herhangi bir zamanda hiçbir neden göstermeksizin feshetme hakkına sahip olduğu kararlaştırılmıştır. Bu şartlar geçerli olup tarafları bağlar.
 Sözleşmeyi takiben kiralananda baz istasyonu kurulup faaliyete başlamış iken davacı, kiralananın kendilerine ait olduğundan söz ederek hak iddia ettiği gerekçesi ile 2.12.2010 tarihinde baz istasyonunu sökmüş, ancak sözleşme feshedilmediğinden davalı kiralayan da 23.2.2011 tarihinde başlayan ikinci kira yılı kira parası 17.700 TL'nin işlemiş faizi ile tahsili için davacı hakkında 6.6.2011 tarihinde İzmir 15. İcra Müdürlüğü'nün 2011 / 7002 sayılı dosyasında icra takibi başlatmıştır. Takibe itiraz etmeyen davacı kiracı, talep edilen kira parasını 24.8.2011 tarihinde istirdat hakkı saklı kalmak kaydıyla 21.550 TL olarak icra dosyasına yatırmıştır. Öncesinde de 19.8.2011 keşide ve 22.8.2011 tebliğ tarihli ihtarname ile de sözleşmeyi akdin 6 / b maddesi gereğince feshettiğini bildirmiştir. Henüz icra takibi tarihi itibariyle sözleşme feshedilmediğinden davalı kiralayanın yenilenen kira dönemi kira parasının tahsili için icra takibi yapma hakkı bulunsa da, sözleşmenin 6 / b maddesi kiracı davacıya sözleşmeyi üç ay önceden bildirimde bulunma koşulu ile herhangi bir zamanda feshetme yetkisi tanımaktadır.
 Davacı da, bu yetkisini ikinci kira yılı başladıktan sonra 22.8.2011 tarihinde tebliğ edilen ihtarname ile kullanmıştır. Bu itibarla sözleşme, feshi ihbarın tebliğ tarihi itibariyle sonlandırılmış ise de sözleşme gereği davacının kira parasından sorumluluğu üç ay daha devam edecektir. Başka bir anlatımla, davacı 22.11.2011 tarihine kadar olan kira paralarından sorumludur. Ne var ki hakkında yapılan icra takibi üzerine 23.2.2012 tarihine kadar yıllık kira parasını icra dosyasına ödemiş ve davalı tarafından da 24.10.2011 tarihinde tahsil edilmiş olduğundan, açıklanan durum karşısında 22.11.2011- 23.2.2012 arasındaki süre yönünden davanın kabulü ile anılan süre için fazladan ödenmiş olan kira parasının istirdadına karar verilmesi gerekirken davanın tümden reddedilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
@@ -87,6 +99,8 @@ Davacı da, bu yetkisini ikinci kira yılı başladıktan sonra 22.8.2011 tarihi
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün yukarıda (2 ) No'lu bentte yazılı nedenlerle BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2013/4404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541475000)
 
 Davacı, davalılardan ...' un talebi ile kendisine ait özürlü aracının üzerine mahkeme kararı ile haciz konulduğunu, daha sonra hakkında ilamız icra takibi başlatıldığını ve bu takibin itirazı üzerine durduğunu, itirazın iptali davasının Emirdağ Asliye Hukuk Mahkemesince kabul edildiğini, kendisinin özürlü bir insan olduğunu ve ciddi ... problemlerinin bulunduğunu, aracının haksız ve yasal olmayan bir şekilde haczedilip muhafaza altına alınmasının etkisi ile parayı ödemek zorunda kaldığını ileri sürerek, icra tehdidi altında ödemiş bulunduğu 16.820 TL.nın davalılardan istirdadına karar verilmesini talep etmiştir.
 
@@ -105,6 +119,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/2936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410372600)
+
 Davacı kiraya verenler vekili dava dilekçesinde; Taşınmazın, özel öğretim kurumu olarak kullanılmak üzere davalıya kiraya verildiğini, sözleşmenin 01.11.1999 başlangıç tarihli ve 10 yıl süreli olduğunu, ancak davalının süresinden önce ve sözleşmedeki fesih koşullarına uygun olmayacak şekilde kiralananı tahliye ederek anahtarını 16.10.2008 tarihinde teslim ettiğini, kiralanandaki hasar durumunun ... 1. Sulh Hukuk Mahkemesinin 2008/80 d.iş sayılı dosyası ile tespit ettirdiklerini belirterek, erken tahliye nedeniyle sözleşmenin 10.maddesi kapsamında 10.000 USD cezai şart, 16.350 TL hor kullanma tazminatı ve taşınmazın halen kiraya verilememiş olmasından kaynaklanan 43.750 TL tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -119,6 +135,8 @@ SONUÇ:Yukarıda 2 ve 3 nolu bentlerde yazılı nedenlerle temyiz itirazlarını
 
 ## Yargıtay 7. HD 2013/1217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407212500)
+
 Somut olaya gelince, istirdat talebine konu kaçak elektrik tahakkuk bedeli taksitlendirilmek suretiyle son taksidi 11.01.2008 tarihinde ödenmiştir. Davacı istirdat davasını ise İ.İ.K.'nun 72. maddesinde öngörülen bir yıllık hak düşürücü süre geçtikten sonra 17.04.2009 tarihinde açmış olup, davalı taraf hak düşürücü sürenin geçtiği yönünde itirazda bulunmuştur. İstirdat davası için öngörülen bir yıllık hak düşürücü süre geçtikten sonra açılan davanın reddi gerekirken yazılı şekilde kabul kararı verilmiş olması bozmayı gerektirmiştir.
 
 …
@@ -126,6 +144,8 @@ Somut olaya gelince, istirdat talebine konu kaçak elektrik tahakkuk bedeli taks
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/10487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054594700)
 
 Davacı vekili, dava dilekçesinde, davalı kiracıların açtığı dava neticesinde fazladan kira parası alındığı gerekçesiyle 2400 TL nin kiracılara iadesine hükmedildiğini ancak verilen bu kararın yanlış olduğunu, çünkü kira sözleşmesi arkasında para tahsil edildiğine ilişkin imzanın davacı ...'e ait olmadığını belirterek takipte istenen alacaktan borçlu olmadıklarının tespitini istemiş icra dosyasına paranın ödenmesi üzerine ödenen paranın istirdatını istemiştir. Davalı, takibin kesinleşmiş mahkeme ilamına dayalı olarak yapıldığını belirterek davanın reddini savunmuştur.
 
@@ -138,6 +158,8 @@ Olayımıza gelince: davada dayanılan ve hükme esas alınan 10.10.2007 başlan
 SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/8181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998014700)
 
 Davacı, 2634 sayılı yasa ve 2002/4100 sayılı Bakanlar Kurulu Kararı uyarınca turizmi teşvik belgesi olan kuruluşlara indirimli tarife üzerinden elektrik enerjisi tahakkuk ettirerek aradaki farkı Müsteşarlıktan aldıklarını, ancak davalı Başbakanlık Hazine Müsteşarlığının 15.04.2004 gün ve 28727 sayılı yazıları ile kurum zararlarının bundan böyle Müsteşarlık bünyesinden karşılanmayacağını bildirmesi üzerine dava dışı Çolpan Turizm İnş Tic.Ltd Şti.'ye indirimsiz tarifeden tahakkuk ettirdiği faturalar nedeni ile aleyhlerinde açılan istirdat davasında bu kuruluşa ödemek zorunda kaldığı tutarın davalıdan rücu yolu ile ödetilmesini istemiştir.
 
@@ -153,6 +175,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/6864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588518000)
+
 Dava, reşit olan çocuk için fazladan ödenen iştirak nafakasının istirdatı davasıdır.
 
 İstirdat davası, İcra ve İflas Kanununda düzenlenmiş olmasına rağmen, uyuşmazlığı maddi hukuk bakımından sona erdirme amacına yönelik bir davadır. İstirdat davası normal bir eda davası olup, bununla icra takibi sırasında sebepsiz olarak ödendiği iddia edilen paranın geri verilmesi istenir.İstirdat davasının biri takip hukukuna, diğeri maddi hukuka ilişkin olmak üzere iki şartı vardır. İlk şart, geri verilmesi istenen paranın icra takibi sırasında ödenmiş olmasıdır. İkinci şart ise, maddi hukuk bakımından aslında borçlu olmadığı bir parayı cebri icra tehditi altında ödemek zorunda kalmış olmasıdır (İİK.m.72/Vll).İstirdat davasında önemle vurgulanması gerekli bir husus daha vardır ki, o da; borç olmayan paranın tamamen ödendiği tarihten itibaren 1 yıllık hak düşürücü süre içinde istirdat davasının açılması gerekir (İİK.m.72/Vll). Dolayısıyla, borçlunun parayı doğrudan alacaklıya veya icra dairesine ödediği veya borçlunun haczedilen mallarının satılıp, bedelin icra dairesine ödendiği tarihte 1 yıllık istirdat davası açma süresi başlar. Paranın icra dairesince alacaklıya ödendiği an, 1 yıllık istirdat davası açma süresinin başlaması bakımından önemli değildir.
@@ -161,6 +185,8 @@ Borcun ödenmesi takside bağlanmışsa, 1 yıllık dava açma süresi son taksi
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2012/5918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751100500)
 
 Davacı, davalı tarafından başlatılan icra dosyası kapsamında emekli maaşına haciz konularak haksız şekilde kesinti yapıldığını, haczin yasal olmadığı yönünde şikayette bulunduğunu,şikayet üzerine yapılan yargılama sonucunda icra hukuk mahkemesince şikayetin reddine karar verildiği,hükmün temyiz incelemesinde şikayetin kabulüne ve haczin kaldırılmasına karar verildiğini, hukuka aykırı yapılan kesintilerin iadesine için davalı hakkında icra takibi başlattığını, davalının itirazı neticesinde takibin durduğunu belirterek davalı borçlunun yaptığı itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -178,6 +204,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/17288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040886500)
+
 Davalı vekili, davanın tüketici mahkemesinde açılması gerektiğini, İİK’nun 72/1 maddesi gereğince icra tehdidi altında ödenen paranın istirdadının 1 yıllık süre de istenebileceği ve davanın süresinde açılmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, tüm dosya kapsamına göre, davacının Afyonkarahisar 3. İcra Müdürlüğünün 2005/4950 sayılı dosyasında 18/05/2006 tarihinde 3.600 TL ödeme yaptığı, 15/02/2008 tarihinde açılan davanın İİK’nun 72/1 maddesi gereğince hak düşürücü süre olan 1 yıl içinde açılmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -191,6 +219,8 @@ Dava, mahkemenin 2005/337 esas, 2005/875 karar sayılı davayı kabul kararında
 SONUÇ: Yukarıda, açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/11579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762271500)
 
 Davacı, davalı ile kredi kartı üyelik sözleşmesi imzaladıklarını, sözleşme gereği 2007 yılı içerisinde yıllık üyelik ücreti olarak davalı hesabından 40.00 TL kesinti yapıldığını, davalının Tüketici Sorunları Hakem Heyetine Başvurarak, yapılan kesintinin iadesini istediğini, ... Tüketici Sorunları Hakem Heyetinin 10.3.2010 tarihli kararı ile bu kesintinin davalıya iadesine karar verdiğini, davalı talebinin yasal dayanaktan yoksun olduğu gibi sözleşmeye aykırı olduğunu davalının talep hakkının bir yıllık zaman aşımına uğradığını belirterek Tüketici Sorunları Hakem Heyeti kararının iptalini istemiştir.
 
@@ -206,6 +236,8 @@ SONUÇ: Yargıtay Cumhuriyet Başsavcılığı kanun yararına bozma isteminin k
 
 ## Yargıtay 3. HD 2011/9335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970502500)
+
 Davacı vekili dilekçesi ile; davacı şirket ile davalının ortak bulunduğu şirket arasında, ithal edilen tıp cihazlarının muhafazası hususunda sözleşme yapıldığını, cihazlarda meydana gelebilecek zararlara karşılık, teminat olarak 20.000 TL'lik ve 4000 TL'lik iki adet çekin imzalı ve boş olarak verildiğini; daha sonra, sözleşme ilişkisi sona ermiş olmasına ve davalının ortak olduğu şirketin feshedilmiş olmasına rağmen, davalı tarafından çekler doldurularak icra takibine konulduğunu, yapılan itirazların İcra Tetkik Merciince reddedilmesi nedeniyle de çek bedellerini icra dairesine ödemek zorunda kaldıklarını; davalının, cebri icra tehdidi altında tahsil ettiği parayı iade etmesi gerektiğini iddia ederek; toplam 40.000 TL'nin faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesi ile; zamanaşımı definde bulunmuş, esası bakımından da; müvekkilinin alacağına karşılık iki adet çekin verildiğini savunarak, davanın reddini istemiştir.
@@ -220,6 +252,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 15. HD 2011/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489264400)
+
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davacı şirket tarafından birleşen dosyanın davalısı şirkete yapılan ödeme daha önce başlatılıp uygulanan haciz sonucu haricen yapıldığından, İİK'nın 72. maddesinde yer alan 1 yıllık istirdat davası açma süresinin uygulanmasının mümkün olmamasına, mahkemece BK'nın 62. maddesi uyarınca uyuşmazlığın çözümlenmiş bulunmasına göre temyiz eden birleşen dosyanın davalısı şirketin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
 
 …
@@ -230,6 +264,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle birleşen davanın davalısı
 
 ## Yargıtay 3. HD 2010/18746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970231200)
+
 Davada, ... 1. İcra Müdürlüğünün 2006/641 Esas sayılı ilamlı icraya konu edilen ecrimisil borcunun dosyasına haricen ödenmesinden sonra takibe konu mahkeme kararının bozulması üzerine, görevli mahkemede ecrimisil isteminden feragat edildiği, böylece feragat nedeniyle ecrimisil isteminin reddine karar verildiği; ancak tahsil edilen paranın iade edilmediği, ayrıca 2. bir takip daha yapılarak 2.bir tahsilat daha yapıldığı ileri sürülerek ... 1. İcra Müdürlüğünün 2006/641 E. sayılı doyasında ödenen bedelin (2516 TL) iadesi istenilmiş; mahkemece istem istirdat davası olarak değerlendirilip, hak düşürücü süre '1 yıl) içinde istemde bulunulmadığı ve mükerrer tahsilat bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -237,6 +273,8 @@ Davada, ... 1. İcra Müdürlüğünün 2006/641 Esas sayılı ilamlı icraya ko
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 14. HD 2010/11734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769323000)
 
 Davacı, 36940 ada 9 parsel sayılı taşınmazdaki payının hileli davranışlar ile tapuda devrettiğini belirterek, davalı adına tesis edilen 97/13040 payın tapu kaydının iptali ile adına tescilini, tescil mümkün olmadığı takdirde devredilen payın değerinin faizi ile tahsilini istemiştir.
 

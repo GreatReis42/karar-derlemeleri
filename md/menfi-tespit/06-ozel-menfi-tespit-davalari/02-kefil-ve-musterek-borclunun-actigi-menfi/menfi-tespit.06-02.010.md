@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736067700)
+
 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen Olağanüstü Hal Kapsamında Yürürlüğe Konulan KHK'ler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/8/2016 tarihinden önce başlatılan icra ve iflas takipleri ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğü'ne yöneltilen davalarda mahkemelerce, 15/8/2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5 inci maddesi uyarınca dava şartı yokluğu nedeniyle red kararı verilir Bu kararlar duruşma günü beklenmeksizin dosya üzerinden kesin olarak verilir ve davacılara resen tebliğ edilir. Tarafların yaptığı yargılama giderleri kendi üzerlerinde bırakılır.
 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen Olağanüstü Hal Kapsamında Yürürlüğe Konulan KHK'ler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler veya kapatılma ya da resen terkin üzerine Maliye Bakanlığı ile Vakıflar Genel Müdürlüğü aleyhine 17/8/2016 tarihi dahil bu tarihten sonra açılan davalar ile icra ve iflas takipleri hakkında 670 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesi gereğince dava veya takip şartının bulunmaması nedeniyle davanın reddine veya takibin düşmesine karar verilir." hükmünü içerdiğini, bu madde hükmü gereğince, OHAL kapsamında kapatılan kurum ve kuruluşlara karşı dava açılamayacağı, her ne suretle açılan davalarda dava şartı yokluğu nedeniyle davanın reddine karar verilmesi gerektiği açıkça hüküm altına alındığından, ... A.Ş' ne karşı açılan davanın da dava şartı yokluğu nedeniyle reddine karar verilmesi gerektiğini, 2- Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2017/857 Esas sayılı dosyasında yargılama devam ederken davalı ... Tic.
 
@@ -42,6 +44,8 @@ Mahkemece, ihtiyati haczin kabulüne karar verilmiştir.
 Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde dayanılan deliller ve ileri sürülen istinaf sebepleri dikkate alındığında, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, İİK’nın 265. maddesinde ihtiyati hacze itirazların tahdidi olarak belirtildiği, itirazda belirtilen sebeplerin bu kapsamda olmadığı, esas hakkında açılacak menfi tespit davasının konusunu teşkil edeceği, davacının protokolün tarafı olmadığı, sunulan belgelerden keşideci ile lehtarın tacir olduğunun anlaşıldığı, yetkinin kefilleri de bağlayacağı anlaşıldığından, davalılar vekilinin istinaf başvurusunun HMK’nın 353/1-b/1. maddesine göre esastan reddine karar verilmiştir.
 
 ## Adana BAM 9. HD 2021/1495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709626900)
 
 Mahkemece verilen 31/12/2020 tarihli karar ile; talebin kısmen kabulüne, aleyhine ihtiyati haciz istenen borçlular dilekçeye ekli Genel Kredi ve Teminat Sözleşmeleri ile alacaklıya toplam 24.235.774,65.TL borçlanmış olup, borcun vadesi geçtiği halde borçlular tarafından ödenmediği ve alacağın bir şekilde güvence altına alınması da söz konusu olmadığından, İ.İ.K.’nın 257. ve devamı maddeleri gereğince borçluların borca yetecek orandaki taşınır ve taşınmaz malları ile 3. kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verildiği anlaşılmıştır.
 
@@ -84,6 +88,8 @@ Davalı vekilinin istinaf, davacı vekilinin katılma yoluyla istinaf başvurula
 
 ## İstanbul BAM 13. HD 2021/737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654825400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 05/03/2019 tarih ve 2017/294 Esas - 2019/123 Karar sayılı kararı ile; " ....Tüm dosya ve deliller birlikte değerlendirildiğinde açılan dava takipten sonra açılan menfi tespit davası olup davalı temlik eden banka ile dava dışı takip borçlusu ... Ltd.
 
 …
@@ -96,14 +102,20 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 46. HD 2021/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642950200)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, itirazın iptali davasıdır. Davacı ve davalının dava dışı şirket ... LTD ŞTİ nin ortakları olduğu, dava dışı şirketin ... İkitelli Şubesi ile 07/10/2013 tarihinde 2.000,000,00 TL Genel Kredi Sözleşmesi yaptığı, davacı ve davalının bu kredi sözleşmesini müteselsil kefil sıfatı ile imzaladıkları, davalının şirketin kredi borcundan dolayı yaptığı ödemenin davacı payına düşen kısmı için icra takibi yaptığı, aleyhine icra takibi yapılan ortağın takip alacaklısı ortak aleyhine işbu dosyadaki menfi tespit davasını açtığı anlaşılmaktadır. Hakimler ve Savcılar Kurulu'nun 02/09/2020 tarihli İstanbul Bölge Adliye Mahkemesi iş bölümü kararı'nın ilgili Maddesi gereğince 6102 sy.
 TTK nun m.1521'de kaynaklanan (Ticaret şirketlerinde ortakların veya pay sahiplerinin şirketle veya birbirleriyle şirket ortaklığına veya pay sahipliğinden kaynaklanan davalarda veya şirketin yönetim kurulu üyeleri, yöneticileri, müdürleri, tasfiye memurları yada denetçilerine karşı açılacak davalar ) davalar ile taşıma (kara, hava , deniz ve uluslararası sözleşmeler dahil) ve sigorta hukukundan kaynaklanan alacak davaları yanında İİK m.67ye dayalı itirazın iptali ve İİK m.72 den kaynaklanan borçlu olmadığının tespiti davaları sonucu verilen hüküm ve kararlara ilişkin ilamların istinaf incelemeleri 12, 13, 14 ve 43. Hukuk Dairelerine ait olup istinaf incelemesi yönünden bu daireler görevlidir.Hal böyle olunca HMK 352.madde gereğince dosyanın istinaf incelemesi ya da . Hukuk dairelerine ait olmakla dosyanın görevli daireye gönderilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 44. HD 2021/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646804200)
+
 GEREĞİ DÜŞÜNÜLDÜ: Davanın, dava dışı ... tarafından ... Bankası'ndan kullandırıldığı iddia edilen Genel Kredi sözleşmesini kefil olarak imzaladığından bahisle, aleyhine başlatılan icra takibinden dolayı borçlu olmadığının tespiti davası olduğu tespit edilmiştir. Bölge Adliye Mahkemeleri'nin görevini belirleyen HSK'nın 01/09/2020 tarihinde uygulanmaya başlanan kararında İstanbul Bölge Adliye Mahkemesi 12-13-14-43. Hukuk Daireleri'nin görevini tanımlayan 7. madde (Banka ve Finans Kuruluşlarından kullandırılan genel veya ticari kredi sözleşmelerinden kaynaklanan itirazın iptali ve menfi tespit davaları sonunda verilen hüküm ve kararlar) kapsamında kaldığından, Dairemizin görevsizliğine, dosyanın 12-13-14-43 Hukuk Daireleri'ne gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 14. HD 2021/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644357500)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 12.12.2020 tarihli ek kararında; "İİK'nun 265/1 maddesinde ihtiyati hacze itiraz düzenlenmiş olup, itiraz sebepleri mahkemenin yetkisine, teminata ve ihtiyati haczin sebebine (alacağın asıl borçlu açısından rehinle temin edildiği, muaccel olmadığı, muaccel alacak için İİK 257 md koşullarının oluşmadığı) ilişkin olarak sınırlandırılmıştır.
 
@@ -114,6 +126,8 @@ GEREĞİ DÜŞÜNÜLDÜ: Davanın, dava dışı ... tarafından ... Bankası'nda
 Sunulu belgelerde, kredi borcunun ödenmemesi üzerine, hesabın kat edilerek asıl borçlu şirkete, kredi sözleşmesindeki adresine kat ihtarının gönderildiği, ayrıca aleyhine ihtiyati haciz talep edilen kefillere de kat ihtarının gönderildiği tebliğ mazbata örneğinden anlaşılmaktadır. Buna göre TBK'nın 586. ve İİK'nın 257. maddeleri uyarınca ihtiyati haciz isteminin kabulünde bir isabetsizlik bulunmamaktadır. Dosyaya sunulan genel kredi sözleşmelerindeki kefilin sorumlu olduğu tutarla sınırlı olarak ihtiyati haciz kararı verilmesi karşısında, borçlu vekilince ileri sürülen borca ilişkin iddiaların ihtiyati hacze itiraz nedenlerinden olmadığı, bu tür iddiaların itirazın iptali veya menfi tespit davasında tartışılacağı anlaşılmakla, yerinde görülmeyen tüm istinaf nedenlerinin reddi gerekmiştir. Açıklanan nedenlerle, mahkemenin itirazın reddi kararı ve gerekçesinde bir isabetsizlik bulunmadığından, itiraz eden vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 ve İİK'nın 265/5 maddeleri gereğince reddine dair aşağıdaki şekilde karar verilmesi gerekmiştir.
 
 ## İzmir BAM 11. HD 2021/304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636630800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, 08.10.2020 tarihli gerekçeli ara kararı ile İİK'nın 72/3 maddesi uyarınca icra takibinden sonra aç.ılan menfi tespit davalarında tedbir yoluyla takibin durdurulmayacağı, davanın takipten sonra açıldığı nedenlerine dayanılarak davacı tarafın takibin durdurulmasına yönelik talebi ile taşınmazın satış işleminin tedbiren durdurulması talebinin reddine ancak aynı yasa maddelerine dayanılarak teminat karşılığında icra takip dosyasında icra veznesine yatırılan paranın alacaklıya ödenmemesine karar verilmiştir.
 
@@ -127,6 +141,8 @@ GEREKÇE: Dava, dava dışı 3.kişi ile davalı banka arasında akdedilen genel
 
 ## İstanbul BAM 43. HD 2021/283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642461800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda, somut olayda davacı hakkında İstanbul Anadolu .. .İcra Müdürlüğünün ... esas sayılı icra dosyası ile takip yapıldığı yönünde taraflar arasında bir uyuşmazlık bulunmadığı, davalı tarafça sehven davacı adına takip yapıldığının kabul edildiği, davacının borçlu olmadığının tespitine yönelik menfi tespit davası açmakta hukuki yararının bulunduğu gerekçesiyle davanın kabulüne, icra takibinden dolayı borçlu olmadığının tespitine, yasal şartları oluşmadığından kötüniyet tazminat talebinin reddine karar verilmiştir. Bu karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -138,22 +154,32 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 16. HD 2021/197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627095700)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, davalılar arasındaki parke işinden (eser sözleşmesi) kapsamında teminat senedi olarak verilen senette kefil olarak imzası bulunan davacı tarafından açılan menfi tespit davasıdır. Parke işi eser sözleşmesi kapsamında olduğu için yapılıp yapılmamasının ihtilaf konusu olduğu göz önüne alındığında, temel uyuşmazlığın eser sözleşmesi kapsamında çözümlenmesi gerektiğinden istinaf inceleme görevi dairemize ait olmayıp Hakimler ve Savcılar Kurulu'nun 25/06/2020 tarihli 564 ve 586 sayılı iş bölümü kararı gereğince İstanbul Bölge Adliye Mahkemesi 15.Hukuk Dairesine ait olduğu anlaşılmakla, görevsizliğe ilişkin aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 4. HD 2020/292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577158000)
 
 Dava; davacı adına icra kefilliğinde atılan imzanın sahte olduğu iddiasıyla menfi tespit talebine ilişkin olup, İİK'nın 5. Maddesi kapsamında bir tazminat talebi söz konusu değildir. İlk derece mahkemesince de bu doğrultuda değerlendirme yapılarak dava pasif husumet yokluğundan reddedilmiştir. Buna göre, taraflar arasındaki uyuşmazlığın, kefalet sözleşmesinden kaynaklanan menfi tespit talebine ilişkin olduğu,Yargıtay uygulamasında iş bölümü BAM 18. ve 19. Hukuk Daireleri ile aynı olan Yargıtay 13. Hukuk Dairesince bu davalara ilişkin temyiz incelemesi yapıldığı,daha önce benzer mahiyetteki bir dosyaya Dairemizin 2018/1168 Esası üzerinden 19. H.D.'ye görevsizlik kararı verildiği ve bu dosyanın 19. H.D.'nin 2018/708 Esası üzerinden esastan karara bağlandığı, yine benzer mahiyette başka bir dosyada Dairemizin 2017/1100 Esası üzerinden 18. H.D.'ye karşı görevsizlik verildiği ve bu dosyanın 18.
 H.D.'nin 2017/1518 Esası üzerinden esastan karara bağlandığı anlaşılmaktadır.Hâkimler ve Savcılar Kurulu'nun, İstanbul Bölge Adliye Mahkemesi Hukuk ve Ceza Daireleri arasında yapılan iş bölümüne ilişkin 21/06/2019 gün ve 678 sayılı kararı gereğince, bu tür uyuşmazlıklara ilişkin istinaf başvurularını inceleme görevinin 18. ve 19. Hukuk Dairelerine ait olduğu anlaşıldığından, Dairemizin görevsizliğine ve dosyanın görevli Daireye gönderilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2020/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563513000)
+
 Her ne kadar İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ tarafından verilen 06/02/2019 tarih ve 2017/339 esas 2019/64 karar sayılı karara karşı yapılan istinaf başvurusu üzerine dosya dairemize gönderilmiş ise de;Davanın, gerçek kişi davacı ... tarafından, dava dışı icra memuru ... haciz tutanağında, sahte imzayla kendisini icra kefili olarak gösterdiğinden bahisle Adalet Bakanlığı aleyhine, borçlu bulunmadığının tespiti istemiyle açıldığı,uyuşmazlığın haksız fiilden kaynaklandığı olayın ticari nitelikte olmadığı, Dairemizin ticari nitelikte menfi tespit davalarına bakmakla görevli olduğu gözönüne alınarak, bu tür davalar sonucunda verilen hüküm ve kararların istinaf inceleme görevinin, Hakimler ve Savcılar Kurulu'nun 21.06.2019 tarih ve 678 sayılı iş bölümü kararına göre İstanbul Bölge Adliye Mahkemesi 4.Hukuk Dairesine ait bulunduğu anlaşılmakla, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2020/39 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558896300)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; taraflar arasında ticari alım-satım ilişkisi bulunmaksızın icra takibine bonodan iradesi sakatlanarak hile ile kefil yapıldığı ve bedelsiz olduğu iddiasına iddiasına dayalı olarak İİK 72 maddesi uyarınca borçlu olmadığının tespiti ve tazminat talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi'nin 21/06/2019 tarih ve 678 sayılı kararı ile düzenlenen iş bölümünün 16. Hukuk Dairesi iş bölümü 2/c bendine göre; Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; İİK' nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 16. Hukuk Dairesi' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi' ne gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2019/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559876800)
 
 Dava, genel kredi sözleşmesine dayalı alacağın tahsili için yapılan takipten dolayı borçlu olunmadığının tespiti davasıdır.
 
@@ -165,6 +191,8 @@ Davacı, dava dışı asıl borçlu ile temlik eden alacaklı arasında imzalana
 Hesap kat ihtarında belirtilen alacak miktarı dikkate alınarak ve müteselsil kefil davacı borçlunun kendi temerrüdü, kefalet miktarı, takipte kabul ettiği alacak, kat ihtarından sonra ancak takipten önce yapılan ödemeler dikkate alınarak bilirkişi tarafından takip tarihi itibarıyla tespit edilen miktarda borçtan davacının müteselsil kefil sıfatı ile sorumlu olduğu, bu miktarın üzerinde alacaktan sorumlu olmadığı kanaatine varılmıştır.Bu nedenle davalı alacaklının istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının kaldırılmasına, davaya konu takipte dairemizce alınan bilirkişi raporunda belirlenen miktarda davacı borçlunun, davalıya borçlu olmadığı, alacaklının davacının sorumlu olduğu alacak miktarından fazla miktarda takip yaptığı anlaşılmakla davanın kısmen kabulüne, bilirkişice hesaplanan miktar kadar davacının davalıya takipten dolayı borçlu olmadığının tespitine dair yeniden karar vermek gerektiği sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2019/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529895000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, İ.İ.K.nun 257. ve sonraki ilgili maddelerinde öngörülen koşulların gerçekleştiği gerekçesiyle; 393.160,81- TL alacak miktarı ile sınırlı olmak üzere borçluların; taşınır mallarının, taşınmaz mallarının, üçüncü şahıslardaki hak ve alacaklarının, ihtiyaten haczine, istemde bulunandan nakit ya da kesin ve süresiz banka teminat mektubu şeklinde olmak üzere %15 güvence alınmasına karar verilmiştir.
 
@@ -178,6 +206,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin
 
 ## İstanbul BAM 16. HD 2019/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473472100)
+
 Kefile müracaat koşulların oluşmadığı iddiasıyla davacının davalıya borçlu olmadığının tespiti, ödenmesi halinde ise istirdatına ilişkin davada İstanbul 18. Ticaret Mahkemesi davalının pasif husumet ehliyeti bulunmadığı gerekçesiyle davanın husumet yokluğundan reddine karar vermiştir. Davalı ...’ın dava dışıt .. AŞ ve müteselsil kefil sıfatıyla davacının borçlu olduğu genel kredi sözleşmesini 28/02/2017 tarihinde kat ettiği ve borcun yasal süresi içinde ödenmemesi nedeniyle İstanbul 3 Asliye Ticaret Mahkemesinin 2017//281 D İş numarası ile ihtiyati haciz kararı aldığı, davalı bankanın ... ve ...'dan olan alacağını 08/03/2017 tarihinde ... Yönetim AŞ ye temlik ettiği, ardından devir ve temlik sözleşmesine dayanılarak ... AŞ tarafından İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile davacı aleyhine ilamsız takibe başlandığı, ödeme emrinin .... AŞ tarafından gönderildiği , ödeme emri ile birlikte temliknamenin 09/03/2017 tarihinde davacı ...’ya tebliğ edildiği, davacının 10/03/2017 tarihinde dosya borcunu ödediği ve aynı gün 10/03/2017 tarihinde davayı açtığı dolayısıyla davacının dava açtığı tarihte dava konusu alacağının ...i AŞ ye temlik edildiğini bildiği anlaşılmıştır.
 Alacağın temliki işlemi ile alacak hakkı ve alacakla ilgili her türlü hukuk işlemi yapma yetkisi dava dışı ... A.Ş’ne geçmiş olup temlik eden davalı bankanın alacak üzerinde artık tasarruf hak ve yetkisi kalmamıştır. Eldeki davada Alacağı temlik eden davalı bankanın davada pasif husumet ehliyetinin olmaması gerekçesiyle husumet yokluğundan davanın reddi kararı usul ve yasaya uygun bulunarak davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -186,6 +216,8 @@ Alacağın temliki işlemi ile alacak hakkı ve alacakla ilgili her türlü huku
 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407664900)
 
 TBK 592. Maddesi gereği alacaklının kefilin durumunu ağırlaştırmadan kaçınma yükümlülüğü vardır. Kefil teminatların elden çıkması nispetinde uğradığı zarar ve ziyanı alacaklıdan talep edebileecği gibi ,bu zarar ve ziyanı bir defi olarak da ileri sürebilir. O nispette alacaklıya ödemeden kaçınabilir.Bu yükümlülük çerçevesinde alacaklının sadece belli işlemlerden kaçınmakla kalmayıp bazı müspet eylemlerde de bulunması gerekir. Teminatı saklama bakımından alacaklının bir vekil gibi özen göstermesi gerekir. Somut olayda alacaklının ... Şirketinden aldığı teminat senetleri ile ilgili olarak zamanında ihtiyati haciz talep etmediği,ihtiyati haciz kararını zamanında icraya koymadığı dava dışı şirketin taşınmazlarını kaçırmasına sebebiyet vermek suretiyle kefilin zararına hareket ettiği gerekçesi ile "senet bedelleri tutarında "menfi tespit davası açıldığı menfi tespit davasının itiraza konu edilmeyen davacının istinaf dilekçesinde açıkça beyan ettiği üzere İstanbul ....
 İcra Dairesinin ... esas sayılı dosyasında itiraz etmediği 123.000-TL lik borç için menfi tespit davası açtığı , TBK 592. maddesine göre dava açmakta hukuki yararı bulunduğu gibi takibin kesinleşmesi takip hukuku açısından geçerli olup maddi hukuk açısından davacının davalıya borçlu olduğunu göstermediği, takip kesinleşse bile kesinleşen takibe konu borç yönünden menfi tespit davası açılmasına engel bir durum bulunmadığı, davacının elde ki davayı açmakta hukuki yararı olduğu anlaşılmakla; ilk derece mahkemesinin davanın usulden reddine ilişkin kararında isabet bulunmadığından kararın kaldırılarak iddia ve savunma çerçevesinde davanın taraflarınca gösterilen deliller toplanarak ve davanın esası ilgili olarak yargılama yapılarak sonucuna göre bir karar verilmek üzere dosyanın ilk derece mahkemesine iadesine karar vermek gerekmiştir.

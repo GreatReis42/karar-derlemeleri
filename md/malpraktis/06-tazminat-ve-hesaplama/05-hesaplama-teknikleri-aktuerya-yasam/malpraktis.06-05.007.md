@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150059600)
+
 Davacılar vekili birleşen dosyada dava dilekçesi ile; asıl dosyada talep edilenden bakiye kalan destekten yoksunluk tazminatı alacağı olan davacı ... için 2.461.244,96 TL, davacı ... ... için 205.459,60 TL ve davacı ... için 450,688,42 TL destekten yoksunluk tazminatının İMM klozu kapsamında 20/03/2016 tarihinden itibaren avans faiziyle davalının sıralı sorumluluğu gereği tahsili ile davacılara ödenmesine karar verilmesini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde; birleştirme talebinin dosyaların aynı düzey ve sıfattaki mahkemeler arasında açılmış davalar olmaması sebebiyle reddini, davanın araç sürücüsüne ihbarını, esas yönünden de haksız davanın reddini savunmuştur.
@@ -33,6 +35,8 @@ Sigorta'ya yönelik maddi tazminat davasının reddine karar verilmişse de ilk 
 
 ## Sakarya BAM 3. HD 2025/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126160100)
+
 Davalı vekili cevap dilekçesinde; dava konusu kaza sonrası maluliyeti sebebiyle SGK tarafından 82.473,79 TL peşin sermaye değeri tazminat ödemesi yapıldığını, davanın kabulü anlamına gelmemek kaydıyla mükerrer ödemeye mahal verilmemesi için işbu ödemenin nazara alınmasını talep ettiklerini, maluliyetin tespiti konusunda adli tıp kurumudan rapor alınmasını talep etiklerini, kaza anında müvekkili şirkete sigortalı ... plakalı araç sürücüsünün herhangi bir kusuru bulunmadığını, bu sebeple kusur oranlarının belirlenmesi için Adli Tıp Kurumu Trafik İhtisas Dairesinden rapor alınmasını, sürekli sakatlık tazminatı hesaplaması güncel 2918 sayılı KTK da yer alan kural ve ilkelere göre yapılmasını, TRH 2010 yaşam tablosu ve aktüeryal yöntemin kullanılması gerektiğini, geçici iş göremezlik süresinde geçici iş göremezlik ve bakıcı gideri zararına ilişkin talepleri tedavi gideri kapsamında olup tedavi gideri talepleri trafik sigortası yeni genel şartları gereği teminalı dışı olduğunu, davalı şirketin sorumluluğunun poliçede yazılı limitle sınırlı olduğunu, mağdurun bahse konu müterafik kusurlu davranışının hesaplanacak tazminattan TBK 52. ve 53. maddeleri gereği; hakkaniyet indirimi yapılması
 gerektiğini beyanla, davanın reddini talep etmiştir.
 
@@ -41,6 +45,8 @@ gerektiğini beyanla, davanın reddini talep etmiştir.
 Bu çerçevede; hükme esas 23.08.2023 tarihli aktüer raporunda tazminat hesabı belirlenirken Yargıtay'ın güncel içtihatları doğrultusunda TRH 2010 yaşam tablosu ve progresif rant yöntemine göre işleyecek dönem için teknik faiz uygulanmaksızın hesaplama yapıldığı, anılan tablodaki parametrik verilerin somut olaya doğru işlendiği tespit edilmekle mahkemece bahse konu raporun hükme esas alınması isabetli olduğu gibi, geçici iş göremezlik ve bakıcı giderlerinin sağlık klozundan, efor kaybının ise ölüm veya sakatlık klozundan karşılanması gerektiği ve anılan zararlardan davalı sigorta şirketinin sorumlu olduğu gözetilerek yazılı gerekçelerle talep gibi davalı sigorta şirketinin poliçe limiti oranında sorumluluğuna karar verilmesi de usul ve yasaya uygundur.
 
 ## İstanbul BAM 13. HD 2025/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135322300)
 
 Aktüerya uzmanından hesap raporu alınmış, 21/06/2018 tarihli raporda davacı küçük ...’nın sürekli iş göremezlik zararının 898.746,33 TL olduğu, bakıcı giderinin 1.034.515,80 TL olduğu, poliçe limitinin 400.000 TL olduğu belirtilmiştir.Davacılar vekili 18/07/2018 tarihli bedel artırım dilekçesi ile ... için 360.000 TL iş göremezlik (bakıcı dahil) maddi tazminat , 20.000 TL manevi tazminat, anne ... için 10.000 TL manevi, baba ... için 10.000 TL manevi tazminat tutarının dava tarihinden itibaren avans faizi ile tahsili istenmiştir.Miktar itibariyle dosya heyetlik olmuş, yargılamaya heyetçe devam edilmiştir. Maluliyet yönünden rapor alınması gerektiği; ayrıca davalı sigorta vekilinin itirazlarının giderilmesi gerektiği anlaşılmış, hekimin kusurlu olup olmadığı, aydınlatma yükümlülüğünü yerine getirip getirmediği hususlarında rapor alınmak üzere dosya ATK 7. İhtisas Kuruluna gönderilmiştir. İstanbul 7.
 ATK ihtisas Kurulunun 30/09/2020 tarihli raporunda hekimin hasta ...’ı tarama testleri konusunda bilgilendirmesinin güncel tababet uygulamaları içinde olduğu, tarama testlerinin zorunlu testlerden olmadığı ve test sonuçlarından sağlıklı bir sonuca gitmenin de mümkün olmadığı, tarama testlerinin sonuçlarının referans aralığında çıkmış olması halinde ileri tetkiklerin önerilebileceğini, bu ileri tetkiklerde de düşük riski olabileceği, ...’ın 08/05/2015 tarihindeki tarama testinde onucun 1/703, 14/05/2015 tarihindeki tarama testinde sonucun 1/944 çıktığını, riskin (1/250) altında kaldığını, aminosentez önerilmemesinin bir eksiklik olmadığı belirtilmiştir.Maluliyete ilişkin rapor alınmasına karar verilmiş; ATK 2.
@@ -51,6 +57,8 @@ ATK ihtisas Kurulunun 30/09/2020 tarihli raporunda hekimin hasta ...’ı tarama
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2025/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125756700)
 
 Davacı vekili dava dilekçesinde; 04.02.2019 tarihinde davacının trafikte seyir halinde iken arka sol şeridinde seyreden davalı ...'in yönetimindeki ... plakalı aracı ile kendi şeridinde seyir halinde olan davacıya arkadan çarptığını, kaza neticesinde davacı ...’ın basit tıbbi müdahale ile giderilemez biçimde ve yaşam fonksiyonlarını ağır derecede etkiler nitelikte yaralandığını, meydana gelen kazada davalı sürücü olan ...’in tam kusurlu olduğunu, davacının ise kusursuz olduğunu, davacının iş gücü kaybından doğan zararlarının ve ileride ekonomik olarak karşılaşılacak olan mahrumiyetten doğan zararlarını ve sair hak ve alacaklarının maddi zararı sebebi ile şimdilik 1.000,00 TL maddi tazminatın davalılardan tahsiline, 100.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -69,6 +77,8 @@ hareketi ile neden olduğunun ispatlanamamış olduğu gözetilerek müterafik k
 
 ## Antalya BAM 11. HD 2025/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144055100)
+
 Davalı vekili; davaya bakmaya yetkili mahkemenin Bucak Mahkemeleri olduğunu, sigortalı araç sürücüsünün kaza mahallini terk etmiş olmasının tek başına rizikonun teminat dışında kaldığını ispata elverişli olmadığını, talep edilen tazminat miktarının da fahiş olduğunu, davanın reddini talep etmiştir.
 
 …
@@ -86,6 +96,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Konya BAM 3. HD 2025/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117973700)
+
 Davalı vekili cevap dilekçesinde özet olarak; müvekkili şirketin sorumluluğunu kabul anlamına gelmemek şartıyla ....... plaka sayılı araç, müvekkil şirket nezdinde, ....... poliçe numaralı, 20.11.2018-2019 vade tarihleri olmak üzere Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk ( Trafik ) Sigorta Poliçesi ile sigortalı olduğunu, müvekkilinin ancak sigortalısının kazadaki kusuru oranında ve maddi zararın varlığı ispat edildiği takdirde, (sigorta poliçesinde teminat dışı olmayan) maddi zarardan sorumluluğunun poliçe azami teminat limitiyle sınırlı olarak söz konusu olabileceğini, öncelikle davacı yan sigortalının kusurunu, davacının kaza ile illiyet bağı bulunan maluliyetini ve maddi zararın ispatının gerektiğini, davacı tarafın kaza tarihinden faiz talebinin haksız olduğunu, temerrüt tarihinden faize hak kazanılabileceğini belirterek; davanın reddine, yargılama giderleri ile vekalet ücretinin davacılar üzerine bırakılmasına karar verilmesini talep ve beyan etmiştir.
 
 …
@@ -97,6 +109,8 @@ Davacı .......'ın manevi tazminat istemi yönünden yapılan değerlendirmede 
 Daire kaldırma kararı gereğinin yerine getirilerek uygun maluliyet yönetmelik hükümlerine göre Adli Tıp Heyeti'nden alınan rapordaki maluliyet oranlarına göre ve yine Anayasa Mahkemesi kararı doğrultusunda PMF yaşam tablosu, Progressif Rant sistemi ile güncel veriler baz alınarak alınan aktüer bilirkişi raporuna göre gerekçeli kararda tazminat miktarının belirlenmiş olmasına; dava dilekçesinde açıkça davanın kısmi dava olduğunun, yani belirsiz alacak davası olmadığının görülmesi ile tek ıslah-artırım hakkının bulunması nedeniyle ikinci kez ıslah hakkının bulunmaması nedeniyle davacının buna yönelik itirazlarının reddine; önceki kaldırma kararı kapsamı dışında kalan hususların kesinleşmesi nedeniyle bu hususlarda istinaf itirazında bulunulamayacağına; gerekçeli kararda belirtilen hususlar dışında ayrıca ek dava açılabileceğine dair belirtme yapılmasına yer olmamasına göre davacının ve davalının bu hususlara yönelen itirazlarının reddine karar vermek gerekmiştir.
 
 ## Konya BAM 3. HD 2025/92 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118023200)
 
 Davacı vekilinin sunmuş olduğu dava dilekçesinde özetle; ......... idaresinde bulunan ......... plaka sayılı aracı ile ......... caddesini takiben .........
 
@@ -110,6 +124,8 @@ Konya.... Asliye Ticaret Mahkemesi ......... Esas ......... Karar sayılı gerek
 
 ## Adana BAM 3. HD 2024/2671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084087300)
+
 Davalı ... vekili cevap dilekçesinde özetle; dava dilekçesinde davacı tarafın müvekkili hakkında ileri sürdüğü iddiaların gerçekle uzaktan yakından hiçbir ilgisi bulunmadığını, öncelikle zamanaşımı itirazında bulunduklarını, davacı, davacı tarafın yapılan ceza yargılamasında şikayetçi olmadığını beyan etmiş bulunduğundan manevi tazminat davası açma hakkı bulunmadığını, kazanın oluşumunda müvekkilinin hiçbir kusurunun bulunmadığını, her ne kadar kaza tutanağında müvekkiline de tali kusur izafe edilmiş ise de bu tespiti kabul etmediklerini, kaza tutanağında müvekkiline atfedilen kusurun davacının uğradığı zarara neden olan kusur olmadığını, kazanın oluşumuna asıl etkenin davacının direksiyon hakimiyetini kaybederek spin atması olduğunu, bunun sonucunda davacının refüje çıkarak direğe çarptığını, davacının yaralanmasının bu anda gerçekleşmiş olduğunu, müvekkilinin ise davacıya çarpmamak için manevra yaparak kendisinin de refüje çıktığını, ancak davacının aracına çarpmasının söz konusu olmadığını, bu halde davacının tamamı ile kendi kusuru nedeni ile yaralanmış olduğunu, müvekkilinin aracı arkadan geldiğini ve davacı aracına müdahalesi bulunmadığını, bu nedenle kusur durumunun tam
 anlamı ile tespiti için Adli Tıp Kurumu Trafik İhtisas Dairesinden veya Karayolları Fen Heyetinden kusur raporu alınmasını gerektiğini, davacının Adli Tıp Kurumu 3.
 
@@ -122,6 +138,8 @@ anlamı ile tespiti için Adli Tıp Kurumu Trafik İhtisas Dairesinden veya Kara
 Mahkemesince yargılamaya devam edilerek Atk 2. İhtisas Kurulundan davacının %59 oranında maluliyetin olduğuna ilişkin 22.02.2019 günlü sağlık kurulu raporu temin edilmiştir, söz konusu raporun alınmasından sonra dosya aktüer bilirkişiye teslim edilmiş ve yapılan hesaplama sonucunda davalı araç sürücüsünün %25 kusuruna göre ve davacının %59 oranındaki maluliyeti dikkate alınarak 144.114,63 TL maddi zararının olduğu belirlenmiştir. Davacı vekili söz konusu rapora uygun şekilde 06.11.2019 günlü talep arttırım dilekçesi ile dava değerini belirlenen miktar üzerinden arttırmış ve eksik harcı tamamlamıştır.
 
 ## Konya BAM 3. HD 2024/2613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100368900)
 
 Davacı vekili dava dilekçesinde özetle;
 11/07/2015 tarihinde davalı ..... idaresindeki ..... plakalı araç ile sola dönülmez işareti bulunan yoldan tersten gelerek "U" dönüşü yasak olan yerden sola dönmek istediği sırada orta şeritte seyir halinde olan ve müvekkili ...'ın yolcu olarak içerisinde bulunduğu .... plakalı araca çarpması sonucu yaralanmalı ve maddi hasarlı bir kazanın meydana geldiğini, kaza sonucunda müvekkili ...'ın basit tıbbi müdahale ile giderilemez şekilde yaralandığını, yüzünde sabit bir iz kaldığını, 17 yaşındaki müvekkilinin yüzündeki bu sabit iz ile yaşamak zorunda kaldığını, sosyal hayatının tümüyle değiştiğini, manevi yıkım yaşaması nedeniyle müvekkili ... hakkında şimdilik 20.000,00-TL manevi tazminata hükmedilmesini, yine müvekkilinin anne babasının da bu tedavi süreci ve sonrasında çocuklarının yaşadıkları karşısında derinden etkilendiklerini ve bir nebze destek olması amacıyla anne ve babasına her biri için 5.000,00'er-TL manevi tazminata hükmedilmesini, müvekkilinin maluliyet oranının tespit edilerek belirlenecek olan tazminatın davalılar tarafından müştereken ve müteselsilen ödenmesi gerektiğini, kazaya karışan araçlardan davalı .....'in maliki olduğu ..... plakalı aracın kaza tarihinde diğer
@@ -137,6 +155,8 @@ Mahkememizce yapılan yargılama neticesinde dosya kül halinde değerlendirildi
 
 ## İstanbul BAM 9. HD 2024/2215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107443400)
+
 Mahkemece talimat yazılmak suretiyle alınan, yerinde keşif yapıldıktan sonra düzenlenen kusur raporunda; .. plakalı motosiklet sürücüsü ...'un tramvay yoluna paralel, fiziki engelle ayrılmış taşıt yolu bulunmaktayken, tramvay dışındaki taşıtların kullanımına yasak olan söz konusu tramvay yolunu kullandığı, taşıt yolu ile tramvay yolunun dik kesişiminin olduğu kesime yaklaşırken aracının hızını azaltmadığı, dikkatli ve tedbirli davranmadığı, bu kesişimin olduğu köşeden karşıdan karşıya geçen yaya ...'un geçişine izin vermediği, tramvay yolu üzerinde yaya ...'a çarpmasıyla sonuçlanan kazaya, 2918 sayılı Karayolları Trafik Kanunun 52/a,b maddelerine aykırı hareket ederek asli kusurlu olarak sebep olduğu, yaya ...'un karşıdan karşıya geçtiği yerin kavşak köşesi ve yayaların karşıdan karşıya geçtiği bir kesim olduğu, kazanın meydana geldiği yerin ise karşıya geçişte kullanılan tramvay yolu üzerinde bulunduğu, tramvay yolunun diğer taşıtların kullanımına fiziki engellerle yasaklandığı, dolayısıyla yaya...'un tramvay yolundan karşıya geçerken tramvay yolunu kullanacak olan tramvayı kontrol edecek ve tramvayın geçişinden sonra karşıya geçeceğini, yaya ...'un da tramvayın geçişinden sonra
 karşıya geçmek amacıyla tramvay yoluna indiği, karşıya geçmek üzereyken tramvay yolunu kullanarak gelen ... plakalı motosikletin çarpmasına maruz kaldığı, yaya ...'dan fiziki engelle ayrılmış tramvay yolundan başka bir taşıtın geleceğini düşünmesi beklenemeyeceğinden, kazanın meydana gelmesinde kusurlu davranışı görülmediği yönünde görüş belirtilmiştir.Mahkemece olay yerinde keşif yaptırılmak suretiyle kusur raporu alınmış olup, rapordaki değerlendirmeler olayın oluşu ile dosya kapsamındaki delillerle uyumlu olduğundan davalı vekilinin kusur oranlarına ilişkin istinaf talebi yerinde görülmemiştir. 6100 sayılı HMK'nın 281. maddesinde tarafların, bilirkişi raporunun, kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri düzenlenmiştir.
 
@@ -149,6 +169,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı ve davalı vekiller
 
 ## Antalya BAM 4. HD 2024/1512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111437800)
+
 Davalı ... vekilinin cevap dilekçesinde özetle; davacının tazminat talebinin zamanaşımına uğradığını, .... plakalı aracın müvekkili şirket nezdinde karayolları zorunlu mali mesuliyet sigortası kapmasında sigortalı olduğunu, manevi tazminat hususunda müvekkili şirketinin herhangi bir sorumluluğunun bulunmadığını, sigorta şirketinin sigortalasının kusurlu oranında tazminat ödemesi yapmakla yükümlü olduğunu, müvekkili şirket sigortalısı bulunan ... plakalı aracın dava konusu kazanın meydana gelmesinde kusuru bulunduğunun ispat edilmesi gerektiğini, davacının maluliyet oranının hesaplanması gerektiğini, müvekkili şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -160,6 +182,8 @@ Davalı ... vekilinin cevap dilekçesinde özetle; davacının tazminat talebini
 Mahkememizce hükme esas alınan ve dosya kapsamına uygun olan İstanbul ATK Üçüncü İhtisas Kurulu raporuna göre, kaza ve poliçe tanzim tarihi itibariyle uygulanması gereken Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre, davacının trafik kazası sonucunda daimi iş göremezliğe uğramadığı ve iyileşme süresinin (geçici iş göremezlik) olay tarihinden itibaren 4 ay olduğu, bu maluliyet durumu ve kusur oranına göre asgari ücret üzerinden yapılan hesaplama sonucu aktüer bilirkişi raporuna göre davacının sürekli iş gücü kaybından kaynaklanna maddi zararının bulunmadığı, geçici iş gücü kaybından kayaklanan talep edebileceği maddi zararının 2.572,08 TL, SGK dışı tedavi giderlerinin ise 1.050,00 TL olduğu belirtilmiş olup, diş tedavisi yönünden 6.167,42 TL ve yara izi yönünden 2.352,00 TL hükme esas alınmış olup, bu tutarlara daha önce ayrıntısı ile anlatıldığı üzere % 20 müterafik kusur indirimi uygulanmış olmakla hesaplanan 9.723,21 TL maddi tazminat üzerinden kısmen kabul kararı verilmiştir.
 
 ## Antalya BAM 4. HD 2024/1278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085981100)
 
 Davacı vekili dava dilekçesinde özetle; .... tarihinde sürücü davalı ... in sevk ve idaresindeki davalı .... ''a ait .... plakalı sayılı araç ile dava dışı ... in kullandığı .... plakalı aracın çarpışması sonucu meydana gelen yaralamalı ve maddi hasarlı trafik kazasında ... in aracında yolcu olarak bulunan davacının ağır şekilde yaralandığını, davalı sürücünün olayda kusurlu olduğunu, ceza soruşturmasında Antalya Cumhuriyet Başsavcılığının ....
 
@@ -182,6 +206,8 @@ dilekçesi kapsamında kabulüne dair verilen karar yerindedir.
 Davalı .... A.Ş'nin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Konya BAM 3. HD 2024/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057140600)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının taraflarına yaptığı başvuruda genel şart ekinde ibraz edilmesi istenen maluliyet raporunu sunmadığından davanın usulden reddine karar verilmesi gerektiğini, ZMMS genel şartlarının uygulanmasının zorunlu olduğunu, davacı tarafça tazminat talep edilen hasar poliçe ile teminat altına alınmış bir rizikodan dolayı meydana gelmediğini, olayın meydana gelmesinde sigortalı araç sürücüsünün kusurunun bulunmadığını, davacıların tazminat taleplerinin sigorta teminat kapsamı dışında olduğunu, davacının sürekli sakatlığa neden olacak herhangi bir yaralanmasının bulunmadığını, müvekkilinin sorumluluğunun sigortalı araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğunu, müvekkilinin gerçek zarardan kusur oranında sorumlu olduğunu, geçici/ sürekli iş gücü kaybı, bakıcı ve tedavi giderlerinin teminat dışında kaldığını, davacıya SGK tarafından yapılan ödemelerinin tazminat miktarından mahsubunun gerektiğini, müvekkilinin temerrüde düşmediğini, davacıda meydana geldiği iddia edilen maluliyetin, kaza olayı arasındaki illiyetinin ispat edilmesi gerektiğini, dava dilekçesinde talep edilen tazminat miktarının fahiş
 olduğunu, kabul edilemeyeceğini, bu nedenlerle; davanın öncelikle usulden, her halükarda esastan reddine, mahkeme masrafları ve vekalet ücretinin davacıya yükletilmesine karar verilmesini talep etmiştir.

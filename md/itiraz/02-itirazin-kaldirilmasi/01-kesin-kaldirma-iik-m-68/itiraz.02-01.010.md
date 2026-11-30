@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/29964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68074700)
+
 Alacaklı tarafından, borçlu C. C. hakkında İİK.'nun 68/b maddesi gereğince takip başlatıldığı, borçlunun takibe itiraz ettiği, yerel mahkeme tarafından itirazın kaldırılmasına karar verildiği, Dairemizin 07.07.2011 günlü 2010/33759 E. ve 2011/14845 K. Sayılı ilamı ile olayda İİK:'nun 68/b-2 maddesinde öngörülen ve bir aylık süre içerisinde ihtara itiraz edilmemesi halinde alacaklıya takip hakkı tanıyan koşulun oluşması beklenmeden icra takibine geçilmesinin ve takip şartı yerine getirilmeden borçlu hakkında genel haciz yolu ile takip yapılmasının yasaya aykırı olduğu, itirazın kaldırılması talebinin reddinin gerektiğinin belirtilerek kararın bozulduğu, bozma kararına uyularak borçlunun itirazının kaldırılmasına ve alacaklı aleyhine %40 tazminata karar verildiği, ancak işin esasına girilmesi halinde İİK.nun 68/b maddesinde uygulanması gereken İİK.nun 68/son maddesi uyarınca icra inkar tazminatına hükmedilebilir ise de somut olayda yasada öngörüldüğü üzere mahkemece işin esasına ilişkin nedenle dava reddedilmediğinden icra inkar tazminatına hükmedilmesi isabetsizdir.
 
 …
@@ -29,6 +31,8 @@ Alacaklı tarafından, borçlu C. C. hakkında İİK.'nun 68/b maddesi gereğinc
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile Manisa İcra Mahkemesi'nin 04.10.2011 tarih, 2011/279 Esas, 2011/313 Karar sayılı kararının hüküm bölümünün (2).maddesinde yazılı "Asıl alacağın %40'ı oranındaki 21.473,50 TL. tazminatın davacıdan alınarak davalıya verilmesine" sözcüklerinin silinerek karar metninden çıkarılmasına, alacaklının diğer temyiz sebepleriyle ilgili olarak ise; Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz sebeplerinin reddiyle bozma gereğine ve usule uygun mahkeme kararının düzeltilen bu şekliyle İİK.366 ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 6. HD 2011/7459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059770900)
 
 Dava, itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
@@ -40,6 +44,8 @@ SONUÇ:Yukarıda 2.bentte yazılı nedenlerle kararın davalı ... yararına ve 
 
 ## Yargıtay 12. HD 2011/4128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57527100)
+
 İİK.nun 68/1. maddesi gereğince talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir. Takip dayanağı belge, “... ayakkabı mağazası karşılığı 25.000.TL. borcumu yukarıda adresi yazılı olan dükkan ve ayakkabılara haciz konmaması şartı ile üzerime kayıtlı menkul ve gayrımenkullerim üzerinden tahsil edilmesini kabul eylerim...” şeklinde beyanlar içermekte olup kayıtsız şartsız borç ikrarı taşımaktadır. İmzası borçlu tarafından da inkar edilmediğine göre, İİK.nun 68/1. maddesi anlamında bir belge haline gelmiştir. O halde, borçlu, borçlu bulunmadığını aynı kuvvetteki belge ile ispatlamalıdır.
 Ancak, somut olayda borçlu geçerli bir ödeme belgesi sunamadığından, mahkemece talebin kabulü ile itirazın kaldırılmasına karar verilmesi gerekirken, alacaklı tarafından dayanılan 11.01.2010 tarihli belgedeki borç ikrarının kayıtsız şartsız olmadığı, şarta bağlı olduğu, bu nedenle İİK.nun 68/1. maddesinde sayılı belgelerden olmadığından bahisle istemin reddine karar verilmesi isabetsizdir.
 
@@ -47,11 +53,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/31790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58572900)
+
 Sair temyiz itirazları yerinde değil ise de; takibe konu çeklerden çek unsurlarını içeren 25.8.2006 ve 10.11.2006 keşide tarihli çekler İİK.nun 68/1.maddesi niteliğinde belge olup bu çekler ve ferileri yönünden itirazın kaldırılmasına, ayrıca alacaklı lehine inkar tazminatına karar verilmesi ve süresinde ibraz edilmediği için çek niteliğinde ve dolayısı ile İİK.nun 68/1.anlamında belge niteliğinde olmayan 25.11.2006 keşide tarihli çek yönünden itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, 25.8.2006 ve 10.11.2006 keşide tarihli çekler yönünden itirazın kaldırılması isteminin reddi yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/27304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69774600)
 
 İİK.nun 68/1.maddesi gereğince talebine itiraz edilen alacaklının takibi imzası ikrar ve noterlikçe tasdik edilen borç ikrarını mutazammın bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kaldırılmasını isteyebilir.
 
@@ -60,6 +70,8 @@ Somut olayda takip dayanağı fatura olup, faturanın İİK.nun 68.maddesinde sa
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 4. HD 2010/9133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007906100)
 
 Dava, ilamsız icra takibine itirazın iptali istemine ilişkindir.
 
@@ -75,20 +87,26 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; boz
 
 ## Yargıtay 6. HD 2010/9078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060483700)
+
 Davaya dayanak yapılan ve karara esas alınan takip talebinde kira alacağı istenmemiştir. Davalı aidat borcu bulunmadığını bildirerek itiraz etmiştir. Davacı alacaklı iddiasını İİK.nun 68.maddesinde yazılı nitelikteki belgelerden biri ile kanıtlayamadığına göre itirazın kaldırılması ve inkar tazminatı isteğinin reddine karar verilmesi gerekirken, kabulü doğru olmadığından kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda 1 nolu bentte yazılı nedenle tahliye isteminin reddine ilişkin karar kısmının ONANMASINA …
 
 ## Yargıtay 12. HD 2010/4033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65485600)
+
 4077 sayılı Kanunun 10. maddesinin ikinci fıkrasında belirtilen “Kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez.” hükmü, önce asıl borçlu aleyhinde takip yapılması, bu takibin B.K.nun 486/1 maddesi kapsamında semeresiz kalmasından sonra, sözleşme kefili aleyhinde icra takibinin yapılabilmesi olarak yorumlanmaktadır.
 
-Somut olayda alacaklı banka ile borçlu C. K.arasındaki 21.02.2007 tarihli tüketici kredisi sözleşmesini H.K.kefil sıfatı ile imzalamıştır. Alacaklının hesap kat ihtarnamesini, her iki borçluya 24.06.2008 tarihinde tebliğ ettirdiği, borçluların 30 gün içerisinde alacaklı bankaya itiraz etmedikleri, alacaklının da 11.09.2008 tarihinde borçlular aleyhinde ilamsız icra takibini başlattığı, borçlu Helim Korkmaz'ın ödeme emrinin tebliğinden itibaren süresi içerisinde icra dairesine itiraz ettiği, alacaklının icra mahkemesinde itirazın kaldırılmasını talep ettiği görülmektedir. İİK.nun 68. maddesine göre itirazın tebliğinden itibaren alacaklının 6 ay içinde icra mahkemesine başvurması gerekir. Dosya içinde böyle bir tebligata rastlanmamış olup, 6 aylık hak düşürücü süre başlamayacağından itirazın kaldırılması isteminin süresinde yapıldığının kabulü gerekmektedir. Ancak kamu düzenine ilişkin 4077 sayılı Kanunun 10. maddesi uyarınca tüketici kredisi kefili hakkında takip yapılması mümkün değildir. Bu nedenle hesap kat ihtarına süresinde itiraz edilmediğinden dolayı hesap özeti borcunun İİK.nun 68/b maddesi gereğince kesinleştiğinden söz edilemez.
+Somut olayda alacaklı banka ile borçlu C. K.arasındaki 21.02.2007 tarihli tüketici kredisi sözleşmesini H.K.kefil sıfatı ile imzalamıştır. Alacaklının hesap kat ihtarnamesini, her iki borçluya 24.06.2008 tarihinde tebliğ ettirdiği, borçluların 30 gün içerisinde alacaklı bankaya itiraz etmedikleri, alacaklının da 11.09.2008 tarihinde borçlular aleyhinde ilamsız icra takibini başlattığı, borçlu ...'ın ödeme emrinin tebliğinden itibaren süresi içerisinde icra dairesine itiraz ettiği, alacaklının icra mahkemesinde itirazın kaldırılmasını talep ettiği görülmektedir. İİK.nun 68. maddesine göre itirazın tebliğinden itibaren alacaklının 6 ay içinde icra mahkemesine başvurması gerekir. Dosya içinde böyle bir tebligata rastlanmamış olup, 6 aylık hak düşürücü süre başlamayacağından itirazın kaldırılması isteminin süresinde yapıldığının kabulü gerekmektedir. Ancak kamu düzenine ilişkin 4077 sayılı Kanunun 10. maddesi uyarınca tüketici kredisi kefili hakkında takip yapılması mümkün değildir. Bu nedenle hesap kat ihtarına süresinde itiraz edilmediğinden dolayı hesap özeti borcunun İİK.nun 68/b maddesi gereğince kesinleştiğinden söz edilemez.
 Mahkemece bu nedenlerle itirazın kaldırılması talebinin reddine karar verilmesi gerekirken, kabulü yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/24680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68128700)
 
 Somut olayda; Çeşme Noterliğinin 18 Eylül 2008 tarih ve 10935 yevmiye nolu düzenleme şeklinde gayrimenkul satış vaadi sözleşmesine dayanarak takip başlatılmıştır. Söz konusu sözleşmede her iki tarafa da edimler yüklenildiğinden ve bu edimlerin yerine getirilmesi halinde ücretin ödeneceği öngörüldüğünden dayanak belge kayıtsız şartsız borç ikrarını içermemektedir. Bu durumda İİK’nun 68. maddesinde yazılı bir belgenin varlığından söz edilemez. Borçlu tarafından borcun kabulü de söz konusu olmadığından alacağın varlığı yargılamayı gerektirir. Mahkemece itirazın kaldırılması isteminin reddi yerine kabulü isabetsizdir.
 
@@ -97,6 +115,8 @@ Somut olayda; Çeşme Noterliğinin 18 Eylül 2008 tarih ve 10935 yevmiye nolu d
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2009/8952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834695500)
 
 Davacı; davalı ile aralarındaki 15.6.2000 tarihli Avukatlık Ücret Sözleşmesine göre davalı avukatı olarak açacağı dava ya da icra takiplerinin %15'i oranında ücret ödenmesinin kararlaştırıldığını, davalı müvekkilinin talimatı üzerine 3.şahıs aleyhine ... 17.İcra Müdürlüğünde 2005/3388 ve 2005/4200 esas sayılı icra takip dosyaları ile başlattığı takiplere borçlunun itirazı üzerine ... 8.
 
@@ -117,11 +137,15 @@ SONUÇ: Birinci bent gereğince davacının temyiz itirazlarının reddine, ikin
 
 ## Yargıtay 12. HD 2009/6814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69434400)
+
 4949 Sayılı Kanunla değişik İİK.nun 68/6.maddesi uyarınca itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenle reddi halinde alacaklı diğer tarafın talebi üzerine %40’dan aşağı olmamak üzere tazminata mahkum edilir. Somut olayda borçlu vekili olan M. E.., borçlu gibi takip talebinde gösterilerek kendisine örnek 7 ödeme emri gönderilmiş olup, bu ödeme emrine karşı sürede icra dairesinde itiraz edilmesi üzerine alacaklı vekili icra mahkemesinde itirazın kaldırılmasını talep etmiştir. Mahkemece borçlu olmadığı nedeniyle M E.. yönünden itirazın kaldırılması talebini esasa ilişkin nedenlerle reddettiğine göre, talebi bulunan borçlu lehine icra inkar tazminatına hükmedilmesi gerekir. Mahkemenin anılan tazminat isteminin reddine ilişkin kararı isabetsiz ve bozmayı gerektirdiğinden borçlular vekilinin karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ:Borçlular vekilinin karar düzeltme isteminin kabulü ile Dairemizin 8.4.2008 tarih ve 2008/4459-7271 sayılı onama kararının kaldırılarak, mahkeme kararının yukarıda belirtilen nedenle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/18668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71622100)
 
 Alacaklının ücret alacağı için genel haciz yoluyla başlattığı icra takibinde İİK'nun 68/1. maddesinde yer alan ve mücerret borç ikrarını içeren bir belgeye dayanmadığı tartışmasızdır. Ancak borçlunun icra dairesine verdiği itiraz dilekçesinde alacaklının ücret alacağının tamamen ödendiğinin ileri sürüldüğü görülmektedir. Borçlu, borcu doğuran hukuki ilişkiyi kabul edip, itirazını ödeme olgusuna dayandırdığına göre, takip dayanağı belgenin anılan İİK. nun 68/l. maddesinde belirtilen belgelerden olup olmadığına bakılmaksızın, borçlunun ödeme iddiası üzerinde durulmalıdır. Çünkü anılan madde yazılı belgelerle ispatlanacak olan hukuki ilişki ve borçtur. Borçlu hukuki ilişki ve borcu kabul edip ödediğini ileri sürdüğüne göre kabul edilen bir hususun ayrıca İİK.nun 68/l. maddesinde yazılı belgelerle ispatına yer olmadığı kabul edilmelidir. (H.G.K.nun 4.12.2985 tarih ve 1984/12-527 E. 984 K.) Bu durumda borçlu tarafından borcun ödendiği İİK.nun 68/l. maddesinde yazılı nitelikte belgelerle ispatlanamadığından mahkemece itirazın kaldırılması isteminin kabulü yerine reddine karar verilmesi isabetsizdir.
 
@@ -131,11 +155,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/24217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76043500)
+
 Alacaklının genel haciz yoluyla başlattığı takibe karşı borçlunun yasal süresi içerisinde icra dairesine yaptığı itirazın kaldırılması alacaklı tarafça istenmiştir. Mahkemece dayanak belgenin İİK'nun 68/1.maddesindeki belgelerden sayılamayacağı belirtilerek itirazın kaldırılması istemi reddedilmiştir. Ancak, itirazın kaldırılması talebinin esasa ilişkin nedenlerle reddi halinde icra inkar tazminatına hükmetmek gerekirken, kararname doğrultusunda oluşturulan fon aidatı ile ilgili belgelerin İİK'nun 68/1. maddesinde düzenlenen belgeler vasfında bulunmadığı cihetle istemin reddi esasa ilişkin nedenlerle ret kapsamında kalmayacağından mahkemece İİK'nun 68/son maddesine aykırı olarak alacaklı aleyhine %40 icra inkar tazminatına hükmedimesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de; yapılan bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının düzeltilerek onanması cihetine gidilmiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Samsun 1.İcra Mahkemesi'nin 25.09.2007 tarih ve 2007/419-436 sayılı kararının hüküm bölümünün 5.bendinde yer alan icra inkar tazminatı ile ilgili ibarelerin silinerek karar metninden çıkarılmasına, mahkeme kararın düzeltilen bu şekli ile İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2007/23401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75312400)
 
 İİK.nun 68/son maddesinde alacaklının itirazın kaldırılması isteminin (esasa ilişkin nedenlerle) reddi halinde borçlu yararına tazminata hükmedileceği düzenlemesi getirilmiştir. Somut olayda, İcra Mahkemesince işin esası incelenmeden, takip dayanağı belge nedeniyle ve zamanaşımı oluştuğu için itirazın kaldırılması istemi reddedildiğine göre, alacaklının tazminatla sorumlu tutulması isabetsiz ve hükmün bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından karar düzeltilerek onanmalıdır.
 
@@ -143,12 +171,16 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Yalvaç 
 
 ## Yargıtay 12. HD 2007/18376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75553900)
+
 İcra takibinin yasal dayanağı olan faturalar İİK.nun 68/1. maddesinde yazılı ve alacaklıya itirazın kaldırılmasını isteme hakkını veren belgelerden değildir. Bu husus icra mahkemesinin gerekçesinde açıklanmıştır. Ancak borçlu tarafından icra mahkemesine sunulan 14.02.2007 tarihli itiraz dilekçesinde 9.167,14 YTL'den ibaret olan borcu ödeyeceğini belirtmiştir. Borçlu bu beyanında borç doğuran hukuki ilişkiyi kabul edip itirazını sadece kabul etmediği 3.783. YTL bedele dayandırmıştır. Bu durumda itirazın kaldırılması isteminin icra mahkemesince incelenmesi sırasında alacaklının dayandığı belgenin İİK.nun 68/1. maddesinde sayılan belgelerden olup olmadığı üzerinde durulmasına gerek yoktur. Çünkü hukuki ilişki ve borç kabul edilip bu konudaki iddiaya karşı çıkılmadığına göre kabul edilen hususun ayrıca İİK. 68/1 maddesinde yazılı belgelerle ispatına gerek yoktur. HGK.nun 01.12.1985 tarih 1984/12-527 Esas-984 Karar sayılı kararında yukarıda belirtilen ilke kabul edilmiştir.
 Mahkemece alacaklının dava dilekçesindeki talebi de dikkate alınarak 9.167,14 YTL'lik kısım üzerinden itirazın kaldırılmasına karar vermek gerekirken, sözkonusu belgelerin borç ikrarını içeren belge olmadığından bahisle itirazın kaldırılması isteminin reddi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/21895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74566200)
 
 Alacaklının genel haciz yoluyla başlattığı takibe karşı borçlunun yasal süresi içerisinde icra dairesine yaptığı itirazın kaldırılması alacaklı tarafça istenmiştir. Mahkemece dayanak belgenin İİK.nun 68.maddesindeki belgelerden sayılamayacağı (çek muhatap bankaya ibraz edilmemiştir.) belirtilerek itirazın kaldırılması istemi İİK.nun 68.maddesi nedeniyle reddedilmiştir. Ancak itirazın kaldırılması talebi esasa ilişkin nedenlerle reddi halinde icra inkar tazminatına hükmetmek gerekirken kambiyo senedi vasfında bulunmadığı cihetle istemin reddi esasa ilişkin nedenlerle ret kapsamında kalmayacağından Mahkemece İİK.nun 68/7.maddesine aykırı olarak alacaklı aleyhine %40 icra inkar tazminatına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşıldığından alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 2006/10732E.- 13688K ve 23.06.2006 tarihli onama kararının kaldırılmasına karar verildikten sonra yapılan bu hatanın giderilmesi yeniden duruşma yapılmasını gerektirmediğinden mahkeme kararının düzeltilerek onanması cihetine gidilmiştir.
 
@@ -176,6 +208,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## İstanbul BAM 12. HD 2026/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204854800)
+
 Dava, hisse devir sözleşmesinden kaynaklanan alacağın tahsili istemiyle başlatılan takibe yönelik itirazın iptali ile sözleşme kapsamında ilave faiz alacağının tahsili istemine ilişkindir.
 
 …
@@ -196,6 +230,8 @@ Kabul ve uygulaya göre; İtirazın iptali davası icra takibi ile sıkı sıkı
 
 ## İstanbul BAM 14. HD 2026/120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194496600)
+
 Davacı vekili, dava dilekçesinde özetle; davalının, Bakırköy ... İcra Müd. ... sayılı dosyasında alacak konusu edilen faturaların kabul edilmediğini ve kesilen faturaların mali kayıtlara işlenmediğini, kesilen faturaların davalı tarafın kendi belirlediği tutarlar üzerinden kesildiğini, kabul edilmeyen ve kayıtlara alınmayan fatura bedelleri dışında kalan bakiye 7.500 USD'nin davalı tarafa ödendiğini, faturaların kabul edilmediğinin davalı tarafa mail olarak da bildirildiğini, haksız olarak talep edilen tutarlar için iade faturası da kesildiğini iddia ederek, davacının Bakırköy ...... İcra Müdürlüğünün ...
 
 …
@@ -210,6 +246,8 @@ ve 22.05.2020 tarihinde yapılan rezervasyon iptali ile ilgili yapıldığı anl
 HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 20. HD 2025/2235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184461400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamından, icra takip tarihi itibariyle, davacının, davalı yandan, akdettiği telif sözleşmelerine istinaden toplamda; 3.000,00-TL + 3.000,00-TL + 16.496,08-TL + 6.600-TL = 29.096,08 -TL asıl alacağı bulunduğunun tespit edildiği, davalı vekili her ne kadar 05/04/2023 tarihli dilekçesi ile Ankara 23.
 

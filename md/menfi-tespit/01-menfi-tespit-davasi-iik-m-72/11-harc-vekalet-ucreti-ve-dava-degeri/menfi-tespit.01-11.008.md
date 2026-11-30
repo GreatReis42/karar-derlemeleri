@@ -35,6 +35,8 @@ Ardından mahkemece istinafa konu 18.12.2025 tarihli ara karar ile davalı vekil
 
 ## İzmir BAM 11. HD 2026/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203755800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, bilirkişi raporunda belirlenen banka alacağı miktarına göre somut olayda borç ödenmesine rağmen eldeki dava borcun ödenmesinden sonra menfi tespit istemiyle açılmış, sonradan istirdat davası olarak ıslah da edilmediği, borcun ödenmesi dava tarihinden sonra olmadığından davanın kendiliğinden istirdat davasına dönüşmesi ve davaya istirdat davası olarak devam edilmesi mümkün olmadığı, borcun ödenmesinden sonra menfi tespit davası açılmasında hukuki yarar bulunmadığından ve hukuki yarar dava şartı olduğundan davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
 …
@@ -49,6 +51,8 @@ Manisa Asliye Ticaret Mahkemesinin 12.06.2025 tarihli, 2024/286 Esas ve 2025/563
 
 ## İstanbul BAM 12. HD 2026/651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203049800)
+
 GEREKÇE: Dava; genel kredi sözleşmesinden kaynaklanan, davacı adına kayıtlı taşınmaz üzerinde 15.02.2007 tarihinde tesis edilen 1. dereceden 375.000-TL bedelli ipoteğin kaldırılması istemine ilişkindir. Alacak sona erdiği halde alacaklı, terkin taahhüdünü iradesiyle yerine getirmezse, taşınmaz maliki ipoteğin fekkini (kaldırılmasını) dava yolu ile isteyebilir. Somut uyuşmazlıkta, 15.02.2007 günlü resmi akit tablosu içeriği gereği ipotek “ ...kredi sözleşmelerden doğmuş, doğacak bilcümle alacakların, kambiyo senetlerinden asaleten ve kefaleten alacaklarına karşılık teminat olarak” tesis edilmiştir. Bu durumda ipotek ileride gerçekleşecek veya gerçekleşmesi muhtemel olan bir alacağın teminatı olarak tesis edilmiştir. Bu haliyle ipotek, azami meblağ (üst sınır ipoteği) ipoteğidir. Esasen bu konu uyuşmazlık olmayıp, banka icra takibinde de limit miktarı ile sınırlı olarak talepde bulunmuştur. Davacının borcun varlığına bir itirazı olmadığı gibi; borcunu mahkeme veznesine yatıracağını beyan ederek elde ki davayı açmıştır.
 Somut olaya emsal olan Yargıtay 19 HD nin 2018/2119 esas,2019/4616 esas sayılı ve 3/10/2019 tarihli ilamında "Elbette genel olarak dava, dava tarihindeki hukuki duruma göre sonuçlandırılır. Ancak somut olayda usul ekonomisi de gözetilerek ipotekle teminat altına alınan davalı alacağının davacı tarafından mahkemenin göstereceği bir mercie veya mahkeme veznesine yatırıldığı takdirde davanın kabul edilmesi gerekir. Davalı, dava tarihi itibariyle haklı olduğu için karar harcı ile davacının yargılama giderleri ve vekalet ücreti ile sorumlu olmaz iken, davacı ise karar harcı ile davalının yargılama gideri ve vekalet ücretinden sorumlu olacak ve ipoteğin de fekkine karar verilecektir." denilmiştir. Dava konusu ipoteğin fekkine konu değer 375.000-TL'dir. İpoteğin kaldırılmasına ilişkin davalar menfi tespit istemini de içerdiğinden ipotek değeri üzerinden nispi harca ve vekalet ücretine tabiidir. Açıklanan nedenlerle; yukarıda yazılı Yargıtay ilamında yazıldığı üzere ipoteğin fekki istemlerine özgü olarak davacının ipotek sorumluluğundan doğan borcunun yargılama sırasında ödendiği anlaşılmakla ipoteğin fekkine karar verilmesi gerektiğinden, davanın kabulüne karar verilmesi yerindedir.
 Ancak; ipotek borcu yargılama sırasında ödendiğinden ipoteğin fekki ile beraber, dava tarihi itibariyle davalı haklı bulunduğundan davanın kabulüne karar verilmesine rağmen davalı yararına yargı gideri ve vekalet ücretine hükmedilmesi gerekmektedir. Davalı vekilinin istinaf başvurusunun kabulüne, kararın kaldırılmasına yeniden karar verilerek harcın davacıya yükletilerek, davalı yararına yargı gideri ve vekalet ücretine hükmedilmesine karar verilmiştir.
@@ -58,6 +62,8 @@ Ancak; ipotek borcu yargılama sırasında ödendiğinden ipoteğin fekki ile be
 Davalı vekilinin istinaf başvurusunun kabulüne, Bakırköy ... Asliye Ticaret Mahkemesi'nin 2024/..... Esas 2025/.. Karar sayılı ve ...../12/2025 tarihli kararının, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın kabulüne; Davacıya ait ...... Mah. ... ada .... parsel (yeni ... parsel) arsa üzerinde bulunan ..... B blok.... Mesken tipi Bağımsız bölüm üzerinde davalı banka lehine tesis edilen ../02/2007 Tarih ve .....yevmiye numaralı .. dereceden 375.000-TL bedelli ipoteğin tapu kaydından terkinine …
 
 ## İstanbul BAM 3. HD 2026/646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197908100)
 
 Davacı vekili dava dilekçesinde; Müvekkilin işlettiği ....... fırınında elektrik enerjisi ile çalışan 3 adet içecek dolabı, bir adet havalandırma, 2 adet hamur kazanı ve aydınlatma lambaları mevcut olduğunu, hamur kazanının günde maksimum 3 saat , içecek dolaplarının ise sadece yaz ay- larında çalıştırıldığını, iş yerinde bulunan ısıtıcılar, çay ocağı ve simit fırınının ise doğal gaz ile çalış- tığını, ... tarafından tahakkuk ettirilen elektrik faturalarının düzenli bir şekilde ödendiğini, Müvekkile ait işyerine gelen davalı şirket çalışanlarının kaçak elektrik kullanıldığı iddiası ile müvekkili adına Kaçak / Usulsüz Elektrik Kullanım Tespit tutanağı düzenlediğini, bu tutanak- tan cep telefonuna gelen SMS ile haberdar olduklarını, Ancak kaçak elektrik enerjisi kullanılmadığını, davalı tarafça düzenlenen tutanak ve faturaların hukuka aykırı olduğunu, bilirkişi incelemesi yapıldığında bu hususun anlaşılacağını,Davalı tarafın dava konusu fatura bedellerini müvekkilden tahsil edebilmek için mü- vekkili üzerinde elektrik enerjisi kesme baskısı uyguladığını, yaptıkları başvuru ve talepleri üzerine İst.
 
@@ -77,6 +83,8 @@ yerinde bir takım maki- nelerin elden çıkarılabileceği gibi borçlunun kend
 Açıklanan nedenlerle, tarafların istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına …
 
 ## Sakarya BAM 7. HD 2026/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204387400)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davanın görevsiz mahkemede açıldığını, Ticari olmayan davalarda görevli mahkemenin Asliye Hukuk Mahkemesi olduğunu, Asliye Hukuk Mahkemesi ile Ticaret Mahkemeleri arasındaki ilişkinin TTK'nun 5/3.maddesi uyarınca görev ilişkisi olduğunu, görev hususunun kamu düzenine ilişkin olduğunu, HMK'nun 114/1-c maddesi gereğince mahkemenin görevli olmasının dava şartı olarak kabul edildiğini, dava şartının gerçekleşmediğini, HMK'nun 115/2. maddesi gereğince dava şartı yokluğu sebebiyle davanın görev yönünden usulden reddine karar verilmesini, davaya konu senedin müvekkile cirolandığını, davaya konu davacının öz oğlu ... tarafından diğer borçlu ...'a borcuna karşılık verildiğini, diğer borçlu ... tarafından da ciro edilerek davalıya verildiğini, eğer davacının iddia ettiği gibi bir durum söz konusu ise o zaman öz oğlu hakkında Savcılığa Resmi Evrakta Sahtekarlık, Nitelikli Dolandırıcılık Suçlamalarından suç duyurusunda bulunması gerekmekte olduğunu, davacının bu tutumunun mahkemeyi aldatmayı amaçladığını, davalı bononun iyi niyetli son hamili olduğunu, vadesinde ödenmeyen senedi Gebze İcra Dairesi 2020/35602 Esas numarası ile icraya
 koyduğunu, davacı tarafça borca süresinde itiraz edilmediğini ve takibin kesinleştiğini, daha sonra yine davacı tarafından Gebze 1.
@@ -123,6 +131,8 @@ Bu nedenle, davalı vekilinin istinaf talebinin kabulü ile ilk derece mahkeme k
 
 ## Adana BAM 9. HD 2026/595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200873000)
+
 Davalı vekili cevap dilekçesi ile; davacı ile müvekkili arasında ... plakalı aracın davacıya opsiyonlu olarak üç aylığına kiralanmasından kaynaklı oto kiralama sözleşmesi imzalandığını, davacının kiralanan ... plakalı aracı, kira dönemi içerisinde ... isimli şahsa verdiğini ve bu şahsın 29/08/2016 tarihinde ...'un sürücüsü olduğu ... plakalı araç ile çarpışarak trafik kazası olayına karıştığını, davacının oto kiralama sözleşmesinin 5. maddesine aykırı davrandığını, müvekkilinin uğradığı zararlardan tamamen davacının sorumlu olduğunu, davacının dava açarken araçla gerçekleşen kaza olayından hiç bahsetmediğini, söz konusu kaza olayından sonra ortaya çıkan masrafın davacı ile değerlendirildiğini, davacının haksızlığını kabul ettiğini, tüm zararlarına, borcuna ve sözleşmeye binaen ....
 
 …
@@ -131,6 +141,8 @@ Davalı vekili cevap dilekçesi ile; davacı ile müvekkili arasında ... plakal
 İcra Müdürlüğünün 2016/13644 esas sayılı takip dosyası nedeniyle borçlu olmadığının tespitine, davalının tazminat talebinin reddine karar verilmiştir.
 
 ## Ankara BAM 22. HD 2026/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207846600)
 
 Davacı vekili Asliye Hukuk Mahkemesine hitaben düzenlediği dava dilekçesinde özetle; davalının müvekkilinin babası ... aleyhine icra takibi başlattığını, müvekkilinin babasının vefat etmesi üzerine müvekkilinin dosyaya mirasçı olarak eklenerek 29/03/2023 tarihli ödeme emrinin tebliğ edildiğini, ancak müvekkilinin bu tarihten önce 24/10/2022 tarihli mahkeme kararı ile süresinde mirası reddettiğini, borçtan sorumlu olmadığını ileri sürerek müvekkilinin takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -146,6 +158,8 @@ tarihli dilekçe ile görevsizlik kararı nedeniyle lehine vekalet ücreti veril
 
 ## İstanbul BAM 45. HD 2026/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207166100)
+
 GEREĞİ DÜŞÜNÜLDÜ:Dava, ... tarafından düzenlenen yurt dışı iş gezisi kapsamında taahhüt edilen hibe tutarının ödenmemesi nedeniyle organizatör firmanın sorumlu olduğundan bahisle başlatılan icra takip dosyalarından borçlu olmadığının tespiti istemine ilişkindir.İlk Derece Mahkemesince, "Davalı ... yönünden davanın kabulü ile bu davalı tarafından başlatılan İstanbul 33. İcra Müdürlüğünün ... sayılı icra dosyasında davacının davalıya borçlu olmadığının tespitine, kötü niyet tazminatının reddine, Davalı ... yönünden davanın kabulü ile bu davalı tarafından başlatılan İstanbul 12. İcra Müdürlüğünün ... sayılı icra dosyasında davacının davalıya borçlu olmadığının tespitine, kötü niyet tazminatının reddine, Davalı ... yönünden davanın kabulü ile bu davalı tarafından başlatılan İstanbul 22. İcra Müdürlüğünün ... sayılı icra dosyasında davacının davalıya borçlu olmadığının tespitine, kötü niyet tazminatının reddine, Davalı ... yönünden davanın kabulü ile bu davalı tarafından başlatılan İstanbul 9.
 İcra Müdürlüğünün... sayılı icra dosyasında davacının davalıya borçlu olmadığının tespitine, kötü niyet tazminatının reddine, Davalı ... yönünden davanın kabulü ile bu davalı tarafından başlatılan İstanbul 4. İcra Müdürlüğünün ... sayılı icra dosyasında davacının davalıya borçlu olmadığının tespitine, kötü niyet tazminatının reddine, " dair karar verilmiş olup, işbu karara yönelik davalılar vekilince istinaf yasa yoluna başvurulmuştur.6100 sayılı Hukuk Muhakemeleri Kanunu'nun 341/2. maddesinde "Miktar veya değeri üç bin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Ancak manevi tazminat davalarında verilen kararlara karşı, miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir.", aynı yasanın "Parasal sınırların artırılması" üst başlığı ile Ek Madde 1'de, "(1) 200 üncü, 201 inci, 341 inci, 362 nci ve 369 uncu maddelerdeki parasal sınırlar her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır.
 
@@ -153,6 +167,8 @@ Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları d
 İstinaf sınırının ise her bir davalı yönünden ayrı ayrı değerlendirilmesi gerekmektedir.Somut dosyada ise davanın açıldığı 26.06.2024 tarihi itibariyle geçerli olan kesinlik sınırı 28.250,00 TL'dir. İstinafa konu uyuşmazlıkta davacının borçlu olmadığının tespiti talep edilen davalı ... yönünden İstanbul 33. İcra Dairesi'nin .... sayılı dosyası yönünden dava değeri 24.966,73 TL, davalı ... yönünden İstanbul 12. İcra Dairesi'nin .... sayılı dosyası yönünden dava değeri 24.966,73 TL, davalı ... yönünden İstanbul 22. İcra Dairesi'nin .... sayılı dosyası yönünden dava değeri 24.966,73 TL, davalı ... yönünden İstanbul 9. İcra Dairesi'nin .... sayılı dosyası yönünden dava değeri 24.966,73 TL ve davalı ... yönünden İstanbul 4.
 
 ## Ankara BAM 21. HD 2026/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041600)
 
 Davacı dava dilekçesinde özetle; davalı banka ile dava dışı ... Ltd. Şti. arasında kredi sözleşmesi imzalandığını, bu sözleşmeye kefil olduğunu, davalı banka tarafından Konya 2.
 
@@ -169,6 +185,8 @@ Mahkemece; Dairemiz kaldırma kararı sonrası yapılan yargılama sonucunda; "1
 Hal böyle olunca istinaf incelemesine konu edilen Konya 2. İcra Müdürlüğü'nün 2015/8695 Esas sayılı dosyasına dayalı menfi tespit davasında konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına ilişkin Dairemizce, yeniden bir karar verilmesi gerekmiş, kural olarak menfi tespit davasında ispat külfeti davalı alacaklıda olmakla birlikte alınan rapor kapsamından dava tarihi itibariyle davacı yanın haksız olduğu kanıtlanamadığından yargılama harç ve giderleri ile vekalet ücreti yönünden sorumluluğun davalı yana ait olduğunun kabulü gerekmiştir.
 
 ## Ankara BAM 21. HD 2026/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041100)
 
 Davalı cevap dilekçesinde özetle; banka ile davacı şirket arasında kredi sözleşmeler akdedildiği, kredilerin teminatı olarak bir kısım taşınmazların ipotek edildiğini, kredilerin vadelerinde ödenmemesi üzerine hesabın kat edilerek Beyoğlu 48. Noterliği 26/04/2019 tarih ve 60537 yevmiye nolu ihtarnamesinin gönderildiğini, ihtarnameye rağmen kredi borcunun ödenmediğini, ilamsız takip yapılması sonucu şirket yetkilisi ve aynı zamanda kefili ...'in dosyaya icra taahhüdünde bulunduğunu, taahhüde rağmen ödeme yapılmayınca ipoteğin paraya çevrilmesi yolu ile Ankara Gayrimenkul Satış İcra Dairesi 2020/637 Esas sayılı dosyası ile takibe başlandığını, Ankara 5.
 

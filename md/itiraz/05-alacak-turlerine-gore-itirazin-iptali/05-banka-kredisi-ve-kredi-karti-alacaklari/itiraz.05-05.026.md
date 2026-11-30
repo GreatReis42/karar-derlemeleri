@@ -44,6 +44,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2021/1878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715018000)
+
 İLK DERECE MAHKEMESİNİN KARARI: Davacı banka ile davalı şirket arasında yapılan kredi sözleşmesinde diğer davalının müteselsil kefil olduğu, 28/06/2017 ve 30/03/2018 tarihli bilirkişi raporlarının esas hakkında hüküm vermeye elverişli olduğu, dava konusu teminat mektuplarının paraya çevrildiği,teminat mektubu borcu yönünden toplam 44.654,30-TL üzerinden, ticari kredili mevduat borcu yönünden toplam 4.648,52-TL ve gayri nakit alacak yönünden toplam 2.800-TLnin deposunu teminen itirazın kısmen iptaline ,nakit alacaklar üzerinden icra inkar tazminatına hükmedilmesine karar verilmiştir.
 
 …
@@ -58,6 +60,8 @@ Red edilen kısım için vekalet ücreti takdiri gerektiğine ilişkin davalı .
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... vekilinin istinaf başvurusunun KABULÜNE; Kocaeli 1. Asliye Ticaret Mahkemesi'nin 02.07.2018 Tarih 2015/1231 Esas 2018/360 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulü ile …
 
 ## Sakarya BAM 7. HD 2021/1796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711518300)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ... ilamsız takip yoluyla gönderilen ödeme emrine; ödeme emrindeki borca, faize ve yetkiye itiraz ettiklerini, genel yetki kuralları gereğince ihtiyati haciz başvurularında yetkili mahkemenin, aleyhine ihtiyati haciz istenen tarafın ikametgahının bulunduğu mahkeme de görülmesi gerektiğini, oysa davalının ikametgah adresinin Üsküdar/İstanbul olduğunu, bu nedenle yetkili mahkemenin İstanbul Anadolu Ticaret Mahkemeleri olduğuğu, takip talebinde bulunan T.
 
@@ -90,6 +94,8 @@ Somut olayda; davalının kredi kartı borcu için davacı banka tarafından ba�
 
 ## İstanbul BAM 12. HD 2021/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711114400)
+
 …
 
 : Dava; davacı- alacaklı banka tarafından İstanbul Anadolu ... İcra Dairesi' nin ... esas sayılı takip dosyası ile davalı- borçlu- müteselsil kefil aleyhine 107.676.12- TL asıl alacak - Ticari + 120.959.445 TL Asıl Alacak - ... ve ... Kart + 2.934,53 TL Faiz + 2.267.77 TL Faiz + 260,34 TL BSMV + 1.314,23 TL ihtarname masrafı olmak üzere toplam 235.417,23 -TL nakdi alacak ile gayri nakdi olan 10.150- TL çek kanuni karşılık tutarı olmak üzere genel toplam 245.567,23- TL alacağın tahsili için başlatılan icra takibine vaki davalı- borçlu- müteselsil kefilin itirazının iptali istemine ilişkindir. Nakit alacak bakımından hükmedilen tutarlar yönünden davalı taraf istinaf kanun yoluna başvurmamıştır.
@@ -101,6 +107,8 @@ Davacı vekilinin hesaba dahil edilmeyen fer' iler nedeniyle icra inkar tazminat
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 2019/1010 Esas-2021/372 Karar sayılı ve 13/04/2021 tarihli kararın HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın kısmen kabulüne …
 
 ## İstanbul BAM 44. HD 2021/1630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720856600)
 
 Mahkemenin red kararının gerekçelerinin dosya içeriğine uygun olmadığını, taraflar arasında akdi ilişkinin varlığının müvekkili şirketin ticari defterleri ile sabit olduğunu, bilirkişi raporunun 2. sayfasının cari hesap ekstresi bölümünde, taraflar arasında davaya konu faturalar dışında da faturalar bulunduğu ve bir kısım faturaların 20.03.2014 tarihinde kredi kartı ile ödendiği, bakiye alacak için icra dosyası açıldığının ispatlandığını, bu ispat karşısında, davalı tarafın dava konusu faturaların kendisine tebliğ edilmediği yönündeki itirazının yerinde olmadığını, itiraz içeriğinde fatura münderecatında geçen ürünlerin kendisine teslim edilmediği yönünde itirazının olmadığını, bu durumda davacının alacak miktarı tespit edilmiş olduğundan, davanın kabulü yerine red kararı verilmesinin usul ve yasaya aykırı olduğunu, 2-Sunulan delillerin, ticari defter incelemesinde karşı tarafın başkaca alımları olduğu ve bir kısım fatura alacağının ödenmiş olduğu, itirazın içeriği birlikte değerlendirildiğinde davanın ispatlandığını, 3-Delil listesinde açıkça yemin deliline dayanılmış olmasına rağmen yemin delilinin hatırlatılmamış olmasının usul ve yasaya aykırı olduğunu, izah ettiği ve re'sen
 dikkate alınacak hususlar doğrultusunda kararın kaldırılmasına, taleplerinin kabulüne karar verilmesini talep etmiştir.İnceleme 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. Maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacı tarafın talebi; ürün satarak faturalarını teslim ettiği davalının, borcunu ödemediği için hakkında başlatılan Bakırköy ... İcra Müdürlüğü'nün ... takip sayılı dosyasına haksız olarak itiraz ettiğinden bahisle, itirazın iptali ve %20 icra inkar tazminatı hükmedilmesine ilişkindir. Mahkemece, dava konusu fatura alacağının davacı defterlerine kayıt edilmiş olmasının başlı başına alacağın varlığını kanıtlamaya yeterli olmadığı, davacı tarafın alacağını yazılı delil ile ispatlayamadığı, dava dilekçesinde açıkça yemin deliline de dayanmadığından davanın reddine karar verilmiştir. Davacı şirketin 13/06/2016 tarihinde borçlu davalı aleyhine Bakırköy ...
@@ -155,6 +163,8 @@ Zira, anılan yasa maddesinin açık hükmü karşısında, dava dışı asıl b
 Davacı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi gereği ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/1105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672172000)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece, asıl borçluya kat ihtarı tebliğ edilmeden evvel kefile tebligat yapıldığı, bu nedenle davalının usulüne uygun temerrüte düşürülmediği, takipte istenen temerrüt faizinin haksız olduğu, davacının takip tarihine kadar akdi faize hak kazandığı, bu miktarın da asıl alacağa eklendiği, davalının sadece ödenmeyen asıl alacak ve ihtiyati hacizle ilgili masraf kalemi yönünden takipten sorumlu olacağı, bu durumda davacı bankanın temerrüt faizine hak kazanamayacağı, kredi sözleşmesinden kaynaklanan alacakların likit olduğundan bu miktar üzerinden inkar tazminatına hükmedildiği gerekçesiyle davanın kısmen kabulüne, takibin 1.341.651,01-TL asıl alacak, 606-TL ihtiyati haciz vekalet ücreti toplamı 1.342.257,01 TL üzerinden ve sadece asıl alacağa takip tarihinden itibaren ve takip talebinde istenen faiz cins ve oranında faiz uygulanmak suretiyle devamına, asıl alacağın % 20'si oranında icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 

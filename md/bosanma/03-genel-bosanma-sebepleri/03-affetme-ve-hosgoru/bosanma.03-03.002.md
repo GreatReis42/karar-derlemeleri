@@ -159,7 +159,7 @@ Yapılan soruşturma ve toplanan delillerden; davalı erkeğin kusurlu davranı�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161236100)
 
-Toplanan delillerden; tanık Mehmet Yaşar'ın beyan ettiği olaydan sonra, tarafların uzunca bir süre evlilik birliğini devam ettirdikleri, bu surette önceki olayların affedildiği, en azından hoşgörü ile karşılandığı anlaşılmaktadır. Sonrasında davalı kadından kaynaklanan başkaca kusurlu davranışının varlığı kanıtlanamamıştır. Affedilen veya hoşgörü ile karşılanan olaylara dayanılarak boşanma kararı verilemez. Gerçekleşen bu durum karşısında davanın reddi gerekirken, yazılı şekilde kabulü usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+Toplanan delillerden; tanık ...'ın beyan ettiği olaydan sonra, tarafların uzunca bir süre evlilik birliğini devam ettirdikleri, bu surette önceki olayların affedildiği, en azından hoşgörü ile karşılandığı anlaşılmaktadır. Sonrasında davalı kadından kaynaklanan başkaca kusurlu davranışının varlığı kanıtlanamamıştır. Affedilen veya hoşgörü ile karşılanan olaylara dayanılarak boşanma kararı verilemez. Gerçekleşen bu durum karşısında davanın reddi gerekirken, yazılı şekilde kabulü usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2015/23105 K.
 

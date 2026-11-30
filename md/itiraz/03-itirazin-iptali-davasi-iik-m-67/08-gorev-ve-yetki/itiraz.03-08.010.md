@@ -35,6 +35,8 @@ sözleşme gereği %50 peşin ödeme olan 11.600,00 Euro'yu ödemenin tamamland�
 
 ## İstanbul BAM 12. HD 2026/483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198626500)
+
 GEREKÇE : Bir adet fatura bakiyesinin tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Davacı tarafından 02.10.2023 tarihli 3.910-USD bedelli faturaya dayalı olarak icra takibi başlatılmış, davalı icra dairesinin yetkisine ve borca itiraz etmiş ise de dava tarihinden evvel davalının 70.000-TL ödeme yaptığı icra dosyasına bildirilerek,kalan alacağın TBK'nın 100 maddesine uygun olarak kalan alacağın tahsili için elde ki davayı açmıştır. Henüz itirazın iptali davasının açılmadığı bir evrede borçlunun itiraza konu borcu kısmen veya tamamen ödemesi mümkündür. Borcun kısmen ödendiği hallerde, itirazdan sonra ödenen miktar için itirazın iptalinin istenilmesinde hukuki yarar yoktur. (Yargıtay HGK'nın 2017/11-80 Esas, 2017/889 Karar sayılı ve 03/05/2017 tarihli; 2011/19-532 Esas, 2011/640 Karar sayılı ve 19/10/2011 tarihli;
 2011/13-29 Esas, 2011/56 Karar sayılı ve 09/02/2011 tarihli kararları) İcra takibinden sonra, itirazın iptali davasından önce TBK'nın 100. maddesine göre, yapılan kısmi ödemelerin öncelikle takipten önce ki işlemiş faiz + takipten ödeme tarihine kadar işleyecek faiz, icra vekalet ücreti, takip masraflarına mahsup edilmesi gerekir.TBK'nın 100 maddesine göre takip tarihinden sonra yapılan ödeme tarihine göre faiz işletilerek, icra masrafları, icra vekalet ücreti alacağa ilave edilerek kısmi ödemenin dosya borcundan mahsubu gerekir. Davacı tarafça, TBK'nın 100 maddesi uyarınca hesaplama yapılarak itirazın iptali davası açılmıştır.Bu halde kısmi ödenen miktar öncelikle ferilere mahsup edileceğinden kalan alacak daima asıl alacak olacaktır.HMK'nın 6. maddesi gereği genel yetkili mahkeme, davalının yerleşim yeri mahkemesidir. Sözleşmeden kaynaklanan davalarda, HMK’nın 10. maddesi gereğince borcun ifa yeri mahkemesi de yetkilidir.
 TBK'nın 89/1 maddesine göre, aksine bir anlaşma yoksa para borçları alacaklının ödeme zamanındaki yerleşim yerinde, parça borçları, sözleşmenin kurulduğu sırada borç konusunun bulunduğu yerde, bunların dışındaki bütün borçlar, doğumları sırasında borçlunun yerleşim yerinde ödenir.Borçlu tarafından icra dairesinin yetkisine de itiraz edildiği halde mahkemece bu itiraz karara bağlanmamış ise de ; alacaklının yerleşim yeri icra dairesinde takip başlatıldığından yetki itirazı doğru olmadığından,usulü bu hatanın üzerinde durulmamıştır.Mahkemenin yetkisine itiraz edilmemiştir.Yargılamada dava dilekçesi, bilirkişi raporu, gerekçeli karar tebliği aynı adreste yapılmıştır.Mahkemece; TBK 100 maddesine dayalı hesaplama sonucu kalan miktara hükmedilmiş,mükerrer olacak şekilde takip tarihinden itibaren faiz işletilmesi yerinde değil ise de bu husus davalı tarafça istinaf edilmemiştir.Açıklanan nedenlerle karara ilişkin istinaf nedenleri yerinde olmayan davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -55,6 +57,8 @@ HMK'nın 331/2. maddesi gereğince görevsizlik, yetkisizlik veya gönderme kara
 
 ## Sakarya BAM 5. HD 2026/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197575100)
+
 Davalı vekili cevap dilekçesinde; davacının dava dilekçesi ekinde sunduğu sözleşmeyi ve haksız davasını kabul anlamına gelmemek kaydıyla; işbu dava Sakarya Asliye Ticaret Mahkemeleri nezdinde açıldığını, ancak davacı tarafından ibraz edilen sözleşmenin 23/2. maddesinde açıkça “Sözleşme kapsamında KOCAELİ Mahkemeleri ve icra daireleri yetkilidir.” hükmü yer aldığını, bu düzenleme karşısında, davacının uyuşmazlığa konu alacak bakımından yetkisiz icra dairesinde icra takibi başlattığı; anılan takibe yapılan itiraz üzerine de yetkisiz mahkemede işbu itirazın iptali davasını ikame ettiği anlaşıldığını, İcra takibi ve dava konusu alacak ile ilgili davalının herhangi bir borcu bulunmadığını, alacaklı olduğunu iddia eden davacının bunu ispatlaması gerektiğini, davalı şirket başka bir elektrik dağıtım şirketinden hizmet almakta olup davacı'dan herhangi bir hizmet alınmadığını belirterek davanın usulden ve esastan reddini talep etmiştir.
 
 …
@@ -70,6 +74,8 @@ Davacı vekili cevap dilekçesinde; davalının istinaf başvuru dilekçesinde b
 Somut olayda, davacı dağıtım şirketinin tarafın dayandığı ve davalı ile Sepaş arasında düzenlendiği iddia edilen 01/03/2018 tarihli perakende satış sözleşmenin 23 maddesinde yapılan yetki sözleşmesi tarafların tacir olması itibariyle geçerlidir. Bu yetki sözleşmesiyle sözleşme hüküm ve tatbikinde doğabilecek ihtilafların halli mercii Kocaeli Mahkemeleri ve İcra Daireleri kararlaştırılarak Kocaeli Mahkemeleri münhasır yetkili mahkeme haline getirilmiştir. Davalı vekili HMK'nın 19/2 ve 116/1-a maddelerine uygun olarak süresinde yetki itirazında bulunmuştur. Davalı tarafından icra dairesinin yetkisine yapılan itiraz da bulunmadığı, davalı eldeki itirazın iptali davasında mahkemenin yetkisine itiraz ettiğinden mahkemenin yetkisine yapılan itirazın incelenmesi ile yerel mahkemenin yetkisiz olması nedeniyle dosyanın Kocaeli Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine karar verilmesinde usul ve yasa yönünden herhangi bir hata bulunmadığından davalı vekilinin istinaf başvurusunun reddine karar verilmesi gerektiği sonucuna ulaşılmıştır.
 
 ## İstanbul BAM 17. HD 2026/396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202612700)
 
 Davacı vekili dava dilekçesinde özetle; davalı, müvekkili şirketle 11-14 Kasım 2023 tarihleri arasında düzenlenen ...Fuarı’na katılım sözleşmesi ve reklam sözleşmesi yaptıklarını, sözleşmeyle ödemeyi taahhüt ettiği reklam sözleşmesi bedelini bugüne kadar ödemediğini, müvekkili alacağı için yapılan icra takibi de davalının itirazı üzerine durduğunu, davalının itirazı haksız olduğunu ileri sürerek dilekçesinde bildirmiş olduğu diğer nedenlerle; öncelikle davalının itirazının iptaline, haksız itiraz nedeniyle müvekkili lehine %20’dan aşağı olmamak üzere inkâr tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -88,12 +94,16 @@ Somut olayda taraflar arasındaki sözleşmenin 6.13 maddesinde de taraflar aras
 
 ## Tekirdağ BAM 2. HD 2026/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198685000)
+
 …
 
 ........Asliye Ticaret Mahkemesince ise; "...davacının faturadan kaynaklanan alacağın tahsili için davalı aleyhine ..... İcra Müdürlüğünün ....... esas sayılı dosyası ile icra takibi başlattığı, davalı borçlunun itirazı üzerine takibin durduğu, davacının işbu dava ile itirazın iptali ve icra inkar tazminatı isteminde bulunduğu, ...... Asliye Hukuk Mahkemesinin ....... tarihli ....... esas ve ....... karar sayılı ilamı ile görev nedeniyle davanın usulden reddine karar verildiği anlaşılmakla, dosya mahkememizin işbu esas numarasını alarak yargılamaya devam edilmiştir. Dava konusunun TTK'nın 4/1. maddesinde bentler halinde sayılan davalardan yani mutlak ticari dava niteliğinde olmadığı, davalının tacir olduğu, ancak gelen müzekkere cevaplarından davacının serbest meslek kazanç defteri tuttuğu, tacir sıfatının bulunmadığı anlaşılmakla;
 6102 sayılı Türk Ticaret Kanunu'nun 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılmasının davanın niteliğini ticari hale getirmeyeceğinden, somut olayda nispi ticari davanın da bulunmadığı, mahkememizin görevli olmadığı dosya içerisinde yer alan yazı cevaplarıyla sabit olduğundan, uyuşmazlık konusu itibariyle mutlak ticari dava ve anlatılan hususlar gözetildiğinde nispi ticari dava söz konusu olmadığından,..." gerekçesiyle karşı görevsizlik kararı verilerek olumsuz görev uyuşmazlığının giderilmesi için dosyanın Tekirdağ Bölge Adliye Mahkemesi ilgili hukuk dairesine gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2026/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198390300)
 
 Davacı vekili istinaf dilekçesinde özetle; Somut olayda, zaman aşımına uğramış bonoya dayalı icra takibine yapılan itiraz üzerine, TTK m.732’de düzenlenen sebepsiz zenginleşme hükümlerine dayanılarak itirazın iptalinin talep edildiğini, bu nedenle dava, TTK’da düzenlenen hususlardan biri olduğundan, tarafların tacir olup olmamasına bakılmaksızın mutlak ticari dava niteliğinde olduğunu, dolayısıyla görevli mahkemenin Asliye Ticaret Mahkemesi olduğundan ilk derece mahkemesince usul ve yasaya aykırı olarak verilen görevsizlik kararının kaldırılmasını talep etmiştir.
 
@@ -108,6 +118,8 @@ Buna göre eldeki dava TTK'da düzenlenen bir uyuşmazlıktan kaynaklandığınd
 -İSTANBUL ANADOLU ... ASLİYE TİCARET MAHKEMESİ'nin .../09/2025 tarih ve 2023/.... Esas- 2025/.... Karar sayılı kararının HMK'nın 353/1-a3 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2026/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202553400)
 
 Davalı adına usulüne uygun olarak tebligat çıkarılmış olup, tebligat parçasının 02/12/2019 tarihinde tebliğ edildiği, ancak davalının süresi içerisinde cevap dilekçesi ibraz etmediği görülmüştür.
 
@@ -125,6 +137,8 @@ Dava dosyası kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri
 
 ## Tekirdağ BAM 4. HD 2026/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200255900)
+
 Davacı vekili .......... tarihinde sunduğu dava dilekçesinde; Davacının müvekkili sigorta şirketi nezdinde .......... tarihlerini kapsar .......... Sigorta poliçesi ile sigortalı olduğunu, .......... günü, ......... Tatil sitesinde bulunan sigortalı konutun bulunduğu sokakta davalıya ait rögarın geri tepmesi neticesinde yoğun bir şekilde akan suların konutun zeminine dolarak bina içerisinde yer alan sabit kıymetlerine ve eşyalarına sirayet etmesi sonucunda evin bir çok yerine zarara neden olduğunu, davalıların sigortalının konutundaki hasarın meydana gelmesinde sorumluluğu bulunduğunu, ekspertiz raporuyla hasarın miktarı ve boyutu tespit ettirildiğini, hasarın teminat kapsamında kaldığını ve hasar bedelinin ...............
 
 …
@@ -133,6 +147,8 @@ Görev kuralları kamu düzenine ilişkin olup, yargılamanın her aşamasında 
 Buna göre, dava dışı sigortalının tacir sıfatının bulunmadığı anlaşılmakla; taraflar arasında nispi ticari davanın da olmadığı, dolayısıyla uyuşmazlığa bakmakla mahkememizin görevli olmadığı, genel görevli mahkeme olan Asliye Hukuk Mahkemelerinin görevli olduğu kanaatine varılarak davalı ................ Genel Müdürlüğü yönünden Mahkememizin görevsizliğine, HMK'nın 114/1-c ve 115/2 maddeleri uyarınca davanın usulden reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçesi ile; "A-1-) Davalı .......... Belediye Başkanlığı yönünden; HMK'nın 114/1-b ve 115/2 maddeleri uyarınca dava şartı noksanlığı nedeni ile davanın usulden reddine, B.)1-Davalı ............. Genel Müdürlüğü yönünden; Mahkememizin görevsizliğine, HMK'nin 114/1-c ve 115/2 maddeleri uyarınca dava şartı noksanlığı nedeni ile davanın usûlden reddine" karar verilmiştir.
 
 ## Ankara BAM 21. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199758700)
 
 Davalı .... Genel Müdürlüğü vekili cevap dilekçesinde özetle; yetkili mahkemenin Asliye Ticaret Mahkemeleri olduğunu, davanın dava şartı olan arabuluculuk başvurusu yapılmadan açıldığını, davaya konu edilen alacağın miktarının belli olmasından dolayı belirsiz alacak davası olarak açılamayacağını, Gölbaşı 1.
 
@@ -150,6 +166,8 @@ Ankara 6. Asliye Ticaret Mahkemesi'nin 15/10/2025 tarih 2023/386 Esas 2025/713 K
 
 ## İstanbul BAM 14. HD 2026/303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199164700)
+
 Davalılar vekili, savunmasında özetle; dava dışı ... Ltd.
 
 …
@@ -166,6 +184,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalılar vekilinin istinaf başvurusunu
 
 ## Sakarya BAM 5. HD 2026/295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194309500)
+
 Davalı cevap dilekçesinde özetle;
 
 Davacı şirketin başka bir firmaya devrolması nedeniyle kararın devralan şirket yönünden verilmesi gerektiğini, ayrıca müvekkil şirketin adresinin Bursa olması sebebiyle davanın Bursa Asliye Ticaret Mahkemelerinde görülmesi gerektiğini belirterek yetki itirazında bulunduğunu, icra takibine konu edilen iki faturadan 33.645,11 TL bedelli olanın banka kanalıyla ödendiğini ve dekontunun mevcut olduğunu, 39.325,20 TL bedelli faturanın ise teslim edilmeyen ve üzerinde anlaşma sağlanmayan "kalıp bedeline" ilişkin olduğunu, bu faturaya karşı iade faturası kesildiğini, üretim aşamasındaki kalıp maliyetinin ürün bedeli dışında ayrıca talep edilmesinin ticari teamüllere aykırı olduğunu savunarak; haksız davanın reddine, bedeli ödenmiş ve mesnetsiz alacaklar için takip başlatan davacı aleyhine %20’den az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
@@ -179,6 +199,8 @@ Davacı şirketin başka bir firmaya devrolması nedeniyle kararın devralan şi
 İlamsız bir takipte yetkili icra dairesi de İİK.'nun 50. maddesinin yollaması ile HMK. genel hükümlerine göre belirlenecektir. HMK.'nun 6. maddesine göre, genel yetkili icra dairesi, davalı gerçek veya tüzel kişinin takibin yapıldığı tarihteki yerleşim yeri icra dairesidir. Aynı Kanun'un 10. maddesine göre ise, sözleşmeden doğan takiplerde, sözleşmenin ifa edileceği yer icra dairesi de yetkilidir. Bu da özel yetkiye ilişkin bir düzenlemedir. Takip, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir. Takibin konusu para borcu olduğunda ise, davanın açıldığı tarihte yürürlükte bulunan 6098 sayılı TBK.'nun 89. maddesine göre, aksi kararlaştırılmadıkça para borçları, alacaklının ödeme zamanındaki yerleşim yerinde ifa edilecektir.
 
 ## İstanbul BAM 43. HD 2026/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193894300)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ",davacı talebinin taşıma sözleşmesinden kaynaklanan faturanın tahsili talebiyle başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkin olduğu, taşımanın deniz yolu ile yapıldığı ve denizcilik ihtisas mahkemesinin görev alanına girdiği anlaşıldığından, davanın denizcilik ihtisas mahkemesinde görülüp sonuçlandırılması gerekmekle, davanın 6100 sayılı Yasanın 114/1-c maddesi ve 115/2. maddesi gereğince görev dava şartı yokluğu nedeni ile usulden REDDİNE," karar verilmiştir.
 
@@ -194,6 +216,8 @@ Bu durumda ilk derece mahkemesinin yazılı şekilde davanın görev/dava şart�
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197765500)
 
 Davacı yüklenici vekili; davacı şirket tarafından, davalı borçlu aleyhine, İstanbul 35. İcra Müdürlüğü'nün ... Esas sayılı dosyasından ilamsız icra takibi yapıldığını ve davalı borçlu tarafından takibe, borca, faize, tüm ferilerine ve icra müdürlüğünün yetkisine itiraz edilmesi üzerine icra müdürlüğü tarafından takibin durdurulduğunu, davalı borçlu borca itiraz dilekçesinde; adreslerinin ekli vekaletnameden ve mersis kayıtlarından da anlaşılacağı üzere yetkili icra müdürlüğünün İstanbul Anadolu İcra Müdürlüğü yetki sınırları içinde olduğunu iddia ettiğini, ancak gerek icra dosyasında mevcut vekaletname incelendiğinde gerek davalı tarafın borca itiraz dilekçesi gerek vergi dairesi kayıtları ve gerekse de takip tarihi itibari ile davalı borçlu şirketin ticari sicil kayıtları incelendiğinde adresinin "...
 

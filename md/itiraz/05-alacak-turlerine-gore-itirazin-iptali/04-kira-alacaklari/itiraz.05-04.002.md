@@ -132,6 +132,8 @@ Davacı vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazları
 
 ## Yargıtay 11. HD 2026/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203571600)
+
 Davacı vekili dava dilekçesinde; davalı... Den. Tic. ve San.
 
 …
@@ -151,6 +153,8 @@ Dava, zaman çarteri sözleşmesi niteliğindeki ... uyarınca davacı tarafınd
 V. SONUÇ: Yukarıda açıklanan nedenlerle, davalı ...V. vekilinin temyiz itirazlarının reddi ile İlk Derece Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2026/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209570600)
 
 Davacı vekili dava dilekçesinde; davalının fuzuli şagil olduğunu ileri sürerek ecrimisil talebinde bulunmuştur.
 
@@ -185,6 +189,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196195000)
+
 Davacılar vekili; davacıların murisinin 09.12.2015 tarihinde satın aldığı taşınmazın eski maliki ile davalı arasında 01.03.2010 başlangıç tarihli kira sözleşmesi bulunduğunu, kiralananın davalı kiracı tarafından 02.04.2019 tarihinde tahliye edildiğini, ödenmeyen bakiye 215.600,00 TL kira bedeli alacağının tahsili için aleyhine başlatılan takibin davalı tarafın haksız itirazı üzerine takibin durduğunu ileri sürerek; takibe vaki itirazın iptaline, davacılar lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -200,6 +206,8 @@ Bozmaya uyan İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kar
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201196100)
 
 Davacı vekili; taraflar arasında 03.09.2010 başlangıç tarihli yazılı kira sözleşmesi bulunduğunu, sözleşmenin 5. maddesinde yıllık kira artışlarının ÜFE ve TÜFE ortalaması alınarak belirleneceğinin kararlaştırıldığını, davalının artışlı faturaları kabul ettiği halde artış miktarlarını ödemediğini, davalının aleyhine fark kira bedellerinin tahsiline yönelik başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına ve davalı aleyhine icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -217,6 +225,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2026/288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201194600)
+
 Davacı vekili; Belediye Encümeninin 06.11.2017 tarihli ve 2161-942 sayılı kararı ile ".... Kompleksi İntifa Hakkı Karşılığı İnşaatı ve İşletme İhalesi" işinin 80.000.000,00 TL + KDV yatırım bedeli karşılığında 30 yıl süreyle ve yıllık 4.500.000,00 TL bedelle davalıya verildiğini, davalı ile 11.12.2007 tarihli kira sözleşmesi imzalandığını, 2019 yılı için tahakkuk eden toplam 10.114.997,58 TL kira bedeli borcundan davalının ödediği 6.643.763,00 TL'nin mahsubu ile kalan 3.471.234,58 TL kira bedeli ve 326.296,05 TL faizinin tahsili için balatılan takibe haksız itiraz edildiğini ileri sürerek; takibe vaki itirazın iptali ile davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -233,9 +243,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2026/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202444400)
+
 Kira sözleşmesini devralan alacaklı şirket, borçlu şirket aleyhinde kira alacağına dayalı olarak taşınmazların ilamlı icra yolu ile tahliyesi için takip başlatmış olup takip talebine 20.03.2013 tarihli kira sözleşmesi eklenmiştir. Borçlu şirket icra müdürlüğüne yaptığı itiraz dilekçesinde herhangi bir açıklama yapmadan borca, faize ferilerine itiraz etmiştir. Takibe konu kira sözleşmesi 20.03.2013 tarihli olup, 10 yıllıktır. Sözleşmenin 3. maddesinin 3.1. fıkrasında, kira bedelinin aylık 12.000 USD+KDV olduğu, kira bedellerinin 3ödenmesinin bu sözleşmenin tapuya şerhi ve akaryakıt istasyonundaki gerekli her tür izin lisans ruhsat ve belgelerin temin edilerek fiilen satışa başlanması koşuluna bağlı olduğu hükmü mevcuttur. Kiranın USD olarak aynen veya kirayı ödeme tarihinde ilan olunan T.C. Merkez Bankası USD döviz kuru üzerinden hesaplanacak Türk Lirası karşılığı ödeme konusunda seçimlik hakkı olduğu vurgulanmıştır.
 
 ## Yargıtay 3. HD 2026/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195777800)
 
 Davacı vekili; davalının 01.08.1992 tarihli kira sözleşmesi kapsamında kiracı olarak kullanmakta olduğu taşınmazın 3/4 payını satın aldığını, 1/4 payın ise davacıya ait olduğunu, sözleşmede kira bedelinin her yıl %50 oranında artırılacağının kararlaştırıldığını, davalının 01.08.2011-01.08.2012 kira yılına ilişkin 560.952,00 TL kira bedelini ödemediğini, alacağın tahsili için başlatılan icra takibine haksız olarak itiraz edildiğini ileri sürerek; takibe vaki itirazın iptaline ve davacı lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -253,9 +267,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 5. HD 2025/17564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203188700)
+
 SAYISI : 2024/378 Esas, 2024/ 93... sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, kira sözleşmesinin feshi sebebiyle ödenen kira bedellerinin iadesine ilişkin başlatılan icra takibine itirazın iptali istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 4. HD 2025/12717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186065600)
 
 Davalılar ... ve ... vekilleri cevap dilekçelerinde; mahkemenin görevsiz olduğunu, dava konusu iddiaların ticari anlamda alacak iddiası olup davacı tarafın arabuluculuk müessesesine başvurmadan dava açmış olması nedeniyle dava şartı bulunmadığını, davacı kurumun dava açmakta hukuki yararı olmadığını, davacının % 20'den aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 

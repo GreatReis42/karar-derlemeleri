@@ -112,7 +112,7 @@ Dava, haksız eylem nedeniyle uğranılan zararın tazmini istemine ilişkindir.
 
 …
 
-İstanbul ili Beşiktaş ilçesi Bebek Mahallesi 140 ada 8 parsel sayılı ana taşınmazın, mesken niteliğindeki 1. Blok 9 nolu bağımsız bölümün tamamının Nadire Tuncer adına kayıtlı olduğu, (Kapatılan) Fatih 2. Sulh Hukuk Mahkemesinin 2003/64 E. sayılı veraset ilamına göre Nadire Tuncer'in 16.12.2002 tarihinde ölümü ile geriye mirasçı olarak davacı ...'in kaldığı, başkaca mirasçı bulunmadığı, 11 nolu bağımsız bölümün ise 1/2 hissesinin ..., 1/2 hissesinin ise Fatma ... adına kayıtlı olduğu görülmüştür.
+İstanbul ili Beşiktaş ilçesi Bebek Mahallesi 140 ada 8 parsel sayılı ana taşınmazın, mesken niteliğindeki 1. Blok 9 nolu bağımsız bölümün tamamının ... adına kayıtlı olduğu, (Kapatılan) Fatih 2. Sulh Hukuk Mahkemesinin 2003/64 E. sayılı veraset ilamına göre ...'in 16.12.2002 tarihinde ölümü ile geriye mirasçı olarak davacı ...'in kaldığı, başkaca mirasçı bulunmadığı, 11 nolu bağımsız bölümün ise 1/2 hissesinin ..., 1/2 hissesinin ise Fatma ... adına kayıtlı olduğu görülmüştür.
 
 ## Yargıtay HGK 2022/5 K.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980482800)
+
 A.Ş. nezdindeki hak ve alacakları 04.08.2016 tarihli temlikname ile temlik edilmiş ve temlikname aynı gün davalıya gereğini yerine getirmesi için teslim edildiğini, ancak davalının sonradan öğrenildiğine göre, temliknameyi, teminat olarak temlikini istediği hak ve alacakların doğacağı üçüncü kişi nezdinde zamanında takip edip işletemediğini ve geciktiğini, davacı müvekkilin 04.08.2016 tarihinde kendisinden talep olunan temliknameyi imzalayıp, davalı yana teslim etmekle, üzerine düşen yükümlülükleri yerine getirdiğini, temlik sözleşmesinin imzalanması ile davacı müvekkilin, temlik olunan hak ve alacaklar üzerinde bir yetkisi kalmadığından, davacı müvekkil, temlik sözleşmesini imzalamak ile üzerine düşen yükümlülüğü tam ve eksiksiz olarak yerine getirdiğini, devamında temlik olunan hak ve alacaklar üzerinde işlem yapmaya ne yükümlülüğü ne de hakkı olmadığını, davalının kendi takvimini oluşturmada hataya düştüğünü, davacı müvekkilden finansal kiralama sözleşmesi konu ürünlerin kullanılması ile elde edilecek gelirleri temlik aldığını, satıcıya finansal kiralama sözleşmesi konusu ürünlerin alım bedellerini ödemede temerrüde düştüğünü, davacı müvekkilin temlik sözleşmesini imzalamasından
 5 ay 16 gün sonra icra takibinin açılmasına ve dava konusu zararların oluşmasına sebebiyet verdiğini, davacı müvekkil, temliknameyi imzaladıktan sonra, temlik konusu hak ve alacaklarla ilgili bir tasarrufta bulunamamış, temlikin işlenmesi ve teyidinin alınması ile ilgili işlemlerin davalı tarafından takip edildiğini, davalının temlik teyidini 05.05.2017 tarihinde aldığını beyan etmekte ise de davacı müvekkilin 04.08.2016 günü sonrası yürütülen işlemlerde bir sorumluluğu kalmadığını, temlik teyidinin alınamadığından bahisle satıcı firmaya ödemelerin yapılmadığını, icra takibine sebebiyet verildiğinden haberi olmadığını, davalı tarafça bu konuda uyarıldığını, davacı müvekkilin temlik sözleşmesini kendisinden talep edildiği zaman imzalamak kaydıyla yükümlülüklerini yerine getirdiğini ve kendisine bir kusur atfedilemeyeceğini, davalının istinaf talebinin reddi ile ilk derece mahkemesi kararının onanmasını talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 
@@ -33,6 +35,8 @@ Davanın konusu İİK 72. maddeye göre açılan menfi tespit davasıdır.Davac�
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 10. Asliye Ticaret Mahkemesi'nin 05/11/2019 tarih, 2018/64 E., 2019/843 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936342100)
 
 İcra Müdürlüğünün ... esas sayılı dosyasında davalı tarafa borçlu olmadığının tespitine; yine ikinci parti 300 adet takım elbise satışına ilişkin anlaşmanın davalı tarafından ifa edilmemiş olması nedeniyle, davacının fazladan ödediği 20.894,00TL'nin sebepsiz zenginleşme hükümleri çerçevesinde davacıya iadesine karar vermiştir. 6100 Sayılı HMK'nun 26/1 fıkrası uyarınca, hakim tarafların talep sonuçlarıyla bağlı olup, ondan fazlasına veya başka bir şeye karar veremez.
 Davacının ne dava dilekçesinde harçlandırarak, ne de ıslah yolu ile, varlığı iddia olunan ikinci parti mala ilişkin ödenen tutarın iadesini talep etmemiş olması, yalnızca dava konusu takibe yönelik menfi tespit ve istirdat talebinde bulunması karşısında, mahkemenin HMK'nun 26 maddesine aykırı biçimde talep olunmayan şey hakkında hüküm kurması isabetsiz olup, kamu düzenine ilişkin bu husus HMK'nun 355 maddesi uyarınca re'sen nazara alınmıştır.Dava konusu uyuşmazlık; davacının dava konusu takip dayanağı faturadan ötürü davalıya bakiye borcu bulunup bulunmadığı, fatura içeriğinin taraflar arasındaki anlaşmaya aykırı olup olmadığı, fatura muhtevası takım elbiselerin birim fiyatının ne olduğu, kaç adet ürün teslim edildiği, faturaya süresinde itiraz edilip edilmediği noktalarında toplanmaktadır.
@@ -46,6 +50,8 @@ Davacının kendi adına ürün ve faturayı tesellüm hususunda temsil yetkisi 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davalının istinaf başvurusunun KABULÜ ile; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 31/12/2020 2016/720 Esas - 2020/756 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934770000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/07/2023 tarih 2023/480 Esas sayılı ara kararında; "....Bu itibarla Mahkemece asıl uyuşmazlığı çözecek nitelikte ihtiyati tedbir kararı verilmesine hukuken imkan bulunmadığı gibi taraflar arasındaki uyuşmazlığın yargılamayı gerektirdiğinden istemde HMK 389 ve devamı madde hükümlerinde ön görülen koşullar gerçekleşmediğinden davacı vekilinin İstanbul Anadolu ...
 
@@ -63,6 +69,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 12. HD 2023/1364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933408300)
+
 …
 
 :6100 sayılı HMK'nın 107/1 maddesi uyarınca; “Davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkansız olduğu hallerde, alacaklı, hukuki ilişkiyi ve asgari bir miktar ya da değeri belirtmek suretiyle belirsiz alacak davası açabilir. Davacı tarafça; davalı tarafından başlatılan icra takibi ile sınırlı olmamak üzere ancak söz konusu icra takibin de kapsayacak şekilde davalıya hiçbir borcunun olmadığının tespiti ile şimdilik 1.000 TL üzerinden belirsiz menfi tespit davasının kabulüne karar verilmesi talep edilmiştir.Dava dilekçesinde ,davacının talep sonucu belirsizdir. Davacının icra takibinde talep edilen alacağa karşı menfi tespit isteği anlaşılabiliyorsa da, dava dilekçesinde davacı tarafından davalıya verildiği bildirilen 750.000-TL bedelli üç adet çekten davalı tarafından düzenlenen 2022 tarihli bir adet faturadan söz edilmekte ise de bu çekler ve fatura nedeniyle menfi tespit isteği bulunup bulunmadığı anlaşılamamaktadır. Kural olarak menfi tespit davası kısmi olarak açılamaz.
@@ -73,12 +81,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 43. HD 2023/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980070200)
+
 Davalı taraf söz konusu ödemeleri kabul ettiğine göre bu ödemelerin davaya konu kambiyo senedi alacağından düşülmesi gerekir. Bilirkişi tarafından, davalı defterinde kaydı bulunmayan toplam 8.000,00 TL bono ve 7.500,00 TL bedelli çeki 48.721,16 TL tutarlı faturadan düşmüş ise de, dava cari hesap veya faturadan kaynaklı olmayıp kambiyo senedinden dolayı borçlu olmadığının tespiti davası olup, söz konusu bono ve çek bedelinin fatura bedelinden düşülmesi doğru değildir. Ayrıca, bono ve çekin davalı elinde bulunduğu hususunda ihtilaf bulunmayıp, bu senetlerin davalı ticari defterinde kayıtlı olmamasının sonuca bir etkisi bulunmamaktadır. Dava konusu senet bedellerine ilişkin başka bir ödeme ile bir kısım senetlerin avans olarak verildiği ispat edilemediğine göre, davacının davalının da kabulünde olan 24.471,72 TL itibariyle borçlu olmadığının tespitine karar verilmesi gerekir. Davacı tarafça, teslimin ispatlanması gerektiği ileri sürülmüş ise de, dava kambiyo senetlerine dayalı olup, bu senetler alacağın ispatı için tek başına yeterlidir. Davacı tarafın bu senetlerin aksini ispatlaması gerekir.
 Bu nedenle davanın 24.471,72 TL üzerinden kabulüne karar verilmesi gerekirken 39.930,72 TL üzerinden kabulüne karar verilmesi doğru olmamıştır.HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin yerinde görülmeyen istinaf başvurusunun reddine, ilk derece mahkemesince davacının davalıya 39.930,72 TL borçlu olmadığından bahisle davanın kısmen kabulüne karar verilmesi isabetli görülmemiş ve bu nedenle davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından Dairemizce ilk derece mahkemesi kararı düzeltilerek yeniden esas hakkında aşağıdaki şekilde karar verilmiştir.
 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947045500)
 
 Davacı vekili dava dilekçesinde özetle; davacı aleyhine borçlu olduğu iddiasıyla icra takibi başlatıldığını, icra takibinin davacının 18/03/2015 tarihinde davalı ... Bankası ile imzaladığı kefalet sözleşmesine dayandığını, dayanak kefalet sözleşmesinin kanunun emrettiği şekil şartlarına uygun olarak kurulmadığını, şekil şartına uygun kurulmayan sözleşmenin hüküm doğurmayacağını, icra takibine esas sözleşmenin kefalet tutarı, para cinsi, kefalet tarihi ve kefaletin daha önceki borçları karşılayıp karşılamadığını belirten hanelerin davacı tarafından kendi el yazısı ile doldurulmadığını, müvekkilinin bankaya oğlunun iş yapacağı ....
 
@@ -90,6 +102,8 @@ temerrüt 14/05/2015 tarihinde oluşmuş ise de icra takibindeki talep de nazara
 borçlunun borcunun bulunduğu, davacının da ipotek senedi kapsamında ipotek limitince sorumlu olduğu, gayrinakit çek depo talebinden kaynaklı taleple ilgili olarak ipotek senedinin dayanağının asıl borçlunun kredi sözleşmesi kapsamında borcuna ilişkin olduğu, genel kredi sözleşmesinde çek deposuna ilişkin hüküm bulunmadığından asıl borçlunun çek deposundan sorumlu tutulamayacağı, bu haliyle davacı ipotek verenin de sorumlu olamayacağı, davacının tazminat talebinde bulunmuş ise de; davalı tarafça kötü niyetle takibe geçildiği hususu kanıtlanamadığı, nakit alacaklar yönünden nispi harç hesaplanmış ve nispi vekalet ücreti, gayrinakit alacak yönünden maktu harç hesaplanmış ve maktu vekalet ücretine takdir edilmesi gerektiği gerekçesiyle asıl davada davanın kabulüne, davacının Ankara 29.
 
 ## İstanbul BAM 44. HD 2023/1232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952999700)
 
 Dava, menfi tespit ve çek istirdat istemine ilişkindir.
 
@@ -108,6 +122,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 16. HD 2023/1129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918598500)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 8.
 
 …
@@ -119,6 +135,8 @@ Ancak somut olayda, davaların ilgili icra dosyalarının, takip dayanaklarını
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 10/11/2022 tarih ve 2020/578 Esas - 2022/811 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913062600)
 
 Esas sayılı dosyası ve buna bağlı olarak açılan İstanbul Anadolu 4.Asliye Ticaret Mahkemesinin 2017/1203 Esas sayılı dosyası) diğeri de davaya konu icra dosyasına konu edilen 02/02/2009 tanzim tarihli bonoya dayalı iki farklı icra takibine girişilmiş olmasının hakkın kötüye kullanılması niteliğinde olduğu, davalının dosyaya verdiği beyanlarla "bonoyu davacının satış taahhüdünü gerçekleştirememesi nedeniyle cezai şartın tahsili amacıyla takibe koyduklarını" ifade etmesi karşısında sözleşmeden kaynaklı cezai şartın tahsili için iki ayrı takibin başlatılmasının hukuki olmadığı anlaşıldığından davacıların menfi tespit taleplerinin kabulüne karar verilmiştir.Davalının "reklam bedeli olarak ödenen paranın geri alınması" yönündeki beyanları olduğu görülmüş ise de, taraflar arasındaki sözleşmede bu bedelin geri alınacağına dair bir hükmün bulunmaması, davalının icra takibini başlatmalarının cezai şart alacağına dayalı olduğunu açıkça ifade etmesi hususları gözetildiğinde, takibin reklam bedelinin geri alınması amacıyla başlatılmadığı kabul edilerek, yukarıda belirtilen sonuca ulaşılmıştır."gerekçesi ile, -Davanın kabulü ile, davacıların İstanbul Anadolu .İcra Müdürlüğünün ... esas sayılı
 takip dosyası ve bu takip dosyasına dayanak olarak gösterilen 02/02/2009 tanzim ve 10/07/2017 vade tarihli 70.000,00 USD tutarlı bono uyarınca davalıya borçlu olmadıklarının tespitine, -Şartlar oluşmadığından davalı aleyhine kötü niyet tazminatı hükmedilmesine yer olmadığına, karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.

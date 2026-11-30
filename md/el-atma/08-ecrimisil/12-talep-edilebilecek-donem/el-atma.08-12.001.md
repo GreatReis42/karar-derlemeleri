@@ -110,7 +110,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazları
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681017800)
 
-Davalılar vekili; taşınmazlardan sadece 881 ve 1108 nolu parselleri müvekkili Selçuk'un davacıdan 2015 yılı için kiraladığını, taşınmazların müvekkilleri tarafından kullanılmadığını, davacının taşınmazları Nevzat Aslan'a kiraladığını, açılan davanın reddinin gerektiğini belirtmiştir.
+Davalılar vekili; taşınmazlardan sadece 881 ve 1108 nolu parselleri müvekkili Selçuk'un davacıdan 2015 yılı için kiraladığını, taşınmazların müvekkilleri tarafından kullanılmadığını, davacının taşınmazları ...'a kiraladığını, açılan davanın reddinin gerektiğini belirtmiştir.
 
 …
 
@@ -244,7 +244,7 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432734500)
 
-Davacı vekili, davacı yüklenici kooperatif ile dava dışı arsa sahipleri Hanife Kökçe ve diğerleri arasında yapılan 10.11.1995 tarihli 38261 yevmiye numaralı arsa payı karşılığı inşaat sözleşmesi gereğince dava konusu 6730 ada 7 parsel sayılı taşınmaz üzerindeki A Blok 13 no'lu dairenin davacı kooperatife düştüğünü, davalının haksız olarak işgal ettiğini ileri sürerek, elatmanın önlenmesi ve ecrimisil istemiyle dava açmıştır.
+Davacı vekili, davacı yüklenici kooperatif ile dava dışı arsa sahipleri ... ve diğerleri arasında yapılan 10.11.1995 tarihli 38261 yevmiye numaralı arsa payı karşılığı inşaat sözleşmesi gereğince dava konusu 6730 ada 7 parsel sayılı taşınmaz üzerindeki A Blok 13 no'lu dairenin davacı kooperatife düştüğünü, davalının haksız olarak işgal ettiğini ileri sürerek, elatmanın önlenmesi ve ecrimisil istemiyle dava açmıştır.
 
 Davalı, dava konusu daireyi ihbar olunan ...'tan kiraladığını belirterek, davanın reddini savunmuştur.
 

@@ -20,7 +20,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/4072 K.
 
-Dairece verilen 08.02.2026 tarihli geri çevirme kararının ardından dosyaya kazandırılan arabuluculuk belgelerinin incelenmesi neticesinde; arabulucu olarak dava dışı Gökçe Uysal'ın atandığı, adı geçenin Ankara Arabuluculuk Merkezine sunduğu 08.08.2024 tarihli dilekçesi ile; "Dava Şartı Zorunlu Arabuluculuk maddi sınırının altında kaldığından (104.000,00 TL altında) dosyanın sistemden çekilmesi ve puan iadesini" talep etmesi nedeniyle dosyanın işlemsiz olarak kapatıldığı görülmüştür.
+Dairece verilen 08.02.2026 tarihli geri çevirme kararının ardından dosyaya kazandırılan arabuluculuk belgelerinin incelenmesi neticesinde; arabulucu olarak dava dışı ...'ın atandığı, adı geçenin Ankara Arabuluculuk Merkezine sunduğu 08.08.2024 tarihli dilekçesi ile; "Dava Şartı Zorunlu Arabuluculuk maddi sınırının altında kaldığından (104.000,00 TL altında) dosyanın sistemden çekilmesi ve puan iadesini" talep etmesi nedeniyle dosyanın işlemsiz olarak kapatıldığı görülmüştür.
 
 Somut olay değerlendirildiğinde; davacı vekil azlin haksız olması nedeniyle davalı adına takip ettiği boşanma dosyalarındaki akdi ve karşı yan vekalet ücretlerinin muaccel hale geldiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, belirsiz alacak davası olarak, şimdilik 1.000,00 TL vekalet ücreti alacağının faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir. Davacının azlin haksız olduğunun tespiti talebinin yargı organlarının niteliklerine ve sıfatlarına sahip olmayan arabulucu nezdinde çözüme kavuşturulması mümkün değildir. Bu anlamda, söz konusu talep arabulucunun görev alanı dışında kalmaktadır.
 
@@ -34,9 +34,13 @@ Yargılama sürecine göre, davacı vekilinin sunduğu 13.12.2021 tarihli dilek�
 
 ## Yargıtay 3. HD 2023/1968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968079100)
+
 Zayıf durumdaki tüketicinin korunması amacıyla getirilen 6502 sayılı Kanun'un 73/A maddesinin ikinci fıkrası ile 6325 sayılı Kanun'un 18/A maddesinin onbirinci fıkrası hükmünün tüketici aleyhine uygulanmayacağı düzenlenmiş, diğer bir anlatımla arabuluculuk ilk toplantısına katılmayan tüketici aleyhine yargılama gideri ve arabuluculuk ücretine hükmedilemeyeceği, davadaki haklılık durumuna göre tüketici lehine vekalet ücretine de hükmedileceği açıkça belirtilmiştir. Hal böyle olunca, Adalet Bakanlığının bu yöne ilişen temyiz itirazının reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 3. HD 2025/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109326000)
 
 ASIL DAVA:Davalı vekili vermiş olduğu cevap dilekçesinde özetle; huzurdaki dava açılmadan ticari uyuşmazlıklarda zorunlu arabuluculuk yolu işletilmemiş olup işbu davanın öncelikle usulden reddi gerektiğini, kaçak elektrik kullanım tespiti ve tahakkuku mevzuata uygun olup; müvekkili Kurumun işlemlerinde herhangi bir hata bulunmadığını, davanın reddi gerektiğini, davacının kullanımında olan "...
 Bağcılar/İstanbul" adresinde kurulu bulunan ...hizmet numaralı tüketim noktasına ait tesisat mahallinde saha ekipleri tarafından 19.03.2022 tarihinde yapılan kontrollerde sayaç haricinde sayacın öncesinden alınan harici hat ile birtakım cihazların beslendiğinin tespit edilmiş olduğunu, tespite istinaden ... nolu kaçak tespit tutanağı tanzim edilmiş ve söz konusu tutanağa istinaden Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin ilgili maddeleri doğrultusunda, 10368 kWh tüketim karşılığı 49.036,80-TL tutarında kaçak elektrik kullanım faturası ve 10656 kWh karşılığı 19.599,08-TL tutarında kaçak ek tüketim faturası düzenlenmiş olduğunu, mevzuata aykırı bir şekilde elektrik enerjisi tüketilmesinin zabıt tarihinde yürürlükte bulunan mevzuat hükümleri gereği kaçak elektrik kullanımı olarak tanımlanmakta olup, mevzuata uymadan kullanılan elektriğin, yürürlükte bulunan mevzuat hükümleri gereği kaçak elektrik tarifesinden tahakkuklandırılmakta olduğunu, tüm bu açıklama ve mevcut bilgiler ışığında müvekkili kurum tarafından yapılan inceleme neticesinde, kaçak enerji kullanımından dolayı tanzim edilen itiraza konu kaçak elektrik kullanım tespit tutanağı ve bu tutanağa istinaden
@@ -49,6 +53,8 @@ ile de kabul edildiği üzere, kamu hizmeti yürüten müvekkili şirketçe tutu
 ediyor olduklarını beyanla; HMK’NIN 393' üncü maddesi doğrultusunda ihtiyati tedbir kararının kendiliğinden kalktığı yönünde hüküm tesisini, aksi halde ihtiyati tedbir kararının kaldırılmasına, bu taleplerinin reddi halinde tedbirin devamına karar verilmesi halinde, müvekkili şirket tarafından tahakkuk edilen alacak miktarının %100'ünün teminat olarak depo edilmesine aksi halde her iki tedbir kararı için ayrı ayrı teminata hükmedilmesine karar verilmesini, haksız ve mesnetsiz davanın reddine, yargılama gideri ve vekalet ücretinin davacı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
 
 ## İstanbul BAM 19. HD 2023/1569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915447800)
 
 Asliye Ticaret Mahkemesinin 2022/632 Esas, 2022/919 karar sayılı kararı dosyasında verilen karar istinaf incelemesi için dairemize tevzi edilmekle Dairemiz yukarıda belirtilen esas sırasına kaydı yapıldı. Dosya incelendi.
 Davacı vekili dava dilekçesinde özetle; davacı ile davalı şirket ile biri 02/09/2020 tarihli diğeri ise 28/01/2021 tarihli toplam finansman tutarı 473.000,00 TL olan 2 adet tasarruf finansmanı sözleşmesi imzalandığını, her iki sözleşmenin teslim tarihinin Ağustos 2021 tarihine tekabül ettiğini, davacı, sözleşmenin kurulması aşamasında davalı şirkete ödemiş olduğu peşinata binaen davalı şirket tarafından davacıya teminat olarak bono verildiğini ve şirket tarafından tahsilat yapılacağı için geri alındığını, davalı şirket temerrüde düşerek ödemeyi geç yaptığını, bu süre zarfında araç piyasasında meydana olan artış dolayısıyla davacının zarara uğradığını, davanın mutlak ticari dava niteliğinde olduğunu, davacının tacir veya tüketici olmadığını, ancak mesleki ve ticari amaçlarla hareket eden ve ticari nakliye aracı (TIR) alma ve iş kurma gayesinin güden biri olduğunu, zorunlu arabuluculuk ücretinin ve tüm yargılama giderleri, harçları ve vekalet ücretinin davalı tarafa yükletilmesini talep etmektedir.

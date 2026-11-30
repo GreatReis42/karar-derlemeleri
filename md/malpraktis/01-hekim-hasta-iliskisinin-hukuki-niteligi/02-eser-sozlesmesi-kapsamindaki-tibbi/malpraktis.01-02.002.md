@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152330200)
+
 Davacı vekili, müvekkilinin burnundan estetik operasyon yaptırmaya karar verdiğini ve operasyondan önce gerekli tetkik ve tahlillerin yapılarak davalı tarafından 11.06.2011 tarihinde ilk operasyonun gerçekleştirildiğini, ancak müvekkilinin şikayetlerinin giderilmemesi nedeni ile 08.05.2013 tarihinde ikinci bir operasyonun daha gerçekleştirildiğini, ancak ikinci operasyondan sonra müvekkilinin durumunun iyileşmek yerine daha kötüye gittiğini, Almanya’da yaşayan müvekkilinin oradaki doktorlara başvurduğunu ve burnun ek kıkırdak yardımı ile yeniden yapılandırılması gerektiğini bildirdiklerini, dilekçe ekinde yurt dışında tespit edilen durumun giderilmesi için yapılan operasyonun ayrıntıları ve masraflarının sunulduğunu belirterek, gerekli özen yükümlülüğünü yerine getirmeyen davalıdan hatalı ameliyatların sonuçlarının giderilmesi için yapılan masraflara karşılık 10.000,00 EURO ve ruhsal sağlığını yitiren müvekkili için 20.000,00 EURO manevi tazminat bedelinin tahsilini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Taraf vekillerinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve
 
 ## Yargıtay 6. HD 2025/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152456100)
+
 Davalı hastane vekili cevap dilekçesinde; davalı doktorun müvekkilinin çalışanı olmadığını, özel muayenehane işlettiğini, sadece ameliyathane kullanımından sorumlu olup, kendi işçisi olmayan Dr. ...'nun tıbbi müdahalelerinden sorumluluğunun bulunmadığını, davacıya hastanede verilen ameliyathane hizmeti kapsamında sunulan sağlık hizmetinin (ameliyathane ve anestezi ve postop bakım) tıp bilimin gereklerine uygun olduğunu, bu nedenle hastanenin sorumluluğunu gerektiren bir kusurun olmadığını, hastanenin sunduğu sağlık hizmetinde herhangi bir hata, kusur ve ihmalinin bulunmadığını, maddi manevi tazminat şartlarının oluşmadığını savunarak davanın reddini talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ Eser sözleşmelerini, diğer iş görme sözleşmelerinden ayıran önemli husu
 Dava, vekalet sözleşmesinden kaynaklı maddi ve manevi tazminat istemine ilişkindir. Davacı davalı doktorun çalıştığı davalı hastanede yapılan estetik ameliyat sonrasında maddi ve manevi zarar gördüğünü belirterek; 300.000,00-TL manevi, 13.250,00-TL maddi tazminatının davalıdan tahsili ile davacıya ödenmesine karar verilmesi talep ve dava etmiştir. Davalılar vekilleri, davacının davalı hekimce gerçekleştirilen teşhis ve tedavisinde herhangi bir hata, ihmal veya kusurunun bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir. Davacıya 05.01.2020 tarihinde kol germe ve liposuction ameliyatı yapılmış ve her ikisi için onam formları alınmıştır. Davacı ameliyat sonrası 07.01.2020 tarihli davalı doktor izni ile Almanya'ya gitmiş ve şikayetlerine ilişkin tedavilere orada devam etmiştir. Davacı Almanya'da 2020 yılı Ocak …
 
 ## Yargıtay 6. HD 2025/1327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144256200)
 
 Davacı vekili dava dilekçesinde;davacının dişlerindeki rahatsızlık sebebi ile implant yapılması için davalıya başvurduğunu, 12 adet implant yapılması için 26.000 İsviçre Frangı ödenmesi hususunda anlaşıldığını ve paranın tamamının ödendiğini, ancak tedavi devam ederken üst implantların üç kez düştüğünü ve diş tedavisine İsviçre’de devam ettiğini beyan ederek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.529,20 (İsviçre Frangının) dava tarihindeki kur üzerinden karşılığı olan 57.307,06 TL ile 25.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiştir.
 
@@ -69,6 +75,8 @@ Bu durumda mahkemece meydana getirilen eserin ayıplı olduğu dikkate alınıp,
 
 ## Yargıtay 6. HD 2025/1275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144268100)
+
 1\.
 
 …
@@ -81,6 +89,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; her ne kadar m
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/1137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143269500)
 
 Davacı vekili; müvekkilinin göz şeklinden fiziksel olarak duyduğu rahatsızlık nedeniyle psikolojik olarak da etkilenmiş olduğunu ve bu durum kendisi için çekilmez hal almaya başladığı için badem göz ameliyatı yaptırma gayesi ile kendisine bu rahatsızlığını gidermeyi vadeden davalı ile anlaşarak, badem göz ameliyatı olduğunu, ameliyat sonrasında müvekkilinin göz şeklinin asimetrik bir hal aldığını ve müvekkilinin bulanık görmeye başladığını, bu durum karşısında psikolojisi bozulan müvekkilinin derhal davalı tıp merkezi ile irtibata geçtiğini, bunun üzerine tekrardan kliniğe gitmesi gerektiğini, klinikte müvekkiline infüzyon işlemi yapıldığını, dört haftanın sonunda ameliyata ve infüzyon işlemine bağlı olarak hiçbir yara izi kalmayacağı ve müvekkilinin tamamen iyileşeceğinin bildirildiğini, ameliyat öncesinde ve aşamalarda, müvekkilinin vücut bütünlüğü üzerinde tıbbi müdahaleye karar vermesinde etken olan; uygulanacak tedavi, yapılacak müdahalenin sınırları, kapsamı ve ortaya çıkabilecek komplikasyonlar konusunda yeniden eksik ve yanlış bilgilendirme yapılmış olduğunu ve bu suretle davalının özen ve sadakat borcunu bir kez daha gereğince yerine getirmemiş olduğunu, konu sürecin
 tamamında müvekkilinin gözleri ve göz çevresinde şiddetli şekilde ağrılar meydana geldiğini ileri sürerek şimdilik 20.000,00 TL maddi tazminat ile ayrıca müvekkilinin olumsuz sonuçlanan ameliyat nedeniyle yüzüne kamuflaj makyaj yapmadan hayatına devam edememesi, yaşadığı üzüntü ve moralsizlik nedeniyle de 10.000,00 TL manevi tazminatın olay tarihi 29.01.2019 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınıp davacıya verilmesini talep ve dava etmiştir.
@@ -101,6 +111,8 @@ müdahale sonrası sürecin sağlıklı bir şekilde neticelendirilmesi niteliğ
 
 ## Yargıtay 6. HD 2025/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144876800)
+
 Davacı vekili dava dilekçesinde; davacının meme küçültme ve dikleştirme estetiği operasyonu geçirdiğini, ancak davacının memelerinin istenilen boyutta küçülmediği ve dikleşmediği gibi, büyük hasar aldığını, halen meme uçlarında doku ve hassasiyet kaybı, yara ve dikiş izleri, şekil bozukluğu ve memeler arasındaki orantısızlık söz konusu olduğunu, davalı doktorun yükümlülüklerini yerine getirmediğini, taahhütlerine ve tıbbın gereklerine uygun ameliyat yapmadığını, ameliyat sonrası süreci usule uygun şekilde yürütmediğini, estetik amaçlı ameliyatın başarısız olduğunu ve bu başarısızlığın sonucunda da müvekkili nezdinde maddi ve manevi zararın doğduğunu, müvekkilinin aydınlatılmış onamının alınmadığını, ameliyat esnasında ya da ameliyat sonrasında doğabilecek, öngörülebilir ve tıbben bilenen risklerin anlatılmadığını, davacının ameliyatının davalı hekim tarafından İnstagram üzerinden canlı yayınlandığını ameliyattan sonra öğrendiğini, müvekkilinin rızasının olmadığı böyle bir uygulama ile müvekkilinin kişilik haklarının ayaklar altına alındığını, davalı hekime ait olan ınstagram hesabında müvekkilinin görüntülerinin paylaşıldığını, bu nedenlerle 500.000,00 TL maddi tazminat ile
 500.000,00 TL manevi tazminatın olay tarihi olan 01.07.2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmesini talep etmiştir.
 
@@ -120,6 +132,8 @@ Eser yüklenicinin sanat ve becerisini gerektiren bir emek sarfı ile gerçekle�
 
 ## Yargıtay 3. HD 2025/984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142270700)
+
 Davacı vekili, müvekkilinin 13.09.2018 tarihinde nefes almaktaki güçlük ve burun tıkanıklığı şikayetiyle ve ayrıca estetik müdahale isteği ile davalı şirketin işlettiği ...
 
 …
@@ -137,6 +151,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 6. HD 2025/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145479100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin eğlence sektöründe oryantal olarak çalıştığını, fiziki görünümündeki hoşnutsuzluk ve kaygıları nedeniyle kalçalarına davalı hastanede diğer davalı doktor ...’ın gerçekleştirdiği operasyonla silikon taktırdığını, ancak yapılan operasyondan sonra müvekkilinin kalçalarındaki şişme, morarma ve şiddetli ağrılardan dolayı hastanede tedavi görerek sağlığına kavuşmak için yeniden ameliyat olmak zorunda kaldığını, davalıların edimlerini gereği gibi ifa etmediklerini, ameliyattan önce müvekkiline ameliyat ve riskleri konusunda gerekli aydınlatma ve bilgilendirmeyi yapmadıklarını, davalı doktorun hiçbir teknik inceleme ve araştırma yapmaksızın müvekkilini ameliyat ederek yüksek özen yükümlülüğüne, meslek etik ve kurallarına aykırı davrandığını, her iki davalının kusurlu eylemleri nedeniyle müvekkilinin maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat, ilaç, hastane masrafları, yol vs. giderler için şimdilik 15.000,00 TL, müvekkilinin çalışamamasından kaynaklanan kazanç kaybı ve olumsuz sonuçlanan operasyon nedeniyle ekonomik geleceği sarsıldığından ileride uğraması muhtemel kazanç kaybı için
 şimdilik 8.000,00 TL, müvekkilinin eski hâline dönebilmesi için yapılacak tedavi ve her türlü tıbbî müdahale, ilaç vs. giderler için şimdilik 7.000,00 TL olmak üzere neticede 30.000,00 TL maddi tazminat ile davalıların kusurlu eylemlerinden dolayı başarısızlıkla sonuçlanan estetik operasyon nedeniyle müvekkilinin yaşadığı ciddi ruhsal sıkıntı ve bozulan psikolojisine karşılık 50.000,00 TL manevi tazminat olmak üzere toplam 80.000,00 TL’nin davalılardan müştereken ve müteselsilen tahsiline; tüm alacak kalemleri için ilk ameliyat tarihi 20.11.2010 tarihinden itibaren yasal faiz uygulanmasına karar verilmesini talep etmiştir.
 
@@ -153,6 +169,8 @@ Bakırköy 8. Asliye Hukuk Mahkemesinin 07.10.2016 tarihli ve 2016/256 E., 2016/
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140128500)
 
 Davacı vekili dava dilekçesinde; Almanya'da çalışan ve yaşayan müvekkilinin 15.09.2014 ve 18.09.2014 tarihlerinde davalının hastanesinde karın ve göğüs bölgesinde estetik operasyon geçirdiğini, karşılığında 6.750,00 Euro ve şirketin ortağına 1.250,00 Euro olmak üzere 8.000,00 Euro ödendiğini, karın ve göğüs bölgesinde sorunlar yaşanması üzerine görüşmelere rağmen sorunun devam ettiğini, davacının Almanya'ya dönmek zorunda kaldığını, ... isimli sağlık kuruluşunun 07.10.2014 tarihli belgesi ile yara iyileşmesinde komplikasyon ve sütur açılması, karın germe ameliyatından sonraki duruma ilişkin rapor verildiğini, davalı şirketin kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat bedeli olarak ödenen 8.000,00 Euro karşılığı 22.500,00 TL'nin, Almanya'da yapılmakta ve yapılması gereken sağlık giderleri için şimdilik 5.000,00 TL'nin, çalışamadığı günler için gelir kaybı açısından şimdilik 5.000,00 TL'nin ve 1.000,00 TL manevi tazminat olmak üzere toplam 132.500,00 TL'nin hakkın doğum tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -172,6 +190,8 @@ Adli Tıp Kurumundan ve bilirkişi heyetinden alınan raporlarda bozma ilamında
 
 ## Yargıtay 6. HD 2025/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138868600)
+
 Davalılar vekili cevap dilekçesinde; davacıya yapılan ameliyatın bir estetik operasyonu olduğunu, bu suretle taraflar arasındaki akdi ilişkinin, TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklı olduğunu, zamanaşımı defi ileri sürdüklerini, davacıya uygulanan tıbbi operasyonda, öncelikle kendisine sözlü bilgilendirme yapıldığını, ilaveten, yazılı bilgilendirme ve onam formu verilerek okuması sağlandığını ve bu onam formunun da kendisi tarafından imzalandığını, olası komplikasyonlar hakkında bilgi verildiğini, hem muayene sırasında sözlü olarak hem de ameliyat bilgilendirme ve onam formunda yazılı olarak beyan edildiğini, davacının ameliyatının tamamen tıbbi koşullara uygun ve normal bir seyir içinde gerçekleştirildiğini, operasyon sonrasında davacının dikişlerin alınması ve kontrol edilmek üzere hastaneye gelmesi konusunda bilgilendirildiğini, ancak davacının kontrole gelmediğini, davacının meydana geldiğini iddia ettiği zarar ile operasyon arasında illiyet bağı bulunmadığını, davacının 'birçok hastaneye gittiğini beyan ettiğini, gözünde meydana gelen zararın diğer hastanelerin işlemlerinden ve oradaki tedavilerden kaynaklamasının muhtemel olduğunu
 belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -189,6 +209,8 @@ Taraflar arasında sözleşmenin kurulduğu tarih itibariyle yürürlükte bulun
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/5071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116961400)
 
 İlk Derece Mahkemesi kararına karşı davacı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
 

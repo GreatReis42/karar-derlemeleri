@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2024/1839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078151300)
+
 Davacı vekili dava dilekçesini özetle; müvekkili aleyhine davalı tarafından Çarşamba İcra Müdürlüğünün ....
 
 …
@@ -36,6 +38,8 @@ Yerel Mahkeme tarafından toplanması gerekli tüm delillerin toplandığı, usu
 şekilde hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2024/1838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086285600)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirket aleyhine istirdat davasının açılabilmesi için kanunun aradığı gerekli şartların oluşmadığını, davacı tarafın avans ve güvene istinaden keşide edildiği şeklindeki iddialarının dikkate alınmaması gerektiğini, dava konusu çekin illetten mücerret olmakla birlikte müvekkil şirketin hizmeti nedeniyle keşide edildiğini, müvekkili şirketin davacı şirkete mühendislik ve müşavirlik hizmeti sunduğunu, bu hizmetten kaynaklanan borcun dava konusu çekle ödendiğini, davacının çekin avans olarak keşide edildiği yönündeki iddiasını ispat etmekle yükümlü olduğunu, öncelikle müvekkili şirket aleyhine açılan davanın İİK 72 de öngörülen dava şartı yokluğundan reddi, davacının müvekkili şirkete borcunun ifası için verilen dava konusu çekin avans ve güvene istinaden keşide edildiği yönündeki iddiası ispatlanmadığından davanın reddine, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -53,6 +57,8 @@ Menfi tespit davalarında ispat yükü kural olarak davalı alacaklı üzerinded
 
 ## Kayseri BAM 6. HD 2024/1832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068594400)
+
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Müvekkilinin eşi ...'in davalı şirkete olan borcundan dolayı hakkında icra takibi başlatıldığını, ... bu dosyaya ödeme taahhüdünde bulunduğunu, ancak borcunu ödeyemediği için hakkında taahhüdü ihlalden ceza aldığını ve cezası kesinleşerek hapse girdiğini, müvekkilinin eşini hapisten kurtarmak adına davalı şirket sahibi ... ile görüşmüş olduğunu, ödeme konusunda yardımcı olmasını istemiş olduğunu, müvekkilinin eşi ...68.000 TL'lik borçtan dolayı hapse girdiğini, müvekkilinin bu borcun ödenmesi için tescili...üzerinde bulunan ...marka aracın devrini... üzerine verdiğini,... bu aracı değeri daha fazla olmasına rağmen 40.000-TL saydığını, müvekkiline eşinin borcu, avukat ücreti, mahkeme masrafı vs.
 
 …
@@ -68,6 +74,8 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde; taraflar arasındaki uyuşm
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/06/2024 tarih ve 2020/453 E - 2024/598 K sayılı kararın KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/1774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076167200)
 
 Davalı vekili istinaf dilekçesinde özetle; yerel mahkemece verilen kararın gerekçesinin usul ve yasaya, yerleşik yargı kararlarına ve dosyaya sundukları emsal içtihada da aykırı olduğunu, davacı tarafça ileri sürülen aleyhe beyanları hiç bir şekilde kabul anlamına gelmemek üzere, eldeki davaya konu ödemenin İzmir 2.
 
@@ -85,6 +93,8 @@ Sebepten bağımsız olarak soyut bir hukuki işlem şeklinde olan bonodan dolay
 
 ## İstanbul BAM 44. HD 2024/1716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083097700)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; ispatlanamayan davanın reddine karar verilmiştir.
 
 …
@@ -96,6 +106,8 @@ Açıklanan sebeplerle, 6100 Sayılı HMK'nın 353/1-b/2. maddesine göre İlk D
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 14. Asliye Ticaret Mahkemesinin 21/12/2021 tarih, 2020/446 E., 2021/1134 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/1684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067465100)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkilinin ...'un "...Dış Ticaret" unvanı ile dış ticaret işi ile iştigal ettiğini, müvekkilinin ağabeyi olan ...'un ise "...Sanayii" isimli firmanın sahibi olduğunu, katmer ocağı, elektrikli davul fırın gibi mamüllerin üretimini yaptığını, müvekkilinin firma genel olarak Almanya, Arnavutluk gibi Avrupa ülkelerine dava dışı ... Sanayii'nden temin ettiği davul fırın ve katmer sacı gibi mamülleri ihraç ettiğini, müvekkili firmanın iştigal ettiği konu ile ilgili olarak yurt dışından almış olduğu yüklü bir sipariş nedeniyle kardeşi ...'un sahibi olduğu dava dışı ...
 
@@ -112,6 +124,8 @@ Dosya kapsamına göre, davacı tarafından imzalanan dava konusu çekin davalı
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/02/2024 tarih ve 2022/797 E. - 2024/124 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077507000)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama davacının bonoların tehditle elinden alındığını, davalı ile hiçbir ticari ilişkisi olmadığını ileri sürerek dava açtığı, senedin tehtitle alındığı, tanık dahil her tür delil ile, bedelsizlik iddiasının ise ancak yazılı delil ile ispatının mümkün olduğu, davacınn senedin tehtit ile alındığı iddiasını ispatı için dayandığı savcılık dosyasının takipsizlikle sonuçlandığı, bonoların nakden düzenlendiği, davalı lehtarın bonoların iş karşılığı verildiğini ileri sürdüğü, ispat yükü üzerinde olan davacının, iddiasını ispata yarar hiçbir delil sunamadığı, yargılama sürecinde ihtiyati tedbir kararı verilmediği için davalının alacağına ulaşmasına engel olunmadığından davalı lehine tazminata hükmedilmesine gerek olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -134,6 +148,8 @@ Her ne kadar davacılar tarafından, dava konusu bononun, davalının yapacağı
 Maddesi gereğince alacağın %20’si oranında belirlenen tazminatın davacılardan alınarak davalıya verilmesine karar verilmiş olmasının usul ve yasaya uygun olduğu, davacılar vekilinin, aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## Sakarya BAM 5. HD 2024/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074391800)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -161,6 +177,8 @@ usulüne uygun delillerle ispat edilememiş olması, her ne kadar davacı, dava 
 
 ## Ankara BAM 22. HD 2024/1367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087333500)
+
 Davacı vekili; davalı yan ile müvekkili arasında cari hesapları uyarınca mal almış, fatura keserek ödeme yapıldığını, davalı atarfından düzenlenen ibranameye ve mahkemece alınan bilirkişi raporuna göre davanın kabul edilmesi gerekirken reddine karar verilemeyeceğini belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -181,6 +199,8 @@ Dava, takibe konu bononun teminat olduğu iddiasına yönelik menfi tespit istem
 
 ## İzmir BAM 11. HD 2024/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044788600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, ceza davası kaspsamında bononun davacıdan tehdit ve hile ile alındığına dair delil bulunmadığı gibi unsurları itibariyle geçerli bir bono olduğunun gerekçe yapılarak ...’in üzerine atılı nitelikli dolandırıcılıktan dolayı beraatine karar verildiği, ancak ceza dosyasında mevcut sanık savunmalarında, bononun sanığın işlettiği... isimli işyerine ortak olmak amacıyla senedin alındığı beyan edilmiş olduğu, bu savunma ve dosya kapsamından anlaşıldığı üzere bononun davalıya iş yeri ortaklığı (adi ortaklık) için verildiği, ancak adi ortaklık gerçekleşmediğinden bononun karşılıksız kaldığı, bonodan dolayı davacının davalıya borcu bulunmadığı, belirtilerek; davanın kabulüne karar verilmiştir.
 
 …
@@ -197,6 +217,8 @@ ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsen
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/1182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044559300)
 
 Davacı vekilinin dava dilekçesinde özetle; muhatabı ... ... Ticari Merkez Şubesi olan ... Holding A.Ş. tarafından ...
 
@@ -218,9 +240,13 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 
 ## Ankara BAM 22. HD 2024/1166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083882700)
+
 Davaya konu bono nakden kaydını içermekte olup; bu kayıt karşısında bedelsizlik bakımından açılan menfi tespit davasında da ispat yükü davacı borçludadır. Mahkemece, davacının bedelsizlik iddiası üzerinde durulmasına taraflar arasında sözleşme ilişkisinin kurulamadığı senedin sözleşme kapsamında davalı şirkete açığa imzalı düzenlenerek verildiği ancak daha sonra anlaşmaya aykırı doldurulduğu ve bedelsiz olduğu da ispat edilmiş ise de ciro yoluyla hamilin iyiniyetli hamil olmadığı yönündeki iddiası üzerinde durulmamıştır.
 
 ## İstanbul BAM 16. HD 2024/1100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039046800)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 3.Asliye Ticaret Mahkemesi'nin 19/04/2022 tarih ve 2019/758 Esas - 2022/335 Karar sayılı kararıyla; "... dava konusu çekin keşidecisinin davacı ... , lehdarının ... A.Ş., davacı ...
 
@@ -232,6 +258,8 @@ A.Ş. vekili, çekin faktoring ilişkisi kapsamında mevzuata uygun olarak alın
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... A.Ş vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042259200)
 
 Başsavcılığı'nın 2020/43481 soruşturma sayılı dosyasından alınan grafolog bilirkişi raporunda; “Kefil” hanesindeki "... ” ad-soyad yazısının, alt orta bölümünde (1) adet kefil ve sağ alt bölümünde basılı “...TİC.LTD.ŞTİ. ” içerikli kaşe basım izi üzerinde (2) adet de borçlu olmak üzere, toplam (3) adet İmzanın, mevcut mükayesaye Esas, yazı ve imza örneklerine kıyasla, ... isimli şahsın eli mahsulü olduğu, '' belirtilmiş ve Küçükçekmece C.
 Başsavcılığı'nın 2020/43481 soruşturma sayılı dosyasından yapılan soruşturma sonucu 16/06/2021 tarihinde verilen karar ile;''Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 24.3.1989 tarih ve 1988/1-2 sayılı içtihadında açıklandığı üzere, katılan tarafından imzalanıp verilen suça konu açığa imzalı senedin aralarındaki anlaşmaya aykırı olarak doldurulduğu iddiasının yazılı belge ile kanıtlanması gerektiği, oysa ki müşteki taraf tarafından böylesi bir belgenin sunulmadığı, senedin anlaşmaya aykırı olarak doldurulduğuna ilişkin kamu davası açılması için yeterli ve inandırıcı delil elde edilemediği, '' gerekçesi ile Şüpheli ..., hakkında kamu adına kovuşturmaya yer olmadığına, yönelik karar verildiği, kararın 20/09/2021 tarihinde kesinleştiği anlaşılmıştır. Davaya konu bonodaki keşideci ...

@@ -25,6 +25,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararında belirtilen gerekçeye, dava tar
 
 ## Yargıtay 11. HD 2025/2400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150968500)
+
 Davaya konu alacağın, TBK'nın 147. maddesi gereğince 5 yıllık zamanaşımı süresine tabi olduğu konusunda tereddüt bulunmamakta ise de davanın açılmasından önce bu sürenin gerçekleşip gerçekleşmediği, davacı yanca dava şartı olan arabuluculuk yoluna zamanaşımı süresi içerisinde başvurulup başvurulmadığı uyuşmazlık konusunu oluşturmaktadır.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) "Arabuluculuk sürecinin başlaması ve sürelere etkisi" kenar başlıklı 16. maddesinin ikinci fıkrasında "Arabuluculuk sürecinin başlamasından sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz" hükmüne yer verilmiş olup, anılan Kanun'un 18/A maddesinin 15. fıkrasında, 16/2 hükmüne benzer şekilde “Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez“ denilmiştir.
@@ -34,6 +36,8 @@ Bu bilgiler ışığında somut olaya gelindiğinde, arabuluculuk son tutanağı
 O halde 6325 sayılı Kanun'un 16/2 ve 18/A-15 hükümleri uyarınca 27.10.2023-24.11.2023 tarihleri arasında arabuluculukta geçen sürelerin 5 yıllık zamanaşımı süresinin hesaplanmasında dikkate alınmayacağı, dolayısıyla belirtilen süre geçmeden davanın açıldığı gözetilip işin esası incelenerek ulaşılacak uygun sonuç çerçevesinde bir karar verilmesi gerekirken İlk Derece Mahkemesince davanın zamanaşımı nedeni ile reddine karar verilmesi doğru olmayıp bozmayı gerektirmiştir.
 
 ## Yargıtay 6. HD 2024/1590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058403600)
 
 Somut olayda, davacının 4.141.921,07TL nakit, 30.720,00 TL gayri nakdi alacağının masaya kaydı için başvuruda bulunduğu, davacının başvurusunun 4. sıraya kaydının yapıldığı, talebinin tamamının reddine karar verildiği, ret kararının davacı tarafından verilen masraf kullanılarak elektronik posta yoluyla 18.02.2020 tarihinde tebliğ edildiği anlaşılmıştır. Davacı taraf 26.02.2020 tarihinde arabuluculuğa başvurmuş, anlaşma sağlanamadığı gerekçesi ile 12.03.2020 tarihinde arabuluculuk faaliyetinin sona ermesine ilişkin son oturum tutanağı düzenlenmiş, kayıt kabul davası ise 12.03.2020 tarihinde, red kararının tebliğinden itibaren 15 günlük süre geçtikten sonra açılmıştır. Bu şekilde kayıt kabul davası İİK'nın 235. maddesinde belirtilen yasal 15 günlük hak düşürücü süre içerisinde açılmamıştır.Yargıtay uygulamasında, kayıt kabul davasında, dava açılmadan önce arabuluculuğa başvurulması dava şartı olarak kabul edilmemektedir. Ne var ki, bu konuda uygulama birliği sağlanıncaya kadar bir çok mahkeme tarafından yasanın farklı yorumlanması neticesinde farklı kararlar verilmiştir.
 
@@ -48,6 +52,8 @@ Bu sebeplerle; işin esasının incelenerek uygun sonuç çerçevesinde bir kara
 
 ## Yargıtay 11. HD 2024/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124254200)
+
 Dava davalılar arasındaki 06.08.2019 tarihli sözleşmenin hükümsüzlüğünün tespiti istemine ilişkin olup, İlk Derece Mahkemesince davanın dava şartı olan zorunlu arabuluculuğa tabi davalardan olduğu ancak dava açılmadan önce arabuluculuğa başvurulmadığı gerekçesiyle usulden reddine karar verilmiş, istinaf istemi üzerine kararı inceleyen Bölge Adliye Mahkemesince de istinaf başvurusunun esastan reddine karar verilmiştir.
 
 Arabuluculuğu dava şartı olarak düzenleyen 6325 sayılı Kanun'un 18/A maddesinde ilgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise anılan maddenin uygulanacağı düzenlenmiş, ticari davalarda dava şartı olan arabuluculuğa ilişkin 6102 sayılı Kanun'un 5/A maddesinin dava tarihinde yürürlükte olan halinde ise 6102 sayılı Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olduğu belirtilmiştir.
@@ -56,10 +62,14 @@ Eldeki dava ise, 6100 sayılı Kanun'un 106 ncı maddesinde düzenlenen tespit d
 
 ## Yargıtay 11. HD 2022/6461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865109500)
+
 Somut olayda, borçlulara karşı 29.05.2009 tarihinde takip başlatılmış olup, ödeme emri tebliğ edilememesi üzerine alacaklı vekili 11.06.2009 tarihli dilekçe ile borçluların T.C. kimlik no’larını bildirerek mernis adreslerine tebligat yapılmasını istemiştir. 11.06.2009 tarihli dilekçe TBK 157/2 maddesi gereğince zamanaşımının yeniden işlemeye başlamasını gerektiren işlemlerden olup bu tarihten itibaren 10 yıllık yeni bir zamanaşımı süresi işlemeye başlamıştır (6098 sayılı TBK’nın 154/2 ve 157/2. maddeleri). Davacı yan 25.04.2019 tarihinde arabuluculuğa başvurmuş olup, 24.05.2019 tarihinde arabuluculuğun başarısızlıkla sonuçlandığına dair tutanak düzenlenmiş, 31.05.2019 tarihinde ise işbu dava açılmıştır. 10 yıllık zamanaşımı süresinin 11.06.2009 tarihinde işlemeye başladığı, 6325 sayılı Kanun'un 16/2. maddesine göre arabuluculuk sürecinde zamanaşımı süresinin durduğu ve davanın 10.06.2019 tarihinde açıldığı gözetildiğinde asıl borçluya karşı açılan davanın zamanaşımı süresi dolmadan açıldığı anlaşılmaktadır.
 Bu itibarla, bölge adliye mahkemesince, asıl borçluya karşı açılan davanın esasına girilip sonucuna göre bir karar verilmesi gerekirken yanılgılı değerlendirmeye dayalı olarak davanın zamanaşımı nedeniyle reddine karar verilmesi doğru görülememiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 11. HD 2022/5039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793973800)
 
 Dava tarihinde yürürlükte bulunan 7155 sayılı Yasa'nın 20. maddesi ile değişik 6102 sayılı TTK 5/A maddesinde, ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olduğu,…
 
@@ -75,6 +85,8 @@ Bu halde, davaların yığılması (HMK 110) ve davaların birleştirilmesi (HMK
 
 ## Yargıtay 11. HD 2022/4798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794312700)
+
 Dava tarihinde yürürlükte bulunan 7155 sayılı Yasa'nın 20. maddesi ile değişik 6102 sayılı TTK 5/A maddesinde, ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olduğu,…
 
 Sayın çoğunluğunda kabulü, davacının taleplerinden alacak talebi 6102 sayılı TTK 5/A maddesinde düzenlenen zorunlu arabulucuya tabi olmakla birlikte HMK 110 maddesinde düzenlenen davaların yığılması ve HMK 166 maddesinde düzenlenen davaların birleştirilmesi şartlarının, uyuşmazlıkta gerçekleşmesi nedeniyle alacak talebi yönünden artık 6102 sayılı Yasa'nın 5/A maddesi hükümlerinin uygulanmayacağı yönündedir.
@@ -85,11 +97,15 @@ Diğer taraftan, alacak davasının görüleceği zorunlu arabulucu ile, diğer 
 
 ## Yargıtay 11. HD 2022/3730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790597800)
+
 6100 sayılı HMK’nın 111. maddesinde, “Davacı, aynı davalıya karşı birden fazla talebini, aralarında aslilik ferîlik ilişkisi kurmak suretiyle, aynı dava dilekçesinde ileri sürebilir. Bunun için, talepler arasında hukuki veya ekonomik bir bağlantının bulunması şarttır. Mahkeme, davacının asli talebinin esastan reddine karar vermedikçe, fer’î talebini inceleyemez ve hükme bağlayamaz.” hükmü amir olup; yürürlükte bulunan 6102 sayılı Türk Ticaret Kanununu, konusu bir miktar para olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuğa başvurmayı dava şartı haline getirilmiştir.
 
 Sonuç olarak mahkemece, davacının yazılı taleplerinin yalnızca para alacağı içermediği, para alacağının terditli bu davada feri nitelikte olduğu gözönünde bulundurularak, işbu davanın zorunlu arabuluculuk şartına tabi olmayacağı kabulü ile işin esasına girmek yerine hatalı değerlendirme ile davanın usulden reddine karar verilmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
 
 ## Yargıtay 11. HD 2020/5776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632586800)
 
 Ancak, Anayasamızın 9. maddesinde yer alan düzenleme uyarınca, ülkemizde yargı yetkisi, Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılacağı ve 36.maddesinde de, herkesin, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahip olduğu, mahkemelerin ise görev ve yetkisi içindeki davaya bakmaktan kaçınamayacakları esası benimsenmiştir. Bununla birlikte, 07.06.2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiştir.
 

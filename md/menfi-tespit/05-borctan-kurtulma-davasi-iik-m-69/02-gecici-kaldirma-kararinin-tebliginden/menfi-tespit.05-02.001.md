@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726535800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin nüfusa kayıtlı olduğu Küçükçekmece İlçesi Nüfus Müdürlüğünden nüfus cüzdanının kopyalanıp, kimliği belirsiz bir kişinin fotoğrafı kullanılmak suretiyle sahte nüfus cüzdanı çıkartıldığını, başka kişilerin de aynı eyleme maruz kaldığını, İzmir 7.
 
 …
@@ -37,6 +39,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688736600)
+
 4\.
 
 …
@@ -48,6 +52,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 Somut olayda, gerek ilk derece mahkemesi gerekse bölge adliye mahkemesi ve Özel Dairece, davacı şirketlerin borca batık olduğu ve sunulan iyileştirme projesi ile borçtan kurtulmalarının mümkün olmadığı belirlenmiş olup, bu hususta ihtilaf bulunmamaktadır. Uyuşmazlık OHAL’in ilanından önce açılan eldeki davada, 6756 sayılı Kanun’un 4. maddesi ile Kanun hükmü hâline getirilen 669 sayılı KHK’nın (673 sayılı KHK’nın 10. maddesi ile değiştirilmiştir) 4. maddesine göre iflasın ertelenmesi kararı verilemeyen süreçte şartları varsa davacı şirketlerin iflasına karar verilmesinin mümkün olup olmadığı noktasındadır.
 
 ## Yargıtay HGK 2019/1373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579506600)
 
 Mahkemece; davaya konu borcun davalı zamanaşımına uğradığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -81,6 +87,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazların
 
 ## Yargıtay 9. HD 2025/7455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204027200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 29.10.2016 tarihinde ... ve ... kardeşlerin işini yapmaya başladığını, Şirketin o dönemdeki unvanının ... Turz. İnş.
 
 …
@@ -98,6 +106,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/6838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200212300)
+
 Davacı vekili dava dilekçesinde; İstanbul 20. İcra Dairesi'nin 2022/32172 E. numaralı icra takibine dayanak belgenin sahteliğinin tespitini, borçlu olmadıklarının tespiti ve söz konusu icra dosyasına ilişkin tüm haciz vb. işlemlerin durdurulmasına yönelik ihtiyati tedbir kararı verilmesini talep ettiklerini ileri sürerek işbu borçtan kurtulma davasının ön şartı mahiyetindeki %15 oranındaki teminat tutarının belirlenmesine, davacının borçlu olmadığının tespitine, davalılar aleyhine 2004 sayılı İcra ve İflas Kanunu'nun (İİK) ilgili maddeleri uyarınca %20'den aşağı olmamak üzere tazminata ve diğer ilgili tüm ceza ve tazminatlara hükmedilmesine, davacının borçlu olmadığının tespiti ile birlikte, İstanbul 43. İcra Hukuk Mahkemesi'nin 2022/667 E. sayılı dosyasında davacı aleyhine hükmedilen para cezası ve tazminatın ödenmesine yer olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -113,6 +123,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158346200)
 
 Davacı vekili, müvekkilinin dava dışı asıl borçlu...'ya elden ve banka yoluyla para verdiğini, ancak asıl borçlu tarafından dolandırıldığını, asıl borçlunun borcunu kabul ederek taraflar arasında 30.05.2022 tarihli sözleşmenin imzalandığını, sonrasında asıl borçlunun şehri terk ederek birçok kişiyi dolandırması ve saadet zinciri kurduğunun anlaşılması üzerine savcılığa şikayette bulunduklarını, bunun üzerine ...'ın babası olan davalının borcu ödemeyi üstlendiğini, hatta teminat olarak taşınmazların verileceğinin belirtildiğini, ancak tapuda devrin yapılmaması üzerine davalı hakkında icra takibi başlatıldığını, davalının itirazı üzerine asıl borçlu ...'a yönelik de takip yaptığını, ancak asıl borçlunun da takibe itiraz ettiğini, asıl borçlunun diğer alacaklılara ilişkin borçlarını bir şekilde ödeyerek kapattığını, ancak geriye sadece müvekkilinin alacağının kaldığını, davalının haksız olarak ihtar çekerek sözleşmeden döndüğünü, taraflar arasında imzalanan sözleşmenin TBK'nın 196. maddesinde düzenlenen borcun dış yüklenilmesi olduğunu, bu sözleşme ile asıl borçlunun borçtan kurtulduğu, onun yerini borcu üstlenen kişinin aldığını, borcu üstlenen davalı yönünden takibe konu sözleşmenin
 bağlayıcı olduğunu, davalının, sözleşmenin hile ve korkutma ile yapıldığı iddiasının doğru olmadığını, sözleşmenin gerek asıl borçlunun gerekse davalının vekilinin bilgilendirmesi, onayı ve imzası ile imzalandığını, Mahkemece sözleşmenin borcun üstlenilmesi olarak kabul edilmesi dahi TBK'nın 201. maddesi uyarınca borca katılma sözleşmesi olarak kabul edilmesi gerektiğini ve davalının müteselsilen sorumlu olacağını ileri sürerek; itirazın iptali ile takibin devamına ve davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
@@ -132,6 +144,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2024/12263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155371500)
+
 Davacı vekili dava dilekçesinde; davalı ... nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan araç ile davacı motorsiklet sürücüsü arasında meydana gelen çift taraflı trafik kazası sonucu davacının yaralandığını ve % 5 oranında malul kaldığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 5.100,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; ıslahla talebini yükseltmiştir.
 
 …
@@ -147,6 +161,8 @@ Uyuşmazlık Hakem Heyeti kararına süresi içinde davalı vekilince itiraz edi
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının (3) nolu bendinde yer alan "56.000,00 TL" ibaresi çıkartılarak yerine "17.900,00 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 2. HD 2024/893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058715900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; dava hakkında karar verilmesine yer olmadığına ve banka lehine yargılama gideri ve vekâlet ücretine karar verilmiştir.
 
@@ -168,6 +184,8 @@ Davacı vekilinin sair temyiz itirazlarının reddi ile temyiz olunan İlk Derec
 
 ## Yargıtay 4. HD 2023/5137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990455100)
+
 Mahkemece, bozmaya uyularak yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -185,6 +203,8 @@ Tarafların tüm temyiz itirazlarının reddi ile temyiz olunan mahkeme kararın
 
 ## Yargıtay 3. HD 2023/3468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003585600)
+
 Davacı vekili; dava dışı mükellefin vergi borcu nedeniyle yapılan araştırmada davalıya mal ve hizmet satışı yaptığının tespit edildiğini, satış bedellerinden doğan alacaklarına haciz konulmak üzere davalıya haciz bildirimi gönderildiğini, davalının ödemelerin tamamlanması nedeniyle borcunun olmadığına dair itiraz ettiğini, ödemelerin aracı finans kurumları aracılığıyla yapılmadığını, itirazın borçtan kurtulmaya yönelik olduğunu ileri sürerek; haciz bildirimine yapılan itirazın iptaline ve davalı aleyhine inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -201,6 +221,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2022/6642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838711100)
+
 Davacı vekili, davacı ile davalı arasındaki ticari ilişki nedeniyle davacı tarafından 122 adet fatura düzenlendiğini, bu faturaların 80 adetini davalıya satılmış ve teslim edilmiş mallara ilişkin olduğunu, 40 adetinin davalı tarafından taraflar arasındaki anlaşmaya ve ticari teamüllere aykırı olarak düzenlenen ve davacı tarafından tekrar iade edilen faturalara ilişkin olduğunu, davalı tarafından bu faturalara itiraz edilmediğini, 2 adet faturanın ise vade farkı alacağından kaynaklandığını, söz konusu faturaların bedelinin ödenmemesi üzerine başlatılan takibe davalı tarafından haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, yetki itirazıyla birlikte davalının sözleşmeden kaynaklanan edimlerini yerine getirdiğini, ancak davacının sözleşmeden kaynaklanan borçlarını ifa etmediğini ve davalının alacaklarını şirket defter ve kayıtlarına işlemediğini belirterek, davanın reddini ve kötüniyet tazminatına karar verilmesini istemiştir.
@@ -215,6 +237,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 6. HD 2022/5137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831296800)
+
 Taraflar arasındaki borçtan kurtulma davası davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hüküm süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
 
 …
@@ -223,6 +247,8 @@ Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapıl
 
 ## Yargıtay 12. HD 2021/8132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696880800)
+
 Konkordato; borçlunun alacaklılarının kanunda yazılı olan çoğunluğunun kabulü ile alacaklıların borçluya karşı alacaklarının bir kısmından feragat ettiği ve/veya borçluya ödeme konusunda belli bir süre verilip bu süre içinde borcun kabul edilen kısmının ödenmesiyle borçtan kurtulmasına olanak sağlayan, ticaret mahkemesinin tasdiki ile hüküm ifade eden hukuki bir müessesedir.
 
 …
@@ -230,6 +256,8 @@ Konkordato; borçlunun alacaklılarının kanunda yazılı olan çoğunluğunun 
 SONUÇ : Davalı alacaklının temyiz itirazlarının kısmen kabulü ile, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 30.12.2020 tarih ve 2020/1912 E. - 2020/2545 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/3277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616585700)
 
 Davacı vekili, müvekkili şirket hakkında Gaziantep 2. Asliye Ticaret Mahkemesinden verilen 06.01.2016 tarihli, 2015/1085 E.- 2016/21 K. sayılı ilamı ile iflasının 1 yıl süre ile ertelenmesine karar verildiğini, iflas erteleme başvurusu yapıldığı tarihten bu yana şirket borçlarının azaltıldığını, iyileştirme projesine uygun hareket edildiğini, şirket yapısının güçlendirildiğini, ileri sürerek, müvekkili şirket hakkındaki iflasın ertelenmesi kararın kesinleşmesi tarihinden itibaren 1 yıl süre ile uzatılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -244,6 +272,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazının 
 
 ## Yargıtay 23. HD 2020/2439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588833600)
+
 Davacı vekili, müvekkili şirketin borca batık durumda olduğunu, iyileştirme projesi kapsamında erteleme kararı verilmesi halinde borca batıklıktan çıkabileceğini ileri sürerek, müvekkili şirketin iflasının 1 yıl süre ile ertelenmesini talep ve dava etmiştir.
 
 …
@@ -257,6 +287,8 @@ Mahkemenin iflasın ertelenmesine ilişkin vermiş olduğu karar temyiz aşamas�
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün resen BOZULMASINA …
 
 ## Yargıtay 8. HD 2019/4150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512637800)
 
 Davacı alacaklı vekili, istihkak iddiasında bulunan üçüncü kişinin borçtan kurtulmak amacı ile şirketi başkalarına devrettiğini, tasfiye başlattığını, üçüncü kişinin borcun doğumuna neden olan kişi olduğunun sabit olduğunu, borçlu şirketin ticari ünvanı ile üçüncü kişinin soyadının aynı olduğunu, borçlunun ve üçüncü kişinin işletme adının aynı olduğunu belirterek, üçüncü kişinin istihkak iddiasının reddini talep etmiştir.
 

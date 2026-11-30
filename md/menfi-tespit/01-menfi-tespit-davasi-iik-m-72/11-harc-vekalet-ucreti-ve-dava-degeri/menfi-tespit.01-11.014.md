@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2024/778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033986300)
+
 Davacı vekilinin dava dilekçesinde özetle; davalı kredi kooperatifi tarafından ... ... İcra Müdürlüğü'nün .../... Esas sayılı takip dosyası ile icra takibi başlatıldığını, takibin kesinleştiğini, davacının davalıya borcu bulunmadığını, davalı alacaklıya borçlu olmadıklarının tespitine karar verilmesini talep etmiştir.
 
 Davalı vekilinin cevap dilekçesinde özetle; haksız ve kötü niyetli açılan menfi tespit davasının reddine karar verilmesini, davacı aleyhine %20'sinden az olmamak üzere tazminata hükmedilmesine karar verilmesini talep etmiştir.
@@ -40,6 +42,8 @@ Yine ... ... Asliye Hukuk Mahkemesi'nden birleşen .../... Esas sayılı dosyas�
 
 ## Ankara BAM 27. HD 2024/735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072779000)
+
 Davalı tarafa usulüne uygun tebligat yapılmış olup, yazılı cevap dilekçesi verilmemiştir.
 
 …
@@ -50,6 +54,8 @@ Yine açılan menfi tespit davasında, icra takibinin taraf teşkili yönünden 
 
 ## İstanbul BAM 9. HD 2024/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031670700)
+
 İcra Hukuk Mahkemesinin 2023/111 Esasında 18.04.2023 tarihinde verilmiş ve konu kararın 20.05.2023 tarihinde kesinleştiğini, mahkemenin ön inceleme duruşmasının ise 11.07.2023 tarihinde yapıldığını, ön inceleme duruşmasında davanın konusuz kaldığına dair davacı vekili beyanda bulunmasına rağmen mahkemenin dosyayı celp edip incelemek üzere duruşmayı ertelediğini, davanın aslen ve gerçekte konusuz kaldığı tarihin Anadolu 5. İcra Hukuk Mahkemesinin 2023/111 Esasında verilen kararın kesinleştiği 20.05.2023 tarihi olduğunu, eldeki davanın konusuz kaldığı 20.05.2023 tarihine göre yürürlükte bulunan AAÜT uyarınca hesap edilecek vekalet ücretinin, yine tarifenin 6.maddesindeki "ön inceleme duruşmasından önce" düzenlemesine göre yarısına hükmedilmesi gerekirken tamamına hükmedilmesinin hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, İİK 89/3 maddesine dayalı menfi tespit istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamında Anadolu 5.
 İcra Hukuk Mahkemesinin 2023/111 Esas 2023/265 Karar sayılı dosyasında şikayet nedeniyle takip dosyasındaki haciz ihbarnamesinin iptal edildiği, davanın konusuz kaldığı , uyuşmazlığın vekalet ücreti ve yargılama giderleri noktasında toplandığı görülmektedir. HMK'nun 331. maddesine göre davanın konusuz kalması halinde hakim davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder. HMK'nun 331. maddesine göre yapılan değerlendirmede; Somut uyuşmazlıkta davacının icra hukuk mahkemesine açtığı davada haciz ihbarnamelerinin iptaline karar verileceğini önceden kesin olarak bilinemeyeceği, icra hukuk mahkemesindeki talep reddedilirse menfi tespit davasına devam edileceğinden, davacının menfi tespit davası açmasında hukuki yararı olduğu açıktır.
 
@@ -58,6 +64,8 @@ Yine açılan menfi tespit davasında, icra takibinin taraf teşkili yönünden 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı ... vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince vekalet ücreti yönünden düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048879500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Sözleşmenin 8.1 maddesi kapsamında 5 yıl boyunca teminat miktarının yıllık %2'si oranında davalı tarafça davacıya ödenmesi hususunun kararlaştırıldığı, bu kapsamda davalı tarafça davacıya yıllık ödenmesi gereken teminat bedeli katılım tutarının 550.000x%2x5 yıl = 55.000 TL + 9.900 TL KDV = 64.900 TL olduğu, bu miktardan davalı tarafından düzenlenen 20.651,18 TL tutarının mahsubu gerektiği, 8.457,28 TL tutarındaki faturanın daha önce mahsup edilmiş olduğundan yeniden mahsubu gerekmediği, buna göre 64.900 TL- 20.651,18 TL= 44.248,82 TL davacının sözleşmenin 8.1. maddesi gereğince yıllık %2 oranında ödeme talep edebileceği, davacının bu konuda ıslahla toplam 35.791,54 TL talep ettiği göz önüne alınarak taleple bağlı kalınarak davacının sözleşmenin 8.1. maddesi gereğince yıllık %2 oranında ödeme talebinin kabulüne, davacının istirdat talebinin reddine," karar verilmiştir.
 
@@ -74,6 +82,8 @@ Bu durumda; konusu belli bir değerle ilgili bulunan davada esas hakkında karar
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekillerinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018805600)
 
 DAVACILAR VEKİLİ MÜVEKKİLİ ...'I TEMSİLEN İSTİNAF BAŞVURU DİLEKÇESİNDE ÖZETLE; Davaya ilişkin yasa hükümleri ile hukuki ilkelere ilişkin olarak; Borçlunun, kambiyo senedi nedeniyle alacaklıya karşı, genel olarak, ya kambiyo taahhüdünün hükümsüz olduğunu ya da temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek menfi tespit talebinde bulunabileceğini, Borçlunun, temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek açtığı menfi tespit davasının, öğreti ve uygulamada bedelsizliğe dayalı menfi tespit davası olarak adlandırılmakta olduğunu, bedelsizliğin ise, bir kambiyo senedinin ihdasına neden olan temel alacağın herhangi bir nedenle mevcut olmaması olduğunu, (İnan, Nurkut:
 Türk Hukukunda Hatır Senetleri ve Özellikle Hatır Bonoları, Ankara, 1969, s.16). bir kambiyo taahhüdünün temel alacağı geçersizse ya da sona ermişse, o kambiyo taahhüdünün bedelsiz demek olduğunu, bu anlamda senedin bedelsiz sayılmasında esas alınan hususun, temel borç ilişkisinin kendisi değil, bu temel borç ilişkisinden doğan temel alacak olduğunu, bu itibarla bedelsizliğe dayalı menfi tespit davası ile maddi hukuk bakımından borcun mevcut olup olmadığının tespitinin amaçlanmakta olduğunu, borçlu olmadığını iddia eden borçluya, genel hükümlere göre bu durumu tespit imkânı verilmekte olduğunu, dava neticesinde borçlu olunmadığının tespiti hâlinde ise davacı (borçlu) hakkında bir icra takibi başlatılmasının engellenmiş olacağını veya başlatılan ve devam eden icra takibinin iptal edilerek, davacının mevcut olmayan bir borcu ödemesinin engellenmiş olacağını, Bedelsizliğe dayalı menfi tespit davasının yasal dayanağının 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı TBK) 77 vd. maddelerinde düzenlenen sebepsiz zenginleşme olduğunu, zira kambiyo senetlerinde geçerli olan mücerretlik (soyutluk) ilkesi gereğince, temel alacağın mevcut olmaması veya geçersiz olmasının, kambiyo senedinin
@@ -93,6 +103,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının Bakırköy 4. Asliye Ti
 
 ## İstanbul BAM 3. HD 2024/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994478300)
+
 30.03.2017 tarihli kontrolde davacının kullandığı tesisatta takılı olan ... marka ... tipi ... numaralı sayacın "numaratör mühürlerinin değiş- tirildiği" nin tespit edildiğini, bu tespitin ... görevlisi personellerce tutanak altına alındığını, tuta- nakta sayaç göstergesinin 163.866 olarak tespit edildiğini, bu tutanakla aynı zamanda sayaç mühür- lerinin değiştirildiği tespit edildiğinden geriye dönük olarak yapılan incelemede; sayaç endeksinin 28.01.2017 tarihli okumada 156.111 m3 iken aynı sayaçta daha sonra yapılan 14.02.2017 tarihli gaz kesme aşamasında sayaç endeksinin 155.759 m3 olduğunu, kullanımdan dolayı ileri gitmesi gereken göstergenin aksine geriye gittiğini, tesisatta endeksin geriye alınması suretiyle kaçak gaz kullanıldı- ğını, sayacın saha tespitinde çekilen fotoğraflar incelendiğinde;
 23.05.2015 tarihinde tesisatta takılı olan ... marka ... tipi ... numaralı sayacın çekilen fotoğraflarında sayaçtaki bakanlık mührünün mat, telinin paslı ve vidasının boyalı olduğunu, ancak 30.03.2017 tarihli fotoğraflarda sa- yaçtaki bakanlık mührünün parlak (yeni), telinin parlak (yeni) ve vidanın boyasının kazındığını ve vidanın girdiği kısmın tahrip olduğunun görüldüğünü, davacı ile yapılan sözleşme ve ekleri ile diğer bilgi ve belgelerin davacının iddialarının aksini gösterdiğini, davacı vekili tarafından tedbir talebinde bulunulmasının hukuki olmadığını, esasen zarara uğrayanın ... olduğunu, hukuken davacının değil müvekkilinin korunması gerektiğini beyanla; davanın reddini, davacının kötü niyet tazminatı ile mahkumiyetini, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesini istemiştir. 1-İlk Derece Mahkemesi 2017/868 E., 2021/189 K. Nolu 02.03.2021 tarihli ilamı ile; "DAVANIN KISMEN KABULÜ ile davalı tarafından tahakkuk ettirilen 29.05.2017 tarih ve ... numaralı faturadan dolayı, davacının, davalıya 20.507,07 TL borçlu olduğunun tespitine, dava- cının fazlaya ilişkin talebinin reddine" karar verilmiştir.
 2- Davacı ve davalının istinaf başvurusu üzerine dairemizce yapılan inceleme sonucu 2021/1397 E., 2022/905 K. Nolu 29.03.2022 tarihli ilamda ;
@@ -102,6 +114,8 @@ Bu sebeple, karar ve ilam harcının peşin olarak yatırılması gereken miktar
 Nolu 07.03.2023 tarihli ilam ile ;"Davalı tara- fından tahakkuk ettirilen 29.05.2017 tarih ve ... numaralı 220.420,00 TL’lik faturadan dolayı, davacının, davalıya 185.671,90-TL borçlu olmadığının tespitine, fazlaya ilişkin talebinin reddine" karar verilmiştir. 4- Hüküm davalı tarafından istinaf edilmiştir. Davalı vekili istinaf dilekçesinde;
 
 ## İstanbul BAM 44. HD 2024/398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006223200)
 
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; " Somut olayda keşide tarihi öncesine ve sonrasına ilişkin davacıya ait resmi kurumlar nezdinde atılmış bir kısım imzaları celp edilmiştir. Ayrıca mahkememizce de davacı bizzat istiktab edilmek suretiyle imza örnekleri alınmıştır.
 
@@ -113,6 +127,8 @@ Tüm bu nedenlerle davalının istinaf başvurusun 6100 Sayılı HMK'nın 353/1-
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998720400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, İzmir 26.
 
@@ -129,6 +145,8 @@ Diğer taraftan davacının mahkeme huzurundaki 04/02/2021 tarihli ve 6 nolu cel
 
 ## İstanbul BAM 44. HD 2024/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995385100)
+
 İlk Derece Mahkemesi Kararı: Mahkemece "Asıl ve birleşen davanın REDDİNE," şeklinde karar verilmiştir.
 
 …
@@ -141,5 +159,7 @@ Dolayısıyla bu eksikliğin istinaf aşamasında değil ilk derece mahkemesince
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin kısmen KABULÜ ile;2-İstanbul 6. Asliye Ticaret Mahkemesi'nin 27/09/2019 tarih, 2017/901 E. 2019/808 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-4. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2024/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984698300)
 
 Vekalet ücretine ilişkin istinaf itirazları yönünden ise, davanın menfi tespit talebine ilişkin olması nedeniyle hükmedilen vekalet ücretinin kabul ve red oranına göre hesaplanmasının karar tarihindeki AAÜT'ne uygun olduğu görülmekle bu yöndeki istinaf itirazları da yerinde görülmemeiştir.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirilmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, tarafların istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920296900)
+
 Bölge Adliye Mahkemesinin 14.07.2020 tarihli ve 2019/2460 Esas, 2020/1203 Karar sayılı kararı ile; borçlular vekilince itiraz dilekçesinde dayanılan sözleşmenin bir kısım sayfa suretlerinin sunulduğu, inceleme aşamasında sözleşmelerin tüm sayfalarını içerir suretinin ibrazının iddianın genişletilmesi niteliğinde olmayıp, alacaklı vekilinin buna ilişkin istinaf talebinin yasal dayanağının bulunmadığı, borçlular vekilinin dayandığı "13.07.2017 tarihli Kütahya Arkeoloji ve Maden Müzesi Şantiyesi Elektrik Tesisat İşleri Alt Yüklenici Ana Sözleşmesi"nin incelemesi ile; taraflarının Kerte İnşaat San. Tic. Ltd. Şti. ile Oskır Mühendislik Taah.
 San. ve Tic. ... olduğu, sözleşmenin 7 nci maddesinde "Bu sözleşmenin konusu olan işlerin tam ve eksiksiz yapılması amacıyla alt yükleniciden alınacak kesin teminat 45.000TL tutarlı teminat senedi olacaktır" düzenlenmesine yer verildiği, sözleşmenin tarafları ile dayanak senedin alacaklı ve borçlu yanları, miktarı ve tanzim tarihlerinin örtüştüğü, alacaklı vekilince sözleşmenin belirtilen maddesi nedeniyle alınan başkaca teminat senedi olduğunun iddia ve ispat edilmediği, sözleşmenin 7 nci maddesi ile dayanak senede atıf yapıldığının ve takibe konu senedin teminat senedi niteliğinde olduğunun kabulünün gerektiği, İlk Derece Mahkemesince aynı gerekçe ile itirazın kabulü kararında isabetsizlik bulunmadığı, senet üzerinde anlaşılmayıp ayrı bir sözleşmeye dayalı teminat iddialarının borca itiraz kapsamında olduğu ve 2004 sayılı Kanun’un 170/a maddesi kapsamında değerlendirilemeyeceği, borçlular vekilinin icra mahkemesine başvurusunun 2004 sayılı Kanun’un 169 uncu maddesi kapsamında borca itiraz niteliğinde olup, itirazın esasa ilişkin nedenlerle kabul edildiği ve itiraz dilekçesinde de tazminat talebi bulunduğundan 2004 sayılı Kanun’un 169/a maddesinin altıncı fıkrası uyarınca
 borçlular lehine asıl alacağın % 20'si oranında tazminata karar verilmesi gerektiği, ancak İlk Derece Mahkemesince alacağın % 20'si oranında tazminatın tahsiline karar verildiği, tazminata ilişkin hükmün ayrıca ve açıkça istinaf edildiği, alacaklı vekilinin bu yöndeki istinaf nedeninin yerinde görüldüğü gerekçesi ile alacaklının istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, borca yönelik itirazlarının kabulü ile takibin 2004 sayılı Kanun’un 169/a maddesi uyarınca durdurulmasına, takip konusu asıl alacağın % 20'si oranında olan 90.000,00 TL tazminatın davalıdan (alacaklıdan) alınarak davacıya (borçlulara) verilmesine, borçluların takip dayanağı bonoya ait örneğin gönderilmediğine yönelik şikâyetin reddine, yetki itirazının reddine karar verilmiştir.
@@ -31,6 +33,8 @@ Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarı
 
 ## Yargıtay HGK 2021/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660792100)
+
 Bu durumda, mahkemece, borçlunun iddiasını yazılı bir belge ile ispat edemediği ve alacaklı tarafından da takip dayanağı bononun teminat senedi olduğuna yönelik bir kabul beyanının bulunmadığı gözetilerek, bu yöndeki itirazın reddine karar verilmesi gerekirken, yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir…” gerekçesi ile karar bozulmuştur.
 
 …
@@ -38,6 +42,8 @@ Bu durumda, mahkemece, borçlunun iddiasını yazılı bir belge ile ispat edeme
 Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle, 03.03.2016 tarihli gerekçeli kararın hüküm fıkrasının 1. bendinde geçen “iptaline” ibaresinin çıkartılarak …
 
 ## Yargıtay HGK 2018/1892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470142000)
 
 Davacı-borçlu vekili, alacaklı tarafından müvekkili aleyhine haksız ve hukuka aykırı olarak icra takibi yapıldığını, müvekkili ile alacaklı arasında 2011 yılı ürünü olan fındığı teslim etmesi karşılığında müvekkilinin de davalı-alacaklıya bedelini taksitler halinde ödeyeceğini, bu ilişkinin teminatı olarak tarihsiz ve miktarsız bononun imzalanıp teminat amaçlı alacaklıya teslim edildiğini, alacaklının müvekkiline eski tarihli fındık teslim etmek istemesi üzerine müvekkilinin fındığı teslim almaktan imtina ettiğini, bunun üzerine davalı-alacaklının sanki fındık teslimi yapılmış gibi fatura düzenleyerek Giresun Fındık Borsasına bildirdiğini, müvekkilinin fatura içeriğini kabul etmediğini ve bononun iadesi talebini içerir ihtarname keşide ettiğini ileri sürerek takibin iptaline karar verilmesini talep etmiştir.
 
@@ -115,6 +121,8 @@ Dairece verilen 30.09.2025 tarihli ilamla; temyizen incelenen Mahkeme kararını
 
 ## Yargıtay 11. HD 2026/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203823400)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin yaptığı mobilya dekorasyon işine ilişkin olmak üzere davalılardan ...’e muhatabı ...Bankası ... Şubesi olan 800.000,00 TL bedelli bir adet çeki teminat olarak verdiğini, teminat olarak verilen bu çekin arkasında "işbu çek ... ile 24.09.2019 tarihinde...
 
 …
@@ -131,6 +139,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı... İnş. Emlak Tur. Tic. Lt
 
 ## Yargıtay 11. HD 2026/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198359900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıdan .... Noterliğinin 29.11.2021 tarihli alacağın devri sözleşmesi ile ... İcra Müdürlüğünün 2018/3258 E. sayılı icra dosyasındaki alacağı temlik aldığını, dosyayı temlik aldıktan yaklaşık 4 ay sonra borçlu konumundaki ...'in ...
 
 …
@@ -139,13 +149,15 @@ Davalı vekili cevap dilekçesinde; menfi tespit dosyasında davacının da dava
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile taraflar arasında düzenlenen alacağın temliki sözleşmesi ve protokole göre davacının alacağını tahsil edememe ihtimaline binaen işbu davayı açmakta hukuki yararının bulunduğu, takibe konu senedin teminat senedi niteliği taşıdığı, kambiyo senedi vasfının bulunmadığı, davalının davaya konu temlik olunan icra takibinde diğer takip borçlusu Ahmet Kaya hakkındaki takipten temlikten önce vazgeçmiş olduğu hususu da gözetilerek ispatlanan alacak nedeniyle davanın kabulüne ilişkin kararda yazılı açıklamalara, yasal sebep ve gerekçelere binaen usul, yasa ve dosya kapsamı yönlerinden bir aykırılık bulunmadığı gerekçesi ile davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş, hüküm, davalı vekilince temyiz edilmiştir.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile taraflar arasında düzenlenen alacağın temliki sözleşmesi ve protokole göre davacının alacağını tahsil edememe ihtimaline binaen işbu davayı açmakta hukuki yararının bulunduğu, takibe konu senedin teminat senedi niteliği taşıdığı, kambiyo senedi vasfının bulunmadığı, davalının davaya konu temlik olunan icra takibinde diğer takip borçlusu ... hakkındaki takipten temlikten önce vazgeçmiş olduğu hususu da gözetilerek ispatlanan alacak nedeniyle davanın kabulüne ilişkin kararda yazılı açıklamalara, yasal sebep ve gerekçelere binaen usul, yasa ve dosya kapsamı yönlerinden bir aykırılık bulunmadığı gerekçesi ile davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş, hüküm, davalı vekilince temyiz edilmiştir.
 
 …
 
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173799600)
 
 Davacılar vekili dava dilekçesinde; taraflar arasında 25.09.2020 tarihinde davalıya et satımına ilişkin sözleşme yapıldığını, davalının 06.11.2020 tarihli ihtarname ile sözleşmeyi feshettiğini, davalının et alımlarında iskonto yapılmadığını ve 380.000,00 TL zarara uğradığını iddia ettiğini, sözleşme kapsamında davalıya teminat amacıyla verilmiş olan bononun davalı yanca icra takibine konu edildiğini, aksine müvekkilinin davalıdan alacağı bulunduğunu, müvekkilinin sözleşmeye uygun hareket ettiğini, gerekli iskontoların yapıldığını, teminat senedinin icra takibine konu edilmesinin hukuka aykırı olduğunu ileri sürerek davacıların Kahramanmaraş İcra Müdürlüğünün 2020/19401 E. sayılı dosyasında borçlu olmadıklarının tespitine ve tazminata karar verilmesini talep etmiştir.
 
@@ -165,6 +177,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131860500)
+
 Davacı vekili dava dilekçesinde; her iki davalı gerçek kişinin müvekkilini dolandırmak kastı ile ortak hareket edip sebepsiz zenginleşme niyeti ile senet, para ve arsa olarak aynı zamanda şirketin içerisini boşaltarak müvekkilini zarara uğrattıklarını, müvekkilinin uzun zamandır Amerika'da yaşadığını, emlakçı ... aracılığı ile şirkette bulunan ...'un hisselerini satın almak üzere anlaştıklarını, limited şirket pay devri sözleşmesi ile ...'un 2000 payını devir aldığını, taraflar arasında yapılan anlaşma çerçevesinde müvekkilinin Ziraat Bankası'na şirketin borcu olan 1.621.000.000 TL'lik bonoyu (sadece rakam kısmı yazılı diğer kısımları boş olarak) teminat olarak verdiğini, bir arsayı davalı ...'a devrettiğini, şirketin borcunun ödenmesi için çeşitli gayrimenkullerin devrinin yapıldığını, davalılardan ...'un şirkete teminat olarak verilen ve borç doğurmayan bonoyu kendi adına doldurarak Ordu İcra Dairesi'nin 2017/53702 E. sayılı dosyası ile sanki kendisi alacaklıymış gibi icraya koyduğunu, davalı ...'un şirketin içini boşalttığını, şirketin tek ticari işletmesini müvekkiline sormadan sattığını, şirketi boşaltarak müvekkilin mal varlığını kendi üzerine geçirmeye çalıştığını, 4 katlı
 talebe yurdunu ve arsasını Uyar Kardeşler Tekstil Gıda Ticaret Anonim Şirketi'ne sattığını ileri sürerek bedelsiz senedin iptali ile müvekkiline iadesine, davalı ... aleyhine tazminata, icra takibinin ve cebri satışın tedbiren durdurulmasını, 4 katlı talebe yurdunun ve arsasının serbest piyasa alım, satım değerinin tespiti (sonradan harcı tamamlamak kaydı ile fazlaya ilişkin haklar saklı) ile %50 değerinin müvekkilinin alacağı olduğunun tespit edilerek bu bedelin müvekkiline satış tarihinden itibaren ticari faiziyle birlikte ödenmesine, 4 katlı yurt binasının değerinin %50 değerinin ve müvekkilinin şirkete ödediği bedellerin (952.880,00 TL'nin) davalılardan ödeme tarihinden itibaren işleyecek faizi birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -182,6 +196,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin, davalı şirket
 
 ## Yargıtay 11. HD 2025/1297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136398300)
+
 Davacılar vekili dava dilekçesinde; devreden davalı ...Ş. tarafından müvekkilleri aleyhine 16.01.2019 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığını, takip dayanağı olarak 21.06.2016 tanzim tarihli 1.500.000,00 TL bedelli senet ve 08.06.2015 tanzim tarihli 1.500,000,00 TL bedelli senedin gösterildiğini, anılan senetlerin kayıtsız şartsız bir borç ikrarını içermediğinden geçersiz olduğunu, takip dayanağı bonoların kredi sözleşmesi ile birlikte teminat olarak verildiğini, kredi sözleşmesinin ödenmeyen kısmı için anılan senedin takibe konulduğunu, teminat olarak alınan senede dayalı kambiyo takibi yapılamayacağını, hesap kat ihtarı keşide edilmeden, borç oluşmadan bankanın takip yaptığını, takibe konu olan senetlerin vade tarihlerinin 03.01.2019, kambiyo takip tarihinin 16.01.2019, hesap kat tarihinin 16.08.2019 olduğu, tarihler ve olguların davalı bankanın sorumsuz ve keyfi işlem yaptığını gösterdiğini, müvekkillerinin senette gösterilen adreslerinin 2018 yılına ait olduğunu, senet tanzim tarihi olan 2015-2016 yılında müvekkillerinin o adreste ikamet etmediklerini, senedin vade tarihlerinden yaklaşık yedi ay sonra düzenlendiğini, borç oluşmadan eski tarihlerde alınan
 boş senetlerin doldurulduğunu ileri sürerek İzmir 10.
 
@@ -194,6 +210,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile so
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144214600)
 
 Davacı vekili dava dilekçesinde; davacı ile davalı arasında düzenlenen protokol gereği, davalı tarafından müvekkiline 150.000,00 TL ödenmesi halinde müvekkili şirketin davalıya 1,5 adet bağımsız bölüm yerine toplamda 2 bağımsız bölüm teslim edeceğinin kararlaştırıldığını, söz konusu protokole teminat olarak davalıya 600.000,00 TL tutarlı 22.03.2018 düzenleme tarihli, 30.06.2029 vade tarihli bono verdiğini, protokole göre daire satışının yapılması halinde yapılacak devir işleminin 150.000,00 TL'lik farkın ödenmemesinden dolayı iptal edildiğini belirterek bu bononun teminat olarak verildiğinin tespiti ile borçlu olmadığının tespitini ve % 20 oranında kötü niyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -211,16 +229,18 @@ Bu açıklamalardan sonra somut olay incelendiğinde; davaya konu senet taraflar
 
 ## Yargıtay 11. HD 2025/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118930200)
+
 Davacılar vekili dava dilekçesinde; davacı ...'ın davacı Şirket'in, davalı ...'in ise davalı Şirket'in ortağı ve yetkilisi olduğunu, davacı Şirket'in, zincir marketlerine mal tedariği için davalı Şirket ile uzun yıllar ticaret yaptığını, davacıların 2013 yılında davalılara artık kendilerinden mal tedariki etmeyeceklerini bildirmesi üzerine davalı gerçek kişinin, alacaklarına karşılık verilen ödeme günü gelmeyen senetlerin yerine tüm borçların bir an önce kapatılmasını ya da stoklardaki mallardan verilmesini istediğini, davacı ...'ın bu talebi kabul etmek zorunda kaldığını, davalıların davacıya ait ileri tarihli senetleri ve dava konusu teminat senedini vermesi karşılığında 457.577,43 TL tutarındaki malları faturaları ile davalı firmaya verdiğini, buna rağmen senetlerin davacılara iade edilmediğini ve dava konusu teminat senedinin haksız olarak takibe konu edildiğini, takip dosyasında gerçekleşen haciz sırasında baskı altında borcun kabul edildiğini, halbuki senedin teminat senedi olduğunu, ticari defterlerde kayıtlı olmadığını, davacıların bu senetten dolayı borcu olmadığını, takip dosyasına yatırılan 400.000,00 TL bedelin istirdadı gerektiğini ileri sürerek müvekkillerinin
 takipten ve takip konusu senetten dolayı borçlu olmadığının tespitine, kötü niyet tazminatının davalılardan tahsiline 400.000,00 TL'nin istirdadı ile davalı şirkete verilmesine karar verilmesini talep etmiştir.
 
 …
 
-Davalılar vekili cevap dilekçesinde; davalı şirketin alacağını temlik ettiğini, pasif husumet ehliyetinin olmadığını, davanın icra takip dosyasını temlik alan kişiye karşı açılması gerektiğini, davalı Selahattin Nas'ın davalı şirketin yetkilisi olduğunu, dava konusu senette hak sahibi ve icra takibinde de alacaklı olmayan ...'ın davalı gösterilmesinin hatalı olduğunu, davacının senedin teminat senedi olduğunu yazılı delille kanıtlaması gerektiğini, kambiyo senedinin sebepten soyut olduğunu, alacaklının menfi tespit davasında senedin bağlandığı temel ilişkiyi ispatlamak zorunda olmadığını, senedin deftere kaydedilmemiş olmasının hükümsüz olduğu sonucunu doğurmayacağını, davacı tarafın icra takibinde borcu kabul ettiğini savunarak davanın reddini istemiştir.
+Davalılar vekili cevap dilekçesinde; davalı şirketin alacağını temlik ettiğini, pasif husumet ehliyetinin olmadığını, davanın icra takip dosyasını temlik alan kişiye karşı açılması gerektiğini, davalı ...'ın davalı şirketin yetkilisi olduğunu, dava konusu senette hak sahibi ve icra takibinde de alacaklı olmayan ...'ın davalı gösterilmesinin hatalı olduğunu, davacının senedin teminat senedi olduğunu yazılı delille kanıtlaması gerektiğini, kambiyo senedinin sebepten soyut olduğunu, alacaklının menfi tespit davasında senedin bağlandığı temel ilişkiyi ispatlamak zorunda olmadığını, senedin deftere kaydedilmemiş olmasının hükümsüz olduğu sonucunu doğurmayacağını, davacı tarafın icra takibinde borcu kabul ettiğini savunarak davanın reddini istemiştir.
 
 …
 
-Bölge Adliye Mahkemesince, davacı tarafça, dava konusu senedin teminat senedi olduğu ve senet nedeniyle borçlu olmadığı yönündeki iddianın yazılı ve kesin delil ile ispatlanamadığı gibi takip dosyasında yapılan 08.03.2013 tarihli haciz sırasında davacı şirketin yetkilisi davacı ...'ın kendisi ve şirket adına borcu kabul ettiği, bonoların tek başına alacağın varlığını ispata yeterli olduğu, davacı tarafça takip konusu bononun teminat senedi olduğunun ve bu nedenle borçlu olunmadığı iddiasının usulüne uygun deliller ile ispat edilemediği, davacılar tarafından dava konusu bononun davalı şirketin ticari defterlerinde yer almadığı bu nedenle alacağının bulunmadığı iddia edilmiş ise de, senedin ticari defterlerde kayıtlı olmamasının onu hükümden düşürmeyeceği, dava konusu bonoda davalı ...'ın herhangi bir sıfatının bulunmadığı, icra takibine konu alacağın davalı şirket tarafından 15.05.2014 tarihinde dava dışı İclal Tuncer'e temlik edildiği, bu durumda İlk Derece Mahkemesince davalı Selahhiddin Nas hakkındaki davanın husumet yokluğu nedeniyle reddine karar verilmesinin, davalı Sefa Nas Dağıtım Paz. Ltd.
+Bölge Adliye Mahkemesince, davacı tarafça, dava konusu senedin teminat senedi olduğu ve senet nedeniyle borçlu olmadığı yönündeki iddianın yazılı ve kesin delil ile ispatlanamadığı gibi takip dosyasında yapılan 08.03.2013 tarihli haciz sırasında davacı şirketin yetkilisi davacı ...'ın kendisi ve şirket adına borcu kabul ettiği, bonoların tek başına alacağın varlığını ispata yeterli olduğu, davacı tarafça takip konusu bononun teminat senedi olduğunun ve bu nedenle borçlu olunmadığı iddiasının usulüne uygun deliller ile ispat edilemediği, davacılar tarafından dava konusu bononun davalı şirketin ticari defterlerinde yer almadığı bu nedenle alacağının bulunmadığı iddia edilmiş ise de, senedin ticari defterlerde kayıtlı olmamasının onu hükümden düşürmeyeceği, dava konusu bonoda davalı ...'ın herhangi bir sıfatının bulunmadığı, icra takibine konu alacağın davalı şirket tarafından 15.05.2014 tarihinde dava dışı ...'e temlik edildiği, bu durumda İlk Derece Mahkemesince davalı ... hakkındaki davanın husumet yokluğu nedeniyle reddine karar verilmesinin, davalı Sefa Nas Dağıtım Paz. Ltd.
 Şti. hakkındaki menfi tespit davasının pasif husumet yokluğundan, istirdat davasının ise esastan reddine karar verilmiş olmasının usul ve yasaya uygun olduğu, davacılar vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı gerekçesiyle davacılar vekilinin istinaf başvurusunun esastan reddine karar verilmiş, karar davacılar vekilince temyiz edilmiştir.
 
 …
@@ -228,5 +248,7 @@ Bölge Adliye Mahkemesince, davacı tarafça, dava konusu senedin teminat senedi
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacıların temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2024/10273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108975200)
 
 Borçlunun ayrıca senetler üzerindeki kayıtta yazılı 16.9.2019 tarihli sözleşmeye ibraz etme ve senetlerin teminat senedi olduğunu ispat etme zorunluluğu yoktur. Alacaklı senetleri bu kayıtla birlikte borçludan teslim almıştır. Söz konusu yazı altında borçlunun bir imzası bulunmasa bile alacağın tahsili yargılamaya muhtaç hale gelmiştir. Bu durumda kambiyo senetlerine özgü haciz yolu ile takibin İİK’nın 170/a maddesi gereğince iptali gerekir. Nitekim icra mahkemesi bu gerekçe ile takibi iptal etmiş ise de alacaklının istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesi takibe konu senet üzerinde 16.9.2019 tarihli sözleşmeye istinaden verdiği hususunun yer aldığı ancak bu ibarede senetlerin teminat olarak verildiğinin yer almadığı gibi 16.9.2019 tarihli sözleşme de borçlu tarafından sunulmadığından senetlerin teminat için verildiği iddiası ispatlanamadığı gerekçesi ile icra mahkemesi kararını kaldırarak davanın reddine karar vermiştir.

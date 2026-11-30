@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/14403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192278000)
+
 Davacı vekili asıl dava dilekçesinde; davalıların olay tarihinde ... Devlet Hastanesi'nde görevli doktorlar ve sağlık çalışanı olduğunu, davalılardan ... ve ...'ın acil serviste görevli pratisyen hekim, davalı ...'ın ortopedi ve travmatoloji uzmanı, davalı ...'in acil serviste görevli hekim ve davalı ...'ın ise sağlık çalışanı olduğunu, 02.07.2002 tarihinde dava dışı kişi ...'in sol kolunun kırılması nedeniyle ... Devlet Hastanesi acil servisine başvurduğunu, yapılan işlemler sonucu şikayetlerinin geçmemesi nedeniyle 04.07.2002 tarihinde gazlı kangren teşhisiyle ...
 
 …
@@ -39,6 +41,8 @@ Başvuru yapılmaması hâlinde dava usulden reddedilir. Bu durumda yargılama g
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı ..., ... ve ...'in temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/13281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183248700)
 
 Davacı vekili dava dilekçesinde;
 17.08.2021 tarihinde davacının yolcu olarak bulunduğu otomobil ile kaza tarihinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan başka bir otomobilin karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacının kazadan önce 2017 yılında doğuştan gelen kalça rahatsızlığından dolayı ameliyat olduğunu, kalçasına protez takıldığını, ameliyat sonrası davacının rahatsızlığının tam anlamıyla giderildiğini, kalıcı bir hasarının kalmadığını, davacının kazadan önce desteğe ihtiyaç duymaksızın ayakta durabildiğini, 17.08.2021 tarihinde meydana gelen kaza nedeniyle davacıya takılan kalça protezinin kırıldığını, kırılan proteze bağlı sinirlerinin zedelendiğini, davacının kaza sonrası ayakta desteksiz duramadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatı, 10,00 TL geçici iş göremezlik tazminatı, 10,00 TL geçici bakıcı gideri tazminatı ve 10,00 TL belgelendirilemeyen tedavi gideri olmak üzere toplam 15.030,00 TL tazminatın kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım
@@ -60,6 +64,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/9026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175866800)
+
 Davacı vekili dava dilekçesinde; 29.04.2018 tarihinde davalıya ZMSS poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazası sonucu davacı sürücünün yaralanarak %5 oranında malul kaldığını, davalıya sigortalı araç sürücüsünün kazanın meydana gelmesinde tam kusurlu olduğunu, davalıya yapılan başvurunun reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 350,00 TL geçici ve 14.700,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 15.050,00 TL'nin 23.02.2023 başvuru tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 23.10.2023 tarihli ıslah dilekçesiyle geçici iş göremezlik tazminatı talebini 1.603,12 TL'ye ve sürekli iş göremezlik tazminatı talebini 249.786,16 TL'ye olmak üzere toplam talebini 251.389,29 TL'ye artırmıştır.
 
 …
@@ -76,6 +82,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/5952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165431900)
+
 Davacılar vekili dava dilekçesinde; davacılar murisi ile davalı arasında 3 ayrı hayat sigorta poliçesi düzenlendiğini, murisin 15.05.2020 tarihinde vefatı üzerine davalıya tazminat ödemesi için yapılan başvurunun reddedildiğini, müvekkiller tarafından kredi borcunun kapatıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 230.195.42 TL tazminatın davalıdan tahsilini talep etmiştir.
 
 …
@@ -91,6 +99,8 @@ Somut olayda hükme esas alınan, ilgili dosyada hakem heyetince doktor bilirki�
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189127900)
 
 Davacı vekili, çocukken attan düşerek geçirdiği kaza ve akabindeki tedavi süreci sonucunda kısa kalan bacağının uzatılması ve ağrılarının giderilmesi amacıyla davalı şirkete ait .. .. Hastanesinde davalı doktora muayene olduğunu, davalının yapacağı bir ameliyatla total kalça protezi takılarak bacağının uzatılacağını ayrıca ağrılarının da geçeceğini söylemesi üzerine müvekkilinin ameliyata onay verdiğini, ancak ameliyatın söylenenden çok uzun sürdüğünü, müvekkilinin ameliyat sonrasında 2 seneye yakın yatağa bağlı kaldığını, uzatılan bacağının diğerinden daha uzun hale geldiğini, siyatik sinirinde lezyon oluştuğunu, bacağının tamamen hissizleştiğini ve kontrol edilemez hale geldiğini, davalı doktorun siyatik sinir hasarının geçici olup medikal tedavi ile geçeceğini söylediğini müvekkilinin medikal tedavi yanında fizik tedavi de görmesine rağmen iyileşemediğini, .. ..
 
@@ -110,6 +120,8 @@ Yargılama sırasında Adli Tıp Kurumu 2. İhtisas Dairesinden ve üç kişilik
 
 ## Yargıtay 3. HD 2025/4786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181379600)
+
 Davacı vekili; müvekkilinin sol memesindeki mastit hastalığı nedeniyle 2005 yılından, ameliyat tarihi olan 20.02.2012 tarihine kadar tedavi gördüğünü, 2012 yılı Ocak ayında davalı ...'ın ..'deki muayenehanesine gittiğini, yapılan kontrollerde müvekkiline kansere yakalanmış olduğunun, acil olarak ameliyat edilmesi gerektiğinin, kanserin sol memeyi sarmış olması halinde küçük bir ihtimalle göğsünün alınabileceğinin bildirildiğini, 20.02.2012 tarihinde davalı .. ..
 
 …
@@ -126,6 +138,8 @@ raporların bozmaya uygun, taraf, Mahkeme ve Yargıtay denetimine elverişli old
 
 ## Yargıtay 3. HD 2025/4553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182819600)
+
 Davacı vekili; müvekkilinin 18.02.2013 tarihinde her iki kalçada ağrı ve topallama şikayeti ile davalı hastanede davalı doktora müracaat ettiğini, yapılan tetkikler neticesinde müvekkilinin sol kalçasına davalı doktor ... tarafından platin takılarak 20.02.2013 tarihinde taburcu edildiğini, ameliyat sonrasında müvekkilinin şikayetlerinin daha da artması ve ameliyat olduğu sol kalçasında şişlik olması nedeniyle 20.05.2013 tarihinde davalı hastaneye yeniden müracaat ettiğini, yapılan kontrolde ameliyat yerinin iltihaplandığının tespit edilmesi nedeniyle ameliyat yeri açılıp temizlenerek yaranın kapatıldığını, müvekkilinin şikayetlerinin devamı nedeniyle 01.08.2013, 08.11.2013, 07.01.2014, 10.11.2014, 26.01.2015 tarihlerinde de tekrar başvurduğunu, aynı işlemin tekrar edilip taburcu edildiğini, en son 11.11.2015 tarihli aynı şikayetlerle yaptığı başvuruda enfeksiyona neden olan protezin çıkarıldığını, müvekkilinin halen ağrıları olduğunu, sol kalçada şişlik şikayetinin devam ettiğini, müvekkilinin başkalarının desteği olmadan yürüyemediğini, bu duruma yanlış tedavi ve orijinal olmayan protezin takılmasının sebep olduğunu belirterek, şimdilik 1.000,00 TL tedavi giderleri ve iş
 göremezlik tazminatı ile 125.000,00 TL manevi tazminatın ilk ameliyat tarihi olan 18.02.2013 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan alınarak müvekkiline verilmesini istemiştir.
 
@@ -138,6 +152,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıya; al�
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/4417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200253500)
 
 Davacı vekili dava dilekçesinde; ... Hastanesinde diş hekimi olan ... tarafından toplam 7 adet diş kaplaması ve kanal tedavisi yapıldığını, tedavi sonucu toplamda 3.750,00 TL ödediğini, ancak yeni dişleri takıldığı andan itibaren özellikle sol tarafında ağrı ve hassasiyet olarak sürekli şikayeti olduğunu, müvekkilinin ağrılarının artması ve sol çenesini hiç kullanmadığından dolayı ...
 
@@ -154,6 +170,8 @@ Mahkemenin ilâm başlığında tarih ve sayısı belirtilen kararı ile bozma i
 Davalı ...'ün yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/4057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195441000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin ...Diş Kliniği ... Şubesi'ne 2010 yılında kontrol amaçlı başvurduğunu, muayene sonucunda diş hekimi ... tarafından davacının dişlerinde ve ağız sağlığında bir takım rahatsızlıklar olduğu belirtilerek operasyon yapılacağının söylediğini, operasyon sonucunda 2 dişinin çekildiğini, 1 dişine kanal tedavisi ve 1 dişine de dolgu yapıldığını, bu operasyonların, dikkatsizlik ve ihmâl sonucu davacıya zarar verdiğini, 2 dişinin çekilmek zorunda kalındığı, diğer 2 dişinin ise artık işlevsiz hale gelecek dereceye ulaştığını, bu gelişmeler sonucu hastanenin ...
 
@@ -177,6 +195,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193906000)
+
 Davacı vekili dava dilekçesinde; davacının diş tedavisi için ... Diş Sağlık ... ve ...
 
 …
@@ -193,6 +213,8 @@ Dava konusu uyuşmazlık ve şikayet üzerine ... Üniversitesi Diş Hekimliği 
 
 ## Yargıtay 6. HD 2025/3024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178219200)
+
 Davalılar vekili cevap dilekçesinde; açılan davanın tamamen haksız ve hukuki dayanaktan yoksun olduğunu, davacıya asla hatalı tedavi uygulanmadığını, huzurdaki dava ile ilgili olarak davacının ... Hekimleri Odasına şikayette bulunduğunu, oda tarafından yapılan inceleme neticesinde verilen kararda dava konusu tedavide müvekkillerinin hiçbir kusuruna rastlanmadığına karar verildiğini, davacı tarafça dava dilekçesi ekinde sunulan faturalarda müvekkili şirket ve labaratuar faturalarında davacının ...
 
 …
@@ -204,6 +226,8 @@ Dava konusu uyuşmazlık dikkate alındığında taraflar arasındaki sözleşme
 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159220400)
 
 Mahkemece bozmaya uyularak verilen karar, davalılar vekilleri tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 20.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir …
 
@@ -221,6 +245,8 @@ savundukları hususlarının da dikkate alınması ve sonucuna göre bir karar v
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi gereğince davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143496900)
 
 Davacı vekili; müvekkilinin sol kalçasındaki ağrılar nedeniyle davalı hastanede çalışan davalı doktor tarafından ameliyat edildiğini, ameliyat sonrasında ağrılarının şiddetlendiğini, dizine ve beline sirayet ettiğini, davalı doktorun kendisine zaman geçtikçe ağrıların azalacağını bildirdiğini, ameliyat sonrasında 3 ay kadar yürüyemediğini, davalıya başvurduğunda dizinde menüsküs yırtığı bulunduğunu ve ameliyat edilmesi gerektiğini söylediğini, müvekkilinin ameliyat öncesinde hiçbir zaman bel ve diz ağrısının olmadığını, müvekkilinin birçok farklı hastaneye başvurarak muayene olduğunu, yapılan tetkikler sonucunda yanlış ameliyat neticesinde belde kayma olduğu, sağlığına kavuşabilmesi için iki aşamalı ameliyat gerektiği, neticede kalça protezi takılması icap ettiğinin bildirildiğini, müvekkilinin bu hastane muayeneleri ve tedavileri için harcamalar yaptığını, ameliyat sonrası taburcu edildiği tarihten itibaren halen bel ve dizindeki şiddetli ağrıların devam ettiğini, şiddetli ağrılar sebebiyle 3 ay çalışamadığını ileri sürerek; müvekkilinin uğradığı geçici iş göremezlik, maluliyet ve tedavi giderleri ile tedavi için yaptığı harcamalar için 5.000,00 TL maddi, çektiği acı ve ruhsal
 çöküntü sebebiyle 45.000,00 TL manevi tazminatın ameliyat tarihinden itibaren işleyen yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968044500)
+
 Davacılar; 2003 doğumlu ...'nin 2011 yılı Haziran ayında davalı şirkete ait hastanede, diğer davalı doktor tarafından sünnet edilmesine bağlı gelişen olaylar sonucunda, sünnet işleminin hatalı uygulanması nedeniyle birçok operasyona maruz kaldığını ve bu bağlamda çalışma gücünü kaybettiğini ileri sürerek; davacılardan anne ve baba için iş ve güçten kalma ve tedavi giderleri kapsamında ayrı ayrı 10.000 TL maddi ve çekilen acı ve ızdıraplar nedeniyle ayrı ayrı 125.000 TL manevi; küçük ...'nin en az 3 yıl hayata geç atılacak olması sebebiyle ugradığı maddi kayıplar kapsamında 30.000 TL maddi ve küçük yaşta çekilen acı, ızdıraplar ve hayat boyunca iktidarsız kalması nedeniyle küçük için 400.000 TL manevi tazminatın hatalı sünnet tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsilini talep etmişler, yargılama sırasında maddi tazminatın, sadece anne-baba için refakatçilik nedeniyle oluşan zarar kapsamında talep edildiğini açıklamışlardır.
 
 …
@@ -38,6 +40,8 @@ edildiğinden ve manevi tazminatın zenginleşme aracı olmaması, kusur durumun
 İlk Derece Mahkemesi kararının davacı ... yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/5582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785798300)
 
 Davacı vekili, ... Sigorta A.Ş. ile davacı ... arasında ... Sağlık Sigortası poliçesi düzenlendiğini, sigortalı ...’nın 16/04/2018 tarihinde ameliyat olduğunu, hastane tarafından 67.882,00 TL fatura düzenlendiğini ve fatura bedelinin davacı tarafından ödendikten sonra davalı ... şirketinden talep edildiğini ancak davalı ... şirketince “doğumsal anomali ve hastalıkların teşhis, tedavi ve kontrol giderlerinin teminat dışı” olduğu gerekçesi ile ödemenin yapılmadığını, bu nedenle 67.882,00 TL’nin ödeme tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -62,6 +66,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 4. HD 2022/4911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810877500)
+
 Davacı vekili, ... Sigorta A.Ş. ile davacı ... arasında Modüler Sağlık Sigortası poliçesi düzenlendiğini, sigortalı ...’nun 12/09/2017 tarihinde ameliyat olduğunu, hastane tarafından 73.178,83 TL fatura düzenlendiğini ve fatura bedelinin davacı tarafından ödendikten sonra davalı ... şirketinden talep edildiğini ancak davalı ... şirketince “doğumsal anomali ve hastalıkların teşhis, tedavi ve kontrol giderlerinin teminat dışı” olduğu gerekçesi ile ödemenin yapılmadığını, bu nedenle 73.178,83 TL’nin ödeme tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili başvurunun reddini savunmuştur.
@@ -79,6 +85,8 @@ ile ilgili tanı, tedavi, komplikasyon ve kontrol giderleri’ hükmü gereğinc
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazların kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/5072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588586800)
 
 Davacılar, murisleri ...'in 25/02/2005 günü davalı şirketin işlettiği ... Hastanesinde davalı hekim tarafından safra kesesi ameliyatına alındığını, durumunun bozulması üzerine acilen sevk edildiği ... Üniversitesi ...
 
@@ -100,6 +108,8 @@ Uyulmasına karar verilen bozma kararı doğrultusunda yargılama yapılarak kar
 
 ## Yargıtay 13. HD 2020/2079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579718100)
+
 Davalılar, ayrı ayrı davanın reddini dilemiştir.
 
 Mahkemece, davacıların maddi tazminat istemlerinin reddine, davacıların manevi tazminat istemlerinin reddine, karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -115,17 +125,19 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın d
 
 ## Yargıtay 13. HD 2018/6662 K.
 
-Davacılar, kızları 22.07.2002 doğumlu ... nin 27.11.2002 tarihinde solunum rahatsızlığı (bronşiolit başlangıcı) nedeniyle ... ... Hastanesi'ne yatırıldığını, daha iyi hizmet almak için 02.12.2002 tarihinde davalı şirkete ait ... ....
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428034400)
+
+Davacılar, kızları ... doğumlu ... nin 27.11.2002 tarihinde solunum rahatsızlığı (bronşiolit başlangıcı) nedeniyle ... ... Hastanesi'ne yatırıldığını, daha iyi hizmet almak için 02.12.2002 tarihinde davalı şirkete ait ... ....
 
 …
 
 Davalılar, davanın reddini dilemişlerdir.
 
-Mahkemece, davacılar tarafından davalılar aleyhine açılan manevi tazminat davasının kısmen kabulü ile her bir davacı için ayrı ayrı 50.000,00'er TL manevi tazminat olmak üzere toplam 100.000,00 TL manevi tazminatın 04/02/2002 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin manevi tazminatının isteminin reddine, davacı ... ve ... tarafından davalılar aleyhine açılan destekten yoksun kalma tazminatının kabulü ile; her bir davacı için 500,00'er TL maddi tazminat olmak üzere toplam 1.000,00TL maddi tazminatın 04/02/2002 tarihinden itibaren 29/03/2013 tarihli ıslah dilekçesi dikkate alınarak davacı baba ... için 4.290,59TL maddi tazminat, davacı anne Özgün Kandemir için 6.630,60TL maddi tazminat olmak üzere toplam 10.921,18TL maddi tazminatın 29/03/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davacılar tarafından davalı ...
+Mahkemece, davacılar tarafından davalılar aleyhine açılan manevi tazminat davasının kısmen kabulü ile her bir davacı için ayrı ayrı 50.000,00'er TL manevi tazminat olmak üzere toplam 100.000,00 TL manevi tazminatın 04/02/2002 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin manevi tazminatının isteminin reddine, davacı ... ve ... tarafından davalılar aleyhine açılan destekten yoksun kalma tazminatının kabulü ile; her bir davacı için 500,00'er TL maddi tazminat olmak üzere toplam 1.000,00TL maddi tazminatın 04/02/2002 tarihinden itibaren 29/03/2013 tarihli ıslah dilekçesi dikkate alınarak davacı baba ... için 4.290,59TL maddi tazminat, davacı anne ... için 6.630,60TL maddi tazminat olmak üzere toplam 10.921,18TL maddi tazminatın 29/03/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davacılar tarafından davalı ...
 
 …
 
-Hükme esas alınan ATK Genel Kurulu'nun 07.02.2008 tarihli raporunda ise; "02.12.2002 tarihinde solunum sıkıntısı nedeniyle ... Hastanesi'ne getirilen ve Dr.... tarafından bronşiolit tanısıyla tedavisine başlanan ... Kandemir'in 04.12.2002 tarihinde ortaya çıkan taşikardi ve taşipnesi nedeniyle ağızdan beslenmesinin aspirasyon riski nedeniyle kesilmesi gerektiği, ishali olan ve hipopotasemi oluşturabilecek ilaçların bir arada kullanıldığı hastada elektrolit takibinin de yapılmadığı, ayrıca taşıkardisi sürmesine rağmen ... tedavisinin kesildiği, kusma sonrası kardiyak arrest geliştiği hususları dikkate alındığında: 1-Bebeğin ölümünün bronşiolit komplikasyonları sonucu meydana gelmiş olduğu. 2-Dr. ... un bebeğin tedavisi ile takibindeki tedbirsizlik ve dikkatsizliği nedeniyle ölüme yol açan komplikasyonların ortaya çıktığı, bu nedenle kusurlu bulunduğu, kusur oranının 4/8 (sekizde dört) olduğu, 3-Diğer davalı ... Hastanesi ne atfedilebilecek kusur bulunmadığı oy çokluğu ile mütalaa olunur." denilmiştir. Yine dosyaya kazandırılan 01-02.10.2009 tarihli Yüksek Sağlık Şurası kararında;
+Hükme esas alınan ATK Genel Kurulu'nun 07.02.2008 tarihli raporunda ise; "02.12.2002 tarihinde solunum sıkıntısı nedeniyle ... Hastanesi'ne getirilen ve Dr.... tarafından bronşiolit tanısıyla tedavisine başlanan ...'in 04.12.2002 tarihinde ortaya çıkan taşikardi ve taşipnesi nedeniyle ağızdan beslenmesinin aspirasyon riski nedeniyle kesilmesi gerektiği, ishali olan ve hipopotasemi oluşturabilecek ilaçların bir arada kullanıldığı hastada elektrolit takibinin de yapılmadığı, ayrıca taşıkardisi sürmesine rağmen ... tedavisinin kesildiği, kusma sonrası kardiyak arrest geliştiği hususları dikkate alındığında: 1-Bebeğin ölümünün bronşiolit komplikasyonları sonucu meydana gelmiş olduğu. 2-Dr. ... un bebeğin tedavisi ile takibindeki tedbirsizlik ve dikkatsizliği nedeniyle ölüme yol açan komplikasyonların ortaya çıktığı, bu nedenle kusurlu bulunduğu, kusur oranının 4/8 (sekizde dört) olduğu, 3-Diğer davalı ... Hastanesi ne atfedilebilecek kusur bulunmadığı oy çokluğu ile mütalaa olunur." denilmiştir. Yine dosyaya kazandırılan 01-02.10.2009 tarihli Yüksek Sağlık Şurası kararında;
 "Dosyadaki bilgi, belge ve bulgular değerlendirildiğinde; hastaya bronşiolit tanısıyla uygulanan antibiotik ve bronkodilatatör tedavisi ile yapılan takiplerin tıp kurallarına uygun olduğu dolayısıyla Dr. ... un (Çocuk Hastalıkları Uzmanı) kusursuz olduğuna, şuramızca oy birliği ile karar verildi." denilmiştir.
 
 …
@@ -133,6 +145,8 @@ Hükme esas alınan ATK Genel Kurulu'nun 07.02.2008 tarihli raporunda ise; "02.1
 SONUÇ: Yukarıda l. bentte açıklanan nedenlerle, temyize gelen davacıların tüm temyiz itirazlarının REDDİNE, 2. bentte açıklanan nedenlerle, hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/4196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425077200)
 
 Davacı, 03.06.2011 tarihinde bel ağrısı şikayetiyle davalı hastaneye gittiğini, bir süre fizik tedavi uygulandığını, ancak ağrılarının devam etmesi üzerine tekrar hastaneye gittiğinde davalı .... tarafından 18.07.2011 tarihinde lazerle ameliyat edildiğini, davacının taburcu olduktan bir gün sonra bu defa bel ağrısı yanında şiddetli bacak ağrısı da yaşamaya başladığını ve doktorunu arayarak durumu izah ettikten sonra kendisine önerilen ağrı kesici ilaç almaya başladığını, ancak bir sonraki gün ağrıları dinmediğinden 22.07.2011 tarihinde yeniden hastaneye yatırıldığını 3 gün tedavi gördüğünü, durumunda bir iyileşme olmayınca 25.07.2011 tarihinde ikinci kez ameliyat edildiğini ve 04.08.2011 tarihinde hastaneden taburcu edildiğini, ancak henüz hastaneden çıkamadan bel ve sağ bacağında şiddetli, dayanılmaz ağrıları olunca hemen acile alındığını ve yeniden tedavi sürecinin başlatıldığını, “Enfeksiyon” kaptığının söylendiğini, 8.8.2011 tarihinde araştırma hastanesine sevk edildiğini, bel ağrısıyla hastaneye giriş yapan davacının iyileşme yerine bu defa da şiddetli bel ağrıları yanında sağ bacağında da şiddetli ağrılar seyretmeye başladığını, hatalı teşhis ve tedavi sonrasında
 yaşananlardan dolayı maddi ve manevi zarar gördüğünü ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, 30.000,00 TL manevi ve 15.000,00 TL maddi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
@@ -153,6 +167,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 15. HD 2018/2644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429631000)
+
 Davalı ... vekili cevap dilekçesinde, davacının ameliyat öncesi ve sonrası yapacaklarını söylendiği ve aydınlatma görevinin yerine getirildiğini, davacıya ameliyat sonrasında kullanması gereken sporcu sütyenini yanında getirmesi gerektiğinin bildirildiği ve sigara içme öyküsü bulunması nedeniye sigara içmemesi ve içilen ortamlardan uzak durması gerektiğinin bildirilmesine rağmen hastanın ameliyat sonrası kontrole geç geldiği gibi, 6 ay boyunca kullanması gereken sporcu sütyeninin yerine sentetik kumaştan oluşan bir sütyenle geldiğini, anılan balenli dar sütyeni sekiz saat boyunca kullandığını, bu nedenle iki memesinde de komprese olduğunu, hastanın iskemi repervüzyon hasarının kalıcı olması olasılığı için gerekli olan 6 saatlik iskemi süresinin aşıldığını, yapılan muayene sonucunda davacının sol meme başında kapilatire azlığı gözlendiğini, dar sütyenin çıkartılarak takibe alındığını, tedaviye uymadığı verilen ilaçları almadığı anlaşıldığından tedavisine hastane koşullarında damar yolu açılarak sabah akşam antibiyotik ve ... kesici tedavisi uygulandığını, davacının isteği üzerine 2008 yılının ocak ayında tedaviye başlandığını ve meme başı bölgesindeki deri kazınarak greft ile tekrar
 oranımına karar verildiğini, greft seçeneği için hastanın sezeryan yara izlerinden faydalanıldığını, ancak davacının verilen talimatlara uymaması kontrollere düzensiz gelmesi ve sigara kullanması nedeniyle iki kez greft konulmak zorunda kaldığını, yere düşen greftin hastaya kullanılmayıp yeni dönor alındığını, greft tuttuktan sonra meme ucunun oluştulmasının planlandığını, ilk olarak kalıcı dolgu yöntemini denendiğini, dolgunun yetersiz kalması üzerine iki kez flep cerrahi yönteminin de denendiğini, ancak istenilen yükseltinin yakalanamaması üzerine delay flep ile onarımının altı ay sonra yapılmasına karar verildiğini, davacının bu süre dolmadan davayı açtığını, kendi kusurlu davranışları sonucu komplikasyon olarak çıkan sonuçtan sorumlu olmadıklarını savunarak davanın reddini istemiştir.
 
@@ -166,6 +182,8 @@ Mahkemece bu hususlara değinmeyen rapora dayalı olarak karar verilmesi hatalı
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/2959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321263200)
 
 Davacı, karın bölgesindeki fazla yağların alınması ve bu işlemden sonra oluşacak sarkmalar dolayısıyla karın derisinin gerilmesi için davalı doktora başvurduğunu ve yapılan görüşme sonrasında davalı doktor tarafından davalı şirkete ait hastanede bu tıbbi operasyonun gerçekleştirildiğini, ilk müdahaleden sonra yaralar iyileşmediğinden tekrar aynı doktora başvurduğunu ve ikinci bir operasyon geçirdiğini, ancak bu ikinci müdahaleden sonra yaraların daha da kötü duruma geldiğini, bunun üzerine bir başka doktora başvurduğunu ve onun uyguladığı tedavi sonucu yaralarının kapandığını, ancak önceki operasyonlar nedeni ile karın bölgesinde kalıcı izler oluştuğunu, bu süreçte gerek maddi gerek manevi olarak çok yıprandığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere 13.100 TL maddi, 50.000 TL manevi tazminatın davalıdan tahsilini istemiştir.
 
@@ -186,6 +204,8 @@ Hükme esas alınan 13.02.2015 tarihi Adli Tıp Kurumu 2.İhtisas Kurulu raporla
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2016/6790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222216800)
 
 Davacılar, davacılardan ...'e davalı doktor tarafından diğer davalı hastanede bademcik ameliyatı yapıldığını, ameliyattan sonra kanama şikayetlerinin baş gösterdiğini, davalı doktor tarafından yapılan müdahalelere rağmen kanamanın durmadığını, yoğun bakıma alındığını ve son olarak sevk edildiği ... Hastanesinde sağ arterinin kesildiği şüphesinin doğduğunu geçrdiği süreç ve cerrahi müdahaleler neticesinde dilinin bir kısmının kesildiğini, dişlerinin çekildiğini, mama ile beslendiğini ve konuşma zorluğu çektiğini ayrıca vücudunun sağ tarafını normal şekilde kullanamadığını beyanla davacı ... için 20.000,00 TL maddi, 75.000,00 TL manevi, davacı ... için 10.000,00 TL manevi, davacı ... için 5.000,00 TL manevi ve davacı Şerife için 10.000,00 TL manevi olmak üzere toplam 120.000,00 TL tazminatın davalılardan avans faizi ile birlikte tahsilini istemişlerdir.
 

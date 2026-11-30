@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2019/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535987600)
+
 Davacı vekili asıl davada dava dilekçesi ile, davalı aleyhine, 16.07.2014 tarihinde, Bakırköy ..İcra Müdürlüğünün ...E. sayılı dosyasında, Hamiline yazılı hisse senetleri ve 06.10.2000 tarih 002205 no.lu Teslim-Tesellüm Belgesine dayalı olarak 8.880.52 TL'si Asıl alacak 41.568.68 TL'si işlemiş faiz olmak üzere toplam 50.449.20 TL'si üzerinden icra takibi yapıldığı, davalının takibe itiraz ettiğini ileri sürerek, davalı borçlunun Bakırköy ...İcra Müdürlüğü’nün ...
 
 …
@@ -31,6 +33,8 @@ Hukuk dairesi 2013/11517 esas ve 2014/ karar sayılı ilamı gereğince ve MK 2 
 Sy.K.nunun 4489 Sy.K.nun ile değişik 2. maddesi gereğince T.C Merkez Bankası tarafından dönemde Kısa Vadeli Avans Kredilerine uygulanan faiz oranı üzerinden basit usulde (3095 Sy.K.m3) temerrüt faizi tahakkukunun uygun olacağı, takip miktarları ile karşılaştırıldığında fazla talebin söz konusu olduğu anlaşılarak işlemiş faiz talebi yönünden davanın reddine, asıl alacak yönünden kabulü gerektiği..."gerekçesi ile, …
 
 ## İstanbul BAM 15. HD 2019/153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471731000)
 
 Davacı vekili, davalının .. Soho projesinin yüklenicisi olduğunu, müvekkilinin ise 15/03/2013 tarihli sözleşme gereği davalının taşeronu olarak ahşap parke işini üstlendiğini, sözleşmenin 13 ve 14. Maddesi kapsamında iş süresi boyunca 58.996,31 TL'lik %5 nakit teminat kesintisi yapıldığını, işin tamamlandığını ancak geçici kabul konusunda anlaşmaya varılamadığını, ihtarla 10 gün süre verilmesine rağmen ödeme yapılmadığını ve asıl iş sahibi ... firması tarafından kendilerine teminat iadesi yapılmadığından müvekkiline teminat iadesi yapılmayacağının bildirildiğini, SGK'ya müracaat edilerek ilişiksiz belgesi alındığını, İstanbul ...
 
@@ -46,6 +50,8 @@ Maddesine göre işin kesin kabullerinin yapılabilmesi ve kesin teminatların i
 Maddesine göre taşeronun aylık hakedişlerinden sözleşme bedelinin %5'i tutarında nakit teminat kesintisi yapılacak ve bu kesintiler geçici kabul sonrasında iade edilecektir. Sözleşmenin 13/5. Maddesine göre de taahhüdün, sözleşme ve ihale dokümanı hükümlerine uygun olarak yerine getirilmesinden ve varsa işe ait eksik ve kusurların giderilerek geçici kabul tutanağının onaylanmasından ve taşeronun bu işten dolayı yükleniciye herhangi bir borcunun olmadığı tespit edildikten sonra, alınmış olan kesin teminat ve varsa ek kesin teminatların yarısı; SSK'dan ilişiksiz belgesi getirilmesi ve kesin kabul tutanağının onaylanmasından sonra kalanı taşerona iade edilecektir. Taraflar arasındaki sözleşme, TBK'nın 470 ve devamı maddelerinde düzenlenen bir eser sözleşmesi olup, davacı taşeron; davalı ise yüklenicidir. Davacı tarafından davalıya karşı girişilen İstanbul ...
 
 ## İstanbul BAM 14. HD 2018/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447355800)
 
 Davacı vekili dava dilekçesinde; müvekkili tarafından ... no.lu Nakliyat Abonman Sigorta Poliçesi ile sigortalanan ...A.Ş.'ne ait Elektronik Kart ve Plastik Kasa emtialarının Makedonya'dan İstanbul'a nakliyesinin ana nakliyeci ... Lojistik firması tarafından gerçekleştirildiğini, davalı ...Lojistik firmasının navlun faturalarını düzenleyen ana taşıyıcı olması sebebiyle aleyhine dava açıldığını, davalı ...Ltd.
 
@@ -64,6 +70,8 @@ Yukarıdaki tespitlere göre, davalı taşıyıcı ...Lojistik, emtiada meydana 
 Davacının hangi tarihten itibaren temerrüt faizi talep edebileceğine dair değerlendirme bilirkişi raporunda yapılmış, taraf vekilleri buna itiraz etmemiştir. CMR'nin 27.maddesi uyarınca, temerrüt faizi, ödeme talebinin taşıyana yazılı olarak bildirildiği tarihten başlar. Böyle bir istekte bulunulmamış ise faiz tahakkuku, dava açıldığı tarihten itibaren yapılır. Somut olayda davacı, icra takibine girişmeden önce davalı taşıyıcıya yazılı ihtarname tebliğ etiğini kanıtlayamadığından, faizin icra takip tarihinden itibaren yürütülmesine hükmedilmiş, işlemiş faize ilişkin itirazın iptali talebi reddedilmiştir.
 
 ## İstanbul BAM 12. HD 2018/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479489900)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma alınan bilirkişi raporu ve dosya kapsamına göre davaya itirazın iptali davası olmadığı taktirde alacak davası olarak terditli açıldığını,bunun hukuka aykırılık teşkil etmediğini, ve alacak davası olarak devam edildiğini, asıl borçlu ....şirketi ile davaya kefil olan .... ve.... şirketi ile .... şirketi hakkında iflas davası açılarak iflas ettikleri dosyanın sürüncemede kalmaması için bu davalılara ilişkin davanın tefrikine karar verildiğini, ... vekilinin 26.3.2015 tarihli dilekçesi ile davayı kabul ettiğini, davalıların ...
 

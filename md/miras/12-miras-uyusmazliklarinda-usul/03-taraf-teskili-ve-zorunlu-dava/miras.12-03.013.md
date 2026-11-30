@@ -8,8 +8,8 @@ konu:
   - "III. TARAF TEŞKİLİ VE ZORUNLU DAVA ARKADAŞLIĞI"
 bolum: "12-03"
 parca: "13/17"
-sira: "6771-6796"
-karar_sayisi: 26
+sira: "6772-6799"
+karar_sayisi: 28
 onceki: "miras.12-03.012.md"
 sonraki: "miras.12-03.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/1s4Uxu30tKzleDbePq996nvHd_TTgqDlP/view"
@@ -18,21 +18,17 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # III. TARAF TEŞKİLİ VE ZORUNLU DAVA ARKADAŞLIĞI
 
-> Av. Hakan Dimdik, "Miras Hukukuna İlişkin Emsal Kararlar" › §12. MİRAS UYUŞMAZLIKLARINDA USUL › III. TARAF TEŞKİLİ VE ZORUNLU DAVA ARKADAŞLIĞI · parça 13/17 · sıra 6771-6796. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 8. HD 2012/5982 K.
-
-Davacılar, dip murisin çocuklarından 1987 yılında ölen ... Yurt ve 1968 yılında ölen ...’un bir kısım mirasçısı olup; uyuşmazlık konusu taşınmazın dip muris Yurdulu ...’den miras yoluyla intikal ettiğini, yakın miras bırakanları ve kendilerinin ilçe dışında yaşamaları nedeniyle kadastro çalışmalarında adlarına pay oluşturulmadığını, miras payları olduğunu açıklayarak, tespit öncesi nedene dayanmıştır. Dava, tespit öncesi miras hakkına dayalı olarak süresinde açılan mülkiyetin aktarılmasına ilişkin iptal ve tescil isteğidir. Dip muris Yurdulu ...’nin ölümü tarihi, 743 sayılı Medeni Kanununun kabulünden önceye rastlamakta olup, ölüm tarihi itibariyle terekesi müşterek mülkiyet hükümlerine tabidir.
-Mahallinde yapılan keşif, tanık ve yerel bilirkişi beyanları ve tüm dosya kapsamından; dava konusu taşınmaz üzerinde zilyetliğin davalılar yakın miras bırakanı dip murisin oğulları... ve Hacı Yurt (Kadastro Mahkemesinde görülen yargılama aşamasında paylarını... mirasçısı ...’a devredenlerin yakın miras bırakanı) ve mirasçıları tarafından sürdürüldüğü, kullanım süresinin bir insan ömrünü aşan süreye tekabül ettiği, uzun süren kullanımın taksime karine olduğu, dip muris terekesinin taksim edilmediği, kabul edildiği takdirde ise dip miras bırakanın ölüm tarihi itibariyle terekenin müşterek mülkiyet hükümlerine tabi olması ve zilyetlikle kazanım süresinin tespit tarihine kadar yakın miras bırakanları ve davalılar tarafından sürdürülmesi nedeniyle tespit tarihine kadar yirmi yılı aşkın sürenin fazlasıyla geçmiş bulunması karşısında davalıların zilyetlikle kazanım koşullarının da oluştuğu anlaşıldığından davanın kabulüne karar verilmiş olması doğru değildir.
-Açıklandığı üzere davanın reddine karar verilmesi gerektiğinden davalı-kayıt maliki ... üzerindeki paylar yönünden hükmü temyiz eden mirasçıları ... ve müştereklerinin itirazları yerinde bulunmaktadır.Ne var ki, bir kısım davalılar davayı kabul etmiştir. HMK.nun 308 (HUMK.nun 92.) maddesine göre davayı kabul, davacının talep sonucuna davalının tamamen veya kısmen muvafakat etmesidir. Aynı kanunun 311 (HUMK. 95).maddesine göre kabul kesin hükmün hukuki sonuçlarını doğurur. Davalı parsel paylı mülkiyet hükümlerine tabi olduğuna göre, usule uygun dava açan davacılar yönünden davayı kabul eden davalılar ..., ... ve ... üzerindeki paylara düşen davacıların miras paylarının hesaplanarak hüküm kurulması gerekir.
-
-Öte yandan, gerekçeli karar başlığında müdahil davacı olarak yer alan ...’ın müdahale talebi usule uygun ve harcı yatırılmış şekilde yapılmadığı gibi, adı geçen davayı takip de etmemiştir. Yine yöntemine uygun dava açmayan ve davaya dahil edilen mirasçılar bakımından da taraf teşkilinin sağlandığından söz edilemez. Başka bir anlatımla usule uygun şekilde dava açmayan müdahil ve dahili davalılar bakımından hüküm kurulması doğru olmamıştır. Taraf teşkili kamu düzenine ilişkin olup, bir kısım davalı temyizinin bu bakımdan tüm davalılara sirayet ettiğinin kabulü gerekir.
+> Av. Hakan Dimdik, "Miras Hukukuna İlişkin Emsal Kararlar" › §12. MİRAS UYUŞMAZLIKLARINDA USUL › III. TARAF TEŞKİLİ VE ZORUNLU DAVA ARKADAŞLIĞI · parça 13/17 · sıra 6772-6799. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 8. HD 2012/5212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617330200)
 
 Somut olaya gelince; keşif sırasında dinlenilen yerel bilirkişi ve tanıklar; dava konusu taşınmazın öncesinde davacının dedesi, ondan da babasına kaldığını, 27 sene önce babası ölünce davacı ve kardeşlerine kaldığını açıklamışlardır. Davacının babası Seyfali'nin nüfus kaydı dosya arasında bulunmakta olup kayda göre davacı ile birlikte altı mirasçısı olduğu görülmektedir. Miras bırakanın ölüm tarihine göre terekesinin elbirliği mülkiyet hükümlerine tabi olduğunun kabulü gerekir. Elbirliği mülkiyet hükümlerinin geçerli olduğu taşınmazlarda mirasçıların üçüncü kişi aleyhine tek başına tescil davası açmaları mümkün olmadığına göre muris Seyfali'nin diğer mirasçılarının davaya karşı olurlarının alınması veya TMK.nun 640. maddesi gereğince terekeye temsilci atanması suretiyle taraf teşkilinin sağlanması ve davanın bu şekilde yürütülmesi mümkün ve gereklidir. Mahkemece, bu usuli eksiklik yerine getirilerek dava şartı tamamlandıktan sonra, kazanma koşullarının oluşması durumunda paylı olarak tescil edilmesi ve uyuşmazlığın esası hakkında bir karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 6. HD 2012/4940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569982900)
 
 Dava, sekiz adet taşınmazda ortaklığın giderilmesi istemine ilişkindir.
 
@@ -44,23 +40,31 @@ Dava konusu parsellere ait tapu kayıtlarında paydaş gözüken ...'in 28.4.200
 
 ## Yargıtay 8. HD 2012/4905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611356300)
+
 Somut olayda kayıt maliklerinden... 1910, diğer malik ... ise 1936 tarihinde ölmüş, taşınmazın kadastro tespiti 22.03.1972 tarihinde yapılmış ve kadastro tutanağı 16.05.1973 tarihinde kesinleşmiştir. Eldeki dava 01.12.2006 tarihinde açılmıştır. Bu açıklamalara göre, kadastro tespitinden önceki nedenler yönünden 3402 sayılı Kanunun 13/B-c ve TMK.nun 713/2. maddelerinde açıklanan kayıt malikinin ölüm tarihinden tespit tarihine kadar geçmesi gereken 20 yıllık kazanma süresi davacı yararına gerçekleşmiştir. Kural olarak, kadastro tespitinin yapılması ile kadastrodan önceki zilyetlik kesilir ve kadastro sonrası zilyetliğe eklenmez. Kadastro tespitinden sonra zilyedin yeniden 20 yıl süreyle taşınmazı kullanması gerekir. Bu durum karşısında, kadastro tespit tarihinden dava tarihine kadar zilyedin yine 20 yıllık kazanma süresi dolmuştur. Dava; TMK.nun 713/2.maddesindeki ölüm nedenine dayalı iptal ve tescil isteğine ilişkin olup, bu tür davalarda; yargılama sırasında davanın kayıt maliklerine ya da mirasçılarına yöneltilmek suretiyle taraf teşkilinin sağlanması gerekir.
 Yargılama sırasında kayıt malikleri belirlenmiş ve kayıt maliklerinin mirasçılarına husumet yöneltilerek taraf teşkili sağlanmış ve kayıt maliklerinin mirasçıları davada yer almış ise de; usulüne uygun tebligata rağmen hükmü temyiz etmemişlerdir. O halde; kayıt malikinin mirasçıları bulunduğundan ve bu nedenle Hazine son mirasçı olamayacağından Hazinenin TMK.nun 501. maddesi uyarınca davada taraf durumunu almasında ve hükmü temyiz etmesinde hukuki yararı bulunmamaktadır.
 
 ## Yargıtay 16. HD 2012/4821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791530600)
+
 Kadastro davalarında husumetin, kadastro tutanağında veya komisyon kararında malik olarak gösterilen şahısların tümüne karşı yöneltilmesi gerekir. Kadastro tespitinde taşınmaz, tapu kök maliklerinden ... oğlu ... ve ... kızı ... ...'a da pay verilmek suretiyle tespit edilmiştir. Tapu kaydı ve tespit maliklerinden ... oğlu ...'ın 1952 yılında, ... kızı ... ...'ın ise 1949 yılında ölümü ile mirasçı olarak evlatları ..., ... ve ...ın kaldığı, bir kısım mirasçılarının tespit maliki olması sebebiyle davada taraf olduğu ancak mirasçılarından... ve ...ın taraf olmadığı anlaşılmaktadır. Hal böyle olunca; tespit malikleri ... oğlu ... ve ... kızı ... ...'ın tüm mirasçıları davaya dahil edilerek ve dava dilekçesi tebliğ edilmek, davaya katılmaları sağlanmak suretiyle taraf teşkili tamamlanmalıdır. Usulen taraf teşkil edilmeksizin hüküm kurulması isabetsizdir.
 
 ## Yargıtay 6. HD 2012/4803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570114200)
 
 Dava, bir adet arsa vasfındaki taşınmazda ortaklığın giderilmesi istemidir.
 
 …
 
-Olayımıza gelince; Davaya konu taşınmaz paydaşlarından, ...'a dava dilekçesi tebliğ edilmediği gibi gerekçeli kararda tebliğ edilmemiş, Davalı gösterilen ...'un ise temyiz aşamasında mirasçıları tarafından dosyaya sunulan ... Sulh Hukuk Mahkemesinin 2002/235 E. 2002/289 K. sayılı 04/10/2002 tarihli mirasçılık belgesinden 2002 yılında öldüğü anlaşılmış, mirasçıları davaya dahil edilmemiş, gerekçeli kararın tebliği ile yetinilmiştir. Ayrıca davacının hissesinin 153517/600000 kısmında 16.03.2010 tarihinde Metin Lehimler lehine intifa hakkı kurulduğu tapu kaydında belirtilmesine rağmen intifa hakkı sahibi davaya dahil edilmemiştir. Bu nedenle usulüne uygun taraf teşkili sağlanmamıştır. Kendisine tebligat yapılmayan ...'a usulüne uygun dava dilekçesi ve duruşma günü tebliğ edilerek, yine davaya dahil edilmeyen ...t mirasçıları ve intifa hakkı sahibi Metin Lehimler usulüne uygun davaya dahil edilerek usulünce taraf teşkili sağlandıktan sonra, intifa hakkının kurulma tarihine göre TMK'nun 700. madde hükümleri de nazara alınarak işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmaksızın davanın esası hakkında karar verilmesi HMK'nun 27.
+Olayımıza gelince; Davaya konu taşınmaz paydaşlarından, ...'a dava dilekçesi tebliğ edilmediği gibi gerekçeli kararda tebliğ edilmemiş, Davalı gösterilen ...'un ise temyiz aşamasında mirasçıları tarafından dosyaya sunulan ... Sulh Hukuk Mahkemesinin 2002/235 E. 2002/289 K. sayılı 04/10/2002 tarihli mirasçılık belgesinden 2002 yılında öldüğü anlaşılmış, mirasçıları davaya dahil edilmemiş, gerekçeli kararın tebliği ile yetinilmiştir. Ayrıca davacının hissesinin 153517/600000 kısmında 16.03.2010 tarihinde ... lehine intifa hakkı kurulduğu tapu kaydında belirtilmesine rağmen intifa hakkı sahibi davaya dahil edilmemiştir. Bu nedenle usulüne uygun taraf teşkili sağlanmamıştır. Kendisine tebligat yapılmayan ...'a usulüne uygun dava dilekçesi ve duruşma günü tebliğ edilerek, yine davaya dahil edilmeyen ...t mirasçıları ve intifa hakkı sahibi ... usulüne uygun davaya dahil edilerek usulünce taraf teşkili sağlandıktan sonra, intifa hakkının kurulma tarihine göre TMK'nun 700. madde hükümleri de nazara alınarak işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmaksızın davanın esası hakkında karar verilmesi HMK'nun 27.
 (HMUK 73) maddesinde düzenlenen “Hukuki dinlenilme hakkının” kısıtlanması niteliğinde olduğundan usul hükümlerine aykırıdır.
 
 ## Yargıtay 3. HD 2012/4783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610716300)
 
 Anılan yasal düzenleme, mirasçılardan biri ya da bir kısmının başvurabileceği yasal yolları "terekedeki hakların korunması" ile sınırlı tutmuştur. Açılan dava veya başvurulan yasal yolun bu nitelikte olmadığı durumlarda ana kural (TMK. Mad. 702) geçerli olup, bir ya da bir kısım mirasçının istemi, sıfat yokluğundan reddedilecektir.Davacıların kuruduğunu ileri sürdükleri ağaçların murislerine ait olduğu başka bir ifade ile miras şirketine ait olduğu keşifte dinlenilen mahalli bilirkişi beyanlarından anlaşılmaktadır. Bu durumda (terekeye ait) ağaçların tamamı için uğranılan zararın tazmini davasının iştirak halinde olan mirasçıların hepsi tarafından açılması gerekir.Şayet davacılar, sadece kendi miras paylarına düşen tazminatın tahsili için bu davayı açmışlar ise iştirak halindeki paylarda tasarruf caiz olmadığından ve diğer mirasçıların hissesine düşecek payları da kapsamadığından böyle bir davaya diğer mirasçıların katılması ile dahi devam edilmesine olanak yoktur. Başka bir ifade ile davacıların kendi paylarına düşen tazminatı istemeleri halinde davanın hiç bir araştırmaya gerek kalmaksızın reddi gerekir.
 
@@ -68,20 +72,28 @@ O halde mahkemece yapılacak iş; iştirak halindeki mulkiyette ortaklar arasın
 
 ## Yargıtay 8. HD 2012/4291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611348700)
+
 Dava TMK.nun 713/2. maddesinde yazılı ölüm sebebine dayanılarak açılan mülkiyetin aktarılmasına ilişkin tapu iptali ve tescil davasıdır. Kural olarak, tapu iptali ve tescil davalarında, dava kayıt malikine, kayıt maliki ölmüş ise, saptanacak mirasçılarına yöneltilerek açılır. TMK.nun 713/2. maddesi uyarınca açılan tapu iptali ve tescil davalarında, taraf teşkilinin yargılama sırasında yerine getirilmesi mümkündür. Çünkü bu tür davalar kamu düzeni ağırlıklı davalar olup, bir bakıma re’sen araştırma ve inceleme ilkesine tabi bulunmaktadırlar. Eldeki davada dosyaya sunulan ...’a ait mirasçılık belgesinde 9/40 pay maliki ...’ın 22.5.1969 tarihinde öldüğü ve geride tek mirasçısı olarak ...’ın kaldığı anlaşılmaktadır. Mahkemece dosyada mirasçıya gazete ile ilanen tebligat yapılarak taraf teşkilinin yerine getirildiği kabul edilmiş ve yargılamaya devam edilerek hüküm kurulmuştur. Davada “ölüm” sebebine dayanıldığına göre, 9/40 pay maliki ...’ın öldüğü tarihten dava tarihine kadar intikal yapılmadığına göre kazanma koşullarının gerçekleşmesi halinde, bu paya ait mülkiyetin davacılar tarafından kazanılması mümkündür.
 Kayıt malikinin bilinmesi ve mirasçısının olmasının bu sebep bakımından red gerekçesi yapılması doğru değildir.
 
 ## Yargıtay 8. HD 2012/4096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611514900)
 
 Az yukarıda da açıklandığı gibi, kural olarak tapulu taşınmazlar hakkında açılan iptal ve tescil davalarında dava tapu malikine, ölü ise de, mirasçılarına yöneltilir. Ancak, TMK’nun 713/2.maddesine dayalı iptal ve tescil davaları, taraf teşkili bakımından özellik arz eden davalardır. Hazinenin, tapu sicillerinin gerçeğe uygun ve doğru şekilde tutulmasından sorumlu olması ve kayıt maliklerinin hiç mirasçı bırakmadan ölmeleri ihtimali karşısında TMK.nun 501.maddesi hükmü uyarınca tereke Devlete kalacağından Hazinenin bu tür davaların sonucu ile ilgisinin bulunması nedeniyle tapu malikleri ile Hazine arasında zorunlu dava arkadaşlığı bulunmaktadır. Dairenin ve Yargıtay’ın yerleşmiş uygulamaları bu yöndedir. Bu nedenle, başlangıçta Hazineye karşı açılmış bulunan davada, kayıt maliklerinin, ölmüşlerse mirasçılarının belirlenerek davayı bu kişilere yöneltilmek suretiyle taraf teşkilinin sağlanması ve yargılamanın yürütülüp sonuçlandırılması mümkündür. Başka bir anlatımla, tapu maliklerinin mirasçılarının sonradan davaya dahil edilemeyeceği yönündeki ana kuralın istisnalarındandır.
 Tüm bu açıklamalar nedeniyle, davanın Hazineye yöneltilmesi ve yargılamanın ilerleyen aşamasında pay maliki Ayşe’nin belirlenen mirasçılarının davaya dahil edilmesinde usul ve yasaya aykırılık görülmediğinden, mahkemenin yazılı gerekçeyle davanın reddine karar verilmesinde isabet bulunmamaktadır.
 
 ## Yargıtay 8. HD 2012/3853 K.
 
-Dava; TMK.nun 713/2.maddesi uyarınca açılan mülkiyetin aktarılmasına ilişkin tapu iptali ve davasıdır. Somut olayda; dava konusu taşınmaz, ölü Reci Müdürü Behçet adına kayıtlı olup dava, ölü Reci Müdürü Behçet kayyımına yöneltilmiştir. Esasen davacılar vekilide dilekçesinde, kayıt malikinin ölü olduğunu açıklamak suretiyle bilinen bir kişi olduğunu kabul etmiştir. Kayıt maliki bilinen bir kişi olduğuna göre davanın usulen belirlenecek mirasçılarına yöneltilmesi, hiç mirasçı bırakmada ölmüş ise o takdirde TMK.nun 501. maddesi hükmü uyarınca terekesinin son mirasçı sıfatıyla Hazineye geçtiğinin kabulü gerekir. Kayıt malikinin mirasçılarının belirlenmemesi ve bilinmemesi taraf teşkilinin yapılmasına engel değildir. Öncelikle davacı vekiline kayıt maliki ölü Reci Müdürü Behçet’in Hazineyi hasım göstermek suretiyle mirasçılık belgesini almak için süre ve imkan tanınması, belirlenen mirasçılarına davanın yöneltilmesi, bu suretle taraf teşkilinin sağlanması, kadastro tutanağındaki açıklamalar dikkate alınarak davacıların miras bırakanı Kadir Kara’nın zilyetliğinin fer’i nitelikte olup-olmadığı ve zilyetliğin malik sıfatıyla sürdürülüp-sürdürülmediği üzerinde durulması gerekmektedir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617649900)
+
+Dava; TMK.nun 713/2.maddesi uyarınca açılan mülkiyetin aktarılmasına ilişkin tapu iptali ve davasıdır. Somut olayda; dava konusu taşınmaz, ölü Reci Müdürü Behçet adına kayıtlı olup dava, ölü Reci Müdürü Behçet kayyımına yöneltilmiştir. Esasen davacılar vekilide dilekçesinde, kayıt malikinin ölü olduğunu açıklamak suretiyle bilinen bir kişi olduğunu kabul etmiştir. Kayıt maliki bilinen bir kişi olduğuna göre davanın usulen belirlenecek mirasçılarına yöneltilmesi, hiç mirasçı bırakmada ölmüş ise o takdirde TMK.nun 501. maddesi hükmü uyarınca terekesinin son mirasçı sıfatıyla Hazineye geçtiğinin kabulü gerekir. Kayıt malikinin mirasçılarının belirlenmemesi ve bilinmemesi taraf teşkilinin yapılmasına engel değildir. Öncelikle davacı vekiline kayıt maliki ölü Reci Müdürü Behçet’in Hazineyi hasım göstermek suretiyle mirasçılık belgesini almak için süre ve imkan tanınması, belirlenen mirasçılarına davanın yöneltilmesi, bu suretle taraf teşkilinin sağlanması, kadastro tutanağındaki açıklamalar dikkate alınarak davacıların miras bırakanı ...’nın zilyetliğinin fer’i nitelikte olup-olmadığı ve zilyetliğin malik sıfatıyla sürdürülüp-sürdürülmediği üzerinde durulması gerekmektedir.
 Şayet kayıt maliki hiç mirasçı bırakmadan ölmüş ise az yukarıda açıklandığı üzere, terekesi TMK.nun 501.maddesi uyarınca Hazineye geçeceğinden bu tür bir yerin olağanüstü zamanaşımı ve zilyetlik yoluyla edinilmesi mümkün olmaz. Çünkü; kanunlar uyarınca Hazineye kalan taşınmazların bu yoldan kazanılması mümkün olmadığı gibi terekeye kayyım atanmak ve davanın kayyıma yöneltilmek suretiyle uyuşmazlığın çözüme ulaştırılması da mümkün bulunmamaktadır. Mahkemece bu yönler düşünülmeden yazılı gerekçeyle davanın kabulüne karar verilmiş olması doğru görülmemiştir.
 
 ## Yargıtay 6. HD 2012/3452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566828600)
 
 Dava, bir adet taşınmazın paydaşlığının giderilmesi istemine ilişkindir.
 
@@ -96,6 +108,8 @@ Mahkemece usulüne uygun taraf teşkili sağlanarak mirasçı ... davaya dahil e
 
 ## Yargıtay 6. HD 2012/3306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566842800)
+
 Dava, bir adet taşınmazın ortaklığının giderilmesine ilişkindir.
 
 …
@@ -105,6 +119,8 @@ Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan
 Olayımıza gelince; dava konusu edilen ve satışına karar verilen ... ada ... parsel üzerinde bulunan 1/33 arsa paylı 4 kat 22 nolu bağımsız bölüm tapu kaydında davalıların miras bırakanı ...'nın ½, ...’ında ½ paya sahip olduğu, paydaş ... mirasçılarının davaya dahil edildiği, diğer paydaş ...'ın davada taraf olmadığı anlaşılmaktadır. Bu nedenle taraf teşkili sağlandığı söylenemez. Adı geçen ... sağ ise kendisinin ölü ise ibraz ettirilecek mirasçılık belgesi ile saptanacak mirasçılarının davaya dahil edilmesi taraf teşkili sağlandıktan sonra işin esasının incelenmesi gerekirken, savunma hakkı kısıtlanmak suretiyle işin esası hakkında karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2012/3211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564165000)
 
 Dava, sekiz adet taşınmazda ortaklığın giderilmesi istemine ilişkindir.
 
@@ -116,6 +132,8 @@ Malik ...'a ait dosya arasında mevcut mirasçılık belgesindeki mirasçılarda
 
 ## Yargıtay 7. HD 2012/2838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173568100)
+
 Dava mirasçılık belgesinin iptali ve yenisinin verilmesi istemine ilişkindir.
 
 …
@@ -123,6 +141,8 @@ Dava mirasçılık belgesinin iptali ve yenisinin verilmesi istemine ilişkindir
 Hal böyle olunca mahkemece öncelikle iptali istenilen mirasçılık belgesinde mirasçı olarak gösterilen tüm mirasçıların sağ olup olmadıklarının, bunlardan ölmüş olanların mirasçılarının davada taraf olup olmadığının incelenmesi, davada taraf olmayan mirasçılar ile davadan sonra öldüğü belirlenen davalıların mirasçılarına dava dilekçesi ve duruşma gününün yöntemine uygun olarak tebliği ve bu şekilde taraf teşkilinin sağlanması, daha sonra toplanan delillere uygun bir karar verilmesi, gerekçeli karar düzenlenirken karar başlığında öldüğü belirlenen davalıların taraf olarak gösterilmemesi, bunların ölü oldukları belirtilerek mirasçılarının davalı gösterilmesi gerekirken bu olgular gözardı edilerek taraf teşkili sağlanmadan yazılı şekilde hüküm verilmesi isabetsiz, davalılardan ...’in temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde hükmü temyiz eden davalıya iadesine, 18.04.2012 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 14. HD 2012/2318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670012200)
 
 Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
 
@@ -134,10 +154,14 @@ Mahkemece, taraf teşkili sağlanmadan işin esası hakkında bir karar verilmes
 
 ## Yargıtay 3. HD 2012/2315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596675900)
+
 Yargılama devam ederken davacılardan ... ile davalılardan ... vefat etmişlerdir. Bu husus, davalı ...tarafından 02.07.2010 tarihli celsede mahkemenin bilgisine sunulmasına rağmen mahkemece bu konuda herhangi bir işlem yapılmamıştır.Dava devam ederken taraflardan birinin ölmesi halinde, ölen kişinin taraf ehliyeti son bulur. Bu nedenle, davaya ölen tarafa karşı veya onun tarafından devam edilmesine imkan yoktur. Ancak, yalnız ölen tarafı ilgilendirmeyen, mirasçıların malvarlığı haklarını etkileyen davalar, tarafın ölümü ile konusuz kalmaz. Bu davalara, ölen tarafın mirasçılarına karşı veya mirasçıları tarafından devam edilir.Dava devam ederken davacılardan ... ile davalılardan ...'nun vefatlarıyla davacı ve davalının taraf ehliyetleri sona ermiştir.
 Taraf ehliyeti dava şartlarından olup, yargılamanın her aşamasında resen dikkate alınması gerekmektedir.O halde, mahkemece; vefat eden tarafların mirasçıları tespit edilip bu kişiler davaya dahil edilerek; taraf teşkili sağlandıktan sonra, davanın esasına girilerek tarafların iddia ve savunmaları çerçevesinde deliller toplanarak ve sonucuna göre bir hüküm kurmak gerekir.Taraf teşkili sağlanmaksızın hüküm kurulmuş olması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 6. HD 2012/2034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053293200)
 
 Dava, bir adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir.
 
@@ -149,9 +173,13 @@ Dava konusu taşınmaz maliki muris ... mirasçılarından .... ve .... ile yine
 
 ## Yargıtay 6. HD 2012/1764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576726100)
+
 Takipde dayanılan ve karara esas alınan 01.11.2004 başlangıç tarihli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Kira sözleşmesini kiralayan olarak ... imzalamıştır. ...'in incelenen mirasçılık belgesine göre mirasçıları davacı ... ve ...'dir. Bu durumda ...'in mirasçıları arasında zorunlu dava arkadaşlığı bulunduğundan icra takibinin mirasçıların tümü tarafından yapılıp, davanın da tüm mirasçılar tarafından açılması gerekir. 29.09.2010 tarihli tahliye istekli icra takibi ...'in mirasçıları tarafından yapıldığı ve buna uygun 13 Örnek ödeme emri düzenlendiği halde dava mirasçılardan ... tarafından açılmıştır. Mahkemece mirasçı ...'in davaya muvafakatının sağlanması için davacıya süre ve olanak sağlanarak işin esası hakkında bir karar vermek gerekirken, taraf teşkili sağlanmadan yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
 
 ## Yargıtay 7. HD 2012/1503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099949400)
 
 Ancak; davacı ... yargılamanın yenilenmesini istediği mahkemenin 20.01.1997 tarih 1996/12, 1997/2 E-K.sayılı dosyasında taraf olmadığını, söz konusu hüküm ile aleyhlerinde hukuksal durum yaratıldığını öne sürerek dava açmıştır. Gerçekten dava konusu 15 ada 967 parsel sayılı taşınmazın 1/3 payı kadastro tespiti sırasında davacının miras bırakanı ... ... adına tespit edilmiştir. Hal böyle iken mahkemenin 1996/12, 1997/2 E-K.sayılı dosyasında tespit maliki ... ...’ın mirasçıları dava da taraf olarak gösterilmemiş, yargılamadan haberdar edilmeksizin aleyhlerine olacak şekilde hüküm kurulmuştur. Öğretide ve uygulamada kararlılık kazanan görüşlere göre kadastro davalarında husumet tespit maliklerine yöneltilmelidir. Böylesi bir durumda mahkemenin 1996/12, 1997/2 E-K.sayılı dosyasında tespit maliki ... ... mirasçıları davada taraf olarak yer almadıklarından yargılamanın yenilenmesi istenen dosyada taraf teşkili sağlanmaksızın karar verildiğinden kuşku duymamak gerekir.
 Hal böyle olunca mahkemenin 1996/12, 1997/2 E-K.sayılı ilamının davacı açısından kesinleşmediği ve davacı ...’ın temyizinin de mahkemenin 1996/12, 1997/2 E-K. sayılı ilamına yönelik olduğu kabul edilerek yapılan temyiz incelenmesinde ;
@@ -160,14 +188,20 @@ Kural olarak kadastro davaları lehine tespit ya da kadastro komisyonunca adına
 
 ## Yargıtay 16. HD 2012/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533460700)
+
 Çekişmeli taşınmazın tespit maliklerinden olan davalı ..., yargılama sırasında, (27.10.2009 tarihinde) vefat etmiştir. Mahkemece, davalı ... mirasçıları belirlenmemiş; dava dilekçesi ve duruşma günü davalı mirasçılarına usule uygun şekilde tebliğ edilmemiş ve taraf teşkili sağlanmamıştır. Taraf teşkili sağlanmadan davanın esasına girilemez. Hal böyle olunca, mahkemece adı geçen davalı mirasçıları belirlenerek davadan ve duruşma gününden usulüne uygun şekilde haberdar edilerek taraf teşkilinin sağlanması, bundan sonra işin esasına girilerek iddia ve savunmalar doğrultusunda inceleme ve araştırma yapılıp sonucuna göre bir karar verilmesi gerekir. Davalı ... mirasçısı ...'nın temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün, sair yönler incelenmeksizin BOZULMASINA, 27.01.2012 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 8. HD 2012/270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521632900)
 
 TMK.nun 701.maddesinde; "Kanun veya kanunda öngörülen sözleşmeler uyarınca topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti elbirliği mülkiyetidir" şeklinde tanımlanmıştır. Elbirliği mülkiyetinde mirasçıların tereke malları üzerinde belli payları olmayıp hakları taşınmazın tamamı üzerine yayılmış olup terekenin tamamını kapsar. Aynı kanunun 702.maddesinde topluluk devam ettiği sürece tasarrufi işlemlerde tüm ortakların oybirliği ile karar vermeleri gerektiği belirtilmiştir. Dava açmakta tasarrufi bir işlem olduğuna göre, mirasçılardan birisinin kendi payını ileri sürerek dava açması mümkün değildir. Başka bir anlatımla bir mirasçının elbirliği mülkiyet hükümlerine tabi bir taşınmaz üzerinde tasarrufda bulunma yetkisi bulunmamaktadır. Mirasçılardan birisinin kendi payı hakkında açtığı dava diğer mirasçıların paylarını kapsamadığından ve aynı zamanda onlar adına da dava açılmadığından terekeye temsilci tayini (TMK. 640.mad.) veya diğer mirasçıların olurlarının alınması suretiyle de davaya devam edilemez ve taraf teşkili sağlanamaz. Mirasçılar arasında terekedeki hak ve borçları kapsayan ortaklık söz konusudur.
 Mirasçılar terekeye elbirliği ile sahip olurlar ve bütün haklar üzerinde birlikte tasarruf ederler. Bir mirasçının taşınmaz üzerinde sürdürdüğü zilyetlik elbirliği mülkiyeti hükümlerine göre murisin diğer mirasçıları adına da sürdürülmüş sayılır.
 
 ## Yargıtay 6. HD 2011/15689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060829400)
 
 Dava, üç adet taşınmazda paydaşlığın giderilmesine ilişkindir.
 
@@ -176,6 +210,8 @@ Dava, üç adet taşınmazda paydaşlığın giderilmesine ilişkindir.
 Dava konusu taşınmazlarda paydaş olarak görülen ... kızı ..., ... kızı ..., ... kızı ..., ... kızı ..., ... oğlu ...’nın tapu kaydında paydaş olarak görülmelerine rağmen davaya dahil edilmedikleri gibi ölü olup olmadıklarının da belli olmadığı anlaşılmaktadır. adı geçen paydaşların davaya dahil edilmesi, ölü iseler mirasçılık belgeleri alınıp ibrazı için süre verilmesi, mirasçılarının davaya dahil edilmesi, taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2011/14675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059989200)
 
 Dava, ortaklığın giderilmesi istemine ilişkindir.
 
@@ -187,6 +223,8 @@ Paydaşlığının giderilmesi istenen taşınmazların maliki miras bırakan ..
 
 ## Yargıtay 6. HD 2011/12002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060489500)
+
 Dava 3 adet taşınmaz üzerindeki ortaklığın giderilmesi davasıdır.
 
 …
@@ -196,6 +234,8 @@ Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan
 Olayımıza gelince; Davalı ...'a her ne kadar gerekçeli karar T.K.'nun 21. maddesine göre tebliğ edilmiş ise de nüfus kaydına göre yargılama devam ederken, 17.11.2008 tarihinde evli ve çocuklu olarak vefat ettiği, anlaşılmıştır. Davacıya, davalı ...'un mirasçılık belgesini dosyaya ibraz etmesi ve mirasçılarını davaya dahil etmesi için yetki ve süre verilerek, mirasçılarının davaya katılımı sağlanarak taraf teşkilin sağlandıktan sonra karar verilmesi gerekirken, usulünce taraf teşkili sağlanmadan yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
 
 ## Yargıtay 6. HD 2011/11601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070488400)
 
 Dava, dört adet taşınmazın ortaklığının giderilmesi istemine ilişkindir.
 
@@ -207,6 +247,8 @@ Olayımıza gelince;Dava konusu edilen ve satışına karar verilen taşınmazla
 
 ## Yargıtay 6. HD 2011/10285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063289600)
+
 Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir.
 
 …
@@ -214,3 +256,32 @@ Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir.
 Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
 
 Olayımızda; paydaş...mirasçısı .... davada taraf değildir. Hukuk Usulü Muhakemeleri Kanununun 73. maddesi uyarınca Kanunun gösterdiği istisnalar dışında hakim tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için usulüne uygun biçimde davet etmeden hükmünü veremez. Mahkemece, adı geçen mirasçı sağ ise kendisinin ölü ise ibraz ettirilecek veraset belgesi ile saptanacak mirasçılarının davaya dahil edilerek taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken taraf teşkili sağlanmadan yazılı şekilde karar verilmesi hatalıdır.
+
+## Yargıtay 6. HD 2011/9048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058306300)
+
+Dava, bir adet taşınmazın paydaşlığının giderilmesi istemine ilişkindir.
+
+…
+
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+
+Olayımıza gelince; dava konusu taşınmazda paydaş olan ...’nün mirasçılarından olan ...’ye duruşma gününün tebliğine ilişkin olarak çıkarılan tebligatın “muhatap vefat ettiğinden” bila tebliğ iade edilmiş olmasına rağmen mahkemece bu husus üzerinde durulmadan ve adı geçen kişinin mirasçıları davaya dahil edilmeden Tebligat Kanunu 35.maddeye göre tebligat yapılarak yargılamaya devam edildiği anlaşılmaktadır. Bu durumda taraf teşkilinin sağlandığından söz edilemeyeceğinden Mahkemece yukarıda açıklandığı şekilde adı geçen kişinin veraset belgesine göre tüm mirasçılarının davaya dahil edilerek taraf teşkilinin sağlanması, ondan sonra işin esası ile ilgili bir karar verilmesi gerekirken bu husus üzerinde durulmadan karar verilmesi hatalı olmuştur.
+
+## Yargıtay 20. HD 2011/7690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816701200)
+
+Mahkemece davanın kabulü yolunda hüküm kurulmuşu ise de; açılan dava 3402 Sayılı Yasaya 5831 sayılı Yasayla eklenen ek 4. maddesi gereğince yapılan kadastrosu sonucu belirlenen kullanım durumuna itiraz davasıdır. Bu davalarda husumet, tapu maliki ile birlikte beyanlar hanesindeki kullanımı bulunduğu belirtilen kişiye yöneltilmelidir. Çekişmeli taşınmazın ... ... mirasçılarının kullanımında olduğu tespit edildiğine ve mirasçılar arasında H.Y.U.Y.nun 43/1 maddesi uyarınca zorunlu dava arkadaşlığı bulunduğuna göre, husumetin ... ... mirasçılarına yöneltilmesi gerekir. Dosya arasındaki nüfus kayıt örneğinden davada taraf olmadığı anlaşılan mirasçılar ..., ..., Saniye ..., ..., ... ve ...'e de husumetin yöneltilmesi gerekmektedir. Açıklanan nedenle husumetin yaygınlaştırılması gerekirken bu yön gözden kaçırılarak uyuşmazlığın esastan çözümü yoluna gidilmesi usul ve yasaya aykırıdır.
+
+## Yargıtay 14. HD 2011/6935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766501100)
+
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+
+…
+
+Diğer taraftan, elbirliği halinde mülkiyette mirasçılar arasında ortaklık bağı vardır. Bu kişiler mirasçı sıfatı ile bir mala veya hakka birlikte malik olmak durumundadır. Elbirliği mülkiyetinde malikler mülkiyet payını ayırmadığından eşya üzerinde paydaş değil, ortaktır. Türk Medeni Kanununun 701-703 maddeleri uyarınca bu tür mülkiyetin (ortaklığın) tüzel kişiliği bulunmadığından ortaklardan her birinin eşya üzerinde doğrudan bir hakkı da yoktur. Bu anlatımın doğal sonucu olarak da mülkiyet bütünüyle ortakların tümüne aittir. Yine bu tür mülkiyette işin özelliği gereği ortaklar arasında zorunlu dava arkadaşlığı vardır. Şayet davalı olacaklarsa davanın ortakların tümü aleyhine açılması gerekir.
+Medeni Kanunumuzda her bir ortağın tek başına dava açabileceği, ne var ki, açtığı bu davanın devam edebilmesi için öteki ortakların açılan davaya olur vermeleri ya da davanın miras şirketine atanacak temsilci aracılığı ile sürdürülebileceği kural olarak benimsendiğinden ve dava ehliyetinin varlığı mahkemece re'sen araştırılması gereken hususlar arasında bulunduğundan davaya katılmayan ortakların olurları alınmaksızın veya Türk Medeni Kanununun 640.maddesi uyarınca miras şirketine temsilci atanmaksızın dava sürdürülemez.

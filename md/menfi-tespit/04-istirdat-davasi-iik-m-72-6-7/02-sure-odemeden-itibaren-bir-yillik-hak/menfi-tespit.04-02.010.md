@@ -30,6 +30,8 @@ MUHALEFET ŞERHİ: 2004 sayılı İİK'nın 72/8 maddesinde "Takibe itiraz etmem
 
 ## Ankara BAM 22. HD 2023/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974414500)
+
 Davalı vekili cevap dilekçesinde özetle; davanın öncelikle zamanaşımı ve hak düşürücü süre yönünden reddi gerektiğini, çeşitli tarihlerdeki toplam 45.050,00 TL tutarındaki banka ödemesinin icra dosyası borcuna istinaden yapılmadığını, havale dekontlarında herhangi bir açıklama bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -47,12 +49,16 @@ Menfi tespit davası için yasada herhangi bir zamanaşımı süresinin öngör�
 
 ## İstanbul BAM 44. HD 2023/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975289400)
+
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davanın konusu İstanbul ... İcra Müdürlüğünün ... E. sayılı dosyasında, alacaklının ... Ltd, Borçlunun ... Ltd olduğu, davacı 3. Kişi tarafından haciz ve muhafaza tehdidi altında ödendiği ileri sürülen, 18.063,54 TL'nin ödeme tarihi 05.01.2021 tarihinden itibaren işleyecek avans faizi ile birlikte istirdatına karar verilmesi talebinden ibarettir. Davacı tarafından icra dosyasına yatırılan para asıl borçlunun borcundan kurtulması amacı ile kendiliğinden değil haciz tehdidinden korunmak amacı ile yatırıldığından ve yatırılan para davalı alacaklının mal varlığına dahil olduğundan muhatap davalı alacaklıdır. Davanın konusu İİK'nun 72.maddesine dayalı olarak açılmış istirdat davası niteliğinde olmayıp, üçüncü şahıs tarafından, davalı alacaklının sebepsiz zenginleşme iddiasına dayalı olarak açılan istirdat davası olduğundan 2 yıllık süreye tabi olması nedeni ile, mahkemece davanın İİK 72.
 Madde de öngörülen 1 yıllık hak düşürücü süre içinde açılmadığı gerekçesi ile davanın reddine karar verilmesi hukuken yerinde değildir. (Bkz. Yargıtay Hukuk Genel Kurulu'nun 10/02/2022 tarihli 2022/3-80 Esas-2022/107 Karar sayılı kararı) Tüm bu nedenlerle davacı vekilinin istinaf başvurusunun 6100 sayılı HMK 353/1-a-4-6 maddesi gereğince kabulü ile mahkeme kararının kaldırılmasına, dosyanın esastan incelenmek üzere ait olduğu mahkemeye iadesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 5. Asliye Ticaret Mahkemesi'nin 06/12/2022 tarih, 2022/548 E. 2022/865 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-4-6. maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909962000)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin Kayseri İlinde konut yapı kooperatifi olarak faaliyet göstermekte olduğunu, davacının kooperatifin üyesi olduğunu, dava konusu Genel Kurul Kararı 15/05/2022 tarihinde alındığını, davaya dayanak yapılan yasa değişikliğinin ise 15/06/2022 tarihinde yürürlüğe girdiğini, genel kurul kararında üyelerden ödeme alınmasına karar verilmiş ise de kooperatif üyelerinden herhangi bir ödeme alınmadığını ve bu konuda icra takibi başlatılmadığını, Kooperatif Kanunu Geçici 11.maddenin yalnızca Kayseri İline özgü düzenlenmiş kanun hükmünün hukuka aykırı oluğunu, mahkemece somut norm denetimi itiraz yolunun uygulanmasının gerektiğini, dava konusu kanun maddesinin yalnızca Kayseri İlinde bulunan kooperatifleri kapsayacak şekilde çıktığından Anayasanın 10.
 
@@ -67,6 +73,8 @@ Borcun bulunmadığına yönelik menfi tespit talebi yönünden davacı aleyhine
 
 ## İzmir BAM 20. HD 2023/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911883600)
+
 Davalı vekili cevap dilekçesinde özetle; takipteki borçlu ...'in ilk ödemesinin 05.12.2013 tarihinde olduğunu, davacı yanın bu tarihte icra takibini ve ödemeyi öğrendiğini, söz konusu davayı açma hakkının bu tarihten itibaren işlediğini, bu davayı açma hakkına yönelik hak düşürücü sürenin sona erdiğini, davacı yanın dava dilekçesinde belirttiği davayı geç açmasına yönelik beyanlarının tamamının hayatın olağan akışına aykırı olduğunu, 3 yıla yakın bir süre maaşından kesinti yapılan bir şahsın maddi imkansızlıktan dava açamadığını söylemesinin davacı yanın kötü niyetli olduğunu gösterdiğini, ayrıca davacı yanın dava dilekçesinde; borcun sebebinden ve borcun nasıl ortaya çıktığından hiç bahsetmediğini, kişinin imzasını zaman içinde değiştirip farklı imzalar atabildiğini veya kötü niyetli olarak o anda elinden çıkan imzayı dahi mevcut imzasından farklı gösterebildiğini, icra takibine konu olan bonolarda imzası bulunan dava dışı ...'in, mülkiyeti müvekkiline ait olan mecurun kiralanması konusunda anlaştığını, işbu mecuru kafeterya olarak kullanma amacıyla kiraladığını, davacı yanın ise ...'in garsonu olarak söz konusu işletmede çalışmaya başladığını, ancak dava dışı ...'in ekonomik
 sıkıntı içerisine girdiğini ve borçlarını ödeyemeyecek hale geldiğini, bu sebeple de davacı yanın, dava dışı ...'e kafeteryayı kendisine devretmesi teklifinde bulunduğunu, anlaşarak mecurun işletilmesinin davacı ... tarafından devam edeceğini bildirmek için müvekkiline geldiklerini, müvekkilinin ise ödenmemiş olan kira borçlarının ödenmesi ve işbu hususta bir bono tanzim edilmesi şartı ile kiralananın davacı yan tarafından işletilmesini kabul edeceğini bildirdiğini, tarafların da bu konuda anlaştığını ve dava konusu uyuşmazlığa konu olan iki adet bono ile birlikte toplam 6 adet bono tanzim ettiklerini, bonolardan 4 tanesinin İzmir 18.
 
@@ -78,6 +86,8 @@ Son ödeme tarihinin 01.03.2016 olmasına ve dava tarihinin ise 07.05.2016 olmas
 
 ## İstanbul BAM 14. HD 2023/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903642500)
+
 İNCELEME VE GEREKÇE Dava, satım sözleşmesi kapsamında icra dosyasında ödenen paranın İİK'nın 72. maddesi gereğince istirdadı istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kısmen kabulüne, karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Taraflar arasında satım sözleşmesi ilişkisi bulunduğu sabittir. Davalı tarafından İstanbul ...İcra Müdürlüğünün ... Esas sayılı dosyasında 31.07.2014 tarih ... nolu 20.140,00 TL fatura alacağının tahsili istemiyle takip başlatılmış ve kesinleşen icra takibi sonucu davacı tarafından 20.10.2014 tarihinde 24.525,35 TL takip borcu ödenerek istirdat davası açılmıştır. 24.10.2014 tarihinde açılan dava İİK'nın 72.maddesinde belirlenen bir yıllık hak düşürücü süre içerisinde açıldığı sabittir.
 Taraflar arasında düzenlenen mangan cevheri alım sözleşmesinin incelenmesinde satıcının davalı, alıcının davacı şirket olduğu, % 40 baz 200 DMT emtianın sözleşmede belirtilen yerde alıcıya teslim edildiği, teslim edilecek emtianın kimyasal özelliklerinin sözleşmenin 3/1.maddesinde belirlendiği anlaşılmıştır.Sözleşmenin 4.maddesine göre, % 40 baz manganez cevherinin İzmir /Aliağa limanı teslim fiyatının ihracat yapılmak üzere % 40-42 olmak üzere tenörlü cevherin 3,40 USD +KDV, olacağı, % 40 tenörlü emtianın kabul edilemeyeceği belirlenmiştir. Taraflar arasındaki satım sözleşmesindeki emtianın teslimi ödenen bedeller elektronik postalar ile takip edilmiş olup, mahkemece konusunda uzman bilirkişilerden alınan raporlar dosyaya konulmuştur. Mahkemece yapılan yargılamada, teslim edilen emtianın % 40 baz oranlı olması gerekirken, % 38 baz oranlı olması nedeniyle ayıplı olduğu ve bu ayıbın kontrolle ortaya çıkabileceği belirlenmiştir.
 Ayıbın kontrol ve muayene ile ortaya çıkacak olması nedeniyle davacı tarafından düzenlenen iade faturasının yerinde olduğu, gerek eksik emtia teslimi ve gerekse teslim edilen emtianın düşük tenörlü olması nedeniyle davalı tarafından düzenlenen faturanın sözleşme içeriğine uygun olmadığı ve bilirkişi raporuna göre düzenlenmesi gerektiği fatura miktarının denetime elverişli şekilde belirlenmesi nedeniyle, istirdadı gereken miktarın mahkemece satım sözleşmesine uygun şekilde belirlendiği ve taraflar arasındaki satım sözleşmesinin bu şekilde tasfiye edildiği anlaşıldığından, davacı vekilinin yerinde görülmeyen istinaf başvuru nedenlerinin reddi gerekmiştir. Açıklanan bu gerekçelerle HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davacı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki hüküm verilmiştir.
@@ -85,6 +95,8 @@ Ayıbın kontrol ve muayene ile ortaya çıkacak olması nedeniyle davacı taraf
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2023/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892493700)
 
 …
 
@@ -97,6 +109,8 @@ HD'nin 2020/3974 esas, 2021/3830 karar sayılı 19.04.2021 tarihli ilamı ile k�
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 19. Asliye Ticaret Mahkemesi'nin 2022/451 Esas - 2022/832 Karar sayılı 27/12/2022 tarihli kararının, HMK.'nun 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafından yatırılan 179 …
 
 ## Ankara BAM 21. HD 2023/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877699600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin keşidecisi olduğu 28.12.2012 düzenleme tarihli 15.01.2020 vade tarihli 200.000,00 TL bedelli bonoya dayalı olarak 90.700,00 TL üzerinden müvekkili aleyhine icra takibi başlatıldığını, müvekkili şirket takip konusu bono sebebiyle borçlu olmadığı halde cebri icra bakısından kurtulmak için 106.038,88 TL olarak dosya borcunun tamamını ihtirazi kayıtla ödemek zorunda kaldığını, uzun yıllardır ... traktörlerinin bölge bayiliğini yapan müvekkilinin bu senet karşılığında kredi kullanmadığını, senedin tanzim tarihi olan 28.12.2012 tarihinden 4 gün önce 24.12.2012 tarihinde senet lehtarı/ciranta borçlu olarak gösterilen ...'ın müvekkili şirketten 41.500,00 TL'ye satın aldığını, 28.12.2012 tarihinde de adı geçenin davalı bankadan bu traktör için 5 yıl süreli 30.000,00 TL kredi aldığını, dava konusu senedin de müvekkilinin bu krediye kefaleti niteliğinde alındığını, senetteki düzenleme tarihi ile dava dışı ...'ın kredi kullandırım tarihinin aynı olduğunu, müvekkilinin kredi borçlusu lehtar ...'a da borcunun bulunmadığını, senet lehtarının işbu kredi borcunu ödemiş olduğunu, dolayısıyla senedin bedelsiz hale geldiğini, davalı bankanın
 bedelsiz hale gelen senedi protesto ettirip icra takibine koyduğunu, bedelsiz senedin bu şekilde protesto ettirilerek ihtiyati haciz kararı alınıp müvekkili aleyhine icra takibine konulması sebebiyle müvekkilinin kredibilitesinin ve itibarının sarsıldığını ileri sürerek müvekkilinin senede dayalı olarak başlatılan icra takibinde ödenen 106.038,88 TL'ye karşılık fazlaya ilişkin hakları saklı kalmak kaydıyla bu aşamada 5.000,00 TL'nin ödeme tarihi olan 31.01.2020 tarihinden itibaren avans faizi ile davalıdan tahsiline, ayrıca 15.000,00 TL manevi tazminatın 31.01.2020 tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -116,6 +130,8 @@ Diğer taraftan davacının açmış olduğu istirdat davasına gelince; Önceli
 
 ## Kayseri BAM 6. HD 2022/2739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840145900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "....Somut davada, banka kayıtları üzerinde yapılan incelemelerde davacı ... Limited Şirketi tarafından davalı ...
 
 …
@@ -124,6 +140,8 @@ HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİ
 Borcun ödenmesi takside bağlanmışsa, 1 yıllık dava açma süresi son taksidin ödendiği tarihten itibaren işlemeye başlar. İstirdat davasının borcun tamamen ödenmesi tarihinden itibaren 1 yıl içinde açılması gerektiği, bu sürenin hak düşürücü süre olup hakim tarafından re'sen nazara alınması gerekmektedir. Davanın 24.03.2022 tarihinde açıldığı, davacının davalıya taahhütname gereği son taksit dahil 29.04.2019 tarihinde ödeme yaptığı, davacının icra dosyasına tahsil harcını, yani iddia ettiği mükerrer ödemeyi 11.08.2020 tarihinde yaptığı, gerek taahhütname gereği davacının yatırdığı tahsil harcı, gerekse de icra dosyasına yatırdığı tahsil harcı yönünden dava tarihi (24/03/2022) itibariyle bir yıllık hak düşürücü sürenin dolduğu anlaşılmıştır. Tüm bunlar ışığında davanın usulden reddine karar verilmesi gerekirken davanın kısmen kabulü yönündeki ilk derece mahkemesi kararının yerinde olmadığı anlaşılmakla davalının istinaf isteminin kabulü gerekmiştir. İşbu hususun yeniden yargılamayı gerektirmemesi nedeniyle de HMK.353/1-b.2 mad gereği ilk derece mahkemesinin kararının kaldırılmasına ve bu yönden düzeltilerek yeniden karar verilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2022/2049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838289700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 21. Asliye Ticaret Mahkemesi'nin 30.06.2022 tarih ve 2021/563 Esas - 2022/507 Karar sayılı kararıyla; "İİK72/7 maddesi uyarınca icra dosya borcunu haciz baskısı altında ödeyen borçlu 1 yıllık süre içinde istirdat davasını açmak zorundadır.
 
@@ -137,12 +155,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 16. HD 2022/1787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824022900)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava konusu istirdat istemine ilişkindir. İlk derece mahkemesince davanın 1 yıllık hak düşürücü sürede açılmadığı gerekçesi ile davanın reddine karar verilmiştir. Karara karşı davacı vekili istinaf kanun yoluna başvurmuştur. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Somut davada, davacının son ödemeyi 04.02.2019 tarihinde yaptığı, dava açma süresinin 1 yıl olduğu, davacının 1 yıllık süre içinde arabuluculuğa başvurması nedeni ile 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 16/2.maddesi gereğince sürelerin duracağı, dava dilekçesine ekli Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağının incelenmesinden, arabuluculuk sürecinin 28.01.2020 tarihinde başladığı, sürecin 03.02.2020 tarihinde bittiği, son tutanağın 03.02.2020 tarihinde düzenlendiği, 28.01.2020-03.02.2020 Tarihleri arasındaki sürenin 03.02.2020'den itibaren devam eden süreye ekleneceği bu durumda 10.02.2020 pazartesi günü açılan davanın süresinde olduğu anlaşılmaktadır.
 Dava şartı kamu düzenine ilişkin olup re'sen dikkate alınacağından davacı vekilinin istinaf isteminin resen dikkate alınan sebepler ile kabulüne, sair hususların bu aşamada incelenmesine yer olmadığına, ilk derece mahkemesinin kararının kaldırılmasına karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE, 2-İstanbul 15. Asliye Ticaret Mahkemesi'nin 05/11/2021 tarih, 2020/108 E - 2021/869 K sayılı kararının HMK 355, 353/1-a-4, 6 md gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/1712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817596900)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 12. Asliye Ticaret Mahkemesi 18/05/2022 tarih, 2021/190E.-2022/519K.
 
@@ -155,6 +177,8 @@ Fıkrasında sayılan kapsam dışı bir hal de bulunmamaktadır. Söz konusu s�
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin KABULÜNE, 2- İstanbul 12. Asliye Ticaret Mahkemesi'nin 18/05/2022 tarih, 2021/190 E. - 2022/519 K. sayılı kararının KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2022/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804105300)
 
 Davacı vekili, müvekkilinin alacaklı olduğunu, davalılar aleyhine ... İcra Müdürlüğünün .... esas sayılı dosyası ile fazlaya ilişkin hakları saklı kalmak kaydıyla ... TL icra takibi başlattığını, borçlulardan ...'un iş bu dosya borcunu ferileri ile birlikte ödeyerek dosyayı kapattığını, fazlaya ilişkin hakların saklı tutulması nedeninin icra müdürlüğünün senet arkasına ....
 

@@ -43,6 +43,8 @@ Ancak mahkemece davacının Ankara 3. İcra Müdürlüğü'nün... sayılı dosy
 
 ## İstanbul BAM 17. HD 2021/1365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704882000)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma, bilirkişi raporu doğrultusunda; karşı davacının enerji verimlilik danışmanlık ve Ar- Ge proje danışmanlık sözleşmesi gereği hizmet aldığı, ancak hizmet bedelini ödemediği, zararını da ispatlayamadığı gerekçesi ile Davacının davasının kısmen kabulü-kısmen reddi ile; İstanbul ... İcra Dairesinin ...
 
 …
@@ -57,6 +59,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-İstanbul 6. Asliye T
 
 ## İstanbul BAM 14. HD 2021/898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670262800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda, davacı borçlu olmadığı bir parayı ödemek zorunda kaldığını iddia ederek davalı aleyhine takip başlatmış olup dava esasen hukuki niteliği itibariyle İİK.nın 72/7.maddesi uyarınca istirdat davası niteliğindedir. Tüm dosya kapsamından; davacı tarafça İstanbul ...
 
 …
@@ -67,6 +71,8 @@ Davacı, iş bu itirazın iptali davasına konu icra takibiyle, daha önce karş
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2021/694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664149400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, toplanan deliller ve benimsenen kök ve iki ayrı ek rapor doğrultusunda, davanın, istirdat davası mahiyetinde bulunup, kesintiler nazara alındığından zamanaşımı süresinin geçmediği, taraflar arasında imzalanan 100.000 TL limitli genel kredi sözleşmesine göre davacıya 28.000 TL 30.000 TL ve 39.000 TL miktarında üç ayrı kredi kullandırıldığı, bu kredilerden 28.000 TL lik olanın davacının kabulünde olup, 30.000 TLve 39.000 TL tutarlı kredilerin kendisi tarafından kullanılmadığının ileri sürüldüğü, banka kayıtlarında yapılan inceleme sonucu, 39.000 TL tutarlı kredinin davacı tarafından kullanılmadığı ancak davacının kabulünde olmayan 30.000 TL miktarındaki kredinin davacı tarafça kullanıldığının tespit edildiği, bu iki krediden kaynaklanan borcun protokol tarihi itibarıyla 58.000 TL olarak saptandığı ve davacının 44.000 TL ödemesi ile borcun kapatıldığı banka tarafından yapılan fazla tahsilat olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -79,6 +85,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 17. HD 2021/622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654371000)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, sözleşme gereğince avans olarak ödenen bedelin istirdatı için davacı tarafça başlatılan takibe davalı itirazının iptali istemine ilişkindir.Sözleşme ilişkisi ve sözleşme gereğince davacı şirketin davalıya 23.725,00 TL avans ödemesi yaptığı, davacının yeterli öğrenci sayasına ulaşılamadığından bahisle sözleşmenin 11. Maddesi gereğince sözleşmeyi tek taraflı olarak feshettiği hususları yanlar arasında çekişmesiz olup uyuşmazlık, davacının sözleşme gereğince fesih hakkını süresinde kullanılıp kullanmadığı, avans olarak ödediği bedelin iadesini isteyip isteyemeyeceği noktasında toplanmıştır. İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası incelendiğinde; davacının davalı aleyhinde 19.11.2012 tarihinde 23.725,00 TL asıl alacak, 1.33,65 TL faiz olmak üzere toplam, 25.064,65 TL üzerinden takip başlattığı, davalının takibe itiraz ederek takibi durdurduğu, davanın yasal bir yıllık süre içerisinde açıldığı anlaşılmıştır. Taraflar arasında akdedilen 05.01.2012 tarihli Paket Tur sözleşmesinin 2. Maddesinde, tatil programının 30 Martta başlaşacağı belirtildikten sonra 11.
 Maddesinde, "... herhangi bir neden göstermeksizin tek taraflı yazılı bir bildirimle en geç seyahat başlangıcına kadar önceden bildirmek kaydı ile sözleşmeyi feshedebilir. Seyahat başlangıcına 7 gün veya daha fazla bir süre kala yapılan fesihlerde ... veya diğer ilgililere ödenen miktarın tamamı, seyahat başlangıcına 7 günden az kala yapılan fesihlerde ise ... veya diğer ilgililere ödenen miktarın %90'nı firma tarafından fesih tarihinden itibaren en geç 7 gün içerisinde iade edilecektir." düzenlemesinin bulunduğu anlaşılmaktadır. Davacı şirketin Bakırköy ... Noterliğinin 23.03.2012 tarih, ... yevmiye nolu ihtarnamesi ile sözleşmeyi tek taraflı olarak feshettiği, ihtarnamenin davalıya gezi programının başlayacağı 30.03.2012 tarihinden 2 gün önce 28.03.2012 tarihinde tebliğ edildiği dosya kapsamından anlaşılmıştır. Tek taraflı irade açıklamasıyla bir hukuki ilişkinin kurulmasını, değiştirilmesini ya da sona erdirilmesini sağlayan, kayıt ve koşula bağlanması mümkün olmayan, kullanıldıktan sonra artık kendisinden dönülemeyen haklara yenilik doğurucu haklar denilmektedir. Sözleşmeyi fesih hakkı, hukuksal niteliği itibariyle bozucu yenilik doğuran bir haktır.
 Fesih iradesi karşı tarafa ulaştığı andan itibaren hüküm ve sonuçlarını doğurur. Somut olayda, davacının fesih beyanının davalıya 28.03.2012 tarihinde ulaştığı, sözleşmenin 11. maddesindeki"... seyahat başlangıcına 7 günden az kala yapılan fesihlerde ise ... veya diğer ilgililere, ödenen miktarın %90'ı, firma tarafından fesih tarihinden itibaren en geç 7 gün içerisinde iade edilecektir." düzenlemesi gereğince davalının aldığı bedelin %90'nını (21.352,50 TL'yi) ihtarnamenin tebliğinden 7 gün sonra başlayacak faizi ile birlikte iadesi gerektiği, 21.352,50 TL'ye takip tarihine kadar 1.184,62 TL yasal faiz işlediği, (takipte yasal faiz talep edilmiştir.) davanın kısmen kabulüne karar verilmesi gerekirken tamamı üzerinden kabul kararının isabetli olmadığı anlaşılmakla ilk derece mahkemesi kararının kaldırılması ile yeniden hüküm tesisine karar vermek gerekmiştir.
@@ -86,6 +94,8 @@ Fesih iradesi karşı tarafa ulaştığı andan itibaren hüküm ve sonuçların
 H Ü K Ü M: Yukarıda açıklanan gerekçelerle; 1-Davalının istinaf başvurusunun KABULU İLE, HMK'nun 353/1b-2 maddesi uyarınca İstanbul 2. Asliye Ticaret Mahkemesinin 31/01/2017 gün ve 2015/16 Esas, 2017/84 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652108400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, Bolu ...İcra Müdürlüğü'nün ... esas sayılı icra takip dosyasından davacı ... aleyhine başlatılan kambiyo takibine dayanak teşkil eden 25.000-TL bedelli ... Bankası Bolu Şubesine ait 26/11/2016 keşide tarihli, ... seri numaralı çekin arka yüzündeki ciro silsilesindeki imzanın davacıya ait olduğu anlaşılamadığı gerekçesiyle İİK'nın 72. maddesi uyarınca davacının davalıya bu çek nedeniyle borçlu olmadığının tespitine karar verilmiştir.
 
@@ -98,6 +108,8 @@ Mahkemece yazılı şekilde karar verilmesi doğru görülmemiş ise de, bu husu
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 14. Asliye Ticaret Mahkemesi'nin 2018/359 Esas-2020/300 Karar sayılı ve 11/03/2020 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın KABULÜ ile 38.300-TL'nin davalı bankadan tahsiliyle davacıya ödenmesine" İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 2.616 …
 
 ## İstanbul BAM 13. HD 2020/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577818700)
 
 Dava konusu senetlerde teminat kaydı ibaresinin olmadığı ve senede karşı iddiaların HMK. uyarınca yazılı delille ispatı gerekir. Bononun teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin ya bononun önündeki veya arkasındaki yazılar veya ayrı bir belge (İİK’nun 169/a maddesinde öngörülen) ile teminat senedi olduğunun kanıtlanması gerekir. Nitekim Yargıtay Hukuk Genel Kurulunun 14.03.2001 gün ve 2001/12-233 E., 2001/257 K.; 20.06.2001 gün ve 2001/12-496 E., 2001/534 K.; 24.02.2010 gün ve 2010/19-67 E., 2010/99 K. sayılı kararlarında da aynı hususlar benimsenmiştir. Davalı vekili her ne kadar cevap dilekçesinde ve istinaf dilekçesinde söz konusu senetlerin cari borca karşılık verilmiş senetler olduğunu ve teminat senedi şartlarını taşımadığını beyan etmiş isede, ilk derece mahkemesinde ön inceleme duruşmasının yapıldığı 26/02/2013 tarihli duruşmada;'' Bonolar dava dilekçesinde yazılı çeklerin teminatı olarak alınmıştır. Ancak çekler ödenmemiştir. Dolayısıyla bonolardan dolayı davacı taraf borçludur. Davacı tarafın davası yersizdir. Davanın reddine karar verilmesini talep ediyorum,''şeklinde beyanda bulunup beyanınıda imzası ile tasdik etmiştir.
 İlk Derece Mahkemesince dosyaya ilgili banka şubelerinden gönderilen cevabi yazı,kayıt ve belgelerde incelenmek suretiyle bilirkişi ...'dan alınan raporda, davalı tarafça imzalı 2 adet belgelerde belirtilen çek bedellerinin ödendiği belirtilmiştir. Mahkemece yapılan yargılamada toplanan delillere ve benimsenen bilirkişi raporuna göre; dava ve takip konusu edilen her iki bononun taraf ticari defter ve belgelerinde kaydının bulunmadığı, davacı ... LTD.
@@ -114,6 +126,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 16. HD 2020/48 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561109500)
+
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; davacının aleyhinde başlatılan takipte haciz tehdidi altında sorumlu olmadığı çek tazminatı da dahil olmak üzere tüm dosya borcunu ödediği, çek tazminatından davacının sorumlu olmadığı ve fazla ödenen bedelinin davalıdan talep edebileceği gerekçesi ile; "davanın kabulüne, davalının Bakırköy .... İcra Müdürlüğünün ...
 
 …
@@ -126,6 +140,8 @@ GEREKÇE:Dava, İİK'nın 67.maddesi uyarınca itirazın iptali davasıdır.İlk
 HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davalı vekilinin istinaf isteminin KABULÜNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince Bakırköy 4. Asliye Ticaret Mahkemesi'nin 21/02/2017 gün ve 2015/498 Esas, 2017/179 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2019/2230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551193000)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; ''... Ana davanın KABULÜ ile, İstanbul ....İcra Müdürlüğünün ... esas sayılı dosyasında takibin kaldığı yerden devamına,İİK.67/A-2 maddesi uyarınca; % 20 nispetinde hesaplanan 4.720,00 TL icra inkar tazminatının davalıdan alınıp, davacıya VERİLMESİNE,..
 
@@ -140,12 +156,16 @@ davalı-davacının karşı davasında iddia ettiği bedelleri 3.kişi ...'ya ö
 
 ## İstanbul BAM 16. HD 2019/2183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533599200)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE :Dava İİK 72/7. maddeden kaynaklanan istirdat talebi için yapılmış bir takibe itirazın iptali isteminden ibarettir.Hak düşürücü süre yönünden yapılan incelemede ; İcra dosyasındaki borç tamamen ödenmedikçe İİK'nun 72. maddesindeki bir yıllık hak düşürücü süre başlamayacaktır. Dosyada talep edilen alacak 28.485,31 TL olup, ödeme 8.000,00 TL olmakla borç tamamen ödenmemiştir.( Açıklama için bkz Yargıtay 19.HD 2016/14998 Esas-2017/7829 Karar ve yine Yargıtay 19. HD. 2016/7301 esas ve 2017/5558 Karar sayılı kararları) Adli Tıp raporunun yetersizliği yönünden yapılan istinaf sebebi incelendiğinde ;
 Gerek İcra Hukuk Mahkemesinde celp edilen ve gerekse ilk derece mahkemesince celpedilen 15 ayrı belge üzerinde inceleme yapıldığı, aynı konuda yan delil olarak İcra Hukuk Mahkemesi raporunun da aynı yönde olduğu , alınan raporda tereddüt oluşturacak bir görüş beyanı bulunmadığı, raporun kesin sonuca bağlanmış ve yeterli inceleme ve değerlendirime ile alınmış olması nedeni ile bu yöndeki istinaf gerekçesi de yerinde görülmediğinden resen nazara alınması gereken bir hukuka aykırılık durumu da bulunmadığından istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davalı lanın istinaf başvurusunun HMK 353/b-1 madde gereğince ESASTAN REDDİNE 2- Alınması gereken toplam 546 …
 
 ## İstanbul BAM 14. HD 2019/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541047900)
 
 GEREKÇE Talep, çeke dayalı ihtiyati haciz istemine ilişkindir.İlk derece mahkemesince, ihtiyati haciz talep eden alacaklı tarafından borçlu aleyhine çeke dayalı olarak istenilen ihtiyati haciz isteminin kabulüne karar verilmiştir. Borçlu şirket tarafından ihtiyati hacze itiraz edilmesi üzerine usulüne uygun olarak duruşma açılarak ihtiyati hacze vaki itiraz reddedilmiştir.İtirazda bulunan borçlu vekilinin dilekçesindeki itiraz nedenlerinin işin esasına yönelik olup, menfi tespit ya da istirdat davasının konusunu teşkil edebileceği ve dava aşamasında dinlenebileceği, İİK. 265. maddesinde sayılan itiraz nedenlerinden olmadığı, ihtiyati hacze itiraz aşamasında değerlendirilemeyeceği istikrarlı yargıtay kararlarında vurgulanmıştır (Yargıtay 11. HD 19/09/2016 tarih, 2016/8376-7358 E.K sayılı ilamı).Diğer yandan, ihtiyati haciz kararının infaz edilerek borçlular aleyhine İstanbul Anadolu ....İcra Müdürlüğünün...
 Esas sayılı icra dosyasından ilamsız icra takibine girişildiği, takibin borçlu ...Ltd Şti yönünden süresi içinde yetkiye ve borca itiraz sonucunda durduğu, borçlunun itiraz dilekçesinin alacaklıya 20.02.2019 tarihinde tebliğ edildiği, tebliğ tarihinden itibaren 1 yıllık hak düşürücü süre içinde dava açılabileceği, itiraz tarihi itibariyle bu yasal sürenin dolmadığı anlaşılmaktadır. Somut olayda İİK'nın 264/4. maddesinde öngörülen süre içinde itirazın kaldırılması veya iptali davasının açılmamış olması hususları, ihtiyati hacze itiraz bağlamında incelenemez. Yani, İİK'nın 264.maddesine dayalı iddialar, İİK'nın 265.maddesi kapsamında incelenemez. Eğer alacaklı, takibe itiraz üzerine İİK'nın 264. maddesinde gösterilen süre içinde icra hukuk mahkemesinde veya genel mahkemede dava açmazsa, ihtiyati haczin akıbetinin takip hukuku içinde değerlendirilmesi gerekir. Nitekim, İİK'nın 264/son maddesinde, sürelere riayet edilmemesinin sonuçları açıkça düzenlenmiş olup, ihtiyati hacze karar veren mahkemenin bu konuda ayrıca karar vermesine gerek yoktur.
@@ -154,6 +174,8 @@ Bu husus itiraz kapsamında incelenemez.Açıklanan bu gerekçelerle HMK'nın 35
 KARAR: Gerekçesi yukarıda açıklanan nedenlerle; 1-İtiraz edenin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 16. HD 2018/2570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452867100)
 
 Davalı vekili, borcun alacaklıya ödenmesinden sonra menfi tespit davası açılamayacağını, İİK'nun 72.maddesi uyarınca istirdat davasının ödeme tarihinden itibaren 1 sene içinde açılması gerektiğini, davanın süresinde açılmadığını, davacının Bursa...İcra Müdürlüğü'nün... esas sayılı dosyasında ...'na 36.000 TL borçlu olduğunu, bu borcun müvekkilince ödendiğini, dolayısıyla davacıdan alacaklı olduklarını bildirerek davanın reddini istemiştir.
 

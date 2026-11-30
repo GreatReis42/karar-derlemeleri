@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026418000)
+
 Bu düzenleme uyarınca ipotek borçlusu hakkında ipoteğin paraya çevrilmesi yolu ile ilamsız takibe geçmeden önce ipotek borçlusuna ve asıl borçluya muacceliyet ihtarı göndermesi ve gönderilen bu ihtarın da tebliğ edilmiş olması gerekmektedir. Bu husus takip şartıdır. Bu şart gerçekleşmeden başlatılan bir takibin usule uygun bir takip olduğu söylenemez. Somut olayda,(muacceliyet ihbarı ) kat ihtarının ... adına gönderildiği adres ... caddesi ...-Bostancı /İstanbul, ... da "... Caddesi ... Apartmanı No:... Kadıköy/İstanbul adresine tebliğe çıkarılmış olup,tebligat adres değiştiğinden bahisle yapılamamıştır. Davalı vekili ihtarnamenin ... ,... tebliğ edilmediğini istinaf nedeni olarak göstermiştir.Ne var ki tebliğ adresleri her ikisinin ipotek resmi senedinde yazılı adresleridir. Adres değişikliği konusunda tapu sicil müdürlüğüne bir bildirimde bulunulduğu ileri sürülmediğine göre, kat ihtarının adreslerine ulaştığı tarihin tebliğ tarihi olarak kabulü gerekir.Davalı şirket vekilinin aksi yöndeki istinaf nedeni yerinde görülmemiştir.
 Davalılara usulüne uygun olarak muacceliyet ihtarının tebliğ edildiğinin kabulü gerektiğinden 887.maddede ki öngörülen takip koşulunun oluştuğu anlaşılmaktadır. Getirtilen güncel tapu kayıtlarından; -... adına kayıtlı olan ... ... ada ... parsel (1.7.2004 tarih ... yev) 6 nolu bağımsız bölüm taşınmaz 17.9.2013 tarihinde, takip tarihinden sonra ...' a satılmıştır. Tapu kaydında takibe konu ipotek görünmemektedir.- ... ait ... ... ada ... parselde 1 nolu dükkanın 1/2 hissesi ( ... yev) 400.000-TL bedelli taşınmaz icra takibinden evvel 07.01.2010 tarihinde ... satılmıştır.-... ait ... ... ada ... parselde ... nolu Daire (16.4.2008 tarih ... yev 400.000-TL bedelli )taşınmaz icra takibinden evvel 07.01.2010 tarihinde ... satılmıştır. -Tapu sicil müdürlüğü tarafından ... ait ... köyü ... parsel 15.4.2008 tarih ... yev)500.000-TL ipotekli taşınmazın satıldığı bildirilerek tapu kaydı gönderilmemiştir.Tapu kaydı gönderilmediğinden ipotekli taşınmaz malikinin kim olduğu belli değildir.
 
@@ -32,6 +34,8 @@ Davalılara usulüne uygun olarak muacceliyet ihtarının tebliğ edildiğinin k
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar ... Tic. AŞ vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 24/12/2020 Tarih 2014/1205 Esas - 2020/1110 Karar sayılı kararın HMK 353(1)a-4 gereği KALDIRILMASINA;"Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine"Yatırılan 26.969 …
 
 ## İstanbul BAM 43. HD 2024/485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023666600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Her ne kadar eldeki davada taşınmaz maliki ile ipotek veren arasında zorunlu dava arkadaşlığı var ise de, dava dışı ... tebligatın usulsüz yapıldığına dair şikayetini kabul eden İstanbul 12. İcra Hukuk Mahkemesinin 13/06/2017 tarih ve 2016/1298 - 2017/491 E.K.
 
@@ -47,6 +51,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İstanbul BAM 14. HD 2023/810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903243500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yangın sigortası genel şartları incelendiğine b.7 maddesinde sigorta ettiren/sigortalı rizikonun gerçekleşmesine kasten sebebiyet verir veya zarar miktarının kasten arttırıcı eylemlerle bulunursa bu poliçeden doğan hakları düşer denmektedir. Bursa 6.
 
 …
@@ -60,6 +66,8 @@ belirtildiği, dava dışı sigortalı şirket yetkililerinden ... hakkında Sin
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2023/336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043864300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Davacının alacağının varlığı ve miktarının tespiti amacıyla alınan 08/01/2014 tarihli bilirkişi raporunda; davacının ticari defter kayıtlarına göre, takip tarihi olan 16/12/2008 tarihi itibariyle davacının ... Denizcilikten 1.380.044,03 TL alacağının olduğu tespit edilmiştir.
 
@@ -75,6 +83,8 @@ Davalı yediemin ... yönünden yapılan değerlendirmede İcra İflas Kanununun
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı - birleşen davada davacı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698252000)
 
 Esas sayılı dosyada takip başlatıldığı anlaşılmıştır. Alacağın rehinle temin edilmeyen kısmı yönünden İİK'nın 45. maddesi gereğince kefil yönünden takip başlatılmasında kanuna aykırı bir yön bulunmamaktadır. Davalı tarafından asıl borçlu hakkında başlatılan takipte rehin konusu araçların satılarak, borçlu tarafından yapılan 146.233,29 TL ödemenin mahsubundan sonra bakiye 24.466,11 TL alacak bulunduğuna ilişkin 20.03.2017 tarihli rehin açığı belgesi düzenlenerek davalıya verilmiştir. Bu durumda, davalı tarafından farklı takip dosyalarından takip başlatılması ve davacı borçlu hakkında başlatılan takibin esas dosyada yapılan tahsilattan tekerrür oluşturmama kaydı bulunması nedeniyle yapılan tahsilatların icra müdürlüğüne bildirilmesi gerekir. Davalı vekilince yapılan kısmi tahsilat bildirilmeksizin 25.05.2017 tarihinde haciz talep edildiğinin icra müdürlüğünce dosyadaki takip alacağı miktarınca, davacının ücret geliri üzerine haciz yazısı yazılmıştır. Belirtmek gerekir ki, davalının talep şekli ve yapılan kısmi tahsilatın dosyaya bildirilmemesi nedeniyle icra müdürlüğüne atfedilebilecek hiçbir kusur bulunmadığından davanın açılmasına davalının sebebiyet verdiğianlaşılmaktadır.
 Davacının talebi aşkın haciz veya icra müdürlüğünce sehven yapılan fazla tahsilatına ilişkin olmadığından, bu talebin şikayet yoluyla ileri sürülmesi mümkün olmadığından, menfi tespit davası yoluyla ileri sürülmesinde usul ve yasaya aykırı bir yön bulunmamaktadır. Davalının takip konusu alacak nedeniyle 146.233,29 TL tahsilat yaptığı ve rehin açığı belgesinin düzenlendiği tarih itibariyle 24.466,11 TL davalı alacağının bulunduğu tarafların kabulündedir. Davalı vekili cevap dilekçesinde, açılan davayı kabul etmemiş, taraflar arasındaki ticari ilişkiyi anlatmakla yetinmiştir. Kesinleşen takip sonucu yapılan tahsilatın davalı tarafından icra müdürlüğüne bildirilmemesi nedeniyle, takip dosyasında icra müdürlüğüne iletilen haciz talebi sonucu icra müdürlüğünce takip alacağı miktarında mal varlığı için haciz yazısı yazmasında davacı veya icra müdürlüğüne yüklenebilecek her hangi bir kusur bulunmamaktadır.
@@ -96,6 +106,8 @@ O halde bonoya dayalı icra takibinden dolayı borçlu olunmadığının tespiti
 
 ## İstanbul BAM 17. HD 2020/336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571287100)
+
 Ayrıca dava dışı borçlular aleyhine başlatılan takip dosyasında, ipotekli söz konusu taşınmazın değer tespiti yaptırılmış, 16/04/2010 tarihi itibariyle üç kişilik bilirkişi heyetince 75.000,00 TL değer takdir edilmiş, söz konusu kıymet takdir raporuna Kuşadası İcra Hukuk Mahkemesinin 2010/384 esas sayılı dosyasından itiraz edilmiş olmakla mahkemece üç kişilik bilirkişi heyeti marifetiyle yeniden kıymet takdiri yaptırılarak taşınmazın satışa esas değerinin 130.000,00 TL olarak tespitine kesin olarak karar verilmiştir. İzmir ... İcra Müdürlüğünün ... esas sayılı takip dosyası ile davacı alacaklı banka, kredi borçlusu ... İnş. Şirketi ile ipotek borçlusu ... aleyhine 08/04/2010 tarihinde toplam 285.530,15 TL tutarında ipoteğin paraya çevrilmesi yoluyla icra takibi başlatılmış, takip konusu ipotekli taşınmaz 14/03/2011 tarihinde 70.750,00 TL bedelle satılmış, bu miktar borçtan mahsup edildikten sonra takip dosyasında herhangi bir işlem yapılmamıştır. Takibe dayanak yapılan ipotek belgesi ve akit tablosu incelendiğinde; alacaklı bankaca, ...
 Şirketi lehine genel kredi sözleşmesine istinaden açılan kredi hesapları nedeniyle doğmuş ve doğacak tüm kredi borçlarının teminatını teşkil etmek üzere alacaklı banka lehine ...a ait taşınmaz üzerine 30/10/2008 tarih ve ... yevmiye nolu 400.000,00 TL bedelli limit ipoteğinin tesis edildikten sonra 13/11/2008 tarihinde ipotek tutarına 100.000,00 TL ilave edilerek ipotek tutarı 500.000,00 TL yükseltilmiştir. Davacı alacaklı banka tarafından aynı kredi alacağından dolayı keşidecisi ... İnş... Şirketi ile aval verenler ..., ..., ... ve ... aleyhine kambiyo senedine istinaden tahsilde tekerrür etmemek kaydıyla toplam 246.426,63 TL tutar üzerinden 07/04/2010 tarihinde İzmir ... İcra Müdürlüğünün ... esas sayılı takip dosyası kambiyo senetlerine özgü takip başlatılmış olup işbu takip dosyasından alacaklının talebi üzerine İİK 143. Maddeye dayalı olarak 338.914,10 TL alacak için 05/01/2012 tarihli borç ödemeden aciz vesikası düzenlenmiştir.
 
@@ -107,6 +119,8 @@ Davacı taraf, işbu davasında değer tespiti hizmeti veren davalı şirketlin 
 HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf başvurusunu KABULÜ İLE, HMK' nın 353/1-b-2 maddesi uyarınca İstanbul 13. Asliye Ticaret Mahkemesinin 2015/103 Esas, 2017/488 Karar, 22/06/2017 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE 2- Davanın KABULÜ İLE 2-a 368.743 …
 
 ## İstanbul BAM 15. HD 2019/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526692200)
 
 Davacı vekili, müvekkilinin tekstil boyama işi karşılığında davalıdan 323.810,40 TL alacağı bulunduğunu, davalının ödeme yapmadığı gibi, müvekkili nezdinde bulunan ürürleri de almadığını, alacağın tahsili için girişilen icra takibine itiraz edildiğini belirterek, İstanbul ... İcra Müdürlüğü'nün ... sayılı icra takibine yapılan itirazın iptaline takibin devamına, %20'den az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 

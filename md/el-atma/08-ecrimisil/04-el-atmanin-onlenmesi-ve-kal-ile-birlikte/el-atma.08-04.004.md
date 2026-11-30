@@ -130,7 +130,7 @@ SONUÇ : Taraf vekillerinin temyiz itirazlarının (2,4,5, ve 6) nolu bentlerde 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681017800)
 
-Davalılar vekili; taşınmazlardan sadece 881 ve 1108 nolu parselleri müvekkili Selçuk'un davacıdan 2015 yılı için kiraladığını, taşınmazların müvekkilleri tarafından kullanılmadığını, davacının taşınmazları Nevzat Aslan'a kiraladığını, açılan davanın reddinin gerektiğini belirtmiştir.
+Davalılar vekili; taşınmazlardan sadece 881 ve 1108 nolu parselleri müvekkili Selçuk'un davacıdan 2015 yılı için kiraladığını, taşınmazların müvekkilleri tarafından kullanılmadığını, davacının taşınmazları ...'a kiraladığını, açılan davanın reddinin gerektiğini belirtmiştir.
 
 …
 

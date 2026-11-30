@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038120600)
+
 …
 
 : 6102 sayılı TTK nın 5/A maddesi uyarınca "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulması dava şartıdır. TBK'nin 105. maddesi, "Kaynağı ne olursa olsun, temerrüt faizi yürütülebilir nitelikte olmak koşuluyla bütün para borçlarında uygulanma olanağına sahiptir. Borcun kaynağı haksız fiil, sözleşme, nedensiz zenginleşme, vekaletsiz iş görme veya kanun olabilir. Munzam zarar borcunun hukuki sebebi, asıl alacağın temerrüte uğraması ile oluşan hukuka aykırılıktır. O nedenle, borçlunun munzam zararı tazmin yükümlülüğü, asıl borç ve temerrüt faizi yükümlülüğünden tamamen farklı, temerrüt ile oluşmaya başlayan asıl borcun ifasına kadar zaman içinde artarak devam eden, asıl borçtan tamamen bağımsız yeni bir borçtur. (13.HD, 16.05.2002, 2001/10695, 2002/5690).." Yukarıda yazıldığı üzere, munzam zarar istemi asıl borcun bir feri olmayıp bağımsız yeni bir borç kabul edildiğinden asıl borç için yapılan arabulucu başvurusunda, bu borcun müzakere edilmediği anlaşılmaktadır.
@@ -32,6 +34,8 @@ Tarafların müzakere ettiği husus, İstanbul Anadolu ... İcra Dairesi'nin ...
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055065000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; dava konusu hasarın davalı ... A.Ş'nin maliki olduğu alışveriş merkezinde davacının sigortalısı tarafından işletilen işyerinin üst katında bulunan, davalı ....
 
@@ -49,6 +53,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... vekilinin is
 
 ## İstanbul BAM 12. HD 2024/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026782600)
+
 …
 
 : İİK nın 67. maddesi uyarınca "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat etmek suretiyle itirazın iptalini dava edebilir.Alacaklı bir yıl içinde itirazın iptali davası açmazsa, yaptığı ilâmsız takip düşer, alacağı zamanaşımına uğramadığı sürece, genel mahkemelerde bir alacak (tahsil) davası açabilir. Ancak, alacaklının açacağı bu alacak (tahsil) davası sonucunda alacağı ilâm ile düşmüş olan icra takibine devam edilmesini isteyemez; ancak bu ilâma dayanarak ayrıca ilâmlı icra takibine girişebilir. İtirazın iptali davası bir yıl içinde açılmakla, derdest olan ve itiraz ile durmuş olan icra takibi iptal edilmiş olmaz; takip durmaya devam eder. Bu durumda, davayı kazanan alacaklı, “mahkemeden” alacağı ilâm ile, itiraz üzerine durmuş olan ilâmsız takibe devam edilmesini isteme, dolayısıyla da haciz olanağı elde eder.(İİK.
@@ -61,6 +67,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2024/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009891700)
+
 İstanbul Anadolu 13.İcra Müdürlüğünün ... sayılı takip dosyası getirtilmiş, incelenmesinde; davacı tarafça davalı aleyhine rücuen tazmin alacağının tahsili amacıyla 291.319,00 TL asıl alacak, 5.818,40 TL işlemiş faiz olmak üzere toplam 297.137,40TL alacağın tahsili için takip başlatıldığı, takip dosyasında ödeme emrinin tebliği ile davalının süresinde takibe borca ve ferilerine itirazlarını bildirdiği, itiraz dilekçesinin davacı tarafa tebliğ edilmediği, mahkememizde açılan davanın süresinde olduğu tespit edilmiştir. 7155 sayılı Yasa ile 6102 sayılı Yasaya 5/A maddesi eklenerek ticari davalarda arabuluculuk dava şartı haline getirilmiş olup, mahkememizdeki dava 20/02/2019 tarihinden sonra açılmakla davacının dava şartı arabuluculuk koşulunu yerine getirdiği görülmüştür. Aynı Yasa ile 6325 sayılı Kanuna dava şartı arabuluculuk başlığı ile 18/A maddesi de eklenmiş olup bu madde uyarınca yapılan incelemede davacının arabulucuya başvurduğu, 15/02/2019 tarihinde yapılan toplantıya tarafların katıldığı, 15/02/2019 tarihinde yapılan toplantı neticesinde tarafların anlaşamadıklarına ilişkin arabuluculuk son tutanağının da düzenlenmiş olduğu görülmüştür.
 
 Dilekçeler aşaması tamamlanmakla, mahkememizin ön inceleme duruşmasında dava şartları ve ilk itirazlar incelenmiş, tarafların sulh olma imkanının bulunmadığının tespiti ile uyuşmazlık noktaları belirlenerek tahkikat aşamasına geçilip, deliller toplanmıştır. Mahkememizce taraf tanıkları dinlenmiştir. Davacı vekili olay anını gösterir kamera kayıtlarını sunacağını belirtmesi üzerine mahkememizce sunması için süre verildiği, ancak davacı vekili kamera kayıtlarına ulaşamadıklarını, bu nedenle sunamayacaklarını belirtmiştir.
@@ -72,6 +80,8 @@ A.Ş.'in, İnşaatın şantiye sahasında sabit kurulmuş olan kule vincin, ayn�
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018947600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; dosya kapsamındaki fatura örneğinden ve sözleşmeye göre taraflar arasında ticari ilişki olduğu, sözleşme ile davacı tarafından düzenlenen faturaların birbirleriyle uyumlu olduğu, davacının ticari defter ve kayıtlarına göre 7.005,08 TL davalıdan alacaklı olduğu, davalı, davacının edimlerini yerine getirmediğini savunmuşsa da buna dayanak bilgi ve belge sunamadığı gerekçesiyle davanın kabulü ile davalının takibe itirazının iptaline, takibin devamına, asıl alacağın % 20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -87,6 +97,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davalı vekilinin istin
 
 ## İstanbul BAM 13. HD 2024/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002611400)
+
 Şayet alacaklı bu yola başvurmaksızın doğrudan doğruya itirazın iptali davası açma yoluna giderse 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun ilgili maddesi gereğince dava usulden reddedileceğini, "Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir.” Taraflar zorunlu arabuluculuk müessesesine başvurmalarına karşın ardından herhangi bir anlaşmaya varamazlar ise, bu durumunda, dava açılması mümkün olacaktır.
 Öyle ki işbu davanın ikame edilebilmesi adına anlaşmaya varılamadığına dair son tutanağın aslının/arabulucu tarafından onaylanmış bir örneğinin dava dilekçesine eklenmesi zorunlu olduğunu, müvekkili şirket aleyhine başlatılan icra takibi haksız ve hukuka aykırı olduğunu, müvekkilinin, davacı tarafa herhangi bir borcu bulunmadığını, taraflara ait ticari defterler incelendiğinde müvekkilinin böyle bir borcunun olmadığını, davacı şirketten almış olduğu her türlü ürün/hizmet bedelini ödemiş olduğu açıkça görüleceğini, karşı yan müvekkilinden haksız kazanç elde edecek şekilde fazladan alacak talep etmesi bu şekilde başlatılan icra takibinin kabulünün mümkün olmadığını, haksız ve kötü niyetli olarak açılan itirazın iptali davasının reddini, icra takip bedelinin %20'sinden az olmamak üzere davacı aleyhine kötüniyet tazminatına hükmedilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -96,6 +108,8 @@ mahkemece; davanın zorunlu arabuluculuk yoluna başvurulmadan açıldığından
 
 ## İstanbul BAM 17. HD 2024/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007429700)
+
 Bu durumda hakem heyetinin seçilmesi tamamlandıktan sonra hakem kurulunun olayın özeliliğine göre tahkim yerini belirleyeceği anlaşıldığından, davacının tahkim yerinin belli olmadığına dair itirazı yerinde görülmemiştir.Bunun yanında tahkim şartında tahkim yargılamasının kurumsal tahkim merkezinde yapılması değil, tarafların kendi iradeleri ile seçtikleri hakemler vasıtası ile yapılması kararlaştırıldığından, davacının tahkim merkezinin belli olmadığı gerekçesiyle tahkim şartının geçersiz olduğuna yönelik itirazı yerinde değildir. Ayrıca HMK'nın 416. maddesi uyarınca taraflar, hakem veya hakemlerin seçim usulünü kararlaştırmakta serbesttir. (Benzer şekilde Milletlerarası Tahkim Kanununun 7. maddesi) Davayı konu tahkim şartında hakemlerin seçim usulü de belirlenmiş olup, davacının hakem heyetinin belli ya da belirlenebilir olmadığına dair itirazı da yerinde görülmemiştir. 2-Davacı vekili, tahkim şartında uyuşmazlığın esasına ve usulüne uygulanacak hukukun belli olmadığını, tahkim yolunda hangi dilin kullanılacağının da belirlenmediğini, bu nedenle tahkim şartının geçerli olmadığını ileri sürmüştür. HMK'nın 424. maddesi;
 "Taraflar, hakem veya hakem kurulunun uygulayacağı yargılama usulüne ilişkin kuralları, bu Kısmın emredici hükümleri saklı kalmak kaydıyla, serbestçe kararlaştırabilir ya da tahkim kurallarına yollama yaparak belirleyebilirler. Taraflar arasında böyle bir sözleşme yoksa hakem veya hakem kurulu, tahkim yargılamasını, bu Kısmın hükümlerini gözeterek uygun bulduğu bir şekilde yürütür" hükmünü düzenlemektedir. Milletlerarası Tahkim Kanunun 8. maddesinde de; "Taraflar, hakem veya hakem kurulunun uygulayacağı yargılama kurallarını, bu Kanunun emredici hükümleri saklı kalmak kaydıyla, serbestçe kararlaştırabilir ya da bir kanuna, milletlerarası veya kurumsal tahkim kurallarına yollama yaparak belirleyebilirler. Taraflar arasında böyle bir anlaşma yoksa hakem veya hakem kurulu, tahkim yargılamasını bu Kanun hükümlerine göre yürütür" hükmü yer almaktadır.
 
@@ -103,6 +117,8 @@ Aynı yasanın 12. maddesi ise; "Tarafların uyuşmazlığın esasına uygulanac
 3-Davacı vekili ayrıca, davalının aynı sözleşmeden kaynaklı alacağın tahsili için icra takibi yaptığını ve takibe itiraz üzerine zorunlu arabulucuya başvurduğunu, arabuluculuk tutanağında, itirazın iptali davası açılması için arabulucuya başvurulduğu beyan ettiğinden tarafların uyuşmazlığın tahkim yolu çözülmesine yönelik iradesinin ortadan kalktığını ileri sürmüştür. Davalının aynı sözleşmelerden kaynaklı alacağı için icra takibi başlatması, tahkim şartından vazgeçildiği olarak değerlendirilemez. Tahkim anlaşması alacaklının icra takibi başlatmasına engel değildir. Öte yandan zorunlu arabulucuk, uyuşmazlığın esasının çözülmesi için yapılan bir yargılama olmayıp, zorunlu arabulucuya başvurulması da tahkim iradesinde vazgeçilmesi ve tahkim şartından vazgeçildiği olarak değerlendirilemeyeceğinden, davacının tarafların tahkim iradesinden vazgeçtiğine yönelik itirazının da reddi gerekmiştir.
 
 ## İstanbul BAM 14. HD 2024/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004907700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Taraflar arasında mal alım satımına ilişkin ticari ilişki bulunduğu, davalı şirketin davacı şirketten kozmetik ürün satın aldığı, karşılığında davalı şirkete fatura düzenlendiği, faturaların süresinde ödenmemesinden dolayı davacı vekilince İstanbul ....
 
@@ -117,6 +133,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## İstanbul BAM 44. HD 2024/195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997661800)
+
 Anonim Şirketi'nin vergi kimlik numarası''...'' olup sözleşmeyi akdeden ... unvanlı ticari işletmenin ise vergi kimlik numarasının ''...'' olduğunu, ... ' in şirket bünyesinde herhangi bir yönetici ve/veya temsilci sıfatı da bulunmadığındı, arabuluculuk görüşmelerine ... A.Ş.' yi temsilen katılmasının mümkün olmadığını, karşı tarafın arabuluculuğa başvurduğu tarihin 14.04.2022 olduğunu, söz konusu başvurunun hukuka uygun olduğu kabul edilse bile İcra ve İflas Kanunu'nda açıkça düzenlenen 1 yıllık itirazın iptali davasının açılabilmesi için geçerli olan hak düşürücü sürenin geçmiş olduğunu, istinaf talebinin reddine karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava konusu uyuşmazlık, İtirazın İptali (Fikir Ve Sanat Eseri Sözleşmesinden Kaynaklanan) istemine ilişkindir. Davanın, davacı ile dava dışı ...
 A.Ş arasında... adlı e-dergi formatındaki çizgi roman/yarışma projesi kapsamında 13 bölüm için davacının yapımcı-oyuncu/model olarak görev alacağı 24/08/2017 tarihli telif sözleşmesi imzalandığı iddiası ile başlatılan takipte sözleşmeye dayanak olarak açılan İstanbul .... İcra Dairesi ... E. Sayılı dosyasına davalı takip borçlusu tarafından yapılan itirazın iptali davası olduğu anlaşılmıştır. Tarafları davacı ve davalı olduğu iddia edilen 24/08/2017 tarihli sözleşme incelendiğinde, Yapımcı isminin ... olarak taraf gösterildiği, ... unvanının açık olarak yazılmadığı, sözleşme altındaki kaşe incelendiğinde de açık unvan bulunmadığı ancak bu hususun davanın esası ile ilgili olduğu ve dava esası incelenirken, davalı tarafın sözleşme ile bağlı olup olmadığı, ... sözleşmeyi yaparken şirket adına yapıp yapmadığı hususlarının yargılamada değerlendirilmesi gerektiği ve Mahkemece de bu husus üzerinde karar verilmediği sadece usulü inceleme yapılarak karar verildiği bu nedenle de bu konudaki değerlendirmesinde aykırılık bulunmadığı anlaşılmıştır.
 
@@ -126,6 +144,8 @@ A.Ş'nin, Ticaret Sicil Gazetesinde 03/02/2021 tarihinde unvan değişikliğine 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 4. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 06/06/2023 tarih ve 2022/113 E. 2023/157 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995607600)
 
 Dava, davalının,davacı şirketteki iş akdi ve ortaklık ilişkisinin sona ermesinden sonra davacı şirketi zarara uğrattığı iddiasından kaynaklanan alacakların davalıdan tahsili için başlatılan takibe vaki itirazın iptali talebine ilişkindir.
 
@@ -140,6 +160,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 9. HD 2024/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990959400)
+
 Dava, itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -151,6 +173,8 @@ Davacının arabulucuğa başvurma amacın icra dosyasına yapılan itirazın ip
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002595800)
 
 TTK'ya 06/12/2018 tarihli, 7155 sayılı Kanun'un 20. maddesiyle eklenen 5/A maddesi uyarınca, "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesi uyarınca, "(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.
 Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü yer almaktadır. TTK'nin 5/A maddesine göre, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.Davanın konusu, dava dilekçesindeki talep sonucu, yani neticei talep esas alınarak belirlenir. Neticei talebin bir para alacağının tahsili veya tazminata ilişkin olduğu durumlarda, arabulucuya başvuru yapılmış olması dava şartıdır. Davacı, bir para alacağının tahsilini amaçladığından, rücuen tazminat için başlatılan icra takibine itirazın iptali davası açılmadan önce, yukarıdaki yasal düzenlemeye göre arabulucuya başvurulmuş ve arabulucu tarafından onaylanmış anlaşmaya varılamadığına ilişkin tutanağın dava dilekçesine eklenmiş olması dava şartı olarak zorunludur. Bu halde somut uyuşmazlıkta; davacı vekili dava dilekçesinde arabuluculuk sürecinin tamamlandığını belirtmiş ancak dava dilekçesinin ekine bu hususa ilişkin belge ekmemiştir.

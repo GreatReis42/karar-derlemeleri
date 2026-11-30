@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/7442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092900700)
+
 Davacı vekili dava dilekçesinde; davalı ve oğlunun müvekkilin zor durumda olduğunu bildikleri için borç olarak istemiş olduğu 88.000,00 TL'yi vermek için takibe konu edilen diğer iki adet 208.000,00 TL, 245.000,00 TL bedelli senetleri de imzalamasını istediğini, aksi takdirde 88.000,00 TL vermeyeceklerini beyan ederek müvekkilin o anki psikolojisinden de yararlanarak baskı ile diğer senetlerin de imzalatıldığını, 88.000,00 TL harici senetlerin bir hükmü olmayacağını yırtıp atacaklarına müvekkili inandırarak iradesini yanıltarak hile ile imzalattıklarını, müvekkile imzalatılan senetler karşılığında hiçbir şekilde ticari ilişki bulunmadığını, bedeli olmayan senetlerin davalı tarafça icraya konulduğunu, ödeme yapabilmek için galericiye aracını rehin bırakmış ve galerici ... tarafından davalı ...'a 30.07.2020 tarihinde 16.000,00 TL ödeme yapıldığını, ayrıca müvekkil tarafından " ...
 
 …
@@ -43,6 +45,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin temyiz istemini
 
 ## Yargıtay 6. HD 2024/4395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112010900)
+
 İlk derece mahkemesince, eser sözleşmesi uyarınca istirdat davasında, davalı kooperatif tarafından taraflar arasında imza altına alınan sözleşmeler ile ilgili Çiğli Vergi Dairesine ödenen damga vergisi, vergi ziyai, gecikme faizi ve gecikme zammı toplam tutarının 24.373,80 TL tutarında bulunduğunun alınan ayrıntılı ve gerekçeli bilirkişi raporu ile belirlendiği, sözleşme hükümleri göz önüne alındığında davalı kooperatif tarafından yapılan bu ödemelerin davacıdan talep edilebileceği, Karşıyaka Vergi Dairesine yapılan veya yapılması gereken ödemenin davalı tarafça icra takibine konu edilmediği gerekçesiyle davanın kısmen kabulü ile davalı tarafça yapılan İzmir 5.
 
 …
@@ -52,6 +56,8 @@ Kamu düzenine aykırılık halleri ile uyulan bozma ilamının içeriği ve usu
 SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesi kararına ilişkin taraflar vekillerinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117408000)
 
 Davacı vekili; davacının davalıya ait “şırlan memba suyu tesislerini” 20.01.2002 başlangıç tarihli ve beş yıl süreli kira sözleşmesi ile kiraladığını, borcu olmamasına rağmen davalı tarafından müvekkili aleyhine icra takibi başlatıldığını ve maddi hata nedeniyle takibin kesinleştiğini, müvekkilinin depo ettikleri teminattan davalı tarafın 21.04.2008 tarihinde avukatlık ücreti ve ferileri dahil olmak üzere toplam 87.878,11 TL haksız ve kötü niyetli tahsilat yaptığını, kötü niyetli tahsilatın iade edilmemesi üzerine davalı aleyhine icra takibi başlatıldığını ve takibin davalının itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 6. HD 2024/3731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111941200)
+
 İlk Derece Mahkemesince; eser sözleşmesinden kaynaklı menfi tespit davasında davalı alacaklılar ile dava dışı Palandöken Yat. İnş.
 
 …
@@ -85,6 +93,8 @@ Mahkeme kararına karşı davalılar vekilince istinaf yoluna başvurulması üz
 SONUÇ: Yukarıda (3.1.) paragrafta açıklanan nedenlerle, davalılar vekilinin temyiz itirazlarının reddine; (3.2.) paragrafta açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nin 26/12/2022 tarihli ve 2020/1310 Esas, 2022/2135 Karar sayılı kararının gerekçesinin ve hüküm fıkrasının 2. maddesi çıkarılarak, hüküm fıkrasının 2. maddesi yerine "2-İcra İflas Kanununun 72/5 maddesi uyarınca 165.005,97 TL alacağın %20'si oranında kötü niyet tazminatının davalıdan alınarak davacıya verilmesine" ibaresi eklenmek suretiyle hükmün ve gerekçenin bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2019/1067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512453900)
 
 Davacı, geçimini çiftçilikle sağladığını, 1939 doğumlu olup, okuma yazmasının olmadığını, davalı banka tarafından aleyhine Denizli 8.İcra Müdürlüğünün 2013/3895 Esas sayılı dosyasında takip konusu senedi kefil sıfatıyla imzalaması nedeniyle takip başlatıldığını ve adına kayıtlı taşınmazların haczedildiğini, davalı bankanın imzasını alırken kendisini kefil olduğu hususunda bilgilendirmediğini, okuma yazması olmadığından attığı imzanın anlam ve sonuçlarını kavrayacak durumda olmadığını, kefil olma iradesi ile kefalet sözleşmesini imzalamadığını beyan ederek kefaletten dolayı davalı bankaya borcu olmadığının tespitine karar verilmesini dava ve talep etmiştir.
 
@@ -101,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz edilen kararın davalı yararına B
 
 ## Yargıtay 3. HD 2018/11667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481198900)
+
 Davacı, dava dışı oğlu ... 'ın davalıdan 01/08/2012 tarihli harici sözleşme ile 50.000.00.- TL bedel karşılığı iki araç aldığını, 17.000.00.- TL nin peşin ödendiğini, kalan bedel için senetler düzenlendiğini, senetlerde oğlu ... 'ın borçlu, kendisinin kefil olarak gösterildiğini, ... plakalı aracın bir hafta sonra birinin davalıya iade edildiğini, diğer araç için bir kısım ödemelerde yapıldıktan sonra davalıya 3000 TL borç kaldığı halde davalının bedelsiz kalan senetler ile 19.000.00.- TL asıl alacak, 969.36.-TL faiz için icra takibi yaptığını ileri sürerek borçlu olmadığının tespitine ve % 20 oranında tazminata karar verilmesini talep etmiştir.Davalı, davacının oğlu ... 'ın araçlardan birini iade ettiğini, senetlere karşılık kendisinden borç para aldığını, borç ödenmeyince icra takibi yaptığını belirterek davanın reddini istemiştir.Mahkemece, ispat yükünün davalıda olduğu, davalı tarafın savunmasını ve elden borç verilmeye yönelik iddiasını yazılı delille ispat edemediği, bu hususun tanıkla ispat edilemeyeceği, yemin teklifinde de bulunmadığı gerekçesi ile davacının borçlu olmadığının tespitine, kötüniyet tazminatı talebinin reddine karar verilmiş, hüküm davalı vekili tarafından
 temyiz edilmiştir.Dava, icra takibine konu senetlerden dolayı borçlu bulunmadığının tesbitine ilişkin olup, uyuşmazlık; ispat yükünün davacı tarafta mı yoksa davalı tarafta mı olduğu noktasında toplanmaktadır.Öncelikle, alacağın dayanağını teşkil eden kambiyo senedinin hukuksal niteliğini irdelemekte yarar vardır:Hukuk Genel Kurulunun 17.12.2003 gün ve E:2003/19-781, K:2003/768; 12.10.2011 gün ve E:2011/19-473, K:2011/607; 04.12.2013 gün ve E:2013/19-89, K:2013/1645; 14.05.2014 gün ve E:2013/19-1155, K:2014/660; 18.02.2015 gün ve E:2013/19-1362, K:2005/826 sayılı ilamlarında da belirtildiği üzere; bütün mücerret alacaklarda olduğu gibi kambiyo senedi alacağı da kural olarak, uygun bir asıl borç ilişkisine, bir illi ilişkiye dayanır.
 
@@ -113,6 +125,8 @@ Borçlu borcun varlığını inkar ediyorsa, bu durumlarda ispat yükü davalı 
 Davalı ise, bononun davacının oğlu ... 'a elden verilen borçların karşılığı olduğunu savunmuştur. Bu durumda ispat yükünün senet üzerindeki ihdas nedeninin talil eden davacı tarafa geçtiğinin kabulü gerekir.Açıklanan nedenlerle; mahkemece, ispat yükü kendisine geçen davacı tarafa bu iddiasını kanıtlayabilmesi için olanak verilip, tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, ispat yükünün tayininde yanılgıya düşülerek yerinde bulunmayan gerekçeyle yazılı biçimde hüküm kurulmuş olması doğru değildir.SONUÇ:Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2015/8468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196418900)
 
 Davalı vekili, icra dosyası borcunun dava dışı ciranta tarafından ödendiğini, ayrıca müvekkilinin iyiniyetli meşru hamil olduğunu savunarak davanın reddini istemiştir.
 

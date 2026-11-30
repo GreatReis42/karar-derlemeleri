@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/2307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086447000)
+
 Davalılar vekili cevap dilekçesinde özetle; davacıya yapılan ameliyatın bir estetik operasyonu olduğunu, bu suretle taraflar arasındaki akdi ilişkinin, TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklı olduğunu, zaman aşımı defi ileri sürdüklerini, davacıya uygulanan tıbbi operasyonda, öncelikle kendisine sözlü bilgilendirme yapıldığını, ilaveten, yazılı bilgilendirme ve onam formu verilerek okuması sağlandığını ve bu onam formunun da kendisi tarafından imzalandığını, olası komplikasyonlar hakkında bilgi verildiğini, her jinekomasti hastasına açıkça söylendiği gibi görüntüye yönelik belirtilen tüm müdahalelere rağmen, operasyon sonrasında meme başı altında ya da yanlarında dokuların alındığı bölgelerde deri çöküntü oluşabileceği, bunun, bu tür operasyonların komplikasyonu olduğu, her şey planlandığı gibi olsa da ameliyat sonrası dokuların alınması yetersiz kalırsa tekrar revizyon gerekebileceği, hem muayene sırasında sözlü olarak hem de ameliyat bilgilendirme ve onam formunda yazılı olarak beyan edildiğini, davacının ameliyatının tamamen tıbbi koşullara uygun ve normal bir seyir içinde gerçekleştirildiğini, operasyon sonrasında, hastada beklenmeyen bir
 kanama veya başka bir tıbbi problem ile karşılaşılmadığını, davacının daha sonra en son 22 Ekim 2013 tarihinde kontrole geldiğini, bu dönemde davacının herhangi bir şikayeti bulunmadığını, bu tarihten sonra yaklaşık 4 yıl boyunca bir daha kontrole gelmediğini, herhangi bir kusurları olmadığını, bu tür operasyonlar sonrası meme başı altında ya da yanlarında dokuların alındığı bölgede deri çökmesi oluşmasının en sık karşılaşılan komplikasyon olduğu, kaldı ki bu komplikasyon hakkında davacıya önceden bilgi verildiğini ve onam formunda hastaya ayrıca aktarıldığını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -42,6 +44,8 @@ Diğer yandan, 04.04.1997 tarihinde imzalanan ve 09.12.2003 tarihinde 25311 say�
 
 ## Yargıtay 6. HD 2024/2179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095527500)
+
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile göğüs protezi yapılması için görüştüğünü, tıbbi durumunun müsait olduğunun belirtilmesi üzerine, 20.01.2016 tarihinde yapılan operasyon sonucu takılan protezlerde sıvı birikmesi oluştuğunu, doktor tarafından protezlerin çıkarılıp temizlenip tekrar takılması gerektiğini söylemesi üzerine ikinci kere operasyon yapıldığını ve bu operasyon sonucunda da göğüslerinde sıvı biriktiğini, yaralar çıktığını ve dikişlerinin açıldığını, bunun üzerine protezlerin çıkarıldığını, davacının başına gelen olumsuzlukların davalı doktorun tıbbi hata ve ihmallerinin yanı sıra davalı hastanenin ameliyathanesinden mikrop kapılmasından ve hastanenin usulsüz işlemler yapmasından kaynaklandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin yapmış olduğu tedavi giderleri için 100,00 TL, müvekkilinin bedensel bütünlüğünün zarara uğraması sebebiyle çalışma gücünün kalıcı olarak azalmasından dolayı 100,00 TL ve müvekkilinin tedavi gördüğü süreçte tespit edilecek tedavi süresine göre tam malul sayılacağı süre için 100,00 TL olmak üzere toplam 300,00 TL tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline, müvekkilinin başarısız geçen operasyon için davalı doktora ödediği 3.000,00 TL bedelin ve 2.000,00 TL protez bedelinin 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, müvekkilinin 1. operasyon ve 2. operasyon için ödediği toplam 2.100,00 TL'nın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline, 125.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, 75.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -58,6 +62,8 @@ Eser sözleşmelerini, diğer iş görme sözleşmelerinden ayıran önemli husu
 Aldırılan uzman heyet raporlarına göre davalıların yapılan operasyonda sözleşmeye aykırı işlemlerinin bulunmadığı olayda davalılara affedilecek herhangi bir kusur bulunmadığı ayrıca olayda kusursuz sorumluluk hallerinin de olmadığı bu haliyle davanın reddine dair verilen hükmün onanması gerektiği kanaatinde olduğumuzdan sayın çoğunluğun bozma kararına katılamamaktayız.
 
 ## Yargıtay 6. HD 2024/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094687300)
 
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -82,6 +88,8 @@ Davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı y
 
 ## Yargıtay 6. HD 2023/4081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989747900)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının 20/04/2016 tarihinde popo bölgesine hacim kazandırmak, popo dolgunlaştırmak amacıyla müvekkili hekimin kliniğine başvurduğunu, davacı ile karşılıklı yapılan görüşmeler neticesinde her iki popoya toplam 500 gr Aquafilling uygulanması yapılmasına karar verildiğini, uygulama ile davacının iddialarının aksine bir gamzenin yok edilmesi değil poponun büyütülmesi ile dolgun hale getirilmesinin amaçlandığını, davacının iddia ettiği şekilde bir gamzesinin bulunmadığını, davacıya yapılan uygulamanın genel anestezi altında değil lokal anestezi ile yapılan ameliyatsız bir dolgu işlemi olduğunu, davacıya yapılacak işlem ile ilgili gerekli tüm tedbirlerin alındığını, uygulama sonrası yapılan kontrolde hiçbir problem görülmediğini, uygulama sonrası gerçekleştirilen ikinci kontrolde muayenesinde, davacının poposunun şeklini beğenmediğini, yeterli dolgunlukta olmadığını, tam olarak istediği alanların dolmadığını belirttiğini ve bunun için Dora Hospital' de muayene olup tekrar aynı dolgu olan Aquafilling dolgusunu yaptıracağını belirttiğini, müvekkili tarafından davacıya dolgu işlemi sonrası üç ay süreyle beklenmesi gerektiğinin, yeni bir
 dolgunun yapılması için dokuların yumuşamasının gerektiğinin, aşırı miktarlarda yapılacak dolgunun uygun görülmeyeceğinin izah edildiğini, davacının kendi isteği ile müvekkili hekim ile arasındaki tedavi ilişkisine son verdiğini ve müvekkilinin müdahale imkanının ortadan kaldırıldığını, ancak davacının tedavi ilişkisine son vermeden önceki dönemde yeterli hacim kaygısı haricinde hiçbir şikayeti bulunmadığını beyanla davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -94,6 +102,8 @@ Eser sözleşmesinde, yüklenici belli bir sonucu (eser) taahhüt ettiğinden so
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963538200)
 
 Davacılar asıl davada; çocukları ... ... ...'u davalı şirkete ait Dünya Göz Hastanesi Feneryolu Şubesine ... 2005 tarihinde yakından tv seyretme şikayeti ile muayene için götürdüklerini, muayene neticesinde küçüğün davalı şirketin ...
 
@@ -110,6 +120,8 @@ Dairenin 27.09.2021 tarihli ve 2020/8301 E., 2021/9106 K. sayılı ilamıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964705600)
 
 1\.
 
@@ -130,6 +142,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2023/899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885786400)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... ile yüz gerdirme ameliyatı yapılması için anlaştıklarını, ameliyatın davalıya ait olan ... LAZER ESTETİK PLASTİK CERRAHİ KLİNİĞİ SAN. VE TİC.
 
 …
@@ -145,6 +159,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; dosya kapsamı
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746251700)
 
 Davacı vekili dava dilekçesinde özetle; davalı kliniğine diş tedavisi için başvurduğunu, tedavinin 2 yıl sürmesine rağmen tamamlanamadığını, bu süreçte sağlık sorunları yaşadığını, kullanılan malzemelerin kalitesiz olduğunu belirterek davalının özensiz çalışmasından kaynaklı olarak ödemek zorunda kaldığı bedeli maddi tazminat olarak yaşadığı sağlık sıkıntıları ve dişlerinin estetik görünümünden kaynaklı olarak da manevi tazminat talep etmiştir.
 
@@ -165,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2021/13668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748247200)
+
 Davacı; 06/04/2011 tarihinde Özel ...
 
 …
@@ -180,6 +198,8 @@ Vekil, iş görürken yöneldiği sonucun elde edilmemesinden değil de bu sonuc
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/11321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719596400)
 
 Davacı, bel fıtığı rahatsızlığı nedeniyle 22/10/2015 tarihinde davalı doktor tarafından ameliyata alındığını, kendine gelir gelmez yatağında çırpınmaya başladığını, tomografisinin çekilmesi sonucunda yanlışlıkla ana damarının kesildiğini öğrendiğini, daha sonra Adana Başkent Hastanesi'ne sevk edilerek ameliyata alındığını belirterek fazlaya ilişkin hakları saklı kalarak kalıcı maluliyet kaynaklı maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi nedeniyle bakıcı yardımcı gideri maddi zararının tespit ve tazmininin hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -197,6 +217,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2021/5775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691001400)
+
 Davacı, doğuştan sağ ayağın dış yan kısmında deformite bulunduğunu, genç kız olması ve yaşamında dış görünüşünü etkileyen ve üzerinde psikolojik baskı oluşturan bu durumu nedeniyle davalı şirketin işlettiği özel hastaneye başvurduğunu, diğer davalı doktorun ise bunun çok basit bir operasyon olduğunu, ayağındaki deformitenin düzeleceğini ve iki ay içinde hiçbir şeyi kalmayacağını belirttiğini, 29.08.2006 tarihinde ameliyat edildiğini, 1,5 ay rapor verildiğini, bu dönemi evde ayağının üstüne basmadan annesi ve ablasının yardımı ile ihtiyaçlarını karşılayarak geçirdiğini, üç ay sonra koltuk değnekleri ile evlerine 400 metre uzakta olan okuluna servis ile gidip gelmeye başladığını ancak doktorunun 2 ay sonra hiçbir şey kalmaz demesine rağmen ayağındaki ağrıların geçmediğini, ayaktaki deformitenin daha da arttığını, şikayetlerinin artarak devam etmesi üzerine başka bir doktor ile görüşüldüğünü ve yeni bir operasyon önerildiğini, davacının bir yıl aradan sonra tekrar aynı operasyonu geçirmek zorunda kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000 TL maddi, 50.000 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline
 karar verilmesini istemiştir.
 
@@ -212,6 +234,8 @@ Davacı, dava dilekçesinde, fazlaya ilişkin haklarını saklı tutarak, 1.000,
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645971500)
 
 Davalılar davanın reddini dilemişlerdir.
 

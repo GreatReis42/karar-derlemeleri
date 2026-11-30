@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
+
 4\.
 
 …
@@ -38,6 +40,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay HGK 2021/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720124200)
+
 Mahkemece 07.04.2004 tarihli duruşmada SSK ile davalı doktorlar hakkındaki davanın mahkemenin görevsizliği nedeniyle reddine, davalı şirket hakkındaki davanın ise tefrikine karar verilmiş olup eldeki davaya davalı şirkete karşı devam edilmiştir.
 
 …
@@ -48,20 +52,22 @@ Davalı ....i İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi veki
 
 Bunların yanı sıra Uşak 1. Asliye Ceza Mahkemesinin 2003/350 Esas sayılı davasında tedbirsizlik ve dikkatsizlikle ölüme neden olma suçundan doktorlar ve davalı şirket yetkilisi hakkında açılan kamu davasının 765 sayılı Türk Ceza Kanunu’nun 102/4. ve 104/2. maddeleri uyarınca zaman aşımı nedeniyle ortadan kaldırılmasına karar verilmiş, karar katılanlar vekilinin temyizi üzerine 12. Ceza Dairesinin 21.06.2012 tarihli ilamı ile hüküm türleri arasında yer almadığı hâlde düşme yerine ortadan kaldırmaya karar verilmesinin hatalı olduğu belirtilmek suretiyle düzeltilerek onanmıştır.
 
-Adli Tıp Kurumu Morg İhtisas Dairesince murisin ölümünün peritonitin toksienfeksiyonu sonucu meydana geldiği belirtilmiş, tıbbi hata bulunup bulunmadığı hususunda tüm kayıtların temin edilerek Yüksek Sağlık Şurasına dosya ile birlikte gönderilmesi gerektiği yönünde görüş bildirilmiştir. Yüksek Sağlık Şurasının 2-3 Kasım 2006 tarihli ve 11425 sayılı kararında, hastayı tıbben iyi değerlendirmeyerek tedavinin gecikmesine neden olan doktor Mete Çiçek’in 3/8, doktor Mustafa Akın’ın 2/8, doktor Özgür Başer’in 1/8 oranında ve hastanın takip ve tedavisinde gerekli ilgi ve itinayı göstermeyen İzmir Tepecik Eğitim ve Araştırma Hastanesinin de kusurlu olduğuna oy birliğiyle karar verilmiştir. Adli Tıp Kurumu 3. Adli Tıp İhtisas Kurulunun 11.01.2010 tarihli raporunda ise “Kişide mevcut strangüle herninin kese içerisinde ince bağırsağın mevcut olabileceği ve dolaşım bozukluğuna bağlı bu ince bağırsak ansının perfore olabileceği gibi travmaya bağlı ince bağırsak perforasyonunun meydana gelebileceği, bu iki durumun tıbben birbirinden ayırt edilemeyeceği …
+Adli Tıp Kurumu Morg İhtisas Dairesince murisin ölümünün peritonitin toksienfeksiyonu sonucu meydana geldiği belirtilmiş, tıbbi hata bulunup bulunmadığı hususunda tüm kayıtların temin edilerek Yüksek Sağlık Şurasına dosya ile birlikte gönderilmesi gerektiği yönünde görüş bildirilmiştir. Yüksek Sağlık Şurasının 2-3 Kasım 2006 tarihli ve 11425 sayılı kararında, hastayı tıbben iyi değerlendirmeyerek tedavinin gecikmesine neden olan doktor ...’in 3/8, doktor ...’ın 2/8, doktor ...’in 1/8 oranında ve hastanın takip ve tedavisinde gerekli ilgi ve itinayı göstermeyen İzmir Tepecik Eğitim ve Araştırma Hastanesinin de kusurlu olduğuna oy birliğiyle karar verilmiştir. Adli Tıp Kurumu 3. Adli Tıp İhtisas Kurulunun 11.01.2010 tarihli raporunda ise “Kişide mevcut strangüle herninin kese içerisinde ince bağırsağın mevcut olabileceği ve dolaşım bozukluğuna bağlı bu ince bağırsak ansının perfore olabileceği gibi travmaya bağlı ince bağırsak perforasyonunun meydana gelebileceği, bu iki durumun tıbben birbirinden ayırt edilemeyeceği …
 
 …
 
-değerlendirmesinden sonra Uşak Devlet Hastanesinde doktorlar Özgür Başer, Mustafa Akın ve Mete Çiçek tarafından uygulanan takip ve tedavilerin tıp kurallarına uygun olduğu, İzmir Tepecik Eğitim ve Araştırma Hastanesinde yapılan ilk operasyon sonrasında ateşi, lökositozu ve batın içi enfeksiyon tablosu olan murisin tedavisi tamamlanmadan taburcu edildiği, bu hastanedeki takip ve tedavinin tıp kurallarına uygun olmadığı, işyeri sahibinin kusurunun tespitinin adli tıp konusu olmadığı mütalaa edilmiştir.
+değerlendirmesinden sonra Uşak Devlet Hastanesinde doktorlar ..., ... ve ... tarafından uygulanan takip ve tedavilerin tıp kurallarına uygun olduğu, İzmir Tepecik Eğitim ve Araştırma Hastanesinde yapılan ilk operasyon sonrasında ateşi, lökositozu ve batın içi enfeksiyon tablosu olan murisin tedavisi tamamlanmadan taburcu edildiği, bu hastanedeki takip ve tedavinin tıp kurallarına uygun olmadığı, işyeri sahibinin kusurunun tespitinin adli tıp konusu olmadığı mütalaa edilmiştir.
 
 Asliye Ceza Mahkemesindeki yargılama sırasında alınan 16.12.2003 tarihli raporda gerekli iş sağlığı ve güvenliği önlemlerini almayan davalı şirket yetkilisinin 5/8, murisin 3/8 oranında kusurlu olduğu, ölüm ile kaza arasındaki illiyet bağı yönünden ise, dokun boş ağırlığı dikkate alındığında ölümcül bir darbe meydana getirmesinin mümkün olmadığı; 25.10.2005 tarihli raporda, davalı şirket yetkilisinin 6/8, murisin 2/8 oranında kusurlu olduğu, hastanede gelişen olaylarla ilgili Yüksek Sağlık Şurasının karar vermesi gerektiği belirtilmiştir. Yine ceza davasında düzenlenen tarihsiz bilirkişi heyeti raporunda şirket yetkilisi ve doktorların 1. derecede asli kusurlu, murisin 2. derecede tali kusurlu olduğu yönünde görüş bildirilmiştir. Rücuan tazminat davasındaki raporda ise, ölüm olayının meydana gelmesinde davalı şirketin %20, şirket yetkilisinin %10, murisin %20, doktorların toplam %30, İzmir Tepecik Eğitim ve Araştırma Hastanesinin %20 oranında kusurlarının bulunduğu bildirilmiştir.
-Eldeki davada alınan 24.06.2013 tarihli bilirkişi heyeti raporunda yukarıda belirtilen ve içerikleri özetlenen kusur raporları irdelendikten sonra sonuç olarak kazanın meydana gelmesinde davalı şirketin %20, şirket yetkilisinin %10, murisin %20, ölüm olayının meydana gelmesinde doktor Mete Çiçek’in %15, doktor Mustafa Akın’ın %10, doktor Özgür Başer’in %5, İzmir Tepecik Eğitim ve Araştırma Hastanesinin %20 kusurunun bulunduğu yönünde görüşe yer verilmiştir.
+Eldeki davada alınan 24.06.2013 tarihli bilirkişi heyeti raporunda yukarıda belirtilen ve içerikleri özetlenen kusur raporları irdelendikten sonra sonuç olarak kazanın meydana gelmesinde davalı şirketin %20, şirket yetkilisinin %10, murisin %20, ölüm olayının meydana gelmesinde doktor ...’in %15, doktor ...’ın %10, doktor ...’in %5, İzmir Tepecik Eğitim ve Araştırma Hastanesinin %20 kusurunun bulunduğu yönünde görüşe yer verilmiştir.
 
 …
 
 Davalı .... İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554344200)
 
 Davacı-karşı davalı erkek vekili; müvekkilinin 2008 yılında açtığı boşanma davasının reddedildiğini, tarafların 2010 yılında yeniden bir araya geldiklerini, ancak davalı eşin kavgacı tutumu, dengesiz hareketleri, sürekli komşularla kavga etmesi, müvekkiline hakaret edip başkalarının yanında sürekli aşağılaması gibi sebeplerle huzursuzluğun devam ettiğini, davalının şizofreni derecesinde psikolojik rahatsızlığının olduğunu, müvekkilinin davalının isteklerini yerine getirmek için krediler çektiğini, 2012 yılı sömestr tatilinden beri de ayrı yaşadıklarını ileri sürerek tarafların boşanmalarına karar verilmesini talep ve dava etmiştir.
 
@@ -80,6 +86,8 @@ tutuklanabilecekleri, hâkim kararı olmadan yakalamanın ancak suçüstü hâli
 Davacı-karşı davalı erkek tarafından 06.05.2008 tarihinde, evlilik birliğinin sarsılması sebebine dayalı olarak açılan boşanma davasında (Muğla 2. Asliye Hukuk Mahkemesi'nin 04.03.2010 tarih ve 2008/235 E., 201084 K. ) ise; “mahkemece tarafların kısa bir süre davacı kocanın annesi, babası ve önceki evliliğinden olan çocuğu ile fiilen birlikte yaşadıktan sonra ayrıldıkları ve hâlen ayrı yaşadıkları, davacı tanıklarının anlatımlarının sebep ve saiki açıklanmayan, inandırıcı olmaktan uzak izahlardan ibaret olduğu, bunun dışında davalı eşini annesi ve babası ile birlikte yaşamaya zorlayan, ona karşı şiddet uygulayan ve bu nedenle evden ayrılmasına neden olan davacı kocanın tam kusurlu olduğu” gerekçesiyle davanın reddine karar verildiği …
 
 ## Yargıtay HGK 2015/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115867200)
 
 Davalı, yargı yolu noktasında davanın reddini dilemiştir.
 
@@ -105,6 +113,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararı
 
 ## Yargıtay 3. HD 2026/3790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231348200)
+
 Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle, hükme esas alınan denetime elverişli bilirkişi raporlarında, davacıda meydana gelen enfeksiyonun üremeye yardımcı teknikler sırasında yapılan overden folikül aspirasyonu ve uterusa embriyo transferi gibi işlemler sonrasında her türlü dikkat ve özene rağmen gelişebilecek engellenemeyen bir komplikasyon olduğunun ve davalı hastanede görevli hekim ve yardımcı sağlık pesoneline tıbbi hata atfedilmediğinin belirtildiği, 10.01.2016 tarihli muayenesi sonrası davacıya poliklinik kontrolü önerilmesine rağmen davacının polikliniğe başvurmayarak davalıların takibinden çıktığı, davacı ... eşiden yazılı tıbbi onamlarının usüle uygun alındığının anlaşılmasına göre, davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 …
@@ -112,6 +122,8 @@ Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle, hükm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216316300)
 
 Davacılar vekili; müvekkillerinden Mina'nın kısırlık tedavisi amacıyla tüplerinin açılması için davalı hastanede diğer davalı doktora muayene olduğunu, davalı doktorun tüplerin tıkalı olduğunu ve çocuk sahibi olabilmesi için tüplerinin ameliyatla açılması gerektiğini söylemesi üzerine, müvekkilinin 09.03.2017 tarihinde operasyona girdiğini ancak, davalı doktorun tüpleri hatalı olarak bağladığını ve bunu yaparken de müvekkilinin ince bağırsağını 0,5 cm kesmesi sonucu akut batın ve karın içi iltihabı zehirlenmesi oluşturarak hayati tehlike geçirmesine neden olduğunu, ayrıca müvekkilinin apandisinin de alındığını, operasyon ve buna bağlı gelişen tıbbi sorunların dosya özetine yazılmayarak suç delillerinin gizlenildiğini ve değiştirildiğini, ayrıca müvekkilinin hatalı ameliyat ve tedavilerinin bir sonucu olarak akciğerine pıhtı attığını, olay ile ilgili olarak davalı doktor hakkında ...
 
@@ -128,6 +140,8 @@ Her ne kadar derece Mahkemelerince mezkur rapor gerekçe gösterilerek; maddi ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216036400)
 
 Davacı vekili; davalıların murisi ...'in covid nedeniyle tedavi gördüğü ... Hastanesi'nden 18.02.2021 tarihinde yakınlarının talebi doğrultusunda, 112 Komuta Kontrol Merkezi olmaksızın, müvekkili şirketin ambulansı ile müvekkili şirkete ait hastaneye transfer edildiğini, müteveffanın müvekkil şirkete ait hastanede tedavi gördüğünü, tedavi sürecinde vefat ettiğini, davalıların murisinin müvekkili şirketten aldığı bu sağlık hizmetine ilişkin fatura düzenlendiğini, müteveffa ...'in mirasçılarına karşı icra takibi başlattığını, davalıların itirazı üzerine takibin durduğunu, yapılan itirazın haksız olduğunu ileri sürerek, itirazın iptaline ve icra takibinin devamına, icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -147,6 +161,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/2546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1223605900)
+
 Davacı vekili; müvekkilinin 27.12.2019 tarihinde davalı hastanede diğer davalı doktor tarafından yapılan bel fıtığı ameliyatında müvekkilinin omurgasına takılan vidalardan birinin sinirin üzerine takıldığını, ameliyat sırasında hijyen tedbirlerine uyulmaması suretiyle enfeksiyona sebep olunduğunu, ameliyat sonrasındaki şikayetlerine ilişkin takip ve tedavinin hatalı olarak icra edildiğini, müvekkilinin kalıcı şekilde bedensel zararlara maruz kaldığını ve maddi ve manevi zararlara uğradığını, müvekkilinin işlerine devam etme imkanı kalmadığını, ağrıları oturmasını imkansız kıldığından çalışma hayatının önce tamamen durduğunu, daha sonraki süreçte iş akitlerini sağlık durumu sebebiyle yürütemeyecek duruma geldiğini ve bu sözleşmeleri sona erdirmek durumunda kaldığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere hastane ve tedavi giderleri için şimdilik 233.003,22 TL, yoksun kalınan maaş gelirleri için şimdilik 2.000.000,00 TL, yoksun kalınan sözleşme gelirleri için şimdilik 1.000.000,00 TL olmak üzere toplam 3.233.003,22 TL maddi tazminat ile 2.000,000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen
 tahsiline karar verilmesini talep etmiştir.
 
@@ -160,6 +176,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/2404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222832600)
+
 Davalı vekili; konulan teşhis ve tedavide herhangi bir kusur ve ihmal bulunmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -171,6 +189,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -193,6 +213,8 @@ Doğum olayı sırasında davalı doktorun hastanede bulunmadığı ve hastaneye
 Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı hastane, 3 nolu bentte açıklanan nedenlerle davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/1910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218925800)
 
 Davalı ...
 

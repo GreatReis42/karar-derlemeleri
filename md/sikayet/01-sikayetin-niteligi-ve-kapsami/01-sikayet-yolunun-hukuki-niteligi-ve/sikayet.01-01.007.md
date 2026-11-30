@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2018/16005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460232700)
+
 Davalı alacaklı vekili, şikayeti incelemeye takibin yapıldığı yer asıl icra müdürlüğünün bağlı olduğu icra mahkemesinin yetkili olduğunu, davacı 3. kişinin şikayetinin yetki ve görev yönünden kanuna ve usule aykırı olduğunu belirterek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, talebin icra memurunun işlemini şikayete ilişkin olup, takibin ... 3.
@@ -38,17 +40,23 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2018/9277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463128200)
+
 O halde mahkemece, şikayetin niteliği gereği duruşma açılıp, taraf teşkili sağlandıktan ve borçlu ile alacaklının beyanları tesbit edilip, tarafların varsa gösterecekleri deliller toplandıktan sonra oluşacak sonuca göre karar verilmesi gerekirken, evrak üzerinde ve eksik inceleme ile yazılı şekilde hüküm tesisi ve istinaf başvurusunun da ... Adliye Mahkemesi’nce esastan reddedilmesi isabetsiz olup bozmayı gerektirmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... ... Adliye Mahkemesi 21. Hukuk Dairesi'nin 25.10.2016 tarih ve 2016/38 E. - 2016/33 K. sayılı kararının (KALDIRILMASINA) ve ... 1. İcra Hukuk Mahkemesi'nin 17.8.2016 tarih ve 2016/876 E. - 2016/751 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 12. HD 2018/6107 K.
 
-O halde, şikayetçinin, tebliğ yapılan kişinin çalışanı olmadığına yönelik beyanı karşısında, şikayetin niteliği gözetilerek bu husus araştırılıp, konu ile ilgili tarafların delilleri toplandıktan sonra, mahkemece, şikayetçiye gönderilen birinci haciz ihbarnamesinin usulüne uygun tebliğ edilmediğinin tespiti halinde, birinci haciz ihbarnamesine ıttıla tarihine göre süresinde itiraz edilmiş ise, artık şikayetçiye ikinci ve üçüncü haciz ihbarnamesi çıkarılamayacağından, bir başka anlatımla ikinci ve üçüncü haciz ihbarnameleri yok hükmünde olacağından, ilk haciz ihbarnamesinin tebliğ tarihinin düzeltilmesi ile ikinci ve üçüncü haciz ihbarnamelerinin iptaline karar verilmesi gerekirken, şikayetçinin 89/1 haciz ihbarnamesi tebligatını alan Serkan Balcı isimli şahsın, şirket çalışanı olmadığına yönelik iddiası değerlendirilmeden eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428462000)
+
+O halde, şikayetçinin, tebliğ yapılan kişinin çalışanı olmadığına yönelik beyanı karşısında, şikayetin niteliği gözetilerek bu husus araştırılıp, konu ile ilgili tarafların delilleri toplandıktan sonra, mahkemece, şikayetçiye gönderilen birinci haciz ihbarnamesinin usulüne uygun tebliğ edilmediğinin tespiti halinde, birinci haciz ihbarnamesine ıttıla tarihine göre süresinde itiraz edilmiş ise, artık şikayetçiye ikinci ve üçüncü haciz ihbarnamesi çıkarılamayacağından, bir başka anlatımla ikinci ve üçüncü haciz ihbarnameleri yok hükmünde olacağından, ilk haciz ihbarnamesinin tebliğ tarihinin düzeltilmesi ile ikinci ve üçüncü haciz ihbarnamelerinin iptaline karar verilmesi gerekirken, şikayetçinin 89/1 haciz ihbarnamesi tebligatını alan ... isimli şahsın, şirket çalışanı olmadığına yönelik iddiası değerlendirilmeden eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2018/632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404100400)
 
 HGK'nun 5.6.1991 tarih ve 1991/12-258 E. - 991/344 K. sayılı ilamında da açıklandığı üzere "....usulsüz tebliğ işlemini öğrenen muhatabın bu tebliği öğrendiği tarihten itibaren yedi gün içinde şikayet yolu ile tebligatın usulsüzlüğünü icra mahkemesi önüne getirmesi gereklidir." Borçlunun bildirdiği öğrenme tarihi esas olup, bu tarihin aksi karşı tarafça ancak yazılı delil ile ispatlanabilir; yazılı delilin ise resmi ya da muhatapça imzası ikrar edilmiş belge olması gerekir. HGK.nun 12.2.1969 tarih ve 1967/172-107 sayılı kararında da benimsendiği üzere muhatabın (borçlunun) beyan ettiği tarihin aksi tanık beyanıyla ispat edilemez.
 
@@ -59,6 +67,8 @@ Borçlunun icra mahkemesine başvurularından öncelikle incelenmesi gereken teb
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2017/1335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318495400)
 
 Hemen belirtmek gerekir ki; İİK.'nun 133. maddesi gereğince işlem yapılmış olması, aynı Kanun'un 134. maddesine göre yargılama yapılmasını engellemez. Zira, İİK.'nun 133. ve 134. maddelerinin sebep ve sonuçları ile karar merciileri tamamen farklıdır. Bu nedenle, İİK.'nun 133. maddesi hükmü uyarınca, icra müdürlüğünce satışın düşürülmesi, farklı kuralları ve hukuki sonuçları içeren aynı Kanun'un 134. maddesine dayanılarak yapılan ihalenin feshine yönelik şikayetin esasının incelenmesine engel teşkil etmez ve kesin hüküm oluşturmaz. Bu durumda, mahkemece, borçlunun ... ada ... parsel sayılı taşınmaza yönelik ihalenin feshi talebinin esasının incelenmesi yerine ihale alıcısı tarafından verilen 10 günlük sürede satış bedeli ödenmemesi nedeniyle İİK.'nun 133. maddesi uyarınca icra müdürlüğünce şikayet konusu ihalenin düşürülmesine karar verildiği gerekçesiyle konusuz kalan istemin esası hakkında karar verilmesine yer olmadığına hükmedilmesi doğru değildir.
 
@@ -72,6 +82,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2016/19990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329603800)
+
 Her ne kadar İİK'nun 18/3. maddesi gereğince; aksine hüküm bulunmayan hallerde duruşma yapılmasına gerek olup olmadığı icra mahkemesinin takdirine bırakılmış ise de, anılan takdir yetkisi, mutlak bir yetki olmayıp, halin icabına göre işin duruşmalı olarak incelenmesi gerektiği durumlarda, mahkeme takdir yetkisini duruşma yapmaktan yana kullanmalıdır.
 
 O halde, mahkemece, şikayetin niteliği itibariyle duruşma açılarak taraf teşkili sağlandıktan ve varsa tarafların gösterecekleri deliller toplandıktan sonra borçlunun ödeme emrinin tebliğine ilişkin şikayeti hakkında karar verilerek, tebliğ tarihine göre borçlunun kambiyo vasfına ilişkin şikayetinin süresinde olduğunun anlaşılması halinde işin esası hakkında karar verilmesi gerekirken, evrak üzerinde ve eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
@@ -79,6 +91,8 @@ O halde, mahkemece, şikayetin niteliği itibariyle duruşma açılarak taraf te
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/19494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243640600)
 
 Somut olayda, ihalenin feshi istemine konu taşınmazın 30.12.2014 tarihinde ihalesinin yapıldığı ihale alacaklısının ihale bedelini ödememesi üzerine en yüksek ikinci pey süren kişiye teklif gönderildiği, ikinci en yüksek pey süren kişinin de bu teklifi kabul etmediği, bunun üzerine icra müdürünün söz konusu taşınmazı İİK'nun 133. maddesine göre ihaleye çıkardığı ve 10.6.2015 tarihinde ihalesinin yapıldığı, bu ihalenin feshi için de 15.7.2015 tarihinde icra mahkemesine başvurulduğu görülmektedir.
 
@@ -90,6 +104,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... 5. İcra Huku
 
 ## Yargıtay 12. HD 2016/16098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225494000)
+
 Her ne kadar İİK'nun 18/3. maddesi gereğince; aksine hüküm bulunmayan hallerde duruşma yapılmasına gerek olup olmadığı icra mahkemesinin takdirine bırakılmış ise de, anılan takdir yetkisi, mutlak bir yetki olmayıp, halin icabına göre işin duruşmalı olarak incelenmesi gerektiği durumlarda, mahkeme takdir yetkisini duruşma yapmaktan yana kullanmalıdır.
 
 O halde, mahkemece, borçlunun tebliğ yapılan adresin kendisine ait olmadığı iddiası karşısında, şikayetin niteliği itibariyle duruşma açılarak taraf teşkili sağlandıktan ve varsa tarafların gösterecekleri deliller toplandıktan sonra, icra emri tebliğ tarihi itibariyle tebliğ yapılan adresin borçluya ait olup olmadığı tespit edilerek şikayet hakkında bir karar verilmesi gerekirken, evrak üzerinde ve eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
@@ -98,6 +114,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2016/12985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219292600)
+
 İcra mahkemesi kararları, maddi anlamda kesin hüküm teşkil etmese de, kendi aralarında kesin hüküm oluşturdukları uygulamada kabul edilmektedir. HMK 303/1 maddesi “Bir davaya ait şeklî anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir” şeklinde düzenlemiştir. HMK 114/1-i maddesi uyarınca kesin hüküm dava şartı olup, HMK 115/2. maddesi, dava şartı noksanlığı nedeniyle davanın usulden reddedilmesini zorunlu kılmıştır.
 
 …
@@ -105,6 +123,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2016/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232200700)
 
 Mahkemece yapıyan yargılama sonunda, şikayetçi vekilinin talebinin sıra cetveli ve derece kararında borçlu....'ın kendi mükellefiyetinden doğan...TL vergi borcu dışında ortaklık ve kanuni temsilcilikten dolayı iki şirkette hissesine düşen borç miktarına yer verilmediği hususuna ilişkin olduğu, İİK'nın 16.
 
@@ -117,6 +137,8 @@ Mahkemece yapıyan yargılama sonunda, şikayetçi vekilinin talebinin sıra cet
 SONUÇ: Yukarıda açıklanan nedenlerle şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236862800)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; Yargıtay 12. Hukuk Dairesi'nin 19.02.2014 tarih ve 2014/1598 E., 4440 K. sayılı kararı uyarınca İcra Müdürlüğü'nce mahkemenin kararının uygulanmasının zorunlu olduğu, buna göre konulan ihtiyati tedbir miktarının dosyada tutulmasının ve kalan satış bedelinin paylaştırılmasının usule ve yasaya uygun olduğu, ayrıca, icra mahkemesince tedbir kararının içeriğinin yorumlanmasına imkân bulunmadığı gerekçesiyle, şikayetin ve şikayet olunanın müdahillik talebinin reddine karar verilmiştir.
 
@@ -132,6 +154,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunan v
 
 ## Yargıtay 12. HD 2015/28942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405765400)
+
 Alacaklı tarafından borçlular hakkında genel tarımsal krediler sözleşmesine dayalı olarak genel haciz yolu ile ilamsız icra takibine başlanıldığı, borçlular ...Sualtı Ltd. Şti. ve ... adına Av. ...'in, alacak ipotekle temin edildiğinden İİK'nun 45.maddesi gereğince ipoteğin paraya çevrilmesi yolu ile takip yapılmadan borçlular aleyhinde genel haciz yolu ile takip başlatılmasının usulsüz olduğunu ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu anlaşılmaktadır.
 
 Bilindiği üzere; HMK.'nun 77/1. maddesinde; ''Vekâletnamesinin aslını veya onaylı örneğini vermeyen avukat, dava açamaz ve yargılamayla ilgili hiçbir işlem yapamaz. Şu kadar ki, gecikmesinde zarar doğabilecek hâllerde mahkeme, vereceği kesin süre içinde vekâletnamesini getirmek koşuluyla avukatın dava açmasına veya usul işlemlerini yapmasına izin verebilir. Bu süre içinde vekâletname verilmez ... ise dava açılmamış veya gerçekleştirilen işlemler yapılmamış sayılır'' hükmüne yer verilmiştir. HMK.'nun 114/1-f maddesi uyarınca ise;vekil aracılığıyla takip edilen davalarda, vekilin davaya vekâlet ehliyetine sahip olması ve usulüne uygun düzenlenmiş bir vekâletnamesinin bulunması dava şartıdır. Bu nedenle, davaya vekalet ehliyeti ve vekilin vekaletnamesinin bulunup bulunmadığının mahkemece re'sen gözetilmesi gerekir.Somut olayda, 17.06.2011 tarih ve 7839 sayılı Ticaret Sicil Gazetesi'nde ilan edilen ...Asliye 8. Ticaret Mahkemesi'nin 06.06.2011 tarihli kararı ile borçlu ... Sualtı Ltd. Şti. ortakları ... ile ... ve ...'ün her üçünün birlikte ticaret unvanı veya kaşesi altında atacakları müşterek imzaları ile şirketi temsil ve ilzama yetkili kılındıkları görülmektedir.
@@ -145,6 +169,8 @@ ve takip dayanağı kredi sözleşmesi içeriğinde kefaletin müteselsil olduğ
 
 ## Yargıtay 8. HD 2015/22982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402724300)
+
 Mahkemece, evrak üzerinde yapılan inceleme sonucunda şikayetin kabulü ile 09.06.2014 tarihli muhtıranın iptaline karar verilmiş, hüküm alacaklı vekili tarafından temyiz edilmiştir.
 
 …
@@ -155,11 +181,15 @@ SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararın�
 
 ## Yargıtay 12. HD 2015/9669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397240200)
+
 İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.Somut olayda, 76.000 TL muhammen bedelli taşınmazın 107.000,00 TL'ye satıldığı ve dolayısıyla satış bedelinin taşınmazın muhammen bedelinin üzerinde olduğu, kıymet takdirine usulünce yapılmış bir şikayetin de bulunulmadığı anlaşılmaktadır.
 
 Yerleşik Yargıtay uygulamasına göre satış bedelinin muhammen bedelin yüzde yüzünün üstünde olması halinde zarar unsurunun gerçekleşmediğinin kabulü gerekir.Bu durumda ihalenin feshi isteminin, zarar unsurunun gerçekleşmemiş olması nedeniyle borçluların, dava açmakta hukuki yararının bulunmasına ilişkin dava şartı yokluğu (HMK.m. 114/1h) yönünden reddine karar verilmesi gerekirken, yazılı gerekçeyle aksi yönde hüküm tesisi isabetsizdir.SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/4484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172826700)
 
 Şikayetin konusu, takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğraması nedeniyle icranın geri bırakılması talebine ilişkindir. İİK’nun 71. maddesinin 2. fıkrasına göre; "Borçlu takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğradığını ileri sürecek olursa, 33/a maddesi hükmü kıyasen uygulanır". Aynı Kanun'un 33/a maddesinin 1. fıkrası ise; "İlamın zamanaşımına uğradığı veya zamanaşımının kesildiği veya tatile uğradığı iddiaları icra mahkemesi tarafından resmi vesikalara müsteniden incelenerek icranın geri bırakılmasına veya devamına karar verilir" hükmünü içermektedir.
 
@@ -168,6 +198,8 @@ Mahkemece, takibin kesinleşmesinden sonraki dönemde borcun zamanaşımına uğ
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Gebze İcra Hukuk Mahkemesi’nin 24.04.2014 tarih ve 2014/ 291 E.-2014/185 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan "İİK'nun 169/a-5. maddesi hükmü uyarınca takibin durdurulmasına" şeklindeki cümlenin karar metninden çıkartılmasına, yerine "Şikayetin kabulü ile İİK'nun 71/2 ve 33/a maddeleri gereğince zamanaşımı nedeniyle icranın geri bırakılmasına" cümlesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2014/29416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85304900)
 
 Öte yandan, İİK'nun 82. maddesinin birinci fıkrasının 4. bendine dayalı olarak haczedilemezlik şikayetinde bulunulabilmesi için, şikayet tarihi itibariyle hukuken geçerli bir haczin varlığı şarttır. Borçlunun haczedilmezlik şikayetinde bulunması üzerine öncelikle
 
@@ -183,11 +215,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2014/25199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87387100)
+
 O halde mahkemece, şikayetin niteliği dikkate alınarak öncelikle borçlu belediyenin şikayet konu banka şubelerindeki tüm hesaplarına ilişkin kayıtlar ve hesap ekstreleri banka şubelerinden getirtildikten sonra bu hesaplara yatan paraların nitelikleri incelenip, gerektiğinde bilirkişi incelemesi yaptırıldıktan sonra, hesaplardaki paraların haczinin kabil olup olmadığı yukarıda açıklanan ilkeler doğrultusunda tespit edilerek sonucuna göre karar verilmesi gerekirken eksik incelemeyle yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/16476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85230900)
 
 İcra mahkemesince verilen kararlar, kural olarak maddi anlamda kesin hüküm teşkil etmemekle birlikte, aynı takip dosyası nedeniyle, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmek koşuluyla sonraki şikayet yönünden kesin hüküm teşkil ederler. Mahkemece hükme esas alınan Kayseri 1. İcra Hukuk Mahkemesi'nin 2014/76 esas 2014/58 kararı henüz kesinleşmediğinen kesinleşmeyen karara dayalı olarak alacaklının şikayetinin reddine karar verilmesi hukuka aykırıdır.
 
@@ -197,6 +233,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2014/10888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87302400)
+
 Somut olayda ihale alıcısının icra mahkemesine başvurusu İİK.nun 16.maddesi kapsamında şikayet niteliğinde olup, aynı Yasanın 18/3. maddesi gereğince şikayetin incelenmesi konusunda duruşma yapılmasına gerek olup olmadığı hususu icra mahkemesinin takdirine bırakılmış ise de, işin niteliği göz önüne alındığında icra mahkemesi takdirini duruşma açılması yönünde kullanmalı ve hukuki yararının bulunması nedeniyle de Gelir İdaresi Başkanlığı'nı şikayete dahil etmelidir.
 
 O halde; mahkemece şikayetin niteliği itibariyle hukuki yararı bulunan Gelir İdaresi Başkanlığı'nın şikayete dahil edilerek şikayet dilekçesinin tebliği ile taraf teşkili sağlanıp duruşma açılarak, tarafların ibraz etmeleri halinde delilleri de toplandıktan sonra şikayet konusu hakkında karar verilmesi gerekirken, hasımsız olarak yapılan şikayetin evrak üzerinde incelenerek sonuçlandırılması ve yazılı şekilde hüküm tesisi isabetsizdir.
@@ -204,6 +242,8 @@ O halde; mahkemece şikayetin niteliği itibariyle hukuki yararı bulunan Gelir 
 SONUÇ :Gelir İdaresi Başkanlığı'nın temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/7087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85661700)
 
 Konusu altın olan alacaklar için ilamsız takibe girişilemez. Şayet, alacaklı takip talebinde altın alacağının aynen verilmesini istemiş ise, bu bir menkul mal teslimi olduğundan genel haciz yoluyla adi takip olanaklı değildir ve bu halde, altın alacağının icra dairesince tahsili yoluna gidilemeyeceğine ilişkin 09.07.1941 tarih 32/28 sayılı İçtihadı Birleştirme Kararındaki görüş yerinde olacaktır. Buna karşılık, alacaklı takip talebinde altın alacağı karşılığı olan parayı istemekte ise; bu halde sonuç itibariyle talep edilen Türk parası olduğundan, genel haciz yoluyla ilamsız takip olanaklıdır. İcra İflas Kanunu’nun 42. maddesindeki “Bir paranın ödenmesine …
 
@@ -219,11 +259,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 8. HD 2014/4503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98590000)
+
 Bu durumda Mahkemece, şikayetin niteliği itibariyle duruşma açılarak, taraf teşkili sağlandıktan ve varsa tarafların gösterecekleri deliller toplandıktan sonra (gerektiği takdirde) takip dayanağı yapılan Marmara Ereğlisi Asliye Hukuk Mahkemesi'nin 22.07.2010 tarih 2010/52-95 Esas-Karar sayılı dosyasında hükme esas alınan bilirkişi raporu ve eki krokinin mümkünse aynı bilirkişiler temin edilerek, mümkün değilse farklı kişilerle yerinde uygulanarak sonuca gidilmesi gerekirken, evrak üzerinde ve eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda açıklanan nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/23890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52799200)
 
 Alacaklının 08/10/2010 tarihinde bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı, borçlunun teminat senedi iddiası ile icra mahkemesine başvurması sonucu Ankara 9. İcra Mahkemesinin 24/11/2011 tarih ve 2010/1109 E.- 2011/1087 K.sayılı kararı ile İİK.nun 170/a maddesi gereğince iş bu takibin iptaline karar verildiği, bu arada borçlu tarafından yine takip dayanağı senedin teminat amaçlı verildiği iddiası ile 09/11/2010 tarihinde açılan menfi tespit davasının Ankara Asliye Onbirinci Ticaret Mahkemesince 16/04/2012 tarih ve 2011/329 E.-2012/97 K.sayılı kararı ile reddine karar verildiği, kararın 31/10/2012 tarihinde kesinleştiği; menfi tespit davasının reddi üzerine alacaklı tarafından aynı senede dayalı olarak 14/05/2012 tarihinde yeniden kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı görülmektedir.
 
@@ -234,6 +278,8 @@ Alacaklının 08/10/2010 tarihinde bonoya dayalı olarak kambiyo senetlerine mah
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/23846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52751000)
 
 İcra mahkemesi kararlarının, maddi anlamda kesin hüküm teşkil etmeseler de, kendi aralarında kesin hüküm oluşturdukları uygulamada kabul edilmektedir. Tarafları, müddeabihi ve dava nedenleri aynı olan iki ayrı dava aynı mahkemede açılmış ise ve derdestlik itirazı da yoksa hakim, HUMK.nun 45. maddesine göre (HMK.nun 166. maddesi) davaların birleştirilmesine karar verdikten sonra her iki dava için aynı kararı verebilir. Ancak birinci dava bekletici sorun yapılmamış, ikinci davada da birleştirme kararı verilmemiş ise her iki davaya ayrı ayrı devam edilir ve ilk davanın kesinleşmesi üzerine ikinci dava HUMK.nun 237. maddesi uyarınca (HMK. nun 303. maddesi) kesin hüküm nedeni ile reddedilir.
 

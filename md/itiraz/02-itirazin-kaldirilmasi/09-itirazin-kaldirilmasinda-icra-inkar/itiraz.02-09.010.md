@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 5. HD 2025/904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151051500)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 Davacı şirket ile vekil eden şirket arasında sözleşme kurulmadığını, söz konusu sözleşme ... ile ... arasında kurulduğunu, bu sebeple davanın husumet yokluğundan reddini, davacı şirket sözleşmeye uygun bir şekilde üzerine düşen sorumlulukları yerine getirmediğini, ...'nun ödemenin tamamını yapmayı reddettiğini, vekil edenin şirket, Gebze İcra Müdürlüğünde 2023/30957 dosya numaralı icra takibine itiraz ettiğini, müvekkili ile davacı dışı üçüncü kişi arasındaki yazışmalar ve çek görüntüsü işbu davada delil olarak kullanılmayacağını, davacı tarafın ileri sürdüğü davanın haksız olduğunu, davacı şirket ile vekil eden şirket yöneticisi arasında bir eser sözleşmesi kurulmuş olduğundan, ikame edilen dava tarafı ve davacı vekil eden şirket ile anılan davacının olmadığını, ... ile kurulan sözleşme gereğince ... de, yüklenici olarak sözleşme gereği özen borcunu eksiksiz bir şekilde yerine getirmediğini, davacı vekil eden şirket ile ticari ilişkiyi ortaya koyar nitelikte hiçbir ispat aracı sunamadığı gibi bir de üzerine senetle ispat yükümlülüğünü de yerine getirmediğini, davacı tarafından talep edilen itirazın iptali ve icra inkar tazminatının reddine karar verilmesini talep etmiştir.
@@ -36,6 +38,8 @@ Buna göre, davacı yüklenicinin dava konusu sözleşme kapsamında üstlendiğ
 
 ## İzmir BAM 11. HD 2025/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146993300)
+
 Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; bilirkişi ek raporunun hüküm kurmaya ve denetime elverişli olmasına, borçlu dava dışı şirket ile alacaklı davacı banka arasındaki temel ilişkinin varlığının ispatlanmasına, davalıların genel kredi sözleşmesinde müteselsil kefil sıfatı ile inkar edilmeyen imzalarının bulunmasına, kefalet sözleşmesinin yazılı şekilde yapılmasına, kefillerin sorumlu olacağı azamî miktar ile kefalet tarihi ve müteselsil kefil olduklarının kefalet sözleşmesinde kendi el yazılarıyla belirtmesine, kefaletin geçerli olması için aranan şartların bulunmasına, davacı bankanın genel kredi sözleşmesine dayalı takibe konu alacağının sözleşme hükümlerine uygun olarak tespit edilmesine, tespit edilen borcun ödendiğini gösteren her hangi bir delil sunulmamasına, asıl borçluyu çıkartılan kat ihtarına rağmen borcun ödenmemesine, davalı kefiller yönünden konkordato mühlet kararı bulunmamasına, asıl borçluya ilişkin geçici ve kesin mühlet kararı ya da konkordato talebinin müteselsil kefil olan davalıların aynı kredi alacağına ilişkin hukuki sorumluluklarına etkili olmamasına, taksitler halinde ödenmesi kararlaştırılan borca ilişkin taksitlerin ödenmemesi
 halinde taraflar arasındaki sözleşmeye göre geriye kalan tüm borcun muacceliyet kazanması mümkün olduğundan bakiye kredi borcunun tamamı için hesabın kat edilmesinde hukuka aykırılık bulunmamasına, alacağın davalı kefillerin sorumlu olduğu miktarın, takip talebi ve kefalet limiti ile sınırlı olarak hüküm altına alınmasına, bankanın alacağının likit ve davalının itirazında haksız olması nedeniyle davacı lehine icra inkar tazminatı koşullarını oluşmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının istinaf itirazlarının reddine karar vermek gerekmiştir.
 
@@ -45,6 +49,8 @@ Davalılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İstanbul BAM 17. HD 2025/878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156710900)
+
 İLK DERECE MAHKEME KARARI:İlk derece mahkemesince; icra inkar tazminatı oranını %40'tan %20'ye indiren kanun değişikliği tarihinin 05/07/2012 olduğu, % 20 icra inkar tazminatına ilişkin kararın ise 26/09/2012 tarihinde verildiği, davanın tam kabulle lehine sonuçlanması sebebiyle davacının kararı temyiz etmesini gerektirir bir durumun söz konusu olmadığı ve ihmalinden bahsedilemeyeceği, kaldı ki davacının görevini ihmal ettiğinden bahisle bir ceza dosyasının da bildirilmediği,Yargıtayın takip tarihindeki oranı esas alan kararlarının ve bu yönde ilk derece mahkemelerince uygulamaların zamanla geliştiği, kanun değişikliği ile anılan karar arasında geçen yaklaşık 2 ay gibi kısa bir dönemde bir içtihatın oluştuğundan bahsedilemeyeceği, sonradan gelişen durumlar ve içtihatlar nedeniyle davacının ve dolayısıyla davacının sigortacısı olan davalının sorumluluğuna gidilemeyeceği, davayı takip eden tek avukatın işbu davanın davacısı olan avukat olmadığı, gerekçeli karar başlığında avukat ...isminin yer aldığı, davacıya atılan mailde sadece açıklama istenmesine ve herhangi bir ödeme talep edilmemesine rağmen sorumluluk ve kusur gibi hususlar hiç müzakere edilmeden doğrudan ödeme yapıldığı,
 sigortalının kendisine yapılan herhangi bir tazminat talebini sigortacıya yazılı olarak 5 gün içinde bildireceğine yönelik poliçe hükmüne rağmen bu süreden çok sonra davalıya bildirimde bulunulduğu, ayrıca davacıya e-mail atan avukatın davacı ile aynı soy ismini taşıyan ve uyuşmazlığa konu icra mahkemesi dosyasında gerekçeli kararda adı geçen avukat olduğu, bu hususlar nazara alındığında davacının rizikonun teminat kapsamında kaldığına dair iddiasının TMK'nun 2. maddesi kapsamında hakkın kötüye kullanılması niteliğinde olduğu gerekçelerine istinaden davanın reddine dair karar verilmiştir.
 
@@ -53,6 +59,8 @@ sigortalının kendisine yapılan herhangi bir tazminat talebini sigortacıya ya
 olan 806.624,72 TL üzerinden %40 icra inkar tazminatına hükmedilmesine karar verilmiştir. Kararda belirtilen yargılama gideri, vekalet ücreti ve icra inkar tazminatı ile işlemiş faiz olmak üzere toplam 327.262,33 TL ... sayılı dosyasından 01/06/2011 tarihinde takibe konulmuş olup tahsilat yapılmıştır. Bu arada bahsi geçen karar Yargıtay 12. Hukuk Dairesinin 15/03/2012 tarih ve 2011/22309 Esas 2012/8010 Karar sayılı ilamı ile bozulmuştur. Bu arada 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanunun 11. Maddesi ile 2004 sayılı İİK'nun 67. maddesinin ikinci fıkrasında yer alan "yüzde kırkından" ibaresi "yüzde yirmisinden" şeklinde değiştirilmiştir. Yeniden yapılan yargılama neticesinde söz konusu değişiklik de gözetilerek Kayseri 2. İcra Hukuk Mahkemesinin 26/09/2012 tarih ve 2012/296 Esas 2012/590 Karar sayılı kararı ile itirazın kaldırılmasına ve takibin devamı ile %20 icra inkar tazminatı ödenmesine karar verilmiş olup anılan karar tarafların temyiz etmemesi üzerine 09/10/2012 tarihinde kesinleşmiştir. İcra inkar tazminatının önceki karar gereği %40 olarak tahsil edilmesi sebebiyle borçlu eski hale getirme talebinde bulunmuş olup ... (...) ... sayılı dosyasından 183.172 …
 
 ## Ankara BAM 24. HD 2025/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143206100)
 
 MAHKEME KARARI: Mahkemece; davanın kısmen kabulüne, davalının Ankara 31.İcra Müdürlüğünün 2019/13036 E. sayılı takip dosyasında 460.442,50 TL asıl alacak tutarına itirazın iptaline, takibin 460.442,50 TL asıl alacak tutarına takip tarihinden itibaren yasal faiz uygulanmak suretiyle devamına, fazlaya ilişkin istemin reddine, kabul edilen alacak tutarı üzerinden %20 oranında hesaplanan 92.088,50 TL icra inkar tazminatının davacıdan alınarak davalıya ödenmesine karar verilmiş, hükme karşı taraf vekillerince istinaf kanun yoluna başvurulmuştur.
 
@@ -74,6 +82,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 45. HD 2025/644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160400800)
+
 Bu ödemelerin herhangi birisinin gecikmesi halinde YÜKLENİCİ TCMB Avans Faizi ile birlikte ödemeyi kabul eder." hükmüne göre, davalı tarafında tahsil edilen tutarlardan, davacının payına düşen kısmın tahsil edildiği tarihten itibaren en geç 5 iş günü içinde davacıya ödenecek, gecikme halinde avans faizi uygulanacaktır. Bu durumda bedellerin tahsil tarihleri uyarınca takip öncesi talep edilen faiz yönünden temerrüt tarihi tespit edilerek avans faiz oranı üzerinden faiz hesabı yapılması gerekirken bu yönde bir değerlendirme yapılmaması ayrıca takipten sonra işleyen faiz yönünden ise yasal faiz üzerinden hesaplama yapılması hatalıdır. Yargıtay 15. Hukuk Dairesi'nin 22/06/2021 tarihli 2021/1451 E. 2021/2915 K.sayılı kararı;"...Dava, itirazın kaldırılması ve iflas istemine ilişkindir. İflas yolu ile takipte borçlunun ödeme emrine itirazı yerinde görülmemişse, borçluya takip konusu borcu ödemesi için İİK'nın 158. maddesine uygun olarak bir depo kararı çıkarılır.Depo kararında takip konusu borç ve fer'ilerinin, depo kararının verildiği gün itibariyle, ne olduğu açıkça gösterilmeli ve 7 gün içinde depo edilmemesi halinde iflasa karar verileceği meşruhatı yer almalıdır.
 Ayrıca, İİK'nın 58/3. maddesinde öngörülen şekle uygun olarak yabancı para alacağının takip konusu yapılması mümkün ise de, depo emri yabancı para üzerinden çıkarılamaz. Zira, İİK'nın 158. maddesi uyarınca borçlu depo emri ile kendisinden istenen meblağın Türk Lirası tutarını bilmeli ve buna göre ödeme yapılmalıdır..." yukarıda yapılan açıklamalara ek olarak alacak tutarı yabancı para üzerinden olsa dahi depo kararının Türk Lirası olarak hesap edilmesi gerektiği açıktır.İcra inkar tazminatı;Davacı tarafça, itirazın kaldırılması kararı ile birlikte % 20 inkar tazminatının da hüküm altına alınması gerektiği ileri sürülmüş ise de eldeki dava iflas istemine ilişkindir.İİK'nın 67.maddesi uyarınca açılan itirazın iptali davası değildir. Bu nedenle iflas davasında itirazın kaldırılması halinde icra inkar tazminatına hükmedilemez. (Yargıtay 19. Hukuk Dairesi'nin 27/01/2006 tarihli 2005/11646 E.
 
@@ -82,6 +92,8 @@ Ayrıca, İİK'nın 58/3. maddesinde öngörülen şekle uygun olarak yabancı p
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2023/981 E. 2024/451 K. Sayılı 08/05/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA 2-Dosyanın …
 
 ## İzmir BAM 11. HD 2025/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132539600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının dava dışı üçüncü kişi ile ilgili olarak İzmir 2.
 
@@ -95,6 +107,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Ankara BAM 27. HD 2025/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141512500)
+
 Mahkemece, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirilerek yasal düzenlemelere uygun ve isabetli karar verilmiş olduğu, ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşıldığından davalı vekilinin aşağıdaki bent kapsamı dışında kalan istinaf nedenleri yerinde görülmemiş, reddi gerekmiştir.
 
 …
@@ -102,6 +116,8 @@ Mahkemece, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirile
 Açıklanan nedenlerle, davalı vekilinin istinaf başvurusunun kabulüne, mahkeme kararının HMK'nın 353/1-b.2 maddesi gereğince kaldırılmasına, davanın kısmen kabulü ile davalı borçlunun Ankara Batı İcra Dairesi'nin 2021/19856 sayılı takibe itirazının 71.145,61 TL yönünden kısmen iptali ile takibin bu miktar üzerinden devamına, hükmolunan bu bedel üzerinden istinaf nedenleriyle bağlılık ilkesi de dikkate alınarak icra inkar tazminatı koşulları oluştuğundan %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine, davalının kötü niyet tazminatı talebinin koşulları oluşmadığından reddine karar verilmesi gerekmiş ve aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2025/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132553800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı taraf, dava dilekçesinde dava dışı Almanya'da mukim ... şirketine yatırımcı olarak para yatırdığını, davalının şirket hesaplarını kendisine aktararak dolandırıcılık yaptığını, şirketin Almanya'da iflasına karar verildiğini, müvekkilinin alacağını tahsil edemediğini, bu nedenle müvekkilinin alacağını davalıdan tahsil etmek amacıyla icra takibi başlattığını, davalının takibe haksız olarak itiraz ettiğini beyan ederek itirazın iptaline, takibin devamına karar verilmesini talep etmiş, davalı taraf gerek icra dosyasında gerekse cevap dilekçesinde adresinin Almanya'da olduğunu beyan ederek yetki itirazında bulunmuştur.
 
@@ -113,6 +129,8 @@ yatırılan istinaf başvuru harcının Hazineye gelir kaydına; davacı tarafı
 
 ## İzmir BAM 11. HD 2025/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126461500)
+
 Davacı vekilinin 07/12/2021 tarihli bilirkişi raporuna ilişkin beyan dilekçesi içeriği ile davasını ıslah ettiği ve eksik harcı tamamladığı, sonuç olarak talep ettikleri takip çıkışı nakdi alacak miktarını 606.039,90 TL ye arttırmıştır.
 
 …
@@ -121,6 +139,8 @@ GEREKÇE : Dava, genel kredi sözleşmesine dayalı alacak iddiasına ilişkin d
 
 ## İstanbul BAM 14. HD 2025/414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131025200)
+
 HÜKÜM:Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1.b.2 maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
 1- Davanın kısmen kabulü ile 11.343,64 EURO asıl alacak, 4.234,13 EURO işlemiş temerrüt faiz olmak üzere toplam 15.577,77 EURO alacak bakımından itirazın iptaline, asıl alacak tutarına icra takip tarihinden itibaren, yıllık %4 oranı geçmemek üzere, 3095 sayılı kanunun 4/a maddesi uyarınca temerrüt faizi işletilerek takibin devamına, işlemiş faize ilişkin fazla istemin reddine, 2-Koşulları olmadığından davacının icra inkar tazminatı talebinin reddine,3-Harçlar Kanunu'na göre belirlenen ve alınması gereken 7.382,42 TL ilam harcından peşin alınan 1.423,27 TL harcın mahsubu ile bakiye 5.959,15 TL harcın davalıdan tahsili ile Hazine'ye gelir kaydedilmesine, 4-Davacı tarafından sarf edilen 35,90 TL başvuru harcı, 1.423,27 TL peşin harç, olmak üzere 1.459,17 TL harç giderinin davalıdan alınarak davacıya verilmesine, 5-Davacı tarafından harç dışında sarf edilen 22.493,90 TL yargılama giderinin, davadaki haklılık oranına göre hesaplanan 22.151,44 TL'lik bölümünün davalıdan alınarak davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına 6-Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 30.000,00 TL vekalet ücretinin davalıdan alınarak davacıya
 verilmesine,7-Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.670,78 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, 8-HMK’nın 333. maddesi gereğince, artan avansların yatıran taraflara iadesine, 9-İstinaf aşamasındaki harç ve yargılama giderleri yönünden:a-Davacı tarafından yatırılan istinaf başvuru harcının Hazineye gelir kaydına; davacı tarafından yatırılan istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince davacıya iadesine,b-Davacı tarafından harcanan 162,10 TL istinaf başvuru harcı gideri, 38,00 TL posta gideri olmak üzere toplam 200,10 TL kanun yolu giderinin davalıdan alınarak davacıya verilmesine, 10 Gerekçeli kararın ilk derece mahkemesince taraflara tebliğine,11-Dosyanın, kararı veren ilk derece mahkemesine gönderilmesine dair; HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, oybirliğiyle ve kesin olarak karar verildi.13.03.2025
@@ -128,6 +148,8 @@ verilmesine,7-Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret T
 …
 
 ## Ankara BAM 23. HD 2025/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117770300)
 
 Davacı vekili; müvekkili ile davalı arasında imzalanan 02.11.2016 tarihli sözleşme uyarınca davalının T.C.Tarım ve Orman Bakanlığı Kırsal Kalkınma Yatırımlarını Destekleme Programı kapsamında sağlanan fon ve programlarda yer alması amacıyla müvekkilinin davalıya danışmanlık hizmeti verdiğini ve davalının belirtilen program kapsamında fon/hibeye hak kazandığını, ancak davalının sözleşme kapsamında müvekkilinin başarı prim tutarını ödemediğini, müvekkilinin alacağını tahsil amacıyla giriştiği takibe davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına ve %20 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -139,6 +161,8 @@ Tüm dosya kapsamı üzerinde yapılan değerlendirme neticesinde, taraflar aras
 ücretin ödendiğine dair dosyaya herhangi bir belge ve bilgi sunulamadığı, bu hali ile takibe konu alacağın mevcut ve talep edilebilir olduğu, davalının takibe yapmış olduğu itirazının ise haksız olduğu, tarafların tacir olması nedeniyle davacının ticari faiz talep edebileceği anlaşıldığından davanın kısmen kabulü ile itirazın kısmen iptaline, takibin devamına, icra inkar tazminatına hükmedilmesine" karar verilmiştir.
 
 ## Ankara BAM 20. HD 2024/2048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112380100)
 
 Davalı vekili, davanın yetkili mahkemede açılmadığını, davacı tacir olmadığından yetki sözleşmesinin geçerli bulunmadığını, itirazın kaldırılması talep edildiğinden davaya bakma görevinin icra mahkemesine ait olduğunu, müvekkiline ait aracın davacının kusuru nedeniyle yandığını, taşımaya uygun olmayan malzemelerin patlamaya başlaması sonucu yangın çıktığını, davacının navlun bedelini isteyemeyeceğini savunarak, davanın reddini istemiştir.
 
@@ -172,6 +196,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 14. HD 2024/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091399800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; ... sayılı dosyası itibari ile yapılan takibe davalı tarafın itiraz etmesi sonucu duran takibin devamı için açılan itirazın iptali davasıdır.
 
 …
@@ -192,6 +218,8 @@ Davacı vekili dava dilekçesinde özetle; davalı iş sahibi şirketin aldığ�
 Dosya incelendiğinde; davacının alacağına yönelik Konya ..İcra Müdürlüğünün 2... esas sayılı dosyası uyarınca yapmış olduğu icra takibine yönelik, yapılan itirazın kaldırılması için mahkememizde açılan dava, dosya kapsamına alınan tarafların delil olarak sunmuş olduğu belgelerin ilgili makamlardan, bankalardan getirilmek suretiyle ve tarafların defterlerin bilirkişi marifeti neticesinde incelenmesinde her iki tarafın defterinde de alacak borç ilişkisinin tespit edilmiş olduğu anlaşılmıştır..." gerekçesiyle Davanın KABULÜ ile davalının Konya .. İcra Müdürlüğü'nün 2.... E. sayılı takibine yapmış olduğu itirazın İPTALİ ile 311.795,40 TL (Taleple bağlılık ilkesine göre) üzerinden TAKİBİN DEVAMINA, Hükmedilen 311.795,40 TL ( Taleple Bağlılık İlkesine göre) nin % 20'si ( 62.359,08 TL) kadar icra inkar tazminatının davalıdan alınarak davacıya verilmesine, karar verilmiştir.
 
 ## Ankara BAM 21. HD 2024/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091669600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının bu davayı açmakta hukuki yararı bulunmadığını, davalı tarafından davacı aleyhine başlatılan icra takibine itiraz edildiğini ve icra hukuk mahkemesinde açılan davada mahkemece itirazın kesin olarak kaldırılmasına ve tazminata karar verildiğini, davacının iş bu davayı ancak kendi muhatabı temlik eden bankaya karşı açabileceğini, davacının salt satış işlemlerini sürüncemede bırakmak amacıyla eldeki davayı açtığını, davacının temlik sözleşmesi gereği bankanın halefi konumunda olan müvekkiline borçlu olduğunu, temlik alan müvekkili açısından ne kadar alacağın olduğu ya da ne sebeple olduğunun araştırılmasının hatalı olduğunu ve temliğe ait hususların ancak temlik eden bankaya karşı ileri sürülebileceğini, alacağın temliki hükümlerine göre alacaklı hak ve yetkilerine sahip olan davalı tarafından Ankara 5.
 

@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014231100)
+
 İNCELEME VE GEREKÇE:Dava, taraflar arasında imzalanan 27.05.2010 tarihli bayilik sözleşmesi ve eki ürün alım taahhütnamesi uyarınca belirlenen eksik ürün alımı için davalı tarafından düzenlenen faturalara istinaden tahsil edilen tutarların haksız ve hukuka aykırı olarak tahsil edildiği iddiası ile bu tutarların istirdatı için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Davacı ... LİMİTED ŞİRKETİ. İle davalı ... A.Ş. arasında 27/05/2010 tarihinde '' BAYİLİK SÖZLEŞMESİ'' ve eki olarak ''TAHHÜTNAME BAŞLIKLI'' sözleşme imzalandığı anlaşılmıştır.
 Sözleşme serbestisi ilkesi çerçevesinde taraflar sözleşme ile ceza koşulu talep edebilmek için ihtirazı kayda gerek olmadığını kararlaştırmışsa veya taraflardan biri ceza koşulu talep edebilmek için ihtirazı kaydı aramayacağını taahhüt etmişse sonradan yapılan teslimlerde ihtirazi kayıt konulmamış olsa dahi ceza koşulu isteme hakkı düşmez.Somut olayda, davacı tarafından imzalanan taahhütnamede; ''....şirketinizden ve/veya göstereceği yerden satın alacağım benzin, normal benzin, kurşunsuz benzin ve motorin akaryakıtlarından, beher yıl toplam asgari 4500 m3, madeni yağlarda beher yıl asgari 10 m3 satış yapmayı, mücbir sebepler ve ...(davalı) tarafından ikmal yapılmaması halleri dışında, her ne şekilde olursa olsun, yukarıda belirtilen satışa ulaşamamamız halinde, satamadığımız beher m3 akaryakıt başına 50 USD., madeni yağlar için m3 başına 600 USD. tutarında cezai şartı, yazılı olarak talep edildiği tarihte derhal, nakden ve defaten ...'ye ödeyeceğimizi beyan ve taaahhüt ederiz....,'' şeklinde yer alan hükmün yanısıra, “…'nin işbu taahhütnameden doğan haklarını bir veya birden fazla kereler geriye dönük olarak kullanmamış olmasının sözkonusu haklardan feragat ettiği şeklinde
 yorumlanamayacağını da kabul ve beyan ederiz.” şeklinde bir hüküm yer almaktadır. Bu durumda davalı ihtirazi kayıt koymadan her yıl davacıya ürün vermişse de, taahhütnamenin bu hükmü dikkate alınarak geriye dönük cezai şart isteminde bulunabilecektir. Taraflar arasındaki bayilik sözleşmesi ve sözkonusu taahhütname hükmü uyarınca, davacının verdiği tonaj taahhütnamesi doğrultusunda cezai şartın doğmuş olduğu, taahhüt edilen tonajın tamamlanmaması durumunda doğan cezai şartın tahsil edileceği ve davacının bu hususta cezai şartı ödemesinin, aksi halde temerrüde düşeceği hususları davalı tarafından davacıya bir ihtarname ile de bildirilmiştir. Bu durumda, Yargıtay 11. Hukuk Dairesinin 21/09/2022 tarih 2021/1838 Esas - 2022/6141 Karar sayılı bozma kararı ve Yargıtay Hukuk Genel Kurulu'nun 14/02/2024 tarih ve 2023/11-560 Esas - 2024/100 Karar sayılı kararı da gözetildiğinde; Davacının yerine getirmemiş olduğu tonaj taahhütleri sebebiyle davalının cezai şart talep etme hakkının bulunduğu sonucuna varılmakla, yerinde görülmeyen davanın reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Bursa BAM 5. HD 2024/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210716300)
 
 Davalı vekili cevap dilekçesi ile; görev ve zamanaşımı itirazı ile birlikte müvekkilinin takip alacağını 29/08/2013 tarihinde ..... ..... isimli kişiye temlik ettiğini, dava tarihi itibariyle alacağının kalmadığından husumet itirazlarının bulunduğunu, senet üzerindeki imzanın murise ait olduğu konusundaki şüphesinin keşideci kardeşi tarafından giderilmesi sebebiyle takip yaptığını, davacıların takipten, bonodan ve murise ait hesaptan tahsil edilen paradan çok öncesinden haberdar olduklarını belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -40,6 +44,8 @@ Davacılar vekili istinaf karşı cevap dilekçesi ile temlik işlemine konu edi
 
 ## Ankara BAM 23. HD 2024/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010084200)
+
 Davacı vekili 09.07.2014 tarihli dava dilekçesinde; müvekkilince davalı ...'a karşı açılan istirdat ve menfi tespit davalarının birleştirilerek görüldüğünü, yargılama aşamasında ödeme yapılması nedeniyle menfi tespit davalarının istirdat davasına dönüştüğünü, istirdata dönüşen miktarlar ile ilgili faiz talep edilmediğinden Ankara 15.Ticaret Mahkemesinin 2011/283 E. 2013/148 K. sayılı kararında bu alacak için faiz ödenmesine karar verilmediğini, dosyanın Yargıtay 23.
 
 …
@@ -52,6 +58,8 @@ Yukarıda özetlendiği üzere, davacı tarafça menfi tespit davasına konu edi
 
 ## İstanbul BAM 12. HD 2024/365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042410700)
+
 Borçlunun icra mahkemesine yaptığı itiraz, borçlunun borcu olup olmadığının (borcun mevcut olmadığı, ödendiği, ertelendiği, zamanaşımına uğradığı, takas, faiz oranına itiraz, yetki itirazı gibi) ilamsız icra prosedürü içinde tespit edilmesine yarayan bir yoldur. İmzaya itiraz dışındaki bütün itirazlara borca itiraz denilmektedir. Somut olayda, davacı icra hukuk mahkemesine banka aracılığıyla senet borcunu vadesinde ödediğini ileri sürerek borca itiraz etmiş, itirazın icra hukuk mahkemesince reddi üzerine de eldeki istirdat davasını açmıştır.Kendisine karşı icra takibi yapılmış olan borçlu, ödeme emrine itiraz edilmemiş veya itiraz edilmiş olmakla birlikte yerinde görülmemiş olması sebebiyle icra takibi kesinleşse dahi maddi hukuk bakımından borçlu olmadığını ileri sürebilir. Bunun için, takip devam ederken alacaklıya karşı menfi tespit davası açabileceği gibi, böyle bir menfi tespit davası açmamış ve borcu cebri icra tehdidi altında ödemiş ise ödemiş olduğu paranın kendisine verilmesi için alacaklıya karşı istirdat davası açabilir.
 Eldeki davada da ,davacı borçlu icra hukuk mahkemesine yaptığı itirazın reddi üzerine yine senet bedelini ödediğini ileri sürerek cebri icra tehdidi altında ödediği bedelin istirdadını talep etmiştir.İstirdat davası neticelenmeden senedin ödendiği belirlendiğinden borca itirazın kabul edilerek icra dosyasında muhtıra tebliği ile ödenen bedelin iadesi sağlandığından eldeki davanın konusu kalmamış olup, yukarıda açıklandığı üzere elinde borcun ödendiğini ispata yarar belgesi bulunan davacının bu davayı açmakta haklı bulunduğundan davalı vekilinin davanın reddine karar verilmesi gerektiğine ilişkin istinaf nedeni yerinde bulunmamıştır.Davacının gerek borca itirazında, gerekse istirdat davasında dayandığı hukuki sebep, navlun borcu için verilen senedin ödendiğidir.Ödeme iddiası maddi hukuka ilişkin olup, kesinleşen yargı kararıyla senedin vadesinde ödendiği sabittir.Bu husus artık tartışma dışı olduğundan davacı tarafından vadede yapılan ödeme nedeniyle senedin bedelsiz kaldığı anlaşılmaktadır.
 
@@ -60,6 +68,8 @@ Davalının senedin vadesinden daha sonra bir alacağı doğsa dahi kambiyo sene
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nin 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004015000)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davacının menfi tespit isteminin dava açmakta hukuki yararı olmadığından dava şartı yokluğundan usulden REDDİNE , davacının istirdat isteminin ise hak düşürücü süre nedeniyle REDDİNE, Davalının tazminat istemlerinin şartları oluşmadığından REDDİNE," karar verilmiştir.
 
@@ -73,6 +83,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## Sakarya BAM 5. HD 2024/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997396900)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 Davacı tarafın dava dilekçesinde bahsettiği araçlara vekil edene ait firmada yapılan bir takım bakım hizmetleri sonrasında ilgili araçlarda çekiş düşüklüğü meydana geldiğini, davacının haricen edinmiş olduğu bilgiye göre iddia edilen arızların araçlarda yanlış motor yağı kullanılmasından kaynaklı olduğunu, iş bu arızaların başkaca serviste onarılması sebebi ile davacının bir miktar ödemek zorunda kalındığını belirttiği, vekil edenin şirket tarafından yapılan onarımların davacı şirketin onayından geçerek yapıldığını, davacının iddia ettiği ayıplı hizmete ilişkin olarak yasal süresi içerisinde ayıp ihbarında bulunmadığını, ayıplı hizmete ilişkin iddiaların gerçeği yansıtmadığını, vekil eden tarafından başlatılan takibe davacının süresinde itiraz etmediğini, bahse konu faturaların takip başlatılmadan önce davacıya tebliğ edildiğini, davacının yasal süresi içerisinde itiraz etmemesi üzerine takibin başlatıldığını, gelinen aşamada bir takım itirazların sunulmasının haksız olduğunu, davanın reddine karar verilmesini talep etmiştir.
@@ -83,6 +95,8 @@ Taraflar arasında davacıya ait 6 adet aracın onarım ve bakım hizmetlerine i
 
 ## İstanbul BAM 16. HD 2024/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984944400)
+
 MAHKEME KARARI: İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/05/2023 tarihli 2023/13E. - 2023/369K. sayılı kararıyla; "...Tüm bu bilgiler ışığında Bursa ... İcra Müdürlüğü'nün ...Esas sayılı takip dosyasında davalının alacaklı, dava dışı ...'ın borçlu, davacı ... Gıda Sanayi ve Ticaret Limited Şirketi'nin ise 3. kişi konumunda olduğu, istirdat davasını ancak icra takip borçlusunun açabileceği, üçüncü şahıslar tarafından bu davaların açılamayacağı anlaşılmaktadır. Ayrıca davacı her ne kadar icra dosyasındaki borcu cebri icra tehdidi altında ödediğini ileri sürse de eldeki davayı icra takip alacaklısına karşı açmış olduğu nazara alındığında; alacaklının alacağını tahsil etmesinden dolayı sebepsiz zenginleşmediği yani istirdat davası yönünden davacının aktif husumet, sebepsiz zenginleşme davası yönünden pasif husumet ehliyetinin bulunmadığı kanaatine varılmıştır. Belirtilen bu nedenlerle davacı olan 3. kişinin takip alacaklısına karşı, takip borçlusuna ait borcun ödenmesinden dolayı istirdat davası açamayacağı kanaatine varılmakla davanın husumet nedeniyle reddine" karar verildiği görülmüştür.
 
 …
@@ -90,6 +104,8 @@ MAHKEME KARARI: İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/05/2023 tarihli 20
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2023/2219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915573700)
 
 Blok Dükkan: ... adresinde 02/01/2020 tarihinde müvekkili şirket görevlilerince yapılan kontrollerde ... seri numaralı ... marka kayıtlı sayaçtan Perakende Satış Sözleşmesi veya ikili anlaşma olmaksızın enerji kullanıldığı tespit edilerek ... numaralı kaçak tespit tutanağı tanzim edilerek tespit edilen sayaç tüketim bilgilerine göre sözleşmesiz sayaç üzerinde geçen 33.569 kWh elektrik tüketimine ilişkin kaçak elektrik kullanım bedelinin tahakkuk ettirilmiş olduğunu, söz konusu tahakkuklar ilgili mevzuat hükümlerine uygun olarak hesaplanmış olmakla tahakkuk meblağlarında herhangi bir hata bulunmadığının görüldüğünü, müvekkili şirket tarafından yapılan tespit ve hesaplamaların, Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 42 ve devamı maddelerine uygun olarak tahakkuk yaptırıldığından yapılan hesaplamanın mevzuata uygun olduğunu, bu nedenle haksız ve yersiz davanın reddi gerektiğini, davacı tarafından açılan işbu davanın tamamen hukuki dayanaktan yoksun, mesnetsiz ve yersiz olduğunu, davacı tarafça kaçak elektriğin kullanılmadığının iddia edilmiş ve müvekkili şirketçe hesaplanan borç miktarının inkar edilmiş olduğunu, fakat dosyasına iddiasını ve tutanakların aksini kanıtlar
 tek bir delil, elle tutulur bir belge sunulamamış olduğunu, hukukun genel geçer kuralı gereği iddiasını kanıtlama görevinin bizzat iddia sahibine ait olduğunu, bu sebeple dosyanın hukuki dayanaktan yoksun olduğunu,kaçak tutanağının aksi sabit oluncaya kadar geçerli belgelerden olup kaçak elektrik kullanmadığını iddia eden davacının bu hususu ispatlaması gerekmekte olduğunu, davacı tarafın, istirdat davası ile ödediği bedellerin iadesini talep etmiş ise de bu taleplerinin kabulünün mümkün olmadığını, davacının ödemelerini yaparken ihtirazi kayıt öne sürmeden ödediğini, serbest irade ile ve ihtirazi kayıt konulmadan ödenen bedel geri istenemeyeceğini, zira Türk Borçlar Kanunun 78. maddesine göre ihtiyariyle yapılan bir ödeme olduğundan onu geri isteyemeyeceğini, davacının ödemelerini yaparken ihtirazi kayıt öne sürmeden ödemiş olduğunu belirterek davanın reddini talep etmiştir. Davalı olarak gösterilen, ...
@@ -107,6 +123,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgiler, yasaya uyg
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2023/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966911900)
 
 Davacı vekili; davalı şirket tarafından, .... Diyarbakır ... Şubesine ait ... seri numaralı ... keşide tarihli ve ....
 
@@ -128,6 +146,8 @@ Dosya kapsamından; İstanbul .... İcra Müdürlüğünün ... sayılı dosyas�
 
 ## Ankara BAM 22. HD 2023/1903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987837300)
+
 Davalı vekili, davacının asıl alacak ve ferilerine yönelik olarak herhangi bir hak ve alacağının bulunmadığını, davacı tarafın, müvekkili şirket nezdinde doğmuş ve doğacak tüm alacaklarını ve gelirlerini doğmuş ve doğacak borçlarına karşılık temlik sözleşmesi ile temlik ettiğini bildirerek davanın reddini istemiştir.
 
 …
@@ -140,6 +160,8 @@ Elektrik Piyasasında Lisanssız Elektrik Üretim Yönetmeliği'nin 25. maddesi 
 Dava tarihinden sonra davalı tarafından temlik alan hesabına 14/12/2022 tarihinde 165.992,79 TL’nin ödendiği, bu ödemenin anılan faturaya ilişkin olduğu hususu tarafların kabulünde olduğu, davalı vekili tarafından dekontun dosya kapsamına sunulmasına ilişkin 19/01/2023 tarihli dilekçesinde ödemenin açılacak istirdat davasına konu olabileceği, davacının aktif dava ehliyetinin bulunmadığının bildirildiği, bir başka ifade ile ihtirazi kayıt konulduğu anlaşılmıştır.
 
 ## İstanbul BAM 16. HD 2023/1738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965133400)
 
 GEREKÇE: Dava, borçlu olmadıkları parayı icra tehdidi altında ödedikleri iddiasıyla açılan istirdat davasıdır. Mahkemece davanın arabuluculuk dava şartı eksikliği nedeniyle usulden reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf yargı yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Her ne kadar davacı tarafça davanın arabuluculuk dava şartına tabi olmadığı belirtilerek istinaf talebinde bulunulmuşsa da, 6102 sayılı Türk Ticaret Kanunun 5/A maddesinde “Bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.” düzenlemesinin yer aldığı, dava konusu uyuşmazlığın arabuluculuğa tabi olduğu anlaşılmıştır. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinde "davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır.
 Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü bulunmaktadır. HMK'nun 115/2.maddesinde "Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder." hükmü yer almaktadır.
@@ -166,16 +188,22 @@ Dava, yasal mevzuata aykırı olarak düzenlendiği ve ihtirazi kayıtla fazlada
 
 ## İstanbul BAM 3. HD 2023/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897568200)
+
 Aynı bilirkişiden bu kez M.M eklenerek alınan 1.ek rapor sonrası 2.ek bilirkişi heyet raporunda ise ;davacının, davalı ... hesabına ihtirazi kayıtla 25.000,00 TL ödeme yaptığı, ... tarafından kaçak usulsüz elektrik tüketimi tespit tutanağına istinaden davacı şirkete toplam tutarı 121.217,37 TL olan faturaların düzenlendiği, davalılardan ... Dağıtım A.Ş. tarafından mahkemeye gönderilen yazıdan, davacı adına düzenlenen kaçak tutanaklarının iptal edildiği bilgisinin verildiği,davacının ihtirazi kayıt ile ödediği 25.000,00 TL tutarın 24.128,24 TL kısmının davacının banka hesabına iade edildiği davacının , davalı şirkete dava tarihi itibariyle borcunu bulunmadığı, davacının davalı şirketten dava tarihi itibariyle 10.871,76 TL alacaklı olduğu hesaplanmıştır. Davacının dava konusu yaptığı talepler kaçak tahakkuku nedeniyle menfi tespit,aylık tüketim miktarının tespiti ile ayrıca tüketimden fazla ödenen tutarın istirdatı talebine ilişkindir.
 Alınan kök ve 2 ek bilirkişi raporu kapsamında dava konusu faturaların 10.871,76 TLyı aşan kısmının davalı ... tarafından iptal edildiğinin mahkemeye bildirildiği,bu doğrultuda mahkemece alınan bilirkişi raporlarında ,davacının dava konusu işyerinde 03.05.2017 tarihi itibarıyla abonelik sözleşmesinin bulunduğu,bu tarihten önce aynı yerde ... adına abonelik bulunduğu ve ilk kaçak tutanağının davacı aboneliği öncesi bu kişinin kullanım zamanına denk gelen 06/01/2016 tarihinde tutulduğu ve kaçak tahakkuk yapıldığı,daha sonra 12/07/2017 ve 10/01/2018 ve 16/03/2018 tarihlerinde de tutanak tutulduğu,davacının kaçak tüketimi bulunmadığı,her iki davalı arasındaki iletişimsizlikten kaynaklı hatalı işlem yapıldığı,davacının normal tüketim yönünden borcunun hesaplanması gerektiği belirlenerek ,ek raporlar kapsamında davacının yaptığı ödeme sonrası davalı ...'tan 10.871,76 TL iade alacağının olduğu belirlenmekle,davacı taraf davalı ... yönünden davada talep arttırım yaptığını belirterek talebini 10.871,76 TL olarak bildirmiştir. Davacı menfi tespit talebinin yanında ayrıca davasında yaptığı ödemeler yönünden talep arttırarak sadece davalı ... açısından istirdata dönüşmüştür.
 
 ## Gaziantep BAM 11. HD 2023/1307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973723800)
 
 …
 
 .......... Esas sayılı takibe konu alacak bakımından haciz mahallinde tutulan .......... tarihli haciz zabıt varakasındaki imzalı beyanında davacı borçlu ... "Ben borcumu kabul ediyorum. Bana bir hafta mühlet verin ben borcumu ödeyeceğim" şeklinde beyanda bulunmuş olup, zaptın aksi iddia edilmemiştir. Davacının borcu kabul beyanının yer aldığı tutanak, borçluya ödeme emrinin tebliğinden sonraki safhada düzenlenmiş olup somut olayda ihtiyati hacizlerde olduğu gibi cebri icra tehdidi ve manevi baskıdan söz edilemez. Bir başka anlatımla borcu kabul eden davacının daha sonra kabul ettiği borçla ilgili senetlerdeki imzayı inkar ederek menfi tespit davası açması TMK'nın 2. maddesi bağlamında çelişkili davranışta bulunma yasağına aykırı olduğundan dinlenemez. Bu nedenlerle yerel mahkemenin...... Esas sayılı takibe konu istirdat istemin açısından davanın kısmen reddine karar verilmesinde herhangi bir isabetsizlik görülmemiştir. Davacı vekilinin istinaf başvurusunun esastan reddi gerekmiştir.
 
 ## Adana BAM 5. HD 2023/1244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908947200)
 
 Davacı şirket adresinde yapılan inceleme ile düzenlenmiş olan 12/12/2018 tarih ve ... seri nolu kaçak elektrik tutanağında sayaç panosu mühürlerinin kesilip ölçü devresine müdahale edilmiş olduğunu akım trafosu S1, S2 uçlarının sayaçta farklı faz gruplarına bağlandığını, akım trafosunun değiştirilerek uygun olmayan akım trafoları kullanıldığını, bu şekilde ölçü devresine müdahale edilerek sayacın eksik tüketim kaydetmesine sebebiyet verildiğini, bu şekilde elektrik tüketiminin Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğine 42. maddesine göre kaçak elektrik kullanımı sayıldığını belirterek, tedbir kararının kaldırılmasını, yerinde olmayan davanın reddini, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar yerilmesini talep etmiştir.
 

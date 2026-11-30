@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009548900)
+
 Davacılar vekili; müvekkili ...'un hamileyken davalı şirkete ait ...
 
 …
@@ -37,6 +39,8 @@ Uyuşmazlık, davalı hastane ve doktorun vekalet sözleşmesinden kaynaklanan �
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009542400)
 
 Davalı ... ... vekili, davacı annenin genelik takibinde bebeğin cinsiyetinin kız olarak kayıtlarda mevcut olduğunu, doğum sonrası ambigus genitalesi olan bebeğin cinsiyeti, fizik muayene ve tanı araçlarına göre erkek olarak tanımlandığını, fakat bebeğin ambigus genitalesi nedeniyle ileri tetkik gerektiğinin kayıtlardan anlaşıldığını, gebelik takibi sırasında bebeğin cinsiyetini aileye kız olarak bildirdiğini, yapılan kromozom analizinde de xx raporunun kendisinin doğum öncesi cinsiyet tespitini teyit ettiğini, ambigus genitalenin doğum sonrası konulmuş bir tanı olduğunu, bebeğin kesin cinsiyet tayini için kromozom analizinin şart olduğunu, neticede bebeğin hastalığının ancak doğum sonrası teşhis edilebilen bir rahatsızlık olduğunu, çocuk hekimi tarafından ileri tetkik için 3.basamak sağlık kuruluşuna gitmelerinin gerektiğinin bildirildiğini savunrak davanın reddini dilemiştir.
 
@@ -57,6 +61,8 @@ O halde, üniversitelerin konusunda uzman Kadın Hastalıkları ve Doğum, Ürol
 
 ## Yargıtay 3. HD 2023/3583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024736500)
+
 Davacı vekili; müvekkilinin hemoroit şikayeti ile davalı hastaneye başvurarak davalı hekime muayene olduğunu, 15.08.2017 tarihinde davalı hekim tarafından ameliyat edildiğini, müvekkiline lazerle yapılacak basit bir operasyon olduğu bildirilmesine rağmen ameliyatta, anal kanalın üst kısmında bulunan hemoroitlerin ikisine lazerle, diğer ikisine ise klasik cerrahi operasyonla müdahale edildiğini, bir aylık rapor döneminde iyileşme gösteremediğini ve büyük tuvaletini yapamaz hale geldiğini, şikayetin devam etmesi nedeniyle davalı hekim tarafından 4-5 defa anal dilatasyon (genişletme operasyonu) gerçekleştirildiğini, bu süreçte davalılar tarafından sürekli düzeleceği telkiniyle oyalandığını, daha sonra başka doktorlar tarafından yapılan muayenelerde, ameliyat esnasında anüsün sonunda bulunan kasların kesilmesi sebebiyle tuvaletini yapamadığı ve anüs çevresindeki kasların kasılma görevini gerçekleştiremediğinin söylendiğini, bu sebeple iki ameliyat daha geçirmek zorunda kaldığını, ancak tam iyileşme sağlayamadığını, ilk operasyondan beri ishal yapıcı ilaçlar ile yaşamaya çalıştığını ileri sürerek, müvekkilinin yapmış olduğu her türlü tedavi gideri, diğer operasyonlar için yaptığı
 masraflar, yol, konaklama masrafları, çalışma gücünün eksilmesi ve yitirilmesinden kaynaklanan kayıplar ve ekonomik gücündeki sarsılma nedeniyle şimdilik 1.000,00 TL belirsiz alacağın ve yaşadığı psikolojik travma ile kişilik haklarının zedelenmesi sebebiyle 750.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -69,6 +75,8 @@ Uyuşmazlık; davalı ... hastane ve hekimin vekalet sözleşmesinden kaynaklana
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964073800)
 
 Davacı vekili istinaf dilekçesinde: dava dilekçesinde beyan edilen hususları tekrarla, yargılama aşamasında alınan bilirkişi raporunun eksik inceleme sonucu düzenlendiğini, İngiltere'de alınan raporlara ve mektuplara incelemelerinde yer verilmediğini, davacının tedavi süreci hakkında bilgilendirilmediğini ve onamının alınmadığını, mahkemece verilen kararın kaldırılmasını ve davanın kabulüne karar verilmesini istemiştir.
 
@@ -91,6 +99,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı lehine BOZ
 
 ## Yargıtay 3. HD 2023/2620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960843400)
+
 Davacılar; davacı ...’ın davalı şirketin işletmekte olduğu hastanede fıtık ameliyatı olduğunu, ancak yapılan hatalı tıbbi uygulama sonucunda sol ayağında düşük ayak durumu oluştuğunu, tedaviden önce bilgi verilmediğini ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ...’ın ... gücü kaybı için 1.000,00 TL maddi tazminat ve 50.000,00 TL manevi tazminat, davacılar ... ve ... için 25.000,00'er TL manevi tazminat olmak üzere toplam 100.000,00 TL manevi tazminat ile HMK’nın 107 nci maddesine göre belirlenecek maddi tazminatın dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemişlerdir.
 
 …
@@ -107,6 +117,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; davacının, daval
 Davacıların diğer temyiz itirazının kabulü ile; temyiz olunan Mahkeme kararının hüküm fıkrasının 3/b nolu maddesinin hükümden çıkartılmasına, yerine “ Davacılar kendilerine bir vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT hükümleri uyarınca hesaplanan davacı ... için 9.200,00 TL., davacı ... için 9.200,00 TL., davacı ... için 9.200,00 TL., vekalet ücretinin davalıdan alınarak ayrı ayrı davacılara verilmesine," rakam ve ifadelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963593600)
 
 Davacılar; murislerinin 28.02.2011 tarihinde asansör boşluğuna düşerek yaralandığını, ambulansla önce devlet hastenesine, aynı ... buradan alınarak davalı Hastaneye götürüldüğünü, 02.03.2011 tarihinde ise hayatını kaybettiğini, müteveffanın hastaneye kaldırıldığında yapılan tetkiklerde kemik kırıkları olduğunun tespit edildiğini, devlet hastanesinden ... tehlike olduğuna ilişkin rapor bulunmasına rağmen davalı Hastanede yoğun bakım ünitesine alınmadığını, basit bir kırık vakası gibi normal bir odada tedavi altına alındığını, iç kanama riskinin göz ardı edildiğini, murislerinin davalıların tıbbi hatası nedeniyle vefat ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000 TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek faiziyle davalılardan tahsil edilerek davacı eşe verilmesini, ayrıca davacı eş için 80.000,00 TL, davacı çocukların her biri için ayrı ayrı 35.000,00'...
 
@@ -128,6 +140,8 @@ Mahkeme kararının davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968000300)
+
 1\.
 
 …
@@ -144,6 +158,8 @@ ve bilgilendirme belgeleriyle yapılan işleme ilişkin rızasının alındığ�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964749500)
 
 Davacı, 2003 yılı içerisinde beyin ve sinir cerrahi uzmanı davalı doktorun kliniğine bacak ve bel ağrısı nedeniyle müracaat ettiğini, 01.08.2003 tarihinde Amerikan Hastanesi Beyin Cerrahi Servisine yatışının sağlanarak aynı tarihte bel bölgesinden davalı doktor tarafından ameliyat edilip 3 gece 4 gün tedavisinin devam ettiğini, baston yardımıyla yürüyebildiğini, hiçbir iyileşmenin olmadığını, ağrılarının daha da şiddetlendiğini, bunun üzerine 19.07.2004 tarihinde Özel Hayat Hastanesinde yine davalı doktor tarafından ikinci ameliyatın gerçekleştirildiğini, ameliyat sonrasında dört gün boyunca Hayat Hastanesi'nde tedavi gördüğünü, ancak durumunda bir düzelme olmadığı gibi ayağa kalkamadığını, idrar ve dışkısını tutamayacak bir halde Özel Hayat Hastanesi'nden Av.
 
@@ -166,6 +182,8 @@ Davalı ... Tesisi A.Ş.nin tedaviye yönelik sorumluluğu bulunmadığından ha
 
 ## Yargıtay 3. HD 2023/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924271800)
+
 Davacı; 15.11.2007 tarihinde davalı şirkete ait hastanede davalı doktor ... tarafından sezaryanla doğum yaptırıldığını ve 17.11.2007 tarihinde taburcu olduğunu, loğusalık dönemi sona erdikten sonra kanamaları devam ettiğinden başkaca hastanelerde muayene olduğunu ve söz konusu kanamaların doğum esnasında yapılan hata sonucu yırtılma ve delinmeden kaynaklandığını, bunun da tedavi ya da ameliyat yolu ile düzelemeyeceğini, ayrıca bundan sonraki doğumlarında da hayati riske neden olacağını, kanamaların ancak rahminin alınması halinde kesileceğini öğrendiğini, ayda 20-25 gün kanaması olduğunu ve bu durumdan rahatsızlık duyduğunu ileri sürerek hatalı doğum nedeni ile uğradığı cismani zarar nedeni ile 50.000 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 …
@@ -177,6 +195,8 @@ Mahkemece, davacının 15.11.2007 tarihinde davalı şirkete ait Özel Afiyet Ha
 Dava, davalı özel hastane ve doktorun vekalet sözleşmesinden kaynaklanan özen borcuna aykırı davranması nedeniyle manevi tazminat istemine ilişkindir.
 
 ## Yargıtay 3. HD 2023/1100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935790000)
 
 Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr.
 
@@ -194,9 +214,13 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 24.05.2017 tarihli ve 2015/22840 E.,
 
 ## Yargıtay 11. HD 2023/298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906511000)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, doktorun vekalet sözleşmesinden kaynaklanan özen borcunu yerine getirmemesi nedeniyle tazminat istemine ilişkin olduğu ve öncesinde kapatılan Yargıtay 13.Hukuk Dairesinin bozma kararı bulunduğu anlaşılmıştır.
 
 ## Yargıtay 3. HD 2022/9331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854488900)
 
 Davacılar; davacı ...'nun davalı şirkete ait hastanede 03.06.2017 tarihinde doğum yaptığını, doğum gerçekleştikten sonra davalı hastane çalışanlarınca davacılara sağlıklı bir erkek bebeğin dünyaya geldiğinin söylendiğini, bunun üzerine 05.06.2017 tarihinde diğer davacı ...’nun doğum belgesine dayalı olarak bebeğe Miraç ismini verip nüfusa tescilini sağladığını, doğumdan sonraki dördüncü gün ise davacı ...’nun bebeğini emzirmek için yeni doğan bakım ünitesine gittiğinde bebeğin erkek değil kız olduğunu gördüğünü, bebeğin tekrar yoğun bakım servisine yatırıldığını, olayla ilgili Cumhuriyet Başsavcılığına başvurulduğunu, savcılık nezdinde soruşturma ve DNA incelemesi devam ederken davalı hastane tarafından bebeğin emzirilmesine müsaade edilmediğini, on beş gün boyunca bebeğin hastanede kaldığını, sonrasında DNA incelemesi tamamlanana kadar bebeğin çocuk yuvasına götürüldüğünü, davalının gerekli dikkat ve özeni göstermediğini, doğum sonrasında çocuğun uzman çocuk doktoru tarafından muayene edilmediğini, ayrıca doktor tarafından doldurulması gereken formların ebe tarafından doldurulduğu ve doktor tarafından çocuğun cinsiyetine bakılmaksızın imza atıldığını, davalının aydınlatma
 yükümlülüğüne de riayet etmediğini, davacı ...’nun olayla ilgili işlemleri yerine getirirken işe gidememesi sebebiyle işten çıkarıldığını, bu sebeple maddi zararlarının da bulunduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000 TL maddi tazminat ile her bir davacı için 300.000’er TL manevi tazminatın suç duyurusuda bulunulduğu tarih olan 08.06.2017 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini istemişlerdir.
@@ -216,6 +240,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara 
 
 ## Yargıtay 3. HD 2022/9263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854464000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 İlk derece mahkemesince; davacının eşi olan ...'nin 09/09/2016 tarihinde jinekoloğu olan davalı ...'in gözetiminde normal doğum yapmak üzere diğer davalı ...'ne başvurmuş olduğu, doğumda kendisine epidural enjeksiyon yapılması için onam formu imzalatıldığı, imza formundaki imzaların ...'ye ait olduğu, daha sonra gelişen komplikasyonlar nedeniyle ...'nin vefat ettiği, davacının da bu nedenle huzurdaki malpraktis (tıbbi kusur nedeniyle tazminat) davasını ikamet ettiğinin anlaşıldığı, mahkemece aldırılan tüm ATK raporlarında davalılara atfedilebilecek bir tıbbi kusurun olmaması, müteveffanın onam formunu imzaladığı, bu şekilde aydınlatıldığı anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -229,6 +255,8 @@ Somut olayda; davacılar ile davalı doktor ve özel hastane arasındaki ilişki
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının HMK'nin 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/8927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843197400)
 
 Davacı; karın ağrısı şikayetiyle davalı şirkete ait ...
 
@@ -248,6 +276,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm temyiz 
 
 ## Yargıtay 3. HD 2022/6432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828902900)
+
 Davacı, geçirmiş olduğu iş kazası sonrasında davalı hastanede çalışan diğer davalı doktor tarafından tedavi edildiğini, ancak yanlış tedavi nedeniyle zarar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 7.000,00 TL maddi,10.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -261,6 +291,8 @@ Davanın temeli vekillik sözleşmesi olup, özen borcuna aykırılığa dayand�
 SONUÇ: Yukarıda açıklanan sebeplerle temyiz olunan hükmün davacı yararına BOZULMASINA 8.400 TL Yargıtay duruşması vekalet ücretinin davalı ... Hastanesinden alınıp davalıya verilmesine …
 
 ## Yargıtay 3. HD 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774845400)
 
 Davacı, sağ kol ve omzundaki bir ağrı sebebi ile Kayseri'de faaliyet gösteren davalı... Sağlık Hizmetleri Tic. ve San.
 

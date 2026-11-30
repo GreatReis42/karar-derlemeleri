@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2019/1578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527822900)
+
 Davalı vekili cevap dilekçesinde; davalı müvekkilinin kooperatif ortağı olmadığını, ortaklık için başvurusu ve imzasının bulunmadığını, tapu kaydında da görüleceği üzere davalının bu yere 18/05/2010 tarihinde Türkiye...
 
 …
@@ -42,6 +44,8 @@ Bu gerekçeler ile davacı vekilinin istinaf taleplerinin reddine karar verilmi�
 
 ## İstanbul BAM 13. HD 2019/1217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528450700)
+
 Davacı vekili dava dilekçesi ile, davacı şirketin ...Bankası Şişli Şubesi USD döviz hesabında bulunan 625.000,00-USD'nin davacı şirketin talimatına rağmen başka bankada bulunan hesabına EFT yapılmaması üzerine banka genel müdürlük ve Şişli şubesine Beyoğlu 18.Noterliği'nin 01.11.2011 tarih 25279 yevmiye sayılı ihtarnamesi ile davalı banka şubesi nezdindeki döviz tevdiat hesabında bulunan 625.000-USD'nin 3 işgünü içinde ... Bankası Harbiye Şubesi nezdindeki hesaba EFT yapılması, aksi halde alacağın tahsili için hukuki yollara başvurulacağının ihtar edildiğini, ihtarnameden sonra da yerine getirilmeyen talimat nedeniyle Kadıköy ... Noterliği' nin 21.01.2012 tarih ...yevmiye sayılı ihtarnamesi ile son kez ihtar edildiğini, paranın davacı şirkete ödenmediğini, 17.02.2012 tarihinde İstanbul 9.
 
 …
@@ -50,6 +54,8 @@ Ticaret A.Ş.' nin sorumluluğuna hükmedilmesinin yanı sıra, yeni kurulan dav
 İİK' nın 67/2.maddesine göre alacaklı aleyhine tazminata hükmedebilmek için alacaklının kötüniyetli olduğunun ispatlanması gerektiğinden ve alacaklının icra takibini başlatmakta kötü niyetli olduğu ispat edilemediğinden davalı bankanın kötüniyet tazminatı talebinin reddine karar verilmiştir. Dairemizce verilen direnme kararına, yukarıda belirtilen ve bozma kararı ile ortadan kaldırılan ilk karar gerekçesi aynen dayanak teşkil etmektedir. Ayrıca, bozma kararına yönelik olarak ilave gerekçe aşağıdaki gibi oluşturulmuştur.
 
 ## İstanbul BAM 13. HD 2019/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535987600)
 
 Davacı vekili asıl davada dava dilekçesi ile, davalı aleyhine, 16.07.2014 tarihinde, Bakırköy ..İcra Müdürlüğünün ...E. sayılı dosyasında, Hamiline yazılı hisse senetleri ve 06.10.2000 tarih 002205 no.lu Teslim-Tesellüm Belgesine dayalı olarak 8.880.52 TL'si Asıl alacak 41.568.68 TL'si işlemiş faiz olmak üzere toplam 50.449.20 TL'si üzerinden icra takibi yapıldığı, davalının takibe itiraz ettiğini ileri sürerek, davalı borçlunun Bakırköy ...İcra Müdürlüğü’nün ...
 

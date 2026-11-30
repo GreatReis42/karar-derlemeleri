@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2026/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189776400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin enerji bedeli alacaklarından dolayı davalı şirket aleyhinde İstanbul 14. İcra Müdürlüğünün ... esas sayılı dosyası üzerinden haciz yolu ile yapmış olduğu takip üzerine davalı borçlunun takibe borca, işlemiş ve işleyecek faiz ile oranına ve KDV'ye itiraz ederek takibi durdurduğunu beyanla fazlaya dair haklarının saklı kalmak kaydı ile haksız ve hukuki dayanaktan yoksun olan takibe, borca, ferilerine, faiz oran ve miktarına yönelik itirazların iptaline, takibin devamına, davalının %20'den aşağı olmamak üzere icra inkar tazminatı ile mahkumiyetine karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; itirazın iptali davasının bir yıl içerisinde açılması gerektiğini, davanın bir yıllık hak düşürücü süre içerisinde açılmadığını, dava dilekçesi ekinde gönderilen 26/06/2018 ödeme tarihli faturayı incelediklerinde fatura bedelinin 8,31-TL olduğunu ancak ödenmemiş 44.774,11-TL borcun göründüğünü, sonraki faturalarda ise gerek fatura tutarının ve gerekse ödenmemiş borç miktarlarının değişik olarak gösterildiğini, fatura bedellerinin takip talepnamesi ile uyuşmadığını ve ödenecek miktarların fahiş olduğunu beyanla davanın reddine karar verilmesini istemiştir.
@@ -33,6 +35,8 @@ Bahsi geçen abonelik sözleşmesi hükümlerine göre davalının borçlarını
 
 ## İstanbul BAM 3. HD 2026/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189430400)
+
 Davacı vekili dava dilekçesinde özetle; davalı ile müvekkili arasındaki ilişkinin sözleşmeden kaynaklı olduğunu,davalı borçlu yanın takip dayanağı faturaları ödememesi üzerine aleyhine İstanbul 14. İcra Müdürlüğü'nün ...Esas sayılı dosyası ile icra takibi başlatıldığını, davalının takibe itiraz ederek icra takibini durdurduğunu beyanla itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir. Davalı vekili cevap dilekçesinde özetle; dava konusu elektrik enerjisinin müvekkili tarafından tüketildiğine veya tahakkuk edilen miktarda bir tüketimin gerçekleştirildiğine yönelik somut bir belge bulunmadığını, dava konusu itibariyle taşınmazın müvekkili adına kayıtlı olmadığını, müvekkili tarafından devredildiğini, ...San.
 
 …
@@ -42,6 +46,8 @@ Davanın KISMEN KABULÜ ile, İstanbul 14.
 ek rapordaki hesaplamanın da hatalı olduğunu belirterek kararın kaldırılmasını talep etmiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Dava, ödenmeyen elektrik tüketim bedelinin tahsiline yönelik yapılan takibe karşı itirazın iptali ve icra inkar tazminatı talebine ilişkindir.
 
 ## İzmir BAM 11. HD 2026/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190832500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, mahallinde trafik bilirkişi refakatinde yapılan keşif neticesi hazırlanan 20.02.2019 tarihli kök raporda kazanın oluşumunda ... plakalı çekici ve buna bağlı ....plakalı yarı römork sürücüsü dava dışı ...'ın %75 oranda, ... plakalı traktör sürücüsü dava dışı ....'ın ise %25 oranında kusurlu olduğu yönünde görüş bildirildiği;
 01.05.2019 tarihli ek raporda ise ...'ın %60 oranında, dava dışı ....'ın ise %40 oranda kusurlu olduğu; çelişkinin giderilmesi amacıyla İstanbul ATK Trafik İhtisas Dairesinden alınan 09.12.2019 tarihli raporda tarafların %50'şer oranda kusurlu olduğu yönünde görüş bildirildiği, makine mühendisi ve sigortacı bilirkişilerden alınan 23.03.2020 tarihli kök raporda ... plakalı çekicideki %50 kusura isabet eden hasar bedelinin KDV dahil 25.993,33 TL, ... plakalı dorsedeki %50 kusura isabet eden hasar bedelinin ise KDV dahil 9.509,52 TL olduğu, davacının ZMMS sigortacısı olduğu traktör sürücüsünün söz konusu kazadaki kusur oranının %50 olduğu, bu oranın davacının davalıya rücu hakkını doğurmayacağı, %50 kusur durumunun ağır kusura sebebiyet vermediği gibi traktör sürücüsünün kasıtlı bir davranışının da olmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -56,6 +62,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 3. HD 2026/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187923500)
+
 Müvekkili ile davacı yan arasında İstanbul 12.Asliye Ticaret Mahkemesinin 2023/373 Esas sayılı dosyasından kaçak elektrik kullanıldığı iddiasıyla fahiş tutarlarda muhtelif faturalar düzen- lenmesi nedeniyle açılan menfi tespit davasında karar verilmiş ise de, verilen karar kesinleşmediğin- den İstanbul 12.Asliye Ticaret Mahkemesi'nin 2023/373 Esas sayılı dosyasının bekletici mesele yapıl- masının gerektiğini, Kabul anlamına gelmemekle birlikte tutanakta hesap edilen kullanımın doğru olup olmadığının tespitinin uzmanlık gerektiren bir husus olduğunu, alacağın çekişmeli olduğunu,ihtiyati haciz kararı verilmesi halinde müvekkilinin haciz baskısı altında olacağını,ekonomik zarara uğraya- cağını beyanla ihtiyati haciz talebinin ve davanın reddini savunmuştur.İlk Derece Mahkemesi'nce 18.11.2025 tarihinde "İHTİYATİ HACİZ TALEBİNİN REDDİNE " karar verilmiştir.İstinaf Başvurusu:Ara karar davacı tarafından istinaf edilmiştir.Davacı vekili istinaf dilekçesinde:Davalının dava konusu mahalde harici hat ile kaçak elektrik kullandığına dair tutanağın vs delillerin dosyaya sunulduğunu, kaçak tüketim bedeline ilişkin faturanın son ödeme tarihinde ödenmediğini, icra takibinin itiraza uğradığını,
 davalı tarafça açılan menfi tespit davasının reddedildiğini,alacağın muaccel olduğunu, ihtiyati haciz yönünden yaklaşık ispatın sağlandığını ve diğer yasal koşulların oluştuğunu beyanla ara kararın kaldırılmasını ve ihiyati haciz kararı verilmesini istemiştir. İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre;Davacı ... kaçak elektrik kullanımından kaynaklanan alacağının tahsili talebiyle borçlular aleyhine icra takibine girişmiş, borçlunun takibe itirazı üzerine takip durduğundan itirazın iptali talebiyle eldeki davayı açmıştır.Davacı vekili, dava dilekçesinde alacağı güvence altına almak amacıyla ihtiyati haciz talep etmiştir. Mahkemece ihtiyati haciz talebi reddedilmiş ve bu karar istinafa getirilmiş olmakla, istinaf konusu kararın niteliğine göre, bu aşamada uyuşmazlık ihtiyati haciz koşullarının oluşup oluş- madığı ve yaklaşık ispatın sağlanıp sağlanmadığı noktasındadır.
 2004 sayılı Kanun’un “İhtiyati Haciz Şartları” kenar başlıklı 257.maddesi şöyledir:Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. Vadesi gelmemiş borçtan dolayı yalnız aşağıdaki hallerde ihtiyati haciz istenebilir:1.Borçlunun muayyen yerleşim yeri yoksa; 2.Borçlu taahhütlerinden kurtulmak maksadiyle mallarını gizlemeye, kaçırmaya veya ken- disi kaçmağa hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlâl eden hileli işlemlerde bulunursa;
@@ -65,6 +73,8 @@ davalı tarafça açılan menfi tespit davasının reddedildiğini,alacağın mu
 Borca itirazımız sebebi ile takibin müvekkil açısından durdurulmasını talep ederiz. Asıl borca, takip dayanağına, işleyecek faize, oranına ve miktarına faizin KDV'sine itirazımız vardır." şeklinde beyanda bulunduğu, İcra Müdürlüğü'nce takibin durdurulmasına karar verildiği,5- Davadan önce başvurulan arabuluculuk sürecinin anlaşmazlık ile sonuçlandığı,6- İtirazın iptali talebiyle eldeki davanın açıldığı ,7- Davacı tarafından söz konusu tutanak ve faturalar ile ilgili olarak İstanbul 12.Asliye Ticaret Mahkemesi'nin 2023/373 E. Sayılı dosyası üzerinden açılan menfi tespit davasının red hükmü ile sonuçlandığı, dosyanın istinaf aşamasında olduğu anlaşılmaktadır.Neticede, takibe konu alacağın varlığı ve miktarının yargılama aşamasında sunulan deliller ve bilirkişi raporuyla belirleneceği tartışmasız ise de, ibraz olunan kayıtlara göre davalı yö- nünden "yaklaşık ispat"ın sağlandığı ve ihtiyati haciz şartlarının oluştuğu değerlendirilmiştir.Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda vakıa ve hukuki değer- lendirme noktasında, usul ve esasa aykırılık tespit edilmekle, davacının istinaf başvurusunun kabu- lüne, istinaf konusu18.11.2025 tarihli ara kararın kaldırılmasına …
 
 ## İstanbul BAM 4. HD 2025/4792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187262200)
 
 Davacı vekili dava dilekçesinde; Müvekkilinin, davalı-borçludan olan alacağının tahsili için Çerkezköy İcra Müdürlüğünün ... E sayılı dosyası ile takip başlattığını, davalı-borçlunun haksız ve yersiz itirazları sonucu takibin durduğunu, sonrasında Çerkezköy 2.
 
@@ -83,6 +93,8 @@ Davalı vekilinin istinaf talebinin yukarıda açıklanan sebeplerle USULEN KABU
 
 ## İstanbul BAM 37. HD 2025/3359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185167100)
+
 Dava, İtirazın İptali (Ticari Satımdan Kaynaklanan) talebine ilişkindir.
 
 Küçükçekmece 8. Asliye Hukuk Mahkemesince,"... Davacı ...'nin dava dilekçesine ekli 28/01/2023 tarihli Kaçak Su Kullanım Tutanağı ve dosya kapsamındaki belgelerden de anlaşıldığı üzere, kaçak su kullanıldığı iddia edilen yerin 7821517 işyeri nolu ticari aboneliğini bulunduğu ve yemekhane olarak kullanılan iş yeri olduğu, dava konusu iş yerinde kolon sistemine ilave yapılmak suretiyle kaçak su kullanıldığı iddiasına dayalı olarak davalı hakkında kaçak su kullanım bedelinin tahsiline yönelik eldeki davanın açıldığı, kaçak su kullanımının davalının ticari aboneliğinin olduğu iş yeri için yapıldığı, Yargıtay 3.
@@ -94,6 +106,8 @@ Nitekim davacının ve davalı tarafların her ikisinin de davalının tacir old
 
 ## İstanbul BAM 3. HD 2025/3301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185023300)
+
 Davacı vekili dava dilekçesinde özetle ; davalının, Merkez Mahallesi Direk Sokak ...Arka Zemin Dükkan Kağıthane/İstanbul adresinde kullandığı ... numaralı sayaç üzerinde R ve T fazların kablo ile körleyerek sayacın bu fazlarda kayıt yapmaz hale getirip bilinçli şekilde direkt bağlı kaçak enerji kullanıldığının tespit edildiğini, görevlilerce ... tahakkuk numaralı kaçak elektrik tüketim tahakkuku düzenlendiğini, kaçak elektrik kullanımının karşılığı faturaların bedellerinin ödenmemesi üzerine alacağının tahsili amacıyla İstanbul 29.
 
 …
@@ -102,6 +116,8 @@ Detaylı bir şekilde izaha çalıştığımız üzere; bilirkişi tarafından y
 Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği 42. Maddesine göre; Perakende satış sözleşmesi mevcutken tüketimin doğru tespit edilmesini engellemek suretiyle, eksik ölçüm yapılması kaçak elektrik tüketimi sayıldığından dava konusu olay kaçak elektrik tüketimidir. Davalının daha önce de kaçak elektrik kullandığı 26.08.2020 tarih ve H/335032 sayılı kaçak elektrik tutanağıyla tespit edildiğinden dava konusu olay mükerrer kaçak elektrik tüketimidir. Davacı şirketin icra takip tarihi itibariyle asıl alacağı 41.501,71TL Gecikme zammı 809,41 TL Gecikme zammı KDV 145,69 TL olmak üzere , toplam alacağı 42.456,81 TL olarak hesaplanmış olduğu " görüş ve kanaatini bildirmiştir. Kullanım yerinin kurulu gücü tutanak tanıklarınca Elektrik Piyasası Tüketici HizmetleriYönetmeliği 43.
 
 ## İstanbul BAM 3. HD 2025/3230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185023100)
 
 Davalı vekili cevap dilekçesinde; uyuşmazlığın çözümünde Ticaret Mahkemelerinin görevli olduğunu, ayrıca davacının kullanımında olan "Şamlar Mah. İstiklal Cad. ...Başakşehir/ İstanbul" adresinde kurulu bulunan 3575071000 nolu tüketim noktasında saha ekipleri tarafından 22.07.2022 tarihinde yapılan kontrollerde "Dağıtım direğinden gelen ana kısımdan, (TMŞ) sayaç panosu arka tarafındaki ana hat TMŞ'den harici hat çekerek kaçak elektrik kullanıldığı"nın tespit edildiğini, tespite istinaden H/... nolu kaçak tespit tutanağı düzenlendiğini,söz konusu tutanak gereğince, 22.07.
 
@@ -117,6 +133,8 @@ Yüksek Kademe70.004,000 kWh 0,849553 59.472,11 TLDağıtım Bedeli 70.004,000 k
 
 ## İstanbul BAM 3. HD 2025/3229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185026400)
+
 Esas sayılı takip dosyasına yapmış olduğu haksız ve yersiz itirazının iptali ile takibin devamına, Davalı/borçlunun aleyhine hükmolunacak meblağın % 20’sinden az olmamak kaydıyla icra inkâr tazminatı ile mahkûmiyetine, Yargılama giderleri ile vekâlet ücretinin davalı tarafa tahmiline karar verilmesini talep ve dava etmiştir.Davacı vekili 27.10.2025 tarihli talep dilekçesinde; dava ve takip konusu faturaların, son ödeme tarihi geçmiş olmasına rağmen ödenmediğini, alacağın muaccel olduğunu ve rehin ile de temin edilemediğini, işbu davanın sonuçlanması ve icra takibinin kesinleşmesi beklenildiği takdirde, "kamu alacağı" niteliğinde olan kaçak elektrik bedelinin tahsilinin tehlikeye gireceğini, borçlunun mal kaçırma ve adres değiştirme ihtimalinin bulunduğunu beyanla, hüküm ve icra takibi kesinleşinceye kadar, hukuki güvence kapsamında, borçlunun borca yeter miktarda menkul ve gayrimenkulleri ile üçüncü şahıslardaki hak ve alacaklarının haczi için İİK 257. maddesinin şartları gereği ihtiyati haciz talep kararı verilmesini talep etmiştir.Davalı; dava dilekçesinin tebliğine rağmen davaya cevap vermemiştir.İlk Derece Mahkemesi'nce 27.10.2025 tarihinde;
 "ihtiyati haciz talebine dayanak düzen- lenen faturanın tek başına muaccel bir alacağın varlığını ortaya koymadığı,faturalarda yazılı bedelin öden- mediği iddiasının yargılamayı ve bilirkişi incelemesini gerektirdiğini, bu haliyle alacağın varlığı ve muaccel hale geldiği hususunun belirsiz olduğu" gerekçesi ile "İHTİYATİ HACİZ TALEBİNİN REDDİNE" karar verilmiştir.İstinaf Başvurusu: Ara karar davacı tarafından istinaf edilmiştir.Davacı vekili istinaf dilekçesinde: somut olayda, takip ve dava konusu alacağın normal tüketim kapsamında tahakkuk olunan elektrik bedelinden kaynaklandığını, faturaların son ödeme tarihinde ödenmediğini, alacağın muaccel olduğunu ve rehin ile temin edilmediğini, ihtiyati haciz yönünden yaklaşık ispat ve diğer yasal koşulların oluştuğunu beyanla ara kararın kaldırılmasını ve ihtiyati haciz kararı verilmesini istemiştir. İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre;Davada asıl talep itirazın iptaline ilişkindir.Dosya kapsamından ;
 
@@ -125,6 +143,8 @@ Davacı CK ... ile davalı/borçlu arasında, dava konusu tesisat ile ilgili ola
 tespit edilen eksiklik yargılama gerektirmediğinden HMK 353/ 1-b-2 md gereğince, aşağıdaki şekilde yeniden ara karar vermek gerekmiştir.
 
 ## İstanbul BAM 3. HD 2025/3113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185022800)
 
 Davacı müvekkili ..., Çamlıkaltı Mevkii Filiz Sk. ... Halkalı /Küçükçekmece/İST. adresinde bulunan ... ... Atölyesini'nin devrini Ağustos 2021 tarihinde aldığını, Eylül 2021 tarihinde de ...
 

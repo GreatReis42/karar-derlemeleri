@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221797200)
+
 Davacılar, oğulları ...'nın 24.7.2006 tarihinde halsizlik ve karın ağrısı şikayeti ile davalı şirketin işlettiği hastaneye yatırıldığını, aynı tarihli genel durum raporunda, safra kesesinde taş olduğu, pankreasta sorun olmadığının açıklandığı, 25.7.2006 tarihinde davalı hastanede diğer davalı doktorlar tarafından radyolojik girişim (...) uygulandığını, 2 saat süren girişimin başarısız olduğunu, normalin üstünde kontrast madde enjekte edildiğinden pankreasa ciddi zarar verildiğini, taşın alınamadığı gibi, şiddetli karın ağrısının geliştiğini, buna rağmen davalıların 2. defa ... uygulanacağını bildirince başka bir hastaneye götürdüklerini ve 27.7.2006 tarihinde durumu ağırlaşınca açık ameliyata alındığını, ancak 22.8.2006 tarihinde nekrotizan pankreatit nedeni ile vefat ettiğini ileri sürerek, 20.000 'er TL. manevi tazminatın faizi ile birlikte davalılardan tahsilini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -37,6 +39,8 @@ Ancak Yüksek Sağlık Şurasının 24-25 şubat 2011 tarihli raporunda, hastada
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/21059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474952000)
 
 Davacı, davalı doktor ... tarafından yapılan muayene sonucu fıtık ameliyatı yaptığını, ameliyat sonrasında sağ testisi ve baldırında oluşan şiddetli ağrı nedeniyle davalıya başvurduğunu, kullanılan ilaçlara rağmen bu durumun geçmediğini, sonrasında üroloji doktoru olan diğer davalıya yönlendirildiğini, bu doktor tarafından yumurtalıkta biriken suyun alınması amacıyla ameliyat olduğunu,bu ameliyata rağmen ağrısının devam ettiğini, sonrasında testiste biriken kan nedeniyle çürüme olduğu ve alınacağının söylenmesi üzerine davalılara güvenmeyerek bir başka hastanede ameliyat olduğunu ve testisinin alındığını, iş gücü ve cinsel yaşamının sekteye uğradığını ileri sürerek; şimdilik 5.000 TL maddi ve 50.000 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -58,11 +62,13 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının tüm, davacı
 
 ## Yargıtay 7. HD 2015/7248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152975400)
+
 Davacı vekili, iş akdinin feshinin geçerli nedene dayanmadığını öne sürerek davacının işe iadesini istemiştir.
 
 Davalı vekili, iş akdinin feshinin geçerli nedene dayalı olduğunu savunarak davanın reddini talep etmiştir.
 
-Mahkemece, davacının doktorun patoloji istemini patoloji bölümüne iletmemesi nedeniyle hastanın patoloji sonucunun çalışılmadığının hastanın şikayeti üzerine ortaya çıkması fesih gerekçesi olarak gösterilmiş ise de; davacının 10.02.2014 tarihli savunmasında, patoloji bölümüne girişle ilgili bilgi verildiğini beyan etmiş olması, patoloji bölümünde çalışan Yelda Akşam'ın ise savunma formunda şahsı adına aranmadığını düşündüğünü, aranan her yere anında olmasa bile en az yarım saat içinde iş durumuna göre gittiklerini, yapılan istemin hasta hizmetleri tarafından unutulmuş olabileceğini belirtmesi karşısında hastanın patoloji sonucunun çalışılmamasının davacının kusurundan kaynaklandığının ispatlanamadığı,davacı tanığının beyanından anlaşılacağı üzere işlemlerin sistem üzerinden yapıldığı,davacının iş akdinin feshinin geçerli nedene dayandığının ispatlanamadığı gerekçesi ile davanın kabulüne karar verilmiştir.
+Mahkemece, davacının doktorun patoloji istemini patoloji bölümüne iletmemesi nedeniyle hastanın patoloji sonucunun çalışılmadığının hastanın şikayeti üzerine ortaya çıkması fesih gerekçesi olarak gösterilmiş ise de; davacının 10.02.2014 tarihli savunmasında, patoloji bölümüne girişle ilgili bilgi verildiğini beyan etmiş olması, patoloji bölümünde çalışan ...'ın ise savunma formunda şahsı adına aranmadığını düşündüğünü, aranan her yere anında olmasa bile en az yarım saat içinde iş durumuna göre gittiklerini, yapılan istemin hasta hizmetleri tarafından unutulmuş olabileceğini belirtmesi karşısında hastanın patoloji sonucunun çalışılmamasının davacının kusurundan kaynaklandığının ispatlanamadığı,davacı tanığının beyanından anlaşılacağı üzere işlemlerin sistem üzerinden yapıldığı,davacının iş akdinin feshinin geçerli nedene dayandığının ispatlanamadığı gerekçesi ile davanın kabulüne karar verilmiştir.
 
 …
 
@@ -73,6 +79,8 @@ Gerçekten, dosya içeriği ve özellikle davacı savunması da dikkate alındı
 Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 13. HD 2014/28838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103353900)
 
 Davacılar, davacı Ümmü'nün hamileliği boyunca davalı doktorun takibinde olduğunu, hamilelik döneminde bebekte hiçbir patalojik durum saptanamadığını, ancak bebeğin davalı doktor tarafından sezaryanla yapılan doğumu sonunda sol kolunun ve iki ayağının olmadığını ayrıca büyüme güçlüğünün bulunduğunu, bebeğin tüm vücut fonksiyon kaybının % 74 olup, ağır özürlü olduğunu, davalının sıradan bir hastanede tespit edilebilecek bu rahatsızlıkları tespit edememekte kusurlu olduğunu ileri sürerek, maddi tazminata karar verilmesini istemiştir.
 
@@ -87,6 +95,8 @@ Bu olgular karşısında, mevcut raporun olayda davacıların iddialarını kar�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/22668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103030100)
 
 Davacı, belindeki rahatsızlık nedeniyle 21/7/2001 tarihinde SSK İ..Bölge Hastanesinde ameliyat olduğunu ve beline tıbbi vida takıldığını, takılan bu tıbbi malzemelerin yaklaşık iki- iki buçuk ay sonra kırılması nedeniyle aynı hastanede 9/10/2001 tarihinde tekrar ameliyat olmak zorunda kaldığını ve eski sağlığına halen kavuşamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000-TL maddi 100.000-TL manevi olmak üzere toplam 130.000-TL'nin davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -104,6 +114,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davalı T.. Med Tıbbi Mamülle
 
 ## Yargıtay 13. HD 2014/1498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348714300)
+
 Davacı, gözlerindeki miyop rahatsızlığı nedeni ile davalı hastaneye müracaat ettiğini, yapılan tetkik ve muayene sonucunda ameliyatla gözlükten kurtulacağının söylendiğini ve 31.1.2009 tarihinde diğer davalı doktor tarafından lasik, lazek ameliyatı yapıldığını, ancak ameliyat sonrasında görme kusurunun giderilemediği gibi, miyobunun daha da arttığını, bu nedenle uzun süre ışın tedavisi uygulandığını ancak sonuç alınamadığını ve sol gözde %84 ve sağ gözde %60 görme kaybının oluştuğunu ileri sürerek, davalıların kusuru nedeni ile maddi ve manevi tazminatın olay tarihinden yasal faizi ile müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalılar, operasyonun başarı ile sonuçlandığını ancak lasik sonrası kornealektazi denilen hastalığın geliştiğini, bu hastalığın sağlıklı gözlerde de gelişebildiğini ve gerekli tedavinin uygulandığını savunarak, davanın reddini dilemişlerdir.
@@ -119,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme talebinin k
 
 ## Yargıtay 13. HD 2013/27889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507784600)
+
 Davacı, sağ ayağında şiddetli ağrılar nedeniyle 18/08/2009 tarihinde davalı hastanenin acil polikliniğine başvurduğunu, Radyoloji bölümüne sevk edilip, sağ ayağının iki yönlü eklem grafisi çekildiğini, "Kemik yapıları, eklemler ve yumuşak dokular normal sınırlarda görülüp, madeni yoğunlukta yabancı cisim seçilmemiştir" tespitine varıldığını, bunun üzerine hiçbir işlem yapılmadan taburcu edildiğini, ancak bir hafta boyunca büyük acı ve ızdırap çektiğini, yürümekte zorluk yaşadığını, 26/08/2009 tarihinde El Mikro Cerrahi Ortopedi ve Travmatoloji Hastanesine başvurduğunu, bu hastanede çekilen röntgen grafisinde sağ topuğunda yabancı cisim (iğne) olduğunun görüldüğünü, aynı tarihte ameliyata alınarak iğnenin çıkarılıp 10 gün istirahat verildiğini, bu olayda davalı hastanenin sorumluluğu bulunduğunu, işlerinin aksadığını, maddi olarak kayba uğradığını ve acı ve üzüntü çektiğini, ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydı ile 100,00 TL maddi ve 5.000,00 TL manevi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -133,6 +147,8 @@ SONUÇ: Açıklanan nedenlerle davacı tarafından temyiz olunan mahkeme kararı
 
 ## Yargıtay 13. HD 2013/14994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652188900)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, Adli Tıp Kurumu 3. İhtisas Kurulundan alınan rapora göre davalı doktorun hastaya yaklaşımının tıp kurallarına uygun olduğu, davalılara atfedilecek bir kusur bulunmadığı gerekçe gösterilerek davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
@@ -144,6 +160,8 @@ Diğer taraftan davacı, mamografi filmlerinin düzgün okunup değerlendirilmem
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden davacı yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2013/5986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548370600)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -159,6 +177,8 @@ Oysa, kalan parça nedeniyle Davacıya başka bir operasyon gerekip gerekmediği
 SONUÇ; Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/24143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754256400)
 
 Davacılar vekili, müvekkillerinin eşi ve babaları olan müteveffa ... davalılar tarafından 26.09.2009 tarihinde endovasküler greft uygulaması yapıldığını, ameliyat sonrası CRP değerleri ve ateşi düşmediği halde 27.07.2009 tarihinde taburcu edildiğini, taburcu sonrası her geçen gün durumunun kötüleştiğini, davalılar tarafından antibiyotik tedavisine karar verildiğini, bu tedavinin hastanın hastaneye yatışı yapılmak suretiyle gerçekleştirilmesi gerektiği halde, davalılarca hastanede yatmasına gerek olmadığının söylenerek kayıtlarda yatış yapılmış gösterilerek hastaneye her gün gidilmek suretiyle bu tedavinin uygulandığını, tedavi sonucu durumun kötüleşmeye devam etmesi nedeniyle 07.08.2009 tarihinde lökosit sintigrafisi çekilmesine karar verildiğini, 17.08.2009 tarihinde hastanını fiilen hastaneye yatışının yapıldığını, 18.08.2009 tarihinde de vefat ettiğini, davalıların kusurlu eylemleri ve tıbbi hataları nedeniyle vefat ettiğini belirterek; eş için 30.000 TL çocukların her biri için 20.000 TL olmak üzere toplam 110.000 TL manevi tazminatın faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -177,6 +197,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın da
 
 ## Yargıtay 13. HD 2011/5581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762663900)
+
 Davacı, hamileliği sırasında davalı doktorun kontrolünde olduğunu, 2003 yılında yapılan testlerde bebekte down sendromu olması nedeniyle tahliyenin önerildiğini ve gerçekleştirildiğini, akabinde 2004 yılında yeniden hamile kaldığını, bu süre zarfında da aynı doktorun kontrolü altında bulunduğunu, diğer davalı doktor ... tarafından da ultrasonografi incelemeleri yapıldığını, davalı doktor tarafından sorun olmadığının açıklanmasına ve son muayenede de sağlıklı bir çocuk olacağının kendilerine bildirilmesine karşın 15.4.2005 de gerçekleşen doğum sonrasında microsefali, microgzathi, kafa arka kemik düzlüğü, düşük kulak, yüksek damak, burun kökü basıklığı, böbrekte hipronefroz, ayaklarda neckerbettomfeet, beyincikte küçüklük ve sıvı geldiği vs. bulunduğunu ve halen hemşire gözetiminde bakıldığını, gelecekte umutları ve beklentilerinin kalmadığını ileri sürerek 25.000,00 TL maddi ve 50.000 TL manevi tazminat istemişlerdir.
 
 …
@@ -193,6 +215,8 @@ Somut olaya dönülecek olursa, davacı özlemin yaşına gözetilerek ve özell
 SONUÇ:Yukarıda birinci bentde açıklanan nedenle davalı ... lehine yönelik temyiz itirazlarının reddine, ikinci bentde açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/17440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779833900)
 
 Davacı, kolunda oluşan kızarıklık yüzünden davalı doktor ...’ün muayenehanesine giderek muayene olduğunu, davalı ...’nın verdiği ilaçları kullanmasına rağmen sonuç alamadığını ve bu nedenle davalı ...’nın kendisini görev yaptığı ...
 
@@ -211,6 +235,8 @@ Dava konusu olayda, kolundaki bir kızarıklıktan dolayı dermatoloji uzmanı o
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/2315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837583900)
 
 Davacı, 27.6.2000 tarihinde geçirdiği trafik kazası sonucu yaralandığını, olay günü götürüldüğü Numune Hastanesinde ön tedavisinin yapılarak taburcu edildiğini, 30.6.2000 günü ağrılarının çoğalması üzerine ambulansla davalı hastaneye götürüldüğünü, yapılan muayene sonunda ciddi bir sorun bulunmadığına dair rapor yazılarak eve gönderildiğini, ağrılarında bir azalma olmayınca 11.7.2000 günü tekrar davalı hastaneye gittiğini, yine muayene sonucu istirahat önerilerek eve gönderildiğini ancak ağrılar dayanılmaz hal alınca 4.8.2000 tarihinde başvurduğu SSK hastanesinde yapılan tetkikler sonucu sağ kalçada parçalı eklem kırığı teşhisi ile ameliyata alınarak platin takıldığını, davalı hastane ve doktorların zamanında gerekli tetkik tedaviyi başlatmayarak, yanlış teşhis koyarak tedavisinin gecikmesine neden olduklarını, 1,5 ay boyunca acılar içinde kaldığını, bu kadar süre ile iyileşmesinin ertelendiğini, maddi ve manevi zarara uğradığını ileri sürerek 10.000,00 YTL maddi, 15.000,00 YTL manevi tazminatın davalılardan tahsilini istemiştir.
 

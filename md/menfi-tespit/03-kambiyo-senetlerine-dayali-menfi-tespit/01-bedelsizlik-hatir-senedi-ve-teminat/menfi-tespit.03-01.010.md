@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168039600)
+
 Mahkemece; dava konusu genel kredi sözleşmesi kapsamında davacının kefaletine ilişkin yazı ve rakamların kendi el yazısı olmadığına dair iddiaya ilişkin toplanan bilgi, belgeler ve alınan bilirkişi raporu kapsamında sözleşme kapsamında kefilin, sorumlu olduğu azamî miktarın, kefalet tarihinin ve müteselsil ifadesinin kendi el yazısı olduğu anlaşılmakla kefaletin geçerli olduğu sonucuna varılarak davanın reddine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Ankara 11. Asliye Ticaret Mahkemesi'nin 23/09/2022 tarih , 2021/277 Esas 2022/65
 
 ## İstanbul BAM 44. HD 2025/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151723000)
+
 …
 
 : İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava bonoya dayalı, icra takibinden önce açılan menfi tespit davası olup, ilk derece mahkemesince davacı tarafın icra takibinin ve paranın tahsilinin önlenmesi yönünde ihtiyati tedbir talebinin reddine karar verilmiştir. Davaya konu senet fotokopisinin incelenmesinde; borçlu kısmında ... Pazarlama San. Ve Tic. Ltd. Şti. Kaşesi bulunan, lehtarı ... San. Tic. Aş.
@@ -46,6 +50,8 @@ Olan, 07/08/2024 keşide tarihi altında avalimdir yazısı ve imzası bulunan, 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin KABULÜ ile; 2-İstanbul 5. Asliye Ticaret Mahkemesi'nin 18/06/2025 tarih, 2025/220 E. 2025/396 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2025/822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143697100)
 
 Davalı tarafın cevap dilekçesi sunmadığı görülmüştür.
 
@@ -65,6 +71,8 @@ Davacının işin yapılarak teslim edildiği veya davalıdan hak edişin bulund
 
 ## İstanbul BAM 6. HD 2025/756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134569900)
+
 Kat 12 nolu dairenin davacı ...' a ait olacak şekilde kararlaştırıldığını, bu gayrimenkulün değerinin taraflar arasında 550.000 TL olarak belirtildiğini, ...' ın, diğerlerine nazaran daha değerli bir daire aldığı için oluşan fiyat farkının ortadan kalkması için müvekkili ...' a 50.000 TL bedel ödemeyi kabul ettiğini belirterek, davanın reddine karar verilmesini talep etmiştir.Davalı ... vekili cevap dilekçesinde, görevli mahkemenin Asliye Hukuk Mahkemesi olduğunu, dava konusu senedin verilme sebebinin, 22.12.2017 tarihli Sulh protokolünün düzenlenmesine neden olan, taraflarınca açılan Bakırköy 7. Asliye Hukuk Mahkemesi'nin 2017/476 Esas sayılı dosyasından kaynaklanan ecrimisil alacağından kaynaklandığını, bononun teminat senedi olmadığını, Bakırköy 7.
 Asliye Hukuk Mahkemesi'nin 2017/476 Esas sayılı dosyasından kaynaklı ecrimisil ve masraflar karşılığı olarak toplam 70.000 TL'nin müvekkiline ödenmesinin protokolün 9.maddesi ile kararlaştırıldığını, bu 70.000 TL'nin 36.500 TL'sini ...'ın ödemesi hususunda, yine protokolün 9. maddesi ile uzlaşıldığını, ancak ...' ın, aynı gün ödeme yapamayacağını söylediğini ve 01.03.2018 tarihli bonoyu imzalayarak müvekkiline verdiğini, kendisine ait daireyi sattığında müvekkiline ödeme yapacağını söyleyen davacının, müvekkilini oyaladığını ve huzurdaki davayı açtığını belirterek, davanın reddine karar verilmesini talep etmiştir.Davacı vekilince, davalı ...'ye açılan dava bakımından taraflar arasında sulh protokolü yapıldığından bahisle 28/09/2021 uyap tarihli feragat dilekçesi sunulmuştur.Mahkemece, "...dava konusu edilen miras paylaşma protokol yukarıda belirtildiği üzere tüm mirasçıların katılı ile yapılmadığından TMK'nun 676. Maddesi uyarınca geçersizdir. Ayrıca protokole konu taşınmazlar yönünden dava dışı ve murisin mirasçısı ...'ın tapu iptal tescil davası açması üzerine dava kabul edilerek miras hissesi oranında tapular iptal edilmiş ve ... üzerine tapuda tescil edilmiştir.
 Taraflar arasındaki protokol incelendiğinde ...'ın dava açması halinde dava konusu taşınmazlardaki taksim edilen payların miras hisseleri oranında verileceği de hüküm altına alınmıştır.
@@ -78,6 +86,8 @@ HÜKÜM:1-Davalı ... vekilinin istinaf başvurusunun esasa ilişkin sebepler in
 
 ## Tekirdağ BAM 4. HD 2025/753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169693600)
+
 Davacı vekili 26.05.2025 havale tarihli istinaf başvuru dilekçesinde özetle; ...İcra Dairesi'nin.... Esas sayılı dosyasındaki icra takibine konu her biri 175.000,00 TL değerindeki iki senedin, 01/10/2019 tarihli satış sözleşmesine bağlı teminat senedi olduğunu, sözleşmeden kısmen dönüldüğünü, devredilen taşınmaz bedelinin banka havalesiyle ödendiğini ve senetlerin güven ilişkisiyle geri alınmadığını, gerçek borç ilişkisi bulunmadığını, kardeş olan şirket yetkililerince senedin haksız takibe konulduğunu ve bu hususların dosyadaki satış sözleşmesi, tapu kayıtları ve ticaret sicil kayıtlarıyla desteklendiğini, her ne kadar İlk Derece Mahkemesi tarafından yazılı delil şartı gerekçesiyle davanın reddine karar verilmiş ise de, bu kararın usul ve yasaya aykırı olduğunu ileri sürerek istinaf incelemesi neticesinde kaldırılmasını talep etmiştir.
 
 …
@@ -89,6 +99,8 @@ Dava; taşınmaz satım sözleşmesi sebebiyle imzalanan bono nedeniyle borçlu 
 Menfi tespit davalarının bazı türlerinde, kural olarak ispat yükü davalı alacaklıya düşmekte ise de, bu kural mutlak nitelikte olmayıp, bir kambiyo senedinin teminat amacıyla verildiğinin ve bedelsiz kaldığının iddia edilmesi suretiyle açılan menfi tespit davasında ispat külfeti, değişen ispat yükü çerçevesinde davacı borçluya düşmektedir. Somut olayda da davacının iddiasını ileri sürüş biçimi dikkate alındığında üç aşamalı bir ispat yükü altında olduğunun kabulü gerekir. Davacı ilk olarak bononun teminat amacıyla verildiğini, bu teminatın sözleşmeye konu taşınmazları devretme vaadine karşılık olduğunu, sonrasında da bononun teminat amacının işlevsiz kaldığını yani bedelsiz kaldığını ispat yükü altındadır.
 
 ## İstanbul BAM 43. HD 2025/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153086400)
 
 Sanayi ve Ticaret A.Ş. olan şirketle davalı banka arasında 11.12.2014 tarihinde 300.000 TL limitli, 16.11.2015 tarihinde 500.000 TL limitli kredi sözleşmesi imzalandığı ve davacı ...'ın hissesini devrettiği dava dışı ...'un anılan sözleşmelere ilişkin kefaletnameyi aynı limitle müteselsil kefil sıfatıyla imzaladığı, davalı banka tarafından dava dışı ... Sanayi ve Ticaret A.Ş.'ne 02.05.2016 ve 09.05.2016 tarihlerinde iki ayrı kredili mevduat hesabı kredisi kullandırıldığı ve ayrıca 5350-9195740-351 numaralı hesaptan 26.05.2016-22.09.2016-05.10.2016 tarihlerinde çek karnesi tevdii edildiği görülmektedir. Kefalet sözleşmesi alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir. Kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir. Ayrıca kredi sözleşmeleri karşılıklı taahhütleri içerdiğinden kefil veya kefiller tek yanlı olarak bildirdikleri irade beyanı ile kefaletten vazgeçemez.Kefil olunan şirketin ortaklığından ayrılmak tek başına kefaleti son erdiren bir sebep olmayıp,bu şekilde bir bildirim, akdin diğer tarafınca açıkça kabul edilmedikçe sonuç doğurmaz.
 Kefiller kefalet limiti kapsamında asıl borçlunun borcundan ve ayrıca kendi temerrüdünün sonuçlarından sorumludur. Kefilin imzasını taşıyan bankacılık hizmetleri sözleşmesinden kaynaklanan borcun bir noktada ödenmiş olması kefilin, kefalet sorumluluğunu; daha sonra aynı sözleşmeye dayalı olarak kullandırılan krediler yönünden sona erdirmez. Ancak banka tarafından yeni bir sözleşme düzenlenerek kredi kullandırılması halinde şayet yeni sözleşmede ilk sözlemeye kefalet eden kefilin imzası bulunmaz ve ilk sözleşmede yeni imzalanan sözleşmeye atıfta bulunulmaz ise bu yeni kullandırılan krediden dolayı borcu ödenerek kapatılan ilk sözleşmeye kefalet eden kefilin sorumluluğundan söz edilemez.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu'nun 72. maddesi uyarınca dava konusu bononun dava dışı ... İnşaat Sanayi ve Ticaret Ltd.
@@ -102,6 +114,8 @@ Buna göre davacıların davalı bankaya borçlu olmadıkları ve takibe konu bo
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Temlik alan davalı ... A.Ş. vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139201700)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın Mersin 8. İcra müdürlüğü'ne sunmuş olduğu 08/03/2021 tarihli ... kurumsal şube adındaki bankadan aldığı teminat mektubu sahte bir belgedir...Mersin 8.İcra Müdürlüğü'nün 2021/1140 e.
 
@@ -142,6 +156,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İzmir BAM 11. HD 2025/658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143893100)
+
 Dava, bonoya dayalı takip dosyası kapsamında menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -154,6 +170,8 @@ dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı 
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151686400)
 
 İstinafa gelen uyuşmazlık temelde, satılanın ayıplı olup olmadığı noktasındadır.Taraflar arasında 26/04/2017 tarihli limonata ve karadut suyuna ilişkin fason imalat sözleşmesi imzalanmıştır.Davacı tarafından davalı muhatabına çekilen Beykoz ... Noterliğinin 25/08/2017 Tarih ve ... YN'lu ihtarnamesi ile, sözleşmeye aykırılıktan dolayı fason sözleşmesinin feshedildiği, vadesi gelmemiş çekler ile ödenen çek bedellerinin iade edilmesi ihbar ve ihtar edilmiştir.
 Davacı tarafından davalı lehine 20/06/2017 - 20/07/2017 - 20/08/2017 tarihlerinde 21.600,00'er TL bedelli çekler ile 30/08/2017 tarih ve 25.000,00 TL bedelli, 20/09/2017 tarih ve 21.600,00 TL bedelli, 30/09/2017 tarih ve 25.000,00 TL bedelli, 20/10/2017 tarih ve 21.600,00 TL bedelli çekler keşide edilmiştir.Davacı tarafça, ayıplı ürün teslim edilmesi nedeniyle sözleşmenin haklı nedenle feshedildiği, bu nedenle çeklerin bedelsiz kaldığı iddiası ile 30/08/2017, 20/09/2017, 30/09/2017 ve 20/10/2017 keşide tarihli çeklerin iade edilmesine karar verilmesi istemiyle eldeki dava açılmıştır.Bir davada olayları açıklamak, maddi vakıaları ileri sürüp kanıtlamak taraflara, hukuki nitelendirme ve uygulanacak kanun hükümlerini belirleme ise hakime aittir. Mahkeme tarafların hukuki nitelendirmeleriyle bağlı değildir. Davacı her ne kadar çeklerin iadesine karar verilmesini talep etmiş ise de, iade davası rıza dışında elden çıkan çekler için mümkün olup, bedelsizlik iddiasında iade davası açılması mümkün değildir.

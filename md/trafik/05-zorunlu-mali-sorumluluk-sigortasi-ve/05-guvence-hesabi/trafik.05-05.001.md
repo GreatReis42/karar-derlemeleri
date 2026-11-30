@@ -24,21 +24,31 @@ Hangi durumlarda Güvence Hesabına başvurulabileceği ... Yönetmeliğinin 9. 
 
 ## Yargıtay HGK 2024/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038531500)
+
 Kaza tarihi itibarı ile aracın zorunlu malî sorumluluk sigortası yaptırılmamış olması nedeniyle Sigortacılık Kanunu'nun 14 üncü maddesi gereği, zorunlu malî sorumluluk sigortasının kaza tarihindeki limitleri dâhilinde işletenin üçüncü kişilere karşı sorumluluğunu ... karşılayacaktır. Güvence Hesabının sorumluluğunun kapsamı ise 01.06.2015 yani trafik kazasından önce yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Malî Sorumluluk (Trafik) Sigortası Genel Şartları’na göre belirlenecektir.
 
 ## Yargıtay HGK 2021/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660636400)
 
 Tedavi giderleri kapsamında, sigorta şirketlerinin ve Güvence Hesabının, sürücünün ve işletenin, zorunlu olarak sigorta teminatına bağlanması nedeniyle yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenlemenin yürürlüğe girmesi ile sona erdirilmiş bulunmaktadır.
 
 ## Yargıtay HGK 2019/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520386400)
+
 Karayolları Trafik Kanunundaki mali mesuliyet sigortası yaptırmaya ilişkin zorunluluğa rağmen sigorta yapılmaması halinde; işletenin hukuki sorumluluğunu üzerine alan Güvence Hesabının yukarıda belirtildiği şekilde aktarım olması halinde sorumluluğu ortadan kalkacaktır. Ancak bu haktan zorunlu mali mesuliyet sigortasının yaptırmayan araç işleteni ve şoförünün yararlanamayacaktır.
 
 ## Yargıtay HGK 2015/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115137500)
+
 Açıklanan maddi ve hukuki olgular ışığında, davalı güvence hesabının, sigortalıya ödenen geçici iş göremezlik ödeneği yönünden, kusur karşılığı ile poliçe limiti kapsamında sorumluluğunun bulunduğu gözetilerek, mahkemece, yeniden yapılacak değerlendirme sonucuna göre karar verilmelidir.
 
 ## Yargıtay 4. HD 2021/9648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727786900)
 
 2918 Sayılı KTK’nin 91. maddesinde işletenlerin trafik sigortası yaptırmaları zorunlu kılınmış; 5684 Sayılı Kanunun 14. maddesi uyarınca; rizikonun meydana geldiği tarihte geçerli olan teminat tutarları dâhilinde sigortasını yaptırmamış olanların neden olduğu bedensel zararların zorunlu trafik sigortası için saptanan geçerli teminat miktarlarına kadar karşılanması amacıyla Türkiye Sigorta, Reasürans ve Emeklilik Şirketleri Birliği nezdinde Güvence Hesabının oluşturulacağı hüküm altına alınmıştır. 5684 Sayılı Kanunun 14. maddesinin 2. fıkrasında da; sigortalının tespit edilememesi durumunda kişiye gelen bedensel zararlar için Güvence Hesabının sorumlu olacağı düzenlenmiştir.
 

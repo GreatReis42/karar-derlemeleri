@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963402600)
+
 Asıl dava, İİK'nın 72. maddesi gereğince senetlerden dolayı borçlu olunmadığının tespiti ile ön ödeme tutarı olarak verilen ve davalı tarafça tahsil edilen 202.000,00 TL'nin davalılardan tahsili; birleştirilen dava ise icra takibinden sonra İİK'nın 72/3. maddesi gereğince menfi tespit taleplerine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda asıl ve birleşen davaların kısmen kabul- kısmen reddine karar verilmiş; bu karara karşı, davacı vekili ve davalı ... vekili tarafından, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı şirketin davalılardan ... Ltd şirketi ile ürün alımına ilişkin olarak ticari satım ilişkisinin mevcut olduğu, davalılar arasında yetkili satıcılık sözleşme ilişkisinin mevcut olduğu ve davalılar arasında başka mahkemelerde görülen ve sonuçlanan birden fazla hukuki uyuşmazlığın mevcudiyeti konularında herhangi bir ihtilaf mevcut değildir.Uyuşmazlık, davalılardan ...
 AŞ'nin senet bedellerinden sorumlu olup olmadığı, iyi niyet hamil olup olmadığı, mahkeme hükmünün usul ve yasaya uygun bulunup bulunmadığına ilişkindir.Dosya kapsamından, davalılar arasında 01.01.2001 tarihinde yetkili satıcılık sözleşmesinin akdedildiği, yetkili satıcının davalı ... Ltd şirketi olduğu, davalı ... Şirketi tarafından ürün satışlarının diğer davalı şirket olan ... Ltd şirketi ile gerçekleştirdiği, davacı şirketin davalılardan ... Ltd Şirketi ile ürün alım satımına ilişkin ticari ilişkisinin mevcut olduğu, bu ilişki kapsamında davacı şirket tarafından davalılardan ... Ltd şirketi adına değişik vadeli şekilde değişik tutarlarda senetlerin verildiği, söz konusu on adet toplam 235.000,00 TL tutarlı senetler nedeniyle davacı şirket tarafından asıl dava dosyasındaki davanın açılmış olduğu, senet vadelerinin 28.11.2017 tarihinden başlayarak 30.05.2018 tarihine kadar devam ettiği, asıl dava tarihinden sonra ise davacı ... ile birlikte davacı şirketin davalılardan ... AŞ'nin İstanbul .... İcra Müdürlüğünün ...
 
@@ -33,6 +35,8 @@ Esas sayılı dosyasında 02.07.2018 tarihinde toplam iki bono bedeli ve feriler
 HÜKÜM: Yukarıda açıklanan gerekçelerle; A-Davacı vekilinin istinaf başvurusu yönünden: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 44. HD 2023/1643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977320800)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davalı ... ve ...'e KARŞI AÇILAN DAVANIN KABULÜNE, 1-Davacının Bakırköy ... İcra Müdürlüğü'nün ...
 
@@ -51,6 +55,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun B
 
 ## İstanbul BAM 44. HD 2023/1622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975686800)
+
 Zira dava konusu çekin bedelsiz kaldığı ileri sürülen bölümü yönünden istirdat davasına dönüştüğü ve bu bedelin tahsili talep edildiği halde bu konuda hüküm kurulmadığı, gerekçe kısmında parantez içerisinde çekin bedelsiz kalan bölümünün istirdadının gerekeceği belirtilerek menfi tespit şeklinde hüküm kurulduğu, bu haliyle gerekçe ve hüküm kısmının çelişki oluşturduğu, ayrıca çekin tedavül gördüğü, ciro yoluyla ihbar olunanın hamil olduğu ve çeki ibraz ederek davalının kredi borcuna mahsup edilmek üzere tahsil ettiği, bu duruma göre TTK 686-687. maddeleri uyarınca bir değerlendirme yapılmadan, ihbar olunanın meşru hamil olup olmadığı, çeki tahsile hakkının olup olmadığı, diğer taraftan keşideci ile lehtar arasındaki şahsi defi olan bedelsizlik iddiasına göre tedavül gören çek nedeniyle keşidecinin hukuki durumunun temel ilişki ve kambiyo ilişkisi yönünden ayrı ayrı değerlendirilmesi ve kambiyo hukuku çerçevesinde çeki elinde bulunduranın keşideciye başvurması halinde çek nedeniyle borçlu olup olmadığı ve davalı ile aralarındaki ticari ilişkiden kaynaklı (temel ilişki sebebiyle) davalı şirkete borçlu olup olmadığının belirlenmesi gerektiği, hasıl olacak sonuca göre, menfi tespit
 talebi haklı ise davalı hakkında menfi tespit ile birlikte alacağın tahsili niteliğindeki istirdat istemi hakkında eda hükmü kurulması gerektiği halde eksik inceleme ve yasal olmayan gerekçeyle usule aykırı hüküm oluşturulmuştur. İhbar olunanın istinaf talebine gelince; yargılama sonunda hüküm davanın tarafları hakkında kurulur. İhbar oluna davanın taraflarına göre 3. Kişi konumundadır ve hakkında hüküm kurulmaz. Bir mahkeme hükmünü istinaf etme hakkı da davanın taraflarına ait olduğundan dava ihbar olunan kişinin istinaf hakkı bulunmamaktadır. Eldeki dosyada ... bankasının ihbar olunan sıfatı dışında başkaca bir sıfatı bulunmayıp, aleyhine hüküm de oluşturulmadığı ve bu nedenle hükmü istinaf etmekte hukuki yararı bulunmadığı anlaşılmakla istinaf hakkı bulunmayan ihbar olunanın istinaf dilekçesinin reddine karar verilmesi gerektiği , mahkemece bu konuda işlem yapılmadığı anlaşılmıştır.
 
@@ -59,6 +65,8 @@ talebi haklı ise davalı hakkında menfi tespit ile birlikte alacağın tahsili
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜ ile;2-Bakırköy 5. Asliye Ticaret Mahkemesi'nin 17/09/2018 tarih, 2016/549 E. 2018/1019 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-4-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 35. HD 2023/1565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927720900)
 
 Davalı:Senedin araç kiralama işi için verilmediğini, kıymetli evrakın illetten mücerret olup ispat yükünün davacıya ait olduğunu savunarak davanın reddini istemiştir.
 
@@ -72,6 +80,8 @@ H Ü K Ü M:Yukarıda açıklanan nedenlerle, Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 44. HD 2023/1497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975476000)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;Dava ve birleşen dava , İİK 72. Maddesi uyarınca icra takibinden sonra açılan menfi tespit ve yapılan ödemelerin istirdadı istemine ilişkindir. Davacı vekili, davacının ... ile birlikte geliştirdiği gıda takviyesi ürünlerini kurdukları ... Şti. nezdinde ürettiklerini bu ürünlerin ... Şti. tarafından ...Şti. 'ne satıldığını, bu şirket tarafından piyasaya verildiğini, çeşitli nedenlerle ürünlerin satışlarının düştüğünü, bu nedenle ... şirketinin ... ve ... şirketlerinden zararın karşılanması için 2014 yılı başında baskıyı arttırdığını, ... ve ... şirketlerinin hissedarlarını ve yakınlarına açık senetlere imza attırıldığını, bu kapsamda istemleri dışında davacı ve eşine istemleri dışında çok sayıda senet imzalatılmak zorunda bırakıldığını, senetlerin serbest irade ürünü olmayışı ve darba uğraması nedeniyle baskıyla imzalandığını, senetlerin bedelsiz olduğunu, Bakırköy ... İcra Müdürlüğü 'nün ...
 Esas sayılı takip dosyasından takibe konu senetlerin iptali ile müvekkilinden tahsil edilen 632.000,00 TL nakit ve altının davalıdan yasal faiziyle birlikte tahsiline karar verilmesini beyan etmiş, birleşen dosyada da aynı şekilde asıl davacının eşi olan birleşen davacının senetleri baskı ile imzalamak zorunda kaldığı ve senetlerin bedelsiz olduğu belirtilerek Ankara .... İcra Müdürlüğü 'nün ... Esas sayılı takip dosyasından senetlerin iptaline, borçlu olmadığının tespitine, yapılan ödeme ve taşınmaz devirleri nedeniyle istirdad karar verilmesini talep ve dava etmiştir. Asıl dava konusu Bakırköy .... İcra Müdürlüğü 'nün ... Esas sayılı takip dosyasında, alacaklının bir kısım davalılar murisi ..., borçlunun asıl davacı ... olduğu, takip dayanağı 10.04.2011 tanzim ve 30.01.2014 vade tarihli 3.000.000,00 TL bedelli ve 10.04..2011 tanzim ve 27.02.2014 vade tarihli 3.000.000,00 TL bedelli iki adet bonoya istinaden 19.03.2014 tarihinde kambiyo senetlerine özgü takip başlatıldığı , Birleşen dava konusu Ankara ... İcra Müdürlüğü 'nün ...
 
@@ -83,6 +93,8 @@ Esas sayılı takip dosyasında, alacaklının bir kısım davalılar murisi ...
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun Bakırköy 3. Asliye Ticaret Mahkemesi'nin 30/12/2021 tarih ve 2015/255 E. 2021/1249 K. sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940492700)
 
 Dava, çek nedeniyle borçlu olmadığının tespiti talebine ilişkindir.
 
@@ -101,6 +113,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 61
 
 ## İstanbul BAM 15. HD 2023/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977179400)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava; davacı aleyhine yapılan icra takibine konu alacaktan dolayı açılmış menfi tespit davası olup, mahkemece davalı ... Yatırımları AŞ aleyhine açılan davanın husumet yokluğu nedeniyle reddine, diğer davalı yönünden açılan davanın kabulüne dair verilen karara karşı davalı ... İnş. ve Tic. AŞ vekilince istinaf talebinde bulunulmuştur. Davacı vekili, müvekkili şirket ile ... San Ve Turizm Yatırımları AŞ arasında 10/11/2010 tarihli Ataşehir Batı Bölgesi 1. Kısım 4.Bölge Arsa Karşılığı Gelir Paylaşım İşi Projesinde yeralan D ve E blokun tüm elektrik ve elektronik işlerine ilişkin malzeme, işçilik, imalat ve montajına ilişkin sözleşme imzalandığını, sözleşmenin 9. maddesine göre 10/11/2010 düzenleme tarihli 170.000,00 TL bedelli teminat senedinin ... şirketine verildiğini, sözleşmede yer alan tüm hak, alacak ve yükümlülüklerin ... Yapı şirketinden diğer davalı ... Yatırımları şirketine devredildiğini ve 170.000,00 TL bedelli teminat senedinin de ... şirketine temlik edildiğini, ayrıca müvekkili ile davalılardan ... Yatırımları şirketi arasında 10/12/2011 tarihli, Ataşehir Batı Bölgesi 1. Kısım 4.
 Bölge arsa karşılığı gelir paylaşım işi projesinde yer alan B ve C bloğun tüm elektrik ve elektronik işlerine ait malzeme, işçilik, imalat ve montajına ilişkin sözleşme imzalandığını, sözleşmenin 9. maddesi uyarınca davalı ...
 
@@ -108,6 +122,8 @@ Yatırımları şirketine 09/02/2011 düzenleme tarihli 185.000,00 TL bedelli se
 Noterliğinin 25/02/2016 tarih ve ... yevmiye sayılı ihtarnamesi gönderilerek teminat senetlerinin iadesinin talep edildiğini, ancak iade edilmediğini, 17/04/2014 tarihli sözleşmenin (e) bendi 1. paragrafı gereği davalılardan ... Yatırımları şirketi sözleşme hükmünü ihlal ettiğinden ve müvekkilinin de garanti yükümlülüğü ortadan kalktığından her türlü tazminat ve fazlaya ilişkin hakları saklı kalmak kaydıyla sözleşmede yer alan dava konusu 170.000,00 TL ve 185.000,00 TL bedelli senetlerden dolayı davalı şirketlere borçlu olmadığının tespitine, senetlerin iptaline karar verilmesini talep ve dava etmiştir. Davalılar vekili, müvekkili şirketlerin, Ataşehir Batı Bölgesi 1.Kısım.4, Bölge Arsa Karşılığı Gelir Paylaşım işini (... Projesini) gerçekleştirdiklerini, iş kapsamında tüm elektrik tesisat işlerine ait malzeme ve işçiliğinin yapılması hususunda davacı şirketle her blok için ayrı ayrı sözleşme imzalandığını, davacı tarafça yüklenilen işin, sözleşmeye uygun şekilde tam ve ayıpsız şekilde tamamlanıp teslim edilmeden şantiye alanının terkedildiğini ve imalatların durdurulduğunu, bu nedenle davacı şirkete Kadıköy ...
 
 ## Adana BAM 9. HD 2023/1296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974622100)
 
 Davacılar vekili dava dilekçesi ile; müvekkilinin 12 şubesi ile ... Marketleri çalıştırdığını, davalı şirket ile 10 yıldır ticaret yaptığını, tüm borçlanmalarına yalnızca vadeli banka çeki vererek ödeme yaptığını, 2013 yılının ilk aylarında müvekkilinin davalı tedarikçi firma ... Paz.
 
@@ -130,6 +146,8 @@ Esas sayılı takip dosyasında yapılan 08.03.2013 tarihli haciz sırasında da
 Şti. hakkındaki menfi tespit davasının pasif husumet yokluğundan , istirdat davasının reddine karar verilmiş olmasının usul ve yasaya uygun olduğu, davacılar vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2023/1278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930119700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 09/02/2021 tarih ve 2019/882 Esas - 2021/99 Karar sayılı kararı ile; " Huzurdaki dava menfi tespit davasıdır. Uyuşmazlık davacılar ile davalı şirket arasında ticari ilişki olup olmadığı, sözleşme yükümlülüklerinin taraflarca ifa edilip edilmediği, dava konusu bononun bedelsiz kalıp kalmadığı, davalıların davalı şirkete borcunun bulunup bulunmadığı, ispat yükünün hangi tarafta olduğu hususlarına ilişkindir.
 

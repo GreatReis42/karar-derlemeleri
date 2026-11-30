@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142248600)
+
 Davacılar vekili, müvekkili ...'in eşi ve diğer müvekkillerinin annesi müteveffa Remziye'nin hamileliğinin son haftalarında yüksek ateş ve öksürük şikayeti ile Kızıltepe Devlet Hastanesine gittiğini ve 17 ila 20 Ocak 2013 tarihleri arasında yatarak tedavi gördüğünü ve kendi rızası ile taburcu olarak ayrıldığını, aynı gün şikayetleri hakkında bilgi sahibi olan davalı doktora göründüğünü, doğum için daha zaman olmasına ve ateş ile öksürüğünün olduğunu bildirmesine rağmen doktorun 21.01.2013 günü sezeryan ile doğumu gerçekleştirdiğini, Remziye’nin doğumdan sonraki gün solunum sıkıntısının arttığını ve nefes alamaz hale geldiğini, bunun üzerine ambulans uçakla Adana Çukurova Üniversitesi Tıp Fakültesi Balcalı Hastanesi Sağlık, Eğitim ve Araştırma Hastanesine kaldırıldığını, 17 gün yoğun bakımda kaldıktan sonra 16.02.2013 tarihinde vefat ettiğini, ölüm sebebinin kayıtlara ARDS, H1N1 enfeksiyonu ve sezaryen sonrası solunum sıkıntısı olarak geçtiğini, davalının müteveffanın ateş ve öksürük şikayetini ve yatarak tedavisinde çok miktarda ilaç ve serum aldığını bildiğini, davalı Hastanede yapılan tetkiklerde hastalığının tanısının konamadığını, hastane tetkiklerinin yanlış olduğunu, davalı
 doktorun bu şikayetleri basite aldığını, gerekli tetkikleri yaptırmadan riskli doğum yaptırdığını ve ölüme sebebiyet verdiğini, müvekkili Ayşenur’un annesini hiç göremediğini, diğer çocuklarının da en büyüğünün 8 yaşında olup anne şefkatinden mahrum kaldıklarını ileri sürerek müvekkillerinin her biri için 25.000,00 TL manevi tazminat ile 100,00 TL maddi tazminatın davalılardan müteselsilen ve müştereken tahsiline karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2025/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142226100)
+
 Davalı ... vekili; davacı ...'in "ROP" muayenelerinin zamanında yapıldığını, kendisinin herhangi bir kusuru bulunmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -53,6 +57,8 @@ olduğu, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122779000)
 
 Davalı ... vekili; müvekkilinin gerekli dikkat ve özeni göstererek her aşamada hasta yakınlarına bilgi verdiğini, davacıya yapılan işlemin başarılı olarak sonuçlanmasına rağmen bacaktaki doku kaybı nedeniyle hastanın durumu iyiye gitmediğini, meydana gelen sonuç yönünden müvekkilin kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -74,6 +80,8 @@ O halde Mahkemece tam teşekküllü ve daha davacının önce tedavi gördüğü
 
 ## Yargıtay 3. HD 2025/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142127700)
+
 Davacılar vekili; murisleri ...'in artan bel ve kalça ağrıları nedeniyle davalı ...
 
 …
@@ -90,6 +98,8 @@ Hükme esas alınan bilirkişi raporunda açıklandığı üzere, davacılar mur
 
 ## Yargıtay 6. HD 2025/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139032700)
+
 Davalılar vekili cevap dilekçesinde: söz konusu müdahaleden müvekkili şirketin mesul tutulmaması gerektiğini bu yönde husumetten reddini talep ettiklerini, esasa ilişkin olarak da yapılan tevdi ve müdahalelerin tıbbi gereklere uygun olduğunu, dava dilekçesinde anlatılan olay şeklinin tıbbi gerçeklikten uzak olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -103,6 +113,8 @@ sonuç ve komplikasyonların meydana gelebileceği bilgisinin detaylı şekilde 
 
 ## Yargıtay 4. HD 2024/5005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071232800)
+
 Davalı vekili cevap dilekçesinde; davalının olayda kusurunun bulunmadığını, ceza yargılaması ile idare mahkemesinde alınan raporların gerçeği yansıtmadığını, dava dışı hastanın ailesinin kusurlu olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -115,6 +127,8 @@ Dairenin 14.05.2019 tarihli ve 2016/10862 Esas, 2019/2811 Karar sayılı ilamıy
 Davacı vekilinin tüm temyiz itirazlarının reddiyle temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114483400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -136,6 +150,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 4. HD 2024/4095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112844900)
+
 Davalı ... vekili cevap dilekçesinde; olay günü anjio laboratuarında işlemci hemşire olarak çalıştığını, hasta ...'yu anjio işlemine hazırladığını, bu arada anjio cihazını kullanan ...’ın hastanın üzerini steril örtü ile örttüğünü, ameliyathane içerisinde belli bir görev paylaşımlarının olmaması nedeniyle teknisyenlerin de hasta hazırlamada yardımcı olduğunu, olay günü ...'ın temizlik görevlisi ...'tan oradaki kaba serum fizyolojik dökmesini istediğini, ...’un da döktüğünü, bu sırada kendisinin de hasta başında EKG elektrotlarını taktığını, davalı Dr. ...'un da anjioya başladığını, bu sırada sheath (kılıf) yerleştirdiğini, serum fizyolojik çekerek damara verdiğini, hastanın bağırdığını, bu işlem tekrarlanınca hastanın tekrar bağırdığını ve işlemin sonlandırıldığını, bu sırada kendisinin de kumanda odasında olduğunu, davalı doktor ...'un sıvıda bir problem olduğunu düşündüğünü, serum fizyolojiği kimin döktüğünü sorduğunu, hizmetli ...'un “Ben döktüm” dediğini, hizmetliden şişe istendiğinde alkol koktuğunun anlaşıldığını, kendisinin kardiyoloji bölümünde 17.10.2005 tarihinde göreve başladığını, göreve başladığında kendisine hangi işi yapacağı konusunda bir şey tebliğ edilmediğini,
 görev bölümü yapılmadığını, olay günü serum fizyolojik dökülmesi konusunda kendisinin bir talimatının olmadığını ve tarafına kusur atfedilemeyeceğini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -155,6 +171,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle taraf
 
 ## Yargıtay 3. HD 2024/4050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117379200)
+
 Davalı ... vekili; davacı ...'nun gebeliyle ilgili olarak diğer davalı hastaneye başvurduğunu, gebeliğin takibinin hastane çalışan müvekkili tarafından yapıldığını, 05.11.2015 tarihindeki kontrolde bebeğin kalp atışlarının olmaması sebebiyle davacı ...'nun ameliyata alındığını ve bebeğin ölü olarak anne karnından alınmak durumunda kalındığını, müvekkili hakkında yürütülen ceza yargılamasında müvekkilinin beraatine karar verildiğini savunarak davacı tarafça haksız ve mesnetsiz açılan davanın reddini istemiştir.
 
 …
@@ -167,6 +185,8 @@ Hükme esas alınan raporların taraf, mahkeme ve Yargıtay denetimine elverişl
 
 ## Yargıtay 3. HD 2024/4032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108966300)
+
 Davacılar vekili; davacılardan ...'ün 29 haftalık hamile iken 07.09.2014 tarihinde erken doğum yapması üzerine dünyaya gelen ...
 
 …
@@ -178,6 +198,8 @@ Somut uyuşmazlıkta dosya kapsamında yer alan raporlarda; küçük çocuğun t
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104987500)
 
 Davacı vekili; müvekkillerinin çocuğu olan ...'nın öksürük, hırıltı şikayetiyle davalı hastaneye başvurduğunu, gereken tedavinin geciktirildiğini, bu süreçte çocuğun karnının şişmeye devam ettiğini, daha sonra çocuğun Hatay Devlet Hastanesi'ne sevk edildiğini, burada yoğun bakıma alınan çocuğun bağırsak ve midesinin delindiğinin anlaşıldığını, çocuğa uygulanan tedavinin hatalı olduğunu, hastane ve hekim tarafından aydınlatılmış onam yükümlülüğünün de yerine getirilmediğini beyanla çocuğun kalıcı maluliyetinin belirlenerek maluliyet kaynaklı maddi zararının tespiti ve tazmini, tıbbi tedavi kaynaklı tedavi gideri ile yol ücretleri ile refakatçi zararının HMK 107 maddesi uyarınca belirlenerek avans faizi ile birlikte tahsilini talep etmiştir.
 
@@ -194,6 +216,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; bi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107659700)
 
 Davacı vekili; müvekkillerinin çocuğu olan davacı ...'ın 22.09.2013 tarihinde davalı şirkete ait Hastanede 28 haftalık ve 1.500 gr olarak dünyaya geldiğini, 80 gün küvezde kaldığını, 09.12.2013 tarihinde taburcu olurken ... bebeğin sağlıklı olduğu bilgisinin verildiğini ve bebeğin hastanede kaldığı süre boyunca herhangi bir şekilde göz muayenesinin yapılmadığını, 20.12.2013 tarihinde yapılan göz muayenesinde göz iltihabı teşhisi konularak evlerine gönderildiklerini, ... Üniversitesi Hastanesinin önerisi ile 25.12.2013 tarihinde ...
 
@@ -213,6 +237,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098888700)
+
 Davalılar vekili; dava süresinde açılmadığından zamanaşımı itirazı bulunduğunu, tedavinin tıbbın kurallarına uygun olduğunu, davacıdan alınan rızanın tıbbi açıdan yeterli olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -225,6 +251,8 @@ Davacının söz konusu rapora itirazı üzerine dosyaya kazandırılan 30.01.20
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125319900)
 
 1\.
 

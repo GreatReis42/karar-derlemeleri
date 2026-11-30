@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630878200)
+
 Diğer yandan, Mahkemece dava konusunun davacı banka tarafından üçüncü kişiye ödenen bedel olduğu dikkate alınarak, takip miktarının 235.187,36 TL olması, davalının alacağın tamamına itiraz etmesi ve itirazın iptali davasının da itirazın tamamen iptaline yönelik açılmasına rağmen davacının dava değerini sadece asıl alacak üzerinden gösterip eksik harç yatırmasının doğru olmaması nedeniyle, eksik harç tamamlatıldıktan sonra yargılamaya devam olunması gerektiği halde yukarıdaki şekilde yargılamaya devam edilerek hüküm verilmesi doğru görülmemiştir. (Yargıtay Hukuk Genel Kurulu'nun 2011/13-474 Esas, 2011/568 Karar sayılı ilamı ile Yargıtay 19. Hukuk Dairesinin 08.11.2018 tarih, 2018/166 Esas, 2018/5655 Karar sayılı ilamı) Sonuç itibariyle;
 Mahkemece yapılacak iş, dava konusunun davacı banka tarafından üçüncü kişiye ödenen bedel olduğu dikkate alınarak, takip miktarının 235.187,36 TL olması, davalının alacağın tamamına itiraz etmesi ve itirazın iptali davasının da itirazın tamamen iptaline yönelik açılması nedeniyle eksik harç tamamlatıldıktan sonra yargılamaya devam olunması, harç tamamlanmadığı taktirde taleple bağlı kalınması, gerektiğinde asıl alacak, ferileri ve masrafları yönünden dosyanın farklı bir bilirkişiye tevdi ile belirtilen hususlarda rapor aldırılması, yukarıda belirtilen çelişkilerin giderilerek hüküm kurulmasıdır.
 
@@ -29,6 +31,8 @@ Mahkemece yapılacak iş, dava konusunun davacı banka tarafından üçüncü ki
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul 2. Asliye Ticaret Mahkemesi'nin 18/04/2017 gün ve 2014/622 Esas, 2017/462 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578551400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 08/05/2018 tarih ve 2017/529 Esas - 2018/412 Karar sayılı kararında; "Somut olayda hukuki ihtilaf davacının " takibe konu ettiği " alacaktan davalı yanın sorumlu olup olmadığı noktasındadır. Davacı ile dava dışı kredi borçlusu ...A.Ş. arasında 2 ayrı genel kredi sözleşmesi imzalandığı tarafların sunduğu sözleşmelerden anlaşılmaktadır.
 
@@ -51,6 +55,8 @@ denildiğini,Ayrıca takip dayanağı hesap kat ihtarına karşı müvekkillerin
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488876600)
 
 Davacı vekili dava dilekçesi ile, davacının endüstriyel mutfak ekipmanları, endüstri el kağıt ürünleri ve sarf malzemeleri gibi ürünlerin tedarikini sağlayan, birçok firmaya satışını yapan firma olduğunu, davacının davalıya 15.07.2015 tarih ve ... numaralı ve 6.324,88-TL ve 31.07.2015 Tarih ... numaralı ve 21.113,67-TL bedelli faturalarla buzdolabı, bulaşık makinesi ve fatura da belirtilen ürünleri satıp teslim etmesine rağmen bedelinin ödenmediğini, işbu faturalar doğrultusunda davacının 27.438,55- TL. olan alacağı için İstanbul ...İcra Müdürlüğü’nün ...
 

@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/9204 K.
 
-Davalı vekili, müvekkilinin ,temlik edenden kilosu 0.65 TL'dan olmak %11 fire payı ile 219.293 kg limon aldığını, bundan kaynaklanan borcun bir kısmının temlik eden ...'ya bir kısmı ise satım konusu ürünlerin üreticisi dava dışı Osman Açıkel'in açtığı dava sonucu bu kişiye ödendiğini, sonrasında ... kötü niyetli bir şekilde ödenen mal bedelini ikinci kez tahsil amacıyla alacağını temlik ettiğini ve iş bu davanın açıldığını savunarak,davanın reddini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243908700)
+
+Davalı vekili, müvekkilinin ,temlik edenden kilosu 0.65 TL'dan olmak %11 fire payı ile 219.293 kg limon aldığını, bundan kaynaklanan borcun bir kısmının temlik eden ...'ya bir kısmı ise satım konusu ürünlerin üreticisi dava dışı ...'in açtığı dava sonucu bu kişiye ödendiğini, sonrasında ... kötü niyetli bir şekilde ödenen mal bedelini ikinci kez tahsil amacıyla alacağını temlik ettiğini ve iş bu davanın açıldığını savunarak,davanın reddini istemiştir.
 
 …
 
@@ -32,6 +34,8 @@ Davalı ile temlik eden dava dışı ...arasında limon alım satımına ilişki
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/3728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219359100)
 
 Davacı, kendisine ait taşınmazın trampa edilmesi için davalıdan aracılık faaliyetinde bulunmasını istediğini, bu amaçla imzalı boş kağıt verdiğini,davalının trampa edilecek taşınmazın, davalık olduğunu öğrenince; aracılık faaliyetinden kendiliğinden vazgeçtiğini, bu işlemler yapılırken araçta olduklarını ve kendisine ait başka tapularınında bulunduğunu, davalının kötü niyetli olarak bu tapu bilgilerini kullanarak imzalı boş kağıdı doldurduğunu, gerçekte dava konusu taşınmaza yönelik davalının herhangi bir aracılık faaliyetinin olmadığını, tellalık ücretine ilşkin icra takibinin haksız olduğundan bahisle yapılan takip yönünden borçlu olmadığının tespitine, karar verilmesini istemiştir.
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı-birleşen daval�
 
 ## Yargıtay 15. HD 2015/5689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125156900)
+
 Davacı yüklenici davasında, A.. M.. R..
 
 …
@@ -61,6 +67,8 @@ Yüklenici tarafından sözleşme dışı iş yapıldığının ve yapılan bu i
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca diğer temyiz itirazlarının kabulüyle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171920400)
 
 Davacı şirket, taraflar arasında imzalanan avukatlık ücret sözleşmesi gereğince, şirkete ait arsaların kamulaştırılması ve kamulaştırma bedellerinin alınması işleminin davalı avukat tarafından üstlenildiğini, kamulaştırma bedelinin %10'unun avukatlık ücreti olarak ödenmesi kararlaştırılarak, bu bedelin 30.000,00 TL'lik kısmının peşin ödendiğini, 60 iş günü olarak belirlenen sözleşme süresinin, 26.07.2010 tarihi itibari ile sona erdiğini, davalı avukatın sözleşme ile üstlendiği edimleri yerine getirmediğini, buna rağmen peşin ödenen 30.000,00 TL’yi iade etmediği gibi, tahsili için başlatılan icra takibine de itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve %40 icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -77,9 +85,13 @@ SONUÇ : Yukarda açıklanan nedenlerle, temyiz edilen hükmün, davacı yararı
 
 ## Yargıtay 17. HD 2014/5691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405690700)
+
 Somut olayda uyuşmazlık, davalının bağımsız bölüm maliki olduğu sitenin yönetimi ile davacı arasında binanın mantolama işlemi için eser sözleşmesi düzenlendiği, sözleşme gereğinin yerine getirilmesine ve diğer kat maliklerinin bedeli ödemelerine rağmen davalının sözleşme bedelini ödemediği iddiasıyla başlatılan ... takibine vaki itirazın iptali istemine ilişkindir. Borçlar Yasasının 355. maddesinde, istisna akdi bir tarafın iş sahibi, diğer tarafın yüklenici konumunda olduğu ve bedel karşılığında bir şeyin imalinin yapılmasının sağlandığı sözleşme olarak tanımlanmıştır. Buna göre dava, 818 sayılı BK'nın 355. maddesi, 6098 sayılı TBK'nın 470. maddesinde tanımlanan eser sözleşmesinden kaynaklanmakta olup, uyuşmazlığın 634 sayılı …
 
 ## Yargıtay 19. HD 2014/2675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470175600)
 
 Dava, taraflar arasındaki protokollere göre satış ve teslimi yapılan uçağın bedelinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -93,6 +105,8 @@ tarihinden itibaren 1.050,000 USD asıl alacağa 3095 sayılı Kanunu'nun 4/a ma
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2014/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102639400)
 
 Davacı, emlak komisyoncusu olduğunu, davalıya 17.12.2011'de Çankaya ilçesi Güvenevler mah. Güneş Sok. ... no.lu daireyi göstererek davalı ile tellaliye sözleşmesi imzaladıklarını, sözleşmenin 2 .maddesine göre “Müşteri bundan sonraki süreçte bizatihi kendisi, eşi, kardeşleri, çocukları veya anne babası adına.....her ne suretle olursa olsun emlakçıyı devre dışı bırakarak satın aldığı takdirde satış bedelinin %4+KDV'sini tellallık ücreti olarak ödeyecektir” hükmüne rağmen bu dairenin daha sonra davalının babası tarafından satın alınması nedeni ile sözleşmenin 2. maddesi gereği kazandıkları ücreti davalıdan talep ettiklerini, davalının ödeme yapmaması üzerine icra takibi başlattıklarını, davalının takibe haksız yere itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -111,11 +125,15 @@ SONUÇ: Yukarıda 1 no.lu bentte açıklanan nedenle davalının sair temyiz iti
 
 ## Yargıtay 3. HD 2012/22743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489084600)
+
 Davada, diş hekimi olan davacının, davalıların implant ve diş protezini yapmaları nedeniyle asıl davada davalı ... yönünden 12.800 TL, birleşen davada davalı ... için 2.150 TL olmak üzere toplam 14.950 TL bedelin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali talep edilmiştir.Mahkemece, bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.Davalılar vekilinin temyizi üzerine, Dairemizin 17.04.2012 tarih, 12/5106 E. - 2012/12050 K. sayılı ilamı ile onama kararı verilmiş ve bu karara karşı davalılar vekili tarafından karar düzeltme talebinde bulunulmuştur.Her ne kadar; Tababet ve Şuabatı Sanatlarının Tarzı İcrasına Dair Kanun'un 71.maddesinde “Tabipler, diş tabipleri, dişçiler ve ebeler hastalar arasında ücreti müdavattan dolayı vaki olacak ihtilafın mercii, bu ihtilafa mevzu teşkil eden meblağ miktarı ne olursa olsun Sulh Mahkemeleridir” hükmüne göre diş tedavisinden kaynaklanan ihtilafların çözüm yerinin Sulh Hukuk Mahkemeleri olduğu belirtilse de, davanın, 818 sayılı Borçlar Kanunun 355 vd. (6098 sayılı Türk Borçlar Kanununun 470 vd.) maddelerinde yer alan eser sözleşmesinden kaynaklandığı açıktır.
 
 Buna göre eser sözleşmesi, yüklecinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşmedir. Davacının, davalılarla yaptığı eser sözleşmesi gereğince 4 adet implant ve alt – üst çene tam protez yapması karşılığında toplam 14.950 TL'nin tahsili amacıyla başlattığı icra takibine vaki itirazın iptali talebinde bulunduğu anlaşılmaktadır.HUMK.nun 8.maddesi (HMK.nun 4.maddesi) gereğince, eser sözleşmesinden kaynaklanan davaların Sulh Hukuk Mahkemesinde görüleceğine dair açık hüküm bulunmamaktadır.Görev, kamu düzeni ile ilgili olup, yargılamanın her aşamasında re'sen dikkate alınmalıdır.Dava tarihi (08.01.2009) itibariyle davalı ... aleyhine açılan davanın miktar yönünden Asliye Hukuk Mahkemesinde görülmesi ve o mahkemede delillerin değerlendirilmesi gerekirken, Sulh Hukuk Mahkemesince verilen karara yönelik Dairemizce onama kararı verilmesi doğru görülmemiştir.Bu nedenle, davalı ... vekilinin karar düzeltme talebinin kabulü ile Dairemizin 17.04.2012 tarih, 2012/5106 E. - 2012/12050 K. sayılı onama kararının kaldırılarak, ... 4.Sulh Hukuk Mahkemesinin 20.12.2011 tarih, 2009/123 E. - 2011/1773 K.
 
 ## Yargıtay 13. HD 2012/13369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756283300)
 
 Davacı, davalıya ait evin satışı hususunda aralarında gayrimenkul aracılık sözleşmesi akdettiklerini, sözleşmenin 3. maddesindeki müşteri yükümlülüğü kısmındaki ceza-i şart maddesine aykırı olarak, davalının evini kendi bulduğu bir şahsa sattığını, kendisinin aracılık hizmetini bu tarihe kadar eksiksiz yerine getirdiğini, bu nedenle cezai şartın tahsili için davalı aleyhine icra takibi başlattığını, davalının itirazı üzerine takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına, %40'tan aşağı olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -129,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 17. HD 2012/11705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797504400)
+
 Dava, ayıplı servis hizmeti verilmesi (eser sözleşmesi ) işinden kaynaklanan tazminatın tahsili için yapılan takibe itirazın iptali istemine ilişkindir.
 
 …
@@ -136,6 +156,8 @@ Dava, ayıplı servis hizmeti verilmesi (eser sözleşmesi ) işinden kaynaklana
 Somut olayda, davacının evinde kurulan duşakabinin elektrik aksamının çalışmaması nedeniyle hatalı servis hizmeti verilmesi işinde ,hizmetten ziyade eser sözleşmesinin mevcut olduğu ve eser sözleşmesinin de genel hükümler ve Borçlar Yasasının 355. maddesinde düzenlendiği anlaşıldığından, 4077 Sayılı Kanunun 3/d maddesinde düzenlenen hizmet kavramı kapsamında bulunmayan uyuşmazlığa ilişkin itirazın iptali davasının genel mahkemelerde görülerek çözümlenmesi gerekmektedir.
 
 ## Yargıtay 13. HD 2011/15411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761501600)
 
 Davacı, 15.04.2003 tarihli Yapı Denetim Hizmet Sözleşmesi gereğince, davalıların arsası üzerinde inşa edilecek binanın denetiminin üstlenildiğini, kararlaştırılan ücretin ödenmediğini, başlatılan icra takibine davalıların haksız itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -153,6 +175,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itiraz
 
 ## Yargıtay 13. HD 2011/4814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756304600)
+
 Davacı, Yapı Denetim Hizmet Sözleşmesi gereğince, davalıların arsası üzerinde inşa edilecek binanın denetiminin üstlenildiğini, kararlaştırılan ücretin ödenmediğini, başlatılan icra takibine davalıların haksız itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -167,6 +191,8 @@ SONUÇ: Yukarıdaki bentlerde açıklanan nedenlerle kararın davacı yararına 
 
 ## Yargıtay 8. HD 2010/3422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541306700)
+
 Davacı vekili, davalılara ait 3352 ada 28 parsel sayılı taşınmazda bulunan 72/3840 arsa paylı, 4 nolu bağımsız bölümün, vekil edeni tarafından 20.10.2004 tarihli sözleşme uyarınca satın ve devralındığını, sözleşme gereğince belirlenen 55000 Euro olan satış bedelinin 46000 Euroluk kısmının vekil edenince ödendiğini, kalan 9000 Euro’luk borcun da ödenmek istenmesine rağmen taşınmazın değerinin artmış olduğu ileri sürülmek suretiyle davalılarca alınmadığını belirterek, dava konusu taşınmazın davalılar adına olan tapu kaydının iptali ile vekil edeni adına tesciline; tapu iptal ve tescil istemleri kabul edilmediği taktirde de, fazlaya ilişkin hakları saklı kalmak kaydıyla vekil edeni tarafından davalılara ödenen 46000 Euro satış bedelinin vekil edenine iadesini ve taşınmazın satın alınmasından sonra vekil edeni tarafından taşınmaza yapılan 4500 TL tutarındaki masrafın faizi ile davalılardan alınarak vekil edenine verilmesini istemiş ve tarafların kardeş olduklarını açıklamıştır.
 
 Davalılar vekili ise, tapulu taşınmazların tapu dışı satılması halinde, satışın iktisap sağlamayacağını, davacının sadece verdiğini geri isteyebileceğini, davanın dayanağını oluşturan satışa ilişkin sözleşmeden de anlaşılacağı üzere, 50000 Euro olan satış bedelinin 41000 Euroluk kısmının sözleşmede belirtildiği şekil ve şartta davacı tarafından ödendiğini ve ödenmeyen miktarın 9000 Euro olduğunu, bundan ayrı; dava konusu taşınmaza davacı tarafından 4500 TL tutarında masraf yapıldığına ilişkin iddianın da doğru bulunduğunu belirterek, bedele ilişkin isteğin 41000 Euroluk kısmı ile 4500 TL'lik masrafa ilişkin davayı kabul ettiklerini belirtmiş; davacının diğer isteklerinin ise yerinde olmadığını savunmuştur.
@@ -176,12 +202,14 @@ Davalılar vekili ise, tapulu taşınmazların tapu dışı satılması halinde,
 Davacı vekillerinin bedele ve birleşen davaya ilişkin temyiz itirazlarına gelince; Ekim 1940 tarih 10/77 sayılı Yargıtay İçtihadı Birleştirme kararına göre harici satışın hüküm ifade etmemesi halinde satış parasının istenebileceği açıktır. Zaten bu husus taraflar arasında uyuşmazlık konusu da değildir. Taraflar arasında düzenlenen ve dava konusu taşınmaza ait olan 20 Ekim 2004 tarihli sözleşme gereğince yapılan geçersiz satıştan kalan borç miktarının 9000 Euro olduğu yolunda da bir uyuşmazlık bulunmamaktadır. Bu durumda uyuşmazlık söz konusu sözleşme gereğince satış bedelinin ne olduğu, nasıl ödeneceği ve dolayısı ile ödenen miktarın 41000 Euromu yoksa 46000 Euromu olduğuna ilişkindir. Söz konusu sözleşme incelendiğinde satış için 55000 Euro bedel belirlendiği ve bu bedelin 30000 Euroluk kısmının davacıya ait aynı taşınmazda bulunan pay alacağına mahsup edileceği ve kalan 20000 Euronun 2005 yılının Temmuz ayına kadar satıcılara ödeneceğinin düzenlendiği ve temelde belirlenen 55000 Euro’luk bedelin 5000 Euroluk kısmının davacı bu taşınmazı üçüncü bir kişiye satıp devretmez ise istenmeyeceğinin kararlaştırıldığı anlaşılmaktadır.
 Dava konusu taşınmazın davacı ... tarafından üçüncü bir kişiye satılıp devredildiği iddia ve ispat edilmediğine göre, bu şart gerçekleşmeden istenmeyeceği kararlaştırılan 5000 Euronun asıl borcun 9000 Euroluk kalan kısmı ödenmeden ödendiği iddiasının gerçekle bağdaşmayacağı ve sözleşme hükümlerine aykırı tanık ifadelerine değer verilemeyeceği açıktır. Diğer bir anlatımla satış bedelinin esasında 50000 Euro ve kalan borç miktarının 9000 Euro olduğu şeklindeki taraf kabulleri dikkate alındığında, ödenen miktarın 41000 Euro olduğu yolundaki mahkeme değerlendirmesinde ve tapu iptal ve tescil, olmaz ise bedele ilişkin bulunan dava ile itirazın iptali davası arasında hukuki ve fiili irtibat bulunması nedeniyle her iki davanın birleştirilerek görülmesinde herhangi bir isabetsizlik bulunmamaktadır.
 
-Bundan ayrı, tapu iptal ve tescil, olmaz ise bedele ilişkin davanın konusunu oluşturan 4 nolu bağımsız bölüm ile birleşen itirazın iptaline ilişkin davanın takip nedeni olan 20 nolu bağımsız bölümün tarafların ortak miras bırakanlarından kalan 3352 ada 28 parselde bulunmaları, tarafların iddia ve savunmaları, davanın dayanağını oluşturan 20 Ekim 2004 tarihli sözleşme içeriği, 20 nolu bağımsız bölümün satışına ilişkin resmi senet ve davalıların 15.12.2009 günlü oturumda zapta geçen tamamlayıcı yeminleri dikkate alındığında, tarafların ortak miras bırakanından kalan 3352 ada 28 parselin mirasçılar adına intikalinden sonra üzerine bina yapıldığı, tarafların anlaşması sonucunda 4 nolu bağımsız bölümün davalılar ...ve ... adına, 20 nolu bağımsız bölümün ise davacı ... ile dava dışı Feride Kamaşak adına paylı mülkiyet şeklinde kaydedildiği, daha sonra davalılardan ...ve ...’nın kendilerine ait 4 nolu bağımsız bölümü davacı ...’ye, aynı taşınmaz üzerinde bulunan 20 nolu bağımsız bölümdeki pay alacağına mahsuben sattıkları, davacı ...’ye ait 20 nolu bağımsız bölümün satışı sonucunda payına düşen 28000 Euro nun bu nedenle kendisine verilmediği, 20 nolu bağımsız bölümün satış bedelinin 56000
-Euro ve davacı ...’ye düşen payın 28000 Euro olduğu yolunda taraflar arasında bir uyuşmazlık bulunmadığı, dolayısı ile davacı ...’nin yukarıda açıklanan hukuki ilişki nedeniyle kendisine verilmeyen satış bedeli için, diğer bir deyişle borçlu olmayan Nuh aleyhine başlattığı takipte haksız olduğu ve takip konusu alacağın likit bulunduğu anlaşıldığından, mahkemece birleşen itirazın iptali davasının reddine ve davacı ... aleyhine İİK’nun 67/2 maddesi uyarınca tazminata hükmedilmesinde de herhangi bir isabetsizlik bulunmamaktadır.
+Bundan ayrı, tapu iptal ve tescil, olmaz ise bedele ilişkin davanın konusunu oluşturan 4 nolu bağımsız bölüm ile birleşen itirazın iptaline ilişkin davanın takip nedeni olan 20 nolu bağımsız bölümün tarafların ortak miras bırakanlarından kalan 3352 ada 28 parselde bulunmaları, tarafların iddia ve savunmaları, davanın dayanağını oluşturan 20 Ekim 2004 tarihli sözleşme içeriği, 20 nolu bağımsız bölümün satışına ilişkin resmi senet ve davalıların 15.12.2009 günlü oturumda zapta geçen tamamlayıcı yeminleri dikkate alındığında, tarafların ortak miras bırakanından kalan 3352 ada 28 parselin mirasçılar adına intikalinden sonra üzerine bina yapıldığı, tarafların anlaşması sonucunda 4 nolu bağımsız bölümün davalılar ...ve ... adına, 20 nolu bağımsız bölümün ise davacı ... ile dava dışı ... adına paylı mülkiyet şeklinde kaydedildiği, daha sonra davalılardan ...ve ...’nın kendilerine ait 4 nolu bağımsız bölümü davacı ...’ye, aynı taşınmaz üzerinde bulunan 20 nolu bağımsız bölümdeki pay alacağına mahsuben sattıkları, davacı ...’ye ait 20 nolu bağımsız bölümün satışı sonucunda payına düşen 28000 Euro nun bu nedenle kendisine verilmediği, 20 nolu bağımsız bölümün satış bedelinin 56000 Euro ve
+davacı ...’ye düşen payın 28000 Euro olduğu yolunda taraflar arasında bir uyuşmazlık bulunmadığı, dolayısı ile davacı ...’nin yukarıda açıklanan hukuki ilişki nedeniyle kendisine verilmeyen satış bedeli için, diğer bir deyişle borçlu olmayan Nuh aleyhine başlattığı takipte haksız olduğu ve takip konusu alacağın likit bulunduğu anlaşıldığından, mahkemece birleşen itirazın iptali davasının reddine ve davacı ... aleyhine İİK’nun 67/2 maddesi uyarınca tazminata hükmedilmesinde de herhangi bir isabetsizlik bulunmamaktadır.
 
 Davacı vekillerinin tüm temyiz itirazlarının yukarıda açıklanan nedenlerle reddi ile usul ve yasaya uygun bulunan yerel mahkeme hükmünün ONANMASINA …
 
 ## Yargıtay 13. HD 2008/4876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835237300)
 
 Davacı, yapılan 8.7.2006 tarihli protokol ile sahibi bulunduğu 5 nolu parseldeki C blok alt kattaki dükkan hissesini 57.000 YTL'na davalıya sattığını, satış bedelinin 17.000 YTL'na Hundai araç teslim edildiğini, bakiye bedelin ne şekilde ödeneceğinin bu protokol ile kararlaştırıldığını, tapu devrinin ise daha öncesinde verildiğini protokolde belirlenen bakiye satış bedeli 35.000 YTL ile işlemiş faizinin ödenmediğini, yapılan takibe de haksız itiraz edildiğini ileri sürerek itirazın iptali ile %40 inkar tazminatına karar verilmesini istemiştir.
 

@@ -186,6 +186,8 @@ Diğer yandan, YHGK'nın 15.04.2015 tarih ve 2013/23-1758 E., 2015/1190 K. sayı
 
 ## Ankara BAM 22. HD 2026/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207846600)
+
 Davacı vekili Asliye Hukuk Mahkemesine hitaben düzenlediği dava dilekçesinde özetle; davalının müvekkilinin babası ... aleyhine icra takibi başlattığını, müvekkilinin babasının vefat etmesi üzerine müvekkilinin dosyaya mirasçı olarak eklenerek 29/03/2023 tarihli ödeme emrinin tebliğ edildiğini, ancak müvekkilinin bu tarihten önce 24/10/2022 tarihli mahkeme kararı ile süresinde mirası reddettiğini, borçtan sorumlu olmadığını ileri sürerek müvekkilinin takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -199,6 +201,8 @@ Asliye Hukuk Mahkemesinin 27/10/2023 Tarih, 2023/308 Esas, 2023/771 Sayılı Kar
 tarihli dilekçe ile görevsizlik kararı nedeniyle lehine vekalet ücreti verilmesi talebinde bulunmuşsa da, Yargıtay 11. HD'sinin 2023/1239 Esas, 2023/1935 Karar sayılı örnek ilamında da belirtildiği üzere 6100 Sayılı Kanunun 20.maddesi ve 331.maddesinin 2.fıkrası birlikte değerlendirildiğinde görevsizlik ya da yetkisizlik kararı üzerine dava dosyasının süresinde talepte bulunularak görevli ve yetkili mahkemeye gönderilmesi halinde bu görevsizlik ya da yetkisizlik kararı nedeniyle davalı lehine ayrıca vekalet ücretine hükmedilmesinin hatalı olduğu belirtilerek ilgili kararın Kanun Yararına bozulmasına karar verildiği, bu nedenle davalının görevsizlik kararı nedeniyle vekalet ücreti talebinin yerinde olmadığı gerekçesiyle davanın kabulü ile davacının takip nedeniyle davalıya borçlu olmadığının tespitine karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2026/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197933900)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "..Somut olayda çek bankaya ibraz edildiğidne karşılıksız çıktığından davacının yerleşim yeri olan mahkememiz yetkili hale gelmiştir. İtiraz edenin Yetki itirazlarına itibar edilmemiştir.
 

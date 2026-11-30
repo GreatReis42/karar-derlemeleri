@@ -143,7 +143,7 @@ Yapılan yargılama sonucunda ilk derece mahkemesince verilen karar, davacı kad
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523861100)
 
-Tüm dosya kapsamı ve toplanan delilerden; davacı-karşı davalı kadın tanıkları Leymune Başyazıcıoğlu, tanık Saniye Başyazıcıoğlu, tanık Hikmet Çetinkara ve tanık Meral Çetinkara’nın beyanlarından anlaşıldığı üzere düğün günü 50 adet 2,5’luk gremse altına tekabül eden ziynetlerin davalı-karşı davacı erkeğin annesine verildiği sabittir. Zira davalı-karşı davacı erkek tarafından dosyaya düğün günü erkeğin annesine bırakılan işbu 50 adet 2.5’luk gramse altının davacı-karşı davalı kadının uhdesinde kaldığına ya da davacı-karşı davalı kadına tekrardan iade edildiğine dair bir karşı delil de sunulamamıştır. O halde, ilk derece mahkemesince davacı-karşı davalı kadının davasının kısmen kabulüyle davalı-karşı davacı erkek tarafından kadından alınarak annesine verilerek geri iade edilmediği ispat olunan yalnızca düğün günü ve öncesinde takılan 50 adet 2,5'luk gremse altına tekabül eden ziynetlerin aynen veya bedelinin iadesine karar verilmesi gerekirken, davacı-karşı davalı kadının ziynet alacağı davasının tamamen reddine karar verilmesi usule ve kanuna aykırı olup, bozmayı gerektirmiştir.
+Tüm dosya kapsamı ve toplanan delilerden; davacı-karşı davalı kadın tanıkları ..., tanık ..., tanık ... ve tanık ...’nın beyanlarından anlaşıldığı üzere düğün günü 50 adet 2,5’luk gremse altına tekabül eden ziynetlerin davalı-karşı davacı erkeğin annesine verildiği sabittir. Zira davalı-karşı davacı erkek tarafından dosyaya düğün günü erkeğin annesine bırakılan işbu 50 adet 2.5’luk gramse altının davacı-karşı davalı kadının uhdesinde kaldığına ya da davacı-karşı davalı kadına tekrardan iade edildiğine dair bir karşı delil de sunulamamıştır. O halde, ilk derece mahkemesince davacı-karşı davalı kadının davasının kısmen kabulüyle davalı-karşı davacı erkek tarafından kadından alınarak annesine verilerek geri iade edilmediği ispat olunan yalnızca düğün günü ve öncesinde takılan 50 adet 2,5'luk gremse altına tekabül eden ziynetlerin aynen veya bedelinin iadesine karar verilmesi gerekirken, davacı-karşı davalı kadının ziynet alacağı davasının tamamen reddine karar verilmesi usule ve kanuna aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2019/3913 K.
 
@@ -240,7 +240,7 @@ Yapılan yargılama ve toplanan delillerden düğünde takılan takı parasını
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477766500)
 
-Buna göre dinlenen tanıkların beyanları birlikte değerlendirildiğinde, davacı kadının, dava konusu ettiği çeyiz ve ziynet eşyalarından tanık Cana Güven beyanına göre davacıda kaldığı anlaşılan “1 yün yatak, 12 adet yün yastık, 4 yün yorgan, 2 adet saray halı, sandık ve sandık içi, mutfak, çay kahve su takımı, porselenler ve setler, ütü ve masası” dışındaki eşya ve ziynetin davalılar tarafından alındığı yönündeki iddiasını ispat ettiği anlaşılmaktadır.
+Buna göre dinlenen tanıkların beyanları birlikte değerlendirildiğinde, davacı kadının, dava konusu ettiği çeyiz ve ziynet eşyalarından tanık ... beyanına göre davacıda kaldığı anlaşılan “1 yün yatak, 12 adet yün yastık, 4 yün yorgan, 2 adet saray halı, sandık ve sandık içi, mutfak, çay kahve su takımı, porselenler ve setler, ütü ve masası” dışındaki eşya ve ziynetin davalılar tarafından alındığı yönündeki iddiasını ispat ettiği anlaşılmaktadır.
 
 ## Yargıtay 2. HD 2019/181 K.
 

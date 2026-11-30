@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2013/5984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548208200)
+
 Davacı ... 'nun hamile olduğunu, 24.8.2007 tarihinde Özel bir hastaneye doğum sancılarının artması üzerine başvurduğunu ve aynı gün ikiz bebek dünyaya getirdiğini, bebeklerin prematüre olması ve bu hastanede yoğun bakım ünitesinin bulunmaması nedeniyle aynı gün Davalılardan... Hizmetleri AŞ'ye ait özel hastaneye sevk edildiğini, akabinde küveze alındıklarını, hatalı tedavi nedeniyle ikizlerden ...a'da % 100 körlük oluştuğunu, ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla 2.000 TL maddi ve 220.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini dilemişlerdir.
 
 Davalılar, davanın reddini talep etmişlerdir.
@@ -37,6 +39,8 @@ Bu durumda mahkemece, bu hususlar üzerinde durularak, özellikle ÇIKIŞ EPİKR
 SONUÇ; Yukarıda açıklanan nedenlerle, Davacıların karar düzeltme isteminin kabulü ile, Dairemizin 14.3.2012 gün ve 2011/18723 esas ve 2012/6289 sayılı onama kararının kaldırılmasına ve kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/4394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595781000)
 
 Davacı vekili, davalı şirkete kasko sigortalı olan müvekkiline ait aracın tek taraflı kazada hasarlandığını, ihbara rağmen davalının hasarı karşılamadığını, aracın çekici ile olay yerinden kaldırıldığını belirterek 177 TL çekici ücreti olmak üzere şimdilik 15.177 TL.nin ihbar tarihinin 15 gün sonrasından başlamak üzere avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Olayın sigortalının ihbar ettiği şekilde değil de sigortacının iddia ett
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Ankara BAM 26. HD 2026/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233140200)
 
 Davacılar vekili, dava dilekçesinde; 11.09.2013 tarihinde davalı sigorta şirketi tarafından Zorunlu Mali Mesuliyet Sigortası ile sigortalanan, davalı ...'in sürücü olduğu, davalı ...'in işleteni olduğu aracın, davacı küçük yaya ...'ye çarparak maluliyetine sebep olduğunu, maddi ve manevi zarar gördüklerini ve zararlarının giderilmediğini belirterek, davanın kabulü ile fazlaya ilişkin hakları saklı kalmak üzere şimdilik 50.000,00 TL maddi tazminatın davalılardan müştereken ve müteselsilen alınarak davacı ...'ye ödenmesini, ayrıca davacı ... için 50.000,00 TL, babası olan ... ve annesi ... için ayrı ayrı 30.000,00'er TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılar ... ve ...'den müştereken ve müteselsilen tahsilini istemiştir.
 
@@ -77,6 +83,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kara
 
 ## İstanbul BAM 13. HD 2026/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
+
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
 tarafından düzenlenen belgenin sahte olduğunu gösterdiği, Mahkemece, Yargıtay ve BAM kararları dikkate alınmadan karar verildiği ve verilen kararın hatalı olduğuna ilişkindir.
@@ -92,6 +100,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 madde
 
 ## İstanbul BAM 3. HD 2026/1157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204273900)
+
 Davalı vekili cevap dilekçesinde; Müvekkilinin yıllardır ... No:.../Edirne adresinde ikamet ettiğini, hayvancılık ile iştigal eden oğlu ...'nin her yıl Kurban Bayramlarında satışın yoğun olduğu yerlerde hayvanlarını satmak üzere geçici ahırlar kiraladığını, 2025 Kurban Bayramı öncesinde de aynı planla " Şahintepe Mah. ...
 
 …
@@ -106,6 +116,8 @@ Bu düşürülmüş ispat ölçüsü çerçevesinde, tam kanaat değil, kuvvetle
 
 ## İzmir BAM 11. HD 2026/997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213728200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece iddia, savunma, ATK raporu, bilirkişi raporu ve tüm dosya kapsamına göre, somut olayda davalının önünde seyir halinde olan otomobile tehlikeli şekilde yaklaşıp söz konusu otomobilin sol arka kısmına çarpmasıyla kazanın oluşumuna sebebiyet verdiği, bu hukuka aykırı fiil neticesinde bir zararın meydana geldiği ve zarar ile davalının hukuka aykırı fiili arasında uygun illiyet bağının bulunduğu, davacıların bedensel zararlarının tespiti amacıyla iş göremezlik durumlarını belirlemek için rapor alındığı, davacılardan ....'nin iş göremezlik oranının hesaplandığı, diğer davacının sürekli iş göremezlik durumunun olmadığı, alınan bu rapora dayalı olarak aktüerya hesap raporuyla tazminat miktarının hesaplandığı, alınan hesap raporunun TRH 2010 hesaplamalarına uygun olarak yapıldığı anlaşılmakla kusur durumu, davacıların iş göremezlik durumları, dikkate alınarak davanın kısmen kabulü ile; davacı ... yönünden 14.570,77-TL iş göremezlik tazminatının davalılardan alınarak davacı....'a verilmesine, hükmedilen bu tazminata davalı sigorta şirketi yönünden dava tarihinden itibaren, diğer davalılar yönünden ise kaza tarihi olan 07.11.2015 tarihinden
 itibaren yasal faiz işletilmesine, 6.000-TL manevi tazminatın davalılar ......
 
@@ -119,6 +131,8 @@ itibaren yasal faiz işletilmesine, 6.000-TL manevi tazminatın davalılar .....
 
 ## İzmir BAM 17. HD 2026/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205207200)
+
 4721 sayılı Türk Medeni Kanunu’nun (TMK) “ispat yükü” başlıklı 6. maddesinde; kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlü tutulmuştur. İspat yükünü düzenleyen 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (HMK) 190. maddesi “(1) İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. (2) Kanuni bir karineye dayanan taraf, sadece karinenin temelini oluşturan vakıaya ilişkin ispat yükü altındadır. Kanunda öngörülen istisnalar dışında, karşı taraf, kanuni karinenin aksini ispat edebilir” şeklindedir. Her somut olaydaki maddi vakıaya göre lehine hak çıkaran taraf ve ispat yükü şekilleneceğinden, maddî hukuk kuralına ilişkin bu vakıaların doğru ve net bir şekilde belirlenerek ortaya konulması gerekmektedir. Maddede aksine düzenleme olmadıkça ibaresi eklendiğinden, kanunda ispat yükü ile ilgili özel bir düzenlemeye yer verildiğinde, ispat yükü genel kurala göre değil de kanunda belirtilen özel düzenlemeye göre belirlenecektir.
 Kural olarak, bir vakıadan kendi lehine haklar çıkaran/iddia eden taraf, o vakıayı ispat etmeye mecburdur (TMK m. 6). İspat yüküne ilişkin bu genel kural, menfi tespit davaları için de geçerlidir. Yani, menfi tespit davalarında da tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, bu genel kural uygulanır. Bu davalarda da bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf o vakıayı ispat etmelidir. (Hukuk Genel Kurulu 2017/969 E. , 2021/866 K.)
 
@@ -127,6 +141,8 @@ Kural olarak, bir vakıadan kendi lehine haklar çıkaran/iddia eden taraf, o va
 Karşıyaka Asliye Ticaret Mahkemesinin 14/06/2022 tarih, 2021/239 Esas ve 2022/412 Karar sayılı hükmünün 6100 sayılı HMK’nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199146300)
 
 Davalı ... ... AŞ vekili cevap dilekçesinde özetle; ... şirketinin sorumluluğundan bahsedebilmek için öncelikle riskin ... şirketince teminat altına alınması gerektiğini, müvekkili şirket kayıtlarında yapılan incelemelerde hatalı uygulamayı yaptığı iddia edilen doktor ... hakkında herhangi bir tıbbi uygulamasına ilişkin poliçesi tespit edilemediğini, olay tarihinde teminat altına alan poliçeleri bulunmadığını, Adli Tıp Kurumundan rapor alınarak sonuca gidilmesi gerektiğini, izah olunan sebeple davanın reddini, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -148,6 +164,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İzmir BAM 4. HD 2025/2334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181868800)
+
 Davacılar vekili 25/06/2019 tarihli dilekçesi ile; davalı ....'in, İzmir 22. Asliye Ceza Mahkemesinde devam eden 2018/116 E. sayılı dosyaya ... plaka sayılı araca ilişkin .... Sigorta A.Ş. tarafından tanzim edilmiş poliçe örneğini sunmuş olması nedeniyle ...Sigorta A.Ş.'ye karşı dava açılmış olup,... plaka sayılı aracın sigorta poliçesini tanzim eden sigorta şirketinde hataya düşüldüğünü belirterek, HMK'nun 124/3. maddesi uyarınca düzenlemiş bulundukları ekte sunulu dava dilekçesinin ...
 
 …
@@ -164,6 +182,8 @@ Davalılar araç sürücüsü ve araç işleteni vekilinin tüm istinaf nedenler
 
 ## Konya BAM 3. HD 2025/2299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182903300)
+
 Davalı vekili sunmuş olduğu cevap dilekçesinde özetle; dava dilekçesinin içeriği 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 119.
 
 …
@@ -171,6 +191,8 @@ Davalı vekili sunmuş olduğu cevap dilekçesinde özetle; dava dilekçesinin i
 Bu itibarla davacı tarafından ileri sürülen, ülkemizdeki belirli dönemlerde mevcut olan ekonomik olumsuzluklardan enflasyon, yüksek faiz, para değerindeki düşüş gibi olgulara dayalı aşkın (munzam) zarar talebi, zarar olgusunun delili olarak kabul edilemez. Zira ülkemizdeki belirli dönemlerde var olan ekonomik koşullardaki olumsuzluklar nedeniyle paranın satın alma gücünde meydana gelen azalma, tek başına davacının temerrüt faizi dışında bir zararının varlığının ispatı değildir. Dolayısıyla ekonomik şartlar sebebiyle ortaya çıkan yüksek enflasyon, döviz kurlarındaki dalgalanma, serbest piyasadaki faiz oranlarının yüksek oluşu, paranın satın alma gücünde meydana gelen azalma gibi olumsuzluklar, bir karine olarak kabul edilip davacıyı, kendi somut durumuna özgü vakıalarla oluştuğu iddia olunan zararı ispat yükümlülüğünden kurtarmayacağı gibi davacıya bu yönde herhangi bir ispat kolaylığı da sağlamaz.
 
 ## Konya BAM 3. HD 2025/2048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182917900)
 
 Davalı vekili sunmuş olduğu cevap dilekçesinde özetle; dava dilekçesinin içeriği 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 119.
 

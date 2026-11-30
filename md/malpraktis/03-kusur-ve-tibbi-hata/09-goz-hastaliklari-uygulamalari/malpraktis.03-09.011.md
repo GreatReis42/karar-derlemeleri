@@ -22,15 +22,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2016/10932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328456200)
+
 Davalılar, ameliyatın genel anestezi uygulanarak yapıldığını, operasyon süresinin uzamadığını, davacıya uygulanan tedavide kusur ve özensizlik bulunmadığını, olası komplikasyonların da davacıya anlatıldığını iddia ederek, istemin reddi gerektiğini savunmuşlardır.
 
 Mahkemece, istemin reddine karar verilmiştir.
 
-Dosya içeriğinden, mahkeme kararına esas alınan Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulu raporunda, göz hastalıkları uzmanı bulunmadığından Kurumda görevli uzman doktor Nergis Nebi Baran'ın heyete dahil edilmesi ile değerlendirme yapılıp düzenlendiğinin belirtildiği, anılan doktorun uzmanlık alanının belirtilmediği gibi imzasının da raporda yer almadığı anlaşıldığına göre, dosyanın uzman göz hekiminin de içinde yer aldığı üniversite öğretim üyelerinden oluşturulan bilirkişi heyetine tevdii ile gözde meydana gelen hasar nedeniyle davalılara atfı kabil kusur bulunup bulunmadığının belirlenmesi ve sonucuna göre karar verilmesi gerekir. Mahkemece açıklanan yönler gözetilmeyerek eksik inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+Dosya içeriğinden, mahkeme kararına esas alınan Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulu raporunda, göz hastalıkları uzmanı bulunmadığından Kurumda görevli uzman doktor ...'ın heyete dahil edilmesi ile değerlendirme yapılıp düzenlendiğinin belirtildiği, anılan doktorun uzmanlık alanının belirtilmediği gibi imzasının da raporda yer almadığı anlaşıldığına göre, dosyanın uzman göz hekiminin de içinde yer aldığı üniversite öğretim üyelerinden oluşturulan bilirkişi heyetine tevdii ile gözde meydana gelen hasar nedeniyle davalılara atfı kabil kusur bulunup bulunmadığının belirlenmesi ve sonucuna göre karar verilmesi gerekir. Mahkemece açıklanan yönler gözetilmeyerek eksik inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213805000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin arkadaşının estetik ameliyatı sonrasında kendisini ziyarete gittiğini ve davalı doktor ile tanıştığını, doktorun telkinleri ile ameliyata teşvik eden konuşmaları sebebiyle müvekkilinin karın germe ameliyatı yaptırmaya karar verdiğini ve davalı doktorun tavsiyesi ile diğer davalı Nişantaşı Hospital'e başvurarak davalı doktor başkanlığında karın bölgesinde estetik ameliyatı yaptırmak istediğini, söz konusu karın germe ameliyatı için davalıların ameliyat öncesi gereken tetkikleri yaptığını ve bu sonuçlara göre müvekkilin ameliyata girmesinde hiçbir sakınca olmadığına kanaat getirilerek 16/03/2012 tarihinde ameliyat yapıldığını, müvekkilinin ameliyattan sonra nefes darlığı, kalp sıkışması, üşüme titreme ve baygınlık geçirmesi üzerine müvekkile müdahalede bulunularak ilerleyen aşamada müvekkiline büyük tüplerle kan verildiğini, tansiyonun tehlike sınırlarına dayandığı, kritik aşama nedeniyle müvekkilinin yeniden acilen ameliyata alındığını, estetik operasyonun dışında gerçekleşen bu beklenmedik ameliyatın saatlerce sürdüğünü ve müvekkilinin de bu durum nedeniyle ölümle burun buruna geldiğini, 2 ay …
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2016/4678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219412200)
+
 Davacı, davalı hastanede diğer davalı doktor eliyle bel fıtığı ameliyatı olduğunu, ameliyat sonrasında bacaklarının felç kaldığını, doktor hatası nedeniyle uğradığı bu zarardan davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi, 70.000,00TL manevi tazminatın davalılardan faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalılar davanın reddini dilemişlerdir.
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 12.10.2015 tarih, 2015/28051
 
 ## Yargıtay 13. HD 2016/2274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222519100)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 …
@@ -83,6 +91,8 @@ Mahkemece, olayın oluş şekli ve kusur durumları dikkate alındığında takd
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar ..., ... ve ...'nin tüm, davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/1806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238223700)
 
 Davacı, davalı ...'ün diğer davalı hastanede göz doktoru olduğunu, göz torbalarında kızarıklık, sarkıklık ve göz içerisinde kızarıklık buna bağlı kaşıntı şikayetiyle davalı doktora muayene olduğunu,alerjisi olduğunu ifade etmesine rağmen göz kuruluğu teşhisi ile kendisine cortimycine göz pomadı isimli ilacı yazdığını, ilk kullanımdan 10 dakika sonra gözlerin baskı ile çıkmasına benzer bir durumla göz diplerinde ağrılar ve yanma başladığını, göz çevresinde morluklar oluştuğunu, tekrar muayene olduğunda cilt hastalıkları uzmanına gitmesi geretiğinin söylendiğini, başka bir sağlık merkezinde muayene olduğunda kirpik dibi iltihabı olduğunun belirlendiğini verilen ilacın deri inçelmesine neden olduğunun söylendiğini ,davalı doktorun dikkatsiz ve özensiz tedavisi sonucunda yüzünde deri yanıkları ve buna bağlı olarak da göz cevresinde morarmaların deri incelmesinin meydana geldiğini, davalıların gerekli dikkat ve ihtimamı göstermeyerek, kusurlu davrandığını, diğer davalı Hastanenin de, istihdam eden sıfatıyla sorumlu olduğunu, manevi yönden çöküntüye uğrayıp, ruhsal bütünlüğünün ağır şekilde ihlale uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000 TL manevi,
 1000 TL maddi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişdir.
@@ -98,6 +108,8 @@ Dava, davacının davalı doktora göz torbalarında kızarıklık, sarkıklık 
 SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/21059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474952000)
 
 Davacı, davalı doktor ... tarafından yapılan muayene sonucu fıtık ameliyatı yaptığını, ameliyat sonrasında sağ testisi ve baldırında oluşan şiddetli ağrı nedeniyle davalıya başvurduğunu, kullanılan ilaçlara rağmen bu durumun geçmediğini, sonrasında üroloji doktoru olan diğer davalıya yönlendirildiğini, bu doktor tarafından yumurtalıkta biriken suyun alınması amacıyla ameliyat olduğunu,bu ameliyata rağmen ağrısının devam ettiğini, sonrasında testiste biriken kan nedeniyle çürüme olduğu ve alınacağının söylenmesi üzerine davalılara güvenmeyerek bir başka hastanede ameliyat olduğunu ve testisinin alındığını, iş gücü ve cinsel yaşamının sekteye uğradığını ileri sürerek; şimdilik 5.000 TL maddi ve 50.000 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -119,6 +131,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının tüm, davacı
 
 ## Yargıtay 4. HD 2015/12587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118694200)
+
 Davalı; davanın idari yargıda kuruma karşı açılması ve davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, Adli Tıp Kurumu raporu esas alınarak davalı doktora atfı kabil bir kusur bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -128,6 +142,8 @@ Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişile
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2015/11547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138290900)
 
 Davacı, 30/01/2007 tarihinde sol gözüne, davalı T.C. Trakya Üniversitesi Hastanesi'nde görevli olan davalı doktor M.. A.. tarafından katarakt ameliyatı yapıldığını, ameliyattan bir süre sonra az görme şikayeti ile aynı üniversiteye tekrar başvurduğunu ve davalı doktor H..
 
@@ -147,6 +163,8 @@ SONUÇ; Temyiz edilen kararın, yukarıda (1) numaralı bentte gösterilen neden
 
 ## Yargıtay 4. HD 2015/10800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136054900)
+
 Davacı, davalıların kendisini birlikte dövdüklerini, yaralandığını, yaralanması nedeniyle fındıklarını toplayamadığını, işçi tutup para ödemek zorunda kaldığını belirterek, olay nedeniyle uğradığı maddi ve manevi zararların ödetilmesini istemiştir.
 
 Davalılar, davanın reddini savunmuşlardır …
@@ -158,6 +176,8 @@ Dosya arasında bulunan Hendek Sulh Ceza Mahkesi dosyası içeriğinden davalın
 SONUÇ Temyiz olunan kararın, yukarıda 2 no'lu bentte gösterilen nedenlerle davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/10393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173593700)
 
 Davacılar, çocukları ..'ın davalıya ait ...Çocuk Evinde davalının bakım ve gözetiminde iken parmağının sıkışarak koptuğunu, davalının gereken dikkat ve özeni göstermemesi nedeniyle 4 yaşındaki.... ve kendilerinin büyük acılar çektiğini ileri sürerek her bir davacı için 10.000,00-TL olmak üzere toplam 30.000,00-TL manevi tazminatın, olay tarihinden itibaren işleyen faiziyle birlikte davalıdan tahsiline karar verilmesini istemişlerdir.
 
@@ -174,6 +194,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 3. HD 2015/5441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140107700)
+
 Davacı vekili dilekçesinde, müvekkili olan davacıya davalı doktor tarafından göğüs ve burun estetiği ameliyatları yapıldığını, ancak davalının vaat ettiği görünümden çok kötü bir sonuç meydana geldiğini, davacının manken ajansına bağlı olarak çalıştığını, bu yeni görünüm nedeni ile iş kaybına uğradığını beyan ederek, davalıya ödenen operasyon ücreti olan 7.500 TL maddi tazminat, 50.000 TL manevi tazminatın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında davasını ıslah ederek, iş kaybı nedeni ile uğradığı 50.000TL zararının da maddi tazminat kapsamında karşılanmasına karar verilmesini talep etmiştir.
 
 Davalı savunmasında; davanın zamanaşımına uğradığını, yapılan operasyonların usulüne uygun olduğunu, ancak davacının oluşan sonuçtan bir türlü tatmin olmaması nedeni ile bu davayı açtığını, davacıdan toplam 6.500 TL alınmış olup, bunun sadece 2.000 TL'nin kendisi tarafından alındığını, geri kalan bedelin botoks işlemi, ameliyat ücreti gibi giderlere kullanıldığını beyan ederek, davanın reddine karar verilmesini talep ve dava etmiştir.
@@ -189,6 +211,8 @@ Dosyada mevcut Adli Tıp Kurumunun raporunun incelenmesinden; "Burun operasyonu 
 SONUÇ: Yukarıda 1.bendde açıklanan nedenle davalının sair karar düzeltme talebinin reddine, 2.bendde açıklanan nedenlerle davalının karar düzeltme isteminin kabulü ile hükmün davalı lehine de değişik gerekçe ile BOZULMASINA ve peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine …
 
 ## Yargıtay 13. HD 2015/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170715000)
 
 Davacı, 16.08.2005 tarihinde şiddetli bel ve sırt ağrısı şikayetiyle davalı ...ne başvurduğunu, bel fıtığı teşhisiyle davalı doktor ... tarafından ameliyat edildiğini, 17.08.2005 tarihinde taburcu olduğunu, taburcu olduğu günün gecesi yüksek ateş ve ağrı nedeniyle tekrar davalı hastaneye başvurduğunu, ilaç tedavisine rağmen şikayetleri geçmeyince .....ne müracaat ettiğini, yapılan kontrollerde ve çekilen .... sonucunda operasyon bölgesinde hematom saptandığını, bu nedenle 20.08.2008 tarihinde ikinci kez operasyon yapıldığını ancak aynı şikayetlerin tekrar başlaması nedeniyle ...ne başvurduğunu, yapılan tahliller sonucunda sinir uçlarında operasyona bağlı enfeksiyon geliştiği sonucuna varıldığını, orada da 3. bir ameliyata alındığını, davalı hastanede doktorlar ve teknik ekip tarafından gerekli özen gösterilmediğinden enfeksiyon kaptığını, tarifi imkansız ağrılar çektiğini ve 25 gün içinde iki kez operasyon geçirdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 1.000-TL maddi tazminat ve 100.000-TL manevi tazminat olmak üzere toplam 101.000-TL tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -207,6 +231,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 13. HD 2014/22861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103072600)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -224,6 +250,8 @@ Apgarı 9-10 olan canlı bir erkek bebek Dr. C.. A.., Dr. A.. N.. tarafından do
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/18813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103044900)
 
 Davacı, İsviçre'de işçi olarak çalışmakta iken askerlik yoklaması için Adana Askeri hastanesine müracaat ettiğini, 3.1.2001 tarihli raporda sağ dirsek radio ulner synostoz tanısı konarak askerliğe elverişli raporu verildiğini, ancak bu sakatlığın tamamen giderilmesi için davalı hastaneye müracaat ettiğini , davalı doktorun hiç bir araz kalmadan lokal ameliyatla sağlam bir dirsek haline getireceğini bildirip 7.1.2002 tarihinde ameliyat edilip taburcu edildiğini, üç gün sonra rahatsızlanınca tekrar ameliyat edilip 20.1.2002 tarihinde taburcu edildiğini, askerlik işlemleri için Zürih Başkonsolosluğuna müracaatında 14.5.2003 tarihinde işlem gören belgede askerliğe elverişli olmadığının tesbit edildiğini, İsviçre yetkili makamlarınca emekliye ayrıldığını bildiren 3.12.2003 tarihli yazısında, malullük derecesinin % 91 ve 1 yıllık gelir kaybının 51.83 SFR olduğunun bildirildiği böylece 24 yıllık bakiye çalışma süresi için en az 1.320.000 TL. kazancından yoksun kaldığını ileri sürerek, fazla hakları saklı kalarak 25.000 TL. maddi ve 25.000 TL. manevi tazminatın dava tarihinden yasal faizi ile ödetilmesini istemiş, ıslah ile talebini artırmıştır.
 

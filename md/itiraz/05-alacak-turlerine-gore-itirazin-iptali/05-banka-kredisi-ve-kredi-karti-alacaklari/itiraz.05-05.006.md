@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17252100)
+
 Davacı vekili, davalı hakkında kredi kartı borcunun tahsili amacıyla Sorgun İcra Müdürlüğü'nün 2009/2231 esas sayılı dosyasında icra takibi yaptıklarını, davalının yasal süresi içerisinde borca itiraz ederek takibi durdurduğunu, davalının itirazının tamamen yersiz ve haksız olduğunu belirterek icra dosyasındaki davalının itirazının iptaline, takibin devamına ve %40 tazminata karar verilmesini talep etmiştir.
 
 Davalı duruşmada, icra dosyasına yapmış olduğu itirazlarını aynen tekrar ettiğini, takibe konu kredi sözleşmesi altındaki imzanın kendisine ait olmadığını bildirerek davanın reddini savunmuştur.
@@ -36,6 +38,8 @@ S o n u ç: Yukarıda açıklanan nedenlerle hükmün davalı yararına (BOZULMA
 
 ## Yargıtay 19. HD 2011/3112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811058300)
+
 Davacı vekili, Orta ve Uzun Vadeli Krediler İkraz Sözleşmesinden kaynaklanan alacaklarının tahsili için giriştikleri icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalı vekili cevabında, müvekkilinin 20.3.1997 tarihli kredi sözleşmesini kefil sıfatıyla imzaladığını, müvekkilinin toplam borcunun 2.816.252.979 TL olup borcunu Bakırköy 4. İcra Müdürlüğünün 2006/8643 esas sayılı dosyası ile hakkında girişilen icra takibi sonucu ödediğini, aynı alacak nedeniyle mükerrer takip yapıldığını, müvekkilinin borcu bulunmadığını, müvekkilinin temerrüde düşürülmediğini savunarak davanın reddi ile lehlerine tazminata karar verilmesini istemiştir.
@@ -47,6 +51,8 @@ Dava kredi sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra
 SONUÇ: Yukarıda açıklanan nedenlerle kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/3094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752072800)
 
 Davacı, davalının, dava dışı kredi kartı borçlusu ... ...'un kefili olduğunu, adı geçen borçlunun kredi kartı borcunu ödemeden vefat ettiğini, davalının kredi kartı borcu nedeni ile aleyhine girişilen icra takibine haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini istemiştir.
 
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün davacı yarar�
 
 ## Yargıtay 19. HD 2010/8439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817126100)
+
 Birleştirilen itirazın iptali davası yönünden taraflar arasında düzenlenen sözleşme hükümleri çerçevesinde banka kayıtları üzerinde uzman bir bilirkişiye inceleme yaptırılarak kefilin sorumluluğunun kefalet limiti ve kendi temerrüdünün hukuki sonuçlarıyla sınırlı olduğu gözetilerek ayrıntılı ve Yargıtay denetimine elverişli rapor alınıp tüm delillerle birlikte değerlendirilerek uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir” denilmiştir.
 
 Mahkemelerin görevi kamu düzenine ilişkin olup resen gözetilerek dikkate alınır. 5464 Sayılı Yasadaki düzenlemeye göre kredi kartı hamili veya kredi kartına kefalet eden tarafından açılan davaların Tüketici Mahkemesinde görüleceği, banka tarafından açılan davanın ise genel yetkili mahkemelerde görülmesi öngörülmüştür. Hal böyle olunca kefil tarafından açılan menfi tespit davasının Tüketici Mahkemesinde banka tarafından açılan itirazın iptali davasının tefrik edilerek genel mahkemede görülmesi gerekirken, mahkemece yazılı şekilde itirazın iptali davasının Tüketici Mahkemesi sıfatıyla sonuçlandırılması doğru görülmemiştir.
@@ -72,6 +80,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı-birleştirilen davac�
 
 ## Yargıtay 19. HD 2010/5362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820118100)
+
 Mahkemece, benimsenen bilirkişi raporu doğrultusunda, kredi kartı üyelik sözleşmesindeki imzanın davalı eli ürünü olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
 İİK.nun 67.maddesine göre itirazın iptali davasının alacaklı aleyhine sonuçlanması halinde, borçlu lehine tazminata hükmedilebilmesi için davacının icra takibinde haksız ve kötüniyetli olması gerekir. Mahkemece davacı bankanın dayandığı kredi kartı sözleşmesinde yer alan imzanın davalı kefile ait olmaması nedenine dayalı olarak dava reddedilmiştir. Kredi kartı sözleşmesinde yer alan imzanın davalıya ait olmadığını bilerek bankanın icra takibine geçtiği düşünülemeyeceğine göre, takipte kötüniyetli kabul edilerek aleyhine tazminata hükmedilmesi isabetli olmayıp, hükmün bu nedenle bozulması gerekmiştir.
@@ -79,6 +89,8 @@ Mahkemece, benimsenen bilirkişi raporu doğrultusunda, kredi kartı üyelik sö
 SONUÇ:Yukarıda açıklanan nedenle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/10127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887965300)
 
 Davacı vekili, müvekkili banka ile müflis dava dışı şirket arasındaki genel kredi sözleşmesinin kefilleri hakkında İstanbul 14.İcra Müdürlüğünün 2003/17782 Esas sayılı takip dosyasından yapılan icra takibinin vaki itiraz üzerine durduğunu belirterek, asıl ve birleşen dosyada her iki kefil için ayrı ayrı itirazın iptaline, takibin devamına, davalıların alacağın %40’ından aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -94,6 +106,8 @@ SONUÇ: Yukarıda açıklanan (1) numaralı nedenden dolayı davalılar vekiller
 
 ## Yargıtay 13. HD 2008/8684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835647900)
+
 Davacı, Karadeniz ... 1. Asliye Hukuk Mahkemesinde açtığı davada ... nolu kredi kartı borcunun 5464 Sayılı Yasaya göre yeniden yapılandırılması için 21.4.2006 tarihinde davalı bankaya yaptığı başvuru üzerine, bankanın hazırladığı ödeme planındaki hesaplama ve uygulanan faizin yanlış olduğunu belirterek mahkemece söz konusu yasaya uygun ödeme planı yapılmasını istemiş, ayrıca Karadeniz ...
 
 …
@@ -108,11 +122,13 @@ SONUÇ:Yukarıda 1 ve 2 no'lu bentlerde açıklanan nedenlerle temyiz olunan kar
 
 ## Yargıtay 13. HD 2008/1239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834747600)
+
 Davacılar 12.6.1998 tarihli sözleşme ile davalı bankadan kredi kartı alıp kullandıklarını ,ancak borçlarını ödeyemediklerini,4822 SK.dan fadalanmak için süresinde başvurdukları halde 2.319,43 YTL fazla tahsilat yapıldığını bildirerek fazla ödenen kısım için borçlu olmadıklarının tesbiti ile istirdadına karar verilmesini talep etmişlerdir.
 
 Davalı ödenmeyen kredi kartı borcu için takip yapıldığını,takibe itiraz nedeniyle itirazın iptali davasına 5464 SK.daki düzenleme nedeniyle ayrı mahkemede bakıldığını,fazla ödeme olmadığını savunarak davanın reddini dilemiştir.
 
-Mahkemece davanın kısmen kabulü ile Bakiye Tiryakinin 2.319,43 YTL borçlu olmadığının tesbiti ile bu miktarın ödeme tarihinden itibaren yasal faizi ile tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmeştir.
+Mahkemece davanın kısmen kabulü ile ... 2.319,43 YTL borçlu olmadığının tesbiti ile bu miktarın ödeme tarihinden itibaren yasal faizi ile tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmeştir.
 
 Davacıların ödeyemediği kredi kartı borcu nedeniyle 21.7.1999 tarihli hesap kat ihtarı ile hesabı kat edilmiş,15.2.2000 tarihinde davacılar hakkında toplam 1.343,72 YTL üzerinden icra takibi yapılmış,itiraz üzerine açılan itirazın iptali davası devam ederken 4822 SK.dan faydalanmak için 11.4.2003 tarihinde davalı bankaya başvurmuş,aynı tarihli ödeme planı ile 11.4.2003 tarihinden itibaren aylık 380 YTL ve toplam 4.500 YTL olarak ve 12 eşit taksitte ödenmesi talebine uyularak taksitlendirilen kredi kartı borcu ödendikten sonra 20.8.2004 tarihinde bu ödemenin 2.319,43 YTL sinin fazla ödeme olduğu iddiası ile eldeki dava açılmıştır.Davacı 4822 SK.dan faydalanmak için yaptığı başvuru üzerine davalı banka tarafından gönderilen ödeme planına göre ödemeler tamamlandıktan sonra fazla ödemesini talep etmiş ise de BK.62.maddesi borçlu olmadığı şeyi ihtiyarı ile veren kimse ,kendisini hataen borçlu zannederek ödemedikçe onu istirdat edemez,hükmünü öngörmüştür.Davacı kendisine sunulan ödeme planını kabul ederek ödemelerini tamamladığına ve 4822 Sayılı kanun ile kredi kartı borcunu ödeyemeyen kredi kartı sahipleri ile kredi veren kuruluşlar arasındaki ihtilafların giderilmesi anlamında bir
 tasfiye yasası niteliğinde olması hususuda gözetilerek davacıların davasının reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
@@ -120,6 +136,8 @@ tasfiye yasası niteliğinde olması hususuda gözetilerek davacıların davası
 SONUÇ:Yukarıda açıklanan sebeplerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885979000)
 
 Davacı vekili, dava dışı ...a kullandırılan "Biz Kart Tedarik Kredisi"ne davalıların kefalet verdiğini, hesabın 10.11.2005 tarihinde kat edilerek ihtarname keşide olunduğunu, alacağın tahsili için başlatılan 2006/1854 Esas sayılı icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
 
@@ -139,6 +157,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların diğer tem
 
 ## Yargıtay 19. HD 2007/9831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890623800)
+
 Mahkemece yargılama aşamasında davalı borçlunun davacı bankaya 5464 sayılı yasa hükümlerinden faydalanmak için dilekçe verdiği dolayısıyla borcunu kabul ettiği gerekçesiyle konusuz kalan dava hakkında karar ittihazına yer olmadığına, davalının yargılamaya sebebiyet vermesi nedeniyle yargılama giderinin davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -152,6 +172,8 @@ Somut olayda, kredi kartı borçlusunun yasada öngörüldüğü şekilde belirl
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/10392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890174100)
 
 Davalılar davaya cevap vermemiştir.
 

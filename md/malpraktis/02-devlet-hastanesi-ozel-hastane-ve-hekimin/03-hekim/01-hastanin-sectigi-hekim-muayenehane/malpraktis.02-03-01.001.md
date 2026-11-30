@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
+
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
 
@@ -43,6 +45,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2022/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
+
 4\.
 
 …
@@ -60,6 +64,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay HGK 2021/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724731300)
+
 Davacı vekili; müvekkilinin makatta ağrı ve kanama şikayeti ile geldiği davalı hastanede, 14.10.2009 tarihinde ameliyat edildiğini, ertesi gün hemşire tarafından ağrı kesici iğne yapılarak taburcu edildiğini, taburcu olmasından sonra bacağında ağrı, hareketsizlik, güçsüzlük ve uyuşma başladığını, bunun üzerine gittiği görüntüleme merkezinde 30.10.2009 tarihli rapor ile siyatik sinir lezyonu teşhis edildiğini, adam çalıştıran sıfatıyla sorumlu olan davalı hastanenin kusuru nedeniyle sakat kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ Hastaneye kabul sözleşmesi günümüzde gerek Alman ve İsviçre hukukunda ger
 
 ## Yargıtay HGK 2020/346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602823300)
+
 Özel hastane ile hasta arasında var olduğu kabul edilen sözleşmenin kurulması, sözleşmenin hukuki niteliği, bu hukuki niteliğe uygun olarak uygulanması gereken yasal hükümlerin neler olduğu, taraflara düşen hak ve borçlar ile bunlara aykırılığın varlığı hâlinde sorumluluklarının tespiti uyuşmazlığın çözümünde önem taşır.
 
 Özel hastanelerde kural olarak hekim ile hasta arasında değil; hastane ile hasta arasında bir sözleşme ilişkisi vardır. Özel hastane ile hasta arasındaki sözleşme, Borçlar Kanunu’nda düzenlenmiş tipik bir sözleşme değildir. Özel hastaneye başvuran bir hasta veya kanuni temsilcisi ile yapılan ve özel hastane işleticisinin hem tıbbi hem de diğer mutad edimleri (oda, yiyecek, bakım vb otelcilik hizmetleri) yerine getirmeyi üstlendiği sözleşmeye hastaneye kabul sözleşmesi adı verilmektedir.
@@ -80,6 +88,8 @@ Hastaneye kabul sözleşmesinin kurulması için herhangi bir şekil şartına u
 Sağlık Hukuku, Ankara 2008, s. 69 vd.; Özsunay, E.: Hekim ve Hastanenin Sorumluluğu, A'dan Z'ye Sağlık Hukuku Sempozyum Notları, İstanbul Barosu Yayınları 2007, s. 93; Demir, M.: Hekimin Hukuksal Sorumluluğunun Kaynakları ve Özel Hastane-Kamu Hastanesi Ayrımı, Prof.Dr.Ali Naim İnan'a Armağan, Ankara 2009, s. 276; Kıcalıoğlu, M.: Yargı Kararları Işığında Doktorun (Hekimin) Tıbbi Müdahaleden Doğan Hukuki Sorumluluğu, Terazi Aylık Hukuk Dergisi, Yıl:1, Sayı:4, Aralık Ankara 2006, s. 23 vd.; Akkanat, H.: Hastaneye Kabul Sözleşmesinin Görünüm Tarzları ve Sorumluluk Düzeni, Prof. Dr.Özer Seliçi'ye Armağan, Ankara 2006, s. 25 vd; Tandoğan, H.: Borçlar Hukuku Özel Borç İlişkileri, C.I/1, 4. Bası, Ankara 1985, s. 71; Cevdet, Y.: Türk Borçlar Hukuku Özel Hükümler, 6. Baskı, İstanbul 2002, s. 22).
 
 ## Yargıtay HGK 2009/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76971000)
 
 Davalı hastane, davacıların murisinin tedavisine başlanarak tek kişilik odaya alındığını, 26.5.2004 tarihinde öğlen yemeği sonrası boş tabakların hasta bakıcı tarafından mutfağa götürülmesini fırsat sayan müteveffanın boş olan bir odaya girerek odada bulunan ve kullanılmayan televizyon anten kablosu vasıtasıyla intihar ettiğini, olayda kusurlarının bulunmadığını savunmuş, diğer davalı doktorda olaydaki tek fonksiyonunun davacıların murisinin yatarak tedavi görmesini davacılara önermek olduğunu, muayenenin başka doktorlar tarafından yapıldığını, olayda sorumluluğunun ve kusurunun bulunmadığını savunarak davanın reddini dilemiştir.
 
@@ -96,6 +106,8 @@ Hatırnaz Erol, Gültezer:Özel Hastanelerin Hukuki Sorumluluğu ve Hasta Haklar
 SONUÇ: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı H.U.M.K.nun 429.Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -119,6 +131,8 @@ Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı h
 
 ## Yargıtay 6. HD 2026/2157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219962800)
+
 Davalı vekili cevap dilekçesinde; davacı tarafın bilgilendirildiğini ve serbest iradesi ile yazılı onayının alındığını, söz konusu müdahale nedeniyle maddi ve manevi zarara uğradığını iddia eden davacının zararını ispatlamak zorunda olduğunu, davacının davaya konu operasyon nedeniyle herhangi bir manevi zararı söz konusu olmadığı gibi manevi tazminata hak kazandığı varsayımında bile dava dilekçesinde talep edilen manevi tazminat miktarının fahiş olduğunu, davanın ...'ne ihbar edilmesi gerektiğini, müvekkilinin mesleki faaliyetlerini ifa ederken yaptığı tıbbi müdahale sebebiyle talep edilen tazminata ilişkin olarak davaya konu olayın poliçe süresi içinde meydana gelmiş ve hekim sigorta poliçesi kapsamında üzerine düşen yükümlülüklerini yerine getirmiş olması sebebiyle dava sonunda mahkeme tarafından hükmedilmesi muhtemel tazminatın ilgili sigorta şirketi tarafından ödeneceğini beyan ederek müvekkili aleyhine açılan haksız davanın reddini istemiştir.
 
 …
@@ -130,6 +144,8 @@ Somut olayda, davacı ile davalı arasında ... sözleşmesi niteliğinde esteti
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157105400)
 
 Davacı vekili dava dilekçesinde; müvekkiline davalı hekim tarafından kendisine ait Tıp Merkezinde 2017 yılı Aralık ayında birtakım estetik operasyonlar uygulandığını, çene altı bölgeye liposuction uygulanması sonrası solda ağız çevresinde güç kaybı geliştiğini, sinir hasarı oluştuğunu, yurtdışında yaşayan müvekkili tarafından his kaybı ve yüz felci şikayeti ile davalıya başvurulduğunu ancak gerekli destek ve tedavinin yapılmadığını, ameliyatta gerekli dikkat ve özenin gösterilmediğini, 03.09.2018 tarihinde özel bir merkezde yapılan muayenede durumun belgelendiğini, 03.11.2018-26.11.2018 tarihleri arasında özel bir fizik tedavi ve rehabilitasyon merkezinde tedavi gördüğünü, psikolojik tedaviler için harcama yapmak zorunda kaldığını, psikolojisinin bozulduğunu, kalıcı yüz felci nedeniyle maddi manevi zarar uğradığını belirtilen nedenlerle fazlaya ilişkin hakları saklı kalmak üzere maddi ve manevi zararlarının tazminine karar verilmesini talep etmiştir.
 
@@ -147,6 +163,8 @@ Taraflar arasında 6098 sayılı TBK'nın 470 ve devamı maddelerinde düzenlene
 
 ## Yargıtay 6. HD 2024/5122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123520800)
+
 Davalılar vekili, davacının talebinin zamanaşımına uğramış olup, davanın bu sebeple reddi gerekmekte olduğunu, davacı ile davalı arasındaki ilişkinin eser sözleşmesi olarak nitelendirilemeyeceğini belirterek davanın reddini istemiştir.
 
 İlk Derece Mahkemesince, Adli Tıp Kurumu 7.
@@ -160,6 +178,8 @@ Bir davada dayanılan maddi olguları hukuksal açıdan nitelendirmek ve uygulan
 ve 10.11.2022 tarihli kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095527500)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile göğüs protezi yapılması için görüştüğünü, tıbbi durumunun müsait olduğunun belirtilmesi üzerine, 20.01.2016 tarihinde yapılan operasyon sonucu takılan protezlerde sıvı birikmesi oluştuğunu, doktor tarafından protezlerin çıkarılıp temizlenip tekrar takılması gerektiğini söylemesi üzerine ikinci kere operasyon yapıldığını ve bu operasyon sonucunda da göğüslerinde sıvı biriktiğini, yaralar çıktığını ve dikişlerinin açıldığını, bunun üzerine protezlerin çıkarıldığını, davacının başına gelen olumsuzlukların davalı doktorun tıbbi hata ve ihmallerinin yanı sıra davalı hastanenin ameliyathanesinden mikrop kapılmasından ve hastanenin usulsüz işlemler yapmasından kaynaklandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin yapmış olduğu tedavi giderleri için 100,00 TL, müvekkilinin bedensel bütünlüğünün zarara uğraması sebebiyle çalışma gücünün kalıcı olarak azalmasından dolayı 100,00 TL ve müvekkilinin tedavi gördüğü süreçte tespit edilecek tedavi süresine göre tam malul sayılacağı süre için 100,00 TL olmak üzere toplam 300,00 TL tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline, müvekkilinin başarısız geçen operasyon için davalı doktora ödediği 3.000,00 TL bedelin ve 2.000,00 TL protez bedelinin 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, müvekkilinin 1. operasyon ve 2. operasyon için ödediği toplam 2.100,00 TL'nın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline, 125.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, 75.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline karar verilmesini talep ve dava etmiştir.
@@ -180,6 +200,8 @@ Aldırılan uzman heyet raporlarına göre davalıların yapılan operasyonda s�
 
 ## Yargıtay 3. HD 2024/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011180500)
+
 Davacı vekili, davalı doktor ...'in 11.08.2009 tarihinde tüm karşı gelmelerine rağmen iki gözüne birden katarakt ameliyatı yaptığını ve ameliyat sırasında steril olmayan cihazların kullanılması sonucu gözlerinde oluşan komplikasyon sebebiyle her iki gözünü kaybettiğini, davalı doktor ...'in kendisinin hatalı olduğunu kabul ettiğini ve bir kısım hastane masraflarını karşıladığını ancak daha fazlasını karşılayamayacağını, kendisinin sigortalı olduğunu, sigortasına başvurmaları halinde tazminat ve masrafların sigorta tarafından karşılanacağını söylediğini ve bunun üzerine davalı ... şirketine müracaat ettiklerini, ancak sigorta şirketince önce doktor aleyhine dava açılması gerektiği, mahkemece tazminata hükmedilmesi halinde sigortanın bu tazminatı poliçe kapsamında ödeyeceğinin bildirildiğini ileri sürerek, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla, şimdilik 10.000,00 TL maddi tazminatın ameliyat tarihinden ödeme tarihine kadar işleyecek en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 200.000,00 TL manevi tazminatın olay tarihinden itibaren en yüksek faiziyle birlikte davalılardan sigorta şirketi bakımından poliçe limiti ile sınırlı
 olmak üzere müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiş, 06.04.2018 tarihli ıslah dilekçesi ile de toplam 337,086,64 TL maddi tazminat ile 200.000,00 TL manevi tazminatın dava tarihi olan 23.07.2010 tarihinden tahsil tarihine kadar işleyecek en yüksek banka reeskont faizi ile birlikte davalılardan (davalı ... şirketinin poliçe miktarı kadar sorumlu tutularak) tahsilini istemiştir.
 
@@ -188,6 +210,8 @@ olmak üzere müştereken ve müteselsilen tahsiline karar verilmesini talep ve 
 Yargıtay (Kapatılan) 13. Hukuk Dairesinin 19.06.2014 tarihli ve 2014/2829 E., 2014/19675 K. sayılı ilamında; Özel Tıp Merkezinde tedavi ve ameliyat yapılması konusunda vekalet hükümlerine dayalı özel hukuk sözleşmesinin taraflar arasında gerçekleştiği, 818 sayılı Borçlar Yasasının vekalet akdine dair hükümlerin uygulanmasının söz konusu olup bu haliyle davada, adli mahkemelerin görevli olduğu, Özel hastaneler ve muayenehanelerle ilgili davaların adli yargıda görülmekte olup, gerek Daire gerekse Yargıtay HGK.nun uygulamasının da bu yönde olduğu, doktorun özel hastanede yapmış olduğu müdahale nedeniyle az yukarıda açıklanan hususlar doğrultusunda, mahkemece, işin esası incelenerek sonuca uygun bir karar verilmesi gerektiği gerekçesiyle bozulmuştur.
 
 ## Yargıtay 6. HD 2023/3216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964073800)
 
 Davacı vekili istinaf dilekçesinde: dava dilekçesinde beyan edilen hususları tekrarla, yargılama aşamasında alınan bilirkişi raporunun eksik inceleme sonucu düzenlendiğini, İngiltere'de alınan raporlara ve mektuplara incelemelerinde yer verilmediğini, davacının tedavi süreci hakkında bilgilendirilmediğini ve onamının alınmadığını, mahkemece verilen kararın kaldırılmasını ve davanın kabulüne karar verilmesini istemiştir.
 
@@ -204,6 +228,8 @@ Yukarıda açıklandığı üzere, özel hastane/hekim ile hasta arasındaki sö
 Davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı lehine BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964749500)
 
 Davacı, 2003 yılı içerisinde beyin ve sinir cerrahi uzmanı davalı doktorun kliniğine bacak ve bel ağrısı nedeniyle müracaat ettiğini, 01.08.2003 tarihinde Amerikan Hastanesi Beyin Cerrahi Servisine yatışının sağlanarak aynı tarihte bel bölgesinden davalı doktor tarafından ameliyat edilip 3 gece 4 gün tedavisinin devam ettiğini, baston yardımıyla yürüyebildiğini, hiçbir iyileşmenin olmadığını, ağrılarının daha da şiddetlendiğini, bunun üzerine 19.07.2004 tarihinde Özel Hayat Hastanesinde yine davalı doktor tarafından ikinci ameliyatın gerçekleştirildiğini, ameliyat sonrasında dört gün boyunca Hayat Hastanesi'nde tedavi gördüğünü, ancak durumunda bir düzelme olmadığı gibi ayağa kalkamadığını, idrar ve dışkısını tutamayacak bir halde Özel Hayat Hastanesi'nden Av.
 
@@ -225,6 +251,8 @@ Bölünmüş hastaneye kabul sözleşmesinde hekimim salt teşhis ve tedavi kusu
 Davalı ... Tesisi A.Ş.nin tedaviye yönelik sorumluluğu bulunmadığından hastayı aydınlatma yükümlülüğünden bahsedilemez. Öyle olunca sadece ameliyathanesinin kullanılmasından dolayı buna yönelik bir kusuruda bulunmadığından bu davalının sorumluluğundan bahsedilemeyeceğinden aleyhine açılan davanın reddine karar verilmesi gerektiğinden …
 
 ## Yargıtay 6. HD 2022/2509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774411800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 23.02.2011-26.07.2011 tarihleri arasında davalı ...’ın sahibi olduğu diğer davalı tıp merkezinde meme protez, büyütme ve dikleştirme, karın, yüz, kol, bacak germe, yağ aldırma, göz kapağı, burun ve genital bölge estetiği ile ilgili estetik operasyonlar geçirdiğini, karşılığında 18.000,00 Euro ödendiğini, ancak bazı operasyonların hiç yapılmadığını, yapılan operasyonların ise hatalı ve yanlış yapıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat bedeli olarak ödenen 18.000,00 Euro karşılığı 45.180,00 TL maddi tazminat ve 100.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

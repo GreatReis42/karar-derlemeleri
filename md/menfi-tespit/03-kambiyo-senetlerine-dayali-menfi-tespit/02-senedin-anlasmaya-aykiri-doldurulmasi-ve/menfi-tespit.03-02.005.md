@@ -144,6 +144,8 @@ Usûl ve yasaya uygun İstanbul ... .... Asliye Ticaret Mahkemesi'nin ..../12/20
 
 ## Adana BAM 9. HD 2026/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688900)
+
 Davacı vekili dava dilekçesi ile; Davalının davacıdan herhangi bir alacağı olmadığı halde 77.000,00.TL alacağı olduğu iddiasıyla .... İcra Müdürlüğü’nün ... Esas sayılı dosyasından haksız ve dayanaksız icra takibi başlatıldığını, ....
 
 …
@@ -162,6 +164,8 @@ Karar sayılı ilamı ile esastan ret kararı verildiği ve kararın kesinleşti
 
 ## İstanbul BAM 44. HD 2026/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202775800)
+
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İİK'nın 72. maddesi kapsamında, icra takibine dayanak bonolara yönelik menfi tespit istemine ilişkindir.İlk derece mahkemesi tarafından davanın reddine karar verildiği, davacılar vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür.Dosyanın tetkikinde; İstanbul Anadolu 19. İcra Müdürlüğünün ... numaralı takip dosyasına dayanak dava konusu (on beş adet) bonoların keşidecisinin davacı şirket olarak göründüğü, davacı asilin ise keşideci şirketin yetkilisi ve avalist olduğu, davalı şirketin lehtar/ hamil olduğu görülmüştür.
 Dava dilekçesinin içeriğinden, davaya konu bonoların işçi/ işveren ilişkisi kapsamında düzenlendiğine yönelik herhangi bir iddianın bulunmadığı, davalı şirketin çalıştığı firmaların ödeme istemesi nedeni ile teminat amaçlı olarak senetlerin düzenlendiği, imzaların davacıya ait olup olmadığından emin olunamadığı belirtilen boş senetlerin teminat amacı ile düzenlendiği iddiası ile anlaşmaya aykırı doldurulduğundan bahisle bedelsiz olduklarının ileri sürüldüğü görülmüştür.
 Davacının şikayetçi olduğu İstanbul Anadolu Cumhuriyet Başsavcılığının 2017/147391 sayılı soruşturma dosyası kapsamında, senetlerin teminat için verildiğine ilişkin kayıt bulunmadığı, taraflar arasındaki ihtilafın hukuki ihtilaf mahiyetinde olduğu gerekçeleri ile kovuşturmaya yer olmadığına karar verildiği görülmüştür.Davacı vekili tarafından sunulan dava dilekçesinde davaya konu bonolardaki imzaların davacıya ait olup olmadığından emin olunamadığının ileri sürüldüğü ve tahkikat aşamasında 21.02.2024 tarihli dilekçesi ile bu yöndeki belirsizliğin giderilmesi amacı ile bonolar yönünden davacıya atfen atılan imzalar yönünden teknik inceleme yapılmasının talep edildiği ve aynı tarihli duruşma sırasında işbu talebin yinelendiği ancak mahkemece bu yönde herhangi bir inceleme yapılmadan karar verildiği anlaşılmıştır.
@@ -174,6 +178,8 @@ Tüm bu nedenlerle davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-a-6
 
 ## Kayseri BAM 6. HD 2026/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196103900)
+
 Davalı vekilinin cevap dilekçesinden özetle; Davacı tarafın herhangi borcu …
 
 …
@@ -185,6 +191,8 @@ Kural olarak kambiyo senetleri, kayıtsız şartsız soyut borç ikrarını içe
 Kayseri 2. Asliye Ticaret Mahkemesi 'nin 2024/285 Esas 2025/1121 sayılı kararının usul ve esas yönünden hukuka uygun olduğunun anlaşılması nedeniyle davacının istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195454500)
 
 Davalı ..., basit bir savunma ile herkese borç para verdiğini, faiz almadığını, yardım ettiğini ifade etmekte ise de miktarların bu kadar çok olması, mağdurların sayısı, mağdur kişilerin beyanı, ele geçirilen boş/imzalı senetler, davacının alacaklı olduğu icra dosyalarının taraflarının Karayollarında işçi olarak çalışan kimseler olması, her ne tesadüftür ki bütün icra takiplerinin yolu Kambiyo Senetlerine Özgü yol olması gibi haller davalının tefecilik yaptığını, tefecilik nedeniyle bu senetlerin alındığını ortaya koymaktadır.
 

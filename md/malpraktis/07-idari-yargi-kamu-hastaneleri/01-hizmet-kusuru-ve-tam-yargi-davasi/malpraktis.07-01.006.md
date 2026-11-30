@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 12. D. 2022/5261 E., 2025/3418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193714100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:...
 
 …
@@ -38,6 +40,8 @@ Bu durumda, davacının ilgili dönemde geçirdiği trafik kazası neticesinde g
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/1175 E., 2025/3366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182796700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının darp edildiğine ilişkin herhangi bir tutanak, rapor, kamera kaydı, video bulunmadığı, olayın meydana geldiği 25/05/2017 tarihli hastane tedavi evraklarında davacının felç geçirdiğine, darp edildiğine ilişkin herhangi bir tespitin bulunmadığı, infaz koruma memurunun davacının boğazını sıkarak felç geçirmesi olayının soyut iddia ötesine geçemediği, dolayısıyla idareye atfedilecek herhangi bir kusurun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -58,6 +62,8 @@ Başvurucunun vücudunun sağ yanında bir duyu kaybı olduğu yönünde tespit 
 
 ## Danıştay 10. D. 2024/3233 E., 2025/3192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182888300)
+
 Olayda idarenin hizmet kusurunun bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulu'nun ... tarih ve ... sayılı raporunda;
 "kişinin Esenler Başakşehir Devlet Hastanesi'ne 14/03/2007 tarihinde boyun ağrısı ile gittiği, voltaren ve muscoflex insramuskuler enjekte edildiği, enjeksiyon sonrası sedyeden kalkamadığı, hasarlanma olduğu, 10/03/2010 tarihli çekilen EMG'de sol siyatik sinirin tibial dalında kısmi aksonal hasarlanma olduğu, tüm adli ve tıbbi bilgiler değerlendirildiğinde, siyatik sinirin peroneal dalının varyasyonlarının daha çok olmasının tibial dalının varyasyonundan olmadığı anlamına gelmediği, daha az olmakla birlikte tibial sinirin de varyasyonları olabileceği, enjeksiyon anındaki elektriklenmenin subjektif bir ifade olduğundan kasılma veya gerilmeyi de bu şekilde ifade edebildiği, o yüzden bu ifadenin kesin sinire denk geldiği anlamına gelmediği, kaldı ki, hastanın 14/07/2007 tarihindeki ifadesinde şikayet olarak uyuşma ve sonrasında kas güçsüzlüğü olduğunu ifade ettiği elektrik çarpması şeklinde şikayetinin olmadığı, enjeksiyon uygulanmasını isteyen doktorun "ben olsam daha dış tarafa yaparım" dediği, ama muayenesinde enjeksiyon yapılan noktanın doğru yer olduğunu ( üst dış kadranın ortası) tespit ettiği, bu nedenlerden uygulama hatasının bulunmadığı, komplikasyon olarak
 değerlendirildiği"nin belirtildiği, Mahkemenin 31.01.2023 tarihli ara kararıyla; davacının kendisine iğne yapan hemşire hakkında suç duyurusunda bulunması üzerine Esenler Kaymakamlığı Sağlık Grup Başkanlığınca hazırlanan 26/9/2007 tarihli ön inceleme raporunda, olaya sıcağı sıcağına müdahale eden ve olayda adı geçen doktorlar ile konu hakkında uzman olan doktorun görüşlerinin alındığı, ayrıca tıbbi belgelerin de incelendiği, iğnenin yapıldığı yeri gören doktorların genel olarak davacının çok zayıf ve ince yapılı olması gözetilerek biraz daha üste ve dış tarafa iğnenin yapılması gerektiğini beyan ettiği, görüşüne başvurulan uzman doktorun ise iğnenin yapıldığı anda başvurucunun elektrik hissi duyduğunu belirtmesinin enjeksiyonun sinir içine yapıldığı görüşünü desteklediği, bu durumun yanlış ve kötü uygulama olduğu, siyatik nörotapinin enjeksiyonun mutat bir komplikasyonu olmadığı yönünde değerlendirmede bulunduğu, raporda sonuç olarak bilirkişi görüşleri ve tetkik raporlarıyla olayın doğrulandığı belirtilerek soruşturma izni verilmesi gerektiği değerlendirmesine yer verildiği, diğer taraftan;
@@ -73,6 +79,8 @@ gerilmenin de bu şekilde ifade edilebildiği, o yüzden bu ifadenin enjeksiyon 
 Davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2021/4040 E., 2025/3128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183060500)
 
 Davacılar tarafından, murisleri olan ...'un Kıbrıs Türk Barış Kuvvetleri Komutanlığı 28. Mekanize Piyade Tümen 61. Piyade Alay 2.
 
@@ -91,6 +99,8 @@ Bununla birlikte; dosyada yer alan bilgi ve belgelerin incelenmesinden; davacıl
 
 ## Danıştay 10. D. 2024/3450 E., 2025/3114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182842000)
+
 İdare Mahkemesince, olayda idarenin hizmet kusurunun bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 3. Adli Tıp İhtisas Kurulunun ... tarih ve ... sayılı raporunda; davacı ...'ya yapılan enjeksiyon uygulaması sonucu gelişen bulguların enjeksiyon nöropatisi ile uyumlu olduğu ancak tıbbi belgelerde enjeksiyonun yanlış yere yapıldığına dair tıbbi bir kaydın bulunmadığı, enjeksiyonun doğru bölgeye uygulanması durumlarında da ödem, hematom, ilacın difüzyon yoluyla sinire nüfuzu, anatomik lokalizasyon farkı gibi nedenlerle nöropatinin gelişebileceği, nöropatinin enjeksiyon uygulamalarının beklenebilir bir komplikasyonu olduğu yönünde görüş bildirildiği; uyuşmazlığın çözümü açısından Mahkemece yeterli görülen raporun taraflara tebliği üzerine taraflarca da herhangi bir itirazda bulunulmaması üzerine Mahkemece hükme esas alınarak ... tarih ve E:...
 K:... sayılı karar ile davanın reddine karar verildiği, Mahkeme kararının bahsi geçen raporun yeterince açıklık getirici ve yeterli olmadığı, bu nedenle dosyanın Adli Tıp Genel Kurulu'na bilirkişi incelemesi için gönderildikten sonra karar verilmesi gerektiği gerekçesiyle Danıştay (Kapatılan) Onbeşinci Dairesinin 15/10/2015 tarih ve E:2015/3568, K:2015/6141 sayılı kararı ile bozulması üzerine Mahkemece bozma kararına uyularak 16/02/2016 tarihli ara kararı ile bilirkişi incelemesi için dosyanın Adli Tıp Genel Kuruluna gönderildiği, Adli Tıp Kurumu Genel Kurulu tarafından düzenlenen 25/08/2016 tarihli bilirkişi raporunda özetle;
 "Van Eğitim ve Araştırma Hastanesi'nde ... ve ... tarihleri arasında kaldığı sırada uygulandığı bildirilen enjeksiyon uygulaması sonucu gelişen bulguların enjeksiyon nöropatisi ile uyumlu olduğu ancak tıbbi belgelerde enjeksiyonun yanlış uygulandığına dair kayıt bulunmadığı, enjeksiyonun doğru bölgeye uygulanması durumlarında da ödem, hematom, ilacın difüzyon yoluyla sinire nüfuzu, anatomik lokalizasyon farkı gibi nedenlerle nöropatinin gelişebileceği, ayrıca Novalgin ampulün bu yaş çocuklarda kullanılabileceğinin tıbben bilindiği, çocuğun yaşı ve kilosu dikkate alındığında uygulanan dozun uygun olduğu, enjeksiyonun ameliyat öncesi uygulanmış olduğu da dikkate alındığında nöropatinin; enjeksiyon uygulamalarının beklenebilir komplikasyonu olarak değerlendirildiği, dolayısıyla gerek enjeksiyonu uygulayan sağlık personeline, gerekse enjeksiyonun uygulanması talimatını veren hekime tıbben kusur izafe edilemediği" yönünde görüş bildirilmiştir.
@@ -101,6 +111,8 @@ Davanın kısmen kabulüne kısmen reddine ilişkin ... İdare Mahkemesinin ... 
 
 ## Danıştay 10. D. 2025/800 E., 2025/3094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181964200)
+
 Dosyanın incelenmesinden, davacılardan ...'nin ... tarihinde Etlik Zübeyde Hanım Eğitim ve Araştırma Hastanesinde doğduğu, özefagus atrezisi (ağzı mideye bağlayan borunun gelişmemesi) tespit edildiği, Ankara Çocuk Sağlığı ve Hastalıkları Hematoloji Onkoloji Eğitim ve Araştırma Hastanesi Çocuk Kliniğine zorunlu ve ivedi olarak sevk edildiği, anılan hastanede aynı gün özefagus atrezisine yönelik ameliyat yapıldığı, ameliyat sonrası eline damara yolu beslenmesini sağlamak üzere serum takıldığı, serum içeriğinin damar dışına sızmasına bağlı olarak ameliyattan 3 gün sonra elinde ödem geliştiği, buna yönelik pansuman yapıldığı, elinde yara oluştuğu, yaranın nekrotik görünüme büründüğü, ... tarihinde elinde oluşan yaranın debridman (enfekte dokuların çıkarılması işlemi) yapılacak seviyeye geldiği, ... tarihinde deri greftleme (cerrahi olarak deri nakli işlemi) uygulaması yapıldığı, akabinde taburcu edildiği, ... tarihinde Hacettepe Üniversitesine başvurduğu, sağ elde kontraktür (normal hareketi engelleyen kas, tendon, deri ve yumuşak dokunun sertleşmesi) geliştiğinin tespit edildiği, akabinde davacılar tarafından ... tarihinde ...
 İdare Mahkemesinde oluşan zararın tazmini amacıyla dava açıldığı, anılan Mahkemece ... tarihinde mercine tevdi kararı verildiği, bu kararın davalı idareye tebliğ edildiği, davalı idarenin cevap vermemesi üzerine bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
@@ -109,6 +121,8 @@ Dosyanın incelenmesinden, davacılardan ...'nin ... tarihinde Etlik Zübeyde Ha
 Dosyanın incelenmesinden, uyuşmazlık konusu hadisede davalı idarenin hizmet kusuru bulunup bulunmadığının irdelendiği Adli Tıp Kurumu raporunda olayda hizmet kusuru bulunmadığı görüşüne yer verildiği, bu rapor esas alınarak yargılamanın ilk aşamasında davanın reddine karar verildiği …
 
 ## Danıştay 10. D. 2022/557 E., 2025/3090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181963600)
 
 …
 
@@ -119,6 +133,8 @@ Dosyanın incelenmesinden, uyuşmazlık konusu hadisede davalı idarenin hizmet 
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2024/2903 E., 2025/2960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182822700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyadaki bilgi ve belgelerle birlikte, meydana gelen olay ile ilgili olarak yürütülen adli soruşturma kapsamında Hakkari Cumhuriyet Başsavcılığınca alınan Adli Tıp Kurumu 1.
 
@@ -135,6 +151,8 @@ ruhsal elem ve üzüntü duyulduğu sonucuna ulaşıldığından, duyulan elem v
 
 ## Danıştay 10. D. 2021/7119 E., 2025/2926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202969900)
+
 2.2.6. maddesinde yer alan "en az 10 (on) yıl" ibaresi yönünden, anılan sürenin makûl olduğu, ortez ve protez merkezlerinden yararlanan hastalara ilişkin bilgi ve belgelerin bu merkezlerce saklanma süresinin 10 yıl olmasının uzun bir süre olmadığı, çünkü bu süre içerisinde, bu merkezlerde hizmet alan hastaların bilgileri, bir uyuşmazlık veya dava konusu olduğunda, adli ve idari mercilerce merkezlerden rahatlıkla istenilebileceği, sağlık mevzuatından örnek olarak, Özel Hastaneler Yönetmeliği'nin 49. maddesine göre özel hastanelerde tedavi gören hasta dosyalarının bu hastanelerce en az 20 yıl süre saklanması zorunluluğunun getirildiği, Türk Ticaret Kanunu'nda ise defter ve belgelerin saklanma süresinin 10 yıl olarak belirlendiği, dolayısıyla Sözleşme'de belirtilen 10 yıllık sürenin uzun olmadığı;
 
 3.2.5. maddesinin (a) fıkrasında yer alan "müracaat tarihinden itibaren 60 (altmış) iş günü içinde" ibaresi yönünden, davacının atıf yaptığı Sağlık Uygulama Tebliği maddesinin, şahıs ödemesi kapsamında bedeli karşılanan tıbbi malzemelere ilişkin sağlık raporu ve reçeteler hakkında olduğu, ancak dava konusu maddenin, sözleşme ile bedeli karşılanan tıbbi malzemelere ilişkin olduğu, Sağlık Uygulama Tebliği'nin “Sözleşmeler kapsamında bedeli karşılanan tıbbi malzemelere ilişkin sağlık raporu ve reçeteler başlıklı” 3.1.2.2. maddesinin dikkate alınması gerektiği, bu maddenin birinci fıkrası uyarınca sağlık raporu tarihinden itibaren en geç 2 ay içinde reçetenin düzenlenmesi gerektiği, dolayısıyla Sözleşme'de belirtilen 60 (altmış) iş gününün, Sağlık Uygulama Tebliği'nde düzenlenen süreden kısa olmadığı, bu maddede belirtilen hüküm doğrultusunda işlem tesis edilmesi gerektiğinden sözleşme maddesinin de bu bağlamda düzenlendiği, davacının 20+60 toplamda 80 gün hesabının da yanlış olduğu, çünkü Sözleşme'de süre iş günü olarak düzenlendiği halde davacının bunu dikkate almadığı, 80 iş gününün, resmî tatiller hariç yaklaşık olarak 112 güne tekabül ettiği, belirtilen iş günü süresi makûl
@@ -145,6 +163,8 @@ olduğundan davacının mağduriyeti gibi bir durumun da söz konusu olmadığı
 Bu itibarla, Sözleşmenin davaya konu 5.2.7. maddesinde yer alan "sorumlu müdürü" ibareleri dayanak norm olan 5510 sayılı Kanun'a aykırılık oluşturduğundan iptaline karar verilmesi gerektiği oyuyla aksi yönde oluşan Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2021/1057 E., 2025/2923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219796200)
 
 Davalı Sosyal Güvenlik Kurumu tarafından ise, 1219 sayılı Kanun ile pratisyen tabipler için sadece genel tıp uygulamalarına müsaade edildiği ve Kanun'un 8. maddesinde uzman olarak meslek icrası için uzmanlık belgesi bulunması zorunluluğunun getirildiği, tıp biliminin hızlı gelişen dinamik bir bilim dalı olması nedeniyle uzmanlık dallarının hızla artış gösterdiği, tıp ve diş hekimliği uzmanlık dalları, bu dallarda uzman olabilmek için gerekli koşulları, tıp ve diş hekimliğinde uzmanlık eğitimi verecek kurum ve kuruluşların nitelikleri ile uzmanlık eğitiminin usul ve esaslarının 18/07/2009 tarihinde yürürlüğe giren Tıpta ve Diş Hekimliğinde Uzmanlık Yönetmeliği ile belirlendiği, anılan Yönetmelik ile yeni ana dal ve yan dalların belirlendiği, ilaçların reçetelenme koşullarının farklılaştırılması sürecinde, Sağlık Bakanlığı temsilcilerinin de bulunduğu komisyonlarda ve ilgili branş uzman hekimleri ve akademisyenlerin de görüşleri ile kararların alındığı, bu uygulamalarda da kamu yararının öncelikli olarak gözetildiği, anılan gerekçelerle dava konusu düzenlemede hukuka aykırı bir yön bulunmadığı ve davanın reddi gerektiği savunulmaktadır.
 
@@ -162,6 +182,8 @@ Davacı lehine ilk kararda hükmedilen vekâlet ücretinin kaldırılmasına …
 
 ## Danıştay 10. D. 2022/462 E., 2025/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181488600)
+
 Bu durumda, davacıya yönelik yapılan tıbbi müdahalelerde idarenin hizmet kusurunun ortaya konulamadığından maddi tazminata hükmetme koşulları oluşmamış ise de davacının Samsun Kadın ve Çocuk Hastalıkları Hastanesinden Samsun Ondokuz Mayıs Üniversitesi Hastanesine sevk notunda rahimde meydana gelen yırtılmadan bahsedilmemesi ve ileri merkeze sevk esnasında yapılan bu bilgilendirmenin eksik olduğundan bahisle sevki gerçekleştiren doktorun görevi ihmal sebebiyle uyarma cezası ile tezciye edilmiş olması karşısında, bu durumun davacılarda, müteveffanın hastanede yapılan tedavisinin tıp kurallarının gerekliliklerine uygun olarak yürütülmediği yönünde şüphe, endişe ve üzüntüye yol açtığı görüldüğünden, davacıların manevi zararının anılan gerekçe ile karşılanması gerekmektedir.
 
 Bu durumda, "Tanısal Rahim İçi Girişim/Küretaj Hasta Bilgilendirme ve Rıza Belgesi"nde yapılacak tıbbi uygulama ile ilgili komplikasyonlara ve risklere yazılı olarak yer verilmediği gerekçesi ile manevi tazminata hükmedilmesinde ve temyize konu karar ile anılan kısma yönelik istinaf başvurusunun reddedilmesinde hukuki isabet görülmemekle birlikte temyize konu kararın manevi tazminat isteminin kabulüne ilişkin kısmında sonucu itibarıyla hukuki isabetsizlik bulunmamakta olup dilekçede ileri sürülen temyiz nedenleri kararın temyize konu kabule ilişkin kısmının bozulmasını gerektirecek nitelikte görülmemiştir.
@@ -172,6 +194,8 @@ Bu durumda, "Tanısal Rahim İçi Girişim/Küretaj Hasta Bilgilendirme ve Rıza
 
 ## Danıştay 10. D. 2021/7377 E., 2025/2858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182820400)
+
 TEMYİZ_EDENLERİN_İDDİALARI:
 Davacı tarafından, bağırsağının bir kısmının alınması sebebiyle organ kaybı yaşadığı, idarenin hizmet kusurunun açıkça ortaya konduğu, hükmedilen manevi tazminatın duyulan acı ve eleme kıyasla yetersiz olduğu, hesaba yönelik itirazlarının giderilmediği, maddi tazminat hesabının hüküm kurmaya elverişli olmadığı, hatalı faaliyette bulunan doktorun taksirle yaralamaya neden olma suçundan ceza aldığı, Adli Tıp Kurumu raporunda organlardan birinin işlevinin sürekli zayıflamasına ya da yitirilmesine neden olunmadığı belirtilmişse de bağırsağının kırk altı santimetrelik bölümünün kesildiği iddialarıyla; davalı yanında müdahil tarafından, istinaf başvurusunun gerekçesiz olarak reddedildiği, gerekçeli karar hakkının ihlal edildiği, sezaryen için başvurusunda da karın içinde enfeksiyon ve yapışıklık görüldüğü, buna yönelik gerekli müdahalenin yapıldığı, sezaryen ameliyatı sırasında bağırsak kesilmesi durumu yaşanmış olsa idi davacının bu kadar geç sürede müracaat etmeyeceği, Adli Tıp Kurumu raporunda tahminden hareketle yorum yapıldığı, sezaryen ameliyatı sonrası abse ve yapışıklık görülmesinin olası olduğu, enfeksiyonun kişinin genel sağlık durumu ve hijyeni ile ilgili olduğu, doku değişimi
 reaksiyonunun hastanın biyolojik ve fiziksel özellikleri göz önüne alınarak değerlendirilmesi gerektiği, ameliyatı izleyen kişilerin beyanlarından da ameliyat sahasında spanç ya da kompres unutulmadığının anlaşılacağı, patalojik bulguda da böyle bir maddeye rastlanılmadığı, üniversitenin soruşturma aşamasında hazırlattığı raporda kendisine kusur izafe edilmediği, yabancı cisim reaksiyonu tanısı koyan doktorların kendisi ile husumeti olduğu, tıbbi belgelerin incelenmesinden ameliyata giren hemşirelerin gazlı bez sayımını düzgün şekilde yaptığının görüldüğü, olayda kusurunun bulunmadığı, davacının herhangi bir işte çalışmadığından geliri bulunmadığı, bu sebeple maddi tazminata hükmedilemeyeceği iddialarıyla temyize konu kararın aleyhlerine olan kısımlarının bozulması gerektiği ileri sürülmektedir.
@@ -181,6 +205,8 @@ reaksiyonunun hastanın biyolojik ve fiziksel özellikleri göz önüne alınara
 Temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/524 E., 2025/2854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182821400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:...
 

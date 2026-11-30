@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/9450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700709400)
+
 Davacı; bel ağrısı şikayetiyle gittiği davalı hastanede kendisine fıtık teşhisi konulduğunu ve lazerle tedavi önerisini kabul ettiğini, diğer davalı doktorun 17/02/2014 tarihinde kendisini ameliyat ettiğini ve lokal anestezi uygulandığını, ameliyat sırasında bilincini kaybettiğini, dışarıda bekleyen akrabalarına bilgi verilmediğini ve daha sonra açık ameliyat yapıldığını bildirdiklerini, hiçbir muvafakati olmaksızın ameliyatın gerçekleştirdiğini, ameliyat sonrasında ağrılarının devam etmesi nedeniyle tekrar davalı doktora müracaat ettiğini, davalı doktorun kendisini tekrar ameliyat ettiğini, bu kez iki adet platin takacağını bildirmesine rağmen on adet platin takıldığını öğrendiğini, ...
 
 …
@@ -40,6 +42,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 373/1 maddesi 
 
 ## Yargıtay 3. HD 2021/8515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697735500)
+
 Davalı, davacının taleplerinin zaman aşımına uğradığını, kendisi tarafından yapılan sezaryende batın içerisinde spanç veya gaz kompresi kullanılmadığını, davacının son şikayeti üzerine kendisine gelmesi üzerine çalıştığı hastanede tetkiklerinin yapıldığını, daha sonra ise davacının 19 Mayıs Üniversitesi'ne başvurduğunu, sargı bezinin ilk sezaryen ameliyatı sırasında bırakılma ihtimalinin yüksek olduğunu belirterek davanın reddini dilemiştir.
 
 İlk derece mahkemesince, davalı doktorun vekalet görevini yürütürken gerekli titizliği ve özeni göstermediği ve kusurlu olduğu ispat edilemediğinden davanın reddine karar verilmiş, hüküm davacı tarafından istinaf edilmiştir.
@@ -53,6 +57,8 @@ Buna göre; ispat yükü üzerinde bulunan davalı tarafın, dava konusu ameliya
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2019/7607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691862700)
 
 Davacılar vekili, müvekkili ...'in diğer müvekilinin çocuğu, davalının ise dava dışı doktorun Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortacısı olduğunu, doktorun tıbbi kötü uygulaması sonucu müvekkili ...'in down sendromlu olarak dünyaya geldiğini ileri sürerek, tazminat talebinde bulunmuştur.
 
@@ -69,6 +75,8 @@ Somut olayda, anne karnındaki bebeğin down sendromlu olma riskinin yüksek (1/
 SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/5004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591633800)
 
 Davacılar vekili, davacılar ... ile ...'ın müşterek çocukları ... 20/06/2010 tarihinde davalı ... Hizmetlerine ait ...
 
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davacıların İlk Derece Mahkem
 
 ## Yargıtay 13. HD 2018/4364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420209400)
+
 Davacılar, davacıların çocuğu Alperen'in evde düşme sonrası bacağında kırık oluştuğunu ve davalı hastanede gerekli tedavi sürecine başlanıldığını, bacağın alçıya alındığını, daha sonra bekleme süresi sonunda davalı hastane doktorunun talimatı ile alçının alınması işleminin bir hemşire tarafından yerine getirildiğini, bu iş için bir elektrikli testere kullanıldığını, ancak bu alçı kesimi esnasında çocuğun bacağının 20 farklı yerinden kesilerek yaralandığını, olaydan 10 ay sonra dahi yara izlerinin mevcut olduğunu, bu yaşananlar nedeniyle ..... 'in fiziksel bir çok acı yanında hem küçüğün hem de ailesinin psikolojik anlamda da elem ve üzüntü çektiklerini ileri sürerek, davacı ... için 25.000,00.-TL, ... için 25.000,00.-TL manevi, .... için 10.000,00.-TL manevi tazminat olmak üzere toplam 60.000,00.-TL'nin davalıdan tahsiline karar verilmesini istemişlerdir.
 
 Davalı, davanın haksız açıldığını savunarak, davanın reddini dilemiştir.
@@ -102,6 +112,8 @@ SONUÇ: Yukarıda açıklanan nedenle davacıların temyiz itirazının kabulü 
 
 ## Yargıtay 3. HD 2018/1116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406556800)
+
 Davalı; davacıların iddialarının gerçek olmadığı, köpeğin ısırmadığını belirterek, davanın reddini istemiştir.
 
 Mahkemece, davanın kısmen kabulü ile... ... için 3.000 TL, ... ve Penbe ... için ayrı ayrı 1.000'er TL manevi tazminatın olay tarihi olan 13/02/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, maddi tazminat taleplerinin ispat olunamadığından reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
@@ -115,6 +127,8 @@ Mahkemece, davanın kısmen kabulü ile... ... için 3.000 TL, ... ve Penbe ... 
 SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davacı taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404390600)
 
 Davacı vekili, müvekkilinin iki adet hayvanı sigorta teminatı ile koruma altına aldığını, kulak numarası ... olan hayvanın alındıktan sonra yavruladığı ancak daha sonra üç kez tohumlama yapılmasına rağmen gebe kalamadığını ve damızlık vasfını kaybetmesi nedeniyle veteriner hekim tarafından mecburi kesime gönderildiğini, sigorta poliçesinde damızlık vasfının yitirilmesi halinin sigorta kapsamına alındığını ileri sürerek şimdilik 500,00 TL miktarın davalıdan tahsilini talep ve dava etmiştir.
 
@@ -134,6 +148,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin adli 
 
 ## Yargıtay 17. HD 2015/14637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159228700)
+
 Davacı vekili, davalının kasko sigorta poliçesi ile sigortaladığı davacı aracının 14.12.2012 tarihinde dava dışı 3. kişinin sevk ve idaresindeyken başka bir araca çarpmasıyla trafik kazası yaşandığını, daha sonra kazaya sürücü ......'in sevk ve idaresindeki motorsikletin de karıştığını, davacı aracının sürücüsünün ölü var sanıp paniklemesiyle olay yerinden ayrıldığını, sürücünün alkolsüz olduğunu, davacı aracında hasar oluştuğunu, davalının ekspertiz incelemesiyle aracın pert olduğu kararı aldığını; ancak sonrasında kazanın beyan edilen şekilde olmadığı gerekçesiyle ödemeyi reddettiğini, davacının aracını hasarlı haliyle 16.700,00 TL'ye sattığını, aracın kasko değerinin 24.000,00 TL. olduğunu ve araçta 1.400,00 TL. değerinde LPG sistemi bulunduğunu; davacı aracının toplam değerinden satım bedeli düşüldüğünde oluşan 8.700,00 TL. hasar bedelinin kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -151,6 +167,8 @@ Yukarıda anılan Kanun hükümleri gereği ispat yükü üzerinde bulunan daval
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/27050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103134800)
 
 Davacılar, davacı S.. K..'ın, midesindeki yanma ve ekşime şikayeti nedeniyle davalı V.. H..ne gettiğini, 09.03.2005 tarihinde yapılan kolonoskopi sonucunda kolonunun delinmesi nedeniyle hayati tehlikeye maruz kaldığını ve acil olarak ameliyat edilerek delinen bölümün kesildiğini, hastanenin hastane ve ameliyat gideri talep etmeyeceğini beyan etmesine rağmen kendilerinden tedavi giderinin de tahsil edildiğini, 16.03.2005 tarihinde taburcu olduğunu ancak enfeksiyon nedeniyle başka bir hastanede uzunca bir süre tedavi edildiğini, kolonoskopi yapılırken aydınlatılmış onan belgesi alınmadığını, maddi manevi zarara uğradıklarını ileri sürerek davacılardan S..
 
@@ -174,6 +192,8 @@ SONUÇ:Yukarıdaki bentlerde açıklanan nedenlerle temyiz edilen kararın davac
 
 ## Yargıtay 13. HD 2014/13272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103381400)
+
 Davalılar,davanın reddini dilemişlerdir.
 
 Mahkemece, alınan Adli Tıp Kurulu Raporu doğrultusunda, davalılara atfedilecek bir kusur bulunmadığı gerekçeleri ile davanın reddine karar verilmiş,hüküm davacı tarafından temyiz edilmiştir.
@@ -188,6 +208,8 @@ Hastanesi'nde yapılan işlemlerin tıp kurallarına uygun olduğu ..." belirtil
 SONUÇ:Yukarıdaki bentlerde açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/28228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504701500)
 
 Davacılar, çocukları davacı ...'in ateşlenmesi nedeni ile 8.5.2008 tarihinde davalılara müracaat ettiklerini, orada kendisine yapılan IM enjeksiyon uygulamasından sonra yürüme güçlüğü ile bacağında şiddetli ağrı oluştuğunu, başka bir sağlık kuruluşunda 1,5 ay süre ile tedavi gördüğünü, ancak sağ ayağı üzerine basamadığından tıp fakültesine sevk edildiğini, fizik tedavi uygulamasından da sonuç alınmadığını, bu nedenle kısmi işgöremezliğinin bulunduğu gibi, çektiği ağrı ve acılar nedeni ile, yıprandıklarını ileri sürerek , tedavi giderleri ile işgöremezlik kaybından doğan maddi ve manevi tazminatın faizi ile birlikte ödetilmesini istemişlerdir.
 
@@ -204,6 +226,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacılar yarar
 
 ## Yargıtay 13. HD 2013/26901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494590900)
+
 Davacı, özel muayenehanesinde kendisine göğüs kanseri teşhisi koyan davalı doktor ile şirkete ait Kavaklıdere ...Hastanesinde, hastahanenin diğer doktorları tarafından ameliyat edildiğini,davalı doktorun telkini ile alınan göğsü yerine sırtından alınan parça ile yeni bir göğüste yapıldığını, ameliyat sonrasında taburcu olduğunu, ameliyatta gerekli özenin gösterilmemesi nedeniyle, sırtında parça alınan yerde büyük bir yara izi kaldığı gibi sırtta çukurlaşma ve sarkma meydana geldiğini bunun yanında sırtta sürekli ... oluştuğunu, bu olay nedeniyle psikolojik çöküntü içine girdiğini ve psikolojik tedaviye başladığını, psikolog ve ilaçlara toplam 8.000,00 TL harcama yaptığını beyanla, fazlaya dair hakları saklı kalmak kaydıyla 1.000,00 TL maddi tazminat ile 40.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın zamanaşımına uğradığını, davacının tedavisinde ve ameliyatında yapılması gereken her türlü tıbbi işlem ve müdahalenin yapıldığını, davalıların hiçbir kusurunun bulunmadığını savunarak davanın reddini dilemişlerdir.
@@ -216,6 +240,8 @@ Adli Tıp Kurumu 3.İhtisas Kurulu’nun raporuna göre davacı ...'a sağ meme 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/17733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/263936200)
 
 Davacı vekili dilekçesi ile; müvekkilinin 2006 yılı şubat ayı içerisinde burun estetiğinin düzeltilmesi talebi ile davalıya ait olan kliniğe başvurduğunu, davalı tarafından muayene edilerek ....02.2006 tarihinde ameliyat edildiğini, ameliyat sonrası davacının burun estetiğinin düzelmediği gibi solunumunda da çeşitli sıkıntılar oluştuğunu, tekrar yapılan muayenede davalının, davacının kulağından parça alınarak burunda gerekli düzeltmeyi yapabileceğini söylediği ancak bunun için uygun bir yer ve zaman bildirmediklerinden davalının başka bir doktora muayene olmak zorunda kaldığını ve böylece kendisine yanlış tedavi ve uygulama yapıldığını öğrendiği ve 02.02.2007 tarihinde .... ameliyatını olduğunu iddia ederek ....406,88 TL maddi, ....000 TL manevi tazminatının tahsilinin talep ve dava etmiştir.
 
@@ -232,6 +258,8 @@ Buradan mevcut kanıtlar çerçevesinde somut olay değerlendirildiğinde; yukar
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2013/9491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563389400)
 
 Davacılar, kızları ...un aynı yumurta ikizi olan kardeşine göre, gelişme geriliği ve kafasınndaki şekil bozukluğu dolayısıyla 1.3.2008 tarihinde ... Hastanesine götürüldüğünü, davalı doktor ... tarafından muayene edilerek ameliyat edilmesine karar verildiğini, ameliyatın basit bir operasyon denmesine karşın uzun sürdüğünü ve yaklaşık 30 gün yoğun bakımda kaldığını ve 1.4.2008 tarihinde taburcu edildiğini, küçüğün ameliyat sebebiyle felç kaldığını, sağır ve kör olduğunu ileri sürerek, fazlası saklı kalmak kaydıyla 150.000 TL maddi ve 535.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini dilemiştir.
 

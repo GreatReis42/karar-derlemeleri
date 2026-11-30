@@ -8,8 +8,8 @@ konu:
   - "IV. CEZA KOŞULU İLE GECİKME TAZMİNATININ BİRLİKTE İSTENMESİ: CEZAYI AŞAN ZARAR VE MAHSUP"
 bolum: "02-04"
 parca: "2/4"
-sira: "1259-1270"
-karar_sayisi: 12
+sira: "1260-1272"
+karar_sayisi: 13
 onceki: "arsa-payi.02-04.001.md"
 sonraki: "arsa-payi.02-04.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1LDO38F_FatbwhaymCt75ai9Oz0D_evMe/view"
@@ -18,23 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. CEZA KOŞULU İLE GECİKME TAZMİNATININ BİRLİKTE İSTENMESİ: CEZAYI AŞAN ZARAR VE MAHSUP
 
-> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §2. YÜKLENİCİNİN BORÇLARI VE TEMERRÜDÜ › IV. CEZA KOŞULU İLE GECİKME TAZMİNATININ BİRLİKTE İSTENMESİ: CEZAYI AŞAN ZARAR VE MAHSUP · parça 2/4 · sıra 1259-1270. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 23. HD 2016/3398 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238856400)
-
-Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; taraflar arasındaki arsa payı karşılığı inşaat sözleşmesinde, davalı yükleniciye düşen bağımsız bölümlerin kademeli olarak ferağının öngörüldüğü, işin geldiği seviye itibariyle davalı yükleniciye hak ettiği halde 5 adet bağımsız bölümün tapusunun devredilmediği, BK'nın 81. maddesi uyarınca, tapu devrine ilişkin edimlerini yerine getirmeyen davacı arsa sahibinin karşı taraftan edimini yerine getirmesini isteyemeyeceği gerekçesiyle, asıl ve birleşen davanın reddine karar verilmiştir.
-
-…
-
-Bu durumda mahkemece, yüklenici tarafından, davadan önce keşide edilen en son ihtar olduğu anlaşılan 03.11.2009 tarih ve 8554 yevmiye sayılı ihtarname getirtilerek, ihtarname tarihi itibariyle taraflar arasındaki sözleşmenin 4. maddesi uyarınca, yüklenicinin kaç adet bağımsız bölüme hak kazandığı hususunda bilirkişi kurulundan ek rapor alınarak, arsa sahipleri tarafından yükleniciye tapu devri yapılan bağımsız bölümlerin sayısının karşılaştırılması ve buna göre, arsa sahiplerinin yükleniciye inşaatın geldiği seviye itibariyle hak etmiş olduğu bağımsız bölümleri tapularını verip vermediklerinin belirlenmesi, sonucuna göre, davacı arsa sahibinin, asıl davaya konu; gecikme tazminatı ve cezai şart alacağı istemi ve yine birleşen davaya konu; gecikme tazminatı, cezai şart, eksik ve ayıplı işe bedeli ile iskân bedeli istemi hakkında bir karar verilmesi gerekirken, eksik incelemeye dayalı olarak, arsa sahiplerinin tapu devri edimlerine yerine getirmediklerinin kabulü doğru olmamıştır.
-
-…
-
-SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen davada davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, asıl ve birleşen davada davacı yararına BOZULMASINA
-
-…
+> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §2. YÜKLENİCİNİN BORÇLARI VE TEMERRÜDÜ › IV. CEZA KOŞULU İLE GECİKME TAZMİNATININ BİRLİKTE İSTENMESİ: CEZAYI AŞAN ZARAR VE MAHSUP · parça 2/4 · sıra 1260-1272. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 23. HD 2016/1328 K.
 
@@ -223,3 +207,35 @@ Bunun yanında davalı yüklenici, davacı arsa sahibi yararına sözleşme dı�
 …
 
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
+
+## Yargıtay 23. HD 2012/7205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556292300)
+
+Davacılar vekili, arsa sahibi müvekkilleri ile yüklenici şirket ... A.Ş'yi temsilen davalı ... arasında 05.03.2008 taraihinde arsa payı karşılığı inşaat sözleşmesi yapıldığı, sözleşmenin 19. maddesi ile davalının, dairelerin geç teslimi halinde gecikilen her gün için 75,00 TL ödemesinin kararlaştırıldığını, müvekkillerine verilmesi gereken dairelerin, kararlaştırılan sürede teslim edilmediğini ileri sürerek, 34.020,00 TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+
+Davalı vekili, davanın ... A.Ş'ye yöneltilmesi gerektiğini, dairelerin kararlaştılan sürede davacılara teslim edildiğini, cezai şartın yanlış hesaplandığını savunarak, davanın reddini istemiştir.
+
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; taraflar arasındaki sözleşmede inşaatın davacılara teslim edileceği tarihinin açıkça belirtilmediği, inşaat sözleşmesinin 1-8/c. maddesinde anahtar teslim şartının bulunduğu, iskân ruhsatının alınmaması sebebi ile dairelerin teslim edilmiş kabul edilemeyeceği, sözleşmenin 19. maddesinde işin bitirme süresinin 425 ada 18 parsel sayılı taşınmazdaki inşaat için 12 ay, 425 ada 23 parsel sayılı taşınmazdaki inşaat için 18 ay, gecikme cezasının günlük 75,00 TL olarak belirlendiği, dava konusu taşınmazlardan davacı ...'ya ait 425 ada 18 parsel zemit kat 1 no'lu bağımsız bölümde kayıtlı dairenin 27.08.2010 tarihinde kullanma izninin alındığı, diğer dairenin yapı kullanma izninin tespit ve dava tarihinden sonra alındığı, yapı kullanma izin belgesi tespit tarihinden önce alınan 1 no'lu dairenin ise davacılardan ... tarafından ihtirazi kayıt ileri sürülmeden teslim alınması nedeniyle bu daire için gecikme cezası istenemeyeceği gerekçesiyle, davanın kısmen kabulüne, davacı ... için 10.125,00 TL, davacı ... için 17.265,00 TL gecikme tazminatının, dava tarihinden itibaren işleyecek yasal faizi ile birlikte
+davalıdan alınarak davacı tarafa ödenmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
+
+…
+
+Taraflar arasındaki 05.03.2008 tarihli arsa payı karşılığı inşaat sözleşmesinin 19. maddesine göre, yapı ruhsat tarihi işin başlama tarihi olup, işin bitirilme süresi, 18 no'lu parsel için 12, diğer parsellerdeki blok için 18 ay olarak kabul edilmiş, süre ihlâli halinde gecikme cezası günlük 75,00 TL olarak kararlaştırılmıştır.
+
+Arsa payı karşılığı inşaat sözleşmelerinde yüklenicinin edimini süresinde yerine getirmemesi halinde arsa sahibinin gecikmeden doğan tazminatı talep hakkı Kanundan doğan bir haktır. (BK'nın m.106/II) Gecikme tazminatına, işin sözleşmesine göre teslimi gereken tarihten, bağımsız bölümün teslim edildiği tarihe kadarki süre için ihtirazı kayıt aranmaksızın hükmolunur. Gecikme tazminatı, sözleşmede kararlaştırılmamış olsa bile, zararın kanıtlanması koşuluyla, zamanaşımı süresi içerisinde, her zaman, râyiç üzerinden istenebilir; sözleşmede kararlaştırılmışsa, ayrıca zararın kanıtlanmasına gerek yoktur; çünkü, taraflar gecikme zararını baştan kabul ettikleri için, bu kabul hükmü tarafları bağlar. Oysa, BK'nın 158/2.fıkrasında düzenlenen gecikme cezası (ifaya ekli cezai şart), ortada zarar olmasa dahi (BK m.159/I), sadece sözleşmede kararlaştırılmış ise, istenebilir; aksi takdirde talep edilemez. Cezai şart, asıl borca bağlı olup, muaccel olmadan önce fer'i niteliktedir. Dolayısıyla, eserin teslimi ile asıl borç düşünce, fer'i borç olan gecikme cezası da düşer (BK m.113/I). Onun için eseri teslim alırken ihtirazi kayıt (çekince) dermeyan etmek gerekir ( BK m.158/II, son).
+Yani, cezayı isteme hakkı saklı tutularak, eser teslim alınmalıdır. Oysa, gecikme tazminatı, asıl edim borcunun yanında bağımsız bir borç olup, fer'i nitelikte değildir. Bu nedenle, gecikme tazminatını talep edebilmek için eseri teslim alırken ihtirazi kayıt (çekince) koymaya gerek yoktur.
+
+Yanlar arasında imzalanan sözleşmenin 19. maddesinde kararlaştırılan ceza, BK’nın 158/2. maddesinde tanımlanan gecikme cezası (ifaya ekli cezai şart) niteliğindedir. Bu cezanın istenebilmesi için süresinde inşaatın yüklenici tarafından davacı arsa sahibine teslim edilmemesi gerekir. Anılan maddeye göre teslimden sonra bu cezanın istenebilmesi, teslimin ihtirazi kayıtla yapılması veya sözleşmede ihtirazi kayda gerek olmaksızın ceza-i şart istenebileceğine dair bir hüküm bulunmasına bağlı olup, mahkemenin kabulü de bu yöndedir. Sözleşmede, bu şekilde bir hüküm bulunmamaktadır. Açık feragat veya ifayı çekincesiz kabul halinde gecikme cezası isteme hakkı düşer. Davalı tarafça, davacı arsa sahiplerine düşen bağımsız bölümlerin teslim edildiği, bazılarının kiraya verildiği, bir kısmında da arsa sahiplerinin oturduğu savunulmuştur. Davacı tanıklarının bir kısmı da davalının bu savunmasını doğrular şekilde Temmuz 2010 tarihinde bağımsız bölümlerden ikisini kiraladıklarını ifade etmişlerdir.
+
+…
+
+SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
+
+## Yargıtay 15. HD 2012/3464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763201400)
+
+Bu durumda sözleşmenin 19. maddesinde inşaat süresi, 20. maddesinde de ek süre ve bunun sonucu olarak teslim edilmeme halinde dükkan ve daireler için maktu gecikme tazminatı kararlaştırıldığı, sözleşmede gecikme tazminatı, kira ya da gecikme halinde cezai şart ödeneceğine dair hüküm bulunmasa dahi yüklenicinin temerrüdü halinde arsa sahibi BK'nın 106/II. maddesi hükmünce gecikmeden doğan zararlarını istemekte haklı olduğundan mahkemece, davalı-karşı davacı yüklenicinin savunmasında bildirdiği dava dosyası da celp edilip alınacak bilirkişi raporuyla sözleşmeye göre ek süre dahil teslimi gereken tarih ve dava tarihine kadar gecikilen süre tesbit ettirilip, davada sadece 16 nolu işyeriyle ilgili talepte bulunulduğundan davacı arsa sahibinin isteyebileceği kira kaybı (gecikme tazminatı) alacağının hesaplattırılıp hüküm altına alınması gerekirken eksik inceleme ve yanlış değerlendirme ile asıl davanın da reddedilmesi doğru olmamış, kararın bozulması uygun görülmüştür.
+
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı-karşı davacının temyiz itirazlarının reddine, 2. bent uyarınca arsa sahibinin temyiz itirazlarının kabulü ile hükmün davacı-karşı davalı arsa sahibi yararına BOZULMASINA …

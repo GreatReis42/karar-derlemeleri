@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2019/1391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495644600)
+
 Dava, tedavi hatasından kaynaklanan rücuen tazminat istemine ilişkindir.
 
 …
@@ -45,6 +47,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve d
 
 ## Yargıtay 4. HD 2018/4118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425210400)
+
 Davalılar, davanın reddine karar verilmesini savunmuştur.
 
 Mahkemece, bilirkişi raporu benimsenerek davalı doktorun kusurunun bulunmadığı gerekçesiyle davanın davalı ... yönünden esastan reddine; diğer davalı ... yönünden ise davanın yargı yolu nedeniyle reddine karar verilmiştir.
@@ -56,6 +60,8 @@ Davaya konu edilen olayda ... Devlet Hastanesinde doktor olan davalının, göre
 SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davacının davalı ...’a ilişkin temyizi yönünden BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/1981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418447800)
 
 Davalı; kamu görevlisi olduğunu, husumetin kuruma yöneltilmesi gerektiğini, yargı yolu bakımından görevsizlik nedeni ile davanın reddine karar verilmesi gerektiğini savunmuştur.
 
@@ -70,6 +76,8 @@ Davaya konu edilen olayda, davalı doktorun görevi sırasında hatalı müdahal
 SONUÇ: Temyiz olunan kararın açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 19/03/2018 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2017/11211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/381130500)
 
 Davalı, davacının davasını iyi bir şekilde takip etmeyerek gecikmeye sebebiyet verdiğini, davanın henüz sonuçlanmaması nedeni ile davacı avukatın vekalet ücretine hak kazanmadığını savunarak davanın reddini dilemiştir.
 
@@ -87,7 +95,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararın
 
 ## Yargıtay 13. HD 2017/6287 K.
 
-Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr. Mete Ünal tarafından ameliyat yapıldığını, şikayetlerinin geçmemesi üzerine davalıya müracaat ettiğini, 2005 yılında ikinci ameliyatını davalıya Özel ... Hastanesinde yaptırdığını ve sağ yumurtalığının alındığını zannettiğini, 2007 yılında ... ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352973600)
+
+Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr. ... tarafından ameliyat yapıldığını, şikayetlerinin geçmemesi üzerine davalıya müracaat ettiğini, 2005 yılında ikinci ameliyatını davalıya Özel ... Hastanesinde yaptırdığını ve sağ yumurtalığının alındığını zannettiğini, 2007 yılında ... ...
 
 …
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2017/5787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394220900)
+
 Davalılar, davanın reddi gerektiğini savunmuşlardır.
 
 Mahkemece; Adli Tıp Kurumundan alınan rapor uyarınca, davalı doktorun dikkat ve özen borcunu yerine getirmesi, tazmin sorumluluğunun şartlarının oluşmaması nedeniyle hakkındaki dava reddedilmiş, davalı ... Üniversitesi Hastanesi ise, adam çalıştıranın sorumluluğu hükümlerine göre sorumlu tutulabilecek ise de, istihdam ettiği doktorun eylemleri nedeni ile tazmin sorumluluğu doğmadığından bu davalı yönünden de tazminat sorumluluğunun şartlarının oluşmadığı anlaşıldığından davanın reddine karar verilmiştir.
@@ -117,6 +129,8 @@ Davaya konu edilen olayda, davacı, davalı doktorun hatalı ve yanlış tedavis
 SONUÇ: Temyiz olunan kararın yukarıda (1) ve (2) numaralı bentlerde gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/10/2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2016/22979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330156300)
 
 Davacı, kalp kapakçıklarının birinden kaynaklanan rahatsızlık nedeniyle 1997 yılında SSK'dan alınan sevk ile davalı ...... Hastanesine ameliyat olduğunu, ameliyatta SSK'nın verdiği kalp kapakçığı ve malzemenin davalı doktorlar tarafından takıldığını, 1998 yılından itibaren kalp kapakçığım ile ilgili sorunlarım devam ettiğini ve 2002 yılında ... Tıp Fakültesine başvurduğunu ve kalp kapakçıklarımdan ikincisinin de bozulduğunun ortaya çıktığını, bunun üzerine SSK'ya başvurduğunu, SSK Hastanesinde yapılan incelemelerde ciddi bir rahatsızlığım olmadığı söylenmesine karşın bir gece aniden fenalaştığını ve hastaneye kaldırıldığını, 10-15 gün SSK Hastanesinde tedavi gördükten sonra durumunun ciddi olduğunun anlaşıldığını ve tekrar davalı ...
 
@@ -136,6 +150,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle temyiz edilen h�
 
 ## Yargıtay 4. HD 2016/11849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269410900)
+
 Davacı, oğlunun trafik kazası geçirmesi sonucu tedaviye alındığını, davalının ... Hastanesinde beyin cerrahi uzmanı olduğunu, görevi olmasına rağmen gerekli tıbbi müdahaleyi yapmadığını bu nedenle sakat kalmasına katkıda bulunduğunu belirterek maddi ve manevi tazminat talebinde bulunmuştur.
 
 Davalı, davanın reddedilmesi gerektiğini savunmuştur.
@@ -147,6 +163,8 @@ Mahkemece, kamu görevlilerinin görevlerini ifa ederken kasıtlı veya taksirli
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA 05/12/2016 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2016/10565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/268691500)
 
 Davacı, .. bünyesinde çalışan davalı doktor tarafından hatalı ve yanlış şekilde tedavi ve ameliyat edildiğini, bu nedenle bacağında güç kaybı meydana geldiğini belirterek davalıdan maddi ve manevi tazminat talep etmiştir.
 
@@ -164,6 +182,8 @@ SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle davalı yararın
 
 ## Yargıtay 4. HD 2016/9822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269697100)
+
 Dava, tedavi hatası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -180,6 +200,8 @@ SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2016/1622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207262600)
+
 Dava, hatalı tedavi nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -189,6 +211,8 @@ Davaya konu edilen olayda; davalı ...'ün .....'nde doktor olarak görev yaptı
 SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davalı ... yönünden BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/8495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184687800)
 
 Davacı, davalı Özel Mardin Park Hastanesinde prostat teşhisi ile tedavi altına alınıp, ameliyat edildiğini, ancak ameliyat sırasında el ve ayaklarına bağlanan bantlarda elektrik kaçağı olması nedeniyle bacaklarında 3. dereceden yanık oluştuğunu, söz konusu yanıklar nedeniyle iki ay iş ve güçten mahrum kaldığını, Mardin Devlet Hastanesinde doku nakli ameliyatı olmak zorunda kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, 20.000,00 TL maddi, 30.000,00 TL manevi tazminatın yasal faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -201,6 +225,8 @@ Dava, kendisine uygulanan tedavi ve operasyon sırasında gerekli özenin göste
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2015/6622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158294100)
 
 Dava, doktor hatası nedeni ile uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -220,6 +246,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (1 ve 2) sayılı bentlerde gösterilen
 
 ## Yargıtay 4. HD 2015/5453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156505900)
+
 Mahkemece, Anayasa'nın 129/5 ve 657 sayılı Yasa'nın 13/1. maddesi uyarınca husumet yönünden asıl ve karşılık davanın reddine karar verilmiş; hüküm, taraflarca temyiz olunmuştur.
 
 …
@@ -231,6 +259,8 @@ Kural olarak, kamu görevlilerinin görevlerini yerine getirirken verdikleri zar
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle taraflar yararına BOZULMASINA ve taraflardan peşin alınan harçların istekleri halinde geri verilmesine 04/05/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2014/19675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103270300)
 
 Davacı, davalılardan .. Tıp Merkezinde davalı T.. D..'in iki gözüne birden katarak ameliyatı yaptığını, kusurlu eylemleri dolayısıyla iki gözünü kaybettiğini, davalı sigorta şirketinin zararı karşılamadığını ileri sürerek 10.000 TL maddi ve 200.000 TL manevi tazminatın faizi ile tahsilini istemiştir.
 
@@ -244,6 +274,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 4. HD 2014/17525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94787000)
+
 Davaya konu edilen olayda, Nevşehir Devlet Hastanesinde başhekim olan davalının, aynı hastanede doktor olan davacı hakkında haksız soruşturmalar başlattığı, sürekli açığını aradığı, yıpratma kastıyla ithamlarda bulunduğu ileri sürülmüştür. Kamu görevlilerinin görevleri kapsamında yetkisini kullanırken kusurlu eylemleri nedeniyle oluşan zarardan doğan tazminat davaları, idari yargı yerinde ve ilgili İdare aleyhine açılabileceğine göre, somut olayda karşı yana husumet tevcih edilmesi doğru değildir.
 
 …
@@ -251,6 +283,8 @@ Davaya konu edilen olayda, Nevşehir Devlet Hastanesinde başhekim olan davalın
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 22/12/2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2014/13909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94858000)
 
 Dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir.
 
@@ -264,6 +298,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle taraflar yararına
 
 ## Yargıtay 4. HD 2014/13449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94881500)
+
 Davaya konu zarar, V.. M..'ne bağlı bir hastanede yürütülen sağlık hizmeti esnasında meydana gelmiştir. Davalının sorumluluğuna dayanak yapılan olgular, kamu hizmetiyle ilgili ve hizmet kusuruna ilişkindir. İdare’nin, hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı idari yargı yerinde tam yargı davası açılması gerekir. 6100 sayılı HMK'nun 114. maddesinde de yargı yolu dava şartları arasında sayılmış olup dava şartlarının mevcudiyeti mahkemece yargılamanın her aşamasında kendiliğinden gözetilmelidir.
 
 …
@@ -271,6 +307,8 @@ Davaya konu zarar, V.. M..'ne bağlı bir hastanede yürütülen sağlık hizmet
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 20/10/2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2014/10382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94876900)
 
 İlk derece mahkemesince açıklanan olgular gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, davanın kısmen kabulüne karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
 
@@ -281,6 +319,8 @@ Somut olayda; Devlet Hastanesi'nde hemşire olan ve kamu görevlisi sıfatını 
 SONUÇ: Temyiz olunan kararın yukarıda (1 ve 2) nolu bentlerde gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/10379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94876600)
 
 Davacı, başhekim olan davalının, başhekimlik görevini suiistimal ederek hakkında idari soruşturmalar yaptığını, bu idari soruşturmalar sırasında müfettişlere kendisiyle ilgili asılsız beyanlarda bulunduğunu, yer değiştirme cezası almasına neden olduğunu, ayrıca Cumhuriyet Savcılığına iki ayrı asılsız şikayette bulunduğunu belirterek, kişilik haklarına yönelik saldırı nedeniyle oluşan manevi zararının davalıdan tazminini talep etmiştir.
 
@@ -296,17 +336,23 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 4. HD 2014/7388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94724300)
+
 Kaldıki, davalı doktor hakkında görevsizlik kararı verilmesi, idari yargı yerlerinde açılacak davalarda husumetin kimlere yöneltileceğine ilişkin 2577 sayılı İdari Yargılama Usulü Yasası'nın 2. maddesi gereğince, idari yargı yerlerinde ancak ilgili idare kurumunun dava edilebileceği, anılan yasal düzenlemeye göre gerçek ve özel hukuk tüzel kişileri aleyhine idare mahkemelerinde dava açılamayacak olması açısından da doğru görülmemiştir.
 
 SONUÇ: Temyiz edilen kararın, yukarıda (2 ve 3) nolu bentlerde gösterilen nedenlerle BOZULMASINA; davacıların diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 07/05/2014 gününde oyçokluğuyla karar verildi.
 
 ## Yargıtay 4. HD 2014/5892 K.
 
-Davalı doktor Ali Eşbah gerçek kişi olup, gerçek kişiler hakkında idari yargıda dava açılamayacağı gözetilmeyerek mahkemece, yargı yolu bakımından dava dilekçesinin reddine karar verilmesi doğru olmadığı gibi; kararın gerekçesinde kamu görevlilerinin kusurları nedeniyle açılacak olan davalarda husumeti düzenleyen T.C. Anayasası'nın 129/5. maddesinden bahsedilmesine rağmen, sonuç bölümünde yargı yolu yönünden dava dilekçesinin reddine karar verilmiş olması çelişki doğurmuştur. Kararın bu nedenlerle de bozulması gerekir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94636300)
+
+Davalı doktor ... gerçek kişi olup, gerçek kişiler hakkında idari yargıda dava açılamayacağı gözetilmeyerek mahkemece, yargı yolu bakımından dava dilekçesinin reddine karar verilmesi doğru olmadığı gibi; kararın gerekçesinde kamu görevlilerinin kusurları nedeniyle açılacak olan davalarda husumeti düzenleyen T.C. Anayasası'nın 129/5. maddesinden bahsedilmesine rağmen, sonuç bölümünde yargı yolu yönünden dava dilekçesinin reddine karar verilmiş olması çelişki doğurmuştur. Kararın bu nedenlerle de bozulması gerekir.
 
 SONUÇ: Temyiz edilen kararın yukarıda (1) ve (2) numaralı bentlerde gösterilen nedenlerle taraflar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94561700)
 
 Davalılar davanın reddini talep etmiştir.
 
@@ -320,6 +366,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 4. HD 2013/16787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264688500)
+
 Davaya konu zararlı sonucun sağlık hizmetinin sunumu esnasında gerçekleştiği anlaşılmaktadır. Davalı ..., sağlık hizmetlerinin işleyişini denetlemekle görevlidir. Bu görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare’nin işlemi ya da eylemi nedeni ile doğan zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden dikkate alınır. Yerel mahkemece davalı ... hakkındaki davanın yargı yolu bakımından reddine karar verilmesi gerekirken uyuşmazlığın esası incelenerek karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
 
 …
@@ -328,11 +376,15 @@ SONUÇ:Temyiz olunan kararın yukarıda (1) ve (2) nolu bentlerde açıklanan ne
 
 ## Yargıtay 4. HD 2013/16450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/265084800)
+
 Mersin SSK Hastanesi'nde başhekim olan ve kamu görevlisi sıfatını taşıyan davalının, olumsuz sicil verme işlemi ve hakaret niteliğinde olduğu ileri sürülen eylemleri nedeniyle tazminat isteminde bulunulmuştur. Yukarıda açıklanan ilkeler ışığında, davanın idari yargı yerinde ve idareye karşı açılması gerekir. Davalıya husumet yöneltilemez. Husumet yokluğu nedeniyle davanın reddi yerine, işin esasının çözümlenmesi doğru görülmemiş ve bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre …
 
 ## Yargıtay 4. HD 2013/15866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264146700)
 
 Dava, davalı doktorun yanlış ve hatalı tedavisi nedeniyle maddi ve manevi tazminat talebine ilişkindir.
 
@@ -345,6 +397,8 @@ Mahkemece açıklanan olgu gözetilerek, işin esası incelenip varılacak sonuc
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/10571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989120800)
 
 Davacı, kendi eczanesinden temin edilen yanlış ilacın, davalı hastane görevlisi tarafından dikkat edilmeyerek dava dışı şahsa yapılan tıbbi müdahale esnasında kullanıldığını, meydana gelen zararın, dava dışı şahıs tarafında açılan dava sonucunda ödendiğini belirterek, tek başına ödemek zorunda kaldığı meblağın davalıdan rücuen tahsilini istemiştir.
 
@@ -360,6 +414,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peş
 
 ## Yargıtay 4. HD 2013/7581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264462400)
+
 Dava, kamu görevlisi olan hekimin kusuru nedeniyle açılan manevi tazminat istemine ilişkindir.
 
 …
@@ -369,6 +425,8 @@ Davaya konu edilen olayda; hekim olan ve kamu görevlisi sıfatını taşıyan d
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 22/04/2013 gününde oyçokluğuyla karar verildi.
 
 ## Yargıtay 4. HD 2013/6414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262576600)
 
 Haydarpaşa Numune Hastanesi'nde hekim olan ve kamu görevlisi sıfatını taşıyan davalıların, hatalı ameliyat yaptıkları ileri sürülerek tazminat isteminde bulunulmuştur. Yukarıda açıklanan ilkeler ışığında, davanın idari yargı yerinde ve idareye karşı açılması gerekir. Davalılara husumet yöneltilemez. Mahkemece, husumet yokluğu nedeniyle davanın reddi gerekir. Mahkemece, uyuşmazlığın esasının çözümlenmesi yerinde görülmemiş ve bozmayı gerektirmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/41137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103463300)
+
 Davacılar, davacı E.. D..'ın hamileliğini takip eden davalı doktor T..
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın da
 
 ## Yargıtay 13. HD 2014/34506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103198500)
+
 Davalı E.. B.. davaya cevap vermemiş, diğer davalılar kusurlarının bulunmadığını savunarak davanın reddini dilemişlerdir.
 
 Mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
@@ -54,6 +58,8 @@ Borçlar Kanunu’nun vekâlet akdini düzenleyen 502 ve devamı maddeleri uyar�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/29243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103331000)
 
 Davacı, 2007 temmuz ayında halsizlik şikayeti ile davalı tıp merkezine başvurduğunu, akciğer filmi sonrası akciğer iltihabı teşhisi konulduğunu ve antibiyotik tedavisi uygulandığını, şikayetlerinin geçmemesi üzerine tekrar aynı yere başvurduğunu ve yine aynı ilaçların verildiğini, bu ilaçların üst üste kullanılmaması gerektiğini dahi sonradan öğrendiğini, iyileşme sağlayamaması üzerine aradan 7,5 ay geçtikten sonra kızının ısrarı ile Ege Tıp Fakultesi Hastanesine başvurduğunda akciğer kanseri teşhisi konulduğunu ve ilk çekilen röntgende dahi bu durumun farkedilebilir olduğunu öğrendiğini, hatalı teşhis nedeniyle zaman kaybettiği gibi tedavisinin de daha sıkıntılı olduğunu, davalı tıp merkezi ve doktorların kusurlu eylemleri nedeniyle sorumlu olduklarını ileri sürerek 50.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemişlerdir.
 
@@ -69,6 +75,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/28838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103353900)
+
 Davacılar, davacı Ümmü'nün hamileliği boyunca davalı doktorun takibinde olduğunu, hamilelik döneminde bebekte hiçbir patalojik durum saptanamadığını, ancak bebeğin davalı doktor tarafından sezaryanla yapılan doğumu sonunda sol kolunun ve iki ayağının olmadığını ayrıca büyüme güçlüğünün bulunduğunu, bebeğin tüm vücut fonksiyon kaybının % 74 olup, ağır özürlü olduğunu, davalının sıradan bir hastanede tespit edilebilecek bu rahatsızlıkları tespit edememekte kusurlu olduğunu ileri sürerek, maddi tazminata karar verilmesini istemiştir.
 
 Davalı, davacının 30-32. Haftalardaki muayenesinde "amniyotik bant sendromu" hastalığından şüphelenildiğinden sezaryanla doğumun gerçekleştirildiğini, mesleki bir hata ve kusurunun bulunmadığını, savunarak davanın reddini dilemiştir.
@@ -82,6 +90,8 @@ Bu olgular karşısında, mevcut raporun olayda davacıların iddialarını kar�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/22861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103072600)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -101,6 +111,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 3. HD 2014/12973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88249100)
+
 Davalı cevap dilekçesinde; Tıp biliminin bütün kurallarına uygun bir müdahale yapılmış olduğundan müvekkiline kusur izafe edilemeyeceğini belirterek, davanın reddini talep etmiştir.
 
 …
@@ -113,6 +125,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2014/12748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88480800)
+
 Davacı vekili dilekçesi ile; müvekkili davacının, davalı diş hekimiyle (1998 yılında) üst dişler çekilerek yerlerine kemik tozu konulduktan sonra 4 adet implant yapılması ve her iki çene için 28 porselen diş yapımı hususunda anlaştıklarını (karşılığında 4000 Dolar+4000 Mark verileceğini); tedavinin başlamasından itibaren 10 yıllık bir süre geçtiği halde tedavinin tamamlanamadığını ve ciddi sağlık problemleri yaşadığını, 10 yıllık süre geçtiğinden implantların kullanma süresinin de dolduğunu; bu konuda daha uzman olan (Prof.) hocaya giderek tedavisini yaptırdığını; ancak, davalının, davacı ile birlikte hocaya giderek ücreti (21.750 TL) üstlendiği halde, edimini yerine getirmediğini, kendisinin ödemek zorunda kaldığını ileri sürerek; ödediği ücret ve diğer tedavi süresince yaptığı masraflar nedeniyle 30.000 TL maddi ve çektiği acı ve ızdırap nedeniyle de 100.000 TL manevi tazminatın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde; davanın haksız ve yasal dayanaktan yoksun olduğunu savunup; davanın reddini istemiştir.
@@ -124,6 +138,8 @@ TMK.nun 6.maddesine göre, “bir vakıadan kendi lehine haklar çıkaran (iddia
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2014/1498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348714300)
 
 Davacı, gözlerindeki miyop rahatsızlığı nedeni ile davalı hastaneye müracaat ettiğini, yapılan tetkik ve muayene sonucunda ameliyatla gözlükten kurtulacağının söylendiğini ve 31.1.2009 tarihinde diğer davalı doktor tarafından lasik, lazek ameliyatı yapıldığını, ancak ameliyat sonrasında görme kusurunun giderilemediği gibi, miyobunun daha da arttığını, bu nedenle uzun süre ışın tedavisi uygulandığını ancak sonuç alınamadığını ve sol gözde %84 ve sağ gözde %60 görme kaybının oluştuğunu ileri sürerek, davalıların kusuru nedeni ile maddi ve manevi tazminatın olay tarihinden yasal faizi ile müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -140,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme talebinin k
 
 ## Yargıtay 13. HD 2013/28332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509217900)
+
 Davacılar, davalılardan ...'ın cerrah, ...'ın narkozcu olduğunu, davalıların ... hastası olan murisleri ... gerekli tetkik ve araştırma yapmadan ve gerekli önlemleri almadan gereğinden fazla narkoz vererek ölümüne sebep olduklarını ileri sürerek fazlaya dair haklar saklı kalmak üzere davacı .... için 5.000,00 TL, davacı ... için 3.000,00 TL tazminatın davalılardan müştereken ve müteselsilen alınmasına karar verilmesini istemişlerdir.
 
 Davalılar,....için cerrahi müdahale yapılmadan önce yapılması gereken tüm tıbbi araştırmalar ve tetkiklerin yapıldığını bu yapılan tıbbi tetkiklerden sonra hastanın ameliyata alındığını, savunarak davanın reddini dilemişlerdir.
@@ -154,6 +172,8 @@ Mahkemece değinilen bu yön gözardı edilerek yazılı şekilde eksik inceleme
 SONUÇ:Açıklanan nedenlerle davacı tarafından temyiz olunan mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/28331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509216000)
 
 Davacı, 2009 yılı Ağustos ayında adet kanamalarının gecikmesi üzerine gebelikten şüphelendiğini ve yapılan test sonucunda hamile olduğunu anladığını, çocukluğunda geçirdiği çocuk felci nedeniyle bedensel engelli bulunması, troid hastası olması ve gelişme geriliği bulunan bir çocuğunun daha bulunması nedeniyle duyduğu endişe ile gebeliğini sonlandırmak istediğini, 13/08/2009 tarihinde davalı ... Merkezi'ne başvuruda bulunduğunu, davalı Doktor ... tarafından yapılan muayenede 7 haftalık gebe olduğunun anlaşıldığını ve kürtaj işlemi gerçekleştirdiğini, kürtaj operasyonu sırasında rahminin delindiğini ve bağırsağının yırtıldığını, dışkı gelmeye başlaması ile hayati tehlike arz eden bir durum ile karşı karşıya kaldığını acilen tam teşekküllü bir devlet hastanesinde ameliyat edilmez ise hayatını kaybedebileceğinin söylendiğini, ...
 
@@ -171,6 +191,8 @@ SONUÇ:Açıklanan nedenlerle davacı tarafından temyiz olunan mahkeme kararın
 
 ## Yargıtay 13. HD 2013/22457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566261700)
+
 Davacı, hamile olup kontrol ve doğum hazırlıkları için davalılardan Dr....'e 28.08.2005 tarihinde müracaat ettiğini, aynı tarihte diğer davalı şirketin...
 
 …
@@ -187,6 +209,8 @@ SONUÇ:Açıklanan nedenlerle davacı tarafından temyiz olunan mahkeme kararın
 
 ## Yargıtay 13. HD 2013/13976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761637000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, Adli Tıp Kurumu 3.İhtisas Kurulu ve itiraz üzerine Adli Tıp Kurumu Genel Kurulunun düzenlemiş olduğu raporlarda küçüğün ameliyat ve tedavisi sırasında yapılan işlemlerin tıp kurallarına uygun olduğu, davalı hekim ve hastanenin küçüğün ölümünde herhangi bir kusurlarının olmadığının tespit edildiği gerekçeleri ile davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
@@ -198,6 +222,8 @@ Bir davada dayanılan maddi olguları hukuksal açıdan nitelendirmek ve uygulan
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden davacılar yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2012/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745912000)
 
 Davacılar, müşterek murisleri ...’ın 24.08.1998 tarihinde davalı şirkete ait özel hastanede sezeryan ameliyatı ile doğum yaparken beyin fonksiyonlarının durup komaya girdiğini, anestezi uzmanı olan davalı doktorun kusurlu davranışı nedeniyle komadan çıkamayıp 04.09.1998 tarihinde vefat ettiğini, bu nedenle maddi ve manevi zarara uğradıklarını ileri sürerek, toplam 100.000.000.000 TL maddi ve manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini istemişlerdir.
 
@@ -213,6 +239,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının tüm, 
 
 ## Yargıtay 13. HD 2011/16535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759624300)
+
 Davacılar oğulları ... adına velayeten açtıkları davada, ...'ın zatürre tanısı ile ... hastanesinde tedavi gördüğünü, tedavi neticesinde enjeksiyon yapılmasına karar verilerek buna yönelik ilaç verildiğini, verilen enjeksiyonu yaptırmak üzere davalı polikliniğe başvurduğunu, davalı ... tarafından enjeksiyonun yapıldığını, bu enjeksiyon nedeniyle bacağında rahatsızlık oluştuğunu, Hacettepe Hastanesinde "düşük ayak peroneal sinir hasarı "tanısı konulduğunu, bu durumun tamamen enjeksiyona bağlı olduğunu ileri sürerek toplam 8.000,00 Tl maddi tazminat talebinde bulunmuşlardır.Birleşen dava ilede her bir davacı için 7.000 Tl manevi tazminat istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -227,6 +255,8 @@ görevine konu işi görürken yöneldiği sonucun elde edilmemesinden sorumlu d
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı temyiz edilen hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/14623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762028900)
 
 Davacı, sol gözündeki görme zayıflığı nedeniyle davalı kliniğe müracaat ettiğini, diğer davalı doktor tarafından sol gözünün 4 defa ameliyat edildiğini, ancak hatalı davranışlar nedeniyle sol gözünün görme yeteneğini kaybettiğini ileri sürerek 5000 TL maddi, 30.000 Tl manevi tazminatın tahsilini istemiştir.
 
@@ -244,6 +274,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle; temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2011/10360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762049100)
+
 Davacı, 4.10.2007 tarihinde rahatsızlandığını, davalı hastaneye başvurduğunu, davalı doktor ... tarafından bel fitığı teşhisi konulduğunu, ertesi gün için ameliyat kararı verdiğini, gece hastaneye yatış yaptığını, gece sol bacağına hemşinenin iğne yapması sonrası bacağında uyuşma olduğunu, ameliyat olmasından sonrada sol bacağındaki uyuşmanın halen geçmediğini, yanlış tedavi uygulandığını, davalıların özensiz ve kusurlu davranışları sonucu ortaya çıkan zarardan davalıların sorumlu olduklarını ileri sürerek 20.000 TL maddi veçektiği elem ve ıstırabın karşılığı olarak 50.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -259,6 +291,8 @@ Mahkemece, Adli Tıp Kurumu 3.ihtisas Kurulunun 21.06.2010 tarihli raporu ile da
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765561900)
 
 Eser sözleşmesi hükümlerine göre, davalı doktorun yükümlülüğü taahhütlerine, tıbbın gereklerine ve iyiniyet kurallarına uygun şekilde estetik ameliyatı gerçekleştirmek, davacının yükümlülüğü de bedeli ödemektir. Davacının ameliyat için kararlaştırılan bedeli ödediği uyuşmazlık konusu değildir. Davacı, davalı doktorun yükümlülüklerini yerine getirmediği, taahhütlerine ve tıbbın gereklerine uygun ameliyat yapmadığı, estetik amaçlı ameliyatın başarısız olduğu, davalı tarafın kendisinden tahsil ettiği bedele hak kazanmadığını iddia ederek bu davayı açmıştır. Davanın dayanağını BK'nın 360. maddesi oluşturmaktadır.
 

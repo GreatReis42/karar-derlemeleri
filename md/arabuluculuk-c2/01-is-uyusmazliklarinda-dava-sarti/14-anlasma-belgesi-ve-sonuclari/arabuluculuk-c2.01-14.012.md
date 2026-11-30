@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2023/17832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986046200)
+
 Arabuluculuk anlaşma tutanağının iptali istemine ilişkin bir davada, arabuluculuk faaliyetinin hiç yapılmadığı veya usulüne uygun yapılmadığı ya da irade fesadı iddiası ileri sürüldüğünde her durumda ispat yükü davacıya aittir.
 
 Somut uyuşmazlıkta davacı vekili tarafından, müvekkilinin ... sözleşmesinin davalı tarafından feshedilmesinden bir gün sonra baskı ve zorlama ile müvekkiline ihtiyari arabuluculuk anlaşma tutanağı imzalatıldığı, bu süreçte iradesinin fesada uğratıldığı, arabuluculuk görüşmesinin önemi ve hukuki boyutu hakkında bilgilendirme yapılmadığı ileri sürülmüş; davalı tarafından ise davacının serbest iradesi ile arabuluculuk tutanaklarını imzaladığı savunulmuştur.
@@ -31,6 +33,8 @@ Dosya dinlenilen davacı ... soyut ve genel nitelikte beyanlarda bulunmuş olup 
 Ayrıca davacının arabuluculuk faaliyeti sırasında arabuluculuğun esasları, süreci ve hukuki sonuçları konusunda bilgilendirildiği, dosyada mevcut arabuluculuk ilk oturum açılış tutanağı, anlaşma tutanağı, arabuluculuk son tutanağı ve arabulucu tarafından İlk Derece Mahkemesine gönderilen cevabi yazıdan anlaşılmaktadır. Bu durumun aksi de davacı tarafından ispat edilememiştir. O hâlde, Bölge Adliye Mahkemesince ispatlanamayan davanın reddi yerine yanılgılı değerlendirme ile kabulüne karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2023/15580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980805000)
 
 İlâmın İlgili Hukuk bölümünde yer verilen yasal düzenlemeler ile ilke ve esaslara göre somut uyuşmazlık değerlendirilecek olursa davacı fazla çalışma ücretlerinin ödenmemesi ve psikolojik tacize maruz kalması nedeniyle 03.09.2021 tarihinde istifa ettiğini, ihbar öneli içinde çalışmaya devam ettiğini, 08.10.2021 tarihinde ihtiyari arabuluculuk yolu ile kendisine önceden hazırlanan arabuluculuk tutanaklarının imzalatıldığını, arabulucunun aynı zamanda davalının vekili olduğunu, tarafsızlığından şüphe duyulan bu hususta bilgilendirilmediğini, arabulucunun vekilliğini yaptığı şirketin çıkarlarını gözeterek hak ettiği işçilik alacaklarından mahrum kalmasına sebebiyet verdiğini ileri sürmüş; davalı ise davacının istifa suretiyle işten ayrıldığını, ihbar öneli dolduktan sonra işyerinden ayrıldığını, davacının arabuluculuk evrakını rızası ile imzaladığını, psikolojik tacize maruz kaldığı ve fazla çalışma yaptığı iddialarının doğru olmadığını, müvekkili Şirket ve grup şirketlerinin ticaret ve ... hukukuna ilişkin ihtiyari arabuluculuk işlerinin taraflar kabul ettikçe Av. Arb.
 E.B. tarafından yapıldığını, arabulucunun Şirket vekili olmadığını, kaldı ki vekil olsa dahi bu hususun arabuluculuğa engel teşkil etmediğini, arabulucunun telefon ile anlatması ve söylemesi gereken bütün hususları davacıya ilettiğini savunmuştur.
@@ -47,6 +51,8 @@ Bu açıklamalara göre davacının arabuluculuk anlaşma belgesinin, arabulucul
 
 ## Yargıtay 9. HD 2023/15354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986094600)
+
 Somut uyuşmazlıkta dosya içerisinde davacının 05.....2020 tarihli kendi isteği ile işten ayrılmak istediğine dair istifa dilekçesi, aynı tarihli davalı işveren tarafından arabulucuya başvurulduğuna dair arabulucu belirleme tutanağı ve ihtiyari arabuluculukta bilgilendirme tutanağı ile hukuk uyuşmazlıklarında ihtiyarı arabuluculuk anlaşma tutanağı bulunmaktadır.
 Anlaşma tutanağında "Taraflar müzakere sonucunda, Taraf 1 işçi, 05.....2020 tarihinde yazılı olarak verdiği dilekçe ile istifa etmesi sebebiyle ... akdi sonlandırılmış, istifa ettiğinden kıdem tazminatı hakkı olmadığından, ihbar süresi olmadığından ihbar tazminatı, ... günleri ödendiğinden ... ücreti, yıllık izinlerini ücreti ödenerek kullandırıldığından yıllık izin ücreti, hafta tatili ücreti ödendiğinden hafta tatili ücreti alacağı olmadığı, kalmadığı bundan kaynaklı maaş ve her türlü ücret ve tazminat taleplerinin de olmadığı, taraf 2 işverenden talep etmeyeceğini kabul ve taahhüt etmiş, işbu tutanakla işvereni işçilik alacaklarına dair herhangi bir baskı altında kalmadan ibra etmiştir.Ayrıca, kanundan ve sözleşmeden kaynaklı hak ve alacağı olmadığından, taraflar, işçilik alacakları yönünden birbirlerini ibra ederler." ibarelerinin bulunduğu görülmüştür. Yine anlaşma tutanağında görüşmenin pandemi nedeniyle telekonferans aracılığıyla yapıldığı belirtilmiştir.
 Ancak anlaşma tutanağında belirtilenin aksine 05.....2020 tarihli "İhtiyari Arabuluculukta Bilgilendirme Tutanağı" başlıklı belgede arabulucu tarafından, tarafların birlikte adresine gelerek arabuluculuk yoluna başvurmak istediklerinin ve bunun üzerine arabulucu tarafından sözlü olarak bilgilendirildiklerinin belirtildiği görülmektedir.
@@ -55,11 +61,15 @@ Yukarıdaki açıklamalar ışığında davacının arabuluculuk anlaşma tutana
 
 ## Yargıtay 9. HD 2023/11652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984314300)
+
 Somut uyuşmazlıkta, davacı 21.01.2021-17.08.2021 tarihleri arasında davalıya ait işyerinde demirci ustası olarak çalıştığını, ... sözleşmesinin haksız olarak feshedildiğini ileri sürerek ihbar tazminatı ile bir kısım işçilik haklarının davalıdan tahsiline karar verilmesini talep etmiştir. Davalı, davacının talep ettiği alacakların arabuluculuk faaliyetine konu edildiğini, yapılan müzakereler sonucunda anlaşmaya varıldığını ve arabuluculuk anlaşma tutanağı düzenlendiğini, anlaşılan konularda dava açılamayacağını savunarak davanın reddini istemiştir.
 
 Bu açıklamalara göre somut olayda olduğu gibi davalının ihtiyari arabuluculuk anlaşma belgesi sunarak davanın reddini savunduğu bir alacak davasında, anlaşma belgesinin geçersizliğinin davacı tarafça ileri sürülmüş olması iddianın genişletilmesi mahiyetinde değerlendirilemez. Bölge Adliye Mahkemesi kararının gerekçesi belirtilen yönden hatalı ise de tüm dosya kapsamına göre karar sonucu itibarıyla yerinde görüldüğünden bu husus bozma sebebi yapılmamıştır.
 
 ## Yargıtay 9. HD 2023/11604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984314200)
 
 Somut uyuşmazlıkta ... sözleşmesinin haklı bir neden olmaksızın sonlandırıldığını ileri süren davacı; ihbar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir. İlk Derece Mahkemesince; 26.09.2018 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işbu alacak davasında ön sorun olarak incelenip anlaşma belgesinin geçersiz olduğu sonucuna varılmasından sonra ihbar tazminatı talebinin kabulüne karar verilmiştir.
 
@@ -71,11 +81,15 @@ Uyuşmazlık, taraflar arasındaki ihtiyari arabuluculuk anlaşma tutanağının
 
 ## Yargıtay 9. HD 2023/8936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922525600)
+
 Uyuşmazlık, taraflar arasında imzalanan ihtiyari arabuluculuk anlaşma belgesinin iptali istemine ilişkindir.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) "Tarafların aydınlatılması" kenar başlıklı 11 ... maddesinin birinci fıkrası uyarınca arabulucu, arabuluculuk faaliyetinin başında, tarafları arabuluculuğun esasları, süreci ve sonuçları hakkında gerektiği gibi aydınlatmakla yükümlüdür.
 
 ## Yargıtay 9. HD 2023/8010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917976500)
 
 Uyuşmazlık, arabuluculuk sürecinin kanuna uygun şekilde yürütülüp yürütülmediğine ve buna göre dava konusu ihtiyari arabuluculuk anlaşma tutanağının iptalinin gerekip gerekmediğine ilişkindir.
 
@@ -93,6 +107,8 @@ Uyuşmazlık, arabuluculuk sürecinin kanuna uygun şekilde yürütülüp yürü
 
 ## Yargıtay 9. HD 2023/6717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911764300)
+
 Uyuşmazlığın giderilmesi istemine konu dava dosyaları incelendiğinde, ... Bölge Adliye Mahkemesi 9. Hukuk Dairesince, davalı tarafından doğrudan davacıya fesih iradesi yönlendirilmediği, davacıların işverenin 17.01.2019 ve 24.01.2019 tarihli duyurularından sonra ihtiyari arabulucuya başvurarak davalı işverenle anlaşma yolu ile ... sözleşmesini sonlandırdığı ve bu kapsamda kıdem tazminatı, ihbar tazminatı, iki aylık ücret alacağı gibi ödemeler yapıldığı, baskı altında iradesi sakatlanarak ihtiyari arabulucuya başvurulduğu iddia edilmiş ise de sendika üyesi olan davacı işçiler açısından bu hususu ispata elverişli delil sunulmadığı, bu durumda ... sözleşmesi fesih ile değil ihtiyari arabuluculuk faaliyeti sonunda anlaşma ile sona erdiğinden sendikal tazminat talebinin reddine karar verilmesi gerekirken kabulünün hatalı olduğu gerekçesiyle ilk derece mahkemelerinin hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmişken; ... Bölge Adliye Mahkemesi 8.
 Hukuk Dairesince, ihtiyari arabuluculuk görüşmesi tutanağında sendikal tazminat konusunda başvuru bulunmadığı gerekçesiyle ... sözleşmesinin feshinin sendikal nedene dayanıp dayanmadığı konusunda değerlendirme yapıldığı anlaşılmıştır. Dolayısıyla kesinleşen ... Bölge Adliye Mahkemesi 8. ve 9. Hukuk Daireleri kararları arasındaki uyuşmazlığın, taraflar arasında yürütülen ihtiyari arabuluculuk faaliyetinin sendikal tazminat istemine engel olup olmadığı noktasında toplandığı görülmektedir.
 
@@ -108,6 +124,8 @@ Yapılan bu açıklamalara göre uyuşmazlığın, ihtiyari arabuluculuk anlaşm
 
 ## Yargıtay 9. HD 2023/4821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924584700)
+
 İnceleme konusu uyuşmazlıkta davacı 02.08.2005-19.08.2015 tarihleri arasında davalıya ait işyerinde ... makinası bakım ve onarım ustası olarak çalıştığını, ... sözleşmesinin haksız olarak feshedildiğini ileri sürerek ihbar ve kıdem tazminatı ile bir kısım işçilik haklarının davalıdan tahsiline karar verilmesini talep etmiştir. Davalı, davacının talep ettiği alacakların arabuluculuk faaliyetine konu edildiğini, yapılan müzakereler sonucunda anlaşmaya varıldığını ve arabuluculuk anlaşma tutanağı düzenlendiğini, anlaşılan konularda dava açılamayacağını savunarak davanın reddini istemiştir.
 
 Bilindiği gibi, 6325 sayılı Kanun'un 18 inci maddesinin beşinci fıkrasında arabuluculuk faaliyeti sonucunda anlaşmaya varılması hâlinde anlaşılan hususlarda dava açılamayacağı emredilmektedir. Söz konusu hükme yönelik değerlendirmenin sonucu, anlaşma belgesinin iptali talebinin alacak davasında bir ön sorun olarak ileri sürülüp sürülemeyeceği bakımından önem taşımaktadır.
@@ -115,6 +133,8 @@ Bilindiği gibi, 6325 sayılı Kanun'un 18 inci maddesinin beşinci fıkrasında
 Belirtilen sebeple somut uyuşmazlıkta; davacıya, anlaşma belgesinin iptali konusunda ayrı bir dava açmak üzere kesin süre verilmelidir. Kanuna uygun olarak verilen kesin süreye rağmen bu tür bir dava açılmaması hâlinde, ihtiyari arabuluculuk anlaşma belgesine değer verilerek 6325 sayılı Kanun'un 18 inci maddesinin beşinci fıkrası uyarınca davanın usulden reddine karar verilmelidir. Süresi içinde anlaşma belgesinin iptali istemi ile dava açılması durumunda ise bu dava, bekletici mesele yapılmalıdır. Mahkemece bu husus gözetilmeksizin davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmesi usul ve kanuna aykırıdır.
 
 ## Yargıtay 9. HD 2023/1140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924253600)
 
 Somut uyuşmazlıkta, davacının 12.01.2021 tarihinde saat 14.22'de arabulucu İ.A'ya gönderdiği e-posta içeriğinde "CarrefourSA tarafından 12 ocak tarihinde görev değişikliği teklifinde bulunuldu, ... bu değişikliği kabul etmemem sebebiyle işveren ile arabuluculuk görüşmesi yapmayı ve arabulucu olarak sizinle ilerlemeyi talep ediyorum." şeklinde talepte bulunduğu, 12.01.2021 tarihli arabuluculuk ilk oturum tutanağında arabuluculuk görüşmesinin Şirket adresinde saat 14.30'da başladığının ve aynı saatte sona erdiğinin belirtildiği tespit edilmektedir. Arabuluculuk anlaşma tutanağında ise yapılan görüşme sonucunda davacıya kıdem tazminatı, yıllık izin, 1 aylık ikramiye ve 15 günlük ücreti olmak üzere net 183.793,99 TL ödeneceği kararlaştırılmıştır.
 
@@ -132,6 +152,8 @@ Tüm dosya kapsamına göre yapılan değerlendirmede, davacı tarafından Şirk
 
 ## Yargıtay 9. HD 2023/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892654100)
+
 Somut olayda davacı vekili tarafından, işverence arabulucu ile görüştürülmeden birçok belge imzalatıldığı, işe iade konusunda herhangi bir bilgilendirme yapılmadığı hâlde telefonla arabulucu ile görüştürülüp "Haklarını aldın mı?" şeklindeki soruya aldığını ifade ettiği ve bunun üzerine görüşmenin sona erdirildiği, arabuluculuk sürecinin usulüne uygun yürütülmediği ileri sürülmüş; davalı tarafça davacının arabuluculuk tutanaklarını rızasıyla imzaladığı savunulmuştur.
 
 Yargılama sırasında dinlenen davalı tanıklarından Ö.L.T., davacının performansından dolayı işten çıkarıldığını, personele arabuluculuk evraklarını kendisinin imzalattığını, davacıya da kendisinin imzalattığını, arabuluculuk görüşmesinde kendisinin bulunmadığını ama davacının 5 sayfalık bir evraka kendi rızası ile imza attığını, önce evrakları imzalatıp sonra arabulucu ile görüştürdüklerini, çoğunlukla arabulucu A.B. ile çalıştıklarını, davacı vekilinin sorusuna cevaben, tanık M. Bey'in davacının alacakları ile ne kadar kıdem ve ihbar tazminatı alacağını hazırladığını, kendi görevinin sadece evrakları imzalatmak olduğunu, tanık M. Bey'in alacakları belirleyip A. Bey'e gönderdiğini, A. Bey'in de tutanakları hazırlayıp kendilerine gönderdiğini, sürekli uyguladıkları sistemin bu yönde olduğunu ve davacıya özel uygulama bulunmadığını beyan etmiştir.
@@ -145,11 +167,15 @@ Dosya kapsamından arabuluculuk sürecinin 6325 sayılı Kanun ve Hukuk Uyuşmaz
 
 ## Yargıtay 9. HD 2023/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862707200)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma tutanağının geçerli olup olmadığı ile buna bağlı olarak fazla çalışma, ... bayram ve genel tatil ile hafta tatili ücret alacağı taleplerinin davaya konu edilip edilemeyeceğine ilişkindir.
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18 inci maddesi, 6098 sayılı Kanun'un 20 nci maddesi ile 30 ila 39 uncu maddeleri.
 
 ## Yargıtay 9. HD 2022/11575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836471300)
 
 Dava şartı olan arabuluculuk sürecinde, arabulucu tarafından düzenlenen 01.11.2021 tarihli son tutanak incelendiğinde, sürecin anlaşma ile sonuçlandığı görülmektedir. İlk Derece Mahkemesince sözü edilen anlaşma belgesi, ilam niteliğinde belge olarak kabul edilmiştir. Ne var ki 01.11.2021 tarihli belge, sadece taraf vekilleri ve arabulucu tarafından imzalanmış; asıllar tarafından imzalanmamıştır.
 
@@ -160,6 +186,8 @@ Dosyadaki bilgi ve belgelere göre kararın İlgili Hukuk kısmının (5) numara
 Şu halde arabulucu tarafından düzenlenen 01.11.2021 tarihli anlaşma belgesi, ilam niteliğinde belge değildir.
 
 ## Yargıtay 9. HD 2022/7792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798223200)
 
 Taraflar arasında düzenlenen 17/04/2019 tarihli "Arabuluculuk Son Tutanağı ve Anlaşma Belgesinin" incelenmesinde; davacı ve davalıların ...lan müzakere sonucunda kıdem tazminatı, ihbar tazminatı, ubgt alacağı, fazla mesai ücreti, yıllık izin ücreti, ücret alacağı, hafta tatili, yol ve yemek alacağı, agi alacağı ve tüm işçilik alacakları hususunda anlaştıkları ve belirtilen alacak kalemleri için tekrar dava açılamayacağını kabul ettiklerini belirtir" tutanağı, anlaşarak imzaladıkları tespit edilmiştir.
 

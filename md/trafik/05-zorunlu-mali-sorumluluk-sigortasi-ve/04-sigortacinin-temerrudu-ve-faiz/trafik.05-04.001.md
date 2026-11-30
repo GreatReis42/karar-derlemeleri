@@ -20,21 +20,31 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845347300)
+
 2918 sayılı KTK.nun 99/1. maddesi ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları\`nın B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Böyle bir başvuru olmadığı takdirde ise temerrüt dava tarihinde doğmaktadır. İhtiyari mali sorumluluk sigortasına uygulanacak hükümleri düzenleyen 2918 Sayılı Karayolları Trafik Kanunu'nun 100. maddesinde ise aynı kanunun 99. maddesine atıf yapılmamış olması ve genel şartlarda da bu hükümlere paralel bir düzenleme bulunmaması nedeniyle bu tür sigortada tazminat alacağının muacceliyeti genel hükümlere göre saptanmalıdır. Buna göre, İhtiyari Mali Sorumluluk Sigortasında, sigortacıya tazminat ödemesi için yapılan ihbar sigortacıyı temerrüde düşürür.
 
 ## Yargıtay HGK 2022/698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792146600)
 
 Anılan hükümler birlikte değerlendirildiğinde, avans faizi istenebilmesi için borçlunun tacir olması ve borcun da ticari işletmesi ile ilgili bulunmasının yeterli olduğu, alacaklının da tacir olmasının gerekmediği, alacaklının haksız eylem dahil her türlü nedenden kaynaklanan alacakları için tacir olan borçludan avans faizi oranında temerrüt faizi isteme hakkının bulunduğu sonucuna varılmaktadır. Bu durumda gerçek veya tüzel kişi tacirler arasında, haksız eylem de dahil, her türlü nedenden kaynaklanan uyuşmazlıklarda, açıkça talep edilmesi hâlinde Merkez Bankasının kısa vadeli avans kredileri için uyguladığı faiz oranında temerrüt faizine hükmedilmesi gerekmektedir. Eldeki davada kazaya karışan davalı araç ticari taksi olup ticari araçtır. Davacı vekili, asıl ve birleşen dava dilekçesi ile, kaza tarihinden itibaren ticari faiz talep ettiğinden, mahkemece Merkez Bankasının kısa vadeli avans kredileri için uyguladığı faiz oranında temerrüt faizine hükmedilmesi gerekirken hatalı değerlendirme ile yazılı şekilde yasal faize hükmedilmesi doğru değildir.
 
 ## Yargıtay HGK 2015/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328474000)
+
 2918 sayılı Karayolları Trafik Kanunun 99/1 maddesi ile Zorunlu Mali Mesuliyet Sigortasının Genel Şartlarının B-2 maddelerinde sigortacının zarar giderim yükümlülüğü, zararın ihbarı ve gerekli belgelerin sigortacıya bildirildiği tarihten itibaren 8 iş günü içinde zorunlu mali sorumluluk sigortasının poliçe limiti dahilinde tazminatı ödemekle yükümlü olup, bu sürenin sonunda ödeme yapılmadığı takdirde temerrüt gerçekleşeceği öngörülmüştür. Davacı tarafından davalıya 5.12.2008 tarihinde müracaatta bulunmuştur. Bu durumda sigorta şirketinin 8 iş günü sonrası olan 18.12.2008 tarihte temerrüde düştüğünün kabulü gerekirken, yazılı şekilde dava tarihinden itibaren faize hükmedilmesi doğru değil bozma nedenidir.
 
 ## Yargıtay HGK 2015/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113637100)
+
 Hükmedilecek faiz yönünden yapılan değerlendirmeye gelince; davacının sigortalısına ait araç hususi araç olduğu gibi davalı tarafa ait araç 1992 model Murat marka özel otomobil olup, aracın işleteni de tacir olmadığından yasal faize hükmedilmesi gerekirken yazılı olduğu biçimde avans faize hükmedilmesi isabetli değildir. Yerel mahkeme kararının bu yönden de bozulması gerekmiştir.
 
 ## Yargıtay HGK 2010/185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76758800)
 
 Kabule göre; 2918 sayılı Karayolları Trafik Kanunu'nun 98 ve 99/1.maddesinde "sigortacının, kendisine tazminat ödenmesi için gerekli ihbar yapılıp, belgelerin ibrazından itibaren 8 iş günü içinde ödeme yapacağı" hükme bağlanmıştır. Buna göre, dosya içerisinde mevcut olan 14.02.2007 tarihli müracaat yazısının davalı sigorta şirketine dava açılmadan önce tebliğ edilip, edilmediği tebliğ edilmiş ise, temerrüt tarihinden, tebliğ edilmemiş ise, bu davalı yönünden dava tarihinden itibaren temerrüt faizi yürütülmesine ve ayrıca davanın ıslah edilen kısmı için de ıslah tarihi itibariyle faiz işletilmesine karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması isabetli değildir…)…
 

@@ -42,6 +42,8 @@ Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz konusun
 
 ## Yargıtay HGK 2019/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510829600)
+
 Davalı vekili; davanın reddini istemiştir.
 
 Mahkemece; alınan Adli Tıp Kurumu raporu ile dava konusu çekteki 1. ciro imzasının davacı şirketin yetkilisi eli ürünü olmadığının anlaşıldığı, sahte ciro ile ciro silsilesinin bozulduğu, davalının çekte tahrifat yapılmış olması nedeniyle müracaat hakkının bulunmadığı, çekin 15.12.2006 tarihinde bankaya ibraz edildiğinin iptal davasına konu olduğunun ve ödeme yasağı bulunduğunun çek arkasına şerh edildiği davalının iyiniyetli olması halinde ibraz tarihinde derdest olan çek iptal dava dosyasına çeki tevdi ederek bedelinin ödenmesini talep etmesi gerektiği, davalının çek bedelini tahsil edemediği ve davacının mağdur olmadığı, davalının tazminatla sorumlu tutulamayacağı gerekçesiyle davanın kabulüne, davacıların dava konusu çek nedeniyle borçlu olmadığının tespitine, tarafları bağlayacak şekilde çekin iptaline, davacıların tazminat talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -66,6 +68,8 @@ hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yet
 
 ## Yargıtay HGK 2015/1542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115179600)
+
 Dava, kambiyo senetlerine özgü haciz yoluyla yapılan takipte imzaya ve borca itiraza ilişkindir.
 
 Davacılar vekili; müvekkilleri hakkında Batman İcra Müdürlüğünün 2011/9866 sayılı dosyasında yapılan icra takibinde, takibin konusu çekler karşılığında müvekkillerinin borcu olmadığını, müvekkillerinden M.. A..'ın söz konusu çekleri Ö.... şirketi sahibi olan F.. H..’na hatır çeki olarak verdiğini, çeklerin Ö...şirketi sahibi F..
@@ -79,6 +83,8 @@ Kambiyo senetlerine özgü haciz yolu ile takipte, menfi tespit davası açılab
 S O N U Ç: Davacılar/borçlular vekilinin temyiz itirazlarının kabulü ile, Özel Daire bozma ilamının (1) numaralı bendinde yer alan takibin muvakkaten durdurulmadığına ilişkin kısmın bozma ilamından çıkarılarak yukarıda I ve II.bentlerde belirtilen nedenlerle direnme kararının değişik gerekçe ile BOZULMASINA …
 
 ## Yargıtay HGK 2015/1062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112964100)
 
 Mahkemece, davacının bedelsizlik konusundaki iddiasını, senedin lehtarı M.. M..'in ikrarı ve düzenlediği ibraname ile kanıtladığı, senedin kötü niyetle veya ağır kusurla iktisap edildiği yolundaki iddiasını haksız fiilin söz konusu olmasından dolayı tanık dahil her türlü delille kanıtlayabileceği, davalı E..
 
@@ -109,6 +115,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazların
 
 ## Yargıtay 11. HD 2025/707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131094100)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkil aleyhine 50.000,00 euro miktarlı bonoya dayalı olarak icra takibine girişildiğini, müvekkilin takip alacaklısına böyle bir borcu bulunmadığını, müvekkilinin davalı ve senedin lehtarı olan davalının babası müteveffa ... ile birlikte Hollanda ülkesinde bir takım gayri resmi işler yaptıklarını, müvekkilinin davalının babası ... ile birlikte bir bono arkasına akit yaptıklarını, bu akitten açıkça görüldüğü üzere icra takibine konu senedin şarta bağlı olarak tanzim edildiğini ve özellikle de bir zaman belirlendiğini, davalının babası ... tarafından söz konusu senedin uzun yıllar işleme alınmadığını ancak ... ’nin (24.11.2020) vefatından 3 ay sonra takibe konu senedin davalı tarafından babasının cirosunu taklit edilmek suretiyle ve senedin vade kısmı sonradan 30.10.2018 tarihi olarak doldurularak işleme konulduğunu, senedin zamanaşımına uğradığını, söz konusu para borcu bir an kabul edilse dahi, o dönemde müvekkilinin üzerinde yakalanan ve yargılaması yapılan suç niteliğinde devlet tarafından müsaderesi gereken paranın eksik borç niteliği taşıdığını ileri sürerek müvekkilinin davalıya borcu olmadığının tespitine, haksız ve
 kötüniyetli takibin iptaline, takip nedeniyle davalının kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -132,6 +140,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2024/5836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064801400)
+
 Davalı ...
 
 …
@@ -146,6 +156,8 @@ istinaf başvurusuna konu edilen dava konusu çeklerin sahteliği nedeniyle yuka
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015694400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -167,11 +179,15 @@ Davalılar vekillerinin temyiz itirazının kabulü ile İlk Derece Mahkemesi ka
 
 ## Yargıtay 11. HD 2023/4428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954436300)
+
 Asliye Ceza Mahkemesi'nce dosyaya konu tüm senetler yönünden sanıkların resmi belgede sahtecilik suçunu işledikleri sabit görülerek 1 yıl 15 gün hapis cezası ile cezalandırılmalarına dair verilen kararın Yargıtay tarafından zamanaşımı nedeniyle düşürüldüğü, davacılar vekilinin alacaklı tarafça icra dosyalarından feragat edildiğinden bahisle davanın konusuz kaldığını beyan ederek karar verilmesine yer olmadığına ve kötü niyet tazminatına karar verilmesi talep edilmiş ise de, 18. celsede davanın hem icra takip dosyaları hem de takiplere konu senetler nedeniyle borçlu olmadığının tespiti olduğunu beyan ettiği, takip dosyasından feragat edilmiş olmasının takibe konu senetteki haktan feragat anlamına gelmeyeceği, asıl davaya konu 25.02.2004 keşide, 27.03.2007 vade tarihli, 2.500.000 USD bedelli, 25.02.2004 keşide, 28.03.2007 vade tarihli, 3.300.000 USD bedelli, birleşen davaya konu 25.02.2004 keşide, 27.02.2007 vade tarihli, 2.600.000 USD bedelli senedin gerek alınan grafoloji ve Adli Tıp Kurumu Fizik İhtisas Dairesi raporları, gerekse Ankara 10.
 Asliye Ceza Mahkemesi'nin 2018/816 E. sayılı dosyasında yapılan yargılamada alınan raporlar ile sahte olarak düzenlendiklerinin tespit edildiği, davalı ...'ın davacıları dava açmaya zorlayan sahte olarak düzenlenmiş senetleri icra takibine konu etmekte haksız ve kötü niyetli olduğu gerekçesiyle asıl davanın kabulüne, davacının 25.02.2004 keşide, 27.03.2007 vade tarihli, 2.500.000 USD bedelli senet nedeniyle davalı ...'a; 25.02.2004 keşide, 28.03.2007 vade tarihli, 3.300.000 USD bedelli senet nedeniyle davalılar ... ve Erişen İnşaat Taahhüt Turizm Sanayi ve Tic. Ltd. Şti.'ye borçlu olmadığının tespitine, asıl davada dava konusu senet bedelleri olan 5.800.000 USD karşılığı 6.921.140,00 TL üzerinden %40 oranında hesaplanan 2.768.456,00 TL tazminatın davalı ...'tan alınarak davacıya verilmesine, birleşen davanın kabulüne, davacının 25.02.2004 keşide, 27.02.2007 vade tarihli, 2.600.000 USD bedelli senet nedeniyle davalıya borçlu olmadığının tespitine, birleşen dosyada dava konusu senet bedeli karşılığı 3.395.860,00 TL üzerinden %40 oranında hesaplanan 1.358.344,00 TL tazminatın davalıdan alınarak davacıya verilmesine karar verilmiştir.
 Mahkemece, 1 nolu bent “1-Asıl davanın kabulüne, davacının 25.02.2004 keşide tarihli, 27.03.2007 vade tarihli, 2.500.000 USD bedelli senet nedeniyle davalılar ... ve Erişen İnşaat Taahhüt Turizm Sanayi ve Tic. Ltd. Şti.'ye; 25.02.2004 keşide tarihli, 28.03.2007 vade tarihli, 3.300.000 USD bedelli senet nedeniyle davalı ...'a borçlu olmadığının tespitine” şeklinde tashih edilmiştir.
 
 ## Yargıtay 11. HD 2023/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893406900)
 
 Davacı vekili dava dilekçesinde; takibe konu 13.04.2008 tanzim tarihli, 30.07.2008 vade tarihli, 157.000,00 TL bedelli bonodaki imza ve yazıların müvekkili ...'a ait olmadığını, iş bu senede dayanılarak müvekkili aleyhine icra takibi başlatıldığını, müvekkilinin icra takibinde ve dayanağı senette alacaklı gözüken ... isimli kişiyi ve senet lehtarı ... ile ciranta ...'ı tanımadığını, bu kişilerle herhangi bir ticari ve özel ilişkisinin bulunmadığını, senedin icraya konularak müvekkiline ait taşınmaz ve banka hesaplarına haciz konulduğunu, ancak diğer borçlularla ilgili hiçbir işlem yapılmadığını, bunun da davalının kötü niyetli olduğunu gösterdiğini, müvekkilinin "dremans delirium" hastası olup bononun tanzim tarihinde hukuki ehliyetinin de bulunmadığını ileri sürerek Bursa 10.
 
@@ -190,6 +206,8 @@ tanzim tarihli, 30.07.2008 vade tarihli, 157.000,00 TL bedelli bono ve icra taki
 Davalı ...'nın temyiz itirazlarının kabulü ile Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2022/1000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765697000)
 
 Alacaklı tarafından borçlu aleyhine çek alacağına dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde; borçlunun örnek (10) numaralı ödeme emrinin tebliği üzerine İİK'nun 168/4. maddesinde öngörülen yasal sürede icra mahkemesine başvurarak imzaya ve borca itiraz ettiği, mahkemece; davacının şikayete konu çekle ilgili olarak ... 3. Asliye Ticaret Mahkemesi’nin 2015/712 Esas sayılı dosyasında açılan menfi tespit konulu davada alınan 25.01.2018 tarihli rapor gereği çekte bulunan keşideci imzasının davacının eli ürünü olduğu gerekçesiyle imzaya itirazın reddi ile aleyhe tazminat ve para cezasına hükmedildiği, borçlunun istinaf başvurusu üzerine Bölge Adliye Mahkemesince; yine aynı menfi tespit konulu davada alınan 27.03.2019 tarihli rapor gereği takip dayanağı kambiyo senedi altındaki imzanın takip borçlusunun eli ürünü olmadığının kesin olarak tespit edildiği gerekçesiyle ilk derece mahkemesi kararının kaldırılmasına, imzaya itirazın kabulü ile takibin durdurulmasına karar verildiği görülmektedir.
 

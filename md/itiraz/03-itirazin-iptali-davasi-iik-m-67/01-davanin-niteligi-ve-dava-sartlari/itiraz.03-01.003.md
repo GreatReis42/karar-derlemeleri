@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2017/4618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372571700)
+
 Davacı vekili, davacının Flıppa C isimli gemiyi 16/01/2012 tarihli zaman esaslı kira sözleşmesi ile 3 ay + 3 ay + 3 ay + 3 ay opsiyonlu olarak kiraladığını, günlük kiranın 6.500,00 USD olduğunu, sözleşmenin imzalanması ile birlikte 15 günlük kira bedelinin peşin olarak ödendiğini, geminin 17/01/2012 tarihinde müvekkilinin kirasına geçtiğini ve bu tarihte seyrüsefer için gerekli olan 268.450,00 USD miktarlı yakıtı gemiye aldığını, 17/01/2012 tarihinde geminin müvekkilinin taşımasını üstlendiği yükü almak için Odessa Limanı'na doğru yola çıktığını ancak Odessa'da sözleşmeyi ifa edemediğini, üstlendiği taşımaları ve seferleri yapamadığını, yapılamayan seferlerden dolayı asgari 90.000,00 USD zararın doğduğunu, ayrıca sonradan tespit edildiği üzere geminin sözleşmedeki nitelikleri taşımadığını ve tonajının bildirilenden düşük olduğunu ve bu hali ile kira sözleşmesine aykırı olduğunu, 98.550,00 USD kira bedeli, 268.450,00 USD yakıt bedeli ve 90.000,00 USD yapılamayan seferlerden doğan zarar olmak üzere 457.000,00 USD'nin tahsili için girişilen icra takibinin davalının itirazı üzerine durduğunu ileri sürerek icra takibine yapılan itirazın iptali ile %20'den aşağı olmamak üzere inkar
 tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde yazılı nedenlerle davalı vek
 
 ## Yargıtay 3. HD 2017/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317894600)
+
 …
 
 ... .... ... Dairesince davacının temyizi üzerine “Davacı ile davalı ... ve 2009 yılında birleşen dava dışı ... Partisi arasında 28.04.1998 tarihli ve 31.....1998 bitiş tarihli kira sözleşmesi düzenlendiği, her iki partinin birleşmesinden sonra dava konusu yerin ... tarafından kullanıldığı hususlarında uyuşmazlık bulunmamaktadır. Davacı kiraya veren tarafından davalı ... aleyhine ... İcra Müdürlüğünün 2010/4467 esas sayılı icra dosyasında 08.09.2010 tarihinde düzenlenen takip talebi ile 2008-2009 yıllarına ait ....879 TL ortak yönetim gideri ve 302,80 Tl işlemiş faiz toplamı olan ....181,80 TL'nin tahsili talep edilmiştir. Davalı borçlunun süresi içinde borcun partilerine ait olmadığı gerekçesiyle itiraz etmesi üzerine icra takibinin durduğu, davacı tarafından itirazın iptali talebiyle iş bu davanın açıldığı görülmüştür. Yargılama sırasında takip konusu dönem olan 2008-2009 yıllarında dava dışı ... Partisi ... İl Başkanı olduğu bildirilen ...'un davaya dahil edilmesi üzerine,dahili davalı ...'un mahkeme huzurunda ........2013 tarihli duruşmadaki imzalı beyanı ile davayı kabul ettiği,ayrıca icra dosyasına ........2013 tarihinde takip konusu parayı ödediği anlaşılmıştır.
@@ -52,6 +56,8 @@ Maddesi gereğince dava şartı yokluğu nedeniyle reddine, davaya dahil edilen 
 2008-2009 yıllarında dava dışı ... Partisi ... İl Başkanı olduğu bildirilen ...'un davaya dahil edilmesi üzerine, dahili davalı ...'un mahkeme huzurunda ........2013 tarihli duruşmadaki imzalı beyanı ile davayı kabul ettiği, ayrıca icra dosyasına ........2013 tarihinde takip konusu parayı ödediği anlaşılmış ise de; icra takibinin tarafı olmayan kişinin itirazın iptali davasının tarafı olamayacağı bu nedenle de dahili davalı ...’a karşı yürütülen davanın dava şartı yokluğu nedeniyle davanın reddine karar verilmesi gerektiği bu defaki incelemeden anlaşılmakla …
 
 ## Yargıtay 19. HD 2016/6087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213891100)
 
 Davacı vekili, faturaya dayalı alacağın tahsili için girişilen icra takibinin davalının itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve %20 oranında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -65,7 +71,9 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/2068 K.
 
-Davacı vekili, davalının sürücüsü olduğu, zorunlu trafik sigortası olmayan aracın, dava dışı Serdar Suzan'a çarparak yaralanmasına ve malul kalmasına neden olduğunu, müvekkili tarafından kusur indirimi yapıldıktan sonra çeşitli tarihlerde toplam 221.588,02 TL ödeme yapıldığını, bu ödemelerin rücuan tahsili için davalıya yönelik yapılan altı ayrı icra takibine davalının itiraz ettiğini belirterek itirazın iptaline, takibin devamına ve davalının %40 icra inkar tazminatı ödemesine karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227856800)
+
+Davacı vekili, davalının sürücüsü olduğu, zorunlu trafik sigortası olmayan aracın, dava dışı ...'a çarparak yaralanmasına ve malul kalmasına neden olduğunu, müvekkili tarafından kusur indirimi yapıldıktan sonra çeşitli tarihlerde toplam 221.588,02 TL ödeme yapıldığını, bu ödemelerin rücuan tahsili için davalıya yönelik yapılan altı ayrı icra takibine davalının itiraz ettiğini belirterek itirazın iptaline, takibin devamına ve davalının %40 icra inkar tazminatı ödemesine karar verilmesini talep etmiştir.
 
 Davalılar, davanın reddini savunmuştur.
 
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair
 
 ## Yargıtay 19. HD 2015/16239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192042400)
+
 Davalı, davaya cevap vermemiştir.
 
 Mahkemece, toplanan deliller ve alınan bilirkişi raporuna göre, takibe konu faturaların tek başına alacağın varlığını ispata yeterli olmadığı, ispat yükü kendisinde bulunan davacının mal teslim ettiğini ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -88,6 +98,8 @@ Davanın dayanağı.... İcra Müdürlüğünün 2012/1599 sayılı icra dosyas�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/14915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159851000)
 
 Davacı vekili, müvekkiline kasko sigortalı aracın, yol üzerindeki su birikintisi nedeniyle direksiyon hakimiyetinin kaybedilmesi sonucu kaza yaparak hasarlandığını, müvekkili tarafından sigortalıya 8.821,00 TL hasar bedelinin ödendiğini, kazanın meydana gelmesinden davalı Kurumun sorumlu olduğunu belirterek 8.821,00 TL tazminatın davalıdan tahsili için başlatmış olduğu icra takibine vaki itirazın iptaliyle, davalının %20 den az olmamak üzere icra inkar tazminatı ödemesine karar verilmesini talep etmiştir.
 
@@ -104,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2015/14638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192953500)
+
 Davalı, davaya cevap vermemiştir.
 
 Mahkemece yapılan yargılama ve toplanan delillere göre; davacı tarafın ticari defterlerinin kapanış tastiğinin bulunmadığından TTK hükümlerine göre lehine delil olarak değerlendirilemeyeceği ve davacı tarafça alacağın varlığına ilişkin başka herhangi bir delil de ibraz edilmediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -116,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/3364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200275200)
+
 Davacı vekili, davalı şirketin 2004 yılından 2009 Nisan ayı sonuna kadar tüm uçak bilet alım ve araç kiralama işlerini müvekkili şirketten yaptığını, davalının müvekkili ile çalışmayı bıraktığı Nisan 2009 ayı sonu itibariyle 13.000,00 - 14.000,00 TL olan borcu ödenmediğini, bunun üzerine düzenlenen 08.11.2010 tarihli gecikme faizi faturasının davalıya tebliğ edildiğini, 20.482,10 TL alacağın tahsili için başlatılan icra takibinde davalının 2.682,68 TL'yi kabul ederek bakiye borca itiraz ettiğini, taraflar arasındaki 03.01.2005 tarihli sözleşme kapsamında faiz istenebileceğini, itirazdan sonra davalının 12.01.2011 tarihinde 4.407,47 TL, 17.02.2011 tarihinde 150,00 TL, 04.03.2011 tarihinde 908,69 TL ödeme yaptığını ileri sürerek, itirazın iptali ile dava açılmadan önce takipten sonra ödenen 5.446,16 TL'de dahil olmak üzere %40 icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının taleplerinin zamanaşımına uğradığını, müvekkilinin tüm edimlerini yerine getirdiğini, davacıya borcu olmadığını, davacının dayandığı faturaların müvekkili şirkete tebliğ edildiğinin ispat edilmesi gerektiğini, davacı tarafından sunulan sözleşmenin imzasız olduğunu, vade farkı faturası kesilemeyeceğini, davadan önce yapılan ödemeler için icra inkâr tazminatı talep edilemeyeceğini, alacağın likit olmadığını savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
@@ -127,6 +143,8 @@ Bu durumda, mahkemece itirazdan sonra davadan önce ödenmiş bulunan 5.466,16 T
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/3031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191125300)
 
 Davalılar vekili, İİK'nın 50. ve 148. maddelerine göre yetkili icra müdürlüğünün müvekkillerinin yerleşim yeri olan İzmir İcra Dairesi olduğunu, aynı gerekçe ile mahkemenin de yetkisiz olduğunu ileri sürerek davanın reddini istemiştir.
 
@@ -141,11 +159,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına 
 
 ## Yargıtay 20. HD 2015/2229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198592800)
+
 Dava, fatura bedelinin ödenmediği iddiasıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 Asliye ticaret mahkemesince, davacı taraf ticari şirket ise de, davalının Sağlık Bakanlığı olup tacir sıfatının bulunmadığı, ayrıca açılan davanın niteliği gözetilerek, alım-satımdan kaynaklanan itirazın iptaline yönelik olduğu ve mutlak ticari dava niteliğinde bulunmadığı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 23. HD 2015/655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202468700)
 
 Davacı vekili, müvekkili kooperatifin ortağı olan davalı ...'ın müvekkili kooperatifin kefaletiyle ...'nın verdiği işletme kredisi kullandığını, diğer davalının ise müşterek ve müseselsil kefil olduğu gibi ayrıca krediye teminat olmak üzere gayrimenkul ipoteği verdiğini, davalıların kredi borcunu ödememesi üzerine müvekkili tarafından ödenen kredi bakiyesinin tahsili için davalılar aleyhine başlatılan takibin davalıların kısmi itirazı ile durduğunu ileri sürerek, itirazın iptali ile %20 icra inkâr tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -167,6 +189,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalılar vekili
 
 ## Yargıtay 5. HD 2014/23960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/122308600)
+
 Dava, kamulaştırmasız el koymadan kaynaklanan alacağa ilişkin ilamsız icra takibine vaki itirazın iptali istemidir.
 
 Mahkemece hukuki el atmaya dayalı taşınmaz değerinin idari yargıda tespitinden sonra icra takibine konu edilebileceği, idari yargı kararı ile değer tespiti yapılmadan, icra takibi yapılmasının usulen mümkün olmadığı, yasaya aykırı olarak yapılan icra takibine yapılan itirazın yerinde olduğu aynı zamanda bu itirazın mahkemece incelenmesinin mümkün olmadığı gerekçeleriyle davanın usul yönünden reddine karar verilmiştir.
@@ -178,6 +202,8 @@ Her ne kadar; itirazın iptali davasının görülme yeri adli yargı ise de, hu
 Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA …
 
 ## Yargıtay 5. HD 2014/23768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/122158500)
 
 Dava, imar uygulamasından kaynaklanan ilamsız icra takibine yönelik itirazın iptali, takibin devamı ve % 40 oranında icra inkar tazminatına hükmedilmesi istemine ilişkindir.
 
@@ -191,6 +217,8 @@ Davacı vekilinin temyiz itirazları yerinde olmadığından hükmün açıklana
 
 ## Yargıtay 3. HD 2014/14057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472824900)
+
 Öte yandan, bu yararın, "hukuki ve meşru", "doğrudan ve kişisel", "doğmuş ve güncel" olması gerekir.(Hanağası,Emel:age.,Ankara2009,s.135). Öğreti, dava açarken menfaatin (hukuki yararın) bulunması gereğini, "dava şartı" olarak kabul etmiştir. Bu şart, "dava konusuna ilişkin genel dava şartlarından biri" olup, davanın esası hakkında inceleme yapılabilmesi ve esas hakkında hüküm verilebilmesi için varlığı gerekli olduğundan "olumlu dava şartları" arasında sayılmaktadır. Bu nedenle, menfaate, "davanın dinlenebilmesi (mesmu olması, kabule şayan olması) şartı" da denilmektedir (Hanağası, Emel:age., s.19, 20, 21, dipnot;73,85,86ve87'de belirtilen yazarlar).Nitekim, aynı görüş, Hukuk Genel Kurulu'nun 24.11.1982 gün ve 1982/7-1874 E.-914 K.; 5.6.1996 gün ve 1996/18-337 E.-542 K.; 5.2.1997 gün ve 1997/18-797 E.-53 K.; 11.03.1998 gün ve 1998/8-176 E.-217 K.; 20.10.1999 gün ve 1999/14-840 E.-859 K.; 10.11.1999 gün ve 1999/1-937 E.-946 K.; 30.05.2001 gün ve 2001/14-443 E.-458 K.; 29.05.2002 gün ve 2002/2-401 E.- 451 K.;17.03.2010 gün ve 2010/3-119 E.- 159 K.; 31.03.2010 gün ve E:2010/11-143, K:2010/196 sayılı kararlarında da, benimsenmiştir.
 
 Bir davada, menfaat (hukuki yarar) ilkesinin dava şartı olarak gözetilmesi, yargılamanın amacına ve usul ekonomisi ilkesine uygun olarak yargılama yapılmasına yarar sağlayacağı, her türlü duraksamadan uzaktır.Bu ilkeden hareketle, davada menfaatin varlığı, mahkemece, taraflarca dava dosyasına sunulmuş deliller, olay veya olgular çerçevesinde, kural olarak davanın açıldığı tarihe göre, kendiliğinden ve yargılamanın her aşamasında gözetilmesi gerekir. Bu sayede, iç hukukumuzun bir parçası olan Avrupa İnsan Hakları Sözleşmesi (İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşme)'nin 6.maddesi ve 1982 Anayasası'nın 36.maddesinde düzenlenen "hak arama özgürlüğü"nün dürüstlük kuralına uygun kullanılması sağlanmaktadır. Dolayısıyla haksız davalar açmak suretiyle, dava hakkının kötüye kullanılmasına karşı bir güvence olduğu da söylenebilir.Bilindiği üzere, davacının dava hakkına sahip olması yeterli değildir. Bundan başka, davanın açılmasında hukuki bir yararın bulunması da gerekir. Buna hukuki korunma (himaye) ihtiyacı da denir ... ). Mahkemelerden hukuki himaye istenmesinde, himayeye değer bir yarar olmalıdır (HGK'nun 24.06.1992 gün ve 1992/1-347 E.-394 K.;
@@ -199,6 +227,8 @@ Aksi halde davacının itirazın iptali davasını açmakta hukuki yararının b
 verildi.
 
 ## Yargıtay 19. HD 2014/7918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107127300)
 
 Davacı vekili, davalı H.. T..’ın dava dışı .... Turizm Tem.
 

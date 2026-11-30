@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/1610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235628000)
+
 Davacı vekili dava dilekçesinde; 05.02.2020 tarihinde uluslararası taşımacılık işi ile uğraşmakta olan davalı şirkete ait ... plakalı çekici/ römork ile Avusturya'da trafik kazasına sebebiyet verdiğini, kaza sonucu ortaya çıkan zarar ve ziyanın Avusturya Yeşil Kart ... tarafından davacıya ihbar edildiğini ve ... plakalı çekici/ römork'un, oluşan bina/çevre hasarının ödenmesi için davacıdan talepte bulunulması üzerine bürolarınca, kazanın meydana gelmesinde davalı araç sürücüsünün tam kusurlu olması nedeniyle 27.760,84 Euro olarak hasar bedelinin zarar görene ödendiğini, ancak kaza anında davalıya ait aracın yeşil kart sigortası olmadığını, kaza saatinden sonra sigortanın yapıldığı anlaşıldığından davalıya rücu haklarının olduğunu, yapılan ödemenin rücuen tahsili için Eskişehir 8.
 
 …
@@ -43,6 +45,8 @@ Hukuk Dairesinin görüşü çerçevesinde ve Yargıtay Hukuk Genel Kurulu karar
 
 ## İstanbul BAM 3. HD 2026/1318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859300)
+
 Davacı vekili dava dilekçesinde özetle ;davalı borçlunun kullanımında bulunan ... hizmet numaralı adreste 04/03/2025 tarihinde yapılan kontrolde kaçak elektrik kullanımının tespit edildiğini, davalı adına kaçak elektrik kullanım tespit tutanağı tanzim edildiğini, davalı adına 195.324,97-TL tutarında kaçak elektrik tüketim faturası tahakkuk ettirildiğini, tüm bu nedenlerle, öncelikle davalı borçlunun taşınır, taşınmaz malları ve üçüncü kişilerdeki hak ve alacakları üzerinde İİK m. 257 gereği dava ve takip kesinleşinceye kadar teminatsız veya mahkemece uygun görülecek teminat karışlığında ihtiyati haciz konulmasına, davalı borçlunun İstanbul 2. İcra Müdürlüğü'nün ...
 
 …
@@ -61,6 +65,8 @@ Dosyadaki bilgi ,belgelere, takip dosyasındaki borca itiraz dilekçesi içeriğ
 
 ## İstanbul BAM 43. HD 2026/1305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212818100)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...davacı- alacaklı vekili tarafından İstanbul .... İcra Müdürlüğünün ...
 
 …
@@ -73,6 +79,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 44. HD 2026/1274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222562700)
+
 Davalı vekili cevap dilekçesinde özetle; davacının haksız ve hukuki dayanaktan yoksun davanın reddini, müvekkilinin sözleşmelerde imzasının bulunmadığının tespiti ile sözleşmelerin geçersizliğini, haksız ve kötü niyetli takip yapan davacı aleyhine, takip konusu alacağın %20’sinden az olmamak üzere kötü niyet tazminatına hükmedilmesini karar verilmesini talep etmiştir.
 
 …
@@ -84,6 +92,8 @@ Davacı tarafından dosyaya ibraz edilen, 10/05/2024 ve 05/04/2025 tarihli Franc
 Usûl ve yasaya uygun ... .... Asliye Ticaret Mahkemesi'nin .../01/2026 tarih ve 2025/... E., 2026/... K. sayılı kararına karşı davacı vekili tarafından yapılan asıl ve birleşen davaya yönelik istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/1064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209077500)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin hem yetkisiz icra dairesine hem yetkili icra dairesine yaptığı itirazında asıl alacağa değil takip talebi ve ödeme emri ile takip dayanağı belgelerdeki usulsüzlüklere itiraz etmiş olduğunu, takibin dayanağı cari hesap ve dört adet fatura olarak gösterilmesine rağmen ödeme emrinde borcun sebebi kısmına talep edilen asıl alacak ve birikmiş faiz toplamı olan alacak miktarı yazılmış olduğunu, davacının müvekkilini temerrüde düşürmeden fatura tarihlerine göre geçmiş gün faizi hesaplayıp asıl alacakla birlikte 4.783,85 TL geçmiş gün faizi talep edildiğini, müvekkilinin takipten önce keşide edilmiş herhangi bir ihtarname ile temerrüde düşürülmediğini, temerrüt oluşmadan faiz talep edilmesinin yasal olmadığını, bu nedenle davacının takip öncesi faiz hesaplayıp icra takibini ona göre açmasının yasal olmadığını, davacı tarafın ancak takip sonrası faiz talep edebileceğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ Dava, itirazın iptali istemine ilişkindir.
 
 ## İstanbul BAM 14. HD 2026/944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211545200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince itirazın değerlendirildiği 12.03.2026 tarihli ara kararda; "...somut olay değerlendirildiğinde dava, davacı banka ile asıl borçlu ...
 
 …
@@ -121,6 +133,8 @@ Bu nedenle davacının ileri sürdüğü itiraz sebebinin ihtiyati hacze itiraz 
 KARAR:Gerekçesi yukarıda açıklanan nedenlerle;İİK'nın 265/5 ve HMK'nın 353/1.b.2. maddeleri uyarınca davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin ihtiyati hacze itirazın kabulüne dair verdiği 12.03.2026 tarihli ara kararının kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2026/933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214967000)
 
 Davacı vekili dava dilekçesinde; ....
 
@@ -140,6 +154,8 @@ Davalı şirkette organ boşluğu bulunmadığından yönetim kayyımı atanamay
 Davacı tarafın istinaf başvurusunun KISMEN KABULÜ ile Bakırköy .... Asliye Ticaret Mahkemesinin 2026/... Esas sayılı dosyasında verilen ../04/2026 tarihli ihtiyati tedbir talebinin reddine yönelik kararının HMK'nın 353/1.b.2. maddesi uyarınca KALDIRILMASINA ve YENİDEN KARAR VERİLMESİNE …
 
 ## İstanbul BAM 43. HD 2026/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211457700)
 
 Davalı vekili cevap dilekçesinde özetle; davacının ...
 
@@ -164,6 +180,8 @@ Davanın Kısmen KABULÜ İLE; davalının İstanbul .... İcra Müdürlüğü'n
 
 ## Sakarya BAM 7. HD 2026/712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206357700)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı tarafça davalı aleyhine başlatılan iflas yolu ile adi takibe süresinde itiraz edildiğini, huzurdaki davanın zorunlu dava şartı olan arabuluculuk yoluna başvurulmadan ikame edildiğini, mahkemece ön inceleme duruşmasında uyuşmazlık konusunun hatalı tespit edildiğini ve alacağın ihtilaflı olması nedeniyle öncelikle delillerin toplanıp bilirkişi incelemesi yapılması gerektiğini, aynı alacağa ilişkin mükerrer icra takipleri başlatılmış olması sebebiyle derdestlik itirazında bulunduklarını, davalı tarafından davacı şirkete çek ve taşınmaz devri yoluyla yüklü miktarda ödeme yapıldığını, söz konusu ödemelerin mahsubu halinde davalının borçlu değil alacaklı konumda olacağını, alacağın likit ve ispatlanmış olmaması nedeniyle 29/05/2024 tarihli depo emrine ilişkin ara karardan rücu edilmesi gerektiğini, ayrıca depo emrine ilişkin muhtıranın müvekkiline usulüne uygun tebliğ edilmediğini belirterek davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -179,6 +197,8 @@ Mahkeme, takipli iflas prosedüründe, genel hükümlere göre yapacağı incele
 Eldeki olayda; davalının borca itirazının kaldırılmasına 26/11/2025 tarihli duruşmada karar verildiği, aynı duruşmada ilanların yapılmasına karar verilmesi ve icra müdürlüğünden sonraki duruşma tarihi için kapak hesabı sorulması ve yapılan kapak hesabına göre depo emri verilmesi gerekirken, davacının alacaklı olduğu miktar üzerinden depo kararı verildiği, depo kararında ise takip konusu borç ve fer'ilerinin ne olduğunun açıkça gösterilmediği, bu durumda depo kararının usulüne uygun olmadığı ve iflas kararı verilmesinin hatalı olduğu anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2026/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203628000)
 
 Davacı vekili dava dilekçesinde özetle; ...sermayesinde bulunan %40 hissenin ...'e satışına ilişkin 30/03/1998 tarihli sözleşmeye ek 21/04/1999 tarihli sözleşme uyarınca 30/03/2000 tarihinde ödenmesi gereken toplam 16.643.000,00-USD ana para+faiz tutarındaki ikinci taksit bedelinin alıcı tarafından 03/04/2000 tarihinde, 4 gün gecikmeli olarak ödendiğini, vadesinde ödenmeyen taksit borcu için tahakkuk ettirilen 226.950,00-EUR cezai şart ve 16.811,00-USD gecikme faizinin, müvekkili idarenin 18/04/2000 tarihli yazısı ile alıcı ...'den istenildiğini, ancak ...'in 24/04/2000 tarihli yazısında taksit bedeline ilişkin havalenin 30/03/2000 tarihinde yapıldığını, dolayısıyla herhangi bir gecikmenin olmadığını ileri sürerek bu tutarları ödemediğini, müvekkili idare tarafından ...'e gönderilen 03/05/2000 tarihli yazıda söz konusu tutarların ödenmemesi halinde yasal yollara başvurulacağının bildirildiğini, bu yazıda verilen sürenin sona erdiği 16/05/2000 tarihine kadar yine bir ödeme yapılmadığını, bunun üzerine müvekkili idarenin, toplam 243.761,00-USD alacağının banka tarafından düzenlenen teminat mektubundan tazmini için 02/06/2000 tarihinde bankaya bildirimde bulunulduğunu, ancak banka
 tarafından teminat mektubunun 30/03/2000 tarihinde ödendiği belirtilerek, herhangi bir ödeme yapılamayacağının bildirildiğini, müvekkili idare tarafından bankaya 09/06/2000 tarihinde tekrar yazı yazıldığını, ancak banka tarafından herhangi bir işlem tesis edilmediğini, bunun üzerine davalı banka aleyhine 250.273,00-USD'nin tahsili için ....

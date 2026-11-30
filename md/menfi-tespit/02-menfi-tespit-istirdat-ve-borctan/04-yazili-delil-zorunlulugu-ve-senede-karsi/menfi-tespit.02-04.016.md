@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008275500)
+
 Bedelsizlik iddiasının ise yazılı delil ile kanıtlanması gereklidir. Menfi tespit davasında alacağın varlığını ispat yükü kural olarak davalı taraf üzerindedir.Dava konusu uyuşmazlıkla ilgili olarak ileri sürülen dolandırıcılık fiiline ilişkin olarak İstanbul Anadolu 8. Ağır Ceza Mahkemesi'nin 2018/135 E.sayılı dosyası ile davalılar hakkında dolandırıcılık suçundan yargılama yapıldığı, 2019/66 Karar ve 07/02/2019 tarihli karar ile davalıların , nitelikli dolandırıcılık, resmi belgede sahtecilik ve güveni kötüye kullanma suçlarından mahkumiyetlerine karar verildiği, Sanık ... yönünden hükmün açıklanmasının geri bırakılmasına karar verildiği bu kararın 03.05.2019 tarihinde kesinleştiği, diğer mahkumiyet kararları yönünden kararın henüz kesinleşmemiş olduğu anlaşılmaktadır. Ceza yargılaması sırasında davalı ..., davacıların çeklerini kırdırıp parasını geri vermek üzere aldığını, diğer davalılar vasıtasıyla çekleri kırdırdıklarını, parasını davacılara verdiklerini beyan etmiş, kardeşi olan diğer davalılar da bu beyanı doğrular nitelikte çekleri kırdırıp parasını gönderdiklerini savunmuş, Davalı ... nakliye bedeli karşılığı kendisine çek verildiğini beyan etmiştir.
 Ceza yargılaması Sanık ... yönünden kesinleşmiş olup, kesinleşen ceza davasında tespit edilen maddi vakıa hukuk hakimini bağlar. Yine davalıların ceza yargılaması sırasındaki beyanları kendilerini hukuken bağlar. Bu nedenle davalıların davacı taraf çeklerini nakit ihtiyacının karşılanması için aldıkları hususu kendi beyanları ile sabit olup, karşılıklarının davacıya ödendiği yolundaki ödeme iddiasının ise ispatına yarar her hangi bir yazılı delil sunmadıkları, çeklerin; davacıya finansman sağlanacağı yolunda inandırılmak suretiyle alındığı , ciro yoluyla piyasaya sürüldüğü, geçerli bir hukuki ilişki kapsamında verilmediği ve bedelsiz oldukları dosya kapsamı ile anlaşılmaktadır. Davalı yan alacağın varlığını ve geçerli bir hukuki temele dayalı olduğunu ispatlayamamıştır. -... Tic. Ltd. Şti tarafından keşide edilen, .../Kadıköy Şubesi muhataplı, ... çek no'lu 01/04/2010 keşide tarihli ve 14.500,00TL. bedelli çek, Bakırköy .... İcra Müdürlüğü’nün ...
 
@@ -31,6 +33,8 @@ E.sayılı icra dosyası ile takibe konulduğu, 28/06/2010 tahsilat makbuzuna g�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 28/04/2022 tarih ve 2014/460 E., 2022/378 K. sayılı kararına karşı davalılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017359600)
 
 Dava; icra takibine konu edilen bonoların teminat bonosu olduğu ve davacıları borcu bulunmadığı gerekçesiyle icra takibine konu edilen bonolar nedeniyle borçlu olunmadığının tespit ve takip öncesi ödenen bono bedellerinin istirdadı istemine ilişkindir.
 
@@ -65,6 +69,8 @@ ettiğinden ispat yükünün davacıya düştüğü, davacının senedin teminat
 
 ## İstanbul BAM 13. HD 2024/272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005954500)
+
 Şirketi ile imzalanan 19/04/2018 tarihli ikinci GKS'de davacının kefaletinin bulunmadığı gibi ikinci GKS'de önceki GKS ile bağlantı bulunduğuna dair sözleşme hükmünün yer almadığı, nitekim davalı banka tarafından teminat açığının kapatılmasına ilişkin çekilen 18/05/2018 tarihli ihbarnamenin davacı dışındaki 19/04/2018 tarihli GKS'deki kredi sorumlulularına çekilmiş olması nedeniyle davacının ortaklıktan ayrılarak 20/08/2014 tarihli GKS nedeniyle kefaletinin kalmadığına dair beyanının davalı bankaca zımnen kabul edildiği, bu nedenle 500.000 TL'lik sözleşmeye istinaden kullandırılan kredi nedeniyle davacının sorumlu tutulması mümkün değil ise de, davalı bankanın takipte sebepten soyut kıymetli evraka ilişkin olarak talepte bulunduğu, takip dayanağı senet bedeli ile GKS'deki meblağ aynı (350.000,00 TL) ise de, davacının kefaletinin bulunduğu GKS'de takip konusu senede bu senedin teminat olarak alındığına dair bir somut bir atıfta bulunulmadığı, senette de teminat senedi olduğuna ilişkin herhangi bir açıklama olmadığı, 6100 sayılı HMK’nın 201. maddesi hükmüne göre senede karşı ileri sürülen her türlü iddianın ve def’inin yazılı delille kanıtlanmasının gerektiği, her ne kadar menfi
 tespit davalarında ispat yükü alacaklı olan davalıda ise de, iş bu davanın konusunun kayıtsız şartsız borç ikrarını içeren kambiyo senedi olması nedeniyle ispat yükünün yer değiştirdiği, davacının dava konusu senedin önceki GKS gereğince teminat senedi olarak verildiğini ve senetteki ödeme tarihinin anlaşmaya aykırı olarak doldurulduğu hususunu yazılı delille ispatla mükellef olduğu, dosya kapsamında alınan ilk bilirkişi raporunda yer verilen bilirkişi ile banka çalışanı arasındaki yazışmada banka çalışanının senetlerin teminat girişi olarak kaydedildiğine dair beyanının senedin teminat senedi olduğunun kabulüne yeterli olmadığı, davacı tarafça senedin teminat senedi olduğuna dair iddialarının yazılı delille ispatlanamadığı gibi yemin delilline de dayanılmadığı, davacının 21/03/2017 tarihli kefillikten dönmeye ilişkin ihtarnamesi ile kambiyo senedindeki keşideci sıfatı ile ilgili yükümlülüklerinden kurtulması mümkün olmadığından yerinde görülmeyen davanın reddine, ihtiyati tedbir kararı verilmediğinden davacı aleyhine tazminat takdirine yer olmadığına dair açıklanan gerekçelerle aşağıdaki şekilde karar vermek gerekmiştir."gerekçesi ile, Davanın REDDİNE,İhtiyati tedbir kararı
 verilmediğinden davacı aleyhine tazminat takdirine yer olmadığına, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -74,6 +80,8 @@ verilmediğinden davacı aleyhine tazminat takdirine yer olmadığına, karar ve
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 16. Asliye Ticaret Mahkemesi'nin 06/10/2020 Tarih ve 2018/1035 Esas - 2020/458 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2024/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009657900)
 
 Davacı vekili; müvekkilinin tıbbi malzeme işiyle uğraştığı, davalı ...'un Sağlık Bakanlığı'nda doğrudan temin yoluyla alım yapmasına aracılık yapmayı teklif ettiği, karşılığında avans olarak dava konusu 15/11/2011 keşide tarihli 70.000,00 TL bedelli çeki keşide ederek anılan davalıya verdiğini, davacının ihale ya da doğrudan temin yoluyla malzeme alımı olmayacağını öğrenmesi üzerine çeki istediğini, ancak davalının geri vermeyerek diğer davalıya ciro edildiğini belirterek müvekkili aleyhine icra takibin ekonu edilen çek nedeniyle borçlu olmadığının tespiti ile icra takibinin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -97,6 +105,8 @@ Kambiyo senetlerinde kamu itimadına mazhar olma ilkesi çerçevesinde ortaya ç
 İspat konusunda ise; niteliği gereği bile bile borçlu zararına hareketin varlığının senetle ispatı aranmaz. Yani, borçlu, hamil olan davalıya karşı çeki iktisap ederken bile bile borçlunun zararına hareket ettiğini, kambiyo senedinin bedelsiz olduğunu bilebilecek durumda olduğunu tanık dâhil her türlü delille ispat edebilir. Bununla birlikte, ispat yükü çek borçlusunun üzerinde olup, borçlu tarafından hem def’îlerin varlığı (ki bu def'î bedelsizlik ise senede karşı senetle ispat kuralları gereği kesin/yazılı delillerle ispatı gerekecektir) hem de bunların senedi iktisap ederken hamil tarafından bilindiğinin ispatlanması gerekmektedir. Bu kapsamda kişisel def’îlerin hamile karşı ileri sürülebilmesi için hamilin keşideci ile lehtar arasındaki ilişkiyi bilmesi yeterli olmayıp sırf borçluyu ızrar etmek maksadıyla hareket etmiş, başka bir deyişle bu amaçla lehtar ciranta ile gizli anlaşma içerisine girmiş olması da gerekir.
 
 ## İstanbul BAM 13. HD 2024/100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994507500)
 
 Dava, yukarıda da belirlendiği üzere kambiyo senedi nedeni ile borçlu olunmadığının tespiti istemine ilişkin olup İİK 72 ve devamı maddesine dayanmaktadır.
 

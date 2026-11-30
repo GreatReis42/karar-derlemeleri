@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Antalya BAM 14. HD 2026/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204450900)
+
 Davalı ... şirketi cevap dilekçesi özetle;
 04/01/2018 tarihli kazaya karıştığı belirtilen, ... plakalı aracın 26/12/2017-2018 tarihleri arasında geçerli olmak üzere ... numarası ile, müvekkil şirkete Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigorta Poliçesi ile sigortalı olduğunu, poliçede teminat limitinin kişi başına 330.000-TL olduğunu, müvekkili sigortacı şirket, üçüncü kişilerin uğramış olduğu bedeni zararlardan, sigorta poliçesinde belirtilen azami limitlerle ve işletenin veya işletenin eylemlerinden sorumlu tutulduğu kişilerin kusuru oranında maddi tazminat ile sorumlu tutulabileceğini, dosyada öncelikle kusur tespiti yapılması gerektiğini, kusur tespitinin yapılabilmesi için dosyanın Adli Tıp Kurumu Trafik İhtisas Dairesi’ne gönderilmesini talep ettiklerini, maddi tazminat istemine esas alınacak maluliyet raporunun 20.02.2019 tarihinde yürürlüğe giren Çocuklar için Gereksinim Değerlendirmesi Hakkında Yönetmelik'in uygun olarak rapor alınması gerektiğini, ZMMS Genel Şartlarına göre geçici iş görmezlik tazminatının poliçe teminatı kapsamında olmadığını, tazminat hesaplamasında aktüer sıfatına sahip bilirkişiler tarafından ZMMS genel şartlarına çerçevesinde yapılması gerektiğini, müterafik kusur durumunun göz
 önünde bulundurulması gerektiğini, faizin dava tarihinden itibaren işletilmesi ve yasal faiz olması gerektiğini, müvekkilinin dava açılmasına sebebiyet vermesi söz konusu olmadığından; faiz, yargılama gideri ve vekalet ücretinden de sorumlu olmayacağının kabulü gerektiğini belirterek davanın reddini talep etmiştir.
@@ -36,6 +38,8 @@ HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere,
 İhtisas Dairesince hazırlanan iş göremezlik oranına ilişkin raporda davacının % 0 oranında kalıcı maluliyetinin, 3 hafta geçici iş göremezlik süresinin bulunduğunun anlaşılmasına, maluliyetin kaza tarihine göre doğru yönetmelik hükümlerine göre belirlenmiş olmasına, küçüğün tedavi müddeti olan üç hafta boyunca mahrum kaldığı herhangi bir kazancı olmaması nedeniyle bu yönden mahrum kalınan bir kazançtan bahsedilemeyeceğinden, davacı çocuk için geçici iş göremezlik tazminatına hükmedilmemesinde de bir isabetsizlik bulunmamasına göre usul ve esas yönünden hukuka uygun olduğu anlaşılan karara karşı davacı vekili ve davalılar ..., ... vekilinin bu yöndeki istinaf itirazları yerinde görülmemiştir.
 
 ## Antalya BAM 13. HD 2026/163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193490500)
 
 Davacılar vekili 09/03/2022 tarihli ıslah dilekçesi ile müvekkili ... için talep ettiği destekten yoksun kalma tazminatı tutarını bilirkişi raporu doğrultusunda 58.829,72 TL'ye çıkarmıştır.
 
@@ -52,6 +56,8 @@ Ceza dosyası kapsamında alınan Ankara Adli Tıp Kurumu Trafik İhtisas Daires
 Davalı ...'ın tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Antalya BAM 14. HD 2026/124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204368700)
 
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde özetle; kazaya karışan ... plakalı aracın davalı şirket nezdinde 06.10.2017/2018 tarihlerini kapsayan zorunlu mali mesuliyet sigortası ile sigortalı olduğunu, kazanın meydana gelmesinde ... plakalı araç sürücüsünün kusurunun bulunmadığını, Antalya ...
 
@@ -71,6 +77,8 @@ Bu durumda; Antalya 1. Asliye Ticaret Mahkemesi'nin ... esas sayılı dosyasınd
 
 ## Antalya BAM 14. HD 2026/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200696300)
+
 Davacı vekili dava dilekçesinde özetle;
 07/07/2018 tarihinde müvekkili ... 'nin sevk ve idaresinde bulunan ... plakalı motosiklet ile seyir halinde iken davalılardan ... sevk ve idaresinde bulunan ... plakalı aracın kendilerine çarpması sonucunda trafik kazası meydana geldiğini ve müvekkillerinin yaralandığını, kaza ile ilgili soruşturma dosyasının halen devam ettiğini, müvekkili ...'ın bir süre yoğun bakımda kaldığını, müvekkili ...'ın kaza nedeniyle ayağının 15 gün boyunca alçıda kaldığını, yüzünde ve kollarında kalıcı izler oluştuğunu, müvekkili ...'ın kafasında bir çok kırıklar oluştuğunu, gözlerinde bulanıklık, kulaklarında duyma kaybı bulunduğunu ve müvekkilinin tedavisinin halen devam ettiğini, kafatasında meydana gelen kırıklar nedeniyle çok fazla ağrılarının olduğunu, müvekkili ...'ın tıbbi müdahale ile giderilemeyecek derecede yaralandığını, davalı ...'ın kazadan hemen sonra olay yerinden kaçtığını, kazadan sonra tutulan kaza tespit tutanağına göre davalının kusurlu olduğunu ileri sürerek müvekkilleri için ayrı ayrı 1.000,00 TL maddi tazminatın davalılardan alınarak müvekkillerine verilmesini, müvekkili ... için 30.000,00 TL, ... için 60.000,00 TL manevi tazminatın davalı şahıslardan alınarak müvekkiline
 verilmesini talep ve dava ettiği görüldü.
@@ -88,6 +96,8 @@ O halde mahkemece yapılması gereken iş; öncelikle SGK ve ...’dan kaza tari
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince Antalya 1. Asliye Ticaret Mahkemesinin 17/03/2022 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194925100)
 
 Davalı ... vekili, davacıların 2918 sayılı Karayolları Trafik Kanununun 97.maddesinde belirtildiği şekilde gerekli belgelerle başvurusu bulunmadığından davalı ... şirketinin temerrüdünün söz konusu olmadığını, sigorta şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, davacının kaza nedeniyle oluşan maluliyetinin ilgili Yönetmelik hükümlerine göre belirlenmesi gerektiğini, kabul anlamına gelmemek kaydıyla dava tarihinden yasal faize hükmedilmesi gerektiğini belirterek davanın reddini savunmuştur.
 
@@ -111,6 +121,8 @@ Maluliyete ilişkin alınacak raporların 11.10.2008 tarihinden önce Sosyal Sig
 
 ## Ankara BAM 35. HD 2026/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189313400)
+
 Davalı ...
 
 …
@@ -127,6 +139,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, Ankara 6. Asliye Ticaret M
 
 ## Konya BAM 3. HD 2025/2666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182643800)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -139,6 +153,8 @@ O halde mahkemece, yukarıda verilen hukuksal bilgiler dikkate alınarak Adli T�
 
 ## Adana BAM 3. HD 2025/2568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181041500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, açılan davanın kısmen kabulü ile; 7.305,00 TL geçici iş göremezlikten ve 367.981,00 TL kalıcı iş göremezlikten kaynaklı olmak üzere toplam 375.286,00 TL maddi tazminatın dava tarihi olan 16/09/2022 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, bakıcı giderine ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -146,6 +162,8 @@ O halde mahkemece, yukarıda verilen hukuksal bilgiler dikkate alınarak Adli T�
 Bu sebeple Mahkemesince dosyanın Adli Tıp Kurumu 2 İhtisas Üst kuruluna sevki ile dosya arasında bulunan İstanbul Adli Tıp Kurumu 2.İhtisas Kurulunun 24.04.2023 tarihli maluliyet raporu ile Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığının 16.05.2023 tarihli maluliyet raporları arasındaki maluliyet oranlarına ilişkinin çelişkinin giderilmesini sağlayacak şekilde yeni bir sağlık kurulu raporu alınmalı ve maluliyet raporları arasındaki çelişki giderildikten ve bu şekilde maluliyet oranı kesin olarak belirlendikten sonra davacının kalıcı maluliyetten kaynaklı maddi tazminatının tespiti bakımından mahkemenin karar tarihindeki en yakın asgari ücret verilerine uygun şekilde zararın güncel veriler ile ek hesap raporu alınarak hesaplanması ve sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmiş olması hatalı bulunmakla taraf vekillerinin maluliyet raporu ve maddi tazminatın miktarına ilişkin sair istinaf sebepleri incelenmeksizin taraf vekillerinin bu yöndeki istinaf sebebi yerinde görülmüştür.
 
 ## İstanbul BAM 9. HD 2025/2193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188455200)
 
 Mahkemece yapılan yargılama sonucunda; "Asıl davada; Davacı ölü ... ...'ın davalılar aleyhine açtığı ve mirasçıları tarafından yürütülen maluliyet ile ilgili maddi tazminata ilişkin davanın kısmen kabulüne; Birleşen Bakırköy 4.Asliye Ticaret Mahkemesi'nin 2021/77 Esas sayılı dosyasında; Davacı ... ...'ın açtığı maddi ve manevi tazminat davasının ilk ıslah edilmiş hali ile kısmen kabul kısmen reddine; Birleşen Bakırköy 6.Asliye Ticaret Mahkemesi'nin 2021/958 Esas sayılı dosyasında; Davacı ... ... ...'ın açtığı maddi ve manevi tazminat davasının ıslah edilmiş hali ile kısmen kabul kısmen reddine ..." karar verilmiştir. Bu karara karşı davalılardan ..., ... vekili ve ...
 
@@ -162,6 +180,8 @@ olayda eyleme uyan taksirle ölüme neden olma suçunun ceza zamanaşımı süre
 
 ## İstanbul BAM 43. HD 2025/1888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187935000)
+
 Davalı vekili cevap dilekçesinde özetle; davacının gebelik takibinin sigortalı hekim tarafından takip edildiği dönemde, tüm test ve tetkiklerin eksiksiz yapıldığını, kaldı ki, mevcut tıbbi yöntemlerle down sendromu gibi anomalilerin %100 tespitinin mümkün olmadığını, eğer tetkiklerde düşük risk çıktıysa bu durumda hekime kusur akdedilmesinin mümkün olmadığını; testlerin tespit oranının değişiklik gösterebildiğini ve her doğum öncesi anomalinin doğumu sonlandırma endikasyonu da bulunmadığını, ayrıca gebelik takibinde hastaların birden çok hekime de gitmelerinin olağan olduğunu, bu nedenle sigortalısının dışında başka hekimlere gitmişse mahkememizce bunlarında araştırılması gerektiğini, sigortalı hekimin çalıştığı hastanede amniyosentez / kordosentez yapılıp yapılmadığının araştırılması gerektiğini, bunlar yapılmıyorsa hekimin bu araştırmaları yapan bir hastaneye davacı anneyi yönlendirip yönlendirmediğinin tespiti gerektiğini; konuya ilişkin literatürde down sendromunun tespiti yönünden yapılacak aminiyosentez işleminde de bebeğin %1 kaybedilme riskinin bulunduğunu, bu riskin ÇVS'de bir kat daha yükseldiğini belirterek, hastanenin ve hekimin sorumluluğunun doğabilmesi için
 gerçekleştirilen teşhis ve tedavi yöntemlerinde tıbbi standardın uygulanmaması halinde tazminata hükmedilebileceğinin, tıbbi standardın uygulanması ancak kötü ve beklenmeyen sonucun doğması halinde artık doktorun bir tazminatla sorumlu olmayacağının dikkate alınması gerektiğini belirterek, davanın reddine karar verilmesi gerektiğini, istenen manevi tazminatın zenginleşme aracı olarak kullanılmaması gerektiği ve davanın da HMK 64.
 
@@ -177,6 +197,8 @@ değer göstermesi durumunda amniosentez gibi ileri tetkikler önerilebileceği,
 Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187933700)
 
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.1.
 

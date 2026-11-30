@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198906500)
+
 Davacı vekili, dava dilekçesinde özetle; dava dışı ..... AŞ'nin 31.12.2017 - 30.12.2018 vadeli emtia abonman poliçesi ile davacı tarafın sigortalısı olduğunu, sigortalının .... . ....firmasına gönderdiği 240 kutu, net 2.164,00 Kg, brüt 2.401,00 kg tekstil ürünü emtianın taşınması görevini davalı ... ...AŞ ve alt taşıyan davalı ...
 
 …
@@ -35,6 +37,8 @@ AO'ya 04.03.2019 tarihinde, davalı ....AŞ'ye 06.03.2019 tarihinde tebliğ edil
 
 ## İstanbul BAM 17. HD 2026/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196582900)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın halefi olduğu sigortalısı ...ile ... arasında ticari hizmet ilişkisi olup, sigortalı ile müvekkili arasında akdi ilişki bulunmadığını, bu nedenle müvekkiline husumet yöneltilemeyeceğini, davanın 1 yıllık hak düşürücü süre içinde açılmadığını, yetkili mahkemenin müvekkilinin yerleşim yeri mahkemeleri olan İstanbul Anadolu Ticaret Mahkemeleri olduğunu, zararın müvekkilinden temin edilen ürünlerden değil, montaj hatasından kaynaklandığını belirterek davanın reddini savunmuştur.
 
 …
@@ -47,6 +51,8 @@ Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık bul
 
 ## İzmir BAM 11. HD 2026/263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193871200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, Asıl dava yönünden; davacı sigorta şirketi tarafından dava dışı 3. kişiye ödenen tazminatın, davalı sigortalının trafik kazasında ağır kusurlu olduğu gerekçesiyle rücuen tahsili talep edilmiş ise de kaza tespit tutanağı ve ATK raporuyla ispat edildiği üzere davalı sürücünün eyleminin "asli kusur" niteliğinde olduğu, ancak bu durumun Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca rücu imkanı tanıyan "kasta yakın ağır kusur" kapsamında bulunmadığının değerlendirildiği; birleşen menfi tespit davası yönünden ise rücu şartlarının oluşmadığı, davanın poliçe teminatı kapsamında kaldığı ve sigortacının ispat yükünü yerine getiremediği hususlarının kabul edildiği; her iki dava yönünden yapılan incelemede, trafik kuralı ihlalinin bir dalgınlık veya ihmalden kaynaklandığı, kasti bir ağırlık taşımadığı gerekçesiyle asıl davanın reddine, birleşen davanın kabulüne karar verilmiştir.
 
 …
@@ -58,6 +64,8 @@ GEREKÇE : Asıl dava, ZMMS sigortacısının 3.kişi zarar görene yaptığı �
 Asıl davada davacı birleşen davada davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2026/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194741000)
 
 Davacı vekili özetle: Davalı şirketin 15/11/2016 tarihinde Gazi Mahallesi Yenimahalle Ankara adresinde çalışma yaparken müvekkilinin sigortalısı olan Başkent Doğalgaz Dağıtım Anonim Şirketi'ne ait olan 600 ST borunun delinmesi sonucu hasar meydana geldiğini, hasarın yangın ve ek teminat poliçesi kapsamında olduğunu, poliçeye göre %25 oranında zarar ödemesi yapıldığını, ödenen miktarın rücuen tahsili için davalı hakkında Ankara 18. İcra Müdürlüğünün 2018/3198 esas sayılı dosyasında ilamsız takip yapıldığını, borçlunun itirazının haksız olduğunu belirterek itirazın iptaline, takibin devamına, haksız itirazdan dolayı alacağın %20'sinden az olmamak şartıyla icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -74,6 +82,8 @@ Haksız fiilden doğan zararlar kilit (belirlenebilir) olmadığından davacın�
 1-) Davalı vekilinin istinaf başvurusunun HMK m. 353/1.b.1 gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2026/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197103900)
 
 Davacı vekili dava dilekçesinde özetle; 03.02.2021 tarihinde davacı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı davalıya ait ... plakalı aracın firari sürücüsünün dava dışı yaya ...'ya çarptığını, trafik kazası neticesinde malul kalan dava dışı yaya ...'nın Sigorta Tahkim Komisyonuna 03.10.2022 tarihinde yaptığı başvuru neticesinde davacı tarafından ...'ya 85.694,28-TL ödeme yapıldığını, davacının ödemiş olduğu sigorta tazminatını sürücünün olay yerini terk etmesi nedeniyle Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4.f maddesi gereğince kendi sigortalısına rücu hakkına sahip olduğunu, bu nedenle Ankara 7. İcra Müdürlüğü'nün 2023/22828 E. sayılı dosyasında icra takibi başlatıldığını, davalının haksız olarak icra takibine itiraz ettiğini ve takibi durdurduğunu belirterek, Ankara 7.
 
@@ -125,6 +135,8 @@ Tüm bu hususların değerlendirilmesinde; itirazın iptali istenilen takibe kon
 
 ## İzmir BAM 8. HD 2026/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189857700)
+
 Dava, bedelsiz kalan senedin takibe konulması nedeniyle davacının ödediği bedelin, bedelsiz kalan senedi kullanan davalıdan tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -133,11 +145,15 @@ Tüm bu hususların değerlendirilmesinde; itirazın iptali istenilen takibe kon
 
 ## İstanbul BAM 8. HD 2026/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191102800)
+
 K A R A R:Görülmekte olan dava, trafik kazasından kazası neticesinde ödenen tazminatın tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkin olup, ilk derece mahkemesince davanın reddine karar verilmesi üzerine davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.Dosyada ve icra takip dosyasında yapılan incelemede; İstanbul 37.
 İcra Müdürlüğünün...sayılı dosyası kapsamında toplam 9.775,12-TL alacağın tahsili için davalılar aleyhine açılan davanın reddine miktar itibariyle kesin olmak üzere karar verildiği;İş bu karara karşı davacı vekilince yapılan istinaf başvurusunun değerlendirildiği 04/12/2025 tarihli ek kararla; dosyanın tetkikinde anılan kararın kesin olarak verilmiş olduğu gerekçesiyle istinaf talebinin reddine karar verildiği görülmüş olup, davacı vekili tarafından 04/12/2025 tarihli ek karara karşı; tebligatların usulüne uygun yapılmadığı ve yeterli süreninin verilmediği, tüm bu nedenlerle ilk derece mahkemesince verilen kararın usul ve yasaya aykırı olduğu ileri sürülerek istinaf yasa yoluna başvurulduğu, ancak ilk derece mahkemesinin red kararına, istinaf değerlendirme ek kararına ve davacı vekilinin istinaf başvurusuna konu alacak miktarının toplam 9.775,12-TL olduğu anlaşılmıştır.29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2.madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalarda ilk derece mahkemesince verilen karar kesin olup, 04/06/2025 tarihinde yürürlüğe giren
 7550 sayılı Yasanın 20.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ek-1 maddesi ikinci fıkrasında yapılan değişiklik dikkate alındığında dava tarihi olan 2024 yılı itibariyle kesinlik sınırı 28.250,00-TL'ye çıkartılmıştır.
 
 ## Adana BAM 17. HD 2026/135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190100000)
 
 Yukarıda belirtildiği gibi davalı şirket kuruluşundan beri tek ortaklı ve tek müdürü ...’dır. Kaçak elektrik tüketimi haksız fiil niteliğindedir ve eylemin birden fazla kişi tarafından birlikte yapılması halinde bu kişiler kaçak tüketim bedeli/zarardan müteselsil olarak sorumludur (TBK m 61). Kaçak tüketim davalı şirket işletmesinde icra edildiğinden davalı şirket haksız fiil faili konumundadır. Ancak şirket bir tüzel kişiliktir. Şirket müdürü ..., abonesiz kullanımın yapıldığı trafonun yapılması talimatını, abonesiz enerji tüketimi yapılması kararını veren ve icra eden kişidir. Bu maddi olgular dikkate alındığında TTK 632 hükmü haksız eyleme bizzat iştirak eden gerçek kişilerin kişisel sorumluluğunu kaldırmamaktadır. TTK 632 maddesi hükmü haksız fiil mağdurunun zararını temin açısından onun başvuru haklarını daraltan değil güçlendiren bir düzenlemedir. Bu nedenle davalı şirket müdürü haksız fiili birlikte icra eden gerçek kişi olarak zarardan müteselsil sorumludur.
 
@@ -161,6 +177,8 @@ oranlarının tespitine, ayrıca davalı sigortalıya ait aracın sürücünün 
 
 ## İzmir BAM 14. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194520100)
+
 Davalı ... A.Ş. vekili 02.09.2015 tarihli cevap dilekçesinde özetle; Müvekkili şirkete husumet yöneltilemeyeceğini, müvekkili ile ....
 
 …
@@ -177,6 +195,8 @@ Dava konusu olmayan dava dışı ....'ın da aynı alacak için İzmir 5. İcra 
 
 ## İstanbul BAM 3. HD 2026/106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189429000)
+
 Davalı vekili cevap dilekçesinde ;Davacının kullanımında bulunan 6512891000 hizmet numaralı tüketim noktasına ait tesisatta müvekkili şirketin personelleri tarafından yapılan kontrollerde; H/S47676 seri numaralı kaçak elektrik tespit tutanağına ile sayacın gövdesinin arkadan delinerek "S" ve "T" fazlarına ait baskı devreleri üzerinde yer alan ölçüm dirençlerinin söküldüğünü ve sayacın bu fazlarda kayıt yapmadığı hususlarının tespit olunduğunu, söz konusu tutanak doğrultusunda 22.08.2022 son ödeme tarihli, 3722kWh karşılığı 18755.32-TL tutarında kaçak elektrik kullanım faturası ve 22.08.2022 son ödeme tarihli, 122744kWh karşılığı 150785,99-TL tutarında kaçak ek tüketim faturası düzenlendiğini, Yasal mevzuat gereğince davacı hakkında mevzuata uygun biçimde gerekli işlemlerin yapılarak, kullanılan kaçak elektriğin bedeli mevzuat gereği hesaplanarak davacı aleyhine tahakkuk ettirildiğini, bu nedenlerle öncelikle davanın usulden reddine, mahkeme aksi kanaatte ise haksız ve yersiz davanın esastan reddine karar verilmesini istemiştir.
 
 …
@@ -191,6 +211,8 @@ dosya davacısı ... istinafı da yerinde görülmemiştir.Böylece mahkemece ve
 
 ## Ankara BAM 27. HD 2026/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193743600)
+
 Davacı vekili özetle; taraflar arasında 06.03.2017 Mekanik Tesisat İşlerinin yapımı ile ilgili sözleşme imzalandığı, davalının borcu nedeniyle ikame edilen Ankara 17. İcra Müdürlüğü'nün 2019/6278 Esas sayılı takip dosyasına konu alacağın davalının haksız itirazı nedeniyle ancak Ankara 3. Asliye Ticaret Mahkemesi'nin 2020/252 Esas sayılı kararı ile ancak 18.04.2023 tarihinde tahsil edilebildiği, davalıların temerrüdünün 06.05.2019 tarihinde başladığı, alacağın geç tahsili nedeniyle faiz ile karşılanamayan zararlarının (munzam zarar) tahsilini amaçladıklarını beyan ederek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 30.000,00 TL'nin temerrüt tarihinden (10.05.2023) başlayacak avans faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -202,6 +224,8 @@ Bu şartlardan ilki; bir para borcunun bulunmasıdır. Munzam zararın tazminini
 Ankara 4.Asliye Ticaret Mahkemesinin 22/06/2023 tarih 2023/381 Esas, 2023/501 Karar sayılı kararının HMK’nın 353/1-a.6 madde gereğince kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2026/98 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189379100)
 
 Davacı vekili dava dilekçesinde özetle; davalı İstanbul Büyükşehir Belediyesi'nin işleteni, diğer davalı ... Sigorta A.Ş.'nin de ZMM sigortacısı bulunduğu ... plaka sayılı aracın, vekil edeni şirkete ait ... plaka sayılı araca çarpması neticesinde meydana gelen 11/03/2013 günlü trafik kazasında müvekkil aracının hasarlanarak değer kaybına uğradığını, araçta oluşan hasar durumu, onarım için gerekli tamir süresi, değer ve kazanç kaybı zararının ne olduğunu Bakırköy 1. Asliye Hukuk Mahkemesi'nin 2023/12 D.İŞ kararı ile tespit ettirdiklerini ve bu tespite dayanılarak İstanbul 8.
 

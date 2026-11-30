@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2022/1953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832225100)
+
 İLK DERECE MAHKEMESİNİN KARARI: "...Davalı vekilinin savunması ile dava konusu çek üzerindeki keşideci imzasının davacı şirket yetkilisine ait olmadığı ihtilaf konusu olmaktan çıktığından Mahkememizce çek üzerinde imza incelemesi yaptırılmamıştır. Davacı şirket tarafından bir kısım işlerin yapılması için ...'a vekaletname verdiği anlaşılmış ve söz konusu vekaletname dosya arasına alınmıştır.
 
 …
@@ -35,6 +37,8 @@ Dosyada mevcut Beşiktaş ...Noterliğine yazılan yazı cevabında 13.02.2018 T
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin kısmen kabulüne, 2-Bakırköy 4.ATM'nin 26.04.2022 gün ve 2019/768 Esas, 2022/471 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2022/1774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827021500)
 
 Davalı vekili cevap dilekçesinde özetle; Davacıların bankanın Heykel/Bornova Şubesi müşterisi ... Şti. nin ortakları olup, borçlu şirket adına kullanılan 18.01.2011 tarihli Kredi Genel Sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıklarını, kredi sözleşmesinden doğan kredilerin ödenmediğinden ihtarnamenin keşide edildiğini, davalılar hakkında İzmir 5.
 
@@ -54,6 +58,8 @@ Madde hükümleri ve banka faiz tebliği gereğince takip tarihinden itibaren 12
 
 ## İstanbul BAM 12. HD 2022/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831184900)
+
 EK KARAR: Mahkemece, ihtiyati hacze konu borcun sebebi 4 adet bono olmakla mahkemenin sadece bu bonoların geçerlilik şartlarını değerlendireceğinin geçici hukuki korunma müessesesinin gereği olduğu ,bononun sıhhatini etkileyecek bir geçerlilik şartı eksikliğinin bulunmadığı,yaklaşık isbat şartının yerine geldiği değerlendirilmekle talebin kabul edildiği,her ne kadar itiraz eden vekili davacıya borcu bulunmadığını iddia etmiş ise de bu hususların ihtiyati haciz kararı verirken inceleme alanı olmayıp bu hususta borçlunun genel mahkemelerde borçtan kurtulma, menfi tespit davası açabileceği,muterizin ihtiyati haciz talep edene borcu bulunmadığı yönündeki itirazının İİK'nın 265. maddesinde sınırlı olarak sayılan itiraz sebeplerinden olmadığı, ancak açılabilecek bir menfi tespit davasına konu edilebileceği, bonoların ödendiğine ilişkin olarak bir takım dekontlar sunulmuş ise de dekontlarda ödemelerin bonolar sebebiyle yapılan ödemeler olup olmadığının anlaşılamadığı, zira dekontlarda bunu belirtir açıklama da olmadığı gerekçesiyle itirazın reddine karar verilmiştir.
 
 …
@@ -61,6 +67,8 @@ EK KARAR: Mahkemece, ihtiyati hacze konu borcun sebebi 4 adet bono olmakla mahke
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824317600)
 
 Mahkemece; 130.000,00 TL bedelli çek yönünden 05/01/2022 tarihli karar ile ihtiyati haciz talebinin %15 teminat karşılığında kabulüne karar verilmiştir.
 
@@ -70,9 +78,13 @@ Aleyhine ihtiyati haciz talep edilenlerin, diğer itiraz sebepleri ise, İİK'n�
 
 ## Ankara BAM 24. HD 2022/1480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838490800)
+
 Ankara 4. Asliye Ticaret Mahkemesinin, 22/12/2021 tarih, 2018/625 E., 2021/857 K. sayılı kararı ile asıl davanın kısmen kabulüne, dava konusu Ankara 1.İcra Müdürlüğü’nün 2018/2111E. sayılı takip dosyasında takibe dayanak 08/07/2016 tanzim, 01/09/2016 vade tarihli ve 7.500.000,00-TL’lik bono yönünden bononun 1.546.137,36-TL’lik asıl alacak kısmı ile anılan kısım yönünden takip tarihine kadar işlemiş 240.546,77-TL’lik faiz, 4.638,41-TL komisyon bedeli alacağı ve 120,55-TL ihtiyati haciz vekalet ücreti dahil olmak üzere toplam 1.791.443,09-TL alacak ile sınırlı olmak üzere davacının davalıya borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine, davalının kötüniyeti sabit olmadığı sabit olmakla davacının yasal koşulları oluşmayan kötüniyet tazminatı isteminin reddine, davacının kötüniyeti sabit olmadığından davalının yasal koşulları oluşmayan kötüniyet tazminatı isteminin reddine, dava konusu Ankara 1.İcra Müdürlüğü’nün 2018/2110E. sayılı takip dosyasında takibe dayanak 163.302 USD bedelli bonoya ilişkin istemin reddine, birleşen davanın reddine karar verilmiştir.
 
 ## Adana BAM 9. HD 2022/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842959000)
 
 Davacı alacaklı tarafından, Genel Kredi Sözleşmesi ve hesap kat ihtarnamesine dayanılarak ihtiyati haciz talebinde bulunulmuş, İlk derece mahkemesince ihtiyati haciz talebinin kabulüne karar verilmiş, borçlu ...Ltd.Şti tarafından, alacağın ipotekle teminat altına alındığı, kefaletin geçersiz olduğu ve hesap kat ihtarnamesinin tebliğ edilmediği gerekçesiyle ihtiyati haciz kararına itiraz edilmiştir.
 
@@ -84,6 +96,8 @@ Somut olayda, ihtiyati hacze konu alacağın Genel Kredi Sözleşmesi'ne dayand�
 
 ## Bursa BAM 7. HD 2022/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810005100)
+
 Mahkemece 22/11/2021 tarihli karar ile alacaklı tarafından sunulan bono nedeniyle karşı yanın 88.200,00.-TL tutarında borçlu olduğu, temerrüde düştüğünün, borcunu ödemediğinin ve alacağın rehinli olmadığının belirlendiği gerekçesiyle borçlunun mal ve haklarına 88.200,00.-TL tutarında teminat karşılığında ihtiyati haciz konulmasına karar verilmiştir.
 
 …
@@ -91,6 +105,8 @@ Mahkemece 22/11/2021 tarihli karar ile alacaklı tarafından sunulan bono nedeni
 Dosyanın incelenmesinde, ihtiyati haciz talebi üzerine Bursa 2.Asliye Ticaret Mahkemesi'nin 2022/952 D.İş sayılı dosyası ile ihtiyati haciz talebi kabul edildikten sonra karşı taraf vekili talep konusu senet ile ilgili olarak Ankara 7.Asliye Ticaret Mahkemesi'nin 2021/674 esas sayılı dosyası ile dava açtığını ileri sürerek karara itiraz etmiş, mahkemece yapılan inceleme sonucunda borçlunun itiraz kabul edilerek ihtiyati haciz kararı kaldırılmış ise de, verilen karar doğru olmamıştır. Zira ihtiyati haciz isteyenin dava açmadan önce değişik iş dosyası ile ihtiyati haciz talebinde bulunduğu, borçlunun uyuşmazlık konusu yapılan senet ile ilgili olarak 12/11/2021 tarihinde menfi tespit davası açtığı, ihtiyati haciz isteyenin ise menfi tespit davası açıldıktan sonra 22/11/2021 tarihinde ihtiyati haciz talebinde bulunduğu anlaşılmaktadır.
 
 ## Adana BAM 9. HD 2022/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823874100)
 
 İlk derece mahkemesince dairemizin kaldırma kararı sonrasında duruşma açılmasına karar verilerek 13/04/2022 tarihinde duruşma yapılıp karar verildiği anlaşılmıştır.
 
@@ -100,10 +116,14 @@ Her ne kadar ihtiyati hacze itiraz eden vekili tarafından bononun 2014 yılınd
 
 ## Adana BAM 9. HD 2022/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820300500)
+
 Somut uyuşmazlıkta, ihtiyati haciz talep edenin talebine konu ettiği senetlerdeki ödeme tarihleri 10.12.2008-20.12.2008 ve 30.12.2008 olup, itiraz edenler vekilinin de bu hususa dayanarak zamanaşımına uğramış bonoya dayalı ihtiyati haciz kararı verilemeyeceğinden bahisle itirazda bulunduğu, zamanaşımına uğramış bononun yazılı delil başlangıcı niteliğinde olduğu, senetteki imzanın inkar edilmemiş bulunması ile ihtiyati haciz kararının yalnız kambiyo senetlerine istinaden verilebileceğine dair hüküm bulunmaması nedeniyle, mahkemece ihtiyati haciz kararı verilmesi ve bu karara yönelik itirazın reddine karar verilmiş olmasının usul ve yasaya uygun olduğu, senetlere konu borcun senet lehtarı ...'e ödendiği bu surette ihtiyati hacze itiraz edenlerin ödeme yükümlülüğün ortadan kalktığı yönündeki iddiaların ise, menfi tespit - itirazın iptali şeklindeki açılacak davalarla ileri sürülebilecek itirazlardan olup, İİK 265 vd. maddeleri uyarınca ihtiyati haciz itirazında incelenemeyeceği, itiraz eden vekilince esas takibe geçilmediği bu nedenle hacizlerin düştüğü belirtilmiş ise de; haczin hükümsüzlüğünü tespit yetkisi icra müdürüne, ihtiyati haczin hükümsüz kaldığına ya da infaz
 edilemeyeceğine yönelik şikayeti incelemeye yetkisi ve görevi de icra mahkemesine ait olduğu bu nedenle itiraz edenin buna ilişkin istinaf sebebinin yerinde olmadığı, mahkemece verilen ihtiyati haciz kararında ve bu karara yönelik itirazın reddine dair ek kararda bir isabetsizlik bulunmadığı anlaşılmıştır.
 
 ## İzmir BAM 20. HD 2022/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784314000)
 
 Mahkemece ihtiyati hacze itirazın reddine karar verilmiş, hüküm karşı taraf(borçlu) şirket vekili tarafından istinaf edilmiştir.
 
@@ -117,6 +137,8 @@ Somut olayda, ihtiyati haciz istemine konu çekteki imzanın ve kaşenin borçlu
 
 ## İzmir BAM 20. HD 2022/1044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779039600)
+
 İlk derece mahkemesince yapılan yargılama, toplanan deliller, bilirkişi raporu ile tüm dosya kapsamı birlikte değerlendirildiğinde;
 "...ihtiyati haciz talebine konu belgenin kambiyo senedi niteliğindeki çek olması, rehinle teminat altına alınmaması ve talep tarihinde alacağın muaccel olduğu, her ne kadar çekin lehtarı tarafından Erciş 3.Asliye Hukuk Mahkemesinde açılan menfi tespit davasında ödeme yasağı kararı verilmiş ise de bu kararın ihtiyati haciz kararı verilmesine engel olmadığı, itiraz edenlerin çekteki imzalara yönelik bir inkarlarının bulunmadığı, çekin yasal lehtarı olduğunu iddia eden ihtiyati haciz talep edenin sunduğu dilekçedeki iddiaları, itiraz edenlerin talebe konu çekin ihtiyati haciz talep edenin eline haksız olarak geçtiğine dair hiçbir delil, bilgi ve belgeyi dosyaya sunmadıkları, itiraz edenlerin itiraz dilekçelerinde dile getirdikleri ihtiyati haciz talep edenle ticari ilişkilerinin bulunmadığı, çekin ihtiyati haciz talep edene keşide ve ciro edilip teslim edilmediği iddialarının yargılama konusu olup bu aşamada bu konuda hiçbir delil sunulmaması..." gerekçesiyle dikkate alınmasının mümkün bulunmadığı birlikte gözetildiğinde itiraz edenlerin haklı, usul ve yasaya uygun bulunmamakla itirazın reddine karar verilmiştir.
 
@@ -129,6 +151,8 @@ Somut olayda, ihtiyati haciz istemine konu çekteki imzanın ve kaşenin borçlu
 İtiraz eden-borçlu ... vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 18/01/2022 tarihli 2021/442 D.İş Esas ve 2021/445 D.İş Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784681200)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İİK'nın 257 ve devamı maddelerinde öngörülen koşulların gerçekleştiği ve istemin yerinde olduğu gerekçesiyle, ihtiyati haciz isteminin kabulüne karar verilmiştir.
 
@@ -155,6 +179,8 @@ Somut olayda, davalı kooperatifin alt yapı katılım borcu nedeniyle 25.04.201
 
 ## İzmir BAM 17. HD 2022/833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758388700)
+
 Dosya kapsamı, İcra Dairesinin yazısı ve talep eden vekilinin dilekçesi incelendiğinde; İcra derkenarında Menfi Tespit davası açılmış olması ve borçlunun teminatın iadesine muvafakat etmediğini açıkça belirtmiş olduğu...'' gerekçesi ile teminatın iadesi talebinin reddine ek karar verilmiş, verilen bu ek karara karşı ihtiyati haciz isteyen vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 ## Antalya BAM 4. HD 2022/696 K.
@@ -179,6 +205,8 @@ Antalya 3. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 02/10/2019
 
 ## İstanbul BAM 12. HD 2022/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760075000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafça açılan menfi tespit davasında, satışın durdurulması talebine konu taşınmazların dava konusu olmadığı, İİK.nın 72/3 gereği takipten sonra açılan menfi tespit davasında takibin durdurulmasına karar verilemeyeceği ve satışın durdurulması talebinin takibin durdurulması talebi mahiyetinde olduğu gerekçesiyle ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -190,6 +218,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbir talep eden davacı ve
 
 ## İstanbul BAM 4. HD 2022/560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731721400)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: İstinaf sebepleri ile bağlı kalınarak yapılan incelemede; Dava; haksız haciz işleminden kaynaklanan maddi ve manevi tazminat davasıdır. Takibe ve davaya konu İstanbul 30.01.2014 keşide tarihli 27.800,00-TL miktarlı çekte keşidecinin ... Ltd. Şti. olup davacının ise lehtar olduğu, arkasında ilk cironun davacıya ait beyaz ciro olduğu, ikinci sırada ... adına beyaz ciro olduğu, 3. Sıradaki cironun karalandığı , davalıya çekin ciro yoluyla geçtiği, çekin 30.01.2014 tarihinde ibrazında karşılığının olmadığı görülmüştür. Davaya konu Bakırköy ...İcra Dairesi'nin ... esas sayılı takip dosyasında, davalı alacaklı tarafından 21.05.2014 tarihinde 30.01.2014 keşide tarihli 27.800,00-TL miktarlı çeke ilişkin olarak keşideci ... İnş.şirketi, davacı ve ... hakkında ferilerle birlikte toplam 31.647,82-TL'nin tahsili amacıyla icra takibi yapıldığı, 10 no'lu ödeme emrinin davacıya 02.06.2014 tarihinde tebliğ edildiği, davalının talebi üzerine davacının araçlarına 12.07.2014 tarihinde haciz konulduğu ve 25.12.2014 tarihinde hacizlerin kaldırıldığı görülmüştür.
 Bakırköy 1.İcra Hukuk Mahkemesi'nin 11.12.2014 tarih ve 2014/714-1532 sayılı imzaya itiraz kararında Bakırköy ...İcra Dairesi'nin ... esas sayılı dosyasındaki takibin davacı açısından durdurulmasına karar verilmiştir. Bakırköy 2. Asliye Ticaret Mahkemesinin 2014/285 Esas - 2016/459 K sayılı dosyasında takip konusu çekteki imzanın davacıya ait olmadığı anlaşıldığından menfi tespit davasının kabulüne karar verildiği, davacının çekte birinci ciranta olduğu, davalının 3.ciranta olduğu , aralarında başka cirantalar bulunduğu , davalının kötü niyetle iktisap ettiğine ilişkin dosyaya bir delil sunulmadığı belirtilerek kötü niyet tazminatı talebinin reddine karar verildiği ve kararın kesinleştiği görülmüştür. Emsal haksız haciz sebebiyle açılan tazminat davasında Yargıtay 4. Hukuk Dairesinin 2012/13179 E -2013/11844 K sayılı içtihadı; "Dava konusu çeki davalının dava dışı üçüncü şahıstan ciro yoluyla devraldığı anlaşılmaktadır. Taraflar arasında temel ilişki söz konusu değildir. Çekteki kaşe ve imzanın sahteliği anlaşılsa dahi, davacı ciranta aleyhine bir başka ciranta olan davalı tarafından ihtiyati haciz kararı alınması ve takip yapılması haksız değildir." şeklindedir.
 TBK m 49 uyarınca Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür. İİK m 259 uyarınca İhtiyati haciz istiyen alacaklı hacizde haksız çıktığı taktirde borçlunun ve üçüncü şahsın bu yüzden uğrayacakları bütün zararlardan mesuldür. Bu kapsamda davalının başlattığı takibin haksız olmadığı, davalının kötü niyetli olmadığı yönündeki menfi tespit davasınında verilen kararın kesinleştiği, çek ilişkisinde davacı ve davalı arasında temel ilişki olmadığı, çekteki sahte cironun davalı tarafından oluşturulmadığı, TBK M 49 uyarınca davalının kusurlu ve hukuka aykırı bir fiilinin bulunmadığı, haczin İİK 258 vd maddelerine göre ihtiyati haciz olmadığı, kambiyo senetlerine mahsus ödeme emri tebliği sonucu kesinleşen takip sonunda haciz konulduğu, davacının zararına davalının yol açmadığı anlaşılmıştır. İlk derece mahkemesince davanın reddine karar verilmesinde hukuka aykırı bir yön bulunmamaktadır. Açıklanan nedenlerle davacı vekilinin istinaf talebinin HMK 353/1-b-1 uyarınca esastan reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
@@ -197,6 +227,8 @@ TBK m 49 uyarınca Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 04/02/2020 tarih, 2016/608 Esas - 2020/136 Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun HMK 353/1/b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738637600)
 
 İHTİYATİ HACİZ KARARI ve İTİRAZ; İstanbul 13. Asliye Ticaret Mahkemesi'nin 2021/205 D.iş 2021/196 Karar numaralı karar ile ihtiyati haciz kararı verildiği, davacı vekilinin itirazının duruşmalı olarak yapılan incelemesi sonucunda mahkemenin 27.05.2021 tarihli ara kararı ile reddedildiği anlaşılmıştır. Kararın davacı vekili tarafından istinafı üzerine İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi, 2021/1662 -1281 E K sayılı, 29/09/2021 tarihli kararla; ''...ihtiyati haciz kararı verildikten sonra itiraz eden borçlu tarafından aynı mahkemede 2021/251 E. kayıtlı ihtiyati hacze dayanak bonodan dolayı borçlu olunmadığının tespiti davası açıldığı, (menfi tespit davasında da borçlu İİK 72/3 maddesine göre ihtiyati tedbir kararı almış olup, alacaklının itirazı üzerine söz konusu 2021/251 E. Sayılı dosyada aynı tarihte ihtiyati tedbire itirazın müraafası yapılmıştır); işbu ihtiyati hacze itirazın da esas hakkında dava açılması nedeniyle menfi tespit davasının açıldığı 2021/251 E. Sayılı dava üzerinden incelenmesi gerektiği anlaşılmakla..'' 27/05/2021 tarih ve 2021/205 D.İş - 2021/196 Karar sayılı kararının kaldırılmasına karar verilmiştir.
 

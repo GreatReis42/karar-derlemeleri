@@ -43,6 +43,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## Adana BAM 9. HD 2026/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204245700)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın davasında delil olarak dayandığı ... tarihli senet teslim tutanağında özel belgede sahtecilik suçunu işlediğini, buna ilişkin olarak suç duyurusunda bulunduklarını, davacının, delillerinin sonunda ibraz ettiği senet teslim tutanağı incelendiğinde görüleceği üzere, müvekkilin imzası, kendi el yazısı ile yazdığı ''Senet aslını elden teslim aldım'' yazısı altında bulunmakta olup, davacı belge üzerine kendi el yazısı ile davasına dayanak yapabileceği beyanı yazdığı, altını da kendisi imzaladığını.
 
 …
@@ -147,6 +149,8 @@ Ankara 20.
 Ankara 8. Asliye Ticaret Mahkemesi'nin 29/03/2023 tarih ve 2022/34 Esas 2023/188 Karar sayılı kararının kamu düzenine aykırılık gözetilerek KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2026/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207700300)
 
 İlk derece mahkemesince 19/11/2025 tarihli ek karar ile; "... Mahkememizin 20/10/2025 tarihli 2025/418 D.iş 2025/419 karar sayılı ihtiyati tedbir kararına ... vekilince yapılan itirazların reddine,..." şeklinde hüküm kurulmuştur.
 

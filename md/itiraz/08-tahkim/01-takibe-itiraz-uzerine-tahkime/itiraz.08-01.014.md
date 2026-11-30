@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889089700)
+
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Mahkememizin tensip tutanağının (22)-(B) numaralı ara kararı ile; ''Her ne kadar dava dilekçesinde takip konusu icra dosyasındaki dört üründen ikisinin ticari, ikisinin ise bireysel ürün olduğu ve takip talebinde asıl alacağın 48.764,95-TL, dava değerinin ise 17.805,48-TL olduğunu belirtmişse de; takip talebinde yer alan hangi alacak kalemlerini talep ettiğini tane tane ve miktarlarını da belirtmek suretiyle kalem kalem ve detaylı olarak açıklaması için kendisine HMK'nun 119/1-ğ ve 119/2 fıkraları gereğince 1 haftalık kesin süre verilmesine, bu süre içerisinde eksikliğin tamamlanmaması halinde davanın açılmamış sayılacağının kendisine işbu tensip tutanağının tebliği ile birlikte ihtarına,'' karar verilmesi, işbu tensip zaptının dava dilekçesi ile birlikte davacı vekiline 27/03/2022 tarihinde usulüne uygun tebliğ edilmesi, davacı vekilinin duruşma tarihine kadar işbu ara karara ilişkin beyanda bulunmaması, işbu davada talep edilen miktara Tüketici Mahkemesi dosyası incelendiğinde de icra takip talebinde yer alan hangi alacak kaleminden hangi miktarın ne kadar olduğunun
 Mahkememizce de tespit edilememesi ve HMK md.31 ile 119/1-2 maddeleri gözetilerek Mahkememizce davanın HMK'nın 119/1-(ğ) ve 119/2 fıkraları gereğince açılmamış sayılmasına, " karar verilmiştir.
@@ -38,6 +40,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## Ankara BAM 21. HD 2023/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882174200)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davaya konu uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğini, tahkim ilk itirazında bulunduklarını, davacının hakeme başvuru şartını yerine getirmediğini, hakem tayin edilen ...'in davacının vekili olmasının hakemliğine engel olmadığını, müvekkilinin, davacının davalı şirketteki tüm hisselerini Ankara 44.
 
 …
@@ -50,6 +54,8 @@ olduğunu kanıtlayamadığı anlaşıldığından davanın reddine karar verilm
 Taraflar arasında imzalanan 18/11/2013 tarihli protokolün 6.maddesinde, tahkim şartına yönelik düzenleme yapıldığı, ilk derece mahkemesince HMK'nun 426/1 ve 427.maddeleri uyarınca dava tarihi itibariyle bir yıllık sürenin geçmesi ve sözleşmedeki tahkim şartının geçersiz hale geldiği, ayrıca bu aşamada tahkim şartının ileri sürülmesinin hakkın kötüye kullanılması olduğu gerekçeleriyle tahkim şartının itirazının reddine karar verilmiş olması ve taraflarca istinaf aşamasında tahkime şartına yönelik herhangi bir istinaf başvurusu da bulunmadığından dosyanın esasının incelemesine geçilmiştir.
 
 ## Ankara BAM 35. HD 2023/144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866366600)
 
 Davacı vekili dava dilekçesinde; davalıya sigortalı aracın neden olduğu trafik kazası sonucu davacının desteği ve oğlu olan...'ın ölümü sonrası oluşan zararlarının giderilmesi amacı ile Uyuşmazlık Hakem Heyetine başvurduklarını, yapılan değerlendirme sonucu taleplerinin kabulüne karar verildiğini, davalının yasa yolu başvurusu üzerine İtiraz Hakem Heyetinin kararı kaldırarak bedel artırımına konu olan 60.696,07 TL yönünden taleplerinin kabulüne, fazla istemin usulden reddine karar verdiğini, bu kararı bir üst yasa yoluna başvurmadan kesinleştirdiklerini, zamandan kazanmak için ret kararına konu alacakları ve işlemiş faizinden oluşan 29.343,05 TL yönünden ise başlattıkları icra takibinin davalının itirazı üzerine durdurulması nedeni ile bu davayı açtıklarını belirtip, itirazın iptaline ve icra inkar tazminatının davalıdan alınmasına karar verilmesini istemiştir.
 
@@ -76,6 +82,8 @@ Somut olayda, davacı şirket yabancı menşeili olup Birleşik Arap Emirlikleri
 
 ## İzmir BAM 4. HD 2022/1999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813308800)
+
 Davacı vekili dava dilekçesinde özetle; davacı vekili müvekkili aleyhine Salihli Hal kantarında düzenlenen 19/09/2019 tarihli cezalı hal rüsum tutanağına istinaden ...nın 25/09/2019 tarih ve 2019/4336 sayılı encümen kararıyla 17.500,00 TL cezalı hal rusümu tahakkuk edilmesine karar verildiğini, cezalı hal rusümu kararına ilişkin encümen kararının iptali için 05/11/2019 tarihinde Manisa Hal Hakem Heyeti Başkanlığına başvurulduğunu ancak 10/12/2019 tarih 2019/47 sayılı kararıyla usulsüz olarak taleplerinin reddedildiğini red kararının müvekkiline 21/12/2019 tarihinde tebliğ edildiğini ileri sürerek hal hakem heyeti kararının iptaliyle cezalı hal rüsumunun kaldırılmasına karar verilmesini istemiştir.
 
 …
@@ -96,6 +104,8 @@ b)Manisa İl Hakem Heyetinin 2019/47 sayılı 10/12/2019 tarihli kararının İP
 
 ## İstanbul BAM 3. HD 2022/1606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766092600)
+
 Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.
 
 …
@@ -111,11 +121,15 @@ Bütün bunlara rağmen dostça bir çözüme ulaşılamaz ise, konu hakem yoluy
 
 ## İstanbul BAM 15. HD 2022/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761940700)
+
 Bir diğer ifadeyle davalı bir mahkemede tahkim şartına rağmen dava açıp, bir başka mahkemede bunu ileri sürüyor değildir. Davalının yazılı itirazları dürüstlük kuralı ile çelişmemektedir. Bu sebeple davacının itirazları isabetli olmayıp, davalının süresinde yapılmış tahkim itirazı sözleşmeye, usul ve yasaya uygun görülmüştür" ifadelerinin, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi heyetinin adeta "davalı yerine geçerek gerekçeli kararda cevap vermesi" şeklinde olduğunu, bu tür bir gerekçenin ancak skandal kelimesi ile açıklanabileceğini, 6100 sayılı HMK 25.
 Maddede "(1) Kanunda öngörülen istisnalar dışında, hakim, iki taraftan birinin söylemediği şeyi veya vakıaları kendiliğinden dikkate alamaz ve onları hatırlatabilecek davranışlarda dahi bulunamaz" denildiğini, davalının dosyaya intikal eden dilekçelerinin ve beyanlarının hiç birinde, "kendisinin dürüstlük kurallarına riayet ettiği ve davacının dürüstlük kurallarına riayet etmediği" şeklinde hiç bir beyanı olmadığını, tam tersine, taraflarınca yazılan dilekçelerde dürüstlük kuralına atıfta bulunulduğunu, mahkemenin bağımsızlık ve tarafsızlık ilkesi ile HMK 25. maddesini ihlal ettiğini, taraflar arasında düzenlenen 09.10.2019 tarihli sözleşmenin 18. maddesinde de sözleşmeden kaynaklı her türlü uyuşmazlıkta tahkim yoluna başvurulacağının düzenlendiğini, ortada sözleşmeden kaynaklanan bir uyuşmazlık olmadığını, birinci sınıf yargıçların bu kadar apaçık olan cümleyi okudukları halde anlamamış olmalarının kabul edilebilir olmadığını, davanın, sadece ve sadece itirazın iptali davası olduğunu, konunun ve davanın "sözleşmeden kaynaklı uyuşmazlık olduğu" na dair dosyada tek bir satır olmadığını, mahkemenin adeta davalı yanında yer aldığını, davalının borçtan kurtulmak için İstanbul Anadolu
 ... İcra Müdürlüğü ...
 
 ## Adana BAM 9. HD 2022/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768220900)
 
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 
@@ -126,6 +140,8 @@ Lojistik A.Ş. ilk itiraz olarak tahkim itirazında bulunduğu, dava dosyası i�
 12.01.2017 tarih 2015/12971 E-2017/240 K) görüldüğünden davalı ... Lojistik A.Ş.'nin tahkim itirazının kabulü ile davacının davasının mahkemenin görevsizliği nedeniyle bu davalı yönünden reddine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2022/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750157800)
 
 Maddesi incelendiğinde, bu maddenin geçerli bir tahkim anlaşması olmadığı ve maddenin uygulanabilir olmadığının görüleceğini, Madde metnine göre uyuşmazlığa hangi tahkim yargılama usul kurallarının uygulanacağı Hakem seçiminin ne şekilde ve hangi listeden gerçekleşeceği, hakem(ler)de aranacak şartların ne olduğu, Tahkim yerinin neresi olacağı gibi, tarafların tahkim yargılamasını hayata geçirmeleri için zaruri unsurların mevcut olmadığının görüldüğünü, Nitekim bu husus da söz konusu sözleşme maddesini hazırlayarak imza için müvekkili şirkete ileten davalı tarafça bilinmekte olup davalı sadece müvekkilinin haklı alacağına kavuşmasını geciktirmek adına huzurdaki davada tahkim ilk itirazını öne sürerek taraflar arasındaki uyuşmazlığı sürüncemede bırakmayı amaçladığını, davalının bir yandan tahkim ilk itirazında bulunurken diğer yandan, öne sürdüğü tahkim yargılamasının hayata geçmesi için gerekli olan unsurlardan hakem seçiminin yapılması, tahkim yerinin belirlenmesi gibi hususlarda sessiz kalarak süreci sürüncemede bırakmakta olduğunu, Dava dilekçesinde detaylı belirtildiği üzere müvekkilinin, davalı şirkete ödediği ücret karşılığında davalı şirket tarafından kendisine taahhüt edilen
 malları ve ürünleri alamadığı, bu husus taraflar arasında gerçekleşen yazışmalarda da kabul edildiği ve davalı şirketin müvekkili şirketin ödemiş olduğu ücreti müvekkili şirkete iade etmeyi kabul ve ikrar ettiğini, müvekkili şirket tarafından davalı şirket aleyhine başlatılan icra takibi sonrası davalı şirket tarafından müvekkile yapıları 20.000 Avro kısmi ödeme de bu ikrarı doğrulamakta olduğunu, Taraflar arasındaki sornut ihtilafın esası yönünden davalı şirketin müvekkili şirkete olan ödeme iade yükümlülüğünü ikrar etmiş olması göz önüne alındığında, davalının sadece süreci uzatmak ve sürüncemede bırakmak adına, geçerli olmayan tahkim anlaşmasına atıfta bulunması, iyiniyet ve dürüstlük kuralları ile bağdaşmadığını, Huzurdaki davanın itirazın iptali davası olup, tahkim anlaşması kapsamında bir uyuşmazlık olmadığını, 22.03.2021 tarihli sözleşmenin X.

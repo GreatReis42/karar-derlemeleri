@@ -22,9 +22,11 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152073900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda;
-"...Mahkememizce dosyanın tevdi edildiği bilirkişi tarafından temerrüt tarihleri nazara alınarak hazırlanan rapora itibar olunarak neticeten ... sayılı dosyasında (davalı ...yönünden) takip tarihi itibariyle asıl alacak 487.944,34 TL, işlemiş temerrüt faizi 21.316,66 TL, BSMV 1.880,00 TL, ihtiyati haciz masrafı 723,50 TL olmak üzere toplam 511.865,00 TL’lik kısım yönünden itirazın iptaline, takibin asıl alacak 487.944,34 TL, işlemiş temerrüt faizi 21.316,66 TL, BSMV 1.880,00 TL, ihtiyati haciz masrafı 723,50 TL olmak üzere toplam 511.865,00 TL üzerinden DEVAMINA, asıl alacak tutarına yıllık % 31,85 oranında temerrüt faizi ve % 5 gider vergisi işletilmesine, (bu tutardan davalılar ... ve...’nın takip tarihi itibariyle 506.706,47 TL’lik tutar bakımından sorumlu olduğuna) fazlaya ilişkin talebin reddine, davacı tarafın icra inkar tazminatı talebinin kabulü ile 102.373,00 TL icra inkar tazminatının davalılardan alınarak davacıya verilmesine, (bu tutardan davalılar İbrahim ve Salih Karahanlı’nın tahsilde tekerrür olmamak üzere 101.341,29 TL’lik kısmından sorumlu tutulmasına karar verilmiştir.Davacı bankanın 25 adet çek yaprağından dolayı toplam 55.625,00 TL depo edilmesini talep ettiği,
-sunulan belgelere göre ibraz ya da iade edilmeyen 25 adet çek yaprağının bulunduğu, takip tarihi itibariyle 25 adet çek yaprağı bedelinin 50.750,00 TL olduğu görülmekle, 25 adet çek yaprağı tutarının davalılar tarafından davacı banka nezdinde açılacak faiz getirmeyen bir hesapta depo edilmesine karar verilmiştir.
+"...Mahkememizce dosyanın tevdi edildiği bilirkişi tarafından temerrüt tarihleri nazara alınarak hazırlanan rapora itibar olunarak neticeten ... sayılı dosyasında (davalı ...yönünden) takip tarihi itibariyle asıl alacak 487.944,34 TL, işlemiş temerrüt faizi 21.316,66 TL, BSMV 1.880,00 TL, ihtiyati haciz masrafı 723,50 TL olmak üzere toplam 511.865,00 TL’lik kısım yönünden itirazın iptaline, takibin asıl alacak 487.944,34 TL, işlemiş temerrüt faizi 21.316,66 TL, BSMV 1.880,00 TL, ihtiyati haciz masrafı 723,50 TL olmak üzere toplam 511.865,00 TL üzerinden DEVAMINA, asıl alacak tutarına yıllık % 31,85 oranında temerrüt faizi ve % 5 gider vergisi işletilmesine, (bu tutardan davalılar ... ve...’nın takip tarihi itibariyle 506.706,47 TL’lik tutar bakımından sorumlu olduğuna) fazlaya ilişkin talebin reddine, davacı tarafın icra inkar tazminatı talebinin kabulü ile 102.373,00 TL icra inkar tazminatının davalılardan alınarak davacıya verilmesine, (bu tutardan davalılar İbrahim ve ...’nın tahsilde tekerrür olmamak üzere 101.341,29 TL’lik kısmından sorumlu tutulmasına karar verilmiştir.Davacı bankanın 25 adet çek yaprağından dolayı toplam 55.625,00 TL depo edilmesini talep ettiği, sunulan
+belgelere göre ibraz ya da iade edilmeyen 25 adet çek yaprağının bulunduğu, takip tarihi itibariyle 25 adet çek yaprağı bedelinin 50.750,00 TL olduğu görülmekle, 25 adet çek yaprağı tutarının davalılar tarafından davacı banka nezdinde açılacak faiz getirmeyen bir hesapta depo edilmesine karar verilmiştir.
 
 …
 
@@ -40,6 +42,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 15. HD 2025/738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156572800)
+
 İnşaat ... firması ile anlaşılarak davacı tarafından yarım bırakılan eksik ve hatalı izolasyon işlerinin tamir ve onarımının yaptırılarak bedelinin karşılandığını, sonuç olarak davalını, davacıya 11 nolu hakediş ile ilgili olarak herhangi bir borcunun bulunmadığını belirterek; davanın reddine, davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.Mahkemece 14/04/2021 tarihli karar ile; tarafların karşılıklı iddia ve savunmaları, incelenen takip dosyası, delil tespit dosyaları ile dosyada alınan ve benimsenen bilirkişi 2. ek raporuna göre; davacı tarafından yapılan temel ve perde izolasyonların yapımı sırasında inşaatta su sızıntıları meydana geldiği, böylece davacının üstlenmiş olduğu işin bir kısmını ayıplı olarak yaptığı, mevcut ayıbın giderilmesi için davalı şirket tarafından dava dışı 3. kişi firmaya (...
 İnşaat ... firmasına) ayıplı ve eksik işlerin yaptırıldığı ve bunun için 25.655,86-TL. ödemede bulunulduğu, davalı tarafça ayıbın giderilmesi için ödenen bu bedelin davacının bakiye alacağından mahsubunun gerektiği, davacı yanın incelenen ticari defterlerine göre davalı şirketten 62.593,30-TL. alacaklı olduğu, ancak bu rakamdan davalı tarafça ayıplı işler için 3. kişiye ödenen 25.655,86-TL. mahsup edildiğinde; mahkememizce benimsenen bilirkişi 2. ek raporunda da tespit edilen miktara göre taraflar arasındaki ticari ilişkiden kaynaklı olarak davacı firmanın davalı şirketten takip tarihi itibariyle 36.937,44-TL. tutarında bakiye alacağı bulunduğu, böylece davalı şirketin bilirkişi raporu ile tespit edilen miktara yönelik itirazının haksız olduğu ve İİK.'nun 67. maddesi gereğince bu miktar (36.937,44-TL.) yönünden iptalinin gerektiği, her iki taraf da tacir olduğundan ve davacı yanın talebi ile de bağlı kalınarak yıllık %11,75 oranını geçmemek üzere asıl alacağa takip tarihinden itibaren değişen oranlarda avans faizi yürütülmesinin uygun olacağı, takip konusu fatura alacağı da likit olduğu, reddedilen kısım yönünden ise yasal şartları oluşmadığı gerekçesi ile; davanın kısmen kabulü
 ile; davalı şirketin İstanbul ... İcra Müdürlüğü’nün ...
@@ -53,6 +57,8 @@ yasaya ve usule aykırı olduğunu, sözleşmede davacı tarafın işçilik ve i
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141589700)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili bankanın Van Şubesi ile dava dışı asıl kredi borçlusu ... Elekt. Bilişim ve İlet.
 
@@ -72,6 +78,8 @@ aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 22. HD 2025/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153528800)
+
 Davacılar Tasfiye halinde ... Pazarlama Tic. San.
 
 …
@@ -83,6 +91,8 @@ Teminat senedi nedeniyle alacağın talep edilebilmesi için alacağın varlığ
 Pazarlama şirketlerinin 31/01/2018 tarihinde temerrüde düştüğü, ana paraxfaiz oranıxgün sayısı/36.500 formülü kullanılmak suretiyle yıllara göre değişen avans faizi oranları da dikkate alınarak temerrüt tarihinden takip tarihi olan 16/07/2018 tarihine kadar senet bedeli olan 1.000.000,00 TL asıl alacak için davalı ... yönünden 521 gün üzerinden 138 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 241.479,45 TL olduğu, davalı ... yönünden 520 gün üzerinden 137 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 241.212,33 TL olduğu, davalı ... yönünden 535 gün üzerinden 152 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 245.219,18 TL olduğu, davalılar ... Yapı ve ... Pazarlama şirketleri yönünden yönünden 521 gün üzerinden 158 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 244.150,69 TL olduğu hesaplanmakla) birleşen itirazın iptali davasının 1.000.000,00 TL asıl alacak ile hesaplanan işlemiş faiz miktarları üzerinden kısmen kabulüne yönelik HMK 353/1-b-2 maddesine göre aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2025/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145092500)
 
 A.Ş.’nin tasfiye işlemleri sonucunda belirlenebileceği, bu belirlemeye göre ancak davacının hak talebinde bulunabileceği, davacının taleplerinin haklı görülmesi halinde, davacının takip tarihinde 12.871,00 USD asıl alacak ve 4.981,12 USD işlemiş faiz olmak üzere toplam 17.852,12 USD alacağı olduğu, söz konusu 12.871,00 USD asıl alacağın kabul edildiği takdirde takip tarihinden itibaren %10 ve değişen oranlarda 3095 sayılı yasanın 4/a maddesi kapsamında ... sitesinde belirlenen faiz oranları üzerinden faiz yürütülmesi gerektiği, Aynı bilirkişi heyetinden alınan 23/09/2021 tarihli ek bilirkişi raporunda özetle; Kök raporda ulaşılan kanaatlerinde değişiklik olmamakla birlikte, Yargıtay 3.
 Hukuk Dairesi'nin 07.04.2021 tarih, 2020/5222 Esas, 2021/3773 Karar sayılı kararında belirtilen hususların değerlendirilmesinin Mahkemeye ait olduğu, davacının taleplerinin haklı görülmesi halinde, yeniden yapılan hesaplama gereği davacının takip tarihinde 12.871,00 USD asıl alacak ve 6.100,98 USD işlemiş faiz olmak üzere toplam 18.971,98 USD alacağı olduğu, söz konusu 12.871,00 USD asıl alacağın kabul edildiği takdirde takip tarihinden itibaren talep edildiği gibi yıllık % 9 faiz oranı üzerinden faiz yürütülmesi gerektiği, davanın İtirazın iptali olarak kabulü halinde, tarafların icra inkar tazminat taleplerinin Mahkemenin takdirinde olduğuna dair görüş bildirilmiştir. Aynı bilirkişi heyetinin 10/03/2022 tarihli ek bilirkişi raporunda; İhtilaf konusu USD alacağına 3095 sayılı Kanunun 4/a maddesi gereği Kamu Bankalarınca 1 yıl vadeli döviz mevduatına fiilen uygulanan faiz oranlarının dosyaya celp edilmesi halinde yeniden hesaplama yapılabileceği, bu kapsamda, dosyada... Bankasına ilişkin 2010-2021 arası USD oranlarının mevcut olduğu, buna karşılık ... Bankası A.Ş ve ...
@@ -115,6 +125,8 @@ Dava, sigortacının dava dışı sigortalısına aralarındaki sigorta poliçes
 
 ## İstanbul BAM 14. HD 2025/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134090400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; yapılan yargılama sonucunda, davanın asıl alacak yönünden kabulü ile davalı şirketin... sayılı icra dosyasına yaptığı itirazın kısmen iptaline, takibin toplam 682.423,84 TL nakdi alacak ve bu asıl alacağa dava tarihinden itibaren tahsil tarihine asıl alacağın 349.651,81 TL'lik kısmına %30,24 oranında, 328.292,03 TL'lik kısmına % 36,36 oranında temerrüt faizi, 1.120 TL'lik kısmına 23.9.2014 tarihinden, 2.240 TL kısmına 26.9.2014 tarihinden, 1.120 TL kısmı için 17.12.2014 tarihinden itibaren %36,36 oranında temerrüt faizi ve faizin %5'i oranında BSMV uygulanarak takipteki şartlarla devamına, 11.200,00 TL gayrinakdi alacağın davacı banka nezdinde açılacak faiz getirmeyen bir hesapta davalı tarafça depo edilmesine, alacağın likit olan ve tahsil edilen kısmı üzerinden belirlenen %20 oranındaki 136.484,76 TL icra inkar tazminatının davalıdan tahsiline, davacının 2.265.488,98 TL ve 349.651,81 TL'ye faiz işletilmesi talebinin kısmen kabulü ile 1.545.000 TL nakdi alacağa takip tarihinden itibaren % 36,36 temerrüt faizi işletilerek, faizin %5 oranında BSMV'sinin davalıdan tahsili ile davacıya ödenmek
 suretiyle takibin devamına, fazlaya ilişkin istemin reddine, karar verilmiştir.Bu karara karşı, davacı vekili tarafından istinaf başvurusu yapılmıştır.
 
@@ -132,6 +144,8 @@ Kaldı ki dava dilekçesinde davadan önce, takipten sonraki dönemde yapılan �
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2025/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131660400)
 
 Sözleşmede ödemelerin dava dışı ...'ın tasfiyesi sonrası yapılacağına ilişkin bir hüküm de bulunmadığından, davacının davalıdan temlik bedelini talep edebileceği sonucuyla kurulan hüküm isabetli olup, davalı vekilinin aksi yöndeki istinafı yerinde görülmemiştir.Taraflar arasındaki temlik sözleşmesinde taksitlerin miktarı ve ödeme tarihleri ayrı ayrı belirlendiğinden alacak likittir. Temlik sözleşmesinde borçlunun tasfiye işlemleri sonucunda borcunu ödeyeceğine yönelik bir ibare mevcut değildir. Davalı tarafça temlik bedelinin ödendiğine dair herhangi bir savunma ileri sürülmemiştir.Davacı eldeki itirazın iptali davasında; 12.220,00 USD ( 43.136,60 TL) üzerinden itirazın iptali ile icra inkâr tazminatı talep etmiş, bu miktar üzerinden harç yatırmış, işlemiş faiz talebinde bulunmamıştır. Bu nedenle mahkemece davalının takibe itirazının iptali ile takibin takip talebindeki şartlarla devamı yönünde hüküm kurulmuştur.
 Ancak davalı vekilince davacı yanca başlatılan takipte USD alacağın tahsili talep edilmiş olduğu gözetildiğinde 3095 sayılı Yasa'nın 4/a maddesi uyarınca faiz yürütülmesi gerektiği, takipte talep edilen %9 yasal faizin yasal dayanağının bulunmadığı ileri sürülerek karar istinaf edilmiştir. Döviz alacaklarına, TL alacaklar için öngörülen yasal temerrüt faizinin uygulanması hukuken mümkün değildir. Döviz alacakları bakımından uygulanması gereken faiz oranı 3095 sayılı Kanun'un 4/a maddesinde düzenlenen faiz oranıdır. Bu nedenle davalı vekilinin faize ilişkin istinaf nedeni yerinde görülmüş ve hükmün faiz türü yönünden düzeltilmesi gerekmiştir.Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davalı vekilinin istinaf başvurusunun kısmen kabulü ile faizin türü yönünden düzeltilmek üzere ilk derece mahkemesinini istinafa konu kararının kaldırılmasına ve davanın esası hakkında Dairemizce yeniden karar verilmesine dair aşağıdaki hüküm kurulmuştur.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2013/2388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54733100)
+
 İİK'nun 89. maddesine göre gönderilen 1. haciz ihbarnamesine itiraz edilmemiş olması, 3. kişinin şikayet yolu ile icra müdürünün yasaya uygun bulunmayan işleminin kaldırılmasını icra mahkemesi nezdinde talep etmesine engel değildir. Zira 3. kişinin İİK'nun 89/4 ve 338. maddeleri gereğince kendisinden tazminat istenmesi ve cezalandırılması yönünde talepte bulunulmasını önlemek için temelde yanlış olan memurluk işlemini iptalde hukuki yararı vardır.
 
 Öncelikle tüzel kişiliği bulunmayan birime haciz ihbarnamesi gönderilmesi usulsüz olup, bu durum kamu düzenine aykırılık oluşturduğu için İİK'nun 16/2. maddesi gereğince şikayet süreye tabi değildir.
@@ -32,6 +34,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 23. HD 2013/1789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479838800)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre, şikayet olunanın alacaklı olduğu ... takip dosyasında, borçluya ait taşınmaza 08.04.2008 tarihinde haciz konulduğu ve ....03.2010 tarihinde de avansı yatırılmak suretiyle satış talebinde bulunulduğu, bu bakımdan şikayet olunanın haczinin ayakta olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
 
 …
@@ -41,6 +45,8 @@ Bu durumda, mahkemece, süresi içerisinde geçerli bir satış talebi bulunmaya
 
 ## Yargıtay 12. HD 2013/1301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54881600)
+
 Takip, genel haciz yoluyla ilamsız icra takibi olup işlemiş ve işleyecek faize ilişkin tüm itirazların borçlu tarafından İİK 62 maddesi kapsamında icra müdürlüğüne yapılması gerekir. Somut olayda borçlunun ödeme emri tebliği üzerine borca ve faize itirazını takip dosyasına sunduğu anlaşılmıştır.
 
 Bu husus, ayrıca şikayet yolu ile icra mahkemesine getirilemez. Borçlunun, takip tarihine kadar işlemiş faiz miktarı ile ilgili herhangi bir şikayeti de bulunmamaktadır. O halde mahkemece, şikayet dilekçesinin içeriği incelenerek bir karar vermek gerekirken hakimin, tarafların talep sonuçları ile bağlı olduğuna yönelik HMK.nun 26.maddesinin emredici hükmü gözardı edilmek sureti ile takibe kadar işleyecek faiz miktarı tartışılarak sonuca gidilmesi isabetsizdir.
@@ -49,11 +55,15 @@ SONUÇ : Tarafların temyiz itirazlarının kabulü ile mahkeme kararının yuka
 
 ## Yargıtay 12. HD 2012/34600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615418100)
+
 Haczedilmezlik şikayetine ilişkin davada, mahcuz mallar üzerindeki haczin kaldırılması sebebiyle şikayetin konusuz kalması üzerine, mahkemece "Şikayetin konusu kalmadığından karar verilmesine yer olmadığına" şeklinde hüküm kurulması gerekirken, şikayetin yerinde olmadığını çağrıştıracak biçimde "Konusu kalmayan davanın-şikayetin reddine" şeklinde hüküm tesisi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile ... 1. İcra Hukuk Mahkemesi'nin 23.03.2012 tarih ve 2011/698 E. 2012/151 K.sayılı kararının hüküm bölümünün birinci paragrafında yer alan "Konusu kalmayan davanın-şikayetin reddine" cümlesinin karar metninden çıkartılmasına, yerine "Şikayetin konusu kalmadığından karar verilmesine yer olmadığına", cümlesinin yazılmasına, kararın düzeltilen bu şekliyle İİK. 366 ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA …
 
 ## Yargıtay 12. HD 2012/26019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58991700)
 
 O halde, mahkemece, İİK.nun 16/1.maddesi gereğince yasal yedi günlük süreden sonra yapılan şikayetin süre aşımından reddi gerekirken, şikayetin niteliğinde yanılgıya düşülerek süreye tabi olmadığının kabulü ile esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
 
@@ -68,6 +78,8 @@ SONUÇ :Alacalının temyiz itirazlarının kabulü ile mahkeme kararının yuka
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2010/3260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507386400)
 
 Davacı (üçüncü kişi) vekili, ... İcra Müdürlüğü’nün ... Esas sayılı dosyasında, 26.08.2004 günü haczedilip, 10.09.2004’de muhafaza altına alınan bir kısım menkulün, ...
 
@@ -95,6 +107,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/6421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72690700)
+
 Genel haciz yolu ile ilamsız takipte örnek 7 no’lu ödeme emrinin tebliği üzerine borçlu İİK.’nun 62.maddesi uyarınca 7 gün içinde icra dairesinde takibe, borca, yetkiye itiraz edebilir. Borçlu icra müdürünün kanuna aykırı bir işlemine karşı İİK.’nun 16.maddesi hükmüne göre icra mahkemesinde işlemi öğrenme tarihinden itibaren 7 gün içinde şikayet yoluna başvurabilir. İtiraz ve şikayet arasında derin nitelik ve sonuç farkları bulunduğundan borçlu ödeme emrine karşı aynı zamanda hem itiraz hem de şikayet yoluna başvurabilir (Baki Kuru, İcra ve İflas Hukuku El Kitabı, İstanbul, 2004, s.217).
 
 …
@@ -102,6 +116,8 @@ Genel haciz yolu ile ilamsız takipte örnek 7 no’lu ödeme emrinin tebliği �
 SONUÇ : Borçlu vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2006/4461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74284500)
 
 Şikayetin konusu borç miktarını aşacak şekilde haciz yapıldığı için taşınmaz üzerindeki haczin kaldırılması isteminden ibarettir. Şikayetçi takip dosyasında taraf olmadığı gibi adı geçen payına haciz konulmadığından haczin kaldırılması isteminde bulunabilmesi için gerekli aktif husumet ehliyeti bulunmamaktadır. Bu durumda, istemin öncelikle anılan gerekçe ile reddi söz konusu olacağından ve aktif husumet ehliyetinin resen gözetilmesi gerektiğinden İİK'nun 363. maddesi gereğince hükmün kesin olduğundan söz edilemez.
 

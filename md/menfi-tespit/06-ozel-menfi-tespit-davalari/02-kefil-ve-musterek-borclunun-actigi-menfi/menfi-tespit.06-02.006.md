@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2011/8340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809582300)
+
 Davacı vekili, müvekkili aleyhine başlatılan icra takibine konu bonoda atılı bulunan imzanın müvekkiline ait olmadığını, dolayısıyla davalıya herhangi bir borcun bulunmadığını ileri sürerek takip konusu bono nedeniyle borçlu olunmadığının tespitine, davalı aleyhine kötüniyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -35,6 +37,8 @@ Dava, davalı hamil tarafından davacı kefil aleyhine yapılan kambiyo senetler
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/8761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778897100)
 
 Davacı, dava dışı ...'in davalı bankadan aldığı tüketici kredisi sözleşmesine kefil olmasını isteyince birlikte bankaya gitiklerini ve kefil olarak sözleşmeyi imzaladığını, bir süre sonra banka müdürünün dolandırıcılıktan görevden alndığını ve aleyhine de icra takibi yapılınca, yaptığı araştırmada sözleşmeye borçlu olarak imzasının alındığını, kefillerin de hiç tanımadığı kişiler olduğunu öğrendiğini, davalı banka müdürü ile dava dışı ... 'in birlikte hareket ederek bu şekilde hileli işlemlerle kredi kullandıklarını ileri sürerek, sözleşmenin feshi ile borçlu olmadığının tesbitine karar verilmesini istemiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan 1. Bent gereğince davalının temyiz itirazların
 
 ## Yargıtay 19. HD 2010/8439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817126100)
+
 Menfi tespit davası banka kredi sözleşmesini kefil sıfatıyla imzalayan kişi tarafından açılmıştır. Kefaletin niteliklerinden biri de fer'iliktir. Bu yönler gözetildiğinde 1.3.2006 tarihinde yürürlüğe giren 5654 Sayılı Banka Kartları ve Kredi Kartları Yasasının 44/1. maddesi uyarınca kefil tarafından açılmış bulunan menfi tespit davasında görevli mahkeme Tüketici Mahkemesidir. Bu itibarla mahkemece menfi tespit davasının bu davadan tefrik edilerek görevsizlik kararı verilmesi gerekirken, bu yönün gözetilmemiş olması isabetsizdir.
 
 Birleştirilen itirazın iptali davası yönünden taraflar arasında düzenlenen sözleşme hükümleri çerçevesinde banka kayıtları üzerinde uzman bir bilirkişiye inceleme yaptırılarak kefilin sorumluluğunun kefalet limiti ve kendi temerrüdünün hukuki sonuçlarıyla sınırlı olduğu gözetilerek ayrıntılı ve Yargıtay denetimine elverişli rapor alınıp tüm delillerle birlikte değerlendirilerek uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir” denilmiştir.
@@ -60,6 +66,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı-birleştirilen davac�
 
 ## Yargıtay 18. HD 2009/9496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874392700)
+
 Açılmış olan menfi tespit davasında en yüksek kabul edilen kefil ...’ın talebi üzerinden davada kendisini vekille temsil ettiren davacılar yararına vekalet ücretine hükmedilmesi gerekirken yükümlü ...’nın kabul edilen talebi üzerinden daha az vekalet ücretine hükmedilmesi, …
 
 …
@@ -67,6 +75,8 @@ Açılmış olan menfi tespit davasında en yüksek kabul edilen kefil ...’ın
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/6389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887788100)
 
 Davalı vekili, bonodaki iki çizgi ve iptal yazısının kefillikle ilgili kısımda olduğunu belirterek davanın reddi gerektiğini savunmuştur.
 
@@ -77,6 +87,8 @@ Dava konusu senet üzerinde TTK’ nun 621. maddesine uygun bir ibra şerhi bulu
 SONUÇ: Yukarıda açıklanan nedenlerle davalı yararına hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/4996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888418100)
 
 Davacılar vekili, müvekkillerinin davalı bankadan 265.818.512.500 TL kredi aldığını, teminat olarak 14 adet ipotek tesis edildiğini, krediye karşılık 60.000.000.000 TL ödeme yapıldığını, davalı bankanın 2003/9 ve 2003/10 sayılı dosyalardan takibe geçildiğini, takiplerin mükerrer olduğunu, ihtarla 1 günlük ödeme süresi verilmesinin objektif iyiniyet kurallarına aykırı olduğunu, faiz ve fer’ilerine ilişkin talebin haksız bulunduğunu ileri sürerek 2003/10 sayılı takibin iptali ile borçlu olmadığının tespitine, 2003/9 sayılı takip dosyasından ödemelerin mahsup edilerek borcun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +107,8 @@ Müteselsil kefiller hakkında BK’ nun 487.maddesi uyarınca önce rehne müra
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/3734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836305200)
 
 Davacı, dava dışı ... 'in davalıdan aldığı tüketici kredisine kefil olduğunu, T.K.H.K'nun 10/3 maddesi gereğince asıl borçluya gidilmeden kefile gidilemiyeceğini, buna rağmen hakkında icra takibi yapıldığını öne sürerek, icra dosyasına borçlu olmadığının tespitine karar verilmesini talep etmiştir. .
 
@@ -239,6 +253,8 @@ HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze iti
 
 ## İzmir BAM 11. HD 2026/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203048600)
+
 Somut olayda, davacı yanca takip konusu senedin keşideci kısmında ...A.Ş. yer aldığı, kefil kısmının ise boş olduğu dolayısı ile davacının takip konusu bonoda yer almaması sebebiyle borçlu olmayacağı, bono üzerindeki imzaların da davacıya ait olmadığı belirtilerek açılan iş bu menfi tespit davasında davalı yanca senedin ...A.Ş. ile davalı arasındaki münasebet kapsamında verildiği, davacı yanca senedin şirket kaşesi ile birlikte kendisi tarafından da imzalandığı, davacı yan imzasının aval veren sıfatıyla atıldığı, şirket arası borçlar yönünden ticari kayıtların incelenebileceği belirtilmek suretiyle savunmada bulunulması üzerine mahkemece senet üzerinde davacı yanın bulunmadığı, senedin tek imza ile geçerli olabileceği, senet üzerinde iki imza bulunmakla birlikte ikinci imzanın senedin olumsuz geçerliliğine bir etkisinin olmayacağı, senedin ön yüzündeki ikinci imza yönünden aval durumunun olmadığı, takip konusu senet yönünden davacının bir muhataplığının olmaması sebebiyle borçlu kabul edilemeyeceği değerlendirilerek davanın kabulü yönünde karar verildiği anlaşılmıştır.
 
 …
@@ -247,6 +263,8 @@ Somut olayda, davacı yanca takip konusu senedin keşideci kısmında ...A.Ş. y
 
 ## İstanbul BAM 12. HD 2026/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196761100)
+
 GEREKÇE :Dava, genel kredi sözleşmesine dayalı olarak müteselsil kefil aleyhine başlatılan icra takibi nedeniyle davacının davalıya borçlu olmadığının tesbiti istemine ilişkindir.
 
 …
@@ -254,6 +272,8 @@ GEREKÇE :Dava, genel kredi sözleşmesine dayalı olarak müteselsil kefil aley
 Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 8. Asliye Ticaret Mahkemesi'nin 2025/257 Esas 2025/374 Karar sayılı 11/06/2025 tarihli kararının, HMK'nın 353(1)a-4-6 gereği KALDIRILMASINA;
 
 ## Ankara BAM 21. HD 2026/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200484900)
 
 Davacı dava dilekçesinde özetle; Davalı Banka tarafından Gaziantep 3. Noterliği'nin 26/11/2017 tarih ve 25154 yevmiye no'su ile ... Bankası A.Ş. tarafından gönderilen hesap kat ihtarnamesi ile kredi hesaplarının kat edildiğini, usulüne uygun eş muvafakati alınmadığını, bu nedenle kefaletin geçerli olmadığını, Davacı bankanın, aleyhine başlattığı Gaziantep 13.İcra Müdürlüğü'nün 2017/107358 Esas sayılı icra takibinin kefaletin geçerli olmaması nedeni ile iptali gerektiğini ileri sürerek borçlu olmadığının tespitine ve davalı tarafın kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -277,6 +297,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin10/05/2023 tarih ve 2018/369 Esas 2023/327
 
 ## Adana BAM 9. HD 2025/2395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182719500)
+
 Davalı vekili cevap dilekçesi ile; davacıların iddialarının tamamının haksız ve hukuki dayanaktan yoksun olup, tamamıyla alacağın tahsilini geciktirme ve takibi sürüncemede bırakmak amacını taşıdığını, Adana 5. İcra Müdürlüğü'nün 2018/...
 
 …
@@ -289,6 +311,8 @@ Adana 1. Asliye Ticaret Mahkemesi'nin 27/04/2022 tarih ve 2019/... Esas, 2022/..
 1)-Adana 1. Asliye Ticaret Mahkemesi'nin 27/04/2022 tarih ve 2019/... Esas, 2022/... Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/2088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186166600)
 
 GEREKÇE: Dava, davacının müteselsil kefil olarak yer aldığı genel kredi sözleşmelerine istinaden davalı banka tarafından başlatılan takip nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919437900)
+
 9\. ... 5.
 İcra (Hukuk) Mahkemesinin 11.10.2016 tarihli ve 2016/989 Esas, 2016/1293 Karar sayılı kararı ile; ilâmlı takiplerde ancak zamanaşımı ve itfanın ileri sürülebileceği, ödeme iddiası varsa buna ilişkin yazılı belge sunulması gerektiği, borçlunun iddialarının genel mahkemelerin konusu olduğu, dar yetkili icra mahkemesinde istihkak ve ihalenin feshi dışındaki davalarda tanık dinlenemeyeceği, tanık dinlenmesinin sonuca bir faydasının da bulunmadığı, tanıkların tarafların birlikte yaşadığını ve borçlunun alacaklıya harçlık verdiğine ilişkin beyanda bulunacakları, tarafların anlaşmalı olarak boşandıkları ve boşandıktan sonra birlikte yaşamış oldukları için borçlu kocanın alacaklı eşinin geçimini sağladığının mahkemenin kabulünde olduğu, ilâmlı takipte ödemeye ilişkin yazılı belge sunulmadığı için şikâyetin reddine karar verildiği, tarafların birlikte yaşadığı ve borçlunun alacaklıya harçlık verdiği mahkemece kabul edilmekle birlikte nafakanın ödenmiş olduğu sınırlı yetkili icra mahkemesince kabul edilerek, şikâyetin kabulü yoluna gidilmesi mümkün görülmediğinden şikâyetin reddine karar verildiği, borçlunun aile mahkemesinden nafakanın kaldırılmasını talep edebileceği ve borçlu olmadığının
 tespiti için menfi tespit davası açabileceği gerekçesiyle direnme kararı verilmiştir.
@@ -31,9 +33,13 @@ Borçlunun temyiz itirazlarının kabulü ile direnme kararının Özel Daire bo
 
 ## Yargıtay HGK 2021/824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685378800)
+
 Teminat iddiasının yazılı delille ispatı gerekli olup (HMK 200) yazılı delil bulunmuyor ise teminat iddiasının takdiri deliller ve bu kapsamda tanıkla ispatı mümkün değildir. Takdiri delille ispat mümkün değil ise de yazılı delil gibi ispat imkânı sağlayan diğer kesin delillerle ispat mümkündür. İcra hukuk mahkemesinde yemin deliline başvurulamaz ise de ikrar deliliyle bononun teminat amacıyla verildiği icra hukuk mahkemesinde ispatlanabilecektir.
 
 ## Yargıtay HGK 2021/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685820400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya kömür sattığını, bir kısım bedel karşılığı verilen bonoların ödenmemesi üzerine alacağın tahsili için başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına ve davalının alacağın %40’ı oranında icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +57,8 @@ Mahkemece, takip dayanağı bonoların yasal süre içinde işleme konulmadığ�
 
 ## Yargıtay HGK 2021/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646429000)
+
 Davalı vekili cevap dilekçesinde; davada hak düşürücü ve zamanaşımı sürelerinin geçtiğini, davacı tarafın murislerinin hayatta iken yaptığı borçlandırıcı işlemleri ile ticari faaliyetlerinin kötü olduğunu bildiğini ve bu dosyayı ilişkilendirmeye çalıştığı dosyanın taraflarının dava dışı ... ve ... olduğunu, müvekkilinin belirtilen davada taraf olmadığını, davacı tarafın tarafları bile aynı olmayan bir davaya dayanması nedeniyle kötü niyetli olduğunu, senedin davacıları miras hakkından mahrum etmek için takibe konulduğu iddiasının gerçek olmadığını ve iddialarını yazılı delille kanıtlaması gerektiğini savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -58,6 +66,8 @@ Davalı vekili cevap dilekçesinde; davada hak düşürücü ve zamanaşımı s�
 Her ne kadar Yüksek Yargıtay 19.Hukuk Dairesince ''senede karşı yine ispat senetle olur, açıkça muvafakat edilmedikçe tanık dinlenemez. Ayrıca senet nakden düzenlenmiş olup, borcun ihtas nedeni değiştirilmemiştir. Kambiyo hukukunun temel prensiplerine göre uyuşmazlığın yazılı delil ile kanıtlanması gerekir.'' şeklindeki gerekçeye istinaden mahkememiz hükmü bozulmuş ise de izah edilen daire kararı da nazara alındığında senede karşı senetle ispat kuralı davanın tarafları ve tarafların halefleri açısından da geçerli ise de huzurdaki davada mirasçılar halefiyete istinaden dava açmayıp kendi haklarına istinaden dava açtıklarından senede karşı senetle ispat kuralı huzurdaki davada uygulanmaz. Ayrıca dava muvazaaya dayalı senet iptali ve menfi tespit olup, muvazaa her türlü delille kanıtlanabilir ve tanık dinlenmesi mümkündür,…” gerekçesiyle direnme kararı verilmiştir.
 
 ## Yargıtay HGK 2015/893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112727800)
 
 Davalı S.. D.. vekili; müvekkilinin senetle alacağını ispatladığını bildirerek davanın reddini istemiştir.
 
@@ -75,6 +85,8 @@ Hukuk Genel Kurulunca; usule uygun kısa karar hükmü oluşturulmadığı için
 
 ## Yargıtay HGK 2014/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84002700)
+
 Davalı vekili, müvekkilinin S.. Ltd Şti'nin ortağı S. yabancı uyruklu alıcılar tarafından hisse bedeli olan (1.267.500) USD'nın ödenmesi işlemine aracılık ettiğini, 03.07.2002 tarihinde satışı yapılan hisse bedelinin müvekkilince S. aktarıldığını, talebin haksız olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece, toplanan kanıtlara dayanılarak, davacının dava dışı S.borçlu olmadığının tespiti amacıyla açılan davanın reddedilip kesinleştiği, S. Ltd.
@@ -88,6 +100,8 @@ Mahkemece, toplanan kanıtlara dayanılarak, davacının dava dışı S.borçlu 
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2001/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16635000)
 
 Davalı savunmasında; takip dayanağı bonoların zamanaşımına uğradığını beyan ederek davanın reddini istemiştir.
 
@@ -213,6 +227,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; se
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 370/1 maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/8405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189279500)
 
 Davalı vekili cevap dilekçesinde; davacının nakde sıkışması sebebiyle müvekkiline ödünç para talebinde bulunduğunu, müvekkilinin o dönem ödünç verecek durumu olmaması sebebiyle davacının dava dışı Y.D'den borç para alması konusunda kendisine yardım etmesini müvekkilinden talep ettiğini, dava dışı Y.D'nin ancak müvekkilinin kefil olması durumunda ödünç verebileceğini beyan etmesi üzerine taraflar arasında ödünç verilen miktarlı icra takibine konu kambiyo senedi düzenlenerek vade tarihinde ödenmek üzere verildiğini, senedin zamanında ödenmemesi üzerine dava dışı Y.D. tarafından icra takibi başlatıldığını, davacı tarafın ödünç aldığı parayı icra zoruyla ödediğini, davacı iddialarının gerçeği yansıtmadığını, aksinin kabulü hâlinde dahi alacağın varlığı yargılamayı gerektirdiğinden icra inkar tazminatına hak kazanılmasının mümkün olmadığını savunarak davanın reddini istemiştir.
 

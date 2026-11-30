@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205499400)
+
 Davacı vekili; müvekkilinin 16.01.2023 tarihinde kiralayarak vergi açılışını yaptığı dava konusu iş yerinde yapılan denetim sonrası düzenlenen 25.01.2023 tarihli tutanağa istinaden, kaçak elektrik kullandığından bahisle müvekkili hakkında 626.247,91 TL kaçak tüketim bedeli tahakkuk ettirildiğini, müvekkilinin iş yerini yeni kiralaması ve kaçak elektrik kullanımı ile ilgisi olmaması nedeniyle tutanağı imzaladığını ancak ertesi gün tutanağa itiraz edildiğini, kaçak elektrik kullanmadığını, kira başlangıç tarihinden yaklaşık bir yıl öncesi bir tarih baz alınarak hesaplanan tutarın da fahiş olduğunu ileri sürerek; haksız olarak düzenlenen toplam 626.247,91 TL bedelli faturaların karşılığında müvekkilinin borçlu olmadığının tespitini talep etmiş, yargılama esnasında müvekkilinin ödeme yapmış olması sebebi ile davaya istirdat davası olarak devam edilmesini istemiştir.
 
 …
@@ -38,6 +40,8 @@ Dairemizin 21.10.2021 tarihli ve 2021/4894 E., 2021/10580 K. sayılı ilamında 
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/5252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173799600)
 
 Davacılar vekili dava dilekçesinde; taraflar arasında 25.09.2020 tarihinde davalıya et satımına ilişkin sözleşme yapıldığını, davalının 06.11.2020 tarihli ihtarname ile sözleşmeyi feshettiğini, davalının et alımlarında iskonto yapılmadığını ve 380.000,00 TL zarara uğradığını iddia ettiğini, sözleşme kapsamında davalıya teminat amacıyla verilmiş olan bononun davalı yanca icra takibine konu edildiğini, aksine müvekkilinin davalıdan alacağı bulunduğunu, müvekkilinin sözleşmeye uygun hareket ettiğini, gerekli iskontoların yapıldığını, teminat senedinin icra takibine konu edilmesinin hukuka aykırı olduğunu ileri sürerek davacıların Kahramanmaraş İcra Müdürlüğünün 2020/19401 E. sayılı dosyasında borçlu olmadıklarının tespitine ve tazminata karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2025/4251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177039900)
+
 Davacı vekili; müvekkili aleyhine Bursa 17. İcra Müdürlüğünün 2020/4015 E. sayılı dosyasında tarihi belli olmayan adi bir senet dayanak gösterilerek icra takibi başlatıldığını, aynı senede dayanılarak ... Noterliği'nin 31.12.2019 tarihli ihtarnamesi ile alacak talebinde bulunulduğunu, müvekkilinin ihtarname ile itiraz ettiğini, davalıya senet vermesini gerektirir bir ilişkileri bulunmadığını, tebligatın usulsüzlüğü nedeniyle itiraz edemediğinden takibin kesinleştiğini, imzanın kendisine ait olmadığını, alacağın varlığını kabul etmemekle birlikte zamanaşımına uğradığını belirterek, takip konusu senetten dolayı müvekkilinin borçlu olmadığının tespiti ile kötü niyet tazminatına hükmolunmasını talep etmiştir.
 
 …
@@ -73,6 +79,8 @@ Bölge Adliye Mahkemesinin ilam başlığında tarih ve sayısı belirtilen kara
 
 ## Yargıtay 11. HD 2025/3020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148184700)
+
 Davalılar vekili cevap dilekçesinde;
 
 …
@@ -85,6 +93,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile se
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/2622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146546100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıdan faiz karşılığı ödünç para aldığını ve bu paralara karşılık 15.03.2017 tarihli ... lehine 100.000,00 TL bedelli; 05.03.2017 tarihli...lehine 600.000,00 TL bedelli; davalı lehine 15.03.2017 tarih ve 65.000,00 TL bedelli; 31.03.2017 tarih ve 42.500 TL bedelli bonoların düzenlendiğini, müvekkilinin bu borçlara istinaden bir kısım ödemelerin yanında davalının eski avukatı tarafından aynı borca istinaden başlatılan İstanbul 30.
 
@@ -101,6 +111,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ma
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2025/2264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162760500)
 
 Davacı vekili; davalı şirket tarafından müvekkili hakkında kaçak elektrik tahakkukuna dayalı icra takipleri başlatıldığını, müvekkilinin davalı şirkete borcu olmadığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, davalı tarafından başlatılan takipler nedeniyle müvekkilinin şimdilik 1.000,00 TL borçlu olmadığının tespitini, davalı aleyhine kötü niyet tazminatına hükmedilmesini talep etmiş, 18.04.2022 tarihli ıslah dilekçesiyle; dava değerini Şanlıurfa 1. İcra Müdürlüğünün ... sayılı icra takip dosyasında 61.237,25 TL'ye, Şanlıurfa 1. İcra Müdürlüğünün ... sayılı icra takip dosyasında 27.488,05 TL'ye, Şanlıurfa 2.
 
@@ -119,6 +131,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/2166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140130000)
+
 Davacı dava dilekçesinde; davalının hile ve silah tehdidi ile kendisine 29.05.2017 tanzim tarihli ve 05.06.2017 vadeli, 2.000.000,00 TL bedelli ve vadesi hatırlamadığı 3.000.000,00 TL bedelli bonoları imzalattığını, 2.000.000,00 TL bedelli senedin takibe konulduğunu, davalı ile hiçbir ticari ilişkisi ve borcu bulunmadığını, yaptığı suç duyurusu üzerine davalı hakkında İstanbul Cumhuriyet Başsavcılığının 2017/132976 sayılı dosyasında soruşturma başlatıldığını ileri sürerek 29.05.2017 tanzim tarihli 2.000.000,00 TL bedelli senet nedeniyle borçlu olmadığının tespitine, icra takibinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -134,6 +148,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163478200)
 
 Davacı vekili; davalı şirket tarafından kaçak elektrik enerjisi kullandığı gerekçesiyle müvekkili hakkında icra takipleri başlatıldığını, müvekkilinin kaçak elektrik kullanmadığını ileri sürerek; müvekkilinin icra dosyalarından şimdilik 10,00'ar TL borçlu olmadığının tespitine karar verilmesini talep etmiş, ıslah dilekçesi ile talebini Şanlıurfa 2. İcra Müdürlüğünün 2019/19808 E. numaralı, Şanlıurfa 2. İcra Müdürlüğünün 2019/20379 E. numaralı, Şanlıurfa 3.
 
@@ -152,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131828500)
+
 Davacı vekili dava dilekçesinde; davalının aynı zamanda oğlu olan müvekkilleri murisi 'nın gerçek dışı borçlandırılarak, müvekkili ...’ın miras ve mal rejimi tasfiyesinden kaynaklı haklarına kavuşmasını engellemeyi amaçladıklarını ve bu doğrultuda muris 'nın annesi davalıya muvazaalı şekilde 10.09.2009 düzenleme, 10.01.2011 vade tarihli 500.000,00 TL miktarlı bono keşide ettiğini, daha sonra vadesinde borcun ödenmediği gerekçesiyle 21.04.2011 tarihinde Kocaeli 4.İcra Müdürlüğü 2011/2734 E.
 
 …
@@ -168,6 +186,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı ... vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/1073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131856200)
 
 Davacı vekili dava dilekçesinde; müvekkili aleyhine Bakırköy 7.
 
@@ -187,6 +207,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının
 
 ## Yargıtay 3. HD 2025/831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133263400)
+
 Davacı vekili; davalı tarafından 06.06.2014 tarihli ve 857594 seri nolu irsaliyeli faturaya dayalı olarak müvekkili aleyhine 2015/12341 E. sayılı icra dosyası ile 295.232,00 TL'lik ilamsız takip başlatıldığını, takibe süresinde itiraz edemediğini, icra takibine konu olan faturadaki imzanın müvekkiline ait olmadığını, yine müvekkili ile davalı şirket arasında 6102 sayılı Türk Ticaret Kanununun (TTK) 87. maddesi ve diğer hükümleri uyarınca yazılı olarak yapılmış bir cari hesap sözleşmesi olmadığını, kesin bir mutabakat bulunmadığını, dolayısı ile takibe konu faturanın dayanaksız olduğunu, hesabın kat edildiğine dair usulüne uygun bir bildirim yapılmadığını, yine davalı tarafça 06.06.2014 tarihli 857594 seri nolu irsaliyeli fatura dayanak yapılarak müvekkili hakkında 2016/261 Esas sayılı icra dosyası ile 281.589,04 TL'lik ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını, her iki takibin de derdest olduğunu, bu takibin mükerrer olduğunu ileri sürerek; müvekkilinin davalıya borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -203,6 +225,8 @@ itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına kara
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133862100)
 
 Davacılar vekili dava dilekçesinde; müvekkili ... diğer davacı şirketin yetkilisi ve sahibi olduğunu, davalının ise şirketin müdürü, sigortalı çalışanı ve müvekkilinin ceza evinde kaldığı dönemde vasisi olduğunu, ceza evinden çıktıktan sonra mal alımı için dava dışı şirkete senet bırakıldığını, ödeme yapıldıktan sonra senedin aynen geri alındığını ve davalının uhdesinde saklandığını, senedin teminat amacıyla verildiğini, senet hamilinin davalı olmadığını, vade ve bedelin sonradan davalı tarafından doldurulduğunu, davalı ile aralarında ticari ilişki bulunmadığından senedin malen verilmesinin bir anlamı olmadığını, davalı tarafından aleyhine kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığını belirterek takip dosyası dolayısıyla davalıya borçlu olmadığının tespitine ve davalı aleyhine kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

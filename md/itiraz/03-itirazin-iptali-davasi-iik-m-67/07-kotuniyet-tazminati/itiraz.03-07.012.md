@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 14. HD 2024/1384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078197000)
+
 Davacı vekili tarafından verilen dava dilekçesinde özetle; Müvekkili ile davalı arasında "26/07/2018 tarihli ... dış cephe precast kaplama işi'' sözleşmesinin yapıldığını, davalının sözleşme gereği ve bitim tarihi itibari ile yapılması gereken işleri ve yükümlülükleri zamanında gerektiği gibi yerine getirmediğini, yaptıkları işlerin tekniğine ve usulüne göre yapılmadığını, bu durumun İzmir 3. Sulh Hukuk Mahkemesinin 2019/64 D.İş dosyasındaki bilirkişi raporuyla tespit edildiğini, bu nedenle davalıya sözleşme uyarınca 02/08/2018 tarihinde ödenen 48.000,00-TL'nin iadesi,İzmir 3.Sulh Hukuk Mahkemesinin 2019/64 Değişik iş sayılı tespit dosyasından verilen 606,00-TL tutarındaki ilam vekalet ücreti, 1.143,90-TL yargılama giderinin ve işlemiş faizlerle birlikte tahsili amacıyla İzmir 9.
 
 …
@@ -40,6 +42,8 @@ davalı iş sahibinin şantiyesine bırakılan 28.797,90 TL bedelli prekast kapl
 İİK 67/2. Maddesine göre alacaklının icra takibinde haksız ve kötüniyetli olması halinde kötüniyet tazminatına hükmedileceği, dosya kapsamından itirazın iptali davasını açan davacı aleyhine kötüniyet tazminatına hükmedilmesinin yasal koşulları oluşmadığı anlaşıldığından davalı vekilinin istinaf istemi yerinde görülmemiştir.
 
 ## İstanbul BAM 13. HD 2024/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072068700)
 
 Gerçekten de sınırlı sorumlu olan davalılar yönünden davalı ... tarafından teklif edilen ve sigortalı tarafından kabul edilen 107.460,63 USD bedel ödenmiş ve sorumlu olan kişilere karşı dava hakkı ... na devredilmiş ve feragatname imzalanmıştır. Bu durumda önerilen sınırlı sorumluluk miktarını kabul eden ve feragatname imzalayan ve ödenen miktar oranında alacağını temlik eden sigortalının talep hakkı sona ermiş olup, talep hakkı sonra eren bir alacağın sigorta şirketine temliki de mümkün değildir. Buna rağmen sigorta şirketinin ödeme yaptığı tarihteki kur dikkate alınarak tekrar sınırlı sorumluluk hesaplamak ve ödenen miktar mahsup edilmek suretiyle aradaki farka hükmedilmesi ve sınırlı sorumlulukları ödeme ile sona eren davalılar aleyhine hüküm kurulması, bu yöndeki davalı taraf savunma ve itirazlarının değerlendirilmemesi ve aksi düşüncenin gerekçelendirilmemesi isabetli olmamıştır. Davalılar sınırlı sorumlu olduğundan sigorta şirketi tarafından fazladan yapılan ödeme hatır ödemesi (ex gratia) niteliğinde olup, davalılardan tahsili mümkün değildir.
 Bu sebeple davalılar vekillerinin bu yöndeki istinaf sebepleri yerinde görülmüştür.... ve 4 sayılı Montreal Protokolü ile değişik 22 nci maddesindeki sınırlı sorumluluk esasının taşıyıcının sorumlu olacağı üst sınırı belirlediği, bu nedenle gerçek zararın tespitinde bir ölçüt olmadığı ve genel hükümler uyarınca davacının gerçek zararının halefiyet yolu ile gerçekleştiği tazminatın ödeme tarihinden itibaren temerrüt faizi işletilmesinin gerektiği anlaşılmakla davalılar vekillerinin karar tarihinden itibaren faize hükmedilmesine ilişkin istinaf sebebi yerinde görülmemiştir.İİK’nın 67. maddesi uyarınca, itirazın iptali davasında borçlunun itirazında haksızlığının belirlenmesi ve alacağın likit olması halinde, istem varsa borçlu aleyhine icra inkar tazminatına hükmedilebilir. Likit bir alacaktan söz edilebilmesi için, ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi gerekmektedir.
@@ -68,6 +72,8 @@ mahkemece delillerin takdirinde ve yasa kurallarının olaya uygulanmasında bir
 
 ## Ankara BAM 21. HD 2024/1123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083489700)
+
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin kefil olma iradelerinin bulunmadığını, sözleşmelerdeki imzalara itiraz ettiklerini, el yazılarının müvekkillerinin elinden çıkmadığını, ipotek verme iradesi ile işlem yaptıklarını, ipotek limitlerinin borçtan düşülmediğini, faiz oranlarının fahiş olduğunu, banka tarafından faize faiz işletildiğini bildirerek davanın reddine, % 20 oranında kötü niyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -86,6 +92,8 @@ Dosya içerisinde yer alan ipotek resmi senedinden ipoteğin dava dışı asıl 
 
 ## İstanbul BAM 14. HD 2024/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049651900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...
 
 …
@@ -101,6 +109,8 @@ Faiz oranına ilişkin olarak, davacı bankanın benzer kredilerde fiilen uygula
 HÜKÜM: Yukarıda açıklanan gerekçelerle;Davalılar vekilinin istinaf başvurusunun esastan reddine; davacı vekilinin istinaf başvurusunun HMK'nın 353.1.b.2 maddesi uyarınca kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2024/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054166800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Bilirkişi raporundaki tabloda yapılan inceleme sonucunda, davacıya asıl alacak yönünden 1.531,08 TL faturayı tebliğ etmiş olduğu halde davacının bu kayıtlarına işlemediği mütalaa edildiği, asıl alacak anlamında itirazın iptali davasına konu davacının davaya konu asıl alacağı bulunmadığı, davalının somut davada sadece 13.419,48-TL işlemiş faizi tüm ferileri ile birlikte (Bileşik Faiz uygulanmadan Sadece Faiz Olarak) davacıya ödemesinin gerekeceği hususunun tespit ve rapor edildiği görülmekle, denetlemeye ve hükme dayanak etmeye elverişli bilirkişi raporuna göre davanın kısmen kabulüne " karar verilmiştir.
 
@@ -121,6 +131,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı ve davalı taraf vekillerini
 
 ## İstanbul BAM 43. HD 2024/947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055316600)
+
 Tacir olup ticari defter tutmak zorunda olan taraf, ticari defterleri bulunmadığını ileri süremeyeceğinden verilen kesin süreye rağmen ibraz etmediği takdirde, belgenin elinde olmadığına dair yemin etmesine gerek olmaksızın HMK 220/3. madde gereğince sunmaktan kaçındığı belgelerdeki (ticari defterlerindeki) kayıtların, karşı taraf defterindeki kayıtlara uygunluğunu mahkeme kabul edebilir(Yargıtay 15. Hukuk Dairesi'nin 12/09/2017 tarih, 2016/3858 Esas ve 2017/2944 Karar sayılı İlamı -Yargıtay 11. HD'nin 07/02/2017 tarih ve 2015/12365 Esas - 2017/648 karar sayılı ilamı - Yargıtay 23. Hukuk Dairesi'nin 28/01/2016 Tarih, 2015/5491 Esas ve 2016/506 Karar sayılı ilamı). Davacının ticari defterlerinin, Türk Ticaret Kanunu'na ve Türkiye Muhasebe Standartları Kurulunun düzenlemelerine göre usulüne uygun tutulmuş olması ayrıca alacağın dayanağı faturaların mevcut olması karşısında belgeleme ve kaydın belgeye (evrak-ı müsbiteye) dayanması ilkesine uygun olması nedeni ile davacı lehine delil teşkil edeceğinin kabulü gerekir.
 Davacı, sözleşmenin feshi öncesi düzenlenen 19/07/2017 tarihli promosyon giyim faturasının dayanaklarını sunmamış olup bu faturaya dayalı alacak talebi haklı görülmemiş olmakla birlikte, bayilik sözleşmesinin 11. maddesi kapsamında kurulduğu anlaşılan otomasyon sistemine ilişkin olarak ve 06/02/2017 tarihli genelge doğrultusunda düzenlendiği anlaşılan otomasyon ve iletişim faturasının uyuşmazlık konusu olmayan dönemde davalı bayi tarafından düzenli olarak ödendiği ve sözleşme süresince süreklilik arz eden bir hizmete ilişkin olduğu anlaşılmakla davacının 31/07/2017 tarihli 1.003 TL bedelli otomasyon ve iletişim açıklamalı faturaların bedelini talep etmekte haklı olduğu kabul edilmelidir. Bu nedenlerle davacının 15/08/2017 tarihli 7.679,99 TL bedelli ve 31/07/2017 tarihli 1.003,00 TL bedelli otomasyon ve iletişim açıklamalı faturalar bedelleri toplamı olan 8.682,99 TL asıl alacak talebinde haklı görülmüştür.Bunun yanı sıra icra inkar tazminatına hükmedilebilmesi için takibe konu alacağın likit olması zorunludur.
 
@@ -132,6 +144,8 @@ Buna karşın davanın reddedilen kısmı üzerinden davalı lehine kötüniyet 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029279800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 25/01/2021 tarih ve 2017/14 Esas - 2021/32 Karar sayılı kararında; "Dava; taraflar arasında imzalanan akaryakıt sözleşmesine dayanarak tanzim tanzim edilen Faturaya dayalı cari hesap alacağına dayanarak başlatılan icra takibine vaki itirazın iptali ile takibin devamı ve %20 icra inkâr tazminatı istemine ilişkindir.Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde de; Mahkememizce görülüp karara bağlanan davanın, taraflar arasında imzalanan akaryakıt sözleşmesine dayanarak tanzim tanzim edilen Faturaya dayalı cari hesap alacağına dayanarak başlatılan icra takibine vaki itirazın iptali ile takibin devamı ve %20 icra inkâr tazminatı istemine ilişkin olduğu, bu bağlamda tüm delillerin toplandığı, davacı tarafça İstanbul ...
 
@@ -148,6 +162,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 43. HD 2024/639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040877300)
+
 Dava; faturaya dayalı başlatılan takibe itirazın iptali istemine ilişkindir.
 
 …
@@ -157,6 +173,8 @@ Davacı tarafın davalının sunduğu tediye makbuzlarındaki imzaya açıkça i
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin İstinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu mahkeme kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024138100)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; İİK.nun 67. maddesi hükmüne dayalı olarak açılmış olup, yapılan ilamsız icra takibine karşı davalının vaki itirazının iptali ve icra inkar tazminatı ile sorumlu tutulması istemine ilişkindir.Tarafların bildirdiği deliller toplanmıştır. İstanbul ...
 

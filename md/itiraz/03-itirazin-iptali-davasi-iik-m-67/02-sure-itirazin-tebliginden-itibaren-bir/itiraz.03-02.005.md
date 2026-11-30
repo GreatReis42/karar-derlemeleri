@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2012/7518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559628000)
+
 Dava, kira bedelinin tahsili için icra takibine yapılan itirazın iptaline ilişkindir.
 
 Mahkemece davanın kabulüne, itirazın iptaline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
@@ -34,6 +36,8 @@ SONUÇ:Yukarıda 2.bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/6067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561586300)
+
 İcra takibinde ve davada dayanılan, hükme esas alınan 02.01.2003 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede kira paralarının her ay peşin ödeneceği kararlaştırılmıştır. Bu şart geçerli olup tarafları bağlar. Davacı anılan kira sözleşmesine dayanarak davalı hakkında 09.04.2010 tarihinde Ocak 2003-Ocak 2005 arası kira parasının tahsili için ... 4. İcra Müdürlüğü'nün 2010 / 5886 sayılı dosyası ile icra takibi yapmış, takibe yasal süresi içinde itiraz eden davalı, kiralananı oniki ay süre ile işletmesine rağmen kendisinden yirmialtı aylık kira parasının istendiğini, borca bu nedenle itiraz ettiğini belirtmiştir. İtiraz üzerine açılan işbu itirazın iptali davasında da yasal süresi içinde zamanaşımı def'inde bulunmuştur. Mahkemece, takip konusu yapılan Ocak 2005 kirasının muaccel olduğu tarihten takip tarihine kadar beş yılı aşkın süre geçmesi nedeniyle Borçlar Kanunu'nun 126 / 1 maddesi hükmü gereğince zamanaşımı nedeniyle davanın reddine karar verilmiş ise de, davacı tarafından davada dayanılan icra takibinden önce 06.07.2007 tarihinde ... 1.
 İcra Müdürlüğü'nün 2007 / 4803 sayılı dosyası ile yine aynı alacak nedeniyle davalı hakkında icra takibi yapılmıştır. Borçlar Kanunu'nun 133 / 2. maddesi hükmü gereğince alacaklının borçlu aleyhine icra takibine başlaması işleyen zamanaşımını kesen bir nedendir. Her ne kadar anılan icra takibinde ödeme emri davalıya tebliğ edilememiş ise de, yasada düzenlenen icra takibi İcra ve İflas Kanunu'nun 58. maddesi uyarınca icra memuruna yazılı ya da sözlü yapılacak takip isteğidir. Alacaklının takip talebi ile icra memuruna başvurması, zamanaşımının kesilmesi için yeterlidir. Bu bakımdan ödeme emrinin borçluya tebliğ edilememesi ya da hacze başlanmaması zamanaşımının kesilmesine engel değildir. Zamanaşımının kesilmesi halinde daha önce işleyen zamanaşımı süresi silinmiş ve yeni bir zamanaşımı süresi başlamış olur. Bu durumda davacının daha önce yapmış olduğu icra takibi nedeniyle zamanaşımı süresi kesilmiş ve son davaya ilişkin takip tarihi itibariyle yeniden başlayan zamanaşımı süresi henüz dolmamış olduğundan mahkemece işin esasının incelenerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmediğinden kararın bozulması gerekmiştir.
 
@@ -41,9 +45,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2012/4180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807035100)
+
 Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle itirazın iptali davalarının İİK'nun 67/1. maddesine göre itirazın tebliği tarihinden itibaren bir yıllık sürede açıldığı kural olarak öngörülmüş ise de, somut olayda davalı ipotek borçlusunun davacı alacaklı hakkında Bursa 1. İcra Mahkemesinin 2008/160 sayılı dosyasında 21.01.2008 tarihinde açtığı davada icra takibine itiraz edildiğini ve henüz itirazın iptali davası açılmadığını dava dilekçesinde belirtilmiş olmasına, davacı alacaklıya dava dilekçesinin 07.04.2008 tarihinde tebliğ edildiği ve alacaklının İcra Hukuk Mahkemesindeki davaya katılarak savunma yaptığı gözetildiğinde bir yıllık sürede itirazın iptali davası açılmadığı gerekçesi ile yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmamasına göre davacı vekilinin karar düzeltme isteminin REDDİNE, 25.50 TL harç ve takdiren 203,00 TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 15.03.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2012/1573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576418300)
 
 İcra takibinde ve davada dayanılan ve hükme esas alınan 15.2.2006 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile ... plakalı ticari minibüs aylık 1.850 yolcu ücreti karşılığı bedelle davalıya kiralanmış, sözleşmenin özel şartlar bölümü 3. maddesinde yolcu ücretlerine zam geldiğinde aylık kira bedelinin zamlanan miktar üzerinden hesap edileceği, 6 maddesinde aracın çalıştırılmasından dolayı cezaların, şoför vb. elemanların ücret ve sigorta bedellerinin, yakıt ve onarım giderlerinin, vasıtanın çalıştırılması ile ilgili her türlü masraf ve giderlerin tamamı ile, 7. maddesinde de maliye, belediye ve minibüsçüler odası aidatlarının kiracıya ait olacağı kararlaştırılmıştır. Serbest irade ile konulan bu şartlar geçerli olup tarafları bağlar. Davacı ...
 6.İcra Müdürlüğü’nün 2009 / 7580 sayılı icra dosyası ile 15.6.2009 tarihinde başlattığı icra takibi ile Ekim 2008 ayı kirası ile 2.600 TL ile trafik cezaları ve motorlu taşıtlar vergisi 3.210 TL’nin faizleri ile tahsilini talep etmiş, davalının takibe yasal süresi içinde itiraz etmesi üzerine açılan davada da itirazın iptali ile birlikte sözleşme gereği davalının yükümlülüğünde olmasına karşın kendisi tarafından ödenen minibüsçüler odası aidatı, belediye ruhsat harcı, araca ait motorlu taşıtlar vergisi ve trafik cezaları toplamı 2.212.81 TL’nin de davalıdan tahsilini istemiştir. Görüldüğü üzere kira sözleşmesi ile davalı, kira parası dışında yapılacak işin gereği çok sayıda ödeme kaleminden sorumlu tutulmuş ve bu kalemler gerek icra takibi ile gerek dava ile dava konusu edilmiştir. Yargılama sırasında kiracılık sürecinde, davacının, davalının ve üçüncü şahısların yapmış olduğu ödemelere …
@@ -53,6 +61,8 @@ Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle itirazın ipt
 SONUÇ:Her iki taraf vekilinin temyiz itirazlarının kabulü ile yukarıda 2 No'lu bentte yazılı nedenlerle hükmün BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2012/506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053384800)
 
 Dava, tahliye taahhüdü nedeni ile tahliye istemine ilişkindir.
 
@@ -68,6 +78,8 @@ Yerel mahkemenin kabul kararı yerinde olduğundan hükmün onanmasına karar ve
 
 ## Yargıtay 6. HD 2011/14243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059944100)
+
 Dava, kira bedelinin tahsili için icra takibine yapılan itirazın iptali ve tahliye istemine ilişkindir.
 
 …
@@ -79,6 +91,8 @@ Takibe dayanak yapılan ve hükme esas alınan 28.9.2009 başlangıç tarihli ve
 SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/3460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058804500)
 
 Davacı vekili, dava dilekçesinde, davalı kiracı hakkında 2006 yılından 620.96 TL ve 2007 yılından 1.608 TL kira alacağının tahsili için icra takibi yapıldığını, davalının bu takibe 30.10.2006 tarihinden sonraki kira borcunu kabul etmediğini ileri sürerek haksız ve kötü niyetli şekilde itiraz ettiğini, kira borcunu ödediğine ilişkin beyanının gerçeği yansıtmadığını, davalının ... İcra Müdürlüğü’nün 2006 / 593 sayılı dosyasına yapmış olduğu ödemelerin takipten önceki döneme ait kira borçları olduğunu, davalının önceki borçlarını ödemekle sonraki aylar kirasını ödeme yükümlülüğünden kurtulamayacağını belirterek, itirazın iptalini ve davalının % 40’dan az olmamak üzere icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
@@ -92,12 +106,16 @@ SONUÇ:Davacı vekilinin temyiz itirazlarının kabulü ile hükmün yukarıda (
 
 ## Yargıtay 6. HD 2010/10349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061319600)
+
 İcra takibinde ve davada dayanılan 25.09.1984 tasdik tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme 24.10.1987 tarihli sözleşme ile bir yıl süreyle yenilenmiştir. 25.09.1984 tarihli sözleşmenin özel şartlar 6.maddesinde kira parasının iki eşit taksitte ödeneceği kararlaştırılmış iken 24.10.1987 tarihli yenileme sözleşmesinin şartnamesinin 2. maddesinde kira parasının dört eşit taksitte üç aylık peşin, bakiyesinin üçüncü ayın bitimindeki ayın ilk haftasında belediye veznesine ödeneceği belirtilmiştir. Bu şartlar geçerli olup taraflar bağlar. En son olarak düzenlenen sözleşme gereği kira parasının dört eşit taksitte ödeneceğinin kabulü gerekir. Davacı, davalılar hakkında Mersin 5. İcra Müdürlüğü’nün 2007 / 6485 sayılı dosyası ile 19.11.2007 tarihinde yapmış olduğu icra takibi ile 24.10.2007 - 24.10.2008 dönemi kira parası 5.347 TL’nin 34.28 TL işlemiş faizi ile tahsilini istemiştir.
 Ne var ki sözleşmede kararlaştırılan kira ödeme zamanı ve takip tarihi itibariyle sadece 24.10.2007 tarihinde başlayan yeni kira döneminin ilk taksiti muaccel hale gelmiş iken davacı sözleşmede bir muacceliyet şartı da bulunmadığı halde yıllık kira parasının tamamını icra takibine konu etmiştir. Bu durumda mahkemece ödendiği iddia ve ispat edilemeyen 24.10.2007-24.10.2008 kira döneminin ilk taksiti üzerinden itirazın iptali ile takibin devamına karar verilmesi gerekirken bir yıllık kira parası üzerinden hüküm kurulması doğru görülmediğinden kararın kira alacağına yönelik olarak bozulması gerekmiştir.
 
 SONUÇ: Yukarda ( 2 ) No’lu bentte yazılı nedenlerle tahliyeye ilişkin hüküm kısmının ONANMASINA …
 
 ## Yargıtay 19. HD 2010/10219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812961400)
 
 Davalı şirket yetkilisi, davacıya olan Üç Milyar Lira borcuna karşılık taşınmazını verdiğini ve tapuda devir işleminin gerçekleştiğini, borcun bu suretle ödendiğini bildirerek davanın reddini istemiştir.
 
@@ -112,6 +130,8 @@ Somut olayda, davacının 5.9.2003 tarihinde itirazın kaldırılması davası a
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/7885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836331700)
 
 Davacı davalıdan 25.1.2000 tarihli sözleşme ile devre mülk satın aldığını,sözleşmedeki 10.madde hükmüne dayanarak 2.yılın sonunda almaktan vazgeçenlerin sözleşme tarihi itibarıyla mark bazında ve % 30 karıyla ödenen parayı geri alabileceğine ilişkin kararlaştırma nedeniyle ödediği 120.000 DEM bedelin 10.maddeye göre karıyla birlikte tahsili için takip yapıldığını ,açılan itirazın iptali davasının ödeme emrinin usulü sebeplerle iptali nedeniyle talebi gibi yeni çıkartılan ödeme emrine itirazın iptali olarak devam edilmeyerek, konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verildiğini,bu kararın 15.5.2006 tarihinde kesinleştiğini,itirazın iptali davası için 1 yıllık sürenin dolması nedeniyle BK.nun 137.maddesinde düzenlenen 60 günlük ek süreden yararlanarak eldeki davayı açarak itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -133,6 +153,8 @@ Davacı devam eden icra takibine yapılan itirazın İptali ve icra inkar tazmin
 SONUÇ:Yukarıda açıklanan nedenle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2007/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16230200)
 
 Davacı vekili, dava dilekçesinde, davalının kiralananda 01.09.2003 tarihli sözleşme ile kiracı olup, Temmuz 2004-Kasım 2005 arası aylar kirasını ödemediğinden hakkında icra takibi yapıldığını, davalının bu takibe kira paralarını düzenli şekilde ödediğini, kira borcunun bulunmadığını, temerrüde düşürülmeden faiz istenemeyeceğini ileri sürerek itiraz ettiğini, ancak kira sözleşmesine ve kira miktarına karşı çıkmadığını, bu durumda kira borcunun olmadığını kanıtlaması gerektiğini, sözleşmede kira paralarının ne zaman ödeneceği kararlaştırılmış olduğundan faiz istemlerinde de haklı olduklarını belirterek itirazın iptalini, takibin devamını, ödeme emri ile verilen otuz günlük süre içinde ödemede bulunmayan davalının temerrüt nedeniyle tahliyesini ve % 40'dan az olmamak üzere icra inkar tazminatına mahkum edilmesini talep etmiştir.
 

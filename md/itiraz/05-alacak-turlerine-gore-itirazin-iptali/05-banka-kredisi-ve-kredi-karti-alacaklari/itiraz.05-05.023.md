@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/1269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823042400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Bankacı bilirkişi ...'ten 21/07/2016, 04/04/2017 ve 14/01/2019 tarihlerinde 3 kez rapor alınmış ise de raporun denetime açık ve hüküm kurmaya elverişli olmaması nedeniyle bankacı bilirkişi ...'dan alınan 20/05/2019 tarihli bilirkişi raporu ile; ... Topçular Rami Şubesi ile ...
 
 …
@@ -39,6 +41,8 @@ H Ü K Ü M: Gerekçesi açıklandığı üzere; HMK'nın 353/1.b.2. maddesi uya
 
 ## İstanbul BAM 43. HD 2022/1222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839034400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...borç alacak ilişkisinin tespiti ile davalıların icra takibine konu alacak nedeni ile davacıya borcu bulunup bulunmadığı, borç var ise dava tarihi itibariyle alacak ve faiz miktarı konusunda bilirkişi incelemesi yaptırılmasına karar verilmiştir.
 
 …
@@ -51,6 +55,8 @@ Maddesinde belirtilen 1 yıllık süre içinde ileri sürülmediği gibi cevap d
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf dilekçesinin HMK'nın 341/2 ve 346/1. maddeleri uyarınca USULDEN REDDİNE,2-Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799001600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalı borçlular aleyhinde başlatılan İstanbul Anadolu ...İcra Dairesinin ... esas sayılı icra takip dosyasında, 85.017,62-TL asıl alacak, 4.144,61-TL işlemiş akdi ve temerrüt faizi, 207,23-BSMV, 995,00-TL masraf olmak üzere 90.364,46-TL üzerinden davalı borçluların yapmış olduğu itirazın iptaline, fazla talebin reddine, %40,50 oranında temerrüt faizi ve %5 gider faizi uygulanmasına,alacak likit olduğundan davacı lehine %20'si oranında icra inkâr tazminatının davalılardan tahsiline ,reddedilen kısım için kötü niyet tazminatı talebinin reddine karar verilmiştir.
 
@@ -66,6 +72,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 43. HD 2022/958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812538100)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, açılan davanın davacı bankanın dava dışı ...
 
 …
@@ -78,6 +86,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784502600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Sungurlu şubesi ile dava dışı ... Nak. Tic.
 
@@ -98,6 +108,8 @@ Bu durumda takip konusu nakdi kredi alacağının takipte borcun sebebi olarak b
 
 ## Sakarya BAM 7. HD 2022/930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750851200)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu kredinin Körfez Esnaf Kredi Kefalet sözleşmesinden kaynaklandığı, ticari kredi olmadığı, davacı tarafın kefillik iddiası da dikkate alındığında Asliye Hukuk Mahkemesinin görevli olduğu, davacının iddialarının doğru olmadığı, davalının davacıyı tanımadığı, tanıdığı olan ve kredi sözleşmesinde kefil olan... davacı ...'nin mandıra işi yaptığını 70.000,00-80.000,00-TL civarında uygun krediye ihtiyacı olduğunu kendisine beyan ettiklerini, bu ihtiyaç sebebiyle davalı üzerinden Körfez Esnaf Kredi Kefalet Kooperatifinden kredi kullanıp kullanamayacağını sordukları, davalının da Körfez Esnaf Kredi Kefalet Kooperatifinde üyeliğinin bulunduğunu ancak icralık borçları olması sebebiyle kendisine kredi çıkmasının zor olduğunu ifade ettiği, davalının tanıdığı ... isminde dava dışı 3.
 
 …
@@ -110,6 +122,8 @@ Dava; davacının, dava dışı Körfez Esnaf ve Sanatkarlar Kooperatifi üyesi 
 
 ## İstanbul BAM 14. HD 2022/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786703700)
+
 Dava, temlik eden banka ile dava dışı şirketler arasında düzenlenen ve davalının müteselsil kefil sıfatıyla imzaladığı genel kredi sözleşmeleri kapsamında istenilen faiz oranlarının kamu düzenine aykırı ve fahiş olduğunun tespiti ile makul ve hakkaniyete uygun bir orana indirilmesi ve yapılan ödemelerin mahsubu ile İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasındaki gerçek ve güncel borcun tespiti ile muarazanın giderilmesi istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın usulden reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Somut olayda davacı vekili, müvekkilinin dava dışı şirketlerin temlik eden ... Bankası Aş'den kullandıkları 23.07.1998 ve sonraki kredilere kefil sıfatıyla taraf olduklarını, borcun ödenmemesi üzerine hesabın kat edilerek, çeşitli tarihlerde takip başlatıldığını, daha sonra taraflar arasında borcu tasfiyesine ilişkin protokol düzenlendiğini, İstanbul ...İcra Müdürlüğünün ...
 Esas sayılı dosyasında genel kredi sözleşmesine dayalı olarak toplam 56.406,105 USD'nin tahsili amacıyla takip başlatıldığını, takibe yönelik itirazın iptali için İstanbul 2.Asliye Ticaret Mahkemesinin 2013/360 Esas sayılı dosyasında itirazın iptali davası açıldığını, sözleşmede faiz oranının belirlenmediğini, boşluk bırakılan alanların sonradan doldurulduğunu, bu nedenle 23.07.1998 tarihli 13.390.000 USD bedelli genel kredi sözleşmesinde davalı tarafça talep edilen fahiş faiz oranının yasal sınırlar çerçevesinde makul ve hakkaniyete uygun bir orana indirilmesi ve müvekkilince yapılan ödemelerin mahsubu ile İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasından kaynaklanan gerçek ve güncel borçların tespiti ile muarazanın giderilmesini talep etmiştir.Dosya içerisinde bulunan İstanbul 2.Asliye Ticaret Mahkemesinin 2013/360 Esas sayılı dosyasında bulunan belgelerin incelenmesinde, davacının tasfiye halinde ... Bankası AŞ, davalıların ..., ... ve ...
 
@@ -121,6 +135,8 @@ Hukuki yararının bulunması dava şartı olup, yargılamanın her aşamasında
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2022/823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777834400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati haciz talebi hakkında yapılan inceleme ve değerlendirme sonunda, "Davanın itirazın İptali davası olduğu, yargılamanın konusunun takip ve dava tarihleri itibariyle davacının iddia ettiği alacağın varlığı miktarına ilişkin olduğu, davacının takip ve dava tarihi itibariyle varlığını iddia ettiği ve işbu ihtiyati haciz talebine konu ettiği gayrinakdi alacakların takip ve dava tarihleri itibariyle muaccel olmadıkları, dava tarihi itibariyle muaccel olmayan alacağın dava tarihinden sonra muaccel olduğu iddiası ile ihtiyati haciz talep edilemeyeceği, nitekim dava tarihinden sonra doğmuş veya doğacak alacakların işbu yargılamanın konusunu da oluşturmadığı anlaşılmakla; davacı vekilinin koşulları oluşmayan ihtiyati haciz isteminin reddine," karar verilmiştir.
 

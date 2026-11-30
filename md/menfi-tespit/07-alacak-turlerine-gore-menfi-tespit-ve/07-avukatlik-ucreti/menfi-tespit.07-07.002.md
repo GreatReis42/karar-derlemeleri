@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/6070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071294800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin satın aldığı bağımsız bölümün kendisine eksik ve ayıplı teslim edildiğini, 01.03.2017 tarihli ihtarname ile seçimlik hakkını kullanıp sözleşmeden döndüğünü, davalıların sözleşmeden dönüldüğü için ödenmeyen bedel için müvekkilinin posta kutusuna bıraktıkları faturaya 05.04.2017 tarihli ihtarname ile itiraz ettiklerini, sözleşme imzalanırken ödeme planındaki ödemeler için müvekkilinden senet alındığını, bunlardan 100.000,00 TL bedelli iki senedin ödenmediğini, davalı ...Ş.’nin bu senetler için 210.050,49 TL talep eden ihtarname keşide ettiğini ileri sürerek sözleşmeden dönme iradesini bir kez daha beyanla sözleşmeden dönme iradesinin haklılığının tespitini, teslim edilen konutun davalılara iadesini, müvekkilinin ödediği 403.000,00 TL’nin faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini, müvekkilinin davalılara (Arı Finansal Kiralama A.Ş.’ye) 210.050,49 TL borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/4297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114523900)
+
 Davacı vekili; Manisa Büyükşehir Belediyesi Başkanlığı Mali Hizmetler Daire Başkanlığı Gelir Şube Müdürlüğünün 6183 sayılı Kanun kapsamında gönderilen 08.01.2015 tarihli ve 238 sayılı haciz bildirisi ve eki 24 kişilik listenin 14.01.2015 tarihinde taraflarına tebliğ edildiğini, bahsi geçen haciz bildirisi gereğince Asya Katılım Bankası A.Ş. tarafından tüm şubelerin kayıtlarında yapılan araştırma neticesinde 24 kişilik listeden sadece ...'ın Manisa Şubesinde, ...'in Kütahya ve Manisa Şubelerinde, ...'un Mersin Şubesinde, ...'un Manisa Şubesinde hesaplarının bulunduğunun ancak hesap bakiyelerinin 0 TL olduğunun tespit edildiğini, bu nedenle haciz talebinin yerine getirilemediğini belirterek, dava konusu kişiler yönünden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ Dairenin 06.05.2024 tarihli ve 2023/3261 E., 2024/1513 K. sayılı ilamıyla; so
 vekalet ücreti ve yargılama giderlerine yönelik temyiz itirazlarının kabulü ile hükmün bu yönlerden düzeltilerek onanmasına karar verilmiştir.
 
 ## Yargıtay 7. HD 2024/2985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049919700)
 
 Davacı Vakıflar Genel Müdürlüğü vekili dava dilekçesinde; dava konusu taşınmazın 30/60 hissesinin Vakıflar Genel Müdürlüğüne, 20/60 hissesinin Sağlık ve Eğitim Müdürlüğüne, 10/60 hissesinin davalı Maliye Hazinesine ait olduğunu, gayrimenkul üzerinde fiili taksim yapıldığını, 359,89 m²’sinin müvekkil idare kiracısı ... Spor Kulübü Başkanlığı tarafından kullandığından bahisle 01.04.2006- 31.03.2011 tarihleri arasındaki fuzuli işgalinden dolayı ecrimisil ihbarnamesi gönderildiğini, yürütmenin durdurulması kararı verilmediğinden Üsküdar Vergi Dairesince müvekkil idarenin kiracısı olan ...
 
@@ -68,6 +74,8 @@ Davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve 
 
 ## Yargıtay 6. HD 2024/2424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085707700)
+
 İlk derece mahkemesince, eser sözleşmesinden kaynaklanan bakiye imalat bedeli nedeniyle borçlu olunmadığının tespiti, teknenin teslimi ve kar kaybı taleplerine ilişkin davada, davacının, davalıya karşı tekne satış bedelinden borçlu olmadığına yönelik iddiaları yönünden; aynı mahkemenin 2018/96 Esas, 2018/1016 Karar sayılı dosyasında davalının açmış olduğu aynı sebepten kaynaklanan alacağı için görülen itirazın iptali davasında; davacının satış sözleşmesinde taraf olmadığından husumet yokluğundan usulden davanın reddine karar verildiğinden, davacının bu yöndeki menfi tespit talepleri yönünden dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş, davacının kar kaybı talebi yönünden yapılan değerlendirmede ise; davacı tarafça belirlenen para ödenmediğinden teknenin teslim edilmesine yönelik davasında haklı olmadığı, ayrıca davacının kendi üzerine düşen bedel edimini yerine getirmediğinden teknenin teslim edilmemesinden kaynaklanan bir zararı var ise davalının sebebiyet vermediği anlaşıldığından, davacının kar kaybına yönelik tazminat talebinin reddine, davacının davaya konu teknenin teslimi talebinin reddine karar verilmiştir.
 
 …
@@ -77,6 +85,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Sakarya Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararına ilişkin taraf vekillerinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089553800)
 
 Davacı vekili; davalı Kurum tarafından iş yeri ortaklarından ...'ın hissesine düşen gelirlerin haczedilerek ödenmesi gerektiğinden bahisle davacı şirkete 14.03.2016 tarihinde ihtarlı ödeme emri tebliğ edildiğini, ...'ın şirket ortağı olmayıp işçi olduğunu, şirkette hissesinin bulunmadığını, davacı şirket yetkililerine bahsi geçen ödeme emrine konu haciz bildiriminin yapılmadığını, bu durumun ödeme emri ile öğrenildiğini, davayı kabul anlamına gelmemekle birlikte davalı Kurumun sadece işçinin hak ettiği maaşın 1/4 ünü talep edebileceğini, bunun da yaklaşık 7.000,00 TL olduğunu ileri sürerek; haksız talep edilen 251.234,46 TL miktarlı ödeme emrinin iptali ve davalı Kuruma borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -94,6 +104,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/2174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096296000)
+
 Davacı vekili; Konya 5. İcra Müdürlüğünün 2021/5763 Esas sayılı dosya alacaklısı davalı tarafından müvekkiline gönderilen İİK'nın 89/3 üncü haciz ihbarnamesine Kahramanmaraş'ta ikamet etmesi ve bu ilde meydana gelen deprem nedeniyle itiraz süresini geçirdiğini, icra dosyası borçlusuna müvekkilinin borcu olmadığı gibi kendisinden herhangi bir alacağının da bulunmadığını belirterek, müvekkilinin takip dosyasından dolayı borçlu olmadığının tespitini istemiş, 03.04.2023 tarihli dilekçe ile davadan feragat ettiğini bildirmiştir.
 
 …
@@ -108,6 +120,8 @@ Yapılan temyiz incelemesinde, Sayın Çoğunluk tarafından; "... Davadan ferag
 
 ## Yargıtay 3. HD 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018780500)
+
 Yargıtay (Kapatılan) 13. Hukuk Dairesinin 2016/27768 E., 2017/11748 K. sayılı ilamıyla; 29.11.2017 tarihli asıl davada davalının sair temyiz itirazları reddedilerek Mahkemeninde kabulünde olduğu üzere sadece 18.08.2000 tarihli ücret sözleşmesinin tarafları bağlayacağı gözetilerek, gerçek sulh miktarının bulunması, icra inkar tazminatına hükmedilmesi; birleşen davada ise usulüne uygun duruşma gününü bildirir davetiye çıkarılması gerekçeleriyle Mahkeme kararının bozulmasına karar verilmiştir.
 
 …
@@ -115,6 +129,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 2016/27768 E., 2017/11748 K. sayıl�
 Asıl davada davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanununa uygun olan kararın 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 439 uncu maddesi gereğince ONANMASINA …
 
 ## Yargıtay 10. HD 2023/12867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005766900)
 
 Davalı SGK vekili cevap dilekçesinde özetle; davacı şirketin dava dilekçesinde belirttiği kurum işlemleri yasal düzenlemeye uygun olarak yapıldığından iptalini gerektirir bir husus bulunmadığı ile davanın reddine, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -127,6 +143,8 @@ Açıklanan sebeplerle, davacının talebi doğrultusunda, davacıya ait işyeri
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/11630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012903700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -148,6 +166,8 @@ Davalı vekili cevap dilekçesi ile davanın menfi tespit davası mı ödeme emr
 
 ## Yargıtay 10. HD 2023/5576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927437900)
+
 Davacı vekili, müvekkili şirkette sigortalı olarak çalışam ...'ın 19.04.2021 tarihinde geçirdiği iş kazası sonucu vefat ettiği, davalı SGK'nın müteveffa yakınlarına bağlanan maaşın peşin sermaye değerline ilişkin Mudurnu Asliye Hukuk Mahkemesi nezdinde rücuen tazminat davası açtığını, yapılan yargılama sonucunda 26.11.2019 tarih ve 2015/42 Esas, 2019/139 Karar sayılı ilam uyarınca davalı kurum SGK'nın ... İcra Dairesine 2020/5007 Esas sayılı dosyası ile ilamlı icra takibin başlattığını, davacı şirket tarafından ... İcra Müdürlüğünün 2020/5007 Esas sayılı dosyasına ödeme yapıldığını aradan 2 yıl geçmesine rağmen Mudurnu Asliye Hukuk Mahkemesinin aynı ilamına dayalı olarak ...
 
 …
@@ -164,19 +184,23 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 11. HD 2023/4097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956607600)
+
 Mahkemece 18.11.2015 tarih, 2008/110 E. ve 2015/2882 K. sayılı kararı ile asıl dava ve birleşen davalara konu icra takiplerinin maddi ve yasal dayanağı bulunmadığı, müteaddit defalar bilirkişi heyetinden rapor alındığı ve bilirkişilerin dosyada eksik bilgi ve belgelerin olduğunu belirttiği, ancak asıl davada davacı birleşen davada davalı vekilinin bu eksik evrakları dosyaya sunmadığı, bu nedenle taraflar arasında alacak borç ilişkisinin bulunmadığı gerekçesiyle asıl davanın reddine, birleşen davaların kabulü ile %20 kötü niyet tazminatına karar verilmiştir.
 
 …
 
-Mahkemenin 28.02.2022 tarih, 2021/126 E. ve 2021/209 K. sayılı tavzih kararı ile birleşen 2013/1425 Esas sayılı dosya hakkında 09.06.2021 tarihinde verilen kararın 2-b maddesinde hüküm altına alınan "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," metnindeki "icra dosyasında yapılan kesintilerin iadesine ve...." kısmın nasıl anlaşılması gerektiği konusunda tereddüt oluştuğu, Mahkemenin kararı yeterli gerekçeyi ihtiva etmemekle beraber, dosyanın tetkikinden birleşen 2013/1425 E. sayılı dosya davacısı ...'in isteminin, Oltu İcra Müdürlüğünün 2005/623 E. sayılı icra dosyasında borçlu olmadığının tespiti, kefil olan ...'in bu dosyadaki borçtan dolayı maaşından yapılan kesintilerin ve 25 F 196 plakalı aracın haczedilerek bağlanması nedeniyle ortaya çıkan ücretler ile avukata ödenen ücretin iadesi hakkında olduğu, dosyanın davalısının da Halk Bankası olduğu, 09.06.2021 tarihinde verilen kararın 2-b maddesinde "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," ifadesiyle yer alan metnin "...kesintilerin iadesine..." şeklindeki ibaresi
-"ve" bağlacıyla maddenin sonunda yer alan "reddine" yüklemine bağlanmış olup, icra dosyasında yapılan kesintilerin iadesine karar verilmediği, birleşen dosya davacısı ...'in icra dosyasında yapılan kesintilerin iadesi istemi, birleşen davanın tarafı olmayan fakat icra dosyası kefili olan ...'un maaşından yapılan kesintiler hakkında olduğundan, birleşen dosya davacısının dava dilekçesinde temlike dayalı olarak kesintilerin iadesini istemediğinden mahkemenin esas hakkındaki kararıyla birlikte birleşen dosya davacısının kesintilerin iadesi istemini reddettiğini kabul etmek gerektiği, esas hakkındaki karar kesinleştikten sonra 13.12.2021 tarihinde ... tarafından her zaman düzenlenebilecek adi yazılı 05.11.2010 tarihli ödemeye ilişkin tutanağın icra dosyasına sunulmasının da durumu değiştirmeyeceği gerekçesiyle Mahkemenin 09.06.2021 tarih ve 2021/126 E., 2021/209 K. sayılı kararında birleşen 2013/1425 E. sayılı dosya hakkında verilen 2-b maddesinde "İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," şeklinde yer alan hükümde icra dosyasında yapılan kesintilerin, ödenen avukatlık ücretinin ve otopark ücretinin
-iadesi yönündeki taleplerin tamamının reddine karar verildiğinin anlaşılmasına karar verilmiştir.
+Mahkemenin 28.02.2022 tarih, 2021/126 E. ve 2021/209 K. sayılı tavzih kararı ile birleşen 2013/1425 Esas sayılı dosya hakkında 09.06.2021 tarihinde verilen kararın 2-b maddesinde hüküm altına alınan "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," metnindeki "icra dosyasında yapılan kesintilerin iadesine ve...." kısmın nasıl anlaşılması gerektiği konusunda tereddüt oluştuğu, Mahkemenin kararı yeterli gerekçeyi ihtiva etmemekle beraber, dosyanın tetkikinden birleşen 2013/1425 E. sayılı dosya davacısı ...'in isteminin, Oltu İcra Müdürlüğünün 2005/623 E. sayılı icra dosyasında borçlu olmadığının tespiti, kefil olan ...'in bu dosyadaki borçtan dolayı maaşından yapılan kesintilerin ve ... plakalı aracın haczedilerek bağlanması nedeniyle ortaya çıkan ücretler ile avukata ödenen ücretin iadesi hakkında olduğu, dosyanın davalısının da Halk Bankası olduğu, 09.06.2021 tarihinde verilen kararın 2-b maddesinde "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," ifadesiyle yer alan metnin "...kesintilerin iadesine..." şeklindeki ibaresi "ve"
+bağlacıyla maddenin sonunda yer alan "reddine" yüklemine bağlanmış olup, icra dosyasında yapılan kesintilerin iadesine karar verilmediği, birleşen dosya davacısı ...'in icra dosyasında yapılan kesintilerin iadesi istemi, birleşen davanın tarafı olmayan fakat icra dosyası kefili olan ...'un maaşından yapılan kesintiler hakkında olduğundan, birleşen dosya davacısının dava dilekçesinde temlike dayalı olarak kesintilerin iadesini istemediğinden mahkemenin esas hakkındaki kararıyla birlikte birleşen dosya davacısının kesintilerin iadesi istemini reddettiğini kabul etmek gerektiği, esas hakkındaki karar kesinleştikten sonra 13.12.2021 tarihinde ... tarafından her zaman düzenlenebilecek adi yazılı 05.11.2010 tarihli ödemeye ilişkin tutanağın icra dosyasına sunulmasının da durumu değiştirmeyeceği gerekçesiyle Mahkemenin 09.06.2021 tarih ve 2021/126 E., 2021/209 K. sayılı kararında birleşen 2013/1425 E. sayılı dosya hakkında verilen 2-b maddesinde "İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," şeklinde yer alan hükümde icra dosyasında yapılan kesintilerin, ödenen avukatlık ücretinin ve otopark ücretinin iadesi
+yönündeki taleplerin tamamının reddine karar verildiğinin anlaşılmasına karar verilmiştir.
 
 …
 
 Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941449400)
 
 Davalı borçlu ... cevap dilekçesinde; takibe konu sözleşmenin taraf olmadığını, davacı alacaklıya vekalet vermediğini ve borcunun bulunmadığını savunarak davanın reddini talep etmiştir.
 
@@ -195,6 +219,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 3. HD 2023/3470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003589300)
+
 Davacı vekili; davalı İdare tarafından dava dışı şirkete borcundan dolayı müvekkili şirkete 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79 uncu maddesine göre alacaklarına ilişkin haciz bildirimi ve ödeme emri gönderildiğini, müvekkilinin dava dışı şirkete ticari ilişkiden kaynaklı borcunun bulunmadığını, borçların ödenerek ifa edildiğini ileri sürerek; müvekkilinin davalı İdareye borçlu olmadığının tespitine ve ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -210,6 +236,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; us
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371 inci maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985180900)
 
 Davacı vekili; birikmiş ve devam eden nafaka alacağının tahsili için eski eşi hakkında başlatılan icra takibini yürütmek üzere müvekkilinin davalı avukata vekâlet verdiğini ancak davalının dosya infaz edilmeden ve alacağın tamamı tahsil edilmeden vekâlet ücretini istemesi üzerine davalıyı haklı olarak azlettiğini, davalının ise aleyhine vekâlet ücretinin tahsili için icra takibi başlattığını ileri sürerek; başlatılan takip sebebiyle davalıya borçlu olmadığının tespitine karar verilmesini ve haksız icra takibi nedeni ile davalının % 40 kötü niyet tazminatına mahkum edilmesini talep etmiştir.
 

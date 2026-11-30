@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/3211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219268100)
+
 Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hakim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, özellikle hükme esas alınan denetime elverişli bilirkişi raporlarında, davalı göz travmatik katarakt ekstraksiyonu ameliyatı yapılması hususunda herhangi bir engel bulunmadığı, ameliyatta nükleus drop gelişen hastada ön vitrektomi ve korneal sütürasyon yapılarak Sosyal Güvenlik Kurumu tarafından arka vitrektomi yapılabilen merkeze yönlendirilmesinin tıbben uygun bir yaklaşım olduğu, arka vitrektomi gerektiren durumlarda acil ameliyat yapılmasının prognoza etkisinin olmasının tıbben beklenmediği, dolayısıyla arka vitrektomi yapılabilen bir merkez olmadığı belirtilen davalı göz merkezinde katarakt cerrahisi yapılmış olmasının ve komplikasyon gelişmesi üzerine ameliyat sonrası hayati tehlikesi bulunmayan hastanın vitreoretinal cerrahi konusunda yetkili merkeze ambulans ile sevk edilmemiş olmasının eksiklik veyahut tıbbi uygulama hatası olarak değerlendirilemeyeceğinin belirtilmiş olmasına, davacından alınan onamın yeterli olmasına göre,
 davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
@@ -30,6 +32,8 @@ davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217621900)
 
 Davacı vekili; müvekkilinin solunum zorluğu çekmesi nedeniyle 12.12.2007 tarihinde ameliyat olduğunu, ameliyat sonrası burnunda bulunan sargı yanında göz alt kapaklarının da sargılı olduğunu gördüğünü, göz alt kapağındaki kırışıklıkların da giderildiğini ve bunun davalı doktorun jesti olduğunun söylendiğini, talebi ve bilgisi dışında yapılan işlem nedeniyle ameliyattan sonra göz kapaklarından kaynaklı acılar duyduğunu, bunun normal olduğu, daha basit bir işlemle yapışan göz kaslarının açılabileceğinin söylendiğini, şikayetlerinin devam etmesi üzerine yeniden ameliyat edildiğini, doktorun ilk ameliyatta hata yaptığını gözaltını iki milim fazla kestiğini, çektiği acılardan kurtulmak ve kusurlu ameliyatın tedavisi için birçok doktor ve hastaneye gittiğini, yanlış uygulamalar yapıldığının söylendiğini, davalıların kusuru nedeniyle görme işlevinin sürekli zayıflamasına, yüz simetriğinin bozulmasına neden olduğunu belirterek 200.000,00 TL manevi, 150.000,00 TL maddi tazminatın davalılardan tahsilini istemiştir.
 
@@ -49,6 +53,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216313200)
+
 Davalı ... vekili; müvekkilinin tıbbi kusurunun ya da ihmalinin bulunmadığını, davacı küçüklerin muayene ve kontrollerinin zamanında yapıldığını, ROP gelişiminin başladığı noktada tedavinin yapılabilmesi için derhal sevk edildiklerini, sevk tarihinden sonra sevk edilen birimlerce gerekli müdahalenin yapılmaması halinde illiyet bağının kesilmiş olduğunu, taleplerin fahiş olduğunu savunarak; davanın reddini istemiştir.
 
 …
@@ -57,6 +63,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayılı belirtilen kararıyla; da
 alınıp asgari ücret üzerinden hesaplama yapıldığı, tazminat miktarlarının belirlenmesinden sonra asıl davada talep edilen miktarı aşan kısımlar yönünden ek dava açıldığı, bilirkişi raporunda asgari ücret miktarının esas alınmasında hata olmadığı gibi bu yöndeki raporun tebliğine rağmen süresinde davacılar tarafından rapora yapılan bir itiraz olmadığı, hüküm altına alınan manevi tazminat miktarında hukuka aykırılık bulunmadığı, davalı şirket vekili ile davalı ... vekili ek dava yönünden zamanaşımı itirazında bulunmuşlar ise de zamanaşımı süresinin zarar miktarının öğrenilmesi ile başlayacak olması, davacıların zarar miktarını 14.02.2024 tarihli bilirkişi raporu ile öğrenmeleri dikkate alındığında ek davanın süresinde açıldığı, davalıların hakkaniyet indirimi yapılmasına ilişkin istinaf sebeplerinin yerinde olmadığı gerekçesiyle; taraf vekillerinin istinaf başvurularının esastan reddine karar verilmiş; karara karşı, süresi içinde davacılar vekili, davalı ... A.Ş. vekili ile ... vekili temyiz isteminde bulunmuşlardır.
 
 ## Yargıtay 3. HD 2026/2756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212653400)
 
 Davacılar vekili; müvekkili ...'in eşi müteveffa ...'yi gebelik süresince düzenli olarak Özel ... Hastanesine kontrollere götürdüğünü, kontrollerini kadın doğum doktoru ...'nun yaptığını, hamileliğinin 7 ve 8. aylarında nefes darlığı ve göğüs ağrısı şikayetiyle karşılaştıklarında bu durumu ...'ya bildirdiklerini, doktorun çocuk büyüyor normaldir diyerek başından savdığını, doğumun normal şartlarda 20-25 mayıs tarihleri arasında olacağını, ancak 1 ay kadar önce 29 Nisan ve 30... tarihi akşamında fenalaştığını ve davalı hastanelerin acil servisine başvurduğunu, kendisine bir adet serum takılıp taburcu edildiğini, 1 Mayıs 2013 günü tekrar rahatsızlanarak ...
 
@@ -73,6 +81,8 @@ Somut olayda, davalı doktor ... ve davalılar Özel ... Hastanesi ile ... Hasta
 Temyiz olunan İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -96,6 +106,8 @@ Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı h
 
 ## Yargıtay 6. HD 2026/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219945100)
+
 Davalı ... vekili cevap dilekçesinde, davacının ilk ve ikinci ameliyat öncesinde iz kalabileceği ve göz kapağı düşüklüğünün tekrarlanabileceği hususlarında bilgilendirildiğini ve davacının taburcu olduktan sonra bir daha başvurusunun olmadığını, davacının tıp biliminin gereklerine uygun şekilde ameliyat edildiğini, maddi ve manevi zarar istek kalemlerinin ameliyat ile illiyet bağının bulunmadığını, ekast kısaltma olmadığını ve gözün üst rektus kasına müdahalenin söz konusu olmadığını, kendisinden kaynaklandığını savunarak davanın reddini istemiştir.
 
 …
@@ -111,6 +123,8 @@ Bu durumda mahkemece yapılacak iş; davanın taraflar arasındaki eser sözleş
 Davacı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/1916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218928400)
 
 Davacı vekili; müvekkillerinden ...'in sağ göz alt kapağında oluşan şalazyon nedeniyle daha önce ... Üniversitesi Tıp Fakültesinde operasyon geçirdiğini ancak şalozyon kitlesinin yeterince küçülmemesi nedeniyle, davalı ...'nin göz doktoru olarak çalıştığı diğer davalı Özel ...
 
@@ -129,6 +143,8 @@ Yargılama sırasında Mahkemece alınan 25.10.2019 tarihli raporda da; davalı 
 
 ## Yargıtay 3. HD 2026/1780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219270300)
+
 Davacılar vekili asıl davada; 23.05.2017 tarihinde müvekkili ... ...'in davalı hastanede 26 haftalık, prematüre olarak doğduğunu, prametürelik ve solunum sıkıntısı nedeniyle davalı hastanenin yenidoğan yoğun bakımına alındığını ve 2 ay 8 gün burada kaldığını, çocuğun taburcu olduktan sonra da aynı hastaneye birçok kez muayeneye götürüldüğünü, en son 08.09.2017 tarihinde acilen göz doktoruna sevk edildiğini, sevk olunan hastanede her iki gözde evre ... olduğunun tespit edildiğini, yoğun bakımda kaldığı dönemde göz muayenesinin usulüne uygun yapılmadığını, sadece bir kez ... muayenesine tabi tutulduğunu, onun da 13.06.2017 tarihi olup, çocuk henüz 3 haftalıkken yapıldığını, ondan sonra da muayenenin tekrar edilmediğini, 13.06.2017 tarihli ...
 
 …
@@ -137,6 +153,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; me
 davranışların özenli olmayışından doğan zararlardan sorumlu olduğu, alınan Adli Tıp Kurumu raporları, bilirkişi raporlarının taraf, mahkeme ve istinaf kanun yolu denetimine olanak sağlayacak şekilde düzenlenip hükme esas alınmaya yeterli olduğu, Mahkemece verilen kararın yerinde bulunduğu gerekçesiyle istinaf başvurularının esastan reddine karar verilmiş; karara karşı, süresi içinde asıl ve birleşen davalarda davalı şirket vekili ve asıl davada dahili davalı, birleşen davalarda davalı vekili temyiz isteminde bulunmuşlardır.
 
 ## Yargıtay 4. HD 2026/1393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212579200)
 
 Davacı vekili dava dilekçesinde; davalıya zorunlu trafik sigortalı aracın, davacının sürücüsü olduğu bisiklet ile çarpışmasıyla oluşan 14.09.2021 tarihli trafik kazası sonucunda davacının yaralanarak malul kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini 415.000,00 TL'ye yükseltmiştir.
 
@@ -154,6 +172,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 3. HD 2026/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220291400)
+
 1\.
 
 …
@@ -167,6 +187,8 @@ yasaya aykırı olup bozmayı gerektirmiştir.
 Açıklanan nedenlerle İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234176200)
 
 Davacılar vekili; davacılardan ...'nin ikiz bebeklerine hamile kaldığı tarihten itibaren davalı doktorun gözetimi altında olduğunu, en son kontrolde davalı doktorun doğumu sezeryan ile yapılması gerektiğini ve sezeryanı davalı şirketin tıp merkezinde yapacağını söylediğini, 10.10.2005 tarihinde davalı doktorun davacı ...'yi ameliyata aldığını, bir saat sonra ikiz çocuklarının olduğunu, ancak davacının dört saat ameliyatta kaldığını, ameliyathaneye bu sırada birçok doktorun girip çıktığını, hasta yakınlarının ...'nin durumunun kötüye gittiğini anlayınca ...
 
@@ -183,6 +205,8 @@ Yapılan bu açıklamalar ışığında somut olay bulunduğunda; davalı hekim 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195765100)
 
 İlk Derece Mahkemesince bozmaya uyularak verilen karar, davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 13.01.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -205,6 +229,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/17239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204119800)
+
 Davacı vekili dava dilekçesinde; davalı ... şirketine, sağlık sigorta poliçesi ile sigortalı olan davacının 29.12.2015 tarihinde sağ gözünden geçirdiği rahatsızlık nedeni ile toplamda 42.240,85 TL ödeme yaptığını, sigorta poliçesinin 21.01.2015-21.01.20 16... .01.2016-21.01.2017 tarihleri arasında geçerli olduğunu, davalıya başvuru yaptığını ancak sigorta giriş tarihinden önce var olan rahatsızlıklar kapsamında talebinin reddedildiğini, ancak daha önce sağ gözünden dolayı rahatsızlık yaşamadığını beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 42.240,85 TL tedavi giderinin temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini talep etmiştir …
 
 …
@@ -221,6 +247,8 @@ nedeni ile retinal cerrahi uygulandığı, tıbbı litertüre göre katarakt ame
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 2. HD 2025/11666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205137700)
 
 Somut uyuşmazlıkta, İlk Derece Mahkemesince davacı erkeğin kadına yönelik hafif yaralama eylemi sabit olsa dahi, olayın meydana geliş biçimi itibariyle erkeğin, kadının gitmesine engel olmaya çalışırken yaraladığı, davalı- karşı davacı kadının erkeğin ailesine yönelik olumsuz tavırları ve soğuk davranışlar göstererek huzursuzluk çıkardığı, erkeğin yeğeninin kolunu bükmek suretiyle şiddet uyguladığı, yaşanan olay sonrası erkeğe ve ailesine çok sayıda beddua içeren mesaj gönderdiği böylece evlilik birliğinin temelinden sarsılmasına neden olan olaylarda kadının erkeğe oranla kusurunun fazla olduğu kabul edilerek hüküm kurulmuş, kararın davalı- karşı davacı kadın vekilince istinaf edilmesi üzerine Bölge Adliye Mahkemesince, kadına yüklenen ''erkeğin yeğeninin kolunu bükmek suretiyle şiddet uyguladığı'' kusuru kabul edilmiş ise de davacı- karşı davalı erkeğin bu yönde iddiasının bulunmadığı, bu vakıaya dayanmadığından hükme esas alınmayacağı, kadına bu vakıa nedeniyle kusur yüklenemeyeceği, bu nedenle İlk Derece Mahkemesince davalı- karşı davacı kadına yüklenen bu kusurun gerekçeden çıkarılması gerektiği, yine erkeğe yönelik "davacı erkeğin kadına yönelik hafif yaralama eylemi sabit
 olsa dahi, olayın meydana geliş biçimi itibariyle erkeğin, kadının gitmesine engel olmaya çalışırken yaraladığı" kabul edilmiş ise de Ankara 16. Asliye Ceza Mahkemesinin 14.06.2023 tarih ve 2022/6 41... /637 Karar sayılı ilamında "...suç tarihinde tartıştıkları, sanığın katılan gitmek isteyince koluna, bacaklarına, sırtına ve omzuna yumrukla vurarak, saçını çekerek hayati tehlike geçirmeyecek, basit tıbbi müdahale ile giderilebilecek şekilde yaraladığı..." şeklinde kabul edildiği, buna göre erkeğin, kadına gitmesine engel olmak için müdahalede bulunurken hafif yaraladığı kabul edilmiş ise de ceza davasındaki kabul şekline göre müdahale sınırını aşacak şekilde kadını yaraladığı anlaşılmakla İlk Derece Mahkemesince kabul edilen erkeğin kadına yönelik fiziksel şiddet uyguladığına ilişkin eyleminin bu şekilde düzeltilmesi gerektiği, gerçekleşen bu durum karşısında boşanmaya neden olan olaylarda tarafların eşit kusurlu olduğu kabul edilerek kusura ilişkin gerekçenin düzeltilmesine karar verilmiş, bu karara karşı kadın vekilince temyiz talebinde bulunulmuştur.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2019/4779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515149800)
+
 Davacı ... vekili, müvekkilinin ...'tan ..... Asliye Hukuk Mahkemesinin 2014/53 Esas ve 2014/27 sayılı kararı ile boşandığını ve boşanma kararının 12/06/2014 tarihinde kesinleştiğini, boşanma kararında davacı lehine tazminata ve ortak çocuk için nafaka kararına hükmedildiğini, davacı tarafından icra takibi başlatıldığını, icra takibinin yapılması ile takip borçlusu ...'ın borçtan kurtulma amaçlı üzerindeki gayri menkulları ve diğer malları kardeşi davalı ... üzerine devrettiğini, davacının evlilik birliği içerisinde edinmiş olduğu dairelerin maliki olan davacının eski eşi ...'ın boşanma kararından sonra tazminat ve nafaka ödemelerinden kurtulma amaçlı muvazalı olarak kardeşi ...'a devri yapılan davaya konu dairelerin ... adına olan tapu kayıtlarının iptalina ve eski haline getirilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... vekilinin temyiz itirazlar
 
 ## Yargıtay 21. HD 2019/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519832600)
+
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -49,6 +53,8 @@ Gerçekten, hukuka aykırı bir eylem yüzünden çekilen elem ve üzüntüler, 
 O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2016/4131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170195900)
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -66,6 +72,8 @@ SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 8. HD 2015/18948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397480700)
+
 Davacı 3. kişi vekili müvekkiline ait 1 adet havlu dokuma tezgahının davalı borçlu...'nin borcundan dolayı 07.09.2012 tarihinde haczedildiğini, mahcuzu 30.06.2012 tarihli fatura ile dava dışı.... Şirketinden satın aldığını, haciz sırasında müvekkili şirketin kiracı olduğu bölümde borçlu şirkete ait belge bulunmadığını, makinelerin borçlu şirket ile ilgisinin olmadığını iddia ederek davanın kabulü ile haczedilen mallar üzerindeki haczin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı alacaklı vekili, davacı tarafından gösterilen satış belgelerinin borçtan kurtulmak için düzenlendiğini, işlemlerin muvazaalı olduğunu, davacı 3. kişi şirket ile borçlu şirketin ortaklarının aynı kişiler olduğunu, davacı vekilinin sunduğu faturalarda söz konusu makinelerin piyasa değerinin gerçek değerinden daha düşük gösterildiğini, faturalarda malların seri numarası ve özelliklerinin belirtilmediğini, belgelerin adi nitelikte olduğunu, faturalar ile ilgili dipkoçanı araştırması yapılmadan, malların ise envanterlerinde kayıtlı olup olmadığı araştırılmadan faturaların dikkate alınmasının mümkün olmadığını savunarak davanın reddini istemiştir.
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı üçüncü
 
 ## Yargıtay 12. HD 2015/16366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173037400)
+
 İİK'nun 68/a maddesi, "Takibin dayandığı senet hususî olup, imza itiraz sırasında borçlu tarafından reddedilmişse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir." hükmü düzenlenmiş olup aynı kanunun 69.maddesinin 1.fıkrası, İtirazın muvakkaten kaldırılmasına karar verilir ve ödeme emrindeki müddet geçmiş bulunursa alacaklının talebi ile borçlunun malları üzerine muvakkat haciz konur. 2.fıkrası, İtirazın muvakkaten kaldırılması kararının tefhim veya tebliğinden itibaren yedi gün içinde borçlu, takibin yapıldığı mahal veya alacaklının yerleşim yeri mahkemesinde borçtan kurtulma davası açabilir. Bu davanın dinlenebilmesi için borçlu-nun dava konusu alacağın yüzde 15 ini ilk duruşma gününe kadar mahkeme veznesine nakden depo etmesi veya mahkemece kabul edilecek aynı değerde esham ve tahvilat veya banka teminat mektubu tevdi etmesi şarttır. Aksi takdirde dava reddolunur. 3.fıkrası, Borçlu yukarda yazılı müddet içinde dava etmez veya davası reddolunursa itirazın kaldırılması kararı ve varsa muvakkat haciz kesinleşir hükümleri düzenlenmiştir.
 
 Somut olayda, borçlular, alacaklıya borcun bulunmadığı ve takip ekindeki belgeler üzerindeki imzaların kendilerine ait olmadığını ileri sürerek icra dairesine itiraz etmişlerdir. İtiraz bu haliyle takip dayanağı belge altındaki imzaya itiraz niteliğinde olup imzaya ve borca itiraz olarak ayrı ayrı değerlendirilemez.Alacaklı İİK.nun 68/a maddesi uyarınca icra mahkemesinden itirazın geçici kaldırılmasını talep etmiş ve mahkemece itirazın geçici olarak kaldırılmasına karar verilmiştir.Bu karar uyarınca alacaklının talebi üzerine İİK'nun 69/1. maddesi gereğince borçluların mallarına haciz konulmasında yasaya uymayan bir yön bulunmamaktadır. Borçlunun süresi içerisinde açtığı borçtan kurtulma davası ise hacizlerin kaldırılması sonucunu doğurmaz sadece geçici hacizlerin kesin hacze dönüşmesini engeller. Mahkeme alacaklının birleşen şikayet dosyası yönünden şikayetinin kabulüne, borçlunun şikayetinin ise reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi isabetsizdir.
@@ -87,6 +97,8 @@ Somut olayda, borçlular, alacaklıya borcun bulunmadığı ve takip ekindeki be
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2015/5977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/151309000)
 
 Davacı üçüncü kişi vekili, ..... İcra Müdürlüğü’nün 2012-18468 Esas sayılı takip dosyasında yazılan talimat uyarınca ..... Müdürlüğü'nün 2013/203 talimat sayılı dosyasında yapılan 29.03.2013 günlü hacze konu hayvanların üçüncü kişiye ait olduğunu, uygun yeri olmadığından kayınvalidesi olan borçlunun avlusunda hayvanlarına baktığını, İlçe Tarım Müdürlüğü kayıtlarına göre de hayvanların üçüncü kişiye ait olduğunu belirterek istihkak iddialarının kabulü ile hacizlerin kaldırılmasına karar verilmesini istemiştir.
 
@@ -104,6 +116,8 @@ Davacı üçüncü kişi vekilinin yukarıda (1) numaralı bentte açıklanan ne
 
 ## Yargıtay 21. HD 2015/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149739200)
+
 Mahkemece davacının maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne karar verilmiş ve bu karar süresinde davalı vekilince temyiz edilmiştir.
 
 …
@@ -115,6 +129,8 @@ Maddi tazminata karşılık kabul edilen 7.500,00-TL’lık ödemenin borcu sonl
 SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 12. HD 2006/20359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65339200)
 
 İİK'nun 68/son maddesinde "itirazın muvakkaten kaldırılması talebinin kabulü halinde borçlu, bu talebin reddi halinde ise alacaklı diğer tarafın talebi üzerine %40'tan aşağı olmamak üzere tazminata mahkum edilir. Borçlu, borçtan kurtulma, menfi tespit veya istirdat davası açarsa yahut alacaklı genel mahkemede dava açarsa hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur..." düzenlemesi yeralmaktadır. Somut olayda, borçlu sulh hukuk mahkemesinde alacağın tahsili ve tazminatın kaldırılmasına ilişkin dava açmış olduğundan tazminatın tahsiline ilişkin takibin ertelenmesine karar vermek gerekirken işlemden kaldırılması yönünde karar verilmesi isabetsiz ve hükmün bu nedenle bozulası gerekir ise de, yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
 
@@ -156,6 +172,8 @@ altına almak istemesi olduğunu, aksi halde kambiyo vasfına duyulan güvenin b
 
 ## Sakarya BAM 5. HD 2026/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207044400)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -181,6 +199,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul ..... Asliye Ticar
 
 ## Sakarya BAM 7. HD 2026/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202311100)
+
 Davalı vekili cevap dilekçesinde özetle; davacının takibe dayanak olarak sunduğu faturalara konu hizmetin sadece müvekkili şirket tarafından alınmadığını, ancak taraflar arasında sağlanan anlaşma uyarınca faturaların müvekkili şirket adına düzenlendiğini, müvekkili şirket ile UzersGrup isimli ... ve ...'in yetkilisi olduğu firmanın birlikte hizmet aldıklarını ve taşımacılık ile ilgili ödemelerin UzersGrup isimli firma tarafından yapılacağının kararlaştırıldığını, davacı ile UzersGrup firması'nın iletişime geçtiğini ve hizmetin detayları, hizmet bedeli, ödeme tarihi ve benzeri tüm konuların davacı ile UzersGrup firması arasında görüşüldüğünü, ancak devam eden süreçte UzersGrup firmasının faaliyetlerine son vererek ortadan kaybolduğunu, davacının da esasen hizmet bedelini ödemesi gereken tarafın UzersGrup firması olduğunu bilmesine rağmen, firmaya ulaşamadığından fatura borcunu müvekkili şirketten tahsil etmek istediğini, bu sebeple de öncelikle müvekkili şirkete icra takibi başlattığını, takibe taraflarınca itiraz edildiğini, davacının dilekçesinde sanki borcun muhatabının müvekkili gibi anlatıldığını, davacıdan alınan taşımacılık hizmetleri ile ilgili tüm sorumluluğun UzersGrup
 firmasına ait olacağının taraflarca kararlaştırıldığını, bu sebeple davacının sırf UzersGrup firmasından borcu tahsil edemediği için borcu müvekkili şirketten tahsil etmeye çalışmasının kötü niyetli ve haksız olup davanın reddine karar verilmesi gerektiğini, davacı tarafın verdiği hizmetin takibi ile ilgili sorumluluğun da UzersGrup firmasına ait olduğu için müvekkili şirketin hizmetin gereği gibi tamamlanıp tamamlanmadığının takip etmesinin dahi mümkün olmadığını, bu bakımdan da tamamen müvekkilinin kontrolü dışında verilen hizmetle ilgili, sırf UzersGrup firması borcunu ödemediğinden tüm sorumluluğun müvekkiline yüklenmesinin hakkaniyete aykırı olduğunu, davanın reddini talep etmiştir.
 
@@ -198,6 +218,8 @@ Bu davada, ispat yükü kural olarak davayı açan alacaklıda olup, alacaklı a
 
 ## İstanbul BAM 17. HD 2026/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190573400)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafça iddia edildiği biçimde taraflar arasındaki sözleşmenin 2018 tarihli olmadığını, davalı şirket yetkilisi ...'ın öncesinde şahıs şirketi olup, sonrasında davalı şirket olarak bir tüzelkişiliğe sahip olduğunu, Halka arz ve Danışmanlık sözleşmesinin taraflarca ilk olarak 04.02.2014 tarihinde davalı şirket yetkilisi ... ile imzalandığını, sonrasında şahıs şirketi yerine ticaret şirketi olan davalı şirket ile tarafların ayrıca bir halka arz sözleşmesi imzaladığını, davacının iddialarının aksine taraflar arasında halka arz ve danışmanlık işlemlerinin 04.02.2014 tarihinde anılan sözleşmenin imzalandığı tarihte başladığını, sözleşmenin imzalandığı günden itibaren bilfiil 4 sene boyunca davacı şirketin halka arzının tamamlanması için işlemleri tamamlayan davalı şirket yetkilisinin nihayetinde şirket hisselerinin tam halka arz edileceği safhada davacıların halka arz işlemlerinden haksız olarak vazgeçtiklerini, davacıların halka arz işlemlerinin davalı şirket ve yetkilisi tarafından eksiksiz ve tam olarak yerine getirildiğini bildikleri halde borçtan kurtulmak için iş bu davayı açtıklarını, halka arz işlemlerini eksiksiz tamamlayan ancak
 hiç bir sebep yokken kendi istekleri ile işlemi geri çeken davacıların halka arz işleminin tamamlanması halinde ödeyecekleri bedel karşılığında davalı müvekkiline ihtilaf konusu senedin verildiğini, senedi vadesinde ödemeyen bir borçlunun anılan faturaya da itiraz edeceğinin tartışmasız olduğunu, 19.09.2017 tarihinde davacı şirketin .... ... ....A.Ş ile Halka Arza Aracılık ve Yüklenim Sözleşmesi imzalandığını, bu kurum tarafından yapılan hisse birim fiyatının tespitine ilişkin çalışma neticesinde çıkan rakamın iskonto edilmiş hali ile 1.84 TL olduğunu, SPK tarafından da bu birim fiyatın uygun görüldüğünü, şirketin 17.000.000 lot hissesinin 1.84 fiyattan satılması ile oluşan tutarın 31 milydn 280 bin TL olduğunu, davacı ile daalı arasında imzalanan sözleşmenin ücrete ilişkin maddesi gereğince de bu rakam üzerinden % 11 + KDV anlaşma sağlandığını, müvekkili şirketin alması gereken bedelin 4.060.144 TL olduğunu, senetteki imzalar incelendiğinde ortada sahte bir belge olmadığı gibi senet üzerindeki imzaların da senedi bizatihi müvekkiline veren davacı taraflara ait olacağının görüleceğini beyan ederek davanın reddine karar verilmesini talep etmiştir.
 
@@ -210,6 +232,8 @@ kapsamda başvurunuz işlemden kaldırılmıştır” yönündeki ifadeden davac
 Bakırköy 7. Asliye Ticaret Mahkemesinin 2018/555 Esas, 2022/53 Karar sayılı ve 20/01/2022 tarihli kararının 6100 sayılı HMK'nun 353/1-a.6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2026/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191727900)
 
 …
 

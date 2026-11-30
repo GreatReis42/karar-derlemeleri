@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740820500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İstanbul 12. Asliye Ticaret Mahkemesi'nin 2021/218 Esas sayılı dosyasının davacısının ...
 
 …
@@ -38,6 +40,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen dosyada davalılar�
 
 ## İstanbul BAM 44. HD 2022/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739573200)
+
 Asliye Ticaret Mahkemesi 2014/1946 E. sayılı dosyası uygulandığı ve iki borçlu yönünden bu miktarlar düşürülmüş olduğundan, huzurdaki davanın vereceği kararın bir etki ortaya çıkarmayacağı ve uygulanmayacağı, çünkü kesin hüküm verildiği, kararın uygulandığı, 5- Davacının, dava konusu aynı olmak kaydıyla aynı davayı daha önce ikame etmiş olup; bu dava sonucunda verilecek kararın diğer mahkemede karara çıkmış ve kesinleşmiş mahkeme kararı ile aynı nitelikte olacağından, sırf tarafların farklı olması bunun kesin hüküm niteliğini etkilemeyeceği, Mahkemenin bu sebeple vermiş olduğu kararın hatalı olduğu, İcra müdürlüğü tarafından İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2014/1946 Esas sayılı ilamının geç uygulanması sebebi ile huzurdaki dava ikame edilmiş olup; Malatya icra müdürlüğü ... Esas sayılı dosyasında kapak hesabı incelendiğinde görüleceği üzere bu miktar (30.000 + 9000 Çek tazminatı) düşürülmüş olup;
 Davacının da taraf olduğu bu icra dosyasında huzurdaki mahkemede verilecek kararın bir etkisi olmayacağı, tüm bu açıklamalara göre HMK'nın, emredici hüküm olarak düzenlediği her davada olması gereken ve ivedilikle incelenen dava şartları somut olayda olmadığından, mahkemece verilen hatalı ara kararın iptal edilerek; davanın kesin hüküm sebebiyle usulden reddi talep olunduğu belirtilerek,Mahkemenin 14.02.2018 tarih ve 1 nolu celsede 5 nolu bentte vermiş odluğu kesin hüküm itirazımızın reddine ilişkin kararının kaldırılarak davanın kesin hüküm sebebiyle usulden reddine karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, İİK'nın 72. maddesi gereğince açılan menfi tespit davasıdır. Davacı vekili, davacı ile davalı arasında bir kısım ticari münasebetler olduğunu, bunun sonucunda davacının keşidecisi olduğu ...
 Bankası Çat şubesi, 15/12/2014 keşide tarihli 90.000,00 TL tutarlı çekin davalı tarafa teslim edildiği, ancak iş bu çekin keşide tarihinde ödenemediği, bunun üzerine davalının Malatya ...
@@ -47,6 +51,8 @@ Bankası Çat şubesi, 15/12/2014 keşide tarihli 90.000,00 TL tutarlı çekin d
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 10/04/2018 tarih, 2017/884 E., 2018/373 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738037600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davaya konu edilen çekin de içinde bulunduğu birtakım çeklerin davacı şirketin eski çalışanlarından olan ... tarafından çalınarak, davacının bilgisi dışında 3. kişilere verildiği davacı tarafından bildirildiğinden, davacının kendi çalışanın sorumluluğunu yüklenmek zorunda olduğu gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -85,6 +91,8 @@ Somut olayda; davacının 30/06/2018 tarih, ... Fatura No'lu, 48.075,70 TL bedel
 
 ## İstanbul BAM 3. HD 2022/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724520700)
+
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Asıl dava menfi tespit ve istirdat, birleşen dava menfi tespit talebine ilişkin olup İİK 72 maddesine dayalıdır. Dosya içeriğine göre; Davacının söz konusu mahalli 22/12/2009 tarihli kira sözleşmesi ile kiraladığı ve tesisatı kullanmaya başladığı, bilahare taraflar arasında 4117164 nolu abonelik sözleşmesinin imzalandığı, 17/02/2010 tarihinde tesisatta ... Marka ... seri nolu .. endeksli kombi sayaç ile birlikte elektrik tesisatını mevzuata uygun bir şekilde kullanmaya başladığı ve 01/02/2015 ile 15/04/2015 tarihleri arasında iş yerini tahliye ederek Düzce İline taşındığı, Davacı ... firmasının İstanbul'da bulunduğu sırada ... nolu tesisattan enerji tükettiği, davacının ... nolu tesisatın ölçü çıkışına dava dışı abonenin kullanımındaki ... nolu tesisatın bağlanarak devreye alındığı açıktır.
 Bu dönemde ... nolu sayacın ölç- tüğü ve başka bir aboneye ait tüketimin de davacı firmaya ait ... nolu sayaçtan geçtiği ve davacının tüketimiymiş gibi faturalandırıldığı , hem davacıdan hem de dava dışı ... nolu aboneden mükerrer olarak tahsil edildiği anlaşılmış olup bu işlem tümden mevzuata aykırıdır. Bu arada davalı tarafça davalının sayacındaki arıza nedeniyle ilave tahakkuk yapılmış, dava dışı abonenin borcu nedeniyle davacıya iadesi gereken miktarın mahsubundan sonra dava konusu fatura tahakkuk edilmiş, süresinde ödenmemesi üzerine takibe girişilmiştir. 03/02/2020 tarihli bilirkişi ek raporunda , "dağıtım şirketi tarafından tahliye tarihi olan 13/03/2015 tarihi ile 13/03/2014 tarihleri arasındaki 1 yıllık süre için tüketim hesabı yapılarak davacıya 28.324,84 kWh karşılığı tutarın davacıya ödenmesine karar verildiği, davacının sayacındaki arıza nedeniyle ise 65.173 kwh ilave tüketim tahakkuku yapıldığı, 65.173 kWh tüketimden iadesi gereken 28.324,84 kWh tüketimin tenzili sonucu dava konusu 36.
 
@@ -93,6 +101,8 @@ Bu dönemde ... nolu sayacın ölç- tüğü ve başka bir aboneye ait tüketimi
 ile yazılı şekilde hüküm tesisi usul ve yasaya aykırı bulunmuştur. Davacının asıl davaya konusu ettiği istirdat talebi yönünden, dava dışı abonenin tüketimi nedeniyle yapılan ödeme tutarı bilirkişi raporunun ibrazından önce net olarak bilinmediğinden dava belirsiz alacak davası olarak ikame edilmiştir. Kural olarak tahsil talepli belirsiz alacak davasında , dava tarihinde alacağın tamamı için zamanaşımı kesilir. 6098 sayılı TBK'nun 157.maddesi gereğince, dava süresince tarafların yargı- lamaya ilişkin her işleminden veya hakimin her kararından sonra zaman aşımı yeniden işlemeye başlar. Eldeki davada ;alacağın miktar ve değerini tespit eden bilirkişi raporunun tebliğinin hemen sonrasında ibraz edilen dilekçe ile talep artırılmış olup zamanaşımı def' i yerinde görülmemiştir. Kabule göre ;davacı dava dilekçesinde ve ıslah dilekçesinde dava konusu alacağına 13/03/2015 tarihinden itibaren yasal faiz işletilmesini istemiş, mahkeme gerekçesinde faiz talebi yönünden olumlu veya olumsuz bir değerlendirme yapılmamış olmakla bu durum HMK 26. ve 297/2 md 'ne aykırı bulunmuştur. Açıklanan nedenlerle, tarafların istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 15. HD 2022/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726372800)
 
 Asliye Ticaret Mahkemesinin 2019/836 Esas sayılı dosyası ile sözleşme konusu işin gereği gibi yapılmamasından oluşan zararların tahsili ve sözleşmenin feshi istemli olarak dava açıldığı belirtilmiş olup, mahkeme dosyası ile tespiti istenilen hususların anılan dosyada yapılacak yargılamada da tespit edileceği; HMK'nun 106/2 maddesinde tespit davası açanın kanunlarda belirtilen istisnai durumlar dışında bu davayı açmakta hukuken korunmaya değer güncel bir yararı bulunması gerektiğinin belirlendiği ve hukuki yarar HMK'nun 114/h maddesinde dava şartlarından olduğu düzenlenmiş olup davacının tahsil talebi de bulunmadığından HMK 106/2 ve HMK 114/h maddesi gereğince eda davası açılabilecek hallerde tespit davası açılmasında hukuki yararının bulunmadığı, ayrıca İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile davacı aleyhine takip başlatıldığı, davacının itirazı üzerine İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2020/670 Esas sayılı dosyası ile itirazın iptali davasının açıldığı ve itirazın iptali yargılaması yargılaması devam ederken menfi tespit davası açıldığı, davacının diğer tespit istemlerinin ise İstanbul Anadolu 11.
 Asliye Ticaret Mahkemesinin 2019/836 Esas sayılı dosyası ile görülmekte olan dosya ile tespit edileceği gerekçesi ile davanın hukuki yarar dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir. Davacı vekili istinaf dilekçesi ile; taraflar arasında derdest olan İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2020/670 E ve yine İstanbul Anadolu 11.
@@ -105,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 44. HD 2022/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721989900)
+
 A.Ş. arasında Faktoring Sözleşmesi akdedildiği, davaya konu çeklerin davalı ... A.Ş. tarafından davalı ...'e verildiği, çekler karşılığında faktoring şirketine ibraz edilen faturaların, davacı şirketin ve davalı ... A.Ş. nin ticari defterlerinde kayıtlı olduğu, şirketlerin cari hesap ilişkisi çerçevesinde ön avans ödemeli çalıştığı, ilgili fatura ödemelerinin cari hesap ilişkisi çerçevesinde öncesinde verilen çeklerle ödendiği, davaya konu çeklere karşılık mal teslimi yapılmadığı ve çeklerin karşılıksız kaldığı anlaşıldığından davacının dava konusu çeklerden dolayı davalılara borçlu olmadığının tespitine Davalı ... A.Ş. vekili müvekkilinin iyi niyetli 3. kişi konumunda olduğu, 6361 sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunun 9/3 maddesi ve TTK nın 687/1 maddeleri gereğince kötü niyetli olma durumu dışında müvekkiline karşı şahsi defilerin ileri sürülemeyeceğini iddia etmiş ise de;
 Yargıtay'ın yerleşik içtihatlarına göre faktoring işleminin tarafları olan müşteri, faktoring şirketi ve borçlu arasındaki ilişkiler açısından 6361 sayılı kanunun 9/2 maddesi ve buna bağlı olarak TBK. nın 188/1 maddelerinin uygulanması gerektiği, 6361 Sayılı Kanunun 9/2. maddesi hükmünden hareketle faktoring sözleşmelerinde de alacağın temliki hükümleri uygulanacağından, gerek 6102 Sayılı Türk Ticaret Kanunu'nun 687/2. maddesi, gerekse 6361 sayılı Kanunun 9/2. maddesi karşısında faktoring işleminin taraflarından olan kambiyo borçluları hakkında alacağın temliki hükümlerinin uygulanacağı, aynı Kanunun 9/3 maddesi hükmünün ise faktoring işleminin tarafı olmayan ve ciro silsilesinde yer alan diğer kambiyo borçluları bakımından uygulanabileceği, davada taraflar faktoring ilişkisi içinde bulunmakla, 9/3. maddesinin olayda uygulanma yerinin bulunmadığı ve TBK'nun 188/1. maddesine göre; "Borçlu devri öğrendiği sırada devredene karşı sahip olduğu savunmaları devralana karşı ileri sürebilir" hükmü karşısında davalı ... A.Ş.'nin savunmasına itibar edilemeyeceğinden, her iki davalı açısından davanın kabulüne'' karar verilmiştir. Davalı ... A.Ş vekili istinaf dilekçesi ile;
 
@@ -113,6 +125,8 @@ Yargıtay'ın yerleşik içtihatlarına göre faktoring işleminin tarafları ol
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... A.Ş. yönünden istinaf incelemesi yapılmasına YER OLMADIĞINA, 2- Davalı ... A.Ş. vekilinin istinaf isteminin kısmen KABULÜ ile, 3- İstanbul 9. Asliye Ticaret Mahkemesi'nin 28/12/2020 tarih ve 2019/400 E. 2020/890 K. Sayılı Kararının, 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 7. HD 2021/2740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706869900)
 
 Dava, genel kredi sözleşmesinin teminatını teşkil etmek üzere tesis edilen ipoteğin hukuken geçersiz kurulduğu ve yolsuz tescil olması nedeniyle ipotekten dolayı borçlu olmadığının tespiti (menfi tespit), ipoteğin fekki istemine ilişkindir.
 
@@ -123,6 +137,8 @@ Zira taraflar arasındaki temel uyuşmazlık genel kredi sözleşmesinin teminat
 
 ## İstanbul BAM 3. HD 2021/2259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679671600)
+
 Dava su kullanım faturasından kaynaklı menfi tespit ve istirdat talebine ilişkindir.
 
 …
@@ -131,6 +147,8 @@ Maddenin uygulanması gerekirken, işbu madde atlanarak yönetmeliğe aykırı o
 gönderilerek çıkacak sonuca göre sayaç çalışmıyorsa kıyas faturası çıkarılması gerekirken, salt sayaç firması servis personeli vasıtası ile hiçbir kalibrasyon muayenesine tabi tutmaksızın, üstelik tek parça halinde olmasına rağmen birbirini doğrulayan bağımsız biri mekanik diğeri elektronik olmak üzere iki adet sayacın birden hatalı olduğu şüphesi ile usûl ve yönetmeliğe aykırı olarak tahakkuk ettirildiğinin belirlendiği, ihtirazı kayıt ile davacı abone tarafından ödenmiş bulunan 83.125,00 TL' nin iadesi edilmesi gerektiği gerekçesiyle;"Davacının davasının kabulü ile 13/11/2014 tarihli 1868827730 fatura numaralı 83.125,00 TL bedelli faturadan dolayı davacının davalıya borçlu olmadığının tespiti ile 83.125,00 TL' nin 28/11/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine" karar vermiştir.
 
 ## Sakarya BAM 7. HD 2021/2051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705459800)
 
 Davalı vekili cevap dilekçesinde özetle; davacı iddialarının mesnetsiz olduğunu ve kabul etmediklerini, davacının 27.10.2016 tarihli 25.000,00 TL bedelli, 30.12.2016 tarihli 30.000,00 TL bedelli, 30.03.2017 tarihli 25.000,00 TL bedelli, 30.04.2017 tarihli 25.000,00 TL bedelli 4 adet çeki davalı lehine düzenleyerek teslim ettiğini, bahse konu çeklerin bankaya ibraz edildiğini ancak karşılıksız çıktığını, bu durumdan dolayı alacağın tahsiline yönelik olarak 4 adet ayrı ayrı olmak üzere icra dosyası ile takip başlatıldığını, icra takipleri ile alacağın tahsiline yönelik kayda değer hiçbir sonuç elde edilemediğini, alacağın tahsili amacıyla bu aşamaya kadar bir sonuç elde edilemediğinden icra takiplerinin huzurdaki davanın devamı aşamasında devam etmesinin davacı açısından telafisi imkânsız bir sonuç doğurmayacağının ortada olduğu, bu nedenle davacı tedbir talebinin reddini talep ettiklerini, mahkememizce tedbir talebinin uygun görülmesi durumunda ise huzurdaki davada davacının haksız çıkması durumunda alacağa kavuşmanın uzun bir zaman alacağı dikkate alınarak icra dosyaları nezdindeki alacakların fer'ileriyle birlikte %115 oranından teminatın mahkemeye depo edilmesini, dava
 dilekçesine ek yapılan proforma faturanın davalı tarafından düzenlenmediğini, proforma fatura içeriğindeki davalı şirket kaşesi üzerindeki imzanın davalı şirket yetkilisine ait olmadığını, proforma faturanın kime hangi amaçla düzenlendiğinin de belge içeriğinden anlaşılamadığını, proforma fatura üzerindeki müşteri vergi numarası ile takibe konu edilen çekler üzerindeki davacının vergi numarasının uyuşmadığını, kaldı ki bahse konu proforma faturanın taraflar arasında hukuken borç ilişkisi doğurabilecek satım sözleşmesi niteliğinde bir belge de olmadığını, dava dilekçesine ek yapılan, ödemelerin nasıl yapılacağını ve davalı şirket yetkilisinin imzasını taşıdığı iddia edilen doküman içeriğinde, davalı şirket kaşesinin bulunmadığını, hangi maksatla ve ne için düzenlendiğinin içeriğinden anlaşılmadığını, şahıslar arasından düzenlenen bu dokümana dayalı olarak müvekkil şirkete karşı hak iddiasında bulunulmasının kabul edilemeyeceğini, kaldı ki bu dokümanın içeriği incelendiğinde dokumanın üzerinde tahrifat yapıldığını, bazı sayı ve rakamların sonradan değiştirildiğinin çıplak gözle anlaşıldığını, her ne kadar ödeme planının oluşturulduğu ve bu ödeme planına göre müvekkile sıralı çek

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187663700)
+
 Dava ticari satım nedeniyle taraflar arasında oluşan ticari ilişki çerçevesinde ödeme amacıyla verilen bono sebebiyle davacının davalıya borçlu olmadığına dair menfi tesbit davasıdır.
 
 …
@@ -36,6 +38,8 @@ Maddesinde, davanın alacaklı lehine neticelenmesi halinde ihtiyati tedbir kara
 
 ## İstanbul BAM 44. HD 2025/1832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185986400)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın ticari davalarda dava şartı olan arabuluculuk müessesine başvurmadan huzurdaki davayı tesis ettiğini, bu nedenle, dava şartı yerine getirilmediğinden huzurdaki davanın usulden reddi gerektiğini, 19.09.2019 tarihli Ankara BAM kararı doğrultusunda menfi tespit davalarının arabuluculuk kapsamında olduğunu, somut olayda davacı tarafın müvekkili şirkete herhangi bir borcunun olmadığını iddia ettiğini, kabul anlamına gelmemekle birlikte davacı tarafın; herhangi bir borcunun olmadığının tespit edilmesi durumunda İstanbul 18. İcra Müdürlüğünün ...
 
 …
@@ -44,6 +48,8 @@ Davalı vekili cevap dilekçesinde özetle; davacı tarafın ticari davalarda da
 Mevcut raporların bu kapsamda yeterli incelemeye dayalı olduğu, yeniden rapor alınması gerektirir aksi yönde bir delilin bulunmadığı, icra takibine konu bonolardaki avalist imzasının davacının eli ürünü olmadığının kesin olarak tespit edildiği anlaşılmıştır. Buna göre davacının bonolardan dolayı davalıya borçlu olmadığının tespitine karar verilmesinde isabetsizlik görülmemiştir. Dolayısıyla davalı tarafça, davacının farklı imza atma alışkanlığı içerisinde olması nedeni ile kötüniyetli olduğu, davacının kendi ofisinde teslim ettiği senetlere kendi imzaladığını beyan ederek şahsını yanılttığına yönelik aksi yöndeki istinaf sebeplerine itibar edilmesi mümkün olmamıştır. İİK'nın 72/5. maddesi kapsamında takip alacaklısının tazminata mahkum edilebilmesi için borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötüniyetle yapılmış olması şart olup alacaklının icra takibini kötüniyetli olarak başlattığı hususunun, davacı/ borçlu tarafından kanıtlanması gerekmektedir.
 
 ## İstanbul BAM 14. HD 2025/1816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184645000)
 
 Davacı vekili, dava dilekçesinde özetle; ... ... Market San ve Tic A.Ş.’ye ait 6.04.2018 vadeli 17.836,76 TL bedelli ... çek seri nolu ... Eskişehir Şubesine ait çekin, ciro edilerek müvekkili şirket tarafından alındığını, müvekkili şirketin alacağına karşılık almış olduğu ve henüz kendi cirosu ile tedavüle koymadan 20.10.2017 tarihinde meydana gelen hırsızlık olayında davaya konu çek de dahil olmak üzere toplam 70 tane çekin çalındığını, müvekkilinin çalınan çekler ile ilgili olarak şikâyetçi olduğunu, soruşturma dosyasının halen derdest olduğunu, Gaziosmanpaşa Cumhuriyet Başsavcılığında, çeklerin iptali ve ödemeden men edilmesi için 24.10.2017 tarihinde İstanbul 4.
 
@@ -66,6 +72,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## İstanbul BAM 13. HD 2025/1764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181978500)
+
 Davacı vekili dava dilekçesinde özetle; Davalı şirket tarafından davacı aleyhine Bakırköy 7. İcra Müdürlüğü'nün...E. sayılı(Bakırköy 7. İçra Müdürlüğü'nün...
 
 …
@@ -78,6 +86,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## İstanbul BAM 43. HD 2025/1759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184943300)
+
 Bu durumda bono bedeli ile takip konusu alacak arasındaki fark için davacının dava açmakta hukuki yararının bulunmadığı anlaşılmakla davanın 554.087,91 TL yönünden dava şartı yokluğundan usulden reddine, bu miktar yönünden davalı banka lehine maktu vekalet ücretine hükmedilmesine karar vermek gerekmiştir.Hükme esas alınan bilirkişi raporunda, dava dışı şirkete 15.08.2013 tarihli genel kredi sözleşmesine istinaden kredi kullandırıldığı, davalı bankanın takip tarihi itibariyle 409.843,49 TL asıl alacak, 2.996,98 TL işlemiş avans faizi ve 1.229,53 TL komisyon olmak üzere toplam 414.070 TL alacaklı olduğu belirtilmiştir. Bu durumda takip tutarı ile kredi nedeniyle istenebilecek gerçek tutar arasındaki fark yönünden davacının davalıya borçlu olmadığı anlaşılmakla icra takibine konu edilen alacak yönünden davanın kısmen kabulü ile davacının İstanbul 26.
 İcra Müdürlüğü'nün ... esas sayılı takip dosyasında davalıya 31.560,84 TL asıl alacak, 186,57 TL işlemiş faiz ve 94,68 TL komisyon bedeli olmak üzere toplam 31.842,09 TL borçlu olmadığının tespitine; bu miktar üzerinden takip yapılması haksız ise de davalı bankanın davacı aleyhine takip başlatılmasında kötüniyetli olduğu ispatlanmadığından davacının İİK'nın 72/5. Maddesine göre yasal koşulları oluşmayan kötüniyet tazminatı talebinin reddine, İİK 72/3 gereği icra takibinin durdurulmasına yönelik tedbir kararı alınmadığı gözetildiğinde reddedilen miktar üzerinden İİK 72/4 Maddesi gereği davalı yararına tazminata hükmedilmesine yer olmadığına karar vermek gerekmiştir. Yargıtay bozma kararı kapsamında yapılan yargılama sonunda, dosyada mevcut deliller, Yargıtay bozma ilamı ve tüm dosya mündericatı değerlendirildiğinde; davanın 554.087,91 TL'lik kısmı yönünden hukuki yarar dava şartı yokluğu nedeniyle usulden reddine, davanın 445.912,09 TL'lik kısmı yönünden davanın kısmen kabulü ile davacının İstanbul 26.
 İcra Müdürlüğü'nün ... esas sayılı takip dosyasında davalıya 31.560,84 TL asıl alacak, 186,57 TL işlemiş faiz ve 94,68 TL komisyon bedeli olmak üzere toplam 31.842,09 TL borçlu olmadığının tespitine, fazlaya ilişkin talebinin reddine karar vermek gerekmiş aşağıdaki şekilde hüküm tesis edilmiştir …
@@ -87,6 +97,8 @@ Bu durumda bono bedeli ile takip konusu alacak arasındaki fark için davacını
 TL işlemiş faiz ve 94,68 TL komisyon bedeli olmak üzere toplam 31.842,09 TL borçlu olmadığının tespitine, fazlaya ilişkin talebin REDDİNE,3- Davacının yasal koşulları oluşmayan kötüniyet tazminatı talebinin reddine, 4-Karar tarihinde yürürlükte bulunan Harçlar Tarifesi gereğince hesap olunan 2.175,14 TL nispi karar ve ilam harcının davanın başında yatırılan 17.077,50 TL harçtan mahsubu ile arta kalan 14.902,36 TL harcın karar kesinleştiğinde ve talep halinde davacıya iadesine, 5-Davacı kendisini bir vekil ile temsil ettirdiğinden davanın kabulüne karar verilen kısmı yönünden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 31.842,09 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, 6-Davalı banka kendisini bir vekil ile temsil ettirdiğinden davanın usulden reddine karar verilen kısmı yönünden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 45.000 TL maktu vekalet ücretinin davacıdan alınarak davalı bankaya verilmesine, 7-Davalı banka kendisini bir vekil ile temsil ettirdiğinden davanın esastan reddine karar verilen kısmı yönünden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 66.251 …
 
 ## İstanbul BAM 43. HD 2025/1703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191649300)
 
 Davalılar vekili cevap dilekçesinden özetle; davaya konu İstanbul 9. İcra Müdürlüğü'nün ...
 
@@ -108,6 +120,8 @@ Taraf vekillerinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ay
 
 ## İstanbul BAM 44. HD 2025/1698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185751900)
+
 HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;Dava İİK'nın 72/1. maddesi uyarınca icra takibinden sonra açılan menfi tespit istemine ilişkindir. Davacı vekili, davalı tarafından müvekkili aleyhine Bakırköy 10. İcra Dairesi’nin... Esas sayılı dosyası üzerinden 33.004,92 TL tutarında alacağın tahsili amacıyla icra takibi başlatıldığını, ancak müvekkilinin davalıya hiçbir borcu bulunmadığını, takip dayanağı senedin arkasına müvekkilinin adı ve soyadı yazılarak imza atılmış olsa da senetteki ciro ve altındaki imzanın müvekkiline ait olmadığını beyanla, davacının bu senet nedeniyle davalıya borçlu bulunmadığının tespitine, takibin iptaline ve davalının yüzde yirmiden az olmamak üzere kötü niyet tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.Menfi tespit davasında borçlu borcun varlığını inkar ediyorsa, kural olarak, hukukî ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve alacaklı hukukî ilişkinin ( borcun ) varlığını kanıtlamak durumundadır.
 Senetteki imzanın borçluya ait olduğunun ispat külfeti senet elinde olup, takibe başlayan ve imzanın borçluya ait olduğunu iddia eden alacaklıya aittir. (HGK 26/04/2006 tarih, 2006/12-259 E., 2006/231 K. sayılı kararı). Bakırköy 10. İcra Dairesi’nin... Esas sayılı dosyasında, davalı tarafından davacı aleyhine 27.000,00 TL asıl alacak ve ferileri olmak üzere toplam 33.004,92 TL alacağın tahsili için kambiyo senetlerine özgü takibe geçildiği, takip dayanağı senedin 27.000,00 TL bedelli 15/12/2018 Tanzim Tarihli,31/03/2019 Vade Tarihli Senet olduğu , senedin davacı lehine düzenlendiği, keşidecisinin dava dışı ... olduğu, arka yüzünde davacı tarafından ciro edilmiş olduğu görülmektedir.
 ATK'nun 21.03.2023 tarihli raporunda: '' İnceleme konusu bonoda arka yüzde 1. ciro isim yazısı ve imza ile ...'ün mukayese yazı ve imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından söz konusu yazı ve imzanın mevcut mukayese yazı ve imzalarına kıyasla ...'ün eli ürünü olmadığı'' bildirilmiştir.Somut olayda, dava takip konusu senetteki lehtara atfen atılmış birinci ciro imzasının sahteliği iddiasına dayalı olarak açılmış mahkemece imza incelemesi yaptırılmıştır. Bakırköy CBS 2020 / 80477 sor.sayılı dosyada alınan 02.07.2021 tarihli grafolog bilirkişi raporunda da 1. Ciro imzasının mevcut mukayese imzalarına kıyasla davacıya ait olmadığının belirtildiği, bu rapora istinaden davalı hakkında resmi belgede sahtecilik suçundan iddianame düzenlendiği ve Bakırköy 3. ACM 2021/436 E sayılı dosyasına kaydedildiği, aynı raporun son paragrafında ise 1.
@@ -118,6 +132,8 @@ Ciro imzasının basit tersimli olduğu belirtilerek teknik olarak kesin tespit 
 Usûl ve yasaya uygun Bakırköy 3. Asliye Ticaret Mahkemesi'nin 29/05/2023 tarih ve 2020/530 E., 2023/516 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181792900)
 
 16 adet bonodan biri olan davaya konu düzenleme tarihi 15/10/2020, vade tarihi 31/05/2021, …3148 nolu 1.000.000-TL bedelli bono için eldeki davanın açılmasından sonra 15/06/2021 tarihinde, davalı ... tarafından keşideci ... ... Ltd. Şti., ciranta ...'ye ve lehtar davacıya karşı İstanbul 8. İcra Dairesi'nin... esas sayılı dosyasıyla kambiyo senetlerine dayalı takip başlatılmıştır. Davacı lehdarın cirosundan sonra ..., davalı ...'nin cirosu bulunmakta olup, hamil ...'un cirosu iptal edilmiştir. İcra takip dosyasında ...'nin bonoyu ...'ye temlik ettiğine dair 25/01/2021 tarihli sözleşme sunulmuştur.İstanbul 20. ATM’nin 2021/71 esas ve 2021/719 karar sayılı dosyasında, davalılar ... ve ... Gıda … Ltd. Şti.'ye karşı açılan davada aynı olayda kaybolan senetlerden 31/12/2020 vade tarihli 1.000.000-TL bedelli bonoya ilişkin menfi tespit ve istirdat davasının kabulüne karar verildiği; davalı hamilin istinaf başvurusunun İstanbul BAM 16.
 HD’nin 2022/247esas, 2023/1619 karar sayılı ve 03/11/2023 tarihli ilamıyla bononun nama yazılı olduğu,ancak alacağın temlikiyle devredilebileceği alacağın temlikinin ispatlanamadığı, takip alacaklısının yetkili hamil olmadığı gerekçesiyle kabulü gerektiği gerekçesiyle, kararın gerekçesi nedeniyle kaldırılarak, davacının bono nedeniyle borçlu olmadığına ve bononun istirdadına karar verilmiş; karar, Yargıtay 11. HD’nin 2024/1948 esas ve 2025/320 karar sayılı ilamıyla onanmıştır.TTK'nın 778. maddesi atfıyla bonolar hakkında da uygulanan aynı Kanunun 681/2. maddesinde "Düzenleyen, poliçeye emre yazılı değildir ibaresini veya aynı anlamı ifade eden bir kaydı koymuşsa, poliçe ancak alacağın temliki yoluyla devrolunabilir ve bu devir alacağın temlikinin hukuki sonuçlarını doğurur" hükmü yer almaktadır.Senette mündemiç hakkın sahibi olabilmek için, senedin mülkiyetini karşı tarafa geçiren işlemin yanında, ayrıca bir de temlik muamelesinin yapılması, nama yazılı senetlerde şarttır. Somut davada senedin davacı ... ... AŞ namına düzenlendiği, davacının cirosundan sonra davalı ... cirosunu takiben davalı ... cirosu bulunmaktadır.
@@ -131,6 +147,8 @@ Birleşen davada davacı ...'ın keşideciye noterden gönderdiği 02/06/2021 ta
 Asıl davada ve birleşen davada davacılar vekillerinin istinaf başvurularının kabulüne; İstanbul 11. Asliye Ticaret Mahkemesi'nin 07/04/2022 Tarih 2021/386 Esas 2022/356 Karar sayılı kararının HMK'nın 353(1)b-2 maddesi gereği KALDIRILMASINA; "1-Asıl davada davanın ... ... Ltd. Şti. ve ... ... Ltd. Şti bakımından kabulüne; 15/10/2020 düzenleme ve 31/05/2021 vade tarihli …
 
 ## İstanbul BAM 44. HD 2025/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185764600)
 
 Davalı ... vekili cevap dilekçesinde; davacı tarafından keşide edilen ve davalının elinde bulunan senetlerin İstanbul 27. İcra Müdürlüğü'nün ...
 

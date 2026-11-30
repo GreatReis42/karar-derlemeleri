@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199617200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... A.Ş.'nin davalı borçlulardan olan 445.621,00 TL alacağını takibe dayanak Beyoğlu 48. Noterliğinin 117762 yevmiye numaralı temlik sözleşmesiyle temlik aldığını, temlik sözleşmesi gereğimce önce ipoteğin para çevrilmesi için takip başlatıldığını, Ankara 4.
 
 …
@@ -34,6 +36,8 @@ Somut olayda, davacı tarafından 2015/18866 Esas sayılı ipoteğin paraya çev
 İcra Müdürlüğünün 2018/21 Esas sayılı dosyasında ilamsız icra takibi başlatılmasında hukuki yarar bulunmadığından davanın usulden reddine karar verilmesi gerekirken ilk derece mahkemesince yazılı şekilde hüküm kurulması usul ve yasaya aykırı olduğundan davalılar vekilinin istinaf itirazları yerinde görülmüştür.
 
 ## İstanbul BAM 43. HD 2025/1859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187948500)
 
 Davalılar vekili cevap dilekçesinde özetle; kefalet sözleşmesi kaynaklı sorumluluklarının 10 yıllık hak düşürücü sürenin sona ermiş olması nedeniyle söz konusu olmadığını, borcun sebebinin takip talebinde açıkça gösterilmediğini, icra dairesine sunulmayan takip dayanağı bir belgeye dayanmanın mümkün olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -59,10 +63,14 @@ Dava konusu bonoların davalı tarafça konu edildiği takip dosyası, davacın�
 
 ## İstanbul BAM 15. HD 2025/1426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185075100)
+
 Esas sayılı dosyası ile kaydı yapılarak, davalı yana tekrar ödeme emri gönderildiğini, davalı tarafça bir hesap yapılarak asıl alacak ve bir kısım faiz toplamının icra takip dosyana ödendiği, davacı yanın, ödenen bu bedelin eksik olduğu ve kalan kısım için davalıya muhtıra gönderilmesi talebinin İcra Müdürlüğü tarafından kabul edilmeyince; davacı yan tarafından; İstanbul 1. İcra Hukuk Mahkemesinin 2014/1506 Esas, 2015/270 Karar sayılı dosyası ile şikayet dosyası açıldığı, dosya çeşitli aşamalardan geçtikten sonra sonuçta; Yargıtay 12. Hukuk Dairesi tarafından dava konusu hakkında itirazın iptali davası açılması gerektiğini belirttiğinden; davanın İcra Hukuk Mahkemesi tarafından reddedildiği, ancak bu arada itirazın iptali davası açma süresinin geçtiği için davacı yanın halen açık durumda olan İstanbul 11. İcra Müdürlüğünün ... Esas sayılı takipten; fazlaya ilişkin haklar saklı tutarak 14.04.2017 tarihinde vazgeçtiği ve akabinde bakiye alacak için davaya konu, İstanbul 25. İcra Müdürlüğünün ... Esas sayılı takibi başlattığı, bu takipte borcun sebebi olarak; “İstanbul 11. İcra Müdürlüğü’nün ...
 Esas sayılı dosyasında yanlış hesaplama neticesinde bakiye kalan alacak” olarak gösterildiği görülmüştür. Davacı yan İstanbul 11.
 
 ## İstanbul BAM 45. HD 2025/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134849300)
 
 İİK'nın 156/son fıkrası uyarınca, iflas ödeme emrine itiraz edilsin edilmesin, ödeme emrinin tebliğ tarihinden itibaren bir senelik hak düşürücü süre içerisinde iflasın istenmesi gerekmektedir. Somut olayda, iflaslı takibe ilişkin ödeme emri borçluya 01/06/2024 tarihinde tebliğ edilmiş, dava ise 13/06/2024 tarihinde bir yıllık hak düşürücü süre içerisinde açılmıştır. İİK'nın 158/1 ve 166/2 maddesinde belirtilen usule göre ilanların yapılmış olması gerekmektedir. İflas davası 28/11/2024 tarihinde Türkiye Ticaret Sicili Gazetesi'nde ilan edilmiştir. İİK 160. maddesi uyarınca davacı tarafından iflas avansı yatırılmıştır. İİK'nın 158. maddesinde "Alacaklının iflas takibi kesinleştiğinde l66. maddenin ikinci fıkrasındaki usulle ilan edilir. İflas talebinin ilanından itibaren onbeş gün içinde diğer alacaklılar davaya müdahele veya itiraz ederek iflası gerektiren bir hal bulunmadığını ileri sürerek mahkemeden talebin reddini isteyebilirler. Mahkeme, icra dosyasını celbeder ve basit yargılama usulüne göre duruşma yaparak, gerek iflas talebini gerek itiraz ve defileri umumi hükümler dairesinde tetkik ve intac eder.
 Şu kadar ki, borçlu takibe karşı usulü dairesinde itiraz etmemiş veya itiraz ve defileri varit görülmemişse mahkeme yedi gün içinde faiz ve icra masrafları ile birlikte borcunu ifa veya o miktar meblağın mahkeme veznesine depo edilmesini borçluya veya iflas davasında kendisini temsil etmiş olan vekiline, dava vicahda devam ediyorsa duruşmada, aksi takdirde Tebligat Kanunu hükümleri dairesinde yapılacak tebliğ ile emreder. Borçlu imtina ederse ilk oturumda iflasına karar verilir." düzenlemesi ile iflas yoluyla takipte, iflas davasının yargılama usulü belirlenmiştir. İlk Derece Mahkemesince, icra müdürlüğünden kapak hesabı talep edilmiş ve icra müdürlüğünün 26/09/2024 tarihli müzekkere cevabında dosya hesabı 80.587,63 TL olarak hesaplanmış, 21/11/2024 tarihinde toplam bu miktarın depo edilmesine dair ara karar tesis edilerek davalı vekiline kesin süre verilmiş, 27/11/2024 tarihinde bu miktarın mahkeme veznesine depo edilmesi nedeniyle davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına dair karar verilmiştir. Bakırköy 5.
@@ -94,6 +102,8 @@ Somut uyuşmazlıkta, Alanya 2. İcra Hukuk Mahkemesinin kesinleşen kararı ile
 
 ## İstanbul BAM 44. HD 2025/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104951600)
+
 E. sayılı dosyasının incelenmesinde davalı alacaklı tarafından davacı borçlu ve diğer takip borçluları aleyhine 15/09/2012 tarih ve 5.700,00 TL bedelli çeke dayalı olarak 30/11/2012 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı, 14/01/2019 tarihinde dosyanın yenilenerek davacı borçluya yenileme emri tebliğ edildiği, davacı borçlu tarafından ihtirazı kayıtla 15/02/2019 tarihinde dosya kapak hesabı borcunun ödenerek, ödeme emrinin usulsüz tebliğ edildiği ve borçlu olmadıkları ve alacağın zamanaşımına uğradığı iddiasıyla icra hukuk mahkemesinde dava açıldığı görülmektedir. İstanbul Anadolu 15.
 İcra Hukuk Mahkemesinin 27/02/2019 tarihli , 2019/204 Esas, 2019/154 Karar sayılı ilamında 27/02/2019";"Takip konusu çekin vade tarihi 15/09/2012 olup, takibin başlatıldığı 30/11/2012 tarihinden davacı şirkete ödeme emrinin tebliğe çıkarıldığı tarihe kadar davacı yönünden herhangi bir işlemin yapılmadığı, TTK 750.maddede sayılmış olan zamanaşımını kesen sebepler, davalı tarafından ileri sürülmediğinden ve dosyada da bu yönde bir bilgi ve belge bulunmadığından takip konusu çekin davacı borçlu yönünden zamanaşımına uğradığı anlaşılmaktadır. bu nedenlerle zamanaşımı itirazı yerinde görüldüğünden iik 169/a-5. maddesi gereğince takibin durdurulmasına, ödeme emri tebligatının usulsüzlüğünün ve öğrenme tarihinin 13/02/2019 olduğunun tespitine," kesin olmak üzere karar verilmiştir. Davacı, İstanbul Anadolu 15. İcra Hukuk Mahkemesi 2019/204 Esas, 2019/154 Karar sayılı, 27/02/2019 tarihli kesin kararı ile usulsüz tebligat şikayeti ve zamanaşımı itirazı kabul edilip takibin durmasına karar verilmesine rağmen karar öncesi haciz baskısı altında İstanbul Anadolu ... İcra Müdürlüğü ...
 Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.417,68 T.L.'den18.02.2019'da karşı tarafa gönderilen 10.729,08 T.L.'nin 18.02.2019 tarihinden itibaren ticari avans faizi ile beraber tahsilini talep etmiş, mahkemece, "Somut olayda davacı taraf aleyhine yapılan kambiyo senetlerine mahsus haciz yolu ile takibin usulsüz tebligat sonucu kesinleştiği akabinde davacı tarafça icra hukuk mahkemesine şikayet yoluna başvurularak ; İstanbul Anadolu 15.
@@ -103,6 +113,8 @@ Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.4
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 25/03/2022 tarih, 2020/447 E., 2022/218 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092585200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 15/05/2023 tarih 2022/55 Esas - 2023/547 Karar sayılı kararında; "Dava, davacının, taşıma sözleşmesinden kaynaklı alacağının tahsili için davalı aleyhine giriştiği icra takibine vâki itirazın İİK'nun 67.maddesi gereğince iptali ile takibin devamına ve icra inkâr tazminatı istemine ilişkindir... sayılı takip dosyası incelendiğinde; davacı şirketin davalı aleyhinde dayanak 10.067,80 Euro asıl alacak , 10,07 Euro işlemiş faiz olmak üzere toplam 10.077,87 Euro ile asıl alacağa takip tarihinden itibaren yasal faizi ile birlikte tahsili için faturaya dayalı olarak ilamsız icra takibine geçildiği, borçluya ödeme emrinin tebliği üzerine borçlunun süresinde, borca itiraz ederek takibin durmasına sebebiyet verdiği, İcra Müdürlüğü'nce takibin durdurulmasına karar verildiği, bu kararın alacaklıya tebliğ edilmediği, davanın yasal bir yıllık süre içerisinde açıldığı anlaşılmıştır.
 
@@ -118,6 +130,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KA
 
 ## İstanbul BAM 14. HD 2024/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024138100)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; İİK.nun 67. maddesi hükmüne dayalı olarak açılmış olup, yapılan ilamsız icra takibine karşı davalının vaki itirazının iptali ve icra inkar tazminatı ile sorumlu tutulması istemine ilişkindir.Tarafların bildirdiği deliller toplanmıştır. İstanbul ...
 
 …
@@ -130,6 +144,8 @@ Eğer cevap süresi içinde borçlu diğer itirazlarını ileri sürmezse mahkem
 HÜKÜM: Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960042200)
 
 Dava itirazın iptali istemine ilişkindir.
 
@@ -146,6 +162,8 @@ Az yukarıda belirtilen hukuki süreç itibariyle İİK’nın 264/2. maddesi ve
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043864300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Davacının alacağının varlığı ve miktarının tespiti amacıyla alınan 08/01/2014 tarihli bilirkişi raporunda; davacının ticari defter kayıtlarına göre, takip tarihi olan 16/12/2008 tarihi itibariyle davacının ... Denizcilikten 1.380.044,03 TL alacağının olduğu tespit edilmiştir.
 

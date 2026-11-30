@@ -20,25 +20,37 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2011/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77024500)
+
 Kabule göre de; dava konusu araçta meydana gelen gerçek zararın belirlenmesi gerekir. Bu nedenle, aracın hasar dosyası fotoğrafları ve diğer belgeler getirtildikten sonra aracın tamirinin ekonomik olup olmadığı, ekonomik ise, gerçek zararın tesbit edilmesi, ekonomik değilse kaza tarihdeki ikinci el satış değeri ile hurda değeri belirlenmesi için hasar uzmanı bilirkişi makine mühendisinden ayrıntılı ve gerekçeli rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile hüküm kurulması da isabetli değildir…)…
 
 ## Yargıtay 4. HD 2025/8578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177494500)
 
 Açıklanan nedenlerle; İtiraz Hakem Heyetince, davalının sorumlu olacağı gerçek zarar miktarının saptanması bakımından, davaya konu kazanın oluş biçimine göre hasar görmesi kaçınılmaz olan araç parçaları ile bu hasarların onarımı için gerekli parça ve işçilik bedellerinin belirlenmesi, hasar onarım bedeline göre tamirin ekonomik olup olmadığı ve tamirin ekonomik olmadığının tespiti halinde araç sovtaj bedeli ile kazadan önceki rayiç bedelinin belirlenip gerçek zarar tutarının hesap edilmesi konularında bilirkişiden rapor alınıp oluşacak sonuca göre karar verilmesi gerekirken, yetersiz bilirkişi raporu benimsenerek eksik incelemeyle karar verilmesi doğru görülmemiş, kararın bu nedenle de bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2025/1983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151643500)
+
 3065 sayılı KDV Kanunu'nun 1 inci maddesine göre Türkiye'de yapılan sınai, ticari, zirai faaliyet ve serbest meslek faaliyet çerçevesinde yapılan teslim ve hizmetler katma değer vergisine tabidir. Davacının aracına verilen zararı gidermek için gerekli onarım, parça ve işçilik hizmeti de anılan yasa gereğince KDV'ye tabidir.
 
 ## Yargıtay 4. HD 2023/11934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117957900)
 
 Şu durumda İtiraz Hakem Heyetince; aracın davalının anlaşmalı servis ağı dışında bir serviste onarıldığı ve davalının KDV'den sorumlu olduğu gözetilerek davalının atadığı eksper tarafından belirlenen miktarın KDV'sinin hesaplanması için bilirkişiden ek rapor alınması ve hesaplanan KDV miktarına hükmedilmesi gerekir. Kararın açıklanan nedenle bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2023/2376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983690200)
+
 Oysa; kasko sigorta poliçesi özel şartlarında anlaşmalı serviste aracı onarmama hususu düzenlenmiş ise de anlaşmalı servis seçmeme halinde poliçede belirlenmiş bir iskonto oranı, muafiyet vs olmadığı gibi; KDV ödeyen ve ödeyeceği muhakkak olan davacının gerçek zararına KDV oranı dahildir.
 
 ## Yargıtay 17. HD 2016/4229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199849300)
 
 3065 sayılı KDV Kanunu'nun 1. maddesine göre Türkiye'de yapılan sınai, ticari, zirai faaliyet ve serbest meslek faaliyet çerçevesinde yapılan teslim ve hizmetler katma değer vergisine tabidir. Davacının aracına verilen zararı gidermek için gerekli onarım, parça ve işçilik hizmeti de anılan yasa gereğince KDV'ye tabidir. Bu nedenle davacı lehine KDV dahil edilerek hasar tazminatına hükmedilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş bozmayı gerektirmiştir.
 

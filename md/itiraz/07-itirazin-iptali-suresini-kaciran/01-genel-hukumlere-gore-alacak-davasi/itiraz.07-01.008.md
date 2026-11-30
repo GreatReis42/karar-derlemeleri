@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/1629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076172600)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle destekten yoksun kalma tazminatı ve maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 12. HD 2024/1620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081972200)
+
 Aynı kanunun 246. maddesi gereğince, bir hukuki işlemden veya kanundan kaynaklanan borçlar bakımından yasal yıllık faiz oranı %4'tür.Eldeki dava, haksız fiilden doğan zararın tazmini talebiyle açılmış bireysel bir alacak davası olup, davacının iflâs tablosuna (sıra cetveli) dayandığı, davalının iddiasının aksine aynı taraflar arasında aynı konu hakkındaki uyuşmazlığa ilişkin bir yabancı kararın mevcudiyetine rağmen, taraflardan her birinin yabancı mahkeme kararının tanınması tenfizi yoluna başvurmayıp, aynı konuda aynı taraflar arasındaki bir davayı Türkiye’de yeniden açmasının mümkün olduğu, iflâs kararı Türkiye’de tenfiz edilmediğinden alacaklılardan her birinin Türk mahkemelerine başvurarak müflis aleyhine bireysel alacak davası açabileceği dikkate alındığında, Alman iflâs kararının bir sonucu olan “müflis aleyhine bireysel dava ve takip açma yasağının” Türkiye’de bir etkisi bulunmamaktadır. Davanın karşı yanı hakkında Türkiye dışında iflas kararı verilmiş olsa dahi, Türkiye'de tanınıp tenfiz edilmedikçe iflas kararı hiç verilmemiş gibi davanın genel hükümlere göre sürdürülmesi gerekir.
 (Yargıtay 11 HD'nin 17.12.2007 tarihli 2007/13214 esas-15912 karar sayılı ilamı) "Yabancı mahkeme kararına konu alacağın iflas masasına kaydedilmesi, alacağı hükme bağlayan yabancı mahkeme kararının tenfiz edilmesi anlamına gelmez. Başka bir ifadeyle, salt hüküm altına aldığı alacak iflas masasına kaydedilmekle, yabancı mahkeme ilamı Türkiye’de tenfiz edilmiş olmaz. Çünkü bir alacağın iflas masasına kaydedilmesi, ancak iflas işlemlerinin yürütülebilmesi için gereken adımlardan sadece birini oluşturur ve bu adım, alacağın tahsili sonucunun gerçekleşmesi için tek başına yeterli değildir. Dolayısıyla tanıma kararıyla alacağın tahsili değil, yalnızca alacağın masaya kaydı sağlanır; tanınan yabancı mahkeme kararı bu kayıt işleminin dayanağını oluşturur. ... Bu açıklamalara göre, davacının, yabancı mahkeme kararlarının tanınması suretiyle alacağın iflas masasına kaydedilmesi yönündeki isteği hukuka uygundur" (Yargıtay HGK'nın 2009/19-161 esas 2009/207 karar sayılı 27.05.2009 tarihli ilamı).
 
@@ -45,6 +49,8 @@ Aynı kanunun 246. maddesi gereğince, bir hukuki işlemden veya kanundan kaynak
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekillerinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2024/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073782700)
 
 Davacı vekili; müvekkilinin faturaya dayalı olarak davalıdan alacaklı olduğunu, aleyhinde Ankara 17. İcra Müdürlüğünün 2015/20561 E. sayılı dosyası ile icra takibi başlatıldığını, davalının yetkiye ve borca itiraz ettiğini, ancak taraflar arasında imzalanan sözleşmenin 34. maddesine göre taraflar arasında uyuşmazlık olması halinde İstanbul Çağlayan ve Ankara İcra Dairelerinin yetkili olduğunu, davalının borçlu olmadığı iddiasının gerçeklikten uzak olduğunu, müvekkilinin dava konusu fuarla ilgili olarak tüm edimlerini yerine getirdiğini ileri sürerek, davalının itirazının iptaline ve %20'den az olmamak üzere icra inkâr tazminatına karar verilmesini talep ve dava etmiş;
 
@@ -60,6 +66,8 @@ Madde ile fuar katılımcısı organizatöre kabul edilebilir mazaretini yazıl�
 gerekçesiyle, 23.387,99-TL alacağın dava tarihi olan 15.03.2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine ve davalı tarafın kötü niyet tazminatı talebinin reddine karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2024/1016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044258100)
 
 …
 
@@ -84,6 +92,8 @@ Eldeki dava alacak davası olmayıp itirazın iptali davası niteliğindedir. Ya
 
 ## Ankara BAM 31. HD 2024/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039026000)
+
 Davalı tarafça dosyaya cevap dilekçesi sunulmadığı görülmüştür.
 
 …
@@ -95,6 +105,8 @@ Dava, Eser Sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatına
 İtirazın iptali davası, genel hükümlere göre açılarak sonuçlandırılan bir dava olup, takip hukukuna ilişkin bir şikayet veya itiraz olmadığından, HMK'nın emredici nitelikteki 76, 119/1-ç, 122 ve 317. maddeleri gereğince dava dilekçesinin, icra dosyasında müvekkili borçlu adına itiraz eden vekile değil, asile tebliğ edilmesi gerekir. (Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 03/06/2022 tarih, 2021/1 Esas - 2022/3 Karar).
 
 ## İzmir BAM 4. HD 2024/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998939200)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirkete ait ... plakalı aracın, 25/02/2017 tarihinde diğer davalı ...’ın sevk ve idaresinde iken, hatalı ve kontrolsüz şekilde geri manevra yapması nedeni ile müvekkil şirkete ait ... plakalı araca sağ ön köşe çamurluk ,tampon ve kaput kısımlarına çarpması sonucunda maddi hasarlı trafik kazası meydana geldiği, kazanın oluşumuna davalı sürücünün kusurlu hareketlerinin neden olduğu, ... plakalı araç, ... A.Ş.ye zorunlu mali sorumluluk sigortası ile sigortalandığı, müvekkil şirket tarafından 16.500,00 TL Değer kaybı ve 1.500,00 TL kazanç kaybı için İzmir 22.
 
@@ -118,6 +130,8 @@ Davacı ve davalı şirket vekilinin tüm istinaf nedenleri yerinde görülmedi�
 
 ## İstanbul BAM 17. HD 2024/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027386000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; taraflar arasındaki ihtilafın Dijital Televizyon İçerik Hizmetleri İş Yeri Kullanma Sözleşmesinden kaynaklandığı, davacının sözleşmeyi 18/02/2016 tarihinde tek taraflı olarak feshettiği, davalı hizmet sağlayıcılara sözleşme konusu iş yerinin 11/08/2015 tarihinde kapandığından bahisle davalı tarafça tahakkuk ve tahsil edilen fatura bedellerinden 6 ay 5 güne denk gelen 15.866,83 TL düşüldükten sonra bakiye kalan 15.009,17 TL'nın geri ödenmesinin ihtar ettiği, yasal ihtara rağmen ödenmeyen bu meblağın tahsili bakımından icra takibi yaptığı, nihayetinde bu ihtarname ile davacının alacağını belirttiği, davacı davasını belirsiz alacak davası olarak açtığı, davacının dava konusu ettiği alacak miktarı belli olduğundan belirsiz alacak davasını açmakta hukuki yararı bulunmadığı gerekçesi ile davacının davasının dava şartı yokluğu nedeniyle reddine karar verilmiştir.
 
 …
@@ -135,6 +149,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davacı vekilinin istin
 
 ## İstanbul BAM 13. HD 2024/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009300800)
+
 Asliye Ticaret Mahkemesi'nin 2022/863 E. sayılı dosyası üzerinden ikame edilen davanın da davalının ...'in ürünü olan bilgi ve belgeler ile ...'ın bilgi ve belgelerini ...'ye aktarması sebebiyle davalının gizlilik yükümlülüğü ve rekabet yasağına aykırı davranışlarına son verilmesi ile Sözleşme’nin “Gizlilik” başlıklı 2. maddesi doğrultusunda davalının gizlilik yükümlülüğüne aykırı davranışları sebebiyle ... ve ...'ın uğramış olduğu zararların tahsili amacıyla ikame edildiğini, nitekim Sözleşme’nin Cezai Şart başlıklı 5.maddesinin;
 "Çalışan işbu Sözleşme'de düzenlenen yükümlülüklerinden herhangi birine aykırı davranması halinde ...'ın talebi üzerine derhal, ihlal ettiği her bir yükümlülük için ...'ya vereceği zarar ziyan hariç olmak üzere son bir yıllık brüt maaşı tutarında cezai şart ödeyecektir." hükmünü havi olup davalının ihlal ettiği her bir yükümlülük sonucunda ... ve ...’ın uğramış olduğu zararları tahsil edebileceğinin düzenlendiğini;Huzurdaki itirazın iptali davasının, davalının ...'ın işbu dava tarihi itibarıyla yeni istifa etmiş olduğu eski müvekkili ... ile ...'ın, ...'dan istifa ettiği tarih itibarıyla vekilliğini üstlenen ...'de işe başlaması sebebiyle Sözleşme’nin “Rekabet Yasağı” başlıklı 3. maddesi doğrultusunda davalının rekabet yasağından kaynaklı olarak Sözleşme’nin “Cezai Şart” başlıklı 5. maddesinde öngörülen cezai şartın ...’a ödenmesi amacıyla ikame edilmiş iken İstanbul 5.
 
@@ -148,6 +164,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 45. HD 2024/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016283900)
+
 HMK'nın 176'ncı maddesinde davanın her iki tarafının da yargılama usulüyle ilgili bir işlemini kısmen veya tamamen ıslah edebileceği, ancak aynı dava içerisinde bu yola sadece bir kez başvurulabileceği; HMK’nın 177'nci maddesinde ıslahın tahkikatın bitimine kadar yapılabileceği, 180'nci maddesinde, davasını tamamen ıslah ettiğini bildiren taraf, bu bildirimden itibaren bir hafta içerisinde yeni bir dava dilekçesi vermek zorunda olduğu aksi halde, ıslah hakkı kullanılmış sayılacağı ve ıslah hiç yapılmamış gibi davaya devam edileceği belirtilmiştir.
 Ancak, davasını tamamen ıslah etmiş olan davacı, ıslah dilekçesinde aynı zamanda ıslah ettiği işlemi açıkça belirtmişse yani ıslah dilekçesi aynı zamanda yeni bir dava dilekçesi niteliğinde ise davacının artık yeni bir dava dilekçesi vermesine gerek yoktur.Davacı vekili 08/03/2021 tarihli tam ıslah talepli dilekçesinde, itirazın iptali davasını alacak davasına çevirdiklerini, davanın bu tarihten itibaren alacak davası olarak görülmesini talep etmiş ise de hem dava dilekçesinde hem de tam ıslah dilekçesinde dava edilen asıl alacak miktarı ile işlemiş faiz miktarı gösterilmemiş, davaya konu Sulhen Fesih Protokolüne istinaden 412.146,95TL asıl alacak, 39.707,44 TL işlemiş faiz olmak üzere toplam 451.854,39 TL alacağın tahsili için başlatılan takibe yapılan itirazın iptali istemli açılan davada harcı 251.854,00 TL üzerinden yatırmıştır. Mahkemece her ne kadar itirazın iptali davası alacak davasına dönüştüğünden takip tutarı üzerinden eksik harç tamamlanmış ise de öncelikle söz konusu ıslah dilekçesinin aynı zamanda yeni bir dava dilekçesinde niteliğinde olup olmadığına göre işlem yapması gerekmektedir.
 Yukarıda ifade edildiği üzere, ıslah dilekçesinde aynı zamanda ıslah ettiği işlemi açıkça belirtmiş olması gerekir. Oysa itirazın iptali davasına konu icra takibi 412.146,95TL asıl alacak, takibin tarihine kadar 39.707,44 TL işlemiş faiz olmak üzere toplam 451.854,39 TL üzerinden başlatılmış ise de harca esas değer 251.854,00 TL üzerinden yatırılmıştır.
@@ -160,6 +178,8 @@ HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istina
 …
 
 ## İzmir BAM 11. HD 2024/43 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983040700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, ve tüm dosya kapsamına göre, takip dosyası kapsamında davalının borç ve yetki itirazında bulunduğu, yetkili icra müdürlüğününün Kulp İcra Müdürlüğü olduğunu belirttiği, davalı şirketin icra takip tarihi itibari ile Diyarbakır Ticaret Sicili'ne kayıtlı olduğu, davacının yerleşim yerinin Karşıyaka İzmir, davalının yerleşim yerinin ise Kulp Diyarbakır olduğu, bu nedenlerle İzmir İcra Dairelerinin seçimlik yetkili icra dairesi olmadığı, seçimlik yetkili icra dairesinin davalının yerleşim yeri olan Kulp İcra Dairesi'nin olduğu, yetkili icra dairesinde takip yapılmadığı, geçerli bir icra takibi bulunmadığı, belirtilerek; dava şartı yokluğundan davanın usulden reddine karar karar verilmiştir.
 
@@ -180,6 +200,8 @@ Dava, para borcu nedeniyle yapılan takibe vaki itirazın iptali istemine ilişk
 İzmir 4.Asliye Ticaret Mahkemesince verilen 04.07.2023 gün ve 2022/1010 E. 2023/554 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988218500)
 
 Faturaların tebliğ edildiğinin alacaklı tarafça kanıtlanamaması ya da kanıtlanıp da süresinde iade edildiğinin borçlu tarafça kanıtlanması halinde, borçlu taraf alacaklının hizmet vermediğini savunmakta ise, faturaya konu hizmetin verildiğinin alacaklı tarafça kanıtlanması; borçlunun faturaları tebliğ alıp süresinden sonra iade etmesi halinde de faturanın alacaklı tarafça gönderilmesi şeklindeki icabı, borçlunun (faturayı defterine kaydetmemek ve hizmet almadığını savunmak suretiyle), kabul etmemesi ya da borçlunun faturayı kendi defterine kaydetmekle birlikte süresinde itiraz ve iade etmesi halinde hizmetin verildiğini yine alacaklının kanıtlaması gerekeceğinden, bu doğrultuda alacaklının delillerinin toplanıp değerlendirilmesi, şayet borçlunun faturaları kendi defterlerine kaydetmesi (faturaları deftere kayıt öncesinde ya da sonrasında süresi geçtikten sonra itiraz ve iade etmiş olması) halinde alacaklının (hizmet vermiş olsun ya da olmasın) HMK'nın 222. (6762 sayılı TTK'nın 84. ve 85.) maddesi uyarınca alacağını ispatladığının kabul edilmesi gerektiği gözetilmelidir. (Yargıtay 23. HD 2015/2467 E. 2015/7975 K.
 Sayılı İlamı) Somut olay bakımından ise; tarafların ticari defter ve kayıtlarının usulüne uygun olarak tutulduğu ve birbiriyle uyumlu olduğu, davacı tarafından düzenlenen faturaların davalı yanın ticari defterlerinde kayıtlı olduğu, davalı kayıtlarına göre takip tarihi itibariyle davalı yanın 19.165,45 TL tutarında davacıya borçlu olduğu, davalı tarafça dava konusu faturaya itiraz edildiğine ilişkin olarak herhangi bir delilin dosyaya ibraz edilmediği, bu hali ile davalı tarafça faturaya süresinde itiraz edildiğinin kanıtlanamadığı, anılan Yargıtay içtihadında da belirtildiği üzere; davalının dava konusu faturayı ticari defterlerine kayıt etmesinin fatura konusu hizmetin verildiğine karine teşkil ettiği, bu hali ile taraflar arasında akdi ilişkinin kurulduğu, davacının fatura konusu hizmeti davalı tarafa verdiğinin kabulünün gerektiği kanaatine varılmıştır.

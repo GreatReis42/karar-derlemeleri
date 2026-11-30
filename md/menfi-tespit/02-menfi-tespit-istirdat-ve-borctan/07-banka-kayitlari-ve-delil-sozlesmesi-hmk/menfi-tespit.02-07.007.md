@@ -91,6 +91,8 @@ Somut olayda menfi tespit istemine konu senet bakımından imzaya itiraz üzerin
 
 ## Adana BAM 9. HD 2026/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207446800)
+
 Davacı vekili dava dilekçesinde özetle; davalı .... ve ... ... arasında ... tarihinde imzalanmış olan Genel Kredi Sözleşmesini müvekkili ...'nün müteselsil kefil olarak imzaladığını, sözkonusu sözleşmelere istinaden şirket lehine krediler tesis edildiğini, ancak tesis edilen kredilere ilişkin geri ödemelerin yapılmaması nedeniyle davalı bankanın ... Noterliği'nden keşide ettiği ... tarih ve ... yevmiye numaralı ihtarnameyle ... ... ve kefil olan müvekkilini ihtar edildiğini, ihtarnameye rağmen borçların ödenmemesi üzerine ... İcra Müdürlüğü'nün ...
 
 …
@@ -172,6 +174,8 @@ Dava ve takip konusu senetler üzerinde imza incelemesi yapıldığı, Yerleşmi
 İstanbul ... Asliye Ticaret Mahkemesi'nin .../12/2023 tarih, 2022/.... E. 2023/... K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2026/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203128200)
 
 Davacı vekili dava dilekçesinde özetle; davacının İstanbul Avrupa yakası bölgesinde görevli elektrik tedarik şirketi olan uyuşmazlık dışı ...
 

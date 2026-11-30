@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/10010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115306100)
+
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın usulden reddine dair verilen kararın Dairece bozulmasına karar verilmiş; bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 6. HD 2023/3533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985087600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin tahditli plaka sınıfına giren "M" plakalı minibüs sahibi olduğunu, Antalya Minibüsçüler Odası ile davalı S.S.21 No.lu Özel Halk Otobüsleri Taşıyıcılar Kooperatifi arasında bir kısım protokoller imzalandığını, iş bu protokoller doğrultusunda davacının bono keşide ederek verdiğini, akabinde senet bedelini ödeyerek bono aslını geri aldığını, protokol şartlarının gerçekleşmediğini, düzenlenen bonoya dayalı olarak alınan bedelin haksız olduğunu ileri sürerek, toplam 38.100,00 TL'nin ödeme tarihinden itibaren değişen oranlarda avans faizi ile birlikte tüm davalılardan müştereken ve müteselsilen tahsiline, Minibüsçüler Esnaf Odası ile S.S.21 No.lu Özel Halk Otobüsleri Taşıyıcılar Kooperatifi arasında imzalanmış olan ön protokol, icra safahatı ve protokolün ve ilgili diğer sözleşmelerin geçersizlik sebebiyle feshine karar verilmesini talep etmiştir.
 
 …
@@ -58,6 +62,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/3046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994435200)
+
 Davacılar vekili dava dilekçesinde; 14.11.2016 tarihinde davacı şirketin işyerinde haciz ve muhafaza işlemleri uygulanmak üzere davalı şirket vekilinin geldiğini, icra dosyasında borçlunun dava dışı ... Medikal Kozmetik San. Tic.
 
 …
@@ -73,6 +79,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; "
 Davacılar vekilinin tüm temyiz itirazlarının reddiyle temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/2118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983390800)
 
 Davacı vekili dava dilekçesinde; belediyede temizlik işçisi olarak çalışan müvekkilinin yaralandığı kaza sonucu maluliyeti oluştuğunu, maddi ve manevi zarara uğradığını ileri sürerek artırılmış haliyle 7.833,96 TL geçici iş göremezlik tazminatı, 137.487,46 TL sürekli iş göremezlik tazminatı, 3.635,97 TL tedavi ve refakat gideri olmak üzere toplam 148.947,96 TL'nin tüm davalılardan işleyecek yasal faiziyle tahsilini, 20.000,00 TL manevi tazminatın ise davalı sigorta şirketi dışındaki davalılardan işleyecek yasal faiziyle tahsilini talep etmiştir.
 
@@ -91,7 +99,9 @@ Değerlendirme bölümünde açıklanan sebeplerle, davacı ve davalılar ... İ
 
 ## Yargıtay 11. HD 2023/2093 K.
 
-Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine ihtiyati haciz kararı alarak kambiyo senetlerine özgü yolla icra takibi başlattığını, müvekkilinin haciz baskısıyla borcu ödemek durumunda kaldığını, yaptıkları incelemede çekteki imzanın müvekkili şirket yetkilisi Şeref Bektaşoğlu'na ait olmadığını anladıklarını, davalı ... ile dava dışı müşterisi olan Mast Metal Ltd. Şti. arasında faktoring sözleşmesi imzalanmış ise de müvekkilinin müflis Mast Metal Çelik Yapı Ltd. Şti.'ne borcu bulunmadığını, dolayısıyla davalı şirketin haciz baskısı ile yapılan ödeme sonucunda sebepsiz zenginleştiğini ileri sürerek icra dosyasına ödenen 195.000,00 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109999900)
+
+Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine ihtiyati haciz kararı alarak kambiyo senetlerine özgü yolla icra takibi başlattığını, müvekkilinin haciz baskısıyla borcu ödemek durumunda kaldığını, yaptıkları incelemede çekteki imzanın müvekkili şirket yetkilisi ...'na ait olmadığını anladıklarını, davalı ... ile dava dışı müşterisi olan Mast Metal Ltd. Şti. arasında faktoring sözleşmesi imzalanmış ise de müvekkilinin müflis Mast Metal Çelik Yapı Ltd. Şti.'ne borcu bulunmadığını, dolayısıyla davalı şirketin haciz baskısı ile yapılan ödeme sonucunda sebepsiz zenginleştiğini ileri sürerek icra dosyasına ödenen 195.000,00 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
 
@@ -107,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2022/12619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852944400)
+
 Somut olayda; iade isteminde bulunan icra takibinin borçlusu olmayıp, borçlu hakkında ki başka bir takip dosyası alacaklısı olduğundan, İİK’nun 361. maddesine dayalı olarak iade talebinde bulunamaz. Sıra cetveline itiraz davası sonucu alacaklının ödemesi gereken paranın iadesi yargılamayı gerektirdiğinden, ancak haciz alacaklısı tarafından açılacak bir istirdat ya da sebepsiz zenginleşme nedenine dayalı alacak davasında ileri sürülebilir.
 
 …
@@ -114,6 +126,8 @@ Somut olayda; iade isteminde bulunan icra takibinin borçlusu olmayıp, borçlu 
 SONUÇ : Şikayetçi-alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 13.01.2022 tarih ve 2021/1545 E. - 2022/105 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 11. HD 2022/7634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848392300)
 
 Davacı vekili, Bafra İcra Müdürlüğü’nün 2010/5415 esas sayılı dosyasında davalılardan ...’ın dosya borçlusu, davalı ...’ın ise alacaklı sıfatına sahip olduğunu, bu icra dosyasından davacıya İİK’nın 89. maddesi kapsamında haciz ihbarnameleri gönderildiğini, ilgili tebligatlara davacı tarafından itirazlarda bulunulduğunu, bu nedenle Bafra İcra Hukuk Mahkemesi’nin 2013/60-144 sayılı dosyasından ve Bafra 2.
 
@@ -135,6 +149,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 3. HD 2022/884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739065000)
+
 Davacı, eşinin Cerrahpaşa Hastanesinde bir süre lösemi tedavisi gördükten sonra davalı hastanede tedaviye devam edildiğini,davalının tedavi için yüksek miktarda paralar talep ettiğini, nakile hazırlık olarak 44.027,62 TL ödeme yaptığını, naklin yapılmasından sonra 19.577,00 TL'lik fatura kesildiğini, donörün nakile hazırlanması masrafı olarak 17.000,00 TL daha ödeme yaptığını, 05/03/2010 tarihinde davalı hastanenin SGK ile anlaşmasının sona erdiğini, davalının SGK'den 84.000,00 TL tahsil etmesine rağmen davacıdan da para tahsil ettiğini mükerrer tahsilat nedeniyle 63.600,00 TL'nin davalıdan tahsiline ve davalının kötü niyet tazminatı ile sorumlu tutulmasına karar verilmesini istemiştir.
 
 Davalı, zamanaşımı itirazında bulunmuş ve davanın reddini dilemiştir.
@@ -149,6 +165,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725013500)
+
 Taraflar arasında ilk derece mahkemesinde görülen sebepsiz zenginleşme, menfi tespit ve istirdat davasında verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davalı tarafın istinaf başvurusunun esastan reddine dair davalı tarafça yapılan temyiz başvurusunun kararı miktar itibariyle kesin olması nedeniyle bölge adliye mahkemesince reddedildiği davalı vekilince bu sefer ek kararın temyiz edildiği anlaşılmakla dosya içindeki kağıtlar okunarak gereği düşünüldü:
 
 …
@@ -156,6 +174,8 @@ Taraflar arasında ilk derece mahkemesinde görülen sebepsiz zenginleşme, menf
 Yukarıda açıklanan nedenlerle, davalı tarafın temyiz isteminin reddi ile yasaya uygun bulunan red kararının 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2021/12593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723276400)
 
 Davacı; dava dışı ... Ltd. Şti. nin davalıdan olan alacağını temlik aldığını, ...
 
@@ -175,7 +195,9 @@ SONUÇ : Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi u
 
 ## Yargıtay 3. HD 2021/11812 K.
 
-Davacı, Samsun 9. İcra Müdürlüğü’nün 2019/97602 esas sayılı icra dosyası ile hukuka aykırı olarak kendisinden tahsil edilen otopark ücretinin iadesi için davalı hakkında takip başlattığını, 55 SP 138 plakalı araca ait olduğu söylenen yasal dayanaktan yoksun borcu baskı ile 15/07/2018 tarihinde ödediğini, davalı yana icra tehdidi altında ödenen bu paranın hukuki hiçbir gerekçesi bulunmadığını, davalı şirket tarafından yapılan itirazın haksız ve kötü niyetli olduğunu belirterek borçlunun icra takibine yaptığı itirazın iptaline, takibin Samsun İcra Müdürlüğünün 2019/97602 Esas sayılı dosyası üzerinden devamına, takip konusu alacağın %20'sinden az olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714692700)
+
+Davacı, Samsun 9. İcra Müdürlüğü’nün 2019/97602 esas sayılı icra dosyası ile hukuka aykırı olarak kendisinden tahsil edilen otopark ücretinin iadesi için davalı hakkında takip başlattığını, ... plakalı araca ait olduğu söylenen yasal dayanaktan yoksun borcu baskı ile 15/07/2018 tarihinde ödediğini, davalı yana icra tehdidi altında ödenen bu paranın hukuki hiçbir gerekçesi bulunmadığını, davalı şirket tarafından yapılan itirazın haksız ve kötü niyetli olduğunu belirterek borçlunun icra takibine yaptığı itirazın iptaline, takibin Samsun İcra Müdürlüğünün 2019/97602 Esas sayılı dosyası üzerinden devamına, takip konusu alacağın %20'sinden az olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 
 Davalı, ücretin usul ve yasaya uygun olduğunu savunarak davanın reddini dilemiştir.
 
@@ -188,6 +210,8 @@ Hal böyle olunca mahkemece; sebepsiz zenginleşme hukuki nitelendirmesine göre
 SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının kanun yararına bozma talebinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 17. HD 2021/2219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660373100)
 
 Davacı vekili, müvekkiline trafik sigortalı araçta yolcu olarak bulunan davalılar murisinin tek taraflı kaza sonucu vefat ettiğini, davalılar tarafından murisin ölümü nedeniyle sigortalıya ve araç sürücüsüne karşı Ankara 11. Asliye Hukuk Mahkemesi'nde tazminat davası açtıklarını, davanın kısmen kabulüne dair verilen hüküm Yargıtay 4.
 
@@ -205,6 +229,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar vekilinin s
 
 ## Yargıtay 12. HD 2020/11080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623786000)
+
 Somut olayda; iade isteminde bulunan icra takibinin borçlusu olmayıp başka bir takip dosyası alacaklısı 3. kişi olduğundan, İİK 361. maddesine dayalı olarak iade talebinde bulunamaz. Üçüncü kişi tarafından yanlışlıkla yapıldığı iddia edilen bu paranın iadesi yargılamayı gerektirdiğinden ancak adı geçen tarafından açılacak bir istirdat ya da sebepsiz zenginleşme nedenine dayalı alacak davasında ileri sürülebilir.
 
 …
@@ -212,6 +238,8 @@ Somut olayda; iade isteminde bulunan icra takibinin borçlusu olmayıp başka bi
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi'nin 04/03/2020 tarih ve 2020/730 E. - 2020/533 K. sayılı davacının istinaf talebinin esastan reddine ilişkin kararının KALDIRILMASINA ve ... 1. İcra Hukuk Mahkemesi’nin 20/11/2018 tarih ve 2018/311 E.- 2018/562 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587387100)
 
 Davacı vekili; davalının müvekkiline ait bir kısım hamiline yazılı hisse senetlerinin sahibi olduğunu iddia ederek Essen Asliye Hukuk Mahkemesinde alacak davası açtığını, yabancı mahkeme tarafından hisse senetlerinin iadesine karar verilmeksizin toplam 66.953,67 Euro'nun müvekkili şirketten tahsiline karar verildiğini, yabancı mahkeme kararının ülkemizde tenfiz edildiğini, toplamda davalı hesabına 121.898,55 Euro karşılığı 283.536,03 TL yatırıldığını, ancak davalının toplam alacağının 104.220,88 Euro olduğunu, davalıya fazladan 17.670,00 Euro ödeme yapıldığını iddia ederek sebepsiz zenginleşme tarihi olan 30.11.2012 tarihinden itibaren devlet bankalarının Euro cinsinden 1 yıl vadeli mevduat hesaplarına uygulanan en yüksek faiz oranı üzerinden işleyecek faizi ile birlikte 17.670 Euro'nun aynen tahsilini, elinde bulunan hisse senetlerinin iadesine hükmedilmesini ve yabancı mahkeme yargılaması sırasında elinde bulunmamasına rağmen varmış gibi gösterdiği bir kısım hisse senetleri karşılığı hükmedilen 3.256,43 Euro'nun 30.11.2012 tarihinden itibaren devlet bankalarının Euro cinsinden 1 yıl vadeli mevduat hesaplarına uygulanan en yüksek faiz oranı üzerinden işleyecek faizi ile birlikte
 tahsilini talep ve dava etmiştir.
@@ -228,6 +256,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 3. HD 2019/10314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560930700)
+
 Davacı; davalı ile aralarındaki 01.04.2002 başlangıç tarihli kira sözleşmesi gereğince ... isimli alışveriş merkezinde bulunan mecuru kullandığını, taşınmazı tahliye edip boş olarak davalı şirkete teslim ettiğini, davalı tarafından aleyhine başlatılan icra takibi ile kira farkı alacağı ve faiz talebi toplamı üzerinden icra takibi yapıldığını, icra baskısı altında toplam 81.681,00 TL (faiz ve vekalet ücreti yönünden) fazla ödeme yaptığını ileri sürerek, bu fazla ödemenin istirdat hükümlerine göre, bunun uygun görülmemesi halinde ise sebepsiz zenginleşme hükümlerine göre davalıdan ödeme tarihinden itibaren ya da ihtarnamelerine cevap tarihi olan 28/11/2013 tarihinden itibaren ticari faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı; davacının icra takibine konu borcu itiraz süresi, içinde ödemeyi tercih ettiğini bu nedenle cebri icra tehdidi altında ödeme yapmak zorunda kaldığı iddiasının gerçek dışı olduğunu, davanın 1 yıllık hak düşürücü süre içerisinde açılmadığını, istirdat talebine dayanak olarak gösterilen bozma ilamına karşı taraflarınca karar düzeltme talebinde bulunulduğunu, karar henüz kesinleşmediği gibi eldeki davaya konu icra takibiyle o kararın ilgisinin olmadığını, her iki hukuk sebebi yönünden de dava açma koşulları bulunmadığını savunarak, davanın reddini dilemiştir.
@@ -242,6 +272,8 @@ SONUÇ: Davacının karar düzeltme istemini kabulü ile Yargıtay 3. Hukuk Dair
 
 ## Yargıtay 3. HD 2019/7709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556010900)
+
 Davacı vekili; müvekkili kurum tarafından yapım ve yayın elamanı olarak davalı ... çeşitli ülkelere gitmek üzere geçici görev verildiğini ve görevi sırasındaki çeşitli harcamalar yanında büro kiralanması amacıyla iş avansı verildiğini, davalının usul ve esaslara aykırı olarak verilen avansı büro kirası olarak harcandığının beyan edildiğini; belgenin konaklama belgesi niteliğinde olup, büro kirası niteliğinde kabul edilmesinin mümkün olmadığını ileri sürerek; fazlaya dair talep hakları saklı kalmak kaydı ile 26.682.54 Euro, 2.244.10 İngiliz Sterlini ve 5.444.21 Amerikan doları kurum alacağının fiili tahsil tarihindeki Türk lirası karşılığının, davalıya yapılan avans ödemesi tarihinden itibaren işleyecek 3095 sayılı yasanın 4/a maddesi mevduat hesabına ödenen en yüksek faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; hakkında açılan davanın haksız ve dayanaksız olduğunu, öncelikle yasal iki yıllık zamanaşımı süresinin dolduğunu belirterek davanın reddi gerektiğini; ayrıca, tarafına büro kiralanması için avans verilmesi hususunda yönetmelik, genelge usul ve esaslara bir aykırılık varsa bile sorumluluğun kendisine ait olmadığını, konakladıkları otellerde büro olarak kullanılmak üzere oda kiralamak durumunda kalındığını, otellerde büro kirası adı altında belge verilemeyeceğini, belgelerin konaklama belgesi olmasının normal olduğunu savunarak; davanın reddini istemiştir.
@@ -255,6 +287,8 @@ Somut olayda; davacı kurum tarafından davalı ...' nun yapım ve yayın eleman
 SONUÇ: HUMK'nun 440. Maddesi gereğince davacı tarafın karar düzeltme isteminin kabulü ile Dairemizin 15/10/2018 tarihli 2018/5915 Esas, 2018/10015 Karar sayılı onama ilamının kaldırılmasına ve hükmün yukarıda açıklanan gerekçe ile davacı taraf yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/5513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567457400)
 
 Davacı vekili, dava dışı ... Metal San. Tic.
 
@@ -274,7 +308,9 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün gerekçesinin düzeltilerek ONA
 
 ## Yargıtay 13. HD 2019/3120 K.
 
-Davacı, davalının Çorum 1. İcra Müdürlüğü 2012/5174 esas sayılı dosya ile dava dışı Ferhat Yılmaz hakkında icra takibi yaptığını kendisinin anılan bu takipte icra kefili olduğunu ve emekli maaşının tamamının kesilmesine muvafakat ettiğini, ancak emekli maaşından başka da bir gelirinin olmadığını, maaşındaki haczin kaldırılması için dava açtığını ve Çorum İcra Hukuk Mahkemesi'nin 2014/160 esas 2014/217 karar sayılı kararı ile maaş haczinin iptaline karar verildiğini, 1 Temmuz 2012 tarihinde yürürlükte bulunan Borçlar Kanununa aykırı olarak imzalanan icra kefillik akdinin geçersiz olduğundan bahisle açılan davada da geçersiz icra kefilliğine dayanan icra emrinin iptaline karar verdiğini ileri sürerek; geçersiz bir icra kefillik işlemine dayanılarak haksız yere kesilen 9.900,00 TL'nin kesinti tarihinden itibaren işleyecek ticari faizi ile tahsiline karar verilmesinin istemiştir, …
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513316900)
+
+Davacı, davalının Çorum 1. İcra Müdürlüğü 2012/5174 esas sayılı dosya ile dava dışı ... hakkında icra takibi yaptığını kendisinin anılan bu takipte icra kefili olduğunu ve emekli maaşının tamamının kesilmesine muvafakat ettiğini, ancak emekli maaşından başka da bir gelirinin olmadığını, maaşındaki haczin kaldırılması için dava açtığını ve Çorum İcra Hukuk Mahkemesi'nin 2014/160 esas 2014/217 karar sayılı kararı ile maaş haczinin iptaline karar verildiğini, 1 Temmuz 2012 tarihinde yürürlükte bulunan Borçlar Kanununa aykırı olarak imzalanan icra kefillik akdinin geçersiz olduğundan bahisle açılan davada da geçersiz icra kefilliğine dayanan icra emrinin iptaline karar verdiğini ileri sürerek; geçersiz bir icra kefillik işlemine dayanılarak haksız yere kesilen 9.900,00 TL'nin kesinti tarihinden itibaren işleyecek ticari faizi ile tahsiline karar verilmesinin istemiştir, …
 
 Davalı, davanın reddini dilemiştir.
 

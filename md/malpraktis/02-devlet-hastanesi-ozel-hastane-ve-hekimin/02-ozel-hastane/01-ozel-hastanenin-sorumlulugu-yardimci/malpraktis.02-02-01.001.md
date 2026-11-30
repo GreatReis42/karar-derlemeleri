@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206061300)
+
 Davalı-karşı davacı ... vekili cevap ve karşı dava dilekçesinde; müvekkilinin sözleşmeyi imzaladıktan sonra çalışmalara başladığını ve sözleşme ile eklerinde yer alan tüm yükümlülüklerini yerine getirdiğini, müvekkilinin, idare tarafından sözleşmenin eki teknik şartnamenin 2.1.10. maddesine göre teslim edilen numune ürüne göre ihale konusu ayakkabı örneklerini idareye sunduğunu, idarenin yasal onay ve olur vermesinden sonra seri imalata geçildiğini ve 9667 çift yazlık ayakkabının davacıya tam ve sağlam olarak teslim edildiğini, ihale bedelinin de müvekkiline tam olarak 17.04.2014 tarihinde ödendiğini, davacı idarenin 19.08.2014 tarihli yazı ile sözleşmenin feshedildiğini bildirdiğini, teminat mektubunun nakde çevrildiğini ve bir yıl süreyle tüm ihalelere katılmaktan yasaklanmasına karar verildiğini, sözleşmenin feshinin haksız olduğunu, zira malların fiziksel muayenesi ile laboratuar muayenelerinin davacı tarafından bizzat yapıldığını, yapılan bu muayeneler sonrası malların kesin kabulünün yapılarak bedelinin ödendiğini, tüm bu işlemlerin geriye dönmesinin mümkün olmadığını, müvekkiline izafe edilecek kusur bulunmadığını belirterek asıl davanın reddini, müvekkili lehine %20’den az
 olmamak üzere kötüniyet tazminatına hükmedilmesini savunmuş; karşı davasında ise, sözleşmenin feshinden sonra davacı idare tarafından sözleşme kapsamında verilen 28.000,00 TL bedelli teminat mektubunun müvekkilinin hiçbir kusuru yokken haksız şekilde paraya çevrildiğini ileri sürerek teminat mektubu bedelinin paraya çevrilme tarihinden itibaren işleyecek ticari faiziyle birlikte davacı/karşı davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -33,6 +35,8 @@ Rektörlüğü ile davacı arasında sözleşme ilişkisinin kurulduğunun kabul
 talebin reddine, karşı davanın reddine karar verilmiştir.
 
 ## Yargıtay HGK 2024/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
 
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
@@ -56,6 +60,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2021/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686431200)
+
 Davacı vekili; davalıların 12.05.2005-16.07.2008 tarihleri arasında müvekkili şirketin yöneticileri olduklarını, yönetimde oldukları dönemde 25.07.2005 tarihli Yatırım Teşvik Belgesi kapsamında müvekkili şirket tarafından toplamda 3.300.000 Euro (6.271.624TL) kredi kullanıldığını, anılan kredinin ... Bankası kaynaklı olarak ... ...
 
 …
@@ -74,6 +80,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2009/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76971000)
+
 Davalı hastane, davacıların murisinin tedavisine başlanarak tek kişilik odaya alındığını, 26.5.2004 tarihinde öğlen yemeği sonrası boş tabakların hasta bakıcı tarafından mutfağa götürülmesini fırsat sayan müteveffanın boş olan bir odaya girerek odada bulunan ve kullanılmayan televizyon anten kablosu vasıtasıyla intihar ettiğini, olayda kusurlarının bulunmadığını savunmuş, diğer davalı doktorda olaydaki tek fonksiyonunun davacıların murisinin yatarak tedavi görmesini davacılara önermek olduğunu, muayenenin başka doktorlar tarafından yapıldığını, olayda sorumluluğunun ve kusurunun bulunmadığını savunarak davanın reddini dilemiştir.
 
 Mahkemece, alınan bilirkişi kurulu raporu benimsenmek suretiyle ve olayda davalıların kasıt, kusur ve ihmalinin bulunmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -87,6 +95,8 @@ Somut olay bakımından, yakın gözlem altında bulundurulması gereken hastan�
 SONUÇ: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı H.U.M.K.nun 429.Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/4415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227825200)
 
 Davacılar vekili; davacılar ... ve ...'un kızı, diğer davacıların kardeşi olan ...'un ayrı yumurta ikizi olan kardeşine göre gelişme geriliği ve kafasında şekil bozukluğu oluşması nedeniyle davalı doktor ... tarafından muayene edilerek ameliyat edilmesine karar verildiğini, ameliyatın basit bir operasyon olduğunun belirtildiğini, ancak ameliyatın yaklaşık 15 saat sürerek ...'ın 40 gün yoğun bakımda kaldığını, bu sürede hastane yetkililere tarafından hiçbir bilgi verilmediğini, 10.04.2008 tarihinde taburcu edildiğini, müvekkillerinin, çocukta göz takibinin olmadığını ve duymadığını anladıklarını, bunun üzerine çocuğu tekrar doktora götürdüklerini, doktorun “bu konuda bilgimiz vardı ancak düzelme ümidiyle size bilgi vermedik” şeklinde müvekkillerine söylediğini, doktorun müvekkillerine bilgi vermemesi ve aydınlatma yükümlülüğünü yerine getirmemesi nedeniyle kusurlu olduğunu, davalıların özen yükümlülüğüne aykırı davrandığını ileri sürerek; davacı ... için fazlaya ilişkin hakları saklı kalmak şartıyla günde üç bakıcı olmak üzere 300.000,00 TL bakıcı masrafı, 200.000,00 TL manevi tazminat; baba ... için 150.000,00 TL, anne ... için 150.000,00 TL, diğer davacı kardeşler için ayrı ayrı
 5.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL manevi tazminat, %100 iş gücünü kaybeden ... için 150.000,00 TL maddi tazminatın olay tarihi olan 10/04/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; davacılar vekili 26.06.2013 tarihli dilekçesiyle, davacı ... için %100 iş gücü kaybına ilişkin 150.000,00 TL'lik maddi tazminatı 250.000,00 TL'ye; 300.000,00 TL'lik bakıcı masrafını 1.200.000,00 TL'ye; manevi tazminat talebini 200.000,00 TL'den 220.000,00 TL'ye; manevi tazminatı baba ... için 150.000,00 TL'den 170.000,00 TL'ye, anne ... için 150.000,00 TL'den 170.000,00 TL'ye, diğer davacı kardeşler için ayrı ayrı 5.000,00'er TL'den ayrı ayrı 20.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL'den 680.000,00 TL olarak ıslah etmiştir.
@@ -105,6 +115,8 @@ davalılardan müştereken ve müteselsilen alınarak davacılara ödenmesine ka
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -125,6 +137,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/4223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231296300)
+
 Davacı vekili; müvekkilinin 2017 Mart ayında sol el bileğinde ve dizinde ağrı, hareket kısıtlılığı şikayetleri ile davalı Hastanede diğer davalı doktora muayene olduktan sonra 20.05.2017 tarihinde ameliyat edildiğini, ameliyat sonrası 1 yıl boyunca düzenli olarak davalı doktora muayeneye gittiğini, davalı doktorun müvekkilini hatalı yönlendirdiğini, zaman geçtikçe dizindeki problemlerin arttığını, bu sebeple 2018 Nisan ayında ....syonun hatalı olup dizine yerleştirilen parçanın kaynamadığını, diz kemiğinin bu nedenle telafisi imkansız şekilde zedelendiğini, davalı doktor tarafından uygulanan hatalı işlemler nedeniyle zarara uğradığını belirterek; 1.000,00 TL maddi, 100.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiş, 24.01.2024 tarihli dilekçesi ile tedavi giderleri için talebini 2.439,60 TL, sürekli iş göremezlik tazminatı için 638.059,03 TL'ye yükseltmiştir.
 
 …
@@ -141,6 +155,8 @@ A.Ş. yönünden işleyecek avans faizi ile, davalı ... yönünden işleyecek y
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231066700)
 
 Mahkemece bozmaya uyularak verilen karar, davacı ve davalı şirket vekili tarafından duruşmasız, davalı ... vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 09.06.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir …
 
@@ -163,6 +179,8 @@ Davacılar vekilinin vekalet ücretine yönelik temyiz itirazının kabulü ile 
 
 ## Yargıtay 3. HD 2026/2957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216729600)
+
 Davacı vekili; müvekkiline 23.08.2017 tarihinde davalı hastanede davalı doktor ... tarafından laparoskopik nefrektomi ameliyatı yapıldığını, ameliyatında davalı ...’in yeterli özeni göstermediğini, ameliyat sırasında bağırsağının delindiğini, 7 gün hastanede kaldığını, ağrılarının geçmediğini, hastaneden çıktıktan sonra tekrar ağrıları nedeniyle ...
 
 …
@@ -179,6 +197,8 @@ hassasiyet derecesi gözetildiğinde davacı lehine makul ve uygun manevi tazmin
 Temyiz olunan Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2026/2944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219107300)
 
 Davalı şirket vekili; müteveffanın ölümünde herhangi bir kusurlarının olmadığını, tüm sorumlulukların yerine getirildiğini, komplikasyonlar hakkında hastaya bilgi verildiğini savunarak davanın reddini istemiştir.
 

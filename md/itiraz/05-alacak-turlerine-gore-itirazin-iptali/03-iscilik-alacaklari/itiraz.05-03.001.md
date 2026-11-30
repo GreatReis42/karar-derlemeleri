@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686522000)
+
 Davacı vekili 08.03.2011 tarihli dava dilekçesinde; davalının, müvekkilinin şirketinde çalıştığı süre içerisinde kullandığı konut kredisini ödemede güçlük çektiğini, aradaki güven ilişkisine dayalı olarak bankaya ödemelerin müvekkili tarafından yapıldığını, 30.000TL’yi aşan bu ödemelerin davalıdan tahsili gerektiğini ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla 25.000TL'nin ödeme tarihlerinden itibaren işleyecek yasal faizi ile birlikte tahsiline; birleşen dosyadaki 08.03.2011 tarihli dava dilekçesinde ise, aynı kredinin icra takibine konu olması sonrasında müvekkilinin iyi niyetli davranarak 05.01.2010 tarihinde banka ile yapılan protokol ile davalının dosya borcuna kefil olduğunu, bu tarihten sonraki vekâlet ücreti dâhil tüm ödemelerin müvekkili tarafından yapıldığını ve borcun kapatıldığını, defalarca istemesine rağmen davalının ödeme yapmadığını, bu nedenle ... 2.
 
 …
@@ -70,6 +72,8 @@ Davacılar-birleşen davada davalılar vekilinin yerinde görülmeyen tüm temyi
 
 ## Yargıtay 9. HD 2026/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201856000)
+
 Davacı vekili dava dilekçesinde; davalı işverenin müvekkilinin iş sözleşmesinin sona erdirilmesi aşamasında kıdem tazminatının 12 taksitte ödeneceğini belirterek kıdem tazminatına ilişkin bordro düzenlediğini, ilk taksitin ödendiğini ancak diğer taksitlerin ödenmediğini, .... İcra Müdürlüğünün 2023/7633 Esas sayılı takip dosyasıyla bakiye kıdem tazminatı için icra takibi başlatıldığını ve davalı işverence itiraz edildiğini, davacı ve onlarca çalışanın kıdem tazminatının 12 taksit şeklinde ve faizsiz olarak ödenmesini kabul etmediğini ileri sürerek itirazın iptali ile icra takibinin devamına karar verilmesini ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -85,6 +89,8 @@ Uyuşmazlık, dava konusu kıdem tazminatının ödenmesi hususunda taraflar ara
 Temyiz olunan Bölge Adliye Mahkemesi kararının usulden BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/10209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193787600)
 
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; müvekkilinin davalının alt ... nezdinde 18.09.2002-26.08.2022 tarihleri arasında temizlik personeli olarak çalıştığını, iş sözleşmesinin emeklilik nedeniyle feshedildiğini, son ücretinin 6.070,84 TL olduğunu, yol ve yemeğin işveren tarafından karşılandığını, müvekkilinin ödenmeyen başkaca işçilik alacaklarının da bulunduğunu, kıdem tazminatına ilişkin olarak davalı aleyhine başlatılan ... . İcra Müdürlüğünün 2022/18273 Esas sayılı takip dosyasına davalı tarafça haksız şekilde itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini; davalı aleyhine takip miktarının %20’sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -102,6 +108,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/6756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203116700)
+
 Davacı vekili dava dilekçesinde; davacı asılın 14.12.2011 - 18.06.2014 tarihleri arasında davalı işverenin Irak Basra'daki konut inşaatı projesinde arıtmacı/sıhhi tesisatçı olarak önce aylık 1.500,00 USD devamında ise 2.000,00 USD ücret, üç öğün yemek, servis ve lojman karşılığında çalıştığını, ücretlerinin geç ödendiğini, 2014 yılına ait son altı aylık ücretin ise tam ödenmediğini, ödenmeyen ücret alacakları için davalı aleyhine ilâmsız takip başlatıldığını, davalı tarafından takibe itiraz edilmesi üzerine itirazın iptali davası açıldığını ve müvekkili lehine sonuçlandığını, iş sözleşmesinin davalı tarafından haksız olarak feshedildiğini, fazla çalışma yaptığını, hafta tatili günlerinde, ulusal bayram ve genel tatil günlerinde çalıştığını; ancak karşılığının ödenmediğini ileri sürerek kısmi dava olarak kıdem ve ihbar tazminatları ile belirsiz alacak davası yoluyla fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti alacakları ve asgari geçim indirimi alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +126,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 6. HD 2025/2649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202148100)
+
 Davalı vekili asıl ve birleşen dosyalarda cevap dilekçelerinde; yapılan icra takipleri ve açılan davalarda ... İcra Daireleri ve mahkemelerinin yetkili olmayıp, ...
 
 …
@@ -130,6 +140,8 @@ Dolayısıyla bakiye 475.938,81 TL alacağın, duvar ve kalıp işçilik alacağ
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2024/16397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117388000)
 
 Davacı vekili dava dilekçesinde; davalı işverenin müvekkilinin iş sözleşmesinin sona erdirilmesi aşamasında kıdem tazminatının 12 taksitte ödeneceğini belirterek kıdem tazminatına ilişkin bordro düzenlediğini, ilk taksitin ödendiğini ancak diğer taksitlerin ödenmediğini, İstanbul Anadolu 15. İcra Müdürlüğünün 2023/7549 Esas sayılı dosyasıyla bakiye kıdem tazminatı için icra takibi başlatıldığını ve davalı işverence itiraz edildiğini, davacı ve onlarca çalışanın kıdem tazminatının 12 taksit şeklinde ve faizsiz olarak ödenmesini kabul etmediğini ileri sürerek itirazın iptali ile icra takibinin devamına karar verilmesini ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -147,6 +159,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2024/13280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091437800)
+
 Davalı vekili cevap dilekçesinde; davacının ilk itirazın iptali davasını 07.03.2019 tarihinde açmış olduğunu ve bu davanın dava şartı yokluğundan reddedildiğini, bunun üzerine ilk dava tarihinden 1 yıl geçtikten sonra 24.03.2020 tarihinde arabulucuya başvurarak 21.04.2020 tarihinde eldeki davanın açıldığını, dolayısıyla davanın 1 yıllık hak düşürücü süreden sonra açıldığını, ikalenin davalının iradesi fesada uğratılarak imzalatıldığını, davacının fesih iradesinin davalı işçiye ulaşmasından sonra yapılan anlaşmanın ikale olarak değerlendirilemeyeceğini, davacının amacının işe iade davasından vazgeçilmesini sağlama olduğunu savunarak davanın reddine ve kötüniyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -160,6 +174,8 @@ sözleşmesi kapsamında ödenen kıdem tazminatı miktarının mahsup edilerek 
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2024/12324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101674500)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 2006 yılı Haziran ayından bu yana davalı nezdinde deniz trafik operatörü olarak görev yaptığını, davacı ile aynı işi yapmakta olan çalışma arkadaşları arasında ücret ve diğer özlük hakları yönünden eşitsizlik yaratıldığını, davalının 4857 sayılı İş Kanunu'nun (4857 sayılı Kanun) 5 inci maddesinde yer alan eşitlik ilkesini ihlal ettiğini iddia ederek davacının mahrum kaldığı ücret ve diğer alacak farklarının ve eşit davranma ilkesine aykırı tutum nedeniyle dört ücreti tutarında tazminatın davalıdan tahsilini, birleşen İstanbul 10.
 
@@ -180,6 +196,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 11. HD 2024/6339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070718300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya satışını yaptığı ve teslim ettiği ürünler nedeniyle haklı alacağını talep ettiğini, müvekkili tarafından davalı yana muhtelif hastane ve sağlık ekipmanlarının satışının yapıldığını, anılan satışlara konu ürünler ve faturaların davalı yana teslim edildiğini, müvekkilinin talebinin, taraflar arasındaki ticari ilişki nedeniyle bakiye alacağının tahsiline ilişkin olduğunu, müvekkili şirketin ticari kayıtları gereğince davalı taraftan alacağını müteahhit kez davalıdan talep ettiğini, borcun ödenmemesi üzerine davalı aleyhine İstanbul Anadolu 4.
 
 …
@@ -196,6 +214,8 @@ kapsamında davacıya gönderilmiş bir ayıp ihbarı olmadığı, ayıp iddias�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2024/6301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029894900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -216,6 +236,8 @@ Mahkemenin 16.03.2015 tarihli ve 2014/358 Esas, 2015/243 Karar sayılı kararıy
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089102900)
 
 Mahkemece, verilen eğitim karşılığında davalının 3 yıllık çalışma taahhüdünde bulunduğu, ancak 3 yıllık taahhüt süresini tamamlamadan ve haklı bir neden olmaksızın iş akdini feshederek başka bir şirkette çalışmaya başladığı, bu kapsamda taraflar arasındaki sözleşmeye göre bilirkişi ...'un düzenlemiş olduğu 07.08.2015 tarihli raporda ayrıntılı ve gerekçeli olarak belirlendiği üzere davalının 5.005 Euro tutarındaki alacağı takas ve mahsup edildikten sonra davacı tarafın toplam 25.188,15 Euro alacağı bulunduğu, bu nedenlerle belirlenen alacak miktarı üzerinden itirazın iptaliyle takibin devamına karar verilmiştir.
 

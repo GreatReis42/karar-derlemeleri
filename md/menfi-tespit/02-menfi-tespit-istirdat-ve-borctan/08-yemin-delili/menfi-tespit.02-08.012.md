@@ -67,6 +67,8 @@ Diğer davalı ...'un yönünden yapılan incelemede ise; Takip konusu bonoda, b
 
 ## İstanbul BAM 16. HD 2025/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147223200)
+
 MAHKEME KARARI: İstanbul 4.Asliye Ticaret Mahkemesi'nin 03/02/2023 tarihli 2021/338E. - 2023/96K.sayılı kararıyla; "... davacı yan, iddiasını ispat edemediğinden, davacı yanın bu haliyle borçlu olmadığını da belgeleyecek başkaca bir delili olmadığından ve dava dilekçesinde de yemin deliline dayanmamış olduğundan, yemin hakkı hatırlatılmayarak davanın reddi, davacının kötüniyet tazminat talebinin ispatlanamadığından ve şartları oluşmadığından reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 …
@@ -105,6 +107,8 @@ ihtiyati tedbir kararının uygulandığı nazara alınarak davalı lehine alaca
 
 ## Tekirdağ BAM 4. HD 2025/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141554700)
+
 Davalı ....... vekili cevap dilekçesinde özetle; ....... İcra Hukuk Mahkemesinin .......
 
 …
@@ -132,6 +136,8 @@ Davacılar vekili dava dilekçesinde özetle; davacılardan ....... Sanayi ve Ti
 
 ## İstanbul BAM 16. HD 2025/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124319100)
+
 G E R E K Ç E: Dava, icra takibinden sonra açılan takibe konu bonodan dolayı borçlu olmadığının tespiti davasıdır. Mahkemece davanın kabulüne, davalı ... aleyhine kötüniyet tazminatına hükmedilmesi talebinin reddine, davalı ... Ticaret A.Ş.’nden alacağın %20’si kadar kötüniyet tazminatı alınmasına karar verilmiş, karara karşı davalılar vekili istinaf yargı yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davalılar vekili tarafından, davacının bonoya karşı borçlu olmadığını yazılı belge ile ispatlaması gerektiği ve Mahkemece delil kabul edilen Whatsapp yazışmalarının ve sesli mesajların delil niteliğinde olmadığı belirtilerek istinaf talebinde bulunulmuştur.
 Davacı tarafından dosyaya sunulan Whatsapp yazışmalarının ve ses kayıtlarının davalı ...’ya ait oldukları alınan bilirkişi raporu ve dosyaya gelen ... numaralı telefon hattının davalı ...’ya ait olduğuna dair bilgi, davalı ...’nun anlık fotoğraflarının mevcut olması, ilk derece Mahkemesince dinlenen ses kayıtlarının aynı kişiye ait olduğunun belirlenmesi ile ... tarafından davacıya gönderildikleri tespit edilmiş olup, bu Whatsapp yazışmaları ve ses kayıtları ile, davaya ve takibe konu senedin davalı ...’nun talebi üzerine davacı tarafından hatır senedi olarak düzenlendiği anlaşılmıştır. O halde, mahkemece Whatsapp yazışmaları ve sesli Whatsapp mesajlarının delil olarak değerlendirilerek, davacının borçlu olmadığının tespitine karar verilmesinde hukuka aykırılık yoktur. Davalı taraf yemin deliline de dayanmadığından, davalı vekilinin istinaf talebinin esastan reddine karar verilmiştir.
 
@@ -140,6 +146,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 …
 
 ## İstanbul BAM 16. HD 2025/369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123883000)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda, davacı tarafından aslı sunulan senet fotokopisinin incelenmesinde her iki senedin fotokopisinin yanına "ödendi" ibaresi yazılarak altının imzalandığı, davalı asilin isticvabında taraf "ödendi" yazısının ve imzanın kendisine ait olduğunu ancak "ödendi" yazısının senet bedelinin ödendiğine ilişkin olmadığını, senedin temelini oluşturan borcun alacaklısı olan ...'e ödeme yapıldığına ilişkin olarak yazıldığını beyan ettiği, "ödendi" yazısının senet borcunun ödendiğine karine olarak yazıldığı yönünde kanaat oluştuğundan, ispat yükü üzerinde olan davalı tarafa "ödendi" ibaresinin dosya borcu ile ilgili olup olmadığı hususunda yemin delili hatırlatıldığı, davacı tarafın "ödendi" ibaresinin senet borcunun ödendiğine dair davalı tarafından yazıldığı hususunda yemin ettiği, davacının davalının icra takibinde kötüniyetli olduğunu ispatlayamadığı gerekçesiyle, davanın kabulü ile davaya konu senetlerden dolayı davacının davalıya borçlu olmadığının tespitine, davacının kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
@@ -157,6 +165,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf talebinin HMK'n
 ödemelerin davacı defterlerinde kayıtlı olmadığı, davacı defterlerinde fatura karşılığında nakit ödeme yazılarak borcun sıfırlandığı, davalı defterlerinde ise davalının davacıdan 113.079,60 TL tutarında alacaklı olarak göründüğü bilirkişi raporu ile sabittir. Davalı taraf kendi ticari defterlerine göre ödeme hususunu ispat edememiştir. Ayrıca davacı tarafından davalı adına dava dışı 3. Kişi ve şirket hesabına gönderildiği söylenilen miktarların icra takibine konu faturadan kaynaklı olarak gönderildiğine dair dosyada herhangi bir delil yoktur. Faturanın ibraz tarihinden önce davalı alacaklıya gönderilen ödemelerin icra takibine konu olan faturadan kaynaklı avans ödemesi olduğuna dair de dosyada herhangi bir delil bulunmamaktadrı. Davacı taraf dava dilekçesinde açıkça yemin deliline başvurmadığından Mahkememizce yemin teklif hakkı davacı tarafa hatırlatılmamıştır. Tüm açıklanan bu nedenlerle davacının davasını ispatlayamamış olması nedeni ile davanın reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2025/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127953000)
 
 İLK DERECE MAHKEME KARARI:Mahkemece, Bakırköy... İcra Dairesi'nin ... sayılı kambiyo senetlerine özgü haciz yoluyla takip dosyasında, alacaklının davalı, borçlunun davacı olduğu, ödeme emrinin davacıya tebliğ edildiği ve davacının ödeme emrine itiraz etmediği; davacının başvurusu üzerine bedelsiz senedi kullanma suçundan başlatılan Bakırköy CBS'nin 2021/8073 soruşturma sayılı dosyasında kovuşturma yapılmasına yer olmadığına kararı verildiği, bu karara karşı davacının itirazı üzerine Bakırköy 4. Sulh Ceza Hakimliği'nin 2021/8084 D. iş sayılı kararıyla itirazın reddedildiği ve kararın kesinleştiği; davacının bononun zorla imzalattırıldığı ve teminat senedi olduğu iddiasını kesin delillerle ispat edemediği, yemin deliline de dayanmadığı ve bonodaki imzaya da itiraz etmediği gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -187,6 +197,8 @@ Tüm dosya muhtevası birlikte değerlendirildiğinde; mahkememizce yargılamaya
 Esas sayılı takip dosyasında, takibe konu edilen 85.000,00 TL miktarlı, 30/09/2022 tanzim, 30/12/2022 vade tarihli bonodan dolayı takipten önce ödenen 60.000,00 TL yönünden borçlu olmadığının tespitine, icra tehdidi altında fazla ödenen 80.952,00 TL'nin davalıdan istirdadı ile davacıya verilmesine, davalının tahsil ettiği bedeli yeniden takibe koyması nedeniyle takip öncesi ödenen 60.000,00 TL üzerinden %20 oranında hesaplanan 12.000,00 TL kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 ## Ankara BAM 21. HD 2025/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132843600)
 
 Davacı; Ankara 3. İcra Müdürlüğü'nün 2019/13633 esas sayılı takip dosyasında davalı tarafından, aleyhine ipoteğin paraya çevrilmesi yoluyla ilamlı takip başlatılarak satış için Ankara Gayrimenkul İcra Müdürlüğü'nün 2020/569 sayılı dosyasına talimat gönderildiğini, davalı ...'nun, ... Motorlu Araçlar Tic.Ltd.
 

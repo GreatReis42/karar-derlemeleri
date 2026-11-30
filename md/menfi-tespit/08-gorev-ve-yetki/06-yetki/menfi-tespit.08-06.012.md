@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2023/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867789400)
+
 Davalı vekilinin cevap dilekçesinde özetle; davalının yerleşim yerinin Gebze olması sebebiyle yetki itirazında bulunduklarını, davacı şirketin vadeli çekleri ile birlikte sipariş verdiği, davalı şirketin ürünleri teslim ettiğini, 2019 yılında davacı şirketin ekonomik krize girerek siparişleri iptali yoluna gittiğini, davacı şirketin en son 19.12.2018 tarihinde yazılı sipariş verdiğini ve bu siparişine konu ürünlerin teslim edildiğini, davacı şirketin bu tarihten sonra ileri vadeli çeklerini vermesine rağmen siparişini göndermediğini, taraflar arasındaki ihtilafın ise bu sebepten kaynaklandığını, davacı şirketin Beşiktaş 17.Noterliğinin 21.03.2019 tarih ve .... yevmiye nolu ihtarnamesi ile 5 adet çekten kaynaklı ürün siparişlerinin gönderilmediği gerekçesiyle ihtarname gönderildiğini, bu ihtarnameye karşı Kartal 15.Noterliğinin 27.03.2019 tarih ve .... yevmiye nolu ihtarnamesi ile siparişlerin davalı şirkete ulaşmadığı, sipariş verilmişse buna ilişkin belge gönderilmesinin istendiğini, dava konusu 01.12.2018 tarihli ve 31.500 TL bedelli çekin davacı şirkete 21.12.2018 tarihinde iade edildiği, 23.03.2019 ve 26.04.2019 vadeli 30.000'er bedelli çeklerin davalıya ödendiğini, 11.05.2019
 ve 15.06.2019 vadeli ve 17.500 TL bedelli çekler yönünden ise feragat edilmiş olması nedeniyle hükümsüz olduğunu, davacı taraf çek ile ödemesini yapmış olduğu ürünlerin siparişini vermediği ve teslim almak istememiş olması sebebi ile davalı tarafın ticari kar kaybının mevcut olduğunu beyanla haksız davanın reddi ile davacı tarafın %20 kötü niyet tazminatına mahkum edilmesini savunduğu anlaşılmıştır.
 
@@ -35,6 +37,8 @@ Somut uyuşmazlıkta taraflar arasında ticari ilişki ve bu ticari ilişkiye ba
 her ne kadar davalı tarafça davacının ürün siparişinde bulunmaması sebebi ile davalının mahrum kaldığı karın hesaplanması gerektiği ileri sürülmüş ise de davalı tarafın mahrum kaldığı karı somutlaştırmadığı, bu hususta usulüne uygun, harcı yatırılarak açılmış bir karşı dava bulunmadığı, davalının mahrum kaldığı bir kar varsa ayrıca dava açmasına engel bir durumun da bulunmadığı, 15.06.2019 tarihli ....seri numaralı 17.500,00-TL bedelli çek sebebi ile davacının borçlu olmadığı ve davalıya 75.889,73-TL fazla ödeme yapıldığına ilişkin olarak verilen kararda usule, yasaya aykırı bir yön bulunmadığı, gerekçede hata edilmediği anlaşılmakla anlaşılmakla davalı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Gaziantep BAM 11. HD 2023/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881859500)
 
 Davalı vekili, yetki itirazlarının olduğunu, yetkili mahkemenin .......
 
@@ -52,6 +56,8 @@ Uyuşmazlık; icra takibine ve davaya konu çekte bulunan ve inkar edilen imzan�
 
 ## İstanbul BAM 16. HD 2022/2251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844069100)
+
 TEDBİRE İTİRAZIN REDDİ KARARI; İstanbul 12. Asliye Ticaret Mahkemesi, dosya üzerinde inceleme yaparak 21/06/2022 tarihli 2021/639 E. sayılı ara kararıyla; "...Açık yasa hükmünden de anlaşılacağı üzere takipten önce açılan menfi tespit davalarında takibin durdurulması yönünden tedbir kararı verilmesine herhangi bir engel yoktur. Her ne kadar yetkisiz mahkemede hükmedilmişse de dosya kapsamında yer alan tedbir kararı hukuka ve dosya içeriğine uygun olmakla davalı vekilinin tedbirin kaldırılması yöndeki itirazlarının reddine" Ancak yine açık yasa hükmüne göre icra takibinin durdurulmasına dair tedbir kararı verilirken alacağın %15'i oranında teminat alınması gerekmektedir. Dosyadaki tedbir kararının teminatsız olarak verildiği ve ileride ortaya çıkması muhtemel zararlar bakımından teminat alınması gerektiği yasa hükmünden de anlaşıldığından davalı vekilinin teminata yönelik itirazının kabulüne karar verilerek davacının davaya konu alacaklısı ...
 A.Ş.'ye ait 09.03.2020 vade tarihli 154.000,00 TL tutarlı; borçluları ... ve ... olan bono tutarının %15'i oranında teminat yatırması halinde tedbire hükmedilmesi gerektiği anlaşılmakla davalı vekilinin itirazının kısmen kabulü kısmen reddine" karar verilmiştir.
 
@@ -60,6 +66,8 @@ A.Ş.'ye ait 09.03.2020 vade tarihli 154.000,00 TL tutarlı; borçluları ... ve
 H Ü K Ü M: Yukarıda açıklanan nedenlerle:1-Davacılar vekilinin istinaf isteminin resen gözetilen sebeplerle kabulü ile, 6100 sayılı HMK'nın 355 ve 353/1-a-6 maddesi gereğince, İSTANBUL 12. ASLİYE TİCARET MAHKEMESİ'nin 21/06/2022 tarihli 2021/639 E sayılı ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/2145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843106100)
 
 İHTİYATİ HACZE İTİRAZIN REDDİ KARARI:İstanbul 6.Asliye Ticaret Mahkemesi'nin 28/04/2022 tarih ve 2022/409 D.İş - 2022/444 Karar sayılı ek kararıyla; "İİK'nın 258. maddesinde ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verileceği belirtilmiş, bu madde de ihtiyati hacizde yetkili mahkemenin belirlenmesi hususunda HMK'nın yetkiye ilişkin hükümlerine atıfta bulunulmuştur. Kambiyo senetlerinden doğan alacaklar aranacak alacak niteliğinde olduğundan bu alacaklar için 6098 sayılı TBK'nın 89/1. Maddesi gereğince uygulanamaz. Çekten kaynaklanan borcun alacaklısı borçlunun yerleşim yerinde, birden fazla borçlu bulunması halinde borçlulardan birinin yerleşim yerinde, çekin keşide yerinde, ödeme yerinde ihtiyati haciz talebinde bulunabilir. Ayrıca, muhatap bankaya ibraz edilen ancak karşılıksız kalan çeke dayalı borç, bu şekilde aranması tüketildikten sonra, götürülecek borç niteliği kazanır ve HMK’nın 10. maddesi uyarınca ifa yeri olarak TBK.'nın 89. madde hükmü nedeniyle, alacaklının ikametgah yeri mahkemesi de ihtiyati haciz talebinde yetkili mahkeme haline gelir.
 Bu husus dikkate alındığında ihtiyati haciz talep eden alacaklının ikametgahının İstanbul/Şişli olduğu, ihtiyati haciz talebine dayanak yapılan çekin süresi içerisinde bankaya ibraz edilerek karşılıksız işlemine tabi tutulması nedeniyle aranacak borç vasfını yitirip götürülecek borç haline dönüştüğü, dolayısıyla alacaklının muamele merkezinin bulunduğu yer olan İstanbul Mahkemeleri'nin ihtiyati haciz kararı vermeye yetkili mahkemelerden olduğu ve muaccel olan para borcu için İİK'nın 257/1. maddesindeki yasal koşulların gerçekleştiği anlaşılmakla ihtiyati hacze itiraz eden vekilinin yetki itirazına itibar edilmemiştir. İhtiyati hacze itiraz edenler vekili ihtiyati hacze itiraz dilekçesinde ihtiyati hacze dayanak çekteki imzaya itiraz etmiş ise de, bu itiraz sebebinin İİK'nun 265. maddesinde sınırlı olarak sayılan itiraz sebeplerinden olmadığı dolayısıyla ihtiyati hacze itiraz yoluyla incelenemeyeceği, çekişmeli nitelikteki esas menfi tespit davasında dikkate alınacağı kanaatine varılmakla bu yöndeki itiraza itibar edilmemiştir.
@@ -70,6 +78,8 @@ Bu husus dikkate alındığında ihtiyati haciz talep eden alacaklının ikametg
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-İhtiyati hacze itiraz eden ... vekilinin istinaf talebinin KABULÜNE,2-İstanbul 6.Asliye Ticaret Mahkemesi'nin 2022/409 D.İş, 2022/444 K. sayılı dosyasında verilen 15/03/2022 tarihli ihtiyati haciz kararı ile 28/04/2022 tarihli ihtiyati tedbire itirazın reddine ilişkin ek kararın, ihtiyati hacze itiraz eden ... yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/2083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842948100)
 
 İLK DERECE MAHKEMESİNİN KARARI: "....Davanın kabulü ile davacıların İstanbul Anadolu ... İcra Müdürlüğünün ...
 
@@ -82,6 +92,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayıl�
 
 ## İzmir BAM 17. HD 2022/1985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841177300)
+
 Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde Davacının İzmir 21. İcra Müdürlüğü'nün 2017/5219 E. Sayılı dosyasının borcun sebebi olarak, Antalya 9. İcra Müdürlüğü'nün 2015/3979 E. Sayılı dosyasına icra tehdidi altında ödenmek zorunda kalınan dosya kapanma bedeli olarak gösterildiği anlaşılmakla bu talebin icra tehdidi altında ödenen bedelin istirdadı niteliğinde olduğunun kabulü gerekmiştir. Davanın İzmir 21. İcra Müdürlüğü'nün 2017/5219 E. Sayılı dosyası ile yapılan takibe yapılan itirazın iptali davası olduğu dikkate alındığında icra müdürlüğünün yetkisininde İstirdat davası kapsamında değerlendirilmesi gerekmiştir. İ.İ.K md. 72/son "Menfi tespit ve istirdat davaları, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının yerleşim yeri mahkemesinde de açılabilir." hükmünü içermektedir. Bir davada birden fazla genel ve özel yetkili mahkeme varsa davacı bu mahkemelerden birinde dava açma hususunda bir seçimlik hakka sahiptir.
 Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa o zaman seçme hakkı davalı tarafa geçmektedir, (aynı yönde Yargıtay 17.Hukuk Dairesi'nin 23/09/2013 tarih 2013/9042 Esas 2013/12620 Karar). Davalı İcra takibine yapmış olduğu yetki itirazında Antalya İcra Müdürlüklerinin yetkili olduğundan bahisle yetki itirazında bulunmuştur. Buna göre istirdattan kaynaklanan eldeki davada yetkili icra dairesi ile mahkemelerin Antalya icra dairleri ve mahkemeleridir.
 
@@ -90,6 +102,8 @@ Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz v
 sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835865100)
 
 G E R E K Ç E: İlk derece mahkemesince, çeke dayalı olarak yapılan ihtiyati haciz talebinin kabulüne karar verildiği, borçlulardan ... San. ve Tic. Ltd. Şti. vekilinin mahkemenin yetkisine ve kararın esasına karşı itirazda bulunduğu , mahkemenin itirazın reddine karar verdiği, itiraz eden vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır. İlk derece mahkemesinin ek kararının gerekçesinde; İİK 258. Madde yollaması ile İİK 50. Madde ve İİK 50. Madde yollaması ile HMK hükümlerinin uygulanacağı, HMK 10. Madde ve TBK 89. Maddesine göre para borçlarının, alacaklının ödeme zamanındaki yerleşim yerinde ödeneceği, alacaklı ... Faktoring'in adresinin İstanbul olduğundan bahisle yetki itirazının reddine karar verildiği açıklanmıştır. İhtiyati haciz isteyen taraf, çeke dayalı olarak ihtiyati haciz talebinde bulunmuş olup, dayanak çekin keşide yerinin ve muhatap bankanın bulunduğu yerin Denizli olduğu anlaşılmaktadır.Çekten kaynaklanan borcun alacaklısı borçlunun yerleşim yerinde, birden fazla borçlu bulunması halinde borçlulardan birinin yerleşim yerinde, çekin keşide yerinde veya muhatap bankanın bulunduğu yerde ihtiyati haciz isteyebilecektir. Dosyanın incelenmesinde itiraz eden ...
 Şirketinin adresinin Denizli ili olduğu, diğer borçlular lehtar ... Ltd. Şti.'nin adresinin Bağcılar/İstanbul , ... Ltd. Şti.'nin adresinin Sultanbeyli/İstanbul, ciranta ... Tic. Ltd. Şti.'nin adresinin Sarıyer/İstanbul olduğu, ... Şirketinin adresinin İstanbul Ticaret Mahkemelerinin yargı çevresinde bulunduğu ve ihtiyati haciz kararı veren İstanbul 7. Asliye Ticaret Mahkemesi'nin yetkili olduğu anlaşılmakla, ... Otomotiv Şirketi vekilinin mahkemenin yetkisine ilişkin istinaf başvurusunun haklı olmadığı kanaatine varılmıştır. İlk derece mahkemesinin kararının gerekçesinde;
@@ -118,6 +132,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2022/1833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843966600)
+
 GEREKÇE: Talep, İİK.'nın 265 vd. maddeleri kapsamında ihtiyati hacze itiraza ilişkindir. İİK 265. madde gereğince "borçlu kendisinin yokluğunda verilmiş olan ihtiyati haczin dayandığı nedenlere, yetkiye ve teminata" itirazda bulunabilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder.İhtiyati haciz kararına ancak İİK 265.madde de yazılı sebeblerle itiraz edilebilir. İhtiyati haciz yargılamasında tahkikat yapılması mümkün bulunmamaktadır. Bunun dışında menfi tespit, istihkak veya itirazın iptali davasında ileri sürülebilecek hususlar, ihtiyati haciz kararına itiraz olarak ileri sürülemez.6102 sayılı TTK'nun 776/1-d ve f maddesi uyarınca; senette ödeme yeri ile düzenlenme yerinin yazılı olması gereklidir.Somut olayda ihtiyati haciz talebinin dayanağı olarak gösterilen senette düzenleme yeri ile ödeme yeri gösterilmediğinden kambiyo vasfına sahip değil ise de içeriği itibariyle borçlu şirket yönünden adi yazılı borç senedi hükmündedir. İİK nun 50. maddesi ile yetkili mahkemenin belirlenmesinde HMK hükümlerine atıfta bulunulmuştur. HMK'nın 17. Maddesinde yetki sözleşmesinin geçerli olması için tarafların tacir olması şartı aranmaktadır.
 İhtiyati haciz talebine dayanak belge de İstanbul Anadolu Mahkemelerinin yetkili olduğu kabul edilmiştir. İhtiyati haciz talebinde bulunan ...'in tacir olduğu ticaret sicil kayıtlarından anlaşılmaktadır. Şirket yönünden taraflar arasındaki yetki sözleşmesi geçerli olduğundan borçlu vekilinin mahkemenin yetkisine itirazı yerinde değildir. Bunun dışında ihtiyati haciz kararı borç ikrarı mahiyetindeki senede dayalı verildiği ve yaklaşık ispat koşulu sağlandığı anlaşıldığından itiraz eden ...Ltd. Şti'nin itirazın reddine yönelik ek kararda isabetsizlik görülmemiştir.Diğer bdrçlu ... ise senedi aval veren sıfatıyla imzalamıştır. TTK’nın 702. maddesinin 2. fıkrası gereğince "aval veren kişinin teminat altına aldığı borç, şekle ait noksandan başka bir sebepten dolayı batıl olsa da aval verenin taahhüdü geçerlidir". Bu hükme göre aval verenin, sadece kambiyo senedindeki zorunlu şekil eksikliğini ileri sürebileceği düzenlenmiştir. (20.04.2018 tarihli ve 2017/4 E., 2018/5 K. sayılı İçtihadı Birleştirme Kararı). Nitekim aynı hususlara Yargıtay HGKnun 06.10.2020 tarihli ve 2017/12-268 E., 2020/729 K. sayılı kararında da değinilmiştir.
 Şekil eksikliğinden kasıt, kambiyo senedinin kanunda geçerlilik şartı olarak öngörülen herhangi bir şekil eksikliğinden dolayı geçersiz olmasıdır. Bononun şekil nedeniyle geçersiz olması halinde aval de hükümsüz olur (H.Pulaşlı, Kıymetli Evrak Hukuku, 5. Baskı, Ankara 2017, s.193). Somut olayda da ihtiyati haciz talebine dayanak gösterilen senet kambiyo vasfına sahip olmadığından itiraz eden ... tarafından verilen aval hükümsüzdür.Bu nedenle mahkemece muteriz ...'nın itirazının kabulü yerine reddine karar verilmesi doğru olmamıştır. Açıklanan nedenlerle; mahkemece ihtiyati haciz kararı ...'nın avalist olması nedeniyle verildiğinden itirazının kabulü gerekirken reddi doğru görülmemiştir.İtiraz eden ... vekilinin istinaf başvurusunun kabulüne, bu yönüyle ek kararın kaldırılmasına,itirazının kabulüne, ... hakkındaki ihtiyati haciz kararının kaldırılmasına, şirketin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -125,6 +141,8 @@ GEREKÇE: Talep, İİK.'nın 265 vd. maddeleri kapsamında ihtiyati hacze itiraz
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati hacze itiraz eden ...Ltd. Şti vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2022/1809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843428400)
 
 Mahkemece; davacının takibe konu 30/01/2015 vade tarihli bono yönünden bedelsizlik iddiasını ispat edememesi ve bu yönüyle de icra takibine konu bonoya ilişkin ödeme neticesinde istirdat talebinin yerinde olmadığı gerekçesiyle davanın reddine, kötü niyet tazminatı talebi yönünden şartları oluşmadığından davalının da kötü niyet tazminatı talebinin reddine karar verilmiş, hükme karşı davacı vekilince istinaf yasa yoluna başvurulmuştur.
 
@@ -138,9 +156,13 @@ Davacı vekili; mahkemece ödemeye dair mahsup fişleri nin değerlendirilmediğ
 
 ## Ankara BAM 13. HD 2022/1720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843521700)
+
 Somut olayda, menfi tespit istemi ile davanın tüketici mahkemesine açıldığı, Ankara 8.Tüketici Mahkemesince de Ankara Asliye Hukuk Mahkemesine görevsizlik kararı verildiği, Ankara 21.Asliye Hukuk Mahkemesince de davanın ticari dava olduğu kabul edilerek Asliye Ticaret Mahkemesine görevsizlik kararı verildiği ancak Ankara 4.Asliye Ticaret Mahkemesince verilmiş bir görevsizlik kararı bulunmadığı anlaşılmaktadır. Ankara 8.Tüketici Mahkemesi ile Ankara 21.Asliye Hukuk Mahkemesinin karşılıklı görevsizlik kararı bulunmadığı böylece mahkemeler arasında karşılıklı verilmiş ve kesinleşmiş görevsizlik ve yetkisizlik kararları bulunmaması nedeniyle merci tayini koşulları oluşmadığından dosyanın Mahkemesine iadesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 43. HD 2022/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845074600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Yüksek Yargıtay 11.
 
@@ -167,6 +189,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 20. HD 2022/1311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802733400)
+
 Davacı vekili dava dilekçesinde özetle; davalının, müvekkilinden bankada kullanmak maksadı ile çeke ihtiyacı olduğunu belirttiğini, müvekkilinin de buna istinaden davalıya Türkiye ... Bankası Karaçulha Fethiye Şubesine ait bulunan 25.04.2022 vade tarihli 2001621 seri no.lu 100.000,00-TL bedelli çek ile Türkiye ...
 
 …
@@ -187,11 +211,15 @@ Davacı vekilinin istinaf itirazlarının ESASTAN KABULÜNE; Muğla Asliye Ticar
 
 ## İstanbul BAM 16. HD 2022/1284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782877800)
+
 GEREKÇE: Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. Mahkemece, davaya konu ve takibe dayanak olan senedin iş akdi sırasında imzalatıldığının iddia edilmesi nedeniyle senedin düzenlenmesine neden olan temel ilişkinin iş (hizmet) sözleşmesi olup olmadığı hususunun uyuşmazlık konusu olduğu, bu uyuşmazlığın çözümünde İş Mahkemelerinin görevli olduğundan bahisle görevsizlik kararı verilmiştir. Hüküm davalı vekili tarafından yargılama gideri ve vekalet ücreti yönünden istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.6100 Sayılı HMK'nın 331/2. maddesi uyarınca görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmedeceğinden, mahkemece bu aşamada yargılama gideri ve vekalet ücreti konusunda karar verilmemesi isabetli olduğundan davalı vekilinin istinaf isteminin reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816399400)
 
 Dava, davalı şirket ile banka arasında düzenlenen ticari işletme rehni kapsamında davalı şirketin borçlu olmadığının tespitine, davalı şirketçe davacıya satılan rehinli emtianın borcunun ödendiğinin tespitine, davalı banka ile davalı ... arasında düzenlenen temlik sözleşmesinin muvazaa nedeniyle iptali ile ticari işletme rehini kapsamında rehinli olan satıma konu makineler üzerindeki rehinin ödeme ile sona erdiğinin tespiti taleplerine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda, mahkemenin yetkisizliği nedeniyle davanın usulden reddine ve doyanın yetkili mahkemeye gönderilmesine karar verilmiş; bu karara karşı, bir kısım davalılarca, yasal süreler içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davacı, Kahramanmaraş ...
 Noterliğinin 14.02.2009 tarihli işlemiyle yapılan düzenleme şeklindeki ticari işletme rehini sözleşmesine konu edilen makinelerin müvekkilince satın alındığını, düzenlenen fatura borcunun çekle ödendiğini, düzenlenen çeklerin davalı bankaca makine rehini sözleşmesi kapsamında alınarak tahsil edilmesi nedeniyle sözleşme kapsamında davacı veya davalı şirketin rehin alacaklısı bankaya borçlu olmadığının tespitine, bankanın olmayan bir borcu temlik etme hakkı ve yetkisi olmadığının tespitine, bankaca yapılan temlik sözleşmesinin hükümsüz olduğunun tespiti ile ve iptaline, 10.01.2009 tarih ve 2009/149 sayı ile Kahramanmaraş Ticaret Sicil Memurluğunda tescil edilen işletme rehini tescilin hükümsüzlüğüne ve terkinine ve ihtiyati tedbir kararı verilmesini talep ve dava etmiştir. Davacının talebi, HMK'nın 110. maddesinde düzenlenen davaların yığılması şeklinde ileri sürülmüş olup, dava değeri üzerinden harcın ödenmesi esastır.

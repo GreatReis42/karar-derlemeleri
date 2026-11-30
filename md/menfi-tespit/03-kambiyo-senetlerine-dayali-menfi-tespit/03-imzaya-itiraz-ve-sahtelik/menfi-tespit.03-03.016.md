@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814112300)
+
 İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir. ...'' hükmünü içermektedir. İhtiyati tedbire ilişkin 6100 Sayılı HMK'nın 389. maddesindeki genel düzenlemeye göre, mevcut durumda meydana gelebilecek bir değişme sebebiyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir yine aynı kanunun 390/3. maddesinde ihtiyati tedbirin diğer şartları, ''tedbir talep eden taraf, dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır. '' şeklindedir. Yargıtay uygulamasında, yaklaşık ispat kuralının uygulanmasında Hakim, iddianın ağırlıklı ihtimal olarak doğruluğunu kabul etmekle birlikte, zayıf bir ihtimal de olsa aksinin mümkün olduğu ihtimalini de gözetmelidir.
 Bu sebepledir ki ihtiyati tedbire karar verilirken, haksız olma ihtimali de dikkate alınarak talepte bulunandan kural olarak teminat alınır ancak ihtiyati tedbir şartları mevcut değilse, Yasa'nın öngördüğü ölçüde ispat edilememişse, ihtiyati tedbir isteminin reddine karar verilmelidir. Eldeki davada, davacının tedbir isteminin dayanağı, keşide tarihinin tahrif edildiği iddiası ile lehdar kaşesinin sahte olmasına ilişkin olmakla, yargılamada gelinen aşamada henüz iddia soyut niteliktedir. Bu husus teknik değerlendirmeyi gerektirmekle, çekte tahrifat yapıldığına/ sahteliğe dair henüz somut bir delil sunulmamış/ toplanmamıştır. Keşide tarihi çekin zorunlu unsurlarından olup kural olarak keşide tarihi değiştirilirse keşidecinin değişiklik yanına paraf/ imza atmış olması lazım gerekir ancak paraf/ imza bulunmadığı takdirde senet metninde yazan tarih keşide tarihi sayılır. Tarihin kimin tarafından değiştirildiğinin yaklaşık ispatı henüz dosyada bilgi- belge ve delille desteklenmemektedir.
 
@@ -46,6 +48,8 @@ Diğer yandan salt sahtelik iddiasında bulunulmasının takibin durdurulması b
 
 ## İstanbul BAM 44. HD 2022/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811368100)
+
 Bu hukuk dalının amacı, bir yandan takip alacaklısının alacağına kavuşması için borçlu veya üçüncü kişilerin çıkarabilecekleri zorlukları ortadan kaldırmak, diğer yandan kötüniyetli takiplere karşı takip borçlusunun kendisini korumasını sağlayacak hukuki çareler bulmak, bu arada takipten etkilenen üçüncü kişilerin menfaatlerini korumak, takip işlemlerinin yapılması sırasında insan hak ve hürriyetlerinin ihlal edilmesini önlemektir. İcra iflas hukukunun en önemli kaynağı İcra Ve İflas Kanunu olup, bu Kanun, icra ve iflas takibinden, tahsile kadar uygulanması gereken usul hükümlerini düzenlemektedir. 6100 sayılı Hukuk Muhakemeleri Kanunu, İcra ve İflas Kanunu'nda bir hüküm olmayan hallerde, ancak İcra ve İflas Kanunu'nda açıkça gönderme olması (İİK 50, 68/a-4 gibi) veya bu kanunun özel veya genel hükümlerine aykırı olmaması (zorunlu dava arkadaşlığı) hallerinde uygulanabilir. Bu ilkeler ışığında HMK'nın 209/1. maddesinin ilamsız icra takiplerine etkisi değerlendirilmelidir.
 Bu maddeye göre “adi bir senetteki yazı veya imza inkar edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz.” Bu maddenin icra takiplerinde uygulanması gerektiğine ilişkin olarak İcra ve İflas Kanununda bir hüküm bulunmamaktadır. 6100 Sayılı Hukuk Muhakemeleri Kanunu yargılama usullerini düzenleyen genel nitelikte bir kanun iken, 2004 Sayılı İcra ve İflas Kanunu ise takip hukukuna ilişkin özel nitelikte bir kanundur. Eldeki davadan önce, icra takibine girişilmiş olması sebebiyle takip hukukuna ilişkin kurallar uygulanmaya başladığından özel nitelikteki İİK'nın 72/3. maddesindeki "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemeyeceği" şeklindeki özel nitelikteki emredici düzenlemeye rağmen genel kanun olan HMK'nın 209/1. maddesine göre takip hukukuna ilişkin sonuç doğuracak şekilde ihtiyati tedbir yoluyla icra takibinin durdurulmasına karar verilmesi mümkün değildir. HMK'nın 209/1. maddesi mahkemelerdeki yargılamalara ilişkin olarak adi senedin hiçbir işleme esas alınamayacağını ve delil olarak kullanılamayacağını öngörmekte olup icra takibine etkisi yoktur.
 
@@ -59,6 +63,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 16. HD 2022/1263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786170400)
+
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 7.Asliye Ticaret Mahkemesi'nin 26.09.2019 tarih ve 2017/488 Esas - 2019/866 Karar sayılı kararıyla; "... tüm deliller hep birlikte değerlendirildiğinde, ispat ve sorumluluğun davacı vekilinde olması koşulu, davanın özü yönünden ıspat koşulunun sağlamadığı, davacının davaya konu çekten dolayı borçlu olmadığı yönündeki iddiasını ispatlayamadığı, İstanbul 13.İcra Hukuk Mahkemesinin 2017/414 esas sayılı dosyasında alınan bilirkişi raporunda davaya konu çekteki imzanın davacı şirket yetkilisi ...'ın eli ürünü olduğunun tespit edildiği, icra takibinde borçluların ... ve ... olduğu, işbu davanın 24/05/2017 tarihinde açıldığı, icra takibinin ise 30/05/2017 tarihinde yapıldığı anlaşılmakla davalı ... yönünden davanın reddine karar verilmiş, davalı ... yönünden ise vazgeçme nedeniyle karar verilmesine yer olmadığına karar verilmiş, İstanbul ...
 
 …
@@ -70,6 +76,8 @@ Mahkemece davacı şirket yetkilisinin huzurda imza ve yazı örnekleri aldırı
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin sair yönler incelenmeksizin KABULÜNE, 2-Bakırköy 7.Asliye Ticaret Mahkemesi'nin 26/09/2019 tarih, 2017/488 E. - 2019/866 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 7. HD 2022/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753968900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece 05/10/2021 tarihli ara karar ile "İhtiyati tedbir talebinin, taraflar yönünden geçerli olmak üzere kısmen kabulü ile 17/08/2016 düzenleme, 31/08/2021 vade tarihli, 7.438.000 TL meblağlı, dava konusu senedin icra takibine konu edilememesine," 17/11/2021 tarihli ara karar ile "İtirazın duruşmalı olarak değerlendirilmesine karar verilerek, 17/11/2021 tarihine duruşma açılmıştır.
 
@@ -90,6 +98,8 @@ HÜKÜM:Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf 
 
 ## İstanbul BAM 44. HD 2022/983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779962800)
+
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, 2004 Sayılı İİK'nın 72. maddesi gereğince açılan menfi tespit davasıdır. Davacı vekili, ... Bankası E-5 Pendik şubesine ait keşidecisi ... Tic Ltd Şti olan ... hesap no: ... çek nolu, 30/04/2015 keşide tarihli 48.000,00 TL tutarlı çekten dolayı, davalı tarafından İstanbul ...
 İcra Müdürlüğünün ... esas sayılı dosyası ile icra takibine başlandığını,çekteki ciranta imzasının kendisine ait olmadığını, çekin rızası hilafına çıktığını, bu çekten dolayı borçlu olmadığının tespiti ve çekin istirdadını talep etmiş, davalı vekili, çekin meşru hamili olduğunu, çeki usulüne uygun faktoring sözleşmesiyle devraldıklarını, ayrıca icra dosyası borcunun keşideci tarafından ödendiğini ve davacının bu davayı açmakta hukuki yararının bulunmadığını, çek istirdadı talebinin de haksız olduğunu savunarak davanın reddini talep etmiş, mahkemece davanın menfi tespit yönünden kabulüne, istirdat yönünden dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş, iş bu karar davalı vekili tarafından yukarıdaki sebeplerle istinaf edilmiştir. 48.000,00 TL meblağlı çekten dolayı, davalı tarafından İstanbul ...
 İcra Müdürlüğü'nün ... esas sayılı dosyası ile icra takibine başlandığı, dosya borcunun, diğer davalı borçlu keşideci tarafından 08.06.2020 tarihinde tamamen ödendiği, iş bu davanın ise dosya borcu kapatılmadan önce 29.05.2020 tarihinde, yani dosya borcu ödenmeden açıldığı, bu durumda dava tarihi itibarıyla davacının bu davayı açmakta hukuki yararının bulunduğu, zira, hamil ve diğer cirantaların davacıya rücu ihtimalinin bulunduğu, bu dava sonucunda verilen kararın 3. Kişilere karşı sonuç doğuracağı, bu sebeplerle davalı vekilinin bu yöndeki istinaf sebebinin haklı olmadığı anlaşılmıştır.
@@ -102,6 +112,8 @@ Yargılama sırasında takibe konu senedin kaybolmuş olduğu tespit edildiğind
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KISMEN KABULÜ ile, 2- İstanbul 12. Asliye Ticaret Mahkemesinin 26/06/2018 tarih, 2015/569 E., 2018/651 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778714400)
 
 DAVALI ...'IN SAVUNMALARININ ÖZETİ :
 
@@ -122,12 +134,16 @@ davacı lehine tazminata hükmedilebilmesi için, borçluyu menfi tespit davası
 
 ## İstanbul BAM 16. HD 2022/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770595800)
+
 G E R E K Ç E: İcra takibinden sonra açılan menfi tespit davasında ilk derece mahkemesince, takibe konu çek bedelinin ödendiğinden bahisle davanın kabulüne, kötüniyet tazminatı talebinin reddine karar verilmiş, davalılar vekili ve katılma yoluyla davacı vekili istinaf başvurularında bulunmuştur. Davacı vekili, katılma talepli istinaf başvurusunda, çek aslının iadesi talebinin reddine karar verilmesinin yerinde olmadığını ileri sürmüştür. Davacı vekilinin dava dilekçesinde, takibe konu çek aslının iadesini talep etmesine rağmen, mahkemece gerekçede bu talebin reddedildiğine yönelik bir açıklama ve gerekçeye yer verilmediği gibi, hüküm de kurulmadığı, talep hakkında olumlu olumsuz bir karar verilmemesinin, HMK 297/2 maddesine aykırılık teşkil ettiği anlaşılmakla, davacı vekilinin katılmalı istinaf başvurusunun esasa yönelik sebepleri bu aşamada incelenmeksizin kabulüne karar verilmiştir.
 Davalılar vekilinin istinaf başvurusunda, mahkemece ödeme belgesinin aslının incelenmeden karar verildiğini, cevap dilekçelerinde imzaya itiraz haklarını saklı tuttuklarını, belge fotokopisine dayanılarak karar verilmesinin usule uygun olmadığını ileri sürdüğü, mahkemece belge aslının davacı tarafça ibrazının istenilerek, 30/11/2016 tarihli ödeme belgesinde isim ve imzası olan davalı ...'ün imzanın kendisine ait olup olmadığı konusunda isticvabı ile, imza inkarı halinde usulünce imza incelemesi yaptırılması, imzanın kabulü halinde ise belge içeriğindeki beyanların ve ödeme belgesi olarak kabul edilip edilemeyeceğinin tartışılarak hasıl olacak sonuca göre karar verilmesi gerekirken, belge aslı incelenmeksizin karar verilmesi yerinde görülmediğinden, davalılar vekilinin istinaf başvurusunun kabulüne, taraf vekillerinin istinaf başvuruları kabul edilmekle, mahkeme kararının kaldırılmasına, dosyanın yargılamaya devam edilmek üzere mahkemesine gönderilmesine karar verilmiştir.
 
 H Ü K Ü M: Yukarıda açıklanan nedenlerle:1-Davacı vekilinin katılmalı istinaf başvurusunun esasa yönelik sebepler incelenmeksizin KABULÜNE, 2-Davalılar vekilinin istinaf başvurusunun KABULÜNE, 3-İstanbul 18. Asliye Ticaret Mahkemesi'nin 01/07/2019 tarihli 2018/427 Esas-2019/638 Karar sayılı kararının 6100 Sayılı HMK 353/1-b-2, HMK 355. madde gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772654100)
 
 Zorla alıkonulmadım, tehditte edilmedim, kimse tarafından da bana fiili müdahalede bulunulmadı doktor raporu da almak istemiyorum, kendi rızam ile feragat dilekçesini imzaladım, kimseden davacı ve şikayetçi değilim" şeklindeki beyanı üzerine kovuşturmaya yer olmadığına karar verildiği, aynı konudaki 2016/65059 soruşturma 2016/34953 karar sayılı karar ile mükerrer başvuru nedeniyle kovuşturmaya yer olmadığına karar verildiği, kararların kesinleştiği tespit edilmiştir. Takip alacaklısı ... 21/08/2015 tarihinde takip borçlularından herhangi bir alacağı olmadığını ikrar etmiş olup, mahkeme dışı ikrar niteliğindedir. Daha sonra da bu beyanın baskı altında verildiğini iddia etmiş olduğundan, davacı tarafça Bakırköy ...
 İcra Dairesi'nin ... takip sayılı dosyasına konu bonodan dolayı borçlu bulunmadığının tespiti davası açılarak lehe karar alındığı iddia ve ispat edilmediğinden, beyaza imza niteliğinde boş verilen senedin sonradan doldurulması halinde senedi veren sorumlu olacağından, bu dosyanın haciz işlemi sırasında verildiği iddia edilen 50.000,00 TL tutarlı çekteki imza inkar edilmediğinden, davalılardan ...'in 21/08/2015 tarihinde takip borçlularından herhangi bir alacağı olmadığına ilişkin mahkeme dışı ikrarının nazara alınmamasında usul ve yasaya aykırılık bulunmadığından, istinaf sebebinin reddine karar verilmiştir. 3-Davacı tarafın talebi; Bakırköy ... İcra Dairesi'nin ... takip sayılı dosyasından gelinen hacizde protokol uyarınca verdiği 50.000,00 TL tutarlı çek ve takip dosyasına ödenen tahsil harcının tahsili için başlatılan takibe yapılan itirazın iptali olup, verilen çekteki imza inkar edilmemiştir. Davacı tarafça Bakırköy ...
@@ -138,6 +154,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hu
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 7. Asliye Ticaret Mahkemesi'nin 29/05/2018 tarih ve 2016/624 E. 2018/535 K. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748756800)
 
 İİK 72.maddesindeki düzenlemede, icra takibinden önce açılan menfi tespit davasında tedbir talep edilebileceği ve mahkemece teminat karşılığı tedbir kararı verilebileceği belirtilmiş olup, maddenin düzenlenme şekli nazara alındığında; mahkemeye dosya kapsamı nazara alınarak tedbirin kabul veya reddi yönünde karar verme yetkisi tanındığı görülmektedir. Teminatın depo edilmeye hazır olunduğunun belirtilmesi tek başına tedbir kararı verilmesi için yeterli değildir. Davacı tarafın haklılığının o an itibariyle ihtimal dahilinde olması gerekir. Mahkemece; dosya kapsamına uygun olarak talep sahibince ileri sürülen iddiaların yargılamayı gerektirdiği, delillerin toplanmadığı belirtildiğinden, gerekçede dosya kapsamına ve yasal düzenlemelere aykırılık bulunmadığından istinaf sebebinin reddine karar verilmesi gerekmiştir. İhtiyati tedbir, geçici hukuku korumalardandır. Davacı taraf HMK 390/3 maddesi uyarınca davanın esası yönünden haklı olduğunu yaklaşık ispat etmek zorundadır. Davacı taraf dava konusu çekte keşideci konumunda olup, imzasını inkar etmemiştir. Lehtarın imzasının sahteliği iddiası ile dava açmıştır.
 Mahkemece, talep yönünden davasının esası hakkında ihsası rey oluşturmayacak ancak, dosya kapsamı ile verilen ara karar arasında bağlantıyı sağlayacak gerekçe oluşturulması gerekmektedir. Davacı kendi imzasını inkar etmediğinden, keşideci imzasının davacıya aidiyeti sabit olup, lehtarın imzasının iddia gibi sahte olup olmadığı, yargılama sırasında tarafların sunacakları deliller ile tespit edileceğinden, yargılamayı gerektirip, bu aşamada dosyaya sunulan delillerle belirlenmesi mümkün değildir.

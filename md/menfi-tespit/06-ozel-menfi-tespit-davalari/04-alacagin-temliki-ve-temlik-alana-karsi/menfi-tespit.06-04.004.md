@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/4753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954605300)
+
 Davacı vekili dava dilekçesinde; müvekkillerinin dava dışı ...'dan aldıkları borç para karşılığında boş senet verdiklerini, borcun ödenmesine rağmen senedin iade edilmediğini, davalı ...'den alınan borç para karşılığında da senet verdiklerini, borcun ödendiğini, davalının iade ettiği senedin davalıya verilen senet olmadığını anladıklarını, müvekkilleri aleyhine başlatılan icra takibine konu senedin dava dışı ...'a verilen senet olduğunu, konu hakkında suç duyurusunda bulunulduğunu ileri sürerek müvekkillerinin takip nedeniyle davalılara borçlu olmadığının tespitine ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ Davalılar vekilinin diğer temyiz itirazlarının REDDİNE,2. Mahkeme kararın�
 
 ## Yargıtay 11. HD 2023/4489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954499200)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile ...'nun selefi olan ...'nun şirket adına toplamda 469.599,94 TL ödeme yaptığı, ...'nun %50 ... 'ın %50 hissedar olduğu şirketin tasfiyesine karar verildiği, ...'nun alacak haklarını ...'na devrettiği, ...'nun öncelikle bu alacağını tasfiye edilen bu şirketten talep etmesi gerekiyor ise de aynı tarafların aynı konuda İstanbul 2. Asliye Ticaret Mahkemesi 2017/146 E. ve 2018/1118 K. sayılı kararı ile dava açıldığı mahkemenin öncelikle şirketten tahsilat yapılması gerekçesiyle davayı reddettiği yapılan temyiz başvurusu üzerine Yargıtay 11. Hukuk Dairesi'nin 2019/1636 E. ve 2020/4738 K. numaralı kararı ile taraflar arasında şirketin diğer vergi borçları için açılan davada şirketin bir kısım vergi borçlarından ötürü temlik eden ortağın takibe maruz kaldığı kamu idaresinin alacağının 6183 sayılı Yasa'nın 35 inci maddesi çerçevesinde kamu borçlusu şirketten tahsil edemeyeceğini değerlendirerek ortağa yöneldiği bu durumda davaya konu alacağın da şirketten tahsil edilemeyeceği kabul edilerek işin esası ile ilgili karar verilmesi gerektiği gerekçesi ile kararın bozulduğu, Yargıtay 11.
 Hukuk Dairesi'nin bu kararı gereği tasfiye edilen şirketin bu borcu ödeyemeyeceği anlaşılmış olup davacı ...'nun şirkete başvuru yapmaksızın doğrudan ... 'a başvuru yapmasınun hukuka uygun olduğu, alacak miktarı sabit olup ...'nun yaptığı 469.599,94 TL'nin yarısı olan 234.799,97 TL olduğu, İstanbul Anadolu 22. İcra Dairesinin 2014/6775 E. sayılı icra takibi incelendiğinde 234.800,00 TL asıl alacak için ve işlemiş faizler için takip yapıldığı, bu durumda 234.799,97 TL'lik asıl alacak yönünden itirazın iptali davasının kabulü gerektiği, takip tarihinden önce borçlu ... temerrüte düşürülmediğinden işlemiş temerrüt faizinin istenemeyeceği, İtirazın iptali davasının 27.03.2015 tarihinde açıldığı, menfi tespit davasının açılış tarihi 17.02.2015 tarihi olup henüz itirazın iptali davası açılmadan bu dava açılmış ise de icra dosyası incelendiğinde icra takibine yapılan itirazın tarihinin ise bu tarihlerden önce 31.03.2014 tarihinde yapıldığı ve icra müdürlüğünün takibi durdurma kararı verdiği bu aşamada artık davacısı ... yönünden icra takibi durduğundan ayrıca menfi tespit davası açmasında hukuki yararı bulunmadığı, gerekçesiyle, birleşen İstanbul Anadolu 17.
 Asliye Hukuk Mahkemesi ile açılan davacısı ...'nun davalısı ... 'a yönelik itirazın iptali davasının kısmen kabulüne, asıl davada davacısı ... davalısı ... olan menfi tespit davasından önce icra takibi itiraz üzerine durdurulmuş olduğundan davacının bu davayı açmakta hukuki yararı olmadığından dava şartı yokluğundan menfi tespit davasının reddine karar verilmiştir.
@@ -52,6 +56,8 @@ Asliye Hukuk Mahkemesi ile açılan davacısı ...'nun davalısı ... 'a yöneli
 Asıl davada davacı birleşen davada davalı vekili vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954195100)
 
 Mahkemece 07.11.2018 tarih, 2016/1266 E. ve 2018/1199 K. sayılı kararı ile asıl ve birleşen davaların kabulüne karar verilmiş, asıl ve birleşen davada davalılardan Başer Faktoring A.Ş. vekili ve ... tarafından temyiz edilmiştir.
 
@@ -65,6 +71,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/3084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947398900)
+
 Davalı ... vekili cevap dilekçesinde; davanın tarafları bakımından dosyanın tefrik edilmesi gerektiğini, zamanaşımı taleplerini saklı tutarak davacıların dava dilekçesinde hangi davalıdan hangi nedenle ne kadar alacak talebinde bulunduklarının ve taleplerini neye dayandırdıklarını belirtmeleri gerektiğini, müvekkilinin diğer davalı bankadan davacıların alacaklarını temlik aldığını, davacıların mimarlık ve danışmanlık hizmetlerinin ne ile ilgili olduğunu ispatlamaları gerektiğini savunarak davanın reddini ve kötü niyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -77,6 +85,8 @@ davacı tarafça davalı ... 'ye, davalı banka tarafından temlik edilen 228.05
 Bir kısım davacılar vekili ve davalı ... vekili yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 1. HD 2023/3011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917981800)
 
 Davacı, davalı kardeşi ...’in kısıtlı babasından aldığı imzalı boş senedi sonradan kısıtlıyı borçlandıracak şekilde doldurarak, ... 2. İcra Müdürlüğünün 2002/5848 Esas sayılı dosyası üzerinden icra takibi başlattığını, kısıtlıya ait 2112 ada 2 parsel sayılı taşınmazın icra yoluyla satışı üzerine ihale ile taşınmazın davalı ... adına tescil edildiğini, açılan menfi tespit davası neticesinde takip konusu senet nedeniyle kısıtlının borçlu olmadığına karar verildiğini, böylece davalı adına oluşan kaydın yolsuz hale geldiğini ileri sürerek, dava konusu taşınmazın tapu kaydının iptali ile mirasbırakan ... ... adına tescilini talep etmiş, yargılama sırasında taşınmazın el değiştirmesi üzerine yeni malike karşı davaya devam edilmiştir.
 
@@ -95,6 +105,8 @@ Davacı ve tereke temsilcisinin temyiz itirazının kabulü ile hükmün 6100 sa
 
 ## Yargıtay 11. HD 2023/2837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950169200)
+
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine 20.11.2011 tanzim, 30.03.2012 vade tarihli ve 50.000,00 TL tutarlı bonoya dayalı olarak kambiyo senetlerine mahsuz haciz yoluyla icra takibi yaptığını ancak davaya konu senedin davalı ile müvekkilinin abisi arasındaki taşınmaz satışına ilişkin 20.11.2011 tarihli protokolün teminatı olarak düzenlendiğini, müvekkilinin davaya konu bonoda keşideci olarak yer almasının sebebinin ağabeyinin senedin düzenlediği sırada işleri sebebiyle orada bulunamaması olduğunu, müvekkili ile davalı arasında senet düzenlenmesini gerektirir bir ilişki bulunmadığı gibi davalı tarafından protokol hükümlerinin de yerine getirilmediğini ileri sürerek müvekkilinin davaya konu bonoya dayalı olarak yapılan icra takibi sebebiyle davalıya borçlu olmadığının tespiti ile takibin iptaline ve kötü niyet tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -107,6 +119,8 @@ hükmün temlik alan hakkında kurulduğu, temlik edenin senedin teminat senedi 
 Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940310200)
 
 Mahkemece 31.03.2016 tarih, 2014/460 E. ve 2016/237 K. sayılı kararıyla; asıl dava yönünden, taraflar arasındaki ihtilaflı 15.07.2004 tarihli genel kredi taahhütnamesinde tahrifat yapıldığı, davacıların davalı bankaya karşı 50.000,00 TL tutarla sınırlı olmak üzere kefaletlerinin bulunduğu, davacıların Antalya 11. İcra Müdürlüğünün 2012/8101 E. sayılı takip dosyasında davalıya 50.000,00 TL asıl alacak, 3.000,00 TL işlemiş faiz ve 150,00 TL gider vergisi olmak üzere toplam 53.150,00 TL'lik kısmından dolayı borçlu olduğu, bunun üzerinde kalan kısım yönünden ve ayrıca Antalya 11.
 
@@ -121,6 +135,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980326300)
+
 Davacı, ... 20. İcra Müdürlüğünün 2017/3480 Esas sayılı dosyası ile dava dışı ... ... tarafından aleyhine icra takibi başlatıldığını, şirket yetkilisinin yurt dışında olmasından dolayı icra takibinden haberdar olamadığını, bu sebeple takibin kesinleştiğini, takip devam ederken takip konusu alacağın tamamının ... ... tarafından davalıya temlik edildiği ve bu hususun ...
 
 …
@@ -132,6 +148,8 @@ Davacı, ... 20. İcra Müdürlüğünün 2017/3480 Esas sayılı dosyası ile d
 Davacının vekalet ücretine yönelik temyiz itirazının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının 1/f bendinde yer alan "14.233,02 TL" ibaresi hükümden çıkartılarak yerine "22.530,66 TL" söz ve rakamlarının yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932388800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin borçlu olmamasına rağmen İstanbul 6. İcra Dairesinin 2015/3370 E. sayılı dosyasında kredi sözleşmesi nedeniyle borçlu sıfatıyla icra takibi başlatıldığını, müvekkilinin anılan kredi sözleşmesindeki imzasının sahte olduğunu, davalı bankaya bu durumun bildirildiğini, taraflarca bu hususlar ilgili protokol imzalandığını ve banka tarafından müvekkili hakkında takipten feragat edildiğini, anılan icra dosyasının yenilerek 2018/20155 sayılı esasını aldığını, iki yıl sonra müvekkiline tekrardan ödeme emri tebliğ edildiğini, davalıların kötü niyetli olduğunu ileri sürerek müvekkilinin İstanbul 6. İcra Dairesinin 2018/20155 E. sayılı dosyasında borçlu olmadığının tespitine, %20'den az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -148,6 +166,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932096900)
 
 Davacı vekili dava dilekçesinde; müvekkili aleyhine davalı ... tarafından iki adet bonoya dayalı olarak icra takibine girişildiğini, icra takibine konu bonoların müvekkili ile davalılardan ... ve dava dışı .......'in kullanmış olduğu üretici kredi sözleşmesine kefil olmaları sebebi ile verildiğini, dava dışı asıl borçlunun borcunu ödemediğini, bunun üzerine davalı ...'in borcu ödeyerek bonoları bankadan teslim aldığını, babası olan davalı takip alacaklısı ...'e ciro ettiğini, bonolarda müvekkili ile davalı ...'in hukuken aval veren durumunda olduğunu, bu nedenle müvekkilinin borcun 1/3'ünden sorumlu olduğunu ileri sürerek icra takibine konu borcun 2/3 oranına isabet eden 3.455.000.000,00 TL (3.455,00 TL)'lik kısmından borçlu olmadığının tespitine ve kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -169,7 +189,9 @@ Mahkemenin 14.05.2015 tarih, 2015/78 Esas ve 2015/186 Karar sayılı kararı ile
 
 ## Yargıtay 11. HD 2023/1931 K.
 
-Davacı vekili asıl dava dilekçesinde; davalılardan ...’in 22.200,00 TL tutarındaki bonoya dayalı olarak müvekkili aleyhine 37.983,26 TL üzerinden icra takibi başlattıktan sonra alacağı diğer davalı ...’a temlik ettiğini, senede bakıldığında baştaki 2 rakamının sonradan ilave edildiğinin anlaşılacağını, aslında bu senedin müvekkilince 2.200,00 TL bedelle düzenlenip dava dışı Mevlüt Kutlak’a verildiğini, takip sonucunda müvekkillerinin taşınmazlarının haczedildiğini, satış aşamasına geldiğini ileri sürerek Nevşehir 1. İcra Müdürlüğünün 2007/1735 E. sayılı takibine konu borcun aslında 22.200,00 TL olmayıp 2.200,00 TL olduğunun tespitini, %40 oranındaki tazminatın tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934619900)
+
+Davacı vekili asıl dava dilekçesinde; davalılardan ...’in 22.200,00 TL tutarındaki bonoya dayalı olarak müvekkili aleyhine 37.983,26 TL üzerinden icra takibi başlattıktan sonra alacağı diğer davalı ...’a temlik ettiğini, senede bakıldığında baştaki 2 rakamının sonradan ilave edildiğinin anlaşılacağını, aslında bu senedin müvekkilince 2.200,00 TL bedelle düzenlenip dava dışı ...’a verildiğini, takip sonucunda müvekkillerinin taşınmazlarının haczedildiğini, satış aşamasına geldiğini ileri sürerek Nevşehir 1. İcra Müdürlüğünün 2007/1735 E. sayılı takibine konu borcun aslında 22.200,00 TL olmayıp 2.200,00 TL olduğunun tespitini, %40 oranındaki tazminatın tahsilini talep etmiştir.
 
 …
 
@@ -182,6 +204,8 @@ alınarak davacıya verilmesine, manevi tazminat talebi yönünden karar verilme
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931220400)
 
 Davacılar vekili dava dilekçesinde; davalıya borçlarının bulunmadığını, takibe konu bononun sonradan doldurulmuş olabileceğini, kullanılan kredi için fazlasıyla ipotek verildiğini, davalı tarafında ihtiyati haciz kararı alınmış ise de itiraz üzerine kaldırıldığını ileri sürerek Uşak 1. İcra Müdürlüğünün 2018/2116 E. sayılı takip dosyasının dayanağı olan bonodan ötürü borçlu olmadıklarının tespiti ile takibin iptaline ve % 40 kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -199,6 +223,8 @@ Asliye Hukuk Mahkemesinin 2010/52 E. sayılı dosyası ile ilgili olarak davacı
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931218400)
 
 Davacı vekili dava dilekçesinde; dava dışı Aqua Activity Holding SA ile davalılar arasındaki ticari ilişki sebebiyle davalı Foxtrot Shipping Co'nun donatanı olduğu 8972261 IMO nolu M/V Aleksandr Antonov gemisine yağ, yakıt, kumanya, acente masrafları ve gemi adamı ücretleri ile ilgili masraflar yapıldığını, söz konusu masrafların ödenmemesinin ardından taraflar arasında 14.04.2016 tarihinde borcun yeniden yapılandırılması sözleşmesi akdedildiğini, işbu davaya konu gemi ve dava dışı başka gemilere sağlanan hizmetler çerçevesinde imzalanan sözleşmenin toplam bedeli olan 1.007.117,08 usd'nin 01.05.2016 tarihinde ödenmesi konusunda mutabık kalındığını ancak borcun belirlenen vadelerde ödenmediğini, müvekkili şirket ile dava dışı Aqua Activity Holding SA arasında imzalanan temlikname uyarınca müvekkilinin borcun yeniden yapılandırılması sözleşmesinden doğan tüm haklara halef olduğunu, bu kapsamda gemi adamlarına ödenen ücretlerle ilgili 136.799 usd asıl alacak ile sözleşmenin 6.2. maddesinde yer alan faiz şartına göre tespit edilen 42.153,09 usd işlemiş faiz alacağının tahsili için icra takibi başlatıldığını, ancak davalıların kötü niyetli olarak borca itiraz etmeleri üzerine takibin
 durdurulduğunu ileri sürerek, davalıların takibe itirazının iptali ile icra takibinin devamına, alacağın %20'sinden az olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.

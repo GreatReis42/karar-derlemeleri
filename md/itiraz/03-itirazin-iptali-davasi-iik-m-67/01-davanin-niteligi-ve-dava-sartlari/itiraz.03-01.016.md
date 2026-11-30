@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044058900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 08/02/2022 tarih 2021/338 Esas - 2022/49 Karar sayılı kararında;"Dava; sigortalı alıcıya ödenen hasar bedelinin rücuan tahsili talebiyle başlatılan icra takibine itirazın iptali davasıdır.Davacı taraf ... numaralı emtia blok abonman sigorta poliçesi ile sigortalanan sigortalı ... A.Ş.‘ye ait çamaşır makinesi motoru cinsi emtiaların, deniz ve karayolu taşıması sırasında hasarlandığı iddiası ile sigortalısına ödediği hasar bedelinin tazminini talep etmektedir.
 
 …
@@ -39,6 +41,8 @@ Yargıtay 11.Hukuk Dairesi'nin istikrar kazanan son dönem kararlarında; yabanc
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882094800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili olan şirket ile davalı taraf arasında mobilya ve dekorasyon ürünleri satımı konusunda bir ticari ilişkinin mevcut olduğunu ve sözleşme kurduklarını, davalı tarafın talebi doğrultusunda mobilya ve dekorasyon ürünlerinin teslim edildiğini, talep sonrasında 03/04/2017 tarihli Seri A Sıra No:138875 numaralı 12.598,20 TL ve Seri A Sıra No:138876 numaralı 1.339,20 TL tutarındaki mobilya ve dekorasyon ürünlerine iki adet fatura düzenlendiğini ve faturaları davalı borçlu yetkilisine tebliğ edildiğini ve toplam borcun 13.937,40 TL olduğunu ve ödenmediğini, müvekkilinin iyi niyetle alacağını beklediğini fakat alamayacağını anlayınca da 12/06/2017 tarihinde Gölcük İcra Dairesi 2017/1696 Esas sayılı dosyasına alacağı bedelin tahsili için cebri icra yoluna başvurduğunu, ödeme emrinin borçluya 14/06/2017 tarihinde tebliğ edildiğini ve borçlu tarafından müvekkiline borcunun bulunmadığını iddia ettiğini 16/06/2017 tarihinde itiraz edildiğini ve takibin durduğunu belirterek, borçlunun icra takibine yaptığı itirazının iptalini, borçlunun takip konusu borcu takip dosyasında belirtilen takip tarihinden itibaren fiili ödeme tarihine kadar asıl alacağa
 işleyecek yıllık %9 yasal faizle ödemeye ve takip konusu alacağının %20'sinden az olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
@@ -64,6 +68,8 @@ Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığ
 esastan reddine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2023/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872911500)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine vaki itirazının iptali istemine ilişkindir.
 
@@ -97,6 +103,8 @@ mahkemesi kararının usul ve yasaya uygun olduğu anlaşıldığından davacın
 
 ## İstanbul BAM 43. HD 2022/1497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047445000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece "...Dava konusu İstanbul Anadolu ...İcra Müdürlüğünün ... esas sayılı dosyası incelendiğinde ... gemisi Donatanı ... ve ... A.Ş. aleyhine takip başlatıldığı, dava dilekçesinde ... gemisi Donatanı ... ve ...
 
 …
@@ -114,6 +122,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## Ankara BAM 21. HD 2022/1442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848612100)
+
 Davalı vekili cevap dilekçesinde özetle; görev, derdestlik, husumet, hak düşürücü süre itirazı ve zamanaşımı def’inin yanı sıra müvekkili hakkında ayrıca ipoteğin paraya çevrilmesi yoluyla takip yapıldığını, hesap kat ihtarının tebliğ edilmediğini, hesabın yanlış olduğunu bildirerek davanın reddine, davacının % 20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 …
@@ -129,6 +139,8 @@ Müteselsil kefile başvuru şartı gerçekleşmemiş ise takip ve dava şartı 
 savunmanın müteselsil kefil tarafından ileri sürülmesi gereken def'i niteliğinde olduğu, hakimin görevi gereği göz önünde tutulamayacağı ileri sürülmektedir. ( Özen, Burak, Kefalet sözleşmesi, İstanbul 2012, s. 305;) O halde hükmün düzenleniş gayesi ve koruduğu taraf menfaati, esasen davalı müteselsil kefil tarafından yargılama sırasında def'i olarak ileri sürülmemiş olması göz ardı edilerek hükmün salt emredici nitelikte düzenlenmiş olduğundan hareketle işbu düzenlemeye aykırı olarak eldeki davada olduğu gibi davalı müteselsil kefil aleyhine başlatılan ilamsız icra takibine vaki itirazın iptali istemiyle açılan davada ilk derece mahkemesince davanın kısmen kabulüne karar verilmesi üzerine üstelik istinaf kanun yoluna başvuran taraf sadece davacı olduğu halde, aleyhe hüküm kurma yasağına aykırı düşecek şekilde işbu hükme aykırılığın kamu düzenine aykırılık olarak kabulü ile yazılı şekilde davanın reddine dair sayın çoğunluk tarafından verilen karara katılmadığımdan Yargıtay'ın söz konusu bozma ilamına uyularak bozma ilamında belirtilen gerekçe doğrultusunda bir karar verilmesi gerektiği görüşünde olduğumdan sayın çoğunluğun aksi yöndeki direnme kararına katılmıyorum. 22/11/2022 …
 
 ## İzmir BAM 4. HD 2022/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778576700)
 
 Davacı vekili dava dilekçesinde özetle; davalının Ticarethane vasfındaki aboneliğine ait ödenmeyen 2013/3 kaçak bedelinin tahsili amacı ile İzmir 10.
 
@@ -157,6 +169,8 @@ Davacı vekili ile davalı vekilinin tüm istinaf nedenleri yerinde görülmedi�
 
 ## İstanbul BAM 15. HD 2022/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783240400)
+
 Dosya kapsamına göre, taraflar arasında tekstil ürünlerinin boyama işlerinin yapılması konusunda sözlü sözleşme bulunmaktadır. Taraflar arasındaki bu sözleşme niteliğince, TBK'nın 470 ve devamı maddelerinde düzenlenen bir eser sözleşmesidir. Mahkemelerin yetkisi 6100 sayılı HMK'nın 5 ilâ 19. maddeleri arasında düzenlenmiştir. HMK'nın 6. Maddesine göre genel yetkili mahkeme, davalı gerçek ya da tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir. Yerleşim yeri 4721 sayılı Türk Medeni Kanunu hükümlerine göre belirlenir. TMK'nın 19. Maddesine göre gerçek kişilerin yerleşim yeri, sürekli kalma niyetiyle oturduğu yerdir. Aynı Kanunun 51. Maddesine göre tüzel kişilerin yerleşim yeri ise, kuruluş belgesinde başka bir hüküm bulunmadıkça işlerinin yönetildiği yerdir. HMK'nın 10. Maddesine göre sözleşmeden doğan davalar, sözleşmenin ifa edileceği yer mahkemesinde de açılabilir.
 6098 sayılı TBK'nın 89. maddesine göre, borcun ifa yeri konusunda aksine bir anlaşma yoksa, para borçları, alacaklının ödeme zamanındaki yerleşim yerinde; parça borçları, sözleşmenin kurulduğu sırada borç konusunun bulunduğu yerde; bunların dışındaki bütün borçlar, doğumları sırasında borçlunun yerleşim yerinde ifa edilir. Para borçlarının alacaklının yerleşim yerinde ifa edileceğine dair TBK'nın 89. maddedeki kural salt para alacakları ile ilgili olup, eser sözleşmesinden kaynaklanan alacak istemleri yönünden uygulanamayacağı Yargıtay 6. Hukuk Dairesi'nin yerleşik kararlarıyla da kabul edilmektedir. Somut olayda, davacı yüklenici iş bedelinin tahsili için icra takibi başlatmış; davalı/borçlu taraf süresi içerisinde icra dairesinin yetkisine itiraz bulunarak yetkili icra dairesinin Gaziosmanpaşa İcra Daireleri olduğunu bildirmiş; açılan davada da yetkili icra dairesinin Gaziosmanpaşa İcra Daireleri olduğunu, davanın da İstanbul Asliye Ticaret Mahkemelerine açılması gerektiğini belirterek yetki itirazında bulunmuştur.
 İcra takibinde icra dairesinin yetkisine itiraz edilmesi halinde, itirazın iptali için açılan davada öncelikle icra dairesinin yetkili olup olmadığının incelenmesi gerekmektedir.
@@ -168,6 +182,8 @@ Yetkili icra dairesinde icra takibi yapılması itirazın iptali davası yönün
 HÜKÜM: Gerekçesi açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 6. Asliye Ticaret Mahkemesinin 19/04/2022 tarih, 2022/99 esas, 2022/356 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2022/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829632000)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava,davacının,faturaya dayalı bakiye cari hesap alacağının tahsili için davalı aleyhine giriştiği icra takibine vâki itirazın İİK'nun 67.maddesi gereğince iptali ile takibin devamına ve icra inkâr tazminatı istemine ilişkindir.
 

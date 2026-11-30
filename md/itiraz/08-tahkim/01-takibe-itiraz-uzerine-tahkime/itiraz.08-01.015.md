@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726801800)
+
 Dava; Yangın Sigorta Poliçesi kapsamında ödenen hasar bedelinin rücuen tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -35,6 +37,8 @@ Davacı vekilinin istinaf dilekçesinde yer vermiş olduğu sözleşmeden doğan
 TTK 1472. ‘nci maddeden kaynaklanan halefiyet hakkı sigortacıya, zarar sorumlusundan, sigortalısına ödediği sigorta bedeli kadar talep hakkı ve bunun doğal sonucu olarak da zarar sorumlusuna karşı dava hakkını sağlamaktadır. Bu dava türüne doktrin ve uygulamada sigortacının rücu davası adı verilmektedir. Halefiyete dayalı olan rücu davasında, esas itibariyle sigortalının kendisine zarar verene karşı açacağı tazminat davasının, onun halefi sıfatıyla sigortacı tarafından açılmasıdır. Bu anlamda görevli ve yetkili mahkeme ile sözleşme kapsamında belirlenen tahkime ilişkin düzenlemelerde de dava dışı sigortalının hak ve yetkilerinin sigorta şirketine geçmiş olduğunun kabulü kaçınılmaz olacaktır. Somut davada, halefiyet ilkesinin kuralları gereğince dava dışı sigortalı şirket ile davalı arasında düzenlenen yapım sözleşmesinin ilgili maddesinde belirlenen hakem düzenlemesi taraflar yönünden bağlayıcı olduğundan yukarıda yer verildiği üzere davacı vekilinin aksine iddiaları yerinde görülmemiştir.
 
 ## İstanbul BAM 3. HD 2021/2580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687818900)
 
 Ancak usul ekonomisi de dikkate alınarak hakemde açılan davanın tahsil davası olarak görülüp sonuçlandırılması mümkündür.”şeklinde bu konuda içtihadı bulunduğu ,sonuç olarak, Milletlerarası Tahkim Kanunu’nun 6. maddesinin 2. fıkrasında hakemlerin cebri icra organlarını bağlayan ihtiyati tedbir kararı veremeyecekleri kabul edildiği için, aynı organlarının bağlayıcı nihaî karar olan itirazın iptali kararı da veremeyeceği açık olup, bu kapsamda bir an için taraflar arasındaki tahkim anlaşmasının geçerli olduğu kabul edilse bile, öncelikle davalı şirketin bunu arabuluculuk süresi içerisinde ileri sürmemiş olması ve cevap süresinin de süresi içerisinde sunulmamış olması nedeniyle, süresinde sunulmayan tahkim itirazının reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, aynı zamanda itirazın iptali ve takibin devamına karar verilmesi talepli huzurdaki davanın tespit davası niteliğinde olması , tahkime elverişsizliği nedeniyle, yerel mahkemenin tahkim ilk itirazı nedeniyle davanın usulden reddine karar vermesinin usul ve hukuka aykırı olduğu ileri sürülerek, kararın kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan
 inceleme sonucunda; dava , itirazın iptali talebine ilişkindir. Davacı şirketçe, müvekkili şirketin karşılamış olduğu iddia edilen 3.323.249,10 TL giderin tahsili için borçlu aleyhine Büyükçekmece ... İcra Müdürlüğü ... E. Sayılı ilamsız icra takibi başlatıldığı, davalının takibe itiraz ettiği belirtilerek itirazın iptali, icra inkar tazminatına hükmedilmesi istenmiştir. Mahkemece, taraflar arasında 11.08.2015 tarihli iş ortaklığı sözleşmesinin imzalandığı, bu sözleşmenin 18. Maddesi uyarınca " Tüm anlaşmazlıklar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Tahkim hükümlerine göre çözüme bağlanacağı ve Tahkim yerinin İstanbul." şeklinde tahkim şartının öngörüldüğü, sözleşmenin halen ayakta olduğu, davalının cevap dilekçesi ile HMK 413 uyarınca tahkim ilk itirazında bulunduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
@@ -53,6 +57,8 @@ Ankara 14. Asliye Ticaret Mahkemesi'nin 2015/1374Esas, 2019/188Karar sayılı ve
 
 ## İstanbul BAM 9. HD 2021/1987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708364800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat açısından girişilen takibe yönelik itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -65,6 +71,8 @@ Davalı takipten sonra kabulü dahilindeki borcunu ödemiş ise de bu miktarla s
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2021/1868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737195800)
 
 Davalı vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Asliye Ticaret Mahkemesi olduğunu, kusur oranlarının tespiti bakımından ATK'dan rapor aldırılması gerektiğini, hesaplanan tazminattan hatır taşıması ve müterafık kusur nedeniyle indirim yapılıp yapılmayacağı açısından değerlendirme yapılması gerektiğini, maluliyet durumunun tespiti gerektiğini, davacıya SGK tarafından rücuya tabi ödeme yapılıp yapılmadığını, müvekkilinin sorumluluğunun belirlenmesi gerektiğini, davanın sürücü ...... ve .........'a ihbarını, davacının itirazın iptali talebinin ve icra inkar tazminatı talebinin reddi ile %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini dilemiştir.
 
@@ -83,6 +91,8 @@ Davacı vekili müvekkilinin 27/07/2019 tarihinde içinde bulunduğu ......... p
 Sigorta Tahkim Komisyonunun kararı eldeki dosya için kesin hüküm değil ancak delil oluşturabilecek mahiyettedir. Ancak mahkemece davalı sigorta şirketinin tüm itirazlarına rağmen herhangi bir araştırma ve inceleme yapılmamış, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti dosyasındaki aktüerya bilirkişisi raporu dikkate alınarak sonuca gidilmiştir. Sigorta Tahkim Komisyonu maluliyete ilişkin tek taraflı olarak alınan rapora itibar etmiş bu konudaki itirazları değerlendirmemiştir. Şu halde mahkemece hiçbir delil toplanmadan sadece Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararı dikkate alınarak verilen karar yerinde olmamıştır.
 
 ## İstanbul BAM 43. HD 2021/1629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722256400)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece toplanan delilere göre, taraflar arasında 22/08/2017 ve 22/11/2017 tarihli satış sözleşmelerinin yapıldığı ve sözleşmenin 5. maddesinde, taraflar arasında iş bu sözleşmeden kaynaklanan herhangi bir uyuşmazlığın, tahkim yargılaması ile çözüme kavuşturulacağı, tahkim yerinin TOBB tahkim merkezi olduğu belirtildikten sonra işlemlerin İstanbul'da yapılacağının belirtildiği, tahkim itirazının HMK 116. maddesine göre ilk itirazlardan olduğu ve davalının itirazının süresinde bulunduğu, 4686 sayılı Milletlerarası Tahkim Kanununun 4. maddesi uyarınca, tahkim anlaşması, tarafların, sözleşmeden kaynaklansın veya kaynaklanmasın aralarında mevcut bir hukukî ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tümünün veya bazılarının tahkim yoluyla çözülmesi konusunda yaptıkları anlaşma olup, tahkim anlaşmasının, asıl sözleşmeye konan tahkim şartı veya ayrı bir sözleşme ile yapılabileceği, taraflar arasında tanzim edilen sözleşmenin 5. maddesinde, anlaşmazlıkların tahkim yolu ile çözümleneceğinin belirtildiği, tahkim sözleşmesinin sözleşmede yer alan diğer hükümlerden bağımsız olarak değerlendirileceği, tahkim sözleşmesinin tarafları bağlayacak nitelikte ve detayda bulunduğu, bu nedenle,
@@ -104,6 +114,8 @@ Adı geçen şirketin sicil kaydından kurulu olduğu adresin Bakırköy/İstanb
 HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurularının KABULÜNE, istinaf incelemesine konu ilk derece mahkemesi kararının, HMK.'nun 353(1)a-3 uyarınca usulden KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2021/1357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680134400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi Tarafından; "...Sigorta Tahkim Komisyonu’nun 2017/21650 E.– 2017/43306 K. sayılı kararı, karara karşı Sigorta Tahkim Komisyonu'na yapılan itirazın, İtiraz Hakem Heyeti Kararı ile reddedilmesiyle kesinleşmiştir. Söz konusu karara göre, davacı ... için hesaplanan 63.512,00 TL,...(çocuk)... için hesaplanan 7.334,00 TL, ... için hesaplanan 9.075,00 TL, ...( anne) ... için hesaplanan 10.380,00 TL destekten yoksun kalma tazminatı olmak üzere toplamda 90.301,00 TL'nin 25/03/2015 tarihinden itibaren işleyecek yasal faizi, yargılama gideri ve vekalet ücreti ile...
 
@@ -136,6 +148,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 9. Asliye Ticaret Ma
 
 ## İstanbul BAM 17. HD 2021/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700030700)
+
 Bir hak üzerinde uyuşmazlığa düşmüş olan iki tarafın anlaşarak, bu uyuşmazlığın çözümlenmesini özel kişi veya kişilere bırakmalarına ve uyuşmazlığın bu özel kişi veya kişiler tarafından incelenip karara bağlanmasına tahkim denir. Burada söz konusu olan ihtiyari tahkim, yani tarafların rızaları ile başvurabilecekleri tahkim yoludur. Tahkim sözleşmesinin tanımı ve şekli HMK 412. maddede düzenlenmiş, yasa da tahkim Sözleşmesi, tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamı veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşma olarak ifade edilmiştir. İkinci fıkrada, tahkim sözleşmesinin taraflar arasındaki sözleşmenin bir şartı veya ayrı bir sözleşme şeklinde yapılabileceğine yer verilmiştir. Somut davada, tahkim şartı taraflar arasında düzenlenen sözleşmenin içindeki addeler arasında düzenlenmiştir.
 Tahkim itirazı ise aynı yasanın 413. maddesinde düzenlenmiş, tahkim sözleşmesinin konusunu oluşturan bir uyuşmazlığın çözümü için mahkemede dava açılmışsa karşı tarafın ilk itirazda bulunabileceği ve tahkim sözleşmesi, hükümsüz, tesirsiz veya uygulanması imkansız değilse mahkemenin tahkim itirazını kabul edeceği ve davayı usulden reddeceği belirtilmiştir. Somut davada açıklandığı gibi, taraflar arasında oluşturulan sözleşmenin 35.maddesinde, uyuşmazlıkların çözümü, tahkime bırakılmıştır. 4686 sayılı Milletlerarası Tahkim Kanunu ‘nun 1. maddesinde amaç ve kapsam düzenlenmiştir. İflas yoluyla takipte, 2004 sayılı İİK’nın 156. maddesi gereğince Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, alacağının varlığını ispat suretiyle itirazın kaldırılmasını ve borçlunun iflasını talep edebilecektir. 6100 sayılı HMK'nın 116.maddesinde ilk itirazlar düzenlenmiştir. 116/1-b bendinde uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiği itirazın ilk itirazlar arasında sayılmıştır. Davalı, yasal süre içerisinde tahkim ilk itirazında bulunmuştur.
 Borçlunun doğrudan iflasını gerektiren bir durum olmadığı için İİK.nun 155. maddesi hükmüne göre adi takip yolu ile başlatılan iflas prosedüründe tahkim şartı geçerlidir.
@@ -144,6 +158,8 @@ Bu nedenle de söz konusu uyuşmazlık hakem tarafından çözümlenip kesin hü
 
 ## İstanbul BAM 13. HD 2021/1223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046744500)
+
 Dosya kapsamı ile tarafların beyanlarından, yükün alıcısına yani gönderilene teslim edildiği belirli olup konişimentoda yükün alıcısı olan ...'nın cirosunun bulunduğu görülmüştür. Bu durumda konişmentodaki tahkim klozu yükü teslim alan sigortalı- gönderilen açısından geçerli hale gelmiş olup halefiyet hükümlerine göre de davacı sigorta şirketini bağlayacağı değerlendirildiğinden, bu kanaat ışığında tahkim itirazının kabulü ile mahkememizin görevsizliği nedeniyle davanın usulden reddine..."gerekçesi ile, …
 
 …
@@ -151,6 +167,8 @@ Dosya kapsamı ile tarafların beyanlarından, yükün alıcısına yani gönder
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/1114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670613300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, dava konusu hisse devir sözleşmesinin 7. Maddesinde İran Yasalarının uygulanacağı, Adli Makamlarının İran Adli Makamları olduğu ve konunun İran Ticaret Odası Hakemlerinde icra edileceğinin düzenlendiği, davacı tarafından delil olarak sunulan sözleşmenin, davalının muvafakati olmadan geri alamayacağından (HMK.196/1 md.) uyuşmazlığın, sözleşmenin 7.
 
@@ -163,6 +181,8 @@ Sözleşmenin Farsça metninden Türkçe'ye çevrili halinde tahkim şartı bulu
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 25/02/2021 Tarih 2019/1028 Esas 2021/237 Karar sayılı kararın HMK.'nın 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" İstinaf yoluna başvuran davacı tarafından yatırılan 59 …
 
 ## İzmir BAM 17. HD 2021/711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659650900)
 
 Davalı ..... ANONİM ŞİRKETİ; taraflar arasında akdedilen konşimentoda Londra Mahkemelerini yetkisinin kabul edildiğini, bu durumun tarafları bağladığını belirterek, davanın yetkisizlik nedeni ile, işin esasına girilmesi halinde ise esastan reddine karar verilmese gerektiğini savunmuştur.
 
@@ -183,6 +203,8 @@ Sonuç olarak, dava; deniz taşıması sırasında meydana gelen hasardan dolay�
 İzmir 5. Asliye Ticaret Mahkemesi’nce verilen 05/02/2018 tarih ve 2017/637 Esas, 2018/118 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659246300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İzmir 6.
 

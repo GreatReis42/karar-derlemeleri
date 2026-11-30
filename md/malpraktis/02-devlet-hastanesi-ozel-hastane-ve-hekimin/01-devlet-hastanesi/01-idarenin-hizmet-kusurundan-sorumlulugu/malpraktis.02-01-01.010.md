@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/12238 E., 2023/5859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058709200)
+
 01/10/2019 tarihli ve 30905 sayılı Resmî Gazete’de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 5. maddesi ile değiştirilen asıl Yönetmeliğin 6. maddesinin 2. fıkrası bakımından, etkin, verimli ve kesintisiz sağlık hizmeti verilmesi gayesiyle tanı ve tedavi merkezlerinin Yönetmeliğin 5. maddesinin 2. fıkrasında yeniden sınıflandırıldığı, bu sınıflandırma gözetilerek tıp merkezlerinin en az iki farklı uzmanlık alanında en az on uzman hekim kadrosuyla açılmasının öngörüldüğü, böylece önceki düzenlemeye göre A tipi, B tipi, C tipi pek çok tıp merkezinin bünyesinde anestezi, tıbbi biyokimya, tıbbi mikrobiyoloji, radyoloji gibi klinik olmayan uzmanlık dalları bulunduğu dikkate alınarak uzmanlık dallarının klinisyen uzmanlık dallarından olması şartı kaldırılarak kolaylık sağlandığı;
 
 19\. maddesi ile değiştirilen ek 1. maddesinin 2. fıkrası bakımından, 1219 sayılı Kanun’un 12. maddesinin, tabiplik ve diş tabipliği mesleklerini tercih etmiş olanların çalışma koşullarını düzenlediği, bu meslek mensuplarının birden fazla sağlık kuruluşunda mesleklerini icra edebilmeleri için bu çalışmanın öncelikle Sağlık Bakanlığınca yapılan istihdam planlamalarına uygun olması gerektiği, istihdam planlamalarına uygun bir çalışmanın da 1219 sayılı Kanun’un 12. maddesinin 2. fıkrasının her bir bendi kapsamında yapılabileceği, anılan Kanun’un 12. maddesinin 3. fıkrasının 1. cümlesine 26/07/2018 tarihli ve 7146 sayılı Kanun ile “Sağlık Bakanlığınca yapılan istihdam planlamaları çerçevesinde” ibraresinin eklenmesiyle, Anayasa'nın 56. maddesinin Devlete, herkesin hayatını, beden ve ruh sağlığı içinde sürdürmesini sağlamak amacıyla yüklediği planlama yapma ödevinin tabip ve diş tabiplerinin mesleki faaliyette bulunma özgürlüğünün sınırını oluşturduğunun kabul edildiği, Yönetmelik hükmünde de öncelikle 1219 sayılı Kanun'un 12. maddesine atıfta bulunulduğu ve düzenlemenin sebep unsurunun istihdam planlamaları olduğunun belirtildiği, tabiplik mesleğinin kendi doğal sınırları olduğu da
@@ -37,6 +39,8 @@ Netice itibarıyla kısmen davanın reddine …
 
 ## Danıştay 10. D. 2019/10346 E., 2023/5654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060837100)
+
 6698 sayılı Kanun'un 6. maddesinin üçüncü fıkrasının ikinci cümlesi ışığında dava konusu hüküm incelendiğinde, 6698 sayılı Kanun'un 6. maddesinin üçüncü fıkrasında sayma yoluyla belirlenen amaçların dışında başka amaçlara da yer verildiği görülmekle, Kanun'da sayılan kamu sağlığının korunması, koruyucu hekimlik, tıbbî teşhis, tedavi ve bakım hizmetlerinin yürütülmesi, sağlık hizmetleri ile finansmanının planlanması ve yönetimi amaçları arasında yer almayan "...denetleme ve düzenleme..." ibarelerine Yönetmelik hükmünde yer verilerek işleme amaçlarının genişletilmesinde hukuka uyarlık bulunmamaktadır.
 
 Her ne kadar Sağlık Bakanlığı tarafından söz konusu ibarelerin 6698 sayılı Kanun'un 28. maddesinde yer aldığı ve Yönetmelik düzenlemesine bu maddenin dayanak oluşturduğu savunulmuş ise de, Kanun'un "İstisnalar" başlıklı 28. maddesinde, kişisel veri işlemenin kanunun verdiği yetkiye dayanılarak görevli ve yetkili kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarınca, denetleme veya düzenleme görevlerinin yürütülmesi ile disiplin soruşturma veya kovuşturması için gerekli olması durumunda, Kanun'un amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10. maddesi, zararın giderilmesini talep etme hakkı hariç, ilgili kişinin haklarını düzenleyen 11. maddesi ve Veri Sorumluları Siciline kayıt yükümlülüğünü düzenleyen 16. maddesinin uygulanmayacağının düzenlendiği görüldüğünden, davalı idarenin bu savunmasına da itibar edilmemiştir.
@@ -46,6 +50,8 @@ Her ne kadar Sağlık Bakanlığı tarafından söz konusu ibarelerin 6698 sayı
 Anılan nedenlerle, Yönetmeliğin 13. maddesinin birinci fıkrası ile 21. maddesinin üçüncü fıkrasının da iptaline karar verilmesi gerektiği oyuyla anılan hükümler bakımından davanın reddine ilişkin Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2019/10624 E., 2023/4986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037396000)
 
 Davacılar tarafından, ...'in şiddetli baş ağrısı ve görme bozukluğu şikayetleri ile başvurduğu Yalova Devlet Hastanesinde hatalı bir şekilde migren teşhisi ve tedavisi uygulanması sonucu rahatsızlığının ilerlediği, aynı şikayetlerle yeniden başvurduğunda acilen sevk olunması gerektiği söylenmesine rağmen ambulans tahsis edilmeyerek kendi imkanlarıyla ulaştığı Dr. Lütfi Kırdar Kartal Eğitim ve Araştırma Hastanesinde göz tansiyonu tanısıyla yapılan ameliyat sonrasında gözünü kaybettiği, olayda davalı idarenin hizmet kusurunun bulunduğu iddiasıyla bakılan dava açılmıştır.
 
@@ -64,9 +70,13 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı
 
 ## Danıştay 12. D. 2023/3950 E., 2023/3863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034666900)
+
 Dosyanın incelenmesinden; İstanbul ili Bakırköy Dr. Sami Konuk Eğitim ve araştırma Hastanesinde doktor olarak görev yapan davacı tarafından, 89. Dönem Devlet Hizmet Yükümlüsü olarak 30/10/2019 tarihinde Şırnak ili Cizre ilçesi Dr. Selahattin Cizrelioğlu devlet Hastanesine doktor olarak yerleştirildiği, 657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde yer alan atama şartlarını taşımadığından bahisle atamasının yapılmaması işlemine karşı dava açtığı davada; Ankara 23. İdare Mahkemesinin 20/10/2020 tarih ve E:2020/1212, K:2020/1527 sayılı kararıyla işlemin iptal edildiği, iptal kararı üzerine 23/11/2020 tarihinde göreve başladığı ve göreve geç atanmasından kaynaklı 15/12/2019 ile 23/11/2020 tarihleri arasında ödenmesi gereken ücret, maaş, ikramiye, ek ödeme, döner sermaye, performansa dayalı döner sermaye, nöbet ücreti, icap nöbeti, ücreti banka promosyonuna istinaden şimdilik 25.000,00 TL maddi ve 75.000,00 TL manevi tazminatın 15/12/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle davanın açıldığı anlaşılmıştır.
 
 ## Danıştay 8. D. 2021/950 E., 2023/2650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001832900)
 
 Polis Meslek Eğitim Öğrencisi olamaz." görüşüne yer verildiği, akabinde Mahkemenin 29/05/2019 tarihli ara kararı uyarınca davacının Ankara Şehir Hastanesi'ne sevkinin sağlanarak her iki Yönetmelik hükümlerine göre de (gerek ASD gerekse Torakotomi yönünden) Polis Meslek Eğitim Merkezi öğrencisi olup olamayacağının tespiti amacıyla gerekli tıbbi muayenesinin yapılarak, Yönetmelik hükümleri uyarınca öngörülen koşulları taşıyıp taşımadığı hususunda kesin görüşü içerir Sağlık Kurulu Raporunun gönderilmesinin istenildiği, anılan ara kararı uyarınca Ankara Şehir Hastanesi tarafından düzenlenen 02/07/2019 tarih ve 1.246 sayılı sağlık kurulu raporunda her iki yönetmelik hükümleri uyarınca da davacının POMEM öğrencisi olamayacağına karar verildiği, yine Mahkemenin 07/01/2020 tarihli ara kararıyla Ankara Şehir Hastanesi'nden, davacının gerekli muayene ve tetkiklerinin yapılarak 03/01/2018 tarih ve 30290 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Emniyet Teşkilatı Sağlık Yönetmeliği'nin Ek-3-3-A maddesinde sayılan sağlık şartlarına uygunluk taşıyıp taşımadığı tespit edilerek (29/09/2019 tarihli ve 30903 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Emniyet Teşkilatı Sağlık
 Şartları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik de dikkate alınarak) aranan şartları taşıyıp taşımadığı (POMEM öğrencisi olup olamayacağı) hususunda sağlık raporu düzenlenerek mahkemeye gönderilmesinin istenilmesine karar verildiği, ara karar üzerine Ankara Şehir Hastanesi tarafından düzenlenen 23/01/2020 tarih ve 648 sayılı sağlık kurulu raporunda da davacı hakkında "Teşhis Q21.
@@ -76,6 +86,8 @@ Polis Meslek Eğitim Öğrencisi olamaz." görüşüne yer verildiği, akabinde 
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2020/3432 E., 2023/1326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913195800)
 
 Davacı vekili tarafından, "Pelvik ektopik böbrek harici böbreğin rotasyon, füzyon ve pozisyon anomalileri sağlam kabul edilir." cümlesi ile pelvik ektopik böbrek harici pozisyon anomalilerinin sağlam kabul edildiği bunun eşitlik ilkesine aykırı olduğu, idarece hangi gerekçeyle pelvik ektopik böbrek rahatsızlığının polislik mesleğine engel oluşturduğu konusunda bir belirlemenin bulunmadığı bunun hukuka aykırı olduğu ileri sürülmektedir.
 
@@ -92,6 +104,8 @@ Bu itibarla, konunun teknik bilgiyi gerektiriyor olması nedeniyle, adlı tıp k
 Eğitim Merkezi Müdürlüğü'nden ilişiğinin kesilmesine ilişkin 20/02/2020 tarihli işlemin iptali istemiyle açılan davada; ... İdare Mahkemesinin … tarih ve E: …, K:.. sayılı kararında; davacının Emniyet Teşkilatı Sağlık Şartları Yönetmeliği’nin Ek-3-8-A maddesi yönünden sağlık koşullarını taşıyıp taşımadığının belirlenmesi amacıyla sevk edildiği Trabzon Kanuni Eğitim ve Araştırma Hastanesi'nce düzenlenen … tarih ve … sayılı sağlık kurulu raporunda, "Bulgular ve Tanılar; Üroloji (1591) USG: Sağ böbrek normal boyut parankim kalınlığında normal lokalizasyonda, sol böbrek pelvik girimi düzeyinde sol lateralde yerleşimlidir (promontoryum antero-lateral komşuluğunda) Sol böbrek boyutu 95 mm olup renal parankim kalınlığı 13 mm'dir. Bu haliyle hastanın ürolojik cerrahi patoloji düşünülmedi. Kliniğimizce mesleğini yapmasına engel bir durum yoktur. Karar:Emniyet teşkilatı sağlık şartları yönetmeliği madde 8-A-3-ç dilimine uyar. POMEM öğrencisi olur." yönünde kanaat bildirilmesi üzerine ilgili Mahkemece dava konusu işlemin iptaline karar verilmiştir. İdare Mahkemesi kararının davalı idarece temyiz edilmesi üzerine dosyayı inceleyen … Bölge İdare Mahkemesi ... İdari Dava Dairesi … tarih ve E:…
 
 ## Danıştay 10. D. 2022/1654 E., 2023/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992998200)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararıyla; davacının maddi tazminat isteminin reddine, manevi tazminat isteminin kısmen kabulü ile 100.000,00 TL manevi tazminatın davalı idareye başvuru tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine, geriye kalan 300.000,00 TL manevi tazminat isteminin reddine karar verilmiştir.
 
@@ -113,6 +127,8 @@ Y.M.A'nın eylemlerinin tıbbın genel kabul görmüş ilke ve kurallarına uygu
 İdari Dava Dairesinin vermiş olduğu …tarih ve E:…, K:…sayılı temyize konu kararın BOZULMASINA …
 
 ## Danıştay 12. D. 2019/1881 E., 2023/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954651100)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince verilen …tarih ve E:…, K:…
 
@@ -136,6 +152,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptali, tazminat isteminin
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3769 E., 2023/1043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019661500)
+
 Yönetmeliğe ekli ''Hizmet Alanı-Kadro Unvan Katsayıları''nın düzenlendiği (2) sayılı listenin ''Anadal ve Yandal Uzman Tabip ve TUTG Uzman Olanlar'' kısmının bir bütün olarak iptali istenilmiş ise de, dava dilekçesinde yer alan davacının iddiaları ve nihai talebi dikkate alınarak, uyuşmazlığın, Yönetmeliğe ekli (2) sayılı listede tıbbi biyokimya uzmanları için (2,20) olarak belirlenen hizmet alanı-kadro unvan katsayısına hasren incelenerek görüşüldüğü ve davalı idarenin usule ilişkin itirazlarının yerinde görülmediği belirtilerek, …
 
 657 sayılı Devlet Memurları Kanunu'nun 99. maddesi, 100. maddesinin birinci ve üçüncü fıkraları, 101. maddesinin birinci fıkrası, 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanun'un 5. maddesinin birinci ve ikinci fıkraları; anılan Kanun'un 5. maddesinin birinci fıkrası ile verilen yetkiye dayanılarak, davalı idarece hazırlanan Sağlık Bakanlığına Bağlı Sağlık Tesislerinde Görevli Personele Ek Ödeme Yapılmasına Dair Yönetmeliğin ''Amaç'' başlıklı 1. maddesi, 4. maddesinin birinci fıkrasının (d), (I), (n), (p) ve (t) bentleri, 5. maddesinin beşinci ve altıncı fıkraları, 9. maddesinin üçüncü fıkrası, 10. maddesinin üçüncü fıkrası, 17. maddesinin beşinci fıkrasının (b) bendi aktarıldıktan sonra Yönetmeliğe ekli (2) sayılı listenin ''Anadal ve Yandal Uzman Tabip ve TUTG Uzman Olanlar'' kısmında branş bazında hizmet alanı-kadro unvan katsayılarına yer verildiği, tıbbi biyokimya uzmanları açısından (2,20) hizmet alanı-kadro unvan katsayısı; ''Tıbbi Hizmet Sunum Alan Oranları''nın düzenlendiği (3) sayılı tablonun 30. sırasında ise biyokimya tıbbi hizmet sunum alanı için %0 oran belirlendiği
@@ -146,6 +164,8 @@ vurgulanmış, …
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onikinci Dairesinin temyize konu 31/05/2022 tarih ve E:2020/2175, K:2022/3152 sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2022/775 E., 2023/354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936613900)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen … tarih ve … sayılı raporda; kişinin ölümünün ilaç anafilaksisi sonucu meydana gelmiş olduğu, kişinin muayenesi sonucu reçete edilen ilaçların konulan tanıya uygun olduğu, ilaç anafilaksisinin yapılan ilacın dozu ve yapılış şekliyle ilgisinin olmadığı, öngörülemez ve önlenemez bir klinik tablo olduğu, kişinin ilaçlara karşı alerjisi olduğuna dair herhangi bir bilgi bulunmadığından reçete edilen antibiyotiğin enjekte edilmesi sonucu ortaya çıkan anafilaktik reaksiyon nedeniyle davalı idareye kusur atfedilemeyeceği yolunda görüş belirtildiği anlaşıldığından, olayda idarenin bir hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -159,6 +179,8 @@ Davanın reddine ilişkin … İdare Mahkemesinin … tarih ve E:…, K:… say�
 
 ## Danıştay 10. D. 2022/7451 E., 2023/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913178700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -171,6 +193,8 @@ Temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 8. D. 2020/5992 E., 2022/6387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998005800)
+
 DAVALI İDARELERİN SAVUNMALARI:
 
 …
@@ -180,6 +204,8 @@ Bu husus Emniyet Genel Müdürlüğüne bildirilir." hükmü yer almaktadır.
 
 ## Danıştay 10. D. 2019/1153 E., 2022/6121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940648100)
+
 Anayasanın 56. maddesinin 1. fıkrasında, herkesin, sağlıklı ve dengeli bir çevrede yaşama hakkına sahip olduğu; 3. fıkrasında, Devletin, herkesin hayatını, beden ve ruh sağlığı içinde sürdürmesini sağlamak; insan ve madde gücünde tasarruf ve verimi artırarak, işbirliğini gerçekleştirmek amacıyla sağlık kuruluşlarını tek elden planlayıp hizmet vermesini düzenleyeceği; 4. fıkrasında da, Devletin, bu görevini kamu ve özel kesimlerdeki sağlık ve sosyal kurumlarından yararlanarak, onları denetleyerek yerine getireceği, 124. maddesinde, bakanlıkların kendi görev alanlarını ilgilendiren kanunların ve tüzüklerin uygulanmasını sağlamak üzere ve bunlara aykırı olmamak şartıyla yönetmelik çıkarabilecekleri hükme bağlanmıştır.
 
 3359 sayılı Sağlık Hizmetleri Temel Kanunu'nun 3. maddesinin (g) bendinde, Sağlık Bakanlığının; sağlık ve yardımcı sağlık personelinin yurt düzeyinde dengeli dağılımını sağlamak üzere istihdam planlaması yapacağı, ülke ihtiyacına uygun nitelikli sağlık personeli yetiştirilmesi amacıyla hizmet öncesi ya da kamu kuruluşlarında mesleklerini icra eden sağlık ve yardımcı sağlık personeline hizmet içi eğitim yaptıracağı; bunu sağlamak amacıyla üniversitelerin, kamu kurumu niteliğindeki meslek kuruluşları ile kamu kurum ve kuruluşlarının imkanlarından yararlanacağı belirtildikten sonra, hizmet içi eğitim programının ne şekilde ve hangi sürelerle yapılacağının Bakanlıkça çıkarılacak yönetmelikte tespit edileceği kuralına yer verilmiş; 9. maddesinin (c) bendinde, bütün kamu ve özel sağlık kuruluşlarının personel kıstaslarını belirleme, hizmet içi eğitim usul ve esaslarını tespit etme ve bu Yasayla ilgili diğer hususları yönetmelikle düzenleme yetkisinin Sağlık Bakanlığına ait olduğu düzenlenmiştir.
@@ -187,6 +213,8 @@ Anayasanın 56. maddesinin 1. fıkrasında, herkesin, sağlıklı ve dengeli bir
 Sağlık alanında faaliyette bulunan kişilerin mesleki yeterliliklerinin tespiti ve bu hizmetlerin güvenle ve nitelikli elemanlar eliyle yürütülmesinin amaçlanması ve mevcut sertifika sahiplerine geçiş süresi tanınması nedeniyle davacının kazanılmış hakkının ihlal edildiğinden sözedilmesine olanak bulunmaması, anılan Yönetmeliğin 19. maddesinde sertifikalarını Yönetmelik kapsamında sınavla alanların dahi alanına göre belirlenen koşullarda yenileme eğitim programına katılmasının öngörülmesi karşısında dava konusu yönetmelik hükmünde ve dava konusu işlemde hukuka ve kamu yararına aykırılık bulunmamıştır.
 
 ## Danıştay 10. D. 2019/5624 E., 2022/5572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897589200)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın kısmen kabulüne, kısmen reddine, davacının 196.269,38 TL maddi tazminat talebinin kabulüne, kabul edilen maddi tazminatının, 10.000,00 TL'lik kısmının, idareye başvuru tarihi olan 03/09/2013 tarihinden itibaren 186.269,38 TL'lik kısmının ise miktar artırım tarihi olan 31/05/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı idare tarafından davacıya ödenmesine, 600,000,00 TL manevi tazminat talebinin 100,000,00 TL'lik kısmı bakımından davanın kabulüne, davalı idareye başvuru tarihi olan 03/09/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı idare tarafından davacıya ödenmesine, 500.000,00 TL'lik kısmı bakımından reddine, karar tarihi itibari ile yürürlükte bulunanan Avukatlık Asgari Ücret Tarifesi uyarınca maddi tazminat bakımından 16.226,16 TL, manevi tazminat bakımından 10.050,00 TL olmak üzere toplam, 26.276,16 TL avukatlık ücretinin, davalı idare tarafından davacıya verilmesine, karar tarihi itibari ile yürürlükte bulunanan Avukatlık Asgari Ücret Tarifesinin 10. maddesi uyarınca reddedilen manevi tazminat üzerinden hesaplanan 10.050,00 TL avukatlık ücretinin, davacı tarafından
@@ -204,6 +232,8 @@ Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 2. D. 2022/3175 E., 2022/5130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931222400)
+
 2577 sayılı Kanun'un 36. maddesinin 1/a fıkrasında, "İdari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkeme, sırasıyla: a) Zararı doğuran idari uyuşmazlığı çözümlemeye yetkili, ... İdare mahkemesidir." hükmü yer almaktadır.
 
 Dava dosyasının incelenmesinden; İstanbul ... İlçe Emniyet Müdürlüğü Trafik Denetleme Büro Amirliğinde polis memuru olarak görev yapan davacı hakkında yürütülen disiplin soruşturması sonucu ''yetkisini veya nüfusunu kendisine veya başkalarına çıkar sağlamak amacıyla veya kin veya dostluk nedeniyle kötüye kullanmak'' disiplin suçunu işlediğinden bahisle Emniyet Örgütü Disiplin Tüzüğü'nün 8. maddesinin 7. fıkrası gereğince meslekten çıkarma cezası ile tecziyesi gerekmekte ise de suçun zamanaşımına uğradığından bahisle İstanbul Valiliği İl Polis Disiplin Kurulunun ... günlü, ... sayılı kararı ile dosyanın ilgili bölümünün işlemden kaldırılmasına karar verildiği, davacının anılan karara istinaden 3201 sayılı Emniyet Teşkilat Kanunu'nun Geçici 28. maddesi hükmü uyarınca polis memurluğundan alınarak Türkiye Kamu Hastaneleri Kurumu İstanbul …
@@ -218,6 +248,8 @@ sayılı işleminin, yetki yönünden iptaline karar verilmesi üzerine davacın
 
 ## Danıştay 10. D. 2019/5545 E., 2022/4873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881612500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Adli Tıp Kurumu Başkanlığı ...
 
 …
@@ -229,6 +261,8 @@ Karar veren Danıştay Onuncu Dairesince, 5018 sayılı Kamu Mali Yönetimi ve K
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı tarafından yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/3467 E., 2022/4689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847750300)
 
 Ankara Şehir Hastanesince düzenlenen ve …
 
@@ -243,6 +277,8 @@ sayılı raporda; davacının "Sağ Distal Radius Kırığı Nedeniyle 2 Yıl Ö
 … Bölge İdare Mahkemesi … İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/12225 E., 2022/4655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881613400)
 
 DAVANIN_KONUSU : Davacı tarafından, 27/10/2018 tarihinde geçirdiği trafik kazası sonrasında tedavi gördüğü Keçiören Eğitim ve Araştırma Hastanesine kaza nedeniyle oluşan çalışma gücü kayıp oranına ilişkin sağlık kurulu raporu verilmesi istemiyle yapılan başvurunun reddine ilişkin Ankara Valiliği İl Sağlık Müdürlüğü Keçiören Eğitim ve Araştırma Hastanesi Başhekimliğinin …
 

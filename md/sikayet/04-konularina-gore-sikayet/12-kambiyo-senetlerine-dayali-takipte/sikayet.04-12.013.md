@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993610200)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafça müvekkili şirket aleyhine kambiyo senetlerine mahsus haciz yolu ile icra takibi başlatıldığını, toplam beş adet senedin icra takibine konu edildiğini, Gebze İcra dairesi 2021/24799 Esas sayılı dosyasından müvekkili şirkete tebligat yapılmadığını, müvekkili şirketin icra takibini bu nedenle öğrenemediğini, zamanında itiraz edemediğini, bu nedenle müvekkili şirketin taşınmazlarının haciz edildiğini, ilgili icra dosyasında yer alan dayanak belgelerdeki imzaların müvekkili şirketi temsile yetkili olan ...'a ait olmadığını, mahkememizce bilirkişi incelemesi yapıldığı vakit senette yer alan imzaların müvekkili şirket yetkilisinin el ürünü olmadığının ortaya çıkacağını, şirketin böyle bir borcu bulunmadığını, davalı şahıs ile şirketin geçmişe dayalı herhangi bir ticareti olmadığı gibi şirket yetkilisi ve çalışanlarının davalıyı kesinlikle tanımadıklarını, senedin asıl lehtarı olan ... ile de müvekkili şirkettin herhangi bir ticaretinin söz konusu olmadığını, bu şahsın defalarca müvekkili şirket yetkilisinden para talep ettiğini, bunun üzerine şirket yetkilisi hakkında karakola şikayetçi olduğunu, bu nedenle lehtar ...'ın senedi ...'e
 ciro ederek takip yaptığını, söz konusu bu şahısların dava dosyalarında olduğu gibi sahte senetler düzenlediğini ve mağdurlardan bu senetler karşılığında para talep ettiklerini, davalı tarafın icra takibi başlatmadan önce defalarca şirket yetkilisine ve çalışanlarına ulaşarak para talep ettiğini, ancak müvekkil şirket yetkilerinin şahsın bu talepleri ve tehditleri sonucunda karakola giderek hakkında şikayetçi olduklarını, yetkileri olmadığı halde şirket çalışanları tarafından bu senetlerin doldurulmuş olma olasılığı veya şirket kaşesinin taklit edilerek bu senetlerin doldurulduğunun muhtemel olduğunu, dolayısıyla senetlerdeki imzalar sahte olduğu gibi gerçek bir borç ilişkisi de söz konusu olmadığını, hakkında icra takibi yapılmış olmasının müvekkili şirketin ticari geleceğini olumsuz şekilde etkileyebileceğinden ve senetler üzerindeki imzaların müvekkili şirket yetkilisine ait olmaması nedeniyle telafisi güç durumların yaşanmasının muhtemel olduğunu, müvekkilinin taşınmazlarının haciz edildiğini, açıklanan nedenlerle icra veznesine yatırılan paranın alacaklı tarafa ödenmemesi için belli bir teminat karşılığında tedbir kararı verilmesini talep ettiklerini, tüm bu nedenlerle her
 türlü tazminat ve fazlaya ilişkin hakları saklı kalmak kaydıyla, davanın kabulüne, müvekkili şirketin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -42,6 +44,8 @@ Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz konusun
 
 ## Sakarya BAM 7. HD 2023/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956371500)
+
 Davalı vekili cevap dilekçesinde özetle; dava açılmadan önce TTK M. 5/A kapsamında zorunlu arabuluculuk şartı yerine getirilmemiş olduğundan işbu davanın dava şartı yokluğundan usulden reddine karar verilmesi gerektiğini, davaya konu edilen senedin 3 yıllık zaman aşımına uğramış olması sebebiyle kambiyo senedi vasfını yitirmiş olduğundan davanın usulden reddi gerektiğini, davaya konu edilen senede ilişkin davalının borcu bulunmadığından davanın esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -60,6 +64,8 @@ Dosya kapsamına göre, davacının, Kocaeli İcra Müdürlüğü’nün 2022/58
 
 ## İstanbul BAM 13. HD 2023/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964859500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 16/11/2022 tarih ve 2022/472 Esas - 2022/769 Karar sayılı kararı ile; " Dava, petrol bayili sözleşmesi ile ilgili, davacıya ait teminat mektuplarının davalı tarafça tazmin edilmesi ve bunun İstanbul 5. Asliye Ticaret Mahkemesi'nin 2014/409 Esas sayılı kesinleşen kararı ile borçtan mahsup edilmesi gerekmesine rağmen mahsup yapılmayarak İstanbul ...
 
 …
@@ -73,6 +79,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 45. HD 2023/1646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966974800)
+
 İflas talebinin ilanından itibaren onbeş gün içinde diğer alacaklılar davaya müdahele veya itiraz ederek iflası gerektiren bir hal bulunmadığını ileri sürerek mahkemeden talebin reddini isteyebilirler. Mahkeme, icra dosyasını celbeder ve basit yargılama usulüne göre duruşma yaparak, gerek iflas talebini gerek itiraz ve defileri umumi hükümler dairesinde tetkik ve intac eder. Şu kadar ki, borçlu takibe karşı usulü dairesinde itiraz etmemiş veya itiraz ve defileri varit görülmemişse mahkeme yedi gün içinde faiz ve icra masrafları ile birlikte borcunu ifa veya o miktar meblağın mahkeme veznesine depo edilmesini borçluya veya iflas davasında kendisini temsil etmiş olan vekiline, dava vicahda devam ediyorsa duruşmada, aksi takdirde Tebligat Kanunu hükümleri dairesinde yapılacak tebliğ ile emreder. Borçlu imtina ederse ilk oturumda iflasına karar verilir." düzenlemesi ile iflas yoluyla takipte, iflas davasının yargılama usulü belirlenmiştir. İİK'nın 176. maddesinin göndermesi ile İİK'nın 158/1 ve 166/2 maddesinde belirtilen usule göre mahkemece gerekli ilanlar yapılmış, iflas davası 01/07/2020 tarihinde Türkiye Ticaret Sicili Gazetesi'nde, 21/06/2020 tarihinde ...
 Gazetesi'nde ilan edilmiştir. İİK 160. maddesi uyarınca davacı tarafından iflas avansı yatırılmıştır. İİK'nın 176.maddesinin göndermesi ile İİK'nın 156/son fıkrası uyarınca, iflas ödeme emrine itiraz edilsin edilmesin, ödeme emrinin tebliğ tarihinden itibaren bir senelik hak düşürücü süre içerisinde iflasın istenmesi gerekmektedir. Söz konusu süre hak düşürücü niteliktedir. Davacı vekili tarafından 3 ayrı icra dosyası (Keşan İcra Dairesi'nin ...
 
@@ -85,6 +93,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## Kayseri BAM 6. HD 2022/1254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777147600)
+
 Yüksek Mahkeme kararlarının yerleşik kararlarının hasız ve yersiz davanın reddine karar verilmesi yönünde olduğu bilirkişi raporuyla açıklığa kavuştuğunu, Yüksek Yargıtayın yerleşik kararlarında, menfi tespit davasında;
 "haciz sırasında, borcun kabul edildiğine dair" borçlu tarafından verilen "taahhüt beyanının" gözetilerek menfi tespit davasının "reddine" karar verilmesi gerektiğini kabul ettiğini, davacı-borçlu, sonradan menfi tespit davası konusu etmeye çalıştığı borcuna mahsuben, davalı- alacaklıya birçok ödemeler yapmış olup borcunu bu şekilde de kabul etmiş olduğunun anlaşılmasına rağmen; kabul etmiş olduğu aynı borç hakkında menfi tespit davası açmaya hakkının bulunmadığı Yüksek Yargıtayın yerleşik kararlarıyla açıkça kabul edildiğini, Yüksek Yargıtayın kararları ve davacı-borçlunun "borcunun olmadığından bahisle" menfi tespit davası konusu yapmaya çalıştığı çekle ilgili birçok ödemeler yaptığına ilişkin ödeme dekontları yargılama sırasında taraflarınca Yerel Mahkemeye ibraz edildiğini, görüldüğü gibi davacı, alacaklı davalıya olan borcunu kabul ettiğinden dolayı, davalı-alacaklı vekili olan taraflarına dosyadaki borcuna mahsuben toplam 29.412,00-TL ödeme yaptığını, Yüksek Mahkemenin, aynı şekilde, kıyasen, takip hukukuna ilişkin İİK.m.
 170/a.3.f.sı hükmü gereğince borcunu kısmen de olsa kabul eden kişinin, takip konusu senedin kambiyo vasfında olmadığı iddiasıyla genel hükümlere göre dava açma hakkının olamayacağı yönünde görüş bildirdiğini, Davacı-borçlu ...'nın, bizzat kendi kabul ve taahhüdünde olduğu gibi; Kayseri Genel İcra Müdürlüğünün ... Esas sayılı takip dosyasıyla yürütülen, kendisinin keşide ettiği ve imzası bizzat kendisinden sadır olan, ...
@@ -94,6 +104,8 @@ Yüksek Mahkeme kararlarının yerleşik kararlarının hasız ve yersiz davanı
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/03/2022 tarih ve 2021/241 Esas - 2022/183 sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/1201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819768200)
 
 Sİ VE HUKUKİ NİTELENDİRME: Dava, İİK'nun 235. maddesi gereği alacağın masaya kaydına yöneliktir. Dosya kapsamından; ... İnşaat A.Ş. tarafından davacı lehine keşide edilen 31.01.2017 tarihli, 80.000 TL bedelli çekin zayi olduğundan bahisle davacı tarafından İstanbul 4 Asliye Ticaret Mahkemesi'nin 2016/656 E. Sayılı dosyasında çekin iptali davası açıldığı, mahkemenin 31.01.2017 tarih, 2017/72 K. Sayılı kararı ile çekin iptaline karar verildiği, davacının zayi belgesi ile İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı takip dosyası üzerinden keşideci ... İnşaat A.Ş. ile keşidecinin müflis bankanın çek hesabında parayı hazır ettiği iddiası ile TMSF aleyhinde takip başlattığı, daha sonra davacı tarafça 4941 sayılı kayıt başvurusu ile masaya müracaat ederek çek hesabında bulunan para nedeni ile kayıt talebinde bulunduğu, masaca İİK.'nun 219. maddesi gereğince "alacak kayıt başvurularının alacaklı tarafından yapılması gerekir" gerekçesi ile başvurunun reddine karar verildiği, davacının ret kararı sonrası eldeki davayı açtığı anlaşılmaktadır.
 İflas idaresinin, sıra cetvelini düzenlerken uyması gereken iflas hukuku kurallarına aykırı hareket ettiği veya yaptığı bir işlemin hadiseye uygun olmadığı iddia edilirse, bu halde sıra cetveline karşı şikayet yoluna başvurulur (İİK'nın m.227; m.16). Şikayet sebeplerinden en önemlisi, bir alacaklının kendisine verilen sıraya itiraz etmesidir (m. 235, IV). Buna göre, alacağı sıra cetveline kabul edilen bir alacaklı, alacağının esas ve miktarına değil de, yalnız alacağına verilen sıraya itiraz ediyorsa, bunu şikayet yolu ile icra mahkemesine bildirir. Diğer şikayet sebeplerine örnek olarak; sıra cetvelinin açık olmaması, bu husustaki kanun hükümlerine (İİK'nın m.233-234) uyulmamış olması, sıra cetvelinin ilan edilmemiş olması, masaya yazdırılmış olan bir alacağın unutulmuş olması, masa alacaklarının da sıra cetvelinde gösterilmiş olması, reddedilen bir alacağın neden dolayı reddedildiğinin, yani red sebeplerinin gösterilmemiş olması gösterilebilir. (Prof. Dr. Baki Kuru, İcra ve İflas Hukuku, El Kitabı, 2.
@@ -106,6 +118,8 @@ Baskı, 2013, Ankara, sh 1329) Bir alacaklı, kendi sırasına veya iflâs hukuk
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-İstanbul 1. Asliye Ticaret Mahkemesinin 2021/18 Esas, 2022/462 Karar, 17/05/2022 tarihli kararının HMK 353/1a-4 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/1106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821479000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece '' Dava, İİK'nun 173. maddesi kapsamında açılmış davalının iflas istemine ilişkindir. Taraflar arasında geçmişe dayalı bir ticari ilişki olduğu, 25/04/2014 tarihli 2 adet senedin davalı şirket tarafından tanzim edilerek davacı şirkete verildiği, bahse konu senetlerin ödenmemesi üzerine 09/04/2014 tarihinde İstanbul ...
 
@@ -120,6 +134,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 44. HD 2022/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736129900)
+
 İcra Hukuk Mahkemesi’nin 2015/875 Esas sayılı dosyasında; yapılan tebligatın usulüne uygun olduğu, usulsüz tebliğ şikayetinin esastan reddine, ödeme emri tebliği usulüne uygun olduğundan ve tebliğ tarihinden itibaren 5 gün içerisinde açılmadığından imzaya itiraz davasının süreden reddine karar verildiği gibi, İcra Hukuk Mahkemesi kararları genel mahkemeler yönünden kesin hüküm oluşturmayacağından, imza inkarı mutlak def'i olup, iyi niyetli yasal hamiller dahil çekteki tüm cirantalara karşı ileri sürülerek dava açılabileceğinden, davacı tarafın imza inkarı sebebiyle davalıya menfi tespit davası açması yasal hakkın kullanılması olup, yasal hakkın kullanılması yasanın dolanılması kapsamında değerlendirilemeyeceğinden, istinaf sebebinin reddine karar verilmiştir. 3- Çek kambiyo vasfı sebebiyle temelindeki hukuki ilişkiden ayrık olarak, mevcut bir borcun tasfiyesi amacıyla düzenlenmiş ödeme aracıdır.
 Çeki ödeyecek olanın şekli anlamda ciro silsilesinin düzgün olduğunu denetlemesi yeterli ise de; yerleşmiş Yargıtay uygulamaları ve Yargıtay HGK'nun 22/06/2021 tarihli 2017/(19)11-923 esas ve 2021/ 815 karar sayılı kararında belirtildiği üzere; doktrinde ve uygulamada “imzanın sahte olması”, “senet metninde sahtekârlık (tahrifat) yapılmış olması”, “borçlunun borçlanma ehliyetinin bulunmaması”, “senette zorunlu şekil koşullarının bulunmaması”, “imza sahibinin temsil yetkisinin bulunmaması”,“senedin zamanaşımına uğramış bulunması” gibi def'iler senedin hükümsüzlüğüne yönelik olup her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def'i olarak kabul edilmektedir. Davacı hakkında kesinleşmiş icra takibi olup, borcu ödemekten kurtulabilmesi için menfi tespit davası açması zorunludur. Borçlunun menfi tespit davasını, keşideci, lehtar ve kendinden önceki cirantalara yöneltebileceği gibi, sahtecilik iddiası ile imza inkarı mutlak def'i olduğundan, çeki takibe koyan alacaklı aleyhine açması hakkındaki takibin iptali için yeterlidir. HMK 24/2. maddesi uyarınca; kanunda açıkça belirtilmedikçe, hiç kimse kendi lehine olan davayı açmaya veya hakkını talep etmeye zorlanamaz.
 
@@ -128,6 +144,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 05/12/2017 tarih ve 2016/198 E. 2017/1061 K. Sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720935100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 16/09/2021 tarih ve 2019/456 Esas - 2021/636 Karar sayılı kararında; "...Davalı şirketlere İstanbul Anadolu 4.
 
@@ -144,6 +162,8 @@ Dava dilekçesinin "Açıklamalar" başlığı altında ki "1" numaralı benttek
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının KABULÜ ile; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 16/09/2021 tarih ve 2019/456 Esas - 2021/636 Karar sayılı kararının HMK'nın 353/1-a4 ve 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/28 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724834800)
 
 Dava, kambiyo senetlerine mahsus iflas yoluyla yapılan takibin kesinleşmesi üzerine İİK 173/3 maddelerine dayalı olarak açılan iflas davasıdır.
 

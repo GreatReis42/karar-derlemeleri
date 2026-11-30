@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2012/18775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065570200)
+
 Davacı vekili, dava dışı Minerko Mineral Sıva ve Boya San. Tic. Ltd.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün resen BOZULMAS
 
 ## Yargıtay 19. HD 2012/17270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811977600)
+
 Mahkemece, Dairemizin bozma ilamına uyulmayarak açılan davanın itirazın iptali davası olarak nitelendirilmesi gerektiği, Yargıtay 19.
 
 …
@@ -50,6 +54,8 @@ Mahkemece, Dairemizin bozma ilamına uyulmayarak açılan davanın itirazın ipt
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/15091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056958000)
 
 Dava, kira bedeli farkları ve muaccel olan kira bedellerinin tahsili istemine ilişkindir.
 
@@ -64,6 +70,8 @@ SONUÇ:Hükmün yukarıda iki nolu bentte yazılı nedenle vekalet ücretine has
 
 ## Yargıtay 3. HD 2012/6136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588684000)
+
 Davacı vekili dilekçesinde; davalı hakkında kaçak elektrik bedelinin tahsili için giriştikleri takibe davalının gerçek dışı iddialarla itiraz ettiğini, davalının kaçak elektrik kullandığı halde bu güne dek ödeme yapmadığını belirterek 5.964.47 TL alacağın yasal faiziyle birlikte davalıdan tahsilini istemiştir.Davalı cevabında, talep edilen dönemdeki borcun kendisinden önceki malike ait olduğunu savunarak davanın reddini dilemiştir.
 
 Mahkemece; davanın itirazın iptali davası açma süresi olan 1 yıllık süre geçtikten sonra açıldığı gerekçe gösterilerek davanın reddine karar verilmiştir.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
@@ -73,6 +81,8 @@ Mahkemece; davanın itirazın iptali davası açma süresi olan 1 yıllık süre
 Ancak her dava, açıldığı tarihte tesbit edilen durum ve koşullar esas alınarak hüküm kurulur (28.11.1956 tarih ve 1956/15 E.-1956/15 K.sayılı Yargıtay Tevhidi İçtihadı). Davacı dava dilekçesinde açıkça talebini (5.964,47 TL alacağın 28.07.2007 tarihinden itibaren hesaplanacak yasal faizi ile birlikte tahsiline) demek suretiyle alacak davası olarak belirtmiştir.Hal böyle olunca, mahkemece tarafların delilleri toplanarak hasıl olacak sonuca uygun bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2012/4234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564689400)
 
 Davacı vekili, taraflar arasında 15.05.1998 başlangıç tarihli ve 4 yıl süreli kira sözleşmesi bulunduğunu, sözleşmenin 1.9 maddesine göre davalının payına düşen ortak giderler toplamını ödemekle yükümlü olduğunu, davalının 15.05.2001 – 15.02.2002 tarihleri arasındaki ortak gider borcunu ödemediğini, bunun üzerine davalı hakkında ... 6.İcra Müdürlüğünün 2005/11650 sayılı dosyası ile icra takibi yapıldığını ancak davalının takibe itiraz ettiğini belirterek 33.056 TL ortak gider alacağı ve Kat Mülkiyeti Kanununun 20.maddesi uyarınca aylık %10 gecikme tazminatı olan 209.865 TL ‘nin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -86,6 +96,8 @@ Alacaklının itirazın tebliğinden itibaren bir yıllık süre içinde müraca
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/18162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474243400)
 
 Davacı, hayvan alışverişinden dolayı davalıdan 16.900 TL alacaklı olduğunu belirterek, 16.900 TL alacağının takip tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -103,11 +115,15 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, temyiz edilen hük
 
 ## Yargıtay 3. HD 2010/9439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970042800)
+
 Yargıtay'ın yerleşik içtihat ve uygulamalarına göre, itirazın iptali davasının ıslah yoluyla alacak davasına dönüştürülmesinde yasal bir engel bulunmamaktadır (Y. 19. HD. 17.03.1997 tarih, 1996/6045 E.- 1997/2742 K). Bu sebeple davacının dava dilekçesini ıslahı dikkate alınarak davanın alacak davası olarak görülmesi gerekirken, mahkemece bu tür davalarda ıslahın mümkün olmadığı gerekçe gösterilerek davanın itirazın iptali davası olarak görülüp sonuçlandırılması doğru görülmemiş, bozmayı gerektirmiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2010/3659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792628200)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araca davalıya ait araç ile ...’a ait aracın çarpması nedeniyle araçta meydana 26.393,60 TL hasar bedelinin sigortalıya ödendiğini, tazminatın tahsili için yapılan icra takibine davalıların itiraz ettiklerini belirterek itirazın iptali ile davalı ...’in kusur oranına isabet eden 23.094,40 TL.nin davalıdan tahsiline, % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -123,6 +139,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2010/3617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967969200)
+
 Davalı vekili; çekin zaman aşımına uğramasından sonra bir yıl içerisinde dava açılmadığını belirterek reddine karar verilmesini savunmuştur.
 
 …
@@ -136,6 +154,8 @@ O halde, zamanaşımına uğramış çek ile ilamsız takip başlatılarak, sat�
 Bu itibarla yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek. halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2007/10744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890788500)
 
 Davacı vekili, taşıt kredisinden kaynaklanan alacaklarının tahsil için giriştikleri icra takibine davalıların haksız olarak itiraz ettiklerini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 

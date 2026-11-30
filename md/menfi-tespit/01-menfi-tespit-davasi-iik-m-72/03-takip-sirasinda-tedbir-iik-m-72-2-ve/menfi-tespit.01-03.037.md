@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631393400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 21/10/2020 tarih ve 2020/499 Esas sayılı ara kararında;
 "....Yukarıda bahse konu hukuki ilke ve yasal düzenlemelere göre somut olay değerlendirildiğinde; -Taraflar arasında sözleşme ilişkisi bulunup bulunmadığı, -Davalının sözleşmeden kaynaklı edimini yerine getirip getirmediği, -Davacının sözleşme kapsamında davalıya çeki teslim edip etmediği, -Çeklerin bedelsiz kalıp kalmadığı, -Bu çekten dolayı davacının davalıya karşı borcunun bulunup bulunmadığı, -Çekin davacıya iade koşullarının veya bedelinin davacıya ödenmesi koşulunun gerçekleşip gerçekleşmediği hususlarında yaklaşık ispat şartını sağlayacak herhangi bir delile talebin değerlendirilmesi tarihi itibari ile rastlanmadığı ve ihtiyati tedbir talep eden vekilinin iddialarının bu haliyle yargılamayı gerektirir nitelikte olduğu anlaşılmakla, ihtiyati tedbir talebinin reddine..."gerekçesi ile, Davacı vekili iddiaları kapsamında uyuşmazlık konusu çeklerin avans için verildiği hususunun ve malların teslimi yönlerinin yargılama gerektirmesi anlaşılmakla davacı vekilinin ödemeden men kararı verilmesi ve icra takiplerinin girişilmemesine yönelik ihtiyati tedbir talebinin değerlendirme tarihi itibari ile REDDİNE karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda
 bulunulmuştur.
@@ -38,12 +40,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 16. HD 2020/2270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618631700)
+
 …
 
 : Daa menfi tespit davası olup ; İstinaf konusu ;ihtiyati tedbire itirazın reddi hakkındadır. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Mahkemece ihtiyati tedbir kararına itirazın duruşmalı olarak incelendikten sonra reddine karar verildiği; ancak gerekçeli ara karar yazılmadığı anlaşılmaktadır. Hâkim, gerekçe sayesinde verdiği hükmün doğru olup olmadığını, yani kendini denetler. Üst mahkeme de, bir hükmün hukuka uygun olup olmadığını ancak gerekçe sayesinde denetleyebilir. Taraflar da ancak gerekçe sayesinde haklı olup olmadıklarını daha iyi anlayabilirler. Bir hüküm, ne kadar haklı olursa olsun, gerekçesiz ise tarafları doyurmaz (Kuru, B./ Arslan, R./ Yılmaz, E.: Medeni Usul Hukuku Ders Kitabı, Ankara 2011, s. 472). Hâkim, tarafların kendisine sundukları maddi vakıaların hukuki niteliğini (hukuki sebepleri) kendiliğinden (resen) araştırıp bularak hükmünü dayandırdığı hukuk kurallarını ve bunun nedenlerini gerekçede açıklar.
 Anayasa’nın 141. maddesi gereğince bütün mahkemelerin her türlü kararlarının gerekçeli olması gereklidir. Gerekçenin önemi anayasal olarak hükme bağlanmakla gösterilmiş olup, gerekçe ve hüküm birbirine sıkı sıkıya bağlıdır. Bu nedenle gerekçeli karar yazılmadığı anlaşılmakla istinaf incelemesinin yapılabilmesi açısından gerekçeli karar yazılmak üzere dosyanın geri çevrilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2020/2268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618628200)
 
 …
 
@@ -53,6 +59,8 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvu
 
 ## İstanbul BAM 16. HD 2020/2031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613082900)
+
 …
 
 : Dava ;menfi tespit davasıdır. İstinaf incelemesine tabi tutulan karar ilk derece mahkemesinin 18/06/2020 tarihli " ihtiyati tedbire itirazı reddine" dair ara karara ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İhtiyati tedbire konu olan takip konusu bonoda davacının imza inkarı olmayıp, dava dışı kişi ile olan anlaşmasına aykırı doldurulduğu iddiasına dayanmaktadır. Dava dışı kişinin yazılı beyanı; kanunun aradığı anlamda yazılı delil değildir. Senedin kurucu unsuru olan keşideci imzası ikrar edilmiş olup, açığa atılan imzanın anlaşmaya aykırı doldurulduğu yönündeki iddianın ispatı kesin delille olmalıdır. Geçici hukuki koruma yargılaması açısından ispat vasıtalarına bakıldığında ;dava dışı kişinin yazalı beyanı dışında henüz bu yönde bir delil bulunmamaktadır. Bu nedenle ihtiyati tedbire vaki itirazın kabul edilmesi gerekirken reddedilmiş olması nedeni ile ilk derece mahkemesi ara kararına yönelik istinaf başvurusunun kabulüne karar vermek gerekmiştir.
@@ -60,6 +68,8 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvu
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başvurusunun HMK 353/1-b-1 -2 maddesi gereğince KABULÜNE ; İstanbul 4. Asliye Ticaret Mahkemesi'nin 18/06/2020 tarih ve 2019/ 700 Esas sayılı " ihtiyati tedbire vaki itirazın reddine " dair ara kararının KALDIRILMASINA 2- İtiraz hakkında ; davalı yanın tedbir kararına yönelik itirazının KABULÜNE İstanbul 21. Asliye Ticaret Mahkemesi'nin 2019/316 D.iş sayılı tedbir kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/1482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593129400)
 
 …
 
@@ -71,6 +81,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başv
 
 ## İstanbul BAM 14. HD 2020/1460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622121900)
+
 Bu durumda davacının iki adet çeke yönelik menfi tespit talebinin reddinde isabetsizlik görülmemiştir. Davalı şirket, davacı adına düzenlediği 7 adet fatura ve sevk irsaliyesi ile toplam 302.405,67 TL bedelinde emtiayı davacıya teslim etmiştir. Bu faturalara konu ağların davacıya teslim edildiği hususu ihtilafsızdır. Bu faturalar karşılığında davalı tarafından tahsil edilen çeklerin bedeli 356.000,00 TL olup, davalının kendi defterlerine göre, davacıya 53.594,33 TL borçlu görünmektedir. Satım sözleşmesinde tahsil edilen bedel karşılığı malın alıcıya teslim edildiğini kanıtlama yükümlülüğü satıcı davalıya aittir. Davalı teslim ettiği yeni ağlar için kendisi fatura ve irsaliye düzenlemiş ve bu faturalara konu emtiaları alıcı davacıya teslim etmiştir. Davalı, teslim ettiği yeni ağların bedellerini faturada kendisi göstermiş, şirket yetkilise ait ikinci el ağlar dışında başkaca yeni ağ teslim ettiğine dair fatura ve irsaliye sunmamıştır. Bu durumda davalının, sözleşme uyarınca teslim etmesi gereken 53.594,33 TL tutarlı yeni ağ teslim borcunu yerine getirmediği sonucuna varılmakta olup ilk derece mahkemesinin, alacak talebinin kabulüne dair kararında isabetsizlik bulunmamaktadır.
 Davalının istinaf başvurusunun incelenmesinde; mahkemece 12.04.2018 tarihli ara kararla İİK'nın 72/2. maddesi gereğince dava konusu edilen iki adet çekin takibe konu edilmesinin tedbiren durdurulmasına karar verildiği, yasal süresi içerisinde tedbirin uygulamasının talep edilmediği, ancak davacı tarafından 19.10.2018 tarihinde yeniden tedbir talep edildiği, mahkemece iki adet çek yönünden taraflarla sınırlı olmak üzere %15 teminatla tedbir kararı verildiği, davacının 19.10.2018 tarihinde 37.050,00 TL teminatı yatırarak tedbirin uygulanmasını sağladığı, ancak çeklerin davalının cirosuyla üçüncü kişi olan dava dışı ... Ltd. Şti.'ne ciro edilmesi nedeniyle tedbirin uygulanamadığı, iki adet çekin anılan kişi tarafından İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu edildiği, tedbir nedeniyle davalının alacağına geç kavuşmadığı, böylece İİK'nın 72/4.
 
@@ -80,6 +92,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A) Davacı vekilinin isti
 
 ## İstanbul BAM 16. HD 2020/1278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585816500)
+
 …
 
 :Asıl dava, davaya konu senedin teminat senedi olduğu, birleşen dava ise davaya konu senetteki imzanın sahteliği iddiasına dayalı menfi tespit davasıdır. Davacı taraf asıl davada dava konusu bononun hisse devri karşılığında teminat olarak düzenlendiğini iddia etmiştir. Açıklanan bu iddianın usulüne uygun delillerle kanıtlanması gerekir. Somut olayda davacı taraf, bu iddialarını usulüne uygun delillerle kanıtlayamamıştır. Zira davacının dayandığı belge 2006 tarihli olup asıl davaya konu bononun 01/06/2009 tanzim tarihli olduğu, bononun de nakden kaydıyla düzenlendiği gözetildiğinde, davacının dayandığı bu belgenin asıl davaya konu bononun teminat senedi olduğunu ispatlamaya yeterli olmadığı kanaatine varılmıştır. Öte yandan mahkemece ihtiyati tedbir kararının infaz edilmesi nedeniyle asıl davanın davacısı aleyhine tazminata hükmedilmiş olup asıl davacı vekilince bu husus istinaf konusu yapılmış ise de, icra müdürlüğünden dairemize verilen cevabi yazıda tedbir kararının infaz edildiği belirtildiğinden, bu yöne ilişkin istinaf talebi de yerinde değildir.
@@ -88,6 +102,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A) Davacı vekilinin isti
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davanın davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/1261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585915000)
 
 …
 
@@ -99,6 +115,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başv
 
 ## İstanbul BAM 15. HD 2020/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600522700)
+
 Esas sayılı ve icra takibine konu çek ve alacaklarla ilgili müvekkilinin borçlu olmadığının tespiti ve takibin iptalini, çek bedellerinin alacaklı tarafından haksız ve kötüniyetli tahsil yoluna gidilmesi müvekkilini açıkça mağdur edeceği ve telafisi imkansız zararların meydana geleceği açık olduğundan, dava sonuna kadar bila teminat icra takibinin tedbiren durdurulmasını talep etmiştir.Mahkemece 10/10/2019 tarihli ara karar ile; davanın icra takibinden sonra açılan menfi tespit davası olup, davacının icra takibinin durdurulması yönünde tedbir kararı verilmesini talep ettiği, ihtiyati tedbir kararı verilmesi için yaklaşık ispat kuralı geçerli olup, dilekçe ekinde sunulan delillerin tedbir talebinin kabulü yönünde kanaat oluşturmak için yeterli görülmediği, tedbir talebinin konusu yargılamayı gerektirmekte olup, ancak yargılama sonucunda taraf delillerinin toplanmasıyla belirlenebileceğinden bu aşamada yasal koşulları oluşmadığı gerekçesi ile ihtiyati tedbir talebinin reddine karar verilmiştir.Davacı vekili istinaf başvuru dilekçesi ile dava dilekçesindeki iddiaları tekrarlayarak, yaklaşık ispat ölçütünde delil değil talebin inandırıcılığının esas alınması gerektiğini; davalının,
 üstlendiği işi gerektiği gibi ifa etmediği, ayıplı hizmet sunduğu, ifanın ayıplı olduğu fotoğrafların dosyaya ibraz edildiğini; dava dilekçesi ekinde, müvekkili ve davalı arasında düzenlenen çeklere ilişkin çek tevdi bordroları, yapılan ödemelere ilişkin dekontların delil olarak dava dilekçesine eklendiğini; müvekkilinin davalıya borcunun olmadığına dair dosyada inandırıcı kılacak, borcunun olmadığı ihtimalinin varlığını gösterecek birden çok delilin mevcut olduğunu; çek bedellerinin alacaklı tarafından haksız ve kötü niyetli tahsil yoluna gidilmiş olması, takip konusu çeklerin yüksek meblağlı olması müvekkilini mağdur edeceği ve telafisi imkansız zararların meydana geleceğini belirterek ara kararının kaldırılmasına icra takibinin dava sonuna kadar tedbiren durdurulmasına, mahkeme aksi kanaatte ise takipte yapılacak tahsilatların alacaklıya ödenmemesi yönünde ihtiyati tedbir kararı verilmesini talep etmiştir.HMK 389/1. maddesine göre, mevcut durumda meydana gelebilecek değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hallerinde,
 uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.
@@ -107,6 +125,8 @@ uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.
 Davacının istinaf dilekçesi ile, takipte yapılacak tahsilatların alacaklıya ödenmemesi yönünde ihtiyati tedbir kararı verilmesi talebi konusunda ise talep edilmesi halinde mahkemece her zaman değerlendirme yapılıp karar verilebilecektir.
 
 ## İstanbul BAM 13. HD 2020/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582683300)
 
 Asliye Ticaret Mahkemesi'nin 2019/131 D.iş dosyasına itirazlarının hala değerlendirilmemiş olması bakımından ve ileride doğması muhtemel ve davalı şirketin bir proje şirketi olduğu, bu projeyi bile bitirememiş olması, ekonomik durumu göz önünde bulundurulduğunda da menfi tespit davasının kazanılması halinde bile davacının uğrayacağı zararların tazmini halinde davalı şirketten tahsil kabiliyetinin olmadığı için telafisi mümkün olmayacak maddi zararlara yol açacağının düşüldüğünü,İhtiyati tedbir kararının kaldırılması ile müvekkili şirketin tedbir talebinin de 22.04.2020 tarihli karar ile reddedilmesi üzerine dava konusu çek davalı şirketce bankaya ibraz edildiği ve 27.04.2020 tarihinde çeke karşılıksızdır kaşesi vurdurulduğunu, bu andan sonrası davacı müvekkili şirket açısından ticari hayatı ve itibarı bakımından oldukça güç bir durumda bırakılmış olmakla beraber; hem cezai, hem idari hemde icrai açıdan daha büyük zararlarla karşı karşıya kalmasına sebebiyet verdiğini, davacı müvekkili şirket hakkında çekten men yasağı getirilmesine, çek defterinin elinden alınmasına, sermaye şirketi olması sebebiyle şirket yetkilisinin yönetim kurulu başkanlığı görevi ve imza yetkisinin
 kullanamayacağını, hem 1500 günden aşağı olmamak üzere idari para cezası ve çek bedelini ödenmesi gibi cezaya ilişkin kararlar verilebileceği gibi ihtiyati haciz ve icra takibinin başlatılmasıyla zarar davacı şirket için içinden çıkılmaz bir hal alacağını, bu şartlarda şirketin ayakta durmasının mümkün olmadığının düşünüldüğünde daha sonrasında haklı çıksa dahi oluşan zararların büyüklüğü ve etkileri gözönünde bulundurulduğunda telafisinin imkansız olması ve Dairenizden anılan istinaf dilekçesi kapsamında oluşan bu zararın bir de icra işlemlerinin başlaması halinde daha da büyük ve telafisi imkansız zararlara yol açmasının önüne geçilmesi bakımından menfi tespit davasının amacına uygun şekilde dosya kapsamındaki teminat çekine karşılığı edimi yerine getirdiklerinin yaklaşık ispatı da gözönünde bulundurularak icra takibi başlatılması ve ihtiyati haciz yapılması işlemlerinin durdurulmasına karar verilmesini talep ettiklerini,İstinaf dilekçesindeki tüm talep ve beyanları ve dosyasına sunulan tüm bilgi ve belgeler kapsamında dosyasına sunulduğu olan teminat mektubu da dikkate alınarak, müvekkili davacı şirket için HMK'nun 389 ve devamı maddelerinde belirtilen mevcut durumda meydana
@@ -119,15 +139,21 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının her iki istinaf başvu
 
 ## İstanbul BAM 3. HD 2020/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584344500)
+
 Birleşen dosya sebebiyle, aynı olay ve hukuki ilişkiye dayalı bu ihtiyati tedbir kararına itirazın esastan incelenmesinde ise, davanın İcra İflas Kanunu 72. maddesine dayalı Menfi Tespit davası olması nedeniyle, davanın icra takibinden önce açılmış olması koşulu ile takibin durdurulması, icra takibinin dava tarihinden önce yapılması halinde icra veznesine giren paranın alacaklıya ödenmemesi konusunda teminat karşılığında ihtiyati tedbir kararı verilmesi ve anılan ihtiyati tedbir kararına itiraz edilmesi üzerine verilen istinaf konusu kararda, taraflar arasındaki uyuşmazlığın niteliği, kararın dayandığı gerekçe ve sebepler yönünden başka çeklerle ilgili asıl davada tedbir kararına itirazın istinaf incelemesi kararı da baz alınarak, öncelikle davalı vekilinin vekaletname sunması karşısında ihtiyati tedbir kararının vekile tebliği gerekirken buna uyulmadığı değerlendirilerek, davalı asilin kendisine dahi tebliğ yapılmadan bankadan tedbir kararını öğrenmesi nedeniyle süre yönünden itirazın reddi kararı gerekçe olarak usul ve hukuka uygun bulunmadığından,ancak verilen ihtiyati tedbir kararı usul ve hukuka uygun görülmekle,davalı ... vekilinin istinaf talebinin kısmen kabulü ile, ...nun
 353/1-b-2 maddesi gereğince, istinaf konusu ilk derece mahkemesinin 20/02/2020 tarihli "İhtiyati tedbire itirazın yasal sürede yapılmaması nedeniyle reddine" dair ara kararının KALDIRILMASIYLA ,HMK 353/1b-2.maddesi gereğince "Davalı ... vekilinin ihtiyati tedbire itirazının reddine "dair düzeltilerek yeniden esas hakkında karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2020/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579113600)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; bankacılık işlemi sayılan "maaş ödeme sözleşmesi" kapsamında yapılan icra takip alacağından İİK.'nın 72. maddesi uyarınca borçlu olmadığının tespiti ve ihtiyati tedbir talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nin 21/06/2019 tarih ve 678 sayılı kararı ile düzenlenen iş bölümünün 12, 13 ve 14. Hukuk Dairesi iş bölümü 4. bendine göre; Bankacılık Kanunu, Ticari İşletme Rehni Kanunu, Sermaye Piyasası Kanunu, 5684 sayılı Sigortacılık Kanunu ve 5941 sayılı Çek Kanunu'ndan kaynaklanan alacak davaları sonucu verilen hüküm ve kararların istinafen inceleme görevi Dairemize ait olup ve yine Ortak Hükümler bölümünün 3. maddesine göre; "Asıl davayla ilgili ihtiyati haciz ve ihtiyati tedbir taleplerine ilişkin kararların inceleme görevi, asıl davaya bakacak olan daireye aittir." hükmü ile 16. Hukuk Dairesi iş bölümü 2/c. bendine göre; Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları istinaf inceleme görevi dairemize ait olmayıp 16.
 Hukuk Dairesi'ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi'ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2020/484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620087700)
 
 İstanbul 16.Asliye Ticaret Mahkemesi 2020/393 E. sayılı dosyası ile verilen tedbir kararı itiraz üzerine yapılan incelemede' icra takibine dava tarihinden önce geçildiğinden dolayı tedbirin kaldırılmasına' karar verildiğini, davacının haksız bir haciz durumunda telafisi imkansız bir şekilde zarar göreceğini, siparişlerinin bir kısmının solunum cihazı parçası olması, insan hayatının kurtarılması için kritik bir noktada durması nedeniyle tedbir kararı verilmesi gerektiğini, davacı ... ruh ve sinir hastanesinde tedavi gördüğünü, davacının haciz baskısı ve mevcut atak hastalığınında etkisiyle inceleme fırsatı dahi olmadığı evraklara imza atmak zorunda kaldığını, öncelikle teminatsız olarak, sayın mahkemenin aksi kanaate olması durumunda uygun görülecek bir teminat karşılığında (%15 ) icra takibinin başlatıldığı İstanbul .... İcra Dairesi ... e. sayılı dosyanın menfi tespit davasının sonuna kadar tedbiren durdurulmasını, hatalı verilen mahkeme kararının kaldırılmasını, telafisi imkansız zararlara neden olunmamak üzere tedbir kararımızın kabulüne karar verilmesini talep etmişlerdir. Dava, icra takibinden sonra açılan menfi tespit talebine ilişkindir.
 Davanın hukuki niteliği itibariyle takipten sonra açılan menfi tespit davası olduğu, davacı vekilinin dava dilekçesinde tedbirin durdurulmasını talep ettiği ancak icra veznesindeki paranın alacaklıya ödenmesinin durdurulmasına yönelik bir talebinin olmadığı, ilk derece mahkemesince talebin reddine karar verildiği ve iş bu karara karşı davacı vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır.2004 sayılı İİK'nın 72/3 maddesinde "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir", hükmü yer almaktadır.2004 sayılı İİK.'nın 72/3 maddesi ile ilgili düzenlemenin gerekçesi "...Borçlu, takip konusu olan alacağın haddizatında mevcut olmadığı hakkında her zaman yani takibin her safhasında menfi tespit davası açabilecektir.
@@ -143,5 +169,7 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 İcra takibinden sonra açılan menfi tespit davalarında takibe dayanak senetteki yazıya ve imzaya itiraz hususu HMK’nın 209. maddesinde özel olarak düzenlendiğinden yazı veya imza inkarına dayalı menfi tespit davalarında özel hüküm olan HMK’nın 209. Maddesine dayanılarak, HMK'nın 390/3.maddesinde; “tedbir talep eden taraf dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır.” hükmünü göz önünde bulundurmak suretiyle, aynı yasanın 389 ve devamı maddeleri gereğince; tarafların ileride telafisi mümkün olmayan zararlarının önlenmesi için uygulamada ihtiyati tedbir kararı verilebilmektedir. Yargıtay 19. Hukuk Dairesi de 17.05.2012 tarih 2012/3644-8311 esas karar sayılı içtihadında İİK72/3 maddesine göre HMK 209. maddenin daha özel nitelikte olduğu, bonoda tahrifat yapıldığı iddiasında bulunulduğundan HMK 209. maddenin uygulanması gerektiğini içtihat etmiştir.
 
 ## İstanbul BAM 14. HD 2020/405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577507100)
 
 Her ne kadar istinaf incelemesi için dosya Dairemize gönderilmiş ise de, inceleme konusu ilk derece mahkemesi kararına konu uyuşmazlıkta ihtiyati tedbire konu menfi tespit talebi, çalındığı iddia edilen çeke yöneliktir. Menfi tespit talebi, dairemizin görev alanında kalan her hangi bir akdi ilişkiye dayanmamaktadır. Dava, bu haliyle ticari dava niteliğinde menfi tespit davası ulup Hakimler ve Savcılar Kurulunun 13/02/2018 gün ve 208 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine ait olduğundan, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.

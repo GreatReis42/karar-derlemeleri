@@ -149,6 +149,8 @@ O halde Mahkemece, Ankara 14. Asliye Ticaret Mahkemesinin 2026/48 Esas-2026/148 
 
 ## Adana BAM 3. HD 2026/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204799200)
+
 Yukarıda açıklanan zamanaşımın kesen nedenlerin yanı sıra durduran nedenleri de değerlendirmek gerekmektedir. Davacı tarafından davalı ... şirketine karşı 18.11.2021 tarihinde arabuluculuk yoluna başvuru yapıldığı ve arabuluculuk tarihinin 24.11.2021 tarihinde sona erdiği, bu durumda HUAK 16. maddesi gereği arabuluculuk sürecinde geçen 7 günlük sürenin eklenmesi gerektiği anlaşılmıştır.
 
 Öte yandan kazanın Adana il sınırları içinde gerçekleştiği ve davacının Adana da ikamet ettiği dikkate alındığında, 6-7 Şubat depremleri nedeni ile 20 sayılı Cumhurbaşkanlığı Kararnamesinin 2. maddesinde; "Dava açma, icra takibi başlatma, başvuru, şikâyet, itiraz, ihtar, bildirim, ibraz ve zamanaşımı süreleri, hak düşürücü süreler ve zorunlu idari başvuru süreleri de dâhil olmak üzere bir hakkın doğumu, kullanımı veya sona ermesine ilişkin tüm süreler; ... ve 6100 sayılı Hukuk Muhakemeleri Kanunu ile usul hükmü içeren diğer kanunlarda taraflar veya ilgililer bakımından belirlenen süreler ve bu kapsamda hâkim tarafından tayin edilen süreler ile arabuluculuk ve uzlaştırma kurumlarındaki süreler,...

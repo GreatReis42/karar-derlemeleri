@@ -46,7 +46,7 @@ Davacının temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nede
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844878800)
 
-Mahkemece, davalılardan .... aleyhine açılan davanın reddine, elbirliği maliki davalı ... hakkında açılan davanın kabulü ile 441 ada 65 parsel sayılı taşınmaz üzerinde 09.10.2008 havale tarihli kadastro bilirkişisinin raporunda (A, B, C) ile gösterilen kısımlardaki müdahalesinin önlenmesine, (A) ile gösterilen kısmın davacı ... Avcı’ya, (B) ile gösterilen kısmın davacı ...’e, (C) ile gösterilen kısmın ...’a teslimine karar verilmiştir.
+Mahkemece, davalılardan .... aleyhine açılan davanın reddine, elbirliği maliki davalı ... hakkında açılan davanın kabulü ile 441 ada 65 parsel sayılı taşınmaz üzerinde 09.10.2008 havale tarihli kadastro bilirkişisinin raporunda (A, B, C) ile gösterilen kısımlardaki müdahalesinin önlenmesine, (A) ile gösterilen kısmın davacı ...’ya, (B) ile gösterilen kısmın davacı ...’e, (C) ile gösterilen kısmın ...’a teslimine karar verilmiştir.
 
 …
 

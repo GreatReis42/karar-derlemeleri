@@ -121,7 +121,7 @@ Dava, kat karşılığı inşaat yapım ve satış vaadi sözleşmesinden kaynak
 
 …
 
-Davacılar vekili, arsa malikleri Hafize Tetik ve ... ile davalı kooperatif arasında ... 7.
+Davacılar vekili, arsa malikleri ... ve ... ile davalı kooperatif arasında ... 7.
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184370900)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava; temlik eden banka ile dava dışı asıl borçlu ... Giyim San.ve Tic. Ltd. Şti.arasında akdedilen, davalının müteselsil kefil olduğu genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptaline ve davacı lehine icra inkar tazminatına hükmedilmesine karar verilmesi talebine ilişkindir. Mahkemece yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş, karara karşı davacı vekili tarafından gayri nakdi alacağın depo edilmesi talebinin de kabul edilmesi gerekçesiyle istinaf başvurusunda bulunulmuştur.Yargıtay Hukuk Genel Kurulunun 2018/19-689 Esas, 2018/1624 Karar ve 06.11.2018 tarihli kararında da belirtildiği üzere kefillerin gayri nakdi kredinin deposundan sorumlu tutulabilmeleri için kefalet sözleşmesinde açık hüküm bulunması gerekmekte olup aksi takdirde kefillerden, gayri nakdi kredi alacağının depo edilmesi talep edilemeyecektir.
 Dava konusu genel kredi sözleşmesinde kefillerin gayri nakdi kredi alacağının deposundan sorumlu olduğuna dair açık bir hüküm bulunmadığından ve davalının söz konusu alacaktan sorumlu olmadığı bekletici mesele yapılan ve taraflar arasında görülen menfi tespit davasında da hüküm altına alınarak kesinleştiğinden davacı vekilinin aksi istinaf sebebi yerinde görülmemiştir. Sonuç itibariyle; ilk derece mahkemesi hüküm ve gerekçesinde usul ve yasaya aykırılık bulunmadığı gibi kamu düzenine aykırılık da saptanmadığından, davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
 
@@ -30,6 +32,8 @@ Dava konusu genel kredi sözleşmesinde kefillerin gayri nakdi kredi alacağın�
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184214400)
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır.Dava, İstanbul 8 İcra Müdürlüğünün ... Esas (eski esas:...) esas sayılı icra takibine konu borcun kefil olarak imzasının bulunmadığı genel kredi sözleşmesinden kaynaklandığını ileri sürerek borçlu olmadığının tespiti ile yapılan ödemelerin istirdadı istemine ilişkindir.Mahkemece, davanın reddine, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur. Davaya konu İstanbul 8 İcra Müdürlüğünün ... Esas (eski esas:...) esas sayılı icra takibine konu borcun takip dayanağının 13/12/2009 tarihli kredi sözleşmesinden kaynaklandığı belirtilmiştir.Davacının kefil olarak imzaladığı sözleşmelerden sonra düzenlenen ve davacının kefaletinin bulunmadığı sözleşmeler kapsamında kullandırılan kredilerden dolayı davacının sorumlu olduğundan söz edilemez. (Yargıtay 11 HD. 'nin 03/03/2022 tarih ve 2020/5240 Esas - 2022/1469 karar sayılı kararı ve Yargıtay 19.
 HD. 'nin 2016/771 Esas - 2016/5205 Karar sayılı kararı benzer mahiyettedir.) İtirazın iptali davası takip hukukuna sıkı sıkıya bağlı olduğu, davaya konu icra takibinde takip dayanağının 13/12/2009 tarihli kredi sözleşmesi olduğunun belirtildiği, bu durumda mahkemece, davalı tarafa temlik eden dava dışı ... Bankası A.Ş. ile dava dışı ... Yapı Malz. Gıda Nak. Maden San. Tic. Ve Ltd. Şti. Arasında imzalanan 13/12/2009 tarihli .... Aslı veya onaylı suretinin tamamının getirtilerek bu sözleşmede davacının kefil olarak imzasının olup olmadığı ve icra takibine konu borcun hangi ....
@@ -76,6 +80,8 @@ Dava; bonoda kefil sıfatı ile atılan imzanın davacıya ait olmadığı iddia
 
 ## Samsun BAM 3. HD 2025/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181192600)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkiline dava dışı ....tarafından çekilen krediler için icra dosyaları ile icra takibi başlatıldığını, davalının kefil olarak bankaya ödediği miktarın tamamını ancak asıl borçlu .... talep etme hakkı bulunduğunu, Borçlar Kanunu'na göre müteselsil kefillerden her birinin borcun tamamından sorumlu olup, bir kefilin diğer kefile ancak onun hissesi kadar rücu hakkı olduğunu, müvekkilinden icra dosyaları kasamında para tahsil edildiğini ve bu paranın sorumluluğunun üzerinde olduğunu, fazla ödenen bedelin davalıdan tahsilini talep ettiklerinden bahisle müvekkilinin davalıya icra dosyasında talep edilen bedeller kadar borçlu olmadığının tespitine, davalı tarafından müvekkilinden fazla tahsil edilen bedel karşılığı olmak üzere şimdilik 1.000TL'nin ödeme tarihlerinden işleyecek yasal faizi ile birlikte davalıdan alınarak müvekkiline verilmesine, icra takiplerinin müvekkili yönünden durdurulmasına ve müvekkilinin mal varlığına konulan hacizlerin kaldırılması yönünde ihtiyati tedbir kararı verilmesine, özellikle satış talep edilen Samsun İcra Müdürlüğünün .... esas sayılı dosyasındaki satışın durdurulmasına karar verilmesini talep
 ve dava ettiği anlaşılmıştır.
 
@@ -88,6 +94,8 @@ Maddesindeki düzenleme nazara alınarak yerel mahkemece bankacı bilirkişiden 
 aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2025/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160206800)
 
 İLK DERECE MAHKEME KARARI: Mahkemece;
 02.02.2009 tarihinde taraflar arasında satış noktası sözleşmesi akdedildiği, sözleşmede davacı ...\`nın müteselsil kefil sıfatı ile yer aldığı, taraflar arasındaki anlaşmaya göre ... şirketinin haftalık yaklaşık 38 adet kasakoli satması, böylece takribi iki yıllık bir sürenin sonunda 4.000 adetlik bir satış rakamına ulaşması gerektiği, oysa davalı şirketin 2009'da 946, 2010'da 674, 201l'de 652, 2012'de 314, 2013'te 741 ve 2014-2015 periyodunda 894 adet kasakoli satarak bu rakamın önemli oranda gerisinde kaldığı, ürün satış kotasının tamamlanamadığı, birleşen davada davacının davalıya doldurulması gereken kotayı doldurmamasına rağmen çerçeve süre bittikten sonra dahi ürün vermeye devam ettiği, satış ilişkisinin beş yıldan daha uzun bir süre devam etmesine rağmen cezai şart talep edilmediği, cezai şart talebi için 2017 yılının beklendiği, davalıdan cezai şart talep edilmeyip ticari ilişkinin devam ettirilmesinin tercih edildiği, bu durumda cezai şartın talep edilmesinin TMK'nın 2. maddesine aykırı olduğu, kefalet borcunun da fer'i bir borç olarak asli borca bağlı olduğu, somut olayda cezai şart alacağını talep şartlarının oluştuğu, fakat aksi yönde uyandırılan güven nedeniyle bu
@@ -106,6 +114,8 @@ Birleşen dava yönünden ise; "Dosyanın incelenmesinde, davalı tarafından ma
 2-6100 Sayılı HMK'nın 353/1-a.6. maddesi gereğince Denizli Asliye Ticaret Mahkemesi'nin 11/02/2022 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159407400)
 
 Mahkemece; tefrik edilen davanın menfi tespit davası olduğu, dava şartı arabuluculuğa ilişkin, konusu bir miktar para olan menfi tespit davalarında arabuluculuğa başvuru şartının 01/09/2023 tarihinden itibaren dava şartı olduğu, her ne kadar davalı vekilince arabuluculuğa başvurduklarına ilişkin tutanak sunulmuş ise de, sunulan tutanağın Ankara Banka Alacakları İcra Dairesinin 2023/98039 takip sayılı dosyasına yapılan itirazın iptali istemine ilişkin olduğu ve aynı arabuluculuk görüşmesinde davacının karşı dava olarak eldeki menfi tespit davasının görüşülmesine muvafakat etmediği, davacının "menfi tespit" davasına yönelik dava ikame edilmeden önce arabuluculuğa başvurulmadığı gerekçesiyle; "6325 sayılı Kanunun 18/A-2 maddesi ile HMK'nın 115/2. maddesi gereğince, davanın, dava şartı yokluğu sebebiyle usulden reddine" ilişkin karar verilmiş, karara karşı davacı tarafından istinaf kanun yoluna başvurulmuştur.
 
@@ -143,6 +153,8 @@ Davacılar vekili dava dilekçesinde özetle; davacılardan ....... Sanayi ve Ti
 
 ## Ankara BAM 21. HD 2025/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152162300)
+
 Davalı vekili cevap dilekçesinde özetle; davacılar tarafından keşide edilerek müvekkiline sunulan vekaletnameye göre kredinin yetkili kişi tarafından kullanıldığını, kullanılan kredinin bch kredisi olduğunu, 24/12/2017 tarihinden bu yana farklı tarihlerde kullanılan kredilerin şirketin bilgisi dışında kullanıldığı iddiasının hayatın olağan akışına aykırı olduğunu, davacının iradesi dışında kullanıldığını ileri sürdüğü krediyi bir yıl boyunca harcadığını, kredinin varlığından habersiz olmadığını, dava konusu hesap üzerinde yapılan işlemler karşısında herhangi bir ihtirazi kayıt ileri sürmediğini, çek sorumluluk bedellerinin sözleşme gereğince müvekkili tarafından talep edilebileceğini, takip tarihinden sonra davacı tarafından bazı çeklerin iade edildiğini, cevap dilekçesi tarihi itibarıyla 7 adet çek yaprağının iade edilmemiş durumda bulunduğunu, 7.840,00 TL bedelin depo edilmesi gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -155,11 +167,15 @@ Yapılan açıklama karşısında davacı kefil ... tarafından gayri nakit alac
 
 ## Adana BAM 14. HD 2025/272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124104600)
+
 …
 
 .... Asliye Ticaret Mahkemesince; "davacının dava dışı ... ... Gıda .. Şirketi ile dava dışı ... Bankası A.Ş arasında imzalanan genel kredi sözleşmesine kefil olduğu, aynı zamanda dava dışı ... adına kayıtlı olan 3 adet taşınmazın da teminat amacıyla bu kredi sözleşmesine ilişkin olarak ipotek verildiği, davalının dava dışı kredi borçlusunun borcunu ödeyerek kredi alacağını temlik alıp kredi borçlusu ve kefili hakkında icra takibi başlattığı, davacının açmış olduğu davada, davalının ipoteğin paraya çevrilmesi yoluyla takip başlatmayarak hacizlerin fekkine sebep olup kendisinin durumunu ağırlaştırması nedeniyle hakkında başlatılan icra takibinden dolayı borçlu olmadığının tespitini talep ettiği, eldeki dosyada davacı ile davalı arasında finans ilişkisini gerektirir bir durum bulunmadığı, zira kredi sözleşmesinin dava dışı şirket ile dava dışı banka arasında düzenlendiği, bu nedenle davanın Hakimler ve Savcılar Kurulu Birinci Dairesi'nin 25/11/2021 tarih ve 1232 sayılı kararında belirtilen ve 2 numaralı Asliye Ticaret Mahkemesi'nce bakılması gereken dava türlerinden olmadığı" gerekçesiyle karşı yetkisizlik kararı verildiği anlaşılmıştır.
 
 ## İzmir BAM 20. HD 2025/140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127402300)
 
 Davacı vekili dava dilekçesinde özetle; davalı banka ile dava dışı ... Ltd. Şti şirketi arasında 21.03.2011 tarih, 16.09.2011 tarih, 04.11.2015 tarih ve 21.12.2017 tarihli genel kredi sözleşmeleri imzalandığını, müvekkilinin, yalnızca son sayfalarını müteselsil kefil sıfatıyla imzaladığını, öncelikli olarak kefaletlerin yasal olarak geçerli olup olmadığının re'sen araştırılmasını, şartları taşımıyor ise geçersiz olduğunun kabulünü talep ettiklerini, kefalet geçerli ise, genel kredi sözleşmelerinin kefalete ilişkin bölümleri ile teminat mektubuna ilişkin bölümlerinde gayri nakdi kredilerin depo edilmesinin kefilden istenebileceğinin düzenlenmediğini, düzenlenmiş ise bu düzenlenmenin genel işlem koşulu olduğunu, bu sebeple depo talebinin haksız olduğunu, dolayısıyla müvekkilinin depo borcu ile bu borca ilişkin fer'i taleplerden sorumluluğunun bulunmadığının ve dolayısıyla İzmir 2.
 
@@ -178,6 +194,8 @@ olmadığının tespitine karar verilmiş olmasında usul ve yasaya aykırı bir
 
 ## İzmir BAM 20. HD 2024/1470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093060600)
+
 Davalı vekili cevap dilekçesinde özetle; banka tarafından dava dışı ... San.
 
 …
@@ -193,6 +211,8 @@ Davacı vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 17/09/2019 tarihli, 201
 
 ## Kayseri BAM 6. HD 2024/1266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036954200)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibi sonrası kefilin açtığı menfi tespit istemidir. 818 sayılı Kanun'un 484 ncü maddesi gereğince kefalet sözleşmesinin geçerliliği yazılı şekilde yapılmasına ve kefilin bu sözleşmede sorumlu olacağı miktarın gösterilmesine bağlı tutulmuştur. İmza tarihi itibariyle somut olayda mülga 818 sayılı BK uyarınca kefalet şartlarının değerlendirilmesi gerekmektedir. Dava konusu kredi sözleşmesini davacının imzası bulunduğu gibi, sözleşmede sorumluluk miktarının da belirli olduğu, bu nedenle kefaletin geçerli olduğu, bu nedenle davacının borçtan sorumlu sorumlu olduğu, sorumluluk miktarının hesaplanması bakımından bilirkişi raporunun alındığı, sonucu itibariyle davacının borçlu olduğu ortaya çıkmaktadır. Dolayısıyla kefalet geçerlilik koşulları somut olayda sağlanmış olmakla davacının borçlu olduğu miktar ve takipte istenen miktar gözetildiğinde davanın reddi yönündeki ilk derece mahkemesi kararının usul ve yasaya uygun olduğu görülmüştür.
 
 …
@@ -200,6 +220,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla baş
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 29/03/2024 tarih ve 2023/839 E. - 2024/330 K. sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2024/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053241400)
 
 Davacı vekili dava dilekçesinde özetle;müvekkilinin bir dönem ortağı dava dışı ....'nin ticari faaliyetlerinin devamı için davalı ... ile 14.12.2012 tarihli Genel Kredi Sözleşmesi imzaladığını, işbu kredi sözleşmesini müvekkilinin müşterek borçlu - müteselsil kefil sıfatı ile imzaladığını, asıl borçlu şirketin kredi borcunu ödememesi üzerine müvekkilinin haczedildiğini, anılan Kredi sözleşmesindeki kefalet sözleşmesinde eş rızasının bulunmadığından geçerlilik şartlarına ve kefalet sözleşmesinin bağlı olduğu şekil şartlarına uymadığını, müvekkilinin davalıya herhangi bir borcu bulunmadığını, bu nedenlerle... İcra Müdürlüğünün ... E (Eski Dosya bilgiler....İcra Müdürlüğü’nün ...
 
@@ -216,6 +238,8 @@ Somut uyuşmazlıkta; davacı vekili, davacının, dava dışı şirkete müşte
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle, yerel mahkemece ATK'dan alınan 02/08/2022 tarihli raporda kredi sözleşmesindeki yazıların davacının eli ürünü olduğunun tespit edilmesi, davacının eşi ... aynı sözleşmeye kefil olması nedeniyle davcı eşin kefaletinden haberdar olması bu nedenle kefalet sözleşmesinin geçerlik koşullarında bir aykırılık bulunmaması, yerel mahkemece bankacı bilirkişiden alınan rapor ile davacının sorumlu olduğu kefalet tutarının belirlenerek davanın kısmen kabulüne dair verilen kararda bir isabetsizlik bulunmamasına göre; kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, davacı ve davalı vekilinin yerinde bulunmayan istinaf kanun yolu başvurularının 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş …
 
 ## İstanbul BAM 12. HD 2024/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048493300)
 
 EK KARAR: Mahkemece; ihtiyati haciz talebine konu edilen senette alacaklı ... lehtar, borçlu ... de avalist olarak yer aldığı, senet üzerinde ...'nin ismi kefil kısmında yer almış olsa da senet ön yüzün de yer alan isim ve imzalar aval olarak değerlendirileceğinden, Borçlu ...'nin avalist olarak borçtan asıl borçlu ile birlikte müteselsilen sorumlu olacağı, diğer itirazların açılacak bir menfi tespit davasının konusunu oluşturacağı gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
 

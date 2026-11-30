@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592422900)
+
 2.000.000.00 TL' lik bir ön avansı ödemesi yaptığı daha sonra da 1.304.829.30 TL lik hammadde faturası düzenlediği yani müvekkili şirketin satın alma sözleşmesinin devamı boyunca sözleşmenin ödeme hükümlerine uygun hareket ettiği tespit edilmiş olup davacı tarafın sözleşmeye uygun şekilde faturaların vadesini beklemeden ve faturalar muaccel hale gelmeden icra takibi başlatttığı dolayısıyla gerek icra takibinin gerekse iş bu davanın hukuki mesnetten yoksun olarak açıldığını, Davacı taraf, sözleşme hükümlerine göre henüz muaccel hale gelmediği, fatura alacaklarına dayanarak icra takibi başlatmış olup bu takibe karşı yapılan itiraz haklı olduğunu, Hükme esas alınan bilirkişi raporuyla da sabit olduğu üzere davacı tarafından İstanbul ...İcra Müdürlüğü’nün ... esas sayılı dosya ile başlatılan icra takibine konu faturaların, açık sözleşme hükmüne aykırı olarak henüz vadeleri gelmeden icra takibine konu edildiklerini, İcra takibine konu edilen faturalar Nisan 2017 ayına ait olup sözleşme gereğince bu faturaların ödeme vadeleri 90-120-150 gün iken davacı taraf fatura tarihleri üzerinden henüz 60 gün dahi geçmeden icra takibi başlattığı, dolayısıyla imzalı sözleşmeye uygun şekilde henüz
 vadesi gelmediği (muaccel hale gelmemiş) alacaklar icra takibine konu edildiğini, bu sebeple icra takibinin yapıldığı tarih ve müvekkili şirket tarafından itirazın yapıldığı tarih itibariyle muaccel hale gelmiş bir alacak olmadığından takibe yapılan itiraz haklı olup bilirkişi raporu da bunu doğrulamakta olduğunu, buna rağmen yerel mahkeme tarafından davanın kabulü kararı verilmesi usul ve yasaya aykırı olduğunu, Davacı tarafça açılan itirazın iptali davasının "alacak davası" olarak görülerek kabul edilmesi usul ve yasaya aykırı olup bu nedenle hükmün bozularak ortadan kaldırılmasını talep etmekte olduklarını, Yargıtay içtihatları ile de kabul edildiği üzere “itirazın iptali” davası takiple, dolayısıyla İcra Hukukunun kendine özgü kuralları ile sıkı sıkıya bağlı nevi şahsına münhasır bir dava türü olduğu, itirazın iptali davası ile alacak davası birbirinden tamamen farklı olup itirazın iptali alacak davası gibi görülüp incelenemeyeceğini, İtirazın iptali davalarında taraflar arasındaki alacağın varlığından ziyade icra takibine yönelik olarak borçlu tarafından yapılan itirazın haklı olup olmadığı noktasında inceleme yapılması gerektiği, zira her dava, açıldığı tarihte tespit edilen
 durum ve koşullar esas alınarak hüküm kurulduğunu, Davacının icra takibini başlattığı tarih itibariyle icra takibine konu ettiği faturaların muaccel hale gelmediği, sözleşmeye göre bu faturaların fatura düzenleme tarihinden itibaren 90-120 ve 150 günlük vadelerle ödeneceği açıkça kararlaştırılmış olduğu halde davacının bu hususa riayet etmeden faturaları icra takibine konu ettiği, dolayısıyla henüz muaccel hale gelmeyen faturaların icra takibine konu edildiği izahtan vareste olup hükme esas alınan bilirkişi raporunda da bu husus açıkça belirtildiğini, bu durumda müvekkili şirket tarafından icra takibine yönelik yapılan itirazın haklı ve yerinde olduğu açık olmakla davanın reddine karar verilmesi gerekirken "alacak davası" olarak kabul edilmesi usul ve yasaya aykırı olduğunu, İtirazın iptali davalarında taraflar arasındaki alacağın varlığından ziyade icra takibine yönelik olarak borçlu tarafından yapılan itirazın haklı olup olmadığı noktasında inceleme yapılması gerektiğini, zira her dava, açıldığı tarihte tespit edilen durum ve koşullar esas alınarak hüküm kurulacağını, (28.11.1956 T.1956/15 E.-15 Karar sayılı Yargıtay Tevhidi İçtihat) Davacının icra takibini başlattığı tarih
@@ -34,10 +36,14 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 3. HD 2020/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577843000)
+
 Mahkemece yapılan yargılamada alınan bilirkişi kurulu raporu da benimsenmek suretiyle ,taraflar arasında 29/08/2013 tarihli sözleşme çerçevesinde adi ortaklığın kurulmuş bulunduğu, davacı tarafça adi ortaklığın tasfiyesinin talep edilmediği, davanın itirazın iptali davası olduğu ve takip konusu olan alacağın da faturalı mal / hizmet satışına ilişkin olduğu; itirazın iptali davasının teknik özelliğinden dolayı takip sebebinin değiştirilemeyeceği, bir alacak davasının ıslah yoluyla adi ortaklığın tasfiyesine dönüştürülmesi mümkünse de, itirazın iptali davasının alacak davası gibi ıslah ile adi ortaklığın tasfiyesine dönüşmesinin mümkün olmadığı; sözleşmenin hukuki niteliğinin adi ortaklık olması sebebiyle , davacının ancak adi ortaklığın tasfiyesi talebi ile bir dava açabileceği, taraflar arasındaki 29/08/2013 tarihli sözleşme ve mail'lerden ilişkilerinin adi ortaklık kapsamında olduğu, davacının dayandığı alacağın da esasen adi ortaklığın devamı için yapılan edimlerden kaynaklandığı gerekçesiyle ve davacı vekilinin son celsede yemin teklif etmeyeceğine dair beyanı da dikkate alınarak , davanın reddine karar verilmiştir.
 Söz konusu kararı davacı vekili istinaf etmiş olup,usuli itirazlarının mahkemece dikkate alınmadığı, mahkemece HMK hükümlerine aykırı olarak seçilen hukukçu bilirkişi görüşü ile karar verildiği,davalının müvekkilini oyalayarak yazılı sözleşme kurulmasına yanaşmadığı, verilen kararın hatalı olduğu ileri sürülerek, kararın kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; Dava, İİK'nun 67. madde gereğince açılan itirazın iptali davasıdır. Davanın dayanağı olan, İstanbul Anadolu ... İcra Müdürlüğünün ... sayılı dosyası üzerinden başlatılan takipte 424.706,95 TL asıl alacak, 33.734,08 TL işlemiş avans faizi olmak üzere toplam 458.441,03 TLnin tahsili için takip başlatıldığı, davalı yasal süre içerisinde borcu bulunmadığından bahisle yaptığı itirazla takibi durdurmuştur. Mahkemece, taraf kayıtları da incelenmek suretiyle bilirkişi raporu alınmıştır.
 
 ## İstanbul BAM 3. HD 2019/1644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537151900)
 
 Davacının diğer istinaf sebebi ise; davacı davasının tamamını ıslah ederek alacağa çevirdiği halde, mahkemece bu hususda olumlu-olumsuz karar verilmemesi kararda da tartışılmamasıdır.Islah kurumu 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 176 ve devamı maddelerinde ayrıntılı şekilde düzenlenmiş olup, 176. maddede, davanın her iki tarafının yargılama usulüyle ilgili bir işlemini kısmen veya tamamen ıslah edebileceği, ancak aynı dava içerisinde bu yola sadece bir kez başvurabileceği; 177/1. maddede ise, ıslahın tahkikatın sona ermesine kadar yapılabileceği belirtilmiştir. Yine, mülga 1086 sayılı HUMK'un 84. maddesi de aynı mahiyettedir.Somut olayda; davacı vekili, 09/04/2019 tarihindeki ön inceleme duruşması sırasında duruşma sonuçlandırılmadan önce sunduğu dilekçe ile, tam ıslaha ilişkin yasal hakkını kullanarak, açılan itirazın iptali davasını alacak davası olarak ıslah ettiğini beyanla, ayrıntılarını dilekçesinde belirttiği şekilde 13.968.74'lik alacağın her faturanın son ödeme tarihinden itibaren yıllık %48 sözleşme faiziyle birlikte davalıdan tahsilini talep etmiştir.
 İlk derece mahkemesi de bu hususda olumlu olumsuz karar vermediği gibi kararda da hiç tartışılıp değerlendirilmemiştir.Davacının, usul ekonomisi ilkesine de esasen uygun düşen ıslah hakkını kullanması; usül ve yasaya uygundur. İlk derece mahkemece, davacı vekilinin bu istemi hakkında olumlu olumsuz bir karar verilmemiş olması doğru görülmemiştir. Nitekim, Yargıtay Hukuk Genel Kurulu’nun 26.11.1997 tarih ve 19-761/999 sayılı ilamında da, bir yıllık hak düşürücü süre geçtikten sonra açılan itirazın iptali davasının ıslah yolu ile alacak davasına dönüştürülmesinin ve alacak davası olarak karara bağlanmasının mümkün ve geçerli olduğu belirtilmiştir. Bu durumda mahkemece HMK uyarınca ıslah talebi dikkate alınarak, ıslahın kabulü halinde, artık davaya faturadan doğan alacak davası olarak devam edilip, davacıya alacağını ispat için delilleri sorulup ibraz ettirilerek, yapılacak inceleme sonucu bir karar verilmesi gerekirken, ıslah ile değiştirilen davadaki ilk talep dikkate alınarak karar verilmesi usul ve yasaya aykırıdır.
@@ -50,6 +56,8 @@ K A R A R : Yukarıda açıklanan nedenlerle;Davacının istinaf başvurusunun k
 
 ## İstanbul BAM 12. HD 2019/1617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551384000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davacı tarafından davalı aleyhine erteleme süresi içerisinde icra takibi başlatıldığı ve emredici olan İİK nun 179/b hükmünün ihlal edildiğini ,itirazın iptali davaları için, usulüne uygun icra takibi bulunması dava şartı olduğundan ve açıklanan hal itibariyle dava şartı gerçekleşmediği gerekçesiyle davanın HMK 114/2 maddesi uyarınca usulden reddine karar verilmiştir.
 
 …
@@ -61,6 +69,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2019/1363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543340400)
+
 E sayılı icra dosyasında, süresi içinde davalı borçlu tarafından borca ve ferilere itiraz edilmesi üzerine 14.05.2012 tarihinde takibin durdurulmasına karar verildiği, davalı borçlunun itiraz dilekçesinin davacı alacaklıya tebliğine ilişkin herhangi bir tebligat mazbatasının bulunmadığı görülmüştür.Davacı tarafından davalı aleyhine, 17.04.2013 tarihinde İstanbul 12.
 Asliye Ticaret Mahkemesinin 2013/123 Esas sayılı dosyasından takibe vaki itirazın iptali istemli davanın açıldığı, 19.04.2015 tarihinde takip edilmeyen dava hakkında açılmamış sayılmasına karar verildiği ve kararın 14.04.2016 tarihinde kesinleştiği, eldeki itirazın iptali davasının ise, 18.04.2016 tarihinde ikama edildiği anlaşılmıştır.Hal böyle olunca, davacı tarafından daha önce açılan davanın HMK'nın 150. maddesi gereğince açılmamış sayılmasına karar verilmiş olmakla ve aynı maddenin 7.fıkrasındaki düzenlemeye göre, açılmamış sayılan davadaki talep dahi vaki olmamış sayılacağından, yani, anılan dava tüm hukuki sonuçları ile birlikte ortadan kalktığından ve istinaf incelemesine konu iş bu davanın ise bir yıllık yasal süre geçtikten sonra açıldığı anlaşıldığından, itirazın iptali davası olarak görülmesi mümkün değildir (HGK, 26.11.1997, 1997/19-761 Esas-1997/999 Karar). Nitekim bu husus ilk derece mahkemesinin de kabulünde olup, 20.04.2017 tarihli ara kararında da itirazın iptali davasının süresi içinde açılmadığından, davanın alacak davası olarak devamına karar verilmiş ise de hüküm itirazın iptali olarak kurulmuştur.
 Esasen, itirazın iptali davası olarak açılan bir davanın, davacı tarafından ıslah edilmeden, resen alacak davası olarak sonuçlandırılması da mümkün değiltir.
@@ -70,6 +80,8 @@ Esasen, itirazın iptali davası olarak açılan bir davanın, davacı tarafınd
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;A-Davacı vekilinin istinaf başvurusu yönünden;1-İlk derece mahkemesinin kararı, davacı yönünden HMK'nın 341/2. maddesi gereğince karar tarihi itibariyle miktar yönünden kesin olduğundan, aynı Kanun'un 346. maddesi uyarınca, davacı vekilinin istinaf dilekçesinin REDDİNE,2-Davacı vekili tarafından yatırılan istinaf peşin harcının talep halinde iadesine,3-Davacı tarafından istinaf kanun yoluna başvuru için yapılan masrafların kendi üzerinde bırakılmasına,B-Davalı vekilinin istinaf başvurusu yönünden;Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2. maddesi uyarınca kabulüne; ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2019/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505904500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 26/12/2017 tarih 2014/1273 Esas 2017/1171 sayılı kararında;"İş bu davanın 24/09/2014 tarihinde açıldığı, İstanbul 9.
 
@@ -86,6 +98,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 12. HD 2019/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497389300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece yapılan yargılama sonucu; Van .... İcra Dairesinin ....
 
 …
@@ -97,6 +111,8 @@ Esas sayılı dosyasında, davalı-alacaklı tarafından ilamsız icra takibi ya
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 3.Asliye Ticaret Mahkemesi'nin 31/10/2017 Tarih 2014/348 Esas 2017/929 Karar sayılı hükmün HMK 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 14. HD 2019/328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488886800)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin yaptığı iş karşılığında dava dışı lehdardan ...bank Dilovası şubesine ait 31/08/2014 tarih ve ... numaralı 34.700,00 çeki ciro yoluyla devraldığını, çeki ibraz ettiğinde çekin ibraz süresinin gelmediğinden bahisle çekin bedelinin ödenmediğini, bunun üzerine 01/10/2014 tarihinde tekrar bankaya gittiğinde bu kez de çekin ibraz süresinin geçtiğinden bahisle çekin ödenmediğini belirterek, davalı keşideciden sebepsiz olarak zenginleştiği miktar olan 34.700 TL'nin dava tarihinden itibaren işleyecek olan ticari faiziyle birlikte tahsilini talep etmiştir.Davalıya usulüne uygun dava dilekçesi tebliğ edildiği, cevap vermediği anlaşılmıştır.
 
@@ -115,6 +131,8 @@ Ancak bu sayımın sınırlı olmadığı, Yargıtayın mutlak temyiz sebebi ola
 HMK 353/1.a.6. maddesi uyarınca, işin esası incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2018/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479489900)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma alınan bilirkişi raporu ve dosya kapsamına göre davaya itirazın iptali davası olmadığı taktirde alacak davası olarak terditli açıldığını,bunun hukuka aykırılık teşkil etmediğini, ve alacak davası olarak devam edildiğini, asıl borçlu ....şirketi ile davaya kefil olan .... ve.... şirketi ile .... şirketi hakkında iflas davası açılarak iflas ettikleri dosyanın sürüncemede kalmaması için bu davalılara ilişkin davanın tefrikine karar verildiğini, ... vekilinin 26.3.2015 tarihli dilekçesi ile davayı kabul ettiğini, davalıların ...
 

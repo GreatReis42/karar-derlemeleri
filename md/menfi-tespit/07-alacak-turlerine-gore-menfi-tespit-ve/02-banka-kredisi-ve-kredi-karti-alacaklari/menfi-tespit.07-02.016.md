@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/1067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915568800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, 30/04/2013 tarihinde dava dışı..... Esas sayılı icra takip borçlusu ....davalı ... ... ile imzalamış olduğu genel kredi sözleşmesinin temini amacıyla ..... ... bulunan taşınmazı üzerine 1.250.000,00 TL bedel ile davalı/alacaklı lehine üçüncü kişi olarak üst limit ipoteği tesis ettirdiğini, davalı/alacaklı ...... firması kredi ödemelerini yerine getirmeyince, müvekkiline ait taşınmazın satışı için şikayete konu Ankara Batı ....
 
 …
@@ -34,12 +36,16 @@ Bu itibarla, davalı banka ile dava dışı borçlu ... ...... arasında genel k
 
 ## Adana BAM 9. HD 2023/830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946278900)
+
 6098 sayılı TBK'nun 586. maddesi uyarınca, kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir.
 
 Somut olayda, ihtiyati hacze konu alacağın genel kredi sözleşmesine dayandığı, sözleşmede yetkiye ilişkin hüküm bulunduğu ve bu hükmün HMK 17 ve TTK 7 maddelerine göre itiraz edenler yönünden bağlayıcı olduğu, kefaletin şeklen geçersiz olduğunun ve imzaların itiraz edenlere ait olmadığının ileri sürüldüğü, borçluların bu husustaki itirazının, ileride açılacak menfi tespit ya da itirazın iptali davasında çözümlenmesi gereken sorunlar olduğu, alacaklı banka tarafından hesap kat ihtarnamesinin düzenlendiği, asıl borçlu ve kefil bakımından hesabın kat edilmesinin alacağın muacceliyeti için yeterli olduğu, her ne kadar davalı tarafından yapılan tebligatların usulüne uygun olmadığı, usulsüz tebligata ilişkin herhangi bir araştırma yapılmadığı belirtilmiş ise de bu husuların ihtiyati haciz verilmesine engel teşkil etmediği, yasada sınırlı olarak sayılan itiraz nedenlerinden de olmadığı, mahkemece teminat karşılığında ihtiyati haciz verildiği, ihtiyati haciz talep edence kesin teminat mektubunun dosya kapsamına sunulduğu, ihtiyati haciz kararı nedeniyle hüküm altına alınan ve lehine ihtiyati haciz kararı verilen tarafından yatırılan teminatın ihtiyati haczin haksız çıkması halinde
 borçlunun ve üçüncü şahsın bu yüzden uğrayacakları zararın teminatı niteliğinde olduğu, teminatın iadesinin talep edilmesi halinde mahkemece teminatın iadesi şartlarının gerçekleşip gerçekleşmediği husunda her zaman karar verilebileceği, tüm bu nedenlerle, ihtiyati haciz için gerekli yaklaşık ispat şartının somut olayda gerçekleştiği ve ilk derece mahkemesince ihtiyati hacze itirazın reddine dair verilen ek kararın usul ve yasaya uygun olduğu, itiraz edenler vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Erzurum BAM 3. HD 2023/617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924742100)
 
 Davalı vekili cevabında, davacının 17.03.2010 tarihli genel kredi sözleşmesinde müşterek borçlu ve müteselsil kefil olduğunu, kefalet sözleşmesine göre müşterinin bankaya karşı doğmuş ve doğacak tüm borçlarından sorumlu olacağı, davacının borçlu olmadığını İİK.68.madde nezdinde bir belge ile ispatlaması gerektiğini savunarak davanın reddini istemiştir.
 
@@ -57,6 +63,8 @@ Davalı vekilinin istinaf isteminin KABULÜ ile, yerel mahkeme kararının, HMK�
 
 ## İstanbul BAM 43. HD 2023/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889114800)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "somut olayda davalı banka ile dava dışı ... San.
 
 …
@@ -69,6 +77,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 14. HD 2023/291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875865400)
+
 Hukuk Dairesinin birçok kararında kabul edildiği gibi kefalete konu borcun tamamen ödenip kredi ilişkisinin tasfiye edilmesi ve bu kredi sözleşmesine konu teminat bonosunun iade edilmesinden sonra, borçlu tarafından bankayla yapılan yeni bir genel kredi sözleşmesi çerçevesinde kredi kullanılması ve bu kredi sözleşmesine önceki kefillerden başka kefillerin kefaletinin alınması, bu kredi kapsamında kredi limitine uygun bir bono alınması halinde, artık kefalet ilişkisinin sona erdiği ve bankanın yeni teminatlarla bağımsız bir kredi ile kefalet sözleşmesinin ilişkisine girdiği kabul edilmelidir. Bu kabul tarzı TMK'nın 2. maddesinde belirtilen dürüstlük ilkesine uygun olduğu gibi, aksi kabul dürüstlük ilkesine aykırı olacaktır. Nitekim temlik eden bankada düzenlenen 2010 yılındaki genel kredi sözleşmesine bağımsız bir sözleşme olduğu, bu kredi sözleşmesi ile borçlu şirketin yeni bir kredi limiti tahsis edildiği, bu genel kredi sözleşmenin 2006 yılındaki genel kredi sözleşmesinin eki veya tamamlayıcı olmadığı kredi sözleşmesinden anlaşılmaktadır.
 2010 yılındaki kredinin düzenlendiği tarihte yürürlüke bulunan 818 sayılı BK'nın 492. maddesi gereğince asıl borç herhangi bir şekilde sakıt olunca kefil beri olur hükmü gereğince asıl borç sona erdiğinde kefilin sorumluluğu bulunmamaktadır. Bu nedenle davacının 2006 yılında düzenlenen genel kredi sözleşmesi için vermiş olduğu kefaletin sona erdiği ve artık davacının bu borçtan sorumlu tutulamayacağına ilişkin ilk derece mahkemesinin karar ve gerekçesi yerinde olup davalı vekilinin tüm istinaf başvuru nedenlerinin reddine karar verilmiştir. Davacı vekilinin istinaf başvurusunun incelenmesinde; İİK'nın 72/5. maddesi gereğince davanın borçlu lehine hükme bağlanması halinde, borçluya menfi tespit davası açmaya zorlayan haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebiyle uğradığı zararın da alacaklıdan tahsiline karar verilir. Madde de vurgulanan husus takibin haksız olması yanında kötü niyetli olmasıdır.
 
@@ -78,6 +88,8 @@ AŞ'nin bu nedenle ticari ilişkiyi sonlandırdığına ilişkin 30.08.2016 tari
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 16. HD 2023/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851514500)
 
 İLK DERECE MAHKEMESİ KARARI (ç Esas): İstanbul 14.Asliye Ticaret Mahkemesi'nin 2015/649 Esas - 2017/18 Karar sayılı kararıyla; "Sonuç olarak, davacının 2008 yılında imzalanan sözleşmedeki kefillik imzasının sahte olduğu iddia ve ispat edilmemesi karşısında davacının borçtan sorumlu olacağı anlaşılmakla davanın reddine." karar verilmiştir.
 
@@ -121,6 +133,8 @@ Buna göre takip tarihi itibari ile davalı alacaklı bankanın, taraflar arası
 
 ## Ankara BAM 21. HD 2022/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821929500)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili banka ile dava dışı ... arasında 04.12.2015 tarihinde imzalanan Genel Nakdi ve Gayrinakdi Kredi Sözleşmesine istinaden dava dışı asıl borçluya 200.000,00 TL Çek Kredisi kullandırıldığını, anılan krediye 26.07.2016 tarihinde davacı ...'nun kefil olduğunu, söz konusu kredinin yapılandırıldığını, 23.08.2017 tarihinde dava dışı ...'un da anılan krediye kefil olduğunu, dava dışı asıl borçlu ... ve müteselsil kefiller dava dışı ... ile davacı ...’nun ödeme planında görülen ödemeleri yerine getirmemeleri üzerine müvekkili bankanın, davacı ... ile dava dışı ... hakkında dava konusu icra takibini başlattığını, başlatılan icra takibine dava dışı borçlu ... ile davavacı ...’nun itirazı üzerine, Ankara 26.
 
 …
@@ -135,9 +149,13 @@ Gerçekten de dava konusu ilamsız icra takibine dayanak genel nakdi ve gayri na
 
 ## İzmir BAM 23. HD 2022/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835907900)
+
 Somut olayda; Dava, davacıların müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları genel kredi sözleşmesi uyarınca aleyhlerine başlatılan icra takipleri nedeniyle borçlu olmadıklarının tespiti istemi ile açılan menfi tespite ilişkindir. İİK'nun 72.maddesi uyarınca ,menfi tespit davası icra takibinin yapıldığı yerde ve davalının ikametgahında açılabilir.İcra takibinin yapıldığı yer İzmir ve davalıların 23.1.2018 tarihli genel kredi sözleşmesini kefil olarak imzaladıkları şube ise Salihli'dir.Eldeki uyuşmazlığa ilişkin bir kesin yetki düzenlemesi bulunmamaktadır.Kesin yetki düzenlemesinin bulunmadığı hallerde seçimlik hak davacıdadır.Davanın yetkisiz mahkemede açılması halinde usulünce yetki itirazının yapılması ile seçim hakkı davalıya geçer.Davacılar davalarını Salihli'de açmışlardır.1.9.2021 tarihi itibariyle açılan davalarda Salihli Manisa Asliye Ticaret Mahkemesinin görev alanındadır.Davacı dava dilekçesinde Uzunköprü Şubesi yazmış ise de dosya arasında bulunan genel kredi sözleşmesinde Salihli Şubesi yazılıdır.Davacılar davalarını HMK'nun 10.maddesi uyarınca sözleşmenin ifa yerinde açarak seçim haklarını kullanmışlardır.
 
 ## İstanbul BAM 43. HD 2022/816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786013100)
 
 …
 
@@ -149,6 +167,8 @@ Mahkemece bu yönler gözetilmeksizin eksik inceleme ile birleşen davanın kara
 KARAR: Yukarıda açıklanan nedenlerle: 1-Birleşen dosya davacısı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768412500)
 
 Davalı vekili cevap dilekçesi ile; davacı ...'ın müvekkili bankanın Kanalköprü/Adana Şubesi müşterilerinden ... ...'ın borçlarına 01.04.2013 tarihinde 20.000,00.TL limitle müteselsil kefil olduğunu, söz konusu kefaletinden kaynaklı borcunu ödemek istediğinin 10.07.2015 tarihli dilekçesi ile bankaya ileterek kendi özgür iradesi ile gerekli ödemeyi yaptığını, öncelikle zamanaşımı itirazları bulunduğunu, davalı kendi iradesi ile söz konusu krediye müteselsil kefil olduğunu ancak evli olduğunu müvekkili bankaya kredi tahsis aşamasında iletmemiş olduğunu, ödeme tarihinden uzun bir süre sonra işbu davanın açılması davalının tamamen kötü niyetli olarak işbu davayı açtığının açık göstergesi olduğunu, bu nedenlerle bankanın aleyhine açılan usul ve yasaya aykırı davanın reddine karar verilmesini talep etmiştir.
 

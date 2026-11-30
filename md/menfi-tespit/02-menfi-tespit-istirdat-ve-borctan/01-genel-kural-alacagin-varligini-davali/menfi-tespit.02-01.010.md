@@ -46,6 +46,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Kayseri BAM 6. HD 2026/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188123200)
+
 Davalı vekili cevap dilekçesinden özetle; Davalı vekili cevap dilekçesinde özetle davacı iddia ve taleplerinin usul ve yasaya aykırı olduğunu, icra takibine konu senedin sebepsiz borç ikrarı niteliği taşıdığını ve davacının borçlu olduğunu, davacının iddia ettiği hususların gerçeği yansıtmadığını, emsal niteliğindeki Yargıtay kararlarını dosyaya sunduklarını, emsal niteliğindeki kararlardan da görüleceği üzere icra takibine konu senedin borçlusunun davacı olduğunu, ödeme yapmaması sebebiyle gerekli işlemler yapıldığını belirterek davanın reddine karar verilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
 …
@@ -67,6 +69,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 18/11/2025 tari
 
 ## İstanbul BAM 15. HD 2026/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190815100)
+
 Davacı vekili; tarafların 2018 yılında fason dokuma işi yapılması konusunda anlaştıklarını, müvekkilinin en son olarak davalıya 6 ton iplik göndererek iş bedeli için dava konusu çeklerin davalıya verildiğini, siparişlerin iptali üzerine davalıdan ürünleri yapmaması ve iplikleri geri vermesini talep ettiğini, davalının 6 ton ipliğin 3 tonunu iade ettiği geri kalan ipliği iade etmediğini, davalınını müvekkilinden aldığı çekleri İstanbul 19. İcra Müdürlüğünün ... Esas ve İstanbul 7.
 
 …
@@ -84,6 +88,8 @@ Taraflar arasındaki uyuşmazlık, 10.05.2018 tarihli irsaliye ile davacı taraf
 Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## Diyarbakır BAM 6. HD 2026/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196287600)
 
 Davacı vekili; müvekkili şirket ile davalı arasındaki ticari ilişki kapsamında müvekkili tarafından malzeme siparişi verildiğini, siparişe konu edilen ürünlerin büyük bir kısmının teslim edilmediğini, müvekkili şirkete teslim edilen malzemelerin sadece ekte sunulan "...." başlıklı 29/01/2020 tarihli belgede belirtilen malzemeler olduğunu, müvekkili şirketin sipariş edilen malzemelerin kendisine gönderileceği düşüncesiyle davalı şirkete ekte sunulan birden fazla çek ve senedi teslim ettiğini, ayrıca pos cihazından da nakit para ödemesi yaptığını, davalıya verilen çek ve senet ile nakit yapılan ödemelerin toplamının, kendisine teslim edilen malzeme bedelinden kat kat fazla olduğunu, müvekkilinin davalı şirketten teslim edilmeyen malzemelerin gönderilmesini aksi halde yaptıkları fazla tahsilatın kendisine iadesini talep etmesine rağmen davalı şirketin bunu kabul etmeyerek müvekkilini mağdur ettiğini ileri sürerek; davanın kabulüne, Diyarbakır İcra Müdürlüğünün 2021/17785 E. sayılı icra takip dosyası nedeniyle borçlu olunmadığının tespitine,..... plakalı araç üzerindeki yakalama şerhinin kaldırılmasına ve satışın durdurulmasına karar verilmesini talep etmiştir.
 
@@ -103,6 +109,8 @@ Bu ilkeler doğrultusunda somut olayın değerlendirilmesinde; eldeki menfi tesp
 
 ## Adana BAM 9. HD 2026/78 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192402000)
+
 Dava, menfi tespit talebine ilişkindir.
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine bonoya dayalı icra takibi başlatıldığını, ancak müvekkilinin davalıya borçlu olmadığını, zira bonodaki imzanın müvekkiline ait olmadığını, taraflar arasında her hangi bir alacak borç ilişkisi bulunmadığını, bono üzerinde tahrifat yapıldığını ve alacağın zamanaşımına uğradığını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiş olup, davalı vekili ise davanın reddine karar verilmesini talep etmiştir. Neticede mahkemece yazılı gerekçeyle davanın reddine karar verilmiş olup, işbu karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuş olup, davalı vekili ise katılma yoluyla istinaf başvurusunda bulunmuştur.
@@ -112,6 +120,8 @@ Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhi
 Menfi tespit davasında ispat yükü kural olarak alacaklıdadır. Ancak kambiyo senetleri sebepten mücerret olduğundan borçlu olmadığının ispat yükümlülüğü davacı-borçlu tarafa aittir. Davacı taraf senedin teminat senedi olduğunu ve gerçek bir borcu yansıtmadığını HMK'nın 200 ve 201. maddeleri gereği yazılı delil ile ispatlamalıdır. (Yargıtay 19. Hukuk Dairesi'nin 16/10/2019 tarih ve 2018/... karar sayılı kararı, Yargıtay 19. Hukuk Dairesi'nin 19/01/2016 tarih ve 2015/... karar sayılı kararları da bu yöndedir.)
 
 ## İstanbul BAM 44. HD 2026/22 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191925500)
 
 Davalı vekili cevap dilekçesinde özetle; senetteki düzenleme yerinin senedin ilk halinde mevcut olmadığını, senedin bu hali ile daha önce icraya konu edilmesine karşın o tarihte senedin kambiyo vasfı taşımadığından bahisle icra mahkemesi tarafından takibin iptaline karar verildiğini, bu davaya konu icra takibinin ise daha önce icra hukuk mahkemesi tarafından kambiyo vasfı taşımadığına karar verilen bonoda düzenleme yeri doldurulmak suretiyle tekrar icraya konu edildiği, bu nedenle de kambiyo vasfı bulunmaması nedeniyle mahkemeden müvekkilime borcu olmadığının tespit edilmesini talep ettiği görülmediğini, ancak davacı tarafından dava dilekçesinin hiç bir yerinde veya daha önce icra mahkemeleri huzurunda ikame ettiği davalarda; müvekkilimin güncel durumda hamili olduğu senetteki imza inkar olunmamış, senetteki bedel kısmına ilişkin herhangi bir tahrifat iddiasında bulunulmamış ve senede istinaden herhangi bir ödeme yapıldığına dair belge sunulmadığını, dolayısı ile davacının müvekkilime borcunun olmadığı yönünde bir tespit yapılabilmesi dosya kapsamında mümkün olmadığını, ayrıca, davacının dava dilekçesinde öne sürdüğü daha önce senedin kambiyo vasfı nedeniyle takibin iptaline karar
 verilmiş olması hususu da tamamen takip hukuku alanında kalmakta olan bir olgu olup, davacının müvekkile borçlu olup olmadığı yönünde maddi anlamda bir kesin hüküm teşkil etmeyeceğini, menfi tespit davaları da niteliği itibariyle alacak konusu olduğunu iddia ettikleri senedin kambiyo vasfına sahip olup olmadığından ve senedin daha önce geçirdiği iddia olunan aşamalardan ziyade, taraflar arasında mevcut bir borç ilişkisi bulunup bulunmadığı ile ilgilenmekte olup, bu yönü ile maddi anlamda hüküm ve sonuç doğuran davalar olduğunu, davacının dava dilekçesinin hiç bir yerinde dava konusu bononun taraflar arasındaki anlaşmaya aykırı şekilde doldurulduğu iddiasında bulunmadığını belirtmek istediklerini, davanın reddi ile davacının dava konusu 10.000 Dolar bedelli senet nedeniyle müvekkile borçlu olduğunun tespitine, davacının alacağın %40'ından aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
@@ -133,6 +143,8 @@ Bakırköy 7. Asliye Ticaret Mahkemesi'nin 12/07/2023 tarih, 2022/357 E. 2023/77
 
 ## İstanbul BAM 3. HD 2025/3281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185024600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin İnönü Mahallesi, 355 Sk. .... Esenyurt/ İSTANBUL adresinde ... sözleşme hesap no ile ...
 
 …
@@ -149,6 +161,8 @@ Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki
 
 ## İstanbul BAM 3. HD 2025/3011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183412500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin esnaf olduğunu, bakkal ve marketler yapılan perakende ticarette faaliyet gösterdiğini, ... sözleşme hesap no ile elektrik aboneliğinin bulunduğunu , faturalarını düzenli bir şekilde ödediğini, sözleşmeye uygun olarak son model ...
 
 …
@@ -164,6 +178,8 @@ Hükme esas raporda Bilirkişilerin tespitlerinin aksine müvekkil şirket taraf
 " şeklindeki istinaf sebepleri ile kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir.HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; asıl dava, menfi tesbit ve birleşen dava itirazın iptali talebine ilişkindir.Davanın dayanağı olan takip dosyasında ;
 
 ## İstanbul BAM 3. HD 2025/2665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179001600)
 
 Asliye Ticaret Mahkemesinin 2022/362 esas sayılı dosyası ile birleştirilmesine karar verilmesini talep ve dava etmiştir.Mahkeme ; ispat yükü üzerinde olan asıl dosya davalısı birleşen dosya davacısı tarafından kaçak elektrik kullanıldığının görüntü kayıtları ile ispat edildiği, bilirkişi raporu ile kaçak elektrik tespit tutanağının ve kurum tarafından tahakkuk ettirilen fatura bedellerinin kısmen yerinde olduğunun tespit edildiği, çelişkileri giderir mahiyette bilirkişi ... tarafından yapılan 06/05/2024 tarihli ve 06/01/2025 tarihli tespitlerin denetime ve hüküm kurmaya elverişli olduğu kabul edilmekle, asıl dava dosyası yönünden davalı ...
 Dağıtım Anonim Şirketi tarafından kaçak elektrik kullanımı sebebiyle davacı ... hakkında tahakkuk ettirilen 19/08/2020 tarihli ve 54.347,86-TL'lik faturanın 21.738,92-TL'lik kısmından davacının davalıya borçlu olmadığının tespitine karar vermek gerektiği,birleşen dava dosyası yönünden ise yargılamanın devamı sırasında alınan bilirkişi raporu gereği davacı-birleşen dosya davalısı tarafından icra takip dosyasına asıl alacak miktarının 32.608,94-TL olarak ödendiği anlaşıldığından bu miktar için davadan sonra ödeme yapılması sebebiyle konusuz kalması sebebiyle talep hakkında karar verilmesine yer olmadığına,takip talebinde talep edilen %19,2 faiz oranı dikkate alındığında re'sen yapılan hesaplama gereği fatura son ödeme tarihinden takip tarihine dek işlemiş 11 günlük faiz olan 191,31-TL ile faizin KDV'si olan 34,44-TL yönünden ödeme yapılmadığı dikkate alınarak toplam olan 225,75-TL üzerinden takibin devamına, fazlaya ilişkin 21.855,20-TL'lik talebin sübut bulmadığından reddine, dava konusu alacağın haksız eylemden kaynaklanması sebebiyle icra inkar tazminatı talebinin reddi gerektiği gerekçesi ile;"A)Asıl dava dosyası yönünden; Davanın kısmen kabulü ile,1-Davalı ...

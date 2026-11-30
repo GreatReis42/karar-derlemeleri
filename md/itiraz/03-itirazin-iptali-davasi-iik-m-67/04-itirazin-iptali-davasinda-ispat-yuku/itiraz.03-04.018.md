@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820808100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece,davacının navlun alacağını alamadığı iddiası ile açtığı davada öncelikle işin davalı adına yapıldığının davacı tarafça kanıtlanması gerektiği, taşımaya ilişkin ispat yükünün davacıda olduğu, fatura içeriklerinin taşıma işi ile uyumlu olduğu ancak taşımanın davalı adına yapıldığının ispatlanamadığı, davacı ile davalı arasında taşıma sözleşmesi bulunmasının, davalıyı tek başına borçlandırıcı işlem olarak değerlendirilemeyeceği, fatura üzerinde farklı gönderici ve alıcı isimlerinin bulunduğu,faturaların tebliğinin tek başına hizmeti ispatlamadığı, davalı BA kayıtlarında da faturaların alım olarak işlenmediği, davalı ticari defter kayıtlarında yer alan 161-TL fatura dışında diğer faturaların kaydının olmadığı, 19.674,10-TL tutarında fatura ile davalı şirketin arasındaki illiyetin ispatlanamaması nedeniyle açılan davanın 161-TL yönünden kısmen kabulüne, kalan kısım yönünden reddine karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 3. HD 2022/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763679300)
+
 A.Ş tarafından sağlanan uydu hizmetleri sayesinde sunulduğunu, kendilerinin ... A.Ş, ile sözleşme akdettiklerini, bu hizmetler karşılığı yapılan ödemeleri davalı tarafın tahsil ettiğini, gelişen süreçte davalı taraf ile ... A.Ş. arasında yapılan hizmet sözleşmesinin feshedildiğini, bu durum hakkında davacı tarafa da bilgi verildiği halde, davacı tarafından kendilerine fatura kesmeye devam etmesi sonucunda, bu faturalara istinaden icra takibinin başlatılmasının haksız ve kötü niyetli olduğu ifade edilmekte olduğunu, dava konusu fatura alacaklarının taraflar arasında imzalanan sözleşme feshinden sonra kesilmiş faturalar olduğunu, verilmeyen bir hizmet karşılığında ücret beklemenin hukuka aykırı olduğunu, bu nedenlerle kötü niyetli davanın reddine, davacı tarafın kötü niyetle takip ve dava açması sebebiyle dava konusu alacağın en az %20’si miktarın tazminata mahkûm edilmesine karar verilmesini talep etmiştir. İlk Derece Mahkemesi tarafından; " Davacı vekilince, dava dilekçesi deliller kısmında "abonelik sözleşmesi"ne dayanmıştır.
 Ancak, davacı vekilince dava dilekçesi ile birlikte abonelik sözleşmesi sunulmamış, davacı vekiline sözleşmeleri sunması için kesin süre verilmiş ise de, verilen beyan dilekçesi ile eğer mahkemece dosyada sözleşmenin olması isteniyor ise davacı şirkete müzekkere yazılması bildirilmiş, HMK uyarınca delillerin ikmali davacı vekilinin yükümlülüğünde olmasına ve dava dilekçesinde celbinin gerektiği bildirilmemesine rağmen, mahkememizce resen davacı şirkete müzekkere ile taraflar arasındaki abonelik sözleşmelerin celbi istenilmiş, dosyaya gelen müzekkere cevabında, dava konusu aboneliğe ilişkin değil, sabit telefon aboneliğine ilişkin kayıtlar gönderildiği anlaşılmıştır. Dosya kapsamında, taraflar arası ilişkinin kaynağının abonelik sözleşmesi olduğu, davalı tarafça davacı şirket ile değil dava dışı ... A.Ş.
 
@@ -45,6 +49,8 @@ duruşma açılmak suretiyle kararın kaldırılmasını istemiştir. Dava, fatu
 
 ## İstanbul BAM 15. HD 2022/1095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779290600)
+
 İcra Müdürlüğü'nün ... Esas sayılı dosyası ile, 11/03/2014 tarihinde başlatılan ilamsız icra takibinde 113.280,00 TL fatura alacağı, 15.133,74 TL işlemiş faiz alacağı olmak üzere toplam 128.413,74 TL nin tahsilinin talep edildiği, davalı borçlu vekilinin borca itiraz etmesi üzerine takibin durduğu ve süresi içerisinde itirazın iptali davası açıldığı anlaşılmaktadır. Eser sözleşmesi, iş sahibinin ödemeyi taahhüt ettiği ücret karşılığında yüklenicinin bir eser meydana getirmeyi ve teslim etmeyi üstlendiği iki taraf için hak doğuran ve borç yükleyen bir sözleşmedir. TBK’nın 470 ve devamı maddelerine göre, yüklenici bir bedel karşılığında iş sahibine bir eser meydana getirmeyi, iş sahibinin de yapılan iş karşılığı bir bedel ödemeyi yükümlenmiştir. Yüklenici, eseri sözleşmeye fen ve sanat kurallarına ve iş sahibinin ondan beklediği amaca uygun olarak imal edip, tam ve eksiksiz olarak süresinde iş sahibine teslim ettiğini, iş sahibi de iş bedelini ödediğini ispatla yükümlüdür. Taraflar arasında eser sözleşmesinin düzenlendiği ihtilafsız olup, işin yapılap teslim edildiğini ispat külfeti davacı taşerondadır.
 Mahkemece 26/10/2018 tarihli celsede; davacı vekilinin HMK'nın 140/5 maddesi gereğince 2 haftalık kesin süre içerisinde talepte bulunmadığı ve bilirkişi incelemesinden sonra başka yerden delil getirtilmesine yönelik dilekçe verdiği, davalı vekilinin delil ibraz süresi sonunda delil toplanmasına muvafakat etmediği gerekçesi ile müzekkere yazılarak delillerinin toplanması talebinin reddine karar verilmiş ise de davacı vekili tarafından delil olarak kantar fişlerine dayanılmıştır. Taraflar arasında düzenlenen 01.02.2012 tarihli sözleşmenin Hakediş Düzenleme Usulü, Ödemeler ve Kesintilere ilişkin 10. maddesinde, "Taşeronun her ayın son gününe kadar yapmış olduğu (...) işlerin İmalal tespitleri yapılır, bir sonraki ayın 15'ine kadar, ödemeye esas imalat pursantajına göre, hakediş düzenlemesi yapılır. Ödemeler, her gün taşeronun getirdiği malzemeye ait kantar fşleri toplanarak karşılıklı mutabakatla, aylık hak edişe esas olacak şekilde taraflarca imzalanacaktır. Hakedişlerde günlük mutabakatı yapılmış kantar fişleri tutanakları esas alınacaktır.
 
@@ -53,6 +59,8 @@ Mahkemece 26/10/2018 tarihli celsede; davacı vekilinin HMK'nın 140/5 maddesi g
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 4. Asliye Ticaret Mahkemesi'nin 08/03/2019 tarih, 2015/1263 Esas, 2019/200 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806108700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece iddia, savunma, bilirkişi raporuna göre; davalı tarafça fatura iade edildiğinden ispat külfetinin davacı tarafa düştüğü, davacı tarafın da işlemin kendi danışmanlığında gerçekleştiğini ispat edemediğinden davanın reddine karar verilmiştir.
 
@@ -67,6 +75,8 @@ A.Ş.'nin muhtemel alıcı olmak üzere, ..., ... veya ...'nun ilişkili şirket
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacının istinaf başvurusunun KABULU İLE, HMK'nun 353/1.b-2 maddesi uyarınca İstanbul 12. Asliye Ticaret Mahkemesinin 2016/1016 Esas, 2018/1206 Karar, 10/12/2018 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## Gaziantep BAM 11. HD 2022/1007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775511400)
 
 Davacı Vekili: müvekkilinin otomasyon, akaryakıt pompaları ve teçhizatları ile bunların montajını ve servis hizmetlerini sağlayan bir şirket olduğunu, bunlara ilişkin davalı tarafa bir takım satış yapıp hizmet sağladığını, faturanın davalıya gönderildiğini, faturaya itiraz edilmediğinden fatura içeriğinin kesinleştiğini, borç ödenmediğinden .....İcra Müdürlüğü'nün .... Esas sayılı dosyası ile icra takibi başlattıklarını, davalının icra takibine haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -83,6 +93,8 @@ Mahkemece davacıya iade ettiği çek ve senetlerin keşidecileri, düzenleme ve
 
 ## İstanbul BAM 15. HD 2022/879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751215800)
+
 Maddelerinde düzenlenen eser sözleşmesine dayalı olarak davacı yüklenici tarafından davalı iş sahibine kesilen bir adet fatura bedeline dayalı olarak başlatılan ilamsız icra takibine yapılan itirazın iptali talebine ilişkindir.Davacı yüklenici, davalı iş sahibine ait fırın-pastanenin tezgah, dolap ve vitrin işlerinin imalat ve montajını yaptığını ancak buna ilişkin düzenlediği fatura bedelinin davalı tarafça ödenmediğini ileri sürerek, bu iş bedelinin tahsili için başlatmış olduğu icra takibine yapılan itirazın iptaline karar verilmesini talep etmiş, davalı taraf ise, davacı ile böyle bir sözleşme ilişkisi bulunmadığını, söz konusu fırın-pastanenin tüm tezgah, makine, fırın ve dizaynlarının yapılması işinin dava dışı mimar ...'a verildiğinin ve bu kişiyle 180.000,00 TL bedel karşılığında sözleşme imzalandığını belirterek sözleşme ilişkisini ve borcu reddetmiştir. 4721 sayılı TMK’nın “İspat yükü” başlıklı 6. maddesi “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür.” hükmünü amirdir.
 Karşılıklı edimleri içeren eser sözleşmelerinde yüklenicinin görevi eseri sözleşmesine, amacına ve tekniğine uygun tamamlayarak teslim etmek; iş sahibinin görevi ise, sözleşmede kararlaştırılan yükümlülükler varsa bunların yerine getirilmesiyle eserin bedelini ödemekten ibarettir. Kural olarak eser sözleşmesi ilişkisinin kurulması herhangi bir şekil şartına tabi olmayıp, tarafların "icap" ve "kabul" iradelerinin birleşmesiyle sözleşme ilişkisi kurulur. Şekil şartı, sözleşmenin geçerlilik şartı olmayıp, ispat şartıdır. (Yargıtay 15 Hukuk Dairesinin 25/09/2018 tarih,2018/3698 Esas, 2018/3394 karar sayılı kararı) Faturaya itiraz edilmemesi sözleşme ilişkisini kanıtlamaz, ancak sözleşme ilişkisinin kanıtlanması halinde, bu sözleşme gereğince düzenlenmiş olan ve süresinde itiraz edilmeyen faturadaki miktar kesinleşir.
 
@@ -91,6 +103,8 @@ Karşılıklı edimleri içeren eser sözleşmelerinde yüklenicinin görevi ese
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesİ'nin 08/05/2019 tarih, 2016/811 Esas, 2019/547 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750139900)
 
 İLK DERECE MAHKEMESİNİN KARARI:
 Mahkemece, davalı tarafın itirazında mal alım bedelinin ödendiği, bir kısım malların da iade edildiği, bu nedenle borcun kalmadığı savunması kapsamında davacı ile davalı arasındaki akdi ilişkinin davalı tarafından kabul edildiği, davalının alacak miktarının ödendiği, bir kısım malların iade edildiği yönündeki savunmasını ispatla yükümlü olduğu olduğu ancak ispatlayamadığı, davalı tarafa çıkarılan meşruhatlı davetiye tebliğine rağmen ticari defterlerini ibraz etmediği gibi ödeme ve iade savunmasına yönelik herhangi bir delil ibraz etmediği, bu nedenle yalnızca davacı ticari defterleri üzerinde inceleme icra edildiği, temin edilen bilirkişi raporunun dosya kapsamına uygun, ayrıntılı ve gerekçeli olarak hazırlamakla hükme esas alınmaya elverişli olduğu, ibraz edilen davacı ticari defterlerin kanuna göre eksiksiz ve usulüne uygun olarak tutulduğu, davacının ticari defterleri kapsamında 22.019,18-TL alacaklı göründüğü, takibe dayanak alacağa karşılık davalı tarafça yapılmış herhangi bir ödemenin tespit edilemediği, davacı tarafın davalı taraftan takip tarihi itibariyle 22.019,18-TL tutarında alacaklı olduğu, başlatılan icra takibine davalı takip borçlusunun vaki itirazının haksız
@@ -105,6 +119,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2022/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735300700)
+
 G E R E K Ç E: Dava, İİK'nun 67.maddesi uyarınca itirazın iptali davasıdır. Davacı taraf, davalılar aleyhine süresinde bankaya ibraz edilmeyen çeke dayalı olarak ilamsız takip başlatmış, davalıların itirazı üzerine huzurdaki itirazın iptali davasını açmıştır. Mahkemece davalı ... Dış Tic. Ltd. Şti. Yönünden davanın kısmen kabulüne, davalı ... Tekstil yönünden davanın reddine karar verilmiş, davalılardan ... Şirketi vekili istinaf başvurusunda bulunmuştur. Davalı vekilinin istinaf dilekçesinde, davacı alacaklının icra takibinde ve davada davacı tarafın sebepsiz zenginleşmeye dayanmadığı, iddia ve savunmanın genişletildiği, mahkemenin taleple bağlı olduğu, ispat yükünün davacıda olduğu, ileri sürülmüştür. Davaya konu Büyükçekmece ...İcra Dairesinin ... Esas sayılı dosyasının incelenmesinde; takibe konu çekin, ilamsız takibe konu edildiği, TTK 732.
 Maddeye göre hamilin zamanaşımına uğramış çek nedeniyle kambiyo hukukundan kaynaklanan hakkını yitirmişse de, sebepsiz zenginleşme nedeniyle alacağını davalı keşideciden talep edebileceği, olayların açıklanmasının taraflara, hukuki nitelendirmenin ise hakime ait bir görev olduğu, bu durumda icra takibinde ve dava dilekçesinde sebepsiz zenginleşmeye dayalı olarak dava açıldığının beyan edilmemesinin sonuca etkili olmadığı, mahkemece somut uyuşmazlığın TTK 732.md hükmü çerçevesinde çözümlenmesi ve bu maddeye dayalı sebepsiz zenginleşmede keşideci davalının sebepsiz zenginleşmediğini ispatla yükümlü olduğu gözetilerek sonucuna göre karar verilmesinin yerinde olduğu ( Yargıtay 19.Hukuk Dairesi'nin 14/01/2014 tarihli 2013/18598 Esas-2014/1149 Karar sayılı içtihadında da açıklandığı üzere ) kanaatiyle, davalı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir. Davalı vekili, taraflar arasında ticari ilişki bulunmadığını, ticari defterleri incelendiğinde bu hususun görüleceğini, ticari defterler incelenmeden yemin deliline gidilmesinin hatalı olduğunu ileri sürmüşse de, davacının takibe konu çekte keşideci olduğu, davacı alacaklının hamil olup çeki diğer davalı ...
 
@@ -113,6 +129,8 @@ Maddeye göre hamilin zamanaşımına uğramış çek nedeniyle kambiyo hukukund
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı ... Dış Tic. Ltd. Şti. vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764354600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davamızın konusunun itirazın iptali olduğu açıktır. Davalı ...
 
@@ -126,6 +144,8 @@ Alacak iddiasının dayanağının oluşturan krediye ilişkin Banka tarafından
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2022/281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723886600)
 
 İcra Müdürlüğünün ... sayılı dosyasında ilamsız icra takibi yapıldığı.alınan bilirkişi raporunda 2016 yılında davacı nezdinde, davalı için tutulan cari hesap dökümüne göre takip tarihi olan 21.11.2016 tarihi itibariyle davalının, davacıya 59.875,10 TL borçlu bulunduğu, davalı şirket tarafından ticari defter ve belgeler sunulmadığı ,anılan durum karşısında davacının davalıdan 59.875,10 TL alacağı mevcut olup itirazın iptali gerektiği, takip konusu alacağın likit ve hesap edilebilir nitelikte olduğu gerekçesiyle; "Davanın kabulü ile İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile başlatılan takibe yönelik itirazın iptali ile takibin takip koşulları ile devamına,davalının likit ve muaccel alacağa itirazı ile takibin durmasına sebebiyet verdiği anlaşılmakla alacağın %20 si olan 11.975,02-TL icra inkar tazminatının davalılardan alınarak davacıya verilmesine" karar vermiştir.
 Davalılar vekili istinaf dilekçesinde yapılan takibe borçlular vekili olarak itiraz edilmesi nedeniyle takibin durdurulduğu ancak itirazın iptaline yönelik açılan davadan vekil olarak davalılar vekili sıfatıyla haberi olmadığını,itirazın iptali davasının itiraz eden borçlu vekiline tebliği gerekirken bu konuda borçlu vekiline tebliğ yapılmadığını,usulsüz tebligat nedeniyle kararın kaldırılması gerektiğini, bu konuda emsal kararı sunduklarını belirterek kararın kaldırılmasını talep etmiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Davada kullanılan elektrik nedeniyle ödenmeyen kullanım faturalarının tahsiline yönelik yapılan takibe itirazın iptali ve icra inkar tazminatı talep edilmiştir. Medeni Yasa'nın 6. maddesine göre "Kanunda aksine bir hüküm bulunmadıkça taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür." Medeni Yasa'nın bu hükmü 6100 sayılı Hukuk Yargılama Yasası'nın 190. maddesi 1. fıkrasında bir başka biçimde yinelenmiş olup; " İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir" denilmiştir.

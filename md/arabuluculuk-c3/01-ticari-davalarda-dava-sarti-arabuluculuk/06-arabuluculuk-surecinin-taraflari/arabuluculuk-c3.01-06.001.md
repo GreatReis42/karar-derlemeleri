@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/4285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956575000)
+
 Davacılar 6102 sayılı Kanun'un 555 ve devamı maddeleri gereğince davalıların sorumluluklarının olduğunun tespitini, iki adet genel kurul kararının batıl olduğunun tespitini ve şimdilik 10.000,00 TL tazminatın davalılardan tahsiline karar verilmesini talep etmiş, İlk derece mahkemesince tazminat talebinin diğer taleplerden ayrılarak tefrikine karar verilmiş ve tefrik edilerek yeni bir esas alan işbu tazminat davasının arabuluculuk dava şartı yokluğundan usulden reddine karar verilmiş, Bölge adliye mahkemesince de başvurunun esastan reddine karar verilmiştir.
 
 Hukuk uyuşmazlıklarının arabuluculuk yöntemi ile çözülmesi ihtiyari olmakla birlikte, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nda(6325 sayılı Kanun) 06.12.2018 tarihli ve 7155 sayılı Abonelik Sözleşmesinden Kaynaklanan Para Alacaklarına İlişkin Takibin Başlatılması Usulü Hakkında Kanun ile yapılan değişiklikle, mahkemelerin iş yükünün azaltılması için bazı tür uyuşmazlıklar için mahkemeye başvurmadan önce bir dava şartı olarak “zorunlu arabuluculuk” şartı getirilmiştir. Bu bağlamda aynı kanun ile 6102 sayılı Kanun'un 5/A maddesi ile getirilen düzenlemede, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulması bir dava şartı olarak kabul edilmiştir.

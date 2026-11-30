@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2012/16469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008462500)
+
 Dava, rücu yoluyla tazminat istemine ilişkindir.
 
 …
@@ -42,11 +44,15 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle davalı yararına B
 
 ## Yargıtay 2. HD 2012/6534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83033600)
+
 Toplanan delillerden ve mahkemenin de sabit kabul ettiği üzere tarafların birbirine basit tıbbi müdahale ile giderilebilir nitelikte fiziksel şiddet kullandıkları ve karşılıklı yakınmaları üzerine ceza mahkemesince de her iki tarafın mahkumiyetine karar verildiği, mahkumiyet kararında taraflardan biri lehine tahrik derecesi yönünden ayrım yapılmadığı görülmektedir. Borçlar Kanununun 53. maddesine göre ceza mahkemesinin eylemin subutu ve mahkumiyetine ilişkin kararıyla hukuk hakimi bağlıdır. Tarafların açıklanan kusurlarını birbirinden üstün tutma imkanı yoktur. Durum böyleyken, mahkemece davacının fiziksel şiddet eyleminin daha hafif olduğu gerekçesiyle; davalı kocanın daha fazla kusurlu olduğu kabul edilip; bu kusur belirlemesine bağlı olarak davacı kadın yararına manevi tazminata hükmedilmesi isabetsiz olmuş; bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz edilen hükmün yukarıda 2. bentte gösterilen sebeple kusur belirlemesi ve buna bağlı manevi tazminata ilişkin bölümünün BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/4985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488277000)
 
 Davacılar, destekleri ...’ın olay tarihinde yürüyerek gittiği ... Tıp Fakültesi hastanesinde davalı doktor ... tarafından yapılan bel fıtığı ameliyatı sonrasında meydana gelen batın içi büyük yaralanmaya bağlı aşırı kanama sonucunda öldüğünü belirterek davalı doktorun kusurlu olduğu iddiasıyla tazminat isteminde bulunmuşlardır.
 
@@ -62,6 +68,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle
 
 ## Yargıtay 4. HD 2010/5805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17219300)
+
 Borçlar Yasası'nın 53. maddesi gereğince ceza mahkemesinin beraat kararı, hukuk yargıcı yönünden bağlayıcı değilse de ceza mahkemesince belirlenen maddi olgular hukuk yargıcı yönünden de bağlayıcıdır.
 
 Bu durumda, davalılardan A'nın, nakdi tazminat ödenen dava dışı polis memuru M'yi yaraladığının maddi olgu olarak ceza mahkemesince belirlendiği ve bu olgunun Borçlar Yasası'nın 53. maddesi gereğince bağlayıcı olduğu kabul edilerek, olayın özelliği ile ceza dosyası arasında bulunan tıbbi belgelere göre adı geçen polis memurunun kaç gün iş ve güçten kalacak biçimde yaralandığı yeniden belirlenip 2330 sayılı Yasa gereğince olay günündeki verilere göre rücu edilecek tazminatın tutarı hesaplatıldıktan sonra varılacak sonuca göre bir karar verilmesi gerekir.
@@ -72,6 +80,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle
 
 ## Ankara BAM 35. HD 2026/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228532400)
+
 2918 sayılı Kanunun anılan madde hükmünde, gözden kaçırılmaması gereken husus, ceza kanununda öngörülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesinin, sadece eylemin Ceza Kanununa göre suç sayılması koşuluna bağlanmış bulunmasıdır. Bu düzenlemenin iki ayrı sonucu bulunmaktadır. Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece eylemin aynı zamanda bir suç oluşturmasını yeterli görmekte; bunun dışında, fail hakkında mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı, hatta böyle bir ceza davasının açılması ya da zarar görenin o davada tazminat yönünden bir talepte bulunmuş olması koşulu aranmamaktadır. Dahası, söz konusu hükümde, ceza zamanaşımının uygulanması bakımından sürücü ve diğer sorumlulular (örneğin işleten) arasında bir ayrım da yapılmamış, böylece kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür (HGK'nın 10.10.2001 gün 2001/19-652-705 ve HGK'nın 16.04.2008 gün, 2008/4-326-325 sayılı kararları ile uzamış ceza zamanaşımı benimsenmiştir.).
 
 …
@@ -79,6 +89,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle
 Davalılar ... ve...'ın istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2026/618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199343600)
 
 İlk Derece Mahkemesince verilen kararda özetle; davalı ... ’un adına kayıtlı olan ... plakalı motosikleti, olay tarihi olan 18.10.2015 tarihinde, oğlu olan dava dışı ... ’a verdiği, davalı ... ’ın, ... ’un haberi olmadan gizlice anahtarı alıp motosikleti çalıştırıp gittiği ve yaya kaldırımında bulunan davacı ... ’e çarparak kazaya karıştığı, davalı ... ’un motosikletin çalınması olayı ile ilgili olarak İzmir Cumhuriyet Başsavcılığı’na şikayetçi olması üzerine davalı ... hakkında kullanma hırsızlığı suçundan açılan davada İzmir 36.
 
@@ -96,6 +108,8 @@ Her iki rapor da maddi tazminat talepleri yönünden olay tarihi itibariyle uygu
 
 ## Ankara BAM 35. HD 2026/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204429300)
+
 Davalı vekili cevap dilekçesinde; müvekkili şirketin poliçe kapsamında sorumluğunun poliçe üzerinde yazılı azami teminat limitleri ile sınırlı olmak üzere poliçede yazılı özel şartlar ve trafik sigortası genel şartları kapsamı ile sınırlı olduğunu, müvekkili şirket sigortalısının kusuru oranında tazminat ödemesi yapmakla yükümlü olduğunu, öncelikle müvekkili şirket sigortalısı 10... plakalı araç sürücüsünün dava konusu kazanın meydana gelmesinde kusuru bulunduğunun ispat edilmesi gerektiğini, kusur ve maluliyet oranlarının tespiti için gerekli raporların alınması gerektiğini bildirerek, davanın reddini talep etmiştir.
 
 …
@@ -108,6 +122,8 @@ Tüm dosya kapsamından; sigortalı araç sürücüsü dava dışı ... ...’nu
 
 ## İzmir BAM 17. HD 2026/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206249400)
+
 Tüm dosya içeriği ve taraf iddia ve savunmaları ve tanık beyanlarının değerlendirilmesi sonucunda davacının ....
 A.Ş. nezdinden işletilen ....plakalı araç ile 23.04.2017 günü Bilecik-İzmir seferini gerçekleştiren, ... yönetimindeki otobüste biletli yolcu olduğu, davalı şoför ....'in dikkatsiz şekilde seyri sırasında direksiyon hakimiyetini kaybettiği ve kazanın meydana geldiği, davacının uğradığı zararın tespitine yönelik davacı vekilince geçici iş göremez kaldığı süre bakımından manevi tazminat talebinde bulunduğu, kalıcı maluliyetinin bulunmadığının bildirildiği, davacı hakkında soruşturma aşamasında alınan doktor raporunda " Müşteki ....'ın alınan doktor raporunda; yaralanmasının yaşamsal tehlikeye yol açmadığının, basit bir tıbbi müdahale ile giderilebilir nitelikte olduğunun, kemik kırığına neden olmadığının, yüzünde sabit ize yol açmadığının, duyularından veya organlarından birisinin işlevinde sürekli zayıflama ya da yitirilme niteliğinde bir arızaya yol açmadığının belirtildiği, Altıntaş Asliye Ceza Mahkemesinin 2019/136 E sayılı dosyasında13/11/2019 tarihli ATK trafik ihtisas dairesinden alınan raporda davalı ...' ün asli kusurlu olduğunun tespit edildiği ,tarafların sosyal ekonomik durumları, ceza dosyası ,ceza dosyasında alınan sağlık kurulu raporu ile kusur raporu kaza neticesinde
 davacının yaralanmasının niteliği ve oranı ile tedavi süreçleri göz önüne alınarak davacının davasının kısmen kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.'' gerekçesi ile;
@@ -117,6 +133,8 @@ davacının yaralanmasının niteliği ve oranı ile tedavi süreçleri göz ön
 Karşıyaka Asliye Ticaret Mahkemesi'nin 29/04/2022 Tarih, 2021/278 Esas ve 2022/300 Karar sayılı hükmünün 6100 sayılı HMK'nın 355. ve 353/(1)-a-3 maddeleri gereğince RE'SEN KALDIRILMASINA …
 
 ## Antalya BAM 13. HD 2026/163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193490500)
 
 Davacılar vekili 09/03/2022 tarihli ıslah dilekçesi ile müvekkili ... için talep ettiği destekten yoksun kalma tazminatı tutarını bilirkişi raporu doğrultusunda 58.829,72 TL'ye çıkarmıştır.
 
@@ -133,6 +151,8 @@ Ceza dosyası kapsamında alınan Ankara Adli Tıp Kurumu Trafik İhtisas Daires
 Davalı ...'ın tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/1659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177061700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkillerinin babası müteveffa ...'nun ... plakalı motosikleti ile seyir halindeyken davalılardan ...'un kullandığı ... plakalı araç ile çarpışması sonucu öldüğünü, müvekkillerinin babasının kazada kusurunun olmadığını, müvekkillerinin kaza sonucunda ölen babasının sigortalı olarak çalışarak ailesinin geçimine yardımcı olduğunu, ölümü ile her iki çocuğunun da büyük üzüntü yaşadığını belirterek, müvekkillerine miras kalan motosiklet için şimdilik (kısmi dava) 500,00 TL maddi tazminat, müvekkilleri için 30.000,00 TL'şer olmak üzere toplam 60.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen kaza tarihinden itibaren ticari avans faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.Davalı ... vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.Davalı ... vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama neticesinde;
 Adli Tıp Kurumu Trafik İhtisas Kurulu Genişletilmiş Uzmanlar Kurulu'nun 10/01/2023 tarihli raporu ile, davalı sürücü ...'un tam kusurlu olduğu, müteveffa sürücü ...'nun ise kusuru bulunmadığı kanaatinin bildirildiği, raporun denetime ve hüküm kurmaya elverişli olduğu,.
@@ -152,6 +172,8 @@ Görüldüğü üzere, hukuk mahkemesi az yukarıda bağlayıcılık yönü beli
 
 ## Ankara BAM 35. HD 2025/1566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182494700)
+
 Davalı ...
 
 …
@@ -163,6 +185,8 @@ UYAP ortamında incelenen ceza dosyasının içeriğinden, davacının basit tı
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 2. Asliye Ticaret Mahkemesi tarafından verilen, 01/11/2024 tarihli, 2023/571 Esas - 2024/603 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Denizli BAM 4. HD 2025/1048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160018400)
 
 Davalı ,,,,,, Şirketi vekili cevap dilekçesinde özetle; ZMSS poliçesinden doğan uyuşmazlıklarda belirsiz alacak olarak talep edilemeyeceğini, 2918 Sayılı Karayolları Trafik Kanunu’nun 97.
 
@@ -182,6 +206,8 @@ başvurusunun HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar vermek 
 
 ## İzmir BAM 20. HD 2025/915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164477900)
+
 Davalı ... vekili cevap dilekçesinde özetle; müvekkili ...'ın, olay günü yönetimindeki ..... plakalı aracıyla Yeşildere caddesi üzerinden Hilal köprü istikametine seyir halinde olduğu esnada, trafiğe kapalı durumda olan toprak yoldan çıkan ... yönetimindeki ..... plakalı motosiklete çarptığını, trafik kaza tespit tutanağında müvekkilinin seyrettiği Yeşildere caddesi Hilal köprü istikameti 3 şeritli olduğunu, kaza tarihinde yol yapım çalışması nedeniyle 1 şeridin kapatılarak 2 şerit halinde trafik akımının çalıştığını, müvekkili ... yönetimindeki aracın orta şeritten yani ilgili tarihte yolun kullanılabilen en sağ şeridinden dönüş yaparken hızını azaltıp dönüş sinyali verdiğini, davacı taraf ise kapalı şeritten seyrettiği gibi yolun durumunu da kontrol etmeksizin belirli takip mesafesi gözetmeksizin kontrol edemeyeceği bir hızla müvekkilinin bulunduğu şeride girerek, müvekkili aracının sağ arka kısmına çarptığını, davacı tarafın hızlı olduğunu, bu nedenlerle müvekkiline trafik kaza tespit tutanağında 2918 sayılı yasanın 53/1-A maddesinden atfedilen kusurun gerçekleşmemiş olduğunu, ayrıca davacının motosikletli kurye işi yapması için gerek şahsi, gerekse bağlı bulunduğu işverenin
 gerekli teknik ve mesleki yeterliliğe sahip olup olmadığının da araştırılmasının gerektiğini, olayın yaşandığı tarihte Yeşildere caddesindeki şerit sayısı yol yapım çalışması nedeniyle 3 şeritli yolun, şerit sayısı 2 iken bilirkişinin inceleme yaptığı tarihte şerit sayısı 3'e çıktığını, bu nedenle bilirkişi raporunda müvekkilinin hatalı olarak asli kusurlu gösterildiğini, davacı tarafın maddi tazminat talebinin içeriği belirsiz olduğu gibi iddiaları da gerçeğe aykırı olduğunu, manevi zarar istemi yersiz, miktarı ise fahiş olduğunu belirterek haksız yere açılmış olan davanın reddine karar verilmesini arz ve talep etmiştir.
 
@@ -200,6 +226,8 @@ Davacı vekili ile davalı ... vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 
 
 ## İstanbul BAM 12. HD 2025/861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155618500)
+
 Ceza mahkemesince verilen, beraat kararı, kusur ve derecesi, zarar tutarı, temyiz gücü ve yükletilme yeterliliği, illiyet gibi esasların hukuk hakimini bağlamayacağı konusunda duraksama bulunmamaktadır. (Yargıtay HGK'nın 2012/4-800 esas, 2013/322 karar sayılı ve 06/03/2013 tarihli ilamı) Uygun illiyet bağı, hukuki sonuçları olan hukuki bir kavramdır. Uygun illiyet bağının olup olmadığını belirlemek hakimin görevidir. Bilirkişilerin ve Adli Tıp Kurumu'nun yetkisi uygun illiyet bağının belirlenebilmesi için zorunlu olan ve hakimin bilemeyeceği çözümü özel veya teknik bilgiyi gerektiren hallerde görüşlerini açıklamaktır. Diğer taraftan, ceza hukukunda kabul edilen illiyet bağı ile özel hukuktaki uygun illiyet bağı kavramları aynı nitelikte değildir. Ceza hukukunda oldukça dar tutulurken, hukuki sorumlulukta kolaylaştırma ve ihtimali önemli ölçüde artırma kavramlarıyla genişletilmiştir.
 Bu nedenle hukuk hakimi, ceza hakiminin illiyet bağı bulunmadığına ilişkin kabulü ile bağlı değildir (Yargıtay 17 HD'nin 2015/1604 esas, 2015/11066karar sayılı,22/10/2015 tarihli ilamı).Buna göre somut olayda ceza mahkemesince şüpheli hekim hakkında illiyet bağı kesin olarak belirlenemediğinden CMK'nın 223/2, (e) maddesine göre sanığın müsnet suçu işlediği sabit olmadığından beraat kararı verilmiştir.
 
@@ -211,6 +239,8 @@ Bu nedenle yapılan bilimsel çalışmalar sonucu TRH 2010 adı verilen "Ulusal 
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davacılar vekili, davalı ... ... Ltd. Şti. vekili ve davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2025/131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125199300)
 
 Davalı ... vekilinin cevap dilekçesinde özetle: .... isimli hastanın mirasçıları tarafından manevi tazminat talebiyle açılan Samsun 2. Asliye Hukuk Mahkemesi'nin ....
 

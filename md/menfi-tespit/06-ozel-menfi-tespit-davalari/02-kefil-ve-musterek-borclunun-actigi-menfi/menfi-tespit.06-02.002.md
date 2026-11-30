@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095178300)
+
 Davacı vekili; müvekkilinin, dava dışı şirketin yetkilisi sıfatıyla davalıya ait okul binasını, 01.09.2014 başlangıç tarihli kira sözleşmesi ile kiraladığını, eğitim döneminde yeterli öğrenci toplanamaması ve kira bedelinin çok yüksek olması nedeniyle kira bedeli ödemesinin aksadığını, şirketin diğer ortağı ile yaşanan anlaşmazlık sonrasında müvekkilinin payını devrederek 2016 yılında şirketten ayrıldığını, davalı tarafça kira bedellerinin ödenmemesi üzerine müvekkilinin de borçlu olarak aralarında bulunduğu 3 ayrı icra takibi başlatıldığını, sözleşmenin 16. maddesinde kefalete ilişkin yer alan düzenlemenin geçersiz olduğunu ileri sürerek; takipler nedeniyle borçlu olmadığının tespitine, takiplerin iptaline ve kötüniyetli hareket eden davalı aleyhine tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -38,9 +40,13 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 37
 
 ## Yargıtay 3. HD 2024/2434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089585800)
+
 Yargıtay (11). Hukuk Dairesi tarafından temyiz inceleme görevinin Dairemize ait olduğu gerekçesiyle gönderilen dava dosyası üzerinde, 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davanın genel kredi sözleşmesinde müşterek borçlu, müteselsil kefilin, bankanın alacağını temlik alan kişiye karşı açtığı menfi tespit davası olduğu, (alacağın temlik sözleşmesinin davacı ile davalı arasında yapılmadığı) anlaşılmıştır.
 
 ## Yargıtay 11. HD 2024/2215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051308200)
 
 Davacı vekili dava dilekçesinde; davalı banka ile dava dışı ... arasında imzalanan genel nakdi ve gayri nakdi kredi sözleşmesini davacının 5.000,00 TL limitle kefil sıfatı ile imzaladığını, davacının kefil olduğu kredi borcunun ödenerek kapandığını, daha sonra dava dışı asıl borçlu ...'in limit artırım sözleşmesi ile kredi limitini artırarak kredi kullandığını, davacının limit artırımlarında imzası bulunmadığından kefalet sorumluluğu bulunmadığını ileri sürerek davacı hakkında yapılan takip nedeniyle borçlu olunmadığının tespiti ile davacının maaşından kesilen paraların istirdatına karar verilmesini talep etmiştir.
 
@@ -62,6 +68,8 @@ Davalı banka vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının B
 
 ## Yargıtay 11. HD 2024/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051087800)
+
 Davacı vekili asıl ve birleşen dava dilekçelerinde; müvekkilinin dava dışı Tanrıkulu İnşaat ve Tic. Ltd şirketi ile imzaladığı genel faktoring sözleşmesinde davalıların kefil sıfatı ile yer aldıklarını, dava dışı asıl borçlu şirketin edimlerini yerine getirmediğini ve hakkında Ankara 8. Asliye Ticaret Mahkemesinin 2015/575 E. ve 2016/317 K. sayılı ilamı ile iflas kararı verildiğini, borcun asıl borçlu veya kefillerce ödenmediğini ileri sürerek, asıl davada fazlaya ilişkin haklarını saklı tutarak şimdilik 10.000,00 TL'nin, birleşen davada ise 1.089.232,00 TL'nin hakkın doğum tarihinden itibaren işleyecek yasal faizi ile birlikte alacağın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini dava etmiştir.
 
 …
@@ -79,6 +87,8 @@ limitleri ile sınırlı olarak kabulüne, yoksa reddine karar verilmesi gerekir
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012293700)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -100,9 +110,13 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 3. HD 2024/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999678900)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, davalı şirket ile dava dışı şirket (tacirler) arasında imzalanan hizmet sözleşmesinde kefil sıfatıyla yer alan davacının, bu sözleşme gereği davalı şirkete vermiş olduğu teminat mektubundan dolayı borçlu olmadığının tespiti istemine ilişkin olup, Asliye Ticaret Mahkemesince hüküm kurulduğu anlaşılmıştır.
 
 ## Yargıtay 11. HD 2023/7661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003535000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada davacı ... ve ... yönünden davanın reddine diğerleri yönünden kısmen kabulüne, birleşen menfi tespit davasının kısmen kabulüne, birleşen itirazın iptali davasının reddine karar verilmiştir.
 
@@ -121,6 +135,8 @@ ve ...'ın, davalı ...Ş.'ye karşı açtıkları menfi tespit davasının kabu
 Mahkeme kararının re'sen BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977557300)
 
 Davacı vekili dava dilekçesinde; akli melekeleri yerinde olmayan müvekkilinin hukuki ehliyetinin bulunmadığını, yeğenleri Naci ve Hüseyin’in bu durumdan yararlanıp kendisini borç ilişkisinin içine soktuğunu, bu kişilerin kredi sözleşmelerinin teminatı olarak müvekkilinin taşınmazlarının ipotek edildiğini, kredi borcu ödenmeyince bankanın ihtar gönderdiğini, ihtar ekinde ipoteğin hangi kredi için verildiğinin belirtilmediğini, sözleşme tarihinde 77 yaşında olan müvekkili için sağlık raporu alınmadığını, davacının 32.556,46 TL ile sorumluluğunun sınırlandığını, bankanın ipoteğin paraya çevrilmesi yoluyla takip başlattığını, takipte müvekkilinin borcun tamamından sorumlu tutulduğunu ileri sürerek müvekkilinin icra takibine konu ipotek sebebiyle davalıya ipotek borcundan ve dosya borcunun tamamından borçlu olmadığının tespitini talep etmiştir.
 
@@ -142,7 +158,9 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6229 K.
 
-Davacı vekili dava dilekçesinde; davalı banka ile müvekkilinin erkek kardeşi ... arasında 2015 yılında genel kredi sözleşmesi akdedildiğini, bankanın o dönemdeki Trakya Bölge Müdür Yardımcısı Mehmet Temelatan'ın telkini ile müvekkilinin 06.02.2015 tarihinde müteselsil kefil sıfatı ile sözleşmeye kefil olduğunu, ancak sözleşmede kefil olunan azami miktara ilişkin yazının müvekkili tarafından el yazısı ile yazılmadığını, bu nedenle kefalet sözleşmesinin geçirli olmadığını, müvekkilinin geçersiz bir sözleşme doğrultusunda borçlu olma tehdidi ile karşı karşıya kaldığını ileri sürerek 06.02.2015 tarihli kefalet sözleşmesinin müvekkili yönünden iptali ve müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981797300)
+
+Davacı vekili dava dilekçesinde; davalı banka ile müvekkilinin erkek kardeşi ... arasında 2015 yılında genel kredi sözleşmesi akdedildiğini, bankanın o dönemdeki Trakya Bölge Müdür Yardımcısı ...'ın telkini ile müvekkilinin 06.02.2015 tarihinde müteselsil kefil sıfatı ile sözleşmeye kefil olduğunu, ancak sözleşmede kefil olunan azami miktara ilişkin yazının müvekkili tarafından el yazısı ile yazılmadığını, bu nedenle kefalet sözleşmesinin geçirli olmadığını, müvekkilinin geçersiz bir sözleşme doğrultusunda borçlu olma tehdidi ile karşı karşıya kaldığını ileri sürerek 06.02.2015 tarihli kefalet sözleşmesinin müvekkili yönünden iptali ve müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
 
@@ -158,6 +176,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/6028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964237000)
+
 Asıl dava, genel kredi sözleşmesinden kaynaklanan banka alacağının tahsili amacıyla başlatılan takibe yönelik itirazın iptali, birleşen dava, borçlu şirket ve kefilin bankanın protokole aykırı davranışları nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -165,6 +185,8 @@ Asıl dava, genel kredi sözleşmesinden kaynaklanan banka alacağının tahsili
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110017800)
 
 Davacı vekili dava dilekçesinde; davacı müvekkilinin 63 yaşında ve okuma yazma bilmeyen bir ev hanımı olduğunu, müvekkilinin davalı bankaya hiçbir borcu bulunmadığını, ... ...'ın kullanmış olduğu krediye kefil olduğunu, asıl borçlunun borcunu ödememesi üzerine müvekkilinin davalı bankaca arandığını, ipotekli evinin satılacağı endişesi ile asıl borçluya ait kredi borcunun tamamının müvekkili tarafından ödenerek kapatıldığını, yapılan ödeme sonrasında taşınmaz üzendeki ipoteğin fekki için müvekkilinin davalı bankaya başvurduğunu ancak, banka çalışanları tarafından müvekkilinin oyalandığını, borcun kapatılmasına rağmen müvekkiline ait taşınmaz üzerindeki ipoteğin kaldırılmadığını, ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığını, müvekkili aleyhine başlatılan icra takibinin haksız ve kötü niyetli olduğunu ileri sürerek, takipten ve adına kayıtlı taşınmaz üzerindeki ipotek nedeniyle herhangi bir borcunun olmadığının tespiti ile takibin iptaline ve ipoteğin fekkine karar verilmesine, haksız ve kötü niyetli alacak talebi nedeniyle takip tutarının %20'sinden az olmamak üzere tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -183,19 +205,23 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/4097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956607600)
+
 Mahkemece 18.11.2015 tarih, 2008/110 E. ve 2015/2882 K. sayılı kararı ile asıl dava ve birleşen davalara konu icra takiplerinin maddi ve yasal dayanağı bulunmadığı, müteaddit defalar bilirkişi heyetinden rapor alındığı ve bilirkişilerin dosyada eksik bilgi ve belgelerin olduğunu belirttiği, ancak asıl davada davacı birleşen davada davalı vekilinin bu eksik evrakları dosyaya sunmadığı, bu nedenle taraflar arasında alacak borç ilişkisinin bulunmadığı gerekçesiyle asıl davanın reddine, birleşen davaların kabulü ile %20 kötü niyet tazminatına karar verilmiştir.
 
 …
 
-Mahkemenin 28.02.2022 tarih, 2021/126 E. ve 2021/209 K. sayılı tavzih kararı ile birleşen 2013/1425 Esas sayılı dosya hakkında 09.06.2021 tarihinde verilen kararın 2-b maddesinde hüküm altına alınan "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," metnindeki "icra dosyasında yapılan kesintilerin iadesine ve...." kısmın nasıl anlaşılması gerektiği konusunda tereddüt oluştuğu, Mahkemenin kararı yeterli gerekçeyi ihtiva etmemekle beraber, dosyanın tetkikinden birleşen 2013/1425 E. sayılı dosya davacısı ...'in isteminin, Oltu İcra Müdürlüğünün 2005/623 E. sayılı icra dosyasında borçlu olmadığının tespiti, kefil olan ...'in bu dosyadaki borçtan dolayı maaşından yapılan kesintilerin ve 25 F 196 plakalı aracın haczedilerek bağlanması nedeniyle ortaya çıkan ücretler ile avukata ödenen ücretin iadesi hakkında olduğu, dosyanın davalısının da Halk Bankası olduğu, 09.06.2021 tarihinde verilen kararın 2-b maddesinde "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," ifadesiyle yer alan metnin "...kesintilerin iadesine..." şeklindeki ibaresi
-"ve" bağlacıyla maddenin sonunda yer alan "reddine" yüklemine bağlanmış olup, icra dosyasında yapılan kesintilerin iadesine karar verilmediği, birleşen dosya davacısı ...'in icra dosyasında yapılan kesintilerin iadesi istemi, birleşen davanın tarafı olmayan fakat icra dosyası kefili olan ...'un maaşından yapılan kesintiler hakkında olduğundan, birleşen dosya davacısının dava dilekçesinde temlike dayalı olarak kesintilerin iadesini istemediğinden mahkemenin esas hakkındaki kararıyla birlikte birleşen dosya davacısının kesintilerin iadesi istemini reddettiğini kabul etmek gerektiği, esas hakkındaki karar kesinleştikten sonra 13.12.2021 tarihinde ... tarafından her zaman düzenlenebilecek adi yazılı 05.11.2010 tarihli ödemeye ilişkin tutanağın icra dosyasına sunulmasının da durumu değiştirmeyeceği gerekçesiyle Mahkemenin 09.06.2021 tarih ve 2021/126 E., 2021/209 K. sayılı kararında birleşen 2013/1425 E. sayılı dosya hakkında verilen 2-b maddesinde "İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," şeklinde yer alan hükümde icra dosyasında yapılan kesintilerin, ödenen avukatlık ücretinin ve otopark ücretinin
-iadesi yönündeki taleplerin tamamının reddine karar verildiğinin anlaşılmasına karar verilmiştir.
+Mahkemenin 28.02.2022 tarih, 2021/126 E. ve 2021/209 K. sayılı tavzih kararı ile birleşen 2013/1425 Esas sayılı dosya hakkında 09.06.2021 tarihinde verilen kararın 2-b maddesinde hüküm altına alınan "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," metnindeki "icra dosyasında yapılan kesintilerin iadesine ve...." kısmın nasıl anlaşılması gerektiği konusunda tereddüt oluştuğu, Mahkemenin kararı yeterli gerekçeyi ihtiva etmemekle beraber, dosyanın tetkikinden birleşen 2013/1425 E. sayılı dosya davacısı ...'in isteminin, Oltu İcra Müdürlüğünün 2005/623 E. sayılı icra dosyasında borçlu olmadığının tespiti, kefil olan ...'in bu dosyadaki borçtan dolayı maaşından yapılan kesintilerin ve ... plakalı aracın haczedilerek bağlanması nedeniyle ortaya çıkan ücretler ile avukata ödenen ücretin iadesi hakkında olduğu, dosyanın davalısının da Halk Bankası olduğu, 09.06.2021 tarihinde verilen kararın 2-b maddesinde "b) İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," ifadesiyle yer alan metnin "...kesintilerin iadesine..." şeklindeki ibaresi "ve"
+bağlacıyla maddenin sonunda yer alan "reddine" yüklemine bağlanmış olup, icra dosyasında yapılan kesintilerin iadesine karar verilmediği, birleşen dosya davacısı ...'in icra dosyasında yapılan kesintilerin iadesi istemi, birleşen davanın tarafı olmayan fakat icra dosyası kefili olan ...'un maaşından yapılan kesintiler hakkında olduğundan, birleşen dosya davacısının dava dilekçesinde temlike dayalı olarak kesintilerin iadesini istemediğinden mahkemenin esas hakkındaki kararıyla birlikte birleşen dosya davacısının kesintilerin iadesi istemini reddettiğini kabul etmek gerektiği, esas hakkındaki karar kesinleştikten sonra 13.12.2021 tarihinde ... tarafından her zaman düzenlenebilecek adi yazılı 05.11.2010 tarihli ödemeye ilişkin tutanağın icra dosyasına sunulmasının da durumu değiştirmeyeceği gerekçesiyle Mahkemenin 09.06.2021 tarih ve 2021/126 E., 2021/209 K. sayılı kararında birleşen 2013/1425 E. sayılı dosya hakkında verilen 2-b maddesinde "İcra dosyasında yapılan kesintilerin iadesine ve ödenen avukatlık ücretinin ve otopark ücretinin iadesi talebinin reddine," şeklinde yer alan hükümde icra dosyasında yapılan kesintilerin, ödenen avukatlık ücretinin ve otopark ücretinin iadesi
+yönündeki taleplerin tamamının reddine karar verildiğinin anlaşılmasına karar verilmiştir.
 
 …
 
 Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111877200)
 
 Davacılar vekili asıl davaya ilişkin dava dilekçesinde; davacılardan ...'nun eşi muris ... ile alacağını davalıya devreden Akbank...A.Ş. arasında 1997 yılında genel kredi sözleşmesi akdedildiğini, müvekkili ... ...'nin anılan sözleşmeyi müteselsil kefil sıfatıyla imzaladığını, kredinin ödenmemesi nedeniyle 2000 yılında icra takibi başlatıldığını, icra takibinin takipsiz bırakıldığını, 2012 yılında icra takip dosyasının yeniden işleme alındığını, sözleşme konusu alacaklarda zamanaşımının on yıl olduğunu, ayrıca talep edilen faiz oranının fahiş olduğunu ileri sürerek, öncelikle borcun zamanaşımına uğramış olması nedeniyle davacıların borçlu olmadığının tespitine, olmadığı takdirde sözleşmenin uyarlanmasına karar verilmesini talep etmiştir.
 
@@ -213,6 +239,8 @@ sözleşmenin uyarlanması yönünden yapılan değerlendirmede; somut olayda ic
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110029200)
 
 Davacı vekili dava dilekçesinde; davalı bankanın müvekkili aleyhine dava dışı ...'a kullandırılan kredi nedeniyle kefil sıfatıyla takip yaptığını, banka görevlileri ile sözlü görüşme nedeniyle takibe itiraz süresinin kaçırıldığını, müvekkilinin maaşından kesintiler yapıldığını, sözleşmelerdeki kefil imzasının müvekiline ait olmadığını, müvekkilinin kefil olarak sorumlu olmadığını ileri sürerek, davalıya borçlu olmadığının tespitini, ödemelerin faiziyle istirdatını ve kötü niyet tazminatının tahsilini talep etmiştir.
 
@@ -233,6 +261,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacının borçl
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920378400)
 
 Davacı vekili dava dilekçesinde; ... Madencilik A.Ş.’ye 24.04.2007 tarihinde kullandırılan 3.750.000,00 Euro, ... Briket A.Ş.’ye 17.08.2007 tarihinde kullandırılan 2.000.000,00 TL, ...
 

@@ -48,6 +48,8 @@ Asıl davada davacı birleşen davada davalı ...'in istinaf başvurusunun Hukuk
 
 ## İstanbul BAM 44. HD 2024/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020596100)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "1-Kanıtlanamayan Davanın Reddine, 2-Davalının Koşulları Oluşmayan Tazminat Talebinin Reddine " karar verilmiştir.
 
 …
@@ -61,6 +63,8 @@ Sonuç olarak, dosya kapsamında iddia ve savunmaya, saptanan dava niteliğine v
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 17/03/2021 tarih ve 2018/324 E., 2021/363 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039479700)
 
 Davacı vekili: davalı tarafından davacı kooperatif aleyhine başlatılan ve kesinleştirilen icra takibinin hiçbir takip dayanağı belge, sözleşme ve fatura sunulmadığını, takipte alacak kalemlerinin yanında gösterilen proje çizimi, elektrik tesisat masrafı gibi değişik açıklamalarla ifade edilen hizmetlerin davalıdan alınmadığını, icra takibinin şeklen kesinleşmesinin sağlanmasını takiben tesadüfen haberdar olunan takibe yasal süresi içerisinde itiraz edilmediğini, davanın ikame edilmesi ile davacı kooperatifin borçlu olmadığının tespitini talep etme zorunluluğu doğduğunu, davalı tarafça işlemiş faiz işletildiğini, takipte atfedilen borçlarla ilgili temerrüde konu bir ihtar keşide edilmediğini, taraflar arasında borç ilişkisine konu bir sözleşme ile karşı tarafa belirli vadelerle bir borç ödemesinin kararlaştırılmış olmadığını, davacı kooperatifin temerrüde düşürülmeden faiz talep edilmesinin hukuken kabul edilemeyeceğini, icra takibinde asıl alacağa işletilen % 19,50 talep edilen faiz oranının da mesnetsiz olduğunu belirterek Elmadağ İcra Müdürlüğü'nde 2019/1307 Esas sayılı dosyası nedeniyle müvekkilinin borçlu olmadığının tespitine ve tazminata karar verilmesini talep ve dava
 etmiştir.
@@ -85,6 +89,8 @@ Menfi tespit davasında tarafların davadaki sıfatları değişik olduğundan, 
 
 ## İstanbul BAM 13. HD 2024/619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017806800)
+
 T.A.Ş./Sanayi 30.000,00 TL tutarlı Çekin ... LTD. ŞTİ. Açıklaması ile Ciro edilerek çıkışının yapıldığı, Aynı gün bu çekin ... kargo İvedik Şubesinden ... seri, ... Sıra no saat 19.21,10 da Kargoya verildiği sunulan belgede görülmüştür. Davacı şirket yetkilisinin 27/01/2021 tarihli beyanında ve ticari defter kayıtlarında çekte cirosu bulunan ... LTD. ŞTİ. İle davacı ile bir Ticari ilişkisine rastlanılmamıştır.."şeklinde görüş ve kanaat bildirmiştir. Bilirkişi raporu tüm taraflara ayrı ayrı tebliğ edilmiştir. Davalı ... San. Tic. A.Ş. vekili 15/02/2021 tarihli dilekçesiyle bilirkişi raporuna karşı beyan ve itirazlarını içeren dilekçesini dosyaya ibraz etmiştir. Tüm dosya kapsamı ve toplanılan delillerin bir bütün olarak değerlendirilmesi sonucunda; Davacı taraf; davacı şirketin yetkili hamili olduğu çekin rızası dışında elinden çıktığını ileri sürerek haklı bir neden olmaksızın çeki elinde bulundurduğu iddia edilen davalılara karşı istirdat davası açmıştır. TTK'nın 792. maddesine göre istirdat davasının çeki elinde bulundurana karşı açılması gerekir. 6102 sayılı TTK’nın 792. maddesinin;
 "Çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790'ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür.'' şeklinde düzenlendiği, ilgili maddede belirtildiği üzere istirdat talebiyle açılan işbu davada ispat yükü davacıda olup, davacının senedin rızası hilafına elinden çıktığını ve senedi elinde bulunduran şahsın kötü niyetli ve iktisabında ağır kusurlu olduğunu ispat etmesi gerekir. Çekin istirdadı talep edilmekle, davacının çek üzerinde meşru hakkını bilirkişi raporuna göre kanıtladığı ancak kanıtlamak zorunda olduğu diğer hususun ise hamilin çek iktisabında ağır kusurlu veya kötüniyetli olduğunu da kanıtlaması gerekmektedir.
 
@@ -93,6 +99,8 @@ T.A.Ş./Sanayi 30.000,00 TL tutarlı Çekin ... LTD. ŞTİ. Açıklaması ile Ci
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesi'nin 24/05/2021 tarih ve 2020/56 Esas - 2021/412 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028631500)
 
 …
 
@@ -104,16 +112,20 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Bursa BAM 5. HD 2024/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210716300)
+
 Davalı vekili cevap dilekçesi ile; görev ve zamanaşımı itirazı ile birlikte müvekkilinin takip alacağını 29/08/2013 tarihinde ..... ..... isimli kişiye temlik ettiğini, dava tarihi itibariyle alacağının kalmadığından husumet itirazlarının bulunduğunu, senet üzerindeki imzanın murise ait olduğu konusundaki şüphesinin keşideci kardeşi tarafından giderilmesi sebebiyle takip yaptığını, davacıların takipten, bonodan ve murise ait hesaptan tahsil edilen paradan çok öncesinden haberdar olduklarını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
 
 Davanın açıldığı mahkemece verilen görevsizlik kararı sonrası Mahkemece yapılan yargılama neticesinde; istirdat talebine konu edilen 56.266,08 TL'nin 04/12/2009 tarihinde davalı yana ödendiği, davacıların ..... 10. İcra Müdürlüğünün ..... Esas sayılı icra takibine konu bonodaki kefil imzasının murisleri ..... ..........’e ait olmadığını öğrendikleri bir başka deyişle, bono üzerindeki imzanın murise ait olmadığının kesinleştiği tarihin ..... 3. Ağır Ceza Mahkemesinin.....Esas sayılı dosyası ile yapılan yargılama sonucunda mahkemenin 23/05/2019 tarih ve 2019/248 karar sayılı kararının kesinleşme tarihi olan 31/05/2019 tarihi olduğu bu tarih dikkate alındığında davanın süresi içerisinde açıldığı, ..... 3. Ağır Ceza Mahkemesinin ..... Karar sayılı ve 23/05/2019 karar tarihli kararında “Resmi belgede sahtecilik ve kamu kurum ve kuruluşları aracı kılınarak dolanndırıcılık -nitelikli dolandırıcılık suçlarından sanık ...’in mahkumiyetine karar verildiği, ..... 10.
-İcra Müdürlüğünün.....Esas sayılı dosyasına konu ettiği bonoda kefil sıfatıyla davacıların murisi Şeveket Yüksel’e atfen atılan imzaların muris ..... .....’in eli ürünü olmayıp davalının da bu durumu bilerek icra takip işlemlerini başlatarak davacılar aleyhine icra takip işilemlerini sürdüğü bankadaki murise ait para üzerine haciz konulmasına ve adlarına kayıtlı gayrimenkuller üzerine haciz şerhleri işlenmesine sebep olduğu konusunda sübut kabul edilerek kesinleşen ceza mahkemesi kararı nedeniyle anılan hususlardaki maddi vakıa ve olgular da sabit ve yasa gereği bağlayıcı kabul edilmekle davacı yanın bu maddi vakıalara yönelik ispat yükümlülüğünü de yerine getirdiği, icra dosyasının celp ve incelenemesinde ..... 10.
-Noterliğinin 29/08/2013 tarih ve ..... yevmiye no.lu temliknamesi ile alacağın 60.000,00 TL'si kısmının dava dışı alacaklı Necati Mustafa’ya temlik edildiği anlaşılmış, anılan temlik tarihi itibariyle 29/08/2013 temlik tarihi itibariyle çıkartılan kapak hesabına göre dosya borcunun 75.344,52 TL olduğu bildirilmiş olmasına göre dosya borcunun tamamının dava dışı Necati Mustafa’ya temlik olmadığı 15.344,52 TL yönünden davalı ...’in dosya alacağının devam ettiği davalı vekilinin menfi tespit istemi yönünden husumet itirazlarının bu nedenle yerinde olmadığı, 56.266,08 TL'nin temlik tarihinden önce davalı ...’e ödendiği, esasen davacı tarafça yapılan temlik işleminin de muvazaalı olup aslında icra takip alacaklısı sıfatıyla anılan temlik tarihi sonrasında da davalı ...’in icra dosyasından bir kısım işlemler yaptığı, temlik tarihi itibariyle 75.344, 52 TL olan dosya borcunun 60.000,00 TL'si dava dışı ..... .....’ya temlik edilmiş olup bakiyesi yönünden alacaklı davalı tarafça icra takibine devam olunmakla, davacının bu talebi yönünden karar verilmesi gerektiği, dava tarihi itibariyle dosya kapak hesabının 28.408,45 TL olduğu davacı yanın bu tutar kadar davalıya borçlu bulunmadığının
-tespiti gerektiği belirtilerek davanın kısmen kabulüne karar verilmiştir.
+İcra Müdürlüğünün.....Esas sayılı dosyasına konu ettiği bonoda kefil sıfatıyla davacıların murisi ...’e atfen atılan imzaların muris ..... .....’in eli ürünü olmayıp davalının da bu durumu bilerek icra takip işlemlerini başlatarak davacılar aleyhine icra takip işilemlerini sürdüğü bankadaki murise ait para üzerine haciz konulmasına ve adlarına kayıtlı gayrimenkuller üzerine haciz şerhleri işlenmesine sebep olduğu konusunda sübut kabul edilerek kesinleşen ceza mahkemesi kararı nedeniyle anılan hususlardaki maddi vakıa ve olgular da sabit ve yasa gereği bağlayıcı kabul edilmekle davacı yanın bu maddi vakıalara yönelik ispat yükümlülüğünü de yerine getirdiği, icra dosyasının celp ve incelenemesinde ..... 10.
+Noterliğinin 29/08/2013 tarih ve ..... yevmiye no.lu temliknamesi ile alacağın 60.000,00 TL'si kısmının dava dışı alacaklı ...’ya temlik edildiği anlaşılmış, anılan temlik tarihi itibariyle 29/08/2013 temlik tarihi itibariyle çıkartılan kapak hesabına göre dosya borcunun 75.344,52 TL olduğu bildirilmiş olmasına göre dosya borcunun tamamının dava dışı ...’ya temlik olmadığı 15.344,52 TL yönünden davalı ...’in dosya alacağının devam ettiği davalı vekilinin menfi tespit istemi yönünden husumet itirazlarının bu nedenle yerinde olmadığı, 56.266,08 TL'nin temlik tarihinden önce davalı ...’e ödendiği, esasen davacı tarafça yapılan temlik işleminin de muvazaalı olup aslında icra takip alacaklısı sıfatıyla anılan temlik tarihi sonrasında da davalı ...’in icra dosyasından bir kısım işlemler yaptığı, temlik tarihi itibariyle 75.344, 52 TL olan dosya borcunun 60.000,00 TL'si dava dışı ..... .....’ya temlik edilmiş olup bakiyesi yönünden alacaklı davalı tarafça icra takibine devam olunmakla, davacının bu talebi yönünden karar verilmesi gerektiği, dava tarihi itibariyle dosya kapak hesabının 28.408,45 TL olduğu davacı yanın bu tutar kadar davalıya borçlu bulunmadığının tespiti gerektiği
+belirtilerek davanın kısmen kabulüne karar verilmiştir.
 
 ## İstanbul BAM 3. HD 2024/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996710600)
 
 Örneğin kambiyo senedinin zorunlu şekil şartları içermemesi, kambiyo alacağının zamanaşımına uğraması, vadeyi beklemeden istemde bulunulması, ciro zincirindeki kopukluk, başvuru hakkının yitirilmiş olması, senette yazılı kısmi ödeme açıklaması, sorumsuzluk kayıtları ya da bir kambiyo taahhüdünün senet yapma iradesindeki bozukluk nedeniyle sahibini bağlamayacağı yönündeki iddialar hüküm- süzlük nedenine dayalı menfi tespit talebine konu oluşturur. Borçlunun, temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulama- yacağını ileri sürerek açtığı menfi tespit davası, öğreti ve uygulamada bedelsizliğe dayalı menfi tespit davası olarak adlandırılmaktadır. Bedelsizlik ise, bir kambiyo senedinin ihdasına neden olan temel alacağın herhangi bir nedenle mevcut olmamasıdır (İnan, Nurkut: Türk Hukukunda Hatır Senetleri ve Özel- likle Hatır Bonoları, Ankara, 1969, s. 16). Başka bir ifadeyle bir kambiyo taahhüdünün temel ala- cağı geçersizse ya da sona ermişse, o kambiyo taahhüdü bedelsiz demektir. Bu anlamda senedin bedel- siz sayılmasında esas alınan husus, temel borç ilişkisinin kendisi değil, bu temel borç ilişkisinden doğan temel alacaktır.
 Bu itibarla bedelsizliğe dayalı menfi tespit davası ile maddi hukuk bakımından borcun mevcut olup olmadığının tespiti amaçlanmakta; borçlu olmadığını iddia eden borçluya, genel hükümlere göre bu durumu tespit imkânı verilmektedir. Dava neticesinde borçlu olunmadığının tespiti hâlinde ise davacı (borçlu) hakkında bir icra takibi başlatılması engellenmiş olacak veya başlatılan ve devam eden icra takibi iptal edilerek, davacının mevcut olmayan bir borcu ödemesi engellenmiş olacaktır. Bedelsizlik iddiası, TTK’nın 687. maddesi anlamında bir kişisel def’îdir. Bedelsizlik bir kişisel def’î olduğundan düzenleyen tarafından kural olarak ancak senet lehtarına karşı ileri sürülebilir. Ancak borçlu, hamilin senedi bilerek kendi zararına devraldığını kanıtlamak şartıyla hamile karşı da bedelsizlik def’îni ileri sürebilir. Bedelsizliğe dayalı menfi tespit davasının yasal dayanağı TBK’nın 77 ve devamındaki maddelerinde düzenlenen sebepsiz zenginleşmedir.
@@ -126,6 +138,8 @@ Ancak ödenmeme protestosunun veya bu protestonun düzenlenmesi için öngörül
 
 ## İstanbul BAM 16. HD 2024/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999164000)
+
 MAHKEME KARARI: İstanbul 20.Asliye Ticaret Mahkemesi 12/04/2022 tarihli 2022/2 E. - 2022/251 K. sayılı kararıyla;
 "... yapılan yargılama neticesinde toplanan deliller kapsamında davacı tarafça dava konusu bonodan dolayı borçlu olmadığının tespiti ve ödenen bedelin istirdadı talep edilmişse de; kambiyo senetleri kural olarak mevcut bir borcun tasfiyesine yönelik olarak verilmekte olup mücerretlik ilkesi gereğince temelindeki hukuki ilişkiden ayrık olup dava konusu bonodan dolayı borçlu olmadığı ispat yükü davacıya ait olmakla, davacının iddiasını kambiyo senedine dayanması nedeniyle yazılı delil ile ispat etmesi gerektiği, bu nedenle tanıkla ispatın mümkün olmadığı, bono üzerindeki aval şerhinin geçerli olduğu ve davacının bonodan dolayı sorumluluğunun bulunduğu, bu haliyle davacı tarafın dava konusu bonodan dolayı borçlu olmadığına yönelik iddiasını ispata yarar bilgi, belge ve delilin dosyaya yansımadığı, imzası açıkça inkar edilmeyen davaya konu bono yönünden, iddiaların taraflar arasındaki borç ilişkisi senede bağlandığından ancak senetle ispatlanması gerektiği, dolayısıyla ispat yükü üzerinde olan davacı şirket bu iddiasını ispatlayamadığından davacı tarafça açılan davanın menfi tespit ve istirdat davasının reddine" karar verilmiştir.
 
@@ -134,6 +148,8 @@ MAHKEME KARARI: İstanbul 20.Asliye Ticaret Mahkemesi 12/04/2022 tarihli 2022/2 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2024/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997396900)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -144,6 +160,8 @@ Davacı tarafın dava dilekçesinde bahsettiği araçlara vekil edene ait firmad
 Taraflar arasında davacıya ait 6 adet aracın onarım ve bakım hizmetlerine ilişkin eser sözleşmesi yapıldığı hususunda uyuşmazlık bulunmamaktır. Taraflar arasında kurulduğu anlaşılan sözleşme, kurulduğu tarihte yürürlükte bulunan 6098 sayılı TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesi niteliğindedir. Tarafların tacir oldukları, aralarındaki ticari iş mahiyetinde olmakla, taraflar arasındaki anlaşmazlık ilişkin yapılan eser sözleşmesinden kaynaklı ayıplı ifa nedeniyle uğranılan zararın tazminine ve icra tehdidi altında ödenen iş bedelinin istirdatına ilişkindir. 6100 sayılı HMK'nın 190. maddesi ve 4721 sayılı TMK'nın 6. maddesi gereğince iddia eden, iddiasını ispat yükümlülüğü altındadır. Kural olarak yapılan işin miktar ve değerini ispat yükü yüklenicide, iş bedelinin ödendiğini ispat yükü ise iş sahibindedir.
 
 ## İstanbul BAM 44. HD 2024/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990316000)
 
 …
 

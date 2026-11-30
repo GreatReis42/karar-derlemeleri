@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/6064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205614100)
+
 Davacı vekili; davalının 1993 yılından beri davacıya ait dükkan nitelikli taşınmazda kiracı olduğunu, taraflar arasında 18.05.2008 tarihli kira sözleşmesi bulunduğunu, 2014 yılı Mart ayı ile 2015 yılı Mart ayı arasındaki döneme ilişkin 13 aylık kira bedelinin ödenmediğini, ödenmeyen kira bedelinin tahsili için başlatılan icra takibine haksız olarak itiraz edilmesiyle takibin durduğun ileri sürerek; takibe vaki itirazın iptali ile takibin devamına, kiralananın tahliyesine ve davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195118200)
+
 Dairenin 21.06.2022 tarihli ilamıyla; “Davalı ile önceki malik arasında imzalanan 14.09.2010 başlangıç tarihli 5+4 yıl süreli, toplam 71.671 USD bedelli kira sözleşmesinde, toplam kira bedelinin, sözleşmenin tapuya şerhine müteakip 45 gün içinde bildirilen hesaba nakden ve defaten ödeneceği, kira sözleşmesinin ilk kira dönemi sonunda feshedilmesi halinde, kira sözleşmesinin sona erdiği tarihten, kira dönemi sonuna kadar işlememiş süre olarak kabul edilecek döneme tekabül eden toplam 31.856 USD kira bedelinin, sözleşmenin imza tarihinde geçerli 12 aylık Amerikan Doları (USD) Libor+5 üzerinden beş yıl süre için hesaplanacak faiziyle birlikte USD cinsinden veya fatura tarihinde geçerli TCMB döviz satış kuru üzerinden hesaplanacak TL karşılığının tanzim olunacak faturalar karşılığında kiracıya nakden ve defaten ödeneceği kararlaştırılmıştır. Kira sözleşmesinin 14/09/2010 tarihinde tapuya şerh edildiği ve aynı tarihte Akdeniz Tapu Sicil Müdürlüğünce düzenlenen intifa hakkından feragat konulu tescil istem belgesinde; ...
 Petrolleri A.Ş. tarafından dava konusu taşınmaz üzerinde lehtarı oldukları 18.03.2004 tarihli intifa hakkının tamamından, 56.670 USD (84.755 TL) bedel alınarak, çıplak mülkiyet maliki lehine terkin edildiği ve sözleşmenin ilk kira dönemi sonunda feshedildiği hususlarında uyuşmazlık bulunmamaktadır. Taraflar arasında imzalanan 14.09.2010 tarihli fesih protokolünün hak ve yükümlülükler başlıklı 2. maddesinde; tarafların, malikin mülkiyetine haiz bulunduğu gayrimenkul üzerinde ... lehine tescil edilen intifa hakkının, "işlememiş intifa süresine tekabül eden" 56.670 USD ivaz mukabilinde sona erdirilmesi ile tapudan terkini hususunda mutabık kaldıkları, belirlenen bedelin 30 iş günü içerisinde ...'nin Akbank Doğu Kurumsal şubesi nezdindeki 612 nolu Amerikan Doları ve Türk Lirası Hesabına nakden ve defaten ödeneceği kararlaştırılmıştır.
 Her ne kadar söz konusu fesih protokolünde, işlememiş intifa süresine tekabül eden bedelin kira borcundan mahsup edileceğine ilişkin bir düzenleme bulunmuyor ise de; gerek sözleşmede kararlaştırılan son ödeme gününde davalı kiracı tarafından yapılan 22.750,00 TL bedelli ödeme, gerekse de fesih protokolü ile kararlaştırılan vade tarihleri dikkate alındığında kiracı tarafından 56.670 USD olarak kararlaştırılan işlememiş intifa süresine tekabül eden alacağın, kira borcundan mahsup edilmek suretiyle ödendiğinin kabulü gerekir. Aksi hal hayatın olağan akışına aykırı olup, davacı/birleşen davada davalı tarafça da işbu intifa hakkı bedelinin ödendiği husus ödeme belgesi sunulmadığı dikkate alınarak asıl ve birleşen davaya ilişkin taleplerin bu doğrultuda değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.” gerekçesiyle, Bölge Adliye Mahkemesi kararının kaldırılmasına, İlk Derece Mahkemesi kararının davalı/birleşen davada davacı yararına bozulmasına, diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına karar verilmiştir.
@@ -51,6 +55,8 @@ Her ne kadar söz konusu fesih protokolünde, işlememiş intifa süresine tekab
 Temyiz olunan, İlk Derece Mahkemesi kararının hüküm fıkrasının 1. bendine “takipte reddedilen 43.960,35 TL asıl alacağın %20'si oranında kötü niyet tazminatının davacıdan alınarak davalıya ödenmesine” ibaresinin eklenmesi ve 2. bendinde yer alan “ talep edilen asıl alacağın” ibaresi çıkarılarak yerine “talep edilen alacağın takip tarihindeki Türk Lirası karşılığının” ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205945500)
 
 Davacılar vekili; davalının, mülkiyeti davacılara ait iş yeri vasıflı taşınmazda 01.04.2012 başlangıç tarihli kira sözleşmesi uyarınca kiracı olarak bulunduğunu, 120,00 TL olan aylık kira bedelinin 2019 yılı Nisan ayından itibaren geçerli olmak üzere 13.500,00 TL olarak tespitine dair Mahkeme kararının 16.02.2022 tarihinde kesinleştiğini, davalının bu karara dayalı olarak ödenmeyen kira bedellerinin tahsili için başlatılan icra takibine haksız olarak itiraz ettiğini ileri sürerek; davalının takibe vaki itirazının iptali ile takibin devamına ve davalının taşınmazdan tahliyesine karar verilmesini talep etmiştir.
 
@@ -67,6 +73,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205495200)
 
 Davacı vekili; taraflar arasında 03.01.2022 tarihli kira sözleşmesi düzenlendiğini, kira sözleşmesi ile aynı gün sözleşmenin eki olarak icbar ile gerçek iradesini yansıtmayacak şekilde zorunlu olarak tahliye taahhütnamesi imzalandığını, sözleşmenin 16. maddesinde ek olarak tahliye taahhütname alındığının belirtildiğini, tahliye taahhütnamesinin geçersiz olduğunu, davalının sözleşmenin kurulması için verilen teminat mektubunu, sözleşmeye ve hukuka aykırı biçimde nakde çevirdiğini, tahsil edilen teminat mektubu karşılığı olan 1.620.000,00 TL’nin tahsili için davalı hakkında takip başlatıldığını ancak takibe haksız olarak itiraz edildiğini ileri sürerek; itirazın iptaline ve takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205487300)
+
 Davacı vekili; davacı ile ... E Ticaret ve Pazarlama Ltd. Şti. arasında 01.09.2020 tarihli kira sözleşmesi imzalandığını, ...
 
 …
@@ -100,6 +110,8 @@ Taraflar arasında düzenlenen kira sözleşmesinin (11.) maddesinde yer alan d�
 Davalı vekili tarafından temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204946700)
 
 Davacı vekili; imzalanan 21.02.2008 tarihli kira sözleşmesi gereğince dava konusu taşınmazın aylık 417 Euro, yıllık 5.000 Euro bedelle davalıya kiraya verildiğini, 2009-2010-2011-2012 yıllarına ait kira bedellerinin ödenmemesi üzerine müvekkilinin alacağın tahsili için davalı aleyhine icra takibi başlatıldığını, davalının itirazı üzerine takibin durdurulduğunu ileri sürerek; davalının haksız itirazının iptaline, davalının icra inkar tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
@@ -117,6 +129,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183664700)
+
 Davacı vekili; davalının arsasını satması için müvekkiline 18.11.2005 tarihli vekalet verdiğini, müvekkilinin de bu vekalete dayanarak taşınmazı kendi dayısına 14.02.2006 tarihinde 50.000,00 TL rayiç bedel gösterilerek sattığını, davalının kendisi ve dayısı aleyhine açmış olduğu davada söz konusu tapu kaydının iptal edildiğini, bu kararın 10.06.2020 tarihinde kesinleştiğini, bu kesinleşme üzerine söz konusu taşınmazın davalının üzerine geçtiğini, almış olduğu arsa bedelini sebepsiz zenginleşme kuralları gereğince iade etmesi gerektiğini, bu nedenlerle, davalının satış bedeli olarak almış olduğu 182.560 İsviçre Frankını ödemesi için hakkında Erzincan İcra Müdürlüğünün 2021/671 E. sayılı dosyası ile yapmış oldukları takibe davalının itiraz ederek takibin durduğunu, Erzincan İcra Müdürlüğünün 2021/671 E. sayılı dosyasına yapmış olduğu itirazın iptali ile takibin devamına, haksız ve kötü niyetli itirazından dolayı alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -130,6 +144,8 @@ içinde davacı vekili temyiz isteminde bulunmuştur.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184971400)
 
 Davacı vekili; davalıların, müvekkili ile 18/07/2014 tarihli "Alıcı Temsil Yetki Sözleşmesi" imzaladıklarını ve sözleşme kapsamında .. Mah. .. Cad.
 
@@ -146,6 +162,8 @@ Somut olayda 18.07.2014 tarihli ve davalılarca imzalanan "Alıcı/Kiralayıcı 
 İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kaunu'nun 371. maddesi uyarınca davacı lehine BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181038000)
 
 Davacı vekili; davalının, davacı şirkete ait öğrenci yurdunda 23.12.2014 başlangıç tarihli ve 15 yıl süreli kira sözleşmesi gereğince kiracı olarak bulunmakta olduğunu, davalının kiralananın anahtarlarını ... Noterliğinin ... numaralı evrakıyla emanet bıraktığını bildirmek suretiyle kiralananı vaktinden evvel tahliye ettiğini, anahtarın notere teslimine kadar doğan kira bedellerinin sözleşmenin 5. maddesi uyarınca yapılan artışlar dâhil olmak üzere tahsili amacıyla icra takibi başlatıldığını, davalının icra takibine haksız olarak itiraz etmesi nedeniyle takibin durdurulduğunu ileri sürerek; davalının itirazının iptali ile takibin devamına karar verilmesini ve davacı lehine icra inkâr tazminatına hükmedilmesini talep etmiştir.
 
@@ -164,6 +182,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175496500)
+
 Davacı vekili; davalının, davacıya ait taşınmazı 01.05.2017 başlangıç tarihli kira sözleşmesi ile kiraladığını, kira bedelinin Türk Parası Kıymetini Koruma Hakkında 32 sayılı Karara İlişkin Tebliğ'in yürürlüğe girdiği tarihe kadar aylık 9.000 USD sonrasında ise 40.580,00 TL olduğunu, davalının 2018 yılı Mart-Eylül arası döneme ilişkin kira bedelleri ile 2015 yılı Temmuz ayı ve 2013 yılı Ağustos ayı kira bedellerini ödemediğini, ödenmeyen kira alacağının tahsili ve tahliye istemiyle başlatılan icra takibine davalının haksız olarak itiraz ettiğini, alacağın 53.210 USD olduğunu, davalının yükümlülüklerine yerine getirmediğini ve takibe itirazında kötü niyetli olduğunu ileri sürerek; takibe vaki itirazın iptali ile davalının kiralanandan temerrüt nedeniyle tahliyesine karar verilmesini talep etmiştir.
 
 …
@@ -179,6 +199,8 @@ Davalı vekili; usulüne uygun ihtarname bulunmadığını, talep edilen tutarı
 Davacı vekilinin temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2025/3904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174740100)
 
 Davacı vekili; taraflar arasında, çeşitli ebatlarda ve sayılarda reklam amaçlı kullanılan kent mobilyalarının kiralanmasına ilişkin 09.01.2013 tarihli ve 10 yıl süreli kira sözleşmesi düzenlendiğini, davalının 2020 yılının ocak ayından itibaren kira bedellerini ödemediğini, kira alacağının tahsili için başlatılan icra takibine haksız olarak itiraz ettiğini ileri sürerek; takibe vaki itirazın iptaline, takibin kaldığı yerden devamına, davalının kira sözleşmesine konu kent mobilyalarından tahliyesine karar verilmesini talep etmiştir.
 
@@ -196,6 +218,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2025/3205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158814600)
+
 Davacı vekili; davacının, davalıya ait taşınmazda 15.02.2019 tarihli kira sözleşmesi uyarınca kiracı olduğunu, davalının 14.02.2024 tarihinde İstanbul Tahkim Merkezine yaptığı başvuru ile 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı Kanun) 344. maddesi uyarınca 34.087,50 TL + KDV olarak ödenmekte olan aylık kira bedelinin, 15.02.2024 tarihi itibariyle aylık 150.000,00 TL + KDV olacak şekilde arttırılmasını talep ettiğini, tahkim dosyasında yargılama sonucunda 29.07.2024 tarihli karar ile kiralananın aylık kira bedelinin 15.02.2024 tarihi itibariyle 110.700,00 TL + KDV olarak tespitine karar verildiğini, hakem kararına konu uyuşmazlığın tahkime elverişli olmadığını, tarafların dava konusu üzerinde serbestçe tasarruf edemeyeceklerini, kira bedelinin hakkaniyete uygun belirlenmediğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediğini, kararın kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -211,6 +235,8 @@ Davalı vekili, davaya cevap vermemiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159458900)
 
 Davacı vekili; davalı kiraya veren tarafından müvekkili olan kiracı aleyhine 15.03.2007 tarihinde kira ilişkisinden kaynaklı icra takibi başlatıldığını, ana para, yasal faiz oranına göre hesaplanan faiz miktarının kabul edildiğini, ancak takip talebinde işlemiş faiz oranına itiraz edildiği halde davalı tarafça faize yönelik itirazın iptali davası açılmadığını, takipsizlik nedeniyle 15.03.2008 tarihinde dosyanın işlemden kaldırıldığını, 2014 yılında yönetimin değişmesi, yeni projelerin yapılması ve reklam amaçlı duyurular sonrasında davacı Kooperatifin yeniden aktif hale gelmesiyle davalı tarafça icra dosyasından haciz talep edilmesi üzerine faiz oranı ve miktarına ilişkin ihtilaf giderilmeden ve yenileme talebi de olmaksızın banka hesaplarına haciz konulduğunu, haksız haczin kaldırılması amacıyla davalı taraf ile görüşülerek dosya borcu ve masraflarına karşılık 1.614.430,46 TL'nin 08.02.2017 tarihinde haciz baskısı altında ödendiğini, ödeme sonrasında haksız haciz işlemi nedeniyle memurun işleminin şikayet edilmesi üzerine işlemin iptaline karar verildiğini, dosyadaki raporda ana para ve faiz toplamı 613.868,00 TL olarak, ana para olan 435.964,00 TL 'ye de %9 oranında yasal faiz
 işletilerek 389.097,87 TL hesaplama yapıldığını, buna göre ödeme nedeniyle davalının sebepsiz zenginleştiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, 400.000,00 TL'nin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 21.09.2021 tarihli dilekçeyle, dava değerini 723.639,03 TL'ye artırmıştır.
@@ -229,6 +255,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152230000)
+
 Davacılar vekili; müvekkili ...'in, davalı ...'un yetkilisi olduğu diğer davalı ... İnşaat ile 15.05.2018 ve 28.08.2018 tarihlerinde satış sözleşmesi yaptığını, yapılan sözleşmeler gereğince dairelerin teslim tarihinin kararlaştırıldığını, zamanında teslim edilmemesi halinde teslim edilmeyen daire başına 1.500,00 TL kira bedeli ve her bir daire için 500.000,00 TL cezai şart ödeneceğinin kararlaştırıldığını, müvekkili ...'in almış olduğu dairelerin birini diğer müvekkil ...'a usulüne uygun bir şekilde devrettiğini, davalı tarafların sözleşmelere uygun davranması müvekkilleri tarafından resmi yollarla talep edildiği ve sonuç alınamaması nedeniyle İzmir 26.
 
 …
@@ -244,6 +272,8 @@ Uyuşmazlık, taşınmaz satış sözleşmesi uyarınca geç teslim nedeniyle ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158101000)
 
 Davacı vekili; davacıya ait 20 ve 2 parsel sayılı taşınmazların sözleşme ile belirlenen kısımlarının 20.02.2013 tarihli sözleşme ile 15.03.2013-30.09.2013 tarihleri arasında, toplam 2.000.000 USD bedelle davalıya kiraya verildiğini; davalının sözleşme gereğince ödemesi gereken 500.000 USD tutarındaki kira borcunu 07.03.2013 tarihinde ödediğini, ancak ödemesi gereken 1.500.000 USD tutarındaki kira borcunu ödememesi üzerine davalı aleyhine icra takibi başlatıldığını, davalının takibe haksız itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına ve davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

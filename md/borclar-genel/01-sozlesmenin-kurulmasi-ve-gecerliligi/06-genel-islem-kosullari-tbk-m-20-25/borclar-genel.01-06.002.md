@@ -40,10 +40,14 @@ Yanlar arasındaki ticari kredi sözleşmesi 2009 yılında imzalanmıştır. Ge
 
 ## İstanbul BAM 43. HD 2026/1621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227379600)
+
 6098 sayılı TBK'nın 20 vd. maddelerinde düzenlenen genel işlem koşullarına ilişkin hükümler tacirler hakkında da geçerli olmakla birlikte, genel işlem koşullarının TTK'nın 18/2. Maddesinde düzenlenen her tacirin, ticaretine ait bütün faaliyetlerinde basiretli bir iş adamı gibi hareket etme yükümlülüğü ile birlikte değerlendirilmesi gerekir. ... belgesinde bulunan taşıyanın hüküm ve koşullarına ilişkin düzenlemeler ticari hayatta yaygın olarak kullanıldığından, deniz yoluyla ithalat işiyle uğraşan gönderilen/alıcının taşıyanın "taşıma şart ve koşullarını" basiretli bir iş adamı gibi davranarak incelemiş olması gerekir. Yukarıda açıklandığı gibi genel işlem koşulları ileride çok sayıdaki benzer sözleşmede kullanmak amacıyla, önceden hazırlanmış sözleşme hükümleri olup, bu özellikleri itibariyle bu sözleşmeler genellikle ilgili firmalar tarafından internet sitelerinde paylaşılmaktadır. Aksi yönde bir iddia ve ispat dosya kapsamında mevcut değildir.
 Taşıyıcı tarafından taşıma şart ve koşullarının içeriğinin öğrenilmesine imkân sağlanmadığı kabul edilemeyeceğinden ve taşımanın bu şart ve koşullar altında davalıya yaptırılması nedeniyle bu şart ve koşullar tahtında taşıma da tamamlandığına göre genel işlem koşullarının geçersiz olduğunun kabul edilmesi mümkün değildir.
 
 ## İstanbul BAM 43. HD 2026/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219826300)
 
 6098 sayılı TBK'nın 20 vd. maddelerinde düzenlenen genel işlem koşullarına ilişkin hükümler tacirler hakkında da geçerli olmakla birlikte, genel işlem koşullarının TTK'nın 18/2. Maddesinde düzenlenen her tacirin, ticaretine ait bütün faaliyetlerinde basiretli bir iş adamı gibi hareket etme yükümlülüğü ile birlikte değerlendirilmesi gerekir. Konişmentonun arka sayfasında bulunan taşıyanın hüküm ve koşullarına ilişkin düzenlemeler ticari hayatta yaygın olarak kullanıldığından, deniz yoluyla ithalat işiyle uğraşan gönderilen/alıcının taşıyanın "taşıma şart ve koşullarını" basiretli bir iş adamı gibi davranarak incelemiş olması gerekir. Yukarıda açıklandığı gibi genel işlem koşulları ileride çok sayıdaki benzer sözleşmede kullanmak amacıyla, önceden hazırlanmış sözleşme hükümleri olup, bu özellikleri itibariyle bu sözleşmeler genellikle ilgili firmalar tarafından internet sitelerinde paylaşılmaktadır.
 
@@ -54,9 +58,13 @@ Hukuk Dairesinin 17/01/2017 tarih ve 2016/981 Esas ve 2017/293 Karar) 6098 Sayı
 
 ## İstanbul BAM 43. HD 2026/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211698900)
+
 Son olarak TBK'nın 25. maddesi(içerik denetimi)’ne göre, dürüstlük kuralına aykırı olacak bir biçimde, genel işlem koşullarına sözleşme muhatabının aleyhine ve onun durumunu ağırlaştırıcı hükümler konulamaz. Bu denetim yapılırken, somut olayın koşulları ve tarafların somut olaydaki sıfatlarını da dikkate alınarak hangi hükümlerin dürüstlük kuralına aykırılık teşkil edecek bir biçimde sözleşmenin muhatabının durumunu ağırlaştıracağı değerlendirilmelidir. Bu kapsamda bankanın tek taraflı fesih/hesabı kat etme hakkını kullanmasının dürüstlük kuralına aykırılık teşkil etmemesi gerekir. Esasen bankaların kredi sözleşmelerinde tek yanlı fesih/hesabı kat etme hakkını saklı tutmasının sebebi kredinin geri dönmesini temin etmektir. Bu bağlamda, ister teminatlı isterse de teminatsız olsun kredi alanın kullanmış olduğu kredinin geri ödenmesinin riske girmesi halinde bankanın sözleşme ile kendisine tanınan hesabı kat etme veya fesih hakkını kullanabilmesi gerekir. Bankaya tek taraflı fesih yetkisi veren sözleşme maddeleriyle ilgili olarak Yargıtay 11. HD'nin 21.11.2022 Tarih ve 2021/4499 E. - 2022/8102 K. Sayılı kararında da benzer hususlar ifade edilmiştir.
 
 ## Adana BAM 22. HD 2026/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1229952700)
 
 Genel işlem koşulları, bir sözleşme yapılırken düzenleyenin, ileride çok sayıdaki benzer sözleşmede kullanmak amacıyla, önceden, tek başına hazırlayarak karşı tarafa sunduğu sözleşme hükümleridir. Buna göre bir sözleşmede genel işlem koşulları bulunması bu düzenlemeleri geçersiz kılmaz. Ancak sözleşme kapsamındaki karşı tarafın menfaatine aykırı genel işlem koşullarının geçerli olması, sözleşmenin yapılması sırasında düzenleyenin karşı tarafa, bu koşulların varlığı hakkında açıkça bilgi verip, bunların içeriğini öğrenme imkânı sağlamasına ve karşı tarafın da bu koşulları kabul etmesine bağlıdır. Sözleşmenin niteliğine ve işin özelliğine yabancı olan genel işlem koşulları da yazılmamış sayılır.
 
@@ -68,8 +76,6 @@ Genel işlem koşulları, bir sözleşme yapılırken düzenleyenin, ileride ço
 Hukuk Dairesi 08.05.2019 tarih 2018/426 E, 2019/3029 K sayılı kararında sözleşmedeki erken ifa hali her iki tarafın menfaatlerini korumaya yönelik bir düzenleme olduğundan genel işlem şartı olarak kabul edilmesi mümkün olmadığı, sözleşmede bir oran belirlenmiş ise bu oranın uygulanması gerektiği belirtilmiştir. Böylelikle Yargıtay 19. Hukuk Dairesi'nin 6098 sayılı TBK'dan sonra düzenlenen sözleşmelerde aynı yasanın 19, 20 maddeleri uyarınca genel işlem koşullarına yönelik denetim yapılmaması, sözleşmedeki oranın uygulanması görüşünde olduğu anlaşılmaktadır.
 
 ## Ankara BAM 31. HD 2022/324 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747690000)
 
 6098 sayılı TBK 'nun 20 maddesinde "Genel işlem koşulları, bir sözleşme yapılırken düzenleyenin, ileride çok sayıdaki benzer sözleşmede kullanmak amacıyla, önceden, tek başına hazırlayarak karşı tarafa sunduğu sözleşme hükümleridir. Bu koşulların, sözleşme metninde veya ekinde yer alması, kapsamı, yazı türü ve şekli, nitelendirmede önem taşımaz. Aynı amaçla düzenlenen sözleşmelerin metinlerinin özdeş olmaması, bu sözleşmelerin içerdiği hükümlerin, genel işlem koşulu sayılmasını engellemez. Genel işlem koşulları içeren sözleşmeye veya ayrı bir sözleşmeye konulan bu koşulların her birinin tartışılarak kabul edildiğine ilişkin kayıtlar, tek başına, onları genel işlem koşulu olmaktan çıkarmaz. Genel işlem koşullarıyla ilgili hükümler, sundukları hizmetleri kanun veya yetkili makamlar tarafından verilen izinle yürütmekte olan kişi ve kuruluşların hazırladıkları sözleşmelere de, niteliklerine bakılmaksızın uygulanır. " şeklinde genel işlem koşulları düzenlenmiştir. TBK'nın 20 ve devamı maddelerinde genel işlem koşulları ile ilgili olarak haksız şartın yazılmamış sayılmasına, yorum ve içerik denetimine ilişkin hükümlere yer verilmiştir.
 Haksız şart ile ilgili olan TBK'nın 21. maddesi "Karşı tarafın menfaatine aykırı genel işlem koşullarının sözleşmenin kapsamına girmesi, sözleşmenin yapılması sırasında düzenleyenin karşı tarafa, bu koşulların varlığı hakkında açıkça bilgi verip, bunların içeriğini öğrenme imkanı sağlamasına ve karşı tarafın da bu koşulları kabul etmesine bağlıdır. Aksi takdirde, genel işlem koşulları yazılmamış sayılır". hükmünü havidir. Yorum denetimine ilişkin olan aynı Kanun'un 23. maddesinde ise "Genel işlem koşullarında yer alan bir hüküm, açık ve anlaşılır değilse veya birden çok anlama geliyorsa, düzenleyenin aleyhine ve karşı tarafın lehine yorumlanır" düzenlemesine yer verilmiştir. Aynı doğrultuda içerik denetimini düzenleyen 25. madde de "Genel işlem koşullarına, dürüstlük kurallarına aykırı olarak, karşı tarafın aleyhine veya onun durumunu ağırlaştırıcı nitelikte hükümler konulamaz" şeklindedir.

@@ -22,11 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104858100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda, davanın reddine karar verilmiştir.
 
 …
 
-Davacı vekili dava dilekçesinde; 24.06.2009 tarihinde meydana gelen trafik kazasında davalı ... tarafından Zorunlu Mali Sorumluluk Sigorta poliçesi düzenlenen aracın yaya konumundaki ...a çarpması neticesinde davacının eşi olan ...ın vefat ettiğini, bu kazanın meydana gelmesinde araç sürücüsü Rıfat Özdemir'in kusurlu olduğunun kaza yeri terk bildirim tutanağı, ilgili ceza dosyası ve tanık beyanları ile sabit olduğunu, müteveffanın bu kazanın meydana gelmesinde hiçbir kusurunun olmadığını, davacıların müteveffanın desteğinden mahrum kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL destekten yoksun kalma tazminatının 24.06.2009 kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesini talep etmiş; 13.03.2015 tarihli ıslah dilekçesiyle talebini 52.709,80 TL'ye artırmıştır.
+Davacı vekili dava dilekçesinde; 24.06.2009 tarihinde meydana gelen trafik kazasında davalı ... tarafından Zorunlu Mali Sorumluluk Sigorta poliçesi düzenlenen aracın yaya konumundaki ...a çarpması neticesinde davacının eşi olan ...ın vefat ettiğini, bu kazanın meydana gelmesinde araç sürücüsü ...'in kusurlu olduğunun kaza yeri terk bildirim tutanağı, ilgili ceza dosyası ve tanık beyanları ile sabit olduğunu, müteveffanın bu kazanın meydana gelmesinde hiçbir kusurunun olmadığını, davacıların müteveffanın desteğinden mahrum kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL destekten yoksun kalma tazminatının 24.06.2009 kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesini talep etmiş; 13.03.2015 tarihli ıslah dilekçesiyle talebini 52.709,80 TL'ye artırmıştır.
 
 …
 
@@ -42,6 +44,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile bozmaya uyularak A
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazının kabulü ile mahkeme kararının hüküm fıkrasının 4. bendinde yer alan "7.652,27 TL" ibaresi çıkartılarak yerine "5.100,00 TL." ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 4. HD 2023/11904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118121100)
 
 Davacı vekili; davacı adına kayıtlı, davalı ... şirketi tarafından genişletilmiş kasko sigorta poliçesi ile sigortalanan aracın 25.12.2016 tarihinde meydana gelen kazada hasarlandığını, aracın yetkili servise götürüldüğünü, 2 ay boyunca işlemsiz beklediğini, kaza sonrasında davalı ... şirketine müracaatlarda bulunulduğunu, hasar dosyasının açıldığını, ancak davacıya herhangi bir ödeme yapılmadığını, davacının aracında meydana gelen hasarın tespiti için Adana 5.
 
@@ -66,6 +70,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adl
 
 ## Yargıtay 4. HD 2023/9453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049408400)
+
 Davalı vekili cevap dilekçesinde; davacıların iddiaları bir an için kabul edilse dahi davacıların hayat sigortası poliçesinde lehtar dain-i mürtehin kaydıyla ING Bank A.Ş. Kayseri Şubesi'nin gösterildiğini, mürtehin kaydının rehinli alacak anlamına geldiğini, hak sahibine mal üzerinde doğacak tüm hak ve menfaatlerde öncelikle hak sahibi olmayı sağladığını hayat sigortası poliçesinde de dain-i mürtehin kaydı ile ING Bank A.Ş.
 
 …
@@ -80,6 +86,8 @@ Taraf vekillerinin tüm temyiz itirazlarının reddi ile temyiz olunan mahkeme k
 
 ## Yargıtay 4. HD 2023/7607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940832100)
+
 O halde, hasarın teminat dışı kalabilmesi için sürücünün sadece alkollü olması yetmeyip kazanın münhasıran alkolün etkisinde oluşması gerekmektedir. Üstelik, böyle bir durumda hasarın teminat dışı kaldığının ispat yükü ... Ticaret Kanunu'nun 1281. maddesi hükmü gereğince sigortacıya düşmektedir.
 
 …
@@ -87,6 +95,8 @@ O halde, hasarın teminat dışı kalabilmesi için sürücünün sadece alkoll�
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960843400)
 
 Davacılar; davacı ...’ın davalı şirketin işletmekte olduğu hastanede fıtık ameliyatı olduğunu, ancak yapılan hatalı tıbbi uygulama sonucunda sol ayağında düşük ayak durumu oluştuğunu, tedaviden önce bilgi verilmediğini ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ...’ın ... gücü kaybı için 1.000,00 TL maddi tazminat ve 50.000,00 TL manevi tazminat, davacılar ... ve ... için 25.000,00'er TL manevi tazminat olmak üzere toplam 100.000,00 TL manevi tazminat ile HMK’nın 107 nci maddesine göre belirlenecek maddi tazminatın dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemişlerdir.
 
@@ -103,6 +113,8 @@ Ne var ki; ortaya çıkan hasarın komplikasyon olması aydınlatma yükümlül�
 Davacıların diğer temyiz itirazının kabulü ile; temyiz olunan Mahkeme kararının hüküm fıkrasının 3/b nolu maddesinin hükümden çıkartılmasına, yerine “ Davacılar kendilerine bir vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT hükümleri uyarınca hesaplanan davacı ... için 9.200,00 TL., davacı ... için 9.200,00 TL., davacı ... için 9.200,00 TL., vekalet ücretinin davalıdan alınarak ayrı ayrı davacılara verilmesine," rakam ve ifadelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963537500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -124,6 +136,8 @@ Bozmaya uyan İlk Derece Mahkemesince yukarıda tarih ve sayısı belirtilen kar
 
 ## Yargıtay 6. HD 2023/1266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906161800)
+
 Davacı vekili dava dilekçesinde özetle; davacının 2012 yılında geçirdiği bir operasyonla silikon taktırmak suretiyle göğüslerini büyüttüğünü ancak sonuçlarından rahatsız olunca göğsündeki silikonların çıkarılması için davalı hekim ile anlaştığını, davalı tarafından müvekkilinin silikonlarının çıkarılması işleminin yapılmadığını, eskileri çıkarılıp yerine yenileri konularak neredeyse eskisi kadar büyük bîr hale getirildiğini, ameliyatın yanlış planlanması nedeniyle göğüs uçlarının genişleyerek pembe renge dönüştüğü ve etrafında çıkık kocaman bir iz kaldığını, davalının hatası nedeniyle 28.04.2014 tarihinde yeniden ameliyat olmak zorunda kaldığını, davalının tedavinin başlangıcında müvekkilini aydınlatma yükümlülüğünü yerine getirmediğini, son olarak davacının yurt dışında bir kliniğe başvurarak silikonlarının çıkartıldığını, davalı hekimin taahhüt ettiği neticeyi gerçekleştiremediğini belirterek; davalı tarafından uygulanan hatalı ameliyatlar nedeni ile müvekkilinin uğradığı maddi zararlardan 35.000,00 TL ile yaşadığı üzüntü ve ruhsal çöküntü nedeni ile 250.000 TL manevi tazminatın 11/11/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep
 etmiştir.
 
@@ -140,6 +154,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/9331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854488900)
 
 Davacılar; davacı ...'nun davalı şirkete ait hastanede 03.06.2017 tarihinde doğum yaptığını, doğum gerçekleştikten sonra davalı hastane çalışanlarınca davacılara sağlıklı bir erkek bebeğin dünyaya geldiğinin söylendiğini, bunun üzerine 05.06.2017 tarihinde diğer davacı ...’nun doğum belgesine dayalı olarak bebeğe Miraç ismini verip nüfusa tescilini sağladığını, doğumdan sonraki dördüncü gün ise davacı ...’nun bebeğini emzirmek için yeni doğan bakım ünitesine gittiğinde bebeğin erkek değil kız olduğunu gördüğünü, bebeğin tekrar yoğun bakım servisine yatırıldığını, olayla ilgili Cumhuriyet Başsavcılığına başvurulduğunu, savcılık nezdinde soruşturma ve DNA incelemesi devam ederken davalı hastane tarafından bebeğin emzirilmesine müsaade edilmediğini, on beş gün boyunca bebeğin hastanede kaldığını, sonrasında DNA incelemesi tamamlanana kadar bebeğin çocuk yuvasına götürüldüğünü, davalının gerekli dikkat ve özeni göstermediğini, doğum sonrasında çocuğun uzman çocuk doktoru tarafından muayene edilmediğini, ayrıca doktor tarafından doldurulması gereken formların ebe tarafından doldurulduğu ve doktor tarafından çocuğun cinsiyetine bakılmaksızın imza atıldığını, davalının aydınlatma
 yükümlülüğüne de riayet etmediğini, davacı ...’nun olayla ilgili işlemleri yerine getirirken işe gidememesi sebebiyle işten çıkarıldığını, bu sebeple maddi zararlarının da bulunduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000 TL maddi tazminat ile her bir davacı için 300.000’er TL manevi tazminatın suç duyurusuda bulunulduğu tarih olan 08.06.2017 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini istemişlerdir.
@@ -159,6 +175,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara 
 
 ## Yargıtay 3. HD 2022/8510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838544500)
+
 Davacı; açık femur kırığı tanısı ile davalıya ait hastaneye başvurduğunu, diğer davalı doktor tarafından uygulanan yanlış tedavi ve operasyonlar sonucu dizinde donma ve ayak bileğinde kitlenmeler geliştiğini, yapılan operasyonlar neticesinde opere edilen bölgenin enfeksiyon kapması sonucu kemik dokularının zarar gördüğünü, başka hastanede yapılan operasyonlarla bazı kemiklerinin alındığını, böylece bir bacağında kısalık meydana geldiğini, bu sebeple maddi ve manevi zarar gördüğünü ileri sürerek, 175.000 USD maddi ve 25.000 USD manevi tazminatın davalılara gönderdiği ihtarnamenin tebliğ tarihi olan 31.12.2012 tarihinden itibaren işleyecek en yüksek avans faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar; Libya uyruklu davacının ülkesinde yaşanan iç savaş esnasında ateşli silah ile ağır surette yaralandığı, ciddi bir takım damar, kas, sinir ve doku yaralanmaları ile birlikte açık ve parçalı kemik kırıkları oluşturan yaralanma neticesinde acil tedavi altına alındığı, hastaneye 13.12.2011 tarihinde tedavi amacıyla yatırıldığını, davacıya toplam on sekiz adet ameliyat yapıldığını ve dört aylık tedavi sürecinin ardından taburcu edildiğini, davacıya gereken tüm tıbbi müdahalelerin yapıldığını, olayla ilgili kusurlarının olmadığını savunarak, davanın reddini dilemişlerdir.
@@ -175,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara 
 
 ## Yargıtay 11. HD 2022/7708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842877000)
+
 Davacı vekili; müvekkilinin 16.07.2014 tarihinde voleybol oynarken sakatlandığını, 24.07.2014 tarihinde 300708213 numaralı ve 31.07.2013-31.07.2014 vadeli sigorta poliçesi ile davalı tarafından Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası ile sorumluluğu teminat altına alınan Opr. Dr. .... tarafından ameliyat edildiğini, ancak hatalı ameliyat ve uygulamalar sonucunda maluliyete uğradığını, zararının poliçe kapsamında karşılanması gerektiğini ileri sürerek, fazlaya ilişkin hallarını saklı tutarak, olay tarihinden itibaren şimdilik 5.001.-TL tazminatın yasal faizi ile birlikte ödenmesini istemiş; sonrasında ıslah ile talebini 170.626,59 TL’ye yükseltmiştir.
 
 Davalı, herhangi bir cevap vermemiştir.
@@ -188,6 +208,8 @@ Davalı, herhangi bir cevap vermemiştir.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulü ile Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti’nin 20.11.2020 tarihli ve KIT/2020-375 sayılı kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/6974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783287900)
 
 Davacı vekili; 22/09/2018 tarihinde davalı ... nezdinde Genişletilmiş Maksimum kasko poliçesi ile sigortalı olan aracın bariyerlere çarpmasına bağlı gerçekleşen tek taraflı trafik kazasında müvekkilinin yaralandığını ve malul kaldığını iddia ederek, fazlaya ilişkin haklarını saklı tutarak 5000 TL hasar bedelinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -203,6 +225,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 4. HD 2022/5275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798623200)
+
 Davacı vekili, 29/10/2017 tarihinde meydana gelen trafik kazasına müvekkilinin aracının da karıştığını ve aracın hasar gördüğünü ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 40 bin TL hasar bedeli talep etmiş ve ıslahla talebini 118.072 TL ye yükseltmiştir.
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
@@ -216,6 +240,8 @@ Somut olaya bakıldığında; Uyuşmazlık Hakem Heyeti ve İtiraz Hakem Heyeti 
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/3610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786561000)
 
 Davacı vekili Sigorta Tahkim Komisyonu başvurusunda, 27/12/2018 tarihinde, davacıya ait olup davalıca kasko sigorta poliçesi ile sigortalı olan aracın direğe çarpmak suretiyle meydana gelen tek taraflı trafik kazası sonucu hasarlandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL hasar bedelini olay tarihinden itibaren yasal faiz ile beraber davalı sigortadan tahsilini talep etmiş; ıslahla talebini 75.000,00 TL'ye yükseltmiştir.
 
@@ -235,6 +261,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2021/11321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719596400)
+
 Davacı, bel fıtığı rahatsızlığı nedeniyle 22/10/2015 tarihinde davalı doktor tarafından ameliyata alındığını, kendine gelir gelmez yatağında çırpınmaya başladığını, tomografisinin çekilmesi sonucunda yanlışlıkla ana damarının kesildiğini öğrendiğini, daha sonra Adana Başkent Hastanesi'ne sevk edilerek ameliyata alındığını belirterek fazlaya ilişkin hakları saklı kalarak kalıcı maluliyet kaynaklı maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi nedeniyle bakıcı yardımcı gideri maddi zararının tespit ve tazmininin hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -249,6 +277,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2021/10553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716075200)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 …
@@ -260,6 +290,8 @@ Bu durumda;aydınlatılmış onamda, ispat külfetinin hekim ya da hastanede old
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nin 373. maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2021/9556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728480600)
 
 Davacı vekili, müvekkiline ait ve davalıya kasko sigortalı aracın 10/11/2019 tarihinde tek taraflı kaza yapması sonucu hasar gördüğünü beyan ederek fazlaya ilişkin hakları saklı kalmak kaydıyla 100 TL hasar bedeli ile 400 TL çekici ücretinin temerrüt tarihinden işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesiyle talebini 50.000,00 TL'ye yükseltmiştir.
 

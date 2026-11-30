@@ -181,7 +181,7 @@ Asıl dava, yolsuz tescil nedeniyle araç satış sözleşmesinin iptali istemin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/323291200)
 
-Hükme esas alınan 27/07/2012 başlangıç tarihli kira sözleşmesinde, kiraya veren davalı olup sözleşmesinin ön sayfasında kiracı olarak, ...İş Makineleri İnş. Tur. San. Ltd. Şti. gösterilmiş, son sayfada ise "Yiğit İş Makineleri Serdar Yiğit" kiracı sıfatı ile sözleşmeyi
+Hükme esas alınan 27/07/2012 başlangıç tarihli kira sözleşmesinde, kiraya veren davalı olup sözleşmesinin ön sayfasında kiracı olarak, ...İş Makineleri İnş. Tur. San. Ltd. Şti. gösterilmiş, son sayfada ise "Yiğit İş Makineleri ..." kiracı sıfatı ile sözleşmeyi
 
 imzalamıştır. Davacı, kira sözleşmesinin tarafı değildir. Dava konusunu faturaların, kiralanan iş makinesinin arızalanması nedeniyle tamir masraflarına ilişkin olduğu iddia edildiğine göre davacının, kira sözleşmesinde kiracı sıfatı bulunmadığından davanın aktif husumet yokluğu nedeniyle reddine karar verilmesi gerekirken davanın esası hakkında hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 

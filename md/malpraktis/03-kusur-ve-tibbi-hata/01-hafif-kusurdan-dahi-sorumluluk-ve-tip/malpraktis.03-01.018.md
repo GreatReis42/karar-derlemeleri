@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187933700)
+
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.1.
 
 …
@@ -41,6 +43,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca 
 
 ## İstanbul BAM 43. HD 2025/1410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182904900)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ".. davalı ...'nın sigortalısı dava dışı hekimin aydınlatma yükümlülüğünü yaptığını isbat edememekle davacı down sendromlu küçüğün down sendromlu olarak %100 oranında malul olarak dünyaya geldiği, aydınlatma yükümlülüğünün yapıldığının davalı tarafça isbat edilmesi gerektiği ancak dosya kapsamında bu hususun isbat edilemediği mahkememizce anlaşılmış ve ATK raporuyla maluliyet oranı daha fazla hesap edildiğinden her halükarda poliçe limiti aşılacağından usul ekonomisi ilkesi çerçevesinde yeniden aktüer raporu alınmamış ve maddi tazminat taleplerinin davalı ... yönünden tümden kabulüne karar verilmiş, her ne kadar davacı yan tazminat taleplerine dava tarihinden itibaren avans faizi yürütülmesini talep etmiş ise de davacıların tacir olmadığı, davalı ... şirketinin sigortalısının da doktor olup tacir vasfında olmadığı, davalı ... şirketlerinin tacir olmasının ise işin vasfını ticari kılmayacağı dolayısıyla avans faizi talebinin yerinde olmadığı sonucuna varılarak hükmedilen tutarlara yasal faiz uygulanmasına karar verilmiş, davalı ...
 
 …
@@ -60,8 +64,10 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 43. HD 2025/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152275500)
+
 Somut olayda, bilirkişi heyeti 15/04/2020 tarihli 2. Ek raporunda, küçüğe Down sendrom teşhisi konulduğunun anlaşıldığı, tarama testlerinin Sağlık Bakanlığı tarafından uygulanması zorunlu bir tetkik olarak bildirilmediği, bu testin yapılması durumunda doğacak bebekte Down Sendromu vardır veya yoktur şeklinde kesin bir sonuca gitmenin mümkün olmadığı, dosyaya ekli Akhisar Mustafa Kirazoğlu Devlet Hastanesi'nin 16/08/2013 tarihli kadın hastalıkları ve doğum polikliniği epikrizinde "Sonuç:18 hafta, kalp atımları mevcut, hastaya 3'lü tarama testi önerildi. Yaptırmak istemedi.” kayıtlı olduğu, anne ...tan 3'lü test tetkikinin istendiği ancak yaptırmak istemediği anlaşılmakla; ilgili gebelik takibindeki uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu kanaati bildirilmiştir. Yukarıda anılan HGK kararında da açıklandığı gibi gebelik takibi yapan hekim tarafından gerekli tarama testlerinin önerilmesi, tarama testleri hakkında hastanın aydınlatılması gereklidir. Kadın hastalıkları ve doğum polikliniği epikrizinde "Sonuç:18 hafta, kalp atımları mevcut, hastaya 3'lü tarama testi önerildi.
-Yaptırmak istemedi.” şeklinde bir kayıt var ise de, epikriz hekim tarafından hastaya ilişkin ve sürece dair hastalık, teşhis, tedavi gibi bilgilere dair hazırlanan bir belge olup, aydınlatmaya ilişkin bir belge niteliğinde olmaması nedeniyle söz konusu epikriz tek başına davalı anne Şenay Iğırcık'a bahsi geçen üçlü tarama testinin önerildiği ve davalının bu testi yaptırmak istemediğini ispata elverişli değildir.Hekimin sorumluluğunun tıp biliminin genel kabul görmüş ilke ve kurallarına göre belirlenmesi gereklidir. Sağlık Bakanlığı tarafından yayınlanan gebelik takibine ilişkin rehber, hastaya sunulan hizmetlerin genel çerçevesini oluşturmak üzere düzenlenmiş olup, bağlayıcı değildir.2827 sayılı Nüfus Planlaması Hakkında Kanun'un “Gebeliğin sona erdirilmesi” başlıklı 5. maddesi; “Gebeliğin onuncu haftası doluncaya kadar annenin sağlığı açısından tıbbi sakınca olmadığı takdirde istek üzerine rahim tahliye edilir.
+Yaptırmak istemedi.” şeklinde bir kayıt var ise de, epikriz hekim tarafından hastaya ilişkin ve sürece dair hastalık, teşhis, tedavi gibi bilgilere dair hazırlanan bir belge olup, aydınlatmaya ilişkin bir belge niteliğinde olmaması nedeniyle söz konusu epikriz tek başına davalı anne ...'a bahsi geçen üçlü tarama testinin önerildiği ve davalının bu testi yaptırmak istemediğini ispata elverişli değildir.Hekimin sorumluluğunun tıp biliminin genel kabul görmüş ilke ve kurallarına göre belirlenmesi gereklidir. Sağlık Bakanlığı tarafından yayınlanan gebelik takibine ilişkin rehber, hastaya sunulan hizmetlerin genel çerçevesini oluşturmak üzere düzenlenmiş olup, bağlayıcı değildir.2827 sayılı Nüfus Planlaması Hakkında Kanun'un “Gebeliğin sona erdirilmesi” başlıklı 5. maddesi; “Gebeliğin onuncu haftası doluncaya kadar annenin sağlığı açısından tıbbi sakınca olmadığı takdirde istek üzerine rahim tahliye edilir.
 
 Gebelik süresi, on haftadan fazla ise rahim ancak gebelik, annenin hayatını tehdit ettiği veya edeceği veya doğacak çocuk ile onu takip edecek nesiller için ağır maluliyete neden olacağı hallerde doğum ve kadın hastalıkları uzmanı ve ilgili daldan bir uzmanın objektif bulgulara dayanan gerekçeli raporları ile tahliye edilir” hükmünü haizdir. Yine Rahim Tahliyesi ve Sterilizasyon Hizmetlerinin Yürütülmesi ve Denetlenmesine İlişkin Tüzük’ün “On Haftayı Geçen Gebelikte Rahim Tahliyesi” başlıklı 5. maddesi; “Gebelik süresi on haftayı geçen kadınlarda, rahim tahliyesi yapılamaz. Bu durumdaki kadınlarda, ancak, Tüzük'e ekli (2) sayılı listede sayılan hastalıklardan birinin bulunması halinde ve kadın hastalıkları ve doğum uzmanı tarafından rahim tahliyesi yapılabilir. Hastalığın, kadın hastalıkları ve doğum uzmanıyla bu hastalığın ilişkin olduğu uzmanlık dalından bir hekimin birlikte hazırlayacakları, kesin klinik ve laboratuvar bulgulara dayanan, gerekçeli raporlarla saptanması zorunludur” şeklindedir. Anılan Tüzük’e ekli (2) sayılı listede “Down Sendromu”nun da bu kapsamda sayıldığı görülmektedir.
 Dolayısıyla down sendromu tespit edildikten sonra, bir kurul tarafından düzenlenecek rapor neticesinde, on haftadan sonra da gebelik sonlandırılabilmektedir. 2827 sayılı Kanunun 5/2. Maddesine göre yapılacak rahim tahliyesinde Kanunu 6. Maddesine göre gebe kadının iznine bağlıdır.
@@ -72,6 +78,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin isti
 
 ## İstanbul BAM 45. HD 2024/960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049758900)
+
 Dava, tıbbı kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -80,7 +88,7 @@ Hastalığın, kadın hastalıkları ve doğum uzmanıyla bu hastalığın iliş
 Sayılı kararında " Mahkemece alınan tüm raporlarda belirtildiği gibi, üçlü tarama testi sonucunda elde edilen düşük risk oranına rağmen bebeğin down sendromlu olma ihtimali bulunmakta olup, bebeğin down sendromlu olup olmadığının tespiti için kesin tanı yöntemlerine başvurulması gerekmekte, ancak bu yöntemler de düşük gibi riskleri beraberinde getirmektedir. Bu durumda hekim, üçlü tarama testi sonucunda elde edilen düşük risk oranına rağmen bebeğin down sendromlu olabileceğini, kesin tanı için başvurulabilecek yöntemleri, bu yöntemlerin risklerini, yukarıda açıklanan mevzuat hükümleri gereğince ve usulünce anneye/babaya açıklamalı, onları aydınlatmalıdır. Aydınlatma yükümlülüğünün yerine getirildiğini ispat yükü ise hekimdedir. Mahkemece bu hususta herhangi bir değerlendirme yapılmamıştır.
 
 Bu durumda mahkemece, sağlık hizmetinin verilmesinde tıbbı gereklere uygun teşhis, tedavi ve bakımı özenle yapma görevinin hekime ait olduğu, hastanın uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskleri konusunda bilgi edinme hakkının bulunduğu, bu bilgilendirmenin hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerektiği, hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini ispatlamak zorunda olduğu" belirtilmiştir.Emsal Yargıtay kararlarında, hekimin, görevini yüksek özenle yerine getirmesi ve hastanın bilgi alma hakkı kapsamında onu aydınlatması gerektiği, sağlık hizmetinin verilmesinde tıbbı gereklere uygun teşhis, tedavi ve bakımı özenle yapma görevinin hekime ait olduğu, hastanın uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda
-ve riskleri konusunda bilgi edinme hakkının bulunduğu, bu bilgilendirmenin hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerektiği, hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini ispatlamak zorunda olduğu ifade edilmiştir. ( Yargıtay 11. Hukuk Dairesi'nin 28/11/2019 tarih 2018/5309 E. 2019/7607 K. Sayılı ilamı )Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda somut olay değerlendirildiğinde; davacı ...'ın gebeliğinin 9-11. haftalarında davalıya sigortalı hekim tarafından takip edilmiş 21/11/2013 tarihinde sigortalı hekim Dr. Tayfur Çift tarafından PAPP-A+Serbest ( ikili test) yaptırılmıştır. Her ne kadar gebeliğin ileri dönemlerinde yani 21/11/2013 tarihinden sonra başka hekimler tarafından kontroller yapılmış ise de down Sendromu tetkikine yönelik dosyaya ibraz edilmiş herhangi bir bilgi ve belge bulunmamaktadır.
+ve riskleri konusunda bilgi edinme hakkının bulunduğu, bu bilgilendirmenin hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerektiği, hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini ispatlamak zorunda olduğu ifade edilmiştir. ( Yargıtay 11. Hukuk Dairesi'nin 28/11/2019 tarih 2018/5309 E. 2019/7607 K. Sayılı ilamı )Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda somut olay değerlendirildiğinde; davacı ...'ın gebeliğinin 9-11. haftalarında davalıya sigortalı hekim tarafından takip edilmiş 21/11/2013 tarihinde sigortalı hekim Dr. ... tarafından PAPP-A+Serbest ( ikili test) yaptırılmıştır. Her ne kadar gebeliğin ileri dönemlerinde yani 21/11/2013 tarihinden sonra başka hekimler tarafından kontroller yapılmış ise de down Sendromu tetkikine yönelik dosyaya ibraz edilmiş herhangi bir bilgi ve belge bulunmamaktadır.
 
 Yukarıda açıklandığı ve emsal Yargıtay kararlarında ifade edildiği üzere bebeğin down sendromu tespiti için ikili tarama testinin yaptırılmasının yeterli olmadığı, özellikle üçlü ve dörtlü testlerin yaptırılması gerekli olduğu, üçlü ve dörtlü testlerin olumsuz sonuçlarında ileri düzeyde tetkiklerin yapılması gerektiği hatta üçlü tarama testi sonucunda da elde edilen düşük risk oranına rağmen bebeğin down sendromu olma ihtimali bulunduğu anlaşılmıştır. Dosya kapsamına göre sigortalı hekim tarafından ikili test istenmiş ise de down sendromunun tespitine yönelik yeteri kadar aydınlatılması gerekmektedir. Diğer bir ifade ile, hamilelik süreci boyunca hangi tarama testlerin ne şekilde yapılması gerektiği, bunların yapılmaması halinde oluşacak risklerin hastaya bildirilmesi gerekmektedir. Nitekim emsal Yargıtay Hukuk Genel Kurul kararında, " aydınlatma yükümlülüğünün kapsamına, aydınlatılmış rıza yanında hekimin hastasını uygulanan tedavi sonrasında yapılması gerekenler konusunda bilgilendirmesi de gireceği " ifade edilmiştir.
 Bu itibarla sigortalı hekimin aydınlatma yükümlülüğünü yerine getirdiği ispatlanamadığından kusurlu olması nedeniyle sigorta poliçesi kapsamında rizikonun gerçekleştiği anlaşılmıştır. Davalı vekilinin, poliçe kapsamındaki sorumluluğun, faiz, yargılama gideri, harç ve vekalet ücreti dahil toplam teminat limiti olan 400.000,00 TL ile sınırlı olduğu itirazı yönünden; Tıbbî Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın “Sigortanın Konusu” başlıklı A.1. maddesinde sigorta sözleşmesinin konusu, kapsamı ve süresi ayrıntılı olarak düzenlenmiştir.
@@ -91,6 +99,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin isti
 
 ## İstanbul BAM 43. HD 2024/889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049418000)
+
 Bu kapsamda sağlık hizmetinin verilmesinde tıbbı gereklere uygun teşhis, tedavi ve bakımı özenle yapma görevi hekime ait olup, hastanın uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskleri konusunda bilgi edinme hakkı bulunmaktadır. Bu bilgilendirme, hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerekmektedir. Hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekim, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini kanıtlamakla yükümlüdür. Özetle, hekim görevini özenle yerine getirmeli ve hastanın bilgi alma hakkı kapsamında onu aydınlatmalıdır. Somut olayda, hekimin down sendromunu teşhise yönelik bir hatasının veya bu anomaliyi teşhise yönelik imkanlar konusunda hastayı aydınlatmamasının sorumluluğunu doğuracağı izahtan varestedir (Yargıtay 11. Hukuk Dairesi'nin 28/11/2019 tarih ve E:2018/1849 -K: 2019/7606 Karar ).Yargıtay Hukuk Genel Kurulunun 2020/11-592 Esas 2022/356 Karar sayılı ilamında;
 
 Türk hukukunda girişimsel bazı müdahalelerde hastanın yazılı rızasının alınması gerektiği öngörülmüş ise de aydınlatma yükümlülüğünün yazılı olarak yapılması gerektiğine ilişkin bir düzenleme yer almadığı, dolayısıyla hastanın aydınlatılmasının sözlü ya da yazılı şekilde gerçekleştirilebileceği, başka bir deyişle hekimin hastasını aydınlatma yükümlülüğü kapsamında yazılı aydınlatma belirli ölçüde ispat kolaylığı sağlasa da şekil serbestisinin söz konusu olduğu, o hâlde aydınlatma yükümlülüğünün yerine getirildiği hususunun hekim tarafından her türlü delille ispatlanabileceği belirtilmiştir.Somut olayda; davacıyı muayene eden ve gebelik sürecini takibini yapan doktorun feri müdahil Dr. ... olduğu, 08/10/2016 tarihli muayenesinde ikili tarama önerildiği, 03.11.2016 tarihli muayenede yine ikili tarama önerildiği ancak hastanın yaptırmak istemediği, dörtlü tarama istendiği hususunun yazılı olduğu, 03/11/2016 tarihli ... labaratuvarlarının tetkikinde down sendromu hesaplanmış trisomy 21 riski cut off değerinin altındadır ve bu değer risksiz bölgede bulunmaktadır.
@@ -100,6 +110,8 @@ Türk hukukunda girişimsel bazı müdahalelerde hastanın yazılı rızasının
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 13. HD 2024/646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007307200)
 
 Davalı vekili cevap dilekçesinde özetle; davacıda meydana gelen durumun doğum öncesi anormallikten kaynaklanabileceğini, meydana gelen zararın doğumdan kaynaklandığının ispatlanması gerektiğini, serebral palsi hastalığının nedeninin tam olarak bilinmediğini, soruşturma neticesinde görevli doktor hakkında takipsizlik kararı verildiğini, yapılan işlemlerin tıp kurallarına uygun olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -121,6 +133,8 @@ Dava, 6098 sayılı TBK'nın 502 vd. maddeleri uyarınca dava dışı doktorun v
 
 ## Ankara BAM 35. HD 2023/1663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974938100)
+
 Davacılar vekili dava dilekçesinde; 14.01.2020 tarihinde sürücü ...'un sevk ve idaresindeki ... plakalı araç ile Ankara istikametinden Kırıkkale istikametine doğru seyir halinde iken, yaya konumda olan ...'a çarpması sonucu meydana gelen kazada, müvekkillerinin desteği ...'ın vefat ettiğini, kazanın oluşumunda davalı ...
 
 …
@@ -132,6 +146,8 @@ Davalı vekili cevap dilekçesinde; Anayasa Mahkemesinin 17.07.2020 tarih 2019/4
 Daha çok tıp biliminin uğraş alanına giren akıl hastalığının tanımı Türk Medeni Kanunu'nda yapılmamıştır. Ancak TMK'nın 133. maddesi "akıl hastaları, evlenmelerinde tıbbi sakınca bulunmadığı resmi sağlık kurulu raporuyla anlaşılmadıkça evlenemezler" hükmünü içermektedir. Bu hükümden anlaşılacağı üzere, akıl hastalığı kural olarak kesin evlenme engellerinden biridir. Ancak bu engel her türlü akıl hastalığını kapsamamaktadır. Gerçekten, mevcut akıl hastalığının evlenme bağlamında herhangi bir sakınca doğurmayacağı resmî sağlık kurulu raporuyla belgelendiği taktirde, bu hastalığa yakalanmış olan bir kişinin evlenmesine engel olunamayacaktır. Görüleceği üzere; burada sözü edilen akıl hastalığı ayırt etme gücünü sürekli ortadan kaldırmayan akıl hastalığıdır. ( Tuğçe Tekben, “Evliliğin Mutlak Butlanına İlişkin Bir Yargıtay Kararının Değerlendirilmesi”, YÜHFD, C.XVI, 2019/2, s.163-213.) Çünkü akıl hastalığı ayırt etme gücünü sürekli ortadan kaldırıyorsa, TMK'nın 125. maddesinde belirtildiği üzere bu kişi zaten evlenme ehliyetine sahip değildir (DURAL Mustafa/ÖĞÜZ Tufan/GÜMÜŞ M. ..., Türk Özel Hukuku, C: III, Aile Hukuku, İstanbul 2019.)
 
 ## İstanbul BAM 12. HD 2023/837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896550400)
 
 Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -152,6 +168,8 @@ Somut olayda; davacı annenin gebelik döneminde 19. haftadan itibaren takibinin
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Konya BAM 6. HD 2022/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782638000)
 
 …
 

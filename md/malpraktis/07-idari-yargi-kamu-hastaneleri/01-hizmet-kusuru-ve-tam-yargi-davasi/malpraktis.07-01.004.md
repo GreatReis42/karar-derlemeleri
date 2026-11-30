@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2022/2559 E., 2025/4801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190795300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, davacılardan ...'e kırılan kolu nedeniyle 15/06/2011, 18/06/2011 ve 21/06/2011 tarihlerinde ...
 
 …
@@ -33,6 +35,8 @@ Bakılan davada, her ne kadar hükme esas alınan bilirkişi raporunda, hastada 
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/5502 E., 2025/4797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190813300)
 
 Sağlık Bakanlığı Ana Çocuk Sağlığı ve Aile Planlaması Genel Müdürlüğü tarafından 2010 yılında hazırlanan Doğum ve Sezaryen Eylemi Yönetim Rehberinin 49. ve 50. sayfalarında, fetusun doğum ağırlığının 4000 gram ve üzerinde olmasının fetal makrozomi olarak tanımlandığı, ultrasonografik yöntemlerin dahi kilogram başına 125-150 gram hata payı taşıdığı, 4000-4500 gram tahmini fetal ağırlığı olan nondiyabetik (diyabet hastalığı bulunmayan) gebelerde normal vajinal yolla doğumun denenebileceği (anne ile bütün riskler ve yararlar tartışıldıktan sonra), tahmini fetus ağırlığının 4000 gramdan fazla olduğu diyabetik anne adaylarına sezaryen önerildiği; söz konusu Rehber'in 51. sayfasında yer alan Fetal Makrozomi Akış Şeması'nda ise, tahmini fetal ağırlığı 4500 gram ile 5000 gram arasında olan gebelerde anne ile bütün riskler ve yararlar tartışıldıktan ve anne tarafından tercih edilmesi halinde vajinal yolla doğumun denenebileceği, 5000 gram ve üzeri tahmini fetal ağırlığı olan gebelerde ise, diyabet hastalığı bulunmasa dahi daha önce doğum yapıp yapmadığına da bakılmaksızın sezaryen doğum yapılmasının tercih edilmesi gerektiği belirtilmektedir.
 
@@ -47,6 +51,8 @@ Bu itibarla, dava konusu uyuşmazlığın çözümünde hükme esas alınan rapo
 
 ## Danıştay 10. D. 2022/4756 E., 2025/4788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190879100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -58,6 +64,8 @@ Dosyanın incelemesinden; davacılardan ...'ın bebeğin hareketlerini hissetmem
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/3889 E., 2025/4757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203872000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacıya 05/05/2011 tarihinde gerçekleştirilen ameliyatta kullanılan malzemelerin FDA ve CE belgelerine sahip olduğunun anlaşıldığı, bu durumda, dava dosyasındaki bilgi ve belgeler ile Adli Tıp Kurumu raporu birlikte değerlendirildiğinde; davacının servikal vertebra kırığına yönelik (boyun kısmına denk gelen omur kırığı) ...
 
@@ -72,6 +80,8 @@ Sözleşmenin "Muvafakat" başlıklı (II) numaralı bölümünde yer alan 5. ma
 2 ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2022/1062 E., 2025/4696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190814200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -89,6 +99,8 @@ Davanın süre aşımı nedeniyle reddine ilişkin ... İdare Mahkemesi kararın
 
 ## Danıştay 10. D. 2022/5972 E., 2025/4634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194695000)
+
 Diğer taraftan olay günü gözaltına alınan kişiler hakkında düzenlenen doktor raporları, kamera görüntülerine ilişkin bilirkişi raporu ve başvurucu hakkındaki gaz sıkılmasına bağlı fiziksel bir bulgu içermeyen adli muayene raporu birlikte ele alındığında başvurucunun gazla müdahale edildiği yönündeki iddiası ve yine makul bir delille desteklenmeyen kolluğun hakaretine ve tehdidine maruz kaldığına dair şikâyetleri konusunda esasa ilişkin bir değerlendirme yapılabilmesinin mümkün olmadığı anlaşılmıştır.
 
 …
@@ -96,6 +108,8 @@ Diğer taraftan olay günü gözaltına alınan kişiler hakkında düzenlenen d
 2\. ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/3821 E., 2025/4593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194695300)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -109,6 +123,8 @@ Bu durumda, davacı ...'e 21/12/2014 tarihli başvurusunda uygulanan tedavilerin
 
 ## Danıştay 10. D. 2022/1967 E., 2025/4278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191791200)
+
 İdare Mahkemesince, olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan İstanbul Üniversitesi (Cerrahpaşa) Adli Tıp ve Adli Bilimler Enstitüsü Tıp Bilimleri Anabilim Dalı tarafından düzenlenen ... tarih ve... sayılı raporda -özetle-;
 "...'nın diyete rağmen aşırı kiloları nedeniyle 07/08/2017 tarihinde Çanakkale Devlet Hastanesi genel cerrahi servisine yatırıldığı, diyet ile zayıflayamayan hastanın morbit obezite ameliyatı olmasının uygun olduğu, hastanın 14/08/2017 tarihinde opere edildiği, operasyon sonrası bir komplikasyon gözlenmeyen hastanın 17/08/2017 tarihinde taburcu edildiği, morbid obez olarak tanımlanan beden kitle indeksi 40 kg/m2 fazla olan hastalarda uygulanan laparoskopik sleeve gastrektomi (tüp mide) operasyonu endikasyonu tıbbi gerekliliğinin bulunduğu, ameliyat öncesi gerekli prosedürlerin (sağlık kurulu kararı, aydınlatılmış onam alınması) yerine getirildiği, ameliyat tekniğinin günümüz tıbbında kabul gören bir yöntem olduğu, ameliyat sonrası yapılan kontrol ve tetkiklerde ameliyat yöntemine bağlı tıbbi bir kusur niteliğinde bulgu tanımlanmadığı, hastanın 10/12/2017 tarihinde (operasyondan yaklaşık 2 ay sonra) başlayan bulantı ve kusma şikayetleri nedeniyle Çanakkale Devlet Hastanesi Genel Cerrahi servisinde tekrar yatırıldığı, hastanın şikayetlerine yönelik semptomatik tedavi uygulandığı, hastanın yakınmalarının düzelmesi üzerine 16/10/2017 tarihinde taburcu edildiği, bu tip cerrahi
 operasyonlar sonrası ortaya çıkabilecek ve zamanında müdahale edildiğinde tedavi şansı bulunan nörolojik komplikasyonların bulunup bulunmadığı yönünden, özellikle inatçı bulantı kusmaları olan klinikte yatan hastaya nöroloji konsültasyonu istenmemesinin tıbbi eksiklik olarak nitelendirildiği, hastanın taburcu edildikten sonra 16/10/2017 ile 26/10/2017 tarihleri arasında kardiyoloji, kulak-burun-boğaz, gastroenteroloji, psikiyatri poliklinik ve acil servis şartlarında uygulanan tanı ve tedavi yöntemlerinde tıbbi kusur ya da ihmal tespit edilmediği, 27/10/2017 tarihinde acil servise her iki bacağında güç kaybı şikayeti ile başvuran hastada alt ekstremitede güç kaybı saptanması nedeniyle ileri bir merkezi olan Bursa Yüksek İhtisas Eğitim ve Araştırma Hastanesine 28/10/2017 tarihinde sevk edildiği, nöroloji tarafından konsülte edilen hastada belirgin organik patalojinin düşünülmediği, taburcu planlanan hastanın solunum yetmezliği gelişmesi üzerine entübe edilerek yoğun bakım ünitesine sevk edildiği, 04/11/2017 tarihinde de vefat ettiği, kişinin ölümünün mide küçültme ameliyatı sonrası gelişebilen komplikasyon niteliğinde olduğu, B grubu vitaminleri (tiamin) ve mikronutrient
@@ -119,6 +135,8 @@ yetersizliğine bağlı olarak ortaya çıkan ensefalomyelopatiye bağlı geliş
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının, manevi tazminat istemlerinin kabulüne ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/1930 E., 2025/4199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190769400)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -131,6 +149,8 @@ Bebeğin doğum esnasındaki müdahalelerden sonra yoğun bakım ünitesine alı
 2 ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/2252 E., 2025/4070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183366000)
 
 Mahkemece olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulu tarafından hazırlanan ... tarih ve ... karar numaralı raporda; "Küçüğün 24/06/2014 tarihinde ...
 
@@ -146,6 +166,8 @@ olabileceği, dolayısı ile bu eksikliğin tıbbi açıdan olumsuz bir duruma y
 
 ## Danıştay 2. D. 2023/3381 E., 2025/4032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197419100)
+
 DAVACININ İDDİALARI :Her iki gözde de görmesi ayrı ayrı tam olan renk veya gece körlüğü bulunmayan bir öğrenci adayının dava konusu Yönetmelik maddesi uyarınca sadece gözünden lazer ameliyatı geçirmiş olması nedeniyle öğrenciliğe kabul edilmemesinin hizmet gerekleri, adalet ve hakkaniyet ilkeleriyle bağdaşır bir durum olmadığı, aynı Yönetmeliğin muhtelif maddelerinde dalgıç, uçucu personel, denizaltı özel ihtisas adayı gibi personel için öngörülen sağlık şartlarında, "keratorefraktif cerrahi (PRK, LASEK, LASIK) yöntemiyle ameliyat olanlarda ameliyat sonrası yeterli süre takipten sonra görme kaybı ve komplikasyon gelişmemiş olmalıdır." şeklinde şartlara yer verilerek bu personel için lazer operasyonunun engel oluşturmayacağının açıkça düzenlendiği, öğrenci adaylığı için getirilen bu düzenlemenin eşitlik ilkesine aykırı bir durum oluşturduğu, Emniyet Teşkilatı Sağlık Şartları Yönetmeliği'nin Ek-3 IV- A maddesinin 3. bendinde yer alan "Göze ait hiçbir operasyon ve lazer müdahalesi geçirmemiş olacak" ibaresinin iptali istemiyle açılan davada, Danıştay Sekizinci Dairesi'nin 20/06/2012 tarih ve E:2010/9900, K:2012/5500 sayılı kararıyla söz konusu ibarenin iptaline karar verildiği iddia
 edilmektedir.
 
@@ -154,6 +176,8 @@ edilmektedir.
 2\. 07/08/2017 tarihinde gerçekleştirilen Milli Savunma Bakanlığı Astsubay Meslek Yüksek Okulları öğrencilik giriş sınavlarını başarıyla geçen davacının, sağlık muayenesinde gözünden keratorefraktif cerrahi (lazer) ameliyatı geçirdiğinden bahisle öğrenci adaylığına kabul edilmemesine ilişkin işlemin İPTALİNE;
 
 ## Danıştay 10. D. 2022/3256 E., 2025/4006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183031600)
 
 Dosyanın incelenmesinden, Siirt Kapalı Ceza İnfaz Kurumunda hükümlü olan davacılar yakını ...'un 02/04/2016 tarihinde kan kusma şikayeti ile Kurum revirine başvurduğu, Kurum revirinde yapılan muayenesinin ardından ileri tetkik ve tedavi için aynı gün Siirt Devlet Hastanesi acil servisine sevkinin uygun görüldüğü, sevk üzerine Siirt Devlet Hastanesi acil servisinde uygulanan tedavi sonucunda rahatlama olmazsa göğüs hastalıkları polikliniğine sevkinin yapılması önerilerek cezaevine gönderildiği, 04/04/2016 tarihinde ağızdan kan gelmesi şikayetiyle yeniden Kurum revirine başvurduğu, Kurum revirinden tekrar Siirt Devlet Hastanesi acil servisine sevk edildiği, yapılan muayenesi sonucu masif hemoptizisi olması, bilincin konfüze olması ve oksijen saturasyonunun % 70'lerde olması nedeni ile entübe edildiği, masif hemoptizi olması ve hastanede göğüs hastalıkları ve göğüs cerrahisi uzmanının içapcı olmaması nedeni ile 112 aracılığı ile ileri bir merkezde yoğun bakım şartlarında takibi için görüşüldüğü fakat Siirt 112 Komuta Kontrol Merkezi tarafından istenilen kriterlere uygun bir yer bulunamaması üzerine genel yoğun bakıma alındığı, o gece Siirt 112 Komuta Kontrol Merkezince Siirt İline
 yakın 10 il taramasının yapıldığı ve yer bulunamadığı için Ankara Hastane Kriz Koordinasyon Merkezi ile de iletişime geçildiği ancak uygun bir yer bulunamadığı, aynı gün saat 09.11 itibarıyla Siirt 112 Komuta Kontrol Merkezince yeniden yer aranmaya başlandığı, Batman 112 servisince, kamu hastanelerinde uygun yer olmadığı, özel hastanelerden sadece Batman Özel Dünya Hastanesinde göğüs hastalıkları ve göğüs cerrahisi uzmanı bulunduğu ve orayla görüşülmesine karşın 3. basamak ileri bir merkeze gitmesinin uygun olduğunun söylendiği bilgisinin verildiği, Diyarbakır 112 servisince, illerinde göğüs hastalıkları ve göğüs cerrahisi uzmanının sadece Dicle Üniversitesi Tıp Fakültesi ve Gazi Yaşargil Eğitim ve Araştırma Hastanesinde bulunduğu fakat orada da uygun yoğun bakım yeri olmadığı bildirilerek nakil talebinin olumsuz karşılandığı, bu esnada Kahramanmaraş Şehir Hastanesinde uygun yer bulunmasına karşın nakil talebinde bulunan sağlık personelince davacılar yakınının Diyarbakır İlinden daha uzak bir merkeze gönderilmesinin riskli olacağı gerekçesiyle anılan nakle olumsuz yanıt verildiği, bunun üzerine yeniden yer aranmaya başlandığı, daha önce iletişime geçilen Batman ve Diyarbakır 112
@@ -165,6 +189,8 @@ Ankara Hava Operasyon Merkezi ile iletişime geçildiği fakat helikopter ambula
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2025/1724 E., 2025/4003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183033200)
 
 Davacı Hakkari ili 2. Hudut Tugay Komutanlığına bağlı Çayırlı Üs Bölgesinde piyade er olarak zorunlu askerlik görevini yapmaktayken, 23/07/2019 tarihinde uygulama maksatlı havan atışı sırasında mühimmatın patlaması neticesinde yaralanmış, akabinde ilk müdahalesi Hakkari Çukurca İlçe Devlet Hastanesinde yapılmış, oradan Van 100.
 
@@ -181,8 +207,10 @@ eğitim ile kullanıcı bakım eksikliğinden kusurlu oldukları" belirtilmişti
 
 ## Danıştay 10. D. 2022/1671 E., 2025/3996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183026000)
+
 Öte yandan, Bölge İdare Mahkemesince davacının vücudunda oluşan yanığın, tanı amaçlı ya da cerrahi işlem amacıyla eklem içerisine yerleştirilen kameranın vücut ısısıyla karşılaştığında ısının tam olarak ayarlanamamasından, eklem içerisine yerleştirilen kameranın bağlanmasını önlemek amacıyla yanlış doz ve kimyasalların kullanılmasından, diz eklem ameliyatı sırasında uygun cihaz kullanılmamasından, diz eklem yıkama serumunun miktarı ve cinsinin uygun belirlenmemesinden kaynaklı serum ısısı uygulama basıncı gibi durumlardan oluşabileceğinin ileri sürülmüş olmasına rağmen bilirkişi raporunda söz konusu hususlara değinilmediği, raporda, "Solüsyona bağlı yanıklar literatürde bildirilmiş olgulardır. Bu tür bir reaksiyon kişilere göre değişen önceden öngörülmez bir niteliğe sahiptir.
-Ameliyatlarda kullanılan solüsyonların çoğu hastada bunu yapmadığı halde, bünyesel sebeplerle bazı hastalıklarda yanık oluşturulabileceği bilinir." saptamasına yer verilmekle birlikte, ameliyat öncesinde kişilere cilt hazırlığı yapılmasının (alerji testi vs.) gerekli olup olmadığı, şayet cilt hazırlığı yapılması gerekmekte ise davacıya, ameliyat öncesinde cilt hazırlığına ilişkin işlemlerin yapılıp yapılmadığı (solüsyon alerji testi vs.), bu kapsamda, davalı idarenin hizmet kusurunun bulunup bulunmadığı hususlarında herhangi bir açıklama yapılmadığı, söz konusu hususların açıklığa kavuşturulması gerektiği belirtilerek ek rapor istenilmesi üzerine hazırlanan İstanbul Üniversitesi Adli Tıp Enstitüsü Tıp Bilimleri Anabilim Dalının ... tarih ve ... sayılı ek raporunun "Değerlendirme ve Sonuç" kısmında; "Heyetimizin önceki raporu, Sn. Binnaz Yıldırım'ın dizinde oluşan yanığın yerleşimi, paterni ve oluşum özellikleri dikkate alınarak verilen tıbbi bir görüşü içermektedir. Buna göre, yanığın ilgili antiseptik maddeye hassasiyetle birlikte oluştuğu düşünülmüş, bu yönde de görüş bildirilmiştir. Heyetimizin bu konudaki görüşünde bir değişiklik bulunmamaktadır.
+Ameliyatlarda kullanılan solüsyonların çoğu hastada bunu yapmadığı halde, bünyesel sebeplerle bazı hastalıklarda yanık oluşturulabileceği bilinir." saptamasına yer verilmekle birlikte, ameliyat öncesinde kişilere cilt hazırlığı yapılmasının (alerji testi vs.) gerekli olup olmadığı, şayet cilt hazırlığı yapılması gerekmekte ise davacıya, ameliyat öncesinde cilt hazırlığına ilişkin işlemlerin yapılıp yapılmadığı (solüsyon alerji testi vs.), bu kapsamda, davalı idarenin hizmet kusurunun bulunup bulunmadığı hususlarında herhangi bir açıklama yapılmadığı, söz konusu hususların açıklığa kavuşturulması gerektiği belirtilerek ek rapor istenilmesi üzerine hazırlanan İstanbul Üniversitesi Adli Tıp Enstitüsü Tıp Bilimleri Anabilim Dalının ... tarih ve ... sayılı ek raporunun "Değerlendirme ve Sonuç" kısmında; "Heyetimizin önceki raporu, Sn. ...'ın dizinde oluşan yanığın yerleşimi, paterni ve oluşum özellikleri dikkate alınarak verilen tıbbi bir görüşü içermektedir. Buna göre, yanığın ilgili antiseptik maddeye hassasiyetle birlikte oluştuğu düşünülmüş, bu yönde de görüş bildirilmiştir. Heyetimizin bu konudaki görüşünde bir değişiklik bulunmamaktadır.
 Ameliyat öncesinde hazırlık esnasında, cilt hazırlığı olarak nitelenen safhada, 'alerji testi' amaçlı, standart addedilen bir uygulama bulunmamaktadır. Duyarlılık ve özgünlüğü %100 olmayan bu testlerin ilgili operasyon pratiğinde kullanılması rutin bir uygulama değildir. Bu tip reaksiyonların, daha önce bulgu vermemiş oldukları halde ortaya çıkabildiği bilinmektedir. Söz konusu maddeye karşı ters reaksiyon oranlarının düşüklüğü ve son olarak da, reaksiyon gelişse dahi çoğu zaman bunun örnekte görüldüğü gibi lokal kalabileceği göz önüne alınırsa bu uygulamanın rutinde neden yapılmadığı daha iyi anlaşılabilir. Hastanın ameliyatında kullanılan cihazlar ilgili ameliyat yönteminde kullanılan cihazlardır. Operasyon sonrasında cihazda arıza ya da başka bir uygunsuzlukla ilgili tutanak, hastane belgelerinde bir kayıt bulunmamaktadır. Bu ameliyatlarda, diz eklem yıkama serumu miktarının önceden belirlenmesi mümkün olmadığı gibi, gerekli de değildir. İşlem sırasında kullanılan bu sıvı, işlem süresi ile orantılı miktarda kullanılmış olacaktır. Davaya konu ameliyatta ise operasyon süresi, yapılan işlemin içeriği ile uyumludur.
 Yıkama sıvısının cinsinin belirlenir kullanılması uygun bir sıvı seçilmiştir. İşlem sırasında uygulanan sıvının basıncının fazla olması bu tip ameliyatlarda pek mümkün olmamakla birlikte aşırı basınç altında işlem yapılması 'Kompartman Sendromu' gibi komplikasyonlara sebep olabilirdi. Hastada böyle bir durum gelişmediği görülmektedir. Artroskopi sırasında kullanılan kameranın 'diz içerisinde vücut ısısı ile karşılaştığı zaman ısının tam ayarlanamaması durumu' geçerli bir ifade değildir. Bu tip kameraların fiziki özellikleri yanık oluşturacak düzeyde ısı oluşumu içermez ve ısı ayarlama özellikleri yoktur. Yine, bu kameraların eklem içine yerleştirildiğinde kameranın buğulanmasını önlemek amacı ile kimyasal kullanımı söz konusu değildir. Dosya incelemesinde de bunları düşündürecek bir durum tespit edilmemiştir. Heyetimizin görüşü antiseptik solüsyon etkisine bağlı reaksiyon olduğu yönündedir. Hastanın operasyon sonrası bakımında uygun takip ve tedavinin uygulandığı; reaksiyonun oluşumunun ise herhangi bir ihmale dayanmadığı görüldüğünden, sağlık hizmetlerinin idarece kötü yürütülmesinden kaynaklanan bir hizmet kusuru olmadığı" yönündeki görüşlerine yer verilmiştir.
 
@@ -191,6 +219,8 @@ Yıkama sıvısının cinsinin belirlenir kullanılması uygun bir sıvı seçil
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2025/3 E., 2025/3980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183115300)
 
 Davacı tarafından, 12/07/2012 tarihinde başvurduğu Karabük Devlet Hastanesinde ağrı kesici iğne enjekte edilmesi sonucu % 50 oranında kalıcı sakatlık doğduğundan bahisle uğradığını ileri sürdüğü zararlara karşılık 300.000,00 TL maddi ve 100.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi talebiyle bakılan dava açılmıştır.
 

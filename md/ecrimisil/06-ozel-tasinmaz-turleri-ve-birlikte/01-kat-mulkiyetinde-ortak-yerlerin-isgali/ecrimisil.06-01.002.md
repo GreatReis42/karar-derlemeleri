@@ -205,7 +205,7 @@ Dava, paydaşlar arasında ecrimisil isteğine ilişkindir.
 
 Dava konusu 9 numaralı bağımsız bölümün kullanılıp kullanılmadığının, kullanılmıyor ise kimin tasarrufunda olduğunun ve davacıların taşınmazdan faydalanmasına davalılar tarafından engel olunup olunmadığı tespit edilmeden ecrimisile hükmedilmiş olması da doğru değildir.
 
-Hal böyle olunca; öncelikle, tanıklar da dinlenerek, 9 numaralı bağımsız bölümün kullanılıp kullanılmadığının tespit edilmesi, kullanılmıyorsa kimin/kimlerin tasarrufunda olduğunun saptanması, 2 ve 9 numaralı bağımsız bölümlerin mirasbırakan ......'e özgülendiği anlaşıldığından ecrimisile karar verilecek taşınmaz/taşınmazlarda ...... Tellal payı olan 1/2 pay düşülmeden ecrimisil hesabı yapılması gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir.
+Hal böyle olunca; öncelikle, tanıklar da dinlenerek, 9 numaralı bağımsız bölümün kullanılıp kullanılmadığının tespit edilmesi, kullanılmıyorsa kimin/kimlerin tasarrufunda olduğunun saptanması, 2 ve 9 numaralı bağımsız bölümlerin mirasbırakan ......'e özgülendiği anlaşıldığından ecrimisile karar verilecek taşınmaz/taşınmazlarda ...... payı olan 1/2 pay düşülmeden ecrimisil hesabı yapılması gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 3. HD 2018/9534 K.
 

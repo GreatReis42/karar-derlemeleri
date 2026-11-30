@@ -224,7 +224,7 @@ Davacı vekili, davalılardan yüklenici ile arsa sahibi arasında ... İli, ...
 
 Davalılar ... ve ..., yüklenici ile aralarında yapılan arsa payı karşılığı inşaat sözleşmesinin ek sözleşme ile değiştirildiğini ve dava konusu 10 numaralı bağımsız bölümün arsa sahibine düşeceğinin kararlaştırıldığını beyan ederek davanın reddini savunmuşlardır.
 
-Mahkemece, davacının talep hakkının ayni nitelik taşımadığı gerekçesiyle davalılar ... ve İlkay Karacaya yönelik açılmış olan tapu iptali ve tescil davasının reddine; denkleştirici ... ilkesi kapsamında davalı yüklenici ...'e yönelik açılmış olan davanın kabulü ile 187.110,00TL alacağın bu davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Mahkemece, davacının talep hakkının ayni nitelik taşımadığı gerekçesiyle davalılar ... ve ... yönelik açılmış olan tapu iptali ve tescil davasının reddine; denkleştirici ... ilkesi kapsamında davalı yüklenici ...'e yönelik açılmış olan davanın kabulü ile 187.110,00TL alacağın bu davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
 

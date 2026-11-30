@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/2542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110029200)
+
 Davacı vekili dava dilekçesinde; davalı bankanın müvekkili aleyhine dava dışı ...'a kullandırılan kredi nedeniyle kefil sıfatıyla takip yaptığını, banka görevlileri ile sözlü görüşme nedeniyle takibe itiraz süresinin kaçırıldığını, müvekkilinin maaşından kesintiler yapıldığını, sözleşmelerdeki kefil imzasının müvekiline ait olmadığını, müvekkilinin kefil olarak sorumlu olmadığını ileri sürerek, davalıya borçlu olmadığının tespitini, ödemelerin faiziyle istirdatını ve kötü niyet tazminatının tahsilini talep etmiştir.
 
 …
@@ -42,7 +44,9 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/2093 K.
 
-Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine ihtiyati haciz kararı alarak kambiyo senetlerine özgü yolla icra takibi başlattığını, müvekkilinin haciz baskısıyla borcu ödemek durumunda kaldığını, yaptıkları incelemede çekteki imzanın müvekkili şirket yetkilisi Şeref Bektaşoğlu'na ait olmadığını anladıklarını, davalı ... ile dava dışı müşterisi olan Mast Metal Ltd. Şti. arasında faktoring sözleşmesi imzalanmış ise de müvekkilinin müflis Mast Metal Çelik Yapı Ltd. Şti.'ne borcu bulunmadığını, dolayısıyla davalı şirketin haciz baskısı ile yapılan ödeme sonucunda sebepsiz zenginleştiğini ileri sürerek icra dosyasına ödenen 195.000,00 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109999900)
+
+Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine ihtiyati haciz kararı alarak kambiyo senetlerine özgü yolla icra takibi başlattığını, müvekkilinin haciz baskısıyla borcu ödemek durumunda kaldığını, yaptıkları incelemede çekteki imzanın müvekkili şirket yetkilisi ...'na ait olmadığını anladıklarını, davalı ... ile dava dışı müşterisi olan Mast Metal Ltd. Şti. arasında faktoring sözleşmesi imzalanmış ise de müvekkilinin müflis Mast Metal Çelik Yapı Ltd. Şti.'ne borcu bulunmadığını, dolayısıyla davalı şirketin haciz baskısı ile yapılan ödeme sonucunda sebepsiz zenginleştiğini ileri sürerek icra dosyasına ödenen 195.000,00 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
 
@@ -58,6 +62,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2022/884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739065000)
+
 Davacı, eşinin Cerrahpaşa Hastanesinde bir süre lösemi tedavisi gördükten sonra davalı hastanede tedaviye devam edildiğini,davalının tedavi için yüksek miktarda paralar talep ettiğini, nakile hazırlık olarak 44.027,62 TL ödeme yaptığını, naklin yapılmasından sonra 19.577,00 TL'lik fatura kesildiğini, donörün nakile hazırlanması masrafı olarak 17.000,00 TL daha ödeme yaptığını, 05/03/2010 tarihinde davalı hastanenin SGK ile anlaşmasının sona erdiğini, davalının SGK'den 84.000,00 TL tahsil etmesine rağmen davacıdan da para tahsil ettiğini mükerrer tahsilat nedeniyle 63.600,00 TL'nin davalıdan tahsiline ve davalının kötü niyet tazminatı ile sorumlu tutulmasına karar verilmesini istemiştir.
 
 Davalı, zamanaşımı itirazında bulunmuş ve davanın reddini dilemiştir.
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2021/4685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681169900)
+
 Davacılar vekili asıl davada, dava dışı MKY İnş Ltd. Şti.'nin davacı şirket adına keşide ettiği 75.000,00 TL bedelli çeki sahte imza ile davacı şirket adına cirolayarak tedavüle koyduğunu, çek ödenmediğinden ihtiyati haciz kararı alınarak icra takibine geçilmesi üzerine davacıların bahsedilen çekteki ciro imzasının sahte olduğunu anlayamadıklarından haciz baskısı altında ve müzayakaya düşerek davalı ile Belgedir başlıklı sözleşmeyi düzenlediklerini, yapılan şikayet üzerine düzenlenen iddianame ile 75.000,00 TL'lik çekteki davacı şirket cirosunun sahte olduğunun anlaşıldığını ileri sürerek davacıların 75.000,00 TL'lik çek nedeniyle ve borcu ödeme amacıyla verilen 2 adet 40.000,00 TL bedelli çekler nedeniyle davalıya borçlu olmadıklarının tespiti ile 30.000,00 TL bedelli bononun iadesine ve ödenen 20.000,00 TL'nin istirdatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili asıl davada, davaya konu 75.000,00 TL'lik çeki takibe koyan alacaklının davalı olmayıp dava dışı ... Hazır Sıva İnş.
@@ -82,14 +90,16 @@ Davalı vekili asıl davada, davaya konu 75.000,00 TL'lik çeki takibe koyan ala
 
 …
 
-Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, davacı şirket yetkilileri 75.000,00 TL bedelli çekin arkasındaki ciro imzasını inkar etmişlerse de basiretli tacir olan davacı şirketin yazılı belge ile icra takibe konu çekteki ciroyu bilip kabul ettiğini beyan ettiği, 02.04.2013 tarihli belge ile 75.000,00 TL'lik çekin ödenmesi için verilen 40.000,00 TL'lik iki adet çek ile 30.000,00 TL'lik iki adet bonodan sorumlu olmalarının gerektiği, yine 20.000,00 TL'lik ödemenin de bahsedilen çek nedeniyle yapıldığının anlaşıldığı, 20.000,00 TL'lik ödemenin istirdat talebinin hak düşürücü süre nedeniyle reddinin yerinde olmadığı, 20.000,00 TL'lik ödemenin kısmi ödeme olduğu, bir yıllık hak düşürücü sürenin uygulama yeri bulunmadığı, bu nedenlerle, asıl davada; 75.000,00 TL bedelli çek, 40.000,00 TL bedelli çekler ile 20.000,00 TL'lik ödeme ile davalı ...'nın bir ilgisi bulunmadığıdan bu taleplerin husumet yokluğu nedeniyle reddine, 30.07.2013 vadeli 30.000,00 TL bedelli senet nedeniyle davanın reddini, birleşen davada; 30.07.2013 vadeli 30.000,00 TL bedelli bono nedeniyle davalı ...
-Divarcıya karşı açılan davanın derdestlik nedeniyle reddine, 75.000,00 TL ve 40.000,00 TL bedelli çekler nedeniyle borçlu olunmadığının tespiti davasının ve 20.000,00 TL'nin istirdatı davasının reddine, 20.08.2013 tarihli ve 30.000,00 TL bedelli bonoda alacaklı ... olduğundan davalı şirket yönünden husumet yokluğu nedeniyle davanın reddine, davalı ... yönünden davanın reddine, 75.000,00 TL'lik çek nedeniyle davalı ... yönünden davanın reddine karar verilmiştir.
+Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, davacı şirket yetkilileri 75.000,00 TL bedelli çekin arkasındaki ciro imzasını inkar etmişlerse de basiretli tacir olan davacı şirketin yazılı belge ile icra takibe konu çekteki ciroyu bilip kabul ettiğini beyan ettiği, 02.04.2013 tarihli belge ile 75.000,00 TL'lik çekin ödenmesi için verilen 40.000,00 TL'lik iki adet çek ile 30.000,00 TL'lik iki adet bonodan sorumlu olmalarının gerektiği, yine 20.000,00 TL'lik ödemenin de bahsedilen çek nedeniyle yapıldığının anlaşıldığı, 20.000,00 TL'lik ödemenin istirdat talebinin hak düşürücü süre nedeniyle reddinin yerinde olmadığı, 20.000,00 TL'lik ödemenin kısmi ödeme olduğu, bir yıllık hak düşürücü sürenin uygulama yeri bulunmadığı, bu nedenlerle, asıl davada; 75.000,00 TL bedelli çek, 40.000,00 TL bedelli çekler ile 20.000,00 TL'lik ödeme ile davalı ...'nın bir ilgisi bulunmadığıdan bu taleplerin husumet yokluğu nedeniyle reddine, 30.07.2013 vadeli 30.000,00 TL bedelli senet nedeniyle davanın reddini, birleşen davada;
+30.07.2013 vadeli 30.000,00 TL bedelli bono nedeniyle davalı ... karşı açılan davanın derdestlik nedeniyle reddine, 75.000,00 TL ve 40.000,00 TL bedelli çekler nedeniyle borçlu olunmadığının tespiti davasının ve 20.000,00 TL'nin istirdatı davasının reddine, 20.08.2013 tarihli ve 30.000,00 TL bedelli bonoda alacaklı ... olduğundan davalı şirket yönünden husumet yokluğu nedeniyle davanın reddine, davalı ... yönünden davanın reddine, 75.000,00 TL'lik çek nedeniyle davalı ... yönünden davanın reddine karar verilmiştir.
 
 …
 
 SONUÇ: Yukarda açıklanan nedenlerle, asıl ve birleşen davada davacıların temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 15. HD 2021/2409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671296200)
 
 Dava, davacıların murisinin müşterek borçlu müteselsil kefil sıfatıyla imzaladığı kredi sözleşmesine dayanılarak başlatılan ilamsız icra takibinin kesinleşmesiyle murise ait taşınmazların ihale ile satışı neticesinde icra veznesine yatan paranın iadesine ilişkin istirdat menfi tespit davasıdır.
 
@@ -106,6 +116,8 @@ Somut olayda, davacıların murisi ... aleyhine davalı kooperatif tarafından m
 SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2020/6732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627401500)
 
 Davacılar vekili, müvekkilinin davalıya ait işyerinde çalışmaya başlatılırken bono alındığını, iş sözleşmesinin sona ermesi üzerine işverenin bu bonoya dayalı olarak icra takibi başlattığını ileri sürerek icra takibine konu bono sebebiyle borçlu olmadığının tespiti ile takibin iptaline, icra inkar tazminatının ödenmesine karar verilmesini talep etmiş, yargılama sırasında 23.11.2012 tarihli celsede; takibe konu bedelin ödendiğini ve davayı istirdat davası olarak takip ettiklerini bildirmişlerdir.
 
@@ -128,6 +140,8 @@ Bir an için son taksidin davalı vekilinin icra takibine konu alacakların tama
 
 ## Yargıtay 11. HD 2020/5967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630121900)
+
 Davacı vekili, davacının oğlu ile ortaklarının işlerinin bozulması üzerine tarafların babalarının da maddi olarak katkıda bulunmaya çalıştıklarını, bu katkılar yetmeyince anne ve babaların bankalardan kredi çekmeye başladıklarını, birbirlerine kefil olduklarını, bu da yetmeyince adlarına kayıtlı gayrimenkulleri birbirlerine satarak bankadan konut kredisi çekmek yöntemi ile kredi temin etmeye çalıştıklarını, davacının anlaşmalı olarak ... ilçesi ... Mah. ... ada 22 parsel sayılı taşınmazını oğlunun ortağı olan...'ün babası ...
 
 …
@@ -139,6 +153,8 @@ Dava, menfi tespit ve istirdat davası olup davanın esastan ispatlanamadığı 
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle hüküm fıkrasının 4. bendindeki " takdir edilen 1.500,00 TL avukatlık ücretinin " sözlerinin çıkarılarak yerine "8.640,00 TL nispi vekalet ücretinin" yazılarak hükmün bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2020/1370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646599800)
 
 Davalı, kiracı, kiralananın, davacının başlattığı icra takibi nedeniyle cebri icra yoluyla tahliye edildiğini, hor kullanma iddiasının doğru olmadığını, tahliyeden sonra taşınmazın bahçesinin otopark-oto yıkama olarak kullanıldığını beyanla davanın reddini istemiştir.
 
@@ -156,6 +172,8 @@ davalı-k.davacıya yükletilmesine olanak bulunmadığı, mahkemece buna ilişk
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle tarafların sair temyiz itirazlarının reddine, ikinci ve üçüncü bentte açıklanan nedenlerle asıl dava yönünden, dördüncü bentte açıklanan nedenlerle birleşen dava yönünden hükmün HUMK'nın 428 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582869900)
 
 Davacı vekili ... Asliye Hukuk Mahkemesi’ne verdiği dava dilekçesinde, ... 2.
 
@@ -177,6 +195,8 @@ SONUÇ: Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeple
 
 ## Yargıtay 1. HD 2020/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585439700)
+
 Davacı, davalının dava dışı ...den olan alacağı için kendisine zorla senet imzalattırıldığını, Küçükçekmece 1.İcra Müdürlüğünün 2011/283 sayılı takip dosyası üzerinden hakkında başlatılan kambiyo senetlerine mahsus ilamsız takip neticesinde maliki olduğu 58 ada 16 parsel sayılı taşınmazdaki payının alacağına mahsuben davalıya ihale edildiğini, iradesi fesada uğratılarak cebir ve tehdit altında senedi imzalamak zorunda kaldığını ileri sürerek, davalı adına olan tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
 
 Davalı, ihale işlemi sonucunda taşınmazı iktisap ettiğini, iddiaların yersiz olduğunu belirterek davanın reddini savunmuştur.
@@ -193,6 +213,8 @@ Somut olayda davacı, senedin kendisine zorla imzalatıldığını iddia ederek 
 
 ## Yargıtay 19. HD 2019/5220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567686700)
+
 Davalı vekili, davacı hakkında icra takibinin 16/05/2014 tarihinde açıldığını , davanın 1 yıllık hak düşürücü süreden sonra açıldığı, bu nedenle zamanaşımı süresinin geçtiğini, davacı ...'in toplamda 67.000,00 TL ödeme yaptığının iddia edildiğini, ancak davacının 30/05/2014 tarihli iki adet havale ile 26.500,00 TL ve 5.000,00 TL olmak üzere toplamda 31.500,00 TL ödeme yaptığını, başkaca ödemenin yapılmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -204,6 +226,8 @@ Bölge Adliye Mahkemesince yapılan yargılama neticesinde, İİK.’nun 72/7. m
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün gerekçesinin değiştirilerek düzeltilerek ONANMASINA …
 
 ## Yargıtay 19. HD 2019/5039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555155200)
 
 Davalı vekili,davacıların banka ile aralarlarında akdedilen kredi sözleşmesine kefil olduklarını ve sözleşmeye garantör ve kefil olarak imza attığını, borç ödenmediğinden banka tarafından, kefil olan davalı kooperatiften alacağın tahsil edildiğini, davalının da alacağını tahsil etmek için 08/08/2012 tarih ve 180058 sayılı 50.000,00 TL miktarlı yasal koşulları haiz olan taahhütnameye istinaden icra takibi başlattığını savunarak, davanın reddini istemiştir.
 
@@ -219,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASI
 
 ## Yargıtay 19. HD 2019/4784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567152600)
+
 Davalı vekili, davanın haksız ve hukuki dayanaktan yoksun talepler içerdiğini, dava konusu istirdat talebinin İİK 72 maddesinden kaynaklanmakta olup İİK 72/7 maddesinde göre 1 yıllık zamanaşımı süresine tabi olduğunu, davanın dayanağı olan ibraname ve icra takip dosyasının kapatılması talep tarihinin 05/03/2009 tarihi olup yaklaşık 8 yıl geçtikten sonra davacı tarafından önce ihtarnamenin keşide edildiğini ardından işbu davanın açılmasının kötü niyetli olduğunu savunarak davanın reddine karar verilmesini talep istemiştir.
 
 İlk derece mahkemesince yapılan yargılama neticesinde, dava konusu keşidecisi ... lehtarı ... olan 26.03.2008 tanzim, 26.04.2008 ödeme tarihli 400.000.TL tutarlı bononun sadece iki imza atılarak boş olarak davacı tarafından davalıya verildiği, senedin diğer kısımlarının davalı tarafından doldurulduğu ve bedelsiz olduğunun iddia edildiği, senet karşılığının icra takibi üzerine 05.03.2009 tarihi itibariyle tahsil edildiği hususunun taraflar arasında ihtilafsız olduğu , dava dilekçesinde dava ‘alacak davası’ olarak nitelendirilmiş olmakla birlikte bu dava İİK 72. maddesinde düzenlenen istirdat davası niteliğinde olup maddenin 7. fıkrası uyarınca ödeme tarihinden itibaren 1 yıllık süre içerisinde açılması gerektiği, davacı taraf davacının eyleminin ‘açığa atılmış imzanın kötüye kullanılması’ suç tipine uygun düştüğünü ileri sürerek TCK’nundaki uzatılmış zamanaşımı hükümlerine tabi olduğunu ileri sürmekle birlikte İİK 72/7. maddesindeki süre bir zamanaşımı süresi değil hak düşürücü süre olduğu, İcra takibine konu alacağın 05.03.2009 tarihinde tahsil edildiği, istirdat davasının, alacağın tahsil tarihine göre en geç 04.03.2010 tarihine kadar açılması gerekirken hak düşürücü süre
@@ -231,6 +257,8 @@ geçirildikten sonra tahsil tarihinden yaklaşık 7 yıl 9 ay sonra açıldığ�
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/1674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492139700)
 
 Davalı vekili, davanın İİK'nın 72/VII de belirtilen 1 yıllık hak düşürücü sürede açılmadığından süreden reddini, esas yönünden ise davacının istirdada konu bir alacağının olmadığından esastan reddini talep etmiştir.
 
@@ -246,6 +274,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 15. HD 2019/1272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500500700)
+
 İstirdat davası, İcra İflas Kanunu 72. maddede düzenlenmiştir. Borç ödendikten sonra açılacak dava istirdat davası olup bu davanın da İİK'nın 72/VII. maddesi uyarınca borcun ödendiği tarihten itibaren 1 yıllık hak düşürücü süre içinde açılması gerekir. Somut olayda, iş sahibi tarafından ... 7. İcra Müdürlüğü'nün 2002/4820 sayılı dosyasında başlatılan takip sonucunda davacının takip bedelini 05.09.2003 tarihinde icra dosyasına …
 
 …
@@ -253,6 +283,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı karşı davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün temyiz eden davalı karşı davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/9308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447485600)
 
 Davacı , davalı şirketin, kendileri aleyhine........ faturaya dayalı takip yaptığını, takibin kesinleştiğini, icra tehdidi altında borcu kısmen (16.07.2010 tarihinde 9200 TL, 23.08.2010 tarihinde 54.422 TL, 12.06.2012 tarihinde de 100.00 TL olmak üzere) ödediğini, halen bakiye 1.113,39 TL borçları olduğunu, davalı tarafla ticari bir ilişkilerinin olmadığını ileri sürerek, İİK'nun 72. maddesi gereğince ödedikleri paranın istirdatına ve bakiye borçtan dolayı (1.113,39 TL'den) borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -268,6 +300,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle davacı vekilinin sair kara
 
 ## Yargıtay 23. HD 2018/5573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470220100)
+
 Davacı vekili, müvekkilinin davalı şirkete 2009 yılından itibaren depolama hizmeti verdiğini, müvekkilinin davalıdan depolama alacağı olduğu halde davalı tarafından haksız olarak, müvekkili aleyhine "fazla ödenen soğuk hava depolama ücreti istirdatı talepli" ilamsız ... takibi başlatıldığını, müvekkilinin itiraz süresini kaçırarak takibin kesinleştiğini ileri sürerek ... .... ... Müdürlüğünün 2012/487 Esas sayılı dosyasında borçlu olmadıklarının tespitini ve % 40 kötü niyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı şirketin ....05.2012 tarihinde ... dosyasına ödeme yaptığını, davayı ise 01.04.2014 tarihinde açtığını, İİK'nın 72/.... maddesine göre ... senelik dava açma süresinin geçtiğini savunarak davanın reddini istemiştir.
@@ -281,6 +315,8 @@ Davada, davacının ... dosyasına borcu depo ettiği tarih (....05.2012) ile pa
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/2275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421840900)
 
 Davalı, davanın istirdat davası olduğunu, süresinde açılmadığını, ceza davası kararının hatalı olduğunu, davacının yanında çalışırken davacıdan alacağının olduğunu savunarak davanın reddini istemiştir.
 

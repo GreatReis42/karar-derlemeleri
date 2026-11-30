@@ -87,6 +87,8 @@ Davacının icra inkar, davalının kötü niyet tazminatı istemlerine gelince;
 
 ## Ankara BAM 21. HD 2026/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204595700)
+
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin asıl borçlu veya kefil sıfatıyla herhangi bir borcu bulunmadığı, müvekkillerinden alınan kefaletlerin geçersiz olduğunu, kefalete ilişkin eş rızalarının bulunmadığını, aynı miktarda alacağa ilişkin olarak müvekkili ... şirketi hakkında açılan itirazın iptali davası bulunduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -107,6 +109,8 @@ Ankara Batı Asliye Ticaret Mahkemesi'nin 16/06/2021 tarih 2019/678 Esas 2021/45
 
 ## Ankara BAM 21. HD 2026/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201602900)
+
 Davalılar vekili cevap dilekçesinde özetle; dava dışı asıl borçlunun konkordato talebinde bulunduğunu, kefil sıfatı bulunan müvekkillerine hesap kat edilerek ödeme talebine ilişkin ihtarname gönderilmesinin usul ve yasaya aykırı olduğunu, borçlunun konkordato talebinde bulunmasının haklı fesih sebebi sayılacağına yahut borcu muaccel hale getireceğine ilişkin hükümlerin, borçlunun konkordato yoluna başvurması durumunda uygulanamayacağını, müvekkilinin davacı bankaya borcunun bulunmadığını, müvekkillerinin asıl borçluya ait doğmuş ve doğacak kredi borçlarından dolayı banka tarafından ibra edildiğini, kefaletlerinin sonlandırıldığını bildirerek davanın reddini, %20 oranında kötü niyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -126,6 +130,8 @@ Davacı yan genel kredi sözleşmesinden kaynaklanan kredi alacağı bulunduğun
 Bu durumda mahkemece, davacı bankanın ibra etmesi nedeniyle alacaklı olmadığını bildiği halde davalılar aleyhine dava konusu icra takibini başlatmakta, takip tarihi itibarıyla haksız olduğu gibi kötüniyetli bulunduğu, mahkemenin ret gerekçesinde de açıkça belirtildiği üzere ibranamedeki tek imzanın davacı bankayı bağlamayacağına yönelik davacı itirazının hakkın kötüye kullanılması niteliğinde olduğu gözetilerek davalı yararına kötüniyet tazminatına hükmedilmesi gerekirken kötüniyet tazminatı talebinin reddine karar verilmesinde isabet görülmemiştir.
 
 ## Kayseri BAM 6. HD 2026/153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190740200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı ile olan satış sözleşmesinden kaynaklı alacağının tahsili amacıyla Kayseri Genel İcra Müdürlüğünün ... Esas sayılı dosyası ile takip yapıldığını, davalının itirazı ile takibin durduğunu, davalı itirazının haksız ve dayanaksız olduğunu, icra dosyası kapsamında yer alan faturalardan kaynaklanan satış bedellerini davalının ödemediğini, belirterek itirazın iptaline karar verilmesini mahkemeden talep etmiştir.
 
@@ -153,6 +159,8 @@ Davanın takibe bağlılığı alacağın miktarı bakımından söz konusu oldu
 Taraf vekillerinin istinaf başvurusunun ayrı ayrı kabulüne, kararın 6100 sayılı Kanunun 353/1-a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2026/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194521300)
 
 Davalı şirketi vekili cevap dilekçesinde özetle; davalının cari hesaptan doğan borcu olan miktarı ferileriyle birlikte ödediğini, davacı şirkete ödemekle yükümlü olunan hiçbir borç kalmadığını, davacının, davalı aleyhine başlatılan icra takibi neticesinde düzenlenen ödeme emrinin 19.12.2013 tarihinde tebliğ edilmesi ile, ödeme emrine kısmi itirazda bulunduklarını, davalının davacıya cari hesap nedeni ile 783,10 TL ferileriyle birlikte kabul ederek ödediğini, davalının davacıya 6.061,43 TL cari hesap alacağı olduğu yönündeki iddiasının mesnetten yoksun olduğunu, bunun ticari defterlerin incelenmesi ile anlaşılacağını, somut olayda icra inkar tazminatı talep edilmesi şartları bulunmadığından davacının icra inkar tazminatı talebinin de reddinin gerektiğini, fazlaya ilişkin hakları ve davacı tarafın delillerine karşı delil sunma hakları saklı kalmak kaydıyla haksız ve kötüniyetli açılan davanın reddine, davacının İİK md.67 uyarınca %20’den az olmamak üzere tazminata mahkum edilmesini, yargılama gideri ve vekâlet ücretinin davacıya yükletilmesine karar verilmesini talep etmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 3. D. 2017/4515 E., 2021/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687502000)
+
 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 58. maddesinde, kendisine ödeme emri tebliğ olunanların böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında itirazda bulunabileceği, aynı Kanunun "üçüncü şahıslardaki menkul malların, alacak ve hakların haczi" başlıklı 5479 sayılı Kanun'un 5. maddesiyle değişik 79. maddesinin 1. fıkrasında, hamiline yazılı olmayan veya cirosu kabil senede dayanmayan alacaklar ile maaş, ücret, kira vesaire gibi her türlü hakların ve fiilen tutanak düzenlemek suretiyle haczi kabil olmayan üçüncü şahıslardaki menkul malların haczi, borçlu veya zilyet olan veyahut alacak ve hakları ödemesi gereken gerçek ve tüzel kişilere, kurumlara haciz keyfiyetinin tebliği suretiyle yapılacağı, üçüncü fıkrasında haciz bildirisi tebliğ edilen üçüncü şahsın borçlu olmadığı veya malın yedinde bulunmadığı veya haczin tebliğinden önce borcun ödendiği veya malın tüketildiği ya da kusuru olmaksızın telef olduğu iddiasında ise durumu, haciz bildirisinin kendisine tebliğinden itibaren yedi gün içinde tahsil dairesine yazılı olarak bildirmek zorunda olduğu, üçüncü şahsın süresinde itiraz etmemesi halinde, mal elinde ve borç zimmetinde
 sayılacağı ve hakkında bu Kanun hükümlerinin tatbik olunacağı kurala bağlanmıştır.
 
@@ -30,6 +32,8 @@ Paraya ilişkin işlemler, ihdas edici (attributif) olabileceği gibi, önceki i
 Esasen İçtihadı Birleştirme Kurulu geri istenecek aylık fazlasının amme alacağı olduğunu kabul etmektedir; bu görüşe rağmen memura yapılan ilk ödemeden itibaren sadece 90 günlük zamanaşımı süresi tanınması, genellikle teftiş, soruşturma, araştırma sonucu yanlış olduğu anlaşılarak yasaya uygun şekilde 90 günden sonraları düzeltilebilen intibak işlemlerinin parasal yöndeki uygulamasına fiilen kesinlikle engel olacağından, Yüksek Kurulca benimsenen «yanlış intibak sonucu ödenen fazla para istirdat edilebilir» kuralıyla da çelişkiye düşer.
 
 ## Yargıtay HGK 2024/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094795700)
 
 Davacı ... (Bakanlık) vekili dava dilekçesinde; Jandarma Dikimevi Müdürlüğü ve Lojistik Komutanlığı Destek Kıtaları Komutanlığı işçi ücretleri ile ilgili Ankara Defterdarlığı Jandarma Saymanlık Müdürlüğü tarafından yapılan inceleme sonucu işçilere izne ayrılmadıkları hâlde izne ayrılmış gibi gösterilerek fazla ve yersiz izin ücreti ödendiği ve buna bağlı olarak da 2001-2003 yılları arasında Sosyal Güvenlik Kurumu adına 15.190,00 TL tutarında fazla ve yersiz prim kesintisi yapıldığı anlaşılarak yersiz ödemenin yasal faizi ile birlikte tahsili için Ankara 17.
 
@@ -42,6 +46,8 @@ Davalı ...
 Somut olayda Özel Dairenin dava tarihi 07.01.2013 olarak kabul edilerek istirdat konusu primlerin işçi ve işveren hissesine düşen kısımlarının ne kadar olduğu ve primlerin kimler tarafından, hangi tarihte ödendiği de araştırılarak zamanaşımı ve alacağın esası bakımından elde edilecek sonuca göre bir karar verilmesi gerektiğine yönelik bozma kararına karşı verilen davanın kabulüne ilişkin direnme kararının Hukuk Genel Kurulunca usulden bozulmasından sonra, Mahkemece bu kez Özel Dairenin bozma kararı doğrultusunda bilirkişiden rapor hazırlaması istenilerek ilgili bilirkişi raporu doğrultusunda dava tarihi dikkate alındığında 07.01.2003 tarihinden önceki prim tutarlarının zamanaşımına uğradığı, ayrıca işçi hissesinin işverene iadesinin mümkün olmadığı gerekçesiyle davanın kısmen kabulüne, 6.053,64 TL'nin faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir. Görüldüğü üzere ortada kanunlarla belirlenen ve Hukuk Genel Kurulunun görev alanına giren bir karar bulunmadığından taraf vekillerinin bu karara yönelik temyiz itirazlarının Özel Dairece incelenmesi gerekmektedir.
 
 ## Yargıtay HGK 2023/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919422100)
 
 4\.
 
@@ -58,6 +64,8 @@ Davalı vekili; taraflar arasındaki acentelik ilişkisinin kurulması esnasınd
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847728200)
 
 Davacı vekili asıl dava dilekçesinde; müvekkili şirkete 2014/17273 numaralı takip dosyası üzerinden gönderilen ödeme emrinin 2012/8. ve 2013/12. aylara ilişkin idari para cezaları ve gecikme zammı olmak üzere toplam 12.597,68TL borçla ilgili olduğunu ancak idari para cezalarının yasal dayanağının bulunmadığını ileri sürerek ödeme emrinin iptalini talep etmiştir.
 
@@ -79,6 +87,8 @@ Bir (1) numaralı uyuşmazlık yönünden davalı ... Kurum vekilinin temyiz iti
 
 ## Yargıtay HGK 2022/1556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861704600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine kredi kartı borcu nedeniyle icra takibi başlatıldığını belirterek, dosyanın zamanaşımına uğraması nedeniyle müvekkilinin borcunun olmadığının tespitine; bu iddia reddedilirse, ilgili faiz ve avukatlık ücretinin 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un (TKHK) 5. maddesine aykırı olması sebebi ile geçersiz sayılmasına ve yasal faiz uygulanarak borcun tespitine; bu talep de kabul edilmez ise 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 120. ve 88. maddeleri uyarınca faiz hesaplaması yapılarak borcun tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -97,6 +107,8 @@ Mahkeme tarafından yapılan bilirkişi incelemesi sonucu kredi kartları kullan
 
 ## Yargıtay HGK 2021/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686735500)
+
 Davacı vekili dava dilekçesinde; davalı ... (SGK/Kurum) tarafından 1052559 sicil numaralı dava dışı Vega Sistem Özel Güvenlik İnş.
 
 …
@@ -109,6 +121,8 @@ Gaziantep Bölge Adliye Mahkemesi (BAM) 10. Hukuk Dairesinin 18.10.2018 tarihli 
 Şti. arasında var olduğu iddia edilen gayri resmi ilişkilerin kendi iç ilişkileri ve sorumlulukları olduğu, bu nedenle mevcut delillere göre prim tahakkuku ve ödeme dönemlerinde müdür ya da ortak sıfatı bulunmayan davacının şirketin dava konusu borçlarından sorumlu tutulamayacağı, kaldı ki 2006/5 dönemine ait 58.09TL dışındaki tüm borçların zamanaşımına uğradığı gerekçesiyle davacının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının Hukuk Muhakemeleri Kanunu’nun (HMK) 353/1-b-2. maddesi uyarınca esas hakkında yeniden karar verilmek üzerine kaldırılmasına ve davanın kabulü ile davacının 2008/13500, 2008/13501, 2012/22201 ve 2012/22202 takip numaralı ödeme emirlerine konu alacaklardan borçlu olmadığının tespitine, icra takiplerinin davacı yönünden iptaline karar verilmiştir.
 
 ## Yargıtay HGK 2021/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685815800)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 18.01.2001-06.03.2002 tarihleri arasında Neslin Turizm Restoran Akaryakıt Tic. Ltd.
 
@@ -128,6 +142,8 @@ Somut olayda; mahkemece Özel Dairenin birinci bozma kararına uyularak yapılan
 
 ## Yargıtay HGK 2021/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660716500)
+
 Davacı ... (Bakanlık) vekili dava dilekçesinde; Jandarma Dikimevi Müdürlüğü ve Lojistik Komutanlığı Destek Kıtaları Komutanlığı işçi ücretleri ile ilgili Ankara Defterdarlığı Jandarma Saymanlık Müdürlüğü tarafından yapılan inceleme sonucu, işçilere izne ayrılmadıkları hâlde izne ayrılmış gibi gösterilerek fazla ve yersiz izin ücreti ödendiği ve buna bağlı olarak da 2001-2003 yılları arasında Sosyal Güvenlik Kurumu adına 15.190,00TL tutarında yersiz prim kesintisi yapıldığı anlaşılarak bu ödemenin yasal faizi ile birlikte tahsili için Ankara 17.
 
 …
@@ -144,6 +160,8 @@ Ancak, Dairemizce yapılan ilk bozma sonrası “davacıda” yanılmanın anla�
 Davalı ... vekilinin temyiz itirazlarının kabulü ile, direnme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2020/182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602257200)
 
 4\.
 
@@ -163,6 +181,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2020/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602256100)
+
 4\.
 
 …
@@ -178,6 +198,8 @@ Kurum alacağı için 6183 sayılı Kanun'un 55. maddesi uyarınca düzenlenip, 
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenler ile yukarıda açıklanan ilave gerekçelerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579556400)
 
 Davacı vekili 03.10.2013 tarihli dava dilekçesinde; Davalı Sosyal Güvenlik Kurumu tarafından dava dışı Nite Turizm A.Ş.'nin borçlarından dolayı müvekkiline şirket müdürü sıfatı ile 2013/17950 ve 2013/17951 takip nolu ödeme emirlerinin gönderildiğini, müvekkilinin hiç bir zaman dava dışı şirketin A grubu imza yetkilisi veya müdürü olmadığını, ayrıca 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun gereğince borçların şirketten tahsil edilememesi hâlinde ikinci sırada kanuni temsilcilerin takip edileceğini, kanuni temsilcilerinin şahsi mal varlıklarından kamu alacağının kısmen ya da tamamen tahsil edilememesi durumunda bu kez şirkette mevcut olan hisse oranlarına göre ortakların şahsi mal varlıklarına gidilebileceğini belirterek ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
@@ -200,6 +222,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510779200)
+
 Mahkemece; 7 günlük hak düşürücü süre içerisinde dava açılmadığı belirtilerek davanın reddine karar verilmiştir.
 
 …
@@ -214,6 +238,8 @@ Yukarıda açıklanan yasal düzenleme ve açıklamalar uyarınca; 6183 sayılı
 Anılan Kanunda borçlulara menfi tespit davası açmasına olanak veren açık bir düzenleme olmadığı, tahsil edilmesi istenen alacağın kamu alacağı niteliğinde imtiyazlı olup, sürüncemede kalmadan, hızla tahsilinin sağlanmasının amaçlandığı, yedi günlük itiraz süresinin hak düşürücü süre olduğu, hakimin tahkikata başlamadan önce hak düşürücü süreler ve zamanaşımı hakkındaki itirazlar ve def’ileri inceleyerek karara bağlaması gerektiğine ilişkin Hukuk Muhakemeleri Kanunun 142. maddesi hükmü gözetildiğinde, yerel Mahkemenin usule, yasaya ve yerleşik içtihatlara uygun olan direnme kararının onanması düşüncesinde olduğumuzdan, sayın çoğunluğun işin esasına girilerek, davacının dava dışı spor kulübünün üst düzey yönetici ve yetkilisi olup olmadığının araştırılması, temsil ve ilzam yetkisine sahip kimselerden olmadığının anlaşılması halinde davanın süresinde olduğunun kabulü, temsil ve ilzam yetkisine sahip kimselerden ise davanın hak düşürücü süre nedeniyle reddine karar verilmesi gerektiğine ilişkin bozma görüşüne katılamıyoruz.
 
 ## Yargıtay HGK 2016/961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252817000)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -233,13 +259,19 @@ Yukarıda (II) numaralı bentte açıklanan nedenlerle, davacı/borçlu vekilini
 
 ## Yargıtay HGK 2015/2328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328987800)
+
 Açıkladığım nedenlerle, borçlu vekili tarafından 11.01.208 vade tarihli senet için menfi tespit davası açılıp bu senet bedelinin dava değeri olarak gösterilmesi, zamanaşımı itirazına konu senetler için harç yatırılmamış olması, borçlu vekilinin de bu senetlere ilişkin dava açmadığına yönelik iradesini 21.11.2011 tarihinde dilekçe ile ortaya koyması, HMK'nun 24/2. (HUMK'nun 79. m.) maddesi gereğince, hiç kimse kendi lehine olan davayı açmaya veya hakkını talep etmeye zorlanamayacağı nedeniyle, borçlu vekilinin zamanaşımına dayalı icranın geri bırakılması talebine konu Kadıköy 5. İcra Müdürlüğü'nün 2007/11625 Esas sayılı dosyası yönünden açılmış bir davanın söz konusu olmadığı, bu nedenle zamanaşımının kesilmediği, mahkemenin direnme kararının yerinde olduğu, bu nedenle onanması gerektiği kanaatinde olduğumdan sayın çoğunluğun bozmaya yönelik görüşlerine katılmıyorum.
 
 ## Yargıtay HGK 2013/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77406600)
+
 3201 sayılı Yasa gereği yurtdışında geçen sürelerin borçlanılabilmesi için, yurda kesin dönüş şartı bulunmamakta olup; anılan Yasanın 6. maddesi gereğince, borçlanılan süreler gözetilerek yaşlılık aylığı bağlanabilmesi için, yurtdışındaki çalışma veya çalışmaya dayalı yardım ilişkisinin sona ermesi gerekmektedir. Mahkemece, 05.04.2000 tarihine kadar ikamete dayalı yardım aldığı anlaşılan davalılar murisine, 05.04.2000 tarihinden sonra ödenen yaşlılık aylıkları istirdat edilemez ise de; sigortalının, 05.04.2000 tarihi ve öncesinde ödenen aylıklara hak kazanamayacağı, ilk itirazlardan olan zamanaşımı itirazının da delillerin toplanmasına ilişkin ara karar gereğinin yerine getirilmesine kadar ileri sürülmediği gözetilerek; Kurum’un, istirdada konu alacağı 5510 sayılı Yasanın 96. maddesinde belirtilen şartlara göre belirlenip, sonucuna göre karar verilmesi gerekirken; sigortalının sağlığında ödenen aylıkların tüketildiği ve terekeye dahil olmadığı gerekçesi ile, davanın reddine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
 
 ## Yargıtay HGK 2010/253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76854500)
 
 Mahkemece, 1999 tarihinden itibaren ticari faaliyeti bulunmayan davacıya 2003-2006 yılları arası dönem için aidat borcu tahakkuk ettirilmesinin yasaya uygun olmadığından sözedilerek davanın kabulü ile davacının icra takip dosyasında davalıya borçlu bulunmadığının tesbitine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187259500)
+
 DELİLLER: Bakırköy 7. İcra Müdürlüğünün ... Esas sayılı takip dosyası incelendiğinde; davacı / alacaklı sigorta şirketinin, davalı / borçlu şahıs aleyhine 484.310,93-TL asıl alacak, 1.880,85 -TL işlemiş faiz olmak üzere toplam 486.191,78 -TL alacağının tahsilinin talep edildiği, asıl alacağa işleyecek % 15,75 avans faizi ile icra masrafı, vekalet ücreti ile birlikte tahsili için 21/09/2022 tarihinde ilamsız icra takibine geçildiği, borçluya ödeme emrinin 03/10/2022 tarihinde tebliği üzerine borçlunun yasal süre içinde 05/10/2022 tarihinde borca ve ferilerine itiraz ettiği, bu nedenle takibin durduğu, itirazın iptali davasının bir yıllık yasal süresi içinde açıldığı anlaşılmıştır.Taraflar arasında imzalanan Franchise Sözleşmesi incelendiğinde; ...
 Mücevherat franchise alan, davacının franchise veren olarak sözleşmeyi imzaladıkları, davalı ...'nın sözleşmeyi kefil olarak imzaladığı, sözleşme tarihinin 04/01/2021 olduğu , Sözleşmenin 13.1. maddesi uyarınca, Franchise alanın taraflar arasında doğabilecek ihtilaflarda ve alacak-borç ilişkilerinin belirlenmesinde Franchise verenin defter kayıt ve belgeleri ile mikrofilm ve bilgisayar kayıtlarının kayıtsız şartsız kesin delil niteliğinde olduğunu kabul, beyan ve taahhüt ettiği, işbu maddenin taraflar arasında delil sözleşmesi yerine kaim olmak üzere tanzim edildiğinin yazıldığı tespit edilmiştir.İlk derece mahkemesince bilirkişi mali müşavir ...'tan alınan 14/10/2023 tarihli raporunda özetle; davacı yanın düzenlemiş olduğu ve davalı yan ticari defterlerinde kayıtlı olmayan mal satışı faturalarına ilişkin fatura içeriklerinin davalı yana teslim edildiği yönünde kanaate varılması halinde davacı yanın takip tarihi itibariyle davalı yandan 484.310.92 TL alacaklı olduğu, aksi yönde kanaate varılması halinde ise, davalı yandan 13.817,79 TLalacaklı olduğunun kabulünün gerekeceği, Mahkemece davacı yanın takip tarihi itibariyle 484.310,92 TL alacaklı olduğu yönünde kanaate varması
 halinde,davacı yanın takip öncesine ilişkin talep edebileceği faiz tutarının 2.507,80 TL olduğu, mahkemenin davacı yanın takip tarihi itibariyle 13.817,79 TL …
@@ -31,6 +33,8 @@ halinde,davacı yanın takip öncesine ilişkin talep edebileceği faiz tutarın
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185602600)
 
 Davacı vekili dava dilekçesi ile; taraflar arasında harita ölçüm işlerinin yapılması için yapılan sözleşme gereği müvekkilinin hizmeti yerine getirdiğini, hizmet sonucu düzenledikleri 109.350,61 TL faturanın ödenmemesi üzerine işlemiş faizi ile birlikte tahsili icin 02.10.2020 tarihinde İstanbul Anadolu 10. İcra Dairesi'nin ...
 
@@ -52,6 +56,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 bendi gereğince esas
 
 ## Adana BAM 9. HD 2025/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167360500)
+
 Dava, itirazın iptali istemine ilişkin olup, istinafa tabi uyuşmazlık ise ihtiyati haciz istemine ilişkindir.
 
 İlk derece mahkemesince verilen 12/06/2025 tarihli ara kararı ile; davacı vekilinin ihtiyati haciz talebinin reddine dair karar verilmiştir.
@@ -61,6 +67,8 @@ Dava, itirazın iptali istemine ilişkin olup, istinafa tabi uyuşmazlık ise ih
 Tüm dosya kapsamından, davacı tarafından, davalıya verilen oto kiralama hizmeti nedeniyle düzenlenen fatura bedellerinin ödenmediği iddia edilerek, bu hususta başlatılan icra takibine yapılan itirazın iptali istemi ile açılan davada, ihtiyati haciz kararı verilmesi talep edilmiş ise de, ihtiyati haciz kararı verilebilmesi için ihtiyati haciz talep eden alacaklının rehinle temin edilmemiş muaccel alacağının varlığını kesin olmasa da mahkemede kanaat oluşturacak ölçüde yaklaşık olarak ispat etmesi gerektiği, tüm dosya kapsamı ve ihtiyati haciz talep eden davacı tarafından dayanılan belgeler gözetildiğinde, muaccel bir alacağın varlığını ispat hususunda dosya kapsamında yeterli delil bulunmadığı, ihtiyati haciz talebine konu alacağın varlığı ve miktarının yargılamayı gerektirdiği, bu aşamada ihtiyati haciz için yaklaşık ispat şartının gerçekleşmediği anlaşıldığından ilk derece mahkemesince, ihtiyati haciz talebinin reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İstanbul BAM 17. HD 2025/1692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185203200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin eski milli futbolcu olduğunu, davalı tarafın müvekkilinin şöhretinden yararlanmak istediğini, bu kapsamda davalının müvekkili ile reklam sözleşmesi yapmak istediğini, müvekkilinin de davalı ile işbirliği sözleşmesi imzalanacağına güvenerek mail yoluyla çeşitli yazışmaların yapıldığını, daha sözleşme imzalanmadan müvekkilinin davalı tarafından Erzurum iline götürüldüğünü, orada çeşitli temaslarda bulunarak davalı şirketin reklam ve pazarlama faaliyetinin yapıldığını, müvekkilinin davalı ile anlaşma yapacağına inanarak bu görüşmeleri yaptığını, davalının müvekkili adına kart vizit bastırdığını, müvekkilinin gidiş - geliş uçak biletleri ile Erzurum da kaldığı süre boyunca tüm masraflarının davalı tarafından ödendiğini, müvekkilinin imzalanacak sözleşme kapsamında çeşitli görüşmeler yaptığını, fakat davalı tarafın dürüstlük kuralına aykırı olarak müvekkilinin hak ettiği ücreti ödemediğini, bunun üzerine yapılan iş karşılığında davalı adına takibe konu faturanın düzenlenerek ödenmesinin istenildiğini, borcun ödenmemesi üzerine davalı hakkında icra takibi başlatıldığını, davalının haksız yere takibe itiraz ettiğini belirterek itirazın
 iptali ile takibin devamına ve davalı aleyhine %20 den az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
@@ -84,6 +92,8 @@ Açıklanan nedenlerle; ilk derece Mahkemesince tesis edilen kararda usul ve yas
 
 ## İstanbul BAM 43. HD 2025/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187911200)
+
 Dava; ticari satım sözleşmesinden kaynaklanan açık hesap alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -98,6 +108,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 43. HD 2025/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183951700)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...dava konusu yük ziyanın konteynerin arızalanmasından kaynaklandığı sonucuna varmış olup konteyner ise davalı tarafından değil dava dışı akdi taşıyan tarafından tedarik edilmiştir. Davalının fiili taşıyan sıfatıyla sorumlu olduğu süre,konteynerin aktarma limanında gemiden boşaltılması ile sona ermekte olup, burada konteynerin tamiri amacıyla geçen sürede yükün muhafazası için tedbir alma yükümlülüğü taşımanın tamamını üstlenmiş olan akdi taşıyana aittir.
 
 …
@@ -110,6 +122,8 @@ A isimli gemiye yükleneceği ve nihai teslim yerinin Toronto olduğu görülmü
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180267100)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkil şirket 29/04/2017 tarihli ve 30052 sayılı Resmi Gazete'de yayınlanan 690 karar sayılı Kanun Hükmünde Kararnamenin 73. Md. Gereği harçtan muaf olduğu, Bankacılık Kanunu 140.
 
@@ -125,6 +139,8 @@ Davalının istinaf başvurusunun KISMEN KABULÜ İLE, Bakırköy 5. Asliye Tica
 
 ## İstanbul BAM 43. HD 2025/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184180900)
+
 Sudan , nihai varış yeri yazılı olmayan taşımaya ilişkin navlun ücreti açıklaması ile 17.500 USD tutarında fatura düzenlendiği, davaya konu taşımanın davacı sigorta şirketi tarafından sigortalandığı, hasar ihbarında bulunulması üzerine ekspertiz raporu alındığı, tespit edilen hasar bedelinin 318.256,10 TL olarak 21.07.2020 tarihinde sigortalıya ödendiği, 17.07.2020 tarihli temlik belgesi ile davacı sigorta şirketinin, ödenen tazminata istinaden 3. Şahıslara karşı yasal talep ve dava haklarını temlik aldığı anlaşılmıştır.Davacı tarafça davalı hakkında İstanbul Anadolu 9. İcra Müdürlüğünün ... Esas sayılı dosyasında "Sigortalı emtianın ... palakalı araç ile Sudan'da yapılan dahili nakliyesi sırasında oluşan hasar sebebiyle ödenen tazminatın rücuen tahsili" borcun sebebi gösterilerek 318.256,10 TL alacağın tahsili istemiyle 23.07.2020 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı taraf, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Davalı ile dava dışı ... Holding A.Ş. Arasında 01.09.2018 tarihinde 1 yıl sürelli uluslararası taşıma sözleşmesi imzalanmış olup, ...
 İnşaat AŞ'nin de bulunduğu grup şirketleri ile ... Holding A.Ş.'nin taşıtan, davalının taşıyıcı olduğu bu sözleşmede, sözleşmenin konusunun ... Holding ve iştirak firmalarının talebi üzerine e mail yoluyla yapılan tüm taşıma anlaşmaları olduğu, sözleşmenin 4.I.maddesinde taşınan emtiaların (hırsızlık, yangın, yağma, emniyeti suistimal, kaza, ıslanma veya dikkatsizlik ve tedbirsizlik, gerekli önlemlerin alınmaması vb) her ne şekilde olursa olsun zayi olması veya hasar görmesi halinde taşıyan durum ile ilgili mahalli yetkili mercilerce (polis, jandarma...) bildirim yaparak resmi şekilde tutanak tutturup taşıtana derhal bildirmek ve belgeleri sunmak zorunda olduğu , sözleşmenin 4.
 
@@ -133,6 +149,8 @@ Sudan , nihai varış yeri yazılı olmayan taşımaya ilişkin navlun ücreti a
 KARAR : Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182224600)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili tarafından, ... Turizm Yatırımları ve Tic. A.Ş. aleyhine su ve hizmet bedellerinin tahsili için Bodrum 2.
 
@@ -146,6 +164,8 @@ TTK'nın 547. maddesi, ek tasfiye başlığı altında; "Tasfiyenin kapanmasınd
 HMK'nın 353/1.b.1 maddesi uyarınca, davalı tasfiye memurunun istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/1655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185441000)
 
 İİK'nın 63/2. maddesinde "...Borçlu itiraz sebeplerini değiştirmez ve genişletemez..." düzenlemesi bulunmasına göre davacı alacaklının da takip talebine sonradan belge ekleyebilmesi ve takip talebine eklemediği belgeyi itirazın kaldırılması davasında bu belgeye dayanması mümkün değildir.Alacaklı, dar yetkili icra tetkik hukuk mahkemesi yerine doğrudan genel mahkeme de itirazın iptali davası açtığı taktirde alacaklının elinde İİK 68-68a maddelerinde belirtilen belgelerden birisi olabilir ya da olmayabilir. Bu durumda davanın konusu normal bir alacak davası ile aynı olup, dava normal bir alacak davasının tabi olduğu usul ve ispat kurallarına tabidir.Yargıtay Hukuk Genel Kurulunun 08.03.2022 tarihli ve 2019/(19)11-718 E., 2022/274 K. sayılı ilamı ile Yargıtay Hukuk Genel Kurulunun 11.02.2020 tarihli ve 2017/19-2076 E., 2020/117 K. sayılı ilamında itirazın iptali davasının takip talebiyle sıkı sıkıya bağlantılı olduğu ve takip talebinde dayanılan borç ve borcun sebebi ile bağlılığın asıl olduğu vurgulanmıştır. İtirazın iptali davası müddeabihi takip konusu yapılmış ve borçlunun itiraz ettiği alacak üzerine açılan bir eda davasıdır.
 Madde metninde de açıkça belirtildiği üzere, takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan takip borçlusuna karşı genel mahkemede açılır ve genel hükümlere göre görülür. (Emsal Yargıtay 3. H.D.'nin 2015/18122 Esas, 2016/1805 Karar sayılı 15/02/2016 tarihli ilamı) Davada toplanacak ve ispata ilişkin deliller de takibe konu alacağın niteliği ve niceliğine göre belirlenecektir. Eldeki dava itirazın iptali istemine ilişkin olup, takip dayanağı faturaların takip talebine eklenmemiş olması takip hukukunu ilgilendiren bir husustur. Davacı tarafça dava dilekçesinde borcun sebebini açıklanarak ön inceleme aşamasında dayanak belgeler delil olarak sunulmuş olup, İİK'nun 58. ve 60. Maddeleri gereğince takip talebinde gösterilmesi zorunlu olan borcun sebebinin davaya konu icra takibinde belirtildiği gözetildiğinde bu yönüyle takipte bir eksiklik yoktur.

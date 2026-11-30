@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2026/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202391900)
+
 Uyuşmazlıkların çözümü konusunda temel olarak iki sistem bulunmaktadır. Birincisi, yargı yoluyla uyuşmazlıkların çözümü, diğeri ise yargılama yapılmadan uyuşmazlıkların çözümüdür. Arabuluculuk kurumunu da içine alan bu ikinci sistem, alternatif uyuşmazlık çözüm yöntemi olarak adlandırılmaktadır.
 
 Ülkemizde hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak arabuluculuk, ilk defa 07.06.2012 tarihli ve 6325 sayılı Kanun ile kabul edilmiştir. Daha sonra başta 12.10.2017 tarihinde kabul edilen 7036 sayılı Kanun olmak üzere bazı kanunlarla arabuluculuk, dava şartı hâline getirilmiştir.
@@ -86,6 +88,8 @@ Açıklanan maddi ve hukuki olgulara göre, eldeki davada arabuluculuk dava şar
 
 ## Yargıtay 9. HD 2026/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206375200)
+
 Uyuşmazlık, arabuluculuk dava şartı, davanın türü, zamanaşımı, hizmet süresi, davacının kıdem ve ihbar tazminatları ile fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil alacaklarına hak kazanıp kazanmadığı ile alacakların hesabına ilişkindir.
 
 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 3/1 hükmünde, "Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır." şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Aynı maddenin 2. fıkrasında ise "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.
@@ -97,9 +101,13 @@ Somut uyuşmazlıkta; davacı tarafça sunulan arabuluculuk son tutanağından, 
 
 ## Yargıtay 9. HD 2025/9433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191678700)
+
 Somut uyuşmazlık bu kapsamda değerlendirildiğinde; davacı işveren tarafından, davalı işçi aleyhine ... . İcra Müdürlüğünün 2018/28262 Esas sayılı dosyası ile başlatılan ilâmsız icra takibine borçlu tarafça süresinde itiraz edilmiş olup sözü edilen itirazın iptali için 23.05.2018 tarihinde itirazın iptali davası açılmıştır. 2004 sayılı Kanun'un 67. maddesine göre 1 yıllık hak düşürücü süre içerisinde açılan ve İstanbul 11. Asliye Hukuk Mahkemesinin 2018/250 Esasına kaydedilen sözü edilen davada, 20.12.2018 tarihinde görevsizlik kararı verilmesi üzerine kararın istinaf edilmeksizin kesinleştiği ve dosyanın davacı vekilinin talebi üzerine iş mahkemesine gönderilerek İstanbul 33. İş Mahkemesinin 2019/108 Esasına kaydedildiği ve bu davanın da 03.05.2019 tarihinde arabuluculuk dava şartı yokluğu nedeniyle usulden reddedildiği, kararın taraflarca istinaf edilmeyerek kesinleştiği ve bu kez 14.05.2019 tarihinde arabulucuya başvurulup 12.05.2019 tarihli arabuluculuk son tutanağı ibraz edilerek 28.06.2019 tarihinde işbu davanın açıldığı anlaşılmaktadır.
 
 ## Yargıtay 9. HD 2025/8975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198590200)
 
 Uyuşmazlık, uygulanacak hukuk, iş sözleşmesinin feshi, ücret bakımından arabuluculuk dava şartı, kıdem tazminatı, ihbar tazminatı, hafta tatili ile ulusal bayram ve genel tatil ücreti noktasındadır.
 
@@ -119,6 +127,8 @@ Yukarıda yapılan açıklamalara göre gerek İlk Derece Mahkemesince gerekse B
 
 ## Yargıtay 9. HD 2024/13309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093917300)
+
 Uyuşmazlık, somut itirazın iptali davası yönünden arabuluculuya başvurunun dava şartı olup olmadığı ve arabuluculuk dava şartının gerçekleşip gerçekleşmediği konusundadır.
 
 7036 sayılı Kanun'un "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası şöyledir:
@@ -129,15 +139,21 @@ Uyuşmazlık, somut itirazın iptali davası yönünden arabuluculuya başvurunu
 
 ## Yargıtay 9. HD 2024/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020848600)
+
 Somut uyuşmazlık bu kapsamda değerlendirildiğinde; davacı işveren tarafından, davalı işçi aleyhine ... İcra Müdürlüğünün 2019/2702 Esas ... dosyası ile başlatılan ilamsız icra takibine 22.01.2019 tarihinde itiraz edilmiş, sözü edilen itirazın iptali için 07.03.2019 tarihinde dava açılmıştır. 2004 ... Kanun'un 67 nci maddesine göre 1 yıllık hak düşürücü süre içerisinde açılan ve ... 1. ... Mahkemesinin 2019/215 Esasına kaydedilen sözü edilen dava, ....09.2019 tarihinde arabuluculuk dava şartı yokluğu nedeniyle usulden reddedilmiş; karar, davalı tarafın başvurusu üzerinde istinaf incelemesinden de geçerek 05.03.2020 tarihinde kesinleşmiştir. Kararın kesinleşmesinden sonra 24.03.2020 tarihinde arabulucuya başvurmuş olan davacı vekili, anlaşamama ile sonuçlanan ....04.2020 tarihli arabuluculuk son tutanağını ibraz ederek 21.04.2020 tarihinde işbu davayı açmıştır.
 
 ## Yargıtay 9. HD 2024/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009642000)
 
 Dava şartı olarak arabuluculuğun, sürecinin başından sonuna kadar detaylı kurallara bağlanması, yaşanması muhtemel hak kayıplarının önüne geçilmesi açısından gereklidir. Arabuluculuk ile elde edilmek istenen fayda, işçi ve işveren arasındaki uyuşmazlıkların arabulucu eşliğinde müzakere yoluyla hızlı, çabuk ve ucuz biçimde çözümlenmesidir. Şüphesiz arabulucuğun en önemli aşamalarından biri başvurunun yapılması, diğeri ise arabuluculuk tutanağı düzenlenmesidir.
 
 Somut uyuşmazlıkta İlk Derece Mahkemesince, davacı vekilinin 03.02.2022 tarihli muhtıra ile verilen kesin süreye rağmen süresi içinde arabuluculuk son tutanağının aslını veya arabulucu tarafından onaylanmış örneğini sunmadığı belirtilerek davanın usulden reddine karar verilmiş ise de; davacı tarafça Marmaris 3. Asliye Hukuk Mahkemesinin 2021/101 ... Esasına kaydı yapılan dava açılmadan önce arabuluculuğa başvurulduğu, sürecin anlaşamama ile sonuçlanması üzerine 23.11.2020 tarihli dava şartı arabuluculuk son tutanağının düzenlendiği, 19.03.2021 tarihli müzekkere ile dosyaya delil olarak giren Marmaris 1. Asliye Hukuk Mahkemesinin 2020/59 Değişik ... ... dosyasına 19.02.2021 tarihinde elektronik imzalı dava şartı arabuluculuk son tutanağının ibraz edildiği anlaşılmaktadır. Şu hâlde 7036 ... Kanun'un 3 üncü maddesi ve 6325 ... Kanun'un uygulanmasındaki amaç ve usul ekonomisi gözetildiğinde; arabuluculuk dava şartının yerine getirildiği kabul edilerek değerlendirme yapılması gerekirken yazılı şekilde davanın arabuluculuk dava şartı yokluğundan usulden reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 6. HD 2024/87 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000598300)
 
 7036 sayılı ... Mahkemeleri Kanununun 3. maddesi ‘(1)Kanuna, bireysel veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, ... başvurulmuş olması dava şartıdır. (2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. ... başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir.
 (3) ... kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat ile bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz.’ şeklinde düzenlenmiştir. ... bu maddenin üçüncü fıkrası uyarınca; ... kazaları veya meslek hastalığından kaynaklanan maddi ve manevi tazminat davaları ile bu konulara ilişkin tespit, itiraz ve rücu davalarında arabuluculuk yoluna gidilmesi zorunluluğu aranmamaktadır. Eldeki dava ... kazasından kaynaklanan rücuen tazminat davasıdır. Bu nedenle İlk Derece Mahkemesince, davanın arabuluculuk dava şartı yokluğu nedeniyle usulden reddedilmesi ve Bölge Adliye Mahkemesince davacı vekilinin istinaf başvurusunun esastan reddine karar verilmesi doğru olmayıp yargılamaya devamla sonucuna göre karar verilmesi gerektiğinden hükmün bozulmasına karar verilmiştir.

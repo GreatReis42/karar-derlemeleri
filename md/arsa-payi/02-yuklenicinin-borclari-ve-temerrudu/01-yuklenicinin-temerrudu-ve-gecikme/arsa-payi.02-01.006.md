@@ -69,7 +69,7 @@ Davacı vekili, müvekkili ile davalı kooperatif arasında 03.06.1999 tarihinde
 
 Davalı vekili, davanın reddini istemiştir.
 
-Mahkemece, iddia, savunma, dosya kapsamı ve benimsenen bilirkişi raporuna göre; davacılar murisi Mehmet Ali Yıldız ile davalı kooperatif arasında arsa payı karşılığı inşaat sözleşmesinin usule uygun olarak düzenlendiği, inşaata da davalının savunmasında bildirdiği tarihten çok çok daha önce başlanmış olduğu, ancak, taraflar arasında belirlenen inşaat tamamlanma süresinin ziyadesiyle aşılmış olduğu, taraflar arasındaki sözleşmede, bu süreden sonra emsal kira bedelinin cezai şart olarak ödeneceğinin hüküm altına alındığı, toplam cezai şart miktarı 779.759,40 TL ise de, davacı asilin yargılama süreci içerisinde vefat etmiş olduğu, geriye altı mirasçısının kaldığı, bunlardan dört kişinin davacı sıfatıyla yargılamaya devam ettikleri, toplam bulunan bedelin 4/6'sının değerlendirmeye alındığı, talep edilen cezai şart miktarının 20.000,00 TL olduğu gerekçesiyle, davanın kabulü ile 20.000,00 TL cezai şartın davalıdan, dava tarihinden itibaren yasal faizi ile birlikte tahsili ile davacılara eşit olarak ödenmesine, fazlaya ilişkin hakların saklı tutulmasına karar verilmiştir.
+Mahkemece, iddia, savunma, dosya kapsamı ve benimsenen bilirkişi raporuna göre; davacılar murisi ... ile davalı kooperatif arasında arsa payı karşılığı inşaat sözleşmesinin usule uygun olarak düzenlendiği, inşaata da davalının savunmasında bildirdiği tarihten çok çok daha önce başlanmış olduğu, ancak, taraflar arasında belirlenen inşaat tamamlanma süresinin ziyadesiyle aşılmış olduğu, taraflar arasındaki sözleşmede, bu süreden sonra emsal kira bedelinin cezai şart olarak ödeneceğinin hüküm altına alındığı, toplam cezai şart miktarı 779.759,40 TL ise de, davacı asilin yargılama süreci içerisinde vefat etmiş olduğu, geriye altı mirasçısının kaldığı, bunlardan dört kişinin davacı sıfatıyla yargılamaya devam ettikleri, toplam bulunan bedelin 4/6'sının değerlendirmeye alındığı, talep edilen cezai şart miktarının 20.000,00 TL olduğu gerekçesiyle, davanın kabulü ile 20.000,00 TL cezai şartın davalıdan, dava tarihinden itibaren yasal faizi ile birlikte tahsili ile davacılara eşit olarak ödenmesine, fazlaya ilişkin hakların saklı tutulmasına karar verilmiştir.
 
 …
 
@@ -229,7 +229,7 @@ Diğer yandan, gecikme tazminatı kural olarak sözleşmede kararlaştırılan t
 
 …
 
-SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin diğer temyiz itirazlarının reddine, (1-a) numaralı bentte açıklanan nedenlerle davalılar ... ve ... vekillerinin, (2-b) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, davalılar Birol Cengizoğlu, ... ve ... yararına BOZULMASINA …
+SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin diğer temyiz itirazlarının reddine, (1-a) numaralı bentte açıklanan nedenlerle davalılar ... ve ... vekillerinin, (2-b) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, davalılar ..., ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/4622 K.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160550800)
+
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Davaya konu takip talebi incelendiğinde 2.339,45- USD alacak için ilamsız icra takibine başlandığı, alacaklı, yabancı para alacağının TL karşılığını, takip talebinde göstermek zorunda olup, buna bağlı olarak bu zorunluluğun ödeme emrinde de yerine getirilmesi gerekmekte iken bu zorunluluğa uyulmadığı,buna göre davacı vekili tarafından usulüne uygun başlatılmış bir icra takibinden söz edilemeyeceği,usulüne uygun bir icra takibinin bulunması itirazın İptali davalarında özel dava şartı olduğu anlaşıldığından davanın,HMK'nın 114/2 ve 115/2.maddeleri uyarınca usulüne uygun icra takibine ilişkin özel dava şartı noksanlığı nedeniyle usulden reddine( Davacı vekilinin dava dilekçesinde taraflar arasındaki hukuki ilişkinin antrepo hizmetinden kaynaklandığı ve buna ilişkin Erenköy Gümrük Müşavirliğinden antrepoya ait tüm giriş ve çıkışların istenildiği TBK 574 ve TTK 4 maddesine dayandığı ancak taraflar arasındaki ticari ilişkinin antrepo hizmetinden kaynaklanmadığı, diğer bir ifadeyle taraflar arasındaki ticari ilişkinin Antrepo Depo hizmetinden kaynaklanan her hangi bir
 borç/alacak bulunmadığı hususunun bilirkişi raporu ile de tespit edildiği anlaşılmıştır)," karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -36,6 +38,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 13. HD 2025/846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152172200)
+
 Buna göre, vakıf üniversiteleri, kazanç amacı olmamak şartı ile mali ve idari konular dışında akademik çalışmalar, öğretim elemanlarının sağlanması ve güvenlik yönlerinden Devlet eliyle kurulan yükseköğretim kurumları için Anayasa'da belirtilen hükümlere tabi olarak,Yükseköğretim Kurulunun görüş ve önerisi üzerine kanunla, tüzelkişiliği haiz olmak üzere kurulmakta olup; bu tüzel kişiliğin de, gerek 2809 sayılı Kanun hükümleri ve gerekse Anayasa Mahkemesi kararları uyarınca kamu tüzel kişiliği niteliğinde olduğu tartışmasızdır. (Yargıtay Hukuk Genel Kurulu'nun 13/05/2015 Tarihli, 2014/13-566 Esas ve 2015/1339 Karar sayılı kararı)Türk Ticaret Kanunu'nun 4. maddesinde; tacir olan her iki tarafın ticari işletmesiyle ilgili hususlardan doğan hukuk davaları nispi ticari dava olarak tanımlandıktan sonra, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalar belirlenmiş ve son olarak yalnızca bir tarafın ticari işletmesini ilgilendirmesi koşulu ile havale, vedia ve fikri haklara ilişkin davaların da ticari dava olduğu kabul edilmiştir.
 TTK'nın 5. maddesinde "Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir" hükmü getirilerek görev hususunun kapsamı düzenlenmiştir. HMK'nın 114/1-c maddesi uyarınca mahkemenin görevli olması dava şartı niteliğinde olup, bu husus mahkemece davanın her aşamasında re'sen dikkate alınmalı, dava şartının bulunmaması halinde HMK'nın 115/2. maddesi uyarınca davanın usulden reddine karar verilmelidir.Taraflar arasındaki uyuşmazlık, davacı tarafından ... Üniversitesi adına düzenlenen mal alım satımına ilişkin faturalardan kaynaklanmaktadır. Takip ... Üniversitesi İktisadi İşletmesi adına başlatılmıştır. İtirazın iptali davaları icra takibine sıkı sıkıya bağlı davalardan olup, icra takibinde borçlu ve takibe itiraz eden kim ise davanın ona karşı açılması gerekir. İtirazın iptali davasında Mahkemece HMK'nın 124. maddesi uyarınca takibin tarafının değiştirilmesi mümkün değildir.
 
@@ -45,6 +49,8 @@ Bir davada HMK'nın 124. maddesi uyarınca taraf değişikliği yapılması hali
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun KABULÜ ile;İstanbul 15. Asliye Ticaret Mahkemesi'nin 24/05/2022 Tarihli, 2020/322 Esas ve 2022/423 Karar sayılı kararının HMK'nın 353/1-a4 ve 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149207000)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...davacı tarafın İstanbul Anadolu ... İcra Dairesinin ... esas sayılı dosyası ile 16.975,11 TL asıl alacak üzerinden icra takibi başlattığı, davalı vekilinin icra takibine itiraz etmesi üzerine icra takibinin durduğu, davacı vekilinin talebi üzerine İstanbul Anadolu 5.
 
@@ -73,6 +79,8 @@ Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığ
 
 ## İstanbul BAM 13. HD 2025/693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140490300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 04/12/2024 tarih ve 2021/349 Esas- 2024/890 Karar sayılı kararında;"Dava; davacının davalıdan barbunya emtiası alımı için gönderdiği para karşılığı malın teslim edilmediği iddiası ile 171.000 USD proforma faturaya dayanarak başlattığı takibe itirazın iptali davasıdır.Taraflar arasında barbunya emtiası satım sözleşmesi olduğu, davacının davalıya farklı tarihlerde 1.979.597,90 TL. gönderdiği hususunda uyuşmazlık olmayıp, uyuşmazlık; davacının gönderdiği para karşılığı malın davalı tarafından eksiksiz teslim edilip edilmediği, eksik teslim var ise bakiye davacı alacağının takip tarihi itibariyle tutarı noktalarında toplanmaktadır.... sayılı dosyasının uyap sisteminden mahkememize gönderildiği görülmekle incelenmesinde;Alacaklı....
 
 …
@@ -89,6 +97,8 @@ Bu noksanlık kamu düzeni ile ilgili olup, takibin her safhasında re'sen göz 
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152807300)
 
 Asli müdahilin, müdahale dilekçesi ve beyanlarından, senetleri ...'na vermek üzere ...'a teslim ettiğini, takip alacaklısı ...'a borçlu bulunmadığını beyan ettiği, davalının da senetleri üçüncü kişiden ...'na düzenlenmiş şekilde ...'dan aldığını beyan ettiği, mahkemenin asli müdahale talep edilen (ve bu dava ile sınırlı olarak harcı yatırılan) asıl davada, davalı ...'ın kötü niyetli ve ağır kusurlu olarak senedi iktisap ettiği, iyi niyetli hamil olmadığının tespit edilerek, asıl ve birleşen davada, senetlerin davacı (lehtar) ...'na iadesine karar verildiği anlaşılmakla, asli müdahilin dava dışı yaptığını ileri sürdüğü tüm ödemelerin, dava tarihinden önce olduğu, borçlu olmadığı bir parayı ödediğini ileri sürdüğü anlaşılmakla istirdat yönünde eda davası açmak yerine menfi tespit davası açmakta hukuki yararı bulunmadığı kanaatiyle, mahkemece dava şartı yokluğundan davanın usulden reddi gerekirken, esas yönünden karar verilmesi yerinde olmadığı anlaşılmıştır. Asli müdahilin ... hakkında açtığı dava yönünden yapılan incelemede, İstanbul ....
 İcra Müdürlüğü'nün ... esas sayılı dosyasında ... tarafından asli müdahil aleyhine 27/02/2017 tarihinde dava konusu olan senetlere ilişkin olarak toplam 1.282.483,64 TL. alacağın tahsili amacı ile ilamsız icra takibi başlatıldığı, itiraz üzerine İstanbul 2. ATM 'nin 2017/303 Esas sayılı dosyası ile itirazın iptali davası açıldığı, aynı senetlere ilişkin daha önce açılan eda davası var iken itirazın iptali davasından sonra 15/02/2018 tarihinde menfi tespit davası açmakta asli müdahilin hukuki yararı bulunmadığından asli müdahilin ... aleyhine açtığı davanın dava şartı yokluğundan usulden reddine karar verilmesi gerekirken, esas yönünden karar verilmesi yerinde olmadığı anlaşılmıştır. Tüm bu nedenlerle Asli müdahil vekilinin istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince, Kısmen kabulüne, mahkeme kararınıın kaldırılmasına, yeniden karar verilmesi gerekmiş, asıl ve birleşen davalar yönünden kazanılmış hak ilkesi gereğince aşağıdaki şekilde hüküm kurulmuştur.
@@ -114,6 +124,8 @@ Erken açılan takip nedeniyle, itirazın iptali davasında HMK'nın 114/2 madde
 
 ## Ankara BAM 21. HD 2025/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147949900)
+
 Davacı vekili dava dilekçesinde özetle; davalılardan ......A.Ş.ile müvekkili banka arasında 08.05.2015 tarihli 7.000.000 TL.bedelli kredi sözleşmesi imzalandığını, diğer davalıların bu kredi sözleşmesinde müteselsil kefil olduklarını, kredinin geri ödenmemesi üzerine hesabı kat ettiklerini, verilen süre içerisinde borç ödenmeyince ilamsız icra takipleri yaptıklarını, yapılan takiplerin davalıların haksız itirazı nedeniyle durduğunu iddia ederek davalılardan ......AŞ., .....Ltd.Şti. ve ... yönünden fazlaya ilişkin hakları saklı kalmak kaydıyla Ankara 8. İcra Müdürlüğünün 2015/27608 sayılı takip dosyasından takip konusu edilen 578.931,19 TL nakdi ve toplam 6.364.142,10 TL gayrinakdi alacak üzerinden, davalılardan ... yönünden Ankara 8.
 
 …
@@ -130,6 +142,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsiline yönelik ola
 
 ## Ankara BAM 31. HD 2025/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154978500)
+
 Davalı vekili tarafından dosyaya sunulan istinaf başvurusuna cevap dilekçesinde özetle; İlk derece mahkemesi kararının hukuka uygun olduğunu, bu sebeple istinaf başvurusunun haksız bulunduğunu, her ne kadar davacı vekilinin, icra takibine konu edilen kesintinin müvekkili davacının hakedişlerinden yapıldığını ileri sürmekte ise de gerek dava dilekçesindeki beyanlardan gerekse icra takibinin dayandığı maddi vakıalardan alacağın adi ortaklık ilişkisi içinden doğduğunun açıkça anlaşıldığını ve adi ortaklığa ait alacakların tüm ortaklar tarafından dava edilmesi gerektiğini, icra takibi de usulüne uygun olmadığından somut uyuşmazlıkta takibe bağlı olarak açılan itirazın iptali davasında da dava şartlarının bulunmadığını, yine davacının, kesintinin davacının bağımsız işi yönünden yapıldığı iddiasının da gerçeği yansıtmadığını, zira işveren dava dışı ... ile adi ortaklık arasında sözleşme imzalandığını ve işveren ... ile imzalanan asıl sözleşmenin de yüklenici olarak davacı ...
 
 …
@@ -144,7 +158,7 @@ Ankara 14. Asliye Ticaret Mahkemesinin 07/04/2025 tarihli 2025/251 Esas 2025/241
 
 ## Konya BAM 6. HD 2025/483 K.
 
-Davalılar vekili ise 12/07/2024 tarihli yemin metnini içerir dilekçesinde dava konusu edilen alacakla ilgili icra takibinin ...... tarafından başlatıldığını ve bu şahıs tarafından Sezai Bayar'a dosyanın temlik edildiğinden bahisle yemin metnini ......'na yönelttiklerini beyan etmiştir. Bunun üzerine Mahkememizin 17/07/2024 Tarihli Ara Kararı ile T.C.
+Davalılar vekili ise 12/07/2024 tarihli yemin metnini içerir dilekçesinde dava konusu edilen alacakla ilgili icra takibinin ...... tarafından başlatıldığını ve bu şahıs tarafından ...'a dosyanın temlik edildiğinden bahisle yemin metnini ......'na yönelttiklerini beyan etmiştir. Bunun üzerine Mahkememizin 17/07/2024 Tarihli Ara Kararı ile T.C.
 
 …
 

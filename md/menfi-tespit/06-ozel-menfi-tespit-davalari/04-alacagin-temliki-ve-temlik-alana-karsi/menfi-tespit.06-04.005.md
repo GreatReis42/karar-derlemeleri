@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939028300)
+
 Davacılar vekili asıl davada dava dilekçesinde; davacılar ile davalı şirket arasında ticari ilişki bulunduğunu, bu ilişkinin protokol ile tasfiye edildiğini, protokol kapsamında davalı şirkete verilen senetlerin ödendiğini ileri sürerek, davacıların davaya konu senetler nedeniyle davalılara borçlu olmadığının tespitine, fazla yapılan ödemenin davalılardan istirdatına; karşı davanın ise reddine karar verilmesini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 12. HD 2023/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885420300)
+
 Şikayet konusu 888 ada 38 parsel nolu taşınmaz yönünden ise; menfi tespit davasında verilmiş bir tedbir kararının olmadığı, borçluya satış ilanı 30.07.2019 tarihinde tebliğ edilmesine rağmen kıymet takdir raporuna itiraz edilmediğinden bu hususun ihalenin feshi nedeni olarak ileri sürülemeyeceği, yine satış ilanı usulüne uygun olarak tebliğ edildiğinden "satış ilanında belirtilen özelliklerin zemindeki durumdan farklı olduğu, KDV oranının hatalı belirlendiği, damga vergisi oranlarının da hatalı olduğu" hususları da hazırlık işlemi mahiyetinde olup, satış ilanının tebliğinden itibaren 7 gün içerisinde ileri sürülmediğinden fesih sebebi olarak ileri sürülemeyeceği, şikayetçi borçlunun kendisi dışındaki ilgililere yapılan tebliğ işlemlerinin usulsüzlüğünü fesih sebebi olarak ileri sürmesinin mümkün olmadığı, satış talimat yazısına göre dosya borcunun 550.160,92 TL olduğu, satış kararında, belediyede ve muhtarlıkta ilan yapılmasına dair bir karar bulunmadığından ilanın İcra Müdürlüğü ilan panosuna asıldığı, ihalenin, satış ilanında belirtilen saatler arasında gerçekleştirildiği, tutanaklarda, elektronik ortamda teklif bulunup bulunmadığı ile ilgili gerekli belirtmelerin yapıldığı,
 HMK'nın 355. maddesi kapsamında re'sen yapılan incelemede kamu düzenine aykırı bir hususun bulunmadığı, bozma ilamı doğrultusunda, ipotek alacaklısı Vakıfbank A.Ş. tarafından 38 parsel sayılı taşınmaza ilişkin satışa muvafakatin bulunduğunun, 39 parsel sayılı taşınmazın ise ipotek bedelinin üzerinde bir rakama satıldığının bildirildiği, yine diğer ipotek alacaklısı temlik alan ... A.Ş tarafından borçlunun 06.07.2020 tarihinde son ödeme ile kredi borçlarının sona erdiği bildirildiğinden ve artık ortada mevcut alacak bulunmadığından satışa muvafakat edilip edilmemesinin sonuca etkili olmadığı değerlendirilerek tüm bu nedenlerle; mahkeme kararının kaldırılmasına, şikayet konusu 888 ada 39 parsel numaralı taşınmaza yönelik ihalenin feshi isteminin zarar koşulunun oluşmaması ve hukuki yarar yokluğu nedeniyle reddine, bu taşınmaz ihalesi ile ilgili olarak para cezasına hükmedilmesine yer olmadığına, şikayet konusu 888 ada 38 parsel numaralı taşınmaz bakımından ihalenin feshine yönelik şikayetin reddine, bu taşınmazın ihale bedelinin %5'i oranında (2.600,00 TL) para cezasının Hazine yararına borçludan tahsiline karar verilmiştir.
 
@@ -51,6 +55,8 @@ HMK'nın 355. maddesi kapsamında re'sen yapılan incelemede kamu düzenine ayk�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912270400)
 
 Davacı vekili dava dilekçesinde; davacının, davalı Emir İth. İhr. ve Tic. Ltd.
 
@@ -70,6 +76,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892669800)
+
 Davacı vekili dava dilekçesinde; davacı hakkında dava dışı ... tarafından bono nedeniyle icra takibi yapıldığını, takibe konu senedin bedelini nakten ödediğini ve alacaklı tarafından ibraname verildiğini; ancak davalının borç ödendikten sonra... ı tehdit ederek ve korkutarak senedi kendi adına temlik ettirdiğini ve takibe devam edildiğini, davacı adına kayıtlı olan taşınmazlara haciz konulup satışının talep edildiğini, dosyanın satış aşamasında olduğunu ileri sürerek davalıya borcunun olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -87,9 +95,11 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2022/9003 K.
 
-Davacı vekili, davalı tarafından müvekkili aleyhine Bakırköy 10.İcra Müdürlüğünün 2012/19248 esas sayılı dosyası ile 20.09.2012 vade tarihli 436.000,00 TL, 20.09.2012 vade tarihli 530.000,00 TL ve 20.10.2012 vade tarihli 533.600,00 TL bedelli 3 adet senede istinaden toplam 1.526.600.-TL alacak için icra takibi başlatıldığını, ancak takip konusu senetlerin organize bir sahtecilik ve dolandırıcılık eyleminin mahsulü olup, müvekkilinin takip konusu senetler nedeniyle davalıya herhangi bir borcunun bulunmadığını, davalı ...'un müvekkilinin 2007 yılında vefat eden eşi Metin Varol'un kardeşi olduğunu, davalının müvekkiliyle yaptığı görüşmelerde kendi el yazısı ile döviz olarak yaptığı hesabı Türk lirasına çevirerek neticede Metin Varol'dan 63.635,00-TL alacağı olduğunu belirterek 20.09.2012 tarihli ve 63.600,00 TL meblağlı bir adet senedi davacıya imzalattığını, davalının bir süre sonra tekrar müvekkilini arayarak almış olduğu 63.600.-TL bedelli senedi kullanamadığını, bu nedenle senetteki meblağı ikiye bölüp iki senet haline getirmek istediğini söyleyerek 30.09.2012 vadeli 30.000,00 TL ve 20.10.2012 vadeli 33.600,00 TL meblağlı iki yeni senedi müvekkiline imzalattığını ve ilk
-imzalattığı senet olduğunu beyan ettiği bir senedi yırtıp attığını, davalının 30.09.2012 tarihli 30.000,00 TL ve 20.10.2012 tarihli 33.600,00 TL bedelli senetlerin vadesi geldiğinde müvekkilinin çalıştığı şirkete gelerek senet bedellerini aldığını ve imza kısmını yırttığını, senetleri davacı müvekkiline verdiğini, senetlerin bedelini elden almak suretiyle senetleri davacı müvekkiline iade eden davalının senetlerin imza kısmını yırttığını ve ayrıca senetlerin üzerine kendi el yazısı ile iptal edilmiştir yazarak senet arkasında kendisine ait olan ciroyu da karaladığını, icra takibine konu senetlerin fotokopisi incelendiğinde davalı ...'un yaklaşık bir yıl önce davacıya imzalattığı 20.09.2012 vadeli 63.600,00 TL meblağlı senede 4 rakamı ve dörtyüz yazısı eklenmek suretiyle senedin 463.600,00 liralık senet haline getirildiğini, 30.09.2012 vadeli 30.000,00 TL bedelli senete 5 rakamı ve beşyüz yazısı eklenerek senedin 530.000,00 liralık senet haline getirildiğini, 20.10.2012 vadeli 33.600,00 TL bedelli senede 5 rakamı ve beşyüz yazısı eklenerek 533.600,00 liralık senet haline getirildiğinin anlaşıldığını, sahte senetlerle ilgili yaptıkları şikayet üzerine Bakırköy Cumhuriyet
-Başsavcılığının 2012/113379 sayılı dosyasıyla soruşturma başlatıldığını, yapılan icra takibi ile ilgili Bakırköy 2.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875330300)
+
+Davacı vekili, davalı tarafından müvekkili aleyhine Bakırköy 10.İcra Müdürlüğünün 2012/19248 esas sayılı dosyası ile 20.09.2012 vade tarihli 436.000,00 TL, 20.09.2012 vade tarihli 530.000,00 TL ve 20.10.2012 vade tarihli 533.600,00 TL bedelli 3 adet senede istinaden toplam 1.526.600.-TL alacak için icra takibi başlatıldığını, ancak takip konusu senetlerin organize bir sahtecilik ve dolandırıcılık eyleminin mahsulü olup, müvekkilinin takip konusu senetler nedeniyle davalıya herhangi bir borcunun bulunmadığını, davalı ...'un müvekkilinin 2007 yılında vefat eden eşi ...'un kardeşi olduğunu, davalının müvekkiliyle yaptığı görüşmelerde kendi el yazısı ile döviz olarak yaptığı hesabı Türk lirasına çevirerek neticede ...'dan 63.635,00-TL alacağı olduğunu belirterek 20.09.2012 tarihli ve 63.600,00 TL meblağlı bir adet senedi davacıya imzalattığını, davalının bir süre sonra tekrar müvekkilini arayarak almış olduğu 63.600.-TL bedelli senedi kullanamadığını, bu nedenle senetteki meblağı ikiye bölüp iki senet haline getirmek istediğini söyleyerek 30.09.2012 vadeli 30.000,00 TL ve 20.10.2012 vadeli 33.600,00 TL meblağlı iki yeni senedi müvekkiline imzalattığını ve ilk imzalattığı senet olduğunu
+beyan ettiği bir senedi yırtıp attığını, davalının 30.09.2012 tarihli 30.000,00 TL ve 20.10.2012 tarihli 33.600,00 TL bedelli senetlerin vadesi geldiğinde müvekkilinin çalıştığı şirkete gelerek senet bedellerini aldığını ve imza kısmını yırttığını, senetleri davacı müvekkiline verdiğini, senetlerin bedelini elden almak suretiyle senetleri davacı müvekkiline iade eden davalının senetlerin imza kısmını yırttığını ve ayrıca senetlerin üzerine kendi el yazısı ile iptal edilmiştir yazarak senet arkasında kendisine ait olan ciroyu da karaladığını, icra takibine konu senetlerin fotokopisi incelendiğinde davalı ...'un yaklaşık bir yıl önce davacıya imzalattığı 20.09.2012 vadeli 63.600,00 TL meblağlı senede 4 rakamı ve dörtyüz yazısı eklenmek suretiyle senedin 463.600,00 liralık senet haline getirildiğini, 30.09.2012 vadeli 30.000,00 TL bedelli senete 5 rakamı ve beşyüz yazısı eklenerek senedin 530.000,00 liralık senet haline getirildiğini, 20.10.2012 vadeli 33.600,00 TL bedelli senede 5 rakamı ve beşyüz yazısı eklenerek 533.600,00 liralık senet haline getirildiğinin anlaşıldığını, sahte senetlerle ilgili yaptıkları şikayet üzerine Bakırköy Cumhuriyet Başsavcılığının 2012/113379 sayılı
+dosyasıyla soruşturma başlatıldığını, yapılan icra takibi ile ilgili Bakırköy 2.
 
 …
 
@@ -105,6 +115,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/7908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865537300)
+
 Davacı asil, 2008 yılında müşterisi bulunduğu davalı bankaya olan 1.500,00 TL kredi kartı borcunu ödeme sıkıntısı yaşadığından dolayı yasal süresi içerisinde ödeyemediğini, 31.08.2009 tarihinde 1.800,00 TL ödeme yaptığını, şayet ödeme tarihinden önce kalan borcu var ise tarafına bildirilmesi hususunda davalı bankaya iadeli taahhütlü yazı gönderdiğini, bankadan tarafına herhangi bir cevap gelmediğini, buna karşın hakkında icra takibi başlatılarak iki iş yerine ve evine hacze gelindiğini, yapılan haksız hacizler nedeniyle Çukurova Kaymakamlığı Tüketici Sorunları Hakem Heyetine başvuruda bulunduğunu ve talebinin haklı görüldüğünü ileri sürerek, icra takibi ile istenen borcun iptali ile borçlu olmadığının tespitine ve taşınmaz malları üzerine konan hacizlerin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -118,6 +130,8 @@ Bunun yanında, davacının kredi kartı borcu sebebiyle alacağı temlik eden b
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/6872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858939200)
 
 Davacı vekili, davaya ve icraya konu olan 23/10/2014 tanzim ve 28/10/2015 vade tarihli 340.000,00 TL'lik bonodaki imzanın davacıya ait olmadığını, davacının davalı alacaklıyı tanımadığını, davalı alacaklı tarafından davaya konu senet miktarı kadar meblağı almayı gerektirecek bir durumu olmadığını, davalı/alacaklı tarafın davacı aleyhine girişmiş olduğu icra takibinde davacının alacağı iddia olunan 340.000,00 TL tutarında davacıdan ne aldığı yada ne verdiğinin ortada olmadığını, davacının varlıklı biri olduğunu ve 340.000,00 TL borçlanmasının mümkün olmadığını, davaya konu bononun soruşturmaya konu olay ile ilgili Amasra Cumhuriyet Başsavccılığı'nın 2016/321 Esas sayılı soruşturma numarasında davaya konu bono altındaki imzaların incelenmesi için ATK tarafından inceleme yapıldığını;
 ATK'nın 28/11/2016 tarihli raporu ile bono altındaki imzalar davacıya ait olduğunu, söz konusu bono üzerinde her iki imzanın farklılıklar göstermesi ve taraflarına tebliğ edilen ödeme emri ekinde fotokopi olan tek imzalı senet örneğinin gönderilmesi, bono üzerinde tahrifatın söz konusu olduğunu ileri sürerek 23/10/2014 tanzim tarih ve 28/10/2015 vade tarihli 340.000,00 TL bedelli bononun iptaline karar verilmesini ve icra takibinin tüm sonuç ve ferileri ile birlikte ortadan kaldırılmasını, davalı alacaklı yanın kötü niyetli olarak takip yaptığı ve davacının böyle bir borcunun olmadığı göz önüne alınarak dava tarihindeki miktarlar geçerli olmak üzere %20'den aşağı olmamak üzere davalı tarafa kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
@@ -133,6 +147,8 @@ Dosya içeriğine göre, davacı ... aleyhine davalı asıl alacaklı lehtar ...
 Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun bulunması nedeniyle Bölge Adliye Mahkemesi kararının onanmasına karar verilmesi gerekirken …
 
 ## Yargıtay 11. HD 2022/6827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840029300)
 
 Davalı Petrol Şirketi vekili, fesih tarihi itibarı ile davacının borcunun olmadığı iddiasının doğru olmadığını, dava konusu çekin davalıya bizzat davacı tarafından doldurulmak suretiyle bayilik sözleşmesi gereği davalıdan almış olduğu akaryakıt bedellerinin ödenmesi için verildiğini, müvekkilinin de akaryakıt faturaları ekinde bu çeki faktoring işleminde kullandığını, dava konusu çekin, davacının müvekkilinden almış olduğu 28-11-2011 tarihli 46.898,76 TL, 21-09-2011 tarihli 8,218,31 TL ve 21-09-2011 tarihli ve 45.227,65 TL tutarlı mal alımları nedeniyle düzenlenen faturalara istinaden müvekkili şirketin 2006 yılından beri faktoring sözleşmesi yaptığı Fiba Grubuna verildiğini, söz konusu çekin karşılıksız işleminden sonra davalı ... tarafından icra takibine konu edildiğini savunarak davanın reddini istemiştir.
 
@@ -152,6 +168,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı Enerji Petrol Ürünleri Pazarla
 
 ## Yargıtay 3. HD 2022/6425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862164700)
+
 Davacı, dava dışı asıl borçlu ... Bank ‘ın davalı ... Finans Katılım Bankası A.Ş. den kullanmış olduğu Konut Kredisi Sözleşmesine kefil olarak imza attığını, diğer kefil dava dışı şirketin de doğmuş doğacak borçları için kendi taşınmazı üzerine ipotek tesis ettirdiğini, asıl borçlunun kredi taksitlerini ödemede temerrüde düşmesi üzerine kredi hesabının kat edildiğini, asıl borçlu için yapılması gereken bütün işlemler yapılmadan üzerine ipotek tesis edilen taşınmaz için ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını, ancak bunun usulsüz olduğunu savunarak takibin iptali ile borçlu olmadığının tespitine karar verilmesini istemiş, bilahare ıslah dilekçesi ile haksız ve usulsüz olarak satılan evinin bedelinin tazmini ile şimdilik 200.000 TL nin davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -169,6 +187,8 @@ SONUÇ: yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 11. HD 2022/6200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838280500)
+
 Davacı vekili, davacı şirket ile davalı Netus Akaryakıt İnşaat Nakliye Gıda San. ve Tic. A.Ş. arasında 01.09.2015 tarihinde Akaryakıt Alım Sözleşmesini imzaladığını, davalı şirketin piyasa şartlarından daha iyi şekilde iskonto sağlanmasından ötürü sözleşmede belirtilen çeklerin davalı şirkete teslim edildiğini, davalı firmanın ilk zamanlar akarkayıt teminini yerine getirdiğini ancak daha sonra ekonomik sıkıntılar nedeniyle yükümlülüğünü yerine getirmediği gibi kendisine verilen çekleri de iade etmediğini, dava konusu çeki de kullanmış olduğu krediye teminat olarak verdiğini ileri sürerek Denizbank Ostim Şubesine ait 8196720 no'lu 101.380,00 TL bedelli çek yönünden davacının borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -184,6 +204,8 @@ Dava menfi tespit istemine ilişkindir. Davanın görüldüğü ilk derece mahke
 Her şeyden önce belirtmek gerekir ki, HMK’nın 373. maddesine uygun şekilde bozma kararına uyan bölge adliye mahkemesince, bozma kararında da açıkça belirtildiği şekilde davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş olması …
 
 ## Yargıtay 11. HD 2022/5140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794376100)
 
 Davalı vekili; müvekkilinin davalı şirkete 2012 yılı sonuna kadar ortak olduğunu, bu tarihten sonra şirket hisselerini diğer hissedarlardan ...'e devretmek suretiyle şirketteki ortaklığının sona erdiğini, davacı şirketin Giresun Seka Aksu Kağıt Fabrikasının sahibi olduğunu, aylık elektrik faturaları yüksek olduğundan davacı şirketten Çoruh Elektrik A.Ş. tarafından 306.240,00 TL teminat mektubu istendiğini, müvekkilinin işbu teminat mektubu için davacı şirkete kefil olduğunu, Çoruh Elektrik A.Ş.'nin daha sonra teminat mektubunu nakde çevirdiğini, işbu borçtan dolayı müvekkilinin hesabından banka tarafından 31/07/2012 tarihinde 66.397,84 USD ve 52.868,90 TL tahsilat yapıldığını, davacı şirketin bu bedeli ödememesi üzerine ilamsız takip yoluna başvurulduğunu savunarak davanın reddine, kötü niyetli olan davacının takip miktarının % 20 oranından aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesine karar verilmesini istemiştir.
 

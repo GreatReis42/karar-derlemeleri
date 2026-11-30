@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/1176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820054900)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacının gerçek kişi tacir olduğu fakat davalı üniversitenin kamu tüzel kişiliğine sahip bir vakıf üniversitesi olduğu, vakıf üniversitelerinin tacir sıfatı bulunmadığı ve böylece davaya konu uyuşmazlığın 6102 sayılı TTK'nin 4.maddesine göre mutlak ve nispi ticari davalar ile özel kanunlardaki ticaret mahkemelerinin bakacağı davalar kapsamında kalmadığı anlaşılmakla işbu alacağa dayalı itirazın iptali davasında görevli mahkemenin 6100 sayılı HMK’nin 1 ve 2. maddeleri gereğince genel görevli Asliye Hukuk Mahkemesi olduğu sonuç ve kanaatine ulaşılmıştır.
 
 …
@@ -33,6 +35,8 @@ Ticari davalar TTK. 4. maddesinde; mutlak ve nispi ticari dava olarak düzenlenm
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801977900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı toplanan deliller ve alınan bilirkişi raporu bir bütünlük içerisinde değerlendirildiğinde, dava dışı ... T.A.Ş. ile davalı ...
 
@@ -48,6 +52,8 @@ Yukarıda ayrıntılı şekilde açıklandığı üzere, yetkisiz icra dairesind
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; HMK'nın 353/1.b.2 maddesi uyarınca davalıların istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu konu kararının kaldırılmasına …
 
 ## Sakarya BAM 7. HD 2022/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779831500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil Denizbank A.Ş. Körfez Şube Müdürlüğü tarafından dava dışı borçlu ... davalı borçlu kefil ... aleyhine taraflar arasında akdedilen işletme tahsisli ticari ihtiyaç kredi sözleşmesine istinaden kullandırılan kredi alacaklarından dolayı 15.716,75 TL, 1.796,00 TL, 8.767,00 TL, 40.037,97 TL tutarlarda genel haciz yoluyla ilamsız icra takipleri başlatıldığını, davalının 02/07/2019 tarihinde her bir icra dosyasında borca, faize ve ferilerine itiraz ettiğini, Kocaeli 8. İcra Müdürlüğünce de 03/07/2019 tarihinde tüm icra dosyalarının durdurulmasına karar verildiği, davalı müteselsil kefil sıfatıyla imza attığını, davalı borçlu kefil olarak imza ettiği Genel Kredi Sözleşmesinden kaynaklanan borcun ödemeleri yapılmadığından bahisle hesabı kat edildiğini ve borçluya Beyoğlu 48.
 
@@ -73,6 +79,8 @@ Mahkemece; davanın kısmen kabulüne karar verilmiş olup, hüküm davalı veki
 
 ## İstanbul BAM 43. HD 2022/1029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832267600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, "...somut olayda, taraflar arasında yazılı şekilde akdedilmiş bir cari hesap sözleşmesi sunulmadığı, davacının cari hesaptan kaynaklı alacağının varlığını ispat edemediği, itirazın iptali davasının takibe sıkı sıkıya bağlı olduğu , sunulan faturalar nedeni ile alacaklı olup olmadığının iş bu davanın sübuta ermesinde etkili olmadığı, davalının cari hesaptan kaynaklı alacak için başlatılan takibe itirazda haklı olduğu anlaşılmakla ispat edilemeyen davanın reddine" karar verilmiştir.
 
 …
@@ -86,6 +94,8 @@ GEREKÇE: Dava, ticari satımdan kaynaklı açık hesaba dayalı alacağın tahs
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784168800)
 
 Davalılar vekili cevap dilekçesinde özetle; müteselsil kefiller ... ve ...'in borcundan ipotek bedeli olan 1.550.000,00 TL'nin mahsup edildiğini, bu durumun usul ve yasaya aykırı olduğunu, kefillerin ancak sözleşmede açık hüküm bulunması halinde depo bedelinden sorumlu olacaklarını, sözleşmede açık hüküm bulunmadığından kefillerin depo bedelinden sorumlu olmadıklarını, banka tarafından uygulanan faiz oranlarının yasaya aykırı ve fahiş olduğunu, kefalet sözleşmesinin geçerliliğinin TBK 583 maddedeki şartları taşıyıp taşımadığının mahkemece araştırılması gerektiğini bildirerek davanın reddini istemiştir.
 
@@ -107,6 +117,8 @@ Bu durumda takip tarihinden sonra ve itirazın iptali davası açılmadan önce 
 Ankara 7. Asliye Ticaret Mahkemesi'nin 03/07/2020 tarih ve 2019/284 Esas 2020/262 Karar sayılı kararının kamu düzenine aykırılık gözetilerek KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764236500)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; İİK.nun 67. maddesi hükmüne dayalı olarak açılmış olup, yapılan ilamsız icra takibine karşı davalının vaki itirazının iptali ve icra inkar tazminatı ile sorumlu tutulması istemine ilişkindir. Tarafların bildirdiği deliller toplanmıştır.
 
@@ -156,6 +168,8 @@ Davacının istinaf talebinin KABULÜ ile Konya ... Asliye Ticaret Mahkemesinin 
 
 ## İstanbul BAM 43. HD 2022/513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758850600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; bir hukuki işlemin sadece 6502 sayılı kanunda düzenlenmiş olmasının tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmeyeceği, uyuşmazlığın 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerektiği, davalı ile dava dışı ... arasında yapılan temlik sözleşmesi geçerli olup dava konusu itibariyle Türk Borçlar Kanunundaki alacağın temliki, borcun nakli hükümleri birlikte değerlendirilmesi gerektiği, davacının talebinin kar ve zarara katılma ortaklığına ilişkin dava dışı şirket ile yapılan işlemlere dayandığı, bu nedenle ortada bir tüketici işlemi olmadığı, benzer mahiyette İstanbul BAM 37.
 
 …
@@ -167,6 +181,8 @@ Davacıın temlik sözleşmesine konu yaptığı alacağın borçlusu durumundak
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747486400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalı tarafından 29/09/2017 tarihinde 5.000,00 TL, 16/12/2016 tarihinde 939,11 TL ve 21/12/2016 tarihinde 1.565,28 TL ödeme yapıldığı, davacı tarafça sözleşme ilişkisinin 14/11/2016 tarihinde sona erdiğinin belirtilmesi karşısında yapılan kısmi ödemelerin sözleşme ilişkisinin sona ermesinden sonra düzenlenen faturalara istinaden ödendiği iddiasının ispat edilemediği gerekçesi ile davalının takibe itirazının iptaline, takip tarihinden sonra yapılan toplam 7.504,39 TL ödeme'nin icra müdürlüğünce infaz aşamasında dikkate alınmasına ve dava tarihi itibariyle davacının dava ikame etmekte haklı olduğu tutar üzerinden davalı aleyhine yargılama gideri, inkar tazminatı ve vekalet ücreti takdirine karar verilmiştir.
 

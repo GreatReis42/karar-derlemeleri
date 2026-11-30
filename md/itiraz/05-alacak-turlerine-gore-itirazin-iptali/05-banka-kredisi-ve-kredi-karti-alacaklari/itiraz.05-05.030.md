@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2019/2899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556063000)
+
 G E R E K Ç E : İtirazın iptali taleple davada; davacı alacaklının, davalı tarafla aralarında süregelen mal alım satım sözleşmesi çerçevesinde, avans olarak kredi kartından, Şişli .... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasına konu, toplam 8.581,73 TL ödeme yaptığını ancak malların gönderilmediğini ileri sürdüğü, ilk derece mahkemesi tarafından davalı defterlerinde yapılan inceleme sonunda; Elazığ 3. Asliye Hukuk Mahkemesi aracılığıyla alınan 29/04/2013 tarihli bilirkişi raporunda, takibe konu edilen kredi kartı ödemelerinin davalı defterlerinde kayıtlı olduğu, ancak dava dışı üçüncü firmalara fatura çıkışı yapılarak kayıtların kapatıldığı, davalı çalışanı ...'un İstanbul 2.
 Ağır Ceza Mahkemesindeki ifadesinde, davacının da dahil olduğu firmalardan kredi kartı ile tahsilat yaptığını, mal teslim edilmediğini kabul ettiği, davalı çalışanı ile davacının birlikte hareket ettiğini ve kötüniyetli olduğunu ispat yükünün davalıda olduğu, davalı tarafça kredi kartı çekimlerinin toplu yapılması ve çekilen firmalarla üçüncü şahıslara faturalanmış miktarların bire bir aynı olmasının , davalı çalışanı ile davacının birlikte hareket ettiğini ve kötüniyetli olduğunu gösterdiğini ileri sürmüşse de; bu hususun davacı ile davalı çalışanının birlikte hareket ettiğini ispat yönünden yeterli olmadığı, kötüniyetin ispatlanamadığı, 818 Sayılı BK 55 ve 6098 Sayılı TBK 66. Madde gereğince, adam çalıştıran davalının çalışanının işin yapılması sırasında başkalarına vermiş olduğu zararı gidermekle yükümlü olduğu, TBK 66.
 Madde de düzenlenen sorumluluğun, kusursuz sorumluluk hallerinden olması nedeniyle, davalı tarafın yeterli özeni gösterdiğini ispatlamakla yükümlü olduğu ancak davalı tarafça bu hususun iddia ve ispat edilemediği, benzer bir davada davalı çalışanı ...., benzer şekilde kredi kartından tahsil ettiği avans ödemesini, üçüncü şahısların borcundan mahsup edildiği, ilk derece mahkemesince davalının ödenen parayı iade etmesi gerektiğine karar verildiği ve kararın Yargıtay 19. Hukuk Dairesi'nin 06/02/2013 tarihli 2012/15773 Esas-2013/2245 Karar sayılı kararıyla onandığı anlaşılmakla, davalı vekilinin istinaf başvurusunun esastan reddine , karar vermek gerekmiştir.
@@ -29,6 +31,8 @@ Madde de düzenlenen sorumluluğun, kusursuz sorumluluk hallerinden olması nede
 H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2019/2207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533612000)
 
 …
 
@@ -42,6 +46,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı vekilinin istinaf ba
 
 ## İstanbul BAM 16. HD 2019/1937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529246200)
+
 G E R E K Ç E :Dava, bankacılık işleminden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali talebine ilişkindir. Davacı ile davalı asıl borçlu şirket arasında 4 adet kredi sözleşmesi imzalanmış olup, bu sözleşmelerden 29.12.2009 tarihli ve 60.000 TL bedelli kredi sözleşmesi ile 01.06.2010 tarihli 25.000 TL bedelli kredi sözleşmesinde kefiller dava dışı ... ile davalı ...'dur. Diğer 16.12.2010 tarihli 200.000 TL bedelli kredi sözleşmesi ile 18.04.2013 tarihli 200.000 TL bedelli kredi sözleşmesinde ise sadece davalı ...'dır. Davalı ... dışındaki davalılar davaya cevap vermemişlerdir. Bir başka ifade ile bu davalılar davayı inkâr etmiş sayılırlar.
 Davalı ... ise, sonraki sözleşmelerde kefaletinin bulunmadığını, önceki sözleşmelerde ise, şirket yetkilisi olmadığından sözleşmenin geçersiz olduğunu, ayrıca Business kartların kendisine verilmediğini, çek defterinin de bankaya iade edildiğini savunmuştur.Hükme esas alınan bilirkişi raporunda; dosya içeriği, bilgi ve belgeler ile davacı banka kayıtları üzerinde inceleme yapıldığı belirtilmiş ise de, dava konusu alacak kalemlerini oluşturan kredi borcunun hangi sözleşmelerden kaynaklandığı rapordan anlaşılamamaktadır. Kredinin hangi sözleşme yada sözleşmeler nedeniyle nasıl ve ne miktarda kullandırıldığı, rapor içeriğinde gösterilmemiştir. Öte yandan, çek karnelerinin iade edilip edilmediği, hangi çekler yönünden depo edildiğinin rapor yerinde tartışılmadığı, kredi kartlarıyla harcama yapılıp yapılmadığı, yapılmışsa ne kadar yapıldığı hususlarında bilirkişi raporu ayrıntılı incelemeyi içermediği gibi istinaf denetimine de elverişli değildir.
 Bu itibarla mahkemece dosyanın, bankacılık konusunda uzman bir bilirkişi yada bilirkişi heyetinden banka kayıtları üzerinde de inceleme yaptırılmak suretiyle takip ve dava konusu kredi borçlarının hangi sözleşme yada sözleşmelerden kaynaklandığı, kredi yada kredilerin nasıl ve ne miktarda kullandırıldığı, çek karnelerinin iade edilip edilmediği, depo talebine ilişkin çeklerin hangi çekler olduğu, çek karnelerinin hangi sözleşme yada sözleşmelere dayalı olarak borçluya verildiği, kredi kartlarıyla harcama yapılıp yapılmadığı, yapılan harcamaların tutarının ne olduğu, borçlu veya kefiller tarafından ödeme yapılıp yapılmadığı, kat tarihindeki ve takip tarihindeki banka alacağının ve davacı bankanın isteyebileceği temerrüt faizi miktar ve oranlarının ne olduğu hususlarında, dayanakları da rapor yerinde açıkça gösterilmek ve belirtilmek suretiyle ayrıntılı incelemeyi içerir ve istinaf denetimine elverişli bilirkişi raporu alınıp, tüm deliller birlikte değerlendirildikten sonra varılacak uygun sonuç dahilinde bir karar verilmesi gerekirken eksik inceleme ile yetersiz bilirkişi raporuna dayanılarak hüküm kurulması usul ve yasaya aykırıdır.
@@ -51,6 +57,8 @@ H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davalı ... vekili ile davalıl
 
 ## İstanbul BAM 13. HD 2019/1818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555764500)
+
 İcra Hukuk Mahkemesinin 2015/863 E. sayılı dosyasından 15/03/2016 tarihinde kıymet takdirine itirazın reddine karar verildiği verilen kararın kesin nitelikte olduğu, kıymet takdirinin bu tarihte kesinleştiği, davaya konu ilamsız icra takibinin ise 24/07/2015 tarihinde başlatıldığı, davalı borçluya ödeme emri tebliğ edildiği, süresinde itiraz edilmesi üzerine takibin durduğu anlaşılmıştır.İİK'nın 45. maddesinde "Rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı yalnız rehinin paraya çevrilmesi yoliyle takip yapabilir. Ancak rehinin tutarı borcu ödemeğe yetmezse alacaklı kalan alacağını iflas veya haciz yoliyle takip edebilir." hükmü düzenlenmiştir. Somut olayda, takip dayanağı borç genel kredi sözleşmesinden kaynaklanmakta olup, genel kredi sözleşmesinin müteselsil kefili olan davalı borçlunun borcu ipotekle teminat altına alınmıştır. İpotek bedeli borç miktarından fazladır. Davacı alacaklı aynı alacak nedeniyle davalı ve asıl borçlu hakkında ipoteğin paraya çevrilmesi yoluyla takip başlatmıştır.
 Her ne kadar söz konusu ipoteğin paraya çevrilmesi yoluyla yapılan takipte ipoteğe konu taşınmazın kıymet takdiri sonucu belirlenen değeri alacağın tamamını karşılamaya yetmese de, davaya konu takip daha önceden başlatılmış olup, takip tarihi itibarıyla ipotek miktarı alacağı karşılar niteliktedir. İİK 45. maddesine göre rehinle teminat altına alınmış bir alacağın borçlusu hakkında ancak rehinin paraya çevrilmesi yoluyla takip yapılabilecektir. Rehinin tutarı borcu ödemeye yetmemesi halinde alacaklı kalan tutar için haciz yoluyla takip yapabilir. Takip tarihi itibarıyla mevcut rehinin alacağı karşıladığı anlaşıldığından davaya konu takip mükerrer nitelikte olup, davalı borçlunun takibe itirazı bu aşamada haklıdır. Mahkemece itirazın iptali davasının bu nedenle reddinde usul ve yasaya aykırılık bulunmamaktadır. Davacının bu yöne ilişkin istinaf sebebi yerinde değildir.Ancak, İİK 67. maddesine göre alacaklı aleyhine kötü niyet tazminatına hükmedilebilmesi için takibin haksız olması yeterli olmayıp takipte kötü niyetli olduğunun ispatlanması gerekir.
 
@@ -59,6 +67,8 @@ Her ne kadar söz konusu ipoteğin paraya çevrilmesi yoluyla yapılan takipte i
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davacının istinaf başvurusunun KISMEN KABUL KISMEN REDDİ ile, İstanbul 12. Asliye Ticraet Mahkemesi'nin 01/10/2018 tarih ve 2015/1114 Esas 2018/883 Karar sayılı kararının HMK 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560707100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacıya davalının imzasının bulunduğu sözleşme aslını sunması için birden fazla kez müzekkere yazıldığı ve süre verildiği ancak sözleşme aslının sunulamadığı bu nedenle imza incelemesi yaptırılamadığı, davacıya davalının murisinin imzasının bulunduğu ve kabul edilmediği sözleşme dışında davalının imzasının bulunduğu başka bir sözleşmenin olup olmadığı sorulduğu ve bulunmadığının beyan edildiği,ibraz edilen sözleşmelerdeki ... ve .... adına atılan tüm imzaların gözle görülür şekilde aynı olduğu, diğer sunulan sözleşmelerdeki davalının murisinin imzasının da kardeşi ... imzası ile aynı olması nedeniyle sözleşmede sehven ... isminin yazıldığının değerlendirildiği, bu nedenlerle davalının İst. ...
 
@@ -73,12 +83,16 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2019/1103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529067700)
+
 355\. maddesi uyarınca, ileri sürülen istinaf nedenleri ve kamu düzeni ile sınırlı olarak yapılmıştır.Davacı-birleşen davalı, dava ve icra takibine konu alacağın dava dışı borçlunun banka ile imzaladığı farklı bir kredi sözleşmesinden kaynaklandığına ilişkin iddasına konu borcun kaynağı kredi sözleşmesinin varlığı somut olarak ortaya konulmaması somutlaştırılmaması, davacı-birleşen davalının kefil olma iradesinden ziyade eşinin kefilliğe muvafakat etme iradesinin hile ile sakatlandığına ilişkin iddası yönünden dava dışı eşin herhangi bir talebi ve davası bulunmaması , yargılama sırasında da bu iddianın ispatı için herhangi bir delil sunulmaması ve ispat edilmemesine ve 28/05/2015 tarihli genel kredi sözleşmesindeki imzalara ilişkin herhangi bir itirazının bulunmamasına göre mahkemece denetime ve hüküm kurmaya elverişli bilirkişi raporuna göre bankanın alacaklı olduğunun kabulü ile asıl dava menfi tespit davasının reddine, birleşen itirazın iptali davasının kabulüne ve genel kredi sözleşmesinden kaynaklanan kredi alacağı önceden belirlenebilir ve likit olduğundan, İİK67/2 maddesi uyarınca borçlu aleyhine icra inkar tazminatına hükmedilmesinde bir isabetsizlik görülmemiştir.Açıklanan
 nedenlerle mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmamasına, HMK.'nun 355. maddesi uyarınca; kamu düzenine ilişkin konularda da kararın esasına etkili bir aykırılık bulunmaması nazara alınarak; davacı-birleşen davalı vekilinin istinaf sebebleri yerinde görülmediğinden; istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı/karşı davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2019/820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489010500)
 
 …
 
@@ -93,6 +107,8 @@ Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk b
 
 ## İstanbul BAM 12. HD 2019/737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503286800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece mahkemesince yapılan yargılama sonucunda, davacı ile dava dışı asıl borçlu şirket arasında akdedilen genel kredi sözleşmesinin davalı tarafından kefil sıfatıyla imzalandığı ve bu sözleşme uyarınca kredi kullandırıldığı, davalı tarafından ipoteğin kendi kefaletinin teminatı olarak değil asıl borçlu lehine açılmış ve açılacak kredilerin teminatını teşkil etmek üzere tesis edildiği, dolayısıyla davacı bankanın aynı alacak için İİK 45 ve 167 maddeleri ve TBK 586.maddesi uyarınca kefiller yönünden ipotek takibi ve kambiyo takibine girişmesine yasal engel bulunmadığı, ancak tahsilde tekerrür etmeme kuralının gözetilmesi gerektiği, davacının 517.448,82-TL alacak talebinde haklı olduğu gerekçesiyle davanın kısmen kabulüne, itirazın 517.448,82-TL üzerinden iptaline, %20 icra inkar tazminatına, davacı yanın depo talebinin reddine, takip dosyalarına yapılan ödemelerin kapak hesabında icra müdürlüğünce borçtan mahsubuna karar verilmiştir.
 
 …
@@ -105,6 +121,8 @@ hükmün kaldırılmasına ve davanın reddine dair aşağıdaki şekilde hükü
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 13.Asliye Ticaret Mahkemesi'nin 2015/1098 Esas- 2017/1101 Karar sayılı ve 29/12/2017 tarihli hükmünün HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın REDDİNE”İlk Derece Yargılamasına ilişkin olarak;"Davacı banka harçtan muaf olduğundan harç alınmasına yer olmadığına …
 
 ## İstanbul BAM 14. HD 2019/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483039400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 01/02/2018 tarihli, 2015/731 Esas - 2018/89 Karar sayılı kararında, "...İki rapor arasında çelişki olması nedeniyle ayrıca kefalet beyanındaki yazı ve rakamların ... eli ürünü olup olmadığının tespiti amacıyla dosya 3 kişilik grafolog bilirkişi heyetine tevdi edilmiş alınan rapor incelendiğinde kefalet beyanındaki imzanın ... eli ürünü olmadığı, ayrıca kefalet beyanındaki yazı ve rakamların da ... eli ürünü olmadığının tespit edildiği görülmüştür.
 

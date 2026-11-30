@@ -60,7 +60,7 @@ Dava, ortaklığın giderilmesi istemine ilişkindir.
 
 …
 
-Tüm bu açıklamalar ışığında, dava konusu taşınmazlarda tapu kayıt maliki haline gelen Mehmet Ercan'a usulüne uygun husumet yöneltilmemiş olup, adı geçen hissedar davada taraf olarak yer almadığından, sağ ise kendisinin, ölü ise mirasçılık belgesi temin edilerek mirasçılarının davaya dahil edilerek, taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmaksızın ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27. maddesi uyarınca hukuki dinlenme hakkı ihlal edilerek yazılı şekilde hüküm kurulması doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir..
+Tüm bu açıklamalar ışığında, dava konusu taşınmazlarda tapu kayıt maliki haline gelen ...'a usulüne uygun husumet yöneltilmemiş olup, adı geçen hissedar davada taraf olarak yer almadığından, sağ ise kendisinin, ölü ise mirasçılık belgesi temin edilerek mirasçılarının davaya dahil edilerek, taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmaksızın ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27. maddesi uyarınca hukuki dinlenme hakkı ihlal edilerek yazılı şekilde hüküm kurulması doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir..
 
 ## Yargıtay 14. HD 2020/134 K.
 

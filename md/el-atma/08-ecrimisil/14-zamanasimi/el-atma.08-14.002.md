@@ -42,7 +42,7 @@ SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenlerle davacı ...'in sair k
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645441900)
 
-Davacı vekili, tapu iptal ve tescile ilişkin mahkeme kararı ile 3/8 hissesi müvekkili adına kayıt edilen 2 numaralı bağımsız bölümden davalıların kiraya vermek suretiyle yararlandığını belirterek miras bırakanları Müfit Kaya ile davalıların miras bırakanı ... ...nın ölüm tarihlerinden itibaren işleyecek yasal faizi ile fazlaya ilişkin haklarını saklı tutarak 5.000,00 TL ecrimisil bedeline karar verilmesini talep etmiş , 04/03/2014 tarihli dilekçe ile miras bırakan Müfit Kaya'nın ölümü nedeniyle müvekkile intikal edecek olan hakkındaki taleplerini saklı tutarak ecrimisil talebini 98.842,50 TL’e arttırmıştır.
+Davacı vekili, tapu iptal ve tescile ilişkin mahkeme kararı ile 3/8 hissesi müvekkili adına kayıt edilen 2 numaralı bağımsız bölümden davalıların kiraya vermek suretiyle yararlandığını belirterek miras bırakanları ... ile davalıların miras bırakanı ... ...nın ölüm tarihlerinden itibaren işleyecek yasal faizi ile fazlaya ilişkin haklarını saklı tutarak 5.000,00 TL ecrimisil bedeline karar verilmesini talep etmiş , 04/03/2014 tarihli dilekçe ile miras bırakan ...'nın ölümü nedeniyle müvekkile intikal edecek olan hakkındaki taleplerini saklı tutarak ecrimisil talebini 98.842,50 TL’e arttırmıştır.
 
 Davalılar vekili cevap dilekçesi ve talep arttırım dilekçesine karşı beyan dilekçesinde, zamanaşımı def’i ileri sürerek davanın reddini savunmuştur.
 

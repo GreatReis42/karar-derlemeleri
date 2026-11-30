@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2026/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203069400)
+
 Davacı vekili dava dilekçesinde; dava dışı ... İş Makineleri İnşaat Madencilik Sanayi ve Ticaret A.Ş. adına kayıtlı, davalı ... Sigorta A.Ş. tarafından 565089151 no.lu poliçe ile sigortalanmış ... plakalı aracın, 22.03.2024 tarihli kazada, davacıya ait aydınlatma direğine çarpması ile telafisi maliyetli hasar meydana geldiğini, hasar davalıya ihbar edildiği halde hasarın giderilmediğini, davalı adına 34.557,92-TL miktarlı e-arşiv faturası düzenlendiğini fatura, hasar tutanağı ve diğer belgeler davalıya bildirildiği halde davalı tarafça herhangi bir ödeme yapılmadığını, ödeme yapılmaması üzerine davalı hakkında Ankara 3.
 
 …
@@ -56,6 +58,8 @@ ANKARA 2. ASLİYE TİCARET MAHKEMESİ'nin 20/03/2024 tarihli ve 2021/818 Esas 20
 
 ## İstanbul BAM 15. HD 2026/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208326400)
+
 Davalı vekili, davacının sözleşme kapsamında meydana getirdiğini ileri sürdüğü eseri ayıplı ayıplı meydana getirdiğini ve üstelik taahhüt etiği sürelere de uymadığını, davacının üstlendiği edimlerini sözleşmenin özel şartlar saşlıklı 14.2. Maddesi uyarınca 10/12/2012 tarihinde bitirmeyi taahhüt ettiğini, ancak bu tarihte edimlerini yerine getirmediğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -74,6 +78,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## Ankara BAM 31. HD 2026/416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204425700)
+
 Davacı vekili tarafından davalı aleyhine açılan eser sözleşmesinden kaynaklanan munzam zarar iddiası ile tazminat istemine ilişkin davada, mahkemece davanın kısmen kabulüne dair verilen karara karşı süresi içinde taraf vekillerince istinaf kanun yoluna başvurulması üzerine yapılan inceleme neticesinde;
 
 …
@@ -82,6 +88,8 @@ Gerekçeli ve denetime elverişli olarak Ankara Bölge Adliye Mahkemesi 31. Huku
 
 ## Ankara BAM 31. HD 2026/409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207899900)
+
 Davacı vekili ; Davalı/borçlu şirket ile müvekkili şirket arasında ticari ilişkiden kaynaklanan cari hesap ilişkisi bulunmadığını bu cari ilişki kapsamında müvekkili şirketi, davalı şirkete 14.08.2017 yılında karşılıklı imzalanan iş sözleşmesi ve kesilen faturalar neticesinde borç oluştuğunu, bu borcun 177.082,50 TL kadarı davalı taraf tarafından ödenmediği iddia edildiği, işbu davada, müvekkili şirkete ait cari hesap ekstrelerine ve ticari defterlere bakıldığında, sözleşme ve faturalar üzerinde bilirkişi incelemesi yapıldığında, davalı tarafın davacı şirkete takip konusu tutarda borcunun bulunduğu hususunun sabitlik kazanacağı iddiasında olduğunu, icra takibine yaptıkları itirazda davacı tarafa hiçbir borçlarının bulunmadığını belirtmeleri ve bu sebeple icra takibine itiraz etmelerini açıkça kötü niyet göstergesi olduğunu ve itirazın bu alacağın tahsilini geciktirme amacıyla yapıldığını iddia edildiği belirtilen bu nedenlerle icra takip alacağın %20'sinden az olmamak üzere icra inkâr tazminatına mahkumiyetine karar verilmesini dava ve talep etmiştir.
 
 …
@@ -89,6 +97,8 @@ Davacı vekili ; Davalı/borçlu şirket ile müvekkili şirket arasında ticari
 O halde Mahkemece yapılacak işlem, bilirkişiden denetime elverişli rapor alınarak sözleşme kapsamında yapılacak işlerde ispatlanan eksik ve ayıplar da dikkate alınarak işin tamamlanma oranının fiziki oran yöntemiyle bulunması, bulunan oranın sözleşme bedeline uygulanması ile imalat bedelinin hesaplanması, kanıtlanan ödemelerin düşülmesi; bakiye alacak bulunması halinde davalının mahsup itirazının esasına girilmesi, bu şekilde sonuca gidilmesi, kabule göre de tam ıslahla harcı tamamlananan dava değeri üzerinden vekalet ücretinin hesaplanması ile karar verilmesinden ibaret olacaktır.
 
 ## Ankara BAM 35. HD 2026/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199918800)
 
 Davacı vekili dava dilekçesinde; davalı/sigortalı ... Yatırım İnş. Ltd.
 
@@ -106,6 +116,8 @@ Dosya kapsamındaki bilgi ve belgelerden, kaza tarihi itibariyle davacı şirket
 davalı vekilinin bu yönlere ilişkin istinaf itirazları yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2026/396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204595700)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin asıl borçlu veya kefil sıfatıyla herhangi bir borcu bulunmadığı, müvekkillerinden alınan kefaletlerin geçersiz olduğunu, kefalete ilişkin eş rızalarının bulunmadığını, aynı miktarda alacağa ilişkin olarak müvekkili ... şirketi hakkında açılan itirazın iptali davası bulunduğunu bildirerek davanın reddini istemiştir.
 
@@ -126,6 +138,8 @@ Somut olayda, davacı tarafça Ankara Batı İcra Dairesi'nin 2019/28089 sayıl�
 Ankara Batı Asliye Ticaret Mahkemesi'nin 16/06/2021 tarih 2019/678 Esas 2021/450 Karar sayılı kararının davalılar ... A.Ş. ve ... hakkında "hükmü (6) numaralı bendinde yer alan vekalet ücreti yönünden" KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2026/364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196002900)
 
 Davalı ... vekili cevap dilekçesinde; öncelikle davacı tarafın arabuluculuk görüşmelerinde müvekkilini görüşemeye katmadığını, bu nedenle açılan davanın müvekkili yönünden ön şart yokluğu nedeni ile reddi gerektiğini, davacı tarafından açılan kısmi alacak davasını kabul etmediklerini, davacının bu alacak için icra takibi yaptığını ve bu dosyadan alacağını belirlediğini, bu nedenle açılan davanın kısmi alacak olarak açılmasının yanlış olduğunu, açılan davanın itirazın iptali niteliğinde olduğunu, bu nedenle davacının dilekçesinde belirttiği 14.082,76 TL değer kaybı alacağı için eksik olan harcı yatırmasının gerekmekte olduğunu, davacı tarafın talep ettiği değer kaybı tazminatının sigorta şirketi tarafından ödenmiş olduğunu ve davacının başkaca bir alacağı bulunmadığını, yine araç kiralama şirketine ait olduğunu ve aracın kiralama nedeni ile ayrıca kasko poliçesi olması gerektiğini, talep edilen tazminattan bu nedenle kasko şirketinin de sorumlu olduğunu, .
 
@@ -151,6 +165,8 @@ Ayrıca takip tarihinden sonra tazmin edilen teminat mektupları nakde dönüşe
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201061000)
 
 Davacı vekili; tarafların aralarında akdetmiş oldukları 28.07.2023 tarihli Kültürpark Fuar Alanı Giriş Kapıları Demir Kalıp Beton İşleri Yapılmasına daire sözleşmeye istinaden ticari faaliyetlerini yürüttükleri, davalı yanca, aralarındaki anlaşmaya istinaden ödemeler yapılmayınca, müvekkilinin cari hesabında oluşan açığa istinaden tarafımızca Ankara Batı İcra Müdürlüğü 2024/4645 Esas sayılı dosyasından icra takibi başlatıldığını, davalı yanca haksız ve kötü niyetli olarak, salt zaman kazanmak ve müvekkilin alacağına kavuşmasına engel olmak gayesiyle 05.02.2024 tarihinde borca itiraz edilerek takibin durdurulduğunu ileri sürerek, davalı-borçlu şirketin icra takibine karşı yaptığı itirazının iptali ile takibin devamına, borçlu aleyhine %20’den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -187,6 +203,8 @@ Davalı vekili cevap dilekçesinde özetle: Davacı şirketin, davalı şirkete 
 Yapılan açıklamalar kapsamında; istinaf kanun yoluna başvuranın dilekçesinde yer verdiği itirazların açıklanan gerekçe ışığında yerinde olmamasına,itirazın iptali davasının tam ıslahla tazminat veya alacak davası istemine dönüştürülebileceğine (Yargıtay 6 HD. 2024/2638E, 2025/2052 K) (Yargıtay 11 HD 2023/2715 E, 2024/5040 K), davalı tarafın vekalet ücretine ve kötüniyet tazminatına yönelik istinaf istemlerinin yerinde olmamasına kararda kamu düzenine ilişkin bir aykırılık bulunmamasına, kararının usul ve esas yönünden hukuka uygun olmasına göre Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi gereğince istinaf başvurusunun esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 22. HD 2026/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199076000)
 
 Davalı vekili cevap dilekçesinde özetle; kısmi dava açılamayacağını, yazılı cari hesap sözleşmesinin bulunmadığını, kabul anlamına gelmemek kaydıyla borçlu değil alacaklı olduğunu savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 

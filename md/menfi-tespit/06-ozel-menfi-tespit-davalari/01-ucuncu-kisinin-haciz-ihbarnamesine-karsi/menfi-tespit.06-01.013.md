@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813684100)
+
 İddia- savunma ve toplanan deliller kapsamında davacının talebi İİK m.72 değil, İİK m.89/3 kapsamındaki menfi tespite ilişkindir. Hukuk mahkemelerinin hangileri olduğu ve bunların kuruluşu 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 4 ve 5 inci maddelerinde düzenlenmiştir. Kanunun 6 ncı maddesinin ikinci fıkrasına göre asliye hukuk mahkemeleri, sulh hukuk mahkemelerinin görevleri dışında kalan ve özel hukuk ilişkilerinden doğan her türlü dava ve işler ile kanunların verdiği diğer dava ve işlere bakar. Bu husus 6100 sayılı Hukuk Muhakemeleri Kanununun 2 nci maddesiyle de teyit edilmiştir. Anılan maddenin ikinci bendi Hukuk Muhakemeleri Kanununda ve diğer kanunlarda aksine düzenleme bulunmadıkça, asliye hukuk mahkemesinin diğer dava ve işler bakımından da görevli olduğunu vurgulamıştır.
 Asliye Ticaret Mahkemeleri de 5235 sayılı Kanunun 5. maddesinin üçüncü fıkrasında düzenlenmiştir ve 6102 sayılı Türk Ticaret Kanununun 5 inci maddesinin 1 numaralı bendi uyarınca bu mahkemeler, aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir. 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde hangi işlerin ticari dava olarak nitelendirilecekleri belirlenmiş, anılan kanunun 5. maddesinde asliye ticaret mahkemesi ile asliye ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu belirtilmiştir. Ticari davaları, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grupta toplamak mümkündür. Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır.
 Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır.
@@ -35,6 +37,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 44. HD 2022/1290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806406800)
+
 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde hangi işlerin ticari dava olarak nitelendirilecekleri belirlenmiş, anılan kanunun 5. maddesinde asliye ticaret mahkemesi ile asliye ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu belirtilmiştir. Ticari davaları, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür. Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır.
 Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz, TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır. Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. 6102 sayıl TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi, hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olmasını sağlamaz. Başka ifade ile 6102 sayılı Türk Ticaret Kanunu'nun 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira;
 
@@ -44,6 +48,8 @@ Buna göre uyuşmazlığın yukarıda belirtilen hususlar dahilinde ticari dava 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf isteminin KABULÜ ile; 2-İstanbul 6. Asliye Ticaret Mahkemesi'nin 31/03/2022 tarih, 2021/76 E. 2022/235 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/1019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783564100)
 
 Bu ikinci ihbarnamede ayrıca, üçüncü şahsın ihbarnamenin kendisine tebliğinden itibaren yedi gün içinde ikinci fıkrada belirtilen sebeplerle itirazda bulunması, itirazda bulunmadığı takdirde zimmetinde sayılan borcu icra dairesine ödemesi veya yedinde sayılan malı icra dairesine teslim etmesi istenir. İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü şahsa onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması, aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağı bildirilir. Bu bildirimi alan üçüncü şahıs, icra takibinin yapıldığı veya yerleşim yerinin bulunduğu yer mahkemesinde süresi içinde menfi tespit davası açtığına dair belgeyi bildirimin yapıldığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde, hak-kında yürütülen cebri icra işlemleri menfi tespit davası sonunda verilen kararın kesinleşmesine kadar durur. Bu süre içinde 106. maddede belirtilen süreler işlemez.
 Bu davada üçüncü şahıs, takip borçlusuna borçlu olmadığını veya malın takip borçlusuna ait olmadığını ispat etmeye mecburdur. Üçüncü şahıs açtığı bu davayı kaybederse, mahkemece, dava konusu şeyin yüzde yirmi-sinden aşağı olmamak üzere bir tazminata mahkûm edilir. Bu fıkraya göre açılacak menfi tespit davaları maktu harca tabidir. (1) Üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini icra mahkemesinde ispat ederek üçüncü şahsın 338 inci maddenin 1 inci fıkrası hükmüne göre cezalandırılmasını ve ayrıca tazminata mahküm edilmesini isteyebilir.
@@ -56,6 +62,8 @@ Davaya konu icra dosyasında, davacı 3. kişi konumunda olduğundan, İİK 72. 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun Tekirdağ Asliye Ticaret Mahkemesi'nin 01/03/2022 tarih ve 2022/215 E. sayılı ara kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747041100)
 
 HMK 331/1. maddesinde; "Davanın konusuz kalması sebebiyle davanın esası hakkında karar verilmesine gerek bulunmayan hallerde, hakim, davanın açıldığı tarihte tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder" Mahkemece, davanın konusuz kaldığına karar verilmiş, yargılama gideri ve vekalet ücreti davalıya yükletilmiştir. Dosya kapsamına göre, Davalı tarafça, dava dışı borlu aleyhine başlattığı icra takibi dosyasında davalı banka ile birlikte başka 3. Şahıs ve bankalara haciz ihbarnameleri gönderdiği, bir kısım banka ve 3. Şahısların haciz ihbarnamelerine itiraz ettiği, itiraz eden 3.şahıslara 2. ve 3. haciz ihbarnamelerinin gönderime taleplerinin davalı tarafça geri alındığı ve yeni ihbarname gönderilmediği, davacı bankanında içinde bulunduğu bir kısım 3. Şahsın ise 1. Ve 2. haciz ihbarnamesine itiraz edildiği halde bu itirazların sistemsel hata nedeniyle icra dosyasında görünmediği, bu durumun, 2014/28155 Esas sayılı İstanbul 28. İcra Dairesinin 02.09.2019 tarihli müdürlük kararında; "Üçüncü Şahıs ... Bankası A.Ş. Vekili 02/01/2019 havale tarihli dilekçesi ile;
 İİK' nun 89/1 ve İİK' nun 89/2' ye süresinde cevap verdiklerini buna rağmen İİK' nun 89/3 gönderildiğini, İİK' nun 89/3' e göre gönderilen haciz ihbarnamesinin iptaline karar verilmesini vekaleten talep ettiği görüldü. Dosyanın incelenmesinde alacaklı vekilinin talebi uyarınca dosyamız borçlusunun hak ve alacaklarının haczi için 3. Şahıs ... Bankası A.Ş ye İİK' nun 89/1 haciz ihbarnamesi UYAP sistemi üzerinden e- tebligat olarak 30/05/2018 tarihinde tebliğ edildiği 3. Şahıs tarafından 31/05/2018 tarihinde sistem üzerinden dosyamıza cevap verildği. Cevabın UYAP sistemi üzerinden gönderilmiş olunduğu ancak sistem üzerinden görülmediğinden İİK' nun 89/2 haciz ihbarnamesi gönderildiği, 08/10/2018 tarihinde tebliğ edildği, 3 Şahıs tarafından 09/10/2018 Tarihinde cevap verildiği görüldü.
@@ -83,6 +91,8 @@ HMK m. 353/1,a.3 gereğince, Ankara 2. Asliye Ticaret Mahkemesi'nin 2016/487 E.,
 
 ## İzmir BAM 14. HD 2022/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727297300)
+
 Davacı avukatı tarafından verilen 09.03.2016 havale tarihli dava dilekçesinde özetle; Şırnak İcra Müdürlüğü'nün 2015/543 Esas sayılı takip dosyasında borçlu ... A.Ş.'nin davacı nezdinde doğmuş ve doğması muhtemel hak ve alacaklarının haczi amacıyla tanzim edilmiş üçüncü haciz ihtarnamesinin davacıya 23/02/2016 tarihinde tebliğ edildiğini, borçlu ... Şirketinin 06/06/2009 tarihinde yaptığı olağan genel kurulda aldığı bir kararla ...
 
 …
@@ -96,6 +106,8 @@ Yine üçüncü haciz ihbarnamesine karşı menfi tespit davalarında yargı har
 …
 
 ## Kayseri BAM 6. HD 2021/2187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713946600)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin 2017 yılından bu yana TSK personeli olup ...'de ikamet ettiğini, mernis adresinin ... ili olduğunu, Kayseri Genel İcra Müdürlüğü'nün... esas sayılı icra takip dosyasından müvekkiline yapılan 89/1, 89/2 ve 89/3 haciz ihbarnamelerinin usulüne uygun olmayan bir şekilde yapıldığını, müvekkilinin borcun tümündün sorumlu tutularak dosyaya borçlu sıfatıyla eklendiğini, müvekkilinin icra takip borçlusunun babası ve akrabaları olup aralarında herhangi bir borç ilişkisi bulunmadığını, davalının nereden bulduğu belli olmayan adrese yapılan tebligatların kötü niyetli olduğunu, müvekkilinin icra takip dosyasında ne alacaklı gözükene ne de dosya borçlusuna herhangi bir borcu ve bunlarla arasında herhangi bir borç doğurucu işlem olmadığını ileri sürerek; davanın kabulü ile müvekkilinin Kayseri Genel İcra Müdürlüğü'nün... esas sayılı icra takip dosyasında borç ve ferileri yönünden borçlu olmadığının tespitine yahut ödenecek paralar için davanın istirdat davası olarak yürütülmesine, yargılama giderleri ve vekalet ücretinin davalı taraf üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -116,7 +128,7 @@ Kayseri 1.Asliye Ticaret Mahkemesinin 02/09/2021 tarih ve 2021/444 Esas ve 2021/
 
 ## Bursa BAM 5. HD 2021/1869 K.
 
-Davacı vekili, davalı tarafından .... aleyhine icra takibi yapıldığını, müvekkiline ... TL yönünden İİK’nın 89/1 maddesine göre haciz ihbarnamesi tebliğ edildiği, akabinde ikinci haciz ihbarnamesi gönderildiği, ikinci haciz ihbarnamesine itiraz edilmediği iddia edilerek, 16.10.2018 tarihinde 15 gün içinde takip borcunun ödenmesi veya menfi tespit davası açıldığına dair belgenin icra dosyasına gönderilmesinin istendiğini, Necmiye Sultansu’ya herhangi bir borçları olmadığını, aralarında ticari ilişki olmadığını ileri sürerek, takip borçlusuna borçlu olmadıklarının tespitini, kötüniyet tazminatının tahsilini talep ve dava etmiştir.
+Davacı vekili, davalı tarafından .... aleyhine icra takibi yapıldığını, müvekkiline ... TL yönünden İİK’nın 89/1 maddesine göre haciz ihbarnamesi tebliğ edildiği, akabinde ikinci haciz ihbarnamesi gönderildiği, ikinci haciz ihbarnamesine itiraz edilmediği iddia edilerek, 16.10.2018 tarihinde 15 gün içinde takip borcunun ödenmesi veya menfi tespit davası açıldığına dair belgenin icra dosyasına gönderilmesinin istendiğini, ...’ya herhangi bir borçları olmadığını, aralarında ticari ilişki olmadığını ileri sürerek, takip borçlusuna borçlu olmadıklarının tespitini, kötüniyet tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin ... aleyhine icra takibi yaptığını, davacıya İİK’nın 89/1 maddesi gereğince birinci haciz ihbarnamesi gönderildiğini, davacıya 89/2 ve 89/3 maddeleri gereğince müzekkerelerin tebliğ edilmediğini, bu durumun icra dosyası incelendiğinde anlaşılacağını, davacıya üçüncü haciz ihbarnamesi değil, birinci haciz ihbarnamesi gönderildiğini, dava şartının gerçekleşmediğini belirterek, davanın reddini istemiştir.
 
@@ -140,6 +152,8 @@ Bu itibarla, mahkemece yukarıda açıklandığı gibi, icra dosyası getirtilip
 
 ## İzmir BAM 17. HD 2021/1666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709543500)
+
 Davalı ... vekili savunmalarında özetle; müvekkilinin davalılar ... ve ...'dan olan ve kambiyo senedine dayanan alacaklarının tahsili için 25/10/2017 tarihinde İzmir 5. Asliye Ticaret Mahkemesi'nin 2018/808 D.İş sayılı dosyasından ihtiyati haciz kararı alınarak aynı gün borçluların tüm malvarlığına ihtiyati haciz konulduğunu, bankalara haciz ihbarnameleri gönderildiğini, borçluların 3.
 
 …
@@ -159,6 +173,8 @@ Davacının istinaf talebinin HMK'nın 353/1-b-1. maddesi gereğince ESASTAN RED
 …
 
 ## İstanbul BAM 16. HD 2021/1515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677154700)
 
 Davalı Reform Havalandırma şirketine dava dilekçesinin tebliğ edildiği ancak davaya cevap dilekçesi sunulmadığı anlaşılmıştır.
 

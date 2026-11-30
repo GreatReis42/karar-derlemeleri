@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1936 K.
 
-Davacılar vekili dava dilekçesinde; müvekkili ...’ın davalı hastanede, davalı doktora muayene olduğunu, hamileliğinin sekizinci ayında olması ve sancısı bulunmamasına rağmen rahimde 3 cm açılma meydana geldiği gerekçesiyle doğumun başlamış olduğunun söylendiğini, normal doğuma alacaklarını bildirdiklerini, normal doğum esnasında kanama ve yırtıkların oluştuğunu, doğumun ertesi sabahı bebeğin kolu hariç tüm bedeninin hareketli olduğunun görüldüğünü, çekilen EMG de bebeğin boyundan çekmeye bağlı olarak sağ kolunun işlevsiz kaldığını, bebeğin hatalı müdahale sonucunda malul olduğunu belirterek müvekkili Esila Lina'nın hatalı tedavi sebebiyle ömür boyu oluşacak işgücü ve kazanç kaybından dolayı meydana gelecek maddi zararların tespitiyle şimdilik 1.000 TL nin yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline, davacı anne için 25.000 TL, davacı baba için 25.000 TL olmak üzere toplam 50.000 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken tahsiline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967989500)
+
+Davacılar vekili dava dilekçesinde; müvekkili ...’ın davalı hastanede, davalı doktora muayene olduğunu, hamileliğinin sekizinci ayında olması ve sancısı bulunmamasına rağmen rahimde 3 cm açılma meydana geldiği gerekçesiyle doğumun başlamış olduğunun söylendiğini, normal doğuma alacaklarını bildirdiklerini, normal doğum esnasında kanama ve yırtıkların oluştuğunu, doğumun ertesi sabahı bebeğin kolu hariç tüm bedeninin hareketli olduğunun görüldüğünü, çekilen EMG de bebeğin boyundan çekmeye bağlı olarak sağ kolunun işlevsiz kaldığını, bebeğin hatalı müdahale sonucunda malul olduğunu belirterek müvekkili ...'nın hatalı tedavi sebebiyle ömür boyu oluşacak işgücü ve kazanç kaybından dolayı meydana gelecek maddi zararların tespitiyle şimdilik 1.000 TL nin yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline, davacı anne için 25.000 TL, davacı baba için 25.000 TL olmak üzere toplam 50.000 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken tahsiline karar verilmesini talep etmiştir.
 
 …
 
@@ -30,13 +32,15 @@ Davalı ... vekili cevap dilekçesinde; davacının başına gelen olay ile ilgi
 
 …
 
-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre; üniversite hocalarından oluşan üç kişilik bilirkişi heyetinden alınan rapor ile Adli Tıp Kurumu’ndan alınan raporun birbirleri ile uyumlu olması ve davacı Esila Lina’nın sağ omzunda sinir hasarı oluşmasında davalı doktorun kusurlu olduğu ve vekalet akdinden doğan özen yükümlülüğünü ihlal ettiği tespit edilemediğinden davacılar tarafından ispat olunamayan davanın reddine karar verilmesi yerinde olduğundan davacıların temyiz itirazlarının reddi ile usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararının onanması gerekir.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre; üniversite hocalarından oluşan üç kişilik bilirkişi heyetinden alınan rapor ile Adli Tıp Kurumu’ndan alınan raporun birbirleri ile uyumlu olması ve davacı ...’nın sağ omzunda sinir hasarı oluşmasında davalı doktorun kusurlu olduğu ve vekalet akdinden doğan özen yükümlülüğünü ihlal ettiği tespit edilemediğinden davacılar tarafından ispat olunamayan davanın reddine karar verilmesi yerinde olduğundan davacıların temyiz itirazlarının reddi ile usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararının onanması gerekir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968044500)
 
 Davacılar; 2003 doğumlu ...'nin 2011 yılı Haziran ayında davalı şirkete ait hastanede, diğer davalı doktor tarafından sünnet edilmesine bağlı gelişen olaylar sonucunda, sünnet işleminin hatalı uygulanması nedeniyle birçok operasyona maruz kaldığını ve bu bağlamda çalışma gücünü kaybettiğini ileri sürerek; davacılardan anne ve baba için iş ve güçten kalma ve tedavi giderleri kapsamında ayrı ayrı 10.000 TL maddi ve çekilen acı ve ızdıraplar nedeniyle ayrı ayrı 125.000 TL manevi; küçük ...'nin en az 3 yıl hayata geç atılacak olması sebebiyle ugradığı maddi kayıplar kapsamında 30.000 TL maddi ve küçük yaşta çekilen acı, ızdıraplar ve hayat boyunca iktidarsız kalması nedeniyle küçük için 400.000 TL manevi tazminatın hatalı sünnet tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsilini talep etmişler, yargılama sırasında maddi tazminatın, sadece anne-baba için refakatçilik nedeniyle oluşan zarar kapsamında talep edildiğini açıklamışlardır.
 
@@ -54,6 +58,8 @@ edildiğinden ve manevi tazminatın zenginleşme aracı olmaması, kusur durumun
 İlk Derece Mahkemesi kararının davacı ... yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967886700)
 
 İlk Derece Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 13.06.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -75,8 +81,10 @@ Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1765 K.
 
-Davacılar vekili; davacı ...'un 22.07.2015 tarihinde kontrol için Özel IMC Hastanesine gittiğini, burada doktor ... tarafından yapılan kolonoskopi işlemi sırasında kalın bağırsağının iki ayrı yerinden delindiğini, ağrıları artınca ertesi gün 23.07.2015 tarihinde Mersin Üniversitesi Tıp Fakültesine gittiğini ve burada ameliyata alındığını, fakat kalın bağırsaklarının dikilmesinin mümkün olmadığını, o günden bu yana kolostomi torbası ile gezmekte olduğunu, normal yollarla tuvaletini yapmasının mümkün olmadığını, bu durumun gerek kendisini gerekse de aile bireylerini derinden etkilemiş olduğunu, kendisine Mersin Devlet Hastanesince %65 oranında özürlü raporu verildiğini, mesleğinin terzilik olduğunu, artık hiçbir şekilde mesleğini ifa edemediğini, bir ömür boyu kolostomi torbası ile gezmek zorunda kaldığını, bu durumun davalıların kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 3.000,00 TL maddi tazminatın,1.578,07 TL tedavi masrafının ve yine 150.000,00 TL manevi tazminatın,.. için 30.000,00 TL manevi tazminatın, Burcu Toy için 15.000,00 TL manevi tazminatın, Tekin Toy için 15.000,00 TL manevi tazminatın, Uğur Toy için 15.000,00 TL manevi
-tazminatın, .... için 15.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965350200)
+
+Davacılar vekili; davacı ...'un 22.07.2015 tarihinde kontrol için Özel IMC Hastanesine gittiğini, burada doktor ... tarafından yapılan kolonoskopi işlemi sırasında kalın bağırsağının iki ayrı yerinden delindiğini, ağrıları artınca ertesi gün 23.07.2015 tarihinde Mersin Üniversitesi Tıp Fakültesine gittiğini ve burada ameliyata alındığını, fakat kalın bağırsaklarının dikilmesinin mümkün olmadığını, o günden bu yana kolostomi torbası ile gezmekte olduğunu, normal yollarla tuvaletini yapmasının mümkün olmadığını, bu durumun gerek kendisini gerekse de aile bireylerini derinden etkilemiş olduğunu, kendisine Mersin Devlet Hastanesince %65 oranında özürlü raporu verildiğini, mesleğinin terzilik olduğunu, artık hiçbir şekilde mesleğini ifa edemediğini, bir ömür boyu kolostomi torbası ile gezmek zorunda kaldığını, bu durumun davalıların kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 3.000,00 TL maddi tazminatın,1.578,07 TL tedavi masrafının ve yine 150.000,00 TL manevi tazminatın,.. için 30.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ....
+için 15.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsilini talep etmiştir.
 
 …
 
@@ -93,6 +101,8 @@ tazminat davasının reddine karar verilmiştir.
 Davacı ... vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965285000)
 
 2\.
 
@@ -111,6 +121,8 @@ varıldığının ortaya konulduğu, bilirkişi heyetinin açıklamalı ve gerek
 
 ## Yargıtay 3. HD 2023/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964705600)
+
 1\.
 
 …
@@ -128,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964642800)
+
 Davacılar; ... ve ....'ın oğulları, ... ve Yasin'in babaları olan 1981 doğumlu ...'in 28.06.2019 tarihinde abisine ait arsada yapılan inşaat çalışmalarında beton dökme borusunu tuttuğu sırada borunun arazide bulunan elektrik direklerine çarpması sonucu meydana gelen kazada elektrik çarpması nedeniyle yaralanıp kaldırıldığı hastanede 06.07.2019 tarihinde vefat ettiğini, kazanın meydana geldiği arsanın içerisinde olan davalı şirkete ait direklerin ve tellerin mevzuata aykırı şekilde dikildiğini, savcılık aşamasında alınan bilirkişi raporuna göre beton pompası operatörü davalı ...'ın iş güvenliği kuralına uymadığını, kendisinden beklenen dikkat ve özeni göstermediğinden asli kusurlu, aynı raporda davalı ... şirketinin tali kusurlu olduğunun belirtildiğini ileri sürerek; davacılardan Salihata için 20.000 TL, ... için 15.000 TL, Melek için 50.000 TL, çocukların her biri için ayrı ayrı 20.000'er TL olmak üzere toplam 145.000 TL manevi tazminatın, şimdilik her biri için ayrı ayrı 1.000'er TL olmak üzere toplam 6.000 TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep etmiştir.
 
 …
@@ -144,6 +158,8 @@ O halde İlk Derece Mahkemesince, davalı ... şirketinin meydana gelen olayda k
 
 ## Yargıtay 3. HD 2023/1356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964645300)
+
 Davalı vekili cevap dilekçesinde özetle; davacının iddialarının haksız mesnetsiz ve her türlü hukuki ve yasal dayanaktan yoksun olduğunu, bu nedenle davanını reddine karar verilmesi gerektiğini, öncelikle davanın müvekkili hastane yönünden husumet nedeniyle reddi gerektiğini, mahkemenin aksi kanaatte olması halinde sağlık hizmeti sunan radyoloji ve ortopedi doktorlarının davaya dahil edilmesi gerektiğini, davacının, ayak bileğinin burkulması şikayeti ile müvekkili hastanenin ortopedi polikliniğine başvurduğunu, hastanın gerekli muayenesinin ve tedavisinin yapıldığını, hastanın, ameliyattan sonra gelişen enfeksiyonun ameliyatın gecikmesinden kaynaklandığını iddia ettiğini, ortopedi literatürü incelendiğinde hastanın tanısı olan aşil tendon rüptürünün tedavi seçeneklerinde konservatif tedavi (alçı, aircast vb.) ve ameliyatla tedavi sonrasında alçı ve aircast seçeneklerinin olduğunun görüleceğini, Nistor'un yaptığı araştırmada cerrahi tedavi uygulanan 2647 vakada %1 oranında derin enfeksiyon, %3 fistül, %2 deri nekrozu ve %2 terkar yırtılma olarak %8 komplikasyon oranı tespit edildiğini, buna karşın İnglis ve Scula'nun cerrahi tedavi ve konservatif tedavi karşılaştırmasında cerrahi
 tedavi ile tekrar yırtık oranını daha düşük tespit ettiğini ve cerrahi tedaviyi önerdiğini, sonuç olarak literatürde her iki yöntemin de araştırılmaya devam edildiğini, her iki tedavi yönteminin de bilimsel olarak kabul gördüğünü, müvekkili hastanenin olayda herhangi bir tıbbi ihmal ya da kusurunun bulunmadığını, hasta için en uygun şekilde ve tıbbi mesleki standartlara uygun davranıldığını, bu süreç içerisinde yapılan tıbbi tedavilerin, hasta epikriz dosyasında mevcut olduğunu beyan ederek davanın reddine karar verilmesini talep etmiştir.
 
@@ -157,6 +173,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı İstinaf başvurusunun es
 
 ## Yargıtay 3. HD 2023/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924271800)
+
 Davacı; 15.11.2007 tarihinde davalı şirkete ait hastanede davalı doktor ... tarafından sezaryanla doğum yaptırıldığını ve 17.11.2007 tarihinde taburcu olduğunu, loğusalık dönemi sona erdikten sonra kanamaları devam ettiğinden başkaca hastanelerde muayene olduğunu ve söz konusu kanamaların doğum esnasında yapılan hata sonucu yırtılma ve delinmeden kaynaklandığını, bunun da tedavi ya da ameliyat yolu ile düzelemeyeceğini, ayrıca bundan sonraki doğumlarında da hayati riske neden olacağını, kanamaların ancak rahminin alınması halinde kesileceğini öğrendiğini, ayda 20-25 gün kanaması olduğunu ve bu durumdan rahatsızlık duyduğunu ileri sürerek hatalı doğum nedeni ile uğradığı cismani zarar nedeni ile 50.000 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 …
@@ -169,6 +187,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 17.10.2019 tarihli ve 2016/26843E., 
 İhtisas Kurulu'ndan alınan 28.09.2012 tarihli raporda sezaryen sonrası kişinin iddiaları ile ilgili düzenlenmiş herhangi bir tıbbi belge bulunmadığı, mevcut tıbbi belgelere göre sezeryan ameliyatını yapan Dr. ...’a atfı kabil kusur bulunmadığı yönünde görüş bildirildiği, davacının, raporun fiziki muayene yapılmaksızın hazırlanmasına itiraz ettiği ve fiziki muayene sağlanarak yeni bir rapor alınmasını talep ettiği, mahkemece, alınan bilirkişi raporu doğrultusunda davaya konu edilen şikayetlerle ilgili tıbbi belge ibraz edilmediği gerekçesi ile davanın reddine karar verilmiş ise de; davacının muayenesi yapılmaksızın hazırlanan raporun hükme esas alınamayacağı, mahkemece, üniversitelerin ana bilim dallarından seçilecek uzmanlardan oluşacak bir bilirkişi kuruluna dosya tevdi edilerek ve davacının fiziki muayenesi sağlanarak, tıbbın gerek ve kurallarına göre olayda davalıların sorumluluğunu gerektirecek ihmal ve hata bulunup bulunmadığını gösteren, nedenlerini açıklayıcı, taraf, mahkeme ve Yargıtay denetimine elverişli rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerektiği gerekçesiyle bozulmuştur.
 
 ## Yargıtay 6. HD 2023/1266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906161800)
 
 Davacı vekili dava dilekçesinde özetle; davacının 2012 yılında geçirdiği bir operasyonla silikon taktırmak suretiyle göğüslerini büyüttüğünü ancak sonuçlarından rahatsız olunca göğsündeki silikonların çıkarılması için davalı hekim ile anlaştığını, davalı tarafından müvekkilinin silikonlarının çıkarılması işleminin yapılmadığını, eskileri çıkarılıp yerine yenileri konularak neredeyse eskisi kadar büyük bîr hale getirildiğini, ameliyatın yanlış planlanması nedeniyle göğüs uçlarının genişleyerek pembe renge dönüştüğü ve etrafında çıkık kocaman bir iz kaldığını, davalının hatası nedeniyle 28.04.2014 tarihinde yeniden ameliyat olmak zorunda kaldığını, davalının tedavinin başlangıcında müvekkilini aydınlatma yükümlülüğünü yerine getirmediğini, son olarak davacının yurt dışında bir kliniğe başvurarak silikonlarının çıkartıldığını, davalı hekimin taahhüt ettiği neticeyi gerçekleştiremediğini belirterek; davalı tarafından uygulanan hatalı ameliyatlar nedeni ile müvekkilinin uğradığı maddi zararlardan 35.000,00 TL ile yaşadığı üzüntü ve ruhsal çöküntü nedeni ile 250.000 TL manevi tazminatın 11/11/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep
 etmiştir.
@@ -187,6 +207,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 
 ## Yargıtay 3. HD 2023/1201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911979900)
+
 Davalı ...
 
 …
@@ -196,6 +218,8 @@ Dairenin 13.09.2022 tarihli ve 2022/3869 E., 2022/6432 K. sayılı kararıyla; '
 işlemler ve yerindeliği ile davacının mevcut durumu hakkında ayrıntılı ve açıklayıcı, mahkeme, Yargıtay ve taraf denetimine elverişli bir rapor hazırlanmak suretiyle sonucuna uygun bir karar verilmesi gerektiği'' gerekçesiyle kararın bozulmasına, 8.400 TL Yargıtay duruşması vekalet ücretinin davalı ... Hastanesinden alınıp davalıya verilmesine karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/1100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935790000)
 
 Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr.
 
@@ -212,6 +236,8 @@ Mahkemece; olay tarihinde davalının kamu görevlisi olduğu, olayın davalın�
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; uyulmasına karar verilen bozma kararı doğrultusunda İstanbul Üniversitesi Tıp Fakültesinden alınan 2 kadın hastalıkları doğum uzmanı ve 1 genel cerrahi uzmanından oluşan 3 kişilik heyet raporunda, davalı doktor ...'nun özen yükümlülüğüne aykırı davranmadığı, uygun tedavi uyguladığı, 02.02.2005 tarihinde gerçekleşen operasyonda davacının sol yumurtalığını almadığına kanaat edildiği yönünde rapor tanzim edildiği, bu haliyle yapılan işlemlerde davalıya atfı kabil bir kusur tespit edilemediği, dolayısıyla davalının sorumluluğunun bulunmadığı anlaşıldığından, davanın reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980625800)
 
 Davacı vekili; davalı hastanede 19.10.2009 tarihinde ameliyat olduğunu, ameliyattan çıktıktan sonra istirahat odasında hemşirenin kendisine ... kesici iğne yaptığını, iğnenin o anda bacakta kasılma yapmaya başlayarak fonksiyon kaybına neden olduğunu, davalı hastanenin gerekli cihaz bulunmaması nedeniyle kendisini ... Hastanesine yönlendirdiğini, burada sağ bacakta enjeksiyon sonucu güç kaybının teşhis edildiğini, 09.12.2009 tarihinde ...ve 21.12.2009 tarihinde...
 
@@ -233,6 +259,8 @@ personelinin eylemlerinin tıp biliminin genel kabul görmüş ilke ve kurallar�
 Temyiz olunan mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981707100)
 
 Davacı vekili dava dilekçesinde; tarihinde davalının trafik sigortacısı olduğu araçta yolcu olarak bulunan davacının 10.03.2016 tarihinde gerçekleşen tek taraflı trafik kazası neticesinde yaralandığını,% 20,2 maluliyet oranına istinaden davalı ... şirketine yapılan başvuru sonucunda kısmi ödeme yapıldığı, Hacettepe Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan maluliyet raporunda %38,2 oranında maluliyetin olduğu, gelişen durum neticesinde maluliyetin yükseldiğinin belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş, talebini 138.706,78 TL’ye yükseltmiştir.
 

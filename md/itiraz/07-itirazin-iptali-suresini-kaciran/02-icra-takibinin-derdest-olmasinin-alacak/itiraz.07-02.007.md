@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2021/1787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689794300)
+
 İlk derece mahkemesince 18/08/2021 tarihli ara karar ile: "...Somut uyuşmazlık, yapılan genel açıklamalar ve bahse konu yasa maddeleri ile bir bütün halinde değerlendirildiğinde, ...
 
 …
@@ -36,6 +38,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/09/2021 tari
 
 ## İstanbul BAM 15. HD 2021/1669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686650500)
+
 Bu nedenle aynı alacakla ilgili takip yapıldığı takdirde bu takip itiraza uğramış ve itirazın kaldırılması veya iptaline ilişkin bir talepte bulunulmamış ise bu madde hükmüne istinaden yeni bir takip yapılamaz. Davacı alacaklı tarafından davalı borçlu aleyhine Gebze ... İcra Müdürlüğü' nün ... Esas sayılı dosyası ile; 07/06/2017 tarihinde 100.000 USD asıl alacağın tahsili istemi ile ilamsız icra yoluyla icra takibine geçildiği, borçlu vekili tarafından süresinde sözleşmeye konu takibin İstanbul Anadolu Adliyesi ...İcra Müdürlüğünün ... Esas sayılı takip dosyası ile takibe konulduğu, itiraz üzerine takibin durdurulmasına karar verildiği, kötü niyetli hareket ederek ikinci kez takip başlatıldığı belirtilerek yetkiye, borca ve faize itiraz edilmesi üzerine takibin durmasına karar verildiği ve davacı tarafça itirazın iptali davası açıldığı anlaşılmaktadır. Davalının beyanlarında belirttiği İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas saylı dosyanın, dosya arasına istenmiş ise de, derdest takip dosyası olup olmadığı ve buna bağlı derdestlik yönünden dava şartının bulunup bulunmadığı incelenmeksizin karar verilmesi yerinde olmamıştır.
 Bu durumda, mahkemece ilgili dosyalar getirtilip incelenerek derdestliğe ilişkin şartların gerçekleşip gerçekleşmediği denetlenerek, sonucuna göre karar verilmesi gerekmektedir.
 
@@ -44,6 +48,8 @@ Bu durumda, mahkemece ilgili dosyalar getirtilip incelenerek derdestliğe ilişk
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE, 2-Gebze Asliye Ticaret Mahkemesi'nin 28/06/2018 tarih, 2017/730 Esas, 2018/580 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648833500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 20/01/2021 tarih ve 2020/68 Esas sayılı ara kararında;"....Tüm dosya kapsamı itibariyle, Mahkememizce 17/12/2019 tarihinde ...-1 isimli geminin TTK 'nın 1352,1362.
 
@@ -62,6 +68,8 @@ tarih ve 2020/2033 Esas-2020/410 Karar sayılı kararı ile; mahkemece ihtiyati 
 
 ## İstanbul BAM 43. HD 2020/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617942400)
+
 GEREKÇE:Talep İİK 265. maddesi uyarınca ihtiyati haczin reddi kararına itiraz üzerine ihtiyati haciz kararı verilmesi istemine ilişkindir.Mahkeme ihtiyati haciz talep eden alacaklının aynı alacak için başlattığı takibe borçlunun itiraz ettiği bu haliyle alacağın şüpheli hale geldiği, takip tarihi ile itiraz tarihi arasında ihtiyati haciz sebepleri yaklaşık olarak ispat edilse dahi ihtiyati haciz kararı verilemeyeceği gerekçesiyle talebin reddine karar verilmiş ,karara karşı ihtiyati haciz talep eden vekili istinaf yasa yoluna başvurmuştur.İİK 257/1. maddesi "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir."İİK'nIn 258/1.maddesi" ...Alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur..." hükmü düzenlenmiştir.İhtiyati haciz kararı, geçici hukuki koruma tedbirlerinden olduğu için durumun gerektirdiği hallerde karşı taraf dinlenmede ve tüm deliller toplanmadan yaklaşık ispat şartı yeterli görülerek de verilebilir.
 Mahkemece ihtiyati haciz kararı verilebilmesi için alacağın usul hukuku kurallarına göre kesin bir şekilde ispat edilmesi şartı olmayıp, alacağın varlığı hakkında yeterli kanaate sahip olunması için mahkemeye bu konuda delillerin sunulması yeterli kabul edilmelidir.Buna göre İhtiyati haciz talep eden, İİK'nın 257. Maddesi kapsamında bir para borcunun alacaklısı olduğunu yaklaşık olarak mahkemeye kanaat getirecek şekilde ispat etmek durumundadır. Alacaklı banka ile ... A.Ş(eski unvan ... A.Ş) arasında imzalanan Genel Kredi sözleşmesi aleyhine ihtiyati haciz istenen borçlu şirket eski yönetim kurulu başkanı ... tarafından müteselsil kefil sıfatıyla imzaladığı görülmüştür.Alacaklının aynı alacak için İstanbul ... İcra Müdürlüğünün ... Esasa sayılı dosyası ile 17/06/2020 tarihinde takip başlattığı ve borçlunun itirazı üzerine takibin kesinleşmediği anlaşılmıştır.Alacaklı borçlusuna karşı takip yapmadan önce ihtiyati haciz talebinde bulanabileceği gibi borçluya genel haciz yolu ile takip yapmış olan alacaklı takip kesinleşmeden önce aynı alacak için ihtiyati haciz talebinde bulunabilir.
 (Prof.Dr Baki Kuru İcra İflas Hukuk El Kitabi 2013-sayfa 1074)Alacaklı banka tarafından hesap kat edilmiş, ,alacak muaccel hale gelmiş olup, ihtiyati haciz dayanağı olarak sunulan genel kredi sözleşmesi uyarınca kefaleti sözleşmesi geçerli olan müteselsil kefil yönünden yönünden İİK'nın 257. Maddesindeki ihtiyati haciz koşullarının koşullarının oluştuğunun kabulü gerekir .Buna göre borçlu yönünden ihtiyati haczin koşulları oluştuğundan mahkemece ihtiyati haciz talebinin kabul edilmesi gerekirken yazılı gerekçe ve yanılgılı değerlendirme ile reddine karar verilmesi doğru bulunmamıştır.Bununla birlikte dosyada yeniden yargılama yapılmasını gerektirir bir husus bulunmadığından, ihtiyatı haciz talep eden vekilinin istinaf başvurusunun kabulü ile, HMK 353(1)b-2 uyarınca ihtiyati hacze itirazın reddine ilişkin kararının kaldırılmasına ve İİK.259/1. maddesi uyarınca teminat mukabilinde ihtiyati haciz talebinin kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.
@@ -69,6 +77,8 @@ Mahkemece ihtiyati haciz kararı verilebilmesi için alacağın usul hukuku kura
 H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;1-İhtiyati haciz talep eden vekilinin istinaf başvurusunun KABULÜ ile; İstanbul 1. Asliye Ticaret Mahkemesinin 18/06/2020 tarihli ve 2020/284 D.iş - 2020/312 Karar sayılı ihtiyati haciz talebinin reddine ilişkin kararın HMK'nın 353(1)b-2 gereği KALDIRILMASINA;2- 16.515.799 …
 
 ## İstanbul BAM 43. HD 2020/265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606081800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece benimsenen bilirkişi raporu doğrultusunda, davacının bayiilik sözleşmesinden kaynaklanan cari hesap alacağının 38.904,07 TL olduğu gerekçesiyle davanın kabulü ile davalıların itirazının iptaline takibin devamına ve % 20 oranında icra inkar tazminatına hükmedilmesine karar verilmiştir. Bu karara karşı davalılar vekilince İstinaf kanun yoluna başvurulmuştur.
 
@@ -89,6 +99,8 @@ E. sayılı dosyasıyla aynı alacak için aynı ipoteğin paraya çevrilmesi yo
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf talebinin HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/1772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551845200)
 
 2\. maddelerine göre) afaki iyiniyet kurallarının ışığı altında yorumlanacak olursa, kendi yararına şart kabul eden kimsenin sözü edilen 129. maddenin 2. fıkrası uyarınca, doğrudan doğruya istekte bulunacağı esasının taraflarca benimsendiğinin kabulünün gerektiği; bu maddi ve hukuksal kabuller karşısında, derdest davada tartışılan zarar ve bu zararı doğuran olayın meydana gelmesinde davalı şirketin ve davalı idarenin hatalı/kusurlu bir eylemi ile oluşan hasar/zarar arasında sebep-sonuç ilişkisi bulunduğu; bu yüzden de tazminat bağlamında (somut olayın vukunda personeli asli ve tam kusurlu bulunan) davalı ... şirketi ile birlikte davalı idarenin de (davacının, dava dışı sigortalısı ve/veya davacıya karşı) sorumluluğunun doğduğu; davacının, derdest davanın dayanağı icra takibine konu ettiği rücuen tazminat alacağının hasar bedelini tazmin ettiği tarihten, takip tarihine kadar geçen (87) günlük süre için (taraflar tacir olduğundan ve TCMB verilerinden 01/01/2015-31/12/2016 tarihleri arasında avans faiz oranı %10,50 olduğu anlaşıldığından \[87 gün x 41.127,55 TL x 0,105]/ 365=) 1.029,32 TL işlemiş faiz hesaplandığı; bu kapsamda, davacının sigorta sözleşmesi kapsamında dava dışı
 sigortalısının zararını tazmin ettikten sonra halefiyet hakkını kazandıktan sonra 6102 sayılı TTK.'nun 1472. maddesine dayalı olarak rücuen tazminat istemli işbu davayı açmakta haklı ve hukuki yararının bulunduğu görülmekle; davacı tarafından davalılar aleyhine açılan davanın kabulü ile İstanbul Anadolu .... İcra Müdürlüğü' nün ... sayılı takip dosyasında, davalıların, 41.127,55 TL asıl alacak 1.029,32 TL işlemiş faiz olmak üzere toplam: 42.156,87 TL'ye yönelik itirazının iptali ile takibin bu miktar üzerinden devamına, asıl alacak 41.127,55 TL'ye 14/05/2015 takip tarihinden itibaren yıllık %10,50 ve değişen oranlarda avans faizi uygulanmasına, alacağın varlığı ve miktarının yargılamayı gerektirdiği yani likit olmadığı gözetilerek davacı yanın %20 icra inkar tazminatı isteminin yasal koşulları bulunmadığından reddine; ... " karar verilmesi gerektiği gerekçeleri ile; " 1-Davanın kabulü ile, İstanbul Anadolu ....
@@ -116,6 +128,8 @@ Yargıtay 19.HD 2016/7864 E 2017/3086 K 18.04.2017 tarihli emsal kararı da göz
 B) 1-HMK.'nın 353/1.b.2.maddesi uyarınca birleşen davada davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin, birleşen Bakırköy 11.Asliye Ticaret Mahkemesinin 2014/43 E. sayılı davasına ilişkin kararının kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2018/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417467500)
 
 Dosyada mevcut takip talepnamelerinin incelenmesinde; ilk olarak 21.3.2017 tarihinde İstanbul Anadolu... İcra Dairesinin... esas sayılı dosyasında ,ikinci olarak da 7.4.2017 tarihinde Kocaeli ....İcra Dairesinin ... esas sayılı dosyasında aynı alacak için icra takibi başlatıldığı sabit olup ,esasen bu husus davacı vekilinin kabulünde olup ihtiyati haciz kararının infazı için birden fazla takip açmak zorunda kaldığını ileri sürmektedir.Davacı alacaklı vekili tarafından başlatılan ilk takip derdest iken ikinci olarak başlatılan Kocaeli ..İcra Dairesinin ... esas sayılı dosyasında takibe vaki itirazın iptali talep edilmiştir.Aynı konuda iki takip yapılmasında davacının korunmaya değer hukuki yararı bulunmamaktadır. Geçerli derdest bir takip varken aynı konuda ikinci bir takip açılması mükerrer takip niteliğinde olduğundan ve mükerrer takibe ilişkin itirazın iptali için açılan davada ilk derece mahkemesinin dava şartı yokluğu nedeniyle derdestlikten davanın reddine karar vermesinde bir isabetsizlik bulunmadığından davalı vekilinin yerinde görülmeyen istinaf başvurusunun esastan reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/634 E., 2023/2944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015393100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın maddi tazminat bakımından reddine, manevi tazminat bakımından kısmen kabulü ile ... için 5.000,00 TL, ... için 5.000,00 TL, ... için 20.000,00 TL manevi tazminatın başvuru dilekçesinin tebliğ edildiği 22/03/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idareden alınarak davacılara ödenmesine, fazlaya ilişkin manevi tazminat talebi bakımından davanın reddine karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ Maddi tazminat istemi yönünden davanın reddi, manevi tazminat istemleri yön�
 
 ## Danıştay 12. D. 2021/4181 E., 2023/2578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017614100)
+
 Yönetmeliğin 4. maddesinin birinci fıkrasının (n) bendi yönünden;
 Yönetmelik ile “hizmet verimlilik katsayısı” adı altında yeni bir katsayının getirildiği, bu katsayının temel olarak iki ölçüt üzerinden hesaplanacağının anlaşıldığı, ilk olarak sarf malzemeleri ve ilaçların idareli kullanılıp kullanılmadığı, laboratuvar ve görüntüleme gibi tetkiklere tasarruf temelli başvurulup başvurulmadığına ilişkin maliyet kontrolü olduğu, ikincisinin ise hasta memnuniyeti olduğu; maliyet kontrolünün, hekimlere daha az malzeme kullanmaya, daha az tetkik talep etmeye, daha az ilaç yazmaya teşvik edilmek suretiyle, bu şekilde daha fazla ek ödeme almalarının vadedildiği; döner sermaye ek ödemesinin, çoğu zaman sabit maaştan fazla olduğu dikkate alındığında, sağlık çalışanlarının tıbbi gereklilik ile ek ödemeyi koruma arasında ikilemde bırakıldığı; öte yandan, bir tıbbi girişimin başarılı ve gereği gibi olup olmadığının, hasta memnuniyetiyle değil tıbbi gerekliliklere uygunluğuyla belirlenmesinin mümkün olduğu; hastanın arzu ettiği yönde işlem yapılmasının, tıbbi girişimin meslek kurallarına ve tıbbın gereklerine uygun yapıldığı anlamına gelmediği; ayrıca, 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek
 Döner Sermaye Hakkında Kanun'un 5. maddesiyle döner sermaye ek ödemesine ilişkin hususların Yönetmelikle düzenlenmesinin öngörüldüğü, dava konusu Yönetmelikte ise “hizmet verimlilik katsayısı"nın Bakanlıkça çıkarılacak esaslar ile belirlenmesinin öngörüldüğü, kanuna uygun şekilde Yönetmelikle belirlenmesi gerekirken, Yönergeyle belirlenmesinin üst hukuk normlarına aykırı olduğu;
@@ -53,6 +57,8 @@ dayalı ek ödeme sisteminin getirildiği; sistemin amacına uygun olarak, sağl
 
 ## Danıştay 10. D. 2019/7438 E., 2023/2462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004781400)
+
 DÜŞÜNCESİ :Sosyal Güvenlik Kurumu'nun 28/12/2018 tarih ve 30639 (1. mükerrer) sayılı Resmî Gazete'de yayımlanan Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ'inin 25. maddesi ile değiştirilen Sağlık Uygulama Tebliği'nin;
 4.2.33. maddesinin 4., 5., 6., 8. ve 9. fıkralarının, 4.2.33.A maddesinin 1. ve 2. fıkralarının, 4.2.33.B maddesinin 1. ve 2. fıkralarının, 4.2.33.C maddesinin 1. ve 2. fıkralarının, 4.2.33.Ç maddesinin 1. ve 2. fıkralarının dava konusu düzenleme ile göz hastalıkları için onaylı ve güvenliliği klinik çalışmalar ile sabit etken maddeleri içeren ruhsatlı ürünler mevcut iken, onaylı olmayan ve göz alanında kullanımına ilişkin herhangi bir klinik çalışma bulunmayan Bevasizumab etken maddesini içeren ilacın zorunlu ilk derece tedavi olarak geri ödemeye alınmasının hukuka aykırı olduğu ve hasta sağlığı açısından çok ciddi riskler doğurduğu, ülkemizde endikasyon dışı ilaç kullanımının çok sıkı kurallara bağlı olduğu, Sağlık Bakanlığının bağlı kuruluşu Türkiye İlaç ve Tıbbi Cihaz Kurumu tarafından denetlendiği, Türkiye İlaç ve Tıbbi Cihaz Kurumunun hazırladığı "Endikasyon Dışı İlaç Kullanım Kılavuzu" ile endikasyon dışı (off label use) kullanılan ilaçların bilimsel veriler doğrultusunda tıbbi, etik, hukukî ve akılcı kullanımını temin etmek ve bu süreçteki usul ve esasları belirlemekle görevli olduğu, temel ilkenin;
 "Ülkemizde onaylı endikasyon dâhilinde ilaçla tedavisi mümkün olan hastalıklar için endikasyon dışı ilaç kullanımına izin verilmez." şeklinde olduğu, bir ilacın ruhsatlı endikasyonları ve prospektüs dozu dışında kullanımının ancak Sağlık Bakanlığınca verilen onayla mümkün olduğu, yeni hastalara temelde bir kanser ilacı olup göz hastalıkları tedavisine ilişkin ruhsatı bulunmayan, yani endikasyon dışı olan ve yine tıp bilimi çevrelerince ruhsatlı ilaçlara karşı herhangi bir üstünlüğü olduğu veya belirgin bir avantaj sağladığına ilişkin veri ve çalışma bulunmayan Bevasizumab etken maddeli ilacın kullanımı şartını koymanın açıkça Sağlık Bakanlığınca konulmuş ve hekim için birincil olarak bağlayıcı olan mevzuata ve hekimlik uygulamalarına aykırı olduğu, düzenlemede ilk basamak tedavide kullanılması zorunlu koşulan bevasizumab etken maddeli ilacın göz hastalıkları ve göze uygulama için üretilmemiş olması nedeniyle bölünmesinin ve doz ayarı yapılmasının gerektiği, uygulamadan kaynaklanacak sorunların öncelikle halk sağlığını tehlikeye atacağı düşünüldüğünde kamu yararı genel amacına aykırı olarak yapılan dava konusu değişikliğin iptali gerektiği ileri sürülerek iptali istenilmektedir.
@@ -61,9 +67,13 @@ DÜŞÜNCESİ :Sosyal Güvenlik Kurumu'nun 28/12/2018 tarih ve 30639 (1. mükerr
 
 ## Danıştay 10. D. 2019/7580 E., 2023/2461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999896400)
+
 28/12/2018 tarih ve 30639 (1. mükerrer) sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ'in 25. maddesi ile 24/03/2013 tarih ve 28597 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin "Göz hastalıklarında ilaç kullanım ilkeleri" başlıklı 4.2.33. numaralı maddesinde değişiklikler yapılmış, buna göre, 4.2.33. maddesi "(1) Bevacizumab, ranibizumab, aflibersept, deksametazon intravitreal implant ve verteporfin etkin maddelerini içeren ilaçların; üçüncü basamak sağlık kurumlarında 3 göz hastalıkları uzman hekiminin yer aldığı 3 ay süreli sağlık kurulu raporuna istinaden göz hastalıkları uzman hekimlerince uygulanması ve aşağıda yer alan kurallar çerçevesinde reçete edilmesi halinde bedelleri Kurumca karşılanır. Bu etkin maddeleri içeren ilaçların kombine olarak kullanılması halinde bedelleri Kurumca karşılanmaz. Farklı göze kullanımlar kombine kullanım olarak değerlendirilmez.
 
 ## Danıştay 10. D. 2021/3524 E., 2023/2428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997521200)
 
 …
 
@@ -78,6 +88,8 @@ sayılı soruşturma izni verilmesine yönelik kararında müteveffanın yakınd
 Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan davacıların istinaf başvurusunun reddi, davanın maddi tazminat isteminin kabulü ile manevi tazminat talebinin kısmen kabulüne ilişkin kısmına yönelik davalı idare istinaf başvurusunun kabulü, Mahkeme kararının bu kısmının kaldırılması, kaldırılan kısım yönünden de davanın reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/354 E., 2023/2401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997844800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi ... tarih ve E: ..., K: ...sayılı kararıyla; dava konusu olayla ilgili düzenlenen Adli Tıp Kurumu 2.
 
@@ -94,6 +106,8 @@ Hacettepe Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığın
 Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak taraflarca yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının; İdare Mahkemesi kararının, davacıların besin ve gıda giderlerine yönelik olarak talep ettikleri maddi tazminat isteminin reddine ilişkin kısmı yönünden istinaf isteminin reddine ilişkin kısmının, hükmedilen maddi tazminat tutarının ... TL'lik kısmına miktar artırım dilekçesinin davalı idareye tebliğ tarihi olan 06/11/2018 tarihinden itibaren yasal faiz işletilmesi ilişkin kısmına yönelik istinaf isteminin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/3291 E., 2023/2398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001102500)
 
 İlk Derece Mahkemesi kararının özeti: ….
 
@@ -119,6 +133,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin …. İdare Mahkemesi karar
 
 ## Danıştay 10. D. 2019/5334 E., 2023/1997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994741800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; daha önce davanın süre aşımı yönünden reddi yolunda verilen kararın, Danıştay (Kapatılan) Onbeşinci Dairesince eksik inceleme sonucu verildiği gerekçesiyle bozulması üzerine bozma kararına uyularak yapılan inceleme neticesinde davanın süresinde açıldığı sonucuna varılmış ve esasa yönelik olarak yapılan inceleme sonucunda ise, olayla ilgili olarak ... Asliye Hukuk Mahkemesinin E:… sayılı dosyası kapsamında Adli Tıp Kurumu 3.
 
 …
@@ -140,6 +156,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/857 E., 2023/1804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029770500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… kararıyla; olaya yönelik olarak Adli Tıp 1.
 
 …
@@ -157,6 +175,8 @@ Bölge İdare Mahkemesinin anılan kararının temyizi üzerine inceleme yapan D
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/285 E., 2023/1718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047087400)
+
 Bakılan davada, İdare Mahkemesince Adli Tıp Kurumu 3. İhtisas Kurulundan alınan raporda yapılan tıbbi işlemlerde davalı idareye atfedilebilecek hizmet kusuru bulunmadığı, belirtilmekte ise de, Malatya Beydağı Devlet Hastanesine müracaat eden davacının daha ileri bir merkezde doğumunun uygun olacağı düşüncesi ile Devlet Hastanesine sevk edilmesine karar verildiği halde, buradaki doğum sırasında doktor bulundurulmaması ve doğumun tamamen ebelerin kontrolüne bırakılması nedeniyle davalı idarenin hizmet kusurunun bulunduğuna kanaat getirilerek takdiren 24.000-TL manevi tazminatın ödenmesine karar verildiği, ancak Adli Tıp Kurumu 3.
 İhtisas Kurulu tarafından düzenlenen bilirkişi raporunda, mevcut tablonun komplikasyon olduğu belirtildiği, davacılardan ...'ta meydana gelen fistül gelişimine ait istenmeyen sonuç nedeniyle davalı idarenin tazmin sorumluluğundan bahsedebilmek için hizmet kusurunun varlığının tespiti gerektiği, oysa mevcut tablonun komplikasyon olduğu, bu haliyle davalı idarenin hizmet kusurundan söz etmenin olanaklı olmadığı, davanın reddine karar verilmesi gerekirken İdare Mahkemesi kararının manevi tazminat talebinin kısmen kabulüne ilişkin kısmında hukuki isabet bulunmadığı sonucuna varılarak, …
 
@@ -165,6 +185,8 @@ Bakılan davada, İdare Mahkemesince Adli Tıp Kurumu 3. İhtisas Kurulundan al�
 Dava konusu tazminat isteminin kısmen kabulüne ilişkin ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/898 E., 2023/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993636000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; başta Adli Tıp Kurumu raporu olmak üzere dosyadaki bilgi ve belgelerin incelenmesinden, dava konusu olayda idareyi sorumlu tutmaya elverişli maddi ve hukuksal bir durumun var olmadığı, gerçekleşen zararda idareye yüklenebilecek kusurlu bir halin bulunmadığı, gerek yapılan tıbbi müdahale gerekse hastanenin kamu hizmetinin yürütülmesi bağlamında genel işleyişi açısından kusurlu bir tutum ve davranıştan söz etme imkanı da bulunmadığı görüldüğünden, davacıların maddi ve manevi tazminat taleplerinin reddi gerektiği sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -182,6 +204,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve
 
 ## Danıştay 10. D. 2022/1466 E., 2023/1603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993636300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
 …
@@ -194,6 +218,8 @@ tarihinde açılan iş bu davada süre aşımı bulunduğu gerekçesiyle davanı
 Davanın süre aşımı nedeniyle reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/3432 E., 2023/1326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913195800)
 
 Davacı vekili tarafından, "Pelvik ektopik böbrek harici böbreğin rotasyon, füzyon ve pozisyon anomalileri sağlam kabul edilir." cümlesi ile pelvik ektopik böbrek harici pozisyon anomalilerinin sağlam kabul edildiği bunun eşitlik ilkesine aykırı olduğu, idarece hangi gerekçeyle pelvik ektopik böbrek rahatsızlığının polislik mesleğine engel oluşturduğu konusunda bir belirlemenin bulunmadığı bunun hukuka aykırı olduğu ileri sürülmektedir.
 

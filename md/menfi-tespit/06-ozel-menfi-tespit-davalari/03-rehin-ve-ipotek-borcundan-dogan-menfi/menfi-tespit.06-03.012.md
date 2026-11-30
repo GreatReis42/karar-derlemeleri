@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 7. HD 2021/2740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706869900)
+
 Dava, genel kredi sözleşmesinin teminatını teşkil etmek üzere tesis edilen ipoteğin hukuken geçersiz kurulduğu ve yolsuz tescil olması nedeniyle ipotekten dolayı borçlu olmadığının tespiti (menfi tespit), ipoteğin fekki istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Zira taraflar arasındaki temel uyuşmazlık genel kredi sözleşmesinin teminat
 
 ## Sakarya BAM 7. HD 2021/1876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705642700)
+
 İlk derece mahkemesince; "... İhtiyati tedbir kararına yapılan itirazın reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -39,6 +43,8 @@ Bu bağlamda; davacı tarafından ipoteğin kaldırılması istemi takipten sonr
 
 ## İstanbul BAM 43. HD 2021/1666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720835600)
+
 GEREKÇE: Dava, taraflar arasında akdedilen protokolden dolayı borçlu olunmadığının tespiti ile protokol kapsamında rehnedilen araçların üzerindeki rehnin kaldırılması istemine ilişkindir. İlk derece mahkemesince, yukarıda belirtilen gerekçe doğrultusunda davanın kabulüne karar verilmiş, bu karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştır. Davalı tarafça istinaf dilekçesinde, istinaf sebepleri gösterilmese bile HMK 355 maddesi gereğince, kamu düzeni nedenleri ile sınırlı olarak istinaf incelemesi yapılmıştır.
 Somut olayda, taraflar arasında imzalanan ve inkar edilmeyen “Protokol” isimli adi yazılı sözleşme gereği, davalı şirkete ait plakaları belirtilen sekiz adet aracın davacıya satılmasına, satım bedeli olarak 300.000 TL'nin her biri 100.000 TL bedelli 10.08.2020, 10.09.2020 ve 10.10.2020 keşide tarihli çekler ile ödenmesinin ve satım bedelinin teminatı olarak davalı tarafça mülkiyeti davacı devredilen dava konusu araçlar üzerine satış bedeli kadar rehin konulmasının kararlaştırıldığı, çek bedellerinin ödenmesi halinde, araçlar üzerine konulan rehinlerin, mülkiyet ve tasarruf hakkı üzerindeki kısıtlayıcı işlemlerin davalı tarafça fek edileceğinin kabul edildiği, protokol kapsamında araçların noterde resmi devrinin yapılarak araçlar üzerinde davalı lehine rehin konulduğu, davacı tarafça çek bedellerinin ödendiği, protokol gereği edimini ifa etmiş bulunmasına karşın davalının araçlar üzerindeki rehni kaldırmadığı dosya kapsamından sabit olmakla, ilk derece mahkemesince, davanın kabulü ile davacının davalıya borçlu olmadığının tespitine ve ..., ..., ..., ..., ..., ..., ..., ... plaka sayılı araçlar üzerindeki rehinlerin fekkine karar verilmesinde usule ve yasaya aykırılık görülmemiştir.
 Açıklanan bu gerekçelerle, davalının istinaf başvurusunun HMK 353/1.b.1.maddesi uyarınca, esastan reddine dair aşağıdaki şekilde karar verilmiştir.
@@ -46,6 +52,8 @@ Açıklanan bu gerekçelerle, davalının istinaf başvurusunun HMK 353/1.b.1.ma
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2021/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708468800)
 
 Davalı vekili cevap dilekçesi ile; dava konusu ipoteğin davacının eşi ...'ın sahibi ve yetkilisi olduğu ... ... Malz.
 
@@ -80,10 +88,14 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 11/07/2019 tarih ve ......Karar sayılı 
 
 ## İstanbul BAM 7. HD 2021/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655485600)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, ipoteklerden dolayı borçlu olmadığının tespiti, ipoteklerin ve hacizlerin fekki istemine ilişkindir. Bakırköy 1. Asliye Ticaret Mahkemesi'nin 15/01/2021 tarih, 2021/35 esas 2021/34 karar sayılı kararının istinaf kanun yoluna başvuran davalı ....A.Ş.'ye 11/02/2021 tarihinde tebliğ edilmiş olduğu, HMK'nın 345. maddesi gereğince istinaf kanun yoluna başvuru süresi kararın tebliğinden itibaren 2 hafta olup davalı ... .A.Ş. gerekçeli karara karşı en geç 25/02/2021 günü saat 24:00'e kadar istinaf kanun yoluna başvurması gerektiği halde bu süreden sonra 02/03/2021 tarihinde istinaf talebinde bulunduğu anlaşılmıştır. 6100 sayılı ...nun başvuru süresi başlıklı 345 maddesinde "İstinaf yoluna başvuru süresi iki haftadır. Bu süre usulen taraflardan her birine tebliğiyle işlemeye başlar. İstinaf yoluna başvuru süresine ilişkin özel kanun hükümleri saklıdır." düzenlemesi yer almaktadır.
 Bu durumda gerekçeli karar 11/02/2021 tarihinde tebliğ edilen davalı ....A.Ş. vekili tarafından karara karşı en geç 2 haftalık yasal sürenin bitim tarihi olan 25/02/2021 günü saat 24:00'a kadar istinaf kanun yoluna başvurulması gerektiği halde bu sürenin bitiminden sonra 02/03/2021 tarihli dilekçe ile istinaf kanun yoluna başvurulduğu anlaşıldığından 6100 Sayılı HMK'nın 352/1.maddesi gereğince davalı ... .A.Ş.'nin istinaf başvuru talebinin süre yönünden usulden reddine karar verilmesi gerektiği kanısına varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Bursa BAM 5. HD 2021/1039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215779900)
 
 Mahkemece, davacının sunduğu sözleşmenin doğru olduğu kabul edilse bile davacı taraf davasını ispat edemediği, ticari defter ve kayıtlarını gerçeğe uygun biçimde tutmadığı, şirketten davalıya bir ödeme yapıldığı dahi net biçimde ortaya konmadığı, davacı taraf sözleşmeye dayalı olarak devrettiğini ileri sürdüğü otomobili......... isimli bir kişiye devrettiği, bu kişinin davalı şirketle bağlantısı tam olarak tespit edilmeden, davacının sözleşmedeki edimini yerine getirdiğini söylemek doğru olmayacağı, öte yandan 03/11/2015 tarihli bilirkişi raporunda açıklandığı üzere davalıya hangi malın teslimi için ne zaman başvuruda bulunulduğu, davalının edimini yerine getirmekte temerrüde düştüğü de ispatlanamadığından bahisle davanın reddine dair karar verildiği görülmüştür.
 
@@ -101,10 +113,14 @@ Mevcut halde aracın davalı talimatıyla üçüncü kişiye devredildiğini isp
 
 ## İstanbul BAM 14. HD 2021/946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670628000)
+
 İNCELEME VE GEREKÇE Talep, icra takibinden dolayı borçlu olmadığının tespiti ve ipoteğin fekki istemiyle açılan davada, ipotekli icra takibinin tedbiren durdurulması yönünde ihtiyati tedbir istemine ilişkindir. İlk derece mahkemesince ihtiyati tedbir talebinin reddine karar verilmiş; bu ara karara karşı, davacı vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf başvuru nedenleri ve kamu düzenine aykırılık yönleriyle sınırlı olarak yapılmıştır. Dava dosyasının istinaf incelemesine gönderilmesi aşamasında, ilk derece mahkemesince yapılan yargılama sonucunda, 06.06.2021 tarihinde davanın reddine karar verildiği anlaşılmıştır. Hal böyle olunca, davanın reddine karar verilmiş olduğu gözetildiğinde, istinafa konu önceki ara kararı yönünden istinaf incelemesi konusuz kalmıştır.
 Tedbirin nihai kararla kaldırılmamış olması nedeniyle HMK'nın 397/2.maddesi uyarınca devam ettirilmesi yeni bir hukuki durum olup tedbir karanın, nihai kararla birlikte kanun yoluna konu edilmesi hakkı saklı olmak üzere, iş bu istinaf incelemesine konu ara kararı yönünden istinaf incelemesi konusuz kaldığından, istinaf başvurusunun reddine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2021/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670188300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Taraflar arasında akd edilen ve davacı ...'ın müteselsil kefil sıfatı ile imzası bulunan ... Bankası A.Ş.
 
@@ -133,6 +149,8 @@ Ankara 13. Asliye Ticaret Mahkemesi'nin 28/12/2017 tarih ve ....Karar sayılı k
 
 ## İstanbul BAM 14. HD 2021/551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655558000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tarafların karşılıklı iddia ve savunmaları, incelenen takip dosyası, benimsenen bilirkişi kök ve ek raporu ve toplanıp değerlendirilen delillere göre; ... A.Ş.
 
 …
@@ -145,6 +163,8 @@ Ankara 13. Asliye Ticaret Mahkemesi'nin 28/12/2017 tarih ve ....Karar sayılı k
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;Davalı tarafın istinaf nedenleri yerinde görülmemekle birlikte Dairemizce yapılan tahkikat işlemleri doğrultusunda gerekçenin yukarıdaki şekilde düzeltilmek üzere ilk derece mahkemesinin kararının kaldırılarak yeniden hüküm verilmesi gerektiğinden; ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Bursa BAM 1. HD 2021/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213371200)
 
 Davalı .......
 
@@ -173,6 +193,8 @@ Türk Borçlar Kanunu'nun 581 ve devamı maddelerinde; kefalet sözleşmesinin d
 
 ## İzmir BAM 11. HD 2021/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644445800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece dava dilekçesi, ekindeki ihtarname ve iddia birlikte değerlendirilmek suretiyle davanın 6325 Sayılı Kanunun 18/A maddesinin 2.fıkrasına göre, arabuluculuğa başvurulmadan dava açıldığından davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -197,6 +219,8 @@ Ankara 7. Asliye Hukuk Mahkemesi' nin 14/09/2017 Tarih, .... Karar sayılı gör
 
 ## İzmir BAM 11. HD 2021/304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636630800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, 08.10.2020 tarihli gerekçeli ara kararı ile İİK'nın 72/3 maddesi uyarınca icra takibinden sonra aç.ılan menfi tespit davalarında tedbir yoluyla takibin durdurulmayacağı, davanın takipten sonra açıldığı nedenlerine dayanılarak davacı tarafın takibin durdurulmasına yönelik talebi ile taşınmazın satış işleminin tedbiren durdurulması talebinin reddine ancak aynı yasa maddelerine dayanılarak teminat karşılığında icra takip dosyasında icra veznesine yatırılan paranın alacaklıya ödenmemesine karar verilmiştir.
 
 …
@@ -208,5 +232,7 @@ GEREKÇE: Dava, dava dışı 3.kişi ile davalı banka arasında akdedilen genel
 İhtiyati tedbir isteyen davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2019/1601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515285100)
 
 Uyuşmazlık ticari alım satım (ufo alımı) karşılığı verilen ipotek nedeniyle borçlu olmadığının tespiti ve ipoteğin fekki istemine ilişkin olduğundan istinaf inceleme görevi dairemize ait olmayıp, HSK'nun 25/10/2018 gün ve 1666 sayılı iş bölümü kararı gereğince İstanbul Bölge Adliye Mahkemesi 12.- 13. - 14. Hukuk Dairelerine ait iş bölümü kapsamında kaldığından dairemizin görevsizliğine ilişkin aşağıdaki kararın verilmesi gerekmiştir.

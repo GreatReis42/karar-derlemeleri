@@ -20,21 +20,31 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131055100)
+
 Bu bakımdan haksız eylem aynı zamanda ceza kanunları gereğince bir suç teşkil ediyorsa ve ceza kanunları ya da ceza hükümlerini ihtiva eden sair kanunlar bu eylem için daha uzun bir zamanaşımı süresi tayin etmişse, tazminat davası da ceza davasına ilişkin zamanaşımı süresine tabî olur. Nitekim bu husus 07.12.1955 tarihli ve 17/26 sayılı İçtihadı Birleştirme Kararında da vurgulanmıştır. Buna göre, anılan mevzuat uyarınca ceza zamanaşımı süresinin uygulanabilmesi için öncelikle zarar veren eylemin ceza kanunu veya ceza hükmü taşıyan özel kanunlarda suç olarak düzenlenmesi gerekli olup özel kanunlarda haksız eylem için başka bir zamanaşımı süresi tayin edilmiş olmadıkça, haksız eylemden doğan maddi ve manevi zararların tazmini için açılacak davalarda BK'nın 60. (TBK'nın 72.) maddesinde öngörülen zamanaşımının uygulanması gerekir (Yargıtay Hukuk Genel Kurulunun 09.10.2013 tarihli ve 2013/4-36 Esas, 2013/1457 Karar sayılı kararı).
 
 ## Yargıtay HGK 2021/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681582700)
 
 Bilindiği üzere trafik kazaları bir haksız fiildir. Haksız fiil mülga 818 sayılı Borçlar Kanunu'nun (BK) 41. maddesinde tanımlanmış, Kanun'un 60. maddesinde ise haksız fiilden zarar görenin zararının tazmini istemiyle açacağı davaların zamanaşımı süreleri düzenlenmiştir.
 
 ## Yargıtay HGK 2020/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638475000)
+
 Burada üzerinde durulması gereken, 2918 sayılı KTK'nun 109. maddesinin 2. fıkrasında belirtilen, ceza kanununda öngörülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesinin, sadece fiilin Ceza Kanununa göre cezayı gerektiren bir fiil olmasının yeterli olması koşuluna bağlanmış bulunmasıdır. Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece fiilin cezayı gerektiren bir eylem olmasını yeterli görmekte; bunun dışında, eylemi gerçekleştiren fail hakkında soruşturma yapılmasını, ceza davası açılmış olması veya mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı koşulu aranmamaktadır. Dahası, söz konusu hükümde, ceza zamanaşımının uygulanması bakımından sürücü ve diğer sorumlular (örneğin işleten veya Güvence Hesabı) arasında bir ayrım da yapılmamış, böylece kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür (HGK'nun 10.10.2001 gün 2001/19-652-705 ve HGK'nun 16.04.2008 gün, 2008/4-326-325 sayılı kararları ile uzamış ceza zamanaşımı benimsenmiştir).
 
 ## Yargıtay HGK 2019/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520320200)
+
 Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece fiilin cezayı gerektiren bir eylem olmasını yeterli görmekte; bunun dışında, eylemi gerçekleştiren fail hakkında soruşturma yapılmasını, ceza davası açılmış olması veya mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı koşulu aranmamaktadır. Dahası, söz konusu hükümde, ceza zamanaşımının uygulanması bakımından sürücü ve diğer sorumlular (örneğin işleten veya Güvence Hesabı) arasında bir ayrım da yapılmamış, böylece kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür (HGK'nın 10.10.2001 gün 2001/19-652-705 ve HGK'nın 16.04.2008 gün, 2008/4-326-325 sayılı kararları ile uzamış ceza zamanaşımı benimsenmiştir).
 
 ## Yargıtay HGK 2010/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77179900)
 
 KTK.'nun 109/2.maddesi kapsamında haksız eylem nedeniyle zarar gören üçüncü kişi veya kişiler, zararlarının karşılanması bakımından, anılan Yasa'nın 91 ila 101.maddeleri arasında düzenlenen zorunlu mali sorumluluk sigortası kapsamında sigortacıya başvuruda bulunabilirlerse de, kasko sigorta sözleşmesine dayalı olarak hiçbir zaman “sigortacı kasko şirketine”, hukuki sorumluluğuna dayanarak başvuramazlar.
 
@@ -44,9 +54,13 @@ Borçlar Kanunu'nun 41. maddesinde haksız fiil tanımlanmış, 60. maddesinde d
 
 ## Yargıtay 4. HD 2025/15975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205730400)
+
 Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu hakları, kendi yükümlülüklerini tam olarak yerine getirdikleri ve rücu edilecek kimseyi öğrendikleri günden başlayarak iki yılda zamanaşımına uğrar.
 
 ## Yargıtay 4. HD 2025/14323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189980300)
 
 2918 sayılı Kanunun anılan madde hükmünde, gözden kaçırılmaması gereken husus, ceza kanununda öngörülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesinin, sadece eylemin Ceza Kanununa göre suç sayılması koşuluna bağlanmış bulunmasıdır. Bu düzenlemenin iki ayrı sonucu bulunmaktadır. Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece eylemin aynı zamanda bir suç oluşturmasını yeterli görmekte; bunun dışında, fail hakkında mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı, hatta böyle bir ceza davasının açılması ya da zarar görenin o davada tazminat yönünden bir talepte bulunmuş olması koşulu aranmamaktadır. Dahası, söz konusu hükümde, ceza zamanaşımının uygulanması bakımından sürücü ve diğer sorumlulular (örneğin işleten) arasında bir ayrım da yapılmamış, böylece kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür. (HGK'nın 10.10.20 01... /19-652-705 ve HGK'nın 16.04.2008 gün, 2008/4-326-325 sayılı kararları ile uzamış ceza zamanaşımı benimsenmiştir.
 

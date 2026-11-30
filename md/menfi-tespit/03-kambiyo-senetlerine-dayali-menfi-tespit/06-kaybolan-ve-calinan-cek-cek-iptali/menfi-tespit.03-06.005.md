@@ -95,6 +95,8 @@ UYAP sisteminden yapılan sorgulama sonucunda, davalı ... hakkında şüpheli s
 
 ## İstanbul BAM 12. HD 2026/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204451800)
+
 Davalı ... vekili: davacı tarafından davaya konu edilen çekin kargo firmasında çalındığından bahisle borçlu olmadığının tespiti amacıyla davanın açıldığını, davacının yasal defterleri incelendiğinde görüleceği üzere cari hesaplarının kayıtlı olmadığını, çekin ciro silsilesi incelendiğinde davalı şirket, davacı lehtardan sonraki ciranta olarak gözükmesine rağmen davacının da kabulünde olduğu üzere taraflar arasında ve ... ..Ltd Şti ile de aralarında ticari bir ilişkinin bulunmadığını, davanın müvekkiline yöneltilmesinde de hukuki bir yarar olmadığını, yargılama vs giderlerinden davalıya yöneltilmemesi gerektiğinden davanın usulden, aksi halde esaslan reddine karar verilmesini savunmuştur.
 
 …
@@ -161,6 +163,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 2022/520 Esas sayılı dosyasının incel
 
 ## Adana BAM 9. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200297700)
+
 Davacı vekili dava dilekçesinde özetle; davacı hakkında alacaklı ... tarafından ... İcra Müdürlüğünün ..., ... Esas, ...
 
 …
@@ -194,6 +198,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 12. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201134900)
+
 Olay tarihinde meydana gelen kargo hırsızlığı olayında Türkiye'nin çeşitli yerlerinde ikamet eden birbirleriyle ilişkisi olmayan çok sayıda keşideci şirketlere ait çok sayıda çeklerin çalındığı hususu sabittir.Bu çeklerin bir kısmı benzer ciro silsilesiyle davalı müteveffaya geçtiği, suça karışan kişilere ait şirketlere ait ciro silsilesi ile davalıya kadar ulaşması ve çeklerin davalı tarafından icra takibine konu edilmesi davalının bile bile borçlu zararına hareket ettiğinden öte organize bir durumu işaret etmekte olup; çalıntı bir çok çeklerin aynı kişide çıkması davalının veya ilişkide bulunduğu kişilerin doğrudan hırsızlık olayı ile ilgisine işaret etmektedir. Davalının iyiniyetli hamil iddiası dinlenebilir değildir.Aynı olayda çekleri çalınan başkaca şirketlerin de aynı davalılara açtığı davaların devam ettiği (Dairemizin 2026/471 esas sayılı dosyası İstanbul 10 ATM nin 2022/553 esas,İstanbul 3 ATM nin 2022/144 esas, 2025/582 karar sayılı ilamı) Davacı vekili tarafından beyan dilekçesi ekinde sunulan ilamda aynı olayda kaybolan çeklere aittir.
 Soruşturma dosyasında yapılan tespitler neticesinde dava konusu çeklerin hırsızlık sonucunda çalınarak sonuçta davalı eline geçtiği; gerçek bir ticari ilişki ortaya konulmadığı gibi zaten gerçek bir alacak borç bulunmadığı açık seçik belli olduğundan, somut olayda mücerret borç ilişkisine sığınmanın mümkün olmadığı kanaatına varılmakla davacı keşideci tarafından açılan davanın da kabulüne karar verilmesi gerekirken, keşideci şirket bakımından davanın reddine karar verilmesi doğru görülmemiştir.Ancak; dava menfi tesbit davası olarak açılmış olup istirdat talebi farklı bir davanın konusunu teşkil ettiğinden davanın ıslahı yoluyla davaya yeni bir talep eklenemeyeceğinden istirdat talebi hakkında karar verilmesi mümkün olmadığından usulden reddine karar verilmesi yerinde görülmüştür.Açıklanan nedenlerle; davacıların bir adet çek nedeniyle davalıya borçlu olmadığının tesbitine karar verilmesi gerekirken davacı ....... bakımından davanın reddine karar verilmesi yerinde görülmemiş, davacılar vekilinin istinaf başvurusunun kabulüne, yapılan hata nedeniyle yeniden yargılama yapılmasına ihtiyaç olmadığından yeniden karar verilerek davanın kabulüne karar verilmiştir.
 
@@ -202,6 +208,8 @@ Soruşturma dosyasında yapılan tespitler neticesinde dava konusu çeklerin hı
 Davacılar vekilinin istinaf başvurusunun kabulüne; İstanbul ....... Asliye Ticaret Mahkemesi'nin ./05/2023 Tarih 2022/.. Esas 2023/.. Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulüne; davacıların........ İcra Dairesinin ...Esas sayılı dosyasında takibe konu edilen ... A.Ş. ...... Şubesine ait …
 
 ## İstanbul BAM 12. HD 2026/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201786400)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; Bakırköy 3. ATM'nin 2018/108 esas sayılı dosyasında davaya konu 3 adet çekten 6.687-TL bedelli çek ile 7.780-TL bedeli çek hakkında zayi sebebiyle iptaline karar verildiği, dosyada davalı tarafa davacıya karşı istirdat davası açması için süre verildiği, davalı tarafça süresi içerisinde davacıya karşı Bakırköy 2. ATM'nin 2018/777 esas sayılı dosyasında 7.780-TL bedelli çek için çek istirdatı davası açıldığı, 6.687-TL bedelli çeke ilişkin ise açılmış bir çek istirdatı davası olmadığı, imza incelemesinde çekteki imzanın davalıya ait olmadığının belirlendiği, davacı tarafça 7.780-TL bedelli çek için icra takibi yapıldığı, icra takibine karşı davalı tarafça Bakırköy 1. İcra Hukuk Mahkemesinin 2018/578 esas sayılı dosyası dava açıldığı, ayrıca 7.780-TL bedelli çeke ilişkin soruşturma dosyasının bulunduğu, inceleme ara kararına rağmen davacının ticari defterlerini ibraz etmediği, İş Bankası yazı cevabı uyarınca 6.687-TL bedelli çekin davacı tarafça ibraz edildiği, davacı tarafın vekilini azlettiği, tüm dosya kapsamı itibariyle davacının davayı ispat edemediği gerekçesiyle, davanın reddine karar verilmiştir.
 

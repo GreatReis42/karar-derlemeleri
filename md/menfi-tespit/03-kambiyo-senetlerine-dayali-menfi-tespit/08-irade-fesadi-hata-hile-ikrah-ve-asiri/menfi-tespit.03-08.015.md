@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916455700)
+
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 4.Asliye Ticaret Mahkemesi'nin 02/06/2021 tarih ve 2015/584 Esas - 2021/539 Karar sayılı kararıyla; "TMK'nin 15. maddesinde de ifade edildiği üzere, ayırtım gücü bulunmayan kimsenin geçerli bir iradesinin bulunmaması nedeniyle, kanunda gösterilen ayrık durumlar saklı kalmak üzere, yapacağı işlemlere sonuç bağlanamayacağından, karşı tarafın iyiniyetli olması o işlemi geçerli kılmaz.
 
 …
@@ -34,6 +36,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacılar vekilinin istinaf talebin
 
 ## İzmir BAM 11. HD 2023/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898000400)
+
 Somut olayda menfi tespit davasına konu senette ''nakden'' kaydı bulunmakta olup, davalı tarafça, ... İlçesi, ..., ... mevkii ... ve ... parsel sayılı taşınmazlarda davacı ...'a ait 1/7 hisselerin davacıya satışı konusunda tarafların anlaştıkları, davacının ödediği taşınmaz bedeli karşılığında davacılardan 108.000,00 TL tutarında bono alındığı, tapu devirlerinin yapılmaması üzerine bononun icra takibine konulduğu iddia edilmektedir. Davacı tarafça, davalı ile taşınmaz satışı konusundaki anlaşma kabul edilmiş, ancak bononun davacıların cahilliklerinden faydalanılarak hile ile açığa imza attırmak suretiyle düzenletildiği iddia edilmekte olup, dava konusu senetteki ihdas nedeni olarak gösterilen ''nakden' kaydı, davalının iddia ettiği hukuki ilişkiye ve vakıalara uygundur.
 Bu durumda, davacıların tüm iddialarını yazılı delillerle ispatlayamamasına, senede dayalı davalıya herhangi bir borçlarının bulunmadığını senetle ispatlayamamış olmalarına, davalı hakkında dolandırıcılık ve açığa atılan imzanın kötüye kullanılması suçlarından yapılan yargılama sonucunda beraatine karar verilmiş olmasına ve bu kararın Yargıtay tarafından onanarak kesinleşmiş olmasına göre, ilk derece mahkemesince davanın reddine karar verilmesinde usul ve yasaya aykırılık bulunmamaktadır. Davacı vekilinin istinaf sebepleri yerinde değildir.
 
@@ -42,6 +46,8 @@ Bu durumda, davacıların tüm iddialarını yazılı delillerle ispatlayamamas�
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888198400)
 
 Davacı vekili dava dilekçesinde özetle; Ağabeyi olan ...'in Körfez'de emlak işleriyle uğraştığını, karlı bir arsa işi olduğundan, biraz nakite sıkıştığını ve arsayı alabilmek için kendisinin 25 yıllık arkadaşı olduğunu düşündüğü ...'ndan borç istediklerini, kendisinin de teminat olmadan bu kadar meblağı veremeyeceğini söylediğini, abisi ...'in de iyi niyetini göstermek için ailece içerisinde oturmakta olduğu damadı ...'in tapusu olan ... adresinde oldukça merkezi bir yerde bulunan piyasa değeri 250,000-300,000 TL vivarında 3+1 evini kendisine teminat olarak verebileceğini söylediğini ve bu şekilde aralarında anlaşma olduğunu, bu sözlü anlaşmaya göre ...'nun abisine 150.000,00 TL borç verecek, arsa satılınca 225.000,00 TL yanı 75.000,00 TL Kar payı ya da faiz alacaktı.
 
@@ -55,6 +61,8 @@ Dosyanın incelemesinde; davalının, davacı tarafından düzenlenen 15/06/2018
 
 ## İzmir BAM 17. HD 2023/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865781100)
+
 Davalı vekili davanın reddi gerektiğini savunmuştur. Mahkemece davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +74,8 @@ Dava ve takip konusu bono 16/02/2014 tanzim, 02/02/2015 vade tarihli, 20.000,00 
 İzmir 3. Asliye Ticaret Mahkemesi'nin13/12/2018 tarih ve 2017/594 Esas 2018/1400 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895049900)
 
 Davacı vekili, müvekkili ile davalı banka arasında Genel Kredi ve Teminat Sözleşmesi imzalandığını, sözleşmeye dayanak gösterilmek sureti ile müvekkili aleyhine Adana 1.İcra Müdürlüğü'nün 2017/... esas sayılı dosyası ile icra takibi başlatıldığını ve müvekkili aleyhine icra emri mernis adresine tebliğ edilmiş olup söz konusu meskene 05/10/2017 tarihinde haciz işlemi için gidilmesi nedeniyle müvekkilinin icra takibinden dosyadan haberdar olduğunu, icra takip dosyası ile müvekkilinden 12.146,93.TL asıl alacak, işlemiş faiz gider vergisi ve masraf olmak üzere toplam 12.728,76.TL nakit alacak ve aynı takip kapsamında dayanak belgeleri açıklanmaksızın 8.150,00.TL gayrinakit toplamı( teminat mektup bedeli) talep edildiğini, söz konusu 8.150,00.TL bedel icra takip talebinde mer'i bulunan teminat mektubu bedeli olarak açıklanmış ise de müvekkilin böyle bir borcunun olmadığını beyanla, icra takibinin iptaline, 8.150,00.TL yönünden müvekkilinin borçlu olmadığının tespitine, dava sonuçlanıncaya kadar Adana 1.
 
@@ -100,6 +110,8 @@ Dava dilekçesinde, davacının takibe dayanak bononun hata, hile ve gabin sebeb
 
 ## Erzurum BAM 3. HD 2023/43 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858998400)
+
 Davalı vekili cevap dilekçesi özetle; asıl borçlu ... ....'in ..... A.Ş'nden kullanmış olduğu krediler için davacılar ........ ve .......... ile birlikte ....... ve ......., müştereken ve müteselsilen kefil olduklarını, her müşterek ve müteselsil kefilin kefalet tutarının farklı olduğunu, asıl borçlu ... .... alacaklı bankaya kredi borcunu aksatması üzerine asıl borçlu ve kefillere noter ihtarnamesi gönderildiğini ve borçlunun temerrüde düştüdüğü, bu nedenle Erzurum ....
 
 …
@@ -116,6 +128,8 @@ niyet tazminatı talebinin reddi kararının hukuka aykırı olduğunu, davalı 
 Karara karşı davacılar vekilince kötüniyet tazminatı şartlarının oluştuğundan tazminata hükmedilmesi gerektiği ve istirdatına karar verilen paraya ticari faiz hükmedilmesi gerektiği ileri sürülerek istinaf talebinde bulunulmuş, davalı vekili ise mahkemece hükme esas alınan raporu sunan bilirkişinin bankacı bilirkişi olmadığından kararın hatalı olduğunu, davacıların dava dışı kredi borçlusuna kullandırılan tüm kredilere kefil olmaları nedeniyle davanın reddine karar verilmesi gerektiği ileri sürülmüştür.
 
 ## İzmir BAM 17. HD 2022/1856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838038200)
 
 Davacı vekili, davalıların davacı aleyhine bonoya dayalı icra takibi başlattıklarını, takip dayanağı bononun davacı tarafından tanzim edilerek davalılara verilen bir bono olmadığını, bono altındaki imzanın davacıya ait olmadığını, ait olsa bile bononun davalılar tarafından davacıya emeklilik işlemleriyle ilgili evrakların imzalatılması sırasında davacıya fark ettirilmeden imzalattırılmış olabileceğini, taraflar arasında davacının davalılara bono vermesini gerektirecek başkaca bir hukuki işlem bulunmadığını ileri sürerek davacının davalılara takibe konu bonodan dolayı borçlu olmadığının tespitini ve kötüniyet tazminatının davalılardan tahsilini talep ve dava etmiştir.
 
@@ -152,6 +166,8 @@ Birleşen dosyada davacı vekilinin İlk Derece Mahkemesi kararına ilişkin ist
 
 ## İstanbul BAM 35. HD 2022/1841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780631000)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Yasal dayanak:Hukuk Muhakemeleri Kanunu;190, 191, 389. maddeleri, Türk Medeni Kanunu 6. maddesi, Türk Borçlar Kanunu 117, 138, 299. ve devamı maddeleri, Yargılama konusu olayda:Davacının davalı ile yapılan kira sözleşmesi kapsamında teminat olarak verilen ...
 Bankasına ait 300.000,00 TL bedelli keşide yeri ve tarihi boş bırakılan çekin kira ilişkisinin sonra ermesi nedeniyle iade edilmediği için icraya konulması halinde icra takibinin dava sonuçlanıncaya kadar durdurulmasına yönelik ihtiyati tedbir kararı verilmesini talep ettiği, Mahkemece 11/04/2022 tarihinde ara kararıyla ihtiyati tedbir talebinin reddine karar verildiği, Yargıtay 3.H.D'nin 2018/5080 E., 2018/9822 K. sayılı kararında belirtildiği üzere; dava konusu çekin kira sözleşmesi kapsamında teminat olarak verildiğinin iddia edildiği, 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK’nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesinin görevli olduğu, tedbir talebinin görevli mahkeme tarafından değerlendirilmesi gerektiği anlaşılmıştır.
 Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk bakımından incelemeye tabi tutarak tespit edilen yargılama hatalarını bizzat düzeltmek amacıyla yapılan inceleme sonunda; duruşma yapılmasına gerek olmadığı, Davacı kira sözleşmesi gereğince teminat olarak verilen çekten dolayı borçlu olmadığının tespitini, İİK 72. madde gereğince ihtiyati tedbir kararı verilmesini istediği, Davacı iddiası doğrultusunda uyuşmazlığın kira sözleşmesinden kaynaklandığı, kira hükümleri uygulanmak suretiyle uyuşmazlığın çözümlenmesi gerektiği, Görevli mahkemenin Sulh Hukuk Mahkemesi olduğu, asıl davaya ve tedbir talebine bakma görevinin ilgili mahkeme ait olduğu halde görevsizlik kararı yerine yargılamaya devam edilerek tedbire yönelik mahkeme kararının yerinde olmadığı, istinaf sebebi yerinde olduğundan HMK 353/1-a/6 maddesi gereğince istinaf başvurusunun değişik gerekçeyle göreve ilişkin kabulüne karar vermek gerekmiştir.
@@ -159,6 +175,8 @@ Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk 
 H Ü K Ü M:Yukarıda açıklanan nedenlerle, Davacının istinaf başvurusunun değişik gerekçeyle göreve ilişkin KABULÜNE, İlk derece mahkemesinin kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/1644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046959000)
 
 İNCELEME VE GEREKÇE Dava, deniz yoluyla taşınan emtianın alıcısına hasarlı olarak teslimi nedeniyle, dava dışı sigortalıya ödenen sigorta tazminatının, TTK'nın 1472.madesi uyarınca, davalı taşıyıcı aleyhine başlatılan takip nedeniyle İİK'nın 72.maddesi uyarınca taşıyıcının borçlu olmadığının tespiti istemine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda davanın kabulüne, karar verilmiş; bu karara karşı, davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Uyuşmazlık, davalının deniz yoluyla taşınması üstlendiği emtiadaki hasarın taşıma sırasında meydana gelip gelmediği, hasarın emtianın konteyner için hatalı yükleme ve istiflenmesinden kaynaklanıp kaynaklanmadığı, davacının sigortalısına ödediği ve davalıdan talep ettiği tazminat miktarının gerçek zarar miktarıyla uyuşup uyuşmadığı, meydana gelen zarardan dolayı nakliyecinin sorumlu olup olmadığı noktalarında toplanmaktadır.Davacı 24.04.2019 tarihli navlun faturasıyla dava dışı sigortalıya ait emtiayı deniz yoluyla taşımayı üstlenmiştir.
 Taşımaya konu emtianın, emtianın taşıyanı, gönderileni ve aralarındaki ilişkiyi belirleyen, 30.04.2019 tarihli konşimento tahtında taşındığı ve konşimentoda "Shipper's Load Stowage & Count" kaydı bulunduğu anlaşılmıştır. Bu kayıt, yükün konteynere satıcı/yükleten tarafından yüklendiği, istiflendiği, sayıldığı ve konteynerin mühürlendiği anlamındadır. Dolayısıyla somut olayda konterner içindeki yükleme ve istiflemeyi taşıyanın yapmadığı, emtianın Hindistan'ın Nhava Shava Limanı'ndan yüklenerek, Nijerya'nın Apaapa Limanı'na sevk edildiği, konşimentodaki FLC/FLC kaydından konteynerin tamamının tek bir yükleten tarafından yüklenerek tek bir alıcıya sevk edildiği anlaşılmıştır.
@@ -168,6 +186,8 @@ Taşımaya konu emtianın, emtianın taşıyanı, gönderileni ve aralarındaki 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Adana BAM 9. HD 2022/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843278800)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin dava dışı ... Et ve Et Ürünleri...Ltd. Şti.
 
@@ -181,6 +201,8 @@ Adana 2. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2019/... Esas, 2020/..
 Karar sayılı kararı ile; takibe konu bono hakkında 29.09.2014 tarihinde kambiyo takibi başlatıldığı, ödeme emrinin 08.10.2014 tarihinde davacıya tebliğ edildiği, en geç 08.10.2015 tarihine kadar TBK 39 gereğince bono hakkında korkutma nedeniyle dava açabilecek iken davacının ....06.2017 tarihinde dava açtığı, dava konusu bono korkutma nedeniyle verilmiş olsa bile TBK m.39 gereğince süresinde dava açılmadığı, kaldı ki dosya kapsamında dinlenilen tanık beyanlarından da bononun korkutularak alındığının ispat edilemediği bilakis senedin rızaen verildiğinin beyan edildiği, bununla birlikte dava konusu bononun teminaten verildiği iddia edilmiş ise de, bononun teminaten verildiği HMK 200 ve devamı maddeleri gereğince senetle ispat zorunluluğu kapsamında yazılı belgeyle ispat edilmesi gerekirken davacının teminaten bono alındığı yönünde yazılı bir belge sunamadığı anlaşılmakla davanın reddine, icra takibinden sonra açılan menfi tespit davası nedeniyle takibin durdurulmasına karar verilmediği ve davacının kötü niyetli dava açtığı da ispat olunamadığından davalının kötü niyet tazminat talebinin reddine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2022/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845071400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda davacı vekili, davalı tarafından İstanbul ... İcra Müdürlüğünün ...
 
@@ -204,6 +226,8 @@ Somut olayda; davacının senedin sahte olarak düzenlendiğine yönelik borçla
 Davacı vekilinin İlk Derece Mahkemesi ara kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778710500)
 
 Davalılar vekili cevap dilekçesi ile: davalıların ikamet adresinin Eskişehir olduğunu dava konusu makinelerin alım işinin Eskişehir'de gerçekleşmesi nedeni ile davaya Eskişehir Mahkemeleri'nin bakması gerektiğini mahkemenin yetkisiz olduğunu, teslim edilen malların standartlara uygun olduğunu, ayıplı olmadığını, davalıların 2 defa Mersin'e servis gönderdiğini, normal standart içi olan makinelerin kestirilerek değişiklik yapılmasının istendiğini, makinelerin üzerindeki ölçülerden farklı ölçülere getirilmesinin boya kalkmasına neden olduğunu davanın reddine karar verilmesini talep etmiştir.
 

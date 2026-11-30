@@ -103,6 +103,8 @@ Somut olayda dava konusu taşınmazın üzerindeki muhtesatın (bütünleyici pa
 
 ## İzmir BAM 17. HD 2026/2124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231466200)
+
 Borcun kaynağı ne olursa olsun borçlu borç ilişkisinden doğan para borcunu ifada temerrüde düştüğünde 6098 sayılı TBK'nun 118 vd. maddeleri uyarınca bunun yasal sonucu olarak asıl borca bağlı olan feri bir borç niteliği taşıyan temerrüt faizini ödemekle yükümlüdür(Dr. Nami Barlas, Para Borçlarının İfasında Borçlunun Temerrüdü ve Temerrüt Açısından düzenlenen Genel Sonuçlar 1992, s:127; Yargıtay Hukuk Genel Kurulunun 11.6.1997 tarihli ve 1997/11-278 Esas, 1997/529 Karar sayılı ilamı).
 
 ## Antalya BAM 16. HD 2026/899 K.
@@ -110,7 +112,5 @@ Borcun kaynağı ne olursa olsun borçlu borç ilişkisinden doğan para borcunu
 Cezai şart borçlunun, asıl borcunu ilerde, hiç veya gereği gibi ifa etmediği takdirde alacaklıya karşı ifa etmeyi önceden taahhüt ettiği edime denir. Bu nedenle cezai şart, asıl borca bağlı olarak ve ancak bu borcun ihlâli ile doğabilecek olan fer'î bir edimdir. Borçlu cezai şart ödemeyi taahhüt etmişse, artık alacaklı herhangi bir zarara uğradığını iddia etmek veya zararının şümulünü ispat etmek zorunda kalmadan, tazminat elde etme imkânını bulacaktır. Cezai şartın kararlaştırılabilmesi için asıl borcun mahiyeti önemli değildir; bir verme borcu kadar, yapma veya yapmama borçlarında da cezai şart kararlaştırılabilir (Akman S./Burcuoğlu H./Altop A./ Tekinay, S.S.: Borçlar Hukuku Genel Hükümler, İstanbul 1993, s. 358-359).
 
 ## Ankara BAM 23. HD 2022/703 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755592400)
 
 Garanti sözleşmesi niteliğinde olması nedeniyle banka teminat mektubu ile teminat verilen temel ilişki arasında, kefalet sözleşmesinde olduğu gibi bir aslilik-fer'ilik ilişkisi bulunmamakta; banka, muhatap ile lehtar arasındaki temel ilişkiden bağımsız bir borç altına girmektedir. Ayrıca; bağımsız borç niteliği taşıyan banka teminat mektubunun geçerliliği, lehtar ile muhatap arasındaki temel ilişkinin geçerliliğine bağlı değildir. Yani temel ilişkinin geçersizliğinde dahi, riskin gerçekleşmesi halinde banka teminat mektubunun paraya çevrilmesi mümkündür. Muhatap; aralarındaki temel ilişkide lehtarın edimini gereği gibi ifa etmemesi yahut mektup metninde yer alan sair bir riskin meydana gelmesi halinde, bankaya teminat mektubunun paraya çevrilmesi için talepte bulunabilir. Talebi alan banka, özen ..., yükümlülüğüne uyarak somut durumu tahlil eder. Yapılan tahlil neticesinde; mektup metninde yer alan riskin gerçekleştiği sonucuna ulaşırsa mektubu paraya çevirir, aksi görüşte olması durumunda hukukun kendisine tanıdığı imkanlara dayanarak talebi reddeder.

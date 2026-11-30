@@ -39,7 +39,7 @@ Nitekim davacıda davada uyarlama isteminde bulunmuştur.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147453200)
 
-TBK'nun 310. maddesinde '' Sözleşmenin kurulmasından sonra kiralanan herhangi bir sebeple el değiştirirse, yeni malik kira sözleşmesinin tarafı olur '' düzenlemesi bulunmaktadır, davacı kiraya veren (eski malik) tarafından 06.08.2013 tarihinde açılan dava ile kesinleşen icra takibi nedeniyle davalı kiracının tahliyesi talep edilmiş ise de; taşınmaz dosya içerisinde bulunan tapu kayıtlarına göre 19.06.2013 tarihinde Erol Demirel ve Emrah Demirel isimli şahıslara ½ hisse itibarıyla satılmış olup, yeni malik sözleşmenin tarafı haline gelmiştir. Davacının kiralayan sıfatı kalmadığından tahliye isteminin bu nedenle reddine karar verilmesi gerekirken, yazılı şekilde istemin kabulüne karar verilmesi doğru değildir.
+TBK'nun 310. maddesinde '' Sözleşmenin kurulmasından sonra kiralanan herhangi bir sebeple el değiştirirse, yeni malik kira sözleşmesinin tarafı olur '' düzenlemesi bulunmaktadır, davacı kiraya veren (eski malik) tarafından 06.08.2013 tarihinde açılan dava ile kesinleşen icra takibi nedeniyle davalı kiracının tahliyesi talep edilmiş ise de; taşınmaz dosya içerisinde bulunan tapu kayıtlarına göre 19.06.2013 tarihinde ... ve ... isimli şahıslara ½ hisse itibarıyla satılmış olup, yeni malik sözleşmenin tarafı haline gelmiştir. Davacının kiralayan sıfatı kalmadığından tahliye isteminin bu nedenle reddine karar verilmesi gerekirken, yazılı şekilde istemin kabulüne karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2015/848 K.
 
@@ -65,7 +65,7 @@ Türk Borçlar Kanunun 310. maddesi uyarınca sözleşmenin kurulmasından sonra
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97257300)
 
-Önceki malik A. K.. ile davalı arasında düzenlenen 1.6.2012 başlangıç tarihli ve 5 yıl süreli sözleşme konusunda bir ihtilaf yoktur..Sözleşmenin 11. maddesinde “sözleşme süresi içerisinde toprağın el değiştirmesi veya sahibinin ölümü halinde toprağın yeni sahibi kendi işletmek istiyorsa keyfiyeti alım tarihinden 6 ay içinde kiracıya bildirmediği takdirde süresinden önce kendiliğinden sona erer” hükmüne yer verilmiştir. Sözleşmede kiralanan tarla olduğu belirtilmiş olup kiralananın TBK. Genel Hükümlerine tabi olduğu anlaşılmaktadır.TBK.’un kiralananın el değiştirmesi başlıklı 310. maddesinde " sözleşmenin kurulmasından sonra kiralanan herhangi bir sebeble el değiştirirse, yeni malik kira sözleşmesinin tarafı olur.Kamulaştırmaya ilişkin hükümler saklıdır” hükmüne yer verilmiştir.Kira sözleşmesi 1.6.2012 başlangıç tarihli olup kiralayan Ahmet Kaya ½ hissesini davacıya 1.7.2012 tarihinde satmış dava ise 23.1.2013 tarihinde açılmıştır.Yeni malik TBK. 310. maddesine göre kira sözleşmesinin tarafı olduğundan davacı yeni malikin genel hükümlere tabi kira sözleşmelerine dayalı tahliye sebepleri dışında sözleşmeyi
+Önceki malik A. K.. ile davalı arasında düzenlenen 1.6.2012 başlangıç tarihli ve 5 yıl süreli sözleşme konusunda bir ihtilaf yoktur..Sözleşmenin 11. maddesinde “sözleşme süresi içerisinde toprağın el değiştirmesi veya sahibinin ölümü halinde toprağın yeni sahibi kendi işletmek istiyorsa keyfiyeti alım tarihinden 6 ay içinde kiracıya bildirmediği takdirde süresinden önce kendiliğinden sona erer” hükmüne yer verilmiştir. Sözleşmede kiralanan tarla olduğu belirtilmiş olup kiralananın TBK. Genel Hükümlerine tabi olduğu anlaşılmaktadır.TBK.’un kiralananın el değiştirmesi başlıklı 310. maddesinde " sözleşmenin kurulmasından sonra kiralanan herhangi bir sebeble el değiştirirse, yeni malik kira sözleşmesinin tarafı olur.Kamulaştırmaya ilişkin hükümler saklıdır” hükmüne yer verilmiştir.Kira sözleşmesi 1.6.2012 başlangıç tarihli olup kiralayan ... ½ hissesini davacıya 1.7.2012 tarihinde satmış dava ise 23.1.2013 tarihinde açılmıştır.Yeni malik TBK. 310. maddesine göre kira sözleşmesinin tarafı olduğundan davacı yeni malikin genel hükümlere tabi kira sözleşmelerine dayalı tahliye sebepleri dışında sözleşmeyi
 
 feshedip dava açma hakkı bulunmamaktadır.Bu nedenle davanın reddine karar verilmesi gerekirken yazılı şekilde davanın kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
@@ -110,6 +110,8 @@ Nitekim maddede; davacı açısından, sözleşmenin kurulması sırasında kira
 
 ## İstanbul BAM 43. HD 2026/1497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221847900)
+
 Davacının garanti ettiği dava dışı kiracının kira bedellerini ödememiş olması karşısında TBK 310 hükmünce kiracıdan kira bedelini isteme yetkisini davalı yeni malikte olduğundan bahisle teminatın iadesi şartlarının oluştuğunu kabul imkanı yoktur. Takip tarihi itibarıyla henüz şartın gerçekleştiği, ortada muaccel bir alacak yoktur. Bu durumda bu alacak kalemi yönünden muaccel bir alacak bulunmadığından davanın reddi gerekir.
 
 ## Antalya BAM 4. HD 2025/237 K.
@@ -117,8 +119,6 @@ Davacının garanti ettiği dava dışı kiracının kira bedellerini ödememiş
 Yeni malik H tarafından kiracı E aleyhine önceki malik ile yapılmış olan kira sözleşmesine dayalı olarak 6098 sayılı TBK”nın 347. Maddesine dayalı olarak dava açıldığı, ancak söz konusu davayı önceki malikinde taşınmazı devretmeden açmasının mümkün olduğu, yine kira bedelinin tespiti yönünde dava açılması halinde de söz konusu davanın yine taşınmazın devrinden önce eski malik kiralayan tarafından açılabileceği, bu itibarla kiracı olan davacıyı taşınmazdan tahliye etmek amacıyla tapu devrinin yapıldığı ve muvazaalı işlem yapıldığından devrin geçersizliğine ilişkin davacını talepte bulunmaya dair hukuki yararının bulunmadığı anlaşılmakla yerel mahkemece verilen kararda isabetsizlik görülmemiştir.
 
 ## Konya BAM 4. HD 2025/1044 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130116800)
 
 Kiraya veren Kulu Belediyesi tarafından taşınmaz Kulu ... Un Sanayi tic. Ltd şti'ye devredilmiş olması nedeni ile, TBK’nun 310. maddesi gereğince yeni malik önceki malikle yapılan kira sözleşmesinin halefiyet yolu ile tarafı olacağından kiraya verenin değişmesi kira sözleşmesi ilişkisini sona erdirmez.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2011/3705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766406600)
+
 Dosya kapsamındaki Türkiye Vakıflar Bankası ...Şubesi’nce düzenlenen 22.06.2006 tarihli ve E-029554 seri numaralı teminat mektubunun kapsamından; muhatabının ... 1. Etap Toplu Yapı Yönetim Kurulu Başkanlığı, lehdarının ...İnşaat Elektrik Makine Taahhüt Sanayi ve Ticaret Ltd.Şti. olduğu anlaşılmaktadır. 575.000,00 TL tutarlı teminat mektubunun %50’si oranındaki miktarının serbest bırakıldığı dava dilekçesinde açıklanmıştır. Diğer yandan, davacı şirket vekili tarafından sunulan 06.06.2008 günlü dilekçede ise teminat mektubunun muhatabı tarafından 23.05.2008 tarihinde paraya çevrildiği ve dava konusu 260.400,00 TL’nin tahsil edildiği açıklanmıştır. Mahkemece, davacı tarafça bildirilen bu husus soruşturulup değerlendirilmemiştir. Oysa, İİK’nın 72/VI. maddesi hükmü gereğince; borçlunun, menfi tespit davası sebebiyle tedbir kararı almaması ve borcu da ödemiş olması durumunda, davaya istirdat davası olarak devam edilmesi zorunludur.
 
 …
@@ -29,6 +31,8 @@ Dosya kapsamındaki Türkiye Vakıflar Bankası ...Şubesi’nce düzenlenen 22.
 SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2. bentte açıklanan sebeplerle taraf vekillerinin diğer temyiz itirazlarının kabulü ile kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/5932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827621000)
 
 Davacı, 90.005.59-TL borç bakımından zamanaşımı nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -45,6 +49,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasına 5. bent olarak “T
 
 ## Yargıtay 11. HD 2010/4880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018755200)
+
 Davacı vekili, müvekkili şirket yetkilisi ... ile davalı şirket arasında 20.11.2003 tarihinde acentelik sözleşmesi imzalandığını, sözleşmenin eki olan cari hesap sözleşmesinde davacının aylık hakedişlerinin ödenmesi gereken tarihlerine ve miktarlarına ilişkin getirilen esaslara uymayan davalının daha geç ve 12.687.98 lira eksik ödeme yaptığını, sözleşmenin 38 nci maddesine uygun olarak 1 yıl geçtikten sonra ve 3 ay önceden gönderilen ihtar ile davalıya feshi ihbar eden davacının ihtarnamesini 13.12.2004 tarihinde alan davalının davacıya daha önce verdiği demirbaşları ve belgeleri 11.12.2004 tarihinde teslim alıp, davacı ile olan ilgisini kestiğini, davacının sözleşmenin 4 ncü maddesi uyarınca davalının demirbaşlarını kullandığını, davalının davacıdan toplam 5.000,00 YTL tutarında 10 adet teminat senedini demirbaşlara karşılık olarak aldığını, demirbaşları teslim eden davacının bu senetlerin iptalini talep hakkını haiz olduğunu, sözleşmenin 34 ncü maddesinde sözleşmenin ön koşulu olarak davalının istediği 30.000 USD tutarında teminat senedini davacının teslim ettiğini, sözleşme sona erdiği halde davalının bunu geri vermediğini, acentelik sözleşmesinin imzalanmasından önce davalının
 davacıdan isim hakkı bedeli olarak talep ettiği 9.000 USD'nın davalının bildirdiği banka hesabına ödendiğini, sözleşmede yer almayan bu meblağın, sona eren sözleşme nedeniyle geri ödenmesi gerektiğini ileri sürerek, 12.687,98 YTL hak ediş bedelinin faiziyle tahsilini, toplamı 5.000,00 YTL teminat bonolarının ve 30.000 USD bedelli teminat bonosunun iptalini, isim hakkı bedeli olan 9.000 USD'nın tahsilini talep ve dava etmiştir.
 
@@ -59,6 +65,8 @@ Yanıt dilekçesinde sözleşmede 30.000 USD bedelli teminat bedelinin kararlaş
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, taraf vekillerinin diğer temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, davalı vekilinin diğer, (3) nolu bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının kabulü ile hükmün davalı ve davacı yararına ayrı ayrı BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/3844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016971800)
 
 Davacı vekili, müvekkili şirketin aldığı ihale konusu işin alt taşeronu olan dava dışı... A.Ş.’ne müvekkilinin vereceği avansın teminatı olarak davalı bankanın keşidecisi, müvekkilinin muhatabı,...
 
@@ -78,11 +86,15 @@ SONUÇ: Yukarda (1) nolu bentte açıklanan nedenle, asıl ve birleşen davada d
 
 ## Yargıtay 12. HD 2007/5376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72141900)
+
 İİK'nun 72. maddesi koşullarında açılan menfi tespit davası yargılaması aşamasında mahkemece anılan madde 2. fıkra koşullarında icra takibinin önlenmesi amacıyla 15.000 USD üzerinden 06.02.2001 tarihinde ihtiyati tedbir kararı verilmiştir. Menfi tespit davasının 27.04.2006 tarihli ilamla reddedilmesi üzerine ihtiyati tedbir kararı da İİK'nun 72/4. maddesi gereğince kaldırılmıştır. Alacaklı vekilinin 01.06.2006 tarihinde anılan teminat mektubunun haczi ile karar kesinleştiğinde paraya çevrilerek dosyalarına ödenmesini istemesi tamamıyla İİK'nun 72/4.maddesinde mütalaa edileceğinden borçlunun menfi tespit davasının reddi nedeniyle hükmedilen %40 icra inkar tazminatı için paraya çevirme talebi varmış gibi şikayete gelmesi yerinde olmadığından icra mahkemesince İİK'nun 72/4.maddesi gerekçe yapılarak şikayetin reddine karar verilmesi bu nedenle yerinde olmakla mahkeme kararının onanması gerekirken maddi yanılgı sonucu kararın bozulması somut olayla örtüşmediğinden alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemiz 19.12.2006 tarih, 2006/20971-24123 sayılı bozma kararının kaldırılarak, mahkeme kararının yukarıda açıklanan nedenlerle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 15. HD 2006/5406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860070500)
 
 Dava; davalı ...bank’ın avans teminat mektubunun bedelinin depo ettirilmesi için giriştiği icra takibi üzerine açılmıştır. Davada davacının kefil olduğu sözleşmenin akim kaldığı iddiasına dayanılmıştır. Davalı ... ile sözleşme imzalayan şirket davada taraf değildir. Bu sözleşmenin yürürlükte olup olmadığı ve feshedilip edilmediği araştırılmamıştır. Araştırma sonucunda sözleşmenin feshedildiği ve teminat mektubu muhatabı ile bankanın bir alacağının kalmadığı anlaşılırsa bu takdirde davacının borçlu olmadığının tesbitine ve mektubun bankaya iadesine karar verilmelidir. Şayet sözkonusu sözleşme feshedilmemiş ise, teminat mektubunun iadesi, davalı ...’ca davalı bankaya bildirilmedikçe bankanın teminat mektubu bedelinin depo edilmesini isteyebileceğinin kabulü gerekir.
 Bu nedenle öncelikle teminat mektubunun verildiği sözleşme gereğince davacının kefil olduğu şirkete avans ödemesi yapılıp yapılmadığı, davalı bankanın teminat mektubu nedeniyle komisyon vs. alacaklarının bulunup bulunmadığı bilirkişi incelemesi yaptırılarak varsa bankanın alacak miktarı saptanmalı, teminat mektubu nedeniyle bir borç bulunmadığı tesbit edilirse davacının icra takibinden dolayı borçlu olmadığının tespitine karar verilmesi ile yetinilmeli, teminat mektubunun iadesi istemi reddedilmelidir. Aksi takdirde bankanın ve davalı ...’ın alacağı avans miktarı ile sınırlı olarak dava reddedilip kalan kısım için davanın kabulüne karar verilmelidir. Bu hususlar üzerinde durulmadan eksik inceleme ile yazılı şekilde hüküm tesisi doğru olmamış kararın bozulması uygun bulunmuştur.

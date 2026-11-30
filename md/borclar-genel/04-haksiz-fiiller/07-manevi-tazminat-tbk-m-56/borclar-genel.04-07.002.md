@@ -118,13 +118,19 @@ BK’nın 47. maddesi gereğince cismani zarara uğrama halinde buna maruz kalan
 
 ## İzmir BAM 4. HD 2026/2391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1236476700)
+
 Öte yandan, manevi tazminat isteminde zararın tekliği ve bölünmezliği ilkesi gereğince kısmi ve belirsiz alacak davası olarak açılmaya elverişli değildir. Bu sebeple davacıların manevi zararlarına karşılık ihtiyati haciz taleplerinin tamamının tek kalemde istenebileceğinden göz önünde tutularak ihtiyati haciz talebinin kabulü, hacizde ölçülülük ilkesi gereğince kısmen kabul-kısmen reddi veya reddine karar verilmiş olması ileride hükmedilecek olan manevi tazminat istemi için 6100 Sayılı HMK'nun 36/1-b bendi gereğince davada iki taraftan birine veya üçüncü kişiye kanunen gerekmediği halde görüşünü açıklamış olması niteliğinde görülemez. Diğer bir anlatımla, ihtiyati hacizde verilen karar ne olursa olsun buna bağlı olmaksızın nihai kararda 22/06/1966 tarihli 7/7 sayılı İBK'da göz önünde tutularak manevi tazminatın hüküm altına alınması mümkündür.
 
 ## Sakarya BAM 3. HD 2026/2216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233838200)
+
 1-6098 sayılı TBK'nun 56. maddesi uyarınca bedensel bütünlüğü zedelenen kimse, manevi tazminat adı altında bir miktar para ödetilmesini isteyebilir. Hakimin, özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bu tutar adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan, özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde, tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. Somut olayda; olay tarihi, olayın oluş şekli, kusur durumu, davacının yaralanma derecesi, tarafların sosyal ekonomik durumları ve yukarıdaki ilkeler gözetildiğinde davacı ... yararına hükmedilen manevi tazminat miktarının az olduğu, davacı lehine 20.000,00 TL manevi tazminata hükmedilmesinin somut olaya ve hakkaniyete uygun olacağı anlaşıldığından davacılar vekilinin bu husustaki istinaf isteminin kabulü gerekmiştir.
 
 ## Ankara BAM 35. HD 2026/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1236441100)
 
 TBK'nın 56 maddesi; "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verilebilir. Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir." hükmü ile aynı yasa'nın 51. maddesinde; “Hâkim, tazminatın kapsamını ve ödenme biçimini, durumun gereğini ve özellikle kusurun ağırlığını göz önüne alarak belirler.” hükmüne göre manevi tazminat talep edebilir.
 
@@ -136,13 +142,9 @@ TMK’nın 24. ve BK’nın 49. maddesinde belirlenen kişisel çıkarlar, kişi
 
 ## Ankara BAM 21. HD 2022/201 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738942100)
-
 Buna göre manevi zarar, kişilik değerlerinde oluşan objektif eksilme olup, duyulan acı, çekilen ızdırap manevi zarar değil onun görüntüsü olarak ortaya çıkabilmektedir. Kişilik hakları ise, kişisel varlıkların korunmasıyla ilgilidir. Türk hukuk uygulaması, yerleşik yargısal kararlar nazara alındığında, kişilik haklarından yararlandıkları ölçüde tüzel kişilerin de TBK'nın 58. maddesindeki koşulların gerçekleştiği durumlarda manevi tazminat isteme hakkına sahipti olduğu kabul edilmektedir. Diğer bir anlatımla tüzel kişiler de, nitelikçe gerçek kişilerin kişiliklerine özge olanların dışında kişilik haklarına sahip olup, bunlara saldırı durumunda manevi tazminat istemeleri olanaklıdır.
 
 ## Ankara BAM 26. HD 2021/2263 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706053300)
 
 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 56. maddesinde bedensel zararlardan doğan manevi tazminat düzenlenmiş ve bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, Hâkimin olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebileceği, ağır bedensel zarar veya ölüm hâlinde ise zarar görenin veya ölenin yakınlarının da manevi tazminat olarak uygun bir miktar paranın ödenmesini talep edebileceği hüküm altına alınmıştır.
 

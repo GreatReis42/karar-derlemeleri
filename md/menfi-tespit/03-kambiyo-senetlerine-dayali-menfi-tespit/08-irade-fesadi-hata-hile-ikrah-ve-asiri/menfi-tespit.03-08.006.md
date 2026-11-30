@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/2785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652699000)
+
 Davacı vekili, davalı bankanın kurumsal telefonu olan ... numaralı telefondan davacının aranarak internet bankacılığı yolu ile hesabından şüpheli işlem yapılıp kredi kartının kullanıldığını, telefona gelecek mesajı açıp numarayı kodlayın denmesi üzerine davacının gelen mesajı kodladığını, bunun üzerine davacının vadeli hesabından 65.839,00 TL EFT işlemi yapılıp, ayrıca 21.836,00 TL tutarında kredi çekildiğini, davacının hemen kurumsal telefonundan bankaya ulaşmaya çalıştığını, ulaşamaması üzerine bizzat bankaya başvurduğunu, bankanın davacı zararını ödemediğini ileri sürerek, 65.839,00 TL'nin olay tarihi olan 03.11.2016 tarihinden itibaren ticari temerrüt faizinden az olmamak üzere en yüksek banka mevduat faizi ile birlikte davalıdan tahsiline, internet bankacılığı yolu ile çekilen 21.836,00 TL kredi nedeniyle de borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, işlemlerin davacının internet bankacılığında tanımlı cep telefonuna gelen mesajın iletilmesi ile gerçekleştiğini, bankanın kurumsal numarasının ...olduğunu, bankanın kusur ve ihmalinin bulunmadığını savunarak davanın reddini talep etmiştir.
@@ -37,6 +39,8 @@ bilgileri kullanılmak suretiyle gerçekleştirildiği, davacının kişisel bil
 
 ## Yargıtay 11. HD 2021/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639287300)
+
 Davalı vekili cevap dilekçesinde, davacı ... bünyesine katılan ...Belde Belediye Başkanlığı'na araç kiralama, nakliye ve işçi temini hizmeti verildiğini, davalının alacağının bu hizmetlerin ödenmeyen kısmından kaynaklandığını belirterek, davanın reddini istemiştir.
 
 …
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davacı 
 …
 
 ## Yargıtay 11. HD 2020/5305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630623300)
 
 Davacı vekili, taraflar arasında Burdur ili, Bucak İlçesi, Kapalı Pazar ve Kültür Kompleksi Yapım İşine ilişkin 27.06.2014 tarihli Alt Tedarikçi sözleşmesi imzalandığını, ancak bu işin yapımını davalı şirket ile gayriresmi ilişkisi olan dava dışı şirketin üstlenmiş olması sebebiyle sözleşmenin fiili olarak uygulanmadığını, davacının yaptığı işlerin karşılığı faturaları dava dışı bu şirkete kestiğini ve bir kısım parasını aldığını, davacı şirketin yüklendiği tüm işleri eksiksiz olarak teslim ettiğini, davalı şirket ile yapılan ve hiç bir zaman yürürlüğe girmemiş olan 27.06.2014 tarihli sözleşmenin 6.4 maddesine istinaden davalı şirkete teminat olarak 100.000,00 TL bedelli çek verildiğini, yapım işinin davalı şirketçe alınmamış olması nedeniyle sözleşmenin ifasının baştan itibaren geçersiz olan bu sözlemeye istinaden alınan teminat çeki ve teminatında geçersiz olduğunu, her ne kadar söz konusu çekte keşide yeri ve tarihi yazılı değil ise de, boş kısımlarının doldurularak sonradan çek vasfı kazandırılmasının ve icraya konulmasının mümkün olduğunu bu nedenle dava açmakta hukuki yararının bulunduğunu ileri sürerek bedelsiz kalan çek nedeniyle borçlu olmadıklarının tespiti ile çek
 yaprağının iptaline karar verilmesini talep ve dava etmiştir.
@@ -69,6 +75,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 11. HD 2020/3375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587605200)
+
 Davacı vekili, müvekkili ile davalı arasında hisse devir sözleşmesi imzalandığını, bu kapsamda dava dışı Tuana Doğal Kaynak Suları A.Ş'nin %50 hissesinin 1.500.000 Euro karşılığından devri konusunda anlaşıldığını, müvekkili tarafından 550.000 Euro tutarında ödeme yapıldığını, ancak şirketin herhangi bir faaliyetinin olmadığını ve şirketin kâr elde edemediğini, bu amaçla davalıya ihtarname göndererek ödenen bedelin geri istendiğini, şirket ortaklığından çıkmak amacıyla Antalya 3.
 
 …
@@ -81,6 +89,8 @@ Bilirkişi raporlarına göre, dava dışı şirketin bilanço değeri davacın�
 davacının hata ve hileye düşürüldüğüne ilişkin yeminli tanık anlatımları, davalı şirketin bilançoda gözükmeyen yüksek montanlı borçlarının bulunduğu hususlarından hiçbir değerlendirmeksizin, tacirlerin mutlaka her şeyi önceden araştırmak ve kontrol etmek zoruna olduğu ve hataya düşürülemeyeceği gibi genel ve soyut bir gerekçeyle davanın reddine karar vermesi doğru olmadığı gibi, davacı tarafın hile ve gabin iddiaları konusunda da hiçbir değerlendirme yapmaksızın davanın bu sebeple reddine karar vermesi gerekçe itibariyle doğru değildir.
 
 ## Yargıtay 13. HD 2020/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586333300)
 
 Davacı, davalı Kurum ile aralarında ... hizmeti satın alma sözleşmesi bulunduğunu, davalı Kurum tarafından hastanelerinde görev yapan hekimlerin ameliyat endikasyonu olmadığı halde hastalara cerrahi müdahalelerde bulunduğu, ameliyat endikasyonu olan hastalarda cerrahi müdahale esnasında gereksiz malzeme kullandığı, ameliyat endikasyonu olan hastalarda cerrahi müdahale esnasında piyasada daha ucuzu olduğu halde pahalı malzeme kullandığı, hastalara yapılan tetkkiklerin bazılarının gereksiz olduğu, hastalara gereğinden fazla oranlarda faturalar düzenlendiğ gibi gerekçelerle genel toplamda 733.536,94 TL'nin tahsil edileceği ya da davalı nezdinde olan alacaklarından mahsup edileceğinin bildirildiğini, ancak Kurum işleminin haksız ve hukuka aykırı olduğunu ileri sürerek, davalı tarafından yapılan mahsupların iadesine karar verilmesini istemiş; bilahare talebini ıslah etmiştir.
 
@@ -98,6 +108,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA �
 
 ## Yargıtay 9. HD 2019/7685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498227200)
+
 Yerel mahkemece, davanın hukuki yarar şartı yokluğu nedeni ile usulden reddine karar verilmiştir.
 
 …
@@ -105,6 +117,8 @@ Yerel mahkemece, davanın hukuki yarar şartı yokluğu nedeni ile usulden reddi
 Bu kapsamda 4857 sayılı Kanun’un 92. maddesinin 3. fıkrasına göre iş müfettişi raporlarına ve tutanaklarına karşı açılan davalar, işçilerin bireysel başvuruları üzerine iş müfettişi tarafından işçi alacaklarına ilişkin yapılan tespitlere karşıdır ki bu tespitte işveren tarafından yapılan tespitin hatalı olduğu ve tamamen ya da kısmen borçlu olmadığı gerekçesiyle itiraz ediliyorsa dava menfi tespit davası niteliğindedir ve dolayısıyla bu davanın konusu bireysel işçilik alacakları ile sınırlıdır.
 
 ## Yargıtay 23. HD 2019/3579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553029900)
 
 Davacı vekili, yüklenici davacı ile arsa sahibi davalı ve dava dışı diğer arsa sahipleri arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmenin imzalanmasından itibaren 1 ay içerisinde davacıya özel vekaletname verilmesinin kararlaştırıldığını, diğer arsa sahiplerinin geç de olsa vekaletnameyi verdiğini ancak davalının ihtara rağmen vermediğini, taşınmaz sattığı 3. kişilere karşı zor durumda kaldığını, davalı tarafından bu zor durumunda faydalanılarak talep edilen 50.000 TL bedelli bonoyu imzalamak zorunda kaldığını, bononun altında davalı tarafından “yukarıda fotokopisi bulunan senedin aslını ...’den teslim aldım, buna karşılık ... sözleşmenin 16. maddesine istinaden vermem gereken özel vekaletnameyi verdim” ibaresinin yazıldığını ileri sürerek bu bonodan dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2019/1145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523383400)
+
 Mahkemece yapılan yargılama ve toplanan delillere göre, davacı tarafından icra dosyasına 03.04.2009 tarihinde 4.500,00 TL haricen ödeme yapıldığı,iş bu davanın ise 10/06/2015 tarihinde açılmış olduğu,davacının hata ve hile ile imzalattırıldığını beyan ettiği senetten dolayı ödemeyi yaptığı tarih ile davanın açıldığı tarih göz önüne alındığında hata ve hile olgusunu ileri sürmek için aranan bir yıllık hak düşürücü sürenin dolduğu gerekçesiyle davanın reddine karar verilmiş,hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Dava senette hile ve tahrifat nedeniyle borçlu olmadığının tespitine ilişkindir.Dava dilekçesinde yer alan,senedin başlangıçta 6.000,00 TL olarak yazıldığı ancak daha sonra tahrifat yapılmak suretiyle 60.000,00 TL'ye çıkarıldığı iddiası üzerine gerekli araştırma yapılmamıştır.Mahkemece öncelikle senet aslı, konusunda uzman bilirkişi heyetine incelettirilerek tahrifatın bulunup bulunmadığı,tahrifat varsa tahrifat öncesi miktar hanesinin hangi tutara tekabül ettiğinin rapora bağlanarak uygun sonuç çerçevesinde bir karar verilmesi gerekirken yetersiz inceleme ile yazılı şekilde karar verilmesi doğru olmadığı gibi, TBK'da yer alan irade bozukluğunun giderilmesi müessesesinde bahsi geçen hak düşürücü sürenin sadece sözleşmeyi mevcut haliyle onamış sayılacağı yaptırımını gerektirip, davanın tümü yönünden hak düşürücü süreden sözetmenin usul ve yasaya aykırı olacağının da gözetilmemesi yanlış olmuştur.
@@ -127,6 +143,8 @@ Dava senette hile ve tahrifat nedeniyle borçlu olmadığının tespitine ilişk
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/6001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462826100)
 
 Davacı vekili, 84 yaşında olan davacının yaşlılığından ve gözlerinde ileri derecede görme kaybı olmasından faydalanılarak davalı öz kızı tarafından icra takibine konu senedin davalının oğlunun kız arkadaşı kargo görevlisi kılığında müvekkilinin evine gelerek kargo teslimi yapılarak açığa alınan imzası ile sonradan oluşturulduğunu, davalının müvekkiline senet bedeli 410.000,00 TL borç verecek ekonomik gücü bulunmadığı gibi müvekkilinin bu miktar parayı borç almasını gerektirir bir durumun da bulunmadığını, senedin bedelsiz olduğunu ileri sürerek müvekkilinin icra takibine konu senet sebebiyle borçlu olmadığının tespitine ve müvekkili lehine kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -138,6 +156,8 @@ Cumhuriyet Başsavcılığı tarafından verilen 29.03.2016 tarihli takipsizlik 
 Dosyadaki yazılara, kararın maddi hukuka ve usul hukukuna uygun olmasına göre, davacı-mirasçılar vekili ve kısıtlı davacı -mirasçı ... vasisi ... vekili yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... Bölge Adliye Mahkemesi 17 . Hukuk Dairesi’nin 30/11/2017 gün, 2017/543 E.-2017/1344 K. sayılı hükmünün ONANMASINA …
 
 ## Yargıtay 19. HD 2018/2181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422175400)
 
 Davacı vekili, davalı ile arkadaşı ...'nun davacı ve dava dışı ...'ın ortak çalıştıkları emlak ofisine gelerek ... 'in davalıya olan borcu nedeniyle onu öldürmekle tehdit ederek davacıya zorla 100.000,00-TL bedelli senedi imzalattıklarını,senedin ... . İcra Müdürlüğü'nün 2009/7394 Esas sayılı dosyasıyla takibe konulduğunu, davalı ve arkadaşının bu fiilleri ve tehditlerinin devam etmesi üzerine davacı ve ortağı ...'ın suç duyurusunda bulunduklarını, şüpheliler hakkında yağma suçundan ...
 
@@ -153,9 +173,11 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404611500)
+
 Davalı vekili, davanın reddini istemiştir.
 
-Mahkemece; davalının 350.000 TL gibi yüklü bir meblağı davacıya elden vermesinin hayatın olağan akışına uygun olmadığı, davalının bu meblağı davacıya ödediği hususunda makbuz, dekont sunmadığı ve elden para verildiğine ilişkin yemin hakkını kullanmadığı, iddiaya konu diğer senetlerin başka davalara konu olduğu gerekçesiyle davanın kısmen kabulüne, davacının takip konusu senet ve takip nedeniyle davalıya borçlu olmadığının tespitine, davalının elinde bulunan ve borçlusu davacı olan diğer senetler hakkında karar verilmesine yer olmadığına karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 2015/9381 Esas, 2016/1524 Karar sayılı bozma ilamı ile “ Dava konusu icra takip dosyasında, takip konusu alacağın davalı ... tarafından dava dışı Ufuk Doğan'a 18.02.2010 tarihli temlikname ile temlik edildiği, anılan temliğin davalı vekilince 24.02.2010 tarihli dilekçe ile dava dosyasına bildirildiği dosya kapsamı ile sabittir.
+Mahkemece; davalının 350.000 TL gibi yüklü bir meblağı davacıya elden vermesinin hayatın olağan akışına uygun olmadığı, davalının bu meblağı davacıya ödediği hususunda makbuz, dekont sunmadığı ve elden para verildiğine ilişkin yemin hakkını kullanmadığı, iddiaya konu diğer senetlerin başka davalara konu olduğu gerekçesiyle davanın kısmen kabulüne, davacının takip konusu senet ve takip nedeniyle davalıya borçlu olmadığının tespitine, davalının elinde bulunan ve borçlusu davacı olan diğer senetler hakkında karar verilmesine yer olmadığına karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 2015/9381 Esas, 2016/1524 Karar sayılı bozma ilamı ile “ Dava konusu icra takip dosyasında, takip konusu alacağın davalı ... tarafından dava dışı ...'a 18.02.2010 tarihli temlikname ile temlik edildiği, anılan temliğin davalı vekilince 24.02.2010 tarihli dilekçe ile dava dosyasına bildirildiği dosya kapsamı ile sabittir.
 
 …
 
@@ -164,6 +186,8 @@ Dava, İİK'nun 72. maddesine göre takip ve dava konusu bononun hile ile alınm
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/6325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/368296700)
 
 Davacı vekili, müvekkili hakkında icra takibine konu edilen senedin, müvekkiline kargo geldiğini söyleyen bir şahıs tarafından kargo evrakı sanılarak hile ile imzalattırıldığını, suç duyurusu üzerine davalı ve kızkardeşinin Ağır Ceza Mahkemesinde yargılanarak dolandırıcılık suçundan cezalandırıldıklarını ve hükmün açıklanmasının geri bırakıldığını ileri sürerek, müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -179,6 +203,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2017/5635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355626700)
+
 Davacı, davalı ile daire alım satımı hususunda anlaştıklarını, 40.000 TL sinin nakit ödendiğini, alınan 40.000 TL ye karşılık, 40.000 TL lik tarihsiz teminat senedi verdiğini, kalan satım bedelinin ödenmediğini, bu nedenle daireyi davalıya teslim etmediğini, davalının kendisine baskı yaparak dava konusu 100.000 TL lik senedi aldığını, kendisinin bu senede ilişkin borcu olmadığını ileri sürerek borçlu olmadığının tespitini talep ve dava etmiştir.
 
 Davalı vekili, davacının iddialarının gerçeği yansıtmadığını, davacının müvekkilinden borç aldığını, karşılığında dava konusu senedi verdiğini belirterek davanın reddini talep etmiştir.
@@ -191,6 +217,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/4946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352555800)
+
 Davalı vekili, davacı şirket ile müvekkili arasında ticari ilişki olmadığını,davacı şirketin hesabına 130.000,00 TL mal bedeli avansının yatırıldığını,davacı şirketin malları göndermediğini,bahse konu çekin bu sebepten dolayı müvekkiline verildiğini,davacı şirket ile müvekkili şirket arasında dava dilekçesinde sözü edilen bir ticari alım satım gerçekleşmediğini,alacağının zaman aşımına uğradığını, davacının başlatmış olduğu icra takibine itiraz edildiğini, açılan itirazın iptali davasının da reddine karar verildiğini,çekin icra takibine konu edildiğini,davanın haksız olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama ve toplanan delillere göre, her ne kadar çek/bono mücerret borç ikrarı içeren bir belge ise de taraflar arasındaki ticari ilişkide davalının mal bedeli avansı olarak yatırmış olduğu 130.000,00 TL ile icra takibine dayanak yapılan çekin davacı şirketin ticari defterlerinde sipariş avansları olarak kayıtlı olduğu, takip konusu yapılan çekin davalı tarafından yapılan 130.000,00 TL ile ilişkilendirilmediği gerekçesiyle davanın kabulüne, davacının çekten dolayı davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -200,6 +228,8 @@ Dava,davalı tarafından icra takibine konulan 23.07.2013 tarihli çekin sipari�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2017/281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317920000)
 
 Davacı, eşi ile davalının babası olan... arasında mazot alımından dolayı iş ilişkisi olduğunu, ekonomik nedenlerden dolayı aldıkları mazotun bedelini ödeyemediklerinden davalının babasına borçlanmaya başladıklarını adına kayıtlı 3718, 3717 ve 3715 parsel sayılı taşınmazları hiç bir ödeme yapılmaksızın ve karşılıksız olarak baskı ile davalıya devrettiğini bu hususta İzmir 8. Ağır Ceza Mahkemesinin 2009/1 Esas sayılı dava dosyası üzerinden yargılama yapıldığını ileri sürerek, korkutma nedeniyle taşınmazların tapularının iptali ile adına tescilini istemiştir.
 
@@ -218,6 +248,8 @@ Korkutmanın ortadan kalktığı tarih itibariyle uyuşmazlık hakkında uygulan
 "Mahkemece, davacıların suç duyurusu üzerine ....’ın ihkak-ı hak suçundan mahkum olduğu, davalılar hakkında zorla senet imzalamaktan dolayı ceza davası bulunmadığı, ayrıca BK’nun 31. maddesine göre bir yıllık hak düşürücü sürenin geçmesinden sonra dava açıldığı gerekçesi ile davanın reddine karar verilmiş …
 
 ## Yargıtay 19. HD 2016/15833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278019700)
 
 Davacı vekili, davalı ve arkadaşlarının müvekkiline zorla ve tehdit ile senet imzalattıklarını, bu olay nedeniyle davalı ve arkadaşlarının 10.10.2007’de Cumhuriyet Başsavcılığına şikayet edildiğini ileri sürerek, müvekkilinin 06.12.2007 vadeli 29.055.00.-TL bonodan dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

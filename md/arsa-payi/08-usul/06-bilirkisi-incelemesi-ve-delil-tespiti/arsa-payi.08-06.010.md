@@ -147,7 +147,7 @@ Davalı arsa malikleri ... ve ..., davalı yüklenici ...'ın inşaatı tamamlam
 
 …
 
-Bozmaya uyularak yapılan yargılama sonucunda birleştirme kararı verildikten sonra mahkemece aynı şekilde davanın kabulüne karar verilmiş, Dairemizce bu defa "Yerinde yapılan keşif sonrası düzenlenen uzman bilirkişinin rapor içeriğine göre yüklenicinin arsa sahibi ile aralarındaki inşaat sözleşmesi uyarınca edimini tam olarak yerine getirmediği, dava konusu bağımsız bölümün de içinde bulunduğu yapıdaki inşaat seviyesinin % 91,33 oranında kaldığı anlaşılmaktadır. Mahkemece davayı kabul eden 7 no'lu bağımsız bölümde 706/2400 pay sahibi olan Ahmet Kuşçu hakkındaki davanın kabulü, diğer davalı paydaşlar hakkındaki davanın reddi gerekirken yazılı gerekçe ile mülkiyet aktarımı isteminin kabulüne karar verilmesi doğru görülmemiştir" gerekçesiyle bozulmuştur.
+Bozmaya uyularak yapılan yargılama sonucunda birleştirme kararı verildikten sonra mahkemece aynı şekilde davanın kabulüne karar verilmiş, Dairemizce bu defa "Yerinde yapılan keşif sonrası düzenlenen uzman bilirkişinin rapor içeriğine göre yüklenicinin arsa sahibi ile aralarındaki inşaat sözleşmesi uyarınca edimini tam olarak yerine getirmediği, dava konusu bağımsız bölümün de içinde bulunduğu yapıdaki inşaat seviyesinin % 91,33 oranında kaldığı anlaşılmaktadır. Mahkemece davayı kabul eden 7 no'lu bağımsız bölümde 706/2400 pay sahibi olan ... hakkındaki davanın kabulü, diğer davalı paydaşlar hakkındaki davanın reddi gerekirken yazılı gerekçe ile mülkiyet aktarımı isteminin kabulüne karar verilmesi doğru görülmemiştir" gerekçesiyle bozulmuştur.
 
 …
 
@@ -169,7 +169,7 @@ Bu davalılarca, dava sırasında dava konusu alacağın zamanaşımına uğrad�
 
 …
 
-SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin diğer temyiz itirazlarının reddine, (1-a) numaralı bentte açıklanan nedenlerle davalılar ... ve ... vekillerinin, (2-b) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, davalılar Birol Cengizoğlu, ... ve ... yararına BOZULMASINA …
+SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin diğer temyiz itirazlarının reddine, (1-a) numaralı bentte açıklanan nedenlerle davalılar ... ve ... vekillerinin, (2-b) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, davalılar ..., ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/5367 K.
 

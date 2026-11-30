@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117480400)
+
 Alınan makina mühendisi tek bilirkişi kök raporunda faturaların ödenmiş olduğu,aynı bilirkişi ek raporunda ise söz konusu faturaların son ödeme tarihinden sonra ödenmesi nedeniyle gecikme cezası hesaplanması gerektiği,hesap kesim ve gecikme ceza bilgilerinin istenilmesi bildirilmiştir.Daha sonra mali müşavir ve başka makina mühendisi bilirkişi heyet raporunda,davalı ticari defterleri sunulmadığından davacı ticari defter ve kayıtlarının incelendiği ,davacının takibe dayanak faturalarının davalı aleyhine borç doğurduğu hususunun özellikle kaçak ceza bedeli açısından ispata muhtaç olduğu, kaçak ceza bedeline dayanak (kaçak tespit tutanağı vb.) dosyaya sunulu bir bilgi veya belge olmadığı,davacının ibraz ettiği defterlerin ibraz edildiği şekli ile davacının alacak iddiasının ispata muhtaç olduğu, eğer söz konusu faturalar hukuk birimine sevk edilerek takipli alacak ise bile davalıya ilişkin “128- Şüpheli Ticari Alacaklar” hesabı sunulmadığı, davacının sunduğu hesap özetlerinde davalı bakiyesinin sıfır olarak görüldüğü,davacının alacak iddiasının benimsenmesi durumunda;
 Merkez bankası verilerinden, 09.10.2020takip tarihi itibari ile avans faizi oranının %10 olduğu anlaşıldığından davacının belirlenen asıl alacağına dava tarihinden itibaren 9610 ve değişen oranlarda kademeli olarak avans faizi yürütülebileceği hususu belirtilmiştir.
 
@@ -29,6 +31,8 @@ Aynı bilirkişi heyetinden alınan ek raporda ise,sonuç olarak kök rapordaki 
 Türk Medeni Kanunu’nun 6.maddesi hükmü uyarınca; kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri hakkını dayandırdığı olguların varlığını kanıtlamakla yükümlüdür.Gerek doktrinde, gerek Yargıtay içtihatlarında kabul edildiği üzere ispat yükü hayatın olağan akışına aykırı durumu iddia eden ya da savunmada bulunan kimseye düşer.Öte yandan ileri sürdüğü bir olaydan kendi yararına haklar çıkarmak isteyen kimse iddia ettiği olayı kanıtlamakla yükümlüdür.Hükme dayanak bilirkişi raporu taraf,mahkeme ve Yargıtay denetimine elverişlidir.Davacı davasını ispat edememiştir.Mahkemenin kararı usul ve hukuka uygun bulunmuştur.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2025/418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142647900)
 
 Davanın her aşamasında davacının iddia ettiği borca müvekkil şirketçe itiraz edilmiştir. İş bu mutabakatta şirket yetkilisi müvekkil tarafından imzalanmamıştır. Kaşede müvekkil şirket kaşesi degildir.Mutabakat metnini iddia eden taraf ise davacı taraftır. Alacağını ispat için dayandığı bu belge müvekkil hiç imzalamadığından müvekkilin eline hiç geçmemiştir.İddiasını ispat külfeti ise Davacı taraftadır.Davacı taraf başından beri inkar ettiğimiz, kabul etmediğimiz bu belgenin aslının bizde oldugunu beyan etmesi kabul edilemez. 5.İtirazın iptali davalarında borçlu borcun olmadığını iddia ettiğine göre yokun ispatı mümkün olmadığından, kural olarak ispat yükü alacaklıya aittir. zira hukuki ilişkin varlığını ispat yükü alacaklıda olduğundan alacaklı hukuki ilişkinin yani borcun varlığını kanıtlamak durumundadır.Aynı husus menfi tespit ve istirdat davalarında da geçerlidir. Menfi tespit davasında ispat yükü kural olarak davalıya (alacaklıya) düşer. Borçlu ödeme emrine itiraz ederek borçlu olmadığını bildirdiği halde, icra takibi ilamsız icra usulüne göre (şu veya bu şekilde) kesinleşmiş ise, borçlu davacı açacağı menfi tespit davasında borçlu olmadığını ispat ile yükümlü değildir.
 Bu halde, alacaklı olduğunu alacaklının (davalının) ispat etmesi gerekir . Nitekim bu davada davacı borcun olmadığını iddia ettiğine göre yokun ispatı mümkün olmadığından kural olarak ispat yükü alacaklıya aittir. Zira hukuki ilişkin varlığını ispat yükü davalı alacaklıda olduğundan alacaklı hukuki ilişkinin yani borcun varlığını kanıtlamak durumundadır.6.Doktrinde hakim olan görüşe göre de temel borç ilişkisi faturayı veren kişi tarafından kanıtlanmalıdır.Fatura sözleşmenin ifa safhası ile ilgili olup mutlaka bir sözleşmeye dayanmalıdır.
@@ -41,6 +45,8 @@ Sadece faturanın tebliğ edilmesi ve tebliğden itibaren sekiz gün içinde iti
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131521600)
 
 Davacı vekili: Taraflar arasında 19/08/2013 günlü ... Regülatörleri ve HES’ler Kati ve Uygulama Proje Yapımı Sözleşmesinin imzalandığını, sözleşme bedeli olarak 250.000,00 USD + KDV olup buna göre KDV dahil toplam bedelin 295.000,00 USD olarak belirlendiğini, davalı şirket tarafından 256.000,00 USD ödeme yapıldığını, bakiye 39.000,00 USD bedel ödenmediğinden Ankara 9. Noterliği'nin 02/11/2018 gün ve 19512 yevmiye nolu ihtarnamenin gönderilerek ödeme yapılmasının istenildiğini, ancak ödeme yapılmadığından alacağın tahsili için Ankara 2.
 
@@ -59,6 +65,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğin
 
 ## İstanbul BAM 43. HD 2025/263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131695800)
+
 …
 
 : Dava; genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibine borçlunun itirazının iptali davasıdır. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, davalı vekili tarafından yasal süresi içinde yukarıdaki nedenler ile istinaf kanun yoluna başvurulmuştur. İstinafa gelen uyuşmazlık temelde; davalının genel kredi sözleşmesinde imzasının bulunup bulunmadığı, sözleşmeye dayalı olarak verildiği iddia edilen kredi kartından dolayı borcunun bulunup bulunmadığı noktasındadır. Davacı tarafça İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile "busines kart kredi sözleşmesinden kaynaklanan banka alacağı" borcun sebebi gösterilerek ferileri ile birlikte 14.170,58 TL alacağın tahsilinin talebi ile ilamsız icra takibi başlatıldığı, borçlu tarafından karttan haberdar olmadığı, kartın tarafına teslim edilmediği, bankaya ait imzaladığı hiçbir sözleşme bulunmadığı gerekçeleriyle borca itiraz edildiği, takibin durduğu ve eldeki itirazın iptali davasının açıldığı görülmektedir. Davalı taraf dava dilekçesine cevap vermemiş olmakla 6100 Sayılı HMK 128.
@@ -73,6 +81,8 @@ Eldeki itirazın iptali davasında ispat yükümlülüğü HMK'nın 190.maddesin
 
 ## İstanbul BAM 14. HD 2025/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120586500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı taraf davalı ile arasındaki ticari ilişki kapsamında bakiye fatura alacağın talep edildiği; bu itibarla ispat yükünün davacı tarafta olduğu; dosya kapsamında alınan her iki bilirkişi raporunda da davacı tarafın kendi defterlerinde davalının yaptığı ödemelerin iki kalemde toplam 639.895,14-TL olarak (30.06.2020 tarihinde 332.239,21 TL tutarındaki çek ile 30.09.2020 tarihinde 307.655,93 TL tutarında tahsil açıklaması ile toplamda 639.895,14 TL tutarında) kaydettiğinin sabit olduğu; her ne kadar davacı taraf davalıdan bakiye 65.953,87-TL alacak talebinde bulunmakta ise de kendi defterlerine göre davacının davalıdan bakiye alacağının 2.386,28.-TL olduğu; aksinin davacı tarafça ispat edilememesi nedeni ile davacının davalıdan 2.386,28.-TL talep edebileceği; davacının fazlaya ilişkin talebinin yerinde olmadığı" gerekçesiyle davanın 2.386,28 TL üzerinden kısmen kabulüne, davacının fazlaya ilişkin talebinin reddine, hükmedilen asıl alacak miktarı üzerinden davacı lehine icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
 
 …
@@ -83,6 +93,8 @@ Kaldı ki davacı ticari defter ve kayıtlarında yer alan ödemelerin davalın�
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurularının esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125900900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya kapsamı bir arada değerlendirildiğinde; dava konusu alacağın taraflar arasında var olduğu iddia edilen taşımacılık sözleşmesinden kaynaklandığı, davacının usulüne uygun tutulmuş ticari defter ve kayıtlarının incelenmesinde davacı tarafın takip tarihi itibariyle davalıdan 83.897,60 TL alacaklı göründüğü, alacağın dayanağının 160.000,00 TL bedelli çeke ilişkin fazladan yapılan ödeme iddiasına ilişkin olduğu, davacı taraf her ne kadar 160.000 TL bedelli çekin 76.102,40 TL'lik kısmının davalının cari hesabına mahsuben ödenip, fazladan ödenen 83.897,60 TL'lik kısmın ise taraflarına iade edileceği hususunda davalı taraf ile anlaştıklarını iddia etmişse de fazladan ödendiği iddia edilen kısmi çek bedelinin miktarı dikkate alındığında davacının iş bu iddiasını ispata yarar yazılı herhangi bir delili dosyaya ibraz edemediği, yemin delili hatırlatılmasına rağmen iş bu delile dayanmaktan vazgeçtiğini duruşmada alınan imzalı beyanları ile açıkça belirtmiş olduğu anlaşılmakla davanın reddine," karar verilmiştir.
 
@@ -97,6 +109,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 44. HD 2025/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117280700)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın KABULÜ ile; Davalının İstanbul Anadolu ...İcra Müdürlüğünün ... esas sayılı icra dosyasına yaptığı itirazın iptali ile takibin 32.500,00- TL asıl alacak üzerinden ve takipte belirtilen faiz türünden aynen devamına, Asıl alacak tutarının %20 oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine," karar verilmiştir.
 
 …
@@ -109,6 +123,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 13. HD 2025/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118142400)
+
 1409/2 uyarınca, rizikonun teminat dışı kaldığı hususunun ispat yükünün davalı sigorta şirketine ait olduğu ve kesin/inandırıcı delillerle ispat edilemediği, davacı tarafından ihracı yapılan ürünlerin bedellerinin öngörülen vade içinde davacıya ödendiği yönünde somut bir delil bulunmadığı, alıcının bizzat beyanıyla ürün bedellerini ödemediğini ikrar ettiği, taraflar arasındaki sözleşme hükümleri gereğince davalının davacıya 49.473,00 USD anapara borcunun bulunduğu, davalı sigorta şirketinin "zararın kesinleştiği" 27.06.2020 tarihi itibariyle temerrüde düştüğü rapor edilmiştir.Davacı vekili, 2.bilirkişi heyet raporu doğrultusunda 05.09.2023 tarihli ıslah dilekçesi ile itirazın iptali olarak açtıkları davayı tam ıslah ederek 49.473,00 ABD Dolarının ödeme günündeki TL karşılığı tutarındaki sigorta tazminatı alacağının,27.06.2020 temerrüt tarihinden itibaren Devlet Bankalarının USD ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı üzerinden hesaplanacak faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.Yapılan ıslaha bağlı olarak 06.02.2024 tarihli celsede, 6545 sayılı yasanın 45.maddesi ile değişik 5235 sayılı yasanın 5.maddesi gereğince
 davanın, değere bağlı olarak Mahkeme heyetine tevdiine karar verilmiştir.Mahkememizce aldırılan 2.bilirkişi heyet raporunun bu yönleriyle hükme esas alınmaya uygun, gerekçeli ve denetlenebilir bulunduğu, yapılan taşımacılığa bağlı olarak, TTK m. 1409/2 uyarınca, rizikonun teminat dışı kaldığı hususunun ispat yükünün davalı sigorta şirketine ait olduğu ve bu hususun davalı tarafça ispat edilemediği, davacı tarafından ihracı yapılan ürünlerin bedellerinin öngörülen vade içinde davacıya ödendiği yönünde somut bir delil bulunmadığı, taraflar arasındaki sözleşme hükümleri gereğince davacının 49.473,00 USD davalıdan alacaklı olduğu, davalı sigorta şirketinin zararın kesinleştiği 27.06.2020 tarihi itibariyle temerrüde düştüğü kanaatine varılarak, yine dosyaya ibraz edilen ve istinaf incelemesinden geçerek kesinleşen, Mahkememiz dosyası ile benzer mahiyette olan İstanbul Anadolu 10.
 
@@ -118,6 +134,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 610
 
 ## İstanbul BAM 3. HD 2025/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107648600)
+
 İnşaat Sanayi ve Ticaret Anonim Şirketi'ne ait servise bırakıldığını ve aracın tamir işleminin eksiksiz şekilde tamam- landığını, müvekkilinin vermiş olduğu hizmete dair 152.387,53 TL tutarında fatura düzenlediğini, bu faturanın ... Sigorta'ya iletildiğini ve ... Sigorta tarafından uygun bulunduğunu, ancak sigorta şirketi tarafından "Kullanım Şekli Klozu" gerekçe gösterilerek %80 oranında muafiyet uygu- landığını, bakiyesinin eksiksiz şekilde ödendiğini, huzurdaki davanın %80'lik muafiyet uygulanan kısım için ikame edildiğini, müvekkilinin davalını aracına tamir hizmeti sunduğunun dosya kapsamı ile ispatlandığını, ihtiyati haciz yönünden "yaklaşık ispat "ın sağlandığını ve diğer koşulların oluştu- ğunu beyanla beyanla kararın kaldırılmasını istemiştir. İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre;Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir, Davacı taraf dava konusu alacağı teminen ihtiyati haciz talep etmiş, mahkemece bu talep reddedilmiştir. Davacı vekili ihtiyati haczin reddine dair ara kararı istinafa getirmiş olmakla uyuşmazlık ihtiyati haciz koşullarının oluşup oluşmadığı hususunda toplanmaktadır.
 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 257/1. Maddesine göre, rehinle temin edil- memiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahkemenin ''alacağın varlığı hakkında kanaat edinmiş olması'' yeterlidir. Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşıl- ması gereken alacağın usul hukuku kurallarına göre kesin veya tam olarak ispat edilmesi değildir. Diğer hukuki himaye tedbirlerinde olduğu gibi ihtiyati hacizde de amaç davaya ilişkin yargılamadan farklı olarak, maddi hukuka dayanan hak bakımından nihai bir karar verip, uyuşmazlığı esastan sona erdirmek değildir.
 
@@ -125,6 +143,8 @@ Yani ihtiyati haciz kararı verilebilmesi için ispat gerekmez, yaklaşık ispat
 Bu açıklamalar ışığında somut olay ele alındığında; davalının kasko sigortalı aracının maddi hasarlı kazaya karışmasını müteakıben davacının servisinde tamir edildiği, davacının tamir bedeline ilişkin fatura düzenleyerek dava dışı sigorta şirketine sunduğu, sigorta şirketince yapılan değerlendirme sonucu poliçede yer alan "kullanım klozu" gerekçe gösterilerek muafiyet ve % 80 indirim uygulanarak kısmi ödeme yapıldığı, ödenmeyen bakiye kısmın davalıdan talep edildiği, ödeme yapılmaması nedeniyle davacı tarafça davalı aleyhine İstanbul ... İcra Müdürlüğü’nün ... E. sayılı dosyası üzerinden icra takibine girişildiği, davalının başkaca bir gerekçe göstermeksizin "Tarafıma gönderilen ödeme emrine,borca,faize ve tüm fer'ilerine itiraz ediyorum " şeklinde beyanda bulunduğu, İcra Müdürlüğü'nce takibin durdurulmasına karar verildiğinden itirazın iptali talebiyle eldeki davanın açıldığı anlaşılmaktadır.
 
 ## İstanbul BAM 19. HD 2025/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109330200)
 
 Bu durumda senedin hizmet nedeniyle verildiğini beyan eden, senet üzerindeki ihdas nedeninin talil eden davalı tarafın ispat yükünü üzerine aldığı, davalı tarafça senedin nakden değil, hizmet karşılığı verildiğinin ispatlanması gerektiği, dosya kapsamı itibariyle bono ile yapılan 20.000,00 TL’lik ödemenin sözleşme uyarınca yapıldığının ispatlanamaması nedeniyle kabul edilen alacaktan mahsup yapılmamış, 33.210,00 TL asıl alacak yönünden davanın kabulüne, davalının takip tarihinden önce temerrüde düşürülmemiş olması nedeniyle işlemiş faiz yönünden talebin reddine, dava İİK.nun 67. maddesi uyarınca açılan itirazın iptali davası olup, hüküm altına alınan alacak bilinebilir, bir başka deyişle likit olduğundan hükmedilen miktarın % 20'si oranında İİK.nun 67. maddesi uyarınca davacı yararına tazminata hükmedilmesine..."gerekçesiyle davanın kısmen kabulüne karar verildiği görülmüştür.Davalının istinaf sebeplerinin incelenmesinde, taraflar arasında 26/04/2014 tarihli “Hukuki Danışmanlık ve Ücret Sözleşmesi” imzalandığı, sözleşme ile hukuki danışmanlık ücretinin aylık 3.000TL + KDV olarak belirlendiği, davacı, sözleşme gereğince davalıların danışmanlık ücretinin tamamını ödemediklerini,
 davalılar ise davacının hukuki danışmanlık hizmeti vermediğini, bono ile ücret ödemesi yaptıklarını savunmaktadır.HUMK'nın 275. ve devamı maddelerinde; “bilirkişilik" müessesesi düzenlenmiş olup, anılan maddede mahkemenin çözümü özel veya teknik bir bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına karar vereceği düzenlendikten sonra 286.maddede de bilirkişinin oy ve görüşünün hâkimi bağlamayacağı düzenlenmiş ise de işin çözümünde teknik bilgi ve birikimin gerekliliğine inanılarak bilirkişi incelemesi yaptırıldığına göre verilen raporlar çelişkili ise mahkeme HUMK'nun 283.maddesi hükmüne dayalı olarak, bilirkişiden açıklama ya da ek rapor isteyebileceği gibi 284.maddesi hükmüne dayalı olarak yeni bir bilirkişi heyeti oluşturularak yeni bir rapor alabilir.HMK'nın 266.maddesi hükmüne göre, çözümü özel veya teknik bir bilgiyi gerektiren konularda bilirkişi oy ve görüşünün alınması zorunludur.

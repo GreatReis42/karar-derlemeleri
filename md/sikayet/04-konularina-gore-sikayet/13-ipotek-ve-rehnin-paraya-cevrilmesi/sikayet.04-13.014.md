@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2007/11760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74004300)
+
 Takip alacaklısı olan A. D.. takip konusu ipoteğin kredi sözleşmesi kefili olup, bu ipoteği İş Bankası’ndan kefili olduğu kredi sözleşmesine konu borcun 63.798,38 YTL’sini ödemek suretiyle noterde düzenlenen 21.12.2005 tarihli temlik sözleşmesi ile devraldığı anlaşılmıştır. İş Bankası kredi alacağına ilişkin olarak kredi borçlularına ve ipotek verene (dolayısı ile A. D..’ye de) 23.11.2005 tarihinde hesap kat ihtarı göndermiş ve hesabın 61.665,12 YTL olduğu ve ödenmesi istendiği belirtilmiştir. Görüldüğü gibi takip alacaklısı ihtardan sonra kendisinin de müteselsilen sorumlu olduğu borca ilişkin ödeme yaparak ipoteği temliken almıştır. İpotek, alacaklının alacağını, bir taşınmazın değeri ve değer parçası ile teminat altına alır. Yalnızca bir kişisel alacağı teminat altına aldığından teminat altına aldığı alacağa bağlı bir haktır. Alacak miktarı azılırsa ipotekli taşınmazın sorumluluğu da azalır. Alacak mevcut değilse tescil edilmiş ipotek alacaklıya herhangi bir güvence sağlamaz. Dolayısı ile rehinli alacaklının rehin hakkını kullanabilmesi için kişisel alacağını ispat etmesi gerekir. Somut olayımızda takip alacaklısı A.
 D.. müteselsil kefili olduğu borcu ödeyerek yani bu borcu ifa ederek borcun teminatı olan ipotek hakkını temlik almıştır. Bu ödediği borç da kendisinin de müteselsil sorumluluğu vardır. Bu sorumluluk miktarı saptanmadan temlik aldığı alacağın tamamı üzerinden takip yapması mümkün değildir. Zira, bu durumda takip alacaklısı sorumlu olduğu müteselsil borçlu konumundan alacaklı konuma geçmiş olmaktadır ve böylece kendisinin sorumlu olduğu borçtan kurtulmuş olmaktadır ki bu yasal olarak mümkün değildir. Alacaklının müteselsil borçlu sıfatı ile sorumlu olduğu miktarın saptanması yargılamayı gerektirir. Bu yargılama dar yetkili icra mahkemesinde yapılamaz. Mahkemece işin halli yargılamayı gerektirdiğinden şikayetin kabulü ile takibin iptaline karar vermek gerekirken aksine düşünce ile şikayetin reddi isabetsizdir.
 
@@ -29,11 +31,15 @@ SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararı
 
 ## Yargıtay 12. HD 2007/3313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73061600)
+
 Öncelikle belirtelim ki; borçlunun devam arz etmeyen her sene mutad olarak tarla icarından geliri olduğunun kabulü kendi taşınmazı ile ilgili haczedilmezlik şikayetini ileri sürmesine engel değildir. Zira 1934 doğumlu olan borçlunun kendi tarlası dışında icarla geçimini sürekli olarak temin edebileceğinin kabulü yerinde olmadığı gibi; haczedilmezlik şikayetinin konusunu teşkil eden borçlu adına kayıtlı taşınmazlardan yıllık 1608,00 YTL. ile (2) kişilik bir ailenin zaruri ihtiyaçlarını dahi karşılaması mümkün değildir. Öte yandan, taşınmazların ...Bankasına ipotekli olduğu bu ipoteğin zirai kredi almak için kurulan zorunlu ipoteklerden olup olmadığı da yöntemince araştırılmaksızın yazılı şekilde şikayetin reddi doğru olmadığından mahkeme kararının açıklanan nedenlerle bozulması gerekirken maddi yanılgı sonucu onandığı anlaşılmakla borçlu vekilinin karar düzeltme işteminin kabulü gerekmiştir.
 
 SONUÇ : Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemizin 02.10.2006 Tarih, 2006/15212-17949 Sayılı onama karının kaldırılmasına …
 
 ## Yargıtay 12. HD 2007/1791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73477300)
 
 İİK.nun 82/7 ve 12.maddelerinde geçim ve meskeniyet şikayetinin hangi hallerde ileri sürülebileceği açıklanmıştır. Bir kimsenin mesken edinmek üzere aldığı borç para bu amaçtan, zirai kredi karşılığı aldığı borç para ise zirai işletmesinin gelişmesini sağlamaktan, ayrıca esnaf kredi için aldığı borç para da geçimini sağlamaktan kaynaklandığından bu borçlara ilişkin kurulan ipotekler zorunlu ipotek kapsamında olduğundan haczedilmezlik şikayetinin ileri sürülmesine engel teşkil etmez ise de, bunların dışında zorunlu olmayan ipoteklerin varlığı halinde meskeniyet şikayeti dinlenemez. Somut olayda haczedilmezliğe konu taşınmaz üzerinde ...Bankası lehine ipotek bulunduğu görüldüğünden, mahkemece bu ipoteğin niteliği araştırılarak açıklanan koşullar doğrultusunda meskeniyet şikayetinin değerlendirilmesi gerekirken, anılan husus gözetilmeksizin karar verilmesi isabetsizdir.
 
@@ -81,6 +87,8 @@ Ankara 7. Asliye Ticaret Mahkemesi'nin 16/03/2026 tarih2025/1031 Esas 2026/198 K
 
 ## Ankara BAM 21. HD 2026/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041100)
+
 Davalı cevap dilekçesinde özetle; banka ile davacı şirket arasında kredi sözleşmeler akdedildiği, kredilerin teminatı olarak bir kısım taşınmazların ipotek edildiğini, kredilerin vadelerinde ödenmemesi üzerine hesabın kat edilerek Beyoğlu 48. Noterliği 26/04/2019 tarih ve 60537 yevmiye nolu ihtarnamesinin gönderildiğini, ihtarnameye rağmen kredi borcunun ödenmediğini, ilamsız takip yapılması sonucu şirket yetkilisi ve aynı zamanda kefili ...'in dosyaya icra taahhüdünde bulunduğunu, taahhüde rağmen ödeme yapılmayınca ipoteğin paraya çevrilmesi yolu ile Ankara Gayrimenkul Satış İcra Dairesi 2020/637 Esas sayılı dosyası ile takibe başlandığını, Ankara 5.
 
 …
@@ -111,6 +119,8 @@ Ankara 2.Asliye Ticaret Mahkemesi'nin 16/11/2022 tarih ve 2021/450 Esas 2022/767
 
 ## Ankara BAM 21. HD 2026/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199617200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... A.Ş.'nin davalı borçlulardan olan 445.621,00 TL alacağını takibe dayanak Beyoğlu 48. Noterliğinin 117762 yevmiye numaralı temlik sözleşmesiyle temlik aldığını, temlik sözleşmesi gereğimce önce ipoteğin para çevrilmesi için takip başlatıldığını, Ankara 4.
 
 …
@@ -131,6 +141,8 @@ Parsel, 3.kat, 9 nolu bağımsız bölüm olduğu, ipotek bedelinin 1.dereceden 
 
 ## İstanbul BAM 12. HD 2025/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171272800)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takipleri nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -148,6 +160,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 9. Asliye T
 
 ## İstanbul BAM 12. HD 2025/260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119247100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalılar ..., ... ve ... hakkında açılan davanın şirket yöneticilerinin sorumluluğuna ilişkin olması ve İİK 194. maddesi kapsamında iflas eden bu davalıların iflas kararlarının kesinleşmesi ve 2. alacaklılar toplantısının yapılması bekleneceğinden, işbu davadan tefriki ile ayrı bir esasa kaydedilmesine karar verildiği, davacının ... hakkında tazminat davası bakımından temsilcide yanılma sebebiyle taraf değişikliği talebi uygun görülerek HMK'nın 124. maddesi uyarınca ...'nın davada taraf olmaktan çıkarılarak davanın ...'na yöneltilmesine karar verildiği ve dava dilekçesi ile duruşma günün ...'na tebliğ edildiği, İstanbul 23.
 
 …
@@ -161,12 +175,16 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2025/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125795500)
+
 Mahkemenin gerekçesinde davacının istinaf sebebini de karşılar şekilde açıkladığı üzere, genel kurul toplantısında alınan kararın, davalı şirketin taşınmazının satışına ilişkin olmadığı, davalı şirket taşınmazı üzerinde ipotek bulunduğu, taşınmazın ipotek takibi neticesinde zaten ihale edilmiş olduğu, bu ihalenin feshi için şikayet yoluna başvurulduğu, davanın derdest olduğu, genel kurulda gündemin üç nolu maddesi ile alınan kararların anılan ipoteğin teminat altına aldığı alacağın, davacı şirket lehine koşulların oluşması kaydıyla tamemen tasfiye edilmesi için kredi alacaklısı ile görüşme yapılması, buna göre davalı şirket lehine koşulların sağlanması ve ihalenin feshi davası henüz derdest iken tüm kredi borcunun silinmesi kaydıyla, ihalenin feshi davasından feragat edilmesi ve bunu genel kurulda kabul edilmesi halinde şirket yönetim kuruluna bu görüşmeleri yapmak üzere yetki verilmesi konusunda olduğu, dolayısıyla toplantı ve karar nisabının, esas sözleşmenin on altıncı maddesine değil, TTK'nun 418 maddesindeki toplantı ve karar nisabına tabi olduğu, kararın olağan toplantı ve karar nisabına uygun şekilde alındığı, yokluk, butlan veya iptal edilebilirlik koşullarının oluşmadığı,
 az yukarda iki nolu genel kurul kararına ilişkin açıklamalarda değinildiği üzere, davacının dava dilekçesinde, hisse devrinin geçersiz olduğu iddiası ile pay sahipliğine itiraz ettiği dava dışı Keleşoğlu İnşaat firmasının, şirket pay defterinde ve sicil kayılarında pay sahibi olarak göründüğü, bu firmaya yapılan hisse devrinin geçersiz olup olmadığı eldeki davanın konusunu oluşturmadığı gibi, bu hissedarın oyu yok sayılsa, yahut olumsuz olarak kabul edilse dahi toplantı ve karar nisabının oluştuğu, davacının akdi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır. Sonuç itibariyle; ilk derece mahkemesi hüküm ve gerekçesinde usul ve yasaya aykırı bir yön bulunmadığı gibi, kamu düzenine aykırılık da tespit edilmediğinden, davacı yanın istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090713800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/08/2024 (Ara Karar Tarihi) tarih 2016/799 Esas (Derdest Dava Dosyası) sayılı kararında; "Menfi tespit davasına konu alacak nedeniyle ... sayılı ipoteğin paraya çevrilmesi suretiyle yapılan takibin, İstanbul 18. İcra Hukuk Mahkemesinin 2022/818 esas 2023/555 karar sayılı kararı ile davacı borçlu yönünden iptaline karar verildiği, davalının istinaf talebinin İst.
 

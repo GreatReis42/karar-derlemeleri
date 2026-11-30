@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/1081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157325000)
+
 Dava, limited şirket yöneticilerinin sorumluluğundan kaynaklanan şirket zararının tahsili ile şirkete ödenmesi istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle, davanın reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; ilk derece mahkemes
 
 ## Denizli BAM 4. HD 2025/1048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160018400)
+
 Davalı ,,,,,, Şirketi vekili cevap dilekçesinde özetle; ZMSS poliçesinden doğan uyuşmazlıklarda belirsiz alacak olarak talep edilemeyeceğini, 2918 Sayılı Karayolları Trafik Kanunu’nun 97.
 
 …
@@ -50,6 +54,8 @@ Adli Tıp Kurumu Trafik İhtisas Dairesi’nden alınan rapor ile giderilmiş ol
 başvurusunun HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İzmir BAM 20. HD 2025/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164477900)
 
 Davalı ... vekili cevap dilekçesinde özetle; müvekkili ...'ın, olay günü yönetimindeki ..... plakalı aracıyla Yeşildere caddesi üzerinden Hilal köprü istikametine seyir halinde olduğu esnada, trafiğe kapalı durumda olan toprak yoldan çıkan ... yönetimindeki ..... plakalı motosiklete çarptığını, trafik kaza tespit tutanağında müvekkilinin seyrettiği Yeşildere caddesi Hilal köprü istikameti 3 şeritli olduğunu, kaza tarihinde yol yapım çalışması nedeniyle 1 şeridin kapatılarak 2 şerit halinde trafik akımının çalıştığını, müvekkili ... yönetimindeki aracın orta şeritten yani ilgili tarihte yolun kullanılabilen en sağ şeridinden dönüş yaparken hızını azaltıp dönüş sinyali verdiğini, davacı taraf ise kapalı şeritten seyrettiği gibi yolun durumunu da kontrol etmeksizin belirli takip mesafesi gözetmeksizin kontrol edemeyeceği bir hızla müvekkilinin bulunduğu şeride girerek, müvekkili aracının sağ arka kısmına çarptığını, davacı tarafın hızlı olduğunu, bu nedenlerle müvekkiline trafik kaza tespit tutanağında 2918 sayılı yasanın 53/1-A maddesinden atfedilen kusurun gerçekleşmemiş olduğunu, ayrıca davacının motosikletli kurye işi yapması için gerek şahsi, gerekse bağlı bulunduğu işverenin
 gerekli teknik ve mesleki yeterliliğe sahip olup olmadığının da araştırılmasının gerektiğini, olayın yaşandığı tarihte Yeşildere caddesindeki şerit sayısı yol yapım çalışması nedeniyle 3 şeritli yolun, şerit sayısı 2 iken bilirkişinin inceleme yaptığı tarihte şerit sayısı 3'e çıktığını, bu nedenle bilirkişi raporunda müvekkilinin hatalı olarak asli kusurlu gösterildiğini, davacı tarafın maddi tazminat talebinin içeriği belirsiz olduğu gibi iddiaları da gerçeğe aykırı olduğunu, manevi zarar istemi yersiz, miktarı ise fahiş olduğunu belirterek haksız yere açılmış olan davanın reddine karar verilmesini arz ve talep etmiştir.
@@ -69,13 +75,17 @@ Davacı vekili ile davalı ... vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 
 
 ## İstanbul BAM 9. HD 2025/562 K.
 
-TBK'da manevi tazminata ilişkin hükümler uygulanacaktır. TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir." Dosyada bulunan maluliyet raporuna göre karşı davacı Sadettin Tunç'un kaza nedeniyle basit tıbbi müdahale ile giderilemeyecek şekilde bedensel zarara uğradığı anlaşıldığından TBK'nın 56/1.maddesi gereğince lehine manevi tazminat talep edebileceğinden aksi yöndeki karşı davalı istinaf talebi yerinde görülmemiştir. TBK'nın "manevi tazminat" başlıklı 56/2.maddesinde "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir.” şeklinde düzenleme yer almaktadır.Bu yasal hüküm gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137780900)
+
+TBK'da manevi tazminata ilişkin hükümler uygulanacaktır. TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir." Dosyada bulunan maluliyet raporuna göre karşı davacı ...'un kaza nedeniyle basit tıbbi müdahale ile giderilemeyecek şekilde bedensel zarara uğradığı anlaşıldığından TBK'nın 56/1.maddesi gereğince lehine manevi tazminat talep edebileceğinden aksi yöndeki karşı davalı istinaf talebi yerinde görülmemiştir. TBK'nın "manevi tazminat" başlıklı 56/2.maddesinde "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir.” şeklinde düzenleme yer almaktadır.Bu yasal hüküm gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.
 TBK’nın 56/2. maddesi ve 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararında benimsenen manevi tazminatın belirlenmesine ilişkin ilkeler nazara alınarak tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, davalıların sorumluluğunun niteliği ve özellikle caydırıcı bir etki doğuracak düzeyde ve meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla olay tarihindeki paranın alım gücüne uygun düşen tutarda tazminata hükmedilmesi gerekecektir. Manevi tazminatın belirlenmesinde kriterlerden biri de tarafların kazanın meydana gelmesinde kusur oranlarıdır. Daire kararının kapsam ve şekline göre kusur oranları konusunda bilirkişi raporları arasında çelişki bulunduğu ve çelişkinin giderilmesi için rapor alınması gerektiğinden kusur durumu netleşmeden manevi tazminatın belirlenmesi eksik incelemeye dayalı olduğundan manevi tazminatın miktarına ilişkin istinaf itirazları da yerinde görülmüştür.
 Açıklanan nedenlerle, davacı - karşı davalılar ..., ..., ... vekili ile davalı - karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a/6. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılmasına, dosyanın yukarıda belirtilen şekilde işlem yapılmak üzere mahkemesine gönderilmesine karar verilmiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı - karşı davalılar ..., ..., ... vekili ile davalı- karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Samsun BAM 3. HD 2025/131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125199300)
 
 Davalı ... vekilinin cevap dilekçesinde özetle: .... isimli hastanın mirasçıları tarafından manevi tazminat talebiyle açılan Samsun 2. Asliye Hukuk Mahkemesi'nin ....
 
@@ -90,6 +100,8 @@ Karar sayılı kararı ile kesinleştiği, aynı olaya ilişkin olarak farklı t
 
 ## Konya BAM 3. HD 2025/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118023200)
+
 Davacı vekilinin sunmuş olduğu dava dilekçesinde özetle; ......... idaresinde bulunan ......... plaka sayılı aracı ile ......... caddesini takiben .........
 
 …
@@ -101,6 +113,8 @@ Davalı .........
 Bu nedenle, maluliyet raporları arasında misli fark bulunmuş olması hususları birlikte nazara alınarak anlatılan sebeplerle, yine Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği"ne uygun olarak, davacı .........'un yaralanmasına neden olan davaya konu kazaya bağlı yaralanması nedeniyle oluşan maluliyetin belirlenerek, raporlar arasındaki çelişkinin, "en son ATK raporundaki heyet dışındaki üyelerden teşekkül edecek Adli Tıp Kurumu Uzmanlar Komisyonu" tarafından giderilmesi gerektiğinden, davacının maluliyete yönelik itirazı yerindedir.
 
 ## Ankara BAM 26. HD 2024/1676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109493600)
 
 Davacılar vekili, 09.06.2018 tarihinde, davalı ... idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın, davacı ...'ın idaresinde bulunan ... plakalı araca çarptığını, davacı sürücü ve araçta yolcu olan diğer davacıların yaralandığını, davacıya ait aracın hasar görmesi nedeniyle araçta değer kaybı meydana geldiğini, davadan önce yapılan başvuru üzerine sigorta şirketi tarafından 1.478,00 TL ödeme yapıldığını, ancak ödemenin yetersiz olduğunu, aracın hasar görmesi nedeniyle perte çıkması gerektiğini ancak yüksek maliyetle onarıldığını, araçta değer kaybı meydana geldiğini, Kayseri C.
 
@@ -120,6 +134,8 @@ Davacılarda meydana gelen yaralanmanın niteliği, kusur durumu, tarafların so
 
 ## İstanbul BAM 45. HD 2024/960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049758900)
+
 Dava, tıbbı kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -137,6 +153,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin isti
 
 ## Kayseri BAM 3. HD 2024/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005751800)
+
 Davalı sürücü ... sevk ve idaresindeki ... plakalı kamyoneti ile gündüz vakti meskun mahalde seyri sırasında yola gereken dikkatini vermemiş, mahal şartlarında yaya geçidine yaklaşırken her an yaya geçidini kullanabilecek yaya olabileceğini düşünerek yayalara ilk geçiş hakkını bırakabileceği şekilde müteyakkız seyretmesi gerekirken bunu yapmamış olup yaya geçidinden ilk geçiş hakkına haiz olarak yolun karşısına geçmek isteyen yayaya çarptığı olayda dikkatsizliği, tedbirsizliği ve kurallara riayetsizliği ile %100(yüzde yüz) oranında kusurludur. Davacı yaya ... , yaya geçidinin bulunduğu mahalden karşıdan karşıya geçişi sırasında gelen aracın çarpmasına maruz kaldığı olayda, ilk geçiş hakkına haiz olup mevcut verilerle oluşa etken kural ihlali görülmediğinden sonuçta atfı kabil kusuru yoktur.
 Adli Tıp Kurumu Ankara Grup Başkanlığı Trafik İhtisas Dairesinin 16/10/2018 tarihli kusur raporunda da aynı yönde açıklamalara yer verildiği ve tüm dosya kapsamı dikkate alınmak suretiyle ilk derece mahkemesince davalı sürücü ... 'ın %100(yüzde yüz) oranında kusurlu kabul edilmesi doğru bulunmuş davalı vekilinin kusur oranı bakımından yaptığı istinaf itirazlarının reddine karar verilmiştir.İlk derece mahkemesince, davacının kaza nedeniyle oluşan geçici ve sürekli maluliyet durumunun ayrıca bakıcı ihtiyacı olup olmadığının tespiti bakımından Erciyes Üniversitesi Adli Tıp Anabilim Dalı Başkanlığından 19/08/2019 tarihli maluliyet raporu, Adli Tıp Kurumu 2. İhtisas Kurulu'ndan 03/03/2021 tarihli maluliyet raporu alınmış bu raporlar arasındaki çelişkinin giderilmesi amacıyla Adli Tıp Kurumu 2. Üst Kurulu'ndan 31/03/2022 tarihli rapor alınmıştır. Adli Tıp Kurumu 2. Üst Kurulu'nun 31/03/2022 tarihli raporunun kaza tarihinde yürürlükte bulunan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri esas alınarak ve ayrıca önceki raporlar arasındaki çelişkiyi giderecek şekilde hazırlandığı tespit edilmiştir.
 
@@ -149,9 +167,13 @@ A.Ş.'nin işleten sıfatıyla bakıcı giderleri ile (13/05/2020 tarihli doktor
 
 ## Ankara BAM 22. HD 2024/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017672300)
+
 Çözümü hukuk bilgisi dışında, özel veya teknik bilgiyi gerektirdiği için bilirkişiye başvurulan hâllerde Mahkeme, bilirkişi raporunda noksan veya müphem gördüğü hususların tamamlanması veya açıklanması için kendiliğinden veya tarafların itirazı üzerine bilirkişiden, yeni sorular düzenlemek suretiyle ek rapor alabileceği gibi gerçeğin ortaya çıkması için önceki bilirkişi veya yeniden seçeceği bilirkişi vasıtasıyla tekrar inceleme de yaptırabilir. Zira bilirkişi raporları arasında çelişki varsa, çelişki giderilmeden karar verilemeyeceği gibi uzman olmayan bilirkişinin düzenlediği rapor esas alınarak da hüküm kurulamaz.
 
 ## İzmir BAM 11. HD 2024/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998704000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsen bilirkişi raporu ve tüm dosya kapsamına göre, kazaya karışan davacıya ait ... plaka sayılı aracın kaza tespit tutanağında 0,56 promil alkollü olduğu belirtilen araç malikinin oğlu ... tarafından kullanıldığı, araç sürücüsünün kazanın oluşumunda birinci derecede etken ve %100 (yüzde yüz) oranında tam kusurlu olduğu, kazanın oluşumunda başkaca etken kusur bulunmadığı, hadise esnasındaki sürücününü tespit edilemediği ve belirli olmadığı, araç sürücüsünün olay yerini terk ettiği, kaza anında kaza yerinde olmayan bir kişinin haricen daha sonra kaza anında olduğunun kaza tespit tutanağı dışında ispatının mümkün olmadığı, belirtilerek; davanın reddine, karar verilmiştir.
 
@@ -164,6 +186,8 @@ Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; İDM tarafından va
 İzmir 6.Asliye Ticaret Mahkemesinin 13.04.2022 tarih 2019/601 E. 2022/339 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2024/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002463500)
 
 Davalı ... vekili, haksız fiilden doğan tazminat alacaklarının 2 yıllık zamanaşımı süresine tabi olduğunu ve davanın zamanaşımı nedeniyle reddine karar verilmesi gerektiğini, kazanın meydana gelmesinde davalının kusurlu olmadığını, kazanın meydana gelmesinde davacının aslı kusurlu olduğunu, kaza tespit tutanağında davacının asli kusurlu olduğunun belirtildiğini ve davalıya kusur izafe edilmediğini, davacının kaza sonucunda yaralanmadığını, davacının zararının olduğunu kabul etmemekle birlikte bir zararı varsa zarara ve zararın artmasına kendisinin sebep olduğunu, emniyet kemeri takmayarak buna neden olduğunu, davacının elem ve ızdırap duymasına neden olacak nitelikte bir yaralanması olmadığını, düzenlenen adli raporda hayati tehlikesinin olmadığı, travmanın basit tıbbi müdahale ile giderilebilecek nitelikte olduğunun belirtildiğini, davacının maddi tazminat taleplerinin hukuki ve gerçekçi dayanağı bulunmadığını, talep edilen tazminat miktarının fahiş olduğunu, manevi tazminatın zenginleşme aracı olmadığını belirterek davanın reddini savunmuştur.
 

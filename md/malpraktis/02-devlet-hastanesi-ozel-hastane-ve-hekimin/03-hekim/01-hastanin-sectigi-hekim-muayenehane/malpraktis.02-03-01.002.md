@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/11321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719596400)
+
 Davacı, bel fıtığı rahatsızlığı nedeniyle 22/10/2015 tarihinde davalı doktor tarafından ameliyata alındığını, kendine gelir gelmez yatağında çırpınmaya başladığını, tomografisinin çekilmesi sonucunda yanlışlıkla ana damarının kesildiğini öğrendiğini, daha sonra Adana Başkent Hastanesi'ne sevk edilerek ameliyata alındığını belirterek fazlaya ilişkin hakları saklı kalarak kalıcı maluliyet kaynaklı maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi nedeniyle bakıcı yardımcı gideri maddi zararının tespit ve tazmininin hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -37,6 +39,8 @@ Hekim ile hasta arasındaki ilişki vekalet sözleşmesi niteliğindedir. Bu do�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/10662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229301800)
 
 Davacı, davalı doktor ... tarafından hemeroid rahatsızlığı nedeniyle muayene edildiğini, kendisine daha önce zaten başka bir hastanede 1. derece hemeroid tanısı konulduğunu ancak tavsiye edilen sağlıklı yaşam metodlarını uyguladığı halde tam olarak iyileşemediğinden davalıya başvurduğunu, ameliyat olmak istemediği halde davalının kendisine ertesi gün iyileşeceği konusunda teminat vermesi ve yoğun ikna çabaları sonucunda ameliyat olmaya karar verdiğini, davalının muayenehanesinde geçirdiği ameliyat sonrasında işine geri döndüğünü ancak karın ağrısı ve kanama şikayetlerinin başgösterdiğini, işyerindeki doktorun kendisine en az 1 hafta istirihat etmesini telkin ettiğini, ancak davalıyı aradığında davalının buna gerek olmadığını söylediğini ve 09.12.2010 tarihinde kanama ve şiddetli ağrı şikayetleri ile acile kaldırıldığını, kan nakli yapılması gerektiğini, 5 gün hastanede yattığını ve sonrasında da 10 gün rapor aldığını, ameliyat öncesinde davalı doktorun tüm bu yaşananlar ile ilgili kendisini bilgilendirmeyip tam tersi ertesi gün işine dönebileceği ve ameliyatın hiç risk barındırmadığı konusunda kendisine garanti verdiğini beyanla 20.000,00 TL manevi tazminatın 06.12.2010 tarihinden
 itibaren işleyecek yasal faizi ile ve davalıya ameliyat için ödediği 450,00 TL ile ihtarname gideri olan 120,00 TL nin de davalıdan yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 4. HD 2016/7628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220282200)
+
 Dava, haksız şikayet nedeniyle manevi tazminat istemine ilişkindir.
 
 …
@@ -72,6 +78,8 @@ SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle davalılar yarar
 
 ## İstanbul BAM 13. HD 2026/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
+
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
 tarafından düzenlenen belgenin sahte olduğunu gösterdiği, Mahkemece, Yargıtay ve BAM kararları dikkate alınmadan karar verildiği ve verilen kararın hatalı olduğuna ilişkindir.
@@ -86,6 +94,8 @@ Hekim hastanın bilgi alma hakkı kapsamında onu aydınlatmalıdır.
 Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187955200)
 
 Davalı vekili cevap dilekçesinde özetle; işbu dosya kapsamında Kadın Doğum Uzmanı Doktor ..., dava konusu olay benzeri riskler bakımından müvekkil şirket tarafından tanzim edilen 07.01.2016 - 07.01.2017 vadeli 105279216 poliçe nolu Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile güvence altına alındığını, davalı hekimin hukuki sorumluluğunun tespiti için Adli Tıp Kurumu 3.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2026/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207843800)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin sahibi olduğu kafenin karton bardak ve ambajlarının yapılması konusunda davacı ile anlaşma yapıldığını, ancak teslim edilen karton bardakların bir kısmında baskı bulunmadığını, bir kısmında baskıların silik olduğunu, bir kısım bardakların ise kullanılamayacak halde delik çıktığını, mallardaki ayıbın giderilmesi halinde ödeme yapılacağı belirtilmesine rağmen davacının ayıbı düzeltmediğini, muhasebe departmanının hatası nedeniyle faturaya 8 günlük yasal süre içinde itiraz edilmediğini, ancak bu hususun faturanın kabulü anlamına gelmeyeceğini savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -60,6 +62,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bend
 
 ## İstanbul BAM 12. HD 2026/566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201111000)
+
 Ödemenin varlığı inkar edilmemekle birlikte tek ortaklı şirketin tek ortağı ve münferit yetkilisinin şahsına yapılan bir ödemenin geçerli bir ödeme olduğunun kabulü gerekir. Öteyandan; aynı şekilde mutabakasızlığa neden olan ödemeden evvel yine davalı şirket yetkilisine yapılan 30.11.2023 tarihli ödeme davalı şirket kayıtlarına alınmıştır. Davalı şirket şirket yetkilisi ile şahsen ayrı bir cari hesap ilişkisi olduğu veya başka bir nedenle ödeme yapıldığı savunulmamıştır. Adı geçen şirket yetkilisi tahsilata yetkili bulunduğundan davalı şirketin ticari defterlerine kayıt edilmemesinin bir hükmü olmayıp, davanın kabulü ile itirazın iptaline karar verilmesi yerindedir. Davalı vekili alacağın likit olmadığını savunmakta ise de şirket yetkilisine yapılan ödemenin şirketin bilgisinde olduğundan likit bulunduğu; 2025 yılı itibariyle asliye ticaret mahkemelerinde maktu vekalet ücreti 45.000-TL olup bu miktardan daha az ancak hükmedilen alacaktan daha fazla vekalet ücretine hükmedilemeyeceğinden davalı vekilinin karara yönelik istinaf nedenleri yerinde görülmemiş istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -67,6 +71,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bend
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2026/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197038200)
 
 İlk Derece Mahkemesi tarafından yapılan yargılama sonunda; .. taraflar arasında imzalanan sözleşmede araçların bakım ve onarımı için sözleşmede taraflarca kararlaştırılmış bir bedel bulunmadığı, davalının araçların bakım ve onarımlarının ihtiyaç duyuldukça davacıya getirildiği, onarım ve bakıma ilişkin bedeller ile ödeme tarihlerinin önceden kesin şekilde bilinmesinin olanaklı olmadığı, sözleşmenin 2.2.maddesinin kayıtsız - şartsız kesin bir vade olarak kabul edilemeyeceği, faturalar üzerine vadeye ilişkin bir kayıt bulunmasının yerleşik içtihatlar uyarınca borçlunun temerrüdü için yeterli olmadığı, hasılı davalının takip öncesinde temerrüte düşmesi ve davacının faturalar için işlemiş faiz alacağı talep edebilmesi için davalıya temerrüte yönelik ihtar çekilmesi gerektiği, somut olayda kesin vade bulunmadığından ve takip öncesinde faturalar yönünden davalıya çekilmiş bir ihtarname de bulunmadığından borçlunun / davalının takip öncesinde temerrüte düşmediği, bu suretle davacının takip öncesi işlemiş faiz alacağının bulunmadığı kabul edilmiş / sonucuna varılmıştır. " gerekçeleriyle davanın reddine karar verilmiştir.
 Karara karşı davacı ve katılma yoluyla davalı tarafça istinaf kanun yoluna başvurulmuştur.Davacı vekil istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; müvekkilinin davalıdan alacaklı olduğu Kocaeli İcra Müdürlüğü'nün ...
@@ -100,6 +106,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 22. HD 2026/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206376800)
+
 Davalı vekili; davacının müvekkili şirket nezdinde doğmuş ve doğacak tüm alacaklarının ve gelirlerinin 2.350.000 Amerikan dolarlık kısmını 26.09.2017 tarihli temlik sözleşmesi ile ... ticari şubesine temlik ettiğini, davacı tarafından temlik edilmiş olan bir alacak sebebiyle müvekkilinden yeniden alacak talebinde bulunmasının iyi niyet ve dürüstlük kurallarına aykırı olduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -120,6 +128,8 @@ Eskişehir 2. İcra Müdürlüğü’nün 2022/108 Esas sayılı dosyasının ya
 
 ## İstanbul BAM 15. HD 2026/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208333700)
+
 Mahkemece, Dairemizin 2018/1224 Esas ve 2020/1450 Karar sayılı kaldırma kararına değinilerek, eser sözleşmesinden kaynaklanan uyuşmazlıklar ve rücu davalarında kusurun eser sözleşmesi hükümlerine göre araştırılıp değerlendirilmesi gerektiği, kaldırma ilamı sonrası hazırlanan her iki rapora göre, eser sözleşmesi kapsamında yapılan iş sırasında davalının işçisinin zarar gördüğü, kazanın şaft boşluğunda gerçekleştiği, montajın yapıldığı cephe hattından uzak mesafede olduğu, yaralanmanın iş bitiminde depo olarak kullanılan şaft üzerinde alet edavat topladığı sırada meydana geldiği, alet çantasının taşınması işinin nakliye ve montaj şantiye içi dikey ve yatay tüm taşımalar iş tanımı içerisinde yer aldığı, bu nedenle teknik açıdan davalının yüklendiği işin kapsamında kaldığı, düşme tehlikesi olan şaft boşluklarına uygun korkuluk yaptırmayan davacının ağır kusurlu olduğu, davalının işçisinin düşerek yaralanması olayında %30 oranında kusurlu olduğu tespitinin yapıldığı, dava konusu icra dosyalarına davacının ve davalının birlikte ödemeler yaptığı belirtilerek, asıl ve birleşen davalara konu icra dosyalarına yapılan kısmi ödemeler %30 kusur oranı üzerinde hesaplandığında asıl ve birleşen
 İstanbul Anadolu 3.Asliye Ticaret Mahkemesi'nin 2016/670 Esas sayılı davasının kısmen kabulüne, birleşen İstanbul Anadolu 2.Asliye Ticaret Mahkemesi'nin 2018/738 Esas sayılı davasının reddine karar verilmiştir.
 
@@ -137,6 +147,8 @@ E. sayılı dosyası ile icra takibinin başlatıldığı ve davalının borca i
 
 ## İstanbul BAM 3. HD 2026/517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200292900)
+
 Davacı vekili dava dilekçesinde özetle; davalının "... ...Caddesi No:.... / İstanbul" adresinde ... seri numaralı sayaç üzerinden sözleşme yapmaksızın kaçak olarak elektrik enerjisi kullanığı tespit edilerek şirket yetkililerince ... tahakkuk numaralı kaçak elektrik tüketim tahakkuku düzenlendiği; davacı şirketçe alacağının tahsili amacıyla .... İcra Müdürlüğü... Esas sayılı takip dosyası nezdinde başlatılan icra takibine kötü niyetli olarak itiraz ettiğini; davalının ....
 
 …
@@ -148,6 +160,8 @@ Yerel Mahkemece 11.03.2022 tarihli komisyon raporu ile yeniden kWh olarak düzel
 Bu nedenle davacı kurumun bu uygulaması Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği hükmünde geçen “tüketimi doğru olarak kaydetmiş olan sayaç değerine göre hesaplama yapılır” hükmüne uygundur." şeklinde belirlme yapılarak, celbi gereken eksik belgeler listelenmiştir. Ek raporda ;" Tutanakta tespit edilen sözleşmesiz kayıtsız sayaç görseline yer verilmiştir. Sayaç üzerindeki işaret, tutanak içeriği ile örtüşmektedir.Mahaldeki kullanıcının tespiti bakımından sunulan belgelerden,dosya kapsamında dava dışı ...adına düzenlenmiş 20.03.2020 başlangıç tarihli kira kontratı bulunmaktadır. Yine ...tarafından davacı kuruma müracaat sonrasında davacı kurumun 20.03.2020 tarihli 63 kw gücün 16 kw değere düşürülmesine ilişkin enerji müsaade belgesine rastlanmıştır.
 
 ## İstanbul BAM 43. HD 2026/509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205135400)
 
 Açık hesap ilişkisinde taraflar tek taraflı ya da karşılıklı olarak alacaklarını hesaba kaydedip belirli hesap dönemlerine bağlı kalmaksızın hesaplaşma yaptıklarından, bu ilişkiye TTK’daki cari hesaba ilişkin hükümleri uygulanmayacaktır.Somut olayda davacı, davalı ile girmiş olduğu ticari ilişkide davalıya vermiş olduğu hizmetin, cari hesap ilişkisi ile sabit olduğunu, davalının borcu olmadığına dair itirazının haksız olduğunu ve davalıdan alacaklı olduğunu iddia etmiş; davalı ise davacının sözleşme kapsamında henüz muaccel hale gelmiş alacağının bulunmadığını, taraflar arasında ticari ilişkiye dayalı bir sözleşme imzalandığını fakat davacının bu sözleşmeye istinaden ticari ilişki gereği yerine getirmesi gereken edimleri yerine getirmediğini beyan ederek davanın reddini savunmuştur.Davacı tarafça davalı hakkında İstanbul Anadolu 13. icra Müdürlüğü ... sayılı takip dosyasında ''bakiye cari hesap alacağı '' sebebine dayalı olarak 50.404 TL asıl alacak, 19.863,38 TL işlemiş faiz olmak üzere toplam 70.267,38 TL'nin tahsili istemiyle 07.04.2021 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi
 uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Ticarî defterlerin ibrazı ve delil niteliği, HMK’nın 222. maddesinde düzenlenmiş olup maddenin 1. fıkrasında mahkemenin, ticarî davalarda tarafların ticarî defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebileceği ve aynı maddenin 2. fıkrasında ise ticarî defterlerin, ticarî davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması gerektiği düzenlenmiştir.
@@ -161,6 +175,8 @@ Bu durumda mahkemece asıl alacak yönünden davalının icra takibine itirazın
 Davacı ve davalı vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2026/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206832100)
 
 Davalı vekili özetle; müvekkilinin davacıya karşı herhangi bir borcu bulunmadığını, icra takibinin haksız olduğunu, taraflar arasında cari hesap ilişki bulunduğunu, davacı nezdinde gerçekleştirilen tamirat-onarım işleminin cari hesaba kaydedildiğini, borç ve alacak miktarları karşılaştırıldığında müvekkilin davacıya herhangi bir borcu bulunmadığını ve hatta alacaklı olduğununu görüleceğini, cari hesap ve defterlerinin incelenmesi anlaşılabileceğini, davacı tarafın, müvekkili ile olan cari hesap ilişkilerini göz ardı ederek haksız icra takibinde bulunduğunu, müvekkilinin herhangi bir borcu bulunmadığını, menfaat elde etme güdüsü ile haksız ve kötü niyetli dava yoluna gidildiğini, müvekkiline ait ticari defter, cari hesap kayıtlarının incelenmesi ile haklılığın ortaya çıkacağını, savunarak davanın reddine ve kötü niyet tazminatına tazminatına karar verilmesini talep etmiştir.
 
@@ -176,6 +192,8 @@ Davacının ... plaka sayılı kazaya uğrayan aracı tamir ettiğini, iş bedel
 Davalı vekilinin istinaf başvurusunun HMK.'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Adana BAM 14. HD 2026/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196624300)
 
 Davacı vekili dilekçesinde özetle; davalı ile müvekkili şirket arasında ... plakalı aracın ZMMS poliçesi bulunduğunu, davalı sigortalıya ait araç ile ... plakalı araç arasında trafik kazası meydana geldiğini, kazada davalı sigortalının kusurlu olması sebebiyle müvekkili şirket tarafından 209.325,35 TL değer kaybı tazminatı ödendiğini, ancak ZMMS poliçesine göre en fazla 200.000,00 TL ödenebileceğini, bu nedenle 9.325,35 TL nin fazladan ödendiğini, yapılan bu fazladan ödemeden esasında sigortalı davalının sorumlu olduğunu, bundan ötürü fazladan yapılan ödemenin tahsili amacıyla davalı sigortalıya karşı icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini beyan etmiş, itirazın iptaline ve inkar tazminatına karar verilmesini talep etmiştir.
 

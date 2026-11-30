@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007872300)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, dava tarihi itibariyle harç yatırılmadan dava açıldığını, diğer taraftan davacının dava değeri olarak gösterdiği değerden değil, dava tarihi itibariyle takibin ulaştığı değer üzerinden harç yatırılması gerektiğini, Ankara 5. İcra Hukuk Mahkemesi 2012/340 Esas sayılı dosyada, dava konusu 3 adet icra dosyasının değerinin 06.12.2012 tarihinde 634.077.435,73 TL olduğuna 2012/812 numarası ile karar verdiğini, kararın kesinleştiğini, bu nedenlerle, iptali istenilen takibin, dava tarihi itibariyle takip dosyasındaki borç üzerinden hesaplanarak, asgari olarak Ankara 5.
 
 …
@@ -38,6 +40,8 @@ Ankara 7. Asliye Ticaret Mahkemesinin 13/03/2019 tarih ve 2015/625 Esas 2019/186
 
 ## İstanbul BAM 14. HD 2024/313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010712700)
+
 HÜKÜM: Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.1 maddesi gereğince davalı vekilinin istinaf başvurusunun esastan reddine; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının faiz başlangıcı yönünden düzeltilmek üzere kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda; 1-Davanın kısmen kabulü ile davacının taraflar arasında düzenlenen genel kredi sözleşmesi kapsamında kullandırılan krediler nedeniyle davacı aleyhine başlatılan Bakırköy ....İcra Müdürlüğünün ... Esas sayılı dosyası, Ümraniye ....İcra Müdürlüğünün ... Esas sayılı dosyası, İstanbul Anadolu ....İcra Müdürlüğünün ... Esas sayılı dosyası ve İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı dosyası nedeniyle davacının davalıya borçlu olmadığının tespitine, 2-Takip dosyalarında davacıdan fazla tahsil edilen 37.780,63 TL'nin, 22.05.2015 tarihinden itibaren işleyecek ve 3095 sayılı Kanun'un 2/2. maddesi uyarınca avans esasına göre değişen oranlarda hesaplanacak temerrüt faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istirdat talebinin reddine, 3-Takibin kısmen haksız olmakla birlikte kötü niyetli olmaması nedeniyle davacının tazminat talebinin reddine, 4-Alınması gereken 2.580,79 TL karar ve ilam harcından davacı tarafından başlangıçta ve ıslah yolu ile yatırılan 1.632,85 TL harcın mahsubu ile bakiye 947,94 TL harcın davalıdan tahsili ile Hazineye gelir kaydına, 5-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT gereği hesaplanan 5.667,09 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, 6-Davalı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte buluna AAÜT gereği hesaplanan 8.318,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, 7-Davacı tarafından harcanan 1.632,85 TL karar ilam harcı ile 25,20 TL başvuru harcı giderlerinin davalıdan alınarak
 davacıya verilmesine,8-Davacı tarafından harcanan posta, tebligat ve bilirkişi giderleri olmak üzere toplam 6.176,50 TL yargılama giderinin, davanın kabul oranına göre hesaplanan 2.470,60 TL'lik bölümünün davalıdan alınarak davacıya verilmesine, bakiyesinin davacı üzerinde bırakılmasına 9-Davalı tarafından yapılan 750,00 TL yargılama giderinin davanın red oranına göre hesaplanan 450,00 TL'lik bölümünün davacıdan alınarak davalıya verilmesine, bakiyesinin davalı üzerinde bırakılmasına 10-Artan gider avanslarının, yatıran taraflara iadesine, 11-İstinaf aşamasındaki harç ve yargılama giderleri yönünden; a-Taraflarca yatırılan istinaf başvuru harçlarının Hazineye gelir kaydına,b-İlk derece mahkemesinin hükmü kaldırılıp yeniden hüküm kurulduğundan; taraflarca yatırılan istinaf peşin karar harçlarının, talepleri hâlinde, ilk derece mahkemesince kendilerine iadesine,c-Davacı tarafından harcanan 148,60 TL kanun yolu giderinin davalıdan alınarak davacıya verilmesine,c-Davalı tarafından yapılan kanun yolu giderlerinin kendi üzerinde bırakılmasına,9-Gerekçeli kararın ilk derece mahkemesince taraf vekillerine tebliğine,10-Dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair;
@@ -45,11 +49,15 @@ HMK'nın 353/1.b.2. maddesi uyarınca dosya üzerinde yapılan istinaf incelemes
 
 ## İstanbul BAM 14. HD 2024/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010717900)
+
 HÜKÜM: Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere:Davalı vekilinin istinaf başvurusunun kısmen kabulü ile HMK'nın 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının kötü niyet tazminatı yönünden düzeltilmek üzere kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda; 1-Davanın kısmen kabulü ile davacının İstanbul .... İcra Müdürlüğünün ...
 Esas sayılı dosyası nedeniyle davalıya borçlu olmadığının tespitine, 2-Yasal koşulları oluşmadığından, davacının kötü niyet tazminatı talebinin reddine,3-Alınması gereken 14.568,31 TL karar ve ilam harcından peşin alınan 3.642,08 TL harcın mahsubu ile bakiye 10.926,23 TL'nin davalıdan alınarak Hazineye gelir kaydına,4-Davacı tarafından yapılan 378,50 TL posta ve tebligat masrafı, 600,00 TL bilirkişi ücreti olmak üzere toplam 978,50 TL yargılama gideri ile 3.671,28 TL peşin harcın davalıdan alınarak davacıya verilmesine,5-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT uyarına hesaplanan 23.378,74 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,6-Taraflarca yatırılan gider avansından kalan kısmın karar kesinleştiğinde iadesine,7-İstinaf aşamasındaki harç ve yargılama giderleri yönünden:a-Davalı tarafından yatırılan istinaf başvuru harcının Hazineye gelir kaydına;
 3.642,08 TL istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince, davalıya iadesine,b-Davalı tarafından harcanan 148,60 TL başvuru harcı gideri ve ayrıntısı UYAP'ta kayıtlı 58,50 TL posta gideri olmak üzere toplam 207,10 TL kanun yolu giderinin davacıdan alınarak davalıya verilmesine,8-Gerekçeli kararın ilk derece mahkemesince taraf vekillerine tebliğine,9-Dosyanın, kararı veren ilk derece mahkemesine gönderilmesine dair;HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinde yapılan istinaf incelemesi sonucunda, oybirliğiyle ve kesin olarak karar verildi. 29.02.2024 …
 
 ## İstanbul BAM 16. HD 2024/309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002269100)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; davacının imza ve yazı örnekleri alınarak senet aslı, imza ve yazı asılları ve dosya ATK'ya sevk edildiği, 03/02/2022 tarihli ATK raporunda, inceleme konusu senette ''... , 204.000 ve iki yüz dört bin yazılarının ...in eli ürünü olmadığı, miktara ilişkin rakam bölümünde 20 rakamı ve ''iki yüz'' yazısının kendilerinden sonra gelen yazı ve rakamlardan konum ebat, satır hizası, sıkışıklık ve baskı derecesi bakımından farklılıklar gösterdiği saptandığından diğer yazı ve rakamlar sırası dahilinde yazılmayıp bulundukları yerlerine sonradan ilave edilmiş olduğunun tespit edildiğini, davacı ve davalı arasında doğrudan doğruya bir alacak, borç ilişkisi bulunmadığı, davalının taraflar arasında bir alacak borç ilişkisini ispat edemediği, davaya konu senedin tedavüle açık bono olarak değil, aksine tam dolu bir bono olarak çıktığının ATK raporu ile sabit olduğu, davaya konu bononun tahrifata uğradığı gerekçesiyle, davanın kabulü ile; İstanbul Anadolu ...
 
@@ -62,6 +70,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 7. HD 2024/269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003490100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece "...Netice olarak davacının ipotek akit senedinde kimin borcuna taahhüt verdiğinin belirli olmadığı, ilk bakışta kendi borcuna ilişkin olarak değerlendirilebileceği, davalının bu yönde bir iddiası bulunmadığı, ipotek akit senedinde ... ve ... adlı şirketlerinin adının geçmediği, ipoteğin borçlu ... lehine verildiğinin kabulü halinde dahi ipotek akit senedinde "doğmuş veya doğacak" borçlara dair taahhüdün bulunmadığı, davacının tarafı olmadığı protokol ve devir ilişkisi kapsamında sorumlu olmayacağı, davacının ... adlı şirket lehine borçlanma iradesinin bulunmadığı, takibin ve davacıya gönderilen ihtarnamenin ... şirketinin borcundan kaynaklandığı, davalı yanın ... adına herhangi bir borç iddiasının bulunmadığı, bulunsa dahi davalının sunduğu protokol ve devir ilişkisi kapsamındaki kabuller nedeniyle ...-... adlı şirketin de ipotek kapsamında sorumluluğun sona erdiği anlaşılmakla davanın kabulüne karar vermek gerekmiş, geçerli bir dayanağı kalmayan ipotek fek edilmiştir.
 
 …
@@ -72,6 +82,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, borçlu olunmadığının 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a/6. maddesi gereğince KABULÜNE, 2-İstanbul 14. Asliye Ticaret Mahkemesi'nin 10/07/2023 tarih 2021/652 Esas, 2023/567 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2024/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999566600)
 
 Davalı vekili tarafından verilen 19/01/2012 tarihli cevap dilekçesinde özetle; Kooperatifin maliki olduğu ... ... ... Köyü ... pafta ...-...-...-...-... numaralı parsellerde konut yapılabilmesi ve oturma raporlarının alınabilmesi için mevzi imar planının yapılması gerektiğini, kooperatifin müvekkili şirkete 2003 yılında gelerek bu işlerin yapılması için müracaat ettiğini, taraflar arasında 04/07/2003 tarihli sözleşme yapıldığını, bu işlerin kooperatif adına yürütülmesi için şirket yetkilisi ....' a İzmir 10.
 
@@ -90,6 +102,8 @@ varsayımıyla parsellerde 1/5000 ölçekli Nazım İmar Planı ile 1/1000 ölç
 
 ## İstanbul BAM 14. HD 2024/231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005777600)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 18.10.2023 tarihli ek kararında; "..İİK'nun 265/1 maddesi uyarınca 'borçlu kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.' İİK 257 ve devamı maddelerinde düzenlenen ihtiyati hacze itirazın süresi ve koşulları aynı yasanın 265. Maddesinde açıkça hükme bağlanmıştır.
 
 …
@@ -99,6 +113,8 @@ Dairemizin iş bu ret kararıyla birlikte ilk derece mahkemesinin 19.09.2023 tar
 
 ## İstanbul BAM 16. HD 2024/205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991346000)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan sonucunda davanın kabulüne karar verilmiş, davalının istinafı üzerine verilen karar; Dairemizin 2020/2121 E, 2022/1625 K sayılı 06/10/2022 tarihli ilamı ile kaldırılmıştır.
 
 …
@@ -107,11 +123,15 @@ GEREKÇE: Dava, menfi tespit istemine ilişkindir.İlk derece mahkemesi tarafın
 
 ## İstanbul BAM 3. HD 2024/41 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983611300)
+
 K A R A R: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK 353/1-b-3 maddesi uyarınca;A-Asıl Davanın kabulü ile ;davacının Silivri ... İcra Müdürlüğünün ... esas sayılı icra takip dosyasındaki takibe konu borçtan dolayı davalıya borçlu olmadığının tespitine,Koşulları oluşmayan kötü niyet tazminat talebinin reddine,1-Alınması gereken 9.153,63 TL karar harcından peşin alınan 1.989,95 -TL harcın mahsubu ile bakiye 7.163,68 TL harcın davalıdan tahsili ile hazineye gelir kaydına,2-Davacıdan alınan 1.989,95 TL harcın davalıdan alınarak davacıya verilmesine,3-Davacı lehine karar tarihindeki AAÜT uyarınca takdir edilen 21.440,21 TL nisbi vekalet ücretinin davalıdan alınarak davacıya verilmesine ,4- Davacı tarafça yapılan 1.849,88 TL yargılama giderinin davalıdan alınıp davacıya verilmesine,5-Davalı masrafının üzerinde bırakılmasına ,6-Taraflarca yatırılan avans bakiyeleri varsa ,taraflara kararın kesinleşmesi halinde ilk derece mahkemesince iadesine ,B-İşbu dava dosyası ile birleşen Bakırköy 17.
 Asliye Ticaret Mahkemesinin 2013/333 esas sayılı dava dosyasında;1-Davanın reddine,Kötü niyet şartları oluşmadığından kötü niyet tazminat talebinin reddine,2-Alınması gereken 427,60 TL karar harcından davacıdan peşin alınan 1.618,45 TL harcın mahsubu ile bakiye 1.190,85 TL harcın talebi halinde davacıya iadesine,3-Yargılama sırasında yapmış olduğu masrafın davacı üzerinde bırakılmasına,4-Davalı kendisini vekille temsil ettirdiğinden karar tarihindeki AAÜT uyarınca 20.039,89 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,5-Taraflarca yatırılan gider avansından arta kalan kısımların kararın kesinleşmesi halinde yatıran taraflara ilk derece mahkemesince iadesine,İstinaf incelemesiyle ilgili olarak; İstinaf eden taraflardan asıl ve birleşen davalar yönünden peşin alınan istinaf karar harçlarının, isteği halinde taraflara ilk derece mahkemesince iadesine,İstinaf eden tarafların yaptığı masrafların üzerlerinde bırakılmasına , İstinaf sebebiyle yatırılan gider/delil avansı bakiyesi varsa, karar kesinleştiğind istinaf edenlere ilk derece mahkemesince iadesine,Temyiz incelemesiyle ilgili olarak;Davacı-davalı ...
 Tic Ltd Şti'nin yapmış olduğu 123,00 TL temyiz masrafının davalı- davacı ...'tan alınarak karşı tarafa verilmesine ,Dair HMK 362/1-a maddesi gereğince kesin olarak oy birliği ile Davacı vekilinin yüzüne karşı davalı vekilinin yokluğunda karar verildi. 09/01/2024 …
 
 ## İstanbul BAM 3. HD 2023/3935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977919300)
 
 K A R A R: Yukarıda açıklanan nedenlerle; A-Muarazanın meni davasında davacının ve davalı ...'ın vekalet ücretine dair istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince reddine, B-Davacının menfi tespite dair davasında istinaf başvurusunun kabulü ile karar HMK 353/1-b-2 maddesi gereğince kaldırılarak yeniden esas hakkında;
 1-Muarazanın meni yönünden davalı ...'a karşı açılan davada, dava konusuz kaldığından karar verilmesine yer olmadığına, 2- Davacı tarafça davalı ...'a karşı açılan menfi tespit davasının kısmen kabulü ile 3.486,41 TLlık kısmından davacının davalı ...'a borçlu olmadığının tespitine, fazla talebin reddine, 3-Alınması gereken 269,85 TL karar ve ilam harcından peşin alınan 98,43 TL nin mahsubu ile bakiye 171,42 TL harcın davalı ...'dan tahsili ile hazineye gelir kaydına, 4- Davacının yatırdığı 98,43 TL harcın davalı ...'dan alınıp davacıya verilmesine, 5-Davacı kendini vekille temsil ettirdiğinden karar tarihindeki AAÜT gereği kabul edilen değer üzerinden hesaplanıp takdir olunan 3.486,41 TL vekalet ücretinin davalı ...'dan alınarak davacı tarafa verilmesine, 6-Red olunan kısım yönünden davalı ... lehine AAÜT gereği hesaplanıp takdir olunan 5.100,00 TL vekalet ücretinin davacı taraftan alınarak davalı ...'a verilmesine, 7-Muarazanın meni davasında davacı ve davalı ... yönünden vekalet ücreti taktirine yer olmadığına, 8-Davacı tarafından yapılan 2.559,75 TL yargılama giderinin kabul ve red oranına göre hesaplanan 820,00 TL nin davalı ...'dan alınarak davacıya verilmesine, 9-Davalı ...
@@ -119,11 +139,15 @@ tarafından yapılan 100 TL yargılama giderinin kabul ve red oranına göre hes
 
 ## İstanbul BAM 3. HD 2023/3601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970760300)
+
 K A R A R: Yukarıda açıklanan nedenlerle; Davalının istinaf talebinin kabulüyle HMK 353/1-b-2 maddesi gereğince karar kaldırılarak yeniden esas hakkında;
 1-Davanın KISMEN KABULÜNE, davacının dava konusu 21/04/2016 tarihli, ... numaralı, 40.574,00-TL bedelli faturanın kaçak kullanıma ilişkin 25.518,24 TL'lik kısmı nedeniyle davalıya borçlu olmadığının tespiti ile bu miktardaki ödemenin davalı tarafça dava- cıya iadesine, fazlaya ilişkin talebin reddine, 2-Hüküm altına alınan miktar üzerinden hesaplanan 1.743,15-TL'den yatırılan 692,91 TL peşin harcın mahsubu ile bakiye 1.050,24-TL'nin davalıdan tahsili ile hazineye irat kaydına, 3-Harç davanın kabul edilen kısmına göre hesaplanıp tahsil edilmesi gerektiğinden davacı tarafça yatırılan 692,91-TL harç masrafının davalı taraftan alınarak davacı tarafa verilmesine, 4-Davacı vekili lehine AAÜT göre hesaplanıp takdir olunan 17.900,00-TL vekalet ücretinin davalı taraftan alınarak davacı tarafa verilmesine, 5-Red olunan kısım yönünden davalı vekili lehine AAÜT göre hesaplanıp takdir olunan 15.055,76-TL vekalet ücretinin davacı taraftan alınarak davayı tarafa verilmesine, 6-Davacı tarafından yapılan 29,20-TL başvurma harcı, 2.912,00-TL bilirkişi ücreti, 1.843,50-TL müz+tebligat gideri olmak üzere toplam 4.784,70-TL TL yargılama giderinden davanın red ve kabul oranları dikkate alınarak takdiren
 3.009,25-TL'sinin davalı taraftan alınarak davacı tarafa verilmesine, geri kalan kısmın davacı üzerinde bırakılmasına, 7-Davalı tarafça yapılan 88,00-TL istinaf yargılama giderinin davanın red ve kabul oranları dikkate alınarak takdiren 32,65-TL'sinin davacı taraftan alınarak davalı tarafa verilmesine, geri kalan kısmın davalı üzerinde bırakılmasına, 8-Karar kesinleştiğinde taraflarca yatırılan artan gider ve delil avansından arta kalan kısım var ise yatıran tarafa iadesine, İstinaf incelemesiyle ilgili olarak; Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine, Davalının istinaf sebebiyle yapmış olduğu 100,00-TL istinaf yargılama giderinin davacıdan alınarak davalıya verilmesine, İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin istinaf edene ilk derece mahkemesince iadesine, Dair, dosya üzerinden yapılan inceleme sonunda HMK 362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi 05/12/2023 …
 
 ## İstanbul BAM 3. HD 2023/3389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958236200)
 
 K A R A R: Yukarıda açıklanan nedenlerle;1- a.) Dava konusu 17/10/2022 tarihli 35.172,24 TL bedelli faturanın Küçükçekmece ... İcra Dairesi'nin ... esas, 17/10/2022 tarihli 53.855,62 TL bedelli faturanın Küçükçekmece ... İcra Dairesi'nin ... esas, 17/11/2022 tarihli 76.999,32 TL bedelli faturanın Bakırköy ... İcra Dairesi'nin ... esas sayılı dosyalarından dava tarihinden önce icra takibine konu edildiği anlaşılmakla, İİK'nın 72/3. Mad gereğince bu faturalar ile ilgili takiplerin durdurulması yönündeki talebinin reddine, b.) Tarihi belirtilmeyen 29.568,01 TL ve 53.634,67 TL bedelli faturalara ilişkin olarak takip başlatıldığı yönünde bilgi ve belge bulunmadığından, davadan önce takip başlatılmamış olması kaydıyla İİK 72.
 Md gereğince bu faturalar yönünden takibin durdurulmasına, Söz konusu faturaların toplam tutarı olan 83.202,68 TL'nin % 15'i oranında (12.480,40 TL) nakit veya bu miktarda kesin ve süresiz teminat mektubunun davacı tarafça yatırılmasına,2- 17/10/2022 tarihli 35.172,24 TL bedelli, 17/10/2022 tarihli 53.855,62 TL bedelli, 17/11/2022 tarihli 76.999,32 TL bedelli, bila tarihli 29.568,01 TL ve 53.634,67 TL bedelli faturalar nedeniyle davalı şirket tarafından elektrik kesintisi yapılmamasına, fatura toplamı olan 249.229,86 TL'nin % 15'i oranında (37.384,47 TL) nakit veya bu miktarda kesin ve süresiz teminat mektubunun davacı tarafça yatırılmasına, Davacı tarafça daha önce yatırılan teminatın mahsubu ile bakiye kısmın ilk derece mahkemesince tahsiline, İstinaf İncelemesi İle İlgili Olarak;
@@ -131,10 +155,14 @@ Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derec
 
 ## İstanbul BAM 3. HD 2023/3020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955944900)
+
 Öncelikle; ilk derece mahkemesinin yanılgılı takdir ve değerlendirmesinin aksine, müvekkili tarafından kaçak elektrik kullanıldığı iddiasının tam ve kesin olarak sübuta ermemiş olup, kaçak elektrik kullanılıp kullanılmadığının bilirkişi marifetiyle tespit edilmesinin zorunlu olduğu, somut davada, ilk derece mahkemesince hükme esas alınan bilirkişi raporunda “kaçak kullanımın gerçekleştiğine” dair bildirilen görüş ise, davaya konu 13.10.2021 tarihli kaçak elektrik tespit tutanağına ilişkin olarak başkaca dava ve takip dosyalarından düzenlenen bilirkişi raporlarında “kaçak kullanımın bulunmadığına” dair bildirilen görüşler ile çelişkili olup,bu çelişkinin giderilmesini teminen, heyet oluşturulmak suretiyle yeni bir bilirkişi raporu tanzim ettirilmesi ve sonucuna göre karar verilmesi gerekirken, bu yönde vaki itirazlarımızın reddi ile yanılgılı takdir ve değerlendirmeye dayalı olarak asıl davanın reddine ve birleşen davanın kısmen kabulüne karar verilmiş olmasının hukuka aykırı olduğu, ilk derece mahkemesince itibar edilen bilirkişi raporunda “kaçak kullanımın gerçekleştiğine” dair görüş bildirilmiş ise de; bu görüş,h uzurdaki davaya konu 13.10.2021 tarihli tespit tutanağına ilişkin
 olarak başkaca dava-takip dosyalarından düzenlenen bilirkişi raporlarında “kaçak kullanımın bulunmadığına” dair bildirilen görüşler ile çelişkili olduğu, davacı-birleşen davada davalı müvekkilinin , 13.10.2021 tarihli ve ... seri no'lu kaçak elektrik tespit tutanağına dayanılarak düzenlenen faturalardan dolayı borçlu olunmadığının tespiti istemiyle huzurdaki asıl davanın açılmasından önce taraflarınca bir başka tutanak olan 20.10.2020 tarihli ve ... seri no'lu kaçak elektrik tespit tutanağına dayanılarak düzenlenen faturalardan dolayı da borçlu olmadığının tespiti istemiyle, yine davalı-birleşen davada davacı taraf aleyhine Bakırköy 6. Asliye Ticaret Mah.'nin 2020/779 E. sayılı dosyası ile menfi tespit davası açıldığı, Bakırköy 6. Asliye Ticaret Mah.'nin 2020/779 E. sayılı davasında;
 
 ## İzmir BAM 17. HD 2023/2291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986740800)
 
 Davalılar vekili savunmasını ve iddialarını ispat yönünde; takip dosyası, banka kayıtları, tanık, bilirkişi, yemin ve sair her türlü delile dayandığı görülmüştür.
 

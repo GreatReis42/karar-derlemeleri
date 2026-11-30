@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184203600)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 davacı tarafın müvekkiline borçlu olduğunu ikrar ettiğini, fakat borcun miktarı ve sözde ödeme şekli konusunda borçtan kurtulmak için gerçek dışı beyanlarda bulunduğunu, davacı tarafından düzenlenerek müvekkiline teslim edilen ve icraya konulan 300.000 Euro değerindeki bono taraflar arasındaki gerçek borç ilişkisinin yegane belgesi mahiyetinde olup davacı tarafça iddia ve ifade edilen teslim, miktar, aylık faiz ve tefecilik iması gibi diğer tüm beyanlar kesinlikle kabul edilmediklerini, davacı taraf borcun varlığını kabul etmekte fakat bağlantılı bileşik ikrar mahiyetinde beyanla 100.000 Euro'luk borcun dava dışı 3.kişi...
@@ -44,6 +46,8 @@ Dolayısıyla bononun 01/01/2015 tanzim tarihi ile 09/06/2015 takip tarihi aras�
 Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 15. Asliye Ticaret Mahkemesinin 09/03/2023 tarih, 2018/407 E., 2023/225 K. sayılı kararının HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184212400)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında akdedilen 15.03.2021 tarihli sözleşme gereğince, davacının takibe konu ödemesini en son 01.10.2021 tarihine kadar yapacağının hükme bağlandığını, buna rağmen davacının ödemesini 1 yıldan fazla süreyle geciktirdiğini, ihtarname ile verilen sürenin, alacağın muacceli yet tarihinin değiştiği anlamına gelmeyeceğini, nitekim davacı, gecikme nedeniyle vade farkı ödemesi yapmakla borcunun muacceliyet kesbettiğini ikrar ettiğini, müvekkilinin yazılı ve sözlü ödeme talepleri ile hatırlatmalarının sonuç vermediğini, davacı tarafça ödemelerin sözleşme hükümlerine aykırı olarak aylık yapılacağının bildirildiğini, sonrasında bu ödemelerin yine sözleşme hükümlerine aykırı olarak ikişer aylık periyotlara çevrildiğini, müvekkilinin, davacının sözleşme hükümlerine aykırı gecikmeli ve parça parça ödemeleri nedeniyle mağdur olduğunu, davacıya defalarca kez yazılı ve sözlü olarak iletilen taleplerini bir kez de Ankara 50.
 
@@ -70,6 +74,8 @@ Davalı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul Anadolu 12. 
 
 ## İstanbul BAM 13. HD 2025/1584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179828200)
+
 Davacı vekili istinaf dilekçesinde özetle;Yerel Mahkemede görülen işbu davanın İstanbul 10. İcra Müdürlüğünün E.... sayılı dosyasına yönelik menfi tespit istemli olduğunu,Davalı alacaklı tarafın aynı zamanda İstanbul 18. İcra Müdürlüğünün E.... sayılı dosyasından aynı alacağa ilişkin takip yaptığını ve davaya konu İstanbul 10.
 
 …
@@ -88,6 +94,8 @@ Bunun yanında davacı tarafından kat ihtar tarihinde riski devam eden çekler 
 Davacının ve davalının istinaf başvurusunun KISMEN KABULÜ İLE,-İSTANBUL 18. ASLİYE TİCARET MAHKEMESİ'nin 23/06/2022 tarih ve 2021/260 Esas-2022/529 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184212300)
 
 İlk Derece Mahkemesi kararıyla; "Her ne kadar dava konusu icra dosyasında ödeme yapılmış ve dava konusuz kalmış ise de kötüniyet tazminatı yönünden davaya devam edilmiş ve dava konusu kambiyo senedi fotokopisi üzerinde imza incelemesine karar verilmiş olup, Mahkememizce resen görevlendirilen Grafoloji uzmanları...'ın sunduğu 24/10/2022 tarihli bilirkişi raporunda özetle; "...T.C. ... Bankası A.Ş.
 
@@ -109,6 +117,8 @@ verilmesi usul ve yasaya uygun görülmemiştir.Tüm bu nedenlerle davacının i
 Davacı vekilinin istinaf isteminin KABULÜ ile,2-İstanbul 21. Asliye Ticaret Mahkemesinin 03/04/2023 tarih, 2021/679 E. 2023/237 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2025/1446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185051300)
 
 Dava; taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan icra takibine dayalı menfi tespit talebine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karara karşı taraf vekilleri tarafından istinaf talebinde bulunulmuştur.
 
@@ -132,6 +142,8 @@ Davalı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155797600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında herhangi bir ticari ilişki olmamasına rağmen davalının 19.12.2023 tarihli ... numaralı 2.976.000,00 TL bedelli e-faturayı tanzim ederek müvekkiline GİB sistemi üzerinden gönderdiğini, taraflar arasında herhangi bir ticari alım satım ve hizmet ilişkisi olmadığını, bahse konu faturanın Kayseri 8. Noterliğinin ... tarihli ve ...yevmiye numaralı ihtarnamesi ile davalıya iade edildiğini, davacının davalıya borçlu olmadığını davalı bildiği halde Kayseri Genel İcra Müdürlüğünün
 
 ...
@@ -152,6 +164,8 @@ KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/03/2025 tarih
 
 ## İstanbul BAM 44. HD 2025/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176553900)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafça davaya konu 30/06/2016 keşide tarihli, 67.500,00-TL bedelli, 6059739 çek nolu çekin İstanbul 18. İcra Dairesinin...
 
 …
@@ -166,6 +180,8 @@ Dava konusu çek nedeniyle takip yapıldığı, ancak denetime elverişli bilirk
 Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 18/01/2023 tarih ve 2017/1106 E., 2023/43 K. sayılı kararına karşı davalı ...Ş. vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182528100)
 
 Mahkemece ihtiyati haciz talebinin kabulüne karar verilmiştir.
 

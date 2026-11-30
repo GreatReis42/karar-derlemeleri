@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863646200)
+
 Davacı vekili dava dilekçesinde; davalı ... Tur.
 
 …
@@ -69,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1. 
 
 ## Yargıtay 11. HD 2026/850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208271400)
+
 Davacılar vekili asıl dava dilekçesinde; müvekkilleri ile davalı ve dava dışı...
 
 …
@@ -106,6 +110,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan 
 
 ## Yargıtay 11. HD 2025/7762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199855800)
+
 Davalı ... Ltd.
 
 …
@@ -119,6 +125,8 @@ tarafın aksi yöndeki savunmasının, ispat yükünü değiştirmeyeceği, ispa
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201116400)
 
 Davacı vekili dava dilekçesinde; Manisa Valiliği Defterdarlık Kanun Hükmünde Kararname İşlemleri İl Bürosu'nun talebi üzerine Manisa Valiliği Defterdarlık Muhakemat Müdürlüğü'nün 16.03.2017 tarihli yazısıyla Turgutlu Mal Müdürlüğünden; Kanun Hükmünde Kararname (KHK) ile kapatılan kurumlar arasında bulunan ... Eğitim Yayıncılık İnşaat Ticaret A.Ş.'de (Özel ... Okulları) bulunan ve kapatılan kurum malvarlığına dahil edilmesi gereken 102 adet kambiyo senedinin ve 11 adet çekin tahsil edilmesi gerektiğini, bu evraklar arasındaki 16 adet senedi davacının düzenlediğini, bu senetlerin vade tarihlerinin 2018, 20 19... yıllarının değişik ayları olduğunu, bu senetlerin vade tarihlerine kadar Turgutlu Malmüdürlüğü tarafından muhafazası ile vade tarihi geldiğinde alacağın tahsili için gerekli işlemlerin yapılmasının talep edildiğini, davacının, işbu senetler yönünden KHK ile kapatılan ...
 
@@ -138,6 +146,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/3020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148184700)
+
 Davalılar vekili cevap dilekçesinde;
 
 …
@@ -150,6 +160,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile se
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/2622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146546100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıdan faiz karşılığı ödünç para aldığını ve bu paralara karşılık 15.03.2017 tarihli ... lehine 100.000,00 TL bedelli; 05.03.2017 tarihli...lehine 600.000,00 TL bedelli; davalı lehine 15.03.2017 tarih ve 65.000,00 TL bedelli; 31.03.2017 tarih ve 42.500 TL bedelli bonoların düzenlendiğini, müvekkilinin bu borçlara istinaden bir kısım ödemelerin yanında davalının eski avukatı tarafından aynı borca istinaden başlatılan İstanbul 30.
 
@@ -167,6 +179,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. HD 2025/1740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137570000)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine icra takibi yapıldığını, takip dayanağı bononun müvekkili şirketin bilgisi dışında hali hazırda şirket ortağı ve eski yetkilisi ... ... tarafından temsil ve yetki görevini aşacak şekilde kötüniyetli olarak kardeşi ... ... adına içeriği sahte olarak düzenlendiğini, müvekkilinin davalı ile herhangi bir ticari ilişkisi olmadığını ve davalıya borcu bulunmadığını, davalı ve ... ... hakkında suç duyurusunda bulunulduğunu ileri sürerek davacının borçlu olmadığının tespiti ile takibin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -183,6 +197,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2025/1083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131765200)
+
 Davacı vekili dava dilekçesinde; 1.930.000,00 TL bedelli, lehtarı ..., keşidecisi ... olan bonodan dolayı müvekkiline ihtarname tebliğ edildiğini, müvekkilinin bu senetten ya da başka bir sebepten dolayı davalıya bir borcunun bulunmadığını, keşideci ... tarafından böyle bir senedin müvekkiline verilmediğini, müvekkilinin de cirolamadığını, davalının sahte bir senet düzenleyerek ...'ı borçlu gösterdiğini, senedin arkasına hile ile müvekkiline imza attırıldığını, senet suretindeki imzanın incelenmesinde imzanın sol alt kısmının olmadığının ve imzanın yarım kaldığının görüldüğünü, konu ile ilgili olarak Gaziantep Cumhuriyet Başsavcılığına suç duyurusunda bulunduklarını ileri sürerek söz konusu bono nedeniyle müvekkilinin davalıya borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -198,6 +214,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/9010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110627000)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine Küçükçekemece 2. İcra Müdürlüğü'nün 2014/10719 esas sayılı dosyasıyla başlattığı takipte ödeme emrinin usulsüz şekilde tebliğ edildiğini, bu nedenle yapılan başvurunun mahkemece red edildiğini, müvekkilinin maaşında başka kesintiler yapıldığından hacizden geç haberdar olunduğunu, davalı tarafça kambiyo senetlerine mahsus yolla takip yapılmasına rağmen bonolarda zorunlu unsur olan alacaklının bulunmaması nedeniyle kambiyo senedine mahsus yolla takip yapılamayacağını, müvekkilinin davalıya herhangi bir borcunun bulunmadığını, bu bonoların müvekkilinin ... Mühendislik Mimarlık LTD.
 
@@ -219,6 +237,8 @@ kapsamında borçlu olduğu gerekçesiyle davacı vekilinin istinaf başvurusunu
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101066400)
 
 Davacı vekili dava dilekçesinde; dava konusu ... Bankası Anadoluhisarı Şubesi nezdindeki hesaptan keşide ettiği; toplamda 600.000,00 TL tutarlı 8 adet çekin, işbu davaya konu edilemeyen başka çekler ile birlikte, sunulacak mal ve hizmetlere karşılık davalıya verildiğini, davalının ise davacı adına satış faturaları tanzim etmesine rağmen, fatura konusu ürünleri irsaliyesiz biçimde başka şirketlere teslim ettiğini, dava konusu edilmeyen bedelsiz çeklerden doğduğu iddia olunan alacağın davalı tarafından ipotek takibine konu edildiklerini, işbu davaya konu bedelsiz çeklerin de takibe konu edilmesi tehdidi altında olunduğunu, çekler dolayısıyla borçlu olmadığının tespitine, söz konusu çeklerin iptaline karar verilmesini talep etmiştir.
 

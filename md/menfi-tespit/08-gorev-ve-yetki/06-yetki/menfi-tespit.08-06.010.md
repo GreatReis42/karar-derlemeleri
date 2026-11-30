@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2024/186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004145000)
+
 Davalı vekili cevap dilekçesinde özetle; İcra İflas Kanunu Madde 72 de belirtildiği üzere Menfi tespit ve istirdat davaları, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının yerleşim yeri mahkemesinde de açılabileceğini, davaya konu takibi yapan icra dairesi ve müvekkilinin yerleşim yerinin Ankara olduğunu, bu nedenle davanın yetki yönünden reddi ile yetkili Ankara Asliye Ticaret Mahkemesi’ne gönderilmesini talep ettiklerini, dava konusu icra takibinin tarafı olmayan müvekkilinin hakkındaki davanın husumet nedeniyle reddine, haksız ve hukuka aykırı olarak açılan davanın esastan reddi ile HMK m.
 
 …
@@ -50,6 +52,8 @@ Dava, ortaklık sözleşmesinden kaynaklı alacağın tahsili için başlatılan
 
 ## İstanbul BAM 16. HD 2024/116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985305700)
+
 MAHKEME KARARI: Bakırköy 3. Asliye Ticaret Mahkemesi'nin 23/02/2022 tarihli 2020/822 E. - 2022/195 K. sayılı kararıyla; "davacı Bakırköy ... İcra Müdürlüğünün ... Esas Sayılı dosyasında takibe konu 22.000,00-TL bono nedeni ile davalıya borçlu olmadığının tespiti davası açmıştır. İmza inkarı herkese karşı ileri sürülebilen mutlak defidir. Bu kapsamda mahkememizce alınan ATK raporunda dosyada mevcut imza örnekleri ile bono üzerinde imza karşılaştırılması sonucunda düzenlenen raporda imzanın davacının el ürünü olduğu tespit edilmiş olup her ne kadar davalı bononun eksik bono hükmünde ve geçersiz olduğunu iddia etmiştir. Bu iddiası bakımından dosya incelendiğinde, Bonoda şekil şartları TTK’nın 688.maddesinde sayılmıştır. Bunlar; “Bono” ya da “Emre Muharrer Senet” ibaresi, kayıtsız şartsız bir bedel ödeme vaadi, vade, ödeme yeri, lehtar, keşide yeri ve tarihi, keşidecinin imzasıdır. Zorunlu şartlardan biri eksik olduğu takdirde, senedin bono niteliği kaybolur. Bunlardan vade ve ödeme yeri esaslı şekil şartlarından değildir. Sayılan zorunlu şekil şartlarının yanında seçimlik şartlar da vardır.
 Bonoya isteğe bağlı olarak, faiz, bedelin nakden ya da malen alındığı veya yetkili mahkeme kayıtları da konabilir. Davaya konu bonoda şekil şartlarının tam olduğu ve imzanın da davacının el ürünü olduğunun tespiti karşısında açılan davanın reddine" karar verildiği görülmüştür.
 
@@ -59,20 +63,28 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## İzmir BAM 23. HD 2024/52 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988592600)
+
 Dosyanın incelenmesinde, davanın açıldığı Çeşme Asliye Hukuk Mahkemesince İstanbul Asliye Hukuk Mahkemesine yetkisizlik kararı verildiği, İstanbul 11. Asliye Hukuk Mahkemesince davanın genel kredi sözleşmesi kapsamından konulan ipotekten kaynaklandığı ve mutlak ticari dava olduğu görekçesiyle İstanbul Asliye Ticaret Mahkemesine görevsizlik kararı verildiği, İstanbul 8. Asliye Ticaret Mahkesince, davacının davasının menfi tespit ve ipoteğin fekki şeklinde tam ıslah ettiği, ipoteğin fekki davasında HMK’nun 12/1 maddesi gereğince taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğu gerekçesiyle Çeşme Asliye Ticaret Mahkemesine yetkisizlik kararı verildiği, dosyanın tevzi olunduğu Çeşme Asliye Hukuk Mahkemesince 08/07/2021 tarih ve 31535 sayılı Resmî Gazete’de yayımlanan Hâkimler ve Savcılar Kurulu Genel Kurulunun 07/07/2021 tarih ve 608 sayılı kararı ile İzmir Asliye Ticaret Mahkemesi yargı çevresinin İzmir ilinin mülki sınırları olarak belirlenmesi ile mahkemenin Asliye Ticaret Mahkemesi sıfatının kaldırıldığı gerekçesiyle İzmir Asliye Ticaret Mahkemesine görevsizlik kararı verildiği, İzmir 5.
 Asliye Ticaret Mahkemesince ise somut olayda GKS’den ve buna dayalı olarak verilen ipotekten kaynaklanmakta olup, bu tür davalara HSK’nın 25.11.2021 tarihli ve 1232 sayılı kararı ile bu işler için kurulan İzmir 6. Asliye Ticaret Mahkemesi tarafından bakılacağının belirtildiği gerekçesiyle İzmir 6. Asliye Ticaret Mahkemesine görevsizlik kararı verildiği, nihayet İzmir 6. Asliye Ticarret Mahkemesince de tam ıslah edilen davanın yeni bir dava olmayıp 12.11.2019 tarihinde açılan davanın devamı niteliğinde olduğu, Hakimler ve Savcılar Kurulu 1. Dairesi'nin finans ile ilgili açılacak davalara bakılacak mahkemeler nezdinde ihtisas mahkemelerinin belirlenmesine dair 25.11.2021 tarih 1232 sayılı kararıyla 15.12.2021 tarihinden itibaren Mahkemelerinin finans - ihtisas mahkemesi olarak belirlendiği, söz konusu kararın 15/12/2021 tarihinden itibaren açılacak davalara ilişkin olduğu, işbu davanın ise HSK kararından önce 12.11.2019 tarihinde açıldığı, iş bu davada mahkemelerinin görevli olmadığı, uyuşmazlığın Çeşme Asliye Hukuk Mahkemesinin verdiği görevsizlik kararı sonucu dosyanın tevzi edildiği İzmir 5.
 ATM tarafından incelenmesi gerektiği gerekçesiyle anılan mahkemeye görevsizlik kararı verildiği anlaşılmıştır.
 
 ## Gaziantep BAM 11. HD 2024/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984759500)
+
 Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığı delillere, duruşma sürecini yansıtan tutanaklara ve gerekçe içeriğine göre, mahkemece taraflar arasındaki uyuşmazlığın somut olayın özelliklerine uygun olarak belirlendiği, yargılamanın HMK'da belirtilen usullere uygun olarak yürütüldüğü, taraflarca gösterilen hükme etki edecek delillerin usulüne uygun olarak toplandığı, delillerin takdirinde ve yasa kurallarının olaya uygulanmasında bir isabetsizlik görülmediği; davacının ipotek borçlusu sıfatıyla taşınmazının................ 2009/21418 E.
 Sayılı dosyası üzerinden borca mahsuben satışının gerçekleştirildiği, GKS'lerde asıl borçlu ya da kefaletinin bulunmadığı, ipotek borçlusu sıfatıyla ipotek bedelinin aşan kısımdan davacının sorumlu tutulamayacağı, rehin açığı belgesiyle bakiye bedel için davacıya gidilemeyeceği, bankanın halefi sıfatıyla hareket eden davalı varlık yönetim şirketinin basiretli davranarak temlik aldığı icra dosyalarında gerekli araştırmayı yaparak takip başlatılması ya da takibe devam edilmesi gerektiğinden takiplerde kötü niyetli addedileceği, ayrıca yetki itirazında da usulüne uygun olarak yetkili mahkemenin gösterilmemesi nedeniyle dinlenemeyeceği, kararda kamu düzenine aykırı başkaca herhangi bir husus da bulunmadığı, böylelikle kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalı vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2024/24 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983822100)
+
 İHTİYATİ HACZE İTİRAZIN REDDİ KARARI: İstanbul 11. Asliye Ticaret Mahkemesi'nin 28/09/2023 tarih ve 2023/527 Esas sayılı ara kararıyla; "...Somut olayda, ihtiyati haciz kararının; rehin ile temin edilmemiş ve vadesi gelmiş (muaccel) olan, yasal unsurları taşıyan kambiyo senedinden kaynaklı borç için görevli ve yetkili mahkemece alacaklının talebi doğrultusunda verildiği, yasa gereği gerekli teminatın da alındığı ve ileri sürülen itiraz nedenlerinin yasada sayılan nedenlerden hiçbirine uymadığı; itiraz dilekçesinde ileri sürülen tahrifat ve imza itirazının, ihtiyati hacze itirazlarda değerlendirilemeyeceği; diğer yandan, eldeki menfi tespit davasında ihtiyati haciz kararına dayanak çek yönünden başlatılan takipten dolayı İİK'nın 72/3.md gereğince ihtiyati tedbir kararının da verildiği; dolayısıyla itirazın yerinde ve yasal olmadığı kanaatine varıldığından reddine" karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2024/21 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984233000)
 
 GEREKÇE: Dava; icra takibinden önce açılan menfi tespit davasıdır. İİK'nun 72/son maddesi ;"menfi tesbit ve istirdat davaları ,takibin yapıldığı icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi ,davalının yerleşim yeri mahkemesinde de açılabilir" hükmünü haizdir.Ancak bu yetki düzenlemesi icra takibinden sonra açılan menfi tesbit davaları için geçerlidir. İcra takibinden evvel menfi tesbit davalarının nerede açılacağına ilişkin özel bir düzenleme bulunmamaktadır. Dava; icra takibinden evvel açılan menfi tesbit davasına ilişkin olduğundan genel yetki kuralları uygulanacaktır. Davalı vekili süresinde sunduğu cevap dilekçesinde, İİK'nın 72. maddesi gereğince menfi tesbit davalarında yetkili mahkemenin, davalının yerleşim yeri mahkemesi olduğu belirtilerek yetki itirazında bulunmuştur.
 Davanın açıldığı İstanbul Anadolu Asliye Ticaret Mahkemesince, dosyada bulunan proforma sözleşmenin davalı tarafından imzalanmadığından yetki şartının dikkate alınamayacağı, yetkili mahkemenin İİK'nın 72.maddesi gereğince belirlenmesi gerektiği, takibin ve davalının yerleşim yerinin Bağcılar olması nedeniyle Bakırköy mahkemelerinin yetkili olduğu kabul edilerek yetkisizlik kararı verilmiştir. HMK. 18/2 Maddesinde; Yetki sözleşmesinin geçerli olabilmesi için yazılı olarak yapılması, uyuşmazlığın kaynaklandığı hukuki ilişkinin belirli veya belirlenebilir olması ve yetkili kılınan mahkeme veya mahkemelerin gösterilmesinin şart olduğu düzenlenmiştir.Taraflar arasındaki sözleşme ilişkisinde davalı tarafından 23.12.2021 tarihli proforma sözleşme ile talep edilen ürünlere ilişkin teklif gönderildiği, davacı tarafından teklifin onaylanıp kaşe ve imzalandığı, davalı tarafından gönderilen proforma sözleşmede uyuşmazlık halinde İstanbul Anadolu Mahkemelerinin yetkili kılındığı, davalı tarafından gönderilen proforma davacı tarafından onaylandığından davanın da yetkili kılınan mahkemede açıldığı anlaşılmıştır.
@@ -95,6 +107,8 @@ Davacı ..... Ltd. Şti. vekili ve davacılar ....., ...., ... A.Ş., ...A.Ş. v
 
 ## Diyarbakır BAM 6. HD 2023/2023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958168700)
+
 Mahkemece, .... tarihli ara kararı ile özete; somut olayda, eldeki davanın icra takibinden sonra açılan menfi tespit davası niteliğinde olduğu, bu suretle 2004 sayılı İİK m. 72/3 hükmünün değerlendirilmesi gerektiği, icra takibinin durdurulmasına karar verilemeyeceğinden davacı vekilinin takibin durudurulması ve hacizlerin kaldırılmasına yönelik tedbir talebinin reddinin gerektiği, icra veznesine girecek paranın davalıya ödenmemesi talebi yönünden ise Mahkemenin ....
 
 …
@@ -106,6 +120,8 @@ Mahkemece, .... tarihli ara kararı ile özete; somut olayda, eldeki davanın ic
 1-)Davacı vekilinin İlk Derece Mahkemesinin yukarıda anılan ....arihli ara kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/2011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980120800)
 
 Davalı vekili cevap dilekçesinde özetle; davacıların dava dilekçelerinde de bahsettikleri üzere İzmir 2. İcra Dairesi'nin 2023/6708 sayılı icra dosyasına ilişkin olarak menfi tespit ve ihtiyati tedbir taleplerini Konya 1.
 
@@ -124,6 +140,8 @@ Davalı tarafça, bu defa İzmir'de, işbu davaya konu İzmir 2.İcra Müdürlü
 Davacılar vekillerinin istinaf itirazlarının ayrı ayrı KABULÜNE; İzmir 4. Asliye Ticaret Mahkemesi'nin 2023/442 Esas - 2023/781 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/2002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976566500)
 
 Davacı vekili dava dilekçesinde özetle; mirasbırakan ...'in, Gebze 2. Noterliği’ne tanzim ettirdiği 27.02.1990 tarihli vasiyetnamesi ve Gebze 1. Noterliği’ne tanzim ettirdiği 29.06.2006 tarihli vasiyetnamesi ile müvekkili ...'nı mirasçı nasbettiğini, vefatı üzerine murisin vasiyetnamesinin Gebze 2.
 
@@ -144,6 +162,8 @@ Dava, takibin yanısıra çekin de iptali ve menfi tespit istemli olduğundan, t
 Davalı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 2020/111 Esas - 2021/183 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2023/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966911900)
 
 Davacı vekili; davalı şirket tarafından, .... Diyarbakır ... Şubesine ait ... seri numaralı ... keşide tarihli ve ....
 
@@ -168,6 +188,8 @@ Dava konusu icra takibi İstanbul İcra Müdürlüğünde yapılmış, davalı �
 1-)Davacı vekilinin İlk Derece Mahkemesinin yukarıda anılan kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2023/1779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953571900)
 
 Davacı vekili, Ankara 9. İcra Dairesi'nin 2018/1706 sayılı icra takip dosyasında, ....A.Ş.'nin ve ...'nun alacağı bulunduğundan bahisle davacıya 89/3 haciz ihbarnamesi gönderildiğini, davacıya yapılan ikinci haciz ihbarnamesinin tebliği usulsüz olduğundan ve üçüncü haciz ihbarnamesi hükümsüz olduğundan müvekkili tarafından Ankara 14.
 
@@ -197,6 +219,8 @@ Bu durumda, menfi tespit davası açıldıktan sonra icra hukuk mahkemesince icr
 
 ## İstanbul BAM 16. HD 2023/1578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955702200)
+
 G E R E K Ç E: Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. Davacı, takibe konu bonodaki borçlu imzasının kendisine ait olmadığından bahisle menfi tespit isteminde bulunmuş; davalı taraf ise, öncelikle yetki itirazında bulunarak, davanın reddi gerektiğini savunmuştur. İlk derece mahkemesi tarafından, "Davanın KABULÜ ile; -Bafra İcra Müdürlüğü'nün ... Esas sayılı icra takibine konu 25.000,00 TL bedelli , keşidecisi davacı ... olarak görünen 01/06/2012 keşide tarihli, 01/09/2012 vade tarihli, lehdarı Davalı ... olarak görünen bir adet bono nedeniyle asıl alacak ve fer'ileriyle birlikte davacının davalıya borçlu olmadığının tespitine, -Bilirkişi incelemeleri sonucunda imzanın davacı borçluya ait olmadığı hususunda kesin kanaat bildiren rapor alınamadığı, alacaklının üzerinde ispat yükü olması nedeniyle imzanın davacıya ait olmadığının kabul edildiği anlaşılmakla bu hali ile davalı alacaklı aleyhine kötü niyet tazminatına hükmedilmesine yer olmadığına, " karar verilmiştir.Hüküm davalı vekili tarafından istinaf edilmiştir.
 İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davacının takibe konu 01/06/2012 tanzim, 01/09/2012 vade tarihli ve 25.000,00-TL tutarlı bononun keşideci-borçlusu olduğu, davacının bonodaki imzanın kendisine ait olmadığından bahisle menfi tespit isteminde bulunduğu, davanın yetkili mahkemede açıldığı, mahkemece aldırılan ve denetime elverişli bulunan Adli Tıp Kurumu Fizik İhtisas Dairesi'nin 14/07/2021 tarihli raporunda, "Davacı ...'nun mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından mevcut mukayese imzalarına kıyasla eli ürünü olup olmadığı yönünde tespite gidilemediği." tespitlerine yer verildiği, konuyla ilgili başlatıldığı anlaşılan Bafra Cumhuriyet Başsavcılığı'nın 2015/4079 Sor. sayılı dosyası kapsamında aldırılan Samsun Kriminal Polis Laboratuvarı Müdürlüğü'nün 10.02.2016 tarihli raporunda da dava konusu bonodaki imzanın davacıya aidiyetinin tespit edilemediği, bu durumda raporlar arasında çelişki olmadığı ve
 mahkemece yeniden rapor alınmamasında usule aykırılığın bulunmadığı; tüm bu hususlar dikkate alındığında bonodaki imzanın davacı tarafından inkar edilmesi ve imzanın davacıya aidiyetinin tespit edilememesi karşısında mahkemece davanın kabulüne karar verilmesinde isabetsizlik bulunmadığından davalı vekilinin istinaf isteminin reddine karar verilmiştir.
@@ -219,6 +243,8 @@ Davacı tarafça Konya ... İcra Müdürlüğü'nün ... E.
 
 ## Adana BAM 9. HD 2023/1440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985125000)
+
 Davalı vekili cevap dilekçesi ile; öncelikle mahkemenin yetkisiz olduğunu, gerek dava konusu takip ile satışı talep olunan ipotekli taşınmazın bulunduğu yer olması, gerek müvekkili şirketin Ticaret Sicili'nde kayıtlı resmi şubesi olması ve gerekse de davacı tarafın iddialarının dayanağını oluşturan akaryakıt ticaretinin de fiilen gerçekleştirildiği ve bu hali ifa yeri olması sebebi ile; yine usulüne uygun bir icra takibi mevcut olmadığından yetkili Mahkemenin ...
 
 …
@@ -231,6 +257,8 @@ Ağrı 2. Asliye Hukuk Mahkemesi'nin ... Esas, ... Karar sayılı dosyasının i
 
 ## İstanbul BAM 14. HD 2023/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937731200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...İİK'nın 72/son. maddesinde menfi tespit davasının, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi davalının yerleşim yerinde de açılabileceği düzenlenmiştir.Davalının yerleşim yeri Mahkememiz yetki alanında bulunmadığı gibi takibin yapıldığı yer itibariyle de Mahkememiz yetkili bulunmamktadır.
 
 …
@@ -241,6 +269,8 @@ HMK'nın 6. maddesine göre genel yetkili mahkeme, davanın açıldığı tariht
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2023/1249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947483000)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacıların müvekkili bankanın ... Şubesinin müşterisi olduğunu, yine ...
 

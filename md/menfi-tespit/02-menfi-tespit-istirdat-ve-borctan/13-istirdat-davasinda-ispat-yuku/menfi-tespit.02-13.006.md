@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174931200)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu çekin keşidecisinin ... ..., lehdarının ..., ikinci cirantanın ..., üçüncü cirantanın ..., dördüncü cirantanın ise müvekkili olduğunu, davacıların iddiasının ise çekin ... şirketi yetkilisi ...'in çantasından bir anda kaybolduğu veya çalındığı yönünde olduğunu, çekin kaybolduğu iddia edildiğine göre ilk şüphelinin de ... olması gerektiğini, çünkü ... şirketinden sonraki cirantanın ... olduğunu, ...'ün ise dava konusu çekin keşidecisi ... ...
 
 …
@@ -39,6 +41,8 @@ Davalı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 21. Asliye Ticaret 
 
 ## İstanbul BAM 19. HD 2025/1032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145745100)
+
 GEREKÇE: Dosya incelendiğinde, davanın İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu 15/01/2015 vadeli 38.000,00 TL bedelli bono yönünden ... İnş. Yatırım İç Ve Dış Ticaret A.ş. Aleyhine açılan menfi tespit davası ile davalı ... TİC. LTD. ŞTİ. Aleyhine açılan istirdat talebinden ibaret olduğu görülmüştür. İlk derece mahkemesince "...Davacı ile davalı ... İnş. Yatırım İç Ve Dış Ticaret A.Ş arasında Büyükçekmece ... Noterliği'nin 12/11/2014 tarih ... yevmiye numaralı İstanbul İli, Esenyurt İlçesi, ... Köyü, ... üstü mevkiinde ve ... ada, ... sayılı parselde bulunan 10. Kattaki 102 numaralı, 10. Kattaki 107 numaralı, 10. Kattaki 110 numaralı, 10. Kattaki 111 numaralı ve 9 kattaki 98 numaralı bağımsız bölümlerin tamamının 80.000,00-TL bedel ile ...'e satmayı vaad ettiği Satış Vaadi Sözleşmesi imzalandığı anlaşılmıştır. Taraflar arasındaki iş bu uyuşmazlığın davacı tarafından davalı ... İnş.
 Yatırım İç Ve Dış Ticaret A.Ş ile yapılmış olan satış vaadi sözleşmesine istinaden davaya konu senedin davacı tarafından düzenlenerek iş bu davalıya bakiye satış bedeli olarak verildiğinin iddia edildiği ancak satış vaadi sözleşmesine istinaden iş bu davalının edimini yerine getirmeyerek satış vaadi sözleşmesine konu taşınmazı davacıya devretmemesinden ötürü davaya konu senedin davalılara karşı borç doğurmayacağı iddiasından kaynaklandığı anlaşılmıştır. Satış vaadine konu taşınmazın aktif ve pasif tapu kayıtları incelendiğinde, davacı ile davalı ... İnş. Yatırım İç Ve Dış Ticaret A.Ş adına kayıtlı olmadığı anlaşılmıştır. Davaya konu satış vaadi sözleşmesi incelendiğinde ise; satış vaadine konu taşınmazın bedelinin peşinen ve nakden alındığının beyan edildiği görülmüştür.Kambiyo senedi niteliğinde olan bono, düzenlenmesine esas teşkil eden temel ilişkiden bağımsız, karşı edimin ödenmesi şartına bağlanamayan, kayıtsız şartsız bir bedelin ödenmesi taahüdünü içeren mücerret (soyut) bir borç ilişkisini ifade etmektedir. Kambiyo senetlerinde soyutluk prensibinin en önemli işlevi ispat açısından kendisini gösterir.
 Buna göre, bir kambiyo senediyle borç altına giren kimse, borçlu olmadığını iddia ediyor ise bu hususu ispat etmekle yükümlüdür.
@@ -55,6 +59,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının İstinaf talebinin KISMEN
 
 ## İstanbul BAM 12. HD 2025/1020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152396800)
+
 …
 
 : Dava; kambiyo senedine dayalı başlatılan takipde ödenen bedelin davalıdan İİK nın 72/7 maddesi uyarınca istirdadına ilişkindir. Genel olarak menfi tespit(istirdat) davalarında ispat yükü davalı alacaklıdadır. Ancak genel kuralın aksine senede dayalı borç ilişkilerinde ispat yükü senet borçlusundadır. TTK'nın 776/1-b maddesi uyarınca bono kayıtsız ve şartsız bir bedel ödemek vaadini içerir. Bonoda yer alan taahhüdün herhangi bir kayda ve şarta bağlanamaması nedeniyle bono, temel olarak TBK'nın 18. maddesi anlamında soyut borç tanıması (ikrarı) içeren bir kambiyo senedidir. Bono senedine karşı ileri sürülecek bedelsizlik iddiasında bulunan borçlu senedin bedelsiz kaldığını ispat etmek zorundadır. İspat yükü borçludadır. Ancak, senede “...” v.eya “..” kaydı yazılmışsa bu kayıtların aksinin savunulması senedin talili (nedene, illete bağlanması) anlamına gelir ki böyle bir durumda kanıt yükümlülüğü yer değiştirir. Senedi talil eden, iddiasını kanıtlamak yükümlülüğü altına girer.
@@ -66,12 +72,16 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2025/927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161946900)
+
 İspat yükü davacıda olup, davacı iddiasının dava değeri göz önüne alındığında da, HMK 201. maddesi gereğince yazılı belge ile ispatı gerektiği, davalı tarafın tanık dinlenilmesine muvafakati bulunmadığı, bu nedenle tanık dinlenemeyeceği, davacının sadece envanter defterinin ibraz edildiği ve dava konusu çeklere ilişkin kayıtlar bulunmadığı, diğer defterlerini ibraz etmediği, ispat yükünün davacıda olması ve HMK 222/3 maddesi gereğince davacının usulüne uygun tutulmuş tüm defterlerinin ibraz edilmemesinin sonuca etkisi bulunmadığı, çeklerin bedelsiz olduğu, teminat çeki olduğu iddialarının somut ve kesin delillerle ispatlanamadığı ,davanın reddi gerektiği anlaşılmıştır.Tüm bu açıklamalara göre, davacılar vekilinin esasa ilişkin istinaf sebeplerinin yerinde olmadığı, ayrıca davaya istirdat davası olarak devam edilmesi gerektiğine ilişkin olarak;mahkemece icra dosyalarının infazen kapatıldığı hususunun dikkate alındığı, yapılan ödeme ve tahsilat bilgilerine gerekçede yer verildiği ve ispatlanamayan davanın reddine karar verildiği , davanın İİK 72/6 maddesi gereği kendiliğinden istirdat davasına dönüştüğü , bu durum nedeniyle mahkemece ayrıca yapılması gereken bir usul işlemi
 bulunmadığı dikkate alındığında davanın istirdat davası olarak görülmesi gerektiğine dair istinaf sebebi de yerinde ve sonuca etkili görülmemiştirDavacılar vekilinin; "icra yolu ile satışı yapılan...'ye ait taşınmazın üzerine ihtiyati tedbir amaçlı davalıdır şerhi konulması, çekin istirdadı , yolsuz tescil işleminin iptali" talepleri ise eldeki davanın konusu olmadığı gibi ve HMK 357. maddesi uyarınca istinaf aşamasında yeni talepler ileri sürülemeyeceğinden değerlendirme yapılmamıştır.Mahkemece sonuç itibariyle davanın reddi kararı yerinde ise de mahkeme gerekçesi düzeltildiğinden davacılar vekilinin istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince kısmen kabulü ile kararın kaldırılarak yeniden "davanın reddine" karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davacılar vekilinin istinaf isteminin KISMEN KABULÜ ile,2- BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİnin 08/02/2024 tarih, 2017/599 E., 2024/162 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2025/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156233700)
 
 Davalı ... süresi içerisinde cevap dilekçesi sunmamış olup, vekili aracılığı ile sunduğu 28/09/2018 tarihli beyan dilekçesi ile: davalının şehir dışında olması sebebi ile tebligattan haberdar olmadığını, hak kaybının önlenmesi, adil yargılanma ve hakkaniyet ilkeleri gereğince inkarın ispatı açısından delillerini sunmak üzere taraflarına ek süre verilmesini talep etmiştir.
 
@@ -82,6 +92,8 @@ Davaya dayanak çekin asıl davada eser sözleşmesinden kaynaklı olarak avans 
 çekin tahsil tarihi itibariyle 17.110.00.TL'sı yönünden avans faiziyle birlikte asıl dava davalısı ve birleşen dava davalısı ... şirketi tarafından birlikte iadesinin gerektiği dikkate alınarak mahkemece davacı tarafından açılan asıl ve birleşen davanın kısmen kabulü ile 17.110.00.TL'nın asıl dava davalısı ve birleşen dava davalısınından çek tahsil tarihi olan 23.07.2018 tarihinden itibaren işleyecek avans faizi ile birlikte müştereken ve müteselsilen alınarak asıl dava ve birleşen dava davacısına verilmesine karar verilmesi gerekirken yukarıda yazılı yanlış gerekçe ile birleşen davanın reddine, asıl davada ise çek tahsil tarihinden itibaren faiziyle birlikte tahsili belirtilmeden yazılı şekilde kısmen kabul kararı verilmesi usul ve yasaya aykırı olup, doğru görülmemiştir.
 
 ## İstanbul BAM 43. HD 2025/718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157345200)
 
 İcra Hukuk Mahkemesi'nin 2017/250 Esas sayılı dosyada takibin iptali için açtığı davanın reddine karar verilmesinden sonra dosya istinaf incelemesindeyken 14.09.2018 tarihinde davacı tarafından 583.667,20 TL ödeme yapılması üzerine 18.09.2018 tarihinde icra dosyası infaz olarak kapatılmıştır.Asıl davada davacı, iradesi sakatlanarak borç altına sokulduğunu, davalı tarafından alacaklı sıfatı ile takibe konan bonoların teminat senedi niteliğinde olup, kambiyo vasfı bulunmadığını, bu nedenlerle borçlu olmadığı bir parayı icra dosyasına ödemek mecburiyetinde kaldığını ileri sürerek ödemiş olduğu paranın iadesini talep etmiştir.
 Buna göre asıl dava, İcra ve İflas Kanunu'nun (İİK) 72/7. maddesine dayalı istirdat istemine ilişkin olup, maddeye göre takibe itiraz etmemiş veya itirazın kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde umumi hükümler dairesinde mahkemeye başvurarak paranın geri alınmasını isteyebilir.Birleşen davada davacı, iradesi sakatlanarak, kandırılmak suretiyle borç altına sokulduğunu, davalının 2.000.000 TL tutarındaki borçtan kalan miktarın ödenmesini istemesi üzerine taşınmazlarını satın alan kişilerin tasarrufun iptali davasına muhatap edileceği ve bu nedenle şahsi olarak da itibarsızlaşacağı korkusu ile "20.10.2015 tarihli sözleşmeden kaynaklanan kefalet borcu ödemesi" açıklamasıyla 21.09.2018 tarihinde davalıya ait banka hesabına 576.100,00 TL ödeme yaptığını belirterek, bu ödemenin haksız ve sebepsiz yere olduğu iddiasıyla iadesini talep etmiştir. Buna göre birleşen dava, Türk Borçlar Kanunu'nun (TBK) 77.maddesinde yer alan sebepsiz zenginleşmeye dayalı ödenen bedelin iadesi istemine ilişkindir.
@@ -98,6 +110,8 @@ Maddesi gereği aval veren, kimin için taahhüt altına girmişse aynen onun gi
 KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Asıl ve birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152232000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkili ile asıl borçlu şirket arasında akdedilen genel kredi sözleşmelerinde kefil olduğunu, kredi alacağının tahsili için icra takibi başlatıldığını, davacının kefaletten ibra edilmesi veya asıl borçlu şirketin müvekkiline olan borcunun sona ermesi gibi bir durum bulunmadığını, müşteriye yeni kredi kullandırımının yeni bir kredilendirme işlemi neticesinde değil önceki genel kredi sözleşmesi kapsamında gerçekleştirildiğini, kefilin sorumluluğu açısından bu durumun bir değişikliğe neden olmadığını bildirerek davanın reddini istemiştir.
 
@@ -118,6 +132,8 @@ Davacı yan davalı banka ile dava dışı asıl borçlu şirket arasında akded
 Hal böyle olunca, mahkemece ispat yükü üzerinde bulunan davalı bankanın dava konusu icra takibi ile tahsilini talep ettiği alacağın davacının kefalet imzasının bulunduğu 04/12/2007 tarihli genel kredi sözleşmesinden kaynaklandığını usulüne uygun delillerle ispatlayamadığı, takibe konu borç nedeniyle davacının davalıya borçlu bulunmadığı, icra takibi sırasında maaş haczi sonucu ödediği 375,00 TL'nin, yapılan bu ödemenin alacağın temliki tarihinden önce yapılması nedeniyle temlik eden davalı bankadan istirdatı gerektiği gözetilmeden yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
 
 ## İstanbul BAM 44. HD 2025/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140026000)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davacı ....Şti. tarafından davalı ... Ltd.Şti.’ne açılan menfi tespit davasının Kabulü ile; Davaya konusu, davacı Davacı ....Şti. 'nin, keşidecisi olduğu ...
 
@@ -150,6 +166,8 @@ Davacıların istinaf başvuru taleplerinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127577200)
+
 İLK DERECE MAHKEMESİNİN KARARI: İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 08/10/2024 tarihli 2024/262 E. - 2024/726 K. sayılı kararıyla; "...
 
 …
@@ -161,6 +179,8 @@ Bu doğrultuda; ilk derece mahkemesinin, hangi mahkemenin görevli olacağı yö
 HÜKÜM: Gerekçesi ayrıntılı kararla açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜNE,-Davacı vekilinin istinaf başvurusunun esasa dair istinaf talepleri incelenmeksizin HMK'nin 353/1-a-3. Maddesi uyarınca İSTANBUL ANADOLU 11. ASLİYE TİCARET MAHKEMESİ'nin 08/10/2024 tarihli, 2024/262 Esas 2024/726 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142647900)
 
 Davanın her aşamasında davacının iddia ettiği borca müvekkil şirketçe itiraz edilmiştir. İş bu mutabakatta şirket yetkilisi müvekkil tarafından imzalanmamıştır. Kaşede müvekkil şirket kaşesi degildir.Mutabakat metnini iddia eden taraf ise davacı taraftır. Alacağını ispat için dayandığı bu belge müvekkil hiç imzalamadığından müvekkilin eline hiç geçmemiştir.İddiasını ispat külfeti ise Davacı taraftadır.Davacı taraf başından beri inkar ettiğimiz, kabul etmediğimiz bu belgenin aslının bizde oldugunu beyan etmesi kabul edilemez. 5.İtirazın iptali davalarında borçlu borcun olmadığını iddia ettiğine göre yokun ispatı mümkün olmadığından, kural olarak ispat yükü alacaklıya aittir. zira hukuki ilişkin varlığını ispat yükü alacaklıda olduğundan alacaklı hukuki ilişkinin yani borcun varlığını kanıtlamak durumundadır.Aynı husus menfi tespit ve istirdat davalarında da geçerlidir. Menfi tespit davasında ispat yükü kural olarak davalıya (alacaklıya) düşer. Borçlu ödeme emrine itiraz ederek borçlu olmadığını bildirdiği halde, icra takibi ilamsız icra usulüne göre (şu veya bu şekilde) kesinleşmiş ise, borçlu davacı açacağı menfi tespit davasında borçlu olmadığını ispat ile yükümlü değildir.
 Bu halde, alacaklı olduğunu alacaklının (davalının) ispat etmesi gerekir . Nitekim bu davada davacı borcun olmadığını iddia ettiğine göre yokun ispatı mümkün olmadığından kural olarak ispat yükü alacaklıya aittir. Zira hukuki ilişkin varlığını ispat yükü davalı alacaklıda olduğundan alacaklı hukuki ilişkinin yani borcun varlığını kanıtlamak durumundadır.6.Doktrinde hakim olan görüşe göre de temel borç ilişkisi faturayı veren kişi tarafından kanıtlanmalıdır.Fatura sözleşmenin ifa safhası ile ilgili olup mutlaka bir sözleşmeye dayanmalıdır.

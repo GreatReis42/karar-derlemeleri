@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 4. HD 2024/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997087200)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; Haksız icra takibi sebebiyle maddi ve manevi tazminat istemine ilişkindir. Haciz işleminin, borçlu olmadığını bildiği kişi veya borçluya ait olmadığını bildiği eşyaya yönelik yapılması durumunda haksız haciz söz konusu olur. 6098 Sayılı TBK'nun 50. maddesi gereğince; haksız fiilden kaynaklanan tazminat davalarında kural olarak gerçek zarar ilkesi geçerli olup zararın kanıtlanması davacı tarafa, hükmedilecek tazminatın miktarının belirlenmesi ise hakime aittir (Yargıtay 4 HD'nin 2021/17980 E. - 2022/9874 K. Sayılı ilamı).Haciz isteminin dayanağının bir hak veya alacak olması ve haciz tarihinde mevcut bulunması gerekir. Aksi halde, haksız bir haciz ve buna bağlı olarak da sorumluluk söz konusudur. Eylem ile zararlı sonuç arasında uygun sebepsellik bağının bulunması gerek ve yeterlidir.Haciz isteyen alacaklı haksız çıktığı takdirde, borçlunun ve üçüncü şahsın bu yüzden uğrayacakları bütün zararlardan kusursuz olarak sorumludur.
@@ -36,6 +38,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 44. HD 2024/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018576300)
+
 6361 Sayılı Kanun Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmeliğinin 8.maddesini gözeterek, alacağının vadesinde ödenmediği, sorunlu hale geldiği, kambiyo senedi ilgililerine finansman sağlamadığı ve muhasebe kayıtlarında, "alınan teminatlar" hesabına kaydettiği, ayrıca, icra dosyası incelendiğinde, bono üzerindeki 1.000.000,00.TL tutarındaki bedel üzerinden değil, davalı faktoring şirketinin asıl alacağını teşkil eden, ödenmeyen çeklerin toplam tutarı (297.624,69.TL) üzerinden takip talebinin başlatıldığı, takibe konu senedin teminat senedi şartlarını taşımamakla birlikte sözleşme tarihinde düzenleşmiş olması ve sözleşmedeki edimlerin yerine getirilmesi için ek teminat olarak tevdi edildiği anlaşıldığı, davalı faktoring şirketinin 6361 sayılı kanun Faktoringi işlemlerinde uygulanacak usul ve esaslar hakkında yönetmeliğin 8.mad. gözetilerek alacağın vadesinde ödenmediği, sorunlu hale geldiği, kambiyo senedi ilgililerine finansman sağlamadığı, ve muhasebe kayıtlarında alınan teminatlar hesabına kaydettiğinin tespit edildiği, icra takibinin bono üzerinde yazılı olan bedel üzerinden değil davalı faktoring şirketinin asıl alacağını teşkil eden ödenmeyen çeklerin
 toplam tutarı üzerinden takibin başlatıldığı belirtilmiştir. Faktoring İşlemlerinde Uygulanacak Usul ve Yönetmeliğin 8.maddesine göre faktoring şirketinin ek teminat olarak kambiyo senedi alması mümkün ise de bu senedin tahsile konu edilebilmesi için alacağın vadesinde ödenmeyip sorunlu hale gelmesi gerekmektedir. Alacaklı faktoring şirketi tarafından Beşiktaş ...
 
@@ -45,6 +49,8 @@ Tüm bu nedenlerle davacıların istinaf başvurusunun 6100 sayılı HMK 353/1-b
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 10. Asliye Ticaret Mahkemesinin 05/04/2021 tarih, 2020/337 E., 2021/276 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2024/617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012549500)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 12.Asliye Ticaret Mahkemesi'nin 16/03/2022 tarih ve 2020/143 Esas - 2022/228 Karar sayılı kararıyla;
 "...Dosya kapsamında; davacı tarafından dava dilekçesi ile birlikte senet örneği sunduğu, sunulan senette ödeme günü kısmının boş olduğu, senet metni içerisinde vade kısmında ise 25.12.2012 tarihinin yazılı olduğu, icra takibine konu edilen senette ise ödeme günü kısmında 25/12/2014 tarihinin yazılı olduğu, senet metni içerisindeki vade kısmında ise 25/12/2014 tarihinin yazılmış olduğu, mahkememizce Adli Tıp Kurumu'ndan alınan raporda, "metin kısmandaki vade tarihi yıllar hanesi birler basamağında evvelce mevcut "2" rakamının farklı fiziki evsafta bir kalem kullanılarak sürşarj yöntemi ile "4" rakamına dönüştürülmüş olduğu" hususunun tespit edildiği, dolayısıyla senet üzerinde rakam kısmında değişiklik yapılmış olduğu, fakat değişikliğin, davacı-keşideci tarafından imza-paraf yoluyla onaylanmadığı, bu durumda, HMK 207.maddesi uyarınca senedin değişiklik öncesi durumuna göre değerlendirme yapılması gerektiği, önceki haline göre senet vadesinin 25.12.2012 olduğu, icra takibinin 16/12/2016 tarihinde başlatıldığı, takip ve vade tarihi arasında 3 yıldan fazla bir sürenin geçtiği, TTK 749.madde uyarınca belirlenen sürenin tamamlandığı, davacının itirazının yerinde olduğu, senedin
@@ -62,6 +68,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 
 
 ## Kayseri BAM 6. HD 2024/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004568400)
+
 Davalı vekili cevap dilekçesinde özetle; dava değerinin 747.382,00-TL'dan gösterildiğini oysaki Kayseri Genel İcra Dairesi'nin ... Esas sayılı dosyasında takipte kesinleşen miktarın yani menfi tespit davasına konu harcın miktarının 975.800,17-TL olduğunu, eksik harç ikmal edilmeden, davaya devam edilmesinin mümkün olmadığını, eksik harcın ikmali için davacı tarafa kesin süre verilmesini, harcın, verilen kesin sürede ikmal edilmemesi durumunda, dava şartlarından olan harcın ikmal edilmemiş olması nedeniyle davanın reddine karar verilmesini, ikame olunan davanın diğer bir mahkeme olan Kayseri 4.
 
 …
@@ -78,6 +86,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin is
 
 ## İstanbul BAM 44. HD 2024/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017867400)
+
 Asliye Ceza Mahkemesinin 2013/101 Talimat sayılı dosyasında vermiş olduğu ifadesinde “ Ben sanıktan aldığım borcu zaten faizi ile ödedim, her ödediğinde kendisinden makbuz alıyordum” ve dava dilekçesinde senetlerin borç karşılığı alındığının ve taşınmazların ise teminat amaçlı verildiğinin ifade edildiği, taraflar arasında sadece gayrimenkul satışı yapılmadığı, aralarında başkaca ticari işleri ve aralarında hesap ilişkisinin bulunduğu sonucuna varıldığı, bu durumda, davacının ödemeyi ispat yükü altında olduğu ve ödemeyi de kanıtlayamadığından davanın 31/12/2008 Tanzim 15/01/2009 vade tarihli 43.000-TL bedelli ve ayrıca aynı tanzim tarihli 15/02/2009, 15/03/2009, 15/04/2009 vade tarihli 70.000'er TL bedelli senetler yönünden reddine karar verilmesi gerekirken kabulüne karar verilmesi doğru olmadığından davalı ... vekilinin istinaf başvurusunun kısmen kabulü HMK 353/1.b.2 maddesi gereğince, ilk derece mahkemesinin kararının kaldırılmasına, davanın kısmen kabulüne, davanın kabul edilen kısmı yönünden kötüniyet tazminatı talebinin reddine, takipten sonra açılan menfi tespit davasında ilk derece mahkemesince ihtiyati tedbir kararı ile İİK 72/3 maddesi gereğince, icra veznesine yatacak
 paranın alacaklıya ödenmemesine karar verilerek ihtiyati tedbir kararı infaz edildiğinden, davalı lehine alacağını geç almasından dolayı İİK 72/5 maddesi gereğince takip tarihine göre %40 oranında tazminata hükmedilmesine, diğer davalı vekilinin istinaf başvurusunun HMK 353/1.b.1.maddesi uyarınca esastan reddine karar verilmiştir.
 
@@ -86,6 +96,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... ve ....A
 …
 
 ## İstanbul BAM 16. HD 2024/390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006625700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 6.Asliye Ticaret Mahkemesi'nin 11/11/2021 tarih ve 2021/402 Esas - 2021/1203 Karar sayılı kararıyla; "... Davalı, davacı tarafa borç verdiğine dair herhangi bir yazılı delil sunmadığı, davalı tarafın iddialarını davacı şirketin yetkililerinin kardeşi olan ... ile borç ödemesine dair yaptığı mesajlaşmalara dayandırdığı, dava dışı ...
 
@@ -97,6 +109,8 @@ Ayrıca, davaya konu takibin kötüniyetli olarak başlatıldığı hususu sabit
 
 ## İstanbul BAM 14. HD 2024/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010717900)
+
 Bu durumda, kefalet sözleşmesinde kefilin sorumlu olduğu miktarın, kefalet türünün kefilin el yazısıyla yazılması kefalet sözleşmesinin geçerlilik şartı olup, bu şarta aykırı olarak düzenlenen sözleşme ile kefilin sorumlu tutulması mümkün değildir. Yasadaki emredici kurala aykırı düzenlenen sözleşme karşısında menfi tespit talebinin ileri sürülmesi için bir süre öngörülmemiştir. Bu nedenle, geçersiz sözleşmeden sonra bir süre kefilin sessiz kalması veya kredinin kullandırılması geçersiz sözleşmeyi geçerli hale getirmez. Açıklanan bu nedenlerle, davacının geçersiz kefalet nedeniyle kefil sıfatıyla borçtan sorumlu olmadığının kabulü gerekir. Diğer yandan, kanunun tanıdığı imtiyaz yetkisi ile bankacılık faaliyetini yürüten davalı bankanın, sözleşmenin düzenlenmesi sırasında yasada emredilen geçerlilik koşullarını denetlemesi ve yasanın emredici hükümlerine uygun şekilde sözleşmeler düzenleyerek kredi alacağını teminat altına alması gerekir. Belirtilen şekilde işlem yapılmadan, geçersiz şekilde oluşturulan sözleşme ile feri nitelikte borç üstlenen kefilin sorumlu tutulmasını hukuk düzeni himaye etmez.
 Bu hukuki açıklamalar ışığında yapılan değerlendirme sonucunda, kefilin sorumlu olduğu azami miktar ile kefalet tarihi ve müteselsil kefalet ibaresinin davacının eli ürünü olmaması nedeniyle 17.07.2012 tarihli 500.000 TL limitli sözleşmenin geçersiz olup, mahkemece davacının borçlu olmadığının tespitine karar verilmesi yerinde olduğundan, davalı vekilinin bu yönlere ilişkin istinaf başvuru nedenleri yerinde görülmemiştir.Ancak, İİK'nın 72/5.maddesinde; "Dava borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırşa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde yirmisinden aşağı olamaz." düzenlemesi bulunmaktadır.
 
@@ -105,6 +119,8 @@ Belirtilen hükme göre borçluyu menfi tespit davası açmaya zorlayan takip ha
 HÜKÜM: Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere:Davalı vekilinin istinaf başvurusunun kısmen kabulü ile HMK'nın 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının kötü niyet tazminatı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## Bursa BAM 13. HD 2024/271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209535900)
 
 Davalı vekili cevap dilekçesinde; ara buluculuk dava şartı yerine getirilmeden dava ikame edilmiş olması nedeniyle davanın usulden reddi gerektiğini, açılan davayı kabul etmediklerini, davacı .... Turizm Gıda San.ve Tic.Ltd.Şti., "....Balıkesir” adresinde bulunan .... ....
 

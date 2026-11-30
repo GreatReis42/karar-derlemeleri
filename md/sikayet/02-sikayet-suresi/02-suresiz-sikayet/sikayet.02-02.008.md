@@ -22,17 +22,23 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2010/12244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65681200)
+
 Yukarıda belirtildiği üzere, bu durumda M.-E.İş Ortaklığının tüzel kişiliği olmadığından ve dolayısiyle hakkında takip yapılamayacağından takipte borçlu olarak gösterilmesinin bir geçerliliği yoktur.Bu husus kamu düzenine ilişkin olup süresiz şikayete konu yapılabilir. Ortaklığı oluşturan ve hakkında takip başlatılan M.İnş.ve Tic.A.Ş. icra mahkemesine başvurarak kendisi adına yapılan 25.5.2009 tarihli tebligatın usulsüzlüğünü ileri sürmüştür. Şikayet konusu yapılan 25.5.2009 tarihli ödeme emri tebligatı, M.-Erka İş Ortaklığı adına çıkarılmış olup, şikayetçi borçlu şirket adına takip dosyasından çıkarılan 25.5.2009 tarihli ödeme emri tebligatı ise bila tebliğ iade edilmiştir. Bu durumda borçlu şirket adına yapılan bir tebligat bulunmamaktadır. Adi ortaklık adına gönderilen tebligatın da yukarıda belirtilen nedenlerle bir geçerliliği bulunmadığından, şikayetçinin bu tebligatın usulsüzlüğünü ileri sürmesinde bir hukuki yararı bulunmamaktadır. Mahkemece şikayetle ilgili olarak borçlu şirketin kendisine yapılmış ve usulsüzlüğünü ileri sürebileceği bir tebligat bulunmadığından istemin reddi yerine yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/26472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69457700)
+
 Borçlu G.Y.ın senedin tanzim tarihinde ehliyetinin bulunmadığı iddiası kamu düzenine ilişkin olup süresiz şikayet yolu ile icra mahkemesinde her zaman ileri sürülebilir. Mahkemece borçlunun bu şikayetinin esasının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde sonuca gidilmesi doğru olmadığı gibi borçlunun kıymet takdiri tebligatının usulsüz olduğu yönündeki şikayeti hakkında da olumlu olumsuz bir karar verilmemesi de isabetsizdir.
 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/14998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68104100)
 
 Mahkemece, borçlu adına 15.06.2006 tarihinde 103 davetiyesi tebliğ edildiğinden bu tarih itibariyle yasal 7 günlük süre içerisinde başvuruda bulunulmaması nedeniyle şikayetin reddine karar verilmiştir. Borçlu, temyiz aşamasında takip konusu ilamda kendisinin vekille temsil edildiğini, bu sebeple, tüm tebilgatların vekile yapılması gerektiğini belirterek 103 davetiyesinin vekile gönderilmediğini bu sebeple kendisine gönderilen bu tebligatın geçersiz olduğunu ileri sürmüştür.
 
@@ -42,12 +48,16 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2007/21814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74650600)
+
 İncelenen yasada bu aylıkların haczedilemeyeceğine ilişkin bir hüküm yoktur. Ne varki, İİK.nun 82/10 maddesi belirgin biçimde “Bir muavenet sandığı veya cemiyeti tarafından hastalık zaruret ve ölüm gibi hallerde bağlanan maaşların haczedilemeyeceğini açıklamıştır. 2022 Sayılı Yasanın tümüyle değerlendirilmesinde bu gelirin 65 yaşını doldurmuş kimsesiz hiçbir geliri olmayan ve 18 yaşını doldurmuş başkasının yardımıyla hayatını devam ettirmek zorunda olan ve yasada aranan koşullara sahip sakatların hayatlarını devam ettirebilmeleri için Devlet tarafından verilen bir aylık olduğu bu haliyle yasanın salt başlığındaki anlatım dahi bu tür aylıkların İİK.nun 82. maddesinin 1. fıkrasının 10 bendinde kalan istisnalardan sayılmasını zorunlu kılmaktadır. Dairemizin süregelen içtihatlarında da vurgulandığı üzere bu nevi maaşlarla ilgili haczedilmezlik şikayetleri kamu düzenine ilişkin olup süresiz şikayete de tabidir. Ayrıca belirtelim ki, anılan gelirlerin haczedilmezliğine ilişkin yasada bir hüküm bulunmadığı gibi nafaka alacağı için haczinin mümkün olduğuna ilişkinde herhangi bir kayıt yoktur.
 Bu nedenle 2022 Sayılı Yasadaki koşulları taşıyan her bireyin hayatını ancak en zaruri ölçülerde devamını sağlayacak miktardaki bu gelirlerinin İİK.nun 82/10 maddesi gereğince haczinin mümkün olmadığının kabulü gerekir. Mahkemece yukarıda açıklanan kurallar doğrultusunda haczedilmezlik şikayetinin kabulüne karar verilmesi gerekirken reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/16613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76416800)
 
 İİK.nun 4.m.gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümler. Bu husus, kamu düzenine ilişkin, kesin yetki niteliğindedir. Yasada, koşulları oluşması halinde İİK.nun 79. ve 360. maddeleri bu husustaki (yetki ile ilgili) istisnaları düzenler.
 
@@ -59,6 +69,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/14690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75073500)
+
 İİK'nun 83.maddesinde; "Maaşlar, her nevi ücretler..., borçlu ve ailesinin geçinmeleri için icra müdürünce lüzumlu olarak takdir edilen miktar tenzil edildikten sonra haczolunabilir. Ancak, haczolunacak miktar bunların dörtte birinden az olamaz..." hükmünü içerir. Anılan yasal düzenleme kamu düzeniyle ilgili olup, İİK'nun 16/2.maddesi uyarınca süresiz şikayeti tabidir.
 
 …
@@ -67,6 +79,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2006/6668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75563400)
+
 506 sayılı SSK'nun 121. maddesi gereğince, anılan yasa hükmüne göre bağlanacak gelir veya aylıklar ve sağlanacak yardımlar nafaka borçları dışında haczedilemez. Bu kural kamu düzeni ile ilgili olup buna ilişkin şikayet süreye tabi değildir. Yerleşik Yargıtay uygulaması bu yönde oluşmuştur. (Talih Uyar-Haciz-1990 baskı, syf 728)
 
 …
@@ -74,6 +88,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/5335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74977000)
 
 Müşteki borçlunun 506 sayılı kanunun 121. maddesi nedeniyle maaşının 1/4 ünün haczine yönelik icra müdürünün işlemini icra mahkemesi nezdinde şikayete konu ettiği görülmüştür.Kamu düzenine ilişkin bu şikayet nedeniyle borçlunun süresiz şikayet hakkı olduğu tartışmasız ise de; HUMK'nun 91. ve müteakip maddeleri gereğince şikayetinden aynı kanunun 93. maddesi gereğince her zaman feragat edebilir.HUMK'nun 95/1. madde hükmü gereğince de; feragat ve kabul kat'i bir hükmün hukuki neticelerini hasıl edeceğinden mahkemece bu durumda feragat nedeniyle istemin reddine karar vermek gerekirken kamu düzenine ilişkin olduğundan bahisle işin esasının incelenmesi isabetsizdir.
 
@@ -222,6 +238,8 @@ Bu karara karşı davacı vekili, yasal süresi içinde istinaf kanun yoluna ba�
 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İzmir BAM 8. HD 2026/828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201652700)
 
 Davacı vekili birleşen 2026/62 E. sayılı dosyasına verdiği dava dilekçesinde özetle; müvekkili şirket aleyhine İzmir 1. Asliye Ticaret Mahkemesi ' nin 2024/119 Esas sayılı dosyası ile tazminat davası açıldığını, yargılama esnasında iyi niyetten yoksun ve haksız bir şekilde müvekkili şirketin taşınır , taşınmaz malları ile 3. kişilerdeki hak ve alacaklarına ihtiyati haciz konulmasının talep edildiğini, ilgili kararın İzmir 12.
 

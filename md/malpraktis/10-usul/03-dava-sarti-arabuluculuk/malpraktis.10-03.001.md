@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/15339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212627200)
+
 Davacı vekili dava dilekçesinde; 14.07.2020 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacı taraf ile davalı ... şirketinin arabuluculukta anlaştığını, davalının davacıya ödeme yaptığını ancak anlaşma tarihinden sonra davacının kazadan kaynaklı yaralanmalarına ilişkin yeni operasyonlar geçirdiğini, davacının maluliyetinde artış meydana geldiğini, davalının ödemesinin eksik olduğunu, dava dilekçesinin ekinde sundukları ...
 
 …
@@ -37,6 +39,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/13825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197167300)
+
 Davacı vekili dava dilekçesinde; sigorta kuruluşu tarafından tanzim edilmiş Zorunlu Mali Sorumluluk (Trafik) Sigorta Poliçesi kapsamında sorumluluğu temin edilen aracın 13.07.2020 tarihinde karıştığı kazada dava dışı motosiklet sürücüsü olan davacının yaralanarak malul kaldığını, bu nedenle HMK 107 inci maddesi gereğince belirsiz alacak davası olarak 50,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile davalıdan tahsilini talep etmiş, ıslah ile talebini 341.931,00 TL olarak belirlemiştir.
 
 …
@@ -53,6 +57,8 @@ Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2024/12479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172244100)
+
 Davacı vekili dava dilekçesinde; 07.02.2018 tarihinde davalının zorunlu trafik sigortacısı olduğu aracın kusuru ile sebebiyet verdiği kazada araçta yolcu konumunda olan davacının yaralandığını, sigorta şirketince medikal değerlendirme sonucu kısmi bir ödeme yapıldığını ancak medikal firma tarafından ne kadar maluliyet belirlendiği konusunda taraflarına bilgi verilmediğini, ancak kaza sebebiyle müvekkilinde oluşan maluliyet oranının yükseldiğini, Eskişehir Osmangazi Sağlık Uygulama ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından 09.11.2021 tarihinde düzenlenen raporda özür oranının %24,3 olarak tespit edildiğini ve bu oranın artan maluliyet niteliğinde olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 40.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsilini talep etmiştir.
 
 …
@@ -68,6 +74,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Davacı taraf, davaya konu kazadaki yaralanmasından kaynaklanan maluliyetin zaman içinde arttığı (gelişen durum olduğu), arabuluculuk anlaşmasından sonraki artıştan kaynaklanan zarardan da davalının sorumlu olduğu iddiasıyla eldeki davayı açmış; İtiraz Hakem Heyeti tarafından, arabuluculuk anlaşma belgesinin düzenlenmesinden sonra tıbbi müdahaleye maruz kalan davacının maluliyetinde artış olduğunun sunulan raporda açıkça tespit edilmediği ve raporun yetersiz olduğu gerekçesiyle davanın usulden reddine karar verilmiş; sayın çoğunluk tarafından davacının temyiz itirazlarının reddiyle İtiraz Hakem Heyeti kararının onanmasına karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/8056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112881900)
 
 Davacı vekili dava dilekçesinde; 14.07.2020 tarihinde davacının yolcu olarak bulunduğu davalı nezdinde ZMSS poliçesi olan aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacı taraf ile davalı ... şirketinin arabuluculukta anlaştığını, davalının davacıya ödeme yaptığını ancak anlaşma tarihinden sonra davacının kazadan kaynaklı sakatlıklarına ilişkin yeni operasyonlar geçirdiğini, davacının maluliyetinde artış meydana geldiğini, davalının ödemesinin eksik olduğunu, dava dilekçesinin ekinde sundukları Dokuz Eylül Üniversitesi Tıp Fakültesi Araştırma Uygulama Hastanesi Adli Tıp Anabilim Dalı Başkanlığının 15.09.2021 tarihli raporuna göre davacının % 23 oranında maluliyetinin bulunduğunu, bakiye tazminat talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

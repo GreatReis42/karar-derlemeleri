@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163421300)
+
 Davacı vekili; müvekkilinin ... S.A. isimli İspanya Bankasının Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) izni ile Türkiye'de faaliyet gösteren temsilcisi olduğunu, davalının Samsun 9.
 
 …
@@ -37,6 +39,8 @@ Bu açıklamalardan sonra somut olaya gelindiğinde, davayı yurt dışı şirke
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157087100)
 
 Davacı vekili, müvekkili şirketin kurucu ortağı ve müdürü olan dava dışı ...'ün müvekkili şirketteki hisselerinin tümünü 02.01.2018 tarihinde devretmesiyle müdürlük görevinin sona erdiğini, anılan kişinin asıl borçlu olarak kendisini, avalist olarak da müvekkili şirketi göstererek davalı lehine keşide tarihi 10.10.2017, vade tarihi 05.01.2019 olan 11.000.000,00 TL bedelli bir bono tanzim ettiğini, davalı tarafından... ve müvekkili şirket aleyhine bonoda yazılı tutarın bir kısmı üzerinden (9.500.000,00 TL asıl alacak) icra takibi başlatıldığını, dava dışı ...'e ödeme emrinin tebliği üzerine itiraz edilmemesi nedeniyle anılan kişi yönünden icra takibinin kesinleştiğini ve bu tarihe kadar menfi tespit davası da açılmadığını, bu durumun işbu bonoyu ...’ün tanzim ve imza etmiş olduğunu ortaya koyduğunu, ...’ün müvekkili şirket adına aval verme yetkisinin olmadığını ve müvekkilinin davalıya herhangi bir borcunun bulunmadığını, dava konusu senetteki aval imzasının müvekkili şirketin işletme amaç ve konusu dışında kaldığını, takip dayanağı senetteki fahiş miktarın bile senedin gerçek olmadığını gösterdiğini, takip alacaklısı davalının takibe konu meblağın alacaklısı olabilecek ticari ve
 malî düzeyde olmadığını, bu durumun davalı ile avalist imzasını atan eski şirket müdürü arasındaki muvazaayı ve iş birliğini gösterdiğini ileri sürerek müvekkilinin icra takibinden ve dayanağı bonodan dolayı borçlu olmadığının tespitine, müvekkili şirket yönünden takibin iptaline, davalının %20 oranında kötüniyet tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
@@ -57,9 +61,13 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920492400)
+
 Borçlu şirketin icra mahkemesine başvurusu, şirketin çift imza ile temsil edildiği, senette ise tek imzanın bulunduğu iddiasına ilişkin olup başvuru bu haliyle İİK.'nun 169/1 ve 169/a maddeleri hükümleri uyarınca borca itiraz niteliğindedir. İİK.nun 169/a-6. maddesi ile borçlunun itirazının kabulü halinde, kötüniyeti veya ağır kusuru bulunduğu takdirde alacaklının alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edileceği hüküm altına alınmıştır.
 
 ## Yargıtay HGK 2021/1350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720125200)
 
 Davacı dava dilekçesinde; davalı tarafından kendisi aleyhine Antalya 1. İcra Müdürlüğünün 2008/10170 E. sayılı dosya ile icra takibi yapıldığını, usule aykırı olarak icra takibinin kesinleştiğini, icra takibine dayanak bononun ve imzanın kendisine ait olmadığını belirterek, davalıya borçlu olmadığının tespitine ve davalı aleyhine alacağın %40’ı oranında kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -76,6 +84,8 @@ Antalya 1. Asliye Hukuk Mahkemesinin 02.09.2013 tarihli ve 2011/9 E., 2013/325 K
 Bu durumda özel daire bozma kararına uyulması gerekirken davanın reddine dair önceki hükümde direnilmesi doğru olmadığı için hükmün özel daire kararı gibi bozulması görüşünde olduğumdan hükmün onanması yönünde oluşan değerli çoğunluk görüşüne katılamıyorum.
 
 ## Yargıtay HGK 2020/305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615792400)
 
 Davacı vekili 07.10.2013 tarihli dava dilekçesinde; müvekkili kooperatif hakkında Konya 10.
 
@@ -130,6 +140,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazların
 
 ## Yargıtay 11. HD 2026/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202951100)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin 17.06.2008 tarihinde onaylanmış ana sözleşme ile kurulduğunu, davalı tarafından müvekkili şirket aleyhine 04.08.2009 keşide ve 01.10.2010 vade tarihli 197.000,00 USD bedelli ve 04.08.2009 keşide ve 01.10.2010 vade tarihli 88.500,00 USD bedelli senetlere dayalı olarak...İcra Müdürlüğünün 2013/443 E. sayılı dosyasında, 01.07.2009 keşide ve 28.02.2010 vade tarihli 50.000,00 USD bedelli senede dayalı olarak...İcra Müdürlüğünün 2013/444 E. sayılı dosyasında icra takibi başlatıldığını, senedin düzenleme tarihinde müvekkili şirketin tüzel kişilik kazanmadığını, ayrıca şirket ana sözleşmesine göre ilk on yıl için ortaklar ... ... ve ...'ın şirketi temsile müştereken yetkili kılındığını, takip konusu bononun ise yalnızca ... ... tarafından imzalandığını, takibin kötüniyetli olarak başlatıldığını ileri sürerek müvekkili şirketin borçlu olmadığının tespiti ile senedin ve icra takibinin iptaline, davalı aleyhine %20 oranından aşağı olmamak kaydıyla kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -145,6 +157,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/2786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148098200)
 
 Davacı vekili dava dilekçesinde; davalı tarafından, davacı şirket hakkında, alacaklısı davalı, borçlusu davacı şirket olan, senetlerden dolayı icra takipleri başlatıldığını, toplam 686.000,00 TL'lik 14 adet senedin davalıya verildiğini, davalı tarafından icra takibi başlatılıp başlatılmadığı bilinmeyen 236.000,00 TL'lik senetlerin halen davalı tasarrufunda olduğunu, davacının davalıya hiçbir borcu olmadığını, senetlerin tanzim edildiği 20.11.2009 tarihinde davalı ...'ın, şirketin 3 kişilik yönetim kurulu üyelerinden bir tanesi olduğunu, 30.10.2009 tarihinde yapılan genel kurulda da davalı ...'ın, şirket yönetimine girdiğini, yönetime girdikten 20 gün sonra davaya konu senetleri şirketten aldığını, davalı ...'ın, hisselerinden 284 tanesini ...'a 04.08.2008 tarihinde ve 500 tanesini de ...'e 04.08.2008 tarihinde sattığını, bu satışlardan sonra ... ve ...'ün de hisselerinin tamamını 30.10.2009 tarihinde ...
 
@@ -163,16 +177,19 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2024/4274 K.
 
-Davalı ... vekili cevap dilekçesinde; şirketin hakim ortağı Peter John Keagan tarafından şirketi temsilen verilmiş geçerli bir vekaletnamenin olmadığını, davanın zamanaşımına uğradığını, davalının bonoları ciro yolu ile devir aldığını, bonoların borçlusu olan davacı şirket ile lehtar olan davalı alacaklı ... arasındaki itiraz ve def'ilerin müvekkiline karşı ileri sürülemeyeceğini savunarak davanın reddi ile kötü niyet tazminatı istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054996100)
+
+Davalı ... vekili cevap dilekçesinde; şirketin hakim ortağı ... tarafından şirketi temsilen verilmiş geçerli bir vekaletnamenin olmadığını, davanın zamanaşımına uğradığını, davalının bonoları ciro yolu ile devir aldığını, bonoların borçlusu olan davacı şirket ile lehtar olan davalı alacaklı ... arasındaki itiraz ve def'ilerin müvekkiline karşı ileri sürülemeyeceğini savunarak davanın reddi ile kötü niyet tazminatı istemiştir.
 
 …
 
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile iddia, savunma ve tüm dosya kapsamına göre, 6762 sayılı Türk Ticaret Kanunu'nun (6762 sayılı Kanun) şirketle muamele yapmak yasağı başlıklı 334 üncü maddesinde ve 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) şirketle işlem yapma, şirkete borçlanma yasağı başlıklı 395 inci maddesi gereğince şirkete borç verme hususu ile ilgili genel kuruldan izin alınmadığı, davacı şirketin kuruluşundan 7 gün sonra 14.09.2005 tarihinde 370.000,00 TL bedelli bononun, 9 gün sonra 16.09.2005 tarihinde 280.000,00 TL bedelli bononun düzenlendiği, davacı şirketin kuruluşundan hemen sonra davalı ...'e borçlanmasını gerektirecek herhangi bir durumun mevcut olmadığı, Alanya 2.
 Ağır Ceza Mahkemesinin 2008/116 E., 2011/4 K. sayılı ilamında da davalı ...'in şirket ortağı...'ın imzasını taklit etmek suretiyle karar alıp şirket ana sözleşmesinin bazı maddelerini değiştirerek şirket ve amaç konusunu genişlettiği, kendisini şirketi münferiden temsil ve ilzam etmek üzere 10 yıllığına şirket müdürlüğüne atadığı, yapılan bu değişiklikleri ticaret siciline tescil ettirdiği, ticaret sicilinden aldığı yetki belgeleri ile şirket adına tek başına tasarruflarda bulunarak şirketi zarara uğrattığı ve bu nedenle nitelikli dolandırıcılık, resmi belgede sahtecilik suçundan hapis cezası ile cezalandırılmasına karar verildiği, davacı şirketin sahip olduğu mal varlığı ve ticari kayıtları dikkate alındığında, davalı ...'den borç almasını gerektirir ekonomik sıkıntısının bulunmadığı, takibe konu bonoların davacı şirket defterinde kayıtlarının bulunmadığı, davalı ... ve ...'ın senet bedelini ödeyecek ekonomik gelire sahip olmadıkları, bonolardaki ciroların gerçeği yansıtmadığı, icra takibinden sonra alacaklı ...'den 650.000,00 TL asıl alacağın 500.000,00 TL'sini temlik alan davalı ...
-Limited Şirketinin yetkilisinin Fahri Sözkesen olduğu ve temlik işleminin de davalı ...'in yetkili olarak atandıktan 8 gün sonra bilgisi dahilinde yapıldığı, davalı ... ve ...'ın kötü niyetli takip yaptığı gerekçesiyle davacının Adana 4. İcra Müdürlüğünün 2010/6875 E. sayılı icra takibinin dayanağı olan 14.09.2005 düzenleme, 25.05.2007 ödeme tarihli, 370.000,00 TL bedelli, 16.09.2005 düzenleme, 25.05.2007 ödeme tarihli, 280.000,00 TL bedelli bonolar nedeni ile davalılar ..., ..., ... ve ...'a borçlu olmadığının kabulüne, ...'nin temlik etmediği 150.000,00 TL yönünden kötü niyetli takip yaptığı kabul edilerek 150.000,00 TL'nin %40'ına karşılık gelen 60.000,00 TL'nin davalı ...'den alınıp davacıya ödenmesine, ... tarafından başlatılan takipten sonra ... Makina Ltd. Şti., daha sonra da ...'a temlik edilen 500.000,00 TL'nin %40 'ına karşılık gelen 200.000,00 TL tazminatın davalı ...'tan alınıp davacıya ödenmesine, diğer davalılar ..., ... tarafından yapılan icra takibi olmadığı için bu davalılara ilişkin tazminat talebinin reddine, davalı ... Ltd.
-Şti. yargılama sürmekte iken alacağının tamamını davalı ...'a temlik ettiği için bu davalı yönünden hüküm kurulmasına yer olmadığına karar verilmiştir.
+Limited Şirketinin yetkilisinin ... olduğu ve temlik işleminin de davalı ...'in yetkili olarak atandıktan 8 gün sonra bilgisi dahilinde yapıldığı, davalı ... ve ...'ın kötü niyetli takip yaptığı gerekçesiyle davacının Adana 4. İcra Müdürlüğünün 2010/6875 E. sayılı icra takibinin dayanağı olan 14.09.2005 düzenleme, 25.05.2007 ödeme tarihli, 370.000,00 TL bedelli, 16.09.2005 düzenleme, 25.05.2007 ödeme tarihli, 280.000,00 TL bedelli bonolar nedeni ile davalılar ..., ..., ... ve ...'a borçlu olmadığının kabulüne, ...'nin temlik etmediği 150.000,00 TL yönünden kötü niyetli takip yaptığı kabul edilerek 150.000,00 TL'nin %40'ına karşılık gelen 60.000,00 TL'nin davalı ...'den alınıp davacıya ödenmesine, ... tarafından başlatılan takipten sonra ... Makina Ltd. Şti., daha sonra da ...'a temlik edilen 500.000,00 TL'nin %40 'ına karşılık gelen 200.000,00 TL tazminatın davalı ...'tan alınıp davacıya ödenmesine, diğer davalılar ..., ... tarafından yapılan icra takibi olmadığı için bu davalılara ilişkin tazminat talebinin reddine, davalı ... Ltd. Şti. yargılama sürmekte iken alacağının tamamını davalı ...'a temlik ettiği için bu davalı yönünden hüküm kurulmasına yer olmadığına karar verilmiştir.
 
 ## Yargıtay 11. HD 2024/3113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040705800)
 
 Davacı vekili dava dilekçesinde; davacı şirketin eski ortağı olan...'ın şirket hisselerini hisse devir sözleşmesi ile devrettiğini, bu nedenle şirketi temsil ve ilzama yetkili bulunmadığı hâlde eski tarihli olarak davacı şirketin temsilcisi ve müdürüymüş gibi düzenlenen senetleri kefil olarak imzaladığını, bu şekilde tanzim edilen ve takibe konu edilen 30.03.2013 tanzim tarihli olarak düzenlenen 28.07.2013 vadeli, 400.000,00 TL bedelli ve yine 30.03.2013 tanzim tarihli olarak düzenlenen 03.08.2013 vadeli, 400.000,00 TL bedelli senetlerin gerçek borç senedi olmadığını ve dolandırma kastıyla sahte olarak tanzim edildiğini belirterek takibe konu bonolardan dolayı borçlu olunmadığının tespitine karar verilmesini talep etmiştir.
 

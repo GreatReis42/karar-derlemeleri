@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2020/3003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618588700)
+
 Davacı; davalı kurumun, 2012 yılı içerisinde davacı hastanede kemik iliği nakli uygulanan ve tedavi giderlerinin Sağlık Uygulama Tebliği hükümleri doğrultusunda kendilerine fatura edilen hastalarla ilgili olarak, kemik iliği nakli işlem tarihinden 15 gün öncesi ve işlem tarihinden 60 gün sonrasına kadar olan süre içerisinde, serbest eczaneler tarafından karşılanan ilaç reçetelerine ait bedellerin alacaklarından mahsup edildiğinin bildirildiğini, ilgili hastaların ayakta tedavileri kapsamında reçete edilen ve hastanede uygulanan kemik iliği tedavisi ile ilgisi olmayan ve serbest eczaneler tarafından karşılanmış olan 43.030,46 TL tutarındaki ilaç bedelinin kendi alacaklarından mahsup edilmesi işleminin dayanaksız olması sebebi ile öncesinde davalı kuruma yazı ile başvurulduğunu, başvuruya rağmen kesintiye konu tutarın iade edilmediğini belirterek, bu tutarın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
 Davalı; kurumlarınca yapılan işlemlerin Sağlık Uygulama Tebliğine ve ilgili mevzuat hükümlerine uygun olarak yapıldığını, kurumca yapılan işlemlerde herhangi bir hukuka aykırılığın olmadığını savunarak, davanın reddini istemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda birinci ve ikinci bendde açıklanan nedenlerle hükmün HUMK'
 
 ## Yargıtay 13. HD 2019/10465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549314100)
+
 Davacı, 2009 yılı Mart ayı başında geçirdiği kalp rahatsızlığı nedeniyle dava dışı özel hastaneye müracaat ettiğini ve kalp damarlarındaki tıkanıklık nedeniyle 3 adet stent takıldığını ve fakat bu işlemle istenilen sonucun elde edilemediğini, tek seçenek olarak kalp ameliyatının kaldığını, bunun üzerine davalı ... ...
 
 …
@@ -56,6 +60,8 @@ Bu genel açıklamalardan sonra somut olaya bakılacak olursa; yargılama sıras
 SONUÇ: yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/8383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564029100)
 
 Davacı vekili, davacılardan ...’in 07.02.2012 tarihinde yaptırmış olduğu ultrason neticesinde rahminde myom olduğunun tespit edildiğini, davalı doktorlar ... ve ... tarafından diğer davalı ... kuruluşunda gerçekleştirilen muayenesi neticesinde ameliyat olması gerektiği teşhisine ulaşılarak 07.03.2012 tarihinde bu iki davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası dinmeyen büyük acılar çekmesi sonucu başvurduğu davalı hastanede ameliyat sırasında vücudunun içinde gazlı bez unutulduğunun farkedildiğini ve diğer davalı doktor ...’ın da katılımı ile gerçekleşen ve davalı üç doktorun birlikte icra ettiği ikinci bir ameliyat geçirmek zorunda kaldığını, ikinci ameliyattan sonra da karın ağrısı şikayetinin sürdüğünü, yoğun bakıma alınmak zorunda kaldığını, üçüncü bir ameliyat daha geçirdiğini, taraflar arasındaki vekalet ilişkisi gereği davalıların bu yaşanılanlardan sorumlu olduğunu ileri sürerek; toplamda 490.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -77,6 +83,8 @@ SONUÇ:Yukarıda açıklanan nedenle hükmün davacılar yararına BOZULMASINA �
 
 ## Yargıtay 13. HD 2019/6411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515045300)
+
 Davacılar, davalı hastane ve doktorun gözetiminde ...'in dünyaya geldiğini, doğumu sırasında ve doğum sonrasında davalıların kusurlu davaranışları sonucunda bebeğin havale geçirdiğini, kalıcı "Mental Reterdasyon" tanısı konduğunu, gerekli dikkat ve özen gösterilmediği için çocuğun ömür boyu özürlü olarak yaşayacağını ileri sürerek, fazlaya dair hakları saklı tutularak, 10.000,00TL maddi, anne ve baba için 10.000,00TL'şer çocuk için 20.000,00TL manevi tazminatın faizi ile ödetilmesine karar verilmesini istemişlerdir.
 
 Davalılar, kusurları ve ihmalleri bulunmadığını savunarak, davanın reddini dilemişlerdir.
@@ -93,6 +101,8 @@ SONUÇ:Yukarıda açıklanan nedenle hükmün davacılar yararına BOZULMASINA �
 
 ## Yargıtay 17. HD 2014/16623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106653700)
+
 Davacı vekili, davalı tarafın işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın sebep olduğu kazada müvekkilinin yaralandığını açıklayıp 50.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -107,13 +117,17 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair te
 
 ## Yargıtay 15. HD 2011/676 K.
 
-Yargılama sırasında Adli Tıp Kurumu 3. İhtisas Kurulu'ndan, İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyelerinden ve İstanbul Tıp Fakültesi K.B.B Hastalıkları Anabilim Dalı Öğretim Üyesi İsmet Aslan'dan raporlar alınmış, davacı tarafça özel klinikten alınan rapor dosyaya konulmuştur. İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyeleri tarafından verilen 30.03.2009 tarihli raporda davalı doktor tarafından yapılan burun ameliyatlarının estetik amaçlı olduğu belirtilmiş, BK'nın 360. maddesi uyarınca değerlendirme yapmalarının mümkün olmadığı görüşüne yer verilmiştir. Adli Tıp Kurumu 3. İhtisas Kurulu tarafından verilen 14.05.2008 günlü raporda, bir plastik cerrahi uzmanı da heyete katılmış, çok sayıda burun ameliyatı geçirenlerde, buruna ilk ameliyat yapılmış olanlardaki gibi iyi sonuçlar elde edilmesinin mümkün olamayabileceği görüşüne yer verilmiş, doktorun kusurunun olmadığı açıklanmıştır. Özel klinik raporunda ise, davacının yeni operasyona ihtiyacı olduğu belirtilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765561900)
+
+Yargılama sırasında Adli Tıp Kurumu 3. İhtisas Kurulu'ndan, İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyelerinden ve İstanbul Tıp Fakültesi K.B.B Hastalıkları Anabilim Dalı Öğretim Üyesi ...'dan raporlar alınmış, davacı tarafça özel klinikten alınan rapor dosyaya konulmuştur. İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı Öğretim Üyeleri tarafından verilen 30.03.2009 tarihli raporda davalı doktor tarafından yapılan burun ameliyatlarının estetik amaçlı olduğu belirtilmiş, BK'nın 360. maddesi uyarınca değerlendirme yapmalarının mümkün olmadığı görüşüne yer verilmiştir. Adli Tıp Kurumu 3. İhtisas Kurulu tarafından verilen 14.05.2008 günlü raporda, bir plastik cerrahi uzmanı da heyete katılmış, çok sayıda burun ameliyatı geçirenlerde, buruna ilk ameliyat yapılmış olanlardaki gibi iyi sonuçlar elde edilmesinin mümkün olamayabileceği görüşüne yer verilmiş, doktorun kusurunun olmadığı açıklanmıştır. Özel klinik raporunda ise, davacının yeni operasyona ihtiyacı olduğu belirtilmiştir.
 
 …
 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın taraflar yararına BOZULMASINA …
 
 ## Konya BAM 3. HD 2026/2649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234047000)
 
 Davalı ... . vekili cevap dilekçesinde özet olarak; davanın 2 yıllık zamanaşımı süresi içerisinde ileri sürülmemesi nedeniyle zamanaşımı nedeniyle reddine, KTK 97 uyarınca sigorta şirketine kanunda belirtilen evraklar ile müracaat edilmediğini, 29.01.2021 tarihli kazaya karışan ........ plakalı aracın kaza gününde müvekkil şirket ile ZMMS poliçesinin bulunmadığını, davacılarda sürekli maluliyet hali oluşmaması nedeniyle dava konusu taleplerin reddi gerektiğini, davacı ........'ın sürekli maluliyeti olmadığı basit tıbbi müdahale ile geçecek yaralanamasının olduğu atk raporu ile sabit olduğunu, dava konusu kazada kusur durumunun tespitinin gerektiğini, tazminat hesaplaması aktüer sıfatına sahip bilirkişiler tarafından ZMMS Genel Şartları çerçevesinde yapılmasının gerektiğini, poliçe tanzim tarihi itibariyle geçici iş göremezlik tazminatı, bakıcı gideri ve tedavi gideri poliçe teminatı kapsamında olmadığından işbu taleplerin reddinin gerektiğini, müterafik kusur durumunun göz önünde bulundurulmasının gerektiğini, faiz talebinin de hatalı olduğunu, davacıların ceza yargılaması sırasında şikâyetlerinden vazgeçmeleri ya da uzlaşma bildirimlerinin şikâyetçi tarafından dosyaya sunulmasının
 gerektiğini belirterek; öncelikle davanın zamanaşımı nedeniyle reddine, dava şartı eksikliği nedeniyle reddine, husumet yokluğu nedeniyle reddine, aksi durumda esastan reddine, yargılama giderleri ile vekalet ücretlerinin davacılara yükletilmesine karar verilmesini talep ve beyan etmiştir.
@@ -133,6 +147,8 @@ Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yöneli
 
 ## İzmir BAM 4. HD 2026/1371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213631900)
+
 Davalılar .... ve.... vekili cevap dilekçesinde özetle; haksız ve mesnetsiz davanın reddine karar verilmesini, davacının maddi tazminat miktarı netleştiği tarih itibari ile cevap haklarının saklı tutulmasını, dava masrafları ve vekalet ücretinin davacı uhdesinde bırakılmasına ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep ve beyan etmiştir.
 
 …
@@ -149,6 +165,8 @@ Maluliyet yönünden ise; davacının kaza nedeniyle hayati tehlike geçirecek, 
 
 ## Ankara BAM 23. HD 2026/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207985200)
+
 Davacı vekili özetle: Davacının ... olarak teşhis edilen göz hastalığı nedeni ile Hacettepe Üniversitesi Göz Hastalıkları Anabilim Dalında Prof. Dr. ...' ın hastası olarak 13.06.2012 tarihinde tedaviye girdiğini, davacının görme işlevinin azalması nedeni ile uygulanan ilacın göz tansiyonu yapacağını, göz tansiyonun hissedilmeyeceğini, sürekli kontrolü ve müdahale gerektiği konusunda kendisine bilgi verilmeyen, bunun için aydınlatılmış onamı alınmayan hastaya ilaç uygulanmasından sonra yüksek tansiyon nedeni ile göz sinirlerinin harap olduğunun öğrenildiğini ileri sürerek davanın belirsiz alacak davası olarak kabulü ile istenebilir maddi tazminat tutarının tespiti ile şimdilik 10.000,-TL çalışma gücü kaybı karşılığı maddi tazminat ile 50.000,-TL manevi tazminatın poliçe kapsamında olay tarihinden işleyecek ticari faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili: Tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigortası genel şartları uyarınca öncelikli olarak sigortalıya bir tazminat talebinde bulunulup bulunulmadığı tespit edilmesi gerektiğini, eğer dava öncesi davalıya yapılmış bir başvuru yoksa riziko tarihinin davalı şirkete ihbar tarihi olduğunu, dava konusu olayın öncelikle hekim hatasından mı kaynaklandığı yoksa komplikasyon mu gerçekleştiği araştırılması gerektiğini, davanın doğrudan sigortalı doktorun uygulamalarına ilişkin olması sebebiyle savunma imkanı tanımak için davanın sigortalı ...' a ihbar edilmesi gerektiğini ileri sürerek davanın reddine, yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini istemiştir.
@@ -162,6 +180,8 @@ Tarafların itirazlarını karşılamak için alınan 02.04.2021tarihli ek rapor
 1-) Davacı vekilinin istinaf başvurusunun HMK m. 353/1.b.1 gereğince esastan reddine …
 
 ## Ankara BAM 23. HD 2026/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200918500)
 
 Davacılar vekili özetle: Davacı ...'nun doğum yapmak için Ankara Dr. Sami Ulus Hastanesine başvurduğunu, davacı ile ilgili tüm takip işlemlerinin bu hastanede görevli ve davalıya sigortalı hekim Dr. ... tarafından gerçekleştirildiğini, davacının uzun süre suni sancı verilerek normal doğuma zorlandığını, 13/08/2013 tarihinde doğumun gerçekleştiğini, kötü tıbbi uygulama nedeni ile oksijensiz kalan küçük ...'nun özürlü olarak hayatını sürdürmek zorunda kaldığını beyan ederek; her bir davacı için ayrı ayrı 75.000,00 TL manevi tazminat ile 1.000,00 TL maddi tazminatın davalıdan alınmasına karar verilmesini istemiştir.
 
@@ -183,6 +203,8 @@ Ankara 9. Asliye Ticaret Mahkemesi'nin 2017/888E., 2020/752K. sayılı 21/12/202
 
 ## İzmir BAM 11. HD 2026/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198168200)
+
 DAİREMİZİN KALDIRMA KARARI : Dairemizin 09.07.2019 tarih 2018/596 E. 2019/1075 K. Sayılı ilamı ile, HMK'nın 266. maddesi uyarınca mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir.Trafik kazası sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu maluliyet raporunun Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların kişinin şikayetleri dikkate alınarak adli tıp uzmanı yada uzmanları tarafından trafik kazasının gerçekleştiği tarihte yürürlükte olan tüzük yada yönetmeliğe uygun olarak rapor alınmalıdır. Bilindiği üzere 11.10.2008 tarihine kadar Sosyal Sigorta Sağlık İşlemleri Tüzüğü geçerlidir. 11.10.2008 tarihinden sonra ise Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği resmi gazetede yayınlanarak yürürlüğe girmiştir. 01.09.2013 tarihinden sonra ise Maluliyet Tespiti İşlemleri Yönetmeliği geçerli olacaktır.
 Alınan rapora somut itirazlar varsa ve alınan ikinci rapor ile ilk rapor arasında büyük bir fark varsa Üniversitelerin adli tıp bölümü öğretim üyelerinden oluşacak üçlü heyet yada Adli Tıp Kurumu Üçüncü İhtisas Kurulunca çelişkiyi giderecek rapor alınması uygun olacağı Yargıtay uygulamaları ile yerleşmiştir. Mahkemece adli tıp uzmanından tüzük yada yönetmeliğe uygun bir rapor aldırılmış ise sağlık kurumlarınca verilen raporlar yönetmeliğe uygun olmadığından dikkate alınmamakta adli tıp uzmanının tüzük veya yönetmeliğe uygun raporu hesaplamaya esas alınmaktadır. Ancak bu iki rapor arasında maluliyet oranları yönünden aşırı bir oransızlık varsa ve daha önce sağlık kurumlarınca yönetmeliğe veya tüzüğe uygun olmayan rapor tartışılmadan sonraki rapor hazırlanmış ise bu çelişki mutlaka adli tıp uzmanlarından oluşacak üçlü heyetce yada Adli Tıp Kurumu 3. İhtisas Kurulundan hazırlanacak tüzük yada yönetmeliğe uygun uzlaştırıcı bir rapor ile giderilmelidir. (Bkz. Hüseyin Tuztaş (Yargıtay 17. Hukuk Dairesi Üyesi), Trafik Kazalarından Doğan Bedensel Zararlar ve Tazminatlar).
 
@@ -191,6 +213,8 @@ Alınan rapora somut itirazlar varsa ve alınan ikinci rapor ile ilk rapor aras�
 İzmir 2. Asliye Ticaret Mahkemesi'nin 12/01/2023 tarihli, 2019/344 esas ve 2023/8 karar sayılı kararının kararının KALDIRILMASINA …
 
 ## Antalya BAM 14. HD 2026/413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226946400)
 
 Davalı ...
 
@@ -210,6 +234,8 @@ Haksız fiil sonucu çalışma gücü kaybedildiği iddiası ve buna yönelik bi
 
 ## Ankara BAM 26. HD 2026/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194925100)
+
 Davalı ... vekili, davacıların 2918 sayılı Karayolları Trafik Kanununun 97.maddesinde belirtildiği şekilde gerekli belgelerle başvurusu bulunmadığından davalı ... şirketinin temerrüdünün söz konusu olmadığını, sigorta şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, davacının kaza nedeniyle oluşan maluliyetinin ilgili Yönetmelik hükümlerine göre belirlenmesi gerektiğini, kabul anlamına gelmemek kaydıyla dava tarihinden yasal faize hükmedilmesi gerektiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -226,6 +252,8 @@ Haksız fiil sonucu maddi ve manevi tazminat talebinin bulunması hâlinde, zara
 
 ## Konya BAM 3. HD 2025/2666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182643800)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -238,6 +266,8 @@ O halde mahkemece, yukarıda verilen hukuksal bilgiler dikkate alınarak Adli T�
 
 ## Adana BAM 3. HD 2025/2568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181041500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, açılan davanın kısmen kabulü ile; 7.305,00 TL geçici iş göremezlikten ve 367.981,00 TL kalıcı iş göremezlikten kaynaklı olmak üzere toplam 375.286,00 TL maddi tazminatın dava tarihi olan 16/09/2022 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, bakıcı giderine ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -245,6 +275,8 @@ O halde mahkemece, yukarıda verilen hukuksal bilgiler dikkate alınarak Adli T�
 Bu sebeple Mahkemesince dosyanın Adli Tıp Kurumu 2 İhtisas Üst kuruluna sevki ile dosya arasında bulunan İstanbul Adli Tıp Kurumu 2.İhtisas Kurulunun 24.04.2023 tarihli maluliyet raporu ile Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığının 16.05.2023 tarihli maluliyet raporları arasındaki maluliyet oranlarına ilişkinin çelişkinin giderilmesini sağlayacak şekilde yeni bir sağlık kurulu raporu alınmalı ve maluliyet raporları arasındaki çelişki giderildikten ve bu şekilde maluliyet oranı kesin olarak belirlendikten sonra davacının kalıcı maluliyetten kaynaklı maddi tazminatının tespiti bakımından mahkemenin karar tarihindeki en yakın asgari ücret verilerine uygun şekilde zararın güncel veriler ile ek hesap raporu alınarak hesaplanması ve sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmiş olması hatalı bulunmakla taraf vekillerinin maluliyet raporu ve maddi tazminatın miktarına ilişkin sair istinaf sebepleri incelenmeksizin taraf vekillerinin bu yöndeki istinaf sebebi yerinde görülmüştür.
 
 ## Kayseri BAM 3. HD 2025/1901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180072200)
 
 Davalı ...cevap dilekçesinde özetle; görev itirazları olduğunu, dava şartı yokluğu nedeniyle davanın reddi gerektiğini, kazaya sebebiyet veren aracın kaza tarihini kapsar şekilde geçerli trafik sigorta poliçesinin olup olmadığının tespitinin gerektiğini, davaya konu kazanın oluşumundaki kusur oranlarının tespiti adli tıp vasıtasıyla yapılması gerektiğini belirterek davanın reddine karar verilmesini yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 5. HD 2025/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181637600)
+
 Davacı vekili bedel artırım dilekçesi ile; araçların satılması sebebiyle oluşan kar mahrumiyeti nedeniyle 123.882,93-TL ve araçların piyasa fiyatının altında satılması dolayısıyla uğranılan zarar için 21.300,00-TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; davanın belirsiz alacak davası olarak açılamayacağı gibi zamanaşımına da uğradığını, davacının çalıştığı süre zarfında bir takım usulsüzlükler yaptığını ve müvekkili şirketi zarara uğrattığını, İstanbul İcra Müdürlüğü'nün.... E. sayılı kambiyo takibine dayanak senedin işte bu zararın tazmini amacına matuf olduğunu, dava dilekçesindeki iddiaların gerçeği yansıtmadığını, manevi tazminat şartlarının oluşmadığını ileri sürerek, davanın reddini talep etmiştir.
@@ -35,6 +37,8 @@ Davalı vekili cevap dilekçesinde özetle; davanın belirsiz alacak davası ola
 Taraf vekillerinin istinaf başvurusunun HMK'nun 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187446500)
 
 Davacı vekili ıslah dilekçesi kapsamında 138.769,59-TL'nin davalıdan yasal faiziyle tahsilini talep etmiştir.
 
@@ -50,6 +54,8 @@ Bu nedenlerle davalı tarafın bu hususa ilişkin istinaf istemleri yerinde bulu
 
 ## Ankara BAM 22. HD 2025/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177093800)
+
 Mahkemece; davacının Eskişehir 4.
 
 …
@@ -62,6 +68,8 @@ Uyuşmazlık, senede dayalı alacağın tahsili için girişilen icra takibine y
 
 ## Samsun BAM 3. HD 2025/1167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181402100)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafın davacı hakkında düzenleme tarihi 08.02.2008, ödeme günü 15.02.2008 olan 30.000 TL bedelli senede istinaden Çarşamba İcra Müdürlüğünün .... (.... E.) sayılı dosyasıyla kambiyo senetlerine özgü haksız icra takibi başlatıldığını, taraflarınca Çarşamba 2.İcra Hukuk Mahkemesinin ....
 
 …
@@ -73,6 +81,8 @@ Davalı tarafından davaya cevap verilmediği anlaşılmıştır.
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle, Çarşamba 2.İcra Hukuk Mahkemesi'nin ....E. .... K. Sayılı dosyası ile davaya ve Çarşamba İcra Dairesi'nin .... E. (.... eski esas) takip dosyasına konu edilen senetlerin zamanaşımına uğradığından bahisle icranın geri bırakılmasına karar verilip, bu karar kesinleştiğinden ve davacının iddiasına konu takip zaten geri bırakılmış olduğundan, bu takip nedeniyle menfi tespit iddiasında bulunmasında bu aşamada hukuki yararı bulunmadığının anlaşılmasına göre; kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2025/686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134268400)
 
 Yerel mahkemece verilen karar ile; " ibranamenin iki taraflı bir sözleşme olduğu, dosyaya sunulan ibranamede ise sadece ...'in imzasının yer aldığı, bununla birlikte ibranamenin mahiyeti itibarı ile alacaklı tarafından borçluya hitaben düzenlenmesi gereken iki taraflı bir sözleşme olduğu, dosyaya sunulan "belgedir" başlıklı tarihsiz belgenin de açıklanan nedenle geçerli bir ibraname olarak kabul edilemeyeceği, davacı vekili tarafından dava değeri olarak 70.665,00.TL talep edilmiş ise de, davalı tarafa 67.400,00.TL ödeme yapıldığı, TBK m.79 gereğince sebepsiz zenginleşenin, zenginleşmenin geri istenmesi sırasında elinden çıkmış olduğunu ispat ettiği kısmın dışında kalanı geri vermekle yükümlü olduğu, dolayısıyla kooperatifin icra müdürlüğünden yapmış olduğu tahsilatın iadesi gerektiği, davanın ticari bir dava olduğu ve davacının ticari faiz talep ettiği anlaşılmakla davanın kısmen kabulü ile kabul edilen değere ödeme tarihinden itibaren avans faizi işletilmesine" şeklinde karar verilmiştir.
 
@@ -87,6 +97,8 @@ Maddesi gereğince, sebepsiz zenginleşmeden doğan talep hakkının, hak sahibi
 
 ## Ankara BAM 23. HD 2025/655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157191500)
+
 Davacı vekili; müvekkilinin üyesi olduğu davalı üst birlik tarafından müvekkiline gönderilen Ankara 50. Noterliğinin 26.02.2021 tarihli 1. ihtarnamesi ve aynı noterliğin 31.03.2021 tarihli 2. ihtarnamesi ile (2020 aralık ayı aidatı dahil) 214.048,52 TL aidat borcunun, 262.862,87 TL faiz borcunun ödenmesinin istendiğini, müvekkilince ihtarnamelere itiraz edildiğini, ikinci ihtarnameden sonra 30 günlük süre içinde 28.04.2021 tarihinde müvekkilince faiz borcu olan 14.061,04 TL'nin davalının banka hesabına ödendiğini, 30.03.2021 tarihinde de ana para borcuna istinaden 50.000,00 TL ödeme yapıldığını, davalı tarafça Ankara 50. Noterliğinin 20.05.2021 tarihli ihtarnamesi ile müvekkilinin ortaklıktan çıkarıldığının bildirildiğini, müvekkilinin Ankara 3.
 
 …
@@ -97,6 +109,8 @@ Mahkememizin 2021/573 Esas sayılı dosyasına sunulan 20.09.2023 tarihli bilirk
 düşmeyebileceği, ihraç kararını müteakip yasal sürede yapılan davacı itirazı ile davalı birlik genel kurul gündemine alınan ve genel kurulda görüşülerek verilen mehil kararının davacı kooperatife tebliğ edildiğine dair bir delil sunulmamış olmasına göre ihraç işleminin emsal Yargıtay kararlarına uygun düşmeyebileceği açıklanmıştır.
 
 ## Sakarya BAM 7. HD 2025/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133155300)
 
 Davacı vekili dava dilekçesinde özetle; Akyazı İcra Dairesinin 2019/242 E. sayılı dosyası alacaklısına davacı şirketin hiç bir borcu bulunmadığını, alacağın fatura dayandığı iddia edilmiş olmasına rağmen dosyaya herhangi bir fatura ibraz edilmediğini, davalı şirketin o dönemdeki davacı şirket yetkilisiyle birlikte hareket ederek davacı şirketi usulsüzce borçlandırma çabası içine girdiklerini ve davacı şirketin o tarihteki yetkilisinin bu amaçla takibe konu borca itiraz etmeyerek takibin kesinleştirildiğini ve davacı şirketin malların cebri icra yoluyla satıldığını ve bedellerinin davalı tarafından tahsil edildiğini, icra takibine konu yapılan borcun bulunmadığını, borcun varlığını ispat külfetinin davalıya ait olduğunu, davalının taraflar arasında bir ticari ilişkinin varlığını ve bu ilişkiden kaynaklı olarak davacıdan alacaklı olduğunu ispatlaması gerektiğini, belirterek davacının davalıya Akyazı İcra Dairesinin 2019/242 E. sayılı dosyasına konu yapılan borcunun bulunmadığının tespiti ile davalı tarafından cebri icra yoluyla haksız olarak tahsil edilen bedellerin istirdadına karar verilmesini ve kötüniyet tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -113,6 +127,8 @@ Ancak;
 süre nedeniyle reddine karar verilmesi doğru olmadığından hükmün gerekçesi değiştirilmek suretiyle, yeniden hüküm kurulmasına karar vermek gerekmiştir. (Benzer yönde Yargıtay 19. HD'nin 20/02/2020 tarih, 2019/3488 Esas ve 2020/561 Karar sayılı ilamı)
 
 ## İstanbul BAM 12. HD 2025/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134056600)
 
 İLK DERECE MAHKEME KARARI: Mahkemece, davalı-temlik eden banka ile davacı arasında 24/06/2010 tarihli 100.000-TL limitli genel kredi ve teminat sözleşmesi ile ticari müşteri sözleşmesi imzalandığı; bilirkişi incelemesine göre bankanın 08/04/2013 takip tarihi itibarıyla Bakırköy ... İcra Dairesi'nin ... (...) esas sayılı dosyasında davacıdan 19.456,46-TL asıl alacak, 2.714,86-TL işlemiş faiz, 135,75-TL %5 BSMV, 273,01-TL masraf olmak üzere toplam 22.580,08-TL ile 1.045-TL gayrinakit toplamı olmak üzere toplam 23.625,08 TL alacaklı durumda olduğunun belirlendiği gerekçesiyle, davanın kısmen kabulü ile davacının Bakırköy ... İcra Dairesi'nin ... esas sayılı dosyasından kaynaklı olarak 125,47-TL asıl alacak, 205,32-TL işlemiş faiz, 10,16-TL %5 BSMV olmak üzere toplam 340,95-TL alacak bakımından borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine; tarafların şartları oluşmayan tazminat taleplerinin reddine ve davacının zamanaşımı definin reddine karar verilmiştir.
 
@@ -134,6 +150,8 @@ Anlatılanlar çerçevesinde, dava konusu icra takibinin kesinleşmiş olduğu, 
 
 ## Adana BAM 9. HD 2024/1853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086228200)
+
 Davacı vekili dava dilekçesinde özetle; Babasıyla birlikte ... ilinde ağırlıklı olarak çiftçilikle iştigal ettiklerini, bu nedenle bir çok banka gibi davalı bankanın da müşterisi olduklarını, davalı bankanın kendisine ve babası lehine teminat mektubu/işyeri kredisi vs vermek için kredi sözleşmesi akdettiklerini, karşılığında miktar kısmı boş, imzalanmış bonoyu teminat olarak aldığını, bilahare davalı banka tarafından taraflarına gönderilen ihtarname ile kullandırılan kredilerden dolayı doğan yükümlülüklerin yerine getirilmediğinden bahisle kredi hesabının kat edildiğinin bildirildiğini, söz konusu ihtarname ve eklerinde hangi sözleşme/mevzuat hükmünün ne şekilde ihlal edildiğine ilişkin herhangi bir açıklama veya belgeye rastlanmadığını, yapılan usulsüz hesaplamanın da kabulünün mümkün olmadığını, listede borcun 309.000,00 TL olduğu iddia edilirken tek kullanılan ve yenilenmeyen kredi ve sözleşmeler ve teminat olarak bırakılan senet ile ilgili ...
 
 …
@@ -149,6 +167,8 @@ Davalı ... Yönetim A.Ş vekili cevap dilekçesinde özetle; söz konusu davan�
 Asıl ve birleşin davalı ... Yönetim A.Ş. vekili davanın zamanaşımı nedeniyle reddi gerektiği ileri sürülmüş ise de, menfi tespit davaları bakımından yasa da açıkça bir zamanaşımı süresi öngürülmemiş olup, takip dosyasında henüz borcun ödenmediği ve takip konusu borcun ödenmesi halinde menfi tespit davasından sonra açılması muhtemel istirdat davası için ödeme tarihinden itibaren başlayan 1 yıllık hak düşürücü süresinin henüz başlamadığı nazara alındığında, menfi tespit davasının ödeme tarihinden itibaren 1 yıllık hak düşürücü süre içinde istirdat davası ile birlikte açılmasının mümkün olduğu, bu nedenle adıgeçen asıl ve birleşen davalı vekilinin zamanaşımına ilişkin isinaf sebebinin yerinde olmadığı anlaşılmıştır.
 
 ## Bursa BAM 13. HD 2024/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217424000)
 
 Davalı vekili cevap dilekçesinde; davanın genel mahkeme olan Asliye Hukuk Mahkemesinde görülmesi gerekmekte olup; davaya karşı görev itirazlarının olduğunu, davayı kesinlikle kabul etmemekle birlikte; müvekkili şirket tarafından mahkeme ilamları dayanak gösterilmek suretiyle icra takip işlemi yapılmış olması sebebiyle davanın Adalet Bakanlığına yöneltilmesi gerektiğinden davanın husumet nedeniyle usulden reddine karar verilmesi ve davacı tarafın iş bu davaya ilişkin iddialarını idare mahkemesinde adalet bakanlığına husumet yönelterek açacağı tam yargı davasına konu etmesi gerektiğini,...
 
@@ -169,6 +189,8 @@ Davacı tarafından davanın 28/12/2021 tarihinde açılmış olması nedeniyle 
 
 ## İstanbul BAM 12. HD 2024/1497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073744700)
+
 İLK DERECE MAHKEME KARARI VE SÜREÇ: Mahkemece, ilk olarak 20 yıllık zamanaşımı süresinin dolduğu alacağın takip tarihi itibariyle zamanaşımına uğradığı gerekçesiyle davanın reddine karar verilmiştir. Dairemizce yapılan istinaf incelemesi sonucunda 2018/513 Esas, 2019/131 Karar sayılı 07.02.2019 tarihli karar ile " itirazın iptali talep edilen İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasında talep edilen borçtan dolayı borçlu bulunmadığının tesbiti talebiyle davalı ... tarafından İstanbul 22. Asliye Hukuk Mahkemesi'nin 2016/290 esas sayılı dosyasında dava açıldığı ve elde ki davadan daha evvel 20/6/2017 tarihinde karara bağlanarak; davacının davası takip tarihine kadar 5411 sayılı kanunun 141.maddesinin yürürlüğe girdiği 1/11/2015 tarihine kadar 20 yıllık zamanaşımı süresinin dolduğu gerekçesiyle davanın kabulu ile İstanbul ... İcra Dairesinin ... esas sayılı dosyasından dolayı davalıya borçlu bulunmadığının tespitine karar verildiği ve bu kararın halen İstanbul BAM 16.
 HD'nin 2018/4467 esasında incelendiği, mahkemece davalı tarafça açılan menfi tespit davasının eldeki dava dosyasını etkileyeceği dikkate alınarak, menfi tespit davasının sonucunun ve kararın kesinleşmesi beklenilmeden karar verilmesi doğru görülmemiş, kararın bu sebeple kaldırılarak dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir. Mahkemece; Dairemizin kaldırma kararından sonra, "bekletici mesele yapılan İstanbul 22. Asliye Hukuk Mahkemesi'nin 2016/290 esas sayılı dosyası, Yargıtay 11. HD'nin 06/03/2024 Tarih, 2023/56 esas, 2024/1797 karar sayılı onama kararı bir arada değerlendirildiğinde, Mersin ... İcra Dairesinin ... sayılı dosyasında başlatılan takip ile İstanbul ... İcra Dairesinin ... Esas sayılı dosyasında başlatılan takibin ilamsız icra takibi niteliğinde olduğu, bu nedenle İİK’in 43/2. Maddesinin uygulanamayacağı, her iki takipte de tarafların ve takip konusunun aynı olması nedeniyle mükerrer takibin sözkonusu olduğu, işbu davanın konusunun da İstanbul ...
 İcra Dairesinin ... esas sayılı dosyasında başlatılan icra takibi nedeni ile davalı/ takip borçlusu tarafından yapılan itirazın iptali davası olduğu, dava icra takibi ile bağlantılı olduğundan davanın dayandığı takibin geçerli bir takip olması gerektiği, aynı alacak için daha önceki tarihte başlatılan ve derdest olan Mersin ... İcra Dairesinin ... Esas sayılı dosyasının (yenileme öncesi eski esas: 1999/2198 E.) bulunduğu dolayısıyla bu davaya dayanak İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasında başlatılan takibin mükerrer olduğu gerekçesiyle davanın dava şartı yokluğundan reddine, kötü niyet tazminatı talebinin de reddine karar verilmiştir.
@@ -179,6 +201,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Ankara BAM 25. HD 2024/1119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025024700)
+
 Mahkemece, davanın kabulüne karar verilmiştir.
 
 …
@@ -187,6 +211,8 @@ HMK'nın 33. maddesi uyarınca hâkim, Türk hukukunu resen uygulayacağından, 
 Asliye Ticaret Mahkemesinin 2015/1014 Esas sayılı dava dosyalarının neticesine göre eldeki davanın açıldığı gözetildiğinde alacağın zamanaşımına uğramadığı, dava istirdat davası olmayıp haksız fiile dayalı maddi ve manevi tazminat davası olduğundan maddi tazminat istemi yönünden davanın belirsiz alacak davası olarak açılmasına engel bulunmadığı gibi manevi tazminat isteminin tefrikinin de gerekmediği, aksine maddi ve manevi tazminat istemlerinin birlikte görülmesinin uygun olduğu kanaatine varıldığından davalının bu yönlere ilişkin istinaf nedenlerinin reddi gerekmiştir.
 
 ## Ankara BAM 22. HD 2024/880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050593500)
 
 Davacı vekili, Davacı aleyhine, davalı tarafça haksız olarak Ankara 32. İcra Müdürlüğü 2020/2789 E.
 
@@ -204,6 +230,8 @@ Buna göre Mahkemece, yargılamanın HMK'da düzenlenen usul kurallarına uygun 
 
 ## İstanbul BAM 45. HD 2024/193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996802300)
+
 Davacı vekili dava dilekçesinde ve özetle; Alacaklı tarafça müvekkilleri aleyhine 01.12.2007- 01.12.2016 yılları arasındaki kooperatif aidat alacakları için 03.11.2017 tarihinde icra takibi başlatmış olduklarını, iş bu davanın 01.12.2007 - 01.12.2011 tarihleri arasındaki aidat alacağına ilişkin olduğunu, takibin genel haciz yolu ile yapılmış ve takip dayanağı alacakların doğduğu tarihte yürürlükte olan eski Türk Borçlar Kanunu 126/4 ve yürürlükte bulunan Türk Borçlar Kanunu 147. maddesi gereğince talep konusu alacakların 5 yıllık zamanaşımına tabi olduğunu, dava konusu alacakların 5 yıllık zamanaşımına tabi olduğundan 01.01.2012 tarihinden önceki alacakların zaman aşımına uğradığını beyan ederek öncelikle müvekkillerinin zarara uğrama ihtimalinden dolayı dava bedeli yönünden takip dosyasının tedbiren durdurulmasını, Türk Borçlar Kanunu 147. maddesi gereğince zamanaşımına uğramış olan 3.290,00 TL asıl alacak ve 5.007,34 işlemiş faiz yönünden borçlu olmadığının tespitini, asıl alacak miktarı olan 3.290,00 TL yönünden davalı aleyhine %20 kötü niyet tazminatına hükmedilmesini, yargılama masrafları ve vekalet ücretinin karşı tarafa yüklenmesine karar verilmesini talep etmişlerdir.
 
 …
@@ -219,6 +247,8 @@ Eldeki istirdat davasına konu icra takibinin tarihi 03.01.2017 olup, 01.12.2007
 Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2024/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980358700)
 
 Davacı vekili tarafından verilen 27.02.2007 tarihli asıl davaya ilişkin olarak verilen dava dilekçesinde özetle; müvekkilinin aralarında yapılan sözleşmeyle davalıya inşaası süren Gaziemir'deki binanın dış cephe kaplama ve aliminyum doğrama ile cam montaj işini yaptırdığını, ancak davalının işi süresinde bitirmeyip eksik ve sözleşme şartlarındaki kalitede yapıp bitirmediğini, çekilen ihtara ve şifai ikaza rağmen işleri bitirmediğini, iyiniyet doğrultusunda sözleşmenin 10.02.2007 tarihinde kadar uzatılmış olmasına ve ilgili 10.01.2007 tarihli sözleşmenin 3. maddesi gereğince teslimin gecikmesi durumunda davalının müvekkiline her geçen gün için 1.000,00 TL cezai tazminat ödeyeceğine dair şart konulmuş olmasına rağmen ve tespit talebinden önce İzmir 30.Noterliğinin 03871 yevmiye nolu ihtarnamesi ile de davalının ihtar edilmesine rağmen teslimin halen gerçekleşmediğini ve ne zaman olacağının da belli olmadığını, müvekkili ile davalı aralarındaki sözleşme hükümleri gereği ödemesi gereken 160.000,00 TL nın 129.000,00 TL kısmının çeklerle ödendiğini, 10.000,00 TL sının banka havalesi ile davalıya ödendiğini, yargılama sonuna kadar ödeme yasağı konulmasını talep ettikleri belirterek,
 öncelikle ...

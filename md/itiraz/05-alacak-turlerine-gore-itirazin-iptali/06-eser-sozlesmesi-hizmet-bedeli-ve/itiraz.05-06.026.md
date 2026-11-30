@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2022/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739305800)
+
 Maddesi gereğince alacaklının ikametgahı mahkemesinin yetkisinin kabul edilemeyeceği, bu nedenle İstanbul Anadolu İcra Müdürlüğünün takipte yetkili olmadığı, davalı tarafından usulüne uygun şekilde icra dairesinin yetkisine itiraz edildiği, yetki itirazının yerinde olduğu, bu halde yetkili icra dairesinde usulüne uygun takip yapılmaması karşısında geçerli bir ilamsız icra takibi bulunmadığı gerekçesiyle davanın dava şartı yokluğundan usulden reddine karar verilmiştir. Davacı vekili istinaf dilekçesinde, davanın faturaya dayalı alacak davası olduğunu, davalının bu borcu kabul ettiğini, TBK'nın 89/1.maddesi gereğince para borçlarının alacaklının ödeme zamanındaki yerleşim yerinde ifa edileceğini, müvekkilinin ikametgahının Tuzla İstanbul olduğunu, aksinin kabulünün mülkiyet ve adil yargılanma hakkına, Anayasaya ve AİHS'ne aykırı olduğunu, HMK'nın 10/1.maddesi gereğince sözleşmeden doğan davaların sözleşmenin ifa edileceği yer mahkemesinde açılabilir kuralı gereği davayı İstanbul Anadolu Ticaret Mahkemelerinde açma yetkilerinin bulunduğunu, meselenin temelinin eser, kira, satış olmasının farketmeyeceğini, bu hususun arabuluculuk aşamasında da mesele yapıldığını ve İstanbul 2.
 Sulh Hukuk Mahkemesinin 2019/1116 esas, 2019/1295 karar sayılı ilamı ile alacağın dayanağının alacaktan kaynaklandığı, arabuluculuk işlemlerinin İstanbul Anadolu yargı çevresinde yapılmasının doğru olduğunun kabul edildiğini belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir. Somut olayda, taraflar arasında eser sözleşmesinden kaynaklanan itirazın iptali davası bulunmakta olup, eser sözleşmesinden kaynaklanan uyuşmazlıklarda, alacaklı icra takibini davalı borçlunun yasal yerleşim yerinde (HMK 6.m.) ya da akdin ifa edildiği yer (HMK.10.m.) veya yetki sözleşmesi yapılmışsa o yer (HMK.17.m.) icra müdürlüklerinde yapabilir. Dosya kapsamından davalının ikametgahının Seyhan/Adana ve sözleşmenin ifa yerinin Yumurtalık/Adana olduğunun anlaşılmakta olup, ayrıca uyuşmazlık eser sözleşmesinden kaynaklanmaktadır.
 
@@ -54,6 +56,8 @@ Ankara 9. Asliye Ticaret Mahkemesi'nin 2017/839 Esas, 2021/112 nolu kararının 
 
 ## Ankara BAM 27. HD 2022/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777820300)
+
 Davacı vekili; müvekkili ile davalı arasında yapılan şifai anlaşma neticesinde davalıya ait olan İstanbul Samandıra'da mevcut arsa üzerine " depo ve idare binası yapım tadilat" işinin müvekkili tarafından yapıldığını ve zamanında teslim edildiğini, işin toplam bedelinin KDV dahil 1.050.681,00 TL olup bu bedelin KDV dahil 601.800,00 TL'lik kısmına ilişkin müvekkili tarafından keşide edilen ... nolu 29/05/2015 tarihli fatura ödendiğini, ancak aynı iş ile ilgili bakiye kalan kısma ilişkin yine müvekkili tarafından keşide edilen 380730 nolu 02/06/2015 tarihli KDV dahil 448.881,44 TL bedelli olan faturanın müvekkilinin bütün şifahi uyarılarına rağmen ödenmediğini, bahse konu fatura bedelinin tahsili için başlattıkları ilamsız icra takibine davalının haksız olarak itiraz ettiğini, 21/07/2015 tarihli mutakabat formunda davalı ile müvekkili arasında davaya konu fatura üzerinde mutabakat sağlandığının görüleceğini belirterek; borçlunun Kayseri 2.
 
 …
@@ -75,6 +79,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 15. HD 2022/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736386200)
+
 Müdürlüğü'nden alınan Gölet Yapım İşi Kamulaştırma Haritalarının kontrol ve tasdikleri hususunda 11.11.2013 tarihli sözleşme düzenlendiği, dosyada bulunan ilgili idare yazıları ile bilirkişi raporuna göre davalı yüklenicinin edimini sözleşmeye uygun olarak ifa ettiği ve idarece iş sahibine hak edişlerin ödendiği, iş sahibi tarafından sözleşme bedeline mahsuben davalıya 23.255,84 TL ödenmesine rağmen bakiye 7.980.29 TL'nin ödenmediği gerekçesiyle, davanın kabulüne, davalının Küçükçekmece ...İcra Müdürlüğü'nün ... Esas sayılı dosyasına vaki itirazının 7.980,29-TL asıl alacak üzerinden iptaline, asıl alacağa takip tarihinden itibaren yıllık %9.00 oranında yasal faiz uygulanarak takip talebindeki diğer koşullar ile devamına, icra inkar tazminat talebinin reddine karar verilmiştir.Davalı vekili istinafında, cevap dilekçesindeki savunmalarını tekrar ederek kararın ortadan kaldırılmasına ve davanın reddine karar verilmesini talep etmiştir.
 Davacı vekili katılma yoluyla istinafında, kararın icra inkar tazminatına hükmedilmemesi yönünden kaldırılarak, talepleri doğrultusunda icra inkar tazminatına hükmedilmesini talep etmiştir.Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı taşeron, davalı yüklenicidir. Dava, 11/11/2013 tarihli "Kamulaştırma Harita Yapım İşine" ilişkin eser sözleşmesine dayalı olarak bakiye iş bedeli alacağının tahsili için sözleşmenin yüklenici olarak tarafı olan "HMG İş Ortaklığının" 3 ortağına karşı başlatılan ilamsız icra takibine, sadece davalı adi ortak şirket tarafından yapılan itirazın iptali talebine ilişkindir.Davalı şirket tarafından, sözleşmenin HMG iş ortaklığı ile imzalandığı, davalı ile imzalanmadığı, bu nedenle davaya konu alacağın ve faturanın Adi Ortaklıktan talep edilmesi gerektiği, Adi Ortaklık ile yaptığı görüşmeye göre davacının iş bedelinin ödenmiş olduğu belirtilerek davanın reddi talep edilmiştir.
 
@@ -83,10 +89,14 @@ Davanın konusu paradan başka bir şey ise davanın (mecburi dava arkadaşı ol
 
 ## İstanbul BAM 53. HD 2022/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846556200)
+
 Asıl dava davacısı yüklenici, karşı davacı iş sahidir.Dosya içerisine getirtilen belgeler, taraflar arasında imzalanan sözleşme, belediye ve ... yazısından taraflar arasında yazılı eser sözleşmesi yapıldığı, işin bitirilerek tesliminin yapıldığı, davacı tarafça düzenlenen faturalar ve davalı iş sahibinin ödemelerinin taraf ticari defter kayıtlarında mutabık şekilde yer aldığı sabittir. Asıl davada, davalı itirazın iptali davasının kısmen reddedilmesine rağmen lehlerine kötü niyet tazminatına hükmedilmemesinin usul ve yasaya aykırı olduğunu belirterek istinafa başvurmuş olup, istinaf sebebi uyarınca yapılan incelemede asıl dava davacısının takipte kötü niyetli olduğu ispatlanamadığından davalının bu yöne ilişkin istinaf sebebi yerinde değildir.
 Bu nedenle, asıl dava yönünden, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine; Karşı davada ise, talep sözleşmeden kaynaklı cezai şart istemine ilişkin olup, karşı davacı davasında fazlaya ilişkin haklarını saklı tutarak gecikme cezası için 100 TL, sözleşmeye aykırılıktan kaynaklı cezai şart için 100 TL talep etmiş, asıl alacak miktarını belirtmediği gibi, davasını da ıslah etmemiştir. Karar tarihi itibarıyla karşı dava kesinlik sınırında kaldığından karşı dava yönünden karşı davacının istinaf dilekçesinin HMK 341/2 ve 346/1, 352/1 maddesi gereğince reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 15. HD 2022/359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736644900)
 
 Asıl davada davacı olan taşeron, sözleşme dışı olarak yaptığı, mahallinde bulunduğu keşfen saptanan ve yüklenici yararına olan sözleşme dışı imalât bedeli 15.103,39 TL'yi vekâletsiz iş görme hükümleri uyarınca ve dava dilekçesinde itirazın iptâli talebi yanında sözleşme dışı iş bedeli ile ilgili harcını da ödeyerek talepte bulunduğundan tahsilini isteyebilir ise de temyiz dilekçesinde bundan daha az miktarda 12.000,00 TL sözleşme dışı iş bedeline hükmedilmesini kabul ettiğinden mahkemece asıl davada itirazın iptâline karar verilen 25.000,00 TL dışında sözleşme dışı ilave iş nedeniyle 12.000,00 TL alacağın da asıl dava davalısı yükleniciden tahsiline karar verilmesi yerine asıl davada ilave işlerle ilgili talep olmadığı gerekçesiyle ve yanlış değerlendirme sonucu ilave işlerle ilgili talebin reddi doğru olmamıştır." gerekçesi ile bozulmasına karar verildiği, mahkemece yapılan yargılama neticesinde 22.10.2019 tarih 2019/315 E-2019/938 K sayılı ilam ile asıl davaya ilişkin olarak 12.000 TL sözleşme dışı iş bedelinin davalıdan alınarak davacıya ödenmesine karar verildiği, mahkeme gerekçesinde İstanbul ...
 İcra Dairesi'nin ... takip sayılı dosyasına yönelik itirazın iptali davasının Yargıtay bozma ilamı kapsamında kesinleşmesi nedeni ile hüküm kurulmadığının belirtildiği, kararın bu hali ile 17.02.200 tarihinde kesinleştiği, uyuşmazlığın temelini yukarıda detayları açıklanan İstanbul 4. Asliye Ticaret Mahkemesi'nin 2014/939 esas sayılı dosyasında verilen kararla hüküm altına alınan ancak bozma sonrası 2019/315 esas sayılı dosyada verilen kararda hüküm altına alınmayan İstanbul ... İcra müdürlüğü'nün ... takip sayılı dosyasına konu 25.000 TL'lik alacak oluşturmaktadır. 6100 sayılı HMK'nun 114. maddesinde bir davanın görülebilmesi için gereken şartlar düzenlendiği1/i bendinde "Aynı davanın, daha önceden kesin hükme bağlanmamış olması" bir dava şartı olarak belirtilmiş, aynı kanunun 115/2 maddesinde "Mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir" düzenlemesine yer verildiği, Yukarıda yapılan açıklamalar bir bütün olarak değerlendirildiğinde dava konusu yapılan 25.000 TL alacağın İstanbul 4.
@@ -97,6 +107,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İzmir BAM 6. HD 2022/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725398700)
+
 Dava, itirazın iptaline ilişkindir.
 
 …
@@ -104,6 +116,8 @@ Dava, itirazın iptaline ilişkindir.
 Somut olayda; Eldeki dava, davacını akaryakıt satış bedeli alacağından kaynaklı davalı ... Başkanlığına karşı başlattığı icra takibine yapılan itirazın iptali istemidir. Davalı ... Tüzel kişilik olup tacir sıfatı bulunmamaktadır. Dava, TTK'nun 4.maddesinde sayılan dava ve işlerden değildir. Davalı ... kamu tüzel kişisi olup ticari işletmesinin bulunmadığı, uyuşmazlığın akaryakıt bedelinden kaynaklandığı anlaşılmakla davanın Bozdoğan Asliye Hukuk Mahkemesince (Genel Mahkeme sıfatı ile) görülüp sonuçlandırılması gerekir.
 
 ## İstanbul BAM 53. HD 2022/321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831975100)
 
 Maddesi gereğince bu durumda müvekkilinin teslimi beklemeden sözleşmeden dönebileceğini, davalının tekliflerinde teslim süresi 30 gün olarak belirtilmesine ve sözleşmenin 2017 yılı Mart ayında akdedildiği belirtilmesine rağmen yazışmaların Temmuz ayına kadar devam ederek teslim ediminin gerçekleştirilemediğini, eserin meydana getirilmeye başlanmadığını belirterek, kararın kaldırılarak davanın kabulüne karar verilmesini talep etmiştir.Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 Davacı iş sahibi, davalı yüklenicidir.Dava, davacının açmayı planladığı restoranına "baca filtreleme sistemi" yapılmasına ilişkin olarak yapılan sözleşme görüşmeleri sırasında, davalının teklifi üzerine kendisine 6.500,00 TL avans ödendiği, ancak daha sonra işin davalı tarafından yapılması konusunda anlaşamadıkları ve ödenen avansın iadesinin sözlü ve yazılı olarak talep edildiği, davalı tarafça bu bedelin iade edilemediği iddiasıyla, bu bedelin davalıdan tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptali talebine ilişkindir.Davalı vekili cevabında, müvekkilinin teklifini kabul eden davacının avans olarak 6.500,00 TL ödeme yaptığını, müvekkilinin de bunun üzerine baca filtreleme sistemini tamamladığını, ancak davacının geri kalan ödemeleri yapmaması nedeniyle ürünün teslim edilemediğini, davacının ürünü teslim almamakta ve ödediği peşinatı geri istemekte haksız olduğunu, davacının anlaşmanın yapılmamış olduğuna dair iddiasının iyi niyet ve dürüstlük kurallarına aykırı olduğunu belirterek, davanın reddini istemiştir.Buna göre, taraflar arasında, davalının teklifi üzerine kendisine 6.500,00 TL avans ödenmek suretiyle, davacının açmayı planladığı restoranına "baca
@@ -116,6 +130,8 @@ Buna göre yüklenicinin temel borcu, yükümlendiği işi sözleşmeye, amacın
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1-Davacı vekilinin istinaf talebinin KABULÜNE,2-İstanbul 2. Asliye Ticaret Mahkemesi'nin 05/04/2019 tarih ve 2018/159 Esas, 2019/309 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2022/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732833800)
 
 Dava, eser sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine itirazın iptali istemine ilişkin olup, mahkemece, davanın kısmen kabulüne dair verilen karara karşı davalı tarafça istinaf yoluna başvurulmuştur.
 
@@ -133,6 +149,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 15. HD 2022/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732029600)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava; taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan icra takibine vaki itirazın iptali talebine ilişkin olup, mahkemece davanın reddine dair verilen karara karşı davacı tarafça istinaf başvurusunda bulunulmuştur. Davacı vekili, taraflar arasında davacı adına kayıtlı bulunan İstanbul İli, Silivri İlçesi, ...
 Mahallesi'ndeki ... adet parselden ibaret brüt 642.437,96 m² arazinin imar planlarının yapılması, uygulama imar planlarına uygun ifraz ve parselasyon yapılmasına uygun hale getirilip net alandan taraflar arasında paylaşılmasını konu edinen bir site arsası kat karşılığı satış vaadi sözleşmeleri yapıldığını, müvekkili tarafından sözleşme gereğince işlemlerin yapılması amacıyla 16/09/2016 tarihinde davalı firmaya 2.000.000,00 TL ödeme yapıldığını, taraflar arasında akdedilen sözleşmenin ve bu kapsamda davalıya yapılan ödemenin üzerinden bir yılı aşkın bir sürenin geçmiş olmasına rağmen, davalı tarafça edimin yerine getirilmemesi üzerine; davalıya gönderilen 22/09/2017 tarihli ... yevmiye numaralı ihtarname ile sözleşme gereğince kendilerine ödenen 2.000.000,00 TL'nin hangi tutarda, nerelere ve hangi tarihlerde ödendiğinin bildirilmesinin ihtar edildiğini, bu ihtarın, davalı yana gönderilmesine rağmen, dava dışı bir firma tarafından müvekkiline cevap verildiğini, aradan geçen uzun süreye rağmen sözleşme gereği edim yerine getirilmediğinden müvekkili yanca taraflar arasında imzalanan sözleşmelerin feshedildiğini ve bu hususun Bakırköy ...
 Noterliği'nin 30/05/2018 tarih ve ... yevmiye numaralı ihtarnamesi ile davalı tarafa bildirildiğini, davalı ile akdedilen sözleşmeler feshedildiğinden, davalı tarafa ödenen ve kullanılmayan tutarların iadesinin gerektiğini, davalı tarafa ödenen 2.000.000,00 TL'nin ne kadarının iş gereği kullanıldığı müvekkiline bildirilmediğinden, müvekkili tarafından davalı hakkında bu tutarın iadesi amacıyla Bakırköy ... İcra Müdürlüğü'nün ...
@@ -142,6 +160,8 @@ Noterliği'nin 30/05/2018 tarih ve ... yevmiye numaralı ihtarnamesi ile davalı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 18/10/2021 tarih, 2020/861 Esas, 2021/988 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735532300)
 
 Dava, İİK'nun 154 vd maddelerinde düzenlenmiş olan, iflas yoluyla takibe, borçlunun itirazı nedeniyle açılan itirazın kaldırılması ve iflas davasıdır.
 
@@ -158,6 +178,8 @@ Asliye Ticaret Mahkemesinin 2011/24 esas 2012/75 karar sayılı 27/03/2012 tarih
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı tarafın istinaf başvurusunun 6100 sayılı HMK'nun 355 ve 353/1.b.2 bendi uyarınca kabulüne, 2-Bakırköy 3. Asliye Ticaret Mahkemesinin 2021/856 E. 2021/1197 K. sayılı 16/12/2021 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 15. HD 2022/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731333400)
 
 İcra Müdürlüğünün ... esas sayılı dosyası ile 07/03/2016 tarihli sipariş teklif kapsamındaki iradenin feshi nedeniyle ödenen 6.000,00 TL'nin iadesi için ilamsız icra yolu ile takip yapıldığı, davalının yasal süre içinde borcu olmadığını ve ürünlerin teslim alındığını bildirerek borca ve ferilerine itiraz ettiği anlaşılmış ve itirazın iptali davası açılmıştır. 07/03/2016 tarihli teklifte, 3 adet karıştırıcılı 1,5 tonluk mikserin yüklenici tarafından 10.000,00 TL + 1.800,00 TL KDV = 11.800,00 TL bedel ile yapımı kararlaştırılmıştır. Taraflar arasında düzenlenen sözleşme TBK'nın 470 ve devamı maddelerinde hükme bağlanan bir eser sözleşmesi olup, davacı iş sahibi; davalı ise yüklenicidir. Sözleşme ile iş bedeli 11.800,00 TL olarak kararlaştırılmış olup, davacı tarafça davalıya 6.000,00 TL ödendiği konusunda taraflar arasında ihtilaf bulunmamaktadır. Taraflar arasındaki ihtilaf, üretilen mikserlerin teslim edilip edilmediği, teslim edildiyse iade edilip edilmediği, ürünlerin ayıplı olup olmadığı, varsa ayıbın nitelik ve miktarı ile yüklenicinin ödenen bedeli iş sahibine iade etmesi gerekip gerekmediği noktalarında toplanmaktadır.
 Eser sözleşmesi, iş sahibinin ödemeyi taahhüt ettiği ücret karşılığında yüklenicinin bir eser meydana getirmeyi ve teslim etmeyi üstlendiği iki taraf için hak doğuran ve borç yükleyen bir sözleşmedir. Eser sözleşmesinde iş sahibinin asli borcu TBK 470.maddesi çerçevesinde meydana getirilen eser karşılığında bir miktar paranın ödenmesi, yüklenicinin borcu ise eseri zamanında ve ayıpsız olarak imal ve teslim etmek olup işin teslim edildiğinin ispat külfeti yüklenicidedir. Somut olayda; taraflar arasında 07/03/2016 tarihli teklif ile; 11.800,00 TL bedelle üç adet karıştırıcılı 1.5 tonlu mikserin üretilmesi ve teslimi konusunda teklif üzerinden anlaşmaya varılmış olup, söz konusu teklifte nakliyenin alıcı firmaya ait olduğu kararlaştırılmıştır.

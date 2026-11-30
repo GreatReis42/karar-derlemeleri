@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955784100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davalının icra müdürlüğünün yetkisine yapmış olduğu itiraz İİK 50, HMK 10 ve TBK 89. Maddeleri gereği para alacaklarında alacaklının yerleşim yerinin de yetkili olduğu kuralı itibariyle reddedilmiştir.
 
 …
@@ -42,6 +44,8 @@ binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235
 
 ## Ankara BAM 22. HD 2023/1498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958917100)
+
 Davalı taraf cevap dilekçesi sunmamış, beyan dilekçelerinde, taraflar arasında gerçek anlamda alım satım ilişkisinin bulunmadığını, reel olmayan usulsüz işlemleri nedeniyle davacı hakkında vergi dairesi tarafından inceleme başlatıldığını, sanal iş ve işlemlere dayanak yaparak müvekkilinden tahsilat yapmaya çalıştığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -53,6 +57,8 @@ Dava, cari hesap alacağının tahsili için başlatılan icra takibine karşı 
 Dayanak Ankara 29.İcra Müdürlüğünün 2019/9704 Esas sayılı takip dosyasının yapılan incelemesine göre, 19/07/2019 tarihinde davacı alacaklı tarafından davalı borçlu aleyhine cari hesap alacağına dayalı olarak 150.247,50 TL asıl alacak, 4.495,08 TL işlemiş faiz olmak üzere toplam 154.742,58 TL alacağın tahsili için ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde takibe ve borca itiraz ettiği, davacının asıl alacak yönünden itirazın iptali davasını İİK 67.maddesi uyarınca süresinde açtığı anlaşılmıştır.
 
 ## Ankara BAM 22. HD 2023/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962372100)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasındaki ticari alışveriş sonucunda bakiye alacağın tahsili için davalı aleyhine icra takibi başlatıldığını, davalının haksız yere borca itiraz ettiğini, tarafların ticari defterleri ve BA-BS formları incelendiğinde müvekkilinin alacaklı olduğunun tespit edileceğini, davalının teslim aldığı malların bedelini ödemediğini ileri sürerek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -73,6 +79,8 @@ Dava, cari hesaba dayalı alacağın tahsili için başlatılan icra takibine ka
 Dayanak Ankara 26.İcra Müdürlüğünün 2020/239 Esas sayılı takip dosyasının yapılan incelemesine göre, 09/01/2020 tarihinde davacı alacaklı tarafından davalı borçlu aleyhine faturalardan kaynaklı cari hesap bakiye alacağı için 146.113,66 TL asıl alacağın tahsili için ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde icra müdürlüğünün yetkisine ve borca itiraz ettiği, itirazın iptali davasının İİK 67.maddesi uyarınca süresinde açıldığı anlaşılmıştır.
 
 ## Sakarya BAM 7. HD 2023/1483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937191600)
 
 Davacı vekili dava dilekçesinde özetle; Davalının Kocaeli 8. İcra Müdürlüğü'nün 2018/52807 E. sayılı dosyası ile aleyhine yürütülen ilamsız icra takibinde borca itiraz ettiğini ve takibin durdurulmasını istediğini, borçlunun itirazlarının haksız ve itirazında kötü niyetli olduğunu, davacı firma tarafından 30/04/2018 tarihli 43678 sıra numarası ile davalıya kesilen toplam 69.077,20-TL'lik faturadan 53.077,20-TL'lik fatura bedeline ait kalan ödemenin yapılmadığının tespit edildiğini, Kocaeli 5.
 
@@ -113,6 +121,8 @@ Açıklanan gerekçelerle davanın kısmen kabulüne 49.252,56 TL asıl alacağa
 
 ## Ankara BAM 22. HD 2023/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958985000)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin...
 
 …
@@ -129,10 +139,14 @@ Dayanak Ankara 17.İcra Müdürlüğü’nün 2019/16356E. sayılı takip dosyas
 
 ## İstanbul BAM 15. HD 2023/1440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986042000)
+
 Davalı şirket ile dava dışı iş sahibi Maltepe Belediye Başkanlığı arasında imzalanan 03/10/2013 tarihli sözleşme ile; davalı yüklenici sıfatıyla, park tabelalarının imali ve montaj işini yapmayı yüklenmiş, istinafa konu eldeki davanın taraflar arasında da davalının yüklenicisi olduğu park tabelalarının davacı yanca sözleşme şartlarına uygun malzeme ve işçilikle kesilip, kaplanıp, boyanıp, montaja hazır hale getirilmesi işi üstlenilmiştir.İş bedeli 85.750,00 TL + KDV olmak üzere toplam 101.185,00 TL olarak kararlaştırılmış, sözleşme kapsamında davacı yanca davalıya 31/12/2014 tarihinde 45.842,00 TL, 04/02/2014 tarihinde 1.711,00 TL ve 04/03/2014 tarihinde 55.342,00 TL olmak üzere toplam 102.896 TL bedelli 4 adet fatura düzenlenmiş, davalı yanca davacıya toplam 86.296,00 TL ödeme yapılmıştır. Davacı yanca davalı hakkında ödenmeyen bakiye iş bedeli alacağına istinaden İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyasıyla 34.600,00 TL asıl alacağın tahsili için 24/06/2015 tarihinde takip yapılmış, davalının itirazı üzerine takip durdurulmuş, bunun üzerine davacı yanca itirazın iptali talepli istinafa konu itirazın iptali davası açılmıştır.Davacı yanca düzenlenen faturalardan; ... seri numaralı, 45.843,00 TL miktarlı faturaya istinaden tanzim edilen ... seri numaralı sevk irsaliyesi ile faturaya konu 105 adet ürünün teslim edildiği, sevk irsaliyesinin teslim alan kısmında isim ve imza bulunduğu, ... seri numaralı, 55.342,00 TL miktarlı faturaya istinaden tanzim edilen ... seri numaralı sevk irsaliyesi ile de ikinci faturaya konu 245 adet ürünün teslim edildiği, sevk irsaliyesinin teslim alan kısmında isim ve imza bulunduğu, teslim alan kısmında isim ve imza bulunduğu, SGK'dan gönderilen dönem bordrolarından; sevk irsaliyelerinde imzası bulunan ... isimli şahsın davalı çalışanı olduğu anlaşılmaktadır. Yanlar arasında akdedilen sözleşmeye, iş bedeline ve davalı yanca davacıya yapılan iş bedeli ödemelerine ilişkin bir ihtilaf bulunmamaktadır.
 
 ## İstanbul BAM 12. HD 2023/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939278700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; sözleşmeye konu işin tutarının Euro olarak belirlendiği, ödemelerin sözleşme 6.6 maddesi uyarınca yapılacağı ve kur farkı ödeneceğinin kararlaştırıldığını, buna göre her ne kadar bilirkişi tarafından fatura kesilmeden kur farkı istenemeyeceğine ilişkin görüş bildirilmiş ise de; kur farkının sözleşmeden kaynaklandığı, alacağın varlığı için ayrıca fatura düzenlenmesine ilişkin yasal zorunluluğun bulunmadığı gözetilerek, bilirkişi tarafından sözleşme gereği yapılan hesaplamaya göre davanın kısmen kabulüne, İstanbul ...
 
@@ -149,6 +163,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2023/1439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940434200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafça sunulan ve davalı tarafça kabul edilen 21.01.2019 tarihli mutabakat belgesinde 31.12.2018 tarihi itibari ile davacının davalıdan 56.845,27-TL alacağının olduğu, davalının 04.01.2019 tarihinde 20.000-TL, 08.02.2019 tarihinde 10.000-TL olmak üzere toplam 30.000-TL ödediği, 30.01.2019 tarihinde davacının davalıdan 36.845,27-TL ödeme yapmasını istediği, davalının 04.02.2019 tarihli mail cevabında ödeme listesine ekleyeceklerinin bildirip 08.02.2019 tarihinde 10.000-TL ödeme yaptığı, dava konusu borcun sabit olduğu, davalının mutabakat ve mail yazışmalarını kabul ettiği, iade faturalarını takip ve borca itiraz tarihinden çok sonra 06.03.2019 tarihinde gönderdiği, bunun borç bakiyesi ile icra takibinden kurtulmaya yönelik olduğu kanaati hasıl olduğundan davanın kabulü ile İstanbul ...
 
 …
@@ -163,6 +179,8 @@ Eldeki davada takip tarihi itibari ile değerlendirme yapılmasının gerektiği
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939284700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalının ticari defterlerini sunmadığı, dava konusu alacağın davacının ticari defterlerinde kaydının olduğu, irsaliyeli faturalarda teslim alan olarak imzası bulunan ...'ın davalı şirket çalışanı olduğunun SGK kayıtları ile tespit edildiği, davalının imza incelemesi talebinin irsaliyeli faturaların tebliğine rağmen süresinde itirazda bulunmaması ve davaya cevap verilmemesi nedeniyle savunmanın genişletilmesi yasağına girdiği, davalının BA formlarında dava konusu faturaların bildirilmiş olduğu, bunun teslime karine teşkil edeceği, bilirkişi raporunda faturaların maddi hata ile eksik yazıldığı ancak rapor içeriğinde fatura toplamının 125.657,65-TL olduğunun tespit edilmiş olduğu, bunun yeniden rapor alınmasını gerektirmediği, davacı alacağının sabit olması nedeniyle davacı tarafça vergi dairesine bildirilen 75.563,19-TL üzerinden davanın kısmen kabulüne, İstanbul ....
 

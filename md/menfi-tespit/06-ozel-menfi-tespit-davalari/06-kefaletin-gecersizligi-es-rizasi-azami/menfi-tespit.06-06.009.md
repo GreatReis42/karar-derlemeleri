@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575578200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece mahkemesince yapılan yargılama sonucunda, davacının davalı banka ile ... arasında imzalanan Genel Kredi Sözleşmesi kapsamında... kullandığı ve kullanacağı nakdi veya gayrinakdi kredilerden kaynaklanan doğmuş ve doğacak tüm borçlara kefalet tutarı ile sınırlı olmak üzere kefil olduğu, dava dışı kredi borçlusu ile imzalanan tek bir sözleşme bulunduğu, her ne kadar davacı tarafından kefaletin sona erdiğine ilişkin davalı bankaya ihtarname gönderdikleri bildirilmiş ise de tek taraflı olarak kefalet ilişkisinin sonlandırılamayacağı, gayrinakdi krediler yönünden dava tarihi itibari ile davalı bankanın çek garanti bedeli ödemelerinden kaynaklanan ve sözleşme hükümlerine göre davacı kefilden talep edebileceği alacağının bulunduğu, hesap kat ihtarından sonra ibraz edilen ancak karşılıksız olduğu halde çek garanti bedeli talep edilmeyen çekler yönünden de davalı bankanın sorumluluğunun devam ettiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ GEREKÇE: Dava, Genel Kredi Sözleşmesinden kaynaklanan nakdi alacağın tahsil
 HÜKÜM Yukarıda açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 10.Asliye Ticaret Mahkemesi'nin 23/01/2018 tarihli 2016/799 Esas 2018/69 Karar sayılı hükmünün HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın KABULÜ ile …
 
 ## İstanbul BAM 16. HD 2020/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559550200)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; 24.04.2014 Tarihli sözleşmenin davalı ile dava dışı ... LTD ŞTİ arasında imzalandığı, davacının sözleşmeyi şirket yetkilisi olarak imzaladığı, davacının kefil olduğu yönünde bir ibare bulunmadığı, TBK 583 maddesinde yer alan yasal düzenlemeye göre geçerli bir kefaletin de bulunmadığı gerekçesi ile davanın kabulüne İstanbul ....
 
@@ -43,11 +47,15 @@ HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayıl�
 
 ## İstanbul BAM 19. HD 2019/1768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521163700)
+
 Bakırköy 1. Asliye Ticaret Mahkemesinin 01/02/2019 tarihli, 2018/124 Esas 2019/125 Karar sayılı dosyasında verilen karar istinaf incelemesi için dairemize tevzi edilmekle dairemiz yukarıda belirtilen esas sırasına kaydı yapıldı.Dosya incelendi. İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesinin 2019/1370 Esas, 2019/945 Karar sayılı dosyasında " Uyuşmazlığın, taraflar arasında ticari ilişki bulunmaksızın kambiyo senedi mahsus yol ile yapılan icra takip alacağına ilişkin kefaletten yetkisiz temsil nedeni ile İİK 72 maddesi uyarınca borçlu olmadığının tespiti ile kötü niyet tazminatı talebinden kaynaklandığı " gerekçeleri ile istinaf inceleme görevinin, Başkanlar Kurulu kararı uyarınca İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine ait olduğundan görevsizliğe " şeklinde karar vererek dosyanın İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi'ne gönderilmesine karar verilmiştir.İstanbul Bölge Adliye Mahkemesi 16.
 Hukuk Dairesinin 2019/1648 Esas, 2019/1612 Karar sayılı dosyasında " Uyuşmazlığın, icra dosyasında yapılan haciz sırasındaki icra kefaletinin geçersizliği isteminden kaynaklanmasına ve mahkemenin uyuşmazlığı TBK'nun 583.maddesi çerçevesinde çözümlenmiş olmasına, takip dayanağı belge yönünden herhangi bir uyuşmazlık bulunmamasına, durumun bu haliyle kefalet akdinin geçersizliğine ilişkin olduğu " gerekçeleri ile istinaf inceleme görevinin, Başkanlar Kurulu kararı uyarınca İstanbul Bölge Adliye Mahkemesi 18. ve 19. Hukuk Dairelerine ait olduğundan görevsizliğe " şeklinde karar vererek dosyanın Dairemize gönderilmesine karar verilmiştir.Dairemizce yapılan inceleme sonucunda, her ne kadar İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesince dosya görevsizlik kararı verilerek dairemize gönderilmiş ise de, incelenen dosyada, Uyuşmazlığın, iki ticari şirket arasında olduğu, bu haliyle ticari dava niteliğinde olduğu, taraflar arasında ticari ilişki bulunmaksızın kambiyo senedi mahsus yol ile yapılan icra takip alacağına ilişkin kefaletten yetkisiz temsil nedeni ile İİK 72 maddesi uyarınca borçlu olmadığının tespiti ile kötü niyet tazminatı talebinden kaynaklandığı anlaşılmıştır.
 İstanbul Bölge Adliye Mahkemesi Başkanlar Kurulu'nun iş bölümüne dair düzenlemesi uyarınca " İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlar, " dan kaynaklanan her türlü davalar sonucu verilen hüküm ve kararların istinaf incelemesinin dairemizin görevi dışında kaldığı kanaatiyle, dosyanın görevli İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2019/576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482214000)
 
 GEREKÇE: Dava, finansal kiralama sözleşmesi ve tadil sözleşmeleri ile tasfiye protokollerindeki kefaletin geçersizliğine, sözleşme ve protokollerin davacı yönünden iptaline, verilen senetler nedeniyle borçlu olmadığının tespiti istemine ilişkindir. Dairemiz önüne gelen uyuşmazlık ise ihtiyati tedbir talebinin reddi kararına yöneliktir. Davacı, finansal kiralama sözleşmesi ve protokollerde kefil olarak yer almaktadır. Gerek sözleşme ve gerekse 13/02/2010 ve 12/04/2012 tarihli protokollerdeki kefaletlerin yapıldığı tarihler itibariyle BK'daki şekil şartlarına uygun olarak düzenlendiği, 17/04/2013 tarihli ek protokolün ise 12/04/2012 tarihli protokolün eki olmak üzere hazırlandığı, protokollerde davacının ihtirazi kayıt koymaksızın imzasının yer aldığı ve özellikle 17/04/2013 tarihli protokol uyarınca davalı tarafa emre muharrer senetler keşide edilerek verileceğinin yazılı olduğu, dava dilekçesine ekli bono fotokopilerinin de 17/04/2013 tarihli olduğu gözetildiğinde, ilk derece mahkemesince verilen kararın usul ve yasaya uygun olduğu kanaatine varıldığından, davacı vekilinin istinaf talebinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 

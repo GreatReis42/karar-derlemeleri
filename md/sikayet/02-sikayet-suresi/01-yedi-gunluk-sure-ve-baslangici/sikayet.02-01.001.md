@@ -83,6 +83,8 @@ Davacı üçüncü kişi vekili temyiz itirazlarının kabulü ile direnme karar
 
 ## Yargıtay HGK 2025/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180279300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, mevcut icra dosyasında borçlu ... Mühendislik Dış Tic.
 
 …
@@ -99,10 +101,14 @@ Asıl davada davacı vekili ve birleşen Konya 1. İcra Hukuk Mahkemesinin 2020/
 
 ## Yargıtay HGK 2025/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163363000)
+
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında, Özel Dairenin yerleşik içtihatlarında satış ilanının ihaleden yedi gün ve daha fazla süre önce tebliğ edilmesi hâlinde makul süre bulunduğunun kabul edildiği, somut olayda satış ilanının vasiye usulüne uygun olarak ihaleden otuz dört gün önce tebliğ edildiği, satış ilanı tebliği ile ihale arasında makul süre bulunduğu, tutukluluğun fiil ehliyetinin ve vasilik görevinin sona erme sebeplerinden olmadığı, vasinin fiil ehliyetine sahip olup cezaevinde ... 3.
 Noterliğinin 15.03.2023 tarihli ve \*\*\*\*\* yevmiye No.lu vekâletnamesiyle borçlunun vasisi olarak Av. ...’a vekâletname verdiği ve adı geçen vekilin ihalenin feshi istemiyle icra mahkemesine başvurduğu, şikâyet dilekçesinde borçlunun hükümlülüğü ve vasinin tutukluluğu sebebiyle satış ilanının şekline ve içeriğine karşı şikâyet yoluna başvurmak için gerekli zamana ve borcu ödeyerek satışı önleyebilme imkânına sahip olamadıkları, muhtemel alıcılara satışı duyuramadıkları şeklinde iddialar ileri sürülmediği, borçlunun hükümlü ve vasisinin tutuklu olması hâlinde satışın yapılamayacağına ilişkin yasal bir düzenleme bulunmadığı, dolayısıyla borçlunun hükümlü ve vasisinin tutuklu olmasının fesih sebebi olmadığı gerekçesiyle direnme kararının onanması gerektiği görüşü ileri sürülmüş ise de bu görüş, yukarıda açıklanan nedenlerle Kurul Çoğunluğunca benimsenmemiştir.
 
 ## Yargıtay HGK 2024/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055567200)
 
 Bu durumda şikayetçi borçlu ile icra takibinin diğer borçlusu arasında menfaat çatışması bulunmakla anılan her iki tebliğ işlemi hasma tebliğ nedeniyle 7201 Sayılı Tebligat Kanunu'nun 39. maddesi hükmüne aykırı olmakla usulsüzdür. Bu husus Bölge Adliye Mahkemesinin de kabulündedir.
 
@@ -116,6 +122,8 @@ Bu durumda şikayetçi borçlu ile icra takibinin diğer borçlusu arasında men
 
 ## Yargıtay HGK 2024/15 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007509800)
+
 2\. 2004 sayılı Kanun'un 134 üncü maddesinin yedinci fıkrası uyarınca; kendisine satış ilânı tebliği gereken (2004 sayılı Kanun md. 127) bir ilgiliye satış ilânının tebliğ edilmemiş olması hâlinde ihalenin feshi süresi öğrenme (ıttıla) tarihinden itibaren işlemeye başlar. Satılan malın esaslı niteliklerindeki hatanın (yanılmanın) sonradan öğrenilmiş olması hâlinde yedi günlük ihalenin feshini isteme (şikâyet) süresi, hatanın (yanılmanın) öğrenildiği tarihten itibaren işlemeye başlar. Artırmaya fesat karıştırıldığının sonradan öğrenilmesi hâlinde de yedi günlük ihalenin feshini isteme (şikâyet) süresi, artırmaya fesat karıştırılmış olduğunun öğrenildiği tarihten itibaren işlemeye başlar.
 
 …
@@ -124,10 +132,14 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kar
 
 ## Yargıtay HGK 2023/1151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998827400)
+
 Bölge Adliye Mahkemesinin 16.09.2022 tarihli ve 2022/1045 Esas, 2022/1289 Karar sayılı kararı ile; satış ilanının şikâyetçi borçlu vekiline 16.08.2021 tarihinde e-tebligat ile tebliğ edildiği, bu durumda borçlunun satışa hazırlık işlemleri olan kıymet takdirini ve satış şartnamesinin içeriğini en geç 16.08.2021 tarihinde öğrendikleri, bu iddialara yönelik yedi günlük şikâyet süresinde şikâyet yoluna başvurulmadığından ihalenin feshi sebebi olarak dayanılmasının mümkün olmadığı, dolayısıyla İlk Derece Mahkemesince bu iddiaların reddine karar verilmesinde isabetsizlik bulunmadığı, 2004 sayılı Kanun’un 134 üncü maddesinin sekizinci fıkrası uyarınca yerleşik Yargıtay uygulamasına göre ihale bedelinin, en az muhammen bedel kadar olması hâlinde ihalede zarar unsurunun gerçekleşmediğinin kabulünün gerektiği, somut olayda şikâyet konusu taşınmazın muhammen bedelinin 421.743,75 TL, satış bedelinin 528.000,00 TL olduğu, bu durumda zarar unsuru gerçekleşmemiş olup şikâyetçinin ihalenin feshini istemekte hukuki yararının bulunmadığı, şikâyet tarihi itibariyle yürürlükte olan 2004 sayılı Kanun’un 134 üncü maddesinin ikinci fıkrası hükmü karşısında şikâyetin hukuki yarar yokluğundan reddi
 hâlinde para cezasına hükmedilmeyeceği gerekçesiyle şikâyetçi vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının resen kaldırılarak, yeniden hüküm kurulmak suretiyle şikâyetin hukuki yarar yokluğundan reddine, şikâyetçi aleyhine para cezasına hükmedilmesine yer olmadığına karar verilmiştir.
 
 ## Yargıtay HGK 2023/544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919412600)
 
 Bölge Adliye Mahkemesinin 12.12.2019 tarihli ve 2018/1106 Esas, 2019/2858 Karar sayılı kararı ile;
 2004 sayılı Kanun’un 103 üncü maddesine göre düzenlenen davetiyenin borçluya 30.05.2016 tarihinde tebliğ edildiği, icra dosyasında borçlunun haczi daha önce öğrendiğine dair bir bilgi ve belge bulunmadığı, bu nedenle şikâyetin 2004 sayılı Kanun’un 16 ncı maddesinin birinci fıkrasında öngörülen yasal yedi günlük süresinde yapıldığı, tapu kaydında yer alan 05.05.2008 tarihli ve 13124 yevmiye No.lu Türkiye Garanti Bankası A.Ş. lehine tesis edilen ipoteğin, bankanın 25.10.2016 tarihli yazısına göre konut kredisi nedeniyle tesis edildiğinin bildirildiğinden ipoteğin meskeniyet şikâyetine engel teşkil etmediği, İlk Derece Mahkemesince alınan 29.05.2017 tarihli bilirkişi raporu ile 12.10.2017 havale tarihli ek bilirkişi raporu arasındaki çelişkinin giderilmesi için yeniden rapor alınması gerektiğinden incelemenin duruşmalı yapıldığı, Bölge Adliye Mahkemesince alınan 03.10.2019 tarihli bilirkişi raporu, hâline münasip değerin takdirinde taşınmazın bulunduğu semt ile uzak-yakın bölgelerdeki ikinci el konut satış fiyatları esas alınmak suretiyle düzenlenmesi nedeniyle hükme ve denetime elverişli olduğu gerekçesiyle alacaklı vekilinin istinaf başvurusunun esastan reddine, borçlu vekilinin
@@ -139,6 +151,8 @@ B bendinde (§ 1-13) gösterilen gerekçeyle alacaklı vekilinin temyiz itirazla
 
 ## Yargıtay HGK 2023/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416300)
+
 Diğer taraftan Kanun koyucu, icra dairesinin işlemlerine karşı şikâyet yolunu öngördüğünden (2004 sayılı Kanun md. 16), icra dairesi yaptığı hatalı işlemlerini kendisi düzeltemez. İcra tebliğleri, PTT veya memur vasıtasıyla icra dairesi adına yapıldığından icra dairesinin işlemlerindendir. Bu yüzden, icra tebliğine ilişkin şikâyet hakkı borçluya ait olup, icra müdürünce doğrudan doğruya göz önünde tutularak geçersiz sayılamaz. Ödeme emri tebliğ işleminin usulsüzlüğü, borçlu tarafından 2004 sayılı Kanun'un 16 ncı maddesinin birinci fıkrası uyarınca yasal yedi günlük süre içinde icra mahkemesinde şikâyet yoluyla ileri sürülmesi hâlinde incelenebilir (Timuçin Muşul, Tebligat Hukuku, Ankara 2018, s. 596-597).
 
 …
@@ -146,6 +160,8 @@ Diğer taraftan Kanun koyucu, icra dairesinin işlemlerine karşı şikâyet yol
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2022/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870254800)
 
 9\. ... 8. Sulh Hukuk Mahkemesinin 20.11.2018 tarihli ve 2017/1135 E., 2018/1039 K. sayılı kararı ile; satış ilanının tüm parseller için ayrı ayrı düzenlenmiş olup usulüne uygun olduğu, tek bir parsel şeklinde satışın yapılmasının usul ve yasaya uygun olmadığı, satış ilanının tebliğinden itibaren satış ilanında bir usulsüzlük görülmesi hâlinde yedi gün içerisinde Sulh Hukuk Mahkemesine şikâyet yoluyla başvurulması gerektiği, ... 16. Asliye Hukuk Mahkemesinin 2017/544 E. sayılı dosyasında 18.12.2017 tarihli tedbir kararında ...
 Sulh Hukuk Mahkemeleri Satış Memurluğunun 2015/4 satış sayılı dosyasında verilen satış kararının tedbiren durdurulması talebinin reddine karar verildiği, ihalenin düşük bedelle satıldığı iddia edilmiş ise de taraflarca ihaleye katılma haklarının bulunmasına rağmen katılmadıklarının ve sadece izlediklerinin ihale tutanaklarından anlaşıldığı, ihalenin devam ettiği sürece pey sürerek ihalenin bedelini yükseltebilme haklarının bulunduğu, taraflarca ayrı ayrı imzalanan ihale tutanakları incelendiğinde 20.12.2017 tarihinde ... vekili tarafından satış başlamadan önce satış memurluğuna dilekçe ve ekindeki Sarıyer Tapu Müdürlüğünün 19.12.2017 tarihli ve 12638 yevmiye nolu ihtiyatî tedbirin tapu kaydına işlendiğine dair evrak sunulduğu, satış memurluğunca mahkemece satışın devamına karar verilmekle bilgi olarak dosyaya eklenmesine şeklinde karar verildiği, ihale tutanaklarının yazılı delil niteliğinde olduğu, şikâyetçinin aksinin ispatı için tanık deliline başvuramayacağı, satış memurunun ihtiyatî tedbir konusunda bir açıklama yapmasının görevleri arasında bulunmadığı, mahkemece satışın durdurulması konusunda bir karar verilmediği sürece memurlukça satışın durdurulmasının mümkün olmadığı,
@@ -156,6 +172,8 @@ ihalenin feshini gerektirecek bir usulsüz bulunmadığı gerekçesi ile şikây
 (B) bendinde (§23- 41) açıklanan nedenlerle şikâyetçi hissedar vekili yönünden temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen nedenlerden dolayı 5311 sayılı Kanun ile değişik İİK’nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2022/1539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858874000)
 
 İzmir Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 28.12.2017 tarihli ve 2017/837 E., 2017/1287 K. sayılı kararı ile;
 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 103. maddesine göre düzenlenen davet kağıdının borçluya 11.06.2015 tarihinde tebliğ edildiği, şikâyetin yedi günlük süre içerisinde olduğu, İİK’nın 82. maddesinin 1. fıkrasının 4. bendine göre haczedilmemesi gereken taşınır ve taşınmaz mallar ve miktarları tespit edilirken, borçlunun ve ailesinin geçimi için zorunlu olup olmadığı ve tarımsal faaliyetini sürdürebilmesi için gerekli olup olmadığı hususunun göz önünde tutulması gerektiği, borçlunun bu maddeden yararlanabilmesi için asıl uğraşısının çiftçilik olması ve geçimini çiftçilik ile temin etmesi gerektiği, böyle bir durumda borçlunun kendisi ve ailesinin geçimi için zaruri olan arazinin miktarı tespit edilerek, borçlunun şikâyet konusu yaptığı arazinin borçlunun çiftçilik mesleğinin devamı için zorunlu, vazgeçilmez olduğunun keşif ve bilirkişi incelemesi ile belirlenmesi ve borçlunun elde ettiği ek gelirlerin de dikkate alınarak hesaplama yapılması ve oluşacak sonuca göre karar verilmesi gerektiği, somut olayda ilk derece mahkemesince borçlunun çiftçilik mesleğini icra edip etmediği, bakmakla yükümlü bulunduğu aile fertleri ve bunların gelir durumlarının araştırıldığı, yıllık
@@ -168,6 +186,8 @@ Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMAS
 
 ## Yargıtay HGK 2022/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858613800)
+
 Ankara 13. İcra (Hukuk) Mahkemesinin 19.11.2014 tarihli ve 2014/605 E., 2014/1033 K. sayılı kararı ile; bozma kararına uyularak, icra emrinin borçluya 23.08.2013 tarihinde tebliğ edildiği, şikâyet ve icranın geri bırakılması talebinin ise 06.09.2013 tarihinde ileri sürüldüğü, buna göre yedi günlük hak düşürücü şikâyet ve itiraz süresinin dolduğu gerekçesi ile şikâyet ve icranın geri bırakılması talebinin reddine karar verilmiştir.
 
 …
@@ -176,6 +196,8 @@ Mahkemece, Avukatlık Kanunu'nun 35/A maddesinde dava açılmadan önce veya dav
 
 ## Yargıtay HGK 2022/1325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857573600)
+
 6\. ... İcra (Hukuk) Mahkemesinin 30.06.2016 tarihli ve 2016/387 E., 2016/531 K. sayılı kararı ile; borçlunun hacizden 04.03.2016 tarihinde haberdar olmasına rağmen yedi günlük şikâyet süresi geçtikten sonra 17.05.2016 (doğrusu 10.05.2016) tarihinde yapılan şikâyetin süreden reddine karar verilmiştir.
 
 …
@@ -183,6 +205,8 @@ Mahkemece, Avukatlık Kanunu'nun 35/A maddesinde dava açılmadan önce veya dav
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2020/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638238700)
 
 Davalı vekili cevap dilekçesinde; davanın açılmasında hukuki yarar olmadığını, ihalenin herkese açık yapıldığını ve taşınmazın değerinin yükseldiğini (muhammen bedelin üzerinde satıldığını), diğer iddialarının da yerinde olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -205,6 +229,8 @@ hükmünü içermektedir.
 Şikâyetçiler vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112600100)
 
 Yerel Mahkemece; dava konusu meskenin yapılan incelemesinde borçlunun haline münasip evi olduğunun anlaşıldığı, haciz halinde sosyal durumuna uygun ve borçlu ile ailesinin ihtiyaçlarına cevap verecek haline münasip meskeni alabilmesi için gerekli bedelin 70.000,00 TL olduğu gerekçesiyle şikayetin kabulüne, borçlunun haline münasip evi edinebileceği değer olan 70.000,00 TL'den az olmamak kaydı ile taşınmazın satılmasına ve bu miktarın ayrılarak kendisine bırakılmasına karar verilmiştir.
 
@@ -256,9 +282,13 @@ Somut olayda temyizen incelenmesi istenilen karar usulsüz tebligat şikayetinin
 
 ## Yargıtay 12. HD 2026/1680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209233200)
+
 İİK’nın 264/2. maddesinin son cümlesinde belirtilen 7 günlük yasal süre içerisinde alacak davası açılmadığından, şikayete konu hacizlerin ve ihtiyati hacizlerin kalktığının kabulü gerekir.
 
 ## Yargıtay 12. HD 2026/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208994900)
 
 Somut olayda temyizen incelenmesi istenen karar meskeniyet şikayetinin 7 günlük süre aşımından reddine ilişkin olup anılan kararın temyiz kabiliyeti bulunduğundan işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken yazılı gerekçe ile temyiz başvuru talebinin reddi yönündeki çoğunluk görüşüne katılamıyorum.
 

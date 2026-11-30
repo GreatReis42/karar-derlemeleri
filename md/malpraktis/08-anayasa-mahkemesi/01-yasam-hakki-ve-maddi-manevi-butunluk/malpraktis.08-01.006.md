@@ -8,8 +8,8 @@ konu:
   - "I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI"
 bolum: "08-01"
 parca: "6/10"
-sira: "6038-6065"
-karar_sayisi: 28
+sira: "6038-6066"
+karar_sayisi: 29
 onceki: "malpraktis.08-01.005.md"
 sonraki: "malpraktis.08-01.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wg_S8q2PblyejBOO-1W1ly27pJuBpCji/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI
 
-> Av. Hakan Dimdik, "Malpraktis Davalarına İlişkin Emsal Kararlar" › §8. ANAYASA MAHKEMESİ › I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI · parça 6/10 · sıra 6038-6065. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Malpraktis Davalarına İlişkin Emsal Kararlar" › §8. ANAYASA MAHKEMESİ › I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI · parça 6/10 · sıra 6038-6066. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## AYM 16.03.2022 tarihli, 2019/18532 Başvuru No.
 
@@ -71,7 +71,7 @@ Maddi ve manevi varlığı koruma hakkı kapsamında hukuki sorumluluğu ortaya 
 
 Karaciğer naklinin ardından başvurucu hakkında 1/4/2019 tarihinde Araştırma Hastanesince rapor düzenlenmiş, düzenlenen bu raporun akabinde 8/4/2019 tarihinde Adli Tıp Kurumunca yeniden sağlık kurulu raporu düzenlenmiştir. 1/4/2019 tarihli rapora da atıf yapılan 8/4/2019 tarihli adli tıp raporunun ilgili kısmı şöyledir:
 
-"Antalya Eğitim ve Araştırma Hastanesi’nin 01.04.2019 tarih ve 9914 sayılı raporunda; hastanın organ nakli servisine yatışının gerçekleştiği, 30.03.2019’da kadavradan karaciğer nakli olduğu, 01.04.2019 tarihinde yoğun bakım ünitesinden servise devralındığı, mevcut tedavisine devam edildiği, yolculuk yapması ve cezaevi koşullarında kalmasının uygun olmadığı belirtildiğine göre; sonuç olarak 30.03.2019 tarihinde karaciğer nakli operasyonu uygulandığı belirtilen İsmail oğlu 1971 doğumlu Şerif Ağu adına düzenlenen dosyadaki mevcut belgelerine göre halihazırda; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 16/2. maddesi kapsamında değerlendirildiği, 6 (altı) ay süre ile cezasının infazının tehirinin uygun olduğu, tehir süresi bitiminde son durumunu gösteren sağlık kurulu raporu ile birlikte muayeneye gönderilmesi sonrasında sorulan hususlar hakkında yeniden değerlendirileceği"
+"Antalya Eğitim ve Araştırma Hastanesi’nin 01.04.2019 tarih ve 9914 sayılı raporunda; hastanın organ nakli servisine yatışının gerçekleştiği, 30.03.2019’da kadavradan karaciğer nakli olduğu, 01.04.2019 tarihinde yoğun bakım ünitesinden servise devralındığı, mevcut tedavisine devam edildiği, yolculuk yapması ve cezaevi koşullarında kalmasının uygun olmadığı belirtildiğine göre; sonuç olarak 30.03.2019 tarihinde karaciğer nakli operasyonu uygulandığı belirtilen İsmail oğlu 1971 doğumlu ... adına düzenlenen dosyadaki mevcut belgelerine göre halihazırda; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 16/2. maddesi kapsamında değerlendirildiği, 6 (altı) ay süre ile cezasının infazının tehirinin uygun olduğu, tehir süresi bitiminde son durumunu gösteren sağlık kurulu raporu ile birlikte muayeneye gönderilmesi sonrasında sorulan hususlar hakkında yeniden değerlendirileceği"
 
 ## AYM 16.11.2023 tarihli, 2019/13460 Başvuru No.
 
@@ -94,7 +94,7 @@ Mahkeme 29/12/2017 tarihinde davanın reddine karar vermiştir. Gerekçede; ATK 
 
 Adlı Tıp Kurumu Kanunun ilgili maddesi uyarınca 1.Adlı Tıp İhtisas Kurulu Üyeleri İç Hastalıkları ve Nefroloji Uzmanı Doç.Dr.S.A. ve Kadın Hastalıkları ve Doğum Uzmanı "Prof.Dr.R.M.'nin kurulumuza davet edilmesine karar verilmiş olup kendilerinin de katılımları ile Kurulumuzun 09.10.2009 günlü toplantısında adli ve tıbbi belgelerin değerlendirilmesi sonucunda;
 
-Zeynep ŞEN adına düzenlenmiş adli ve tıbbi belgeler incelendiğinde; 10.02.2002 tarihinde preeklampsi tanısı ile yatırılan aynı zamanda böbrek yetmezliği saptanan eldeki laboratuar bulgulara göre böbrek parenkim hastalığının gebelikten önce de mevcut olması gerektiği, gebeliğin mevcut böbrek hastalığını alevlendirdiği ve böylelikle preeklampsinin ortaya çıkmasını kolaylaştırdığı, hastaya yapılan, transfüzyonların, neden olduğu söylenen transfüzyona bağlı akut tübüler nekroza bağlı böbrek yetmezliğinin kanıtlarının olmadığı, gebelik gibi olayların kişideki mevcut böbrek hastalığının gidişini hızlandırarak daha erken hemodiyalize girmesine neden olabileceği (eğer hastanın gebeliğin erken dönemine ve/veya gebelik öncesine ait ultrasonografi, idrar tahlili, kan biyokimyası gibi kayıtları varsa durumu tekrar değerlendirilebileceği) preeklampsi nedeniyle yatırılan ve HELLP sendromuna gidiş nedeniyle sezaryen yapılan kişiye uygulanan tanı, takip ve tedavilerin tıp kurallarına uygun olduğu oy birliği ile mütalaa olunduğu, kayıtlıdır.
+... adına düzenlenmiş adli ve tıbbi belgeler incelendiğinde; 10.02.2002 tarihinde preeklampsi tanısı ile yatırılan aynı zamanda böbrek yetmezliği saptanan eldeki laboratuar bulgulara göre böbrek parenkim hastalığının gebelikten önce de mevcut olması gerektiği, gebeliğin mevcut böbrek hastalığını alevlendirdiği ve böylelikle preeklampsinin ortaya çıkmasını kolaylaştırdığı, hastaya yapılan, transfüzyonların, neden olduğu söylenen transfüzyona bağlı akut tübüler nekroza bağlı böbrek yetmezliğinin kanıtlarının olmadığı, gebelik gibi olayların kişideki mevcut böbrek hastalığının gidişini hızlandırarak daha erken hemodiyalize girmesine neden olabileceği (eğer hastanın gebeliğin erken dönemine ve/veya gebelik öncesine ait ultrasonografi, idrar tahlili, kan biyokimyası gibi kayıtları varsa durumu tekrar değerlendirilebileceği) preeklampsi nedeniyle yatırılan ve HELLP sendromuna gidiş nedeniyle sezaryen yapılan kişiye uygulanan tanı, takip ve tedavilerin tıp kurallarına uygun olduğu oy birliği ile mütalaa olunduğu, kayıtlıdır.
 
 ## AYM 16.11.2021 tarihli, 2019/9492 Başvuru No.
 
@@ -153,7 +153,7 @@ Ne var ki başvurucu, kızının acinatobacter enfeksiyonu nedeniyle öldüğün
 
 ## AYM 01.11.2023 tarihli, 2018/36658 Başvuru No.
 
-Diğer taraftan başvurucuların formda yaşam hakkı ihlali iddiasını dile getirirken "yaralı şahsın sağlığa erişimi" şeklinde somut iddia içermeyen beyanda bulundukları görülmüştür. Bu iddia salt soyut tek bir cümle olarak parantez içinde yazılmış ve hiçbir surette detaylandırılmamış, bu hususa ilişkin açıklama yapılmamıştır. Ayrıca baba Sadun Taşkın hariç Ö.T.nin bulunduğunda yaşadığını beyan eden başka bir tanık bulunmadığı gibi bazı tanıkların Ö.T.nin bulunmasının ardından cesedinin yakındaki camiye taşındığı yönünde beyanları vardır. Otopsi raporunda da Ö.T.de bulunan ateşli silah yaralanmalarının müstakilen öldürücü olduğu ifade edilmiştir. Bu hususlar dikkate alındığında yaşam hakkının maddi boyutuna ilişkin olarak yaralı şahsa gerekli tıbbi müdahalede bulunulup bulunulmadığı yönünden ayrıca bir değerlendirme yapılmasına gerek olmadığı kanaatine ulaşılmıştır.
+Diğer taraftan başvurucuların formda yaşam hakkı ihlali iddiasını dile getirirken "yaralı şahsın sağlığa erişimi" şeklinde somut iddia içermeyen beyanda bulundukları görülmüştür. Bu iddia salt soyut tek bir cümle olarak parantez içinde yazılmış ve hiçbir surette detaylandırılmamış, bu hususa ilişkin açıklama yapılmamıştır. Ayrıca baba ... hariç Ö.T.nin bulunduğunda yaşadığını beyan eden başka bir tanık bulunmadığı gibi bazı tanıkların Ö.T.nin bulunmasının ardından cesedinin yakındaki camiye taşındığı yönünde beyanları vardır. Otopsi raporunda da Ö.T.de bulunan ateşli silah yaralanmalarının müstakilen öldürücü olduğu ifade edilmiştir. Bu hususlar dikkate alındığında yaşam hakkının maddi boyutuna ilişkin olarak yaralı şahsa gerekli tıbbi müdahalede bulunulup bulunulmadığı yönünden ayrıca bir değerlendirme yapılmasına gerek olmadığı kanaatine ulaşılmıştır.
 
 ## AYM 06.10.2021 tarihli, 2018/36427 Başvuru No.
 
@@ -175,3 +175,7 @@ kararı ile reddedildiği ve kararın 03/03/2014 tarihinde ilgiliye tebliğ edil
 ## AYM 10.03.2021 tarihli, 2018/35775 Başvuru No.
 
 M.K.ya ait tüfekte parmak izine rastlanmadığı (bkz. § 25), yine Kriminal Laboratuvarı tarafından M.K.nın kompozit başlığında olduğu tespit edilen ve deforme olduğuna dair bir tespit bulunmayan mermi çekirdeğinin (bkz. § 26) niteliğine ve müteveffanın tüfeğinden atılmış olup olmadığına dair bir inceleme yapılmadığı, Kriminal Laboratuvarı raporuna göre tüfeğin tetiğini düşürmek için 5,7 kg kuvvet gerektiğinin tespit edildiği (bkz. § 24), ölü muayenesini gerçekleştiren doktorun adli tıp konusunda bir uzmanlığının olmadığı(bkz. § 12) hususları gözönüne alındığında müteveffanın otopsisinin yapılması suretiyle öncelikle atış mesafesinin kesin olarak tespit edilmemesinin, müteveffanın başında oluşan 4x3 cm ve 7x3 cm ebadındaki giriş ve çıkış delikleri şeklindeki ateşli silah yarasının uzun namlulu, ateşli bir silah olan G3 tüfeğiyle ateş edilmesi hâlinde oluşmasının mümkün olup olmadığının, ayrıca olay anında müteveffanın başındaki kompozit başlığın yaranın oluşma derecesine etkisinin tespit edilmemesinin ölüm olayını aydınlatabilecek delillerin soruşturma sırasında toplanması bakımından kayda değer bir eksiklik olduğu değerlendirilmiştir.
+
+## AYM 02.03.2023 tarihli, 2018/33424 Başvuru No.
+
+Bakanlık görüşünde başvurucunun 29/8/2016 tarihinde tutuklanarak Eskişehir H Tipi Kapalı Ceza İnfaz Kurumuna kabul edildiği, olay tarihinde bu ceza infaz kurumunda kaldığı, 21/12/2018 tarihinde Manisa T Tipi Kapalı Ceza İnfaz Kurumuna nakledildiği, başvurucunun dizindeki rahatsızlığı sebebiyle birden çok kere ortopedi polikliniğinde tedavi edildiği, birçok kez MR çekimi yapıldığı, reçete edilen ilaçların Ceza İnfaz Kurumu tarafından alındığı ve başvurucuya kullandırıldığı, 12/7/2018 tarihinde diz rahatsızlığı sebebi ile ortopedi polikliniğinde muayene edildiği ve “Glukozamin” etken maddeli ek gıdanın reçete edildiği, ek gıdanın temin edilerek başvurucunun kullanımına sunulduğu, 27/11/2018 tarihli ortopedi muayenesinde başvurucunun tek katlı koğuşta kalmasının uygun olacağı değerlendirilmesinde bulunulduğu, Ceza İnfaz Kurumunun fiziki yapısı nedeniyle başvurucunun tek katlı odada barındırılmasının mümkün olmadığı belirtilmiştir.

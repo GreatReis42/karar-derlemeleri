@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2013/4111 E., 2016/2803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223121400)
+
 A...Ö.....'ün yakınları tarafından ölüm olayından 3 gün sonra doktor S.K. hakkında Cumhuriyet Savcılığına suç duyurusunda bulunulması üzerine, doktor ve ilgililer hakkında soruşturma başlatıldığı, yapılan soruşturma sonucu düzenlenen 11.04.2005 tarihli Soruşturma Raporunda özetle; olay tarihinde doktor S.K.'nın yıllık izinde olduğu, şayet tıbbi bir müdahalede bulunulması ve bunun da hastanede yapılması gerekiyorsa hastane başhekimliğinden izin alınması gerektiği halde izin alınmadığı ve konuya ilişkin herhangi bir onayın olmadığı, muayenehanesine gelen maktulenin 24 haftalık gebe olduğunu doktorun da kabul ettiği, yasalara göre anne ve babasının rızası ile yasal kürtajın 10 haftaya kadar olduğu, olayda, yasal kürtaj süresinin çok üzerinde olduğu, eğer tıbbi bir endikasyon varsa müdahale öncesi muhtemel sonuçların hastanın kendisine ve yakınlarına anlatılması ve sonrasında işleme rıza gösterdiklerine ilişkin resmi yazı alınması gerektiği halde bu yönde herhangi bir işlem yapılmadığı, hastanın ex olması durumunda adli bir olay olması nedeniyle gecikmeksizin Cumhuriyet Savcılığına haber verilmesi ve yaralı ve delil niteliğindeki cesetten çıkarılan eşyanın adli makamlara teslim
 edilmesi gerekirken teslim edilmediği ve olayın ciddiyeti nedeniyle doktorun olay günü ... İlçesi'ni terkederek ... İli'ne gittiği, dolayısıyla, adli bir olayın gecikmesinde birinci derecede kusurlu olduğundan 657 sayılı Yasanın 125/B-a maddesinde berlirlenen "... görev mahallinde kurumlarca belirlenen usul ve esasların yerine getirilmesinde...kusurlu davranmak" fiilini işlediğinden bahisle kınama cezası ile cezalandırılması gerektiği teklifinin getirildiği ve idarenin herhangi bir kusurunun bulunmadığı kanaatine yer verildiği, ... Ağır Ceza Mahkemesince Adli Tıp Kurumuna yaptırılan ve karar içerisinde alıntısına yer verilen raporda; olay tarihinde D... A.....
 
@@ -36,6 +38,8 @@ Mahkeme kararıyla da sabit olduğu, ölen D.... A.... Ö..... doktor tarafında
 
 ## Danıştay 15. D. 2015/9336 E., 2016/2014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/187711600)
+
 Davacılar tarafından, anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenip bozulması istenilmektedir.
 
 …
@@ -47,6 +51,8 @@ Adli Tıp Kurumu'nca Cumhuriyet Savcılığı ya da Ceza Mahkemelerine sunulan r
 Açıklanan nedenlerle; davacı tarafın karar düzeltme isteminin kabulüyle .... İdare Mahkemesi'nin ... tarih ve E:...; K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/9942 E., 2016/1698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386440900)
 
 Davacı tarafça; usul ve hukuka aykırı olduğu ileri sürülen İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -64,6 +70,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... günlü, ... sayılı karar
 
 ## Danıştay 15. D. 2016/245 E., 2016/1455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355474300)
+
 Davacı tarafça; usul ve hukuka aykırı olduğu ileri sürülen İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
 Dava dosyasının incelenmesinden; davacılardan, 'ın 15.12.2004 tarihinde .... Devlet Hastanesi'nde ölü doğum gerçekleştirdiği, davacılar tarafından, ölü doğum olayının ..... Devlet Hastanesi doktorlarının ihmal ve kusuru sebebiyle gerçekleştiğinden bahisle doktorlar ......aleyhine 26/11/2009 tarihinde ... Asliye Hukuk Mahkemesi'nin E:2009/818 esasına kayıtlı manevi tazminat davası açıldığı, yapılan yargılama sonucunda anılan hekimlerin kamu görevlisi olması nedeniyle Anayasa'nın 129/5. maddesi gereğince idari yargıda idare aleyhine dava açılması gerektiğinden davanın husumet nedeniyle reddine karar verildiği, anılan kararın 20.03.2015 tarihinde temyiz edilmeksizin kesinleşmesi sonrasında davacılar tarafından davalı idare aleyhine, ölü doğumun meydana gelmesinde davalı idarenin hizmet kusuru bulunduğundan bahisle 50.000,00-TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle 31/03/2015 tarihinde açılan davada dava dilekçesinin merciine tevdi kararı verilmesi üzerine talebin davalı idarece cevap verilmemek suretiyle reddi üzerine bakılan davanın açıldığı anlaşılmaktadır.
@@ -74,6 +82,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... günlü, E:...; K:...sayıl
 
 ## Yargıtay HGK 2022/948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794747800)
+
 Davacı ... (SGK/Kurum) vekili asıl dava dilekçesinde; Kurum sigortalılarından ...’in davalı şirkete ait inşaat işyerinde çalışmakta iken 05.11.2013 tarihinde geçirdiği iş kazasında vefat etmesi nedeniyle hak sahiplerine ilk peşin sermaye değeri 202.338,75TL olan gelir bağlandığını, Kurum müfettiş yardımcısı tarafından düzenlenen inceleme raporunda olayın iş kazası olduğu ve davalı şirketin %60 oranında kusurunun bulunduğu yönünde tespit yapıldığını, bu nedenle 5510 sayılı Kanun’un 21/1. ve 76/4. maddeleri uyarınca Kurum zararının tazmini gerektiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 20.000TL’nin gelir bağlama onay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -82,7 +92,7 @@ Davacı ... (SGK/Kurum) vekili asıl dava dilekçesinde; Kurum sigortalılarınd
 
 …
 
-Şu hâlde yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde; mahkemece alınan ve hükme dayanak kılınan bilirkişi kurulu raporunda ceza mahkemesindeki yargılamada tali kusurlu olduğu kabul edilen dava dışı Ahmet Murat Kömürcü'nün kusurunun davalı şirketin kusuru içinde değerlendirildiği belirtilmiş ise de bu kişinin iş kazasının meydana gelmesinde şahsi kusuru bulunup bulunmadığı noktasında raporun değerlendirme içermediği, dolayısıyla yetersiz olduğu anlaşılmakla yeniden usulünce kusur konusunda bilirkişi raporu alınarak dava dışı Ahmet Murat Kömürcü'nün davalı şirketin kusuru içinde değerlendirilmesi mümkün olmayan ve bu nedenle ayrıştırılması gereken şahsi kusurunun mevcut olup olmadığı tespit edilmeli ve buna bağlı olarak da davalı şirketin kusur durumu belirlenerek sonucuna göre karar verilmelidir.
+Şu hâlde yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde; mahkemece alınan ve hükme dayanak kılınan bilirkişi kurulu raporunda ceza mahkemesindeki yargılamada tali kusurlu olduğu kabul edilen dava dışı ...'nün kusurunun davalı şirketin kusuru içinde değerlendirildiği belirtilmiş ise de bu kişinin iş kazasının meydana gelmesinde şahsi kusuru bulunup bulunmadığı noktasında raporun değerlendirme içermediği, dolayısıyla yetersiz olduğu anlaşılmakla yeniden usulünce kusur konusunda bilirkişi raporu alınarak dava dışı ...'nün davalı şirketin kusuru içinde değerlendirilmesi mümkün olmayan ve bu nedenle ayrıştırılması gereken şahsi kusurunun mevcut olup olmadığı tespit edilmeli ve buna bağlı olarak da davalı şirketin kusur durumu belirlenerek sonucuna göre karar verilmelidir.
 
 …
 
@@ -90,7 +100,9 @@ Taraf vekillerinin temyiz itirazlarının kabulü ile, direnme kararının yukar
 
 ## Yargıtay HGK 2022/56 K.
 
-Davacılar vekili dava dilekçesinde; müvekkili ...'nın eşi ve diğer müvekkillerinin babası olan Veli Bozaba'nın rahatsızlığı nedeniyle 08.09.2003 tarihinde Konya Numune Hastanesine kaldırıldığını, yapılan tetkikler sonucunda koledokta genişlemesi ve taş olduğu düşüncesi ile 10.09.2003 tarihinde ameliyat olduğunu, bir süre hastanede kaldıktan sonra 27.09.2003 tarihinde taburcu edildiğini, şikâyetlerinin devam etmesi üzerine Başkent Üniversitesi Konya Uygulama ve Araştırma Hastanesine sevk edildiğini, 14.11.2003 tarihine kadar bu hastanede yattıktan sonra Meram Tıp Fakültesi Hastanesine yatırıldığını, tedavisi devam ederken ameliyatlı bölgede apse oluşması nedeniyle 18.11.2003 tarihinde vefat ettiğini, olayla ilgili olarak davalılar hakkında Konya 5.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759568700)
+
+Davacılar vekili dava dilekçesinde; müvekkili ...'nın eşi ve diğer müvekkillerinin babası olan ...'nın rahatsızlığı nedeniyle 08.09.2003 tarihinde Konya Numune Hastanesine kaldırıldığını, yapılan tetkikler sonucunda koledokta genişlemesi ve taş olduğu düşüncesi ile 10.09.2003 tarihinde ameliyat olduğunu, bir süre hastanede kaldıktan sonra 27.09.2003 tarihinde taburcu edildiğini, şikâyetlerinin devam etmesi üzerine Başkent Üniversitesi Konya Uygulama ve Araştırma Hastanesine sevk edildiğini, 14.11.2003 tarihine kadar bu hastanede yattıktan sonra Meram Tıp Fakültesi Hastanesine yatırıldığını, tedavisi devam ederken ameliyatlı bölgede apse oluşması nedeniyle 18.11.2003 tarihinde vefat ettiğini, olayla ilgili olarak davalılar hakkında Konya 5.
 
 …
 
@@ -103,6 +115,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 …
 
 ## Yargıtay HGK 2016/1067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274482400)
 
 Davalı ... vekili, davacının çalışmadığı ve raporlu olduğu halde bölümden ek ders ücreti aldığını, bölüm başkanı olduğundan beri İ.... isimli araştırma görevlisiyle uğraştığını, aslında mobbinge maruz kalanın İ.... olduğunu, doktora yeterlilik sınavında jüriye hakaret ettiğini, davacının çağrıldığı akademik toplantılara katılmadığını, davacının tedavi görmesi nedeniyle az sayıda ders verildiğini belirterek davanın reddini savunmuştur.
 
@@ -117,6 +131,8 @@ Hal böyle olunca, davalıların görevi dışında kalan kişisel kusuruna daya
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/2030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328719900)
 
 Davacı, kendisinin savcı olduğunu davalı kaymakamın adliyede Adalet Müfettişi tarafından teftiş yürütüldüğü dönemde, kötü not alması için hakkında idari para cezası düzenlettiğini, sonra buna yetkisi olmadığını öğrenince cezayı iptal edip Ağır Ceza Mahkemesine bildirdiğini adliye personeli nezdinde küçük düştüğünü beyanla uğradığı manevi zararların davalıdan tazminini talep etmiştir.
 
@@ -143,6 +159,8 @@ Hukuk Genel Kurulundaki görüşmeler sırasında bazı üyeler, memurlar ve di�
 
 ## Yargıtay HGK 2015/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94954800)
+
 Davacılar, 09/09/2003 tarihinde meydana gelen trafik kazası neticesinde destekleri H.. B..’ın vefat ettiğini belirterek maddi ve manevi tazminat istemişlerdir.
 
 Davalılar ise istemin reddi gerektiğini savunmuşlardır.
@@ -153,7 +171,9 @@ Somut olayda davalı sürücünün eylemlerinin bir bütün halinde hizmet kusur
 
 ## Yargıtay HGK 2014/155 K.
 
-Davacılar, sezaryen yöntemi ile doğum yaptırılan davacılardan Fatma Kolsuz'un karın kısmında gazlı bez unutulması nedeniyle ikinci kez ameliyat edildiğini belirterek, davalıların maddi ve manevi tazminat ile sorumlu tutulmalarını istemişlerdir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84077400)
+
+Davacılar, sezaryen yöntemi ile doğum yaptırılan davacılardan ...'un karın kısmında gazlı bez unutulması nedeniyle ikinci kez ameliyat edildiğini belirterek, davalıların maddi ve manevi tazminat ile sorumlu tutulmalarını istemişlerdir.
 
 Yerel mahkemece, Adli Tıp Kurumu'ndan alınan rapor sonuçlarına göre davalılardan A.. Y..’nın 4/8 oranda kusurlu olduğu benimsenerek, adı geçen davalının sorumlu tutulmasına karar verilmiştir.
 
@@ -167,6 +187,8 @@ S O N U Ç : Davalılardan A.. Y.. vekilinin temyiz itirazlarının kabulü ile 
 
 ## Yargıtay HGK 2012/1191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52079000)
+
 Somut olayda davacı, davalı hekimin kendisine uyguladığı safra taşı ameliyatında özensiz davranışına dayanmış olduğundan davanın idare aleyhine Anayasa'nın 129/5. maddesi gereğince açılması gerektiğinden adı geçen davalı hekime husumet yöneltilemez. Şu durumda yerel mahkemece, davalı hekim hakkındaki davanın husumetten reddi gerekirken kısmen kabulü usul ve yasaya aykırı görüldüğünden kararın bozulması gerekmiştir.
 
 …
@@ -174,6 +196,8 @@ Somut olayda davacı, davalı hekimin kendisine uyguladığı safra taşı ameli
 SONUÇ: Davalı Yozgat Valiliği vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında 2 nolu bentte gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2012/710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77407700)
 
 Davacı ile davalı Dr........kararın tashihini talep etmiştir.
 
@@ -187,6 +211,8 @@ S O N U Ç : Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme 
 
 ## Yargıtay HGK 2010/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77027100)
+
 Davalılar, dava dilekçesinin usulüne uygun olarak tebliğine karşın cevap vermemişler ve delil de bildirmemişlerdir.
 
 …
@@ -199,6 +225,8 @@ Tüm bu nedenlerle; T.C.Anayasasının 129/5, 40/3, 138. maddelerine, CMK.’nun
 
 ## Yargıtay HGK 2009/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77069200)
+
 Anayasanın 129/5.maddesinde; memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davalarının, ancak idare aleyhine açılabileceği benimsenmiştir. Ne var ki, bu kural mutlak olmayıp; idari yetkilerin kullanılma alanı ile, eş anlatımla, idari işlem ve eylem niteliğini yitirmemiş davranışlar ile sınırlıdır. Özellikle, haksız eylemlerde;kamu görevlisinin, Anayasa’nın bu güvencesinden yararlanma, olanağı bulunmamaktadır. Somut olayda, davalı N. K.. asistan doktor olup davacı M. İ...nin doğumunu yaptırmış, doğum esnasında fazla zorlama ve basınç nedeniyle doğan çocukta solunum sıkıntısı oluşmuştur. Davacılar, dava dilekçesinde; davalı doktorun açıkça kişisel kusuruna dayanarak tazminat isteminde bulunduğuna göre; kamu görevlisi konumunda bulunan davalı N. K.. hakkında Anayasa m.129/5 hükmünün uygulanabilmesi söz konusu değildir. Husumet yokluğu nedeni ile ret kararı verilmiş olması doğru değildir. Şu halde mahkemece, davanın esasına girilmeli, davalının kusurunun bulunup bulunmadığı tespit edilmeli ve oluşacak sonuca karar verilmelidir.
 Açıklanan gerekçelerle kararın bozulması gerekmiştir...”) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
@@ -208,22 +236,30 @@ Yargı’da dava açılabileceği ve esasa ilişkin karar verilmesinin mümkün 
 
 ## Yargıtay HGK 2009/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77018200)
+
 Bu tür davaların adli yargıda açılmasını yasaklayan, tamamen açık olup yoruma muhtaç olmayan bir Anayasa ve yasa hükmü mevcut olduğu halde, Daire çoğunluğunun bütün kamu görevlilerinin “hizmetten ayrılabilir bir kişisel kusuru” olabileceği ve bütün davalarda davacı tarafça davalının kişisel kusuruna dayanıldığı şeklindeki kabulü sonucu Anayasa’nın 129/5 maddesinin uygulama yasası olan 657 Sayılı Kanunun 13.maddesi tamamen uygulama dışı bırakılmıştır. Bu uygulamanın yasal dayanağı bulunmamaktadır. Daire çoğunluk görüşü tarafından eski uygulamanın aksine, gerek Anayasa gerekse yasadaki hükmün lafzına ve ruhuna aykırı olan bu yorumla sadece “hizmetten ayrılabilir kişisel kusur” ölçütü benimsenerek kamu görevlileri aleyhine dava açılması olağan hale getirilmiştir. Ancak, Yargıtay’ın başka Dairelerinin bu hükümleri farklı şekilde uygulamakta olduğunu gösteren çok sayıda kararları mevcuttur. Örnek vermek gerekirse, Yargıtay 3.H.D, 10. H.D. ve 21.H.D’nin konuya ilişkin kararları tamamen farklı yöndedir.
 Bu kararlarda Köy Hizmetleri Genel Müdürlüğünde şoför iken trafik kazası yapan, SSK Hastanesinde hemşire iken yaptığı enjeksiyon sonucu hastasını cismani zarara uğratan, aynı şekilde doktor olup tedavideki kusuru nedeniyle hastasına zarar veren kamu görevlilerinin şahısları aleyhine açılan tazminat davalarında bu Daireler ilgili Anayasa ve yasa hükümlerini gerekçe göstererek davaların yargı yolu bakımından (veya görev yönünden) reddine karar verilmesi gerektiği şeklinde karar vermektedirler.
 
 ## Yargıtay HGK 2007/797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76801900)
+
 Davacı, davalı Sağlık Bakanlığına bağlı hastanede davalı E. Y. tarafından ameliyat yapıldığını, adı geçen davalı doktorun şahsi kusuru nedeniyle felç olduğunu ve bu durumun Yüksek Sağlık Şurası’nın 11059 sayılı kararı ile sabit olduğunu belirterek maddi ve manevi tazminat istemiştir.
 
-Dava dilekçesinden davacının adı geçen davalı doktorun kişisel kusuruna dayandığı anlaşılmaktadır. Her ne kadar mahkemece, Anayasa’nın 129/5. maddesi gereğince, kamu görevlilerinin yetki ve görevlerini yerine getirirken işledikleri kusurdan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla idare aleyhine açılabileceği gerekçesiyle adı geçen davalı hakkındaki dava husumetten reddedilmiş ise de, davacı taraf davalının görevinden ayrılabilen kişisel kusuruna dayalı olarak istemde bulunmuştur. Bu nedenle mahkemece işin esasına girilerek, davalının kişisel kusuru olup olmadığı belirlenerek, kişisel kusur varsa Anayasa’nın 129/5.maddesinin korumasından yararlanılamayacağı düşünülerek varılacak sonuca göre karar vermek gerekirken, davalı Ekrem Yalçın yönünden davanın husumetten reddi usul ve yasaya aykırı görüldüğünden kararın bozulması gerekmiştir...”) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
+Dava dilekçesinden davacının adı geçen davalı doktorun kişisel kusuruna dayandığı anlaşılmaktadır. Her ne kadar mahkemece, Anayasa’nın 129/5. maddesi gereğince, kamu görevlilerinin yetki ve görevlerini yerine getirirken işledikleri kusurdan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla idare aleyhine açılabileceği gerekçesiyle adı geçen davalı hakkındaki dava husumetten reddedilmiş ise de, davacı taraf davalının görevinden ayrılabilen kişisel kusuruna dayalı olarak istemde bulunmuştur. Bu nedenle mahkemece işin esasına girilerek, davalının kişisel kusuru olup olmadığı belirlenerek, kişisel kusur varsa Anayasa’nın 129/5.maddesinin korumasından yararlanılamayacağı düşünülerek varılacak sonuca göre karar vermek gerekirken, davalı ... yönünden davanın husumetten reddi usul ve yasaya aykırı görüldüğünden kararın bozulması gerekmiştir...”) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
 ## Yargıtay HGK 2007/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76753000)
 
 Davacı, davalının yanlış tedavi uygulaması nedeniyle eşinin ölümüne neden olduğunu ileri sürmüş; mahkemece, davanın Sağlık Bakanlığı’na karşı açılması gerektiği; davalıya husumet yöneltilemeyeceği gerekçe gösterilerek yazılı şekilde karar verilmiştir.
 
 Anayasa m. 129/5’de, memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davalarının, ancak idare aleyhine açılabileceği benimsenmiştir. Ne var ki, bu kural mutlak olmayıp; idari yetkilerin kullanılma alanı ile eş anlatımla, idari işlem ve eylem niteliğini yitirmemiş davranışlar ile sınırlıdır. Özellikle, haksız eylemlerde; kamu görevlisinin, Anayasa’nın bu güvencesinden yararlanma olanağı bulunmamaktadır. Somut olayda, davalının tanı ve tedavide hatalı davrandığı ileri sürülerek tazminat isteminde bulunulmuştur. Şu durumda, açıkça kişisel kusura dayanılmıştır. 0 nedenle, Anayasa m.129/5 hükmünün göz önünde tutulabilmesi söz konusu değildir. Mahkemece, işin esasının incelenmesi; davalının kişisel kusurunun bulunup bulunmadığının araştırılması ve sonucuna göre bir karar verilmesi gerekir. Açıklanan nedenlerle, yazılı şekilde karar verilmesi doğru görülmemiş ve bozmayı gerektirmiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
 ## Yargıtay 4. HD 2026/3846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226124300)
 
 Hukuk Genel Kurulunun 18.11.2021 tarih, 2017/4-1838 Esas ve 2021/1447 Karar sayılı ilamı ile "...somut olay değerlendirildiğinde; birleşen dosya davacısının, davalı doktorun kendisine cinsel tacizde bulunduğunu ileri sürerek ve davalı doktoru hasım göstererek eldeki tazminat davasını açtığı anlaşılmaktadır. Birleşen dosyada davacının bu iddiası, içerik bakımından davalı doktorun kişisel kusuruna dayanmaktadır. Hâl böyle olunca, eldeki davada husumet davalı kamu görevlisine düşmektedir. O hâlde, yerel mahkemece açıklanan yönler gözetilerek, davalı doktor hakkındaki işin esasının incelenmesi gerekirken husumet yokluğu nedeniyle davanın reddine karar verilmesi usul ve yasaya aykırıdır. Hâl böyle olunca; tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere göre, Hukuk Genel Kurulunca da benimsenen Özel Daire bozma kararına uyulmak gerekirken önceki kararda direnilmesi usul ve yasaya aykırıdır." gerekçesiyle davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı bozulmasına karar verilmiştir.
 
@@ -232,6 +268,8 @@ Hukuk Genel Kurulunun 18.11.2021 tarih, 2017/4-1838 Esas ve 2021/1447 Karar say�
 Yukarıda açıkladığım nedenlerle, cinsel saldırıya uğradığı sabit olan davacı yararına uygun miktarda manevi tazminata hükmedilmesi ve bu itibarla davanın reddine dair kararın bozulması gerektiği düşüncesinde olduğumdan sayın çoğunluğun onama yönündeki görüşüne katılmıyorum.
 
 ## Yargıtay 6. HD 2026/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231630800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin estetik ve sağlık açısından zorunlu olan ameliyatının, davalı üniversiteye ait hastanede, davalı doktorlar tarafından gerçekleştirildiğini, ameliyatın başarısız geçtiğini, ameliyat sonrası ciddi sağlık sorunları ile karşılaştığını, tekrar ameliyat olmak zorunda olduğunu, sağlık sorunları nedeniyle işsiz kaldığını, hem bedenen hem de ruhsal olarak büyük bir çöküş yaşadığını, depresyona girdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 250,00 TL geçici iş göremezlik, 250,00 TL kalıcı iş göremezlik, 250,00 TL tedavi ve hastane giderleri, 250,00 TL yeni operasyon, işsizlik, yol ücretlerinden kaynaklı giderler olmak üzere 1.000,00 TL maddi ve 70.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 

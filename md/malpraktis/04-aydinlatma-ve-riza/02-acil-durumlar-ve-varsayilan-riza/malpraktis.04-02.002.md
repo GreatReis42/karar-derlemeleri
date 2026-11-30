@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981753100)
+
 Davacı vekili dava dilekçesinde; müteveffa ...'ün yakınları tarafından müvekkili İdare aleyhine Konya 1. İdare Mahkemesinde açılan manevi tazminat davası neticesinde verilen 26.04.2016 tarihli 2015/1010 E., 2016/494 K.
 
 …
@@ -37,6 +39,8 @@ Somut uyuşmazlıkta; davalının 01.05.2007 tarihinde Konya Numune Hastanesi ac
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979773500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 18.5.2007 tarihinde davalı muayenehanesine müracaat ederek dişlerine protez takılması ve tedavisi işlemlerini yaptırırken ağız içindeki sol taraftaki tükürük bezlerinin davalının dikkatsizliği ile kesilmesi ile kanama meydana geldiğini, davalının acil serviste KBB uzmanına götürdüğünü ancak müdahale edilmek istenmediğini, bunun üzerine kendi imkanları ile Uludağ Üniversitesine müracaat ettiğini, çok zahmetli ve ağrılı süreçlerin halen devam ettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL maddi ve 90.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiz ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -54,6 +58,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2022/15703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923383300)
+
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
 İlk derece mahkemesince, dava dışı ...'un kalp krizi sonucu ölmesinde davalının ihmali olmakla birlikte müdahale edilmesi halinde dahi alınan bilirkişi raporlarına göre ölüm olayının gerçekleşme ihtimalinin oldukça yüksek olduğu, zararın tamamından davalıyı sorumlu tutmanın hakkaniyete aykırı olacağı kanaati ile davalının %25 oranında kusurlu olduğu varsayılarak davanın kısmen kabulüne karar verilmiş; karara karşı davacı vekili tarafından istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
@@ -67,6 +73,8 @@ Dosya kapsamından, davalı Dr....’nin olayın meydana geldiği gün Çorum De
 SONUÇ: Yukarıda gösterilen nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/2530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769401300)
 
 Davacılar; babalarının 06/05/2017 tarihinde tatil yapmakta olduğu davalı şirkete ait otelin havuzunda yüzerken rahatsızlanması üzerine hastaneye kaldırıldığını ancak kurtarılamadığını, otelde cankurtaran bulunmadığını, babalarının ölümünde davalı otel işletmesinin kusur ve sorumluluğu bulunduğunu ileri sürerek; belirsiz alacak olarak açılan davalarının kabulü ile her bir davacı için ayrı ayrı 5.000 TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak üzere her bir davacı için 10 TL olmak üzere toplam 70 TL destekten yoksun kalmaya tazminatı ile cenaze giderleri olarak her bir davacı için 10 TL olmak üzere toplam 70 TL maddi tazminatın olay tarihinden itibaren işleyecek faizi ile davalıdan tahsilini talep etmişlerdir.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373üncü maddes
 
 ## Yargıtay 15. HD 2021/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636586800)
+
 Davacı vekili, taraflar arasında hastaneye kabul sözleşmesi kurularak davalıya sağlık hizmeti verildiğini, davalının imzaladığı onam formu belgesi ile verilen hizmetin karşılığı olan ücretleri ödemeyi kabul ve taahhüt ettiğini, yapılan hizmetler faturalandırılarak davalı aleyhine toplam 9.259,68 TL alacak için icra takibi başlatıldığını, davalının haksız olarak takibe itiraz etmesi nedeni ile takibin durduğunu ileri sürerek, itirazının iptaline, %20 icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.Davalı vekili, hizmetin yetersiz, eksik ve ayıplı verildiğini, takibe konu edilen faturalarla ilgili davalı tarafa yazılı veya sözlü olarak bilgilendirme yapılmadığını, uygulanan fiyat tarifesi fahiş olduğu gibi ücretlendirmeye dahil edilmemesi gereken kalemlerin dahil edildiğini savunarak, davanın reddini ve davacının %20 kötü niyet tazminatına hükmedilmesini istemiştir.Mahkemece, iddia, savunma ve dosya kapsamına göre; davacının davalıya verdiği sağlık hizmetinin tıp biliminin gereklerine uygun olduğu ve ayıplı hizmet sunulmadığı, ancak davacı tarafça takibe ve davaya konu edilen faturalardaki ücretlendirmelerin verilen hizmetle uyumlu olmadığı, davacının sunduğu hizmete
 karşılık ancak 988,93 TL ücret talep edebileceği gerekçesiyle davanın kısmen kabulü ile takibin 988,93 TL alacak üzerinden devamına, davaya konu alacağın likit olmaması ve yargılamayı gerektirmesi nedeniyle icra inkâr tazminatı isteminin reddine, davacının davalı hakkında kötü niyetli takip yapmadığı göz önünde tutularak kötü niyet tazminatı isteminin reddine karar verilmiştir.
 
@@ -93,6 +103,8 @@ Dava, tedavi ve ameliyat bedelinin tahsili amacıyla başlatılan takibe yapıla
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2020/860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593151500)
 
 Dava, kurum zararı nedeniyle rücuen tazminat tazminat istemine ilişkindir.
 
@@ -111,6 +123,8 @@ SONUÇ: Temyiz edilen kararın yukarıda (2) ve (3) nolu bentlerde gösterilen n
 
 ## Yargıtay 13. HD 2019/12706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560512100)
+
 Davacı, çocuğunun olmaması üzerine tüp bebek uygulamasına başladıklarını, bu nedenle davalı ... Sistem Özel Tıp Hizmetleri Merkezi A.Ş.'nin işletiminde bulunan tıp merkezine giderek rahim içi filminin çekilmesini istediğini, fakat merkezde çalışan diğer davalı doktorun filmi çekemediğini, tampon uygulandığını ve başkaca bir işlem yapamayacaklarını beyan ederek gönderdiklerini, uygulamadan hemen sonra kendisini kötü hissettiğini, başının döndüğünü ve acı içerisinde kaldığını, dışarı çıktıklarında aşırı kanama olduğunu fark ettiklerini, bunun üzerine ...
 
 …
@@ -127,6 +141,8 @@ Tıp Fakültesi Hastanesinde yırtık nedeni ile genel anestezi altında ameliya
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/9152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469136500)
 
 Davacılar, davacı ...'un hamile kaldıktan sonra tüm kontrollerini ...
 
@@ -150,6 +166,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/4115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422128100)
+
 Davacılar vekili, davalı gerçek kişilerin işleteni ve sürücüsü olduğu aracın, davacıların yolcu olduğu araca asli kusurlu olarak çarpmasıyla oluşan kazada davacıların yaralandığını, tedavilerinin Özel ... Hastanesi'nde yapıldığını ve bu hastaneye 30.000,00 TL. ödeme yaptıklarını, davacıların bu bedel dışında da tedaviye yönelik harcamaları olduğunu, davacı ...'ın hala çalışamadığını, davalı ... Başkanlığı'na tedavi giderleri için başvurulmuşsa da ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak ve davalı ...
 
 …
@@ -171,6 +189,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin 
 
 ## Yargıtay 17. HD 2014/893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106059200)
+
 Davacı vekili, müvekkilinin 2002 tarihinden itibaren davalı şirketin O.. S.. Poliçesi ile sigortalısı olduğunu, 10.08.2009 tarihinde erken doğum ve acil durum nedeniyle Amerikan Hastanesi'nde doğum yaptığını, sigorta şirketine yapılan başvuruda hastanenin 01.10.2007 tarihinden itibaren teminat dışında kaldığı bildirilerek ödeme yapılmadığını, ancak bu hususun müvekkiline usulünce bildirilmediğini ileri sürerek, şimdilik doğum masrafı ve 2.500 TL uzman doktor ücreti olmak üzere toplam 8.648,87 TL alacağın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep ve dava etmiştir.
 
 Davalı A..Sigorta A.Ş. vekili, 27.12.2007 - 27.12.2008 tarihli poliçede Amerikan Hastanesi'nin anlaşma harici sağlık kurumu statüsünde olduğunun davacıya bildirildiğini, teminatın anlaşmalı sağlık kurumlarında geçerli bulunduğunu savunarak, davanın reddini istemiştir.
@@ -188,7 +208,9 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 13. HD 2010/5157 K.
 
-Davacı, murisi ... Handanoğlu'nun gögüs ağrısı şikayeti ile davalı doktorun önerisi ile 6.2.2005 tarihinde davalı hastaneye yatırılarak tedavisine başlandığını murislerinin hakkında düzenlenen değerlendirme formunda ve yapılan muayenede akut kroner sendrom tanısı aldığını kalp damarlarında yaygın hastalık mevcut olduğu tespit edilmesine rağmen, davalılar tarafından gerekli tedbirlerin alınmadığını, beyin kanamasının tedavisindeki gecikmeden dolayı murisin 8.2.2005 tarihinde vefat ettiğini ileri sürerek, 60.000 YTL manevi tazminatın davalılardan müstereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772348500)
+
+Davacı, murisi ...'nun gögüs ağrısı şikayeti ile davalı doktorun önerisi ile 6.2.2005 tarihinde davalı hastaneye yatırılarak tedavisine başlandığını murislerinin hakkında düzenlenen değerlendirme formunda ve yapılan muayenede akut kroner sendrom tanısı aldığını kalp damarlarında yaygın hastalık mevcut olduğu tespit edilmesine rağmen, davalılar tarafından gerekli tedbirlerin alınmadığını, beyin kanamasının tedavisindeki gecikmeden dolayı murisin 8.2.2005 tarihinde vefat ettiğini ileri sürerek, 60.000 YTL manevi tazminatın davalılardan müstereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalı hastane, davacının murisinin tedavisine başlandığını, özel odaya alındığını olayda kusurlarının bulunmadığını, sanvunmuş, diğer davalı doktor da olaydaki tek fonksiyonunun davacıların murisinin yatarak tedavi görmesini önermek olduğunu, muayene ve tedavinin başka doktorlar tarafından yapıldığını, sözleşmenin özel hastane ile imzalandığını kendisinin hastanede isdikdam edilmediği gibi, özel Kent Hastanesinin kadrolu hekimide olmadığını, hasta dosyasında adı ve orderları olmadığı, kendisinin Hacettepe Üniversitesi Tıp Fakültesinde 2547 sayılı YÖK Kanununa tabii çalışan bir devlet memuru ve kamu görevlisi olduğunu bir başka hastanede görev alması veya Hacettepe Hastenesi dışındaki hastaların takip ve tedavisini üstlenmesinin yasalara göre mümkün olmadığını, SGK Yönetmelikleri ve özel Hastane sözleşmelerinin de statüsü gereği hastayı takip ve tedavisinin üstlenmesini yasakladığını, hastanın beyin kanamasının takip ve tedavisinin özel Kent Hastanesinin sorumluluğunda olmasına rağmen, nöroloji uzmanı çağrılmasındaki gecikmeden kendisinin sorumlu tutulamayacağını savunarak, davanın reddini dilemişlerdir.
 
@@ -196,6 +218,6 @@ Mahkemece; alınan Adli Tıp Kurulu raporu, tanık beyanları ile hastanın beyi
 
 …
 
-Somut olayda, davacının murisi ... Handanoğlu'nun 6.2.2005 tarihinde davalı hastaneye davacı tarafından getirildiği, yapılan muayene ve hasta bilgilendirme formu neticesinde hazırlanan raporda hastanın akut kroner sendrom tanısı aldığı, hastanede yatarak tedavi görürken 7.2.2005 tarihinde beyin kanaması geçirdiği, davalı hastane hekimlerinin bu gibi acil durumlarda hastayı değerlendirmesi ve gecikmeden tedavisinin yaptırılması gerektiği, ilk nörolojik bulguların başladığı saat 15.00'dan saat 19.30'a kadar nörolojik açıdan müdahale edilmediği, tedavide gecikme nedeniyle davacının murisinin öldüğü Adli Tıp Raporu ve tanık olarak dinlenen davalı hastane çalışanlarının beyanları ile sabittir.
+Somut olayda, davacının murisi ...'nun 6.2.2005 tarihinde davalı hastaneye davacı tarafından getirildiği, yapılan muayene ve hasta bilgilendirme formu neticesinde hazırlanan raporda hastanın akut kroner sendrom tanısı aldığı, hastanede yatarak tedavi görürken 7.2.2005 tarihinde beyin kanaması geçirdiği, davalı hastane hekimlerinin bu gibi acil durumlarda hastayı değerlendirmesi ve gecikmeden tedavisinin yaptırılması gerektiği, ilk nörolojik bulguların başladığı saat 15.00'dan saat 19.30'a kadar nörolojik açıdan müdahale edilmediği, tedavide gecikme nedeniyle davacının murisinin öldüğü Adli Tıp Raporu ve tanık olarak dinlenen davalı hastane çalışanlarının beyanları ile sabittir.
 
 Bu durum karşısında, davalı hastanenin "hastaneye tam kabul sözleşmesi ile tıp biliminin kurallarını gözetip uygulamadığı açık bir biçimde görülmektedir. Bu olguların ... sonucu olarak davalı hastane zarardan sorumludur. Doktorun sorumluluğuna girilemez. (HGK 1986/13-640 esas 1987/701 karar, HGK 2009/13-393 esas 2009/452 karar sayılı ilamları) Hal böyle olunca mahkemece, davalı doktor yönünden davanın reddine karar verilmesi gerekirken …

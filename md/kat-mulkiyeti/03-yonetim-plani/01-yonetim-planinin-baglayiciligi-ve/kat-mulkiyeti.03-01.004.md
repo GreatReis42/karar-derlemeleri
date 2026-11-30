@@ -216,7 +216,7 @@ Yargıtay uygulamalarında mesken nitelikli bağımsız bölümlerin büro olara
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802235400)
 
-Yönetim planında yasaklayıcı bir hüküm olmaması koşuluyla davaya konu mesken nitelikli 8 no.lu bağımsız bölümün davalılardan Nergis Ustaoğlu tarafından kadın doğum ve hastalıkları muayenehanesi olarak kullanımı Yargıtay'ın yerleşmiş uygulamaları gereği kat maliklerinin rıza ve muvafakatına ya da alınmış bir karara bağlı değil ise de dava konusu anataşınmaza ait yönetim planının 12.maddesindeki "anagayrimenkulün tamamı veya ayrı ayrı bağımsız bölümleri kat malikleri kurulunun oybirliği ile kararı bulunmadıkça tapu
+Yönetim planında yasaklayıcı bir hüküm olmaması koşuluyla davaya konu mesken nitelikli 8 no.lu bağımsız bölümün davalılardan ... tarafından kadın doğum ve hastalıkları muayenehanesi olarak kullanımı Yargıtay'ın yerleşmiş uygulamaları gereği kat maliklerinin rıza ve muvafakatına ya da alınmış bir karara bağlı değil ise de dava konusu anataşınmaza ait yönetim planının 12.maddesindeki "anagayrimenkulün tamamı veya ayrı ayrı bağımsız bölümleri kat malikleri kurulunun oybirliği ile kararı bulunmadıkça tapu
 
 sicilinde belirtilen nitelikleri dışında kullanılamaz..." hükmü karşısında dava konusu bağımsız bölümün mesken olan niteliğine dönüştürülmesine karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi doğru görülmemiştir.
 

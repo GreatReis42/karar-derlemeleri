@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2019/907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513048500)
+
 Blok işleri bitirildiği halde verilmesi gereken 7 nolu dairenin halen eksik olduğunu, faturaların iade edildiğini, ihtara rağmen ödeme yapılmadığını, icra takibine itiraz edildiğini, şirketin içinin boşaltılması ihtimali bulunduğunu, buna rağmen ilk derece mahkemesince ihtiyati haciz talebinin yargılamayı gerektirdiği gerekçesiyle reddine karar verildiğini, sunulan belgelerle mahkemede kanaat uyandırılmış olması gerektiğini, müvekkilinin yaptığı işin tespit edildiğini, alacağın sabit olduğunu belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir. Taraflar arasında düzenlenen 24/01/2018 tarihli taşeron sözleşmesi ile, yüklenici tarafından inşaatı devam eden 2 blok 32 dairenin mutfak dolabı, kapıları, merdiveleri ve sözleşmede belirtilen diğer işlerinin KDV hariç 670.000,00 TL bedel karşılığında yapılması kararlaştırılmıştır. Sözleşmenin 4. Maddesinde yapılan işlere karşılık 4 nolu parselde 3.kat 7 nolu dairenin ve 5 nolu parselde 4.kat 10 nolu dairenin verileceği, bu dairelerin ikisinin 700.000,00 TL değerinde olduğu belirtilmiş, 11.maddesinde ise işlerin anahtar teslimi olarak yapılacağı, 1. Blok bitince 1.
 Blokta hakedilen dairenin tapusunun alınacağı, 2.blok bitince de 2. Bloktaki dairenin tapusunun alınacağı hükme bağlanmıştır. Davacı tarafça İstanbul Anadolu .. . İcra Müdürlüğü'nün ... sayılı takip dosyasında, 395.302,36 TL asıl alacağın tahsili istenmiş, itiraz üzerine takibin durdurulduğu anlaşılmıştır. Davacının talebi üzerine İstanbul Anadolu 9. Sulh Hukuk Mahkemesi'nin 2018/135 D.iş sayılı dosyası üzerinden yapılan tespit sonucu bilirkişi kurulunca düzenlenen 03/12/2018 tarihli raporda, tespit isteyenin 1. Bloktaki işleri tamamladığı, sözleşme gereği verilmesi gereken 7 nolu dairenin hazır olmadığı, 60.000,00 TL eksik bulunduğu belirtilmiştir. İİK'nın 257/1. maddesinde rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklariyle diğer haklarını ihtiyaten haczettirebileceği hükme bağlanmış, Kanun'un 257/2.
 
@@ -33,6 +35,8 @@ Anılan tespit raporu ve sözleşmedeki iş bedelinin ödenme şekline ilişkin 
 HÜKÜM: Gerekçesi açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2- İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 19/03/2019 tarih, 2019/83 Esas sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2019/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515148600)
 
 Davacı vekili, davalının İstanbul Yakası Türk Telekomünikasyon A.Ş. 1. Bölge Müdürlüğü'ne ait Ataköy Misafirhanesi Bakım Onarım Ve Dekorasyon İşini ihale ile alarak idareyle 15/09/2010 tarihli sözleşme imzaladığını, davalının işin tüm imalatlarını dava dışı B...
 
@@ -48,10 +52,14 @@ Tic.Ltd.Şti arasında düzenlenen 11/01/2011 tarihli sözleşme ile bu işler a
 
 ## İstanbul BAM 15. HD 2019/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512187500)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Dava, eser sözleşmesi ilişkisinden kaynaklanan bakiye iş bedeli alacağının tahsili için başlatılan icra takibine yönelik itirazın iptali talebine ilişkin olup, davacı iş sahibinin ihtiyati haciz talebi mahkemesince reddedilmiş, kararın istinafı üzerine Dairemiz tarafından koşuları oluştuğundan bahisle ihtiyati haciz kararı verilmek üzere kararın kaldırılmasına dair verilen karara uygun olarak, mahkemesince bu kez ihtiyati haciz kararı verilmiştir. Davalı yüklenici vekilinin iddiası, mahkemece verilen ihtiyati haciz kararının uygulanması sonucu müvekkili şirketin mağdur olduğu belirterek İİK'nın 266.maddesi uyarınca teminat mektubu karşılığı ihtiyati haciz kararının kaldırılması taleplerinin mahkemece istinafa konu 25.04.2019 tarihli ara kararı ile talebin İcra Hukuk Mahkemesinde değerlendirilmesi gereken hususlardan bulunması nedeniyle haksız olarak reddedildiğine yönelik olup, kararın istinafen kaldırılmasını talep etmiştir.
 Davadaki asıl talep itirazın iptali istemine ilişkin olup, mahkemesince verilen ve infaz edilen ihtyati haczin kaldırılmasına ilişkin talep mahkemece istinaf incelemesine konu 25.04.2019 tarihli ara kararı ile takibin İcra Tetkik Mercii tarafından değerlendirilmesi gerektiğinden bahisle reddedilmiştir. Davalı yüklenici borç miktarınca teminat mektubu verilmek suretiyle ihtiyati haczin kaldırılmasını talep etmiştir. İİK'nın 266.maddesi uyarınca takip yapıldıktan sonra ihtiyati haczin kaldırılmasına ilişkin taleplerin İcra Hukuk Mahkemesi'nden istenebileceği düzenlenmiştir. O halde, mahkemece verilen red kararı usul, yasa ve dosya kapsamına uygun olmakla davalı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 16. HD 2019/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491330900)
 
 …
 
@@ -62,6 +70,8 @@ Gerek yukarıdan yapılan açıklamalar gözetildiğinde, gerekse dosyaya sunula
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı .... istinaf talebinin KISMEN KABUL, KISMEN REDDİNE, 2-Davalı ...vekilinin istinaf talebinin KABULÜNE, 3-İstanbul 12.Asliye Ticaret Mahkemesinin 26/10/2016 gün, 2014/56 Esas, 2016/580 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503771100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; takibin dayanağı olan satış sözleşmesindeki iade bedelinin ... Ticaret A.Ş.'den talep edilebileceği, takip borçlusunun davacıya iade etmesi gereken satış bedeli bulunmadığı, ticari ilişkinin davalı ile kurulmadığı gerekçesiyle itirazın iptali talebinin reddine, davalı her ne kadar borçlu olmadığının tespitini karşı dava ile talep etmiş ise de itirazın iptali davasında borcun varlığı, miktarı yargılama konusu yapılacağından davalının menfi tespit davası açmakta hukuki menfaati bulunmadığından karşı davanın reddine karar verilmiştir.
 
@@ -77,6 +87,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı-karşı davalı vekili ve kar
 
 ## İstanbul BAM 12. HD 2019/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503353900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece sözleşme uyarınca gayrimenkulün davalı tarafından görülüp kiralanmaması sonrası davalının kardeşi tarafından davacı dahil edilmeksizin kiralandığını, bu kiralamanın sözleşmenin düzenleme tarihinden itibaren 1 yıl içirisinde yapıldığı davalının tellallık hizmet bedelinden sorumlu olduğu ,takibe konu hizmet bedelinin yıllık kira alacağı üzerinden davanın kabulüne karar verilmiştir.
 
 …
@@ -88,6 +100,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2019/729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505921500)
+
 O halde, davalı borçu tarafından asıl alacağın 8.687,35 TL’ik kısmı kabul edilip, bunun dışındaki asıl alacak ve işlemiş faiz tutarı kabul edilmediğinden itiraza uğrayan dava konusu 346.873,12 TL asıl alacak ve 132.638,67 TL işlemiş faiz alacağı olmak üzere toplam 479.511,79 TL yönünden eldeki itirazın iptali davası ikame edilmiş olduğu ve nitekim de bu tutar üzerinden harç yatırılmıştır.Somut olayda, taraflar arasında akdedilen 06.02.2002 tarihli fason imalat anlaşması gereğince, süregelen ticari alım satım ilişkisi bulunduğu, bu süreçte davalının davacıya “reklam bedeli, hizmet bedeli, promosyon bedeli, insert bedeli vb.” adlar altında düzenlendiği faturaların davacı tarafça kabul edilmeyerek davalıya iade edildiği, bunun üzerine tarafların bir araya gelerek bu faturaların tasfiye koşullarını belirledikleri 15.03.2010 tarihli protokolü düzenledikleri, tarafların ticari ilişkisinin 30.03.2012 tarihine kadar devam ettiği ihtilafsızdır.15.03.2010 tarihli protokolün “Özel hükümler” başlıklı 2.1 maddesinde;
 “..., taraflar arasında imzalanan 06.02.2002 tarihli fason sözleşmesi ve ekleri ile taraflar arasındaki ticari teamül ve uygulama kapsamında ... tarafından kesilen ve işbu protokol ekinde ayrıntılı olarak listesi yer alan ( Ek-1) toplam 462.886,79 TL (Kdv dahil) bedelli 104 adet faturayı, madde 2.3 de yer alan koşullar çerçevesinde hesaplarına işleyecektir.”, 2.2. maddesinde; “Taraflar aşağıda listesi verilen ... toz şeker, ... küp şeker ve ... pudra şekeri çeşitlerinde..fason üretim sözleşmesi ve ekleri doğrultusunda ve aşağıda yer alan ticari kondisyonlar ile 31.12.2010 tarihine kadar çalışılacağı hususunda mutabık kalmışlardır.” 2.3 maddesinde;
 “Taraflar, ticari ilişkiye madde 2.2 de belirtilen ürünler ile 31.12.2010 tarihine kadar devam etmek hususunda mutabık kaldığından, Orion, 01.01.2010 tarihinden itibaren geçerli olmak üzere gerek madde 2.2 de belirtilen ürünler bakımından gerekse ... ile çalışılması konusunda mutabık kalınacak diğer tüm ürünler bakımında elde edilecek aylık toplam cironun %1,5’u (birbuçuk) nispetindeki faturayı, Ek-l’de liste halinde yer alan faturaların en eski tarihlisinden başlamak üzere cari hesabına isleyecektir......, yukarıda belirtilen oranlar dahilinde her ay cari hesabına işlediği faturaların listesini yazılı olarak ...ya iletecek, uyuşmazlık halinde taraf yetkililerince karşılıklı görüşmeler ile mutabakata varılacaktır.”2.4 maddesinde; “Taraflar arasındaki ticaretin herhangi bir sebeple Ek-1 listede bulunan faturaların tamamı işlenmeden sona ermesi halinde, ... işbu protokolün 2.3 maddesinde yer alan şartlar dahilinde hesaplarına aldığı faturalara tekabül eden meblağ bakımından ... gayrikabili rücu ibra etmiş sayılacak, hesaplarına işlemiş olduğu faturalar dışında kalan faturalar bakımından ise, her türlü hakkı saklı kalacaktır."2.5. maddesinde;
@@ -98,6 +112,8 @@ O halde, davalı borçu tarafından asıl alacağın 8.687,35 TL’ik kısmı ka
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;A)Davalı vekilinin istinaf başvurusu yönünden;1-HMK'nın 353/1.b.1. maddesi uyarınca davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 15. HD 2019/596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501775800)
 
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için girişilen icra takibine itirazın iptali, takibin devamı, icra inkar tazminatının tahsili istemlerine ilişkindir.
 
@@ -112,6 +128,8 @@ HÜKÜM: Gerekçesi açıklandığı üzere;A)1-Davalı vekilinin istinaf talebi
 
 ## İstanbul BAM 13. HD 2019/575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492794600)
+
 GEREĞİ DÜŞÜNÜLDÜ : Taraflar arasındaki uyuşmazlığın; ... ile davacının yetkilisi olduğu ... firması arasında 26.02.2009 tarihinde sözleşme akdedildiği, ... İşveren, ... firmasının Yüklenici olduğu, ... ili ... İlçesi ... Beldesinde bulunan ... evlerinin sözleşme içerisinde yazılı işlerin (seramik, fayans vs. ince işler) yapılması hususunda sözleşme akdettikleri, yine ... firmasının Taşeron, ... İşveren ve ... İdare tarafları olduğu özel şartnamede belirtilen işlerin yapılacağına ilişkin 14.03.2008 tarihinde sözleşme akdedildiği, bu ilişki nedeniyle hak ediş alacağına istinaden ... şirketinin davalı borçlulardan bir kısım çek ve senetler aldığı, senetlerden bir tanesinin 27.07.2009 vade tarihli 4,500 TL bedelli bir senet olduğu, son hamil ... tarafından Kadıköy .... İcra Müdürlüğünün... sayılı dosyası ile davacı, davalılar ve .. Şirketi aleyhine kambiyo senetlerine özgü haciz yolu ile icra takibi başlattığı, borcun davacı tarafından ödenerek davalılar aleyhine bu alacağın tahsili amacıyla başlatılan icra takibine itirazın iptaline ilişkin olduğu anlaşılmaktadır. İstinafa konu kararın incelenmesinde, davalı şirketin dava tarihi olan 23/09/2013 tarihinden önce İstanbul 23.
 ATM'nin 2011/144 Esas 27/06/2013 tarihli kararı ile iflas ettirilip tasfiyesinin İstanbul ... İflas Dairesinin ... İflas sayılı dosyası üzerinden yürütüldüğü görülmüştür. Davalı şirketin iflas tarihinden sonra açılan dava, İİK 235.maddesinde düzenlenen kayıt kabul davası niteliğindedir. İstinafa konu ilamda da ilk derece mahkemesince davalı şirket yönünden kayıt kabul kararı verilmiştir. Kayıt kabul davaları sonucunda verilecek hüküm ve kararları inceleme görevi İstanbul BAM 17. Hukuk Dairesinin iş bölümünün 8.bendindeki özel düzenleme nedeniyle dairemiz değil 17. Hukuk Dairesi görevlidir. Yine istinafa konu ilamda, uyuşmazlığa konu davacının yetkili temsilcisi olduğu şirkete davalılar ile olan ve yukarıda belirtilen eser sözleşmesi kapsamında verildiği iddia olunup mahkeme gerekçesinde de bu doğrultuda bir değerlendirme yapılarak davanın kabulüne karar verildiği anlaşılmaktadır. Eser sözleşmesinden kaynaklanan davalar sonucunda verilen kararların inceleme görevi İstanbul BAM 15.
 Hukuk Dairesi görevi kapsamı içerisinde kalmakta ise de iflas tasfiyesine ilişkin kayıt kabul davalarına ilişkin görevlendirme (temel ilişkiye bakılmaksızın) daha özel nitelikte olduğundan dairemizce, görevsizlik kararı verilerek dosya 15. Hukuk Dairesine gönderilmek yerine, yukarıda açıklanan nedenlerle İstanbul BAM 17. Hukuk Dairesine karşı görevsizlik kararı vermek gerekmiştir. İstanbul BAM 17. Hukuk Dairesinin görevsizlik kararında itirazın iptali talep olunan icra takibinde; davacı tarafından başka icra dosyasına yapılan ödeme ve aynı dosyada hacizli aracın yediemin ücretinin talep edildiğini, yedieminliğin TBK'nun 561 vd. maddelerinde düzenlenen saklama (depolama) sözleşmesi niteliğinde olduğu belirtilerek bu yönden de somut uyuşmazlıkta dairemizin görevli olduğu vurgulanmıştır. Ancak gerekçede, dairemizin iş bölümünün hangi maddesi uyarınca görevli olduğu açıkça ve somut olarak belirtilmemiştir.
@@ -119,10 +137,14 @@ Zira dairemizin iş bölümü incelendiğinde; saklama sözleşmelerinin (TBK m.
 
 ## İstanbul BAM 15. HD 2019/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490525400)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Dava, hafriyat yapım işi nedeniyle eser sözleşmesi iddiasına dayalı bakiye iş bedeli alacağının tahsili için yapılan icra takibine yönelik itirazın iptali ile icra inkar tazminatı talebine ilişkin olup; mahkemece, istinaf incelemesine konu 08.01.2019 tarihli ara kararı ile davalının husumet itirazında bulunması, alacağın yargılamayı gerektirmesi gerekçesi ile ihtiyati haciz talebinin reddine karar verilmiştir. Davacı yüklenici şirket, sözleşmeye konu hafriyat işini tamamlayarak teslim ettiğini ileri sürerek ödenmeyen bakiye iş bedeli alacağının tahsili için başlattığı icra takibine davalı tarafından haksız olarak itiraz edildiğini; davalı iş sahibi şirket ise, davacı taraf ile iddia konusu iş ile ilgili bir anlaşmalarının olmadığını belirterek husumet itirazında bulunmuş bu savunmalarının kabul edilmesi halinde ise dava dışı ... şirketine karşı İstanbul Anadolu 3. ATM 'de açtıkları alacak davasının bekletici mesele yapılmasını talep etmiştir.
 İhtiyati haczi düzenleyen İİK'nın 257. maddesi uyarınca, rehinle temin edilmemiş ve vadesi gelmemiş bir para borcunun alacaklısı, borçlunun yedinde veya 3. şahısta olan menkuller ve gayri menkul mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebileceği borçlunun muayyen ikametgahı yoksa veya borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa, borcun vadesi gelmemiş olsa bile ihtiyati haciz istenebilir.Davadaki asıl talep iş bedeli alacağının tahsili talebine yönelik vaki itirazın iptaline ilişkindir. Mahkeme gerekçesinde de belirtildiği üzere davalı tarafından husumet itirazında bulunulmuş olması, aynı iş kapsamında dava dışı şirkete alacak davasının açılmış olması, yaklaşık isbat kuralı, şu aşamada belirli istenebilir bir alacak miktarının bulunmaması birlikte değerlendirildiğinde mahkemece verilen red kararı usul, yasa ve dosya kapsamına uygun olmakta istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 15. HD 2019/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492862700)
 
 Bendinde 1.536,85 TL olan tüm harçtan müvekkilinin sorumlu tutulduğunu, müvekkiline yüklenebilecek harcın 207,36 TL olması gerektiğini, bu husustaki tavzih talebinin reddedildiğini belirterek, yerel mahkeme kararının kaldırılarak davanın reddine, %20'den az olmamak üzere kötüniyet tazminatının davacıdan tahsiline karar verilmesini istemiştir. Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için girişilen icra takibine itirazın iptali, takibin devamı ve icra inkar tazminatının tahsili istemine ilişkindir. Davacı ile davalı şirketler arasında düzenlenen 10/07/2013 tarihli sözleşme ile davalılara ait binaya trafo merkezi kurulumu, OG trafo projesi ve mühendislik hizmeti, yeraltı kablo kanalı yapımı, kablo kanalı kazımı, kum, tuğla dahil OG kablo döşeme, kanal kapatma, zemin yapımı işlerinin davacı tarafından KDV hariç 154.000,00 TL bedel ile yapılması kararlaştırılmıştır. Davacı tarafından davalılara karşı İstanbul .... İcra Müdürlüğü'nün ... sayılı dosyası ile girişilen icra takibinde 131.720,00 TL asıl alacak ve 21.288,12 TL işlemiş faiz olmak üzere 153.008,12 TL alacağın tahsili istenmiş, davalı tarafça itiraz edildiğinden takibin durduğu anlaşılmıştır.
 Mahkemece mali müşavir bilirkişiden alınan 28/04/2017 tarihli raporda, davacının ticari defterlerinde davalı ....San.AŞ'den 65.860,00 TL alacağı olduğu, davalı...

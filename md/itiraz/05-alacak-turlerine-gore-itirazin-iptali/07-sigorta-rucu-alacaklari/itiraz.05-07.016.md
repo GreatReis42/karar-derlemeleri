@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860117200)
+
 16/08/2017 tarihinde, davacı nezdinde ZMM sigortalı ... plaka sayılı aracın karıştığı trafik kazasında, zarar gören ... plaka sayılı araç için ödenen tazminatın ZMM Sigortası Genel Şartlarının B.4.b maddesi kapsamında (D sınıfı ehliyetname ile sevk ve idare edilebilecek aracın C sınıfı ehliyetname sahibi dava dışı sürücü tarafından sevk ve idare edilmesi nedeniyle) sigortalıdan rücuen tahsili için başlatılan icra takibine itirazın iptali istemiyle eldeki davanın açıldığı, anlaşılmıştır. Somut olayda, davacı ZMMS sigorta şirketi, kaza nedeniyle zarar gören 3. kişi (zarar gören araç maliki) için ödediği meblağı, dava dışı araç sürücüsünün yeterli ehliyetnameye sahip olmadığı iddiasıyla, sigortalı araç malikinden rücuen tahsiline karar verilmesini talep etmektedir. Davacı ZMMS sigorta şirketi ile davalı sigortalı arasında sigorta akti mevcut olup, sözleşmesinin tarafı davalı maliktir. KTK'nın 95/2. maddesine göre davacı sigorta şirketi zarar gören 3. kişiye ödediği bedeli, koşullarının gerçekleşmesi durumunda akidine rücu edebilir.
 (-bkz.Yargıtay 17.HD'nin 2016/10391 Esas, 2019/4112 Karar sayılı ilamı-) 2918 sayılı KTK'nın 95.maddesine göre "Sigorta sözleşmesinden veya sigorta sözleşmesine ilişkin kanun hükümlerinden doğan ve tazminat yükümlülüğünün kaldırılması veya miktarının azaltılması sonucunu doğuran haller zarar görene karşı ileri sürülemez. Ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda sigorta ettirene başvurabilir" şeklinde düzenleme getirilmiştir. Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4 maddesi uyarınca ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda kazaya sebebiyet veren sigortalıya rücu edebilir.
 
@@ -34,6 +36,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe Uyarınca, 1)Bilgileri karar başlığında ya
 
 ## İstanbul BAM 43. HD 2023/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865568600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; ..."Tüm dosya kapsamı birlikte değerlendirildiğinde, davacının sigortalısı olan dava dışı sınırlı Sorumlu ... Küçük Sanayi Sitesi Yapı Kooperatifi'nin güvenliğinin sözleşme ile davalı tarafça sağlandığı, 11.06.2020 tarihinde dava dışı kooperatifte hırsızlık meydana geldiği, sigortalı kooperatife poliçe kapsamında ödeme yaptığını iddia eden davacının cüz'i halefiyet hükümlerine göre davalıdan sözleşme hükümlerine tazminat istemine dayanarak Tekirdağ ...
 
 …
@@ -45,6 +49,8 @@ Dava, inşaat Tüm Riskler Poliçesi kapsamında dava dışı sigortalıya yapı
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/2312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850813300)
 
 Davalı vekili cevap dilekçesinde özetle; icra takibinde borcun sebebinin taşıma hasarına istinaden rücuen tazminat olarak gösterildiğini, ancak iddiayı tevsik eder belgelerin dosyada mevcut olmadığı gibi müvekkiline de tebliğ edilmediğini, keza hasarların ayrıntıları hakkında da herhangi bir detay verilmediğini, bu sebeplerle vaki icra takibi üzerinden itirazın iptali davası açılarak icra takip dosyasında sunulmayan ve ayrımlaştırılmayan talep üzerinden bu kere dava ile talebin genişletilmesi yasağı adı altında talepte bulunulmasının hatalı olduğunu, bu minvalde talebin genişletilmesine de muvafakat etmediklerini, icra takibinde taraflarına tebliğ edilmeyen belgeler üzerinden mezkur davanın ikamesinin de usule aykırı olduğunu, sigorta şirketinin rücu hakkının doğabilmesi için, öncelikle, tazminat ödediği kişi ile sigortacı arasında zarar konusunu kapsayan bir sigorta sözleşmesinin mevcut olması gerektiğini, buna göre, zarar gören ile sigortacı arasında tazminat yükümlülüğünü doğuran bir sigorta sözleşmesi yoksa sigortacının tazminat ödeme yükümlülüğü doğmayacağından rücu hakkının da olmayacağını, öncelikle davacı şirket ile müşterisi arasında bu şekilde düzenlenmiş bir poliçe yoksa
 ödenen bedellerin müvekkili davalıdan talep edilmesinin mümkün olmayacağını, davacının ancak gerçek zararı müvekkilinden talep etme hakkını haiz olduğunu, davacı sigorta şirketinin, sigortalısına daha fazla tazminat ödemiş olsa bile, kendisine ancak sigortalının uğradığı gerçek zarar karşılığını talep hakkının intikal edeceğini, bu bağlamda ödenen bedellerin gerçek ve piyasa koşullarına uygun bedeller olup olmadığının belirlenmesi gerektiğini, tek taraflı düzenlenmiş ekspertiz ve benzeri delillerin müvekkiline karşı ileri sürülmesinin mümkün olmadığını, müvekkili şirketin, davaya konu edilen aracı sıfır km olarak gemiden üzerinde araç içinde branda ve kaplama olacak şekilde teslim alarak taşıması işini yüklendiğini, araç teslim alındığında üzerinde ve içinde brandası ve kaplaması mevcut olduğunu, müvekkilinin davacı araçların nakliyesini gerçekleştirdiğini, davaya konu edilen hasarların araç içi hasarlar olup müvekkili davalı şirketin yahut şirket çalışanı sürücünün araç içerisine müdahalesinin mümkün olmadığını, taşınan araçta olduğu iddia edilen hasarın bant altı hasar olup taşıma sırasında hasar gördüğü iddia edilen kısmın kaplama olarak bilinen bant altında tespit edildiğini,
@@ -68,6 +74,8 @@ bulunmadığı, TTK'nun 879. Maddesi uyarınca da hasardan davalının sorumlu o
 
 ## İstanbul BAM 40. HD 2022/2174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847166800)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık; davacı sigorta şirketi nezdinde sigortalı aracın alt yapı hizmet hattı kapağına çarpması sonucunda hasar görmesi ve kasko sigortacısı davacı tarafından, dava dışı sigortalısına ödenen hasar bedelinin, zarar sorumlusu olduğu iddiasıyla davalıdan rücuen tahsili amacıyla yapılan icra takibine vaki itirazın iptali istemine ilişkindir. İlk Derece Mahkemesince; "Tüm dosya kapsamı, toplanan deliller ve bilirkişi raporu birlikte değerlendirildiğinde; dava, ödeme nedeniyle zarar görene TTK nun 1472 maddesi gereği halef olan sigortacı tarafından zarar verene TBK nun 49 maddesine dayanılarak ödenen bedelin rücuen tahsili amacı ile başlatılan icra takibine itirazın iptali istemine ilişkindir. Davacı sigorta şirketinin sigortalısı dava dışı ... Limited Şirketi'ne ait; sürücüsü ... olan, ... plaka sayılı aracın, 07/02/2017 tarihinde ... caddesi üzerinde bulunan Superonline altyapı hizmet hattı kapağının kırılması sonucu araçta hasar meydana geldiği, 12/02/2020 tarihli bilirkişi heyeti raporunda davalı ...
 A.Ş.'nin %100 oranında asli ve tam kusurlu olduğu, ... plaka sayılı araç sürücüsü ...'in kusursuz olduğu görüş ve kanaatine varıldığı ve aracın hasar fotoğrafları ile ekspertiz raporunun uyumlu olduğu tespitinin yapılarak toplam hasar onarım bedelinin KDV dahil 9.973,70TL olduğunun tespit edildiği anlaşılmış, bilirkişi raporunun tespit ve değerlendirmeler bakımından somut olaya uygun ve hüküm vermeye yeterli olduğu, davaya konu kazanın geçerli olan sigorta teminatları süresi içinde meydana geldiğini, dava konusu uyuşmazlığın sigortacının TTK'nın 1472. Maddesine göre, kanuni halefiyet hakkına dayandığı ve davalı aleyhine başlatılan icra takibinde, ödeme tarihinden itibaren faiz talep edebileceği anlaşıldığından, taleple bağlı kalınarak İstanbul ... İcra Dairesi'nin ...
 
@@ -76,6 +84,8 @@ A.Ş.'nin %100 oranında asli ve tam kusurlu olduğu, ... plaka sayılı araç s
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2022/1731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841103500)
 
 Sigorta'dan tahsil etmesi gerektiği halde hatalı bir takım değerlendirmeler sonucunda yazılı biçim ve şekilde vekil edeninin sorumluluğu yoluna gidilmesinin usul ve yasaya aykırı olduğu, ilk derece mahkemesince verilen kararın kaldırılması gerektiğine ilişkindir.İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;Dava; ZMM sigortacısının poliçe limitinin tüketilmesinden sonra dava dışı üçüncü kişi hak sahibine hataen yaptığı ödemenin, sigortalısından ve aracın kasko sigortacısından rücuan tahsili amacıyla başlattığı icra takibine vaki itirazın iptali istemine ilişkindir.Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın "Zarar Görenlerin Haklarının Saklı Tutulması Ve Sigortacının, Sigortalıya Rücu Hakkı" başlıklı B.4 maddesinde sigortalıya hangi nedenlerde rücu edilebileceği maddeler halinde yazılmış olup, eldeki dava bakımından bu hallerin hiçbirisi mevcut olmadığı, zaten böyle bir iddianın da ileri sürülmediği sabittir. Buna karşılık; 6098 sayılı Borçlar Kanunu'nun "Borçlanılmamış edimin ifası" başlıklı 78. maddesinde;
 "Borçlanmadığı edimi kendi isteğiyle yerine getiren kimse, bunu ancak, kendisini borçlu sanarak yerine getirdiğini ispat ederse geri isteyebilir. Zamanaşımına uğramış bir borcun ifasından veya ahlaki bir ödevin yerine getirilmiş olmasından kaynaklanan zenginleşmeler geri istenemez. Borç olmadığı halde ödenmiş olan edimin geri istenmesine ilişkin diğer kanun hükümleri saklıdır." hükmü düzenlenmiş olup benzer düzenleme mülga 818 sayılı Borçlar Kanunu'nun 62. maddesinde de mevcuttur.Burada rücu hakkı veren zenginleşme ve bundan doğan iade talebi söz konusu olup, yani bir başkasına yapılan ödemeden yararlanma söz konusudur. Bunun sonucu olarak ödemede bulunan (somut olayda davacı sigorta şirketi), yararlanan davalıya (somut olayda davalı ... Lojistik A.Ş ve davalı ... Sigorta A.Ş) sebepsiz zenginleşmenin iadesini talebiyle baş vurabilecektir.
@@ -116,6 +126,8 @@ Davalının Antalya 13. İcra Müdürlüğü'nün ... Esas sayılı takip dosyas
 
 ## Sakarya BAM 3. HD 2022/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833807400)
+
 Davacı vekili dava dilekçesinde, 14.11.2019 tarihinde meydana gelen trafik kazası sonucu davalı sigorta şirketi tarafından kazada zarar gören dava dışı 3. şahısa tazminat ödemesini yapıldığını, yapılan ödemenin rücusu amacıyla Kaynarca İcra Dairesi 2021/221 esas sayılı dosyası ile hem davacı hem de dava dışı ... hakkında takip başlatıldığını, ancak davacının söz konusu hukuki ilişkiler kapsamında sigorta sözleşmesine taraf olmaması nedeniyle davalı şirkete borcunun bulunmadığını beyan ederek Kaynarca İcra Müdürlüğü 2021/221 Esas sayılı dosyası yönünden borçlu olmadığının tespitine ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 İlk derece mahkemesince mahkemenin görevsizliği nedeni ile HMK'nın 114/1-c ve 115/2 maddeleri gereği davanın dava şartı yokluğu nedeni ile usulden reddine, karar kesinleştiğinde ve yasal süresi içerisinde talep edilmesi halinde dosyanın görevli Sakarya Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
@@ -130,6 +142,8 @@ Somut olayda, davalı nezdinde zorunlu mali mesuliyet sigortalı araç davacın�
 
 ## Kayseri BAM 1. HD 2022/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817527300)
+
 Davacı sigorta şirketine sigortalı olan ...'e konut sigortası kapsamında konutunda su patlaması sebebiyle ödeme yaptığı ve rücusunu talep ettiği anlaşılmıştır. Dava dışı sigortalı bir tüketicidir, su hizmetlerini veren davalıdır. Bu nedenle görevin Tüketici Mahkemesine ait olduğu anlaşılmıştır.
 
 …
@@ -138,6 +152,8 @@ Eldeki uyuşmazlıkta dairemizce Kayseri 1.Tüketici Mahkemesi ve Kayseri 1.Asli
 Eldeki uyuşmazlıkta davacı sigorta şirketi tarafından dava dışı ...'e ait konuta bağlanan su aboneliğine ilişkin su saatine gelen davalıya ait temiz su borusunda meydana gelen hasar nedeniyle sigortalıya ödenen bedelin iadesine yönelik başlatılan icra takibine yapılan itirazın iptali talep edilmiştir.
 
 ## İstanbul BAM 8. HD 2022/1451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825048200)
 
 Ticaret Limited Şirketine ait olan ve davacı ... nezdinde 05/01/2016-05/01/2017 tarihleri arasını kapsar biçimde ZMM sigortalı bulunan ...'nın kullandığı ... plaka sayılı araçla arkadan çarpması sonucu meydana gelen trafik kazasında kamyonun hasara uğradığı, .. plakalı BMC Kamyon'un arka kısmında meydana gelen hasar miktarı olan 31.000.00-TL'tutarın ... Sigorta A.Ş tarafından araç sahibine ödendiği ve sigortalı araç sürücüsünün kusurlu olduğu iddiasıyla ödediği bedelin tahsili için sigortalısı aleyhine icra takibi başlattığı, sigortalısının takibe itirazı üzerine, itirazın iptali ve takibin devamı istemiyle sigortalısı aleyhine eldeki davayı açtığı anlaşılmıştır.Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4 maddesi uyarınca ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda kazaya sebebiyet veren sigortalıya rücu edebilir.
 B.4 maddesinde ise tazminatı gerektiren olay, aracın ilgili mevzuat hükümlerine göre gereken ehliyetnameye sahip olmayan veya geçerliliğini yitirmiş sürücü sertifikasına sahip ya da ehliyetine geçici/sürekli el konulmuş kimseler tarafından sevk edilmesi veya trafik kurallarının ağır kusur ile ihlali sonucunda meydana gelmiş ise, meydana gelen zararların teminat dışı olduğu açıkça belirlenmiştir. Somut olayda, davacı ZMMS sigorta şirketi, kazada hasar gören araç için ödediği hasar bedelini, dava dışı araç sürücüsünün ehliyetsiz olduğu iddiasıyla, sigortalı araç malikinden rücuen tahsiline karar verilmesini talep etmektedir. Davacı ZMMS sigorta şirketi ile davalı sigortalı arasında sigorta akti mevcut olup, sözleşmesinin tarafı davalı maliktir.

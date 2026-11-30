@@ -81,6 +81,8 @@ Taraf vekillerinin istinaf itirazlarının kamu düzenine aykırılık yönünde
 
 ## İstanbul BAM 45. HD 2021/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665351000)
+
 San Tic A.Ş.'nin ''... mah ... no:16 Avcılar/İstanbul adresindeki iş yeri 23.09.2013/2014 vade tarihleri arasında ... no'lu ticari paket poliçesine istinaden sigortalı iş yerinin bulunduğu binanın 2. katında faaliyet gösteren ... San Tic A.Ş. İsimli iş yerinde 10.07.2014 tarihinde meydana gelen yangın neticesinde sigortalı mahalde ve binada yüklü hasar meydana geldiği ve toplamda 78.560 TL hasar bedeli ödendiği belirtilerek 78.560 TL asıl alacak,6.731,91 TL işlemiş faiz olmak üzere toplam 85.291,91 TL alacağın tahsili için ilamsız takip başlattığı, İstanbul ... İcra Dairesi'nin ... e sayılı takip dosyasında ise; 491.857,32 TL asıl alacak, 48.148,05 TL işlemiş faiz olmak üzere toplam 540.005,37 TL alacağın tahsili için ilamsız takip başlattığı davalının yasal süresinde hasarın davalının kusuru olmaksızın meydana geldiği itirazında bulunmak suretiyle ödeme emrine, borç miktarının tamamına, faiz ve faiz oranına , vekalet ücretine, tüm fer ilerine itiraz ettiği, davaların yasal 1 yıllık süre içerisinde açıldığı anlaşılmıştır.
 Birleşen (İstanbul 1.Asliye Ticaret Mahkemesi'nin 2015/1246 E 2017/587 K saylı dosyası) da dosyasında verilen 15.06.2017 tarihli karar ile her iki davanın tarafları aynı olup, her iki dava da anı neden dayalı olarak farklı icra takip dosyaları üzerinden başlatılan icra takiplerine davalı tarafından yapılan itirazın iptali istemli olduğundan HMK 166/1 maddesi uyarınca dava dosyalarının birleştirilmesine dair karar verilmiş ve yargılamaya İstanbul 1. Asliye Ticaret Mahkemesinin 2015/1245 E sayılı dosyası üzerinden devam edilmiştir. Yangın raporu: 10.07.2014 tarihli İBB İtfaiye Müdürlüğü tarafından düzenlenen raporda, müdahaleden önce kesik kesik duman ile alevlerin çıktığı ve herhangi bir müdahalenin olmadığı, 3 katlı binanın 3. Katında yaklaşık 3330 metre kare alana sahip, alanın 800 metre karesinin ... A.Ş. Ye ait, 2500 metre karelik alanın ise ... A.Ş.
 
@@ -89,6 +91,8 @@ Birleşen (İstanbul 1.Asliye Ticaret Mahkemesi'nin 2015/1246 E 2017/587 K sayl�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;A- Davacının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/48 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629515300)
 
 Taraflar arasında düzenlenen Genel Kredi Sözleşmesinin “Yasal İkametgahlar” başlıklı maddesinde, “Müşteri ve müteselsil kefil'ler ve rehin verenler, iş bu sözleşmede yer alan hususların yerine getirilmesi ve Banka'ca kendilerine gerekli tebligatın yapılabilmesi için bu sözleşmenin ilgili maddelerinde yazılı Türkiye içindeki adresi İİK.21.maddesi ve 148/a maddesi hükümleri saklı kalmak kaydıyla kanuni ikametgah ittihaz ettiklerini, belirtilen yerde adres yazılmaması halinde, Türkiye Sicil Dosyasındaki son adreslerini veya banka tarafından son olarak hesap özeti gönderilen adreslerinin muhtarlıkta kaydı bulunmasa bile yasal ikametgahları olduğunu, bu adreslere gönderilecek tebligatların kendilerine yapılmış sayıldığını, yine bu sözleşmenin taraflarından birine yapılmış tebligatın diğerlerine de sayılacağını, ileride diğer bir mahalli kanuni ikametgah ittihaz edecek olurlarsa, bu yeni adresi derhal Noter aracılığı ile Banka'ya bildirmeyi, bildirmedikleri taktirde bu sözleşmede yazılı adreslerine gönderilecek her türlü tebligatın bu adreslere ulaştığı tarihte kendilerine tebliğ edilmiş sayılacağını kabul ve taahhüt ederler” hükmüne yer verilmiştir.
 İİK'nın 68/b maddesinde, “Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır. Sözleşmede gösterilen adresin değiştirilmesi, yurt içinde bir adresin noter aracılığıyla krediyi kullandıran tarafa bildirilmesi halinde sonuç doğurur; yeni adresin bu şekilde bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarih tebliğ tarihi sayılır” hükmü yer almaktadır. Kefil kefalet ettikleri sözleşmelerden dolayı asıl borçlunun borcundan kefalet limiti kapsamında tüm feriler dahil olmak üzere ( temerrüt faizi, masraflar ) sorumludur. Bunun dışında kefil temerrüde düşürülmüş ise asıl borçtan kefalet limiti ve kendi temerrüdünün hukuki sonuçları ile de sorumludur.
@@ -103,6 +107,8 @@ KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6.maddesi uyarınc
 
 ## İstanbul BAM 12. HD 2021/43 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623761500)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; ivazlı temlik yapılabilmesi için öncelikle temlik konusu alacağın bulunma şartı olduğu, bunun ise davacının doğrudan alacaklı olduğu davadışı Tasfiye Halinde ...
 
 …
@@ -115,6 +121,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2020/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619434000)
+
 Maddesinde yer alan düzenlemeye nazaran temerrüt tarihi itibariyle borcun tamamen tasfiye edildiği tarihe kadar bankanın müşteriye kullandırdığı nakdi kredi türlerine kredinin kullandırıldığı tarih ile temerrüt tarihi arasındaki süre için bankaca TL krediler için TL, uygulanan yabancı tutarında, temerrüt faizi hesaplanmasını kabul ve beyan eder hükmü gereğince gayri nakit alacakların nakde dönmesi halinde belirlenecek temerrüt faiz oranları üzerinden bir temerrüt faizi ile onun %5 gider vergisi talep edilebileceği ve bankanın da tespit edilen en yüksek ticari kredi faiz oranının 2 katı oranında temerrüt faizi talebinde bulunduğu görülmüştür. Temerrüt tarihi itibariyle saptanan alacak miktarına 01/02/2017 takip tarihine kadar (teminat mektubu da nakte tahvil olunmakla), teminat mektubundan kaynaklanan 2.233.990,00 TL nakti alacak üzerinden tüm davalı-borçluların ve iade edilmemiş çek yapraklarından kaynaklanan 50.310,00 TL gayri nakti alacak talebi bakımından da; taraflar arasındaki sözleşmede, davalı kefillerden çek yaprakları için nakit bloke talep edilebileceğine ilişkin bir düzenlemenin yer almaması karşısında sadece davalı asıl borçlu ... San ve Tic A.
 Ş. yönünden itirazın iptali ile, takibin takip talepnamesindeki diğer koşullarla devamına, olması gerektiği ve ayrıca 896,00 TL ihtarname giderinin de dahil edilmesi ve bu nedenle davadan sonra 13.04.2017 tarihinde teminat mektubunun 2.233.990,00 TL üzerinden nakte tahvil olunması karşısında bu hususun infazda dikkate alınmasına, çek yapraklarından kaynaklanan gayri nakti alacak talebi bakımından asıl borçlu şirket ... San ve Tic. A.Ş. dışındaki diğer davalılar ...A.Ş., ... yönünden itirazın iptali talebinin ve dava tarihi itibarıyla gayrinakti alacak niteliğinde olmakla yasal koşulları bulunmayan (teminat mektubunun davadan sonra nakte tahvili nedeniyle) icra inkar tazminatı talebinin reddine karar verilmiş olup,..."gerekçesi ile, Davanın kısmen kabulü ile;1-)Davalı borçluların İstanbul .... İcra Müdürlüğü’nün ...
 
@@ -123,6 +131,8 @@ Maddesinde yer alan düzenlemeye nazaran temerrüt tarihi itibariyle borcun tama
 HÜKÜM Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613434800)
 
 Lik ilamsız icra takibinde bulunulduğu, davalı borçlunun takibe tirazı üzerine takibin durduğu ve takipte talep edilen miktar yönünden itirazın iptali davası açıldığı anlaşılmıştır.Mahkemece bilirkişi raporu alınmış, hükme esas alınan bilirkişi heyetince verilen 07/12/2016 tarihli raporda özetle; davacı bankanın , davalı ...'a kullandırmış olduğu hisse senedi karşılığı krediden dolayı, taraflarca imzalanan Genel Kredi Sözleşmesi hükümleri uyarınca İstanbul ....İcra Müdürlüğünün ... esas sayılı dosyasında 09/01/2013 icra takip tarihi itibarıyle 835.992,71 TL. asıl alacak, 16/12/2012- 09/01/2013 tarihleri arası % 57,38 temerrüt faizi: 33.311, 99 TL., %5 BSMV: 1.665, 60 TL. olmak üzere davalı taraftan toplam: 870.970,30 TL tutarında alacaklı olduğu belirtilmiştir.6098 Sayılı TBK. 117 Maddesinde;'' Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer. Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle; haksız fiilde fiilin işlendiği, sebepsiz zenginleşmede ise zenginleşmenin gerçekleştiği tarihte borçlu temerrüde düşmüş olur.
 Ancak sebepsiz zenginleşenin iyiniyetli olduğu hâllerde temerrüt için bildirim şarttır,'' hükmü düzenlenmiştir.6098 sayılı Türk Borçlar Kanunu’nun 117. madde hükmü karşısında, alacaklı bankanın belirlediği tarih kesin vade olup,bu sürenin geçmesiyle davalı borçlu temerrüde düşmüştür.Somut davada, davacı banka tarafından Beyoğlu ... Noterliğinden çekilen 27/11/2012 tarih ve ... yevmiye no.lu kat ihtarı davalı borçluya 03/12/2012 tarihinde tebliğ edildiği, ihtarnamede ödeme için 1 günlük süre verildiği, 1 günlük sürenin sonunda 05/12/2012 tarihinde davalı borçlunun temerrüde düştüğü, buna göre 05/12/2012 tarihinden takip tarihi olan 09/01/2013 tarihine kadar temerrüt faizi işletilip takip tarihi itibariyle: 05/12/2012- 09/01/2013 (35)x %57,38x 835.992,71/36500=45.997,92 TL. FAİZ, %5 BSMV=2.299,89 TL.
@@ -133,6 +143,8 @@ Uygulanmasına, fazlaya ilişkin talebin reddine, Kabul edilen 884.290, 71 TL. a
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KISMEN KABULÜ ile; İstanbul 9. Asliye Ticaret Mahkemesi'nin 01/06/2017 tarih ve 2014/964 Esas - 2017/405 Karar sayılı kararının, HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577053600)
 
 Davalı vekili 26.01.2016 tarihli cevap dilekçesinde; icra takibinin 2013 yılında başlatıldığını, müvekkilinin yasal süresinde takibe itiraz ettiğini ancak davacının davasını 1 yıllık yasal süresi içerisinde açmadığını, bu nedenle davanın zaman aşımından reddi gerektiğini, müvekkili şirketin davacı meslek örgütüne herhangi bir borcunun bulunmadığını, davacının sözleşmenin kendiliğinden uzadığını belirterek müvekkili şirketi borçlu çıkardığını, bunun fiili ve hukuki bir dayanağının olmadığını, müvekkili ... Ltd.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/10244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533765200)
+
 Mahkemece, uyuşmazlığın 6102 sayılı TTK’da düzenlenen bankacılık hizmetinden kaynaklandığı ve 6102 sayılı TTK’nun 4. ve 5. maddesi gereğince Asliye Ticaret Mahkemelerinin görevli olduğu gerekçesiyle dava dilekçesinin 6102 sayılı TTK’nun 4. ve 5. maddesi gereğince görev yönünden reddine, mahkemenin görevsizliğine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Davacı banka, 6183 sayılı Kanunun 79. maddesi uyarınca işbu menfi tespit davasını açmıştır. Anılan maddenin 3. fıkrasında “Haciz bildirisi tebliğ edilen üçüncü şahıs, borcu olmadığı veya malın yedinde bulunmadığı veya haczin tebliğinden önce borcun ödendiği veya malın tüketildiği ya da kusuru olmaksızın telef olduğu veya alacak borçluya veya emrettiği yere verilmiş olduğu gibi bir iddiada ise durumu, haciz bildirisinin kendisine tebliğinden itibaren 7 gün içinde tahsil dairesine yazılı olarak bildirmek zorundadır. Üçüncü şahsın süresi içinde itiraz etmemesi halinde mal elinde ve borcu zimmetinde sayılır ve hakkında bu kanun hükümleri tatbik olunur” hükmü yer almaktadır. Anılan hüküm uyarınca süresinde itiraz etmeyen üçüncü kişi aynı maddenin 4. fıkrası uyarınca 1 yıl içinde genel mahkemelerde dava açabilir. Takip konusu yapılan alacak ticari bir işten ve bankacılık işleminden kaynaklanmadığından 6183 sayılı Kanunun 79. maddesi uyarınca Ticaret Mahkemeleri değil, Asliye Hukuk Mahkemeleri görevlidir. Mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken görevsizlik kararı verilmesi isabetsiz olup, bozmayı gerekmiştir.
@@ -29,6 +31,8 @@ Davacı banka, 6183 sayılı Kanunun 79. maddesi uyarınca işbu menfi tespit da
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/6225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807577600)
 
 Davalı vekili, davanın reddini savunmuştur.
 
@@ -43,12 +47,16 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazları y
 
 ## Yargıtay 15. HD 2010/3695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777455700)
+
 6183 Sayılı Yasa'nın, 5479 Sayılı Yasa'nın 5. maddesi ile değişik 79. maddesinin IV. fıkrasında herhangi bir nedenle birinci haciz bildirisine itiraz süresinin geçirilmesi halinde üçüncü şahsın haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açmak ve haciz bildirisini tebliğ edildiği tarih itibariyle amme borçlusuna borçlu olmadığını veya malın elinde bulunmadığını ispat etmek zorunda olduğu düzenlemesi yapılmıştır. Eldeki davada davacı, 6183 Sayılı Yasa'nın 79. maddesinin 1, 2 ve 3. fıkraları uyarınca kendisinin vergi borçlusu olmayıp üçüncü şahıs olduğunu ve haciz bildirisine itiraz edemediklerinden menfi tespit davasını açtıklarını ileri sürmüş olduğundan dava, 6183 Sayılı Yasa'nın 79/IV. maddesinde düzenlenen menfi tespit davası olup vergi dairesince konulan ve 6183 Sayılı Yasa'nın 58. maddesinin uygulanmasını gerektiren haciz işlemiyle ilgili değildir.
 6183 Sayılı Kanun'un 79/IV. maddesinin açık hükmüne göre açılan menfi tespit davalarına bakmak genel mahkemelerinin görevi olduğundan mahkemece işin esasının incelenerek sonucuna uygun bir karar verilmesi gerekirken yanlış değerlendirme sonucu davanın görev yönünden reddine karar verilmesi doğru olmamış, bozulması uygun görülmüştür.
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/3154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774576100)
 
 6183 Sayılı Yasanın 79/III. maddesi uyarınca tahsil dairesi tarafından kendisine haciz bildirisi tebliğ edilen üçüncü şahsın, bildirinin kendisine tebliğinden itibaren 7 gün içinde yazılı olarak itiraz etmeye hakkı bulunmakta, itiraz etmediği takdirde ise borç zimmetinde sayılmaktadır. Aynı maddenin IV. fıkrası uyarınca ise III. fıkrasında yazılı itiraz süresinin geçirilmesi halinde üçüncü şahsın haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açma ve haciz bildirisinin tebliğ edildiği tarih itibariyle kamu borçlusuna borçlu olmadığını ispat etme hakkı tanınmıştır. Somut olayda da 79/III. maddede öngörülen itiraz süresini kendi ihmâli ile geçiren davacı 79/IV. madde uyarınca menfi tespit davası açmıştır. Şu halde davanın açılmasına bizâtihi davacının neden olduğu ortada olmakla, her ne kadar davanın davalı ... açısından kabulü yerinde ise de kimse kendi kusurundan yararlanamayacağından davacı lehine vekâlet ücreti ve yargılama gideri takdir edilerek davalı idareden tahsiline karar verilmesi doğru olmamıştır.
 Nevar ki düşülen bu hatanın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.

@@ -24,6 +24,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2022/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760264500)
+
 Eldeki uyuşmazlık, İcra ve İflas Kanunu’nun 308/b. Maddesinde düzenlenen ve anılan maddede “alacakları itiraza uğramış”kavramı ile ifade edilen konkordato talep eden borçlunun alacağa itiraz etmesi sonucu “çekişmeli alacak” haline gelen alacaklarla ilgili alacaklının yasada belirtildiği üzere tasdik kararının ilanı tarihinden itibaren bir ay içinde açması gereken alacak davasının 6102 sayılı Türk Ticaret Kanununun 5/A. Maddesi kapsamında dava açılmadan önce zorunlu arabuluculuğa tabi olup olmadığı ve dava şartı olan zorunlu arabuluculuğun dava açıldıktan sonra Hukuk Muhakemeleri Kanununun 115/2.maddesi kapsamında mahkemece davacıya arabulucuya başvurmak için süre verilmesi suretiyle giderilip giderilemeyeceği noktasında toplanmaktadır.
 
 Arabuluculuk, tarafsız ve bağımsız bir üçüncü kişinin yardımı ile bir araya gelen tarafların kendi iradelerine tabi başka bir deyişle üzerinde serbestçe tasarruf edebilecekleri hukuki uyuşmazlıkları birlikte müzakere ederek çözümü kendi menfaatlerine göre sağladıkları yine alternatif bir uyuşmazlık çözümü yöntemidir. Arabuluculukta yapılan anlaşma taraflar arasında sonuç doğurur. Nitekim; Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A-1. maddesi uyarınca arabuluculuk faaliyeti sonunda varılan anlaşmanın kapsamı taraflarca belirlenir. Anlaşma belgesi düzenlenmesi halinde bu belge taraflar ve arabulucu tarafından imzalanır. Taraflar arabuluculuk faaliyeti sonunda bir anlaşmaya varırsa bu anlaşma belgesinin icra edilebilirliğine ilişkin şerh verilmesini talep edebilirler ve bu şerhi içeren anlaşma ilam niteliğinde belge sayılarak ilamların icrasına ilişkin genel hükümlere göre yerine getirilir.
@@ -123,8 +125,12 @@ Somut olayda; ihtiyati haciz talebinde bulunan alacaklının, alacağının daya
 
 ## Ankara BAM 35. HD 2026/766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208254900)
+
 Dosyanın Dairemize gönderilmesinden sonra davacı ... vekili ile davacı ... vekili 13/03/2026 tarihli ve 07/04/2026 tarihli dilekçeleri ile, arabuluculuk görüşmeleri sırasında tarafların anlaşmaya vardıklarını, taleplerinin maddi tazminat, vekalet ücreti ve yargılama gideri yönünden karşılandığından davadan feragat ettiklerini bildirerek, arabuluculuk anlaşma tutanaklarını dilekçelerine eklemişler, davacılar vekillerinin vekaletnamelerinde davadan feragate yetkili oldukları anlaşılmış, davalı sigorta vekili 17/05/2026 tarihinde vermiş olduğu dilekçesi ile müvekkili aleyhine açılan davadan tazminat taleplerinden arabuluculuk ile anlaşma sonucu feragat edildiğini, vekalet ücreti ve yargılama gideri talebinde bulunmadıklarını beyan etmiştir.
 
 ## İzmir BAM 11. HD 2026/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206608100)
 
 Davacı tarafça, davalı sigorta şirketinin zorunlu mali sorumluluk sigortacısı olduğu aracın davacıya çarparak yaralanmasına neden olduğu, davalı sigorta şirketi tarafından ile yürütülen arabuluculuk görüşmeleri sonucunda anlaşma sağlanarak 29.07.2020 tarihinde 133.400,00 TL tazminat ödemesi yapıldığı, ancak dava dışı sürücü aleyhine açılan davada davacının hak ettiği sürekli ve geçici iş göremezlik tazminatının çok daha yüksek olduğunun tespit edildiği, bu durumun TBK'nın 28. maddesinde düzenlenen aşırı yararlanma durumunu oluşturduğu iddia edilerek, 21.07.2020 tarihli arabuluculuk anlaşma tutanağının iptali ile hesaplanacak bakiye tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesi talep olunmuştur.

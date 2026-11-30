@@ -261,7 +261,7 @@ Davacı ..., 2005/66 esas sayılı davada 17 parsel sayılı taşınmazda 1/2 pa
 
 …
 
-Mahkemece, 2005/66 esas sayılı dava takip edilmediğinden açılmamış sayılmasına, birleştirilen temliken tescil davasının reddine, davacı ... Emin Harman'ın asgari levazım bedeli karşılığı payı üzerindeki binanın kendisine bırakılmasına ilişkin isteminin kabulüne karar verilmiş, hükmü birleştirilen davanın davacısı (davalı) ... temyiz etmiş, mahkeme kararının onanması üzerine de bu kez karar düzeltme isteminde bulunmuştur.
+Mahkemece, 2005/66 esas sayılı dava takip edilmediğinden açılmamış sayılmasına, birleştirilen temliken tescil davasının reddine, davacı ... ...'ın asgari levazım bedeli karşılığı payı üzerindeki binanın kendisine bırakılmasına ilişkin isteminin kabulüne karar verilmiş, hükmü birleştirilen davanın davacısı (davalı) ... temyiz etmiş, mahkeme kararının onanması üzerine de bu kez karar düzeltme isteminde bulunmuştur.
 
 …
 

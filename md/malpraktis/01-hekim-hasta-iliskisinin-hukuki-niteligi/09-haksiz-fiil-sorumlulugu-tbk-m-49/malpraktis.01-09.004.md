@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751020200)
+
 Davalı şirket; doğumun gerçekleştiği tarih ile davanın açıldığı tarih arasında haksız fiil için öngörülen iki yıllık zamanaşımı süresinin geçtiğini savunarak, davanın reddini istemiştir.
 
 …
@@ -37,6 +39,8 @@ Davadaki talepler; davalı doktor ...nun vekalet görevini ifada, davalı şirke
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 13. HD 2020/5072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588586800)
 
 Davacılar, murisleri ...'in 25/02/2005 günü davalı şirketin işlettiği ... Hastanesinde davalı hekim tarafından safra kesesi ameliyatına alındığını, durumunun bozulması üzerine acilen sevk edildiği ... Üniversitesi ...
 
@@ -60,6 +64,8 @@ Uyulmasına karar verilen bozma kararı doğrultusunda yargılama yapılarak kar
 
 ## Yargıtay 17. HD 2019/8751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554567900)
+
 Davacı vekili, 03/05/2010 tarihinde davalıların sürücüsü, işleteni ve trafik sigortacısı olduğu aracın davacıya çarpması neticesinde davacının hayati tehlike geçirecek şekilde ağır yaralandığını, davacının defalarca ameliyat olduğunu uzun süre boyunca değnek ile ayakta durabildiğini ve çalışamadığını, meslekte kazanma gücünü yüksek oranda yitirdiğini, halen tedavi gördüğünü ve süregelen zararı mevcut olduğunu, trafik kazası tespit tutanağı ve bilirkişi raporunda davalı sürücünün asli kusurlu olduğunun belirtildiğini, tedavi giderlerine ilişkin 1.000,00 TL, kazanç kaybına ilişkin 1.000,00 TL, çalışma gücünün azalmasından ve meslekte kazanma gücünü kaybettiğinden ötürü 3,000,00 TL talep ettiklerini beyanla 5.000,00 TL maddi ve 10.000,00 TL manevi tazminatın kaza tarihinden itibaren faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ..., zamanaşımı def'inde bulanarak ve kusura itiraz ederek davanın reddini savunmuştur.
@@ -78,6 +84,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... İleti
 
 ## Yargıtay 15. HD 2019/2465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505679600)
+
 Davacı yüklenici, taraflar arasında davalı üniversite bünyesinde yer alan tıp fakültesi hastanesinin yapım ve tadilat işleri konusunda üç ayrı sözleşme imzalandığını, sözleşme kapsamında ve sözleşme dışı olarak toplam 10.962.261,40 TL’lik iş yapıldığını, 4.615.757,07 TL alacakları kaldığını, davalı üniversitenin davacının hakedişlerini zamanında ödememesi nedeniyle şirketin finansal anlamda zor duruma düştüğünü, çeklerinin karşılıksız kaldığını, işyerine baskınlar yapıldığını, bu nedenle 16.03.2012 tarihli protokolün imzalanmak zorunda kalındığını, protokol ile bakiye alacağının KDV dahil 1.653.495,40 TL olarak belirlendiğini, protokolün müzayaka halinde kalınması nedeniyle imzalandığını iddia ederek protokolün iptâli ile bakiye 2.962.261,40 TL alacağının ödenmesini talep ve dava etmiştir.Davalı üniversite, davacı yüklenicinin sözleşme konusu edimleri süresi içinde yerine getirmediğini, yapılan işlerde eksik ve ayıpların olduğunu, 16.03.2012 tarihinde imzalanan protokol ile davacı yüklenicinin eksik ve ayıplı yaptığı işleri tamamlaması ile ödenecek bakiye bedelin tayin ve ödeme şeklinin düzenlendiğini, davacı yüklenicinin zor durumda kalmasından yararlanma gibi bir durumlarının söz
 konusu olmadığını, kendilerinin de cezai şart talep etme haklarından vazgeçtiklerini belirterek davanın reddini savunmuştur.Mahkemece yapılan yargılama sonucu davanın kısmen kabulüne karar verildiği anlaşılmıştır.Dava konusu uyuşmazlıkta sözleşmenin aşırı yararlanma (gabin) nedeniyle geçersiz (illetli) olduğunun kabulü için edim ve karşı edim arasındaki oransızlığın, taraflardan birinin, diğerinin şahsında mevcut özel bir durumu bilerek istismar etmesi, sömürmesi sonucu oluşması gerekir.
 
@@ -87,6 +95,8 @@ Mahkeme tarafından her ne kadar davacı tarafça sözleşme dışı işler yap�
 verilmesi gerekirken, hatalı gerekçeyle hükme varılması yanlış olmuş, kararın bozulması uygun bulunmuştur.SONUÇ:
 
 ## Yargıtay 3. HD 2018/9722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466699200)
 
 Davacılar; davalılardan ... ve ....oğlu olan davalı ...'un 10/06/2008 tarihinde davacı ...'den para istediğini, akabinde sağ gözüne yumruk atmak suretiyle görme kaybına sebebiyet verdiğini, çocukları olan davalı ...'un gözetim ve denetimiyle sorumlu olan diğer davalıların ise bu yükümlülüklerini yerine getirmemeleri nedeniyle meydana gelen zarardan sorumlu olduklarını ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, davacılardan ... için 10.000 TL maddi ve 10.000 TL manevi tazminatın, ... ve ... için 10.000'er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmişler; 06.06.2012 tarihli ıslah dilekçesiyle davacı ... yönünden maddi tazminat istemini 118.303,67 TL'ye artırmışlardır.
 
@@ -102,6 +112,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı tarafın sair te
 
 ## Yargıtay 17. HD 2018/8371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443874800)
+
 Davalılar vekilleri, kusura ve sorumluluğa itiraz ederek davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davalı il tüzel kişiliği ve İçişleri Bakanlığı'na karşı açılan davanın idari yargının görevine girmesinden dolayı yargı yolu nedeniyle reddine; davalı ... Tic.
@@ -116,6 +128,8 @@ A.Ş'nin, davaya konu olayın gerçekleşmesine etki eden kusurlu bir eyleminin 
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazları ile davalı ...Ş. vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; 1.630 …
 
 ## Yargıtay 17. HD 2018/5123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467978400)
 
 Davacılar vekili; müvekkillerinin kendilerine ait olan motorlu bisiklet ile ilerlerken, aynı istikamette seyreden davalılardan ...’ın sevk ve idaresindeki diğer davalı ...Ş.'nin maliki olduğu aracın motorlu bisiklete arkadan çarpması sonucu maddi hasarlı ve yaralamalı trafik kazasının meydana geldiğini, fazlaya ilişkin haklarının saklı kalması kaydıyla, Uysal için 3.000,00 TL manevi tazminat Gülbeyaz için 7.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini, yine fazlaya ilişkin haklarının saklı kalması kaydıyla, Uysal için 500,00 TL maddi tazminat ile Gülbeyaz için 1.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -133,6 +147,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...Ş vekilinin
 
 ## Yargıtay 4. HD 2018/2175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418746100)
+
 Davacı vekili; dava dışı ....'ün müşterek çocukları olan ...'e .... Devlet Hastanesinde yapılan sünnet operasyonu sırasında "penis başında 7 mm'lik kısmın üretra (idrar dış yolu) ile birlikte kesilmesinde" operasyonu gerçekleştiren doktorun hizmet kusuru bulunduğunu ileri sürerek ... aleyhine İdare Mahkemesinde tazminat talepli dava açtıklarını, Kastamonu İdare Mahkemesinin 2009/430 esas ve 2010/559 karar sayılı dosyası üzerinden yapılan yargılama neticesinde davacı idare aleyhine hüküm kurulduğunu, yapılan icra takibi üzerine dosya borcunun ödendiğini, ödemenin yapılmasına davalı doktorun kusurlu eylemlerinin neden olduğunu belirterek, ödenen bedelin rücuen tazminini talep etmiştir.
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
@@ -147,10 +163,14 @@ SONUÇ: Temyiz olunan kararın, yukarıda (1) ve (2) numaralı bentlerde göster
 
 ## Yargıtay 4. HD 2018/747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408060300)
+
 Dava yaralama sebebiyle haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulü ile davacı lehine 12,500 TL manevi tazminata hükmedilmesine ilişkin karar Dairemiz çoğunluğunca onanmıştır.Dosya kapsamına göre; olay tarihinde davalının davacıyı vurmak suretiyle basit tıbbi müdahale ile giderilebilir şekilde yaraladığı, hayati tehlike, kemik kırığı, yüzde sabit iz gibi ağırlaştırıcı bir durumun olmadığı anlaşılmaktadır. Olay tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 47. maddesi uyarınca, haksız bir fiil sonucu bedensel zarara uğrayan kimse manevi tazminata hükmedilmesini isteyebilecektir. Hükmedilecek olan manevi tazminat bir ceza olmadığı gibi mal varlığı hukukuna ilişkin bir zararın karşılanması amacına yönelik de değildir. Bu şekilde hüküm altına alınacak olan manevi tazminatın miktarını etkileyecek özel hal ve şartlar 22/06/1966 tarihli ve 7/7 sayılı Yargıtay İçtihadı birleştirme kararında açıkça gösterilmiştir.
 Somut olayda; olay tarihi, olayın oluş şekli, tarafların sosyal ve ekonomik durumları ile özellikle yaralanmanın basit tıbbi müdahale ile giderilebilecek nitelikte olması karşısında, davacı lehine hükmedilen 12.500 Türk lirası manevi tazminatın fazla olduğu, daha alt düzeyde bir tazminata hükmedilmek üzere kararın bozulması gerektiği düşüncesinde olduğundan, sayın çoğunluğun onama kararına katılmıyorum. 08/02/2018 …
 
 ## Yargıtay 17. HD 2017/5145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361927900)
 
 Davacı vekili; 25.09.2009 tarihinde davalıların işleteni, sürücüsü ve zorunlu trafik sigortacısı oldukları aracın taksiye binmekte iken davacıya çarparak yaralanmasına neden olduğunu belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla çalışma ve beden gücündeki sürekli kayıp için 8.000,00 TL, geçici işgörmezlik için 5.000,00 TL, pansumancı ücreti, diş ve göz tedavi gideri için 3.000,00 TL, ulaşım giderleri için 7.000,00 TL, bakıcı hizmeti ile refakatçi gideri 12.000,00 TL ve ekonomik geleceğin sarsılması nedeniyle 15.000,00 TL olmak üzere 50.000,00 TL maddi tazminat ile 50.000,00 TL manevi tazminatın davalılardan (... şirketi maddi tazminattan poliçe limiti ile sınırlı) olay tarihinden itibaren işleyecek avans faizi ile müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -168,6 +188,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekili
 
 ## Yargıtay 17. HD 2017/3860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360980400)
+
 Davacı vekili, davalının sevk ve idaresindeki aracın müvekkilinin kullandığı motosiklete çarpması sonucunda yaralandığını, bu nedenle zarar gördüğünü ileri sürerek, 5.000 TL maddi ve 25.000 TL manevi tazminat olmak üzere toplam 30.000 TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davacıdan tahsilini talep etmiştir.
 
 Davalı ... davaya cevap vermemiş, duruşmada; karşı tarafın mobiletle gelip kendisine vurduğunu, hatası olmadığını, araç ve hastane masraflarının sigortası tarafından karşılandığını belirterek davanın reddini savunmuştur.
@@ -184,6 +206,8 @@ Buna göre, dava dilekçesi davacıya açıklattırılıp, tarafların tüm deli
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/20305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138472000)
 
 Davacılar vekili 25.05.2012 tarihli dahili dava dilekçesi ile; davalı olarak gösterilen Ş.. K..'nun dava tarihinde reşit olmaması ve hukuki ehliyete sahip olmaması nedeniyle anne-babası olan Y.. K.. ve M..
 
@@ -205,6 +229,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 4. HD 2015/13117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134461700)
+
 …
 
 a) Dava, davalı doktorların kusurları sonucu meydana gelen haksız fiil nedenine dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece, atiye terkedilmiş olması nedeniyle bir kısım davalılar yönünden karar verilmesine yer olmadığına, davalı C..Ç..yönünden maddi ve manevi tazminat davasının reddine, davalılar İ..Ö.. ve M.. A.. yönünden ise maddi ve manevi tazminat davasının kısmen kabulüne karar verilmiş; hüküm, davalılar İ..Ö.. ve M. A..tarafından temyiz edilmiştir.
@@ -214,6 +240,8 @@ a) Dava, davalı doktorların kusurları sonucu meydana gelen haksız fiil neden
 SONUÇ: Temyiz olunan kararın yukarıda (2/a-b) nolu bentte gösterilen nedenlerle temyiz eden davalılar İ.. Ö..ve M.. A..yararına BOZULMASINA; davalıların diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddine ve temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 16/11/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2014/5985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106551200)
 
 Davacı A.. A.., oğlu Rıza’nın yolu yaya olarak geçmek istediği sırada plakası tespit edilemeyen bir aracın çarpması sonucu vefat ettiğini belirterek destekten yoksun kalma, tedavi gideri ve cenaze gideri için toplam 1.000,00.-TL maddi tazminatın tahsilini talep etmiş, talebini ıslah dilekçesi ile arttırmıştır.
 
@@ -231,6 +259,8 @@ SONUÇ: Yukarıda (1, 2 ve 3) numaralı bentlerde açıklanan nedenlerle davalı
 
 ## Yargıtay 4. HD 2013/11864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989852700)
+
 Davacı, silahlı saldırı sonucu kolundan yaralandığını, Karaman Devlet Hastanesinde davalı doktor ... tarafından ameliyat edildiğini, ameliyatta kullanılmak üzere belirlenen malzemelerin diğer davalı medikal sahibi ... tarafından temin edildiğini, kendisinden platin parasının da tahsil edilmesine rağmen kolunda platin kullanılmadığının anlaşıldığını, haksız eylem nedeniyle maddi ve manevi olarak zarara uğradığını belirterek tazminat talebinde bulunmuştur.
 
 Davalılar, ameliyatın kapalı redüksiyon yöntemi ile yapıldığını, bu yöntemde platin kullanılmasının tıbben gerekli olmadığını, ameliyat sırasında kullanılması muhtemel malzemelerin hasta yakınları tarafından temin edildiğini, tazminat şartları oluşmadığını ileri sürerek davanın reddini savunmuşlardır.
@@ -244,6 +274,8 @@ Davaya konu edilen olayda; Karaman Devlet Hastanesinde ortopedist doktor olarak 
 SONUÇ: Temyiz olunan kararın yukarıda (1) no'lu bentte gösterilen nedenle davalı ... yararına, (2) no'lu bentte gösterilen nedenle davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2010/5764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83959100)
 
 Mahkemece; istemin haksız fiile dayalı tazminat davası olduğu ve zamanaşımı süresinin dolduğu gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 

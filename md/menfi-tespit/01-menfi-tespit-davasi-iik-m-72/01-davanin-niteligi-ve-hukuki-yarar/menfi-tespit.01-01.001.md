@@ -47,6 +47,8 @@ Borcunu kendi isteğiyle yerine getirmeyen borçluya karşı bir takip talebi il
 
 ## Danıştay 9. D. 2022/1955 E., 2023/4673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036265200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -61,6 +63,8 @@ Her ne kadar yukarıda açıklanan madde hükmü uyarınca davacı tarafından h
 
 ## Yargıtay HGK 2022/675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792528500)
+
 Kesinleşmeden icraya konulamayacak istisnai düzenlemelerden biri de İİK'nın 72. maddesinin 4 ve 5. fıkralarında yer alan menfi tespit davasına ilişkindir.
 
 Menfi tespit davasının kabulü hâlinde ilâmdaki yargılama giderleri ve bu arada vekâlet ücretinin tahsili için ilâmlı icra yoluna (İİK m. 32) başvurabilir. Ancak, İİK’nın 72. maddesinin 5. fıkrasının 2. cümlesi hükmüne göre menfi tespit ilâmının kendisi, kesinleştikten sonra (icranın iadesi yolu ile) icra edilebilir. Ayrıca ilâm bir bütün olup, ilâmda yer alan eklentiler de aynı kurala tâbidir. İlâmın eklentisi niteliğindeki tazminat ve yargılama giderleri için de menfi tespit ilâmı kesinleşmedikçe ilâmlı icra takibi yapılamaz (Kuru, Baki: İcra ve İflas Hukuku El Kitabı, 2013, s. 387). Nitekim bu hususlar Hukuk Genel Kurulunun 07.11.1990 tarihli ve 1990/12-446 E., 1990/564 K.; 05.10.2005 tarihli ve 2005/12-534 E., 2005/554 K. ile 09.03.2021 tarihli ve 2017/8-1873 E., 2021/230 K. sayılı kararlarında da benimsenmiştir.
@@ -71,6 +75,8 @@ Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarı
 
 ## Yargıtay HGK 2021/177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678499200)
+
 5\.
 
 …
@@ -78,6 +84,8 @@ Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarı
 16\. 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 72. maddesinde düzenlenen menfi tespit davası, davalı tarafından varlığı iddia edilen bir hukuki ilişkinin olmadığının tespiti için açılan davadır (Kuru, B.: İstinaf Sistemine Göre Hazırlanmış İcra ve İflas Hukuku, Ankara 2017, s. 136). Bu dava normal bir hukuk davası gibi açılır ve hem maddi hukuk hem de usul hukuku bakımından genel hükümlere tabidir. Menfi tespit davalarında ispat yükü, davacının iddiasının dayandığı nedenlerin niteliğine göre değişgenlik gösterir.
 
 ## Yargıtay HGK 2020/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579554900)
 
 İİK'nın 72. maddesinin 5. fıkrası gereğince borçlunun açmış olduğu menfi tespit davasında ihtiyati tedbir kararı almamış veya verilmiş olan ihtiyati tedbir kararının herhangi bir sebeple kaldırılmış olması nedeniyle dava konusu borcu alacaklıya ödemiş olursa açılmış olan menfi tespit davasına istirdat davası olarak devam edilir. Bu durumda borçlunun menfi tespit davasının istirdat davasına dönüştürülerek devam edilmesi için bir talepte bulunmasına gerek yoktur. Borcun ödenmiş olduğunu öğrenen mahkemenin yukarıda yazılı yasa hükmü gereğince davaya kendiliğinden istirdat davası olarak devam etmesi gerekir (Çavdar, S.: İtirazın İptali, Borçtan Kurtulma, Menfi Tespit ve İstirdat Davaları, Ankara, 2007, s. 803).
 
@@ -90,6 +98,8 @@ Borçlu, İİK'nın 72. maddesinin 6. fıkrasına göre menfi tespit davasından
 Borçlu vekilinin temyiz itirazlarının reddi ile yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2020/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579556400)
 
 Davacı vekili 03.10.2013 tarihli dava dilekçesinde; Davalı Sosyal Güvenlik Kurumu tarafından dava dışı Nite Turizm A.Ş.'nin borçlarından dolayı müvekkiline şirket müdürü sıfatı ile 2013/17950 ve 2013/17951 takip nolu ödeme emirlerinin gönderildiğini, müvekkilinin hiç bir zaman dava dışı şirketin A grubu imza yetkilisi veya müdürü olmadığını, ayrıca 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun gereğince borçların şirketten tahsil edilememesi hâlinde ikinci sırada kanuni temsilcilerin takip edileceğini, kanuni temsilcilerinin şahsi mal varlıklarından kamu alacağının kısmen ya da tamamen tahsil edilememesi durumunda bu kez şirkette mevcut olan hisse oranlarına göre ortakların şahsi mal varlıklarına gidilebileceğini belirterek ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
@@ -113,6 +123,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510779200)
+
 Mahkemece; 7 günlük hak düşürücü süre içerisinde dava açılmadığı belirtilerek davanın reddine karar verilmiştir.
 
 …
@@ -134,6 +146,8 @@ Sosyal Güvenlik Kurumunun 6183 Sayılı Yasaya Göre Ödeme Emri Ve İptali Dav
 
 ## Yargıtay HGK 2015/1086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113129100)
+
 Davalı vekili; davanın reddini istemiştir.
 
 Mahkemece; çekin soyut bir ödeme aracı olup illetten mücerret bulunduğu, aksini ispat yükünün davalı tarafta olduğu, davacının iyi niyetli 3. kişi konumunda olup çekin arkasında yer alan isim ve imzasını taşıyan cirosunun kendisini alacaklı kıldığı, davacı keşidecinin davalı cirantaya karşı çek nedeniyle sorumluluğunun devam ettiği, davalının borçtan kurtulmayı gerektirecek herhangi bir delili dosyaya sunmadığı gerekçesiyle davanın kabulüne, takibe itirazın iptali ile takibin aynen devamına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -154,6 +168,8 @@ Yukarıda (II) nolu bentte yer alan nedenlerle davalının temyiz itirazlarını
 
 ## Yargıtay HGK 2015/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112994600)
+
 Davacı banka vekili, Karşıyaka Asliye Ticaret Mahkemesi'nin 2008/349 Esas sayılı dosyasında müvekkili ile dava dışı B. Ltd. Şti. arasında yapılan genel kredi sözleşmesini davalı H..
 
 …
@@ -169,6 +185,8 @@ BK’nun 28/1 (TBK m. 36/1) maddesi uyarınca krediyi kullandıran davacı banka
 S O N U Ç : Asıl ve birleşen davacı banka vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2014/816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84198500)
 
 Davalılar vekili, yetki itirazında bulunmuş, müvekkillerinin uzun yıllardır faaliyet gösteren, sektörlerinde önde gelen firmalar olduklarını, E.. ticaret unvanını kullanan davacı firmanın sadece Ankara'da faaliyet göstermesi nedeniyle müvekkil firmaca fark edilmediğini, durumun öğrenilmesi üzerine düzenlenen ihtarnamenin davacıya gönderildiğini, davalıların markası ile davacının ibaresinin fonetik ve okunuş bakımından aynı, görsellik bakımından da yakın olması nedeniyle ihtarlarının haklı olduğunu savunarak davanın reddini savunmuştur.
 
@@ -186,6 +204,8 @@ SONUÇ: Davalılar vekilinin temyiz itirazlarının reddi ile direnme kararını
 
 ## Yargıtay HGK 2013/1455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77151600)
+
 Mahkemece, icra takibinde %60 oranında faiz istendiği, bu faiz oranına borçlunun süresinde itiraz etmediği, böylece o takip bakımından faizin borçlu açısından bağlayıcı hale geldiği, borçlunun kesinleşen takipte kesinleşen faiz oranından sorumlu olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Davacı, davalı tarafından Çankırı İcra Müdürlüğü'nün 2003/4132 sayılı dosyasından takip konusu yapılan faiz oranın haksız olduğunu ileri sürerek borçlu olmadığının tespitini talep etmiştir.
@@ -199,6 +219,8 @@ Davacı, davalı tarafından Çankırı İcra Müdürlüğü'nün 2003/4132 say�
 Somut olayda ise; yerel mahkeme, \<ilk kararında davanın ret gerekçesi olarak “icra takibinde talep edilen faiz oranına borçlu tarafından süresinde itiraz edilmemesi nedeniyle faiz oranının borçlu için bağlayıcı hale geldiğini” belirtmesine karşın; direnme olarak adlandırılan kararda ise, bu gerekçesini değiştirerek; kambiyo senetlerine mahsus haciz yolu ile yapılan takipte salt faize yapılan itirazın genel mahkemelerde menfi tespit davası olarak görülemeyeceğini, bu hususun İcra Mahkemesince tartışılarak karara bağlanması gerektiği şeklinde farklı bir gerekçeyle davanın reddine karar vermiştir.
 
 ## Yargıtay HGK 2013/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77348400)
 
 Davalı vekili, davacının borçlu olmadığının tespitine yönelik talebinin harçlandırılmadığını, 1994 ile 2006 yılları arasında aidat ödemesinin bulunmadığını, ihtarnamelerin usulüne uygun olduğunu belirterek davanın reddini savunmuştur.
 
@@ -219,6 +241,8 @@ Yukarıda yapılan açıklamalar göstermektedir ki, ihraç kararının iptali i
 SONUÇ: Davalı .....Konut Yapı Kooperatifi vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma ilamında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17156300)
 
 Davalı, davanın reddini savunmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2014/25750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84888800)
+
 İİK'nun 85. maddesi gereğince, borçlunun kendi yedinde veya üçüncü şahısta olan taşınır mallarıyla taşınmazlarından ve alacak ve haklarından alacaklının ana para, faiz, masraflar da dahil olmak üzere bütün alacaklarına yetecek miktarı haczolunur. Bunların satışı sırasında taşınmazların satış sırasına göre birinin yada birkaçının satılması alacaklının alacağını tüm eklentileriyle birlikte tatmine yeterli ise artık bundan sonraki diğer taşınmazların icra müdürlüğünce satışının yapılmaması gerekir. Aksi halde, icra müdürlüğünce ihaleye devam olunarak borçlunun tüm taşınmazların satılması doğru olmayıp mahkemece borcu karşılayanlar dışındaki taşınmazlara ilişkin ihalenin feshine karar vermek gerekir.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/21560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87013100)
 
 İİK'nun 89.maddesi uyarınca haciz ihbarnamesi tebliği üzerine 3.kişinin yapacağı iş, haciz ihbarnamesine itiraz etmek ya da borç mevcut ise haczi uygulamaktan ibarettir. Alacağın imtiyazlı alacak olup olmadığı ise, aynı para üzerinde birden fazla haciz bulunması durumunda İİK'nun 140.maddesine göre sıra cetveli düzenlenmesi ve sıra cetveline itiraz edilmesi halinde değerlendirilecektir. Dolayısıyla bu aşamada 3.kişinin, alacağın imtiyazlı alacak olarak kabul edilmediği yönündeki cevabının hiç bir hukuki dayanağı bulunmadığı gibi, alacaklının, icra müdürlüğünden alacağın imtiyazlı alacak olduğunun 3.kişiye bildirilmesi yönünde karar verilmesi isteminin de yasal dayanağı yoktur.
 
@@ -38,6 +42,8 @@ SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme ka
 
 ## Yargıtay 12. HD 2014/5193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86801200)
+
 Somut olayda, alacaklının ihale konusu taşınmazı 12/06/2013 tarihli ihalede 103.600,00 TL bedelle alacağına mahsuben aldığı, dosyada mevcut tapu kaydına göre taşınmaz üzerinde birden fazla haciz bulunduğu, alacaklının haczinin ilk sırada yer aldığı, ihale bedelinin, ihale alıcısı şikayetçinin alacağını dahi karşılamadığı görülmektedir. Bu durumda, yukarıda açıklandığı üzere birden fazla alacaklı bulunduğundan ve ihale bedeli alacakları karşılamadığından İİK.nun 140.maddesi gereğince sıra cetveli yapılması zorunludur. İcra müdürlüğünün sıra cetveli yapılması kararında yasaya uymayan bir yön yoktur. Ancak, sıra cetveli yapılmadan, sıra cetvelinin yapılabilmesi için ihale bedelinin yatırılmasının istenmesi doğru değildir.
 
 …
@@ -45,6 +51,8 @@ Somut olayda, alacaklının ihale konusu taşınmazı 12/06/2013 tarihli ihalede
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/2230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85803400)
 
 Somut olayda, Sosyal Güvenlik Kurumu tarafından gönderilen para üzerinde birden fazla haciz olduğu anlaşılmaktadır. Bu durumda icra müdürlüğünce Sosyal Güvenlik Kurumu tarafından gönderilen paranın sıra cetveli yapılmak üzere ilk haczi koyan icra dairesine gönderilmesi gerekirken, bu hususun gözardı edilerek paranın doğrudan Sosyal Güvenlik Kurumuna iadesi doğru değildir.
 
@@ -54,6 +62,8 @@ SONUÇ :3.Kişi Dilek Ec. Dep. İth. Ve İhr. A.Ş 'nin temyiz itirazlarının k
 
 ## Yargıtay 12. HD 2013/36884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55563300)
+
 Her ne kadar icra müdürlüğünce derece kararı yapılmaksızın ödeme kararı verilmiş ise de, şikayetçi, kendi alacaklarının öncelikli olduğunu ileri sürdüğüne göre bu iddialarının yapılacak sıra cetvelinde tartışılması mümkün olacağından sıra cetveli yapılması ve bu şekilde şikayetçiye itirazlarını ileri sürme imkanı verilmesi gerekir. Buna göre, bir mal üzerinde birden fazla haciz var ise İİK'nun 140. maddesi uyarınca satış bedelinin sıra cetveli yapılmak üzere ilk haczin yapıldığı icra dosyasına gönderilmesi gerekir. Alacaklıların iddiaları sıra cetveline yapılacak itiraz safhasında tartışma konusu yapılabilir.
 
 …
@@ -61,6 +71,8 @@ Her ne kadar icra müdürlüğünce derece kararı yapılmaksızın ödeme karar
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/15270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53400900)
 
 HMK'nun 33. maddesi uyarınca, hukuki tavsif hakime aittir. Somut olayda, şikayetçinin haciz koydurduğu hissedar .......n payı üzerine, yapılan icra takipleri nedeniyle birden fazla haciz konulduğu görülmektedir. İİK'nun 100 ve 140. maddeleri uyarınca satış sonucu elde edilen paranın bütün alacaklıların alacağını karşılamaya yetmemesi halinde icra memurluğunca sıra cetveli düzenlenmesi zorunlu olup, sıra cetvelinin de ilk haczi koyan icra dairesince yapılması gerekir.
 
@@ -70,7 +82,9 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 4. HD 2013/10825 K.
 
-Davacı, temlik alacaklısı olduğu icra dosyaları ile başkaca icra dosyalarından hacizli bulunan taşınmazın, Sinanpaşa İcra Müdürlüğü’nün 2002/182 esas sayılı dosyası üzerinden, dosya alacaklısı olan dava dışı Kamil Avcıer’e 52.000 TL bedelle satıldığını, icra müdürü tarafından satışın alacağa mahsuben yapıldığından bahisle alacak miktarı olan 38.000 TL’nin mahsubu sonucu dosyaya 14.000 TL’nin yatırtıldığını, bu bedelin de dava dışı SSK’nın alacaklı olduğu icra dosyasına ödenmesine karar verildiğini, bu nedenle İcra Mahkemesi’nde sıra cetveline itiraz davası açıldığını, mahkemenin kısmen kabule dair kararının Yargıtay 19.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989464500)
+
+Davacı, temlik alacaklısı olduğu icra dosyaları ile başkaca icra dosyalarından hacizli bulunan taşınmazın, Sinanpaşa İcra Müdürlüğü’nün 2002/182 esas sayılı dosyası üzerinden, dosya alacaklısı olan dava dışı ...’e 52.000 TL bedelle satıldığını, icra müdürü tarafından satışın alacağa mahsuben yapıldığından bahisle alacak miktarı olan 38.000 TL’nin mahsubu sonucu dosyaya 14.000 TL’nin yatırtıldığını, bu bedelin de dava dışı SSK’nın alacaklı olduğu icra dosyasına ödenmesine karar verildiğini, bu nedenle İcra Mahkemesi’nde sıra cetveline itiraz davası açıldığını, mahkemenin kısmen kabule dair kararının Yargıtay 19.
 
 …
 
@@ -78,7 +92,7 @@ Davalı davanın reddi gerektiğini savunmuştur.
 
 …
 
-Davaya konu taşınmaz üzerinde birden fazla haciz kaydı bulunmaktadır. Bu nedenle icra müdürlüğü tarafından, taşınmazın ihale bedelinin tamamının, taşınmazın alıcısı ve dosya alacaklısı olan Kamil Avcıer’den tahsil edilmesi ve taşınmazın tapu kaydında alacaklı görünenlere derecelerine göre paylaştırılması gerekmektedir. Bu itibarla; davacının ihale bedelinin bakiyesi olan 38.000 TL’nin tamamının alıcıdan tahsili ile icra dosyasına yatırtılmasına yönelik talebi yerindedir. Bu husus, Yargıtay 19. Hukuk Dairesi’nin 12/10/2006 gün, 2006/8016 Esas, 2006/9573 Karar sayılı ilamı ile de belirlenmiştir. Ancak icra müdürlüğü tarafından yalnızca icra kasasında bulunan 14.000 TL için sıra cetveli hazırlanmıştır. Bunun üzerine davacı vekili tarafından 08/03/2007 tarihli dilekçe ile icra müdürlüğüne başvurularak bakiye ihale bedelinin dosyaya yatırtılması talep edilmiştir. Ancak icra müdürlüğü bu istemi aynı tarihli kararı ile reddetmiştir. Davacı bu karara karşı İcra Mahkemesi nezdinde, İİK’nın 16 vd. maddeleri uyarınca şikâyet yoluna başvurmamış, doğrudan ... aleyhine eldeki davayı açmıştır.
+Davaya konu taşınmaz üzerinde birden fazla haciz kaydı bulunmaktadır. Bu nedenle icra müdürlüğü tarafından, taşınmazın ihale bedelinin tamamının, taşınmazın alıcısı ve dosya alacaklısı olan ...’den tahsil edilmesi ve taşınmazın tapu kaydında alacaklı görünenlere derecelerine göre paylaştırılması gerekmektedir. Bu itibarla; davacının ihale bedelinin bakiyesi olan 38.000 TL’nin tamamının alıcıdan tahsili ile icra dosyasına yatırtılmasına yönelik talebi yerindedir. Bu husus, Yargıtay 19. Hukuk Dairesi’nin 12/10/2006 gün, 2006/8016 Esas, 2006/9573 Karar sayılı ilamı ile de belirlenmiştir. Ancak icra müdürlüğü tarafından yalnızca icra kasasında bulunan 14.000 TL için sıra cetveli hazırlanmıştır. Bunun üzerine davacı vekili tarafından 08/03/2007 tarihli dilekçe ile icra müdürlüğüne başvurularak bakiye ihale bedelinin dosyaya yatırtılması talep edilmiştir. Ancak icra müdürlüğü bu istemi aynı tarihli kararı ile reddetmiştir. Davacı bu karara karşı İcra Mahkemesi nezdinde, İİK’nın 16 vd. maddeleri uyarınca şikâyet yoluna başvurmamış, doğrudan ... aleyhine eldeki davayı açmıştır.
 
 İcra müdürü, açık bir kanun hükmüne aykırı hareket etmiş veyahut normal niteliklere sahip bir icra müdüründen beklenebilecek dikkat ve özeni göstermesi halinde hatayı önleyebilecek iken, gerekli özeni göstermemesi nedeniyle kanun hükmünü yorumlarken yanılgıya düşmüş ise, kusurlu sayılır. Ne var ki; bu kusurlu işlem nedeniyle tazminata hükmedilebilmesi için, genel tazminat hukukunda olduğu gibi, zarar görenin zararı önleme veya azaltmak için, kendisinden beklenebilecek olanı yapmış bulunması gerekir. Özellikle somut olayda olduğu gibi, zararı doğuran hukuka aykırı işlem için şikâyet yoluna başvurup zararı önleme imkânını kullanmayan kişinin İİK’nın 5. maddesi uyarınca tazminat davası açma hakkı yoktur.
 
@@ -88,11 +102,15 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA 06/0
 
 ## Yargıtay 12. HD 2013/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54516300)
+
 Somut olayda şikayetçi alacaklı vekilinin icra mahkemesine başvurusu, borçlunun 3.kişide olan alacağı üzerine birden fazla haciz konduğu ve kendi icra takip dosyalarından konan haczin öncelikli olduğunun tespitine, yani hacizlerin sırasına ilişkin şikayet niteliğindedir. Bu aşamada icra müdürlüğü tarafından yukarıda açıklanan İİK.hükümlerine göre düzenlenmiş bir sıra cetveli bulunmadığına göre, mahkemece;icra müdürlüğünce sıra cetveli düzenlenmesi yönünde talimat ve karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57023900)
 
 Mahkemece, 3.cü kişinin 89/1-2 ihbarnamelerine itiraz ettiği gerekçesiyle şikayetin reddine karar verilmiştir.
 
@@ -104,17 +122,23 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2011/4016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57401800)
+
 Somut olayda taşınmaz üzerine haciz konulmuş olup, henüz satış işlemlerine başlanmadan taşınmazın kamulaştırıldığı ve kamulaştırma bedelinin icra dosyasına gönderildiği görülmektedir. Bu durumda birden fazla haciz alacaklısı bulunması nedeniyle sıra cetvelinin yapılması gerekir. O halde icra mahkemesince şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçe ile red kararı verilmesi isabetsizdir.
 
 SONUÇ :Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/12836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73748500)
+
 Konu ile ilgili İİK.nun 83/2-3. maddeleri aynen “… ancak haczolunacak miktar bunların 1/4 ‘ünden az olamaz. Birden fazla haciz var ise sıraya konur. Sırada önde olan haczin kesintisi bitmedikçe sonraki haciz için kesintiye geçilemez..” yasal düzenlemesini içermektedir. Bu yasal düzenlemeye göre icra müdürlüğünce işlem yapılacağından icra müdürünün bu düzenlemenin aksine işlemi olması halinde bunun şikayet edilebileceği, somut olayda böyle bir durum söz konusu olmadığından borçlu vekilinin şikayetinin reddi yerine kabulüne karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/9599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72618100)
 
 Ürgüp İcra Müdürlüğü Kayseri İcra Müdürlüğü'nce yazılan haciz talimatını, İİK. 85. maddesine uygun şekilde gerçekleştirmiştir. Bloke işlemleri konusunda talimat harici işlem yapmamıştır.
 
@@ -124,11 +148,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/5814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72591600)
+
 Bir mahcuz üzerinde birden fazla haciz olması durumunda ilk haczi koyan icra müdürlüğünce derece kararı yapılarak hacizlerin sıraya konulması zorunludur. Somut olayda gözlendiği gibi sadece maaş haczi ile ilgili olarak verilen kararın daha sonra alacaklının ek hacizler talebi ile yeniden istediği hacizlerinde ilk sıraya alınacağına ilişkin icra mahkemesinin kararı anlaşmazlığa çözüm getirmediğinden mahkeme kararının icra müdürlüğünce derece kararı yapılması yönünde talimat verilmesi için bozulması gerekmiştir.
 
 SONUÇ :Şikayetci vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/14040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69154300)
 
 Somut olayda İcra Müdürlüğünce 15.3.2006 tarihinde alacaklının haciz talebi kabul edilerek haciz kararı verilmiş olup, anılan karara karşı borçlu ancak yukarıda belirtilen yasa hükmü uyarınca icra mahkemesine şikayette bulunabilir. İcra müdürü kendi kararından re’sen dönemeyeceğinden 20.03.2006 tarihinde haciz kararının kaldırılmasına karar verilmesi doğru değildir. Mahkemece şikayetin kabulüne karar verilmesi gerekirken reddi isabetsizdir.
 
@@ -145,6 +173,8 @@ Dava, şikayet talebine ilişkindir.
 İİK ' nın 85. Maddesine göre borçlunun kendi yedinde veya üçüncü şahısta olan taşınır mallariyle taşınmazlarından ve alacak ve haklarından alacaklının ana, faiz ve masraflar da dahil olmak üzere bütün alacaklarına yetecek miktarı haczolunur. Yine İİK ' nın 261/3 maddesine göre İhtiyati haczin infazı ile ilgili şikayetler infazı yapan icra dairesinin bağlı olduğu icra mahkemesine yapılır.
 
 ## Ankara BAM 21. HD 2025/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182142100)
 
 Davalı şirket tarafından dosyaya cevap dilekçesi sunulmamıştır.
 
@@ -191,6 +221,8 @@ Mahkemece 07/08/2023 tarihli karar ile; borçluların taşınır ve taşınmaz m
 Bu halde, alacak miktarını aşar nitelikteki ihtiyati haciz işleminin varlığına yönelik itiraz ihtiyati haciz kararının icrasında uygulanan İİK'nın 85. maddesinin uygulanmasına yönelik olup, bu yöndeki talebi değerlendirme yetkisi yukarıda belirtilen İİK'nın 261/2 ve 3 maddelerine göre icra mahkemesine aittir. Dolayısıyla itiraz edenin bu yöndeki istinaf sebebi de yerinde görülmemiştir.
 
 ## Ankara BAM 26. HD 2022/2258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832557500)
 
 Davacı vekili dava dilekçesinde; Davalı ...’a ait, davalı sigorta şirketine sigortalı, diğer davalı ... yönetimindeki... plakalı aracın, 21.03.2014 tarihinde yaya halindeki davacıya çarpması sonucu davacının ağır şekilde yaralandığını, bu nedenle HMK 107.
 

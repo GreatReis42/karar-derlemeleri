@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2022/1050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827685200)
+
 Davalı vekili; davanın yetkisizlik nedeniyle usulden reddi gerektiğini, esas yönünden ise dava dilekçesinde iddia edilen hususların yasal dayanaktan yoksun olup, somut bir delile dayanmadığını, davacının iddiasını ispat etmekle yükümlü olduğunu, ticari defter ve kayıtlar incelendiğinde müvekkilinin davacı şirkete borçlu olmadığı aksine alacaklı olduğunun anlaşılacağını, 17/10/2015 tarihli faturanın 10/10/2015 tarihli taraflar arasında düzenlenen tutanağa göre hazırlandığını, tutanakta malın 2 parti halinde 08/10/2015'te ve 10/10/2015'te indirildiğinin belirtildiğini, davacının aksi yöndeki iddiasının kabulünün mümkün olmadığını, kabul anlamına gelmemek kaydıyla kur farkından dolayı bir alacağının olduğunun iddia edilebilmesi için en azından ödemelerin zamanında ve eksiksiz olarak yapılmış olması gerektiğini, kur farkı ve yemek bedeline ilişkin faturanın iade edildiğini, taraflar arasında 2015 yılı sonu itibariyle gerekli mutabakatların yapıldığını ve müvekkilinin alacak talebinde bulunması üzerine müvekkili şirket aleyhine sebepsiz olarak faturaların düzenlendiğini ve bu faturaların süresi içinde iade edildiğini savunarak, davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece; tüm dosya kapsamı, dava, cevap, taraflar arasındaki sözleşmeler, noter yazışmaları, Toki'den celp edilen bilgi ve belgeler ile bilirkişi heyetinden alınan rapor ve ek rapor birlikte değerlendirildiğinde; taraflar arasında yapıldığı konusunda uyuşmazlık bulunmayan sözleşme kapsamında davanın edimini yerine getirdiği, ancak bu kapsamda gerek %5'lik fire farkı, gerek kur farkı ve gerekse yemek bedelleri nedeniyle davacı işverenin davalı taşerona toplamda 285.065,04 TL fazla ödeme yaptığı, davacının dava açmadan önce Ankara 54.
@@ -32,6 +34,8 @@ Taraflar arasındaki 03/08/2015 tarihli taşeron sözleşmesinde; Sözleşme Kon
 Bitim fiyatlarına dahil olan kalemler, pvc zemin kaplama, malzeme ve %5 fire ...çıkan fire tutanak haline getirilip sarf malz birim fiyati üzerinden KDV oranı eklenerek malz şantiyeye indiği günün kuru baz alımarak hesaplanıp, işverene fatura edilecektir... fire zayiatı olarak uygulaması yapılacak olan bölümler; kadın doğum, çocuk servisi, ameliyathaneler, yoğun bakım ve polikliniklerdir...” hükmü, yine 8. maddesinde; “Malzemenin şantiyeye indiği günkü TCMB satış kuru geçerlidir." hükmünün bulunduğu anlaşılmıştır. Bir fatura alan kişi aldığı tarihten itibaren sekiz gün içinde, faturanın içeriği hakkında bir itirazda bulunmamışsa bu içeriği kabul etmiş sayılır (TTK 21/2). Süresi içinde itiraz edilmeyerek kesinleşen ve ticari defterlere de işlenen faturadaki alacakla illgili olarak sonradan iade faturası düzenlenmesi, borçtan kurtulmayı sağlayan ve alacağı tartışmalı hale getiren geçerli bir araç değildir. İtiraz süresi geçtikten sonra, iade faturası kesilmesi alacağın varlığını ortadan kaldıran bir sonuç doğurmayacaktır.
 
 ## Samsun BAM 3. HD 2022/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786561500)
 
 Davalı vekilinin süresinden sonra sunduğu beyan dilekçesinde özetle;
 Alacağı kabul etmemekle birlikte zamanaşımı itirazında bulunduklarını ve faturanın tebliğinin borçluyu temerrüte düşürmeye yeterli olmadığını, ihtar çekilerek borçlunun temerrüte düşürülmesi gerekmekteyken alacaklı tarafından borçlunun temerrüte düşürülmediğini, bu yönüyle davaya, faize ve ferilerine itiraz ettiklerini, davacı tarafından bildirilen faturaların davalı şirketin kayıtlarında mevcutsa da fatura içeriğinde yapıldığı belirtilen hizmetlerin ifa edilmemiş olması veya davalı şirkete mal teslimi yapılmadığından davalı şirketin borçlu olmasının söz konusu olmadığını, davalı şirketin .... iştiraki olduğunu, her ne kadar özel hukuk hükümlerine tabii olsa da kamuya ait olduğunu, davalı şirketi yönetiminin değişmesinden sonra yapılan incelemede fahiş bedelle sözleşme yapıldığı ve buna rağmen sözleşme gereği yapılması gereken hizmetlerin yapılmadığından sözleşmenin haklı sebeple fesih edildiğini, davacının haksız ve yersiz olan davanın reddinin gerektiğini beyanla davacının itirazın iptali talebinin ve icra inkar tazminatı talebinin reddini, davacının icra takibinin konusu olan meblağın %20'sindan aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini talep ettiği
@@ -64,6 +68,8 @@ Konkordatoda iyileştirme ve ihya projesinin oylanacağı, bu nedenle rasyoları
 
 ## İstanbul BAM 12. HD 2021/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683158600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; ...'ya aynı gün hem haciz ihbarnamesi hem de temlik sözleşmesinin tebliğ edildiği, ancak ... firmasının açtığı icra takibinde gönderilen birinci haciz ihbarnamesi 07.09.2016 tarihli ihtiyati haciz kararına dayanmakta olup, söz konusu ihtiyati haciz kararı ile tevdi mahalline bırakılan alacak üzerine haciz konulması nedeniyle devrinin mümkün olmadığı, dolayısıyla 08.09.2016 tarihinde yapılan temlik sözleşmesi ile söz konusu alacağın davacıya temlik edilmesinin mümkün olmadığı, paranın tevdi mahalline bırakılması ile davalı ...'ın taraf sıfatı ortadan kalktığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -75,6 +81,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 16. HD 2021/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667879900)
+
 MAHKEME KARARI; İstanbul 10.Asliye Ticaret Mahkemesi, 09.05.2018 gün ve 2016/252 E., 2018/616 K.sayılı kararıyla; "Adli Tıp Kurumu Fizik İhtisas Dairesinden alınan 21/06/2016 tarihli 4074 sayılı ATK raporunda gerekse bu rapora yapılan itiraz sonucu ATK Genişletilmiş Uzmanlar Kurulundan aldırılan 24/01/2018 tarih 424/375 sayılı ATK raporları dikkate alındığında davaya konu senet altındaki imzanın davacı ... eli ürünü olduğunun tespit edildiği...davacının ele geçirilen imzasının üzerine senet oluşturulduğu iddiaları ve bu iddiaların yargısal süreç içerisinde sürekli değişkenlik göstermesi de dikkate alındığında davacının bu iddialarının borçtan kurtulmaya matuf olduğu ,davaya konu senet altındaki imzanın bilimsel ve teknik olarak davacı eli ürünü olduğunun tespit edildiği" gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -82,6 +90,8 @@ MAHKEME KARARI; İstanbul 10.Asliye Ticaret Mahkemesi, 09.05.2018 gün ve 2016/2
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalılar vekillerinin istinaf başvurularının 6100 sayılı HMK 353/1-b-1 maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 19. HD 2021/1069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656590500)
 
 İSTANBUL 13. ASLİYE TİCARET MAHKEMESİnin 15/01/2021 tarihli, 2018/22 Esas 2021/64 Karar sayılı dosyasında verilen karar istinaf incelemesi için dairemize tevzi edilmekle dairemiz yukarıda belirtilen esas sırasına kaydı yapıldı.Dava ticari dava mahiyetindeki itirazın iptali davasıdır. Dairemizin görevi "6098 sayılı TBK 2. kısmında yer alan ve diğer dairelerin görevine girmeyen sözleşmeler ile özel kanunlara göre yapılıp diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar sonucu verilen hüküm ve kararlar " dır. İstanbul Bölge Adliye Mahkemesi 16 ve 44 Hukuk Dairesisinin görevi ise "Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; a) İİK'nın 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar, b) İİK'nın 69. maddesinden kaynaklanan borçtan kurtulma davaları sonunda verilen hüküm ve kararlar, c) İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlar"dır.
 Dolayısıyla istinaf konusu yapılan ilk derece mahkemesi kararının incelenmesinde Dairemiz görevli değildir.Açıklanan nedenlerle, Dairemizin iş bölümü yönünden görevsizliğine, dosyanın görevli ve iş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 16 ve 44 Hukuk Dairesi'ne gönderilmesine karar verilmesi gerekmiştir.
@@ -106,14 +116,20 @@ Davacı ... vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 610
 
 ## İstanbul BAM 8. HD 2021/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640262900)
+
 GEREĞİ DÜŞÜNÜLDÜ:İş bölümü sorunu, öncelikle irdelenmelidir. ( HMK m.352). Taraflar arasındaki davanın ilk derece mahkemesi tarafından yapılan yargılaması sonunda verilen karara karşı istinaf başvurusunda bulunulmuştur. İş bölümü öncelikle incelenmelidir. (HMKm. 352) Dava, icra takibine dayanak ... A.Ş. Samsun Organize Sanayi Bölgesi Şubesi'ne ait ... seri nolu 63.500,00-TL tutarlı, 20.01.2016 keşide tarihli çekteki kaşe ve imzanın sahte olduğu iddiasıyla bu çekten dolayı borçlu olmadığının tespiti isteğine ilişkindir.
 Bu haliyle uyuşmazlığın İİK 72. maddesine dayalı; menfi tespit davası nitelinde bulunduğu anlaşıldığından, istinaf incelemesi görevi dairemizde olmayıp, dosyanın geliş tarihinde geçerli bulunan İ.BAM İş Bölümü Kararının 16, 44 HD.' ne ait (2-Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; a) İİK'nın 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar, b) İİK'nın 69. maddesinden kaynaklanan borçtan kurtulma davaları sonunda verilen hüküm ve kararlar, c) İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlar,) uyarınca 16, 44 HD.' nin görevli bulunduğu anlaşıldığından, istinaf incelemesi için dosyanın aidiyet kararı verilerek anılan dairelere gönderilmesine karar verilmesi gerektiği, Açıklanan nedenlerle, dosyanın görevli daireye gönderilmesine karar verilmiştir.
 
 ## Ankara BAM 23. HD 2021/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660067600)
+
 5235 sayılı Yasa m. 35/2 uyarınca, Ankara Bölge Adliye Mahkemesi hukuk ve ceza daireleri aralarındaki işbölümü, Hakimler ve Savcılar Kurulu 1. Dairesinin 25/06/2020 tarihli ve 564 sayılı kararı ile belirlenmiştir. İşbölümü kararının 22. Hukuk Dairesi'ne ilişkin bölümünün (2) numaralı bendinde "Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; 2.1) İİK'nun 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar, 2.2) İİK'nun 69. maddesinden kaynaklanan borçtan kurtulma davaları sonunda verilen hüküm ve kararlar, 2.3) İİK'nun 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlar,"ın istinaf incelemesinin işbu Daire tarafından yapılacağı belirtildiğinden HMK m. 352/1,a uyarınca, dosyanın 22. Hukuk Dairesi'ne gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2021/60 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626145600)
 
 İLK DERECE MAHKEME KARARI:Mahkemece, tarafların karşılıklı iddia ve savunmaları, alınan ve benimsenen bilirkişi kurulu raporu, tüm delillere göre, bilirkişi kurulu raporunda ayrıntılı olarak dayanaklarıyla açıklandığı üzere, davalı şirketin ekonomik açıdan zor durumda olması nedeniyle fesih ve tasfiyesine karar verildiği, davalı şirket ve tasfiye memuruna gönderilen tebligatların adresin bilinmesine rağmen tebliğ edilemediği, bir başka anlatımla davalı şirketin borç ve taahhütlerinden kurtulma amacıyla sürekli adres değiştirdiği, hileli davranışlarda bulunduğu, diğer yandan muaccel ve çekişmesiz borçlarında ödeme güçlüğü çektiği gibi bu durumun süreklilik arzettiği, bu nedenle İİK ‘nın 177/2. maddesinde sayıldığı üzere borçlunun ödemelerini tatil ettiği, borçtan kurtulmaya çalışan davalı şirketin alacaklılarının durumunun daha da kötüleşebileceği, alacaklıların daha da risk altında bulunduğu gerekçesiyle davanın kabulü ile davalı şirketin iflasına karar verilmiştir.
 
@@ -132,6 +148,8 @@ Esas sayılı dosyasıyla takip başlatıldığı, takibe borçtan kurtulmak mak
 
 ## İstanbul BAM 12. HD 2020/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599337100)
+
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; tarafların düzenlenmiş olduğu ibraname nedeniyle davacının taraflar arasındaki icra takibi ve ticari ilişki kapsamında fazla ödemesi ve istirdadını gerektirecek alacağı bulunmadığı tespit edildiği gerekçesiyle davacının davasının reddine karar verilmiştir.
 
 …
@@ -145,6 +163,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Trabzon BAM 4. HD 2020/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703315400)
+
 Davacılar vekili Trabzon Asliye Ticaret Mahkemesinin 2019/438 Esas sayılı dava dosyasına sunduğu dava dilekçesinde özetle; müvekkillerinden .....A.Ş.'nin 2016 yılından beri kamu kurumlarına ve özellikle üniversite hastaneleri ile Sağlık Bakanlığına bağlı hastanelere ihale karşılığında ilaç ve medikal malzeme teslim ettiğini, ne var ki teslim edilen malzeme bedellerinin vadelerinde ödenmemesi üzerine nakit akışını sağlamak adına öncelikle şirketin öz sermayesine başvurulduğunu, bir müddet sonra bunun yeterli olmaması nedeniyle bankalardan kredi kullanıldığını, kredilere binaen şirket ortaklarının çocuklarının kardeş ve akrabaların şahsi kefaletine ve ipotek tesisi yoluna gidildiğini, bu doğrultuda davacı ... ve ....'un kefaletine ve bunlar adına kayıtlı taşınmazlar üzerine ipotek tesisine başvurulduğunu, ancak 2017 yılından beri yapılamayan ödemeler nedeniyle kredi borçlarının çevrilemez hale geldiğini, bu suretle finansal yapısı bozulan şirketin borca batık hale gelindiğini, ne var ki müvekkil şirket tarafından dava dilekçesi ekinde sunulan proje kapsamında borç anaparasının %80'inin 12. ay ödemesiz 120 aylık vadeyle ödenmesinin mümkün olduğunu ileri sürerek İİK’nun 287. maddesi
 uyarınca geçici mühlet kararı verilmesini, ardından kesin mühlet kararı verilmesini ve son olarak da konkordatonun tasdikine karar verilmesini talep ve dava etmiş, mahkemece yapılan yargılama sırasında davacılar ......... hakkında açılan dava tefrik edilerek mahkemenin 2019/461 sayılı esasına kaydolunarak yargılamaya bu esas üzerinden devam olunmuştur.
 
@@ -153,6 +173,8 @@ uyarınca geçici mühlet kararı verilmesini, ardından kesin mühlet kararı v
 Ancak anılan kanun hükümleri uyarınca konkordato talebinde bulunan her bir borçlunun borçlarını hangi oranda veya vadede ödeyeceğini, bu kapsamda alacaklıların alacaklarından hangi oranda vazgeçmiş olacaklarını, ödemelerin yapılması için borçlunun mevcut mallarını satıp satmayacağını, borçlunun faaliyetine devam edebilmesi ve alacaklılara ödemelerini yapabilmesi için gerekli malî kaynağın sermaye artırımı veya kredi temini yoluyla yahut başka bir yöntem kullanılarak sağlanacağını gösterir nitelikte ve İİK'nun 286. maddesine uygun bir konkordato ön projesi sunması gerekir. Bu husus mutlak bir koşul niteliğinde olup, bir başkasına ait projeye atıfla ya da bir başkasına ait projenin başarıya ulaşmasına ilişkilendirilmiş şekilde borçtan kurtulma ihtimalinin ileri sürülmesi, kabul edilebilir bir proje niteliğinde sayılamaz. Bu durumda asıl borçlu şirket yönünden hazırlanan konkordato ön projesinin davacı gerçek kişiler yönünden uygulanma kabiliyeti bulunmadığı gibi, davacı gerçek kişilerin, aleyhine yapılacak icra takiplerinden kurtulmak amacıyla konkordato talep ettiği sonucuna varılmıştır. (Yargıtay 23. HD'nin 2020/689-2549 Esas-Karar sayılı ilamı da bu yöndedir.)
 
 ## İstanbul BAM 14. HD 2020/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581522700)
 
 İNCELEME VE GEREKÇE Dava, davacıların ortak olduğu şirketin davalıların yönetici oldukları dönemde haksız eylemleri neticesi zarara uğratılması sebebiyle tazminat istemine dayalı olarak açılmıştır. Yani, TTK'nın 553-561. maddeleri arasında düzenlenen yönetim kurulu üyelerinin ve yöneticilerinin sorumluluğu kapsamında açılan tazminat davasıdır. İstinaf incelemesi HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. TTK'nın 553. maddesine göre, yönetim kurulu üyeleri ve yöneticilerin kanun ve esas sözleşmeden doğan yükümlülüklerine aykırı olarak kusurlu fiil ve işlemleri sonucunda şirketin doğrudan uğradığı zarar sebebiyle şirkete, pay sahiplerine ve alacaklılara karşı zarardan sorumludurlar. Dava dilekçesindeki anlatımdan davalı banka yöneticilerinin bir dönem şirket yönetim kurulunda bulunduğunun iddia edildiği anlaşılmakla davacıların bankaya karşı açmış oldukları davada aktif dava ehliyetini haiz olup olmadıklarının ilk derece mahkemesince denetlenmediği görülmektedir. Zira davalı banka cevap dilekçesinde husumet itirazında bulunmuştur.
 Her ne kadar ilk derece mahkemesince, davalıların ibra edildikleri gerekçesiyle sorumlu olmadıklarına karar verilmiş ise de davalılar hakkında verilen ibra kararının ilgili zarar kaleminin tüm açıklığı ile genel kurulda tartışılması halinde gerçek anlamda borçtan kurtulma olarak değerlendirilebileceği, oysa ki gerekçeli kararda davalılar hakkındaki ibra kararının verildiği genel kurul tutanaklarının içeriğine ilişkin herhangi bir değerlendirme bulunmadığı sadece sözkonusu genel kurul kararlarına tarih belirtilerek atıfta bulunulduğu anlaşılmakla bahsi geçen ibra kararları içerik itibariyle denetlenerek dava dilekçesinde ileri sürülen zarar kalemlerinin de genel kurulda ne şekilde tartışıldığı ilk derece mahkemesince tespit edilmemiştir.

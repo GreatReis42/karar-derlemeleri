@@ -39,6 +39,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 15. HD 2026/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208326400)
+
 Davalı vekili, davacının sözleşme kapsamında meydana getirdiğini ileri sürdüğü eseri ayıplı ayıplı meydana getirdiğini ve üstelik taahhüt etiği sürelere de uymadığını, davacının üstlendiği edimlerini sözleşmenin özel şartlar saşlıklı 14.2. Maddesi uyarınca 10/12/2012 tarihinde bitirmeyi taahhüt ettiğini, ancak bu tarihte edimlerini yerine getirmediğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -57,6 +59,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 43. HD 2026/405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202638800)
+
 …
 
 :Dava, deniz taşıması sırasında oluşan hasar bedelini sigortalısına ödeyen sigorta şirketinin, ödediği bu bedeli taşıyan taraftan rücuen tahsili istemiyle başlatılan icra takibine vaki itirazın iptali, davasıdır.İstinafa gelen uyuşmazlık temelde, davalı ... A.Ş.nın taşıyan sıfatı bulunup bulunmadığı, davanın hak düşürücü süre içerisinde açılıp açılmadığı, hasar ihbarının süresinde yapılıp yapılmadığı, ambalaj ve istif hatası bulunup bulunmadığı, ıslanma hasarının taşıma sırasında meydana gelip gelmediği noktasındadır.Dava konusu taşımaya ilişkin ... numaralı "...", 11/02/2019 tarihinde, davacının sigortalısı ... A.Ş.'nin ... firmasına ihraç ettiği ürünlerin ...limanından ... limanına taşınmasına ilişkin olarak, taşıyıcı sıfatıyla ... tarafından kapıdan kapıya teslim şeklinde düzenlenmiştir.Aynı taşımaya ilişkin ... numaralı konşimento ise, 11/02/2019 tarihinde, yükleyicisi ... A.Ş., yük alıcısı ... olarak, taşıyan sıfatı ile ... firması acentesi ... A.Ş. tarafından düzenlenmiştir.Taşımaya ilişkin gümrük beyannamesinde ödeme şekli mal mukabili, teslim şekli ise ... olarak gösterilmiştir.Davalı... A.Ş.
@@ -66,6 +70,8 @@ Tarafından 21/03/2019 tarihinde ABD'deki kara taşımasına ilişkin faturayı 
 Bu nedenle ilkin davanın hukuki nitelendirmesinin yapılması gerekmektedir. Gerçekten de dava dilekçesi alacak davası olarak düzenlenmiş bulunmaktadır. Buna karşın tevzi formunda dava türü olarak itirazın iptali davası seçilmiştir. Bu çelişkinin giderilmesi için ilk derece mahkemesince 15/02/2022 tarihli celsede verilen süre uyarınca davacı vekili sunduğu 22/03/2022 tarihli dilekçesinde davanın itirazın iptali davası olduğu ve dava dilekçesi sonuç kısmında sehven alacak talep edildiği beyan edilmiştir. Bu beyandan sonra mahkemece davanın türüne ilişkin bir karar verilmemiş olmakla birlikte Dairemizce kaldırılan 26/04/2022 tarihli önceki gerekçeli kararında davayı itirazın iptali davası olarak nitelendirmiş ve karar başlığında dava türü olarak itirazın iptali gösterilmiştir. Bu doğrultuda Dairemizin kaldırma kararında da dava itirazın iptali olarak nitelendirilmiştir. Kaldırma kararından sonra düzenlenen tensip zaptında ve incelemeye konu gerekçeli karar başlığında davanın türü itirazın iptali olarak gösterilmiştir.
 
 ## Ankara BAM 23. HD 2026/316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194588800)
 
 Davacı vekili özetle: Müvekkili ile davalı arasında 20.06.2013 tarihli sözleşmeye istinaden müvekkiline ait ... plakalı ... marka iş makinesinin davalıya kiralandığını, aracın kiralama bedelinin bir kısmının ödemediğini, ödenmeyen alacaklarının tahsili için Ankara 5. İcra Müdürlüğü'nün 2014/14726 sayılı dosyası ile icra takibi yapıldığını, davalının borca itirazı üzerine takibin durduğunu, takipten sonra 1.790 TL ödeme yapıldığını iddia ederek bakiye 7.370 TL alacak bakımından itirazın iptaline, takibin devamına, haksız itiraz nedeni ile %20'den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -80,6 +86,8 @@ Netice olarak davacının takip talebindeki taleple bağlı olduğu, alacağın 
 1-) Davacı vekilinin istinaf başvurusunun HMK m. 353/1.b.1 gereğince esastan reddine …
 
 ## Ankara BAM 31. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201061000)
 
 Davacı vekili; tarafların aralarında akdetmiş oldukları 28.07.2023 tarihli Kültürpark Fuar Alanı Giriş Kapıları Demir Kalıp Beton İşleri Yapılmasına daire sözleşmeye istinaden ticari faaliyetlerini yürüttükleri, davalı yanca, aralarındaki anlaşmaya istinaden ödemeler yapılmayınca, müvekkilinin cari hesabında oluşan açığa istinaden tarafımızca Ankara Batı İcra Müdürlüğü 2024/4645 Esas sayılı dosyasından icra takibi başlatıldığını, davalı yanca haksız ve kötü niyetli olarak, salt zaman kazanmak ve müvekkilin alacağına kavuşmasına engel olmak gayesiyle 05.02.2024 tarihinde borca itiraz edilerek takibin durdurulduğunu ileri sürerek, davalı-borçlu şirketin icra takibine karşı yaptığı itirazının iptali ile takibin devamına, borçlu aleyhine %20’den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -121,6 +129,8 @@ HMK 353/1.a.6. maddesi gereğince, Ankara 9. Asliye Ticaret Mahkemesi'nin 09/04/
 
 ## İstanbul BAM 15. HD 2026/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197687600)
+
 Davacı vekili ıslah dilekçesinde, alacak taleplerini 166.524.57 TL asıl alacak ve 83.974,42 TL KDV alacağı yönünden olmak üzere 200.498,99 TL daha artırarak toplamda davalıdan KDV dahil 550.498,99 TL alacağın tahsiline, alacağın 350.000,00 TL'sine 06.11.2012 tarihinden itibaren ticari faiz, kalan kısmına ise ıslah tarihinden itibaren ticari faiz işletilmesine karar verilmesini istemiştir.
 
 …
@@ -140,6 +150,8 @@ Davalı ........
 Açıklanan ilkeler ışığında somut olay incelenecek olursa; davaya konu trafik kazası sonucunda davacı yaralanmıştır. Yaralanmayla sonuçlanan sözkonusu trafik kazası da bu anlamda cezayı gerektiren bir fiil niteliğindedir. Buna göre eylem için(TCK 89/1) kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen ceza zamanaşımı süresinin 8 yıl olduğu gözetiltiğinde, dava tarihi ve kaza tarihine göre davanın belirsiz alacak davası olması nedeniyle hem dava hem de ıslah edilen miktarlar için uygulanacak zamanaşımı kesim tarihi olan dava tarihine göre zamanaşımı süresinin dolmadığı anlaşılmaktadır. Bu sebeple buna yönelik itiraz yerinde değildir.
 
 ## İstanbul BAM 13. HD 2026/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196319000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece; davanın davalı ... yönünden 2004 sayılı İcra İflas Kanunu' nun 67. maddesine dayalı itirazın iptali, davalı ... yönünden ıslahla birlikte alacak isteminden ibaret olduğu, davacı şirket tarafından davalılar aleyhine 59.820,23 TL asıl alacak ile 21.204,89 TL faizsiz esas alacak olmak üzere 81.025,12 TL toplam alacağın takip tarihinden itibaren işleyecek faizi ile tahsilinin talep edildiği, dava konusu miktarın 81.025,12 TL olduğu, takibe konu davalı ... adına kayıtlı taşınmaz üzerindeki ipotek Vezirköprü 2.
 
@@ -162,6 +174,8 @@ Davalı vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığ�
 Davada eser sözleşmesinden kaynaklanan birden fazla talebin tahsili istenmiş olup aynı davada hem itirazın iptali hem de itiraza uğrayan takipte yer almayan bir talebin alacak davası ile istenmesinde hukuka aykırı bir yön bulunmadığından davalı vekilinin bu yöndeki istinaf istemine itibar edilmemiştir. Ayrıca dava konusu uyuşmazlık Konya .... İcra Müdürlüğü'nün ... Esas sırasında kayıtlı icra takibine davalı şirketin vaki itirazının iptali olduğu açık olup hükümde gösterilen icra dairesi ve takip numarasının açık maddi hata olduğu ve mahallinde düzeltilebileceği kabul edilmiştir.
 
 ## Sakarya BAM 7. HD 2025/2231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190582900)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı taraflar ile arasında yapılan 07.10.2019 tarihli "PROTOKOL-SÖZLEŞME"ye göre Mal Müdürlüğüne yatırılan 36.060.00 TL'nin davalı tarafların hesaplarına Mal Müdürlüğü tarafından geri ödenmiş olduğu halde, davalı tarafların taleplerine karşılık parayı ödemediklerini, taraflar arasında yapılmış olan 07.10.2019 tarihli protokol- sözleşme incelendiği takdirde ve yapılacak yargılaması sonucu haklı olduklarının ortaya çıkacağını belirterek 36.060.00-TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini dava ve talep etmiştir.
 
@@ -212,6 +226,8 @@ Dava, .... ili ... İlçesi ... Mahallesi .... Ada ... Parsel'de eksik yapıldı
 1-...Asliye Ticaret Mahkemesi'nin .... Esas sayılı dosyasında verilen 01/09/2025 tarihli ara karara karşı davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194295100)
 
 Davacı asil dava dilekçesinde özetle; davalı borçlu ile davacının ortak olduklarını, dava dışı ... Sağlık Ürünleri San. İç ve Dış Tic.
 

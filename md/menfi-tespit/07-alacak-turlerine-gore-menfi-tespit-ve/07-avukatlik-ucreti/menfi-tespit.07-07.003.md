@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/2029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963541100)
+
 Davalı vekili; davacının davalıya verdiği vekaletnamede tevkil yetkisini de verdiğini, Avukatlık Kanunu'nun 171 ... maddesinin ikinci fıkrasına göre başka bir avukata yetki vererek davayı takip ettirebileceklerini, sözleşmede tevkil yetkisini kullanmamak gibi aksine açık bir hükmün bulunmadığını, dosyanın Yargıtay'da bir başka dosyayı beklediğini, hakim değişikliği nedeniyle geçici hakim tarafından bakıldığını, sonuçta yargılamanın uzamasına neden olunmadığı, Kahramanmaraş 2. Asliye Hukuk Mahkemesi dosyasının yasal süre içinde davalı tarafından temyiz edildiğini ve 09.06.2015 tarihinde Yargıtay 8.
 
 …
@@ -35,6 +37,8 @@ karşısında azlin haklı olup olmadığı tartışılmak ve taraflarca imzalan
 Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957783300)
 
 Davacı karşı davalı vekili dava dilekçesinde özetle; davacının avukat olduğunu, davalının işlerini yapmak konusunda anlaşmaya vardıklarını, verilen vekaletname ile davalı adına davaları ve dosyaları takip ettiğini ancak 20.07.2017 tarihinde davacının muvafakati olmadan ... 10. Tüketici Mahkemesi dosyasına başka avukatlara verilmiş vekaletnamenin harçlandırılarak sunulduğunu, Avukatlık Kanunu'nun 172 nci maddesi uyarınca başka bir avukatın daha görevlendirilmesi hususunun haklı istifa nedeni olduğunu, davacının haklı olarak istifa ettiğini, davalıya ...
 
@@ -52,11 +56,13 @@ Davacı-karşı davalı vekilinin temyiz itirazının kabulü ile İlk Derece Ma
 
 ## Yargıtay 3. HD 2023/1776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966875300)
+
 2\.
 
 …
 
-Davacı vekili; davacı müvekkilinin, eşi Abdurrahman Taşçıoğlu'na karşı boşanma ve katılım payı davası açması için davalı avukatlara vekalet vererek dava masrafları olarak 50.000 TL ödeme yaptığını, ancak davalar açıldıktan sonra 2018 yılının Mart ayında müvekkilinin eşi ile barıştığını ve davalardan vazgeçtiğini avukatına şifaen bildirdiğini, davalılardan ... tarafından gönderilen 27.11.2018 tarihli ihtarnameyle davaların halen devam etmekte olduğunu öğrendiğini, imzaladığı sözleşmenin içeriğinin anlatılmadığını, davanın henüz başında tarafların barıştığını, katkı payı davası ile ilgili olarak da taşınmazların TMK'nın 01.01.2002 tarihinden önce davacının eşi tarafından satın alınmış olması nedeniyle edinilmiş mallara katılım alacağı doğmayacağından, bu davanın da kazanılma şansı olmadığını, hatta bu tür davalarda reddedilen kısım ile ilgili karşı tarafa vekalet ücreti doğacağından zarara uğrama olasılığı da olduğunu, buna rağmen davalılar tarafından dava açıldığını ileri sürerek, 15.02.2018 tarihli vekalet ücret sözleşmesinin iptaline karar verilmesini talep etmiştir.
+Davacı vekili; davacı müvekkilinin, eşi ...'na karşı boşanma ve katılım payı davası açması için davalı avukatlara vekalet vererek dava masrafları olarak 50.000 TL ödeme yaptığını, ancak davalar açıldıktan sonra 2018 yılının Mart ayında müvekkilinin eşi ile barıştığını ve davalardan vazgeçtiğini avukatına şifaen bildirdiğini, davalılardan ... tarafından gönderilen 27.11.2018 tarihli ihtarnameyle davaların halen devam etmekte olduğunu öğrendiğini, imzaladığı sözleşmenin içeriğinin anlatılmadığını, davanın henüz başında tarafların barıştığını, katkı payı davası ile ilgili olarak da taşınmazların TMK'nın 01.01.2002 tarihinden önce davacının eşi tarafından satın alınmış olması nedeniyle edinilmiş mallara katılım alacağı doğmayacağından, bu davanın da kazanılma şansı olmadığını, hatta bu tür davalarda reddedilen kısım ile ilgili karşı tarafa vekalet ücreti doğacağından zarara uğrama olasılığı da olduğunu, buna rağmen davalılar tarafından dava açıldığını ileri sürerek, 15.02.2018 tarihli vekalet ücret sözleşmesinin iptaline karar verilmesini talep etmiştir.
 
 …
 
@@ -68,6 +74,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2022/13868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839622100)
+
 Hükmüne uyulan bozma ilâmında özetle; vekille takip edilen davalarda kanun gereğince takdir olunacak vekâlet ücretinin yargılama giderlerinden sayılacağı, kanunda yazılı hâller dışında, yargılama giderlerinin aleyhine hüküm verilen taraftan alınmasına karar verileceğinin düzenlendiğine ve yargılama giderinden olan avukatlık ücretinin ilgili olduğu davanın konusunu teşkil eder nitelikte fer’i bir alacak olup ilgili davanın sonunda diğer yargılama giderleri ile birlikte hüküm altına alınması gerektiğine; somut davada, davacının daha önceden açmış olduğu menfi tespit davası nedeniyle vekiline ödediğini belirttiği vekalet ücretinin eldeki davada maddi tazminat kapsamında değerlendirilmesinin usul ve yasaya uygun düşmediğine değinilmiştir.
 
 …
@@ -75,6 +83,8 @@ Hükmüne uyulan bozma ilâmında özetle; vekille takip edilen davalarda kanun 
 (1) nolu bentte açıklanan nedenle, davalı vekilinin diğer temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenle davalı vekilinin temyiz itirazlarının kabulü ile İstanbul 14. Asliye Hukuk Mahkemesinin 15/02/2021 gün, 2020/445 esas ve 2021/59 karar sayılı ilamının kanıtlar ve gerekçe kısmının son paragrafında yazılı “... Yargıtay ilamı ve emsal Yargıtay kararları da nazara alındığında, avukatlık ücreti yargılama gideri olup, maddi tazminat kısmında ve maddi tazminat niteliğinde olmadığı, yargılamaya ilişkin aşamada bir yargılama gideri olduğu göz önüne alınarak, 8.000,00 TL tutarındaki sözleşmeden doğan vekalet ücreti alacağının yargılama gideri içerisinde yer almasına karar verilerek...” ifadesinin gerekçeden çıkartılmasına; yine aynı kararın hüküm kısmının 4 numaralı bendinde yer alan “... ve sözleşmeden kaynaklı vekalet ücreti 8.000,00 TL olmak üzere toplam 8.988,45 TL'nin...” şeklindeki söz ve yazı dizisi çıkartılarak yerine “...olmak üzere toplam 989,45TL” söz ve yazı dizisinin eklenmesine, kararın davalı yararına bu şekliyle DÜZELTİLEREK ONANMASINA peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 07/11/2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2022/13684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851101000)
 
 Davacı vekili, müvekkili aleyhine haciz ihbarnamesi gönderildiğini, müvekkilinin dava dışı ve vergi borçlusu olduğu bildirilen ...’ya borcunun olmadığını belirterek, bu nedenle gönderilen haciz ihbarnamesi sebebiyle borçlu olmadığının tespitine ve ödenen vergi borcunun iadesine karar verilmesini talep etmiştir.
 
@@ -90,6 +100,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 11. HD 2022/8667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872449700)
+
 Davacılar vekili, müvekkilleri murisinin zihinsel ve psikolojik sorunları olduğunu, davalıların baskı ve etkileri ile bir takım bankacılık işlemleri ile murusin banka hesaplarının boşaltıldığını, davacıların, babalarının vefatından sonra bonoya dayalı bir takipten haberdar olup, sözkonusu senetteki imzanın babalarına ait olmadığından bahisle takibe itiraz ettiklerini, yargılamanın devam ettiğini ileri sürerek, davacıların Kartal 1. İcra Müdürlüğü’nün 2012/3264 sayılı dosyasından dolayı borçlu olmadıklarının tespitine, inkar tazminatına ve davalıların, murisin banka hesaplarından elde etmiş oldukları paraların şimdilik 2.000,00 TL’sinin el konulduğu tarihten itibaren yasal faizi ile müvekkillerine verilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalılar cevap vermemiştir.
@@ -104,6 +116,8 @@ Dava, menfi tespit ve alacak istemine ilişkin olup, mahkemece, dosyanın başvu
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacıların sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile mahkeme kararının hüküm kısmının 5. bendinde yer alan “...9.600,00 TL nisbi..” ibaresi çıkarılarak yerine, “... 1.500,00 TL maktu..” ibaresi eklenerek kararın bu şekliyle davacılar yararına DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2022/7432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858501000)
 
 Davacılar vekili; taraflar arasında ticari ilişki bulunduğunu, davalıya ileri tarihli siparişler için beş adet avans çeki verildiğini, davacının bu çeklerden iki tanesini İzmir 7. İcra Müdürlüğü'nün 2012/12230 E. ve 2013/11866 E. sayılı dosyasında icra takibine konu ettiğini, icra takibinde yapılan hacizler nedeniyle müvekkilinin ticari itibarının sarsıldığını ve manevi olarak zarar gördüğünü, ayrıca müvekkili tarafından davalıya verilmiş olan ve icra takibine konu olmayan Akbank...
 
@@ -123,6 +137,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 12. HD 2022/2109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740286800)
+
 Somut olayda; borçlunun, ... .... İcra Müdürlüğünün 2009/ 27171 Esas sayılı takip konusu 20.000.000 USD'lik borca istinaden açtığı menfi tespit davasında borçlu olmadığının tespitine karar verildiği, bu kararın 11.02.2013 tarihinde kesinleşmesi üzerine icranın eski hale iadesi kapsamında borçlu vekilinin, alacaklı ile aralarındaki vekalet ücreti sözleşmesi gereği takip dosyasından ödenen paraların alacaklı vekili Av. ...'ndan iadesi için şahsına muhtıra çıkarılmasını talep ettiği, icra müdürlüğünce menfi tespit davasının eda hükmü içermediği gerekçesiyle istemin reddine karar verildiği, borçlunun anılan kararın iptali için icra mahkemesine yapmış olduğu şikayetin de mahkemece aynı gerekçe ile reddine karar verildiği,kararın temyizi üzerine Dairemizin 28/10/2014 tarihli ve 2014/22186 E.
 2014/ 25342 K. sayılı ilamı ile; alacaklı ile vekil arasındaki ücret sözleşmesi kendi aralarındaki iç ilişki olup İİK'nun 72/5. maddesinin uygulanmasını ortadan kaldıracak bir durum söz konusu olmadığı gerekçesiyle icra müdürlüğü işleminin iptaline karar verilmesi gerektiğinden bahisle kararın bozulduğu, müteakip işlemlerden sonra Av. ...'na muhtıra çıkartılıp, hesaplarına haciz konulduğu, Av. ...'nun şahsına gönderilen muhtıraya karşı ... ....İcra Hukuk Mahkemesi'nin …
 
@@ -131,6 +147,8 @@ Somut olayda; borçlunun, ... .... İcra Müdürlüğünün 2009/ 27171 Esas say
 SONUÇ : 3. kişi Av. ... vekilinin temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi .... Hukuk Dairesi'nin 05/04/2021 tarihli, 2020/1834 E. - 2021/1006 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732791300)
 
 Davacı vekili, müvekkilinin temsilcisi olduğu dava dışı Euka Ltd. Şti. ile davalı ... arasında 05.05.2008 tarihli sözleşme düzenlendiğini ve teminat olarak açık senet verdiklerini, işi yerine getirmedikleri ve 129.554,75 TL alacaklı olmalarına rağmen senede davalı ... isminin yazılarak icra takibine konulduğunu ileri sürerek, borçlu olmadıklarının tespitini talep ve dava etmiştir.
 
@@ -149,6 +167,8 @@ SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin
 
 ## Yargıtay 10. HD 2021/16383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730371200)
+
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne, dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine,... Bölge Adliye Mahkemesi ...
 
 …
@@ -165,6 +185,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi ... Hukuk Dairesi kararının yukarıda aç�
 
 ## Yargıtay 10. HD 2021/12525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695133100)
+
 Mahkemece, bozmaya uyularak davanın kısmen kabulüne dair karar verilmiştir.
 
 …
@@ -176,6 +198,8 @@ Menfi tespit davaları nispi vekalet ücretine tabi olup, karar tarihinde yürü
 SONUÇ: Hüküm fıkrasının davalı lehine vekalet ücretine ilişkin 7. bendinde yer alan "3.400,00 TL" rakamının silinerek yerine "6.178,02 TL nispi " rakam ve ibarenin yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2021/4463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689960100)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -192,6 +216,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, 6100 sayılı HMK'nın 373 üncü madd
 
 ## Yargıtay 3. HD 2020/6354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618306400)
+
 Davacı şirket, davalı avukat ile aralarında vekalet ilişkisinin mevcut olmadığını, davalı avukat ile dava dışı ... arasında vekalet ilişkisi bulunduğunu, davalı tarafından vekalet ücreti alacağına ilişkin olarak Bakırköy 17.İcra Müdürlüğünün 2015/4330 sayılı dosyasıyla başlatılan icra takibine yasal süresi içinde itiraz haklarını kullanamadıklarını, bu nedenle takibin kesinleştiğini, davalının alacağına sebep olarak vekalet ücretini gösterdiğini, vekalet sözleşmesi olmadan vekalet ücretine dayalı taleplerin dayanağının olmadığını ileri sürerek borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, dava dışı ...’ün vekili olarak davacı şirkete karşı dava açtığını, davacı şirket ile dava dışı müvekkilinin sulh olduklarını, bu nedenle vekalet ücretinden her ikisinin de sorumlu olduğunu savunarak davanın reddini dilemiştir.
@@ -206,6 +232,8 @@ Hemen belirtilmelidir ki; kural olarak sonradan yürürlüğe giren yasa hüküm
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/3673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593303000)
 
 Davalılar ... Makina İnş.
 
@@ -224,6 +252,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalılar ... Makina İnş. N
 
 ## Yargıtay 13. HD 2020/827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586447600)
+
 Davacı, davalı tarafından hakkında icra takibi başlatıldığını, ancak davalıya belgeli veya belgesiz herhangi bir borcu olmadığını, bu konuda gerekirse mahkeme huzurunda yemin etmeye hazır olduğunu, tanıkla ispata karşı olduğunu, icra takibine maruz kalmasından dolayı aile ve sosyal çevresinde manevi olarak çok üzüldüğünü, yıprandığını ileri sürerek, ... 1. İcra Müdürlüğü'nün 2010/6926 sayılı dosyasından 8.929,66 TL. borçlu olmadığının tesbitine, davalının %40 tazminata mahkum edilmesine, 3.070,34 TL manevi tazminatın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davacının kendisinden alışveriş yaptığını, aldığı malzemeleri köydeki evinin inşaatında kullandığını, aldığı malların bedelini ödememesi nedeniyle hakkında icra takibi başlatıldığını savunarak davanın reddini dilemiştir.
@@ -235,6 +265,8 @@ Mahkemece, davanın kısmen kabulüne, davacının ... 1.
 1136 sayılı Av. Kanunu'nun 164. maddesi uyarınca; avukatlık ücreti, avukatın hukuki yardımının karşılığı olan meblağı ve değeri ifade etmektedir. Aynı Kanun'un 168. maddesi uyarınca hazırlanan karar tarihindeki Av. Ücret tarifesinin 2. md'nin (1) numaralı fıkrasına göre; bu tarifede yazılı avukatlık ücreti, kesin hüküm elde edilinceye kadar olan dava, iş ve işlemler karşılığıdır. Aynı Tarifenin "ücretinin tümünü haketme" başlıklı 5. maddesinin (1) numaralı fıkrası; "hangi aşamada olursa olsun dava ve icra takibini kabul eden avukat, tarife hükümleri ile belirlenen ücretin tamamına hak kazanır" hükmünü içermektedir.
 
 ## Yargıtay 13. HD 2019/8661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555272500)
 
 Davalı, davanın reddini dilemiştir.
 

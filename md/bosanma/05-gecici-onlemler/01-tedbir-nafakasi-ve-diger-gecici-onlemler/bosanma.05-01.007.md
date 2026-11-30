@@ -108,7 +108,7 @@ Her ne kadar hüküm, davacı yararına Türk Medeni Kanununun 169'ncu maddesi g
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262053800)
 
-Ancak, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK. 438/VII. C...., 6100 sayılı Yasanın 370/... Ek. .../....maddesi anlamında “hakimin takdir yetkisi kapsamında” kalmadığından hükmün ....fıkrasında yeralan; “… dava tarihinden boşanma davasının açıldığı .../01/2013 tarihine kadar davacının kendisi için ve müşterek çocuk ......... Bilen için ayrı ayrı aylık 300,00'er TL tedbir nafakası takdirine,” ifadelerinin çıkarılarak yerine " dava tarihinden itibaren davacının kendisi için ve müşterek çocuk ......... Bilen için ayrı ayrı aylık 300,00'er TL tedbir nafakası takdirine" ifadelerinin yazılması sureti ile hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 09.....2013 tarihinde oybirliği ile karar verildi.Başkan…
+Ancak, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK. 438/VII. C...., 6100 sayılı Yasanın 370/... Ek. .../....maddesi anlamında “hakimin takdir yetkisi kapsamında” kalmadığından hükmün ....fıkrasında yeralan; “… dava tarihinden boşanma davasının açıldığı .../01/2013 tarihine kadar davacının kendisi için ve müşterek çocuk ......... için ayrı ayrı aylık 300,00'er TL tedbir nafakası takdirine,” ifadelerinin çıkarılarak yerine " dava tarihinden itibaren davacının kendisi için ve müşterek çocuk ......... için ayrı ayrı aylık 300,00'er TL tedbir nafakası takdirine" ifadelerinin yazılması sureti ile hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 09.....2013 tarihinde oybirliği ile karar verildi.Başkan…
 
 ## Yargıtay 3. HD 2013/17175 K.
 

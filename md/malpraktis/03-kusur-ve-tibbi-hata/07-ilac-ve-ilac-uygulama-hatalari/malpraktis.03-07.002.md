@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196073600)
+
 Davacı vekili; müvekkilinin davalı Hastaneye yanlış tanı ile ikna çabaları neticesinde yatırılarak zorla tedaviye alındığını, haftalarca tecrit edildiğini, ağır ilaç ve tedavilere muhatap olurken ruh halleri bozuk kişiler ile bir arada tutulması neticesi can güvenliği dahi olmayan bir süreç geçirdiğini, nahoş muamelelere maruz kaldığını, bu durumun üzerinde daha da olumsuz etkiler yarattığını, herhangi bir şekilde tedaviden sonuç alınamadığını, daha sonra uzmanlarca yapılan incelemelerde tedavi sürecindeki teşhis ve tanıların hatalı olduğunu öğrendiğini, kendisine her alanda zarar veren ilaçlardan ancak 6 ay sonra kurtulup normal hayatına dönebildiğini, maddi ve manevi yıpranmanın yanı sıra davalı Hastaneye 60-70 bin TL ödemek zorunda kaldığını, konuyla alakalı suç duyurusunda bulunduğunu belirtilerek maddi ve manevi tazminat talepleri yönünden davanın kabulünü talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ muayenelerinde aktif psikopatoloji saptanmadığının anlaşılmasına göre, d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195765100)
 
 İlk Derece Mahkemesince bozmaya uyularak verilen karar, davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 13.01.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -61,6 +65,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206090900)
+
 Davacılar vekili; müvekkillerinin murisi .. ..’ın iş gezisi için Orta Afrika Cumhuriyetine gittiğini, dönüşünün akabinde 01.05.2008 tarihinde yine iş gezisi için bu sefer Kırgızistana gittiğini ve 03.05.2008 günü yurda döndüğünü, ishal, ateş, halsizlik ve oral beslenememe şikayetlerinin oluşması üzerine 05.05.2008 tarihinde davalıya ait ..... ...
 
 …
@@ -76,6 +82,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; dosyadak
 Davacılar İ...........ve ..... vekili; hastanın sıtma olabilme ihtimalini doktorun düşünme yükümlülüğünün hastaya değil doktora ait olduğunu, bunun için hastanın endemik bölgede bulunup bulunmadığını doktorun sorması ve eksiksiz bir anamnez alması gerektiğini, raporlarda bu hususun değerlendirilmediğini, bilirkişi raporlarında kalın damla incelemesinin en az 20 en fazla 70 dakikada sonuçlanabilecek bir tetkik olduğu ancak sonucun 21 saat sonra çıktığı, bunun hastanenin organizasyon kusurundan kaynaklandığı belirlendiği halde davanın reddedilmesinin hukuka aykırı olduğunu, Dr. ... kendisinden konsültasyon istendikten 11 saat sonra konsülte ettiğini, konsültasyon notunda "sıtma? kalın damla önerilir" notunun bulunduğunu, ancak o gün kalın damla ince yayma preparat istenmediğini, Dr. .... bu ibareyi sonradan eklediğini beyan ettiğini, hastanenin tıbbi kayıtların güvenilirliğini sağlayamadığını ileri sürerek; kararın düzeltilmesini ve Mahkeme kararının bozulmasına karar verilmesini talep etmiştir.
 
 ## Yargıtay 3. HD 2025/5431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205565200)
 
 Davalı ....
 
@@ -93,6 +101,8 @@ Kaldı ki yatış tarihi 31.05.2015 02:21:01, çıkış tarihi 31.05.2015 02:38:
 
 ## Yargıtay 3. HD 2025/4786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181379600)
+
 Davacı vekili; müvekkilinin sol memesindeki mastit hastalığı nedeniyle 2005 yılından, ameliyat tarihi olan 20.02.2012 tarihine kadar tedavi gördüğünü, 2012 yılı Ocak ayında davalı ...'ın ..'deki muayenehanesine gittiğini, yapılan kontrollerde müvekkiline kansere yakalanmış olduğunun, acil olarak ameliyat edilmesi gerektiğinin, kanserin sol memeyi sarmış olması halinde küçük bir ihtimalle göğsünün alınabileceğinin bildirildiğini, 20.02.2012 tarihinde davalı .. ..
 
 …
@@ -109,6 +119,8 @@ raporların bozmaya uygun, taraf, Mahkeme ve Yargıtay denetimine elverişli old
 
 ## Yargıtay 3. HD 2025/4746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184922200)
+
 Davalı ... vekili, hastanın EKG’sinde değişiklik ve kardiyak enzimlerinden yükselme tespit edilince kardiyoloji konsültasyonu talep edildiğini davalı ... tarafından yapılan muayene sonucunda kalp krizi ve safra kesesi taşı olabileceğinin değerlendirildiğini ve ailenin talebi üzerine Kardiyoloji uzmanı Dr. ..’a bilgi verildiğini, Dr. ..'in söylemesi üzerine hastanın koroner yoğun bakım ünitesine yatırıldığını bu şekilde müvekkilinin sorumluluğundan ve gözetiminden çıktığını müvekkilinin üzerine düşen yükümlülükleri yerine getirdiğini savunarak davanın reddini istemiştir.
 
 …
@@ -122,6 +134,8 @@ nedenle davanın reddine yönelik İlk Derece Mahkemesi kararının usul ve esas
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180947900)
 
 Davacı vekili; müvekkilinin rahatsızlığından dolayı davalı şirkete ait hastaneye 05.11.2013 tarihinde gittiğini, tedavi sırasında müvekkilinin EKG'sinin çekildiğini ve akabinde müvekkiline iğne yapıldığını, iğne yapıldıktan sonra müvekkilinin ayağa kalkamadığını, nedenini sorduğunda iğnenin ağır olması nedeniyle bir süre sonra kendisine geleceği bilgisinin verildiğini, ağrılarının devam etmesi üzerine 2 gün sonra davalı hastanenin acil servisine geldiğini, davalı şirkete ait hastanenin ortopedi bölümünde yapılan tedavi sonucunda 2 çeşit ilaç yazılıp ağrılarının geçeceği bilgisinin verildiğini, bu ilaçların kullanımı sonrasında da ağrılarının devam etmesi üzerine yeniden davalı şirkete ait hastaneye gittiğini ve bu kez nöroloji bölümüne sevki yapılıp 1 ay boyunca da fizik tedavi gördüğünü, müvekkilinin başka hastanelere de başvurmasına rağmen ağrılarının geçmediğini, ayağında inceleme ve güçsüzlük meydana geldiğini, meydana gelen olaylar nedeniyle müvekkilinin davalı şirkete ait hastanedeki görevli personel hakkında savcılığa suç duyurusunda bulunduğunu ileri sürerek, belirsiz alacak olarak fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL maddi ve 50.000,00 TL manevi
 tazminatın davalıdan tahsiline karar verilmesini istemiştir.
@@ -140,6 +154,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173108700)
+
 Davacı vekili; müvekkiline, 15.02.2014 tarihinde davalı hastanede yapılan iğne sonucunda müvekkilinin sağ ayağını hissedemez olduğunu, bu durumun tedavisi için şikayetçi olmama karşılığında bir müddet fizik tedavi uygulandığını, ancak bu tedavinin fayda sağlamadığını, akabinde de yine davalı hastane tarafından davacıya sağ ayağının iyileşemez olduğuna ve yürüyemeyeceğine dair rapor verildiğini, müvekkilinin sakat kaldığını belirterek, fazlaya ilişkin talep ve hakları saklı kalmak kaydıyla davacının geçici işgöremezlik nedeniyle şimdilik 500,00 TL, sürekli işgöremezlik nedeniyle şimdilik 500,00 TL tazminat ile sakat kalmasından dolayı uğradığı manevi zararın tazmini için 50.000,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak ödenmesini talep etmiştir.
 
 …
@@ -156,6 +172,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180117300)
+
 Davalı vekili; hastane doktorları üzerine düşen görevi büyük bir özveri ile yerine getirdiğini, ancak menenjit hastalığının teşhisi son derece zor olduğu gibi davacı hastada anılan bulgular görülmeksizin teşhis konulmasının da mümkün olmadığını, davacı hastanın geçirmiş olduğu hastalığın tedaviyi gerçekleştiren doktorların uyguladığı tedaviden ya da herhangi bir ihmalden kaynaklanmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -171,6 +189,8 @@ Dava dosyasının incelenmesinde; davacıların tüm delillerinin toplandığı,
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157452600)
 
 Davalılar vekili; davacıya uygulanan ameliyat ve tedavilerde tıbbi standartlara uygun hareket edildiğini, görme kaybı ile göz tansiyonu şikayetinin ancak komplikasyon ile davacının tedaviye uygun davranmamış olmasına dayandırılabileceğini, aydınlatılmış onam formunda yüksek miyoplarda glokom gelişme riskinin fazla olduğu ve FAKİK-IOL ameliyatı ile bu riskin artabileceğinin belirtildiğini, göz tansiyonunun ICL ameliyatlarına ilişkin oluşturulan tıbbi bilgilendirmelerde ameliyattan kaçınılması gereken durumlar arasında sayılmadığını, davacının hiçbir tıbbi müdahaleyi yaptırmamış olması halinde dahi engelli raporu alabilecek düzeyde göz derecelerinin yüksek olduğunu savunarak, davanın reddini istemiştir.
 
@@ -193,6 +213,8 @@ Endikasyonun tersi olarak bilinen kontrendikasyon, hastaya vereceği zarar neden
 
 ## Yargıtay 3. HD 2025/2247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162757600)
+
 Davacı vekili; vekil edenin davalı hastanenin ortopedi bölümünde davalı ... tarafından ameliyat edildiğini, bir süre sonra ameliyat yerinin enfeksiyon kapması nedeni ile yeniden ameliyat yapıldığını, öncesinde vekil edenin hangi ilaçlara alerjisinin olduğunu söylediğini, buna rağmen kendisine yüksek doz antibiyotik verildiğini, bu nedenle gözlerinde kızarıklık ve kaşıntı ile hekimin kontrolünde cildiye bölümünde yatışının yapıldığını, davalı hekim ... tarafından verilen yanlış ilaçlar nedeni ile vekil edenin vücudunun tamamının yandığını, hekimin yanlış tedavi ile vekil edenin zararına neden olduğundan sorumlu olduğunu, hastanenin de yardımcı kişinin verdiği zarar nedeni ile sorumlu olduğunu ileri sürerek geçici iş gücü kaybı nedeni ile 200,00 TL, kalıcı iş gücü kaybı nedeni ile 200,00 TL ve manevi zararları nedeni ile 40.000,00 TL'nin olay tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 …
@@ -208,6 +230,8 @@ Savcılık aşamasında alınan bilirkişi raporu, eldeki dava yargılaması dev
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143492600)
 
 Davacı vekili; müvekkilinin, 06.04.2011 tarihinde Özel ...
 
@@ -225,6 +249,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesince verilen 13.10.2014 tarihli ilamla; G
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170266400)
 
 Mahkemece bozmaya uyularak verilen karar, davacılar vekili tarafından temyiz edilmekle Dairece kararın onanmasına karar verilmiş ve davacılar vekilinin karar düzeltme isteminin ise süresi içinde olmadığından reddine karar verilmiştir. Davacılar vekilinin bu karara karşı maddi hatanın düzeltilmesi talebinde bulunduğu anlaşılmakla Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
 

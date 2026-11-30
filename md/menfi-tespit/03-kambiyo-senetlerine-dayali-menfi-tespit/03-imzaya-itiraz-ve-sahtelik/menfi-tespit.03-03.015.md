@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889210300)
+
 Noterliğinin 07/01/2010 tarihli ... yevmiye numaralı temlik sözleşmesi gereği, müvekkil bankanın işbu davada taraf sıfatı kalmadığını, tüm hak ve alacaklar yönünden ... A.Ş.'nin "taraf" sıfatına haiz olduğunu, müvekkil bankanın iyi niyetli meşru hamil konumunda olduğunu, müvekkil bankanın davacı ile davalı ... arasındaki hukuki ilişkiyi bilmediği gibi bilebilecek durumda da olmadığını, davacı tarafın istinaf başvurusunun reddi ile usul ve yasaya uygun olan yerel mahkeme kararının onanmasını talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davanın konusu İİK 72. maddeye göre icra takibinden önce açılan dava konusu ... Bankası A.Ş. Topçular Rami Şubesine ait 28/04/2008 keşide tarihli 50.000,00 YTL bedelli, ... (... çeke ilişkin menfi tespit davasıdır.
 Davacı tarafından dava konusu çekteki imzanın kendisine ait olmadığının ileri sürüldüğü 29/07/2011 tarihli Grafoloji ve Sahtecilik konusunda uzman üç kişilik bilirkişi heyet raporunda dava konusu çekin ön yüzündeki keşideci imzasının mevcut mukayese imzalara kıyasla ...'ın eli mahsulü olmadığı tespit edilmiştir. Beyoğlu ... Noterliği tarafından düzenlenen 07/01/2010 ... yevmiye nolu alacağın temliki sözleşmesi ile ... dava konusu alacağını ... A.Ş.'ye temlik etmiştir. İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 04/10/2017 gün, 2010/212 E. 2017/329 K sayılı dosyasında sanık ...'ın beraatine karar verildiği, işbu kararın istinaf edilmemesi neticesinde 23/02/2018 tarihinde kesinleştiği anlaşılmıştır.
 
@@ -46,6 +48,8 @@ Davacılar, davacı ...'nin dava konusu çeki, aralarındaki ticari ilişki nede
 
 ## Kayseri BAM 6. HD 2022/2338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830747600)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Davacının itirazlarında temel olarak borcun mevcut olmadığını, kambiyo evrakının ve imzanın sahte olduğunu iddia etmiş ise de; öncesinde davacı vekili tarafından takibin iptali ve imzaya itiraz için açılan davada, Kayseri 3. İcra Hukuk Mahkemesi'nin 2020/739 Esas ve 2021/155 Karar sayılı ilamı ile ödeme emrini öğrenme tarihinin 20/11/2020 olarak tespitine ve süre aşımı nedeniyle imzaya itiraz davasının reddine karar verildiğini, kararın Kayseri Bölge Adliyesi 5.
 
 …
@@ -62,6 +66,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin is
 
 ## İstanbul BAM 44. HD 2022/1759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841317900)
+
 683 ilâ 685. maddeler uygulanır. Usule uygun ciro ile çekten doğan bütün haklar ciro edilen kişiye geçer. Çekin ilk cirosunu yapabilecek kişi aynı zamanda çekin ilk hamili sayılan lehtardır (Teoman, Kitap,1,s 138). Kambiyo senetleri sebepten soyut olup, çeki elinde bulunduran hamilin ayrıca çeki ticari ilişki kapsamında elinde bulundurduğunu ispat etmesi aranmayacaktır. Aksine, eldeki davada olduğu gibi çekin rızası dışı elden çıktığını ya da çekten hiç haberdar olmadığını veya hiç eline geçmediğini ve hamilin TTK'nın 790.ve 792. maddeleri kapsamında çeki iktisabında ağır kusurlu veya kötüniyetli olduğunu ispat yükü davacı üzerindedir. Yine menfi tespit isteminde davacı, paranın neden davalıya verilmesi lazım gelmediğini ispatla yükümlüdür. Uyuşmazlığa konu çekin emre yazılı olarak düzenlenmiş ve ilk cironun da davacı lehtar tarafından yapılmamış olması karşısında dava konu çekin ciro silsilesinde kopukluk bulunduğunun kabulü ile sonucuna göre bir karar verilmelidir.
 YHGK'nın 2017/19-2738 Esas- 2021/1513 Karar- 30.11.2021 tarihli kararında vurgulandığı üzere; ciro zincirindeki kopukluktan önceki lehtara ve keşideciye son yetkili hamil görünenin başvurma hakkı bulunmamakla ve kopukluk sonrası cirantaların kopukluktan önceki lehtara ve keşideciye rücu hakkı bulunmamakla birlikte; imzaların istiklali ilkesi gereğince kopukluk sonrası son yetkili hamil görünenin kendinden önceki cirantalara başvuru hakkı TTK m.677 gereği olup çekler üzerindeki ilk ciranta imzasının sahte olmasının arada bulunan diğer ciro imzalarının geçerliliğini etkilemeyeceği de malumdur. Saptanan ve hukuksal durum bu olunca; davacının hiç imza atmadığı/ imzasının taklit edildiği/ imzasının sahte olduğu bir çek cirosundan borçlanma iradesi yok hükmünde olduğundan davalıya karşı sorumlu tutulmasından bahsedilemeyeceği gibi bu hususu herkese karşı ileri sürmesi de muhakkaktır.
 
@@ -70,6 +76,8 @@ Neticeten davacının menfi tespit ve istirdat isteminde haklılığına kanaat 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı tarafın istinaf isteminin KABULÜ ile, 2- İstanbul 7. Asliye Ticaret Mahkemesi'nin 05/03/2019 tarih, 2017/1010 E., 2019/126 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/1698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848160000)
 
 1200 1 tip 70160 seri nolu makina olduğu, ”2” .maddesinde, ...’in 2008,2009,2010,2011, 2012 yılları arasında gelebilecek vergi cezaları ile alakalı protokol imzalandığı ve 300.000 TL’lik teminat senedi verildiğinin belirtildiği, 3.maddede satın alınan vinçin 350.000 Euro +63.000 Euro KDV bedel ile anlaşıldığı, bunun 75.000 Euro’luk kısmının 17.06.2013 tarihine kadar davalı şirkete gönderileceği, geri kalan ödemelerin ise ne şekilde yapılacağının diğer hükümlerde düzenlendiği, eki protokolün ise 3. maddesinde, devir alanın bahsi geçen tüm vergiler ve buna dair cezaların ödenmesini teminen devir eden adına düzenleyeceği 1 adet 300.000 TL bedelli teminat senedini tanzim ve imza edip devredene İş bu protokolün imzası İle birlikte teslim edeceği, teminat senedinin, devir eden adına ilgili Vergi dairesinden gönderilecek ödeme emirlerinin gereğinin süresinde devir alan tarafından yerine getirilmemesi halinde devir eden tarafından yasal işleme konu edileceği ve tüm Vergi ve cezaların ödenmesinde kullanılacağı, devir alanın devir edenin ödemek zorunda kalacağı tüm vergi ve ceza bedellerinin 300.000 TL’yi aşması durumunda kalan bakiye bedelin talep tarihinden itibaren 7 gün içinde hiçbir
 itiraza yer vermeden ödeyeceği kabul ve beyan İle taahhüt ettiğinin belirtildiği, 4. maddede, taraflar arasında devir edenin maliki olduğu ... plakalı ... marka 200 ton kapasiteli mobil vinçin Leasingli olarak 350.000 Euro +KDV bedel karşılığında devir alana devri konusunda anlaşma sağlandığının belirtildiği, protokolün taraf şirketler ve davacı gerçek kişiler tarafından imzalandığı, davalı şirket tarafından, davacılar hakkında İstanbul ... İcra Müdürlüğünün ...
@@ -83,6 +91,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1.maddesi uyarı
 
 ## Sakarya BAM 7. HD 2022/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812237800)
+
 Davacılar vekilinin dava dilekçesinde özetle; davacı ... ... ve diğer Borçlu olarak görülen ... tarafından şahsen, Müteveffa ...'ın 125.000-TL olan alacağına karşılık varisleri ... ve ailesine hamili boş ve teminat olarak 15/04/2020 vadeli 15/05/2020 vadeli, 15/06/2020 vadeli, 15/07/2020 vadeli, 15/08/2020 vadeli, 15/09/2020 vadeli, 15/10/2020 vadeli, 15/11/2020 vadeli, 15/12/2020 vadeli, 15/01/2021 vadeli senetler düzenlenmiştir. Senetlerin karşılığı olan edim yerine getirilmiş bedel ödenmiş ve diğer borçlu ...'e teslim edildiğini, davalı tarafından anılan senetlerin lehtar kısmı doldurulmak ve ön yüzüne müvekkilin şirketine ait olduğu iddia edilen sahte bir kaşe basılarak işleme konulmuş; İhtiyati hacze yönelik olarak Kocaeli 2.
 
 …
@@ -94,6 +104,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; ihtiyati haciz ta
 Dosyanın incelemesinde; davacının, takibe konu bonoların sahte olarak düzenlendiğini, lehtara borcu olmadığını belirterek borçlu olmadığının tespiti ile dava devam ederken İİK'nın 72-(2) maddesi uyarınca icra takibinin durdurulması yönünde ihtiyati tedbir talep ettiği, ilk derece mahkemesince İİK'nın 72-(3) maddesi uyarınca icra veznesine giren paranın alacaklıya ödenmemesi şeklinde tedbire karar verildiği, karara karşı ihtiyati tedbir talep eden davacılar vekilinin istinaf kanun yoluna başvurduğu anlaşılmıştır.
 
 ## İstanbul BAM 44. HD 2022/1626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830429000)
 
 Dava, İİK madde 72 'e göre açılan menfi tespit ve çekin istirdadı istemine ilişkindir.
 
@@ -112,6 +124,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı... İnşaat Tur
 
 ## Kayseri BAM 6. HD 2022/1614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786250800)
+
 Caddesinin ... numaralı binasında (birisi ... numarada birisi de ... numarada) yer aldıklarını, bu bağlamda iki firmanın birbirleriyle ortak hareket ederek işbu senet hakkında işlem gerçekleştirdiklerinin sabit olduğunu, b) Davalı ... firması tarafından senet lehtarına karşı herhangi bir icra takibi başlatılmadığını, yalnızca davacı şirkete karşı icra takibi yapıldığını, ticari hayatın olağan akışına aykırı olan bu eylem, davalıların anlaşmalı olarak muvazaalı senedi tahsil etmeye çalıştıklarını ortaya koyduğunu, c) Davacı şirket müdürü ve senet üzerinde davacı şirket adına imzası bulunan ... ’un avukatı ile davalı ... firmasının avukatının aynı kişi olduğunu, ekte gönderdikleri ekran görüntülerinden de anlaşılacağı üzere davalı ... firması vekili Av. ... , hem Sarkışla Asliye Hukuk Mahkemesi 2018/450 E. sayılı dosyada davacı şirket müdürü ... ’un vekilliğini yapmakta hem de dava konusu icra takibi kapsamında davalı ... firmasının vekilliğini yaptıklarını, bu husus dahi taraflar arasındaki ilişkiyi gözler önüne koyduğunu, davalı firmaların, davacı şirket müdürü ... ile beraber fiktif olarak dava konusu senedi düzenlediklerini, bu suretle müvekkili ... ’ın %99 ortağı olduğu davacı
 firmanın içini boşaltmaya çalıştıklarını, tüm bu açıklamalara istinaden dava konusu icra takibine dayanak senedin aslen bedelsiz olduğunu, senedin muvazaalı olarak davacı şirketin içini boşaltmak için fiktif olarak düzenlendiğinin sabit olup, öncelikle dava konusu icra takibi kapsamında davacı şirkete ait ... ili ... ilçesi ... ... mevkiinde kain; tapunun ... ada ... parsel numarasında kayıtlı, 19.417,33m² yüzölçümlü arazinin ... tarihli satışının durdurulmasına, icra takibinin teminatsız olarak durdurulmasına ve en nihayetinde menfi tespit talebinin kabulü ile takibin iptaline karar verilmesini, ... tarihli satışın takibe dayanak yapılan muvazaalı senetten dolayı davacı müvekkili şirketin, borçlu olmadığı mahkeme kararı ile tespit edildiği takdirde uğranılacak zararların telafisi güç olacağından satışın durdurulmasına ve icra takibinin teminatsız olarak durdurulmasına karar verilmesi gerektiğini, Yargıtay içtihatları gereğince, her ne kadar İİK.m.72'de takip sonrasında açılmış olan menfi tespit davalarında takibin durdurulmasına karar verilemeyeceği düzenlenmişse de, takibe dayanak senet hakkında sahtecilik ve muvazaa söz konusu ise bu senede ilişkin herhangi bir takip işleminin
 yapılamayacağının sabit olduğunu, nitekim Yargıtay 12.
@@ -125,6 +139,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/06/2022 tari
 
 ## İstanbul BAM 16. HD 2022/1555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809983300)
+
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda bilirkişi raporuna göre davanın kabulü ile dava konusu İstanbul ... İcra Müdürlüğünün ...
 
 …
@@ -135,6 +151,8 @@ Mahkemece alınan raporda mukayese belgelerin tarihlerinin imzası inkar edilen 
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı vekilinin istinaf isteminin kısmen kabulüne, 2-İstanbul 14.Asliye Ticaret Mahkemesi'nin 2017/974E, 2020/221 Karar sayılı, 25.02.2020 Tarihli kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/1511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820387100)
 
 Uyuşmazlık; takibe konu senedin sahte düzenlendiği iddiasının takibe etkisi açısından takip sonrası açılan menfi tespit davasında takibin durdurulması kararı verilip verilemeyeceği, değerlendirmenin İİK'nın 72. maddesi hükümlerine göre mi yoksa 6100 sayılı HMK’nun 209. maddesi hükümlerine göre mi çözümlenmesi gerektiği noktasında toplanmaktadır. İcra ve iflas hukuku, icra ve iflas takiplerinin usul hukuku niteliğindedir. Bu hukuk dalının amacı, bir yandan takip alacaklısının alacağına kavuşması için borçlu veya üçüncü kişilerin çıkarabilecekleri zorlukları ortadan kaldırmak, diğer yandan kötü niyetli takiplere karşı takip borçlusunun kendisini korumasını sağlayacak hukuki çareler bulmak, bu arada takipten etkilenen üçüncü kişilerin menfaatlerini korumak, takip işlemlerinin yapılması sırasında insan hak ve hürriyetlerinin ihlal edilmesini önlemektir. İcra iflas hukukunun en önemli kaynağı İcra ve İflas Kanunu olup, bu Kanun, icra ve iflas takibinden, tahsile kadar uygulanması gereken usul hükümlerini düzenlemektedir.
 6100 sayılı Hukuk Muhakemeleri Kanunu, İcra ve İflas Kanunu'nda bir hüküm olmayan hallerde ancak İcra ve İflas Kanunu'nda açıkça gönderme olması (İİK 50, 68/a-4 gibi) veya bu kanunun özel veya genel hükümlerine aykırı olmaması (zorunlu dava arkadaşlığı) hallerinde uygulanabilir. Bu ilkeler ışığında HMK'nun 209/1. maddesinin ilamsız icra takiplerine etkisi değerlendirilmelidir. Bu maddeye göre “adi bir senetteki yazı veya imza inkar edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz.”. Bu maddenin icra takiplerinde uygulanması gerektiğine ilişkin olarak İcra ve İflas Kanununda bir hüküm bulunmamaktadır. Kambiyo senetlerine özgü haciz yolu ile yapılan takipte, takibe konu kambiyo senedi altındaki imzaya itiraz İİK'nun 170. maddesinde özel olarak düzenlendiğinden, imza inkarı sebebine dayalı sahtelik iddiası hakkında, sonraki genel kanun olan HMK'nın 209. maddesi uygulanamaz. İmza itirazı, İİK'nun 170/1. maddesi uyarınca satıştan başka icra takip muamelelerini durdurmaz. Ancak icra mahkemesi itirazla ilgili kararına kadar takibin geçici olarak durdurulmasına karar verebilir (İİK. M. 170/2).

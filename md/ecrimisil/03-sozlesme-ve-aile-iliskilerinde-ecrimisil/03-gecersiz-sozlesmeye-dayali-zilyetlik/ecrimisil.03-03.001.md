@@ -91,7 +91,7 @@ ise 639 m2 olduğu, diğer davalı ...’in ise evini yaptığı yerin kendisine
 
 …
 
-, Ünal Dokur’un ise;
+, ...’un ise;
 
 …
 
@@ -129,8 +129,8 @@ verilmesine, 28/10/2020 tarihinde oybirliğiyle karar verildi.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609401100)
 
-Her ne kadar, Mahkemece, davalının kullanımının davacıların rızasına dayalı bulunduğu ve kötüniyetli sayılamayacağı gerekçeleri ile ecrimisil talebinin reddine karar verilmiş ise de, arsa malikleri ile yüklenici Alaettin Ulutürk arasında dava konusu taşınmaz ile ilgili kat karşılığı inşaat sözleşmesi düzenlendiği, bu sözleşmeden sonra davalının dava dışı yüklenici ile yaptığı Bakırköy 15.Noterliği'nin 7 Mayıs 1998 tarihli satış vaadi sözleşmesi ile 14 nolu daireyi satın aldığı ve davalının bu tarihten sonra taşınmazı kullanmaya başladığı, Küçükçekmece 2 Asiye Hukuk Mahkemesi'nin 1998/725 -2000/547 sayılı 20.11.2001 tarihinde kesinleşen ilamı ile Bakırköy 2.Noterliğinin 03 Ocak 1994 tarih 99 yevmiye sayılı düzenleme şeklinde satış vaadi ve kat karşılığı inşaat sözleşmesinin feshine dair karar verildiği, davalı tarafın dava konusu taşınmazı kullanımı üstün bir hakka dayanmadığı ve somut olaydaki davalı tarafın taşınmazı kullanım süresinin tek başına davacıların rızasına karine teşkil edemeyeceği, davacıların ecrimisil talebinin kabulüne karar verilmesi gerekirken reddinin doğru olmadığı, Dairenin, 23.01.2020 tarih, 2018/4493 Esas ve 2020/565 Karar sayılı ilamının ecrimisile yönelik
-onama bölümünün maddi hataya dayalı olduğu bu defaki yapılan incelemede anlaşılmıştır.
+Her ne kadar, Mahkemece, davalının kullanımının davacıların rızasına dayalı bulunduğu ve kötüniyetli sayılamayacağı gerekçeleri ile ecrimisil talebinin reddine karar verilmiş ise de, arsa malikleri ile yüklenici ... arasında dava konusu taşınmaz ile ilgili kat karşılığı inşaat sözleşmesi düzenlendiği, bu sözleşmeden sonra davalının dava dışı yüklenici ile yaptığı Bakırköy 15.Noterliği'nin 7 Mayıs 1998 tarihli satış vaadi sözleşmesi ile 14 nolu daireyi satın aldığı ve davalının bu tarihten sonra taşınmazı kullanmaya başladığı, Küçükçekmece 2 Asiye Hukuk Mahkemesi'nin 1998/725 -2000/547 sayılı 20.11.2001 tarihinde kesinleşen ilamı ile Bakırköy 2.Noterliğinin 03 Ocak 1994 tarih 99 yevmiye sayılı düzenleme şeklinde satış vaadi ve kat karşılığı inşaat sözleşmesinin feshine dair karar verildiği, davalı tarafın dava konusu taşınmazı kullanımı üstün bir hakka dayanmadığı ve somut olaydaki davalı tarafın taşınmazı kullanım süresinin tek başına davacıların rızasına karine teşkil edemeyeceği, davacıların ecrimisil talebinin kabulüne karar verilmesi gerekirken reddinin doğru olmadığı, Dairenin, 23.01.2020 tarih, 2018/4493 Esas ve 2020/565 Karar sayılı ilamının ecrimisile yönelik onama
+bölümünün maddi hataya dayalı olduğu bu defaki yapılan incelemede anlaşılmıştır.
 
 ## Yargıtay 1. HD 2020/5082 K.
 
@@ -214,8 +214,8 @@ Dava, ecrimisil istemine ilişkindir.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359065500)
 
-Asıl davada uyarlanmış harici satış bedeli ile faydalı masraflar bedeli olan 40.932,00-Tl’nin davalıya teslim edildiği tarihten itibaren yasal faiziyle birlikte davalı ...’den tahsiline, davalı ... hakkındaki davanın reddine, birleşen davada ise davalı ...’ın 5 no’lu bağımsız bölüme el atmasının önlenmesine, 40.932,00-Tl bedel ödeninceye kadar hapis hakkı tanınmasına, ecrimisil isteminin reddine dair verilen karar Dairece “ tapulu taşınmazların mülkiyetinin naklinin Türk Medeni Kanununun 706, Borçlar Kanununun 213 ve Tapu Kanununun 26.maddeleri gereği resmi şekle bağlı olması, harici satışa değer verme olanağı bulunmaması, taraflarca inkar edilmeyen 05.10.2009 tarihli harici sözleşme ve Türk Medeni Kanununun 994.maddesi hükmü, nazara alındığında kayıt maliki Serpil Oltulular'ın asıl davanın davalısı ... ...'nin kızı olması ve Türk Medeni Kanununun 2.maddesi hükmü de gözetilmek suretiyle asıl davanın davacısı ... lehine hükmedilen alacak miktarı üzerinden yazılı şekilde hapis hakkı tanınması, birleşen davadaki elatmanın önlenmesi isteminin kabulü ile birleşen davada ... ... ile ...'ın ecrimisil taleplerinin reddine karar verilmesinde bir isabetsizlik bulunmadığı, ne var ki; harici
-satış bedeli olarak ödendiği tespit edilen bedel, dava tarihi esas alınarak uyarlanma yapılmak suretiyle hüküm altına alındığına ve hapis hakkı tanındığına göre, ayrıca faize hükmedilmiş olması doğru değil ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, hükmün 1 numaralı fıkrasındaki …
+Asıl davada uyarlanmış harici satış bedeli ile faydalı masraflar bedeli olan 40.932,00-Tl’nin davalıya teslim edildiği tarihten itibaren yasal faiziyle birlikte davalı ...’den tahsiline, davalı ... hakkındaki davanın reddine, birleşen davada ise davalı ...’ın 5 no’lu bağımsız bölüme el atmasının önlenmesine, 40.932,00-Tl bedel ödeninceye kadar hapis hakkı tanınmasına, ecrimisil isteminin reddine dair verilen karar Dairece “ tapulu taşınmazların mülkiyetinin naklinin Türk Medeni Kanununun 706, Borçlar Kanununun 213 ve Tapu Kanununun 26.maddeleri gereği resmi şekle bağlı olması, harici satışa değer verme olanağı bulunmaması, taraflarca inkar edilmeyen 05.10.2009 tarihli harici sözleşme ve Türk Medeni Kanununun 994.maddesi hükmü, nazara alındığında kayıt maliki ...'ın asıl davanın davalısı ... ...'nin kızı olması ve Türk Medeni Kanununun 2.maddesi hükmü de gözetilmek suretiyle asıl davanın davacısı ... lehine hükmedilen alacak miktarı üzerinden yazılı şekilde hapis hakkı tanınması, birleşen davadaki elatmanın önlenmesi isteminin kabulü ile birleşen davada ... ... ile ...'ın ecrimisil taleplerinin reddine karar verilmesinde bir isabetsizlik bulunmadığı, ne var ki; harici satış bedeli
+olarak ödendiği tespit edilen bedel, dava tarihi esas alınarak uyarlanma yapılmak suretiyle hüküm altına alındığına ve hapis hakkı tanındığına göre, ayrıca faize hükmedilmiş olması doğru değil ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, hükmün 1 numaralı fıkrasındaki …
 
 …
 

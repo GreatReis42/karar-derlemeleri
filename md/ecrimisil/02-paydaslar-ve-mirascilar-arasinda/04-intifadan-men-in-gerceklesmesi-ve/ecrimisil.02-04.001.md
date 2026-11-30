@@ -76,7 +76,7 @@ Dava, 4721 sayılı Türk Medeni Kanunu'nun (4721 sayılı Kanun) 713 üncü mad
 
 …
 
-3402 sayılı Kanun’un 14 üncü maddesi gereğince, davacının babası ... Karakurt tarafından, 1992 yılında müracaatla ecrimisil ödenmeye başlandığı ve dava konusu yer üzerinde malik sıfatıyla zilyetliğinin söz konusu olmadığı anlaşılmakla, ancak davacı tarafından orman tahdidinin kesinleştiği 1990 yılından sonra imar - ihya ile kazanma koşullarının oluştuğunun ispatlanması halinde, dava konusu taşınmazın mülkiyetinin kazanılması imkanı bulunmaktadır.
+3402 sayılı Kanun’un 14 üncü maddesi gereğince, davacının babası ... tarafından, 1992 yılında müracaatla ecrimisil ödenmeye başlandığı ve dava konusu yer üzerinde malik sıfatıyla zilyetliğinin söz konusu olmadığı anlaşılmakla, ancak davacı tarafından orman tahdidinin kesinleştiği 1990 yılından sonra imar - ihya ile kazanma koşullarının oluştuğunun ispatlanması halinde, dava konusu taşınmazın mülkiyetinin kazanılması imkanı bulunmaktadır.
 
 ## Yargıtay 7. HD 2022/7477 K.
 
@@ -306,7 +306,7 @@ Alıcıya ihale edilen taşınmaz kayıt maliki dışındaki kişi yada kişiler
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645624100)
 
-Somut olaya gelince; davaya konu 2801 ada 1 parselde kayıtlı 5 nolu bağımsız bölümün tapu kaydı incelendiğinde malikinin tarafların murisi ... Seymen olduğu, dosya arasında mevcut veraset ilamına göre, davacılar ve davalının 1/5 hisse ile muris ...’nın mirasçısı oldukları tespit edilmiştir. Söz konusu taşınmazın davalı tarafından bizzat kendisi oturmak suretiyle kullanıldığı sabittir. Yukarıda yazılı ilkeler uyarınca, davalı taraf konut niteliğindeki taşınmazı kiraya vererek gelir elde etmeyip, kendisi oturmak suretiyle tasarrufta bulunduğu için, davacı tarafça ecrimisil istenilebilmesi için; intifadan men koşulunun dava tarihinden önce yerine getirilmesi gerekirdi. Ancak dosya kapsamında; davacılar tarafından dava tarihinden önce davalıya çekilmiş ihtarname bulunmadığı gibi, yargılama sırasında dinlenilen davacı tanıklarının anlatımlarından da; davacıların, davalıyı intifadan men ettiklerine ilişkin kesin bir görgülerinin bulunmadığı anlaşılmıştır.
+Somut olaya gelince; davaya konu 2801 ada 1 parselde kayıtlı 5 nolu bağımsız bölümün tapu kaydı incelendiğinde malikinin tarafların murisi ... olduğu, dosya arasında mevcut veraset ilamına göre, davacılar ve davalının 1/5 hisse ile muris ...’nın mirasçısı oldukları tespit edilmiştir. Söz konusu taşınmazın davalı tarafından bizzat kendisi oturmak suretiyle kullanıldığı sabittir. Yukarıda yazılı ilkeler uyarınca, davalı taraf konut niteliğindeki taşınmazı kiraya vererek gelir elde etmeyip, kendisi oturmak suretiyle tasarrufta bulunduğu için, davacı tarafça ecrimisil istenilebilmesi için; intifadan men koşulunun dava tarihinden önce yerine getirilmesi gerekirdi. Ancak dosya kapsamında; davacılar tarafından dava tarihinden önce davalıya çekilmiş ihtarname bulunmadığı gibi, yargılama sırasında dinlenilen davacı tanıklarının anlatımlarından da; davacıların, davalıyı intifadan men ettiklerine ilişkin kesin bir görgülerinin bulunmadığı anlaşılmıştır.
 
 Açıklanan bu sebepler ile, intifadan men olgusunun tüm davacılar yönünden oluştuğunun kesin bir şekilde kanıtlanamadığı gerekçesi ile asıl davanın reddine karar verilmesi; birleşen davanın ise ecrimisil başlangıç tarihinin, asıl davanın dava dilekçesinin davalıya tebliğ tarihi olan 04.05.2011 tarihinden itibaren olması gerekirken, yazılı şekilde hüküm verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 

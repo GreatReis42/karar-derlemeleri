@@ -20,21 +20,31 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724734200)
+
 Kısaca özetlemek gerekir ise, 110. maddede yapılan değişiklik ile “kamu araçlarının” verdiği zararlar nedeniyle işletenin sorumluluğuna ilişkin olarak 2918 sayılı Kanun’un amacına uygun biçimde adli yargıda görüm ve çözüm esası benimsenmiş, bu çözümün adli ve idari yargı görev ayrımına ilişkin anayasal normlarla da uyum içinde olduğu vurgulanmış, düzenlemede, taslak ve komisyon gerekçelerinde, hizmet kusurundan kaynaklanan hukukî uyuşmazlıkların da bu kapsamda değerlendirileceğine yönelik herhangi bir ifadeye yer verilmemiştir.
 
 ## Yargıtay HGK 2021/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686429000)
 
 Bir kamu hizmeti görmekle yükümlü olan davalı ... başkanlığının, karayollarını trafiğin güvenli şekilde işleyişini sağlayacak şekilde bulundurma yükümlülüğünü yerine getirmesindeki eksiklik nedeniyle doğan zararlardan dolayı özel hukuk hükümlerine tabi değildir. Hizmet kusurundan kaynaklanan zararlar yönünden İdari Yargılama Usulü Hakkındaki Kanunu'nun 2. maddesi gereğince, idare aleyhine tam yargı davasının, idari yargı yerinde açılması gereklidir. Esasen 2918 sayılı KTK'nun hukuki sorumluluğa ilişkin 85. ve devamı maddelerinde araç işleteninin sorumluluğu düzenlenmiş olup idarenin hizmet kusurundan kaynaklanan sorumluluğu ise bu yasa kapsamı dışında tutulmuştur.
 
 ## Yargıtay HGK 2021/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686427000)
+
 Somut uyuşmazlıkta, davalının yol yapım çalışmaları sırada gerekli önlemi almadığından kopan kaya parçalarının araca çarpması temelinde ifade olunan zararın, hizmet kusuru teşkil eden eyleme dayandığı hususu ise kuşkusuzdur. Hizmet kusuruna dayalı olarak açılan bu davanın tam yargı davası ile idari yargı yerinde çözümlenmesi gerekeceğinden, mahkemece davanın HMK'nın 114/1-b maddesi gereğince yargı yolu caiz olmadığından HMK'nın 115/2. maddesi gereğince dava şartı yokluğu nedeniyle usulden reddine karar verilmelidir.
 
 ## Yargıtay HGK 2021/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686421100)
+
 Somut uyuşmazlıkta, davalının trafik ışıklarındaki arızanın giderilmesine ilişkin hizmetinin ve temelinde ifade olunan zararın, hizmet kusuru teşkil eden eyleme dayandığı hususu ise kuşkusuzdur. Hizmet kusuruna dayalı olarak açılan bu davanın tam yargı davası ile idari yargı yerinde çözümlenmesi gerekeceğinden, mahkemece davanın HMK'nın 114/1-b maddesi gereğince yargı yolu caiz olmadığından HMK'nın 115/2. maddesi gereğince dava şartı yokluğu nedeniyle usulden reddine karar verilmelidir.
 
 ## Yargıtay HGK 2012/1191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52079000)
 
 Hizmet kusuruna dayanılan eldeki davada zararın, idarenin bir eyleminden meydana geldiği, yukarıda yapılan açıklamalar ışığında idarenin eylemlerine karşı ise idari yargıda tam yargı davası açılması gerektiği kuşkusuzdur.
 

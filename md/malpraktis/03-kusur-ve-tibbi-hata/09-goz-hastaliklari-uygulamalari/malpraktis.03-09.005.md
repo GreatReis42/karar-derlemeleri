@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140128500)
+
 Davacı vekili dava dilekçesinde; Almanya'da çalışan ve yaşayan müvekkilinin 15.09.2014 ve 18.09.2014 tarihlerinde davalının hastanesinde karın ve göğüs bölgesinde estetik operasyon geçirdiğini, karşılığında 6.750,00 Euro ve şirketin ortağına 1.250,00 Euro olmak üzere 8.000,00 Euro ödendiğini, karın ve göğüs bölgesinde sorunlar yaşanması üzerine görüşmelere rağmen sorunun devam ettiğini, davacının Almanya'ya dönmek zorunda kaldığını, ... isimli sağlık kuruluşunun 07.10.2014 tarihli belgesi ile yara iyileşmesinde komplikasyon ve sütur açılması, karın germe ameliyatından sonraki duruma ilişkin rapor verildiğini, davalı şirketin kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat bedeli olarak ödenen 8.000,00 Euro karşılığı 22.500,00 TL'nin, Almanya'da yapılmakta ve yapılması gereken sağlık giderleri için şimdilik 5.000,00 TL'nin, çalışamadığı günler için gelir kaybı açısından şimdilik 5.000,00 TL'nin ve 1.000,00 TL manevi tazminat olmak üzere toplam 132.500,00 TL'nin hakkın doğum tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -40,6 +42,8 @@ incelenerek alınacak rapora yapılacak itirazlar da dikkate alınıp maddi ve m
 
 ## Yargıtay 3. HD 2025/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142226100)
+
 Davalı ... vekili; davacı ...'in "ROP" muayenelerinin zamanında yapıldığını, kendisinin herhangi bir kusuru bulunmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -52,6 +56,8 @@ olduğu, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139480200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin göğüslerine estetik ameliyat yapılması için davalı hastane çalışanı davalı doktorla yaptığı görüşme sonrasında göğüslerinde istediği görünümün sağlanacağına dair ikna edeci konuşmalar nedeniyle estetik ameliyat olmaya karar verdiğini, ancak ameliyattan sonra istenilen görünümün sağlanmadığını, göğüslerinin birini büyük birinin küçük olduğunu, toparlanma sağlanamadığını, daha sarkık durduğunu, müvekkilinin devamlı ağrı sızı çektiğini, 2 ay boyunca davalıya yaptığı başvurular ve kontroller neticesinde müvekkilinin durumunda bir değişiklik olmaması nedeniyle Denizli Devlet Hastanesinde tekrar ameliyat olmak zorunda kaldığını, davalı doktorun vaat ettiği görünümün gerçekleşmediğini, ameliyat sonrası göğüslerinin aldığı hal nedeniyle psikolojisinin bozulduğunu, ağır acı ve ağrılara maruz kaldığını, nişanlılık döneminde olup nişanının bozulduğunu, belirtilen nedenlerle müvekkilinin maddi ve manevi zararının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -69,6 +75,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; her ne kadar m
 
 ## Yargıtay 6. HD 2025/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139032700)
+
 Davalılar vekili cevap dilekçesinde: söz konusu müdahaleden müvekkili şirketin mesul tutulmaması gerektiğini bu yönde husumetten reddini talep ettiklerini, esasa ilişkin olarak da yapılan tevdi ve müdahalelerin tıbbi gereklere uygun olduğunu, dava dilekçesinde anlatılan olay şeklinin tıbbi gerçeklikten uzak olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -80,6 +88,8 @@ Bu durumda; davalılar tarafından somut olayda aydınlatma yükümlülüğünü
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129106400)
 
 Davacı vekili, müvekkilinin 04.08.2010 tarihinde davalı şirkete ait Gaziantep ...
 
@@ -98,6 +108,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/5071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116961400)
+
 İlk Derece Mahkemesi kararına karşı davacı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesince başvurunun esastan reddine karar verilmiştir.
 
 …
@@ -114,6 +126,8 @@ Yüklenicinin edimini ifa edip etmediği değerlendirilirken, tıbbi bir müdaha
 
 ## Yargıtay 6. HD 2024/5053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123538900)
+
 Davalılar vekili; şirkete ait hastaneye ve hastanede görevli hekime yükletecek bir kusur bulunmadığını, müvekkili hekimin operasyonların tamamında tıbbın gereklerine uygun davrandığını, davacı hastayı yapılan müdahaleler konusunda aydınlattığını ve onayını aldığını, davacının şikayetlerinin ameliyattan önce var olan rahatsızlıklardan kaynaklandığını belirterek, davanın reddini istemiştir.
 
 İlk Derece Mahkemesince; dosyanın ATK 2. ve 3. İhtisas Dairelerine gönderilerek rapor alındığı, dava konusu edilen işlemler bakımından davalı doktor ve sağlık kurumunun kusurunun tespit edilemediği, davalı doktorun dikişlerin aldırılmasının gerekip gerekmediği hususunda davalıların davacıya yeterli bilgilendirmeyi yapıp yapmadığı bakımından da dinlenen davacı tanıklarının görgüye dayalı tanıklıklarının bulunmadığı, bu hususun sadece davacı beyanı ile sınırlı olduğu gibi davacının buna ilişkin başka bir delil de sunmadığı gerekçeleriyle, davanın reddine karar verilmiştir.
@@ -127,6 +141,8 @@ Somut olayda; Mahkemece kaldırma öncesi Adli Tıp Kurumu Başkanlığı 2. İh
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüne, (4) numaralı paragrafta açıklanan nedenlerle HMK'nın 373/1. maddesi gereğince İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi’nin 25.05.2023 tarih 2023/125 E., 2023/1638 K. sayılı kararının KALDIRILARAK, İstanbul Anadolu 4. Tüketici Mahkemesi’nin 07.11.2022 tarih ve 2021/928 E., 2022/1143 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/4484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112575000)
 
 Davacı vekili, davalı ...’nın müvekkilini on beş yaş gençleşme vaadi ile yüz germe ameliyatı için ikna ettiğini, operasyonun 07.11.2013 tarihinde uygulandığını ve müvekkilinin 08.11.2013 tarihinde taburcu olduğunu, ne var ki, yüz germe ameliyatı neticesinde müvekkilinin yaşadığı hissizlik, batma ve duyma kaybı şikayetlerinin geçmediğini ileri sürerek, 6.400,00 TL maddi ve 6.000,00 TL manevi tazminatın 07.11.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -144,6 +160,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2024/4296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117699500)
+
 Davacı vekili; müvekkilinin ... Madencilik İşletme Ltd Şti'nin yer altı linyit madeni kömür ocağında çalışmakta iken 16.01.2006 tarihinde gözüne kömür parçası ve çamur gelmesi neticesinde iş kazası geçirdiğini, bir gözündeki görme işlevini kaybettiğini, davalı Göz Hastalığı Uzmanı tarafından yeterli dikkat ve özen gösterilmediğini, yapılan tedavinin iyileşme sağlamayarak tam tersine durumunu kötüleştirdiğini, eksik ve yanlış tedavi nedeniyle, görme kaybının önlenemediğini, görme kaybı oluşmasında kusur ve ihmali bulunan davalı doktor tarafından maddi ve manevi olarak zarara uğratıldığını ileri sürerek; fazlaya ilişkin dava ve hakları saklı tutularak 100,00 TL maddi, 100.000,00 TL manevi olmak üzere toplamda 100.100,00 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -155,6 +173,8 @@ Davalı vekili; davacının iddialarının doğru olmadığını, davacının 10
 Dairenin 29.02.2024 tarihli ve 2023/2688 E.,2024/877 K. sayılı ilamıyla; Mahkemece bozmaya uygun olarak yapılan araştırma neticesinde dosyaya sunulan bilirkişi heyeti raporuna göre, davalı tarafından uygulanan tedavinin uygun olduğu, uygulanan tedavinin sempatik oftalmi gelişiminde etkisinin olmadığı, sempatik oftalminin görmeyi tehdit eden bir hastalık olduğu göz önüne alındığında, sol gözdeki görme azalmasının hastalığın seyrinde meydana gelmesinin muhtemel olacağı, Trakya Üniversitesi Tıp Fakültesi Hastanesi'nde hastalığın tedavisi için başlanan kortizon ve siklosporin gibi ilaçlara bağlı görülen yan etkilerin bu ilaçların kullarımı sırasında meydana gelebilecek öngörülebilir yan etkiler olduğu, ancak görme fonksiyonunun korunması için bu ilaçlar ile tedavinin elzem bulunduğu (hastanın gören tek gözü olduğu için), bu nedenlerle hastanın tedavisinde tıbbi uygulama hatası bulunmadığı gerekçesiyle davacı vekilinin temyiz itirazları reddedilerek kararın onanmasına karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/4095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112844900)
 
 Davalı ... vekili cevap dilekçesinde; olay günü anjio laboratuarında işlemci hemşire olarak çalıştığını, hasta ...'yu anjio işlemine hazırladığını, bu arada anjio cihazını kullanan ...’ın hastanın üzerini steril örtü ile örttüğünü, ameliyathane içerisinde belli bir görev paylaşımlarının olmaması nedeniyle teknisyenlerin de hasta hazırlamada yardımcı olduğunu, olay günü ...'ın temizlik görevlisi ...'tan oradaki kaba serum fizyolojik dökmesini istediğini, ...’un da döktüğünü, bu sırada kendisinin de hasta başında EKG elektrotlarını taktığını, davalı Dr. ...'un da anjioya başladığını, bu sırada sheath (kılıf) yerleştirdiğini, serum fizyolojik çekerek damara verdiğini, hastanın bağırdığını, bu işlem tekrarlanınca hastanın tekrar bağırdığını ve işlemin sonlandırıldığını, bu sırada kendisinin de kumanda odasında olduğunu, davalı doktor ...'un sıvıda bir problem olduğunu düşündüğünü, serum fizyolojiği kimin döktüğünü sorduğunu, hizmetli ...'un “Ben döktüm” dediğini, hizmetliden şişe istendiğinde alkol koktuğunun anlaşıldığını, kendisinin kardiyoloji bölümünde 17.10.2005 tarihinde göreve başladığını, göreve başladığında kendisine hangi işi yapacağı konusunda bir şey tebliğ edilmediğini,
 görev bölümü yapılmadığını, olay günü serum fizyolojik dökülmesi konusunda kendisinin bir talimatının olmadığını ve tarafına kusur atfedilemeyeceğini belirterek davanın reddine karar verilmesini istemiştir.
@@ -175,6 +195,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle taraf
 
 ## Yargıtay 3. HD 2024/3928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117366800)
+
 Davacı vekili; müvekkilinin polis okulunu kazanınca göz kusurunun tedavi edilmesi için lazer ameliyatı olmaya karar verdiğini, 15.03.2019 tarihinde davalı şirkete ait hastanede davalı doktor ... tarafından ameliyat edildiğini, ameliyat sonrasında sağ gözünde ileri düzeyde bulanık görme ve dayanılmaz ağrılar başladığını, Nisan ayında aynı hastanede çalışan diğer doktor davalı ... tarafından sağ gözünün 2. kez ameliyat edildiğini, ancak ağrıları geçmediği gibi görme kaybının da arttığını, kendisine düzeleceği söylenmesine ve kontrollere gitmesine rağmen gözünde düzelme olmadığını, başka bir doktora muayene olduğunda korneasına çok ciddi zarar verildiğini ve %60 görme kaybı meydana geldiğini öğrendiğini, müvekkiline komplikasyonlardan bahsedilmediğini, gözündeki bozukluk nedeniyle istifa etmek zorunda kaldığını, ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla 10.000,00 TL maddi 500.000,00 TL manevi tazminatın ilk ameliyat tarihinden itibaren işleyecek değişen oranlarda avans faiziyle davalılardan müteselsilen ve müştereken tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -190,6 +212,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107802400)
 
 Davacı vekili; müvekkilinin 2011 yılında bisikletten düşmesi neticesinde göz retinasında oluşan sorunlar nedeniyle davalı hastanede, diğer davalı doktor tarafından retina dekolmanı teşhisiyle ameliyat edildiğini, ameliyattan sonra sol gözün görme yetisini kaybettiğini, davalı doktor tarafından ameliyattan önce yeterli bilgilendirmelerin yapılmadığını, davalıların kusurlu olduklarını beyan ederek; fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL maddi tazminat ile davacının yaşadığı manevi üzüntü nedeniyle 1.000.000,00 TL, bu durumdan etkilenen ailesinin menfaatine ise 500.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 

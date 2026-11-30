@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/5839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064738700)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin yerleşim yerinin Antalya ili olması nedeniyle yetkili icra dairesinin Antalya icra daireleri olduğunu, davanın yetkisiz icrada takip yapılması nedeniyle usulden reddine karar verilmesini, davacının takip ve dava konusu ettiği sebepsiz zenginleşmeye dayalı alacağının davayı kabul anlamına gelmemek kaydıyla zaman aşımına uğradığından davanın zaman aşımı nedeniyle reddine karar verilmesini, bu da kabul edilmediği takdirde davacı şirketin Konya 1.
 
 …
@@ -43,6 +45,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/1611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964768200)
+
 Davacı; dava konusu taşınmazın davalı ile birlikte 1/2 oranında adlarına tescil edildiğini, toplam satış bedeli 265.000 TL'yi satıcı şirket hesabına 06.04.2015 tarihinde havale ettiğini, davalının hissesine düşen 132.500 TL'yi ödemediğini, alacağının tahsiline yönelik icra takibi başlattığını, davalının haksız bir şekilde takibe itiraz ettiğini ileri sürerek; itirazın iptali ile lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -58,6 +62,8 @@ Davalı; davacı ile annesi arasında boşanma davasının bulunduğunu, davacı
 Davacı tarafın kötüniyet tazminatına yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının 5 inci bendinde yer alan "Asıl alacağın %20'si olan 26.500,00 TL kötü niyet tazminatının davacıdan alınarak davalıya ödenmesine," ibaresinin çıkartılarak yerine “Koşulları oluşmayan kötü niyet tazminatı talebinin reddine,” ifadesinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2017/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318479200)
 
 Davacı-kiraya veren ..., davalı-kiracı Kanguru ...Şirketi ile 01.10.2012 başlangıç tarihli 5 yıl süreli aylık 1.750 TL bedelli 6 ve 12 no'lu bağımsız bölümlerin işyeri olarak kullanılması amacıyla kira sözleşmesi yapıldığını, diğer davalı ...'in aynı sözleşmenin kefili olduğunu belirterek 2013 yılının Ocak ve Şubat ayları kira bedelleri ödenmediğinden sözleşmenin 18. maddesine göre "iki ay üst üste kira bedeli ödenmediğinde kira müddetinin sonuna kadar olan kiralar muaccel olur" şartı uyarınca muaccel hale geldiğini belirterek 99.750 TL asıl ve 1.383 TL damga vergisi ile 6,57 TL işleyen faiz alacağı olmak üzere toplam 101.139,57 TL alacağın tahsili amacıyla davalılar aleyhine 14.06.2013 tarihinde Büyükçekmece 2.
 
@@ -76,6 +82,8 @@ Somut olayda; davacı ile davalı şirket arasında 01.10.2012 başlangıç tari
 SONUÇ: Yukarıda 2 ve 3 nolu bentte açıklanan nedenlerle kararın kendisini vekille temsil ettiren davalılar lehine BOZULMASINA …
 
 ## Yargıtay 4. HD 2015/4678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/153562600)
 
 Dava, itirazın iptali istemine ilişkindir.
 

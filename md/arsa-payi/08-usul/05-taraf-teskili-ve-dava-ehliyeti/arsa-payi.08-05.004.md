@@ -234,7 +234,7 @@ SONUÇ : Yukarıda açıklanan nedenlerle; hükmün temyiz eden davalı yararın
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201315700)
 
-Mahkemece, asıl dava ve birleşen davalardaki sözleşmenin feshi taleplerinin kabulü ile 15.03.2007 tarihli sözleşmenin ehliyetsizlik nedeni ile hükümsüzlüğünün tespitine, birleşen 2009/386 esas sayılı dosyada davacı İsa Türkmen vasisinin tazminat taleplerinin reddine, asıl davada karşı davacı olan ...'in tazminat taleplerinin reddine dair verilen karar; Dairemizin 13.02.2013 tarih, 2012/5436 E., 2013/773 K. sayılı bozma ilamıyla, harcı yatırılarak açılmış her bir birleşen ve karşılık davanın bağımsız dava niteliklerini korudukları, her bir davadaki talepler tek tek tespit edilerek, talepler hakkında olumlu ya da olumsuz hüküm kurulmasının zorunlu olduğu, mahkemece, tarafların her bir taleplerini karşılar nitelikte hüküm tesis edilmesi gerektiği belirtilerek bozulmuştur.
+Mahkemece, asıl dava ve birleşen davalardaki sözleşmenin feshi taleplerinin kabulü ile 15.03.2007 tarihli sözleşmenin ehliyetsizlik nedeni ile hükümsüzlüğünün tespitine, birleşen 2009/386 esas sayılı dosyada davacı ... vasisinin tazminat taleplerinin reddine, asıl davada karşı davacı olan ...'in tazminat taleplerinin reddine dair verilen karar; Dairemizin 13.02.2013 tarih, 2012/5436 E., 2013/773 K. sayılı bozma ilamıyla, harcı yatırılarak açılmış her bir birleşen ve karşılık davanın bağımsız dava niteliklerini korudukları, her bir davadaki talepler tek tek tespit edilerek, talepler hakkında olumlu ya da olumsuz hüküm kurulmasının zorunlu olduğu, mahkemece, tarafların her bir taleplerini karşılar nitelikte hüküm tesis edilmesi gerektiği belirtilerek bozulmuştur.
 
 …
 
@@ -272,7 +272,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 Davacı vekili, taraflar arasında İzmir 21. Noterliği'nin 27.07.2005 tarih, 28122 yevmiye no'lu Düzenleme Şeklinde Bağımsız Bölüm Karşılığı İnşaat Sözleşmesi akdedildiğini, arsa maliki olan davalıların akdin icrasının temini için taşınmazı müvekkiline teslim etmediklerini, müvekkilinin hiçbir ihtarda bulunmadan başka yükleniciye inşaat yaptırdıklarını tespit ettirdiklerini ileri sürerek, müvekkilinin BK'nın 106/2. maddesi doğrultusunda yoksun kalmış olduğu 10.000,00 TL zararın BK'nın 96. hükmü gereğince müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
-Davalılar G.. İ.. ve Hasan İncebecak vekili, zamanaşımı süresinin dolduğunu savunarak davanın öncelikle zamanaşımı nedeniyle, aksi halde esastan reddini istemiştir.
+Davalılar G.. İ.. ve ... vekili, zamanaşımı süresinin dolduğunu savunarak davanın öncelikle zamanaşımı nedeniyle, aksi halde esastan reddini istemiştir.
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; arsa sahipleri ile yüklenici İ.. O.. ve Saymen İnş.
 

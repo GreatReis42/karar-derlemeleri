@@ -44,6 +44,8 @@ Diğer yandan birleşen davada davacı, dava konusu çekte keşideci olup, lehta
 
 ## İstanbul BAM 13. HD 2026/861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206864500)
+
 Davacı vekili dava dilekçesinde özetle; davanın zayii nedeniyle kıymetli evrak iptali konulu olarak ikame ettikleri Balıkesir Asliye Ticaret Mahkemesi'nin 2025/646 E. Sayılı dosyasından verilen 14.01.2026 tarihli ara kararı gereği , İİK ve TTK ya dayalı olarak çekin istirdatı istemine ilişkin olduğunu, çek istirdadı davasında HMK.’nın 6. maddesine göre genel yetkili mahkemenin davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğunu, bu nedenle huzurdaki dava davalının ikametgahının bulunduğu yer mahkemesi olan İstanbul Asliye Ticaret Mahkemesinde ikame edildiğini, mahkeme tarafından verilen kesin süre içerisinde arabuluculuk başvurusu yapıldığını ve sürecin anlaşmama olarak sonlandırıldığını, davacı bankaya müşterileri tarafından teminat/tahsil amacıyla teslim edilen ve istirdatını talep ettikleri 3 adet çekin ...
 
 …
@@ -56,6 +58,8 @@ Davacı vekili dava dilekçesinde özetle; davanın zayii nedeniyle kıymetli ev
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207079100)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Dava dışı ... ile aralarındaki ticari ilişkiden kaynaklı olarak bir adet çek aldığını çekin cirosu ile tadavüle konulmadan ... firmasında kargo paketleri ile birlikte çalındığını bunun üzerine çekin iptali davası açılıp ödemeden men kararı alındığını, yargılama devam ederken çekin davalı ...tarafından .... İcra müdürlüğünün ... esas sayılı dosyasında icra takibinde konulduğunu, çekin üzerinde ...'nun cirosundan sonra davalı ... şti ve devamla davalı ... A.Ş.
 
@@ -102,6 +106,8 @@ Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESAST
 
 ## Adana BAM 9. HD 2026/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201861800)
+
 Davalı ... ... vekili cevap dilekçesinde özetle; öncelikle davanın açılmasında davacının hukuki yararının bulunmadığını, ayrıca bedelsizlik iddiasının sebepsiz zenginleme hükümlerine tabi olduğu hususu dikkate alınarak zamanaşımı süresinin dolması nedeniyle davanın reddinin gerektiğini, mahkeme aksi kanaatte olması halinde müvekkilinin iyi niyetli 3.
 
 …
@@ -138,6 +144,8 @@ TTK'nın 687. maddesi gereğince, "Poliçeden dolayı kendisine başvurulan kiş
 
 ## İstanbul BAM 12. HD 2026/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199268100)
+
 İLK DERECE MAHKEME KARARI VE SÜREÇ: Mahkemece, ilk olarak 2020/429 esas, 2022/291 karar sayılı ve 11/04/2022 tarihli karar ile Adli Tıp Kurumu'ndan alınan raporda, çekte davacı adına atılı 1. ciro imzası ile davacının mukayese imzaları arasında tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, imzanın mevcut mukayese imzalarına kıyasla davacının eli ürünü olmadığının tespit edildiği gerekçesiyle, davacının icra takibine konu çekten dolayı borçlu olmadığının tespitine ve çekin istirdatı talebinin reddine karar verilmiştir.Kararın davacı tarafın istinafı üzeerine, Dairemizin 2022/2331 E., 2025/890 K. sayılı ve 02/06/2025 tarihli ilamıyla, "Gerekçeli kararda çek istirdadı ile ilgili talebin gerekçesiz olarak red edildiği,menfi tesbit isteminin kabulüne ilişkin kararın istinaf edilmediği,davacının şikayeti üzerine İstanbul C.
 Başsavcılığı'nın 2020/97807 esas sayılı dosyasında soruşturma yapıldığı anlaşıldığından, davacının çek istirdadı talebine ilişkin delilleri, soruşturma dosyası içeriği incelenerek sonucuna göre gerek çek istirdadı gerekse davacının kötüniyet talebi hususunda karar verilmek "üzere kararın kaldırılmasına" karar verilmiştir. Kaldırma kararından sonra mahkemece, İstanbul CBS'nin 2020/97807 nolu soruşturma dosyasında, şüpheliler ..., ... ve eldeki davanın davalısı ... hakkında dolandırıcılık suçuna ilişkin olarak 27/02/2024 tarihinde ek takipsizlik kararı verildiği, davalının savunmasının önceki ciranta beyanlarıyla uyumlu olduğu, davalının çek lehdarının imzasının sahte olduğunu bildiğine veya davalının çek iktisabında kötü niyetli olduğuna dair somut delil bulunmadığından istirdat talebinin yerinde olmadığı; menfi tespit talebine ilişkin kararın kesinleştiği gerekçesiyle,çekin istirdatı ve kötüniyet tazminatı talebinin reddine;menfi tesbit talebi bakımından yeniden karar verilmesine yer olmadığına reddedilen istirdat talebi vekalet ücreti olarak 27.000-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine karar verilmiştir.
 
@@ -146,6 +154,8 @@ Başsavcılığı'nın 2020/97807 esas sayılı dosyasında soruşturma yapıld�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197778100)
 
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; İİK'nın 72. maddesi kapsamında, icra takibine konu bono yönünden bedelsizlik iddiasına dayalı olarak menfi tespit ve ödemenin istirdatı istemine ilişkindir.İlk derece mahkemesi tarafından davanın reddine karar verildiği, davacı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür. Dosyanın tetkikinde; İstanbul Anadolu 21. İcra Müdürlüğünün ... numaralı icra takibine konu 31/12/2019 düzenlenme tarihli, 15/01/2020 ödeme tarihli 550.000-TL bedelli bononun "nakden" kaydını içerdiği, davacının lehtar, keşidecinin dava dışı ... olduğu, arka yüzünde davacı isim ve imzasının yer aldığı, devam eden cirantaların dava dışı ..., ... A.Ş., .... Şti. olduğu ve en son hamil davalı şirkete ait kaşe ve imzanın yer aldığı, icra dosyasının tetkikinde, davalı/alacaklı şirket tarafından senette yer alan tüm cirantalara ve keşideciye yönelik olarak kambiyo takibinin başlatıldığı görülmüştür.
 6102 sayılı TTK'nın 778. maddesinin atfıyla bonolar yönünden uygulanması gereken TTK'nın 687. maddesinin; ''(1) Poliçeden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def’ileri başvuran hamile karşı ileri süremez; meğerki, hamil, poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.(2) Alacağın temliki yoluyla yapılan devirlere ilişkin hükümler saklıdır.'' şeklindeki düzenlemesi ışığında somut olaya bakıldığında, şahsi defilerin ciro yolu ile hamil olan davalıya karşı ileri sürülebilmesinin bononun iktisabında bile bile borçlunun zararına hareket etmiş olma şartına bağlı olduğu anlaşılmaktadır. Ancak dosya kapsamında davalının, bononun iktisabında bile bile borçlunun zararına hareket ettiği yönünde ispata elverişli delil bulunmadığı gibi dava dışı ...
@@ -158,6 +168,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 19/07/202
 
 ## Adana BAM 9. HD 2026/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197238500)
+
 Davacı vekili asıl dava dilekçesinde özetle, taraflar arasında tarla kiralama konusunda 570.000,00.TL'ye anlaşma sağlandığı, davacının bir kısım nakit ödemeler yaptığını, davalı tarafından tarladaki biberlere ilaç verilmediği için davacının zararının olduğu, davacı tarafından dava konusu çek davalıya ciro edilmesine rağmen teslim edilmediğini, kaybolduğu için İzmir 1. Asliye Ticaret Mahkemesi'nin 2020/... Esas sayılı dosyası ile çekin zayi davası açıldığı, ...
 
 …
@@ -167,11 +179,13 @@ Karar sayılı kararı), eldeki dava dosyasında davalı çek hamilinin çeki ik
 
 ## İstanbul BAM 46. HD 2026/288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196630000)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin davalılardan ... ile 09/09/2016 tarihinde İstanbul İli, ...
 
 …
 
-Davalı ... vekili cevap dilekçesinde özetle; Davacı ... ... ile müvekkili ... arasında inşaatta kat karşılığı daire almak amacıyla anlaşılmış fakat inşaat hukuki sebeplerden ötürü tamamlanamadığını, müvekkili inşattın tamamlanamamasından dolayı davacının mağdur olmaması adına, davacıya 80m2 daire arsa payı vermeyi teklif etmiş ve davacı bu teklifi kabul ettiğini, müvekkili davacıya verilecek arsa payının karşılığı olmak üzere, borçlunun davacı ... ... , kefilin ... Kurçemli olduğu birden fazla düzenlendiğini, ...
+Davalı ... vekili cevap dilekçesinde özetle; Davacı ... ... ile müvekkili ... arasında inşaatta kat karşılığı daire almak amacıyla anlaşılmış fakat inşaat hukuki sebeplerden ötürü tamamlanamadığını, müvekkili inşattın tamamlanamamasından dolayı davacının mağdur olmaması adına, davacıya 80m2 daire arsa payı vermeyi teklif etmiş ve davacı bu teklifi kabul ettiğini, müvekkili davacıya verilecek arsa payının karşılığı olmak üzere, borçlunun davacı ... ... , kefilin ... olduğu birden fazla düzenlendiğini, ...
 
 …
 
@@ -182,6 +196,8 @@ Davalı ... vekili cevap dilekçesinde özetle; Davacı ... ... ile müvekkili .
 Bu itibarla; davacının istinaf talebinin dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve 6100 sayılı HMK 355. maddedeki, kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde yapılan inceleme neticesinde; özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre istinaf talebinin HMK/353.1.b.1 maddesi gereğince esastan reddine karar vermek gerektiği kanaatine varılmakla …
 
 ## İstanbul BAM 16. HD 2026/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193438300)
 
 Davacı vekili dava dilekçesinde özetle; İcra takibine konu edilen ve.... Şti. Tarafından keşide edilen çekin de aralarında bulunduğu 7 adet çekin 02/09/2022 tarihli .... ve ... sıra numaralı tahsilat makbuzu ile .......Şti'ye teslim edildiğini, teslim edilen çeklerden 2 adet çekin kaybolduğunu, dava konusu 31/10/2022 tarihli çek hakkında zayi nedeniyle iptal davası açıldığını ve ödeme tarihinde bankaya ibraz edilmesi üzerine çalındığının anlaşıldığını, İstanbul 9.
 

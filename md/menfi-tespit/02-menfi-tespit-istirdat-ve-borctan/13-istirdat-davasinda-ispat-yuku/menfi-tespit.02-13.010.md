@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973317100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 19/10/2021 tarih ve 2019/990 Esas - 2021/946 Karar sayılı kararında;"...Dava, takibe konu çekler nedeni ile borçlu olunmadığının tespiti istemine ilişkindir. İstanbul Bölge Adliye Mahkemesi 13.
 
 …
@@ -32,10 +34,14 @@ Hukuk Dairesi'nin 2022/2251 Esas 2023/4410 Karar sayılı 12/07/2023 tarihli ila
 
 ## İstanbul BAM 3. HD 2023/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897398900)
+
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre, Dava, kaçak elektrik fatura bedellerinin istirdat-alacak talebine yöneliktir. Menfi tespit davasında ispat yükü kural olarak davalıya düşer. Her iki taraf da, ispat yükünün kime düştüğünü gözetmeden, delil göstermişler ise, bu halde hakim öncelikle ispat yükünün hangi tarafa düştüğünü araştırmadan, ilk önce tarafların gösterdikleri delilleri incelemekle yükümlüdür. Tarafların gösterdikleri delillerin hakime dava hakkında bir kanaat vermemesi halinde, ispat yükünün hangi tarafa düştüğünün tespiti ile, uyuşmazlık konusu vakıanın ispatını istemesi gerekir. Somut olayda, davacı davalı borcu olmadığını ileri sürdüğünden, alacağın varlığını ispat yükünün davalıya ait olduğu açıktır. Alınan kök ve ek raporda;davacının mevzuata uygun kesilen enerjiyi sözleşmesiz ve kaçak olarak mükerrer şekilde kaçak elektrik kullandığı, buna dair tutanak ve tahakkukların incelendiği, davacının kaçak elektrik kullandığı ve ilgili yönetmelik hükümleri gereği hesaplama yapıldığı belirtilmiştir.
 Bu kapsamda alınan kök bilirkişi raporunda , davalının dava konusu kuruma kayıtlı sayaç üzerinden sözleşmesiz enerji kullanmak ve dağıtım lisansı sahibi tüzel kişinin ilgili mevzuata uygun olarak kestiği elektrik enerjisini, davacının mücbir sebep halleri dışında açmak suretiyle ‘’Kaçak Elektrik Tüketimi” yaptığı,buna göre yönetmelik hükümleri açısından ,06.02.2020 tarih ve ... seri No.lu Kaçak/Usulsüz Elektrik Kullanım Tespit tutanağı için davacıya tahakkuk ettirilen 8.274,25 TL tutarlı fatura ve 11.03.2020 tarih ve ... seri No.lu No.lu Kaçak/Usulsüz Elektrik Kullanım Tespit tutanağı için davacıya tahakkuk ettirilen 10.606,56 TL tutarlı faturaların EPDK’nın kurul kararları ile belirlenen tarifelere uygun olduğu,11.09.2020 tarih ve ... seri nolu Kaçak/Usulsüz Elektrik Kullanım Tespit Tutanağına için davacıya tahakkuk ettirilen faturada Enerji fonu, TRT Fonu ve BTV vergilerinin mükerrer olarak hesaplandığı davacının 22.09.2020 tarihinde ödemiş olduğu faturadan 73.02 TL alacaklı olduğu belirlenmiştir.
 
 ## İstanbul BAM 16. HD 2023/1570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960409300)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 6.Asliye Ticaret Mahkemesi'nin 28/10/2021 tarih ve 2021/319 Esas - 2021/972 Karar sayılı kararıyla; "...İİK'nın 72. maddesi uyarınca açılan menfi tespit davalarında ispat yükü kural olarak, takip alacaklısı olan davalıya aittir. Menfi tespitin konusu kambiyo senedinden dolayı borçlu olmadığının tespiti olması halinde ise ispat yükü senedin bedelsiz olduğunu iddia eden tarafa yani davacıya aittir.
 
@@ -49,6 +55,8 @@ Davaya konu icra dosyasının alacaklısının dava dışı ... olup, davacı ta
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940492700)
 
 Dava, çek nedeniyle borçlu olmadığının tespiti talebine ilişkindir.
 
@@ -64,6 +72,8 @@ olmadıklarının anlaşıldığı, iş makinelerinin davalı ... tarafından di
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926866900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalı ...'in usul ve yasaya uygun olarak tutulmuş ticari defterlerinin sahibi lehine delil kudretine haiz olup, davalı ... şirketi ile davalı ... arasındaki faktoring işleminin usule ve yasaya uygun olarak yapıldığı, davacı ...’a düzenlenen 25/11/2016 tarihli, 6.501,80-TL tutarlı faturaya dayalı olarak faktoring işlemi yapıldığı, dava konusu çeke dayalı işlemin yapıldığı tarih 05/12/2016 olup, çeklerin çalındığı tarihin 02/12/2016 sonrası ve ödeme yasağı karar tarihinin 14/12/2016 öncesine isabet ettiği, çek üzerinde davacının cirosunun bulunduğu ve imza inkarında bulunulmadığı, çek üzerinde ciro silsilesinde kopukluk bulunmadığı, davacı ile diğer davalı ... tarafından ticari defterlerin bilirkişi incelemesine sunulmayarak ticari ilişki bulunup bulunmadığı hususunun ispat edilemediği, İstanbul C.
 
@@ -93,6 +103,8 @@ Tarafların istinaf nedenlerine göre; mahkemece tarafların isticvabı ile taki
 
 ## İstanbul BAM 14. HD 2023/1189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917443600)
+
 Dava, Kambiyo senedinden kaynaklanan menfi tespit ve alacak isteğine ilişkindir.
 
 …
@@ -105,6 +117,8 @@ AŞ yönünden de istirdat talebinin kabulü gerektiği ileri sürülerek karar 
 HÜKÜM: Yukarıda açıklanan gerekçelerle; A-Davacı vekilinin istinaf başvurusu yönünden: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 44. HD 2023/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951667000)
 
 İcra Müdürlüğü'nün ... esas sayılı dosyası ile icra takibine geçildiğini, davalı tarafın davaya konu 3 adet çeki elinde tuttuğunu, müvekkile iş bu çekler karşılığında herhangi bir ürün vermediği gibi çekleri de müvekkile iade etmeyerek müvekkile karşı ''Karşılıksız Çek Keşide Etme Suçundan'' ceza davası açarak kötüniyetli hareket ettiğini, Türkiye şartlarında, yıllarca ticari alışverişte bulunan taraflar hizmet veya ürün alımı yapmak kastı ile çek veya avans olarak ödeme gönderip sonra hizmet veya ürün alındığını, gerçek borç miktarı ve ön ödemeli olarak davalı tarafa gönderilen çeklere karşı gerçekten bir ürün alınıp alınmadığının en hakiki tespiti ticarinin defterlerin bilirkişi marifetiyle incelenmesi olduğunu, ticari defterlerinin incelenmesini talep etmelerine rağmen yerel mahkemece delil taleplerinin reddedilerek davanın aydınlanmasına engel olunduğunu, her iki tarafın ticari defteri incelendiğinde gerçek borç miktarının ne olduğu ve müvekkilin davalı tarafa mal gelmeden göndermiş olduğu davaya konu çeklerin karşılığında herhangi bir ürün teslimi yapılmadığının görüleceğini, her iki tarafın da tacir olup ticari defter tutma zorunlulukları olduğunu, tüm bu nedenlerle istinaf
 başvurusunun kabulüne karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacı tarafından davalıya ait vermiş olduğu dava konusu çeklerin ön avans çeki olarak teslim edilmesine rağmen sipariş konusu malların davalı tarafından teslim edilmediğini, çeklerin iade edilmediğini ve bankaya ibraz edildiğini belirterek davacının davalıya dava konusu çeklerden dolayı borçlu olmadığının tespiti ve çeklerin istirdatına karar verilmesini talep ve dava etmiştir.Davacı cevaba cevap dilekçesinde davalı tarafından Büyükçekmece ... İcra Müd. ... E. sayılı dosyası ile icra takibi başlatıldığını, alacağın tahsil yoluna gidildiğini belirterek davanın kabulünü talep etmiştir.Büyükçekmece ... İcra Müdürlüğü'nün ...
@@ -136,6 +150,8 @@ Mahkemece yazılı gerekçeyle, Antalya 8.İcra Müdürlüğü'nün ... Esas say
 Diğer taraftan, davacının bedelsizlik iddiaları mahkemece değerlendirilmiş ve ispat külfetinin somut olayda yer değiştirdiğinden ve davalıların senet bedellerinin ödenmediğine ilişkin iddialarını ispat edemediğinden bahisle menfi tespit talebinin kısmen kabulüne karar verildiği görülmüştür.
 
 ## İstanbul BAM 54. HD 2023/1039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903914600)
 
 Mahkemece; menfi tespit davasında ispat yükünün kural olarak alacaklı da olduğu ancak kambiyo senetlerinin sebepten mücerret olduğundan, kambiyo senedinden dolayı borçlu olmadığının ispat yükümlülüğünün davalı borçluya ait olduğu, davacının malen kaydına göre malın teslim alınmadığını, senedin bedelsiz kaldığını yazılı delillerle ispatlayamadığı, davacının yemin teklifi ve davalı tarafından bononun iddiaya konu olayla bir ilgisinin bulunmadığına, bonodan dolayı alacaklı olduğuna yönelik yemini usulüne uygun olarak eda ettiği gerekçeleri ile, davanın reddine karar verilmiştir.
 Kararın davacı tarafça istinaf edilmesi üzerine, Dairemizin 17/01/2023 tarih 2023/52 esas 2023/79 karar sayılı kararı ile; davacının, davalı şirket ile yaptığı araç kiralama sözleşmesi uyarınca verildiğini iddia ettiği bono nedeniyle açılan menfi tespit/istirdat davasında, temel ilişkinin taraflar arasındaki taşınır kira sözleşmesine dayalı olduğu iddiası nedeniyle, uyuşmazlığın çözümünde görevli mahkemenin Sulh Hukuk Mahkemesi olduğu halde mahkemece görevsizlik kararı verilmesi gerekirken, işin esasına girilerek karar verilmesi hatalı olduğundan, istinaf başvurusunun değişik gerekçe ile kabulüne, kararın kaldırılmasına, karar gereğince yargılamanın devamı için dosyanın ait olduğu mahkemesine iadesine karar verilmiştir. Kararın kamu düzenine ilişkin olan görev hususu yönünden Dairemizce kaldırılması üzerine İstanbul 13. Asliye Ticaret Mahkemesinin 15/02/2023 tarih 2023/110 esas 2023/123 karar sayılı ilamı ile, mahkemenin görevli olmaması nedeniyle davanın dava şartı yokluğu nedeniyle usulden reddine, görevli mahkemenin İstanbul Anadolu Sulh Hukuk Mahkemesi olduğunun tespitine karar verilmiştir.

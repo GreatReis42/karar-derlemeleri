@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2019/3427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515598300)
+
 Davalı, davaya cevap vermemiştir.
 
 Mahkemece; "Dava; Hakem Heyeti kararının iptali istemine ilişkindir. Her ne kadar, davacı vekili itirazın iptali istemi ile mahkememize dava açmış ise de; dava tarihi itibariyle dava değeri 594,74 TL olan miktara bakmaya yetkili yerin Tüketici Hakem Heyetlerinin olduğu anlaşılmakla, açılan davanın reddine dair aşağıdaki şekilde hüküm kurulmuştur" gerekçesiyle, açılan davanın görev yönünden reddine karar verilmiştir.
@@ -38,11 +40,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Yargıtay Cumhuriyet Başsavcılığı
 
 ## Yargıtay 20. HD 2019/3395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512114900)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 ..... Mahkemesince; 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 70/3. Maddesinde "Taraflar tüketici hakem heyetinin kararlarına karşı tebliğ tarihinden itibaren 15 gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir" hükmü düzenlenmiştir.
 
 ## Yargıtay 13. HD 2019/2224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503451400)
 
 Davacı şirket vekili, taraflar arasında 05/01/2012 tarihinde akdedilmiş komisyon sözleşmesinin 4.maddesinin 1.fıkrası uyarınca, davalı kulübün, sözleşmede yazılı hizmetlerin karşılığında 20/01/2012 tarihinde net 90.000 Euro, 20/10/2013 tarihinde net 60.000 Euro, 20/10/2014 tarihinde net 60.000 Euro, 20/10/2015 tarihinde net 60.000 Euro temsilcilik ücreti ödemeyi kabul ve beyan ettiğini, ancak iş bu sözleşme uyarınca vadesi gelerek muaccel hale gelen 20/01/2012 ödeme tarihli 90.000 Euro alacağın 40.000 Euro'sunun ödenmediğini, ödenmeyen iş bu alacağın tahsili amacı ile başlatılan takibe davalının itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
@@ -55,6 +61,8 @@ Taraflarca yapılan sözleşmede yer alan tahkim şartı nedeniyle, birinci dere
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı kulüp yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486963100)
 
 Davacı; davalı çalışanlarına ve yakınlarına sağlık hizmeti sunulduğunu, davalının sunulan sağlık hizmet bedellerini ödenmediğini, davalı hakkında alacağın tahsili amacıyla ilamsız icra takibine başlandığını, davalının borca itiraz ederek icra takibini durdurduğunu, davalının itirazının haksız olduğunu ileri sürerek, itirazın iptali ile takibin devamına ve davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -71,6 +79,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen hükmün B
 
 ## Yargıtay 15. HD 2019/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487198500)
+
 Davacılar vekili, müvekkili davacılar ile yüklenici davalı şirket arasında 19.04.2011 tarih ve ... yevmiye numaralı “Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi” imzalandığını, davacıların büyük hissedarları olduğu arsa üzerine teknik şartnameye uygun şekilde anahtar teslim iş merkezinin yapılmasının üstlenildiğini, tesliminin ruhsattan itibaren 24 ay olarak kararlaştırıldığını, ruhsatın ise, sözleşmeden itibaren 4 ay içinde yüklenici tarafından alınacağının kararlaştırılmasına rağmen 30.09.2011 tarihinde ruhsatın alınmasına karşın, 24 aylık süre sonu olan 30.09.2013 tarihine kadar anahtar teslimini gerçekleşmediğini, kira kaybının söz konusu olduğunu, davalı aleyhine her bir davacı için şimdilik 1.000.000,00 TL olmak üzere 2.000.000,00 TL için iflas yolu ile takibe başlanıldığını, borçlunun takibe itiraz ettiğini ileri sürerek davalının itirazının kaldırılması ile iflas talebinin ilanına, takip borçlusunun borç ve fer’ilerini süresinde ödemediği taktirde, iflasın açılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili ise, taraflar arasında imzalanan sözleşmenin 42. Maddesi kapsamında sözleşmeden doğan uyuşmazlıkların hakem kurulu marifeti ile tahkim yoluyla çözümleneceğinin kararlaştırıldığını, bu nedenle davanın reddine karar verilmesini, ayrıca esastan da davanın reddi gerektiğini savunmuştur.
@@ -82,6 +92,8 @@ Esasında Yargıtay 19. Hukuk Dairesi'nin 13.10.2005 tarih 5976/10004 sayılı o
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 11. Hukuk Darise'nin 2017/1576 Esas ve 2018/102 Karar sayılı kararının kaldırılarak, yerel mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485398300)
 
 Davacı vekili, müvekkili ile davalılar arasında deniz taşıma sözleşmesi düzenlendiği, bu sözleşme kapsamında 29.500 USD'nin fazladan tahsil edildiğini, buna dayalı olarak davalılar aleyhine icra takibine girişildiğini ancak davalıların itirazı üzerine takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına, % 20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -97,6 +109,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabul
 
 ## Yargıtay 23. HD 2019/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495725400)
+
 Davacı vekili, taraflar arasında 07.09.2007 tarihinde yürürlüğe giren dağıtım sözleşmesinin davalının talebi ile 31.03.2011 tarihine kadar uzadığını, uzayan dönemde davalının müvekkili şirketi satın alma talebinde bulunduğunu, davalı tarafın sözleşme konusu ürünleri tedarik edememesi nedeni ile davacı şirketin maddi zarara uğradığını, davalı tarafın talebi ile davalı adına harcamalar yapıldığını, piyasaya indirimli ücretsiz ürünler verildiğini ve bunların nakliye masraflarını karşıladığını, buna ilişkin 6 adet faturanın tebliğ edildiğini, bunun üzerine takip başlatıldığını, davalı taraf ile sözleşme yapıldığı 2007 yılında diğer tüm içki markaları ile yapılan sözleşmelerin feshedildiğini, davalı tarafın gümrük müfettişleri tarafından düzenlenen raporlar ile vergi kaybına neden olduklarının tespit edildiğini bu nedenle ......’ye içki ithal edemez duruma geldiklerini ileri sürerek davalının haksız itirazının kaldırılarak iflasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekilli, faturalara süresinde itiraz edildiğini ve faturaların sözleşme hükümlerine aykırı olduğunu, sözleşmenin 3. maddesine göre kendiliğinden sona erdiğini, davacı hisselerinin alınmasına yönelik olarak yapılan görüşmelerinin gerektiği gibi yapılmadığını ve böyle bir inanç yaratılmadığını, davacının tahkim şartına uymadığını, taraflar arasındaki sözleşmenin C bendinde Gümrük ile ilgili risklerin tanımlandığını, davacı tarafın zincir mağazalara ile ticari ilişkiye girebilmesinin ancak davacının onayı ile olabileceğini, davacının 09.02.2011 tarihli yazısında “sözleşmesel olarak söz konusu faturalarda ödeme yükümlülüğünün olmamasını” kabul ettiğini savunarak davanın reddini istemiştir.
@@ -110,6 +124,8 @@ Bu durumda davacının öncelikle tahkim mahkemesinde alacağının varlığın�
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/12627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695439800)
 
 Davacı, davalı ... ile imzalanan protokol gereğince ... İlçesi’nde bulunan Harbiye İlköğretim Okulu’nun yıkılarak yerine bağış olarak 40 derslikli bodrum katları otopark olacak şekilde yeni okul yapılması ve otoparkın 10 yıl süre ile davalı ...’nin işletmeciliğine verileceği hususunda anlaşıldığını, otopark ücretlerinin üçer aylık kiralar halinde ödenmesi yönündeki protokolün İl Genel Meclisinin 07.02.2008 tarih ve 83 sayılı kararına göre düzenlendiğini ve ... Belediye Başkanlığınca da imzalanarak yürürlüğe girdiğini, otoparkın 1.6.2009 tarihinde işletmeye açıldığını, işletme bedeli talep edilmesine rağmen ödenmediğini, alacağın tahsili amacıyla başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -130,9 +146,13 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün B
 
 ## Yargıtay 11. HD 2018/6686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452044300)
+
 HMK'nın 412/1. maddesine göre tahkim, uyuşumazlığın tamamının veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda tarafların yaptıkları bir anlaşma olup alternatif uyuşmazlık çözüm yollarından birisidir ve ilk itiraz olarak ileri sürüldüğünde mahkemenin görevi sona erip uyuşmazlığın hakemde görülmesi gerektiğinden verilen karar usul hukuku anlamında görevsizlik kararı niteliğindedir.
 
 ## Yargıtay 12. HD 2018/6672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429500900)
 
 Alacaklı idare tarafından, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/b-1.cümlesi gereğince ilam hükmünde olan 30.06.2014 tarihli Hakem Kurulu kararının ... 1.Asliye Ticaret Mahkemesi'nin 02.10.2014 tarih ve 2014/590 Esas, 2014/669 Karar sayılı icra edilebilirlik belgesi ile yargılama gideri ve vekalet ücreti alacağı yönünden ilamlı icra takibine konu edildiği, borçlu şirketler tarafından, hakem kurulu kararının yargılama giderine ilişkin hüküm fıkrasının eda hükmünü içermediği, taraflarından yatırılan giderlerin ayırt edilmeden takip başlatılarak alacağa faiz talep edildiği gerekçesi ile şikayette bulunulduğu, mahkemece, iflas erteleme tedbir kararı gereğince ... Tic. A.Ş. yönünden takibin iptaline karar verildiği anlaşılmaktadır.
 
@@ -141,6 +161,8 @@ Alacaklı idare tarafından, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/
 Takip borçlusu .... Şti. ilama aykırı düzenlenen takibin iptalini talep etmiş olup, dilekçesinde lehine verilen iflas erteleme tedbir kararını istemine dayanak olarak belirtmemiş ise de belirtmişse de bu husus talebe bağlı olmaksızın re'sen dikkate alınır. Mahkemenin bu borçlu yönünden iflas erteleme tedbir kararının takip öncesi verilmesi ve kararda tüm takiplerin durdurulması nedeniyle bu kararı re'sen dikkate alıp borçlu yönünden takibin iptaline karar verilmesi usul ve yasaya uygun olup alacaklının temyiz itirazlarının reddedilerek hükmün onanması gerekirken yazılı gerekçe ile hükmün bozulması yönündeki Dairemizin sayın çoğunluğunun görüşüne katılamıyorum. 25.06.2018 …
 
 ## Yargıtay 3. HD 2018/5023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423909300)
 
 Davacı vekili; davalının elektrik abonesi olduğunu, kullandığı elektrik nedeniyle borçlarını ödemediği için icra takibi başlatıldığını, davalının haksız bir şekilde itiraz ettiğini belirterek; itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.Davalı; dava konusu borçla ilgisinin bulunmadığını, aboneliğin 1997 yılında yapıldığını, o tarihte 13 yaşında olduğunu, kendi kullandığı aboneliğin babası adına kayıtlı olduğunu, isim benzerliğinden hata yapılmış olabileceğini savunarak davanın reddine ve kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -153,6 +175,8 @@ Takiple dolayısıyla İcra Hukukunun kendine özgü kuralları ile sıkı sık�
 “Tüketici Sorunları Hakem Heyetlerinin (Başkan ve Üyelerinin); yargı organlarının ve mensuplarının Anayasada belirtilen niteliklere sahip olmaması nedeniyle bu heyetlerin mahkeme niteliğini taşımadığına” hükmetmiştir.O halde; Tüketici Sorunları Hakem Heyetlerinin “mahkeme” niteliğini taşımadıkları da dikkate alınarak; dava konusu uyuşmazlığın (itirazın iptali davasına bakma) Tüketici Sorunları Hakem Heyetinin görevi kapsamına bulunmaması karşısında; mahkemece, işin esasına girilerek, varılacak sonuca göre bir karar vermek gerekirken, yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi doğru görülmemiş ve bozmayı gerektirmiştir.SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 10.05.2018 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2018/4821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425226300)
 
 Davacı, davalı ...’ın vekili olarak takip ettiği tahkim davasında verilen Hakem Kurulu Kararı’na istinaden diğer davalı şirket aleyhine ... 32. İcra Müdürlüğü’nün 2014/9737 e. sayılı dosyası ile ilamlı icra takibi başlattığını, icra emrinin diğer davalı şirkete gönderilmesi üzerine davalının başka bir vekille anlaştığını ve kendisini azlettiğini, yapılan azlin haksız olması nedeniyle vekalet ücretlerinin tahsili amacıyla davalılar aleyhine ...
 
@@ -171,6 +195,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün 
 
 ## Yargıtay 4. HD 2018/4463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424933300)
+
 Davalı, davanın reddedilmesi gerektiğini savunmuştur.
 
 Mahkemece; ... Disiplin Talimatının 60/3 maddesi uyarınca tahkim kurulu kararının verildiği tarih itibari ile kesin olması itibarıyla itirazın iptaline, Disiplin Kurulu ve Tahkim Kurulu kararlarındaki miktarın likit nitelikte olduğu gerekçesiyle alacak miktarının %20’si oranında icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
@@ -183,6 +209,8 @@ SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenle, h�
 
 ## Yargıtay 3. HD 2018/2749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419346300)
+
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
 
 Mahkemece; hakem sıfatı ile yapılan yargılama sonucunda, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -193,6 +221,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; 3533 sayılı 
 
 ## Yargıtay 13. HD 2018/2421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417410300)
+
 Taraflar arasındaki hakem kurulu kararına itiraz-itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın reddine birleşen davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı-karşı davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
 
 …
@@ -200,6 +230,8 @@ Taraflar arasındaki hakem kurulu kararına itiraz-itirazın iptali davasının 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2018/948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409106700)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -211,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığı�
 
 ## Yargıtay 19. HD 2018/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409110000)
+
 Mahkemece, hakem heyeti kararının tebliğinden itibaren 15 günlük hak düşürücü süre içerisinde dava açılmadığı gerekçesiyle davanın süre yönünden reddine karar verilmiş, bu karar yürürlükteki mevzuata aykırı olduğu gerekçesiyle Yargıtay Cumhuriyet Başsavcılığı tarafından kanun yararına temyiz edilmiştir.
 
 Dava, tüketici hakem heyetinin kararına yapılan itirazın iptaline ilişkin tüketici mahkemesi kararının kanun yararına bozulması istemine ilişkindir. Dosyanın incelenmesinde, davacının dava dilekçesi ile sehven Yenişehir Kaymakamlığı Tüketici Hakem Heyeti Başkanlığına ait 14.9.2015 tarihli ve 20111 sayılı kararın itirazen incelenerek iptali istenmiş ise de; dosyada mevcut ... Kaymakamlığı Tüketici Hakem Heyeti Başkanlığına ait 14.9.2015 tarih ve 20111 sayılı kararda şikayet edenin davalı olarak gösterilen ... olduğu, karar tarihi ve talep miktarınında davacı bankanın dava dilekçesinde belirttiği tarih ve miktarda olduğu görülmüştür. Mahkemece Yenişehir Kaymakamlığından getirtilerek süre yönünden reddine dair verilen kararın içeriğinden ise söz konusu kararın şikayetçisinin ... isimli dava dışı başka bir kişi olduğu ve yine tarih ve miktarının da dava dilekçesinde belirtilenden farklı olduğu anlaşılmış olup, mahkemece HMK’nın 31. maddesi gereğince davacı bankaya dava dilekçesi açıklattırılmak suretiyle talebi tam olarak belirlendikten sonra hüküm tesisi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı bulunmuştur.
@@ -218,6 +252,8 @@ Dava, tüketici hakem heyetinin kararına yapılan itirazın iptaline ilişkin t
 SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığı’nın 13.7.2016 gün ve 2016/235316 sayılı kanun yararına bozma talebinin kabulü ile HMK’nun 363/2. maddesi gereğince hükmün, hukuki sonuçları kalkmamak koşulu ile kanun yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403672200)
 
 Davacı vekili, müvekkili şirketin ... dışından hayvan yemi ihracat-ithalat eden bir firma olduğunu, yükün Rusya Limanından yüklendiğini, yükü gemi kaptanının hasarsız olarak teslim aldığını, söz konusu yükün ... limanında tahliyesi anında yükün kullanılmaz hale geldiğinin görüldüğünü, müvekkili şirketin davalıdan ... 1352/1-h maddesi gereği deniz alacağı bulunduğunu, yükün taşıma sırasında kullanılmaz hale geldiğini, yükün bu hale gelmesinde davalının sorumlu olduğunu ileri sürerek başlatılan icra takibine vaki haksız itirazın iptalini, karşı tarafın %20 inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
@@ -234,6 +270,8 @@ Dava, deniz alacağı için başlatılan icra takibine vaki itirazın iptali dav
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/14650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391153900)
 
 Mahkemece; tüketici hakem heyetine müracaat edilip uyuşmazlıkla ilgili olarak bir karar almadan icra takibi yapılamayacağı gibi, tüketici mahkemesinde de dava açılamayacağı, buna rağmen icra takibi yapılması ve icra takibine itiraz edilmesi halinde ise, itirazın iptali istemiyle tüketici hakem heyetine müracaat edilemeyeceği gerekçesiyle dosya üzerinden yapılan inceleme sonucu ... Tüketici Sorunları Hakem Heyetinin 08.02.2016 tarihli ve 0579.2016/1481 sayılı kararına karşı yapılan itirazın reddine karar verilmiş, hüküm süresi içinde davacı vekili tarafından temyiz edilmiştir.
 

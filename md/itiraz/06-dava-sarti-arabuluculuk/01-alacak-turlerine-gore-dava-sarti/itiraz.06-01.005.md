@@ -43,6 +43,8 @@ Aydın Asliye Ticaret Mahkemesi'nin 08/01/2026 tarih ve 2024/469 Esas 2026/13 Ka
 
 ## Adana BAM 3. HD 2026/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196946200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının davalı sigorta şirketi nezdinde ... poliçe no'lu karayolları zorunlu mali mesuliyet sigorta poliçesinde sigorta ettiren olarak bulunmadığı, poliçeye konu ... plaka sayılı aracın işleteninin dava dışı ... olduğu, Karayolları Zorunlu Sorumluluk Sigortası Poliçe Genel Şartlarının B.4/2 maddesi ve 2918 sayılı Karayolları Trafik Kanunun 95. maddesi uyarınca davalı sigorta şirketinin üçüncü kişilere ödediği tazminat nedeniyle sigorta ettirene rücu edebileceği anlaşılmakla davanın kabulü ile, davacının ... Genel İcra Müdürlüğünün...
 
 …
@@ -81,6 +83,8 @@ Asıl davada davalı-Birleşen davada davacı vekilinin ilk derece mahkemesi kar
 …
 
 ## İstanbul BAM 3. HD 2026/699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202912800)
 
 Davalı vekili cevap dilekçesinde özetle;
 Öncelikle dava konusu edilen 2024/71982 E.sayılı MTS icra takip dosyasının Ankara Abonelik Sözleşmeleri İcra Dairesinde başlatıldığını, daha sonrasında yürütülen arabuluculuk görüşmelerinin de Ankara Arabululuk Bürosu tarafından yapıldığını, yine davalı müvekkilin adresinin Ankara olduğu gibi içeriği kabul edilmeyen fatura adreslerinin de Ankara’da olduğunu, davacının yetki sözleşmesinde belirlenen yer mahkemesi dışında seçimlik hakkını kullanmış ve icra takibini Ankara’da başlatmış olduğundan , artık yetkili mahkemenin Ankara Mahkemeleri olduğunu, öncelikle yetki itirazlarının kabulü ile yetkisizlik kararı verilmesi gerektiğini, müvekkilinin davacı tarafından düzenlenen taahhüt çıkış bedeli faturasına itiraz ederek iade faturası düzenlediğini, bu itirazın da davacı tarafça kabul edildiğini, davacının açık kabulü sonrası müvekkile aynı konuda daha yüksek bir fatura düzenlemesinin açıkça hukuka aykırı olduğunu, davacı tarafça müvekkil şirket için 31/08/2023 tarihli ... fatura sıra numaralı 3.440.648,10-TL bedelli son ödeme tarihi 11/09/2023 olarak belirlenen e-faturanın müvekkile tebliğ edilmiş olup, işbu fatura içeriğinde yer alan taahhüt çıkış bedeli 2.083.994,52-TL ve (+/-) tutar
@@ -129,6 +133,8 @@ Her ne kadar mahkemece arabuluculuk dava şartı gerçekleştiğinden bahisle ya
 İSTANBUL ... ASLİYE TİCARET MAHKEMESİ'nin ..../12/2021 tarih, 2016/... Esas, 2021/.... Karar sayılı kararının KALDIRILMASINA …
 
 ## Diyarbakır BAM 6. HD 2026/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207244500)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; davalı tarafın davaya cevap dilekçesi ile süresi içinde zamanaşımı def'inde bulunduğu, davacının üçüncü kişiye ödeme yaptığı tarihten itibaren 2 yıl içinde sigortalısına rücu etmesi gerektiği, iki yıllık rücu zamanaşımı süresi ödemenin yapıldığı ..... tarihinden başlamakta olup, söz konusu tarih üzerinden 2 yıl içinde, ..... tarihinde icra takibinin açıldığı, icra takip tarihi olan ..... tarihinde zamanaşımı süresinin kesildiği, icra takibi borçlunun itirazı ile durduğundan, davacının en geç takip tarihinden itibaren 2 yıl içinde alacak veya itirazın iptali davası açması gerektiği, buna göre davacının dava açmak için son gününün ..... olduğu, davacının arabulucuya başvurduğu, sürecin ..... tarihinde başladığı, son tutanağın ..... tarihinde düzenlendiği, yani ara buluculuk sürecinin 52 gün sürdüğü, buna göre davacının işbu davayı açmak için son gününün ..... + 52 gün = ..... tarihi olduğu, oysa işbu davanın ..... tarihinde açıldığı, her ne kadar icra dosyasında borçlunun itiraz evrakı, davacıya tebliğ edilmemiş ise de itirazın iptali davası açmak için hak düşürücü sürenin başlamamasının, özel kanunda düzenlenen zamanaşımı
 süresinin işlemesine engel olmadığı gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
@@ -208,6 +214,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## Tekirdağ BAM 4. HD 2026/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207566600)
+
 Davacı vekili sunduğu istinaf dilekçesinde özetle; takibe konu ipoteğin ............. firmasının ticari nitelikteki kredi borçları ile ......... ve ...................'nun bireysel nitelikteki borçlarının teminatını oluşturduğu, ipoteğin bölünmezliği ilkesi gereğince tek ipotek hakkında birden fazla takip başlatılamayacağından hem ............'un ticari nitelikteki borçları hem de şahısların bireysel nitelikte borçları hakkında tek bir ipoteğin paraya çevrilmesi yoluyla icra takibi başlatıldığını, takibe konulacak borçlar arasında davalılardan bir kısmının tüketici niteliğindeki borçlarını da kapsadığından ipoteğin paraya çevrilmesi yoluyla ilamsız icra takibi yolu seçildiğini, tüketici dava arabulucuk başvuru yapılarak tüketici arabuluculuk anlaşamama tutanağı tutulup akabinde tüketici mahkemesinde dava açıldığını, Arabuluculuk Daire Başkanlığı'nın sitesindeki görüşler bölümünde arabuluculuk sürecinin anlaşamama hali ile yani olumsuz sonuçlandığı hallerde seçilen arabuluculuk türünün bir önemi bulunmadığına işaret edildiğini, davalı borçluların borcu ödemek veya anlaşmak niyetinde olmadıklarının en baştan belli olduğunu, ticari arabuluculuk tutanağı tutulsaydı da anlaşma
 olmayacağı, anlaşamama olarak biten sürecin adı nedeni ile davanın usulden reddine karar verilmesinin hakkaniyete ve usul ekonomisine aykırı olduğunu belirterek, hükmün kaldırılmasını talep etmiştir.
 
@@ -216,6 +224,8 @@ olmayacağı, anlaşamama olarak biten sürecin adı nedeni ile davanın usulden
 Tüm bu mevzuat hükümlerine göre; yukarıda açıklandığı şekilde usule tabi arabuluculuğun dava şartı olarak düzenlendiği hallerde bu yola gidildikten sonra, yargılama aşamasında başka bir Mahkemenin görevli olduğundan bahisle görevsizlik kararı verilmesi halinde, dava şartı arabuluculuğun türünün değiştiğinden bahisle usulden ret kararı verilmesinin usul ekonomisi ve HUAK'ın temel ilkelerine aykırı olacağı, özellikle somut olayda arabuluculuk görüşmelerine katılmayan ve arabulucunun yetkisine de itiraz hakkı olduğu halde bunu ileri sürmeyen davalıların yerine geçecek şekilde yorumlanmasının mümkün olmadığı kanaatine varılarak, davacı vekilinin istinafı yerinde bulunmuştur.
 
 ## İstanbul BAM 12. HD 2026/563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200360600)
 
 İLK DERECE MAHKEME KARARI: Davaya konu genel kredi sözleşmesi ve kefalet sözleşmelerinin mülga 818 sayılı BK nın yürürlükte olduğu 16/12/2011 tarihinde akdedildiği, 6101 sayılı kanunun 1. maddesinin son cümlesi gereği kefalet sözleşmesinin sona ermesiyle ilgili olarak 6098 sayılı TBK hükümlerinin uygulanacağı,TBK nın 598/3. maddesinde ''Bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak 10 yılın geçmesiyle kendiliğinden ortadan kalkar.'' denildiği, 16/12/2021 tarihi itibariyle tüm davalılar için kefaletin kendiliğinden ortadan kalktığı, hak düşürücü süre olması nedeniyle zaman aşımı süresinden farklı olarak durması ya da kesilmesinden de bahsedilemeyeceği, ....
 İcra Dairesinin Müdürlüğünün ... esas sayılı dosyasında icra takibinin 19/04/2022 tarihinde başlatıldığı, arabuluculuk sürecinin yine hak düşürücü süreden sonra 19/07/2022 - 02/08/2022 tarihleri arasında olduğu, eldeki davanın 04/11/2022 tarihinde açıldığı, hasılı davalılar için kefaletin sona erdiği 16/12/2021 tarihinden sonra takibin ve davanın açıldığı, bu itibarla takip tarihi olan19/04/2022 itibariyle hak düşürücü sürenin dolduğu gerekçesiyle davanın reddine karar verilmiştir.

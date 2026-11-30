@@ -372,7 +372,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83590800)
 
-Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre velayeti anneye bırakılan 30.07.2001 doğumlu küçük Makbule Ümran için takdir edilen iştirak nafakası azdır. Mahkemece Medeni Kanunun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre velayeti anneye bırakılan 30.07.2001 doğumlu küçük ... için takdir edilen iştirak nafakası azdır. Mahkemece Medeni Kanunun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
 ## Yargıtay 2. HD 2013/29193 K.
 

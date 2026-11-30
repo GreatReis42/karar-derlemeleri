@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
+
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1.
 
 …
@@ -34,6 +36,8 @@ gerekçesiyle yetkili icra dairesinde yapılmış geçerli bir icra takibinin va
 Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -63,6 +67,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2021/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
+
 4\.
 
 …
@@ -82,6 +88,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2012/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
 
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
@@ -157,6 +165,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davalarda davac
 
 ## Yargıtay 9. HD 2025/6143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174507400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ... ile bağı olan ...Belediye Gençlik Spor Kulübünde (Kulüp) 2020/2021 sezonlarında sporcu olarak çalıştığını, Mart 2021 6.000,00 USD bakiye ücret alacağı ile Nisan 2021 12.000,00 USD, Mayıs 2021 12.000,00 USD, Haziran 2021 12.000,00 USD ücret alacakları olmak üzere toplam 42.000,00 USD ücreti ve takımın asist sıralamasında ilk üçte bitirmesinden kaynaklanan 5.000,00 USD prim alacağı olduğunu, bu alacaklarının tahsili için icra takibi başlatıldığını, davalı tarafından takibe haksız olarak itiraz edilerek takibin durduğunu iddia ederek itirazın iptalini talep etmiştir.
 
 …
@@ -172,6 +182,8 @@ Uyuşmazlık, dava şartının gerçekleşip gerçekleşmediği, tahkim şartın
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182185300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen Ortak Transit Sistemi Sözleşmesi kapsamında davalının taşıyıcı müvekkiline ücreti mukabilinde kendi sisteminde üzerinden Ortak Transit Sistemini kullanmasına izin verdiğini, müvekkilinin dava dışı gönderici ile taşıma anlaşması yaptığını, emtiaları belirlenen şart ve koşullarda İspanya’daki alıcısına teslim ettiğini, davalının dava dışı İspanya Gümrük Müdürlüğü’ne yaptığı ödemelerden müvekkiline husumet yöneltilemeyeceğini, taşıyıcı müvekkilinin gümrük işlemlerini yapmadığını bu işlemlerin gönderici ve alıcı tarafından yapıldığını, hakem kurulu kararının kamu düzenine aykırı olduğunu, tahkim davasına konu talebin zamanaşımına uğradığını, itirazın iptali davasının tahkim yargılamasına konu edilemeyeceğini, itirazın iptali olarak açılan davada talep sonucunun değiştirilmesinin mümkün olmadığını, davalı hakkında kötüniyet tazminatına hükmedilmesi gerekirken reddedilmesinin hatalı olduğunu, bilirkişi raporunda yapılan hesaplamalarda hatalar yapıldığını, davalının sigorta şirketinden tüm zararını tazmin etmesine rağmen aynı bedelleri hakkı olmamasına rağmen mükerrer olarak talep ettiğini ileri sürerek; ....
 
@@ -190,6 +202,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 11. HD 2025/3436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166211100)
+
 İlk Derece Mahkemesince 09.07.2021 tarihli ek karar ile tamamlama talebinin kısmen kabulü ile Mahkemenin 2011/233 E., 2021/8 K. sayılı ve 12.01.2021 tarihli gerekçeli kararına "19-Birleşen Kadıköy 2. Asliye Ticaret Mahkemesi'nin 2012/170 Esas ve 2012/874 karar sayılı dosyasında karşı davada peşin yatırılan karar ve ilam harcı 2.167.958,75 TL'nin davalı ... .
 
 …
@@ -201,6 +215,8 @@ Karşı davada her ne kadar sözleşmeler arasında bağlantı var ise de; tahki
 SONUÇ:Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle asıl davada davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2025/3410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159096000)
 
 Davacı vekili; müvekkili ile davalının akraba olup davacının davalıya 112.000,00 TL borç para verdiğini, davalının davacıya konfeksiyon sektöründe iş yapmayı teklif ettiğini, buradan gelecek para ile 112.000,00 TL'yi ödeyeceğini beyan edip tarafların eşleri üzerinden bir şirket kurarak konfeksiyon sektöründe işe giriştiklerini, ancak davacının konfeksiyon sektörünü bilmemesi nedeniyle gelir elde edemediklerini ve 112.000,00 TL'nin de ödenmediğini, tarafların tahkim yolunu seçtiklerini, sözleşmenin tarafların tanıdığı ve güvendiği bir avukat tarafından gerçekleştirildiğini, tahkim sözleşmesi uyarınca yapılan yargılama sırasında, davalı tarafın 04.11.2013 tarihli duruşmada imzalı beyanı ile konfeksiyon işi dışında davacıya 112.000,00 TL borcu olduğunu beyan ettiğini, yargılama sonunda 112.000,00 TL'nin tahkim sözleşmesi dışında tutularak bu hususta hüküm oluşturulmadığını, davalı tarafa çekilen ihtardan bir sonuç alınamaması üzerine başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 

@@ -37,6 +37,8 @@ Asıl ve birleşen davalarda davacılar vekilinin temyiz itirazlarının kabulü
 
 ## Yargıtay HGK 2026/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033000)
+
 Bu noktada belirtmek gerekir ki icra mahkemelerinin takip hukukuna ilişkin kararları maddi anlamda kesin hüküm oluşturmadığından genel mahkemelerde açılan davalarda kesin hüküm tartışmasına konu edilmez ise de takip hukuku bakımından birbirlerine kesin hüküm oluşturabilir. Aynı takip dosyasında veya aynı alacak için daha sonra yapılan takip dosyasında, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmiş olması koşuluyla sonraki icra mahkemesi kararları için (şikâyet, itirazın kaldırılması) kesin hüküm teşkil ederler (Baki Kuru, Hukuk Muhakemeleri Usulü, İstanbul, 2001, C. V, s.5043-5044).
 
 …
@@ -68,6 +70,8 @@ Bu konuda genel mahkemelerde dava hakkının saklı olduğu da İcra İflas Kanu
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -89,6 +93,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2025/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179641200)
+
 Davacı vekili; müvekkili ile dava dışı ... İnşaat Maden Petrol Üretim Nakliyat Hizmetleri Ltd. Şti.
 
 …
@@ -106,12 +112,16 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157382400)
+
 Yeri gelmişken belirtmek gerekir ki itirazın kaldırılması borçlunun itirazı ile duran (İİK md. 66) ilâmsız icra takibine (ilâmsız icra prosedürü içinde) devam edilmesini sağlayan (İİK md. 78) bir yoldur. İtiraz ile duran ilâmsız icra takibine devam edilmesini sağlamak için, alacaklının genel mahkemelerde itirazın iptali davası açması mümkündür (İİK md. 67). Para (ve teminat) alacakları için ilâmlı icradan başka, ayrı bir ilâmsız icra yolu kabul edilmesinin amacı, alacaklının yalnız ilâmsız icra prosedürü içinde genel mahkemeden bu konuda bir ilâm almadan, çabuk ve basit bir şekilde alacağına kavuşmasını sağlamaktır. Alacaklıya, borçlunun itirazını hükümden düşürmek için yalnız itirazın iptali davası açma imkânı tanınsaydı borçlu hiç bir haklı nedene dayanmayan bir itiraz ile alacaklıyı mahkemede dava açmaya zorlayabilir ve bununla ilâmsız icra yolunu işlemez hâle getirebilirdi. İşte bu sakıncayı önlemek ve ilâmsız icranın amaç edindiği çabukluk ve basitlik ilkelerini gerçekleştirmek için borçlunun itirazının ilâmsız icra prosedürü içinde kaldırılmasını sağlamak üzere itirazın iptali davasından başka icra mahkemesinde itirazın kaldırılması yolu kabul edilmiştir (İİK md. 68-70;
 Kuru, El Kitabı, s. 275).
 
 İtirazın kaldırılması talebi üzerine icra mahkemesi İİK'nın 70. maddesine uyarınca alacaklı ve borçlu tarafı davet eder ve aynı Kanun'un 18. maddesine göre karar verir.
 
 ## Yargıtay HGK 2025/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153900000)
 
 Davacılar vekili; davalı ... ve Depoculuk A.Ş'nin (... A.Ş.) %95 oranındaki A Grubu hisselerinin 2006 yılı Aralık ayında Lüksemburg’da kurulmuş müvekkili ... ...’a (...) devredildiğini, ...’un ortaklarının ise %50 hisseye sahip dava dışı ... ...
 
@@ -131,6 +141,8 @@ Başka bir anlatımla icra mahkemelerinin kuruluş amacı icra ve iflâs hukuku 
 
 ## Yargıtay HGK 2024/15 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007509800)
+
 Buna göre; ihaleye konu taşınmazın mülkiyeti ihale tarihinden önce 4721 sayılı Türk Medeni Kanunu’nun 716. maddesi gereği, hükümle, yeni malik 3. kişi ...’e geçtiği halde, tescil için tapuya müzekkere gönderilmemesi suretiyle mülkiyet durumunun sicile yansıtılmadığı ve satış kararı tarihinde taşınmazın borçlu adına tapuda kayıtlı gözüktüğü gözetildiğinde, borçlu adına kayıtlı olmayan taşınmazın, ihale tarihinde bu durumu bilmeyen şikayetçiye, yeni malikin de haberi olmadan, ihale edilmiş olması karşısında, ihale alıcısı yönünden taşınmazın esaslı unsurlarında hata teşkil edeceği ve bu durumda 3. kişi ihale alıcısına genel mahkemede dava açması yönünde bir yükümlülük yüklenemeyeceği açıktır.
 
 …
@@ -139,14 +151,20 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kar
 
 ## Yargıtay HGK 2023/1126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003389100)
+
 Bölge Adliye Mahkemesinin 13.04.2022 tarihli ve 2022/805 Esas, 2022/1076 Karar sayılı kararı ile; alacaklı vekili tarafından başlatılan takipte taşınmaza 26.02.2019 tarihinde ihtiyati haciz konulduğu, bu tarihte taşınmazın takip borçlusu ... adına kayıtlı olduğu, şikâyetçi üçüncü kişi ... tarafından Çeşme Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil kararı sonucunda verilen kararın haciz tarihinden sonra 09.07.2019 tarihinde kesinleştiği, sonradan mahkemeden alınan tapu iptali ve tescil kararında hacizlerin fekkine dair ayrıca karar verilmediği sürece duruma etkili olmadığı, icra müdürünün haciz işlemi yaparken haciz tarihinde taşınmazın borçlu adına kayıtlı olması zorunlu ve yeterli olup, şikâyete konu memur işleminde bir usulsüzlük bulunmadığı, buna göre haciz tarihinde borçlu adına kayıtlı taşınmaz için üçüncü kişinin tapu iptali ve tescil davasının kabul edilip kesinleşmesi hâlinde dahi haciz tarihindeki mülkiyet durumunun değişmediği, tescil kararı hacizden sonra kesinleştiğinden ve tapudaki hacizlerin kaldırılması yönünde bir hüküm taşımadığından haczin kaldırılması isteminin üçüncü kişinin genel mahkemede açacağı davada tartışılabileceği gerekçesiyle alacaklı
 vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesinin kararının kaldırılarak yeniden hüküm kurulmak suretiyle şikâyetin reddine karar verilmiştir.
 
 ## Yargıtay HGK 2023/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948067600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; cevap dilekçesine ekli kredi sözleşmesinin ile takibe konu senedin düzenleme tarihinin 09.11.2016 olduğu, gerek bononun tanzim tarihi gerekse alacaklının cevapları birlikte değerlendirildiğinde, taraflar arasındaki kredi sözleşmesinin kurulması aşamasında bononun tanzim edildiği, bononun kredi sözleşmesinin asıl borçlusu tarafından çekilen kredinin teminatı olarak alındığı, karşılıklı edimler içeren kredi sözleşmesinin tarafları yönünden alacağın varlığı, miktarı, tahsil şartları, vadesi vs. genel mahkemede yargılamayı gerektirdiğinden dar yetkili icra mahkemesinde bu hususların incelenmesi ve değerlendirilmesinin mümkün olmadığı gerekçesiyle direnme kararı verilmiştir.
 
 ## Yargıtay HGK 2023/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919397300)
 
 Davalı alacaklı vekili cevap dilekçesinde; davacı vekili tarafından ... 4.
 
@@ -167,9 +185,13 @@ Davalı alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararın�
 
 ## Yargıtay HGK 2023/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920492400)
+
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında, alacaklının takibe dayanak bononun lehtarı olup, senetteki imzayı kontrol etmeden aldığı, gerekli dikkat ve özeni göstermeden borçlu kooperatif aleyhine başlattığı takipte ağır kusurlu olduğu, icra mahkemesinin önüne gelen itiraz ve şikâyetleri, 2004 sayılı Kanun’da düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından hükme bağladığı, sınırlı ve biçimsel olarak incelemeye ve karar vermeye yetkili olup, genel mahkeme gibi geniş yetkili bir mahkeme olmadığı, bu nedenle borca itirazı 2004 sayılı Kanun’un 169/a maddesine göre inceleyen icra mahkemesinin ağır kusur veya kötüniyetin tespitinde defter incelemesi yapamayacağı, itirazı esasa ilişkin nedenlerle kabul edilen borçlu kooperatif lehine 2004 sayılı Kanun’un 169/a maddesinin altıncı fıkrası uyarınca kötüniyet tazminatına hükmedilmesi gerektiği, Hukuk Genel Kurulunun 11.04.2007 tarihli ve 2007/12-204 Esas, 2007/208 Karar sayılı kararında da aynı hususların benimsendiği gerekçesi ile direnme kararının bozulması gerektiği görüşü ileri sürülmüş ise de, bu görüş yukarıda açıklanan nedenlerle Kurul çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2022/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857573600)
 
 Türk Borçlar Kanunu’nun 638 maddesinin 2. fıkrası “Ortaklık sözleşmesinde aksine bir hüküm bulunmadıkça, bir ortağın alacaklıları, haklarını ancak o ortağın tasfiyedeki payı üzerinde kullanabilirler.” hükmünü içermekte olup, alacaklılar borçlunun ortağı bulunduğu adi ortaklığın malları (borçlunun o mallardaki elbirliği mülkiyeti payı) üzerine haciz koyduramazlar. Elbirliği ilkesi gereğince adi ortaklığın ortaklıklarının üzerinde serbestçe tasarruf edecekleri bir hisseleri söz konusu değildir. Maddi hukuka göre devredilemeyen haklar haczedilemez ve dolayısıyla paraya çevrilemez. Kamu yararı amacıyla konulmuş maddi hukukun emredici hükümlerini ihlâl eden haciz hükümlerine karşı şikâyet süreye tabi değildir. Fakat bir adi ortaklık ortağının alacaklısı, borçlunun adi ortaklıktaki (tasfiye sonundaki) payına haciz koydurmak zorunda değildir. Alacaklı TBK’nın 630. maddesinin 3. fıkrası uyarınca en az yılda bir defa yapılacak hesap sonucu borçlu ortağa isabet edecek kâr payı üzerine de İİK’nın 89. maddesine göre haciz koydurabilir.
 
@@ -178,6 +200,8 @@ Türk Borçlar Kanunu’nun 638 maddesinin 2. fıkrası “Ortaklık sözleşmes
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2022/1317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857567800)
 
 Şikâyet, icra mahkemesince incelenir ve karara bağlanır. İcra mahkemesinin şikâyeti inceleyebilmesi için kendisine talepte bulunulması gerekir. Ancak şikâyetin kamu düzenine aykırı olması hâlinde, başka bir sebeple kendisine dosya ulaşan icra mahkemesi, icra memurunun işlemindeki kamu düzenine aykırılığı kendiliğinden nazara alabilir ve işlemi iptal edebilir.
 
@@ -191,11 +215,15 @@ Alacaklılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Ö
 
 ## Yargıtay HGK 2021/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724697300)
+
 İcra ve İflas Kanunu’nun 142/3. maddesinde, itirazın alacağın esas ve miktarına ilişkin olmayıp yalnız sıraya dair ise şikâyet yolu ile icra (hukuk) mahkemesine başvurulabileceği düzenlenmiş olup, alacağın miktarına ilişkin olarak yargılama yapılması ve sıra cetvelinin doğru düzenlenip düzenlenmediğinin buna göre değerlendirilmesi genel mahkemece yapılabilecektir. MTV alacağının yediemin ücretinden önce ödenip ödenmeyeceği hususu icra (hukuk) mahkemesinde şikâyet yolu ile çözülebilir ise de; yediemin ücretinin tespitinde yedieminin kendi tarifesi yerine Adalet Bakanlığınca belirlenen ücret tarifesinin uygulanacağına ilişkin belirleme ve yediemine ödenecek ücretin ne kadar olacağının tespit edilmesi genel mahkemelerde yapılacak yargılama ile çözülebilir.
 
 Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu nedenle mahkemece, uyuşmazlığın çözümünde asliye hukuk mahkemesinin görevli olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yazılı şekilde şikâyet hakkında hüküm kurulması yerinde değildir.
 
 ## Yargıtay HGK 2021/1250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724702500)
 
 İcra müdürlüğünce yapılacak hesap işlemi sırasında uygulanan faiz oranının takipte kesinleşen faiz oranına ve yasalara aykırılığı İİK'nın 16. maddesi kapsamında şikâyete konu edilebilir. İcra mahkemesince kesinleşen faiz oranına göre değerlendirme yapılması gerekir.
 
@@ -205,12 +233,16 @@ Açıklanan bu yasal düzenlemeler ve ilkelere göre somut olay incelendiğinde;
 
 ## Yargıtay HGK 2021/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685257200)
+
 İcra ve İflas Kanunu’nun 40. maddesinin 2. fıkrasında icra edilen ilam hükmünün bozulması hâlinde, ödeme yapan kişinin borçlu olmadığının ancak kesinleşen bir ilamla belirlenmesinden sonra icranın eski hâle iade edilebileceği açıklanmıştır. Anılan hükümde belirtilen “…ayrıca hükme hacet kalmaksızın icra tamamen veya kısmen eski hâline iade olunur…” şeklindeki açık düzenleme karşısında, borçlu aynı takipte icranın eski hâle iadesini isteyebilir. Alacaklının iade etmesi icap eden miktardan haberdar edilmesi bir muhtıra ile sağlanmalıdır. Alacaklının muhtıra tebliğine rağmen bu parayı iade etmemesi hâlinde temerrüdü oluşur ve kendisinden yasal faiz istenebilir. Başka bir anlatımla alacaklının iade etmesi gereken paraya, muhtıranın tebliğ tarihinden itibaren (muhtıra ile süre verilmiş ise bu süreden sonra) yasal faiz yürütülebilir.
 Takibe dayanak ilamın bozulmasından önce, borçlunun icra dairesine ve icra dairesinin de alacaklıya yaptığı ödemeler ilamlı icra takibi prosedürü içerisinde ilamın infazı olup, ilam alacaklısının yasadan kaynaklanan hakkını kullanması olan bu hâlde, İİK’nın 40. maddesinin 2. fıkrası kapsamında çıkarılan muhtıra ile borçlunun uğradığı zararın alacaklıdan tahsil edilerek, borçluya ödenmesi mümkün değildir. Borçlunun ödeme tarihinden itibaren faiz isteği genel mahkemede açılacak ayrı bir davanın konusunu oluşturur.
 
 Alacaklının iade etmesi gereken paraya, muhtıranın tebliğ tarihinden itibaren (muhtıra ile süre verilmiş ise bu süreden sonra) uygulanacak faiz oranı ise yasal faiz olup, takip hukukuna göre gerçekleştirilen eski hâle iade içerisinde taraflar arasındaki ilişkinin ticarî iş olduğu dikkate alınarak faiz oranı belirlenemez. Taraflar arasındaki ilişkinin ticarî iş olup olmadığı, taraflar arasında sözleşme ilişkisi bulunup bulunmadığı gibi konular genel mahkemede yargılamayı gerektirir. İİK’nın 40. maddesinin 2. fıkrasında bu konuda hüküm bulunmadığından, eski hâle iade prosedürü içerisinde bu hususlar icra dairesince ve şikâyet yolu ile icra mahkemesince incelenemez.
 
 ## Yargıtay HGK 2021/384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685832500)
 
 HMK’nın 209. maddesinin 1. fıkrası uyarınca, adi senetteki bir yazı veya imza inkâr edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme alınamaz. Kambiyo senetlerinin de içinde yer aldığı bütün adi senetlerdeki imzanın veya yazının inkârı hâlinde, bu konuda bir karar verilinceye kadar, o senedin herhangi bir işleme esas alınamayacağını öngören kuralın işlerlik kazanabilmesi için, imza veya yazı inkârına ilişkin iradenin ya “mahkemede bir dava açılması” ya da “açılan bir davaya bakan yargı yerinde ön sorun” şeklinde ileri sürülmesi gerekir (HMK m. 208/3). Kambiyo senetlerine özgü haciz yoluyla takip bağlamında, borçlunun kendisine gönderilen ödeme emrine, imzaya itiraz şeklinde itirazda bulunması, icra mahkemesinde, bir dava açılması ve derdest bir davada ön sorun şeklinde bir iradenin açıklanması, yani, bir hususun ileri sürülmesi anlamına asla gelmeyeceği için, İİK’nın 170. maddesinin 1. fıkrasının 2. cümlesi hükmü geçerliliğini aynen koruyacak; HMK’nın 209. maddesinin 1. fıkrasında yer alan kural, bu bağlamda hiçbir biçimde uygulama alanı bulamayacaktır.
 Çünkü HMK’nın 209. maddesinin 1. fıkrasında yer alan düzenlemenin uygulama alanı bulabilmesi için imza inkârına ilişkin iradenin, bir dava açılması suretiyle açıklanması yahut görülmekte olan bir davada ön sorun şeklinde ortaya konulması gerekir. İmzaya itiraz iradesinin açıklandığı merciin, özel görevli bir yargı organı konumunda bulunan icra mahkemesi olması da yapılmış bulunan bu tespitin değişmesi sonucunu doğurmaz. Öte yandan, imzaya itiraz iradesinin açıklandığı merciin bir mahkeme olması, bu iradenin açıklanma biçiminin bir dava olarak nitelendirilmesini de mümkün kılmaz. Aynı tespitler, adi senet bütünü içinde yer alan kambiyo senedinde tahrifat yapıldığı, yani yazının inkârının –yazı inkârı, yani tahrifat iddiası, sahtelik olgusunun ileri sürülme biçimlerinden birisidir- borca itiraz yoluyla, icra mahkemesinde ileri sürülmesi – takip hukuku bağlamında imzaya itiraz dışında kalan tüm itirazlar, borca itiraz sayılır- hâlinde de HMK’nın 209. maddesinin 1. fıkrasının işlerlik kazanamaması ve konuyu düzenleyen İİK’nın 169. maddesinin 2. cümlesindeki kuralın tatbik kabiliyetini koruması bakımından da geçerlilik taşır (Tanrıver, S.: Medeni Usul Hukuku, Ankara 2020, C. I, s. 856).
@@ -222,6 +254,8 @@ Genel mahkemede açılan sahtelik davası gibi Cumhuriyet Savcılığına aynı 
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2018/1821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479116600)
 
 Yukarıda da belirtildiği üzere İİK’nın 38. maddesi gereğince icra dairesindeki kefaletler ilamların icrası hakkındaki hükümlere tabi olup; takip yapılan borçlular hakkında takip kesinleşmemiş olsa dahi kefalet geçerliliğini koruyacaktır. Asıl borçlular hakkında takibin kesinleşmemesi sadece kefile icra emri gönderilmesine engel teşkil edecektir. Somut olayda şikâyete konu olabilecek bir icra emri çıkartılmadığı, istemin icra kefilinin hacizde muhafaza işlemine engel olmak için icra kefili olduğunu ileri sürerek icra kefaleti işleminin iptaline ilişkin olup bu istemin genel mahkemelerde açılabilecek bir davanın konusunu oluşturacağı, icra mahkemeleri de dar yetkili mahkeme olup şekli incelemeyle karar vermesi nedeniyle kefaletin geçerli olup olmadığı konusunda araştırma yapamayacağı hususu dikkate alındığında yerel mahkemenin istemin reddine dair verdiği direnme kararı yerindedir.
 

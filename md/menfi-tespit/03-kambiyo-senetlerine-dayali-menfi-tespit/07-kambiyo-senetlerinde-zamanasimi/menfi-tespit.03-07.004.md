@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2015/7544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192281700)
+
 Davacı vekili, dava dışı ...'nın müvekkili şirketin kurucusu olduğunu, şirketi temsil yetkisinin şirket müdürü olan ...'da bulunduğunu, ...'nın psikolojik sorunlar yaşaması nedeniyle bedelsiz birçok çek ve senet düzenleyerek muhataplara verdiğini, düzenlediği çeklerin bir kısmının hatır çeki olduğunu, dava konusu çekteki keşideci imzasının şirket yetkilisine ait olmadığını, söz konusu çekin davalıya hatır çeki olarak verildiği, çekin hatır çeki olarak alındığına,bedelini bizzat kendisinin ödeyeceğine ilişkin davalının yazılı beyanının bulunduğunu, bu beyana rağmen dava konusu çek bedelinin müvekkil şirketin hesabından 15/09/2009 tarihinde çekilmesi üzerine davalı hakkında başlatılan icra takibine itiraz edildiğini iddia ederek, itirazın iptali ile takibin kaldığı yerden devamı ile davalının %40 oranında icra inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin davacı şirketten hatır çeki aldığına olduğuna dair beyanının dava konusu çeke ilişkin olmayıp, başka çekler için söz konusu olduğunu, davacının dava konusu çekin hatır çeki olduğu ve çekteki keşideci imzasının kendilerine ait olmadığı yönündeki iddialarının birbiriyle çelişir mahiyette bulunduğunu, çek bedelinin sebepsiz olarak ödendiği iddiasına dayalı istirdat isteminde yasada öngörülen sürenin geçtiğini, bu nedenle davanın zamanaşımı yönünden reddedilmesi gerektiğini savunarak davanın reddini talep etmiştir.
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2015/6498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/167153600)
+
 Alacaklı tarafından borçlu muris ... .. hakkında 27.04.2001 tarihinde bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden sonra oluşan zamanaşımı nedeniyle borçlunun mirasçıları tarafından TTK.nun 662, 726, 730 ve İİK.nun 71 ve 33-a maddeleri uyarınca icra mahkemesinden icranın geri bırakılmasına karar verilmesinin istendiği anlaşılmaktadır.
 
 …
@@ -41,6 +45,8 @@ Alacaklı tarafından borçlu muris ... .. hakkında 27.04.2001 tarihinde bonoya
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/6414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177413800)
 
 Takip konusu çekin keşide tarihi 04.04.2008 olup, ibraz süresinin sona erdiği (zamanaşımının işlemeye başladığı) tarih itibarı ile olayda uygulanması gereken 6762 Sayılı TTK’nun 726 ve 770. maddelerinin göndermesi ile uygulanması gereken aynı Kanun'un 662 ve 663. maddelerinde zamanaşımını kesen sebepler sınırlı olarak sayılmıştır. Bu sebeplerden biri de, dava açılmasıdır. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacağı hususunda bir açıklık bulunmamaktadır. Borçlunun açacağı menfi tespit davasıda, alacaklı durumundaki davalı asıl iddiasını def'i yolu ile ileri sürdüğü için borçlunun açtığı dava bu nedenle zamanaşımını keser.(HGK.nun 22.2.1984 T, 1981/11-716 E. 1984/141 K.) (HGK.nun 20.11.1996 tarih ve 1996/12-654 E-1996/805 K.) Borçlu tarafından icra mahkemesine yapılan itiraz ve şikayet takibi durdurmayacağından zamanaşımını kesmez.
 
@@ -50,6 +56,8 @@ SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/6204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179012600)
+
 Alacaklı tarafından 3 adet çeke dayalı olarak yapılan kambiyo senetlerine mahsus haciz yolu ile yapılan takibin kesinleşmesinden sonra borçlunun icra mahkemesine başvurusunda, çeklerin takibin kesinleşmeden sonraki dönemde zamanaşımına uğradığını ileri sürerek takibin geri bırakılmasını istediği anlaşılmıştır.
 
 …
@@ -57,6 +65,8 @@ Alacaklı tarafından 3 adet çeke dayalı olarak yapılan kambiyo senetlerine m
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/2403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398190300)
 
 Davacı vekili, icra takibine konu 9.100 USD meblağlı senedin takip tarihi itibariyle zamanaşımına uğradığını ve kambiyo senedi vasfını yitirdiğini, davalı hamil ile müvekkili arasında temel ilişki bulunmadığını, davalı hamilin kambiyo hukukuna dayanarak senet borçlusu müvekkiline müracaat edemeyeceğini ileri sürerek müvekkilinin davalıya 19.971,40 TL. borçlu olmadığının tespitine ve %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -72,9 +82,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 12. HD 2015/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174062700)
+
 Kambiyo senetlerinde İİK.'nun 169/a maddesi gereğince dar yetkili icra mahkemesi imza inkarı dışındaki sahtecilik iddiasını inceleyemez.Çünkü bu maddede incelenebilecek itiraz sebepleri; a)İtfa, b)İmhal, c)Zamanaşımı ve d)İmzaya itiraz olmak üzere sınırlı olarak sayılmıştır. Senette sahtecilik iddiasını inceleme görevi genel yetkili mahkemelere aittir.İmza itirazı da borca iitrazdır.Yasa koyucu imza itirazının inceleme şeklini ayrıntılı olarak İİK.'nun 170.maddesinde düzenlediği halde sahtecilik itirazının incelenme şeklini İİK.'nda düzenlememiştir.Yasa koyucunun böyle bir iradesi olsa idi sahtecilik itirazının incelenme şeklini de belirlerdi. Takip hukukunda düzenlenmeyen bir konuda yorum yolu ile görevli olunduğunu söylemek Anayasa'ya, İİK.'nuna ve İçtihadı birleştirme kararına açıkça aykırılık oluşturmaktadır.
 
 ## Yargıtay 12. HD 2014/28586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87912600)
 
 818 Sayılı Borçlar Kanunu’nun 133. maddesine göre daha özel nitelikte bulunan TTK'nun 662. maddesinde ise; zamanaşımının hangi sebeplerle kesileceği sınırlı bir şekilde açıklanmıştır. Bu sebeplerden birisi de dava açılmasıdır. TTK'nun 662. maddesinde belirtilen davadan anlaşılması gereken, alacaklı tarafından, kambiyo senetleri hukukuna ilişkin bir talep dolayısıyla yetkili mahkeme nezdinde açılmış bir eda davası olup, ayrıca borçlu tarafından açılacak davada, alacaklı durumundaki davalının itirazını def'i yolu ile ileri sürmesi halinde, açılan menfi tespit davasının da bu nedenle zamanaşımını keseceğinin kabulü gerekir. Nitekim Yargıtay HGK.nun 20.01.1996 tarih ve 1996/12-654 Esas, 1996/805 Karar sayılı kararı ile de aynı ilke kabul edilmiş olup, alacaklı durumundaki davalının itirazını def'i yolu ile ileri sürdüğü menfi tespit davası, zamanaşımını keser ve kararın kesinleşme tarihine kadar zamanaşımı işlemez.
 
@@ -83,6 +97,8 @@ Kambiyo senetlerinde İİK.'nun 169/a maddesi gereğince dar yetkili icra mahkem
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2014/13495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107375500)
 
 Davalı vekili, davanın süresinde açılmadığını, satılan mal karşılığı çeklerin alındığını belirterek davanın reddini istemiştir.
 
@@ -93,6 +109,8 @@ Dava, çek nedeniyle borçlu olmadığının tespitine ilişkin olup yasal dayan
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/11313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107294300)
 
 Davacı vekili, davalının keşide ettiği her biri 10.000 TL değerinde sırası ile 30.06.2010, 31.08.2010, 30.09.2010, 31.10.2010 keşide tarihli çeklerin dava dışı N. C..'a verilen nakit para karşılığında müvekkiline ciro edildiğini, çeklerin süresinde bankaya ibraz edildiğini ancak Kadıköy 5. Asliye Ticaret Mahkemesi'nin 2010/1229 E. sayılı menfi tespit davasında verilen tedbir kararı gereğince çeklerin ödenmediğini, müvekkilince İstanbul 14.
 
@@ -112,6 +130,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin katı
 
 ## Yargıtay 12. HD 2013/35916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55158900)
+
 TTK.nun 730/18.maddesi göndermesi ile çekler hakkında de uygulanması gereken aynı kanunun 662.maddesine göre zamanaşımı, dava açılması, takip talebinde bulunulması davanın ihbar edilmesi ve alacağın iflas masasına bildirilmesi sebepleriyle kesilir. Kanundaki dava tabirinden maksat sadece eda davalarıdır. Anılan maddede mücerret dava açılmasından söz edilmektedir. İcra mahkemesinde imzaya itiraz, istihkak, izale-i şuyu, kıymet takdirine itiraz, tasarrufun iptali vb. nitelikte davalar bu dava kavramı içine girmez. İİK 170/1. maddesine göre borçlu tarafından icra mahkemesine yapılan imzaya itiraz ve mahkemece verilen kararın temyizi, satıştan başka icra muamelelerini durdurmadığı gibi tek başına da zamanaşımını kesmez. Ancak icra mahkemesince takibin tedbiren durdurulmasına dair bir karar verilmişse zamanaşımı bu süre içerisinde işlemez.
 
 …
@@ -120,11 +140,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/30946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54104400)
+
 Her ne kadar mahkemece takibe konu çeklerin 3 yıllık zamanaşımı süresine tabi oldukları kabul edilmişse de çeklerin ibraz süresinin sona erdiği tarihler itibarıyla çekler 6 aylık zamanaşımı süresine tabidir.Ancak açılan menfi tespit davası ile zamanaşımı kesildiğinden zamanaşımı gerçekleşmemiştir. Bu durumda mahkemenin zamanaşımı itirazının reddine dair kararı sonucu itibarıyla doğru olup, kararın bu nedenle onanması gerekmiştir.
 
 SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2013/29781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55338200)
 
 TTK'nun 662. maddesinde kastedilen davadan anlaşılması gereken, alacaklı tarafından, kambiyo senetleri hukukuna ilişkin bir talep dolayısıyla yetkili mahkeme nezdinde açılmış bir eda davası olup, ayrıca alacaklı durumundaki davalının itirazını defi yolu ile ileri sürdüğü borçlu tarafından alacaklı aleyhine açılan menfi tespit davasının da zamanaşımını kestiğinin kabulü gerekir. Nitekim Yargıtay HGK' nun 20.1.1996 tarih ve 1996/12–654 esas 1996/805 karar sayılı kararı ile de aynı ilke kabul edilmiştir.
 
@@ -134,7 +158,9 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 11. HD 2013/21815 K.
 
-Davacı vekili, müvekkili şirketin borçlusu dava dışı Mehmet Kotiloğlu'ndan olan alacağına karşılık Mehmet Kotiloğlu'nun lehtar, davalının keşidecisi olduğu iki adet çek aldığını, çekleri yasal süresi içinde bankaya ibraz ettiğinde lehtar ve keşidecinin aralarındaki menfi tespit davasında alınan ihtiyati tedbir kararı nedeni ile işlem yapılamadığı banka tarafından çeklerin arkasına yazıldığını, müvekkilinin alacağını alabilmek için bu davanın sonuçlanmasını beklediğini, Bakırköy 1.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565935600)
+
+Davacı vekili, müvekkili şirketin borçlusu dava dışı ...'ndan olan alacağına karşılık ...'nun lehtar, davalının keşidecisi olduğu iki adet çek aldığını, çekleri yasal süresi içinde bankaya ibraz ettiğinde lehtar ve keşidecinin aralarındaki menfi tespit davasında alınan ihtiyati tedbir kararı nedeni ile işlem yapılamadığı banka tarafından çeklerin arkasına yazıldığını, müvekkilinin alacağını alabilmek için bu davanın sonuçlanmasını beklediğini, Bakırköy 1.
 
 …
 
@@ -150,6 +176,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 12. HD 2013/20238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52600900)
+
 TTK.'nun 662. maddesinde ise zamanaşımını kesen sebepler sınırlı olarak belirtilmiştir. Borçlar Kanunu'nun 133. maddesine nazaran daha özel nitelikte bulunan ve TTK'nun 690. maddesi gereğince bonolar hakkında da uygulanması gereken aynı Kanunun 662. maddesinde, zamanaşımını kesen sebepler; "dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi" şeklinde sınırlı olarak sayılmış olup, bu maddede öngörülen sebepler dışında zamanaşımı kesilmez.
 
 …
@@ -158,11 +186,15 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2013/20119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52492600)
+
 Bu durumda, mahkemece yukarıda açıklandığı üzere takibin kesinleşmesinden sonraki dönemde 10.11.2009 ile 15.12.2011 tarihleri arasında çek zamanaşımının dolması nedeniyle icranın geri bırakılmasına karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2013/18548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486848900)
 
 Davalı vekili, müvekkilinin çeki davacıdan almadığını, ciro yoluyla dava dışı üçüncü şahıstan çekin alınması nedeniyle müvekkilinin iyiniyetli hamil olduğunu, alacağın tamamının ödenmediğini, Çek Kanunu’nda meydana gelen değişiklik nedeniyle icra takibinin iptal edilmesinin alacak hakkını ortadan kaldırmadığını bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -179,6 +211,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2013/13953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56524600)
+
 T.T.K. 726 ıncı maddesinde, hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat haklarının ibraz müddetinin bitiminden itibaren altı ay geçmekle müruruzamana uğrayacağı, aynı Yasa'nın 730/18. maddesinin yollamasıyla çekler hakkında da uygulanması gereken 662. maddesinde zamanaşımının; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleriyle kesileceği, 663.maddesinde ise zamanaşımını kesen işlem, her kim hakkında vaki olmuşsa ancak ona karşı hükmün ifade edeceği düzenlemesine yer verilmiştir.
 
 …
@@ -186,6 +220,8 @@ T.T.K. 726 ıncı maddesinde, hamilin; cirantalarla keşideci ve diğer çek bor
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/13012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55390700)
 
 Somut olayda, örnek 10 ödeme emri 02.02.2009 tarihinde tebliğ edildikten sonra alacaklının 26.01.2010 tarihinde araç haczi talebinde bulunduğu, mahkeme kabulünün aksine alacaklı tarafça takip dosyasında bu süre içerisinde 6 aylık zamanaşımını keser nitelikte bir icrai işlem yapılmadığı gibi, 06.11.2011 ile 14.06.2012 tarihleri arasında da herhangi bir icrai işlem yapılmadığı anlaşılmaktadır. Mahkemece, dosya üzerinde inceleme yapılarak karşı taraf alacaklının beyanları alınmamış ise de borçlular vekilinin ek dilekçesinde belirttiği menfi tespit davasına ilişkin karar sureti, Dairemizin 2013/3112 Esasında kayıtlı dosya arasında bulunmakla yapılan inceleme sonucu; Bakırköy 6. Asliye Ticaret Mahkemesinin 2009/263 Esas 2012/275 Karar sayılı dosyasında, borçlular tarafından İstanbul 4. İcra Müdürlüğü'nün 2009/2927 sayılı takip dosyası ve diğer dosyalara ilişkin olarak menfi tespit ve takiplerin iptali hakkında 14.12.2009 tarihinde dava açıldığı, yapılan yargılama sonucunda 24.05.2012 tarihinde davanın reddine karar verildiği tespit edilmiştir.
 Söz konusu davada alacaklı taraf yargılamaya katılarak def'i yolu ile alacaklı olduğunu ileri sürmekle zamanaşımı kesilmiş ise de menfi tespit davası açılmadan önceki dönemde 12.02.2009 ile 14.12.2009 dava tarihi arasında takibe konu çeke ilişkin zamanaşımının dolduğu anlaşılmaktadır.
@@ -196,6 +232,8 @@ SONUÇ :Borçlu Anadolu Plastik İnş. San. ve Tic. Ltd. Şti.nin temyiz itirazl
 
 ## Yargıtay 12. HD 2013/8363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53446400)
+
 Somut olayda kambiyo takibine konu olan bononun vade tarihinin 16.10.2007 takip tarihinin ise 11.03.2009 olduğu, borçlu tarafından İstanbul 25. Asliye Ticaret Mahkemesine menfi tespit davasının 19.08.2011 tarihinde açılıp 19.12.2011 tarihinde karara çıktığı ve gider avansı yatırılmaması nedeniyle dava şartı yokluğundan davanın usulden reddine karar verildiği, alacaklıya karşı açılmış menfi tespit davası olduğu, menfi tesbit davası sonuçlanıp kesinleşinceye kadar alacaklının senetle ilgili olarak veya takip dosyasında herhangi bir işlem yapma zorunluluğu bulunmadığından, kesilen üç yıllık zamanaşımı süresi menfi tespite ilişkin kararın kesinleştiği tarihten itibaren işlemeye başlar.
 
 …
@@ -204,11 +242,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/7703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54002900)
+
 O halde takip dayanağı çekin ibraz süresinin dolduğu tarihten icra takibini yapıldığı tarihe kadar, çekin ibraz süresinin dolduğu tarih itibariyle uygulanması gereken 6762 Sayılı TTK. nun 726. maddesinde öngörülen 6 zamanaşımı süresinin dolduğu anlaşılmakla, mahkemece şikayetin kabulü ile İİK. nun 169/a maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2013/7461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508088600)
 
 Davacı vekili, davalı şirketlerin içinde bulunduğu ... Grubunun Avrupa'daki Türk işçilerinden istenildiğinde her an geri alınabileceği ve karşılığında yüksek oranlarda faiz verileceği gibi garantilerle hukuka aykırı şekilde para topladığını, bu bağlamda müvekkilinin belge karşılığında davalılara ....040 DM verdiğini, davalıların aynı yöntemle binlerce gurbetçiden nakit para topladıklarını, kısa bir süre sonra müvekkilinin parasını istediğini, ancak bu güne kadar kendisine ödeme yapılmadığını, hisse senetlerinin izinsiz olarak halka arz edildiğini, ...
 
@@ -229,6 +271,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı ve mümeyyiz davalılar vekili
 
 ## Yargıtay 19. HD 2013/4869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805754800)
+
 Davacı vekili, icra takibine konu 9.100 USD meblağlı senedin takip tarihi itibariyle zamanaşımına uğradığını ve kambiyo senedi vasfını yitirdiğini, davalı-hamil ile müvekkili arasında temel ilişki bulunmadığını, davalı-hamilin kambiyo hukukuna dayanarak senet borçlusu müvekkiline müracaat edemeyeceğini ileri sürerek müvekkilinin davalı-alacaklıya 19.971,40 TL. borçlu olmadığının tespitine, %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -241,11 +285,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA
 
 ## Yargıtay 12. HD 2013/1551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54590700)
+
 Anılan menfi tespit davasının borçlu Y... T... tarafından alacaklı S... B....'e karşı 5.5.2011 tarihinde açıldığı, dava dilekçesinde takip dosya numarası ile takibe dayanak senedin miktar vade ve tanzim tarihlerinin ve diğer icra dosyalarının dayanak bonoları ile birlikte açıkça belirtilerek bonoların bedelsiz kaldığı, bu bonolar dolayısı ile davalıya borcunun olmadığının tespiti ve senetlerin iptaline karar verilmesi talep edilmiştir. Menfi tespit davasının açıldığı tarih itibariyle 3 yıllık bono zamanaşımı dolmadığından mahkemece şikayetin reddine karar verilmesi gerekirken anılan davanın takip konusu senede ilişkin olmadığının Kadıköy 5.Ticaret Mahkemesinin 28.11.2011 tarih ve 2011/380 E. sayılı yazılarından anlaşıldığı gerekçesi ile şikayetin kabulü yönünde hüküm tesisi isabetsizdir. Hükmün bu nedenle bozulması gerekirken Dairemizce sehven onandığı görülmekle alacaklı vekilinin karar düzeltme itirazlarının kabulüne karar verilmesi gerekmiştir.
 
 SONUÇ :Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 10.07.2012 tarih ve 2012/7200 E. - 2012/24155 K.sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2012/17758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819057200)
 
 Davacı vekili ;müvekkilleri ve davalı ...'nin aralarındaki borç alacak ilişkisini anlaşarak sonlandırdıklarını, takibe konu olan çekin de taraflar arasındaki ticari ilişki çerçevesinde verilen ancak bedelsiz kalan çeklerden birisi olduğunu, davalı şahsın takibe konu çeki davalı bankaya tahsil için verdiğini, bankanın söz konusu çeki muhatap bankaya veya takas odasına ibraz etmediğini, ancak taraflar arasındaki anlaşma gereği borç ilişkisi sona erdiği için bedelsiz kalan çekin iade edilmesi talep edildiği halde, davalı bankanın söz konusu çeki müvekkiline iade etmediğini ve çeki icraya verdiğini, müvekkillerinin davalılara borcunun olmadığını, süresinde ibraz edilmeyen çekten dolayı bankanın keşideci ve diğer çek borçlularına müracaat hakkını kaybettiğini, bankanın esas ilişkiye de dayanamayacağını, çekin davalı bankaya geçmesini sağlayan ciroların alacağın temliki mahiyetinde de olmadığını belirterek, takip konusu çek nedeni ile davalı bankaya borçlu olunmadığının tespitine, davalıların inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -258,6 +306,8 @@ Takip ve dava konusu çekin keşidecisi davacı ... Ltd. Şti., lehtarı ise dav
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı bankanın diğer, (3) nolu bentte açıklanan nedenlerle davacıların tüm temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı banka yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2012/10928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58891600)
 
 İcra mahkemesinin 23.6.2011 tarihli celsesinde Gebze 1.Asliye Hukuk Mahkemesinin 2008/497 esas sayılı dosyasının incelendiği, bu davacının borçlu tarafça açılan menfi tesbit davası olduğu, alacaklının davada taraf olmadığı, davaya müdahale ve ihtiyati tedbirin kaldırılması talebinin reddine karar verildiğinin anlaşıldığı görülmektedir. Alacaklı davada taraf olmadığından belirtilen menfi tespit davasının açılması, hatta alacaklının bu davaya müdahale talebinde bulunması zamanaşımını kesen bir sebep değildir. Takibin kesinleşmesinden, şikayet tarihine kadar alacaklı vekilince herhangi bir işlem yapılmadığı ve 6 aylık çek zamanaşımının dolduğu anlaşılmakla, mahkemece şikayetin kabulü ile icranın geri bırakılmasına karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 

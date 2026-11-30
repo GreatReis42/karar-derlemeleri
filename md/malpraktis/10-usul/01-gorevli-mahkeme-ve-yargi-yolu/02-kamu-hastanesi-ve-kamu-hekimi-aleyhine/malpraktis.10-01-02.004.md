@@ -46,6 +46,8 @@ SONUÇ : Davanın çözümünde GENEL İDARİ YARGININ görevli olduğuna, bu ne
 
 ## Yargıtay HGK 2024/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094662700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Makine ve Kimya Endüstrisi Kapsül Fabrikası Müdürlüğünde koruma ve güvenlik görevlisi olarak çalıştığını, davalı ...’ın da aynı yerde güvenlik görevlisi olduğunu, olay günü taraflar arasında yaşanan tartışma neticesinde müvekkilinin silahla yaralandığını, yapılan ceza yargılaması sonucunda davalı ...'ın cezalandırılmasına, müvekkilinin ise beraatine karar verildiğini, davalı ...'ın silah taşımaması gerektiğine dair düzenlemelere rağmen davalı Makine ve Kimya Endüstrisi Kurumunun ...'ı çalıştırmaya devam ettiğini, müvekkilinin işine ise son verildiğini, olaya bağlı olarak işgücü kaybına uğradığını, cinsel performansında düşüklük olduğunu ve engelli hâle geldiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 200,00 TL maddi ve 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş; 01.10.2020 tarihli dilekçesiyle maddi tazminat talebini 18.840,36 TL’ye artırmıştır.
 
 …
@@ -65,6 +67,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720124200)
+
 Mahkemece 07.04.2004 tarihli duruşmada SSK ile davalı doktorlar hakkındaki davanın mahkemenin görevsizliği nedeniyle reddine, davalı şirket hakkındaki davanın ise tefrikine karar verilmiş olup eldeki davaya davalı şirkete karşı devam edilmiştir.
 
 …
@@ -81,6 +85,8 @@ Davalı .... İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi vekil
 
 ## Yargıtay HGK 2020/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638228800)
+
 4\.
 
 …
@@ -92,6 +98,8 @@ Konya 3. Asliye Hukuk Mahkemesinin 18.06.2009 tarihli ve 2008/213 E., 2009/187 K
 Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/2924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329000200)
 
 Davacı vekili, devlet hastanesinde hemşire olarak görev yapan müvekkilinin görev yerinin belirlenmesi amacıyla başhekim olarak görev yapan davalı ile görüşmesi sırasında yaşanan tartışmada müvekkiline hakaret ederek kişilik haklarına saldırıda bulunduğunu, bu olay nedeniyle sulh ceza mahkemesi tarafından davalının cezalandırıldığını belirterek manevi tazminat talep etmiştir.
 
@@ -109,6 +117,8 @@ Hukuk Genel Kurulundaki görüşmeler sırasında bazı üyeler, memurlar ve di�
 
 ## Yargıtay HGK 2015/1339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115867200)
+
 Davalı, yargı yolu noktasında davanın reddini dilemiştir.
 
 Mahkemece davalı Üniversitenin 2809 sayılı Yüksek Öğretim Kurumları Teşkilatı Kanunu hükümleri uyarınca kamu tüzel kişisi olup kamu hizmeti sunduğu, bu nedenle hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zarardan dolayı idari yargının görevli olduğu gerekçesi ile yargı yolu bakımından mahkemenin görevsizliğine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -123,6 +133,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararı
 
 ## Yargıtay HGK 2012/912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77551400)
+
 Yerel mahkemece davanın kısmen kabulüne karar verilmiş, hüküm bir kısım davalılar tarafından temyiz olunmuştur.
 
 …
@@ -134,6 +146,8 @@ Kamu hizmeti yürüttüğü kuşkusuz olan ve olay tarihinde Sosyal Sigortalar K
 S O N U Ç : Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2012/710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77407700)
 
 Davacı ile davalı Dr........kararın tashihini talep etmiştir.
 
@@ -155,6 +169,8 @@ S O N U Ç : Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme 
 
 ## Yargıtay HGK 2011/606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77276800)
+
 Davacılar, küçük çocukları U. B.'ı muayene eden davalı doktor ile iğne yapan davalı hemşirenin, gerekli dikkat ve özeni göstermeyerek, küçükte kalıcı sakatlığa yol açtıklarını belirterek uğradıkları maddi ve manevi zararın ödetilmesini istemişlerdir.
 
 Davalılar ise, haksız yere açılan davanın reddedilmesi gerektiğini savunmuşlardır.
@@ -167,9 +183,11 @@ Yerel mahkemece açıklanan yönler gözetilerek, davalılardan Sağlık Bakanl�
 
 …
 
-Davalı Semra Aslay vekilinin temyiz itirazlarının kabulü ile, direnme kararının ıslah ile arttırılan müddeabihe yürütülen faiz yönünden Özel Daire bozma kararında ve yukarıda (II) numaralı bentte gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
+Davalı ... vekilinin temyiz itirazlarının kabulü ile, direnme kararının ıslah ile arttırılan müddeabihe yürütülen faiz yönünden Özel Daire bozma kararında ve yukarıda (II) numaralı bentte gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77171300)
 
 Davacılar, küçük çocukları U... B...'ı muayene eden davalı doktor ile iğne yapan davalı hemşirenin, gerekli dikkat ve özeni göstermeyerek, küçükte kalıcı sakatlığa yol açtıklarını belirterek uğradıkları maddi ve manevi zararın ödetilmesini istemişlerdir.
 
@@ -185,10 +203,14 @@ SONUÇ: Direnme kararının yukarıda açıklanan gerekçelerle H.U.M.K. nun 429
 
 ## Yargıtay HGK 2009/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77018200)
+
 Bu tür davaların adli yargıda açılmasını yasaklayan, tamamen açık olup yoruma muhtaç olmayan bir Anayasa ve yasa hükmü mevcut olduğu halde, Daire çoğunluğunun bütün kamu görevlilerinin “hizmetten ayrılabilir bir kişisel kusuru” olabileceği ve bütün davalarda davacı tarafça davalının kişisel kusuruna dayanıldığı şeklindeki kabulü sonucu Anayasa’nın 129/5 maddesinin uygulama yasası olan 657 Sayılı Kanunun 13.maddesi tamamen uygulama dışı bırakılmıştır. Bu uygulamanın yasal dayanağı bulunmamaktadır. Daire çoğunluk görüşü tarafından eski uygulamanın aksine, gerek Anayasa gerekse yasadaki hükmün lafzına ve ruhuna aykırı olan bu yorumla sadece “hizmetten ayrılabilir kişisel kusur” ölçütü benimsenerek kamu görevlileri aleyhine dava açılması olağan hale getirilmiştir. Ancak, Yargıtay’ın başka Dairelerinin bu hükümleri farklı şekilde uygulamakta olduğunu gösteren çok sayıda kararları mevcuttur. Örnek vermek gerekirse, Yargıtay 3.H.D, 10. H.D. ve 21.H.D’nin konuya ilişkin kararları tamamen farklı yöndedir.
 Bu kararlarda Köy Hizmetleri Genel Müdürlüğünde şoför iken trafik kazası yapan, SSK Hastanesinde hemşire iken yaptığı enjeksiyon sonucu hastasını cismani zarara uğratan, aynı şekilde doktor olup tedavideki kusuru nedeniyle hastasına zarar veren kamu görevlilerinin şahısları aleyhine açılan tazminat davalarında bu Daireler ilgili Anayasa ve yasa hükümlerini gerekçe göstererek davaların yargı yolu bakımından (veya görev yönünden) reddine karar verilmesi gerektiği şeklinde karar vermektedirler.
 
 ## Yargıtay HGK 2007/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76753000)
 
 Davacı, davalının yanlış tedavi uygulaması nedeniyle eşinin ölümüne neden olduğunu ileri sürmüş; mahkemece, davanın Sağlık Bakanlığı’na karşı açılması gerektiği; davalıya husumet yöneltilemeyeceği gerekçe gösterilerek yazılı şekilde karar verilmiştir.
 
@@ -198,17 +220,21 @@ Yasalar iptal edilmedikçe veya değiştirilmedikçe yürürlükte olduklarına 
 
 ## Yargıtay HGK 2006/111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77205700)
+
 Davalılar ise; Anayasa 129/5,657 Sayılı Yasa'nın 13. maddesi gereği idari yargı yerinde idare aleyhine açılması gerektiğini, hastanın ilk müracaat ettiği tarihte ameliyatta kullanılan mikroskop camı arızalı olduğundan Ankara hastanesine sevk edildiğini, 3 gün süren her türlü tetkik ve tahliller yapıldıktan sonra ameliyata karar verildiğini, idari soruşturmada doktor ihmali olmadığını, hastane ve ameliyathane şartlarının bu vakalara uygun olduğu sonucuna varıldığını, kusurları olmayan gerçek kişilerin kusuru olmadığını belirleyen savcılığın takipsizlik kararı verdiğini, bu tür ameliyatlar için yoğun bakım ( ünitesi bulunmasının zorunlu olmadığını ileri sürerek istemin reddedilmesi gerektiğini savunmuşlardır.
 
 Yerel mahkemece; Anayasa'nın 129/5 maddesi gereğince kamu görevlilerinin yetki ve görevlerini yerine getirirken işledikleri kusurlardan doğan tazminat davalarının kendilerine rücu edilmek kaydıyla ancak idare aleyhine açılabileceği, davalı kuruma izafe edilen eylemin tamamen idari nitelikte olduğu, 2577 sayılı İdari Yargılama Usulü Yasasının 2. maddesi hükmünce tam yargı davası olan bu davaya bakma görevinin idari yargı alanına girdiği, Ankara Büyükşehir Belediyesine yönelik davanın nitelik itibariyle idari yargının görev alanına girdiği için açılan davaya ait dava dilekçesinin bu davalı yönünden yargı yolu itibariyle, diğer davalılar yönünden ise husumet yokluğuna binaen reddine karar verilmiştir.
 
 …
 
-Davacılar, davalı Büyükşehir Belediyesinde davacılardan Selahattin Özcan’ın işçi olarak çalıştığını, rahatsızlanan eşinin daha öncede davalı Belediyeye ait hastanede ameliyat edildiğini, olay tarihinde yine aynı hastanede yoğun bakım ünitesi olmadığı halde, bu hastanede görevli doktor olan diğer iki davalı tarafından yapılan ameliyat sırasında öldüğünü, olayda hastanenin ağır ihmali olduğu iddiası ile tazminat talebiyle bu davayı açmışlardır.
+Davacılar, davalı Büyükşehir Belediyesinde davacılardan ...’ın işçi olarak çalıştığını, rahatsızlanan eşinin daha öncede davalı Belediyeye ait hastanede ameliyat edildiğini, olay tarihinde yine aynı hastanede yoğun bakım ünitesi olmadığı halde, bu hastanede görevli doktor olan diğer iki davalı tarafından yapılan ameliyat sırasında öldüğünü, olayda hastanenin ağır ihmali olduğu iddiası ile tazminat talebiyle bu davayı açmışlardır.
 
 Mahalli mahkemece, Büyükşehir Belediyesi hakkında idari yargıda dava açılması gerektiğinden, davalı doktorlara husumet düşmeyeceği gerekçesi ile davanın reddine karar verilmiş; davacı tarafın temyizi üzerine Yüksek 4. Hukuk Dairesince davalı Belediye hakkındaki davacı tarafın temyiz itirazları red edilerek, karar doktor olan iki davalı açısından bozulmuş, mahalli mahkemece eski kararda ısrar edilmiştir.
 
 ## Yargıtay 4. HD 2026/2102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230038600)
 
 Davalılar vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, iki farklı yargı kolu tarafından aynı konuda aynı kusur durumuna göre verilmiş iki ayrı tazminat kararının söz konusu olmadığını, zira Ankara 13. Asliye Hukuk Mahkemesinin ve Ankara 6.
 
@@ -226,9 +252,13 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalılar vekil
 
 ## Yargıtay 3. HD 2026/1448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217919600)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, Mahkemenin nitelendirmesine göre, kamu tüzel kişiliğini haiz (kamu hastanesi niteliğinde olan) davalı ... hastanesinde gerçekleşen ayıplı sağlık hizmeti iddiasına dayalı tazminat istemine ilişkin olduğu ve Mahkemece davanın idarenin hizmet kusuruna dayalı olarak idari yargıda görülmesi gerektiğinden bahisle, görevsizlik kararı verildiği anlaşılmıştır.
 
 ## Yargıtay 4. HD 2026/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230859600)
 
 Davacı vekili dava dilekçesinde; davalı ...'in olay tarihinde ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalında görevli doktor, davalı ...'ın ise ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalı Başkanı olarak görevli olduğunu, 01.12.2005 tarihinde dava dışı ... isimli kişinin ...
 
@@ -246,6 +276,8 @@ kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/15082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194963700)
+
 Davacılar vekili dava dilekçesinde özetle; dava konusu Bursa ili, ... ilçesi, ... Mahallesi 15 11... parsel sayılı taşınmazın davalı idare tarafından kamulaştırma yapılmadığı hâlde, imar planında hastane alanı olarak ayrıldığım, bu nedenle mülkiyet hakkının kısıtlandığını, taşınmaza hukuken el atıldığını ileri sürerek taşınmazın bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -262,6 +294,8 @@ Hukuk Dairesinin yerleşik uygulamaları gereği İlk Derece Mahkemesince maktu 
 Davalı idare vekilinin temyiz itirazlarının kısmen kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/4850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149478900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin Ankara ili, ..., ... Mahallesi 48041 ada 1 parsel sayılı taşınmazda hissedar olduğunu, bu taşınmazın imar planında ''Sağlık Alanı'' olarak ayrıldığından tasarruflarının kısıtlandığını, kamulaştırmasız el atılan taşınmaz bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 

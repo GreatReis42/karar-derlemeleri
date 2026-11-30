@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768562400)
+
 Somut olay bakımından; istirdat istemine dair eldeki davada ilk olarak mahkemece davanın tamamen kabulü gerekmekle birlikte dava konusu 1540 adet hamiline yazılı hisse senetlerinin tamamı ile dava konusu 19.090EURO'nun 13.433EURO'luk kısmının davadan sonra davalı tarafından davacıya iade edildikleri anlaşıldığından bu kısımlar yönünden karar verilmesine yer olmadığına, dava konusu 5.657EURO'nun 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunun 4/a maddesi gereğince devlet bankalarının bir yıl vadeli EURO mevduat hesabına ödediği en yüksek oranda ve değişen oranlarda hesaplanacak döviz faizi ile birlikte davalıdan tahsiline dair kararın taraf vekillerince temyizi üzerine Özel Dairece bozulmuştur.
 
 …
@@ -28,6 +30,8 @@ Somut olay bakımından; istirdat istemine dair eldeki davada ilk olarak mahkeme
 Direnme kararının 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay 11. HD 2026/1207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208433900)
 
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine Tire İcra Müdürlüğünün 2013/2885 sayılı dosyası ile başlatılan icra takibine konu senetten kaynaklanan borcun davalının banka hesabına havale ile ödendiğini ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine, ödenen miktarın istirdadına ve davalı aleyhine kötüniyet tazminatına karar verilmesini talep etmiştir.
 
@@ -49,6 +53,8 @@ V.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 11. HD 2025/6080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180871100)
+
 Davacı vekili dava dilekçesinde; davacı bankaca genel kredi sözleşmesi ve taşıt rehin sözleşmelerine istinaden davalılardan asıl borçlu ...'ne ticari kediler kullandırıldığını, davalılar ... ve ...'in müteselsil kefil sıfatıyla sözleşmeyi imzaladıklarını, kredi borcunun ödenmemesi üzerine .....
 
 …
@@ -67,6 +73,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalı ... veki
 
 ## Yargıtay 11. HD 2025/2534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165788200)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile birleşen davada maddi ve manevi tazminat davalarının tamamen reddi durumunda nispi vekâlet ücretine değil maktu vekâlet ücretine hükmedilmesi gerektiği gerekçesi ile taraf vekillerinin asıl davaya yönelik istinaf başvurusunun esastan reddine; davacı vekilinin birleşen davaya yönelik istinaf başvurusunun kısmen kabulü ile birleşen davaya ilişkin İlk Derece Mahkemesi kararının vekâlet ücreti yönünden düzeltilmek üzere kaldırılarak birleşen davanın esası hakkında yeniden hüküm kurulmasına, bu doğrultuda; asıl davada pos hesaplarındaki hak ve alacakların temlikine ilişkin sözleşmelerin ve ....
 Noterliğinin 02.05.2018 tarih ... yevmiye sayılı temliknamenin hükümsüzlüğünün tespiti talebinin reddine, ...'ın şahsi kefaletinden kaynaklı bir sorumluluğunun kalmadığının tespiti talebinin aktif husumet ehliyeti bulunmadığından reddine, menfi tespit davasından istirdat davasına dönüşen davada talebin kısmen kabulüyle ... euronun 20.04.2020 tarihinden itibaren 3095 sayılı Kanun'un 4/a maddesi gereğince Devlet Bankalarının euro ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranında temerrüt faizi ile davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, İpoteklerin fekki talebinin davanın konusuz kalması nedeniyle bu hususta karar verilmesine yer olmadığına, birleşen davanın reddine karar verilmiş, karar, taraf vekillerince temyiz edilmiştir.
 
@@ -75,6 +83,8 @@ Noterliğinin 02.05.2018 tarih ... yevmiye sayılı temliknamenin hükümsüzlü
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle asıl ve birleşen davada davacı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126837100)
 
 Davacı vekili; müvekkili ile davalı avukat arasında sözlü sözleşme yapıldığını, buna göre toplam 71.000,00 TL bedelli bonoların icra takibi yapılarak tahsil edilmesi halinde bedelin %10'u oranında ücret kararlaştırıldığını, tahsilat yapılamadığı takdirde 1.000,00 TL veya 1.500,00 TL bir bedelin davalıya ödeneceği konusunda tarafların anlaştıklarını, bu çerçevede müvekkilinin alacaklı bulunduğu tüm senetleri 2007 yılı Temmuz ayında davalıya teslim ettiğini ve gerekli masrafları ödediğini, dört yıl gibi uzun bir süre geçmesine rağmen davalının sadece 1.500,00 TL tahsilat yaptığını, bütün bu olumsuz sürece rağmen müvekkilinin sabırla beklediğini, ancak davalının müvekkilinden 12.581,00 TL talep ettiğini, davalı tarafından gönderilen ihtarname üzerine cevabi ihtarname ile müvekkilinin herhangi bir borcu bulunmadığı hususunun ihtar edildiğini, davalının müvekkili hakkında icra takibi başlattığını, icra baskısı sonucunda müvekkilinin takip dosyası borcunu ödediğini, taraflar arasında yapılan sözlü anlaşma gereğince müvekkilinin sadece 1.500,00 TL borcu bulunduğunu ileri sürerek;
 11.081,00 TL borçlu olmadığının tespitine, haciz baskısı ile fazla ödenen 13.530,00 TL'nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
@@ -95,6 +105,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 6. HD 2024/3249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109267400)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında kalıp, demir ve döşeme işçiliği işi için sözleşme akdedildiğini, müvekkilinin işi yaptığını, davacının iş bedelini ödemediğini ve sözleşmede belirlenen kesin tarihin gelmesiyle temerrüde düştüğünü, belirlenmiş olan vadenin belirsiz bir vade olmadığını, taraflar arasında ek sözleşme düzenlendiğini, müvekkilinin yaptığı iş miktarının tespit edildiğini ve davacının da yapmış olduğu ödemelerin düşülerek ödeyeceği bakiye borç miktarının belirlendiğini, davacı tarafın asıl alacağa ilişkin olarak menfi tespit davası açtığını, faizin asıl alacağa bağlı bir fer'i alacak olduğunu, istirdat davasında hukuki yarar bulunmadığını, istirdat davasında kötü niyet tazminatı talep edilemeyeceğini savunarak davanın reddini ve %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -110,11 +122,13 @@ SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle davacı vekilinin tüm
 
 ## Yargıtay 11. HD 2024/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017459100)
+
 Davacılar vekili ıslah beyanında bulunarak; alacaklı sıfatı bulunmayan ... şirketinin yaptığı toplam 474.940,57 TL tahsilatın tahsil tarihi itibariyle ticari avans faizi ile birlikte diğer davalı müflis Sezginler iflas masasına iadesini, dava tarihi itibariyle toplam dosya bakiye alacağı olan 197.634,87 TL'nin icra dosyalarında bloke miktardan alacaklı davalı Sezginler A.Ş. iflas masasına ödenmesine, borç fazlası ödenen 208.361,47 TL'nin taraflarına ödeme tarihlerinden itibaren işleyen ticari avans faizi ile birlikte davalı müflis ...’... tahsiline, asli müdahil ...'a devredilen 31.12.2005 vadeli 250.467,72 TL miktarlı, 2. derecede limit ipoteğinin tapudan terkinine, davalı ...’a borçlu bulunmadıklarının tespitine, davalı ...’un kötüniyet tazminatı ile sorumlu tutulmasına, 79.000,00 TL nakit ve banka teminat mektubundan oluşan teminatlarının taraflarına iadesine karar verilmesini talep etmiştir.
 
 …
 
-Mahkemenin önceki kararının hüküm fıkrasının 1 ... bendinde verilen karar taraflarca temyiz edilmediği ve işbu dava yönünden karar kesinleştiğinden asıl dava yönünden yeniden hüküm tesisine yer olmadığına, birleşen İstanbul 13. Asliye Ticaret Mahkemesinin 2010/264 E. sayılı dosyasında davacılar Arsan Gıda Üretim Sanayi ve Tic. A.Ş. ve Haralambos Şeşkatof tarafından müflis Sezginler Gıda Sanayi ve Tic. A.Ş.'ye yönelik açılan menfi tespit ve istirdat davasının reddine, ipoteğin fekkine yönelik dava ile asli müdahil ...'ın yine ipoteğin fekkine ilişkin davasının kabulü ile ipoteğin fekkine, depo edilen bedelin davalıya ödenmesine, davalı müflis Sezginler Gıda San ve Tic. A.Ş.'nin uğradığı zarara karşılık asıl dosyanın dava tarihinde yürürlükte olan 2004 sayılı İcra ve İflas Kanunu'nun 72 nci maddesinin dördüncü fıkrası uyarınca davalı müflis Müflis Sezginler Gıda San. ve Tic. A.Ş.'ye (iflas dairesi) ödemesine karar verilen 672.575,44 TL'nin %40 oranına isabet eden 269.030,17 TL tazminatın davacılar Arsan Gıda Üretim Sanayi ve Ticaret A.Ş. ile ...'dan tahsili ile davalı Müflis Sezginler Gıda San. ve Tic. A.Ş.'ye (İflas Dairesi) verilmesine, birleşen İstanbul 4.
+Mahkemenin önceki kararının hüküm fıkrasının 1 ... bendinde verilen karar taraflarca temyiz edilmediği ve işbu dava yönünden karar kesinleştiğinden asıl dava yönünden yeniden hüküm tesisine yer olmadığına, birleşen İstanbul 13. Asliye Ticaret Mahkemesinin 2010/264 E. sayılı dosyasında davacılar Arsan Gıda Üretim Sanayi ve Tic. A.Ş. ve ... tarafından müflis Sezginler Gıda Sanayi ve Tic. A.Ş.'ye yönelik açılan menfi tespit ve istirdat davasının reddine, ipoteğin fekkine yönelik dava ile asli müdahil ...'ın yine ipoteğin fekkine ilişkin davasının kabulü ile ipoteğin fekkine, depo edilen bedelin davalıya ödenmesine, davalı müflis Sezginler Gıda San ve Tic. A.Ş.'nin uğradığı zarara karşılık asıl dosyanın dava tarihinde yürürlükte olan 2004 sayılı İcra ve İflas Kanunu'nun 72 nci maddesinin dördüncü fıkrası uyarınca davalı müflis Müflis Sezginler Gıda San. ve Tic. A.Ş.'ye (iflas dairesi) ödemesine karar verilen 672.575,44 TL'nin %40 oranına isabet eden 269.030,17 TL tazminatın davacılar Arsan Gıda Üretim Sanayi ve Ticaret A.Ş. ile ...'dan tahsili ile davalı Müflis Sezginler Gıda San. ve Tic. A.Ş.'ye (İflas Dairesi) verilmesine, birleşen İstanbul 4.
 Asliye Ticaret Mahkemesinin 2015/20 E. sayılı dosyasında davanın kısmen kabulüne, İstanbul 24. İcra Müdürlüğünün 2008/5720 E. (... 1. İcra Müdürlüğünün 2008/5720 E. sayılı dosyası), İstanbul 31. İcra Müdürlüğünün 2005/24590 E., 2005/8754 E., 2005/8753 E. sayılı (... 6. İcra Müdürlüğü'nün 2005/8755 E. sayılı dosyası, ... 6. İcra Müdürlüğünün 2005/8754 E. sayılı dosyası, ... 6. İcra Müdürlüğünün 2005/8753 E. sayılı dosyası ve ... 6. İcra Müdürlüğünün 2005/24590 E. sayılı) dosyalarında bloke edilen 197.634,87 TL'nin nemalandırılmış ise nemaları ile birlikte davacı Müflis Sezginler Gıda Sanayi ve Tic. A.Ş. iflas masasına aktarılmasına, kalan 474.940,57 TL'nin ise davacının dava dilekçesinde faiz başlangıç tarihi ve faiz oranı belirtmediğinden dava tarihi itibariyle işleyecek yasal faizi ile birlikte davalı Kellogg's Marketing and Sales Company Ltd.'den tahsili ile davacı müflis Sezginler Gıda Sanayi ve Ticaret A.Ş.'ye ödenmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -122,6 +136,8 @@ Asliye Ticaret Mahkemesinin 2015/20 E. sayılı dosyasında davanın kısmen kab
 Asıl ve birleşen davada davacılar-birleşen davada davalılar Arsan Gıda Üretim San. ve Tic. A.Ş. ve ... vekilleri, birleşen davada davalı-birleşen davada davacı Müflis Sezginler Gıda San. ve Tic. A.Ş. İflas Masasına İzafeten İflas Dairesi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/10911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010277500)
 
 Davalı SGK vekili cevap dilekçesinde özetle; davanın haksız ve yersiz açılmış bir dava olup, reddi gerektiğini, davacı tarafın yersiz ödemeden kaynaklı kurum alacağı sebebiyle menfi tespit ve istirdat talebinde bulunduğunu, bu taleplerinin haksız ve mesnetsiz olduğunu, davacının kuruma olan borcunu kurumla anlaşarak yapılandırdığını, dolayısıyla istirdat talebinin yasaya aykırı olduğunu, ayrıca davacının talebinin yasal hükümler gereği zamanaşımına uğradığını, Kurumun işlemlerinin 5510 sayılı Kanun hükümlerine uygun olduğunu, dava konusu taleplerin zamanaşımına uğradığını beyanla; davanın reddini talep etmiştir.
 
@@ -138,6 +154,8 @@ Tüm tespit ve değerlendirmeler karşısında; davacının davalı Kurumca taha
 İlk Derece Mahkemesi kararının sair yönleri incelenmeksizin BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/10177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028322800)
 
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne dair karar verilmiştir.
 
@@ -160,6 +178,8 @@ karar bozulmuştur.
 
 ## Yargıtay 11. HD 2023/4577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979204800)
+
 Davacı vekili, müvekkili ve müvekkilinin ortağı olduğu Demir Teks. San. ve Tic. Ltd.
 
 …
@@ -171,6 +191,8 @@ Davalı vekili, protokolde davacının imzası bulunmadığı gibi çeklerin dav
 Dairemizin 09.11.2022 tarihli ve 2021/2759 E., 2022/7946 K. sayılı kararıyla davadan sonra yapılan ödemeler nedeniyle talebin kendiliğinden istirdat istemine dönüşmüş olmasına göre Mahkemece, cebri icra yoluyla dosyaya giren her bir para tutarı için o tarihten başlamak üzere avans faiziyle birlikte tahsiline karar verilmesi gerekirken, dava tarihine kadar işlemiş faizin de müddeabihe dahil edilerek yazılı şekilde karar verilmesinin doğru olmadığı gerekçesiyle Mahkeme kararı bozulmuştur.
 
 ## Yargıtay 11. HD 2023/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950109400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -193,6 +215,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939028300)
+
 Davacılar vekili asıl davada dava dilekçesinde; davacılar ile davalı şirket arasında ticari ilişki bulunduğunu, bu ilişkinin protokol ile tasfiye edildiğini, protokol kapsamında davalı şirkete verilen senetlerin ödendiğini ileri sürerek, davacıların davaya konu senetler nedeniyle davalılara borçlu olmadığının tespitine, fazla yapılan ödemenin davalılardan istirdatına; karşı davanın ise reddine karar verilmesini talep etmiştir.
 
 …
@@ -214,6 +238,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 11. HD 2022/7839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842173800)
+
 Davalı vekili, davacının 24.9.2012-28.11.2012 tarihleri arasında teslim edilen kompostlara dair ayıp ihbarının süresinde yapılmadığını zira ilk alınan kompostun üretim odasına alınmasına müteakip en geç 35-40 gün sonunda ilk hasat edilen mantarlar ile birlikte kompostun verimsizliğinin ortaya çıkacağını, davacının ise devamında mal almaya devam ettiğini, zararın tek başına davalının sattığı komposttan kaynaklanmasının mümkün olmadığını savunarak davanın reddini istemiştir.
 
 Bölge adliye mahkemesince bozma ilamına uyularak yapılan yargılamanın sonucunda, dava konusu gizli ayıba ilişkin ihbarın süresinde yöneltildiği, değişik iş dosyasında ve dava dosyasında alınan bilirkişi kök ve ek raporlarına göre davacı tarafından davalıdan satın alınan ürünlerin faturalarına göre miktarları belirlendiği, bu miktarlar üzerinden %25 oranındaki elde edilmesi gereken ortalama ürün miktarı ile davacının üretim tesisindeki gözlem ve incelemelere göre elde edilebilecek olan %15,25 verimlilik dikkate alınarak davacının ürün kaybının 32.458 kg olduğu hesaplandığı, raporların birbirini doğrular nitelikte olduğu, ürün piyasa rayicine yönelik somut bir itirazın da ileri sürülmediği, bu nedenle davacının 113.603,00 TL zararının olduğuna dair teknik tespitlerin hükme esas alındığı gerekçeleriyle davalı vekili tarafından ileri sürülen istinaf nedenleri yerinde görülerek, bozma ilamına uyulmasıyla birlikte ilk derece mahkemesinin istinafa konu kararının kaldırılarak, davanın esası hakkında yeniden hüküm verilmesine, bu doğrultuda davanın kısmen kabulüne, davacının taraflar arasındaki satışa konu komposttaki ayıp nedeniyle yeterli verim alamamasından kaynaklı zararı karşılığı
@@ -226,6 +252,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/6410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826320300)
 
 Davacı vekili, müvekkilinin davalı ile hiçbir ticari ilişkisi ya da alış verişi olmadığı halde şirket çalışanı dava dışı ...’nin sahte talimat ile aldığı çek yaprağını kullanıp yine sahte imzaladığı 45.000.- TL bedelli çekin şirket hesabından davalıya ödendiğini ileri sürerek 45.000.- TL’nin ödeme gününden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/4743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421942600)
+
 Davacı vekili, müvekkilinin tarımsal sulama abonesi olduğunu, davalıya 21.488,00 TL fatura bedeli ödediğini, ödediği bu miktarın 11.000,00 TL'sinin davacıdan haksız yere tahsil edildiğini ileri sürerek, davalı şirkete borçlu olmadığının tespiti ile fazla ödenen 11.000,00 TL'nin tarafına iadesine karar verilmesini talep ve dava etmiştir.Davalı vekili, davacının toplam 18.194,20 TL elektrik kullanım bedelinden ve 09.09.2011 tarihli Kaçak Elektrik Tespit Tutanağına istinaden tahakkuk ettirilen 21.488,00 TL'den sorumlu olduğunu belirterek, davanın reddi ile davalı lehine % 20 kötüniyet tazminatına hükmedilmesi gerektiğini savunmuştur.Mahkemece, davanın kısmen kabul kısmen reddi ile, davacının davalı kuruma borçlu olmadığının tespitine, davacının fazla ödemenin iadesine yönelik talebinin reddine karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine;
 Dairemizin 18.06.2014 tarih ve 2014/3773 -9818 E.-K. sayılı ilamı ile “... hükme esas alınan 05.07.2013 tarihli bilirkişi raporunda; davacının tahakkuk eden 21.488,00 TL'yi, 22.09.2011 son ödeme tarihinde ödediği, taraflar arasında alacak-verecek ilişkisinin kalmadığının belirtildiği, raporda kaçak elektrik bedelinin hesaplanmadığı, davacının talebi de dikkate alındığında davalıya fazla ödeme yapılıp yapılmadığının değerlendirilmediği anlaşılmakta olup, mahkemece öncelikle dosyanın önceki bilirkişi dışında oluşturulacak üç kişilik uzman bilirkişi kuruluna verilmesi, davalı kurumun davacı taraftan isteyebileceği kaçak elektrik bedelinin tutanak tarihi gözetilerek Enerji Piyasası Düzenleme Kurumu tarafından yayımlanan 29.12.2005 günlü 622 sayılı kararı ve Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği hükümlerine göre hesaplanması konusunda denetime elverişli rapor alınarak sonucuna göre karar verilmesi...” gereğine değinilerek bozulmasına karar verilmiştir.Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda; alınan bilirkişi raporu doğrultusunda davacının davalı kuruma ...nolu 21.488,00 TL bedelli faturaya dayalı olarak borçlu olmadığının tespiti ile davacı tarafından
 davalı kuruma ... nolu 21.488,00 TL bedelli fatura sebebiyle fazla ödenen 325,62 TL kaçak elektrik bedeli olduğunun tespit edildiği gerekçesiyle davanın kısmen kabulü ile kısmen reddine, davacının davalı kuruma... nolu 21.488,00 TL bedelli faturaya dayalı olarak borçlu olmadığının tespitine, davacı tarafından davalı kuruma ... nolu 21.488,00 TL bedelli fatura sebebiyle fazla ödenen 325,62 TL kaçak elektrik bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı kurumdan alınarak davacıya verilmesine, davacının fazlaya ilişkin talebinin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -35,6 +37,8 @@ O halde mahkemece, davacının kaçak elektrik tüketimi nedeniyle davalının t
 ile ilgili olup; Yargıtay'ca kendiliğinden dikkate alınması gerekir. Hakimin değişmesi dahi açıklanan bu hukuki ilkeye etki yapamaz.(Aynı yönde HGK.nun 26.2.1986 gün ve 1986/1-50 E.-174 K.; 11.5.1994 gün ve 1994/8-252 E.-314 K.; 1.12.1999 gün ve 1999/18-1041 E.- 1006 K.; 11.5.2005 gün ve 2005/2-315 E.-333 K.; 27.09.2006 gün ve 2006/19-635 E.-573 K. sayılı ilamları). Davacı 21.488,00 TL kaçak elektrik bedeli nedeniyle tahakkuk edilen faturaya karşı borçlu olmadığının tespiti ve davalıya dava açmadan önce bu fatura bedelinden ödediği 11.000,00 TL'nin istirdatı istemiyle dava açmış, mahkemece istirdat isteminin reddine ilişkin önceki tarihli karar temyiz edilmediğinden her iki taraf yönünden de kesinleşmiştir. Ancak mahkemece, bozma ilamı sonrası alınan bilirkişi raporu doğrultusunda davacı tarafından davalı kuruma fazla ödenen 325,62 TL bedelin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı kurumdan alınarak davacıya verilmesine şeklinde hüküm kurulmuştur. Mahkemece, istirdat istemine ilişkin önceki tarihli hükmün bozma kararı kapsamı dışında kalarak kesinleşmiş olduğu hususu dikkate alınarak istirdat istemi yönünden davanın reddine karar verilmesi gerekirken …
 
 ## Yargıtay 3. HD 2018/4195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420924700)
 
 Davacı; davaya konu iş hanında bulunan 204 ve 211 no.lu bürolarda kiracı olduğunu, davalının kendisinden 211 no.lu yer için 1998 yılından itibaren kaçak su kullanım bedeli istediğini, ancak bu büronun uzun süre Türk Hukuk Enstitüsü ... Şubesi olarak kullanıldığını, bu büroda başka bir avukatla birlikte çalıştıklarını, su tesisatının önceden kurulu olduğunu, kendilerine işhanından su kullanımı yapıldığının söylendiğini, bu nedenle 13 yıl gibi bir su kullanım bedeli ile aylık 5 ton su kullanma miktarının usulsüz olduğunu ileri sürerek son altı aya ilişkin dönem dışındaki su bedelinin ve aylık 5 ton miktar dışındakinin iptaline, aksi halde beş yıl öncesi zamanaşımına uğramakla iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 20. HD 2016/1021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158056100)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -61,6 +67,8 @@ Dava, menfi tespit istemine ilişkindir.
 Somut olayda, davacının iş yeri abonelik sözleşmesi gereğince davalı ... ... nezdinde elektrik aboneliğinin bulunduğu, davalı tarafından iş yerinde kaçak elektrik kullanıldığı iddiasıyla davacı aleyhinde kaçak elektrik tüketim bedeli tahakkuk ettirildiği, davacının kaçak elektrik kullanmadığından bahisle davalıya borçlu olmadığının tespitini talep ettiği anlaşılmaktadır. Uyuşmazlık, işyerinde kaçak elektrik kullanıldığı iddiasına dayanmakta olup, düğün salonu şeklinde ticari işletme sahibi olan davacı ile davalı ... ... tacir olduğundan, ticari dava niteliğinde bulunan uyuşmazlığın asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Yargıtay 6. HD 2014/8748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97253000)
 
 Dava zorunlu ve faydalı masraf bedellerinin tahsili için davalı tarafından başlatılan icra takibi nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
 
@@ -78,6 +86,8 @@ SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kab
 
 ## Yargıtay 3. HD 2014/6179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88233500)
+
 Davacı vekili, müvekkiline ait 5938225 nolu aboneliğe ilişkin sayacın 16.06.2004 tarihinde labaratuvara götürüleceği söylenerek davalı şirket yetkilileri tarafından söküldüğünü, 02.12.2004 tarihinde müvekkilinin temin ettiği yeni sayacın davalı şirket yetkililerince takılıp mühürlendiğini, davacı hakkında düzenlenen 30.09.2004 tarihli tutanak gereğince 38.177,41 TL kaçak elektrik bedeli tahakkuk ettirildiğini, talep edilen bedelin haksız olduğunu ileri sürerek, müvekkilinin bu bedel nedeniyle borçlu olmadığının tespiti ve Z/ 00231377 nolu 38.177,41 TL'lik faturanın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının müvekkili kurumun 5938225 nolu abonesi olduğunu, sayaca ilişkin 30.09.2004 tarihli tutanak tutulduğunu, tutanağa istinaden davacı taraf aleyhine 07.03.2005 son ödeme tarihli 38.177,41 TL bedelli kaçak elektrik faturası tahakkuk ettirildiğini belirterek, davanın reddini savunmuştur.
@@ -94,6 +104,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 7. HD 2013/11103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097519200)
+
 Dava, abone davacının, kiracısının kaçak elektrik kullanımından sorumlu olmadığı iddiasına dayalı menfi tespit istemine ilişkindir.
 
 …
@@ -108,6 +120,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 7. HD 2012/9104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105348100)
+
 Karar tarihinde yürürlükte bulunan HMUK'nun 1. maddesine göre, mahkemenin görevi yasa ile belirlenir. Yasa ile belirlenen görev hususu kamu düzenine ilişkin olup resen gözetilmesi gerekir. Dava dilekçesi içeriği incelendiğinde, davacı tanzim edilen kaçak elektrik tespit tutanağının haksız olduğunu beyan ederek cezayı ödememesi için tutanağın iptaline karar verilmesini talep etmiştir. Açılan davanın hukuki nitelendirmesi hakime ait olup, somut olayda açılan dava ve talep içeriği menfi tespit istemine ilişkindir. Malvarlığına ilişkin olan menfi tespit davasında İdare Mahkemesinin görevli olmadığı açık olup, kaçak elektrik tespit tutanağının ve tahakkuk ettirilen cezalı bedelin iptalinin istenilmesi malvarlığına ilişkin talebe yöneliktir. O halde, mahkemece istem kaçak elektrik kullanımından kaynaklanan menfi tespit davası olarak nitelendirilerek sonuçlandırılması gerekir.
 
 …
@@ -115,6 +129,8 @@ Karar tarihinde yürürlükte bulunan HMUK'nun 1. maddesine göre, mahkemenin g�
 SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 7. HD 2011/7117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112644600)
 
 Dava, haksız fiilden kaynaklanan ve istenen miktarda borçlu olmadığının tespiti istemine ilişkindir.
 
@@ -128,6 +144,8 @@ SONUÇ :Yukarıda açıklanan nedenle davacının temyiz itirazının kabulü il
 …
 
 ## Yargıtay 19. HD 2010/3662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813066000)
 
 Davacı vekili, müvekkilinin işlettiği restaurantta kullanılmak üzere 24.03.2006 tarihli sözleşme ile piyasada ... olarak bilinen televizyon paketini satın aldığını, müvekkilince kullanılan bu TV paketi aboneliğinin 21.10.2006 tarihinde uzatıldığını, uzatım bedeli olarak da 1.127.00 YTL nakden ödeme yapıldığını, ayrıca keşidecisi müvekkili, lehtarı davalı ...
 
@@ -146,6 +164,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 …
 
 ## Yargıtay 13. HD 2010/1646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776140900)
 
 Davacı, davalının tarımsal sulama abonesi olduğunu ve kaçak su kullandığı iddiasıyla tutanak tutulduğunu, oysa kaçak su kullanmadığını ileri sürerek, 13.980.014.000 TL borçlu olmadığının tespitine, ayrıca 7.600.000.000 TL normal tüketim faturasının gerçek miktarının tespitine karar verilmesini istemiştir.
 
@@ -208,7 +228,7 @@ Davalı vekili cevap dilekçesinde özetle; Müvekkilinin, Akçaburgaz Mh. ... C
 
 …
 
-Bilirkişi Vildan Uzunoğlu raporunda özetle " dava konusu yerde davalı kurum elemanlarınca düzenlenen dava konusu Kaçak Tespit Tutanağı ve dosya içinde bulunan belgelere göre söz konusu adresteki tesisatta , kaçak tespit tutanağı düzenlendiği tarih itibarıyla ikili sözleşme / elektrik aboneliği mevcut olduğu ve kaçak tespit anında çekilen video ve kaçak tutanağı ile tespit edildiği üzere, dava konusu tesisatta harici hat çekmek sureti ile kaçak enerji tüketildiği anlaşılmıştır.... Kaçak Tespit Tutanağı düzenlendiği sırada görevli teknik elemanlarca dava konusu iş yerinde , harici hat üzerinde tespit edilen cihaz listesi aşağıdaki gibi olup 13500 W kurulu güç tespit edilmiştir. Kaçak tüketim miktarı bu kurulu güce göre yapılacaktır.... EPTHY ilgili maddesine göre Davacının kaçak kullanım başlangıcının tespit edilebilmesi için dosyaya sunulan sayaç okuma bilgileri 22.02.2024 kaçak tespit tarihinden 1 yıldan daha fazla süre için geriye ve 3 ay ileri dönük olarak incelenmiş, dosya içinde bulunan dava konusu tesisata ait endeks dökümlerine göre aylık bazda günlük ortalama tüketimler aşağıda tablo halinde gösterilmiştir.
+Bilirkişi ... raporunda özetle " dava konusu yerde davalı kurum elemanlarınca düzenlenen dava konusu Kaçak Tespit Tutanağı ve dosya içinde bulunan belgelere göre söz konusu adresteki tesisatta , kaçak tespit tutanağı düzenlendiği tarih itibarıyla ikili sözleşme / elektrik aboneliği mevcut olduğu ve kaçak tespit anında çekilen video ve kaçak tutanağı ile tespit edildiği üzere, dava konusu tesisatta harici hat çekmek sureti ile kaçak enerji tüketildiği anlaşılmıştır.... Kaçak Tespit Tutanağı düzenlendiği sırada görevli teknik elemanlarca dava konusu iş yerinde , harici hat üzerinde tespit edilen cihaz listesi aşağıdaki gibi olup 13500 W kurulu güç tespit edilmiştir. Kaçak tüketim miktarı bu kurulu güce göre yapılacaktır.... EPTHY ilgili maddesine göre Davacının kaçak kullanım başlangıcının tespit edilebilmesi için dosyaya sunulan sayaç okuma bilgileri 22.02.2024 kaçak tespit tarihinden 1 yıldan daha fazla süre için geriye ve 3 ay ileri dönük olarak incelenmiş, dosya içinde bulunan dava konusu tesisata ait endeks dökümlerine göre aylık bazda günlük ortalama tüketimler aşağıda tablo halinde gösterilmiştir.
 Tablodan da görüleceği üzere davacının tesisatında harici hattan elektrik kullandığı olgusunun tespiti ile günlük tüketim ortalamasının , kaçak tespit tarihinden önceki 1 yılı aşkın süre bakımından istikrarlı bir değerde gerçekleşmesi , kaçak tespit tarihinden sonraki dönemlerde kaçak tespit yapılmadan önceki dönemlere göre 1,5 ila 2 kat artış gösterdiği, kaçak tespit tarihinden önceki bazı aylar bakımından tüketimin 0 olduğu hususları birlikte değerlendirildiğinde ve Davalı kurum tarafından dosyaya sunulan vergi levhasına göre de davacının dava konusu adreste 2014 yılından beri vergi mükellefi olduğunun anlaşılması, dolayısıyla da 12 ayı aşkın süredir bu iş yerinin kullanıcısı olduğu ve bu durumda 1 yılı aşkın süredir dava konusu yerde, sayaçtan geçirmeden, harici hat vasıtası ile bir takım cihazları beslemek suretiyle kaçak elektrik kullandığı değerlendirilmiştir.... Davacının iş yerinin büfe olduğu , aboneliğinin ticarethane abone grubu olduğu anlaşıldığından EPTHY 45-3-ç maddesine göre günlük ortalama çalışma süresi 8 saat alınarak hesaplama yapılacaktır. ...takip tarihi itibariyle;
 Enerji asıl alacak 199.448,68 TL, gecikme faizi 2.942,40 TL Faiz KDV 2.942,40 2094 588,48 TL Olmak üzere toplam 202.979,56 TL olduğu" şeklinde görüş bildirmiştir.
 

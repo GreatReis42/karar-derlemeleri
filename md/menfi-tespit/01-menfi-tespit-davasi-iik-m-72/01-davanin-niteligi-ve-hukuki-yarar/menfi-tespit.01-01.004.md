@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2022/7394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757502000)
+
 Dava, menfi tespit istemine ilişkindir.
 
 İstanbul Anadolu 20. Sulh Hukuk Mahkemesi’nce, icra takibinden sonra menfi tespit davasının açıldığı ve İcra İflas Kanunu’nun 72/8 maddesi gereğince, icra takibinden sonra açılacak menfi tespit davasının ya davalının ikametgahında ya da icra takibinin başlatıldığı yerde açılabileceği, davalının, ikametgahının Bandırma olduğu, davalı tarafça yapılan İcra takibinin Bandırma İcra Dairesi’nde yapıldığı, davalı tarafın yetki itirazını cevap dilekçisinde ileri sürdüğü bu şekilde yetki itirazının süresinde olduğu, davalı tarafın yetkili mahkeme olarak icra takibini yapıldığı yer olan Bandırma Sulh Hukuk Mahkemelerini talep ettiği ve yine sözleşmenin ifa yerininde takip dayanağı bonodan Bandırma olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 11. HD 2022/6871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840060300)
 
 Davalı vekili, davacının davada hukuki yararı bulunmadığını, zira Bursa 1. Asliye Ticaret Mahkemesi dosyasında kredideki kefalet nedeniyle davalıya borçlu olmadığının kabulüne karar verildiğini, kararın kesinleştiğini, dava konusu senedin görüldüğünde ödenecek senet olduğunu, kanunda öngörülen sürelerin geçerek zamanaşımına uğradığını, bu nedenle kambiyo senedi vasfını yitirdiğini, davacı aleyhine başlatılmış bir takip bulunmadığını, davacının bankaya başvurmak suretiyle senet ile ilgili sorumluluğunun bulunup bulunmadığını teyit etmeyi talep edebilecekken davayı açmakta hukuki yararı bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -42,6 +46,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/5752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838179100)
 
 Davacı vekili, müvekkili hakkında Bakırköy 4. İcra Müdürlüğü'nün 2019/2751 sayılı ve Bakırköy 8. İcra Müdürlüğü'nün 2012/22991 sayılı dosyalarıyla davalı tarafından icra takibi başlatıldığını, takibe konu çeklerdeki imzaların müvekkiline ait olmadığını, bu çeklerdeki imzaların müvekkilinin imam nikahlı eşi olan ...tarafından taklit edilerek atıldığını, Bakırköy 12.
 
@@ -59,6 +65,8 @@ Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, icra takibine konu çek
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi tavzih kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/5662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793662100)
 
 Davacı, 1936 doğumlu olduğunu, 2013 yılında 4 adet taşınmazı ile ilgili olarak varlığı ve miktarı tartışmalı olmakla beraber oğlu ... ... ...'ın borcu için davalıya ipotek verdiğini, bu ipoteğin taraf olmadığı borç yapılandırma sözleşmesi kapsamında verildiğini, söz konusu anlaşmada imzasının olmadığını, kabul anlamına gelmemekle birlikte ipoteklerin dışında ek bir teminat/kefalet/garanti de öngörülmediğini, ipotek akit tablosunda yer alan kefalet kaydının geçersiz olduğunu, kefalet sözleşmesinin şartlarının oluşmayıp kefaletin akdinin kesin hükümsüz olduğu gerekçesiyle iş bu davayı ikame ettiklerini belirterek Bakırköy 7. İcra Müdürlüğünün 2016/8527 Esas sayılı dosyasında davalı tarafa borçsuz olduğunun tespitine, davalının takipte haksız ve kötü niyetli olması nedeniyle %20'den aşağı olmamak kaydı ile kötü niyet tazminatına karar verilmesini istemiştir.
 
@@ -78,6 +86,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan bölge adl
 
 ## Yargıtay 11. HD 2022/4590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793051800)
+
 Davacı vekili, davalı bankanın kredi sözleşmesine dayalı müvekkili hakkında icra takibi başlattığını, taraflar arasında 16.07.2012 tarihinde 900.000,00 TL bedelli çek karşılığında kredi kullanımı için sözleşme imzalandığını, ardından 575.000,00 TL bedelli ikinci kredinin kullanıldığını, 2012 ve 2014 tarihleri arasında hiçbir zaman toplamda 1.475.000,00 TL kredi kullanımının gerçekleşmediğini, 2012’de 600.000,00 TL'lik kredi kullanıldığını, kredi kullanan şirketin anonim şirkete dönüşmesi nedeniyle yeniden sözleşme yapılmasının talep edildiğini, 13.12.2014 tarihinde 1.500.000,00 TL bedelli yeni sözleşme imzalandığını, 16.07.2012 ve 20.12.2012 tarihli sözleşmelerin şirketin limited şirket durumunda iken yapılması nedeniyle 13.10.2014 tarihli sözleşmede ise davacının imzasının bulunmaması nedeniyle şirkete kullandırılan kredilerden kefil sıfatıyla sorumluluğunun bulunmadığını iddia ederek müvekkilinin davalı bankanın yaptığı icra takibi nedeniyle borçlu olmadığının tespitine, takibin iptaline, kötü niyetli takip tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı tarafın itirazı nedeniyle İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 2016/1301 Esas sayılı dosyasında itirazın iptali davası açtıklarını, davacının bu davadaki iddialarını itirazın iptali davasında da dile getirdiğini, davanın derdest olduğunu, davacının bu davayı açmakta hukuki yararının bulunmadığını, esasa ilişkin iddialarının haklı olmadığını, sorumlu olduğu miktarın usul ve yasaya uygun olarak verilen kefalet limitlerinden kaynaklandığını, 13.10.2014 tarihli kredi sözleşmesinin davacı tarafından kefil sıfatıyla imzalanmamış olmasının davalının kefaletinin sona ermesi anlamına gelmeyeceğini savunarak davanın reddini istemiştir.
@@ -93,6 +103,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746721400)
 
 Davacı, davalı ile iki adet kredi sözleşmesi imzaladıklarını, kredilerin süt sığırcılığı yapmak için Tarım Bakanlığı kontrolünde kullandırılan tarımsal sübvansiyonlu 7 yıl faizsiz ödemeli teşvik kredisi olduğunu, teminat olarakta ipotek verdiğini, kullandığı ilk kredide sorun çıkmadığını fakat ikinci dilimde kullandığı 290.000,00 TL’lik krediye ilişkin olarak çiftliğinde bulunan 93 baş süt sığırının sığır tüberkülozu hastalığına yakalandığını durumu derhal davalıya ve Tarım Bakanlığı'na bildirildiğini ve bakanlık yetkililerince tarafına ait hayvan çiftliğinin karantinaya alınarak içerisindeki hayvanların kesildiğini, hayvanların TARSİM Sigorta poliçesi ile sigortalanmasına rağmen TARSİM’in bu hastalığı kapsam dışı bıraktığını, kesimden elde edilen 147.401,80 TL'nin 28/02/2013 tarihinde davalı bankadaki hesabına gönderildiğini, gönderilen bu paranın davalı bankaca kredi borcuna mahsup edildiğini ve bankaca diğer borçlarının da muaccel hale getirilerek hem genel haciz yolu ile hem de ipoteğin paraya çevrilmesi yolu ile icra takibine girişildiğini, meydana gelen hastalığın mücbir sebep sayılması gerektiğini ve davalı bankanın vadesi gelmeden krediyi muaccel hale getirdiğini ileri
 sürerek borçlu olmadığının tespitine ve %40 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
@@ -113,6 +125,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/2163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682463400)
+
 Davacı vekili; davalı şirketin alacaklısı olduğu Bakırköy 12. İcra Müdürlüğünün 2016/12645 sayılı takip dosyasında, dava dışı ... Gıda Sanayi ve Ticaret Limited Şirketi ile ...
 
 …
@@ -131,6 +145,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair
 
 ## Yargıtay 3. HD 2021/830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651622500)
+
 Davacı; davalı tarafından Kocaeli 1. İcra Müdürlüğü'nün 2014/3501 E. sayılı dosyası üzerinden icra takibi başlatıldığını, davalı alacaklıya herhangi bir borcu bulunmadığını, aralarında hukuki bir ilişki olmadığını, davalının icra takibinde kötü niyetli olduğunu belirterek, davalıya borcu olmadığının tespitine, %40 kötüniyet tazminatına karar verilmesini talep etmiş, 19.11.2015 tarihli ıslah beyanı ile alacağın zamanaşımına uğradığını belirtmiştir.
 
 Davalı; taraflar arasındaki araç kiralama sözleşmesi gereğince uzunca süren ilişkiden kaynaklanan alacak bakiyesi kaldığını, davacının borcu ödemekten kaçındığını ileri sürerek, davanın reddini dilemiştir.
@@ -146,6 +162,8 @@ Kural olarak alacaklıya karşı herhangi bir nedenle borçlu olmadığı bildir
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2020/5635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626621300)
 
 Davacı vekili, davacının, 2004 ve 2005 yıllarında davalı ve aynı zamanda akrabası olan ...'dan taşınmazındaki hisseleri tapudan devraldığını ancak bu satışın engellenmesi için icra takibine konu senede bu satıştan önceki tarih atılmak suretiyle doldurulduğunu, davalı ...’ın senet tarihinde diğer davalılarla herhangi bir ticari ilişkisi olmadığı gibi diğer davalıların senet bedeli kadar mal varlıklarınında bulunmadığını, tefecilik yaparak alınan bu senedin bedelsiz olduğunu ve senede dayalı başlatılan icra takibinde davacının satın aldığı hisselerin muvazalı olduğu iddiasıyla tasarufun iptali davası açıldığını, davacının takibe konu edilen, eski tarihli olarak sonradan düzenlenen ve bedelsiz olan senet nedeniyle kazanılmış hakkının ihlal edildiğinden dava açmakta hukuki yararı bulunduğunu belirterek takibe konu senedin eski tarihli düzenlendiğinin tespiti ile bedelsiz senetten dolayı borçlu bulunmadığının tespitini talep ve dava etmiştir.
 
@@ -165,6 +183,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2020/5305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630623300)
+
 Davacı vekili, taraflar arasında Burdur ili, Bucak İlçesi, Kapalı Pazar ve Kültür Kompleksi Yapım İşine ilişkin 27.06.2014 tarihli Alt Tedarikçi sözleşmesi imzalandığını, ancak bu işin yapımını davalı şirket ile gayriresmi ilişkisi olan dava dışı şirketin üstlenmiş olması sebebiyle sözleşmenin fiili olarak uygulanmadığını, davacının yaptığı işlerin karşılığı faturaları dava dışı bu şirkete kestiğini ve bir kısım parasını aldığını, davacı şirketin yüklendiği tüm işleri eksiksiz olarak teslim ettiğini, davalı şirket ile yapılan ve hiç bir zaman yürürlüğe girmemiş olan 27.06.2014 tarihli sözleşmenin 6.4 maddesine istinaden davalı şirkete teminat olarak 100.000,00 TL bedelli çek verildiğini, yapım işinin davalı şirketçe alınmamış olması nedeniyle sözleşmenin ifasının baştan itibaren geçersiz olan bu sözlemeye istinaden alınan teminat çeki ve teminatında geçersiz olduğunu, her ne kadar söz konusu çekte keşide yeri ve tarihi yazılı değil ise de, boş kısımlarının doldurularak sonradan çek vasfı kazandırılmasının ve icraya konulmasının mümkün olduğunu bu nedenle dava açmakta hukuki yararının bulunduğunu ileri sürerek bedelsiz kalan çek nedeniyle borçlu olmadıklarının tespiti ile çek
 yaprağının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -183,6 +203,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 11. HD 2020/4436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619074900)
+
 Davalı vekili, davacının kredili mevduat hesabı gereğince borcunun bulunup, açılan davanın yersiz olduğunu beyanla, davanın reddini talep etmiştir.
 
 Mahkemece toplanan deliller, yapılan yargılama ve benimsenen bilirkişi raporuna göre, davalı bankanın son olarak 06.10.2006 tarihinde davacıdan gecikmeli olarak faiziyle birlikte 300,00 TL tahsil ettiği, daha sonra 07.01.2009 tarihindeki 0,67 TL'lik tahsilat haricinde hiçbir tahsilat yapmadığı ve davacıya hiçbir bildirimde de bulunmayıp, 33 ay bekledikten sonra hesabı kat ettiği, bu tarihe kadar da bileşik faiz uygulaması yaparak ve borcu bu şekilde belirleyerek talepte bulunduğu, dolayısıyla borcun artmasına kendi hatalı uygulamasıyla sebebiyet verdiği gerekçesiyle davanın kısmen kabulü ile davacının davalıya icra dosyası nedeniyle takip tarihi itibariyle taleple bağlı kalınarak, 850,71 TL asıl alacak, 231,77 TL işlemiş tüm faizler ve 11,58 TL BSMV olmak üzere toplam 1.094,06 TL borçlu olduğunun tespitine karar verilmiş, hükmün taraf vekillerince temyiz edilmesi üzerine (Kapatılan) Yargıtay 19.
@@ -194,6 +216,8 @@ Mahkemece bilirkişi raporu da dikkate alınarak hüküm kurulmuş ise de gerek 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte belirtilen nedenlerle hüküm fıkrasının birinci paragrafındaki “4.567,61 TL” nin çıkarılarak yerine “5.567,61 TL” eklenmesi suretiyle hükmün düzeltilmiş haliyle ONANMASINA …
 
 ## Yargıtay 11. HD 2020/4103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629707100)
 
 Davalılar vekili, kredi sözleşmesini kabul etmediklerini; zira böyle bir sözleşmenin davalılar tarafından imzalanmadığını; kesinlikle davacı tarafça var olduğu iddia edilen kredi sözleşmesi üzerindeki imzaların davalılara ait olmadığını belirterek davanın reddini talep etmiştir.
 
@@ -208,6 +232,8 @@ Asıl dava genel kredi sözleşmesinden kaynaklanan alacağın tahsiline yöneli
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/3763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598228300)
 
 Davacı vekili; dava konusu 42226 ada 8 parsel sayılı taşınmazda vekil edeninin ½ paydaş olduğunu, davalının 1/2 pay sahibi ...’ın mirasçısı olduğunu, vekil edeninin taşınmazda sadece kendisine düşen payı kullandığını, davalı tarafın 150.000,00 TL tutarında ecrimisilin ödenmesi istemini içeren ihtarname gönderdiğini belirterek, müvekkilinin davalıya geçmişe dönük Ankara 63. Noterliği'nin 30.04.2014 tarihli ve 13133 yevmiye numaralı ihtarnamede bildirilen 150.000,00 TL ecrimisil borcu bulunmadığının tespiti ile %20 kötü niyet tazminatının davalıdan tahsilini talep etmiştir.
 

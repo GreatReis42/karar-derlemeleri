@@ -8,8 +8,8 @@ konu:
   - "I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI"
 bolum: "08-01"
 parca: "8/10"
-sira: "6095-6123"
-karar_sayisi: 29
+sira: "6096-6123"
+karar_sayisi: 28
 onceki: "malpraktis.08-01.007.md"
 sonraki: "malpraktis.08-01.009.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wg_S8q2PblyejBOO-1W1ly27pJuBpCji/view"
@@ -18,11 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI
 
-> Av. Hakan Dimdik, "Malpraktis Davalarına İlişkin Emsal Kararlar" › §8. ANAYASA MAHKEMESİ › I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI · parça 8/10 · sıra 6095-6123. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## AYM 20.12.2023 tarihli, 2017/39437 Başvuru No.
-
-Açıklanan gerekçelerle somut başvuruda gerekli tıbbi tedavinin sağlanmaması nedeniyle yaşam hakkının ihlal edildiği iddialarının açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğu sonucuna varılmıştır.
+> Av. Hakan Dimdik, "Malpraktis Davalarına İlişkin Emsal Kararlar" › §8. ANAYASA MAHKEMESİ › I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI · parça 8/10 · sıra 6096-6123. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## AYM 20.10.2021 tarihli, 2017/37430 Başvuru No.
 
@@ -154,7 +150,7 @@ Anayasa'nın 17. maddesinin üçüncü fıkrasında geçen kavramlar arasında n
 
 ## AYM 09.06.2020 tarihli, 2016/13985 Başvuru No.
 
-Katılan Feride Kaya'nın tüm aşamalarda değişmeyen istikrarlı beyanları, katılanla beraber cezaevinde bulunan tanıklar G.K., M.B. ve M.C.nin katılanı destekleyen anlatımları, Dr. M.A.nın katılanın kendisine gözaltında iken kötü muamalede bulunulduğunu söylediğine dair ifadesi katılanın Çorum Devlet Hastanesinde, Ankara Numune Hastanesinde ve Avusturya Ried Hastanesinde düzenlenen raporları, katılan tarafından dosyaya ibraz edilen İnsan Hakları Vakfı, Kocaeli Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı ve İstanbul Üniversitesi Tıp Fakültesi öğretim üyesi tarafından düzenlenen raporları destekler mahiyette İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen raporda katılanın yaralanmalarının işkence anlatımıyla uyumlu olduğu yönündeki mütalaa karşısında dosya içeriğiyle uyuşmayan ibareler içeren Adli Tıp Kurumu 2. İhtisas Dairesinin raporuna itibar etmeyerek katılanın 27.09.2002-29.09.2002 tarihleri arasında gözaltında tutulduğu süre içinde işkenceye maruz kaldığı kabulüne yer veren mahkemenin takdirinde bir isabetsizlik görülmediğinden, tebliğnamede yer alan eksik inceleme nedeniyle bozma düşüncesine iştirak edilmemiştir.
+Katılan ...'nın tüm aşamalarda değişmeyen istikrarlı beyanları, katılanla beraber cezaevinde bulunan tanıklar G.K., M.B. ve M.C.nin katılanı destekleyen anlatımları, Dr. M.A.nın katılanın kendisine gözaltında iken kötü muamalede bulunulduğunu söylediğine dair ifadesi katılanın Çorum Devlet Hastanesinde, Ankara Numune Hastanesinde ve Avusturya Ried Hastanesinde düzenlenen raporları, katılan tarafından dosyaya ibraz edilen İnsan Hakları Vakfı, Kocaeli Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı ve İstanbul Üniversitesi Tıp Fakültesi öğretim üyesi tarafından düzenlenen raporları destekler mahiyette İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen raporda katılanın yaralanmalarının işkence anlatımıyla uyumlu olduğu yönündeki mütalaa karşısında dosya içeriğiyle uyuşmayan ibareler içeren Adli Tıp Kurumu 2. İhtisas Dairesinin raporuna itibar etmeyerek katılanın 27.09.2002-29.09.2002 tarihleri arasında gözaltında tutulduğu süre içinde işkenceye maruz kaldığı kabulüne yer veren mahkemenin takdirinde bir isabetsizlik görülmediğinden, tebliğnamede yer alan eksik inceleme nedeniyle bozma düşüncesine iştirak edilmemiştir.
 
 ## AYM 10.12.2019 tarihli, 2016/12937 Başvuru No.
 

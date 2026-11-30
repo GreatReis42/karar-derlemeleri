@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2017/75 E., 2017/7701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385632500)
+
 İstemin Özeti :... Devlet Hastanesi'nde, fıtık ameliyatı olan davacının hatalı ameliyat sonrası uğradığı ileri sürülen zarar karşılığı ...-TL maddi, ...-TL manevi olmak üzere toplam ...-TL zararın tazmini istemiyle açılan dava sonucunda, ... İdare Mahkemesi'nce; Dairemizin 12/06/2014 tarih ve E:2013/3988, K:2014/5131 sayılı bozma kararına uyularak, Adalet Bakanlığı Adli Tıp Kurumu Genel Kurulu'nca 21/04/2016 tarihinde düzenlenen bilirkişi raporunda;
 "....13.02.2004 tarihinde sol inguinal herni nedeniyle ameliyata alındığı, spinal+genel anestezi uygulandığı, ......kişide tespit edilen sol spermatosel, sol inguinal herni teşhisleri sonrası ameliyat endikasyonu bulunduğu, bu tip ameliyatlarda spinal anestezi uygulanmasının tıp kurallarına uygun olduğu, ameliyat bölgesi itibarı ile herhangi bir anestezi yöntemi seçilmesinin hekimin inisiyatifinde bulunduğu,...... kişide spinal anestezinin bir komplikasyonu olan "Cauda Equina Sendromu" gelişmesi yönünden ilgili hekime atfı kabil tıbbi kusur ya da ihmal tespit edilmediği oy birliği ile mütalaa olunur." şeklinde belirtildiği ve bu rapor hükme esas alınarak davalı idarenin kusuru bulunmadığı gerekçesiyle davanın reddi yolunda verilen kararın, davacı tarafından hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -31,6 +33,8 @@ Açıklanan nedenlerle; davacının temyiz isteminin reddine,... İdare Mahkemes
 
 ## Danıştay 15. D. 2016/8632 E., 2017/6996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380833200)
+
 Bu durumda, davacının tedavisine ilişkin süreç bir bütün olarak ele alınıp hukuki sorumluluğun tam ve doğru olarak tespiti bakımından, davacının olay sonrası ilk müracaat ettiği ve sevk ile gönderildiği ... Eğitim Araştırma Hastanesi'nde yapılan tıbbi ameliyelere ilişkin tüm bilgi-belgeler de temin edilerek, ile davalı idareye bağlı ... Üniversitesi Tıp Fakültesi Hastanesin'de uygulanan tıbbi ameliyelerde eksiklik olup olmadığı, idare tarafından davacının primer (ilk) onarımının yapılmaksızın sevk işleminin davacıda oluşan görme kaybına olan etkisi ve derecesinin ne olduğu, davacının yaralanma şekli ve seviyesi dikkate alındığında primer (ilk) onarımın yapılarak sevk edilmesi halinde bu durumun meydana gelen olumsuz sonucu nasıl etkileyeceği, yani görme kaybının şimdiki seviyesinden daha iyi bir durumda olup olmayacağı, ekipman yetersizliği gerekçesi ile primer (ilk) onarım yapılmadan gerçekleştirilen sevk işleminin davacının ileri merkeze bir an önce ulaştırılarak tedavi sürecini hızlandırdığı savının kabul edilip edilemeyeceği, davacının hastaneye ilk başvurusu ile sevkle gönderildiği ...
 Eğitim Araştırma Hastanesi'nde ameliyata alındığı saate kadar arada geçen sürenin dava konusu olayda bir gecikme olarak kabul edilip edilemeyeceği, ... Eğitim Araştırma Hastanesi'nde gerçekleştirilen ameliyat ve devamındaki diğer tıbbi uygulamaların tıp kurallarına uygun olup olmadığı, burada yapılan tıbbi uygulamaların meydana gelen olumsuz sonuçta katkısının bulunup bulunmadığı ile varsa bu katkının derecesinin ne olduğu hususlarının alınacak yeni bir bilirkişi raporu açıklığa kavuşturularak sonucuna göre hüküm kurulması gerekmektedir.
 
@@ -39,6 +43,8 @@ Sonuç olarak, yukarıda tespit edilen hususlar dikkate alınarak davacının te
 Açıklanan nedenlerle, ... 2. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/5860 E., 2017/6577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414987500)
 
 Davacı; söz konusu genelgeyle diş protez teknisyenlerinin günlük iş miktarlarının neredeyse iki katına çıkarıldığını, bu alandaki teknolojik gelişmelerin verilen hizmetin hızlandırılmasına yönelik değil, çalışma ortamının sıhhat şartları ve asgari standartların sağlanmasına yönelik olduğunu, genelgenin Anayasanın "Zorla Çalıştırma Yasağı" başlıklı 18. maddesinde öngörülen angarya yasağı ile, 50. maddesinde düzenlenen "Çalışma Şartları ve Dinlenme Hakkı" hükümlerine aykırı olduğunu iddia etmektedir.
 
@@ -50,6 +56,8 @@ tarafından ... bağlı sağlık tesisleri ile özel diş protez laboratuvarlar�
 Yataklı Tedavi Kurumları İşletme Yönetmeliği’nin 144. maddesinde diş protez teknisyeninin görev ve yetkilerinin düzenlendiği, buna göre diş tabipleri ile ağız-diş ve çene ile ilgili uzman tabiplerin hastadan almış oldukları ölçülere ve onların direktiflerine göre laboratuvarda çeşitli protezleri hazırlamak, servis malzemesinin temizlik ve bakımını ve servisin düzenini sağlamak, kayıtları ve istatistikleri tutmak, gereğince diş tabibine veya uzmana yardımcı olmanın diş protez teknisyeninin görev ve yetkileri olarak tanımlandığı, doğrudan doğruya birlikte çalıştığı diş tabibi veya uzman diş tabibinin yardımcı konumunda olan diş protez teknisyeninin yapacağı iş miktarlarını önceden bir genelge ile belirlemenin yönetmeliğin 144. maddesine aykırı olduğu, …
 
 ## Danıştay 15. D. 2015/6312 E., 2017/6446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415309100)
 
 Anayasanın 56. maddesinin birinci fıkrasında, herkesin, sağlıklı ve dengeli bir çevrede yaşama hakkına sahip olduğu; üçüncü fıkrasında, Devletin, herkesin hayatını, beden ve ruh sağlığı içinde sürdürmesini sağlamak; insan ve madde gücünde tasarruf ve verimi artırarak, işbirliğini gerçekleştirmek amacıyla sağlık kuruluşlarını tek elden planlayıp hizmet vermesini düzenleyeceği; dördüncü fıkrasında da, Devletin, bu görevini kamu ve özel kesimlerdeki sağlık ve sosyal kurumlarından yararlanarak, onları denetleyerek yerine getireceği hükmüne yer verilmiştir.
 
@@ -67,6 +75,8 @@ Açıklanan nedenlerle, dava konusu 25.06.2015 günlü, 54567092 sayılı işlem
 
 ## Danıştay 15. D. 2015/1946 E., 2017/6254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378268200)
+
 Düşüncesi : Davacılar murisinin ...Devlet Hastanesinde yapılan hatalı ameliyat sonucunda vefat ettiği ve olayda hizmet kusuru bulunduğu ileri sürülerek maddi ve manevi tazminat istemiyle açılan davada; hastaya laparoskopik yöntemle müdahale edildiği, bu ameliyat sırasında ana hepatit arterin ve sağ hepatit kanalın kesilmesi suretiyle hastanın iyileşemeyerek kısa süre içerisinde aynı şikayetlerle iki kez daha ameliyat geçirdiği, vücudundaki anomalin giderek ağırlaştığı; devamında vefat ettiği ve bunun ilk ameliyatla başlayan yaralanma zinciriyle bağlantılı olduğu; bu bağlantının daha sonraki ameliyat raporlarıyla da doğrulandığı göz önüne alındığında davalı idarenin sağlık hizmetini etkili ve tedaviye kısa sürede ulaşacak şekilde vermediği ve kusurlu olduğu gerekçesiyle Mahkeme kararının bozulması gerektiği düşünülmektedir.
 
 …
@@ -74,6 +84,8 @@ Düşüncesi : Davacılar murisinin ...Devlet Hastanesinde yapılan hatalı amel
 Açıklanan nedenlerle, ...1. İdare Mahkemesi'nin ...tarih ve ...sayılı kararının; davacıların temyiz istemlerinin kısmen reddi ile; maddi tazminatın reddine ilişkin kısmının oybirliğiyle ONANMASINA …
 
 ## Danıştay 15. D. 2015/9826 E., 2017/5596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501368500)
 
 2659 sayılı Adli Tıp Kurumu Kanunu'nun 15. maddesinin (a) fıkrası uyarınca Adli Tıp Genel Kurulu'na; aynı soruların sorulması üzerine Genel Kurul 2. İhtisas Kurulundan görüş istemesi üzerine, 2. İhtisas Kurulunun düzenlediği raporda; sorulan sorular olarak; 1- Tıbbın gerek ve kurallarına göre ikiz gebeliklerde amniosentez sıvısı alımı işleminin nasıl yapılması gerektiği, 2- Dava konusu olayda davalıların kusurlu işlemlerinin veya eksik, hatalı işlemlerinin neler olduğu, 3- Eğer davalılarca gerekli dikkat ve özen gösterilseydi sıvı alımı işleminin kolayca yapılıp, yapılmayacağı, 4- Tıp dilinde komplikasyonun ne demek olduğu, 5- Sağlıksız olan bebeğin kesesinden amnio sıvısının hiç alınmamış olmasının fakat buna rağmen her iki keseden de sıvı alınmış gibi iki ayrı analiz raporu düzenlenmiş olmasının komplikasyon olarak kabul edilip edilemeyeceğinin sorulduğu, düzenlenen 25.02.2013 tarihli raporda;
 Mahkeme tarafından sorulan ve ilk raporda belirtilen sorulara cevap verildiği, bu sorulara cevap verilmediği görülmüş olup düzenlenen raporda; gebelerde anomali tespitinde sıvı alımı yönteminin uygun bir yöntem olduğu, ikiz gebeliklerde her iki keseden ayrı ayrı sıvı alınması gerektiği, ancak sıvı alımı sırasında ultrasound probundan ya da hastanın hareketlerinden aynı keseden örnek alınabileceği, bu ihtimal öngörülerek sıvı alma işlemi sırasında yüksek özen gösterilmesi gerektiği, öncelikle uygulama öncesinde bebek plasenta pozisyonlarının belirlenmesi, sonrasında ultrasonografi ile bebek cinsiyetlerinin tespiti ve uygulama sonucunda belirlenen karyotip ile kıyaslanması gerektiğinin tıbben bilindiği, ultrasonografi ile cinsiyet tespiti sonrası karyotip ile kıyaslama yapılması halinde aynı keseden örnek alındığının farkedilebileceği, dosya kapsamında karyotip sonuçlarının ultrasonografi ile belirlenen cinsiyetlere göre kıyaslandığını teyit eder nitelikte tıbbi belge bulunmadığı hususları birlikte değerlendirildiğinde, hekimin aynı şart ve hallerde bir kadın doğum uzmanından beklenen özeni göstermediği, uygulamasının tıbbi eksiklik olarak nitelendirildiğinin belirtildiği, 2.
@@ -84,6 +96,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 15. D. 2016/3365 E., 2017/4565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386441900)
+
 İstemin Özeti : Davacıların yakını N.....nin Morbid obezite tanısı nedeniyle operasyon amaçlı 16/09/2013 tarihinde .....Üniversitesi Tıp Fakültesi Hastanesine yatışı yapılıp takip ve tedavisi devam ederken 19/09/2013 tarihinde vefat etmesinde davalı idarenin kusurlu bulunduğundan bahisle eşi için 136.214,00.-TL ( başta 75.00,00-TL istenilen miktar ıslah edilmiş ) maddi, 75.000,00.-TL manevi, kızı için 30.000,00.-TL maddi, 50.000,00.-TL manevi, diğer kızları E..... ve için ayrı ayrı 50.000,00.-TL manevi zarar olmak üzere toplam 391.214,00.-TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle tazmini istemiyle açılan dava sonucunda, ... İdare Mahkemesi'nce; kişinin, ......
 Üniversitesi Sağlık Uygulama ve Araştırma Merkezi'ne morbid obezite tanısı nedeniyle 16.09.2013 tarihinde operasyon amaçlı yatışının yapıldığı, astım hastalığı öyküsü bulunduğu, iğneye karşı alerjisi olduğu ama adını bilmediğini belirten anmenezi alındığı,17.09.2013 tarihinde genel cerrahi tarafından obezite cerrahisine alındığı, aletlerin giriş yerlerinin cerrahi tarafından açıldığı, cerrahinin önerisiyle Eq......t IV uygulanmaya başlandığı, ilaca alerjisi sonucu solunum sıkıntısı yaşaması üzerine yoğun bakıma alındığı, 19.09.2013 tarihinde vefat ettiği, kişinin ölümünün cerrahi işlem enfeksiyonu önlemek için profilaktik olarak kullanılan Eqı.....t isimli antibiyotiğe bağlı gelişen anafilaksi ve komplikasyonları sonucu meydana gelmiş olduğu, hastadan alınan anemnezde alerjisi olan ilacı bilemediği, cerrahi işlem enfeksiyonunu önlemek için profilaktik olarak kullanılan Eq......t isimli antibiyotiğe karşı gelişen reaksiyona karşı uygun tıbbi işlemlerin yapılmış olması nedeniyle kişinin muayenesinde tedavisinde ve ameliyatında görev alan hekimlere ve yardımcı sağlık personeline kusur atfedilemeyeceği, hastanın geçirdiği operasyonun riskleri ve komplikasyonları hususunda davacıların
 bilgilendirildiğine dair herhangi bir bilgi ve belgenin sunulmadığı, idare eyleminde bu yönüyle hizmet kusuru bulunduğu sonucuna varılarak, yaptırılan hesap bilirkişisi raporuyla davacı eş 'nin destekten yoksun kalma ve maddi kazanç kaybının 136.214,00.-TL ve kızı 'nin destekten yoksun kalma zararının 18.689,00.-TL olduğunun tespit edilmesi üzerine, için 136.214,00.-TL maddi, 40.00,00.-TL manevi bekar olan kızı için18.689,00.-TL maddi, 30.000,00.-TL manevi ve diğer kızları E.....ve için 20.000,00' er TL, olmak üzere toplam 110.000,00.-TL manevi olmak üzere toplamda 154.903,00.-TL maddi ve 110.000,00.-TL manevi tazminatın idareye başvuru tarihi olan 05/06/2014 tarihinden itibaren işletilecek yasal faiziyle davacılara ödenmesi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek taraflarca aleyhlerine olan kısımların temyizen incelenerek bozulması istenilmektedir.
@@ -93,6 +107,8 @@ bilgilendirildiğine dair herhangi bir bilgi ve belgenin sunulmadığı, idare e
 Açıklanan nedenlerle; temyiz istemlerinin reddine, ... İdare Mahkemesi'nin ... tarih ve ... sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2015/9988 E., 2017/4146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363442900)
 
 Davacı tarafından, adı geçen İdare Mahkemesi kararının hukuka aykırı olduğu ileri sürülerek, temyizen incelenerek bozulması istenilmektedir.
 
@@ -107,6 +123,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:....; K:... say�
 
 ## Danıştay 15. D. 2016/4068 E., 2017/2966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355468600)
+
 …
 
 ... İdare Mahkemesince; davacılardan 'un 29 haftalık hamileyken 23.09.2009 tarihinde .... Üniversitesi Eğitim ve Araştırma Hastanesinde biri erkek diğeri kız olmak üzere ikiz doğum yaptığı, prematüre olarak doğan çocukların bazı organlarının işlev görüp görmediğinin tespiti için 21.10.2009 tarihinde ... Çocuk Hastanesine sevk edildikleri, çocuklardan Z....adlı kız çocuğunun, gözündeki ROP hastalığının zamanında teşhis konulup, tedavi edilmemesi nedeniyle görme yetisini tamamen kaybettiği, Z.....'a uygulanan tedavi sürecinde davalı idarenin hizmet kusuru bulunup bulunmadığı hususunun tespiti amacıyla Adli Tıp Kurumu'na yaptırılan bilirkişi incelemesi sonucu düzenlenen 27.11.2013 tarih ve 8577 sayılı rapor ile çocuktaki maluliyet oranının belirlenmesine ilişkin 03.12.2014 tarih ve 15439 sayılı raporda özetle; davacılardan 'un 29 haftalık hamileyken ..... Üniversitesi Eğitim ve Araştırma Hastanesinde biri erkek diğeri kız olmak üzere 23.09.2009 tarihinde ikiz doğum yaptığı, çocuklardan Z...... adlı kız çocuğunun ileri derecede PM, RDS tanılarıyla aynı gün yoğun bakım ünitesine yatırıldığı, 21.10.2009 tarihinde ...
@@ -120,6 +138,8 @@ Açıklanan nedenlerle, davalı idare ve müdahillerin temyiz istemlerinin reddi
 
 ## Danıştay 15. D. 2016/6943 E., 2017/2780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/338479500)
+
 İdare Mahkemesince, olayla ilgili ceza yargılamasını yapan .... Asliye Ceza Mahkemesince Adli Tıp Kurumuna yaptırılan bilirkişi incelemesi üzerine; özgeçmişinde pıhtıya dayalı damar tıkanıklığı hastalığı olan kişiye ek tetkikler yapılarak nöroloji ve kalp damar cerrahisi konsültasyonunun yapılması gerektiği halde bu işlemlerin yapılmamasında ilgili hekimin kusurlu olacağı yönündeki Adli Tıp Kurumu, İstanbul 1. Adli Tıp İhtisas Kurulunca düzenlenen 16.04.2014 gün ve 1940 karar sayılı rapor hükme esas alınarak maddi tazminatın hesabı için dosya hesap bilirkişisine tevdi edilmiştir.
 
 …
@@ -127,6 +147,8 @@ Açıklanan nedenlerle, davalı idare ve müdahillerin temyiz istemlerinin reddi
 Açıklanan nedenlerle; kararın düzeltilmesi isteminin kısmen KABULÜNE, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, davacı eş için hükmedilen maddi tazminat ve davacıların her ikisi için miktar artırım dilekçesi ile artırılan maddi tazminata adli yargıda dava açma tarihinden itibaren yasal faiz işletilmesine ilişkin kısımlarının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/4685 E., 2017/1614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386441600)
 
 Dispanseri'ne başvuruları olduğu, protokol defteri kayıtlarında ilk başvurunun 21 Mayıs saat 20:40'da yapıldığı, ateş, bulantı, halsizlik, karında ağrı yakınması nedeniyle sağlık memuru tarafından hekime danışılmadan alejiye neden olan ilacın verildiği, anaflaktik şok sebebiyle acil sevk edildiğinin belirtilmiş olduğu, ilk değerlendirme ve tedavi uygulamasında protokol defterine sağlık memuru adı yazılmış olup, hekim adının kaydedilmemiş olduğunun gözlendiği, ifadelerde hekime danışıldığı belirtilmiş olmakla birlikte serum ve ilaç uygulamasının sağlık memuru tarafından yapılmış olmasının bir eksiklik olduğu, gerek ilk tedavi düzenlemesi gerek ikinci ve üçüncü kayıtlarda bulunan ilaç kayıtları dışında hastanın aydınlatılıp aydınlatılmadığı, önerilen ve uygulanan tedaviler için onam alınıp alınmadığının anlaşılamadığı, ilk ve anaflaktik şokla sonuçlanan son tedavilerde tedavi uygulaması dispanserde yapıldığından onam verilmiş olduğu kabul edilse dahi hastanın yeterince aydınlatıldığının kesin delilleri olmadığının düşünülmesi gerektiği, protokol defterinde saat 22.05.2008 14:00 olarak yer alan kayıtta C.....ve A... isimli ilaç yazılmış olup, 15:45'de N.. isimlii ilaç uygulamasına
 geçildiği, her iki antibiyotik tercihinin aynı tanı ile yazılmış olması da standart tıbbi uygulama ile uyumlu olmayıp, tıbbi bilgi eksikliği yönünde değerlendirilmesi gerektiği, Novosef uygulaması da hemşire tarafından yapılmış, alerjik reaksiyon başlaması üzerine hekimin çağrıldığı, bu uygulamanın (bir beta-laktam (penisilinler, sefalosporinler, vd) antibiyotiğin parenteral-damar yoluyla uygulaması) bir hekim gözetiminde allerjik reaksiyon gelişebileceği göz önünde bulundurularak müdahale için gerekli donanım ve ilaçların bulunduğu bir ortamda yapılması gerektiği, ciddi allerjik reaksiyonlar görülme sıklığı değişik kaynaklarda farklılık göstermekle birlikte cilt reaksiyonları %1-3 arasında iken anafilaksi riski daha nadir olduğu belirtilen seftriakson, standart tıbbi uygulamada önlem alınmadan ve hekimin bulunmadığı bir ortamda uygulanmaması gerekirken sağlık memuru tarafından uygulanmış olması tıbbi ihmal olarak değerlendirildiği, protokol defteri kayıtlarının incelemesinde, protokol numaralarının çizilip üzerinde düzeltmeler yapıldığı ve tıbbi kayıt sisteminin özensiz olduğu gözlemlendiği, hasta kayıtlarının bazılarında saat yer alırken, bazılarında saat kaydı bulunmadığı,
@@ -141,6 +163,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesinin ... tarih ve ... sayılı karar�
 
 ## Danıştay 15. D. 2016/3555 E., 2017/1613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386441700)
+
 …
 
 ...
@@ -153,6 +177,8 @@ hususunun saptanması için dosyanın 2659 sayılı Kanunun yukarıda anılan 15
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve ... sayılı kararının davacının temyiz isteminin kısmen reddi ile maddi tazminatın reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 15. D. 2013/2688 E., 2017/1278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343705400)
 
 Davanın Özeti : 25.03.2010 tarih ve 27532 mükerrer sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinin 6.2.24.B maddesinin; sayılan etken maddeli ilaçların kardiyoloji uzman hekimleri dışında hekimlerce reçete edilmesi halinde kamu sağlığı açısından sorun doğacağı, KOAH hastalığının şiddetini ve yaşam kalitesine etkisini değerlendirme ve uygun tedaviyi belirlemede bu hastalığa bağlı sistemik etkilerin ve ek hastalıkların dikkate alınması gerektiği, kardiyak ilaçların ve KOAH tedavi ilaçlarının kardiyovasküler komplikasyonlar yönünden araştırılması ve klinik pratiğe aktarılması gerektiği, KOAH gibi havayolu hastalıklarında inhaler tedavinin en etkili uygulama olduğu, KOAH ile kardiyolojinin ilişkisinin her geçen gün arttığı, dava konusu maddenin 2. fıkrasında rapor düzenleme yetkisi olan hekimlerin sıralandığı, bu hekimlere kardiyoloji hekimlerinin dahil edilmemesinin kamu yararına aykırı olduğu, kardiyoloji uzman hekimlerince reçete yazılmasını sınırlayan düzenlemenin tıp bilimine ve hekimlerin aldığı uzmanlık eğitimine uygun olmadığı ileri sürülerek iptali istemiyle açılmıştır.
 

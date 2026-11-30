@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2013/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512409600)
+
 Davacı vekili, davalı borçlu Seta Mühendislik Teknik Hizmetler Isıtma Soğutma Sistemleri San. ve Tic. Ltd. Şti.'nin alacaklılarından mal kaçırmak amacıyla adına kayıtlı ... plakalı aracı 30.1.2009 tarihinde aralarında organik bağ bulunan Master Grup Mühendislik Hizmetleri İnşaat San. ve Tic.
 
 …
@@ -37,6 +39,8 @@ Davalı borçlu şirket vekili, ... Asliye Hukuk Mahkemesinin yetkili olduğunu,
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı Master Grup Mühendislik Hizmetleri İnşaat San. ve Tic. Ltd. Şti.vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine ,2 nolu bentte açıklanan nedenlerle temyiz edenin sıfatına bakılmaksızın hükmün 3.bendinin tamamen çıkarılarak yerine “Alınması gereken 1.485,00 TL ... ilam harcından peşin alınan 15,60 TL'nin mahsubu ile bakiye 1.469,40 TL harcın davalılardan müştereken ve müteselsilen tahsili ile hazineye geliri kaydına “ibaresinin yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA peşin alınan harcın istek halinde temyiz eden davalı Master Grup Mühendislik Hizmetleri İnşaat San. ve Tic. Ltd. Şti.ne geri verilmesine 12.2.2013 gününde oybirliğiyle ... verildi.
 
 ## Yargıtay 13. HD 2012/25057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634931400)
 
 Davacı, davalının kredi kartı borcunu ödemediği gibi aleyhinde başlakılan icra takibine de haksız itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına karar verilmesi talep etmiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 11. HD 2012/19685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066024300)
+
 Davacı vekili, davalıların, denetçi raporlarında ayrıntılı olarak açıklanan somut eylemleri ile şirketi zarara uğrattıklarının tespit edildiğini, Standart Çimento'nun ortaklarının 3/4’lük sermaye koyma borcunu yaklaşık olarak 69 gün geciktirerek ödediklerini, şirket malvarlığının kasten azaltılmasına yönelik işlemlerin yapıldığı tarihlerde şirket yönetim kurulu ile denetim kurulunun davalılardan oluştuğunu, davalıların kendi dönemlerinde yapmış oldukları tasarruflar ve hatalı işlemler ile ilgili olarak gerekli prosedürü işletmemeleri ve önlemleri almamaları nedeni ile kusurlu olduklarını ileri sürerek, şirketin uğradığı 1.701,37 TL zararın faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -69,6 +75,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı (temlik alan) TMSF ve
 
 ## Yargıtay 11. HD 2012/13347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062433900)
+
 Mahkemece dosya üzerinden yapılan incelemede, talep konusu bononun vade tarihinin, 31.12.2011 olup, talep tarihi itibariyle henüz vadenin gelmediği ve İİK'nun 257 ve devamı maddelerinde sayılan koşulların oluşmadığı gerekçesiyle talebin reddine karar verilmiştir.
 
 …
@@ -82,6 +90,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen/alacaklı vekili
 
 ## Yargıtay 19. HD 2012/6096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806057000)
+
 Taraflar arasındaki borçtan kurtulma davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı asil ... ve vek.Av.... ile davalı asil ... ve vek.Av....'nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan asillerin ve avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
 
 …
@@ -90,9 +100,13 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yap�
 
 ## Yargıtay 23. HD 2012/5366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551341500)
+
 20.12.2011 Tarihli geri çevirme gerekleri tam olarak yerine getirilmeden dosyanın temyiz incelemesi yapılmak üzere gönderildiği anlaşılmıştır. Geri çevirme kararının 1.maddesinde, borçtan kurtulma davasının ve davacı hakkındaki ... 1. İcra Müdürlüğü'nün 1999/1581 sayılı icra takibinin dayanağı olan ve heyetçe incelenmesine gerek duyulan, 20.09.1998 vade tarihli 4.500,00 USD ve 28.10.1998 vade tarihli 14.000 DM bedelli senetlerin ciroları da içerir arkalı önlü onaylı örneklerinin dosyaya eklenmesi ve akabinde temyiz incelemesi için gönderilmesi istenmişse de; dosyanın incelenmesinde, senet örneklerine rastlanmamıştır. Anılan eksikliğin tamamlanması için dosyanın yerel mahkemesine 2. kez geri çevrilmesi gerekmiştir. Bu kez çevirme kararının aynen yerine getirilmesinde daha dikkatli ve özenli davranılması, aksi halin davaların uzamasına ve ilgililer hakkında yasal işlem yapılmasına neden olacağının bilinmesi gerekmektedir.
 
 ## Yargıtay 3. HD 2012/2376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596858500)
 
 Davalı ... vekili; davalı ...’un eşi ...’e ait mandalina bahçesindeki ürünün satımı konusunda yapılan sözleşme ile müvekkilinin ürünün teminatı olarak çek vereceğinin ve ürünün tesliminden sonra yapılacak olan hesap sonucunda çekin değiştirileceğinin kararlaştırıldığını, müvekkilinin 23.932,60 TL tutarında ürün teslim alması üzerine çekin dava dışı ...’den iadesini istediğini, ancak çekin verilmediğini, bu nedenle müvekkilinin çekin ödenmemesi için bankaya talimat verdiğini, davacıların bu talimatı bilerek çeki kabul ettiklerini, müvekkilinin çek nedeniyle kendisine müracaat eden davacıları sözleşme konusunda bilgilendirdiğini, davacıların 24.000 TL lik ödeme yapılmasını kabul ederek bakiye kalan miktarı davalı ...’tan talep edeceklerini bildirdiğini, ihtilaflı olan çeki bilerek kabul etmiş olan davacıların bunun sonucuna katlanmaları gerektiğini savunarak; davanın reddini dilemiştir.Birleşen davada ise; taşınmaz satımı ile ilgili olarak davacı ... tarafından ödenmiş geçmiş yıllara ait vergi borcu ile ihtar gideri toplamı olan 730,89 TL alacağın satış tarihinden işleyecek en yüksek reeskont faizi ile tahsili istenilmiştir.Mahkemece; taşınmaz satımı için düzenlenen protokol ile
 tarafların birbirlerini ibra ettikleri, satım nedeniyle doğan vergi borcundan ise satıcı konumunda bulunan ...’in sorumlu olduğu gerekçesiyle asıl davanın reddine, birleşen davanın ise kısmen kabulüne karar verilmiş; hüküm davacılar vekili tarafından asıl davaya hasren temyiz edilmiştir.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı tarafın sair temyiz itirazları yerinde değildir.Uyuşmazlık, taşınmaz satımına dair sözleşme ile davalı alıcının, davacı satıcılar tarafından ibra edilip edilmediği noktasında toplanmaktadır.
@@ -106,6 +120,8 @@ Borçlar Kanunumuzda, kaynak İsviçre Borçlar Kanununun ibra ile ilgili 115. m
 bir hukuki ilişkiden doğan alacağı karşılığında verilmiş olan çek ile ifa etmeyi teklif etmiştir. Bu teklifin satıcılar tarafından kabul edilerek taşınmazdaki paylarını aynı gün alıcıya temlik etmiş olmaları, satış bedelinden vazgeçilmesi ve bu suretle alıcının satış bedelini ödemekten kurtulması anlamına gelmemektedir. Diğer taraftan, çekin namına yazıldığı kişinin sorumluluğuna ilişkin düzenleme ile bu çekin teminat amaçlı olarak verildiğinin satıcılardan gizlenilmesi nedeniyle satış bedelinin tamamının ödenmediği de göz önüne alındığında; alıcının bakiye kalan satış bedelini ifa ile yükümlü olduğu anlaşılmaktadır.Hal böyle olunca mahkemece; davacıların ifa edilmeyen satış bedelini bu satışın tarafı olan davalı ...’tan talep edebilecekleri gözetilerek bu davalı yönünden davanın kabulüne karar verilmesi gerekirken, yanılgılı değerlendirme ile istemin tüm davalılar yönünden reddi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK. nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 21. HD 2012/1846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771617100)
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -123,6 +139,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527343800)
+
 Davalı ... vekili cevap dilekçesinde, ... 1.
 
 …
@@ -135,9 +153,13 @@ SONUÇ: Yukarıda açıklanan bu nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 19. HD 2011/8028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811611800)
+
 "İçtihat Metni"Davacı ... vek.Av.... ile davalı T.Halk Bankası 100.Yıl Şb.vek.Av.... varasında görülen borçtan kurtulma(menfi tespit) davası hakkında Korkuteli Asliye Hukuk Mahkemesinden verilen 13.04.2010 gün ve 273/149 sayılı hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....'nın gelmi olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
 
 ## Yargıtay 17. HD 2011/919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790243400)
 
 Davacı 3.kişi vekili, ... 16. İcra Müdürlüğü’nün 2010/949 Esas sayılı dosyasından, müvekkili şirkete ait işyerinde davalı borçluların borcu nedeniyle 19.01.2010 tarihinde haczedilen menkullerin müvekkiline ait olduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasını, %40 tazminatın davalılardan tahsilini dava ve talep etmiştir.
 
@@ -152,6 +174,8 @@ ahkemece iddia, savunma, toplanan delillere göre;davacı ile davalı borçlu ş
 işyerini demirbaşlarıyla birlikte ... ...'in hisselerini alarak ortak olduğunu beyan ettiği ve 30.11.2009 tarihli fatura içeriğinden davalı borçlu şirketin haciz yapılan işyerini davacı şirkete demirbaşlarıyla birlikte devrettiğinin anlaşılmasına davacı 3.kişi şirket ile borçlular arasındaki organik bağ, haciz adresini bir süre birlikte kullanmaları, davacı 3.kişi tarafından işyeri devrinin İİK 44,İİK 280/son maddelerine uygun şekilde yapıldığının iddia ve ispatlanamamasına ve BK.179 madde gereğince davacı 3.kişinin işyerini devreden borçlunun borçlarından sorumlu bulunmasına, sunulan doğalgaz ve su faturalarının haciz tarihinden sonraki tarihleri içermesine, dosya içeriğine kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı 3.kişi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1 …
 
 ## Yargıtay 11. HD 2011/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008691600)
 
 Davacılar vekili, davalıların davacıların murisi ...'ya ait toplam 8 adet müzik yapıtını izin almadan müzik kasetlerine kayıt ederek ticari amaçla çoğalttıklarını ve yayımladıklarını, çoğaltmanın davalı Yavuz Burç Plakçılık ve Kasetçilik Ltd.
 
@@ -169,6 +193,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekiller
 
 ## Yargıtay 13. HD 2010/13830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774082000)
+
 Davacılar, davacı ...'ın sahibi olduğu, davacı ...'inde sürücüsü olduğu aracın karıştığı trafik kazası sonucunda, davalıların aracının hasar gördüğü ve murislerinin vefat ettiğini, davalılarca açılan tazminat davalarının sonuçlandığını, bunun üzerine davalılarla anlaşarak tazminat bedellerinin ödendiğini ve davalıların kendilerini ibra ettiklerini, buna rağmen davalıların haklarında icra takibine başladıklarını ileri sürerek borçlu bulunmadıklarının tespitini istemiştir.
 
 Davalılar,davanın reddini savunmuşlardır.
@@ -184,6 +210,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar yarar�
 
 ## Yargıtay 21. HD 2010/9873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826518500)
+
 Davacı 3.kişi haciz adresinin ve hacizli malların kendisine ait olduğunu ileri sürerek hacizli mallara ait olduğunu ileri sürdüğü çok sayıda iplik faturaları ile hacizli bilgisayara ilişkin 12.4.2007 tarihli fatura ibraz etmiştir.Davacı 3.kişi ltd. şirkete ait ticaret sicil kayıtlarından ortaklarının...ve ...olup her iki ortağında aslında takip borçlusu olduğu anlaşılmaktadır.21.2.2008 tarihinde gerçekleşen haciz sırasında davalı alacaklı vekili 3.kişinin istihkak iddiası üzerine takibe konu ticari ilişkinin odağının bu iş yeri olduğunu ileri sürmüştür.
 
 Bu durumda yapılacak iş ;takip konusu borcun doğumuna sebep olan temel borç ilişkisi üzerinde durularak, borcun şahıslara ilişkin şahsi borç mu yoksa ltd. şirketin faaliyetinden kaynaklanan borç ilişkisi mi olduğu saptanarak, borç dayanağının şirketin ticari faaliyetine ilişkin olduğunun saptanması halinde istihkak iddiasının şirket tüzel kişiliğinden faydalanarak borçtan kurtulmaya yönelik danışıklı işlem olduğu kabul edilerek davanın reddine ,aksinin yani temel borç ilişkisinin şirket ortaklarının şahsi borcu olduğunun tesbiti halinde ise İİK’nun 97/a maddesinde öngörülen mülkiyet karinesinin aksinin kanıtlanması bakımından davacı yanca sunulan faturaların hacizli mallara uygunluğu ve gerçekliğinin saptanması durumunda davacının bu menkuller yönünden karine aksini kanıtladığının kabulü gerekeceğinden,öncelikle sunulan faturaların hacizli mallara uygunluğu tesbit edilerek, sunulan faturaların hacizli mallara uygunluğunun tesbiti halinde ,konusunda uzman maliyeci bilirkişi aracılığıyla davacının ticari defterleri ve muhasebe kayıtları üzerinde inceleme yapılarak, faturaların ticari defterlerde, hacizli malların ise envanterinde kaydının bulunup bulunmadığı konusunda denetime
@@ -194,6 +222,8 @@ elverişli rapor alınarak sonucuna göre karar verilmesi gerekirken davanın ya
 SONUÇ:Yukarıda açıklanan nedenlerle Dairemizin 9.2.2010 gün ve 2008/18392 Esas, 2010/1014 Karar sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 17. HD 2010/9519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793452700)
 
 Davacılar vekili, davalıların sürücüsü, işleteni ve zorunlu mali sorumluluk sigortacısı olduğu aracın, tam kusurlu olarak müvekkillerinin desteği ...’ya çarparak ölümüne neden olduğunu, bu nedenle müvekkillerinin destekten yoksun kaldıklarını ve zarara uğradıklarını ileri sürerek, ıslahla birlikte toplam 39.209,57 TL maddi ve toplam 10.000,00 TL manevi tazminatın yasal faiziyle davalılardan tahsilini talep ve dava etmiştir.
 
@@ -213,6 +243,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle, davacılar vekilini
 
 ## Yargıtay 19. HD 2010/3466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813447800)
+
 Davacı vekili, 11.1.2008 tarihinde açtığı bu davada harca esas değer olarak 6.500.00.-YTL göstermiş ve ödeme emrinin iptali ile borçlu bulunmadığının tespitine ve tazminata hükmedilmesini istemiştir.
 
 …
@@ -224,6 +256,8 @@ Mahkemece, takip dayanağı sözleşmelerdeki kefil imzasının davacıya ait ol
 Somut olayda borçlu takip dayanağı kredi sözleşmesindeki kefil imzasına itiraz ederek takibi durdurmuştur. Alacaklının bu durumda başvurabileceği tek yol itirazın iptali davası açmaktadır. İmzaya itiraz halinde alacaklı icra mahkemesine başvurarak itirazın geçici kaldırılmasını talep edebilirse de takip dayanağı belge adi senet niteliğinde olmadığından alacaklının bu yola başvurması mümkün değildir. Alacaklının bu yola başvurabileceği kabul edilse bile borçlu itirazın geçici kaldırılması kararı üzerine borçtan kurtulma davası açabileceğinden bu aşamada menfi tespit davası açmakta hukuki yararı bulunduğu kabul edilemez.
 
 ## Yargıtay 19. HD 2010/1830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813586900)
 
 Davacı dilekçesinde davalı banka tarafından kendisi ve kefiller hakkında icra takibine girişildiğini, başka bir kredi borcu olduğu zannıyla takip borcunun tamamının ödendiğini, ancak takip konusu kredi sözleşmesinde taraf olmadıklarını ve borçlu olmadıkları bir meblağı ödediklerini ileri sürerek 3.125,-TL.nin ödeme tarihinden itibaren hesaplanacak en yüksek ticari faizle istirdadına karar verilmesini talep ve dava etmiştir.
 
@@ -237,6 +271,8 @@ SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 7. HD 2010/121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110225800)
+
 Alacak haksız fiilden kaynaklandığından davacı tarafın olay tarihinden itibaren temerrüt(gecikme) faizi isteme hakkının da bulunduğu, davalı tarafın sadece hasar bedeli olarak istenen bedeli ödemekle tüm borçtan kurtulmasının mümkün bulunmadığı, olay tarihi ile ödeme tarihi arasındaki dönem için hesaplanacak işlemiş temerrüt(gecikme) faizini de ödemek zorunda olduğu dikkate alındığında yapılan ödemenin kısmi ödeme olarak nitelendirilmesi gerektiği kuşkusuzdur.
 
 …
@@ -244,6 +280,8 @@ Alacak haksız fiilden kaynaklandığından davacı tarafın olay tarihinden iti
 Hal böyle olunca mahkemece az yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak 02.07.2008 tarihinde yapılan kısmi ödemenin öncelikle işlemiş temerrüt (gecikme) faizi borcuna mahsup edilerek davacı tarafın takip tarihi itibari ile istemekte haklı olduğu asıl alacak ve işlemiş faiz miktarının belirlenmesi ve sonucuna uygun bir karar verilmesi gerekirken, yapılan ödemenin niteliğinde yanılgıya düşülerek davanın reddi yönünde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/11117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887217000)
 
 Davacı vekili, müvekkilinin ... Makine AŞ.’nin yetkili bayisi olduğunu, traktör siparişi nedeniyle verilen 100.000 TL bedelli çekin malın süresinde teslim edilmemesi nedeniyle bedelsiz kaldığını, çekin diğer davalı ... Şirketine devredilerek ...
 
@@ -258,6 +296,8 @@ Takipten önce açılan menfi tespit davalarında genel yetki kuralları uygulan
 SONUÇ: Yukarıda açıklanan nedenle davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/8678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888162100)
 
 Davacı vekili, müvekkilinin davalıdan 3800 TL borç para alıp 2.500 Dolarlık senet verdiğini, senede bağlı borcu ödemesine rağmen davalının 15.01.2004 tarihinde ... 1.İcra Müdürlüğünün 2004/201 esas sayılı dosyadan takibe geçtiğini, takip konusu senetteki imzanın müvekkiline ait bulunmadığını, müvekkilinin davalıya senetli veya senetsiz borcu olmadığını ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -274,6 +314,8 @@ Bir davada hakim sadece tarafların ileri sürdükleri maddi vakıalar ve netice
 SONUÇ : Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/3768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855997800)
 
 Mahkemece, davanın reddine karar verilmiş ve verilen karar davacı vekilince temyiz edilmiştir.
 

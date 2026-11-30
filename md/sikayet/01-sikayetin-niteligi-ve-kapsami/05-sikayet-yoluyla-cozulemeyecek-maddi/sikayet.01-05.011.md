@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182361500)
+
 Davacı vekili dava dilekçesinde; takibe konu senedin müvekkillerinden ...'nin sahibi ve yetkilisi olduğu ... ...Şti'ye bir alt taşeron tarafından teminat olarak verildiğini, takip dosyasındaki keşidecinin de borca itirazının bu yönde olduğunu, teminat senedinin müvekkili şirketin o tarihte hukuk müşaviri olan avukata tahsil için teslim edildiğini, ancak ilgili avukatın senedi sahte imzalar ile ciro ederek müvekkilinin borçlandırdığını, bizzat kendi çalışanı ...'in alacaklı vekili sıfatı ile keşideci ve müvekkilleri aleyhine takip başlattığını, bu hususta davalı ve ilgili avukat hakkında soruşturma başlatıldığını, Müvekkillerinin davalıyla hiçbir alacak verecek ilişkisi olmadığını, bir an için böyle bir cironun gerçek olduğunun kabulü halinde dahi müvekkillerine protesto gönderilmediğinden cirantaya müracaat hakkının kaybedildiğini belirterek davanın kabulüne, İstanbul Anadolu 12.İM nezdindeki ...
 
 …
@@ -39,6 +41,8 @@ Davacının ikrar mahiyetinde bir beyanı olmadığı, iş bu davada da senedin 
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Samsun BAM 2. HD 2025/1305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181621100)
 
 Samsun Asliye Ticaret Mahkemesince,davacının talebi maddi hukuka ilişkin bir edim davası niteliğinde olmayıp, doğrudan takip hukukuna ilişkin bir şikâyet olduğu ve mahkemece itirazların esasına girilerek bir karar verilmesi gerektiği, gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
@@ -80,6 +84,8 @@ Bu hüküm de nazara alındığında “icra mahkemesinin hangi uyuşmazlıklara
 
 ## İstanbul BAM 43. HD 2025/709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146098600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya kapsamında yapılan değerlendirmede davaya konu İstanbul ... İcra Dairesi'nin ...
 
 …
@@ -95,6 +101,8 @@ H.D.'nin 2015/18122 Esas, 2016/1805 Karar sayılı 15/02/2016 tarihli ilamı) Da
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126883000)
 
 Davacı vekili dava dilekçesinde özetle; alacaklı tarafın 09/04/2014 tarihli faturaya istinaden iddia ettiği kanuni rehin hakkı alacağın doğduğu tarihten itibaren 1 yıllık hak düşürücü süre geçmiş olduğunu ve rehin hakkı ortadan kalkmış olduğundan bu faturaya dayanarak rehin takibi yapılmasının mümkün olmadığını, İskenderun İcra Dairesi’nin sehven icra takibini kabul etmiş olması alacaklı tarafa yasanın vermediği bir hakkı vermeyeceğini, iş bu nedenle ... A.Ş’nin sıra cetvelinde yer almasının hukuken mümkün olmadığını, ... A.
 
@@ -124,6 +132,8 @@ Ayrıca; icra hakiminin inceleme ve araştırma yetkilerinin dar, taraflarca ile
 
 ## Adana BAM 14. HD 2025/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117309600)
+
 Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra Müdürlüğünün ... E sayılı dosyası ile icra takibi başlatıldığını, borçluya ödeme emrinin 18/03/2022 tarihinde tebliğ edildiğini, borçlu icra müdürlüğüne verdiği dilekçe ile borca itirazda bulunduğu, borçlunun itirazının yersiz olduğunu, kötü niyetli olarak ödemek istemediğini, davacı ile borçlu arasındaki ticari ilişkiden dolayı borçlunun davacıdan hayvanların yem ihtiyacını karşılamak için süt ve besi yemi aldığını, borçluyu defalarca aradığını, ancak ödeme yapılmadığını, borçlunun itirazının haksız olduğunu, davanın kabulüne, ...
 
 …
@@ -132,6 +142,8 @@ Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra M
 
 ## Samsun BAM 2. HD 2025/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174779200)
+
 Davacı vekili dava dilekçesi ile özetle; Samsun İcra Müdürlüğünün .... sayılı dosyası üzerinden müvekkili davacılar aleyhinde kambiyo takibi başlatıldığını, fakat takibe dayanak senetteki imzaların davacılara ait olmadığını beyanla, imzaya itirazın İİK'nın 170. maddesi uyarınca kabul edilip icra takibinin durdurulmasını ve davalının %20 kötüniyet tazminatı ile %10 para cezasına mahkum edilmesini talep etmiştir.
 
 …
@@ -139,6 +151,8 @@ Davacı vekili dava dilekçesi ile özetle; Samsun İcra Müdürlüğünün ....
 Samsun Asliye Ticaret Mahkemesi " Somut olayda; takip borçluları, henüz asıl takibe geçilmemiş bir aşamada ve ihtiyati haciz kararının infazı için başlatılan takip kapsamında olmak üzere, takibe konu senetteki imzayı inkar etmiş ve takibin İİK'nın 170. maddesi (3.fıkra) kapsamında durdurulmasını, alacaklının hem kötü niyet tazminatına hem de para cezasına mahkum edilmesini istemiş olup (m. 170/son), itirazını ve tazminat taleplerini kambiyo senetlerine mahsus haciz yoluyla takibe ilişkin 167 vd. maddelerindeki "imzaya itiraz" başlıklı 170. maddesine istinat etttiği, yani davacıların, ne ihtiyati haciz kararına itirazları olduğu ne de haczin teminata kaydırılması yönünde talepleri bulunmadığı, buna göre, davanın konusunun münhasıran icra mahkemesinin görev alanında kalmakta olduğu ve henüz asıl takibi geçilmemiş olması dahi davayı icra mahkemesinin görev alanından çıkarmadığı" gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## Sakarya BAM 7. HD 2024/1923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103830500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından açılmış olan hukuki dayanaktan yoksun, haksız ve kötü niyetli davayı ve davacı taleplerini kabul etmediklerini, iş bu davanın belirsiz alacak davası olarak açılması mümkün olmadığını, davacı tarafından icra takip dosyasına ödemiş olduğu miktar net olarak belirli olduğunu, taraflarınca İstanbul 4.Asliye Ticaret Mahkemesi'nin 11/04/2003 tarih, 1996/82 Esas - 2003/322 Karar sayılı kararına dayanılarak Gebze 1. İcra Dairesi'nin 2003/1282 Esas sayılı dosyası ile ilamlı alacak takibi yapıldığını, davacı tarafından icra dairesine başvurularak dosya hesabı çıkartıldığını ve dosya borcu TL olarak ödendiğini, Gebze 1.
 
@@ -156,6 +170,8 @@ Yabancı para alacaklarına ilişkin takipte ilam hükmü ve TBK hükümleri ger
 
 ## İzmir BAM 11. HD 2024/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012115400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, icra ceza mahkemesinde yapılan yargılamada davaya konu edilen kambiyo senetlerinin üzerindeki imzaların ...' ın eli ürünü olmadığının tespit edildiği, mahkemece alınan Adli Tıp Kurumu raporunda imzanın davacıya ait olup olmadığının tespit edilemediği, çıplak gözle yapılan incelemelerde de davacının imza örnekleri ile yapılan kıyasta kambiyo senedi üzerindeki imzaların davacıya ait imza örneklerinden farklı olduğu, her ne kadar alınan son raporda olumlu ya da olumsuz bir tespit yapılmamışsa da, icra ceza mahkemesinde alınan raporun, 6100 Sayılı Yasanın 211/1-a maddesince yapılan inceleme neticesinde kambiyo senedindeki imzanın davacıya ait olmadığına kanaat getirildiğinden davanın kabulü ile , ...
 
 …
@@ -169,9 +185,13 @@ Ancak cumhuriyet savcılığı veya ceza mahkemesince tedbir kararı verilirse i
 
 ## Ankara BAM 13. HD 2024/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027976300)
+
 Dosya kapsamından; genel mahkemece verilen ihtiyati haciz hakkında bir icra takibin bulunmadığı, ihtiyati haczin ihtiyati tedbir niteliğinde olduğu, ihtiyati haczin infazına ilişkin şikayetlerin de kararı veren Ankara 13.Ticaret Mahkemesi tarafından incelenmesi gerektiği anlaşılmaktadır. Bu nedenle, uyuşmazlığın Ankara 13.Ticaret Mahkemesi tarafından görülüp çözümlenmesi gerekmektedir.
 
 ## Ankara BAM 23. HD 2024/587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038832400)
 
 Davacılar vekilleri dava dışı ... Otom. Nak.
 
@@ -210,6 +230,8 @@ karşılığında kabulüne dair aşağıdaki şekilde karar vermek gerekmiştir
 Davacı vekilinin istinaf başvurusunun KABULÜNE, ...'nin ... D.İş sayılı dosyasında verilen ... tarihli ek kararın 6100 sayılı HMK'nın 353/1-b.2. maddesi gereğince düzeltilerek yeniden karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 4. HD 2023/2550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932281500)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, yedieminin hukuki sorumluluğuna dayalı olarak maddi tazminat istemine ilişkindir. 6100 sayılı HMK'nın 114/1 ve 115. maddeleri gereğince görev sorunu, öncelikle irdelenmelidir. 2004 sayılı İİK'nın 358. maddesinde; "Üçüncü şahıs, icraca haczolunup kendisine bırakılan malları icra dairesinden istendiği anda evvelki vaziyetinde iade ile mükelleftir. Bu surette eline bırakılan malların kendisine atfolunamayacak bir sebepten dolayı telef ve ziyaını ispat edemeyen üçüncü şahıs hakkında ceza takibinden başka evvelce tespit edilmiş olan kıymetler, hükme hacet kalmaksızın icra dairesince re'sen tazmin ettirilir. Bu kıymetleri tazmin ile mükellef olanlar, icra dairesinin bu baptaki talep ve kararlarına karşı icra mahkemesine, 16'ıncı maddede tayin edilen müddet içinde şikayette bulunabilirler." hükmü düzenlenmiştir.
 Maddenin açık hükmü karşısında, icra dairesi işlem yapmakla yetkili olup; buna karşı da icra mahkemesi nezdinde şikayet yolu açıktır. Adli Yargıda Asliye Ticaret Mahkemesinde böyle bir davanın açılmasının yasal dayanağı bulunmadığından davanın davalılar ... ve ...AŞ. yönünden hukuki yarar yokluğu sebebiyle usulden reddi yerine uyuşmazlığın esası yönünde karar verilmesi yerinde olmamıştır (Benzer mahiyette Yargıtay 4.HD'nin 2015/11259 E.-2015/14182 K., ,2015/13963 E.- 2015/14187 K. Sayılı ilamları ve dairemizin 2019/1532 E-2021/1840 K. Sayılı ilamı).Davalı yediemin ... ve yedi emin depo işleteni ...AŞ. hakkında İİK m 358 hükmügereğince hükme hacet olmadan işlem yapılabileceği, davacının bu davalılara karşı eldeki davayı açmada hukuki yararının bulunmadığı gözetilerek davanın bu davalılar yönünden de usulden reddine karar verilmesi gerekirken esasa ilişkin karar verilmesi kanuna aykırı olup davalılar vekilinin istinaf talebinin kabulü gerekmiştir. Yukarıda açıklanan hususlar gereğince davacı vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine, davalılar ... AŞ.

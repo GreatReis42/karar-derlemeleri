@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869823100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...Mahkemece anılan gerekçeyle varılan kabul doğrultusunda, denetime ve hükme esas almaya uygun, kanunun ve yerleşik Yargıtay uygulamalarına göre hesaplama yapılarak düzenlenen bilirkişi raporu doğrultusunda ve davacı tarafça mahkemece verilen yasal süre içerisinde davacının yaralanması nedeniyle yaptığını beyan ettiği tedavi masrafları ile bu masrafların tarafınca ödendiğine dair dosyaya kanaat uyandırır somut bir delil sunulmadığından, maddi tazminat talebi bakımından davanın kısmen kabulü doğrultusunda aşağıdaki hali ile hüküm kurulmuştur.Davacının manevi tazminat talebi konusunda ise ; davacının yolcu olarak bulunduğu davalı tarafça işletilen vapur boğaz turu esnasında vapur çay ocağı önünde meydana gelen düşerek yaralanması ile kaza nedeninin vapur çay ocağı zemininin ıslak ve kaygan olması da dikkate alındığında gerek olay anında gerek tedavi sürecinde davacının acı ve ızdırap çektiği gözönüne alınarak TBK 'nun 56.maddesine göre davacı yararına manevi tazminata karar verilmesi gerektiği değerlendirildiğinden, davacının yaralanma durumu ile sosyal ve ekonomik durumu da gözönüne alınarak takdiren 5.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddi yönünde aşağıdaki şekilde hüküm kurmak gerekmiştir." gerekçesiyle, maddi tazminat talebine yönelik davanın kısmen kabulü ile 29.355,15 TL'nin kaza tarihi olan 03/08/2010 tarihinden itibaren işleyecek yasal temerrüt faizi ile birlikte davalıdan tahsil edilerek davacıya verilmesine, manevi tazminat talebine yönelik davanın kısmen kabulü ile 5.000,00 TL manevi tazminatın kaza tarihi olan 03/08/2010 tarihinden itibaren işleyecek yasal temerrüt faizi ile birlikte davalıdan tahsil edilerek davacıya verilmesine, karar verilmiştir.
@@ -39,6 +41,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvuru
 
 ## İstanbul BAM 45. HD 2022/1173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831606300)
+
 Sigorta poliçesi özel şartlarında yer alan ömür boyu yenileme garantisi için 3 dönem üst üste %100 prim oranının aşılmaması şartının geçerli olduğu, davacılardan Nesrin yönünden bu şartın yerine getirilmediği bu nedenle diğer davacıların ömür boyu yenileme hakkı kazandığı, kolestrol yüksekliği, vertigo ve diyabet hastalığı nedeniyle bu hastalıkların poliçede kapsam dışı bırakılmasının veya süprim uygulamasının yerinde olmadığı, meme hastalığı ve hemoroit hastalığı yönünden ise davacı ...'in beyan hükümlerini ihlal ettiği, diğer davacıların ise beyan yükümlülüğünü ihlal etmediği davacılara poliçenin 3. döneminden 4. dönemine geçilirken fazladan bir süprim uygulaması yapılmadığı ve iadesi talep edilebilecek bir primin söz konusu olmadığı, manevi tazminat talebinin ise mahkemenin takdirinde olduğu görüş ve tespitinde bulunulmuştur. Davacılar vekilince 13.02.2017 tarihli celsede dava dilekçesinde sağlık sigortasının tüm davacılar yönünden ömür boyu yenileme hakkının iadesinin istenildiği ve bu talebin devam ettiği, ancak 2012/2013 döneminden sonra müvekkillerinin aile sağlık sigortası paketini devam ettirmediği beyan edilmiştir.
 Mahkemece yapılan yargılama sonucunda Asıl dava dosyasının ve birleşen dava dosyasının reddine dair karar verilmiş davacılar vekilince istinaf yasa yoluna başvurulmuştur 6102 sayılı TTK’nin “Sigorta Ettirenin Beyan Yükümlülüğü” başlıklı 1435. maddesi hükmüne göre, sigorta ettiren sözleşmenin yapılması sırasında bildiği veya bilmesi gereken tüm önemli hususları sigortacıya bildirmekle yükümlüdür. Sigortacıya bildirilmeyen, eksik veya yanlış bildirilen hususlar, sözleşmenin yapılmamasını veya değişik şartlarda yapılmasını gerektirecek nitelikte ise, önemli kabul edilir.
 
@@ -55,6 +59,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılarının isti
 
 ## İzmir BAM 11. HD 2021/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682437100)
+
 Manevi tazimata yönelik davalılar vekillerinin istinaf itirazlarının incelenmesinde; TBK'nın 56/2. maddesinde "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir." hükmüne yer verilmiştir. TB'K yürürlüğe girmeden önce yansıma yoluyla manevi tazminatın oluşması için kabul edilen maluliyet oranlarına ilişkin Yargıtay içtihatları değişmiştir.( Yargıtay 17. Hukuk Dairesi 03.04.2019 tarih 2016/10068E, 2019/4045 K sayılı kararında % 7 oranında , 28.02.2018 tarih 2015/8109E, 2018/1446K sayılı kararında % 5.2 oranında ve 22.01.2019 tarih 2016/4918E, 2019/489K sayılı kararında da % 3.3 oranı kabul edilmiştir. ) . Eldeki davada da kaza tarihinde 5 yaşında olan davacı .... ,maluliyete raporuna göre % 14,3 oranında maluliyete uğrayacak şekilde yaralanmış olup davacı anne .... ile davacı baba ....' in manevi zarara uğradığı açıktır.
 Tarafların ekonomik ve sosyal durumları ,kusur oranları, yaralan davacın yaralanmasının derecesi ve tedavi sürecinin yaşatacağı sıkıntı ve acılara göre, davacı .... ile diğer davacılar yönünden hükmedilen manevi tazminat miktarları da dosya kapsamına ve olayın oluş şekline uygun görülmüştür. Davalılar vekillerini, manevi tazminata ilişkin istinaf itirazları yerinde görülmemiştir.
 
@@ -63,6 +69,8 @@ Tarafların ekonomik ve sosyal durumları ,kusur oranları, yaralan davacın yar
 Davalı .... vekili ve davalı ... vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663446700)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -75,6 +83,8 @@ O halde, Mahkemece, tedavi giderlerine ilişkin faturaların hizmet ile uyumlu v
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... ile davalı ... A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2021/641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665104600)
 
 HD'nin yerleşmiş içtihatlarına göre SGK tarafından açılan rücu davalarında maluliyet oranlarının %60'ın altında olan kazalar için pasif devre zararlarının hesaplanmaması gerektiğinin belirtildiği ancak somut olayda SGK tarafından açılan bir rücu davasının söz konusu olmadığı, kazaya uğrayan tarafından açılan bir maddi tazminat davasının istinafa konu edildiği, İstanbul Deniz Ticaret Odasından gelen müzekkere doğrultusunda, davacının tanker tipi gemide çalışmadığı ve kuru yük gemisinde çalışmakta ise dava konusu iş kazasına maruz kaldığından yıllık çalışma süresi on ay olarak kabul edilerek buna göre değerlendirme yapılacağı, önceki kök raporda 2012-2013-2014-2015-2016 ve 2017 yıllarını Ocak ve Temmuz ayları itibariyle uygulanan döviz kurları hesaplanarak aylık net ücret ve kazançlarının belirlendiği, bu raporda 01.01.2018 tarihi itibariyle uygulanan döviz kuru da dikkate alınarak davacının ücret ve kazançlarını belirleneceği, Yargıtay 17. HD'nin ve 4.HD'nin emsal kararlarında muhtemel yaşam sürelerinin PMF tablosuna göre değerlendirilmesi gerektiği belirtilmekle, davacı ...
 16.10.2012 kaza tarihi itibariyle 23 yaşında olup PMF 1391 işaretli yaşam tablosuna göre muhtemel bakiye ömrü 43 yıl, muhtemelen 66 yaşına kadar yaşayacağı belirtilmekle, aktif hayat süresinin 37 yıl olduğu, Yargıtayın son içtihatlarına göre altmış yaşından sona geçecek dönemin pasif devresini altı yıl olduğu ve bu döneminde maddi zarar olarak hesaplandığı gözetilerek davacının 25.09.2012 tarihli hizmet akdi sözleşmesinde net aylık ücretinin 2.450 USD olduğu, şu halde on ay çalışma esasına göre davacının altı yıllık işlemiş kazanç tutarını 399.439,73 TL olacağı, maddi tazminatın değerlendirilmesinde ise bir yıllık net kazancının 92.247,40 TL olduğu gözetilerek sonuç olarak davacı ... 43 yıllık maddi zararının 70.635,07 olduğu, gemi kaptanı ...'un %75 kusuruna tekabül eden zararın 52.976,30 TL şeklinde hesaplandığı anlaşılmıştır. Davacı vekili 11.04.2018 tarihli ıslah dilekçesi ile 52.976,30 TL maddi tazminat ile 3000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.

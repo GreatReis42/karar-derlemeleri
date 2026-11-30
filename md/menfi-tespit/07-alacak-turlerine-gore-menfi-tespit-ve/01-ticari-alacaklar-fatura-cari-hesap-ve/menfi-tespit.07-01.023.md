@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/1520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619948500)
+
 Maddesi ile belirlendiğini, davalı şirketinde aralarında imzalanan protokol gereğince satış bedelinden düşmesi gereken PSH bedellerini 2016 yılı faturalarından düşmeyerek fazla miktarda fatura düzenlediğini, davalıya belirlenen enerji fiyatlarından örtülü yer alan PSH bedellerinin indirilmesi gerektiğinin ihtar edildiğini, bu konuda EPDK'dan görüş alınarak bu görüşün de davalıya bildirildiğini ancak davalının buna yanaşmadığını ve fazla bedel üzerinden fatura düzenlemeye devam ettiğini, davalı tarafından düzenlenen faturaların itirazi kayıtla kabul edildiğini, söz konusu fazla tahakkuk ettirilen elektrik enerji bedellerinden dolayı borçlu olunmadığının tespiti ile söz konusu bedellerin davalıya verilen teminat mektuplarından tahsili halinde ödeme tarihinden itinaren işleyecek faizi ile tahsilini talep ve dava etmiş, mahkemece davanın kısmen kabulüne karar verilmiş, karara karşı davalı vekili istinaf başvurusunda bulunmuştur.Taraflar arasındaki uyuşmazlık, taraflar arasında imzalanan protokolle belirlenen satıma konu elektrik enerjisi birim fiyatının belirlenmesinden kaynaklanmaktadır.
 Bilirkişi raporunda da belirtildiği üzere taraflar arasında imzalanan sözleşme eki protokolde elektrik enerji fiyatı "referans elektrik fiyatı, güncel TEDAŞ Ulusal Elektrik tarifesi 4 nolu bağlantı grubuna tekabül eden 'diğer tüm dağıtım sistemi kullanıcıları' tarifesi altında yer alan ticarethane tek terimli tek zamanlı ve orta gerilim sanayi tek terimli tek zamanlı tarife birim fiyatlarının içerisinden iletim, dağıtım, sayaç okumaya ilişkin parakende satış hizmeti, sayaç okuma dışındaki parakende satış hizmet bedeli, kayıp enerjiye ilişkin bedeller hariç olmak üzere net enerji bedellerinin aritmetik ortalaması alınarak oluşturulan birim fiyatı" olarak belirlenmiştir.2015 yılı ve öncesinde elektrik enerji fiyatlarının belirlenmesinde parakende satış hizmetleri (PSH) bedelleri ayrı bir kalem halinde fiyatlara yansıtılmakta iken 2016 yılından itibaren PSH bedelleri ismen kaldırılmış olup, EPDK'nın 30/12/2015 tarihli resmi gazetede yayınlanan tebliğin geçici 3.
 
@@ -34,6 +36,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 13. HD 2020/1376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615250100)
+
 Dava, uluslararası deniz taşımadan kaynaklı navlun alacağının tahsili için yapılan takipten dolayı borçlu olunmadığının tespitine ilişkindir.
 
 …
@@ -45,6 +49,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KA
 
 ## İstanbul BAM 15. HD 2020/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616644300)
+
 Avcılar şubesine ait ... nolu 30/04/2017 keşide tarihli çekten dolayı davalıya bu çekin 11.629,68 TL'sinden dolayı borçlu olmadığının tespiti ile davacının bu kısım yönünden istirdat talebinin kabulüne, 11.629,68 TL'nin ödeme tarihi olan 30/04/2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin menfi tespit ve isirdat talebinin reddine karar verilmiştir.Davacı vekili istinaf dilekçesiyle, isticvap davetiyesinin usulsüz tebliğ edildiğini, HMK nın 107/1. maddesi gerğince tüzel kişiler adına yetkili temsilcinin isticvab olunacağının kabul edilmesi karşısında yetkili temsilci yerine şirkete çıkarılan isticvap davetiyesinin usulsüz olduğunu, bilirkişinin tespit etmiş olduğu, ... nolu faturaya müvekkili tarafından 8 gün içinde itiraz ettiğine dair bir belgenin dosyada bulunmadığının ifade edildiğini, ancak bu faturanın müvekkili defterinde yer almadığının da tespit edildiğini, dosyadaki deliller ile müvekkiline teslim edilen kimi malların dava tarihinden sonra teslim edildiğinin sabit olduğunu, mahkemece gerekçeye esas alınan faturanın irsaliyeli fatura olduğu tespit edildikten sonra irsaliyeli faturada faturaya
 konu malların aynı anda teslim edilmesi gerekirken bizzat davalı tarafça da malların 04-05.05.2017 tarihinde teslim edildiğinin kabul edildiğini,davalı tarafça müvekkiline gönderilen cevabi ihtarnamede dahi bu faturaya dayanılmayarak özel siparişe dayalı mallar ile hak ediş bedeli denilerek 180.000,00 TL sinin ödenmesinin talep edildiğini, mahkemece isticvaba gidilmesinin hatalı olduğunu, mahkemece hükme esas alınan faturada her hangi bir imza yer almadığını, 04-05.05.2017 tarihli , teslim eden- teslim alan kaşesi ve imzası bulunan mal kalemlerine ilişkin ürün teslim belgesi yer aldığını belirterek, usul ve yasaya aykırı yerel mahkeme kararının kaldırılması için isitinaf kanun yoluna başvurmuştur.Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı yüklenici, davalı ise taşerondur.Taraflar arasında bila tarihli ...
 
@@ -53,6 +59,8 @@ konu malların aynı anda teslim edilmesi gerekirken bizzat davalı tarafça da 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE,2-Bakırköy 4. Asliye Ticaret Mahkemesi'nin 26/02/2018 tarih, 2017/386 Esas, 2018/210 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607303900)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece; tarafların incelenen ticari kayıtlarına göre takip tarihi itibariyle davacının kayıtları esas alınırsa 137.551,68 TL alacaklı olduğu, davalının kayıtlarında bulunan reklamasyon faturası esas alınırsa davacıya borcun olmadığı, davalı tarafından cari hesap ilişkisi içerisinde davacıya verilen 9 adet bononun her iki tarafça da kayıtlardan çıkarıldığı, yine davalının davacıya karşı borçlu olmadığının tespitine karar verilen çeklerin de hesaplama dışında tutuldukları, kayıtlar arasındaki çelişkiyi yarattığı tespit edilen davacı tarafından düzenlenen ancak davalının defterlerine kaydetmediği vade farkı faturasının sözleşmenin 5. maddesi uyarınca düzenlendiği ve bilirkişi raporunda içeriğinin doğrulandığı, bu nedenle davalı borcu olarak dikkate alınması gerektiği, bir diğer çelişki nedeni olan davalı tarafça davalı adına düzenlenen 29.9.2010 tarihli, 122.994-TL bedelli reklamasyon faturasının davacı tarafından kabul edilmeyerek iade edildiği, faturanın içeriğinin, neden düzenlendiğinin davalı tarafça ispat edilemediği, bu nedenle hesaplamada dikkate alınamayacağı, bu faturanın hesaplamaya alınmaması halinde davalının kayıtlarına göre ve vade farkı faturasının da eklenmesi ile
@@ -72,6 +80,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2020/1092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596724900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 12/11/2019 tarih ve 2019/362 D.İş Esas-2019/366 D.İş Karar sayılı ek kararında; "Dosyada yapılan inceleme de, istem sahibinin avukatının 21/02/2019 tarihli ihtiyati haciz istemini içeren dilekçesine istinaden mahkememizce ihtiyati haciz isteminin kabulüne ilişkin 26/02/2019 tarihli karar verildiği, aleyhine ihtiyati haciz kararı verilenin avukatının itiraz ettiği, itirazın İcra İflas Yasasının 265/1.maddesi kapsamında bir haftalık süre içerisinde yapıldığı anlaşılmıştır. Bilindiği üzere ihtiyati hacze itiraz ve sebepleri İcra iflas Yasasının 265/1.maddesinde açıklanmıştır.
 
 …
@@ -87,6 +97,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Muterizin istinaf başvurusunun KABUL
 
 ## İstanbul BAM 13. HD 2020/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591086400)
+
 İcra Müd.. ... e sayılı dosyada icra takibi olması nedeni ile %20 kötüniyet tazminatına hükmedildiğini,Aynı şartları haiz davaların birleştiği kök ... E sayılı dosyada, İst.Anadolu ... İcra Müd. ... E sayılı dosya ile kötü niyetli icra takibi yapan davalı aleyhine %20 kötü niyet taminatına hükmedilmemesinin, kaldırılması gerektiğini, İleri sürerek istinaf başvurusunda bulunmuştur.
 Davalı vekili istinaf dilekçesi ile, Yerel mahkemenin, yargılama esnasında dosyanın teknik ve hukuki olarak değerlendirilmesi için dosyayı bilirkişi heyetine tevdi ettiğini, Bilirkişilerce dosyanın incelenmesi üzerine tanzim edilen 27.01.2017 tarihli raporda dava konusu sözleşmenin kesin hükümsüz olduğu kanaatini bildirdiğini, davacı tarafından anılan rapora itirazda bulunulduğunu, bunun üzerine ek rapor alındığını, ek raporda da, kök rapordan ayrılmayı gerektirir bir hususun bulunmadığının bildirildiğini, Davacının kök rapora itirazında, sözleşmede yer alan çeklerden birisinin konu edildiği, İstanbul Anadolu 4.Asliye Ticaret Mahkemesi'nin 2015/700 D.İş sayılı ihtiyati haciz dosyasında verilen karara atıfta bulunmuş ise de, anılan dosyada borca konu çekin ihtiyati hacze konu edilip edilemeyeceği hususunun incelendiğini, sözleşmenin hukuki niteliğinin tartışılmadığını ve bu hususta bilirkişi incelemesi yapılmadığını, tarafların söz konusu borcu kendi aralarında yaptıkları bir protokol çerçevesinde ödemek üzere yeniden anlaştıklarını, mezkur sözleşmenin geçersiz olmadığı sürece tarafların uymak zorunda olduklarını bu nedenle o aşamada ihtiyati haciz kararı alınmasının hukuka aykırı
 olduğuna kanaat getirildiğini, Bahsi geçen sözleşmede yer alan ve bir başka çekin konu edildiği İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 2015/98 D.İş. (2015/4582 D.İş.) Sayılı dosyasında, davacının ihtiyati haczin kaldırılması talebi kabul edilmiş ise de, Yargıtay 19.Hukuk Dairesi'nin 2015/13241 Esas 26.05.2016 tarih ve 2016/9425 Karar numaralı ilamı ile hükmün bozulmasına karar verdiğini, bunun üzerine ilgili mahkemece 26.01.2017 tarihli celsede Yargıtay bozma ilamına uyulmasına karar verildiğini, Yerel mahkeme huzurunda görülen asıl dava ile birleşen İstanbul Anadolu 5.
@@ -99,6 +111,8 @@ Asliye Ticaret Mahkemesi'nin 2015/363 Esas sayılı dosyasından alınan 10.02.2
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2020/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578268700)
 
 Öncelikle belirtmek gerekir ki taraflar arasında açık hesap ilişkisi mevcut olup karşılıklı faturaların kesildiği, ödemelerin yapıldığı anlaşılmakta olup sadece davacının davalıya yaptığı ödemelerden hareketle sonuca gidilmesi mümkün olmayıp, ilişkinin alacak ve borç toplamı ile birlikte bir bütün olarak değerlendirilmesi gerekir. Davacının ticari defterleri, kapanış tasdiki içermediğinden, sahibi lehine delil değeri yoktur. O nedenle, sadece davacı defterlerine dayanarak alacak hesabının yapılması mümkün değildir. Davalı taraf ise ticari defterlerini ibrazdan kaçınmıştır. Ancak, davalı tarafın ticari defterleri, Gebze 2. Asliye Hukuk Mahkemesinin 2011/293 E sayılı dosyasında incelenmiş ve dosyamızda örneği bulunan 25.09.2012 tarihli bilirkişi raporuna göre, tarafların cari hesabının, davalı defterlerine göre, yukarıda anılan ve menfi tespit davasına konu edilen 11.03.2011 tarihli iki adet fatura dahil, davalının davacıdan 177.095,10 TL alacak bakiyesi verdiği anlaşılmaktadır. Yani, davalının menfi tespit davasında incelenen defterlerine göre, 07.03.2011 tarihi itibariyle davacının davalıdan 79.250,10 TL alacaklı olduğu sabittir.
 Davalı, bundan sonra 11.03.2011 tarihinde düzenlediği 235.105,20 TL tutarlı ve aynı tarihli 21.240,00 TL tutarlı (toplam 256.345,20 TL tutarlı) faturaları davacının cari hesabına borç yazarak kendisini 177.095,10 TL alacaklı hale getirdiği anlaşılmaktadır. Kesinleşen menfi tespit kararıyla davalının toplam 256.345,20 TL'lik iki adet faturadan kaynaklı bir alacağının bulunmadığı sabit olmakla, davalının kendi defterlerine göre davacıya bakiye 79.250,10 TL borcu bulunduğu hususu, davalının kendi defterleriyle sabittir. Davacının kendi defterleri sahibi lehine delil değeri taşımamakla birlikte, davalının kendi defterlerindeki aleyhe kayıtlara göre, davacının davalıdan 79.250,10 TL alacaklı olduğu kanıtlanmış durumdadır.
@@ -123,6 +137,8 @@ Davalı lehtar ... Ltd. Şti tarafından aynı çeklere dayalı olarak diğer da
 
 ## İstanbul BAM 19. HD 2019/2360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540533200)
+
 Hukuk Dairesi tarafından 2017/3452 Esas, 2019/1165 Karar, 25/02/2019 tarihli bozma ilamı ile araştırmaya yönelik bozulduğunu, bu dosyanın Kocaeli 2.Asliye Ticaret mahkemesinin 2019/295 esasını aldığını ve halen derdest olduğunu , bu davanın konusunun ise aynı borç ilişkisi sonucunda verilen 50.000 DM bedelli senet için davalı tarafından bu kez Kocaeli .... İcra Müdürlüğünün ... Esas sayılı dosyasıyla yapılan takibe karşı menfi tespit davası olduğunu , davaların birlikte görülmesi gerektiğini ileri sürerek istinaf talebinde bulunmuştur. Davaların birleştirilmesi ve ayrılmasına ilişkin hükümler, Hukuk Usulü Muhakemeleri Kanunu'nun 45. ve devamı (HMK 166. ve devamı) maddelerinde düzenlenmiş olup, amacı usul ekonomisine hizmet etmek ve aynı konuda çelişkili kararlar verilmesini önlemektir. Anılan Yasanın 45/1. (HMK 166/1) maddesine göre; "Aynı mahkemede görülmekte olan davalar arasında bağlantı bulunması halinde, davanın her safhasında, istek üzerine veya kendiliğinden mahkemece birleştirilebilir." Birleştirmenin koşulu olan “bağlantı” da, aynı yasanın 45/3.
 (HMK 166/4) maddesinde, "Davaların aynı sebepten doğması veya biri hakkında verilecek hükmün diğerini etkileyecek nitelik bulunması" olarak tanımlanmıştır. Somut olayda, Kocaeli 2. Asliye Ticaret Mahkemesi’nde açılan 2011/191( 2019/295) Esas sayılı dava dosyasında, davacı davalıdan aldığı borç karşılığında davalıya verdiği biri 35.000 DM lık senetten dolayı borcunu ödediğini ileri sürerek menfi tespit davası açmış olup ,eldeki davanın konusu da aynı borç ilişkisi nedeniyle davalıya verilen 50.000 DM lık senet yönünden borçlu olmadığının tespiti istemidir. Her iki dosyanın da taraflarının ve dava konularının irtibatlı olduğu anlaşılmıştır. Başka bir anlatımla, Kocaeli 2.
 
@@ -131,6 +147,8 @@ Asliye Ticaret Mahkemesi’nde açılan 2011/191( 2019/295) Esas sayılı dava i
 HÜKÜM: Yukarıda açılanan nedenlerle:Davacının istinaf taleplerinin KABULÜNE, Kocaeli 2. Asliye Ticaret Mahkemesi 13/12/2017 tarih, 2016/170 Esas, 2017/514 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2019/1967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557554800)
 
 Bu maddede belirtilen yanlışlık, eda ile ilgili olup, edada bulunanda bağışlama irade ve arzusunun bulunmadığını gösteren bir yanılmadır. Başka bir deyişle, davacı hataya düşmeseydi, davalıya edada bulunmayacağı anlamına gelmektedir. Davacının, tahakkuk ettirilen borcu, taksitlendirme protokolü gereğince dava konusu 8.477,66 TL üzerinden 1 peşin 5 taksit halinde taksitlendirdiği, davadan önce davacının peşin 2.449,00 TL ile birlikte dava dilekçesinde 6.730,36 TL olarak yaptığını bildirdiği ödemenin istirdadı, ödemediği son taksit tutarı hakkında da menfi tespit talebinde bulunduğu,bilahare son taksidin de davacı tarafça ödendiği ve davanın tümünün istirdada dönüştürüldüğünün bildirildiği anlaşılmıştır.Konuya ilişkin Yargıtay 3. Hukuk dairesi Başkanlığının 2016/21355 E. - 2018/11365 K. sayılı ilamında "Davacı tarafından imzalanmış olan 29.06.2011 tarihli taahhütname ve ekinde yer alan taksitlendirme protokolünde davacı herhangi bir ihtirazi kaydı bulunmadığı gibi bu konuda iddiası da bulunmamaktadır.
 Davacının imzaladığı taahhütname ile taksitlendirme protokolünü iradi olarak yapıp, daha sonra sözkonusu protokol uyarınca yapılan yapılandırma kapsamında kalan fatura borcuna ilişkin tahakkukun fazla olduğundan bahisle dava açması BK 62. maddesine aykırıdır.

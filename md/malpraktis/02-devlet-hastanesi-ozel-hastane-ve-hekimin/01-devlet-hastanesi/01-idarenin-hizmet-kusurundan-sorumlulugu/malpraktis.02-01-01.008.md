@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/1269 E., 2024/3444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114467200)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen... tarih ve E:..., K:...sayılı kararla; kişide düşme sonrası oluşan tibia ve fibula kırığına yönelik yapılan ameliyatın endikasyonun uygun olduğu, ameliyat tekniğinin de tıp bilimince genel kabul görmüş yöntemler arasında yer aldığı, ortaya çıkan klinik tablonun bu tür operasyonlar sonrası her türlü özene rağmen oluşabilecek herhangi bir tıbbi kusur ya da ihmalden kaynaklanmayan "komplikasyon" olarak nitelendirildiği dolayısıyla yapılan eylemlerin tıp biliminin genel kabul görmüş ilke ve kurallara uygun olduğu, söz konusu sağlık hizmetini sağlık personeli aracılığı ile yürüten idareye atfı kabil kusur bulunmadığı, olayda kusursuz sorumluluk ilkelerinin uygulanmasını gerektiren bir durumun da tespit edilmemesi nedeniyle davacıların maddi ve manevi tazminat talebinin reddi gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Davanın reddine ilişkin ...İdare Mahkemesi kararına yönelik olarak yapılan
 
 ## Danıştay 10. D. 2024/5052 E., 2024/3386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180959500)
+
 Dava; davacılar tarafından; ...'in ... tarihinde boğazına fasulye kaçması sonucu Aydın ili ... Devlet Hastanesine müracaat edildiği, ilgili doktor tarafından üşüttüğü söylenerek ilaç yazılarak istiharat için eve gönderildiği, rahatsızlığın geçmemesi üzerine ... tarihinde aile hekimine müracaat edildiği, hastanın durumunun kötüleşmesi üzerine ... Hastalıkları Hastanesine sevk edilerek yoğun bakıma alındığı, ...'in özürlü kaldığı, görevli doktorların yeterince ilgilenmediğinden, zamanında ve gerektiği şekilde tedavi uygulamadığından bahisle sağlık hizmetinin sunumunda hizmet kusuru bulunduğu ileri sürülerek uğradıkları iddia edilen zararlara karşılık şimdilik 100.00,00 TL maddi, her biri için ayrı ayrı 200.000,00 TL manevi olmak üzere toplam 700.000,00 TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle ödenmesine karar verilmesi istemiyle açılmıştır.
 
 …
@@ -49,6 +53,8 @@ Dava; davacılar tarafından; ...'in ... tarihinde boğazına fasulye kaçması 
 Anayasa Mahkemesinin 26/07/2023 tarih ve E:2023/36, K:2023/142 sayılı kararıyla 2577 sayılı İdari Yargılama Usulü Kanunu'nun 18/6/2014 tarihli ve 6545 sayılı Kanun’un 20. maddesiyle değiştirilen 46. maddesinin birinci fıkrasının (b) bendinde yer alan “Konusu yüz bin Türk lirasını aşan...” ibaresinin iptaline karar verilmiş …
 
 ## Danıştay 2. D. 2023/6032 E., 2024/2948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088614300)
 
 03-11 Kasım 2017, 29 Ocak - 10 Şubat 2018 tarihleri arasında yapılan sınavlarda başarılı olan davacının, Yozgat POMEM'e geçici kaydının yapıldığı, ilgili mevzuat uyarınca sağlık kurulu raporu alması için Yozgat Şehir Hastanesine sevkinin yapıldığı, anılan Hastane tarafından düzenlenen 15/03/2018 günlü, 1703 sayılı sağlı kurulu raporunun teşhis hanesinde "sol böbrekte grade 2-3 hidronefroz böbrek fonksiyonları normal", karar hanesinde; "öğrenci olur" kararının verildiği, anılan kararın Sağlık İşleri Daire Başkanlığı Sağlık Komisyonunca incelenmesi üzerine davacıya konulan "sol böbrekte grade 2-3 hidronefroz" yönünden Gülhane Eğitim ve Araştırma Hastanesine sevk edildiği, anılan Hastanece düzenlenen 25/07/2018 günlü, 7752 sayılı sağlık kurulu raporunun teşhis hanesinde; Hidronefroz, böbrek veya üriterde taşa bağlı obtrüksiyonla birlikte (Sol Üreteropelvik Darlık), karar hanesinde;
 Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-8-A-5 maddesi gereği POMEM öğrencisi olamaz" kararının verildiği, söz konusu raporun incelenmesi neticesinde, davacının Emniyet Teşkilatı Sağlık Şartları Yönetmeliği'nin EK-3-8-A maddelerinde belirtilen sağlık şartlarını taşımadığı gerekçesiyle "Polis Eğitim Merkezi Öğrencisi Olamaz" kararı verilerek okulla ilişiğinin kesilmesi üzerine temyizen incelenen davanın açıldığı anlaşılmaktadır.
@@ -59,6 +65,8 @@ Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-8-A-5 maddesi gereği
 
 ## Danıştay 10. D. 2020/5667 E., 2024/2507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094272000)
+
 DAVALININ_SAVUNMASI :
 Davalı idare tarafından, 1219 sayılı Tababet ve Şuabatı Sanatların Tarzı İcrasına Dair Kanun'un 13. maddesi ile mesleğini icraya yetkili olan tabiplerin, bir kişinin ahvali bedeniye ve akliyesi hakkında rapor tanzimine yetkili olduğunun hüküm altına alındığı, mezkûr hükümle alâkalı olarak mülga Yüksek Sağlık Şurası’nın ... tarih ve ... sayılı Tavsiye Kararında 1219 sayılı Kanun uyarınca mesleğini icraya yetkili olan tabiplerin aklî meleke (hukukî işlem yapma ehliyeti) raporlarını düzenlemeye yetkili olduğu yönünde görüş bildirildiği, 5258 sayılı Aile Hekimliği Kanunu'nun 5. maddesinin 3. fıkrasına göre de, mevzuatta kurul, kurum veya uzman hekimlerin yetkili kılındığı durumlar haricinde aile hekimleri de dâhil olmak üzere mesleğini icraya yetkili olan bütün tabiplerin aklî meleke (hukukî işlem yapma ehliyeti) raporlarını düzenlemeye yetkili olduğu, tabibin gerek gördüğünde ilgili uzmana sevk ederek uzman tarafından karar verilip rapor düzenlenmesini talep edebileceği, branş kısıtlaması olmadan, başka bir ifade ile 1219 sayılı Kanunun 1. maddesindeki yetki kapsamında tüm hekimlerce aklî meleke değerlendirmesinin yapılabileceği, dava konusu düzenlemede, ... tarih ve ... sayılı Makam
 Oluru ile yürürlüğe giren Sağlık Raporları Usul ve Esasları Hakkında Yönerge’nin 33. maddesinin 1. fıkrası ile 34. maddesi çerçevesinde Sağlık Bakanlığınca izin verilen sağlık tesisleri hariç özel sağlık hizmet sunucularının birinci maddede belirtilen raporlar dışında aklî meleke dâhil başkaca rapor düzenleyemeyeceklerinin belirtildiği, öte yandan, 1512 sayılı Noterlik Kanunu ve Noterlik Kanunu Yönetmeliği’ne göre, notere her başvuran kişiden aklî meleke raporu talep edilmesine gerek bulunmadığı, noter tarafından ilgilinin yeteneğinden şüphe edilmesi veya bu konuda ihbar ve şikâyette bulunulmuş olması hallerinde temyiz kudretinin varlığının doktor raporu ile saptanmasının öngörüldüğü ve fakat raporun alınması için noterler tarafından sevk belgesi düzenleneceğine yönelik bir düzenlemeye yer verilmediği, ayrıca, söz konusu raporlar ile bir hastalık tanısı konulmadığı, tedaviye yönelik bir uygulama yapılmadığı, kişinin temyiz kudretinin bulunup bulunmadığının tespit edildiği, bu bakımdan da psikiyatri uzmanlarının yetkisinde bulunan bir iş ve işlemin yapıldığından söz edilemeyeceği, aklî meleke raporlarının, bir mesleğe yönelik olmak dışında tüm noter işlemleri, işe giriş başvuruları,
@@ -66,6 +74,8 @@ tapu işlemleri gibi birçok alanda talep edilen rapor türü olduğu, aynı zam
 ve esasen bu konuda Sağlık Bakanlığının takdir hak ve yetkisi bulunduğundan sadece kamu kesiminde rapor düzenlenebileceği ve bunun hukuka aykırı olduğu yolundaki iddiaların da dayanaksız olduğu, dava konusu düzenlemenin hukuka, üst hukuk normlarına, hukukun genel ilkelerine ve hizmetin gereklerine uygun olduğu, davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
 ## Danıştay 10. D. 2020/4991 E., 2024/2381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084606700)
 
 Dava konusu Tebliğin 1. maddesi ile Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinin "Provizyon İşlemleri" başlıklı 1.7 numaralı maddesinin üçüncü fıkrasında yer alan “Acil hal" tanımı; Acil hal; ani gelişen hastalık, kaza, yaralanma ve benzeri durumlarda olayın meydana gelmesini takip eden ilk 24 saat içinde tıbbi müdahale gerektiren durumlar ile ivedilikle tıbbi müdahale yapılmadığı veya başka bir sağlık kuruluşuna nakli halinde hayatın ve/veya sağlık bütünlüğünün kaybedilme riskinin doğacağı kabul edilen durumlar ile pandemi süresince pandemi olgularına yönelik tanı ve tedavileri, kapsamaktadır. Bu nedenle sağlanan sağlık hizmetleri acil sağlık hizmeti olarak kabul edilir.” şeklinde değiştirilmiş, 2. maddesi ile de; aynı Tebliğin "İlave ücret alınmayacak sağlık hizmetleri" başlıklı 1.9.3 numaralı maddesinin birinci fıkrasına; “k) Pandemi süresince pandemi olgularının tanı ve tedavileri,” bendi eklenmiştir.
 
@@ -85,6 +95,8 @@ Bu nedenle dava konusu düzenlemelerin iptaline karar verilmesi gerektiği oyuyl
 
 ## Danıştay 12. D. 2022/2260 E., 2024/2194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110751600)
+
 DAVALI İDARENİN SAVUNMASI : 08/05/2018 tarihinden itibaren Milli Savunma Bakanlığı İstanbul Tersanesi Komutanlığı Birinci Basamak Muayene Merkezinde geçici görevle doktor olarak çalışmaya başlayan davacıya, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu’nun Ek 17. maddesinin (Ç) fıkrası uyarınca sağlık hizmetleri tazminatının 100 (tam puan üzerinden) ödendiği; Tersaneler Genel Müdürlüğünün 02/11/2020 tarihli yazısında, Sağlık Hizmetleri Tazminatına İlişkin Usul ve Esaslar'ın 4. maddesinin dördüncü fıkrasının (a) ve (b) bentleri uyarınca, anılan tazminatın 50 puan üzerinden ödenmesi gerekirken, davacıya fazladan ödeme yapıldığının tespit edildiği; bu nedenle, 2018 yılı Mayıs - 2020 yılı Ekim dönemleri arasında yersiz ödenen 83,974,70-TL ana para, 9.119,54-TL faiz olmak üzere toplam 93.119,54-TL'nin davacıdan talep edildiği, davacının talebi üzerine borcun 24 ay taksitle ödenmesine yönelik sulh anlaşması yapılarak, borcun tahsiline başlanıldığı;
 24/08/2015 tarihinde yayımlanan Sağlık Hizmetleri Tazminatı Usul ve Esasları ile 23/10/2020 tarihli Sağlık Hizmetleri Tazminatına İlişkin Usul ve Esaslar uyarınca, sağlık hizmetleri tazminatının 50 puan olarak hesaplanarak ödenmesi gerektiğinden, dava konusu işlemin hukuka uygun olduğu savunulmaktadır.
 
@@ -101,6 +113,8 @@ Anılan Yasa maddesi uyarınca davaya konu 23/10/2020 tarih ve E.620449 sayılı
 
 ## Danıştay 12. D. 2022/3504 E., 2024/2192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108818700)
+
 DAVANIN KONUSU : İstanbul ili, Ümraniye Eğitim ve Araştırma Hastanesinde sözleşmeli statüde hemşire olarak görev yapan davacının, babasının hastalığı nedeniyle bakıma ihtiyacı olduğundan ikinci kez 3 (üç) ay süreyle refakat izni verilmesi istemiyle yaptığı başvurunun reddine ilişkin İstanbul Valiliği İl Sağlık Müdürlüğü Ümraniye Eğitim ve Araştırma Hastanesi Başhekimliğinin …
 
 …
@@ -108,6 +122,8 @@ DAVANIN KONUSU : İstanbul ili, Ümraniye Eğitim ve Araştırma Hastanesinde s�
 tarih ve E-... sayılı işlemi ile bu işlemin dayanağı olarak gösterilen 06/06/1978 tarih ve 7/15754 sayılı Bakanlar Kurulu Kararı eki Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın 9. maddesinin onuncu fıkrasının birinci cümlesinde yer alan "üç aya kadar" ibaresi ile ikinci cümlesinde yer alan "üç ayı geçmeyecek şekilde" ibaresinin iptali istenilmektedir.
 
 ## Danıştay 10. D. 2020/3643 E., 2024/1761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083163800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -126,6 +142,8 @@ Bununla birlikte, dava konusu olaya ilişkin başlatılan ceza soruşturmasında
 Davanın kabulüne ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile faiz başlangıç tarihine ilişkin belirtilen şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 12. D. 2022/4684 E., 2024/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103586300)
 
 Yönetmeliğe ekli EK-3A sayılı Taban Ödeme Katsayıları Tablosu ile EK-3A sayılı Taban Ödeme Katsayıları Tablosu'nun Hizmet Sınıfı (Tabip) kısmının 2 nolu satırında düzenlenen "Profesör, Doçent, Doktor Öğretim Üyesi, Uzman Tabip (Ana dal - Yan dal) (Gelire Katkısı Olmayan-Temel Tıp)- 1,50”, 7. satırındaki "Asistan / Araştırma Görevlisi (Gelire Katkısı Olmayan-Temel Tıp, Diğer)- 0,80" ve Hizmet Sınıfı (Tabip Dışı) kısmının 1 nolu satırında düzenlenen "Profesör, Doçent, Doktor Öğretim Üyesi (Gelire Katkısı Olmayan)- 0,32" ibareleri yönünden; düzenlemede yer alan hekimlerin katsayılarının da kendi unvanlarındaki hekimlerle aynı olması gerektiği, zira teşvik ek ödemesi performansa bağlı dağıtılırken, burada düzenlenenin temel ek ödeme olduğu, Tablo'da katsayı oranları arasındaki farkın gelir adaletsizliğine yol açarak çalışma barışını bozduğu, yine EK-3A sayılı Tablo'nun hizmet sınıfı (tabip dışı) kısmında eczacılar için (0,50) katsayı oranının belirlendiği, bu oranın çok düşük olduğu, mülga Yönetmelikte uzman eczacılar için belirlenen (1,50) katsayısının, bu Yönetmeliğe ekli EK-1 sayılı Tavan Ek Ödeme Katsayılar Listesi'nin mesai dışı tavan ek ödeme tutarına esas katsayılar kısmında
 (1,30) olarak belirlendiği, katsayı oranları arasındaki fark nedeniyle eşitlik ilkesine aykırılık teşkil eden düzenlemenin iptali gerektiği ileri sürülmektedir.

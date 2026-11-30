@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2012/255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60871800)
+
 Taraflar arasındaki “menfi tespit, haksız şartın iptali, ipoteğin fekki ve alacak” davasından dolayı yapılan yargılama sonunda; Bakırköy Tüketici Mahkemesince davanın görevsizlik nedeniyle reddine dair verilen 16.03.2010 gün ve 2009/1208 E.,2010/128 K. sayılı kararın incelenmesi taraf vekilleri tarafından istenilmesi üzerine, Yargıtay 13.Hukuk Dairesinin 05.05.2011 gün ve 2010/14508 E.,-2011/7290 K. sayılı ilamı ile;
 
 …
@@ -64,6 +66,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2025/4578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180832200)
+
 Davacı vekili; müvekkilinin maliki olduğu bağımsız bölümü dava dışı ..'ya kiraladığını, kiracının kira bedelini ödememesi üzerine hakkında icra takibi başlatıldığını ve icra yoluyla tahliye edildiğini, müvekkilinin davalı İdareye abonelik başvurusunda bulunduğunu, ancak İdarece müvekkili ile ilgisi bulunmayan borçlar nedeniyle taşınmaza su verilmediğini ve 7.979,84 TL para talep edildiğini, kiracının taşınmazı tahliye ettiği tarihten bu yana taşınmazda herhangi bir şekilde su kullanılmadığını ileri sürerek; müvekkilinin ... nolu abonelikten dolayı davalı İdareye borçlu olmadığının tespitini ve müvekkili adına abonelik tesisine karar verilmesini talep etmiştir.
 
 …
@@ -79,6 +83,8 @@ Davanın açıldığı Şanlıurfa 1. Tüketici Mahkemesince verilen görevsizli
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157893900)
 
 Davacı vekili; müvekkili ile davalılardan ... Ltd. Şti.'nin 02.08.2019 tarihinde taşınmaz devri konusunda anlaştıklarını, sözleşmeye istinaden, müvekkiline ait bir adet villanın devredildiğini, kapora olarak 70.000,00 TL'nin elden ödendiğini, kalan tutar için de davalı ...
 
@@ -96,6 +102,8 @@ isteminde bulunmuşlardır.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371.maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026826600)
 
 Mahkemece verilen karar ile dosyanın yetkili mahkemeye gönderilmesi için yasal süre içerisinde talepte bulunulmaması üzerine davanın açılmamış sayılmasına dair verilen ek kararın davacı asıl tarafından istinaf edilmesi üzerine, Kayseri Bölge Adliye Mahkemesince ek karara ilişkin istinaf başvurusunun reddine, asıl karara ilişkin istinaf incelemesi için dosyanın Ankara Bölge Adliye Mahkemesine gönderilmesine karar verilmiştir.
 
@@ -119,10 +127,14 @@ Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 01.03.2022 tarihli ve 2022/5
 
 ## Yargıtay 5. HD 2024/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024273300)
+
 Ankara 9. İcra Müdürlüğünün 2015/2576 sayılı icra dosyasında yürütülen icra takip dayanağı bonodan dolayı davalılara borçlu olmadığının tespiti ile lehine %20 icra inkar tazminatına hükmedilmesi istemine ilişkin açılan davada Ankara 1. Tüketici Mahkemesince, davada davalının satıcı sağlayıcı olmadığı, bu durumda davaya 6502 sayılı Tüketicinin Korunması Hakkında Kanun (6502 sayılı Kanun) hükümlerinin uygulanamayacağı, davanın Asliye Hukuk Mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik kararı verildiği; Ankara 20. Asliye Hukuk Mahkemesince, bonodan kaynaklanan uyuşmazlıkların mutlak ticari dava niteliğinde olduğu ve 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı Kanun) 5 inci maddesi gereğince bu uyuşmazlıklara bakma görevinin Asliye Ticaret Mahkemesinde olduğu, dava konusu yapılan bononun bütün zorunlu unsurları içerdiği ve icra takibine konu edildiği, davacının iddialarının ve davalı taraf itirazlarının taktir ve değerlendirilmesinin de Asliye Ticaret Mahkemesinde yapılması gerektiği gerekçesiyle görevsizlik kararı verildiği, Ankara 3.
 Asliye Ticaret Mahkemesince ise tarafların tacir olmadığı, bononun 6102 sayılı kanunda düzenlendiği ancak bonoya dayalı menfi tespit davalarında senedin ihdas sebebine göre bir görev ayırımı yapmak gerektiği, davaya konu bononun satım sözleşmesinden değil, simsarlık sözleşmesi sebebiyle simsar ... tarafından (emlakçının) müşterisinden simsarlık ücreti için aldığı bir bono olduğu ve davanın mutlak ticari dava olarak kabul edilemeyeceği, 6502 sayılı Kanun 3 ünü maddesinin l inci fıkrasında sözleşmelerinin tüketici işlemi olduğunun belirtildiği, anılan Kanuna göre dava açan kişinin tüketici vasfına haiz olması da aranmadığı, her türlü tüketici işlemi ile ilgili açılan davada Tüketici Mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı verildiği anlaşılmaktadır.
 
 ## Yargıtay 11. HD 2022/3483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790498400)
 
 Davacı vekili; davalı tarafından aleyhine Konya 2. İcra Müdürlüğü'nün 2020/1391 E. sayılı dosyası ile muris ...'a ait banka borcu dayanak gösterilmek suretiyle ilamsız takip başIatıldığını, muris ...'un 18/05/2019 tarihinde vefat ettiğini, Cihanbeyli Sulh Hukuk Mahkemesi'nin 2019/326 E. sayılı dosyası ile mirası reddettiğini, dolayısıyla takip tarihinde mirasçı sıfatının bulunmadığını, ancak borçlu olmadığı bir parayı haciz baskısı altında ödemek zorunda kaldığını, uyuşmazlığın çözümü için 06/02/2021 tarihinde ...İlçe Tüketici Hakem Heyeti'ne başvuru yaptığını, hakem heyetinin görevsizlik kararı verdiğini ileri sürerek ...İlçe Tüketici Hakem Heyeti'nin 25/02/2021 karar tarihli kararının iptali ile ödemiş olduğu 3.100.-TL'nın ödeme tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -138,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Adalet Bakanlığı’nın 6100 sayıl
 
 ## Yargıtay 3. HD 2022/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735133800)
+
 Davacı; davalı bankadan kimlik bilgileri kullanılarak adına bireysel kredi sözleşmesiyle 3.750 TL kredi çekildiğini, olayın savcılığa da yansıdığını, davalının gerekli kimlik kontrollerini yapmayarak, kusurlu ve ihmalkar davrandığını, ayrıca durumu da bildiği halde tarafına ihtar yolladığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, kredi borcundan dolayı borçlu olmadığının tespiti ile 30.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -149,6 +163,8 @@ Davanın açıldığı Adana 2. Asliye Hukuk Mahkemesince; davacının menfi tes
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/9731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699762500)
 
 Davacı; davalı şirkete imzaladığı abonelik sözleşmesine konu elektrik borcunu taksitlendirme yapılmasına rağmen ödeyemediğini, bunun üzerine davalı şirketçe sayacının sökülerek götürüldüğünü, kaçak elektrik kullanmamak için saat taktırarak 2005 yılından 2009 yılına kadar elektrik kullandığını, tahakkuk eden 27.000 TL elektrik bedelinin yanlış hesaplandığını ileri sürerek yaptığı fazla ödemenin hesaplanarak davalı şirketten tahsilini talep etmiştir.
 
@@ -162,17 +178,21 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı vekilinin sair t
 
 ## Yargıtay 3. HD 2021/8133 K.
 
-Davacılar; murisleri Ali Top’un üyesi olduğu dava dışı konut kooperatifi tarafından davalı bankadan toplu konut kredisi kullanıldığını, kooperatif kredilerin geri ödenmesi için üyelerine geri ödeme planı hazırladığını, bu kredi nedeniyle taşınmaza ipotek konulduğunu, murislerinin 22/01/2006 tarihinde vefat ettiğini, davalı bankanın kredinin geri ödenmesi için ihtar gönderdiğini, kredi kullanımına ilişkin süreci bu ihtarla öğrendiklerini, sözleşmeye göre bankanın hayat sigortası yapması gerekirken yapmadığını, krediye ilişkin talebin zamanaşımına uğradığını, talep edilen miktarların hukuki olmadığını ileri sürerek borçlu olup olmadıklarının tesbiti ile borcun varlığı halinde miktarın, faizin, faiz başlangıcının tespitine karar verilmesini talep etmişlerdir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696541400)
+
+Davacılar; murisleri ...’un üyesi olduğu dava dışı konut kooperatifi tarafından davalı bankadan toplu konut kredisi kullanıldığını, kooperatif kredilerin geri ödenmesi için üyelerine geri ödeme planı hazırladığını, bu kredi nedeniyle taşınmaza ipotek konulduğunu, murislerinin 22/01/2006 tarihinde vefat ettiğini, davalı bankanın kredinin geri ödenmesi için ihtar gönderdiğini, kredi kullanımına ilişkin süreci bu ihtarla öğrendiklerini, sözleşmeye göre bankanın hayat sigortası yapması gerekirken yapmadığını, krediye ilişkin talebin zamanaşımına uğradığını, talep edilen miktarların hukuki olmadığını ileri sürerek borçlu olup olmadıklarının tesbiti ile borcun varlığı halinde miktarın, faizin, faiz başlangıcının tespitine karar verilmesini talep etmişlerdir.
 
 Davalı, davanın reddini dilemiştir.
 
-Davanın açıldığı Asliye Hukuk Mahkemesince; davacıların davalı bankaya 10.077, 21 TL borçlu olduklarının tespitine, fazlaya ilişkin talebin reddine dair verilen karar davacıların temyizi üzerine Yargıtay 13. Hukuk Dairesinin 05/06/2014 Tarihli ve 2014/1599 E. 17784 K. sayılı kararıyla “Dava, davacıların murisleri olan Ali Top’a dava dışı kooperatif üyeleri adına davalı bankaca kullandırılan toplu konut kredisinin kooperatif üyesi olarak bankaya geri ödenmesinin üstlenilmesi ile hazırlanan geri ödeme planına bağlı olarak ödenmediği iddiası ile yapılan icra takibi nedeniyle borçlu olunmadığının tesbiti ve borcun varlığı halinde miktarının ve ferilerinin tesbiti istemine ilişkindir. 4077 sayılı yasanın 23. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir...” gerekçesi ile bozulmuştur.
+Davanın açıldığı Asliye Hukuk Mahkemesince; davacıların davalı bankaya 10.077, 21 TL borçlu olduklarının tespitine, fazlaya ilişkin talebin reddine dair verilen karar davacıların temyizi üzerine Yargıtay 13. Hukuk Dairesinin 05/06/2014 Tarihli ve 2014/1599 E. 17784 K. sayılı kararıyla “Dava, davacıların murisleri olan ...’a dava dışı kooperatif üyeleri adına davalı bankaca kullandırılan toplu konut kredisinin kooperatif üyesi olarak bankaya geri ödenmesinin üstlenilmesi ile hazırlanan geri ödeme planına bağlı olarak ödenmediği iddiası ile yapılan icra takibi nedeniyle borçlu olunmadığının tesbiti ve borcun varlığı halinde miktarının ve ferilerinin tesbiti istemine ilişkindir. 4077 sayılı yasanın 23. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir...” gerekçesi ile bozulmuştur.
 
 …
 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/11213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556629900)
 
 Davacı, davalı ile kendisine ait dairenin satımı hususunda komisyon sözleşmesi akdetiğini, sözleşmenin kararlaştırılan şartlara uygun düzenlenmemesi ve yaşı itibariyle ... raporu alınmadan akdedilmesi nedeniyle geçersiz olduğunu, ayrıca dairenin komisyoncu değil akrabasının bulduğu kişi aracılığı ile satıldığını ileri sürerek aleyhine yürütülen icra takibinde borçlu olmadığının tesbitini istemiştir.
 
@@ -190,9 +210,13 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen hükmün B
 
 ## Yargıtay 20. HD 2019/4624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387800)
+
 Ankara 16. Tüketici Mahkemesince, davacının borçlu olmadığının tespitini talep ettiği ve hakem heyetince davalıya iadesine karar verilen tutarın hesap işletim ücreti olduğu ve 6502 sayılı Kanun kapsamında değerlendirilemeyeceği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## Yargıtay 19. HD 2019/1357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/502589200)
 
 Davacı vekili, davacı ile dava dışı ... Turizm İnş. Gıda Paz.
 
@@ -212,6 +236,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478186200)
+
 Davacı, davalının icra takibine koyduğu faturadan dolayı borçlu olmadığının tespitine, haksız icra takibi nedeniyle %20'den aşağı olmamak üzere tazminata hükmedilmesini istemiştir.
 
 Davalı, davanın reddini, davacının %20 oranında kötüniyet tazminatına mahkum edilmesini dilemiştir.
@@ -225,6 +251,8 @@ Taraflar arasındaki uyuşmazlık, davalı tarafın düzenlediği ve icra takibi
 SONUÇ: Temyiz edilen kararın (1) no’lu bentte açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/19 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477496500)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -241,6 +269,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yara
 
 ## Yargıtay 13. HD 2018/12527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465161000)
+
 Davacı, dava dışı ...’in 3.1.2011 tarihinde davalı şirketten 700,00 TL bedelle satın aldığı cep telefonu için kefil olduğunu ve bu borcun ödendiğini, kefalet sona ermesine rağmen davalı tarafından diğer borçluların bu tarihten sonra yaptıkları alışverişleri için de kendisinin kefilliğine dayalı olarak 8.460,00 TL bedelli takip başlattığını, başlatılan takibin haksız olduğunu ileri sürerek davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -256,6 +286,8 @@ Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafın
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/12032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485912500)
 
 Davacılar, muris...nun, davalı ... şubesinden kullandığı tüketici kredisinin, diğer davalı ... Emeklilik A.Ş.'nin 822/7915069 no'lu poliçesi ile hayat sigortası kapsamında olduğunu, buna rağmen sigorta şirketince borcun ödenmediğini, ödenmeme gerekçesinin murisin var olan kalp hastalığını gizlemesi ve ölümün bu nedenle gerçekleşmesi olduğunu, oysa murislerinin bilinen bir kişi olup hastalığını gizlemediğini, kaldı ki bankaca yapılan bilgilendirmenin usulune uygun yapılmadığını, diğer davalı bankanın da icra takibi yapacağı tehditinde bulunduğunu, bu nedenle bir miktar parayı ihtirazı kayıtla ödediklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile tüketici kredisinden dolayı ayrı ayrı borçlu olmadıklarının tespiti ile ihtirazi kayıt ile ödemek zorunda kaldıkları 1.054.87 TL'nin ödeme tarihinden itibaren işleyecek faizi ile birlikte davalı ...
 

@@ -44,6 +44,8 @@ Makine Şirketine karşı ilamsız icra takibi başlattığı, başlatılan taki
 
 ## İstanbul BAM 12. HD 2026/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204854800)
+
 Süresi içinde yapılan geçerli bir itiraz ile veya gecikmiş itiraz nedeninin icra mahkemesince kabulü üzerine duran icra takibine devam edebilmek için alacaklının başvurusu ile itirazın hükümden düşürülmesi lazımdır ve bunu temin gayesiyle alacaklının ya itirazın kaldırılması için icra mahkemesine başvurması ya da genel mahkemelerde itirazın iptali davası açması gerekir. Bu doğrultuda; takip konusu alacak İİK’nın 68, 68-a maddelerindeki belgelerden birine dayanmaktaysa, alacaklı dilerse icra mahkemesinde itirazın kaldırılması, dilerse mahkemede itirazın iptali davası açma (İİK nın 67 maddesi ) yoluna gidebilir.Hem itirazın iptali davası, hem de itirazın kaldırılmasında kanun koyucu hak düşürücü süreler öngörmüş olup, bu süre itirazın kaldırılması için altı ay (İİK nın68, 68-a), itirazın iptali davası için bir yıldır (m. 67). Her ikisinde de süre ödeme emrine itirazın alacaklıya veya vekiline Kanun’un 62/2. maddesi çerçevesinde tebliğinden itibaren başlar ve tebliğ Tebligat Kanunu hükümleri çerçevesinde sağlanır.
 Alacaklı seçim hakkını mahkemede dava açmak suretiyle kullanmışsa, bu defa dava derdest iken bunu olduğu gibi bırakarak icra mahkemesinden itirazın kaldırılması yoluna başvuramaz. Hatta evvelce icra mahkemesine başvuran alacaklı, sonra mahkemeye başvurarak itirazın iptali davası açmışsa, bu davanın derdest olduğu sırada, tekrar icra mahkemesine dönerek ilk müracaatını yineleyemez. Bununla beraber önce itirazın kaldırılmasını talep eden alacaklı, bu yolu bırakarak itirazın mahkemede iptalini isteyebilecektir (Değnekli, A.: İtirazın İptali Davası, Ankara 2013, s.79)
 
@@ -57,6 +59,8 @@ Kabul ve uygulaya göre; İtirazın iptali davası icra takibi ile sıkı sıkı
 İzmir 6. Asliye Ticaret Mahkemesi'nin 08/06/2022 Tarih, 2021/91 Esas ve 2022/505 Karar sayılı hükmünün 6100 sayılı HMK’nın 355, 353/(1)-a-6. maddeleri gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199617200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... A.Ş.'nin davalı borçlulardan olan 445.621,00 TL alacağını takibe dayanak Beyoğlu 48. Noterliğinin 117762 yevmiye numaralı temlik sözleşmesiyle temlik aldığını, temlik sözleşmesi gereğimce önce ipoteğin para çevrilmesi için takip başlatıldığını, Ankara 4.
 
@@ -76,6 +80,8 @@ Buna göre alacaklı, borçlunun itirazının kendisine tebliğinden itibaren 6 
 
 ## Ankara BAM 20. HD 2025/2235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184461400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamından, icra takip tarihi itibariyle, davacının, davalı yandan, akdettiği telif sözleşmelerine istinaden toplamda; 3.000,00-TL + 3.000,00-TL + 16.496,08-TL + 6.600-TL = 29.096,08 -TL asıl alacağı bulunduğunun tespit edildiği, davalı vekili her ne kadar 05/04/2023 tarihli dilekçesi ile Ankara 23.
 
 …
@@ -87,6 +93,8 @@ Davalı vekili, derdest icra takibi yapıldığı savunmasında da bulunmuştur.
 Ancak, İİK'nın 68/1. maddesinin itirazın kaldırılması davası açılması için öngörülen 6 aylık hak düşürücü süreye ilişkin "Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz." şeklindeki son cümlesi itirazın iptali davaları için de kıyasen uygulanır. Bu durumda, alacaklı itirazın tebliğinden itibaren ne altı ay içinde icra mahkemesinden itirazın kaldırılmasını ve ne de bir yıl içinde mahkemeden itirazın iptalini istemezse, artık bundan sonra aynı alacak için yeni bir ilamsız takip yapamaz. Yargıtay 23. Hukuk Dairesinin 18.12.2019 tarih ve 2016/8239 E.-2019/5403 K. sayılı kararı da bu yöndedir. Açıklanan nedenle, davalı vekilinin, derdest takip bulunduğu ve davacının eldeki davaya konusu takibi başlatmakta hukuki yararının bulunmadığına ilişkin istinaf itirazları yerindedir.
 
 ## Ankara BAM 22. HD 2025/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152318700)
 
 Davalı vekili, davacı yanca yasal süresi içerisinde dava açılmadığını, müvekkili tarafından ödeme yapılarak icra dosyasının kapatıldığını bildirerek davanın reddini istemiştir.
 
@@ -112,6 +120,8 @@ Alacaklı, borçlunun itirazının kendisine tebliğinden itibaren altı ay içi
 
 ## İstanbul BAM 13. HD 2024/1929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100608500)
+
 Sayılı 06/12/2022 karar tarihli ilamı davanın kabulüne karar verildiğini, (Ek-2 Emsal Gerekçeli Karar) Bu kararda da "ancak şirket yöneticilerinin sözleşmeye uygun olmayan şekilde yatırımcıların paralarını sanat eseri temininde kullandığı ve yatırımcılar için risk oluşturduğu, bu hususların Alman Federal Mahkemesi tarafından kabul edildiği ve dolaylı suçlarda ihmal yoluyla dolandırıcılığın gereklerini karşıladığı, ayrıca bir maddi kaybın kanıtlanamaması durumunda Ceza Kanununun 264/a maddesi kapsamında bir sermaye yatırımı dolandırıcılığının olup olmayacağının değerlendirilmesi gerektiği şeklinde karar oluşturulduğu, bu kararın Türk hukuku uyarınca da haksız fiilin ispatı bakımından takdiri delil olacağı,"Şeklinde hüküm kuruduğunu ve ceza mahkemesi kararının haksız fiili ispatına elverişli olduğu belirtildiğini,Neredeyse her hukuk sisteminde olduğu gibi bir eylemin suç oluşturması için kanunun ön gördüğü şartlara sahip olmasının yeterli olduğunu; yerel mahkeme kararının aksine davalının dolandırıcılık suçunu işlediğinin sabit olduğunun mahkeme ilamı ile hüküm altına alındığını, Müvekkilin alacaklı olduğunu gösterir iflas tablosunun İİK 68 kapsamındaki belgelerden olduğunun açık bir
 şekilde ortada olduğunu,Yerel mahkemece yine istinafa konu ettikleri kararın gerekçesinde "davacı yanca delil olarak dayanılan Hamburg Sulh Hukuk Mahkemesinin iflas mahkemesi sıfatıyla verdiği iflas tablosu/sıra cetvelinin ilam niteliğinde bir belge olmayıp, olsa olsa İİKm.68 kapsamında belge sayılıp sayılmayacağının tartışılması gerektiği, davacı tarafından dava dilekçesinin ekinde ibraz ettiği hukuki görüşe göre iflas tablosunun İİKm.68 kapsamında belge olduğunun kabulü halinde bile bu belgenin icra mahkemesinde itirazın İİK.m.68 gereğince kesin olarak kaldırılması için kullanılabileceği, ancak davamızın genel mahkeme sıfatıyla bakılan itirazın iptali davası olup, ibraz edilen belgenin içeriği itibariyle alacağın varlığı ve talep edilebilirliğini göstermediği, gerekçe ve hüküm içermediği, sadece tablo şeklinde düzenlenmiş bir belge olup, zarar, zarar miktarı ve sorumluluğun ispatına elverişli olmadığı sonucuna varılmıştır." Denildiğini,Mevzuat gereği icra takibinde borçlu, ödeme emrine süresi içerisinde itiraz etmiş ise alacaklı bu itirazı iki yola başvurmak suretiyle kaldırma imkanına sahip olduğunu; alacaklının itiraz halinde 6 ay içerisinde itirazın kaldırılması davası
 açabileceği gibi 1 yıl içerisinde itirazın iptali talepli dava da açabilmekte olduğunu; kanunen tanınan bu imkan alacaklı için seçimlik bir hak olduğunu,Yerel mahkemenin gerekçesinin aksine alacaklı icra hukuk mahkemesinde itirazın kaldırılması talebinde bulunabilmesi ve yapılan yargılama sonucunda itirazın kaldırılmasına karar verilebilmesi için alacaklının İİK68 kapsamındaki belgeyi elinde bulundurmasının zorunlu olduğunu; buna rağmen alacaklının genel mahkemelerde itirazın iptali talebinde bulunabilmesi için ise İİK 68 kapsamında belgenin bulunması zorunlu olmayıp her türlü delil ile alacaklı alacağını ispatlayabilmekte olduğunu, Elinde bu belgelerden biri olan alacaklının, borçlunun itirazının kendisine tebliğinden itibaren altı ay içerisinde itirazın kaldırılması yoluna başvurabileceğini; alacaklının itirazın kaldırılması yoluna başvurmasının itirazın iptali davası açmasına engel olmadığını,İtirazın iptali davasında ise, alacaklı İİK md.68’de sayılan belgelerle bağlı olmayıp, alacağını her türlü delille ispatlayabileceğini;
@@ -126,6 +136,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KA
 
 ## Sakarya BAM 7. HD 2023/2136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975221800)
+
 Davalı vekili cevap dilekçesinde özetle; davacının iddia ettiği, borca dayanak sunulan sözleşmenin feshedildiğini, geçersiz olduğunu, söz konusu sözleşmeye dayalı bir borcun doğmasının mümkün olmadığını, davacının sözleşme tarihinden itibaren bir süre sonra, kendisine ait bir kısım yükümlülükleri yerine getirmemeye, sözleşme hükümlerine açıkça aykırı davranmaya başladığını, bu kapsamda davacının Antalya 10.
 
 …
@@ -137,6 +149,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının iddia ettiği, borca day
 Yargıtay 12. Hukuk Dairesi 2003/17216 Esas, 2003/21116 Karar, 28/10/2003 tarihli kararı ile ödeme emrinin iptali kararının bozulması halinde ödeme emri ve buna karşı yapılan itiraz geçerliliğini koruyacağından alacaklının altı aylık itirazın kaldırılması süresini geçirmemek gayesiyle merciiye başvurması doğrudur. Ancak ödeme emrinin iptaline dair Mercii kararının kesinleşmesi halinde takibin devamını sağlamak için yeniden ödeme emri çıkarılması gerekeceğinden ve önceki ödeme emrine yapılan itirazın kaldırılması istemi fuzuli olacağından Merciice bu kararın kesinleşip kesinleşmediği araştırılarak sonucuna göre karar verilmesi gerektiği belirtilmiştir.
 
 ## İstanbul BAM 12. HD 2023/153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858291700)
 
 GEREKÇE: Dava, davalı tarafından İstanbul ... İcra Dairesi'nin ... takip sayılı dosyasına yapılan itirazın iptali istemine ilişkindir.İtiraz üzerine duran ilamsız icra takibinin sürdürebilmesi için ya, İİK.nun 68 maddesi gereği itirazın tebliği tarihinden itibaren 6 aylık hak düşürücü sürede İcra Mahkemesinde itirazın kaldırılması davası açılmalı yada İİK.nun 67 maddesi gereği genel hükümlere göre yasal 1 yıllık hak düşürücü sürede itirazın iptali davası açılmalıdır.Elde ki dava itirazın iptali davası olduğundan , borca itiraz dilekçesinin alacaklıya tebliğinden itibaren 1 yıllık hak düşürücü süre içerisinde açılmalıdır.6235 sayılı HUAK 16 maddesi (1); Arabuluculuk sürecinin başlaması ve sürelere etkisi başlıklı 16.maddesinde – (1)" Arabuluculuk süreci, dava açılmadan önce arabulucuya başvuru hâlinde, tarafların ilk toplantıya davet edilmeleri ve taraflarla arabulucu arasında sürecin devam ettirilmesi konusunda anlaşmaya varılıp bu durumun bir tutanakla belgelendirildiği tarihten itibaren işlemeye başlar... (2)Arabuluculuk sürecinin başlamasından sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz." denilmiştir.
 Aynı Kanunun 18/A-(15) maddesinde "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez ."denilmiştir. Arabuluculuk Anlaşamama tutanağına göre Arabuluculuk Bürosuna başvuru tarihinin 1.8.2022 tarihi olduğu, Arabulucu tarafından 18.8.2022 tarihi ilk oturum olarak belirlendiği, ikinci oturum tarihi olan sürecin bittiği tarihin 23.8.2022 olarak tutanağa yazılı bulunduğu anlaşılmaktadır. Ancak kanunda Arabuluculuk Bürosuna başvuru ile hak düşürücü sürenin duracağı düzenlenmiştir.
@@ -162,6 +176,8 @@ Mahkemece yapılan yargılama neticesinde, Bursa ..İcra Müdürlüğünün ... 
 
 ## Bursa BAM 5. HD 2022/1215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816798100)
+
 Davacı vekili dava dilekçesi ile; taraflar arasında haricen yapılan gayrimenkul satış sözleşmesi nedeniyle ödenen peşinat bedelinin, taşınmazın teslim edilmemesi sebebiyle tahsiline yönelik davalı aleyhine Bursa 14.İcra Müdürlüğünün 2020/854 esas sayılı takip dosyası üzerinden iflas yolu ile yapılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek davalı itirazının kaldırılması ile iflasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili süresinden sonra sunduğu 18/03/2021 tarihli cevap dilekçesi ile; davanın görevsiz mahkemede açıldığını, arabuluculuk koşulunun sağlanmadığını, alacağın zamanaşımına uğradığını, satım sözleşmesine konu dairenin teslim tarihinin ruhsat temel üstü vizesinden sonra 18 ay+6 ay olduğunu, taşınmazın ruhsat ve teslim süresinin uzamasında kusuru bulunmadığını, yetkili belediyeden kaynaklı hukuki imkansızlığın bulunduğunu, davanın kabulü halinde dahi sözleşme hükmü uyarınca % 10 kesinti yapılması gerektiğini belirterek davanın öncelikle usulden aksi halde esastan reddine karar verilmesini talep etmiştir.
@@ -179,6 +195,8 @@ Somut olayda; taraflar arasında Bursa İli, Mudanya İlçesi, 2117 ada 7 parsel
 Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2022/1120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783816900)
 
 Davalı taraf, usulüne uygun olarak tebligat yapılmasına rağmen, cevap dilekçesi sunulmamıştır.
 

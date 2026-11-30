@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2024/3188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095954500)
+
 İhtiyati Haciz Yönünden:taraflarınca "yaklaşık ispat" koşulunun gerçekleştirilmiş olup, yerel mahkemece ihtiyati haciz talebinin reddine karar verilmiş olmasının usul ve yasaya aykırı olduğu, 23.08.2024 tarihli bilirkişi raporunda " ilgili mevzuatta sayaçlara veya ölçü sistemine müdahale ederek, tüketimin doğru tespit edilmesini engellemek suretiyle, eksik veya hatalı ölçüm yapılmasının kaçak elektrik enerjisi tüketimi olarak kabul edildiği hususları tümüyle değerlendirildiğinde; Davacının Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği 42.maddesi kapsamında kaçak elektrik tüketimi gerçekleştirmiş olduğunun anlaşıldığı" kanaatlerine varılmış olup, karşı yanca gerçekleştirilen fiilin mevzuat hükümleri gereği kaçak elektrik kullanımı olduğu alanında uzman bilirkişice teyit edilmiş, kesinlik kazanmış olduğu, İlgili Bölge Adliye Mahkemeleri kararları arasındaki uyuşmazlığın giderilmesi istemine dair Yargıtay 3.
 Hukuk Dairesi'nin 25.03.2024 tarih ve 2024/83 Esas, 2024/1218 Karar sayılı İlamında "Yapılan bu açıklamalar ışığında başvuru incelendiğinde; abonenin kaçak elektrik kullandığı yönündeki tutanaklar, Yönetmelik’in “Kaçak elektrik enerjisi tespit süreci” başlıklı 43 üncü maddesinde belirtilen hallerin tespiti durumunda ilgili dağıtım lisansı sahibi tüzel kişi tarafından düzenlenmektedir. Diğer bir anlatımla kaçak elektrik kullanımının çeşitli yöntemlerle yapılabilmesi nedeniyle tespit işlemleri için farklı usuller ve buna bağlı olarak yapılacak çeşitli işlemler öngörülmüştür. Bu nedenle, her uyuşmazlıkta somut olayın özellikleri ile bildirilen delillerin ayrı ayrı değerlendirilmesi gerekmektedir. Bu itibarla, elektrik abonesinin kaçak elektrik kullandığı tespiti üzerine ilgili mevzuat uyarınca tahakkuk ettirilen faturalar nedeniyle yapılan ihtiyati haciz başvurularında; somut olayın özellikleri ile bildirilen delillerden, alacağın ve 2004 sayılı Kanun’un 257 ve devamı maddelerinde öngörülen ihtiyati haciz koşullarının varlığı kanaatine varan mahkemenin, ölçülülük ilkesine uygun düşecek şekilde ihtiyati haciz kararı verebileceğine, İstanbul Bölge Adliye Mahkemesi 3.
 Hukuk Dairesi, İzmir Bölge Adliye Mahkemesi 13.
@@ -34,6 +36,8 @@ Yargılamada alınan bilirkişi raporlarında ;tespit esnasında çekilen video 
 
 ## İstanbul BAM 37. HD 2024/3162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097107400)
+
 K A R A R Dava, itirazın iptali talebine ilişkindir. Çerkezköy 1.Asliye Hukuk Mahkemesince, "... taraflar arasında doğan uyuşmazlığın aslında şirket esaslı sözleşmeden kaynaklandığı, taraflar arasında yapılan arabuluculuk görüşmesinde de davanın ticaret hukukundan doğan uyuşmazlık olduğunun belirtildiği, taraflar arasında imzalanan sözleşmenin niteliği itibariyle ticari işletmeyle ilgili olduğu, davanın ticari dava niteliğinde olması nedeniyle yargılamanın özel yetkili Ticaret Mahkemesinde yürütülmesi gerektiği, uyuşmazlığın çözümünde ticaret mahkemesi görevli olduğu, Hakimler ve Savcılar Genel Kurulu'nun 07/07/2021 tarihli 608 numaralı kararı ile Tekirdağ mülki sınırlarının yargı çevresi olmak üzere Tekirdağ Asliye Ticaret Mahkemesi'nin kurulmasına ve kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, bu nedenle görevli mahkemenin Tekirdağ Asliye Ticaret Mahkemesi olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 Tekirdağ Asliye Ticaret Mahkemesince,"... dava, Türk Ticaret Kanunu'nun 4. maddesi kapsamında mutlak ticari dava değildir. Davanın nispi ticari dava olup olmadığının da tespiti gerekmektedir. Nispi ticari davalar her iki tarafın ticari işletmesi ile ilgili olması halinde ticari nitelikte sayılan davalardır. Davalının tacir olmadığı sabit olduğundan davanın da nispi ticari dava olmadığı anlaşıldığından davada Ticaret Mahkemesinin görevli olamayacağı ..." gerekçesiyle görevsizlik kararı verilmiştir.Türk Ticaret Kanununun 4. Maddesinde , bu kanundan doğan hukuk davalarının ticari dava sayıldığı, aynı Kanunun 5. Maddesinin ikinci fıkrasında , bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu Kanunun 4. Maddesi hükmünce ticari sayılan davalara ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.Türk Ticaret Kanununun 3. Maddesinde , "Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir." düzenlemesi getirilmiştir.TTK'nın 14. Maddesine göre " bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir." Aynı Kanunun 17.
@@ -43,6 +47,8 @@ Vergi Usûl Kanununun 177. maddesinde “Birinci Sınıf Tüccarlar” sayılmı
 
 ## Adana BAM 3. HD 2024/2990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094539900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece asıl ve birleşen davanın reddine karar verilmiştir.
 
 …
@@ -50,6 +56,8 @@ Vergi Usûl Kanununun 177. maddesinde “Birinci Sınıf Tüccarlar” sayılmı
 Kaza sonrasında malul kalan şahıs, çarpan aracın trafik sigortasının olmamasından dolayı davacı kurum aleyhine .... Asliye Hukuk Mahkemesi ve ... Asliye Ticaret Mahkemesinde tazminat davası açmıştır. Yapılan yargılamalar sonucunda davaların kabulüne karar verilmiş, karardan doğan alacaklar ve bakiye karar harcı davacı tarafından ödenmiş, davacı ödemiş olduğu bakiye karar harcı ile alacağın tahsili için davalılar hakkında Güvence Yönetmenliğinin 14-16 maddesine istinaden ... İcra Müdürlüğünün ... ve ... esas sayılı dosyaları ile ilamsız icra takibine girişmiş ancak davalı/borçlu şirketin itirazı üzerine icra tabinin durdurulmasına karar verilmiş, bunun üzerine itirazın iptali talebiyle eldeki dava açılmıştır.
 
 ## İstanbul BAM 3. HD 2024/2712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073211800)
 
 Dava, Ticaret Mahkemesi'nde açılmış, mahkemece "uyuşmazlığın ticari nitelik arz etmediği" gerekçesi ile görevsizlik kararı verilmiş olmakla, bu aşamada halli gereken hususun mahkemenin görevine ilişkindir.
 
@@ -60,9 +68,13 @@ Ancak, gerçek kişi olan bir tacir, işlemi yaptığı anda bunun ticari işlet
 
 ## İzmir BAM 23. HD 2024/2672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108881500)
+
 Demirci Asliye Hukuk Mahkemesince, Yargılama sırasında Adalet Bakanlığı'nın teklifi üzerine Hakimler ve Savcılar Genel Kurulu'nun 07/07/2021 tarihli 608 numaralı, 08/07/2021 tarihli ve 31535 sayılı Resmi Gazete'de yayımlanan kararı ile Manisa Asliye Ticaret Mahkemesi kurulduğu, yargı çevresinin Manisa ilinin mülki sınırları olduğu ve iş bu kararın 01/09/2021 tarihinden itibaren uygulanmaya başlanmasına karar verilerek faaliyete başlama tarihi belirlendiği, yapılan açıklamalar ve tüm dosya kapsamı birlikte değerlendirildiğinde, davanın itirazın iptali davası olduğu, ticari dava niteliğindeki işbu davanın görülmesinde mahkemenin görevli olmadığı gerekçeleriyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2024/2583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075921700)
 
 Dava, Sermaye Piyasası Kanunundan Kaynaklanan (İtirazın İptali) ilişkindir.
 
@@ -75,6 +87,8 @@ Ve K.) Yapılan bu açıklamalar ışığında somut uyuşmazlığa gelindiğind
 Şirketleri Kanunun'dan 06.12.2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanunundan 20.06.2013 tarihli ve ... sayılı Ödeme ve Menkul Kıymet Mutabakat Sistemleri Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkındaki Kanun'dan Kaynaklanan ve asliye ticaret mahkemesinin görev alanına giren ticari davalara ve ticari nitelikteki çekişmesiz yargı kapsamında gelecek işlerde kararda belirtilen mahkemeler ihtisas mahkemesi olarak görevlendirilmiştir.Somut olayda dava konusu uyuşmazlık; davacının yatırım amaçlı forex işlemleri için gönderilen paranın davalı tarafından iade edilmediği gerekçesi ile yapılan takip bakımından itirazın iptaline ilişkin olduğu, dolayısıyla taraflar arasındaki uyuşmazlığın, madde kapsamındaki SPK işlelerinden kaynaklanmadığı, bu haliyle uyuşmazlığın HSK kararında belirtilen davalardan olmadığı anlaşıldığından davanın ilk açıldığı mahkeme olan İstanbul 10. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 3. HD 2024/2485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067264800)
 
 Dava, İİK 67 maddesine dayalı itirazın iptaline ilişkin olup alacak kaçak elektrik tüketim bedelinden kaynaklanmaktadır.
 
@@ -89,16 +103,22 @@ Yukarıda belirtilmiş olduğu üzere, haksız fiile dayalı davalarda alacağı
 
 ## İstanbul BAM 3. HD 2024/2481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067342900)
+
 Davacı tarafından sunulan kaçak tespit tutanağı, faturanın takdiri delil niteliğinde olduğu, kaçak kullanım türü ve yerinin niteliği, süresi, hesaplamada esasalınacak diğer unsurlar yönünden ispat yükünün davacı üzerinde olduğu noktasında duraksama yoktur.İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahke- menin ''alacağın varlığı hakkında kanaat edinmiş olması'' yeterli olduğu hususu yukarıda açıklanmıştır. Somut uyuşmazlıkta;1.Davacı... çalışanları tarafından davalı/borçlunun kullanımında bulunan ve tamirhane olarak faaliyet gösteren "....
 Bahçelievler/İstanbul" adresinde yapılan denetimler sonucu ,tesisatta ölçüm gerçekleştiren .... marka, ... seri numaralı sayacın laboratuvar muayenesine tabii tutulmak üzere 23.08.2022 tarihinde söküldüğü ve yerine yeni bir sayaç takıldığı, sökülen sayaca ait laboratuvar muayenesi sonucunda sayacın gerilim (besleme) devresinin arızalı olduğu ve optik haberleşme sağlanamadığından bahisle ,laboratuvar muayene sonucuna istinaden davalı/borçlu adına 24.08.2022 tarihli ve ... numaralı kaçak elektrik kullanım tespit tutanağı tanzim edildiği, elektriğin kesildiği, tespit sırasında davalının mahalde hazır olduğu,ancak imzadan imtina ettiğine dair açıklamaya yer verildiği,2. Bilahare iş bu tutanak gereğince 05.09.2022 son ödeme tarihli, 43.835 kWh karşılığı 149.300,91 TL tutarında kaçak faturası tahakkuk edildiği, söz konusu fatura son ödeme tarihinde ödenmediğinden bahisle davalı aleyhine ... sayılı takip dosyası üzerinden icra takibi başlatıldığı, 3. Dava konusu borç nedeniyle borçlu aleyhine ....sayılı dosyaları üzerinden ödeme emri gönderildiği, borçlunun bizzat ibraz ettiği dilekçede: "tarafıma açılan davanın imza attığım polis karakolundaki tutanak ile ilgisi yoktur.
 Bu nedenle davayı kabil etmiyorum. Açılan dava gerçeği yansıtmıyor, söz konusu borç faturası sahtedir. Kimliğimle ilişiklendirilip fatura yazılmasını kabul etmiyorum. Mahkemenin polis karakolundaki tutanağı görmesini istiyorum" şeklinde itirazda bulunduğu, icra müdürlüğü'nce takibin durdurulmasına karar verildiğinden itirazın iptali talebiyle eldeki davanın açıldığı ,4.
 
 ## İstanbul BAM 3. HD 2024/2379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071278500)
+
 Maddesinde; "Tüketici, fatura tutarını 10 günlük ödeme süresi içerisinde ödemediği takdirde ödenmeyen fatura tutarına 6183 sayılı Amme Alacaklarının Tahsil UsulüHakkında Kanun'un 51. maddesine göre belirlenen gecikme zammı oranına göre günlük olarak gecikme bedelini hesaplayarak KDV'si ile birlikte fatura düzenleyecektir” hükmü yer aldığı,yine aynı sözleşmesinin 6.4. Maddesinde; “Ödemenin 30 gün gecikmesi halinde tedarikçi tüketicinin elektriğini kestirecektir” hükmü yer aldığı, Elektriğin kesilmemesi nedeniyle davalının borcunu ödemesi temin edilememiş ve borçlarının aşırı derecede birikmesine neden olduğundan müterafik kusurlu olduğu ,Yargıtay kararı gereğince faturalarının son ödeme tarihlerinden elektriğin kesilmesi gereken tarihlere kadar faturaların gecikme zamları 6183 sayılı yasanın 51.
 Maddesine göre 016,80 zam oranıyla , elektriğin kesilmesi gereken tarihlerden takip tarihine kadar gecikme zamları; yasal faiz oranıyla hesaplandığı, takip tarihi itibariyle tespit edilen alacak miktarının 42.071,23 TL olduğu, hesaplanmış,ayrıca işlemiş faiz,takip vekalet ücreti gibi alacak kalemleri hesaplanmıştır.Davacı tarafça davada ,davalının asıl alacak kısmı 42.176,52 TL asıl alacak yönünden itirazın iptali istenmiş olup, takip tarihi itibarıyla asıl alacak miktarının 42.176,52 TL olduğu anlaşılmıştır.Davalı şirketin elektrik abonesi olduğu,bu sebeple borçtan sorumlu bulunduğu açık olmakla,davalı tarafın asıl alacağa itirazı haksız olmakla, bu yönlere ilişkin istinaf sebepleri de yerinde görülmemiştir.Böylece ,mahkemece talep durumu dikkate alınarak verilen kararda maddi vakıa ve hukuki denetim yönlerinden usul ve hukuka aykırılık bulunmadığı anlaşılmakla, davalı tarafın istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2024/2368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066070400)
 
 Maltepe-İstanbul adresindeki işyerinde “kurumun sisteminde kayıtlı sayaçtan geçirilmeksizin, harici bir hat çekmek suretiyle ve ölçümsüz şekilde” kaçak elektrik tükettiği kurum görevlilerince tespit edilerek borçlu şirret hakkında 07.11.2023 tarih ve ... seri numaralı tutanak tutulmuştur. Tutulan bu tutanaktaki tespitler dikkate alınarak 975.724,06TL.bedelli Kaçak Elektrik Tahakkuk Hesabı çıkarılarak faturalandırıldığı, talep konusu alacak vadesi gelmiş bir alacak olduğu, yargılamanın temel dayanağı, davalının haksız fiil eylemi olan kaçak elektrik tüketilmesi eyleminden kaynaklı olarak müvekkilinin zarar görmesi olduğu, Kaçak elektrik tüketiminin bir haksız fiil olduğu, bu yönüyle davalı/borçlu TBK.nun 49 ve devamı maddelerindeki haksız fiil hükümlerinden dolayı müvekkiline karşı sorumludur. Haksız fiil sorumluluğunda, haksız fiilin işlendiği tarihte zarar gerçekleşmiş olup haksız fiiliden kaynaklı zararın ödeme vadesi haksız fiilin işlendiği tarihidir. Yani haksız fiilin işlendiği tarihte alacak muaccel olup zarar gören tarafından talep edilebilecektir. Kaldı ki; düzenlenen fatura davalı/borçluya bildirilmiştir. Alacağın vadesi geçmiş olduğu halde borç ödenmemiştir.
 Bu nedenle ihtiyati haciz şartları gerçekleşmiştir. Tüm beyanlarımız ve dosyada mevcut tüm belgeler dikkate alındığında yaklaşık ispat koşulunun gerçekleştiği sabittir. Yaklaşık ispat kesin ispat değildir. Alacağın varlığını göstermeye yeterli somut veri ve delil bulunmakta olup sunulan belgeler yaklaşık ispat koşulu içen yeterlidir. Tutulman tutanakların Yönetmelik gereğince tutulan tutanaklar olması nedeniyle bu tutanaklar yaklaşık ispat koşulu için yeterlidir. Talep konusu sadece fatura olmayıp tutanak, tahakkuk, fotograf, video, kaçak elektrik tüketimi ve diğer belgeler talep konusunun dayanağını oluşturmaktadır. Bu durum dikkate alındığında yaklaşık ispat koşulunun gerçekleştiği " şeklindeki istinaf sebepleri ile kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir.HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; derdest dava , itirazın iptali talebine ilişkindir.
@@ -107,6 +127,8 @@ Bu nedenle ihtiyati haciz şartları gerçekleşmiştir. Tüm beyanlarımız ve 
 Davaya konu tutanağın, bir özel hukuk tüzel kişisi olduğu tartışmasız olan davalı şirkette hizmet akdiyle çalışan görevliler tarafından düzenlenmiş olduğu gözetildiğinde, 6100 sayılı Kanun'un 204. maddesinin ikinci fıkrasında hüküm altına alınan belgelerden olmadığı tartışmasızdır. Eş söyleyişle, kaçak elektrik tutanağı, aksi sabit oluncaya kadar geçerli belgelerden değildir. ( Yargıtay 3. Hukuk Dairesi'nin 21.10.2021 tarihli ve 2021/4894 E., 2021/10580 K. sayılı kararı da aynı yöndedir.) Buna göre yapılan değerlendirmede; abonelik ve fiili kullanım durumlarının yargılamada tesbit edileceği, ,mevcut dosya kapsamına göre bu aşamada yaklaşık ispat koşulunun sağlanmadığı ,bu sebeple ihtiyati haciz talebinin reddine karar verilmesinde usul ve hukuka aykırılık bulunmadığından davacının istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2024/2246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062685000)
 
 Dava, asıl davada kaçak elektrik kullanım bedelinden kaynaklanan borç nedeniyle menfi tespit, birleşen davada ise aynı alacağa dayalı takibe vaki itirazın iptali talebine ilişkindir.
 

@@ -48,6 +48,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2021/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720109700)
+
 Davacı vekili dava dilekçesinde; davalı banka ile dava dışı ... arasında 100.000TL limitli genel kredi sözleşmesi imzalandığını, davacının bu sözleşmede kefil olarak yer aldığını ve taşınmazına ipotek tesis edildiğini, dava dışı ...'in sözleşme gereğince 50.000TL kredi kullandığını ve borcunu 10.03.2011 tarihinde ödeyip tamamlayarak kredi ilişkisini sonlandırdığını, bunun üzerine davacının bankaya kefillikten vazgeçtiğine ilişkin ihtarname gönderdiğini, bu tarihten sonra davalı bankanın dava dışı ... Hafriyat İnş.
 
 …
@@ -66,6 +68,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686776900)
+
 Davacı vekili; davalı Bankanın yan kuruluşu tarafından müvekkili ve eşi adına iradesi dışında 12 adet bireysel emeklilik sözleşmesi oluşturularak müvekkilinden anılan sözleşmeler kapsamında katkı payı ve benzeri ödemelerin alındığını, şikâyet üzerine davalı Banka tarafından şifahen taahhütte bulunulmasına rağmen sorunun giderilmediğini, hatalı işlemlere ilişkin olarak müvekkili aleyhine ... 3.
 
 …
@@ -83,6 +87,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2015/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112994600)
+
 Davacı banka vekili, Karşıyaka Asliye Ticaret Mahkemesi'nin 2008/349 Esas sayılı dosyasında müvekkili ile dava dışı B. Ltd. Şti. arasında yapılan genel kredi sözleşmesini davalı H..
 
 …
@@ -99,7 +105,9 @@ S O N U Ç : Asıl ve birleşen davacı banka vekilinin temyiz itirazlarının k
 
 ## Yargıtay HGK 2015/792 K.
 
-Mahkemece, taraflar arasındaki sözleşmenin 19.maddesinin haksız şart niteliğinde olduğu kanaatine varılarak; davanın kabulü ile, davacının Şişli 1. İcra Müdürlüğünün 2009/40601 takip sayılı dosyası nedeni ile davalı bankaya rehnin paraya çevrilmesi yolu ile yapılan 33.807,66.-TL asıl alacak olmak üzere toplam 39.409,55.-TL borçlu bulunmadığının tespiti ile takibin iptaline, %40 icra inkar tazminatı isteminin reddine, dava konusu 34 TF 7225 plaka sayılı araç üzerindeki rehnin kaldırılmasına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111709900)
+
+Mahkemece, taraflar arasındaki sözleşmenin 19.maddesinin haksız şart niteliğinde olduğu kanaatine varılarak; davanın kabulü ile, davacının Şişli 1. İcra Müdürlüğünün 2009/40601 takip sayılı dosyası nedeni ile davalı bankaya rehnin paraya çevrilmesi yolu ile yapılan 33.807,66.-TL asıl alacak olmak üzere toplam 39.409,55.-TL borçlu bulunmadığının tespiti ile takibin iptaline, %40 icra inkar tazminatı isteminin reddine, dava konusu ... plaka sayılı araç üzerindeki rehnin kaldırılmasına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
 
 …
 
@@ -114,6 +122,8 @@ Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde; davacın�
 S O N U Ç : Davalı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2005/652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77010900)
 
 Davalı, davacının henüz temerrüde düşmediği için hesabın kat edilmediğini bankalarına vaki müracaatın ise 4822 sayılı kanunun geçici 1. maddesinin kapsamı dışında olması nedeniyle kabul edilmediğini ileri sürerek davanın reddini dilemiştir.
 

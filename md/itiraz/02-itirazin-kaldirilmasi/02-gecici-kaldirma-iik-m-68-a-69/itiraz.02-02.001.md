@@ -40,11 +40,15 @@ Davalı vekili; istirdat talebinin bir yıllık hak düşürücü süre içinde 
 
 ## Yargıtay HGK 2025/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200915000)
+
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında;
 İİK'nın 170/3. maddesinin göndermesiyle uygulanması gereken aynı Kanun'un 68/a-4. maddesi uyarınca HUMK'nın 309/1. maddesinin karşılığı olan HMK'nın 211/1-a maddesi uygulanamayacağından icra hakiminin bilirkişi incelemesi yaptırması ve bilirkişinin de öncelikle tatbike elverişli daha önce atılmış başka imzalarla karşılaştırma yapması, gerek duyuyorsa kendi huzurunda yeniden yazı yazılması ve imza atılmasını istemesi gerektiği, bilirkişinin yapacağı incelemenin öncelikle başka belgelerdeki imzalarla karşılaştırma şeklinde olacağı ve kendi huzurunda atılmasına gerek duyması hâlinde bu imzalarla karşılaştırmayı daha sonra yapabileceği, somut olayda rapor düzenleyen bilirkişinin el yazısı – imza ve sahtecilik uzmanı olduğu, Kanunun aradığı koşulları taşımasına rağmen bu kişilerden alınan raporlar yeterli sayılmayarak incelemenin yapılacağı ortam, kullanılacak aletler ve teknik incelemenin yöntemi gibi tamamen bilimin konusuyla ilgili olan yeni sınırların getirilmesinin 6754 sayılı Bilirkişilik Kanunu'nun aramadığı yeni şartların bu kişiler hakkında ihdas edilmesi sonucunu doğurabileceği, somut olayda bilirkişi incelemesi Kanun'daki düzenlemeye uygun yapılmış olup rapor içeriğinden
 gerekli karşılaştırmanın yapıldığı, benzerliklerin tespit edildiği ve imzanın kişiye ait olduğuna ilişkin sonucun net biçimde ortaya konulduğu anlaşıldığından direnme kararının uygun olduğu görüşü ileri sürülmüş ise de bu görüş Kurul çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2023/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919401500)
 
 1.2004 sayılı Kanun'un “İtirazın kesin olarak kaldırılması” başlıklı 68 inci maddesinin birinci fıkrasında; “Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilamsız takip yapılamaz.” hükmü yer almaktadır.
 
@@ -57,6 +61,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2019/555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520420100)
+
 Somut olayda, borçlu icra mahkemesine başvurusunda itiraz dilekçesi ekinde, mukayese imzalarının bulunduğu belge asıllarını sunmuş, yargılamada da bu belgelerin asıllarını dosyaya ibraz etmiştir. Yukarıda belirtilen yasa hükmü ve açıklamalar gözetilerek, mahkemece; borçlunun mukayese imzalarının bulunduğu mevcut belgeler ile bilirkişi incelemesi yaptırılarak sunulan mukayese imzaların istiktaptan beklenen amaca ulaşmaya yarar olup olmadığı belirlenmeden, borçlunun tatbika medar imzalarının alınması gerektiğinden bahisle mazeretsiz gelmediği için İİK'nın 68/a-5 maddesi uyarınca imzaya itirazın geçici olarak kaldırılması yönünde yazılı şekilde hüküm tesisi isabetsizdir..."
 
 …
@@ -65,6 +71,8 @@ Yerel mahkemece; borçluya çıkartılan tebligatta İİK'nın 68/a-2-5 maddesi 
 
 ## Yargıtay HGK 2017/1356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382488100)
+
 İİK'nun 170/3. maddesinde kambiyo senetlerine mahsus haciz yolu ile başlatılan takipler yönünden imza incelemesinin ne şekilde yapılacağı hakkında İİK'nun 62. ve 68/a. maddelerine atıf yapılmıştır. İİK'nun 68/a-5. maddesine göre mazerete dayanmaksızın borçlunun hazır bulunmaması halinde mahkemece başka bir cihet tetkik edilmeksizin itirazın muvakkaten kaldırılmasına karar verileceği ancak bu karar için keyfiyetin davetiyeye yazılması gerektiği öngörülmüştür. İhtarlı davetiyenin borçlu asile (şirket yetkili temsilcisine) gönderilmesi gerekip, vekili tarafından senetteki imzanın şirketin yetkili temsilcisine ait olduğunu kabul edip etmediği hususunda beyanda bulunmak üzere kesin süre verilerek sonuca gidilmesi mümkün değildir.
 
 …
@@ -72,6 +80,8 @@ Yerel mahkemece; borçluya çıkartılan tebligatta İİK'nın 68/a-2-5 maddesi 
 SONUÇ: Şikâyetçi-borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113175100)
 
 Dava, İİK’nun 269/a maddesine dayalı, kesinleşen takip nedeniyle tahliye istemine ilişkindir.
 
@@ -91,6 +101,8 @@ S O N U Ç : Davalı/kiracı vekilinin temyiz itirazlarının kabulü ile, diren
 
 ## Yargıtay HGK 2008/237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16544900)
+
 İtirazın kaldırılması teknik anlamda bir dava olmayıp, borçlunun itirazı ile duran ilamsız icra takibine yine ilamsız icra prosedürü içinde devam edilmesini sağlayan bir yoldur. İlamsız icranın amaç edindiği çabukluk ve basitlik ilkelerini gerçekleştirmek üzere, alacaklıya borçlunun itirazını İcra Mahkemesi'nde çabuk ve basit şekilde kaldırma olanağı tanınmak üzere düzenlenmiştir.
 
 Alacaklıya bu olanak tanınırken, borçlunun savunma olanağının da tehlikeye sokulmaması için alacaklının alacağını yalnız 2004 sayılı İcra ve İflas Kanunu'nun 68 ve 68/a maddelerinde sayılan belgelerden biri ite ispat edebilmesi kuralı benimsenmiştir. Buna karşılık, borçlu da itirazını kural olarak yalnız belge ile ispat edebilir ve bu ispat olanağının da borçluya tanınması gerekir.
@@ -100,6 +112,8 @@ Alacaklıya bu olanak tanınırken, borçlunun savunma olanağının da tehlikey
 Sonuç: Direnme kararının yukarıda gösterilen nedenlerden dolayı HUMK'nın 429. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay HGK 2008/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16724500)
 
 Dava, itirazın kaldırılması istemine ilişkindir.
 
@@ -115,6 +129,8 @@ Sonuç: Davacı/alacaklı vekilinin temyiz itirazlarının kabulü ile, direnme 
 
 ## Yargıtay 12. HD 2025/6922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186640600)
+
 Borçlular aleyhine başlatılan genel haciz yolu ile örnek 7 ilamsız icra takibinde; borçlular vekilinin takip dosyasına sunduğu 28.05.2024 tarihli itiraz dilekçesi ile borcun tamamına ve tüm fer’ilerine itiraz ettiği, alacaklı tarafından itirazın kaldırılması istemiyle İcra Mahkemesine başvurulduğu, İlk Derece Mahkemesince, borçluların adi yazılı belgedeki imzaya itiraz etmediği, yalnızca borca itiraz ettiği, bu haliyle dayanak belgenin İİK 68/a maddesinde sayılan imzası inkar edilmeyen borç ikrarını içeren senet olduğu ve adi yazılı senedin taraflar arasında kesinleştiği gerekçesiyle itirazın kaldırılması davasının kabulüne ve borçlular aleyhine icra inkar tazminatına hükmedildiği, borçlular tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, takip dayanağı belgenin kayıtsız şartsız borç ikrarını içeren bir belge olmadığı gerekçesi ile İlk Derece Mahkemesi kararının kaldırılmasına, davanın reddine karar verildiği görülmüştür.
 
 …
@@ -122,6 +138,8 @@ Borçlular aleyhine başlatılan genel haciz yolu ile örnek 7 ilamsız icra tak
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile Denizli Bölge Adliye Mahkemesi 1. Hukuk Dairesi’nin 22.04.2025 tarih ve 2025/531 E. - 2025/562 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2024/7801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095290400)
 
 Yukarıda açıklanan madde hükmünde, icra mahkemesince, İİK’nın 68/a maddesinin 4. fıkrasına göre yapılacak bir imza incelemesi neticesinde tarafların tazminatla sorumlu tutulacakları düzenlendiğinden ve mahkemece bir imza incelemesi yapılmaksızın başka bir mahkemeden aldırılan bilirkişi raporu dikkate alınarak sonuca gidildiğinden borçlunun tazminat ile sorumlu tutulması isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından Bölge Adliye Mahkemesi kararının kaldırılması ve ilk derece mahkemesi kararının düzeltilerek onanması gerekmiştir.
 
@@ -131,6 +149,8 @@ Borçlunun temyiz itirazlarının kısmen kabulü ile Ankara Bölge Adliye Mahke
 
 ## Yargıtay 12. HD 2023/2772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924735400)
+
 Alacaklı tarafından genel haciz yolu ile ilamsız icra takibine başlandığı, örnek 7 numaralı ödeme emrinin tebliği üzerine borçlu vekilinin icra dairesine verdiği dilekçesinde, borca ve fer'ilerine itiraz ettiği, bunun üzerine, alacaklı vekilinin, borçlunun itirazı ile duran takibin devamını sağlamak amacıyla itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece, sunulan belgelerin İİK'nın 68/a maddesinde sayılan belgelerden olmadığı gerekçesiyle davanın reddine , tazminat talebinin reddine karar verildiği, şikayetçi alacaklının istinaf başvurusunun da Bölge Adliye Mahkemesince esastan reddine karar verildiği görülmüştür.
 
 …
@@ -138,6 +158,8 @@ Alacaklı tarafından genel haciz yolu ile ilamsız icra takibine başlandığı
 SONUÇ : Şikayetçi alacaklının temyiz itirazlarının reddi ile sonucu doğru olan İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesinin 30.06.2022 tarih ve 2021/3266 E-2022/2323 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddesi uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2022/5299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783822000)
 
 Buna göre, mahkemece yaptırılan bilirkişi incelemesi sonucunda belge altındaki imzanın borçluların eli ürünü olduğu belirlendiğine ve dayanak belge İİK’nun 68/a maddesindeki belgelerden olduğuna göre İİK’nun 68/a maddesi gereğince itirazın muvakkaten kaldırılmasına karar verilmesi gerekirken yazılı şekilde itirazın kaldırılması yönünde hüküm tesisi isabetsizdir.
 
@@ -147,6 +169,8 @@ SONUÇ : Borçluların temyiz isteminin kısmen kabulü ile yukarıda yazılı n
 
 ## Yargıtay 12. HD 2021/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636667000)
+
 Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine başvurusunda, takip konusu bononun alacaklı tarafa 12.09.2012 tarihli “kiraya verene yapılan ödemeler” başlıklı belge ile 15.11.2012 tarihli kira sözleşmesinin teminatı olarak verildiğini ileri sürerek takibin iptalini talep ettiği, mahkemece, davanın kabulüne karar verildiği, kararın alacaklı tarafından temyiz edilmesi üzerine alacaklı tarafın imza inkarında bulunduğu 12.09.2012 tarihli belgede İİK 169/a-3 maddesi göndermesiyle uygulanması gereken İİK 68/a maddesi uyarınca imza incelemesi yapılması gerektiğinden bahisle kararın Dairemizin 04/10/2016 tarihli 2016/9989 E. 2016/20487 K. sayılı ilamı ile bozulduğu, mahkemece, bozmaya uyulduğu, yapılan imza incelemesi üzerine davanın reddine karar verildiği görülmektedir.
 
 …
@@ -154,6 +178,8 @@ Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icr
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2020/3433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593428400)
 
 İpoteğin paraya çevrilmesi yoluyla ilamlı icra takibinde borçluların; hesap kat ihtarına süresinde itiraz ettiklerini, dolayısıyla alacak kesinleşmediği nedenle icra emri gönderilemeyeceğini ve borçlarının bulunmadığını ileri sürülerek icra emrinin iptali ve takibin geri bırakılması talebiyle icra mahkemesine başvurdukları, ilk derece mahkemesince; takibe konu kredinin tüketici kredisinden kaynaklanmadığı nedenle takibin usule uygun olduğu belirtilerek istemin reddine karar verildiği; kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesi'nce; borçlular tarafından hesap kat ihtarnamesine süresi içinde itiraz edildiğinin kabulü ile, dava dilekçesinde borca açıkça itiraz edilmediği nedenle alacaklının alacağını İİK'nın 68/a maddesi gereğince ispat etmesi gerekmediğinden bahisle gerekçe değiştirilerek, istinaf talebinin esastan reddedildiği, kararın borçlular tarafından temyiz edildiği görülmüştür.
 
@@ -163,6 +189,8 @@ SONUÇ : Davacılar vekilinin temyiz itirazlarının kısmen kabulü ile, Antaly
 
 ## Yargıtay 12. HD 2019/5785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499914400)
+
 Kambiyo senetlerine mahsus haciz yolu ile başlatılan takiplerde imzaya itiraz, İİK.’nun 170. maddesinde düzenlenmiş olup, bu maddenin üçüncü fıkrasında, icra mahkemesince imza incelemesinin aynı Kanun'un 68/a maddesinin dördüncü fıkrasına göre yapılması gerektiğine işaret edilmiştir. İİK.’nun 68/a maddesinin dördüncü fıkrasında; “İmza tatbikında Hukuk Usulü Muhakemeleri Kanunu'nun bilirkişiye ait hükümleri ile 309. maddesinin 2., 3. ve 4. fıkraları ve 310, 311 ve 312. maddeleri (şimdi ise HMK madde 211/b, 208/2, 217) hükümleri uygulanır” düzenlemesi öngörülmüştür.
 
 …
@@ -171,10 +199,14 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2018/5845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427792100)
+
 Söz konusu hükümler bir arada değerlendirildiğinde kambiyo senetlerine mahsus haciz yolu ile takipte imza itirazının incelenmesinde mahkemenin borçluya isticvap için meşruhatlı davetiye tebliğ ettirmesi davetiye tebliğine rağmen borçlunun mazeretsiz olarak duruşmaya gelmemesi halinde başkaca bir inceleme yapılması gerekmeksizin imza itirazının reddine karar verilmesi gereklidir. İİK'nun genel haciz yolu ile takipte takibe dayanak belge altındaki imzaya itiraz halinde icra mahkemesinde yapılan itirazın geçici kaldırılmasında İİK'nun 60/3., 68/a maddeleri uyarınca borçluya isticvap için meşruhatlı davetiye zorunludur. Kanun koyucu kambiyo senetlerine mahsus haciz yolu ile takipte bu kuraldan ayrılması için bir sebep yoktur. İİK'nun 68/a-5'in ikinci cümlesi ile İİK'nun 170/3. maddesinin yollaması ile İİK'nun 68a/4 fıkrasında yazılı HMK 211. maddesine göre borçlunun isticvabının zorunlu olduğu görülmektedir.
 Söz konusu Kanun hükümleri, borçlunun karşılaştırmaya elverişli imzaları içeren belgeler olması halinde bu belgeler üzerinden bilirkişi incelemesi yapılması, bu imza örneklerinin rapor tanzimine yeterli olmaması halinde borçlunun İİK'nun 68a/5. maddesine göre isticvap edilmesi sureti ile imza ve yazı örneklerinin alınarak bilirkişi incelemesi yapılması şeklindeki yoruma elverişli değildir.
 
 ## Yargıtay 3. HD 2018/2456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419726800)
 
 Davacı; davalı aleyhine başlatılan icra takibine haksız itiraz nedeniyle takibin durduğunu ileri sürerek, itirazının iptali ile takibin devamına ve alacağın %20’sin den az olmamak üzere icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -198,9 +230,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğin
 
 ## Yargıtay 12. HD 2017/9209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363672600)
+
 Yukarıda da belirttiğim üzere isticvap ile istiktap kavramları birbirinden farklıdır. İcra mahkemesi imza incelemesini İİK 170/b yollaması ile aynı Kanunun 70. maddesine göre duruşma yaparak incelenmesi zorunlu olup borçlu asile gönderilecek duruşma davetiyesinin de İİK 68/a-5 maddesi ile ve HMK 211. maddesinde yazılı meşruhatın yazılması zorunludur. Mazeret bildirmeden duruşmaya gelmeyen borçlu hakkında icra mahkemesince başkaca bir muamele yapılmadan itirazın; reddine karar verilmesi gerekir. Somut olayda borçlu asile meşruhatlı davetiyenin 17.3.2016 tarihinde adresinde tebliğ edildiği borçlunun 14.04.2016 tarihli duruşmaya gelmediği görülmektedir. Bu durumda mahkemece imza itirazının reddine karar verilmesi gerekirken genel haciz yolu ile takipler için uygulanması gereken İİK 68/a-5 maddesi uyarınca itirazın muvakkaten kaldırılmasına karar verilmesi isabetsizdir. Mahkeme kararının bu gerekçe ile bozulması gerekirken yazılı gerekçe ile bozulması yönündeki Dairemizin sayın çoğunluğunun görüşüne katılamıyorum.
 
 ## Yargıtay 8. HD 2017/7791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362637000)
 
 Davacı, 20.12.2013 tarihinde başlatmış olduğu icra takibi ile ödenmediği iddia olunan kira bedellerinin davalılardan tahsilini talep etmiştir. Davalılara ödeme emrinin 23.12.2013 tarihinde tebliğ edilmesinden sonra, borçlular vekili tarafından süresinde ve 27.12.2013 tarihinde takibe itiraz edilmiştir. Davaya dayanak icra takip dosyası içerisinde, davalı borçluların, itiraz dilekçelerinin, davalı alacaklıya tebliğ edildiğine dair herhangi bir bilgi ve belgeye rastlanmamıştır.
 
@@ -214,6 +250,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2017/7696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387795400)
+
 Davalılar vekili, müvekkilinin icra takibine yaptığı itirazın kaldırılması için davacı tarafından dava açıldığını ve davanın derdest olduğunu, davacının gönderdiği kat ihtarına itiraz edildiğini, kat ihtarının kesinleşmediğini, icra takibi ile talep edilen akdi faiz ve temerrüt faizlerinin fahiş olduğunu ve başlangıç tarihlerinin tespit edilemediğini, alacak likit olmadığını savunarak davanın reddi ile davacı aleyhine %40 icra inkar tazminatına karar verilmesini istemiştir.
 
 Mahkemece yapılan yargılamaya göre, İİK'nın 68/a maddesinde yer alan belgelere sahip alacaklının itirazın kaldırılması yerine itirazın iptali davası açabileceği, ancak itirazın kaldırılması yoluna başvurduktan sonra itirazın iptali davası açmakta hukuki yararı bulunmadığı, itirazın iptali davası açılması için itirazın kaldırılması davasının kesinleşmiş olması gerektiği gerekçesiyle dava şartı yokluğundan davanın usulden reddine karar verilmiş,hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -226,6 +264,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 20. HD 2016/9053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281892900)
+
 Dava, davacı tarafından davalı borçlu aleyhine yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -236,6 +276,8 @@ Somut olayda; alacaklı, icra dosyasına yapılan itirazın iptali istemi ile ic
 
 ## Yargıtay 12. HD 2016/7612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221022900)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine başvurarak imzaya itiraz ettiği, mahkemece, borçlu asilden imza örnekleri alınması için İİK'nun 170. maddesi göndermesiyle 68/a maddesi uyarınca tebliğ edilen meşruhatlı davetiyeye rağmen borçlunun duruşmalara katılmadığı gerekçesi ile davanın reddine ve İİK'nun 170/3. maddesinin yollamasıyla aynı Kanun'un 68/a maddesi uyarınca %10 para cezası ile mahkumiyetine karar verildiği anlaşılmaktadır.
 
 …
@@ -243,6 +285,8 @@ Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yol
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Çorum İcra Hukuk Mahkemesi'nin 07.07.2015 tarih ve 2015/109 E. - 2015/346 K. sayılı kararının hüküm bölümünün (1.) maddesinin para cezasına ilişkin “ve İİK. 170/3 maddesi göndermesi ile İİK.68/a uyarınca alacağın %10'u tutarında para cezasına mahkumiyetine, para cezasının hazineye irad kaydına” şeklindeki cümlenin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2016/6521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237620000)
 
 İİK'nun 78/2. maddesinde “Haciz istemek hakkı, ödeme emrinin tebliği tarihinden itibaren bir sene geçmekle düşer. İtiraz veya dava halinde bunların vukuundan hükmün katileşmesine kadar veya alacaklıyla borçlunun icra dairesinde taksit sözleşmeleri yapmaları halinde taksit sözleşmesinin ihlaline kadar geçen zaman hesaba katılmaz.” düzenlemesi yer almaktadır. Aynı maddenin dördüncü fıkrasına göre ise, haciz talebi kanuni müddet içinde yapılmaz veya geri alındıktan sonra bu müddet içinde yenilenmezse dosya işlemden kaldırılır. Alacaklının ödeme emrinin tebliği tarihinden itibaren bir yıl içerisinde haciz istemesi yeterli olup, yeniden haciz isteyebilmesi için borçluya yenileme emri tebliği ve harç yatırılması gerekmez.
 
@@ -253,6 +297,8 @@ Kanunun 78/2. maddesinde belirtilen “itiraz” kavramından icra mahkemesine �
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/8586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176791700)
 
 Çekten sorumluluğun doğması için keşidecinin isminin değil, imzasının bulunması yeterlidir. Somut olayda, keşideci olduğu ileri sürülen borçlu İbrahim'in çekteki keşideci imzasını inkar ettiğine göre, İİK. 68/a maddesi uyarınca mahkemece imza incelemesi yaptırılarak oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde itirazın kaldırılması isteminin reddi doğru değildir.
 

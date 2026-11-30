@@ -54,6 +54,8 @@ HMK'nın 353/1.a.4 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kara
 
 ## İstanbul BAM 3. HD 2026/880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202967600)
+
 Davalı vekili cevap dilekçesinde özetle; 20/03/2023 tarihinde davacı borçluya ait mahalde davalı kurum kaçak ekipleri tarafından yapılan kontrollerde dağıtım sistemine müdahale ederek ayrı bir hat çekmek suretiyle sayaçtan geçirilmeksizin kaçak elektrik kullanıldığını tespit edildiğini, borçlu yan adına ... seri nolu kaçak elektrik tutanağı tanzim edildiğini, tesbit ve tahakkukta hata bulunmadığını beyanla, haksız ve mesnetsiz davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -125,6 +127,8 @@ Fıkrasında, alacağın bir kısmının dava edilmiş olması durumunda üç bi
 
 ## İstanbul BAM 12. HD 2026/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205028800)
+
 TBK'nın 117. maddesine göre; muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer. Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle ... borçlu temerrüde düşmüş olur. Somut olayda da 26/09/2012 tarihli ödeme belgesinde açıkça kalan bedelin 27/09/2012 tarihinde ödeneceği kararlaştırılmış olmakla,ayrıca bir temerrüt ihtarına gerek olmaksızın davalının belirlenen vadede temerrüde düştüğünün kabulü gerekmektedir. HMK'nın 323. maddesi gereğince başvurma, karar ve ilam harçları da yargı giderlerindendir. HMK'nın 326. maddesine göre ise, kanunda yazılı haller dışında yargılama giderlerinde aleyhine hüküm verilen taraf sorumludur. Somut olayda da davanın kısmen kabulüne karar verilmiş olmakla, davacılar tarafından ödenen peşin harçların davalıdan tahsiline karar verilmesi yerindedir. İİK’nın 67. maddesi uyarınca, itirazın iptali davasında borçlunun itirazında haksızlığının belirlenmesi ve alacağın likit olması halinde, istem varsa borçlu aleyhine icra inkar tazminatına hükmedilir.
 Likit bir alacaktan söz edilebilmesi için, ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi gerekmektedir. Bu kapsamda takip ve dava konusu alacak davalı tarafından imzalanan sözleşmeden kaynaklandığından, alacak likittir.Davalının itirazının da haksız olduğu anlaşılmakla, davacı yararına icra inkar tazminatına hükmedilmesinde isabetsizlik görülmemiştir. Diğer yandan kötü niyet tazminatına hükmedilebilmesi için, davacının takipte haksız olması yanında kötü niyetli olduğunun da kanıtlanması gerekmektedir. Ancak somut olayda davacının asıl alacağı tam olarak, işlemiş faiz bakımından ise 145,98-TL'si dışında itirazın iptaline karar verilmiştir.
 Bu cüzi miktar bakımından alacaklının takipte kötü niyetli olduğu kabul edilemez ise de, bu hususta olumlu olumsuz bir karar verilmediği anlaşılmakla, yapılan hata/eksiklik yeniden yargılama yapılmasını gerektirmediğinden, davalı vekilinin istinaf başvurusunun kabulüne, hükmün kaldırılmasına, yeniden hüküm verilerek itirazın kısmen iptaline, davacı yararına icra inkar tazminatına hükmedilmesine, davalının koşulları bulunmayan kötüniyet tazminatı isteminin reddine" karar verilmiştir.
@@ -149,6 +153,8 @@ Davalı vekilinin istinaf başvurusunun HMK.'nın 353/1-b.1 maddesi gereğince e
 
 ## İstanbul BAM 44. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209584100)
+
 Noterliği'nin ... yevmiye numaralı ve 12.12.2019 keşide tarihli ihtarıyla ihtarname keşide edip gönderildiğini, Mahkemenin usul ve yasaya aykırı olarak bilirkişilerin görev tanımı aşarak müvekkili tarafından yapılan takibin hukuki nitelendirmesine dayanarak davanın kısmen kabulüne karar vermesinin hatalı olduğunu, -Davacının, müvekkili şirket ile imzaladığı sözleşme ile fesih yetkisini kabul ettiğini ve müvekkili şirketin uğrayacağı zarar ve masrafı ödemeyi garanti ettiğini, takip açıldıktan sonraki süreçte sözleşmenin haklı nedenle feshedildiğinin ispatlandığını, 09.10.2019 tarihli Faktoring Sözleşmenin "Teminat ve Ödeme Vasıtaları ile Takas Mahsup Hakkı " başlıklı VII. Bölümün 5.
 
 Maddesinde;"“Taraflar Şirket’e verilen ve verilecek teminatların ve/veya bedellerinin, Şirket nezdinde mevcut ve ileride doğacak tüm faktoring işlem bedellerinin, AFL (Azami Faktoring Limiti)’ni ve BİL (Borçlu İşlem Limiti)’ni aşan alacak bakiyelerinin/tahsil olunan alacak bakiyelerinin, çek ve senet bedellerinin, kur farkı ve sair her türlü nedenle doğmuş ve doğacak tüm alacaklarının Şirket’e rehinli olduğunu, bunların Müşteri ve Borçluların mevcut ve ileride doğacak tüm alacaklarının Şirket’e rehinli olduğu bunların doğmuş ve doğacak Şirket nezdindeki tüm borçlarının teminatını teşkil edeceğini, Şirket’in herhangi bir yazılı ve sözlü teminat ve onaya ihtiyaç duymaksızın belirtilen tüm alacakları, Şirket nezdinde doğmuş ve doğacak tüm borçlara mahsup etmeye tek başına yetkili olduğunu beyan, kabul ve taahhüt ederler" hükmü uyarınca davacı ödeme güçsüzlüğü ve acz hali durumunda müvekkilin fesih yetkisini kabul ettiğini,-Müvekkili şirket tarafından hiçbir şekilde fazladan para tahsil edilmediğini, tahsil edilen tutar çekler dolayısıyla müvekkili şirketin uğradığı zarardan ibaret olup fazlası mevcut olmadığını,kıymetli evrakta mücerretlik ilkesi uyarınca, senetlerin sebepten mücerret
@@ -162,6 +168,8 @@ olduğu gözetildiğinde müvekkili alacağının bulunduğunu,-Yerel Mahkeme m�
 Usûl ve yasaya uygun İstanbul ... Asliye Ticaret Mahkemesi'nin .../12/2023 tarih ve 2021/.. E., 2023/... K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206361800)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı adına Gebze İcra Müdürlüğünün 2023/23900 Esas ve 2023/26363 Esas dosyası üzerinden girişilen icra takibine itirazımız üzerine alacaklı tarafından açılmış bulunan itirazın iptali davasının reddi gerektiğini, Gebze İcra Müdürlüğünün 2023/23900 Esas ve 2023/26363 Esas sayılı dosyasıyla başlatılan takip haksız ve kötü niyetli olduğunu, davalının davacıya herhangi bir borcu olmadığını, davalı şirket bütün ödemelerini zamanında yaptığını ve aynı zamanda Türkiye'nin her yerinde hizmet verdiğini, ayrıca davalı firmanın tanınırlığı göz önüne alındığı takdirde somut olayın tamamen karalama kampanyasından ibaret olduğunu, vadesi gelmeyen bir borca icra takibi başlatılmayacağı gibi sadece davalının tanınırlığı hesabıyla bu açıklamada bulunulması haksız rekabete yol açacağı davranış teşkil ettiğini, davacı tarafın yapmış olduğu paylaşım neticesinde davalı tarafla bütün ticari ilişkilerini haklı nedenlerle sonlandırıldığını, davacı tarafın haksız ve kötü niyetli olarak ikame ettiği iş bu davanın reddine, karar verilmesini talep etmiştir.
 

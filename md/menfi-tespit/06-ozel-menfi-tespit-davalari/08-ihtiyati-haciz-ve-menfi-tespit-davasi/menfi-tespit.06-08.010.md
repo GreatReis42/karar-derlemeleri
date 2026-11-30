@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2021/21 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622321400)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava ; ihtiyati haciz istemine ilişkin olup; istinaf konusu ihtiyati hacze itirazın reddine dair ek karar hakkındadır. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İcra ve İflas Kanunu’nun 265/1. hükmüne göre, “Borçlu kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.” Bu hüküm uyarınca ihtiyati hacze itiraz nedenleri, ihtiyati haczin dayandığı sebepler, mahkemenin yetkisi ve teminat ile sınırlandırılmış olup, bunların dışındaki hususlardan dolayı ihtiyati hacze itiraz edilemez. Bu nedenle İİK.’nun 265. maddesi kapsamında olmayan ancak bir menfi tespit davasında dinlenebilecek nedenlerden dolayı ihtiyati hacze itiraz edilemeyeceğinden ilk derece mahkemesi kararı yerinde olup istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - İtiraz eden borçlu yanların istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE 2- Alınması gereken 59 …
 
 ## İstanbul BAM 16. HD 2020/2323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620542700)
 
 GEREKÇE:Dava, İİK'nun 72.maddesi uyarınca açılan menfi tespit davasıdır. Dairemiz önüne gelen uyuşmazlık ise ihtiyati haciz talebinin reddi kararına yöneliktir. Davacı taraf, davalı tarafça yapılan takip sırasında taşınmazların satıldığı ve davalının alacağına karşılık Kadıköy'deki bir taşınmaz ile Antalya'daki aracın davalıya satıldığını, satılanların üzerine tedbir konulmasını istemiş, bu talebin mahkemece reddedilmesi üzerine istinaf incelemesi için dosya dairemize gelmiş olup dairemizce yapılan inceleme sonunda 03/06/2020 tarihli, 2020/545 Esas, 2020/874 Karar sayılı kararla ihtiyati haciz talebinin değerlendirilmesi yönünden dosyanın mahkemesine iadesine karar verilmiş, karar sonrası ilk derece mahkemesince yaklaşık ispat koşulu gerçekleşmediği gerekçeleriyle talebin reddine karar verilmiş, kararı davacı vekili istinaf etmiştir. Bilindiği üzere ihtiyati haciz müessesesi İİK'nun 257 vd. maddelerinde düzenlenmiştir. Buna göre ihtiyati haciz kararı verilebilmesi için alacağın rehinle temin edilmemiş olması ve vadesinin gelmiş olması gerekir. Ayrıca muaccel olmayan alacaklar yönünden ise borçlunun mal kaçırma girişiminde bulunması gerekir.
 Somut olay bakımından yapılan değerlendirmede, İİK'nun 257 vd. maddelerinde düzenlenen ihtiyati haciz kararı verilebilmesi için gerekli şartların bulunmadığı kanaatine varılmış olup davacı vekilinin istinaf taleplerinin yerinde olmadığı anlaşılmıştır. Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen davacı vekilinin istinaf talebinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -35,12 +39,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 
 
 ## İstanbul BAM 16. HD 2020/2203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616654600)
+
 GEREKÇE: Dava, İİK'nun 72.maddesi uyarınca açılan menfi tespit davasıdır. Dairemiz önüne gelen uyuşmazlık ihtiyati tedbir taleplerinin reddi kararına yöneliktir. Davacı taraf, hem icra takibinin durdurulması yolunda, hem de davalı tarafın takip dayanağı çekle ilgili olarak verilen ihtiyati haciz nedeniyle alınan teminat üzerine ihtiyati tedbir kararı verilmesini istemiştir. Eldeki dava icra takibinden sonra açılan menfi tespit davası olup ilk derece mahkemesi kararında da isabetle belirtildiği üzere, icra takibinden önce açılan menfi tespit davalarında İİK'nun 72/2 maddesi uyarınca icra takibinin durdurulması yolunda ihtiyati tedbir kararı verilebileceğinden bu yöne ilişkin istinaf talebi yerinde değildir. Öte yandan yine ilk derece mahkemesinin kararında isabetle belirtildiği üzere HMK'nun 389/1 maddesi uyarınca sadece uyuşmazlık konusu üzerinde ihtiyati tedbir kararı verilebileceğinden ve davalı tarafça talep edilen ve mahkemece verilen ihtiyati haciz kararının teminatı olan para işbu davada uyuşmazlık konusu olmadığından, davacı vekilinin bu yöne ilişkin istinaf talebi de yerinde değildir.
 Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen davacı vekilinin istinaf talebinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/2168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615085500)
 
 Davalı vekili cevap dilekçesinde özetle; Bakırköy ... İcra Müdürlüğünün ...
 
@@ -55,9 +63,13 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başvu
 
 ## İstanbul BAM 16. HD 2020/947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578973200)
+
 G E R E K Ç E: Menfi tespit davasında tedbir talebine konu bonolar, davacılar tarafından Küçükçekmece 3. Asliye Hukuk Mahkemesinin 2019/633 Esas sayılı dosyasından verilen 28/11/2019 tarihli ihtiyati haciz kararının infazı sırasında davacılar tarafından düzenlenerek verilmiş ve taraflar arasında aynı tarihli protokol imzalanmıştır. Küçükçekmece 3. Asliye Hukuk Mahkemesinin 2019/633 Esas sayılı davada ise, davacı ... Ltd. Şti. Tarafından davalı borçlu ... ve 3. Şahıs davalı ... aleyhine, İİK 283/2 maddesi gereğince Gebze ... İcra Müdürlüğü'nün ... Esas sayılı dosyası alacağı ile sınırlı olarak tazminat davası açılmış ve ihtiyati haciz kararı verilmiştir. Davacılar vekilinin bonoların davacıların iradesi sakatlanarak ve ıztırar halinden faydalanılarak alındığı ve bonoların geçersizliğine dair iddialarının yargılamayı gerektirdiği, yaklaşık ispat koşullarının oluşmadığı gözönüne alınarak, ilk derece mahkemesince tedbir talebinin reddine karar vermesinin yerinde olduğu kanaatiyle, davacılar vekilinin istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2020/874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578850600)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE :Dava menfi tespit istemine ilişkindir.Davacı yan İstanbul .... İcra Müdürlüğü'nün ... Esas sayılı dosyasında takibe konu edilen bono ilgili olarak borçlu bulunmadığının iddia etmekte, davalı yan ise alacaklarının mevcudiyetini savunmaktadır.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.İlk derece mahkemesince ihtiyati tedbir şartlarının oluşmadığı, zira ihtiyati tedbir talep edilen malvarlığının eldeki davanın konusunu teşkil etmediğini karara bağlamıştır.Davacının talebi menfi tespit davası olmakla ve takip devam ettiği nedenle taşınmaz satışının yapıldığı ve taşınmazın davalı yanca satın alındığı ve bu taşınmazların üçüncü kişilere devir ve temlikinin önlenmesi talep edilmektedir.Taşınmazlar eldeki davanın konusunu teşkil etmediği için, davacı yanın talebinin ihtiyati haciz mahiyetinde bir talep olduğu kabul edilmeli ve dosyada ihtiyati haciz talebinin şartlarının bulunup bulunmadığı hususunda inceleme yapılmalıdır.
 Mahkemece bu yönde bir inceleme yapılmadığı ,davacının istemlerinin aynı zamanda ihtiyati haciz talebi mahiyetinde olduğu görülmekle, bu yönde de dosya incelenerek talep hakkında bir karar verilmesi gerekirken eksik inceleme ile karar verildiği anlaşılmakla talebin ihtiyati haciz şartları açısından değerlendirilerek bir karar verilmesi için dosyanın ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
@@ -66,12 +78,16 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başv
 
 ## İstanbul BAM 16. HD 2020/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577261400)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE :Dava haciz esnasında yapılan protokol ve protokole göre düzenlenip verilen senetlerden dolayı borçlu bulunmadığının tespiti istemine ilişkindir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava temeli protokol ve senetlerin hata, müzayaka ve ikrah altında imzalandığı hukuki nedenine dayalıdır.Maddi vakıaya ilişkin olmak üzere benzer konularda aynı tanıkların başka mahkemelerce dinlenildiği ve ifadelerinin dosyaya celbedildiği anlaşılmaktadır.Yine protokolün düzenleniş amacını açıklayan davalı yanın beyanlarına göre; Bursa 2. Asliye Ticaret Mahkemesi'nin 2013/141 D.İş sayılı dosyasından alınan ihtiyati hacizde alacaklının dava dışı ... olduğu, yani ... ile ilgisinin bulunmadığı hususu beyan edilse de, bu dosya alacağının da davalı ...'ya temlik edildiğine dair temlikname de dosyaya ibraz edilmiştir.
 Protokole konu edilen tüm takiplerin davalı ... takipleri hakkında olduğu ,davacının haciz tutanağınını yırtıldığına ilişkin yazılı kanıt sunamadığı, protokolü icra dosyaları borcu hakkında kendisinin düzenleyerek davalı yana verdiği, alacaklı ...'ya borçlu bulunmadığının tespiti yönündeki isteminin yerinde olmadığı, borçlu vekilinin kendi iç ilişkisi nedeni ile de olsa davacı açısından husumet yöneltilemeyeceği nedenle ,ilk derece mahkemesi kararı yerinde görülmekle istinaf başvurusunun reddine karar verildi.
 
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1-Davacı yanın istinaf başvurusun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE 2-54 …
 
 ## İstanbul BAM 13. HD 2020/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582683300)
 
 DELİLLERİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Talep, taraflar arasındaki sözleşme gereğince, davacının edimini yerine getirmesine rağmen, davalının edimini yerine getirmediği, davacı tarafından sözleşme gereği davalıya teminat olarak verilen 30 Kasım 2019 tarihli 600.000 $ bedelli çekle ilgili olarak İİK 72 Maddesine göre açılan menfi tespit davasında İİK.nun 72.maddesi uyarınca ihtiyati tedbir istemine ilişkindir. Mahkemece, 28/11/2019 tarihli ara kararı ile; '' Davacı taraf yönünden ihtiyati tedbir isteminin kabulü ile, isteme ve davaya konu ... Bankası Dolayoba Girişimci Şubesine ait ... Seri No.lu 30.11.2019 tarihli ve 600.000,00 USD bedelli çekin % 15'i tutarında olan 517.500- TL davacı tarafça yatırılacak nakit ya da sunulacak kesin ve süresiz nitelikte teminat mektubu niteliğindeki teminat karşılığında dava sonuna kadar;
 İcra takibinin dava tarihinden sonra yapılması halinde, İİK'nun 72 (2) maddesi uyarınca takibin durdurulmasına, İcra takibinin dava tarihinden önce yapılmış olması halinde ise, İİK' nun 72 (3) maddesi uyarınca icra veznesine giren paranın alacaklıya ödenmesinin durdurulmasına, Davalı tarafça ihtiyati haciz kararı alınması halinde, ihtiyati haciz işlemlerinin durdurulmasına, ''karar verimiştir.Davalının itirazı üzerine, İlk Derece Mahkemesi 22/01/2020 tarih ve 2019/681 Esas sayılı ara kararı ile; Davalı vekilinin ihtiyati tedbire itirazının reddine, karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -82,10 +98,14 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının her iki istinaf başvu
 
 ## İstanbul BAM 13. HD 2020/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579113600)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; bankacılık işlemi sayılan "maaş ödeme sözleşmesi" kapsamında yapılan icra takip alacağından İİK.'nın 72. maddesi uyarınca borçlu olmadığının tespiti ve ihtiyati tedbir talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nin 21/06/2019 tarih ve 678 sayılı kararı ile düzenlenen iş bölümünün 12, 13 ve 14. Hukuk Dairesi iş bölümü 4. bendine göre; Bankacılık Kanunu, Ticari İşletme Rehni Kanunu, Sermaye Piyasası Kanunu, 5684 sayılı Sigortacılık Kanunu ve 5941 sayılı Çek Kanunu'ndan kaynaklanan alacak davaları sonucu verilen hüküm ve kararların istinafen inceleme görevi Dairemize ait olup ve yine Ortak Hükümler bölümünün 3. maddesine göre; "Asıl davayla ilgili ihtiyati haciz ve ihtiyati tedbir taleplerine ilişkin kararların inceleme görevi, asıl davaya bakacak olan daireye aittir." hükmü ile 16. Hukuk Dairesi iş bölümü 2/c. bendine göre; Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları istinaf inceleme görevi dairemize ait olmayıp 16.
 Hukuk Dairesi'ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi'ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2020/444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619460700)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan duruşma sonucunda, talep dışı şirketler hakkında konkardato kararı verilmiş olmasının kambiyo senedinde aval veren borçlular hakkında ihtiyati haciz istemeye engel bir durum olmadığı, kambiyo senedinin teminat senedi mahiyetinde olmasının kambiyo senedi olma vasfını etkilemeyeceği, aval veren sıfatına haiz borçluların avalden kaynaklı borcu için bir ipotek verildiği, rehin tesis edildiğine dair bir delil de sunulmadığı, yine itiraz eden borçlunun bonodaki imzaların müvekkillerine ait olmayabileceği yolundaki itirazının açılacak bir menfi tespit davasında incelenebileceği gerekçeleriyle ihtiyati hacze itirazın reddine karar verilmiştir.
 
@@ -97,6 +117,8 @@ GEREKÇE:Talep, kambiyo senedine dayalı ihtiyati haciz istemine ilişkindir. İ
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1-İhtiyati hacze itiraz edenler vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576181900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İstanbul 18. Asliye Ticaret Mahkemesi 10/05/2019 tarih ve 2019/360 D.İş Esas - 2019/385 Karar sayılı Ek Kararı ile; " ...
 
@@ -110,6 +132,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-İhtiyati haciz talep eden alacakl
 
 ## İstanbul BAM 12. HD 2020/115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570439700)
+
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; 569.310-TL alacağın %15 oranında teminat karşılığı borçlunun yedinde veya üçüncü şahısta olan menkul ve gayrimenkul mallarını ve alacaklarıyla diğer haklarının borca yeter miktarının ihtiyaten haczine karar verilmiştir.
 
 …
@@ -120,6 +144,8 @@ GEREKÇE: Talep İİK 265. maddesi uyarınca ihtiyati hacizin itiraz üzerine ka
 HÜKÜM :Yukarıda açıklanan nedenlerle: Muteriz vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/91 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598372500)
 
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesince, lehdar/borçlu şirketin ticaret unvanını ... A.Ş. olarak değiştirdiği, sicilden terkin edilmediği, önceki ihtiyati hacizde, değişik iş dosyasında alınan tedbir ve sonrasında açılan menfi tespit davasında, karşı tarafın lehdar/ borçlu şirket ...
 
@@ -132,6 +158,8 @@ KARAR: Gerekçesi yukarıda açıklanan nedenlerle; 1-İtiraz edenlerin istinaf 
 
 ## İstanbul BAM 16. HD 2019/2529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543640400)
+
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece; Kambiyo senetlerinin illetten mücerret olduğu, senetteki alacağın aksinin aynı kuvvet ve mahiyetteki delillerle kanıtlanması gerekmediği, davacı tarafça bu yönde herhangi bir delil ibraz edilemediği belirtilerek davanın reddine, davacının kötü niyetli olduğu kesin olarak tespit edilemediğinden tazminat isteminin reddine karar verilmiştir.
 
 …
@@ -142,6 +170,8 @@ GEREKÇE:Dava, menfi tespit ve istirdat istemine ilişkindir.Mahkemece davanın 
 HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 12. Asliye Ticaret Mahkemesi'nin 15/11/2016 gün ve 2015/215 Esas, 2016/631 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2019/2381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538010400)
 
 İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, davanın kabulüne, davacı-borçlunun İAA ... İcra Müdürlüğünün ...
 
@@ -154,6 +184,8 @@ HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayıl�
 
 ## İstanbul BAM 16. HD 2019/2179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533958700)
+
 İLK DERECE MAHKEMESİNİN KARARI:Bakırköy 5. ATM'nin 04/04/2019 tarihli ara kararıyla; yaklaşık ispat kuralları kapsamında icra takibine ve menfi tespit davasına konu bononun sahte olarak düzenlendiği ihtimali bulunduğundan davacı tarafın tedbir talebinin kısmen kabulü ile %15 teminat karşılığında icra takibinin bulunduğu aşama itibariyle tedbiren durdurulmasına karar verilmiştir.
 
 …
@@ -163,12 +195,16 @@ Hukuk Muhakemeleri Kanunu'nun 341/1. addesi hükmüne göre ilk derece mahkemele
 
 ## İstanbul BAM 16. HD 2019/1828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525239300)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE :İlk derece mahkemesi, itiraz tarihinde açılmış bir dava bulunmadığından mahkemenin itiraza bakmakla görevli olduğu, senedin unsurlarının tam olduğu ve teminat senedi olduğuna ilişkin bir ibare olmadığı ve ayrıca ileri sürülen itiraz sebeplerinin İİK 265. maddesindeki sayılan itiraz nedenlerinden hiç birisine girmediğinden tüm itirazların reddine karar verilmiştir.Usul yönünde yapılan incelemede; ihtiyati hacze itiraz tarihinin 09.03.2019 oluşu ve menfi tespit davasının ise bu itirazdan sonra olmak üzere 28.03.2019 tarihi olduğundan itirazı incelemeye ihtiyati haczi veren mahemenin görevli olduğu, kambiyo senedine dayalı olarak alınan ihtiyati haciz yönünden İİK 257/2 maddesinin koşullarının aranmayacağı , teminat miktarına ilişkin olarak mahkemece karar oluşturulmamış olmakla birlikte bu hususun istinaf sebebi yapılmadığı, ihtiyati haczi kararında ve murafaa sonrası verilen ek kararda haksız çıkan tarafa maktu ücreti vekalet takdirinin doğru ve yerinde olduğu ,istinaf eden yanın diğer istinaf sebeplerinin ise İİK 265. maddedeki sınırlı olarak sayılan sebeplerden hiç birisine girmediği ilk derece mahkemesi kararında bir isabetsizlik bulunmadığı
 anlaşılmakla istinaf talebinin reddine karar vermek gerekmiştir.
 
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - İtiraz eden borçlu vekilinin istinaf sebepleri yerinde görülmediği ve ilk derece mahkemesinin kararında usul ve esas yönünden bir isabetsizlik bulunmadığı nedenle istinaf isteminin HMK. 353/ b (1) maddesi uyarınca ESASTAN REDDİNE 2 - Harç peşin yatırılmış olmakla ayrıca harç alınmasına yer olmadığına 3- İstinaf giderlerinin istinaf eden yan üzerinde bırakılmasına 4-Duruşmasız incelenmiş olmakla ücreti vekalet takdir ve tayinine yar olmadığına Dair; dosya üzerinde yapılan inceleme sonucu HMK 362 1/f uyarınca KESİN OLMAK ÜZERE ve oy birliği ile karar verildi . 23/09/2019 …
 
 ## İstanbul BAM 16. HD 2019/1812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526315200)
 
 İLK DERECE MAHKEMESİNİN KARARI:Mahkemenin 19/10/2018 tarihli duruşmasında ihtiyati haciz kararında itirazın reddine karar verilmiştir. Mahkeme, gerekçeli kararında; İtiraz eden vekilinin menfi tespit davasına bakan Bakırköy 6.
 

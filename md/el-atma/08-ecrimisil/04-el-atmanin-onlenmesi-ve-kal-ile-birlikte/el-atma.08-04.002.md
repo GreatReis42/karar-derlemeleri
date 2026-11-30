@@ -204,7 +204,7 @@ Davacı - karşı davalı vekili dava dilekçesinde;... ilçesi ...Kasabası 285
 
 …
 
-Davalı - karşı davacı ... Arslan vekili cevap ve karşı dava dilekçesinde; davanın reddini talep ettiklerini ve ayrıca asıl dosya davacısının ...'nın müvekkili olan davalı - karşı davacı ...'a ait Afyonkarahisar ili... ilçesi ...Beldesi...t Mahallesi Köyiçi Mevkiinde bulunan 277 ada 86 parsel ... taşınmazın tahminen 18,97 m2'lik ve 0.46 m2'lik kısmına yapmakta olduğu haksız müdahalenin önlenmesi, kal (karşı davalının hiçbir bedel talep etmeksizin ve arazi üzerinde taştığı binanın karşı davacının evine ve taşınmazına zarar vermeden eski haline getirilmesine) ecrimisil istemli dava açtıklarını, ecrimisil alacağına ilişkin davayı 6100 ...
+Davalı - karşı davacı ... vekili cevap ve karşı dava dilekçesinde; davanın reddini talep ettiklerini ve ayrıca asıl dosya davacısının ...'nın müvekkili olan davalı - karşı davacı ...'a ait Afyonkarahisar ili... ilçesi ...Beldesi...t Mahallesi Köyiçi Mevkiinde bulunan 277 ada 86 parsel ... taşınmazın tahminen 18,97 m2'lik ve 0.46 m2'lik kısmına yapmakta olduğu haksız müdahalenin önlenmesi, kal (karşı davalının hiçbir bedel talep etmeksizin ve arazi üzerinde taştığı binanın karşı davacının evine ve taşınmazına zarar vermeden eski haline getirilmesine) ecrimisil istemli dava açtıklarını, ecrimisil alacağına ilişkin davayı 6100 ...
 
 …
 
@@ -212,7 +212,7 @@ Ancak; Bölge Adliye Mahkemesince, karşı davanın değerinin, elatmanın önle
 
 …
 
-Davacı - karşı davalı ... Kılıçkaya vekilinin, temyiz itirazlarının yukarıda (V.C.3.2) nolu bentte açıklanan nedenlerle kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının "Karşı dava değeri olan 2.849,54 TL üzerinden hesap edilecek nispi vekalet ücreti, maktu vekalet ücretinin altında kaldığından karar tarihindeki Avukatlık Asgari Ücret Tarifesi’nin 13. maddesi uyarınca, 9.200,00 TL vekalet ücretinin asıl davacı ...'dan alınarak karşı davacıya verilmesine" yönündeki 11 nci bendinin hükümden çıkarılmasına ve hükmün, bu şekilde DÜZELTİLEREK ONANMASINA …
+Davacı - karşı davalı ... vekilinin, temyiz itirazlarının yukarıda (V.C.3.2) nolu bentte açıklanan nedenlerle kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının "Karşı dava değeri olan 2.849,54 TL üzerinden hesap edilecek nispi vekalet ücreti, maktu vekalet ücretinin altında kaldığından karar tarihindeki Avukatlık Asgari Ücret Tarifesi’nin 13. maddesi uyarınca, 9.200,00 TL vekalet ücretinin asıl davacı ...'dan alınarak karşı davacıya verilmesine" yönündeki 11 nci bendinin hükümden çıkarılmasına ve hükmün, bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 7. HD 2023/5636 K.
 
@@ -246,7 +246,7 @@ Tarafların yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve k
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980912300)
 
-Davacılar vekili, dava dilekçesinde; dava konusu 269 ada 5 parsel ... taşınmazın taraflara onların murisi olan ... Bekçi’den intikal ettiğini, dava konusu taşınmazın üç katlı bina vasfı ile tapuya kayıtlı olduğunu, alt katının iş yeri niteliğinde olduğunu, üst katlarının ise bizzat davalı tarafından kullanılmakta olduğunu, tüm uyarılara rağmen müvekkillerinin payına düşen kullanım ve kira bedellerinin müvekkillerine ödenmediğini, öte yandan taşınmazın müvekkilleri tarafından kullanılmasının engellendiğini belirterek davalının el atmasının önlenmesini ve 2013 ilâ 2017 yılları için payına düşen toplamda 45.000,00 TL ecrimisil bedelinin dava tarihinden işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
+Davacılar vekili, dava dilekçesinde; dava konusu 269 ada 5 parsel ... taşınmazın taraflara onların murisi olan ...’den intikal ettiğini, dava konusu taşınmazın üç katlı bina vasfı ile tapuya kayıtlı olduğunu, alt katının iş yeri niteliğinde olduğunu, üst katlarının ise bizzat davalı tarafından kullanılmakta olduğunu, tüm uyarılara rağmen müvekkillerinin payına düşen kullanım ve kira bedellerinin müvekkillerine ödenmediğini, öte yandan taşınmazın müvekkilleri tarafından kullanılmasının engellendiğini belirterek davalının el atmasının önlenmesini ve 2013 ilâ 2017 yılları için payına düşen toplamda 45.000,00 TL ecrimisil bedelinin dava tarihinden işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 
 …
 

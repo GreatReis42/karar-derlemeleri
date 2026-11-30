@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/1685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152435100)
+
 Dava, İİK 72 maddesine dayalı menfi tespit ve istirdat talebine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Bu nedenle bilirkişinin raporunda atıf yapılan Yargıtay kararının somut ol
 
 ## İstanbul BAM 15. HD 2025/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187413400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı şirket arasında ticari ilişki olduğunu davalı tarafın düzenlediği 12.10.2020 tarihli 33.156,23 TL lik faturayı kayıtlarına almadıklarını noter kanalı ile faturayı iade ettiklerini çünkü davalı tarafın fatura içeri ürünleri teslim etmediğini, buna rağmen davalı tarafın cari hesap alacağına istinaden 39.627,55 TL lik İstanbul Anadolu 12. İcra Dairesi ... E. sayılı icra takibi başlattığını yasal süresi içinde takibe itiraz ettiklerini, davalı tarafla aralarında derdest olan bir dava ( İstanbul Anadolu 11.
 
 …
@@ -43,6 +47,8 @@ Dairemizdeki davacı ...Müh.Mim.Dan.Ltd.Şti.tarafından açılan istinaf incel
 
 ## İstanbul BAM 15. HD 2025/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185065100)
+
 Asıl dava, taraflar arasındaki eser sözleşmesi uyarınca davacı yüklenici tarafından düzenlenen fatura alacağına ilişkin başlatılan icra takibine davalı iş sahibi tarafından yapılan itirazın iptali, birleşen dava ise; aynı eser sözleşmesinden kaynaklanan ayıp ve eksiz iş sebebiyle davacı iş sahibi tarafından açılan menfi tespit istemine ilişkin olup, mahkemece asıl davanın kabulüne, birleşen davanın reddine dair verilen karara karşı birleşen dosya davacısı vekili tarafından istinaf talebinde bulunulmuştur.Asıl dosyada davacı yüklenici vekili; davalı şirkete ofis dolabı, masa imalatı ve tamirat işleri hizmeti verdiğini, bu hizmet nedeniyle davalı şirkete Seri A, Sıra No ..., 21.08.2019 tarihli 102.400,40 TL bedelli fatura tanzim edildiğini, faturanın davalı şirkete gönderildiğini, davalı şirket tarafından faturadan kaynaklanan borcun 92.639,99 TL'si ödendiğini, bakiye 9.760,41-TL'nin ise ödenmediğini, bakiye kalan 9.760,41 TL’lik borç nedeniyle 03.06.2021 tarihinde davalı şirket aleyhine İstanbul 2. İcra Dairesi’nin ...
 E. sayılı dosyasıyla icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini belirterek; itirazının iptali ile davalının %20’den aşağı olmamak üzere icra inkar tazminatı ödemeye mahkum edilmesini talep ve dava etmiştir. Asıl dosyada davalı iş sahibi vekili; davalı şirket tarafından, davalının hizmeti karşılığı 92.639,99-TL ödendiğini, ödenen ilgili miktarın davacı tarafın 15/07/2019'da belirtmiş olduğu "KDV Dahil 92.488 TL" den dahi yüksek tutar olduğunu, daha sonrasında ilgili firma tarafından belirttiği tekliflere taraflarından onay verilmediğini, ilgili firmadan mobilyalar alınmışsa da; kendilerinden faturanın düzeltilmesinin istendiğini, mobilyaların alındığı dönemde mobilyalardaki teşvik gereği KDV'nin %8 olması gerekirken, davacı tarafça %18 lik bir KDV yükletildiğini, belirterek; davanın reddini talep etmiştir. Birleşen İstanbul 12.
 
@@ -51,6 +57,8 @@ E. sayılı dosyasıyla icra takibi başlatıldığını, davalının takibe hak
 süpürgelikler dışında somut başka bir iş belirtmediği de gözetildiğinde; eksik iş bulunmadığının anlaşıldığı, 28/11/2024 tarihli bilirkişi raporunda süpürgeliklerin yapımında yüklenicinin ayıplı işinin bulunmadığı, nem ve rutubet sebebiyle süpürgeliklerin şiştiğinin tespit edildiği, davalı birleşen davacı, nem ve rutubet ölçümü yapılmadan belirtilen tespite itiraz etmiş ise de, keşif esnasında gösterilen kopan süpürgeliklerin bulunduğu odanın çamaşır odası olduğu, çamaşır yıkanan, kurutulan ve ütülenen bir odada nem ve rutubetin artmasının doğal olduğu ve bilirkişi tarafından yapılan tespitin yerinde olduğu, asıl davada; fatura içeriğinin BA-BS formları ve mutabakat metni ile uyumlu olması gözetilerek; davalı birleşen davacının takipte itirazının yerinde olmadığı, alacağın likit olduğu, birleşen dava yönünden yapılan incelemede ise; yüklenicinin yaptığı işlerde ayıp ve eksik iş bulunmadığı, menfi tespit davasında uygulanan bir tedbir kararı bulunmadığı için İİK md. 72/4 uyarınca tazminata hükmedilmediği, gerekçesi ile; Asıl dava yönünden: davanın kabulüne; İstanbul 2. İcra Müdürlüğü’nün ... Esas sayılı takip dosyasında davalı birleşen davacı borçlunun yaptığı itirazın iptaline …
 
 ## İstanbul BAM 13. HD 2025/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170360600)
 
 Asliye Ticaret Mahkemesi'nde açılmış olan 2017/162 E. sayılı dosyada verilmiş 2020/118 K. sayılı 11/03/2020 tarihli gerekçeli karara ve karara dayanak olan bilirkişi raporunda davalının zararını deliller ile ispat edemediğinin anlaşıldığı ve davacıdan gerçekte bir alacağı bulunup bulunmadığının iş bu dosya kapsamında tespit edilemediği, dava konusu senedin teminat senedi olarak kabul edilmemesi halinde ise; Hakka dayalı temel ilişkinin senette açıklanmamış olduğu, bu sebeple dava konusu senet üzerindeki miktarın kıymetli evrakın mücerretliği ilkesi gereği alacaktan bağımsız olarak davalı tarafından talep edilebileceği, Dosyaya getirtilen yanlara ait tüm deliller, getirtilen icra dosyası, tarafların defter ve belgeleri üzerinde yapılan bilirkişi incelemesi sonucunda düzenlenen rapor ve tüm dosya kapsamından anlaşıldığı üzere;
 Her iki tarafın da imzasını taşıyan dosyaya ibraz edilmiş bir sözleşme bulunmadığı, dava konusu senet üzerinde taraflar arasındaki ticari ilişkiye atıf yapan ve teminat için verildiğini ifade eden bir kaydın da bulunmadığı, yukarıda yer verilen Yargıtay kararları doğrultusunda ispat külfeti altında bulunan davacının dava konusu bononun teminat senedi olduğunu ispatlayamadığı, bu sebeple bononun kambiyo senedi olma vasfını taşıdığı ve bono kapsamındaki borçtan sorumlu olduğu tespit ve rapor edilmiştir. İstanbul 18. Asliye ticaret mahkemesinin 11/02/2020 tarih 2017/162 E. 2020/118 K. Sayılı ilamında davacısının ... davalının ... İşletmeleri Tic . A.Ş. Davanın İstanbul 2. İcra Müdürlüğünün ... esas takip sayılı dosyasında itirazın iptali davası olduğu mahkemece davanın ispat edilmediğinde dolayı davanın reddine karar verildiği anlaşılmıştır. Dosyaya getirtilen yanlara ait tüm deliller, getirtilen icra dosyası, tarafların defter ve belgeleri üzerinde yapılan bilirkişi incelemesi sonucunda düzenlenen rapor ve tüm dosya kapsamından anlaşıldığı üzere; taraflar arasındaki hukuki ihtilafın davalı yanın, 01/09/2016 tarihinde davacı borçlu aleyhine İstanbul 14.
@@ -64,6 +72,8 @@ ispat külfeti altında bulunan davacının dava konusu bononun teminat senedi o
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesi'nin 13/05/2022 tarih ve 2020/9 Esas ve 2022/381 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/1328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175196500)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... Bankası A.Ş. ile dava dışı ...'in kredi sözleşmesi yaptıklarını ve bu kişiye kredi kullandırdıklarını, kendisinin de sözleşmeye müteselsil kefil olduğunu, dava dışı ...'in kredi borcunu ödememesi üzerine şirketin kredi hesaplarının kat edildiğini, bankanın alacağının tahsili için kendisi aleyhine İstanbul 14.
 
@@ -104,11 +114,15 @@ Bankası'nın 06.01.2022 tarihli müzekkere cevabı ekinde davalı banka ile ...
 
 ## İstanbul BAM 3. HD 2025/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135241100)
+
 Bunun dışında asıl davada davacının talebini arttırarak 15/08/2022 tarihli 45.786,89 TL ve 129.773,74 TL bedelli faturalar nedeniyle menfi tespit talebinde bulunduğu anlaşılmıştır.İlk bilirkişi raporuna itiraz nedeniyle alınan yeni bilirkişi raporunda; asıl davada davacı-birleşen davada davalının sözleşmeli, kuruma kayıtlı sayacın giriş sigortasından ek alınarak harici hat vasıtasıyla elektrik enerjisi tüketmek suretiyle kaçak elektrik enerjisi kullanımı yaptığının belirlendiği,kaçak tutanak ve tahakkukunda kurulu gücün ve kaçak elektrik kullanım süresinin kurumca hatalı hesaplandığı belirtilerek davalı kurum ...
 A.Ş'nin 11.203.20 kWh Kaçak Elektrik Tüketim karşılığı 44.824,02-TL ve 3.236,48 kWh Ek Tüketim Karşılığı 8.627,39-TL olmak üzere toplam alacağının 53.451,41-TL olduğu hesaplanmakla, Kaçak elektrik kullanım bedeli olarak asıl dosya davacısı-birleşen dosya davalısının toplamda 53.451,41-TL borçlu olduğu açığa çıktığından, ... tarafından 15/08/2022 tarihli 45.786,89 TL ve 129.773,74 TL bedelli faturalar toplamından yine toplamda 122.109,22 TL fazla olarak tahakkuku yapıldığı görülmekle,asıl davada davacının dava konusu bu iki fatura nedeniyle davalı ...'a 122.109,22 TL borçlu olmadığı ,birleşen itirazın iptali davasında ise davacı ...'ın yine söz konusu 2 fatura nedeniyle GOP İcra Dairesi ... Esas sayılı takip dosyasında 53.451,41 TL asıl alacak 1.024,49 TL faiz ve 184,41 TL faizin KDV'si olmak üzere toplam 54.660,31 TL alacağı bulunduğu ve takibin bu tutar üzerinden devam etmesi gerektiği belirlenmiştir.
 Asıl ve birleşen davada ...'un istinafı ek kararla reddedildiğinden, Dairemizce işlemiş faiz oranı-türü ve icra inkar tazminatı konusunda ayrıca bir istinaf incelemesi yapılmamış, ancak sözleşmede açık hüküm varsa Amme Alacaklarının Tahsiline yönelik faiz oranının uygulanabileceği gibi , yine haksız fiil niteliğindeki kaçak elektrik kullanımında alacağın likit olmadığı ve icra inkar tazminatına hükmedilemeyeceği hususları ise eleştiri mahiyetinde belirtilmekle yetinilmiştir.
 
 ## Ankara BAM 27. HD 2025/1053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173933300)
 
 İlk derece mahkemesince; eser sözleşmesinin; yüklenicinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşme (TBK m. 470) olduğu, eser sözleşmesinde yüklenicinin, üstlendiği edimleri iş sahibinin haklı menfaatlerini gözeterek sadakat ve özenle ifa etmek zorunda olduğu, yüklenicinin özen borcundan doğan sorumluluğun belirlenmesinde de benzer alandaki işleri yüklenen basiretli bir yüklenicinin göstermesi gereken mesleki ve teknik kurallara uygun davranışının esas alınacağı, yüklenicinin kararlaştırılan eseri aksine bir düzenleme yoksa kendisi veya kendi yönetimi altında başka bir kişiye yaptırabileceği (TBK m.
 473), yüklenicinin, sözleşmede kararlaştırılan sürede işe başlamak ve bitirmek zorunda olduğu, taraflar arasında belirtilen sözleşmelerin 6098 sayılı Türk Borçlar Kanununun 470. ve devamı maddelerinde düzenlenen eser sözleşmesi niteliğinde bulunduğu, sözleşme kapsamında davacının iş veren, davalının ise yüklenici olduğu, eser sözleşmelerinde işin tamamlanarak teslim edildiğinin ispatının yüklenicide, iş bedelinin ödendiğinin ispatının ise iş sahibinde olduğu, bu nedenle faturanın tek başına işin yapıldığını yahut teslim olgusunun gerçekleştiğinin kanıtlamaya yeterli olmadığı, yüklenicinin iş bedeline hak kazanabilmesi için eser sözleşme ve ekleri ile fen ve tekniğine uygun olarak tamamlayıp iş sahibine teslim ettiğini ayrıca kanıtlaması gerektiği, dava konusu uyuşmazlığın, taraflar arasında yapılan 21/11/2007, 20/08/2009 ve 02/12/2009 tarihli ve yazılı üç adet eser sözleşmesine dayalı elektrik tesisat işlerinin yapımı işine ilişkin olarak davalı tarafından davacı aleyhine cari hesaba dayanarak başlatılan icra takibi nedeniyle takip edilen miktarda borçlu olmadığının tespiti, bahse konu sözleşmeler nedeniyle tarafların edimlerini sözleşmeye uygun yerine getirip getirmedikleri,
@@ -122,6 +136,8 @@ Taraf vekillerinin istinaf başvurularının 6100 Sayılı HMK.'nın 353/1-b.1 m
 
 ## İstanbul BAM 13. HD 2025/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160962000)
+
 Bankası A.Ş'den davalı ...'nın banka nezdinde hesabı bulunup bulunmadığı hususunun ve var ise 2012 yılından 30/11/2022 tarihine kadar ki hesap hareketlerinin gönderilmesi istenilmiş, Malatya Battalgazi Tapu Müdürlüğü, Malatya Yeşilyurt Tapu Müdürlüğü, Kağıthane Tapu Müdürlüğü, Maltepe Tapu Müdürlüğü, Kartal Tapu Müdürlüğü ve Kırklareli Lüleburgaz Tapu Müdürlüğü'nden Davalı ... üzerine kayıtlı taşınmazların hangi tarihte alınıp hangi tarihte satıldığının ve satış akitleri, istenilmiş, Türkiye Noterler Birliği Başkanlığı'ndan davalı ...'nın 2012 yılından itibaren sahip olduğu aktif ve pasifinde kayıtlı tüm araç bilgileri, İstanbul Ticaret Sicili Müdürlüğü'nden davalı ...' nın 2012 yılından bugüne kadar ortağı olduğu tüm şirketlere ait ticaret sicil kayıtları celp edilmiş, mahkememizce bir mali müşavir ve bir nitelikli hesap uzmanı bilirkişiden oluşan bilirkişi heyetinden tarafların tüm iddia ve savunmaları dikkate alınarak ön incelemede belirlenen uyuşmazlık konusunda ve davalının ekonomik durumunu etkileyen tüm faktörler üzerinde, cezai şart miktarının davalının ekonomik olarak mahvına sebep olup olmayacağı hususunda da inceleme yapmak suretiyle gerekçeli, denetime ve hüküm kurmaya
 elverişli nitelikte rapor alınarak taraflara tebliğ edilmiştir.Dava, hisse devir sözleşmesinden doğan cezai şart alacağının tahsili amacıyla başlatılmış icra takibine vaki itirazın iptali ile takibin devamına karar verilmesi istemine ilişkindir.İtirazın iptali davası, müddeabihi takip konusu yapılmış ve borçlunun itiraz etmiş olduğu alacak olan, normal bir eda (alacak) davasıdır. Yargılama usulü bakımından genel hükümlere tabidir. Takip alacaklısı tarafından takip borçlusuna karşı açılır. Borçlu bu davaya karşı vereceği cevapta ödeme emrine itiraz ederken bildirdiği itiraz sebepleri ile bağlı değildir. Borçlu cevap dilekçesinde itiraz ederken bildirmiş olup olmadığına da bakmaksızın bütün savunma sebeplerini bildirmelidir. Alacaklı bu davada alacağının varlığını 6100 sayılı HMK' ya göre caiz olan her türlü delille ispat edebilir.Mahkememizce İstanbul Anadolu ... İcra Dairesi'nin ... Esas sayılı dosyası celp edilerek, dosya arasındaki tüm kayıt ve belgeler incelenmiştir.
 
@@ -133,6 +149,8 @@ Mahkememizce UYAP üzerinden celp edilip incelenen ve işbu dosya davalısı tar
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173714000)
 
 Davacı vekili dava dilekçesinde; davalı tarafından ... İstanbul 2011-2012 Fuar organizasyanlarında “stand kiralama bedeli” olarak sunmuş bulunduğu hizmet karşılığı kesilen iki adet faturadan dolayı müvekkili aleyhine İstanbul 26. İcra Dairesi'nin ...
 

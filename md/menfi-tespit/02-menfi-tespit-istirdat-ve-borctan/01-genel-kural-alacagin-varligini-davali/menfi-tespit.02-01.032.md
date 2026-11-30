@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661026900)
+
 HMK 190.maddesi uyarınca ispat yükü kanunda özel düzenleme olmadığı taktirde iddia edilen vakaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Menfi tespit davalarında yerleşmiş Yargıtay uygulamaları uyarınca ispat külfeti davalı tarafa aittir. Davaya konu çekler kayıtsız şartsız ödeme taahhüdü içerdiğinden ve davalı tarafça12/07/2012 tarihli çek teslim belgesi ile ..., ... ve ... seri nolu çeklerden, 06/02/2013 tarihli çek teslim belgesi ile 2877 ve 2878 seri numaralı çeklerden dolayı alacağının varlığını, 27/03/2013 tarihli protokol ile protokole konu çeklerden dolayı mevcut 270.000,00 USD alacağının 200.000,00 USD'sini tahsil ettiğini kanıtlamış olup, davalı borcun tamamen sona erdiğini iddia etmesi sebebiyle davanın tamamen kabul edilebilmesi için davacının bakiye 70.000,00 USD'yi ödediğini kanıtlaması gerekmektedir. Davacı tarafça bakiye 70.000,00 USD'yi ödediğine ilişkin hiçbir belge sunmamıştır. Mahkemece kısmi ödeme 200.000,00 USD'nin 12/07/2012 tarihli ilk çek teslim belgesindeki ...
 A.Ş. tarafından keşide edilmiş ... ait 10/01/2013 ödeme tarihli 84.000,00'er TL tutarlı ..., ... ve ... seri nolu çeklerden hangisine veya hangilerine karşılık geldiği tespit edilmeden tüm çeklerden borçlu olmadığının tespitine karar verilmesi doğru olmadığından, davalı tarafın 70.000,00 USD borç bulunduğuna ilişkin istinaf talebinin yerinde olduğu görülmekle kabulü gerekmiştir. 8- Mahkemece davacının davaya konu çeklerden dolayı davalı tarafa borçlu olmadığına karar verilmiş olup, çeklerin davacıya teslimine karar verilmediğinden, davalı tarafın, davacının müvekkiline borcu varken, söz konusu çeklerin davacıya teslimi kabul edildiğinde, kesin borç ikrarı kabul edilen ve kesin delil niteliğindeki çeklere dayanarak davacı kendi ödemediği borç bedellerini keşideciden talep edebilme hakkına sahip olacağına ilişkin istinaf sebebinin yerinde olmadığından reddine karar verilmiştir.9- Dava 84.000,00 TL tutarlı 3 adet çekten dolayı borçlu olmadığının tespitine ilişkindir. Dava değeri 84.000,00 TLx3=252.000,00 TL'dir.
 
@@ -30,6 +32,8 @@ A.Ş. tarafından keşide edilmiş ... ait 10/01/2013 ödeme tarihli 84.000,00'e
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KABULÜ ile, 2-Gebze Asliye Ticaret Mahkemesi'nin 14/07/2017 tarih ve 2015/469 E. 2017/612 K. Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631038300)
 
 …
 
@@ -46,6 +50,8 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başvu
 
 ## İstanbul BAM 13. HD 2021/148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634246500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 18/12/2018 tarih ve 2017/1123 Esas - 2018/1309 Karar sayılı kararında;"...Davacının iddiası ve davalı tarafın savunması , dosyadaki bilgi ve belgeler ve dava konusu konusu uyuşmazlık ile sınırlı olarak yapılan yargılama sonunda ;taraflar arasındaki resmi kayıtlara yansıyan ticari ilişkiye göre, dava konusu senedin -davacının iddiasının aksine-ifa uğruna veya sipariş senedi olarak düzenlenmediği, kıymetli evrak vasfı taşıyan senedin "illetten mücerret olduğu ve kayıtsız şartsız borç ikrarı içerdiği, bedelinin ödendiğine dair delil sunulmadığı gözetilerek,bedelsizlik nedeniyle menfi tespit /istirdat talebini içerir iş bu davanın reddine karar verilip..."gerekçesi ile, Davacının her iki davalı aleyhine açtığı DAVANIN REDDİNE, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -58,6 +64,8 @@ Ancak bu kuralın bazı istisnaları bulunmaktadır. Örneğin menfi tespit dava
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629040100)
 
 Dava; kambiyo senedinden kaynaklı menfi tespit istemine ilişkin olup, uyuşmazlık senedin teminat olarak alınıp alınmadığı, senedin kötü niyetli olarak icra işlemine konu olup olmadığı hususlarına ilişkindir.
 
@@ -76,6 +84,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin isti
 
 ## İstanbul BAM 44. HD 2021/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629033700)
+
 Dava; kambiyo senedinden dolayı borçlu olunmadığının saptanması istemine ilişkin olup,uyuşmazlık hem kambiyo hem de ispat hukuku açısından ispat yükünün kimde olduğu, takibe konu bononun davalı tarafça talil edilip edilmediği hususlarında toplanmaktadır.
 
 …
@@ -90,6 +100,8 @@ Zira davacı borçlu, senedin varlığını kabul etmekle birlikte bir hukuki il
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 11/05/2017 tarih ve 2014/969 E., 2017/492 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/91 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629706800)
 
 Şti'ne ciro edildiği anlaşılmıştır.6102 Sayılı TTK'nun 792.maddesine göre, çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790 ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür. Somut olayda, davacı dava konusu çekin rızası dışında elinden çıktığını iddia etmiş ve çek nedeniyle borçlu bulunmadığının tespitini talep etmiştir. Davalı hamil ise, çeki düzgün ciro silsilesi yoluyla ticari ilişkiye binaen aldığını savunmuştur. Yukarıda anılan yasal düzenleme dikkate alındığında, ispat yükünün davacıda olduğu tartışmasızdır. Davacı, hamilin ancak çeki kötüniyetle iktisap etmiş olduğunu veya iktisapta ağır bir kusuru bulunduğunu ispat etmekle yükümlüdür. Kambiyo senetleri illeten mücerret olup, hamil alacaklı olduğunu ispat etmekle yükümlü değildir.
 Bu kapsamda, hamilin çeki kötüniyetle iktisap etmiş olduğunu veya iktisapta ağır bir kusuru bulunduğunu ispata yarar dosyaya yansıyan herhangi bir bilgi, belge ve delil bulunmadığı, dolayısıyla davacının ispat yükünü yerine getiremediği, İlk Derece Mahkemesince verilen kararda bir isabetsizlik bulunmadığı anlaşılmıştır.Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, ilk derece mahkemesi kararında davanın esasıyla ilgili tarafların gösterdiği hükme etki edecek tüm delillerin toplandığı, kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, kararın usul ve yasaya uygun olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b.1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
@@ -116,6 +128,8 @@ Davalı/takip alacaklısının, menfi tespit davasından önce davacı/takip bor
 
 ## İstanbul BAM 16. HD 2020/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593129400)
+
 …
 
 : Dava; çeke dayalı menfi tespit isteminden ibarettir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Bilindiği gibi ; kambiyo senedine karşı borçlu bulunmadığının tespiti isteminde ispat yükü bunu iddia eden tarafa ait olup; aynı kuvvette delil ile ispatı gerekir.Eldeki davada davacı kabala usulü ( götürü usul) satın aldığı meyvelerin satıcı tarafından kendisine teslim edilmesi gerekeceğini, toplama ve teslim ediminin satıcıya ait olduğunu ve bunu yerine getirmediğini kanıtlamak durumundadır. Sözleşmede bu konuda düzenleme bulunmamaktadır. Toplanan delillere göre yerleşik bir teamülün bulunmadığı gelen çok sayıda cevabı yazıdan anlaşılmış olup; davacı yan tanıkları ürün toplanması mükellefiyetinin davalı alıcıda olduğunu beyan etmiştir.
@@ -126,6 +140,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başv
 
 ## İstanbul BAM 16. HD 2020/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593446800)
+
 …
 
 :Dava takibe konu faturalardan dolayı borçlu bulunmadığının tespiti isteminden ibarettir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.İlk derece mahkemesince davacının davasını kanıtlayamadığı nedenle reddine karar verilmiştir.6100 sayılı HMK.nın 190.maddesine göre, ispat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Menfi tespit davalarında bu yük lehine hak doğan taraf olan davalı alacaklı olduğunu iddia eden tarafa aittir. Mahkemece ispat yükü ters çevrilerek davacının davasını kanıtlayamadığı nedenle reddine karar verilmiş ise de; davalının takibe konu ettiği faturalar karşılığında mal teslimini kanıtlaması gerekmektedir. Bu anlamda birkısım tanıklar dinlenmiş ise de ; malları teslim aldığı bildirilen ... için yanlış sosyal güvenlik kurumuna yazı yazıldığı görülmektedir. Davalı yanın mal teslimini kanıtlama konusunda talep ettiği BA/BS formlarının da talep edilmediği görülmektedir.
@@ -134,6 +150,8 @@ Bu nedenle ilişik döneme ait BA/BS formları getirtilmeden, bilirişinin varsa
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353/1-a-6 maddesi gereğince KABULÜNE ; İlk derece mahkemesi kararının KALDIRILMASINA ; Dosyanın yargılama yapılması için ilk derece mahkemesine GÖNDERİLMESİNE 2-Davacı yanca yatırılan peşin harcın talebi halinde iade edilmesine 3-Davacı yanca yapılan istinaf yargılama gideri olan başvuru harcı gideri 85 …
 
 ## İstanbul BAM 16. HD 2020/1262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585914400)
 
 …
 

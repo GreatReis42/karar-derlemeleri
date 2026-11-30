@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/1062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160211000)
+
 İLK DERECE MAHKEME KARARI: Bakırköy 1. ASLHM'nin 11/04/2018 tarihli ...sayılı kararıyla asliye ticaret mahkemelerinin görevli olduğundan bahisle davanın görev yönünden reddine dair karar verilmiş olup, bahsi geçen karar istinaf edilmeksizin kesinleşmiştir.
 Görevli mahkemece; davacının dava dışı ...’den 8.500-TL borç almak istediği ve 8.500-TL bedelli senedi imzalayarak ...’e verdiği, tanık beyanının da bu yönde olduğu, ...’in davacıya borç vermekten vazgeçtiği ve sonradan fotokopi olduğu anlaşılan senedi, işyeri komşusu aracılığıyla davacıya iade ettiğini, davacının senedi yırtıp attığı fakat asıl senedin doldurularak davalı ... tarafından icra takibine konulduğu, senet ön yüzündeki keşide, vade, lehtar, adres, keşide yeri ve nakden ibarelerinin davalı ...’un eli ürünü olduğunun ceza mahkemesince kabul edildiği ve ...’un dava konusu senet yönünden resmi belgede sahtecilik suçundan mahkum edildiği, söz konusu suç yönünden kararın kesinleştiği, davacının imzaladığı dava konusu bononun aldatma sonucunda elinden çıktığı, davalının ise söz konusu boş senedi doldurarak takibe koyduğu, mahkumiyet kararı çerçevesinde davacının davalıya bonodan kaynaklı borcunun bulunmadığı gerekçesiyle, davanın kabulüne, Bakırköy ...
 İcra Dairesi'nin ... esas sayılı dosyasında takibe konu edilen 30.10.2016 keşide, 30.11.2016 vade tarihli, 18.500-TL bedelli bono yönünden davalıya borçlu olmadığının tespitine, takipte davacı tarafından ödenen paranın davacıya iadesine, dava değeri olan 18.500-TL’nin %20’si oranında hesaplanan 3.700-TL kötüniyet tazminatının davalıdan tahsiline karar verilmiştir.
@@ -31,6 +33,8 @@ Görevli mahkemece; davacının dava dışı ...’den 8.500-TL borç almak iste
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 17. HD 2025/891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145960200)
 
 DAVALI ... VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
@@ -45,6 +49,8 @@ Ana dosya niteliğindeki menfi tespit davasının dava dilekçesinin ve ekindeki
 
 ## İstanbul BAM 12. HD 2025/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137649900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasındaki 22/10/2019 tarihli protokolün borcun üstlenilmesi niteliğinde olduğunu, davacıların İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasında borçlu olarak yer almadıkları, davacıların çalıştığı işyeri adresinde haciz işlemi yapılmasının davacılar yönünden müzayaka hali olarak kabul edilemeyeceği, ayrıca korkutma ile TBK'da düzenlenen irade bozukluğu hükümlerine ilişkin olarak davacıların bononun baskı altında alındığına dair iddialarını ispatlayamadıkları, bu konudaki tanık beyanlarının da ispata elverişli beyanlar içermediği, taraf arasındaki protokolle borcun ihtirazi kayıt ileri sürülmeksizin kabul edildiği, protokolün ve bononun haciz baskısı altında düzenlendiğinin söylenemeyeceği, davaya konu bononun vadesi geldiği halde ödenmediği, davacıların davaya konu bono sebebi ile davalıya borçlu oldukları, İstanbul ... İcra Dairesi'nin ... esas sayılı dosyasından da yapılan bir ödeme bulunmadığı ve dosya borcunun iş bu davadaki bono miktarından fazla olduğu gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -52,6 +58,8 @@ Ana dosya niteliğindeki menfi tespit davasının dava dilekçesinin ve ekindeki
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131489500)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; Davacı taraf söz konusu Körfez İcra Dairesi 2014/2364 E.
 
@@ -64,6 +72,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; Davacı taraf sö
 Eldeki davada; dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesi ile gerektirici sebeplere ve özellikle davacının menfi tespit talebine konu bonoda yapılan inceleme neticesinde yazı ve imzaların 13/03/2023 tarihli ATK raporuna göre davacıya ait olduğu yönündeki tespit karşısında, Adli Tıp Kurumu tarafından yapılan inceleme, konunun uzmanınca ve yeterli teknik donanıma sahip bir laboratuvar ortamında yapıldığı da dikkate alınarak ilk derece mahkemesince menfi tespit davasının reddine şeklinde karar verilmesinin usul ve yasaya uygun olduğu, davacının dava dilekçesindeki korkutma (6098 sayılı TBK m.37) iddiasının bononun düzenlenme aşamasına değil eldeki davanın geç açılmasına ilişkin olduğundan eldeki davada korkutma irade sakatlığı iddiasının inceleme yerinin olmadığı anlaşılmakla davacı vekilinin yerinde görülmeyen tüm istinaf istemlerinin reddine karar verilmesi gerektiği değerlendirilmiştir.
 
 ## Ankara BAM 22. HD 2025/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143680200)
 
 Davalı ... İnş.
 
@@ -83,6 +93,8 @@ Burhaniye 1. Asliye Ceza Mahkemesi'nin 2011/451 Esas sayılı dosyasında; katı
 
 ## Adana BAM 9. HD 2025/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126891200)
+
 Davalı vekili cevap dilekçesinde özetle; gerek hukuk mahkemesinde, gerekse ceza mahkemesinde müvekkilinin iyi niyetli hamil olduğu tartışmasız bir şekilde tespit edildiğini, Adana 12.İcra Dairesinin 2016/... E. sayılı dosyası kesinleştiğini, davacı şirketin; müvekkiline Adana 12.İcra Dairesinin 2016/...
 
 …
@@ -99,6 +111,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 Asliye Ceza Mahkemesi'nce verilen karar kesinleştiği, kararın kesinleşmesinden sonra 14.08.2020 tarihinde ... tarafından çekin bankaya ibraz edilmesi üzerine davacının hesabından ödendiği, kesinleşen ceza mahkemesi kararı ile çek aslını elinde bulunduran dava dışı ... 'a ödemede bulunan davacı keşidecinin hile veya ağır kusurlu olduğu da ispatlanamadığından dava ve takip konusu çekten borçtan kurtulduğunun kabulü gerektiği, bu durumda mahkemece meşru hamile karşı ödemede bulunan davacının dava konusu çek ve icra takibi nedeniyle borcu kalmadığı kabul edilerek davanın kabulüne karar verilmiş olmasının usul ve yasaya uygun olduğu, davalı vekilinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Adana BAM 9. HD 2025/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119531800)
 
 Davalı vekili, öncelikel davanın görev ve zamanaşımı yönünden reddini, davacının iradesinin fesada uğratılması iddiasına dayandığın, davacının haksız ve mesnetsiz iddiasını asla kabul etmediklerini, davacının iradenin fesada uğratılması hallerini genişletmesine muvafakat etmediklerini, davaya dayanak yapılan protokolün işçi ve işveren arasındaki ilişki kapsamında olduğunu, ayrıca protokol üzerinde izah edildiği gibi davacının o dönem yine haksız ve mesnetsiz olarak müvekkili hakkındaki şikayeti üzerine Adana CBS nezdinde oluşan dosyadan şikayetinden vazgeçmesi konulu protokol olduğunu, protokole binaen özel bir ibraname düzenlendiğini, bu ibranamade davacının vekili marifetiyle ... ..Ltd.Şti.'yi 02.01.2019 tarihinde ibra ettiğini, müvekkili hakkında kesinleşmiş bir hüküm bulunmadığını, masumiyet karinesinin devam ettiğini belirterek davanın görev yönünden reddini, tedbir talebinin reddini, aracın teslimine yönelik talebinin reddini, davanın reddine karar verilmesini talep ve beyan etmiştir.
 
@@ -126,6 +140,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 12. HD 2025/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120472200)
+
 GEREKÇE: Dava, antrepo ücreti için haksız düzenlenen faturalar nedeniyle ödenen bedelin istirdadı ile sözleşmeye aykırılık nedeniyle eksik teslim edilen ,taşınan malların taşıma sırasında hasara uğradığından bahisle uğranılan zararın tazmini istemine ilişkindir. Mahkemece; antrepo ücreti için düzenlenen faturalar nedeniyle aynı hukuki sebebe dayalı olarak menfi tesbit davasının istirdat davasının neticesini etkileyeceğinden İstanbul Anadolu 6. ATM'nin 2014/1587 esas sayılı dosyası bekletici mesele yapılmış ,anılan dosyada 2018/124 karar sayılı 14/02/2018 tarihli karar ile davanın reddine karar verildiği; kararın davacı tarafından istinafı üzerine İstanbul BAM 14. HD'nin 2018/1041 esas , 2019/641 karar sayılı ve 02/05/2019 tarihli karar ile istinaf başvurusunun esastan reddine ilişkin kararın temyizi üzerine, Yargıtay 11. HD'nin 2020/4979esas, 2021/2538 karar sayılı ve 17/03/2021 tarihli ilamıyla onanarak kesinleşmiştir.
 Eldeki davaya konu 143.709,61-TL istirdat talebi, taraflar arasındaki protokol kapsamında davalının davacıya düzenlediği ve davacı tarafından kabul edilen fatura bedellerinin ödenmek zorunda kalındığı iddiasına dayalıdır.Kesinleşen hükümle " davacının, davalının somut herhangi bir ihmali/hatasını kanıtlanmaksızın, davalı uhdesinde olmayan antrepo açma izin süresi çok uzadığından sözleşmeyi feshetmekte haklı görülemeyeceği, bu surette tarafların kabulündeki niyet mektubunda yer verildiği üzere mutabakat minimum miktarına göre kararlaştırılan ve taahhüt ettiği antrepo ücreti nedeniyle hizmet alınmadığı gerekçesiyle davalıya borçlu olunmadığının tespitini talep edemeyeceği" hususu kesinleşmiştir. Menfi tesbit davasının reddedilmesi yani alacaklı lehine sonuçlanması halinde davalı alacaklının iddia ettiği alacağın mevcut olduğu maddi hukuk bakımından belirlenmiş olur ve mahkemenin buna ilişkin kararı maddi anlamda kesin hüküm teşkil eder. Karardan sonra borcu ödemek zorunda kalan borçlunun daha sonra davalı alacaklıya karşı istirdat davası açabilmesi mümkün olmaz.
 Davacı tarafça aynı hukuki sebebe dayalı açılan menfi tesbit davası red edilip kesinleştiğinden ; bu hüküm taraflar bakımından kesin hüküm teşkil ettiğinden aynı hukuki sebeble açılan istirdat davasının reddine karar verilmesi kesinleşen hüküm gereği olup yerindedir.Davacı vekilinin aksi yönde ki istinaf sebebi yerinde görülmemiştir. Davacı tarafça ayrıca, davalının deposunda yapılan taşımalarda taşınan malların eksik teslim edildiği ve taşınma sırasında hasara uğradığından bahisle toplamda (39.903,85-TL+68.838,85-TL=) 108.742,70-TL zararının da tazmini talebi bakamından , davacı yargılama aşamasında zararını ispatlayıcı yönde delil sunmadığından bu kısıma yönelik talebin ispatlanamadığından reddine karar verilmesinde isabetsizlik bulunmamaktadır. Açıklanan nedenlerle, mahkemece davanın reddine dair verilen kararda isabetsizlik bulunmadığından davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -133,6 +149,8 @@ Davacı tarafça aynı hukuki sebebe dayalı açılan menfi tesbit davası red e
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129194000)
 
 Davacı vekilinin dava dilekçesinde özetle; keşidecisi davacı ...'nun yetkilisi olduğu Dikay Pazarlama Gıda, Sanayi ve Ticaret A.Ş. olan, aşağıda bilgilerine ayrıntılı olarak yer verilecek QNB Finansbank A.Ş. Çekmeköy Şubesine ait toplam 4.750.000,00 TL bedelli beş adet çek, davacının iradesi çeşitli hileli davranışlar ile sakatlanmak suretiyle keşide edilip davalı ...'e teslim edildiğini, davalı hakkında suç duyurusunda bulunulmuş olmakla birlikte, davacı şirket tarafından davalıya keşide edilen çeklerin dayanağını oluşturan temel bir hukuki ilişki/borç ilişkisi mevcut olmadığından işbu dava ile davacı şirketin davalıya karşı borçlu olmadığının tespiti ile senetlerin iptalini talep ettiği, davacı şirket yetkilisi ...'nun iradesi hile yoluyla sakatlanarak davalıya keşide edilmiş; ''Lehtarı ..., keşidecisi Dikay Pazarlama Gıda Sanayi ve Ticaret A.Ş. olan QNB Finansbank A.Ş.
 
@@ -149,6 +167,8 @@ Davalı vekili istinafa cevap dilekçesinde özetle; davacıya kesin süre veril
 Taraflar arasındaki uyuşmazlığın, davacının iradesini sakatlayan hileli davranışlar sonucu davacı şirket yetkilisince keşide edilip davalı ...'e teslim edildiği belirtilen çeklerin, taraflar arasında ticari ilişki bulunmaması ve davacı tarafından, davalı aleyhine dava konusu çeklerin hileli davranışlarla iktisap edildiği iddiası nedeni ile davaya konu çeklerin ödenmesinin tedbiren durdurulması ile icra takibine konu edilmesinin önlenmesinin gerekip gerekmediği noktasında toplandığı anlaşılmaktadır.
 
 ## İstanbul BAM 16. HD 2025/195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118004200)
 
 G E R E K Ç E:Dava, icra takibine konu edilen 6 adet senetle ilgili davacının borçlu olmadığının tespiti davasıdır.Mahkemece 50.000,00 TL bedelli bir senetle ilgili davanın kabulüne, diğer beş adet senetle ilgili ise karar verilmesine yer olmadığına karar verilmiş, karara karşı her iki taraf vekili de istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı ...
 Şirketi vekilinin istinaf talebiyle ilgili yapılan incelemede; davacının davaya konu senetlerin gelini ve erkek arkadaşı olan ... tarafından kandırılmak suretiyle kendisinden alındığını iddia etmiş, dinlenen tanık anlatımlarıyla da, davacının ticari iş ve ilişkisinin bulunmadığı, bir okulda temizlik görevlisi olarak çalıştığının ispat edildiği, davalı ...’ın hazırlık ifadesinde iddia ettiği şekilde davacının ... ile ilişkisi olduğuna dair davalılar tarafından dosyaya delil sunulamadığı anlaşılmıştır. ...’in davalı şirketin yetkilisi olduğu, gerek ...’ın, gerekse davalı şirketin ortağı ...’ın dolandırıcılık ve sahtecilik suçundan pek çok sabıka kayıtlarının mevcut olduğu, davalı şirketin davaya konu senetleri lehtar ...’dan ticari ilişkisi nedeniyle aldıklarına dair iddiasını ispatlayamadığı, süresinde davaya cevap dilekçesi ve delil sunmadığı, bu nedenle daha sonra sunduğu ve ticari defterleri incelenemediğinden defterlerinde kayıtlı olup olmadıkları tespit edilemeyen fatura ve belgelerin delil olarak kabul edilemeyeceği, bu fatura ve belgelerin ... ile ilişkili de olmadıkları, dinlenen tanık anlatımları ile davacının iradesi sakatlanarak bonoların kendisine imzalatıldığının
@@ -167,6 +187,8 @@ Somut olayda; davalı yanın korkutma ve tehdit ile düzenlendiğini bildiği ç
 
 ## İzmir BAM 11. HD 2025/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107439900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı tarafça İzmir 12.İcra Hukuk Mahkemesinin 2021/763 Esas ve 2022/385 Karar sayılı dosyasında verilen karar nedeniyle derdestlik itirazında bulunmuş ayrıca görevli mahkemenin icra hukuk mahkemesi olduğundan bahisle görev itirazında bulunulmuş ise de, icra mahkemesinin önüne gelen itiraz ve şikayetleri icra ve iflas kanununda düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından kesin hükme bağladığından anılan mahkemenin kararlarının kural olarak maddi anlamda kesin hüküm niteliği taşımadığı, bu nedenle borca veya imzaya itirazın incelenmesi sırasında sahtelik iddiasına dayalı olarak genel mahkemelerde açılan davaları bekletici mesele yapamayacağı gibi takibin durdurulmasına da karar veremeyeceği sadece İİK 169/a-2 maddesi uyarınca itirazın esası hakkındaki kararına kadar icra takibinin muvakkaten durdurulmasına karar verilebileceği, icra mahkemesince takibe konu alacakla ilgili bir karar verilmiş olmasının aynı alacak hakkında genel mahkemelerde dava açılmasına engel oluşturmayacağından davalı vekilinin derdestlik itirazının yerinde görülmediği, yine davanın kambiyo senedinden kaynaklanan menfi tespit davası
 olduğundan görevli mahkemenin de asliye ticaret mahkemesi olduğundan davalı vekilinin görev itirazının da yerinde görülmediği, davacı tarafın dava dışı ...
@@ -182,6 +204,8 @@ karşılaştırma tespitlerinde de her iki imza (keşideci hanesi altındaki imz
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 7. HD 2024/2546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096443300)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava, komşuluk hukukuna dayalı olarak davalı tarafça, davacı aleyhine başlatılan ... sayılı icra takip dosyasına cebri icra tehdidi altında ödenen 1.033.698,21 TL'nin avans faizi ile birlikte istirdadına ilişkindir.İhtiyati haciz müessesesi İİK'nin 257. ve devamı maddelerinde düzenlenmiş olup, İİK'nin 257.maddesinde "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacakları ile diğer haklarını ihtiyaten haczettirebileceği, borçlunun muayyen ikametgâhının bulunmaması veya taahhütlerinden kurtulmak maksadı ile mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunması halinde vadesi gelmemiş borçtan dolayı da ihtiyatî haciz istenebileceği", 258.maddesinde "Alacaklının alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecbur olduğu, ihtiyati haciz talebinin reddi halinde alacaklının kanun yoluna başvurabileceği" hükmüne yer verilmiş, 265.maddesinde ise ihtiyati haciz kararına karşı itiraz ve kanun yollarına
 başvuru düzenlenmiştir. İİK’nin 257.maddesinde hem vadesi gelmiş hem de henüz vadesi gelmemiş para alacakları için ihtiyati haciz şartları düzenlenmiştir. Muaccel alacaklar için alacağın vadesinin gelmiş olması ve alacağın rehinle temin edilmemiş olması, müeccel (vadesi gelmemiş) alacaklar yönünden ise, borçlunun belli bir adresinin bulunmaması veya borçlunun taahhütlerinden kurtulmak amacıyla hileli işlemlerde bulunması koşullarının varlığı halinde ihtiyati haciz kararı verilebileceği öngörülmüştür. 2004 sayılı İcra İflas Kanunun 72 maddesi"...Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını istiyebilir. Menfi tesbit ve istirdat davaları, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının yerleşim yeri mahkemesinde de açılabilir.

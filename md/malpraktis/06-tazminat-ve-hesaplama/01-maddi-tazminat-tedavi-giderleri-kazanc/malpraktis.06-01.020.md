@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664223700)
+
 Dava, yaralamalı trafik kazası nedeniyle tedavi ve iyileştirme masrafları istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ Ancak yararlı olacağı sanısıyla yapılmış olmalı ve iyiniyet kuralları 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2021/839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656052500)
 
 Davalı ...
 
@@ -58,6 +62,8 @@ Davacı ... vekilinin istinaf başvurusunun HMK.'nın 353/1-a-6.maddesi uyarınc
 
 ## Konya BAM 3. HD 2021/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728495200)
+
 Davacı vekili dava dilekçesi ile özetle; 14/04/2012 tarihinde davalı ... un sürücüsü ve işleteni olduğu, diğer davalının da trafik sigortacısı olduğu ... plakalı otomobil ile ... Sokağı takiben ...
 
 …
@@ -72,8 +78,10 @@ Kökleşmiş Yargıtay 17. HD uygulaması ve içtihatlarına göre maluliyet rap
 
 ## İstanbul BAM 9. HD 2020/366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577253500)
+
 Sağlık Bakanlığı İnegöl Devlet Hastanesinden verilmiş olan sağlık kurulu raporunda, davacıda 'komplikasyonsuz iyileşmiş kırık " olduğu ve bu durumun herhangi bir sürekli sakatlığa/özürlülüğe neden olmadığını, bu nedenle tazminat hesabına esas alınan %9 maluliyet oranı değerlendirme hatasına dayalı olup asla kabul edilemeyeceğini, kaldı ki, davacının söz konusu trafik kazası nedeniyle maluliyet hali oluştuğu kabul edilse dahi, hükme esas alınan raporda belirlenen tazminat miktarından hatır taşıması nedeniyle indirim yapılması gerektiğini, davacı lehine hükmedilecek vekalet ücretinin avukatlık asgari ücret tarifesinde belirlenen vekalet ücretinin 1/5'i kadar olması gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava trafik kazasından kaynaklanan sürekli maluliyet tazminatı istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İtiraz Hakem Heyeti tarafından verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
-Dosya kapsamından, 16/06/2012 günü sürücü dava dışı ... idaresindeki ... plakalı motosiklet ile karşı yönden gelen İrfan Aydemir yönetimindeki ... plakalı araç ile çarpışması sonucu meydana gelen trafik kazasında, motosiklette yolcu olan davacı yaralanmıştır.Hükme esas alınan Samsun Eğitim ve Araştırma Hastanesi düzenlenen 05/04/2017 tarihli engelli sağlık kurulu raporunda, davacının kaza nedeniyle engel oranın %9 oranında olduğunun belirtildiği, hesap bilirkişisi tarafından tazminat hesabının PMF 1931 Yaşam Tablosu ve prograsif rant esası uygulanmak suretiyle yapıldığı, tahkim sürecinde kusur raporu alınmadığı, kaza tespit tutanağındaki kusur tespiti ile yetinilerek kazanın meydana gelmesinde araç sürücüsünün %100 (tam kusurlu) olduğu kabul olunarak yapılan hesaplamaya göre karar verildiği anlaşılmaktadır.Maluliyete ilişkin alınacak raporların olay tarihlerine göre;
+Dosya kapsamından, 16/06/2012 günü sürücü dava dışı ... idaresindeki ... plakalı motosiklet ile karşı yönden gelen ... yönetimindeki ... plakalı araç ile çarpışması sonucu meydana gelen trafik kazasında, motosiklette yolcu olan davacı yaralanmıştır.Hükme esas alınan Samsun Eğitim ve Araştırma Hastanesi düzenlenen 05/04/2017 tarihli engelli sağlık kurulu raporunda, davacının kaza nedeniyle engel oranın %9 oranında olduğunun belirtildiği, hesap bilirkişisi tarafından tazminat hesabının PMF 1931 Yaşam Tablosu ve prograsif rant esası uygulanmak suretiyle yapıldığı, tahkim sürecinde kusur raporu alınmadığı, kaza tespit tutanağındaki kusur tespiti ile yetinilerek kazanın meydana gelmesinde araç sürücüsünün %100 (tam kusurlu) olduğu kabul olunarak yapılan hesaplamaya göre karar verildiği anlaşılmaktadır.Maluliyete ilişkin alınacak raporların olay tarihlerine göre;
 
 11.10.2008 tarihinden önce Sosyal Sigortalar Sağlık İşlemleri Tüzüğü, 11.10.2008 ila 31.08.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ile 31.05.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 tarihinden sonra ise Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir.Somut uyuşmazlıkta, kaza tarihi 16/06/2012 tarihli ve poliçe tanzim tarihi 27/09/2011 tarihinde olduğunda göre davacının maluliyetinin belirlenmesi için Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre maluliyetin belirlenmesi gerekir. Bu nedenle davalı vekilinin maluliyet raporuna ilişkin istinaf itirazı yerinde görülmüştür. Davalı vekilinin vekalet ücretine yönelik istinaf incelemesine gelince ise Yargıtay 17.
 Hukuk Dairesinin 01/02/2018 tarih, 2015/6820 E. ve 2018/493 K. sayılı kararında açıklandığı üzere "19.01.2016 tarihli ve 29598 Resmi Gazete'de yayımlanan Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasında (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir. Bu durumda Hakem Heyetince verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13 maddesinin uygulanması gerektiği göz önüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken tam nispi vekalet ücretine hükmedilmesi de doğru olmamıştır.Davalı ... vekilinin hatır taşımasına ilişkin istinaf itirazının incelenmesine gelince;
@@ -83,6 +91,8 @@ Hukuk Dairesinin 01/02/2018 tarih, 2015/6820 E. ve 2018/493 K. sayılı kararın
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/3800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555243200)
 
 Kaza nedeniyle mağdurun tedavisine başlanmasından itibaren mağdurun sürekli sakatlık raporu alana kadar tedavi süresince ortaya çıkan bakıcı giderleri, tedaviyle ilgili diğer giderler ile trafik kazası nedeniyle çalışma gücünün kısmen veya tamamen azalmasına bağlı giderler sağlık gideri teminatı kapsamındadır. Sağlık giderleri teminatı Sosyal Güvenlik Kurumunun sorumluluğunda olup ilgili teminat dolayısıyla sigorta şirketinin ve Güvence Hesabının sorumluluğu 2918 Sayılı Karayolları Trafik Kanunu'nun 98 inci maddesi hükmü gereğince sona ermiştir." şeklinde düzenlenmiştir.C maddesinde Sürekli Sakatlık Teminatı: Üçüncü kişinin sürekli sakatlığı dolayısıyla ileride ekonomik olarak uğrayacağı maddi zararları karşılamak üzere, bu genel şart ekinde yer alan esaslara göre belirlenecek teminattır. Kaza nedeniyle mağdurun tedavisinin tamamlanması sonrasında yetkili bir hastaneden alınacak özürlü sağlık kurulu raporu ile sürekli sakatlık oranının belirlenmesinden sonra ortaya çıkan bakıcı giderleri bu teminat limitleri ile sınırlı olmak koşuluyla sürekli sakatlık teminatı kapsamındadır.
 Söz konusu tazminat miktarının tespitinde sakat kalan kişi esas alınır." şeklinde düzenlenmiştir.KTK'nın 98. maddesine göre " Trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmeti geri ödeme usul ve esasları çerçevesinde Sosyal Güvenlik Kurumu tarafından karşılanır (Ek cümle: 04/04/2015-6645 S.K./60. Md )Ancak, Sosyal Güvenlik Kurumu, bu kapsama girenler yönünden genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmetlerine ilave sağlık hizmetlerini belirler, protez ve ortezler için farklı birim fiyatı tespit eder. Bu sağlık hizmetleri sağlık uygulama tebliğindeki istisnai sağlık hizmetleri kapsamına dâhil edilmez.

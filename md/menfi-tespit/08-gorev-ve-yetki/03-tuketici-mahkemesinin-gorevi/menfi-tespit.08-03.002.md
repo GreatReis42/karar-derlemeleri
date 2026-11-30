@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/11720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480245100)
+
 Davacı, dava dışı kişinin kullandığı konut kredisine kefil olduğunu, bankaca aynı ... için asıl borçluya ait taşınmazın da ipotek edildiğini, borca şahsen kefil olmasının nedeninin bu ipotek olduğunu çünkü ödenememe halinde taşınmazın bedelinden borcun karşılanabilecek olduğunu ancak bankaca doğru taşınmaza kıymet takdiri yapılmasına rağmen ipoteğin başka taşınmaz üzerinden tesis edildiğini, ipotek tesis edilen taşınmazın değerinin ipotek edilmesi planlanan taşınmaza göre çok düşük olup satış kabiliyetinin bulunmadığını, bu nedenle bankanın borcun ödenmemesi üzerine aleyhine icra yolu ile takip başlattığını, yapılan hata nedeniyle iradesinin fesada uğradığını ileri sürerek kefilliğinin geçersiz sayılmasına, aleyhine yürütülen takip nedeniyle 45.625,00 TL borçlu olmadığının tespiti ile tedbiren icranın durdurulmasına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -37,6 +39,8 @@ Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/10587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467075700)
 
 Davacı, davalı tarafın kendisine karşı ... 2. İcra Dairesinin 2015/895 Esas sayılı dosyası ile icra takibi başlatmış olduğunu ve takibin kesinleştiğini, kendisinin galerici olup ... adlı galeri dükkanı olduğunu, davalının genel vekaletname ile kendisine ait arabayı satması için yetki verdiğini ayrıca arabaya ait 162.801,00 TL otomobil kredisini ...
 
@@ -57,6 +61,8 @@ SONUÇ: Temyiz olunan kararın (1) nolu bentte gösterilen nedenle BOZULMASINA �
 
 ## Yargıtay 13. HD 2018/10053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473493600)
+
 Davacı avukat, davalı tarafından verilen vekaletnameye istinaden ... 3. Asliye Hukuk Mahkemesi’nin 2013/372 E. sayılı dosyasında davalıyı vekil sıfatıyla temsil ettiğini, ayrıca davalı adına savcılığa ve gelir idaresi başkanlığına şikayet dilekçeleri hazırlayıp verdiğini, dava devam etmekte iken davalı tarafından davanın takip edilmemesine ilişkin yazılı talimat verildiğini ve haklı bir sebep gösterilmeksizin azledildiğini, vekalet ücretinin ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 42.850,00 TL’nın faizi ile birlikte davalıdan tahsilini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -71,6 +77,8 @@ O halde, mahkemece işin esasına girilerek sonucuna uygun bir karar verilmesi g
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/9373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466316000)
 
 Davacı; davalılardan ...'a ait pansiyonda kalmak için davalı ile sözleşme imzaladığını ve davacıya teminat amacıyla bono verdiğini ancak pansiyonun soğuk olması nedeniyle pansiyondan ayrıldığını, ancak davalının sözleşmenin teminatı olarak verilen senedi iade etmeyerek diğer davalı ...'e ciro ettiğini ve bu davalının ...... sayılı sayılı takip dosyası ile davacı aleyhine icra takibi yaptığını belirterek işbu senet yönünden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün 1. bentte açıklanan nedenle 
 
 ## Yargıtay 19. HD 2018/5857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462534500)
+
 Davacı vekili, davalı ile aralarında herhangi bir alışveriş ilişkisi bulunmadığını ileri sürerek hakkında ... Anadolu 5.İcra Müdürlüğü'nün 2014/19273 Esas sayılı dosyasıyla başlatılan takip nedeniyle borçlu olunmadığının tespitini talep ve dava etmiştir.
 
 Davalı vekili davanın reddini istemiştir.
@@ -99,6 +109,8 @@ Uyuşmazlık satım sözleşmesinden doğan alacak isteminden kaynaklanmaktadır
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/5062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420963500)
 
 Davacı, oğlu ...'ın zihinsel engelli olduğunu ve kısıtlı olduğunu, kısıtlının zeka geriliğinin ilk bakışta dahi anlaşılabilecek düzeyde olmasına rağmen davalı bankanın kısıtlıya değişik tarihlerde üç adet tüketici kredisi kullandırdığını, ...'ın fiil ehliyetinin bulunmaması nedeniyle banka ile ... arasında imzalanan kredi sözleşmelerinin geçersiz olduğunu ileri sürerek, davalı banka ile ... arasında imzalanan 25.10.2013, 25.12.2013 ve 30.01.2014 tarihli kredi sözleşmelerinin iptaline ve bu sözleşmeler nedeniyle borçlu bulunmadığının tespitine karar verilmesini istemiştir.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın BO
 
 ## Yargıtay 13. HD 2018/4177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420548000)
+
 Davacı, davalı banka tarafından aleyhinde başlatılan icra takibinin usulsüz tebligat yapılmak suretiyle kesinleştiğini, takibe dayanak kredi sözleşmesinde kefil olduğu halde asıl borçluya gitmeden kefil olarak tarafına takip yapılıp maaşına ve aracına haciz konulduğunu ileri sürerek; takibin iptaline, araç üzerindeki haczin kaldırılmasına karar verilmesini istemiş, 7.2.2014 tarihli dilekçesi ile yapılan kesintiler nedeniyle davaya istirdat davası olarak devam edilerek 12.320,00 Tl kesintinin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -132,6 +146,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/11715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367063300)
+
 Davacı; davalıya ait öğrenci yurdunda kalmak için davalı ile sözleşme imzaladığını ve davacıya teminat amacıyla bono verdiğini aynı gün başka bir yurda yerleştiğini ve davalı ile yaptığı sözleşmeyi fesh ettiğini, ancak davalının sözleşmenin teminatı olarak verilen senedi iade etmeyerek ... İcra Müdürlüğünün 2015/4694 sayılı takip dosyası ile davacı aleyhine icra takibi yaptığını belirterek işbu senet yönünden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı davanın reddini savunmuş, …
@@ -146,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428.maddesi gereğinc
 
 ## Yargıtay 13. HD 2017/8843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373427400)
+
 Davacı, davalı şirketten taksitli ödemek koşuluyla 1 adet dvd player ile 1 adet televizyon aldığını, borcunu ödeyemeyince hakkında icra takibi başlatıldığını ve icra takibine ödeme yaptığı halde maaşına haciz konulduğunu ileri sürerek taraflar arasındaki satış sözleşmesinin geçersizliğine, borçlu olmadığının tespitine yapılan fazla ödemelerin istirdadına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -157,6 +175,8 @@ Dava tespit, menfi tespit ve istirdat taleplerine ilişkindir. Davacının dava 
 SONUÇ: yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/7141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/349537800)
 
 Davacı vekili, ... 17.İcra Müdürlüğünün 2015/4330 sayılı dosyasıyla başlatılan icra takibine yasal süresi içinde itiraz haklarını kullanamadıklarını, bu nedenle takibin kesinleştiğini, davalının alacağına sebep olarak vekalet ücretini gösterdiğini, davalı taraf ile davacı şirket arasında vekalet ilişkisinin mevcut olmadığını, vekalet sözleşmesi olmadan vekalet ücretine dayalı taleplerin dayanağının olmadığını, asıl vekalet ilişkisi takip dosyasında diğer borçlu gözüken şahıs .... olduğunu, davacı şirket ile arada herhangi bir vekalet ilişkisi bulunmadığını beyanla, davacı şirketin borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -172,11 +192,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan kararın davacı yararı
 
 ## Yargıtay 20. HD 2017/4417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333536200)
+
 …
 
 ... Anadolu 3. Tüketici Mahkemesi ise davanın davacı adına sahte kimlik kullanılmak suretiyle oluşturulan aboneliğe dayalı tahakkuk ettirilen borç nedeniyle borçlu olmadığının tespitine ilişkin olduğu anlaşılmıştır. Görüldüğü gibi burada somut uyuşmazlıkta, davacı, abone sözleşmesini kendisinin imzalamadığı, kendi adına sahte evrak ve ya başka bir şekilde sahte kimlik çıkartılarak usulsüz kullanım nedeniyle borç tahakkuk ettirildiği iddiasında bulunmaktadır. Davacı, bu şekilde ve bu sebeplere dayanılarak böyle bir dava açmış olması taraflar arasında varlığı sabit olan bir tüketici işlemi bulunmadığını göstermektedir. Her ne kadar abonelik sözleşmesi kapsamında kalan işlemler 4077 sayılı Kanun kapsamında tüketici işlemi sayılsada dava dilekçesindeki iddianın mahiyetine göre taraflar arasında tesis edilmiş bir tüketici işlemi bulunmamaktadır. Bu durumda kredi kartının usulsüz olarak çıkartılıp haksız şekilde kullanılmasından dolayı açılacak davalarda tüketici mahkemeleri görevli olmadığı gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Yargıtay 13. HD 2017/3414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321700700)
 
 Davacı, 30 Aralık 2011 tarihli kredi sözleşmesi ile kredi kullanmak suretiyle 2011 model xxx xxx xx plakalı Tata İndigo marka aracı satın aldığını, aracın üzerine banka tarafından rehin şerhi konduğunu, 28 Ocak 2014 tarihinde söz konusu krediye ait borçlarının tamamının ödendiğine dair evrakı bankadan teslim almasına rağmen aracın üzerindeki rehnin davacının bankaya sigorta borcu bulunduğu gerekçesiyle kaldırılmadığını, kasko değeri 17.000,00 TL olan bir aracın kasko poliçesinin 5.789,57 TL olmasının hayatın olağan akışına aykırı olduğunu, aynı tarihte başka sigorta firmalarından alınan harici tekliflere göre kasko poliçesinin tutarının 1.000,00 TL civarında olması gerktiğini, bedeli istenen sigorta poliçesinde imzasının da bulunmadığını belirterek, davalı bankadan kullandığı araç kredisi ve kasko bedeli yönünden borcunun bulunmadığının tesbitine ve rehin şerhinin kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -193,6 +217,8 @@ Somut olayda; davacı, davalı ile imzalamış olduğu genel kredi sözleşmesin
 SONUÇ: Temyiz edilen kararın (1) nolu bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/2628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/320213800)
 
 Davacı, davalı ... şirketi ile arasında 1...5.000,00 TL değerinde daire satış vaadi sözleşmesi imzalandığını, bu nedenle iki adet bono imzalayarak davalı ... şirketine verdiğini, ...7/01/...014 tarihli 80.000,00 TL bedelli bononun bedelini ödediğini, ancak 30/09/...014 vade tarihli bononun ise davalı şirket tarafından, diğer davalı ....'ye ciro edildiğini, vaad edilen dairenin ise teslim edilmediğini, davalı bankanın kendisi aleyhine ... .... İcra Müdürlüğünün ...015/3667 esas sayılı dosyasıyla kambiyo senedine dayalı icra takibi başlattığını, Yargıtay içtihatlarına ve TKHK 6/A maddesine göre tüketiciden alınan bonoların nama düzenlenmek zorunda olduğunu fakat söz konusu senedin emre düzenlendiğini, bu nedenle emre dayalı düzenlenen 30/09/...014 tarihli 45.000,00 TL'lik bonodan dolayı borçlu olmadığının tespitini talep etmiştir.
 
@@ -211,6 +237,8 @@ SONUÇ: Temyiz edilen kararın (1) no’lu bentte açıklanan nedenlerle BOZULMA
 
 ## Yargıtay 13. HD 2016/13266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224888700)
+
 Davacı, davadışı müteahhit firmadan bir daire satın aldığını, inşaatın tamamlanamadığını ve dava dışı müteahhit firmaya karşı sözleşmenin feshi ve sözleşme gereği verdiği senetlerin iptali için dava açtığını, bu dava sonucu senetlerin iptaline karar verildiğini ancak dava dışı şirketin senetlerden birini ciro ettiğini ve davalının da ciro yoluyla elde ettiği senedi takibe koyduğunu, verilen mahkeme kararı ile senedin iptaline karar verildiğini ve takibe konu senet nedeniyle borçlu olmadığının tespiti ile icra takibinin iptaline karar verilmesini istemiştir.
 
 Davalı, iyiniyetli ciranta olup, davacı ile dava dışı müteahhit arasındaki husumet ile ilgili bilgisinin olmadığını savunarak davanın reddini dilemiştir.
@@ -223,6 +251,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/10058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279030800)
+
 …
 
 ... 7. Asliye Ticaret Mahkemesi ise davacı satın aldığı konut bedeline ilişkin keşide edip dava dışı yükleniciye verdiği senetlerden dolayı borçlu olmadığının tespitini isteyerek eldeki davayı açtığı, dava dışı yüklenici ile yapılan satışın taksitli satış olduğu, davacının tüketici olup, uyuşmazlığı görmekle görevli mahkemenin tüketici mahkemesi olduğu gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
@@ -231,6 +261,8 @@ Somut olayda, davacı vekili, müvekkili ile dava dışı ... Yapı İnş. San. 
 
 ## Yargıtay 20. HD 2016/8560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280104600)
+
 …
 
 ... 45. Asliye Ticaret Mahkemesi, davanın tüketici sorunları hakem heyeti kararına dayanarak başlatılan takip dosyasına vaki menfi tespit davası niteliğinde olması nedeniyle davaya bakma görevinin tüketici mahkemesine ait olduğu gerekçesiyle görevsizlik kararı vermiştir.
@@ -238,6 +270,8 @@ Somut olayda, davacı vekili, müvekkili ile dava dışı ... Yapı İnş. San. 
 ... 9. Tüketici Mahkemesi ise davacının talebinin hakem heyeti kararının iptaline yönelik olmayıp borçlu olmadığının tespitine ilişkin olduğu …
 
 ## Yargıtay 13. HD 2016/8342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224365900)
 
 Davacı site yönetimi, kat karşılığı inşaat ve satış sözleşmesi ile binayı yapan ve taahhüt altına giren davalı müteahhit firmanın henüz bina sözleşmeye göre eksiksiz bitirilip teslim edilmeden güvenlik hizmeti aldığını ve güvenlik hizmet bedelini davacı yönetime fatura ettiğini, oysa ki davacı yönetimin bu hizmet bedelinden sorumlu tutulamayacağını, başlatılan icra takibinin o dönemdeki yöneticinin zamanında itiraz etmemesi nedeniyle kesinleştiğini ileri sürerek davacı yönetimin ... İcra Müdürlüğü 2011/5215 e.s.lı icra dosyasından borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -253,6 +287,8 @@ SONUÇ: Yukarıda birince bentte açıklanan nedenlerle temyiz edilen hükmün B
 
 ## Yargıtay 20. HD 2016/5122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/235506900)
+
 …
 
 ... Asliye Hukuk Mahkemesince, davacının menfi tespite konu ettiği meskenin elektrik borcu olduğundan taraflar arasındaki uyuşmazlığın Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığı, görevli mahkemenin Tüketici Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
@@ -262,6 +298,8 @@ SONUÇ: Yukarıda birince bentte açıklanan nedenlerle temyiz edilen hükmün B
 Somut olayda, davacının kaçak elektrik kullanması nedeniyle icra takibi başlatıldığını, davacının borcunun olmadığını, icra takibinin iptaline …
 
 ## Yargıtay 19. HD 2016/3772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229295100)
 
 Davacılar vekili, müvekkillerinin ortak murisi ...'ün 26/11/2013 tarihinde vefat ettiğini, murisin mirasının borca batık olduğunu ileri sürerek, muris tarafından kullanılan kredi kartı borcundan kaynaklanan alacağın tahsili için girişilen icra takibinde müvekkillerinin davalı bankaya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -274,6 +312,8 @@ Uyuşmazlık kredi kartı alacağına yönelik menfi tespit istemine ilişkin ol
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/34671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/188054100)
 
 Davacı, davalı bankadan konut kredisi kullandığını, bakiye taksitlerin hukuka aykırı şekilde muaccel hale getirildiğinin ... Tüketici Mahkemesinin 2009/727 esas sayılı dosyası ile tespit edilerek lehine menfi tespit hükmünün kesinleştiğini, ancak bu süreçte davalının, kredi alacağı ile ilgili olarak hakkında başlattığı ipoteğin paraya çevrilmesi yoluyla takibin devam ettiğini ve evin değerinin çok altında bir fiyatla satılarak elinden alındığını, davalının bu eylemi nedeniyle maddi manevi zarara uğradığını ileri sürerek 41.956,89 TL maddi, 50.000,00 TL manevi tazminatın faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -289,6 +329,8 @@ Mahkece bu açıklamalar ışığında görev yönünden dava dilekçesinin redd
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/11689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145171800)
 
 Davacı vekili dava dilekçesinde özetle, davalı kurum tarafından müvekkili aleyhine 31.026,15 TL'lik icra takibi başlatıldığını, müvekkilinin herhangi bir kusurunun olup olmadığı ve müvekkiline ne sebepten böyle bir takibin başlatıldığının tespit edilemediğini, müvekkil adına icra takibi başlatılarak müvekkilinin maddi ve manevi zararına yol açtığını, müvekkilinin sıkıntılar yaşamasına sebebiyet verdiğini, bu nedenlerle müvekkilinin borçlu olmadığının tespitine, icra takibinin derhal durdurulmasına, dosya kapsamında müvekkili tarafından tahsil edilen meblağlara ticari avans faizi yükletilerek eski hale iadesine, davalı tarafın haksız ve kötüniyetli olması nedeniyle takip miktarının % 20'sinden aşağı olmamak üzere tazminata mahkum edilmesine kararı verilmesini talep etmiştir.
 
@@ -307,5 +349,7 @@ Somut olayda davalı elektrik kurumu tarafından borcu olmadığı halde davacı
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 20. HD 2015/11006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132568800)
 
 Somut olayda, ... Asliye Hukuk Mahkemesince, davanın menfi tespit istemli dava olduğu ve görevli mahkemenin ... Nöbetçi Tüketici Mahkemesi olduğu gerekçesiyle görevsizlik kararı verildiği, ancak, ... Tüketici Mahkemesince verilmiş bir karşı görevsizlik kararı verilmediği anlaşıldığından mercii tayini koşulları bulunmayan dosyanın mahalline iadesine karar verilmiştir.

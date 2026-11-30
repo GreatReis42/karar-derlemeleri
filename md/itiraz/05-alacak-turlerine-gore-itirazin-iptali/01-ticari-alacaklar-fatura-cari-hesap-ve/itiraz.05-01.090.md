@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740146100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, alınan bilirkişi raporu gereğince davacının davalıdan alacağının bulunmadığı davacının teslim ettiği ürünlere ait faturaları davalıya tebliğ ettiğini ispat edemediği, faturalar üzerinde teslim alan imzası olmadığı, davalı tarafın da teslime dair itiraz ettiği fatura düzenleyerek kndi defterlerine kaydetmenin malın teslim edildiği anlamına gelmeyeceği gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -36,10 +38,14 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 37. HD 2022/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730442500)
+
 K A R A R Dava, itirazın iptaline ilişkindir. Bakırköy 6. Asliye Hukuk Mahkemesince, "... 6102 sayılı Türk Ticaret Kanununun 1483/1. maddesinde ise sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş, aynı Kanunun 4/1-a. maddesinde de her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu Kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir. Kanunun lafzı ve amacı nazara alındığında zorunlu mali mesuliyet sigortalarından doğan uyuşmazlıklarda Asliye Ticaret Mahkemesinin görevli olduğu anlaşılmaktadır. (Bkz. Yargıtay 20. Hukuk Dairesi 'nin 22/01/2018 tarih 2017/10924 Esas 2018/399 Karar sayılı ilamı)Nitekim, İstanbul Bölge Adliye Mahkemesi 37.
 Hukuk Dairesi'nin 11/10/2018 tarih, 2018/1119 Esas, 2018/1559 Karar sayılı; ...nın sorumluluğunun TTK'nın 1483/1. maddesinden kaynaklandığı ve aynı Kanunun 4. maddesine göre TTK'dan kaynaklanan uyuşmazlıkların ticari dava sayıldığı, uyuşmazlığın asliye ticaret mahkemesinde görülmesi hususunda açık ibaresinin bulunduğuna ilişkin emsal kararı karşısında, uyuşmazlıkta Asliye Ticaret Mahkemesinin görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 6. Asliye Ticaret Mahkemesince ise, "... dosyanın Asliye Hukuk mahkemesinden mahkememize görevsizlik kararı ile geldiği, mahkememizce dilekçeler aşamasının tamamlandığı, davaya konu istemin davacı ...nın, dava dışı kişiye yaptığı trafik kazasından kaynaklı ödemeye ilişkin ilamsız takibe itirazın iptali istemine ilişkin olduğu, davalıların gerçek kişi olduğu, uyuşmazlığın haksız fiilden kaynaklandığı, kazaya karışan aracın hususi olduğu da dikkate alınarak uyuşmazlığın çözümünde görevli mahkemelerin Asliye Hukuk Mahkemeleri olduğu, görevin dava şartı olup uyuşmazlığın her aşamasında resen dikkate alınacağı, emsal yargı kararları da dikkate alınarak karşı görevsizlik ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## İstanbul BAM 17. HD 2022/390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747486400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalı tarafından 29/09/2017 tarihinde 5.000,00 TL, 16/12/2016 tarihinde 939,11 TL ve 21/12/2016 tarihinde 1.565,28 TL ödeme yapıldığı, davacı tarafça sözleşme ilişkisinin 14/11/2016 tarihinde sona erdiğinin belirtilmesi karşısında yapılan kısmi ödemelerin sözleşme ilişkisinin sona ermesinden sonra düzenlenen faturalara istinaden ödendiği iddiasının ispat edilemediği gerekçesi ile davalının takibe itirazının iptaline, takip tarihinden sonra yapılan toplam 7.504,39 TL ödeme'nin icra müdürlüğünce infaz aşamasında dikkate alınmasına ve dava tarihi itibariyle davacının dava ikame etmekte haklı olduğu tutar üzerinden davalı aleyhine yargılama gideri, inkar tazminatı ve vekalet ücreti takdirine karar verilmiştir.
 
@@ -57,10 +63,14 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere; 1-Davacı tarafın istina
 
 ## İstanbul BAM 17. HD 2022/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745538100)
+
 Noterliğinde düzenlenen 18/10/2016 tarihli ihtarnamede, müvekkili şirketin 9.716,86 TL tutarında borcunun mevcut olduğu iddia edilerek borcun ödenmesinin talep edildiği, müvekkili şirket kayıtlarının, taraflar arasındaki e-posta yazışmalarının, şirket tarafından talep edilen ve müvekkili tarafından verilen hizmet belgeleri üzerinde yapılan inceleme neticesinde 01/09/2016 tarihinde 9.716,86 TL faturanın kesilmiş olduğunun tespit edildiği, bu faturanın kaynağının talep edilen ...'a ait yurt dışı paket tur bedeli ve yurt dışı uçak bileti değişiklik bedeli olduğu, bilindiği üzere İFAD 2016 Münih fuarı organizasyonu ile ilgili sair kişilerle birlikte Ordu Belediyesi Başkanı ve yakınlarına ilişkin olarak talep edilen hizmetlerin tam ve eksiksiz olarak yerine getirilmiş olduğunun belirtildiği, devamında ise 01/09/2016 tarihli fatura aslının gönderilmiş olduğu, faturanın kayıtlara alınmasının talep edildiği ve şirketin herhangi bir borcunun olmadığının bildirildiği, davacı şirket tarafından cevabı ihtarnameye istinaden davalı hakkında Bakırköy ... İcra Dairesinin ...
 Esas sayılı dosyasında 17/11/2016 tarihinde ilamsız icra takibi başlattığı, ilamsız icra takibine konu alacağın 9.716,86 TL asıl alacak ve ferileri toplamı 10.354,38 TL tutarındaki cari hesap borç bakiyesi olduğu, ödeme emrinin davalı şirkete 21/11/2016 tarihinde tebliğ edildiği, davalı borçlu şirketin ödeme emrine karşılık 29/11/2016 tarihinde yasal sürede borca ve ferilerine itiraz ettiği, davacı şirketin ise İİK 67.maddesi gereğince yasal bir yıllık hak düşürücü süresinde iş bu itirazın iptali davasını açmış olduğu anlaşılmıştır.
 
 ## İstanbul BAM 15. HD 2022/378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736403800)
 
 Asliye Ticaret Mahkemesi'nin 2014/673 Esas sayılı dosyasında; sözleşme kapsamında yüklenici tarafından yapılan işlere ilişkin bakiye iş bedeline ve ilk 5 hakedişten yapılan kesintilere ilişkin 62.187,12 TL'nin tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptaline karar verilmesini talep etmiştir. Davacı- birleşen davalı vekili birleşen davalara ilişkin cevaplarında, asıl davadaki açıklamaları doğrultusunda birleşen davaların reddini talep etmiştir.
 Mahkemece, sözleşme kapsamında davalı-birleşen davacı yüklenici tarafından yapılacak işlerin taşınmazı otele çevirmek amaçlı olup, esaslı tadilat kapsamında olması nedeniyle bu işlemler için ruhsat alınması gerektiği, ayrıca iş sahibini diğer yüklenicilerin binanın farklı bölümlerindeki imalatlarını ve terminlerini belirten bir proje hazırlaması ve tüm firmaların birlikte çalışacağı organizasyonu sağlaması gerektiği halde bunları yerine getirmediği, davalı-birleşen davacı yüklenicinin sözleşme konusu işin zamanında tamamlanmamasında kusuru bulunmadığı, davalı-birleşen davacının birleşen 2013/385 Esas dosyasındaki 97.340,87 TL'lik tazminat talebi ile 53.000,00 TL'lik teminat mektubunun iadesi taleplerinin yerinde olduğu, birleşen 2014/673 Esas dosyasındaki bakiye iş bedeli alacağı talebinin ise, 5 hakedişten yapılan %5'lik kesintilere ilişkin 25.316,03 TL ile yüklenicinin iş sahibine gönderdiği uzlaşma konulu e-postada belirtilen KDV dahil 19.720,00 TL toplamı 45.036,03 TL bakımından yerinde olduğu, bu alacağın likit olduğu gerekçesiyle, asıl davanın reddine, İstanbul 4.
@@ -71,6 +81,8 @@ Asliye Ticaret Mahkemesi'nin 2014/673 esas 2017/188 karar sayılı dosyasının 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı-birleşen davalı vekilinin asıl davaya yönelik istinaf başvurusunun REDDİNE, 2-Davacı-birleşen davalı vekilinin birleşen davalara yönelik istinaf başvurusunun KABULÜNE, 3-İstanbul 3. Asliye Ticaret Mahkemesi'nin 13/07/2021 tarih, 2021/166 Esas, 2021/464 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747713700)
 
 Yerel mahkemece verilen karar ile; " ödemenin hangi fatura yada borç için yapıldığı belirtilmemiştir. Bu nedenle TBK' nın 102.
 
@@ -94,6 +106,8 @@ Davacı tarafından, icra takibinden önce ödenmeyen 4 adet faturadan, ilk ikis
 
 ## İstanbul BAM 43. HD 2022/359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754997000)
+
 …
 
 : Dava, faturaya dayalı alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. İstinafa gelen uyuşmazlık temelde, takibe konu alacak iddiasıyla ilgili olarak mal ve hizmetin teslim edilip edilmediği ve takibe bağlılık kuralına uyulup uyulmadığı noktasındadır. Davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, Bakıköy ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında, "30.11.2017 tarihli ödenmeyen fatura" sebebine dayalı olarak 288.862,68 TL asıl alacak ve 32.164,89 TL işlemiş faizinin tahsili istemiyle 25/09/2018 tarihli takip talebi ile ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur. Davacı taraf, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. İtirazın iptali davası, icra takibine sıkı sıkıya bağlı; itiraz üzerine duran icra takibinin devam edebilmesini sağlayan ve takip hukuku içinde olmakla birlikte, maddi hukuk ilişkisinin incelenerek uyuşmazlığı kesin hükümle sonuçlandıran bir davadır. Davanın takibe bağlılığı alacağın miktarı bakımından söz konusu olduğu gibi alacağın kaynağı bakımından da geçerlidir.
@@ -108,6 +122,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İstanbul BAM 3. HD 2022/344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727337400)
+
 Davamızın konusu da bu bedele yöneliktir.’"şeklinde olduğu , Mahkemece hükme esas alınmadığı belirtilen ilk bilirkişi raporunun sonuç kısmında ,eğer davacı taraf dönem faturalarını bir sonraki fatura dönemine kadar ödemedi ise sözleşmenin 4. maddesine dayanarak indirimsiz tarife veya diğer bir deyişle regüle tarife üzerinden faturalandırılma yapılabileceği’ yönünde görüş bildirildiği, hükme esas alındığı belirtilen son raporda da sözleşmenin hatalı yorumlanarak sözleşmenin sanki indirimli fiyat üzerinden kararlaştırılmış gibi görüş beyan edildiği, özellikle belirtilmesi gereken hususun müvekkili şirketin anlaşmasının indirimli fiyat tarifesine göre yapılmış bir sözleşme olmadığı ve taraflar arasında serbestçe kararlaştırılan sabit fiyat sözleşmesi olduğu, sözleşmenin hiçbir maddesinde müvekkiline indirimli fiyat üzerinden satış yapıldığına dair bir ibare ve anlaşma metni bulunmadığı gibi taraf iradelerinin sabit fiyatlandırmayı içerdiği, müvekkiline indirimli fiyattan satış yapıldığına dair hiçbir ibare sözleşmede yer almadığı halde kalıp bir sözleşme olarak hazırlanan metindeki ifadelerin müvekkili açısından uygulanmasının da mümkün olmadığı, hükme esas alınan bilirkişi raporunda
 sözleşmenin yorumuna girilmiş olup, bu yorumun hatalı olarak değerlendirildiği, sözleşmenin tenzil edilmiş fiyat üzerinden değil, sabit fiyat üzerinden yapılan anlaşmayı içerdiği, bilirkişi raporunda yer bulan sözleşmenin 4. maddesinin müvekkili açısından uygulanabilmesi için indirimli fiyat üzerinden bir sözleşme yapılmış olması gerekir ki bu hususun da ayrıca sözleşme metninde yer alması gerektiği, halbuki taraf iradelerinin sabit fiyatlı satışa ilişkin olup davacı tarafın indirimsiz tarife veya regüle fiyat gibi bir talebinin sözleşmeye ve taraf iradelerine açıkça aykırı olduğu ,sözleşme gereğince davacının talebi ancak geç ödemeden kaynaklanan gecikme faizi ve bu faizin KDV si olması gerektiği, bu hususta sözleşmenin gayet açık olduğu, mahkemece, bilirkişiden istenilen hususun talep konusu bedelin hesaplanmasına yönelik olmasına rağmen, ayrıca sözleşmenin yorumlanması ve hukuki değerlendirmeler yapılmış olmasının yerinde olmadığı ,raporun sonuç kısmında regüle fiyat üzerinden faturalandırma yapılabileceği yönündeki görüş taraf iradelerine ve sözleşmenin ilgili maddelerine açıkça aykırı olmasına rağmen sözleşmenin hatalı yorumlanarak görüş beyan edilmiş olması yerinde olmadığı,
 Mahkemece hatalı değerlendirmeler taşıyan rapor hükme esas alınarak karar verildiği, kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , elektrik enerjisi satış sözleşmesi kapsamında düzenlenen faturaların sözleşmeye aykırı tahsil edildiği iddiasına dayalı alacak istemi ile başlatılan icra takibine itirazın iptali istemine ilişkindir.
@@ -116,6 +132,8 @@ Dava dayanağı olan İstanbul ... İcra Müdürlüğü'nün ... esas sayılı i
 Madde gereği son ödeme tarihinden sonraki döneme ait olan ödenmemiş faturaların bakiye kalması halinde tespit edilen indirilmiş birim fiyat ile indirilmiş birim fiyat arasındaki farklar talep edilmiş ve ihtarname gönderildiğini, ... şirketi aradaki farkları sözleşmede bulunan 4.
 
 ## İstanbul BAM 15. HD 2022/317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735942400)
 
 Tarım şirketine ödendiği, bu durumda işin tamamlandığı ve bedelinin de sigorta sözleşmesine göre tazmin edildiği, bina hasarı belirlenirken davacı yanın faturasının kabul edildiği ve 30.000,00 TL olarak bina değerine dahil edildiği, davanın reddi halinde davalının tamamlanan iş bedelini ödemeyecek, ancak işin tamamının bedelini tazminat olarak tahsil edecek ve bu durumda bakiye iş bedeli kadar sebepsiz zenginleşmiş olacağı, ayrıca rücu davasının aleyhe sonuçlanması halinde davacının bakiye iş bedelini alamadığı gibi, bina hasarını tamamen tazmin ile 2 kez bakiye iş bedeli kadar ekstra zarar edeceği, davacı işi tamamlamış olmakla bakiye iş bedeline hak kazandığının bizzat davalı yanın sigortacısının eksperinin raporu ile sabit olduğu, gerekçesi ile, davanın KABULÜNE, davalının İstanbul ...İcra Müdürlüğünün ... esas sayılı takip dosyasına yapmış olduğu itirazın iptali ile takibin 25.400,00 TL üzerinden takipten itibaren aynı zamanda ana alacak olan bu miktara %9 ve değişen oranlarda yasal faiz uygulanmak suretiyle takibin devamına, karar verilmiş, karara karşı davalı vekili istinafa başvurmuştur.
 Davalı vekili istinaf dilekçesi ile; davanın haksız fiil nedeni ile tazminat talepli alacak davası olduğunu, davanın müvekkili şirketin bulunduğu yerdeki mahkemede görülmesi gerekirken davacının ikametgahındaki yetkisiz mahkemede görülmesinin yasaya aykırı olduğunu, yerel mahkemece yapılan yargılamada tamamen davacının beyanları esas alınarak herhangi bir inceleme yapılmadan davanın kabulü yönünde karar verildiğini, oysa müvekkil ile davacı arasında yapılmış olan bir eser sözleşmesi olduğunu, sözleşme gereği yapılacak işi yapmaya başlayan davacının, müvekkili şirkete ait iş yerinde yangın çıkmasına sebep olduğunu, yangın nedeni ile oluşan zararın sigorta şirketi tarafından karşılandığını, sigorta şirketinin de İstanbul 9 Asliye Ticaret Mahkemesi'nin 2014/442 E.
@@ -128,6 +146,8 @@ Mahkemece davalının icra müdürlüğünün ve mahkemenin yetkisine yaptığı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 8. Asliye Ticaret Mahkemesi'nin 12/11/2018 tarih ve 2015/668 Esas, 2018/1079 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2022/311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831321100)
 
 Dava, taraflar arasında cari hesap şeklinde devam eden alım-satım ilişkisi kapsamında, cari hesap alacağına dayalı olarak davalı aleyhine başlatılan icra takibine yapılan itirazın iptali talebine ilişkindir.
 

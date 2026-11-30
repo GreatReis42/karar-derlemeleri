@@ -24,13 +24,19 @@ Haksız fiil sonucu çalışma gücünde kayıp olduğu yönünde bir iddia ve t
 
 ## Yargıtay HGK 2025/263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157066100)
+
 Ülkemizde uzun yıllar 1931 tarihli PMF (Population Mesculine et Fèminine) adı verilen Fransa nüfus verisinden oluşturulan ve cinsiyet ayrımı olmayan Fransız Yaşam Tablosu kullanılmış olup bu tablonun yasal dayanağını mülga 506 sayılı Sosyal Sigortalar Kanunu'nun (506 sayılı Kanun) 22. maddesi oluşturmaktadır. 8. Daha sonra Başbakanlık Hazine Müsteşarlığı, Hacettepe Üniversitesi Fen Fakültesi Aktüerya Bilimleri Bölümü, BNB Danışmanlık, Marmara Üniversitesi ve Başkent Üniversitesinin çalışmalarıyla "TRH-2010" adı verilen "Ulusal Mortalite Tablosu" kadın ve erkekler için ayrı ayrı hazırlanmıştır.
 
 ## Yargıtay HGK 2021/1708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737142900)
+
 Sigortalının 60 yaşına kadar aktif dönemde günlük net geliri üzerinden, 60 yaşından sonra kalan ömrü kadar pasif dönemde asgari ücret üzerinden, her yıl için ayrı ayrı hesaplama yapılacağı Yargıtayın yerleşmiş görüşlerindendir. Günlük net gelir saptanarak rapor tarihi itibarıyla bilinen dönemdeki kazanç, var olan verilere göre iskontolama ve artırma işlemi yapılmadan hesaplanmaktadır. Bilinmeyen dönemdeki kazanç bakımından ise tazminatların peşin olarak hesaplanmasına karşın gelirlerin taksit taksit elde edilmesi sonucunda tazminata esas gelire artırım ve iskonto uygulanmaktadır. Peşin sermayeden elde edilecek yarar, reel faiz kadar olduğundan şu durumda enflasyon dışlanmak suretiyle değişen ekonomik koşullar ve reel faiz oranları da gözetilerek %10 yerine Kurum ilk peşin sermaye değeri hesaplamalarına paralel olarak %5 oranı uygulanmalıdır. Meslekte kazanma gücü kaybı oranının (sürekli iş göremezlik derecesinin) %60’ın altında kaldığı durumlarda, emsallerine göre sigortalının daha fazla efor harcamak suretiyle de olsa çalışmasını sürdürüp yaşlılık aylığına hak kazanması olası bulunduğundan, 60 yaş sonrası yönünden pasif dönem zarar hesabı yapılmamalıdır.
 
 ## Yargıtay HGK 2021/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726494100)
 
 Yukarıda da açıklandığı üzere gerçek zarar hesabının özü itibariyle varsayımlara dayalı bir hesaplama olması nedeniyle gerçeğe en yakın verilerin kullanılması gerekliliği karşısında bakiye ömür süresinin belirlenmesinde ülkemize özgü ve güncel verileri içeren TRH 2010 yaşam tablosunun esas alınması yerindedir.
 

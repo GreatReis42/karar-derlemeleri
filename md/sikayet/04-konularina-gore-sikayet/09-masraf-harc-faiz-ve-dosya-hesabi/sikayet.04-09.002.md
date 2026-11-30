@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746178700)
+
 Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 29.06.2018 tarihli ve 30463 sayılı Resmî Gazete’de yayımlanan 2016/4 E., 2018/1 K. sayılı İçtihadı Birleştirme Kararında; satış isteme süresinin kesin haciz tarihinden başladığı, İİK'nın 59. maddesi uyarınca bir işlemin yapılmasını isteyen tarafca o işlemin yapılması için gerekli masrafların avans olarak yatırılması, İcra ve İflas Kanunu Yönetmeliğinin 6. maddesine göre bu masrafların tahsilat makbuzu karşılığında para olarak alınması gerektiği, aksi takdirde talebin yapılmamış sayılacağı, satış talebinde bulunan alacaklının satış giderlerini peşin yatırması gerektiği, süresi içinde satış istenmesine rağmen satış avansının süresinde yatırılmaması hâlinde satışın süresinde istenmemiş sayılacağı ve haczin kalkacağı, az da olsa satış avansının yatırılmış olmasının usulüne uygun bir satış talebinin bulunduğu anlamına geleceği, yatırılan masrafın yetmeyeceğinin sonradan anlaşılması hâlinde bunun tamamlanması istenebilirse de, masrafın hiç yatırılmaması hâlinde geçerli bir talebin varlığından söz edilemeyeceği, alacaklı kanuni süreler içerisinde hacizli malın satışını talep etmiş ve gerekli giderleri peşin olarak ödemişse veya gerekli
 giderleri süresi içinde depo etmişse, artık icra müdürünün usulüne uygun olarak yapılmış bu talebi kabul etme yükümlülüğünün olduğu, icra müdürünün kıymet takdirinin yapılmadığı gerekçesiyle veya diğer sebeplerle satış talebini reddedemeyeceği, alacaklı tarafından süresinde satış talebinde bulunulmuş ve avansı da yatırılmış ise satış talebine ilişkin ret kararının, İİK’nın 106. maddesine uygun olan satış talebindeki haklılığı ortadan kaldıran bir karar niteliğinde bulunmadığı, sadece satışın fiilen yapılamayacağına yönelik bir tespitten ibaret olduğu, satış masraflarının alacaklıdan tahsil edilmesi hâlinde satış talebinin geçersizliğinden bahsedilemeyeceği, icra müdürü satış talebini reddetmiş olsa dahi ret kararının yasal bir dayanağının bulunmaması nedeniyle geçerli bir satış talebinin varlığını koruduğu ve haczin kalkmayacağı, satış talebi reddedilmiş olmasına rağmen bu işlemin iptali için şikâyet yoluna gidilmediğinden bahisle, geçerli bir satış talebinin bulunmadığından söz edilemeyeceği kabul edilmiştir.
 
@@ -146,6 +148,8 @@ Belirtilen tüm bu nedenlerle; tarafların karşılıklı iddia ve savunmaların
 
 ## Yargıtay 12. HD 2026/1618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209139600)
+
 Her ne kadar Bölge Adliye Mahkemesince, haczin kaldırılması talebinin tahsil harcı alınarak gerçekleştirilebileceği kesinleşmiş ilamla hüküm altına alındığı gerekçesi ile şikayetin reddine karar verilmişse de, 15.02.2022 tarihli müdürlük işleminde şikayet konusunun süresinde satış talep edilmemesi sebebiyle İİK’nın 106-110. maddeleri uyarınca haczin düşürülmesi talebi, kesinleşmiş ilama konu olan şikayetin ise, icra tetkik mercii kararı ve alacağın sona ermesi sebebiyle alacaklının beyanı doğrultusunda haczin kaldırılması talebine ilişkin olup, her iki talep konusunun birbirinden farklı olduğu, öte yandan İİK’nın 106-110. maddeleri uyarınca haczin düşme durumunun mahkemelerce resen nazara alınacağı dikkate alındığında, Bölge Adliye Mahkemesince şikayetin reddi yönünde hüküm tesisi isabetsiz olup şikayet dilekçesinde ileri sürülen hususlar doğrultusunda inceleme yapılmak üzere Mahkeme kararının bozulması gerekmiştir.
 
 SONUÇ: Şikayet eden borçlu vekilinin temyiz itirazlarının kabulü ile...Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 25.09.2025 tarih ve 2025/2110 E. - 2025/2451 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
@@ -160,12 +164,16 @@ SONUÇ: Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle, 5311 
 
 ## Yargıtay 12. HD 2026/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201021200)
+
 …
 
 feshini talep edeni feshi istenen ihale bedelinin yüzde onuna kadar para cezasına mahkum eder.” hükmü düzenlenmiştir. Anılan hükümde yazılan kişilerce ihalenin feshi isteminde bulunulması halinde talebin reddine ve ayrıca ihale bedelinin yüzde onuna kadar para cezasına mahkum edilmesi gerektiği emredilmektedir. Söz konusu kişilerce açılan ihalenin feshi davasında İİK’nın 134/3. fıkrasında yazılı ihale bedeli üzerinden nispi harç yatırma zorunluluğundan yola çıkılarak genel hükümlere göre açılan davalarda uygulanması gereken Harçlar Kanununu 30.maddesi uyarıca harcın tamamlatılması aksi halde davanın açılmamış sayılmasına ve bu karar uyarınca şikayetçi üçüncü kişi aleyhine para cezası verilmemesi şeklindeki yorum İİK’nın 134. madde hükmünün hem sözüne hem de konuluş amacına aykırıdır. Bu yoruma göre harcı muhtıraya rağmen tamamlamayan şikayetçi aleyhinde para cezası verilemezken, harcını yatıran şikayetçi ihalenin feshini açacak ilgililerden olmadığı için şikayetin reddine karar verilmesi ile birlikte İİK'nın 134/5. fıkra hükmüne göre aleyhine para cezası verilmesi de gerekecektir.
 Bu yorum tarzının kanun koyucunun İİK'nın 134/3. maddesinin konulması amacına aykırı olacağı ve sırf ihalenin kesinleşmesini uzatma amacı ile kötüniyetle dava açılmasının önünü açacağı ve bu kişilerin yaptırımsız kalacağı şüphesizdir.
 
 ## Yargıtay 12. HD 2025/8199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201347700)
 
 Somut olayda, Ankara 2. Asliye Ticaret Mahkemesi'nin 09.12.2020 tarih ve 2017/194 esas, 2020/706 karar sayılı kararına dayalı olarak 26.01.2021 tarihinde başlatılan ilamlı takipte, takip dayanağı ilamın hüküm kısmında "125.000 Euro alacağın dava tarihinden itibaren işleyecek 3095 sayılı kanunun 4/a maddesinde düzenlenen faiziyle davalıdan tahsiline ve davacıyı ödenmesine" karar verildiği, icra müdürlüğünce 10.12.2024 tarihinde yapılan dosya hesabına göre borç miktarının 1.826.488,11 TL olarak belirlendiği, 1.826.500,00 TL’nin 11.12.2024 tarihinde takip borçlusu tarafından icra dosyasına yatırıldığı, 11.12.2024 tarihinde yeniden yapılan dosya hesabında borçlu tarafından yapılan ödeme düşüldükten sonra bakiye borç miktarının 4.397.110,02 TL olarak belirlendiği, borçlunun dosyanın infazen kapatılması ve teminat mektubunun iadesi talebinin ise 11.12.02024 tarihli karar ile; alacaklının yabancı para borcunun fiili ödeme tarihindeki kur üzerinden alacağın tahsilini talep ettiğinden bahisle 11.12.2024 tarihli hesap tablosuna göre dosya borcunun tamamen ödenmemiş olduğu gerekçesi ile reddine karar verildiği görülmektedir.
 
@@ -175,9 +183,13 @@ Borçlunun temyiz itirazlarının kabulü ile İstanbul Bölge Adliye Mahkemesi 
 
 ## Yargıtay 12. HD 2025/7956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201181500)
+
 Somut olayda, borçlunun icra mahkemesine başvurusu 48.447,64 TL miktarlı dosya hesabını şikayet niteliğinde olup, mahkemece dosya hesabının 41.702,20 TL olarak belirlenmesine karar verilmiş olup buna göre temyiz konusu uyuşmazlık alacaklı aleyhine hükmedilen 6.745,44 TL’ye ilişkindir.
 
 ## Yargıtay 12. HD 2025/7275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184865600)
 
 Alacaklı tarafından başlatılan ilamlı icra takibinde borçlunun takip öncesi faizin hatalı hesaplandığı, alacak kalemlerine işletilen faiz tarih aralığının ve oranının belli olmadığı, 13.09.2024 tarihli dosya hesabının da hatalı olduğundan bahisle şikayette bulunduğu, icra mahkemesince şikayetin kabulü ile 09.09.2024 tarihli icra emrinde; asıl alacağa işlemiş faizin 11.802.094,15 TL, vekalet ücretine işlemiş faizin 89.744,67 TL olarak düzeltilmesine, 13.09.2024 tarihi itibari ile dosya borcunun 27.601.087,71TL olduğunun tespitine karar verildiği, kararın alacaklı tarafından istinafı üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine dair hüküm kurulduğu anlaşılmaktadır.
 
@@ -187,9 +199,13 @@ SONUÇ: Yukarıda yazılı nedenlerle; 5311 sayılı Kanun ile değişik İİK'n
 
 ## Yargıtay 12. HD 2025/6381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179096400)
+
 Somut olayda, borçlunun icra mahkemesine başvurusu 963.069,32TL miktarlı dosya hesabını şikayet niteliğinde olup, mahkemece dosya hesabının 587.486,75TL olarak belirlenmesine karar verilmiş olup buna göre temyiz konusu uyuşmazlık alacaklılar aleyhine hükmedilen 375.582,57TL’ye ilişkindir.
 
 ## Yargıtay 12. HD 2025/6042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178914600)
 
 İhalenin feshi istemiyle icra mahkemesine başvurulduğu, Mahkemece; şikayetin nispi harç yatırılmadığından davanın açılmamış sayılmasına karar verildiği, şikayetçi vekili tarafından, işbu karara karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine hükmedildiği, kararın şikayetçi vekili tarafından temyiz edildiği anlaşılmaktadır.
 
@@ -199,11 +215,15 @@ Yukarıda yazılı nedenlerle, Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Daire
 
 ## Yargıtay 12. HD 2025/5981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186367200)
+
 O halde alacaklı, İİK'nın 150/e maddesi hükmüne uygun şekilde icra emrinin borçluya tebliğ edildiği tarihten itibaren bir yıllık yasal sürede masrafını da yatırmak suretiyle satış talebinde bulunmadığına göre takip düşmüş olup, İlk Derece Mahkemesince, yukarıda açıklanan gerekçe doğrultusunda şikayetin kısmen kabulüne karar verilmesi gerekirken şikayetin reddi yönünde hüküm tesisi ve istinaf başvurusunun Bölge Adliye Mahkemesince esastan reddedilmesi isabetsiz olup, Bölge Adliye Mahkemesi kararının kaldırılması ile İlk Derece Mahkemesi kararının bozulması gerekmiştir.
 
 SONUÇ : Borçlulardan ...'nın temyiz isteminin kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca,Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 25.04.2025 tarih ve 2025/668 E. - 2025/753 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2025/5694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175403000)
 
 İpoteğin paraya çevrilmesi yoluyla ilamlı icra takibinde, borçlunun icra mahkemesine başvurusunda, sair itirazlarının yanında icra takibine dayanak kredi sözleşmesi hesabının kat edildiği, hesap ihtarnamelerine süresinde itiraz ettiğinden bahisle hakkında ilamlı takip yapılamayacağını ileri sürerek takibin iptaline karar verilmesini istediği, mahkemece, alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne, yetki itirazının reddi ile icra emrinde yer alan işlemiş temerrüt faizinin 2.942.908,06 TL, BSMV'nin 147.145,40 TL, masrafın 95.678,37 TL, depo edilecek tutarın ise 956.594,99 TL olarak düzeltilmesine, fazlaya ilişkin taleplerin reddine, karar verildiği, taraflarca istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verildiği, karara karşı alacaklı tarafından temyiz kanun yoluna başvurulması üzerine Dairemizce, takibe dayanak ipotek akit tablolarının 11. maddesi nazara alınarak, ipotek akit tabloları ile takibe dayanak yapılan Genel Nakdi ve Gayri Nakdi Kredi Sözleşmeleri arasında bağlantı kurularak, hesap kat ihtarnamesinin düzenlendiği tarihten temerrüt tarihine kadar akdi faiz, bu tarihten takip tarihine
 kadar temerrüt faizi hesaplanmak üzere Yargıtay denetimine imkan tanıyacak biçimde bilirkişi incelemesi yaptırılarak rapor alınması ve oluşacak sonuca göre bir karar verilmesi gerektiği gerekçesiyle alacaklının temyiz itirazlarının kabulü ile yerel mahkeme kararının bozulduğu, mahkemece bozma ilamına uyularak “yetki itirazının, icra emrine yönelik itirazlarının ve şikayetçinin sair itirazlarının reddine” karar verildiği, işbu karara karşı şikayetçi borçlu vekili tarafından süresinde temyiz kanun yoluna başvurulduğu görülmektedir.
@@ -213,6 +233,8 @@ kadar temerrüt faizi hesaplanmak üzere Yargıtay denetimine imkan tanıyacak b
 Borçlunun temyiz isteminin kısmen kabulü ile Adana 3. İcra Hukuk Mahkemesi'nin 10.04.2025 T. ve 2024/365 E., 2025/243 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/4 maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2025/5398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175664400)
 
 Mahkemenin ve Bölge Adliye Mahkemesinin şikayetçinin İİK'nın 134. maddesinde belirtilen ilgililerden olmayıp, ihalenin feshi davasının görülebilmesi açısından nispi harç ve teminat yatırmak zorunda olan, başka bir deyişle kanunda belirtilen istisnai kişiler dışında kaldığına ilişkin tespit ve gerekçeleri yerindedir.
 
@@ -224,6 +246,8 @@ gerekçesi olarak uygulamada sırf ihale sürecini uzatmak ve haksız menfaat sa
 
 ## Yargıtay 12. HD 2025/5270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175125300)
+
 İlk Derece Mahkemesince, şikayetin hukuki yarar yokluğu nedeni ile reddine karar verildiği, şikayetçi tarafından iş bu karara karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine hükmedildiği, …
 
 …
@@ -231,6 +255,8 @@ gerekçesi olarak uygulamada sırf ihale sürecini uzatmak ve haksız menfaat sa
 Nispi karar ve ilam harcı konusu para veya para ile değerlendirilebilen bir şey olan davalarda esas hakkında karar verilmesi halinde hükmolunan değer üzerinden alınan bir harçtır. Harçlar Kanunun 32. maddesine göre yargı işlemlerinden alınacak harç ödenmedikçe müteakip işlemler yapılamaz. Davanın reddine karar verilmesi durumunda ise nispi karar ve ilam harcına tabi bir dava olsa dahi sadece maktu harç ödenir(1 sayılı Tarife, A III, 2/a).İhalenin feshi istemi bir dava değil şikayet olup, ihalenin feshi yargılamasında paraya çevirme işlemlerinin hukuka uygun olup olmadığının denetimi yapılmaktadır. Harçlar Kanunu 1 sayılı tarifenin 2/a maddesine göre şikayette maktu harç alınır. Oysa nispi karar ve ilam harcının konusu parayla ölçülebilen davalar hakkında uygulama alanı bulmaktadır.
 
 ## Yargıtay 12. HD 2025/5065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169748800)
 
 O halde İlk Derece Mahkemesince; her bir icra takibi için ayrı ayrı tahsil harcı alınması gerektiği gerekçesi ile şikayetin reddine karar verilmesi usul ve yasaya uygun olup, istinaf isteminin esastan reddine karar verilmesi gerekirken Bölge Adliye Mahkemesince yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi isabetsizdir.
 

@@ -39,7 +39,7 @@ Mahkemece, davalı ... aleyhine açılan davanın kısmen kabulü ile 1.410,00 T
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389410800)
 
-Mahkemece, davalının tadilat yaptırabilmesi için kat maliklerinin beşte dördünün yazılı rızasının bulunması gerektiği, ancak dosyanın incelenmesinde kat maliklerinin beşte dördünün rızasının olmadığı gerekçesi ile davanın kabulü ile davalı ... tarafından ... ili, ... ilçesi, ... mahallesi 1341 ada 1 parsel sayılı taşınmazın zemin katında yapılan müdahalenin men'ine, mimari projeye aykırı yapılan tüm ilavelerin kal'ine ve taşınmazın eski hale getirilmesine karar verilmiş, hüküm davalı Ismet Çınar tarafından temyiz edilmiştir.
+Mahkemece, davalının tadilat yaptırabilmesi için kat maliklerinin beşte dördünün yazılı rızasının bulunması gerektiği, ancak dosyanın incelenmesinde kat maliklerinin beşte dördünün rızasının olmadığı gerekçesi ile davanın kabulü ile davalı ... tarafından ... ili, ... ilçesi, ... mahallesi 1341 ada 1 parsel sayılı taşınmazın zemin katında yapılan müdahalenin men'ine, mimari projeye aykırı yapılan tüm ilavelerin kal'ine ve taşınmazın eski hale getirilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
 
 …
 

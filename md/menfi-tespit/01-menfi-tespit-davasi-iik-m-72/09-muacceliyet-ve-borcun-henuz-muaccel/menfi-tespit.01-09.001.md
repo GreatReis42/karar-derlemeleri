@@ -36,6 +36,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itiraz
 
 ## Yargıtay 11. HD 2025/4463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167431800)
+
 Davacı vekili dava dilekçesinde; davalının, müvekkili aleyhine İstanbul Anadolu 7. İcra Müdürlüğünün 2023/13056 E. sayılı dosyası ile icra takibi başlattığını, takip tarihinde, takibin 102.757,92 euro tutarı yönünden müvekkilinin davalıya vadesi gelmiş borcu bulunmadığını, taraflar arasındaki alım satım vb. işlemlerin tamamının 60 gün vadeli olarak yapıldığını, satın alma teyit formlarında da bu hususun "Ödeme Şekli: 60 Gün Vade" olarak belirtildiğini, davalının, müvekkili ile arasındaki süregelen ticari faaliyette vadesi gelmeyen ödemeye ilişkin 04.05.2023 tarihinde başlattığı takipte haksız ve kötüniyetli olduğunu ileri sürerek müvekkilinin borçlu olmadığının tespitine, davalının haksız ve kötüniyetli takip yapmış olması nedeni ile takip bedeli olan 102.757,92 euro üzerinden %20 kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -54,6 +56,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 11. HD 2025/2621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152517300)
+
 Davalı vekili cevap dilekçesinde; davacı ile müvekkili arasında 3226 sayılı ... Kiralama Kanunu(3226 sayılı Kanun) çerçevesinde 11.09.2006 tarihli ...
 
 …
@@ -65,6 +69,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ma
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/1982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146718600)
 
 Davalı vekili cevap dilekçesinde; takibe konu senedin davacının iddia ettiği gibi teminat senedi niteliğinde olmadığını, senedin davalı ... şirketine 20.03.2018 tarihli faktoring sözleşmesi ile doğan borca karşılık olarak davacılar tarafından verildiğini, senet incelendiğinde ne senet metninde bir ibarenin ne de davacının delilleri arasında senede atıf yapılan bir sözleşmenin bulunmadığını, bu nedenle takibe dayanak senedin teminat senedi olmayıp kambiyo vasfını haiz olduğunu, senedin teminat olarak verildiği ve sonradan doldurulduğuna ilişkin kanıt olarak hiçbir yazılı belge sunulmadığını, dava konusu takip sonucu davalının alacağının tahsil edilemediğini, bunun üzerine vadesi gelen çek için İstanbul 9.İcra Müdürlüğünün 2018/26315 E. sayılı dosyası ile çek keşidecisine ve cirantalara karşı İstanbul 9.İcra Müdürlüğünün 2018/23547 E. sayılı dosyası ile tahsilde tekerrür olmamak kaydıyla icra takibi başlatılarak takiplerin birbirinden bağımsız olmadığının açıklandığını, davacı tarafın derdestlik itirazında bulunmasının kötüniyetle itiraz ettiğinin göstergesi olduğunu, tahsilde tekerrür olmamak kaydıyla birden fazla takip yapılabilmesinde de usul ve yasaya aykırı bir durum
 bulunmadığını, faktoring şirketlerinin de bankalar gibi Türkiye Bankalar Birliği altındaki risk merkezi tarafından üyeleriyle paylaşılan karşılıksız çek bilgileri, kredi limit, risk ya da temerrüte uğramış alacaklar ve bunun gibi finansal bilgilere ulaşma hakkına sahip olduklarını, dava dilekçesinde iddia edildiği gibi hukuk dışı yollardan elde edilmiş bilgiler bulunmadığını, risk merkezinden alınan bilgiler doğrultusunda keşideci ......
@@ -79,6 +85,8 @@ borçlusu bulunduğu 4 adet çekin vadelerinin gelmediği, davalı tarafın köt
 VI. SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150503200)
 
 Davacı vekili; davalı ile alacağını müvekkiline devreden dava dışı avukat ... arasında 21.03.2016 ve 27.04.2016 tarihli avukatlık ücret sözleşmelerinin imzalandığını, buna göre takip edilecek dosyada dava değerinin %10'u ile KDV'sinin ücret olarak ödeneceğinin kararlaştırıldığını, dosyada bilirkişinin dava değerini 2.939.063,58 TL olarak belirlemesinden sonra buna göre harcın yatırıldığını, ancak davacının haksız olarak ...'u azlettiğini, ödenmeyen karşı yan ve akdi vekalet ücreti alacağının ihtarnameye rağmen ödenmemesi üzerine ilamsız icra takibi başlatıldığını ileri sürerek, davalının takibe yaptığı itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -97,6 +105,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/4956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061034700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı .... yetkilisi olduğu ... İnşaat Taah....Ltd. Şti.'nin davalı bankadan kullandığı krediye kefil olduğunu, bu kefilliğine müvekkilinin eşinin rızası olmadığı için bankadaki sözleşmeye imza atmadığını, kefaletin geçersiz olduğunu, bankanın kefalet geçerli gibi işlem yapıp, bundan hiç bahsetmeden kredi esnasında kendisinden alınan kambiyo senedini tahsile geçtiğini, alacaklı olduğunu davalının ispatlaması gerektiğini, davalının takipte ve ihtiyati hacizde kat ihtarnamesi ve hesap özeti sunmadığını, alacaklının önce aldığı ipotekleri tahsil etmesi gerektiğini, bunları satmadan alacağının müvekkilinden isteyemeyeceğini ileri sürerek, borçlu olmadığının tespiti ile %20 kötü niyet tazminatının davalıdan alınarak müvekkiline verilmesini talep etmiştir.
 
 …
@@ -106,14 +116,16 @@ Davalı vekili cevap dilekçesinde; takibe konu senedin kredi borcuna karşılı
 …
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile 6098 sayılı Kanun'un 581 ve devamı maddelerinde düzenlenen kefalet ile 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 700 ila 702 nci maddeleri arasında düzenlenen avalin farklı müesseseler olup, 6098 sayılı Kanun'un 584 üncü maddesine göre kefaletin geçerli olabilmesi için eş rızası zorunlu iken, avalin geçerliliği için kanun koyucunun eş rızasını aramadığı, kambiyo senetleri bakımından kendine özgü bir teminat türü olarak aval müessesesinin kabul edildiği, bono üzerinde "kefil" yazıyor olmasının bu taahhüdü kefalet haline dönüştürmeyeceği, davacının imzasına itiraz etmediği bono nedeniyle aval veren olarak borçtan sorumlu olacağı, Genel Kredi Sözleşmesi'nin düzenlendiği tarih ile bononun tanzim tarihinin aynı olup, takibe konu bononun 15.05.2014 tarihli Genel Kredi Sözleşmesi kapsamında düzenlenip bankaya verildiğinin davalının da kabulünde olduğu, takibe konu bononun bu haliyle teminat bonosu niteliğinde olsa da bu hususun tek başına senedin kambiyo senedi vasfını etkilemeyeceği, ancak bu durumda takip ve davaya konu bononun ne miktar alacak için teminat teşkil ettiğinin belirlenmesi gerektiği, İlk
-Derece Mahkemesince alınan ve uygun bulunan bilirkişi raporuna göre davalı bankanın kredi borçlusu dava dışı İbrahim Halil Ağırtaş'tan 05.06.2014 tarihinde kullandırılan kredi nedeniyle muaccel hale gelmiş 193.678,62 TL asıl alacak, 612,87 TL işlemiş faiz ve 581,04 TL komisyon ücreti olmak üzere toplam 194.872,53 TL alacaklı olduğunun belirtildiği, takipte fazladan talep edilen 20.885,49 TL asıl alacak, 4,37.TL işlemiş faiz ve 62,65.TL %3 komisyon ücreti olmak üzere toplam 20.952,51 TL'lik kısım için davacının borçlu olmadığının tespitin gerektiği, davacının kefaleti eş rızası olmadığı için geçersiz olsa da, kefaletten ayrı ve bağımsız olarak imzaladığı bono nedeniyle aval veren olarak bu miktar alacaktan asıl borçlu gibi sorumlu olacağı, gerekçesiyle davalı vekilinin istinaf isteminin kısmen kabulüyle İlk Derece Mahkemesi kararı kaldırılarak yeniden esas hakkında hüküm tesis etmek suretiyle davanın kısmen kabulüne, davacının Kozan İcra Müdürlüğü'nün 2016/376 E. sayılı dosyasına konu borçtan, 20.885,49 TL asıl alacak, 4,37.TL işlemiş faiz ve 62,65 TL %3 komisyon ücreti olmak üzere toplam 20.952,51 TL'lik kısmından dolayı davalı bankaya borçlu olmadığının tespitine, fazlaya ilişkin
-talebinin reddine, davacının kötü niyet tazminat talebinin şartları oluşmadığından reddine karar verilmiştir.
+Derece Mahkemesince alınan ve uygun bulunan bilirkişi raporuna göre davalı bankanın kredi borçlusu dava dışı ...'tan 05.06.2014 tarihinde kullandırılan kredi nedeniyle muaccel hale gelmiş 193.678,62 TL asıl alacak, 612,87 TL işlemiş faiz ve 581,04 TL komisyon ücreti olmak üzere toplam 194.872,53 TL alacaklı olduğunun belirtildiği, takipte fazladan talep edilen 20.885,49 TL asıl alacak, 4,37.TL işlemiş faiz ve 62,65.TL %3 komisyon ücreti olmak üzere toplam 20.952,51 TL'lik kısım için davacının borçlu olmadığının tespitin gerektiği, davacının kefaleti eş rızası olmadığı için geçersiz olsa da, kefaletten ayrı ve bağımsız olarak imzaladığı bono nedeniyle aval veren olarak bu miktar alacaktan asıl borçlu gibi sorumlu olacağı, gerekçesiyle davalı vekilinin istinaf isteminin kısmen kabulüyle İlk Derece Mahkemesi kararı kaldırılarak yeniden esas hakkında hüküm tesis etmek suretiyle davanın kısmen kabulüne, davacının Kozan İcra Müdürlüğü'nün 2016/376 E. sayılı dosyasına konu borçtan, 20.885,49 TL asıl alacak, 4,37.TL işlemiş faiz ve 62,65 TL %3 komisyon ücreti olmak üzere toplam 20.952,51 TL'lik kısmından dolayı davalı bankaya borçlu olmadığının tespitine, fazlaya ilişkin talebinin reddine,
+davacının kötü niyet tazminat talebinin şartları oluşmadığından reddine karar verilmiştir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112679100)
 
 İlk Derece Mahkemesi kararına karşı davacı vekili ve davalı vekilince istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 27.
 
@@ -124,6 +136,8 @@ yapılmamış ise ödeme, vadesi ilk önce gelmiş olan borç için yapılmış 
 SONUÇ: Yukarıda (3.1.) bendinden açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin 14.04.2023 tarihli, 2021/751 Esas, 2023/460 Karar sayılı kararın indirim bedeli kısma ilişkin TEMYİZ SEBEPLERİNİN REDDİNE, (3.2.) bendinde açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesinin İlk Derece Mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/3618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043618100)
 
 Davacılar vekili dava dilekçesinde; davalının davacılar aleyhine bonoya dayalı takip yaptığını, takip dayanağı bononun davacı şirketin imzaladığı genel kredi sözleşmesinde kefil olan diğer davacılar tarafından teminat amaçlı olarak davalıya verildiğini, davalının kredi hesabıyla ilgili işlem veya takip yapmaksızın bonoyu takibe konu ettiğini, bono nedeniyle davacıların borçlu olmadıklarını ileri sürerek davacıların bono nedeniyle davalıya borçlu olmadıklarının tespitini ve kötü niyet tazminatının davalıdan tahsilini talep etmiştir.
 
@@ -141,6 +155,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2024/3549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105017200)
+
 Davacı vekili; davalının maliki bulunduğu dava konusu taşınmazın davacı tarafından 09.03.2012 tarihli kira sözleşmesi gereği 10 yıl süreyle kiralandığını, sözleşmede kiralanan binanın yedi katlı plaza olarak nitelendirildiğini, kullanım amacının “büro- showroom ve depo hizmetlerine tahsisli işyeri” olduğunu, binanın kullanım amacı ve şekline ilişkin olarak davalının onayı ile hazırlanan plana göre; 3. bodrum katın kısmen otopark kısmen seminer salonu, 2. bodrum katın showroom ve mimari departman, 1.
 
 …
@@ -157,6 +173,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'un Geçici 3 üncü maddes
 
 ## Yargıtay 6. HD 2024/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086481900)
+
 İlk derece mahkemesi kararına karşı taraflar vekillerince istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nce istinaf başvularının esastan reddine karar verilmiştir.
 
 …
@@ -167,6 +185,8 @@ sözleşmeden kaynaklanan alacaklarda temerrüt faizi uygulanabilmesi için alac
 temyiz itirazlarının reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2024/2544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051543900)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin temlik eden bankadan 17.04.2017 tarihinde kullandığı 2.000.000,00 TL meblağlı ticari kredi karşılığında icra takibine dayanak 10.04.2017 tanzim 27.09.2018 vade tarihli 2.600.000,00 TL senedin teminat amaçlı olarak verildiğini, 17.08.2018 tarihine kadar düzenli olarak ödenen kredi taksitlerinin ekonomik kriz sebebiyle yaşanan sıkıntı üzerine ödemesinin gecikmesi sonucunda banka tarafından kredi alacağının tahsili için işbu senede dayalı olarak 1.691.184,88 TL bedel üzerinden müvekkilleri keşideci ve kefiller aleyhine dava konusu kambiyo senetlerine özgü icra takibinin başlatıldığını, müvekkillerinin takip dayanağı senedin tanzim tarihi olan 10.04.2017 tarihinde alacaklı ile arasında hiçbir nakit alışverişinin bulunmadığını, müvekkilinin sadece 2.000,000,00 TL tutarında kredi kullandığını ve bu tutarın müvekkilinin hesaplarına 17.04.2017 tarihinde intikal ettiği gözetildiğinde senedin tanzim tarihi itibarı ile ortada bir borç olmadığının anlaşılacağını, senetteki borç tutarının 2.600.000,000 TL'den 1.691.184,88 TL'ye nasıl düşürüldüğünün de açıklanması gerektiğini, müvekkillerinin söz konusu senede yönelik herhangi bir ödemede
 bulunulduğunun iddia edilmesi halinde arada oluşan 908.815,12 TL tutarındaki ödeme dekontunun davalı bankadan istenmesi gerektiğini, kredinin teminatı olarak verilen senedin ayrı bir takip konusu yapılamayacağını, davalı bankanın müvekkiline ait hiçbir hesabı kat etmeksizin takip konusu senedi protesto ettirmeksizin takibe koymasının yargılamayı gerektiren ve mevcut ise gerçek borcun tespitini imkansız hale getirdiğini, takipte senede dayalı olarak 1.691.184,88 TL talep edilmiş ise de bu tutarın nasıl hesaplandığının bilinmediğini, zira taraflar arasında taksitli ticari kredi dışında, BCH, çek kredisi, artı para gibi farklı hesaplar bulunduğunu ileri sürerek 27.09.2018 ödeme 10.04.2017 tanzim tarihli 2.600.000,00 TL'lik senetten dolayı takip konusu yapılan 1.691.184,28 TL'lik kısımdan dolayı senedin iptali ile kambiyo senetlerine özgü başlatılan icra takibinin iptaline ve bu senet sebebiyle müvekkillerinin borçlu olmadıklarının tespitine, %20 kötü niyet tazminatına karar verilmesini talep etmiştir.

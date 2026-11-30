@@ -7,47 +7,21 @@ konu:
   - "§7. MİRAS ORTAKLIĞI VE PAYLAŞMA"
   - "I. ELBİRLİĞİ MÜLKİYETİ, BİRLİKTE HAREKET ZORUNLULUĞU VE MİRAS ORTAKLIĞI (TMK m. 640, 701-703)"
 bolum: "07-01"
-parca: "34/35"
-sira: "3587-3601"
-karar_sayisi: 15
+parca: "34/34"
+sira: "3590-3609"
+karar_sayisi: 20
 onceki: "miras.07-01.033.md"
-sonraki: "miras.07-01.035.md"
 kaynak_pdf: "https://drive.google.com/file/d/1s4Uxu30tKzleDbePq996nvHd_TTgqDlP/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # I. ELBİRLİĞİ MÜLKİYETİ, BİRLİKTE HAREKET ZORUNLULUĞU VE MİRAS ORTAKLIĞI (TMK m. 640, 701-703)
 
-> Av. Hakan Dimdik, "Miras Hukukuna İlişkin Emsal Kararlar" › §7. MİRAS ORTAKLIĞI VE PAYLAŞMA › I. ELBİRLİĞİ MÜLKİYETİ, BİRLİKTE HAREKET ZORUNLULUĞU VE MİRAS ORTAKLIĞI (TMK m. 640, 701-703) · parça 34/35 · sıra 3587-3601. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Ankara BAM 21. HD 2024/639 K.
-
-Dava; davalı şirketin 26/09/2020 tarihinde olağanüstü genel kurul toplantısında alınan kararların iptali ve davalı şirkete özel denetçi atanması istemine ilişkindir.
-
-…
-
-08/03/2021 tarihli bilirkişi raporunda özetle;
-2016-2017-2018-2019 yılı faaliyet raporlarında yer alan tutarların yasal defter kayıtlarında yer alan tutarlar ile uyumlu olduğu ve tutarların birbirini doğruladığı, ilgili dönem hesap bakiyelerinin yasal defter kayıtlan ile uyumlu olduğu, hesap bakiyelerinin aynı tutarlar üzerinden bilanço ve gelir tablosuna aktanldığı, aktarılan tutarların sonuç hesapları ile uyumlu olduğu ve tutarların birbirini doğruladığı, yasal defter kayıtlarının mali tabloları teyit ettiği görüldüğü, yasal defter kayıtlarına göre davalı şirket mali tablolarının gerçeği yansıttığı, davalı şirket 26.09.2020 tarihli olağanüstü genel kurul toplantı tutanakları ekinde yer alan faaliyet raporlarında yer alan verilerin yasal defter kayıtları ve şirket mali tabloları ile uyumlu olduğu ve tutarların birbirini doğruladığı, oy çoğunluğuna sahip olan hissedarlara yönetim kurulu üyesini seçebileceği kabulü altında bu kararın kanun veya esas sözleşme hükümlerine aykırılık oluşturduğuna ilişkin bir hususa rastlanmadığı, dosya kapsamındaki belgeler nazara alındığında davacının bilgi alma ve inceleme hakkının ihlâli durumunda bu hakkının kullanılamamasına ilişkin olarak TTK’nun 437. maddesinin 5. fıkrasında öngörülen usule
-başvurmadığı, toplamda 242.000 adet şirket payından 2 payın ... mirasçıları tarafından elbirliğiyle veya tereke temsilcisi vasıtasıyla yönetilmesi gerekir iken, bu paylar küsuratlı şekilde mirasçılara intikal ettirilerek paya bağlı haklar davacının da aralarında olduğu mirasçılar tarafından münferiden kullanıldığı, bir diğer ifade ile terekeye ait payların (... mirasçılarının elbirliği ile malik olduğu 2 payın) davaya konu genel kurulda kanuna uygun şekilde temsil edilemediği, davacının bilgi alma veya inceleme hakkını daha önce kullanıp kullanmadığı ve özel denetimin belirli olaylara hasredilip hasredilmediği hususunda değerlendirmenin mahkemeye ait olduğu, şirketin varlıklarının borçlarını karşıladığı ve borca batık olmadığı tespit edildiği, şirket veya pay sahiplerinin esas sözleşme ihlal edilerek zarara uğratıldığına yönelik somut bir olguya rastlanılmadığı, TTK m.439 gereğince kanunun veya esas sözleşmenin ihlal edilerek şirketi veya pay sahiplerini zarara uğratılıp uğratılmadığı, dolayısıyla özel denetimin bu koşulunun oluşup oluşmadığına yönelik incelemelerde şirketin kendi mülkiyeti olan fabrika binasından elde ettiği kira geliri dışında gelirinin bulunmadığı, şirketin
-kamu, mali müşavir, personel ve şirket ortağı .... ortağı/yöneticisi olduğu.... .... 57.000,00 TL borcunun bulunduğu, 31.12.2019 tarihli kaydi değer bilançosuna göre şirketin reel özvarlığı 1.769.591,04 TL, varlıklar/borçlar = %5,22 olduğu, şirket varlıklarının borçları karşıladığı ve borca batık olmadığı tespit edildiği, şirket veya pay sahiplerinin esas sözleşme ihlal edilerek zarara uğratıldığına yönelik somut bir olguya rastlanılmadığı bildirilmiştir.
-
-## Antalya BAM 16. HD 2024/612 K.
-
-HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenlere, ilk derece mahkemesi kararının gerekçesinde dayanılan delillerle, delillerin tartışılması sonucu maddi olay ve hukuki değerlendirmede usul ve yasaya aykırı bir yön bulunmamasına, HMK'nın 355/1 maddesi gereği incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, re'sen gözetilmesi gereken, kamu düzenine herhangi bir aykırılığın da bulunmamasına, esas sermaye payının birden fazla mirasçı tarafından iktisap edilmesi halinde medeni kanunun hükümlerine göre elbirliği (iştirak halinde) mülkiyet hakkı söz konusu olacağı için mirasçıların ortaklıktaki haklarının miras şirketi temsilcisi vasıtasıyla kullanmaları gerekeceği hususu da birlikte değerlendirildiğinde neticesi itibariyle doğru olan ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğunun anlaşılmasına göre; davacılar vekilinin istinaf itirazları yerinde görülmediğinden HMK'nın 353/1-b-1 maddesi gereğince istinaf başvurusunun esastan reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
-
-## Antalya BAM 16. HD 2024/374 K.
-
-Dava, menfi tespit istemine ilişkindir.
-
-…
-
-6100 sayılı HMK’nın 55. maddesi uyarınca, “Taraflardan birinin ölümü halinde mirasçılar mirası kabul veya reddetmemiş ise bu hususta kanunla belirlenen süreler geçinceye kadar dava ertelenir. Bununla beraber hâkim, gecikmesinde sakınca bulunan hallerde, talep üzerine davayı takip için kayyım atanmasına karar verebilir.” Diğer taraftan, dava devam ederken taraflardan birinin ölmesi halinde, TMK’nın 28/1 maddesi uyarınca ölen kişinin taraf ehliyeti son bulur. Bu durumda mirasçıları da ilgilendiren, mirasçıların malvarlığı haklarını etkileyen davaları, ölen tarafın mirasını reddetmeyen mirasçılarının, davayı mecburî dava arkadaşı olarak hep birlikte takip etmeleri gerekir.
-
-Yukarıda belirtilen hukuki ve fiili durumlar ışığında mahkemece, davacının mirasçılarının tespiti ile kendilerine usulünce davaya devam edip etmeyeceklerinin sorulması ve iştirak halindeki mülkiyet hükümlerine göre tümünün devam etmek istediklerini bildirmeleri halinde bu mirasçılara davacı sıfatı verilmek suretiyle; bir kısmının devam etmek istemediklerini bildirmeleri halinde terekeye temsilci tayin ettirmek suretiyle davaya devam edilerek gereken kararın verilmesi gerekmektedir .
-
-Yine davacılar ve davalı takip borçlusu ... mirasçıları olup takip alacaklısı ... de aynı zamanda ... mirasçısıdır. Bu durumda ... yönünden alacaklı ve borçlu sıfatı birleşmiş olduğundan eldeki davada terekeye temsilci tayini gerekirken bu husus yerine getirilmeden yani taraf teşkili sağlanmadan karar verilmesi hatalı olmuştur.
+> Av. Hakan Dimdik, "Miras Hukukuna İlişkin Emsal Kararlar" › §7. MİRAS ORTAKLIĞI VE PAYLAŞMA › I. ELBİRLİĞİ MÜLKİYETİ, BİRLİKTE HAREKET ZORUNLULUĞU VE MİRAS ORTAKLIĞI (TMK m. 640, 701-703) · parça 34/34 · sıra 3590-3609. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 14. HD 2023/2096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980966000)
 
 AŞ'nin 25.03.2023 tarihinde gerçekleştirilen 2021 yılı olağan genel kurul toplantısında alınan kararların iptaline dair açılan davada ihtiyati tedbir talebinin reddine ilişkin ara kararın istinaf edilmesi üzerine, dairemizin 2023/2373 E 2023/2051 K14.12.2023 tarihli ve İstanbul BAM 13 Hukuk Dairesinin 2023/1731 E- 2023/1472 K sayılı ve 05.10.2023 tarihli karar içeriklerinde açıklanan gerekçelerle tedbir talebinin kabulü ile genel kurul toplantısında alınan kararların yürütülmesinin geri bırakılmasına karar verildiği anlaşılmaktadır. İş bu davadaki davalı şirketin 21.03.2023 tarihli 2021 yılı olağan genel kurul toplantısının aynı mahiyette olduğu, 24.01.2023 tarihinde yapılması gereken genel kurul toplantısının pay sahiplerinin talebi üzerine TTK'nın 420. maddesi gereğince 21.03.2023 gününe ertelendiği, toplantı tutanağına, müteveffa ...'na ait hisseleri temsil etmek üzere İstanbul 16.
 Sulh Hukuk Mahkemesinin 2023/1 tereke dosyasında verildiği iddia edilen yetki belgesi doğrultusunda tereke temsilcisi olduğunu beyan eden Av. ...'ün katılmayı talep ettiği ve ilgili mahkeme kararını şirket yönetim kuruluna sunduğu ve TTK'nın 420. maddesi gereğince toplantının ertelenmesini talep ettiği, ancak yönetim kurulu kararının yürürlükte olduğu belirtilerek ...'nun bir hissesi ya da terekenin söz konusu olmadığı, bu sebeple tereke temsilcisinin genel kurulda oy kullanamayacağının ifade edildiği, terekeye ait payların tereke temsilcisi tarafından temsil edilmesi gerektiğini, toplantıyı kabul edilmemesini doğru bulmadığını belirterek muhalefet ettiği, toplantıda alınan kararların hükümsüzlüğüne dair tereke temsilcisinin butlan nedeniyle iptal ve yürütmenin geri bırakılmasına dair iş bu davayı açmış olduğu anlaşılmıştır. TTK'nın 449/1. maddesine göre; Genel kurul kararı aleyhine iptal veya butlan davası açıldığı takdirde mahkeme, yönetim kurulu üyelerinin görüşünü aldıktan sonra, dava konusu kararın yürütülmesinin geri bırakılmasına karar verebilecektir. TMK'nın 640. Maddesine göre;
@@ -57,6 +31,8 @@ Mirasçılar terekeye elbirliğiyle sahip olurlar ve sözleşme veya kanundan do
 Somut olayda, davacı ve dava dışı mirasçıların açmış olduğu davalar ile ilk derece ve istinaf mahkeme kararları ve dava dilekçesine ekli bilgi ve belgelerden, davacının davada haklılığını yaklaşık olarak ispat etmiş olduğunun kabulü ile davacının 21.03.2023 tarihinde gerçekleştirilen genel kurul toplantısında alınan kararların yürütülmesinin geri bırakılmasına karar verilmesi gerekirken, talebin reddine karar verilmesi isabetli görülmemiş, bu nedenle davacının istinaf başvurusunun kabulü gerekmiştir. Her ne kadar davalı vekilince istinafa cevap dilekçesinde, davacı tereke temsilcisinin görevinin İstanbul 3. Asliye Hukuk Mahkemesi kararı ile kaldırıldığı belirtilmiş ise de aynı kararda terek temsilcisinin değiştirildiği, davaya yeni tereke temsilcisi tarafından devam edilebileceği dikkate alındığında, ihtiyati tedbir karar verilmesine engel bulunmadığı değerlendirilmiştir.
 
 ## İstanbul BAM 13. HD 2023/1894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966967200)
 
 Noterliğinin 24/03/2022 tarih ve ... yevmiye sayılı ihtarnamesine cevaben gönderilen 28/03/2022 tarih ve ... sayılı cevabi yazıda Türk Ticaret Kanununun 432. Maddesi ve Anonim Şirketlerin Genel Kurul Toplantılarının Usul Ve Esasları İle Bu Toplantılarda Bulunacak Gümrük Ve Ticaret Bakanlığı Temsilcileri Hakkında Yönetmeliğin 18/6 maddesi gereğince bir pay birden çok kişinin ortak mülkiyetinde ise, bunların ancak kendi içlerinden veya dışarıdan seçecekleri bir temsilci vasıtasıyla genel kurula katılıp oy kullanabilecekleri ve banka esas sözleşmesinin 10. maddesi gereğince "hisse senedinin birden ziyade sahipleri varsa şirkete karşı olan haklarını ancak müşterek bir mümessil vasıtasıyla kullanabilirler" hükmü gereğince ...'ın talebini kabul etmediğini, tüm mirasçıların 30/03/2022 tarihinde icra edilecek .. Bankası A.Ş.
 Olağan Genel Kurul Toplantısında temsil edilebilmesi muristen miras olarak kalan tahvil hisseleri ve diğer hakları takip edebilmek ve miras ortaklığının hak kaybının engellenmesi zımnında 30/03/2022 tarihli olağan genel kurul toplantısına katılım sağlanabilmesi, murisin terekesinin henüz taksim edilmemiş olması mirasçılar arasında iştirak halinde mülkiyet söz konusu olduğu, davalı ...
@@ -86,6 +62,8 @@ isteminin kabulü ile HMK'nın 353/1.a.6 maddesi uyarınca ilk derece mahkemesi 
 
 ## İstanbul BAM 17. HD 2023/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974453200)
+
 AŞ'ye satmış olduğunun sabit olması ve ana sözleşme değişikliği ile işletme kooperatifine dönüşen davalı kooperatif ana sözleşmesine göre ortaklık şartlarını taşımayan davacının, davalı kooperatif nezdinde üyeliğinin bulunmadığının kabul edilmesi gerektiği bildirilmiştir. Somut olayda, davacı, davalı kooperatif nezdinde 3/8 oranında ortaklık payının bulunduğunu iddia ederek kooperatif üyeliğinin tespiti ile adına tesciline karar verilmesini talep etmiştir. Davacı, bu ortaklık payının 1/4'ünü ...den; 2/8'ini ise ... devir yoluyla aldığını iddia etmektedir. Bakırköy .... Noterliğinin 25.03.1985 tarih ve ... yevmiye sayılı hisse devir senedi ile, davalıların murisi ..., davalı kooperatifteki 4. Blok B tipi iki ünite işyerinden 408/A numaralı ambarın, ambar kısmının 2/3 hissesini uhdesinde tutarak bakiye 1/3 hissesini 260.000.00 TL bedel mukabilinde davacıya; altlı üstlü yazıhane kısmını da 180.000 TL bedel mukabilinde ... devrettiği anlaşılmıştır. Buna göre devir sözleşmesi, nitelikleri belirtilen taşınmazın belirli bir hissesinin devredilmesi amacına yönelik olup kooperatif üyeliğinin devredilmesine ilişkin değildir.
 Bu husus davacı, ... ve ... tarafından imzalanıp davalı kooperatife sunulan 16/07/1990 tarihli yazı içeriği ile de sabittir. Söz konusu yazı ile, tapu işlemlerinde, söz konusu hisseler dikkate alınarak tescilin yapılması talep edildiğinden kooperatif ortaklığı bakımından bir talep söz konusu değildir. Bu nedenle taşınmazın devri, ortaklığın da devri anlamına gelmeyeceği için davalıların murisi ..., vefat ettiği 09.01.1990 tarihine kadar kooperatif üyesi olduğuna şüphe yoktur. Davalıların murisi ... 09.01.1990 tarihinde vefat etmiş olup artık mirasçıları arasında söz konusu kooperatif üyeliği bakımından elbirliği mülkiyeti hükümleri geçerlidir. 4721 sayılı TMK'nun 702/2 maddesine göre ise, kanunda veya sözleşmede aksine bir hüküm bulunmadıkça, gerek yönetim, gerek tasarruf işlemleri için ortakların oybirliğiyle karar vermeleri gerekir. Buna göre Bakırköy ....
 
@@ -104,6 +82,8 @@ Davacı ve diğer ortaklara mütevaffa ... ’ın payı miras olarak intikal etm
 
 ## İstanbul BAM 17. HD 2023/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948672600)
+
 Dava, ticari ilişki kapsamında fazladan tahsil edildiği belirtilen alacağın tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -115,6 +95,8 @@ Bu anlamda fazladan bedel tahsil edildiği ile ilgili, davalı şirketin, ...-..
 
 ## İstanbul BAM 43. HD 2023/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960906900)
+
 Dava, anonim şirket genel kurul kararların iptali, davasıdır.
 
 …
@@ -123,6 +105,8 @@ Maddesine göre, finansal tabloların müzakeresi ve buna bağlı konular, serma
 Dava konusu genel kurul toplantısı ile ilgili davet yazısının iadeli taahhütlü olarak davacıya gönderildiği davacının da kabulündedir. Bu davet yazısında, şirketin finansal tabloları ve yönetim kurulu faaliyet raporlarının şirket merkezinde, belirtilen adreste pay sahiplerinin incelemesine hazır bulundurulduğuna dair açıklama yer almaktadır. Davacı tarafça, finansal tabloların şirket merkezinde hazır edilmediği veya incelenmesine izin verilmediği de iddia edilmemiş olup, bu kapsamda bilgi alma ve inceleme haklarının kullandırılmadığı iddiası dinlenebilir değildir.
 
 ## Ankara BAM 21. HD 2023/940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910440500)
 
 Dava; davalı şirketin 02/12/2017 tarihli Genel Kurulu'nda alınan kararların hükümsüz olduğunun tespiti / iptali istemine ilişkindir.
 
@@ -134,10 +118,14 @@ Kadıköy 10. Noterliğinin 06/05/2016 Tarih ve 6908 Yevmiye Numaralı İhtarnam
 
 ## İstanbul BAM 13. HD 2023/683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887390500)
+
 Buna göre davalı şirkete karşı, dava konusu genel kurullarda alınan kararların batıl olduğunun tespiti veya iptali davası açma hakkı terekeden doğan bir hak olup, TMK'nun 640/2 fıkrası uyarınca tüm yasal mirasçılar tarafından birlikte kullanılmak durumundadır. Bu yönüyle de davacının aktif husumeti bulunmamaktadır. Bu izahın, davacının ileri sürdüğü, dağıtılmasına karar verilmeyen kar payı alacaklarının tespiti talebi ile 1997 ve 1998 yılına ait dağıtılmasına karar verilen kar payının tahsili talepleri bakımından da geçerli olduğuna kuşku yoktur. Davacının aslında, muris ...'ya ait olduğunu iddia ettiği paylara tekabül eden dağıtılmasına karar verilmeyen kar payı tutarları ile 1997 ve 1998 yıllarına ait kar paylarının miras payı oranında kendisine ödenmesine karar verilmesini talep ettiği görülmektedir. Özünde terekeye ait olan kar payı tutarlarının terekeye ödenmesi talep edilmediğine göre, dava dışı yasal mirasçıların açılan davaya muvafakat edip etmediklerinin araştırılmasına da lüzum bulunmamaktadır.
 Zira davacı ...'in henüz mirasın paylaşılmamış olması karşısında, miras payı oranında kar payının tahsilini talep hakkı bulunmadığı gibi, böyle bir davanın tereke adına açılabilmesi için dahi tüm yasal mirasçıların birlikte hareket etmesi zorunludur. Tüm bu gerekçelerle; mahkemece davacının tüm taleplerinin aktif husumet yokluğundan reddine karar verilmesi isabetli olduğu gibi, sonuca etkili olmayacak muris muvazasına dayalı davanın bekletici mesele yapılmamış olmasında da isabetsizlik mevcut olmadığından, davacı ... yönünden ileri sürülen istinaf sebepleri yerinde bulunmamıştır.
 
 ## İzmir BAM 17. HD 2023/546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882335600)
 
 Dava, bankacılık işlemine dayalı menfi tespit istemine ilişkindir.
 
@@ -147,6 +135,8 @@ Davacının ölümü ile mirasçıları arasında elbirliği mülkiyeti oluşmu�
 
 ## Ankara BAM 21. HD 2022/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812105500)
+
 Dava; davalı şirketin 09/06/2018 tarihli olağan genel kurul toplantısında alınan kararların hükümsüzlüğünün tespiti ve iptali istemine ilişkindir.
 
 …
@@ -154,3 +144,69 @@ Dava; davalı şirketin 09/06/2018 tarihli olağan genel kurul toplantısında a
 Ölüm ile murisin bütün diğer malvarlığı gibi, anonim şirket payları da terekeye dahil olmaktadır. Ölüm halinde mirasçılar tereke üzerinde iştirak halinde mülkiyet esaslarına göre tasarruf etmektedirler. Dolayısıyla, mirasçılar arasında başka türlü bir taksim anlaşması olmadığı sürece, mirasçıların terekeye dahil anonim şirket payları üzerinde iştirak halinde mülkiyet esaslarına göre tasarruf etmeleri gerekecektir. Bu çerçevede dava dosyası içeriğinde bulunan mirasçılık belgelerine göre; ... mirasçılarının; ..., ... ..., ... ve ... olduğu; ... ... mirasçılarının; ..., ... ve ... olduğu, davalı şirkette, iki ortağın ölümü ile terekeye dahil olmuş pay miktarının, ... %12 ve... %24 olmak üzere payların toplam %36 sı olduğu anlaşılmaktadır.
 Dava konusu genel kurul toplantı tutanağında, “şirketin hazirun cetvelinin tetkikinden şirketin toplam sermayesinin 1.500.000,00 TL olduğu; sermayenin 15.000.00 adet paya bölündüğü, yapılan yoklamada, 506.250,00 TL sermayeye karşılık 5.602.500 adet payın asaleten, toplam 9.937.500,00 TL sermayeye karşılık 9.937.500 adet payın ise vekaleten toplantıya iştirak için hazır bulunduğu; - 506.250,00 TL sermayeye karşılık 5.602.500 adet payın sahibi ...'in; - 487.500,00 TL sermayeye karşılık 4.875.000 adet payın ...'na vekaleten ...'in; - 506.250,00 TL sermayeye karşılık 5.602.500 adet payın sahibi ...'na vekaleten ...'un toplantıda hazır olduğu” belirtilmiştir. Hazirun cetvelinde, terekeye dahil olmuş payların ayrıca gösterilip, maliklerinin elbirliği şeklinde belirlenmesi gerekirken, sanki taksim yapılmış gibi paylaştırılarak gösterilmiştir. Elbirliği şeklinde malik olunan paylar üzerinde maliklerin oybirliği ile tasarruf etmeleri gerekecektir. Şu halde davacının ve davalı şirketin diğer ortaklarının murislerinden gelen ve elbirliği şeklinde malik olan payları dava konusu genel kurulda temsil edilmemiştir. Nitekim bu husus Yargıtay 11.
 HD tarafından 18/01/2022 tarihli ve 2020/6453 Esas -2022/382 Karar sayılı ilamıyla onanan Dairemiz 17.06.2020 tarihli ve 2019/1736 Esas-2020/544 Karar sayılı kararıyla sabittir. TTK'nın 416. Maddesinde düzenlenen çağrısız genel kurul koşulu da somut olayda gerçekleşmemiştir. Bu sebeple de dava konusu genel kurul toplantısında alınan kararların yok hükmünde olduğuna karar verilmesi gerekirken ilk derece mahkemesince yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır.
+
+## Ankara BAM 21. HD 2022/560 K.
+
+İlk derece mahkemesince yargılama sırasında alınan mali müşavir bilirkişi Prof. Dr. ... ile Prof.
+Dr. ... tarafından düzenlenen 16/11/2017 tarihli bilirkişi heyeti kök ve 05.11.2018 tarihli ek raporda özetle; bir üyenin ölmesi halinde, diğer üyenin bir karar alması mümkün olmayıp, alacağı kararların, toplantı ve karar yetersayısı olmaması sebebiyle kurucu unsurları bulunmadığından yok hükmünde olacağı düşüncesiyle; dava konusu boşalan üyeliğe yeni üye atanması ve genel kurul toplantısı yapılmasına dair kararların da yok hükmünde olduğu; yok hükmündeki yönetim kurulu kararı ile toplanan genel kurulun da, kurucu unsurlarından birisi eksik olması sebebiyle yok hükmünde olduğunun kabulü gerekeceği; toplantı yapılmasına ilişkin karar dışında, yönetim kurulu tarafından yapılan çağrı da yok hükmünde olacağından, bu bakımdan da genel kurul toplantısı kurucu unsurlarından birisi eksik olarak toplanmış ve bu sebeple yok hükmünde olacağı; hazirun cetvelinde, terekeye dahil olmuş payların ayrıca gösterilip, maliklerinin elbirliği şeklinde belirlenmesi gerekirken, sanki taksim yapılmış gibi paylaştırılarak gösterilmiş olduğu; elbirliği şeklinde malik olunan paylar üzerinde maliklerin oybirliği ile tasarruf etmeleri gerekeceği; davacının bu paylara ilişkin oyların kullanılmasında ret OYU
+vereceği kabul edilse bile kalan paylarla karar çoğunluğu sağlandığından, bu hususun yokluk, butlan veya iptal sebebi olmayacağı; genel kurul toplantı tutanağının 4. Maddesi ile bu talebin reddedildiği ve konunun görüşülerek karara bağlandığı, davacının karara muhalefet ederek, olumsuz oy kullandığı; halka açık olan anonim şirketlerde sermayenin %5'ine, kapalı anonim şirketlerde İse %10'una sahip olan pay sahipleri tarafından talep edilmesi halinde, finansal tabloların müzakeresi ve buna bağlı konular -örneğin; yönetim kurulu üyelerinin, yöneticilerin ve denetçilerin ibrası-, toplantı başkanının kararıyla bir ay sonraya bırakılması gerektiği; bu gündem maddesi ile ilgili görüşmelerin ertelenmesi gerekirken, görüşülerek karara bağlanmasının TTK nun 420/1 inci maddesine aykırı olduğu; yönetim kuruluna tek kişinin seçilmiş olması bakımından kararın esas sözleşmeye aykırı olmayacağı belirtilmiştir.
+
+Uyuşmazlık davalı ... şirketin yönetim kurulu kararının yok hükmünde olup olmadığı, 22.01.2016 tarihli yönetim kurulu kararı ile şirkete TTK'nın 363. Maddesi uyarınca yönetim kuruluna geçici atama yapılmasının ve daha sonra bu yönetim kurulunun dava konusu olağan genel kurul toplantı çağrısının usulsüz olup olmadığı, davacının ve diğer ortakların murislerinden gelen hisselerin elbirliği halinde mülkiyet hükümleri gereği usulüne uygun olarak genel kurulda temsil edilip edilmediği, genel kurulda alınan kararların butlanla malul olup olmadığı noktalarında toplanmaktadır.
+
+## Sakarya BAM 7. HD 2021/2271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729419800)
+
+Bu düzenlemeler göstermektedir ki, miras ortaklığı mirasın tümü üzerinde söz konusu olduğundan, tereke payları ayrılmaksızın ortaklığa dahil olan mirasçılara aittir. Tereke üzerinde ortaklık devam ettiği sürece, mirasçıların somut ve bağımsız payları mevcut değildir.Miras ortaklığını oluşturan mirasçılar, terekedeki malvarlığı değerleri üzerinde elbirliği halinde mülkiyet hükümleri gereğince malik oldukları için, kural olarak tek başlarına veya birkaçı birlikte hareketle terekeye dahil hakkın biri üzerinde tasarrufta bulunamazlar.
+
+Hal böyle olunca, tüm mirasçıların terekeye dahil olan bir hak veya malın terekeye iadesi için birlikte dava açmaları veya hazır olmayanların usulüne uygun şekilde vekaletname ibraz etmeleri veya TMK’nın 640. maddesi gereğince miras ortaklığına temsilci atanması gerekir. Nitekim, Yargıtay Hukuk Genel Kurulu’nun 26.12.1986 tarih ve 1985/11-820 E., 1986/1177 sayılı kararında da bu ilke benimsenmiştir. Anılan karardan sonra 4721 sayılı Kanunun (TMK) 644. maddesi ile getirilen diğer bir yol ise, iştirak halindeki mülkiyetin müşterek mülkiyete dönüştürülmesidir. Buna göre, mirasçılar ya yukarıda açıklanan ilkeler çerçevesinde ortak hareket edecek ya da iştirak halinde mülkiyeti, müşterek mülkiyete dönüştüreceklerdir. (Yargıtay HGK'nın, 2011/15-782 E. 2012/135 K. sayılı kararı)
+
+4721 sayılı Türk Medeni Kanununun 644. maddesi gereğince bir mirasçı, terekeye dahil malların tamamı veya bir kısmı üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi isteminde bulunduğu takdirde sulh hakimi, diğer mirasçılara çağrıda bulunarak belirleyeceği süre içinde varsa itirazlarını bildirmeye davet eder.
+
+## Ankara BAM 21. HD 2021/1297 K.
+
+Dava, ticaret sicil memuru kararına itiraz istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
+
+…
+
+Öncelikle tereke temsilcisinin görevinin 08.08.2020 tarihi itibarıyla sona erdiğine dair Eskişehir 2. Sulh Mahkemesince verilen ek karar 14/12/2020 tarihli olup dava konusu iptali istenilen sicil müdürlüğünün 24.11.2020 tarihinden sonra verilmiştir. Kaldı ki ...'ın terekesine atanan ... ... başkanlığında düzenlenen ... Miras Ortaklığı Toplantısı adı altında 08.08.2020 tarihinde yapılan ve 2020/01 tarihli kararda alınan 10 nolu karar ile "Müteveffa ... terekesinde kayıtlı olan tüm malvarlığının elbirliği ile mülkiyetten çıkartılarak müşterek mülkiyete çevrilmesine oybirliği ile karar verilmiştir." karar verildiği, ayrıca anılan toplantı tutanağında murisin banka hesabındaki paralarının ve üzerinde ipotek bulunmayan taşınmazların Eskişehir 4. Noterliğinin 19.04.2019 tarihli ve ..... nolu mirasçılık belgesinde belirtilen oranlarda mirasçılara intikallerinin yapılmasına" karar verildiği anlaşılmıştır. Bu kararda muris ...'ın şirketteki payı ile ilgili herhangi bir karar alınmamıştır. Şu halde davacı şirkette muris ..... ait 2220 payın kime devredildiği veya bu payları kimin temsil ettiğiyle ilgili dosyada delil bulunmamaktadır.
+O halde davalı sicilin vermiş olduğu karara karşı açılan işbu davada ilk derece mahkemesince davanın reddine karar verilmesinde herhangi bir isabetsizlik görülmediğinden davacı vekilinin istinaf sebeplerine itibar edilmemiştir.
+
+## İstanbul BAM 17. HD 2020/1920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601733500)
+
+8\. vd maddelerde yer alan düzenlemenin “14”. maddesi “ Ortağın ölümü ve ortaklığın devri “ dir.Maddede, ortağın ölümü ile ortaklık sıfatının sona ereceği, ana sözleşmede gösterilecek şartlarla ölen ortağın mirasçılarının kooperatifte ortak olarak kalmalarının sağlanacağı belirtilmiş, son fıkrada ise ortaklığın devredilebileceği, yönetim kurulunun, ortaklığı devralan kişinin ortaklık niteliğini taşıması halinde bu kişiyi ortaklığa kabul edeceği belirtilmiştir. Somut davada, mirasçılar ortaklığı davalı gerçek kişiye devretmiş ve kooperatif yönetim kurulu ortaklık şartlarını taşıyan davalıyı kooperatif ortağı olarak kabul etmiştir.
+TMK ‘nın 599. maddesinde, mirasçıların, mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanacakları, aynı yasanın 640. maddesinde, birden çok mirasçı bulunması halinde, mirasın geçmesiyle birlikte paylaşmaya kadar, mirasçılar arasında terekedeki bütün hak ve borçları kapsayan bir ortaklık meydana geleceği, mirasçıların terekeye elbirliğiyle sahip olacakları ve sözleşme veya kanundan doğan temsil ya da yönetim yetkisi saklı kalmak üzere, terekeye ait bütün haklar üzerinde birlikte tasarruf edecekleri, mirasçılardan birinin İstemi üzerine sulh mahkemesinin, miras ortaklığına paylaşmaya kadar bir temsilci atayabileceği belirtilmiştir. Mirasçıların tamamının katılımı ile ortaklık pay devri gerçekleştirilmiş, geçerli şekilde yapılmıştır. Mahkemece alınan 1. ve 3. bilirkişi heyet rapor sonuçları aynı olup, 2. bilirkişi raporunda, bir kısım eksik belgelerin tamamlanması aşamasından sonra rapor düzenleneceği belirtilmiş olduğundan, sonuç olarak raporlar aracında çelişkinin varlığından söz edilemeyecektir. Kaldı ki, bilirkişi raporu takdiri delildir.
+Mahkemece, raporun dosya kapsamına uygun, yeterli ve gerekçeli olduğunun kabulü ile hükme esas alınmasında bir usulsüzlük görülmemiştir. Çünkü, raporlar, yasal düzenlemeler kapsamında ve mahkemenin denetimine açık ve dosya kapsamına uygun bir şekilde düzenlenmiştir.
+
+## İstanbul BAM 13. HD 2019/419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492075700)
+
+Ölenin mirasçıları kendiliğinden ortaklık payını iktisap ettiklerinden ve şirket ana sözleşmesine, 6762 sayılı TTK'nın 540/1 ve 6102 sayılı TTK 623/1 maddesine göre elbirliği ile malik olan mirasçılar şirket ortağı olarak şirketi temsil ve ilzama yetkili olduklarına göre şirketin organsız kaldığından bahsedilemeyecektir.Yine her dava davanın açıldığı tarihteki duruma göre karara bağlanır. Davanın açıldığı tarihte davacı şirket müdürü müdürlükten azledilmemiş olup, şirket müdürü sıfatı devam etmektedir. Davacının şirket müdürlüğünden azline dair Kadıköy 4. Asliye Ticaret Mahkemesinin 2009/873 E. 2010/614 K. sayılı kararı dava açıldıktan sonra 08/05/2013 tarihinde kesinleşmiştir. Buna göre de davanın açıldığı tarihte davacı şirket müdürü olup organ boşluğundan söz edilemeyecektir.
+6103 sayılı TTK'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un 3. maddesinin 'Tarafların iradelerinden bağımsız olarak, kanunla düzenlenen hukukî ilişkilere, bunlar Türk Ticaret Kanunu'nun yürürlüğe girmesinden önce kurulmuş olsalar bile, Türk Ticaret Kanunu hükümleri uygulanır' hükmü uyarınca tek kişilik limited şirketin varlığını kabul eden 6102 sayılı TTK hükümlerinin yürürlükten önceki olaylara da uygulanmasını mümkün kıldığı dava tarihinden sonra yürürlüğe giren 6102 sayılı TTK'nın 573/1. maddesi uyarınca limited şirketlerin tek ortaklı olarak da tüzel kişiliğini ve ticari hayatlarını sürdürmeleri mümkün hale gelmiştir. Aynı Kanun'un 636/3. maddesi hükmüne göre de haklı sebeplerin varlığında, her ortağın mahkemeden şirketin feshini isteyebileceği, mahkemece, istem yerine, davacı ortağa payının gerçek değerinin ödenmesine ve davacı ortağın şirketten çıkarılmasına veya duruma uygun düşen ve kabul edilebilir diğer bir çözüme hükmedebileceği düzenlenmiştir.
+Buna göre de dava tarihinden sonra yürürlüğe giren 6102 sayılı TTK hükümleri gereğince davalı limited şirketin tek ortaklı olarak devam edebileceği gözetilerek şirketin feshi yerine uygun düşen ve kabul edilebilir diğer bir çözüme de hükmedilebileceği dikkate alındığında, şirketin feshine karar verilmiş olması hatalı olmuştur.Şirketin uzun yıllardır gayrı faal olduğu bu nedenle feshi gerektiği yönündeki iddiaya gelince;
+
+## İstanbul BAM 12. HD 2019/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479522800)
+
+Ayrıca haklı sebebin hiç şüphesiz dava tarihi itibariyle mevcut olması gerekmektedir.Öncelikle TTK’nu 596/1 maddesi (6762 sayılı TTK 521)“Esas sermaye payının, miras, eşler arasındaki mal rejimine ilişkin hükümler veya icra yoluyla geçmesi hâllerinde, tüm haklar ve borçlar, genel kurulun onayına gerek olmaksızın, esas sermaye payını iktisap eden kişiye geçer.” hükmünü haizdir. Bu yasa hükmü uyarınca Limited Şirketlerde murisin ölümü üzerine payları, hiçbir işleme gerek kalmaksızın kendiliğinden kanuni miras paylarına göre bölünerek mirasçılarına intikal ettiğinden, iştirak hükümlerinin uygulanmasına gerek bulunmamaktadır (Yargıtay 11.Hukuk Dairesi’nin emsal niteliğindeki 17/05/2013 tarihli 2012/8781 E., 2013/10235 K. sayılı ve 20/12/2011 tarihli 2010/5905 E., 2011/17291 K. sayılı kararı). O halde davacının, murise ait henüz paylaşılmamış tereke içerisindeki şirket hisselerinin iştirak halinde olduğu ve mirasçıların elbirliği ile alacakları karar olmadan müşterek mülkiyete çevrilmesi suretiyle davalı tarafça yasaya aykırı işlem yapıldığı yönündeki iddiası yerinde görülmemiştir.
+Davacının diğer iddialarına yönelik olarak ise; öncelikle dava dışı şirket tarafından ortaklara hitaben düzenlenen Bakırköy ....Noterliği’nin 04/10/2016 tarihli ..... yevmiye nolu ihtarnamesi incelendiğinde, murisin vefatı tarihinde şirketin piyasaya olan cari borçları yanında muhtelif bankalara kredi borçları olduğunun, büyük kısmının ödendiğinin, ancak bankaların çalışma kuralları gereği yeni kredi kullanımının mümkün olmadığının, şirketin önemli üretim aracı olan döner ocağın yenilenmesi gerektiğinin ve bu nedenle finans temin araç ve yöntemlerinin görüşülmesi gerektiğinin, şirketin faaliyetlerine devam etme koşullarının oluşturulamaması halinde işçilerin kıdem tazminatının ödeme koşullarının tartışılması gerektiğinin, şirketin vergi borcu yapılandırma kapsamında bulunup bulunmadığının tartışılması ve şirket hisse sorununun çözümü gerektiğinin bildirildiği görülmüştür.
+
+## İstanbul BAM 14. HD 2018/1140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449957100)
+
+Dava, dava dışı anonim şirketin 2012-2013 ve 2014 yıllarında yönetim kurulu üyeleri olan davalıların, şirketi zarara uğrattığı iddiasına dayalı sorumluluk davasıdır.
+
+…
+
+Taksim edilmediği sürece tereke iştirak halinde mülkiyet hükümlerine tabidir. İştirak halinde mülkiyette mirasçıların terekeye ait bir mal, hak, borç veya alacaktan yalnız kendi payına düşen kısım için dava açamaz. Çünkü bir mirasçının iştirak halindeki pay üzerinde tasarrufta bulunma yetkisi yoktur. Bu durumda, murisin terekesine atanan temsilcinin davaya icazet vermediği gözetildiğinde davanın aktif husumet ehliyeti yokluğundan reddinde isabetsizlik bulunmamaktadır.
+
+## İstanbul BAM 9. HD 2018/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392945200)
+
+Türk Medeni Kanunu'nun 640. maddesi uyarınca, mirasçılar arasında elbirliğiyle mülkiyet hükümleri geçerli olup aralarında zorunlu dava arkadaşlığı vardır. Bu nedenle davada, tüm mirasçıların birlikte hareket etmeleri veya diğer mirasçıların muvafakatlarını almaları ya da miras şirketine temsilci tayin ettirmeleri gereklidir.

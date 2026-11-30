@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197228300)
+
 Davacı vekili dava dilekçesinde özetle; davalının İstanbul Anadolu 9. İcra Dairesi ... E.
 
 …
@@ -46,6 +48,8 @@ Kabule göre, davaya cevap vermeyen ve dolayısıyla yetki itirazında bulunmaya
 
 ## İzmir BAM 11. HD 2026/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197664400)
+
 Somut uyuşmazlıkta dava konusu uyuşmazlık 18.12.2019 tarihli sulh protokolü başlıklı belgeden kaynaklanmakta olup protokolün 10.maddesinde Bakırköy Mahkemeleri ve İcra Dairelerinin yetkili kılındığı görülmüştür.
 İlk derece mahkemesince her ne kadar davalının tacir olduğunun ileri sürülmemiş olması ve dosya kapsamında bu yönde bir delil ve belgenin de dosyada toplanmadığı gerekçesiyle yetki sözleşmesinin geçersiz olduğu belirtilerek yetki itirazının reddine karar verilmiş ise de, HMK'nın 33.maddesi uyarınca Kanun resen uygulanacak olup, davalı tarafça açıkça sözleşmede yer alan yetki şartına dayalı olarak yetki itirazında bulunulduğuna göre kendisinin yetki sözleşmesi yapmaya ehil olduğunun da bu itirazın içerisinde bulunduğunun kabulü gerektiği, kaldı ki tarafların iddia ve savunmalarında yetki sözleşmesinin geçersiz olduğuna ve tarafların tacir sıfatının bulunmadığına yönelik de bir delil bulunmadığı, o halde dosya kapsamında toplanan bilgi ve belgelerden tarafların tacir olup olmadıklarına dair yeterli kanaat oluşmaması halinde davayı aydınlatma ödevi kapsamında taraflardan bu hususta delil göstermelerinin istenmesi gerektiği gibi mahkemece tacir sıfatının tespiti hususunda gerekli araştırmaların yapılarak sonucuna göre karar verilmesi gerekirken salt davalının tacir olduğunun ileri sürülmediği gerekçesiyle yetki sözleşmesinin geçersiz olduğunun kabul edilmesi yerinde görülmemiştir.
 
@@ -56,6 +60,8 @@ Somut uyuşmazlıkta dava konusu uyuşmazlık 18.12.2019 tarihli sulh protokolü
 İzmir 7. Asliye Ticaret Mahkemesi'nin 21.06.2023 gün ve 2021/712 Esas 2023/493 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196139400)
 
 Davacı vekili dava dilekçesinde özetle; davalının tarafına Bakırköy 7. İcra Müdürlüğü ...
 
@@ -74,6 +80,8 @@ Usûl ve yasaya uygun Bakırköy 3. Asliye Ticaret Mahkemesinin 24/10/2023 tarih
 
 ## İstanbul BAM 45. HD 2026/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195227800)
+
 Mahkemece; "...davacı tarafından alacağın tahsili için açılan davanın davacı lehine sonuçlandığı, davacının Bakırköy 7.İcra Müdürlüğünün ... esas sayılı takip dosyası üzerinden davalılar aleyhine ilamlı icra takibine geçtiği, davalılar tarafından ilama müstenit alacağın ödenmediği ve dosyada bir tehiri icra kararının da bulunmadığı, davalı şirketlerin yetkilisinin İİK'nın 177/4 ncü maddesi uyarınca dinlenmek üzere duruşmaya davet edildiği, duruşmada hazır bulunmadığı gibi geçerli bir mazeret de sunmadığı anlaşıldığından davalı şirketlerin İİK'nın 177/4 ncü maddesi hükümlerine göre iflâsına" karar verilmiştir.
 
 …
@@ -87,6 +95,8 @@ Davalılar vekillerinin istinaf başvurusunun AYRI AYRI KABULÜ ile Bakırköy 3
 
 ## İstanbul BAM 16. HD 2026/251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193467000)
+
 İHTİYATİ HACZE İTİRAZIN DEĞERLENDİRİLMESİ KARARI:İlk derece mahkemesinin 16.09.2025 Tarihli ek kararında;"... tüm dosya ve deliller birlikte değerlendirildiğinde alacaklı ... Anonim Şirketi ile borçlu ...arasında .../09/2023 tarihli faktoring sözleşmesi akdedildiği, dosya kapsamındaki çek/senet tevdi bordrolarında diğer borçlu şirket.......Ltd Şti adına imzanın da borçlu ...tarafından atıldığı, sözleşmenin 27. maddesinde İstanbul Mahkemeleri ve İstanbul İcra Müdürlüklerinin yetkili olduğu düzenlenmiş olup sözleşmedeki yetki koşulu itiraz eden borçluları bağlayacağından ihtiyati hacze yapılan yetki itirazı yerinde görülmemiştir.....ihtiyati haciz kararına ancak İİK'nın 265. maddesinde yazılı sebeplerle itiraz edilebileceği, bunun dışında menfi tespit, istihkak veya itirazın iptali davasında ileri sürülebilecek hususların, ihtiyati haciz kararına itiraz olarak ileri sürülemeyeceği gözetildiğinde itiraz edenin itirazının reddine" şeklinde karar vermiştir.
 
 …
@@ -95,6 +105,8 @@ Karşı taraflardan .... ..Şti vekilinin istinaf isteminin HMK'nun 353/1-b-1 ma
 
 ## İstanbul BAM 16. HD 2026/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193483500)
+
 MAHKEME KARARI: İstanbul 21.Asliye Ticaret Mahkemesi'nin 09.10.2025 tarihli 2024/621E. - 2025/653K. sayılı kararıyla; "...Somut olayda, dava dilekçesi ve ekleri incelendiğinde; 7455 sayılı yasanın 31. Maddesi ile değişik TTK'nın 5/A maddesinin 1. Fıkrası uyarınca, 01/09/2023 tarihinden itibaren menfi tespit davalarında arabuluculuğa başvurmuş olmanın dava şartı olduğu, Bakırköy 12.Asliye Hukuk Mahkemesi 202/332 esas sayılı ve 11/09/2024 tarihli yetkisizlik kararı ile dosyanın İstanbul 19.Asliye Hukuk Mahkemesi'ne tevzi edildiği, İstanbul 19.Asliye Hukuk Mahkemesi'nin 24/09/2024 tarihli görevsizlik kararının 24/10/2024 tarihinde kesinleştiği ve 25/10/2024 tarihinde mahkememize gönderildiği anlaşılmakla; davacının 24/09/2024 ile 24/10/2024 tarihleri arasında arabuluculuk dava şartını yerine getirmesi gerektiği, ancak mahkememizce verilen kesin süreye rağmen son tutanağın sunulmadığı; bu haliyle dava şartı eksik olduğu anlaşıldığından, davanın 6325 sayılı yasasının 18/A maddesinin 2. Fıkrası uyarınca usulden reddine..." karar verildiği görülmüştür.
 
 …
@@ -102,6 +114,8 @@ MAHKEME KARARI: İstanbul 21.Asliye Ticaret Mahkemesi'nin 09.10.2025 tarihli 202
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacının yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188934100)
 
 İstanbul 23. İcra Hukuk Mahkemesinin 03/03/2022 tarihli, 2021/748 Esas, 2022/171 Karar sayılı kararı incelendiğinde; davacı ...tarafından davalı ... aleyhine İstanbul 26. İcra Müdürlüğünün ... Esas sayılı takip dosyasının dayanağı olan senetle ilgili borçlu olmadıkları iddiasıyla takibin taliki veya iptali davası açıldığı, yapılan yargılama sonucunda "…davacı borçlu tarafından borcun itfa edildiğine ilişkin herhangi bir belge ibraz edilmediği ayrıca davacı borçlunun takip konusu senet üzerindeki imzaya itiraz etmediği, borca karşı itirazını İ.İ.K.'nun 169/a maddesinde belirtilen, resmi veya imzası ikrar edilmiş bir belge ile kanıtlamak zorunda olduğu, fakat bu nitelikte bir belge de ibraz etmediği, diğer itirazlarının mahkememizin dar yetkili mahkeme olması ve şekli inceleme yapması sebebiyle, davacı tarafın iddiaları yerinde görülmediği…" gerekçesiyle davanın reddine karar verildiği, kararın 02/07/2022 tarihinde kesinleştiği tespit edilmiştir.
 
@@ -119,6 +133,8 @@ Dava; menfi tespit istemine ilişkindir.
 
 ## Ankara BAM 21. HD 2026/20 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195795400)
+
 Mahkemece; dava dışı üçüncü kişiler tarafından davacı yanın hesabından, dava konusu işlemlerin kimliği belirsiz şahıslar tarafından gece saat 02:06 -06:45 saatleri arasında bilgisi ve onayı dışında internet bankacılığı kullanılarak ile gerçekleştiği, davacının oluşan bu zararından gerekli güvenlik tedbirlerini almayan ve uyarılarda bulunmayan davalı bankanın tam kusurlu olduğunun anlaşıldığını, davacının zararının son ödeme tarihi olan 07/06/2024 tarihi itibariyle, 95.504,00 TL asıl alacak, 3.738,45-TL işlemiş faiz olmak üzere toplam 99.242,45-TL olduğu, bilirkişi raporunun dosya ve delil durumuna uygun bulunarak hükme esas alındığı gerekçesiyle;" Davanın kısmen kabulü ile davacının dava konusu krediden dolayı 99.242,45 TL'lik kısmından son ödeme tarihi olan 07/06/2024 tarihi itibariyle borçlu olmadığının tespitine, fazlaya ilişkin istemlerin reddine" dair karar verilmiş, karara karşı taraflarca istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -131,6 +147,8 @@ Ankara 4. Tüketici Mahkemesi'nin 06/07/2023 gün ve 2023/132 Esas 2023/424 Kara
 
 ## Sakarya BAM 7. HD 2025/2030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184456400)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davanın süresinde açılmadığı, menfi tespit davası açmak için yasada bir sürenin öngörülmemiş ise de davacının kendisi ile ilgili davaya konu takip ve senetle ilgili yapılan 22/01/2020 tarihli protokolün geçersizliğini iddia etmesi açısından yasada açıkça 1 yıllık hak düşürücü sürenin öngörüldüğünü, davacının huzurdaki davadaki imzaladığı sözleşeme / protokol ile ilgili taleplerinin 1 yıllık hak düşürücü sürede ileri sürmediğini, davanın 3. Şahıs tarafından dosya borcuna mahsuben verilen senet için menfi tespit talebinin haklı olup olmayacağı noktasında olduğunu, dava konusu senedin davacı 3.
 
 …
@@ -142,6 +160,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davanın süresin
 Eldeki davada; davaya konu icra takibine esas alınan 22.01.2020 keşide tarihli 31.01.2020 vade tarihli 136.765,00 TL bedelli bononun düzenlenme sebebinin İstanbul 25. İcra Dairesi'nin 2020/1217 takip numaralı dosyası olduğu (yetkisizlikle Sakarya 1. İcra Müdürlüğünün 2020/1358 takip numaralı dosyası) anlaşılmaktadır. İstanbul 25. İcra Dairesi'nin 2020/1217 takip numaralı dosyasında takibe konu borcun sebebi olan çeklerden dolayı Sakarya Asliye Ticaret Mahkemesinin 2021/908 Esas sayılı dosyasında verilen karar ile dava dışı ...'in eldeki dava davalısına borçlu olmadığının tespitine karar verilmesi üzerine, mahkemece; "...usulüne uygun bir şekilde borcu üstlenen davacının söz konusu protokolü ve bonoyu haciz işlemleri nedeniyle düzenlediği, dolayısıyla davacının bu düzenlemeleri icra baskısı altında yaptığı, bononun düzenlenmesindeki temel ilişkinin mahkeme kararı ile ortadan kaldırıldığı anlaşılmakla açılan davanın kabulüne..." şeklinde karar verilmiş olduğu görülmüşse de verilen kararın eksik incelme ve araştırmaya dayalı yanılgılı kanaatle verildiği anlaşılmıştır.
 
 ## İstanbul BAM 16. HD 2025/1668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187050200)
 
 Davacı vekili dava dilekçesinde özetle; Davalı ... Türk Anonim Şirketi tarafından, dava dışı icra takip borçlusu ...aleyhine İstanbul Banka Alacakları İcra Dairesi’nin ... Esas sayılı dosyasından başlatılan icra takibinde, ...
 
@@ -156,6 +176,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 16. HD 2025/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187125700)
+
 DELİLLER: Konya 3. İcra Müdürlüğünün ... Esas sayılı dosyası incelendiğinde; dosyanın İstanbul Anadolu 13. Müdürlüğünün 11/07/2017 tarihli, ... Esas sayılı dosyasında verilen yetkisizlik kararı sonrası yetkili icra müdürlüğüne gönderildiği, takip alacaklısının T.C. ... Bankası A.Ş., borçlusunun davacı ... ve ... İlaç Gıda Yem San. ve Tic. A.Ş. oldukları, 29/03/2016 tanzim tarihli, 30/11/2016 vade tarihli, 21.000,00 TL tutarlı, 27/05/2016 tanzim tarihli, 14/12/2016 vade tarihli, 10.000,00 TL tutarlı, 28/06/2016 tanzim tarihli, 06/01/2017 vade tarihli, 18.000,00 TL tutarlı, 20/07/2016 tanzim tarihli, 20/01/2017 vade tarihli, 15.000,00 TL tutarlı dört adet kambiyo senedine dayalı 64.000,00 TL asıl alacak olmak üzere toplam 68.085,87 TL alacak için kambiyo senetlerine mahsus icra takibi başlatıldığı, Konya 3. İcra Müdürlüğü tarafından 30/10/2017 tarihli ödem emrinin düzenlendiği, davacının 05/02/2018 tarihinde takip konusu bonolara karşı yetkili icra hukuk mahkemesine imza itirazında bulunduğu, Konya 2.
 İcra Hukuk Mahkemesi'nin 16/03/2018 tarihli, 2018/207 Esas-2018/251 Karar sayılı kararı ile yapılan itirazın süre aşımı nedeniyle reddine karar verildiği, kararın ve takibin kesinleştiği anlaşılmıştır.Takibe konu bonolar incelendiğinde; 29/03/2016 tanzim, 30/11/2016 vade tarihli, 21.000,00 TL bedelli bono olduğu, keşidecisinin ..., lehtarının ... İlaç Gıda Yem San. Tic. A.Ş. olduğu, bedelinin malen alındığının yazıldığı, bononun arkasında lehtar ... İlaç Gıda Yem San. Tic. A.Ş. İle ... Bankası A.Ş. Göztepe Şubesi'nin cirolarının bulunduğu, 27/05/2016 tanzim, 14/12/2016 vade tarihli, 10.000,00 TL bedelli bono olduğu, keşidecisinin ..., lehtarının ... İlaç Gıda Yem San. Tic. A.Ş. olduğu, bedelinin malen alındığının yazıldığı, bononun arkasında lehtar ... İlaç Gıda Yem San. Tic. A.Ş. İle ... Bankası A.Ş. Göztepe Şubesi'nin cirolarının bulunduğu, 28/06/2016 tanzim, 06/01/2017 vade tarihli, 18.000,00 TL bedelli bono olduğu, keşidecisinin ..., lehtarının ... İlaç Gıda Yem San. Tic. A.Ş. olduğu, bedelinin malen alındığının yazıldığı, bononun arkasında lehtar ... İlaç Gıda Yem San. Tic. A.Ş. İle ... Bankası A.Ş.
 Göztepe Şubesi'nin cirolarının bulunduğu, 20/07/2016 tanzim, 20/01/2017 vade tarihli, 15.000,00 TL bedelli bono olduğu, keşidecisinin ..., lehtarının ... İlaç Gıda Yem San. Tic. A.Ş. olduğu, bedelinin malen alındığının yazıldığı, bononun arkasında lehtar ... İlaç Gıda Yem San. Tic. A.Ş. İle ... Bankası A.Ş. Göztepe Şubesi'nin cirolarının bulunduğu, İstanbul Anadolu CBS'nin 2018/76521 soruşturma sayılı dosyası ile İstanbul 21. Asliye Ceza Mahkemesi'nin 2019/422 Esas sayılı dosyası incelendiğinde; müşteki ... tarafından ... İlaç Gıda Yem San. ve Tic. A.Ş. yetkilisi ... hakkında resmi belgede sahtecilik suçu yönünden suç duyurusunda bulunulduğu ve kamu davası açıldığı, UYAP üzerinde yapılan incelemede, 14/02/2024 tarihli ve 2024/241 Karar sayılı kararla suç sübut bulmadığından sanığın beraatine karar verildiği, kararın istinaf edilmeksizin 05/03/2024 tarihinde kesinleştiği tespit edilmiştir.İlk derece mahkemesince ATK'den alınan 14/06/2023 tarihli raporda;
@@ -166,6 +188,8 @@ Göztepe Şubesi'nin cirolarının bulunduğu, 20/07/2016 tanzim, 20/01/2017 vad
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı ... Bankası A.Ş. vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Erzurum BAM 1. HD 2025/1631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183856700)
 
 Davacı Vekili İddia ve Beyanlarında Özetle; alacaklı olduğu iddia edilen tarafa 7.500,00TL borcu ve borcun vadesinin de 17/11/2022 tarihi olmasına rağmen açığa atılan imzanın kötüye kullanılarak bedelin ve vade tarihinin farklı doldurulduğunu, bu nedenle ... İcra Müdürlüğünün 2022/.... Esas sayılı takip dosyasındaki takibe ve borca itiraz ettiklerini, ayrıca kambiyo senedindeki rakam ile yazılan bedel ve yazı ile yazılan bedel arasında farklılık olduğunu, yazı ile belirtilen bedelin belirsiz olması sebebiyle yazıdaki bedele de itibar edilemeyeceğinden takibe konu senedin kambiyo senedi vasfında olmadığını beyan ederek öncelikle takibin durdurularak takibin iptali ve İİK gereğince lehine tazminat hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -189,6 +213,8 @@ Usulüne uygun şekilde icra mahkemesinde açılan itirazın kaldırılması dav
 
 ## İstanbul BAM 16. HD 2025/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187049100)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafından davacı müvekkili aleyhine İstanbul Anadolu 16. İcra Müdürlüğü'nün ... E. sayılı dosyası ile çeke dayalı takip yapıldığını, takip dayanağı ...
 
 …
@@ -209,6 +235,8 @@ Davalı yasal süresi içinde cevap dilekçesi vermemiştir.
 Davacı vekilinin istinaf isteminin kabulüne, 2-İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 23/11/2023 gün ve 2021/141 Esas, 2023/922 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183658000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının söz konusu davayı açmakta hukuki yararı bulunmadığını, menfi tespit davasının genel hükümler uyarınca açılan bir tespit davası olması dolayısıyla davanın açılması için gerekli şartların haiz olmadığını, davacının dava dilekçesinde yalnızca imzanın sahte olduğunu ileri sürdüğünü, borç ilişkisine dair bir itiraz ileri sürmediğini, müvekkili tarafından söz konusu takibin 14/09/2022 tarihinde başlatıldığını, davacı tarafından da süresi içerisinde icra hukuk mahkemesinde 16/09/2022 tarihli itirazı ile imzaya itiraz edildiğini, İstanbul 37.
 

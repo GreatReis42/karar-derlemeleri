@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2013/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86036000)
+
 Davalı vekili savunmasında, abonelik sözleşmesi davacı tarafından Memduh 'a verilen vekâletnameye dayalı imzalanıp, sözleşmede belirlenen adrese 0232... 86 24 no'lu telefon hattının çekildiğini konuşma ücretlerinin ödenmesi gerektiğini beyan ederek davanın reddini istemiştir.
 
 Mahkemece, davalı ile davacı arasında düzenlenen abone sözleşmesini imzalayan dava dışı Memduh 'a verilen vekâletnamedeki imzanın davacıya ait olmadığının tespit edildiği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -164,6 +166,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2024/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021510300)
+
 Davacı vekili; davalı şirketin kaçak elektrik kullandığı gerekçesi ile müvekkili aleyhine Mardin İcra Müdürlüğünün 2020/4138 ve 2019/14400 E. sayılı dosyaları ile icra takibi başlatıldığını, kaçak elektrik kullanmadığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, davalıya 100,00 TL borçlu olmadığının tespitine ve lehine kötü niyet tazminatına hükmedilmesini talep etmiş, 12.04.2021 tarihli ıslah dilekçesi ile takip dosyalarının tüm ferileriyle beraber iptali ile müvekkilinin davalıya 205.010,67 TL borcunun olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -179,6 +183,8 @@ Kabule göre de; Mardin İcra Dairesinin 2019/14440 Esas sayılı dosyası takip
 Temyiz olunan, 2019/14440 Esas sayılı takip dosyasına yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371 inci maddesi uyarınca usulden BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980310500)
 
 Davacı; kaçak elektrik kullanıldığından bahisle hakkında kaçak elektrik tutanağı tanzim edildiğini, tapulu arazisinin olduğunu ancak sulu tarım yapmadığını ileri sürerek; kaynağı belli olmayan borçtan dolayı borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -198,6 +204,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2021/1864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655386700)
+
 Davacı; davalı ... tarafından sayacının sökülerek labaratuvara sevk edildiğini, daha sonra kaçak kullanım tahakkuku düzenlendiğini, sayaca herhangi bir müdahalelerinin bulunmadığını ileri sürerek; 123.215,70 TL kaçak kullanım bedelinden borçlu olmadığının tespitini talep etmiş, yargılama sırasında bedelin ödendiği belirtilerek istirdat davasına dönüştürmüştür.
 
 Davalı; davacıya ait sayacın kontrolü neticesinde; manyetik alan etkisine maruz kaldığının tespit edildiğini, bu nedenle kaçak elektrik tespit tutanağı düzenlendiğini, davacı şirket adına abonelik bulunmadığını, kaçak tahakkukunun mevzuata uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -214,6 +222,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının tüm, davac�
 
 ## Yargıtay 3. HD 2020/8003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626815500)
+
 Davacı; tarımsal sulama elektrik abonesi olduğu davalı şirketin, son endeksin hatalı girilmesinden dolayı 61.024 TL olarak düzenlendiğini ileri sürdüğü 2008/06 dönem faturası ile 01.09.2010 tarihinde düzenlenen kaçak elektrik kullanım tutanağına istinaden tahakkuk ettirilen kaçak ve ek tahakkuk faturalarının iptali ile davalı şirkete borçlu olmadığının tespitini talep etmiştir.
 
 Davalı, davanın reddini istemiştir.
@@ -225,6 +235,8 @@ Mahkemece; alınan ek bilirkişi raporuyla, davacının dava kapsamında borçlu
 Hükme esas alınan ek bilirkişi raporunda; davacının, 2008/0 dönem faturası ile ilgili olarak 1.660,27 TL, kaçak tutanağı çerçevesinde (3.179,84 TL kaçak kullanım bedeli +8.662,84 TL ek kullanım bedeli olmak üzere) 11.842,18 TL borçlu olduğu, toplamda 60.426,82 TL borçlu olmadığı tespit edilmiş ise de, hükümde yalnızca 2008/6 dönem tahakkukundan dolayı 60.426,82 TL borçlu olmadığının tespitine karar verilmiş olması HMK'nın 297.maddesine aykırı olup, bozmayı gerektirir.
 
 ## Yargıtay 15. HD 2019/5005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556245400)
 
 Dava, eser sözleşmesinden kaynaklanan menfi tespit istemine ilişkindir.
 
@@ -245,6 +257,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 3. HD 2018/7598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431201100)
+
 Davacı, tarımsal sulama tesisi kurmak ve abone olmak için hazırlık yaptığı sırada davalı kurumun 16/06/2012 tarihinde 080795 seri nolu kaçak elektrik tespit tutanağı ile abonesiz enerji kullandığı gerekçesiyle gerçeğe aykırı olarak tutanak düzenlendiğini, hakkında açılan ceza davasında, beraat kararının verildiğini ve kesinleştiğini, nitekim kaçak tespit tutanağında da sulama yapılmadığının belirtildiği, kaçak tespit tutanağının tutulduğu tarihte sulu tarım yapmadığını, kayıtlarda da buğday ekili olduğu ve kuru tarım yapıldığının anlaşıldığını ileri sürerek borçlu olmadığının tespitine haksız ve kötü niyetli olarak %20'sinden aşağı olmamak üzere tazminata hükmedilmesine yargılama giderlerinin ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 Davalı, açılan davanın usul ve yasaya aykırı olduğunu, davacıya ait tarımsal sulama kuyusunun abonesiz ve sayaçsız olduğunun tespit edildiğini, bu tespite istinaden kaçak tutanağının tutulduğunu, tutanağın aksi sabit oluncaya kadar geçerli bir belge olduğunu belirterek bilirkişiden rapor alınmasını haksız ve yersiz olarak açılan davanın reddini dilemiştir.
@@ -258,6 +272,8 @@ O halde mahkemece, dosyanın konusunda uzman bilirkişi heyetine verilerek Elekt
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2018/6091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423904900)
 
 Davacı; davalı ... ekipleri tarafından yapılan kontrolde, elektrik abonesi olduğu meskende kaçak hat çekildiğinden bahisle tutanak düzenlediklerini, oysa hattın saatten geçtiğini, yanlış tespit yapıldığını iddia ederek 3.214,40 TL kaçak tahakkuku ve 3.970,20 TL kaçak ek tahakkuku nedeniyle borçlu olmadığının tespitini talep etmiştir.
 
@@ -273,6 +289,8 @@ yürürlükte bulunan Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği’ni
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/5017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423873800)
 
 Davacı; davalı tarafından hakkında kaçak ve ek kaçak tahakkuku yapıldığını, evinde kaçak elektrik kullanıldığı iddiasının gerçeği yansıtmadığını, düzenli olarak borcunu ödediğini belirterek; toplamda 2.430,97 TL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.Davalı; davacının aylarca faturalarını ödemediğini, elektriği kesmek zorunda kaldıklarını, kaçak kullanıma bağlı cezalara yapılan itirazları da kabul etmediklerini, mevzuata uygun faturalandırma yapıldığını savunarak davanın reddini istemiştir. Mahkemece; bilirkişi raporu doğrultusunda davanın kabulü ile 09/02/2006 tarihli 1.416,05 TL kaçak elektrik tüketim tahakkuku ve 02/09/2002 tarihli 1.214,92 TL ek tahakkuk olmak üzere ve taleple bağlı kalınarak toplam 2.430,97 TL' den borçlu olmadığının tespitine karar verilmiş, hüküm süresi içerisinde davalı vekili tarafından temyiz edilmiştir.
 

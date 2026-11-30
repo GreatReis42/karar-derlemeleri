@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892202700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, icra takibine konu alacağın takip talebinde de belirtildiği üzere terekeye ait alacağın mirasçılardan ... tarafından davalılar aracılığıyla haksız tahsiline ilişkin olduğu, taraflar arasındaki ihtilafın kambiyo senedinden kaynaklı bir ihtilaf olmadığı; gerek icra takibinde, gerekse açılan davada ileri sürülen iddianın terekeye ait alacağın haksız olarak mirasçılardan ... tarafından davalılar aracılığıyla tahsiline ilişkin olduğu, bu bağlamda ihtilafın genel hükümlere göre çözümlenmesi gerektiği, davacı tarafından davalılar aleyhine açılan asıl ve birleşen davanın TTK 4.maddesi kapsamında mutlak veya nispi ticari dava olmadığı, bu nedenlerle asıl ve birleşen davada görevli mahkemenin Asliye Hukuk Mahkemesi olduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Asıl ve birleşen davada davalı ...
 
 ## İstanbul BAM 17. HD 2023/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916457000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; bilirkişi rapor ve ek raporuna göre, davacının davalıdan 14.091,47 TL gecikme cezası talep edebileceği, bakiye 23.408,21 TL'lik gecikme cezasının talep edilemeyeceği, kabul edilen kısım yönünden davacı lehine icra inkar tazminatı, reddedilen kısım yönünden ise davalı lehine kötü niyet tazminatına hükmedilmesi gerektiği gerekçesiyle davanın kısmen kabulü ile, takibin 14.091,47 TL gecikme cezası yönünden devamına, bakiye 23.408,21 TL gecikme cezası yönünden davanın reddine, kabul edilen miktarın % 20'si tutarında davacı lehine icra tazminatına, reddedilen miktarın % 20'si tutarında davalı lehine kötü niyet tazminatına hükmedilmesine karar verilmiştir.
 
 …
@@ -47,6 +51,8 @@ Kaldı ki davacının daha önce düzenlediği vade farkı faturasının davalı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KISMEN KABULÜ ile, İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2017/827 Esas, 2019/345 Karar ve 09/04/2019 tarihli kararının HMK'nın 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2023/690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909890400)
 
 Davalı vekili özetle; müvekkilinin yüklenicisi olduğu fuar alanı yapılması işi kapsamında yalıtım vs. işlerinin yapılmasına dair taraflarca üç sözleşme akdedildiğini, muhtelif tarihlerde zeyilnameler düzenlendiğini, müvekkili tarafından imalatların kesin metrajlarına ilişkin kontroller yapılırken davacı tarafça icra takibi başlatıldığını, müvekkilinin idare ile yaptığı sözleşmenin ayrılmaz parçası olup, davacı tarafça bu sözleşme hükümlerine uyulması gerektiğini, davacının yaptığı imalatlarda hatalar bulunduğunu, eksiklikler olduğunu, belirttiği alanlarda su sızıntısı meydana geldiğini, sözleşmelerde hakedişlerin müvekkili merkezi tarafından onaylanmasını takiben ödeme yapılacağının kararlaştırıldığını, fiilen yapılan imalatların metrajlarıyla hakedişlerdeki metrajların örtüşmediğini, yine belirttiği mahallerdeki imalatların olması gereken pozlar yerine farklı pozlardan fiyatlandırıldığının belirlendiğini, geçici hakedişlerin avans mahiyetinde olduğunu, metraj ve birim fiyatların bağlayıcı olmadığını, işin tamamlanmış ve teminat süresi içerisinde olması sebebiyle delillerin hemen tespit edilmesi gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -65,10 +71,14 @@ başvurularının kabulü ile mahkeme kararının HMK 353/1.a.4-6 maddeler gere�
 
 ## İstanbul BAM 3. HD 2023/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870262100)
+
 Diğer taraftan aynı düzenleme gereğince, Asliye Ticaret Mahkemeleri ile diğer hukuk mahkemeleri arasındaki ilişki, 6762 Sayılı Türk Ticaret Kanunu’ndan ve 6102 Sayılı Türk Ticaret Kanunu’nun 6335 sayılı Kanunla yapılan değişiklikten önceki halinden farklı olarak iş bölümü ilişkisi değil, görev ilişkisidir. Göreve ilişkin düzenlemeler, 6100 Sayılı Hukuk Muhakemesi Kanunu'nun 1. maddesi gereğince kamu düzenine ilişkin olduğundan, ilk derece mahkemesi, istinaf ve temyiz aşamasında re'sen incelenir. Yapılan bu açıklamalar ışığında somut olay değerlendirildiğinde; Dava ,adi ortaklıktan kaynaklanan alacak ile ilgili takibe vaki itirazın iptali talebine ilişkindir. Her ne kadar adi ortaklık sözleşmesinin TBK' da düzenlenmiş ise de, bu durum adi or- taklıktan kaynaklanan iş bu davanın doğrudan doğruya Asliye Hukuk Mahkemesi'nde görülmesini gerektirmez. Davacı ve davalı gerçek kişi olup dosya içinde ticaret sicil kayıtları bulunmamaktadır. İTO'nin WEB sitesinden re'sen yapılan sorgulamada davacı ...'ın dava dışı ...Tic. Ltd.Şti'nin tek ortağı ve yetkilisi, davalı ...'in ise ... ve San. Tic. Ltd.Şti ile ... Tic. Ltd.
 Şti'nin tek ortağı ve yetki- lisi olduğu anlaşılmakta ise de, tacir sıfatının bizzat şirket tüzel kişiliğine ait olduğu, şirket ortağı veya yöneticisine tacir sıfatı kazandırmayacağı gözetilmelidir. Dosya kapsamında tacir araştırması yönünden yapılmış bir araştırma bulunmadığı görülmektedir. Buna göre mahkemece; öncelikle, dava dilekçesinin davalıya tebliği ile dilekçeler aşamasının tamamlanması, sonrasında, davacı ve davalı tarafın vergi kayıtları, vergi matrahları, ticaret sicil ve esnaf oda kayıtlarının celbi, Bakanlar Kurulu'nca çıkartılan, esnaf-tacir arası ayırıma dair kararnamedeki gelir sınırının dosyaya alınması ile tarafların "tacir" ve/veya " esnaf" olup olmadık- ları, işletmelerinin esnaf işletmesi kapsamında kalıp kalmadığı, hangi usule göre defter tuttukları, davanın ticari işletmeleri ile ilgili olup olmadığı, TTK 4 ve 5.md gereğince, ticaret mahkemesi sıfa- tıyla faaliyet gösteren mahkemenin iş bu uyuşmazlığın çözümünde görevli olup olmadığının, yani göreve ilişkin dava şartının bulunup bulunmadığının tespiti gerekmektedir.
 
 ## Sakarya BAM 5. HD 2023/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893635200)
 
 Davalı vekili cevap dilekçesinde; davanın görevli mahkemede açılmadığını, taraflar arasında mevcut uyuşmazlığın görevli mahkemenin Ticaret Mahkemesi olduğunu, tarafların tüzel kişi tacir olduğunu ve uyuşmazlık konusunun eser sözleşmesi ile ilgili olduğu, taraflar arasındaki işin işletmeyle ilgili ticari iş olduğu ve ilişkinin TTK da düzenlenen bir konu olduğundan görevli mahkemenin Ticaret Mahkemesi olduğunu, davacı şirket ile aralarında 18/07/2018 tarihinde 151.040,00 TL bedelli sözleşme imzalandığını, buna göre müvekkili adına 01/09/2018 tarihli 80.000,00 TL, 15/12/2018 tarihli 71.040,00 TL bedelli iki adet fatura düzenlendiğini, davacı şirketin üzerine düşen edimi 30 gün içerisinde yapacak ve bunun karşılığında müvekkili şirketçe 151.040,00 TL ödeme yapılacağını, işin süresinde bitirilmemesi halinde işin bitim tarihini geçen her gün için 500,00 TL cezai şart öngörüldüğünü, işin bitim tarihinin 18/08/2018 olmasına rağmen davacı şirketçe o tarihte işe başlandığını, buna rağmen müvekkili şirketçe iyi niyetli olarak bütün ödemeler yapıldığını, davacı tarafça işin tesliminin 2019 yılı Nisan Mayıs aylarını bulduğunu, işin geç teslim edilmesinin müvekkili şirketi zor duruma düştüğünü,
 müvekkili şirkete kötü niyetli olarak icra takibi başlatıltıldığını beyanla davanın reddine karar verilmesini talep etmiştir.
@@ -91,6 +101,8 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde; davacı tarafça davalıya 
 
 ## İstanbul BAM 12. HD 2023/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903478300)
+
 Dava, ticari satımdan kaynaklanan fatura alacağının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -106,6 +118,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Ankara BAM 31. HD 2023/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898150600)
+
 Davalı vekili tarafından verilen davaya cevap dilekçesinde özetle; Davacı tarafından başlatılan icra takibi sebebiyle Ankara 19. İcra Müdürlüğünün 2018/5496 sayılı dosyası ile bir ödeme emri düzenlendiğini ve müvekkili davalıya 12.05.2018 de tebliğ edildiğini, ödeme emrine taraflarınca 15.05.2018 tarihinde borçları olmadığından mütevellit itiraz ettiklerini, müvekkili davalının, davacı vekilinin dava dilekçesinde belirttiği ...
 
 …
@@ -119,6 +133,8 @@ Davacı vekili, davalı ile dava dışı ...arasında yapımı için anlaşılan
 Mahkemece yapılan yargılama sonucunda elektrik mühendisi ile mali müşavir bilirkişilerden alınan bilirkişi raporu sonrasında taraf ticari defterleri üzerinde yapılan incelemeye göre davacı defterlerinin usulüne uygun olarak tutulmuş olduğu ve lehine delil olma niteliğini taşıdığı, 3.540,00 TL'lik faturanın davacı defterlerinde kayıtlı olduğu, davacı defterlerinde sözleşmeye dair başkaca kayıt bulunmadığı, davalı defterlerinin ise sunulmadığı, ancak dosya kapsamındaki delillerden davacının, 3 adet uygulama projesi işini yaptığının anlaşıldığı, bunun bedelinin piyasa rayicine göre 17.600,00 TL oda asgari ücret tarifesine göre ise 23.540,00 TL olduğu ancak oda asgari ücret tarifesinin yapılan işin bedelinin belirlenmesinde dikkate alınması gerektiği gerekçeleriyle davanın kabulüne, davalının hakkında yapılan icra takibinin 23.540,00 TL'lik asıl alacak kısmına yaptığı itirazın iptaline ve alacağın likit olmuş olduğu kabul edilerek bu alacağın %20'si olan 4.700 TL inkar tazminatının davalıdan tahsili ile davacıya verilmesine dair karar verilmiş bu karara karşı davalı vekilinin yukarıda belirtilen gerekçelerle istinaf yoluna başvurduğu anlaşılmıştır.
 
 ## Bursa BAM 14. HD 2023/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878354900)
 
 Davacı vekili dava dilekçesinde, davacı ile davalı arasındaki ticari ilişkinin uzun zamandır devam ettiğini, davacı tarafından üretilip davalıya gönderilen bir kısım malda üretim hatası, ayıklama ve rütuş işçiliğinin 3.kişilere yaptırıldığı iddiasıyla iade faturaları düzenlenmeye başladığını, davacının uzun yıllardır çok çeşitli firmalara üretim yapması, davalı ile devam eden uzun süreli üretim döneminde de üretilen malların çeşidine göre son iki aylık dönemle kıyaslanamayacak kadar az kalite sorunu yaşanmasına rağmen üretim kalitesi sebep gösterilerek kesilen iade faturalarının davacının cari hesap alacağının azaltılması yönünde girişimler olduğunun tespit edildiğini, bunun üzerine davalıya gönderilen ihtarname ile iade faturalarının hangi koşullarda kabul edileceği açıklanıp davalının ücret karşılığı başka şirkete yaptırdığı ayıklama ve rötuş işçiliklerinin kabul edilmeyeceğinin bildirilerek ticari ilişkinin sona erdirileceğinin ihtar edildiğini, bu ihtarname ile ticari ilişkinin sona erdirilmesi ve davalının hatalı olduğunu ileri sürdüğü ürünlere ilişkin yeni kalıp yaptırması nedeniyle yeni kalıp bedeli faturalarını icra takibine konu yaptığını, bu icra takibine yapılan itiraz
 üzerine 2010/117 Esas sayılı dosya ile itirazın iptali davası açıldığını, cari hesap alacağının ödenmemesi nedeni ile yapılan icra takibine davalının itirazı üzerinde de 2010/373 Esas sayılı dosya ile itirazın iptali davası açıldığını, her iki davanın birleştirildiğini, davalı şirket tarafından aradaki ticari ilişkinin/kalıp imalatı nedeni ile verilen peşinatın teminatı olarak verilen 33.380 EURO bedelli senet ile ilgili olarak 2011/377 d.iş sayılı dosyası ile ihtiyati haciz kararı alınarak icra takibine …

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2021/2262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713794800)
+
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ: Dava, kooperatif alacağının tahsili istemiyle başlatılan icra takibine yapılan itirazın iptali talebine ilişkindir.Somut olayda; Kooperatifin 30/06/2018 tarihli Genel kurul toplantısında alınan 8. numaralı kararda; kesin maliyet sonucu (tapusunu alan dairenin teslimi alan ve almayan üyeler itibariyle ayrı ayrı veya birlikte) belirlenen üye borçlarının 24 eşit taksit halinde ödenmesinin kabul edildiği, 9. maddesinde ise 2014 yılında yapılan kesin maliyet hesabından sonra ...
 A.Ş' nin başlattığı icra takipleri ve işletilen temerrüt faizleri sebebiyle çıkan ek maliyet ve ek ödemelerin görüşülüp karara bağlandığı, bu doğrultuda ...' ın kooperatif için kullanılan kredinin kat edilmesi ve inşaat maliyetlerinin artması nedeniyle yönetim kuruluna kök maliyete ek olarak ek maliyet çıkartılması, çıkan bu ek maliyeti de kök maliyete ilave edilerek 8. madde şartlarında ödenmesi konusunda yönetim kuruluna yetki verildiği görülmüştür.Mahkemece aldırılan bilirkişi raporunda; davacı Kooperatifin davalıdan 8.238,78- TL kesin maliyet taksit alacağı, 113,76-TL işlemiş faiz alacağının alacağının olduğunun belirtildiği görülmüştür.Bilindiği üzere Kooperatif üyesi, kooperatiften edindiği taşınmazı iade etmeden istifa etmesi halinde, istifadan önce veya sonra olmasına bakılmaksızın inşaat maliyetine ilişkin aidatlardan sorumludur. (Yargıtay 23. HD 2016/6738 Esas 2019/4723 Karar)
 
@@ -29,6 +31,8 @@ A.Ş' nin başlattığı icra takipleri ve işletilen temerrüt faizleri sebebiy
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 01/10/2021 tarih ve 2019/567 E - 2021/744 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2021/2223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711948100)
 
 Davalı vekili cevap dilekçesi ile; davalının, davacı kooperatife bir borcu bulunmadığını, davacı kooperatifin 30/06/2007 tarihli genel kurul kararı'nın 10.maddesinde "daire ve tapusunu teslim alan üyelerin kooperatife olan borçlarını ödedikleri takdirde kooperatifle ilişkilerinin kesilme konusunda yönetim kuruluna tam yetki verilmesine" oy birliği ile karar verildiğini ve davalının istifa ettiğini, 28/02/2009 tarihli yönetim kurulu kararı ile üyelikten çıkarıldığını, her ne kadar davacı taraf davalı üyelikten çıkarıldığı genel kurul kararı hakkında Kocaeli Asliye Ticaret Mahkemesinin 30/06/2007 tarihli genel kurul kararının 10.maddesini iptal ettiğini ancak iş bu davanın açılış tarihinin 30/06/2007 tarihli genel kurul kararı arasında 4 yıllık gibi uzun bir süre olması gerektiğini ve davanın esasına girilmeden davalı kooperatifin davayı kabul etmesi hususları dikkate alındığında işbu davanın davacının ve davalının davayı danışıklı olarak açtıklarını, Kocaeli Asliye Ticaret Mahkemesi'nin kararının hukuka ve hakkaniyete aykırı olduğunu, 28/09/2009 tarihli yönetim kurulu kararının geçerli olduğunu ve davalı kooperatif üyeliğinin sona erdiğini, üyelik borcu bulunmadığını beyanla davanın
 reddini talep etmiştir.
@@ -120,6 +124,8 @@ Konya 3. Asliye Ticaret Mahkemesi'nin..... sayılı dava dosyasında verdiği 08
 
 ## İstanbul BAM 17. HD 2021/1431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713808200)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davalı kooperatif tarafından, davacı hakkında aidat borcu olduğu gerekçesiyle ilamsız icra takibinde bulunulduğu, takibin kesinleşmiş olduğu, davacı tarafından menfi tespit davası açıldığı, davalı kooperatifin 30.06.2007 tarihli genel kurul toplantısında üyelik aidatlarını ödeyenin dairelerini ve tapularını alan üyelerin kooperatiften ayrılmalarını onaylayan kararının Kocaeli 1. Asliye Ticaret Mahkemesinin 2011/143 Esas, 2011/315 Karar sayılı ilamı İle kooperatifte eşitlik ilkesine aykırı gerekçesi ile iptal edilmiş ise de 30.11.2008 tarihli genel kurul kararının 4. maddesinde 1. etap aidatı devam eden üyelerin 30.04.2009 tarihine kadar aidatlarını kapatanların kooperatifle ilişkileri kesilmesi hususunda oybirliği ile karar verildiği, bu kararın iptal edilmediği, dolayısıyla geçerliliğini koruduğu gerekçesi ile davanın kabulüne, davacı aleyhine başlatılan Gölcük İcra Dairesinin ... Esas sayılı dosyasında borçlu olmadığının tespitine, kötü niyet tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -127,6 +133,8 @@ Konya 3. Asliye Ticaret Mahkemesi'nin..... sayılı dava dosyasında verdiği 08
 alındığı, yönetim kurulunun 04.08.2008 tarihli kararı ile kat irtifaklı ... Blok ... kat ... nolu meskenin ... adına ferdileşme suretiyle tahsisinin yapılmasına dair karar alındığı, aynı tarihli tapu kaydında, tamamı kooperatif adına kayıtlı iken Gölcük ... Noterinden 04.08.2008 tarih ... sayı İle tasdikli 04.08.2008 sayılı ferdileşme listesinde adı geçen üye adına tahsisinden tescil edildiği açıklamasına yer verildiği, söz konusu kararın Kocaeli Asliye Ticaret Mahkemesinin 2011/143 Esas, 2011/315 Karar ve 04.07.2011 tarihli kararı İle dava dışı ... tarafından 28.02.2011 tarihinde açılan dava sonucunda iptal edildiği, kararın kesinleştiği, kooperatif genel kurulu tarafından 2008 yılı olağanüstü genel kurul toplantısının yapıldığı 30.11.2008 tarihli toplantının “4”. maddesinde, 1. etap aidatı devam eden üyelerin 30.04.2009 tarihine kadar aidatlarını kapatanların kooperatifle ilişkisinin kesilmesi hususunun oybirliğiyle kabul edildiği, toplantının, ortaklar listesinde kayıtlı olan ...ortağından ... ortağın asaleten, ... ortağın vekaleten katılımı ile toplam ... ortağın katılımı İle gerçekleştirildiği, söz konusu kararın iptaline dair dosyada herhangi bir bilgi ve belgenin olmadığı …
 
 ## Sakarya BAM 7. HD 2021/1410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711031400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili kooperatif üyesi bulunan davalının kooperatif üyeliği nedeniyle yükümlülüklerini yerine getirmediğini, aidat borcunu ödemediğini, bunun üzerine Gölcük İcra Dairesinin 2012/4200 Esas sayılı dosyasından genel haciz yolu ile üye hakkında icra takibi başlattıklarını, davalının icra takibine haksız itirazda bulunduğunu, takibin durduğunu, itirazda ileri sürülen gerekçelerin gerçeği yansıtmadığını belirterek; itirazın iptalini, takibin devamını ve asıl alacağın ve davalı hakkında %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -141,6 +149,8 @@ Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı kooperatife ka
 Somut olayda; davacı Kooperatif Yönetim Kurulu'nun 09/06/2008 tarihinde aldığı kararla davalı hakkında üyelikten çıkarma kararı verdiği, davacı kooperatifin 30.11.2008 tarihli Genel Kurulunun 4. maddesinde; “1. etap aidatı devam eden üyeler ile 30.4.2009 tarihine kadar aidatlarını kapatanların kooperatifle ilişiğinin kesilmesi hususunda oybirliği ile karar verildiği şeklinde karar alındığı, davalının kura çekimine katıldığı, şerefiye farkını ödediği, hissesine ait gayrimenkulün tapuda adına tescil edildiği, genel kurulun 4. maddesinin Kooperatifler Kanunu'nun 23. maddesinde düzenlenen eşitlik ilkesine aykırı olduğu, davacının üyeliğinin devam ettiği bu nedenle aidat alacağı için başlatılan Gölcük İcra Dairesi 2012/4200 Esas sayılı icra takibine itirazın iptalinin talep edildiği, ilk derece mahkemesince davalının takip tarihi itibariyle davacıya herhangi bir borcu olmadığı gerekçesiyle davanın reddine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 17. HD 2021/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701097600)
 
 İLK DERECE MAHKEME KARARI: Mahkemece bilirkişi raporuna göre; davacı tarafından davalı kooperatife hitaben Beşiktaş ... Noterliğinin 04/02/2015 Tarih ve ... yevmiye nolu ihtarnamesi ile davacının "üyeliğinin son bulması" ve "ferdileşme tarihi itibariyle borç durumunun tespit edilerek kendisine bildirilmesi" talebinde bulunduğu, inşai nitelikteki bu irade beyanının davalı kooperatife ulaşmakla hüküm ve sonuç doğurması nedeniyle davacının üyeliğinin 04/04/2015 son bulduğu, davacının üyeliğinin sona ermesinden önceki aidatlar ile üyeliğinin sona ermesinden sonraki işletme giderleri kapsamında bilirkişilerce saptanan 2.040.00 TL. borçtan sorumlu olduğu, davacının davalı kooperatif üyesi olmadığının tespiti ile kooperatife 2.040,00 TL borcu bulunmakla birlikte 25.654,00 TL borçlu olmadığının tespitine karar verilmesi gerektiği, celbedilen İstanbul ... İcra Müdürlüğünün alacaklısının davalı kooperatif, borçlusunun da davalı olduğu, davanın menfii tespit davası olduğu, taleple bağlılık ilkesi gereği menfi tespit hükmünün takip dosyası ile bağlantısız bir şekilde hüküm kurulması gerektiği gerekçesi ile Davanın KABULÜ İLE;
 Davacının davalı kooperatife üye olmadığının ve davacının davalı kooperatife 25.654,00 TL borçlu olmadığının TESPİTİNE karar verilmiştir.
@@ -161,6 +171,8 @@ verilmesini istemiştir.
 İcra Müdürlüğü'nün... esas sayılı icra takip dosyasında yapılan icra takibine ilişkin 01/11/2013 düzenleme tarihli, 30/11/2013 vade tarihli, 9.000,00 TL değerindeki bonodan dolayı davacının borçlu olmadığının tespitine, Kayseri 5. İcra Müdürlüğü'nün... esas sayılı icra takip dosyasında yapılan icra takibine ilişkin 01/11/2013 düzenleme tarihli, 30/12/2013 vade tarihli 9.000,00 TL bedelli bonodan dolayı davacının borçlu olmadığının tespitine, 30/01/2014 vade tarihli 9.000,00 TL değerindeki bonodan dolayı davacının borçlu olmadığının tespitine, 28/02/2014 vade tarihli 9.000,00 TL değerindeki bonodan dolayı davacının borçlu olmadığının tespitine karar verilmiştir.
 
 ## İstanbul BAM 45. HD 2021/583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668225000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " Kooperatifin ticari kayıtları incelendiğinde ana sözleşmede, kooperatifin süresinin 20 yıl olarak belirlendiği, kooperatifin 25.07.1996 tarihinde kurulduğu, 20 yıllık sürenin 25.07.2016 tarihinde dolduğu, ancak dosyada alınan bilirkişi raporlarından da belirlendiği üzere davalı kooperatifin nihai amacının henüz gerçekleşmediği, davacının istifa beyanını noter vasıtası ile 16.06.2014 tarihinde davalı kooperatife bildirdiği, KK'nun 13.maddesi gereği istifa beyanının kooperatifin kabulüne bağlı olmadığı, kooperatif ana sözleşmesinde çıkmaya ilişkin yasal düzenlemenin dışında ayrıca bir düzenleme bulunmadığı, davacının kendisine tahsis edilen taşınmazı üçüncü şahsa sattığı, 3. şahsın kooperatifin üyesi olmadığı, ortağın çıkma hakkının kullanılması halinde davacının kooperatiften elde ettiği menfaatleri yani bağımsız bölümü iade etmesi ve hesaplaşması sonucu ortaya çıkan tutarın iadesini kabul ve talep etmesi gerektiği, davacının tapuyu üçüncü şahsa devrettiği için bağımsız bölümü kooperatife devretmesinin mümkün olmadığı, kooperatifin amacına ulaşmadığı ve dağılma sürecininde söz konusu olmadığı, mahkememizin 2016/583-528 esas ve karar sayılı
 dosyasında davalı kooperatifin ...Ltd.Şti'ye 1.366.025,32TL ödemesine karar verildiği, kooperatifin mali yükümlülüklerinin devam ettiği, davacının çıkma hakkının kabul edilmesi halinde davacının sebepsiz olarak zenginleşeceği ve çıkma hakkının kullanılmasının dürüstlük kuralına aykırı olacağı, bir hakkın (çıkma hakkı) kötüye kullanılmasının hukuk düzenince korunmayacağı, bu sebeplerle davacının çıkma hakkını kullanamayacağı ve genel kurul kararı ile alınan tüm aidat borçlarından sorumlu olduğu, dava tarihi olan 06.01.2015 tarihinde 5.400 TL olan aidat borçlarından sorumlu olacağı kanaatine varılmakla " davanın reddine karar verilmiştir.
@@ -183,6 +195,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istina
 
 ## Ankara BAM 23. HD 2021/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643148100)
+
 Davalı Müflis İflas İdare Memurluğu, asıl ve birleşen davaların reddini istemiştir.
 
 …
@@ -194,6 +208,8 @@ Birleşen dosyada davalı kooperatifçe davacıdan talep edilen 33.340,00 TL ned
 Ankara 12. Asliye Ticaret Mahkemesi'nce .......E., ....... sayılı dava dosyasında verilen 21/09/2017 tarihli karara yönelik davacı ve davalı vekilinin İSTİNAF BAŞVURULARININ ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2021/484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660496700)
 
 Davacılar vekili istinaf başvuru dilekçesinde özetle; Davacıların Genel Kurul satış kararına dayanarak Kooperatiften satış sözleşmesi ile toptan ve peşin ödeme ile daire ve dükkan satın aldıklarını, satış sözleşmesine göre davacıların sözleşmede yazılı bedel dışında hiçbir ödeme yapmayacaklarını, davacıların genel giderlerin dışında aidat ödemek zorunda olmadıklarını ileri sürerek yerel mahkeme kararının kaldırılarak davanın kabulü istemiyle istinaf kanun yoluna başvurmuştur.
 
@@ -208,6 +224,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 28/02/2018 tarih ve 2016/393 Esas - 201
 
 ## İstanbul BAM 17. HD 2020/1086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579802100)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, davalı- karşı davanın tefrikine karar verilerek, diğer talepler incelenmiş ve 6098 sayılı TBK ‘nın 139. maddesi gereğince, iki kişinin karşılıklı olarak bir miktar para veya özdeş diğer edimleri birbirine borçlu oldukları takdirde, her iki borcun muaccel olması halinde her birinin alacağını borcuyla takas edebileceğini, alacaklardan birinin çekişmeli olsa bile takasın ileri sürülebileceği TBK 143. maddesinde, takasın, ancak borçlunun takas iradesini alacaklıya bildirmesi ile gerçekleşeceği, bu durumda her iki borcun takas edilebilecekleri anda daha az olan borç tutarında sona ereceği, davalının dava açmadan öncede takas savunmasında bulunabileceği, takas için mutlaka karşılık dava açılmasının zorunlu olmadığı, Yargıtay 15.
 Hukuk Dairesinin 2016/4131 Esas, 2017/340 Karar sayılı ilamında, takas mahsup yolu ile sonuca gidilebilmesi için takas mahsuba konu alacağın başka bir davada dava konusu yapılmamış olması gerekir şeklinde belirtildiğini, bilirkişi raporunda tarafların ticari defterlerinin usulüne uygun tutulduğu, dava konusu faturaların her iki tarafın ticari defterlerinde kayıtlı olduğu, davalının takas mahsup talebinde bulunduğu yan gider alacağının da kira alacağı ile birlikte davacı defterlerinde kayıtlı olduğu, davalı tarafın takas mahsup talebi yönünden mutabakat metinleri sunduğu, takas mahsup talep edilen dava konusu bedel yönünden davalı tarafça açılmış herhangi bir dava ya da İcra takibi bir menfi tespit davası olmadığı, her iki tarafın ticari defterlerine göre davacının takip konusu faturalardan dolayı davalıdan 16.471,25 TL alacaklı ise de iş bu alacak yönünden davacı tarafın ticari defterlerinde kira ve ortak giderler bedeli olarak kayıtlı olan 81.004,63 TL ‘lik borcun taraflar arasındaki mutabakat metni ve takas mahsup talebine konu dava konusu alacak yönünden derdest bir dava ve İcra takibi olmamasının da dikkate alınarak, davalının takas mahsup talebinin kabulü ile davanın reddine
 karar verilmiştir.
@@ -217,5 +235,7 @@ karar verilmiştir.
 görüldüğünü, davalının kira ilişkisinden kaynaklanan alacağının takasının mümkün olacağı, davalı borçlunun icra takibi aşamasında takas mahsubu talebinde bulunmuş olmakla mevcut borcuda kabul etmiş olması nedeniyle davacının davalıdan icra inkar tazminatı isteyemeyeceği belirtilmiştir. Davacı vekili, bilirkişi raporunun takas mahsubu talebi ile takasa ilişkin beyan kısımlarına itiraz ettiklerini, kalan kısmını kabul ettiklerini, 02.09.2016 havale tarihli rapora karşı beyan ve itiraz dilekçesinde ifade etmiştir. Davalı vekili, 31.08.2016 havale tarihli bilirkişi raporuna beyan ve itiraz dilekçesinde, takasa konu alacağın İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı dosyasında konu 59.000,00 TL olmayıp, 21.939,26 TL kira sözleşmesinden kaynaklanan yan gider alacaklarına ilişkin olduğunu belirterek ek rapor alınmasını istemiştir. Davalı vekili, 15.11.2016 tarihli duruşma zaptına geçen beyanında, mahsuba konu edilen alacağın takibe konu olmayan yan gider alacağı olduğunu belirtmiştir. Mahkemece, rapor ve dosya kapsamına göre takas mahsup neticesinde davanın reddine karar verilmiştir. Dava tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunun 222. maddesinde …
 
 ## İstanbul BAM 16. HD 2019/1644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521142200)
 
 Her ne kadar İSTANBUL 19. ASLİYE TİCARET MAHKEMESİ tarafından verilen 25/03/2019 tarih ve 2018/26 esas 2019/89 karar sayılı karara karşı yapılan istinaf başvurusu üzerine dosya dairemize gönderilmiş ise de;Taraflar arasındaki uyuşmazlığın oda aidat borçlarının tahsili için başlatılan icra takibine itirazın iptali isteminden kaynaklanmasına, davacının esnaf olup davalının da meslek odası olmasına göre istinaf inceleme görevinin, Hakimler ve Savcılar Kurulu'nun 21.06.2019 tarih ve 678 sayılı iş bölümü kararına göre İstanbul Bölge Adliye Mahkemesi 18-19.Hukuk Dairelerine ait bulunduğu anlaşılmakla, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.

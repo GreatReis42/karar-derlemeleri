@@ -28,13 +28,19 @@ Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 21. maddesinin ilk 3 f
 
 ## Yargıtay HGK 2025/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163477000)
+
 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 21. maddesinin ilk üç fıkrasında Kurumun işverene rücu hakkına ilişkin hükümlere yer verilmiş, maddenin 4. fıkrasında ise Kuruma kusuru ile iş kazasının meydana gelmesine neden olan üçüncü kişiye rücu hakkı tanınmıştır. Ancak rücu davalarında işveren veya üçüncü kişinin sorumluluk esasları farklı olup 5510 sayılı Kanun'un 21. maddesine göre rücu alacağından sorumluluk belirlenirken kural olarak işveren yönünden 1. fıkraya göre gelirin başladığı tarihteki ilk peşin sermaye değeri ile yargılamada yöntemince hesaplanacak gerçek (maddi) zarar karşılaştırması yapılıp düşük (az) olan tutar esas alınmalı, üçüncü kişi bakımından ise 4. fıkra gereğince gerçek zarar gözetilmeksizin gelirin ilk peşin sermaye değerinin yarısı benimsenmeli ve bunlara kusur oranları uygulanmalıdır.
 
 ## Yargıtay HGK 2020/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638360100)
+
 5510 sayılı Kanun’un 21. maddesinin 5. fıkrasında sadece iş kazası ve meslek hastalığı nedeniyle sigortalının ölmesi durumunda kusuru bulunan hak sahiplerine rücu edilemeyeceği belirtilmiştir. Başka bir deyişle hastalık sigortası kapsamında yapılan geçici iş göremezlik ödeneği istisna kapsamına alınmamıştır. İstinasların dar yorumlanması hukukun genel ilkeleri arasında olmakla birlikte, Kanun’un 21. maddesinin dördüncü fıkrasındaki düzenleme emredici bir düzenlemedir. Bu kısımda yeri gelmiş iken emredici hukuk kurallarının özelliğini belirtmekte yarar bulunmaktadır. Emredici nitelikte hüküm, hiçbir kimsenin, hiçbir makamın, hiçbir tarafın aksi tasarrufta bulunmayacağı, kesin olarak uygulamak zorunda olunan kanun hükümleridir. Rücu davalarının yasal dayanağı olan 5510 sayılı Kanun’un 21. maddesinin de düzenlenme amacı ve sosyal güvenlik hukukunun özelliği göz önüne alındığında, emredici nitelikte bir madde olduğu konusunda şüphe bulunmamaktadır. Mahkeme emredici düzenlemelerin gereğini yerine getirmek zorunda olup, bu gibi emredici hükümlerin dışında bir uygulamayla sonuca gidilmesi mümkün değildir.
 
 ## Yargıtay HGK 2006/599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77030800)
 
 Kurumun rücu davasına egemen ilkeler, iş kazası sonucu sürekli işgöremezlik halinde, sigortalı için yapılan harcama ve ödemeler yanında, münhasıran meslekte kazanma güç kaybı oranına bağlı zararın tazmin gereği gözetildiğinde, bu miktarın belirlenmesinde sigortalının meslekte kazanma güç kaybı oranındaki yoğunluk dikkate alınarak, zararlandırıcı sigorta olayı tarihindeki bakiye ömrüne göre aktif dönem ile pasif dönem hesabı yapılabilir. Sigortalının, iş kazası sonucunda meslekte kazanma gücünü 2/3'ün altında bir oranla yitirmesi halinde ise; aktif dönemdeki çalışmayla ileride yaşlılık aylığına hak kazanma üstün olasılık içinde bulunduğundan, böylesi durumlarda, pasif dönemin gerçek zarar tavan hesabından dışlanması yerleşik içtihatların gereğidir.
 

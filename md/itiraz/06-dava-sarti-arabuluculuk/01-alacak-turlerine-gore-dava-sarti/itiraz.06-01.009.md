@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181997500)
+
 Sayılı dosyası ile hasımsız olarak açılan kıymetli evrak iptali davasının yargılama aşamasında davaya konu çekin bankaya ibraz edilmesi üzerine mahkemece verilen 07.02.2025 tarihli ara kararı uyarınca TTK'nun 792 maddesi kapsamında açılan çek istirdadı istemine ilişkin olduğu, davacının iş bu davayı açmakta hukuki menfaati olduğundan davalı vekilinin bu yöndeki istinaf sebebi yerinde görülmemiştir.Mahkemece 27/05/2025 Tarihli duruşmanın 3 nolu ara kararı ile davacı vekiline, 6102 sayılı TTK 5/a uyarınca arabuluğun dava şart olması sebebiyle dava öncesi başvuruya dair arabuluculuk son tutanağı aslının veya arabulucu tarafından onaylanmış örneğini sunmak için 1 haftalık kesin süre verilmesine, kesin süre içerisinde arabuluculuk tutanak aslı veya arabulucu tarafından onaylanmış örneği sunulmadığı takdirde davanın dava şartı yokluğu nedeniyle usulden reddedileceğinin ihtarına karar verildiği, ara karar uyarınca Davacı vekili tarafından uyap sisteminden gönderilen dilekçe ile;
 İkame edilen dava, menfi tespit talebini havi olmadığından dava şartı zorunlu arabuluculuk kapsamında olmadığını ve işbu husus yargı kararları ile de sabit olduğunu, bu kapsamda 27/05/2025 tarihli celsenin (3) no'lu ara kararından rücu edilerek davanın esasına girilmesine dair beyanda bulunmuştur.7155 sayılı Kanun ile 6102 Sayılı TTK’na eklenen ve 01/01/2019 tarihinde yürürlüğe giren TTK.'nun dava şartı olarak arabuluculuk başlıklı 5/A maddesi ile; “Kanunun 4 üncü maddesi ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. ....” hükmü uyarınca konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkındaki ticari davalarda dava açmadan önce arabuluculuğa başvurmak zorunlu hale getirilmiştir.28/03/2023 tarihli ve 7445 sayılı kanunun 31 maddesi ile yapılan değişiklik ile; 6102 sayılı Kanunun 5/A maddesinin birinci fıkrasında yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir.
 7445 sayılı Kanunun 31.
@@ -48,10 +50,14 @@ Dava, menfi tespit istemine ilişkindir.
 
 ## İstanbul BAM 3. HD 2025/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152107500)
+
 2022/3378 K.sayılı 28/12/2022 tarihli ilamı ile; eşik bedeli yönünden davacının kayıtlarının celbi ile söz konusu yerde eşik bedeli süreleri ile arızanın bu sürenin içinde yada dışında giderilip giderilmediğinin de belirlenmesi ve buna göre davacının tüm itirazlarının değerlendirilmesi için ek rapor alınması gerektiğinden,eksik inceleme ile karar verildiği,ayrıca alacak talebinin haksız fiile dayandığı görülmekle,olayda icra inkar tazminatı koşullarının oluşmadığı gerekçesi ile; tarafların istinaf talebinin kabulü ile karar HMK 353/1a-6.madde gereği kaldırılarak, davacıdan ilgili belgeler temin edilerek itirazların değerlendirildiği ek rapor alınarak sonucuna göre karar verilmek üzere dosyanın mahkemesine geri gönderilmesine karar verilmiştir. İstinaf iade kararı sonrası yargılamaya devam edilmiştir.Mahkemece bu kez;
 " Davacı tarafından davalı tarafça yaptırılan çalışma sırasında altyapı sistemine verilen zararın tazmininin talep edildiği, itirazın iptali davalarında, İİK 67 maddesi uyarınca itirazın alacaklıya tebliğinden itibaren 1 yıllık hak düşürücü süre içinde açılması gerekmekte olup, itiraz alacaklıya tebliğ edilmedikçe süre başlamayacağı biliniyor ise de, somut olayda alacaklının arabuluculukta icra takip dosyasının numarasını belirterek takibe ilişkin itirazın iptali hakkında görüşmelere başlandığı ve 12/02/2020 tarihinde anlaşmazlıkla sonuçlandığı, mahkememizce davanın 08/05/2020 tarihinde açıldığı gözden kaçırılarak sehven istinaf kaldırma ilamı sonrası 16/01/2023 tarihinde dava ikame ettiği kanaatiyle, alacaklının ödeme emrine itirazın tüm hukuki anlam ve sonuçlarına vakıf olduğu ve hükümden düşürülmesi gerektiğini arabuluculuğa verdiği dilekçesiyle bildirdiği, tebliğ ile aranan öğrenme ve belgelendirme unsurları aynı anda tümüyle gerçekleşmiş olduğundan (Kayseri BAM, 6. HD., 2022/1760E., 2022/1817K; Yargıtay 11. HD., 2020/7345E., 2022/1585K.) Mahkememizce hak düşürücü sürenin de bu tarihten itibaren işleyeceği kanaatine varılmıştır.
 
 ## İstanbul BAM 43. HD 2025/1589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185358100)
 
 Davalı ... Lojistik Taşımacılık Ticaret Limited Şirketi'ne usulüne uygun olarak 16/04/2024 tarihinde tebligat yapıldığı ancak cevap sunulmadığı anlaşılmıştır.
 
@@ -80,6 +86,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 14. HD 2025/1560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174382600)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkil banka ile dava dışı ... Turistik İşletmeler ve ... Şirketi arasında 06/09/2017 tarihli ve 3.750.000,00-TL limitli, 28/02/2018 tarihli ve 5.000.000,00-TL limitli, 21/06/2019 tarihli ve 10.000.000,00-TL limitli genel kredi sözleşmesi imzalandığını, asıl borçluya krediler kullandırıldığını, davalıların da bu genel kredi sözleşmelerini müşterek borçlu ve müteselsil kefil olarak imzaladıklarını, kredilerin geri ödemesinin yapılmaması üzerine 03/08/2019 tarihinde hesabın kat edildiğini, kat ihtarının tebliğ edilmesinden sonra da borçlarını ödememesi üzerine İstanbul 36.
 
 …
@@ -100,6 +108,8 @@ Somut uyuşmazlıkta davacı yanca sözleşmedeki yetki şartına göre yetkili 
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2025/1470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185500400)
 
 Davalılar ... Havacılık Ltd Şti., ... vekili cevap dilekçesinde özetle; ticari uyuşmazlıklarda dava şartı olarak dava açılmadan önce arabuluculuğa başvurma zaruriyeti bulunduğunu, davacı yan tarafından dava tarihinden önce taraflarına işbu davayla ilgili herhangi bir arabuluculuk süreci başlatılmadığını, ... ..., ...
 
@@ -136,6 +146,8 @@ Dava dilekçesine ekli arabuluculuk son tutanağının incelenmesinde, davacın�
 
 ## İstanbul BAM 12. HD 2025/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175126600)
+
 İLK DERECE MAHKEME KARARI : Mahkemece, tefrik edilmiş karşı davada alacağın takas ve mahsubunun istenildiği gözetilerek, tefrik edilen davanın arabuluculuk dava şartı yokluğundan usulden reddine karar verildiği; mali müşavir ve tekstil mühendisi bilirkişi heyeti raporunda, yapılan uygulamada reflektörlerin yapıştırılabildiği, davalının savunmasında iddia ettiği reflektörlerin açılmasının sebebinin yapıştırma işleminin yeterli yüksek sıcaklık ve basınç altında yapılmaması olduğu ve emtianın ayıplı olduğu görüşünün bildirildiği, bilirkişi raporunun hüküm kurmaya elverişli ve alacağında likit olduğu gerekçesiyle, davanın kabulü ile davalının icra takibine itirazının iptaline, takibin aynı koşullarla kaldığı yerden devamına ve 111.803,86-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -143,6 +155,8 @@ Dava dilekçesine ekli arabuluculuk son tutanağının incelenmesinde, davacın�
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182567000)
 
 Davalı tarafa usulüne uygun dava dilekçesi ve tensip zaptının tebliğ edildiği ancak davaya cevap vermediği görülmüştür.
 
@@ -157,6 +171,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 43. HD 2025/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180003400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda; eldeki davanın 17.04.2024 tarihinde açıldığı, Mahkememizin 19/04/2024 tarihli tensip zaptının (11) numaralı ara kararı ile davacıya verilen süre üzerine davacı vekilinin 29/04/2024 tarihli dilekçesinin ekinde sunduğu arabuluculuk ilk oturum/bilgilendirme tutanağı başlıklı belgeden de anlaşılacağı üzere davanın açıldığı gün olan 17/04/2024 tarihinde arabuluculuğa başvurulduğu ve fakat arabuluculuk sürecinin tamamlanması beklenmeden eldeki davanın açıldığı, keza davacı vekilinin 24/09/2024 tarihli duruşmadaki beyanı ile 27/09/2024 tarihli mürafaa duruşmasındaki beyanından da anlaşılacağı üzere arabuluculuk sürecinin tamamlanmadığı sadece taraflarınca arabuluculuğa başvurulduğu, zira anlaşamama üzerine 29/04/2024 tarihinde arabuluculuk son tutanağı düzenlediği, davacı vekilince bu tutanağın yine 29/04/2024 tarihli dilekçesinin ekinde mahkemeye sunulduğu anlaşılmaktadır.
 
 …
@@ -170,12 +186,16 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## İstanbul BAM 12. HD 2025/1318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167338800)
+
 GEREKÇE: TTK'nın 547. maddesinde" (1) Tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa, son tasfiye memurları, yönetim kurulu üyeleri, pay sahipleri veya alacaklılar, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden, bu ek işlemler sonuçlandırılıncaya kadar, şirketin yeniden tescilini isteyebilirler. (2) Mahkeme istemin yerinde olduğuna kanaat getirirse, şirketin ek tasfiye için yeniden tesciline karar verir ve bu işlemleri yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir." düzenlenmiştir. İhyasına karar verilen şirketin İstanbul İstanbul ... İcra Müdürlüğü’nün ... ve ... sayılı icra takiplerinde borçlu konumda olduğu, yazılan takip dosya numaralarının yeni esas numaraları olduğu, icra takipleri derdest iken tasfiyeye girilerek, tasfiye sonu kararı tescil edilerek, 24/05/2024 tarihinde sicilden terkin edilmiştir. İcra takiplerinin neticelendirilebilmesi için ihya talebinde davacının hukuki yararı mevcuttur.
 Davalı tasfiye memurunun tasfiyenin usulüne uygun tamamlandığı, ihya talebinde hukuki yarar bulunmadığına ilişkin istinaf nedenleri yerinde bulunmamıştır. 7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı TTK'ya eklenen 28/03/2023 tarihli ve 7445 sayılı Kanunun 31 inci maddesiyle değişik dava şartı olarak arabuluculuk başlıklı 5/A maddesi "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup, eldeki dava kanunda yazılı nitelikte olmadığından arabuluculuk dava şartına ilişkin istinaf nedeni yerinde değildir.Açıklanan nedenlerle, şirketin tüzel kişiliğinin ihyası ile tasfiye memuru atanmasında isabetsizlik bulunmadığından istinaf nedenleri yerinde olmayan davalı tasfiye memurunun istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı tasfiye memurunun istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/1302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184343000)
 
 İhtiyati haciz talep eden vekili istinaf başvurusunda; taraflar arasında yapılan alış veriş sonucu sekiz adet fatura düzenlendiği, davalı şirket tüm sözlü taleplere rağmen bahse konu borcu ödemediği, davalı şirkete Eskişehir 11.Noterliği’nin 19/02/2025 tarih tarihli ve 05724 yevmiye numaralı ihtarının gönderildiği, borcun ödenmemesi üzerine borcun yasal yollardan tahsili istemiyle davalı şirket aleyhine Eskişehir 8.
 İcra Dairesinin 2025/2040 Esas sayılı dosyası üzerinden "genel haciz yoluyla” takip başlatıldığı, davalı tarafından icra takibine itiraz edildiği, davalı şirketin itirazının hem haksız, hem de ödemeyi geciktirmeye, tahsilatı tamamen imkansız kılmaya yönelik kötü niyetle yapılmış bir itiraz olduğu, yapılan itiraz üzerine "itirazın iptali davası" açmak üzere dava şartı olan zorunlu arabuluculuğa müracaat edildiği fakat yapılan görüşmelere rağmen anlaşma sağlanamadığı, davalı şirketin haksız ve kötü niyetli olarak takibe borca itiraz ettiği, yapılan itirazın iptali istemiyle her iki tarafın tacir olması ve dava konusu alacağın ticari bir alacak olması sebebiyle ilk derece mahkemesi nezdinde alacak davası açıldığı ve ihtiyati haciz talebinde bulunulduğu, ilk derece mahkemesince taleplerinin reddine karar verildiği, verilen kararın usulen hatalı olduğu, mahkeme nezdinde açılan davaya konu alacak e-faturalar düzenlendiği ve her iki şirketin de defter kayıtlarına işlendiği, davalı şirketin alacağın tahsilini imkansız kılması, elinde mevcut menkul ve gayrimenkul malları kaçırması, elden çıkarmasının her an mümkün olduğu, ileride dava lehe sonuçlansa dahi mahkeme kararının yerine

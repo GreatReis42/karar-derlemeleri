@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/2229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824045700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İddia ve savunmalar, yapılan yargılama, toplanan deliller, hüküm kurmaya elverişli bilirkişi heyet raporu ve tekmil dosya mündericatı birlikte değerlendirildiğinde;
 "...Toplanan deliller, alınan bilirkişi raporu, mahkememizce toplanmış usulüne uygun deliller olarak değerlendirilmiş buna göre, senede karşı tanıkla ispat yasağı kuralları çerçevesinde davacının dava ve takip konusu çekler yönünden verilen çeklerin bedelsiz kaldığı şeklindeki iddiasını kesin delillerle ispat etmesi gerektiği, davacının tanık dinletme isteminin yerinde olmadığı, dava konusu çekleri hükümden düşürecek nitelikte senet veya buna benzer başkaca kesin delil sunamadığı, dava dilekçesinde ayrıca ve açıkça yemin deliline dayandığı ve bu nedenle davacıya yemin teklifi hatırlatıldığı halde davacının yemin teklif etmeyeceklerini bildirdiği, davalının iktisapta ağır kusuru yahut bile bile borçlunun zararına hareket ettiği hususunun kanıtlamadığı gözetilerek ispatlanamayan davanın reddine karar verilmiş, yargılama kapsamında tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesi yönünden ihtiyati tedbir kararı verilmiş ise de teminat yatırılmadığı için ihtiyati tedbir kararı uygulanmadığından yasal koşulları oluşmayan davalının tazminat talebinin reddine karar verilmiştir. davanın reddine, davalının tazminatı talebinin reddine ..." şeklinde karar verilmiştir.Bu karara
 karşı davacı vekilince yasal süresinde istinafa başvurulmuştur.
@@ -36,6 +38,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 23/06/2022 tari
 
 ## İzmir BAM 17. HD 2022/2111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847507100)
+
 Her ne kadar mahkememizce tensip tutanağının on ikinci maddesi ile TTK'nun 757(1)maddesi uyarınca davaya konu çeklerin teminat karşılığı ödenmesinin önlenmesine karar verilmiş ise de, 06.10.2022 tarihli icra takibinin durdurulması isteminin reddine ilişkin verilen kararın ayrıntılı gerekçesinde de açıklandığı üzere dava ve cevap dilekçeleri ile dosyada toplanan delil ve belge örneklerinden davaya konu çeklerin, taraflar arasında süre gelen ticari satım ilişkisi nedeni ile davacı tarafça, davalı tarafa keşide edilerek verildiği, dosyada bir örneği bulunan sözleşme başlıklı tarihsiz protokolün düzenlendiği, protokolün metninde dava konusu çek bilgilerini içeren açıklamaların ve bilgilerin yer almadığı, yalnız üçüncü maddede ödeme şartına göre 60.445.838,97 TL davalı alacağından geri kalan kısım olan 31.316.884,00 TL'nin 2022 Ocak ayından 2023 Aralık ayına kadar 1.300.000,00 TL ve 2023 Aralık ayında ise 1.416.884,00 TL olarak düzenlenecek ve davacı tarafından keşide edilen çekler ile ödenmesinin kabul ve taahhüt edildiğinin bildirildiği, 19/01/2021 tarihi itibariyle davacının cari hesap alacağı olan 7.871.045,03 TL'nin gönderilecek mallar ile kapatılacağının hüküm altına alındığı,
 bunun yanında 2021 Temmuz ayından başlayarak 2023 Aralık ayına kadar 26.640.000,00 TL karşılığı bedelsiz ürünün davacıya gideceğinin kararlaştırıldığı, bu bedelsiz ürünün davacının borcu olarak tespit edilen toplam tutar içinde veya dışında bulunduğu konusunda hiçbir açıklamaya yer verilmediği, davacının cari alacağı olan 7.871.045,03 TL'yi karşılayacak mallar konusunda bedelinin hangi vadeli ödemelere sayılacağı konusunda bir açıklama yapılmadığı, davalı tarafça vadesinde ödenmediği iddiası ile toplam 139 ayrı icra dosyasında ve tümü 2020 yılında olmak üzere icra takibi yapıldığı, buna göre her ne kadar tensip tutanağı ile davaya konu çekler yönünden ödeme yasağı konusunda ihtiyati tedbir kararı verilmiş ise de; davadaki haklılığın toplanacak tüm deliller, taraflara ait incelenecek defter ve kayıtlarda yapılacak bilirkişi incelemesi sonrasında anlaşılmasının mümkün bulunduğu, davacı tarafın, davaya konu çeklerin bedelsiz kaldığına ilişkin iddiasının yargılamayı gerektirdiği, yaklaşık ispat kuralı çerçevesinde davalı tarafça sunulan cevap dilekçesindeki savunmalar karşısında haklılığını kanıtlar nitelikte ve yeterlilikte delil ve belge örneklerinin sunulmadığı, buna göre davaya
 konu alacağın küçük bir miktar karşılığı teminatla tahsilatının ödeme yasağı kararı ile durdurulmasının davalı taraf yönünden mağduriyet yaratacağı, davacı tarafça dava dilekçesinde ödeme yasağı ile birlikte icra takibinin de durdurulması konusunda ihtiyati tedbir talep edilmemesi nedeni ile daha sonra yapılan takibin durdurulması talebinin reddine karar verildiği birlikte değerlendirildiğinde; verilen tedbir kararından sonra davalı tarafça sunulan cevap dilekçesi içeriği, dosyada toplanan delil ve belge örnekleri göz önünde tutulduğunda ödeme yasağı kararının kaldırılmasının yaklaşık ispat kuralı çerçevesinde usul ve yasaya uygun olduğu ve davalı tarafın itirazının haklı olduğu anlaşılmakla, itirazın kabulüne, ödeme yasağı kararının kaldırılmasına karar vermek gerekmiştir.
@@ -45,6 +49,8 @@ konu alacağın küçük bir miktar karşılığı teminatla tahsilatının öde
 İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/671 Esas sayılı dosyasında ihtiyati tedbir talebinin reddine ilişkin olarak verilen 19/10/2022 tarihli ARA KARAR, usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati tedbir isteyen vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2022/2068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821591000)
 
 Davacı vekili; müvekkili ile ..... arasında ticari ilişki mevcut olduğunu, bu ticari ilişkiye göre ...'nin yaklaşık .... ton 50/70 bitüm asfaltın müvekkili şirkete satışı, nakliyesi ve teslimi edimini yüklendiğini, müvekkili şirketin de bahse konu sözleşme gereği karşı edim olarak bedel ödeme borcu altına girdiğini, sözleşme gereği ... ve .... tarihleri arasında ....'nin müvekkili şirketin .... ili .... ilçesinde bulunan şantiyenin boşaltılması hususunda anlaştıklarını, .... tarihinde teslim borcunun muaccel hale geldiğini, .....'nin ifa zamanı gelmesine rağmen edimini yerine getirmediğini, müvekkili şirketin ..... ile yapılan anlaşmaya ve güven ilişkisine istinaden henüz bitüm asfalt teslimi yapılmadan .... tarihinde . adet çeki teslim ettiğini, müvekkili şirketin .....'den defaatle mal teslimi borcunu yerine getirmesini, bunun mümkün olmaması halinde çeklerin iadesini istemişse de ....'nin çekleri iade etmediğini, davaya konu .... ...
 
@@ -62,6 +68,8 @@ Bu nedenlerle, kambiyo senetlerindeki bedelsizlik def'inin şahsi def'i olması 
 1-)Davacı vekilinin İlk Derece Mahkemesinin yukarıda anılan ara kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845849000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı iddiasını ispatlayacak olan tüm delilleri ibraz etmiş olmasına rağmen davası ispatlanamadığı belirtilerek; davanın reddine karar verilmiştir.
 
@@ -84,6 +92,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Ankara BAM 22. HD 2022/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854536200)
+
 Davacı vekili ; müvekkilleri aleyhine davalının çeke istinaden kambiyo senetlerine mahsus haciz yoluyla icra takibi başlattığını, davalı şirketin bu çekte son hamil- alacaklı, diğer davalı ...'nun ise ciranta olduğunu, takibe konu çekle ilgili Ankara Batı Ticaret Mahkemesinin 2016/369 Esas sayılı dosyası ile açmış oldukları menfi tespit davasında, müvekkillerinin anılan davanın davalıları olan ilk hamil ... ve ...’ ne borcu olmadığının tespitine karar verildiğini, müvekkilleri ile ...
 
 …
@@ -100,6 +110,8 @@ Menfi tespit davası içerisindeki bazı vakıaları senet hamilinin kötü niye
 
 ## İstanbul BAM 16. HD 2022/1711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817590400)
+
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece ilk olarak 25/01/2018 tarihinde davanın ticaret mahkemesinde görülmesi gerektiğinden bahisle görevsizlik kararı verilmiş iş bu kararın kanun yoluna başvurmaksızın kesinleştiği, dosya kendisine gelen İstanbul 9. Asliye Ticaret Mahkemesi 20/02/2019 tarihli kararı ile toplanan delillere göre davanın reddine karar verilmiş, iş bu kararın istinaf edilmesi üzerine dairemizin 17/01/2020 tarihli 2020/24 E.-2020/74 K.
 
 …
@@ -113,6 +125,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## Adana BAM 9. HD 2022/1694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853267900)
+
 Mahkemece verilen 05/05/2022 tarihli karar ile; talebin kabulüne, 2004 sayılı İİK.nun 257 vd. maddeleri gereğince borçluların 2.500.000,00.TL'lik borcuna ve masraflarına yeter miktarda menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz konulmasına karar verildiği anlaşılmıştır.
 
 …
@@ -120,6 +134,8 @@ Mahkemece verilen 05/05/2022 tarihli karar ile; talebin kabulüne, 2004 sayılı
 Bononun ön ve arka yüzünde teminat bonosu olduğuna ilişkin herhangi bir ibarenin yer almadığı, kambiyo açısından tüm vasıfları taşıdığı, karşı taraf vekilinin itirazlarının yasada belirtilen itiraz sebeplerinden olmadığı, dava konusu bononun teminat bonosu olup olmadığının, bedelsiz kalıp kalmadığının ancak açılacak menfi tespit davasının konusu olabileceği, ihtiyati haciz kararı verilmesi için gerekli yaklaşık ispat şartlarının somut uyuşmazlık bakımından mevcut olduğu ve davacı vekilince ileri sürülen istinaf sebeplerinin yerinde olmadığı anlaşılmıştır …
 
 ## İstanbul BAM 16. HD 2022/1635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810479800)
 
 İLK DERECE MAHKEMESİNİN KARARI İlk derece mahkemesince yapılan yargılama sonucunda; "....Tüm dosya kapsamı, taraf iddia ve savunmaları, toplanan deliller ve hükme kısmen esas alınan ek bilirkişi raporundaki tespitler kapsamında, davacı tarafından gayrimenkul satış bedelinin bir kısmının tediyesi amacıyla 14.07.2011 düzenleme, 30.09.2013 vade tarihli 50.000,00 TL bedelli bononun düzenlenerek davalıya verildiği, davalının söz konusu bonunun 22.000,00 TL tutarındaki kısmının ödenmediği iddiasıyla davacı aleyhine İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 
@@ -132,6 +148,8 @@ Bu durumda yapılması gereken, davada dayanılan diğer delillerin ve ceza dosy
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE,2- 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul Anadolu 5. Asliye Ticaret Mahkemesi 2016/547 Esas, 2020/288 Karar sayılı, 16.06.2020 tarihli kararının KALDIRILMASINA …
 
 ## Samsun BAM 3. HD 2022/1603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853436100)
 
 Davalı vekilinin cevap dilekçesinde özetle: müvekkili davalının, taraflar arasındaki sözleşmeye göre davacıya daire bedeline mahsuben 150.000-TL ödediğini ve aksi yöndeki iddianın ancak yazılı belge ile ispat edilebileceğini, davaya konu senedin düzenlenme sebebinin taraflar arasındaki satış sözleşmesinden ayrı olduğunu ve davacının senedin teminat senedi olarak verildiği iddiasını yazılı belge ile ispat etmek zorunda olduğunu, tanık dinlenmesine muvafakat göstermediklerini beyanla, davanın reddini ve davacının tazminata mahkum edilmesini talep ettiği anlaşılmıştır.
 
@@ -153,6 +171,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, dava konusu çekle
 
 ## İstanbul BAM 13. HD 2022/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805544800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 24/06/2022 tarih ve 2018/1165 Esas sayılı Ara Kararı ile; " İİK 72/2 md gereğince takibin durdurulabilmesi için menfi tespit davasının davalısı olan alacaklı tarafından çeklerin takibe konulmuş olması gerekir. Çeklerin ciro yolu ile iyiniyetli 3.
 
 …
@@ -169,6 +189,8 @@ Bankası T.A.O. tarafından ise davacı aleyhine İstanbul Anadolu Banka Alacakl
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2022/834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759222600)
 
 Davalı şirket usulüne uygun meşruhatlı davetiye tebliğine rağmen cevap dilekçesi vermediği gibi duruşmalara da katılmamıştır.
 
@@ -187,6 +209,8 @@ teslim edildiği, her ne kadar çek bir ödeme vasıtası olup, teslim edilen ma
 İzmir 1. Asliye Ticaret Mahkemesi'nin 12/07/2018 tarih ve 2017/392 Esas 2018/687 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2022/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763163500)
 
 Davacı vekili, müvekkilinin şirketi ile 4 yıldır taşeron olarak çalışmakta olan davalının ... plakalı yarı remorklu tanker dorsesini satmak istediğini müvekkil şirket yetkilisine bildirdiğini ve aracı satabileceğini ifade ettiğini, bunun üzerine 11/12/2017 tarihinde taraflar arasında, gerçekleştirilen sözlü anlaşma ile araç için 48.000 TL bedel üzerine anlaştığını, ancak aracın ne anlaşma esnasında ne de sonrasında hiçbir zaman teslim edilmediğini, anlaşmaya varıldığı aynı tarihte müvekkil şirket temsilcisi tarafından ...
 

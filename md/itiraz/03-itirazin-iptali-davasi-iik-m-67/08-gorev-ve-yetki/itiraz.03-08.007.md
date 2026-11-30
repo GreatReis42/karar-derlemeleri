@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2026/919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204384300)
+
 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.TTK madde 19- "(1) Bir tacirin borçlarının ticari olması asıldır.
 Ancak, gerçek kişi olan bir tacir, işlemi yaptığı anda bunun ticari işletmesiyle ilgili olmadığını diğer tarafa açıkça bildirdiği veya işin ticari sayılmasına durum elverişli olmadığı takdirde borç adi sayılır.";TTK madde 12/1"Bir ticari işletmeyi, kısmen de olsa, kendi adına işleten kişiye tacir denir.";TTK madde 18- (2) "Her tacirin, ticaretine ait bütün faaliyetlerinde basiretli bir iş adamı gibi hareket etmesi gerekir." hükümlerini amirdir.Dava, davacının dava dışı banka müşterisine ait kredi kartının kopyalanarak davalıya ait ... prim borcunun ödendiği ve davalının sebepsiz zenginleştiği iddia olunarak dava dışı kart hamiline iade edilen tutarın davalıdan tahsili için yapılan icra takibine vaki itirazın iptaline ilişkin olup; davalının ticari işletme kayının bulunduğu, her gerçek kişi tacirin işlemlerinin ticari olmasının asıl olduğu, davalının dolandırıldığına dair savunması görevli mahkemece değerlendirilecek olup ticari iş karinesine etki eden bir yanının bulunmadığı, sebepsiz zenginleşeme teşkil ettiği iddia edilen ... prim borcunun da işletmeyi ilgilendirdiği anlaşılmakla nisbi nitelikteki ticari davaya bakmak görevi asliye ticaret mahkemesine ait bulunmaktadır.
 
 ## İstanbul BAM 13. HD 2026/907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207106500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece; davanın, İİK m.67'de düzenlenen itirazın iptali davası olduğu, davalı tarafa ticari defterlerin incelemesinin 06/09/2022 günü saat 14:00'da yapılacağına yönelik bir ara karar kurulmasına ve bu ara kararın da 10/08/2022 tarihinde davalı tarafa tebliğ edilmiş olmasına rağmen davalının ticari defter ve belgelerini ibrazdan kaçındığı, mübrez bilirkişi raporu ile davacının takip tarihi itibariyle davalıdan her iki fatura kadar 18.375,00 USD alacaklı olduğu tespit edilmiş ise de davacının dava dilekçesinde taraflar arasında vuku bulan ilişki taşıma ilişkisi olarak nitelendirmiş olması nedeniyle taşımadan kaynaklanan fatura esas alınmak suretiyle davanın kısmen kabulü gerektiği gerekçesi ile, davanın kısmen kabulüne ve davalı aley-hine icra inkar tazminatına karar verilmiş ve karara karşı davacı vekili istinaf başvurusunda bulunmuştur.
 
@@ -42,6 +46,8 @@ Asliye Ticaret Mahkemesine gönderilmek üzere İlk derece mahkemesine gönderil
 Davalının istinaf başvurusunun USULEN KABULÜ ile; İstanbul ... Asliye Ticaret Mahkemesi'nin ./06/2023 tarihli, 2022/. Esas ve 2023/... Karar sayılı kararının HMK'nın 353/1-a3 ve 355. maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 25. HD 2026/905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204675700)
 
 Mahkemece, davanın reddine karar verilmiştir.
 
@@ -107,11 +113,15 @@ ibaresinin bulunduğu, bu nedenle sözleşmedeki yetki şartı ile münhasır ye
 
 ## Tekirdağ BAM 2. HD 2026/870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208109500)
+
 …
 
 ...........Asliye Ticaret Mahkemesince ise; "...davacının faturadan kaynaklı alacak sebebiyle başlatılan icra takibine yapılan itirazın iptali ve icra inkar tazminatı talebinde bulunduğu, davalının davanın reddini savunduğu,...........Asliye Hukuk Mahkemesinin ...........tarihli ........... Esas ve ........... Karar sayılı ilamıyla görev yönünden davanın usulden reddine karar verildiği, mahkememizin işbu esas sayılı dosya numarası ile yargılamaya devam edildiği, her ne kadar davalı şirket tacir ise de davacı ...'ün ikinci sınıf tacir olduğu, işletme hesabına göre defter tutuğu, yani esnaf olduğu anlaşılmakla; dava konusu uyuşmazlığın mutlak ticari dava niteliğinde olmadığı, davacının TTK anlamında tacir olmaması nedeniyle nispi ticari dava da sayılamayacağından, böylece işbu davaya bakma görevinin HMK’nın 2. maddesi uyarınca Asliye Hukuk Mahkemelerine ait olduğu..." gerekçesiyle karşı görevsizlik kararı verilerek olumsuz görev uyuşmazlığının giderilmesi için dosyanın Tekirdağ Bölge Adliye Mahkemesi ilgili hukuk dairesine gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 37. HD 2026/869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203887500)
 
 İstanbul 16.Asliye Ticaret Mahkemesince,"... dava dışı ... ile dava dışı .... Ltd. Şti ve davalı ... arasındaki 12/09/2022 tarihli İşbirliği Sözleşmesine dayanak mahkememiz dosyası gerçek kişilerince Yatırım Anlaşması (Alt Anlaşma) sözleşmesi imzalandığı ve vaki yatırım sözleşmesi ile davacı tarafça yatırım sözleşmesi gereği dava dışı kişilere muhtelif tarih ve bedelli ödemelerin yapıldığı iddiasıyla ana sözleşmenin feshedilmesi sonucu davacı tarafından davalıya gönderilen yatırım bedelinin tahsili istemiyle açılan itirazın iptali davası olduğu, bu hali ile uyuşmazlığın ticari bir dava olarak nitelendirilemeyeceği, dolayısıyla davaya bakma görevi genel mahkeme olan Asliye Hukuk Mahkemesi olduğundan bu itibarla Mahkememizin görevsizliği sebebiyle Hukuk Muhakemeleri Kanunu'nun 114/1-c ve 115/2 maddeleri gereğince dava şartı noksanlığından davanın usulden reddine, HMK'nın 20. Maddesi uyarınca Mahkememizin görevsizliğine, mahkememiz ile İstanbul 44. Asliye Hukuk Mahkemesi arasında görev uyuşmazlığı doğmakla dosyanın görev yolu halli için ilgili İstanbul Bölge Adliye Mahkemesi İlgili Dairesi'ne gönderilmesine..." gerekçesiyle görevsizlik kararı verilmiştir.
 
@@ -125,6 +135,8 @@ Dilekçe tebliğ edilmeden, davanın usulden reddi kararı verilmesi halinde, ta
 
 ## Adana BAM 17. HD 2026/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203656800)
+
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: Bilirkişi tarafından hazırlanan raporda kaçak elektrik tutanağındaki miktar ile faiz ve KDV hesaplamalarının hatalı yapıldığını, dosya kapsamında alınan ek bilirkişi raporunun kök raporu hazırlayan aynı bilirkişi tarafından düzenlendiğini ve itiraz edilen hususların ek incelemeye tabi tutulmadan aynen tekrarlandığını, ek raporun yeni bir değerlendirme sunmadığını ve kök rapordaki tespitlerin gözden geçirilmediğini, mahkemenin hatalı bilirkişi raporlarını hükme esas aldığını, tüm beyan ve itirazlara rağmen davanın kısmen kabulüne yönelik hüküm kurulmasının hukuka aykırı olduğunu, bilirkişi raporunda 90.992,82-TL alacak belirtilmesine rağmen asıl alacak tutarının 170.330,77-TL olduğunu, ır.
 
 …
@@ -135,6 +147,8 @@ ispatlanamadığından 2004 Sayılı İİK'nun 67/2. Maddesinde düzenlenen tazm
 
 ## İzmir BAM 8. HD 2026/833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201652200)
+
 Somut olayda dava, İİK'nın 67. maddesi uyarınca eser sözleşmesi kapsamında doğduğu iddia olunan alacağın tahsili için başlatılan ilamsız icra takibinde itirazın iptali istemine ilişkindir. Taraflar arasındaki uyuşmazlığın teknenin tasarımı ve döşemesi işinden kaynaklandığı, davalının tacir olmasına karşın, davacının gerçek usulde gelir vergisine tabi 2. sınıf vergi mükellefi ve işletme hesabına göre defter tutan esnaf olduğu, dolayısıyla davacının tacir olmadığı, dava konusu eser sözleşmesinin davacının ticari faaliyeti ile ilgilisinin de bulunmadığı, bu itibarla davanın mutlak ve nispi ticari dava olmadığı, davaya genel görevli mahkeme olan asliye hukuk mahkemesince bakılması gerektiği anlaşıldığından, uyuşmazlığın genel yetkili Çeşme 3. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Gaziantep BAM 4. HD 2026/820 K.
@@ -144,6 +158,8 @@ Somut olayda dava, İİK'nın 67. maddesi uyarınca eser sözleşmesi kapsamınd
 ..Asliye Ticaret Mahkemesince, her ne kadar .. Tüketici Mahkemesi tarafından ..Karar sayılı ilamı ile davacı tarafça açılan itirazın iptali davasında takibe konu .. İcra Dairesinin .. Esas sayılı takip dosyasına konu kredilerden destek kredisi ve çek kredisinin ticari kredi sözleşmesi niteliğinde olması sebebi ile asıl dosyadan tefrik kararı verilerek mahkememize görevsizlik verilmiş ise de; birden fazla mahkemenin görev alanına giren uyuşmazlıklarda daha özel yetkili olan mahkeme tarafından uyuşmazlığın tamamı yönü ile yargılamaya devam edilmesi gerektiği anlaşıldığında ve yine hem tüketici mahkemesinin hem de ticaret mahkemesinin görev alanına giren uyuşmazlık ile ilgili ... Hukuk Dairesinin.. Karar sayılı ilamı ile Tüketici mahkemesinin görevli kılındığının anlaşılması karşısında karşı görevsizlik kararı verilmiştir.
 
 ## Ankara BAM 23. HD 2026/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206159700)
 
 Davalı vekili özetle: Davacı tarafça Ankara 5. İcra Müdürlüğü'nün 2024/64715 sayılı dosyasına konu edilen borcun niteliği göz önüne alındığında görevli mahkemenin sulh hukuk mahkemesi olduğunu, aynı zamanda yetkili mahkemenin ise icra takibinin yapıldığı yer olan Ankara mahkemeleri olduğunu, davacının müvekkili ile arasında mevcut ticari ilişki nedeniyle müvekkilinin kendisine borçlu olduğunu iddia ederek, müvekkili aleyhinde Ankara 5.
 
@@ -164,6 +180,8 @@ Hizmet alım sözleşmesinden kaynaklanan itirazın iptali talepli davada mahkem
 Ankara 9. Asliye Ticaret Mahkemesi'nin 2025/424 E., 2025/764 K. sayılı 13.11.2025 tarihli kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## İstanbul BAM 13. HD 2026/797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207081800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin .....ilinde traktör kaportası üretimi sektöründe faaliyet gösterdiğini, üretim faaliyet lerinde kullanılmak üzere dava şirket ile...isimli azot üreten makinenin satın alınması hususunda 24.12.2024 tarihli döviz bedelli satış akdedildiğini, davalı tarafından 12.03.2025 tarihli ... numaralı fatura düzenlendiğini, makinenin 6.850,00 EURO + KDV bedelle satın alınması şeklinde anlaşıldığını, teslim tarihi 01.02.2025 olmasına rağmen teslimin Mart ayının ancak 2.
 

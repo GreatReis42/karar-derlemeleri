@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016653100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, ...
 
 …
@@ -34,6 +36,8 @@ iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması 
 Asıl davada davacı birleşen davada davalı ...'in istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011271300)
 
 Tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; her ne kadar davacı vekili sebepsiz zenginleşmeye dayalı olarak eldeki davayı açmış ise de somut olayda İİK.'nun 72/7 maddesinde düzenlenen istirdat hükümlerinin uygulanması gerekmektedir. Belirtilen yasa hükmüne göre;
 “Takibe itiraz etmemiş veya itirazının kaldırılmış olması yönünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını isteyebilir.” Bu hükümde sözü edilen süre hak düşürücü süre niteliğinde ve dava şartı olduğundan yargılamanın her aşamasında mahkemece re'sen gözetilmesi gerekmektedir..Belirtilen sürenin geçirilmiş olması halinde artık sebepsiz zenginleşme hükümlerine göre de tahsil edilen paranın talebi mümkün değildir.(Bknz Yargıtay 19 HD 20/11/2019 tarihli 2018/290 Esas ve 2019/5220 Karar sayılı ilamı) Davacı, hakkında yapılan takip sebebiyle 16/10/2014 tarihinde davalıya fazladan ödediğini iddia ettiği parayı tahsil etmek için İİK 72/7 maddesi gereğince 1 yıl içinde dava açması gerektiği;ancak davacının bir yıllık hak düşürücü süre geçtikten sonra dava açtığı anlaşıldığından davanı reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur, gerekçesi ile, dava hak düşürücü süre geçtikten sonra açıldığından davanın reddine,"şeklinde karar verilmiştir, …
@@ -60,6 +64,8 @@ Her hâlde üçüncü şahıs, borçlu ile kötü niyetli alacaklıya karşı da
 
 ## İstanbul BAM 14. HD 2024/313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010712700)
+
 Mahkemece denetime elverişli görülen 06.05.2020 tarihli bilirkişi raporundaki hesaplama, taraflar arasındaki sözleşmeye ve takipteki taleplere uygun olduğundan bu hesaplamanın yerinde görülerek raporun hükme esas alınması isabetlidir.Diğer yandan, davacının teslim aldığı çekleri kaybettiği iddiasıyla kolluk kuvvetlerine başvurması çek sorumluluk bedellerinin ödenmesine engel değildir. İbraz edilen çek bedellerine ilişkin tutarlar nakdi alacak olarak değerlendirildiği gibi, henüz ibraz edilmeyen çek garanti tutarlarının bilirkişi tarafından 62.000 TL olarak belirlenerek bu miktarın dikkate alınmasında bir isabetsizlik bulunmamaktadır. Bankaca garanti tutarının deposu talep edilebileceğinden menfi tespit talebi buna göre değerlendirilmelidir. Garanti bedelinden fazla bir miktarda depo talebinin hukuki bir dayanağı bulunmamaktadır. Ayrıca garanti tutarından fazla bir miktarın deposunun talep edilebileceği hususunda davalı tarafından kanıtlanmamıştır.
 Davacı tarafından, dava dilekçesinde kambiyo senedine ilişkin bir kısım nedenler ileri sürülmüş ise de kambiyo senedine dayalı takibin geçerli olduğu anlaşıldığından taraf vekillerinin bu yönlere ilişkin istinaf başvuru nedenleri yerinde görülmemiştir.Bankaca, yukarıda belirtildiği üzere, tahsilde tekerrür olmamak kaydıyla bankaca birden fazla hukuki nedene dayanılarak takip başlatması yerindedir. Mahkemece hükme esas alınan bilirkişi raporunda, genel kredi sözleşmesinden kaynaklı her bir borcun, temerrüt tarihinden sonra takip talebindeki temerrüt faiziyle birlikte hesaplanarak takip için yapılan giderlerin mahsubu sonrası kalan tutarlara karar verilmesi yerindedir. Borçlu temerrütü sonucu alacağın tahsili için yapılan masraflardan da sorumlu olup, bu nedenle denetime elverişli bilirkişi raporunda da belirlendiği üzere tüm takipler için yapılan giderlerden sorumludur. Ayrıca borcun tahsili için takip öncesi ihtarname gibi masraflardan da borçlu sorumlu olup, borcunu vadesinde ödemeyen borçlunun, sonradan alacağın tahsili için yapılan bu giderlerden sorumlu olmadığını savunması yasanın açık hükmüne aykırı olduğu anlaşılmıştır.
 
@@ -69,6 +75,8 @@ HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kı
 HÜKÜM: Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.1 maddesi gereğince davalı vekilinin istinaf başvurusunun esastan reddine; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının faiz başlangıcı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 16. HD 2024/118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984944400)
 
 MAHKEME KARARI: İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/05/2023 tarihli 2023/13E. - 2023/369K. sayılı kararıyla; "...Tüm bu bilgiler ışığında Bursa ... İcra Müdürlüğü'nün ...Esas sayılı takip dosyasında davalının alacaklı, dava dışı ...'ın borçlu, davacı ... Gıda Sanayi ve Ticaret Limited Şirketi'nin ise 3. kişi konumunda olduğu, istirdat davasını ancak icra takip borçlusunun açabileceği, üçüncü şahıslar tarafından bu davaların açılamayacağı anlaşılmaktadır. Ayrıca davacı her ne kadar icra dosyasındaki borcu cebri icra tehdidi altında ödediğini ileri sürse de eldeki davayı icra takip alacaklısına karşı açmış olduğu nazara alındığında; alacaklının alacağını tahsil etmesinden dolayı sebepsiz zenginleşmediği yani istirdat davası yönünden davacının aktif husumet, sebepsiz zenginleşme davası yönünden pasif husumet ehliyetinin bulunmadığı kanaatine varılmıştır. Belirtilen bu nedenlerle davacı olan 3. kişinin takip alacaklısına karşı, takip borçlusuna ait borcun ödenmesinden dolayı istirdat davası açamayacağı kanaatine varılmakla davanın husumet nedeniyle reddine" karar verildiği görülmüştür.
 
@@ -100,6 +108,8 @@ Dava; bonoya bağlı ödemenin istirdat veya sebepsiz zenginleşme hükümlerine
 
 ## İstanbul BAM 45. HD 2024/45 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989177000)
+
 A.Ş.'nin sebepsiz zenginleşmesinin mümkün olmadığı, somut olayda sebepsiz zenginleşenin iyiniyetli olduğunun kabulü halinde 10.567,50 TL bakımından dava tarihinden, 3.165,00 TL bakımından ise ıslah dilekçesi tarihinden itibaren faiz işleyeceği; buna karşılık, sebepsiz zenginleşenin kötüniyetli olduğunun kabulü halinde ise faizin, 10.567,50-TL bakımından ödemenin yapıldığı 21/11/2016 tarihinde, 3.165-TL bakımından ise 02/01/2017 tarihinde işlemeye başlayacağı kanaati bildirilmiştir.İİK'nın 72.maddesinde, borçlu tarafından açılan menfi tespit ve istirdat davalarına ilişkin hükümler düzenlenmiş olmakla birlikte, takip dosyasında borçlu olmamasına rağmen haciz baskısı altında borcu ödeyen 3. şahısların durumu açıkça düzenlenmemiştir. 6098 sayılı TBK'nın 77/1.maddesinde "Haklı bir sebep olmaksızın, bir başkasının malvarlığından veya emeğinden zenginleşen, bu zenginleşmeyi geri vermekle yükümlüdür." hükmü yer almaktadır. Somut olayda takip dosyasında borcu ödeyen takip borçlusu değil işyerinde haciz tatbik edilen davacı firmadır.
 Bu durumda davacı 3. şahsın yaptığı ödeme ile takip borçlusu borcundan kurtulmuş aynı şekilde takip alacaklısı ise alacağını borçlu olmayan 3.kişiden tahsil ederek sebepsiz zenginleşmiştir. Davacı tarafın dava dilekçesinde, borçlu şirket ile herhangi bir bağı olmamasına rağmen haciz baskısı altında takip borcuna istinaden ödeme yapmış olması sebebiyle söz konusu bedelin tahsili istemi sebepsiz zenginleşme iddiasına dayanmaktadır. Nitekim emsal nitelikte olan Yargıtay Hukuk Genel Kurulu'nun 10/02/2022 tarihli 2022/3-80 E.
 
@@ -115,15 +125,21 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı ... A.Ş. veki
 
 ## İstanbul BAM 37. HD 2023/3418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981084200)
+
 K A R A R Dava, istirdat istemine ilişkindir. Asliye Hukuk Mahkemesince, "...sözleşmede bulunan ve inkar edilen imzanın davacıya ait olması durumunda tacirler arası akdi ilişki nedeniyle görev Ticaret Mahkemesi'ne ait olacaktır. İmzanın davacıya ait olmaması durumunda da tacirler arası haksız fiil (veya sebepsiz zenginleşme) söz konusu olacak ve az yukarıda değinilen nedenlerden ötürü görev noktasında değişiklik yaşanmayacaktır ..." gerekçesiyle görevsizlik kararı verilmiştir. Ticaret Mahkemesi ise, "...Eldeki davanın mutlak ticari davalardan olmadığı, nispi ticari dava olarak değerlendirilebilmesi için davacının da tacir olmasının gerektiği, dosyada bu yönde bir delil bulunmadığı gibi davacının tacir olmadığı gerekçesiyle Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2017/8 Esas sayılı dosyasından görevsizlik kararı verilerek dosyanın Bakırköy 4. Asliye Hukuk Mahkemesi'ne gönderildiği, asliye hukuk mahkemesi tarafından esasa dair verilen 2019/53 Esas- 2021/294 Karar sayılı kararın İstanbul BAM 3. Hukuk dairesi'nin 2022/54-1923 E.K.
 Sayılı kararı ile esastan incelendiği, böylece davaya bakma görevinin Asliye Hukuk Mahkemesi'ne ait olduğu..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Davacı tarafından aynı hukuki sebebe dayalı olarak davalı kuruma karşı açılan bir başka dava dosyası olan Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2017/8 Esas sayılı dosyasında davacının faaliyetinin daha çok bedeni çalışmalara dayandığı, esnaf sayılması gerektiği, öngörülen ölçekte bilançosunun da bulunmadığı kabul edilerek verilen görevsizlik kararı üzerine davaya bakan asliye hukuk mahkeme kararına ilişkin istinaf incelemesi yapan istinaf dairesince(İstanbul BAM 3.
 Hukuk dairesi'nin 2022/54-1923 E.K.) görev yönünden bir eksiklik görülmediği, bu kararın davacının tacir olmadığına ilişkin güçlü delil teşkil ettiği. bunun aksinin kabulünü gerektirir nitelikte dosya kapsamında herhangi bir bilgi ve belge bulunmadığı, davacının tüketici konumunda olmaması nedeniyle tüketici mahkemesinin de görevinin söz konusu olmadığı, taraflar arasında akdedilmiş bir sözleşme de bulunmadığı iddia edildiğine göre, haksız surette davacıdan tahsil edildiği iddia edilen paranın istirdatına ilişkin işbu davaya bakmak görevi HKM 2. maddesi uyarınca asliye hukuk mahkemesine ait bulunmaktadır.
 
 ## İstanbul BAM 3. HD 2023/2820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945402400)
+
 İİK’nın 72. maddesinde ifadesini bulan istirdat davası olarak nitelendirilmesi ,diğer ödemelerin ise sebepsiz zenginleşmeye dayalı olduğunun kabulü gerekmektedir.dolayısı ile hak düşürücü sürenin buna göre değerlendirilmesi gerekecektir. Mahkemece de ; davacının icra dosyasına yatırmış olduğu 4.657,13 TL bedelin, istirdat davasına konu edilebileceği, söz konusu davanın da niteliği gereği bir yıllık süre içerisinde açılması gerektiği, süresinden sonra talep edildiği için hak düşürücü süresi sebebiyle, toplam bedelden düşülmesi gerektiği bu bedelin düşümünden sonra kalan 31.431,21 TL miktar olduğuna ilişkin tesbiti isabetli görülmüştür.Dosyadaki bilgi ve belgelere göre ;davalı şirket elemanlarınca 08.03.2018 tarihinden itibaren davacı hakkında ,kesik elektriği açıp kullandığı gerekçesiyle çeşitli tarihlerde tutanaklar tutulduğu,bir kısmında elektriğin kesildiğinin yazılı olmadığı görülmektedir.Sebepsiz zenginleşmeye konu miktarlar yönünden;
 
 ## İstanbul BAM 16. HD 2023/2000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977197800)
 
 MAHKEME KARARI: İstanbul 9. Asliye Ticaret Mahkemesi'nin 20/06/2023 tarihli 2023/259E. - 2023/510 K. sayılı kararıyla; "... toplanan tüm deliller birlikte değerlendirildiğinde; davacının, davalıya 16/01/2018 tarihinde ödediği bedeli, ödediği tarihten itibaren bir senelik hak düşürücü süre içerisinde en geç 16/01/2019 tarihinde talep etmesi gerektiği, ancak davacının, istirdat davasını hak düşürücü süreden sonra, 07/04/2023 tarihinde açtığı,istirdat davasının koşullarının oluştuğu durumlarda davanın sebepsiz zenginleşme davası olarak nitelendirilemeyeceği, (İstanbul BAM 44.HD 13/04/2023 T.,2023/163 E.-2023/360 K.), davacının istirdat davası açma imkanı varken 1 yıllık hak düşürücü süre içerisinde istirdat davası açmadığı" gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -132,6 +148,8 @@ MAHKEME KARARI: İstanbul 9. Asliye Ticaret Mahkemesi'nin 20/06/2023 tarihli 202
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955522800)
 
 Dava, haciz baskısı ve tehdidi altında borçlu olunmadığı halde ödendiği iddiası ile ödenen bedelin istirdadı talebine ilişkindir.
 
@@ -147,12 +165,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun U
 
 ## İstanbul BAM 44. HD 2023/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975289400)
+
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davanın konusu İstanbul ... İcra Müdürlüğünün ... E. sayılı dosyasında, alacaklının ... Ltd, Borçlunun ... Ltd olduğu, davacı 3. Kişi tarafından haciz ve muhafaza tehdidi altında ödendiği ileri sürülen, 18.063,54 TL'nin ödeme tarihi 05.01.2021 tarihinden itibaren işleyecek avans faizi ile birlikte istirdatına karar verilmesi talebinden ibarettir. Davacı tarafından icra dosyasına yatırılan para asıl borçlunun borcundan kurtulması amacı ile kendiliğinden değil haciz tehdidinden korunmak amacı ile yatırıldığından ve yatırılan para davalı alacaklının mal varlığına dahil olduğundan muhatap davalı alacaklıdır. Davanın konusu İİK'nun 72.maddesine dayalı olarak açılmış istirdat davası niteliğinde olmayıp, üçüncü şahıs tarafından, davalı alacaklının sebepsiz zenginleşme iddiasına dayalı olarak açılan istirdat davası olduğundan 2 yıllık süreye tabi olması nedeni ile, mahkemece davanın İİK 72.
 Madde de öngörülen 1 yıllık hak düşürücü süre içinde açılmadığı gerekçesi ile davanın reddine karar verilmesi hukuken yerinde değildir. (Bkz. Yargıtay Hukuk Genel Kurulu'nun 10/02/2022 tarihli 2022/3-80 Esas-2022/107 Karar sayılı kararı) Tüm bu nedenlerle davacı vekilinin istinaf başvurusunun 6100 sayılı HMK 353/1-a-4-6 maddesi gereğince kabulü ile mahkeme kararının kaldırılmasına, dosyanın esastan incelenmek üzere ait olduğu mahkemeye iadesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 5. Asliye Ticaret Mahkemesi'nin 06/12/2022 tarih, 2022/548 E. 2022/865 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-4-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/1226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954573500)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın KISMEN KABULÜ İLE 20/02/2015 tanzim tarihli 30/04/2015 vadeli 26.000,00-TL bedelli senet yönünden davacının davalı ... Taş.
 
@@ -166,6 +188,8 @@ Ayrıca menfi tespit ve istirdat talebi yukarıda değinildiği üzere kambiyo h
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... Taş. Tur. San. Ve Ticaret Ltd. Şti vekilinin istinaf isteminin KISMEN KABULÜ ile, 2-İstanbul 3. Asliye Ticaret Mahkemesinin 07/10/2019 tarih, 2015/429 E. 2019/856 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2023/1044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916253700)
 
 MAHKEME KARARI; İstanbul 6. Asliye Ticaret Mahkemesi'nin 14/02/2023 tarihli 2021/371 Esas-2023/107 Karar sayılı kararıyla; "21/06/2021 vadeli 200.000,00-TL bedelli ve 21/05/2021 vadeli 856.000,00-TL bedelli bonolar ile aynı tarihli protokollerin, dava dışı ... aleyhine davalı alacaklı tarafından İstanbul ... İcra müdürlüğünün ... E sayılı dosyası İstanbul ... İcra Müdürlüğünün ... E sayılı dosyası ve İstanbul ... İcra Müdürlüğünün ... E sayılı dosyası ile başlatılan takipler nedeniyle düzenlendikleri , İstanbul ... İcra müdürlüğünün ... E sayılı dosyası üzerinden davacılara ait işyerine hacze gelindiği için haciz baskısı ve tehdidi altında protokol ve bonoların düzenlenmesi ile imzalandıkları bu nedenle bu bono ve protokollerden ötürü davacıya borçlu olunmadığı yönünde açılan davada menfi tespit ve istirdat talep edilmiş ise de ; davanın niteliğine göre;
 3.kişi tarafından, yani davacılar tarafından icra dosyasına yapılan ödemeden dolayı istirdat ve menfi tespit davasının icra takibinin borçlusu tarafından açılması gerektiği, bu tür davada, davacı sıfatının takip borçlusuna ait olduğu, takip konusu borcun 3.kişi tarafından, yani davacılar tarafından ödenmiş olsa bile; davacı sıfatının asıl borçluya ait olduğu, burada borçtan kurtulanın takip borçlusu olup, borcu ödemiş olan 3.kişi, yani davacıların, takip alacaklısına karşı istirdat davası açamayacakları, borcu ödeyen davacı 3.şahısların borçluya karşı genel mahkemede sebepsiz zenginleşme davası veya menfi tespit davası açabilecekleri" gerekçesiyle; Davacının menfi tespit ve istirdat istemi yönünden aktif husumet yokluğu nedeni ile davanın reddine, karar verilmiştir.

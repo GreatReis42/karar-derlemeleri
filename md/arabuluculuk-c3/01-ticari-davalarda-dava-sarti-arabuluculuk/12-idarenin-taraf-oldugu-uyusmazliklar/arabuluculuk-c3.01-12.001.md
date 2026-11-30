@@ -21,15 +21,21 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2026/643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202935700)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin ondördüncü fıkrası uyarınca anlaşmaya varılamaması hâlinde Adalet Bakanlığı bütçesinden karşılanan meblağın haksız çıkan taraftan tahsiline karar verilmesi gerekirken bu hususta bir hüküm kurulmamış olması bozmayı gerektirir.
 
 V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bent uyarınca davalı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının onikinci bendinden sonra gelmek üzere “13-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin ondördüncü fıkrası uyarınca suçüstü ödeneğinden karşılanan 1.320,00 TL'nin kabul-red oranı (%96,98 kabul-red %3,02) dikkate alınarak 1.280,14 TL'sinin davalıdan, 39,86 TL'sinin davacıdan tahsil edilerek (tahsilde tekerrür etmemek kaydıyla) Hazineye gelir kaydına” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek hâlinde ilgiliye iadesine, 02.02.2026 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2025/6986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200916500)
+
 Dava dilekçesindeki talep, 667 sayılı KHK ile kapatılarak tüm mal varlığı Hazine'ye devredilen şirketin sermaye azaltımı işleminin muvazaalı olduğunun tespiti, iptali ve sermaye azaltımına konu meblağın ortaklardan tahsili talebine ilişkin olup, İlk Derece Mahkemesince uyuşmazlığın ticari dava olmasından bahisle, TTK'nın 5/A maddesi uyarınca konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması, dava şartının aranacağı düzenlemesine dayanılarak 6325 sayılı Kanun'un ilgili hükümleri uyarınca verilen sürede dava şartının yerine getirilmediğinin anlaşıldığı gerekçesi ile davanın usulden reddine karar verilmiş ise de, somut olayda davacının alacak talebinin şartlarının oluşup oluşmadığı öncelikle talep gibi sermaye azaltımı işleminin muvazaalı olup olmadığına bağlıdır.
 
 ## Yargıtay 11. HD 2024/8589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109068700)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 14 üncü fıkrası uyarınca anlaşmaya varılamaması hâlinde Adalet Bakanlığı bütçesinden karşılanan meblağın haksız çıkan taraftan tahsiline dair hüküm kurulmamış olması bozmayı gerektirir.
 
@@ -37,11 +43,15 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 11. HD 2024/7748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108555100)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 14 üncü fıkrası uyarınca anlaşmaya varılamaması hâlinde Adalet Bakanlığı bütçesinden karşılanan meblağın haksız çıkan taraftan tahsiline dair hüküm kurulmamış olması bozmayı gerektirir.
 
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bend uyarınca Bölge Adliye Mahkemesi kararının hüküm fıkrasının dördüncü bendinden sonra gelmek üzere "5-6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 14üncü fıkrası uyarınca suçüstü ödeneğinden karşılanan 1.560,00 TL'nin davacıdan tahsil edilerek Hazineye gelir kaydına" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine,…
 
 ## Yargıtay 11. HD 2024/7211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108381700)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 14üncü fıkrası uyarınca anlaşmaya varılamaması hâlinde Adalet Bakanlığı bütçesinden karşılanan meblağın haksız çıkan taraftan tahsiline dair hüküm kurulmamış olması bozmayı gerektirir.
 
@@ -49,11 +59,15 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili
 
 ## Yargıtay 6. HD 2023/2263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919397500)
+
 1.06/12/2018 tarihli ve 7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanununa eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile getirilen “ Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. ....” hükmü uyarınca konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkındaki ticari davalarda dava açmadan önce arabuluculuğa başvurmak özel bir dava şartı haline getirilmiş bulunmaktadır.
 
 3\. Dava Belediye aleyhine açılmış olup, yargılama aşamasında taraf değişikliği talebinin kabulü ile Ordu Su ve Kanalizasyon Genel Müdürlüğü'ne yöneltilmiştir. Mahkemece her ne kadar uyuşmazlığın arabuluculuğa tabi olduğu yönünde karar verilmiş ise de davanın açıldığı tarihte Belediye taraf olup, Belediye tacir de olmadığından dava konusu uyuşmazlık arabuluculuğa tabi değildir. Bu hususta işin esasına girilerek inceleme yapılması gerekirken, hatalı değerlendirme ile yazılı şekilde karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 11. HD 2020/2359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597298500)
 
 TTK 5/A maddesi uyarınca, “Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır”. Keza, 4/1-b maddesi uyarınca bir davanın mutlak ticari dava olabilmesi için söz konusu ihtilafın 6102 sayılı TTK’da düzenlenen bir ihtilaf olması gerekir.
 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname’nin 2/2.maddesinde yer alan “kapatılan diğer kurum ve kuruluşlara ait olan taşınırlar ile her türlü mal varlığı, alacak ve haklar, belge ve evrak Hazineye bedelsiz olarak devredilmiş sayılır” hükmü uyarınca, kapatılan Aziz Eğitim Öğretim Ltd.’nin tüm mal varlığının davacı ...’ye devredildiği, dolayısıyla davacının alacağının bir ortaklık ilişkisinden değil kanundan doğan bir alacak olduğu, kapatılan şirketlerin sadece aktiflerine el konulduğu, dolayısıyla ortada bir devirden veya halefiyetten de söz edilemeyeceği, zira ortada bir şirketin de kalmadığı, dolayısıyla somut davaya, şirket ile ortakları veya yöneticisi arasındaki bir dava nazarıyla bakılamayacağı, davanın temel dayanağının sebepsiz zenginleşme…
@@ -115,6 +129,8 @@ imkansız zararlar doğacağını beyan ederek; İstanbul 19. İcra Müdürlüğ
 
 ## Erzurum BAM 3. HD 2026/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207681600)
+
 Arabulucluk Kanunu'nun 18/A-15.maddesi "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez.
 
 Eldeki davada dava konusu trafik kazası 03.02.2012 tarihinde meydana gelmiştir. Arabuluculuk başvurusu 02.02.... tarihinde yapılmış ve süreç 03.03.... tarihinde sona ermiştir. Dava tarihi ise 14.03....dir. Arabulucluk başvurusu yapıldığında zamanaşımının dolmasına 1 gün kalmış ve arabulucuğun tamamlandığı süreye kadar zamanaşımı durmuştur. Ancak süreç 03.03.... tarihinde sona ermiş ve zamanaşımı süresi kaldığı yerden devam etmiş ve 1 günlük süre de dolduktan sonra dava açılmıştır. Kaldı ki davacı taraf Arabuluculuk yoluna yalnızca davalı sigorta şirketi yönünden başvurduğundan ve 10 yıllık zamanaşımı süresi sona erdikten sonra (ceza zamanaşımı süresi de 8 yıl olduğundan) davalı ...Belediyesi yönünden dava açıldığı anlaşıldığından, davalı ...Belediyesi yönünden maddi ve manevi tazminat davalarının zamanaşımı nedeniyle reddine karar verilmiştir.
@@ -132,6 +148,8 @@ dönüş yapılmadığını, dava şartı olan arabuluculuk görüşmelerinden d
 
 ## İstanbul BAM 12. HD 2024/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034770500)
+
 Davacı anonim şirket ve İTO kayıtlarına göre davalı tacirdir. Saklama sözleşmeleri, 6102 sayılı TTK'nın 4. maddesi kapsamında olup ticari nitelikteki bu sözleşmelerden kaynaklanan uyuşmazlıklar ticari davanın konusunu oluşturur. Bu nedenlerle konusu bir miktar para alacağı olan itirazın iptali istemli işbu ticari dava açısından, 26/06/2019 olan dava tarihi itibariyle arabulucuya başvuru zorunlu bir dava şartıdır.
 7155 sayılı Kanun ile TTK’ya eklenen ve 01/01/2019 tarihinde yürürlüğe giren dava tarihi itibariyle yürürlükte olan 5/A maddesi ile getirilen “Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında (28/3/2023 tarihli ve 7445 sayılı Kanunun 31. maddesiyle “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir) dava açılmadan önce arabulucuya başvurulması dava şartıdır.” hükmü uyarınca, konusu bir miktar paranın ödenmesi olan alacak, tazminat ve itirazın iptali talepleri hakkındaki ticari davalarda dava açmadan önce arabuluculuğa başvuru zorunlu hale getirilmiştir. Arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın ve dosya üzerinden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir.
 (HUAK 18/A/2,c.4 ve HUAK Yönetmeliği 22/3) Burada dava şartı arabuluculuk sürecinin, tamamlanabilen bir dava şartı eksikliği olarak düzenlenmediği görülmektedir.Somut olayda davacı tarafça arabulucuya başvurmadan dava açıldığı ,mahkemece verilen görevsizlik kararı kesinleşmeden arabulucuya başvurulmadığı gözetilmeden esas hakkında karar verilmesi doğru olmadığından; taraf vekillerinin istinaf başvurusunun kabulüne, kararın kaldırılmasına, yapılan hata nedeniyle yeniden yargılama yapılmasına gerek olmadığından yeniden karar verilerek esasa ilişkin istinaf sebepleri incelenmeksizin davanın arabuluculuk dava şartı yokluğundan usulden reddine karar verilmiştir.
@@ -141,6 +159,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusu
 …
 
 ## Ankara BAM 23. HD 2023/1313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931190700)
 
 7155 sayılı Yasanın 20'nci maddesi ile 6102 sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ticari davalarda dava şartı olarak zorunlu arabuluculuğu öngörmüştür.
 

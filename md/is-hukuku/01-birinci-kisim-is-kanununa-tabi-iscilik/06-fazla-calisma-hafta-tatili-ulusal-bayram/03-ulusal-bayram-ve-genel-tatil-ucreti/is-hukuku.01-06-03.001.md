@@ -25,9 +25,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833421400)
+
 Fazla çalışma yaptığını, ulusal bayram ve genel tatil günlerinde çalıştığını iddia eden işçi kural olarak bu iddiasını ispat etmek zorundadır. Fiili bir olgu söz konusu olduğundan kural olarak işçi fazla çalışma yaptığını, ulusal bayram ve genel tatil günlerinde çalıştığını her türlü delille ispat edebilir. Bu konuda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın bu tür belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
 
 ## Yargıtay HGK 2021/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736944300)
 
 Dolayısıyla fazla çalışma yaptığını, hafta tatilleri ile ulusal bayram ve genel tatil günlerinde çalıştığını iddia eden işçi kural olarak, bu iddiasını ispat etmek zorundadır. Fiili bir olgu söz konusu olduğundan kural olarak işçi, fazla çalışma yaptığını, hafta tatillerinde, ulusal bayram ve genel tatil günlerinde çalıştığını her türlü delille ispat edebilir. Bu konuda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın bu tür belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
 

@@ -48,6 +48,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Adana BAM 9. HD 2026/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209078400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı ... Tarım Ürünleri Sanayi ve Ticaret Ltd. Şti. arasında Genel Kredi Sözleşmesi akdedildiğini, ..., ...'in kefil olarak bulunduklarını, akdedilen sözleşmelere istinaden davalı ...
 
 …

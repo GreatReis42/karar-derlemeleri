@@ -46,6 +46,8 @@ Direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı
 
 ## Yargıtay HGK 2025/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178783300)
+
 İİK'nın 111/a maddesi ise "Borçlu, kıymet takdirinin tebliğinden itibaren yedi gün içinde haczedilen malının rızaen satışı için kendisine yetki verilmesini talep edebilir. Kıymet takdiri yapılmadığı durumlarda borçlu da kıymet takdiri yapılmasını isteyebilir. İcra müdürü, kıymet takdirinin kesinleşmesinden sonra cebrî satış işlemlerini durdurarak borçluya on beş günlük süre verir. Borçluya verilen sürenin başlangıcından üçüncü fıkra uyarınca verilen icra mahkemesinin kararına kadar geçen sürede alacaklı bakımından satış isteme süresi işlemez.
 
 …
@@ -53,6 +55,8 @@ Direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı
 Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2024/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055567200)
 
 2\. 2004 sayılı Kanun'un 128 inci maddesinin ikinci fıkrası uyarınca kıymet takdirine ilişkin rapor borçluya, haciz koydurmuş alacaklılara ve diğer ipotekli alacaklılara tebligatın yapıldığı icra dosyasındaki, ayrıca bildirilmiş bulunması hâli müstesna olmak üzere tapudaki mevcut adresleri esas alınmak suretiyle tebliğ edilir. 2004 sayılı Kanun'un 128/a maddesi uyarınca kıymet takdirinin tebliğ edildiği ilgililer, tebliğden itibaren yedi gün içinde müdürlükçe yaptırılan değer tespitinin yerinde olmadığı, malın belirlenen değerinin gerçek kıymetini yansıtmadığı iddiasıyla raporu düzenleten icra dairesinin bulunduğu yerdeki icra mahkemesinde şikâyette bulunabilirler.
 
@@ -63,6 +67,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 İhale alıcısı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 2004 sayılı Kanun'un 5311 sayılı Kanun ile değişik 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862293800)
 
 İcra ve İflas Kanunu’nun 128/a maddesinde düzenlenmiş olan kıymet takdirine itiraz, icra müdürlüğünce satışa konu malın bilirkişi marifetiyle yaptırılan değer tespitinin yerinde olmadığına yönelik bir şikâyettir. Kıymet takdirinin tebliğ edildiği ilgililer, raporun tebliğinden itibaren yedi gün içinde müdürlükçe yaptırılan değer tespitinin yerinde olmadığı, malın belirlenen değerinin gerçek kıymetini yansıtmadığı iddiasıyla raporu düzenleten icra dairesinin bulunduğu yerdeki icra mahkemesinde şikâyette bulunabilirler. Bu durumda icra mahkemesince yapılacak iş; icra müdürü tarafından belirlenen değerin malın gerçek değerini yansıtıp yansıtmadığı, bir başka ifadeyle memur işleminin doğru olup olmadığını denetlemektir. Dolayısıyla mahkeme, oluşturduğu bilirkişi kurulu ile icra müdürünün kıymet takdiri yaptırdığı tarih itibariyle taşınmazın değerini belirleyerek memur işlemini denetler. Bu nedenle mahkemece görevlendirilen bilirkişi tarafından düzenlenen raporda değerlemenin yapıldığı tarih açıkça belirtilmediği sürece, kıymet takdirine ilişkin şikâyette keşif tarihinin İİK’nın 128/a maddesinin 2. fıkrasında düzenlenen iki yıllık sürenin başlangıç tarihi olarak kabulü mümkün değildir.
 Bu hususlar Hukuk Genel Kurulunun 16.06.2020 tarihli ve 2017/12-742 E., 2020/406 K. ile 16.02.2021 tarihli ve 2017/12-2258 E., 2021/94 K. sayılı kararında da vurgulanmıştır.
@@ -75,9 +81,13 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2022/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770036300)
+
 İcra ve İflas Kanunu’nun (İİK) 128. maddesinin 2. fıkrası uyarınca kıymet takdirine ilişkin rapor borçluya, haciz koydurmuş alacaklılara ve diğer ipotekli alacaklılara tebligatın yapıldığı icra dosyasındaki, ayrıca bildirilmiş bulunması hâli müstesna olmak üzere, tapudaki mevcut adresleri esas alınmak sureti ile tebliğ edilir. İcra dairesince yapılan kıymet takdiri; kendilerine kıymet takdir raporu tebliğ edilen ilgililer tarafından itiraz edilmemesi veya yedi gün içinde icra mahkemesine başvurarak kıymet takdirine itiraz etmeleri üzerine mahkemece verilecek karar ile kesinleşir.
 
 ## Yargıtay HGK 2021/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730031900)
 
 Genel olarak icra takibi beş aşamadan oluşur. Bu aşamalar takip talebi, ödeme (icra) emri, haciz, satış ve paraların paylaştırılmasıdır. Mahkemenin de kabulünde olduğu üzere kıymet takdirinin konusu haczedilen mallardır. Haczedilmezlik şikâyetinin süresinin, haczin tebliği ile başlayacağına ilişkin İİK’da özel bir hüküm bulunmadığından meskeniyet şikâyeti İİK’nın 16. maddesinin 1. fıkrasına göre öğrenme tarihinden itibaren yedi gün içinde yapılmalıdır. Haciz safhasından sonra taşınmazın tapuda kayıtlı ada ve parsel bilgilerini içeren kıymet takdirine ilişkin raporun İİK’nın 128. maddesine göre borçluya tebliği ile borçlunun taşınmaz haczini de öğrendiğinin kabulü gerekir.
 
@@ -86,6 +96,8 @@ Genel olarak icra takibi beş aşamadan oluşur. Bu aşamalar takip talebi, öde
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660674100)
 
 Diğer taraftan şikâyet, icra takibinin taraflarına veya hukuki yararı bulunan diğer kişilere tanınmış ve bu yolla icra ve iflas dairelerinin (veya diğer icra organlarının) kanuna veya olaya uygun olmayan işlemlerinin iptalini veya düzeltilmesini ya da yapmadıkları veya geciktirdikleri işlemlerin yapılmasını sağlayan hukuki bir çaredir (Pekcanıtez, H./ Atalay, O./ Özkan, M.S./Özekes, M.:İcra ve İflas Hukuku, 11. Bası, Ankara 2013, s. 125 vd.). Şikâyet konusunu idari işlemler oluşturduğundan, şikâyet medeni usul hukuku anlamında bir dava değildir. Şikâyette kişiler arasında uyuşmazlık yoktur. Şikâyet ile icra ve iflas memurlarının işlemlerinin kanuna veya olaya aykırılığı ileri sürülür. Şikâyetin kabulü hâlinde İİK’nın 17. maddesi uyarınca icra mahkemesi, icra müdürünün yerine geçerek müdürün yapması gereken işlemi kendisi tesis edemez. Bir başka ifadeyle, icra mahkemesi icra müdürünün vermediği kararı kendisi onun yerine veremez.
 
@@ -98,6 +110,8 @@ Bu bağlamda kıymet takdirine itirazda, icra dairesi tarafından belirlenen de�
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2020/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638238700)
 
 Davalı vekili cevap dilekçesinde; davanın açılmasında hukuki yarar olmadığını, ihalenin herkese açık yapıldığını ve taşınmazın değerinin yükseldiğini (muhammen bedelin üzerinde satıldığını), diğer iddialarının da yerinde olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -114,7 +128,9 @@ Bu tespitten sonra uyuşmazlığın çözümü bakımından irdelenmesi gereken 
 
 ## Yargıtay HGK 2019/946 K.
 
-Yerel Mahkemece; satış ilanının borçluya 17.06.2014 tarihinde "...eşi Ali Aytüre imzasına..." meşruhatı ile tebliğ edildiği, borçlu dışındaki ilgililere ilişkin tebligatların borçlu tarafından ihalenin feshi nedeni olarak ileri sürülemeyeceği, şikâyet dilekçesinde yer alan diğer hususların satış ilanının tebliğinden itibaren (7) günlük yasal şikâyet süresi içerisinde icra mahkemesinde ileri sürülmediğinden fesih sebebi olarak dinlenemeyeceği, ihalenin feshini gerektirir usul ve yasaya aykırı bir durum bulunmadığı gerekçesiyle ihalenin feshi talebinin reddine, esasa girilmediğinden borçlu aleyhine ceza (para cezası) takdirine yer olmadığına karar verilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554340700)
+
+Yerel Mahkemece; satış ilanının borçluya 17.06.2014 tarihinde "...eşi ... imzasına..." meşruhatı ile tebliğ edildiği, borçlu dışındaki ilgililere ilişkin tebligatların borçlu tarafından ihalenin feshi nedeni olarak ileri sürülemeyeceği, şikâyet dilekçesinde yer alan diğer hususların satış ilanının tebliğinden itibaren (7) günlük yasal şikâyet süresi içerisinde icra mahkemesinde ileri sürülmediğinden fesih sebebi olarak dinlenemeyeceği, ihalenin feshini gerektirir usul ve yasaya aykırı bir durum bulunmadığı gerekçesiyle ihalenin feshi talebinin reddine, esasa girilmediğinden borçlu aleyhine ceza (para cezası) takdirine yer olmadığına karar verilmiştir.
 
 …
 
@@ -126,6 +142,8 @@ Bir alacağın tahsili ya da ilam gereğinin yerine getirilmesi 2004 sayılı İ
 
 ## Yargıtay HGK 2019/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520432200)
+
 Somut olay irdelendiğinde; alacaklı ... tarafından borçlu ... aleyhinde İstanbul 1. İcra Dairesinin 2007/110 Esas sayılı dosyasında 12.01.2007 tarihinde kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde Av. ..., 20.01.2010 tarihinde borçlu ... vekili olarak vekâletname sunmuş, icra takibinin kesinleşmesi üzerine haciz konulan tapuda İstanbul ili, Ümraniye ilçesi, Namıkkemal Mahallesi 528 ada 8 parselde kayıtlı 1 nolu bağımsız bölüme 50.000,00TL kıymet takdir edildiği 19.03.2012 tarihli kıymet takdir raporunun borçlu vekili Av. ...'a 07.10.2012 tarihinde ve 04.10.2012 tarihinde tebliğ edildiği, kıymet takdir raporuna itiraz edilmediği, alacaklı tarafından satışının talep edilmesi üzerine, İİK'nın 360. maddesi gereğince istinabe olunan İstanbul Anadolu 19. İcra Dairesinin 2012/622 talimat sayılı dosyasına yazılan talimat uyarınca icra müdürlüğü tarafından 23.12.2013 tarihinde satış kararı alındığı, İİK'nın 126. maddesine göre hazırlanan satış ilanı borçlu ... vekili olarak Av. ...'a 30.12.2013 tarihinde tebliğ edildiği, 50.000,00TL muhammen bedelli taşınmaz 13.03.2014 tarihli 2. arttırmada alıcı ...'a ihale edildiği görülmektedir. Diğer taraftan Av. ... İstanbul 2.
 İcra Dairesinin 2011/978 Esas sayılı dosyasında avukatlık ücret sözleşmesi gereği vekâlet ücreti alacağına dayalı olarak 18.01.2011 tarihinde ... aleyhine başlattığı genel haciz yoluyla ilamsız takipte borçluya ödeme emri tebliğ edilerek takibin itirazsız kesinleşmesi üzerine, alacaklının talebiyle ihale konusu taşınmazın tapu kaydına 25.05.2011 tarihinde haciz konulduğu, sonra alacaklı...'ın satış talebinin icra dairesince şartlar oluşmadığı için reddildiği, İstanbul 1. İcra Dairesinin 2007/110 E. sayılı dosyasına verilen İİK'nın 100. maddesine yarar bilgilerde haczin devam ettiğinin bildirildiği, şikâyete konu ihalenin yapıldığı talimat icra dosyasından...'a haciz alacaklısı sıfatı ile satış ilanının tebliğ edildiği anlaşılmaktadır.
 
@@ -135,6 +153,8 @@ Yerel mahkemenin, borçlunun vekilini azletme imkanı mevcutken, bu haktan yarar
 
 ## Yargıtay HGK 2018/1100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415282800)
+
 Alacaklı tarafından süresi içinde satış istenip, satış giderinin yatırılmasından sonra satış talebinin icra müdürü tarafından özellikle kıymet takdiri işleminin kesinleşmemesi nedeniyle reddolunması hâlinde yeniden satış istenmesine gerek olmadan haczin ve satış talebinin ayakta olduğu kabul edilmelidir. Zira İİK'nın 106’ıncı maddesinde satışın istenmesinden söz edildiği, bu talebin icra müdürlüğü tarafından reddedilmesi durumunda, talebin geçerliliğini kaybedeceğine dair hiçbir yasal düzenleme bulunmamaktadır.
 
 …
@@ -142,6 +162,8 @@ Alacaklı tarafından süresi içinde satış istenip, satış giderinin yatır�
 SONUÇ: Şikâyet eden (borçlu) vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle ONANMASINA …
 
 ## Yargıtay HGK 2018/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403932900)
 
 Yerel Mahkemece ispat yükünün şikâyetçi üzerinde bulunduğu, satış ilanının şikâyetçi-borçlunun MERNİS adresine 13.11.2011 günü tebliğ edildiği, borçlunun vekiline de tebligat yapıldığı, yasal bir yıllık süreden sonra 23.05.2012 günü yapılan şikâyetin süreden reddine karar verilmiştir.
 
@@ -151,8 +173,8 @@ K’nın 10'uncu maddesinin de bu şekilde anlamaya imkân vermediğini; direnme
 
 İcra Dairesi tarafından çıkartılan ve Teb K. m.21/2'ye göre tebliğ edilmesi şerhi ile gönderilen tebligata ait mazbata incelendiğinde tebligat memurunun hiçbir araştırma yapmaksızın, daha öncesinden hazırlanmış kaşeyi basmak suretiyle hatta basılı kaşe metninde yer alan ayrılmış/tanınmıyor seçeneklerinden bir tanesinin üzerini çizme gereği de duymadan tebligatı muhtara teslim ettiğini, şikâyet olunanlar vekillerinin dava konusu ihale ile ilgili olmayan, bu ihalenin yapılmasından yaklaşık 4 ay sonra (21.03.2012 tarihinde) müvekkiline bizzat tebliğ edilen başka bir taşınmaza ilişkin ihale ilanının müvekkil tarafından tebliğ alınması ile şikâyet süresinin başlayacağı yönündeki iddialarının da hukuka uygun olmadığını, bahsi geçen tebligatın müvekkilinin sahibi olduğu başka bir taşınmazın satışına ilişkin ilanı ihtiva ettiğini ve müvekkilinin bu tebligatı almakla tebligatı çıkaran talimat dosyasında ve hatta esas dosyasında yapılmış tüm işlemlere muttali olmuş sayılamayacağını; taşınmaz satış ilanının aynı icra dosyasının müşterek borçlusu durumunda olan kişilere tebliğ edilmemiş olmasının da ihalenin feshi nedeni olduğunu fakat müvekkili dışında icra takibinde 5 borçlu daha bulunmasına
 rağmen yerel mahkemenin bu hususta bir değerlendirme yapmadığını; ihale bedeli satış ve paylaştırma masraflarını karşılamadığını, şikâyet olunan vekillerinin satış ve paylaştırma masraflarının davalı ... tarafından karşılandığı ve alacaklının bu masrafları talep etme hakkından vazgeçtiği, ihale alıcısının üçüncü kişi olması nedeniyle borçlu ile alacaklı arasındaki ilişkilere vakıf olmasının beklenemeyeceği gerekçeleri ile ihale bedelinin, satış masraflarını karşılamamasının ihalenin feshi nedeni olamayacağını ifade ettiklerini ancak alacaklı görünen ...'in müvekkilinden hiçbir alacağı bulunmadığını ve olmayan bir alacaktan feragat ederek, usulsüz olan ihaleye geçerlilik kazandırmasının mümkün olmadığını, adı geçen aleyhine açtıkları Mirasın Hükmen Reddi davasında, müvekkiline intikal etmiş bir mal varlığı değeri tespit edilemediğini, kıymet takdiri raporunun borçluya tebliğ edilmemiş olması ve rapora itiraz tanınmamış olmasının da ihalenin feshi nedeni sayıldığını fakat ihale konusu taşınmaza ait kıymet takdir raporunun da müvekkiline tebliğ edilmediğini; bu raporda belirtildiği gibi ihale konusu taşınmazın güncel kıymetinin 250.000,00 TL civarında olduğunu, buna rağmen taşınmaz
-ilanının ulusal yayın yapan bir gazete yerine yalnızca Keşan ilçesinde yayın yapmakta olan Medya Keşan Gazetesinde yayınlanmış olmasının da talebi ve talibi azalttığını, müvekkili ...’un, huzurda incelemeye konu icra dosyasının dayanağı olan 80.000 EURO bedelli senedin, kocası Recep UZUN tarafından senet lehtarı görünen Mehmet Hilmi ÖRS’e kendisini öldürmesi amacıyla verildiğini iddia ettiğini ve adı geçenin suikast nedeniyle yapılan yargılama sırasında 1 yıl süresince tutuklu yargılandığını, müvekkilinin takibe konu 80.000 EURO bedelli senedin keşidecisi-borçlusu olmadığını, bahsi geçen senedin müvekkilini öldürmek isteyen kocası Recep UZUN tarafından düzenlendiğini ve bu şahsın da 2008 yılında geçirmiş olduğu trafik kazası neticesinde hayatını kaybetmesi üzerine müvekkilinin mirasçı sıfatıyla icra takibine borçlu olarak eklendiğini; dayanak İcra takibine konu senedin suç mahsulü olması, senedin keşide tarihinde (müvekkiline yapılan suikast ile bağlantısının kesilmesi amacıyla) tahrifat yapılmış olması nedeniyle yaptıkları şikâyet neticesinde Keşan Cumhuriyet Savcılığı tarafından lehtar Hilmi ÖRS ve ciranta ... hakkında açılan soruşturmanın devam ettiğini; müvekkilinin bu haksız
-icra takibi nedeniyle maddi anlamda zor günler geçirdiğini, sahibi olduğu 2 adet taşınmazın gerçekte var olmayan alacaklar nedeniyle icraen satıldığını, bir yandan bakım ihtiyacı bir yandan da düşmanlarından (kocasından, kocasının ailesinden) saklanmak durumunda kalan müvekkilinin bu dönemde (2009 ila 2012 yılları arasında) 4 kez adres değiştirmek zorunda kaldığını ve bu adres değişikliklerini de Nüfus Müdürlüklerine bildirdiğini belirterek temyiz etmektedir.
+ilanının ulusal yayın yapan bir gazete yerine yalnızca Keşan ilçesinde yayın yapmakta olan Medya Keşan Gazetesinde yayınlanmış olmasının da talebi ve talibi azalttığını, müvekkili ...’un, huzurda incelemeye konu icra dosyasının dayanağı olan 80.000 EURO bedelli senedin, kocası ... tarafından senet lehtarı görünen ...’e kendisini öldürmesi amacıyla verildiğini iddia ettiğini ve adı geçenin suikast nedeniyle yapılan yargılama sırasında 1 yıl süresince tutuklu yargılandığını, müvekkilinin takibe konu 80.000 EURO bedelli senedin keşidecisi-borçlusu olmadığını, bahsi geçen senedin müvekkilini öldürmek isteyen kocası ... tarafından düzenlendiğini ve bu şahsın da 2008 yılında geçirmiş olduğu trafik kazası neticesinde hayatını kaybetmesi üzerine müvekkilinin mirasçı sıfatıyla icra takibine borçlu olarak eklendiğini; dayanak İcra takibine konu senedin suç mahsulü olması, senedin keşide tarihinde (müvekkiline yapılan suikast ile bağlantısının kesilmesi amacıyla) tahrifat yapılmış olması nedeniyle yaptıkları şikâyet neticesinde Keşan Cumhuriyet Savcılığı tarafından lehtar ... ve ciranta ... hakkında açılan soruşturmanın devam ettiğini; müvekkilinin bu haksız icra takibi nedeniyle maddi
+anlamda zor günler geçirdiğini, sahibi olduğu 2 adet taşınmazın gerçekte var olmayan alacaklar nedeniyle icraen satıldığını, bir yandan bakım ihtiyacı bir yandan da düşmanlarından (kocasından, kocasının ailesinden) saklanmak durumunda kalan müvekkilinin bu dönemde (2009 ila 2012 yılları arasında) 4 kez adres değiştirmek zorunda kaldığını ve bu adres değişikliklerini de Nüfus Müdürlüklerine bildirdiğini belirterek temyiz etmektedir.
 
 …
 
@@ -161,6 +183,8 @@ S O N U Ç: Yukarıda açıklanan nedenle şikâyetçi-borçlu ... vekilinin tem
 …
 
 ## Yargıtay HGK 2015/892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112600100)
 
 (...İİK.nun 82/12. maddesi gereğince haczedilmezlik şikayeti, aynı kanunun 16/1. maddesine göre 7 günlük süreye tabidir. Şikâyet süresi haczin öğrenildiği tarihten itibaren başlar.
 
@@ -173,6 +197,8 @@ O halde borçlu tarafından öğrenme tarihine göre 7 günlük yasal süre içi
 S O N U Ç: Alacaklı vekilinin temyiz itirazlarının kabulü ile, bozma ilamı metninden “İİK.nun 103. maddesi uyarınca bu haciz borçluya 26.09.2008 tarihinde tebliğ edilmiş” ibaresi çıkarılarak direnme kararının yukarıda gösterilen değişik nedenlerden dolayı 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16124600)
 
 Dava, ödeme emri ve kıymet takdir rapor tebligatlarının usulsüz olduğu ve meskeniyet iddiasına dayalı şikayet ve faize itiraza ilişkindir.
 

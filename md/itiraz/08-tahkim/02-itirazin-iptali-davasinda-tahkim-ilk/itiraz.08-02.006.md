@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199331600)
+
 Davacı vekili, dava dilekçesinde özetle; taraflar arasında düzenlenen konsinye satım sözleşmesi ile ticari ilişki kurulduğunu, davalının bu sözleşme kapsamında müvekkiline ait konsiye malların satışını gerçekleştirmesine rağmen fatura düzenlemediğini, satışlardan müvekkilini haberdar etmediğini, istenmesine rağmen davalının bilgi de vermediğini, sözleşmede fiyat farkı faturası, ciro pirimi ve destek faturası kesilmesine ilişkin hükümler bulunduğunu, müvekkiline ait malların satılmasına rağmen bu durumun bildirilmediğini, buna rağmen müvekkiline vade farkı ve ciro primi faturası tebliğ edildiğini, davalının cari hesap bakiyesini ödememesi üzerine 196.432,53 TL alacağın tahsili için icra takibi yapıldığını, icra takibinden sonra tarafların 206.599,12 TL fiyat farkı faturası düzenlemesine rağmen müvekkilinin konsinye ürünlerinin satıldığına ilişkin bilgi verilmediğini, bu nedenle davalı tarafından düzenlenen faturanın kabul edilmediğini, takip tarihinden sonra alacak tutarlarının arttığını ileri sürerek, Bakırköy 10.İcra Müdürlüğünün ...
 
 …
@@ -43,6 +45,8 @@ HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kara
 
 ## İstanbul BAM 45. HD 2026/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197495000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "Davacı vekili tarafından icra takibine dayanak belge olarak sunulan tüketici hakem heyeti kararının İİK'nın 177 nci maddesinin birinci fıkrasının 4 ncü bendinde belirtilen ilamlardan olmadığı anlaşıldığından davanın dayanak belgeye ilişkin özel dava şartı noksanlığı nedeniyle İİK'nın 177/4 ncü maddesi yollamasıyla HMK'nın 114/2 ve 115/2.maddeleri uyarınca usulden reddine" karar verilmiştir.
 
 …
@@ -61,6 +65,8 @@ kabulü ile davanın usulden reddine karar verilmesi gerekirken, yazılı şekil
 Davacı ile müdahale talep edenler vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
 
 Davalı ... gemisi donatanı taşıyan ...Ltd. savunmasında özetle; yük hasarının yerinde tespit edilmemiş olduğunu, yapılan incelemenin de davalı taraflara bildirim yapılmadan tek taraflı olarak yapıldığını, gemi kaptanına veya davalılara hasara ilişkin hiçbir hasar ihbarı yapılmadığını, yüke ilişkin hasar tespitinin, yükün kara yolu taşıması sonunda alıcısının tesislerinde yapıldığını ve tutanak altına alındığını, tutanakların gönderen ile alıcı arasındaki mahsuptaşma evrakları olduğunu, davacı tarafından tek taraflı olarak sunulan hasar tespit tutanaklarının kanıt sayılamayacağını, gemide oluşmuş hasarların tespitinin, gemi ve yük tarafının birlikte yapacakları bir ekspertiz ile tespit edileceğini ve ortak rapor ile tespit edilmiş hasarların kanıt teşkil edebileceğini, gönderilenin yüklerde hasar bulunduğunu taşıyana veya boşaltma limanındaki temsilcisine yazılı olarak ve yüklerin teslim edildiği zamanda ihbar etmediklerini, yazılı ihbarın yapılmadığını, yüklerin yüklenmesi, tahliyesi, istifi ve bağlanması-sökülmesi sırasındaki işlemlerden geminin kusurlu olmadığını, sefer sırasında gemi kaptanının herhangi bir operasyonel hatasından söz etmenin, gemi ambarlarının kapalı ve bir
 işleme tabi olmamasından dolayı söz edilemeyeceğini, tahliye limanında ortaya çıktığı belirlenmiş hasarların gemi kaptanının hatalarından dolayı olduğunun davacı tarafından ortaya konulamadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -84,6 +90,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## İstanbul BAM 13. HD 2025/2217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
+
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -100,6 +108,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 13. HD 2025/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186813000)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirketin 27/04/2023 tarihinde Kazakistan merkezli "... ... Service LLC" firması ile forwarding sözleşmesi akdedildiğini, bu sözleşme kapsamında 14.408,20 USD taşıma bedeli karşılığında malların Almanya'dan Kazakistan'ın Uralsk şehrine taşınması hususunda anlaşıldığını, taşınacak ürün kodları ...olduğunu, anlaşmada malların Türkiye'den transit olarak geçeceğini, sözleşme gereğince malların taşınması için davalı ... firması ile 24/11/2022 tarihinde sözleşme akdedildiğini, malların tırlara yüklenerek İstanbul'daki depoya sağlam bir şekilde teslim edildiğini, ...
 
 …
@@ -115,6 +125,8 @@ Mahkemece yapılacak iş, tahkim itirazının tüm davalılar yönünden geçerl
 
 ## İstanbul BAM 14. HD 2025/1915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188102000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava 6098 sayılı TBK'nın 212/2. maddesinde göre ticari satım sözleşmesinde satıcının temerrüdü iddiasına dayalı tazminatın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın İİK 67. Maddesine göre iptali talebidir.Taraflara usulüne uygun davetiyeler tebliğ edilmiş olup, ... sayılı takip dosya UYAP sureti dosyamız içerisine alınmıştır.... sayılı takip dosyası incelendiğinde; davacı tarafından davalı şirketinde içerisinde bulunduğu borçlular aleyhine toplam 4.796.498,27 USD üzerinden takip başlattığı, borçluların itirazı üzerine takibin durdurulduğu anlaşılmıştır.
 
 …
@@ -127,6 +139,8 @@ KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınc
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -136,6 +150,8 @@ Yargıtay Hukuk Genel Kurulunun .... esas .... karar sayılı ilamının TMK 2.m
 Yargıtay Hukuk Genel Kurulu Çerçevesinde Tahkim Şartının Varlığı Halinde Genel İflas Yoluyla Takip Yapılmasının Değerlendirilmesi, Ankara Hacıbayram Üniversitesi Hukuk Fakültesi Dergisi, C.XXVI.Y 2022 Sa. 3)
 
 ## İstanbul BAM 45. HD 2025/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188204000)
 
 Davalı vekili cevap dilekçesi ile; ilgili faturaların düzenlendiği tarihte müvekkili firmaya, davacı tarafından herhangi bir tam tasdik raporu sunulmamakla beraber yükümlülüklerini yerine getirmediğini, işin yapılmaması nedeniyle salt fatura kesilmesinden kaynaklanan bir alacağın varlığından bahsetmek mümkün olmadığını, kaldı ki bu hususlar ve sözleşme içeriği ve uygulaması ile ilgili işlerin yapılıp yapılmadığı verilen hizmet gereğinin yerine getirilip getirilmemesi taraflar arasında yapılan sözleşme tahkim şartı gereği hakem yargılamasında ortaya konularak çözümlenmesi ve karara bağlanılması gerekeceğinden mahkemenizce esasa girilerek alacak iddiasına dair inceleme ve değerlendirme yapılamayacağını belirterek öncelikle tahkim itirazımızın kabulü ile davanın usulden reddine, mahkeme aks kanaatte ise esasa yönelik itirazlarımızın kabulü ile davanın reddine davacı aleyhine alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine, yargılama giderleri ve ücret-i vekaletin karşı yana tahmiline karar verilmesini talep etmiştir.
 
@@ -156,6 +172,8 @@ Somut olayda; uyuşmazlığın, tarafların serbest iradeleri ile tasarrufta bul
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188179400)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında imzalanan sözleşmenin 7.maddesinde taraflar arasındaki ihtilafların tahkim yolu ile çözüleceği hükme bağlandığını, davada taraflar arasındaki uyuşmazlığın işbu sözleşmenin uygulanmasından kaynaklandığı beyan ederek, tahkim itirazlarının kabulünü talep etmiştir.
 

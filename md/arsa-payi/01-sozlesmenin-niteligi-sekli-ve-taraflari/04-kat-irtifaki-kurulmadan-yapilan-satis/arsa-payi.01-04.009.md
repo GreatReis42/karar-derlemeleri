@@ -8,7 +8,7 @@ konu:
   - "IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)"
 bolum: "01-04"
 parca: "9/11"
-sira: "371-386"
+sira: "372-387"
 karar_sayisi: 16
 onceki: "arsa-payi.01-04.008.md"
 sonraki: "arsa-payi.01-04.010.md"
@@ -18,18 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)
 
-> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 9/11 · sıra 371-386. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 15. HD 2012/3892 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765450200)
-
-Yanlar arasındaki sözleşmenin 9. maddesinde yasal işlemlerin yürütülebilmesi için arsa sahipleri tarafından yüklenici kooperatif'e vekaletname verileceği kararlaştırılmış, ferağın hangi tarihte ve aşamada yapılacağına dair bir düzenlemeye ise yer verilmemiştir. Bu durumda davalı arsa sahiplerinin ferağ borcu, tapuda kat irtifakının kurulması ve inşaatın anahtar teslimi tamamlanıp davalı arsa sahiplerine ait bağımsız bölümlerin teslim edilmesiyle muaccel hale gelir. Dosya kapsamından inşaatın plan projesine uygun olarak tamamlanıp davalı arsa sahiplerine ait bölümlerin fiilen teslim edildiği, ancak tapuda kat irtifakının kurulmadığı, ... kullanma izin belgesinin de alınmadığı anlaşılmaktadır. Dosya kapsamına göre kat irtifakının kurulamaması ve ... kullanma izin belgesinin alınamaması, davalı arsa sahiplerinin vekâlet verilmesine ilişkin sözleşme hükmünü ihlal ederek yeterli yetkileri içerir vekaletname vermemelerinden kaynaklanmaktadır. Davacı kooperatif, vekaletname verilmesi ya da tapu devri yapılması konularında 17.09.2004, 12.10.2006, 06.09.2007 ve 29.05.2008 tarihli ihtarlarla davalı arsa sahiplerini temerrüde düşürmüştür.
-Tapuda kat irtifakının kurulamaması ve Belediye'den ... kullanma izin belgesinin alınamaması davalı arsa sahiplerinin kusur ve temerrütlerinden kaynaklandığından davacı kooperatif sözleşme gereği payına düşen bağımsız bölümlere isabet eden arsa paylarının iptal ve tescilini istemekte haklıdır.
-
-…
-
-SONUÇ:Yukarıda 1.bentte yazılı nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2. ve 3. bentlerde yazılı nedenlerle kararın taraflar yararına BOZULMASINA …
+> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 9/11 · sıra 372-387. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 14. HD 2012/1568 K.
 
@@ -263,3 +252,17 @@ Kabule göre de; inşaat yapılan parsellerde kat irtifakı tesis edilmediğinde
 …
 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
+
+## Yargıtay 15. HD 2008/5097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859045100)
+
+Davacı yüklenici ... ile yükleniciden bağımsız bölüm satın alan diğer davacıların arsa sahibi davalılar aleyhine tapu iptali ve tescil istemişle açtıkların dava sonucu, davanın kabulüne, dava konusu bağımsız bölümlerin davacılara aidiyetinin tespiti ile adlarına tesciline dair verilen karar, arsa sahibi İffet mirasçısı ... (...) tarafından temyiz edilmiştir.
+
+…
+
+Arsa sahibi ... ve ... ile akdedilen 25.07.1985 tarihli, diğer arsa sahipleri ... mirasçıları ile akdedilen 19.07.1985 tarihli kat karşılığı inşaat sözleşmelerine konu taşınmazlar 1055 ve 1056 parsel sayılı taşınmazlar iken tevhid edilerek 1536 parsel oluşmuştur. Toplam 9 dükkân, 8 daireden oluşan bina 1536 parsel üzerine inşa edilmiştir. ... tapu kaydına göre tapuda kat irtifakı kurulmamıştır. Sözleşme gereği 9 dükkân, 2 daire yükleniciye, 6 daire ise arsa sahiplerine aittir. Davacı yüklenici ile yükleniciden bağımsız bölüm satın alan 3. kişiler kendilerine ait olan bağımsız bölümlerin tapu kayıtlarının iptali ile adlarına tescili isteminde bulunduklarından fiilen yapılan binadaki her bir bağımsız bölüme düşen arsa paylarının tayin olunacak uzman bilirkişi aracılığıyla belirlenmesi ve bu bağımsız bölümlerin numaraları ve ait olduğu arsa payları zikredilmek suretiyle yüklenici ve 3. şahıslar adına tesciline karar verilmesi gerekir. Bilirkişiden kat irtifakı kurulmasına esas olacak şekilde bağımsız bölümleri ve arsa paylarını gösterir şekilde rapor alınmadan infazı kâbil olmayacak şekilde karar verilmesi HUMK’nın 388 ve 389. maddelerine aykırıdır.
+
+…
+
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz eden davalının sair temyiz itirazlarının reddine, 2. bent gereğince temyiz olunan kararın BOZULMASINA …

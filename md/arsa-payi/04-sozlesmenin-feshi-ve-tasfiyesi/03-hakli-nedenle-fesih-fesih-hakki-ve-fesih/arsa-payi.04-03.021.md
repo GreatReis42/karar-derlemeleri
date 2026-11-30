@@ -55,7 +55,7 @@ Bu açıdan yapılan incelemede ise, sadece yıkılan eski bina bedelinin dava t
 
 …
 
-SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, temyiz eden davalılar yüklenici şirket ve Yakup Yılmaz vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, bu davalılar yararına BOZULMASINA …
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, temyiz eden davalılar yüklenici şirket ve ... vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, bu davalılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/2931 K.
 
@@ -119,7 +119,7 @@ Mahkemece, davanın kısmen kabulü ile 106.876,00 TL'nin davalılardan tahsilin
 
 …
 
-Dosya kapsamından, davalı arsa sahipleri tarafından, 07.05.2012 tarihinde, 07.09.2006 tarihli arsa payı karşılığı inşaat sözleşmesi ile 30.10.2006 tarihli düzenleme şeklindeki taşınmaz satış vaadi sözleşmesinin feshi istemiyle dava açıldığı, Bodrum 1. Asliye Hukuk Mahkemesi'nin 10.10.2013 tarih ve 2012/364 E., 2013/879 K. sayılı ilamıyla, anılan sözleşmelerin feshine karar verildiği, hükmün davalılar vekili tarafından temyiz edilmesi üzerine, Dairemizin 18.03.2014 tarih ve 2013/9217 E., 2014/2057 K. sayılı ilamıyla, 515 parselin diğer maliki olan Acar Toker'den payını devir alan Yusuf Koyuncuoğlu ile sözleşme yapılmadığı gibi sözleşmeye katılımı veya muvafakatinin de sağlanmadığı, bu durumda, mahkemece geçersiz olan 07.09.2006 tarihli arsa payı karşılığı inşaat sözleşmesinin geçersizliğinin tespitine karar verilmesi ile yetinilmesi gerekirken feshine karar verilmesinin doğru olmadığı belirtilerek hükmün gerekçesi değiştirilmek suretiyle onanmasına karar verildiği, karar düzeltme isteminin de Dairemizin 29.12.2014 tarih ve 6225 E., 8588 K. sayılı ilamıyla reddildiği anlaşılmıştır.
+Dosya kapsamından, davalı arsa sahipleri tarafından, 07.05.2012 tarihinde, 07.09.2006 tarihli arsa payı karşılığı inşaat sözleşmesi ile 30.10.2006 tarihli düzenleme şeklindeki taşınmaz satış vaadi sözleşmesinin feshi istemiyle dava açıldığı, Bodrum 1. Asliye Hukuk Mahkemesi'nin 10.10.2013 tarih ve 2012/364 E., 2013/879 K. sayılı ilamıyla, anılan sözleşmelerin feshine karar verildiği, hükmün davalılar vekili tarafından temyiz edilmesi üzerine, Dairemizin 18.03.2014 tarih ve 2013/9217 E., 2014/2057 K. sayılı ilamıyla, 515 parselin diğer maliki olan ...'den payını devir alan ... ile sözleşme yapılmadığı gibi sözleşmeye katılımı veya muvafakatinin de sağlanmadığı, bu durumda, mahkemece geçersiz olan 07.09.2006 tarihli arsa payı karşılığı inşaat sözleşmesinin geçersizliğinin tespitine karar verilmesi ile yetinilmesi gerekirken feshine karar verilmesinin doğru olmadığı belirtilerek hükmün gerekçesi değiştirilmek suretiyle onanmasına karar verildiği, karar düzeltme isteminin de Dairemizin 29.12.2014 tarih ve 6225 E., 8588 K. sayılı ilamıyla reddildiği anlaşılmıştır.
 
 Bu durumda mahkemece, Dairemizin 27.05.2013 tarih ve 3199 E., 3533 K. sayılı bozma ilamından sonra, 07.09.2006 tarihli arsa payı karşılığı inşaat sözleşmesinin feshi için açılan diğer davanın, bu davanın sonucunu etkileyeceği gözetilerek, bekletici mesele yapılması ve yukarıda açıklanan sonucuna göre, geçersizliğinin tespitine karar verilen sözleşmeye dayalı olarak ceza-i şart isteminde bulunulamayacağı gerekçesiyle davanın reddine karar verilmesi gerekirken, yazılı şekilde yanılgılı gerekçeye dayalı olarak karar verilmesi doğru olmamıştır.
 

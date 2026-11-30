@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137288600)
+
 Şti.'ye yapılan ciro imzasının davacı yetkililerine ait olmadığının anlaşıldığı, bu cirodan sırasıyla 5 ciro sonra dava dışı ... tarafından ciro edilerek davalıya teslim edildiği görülmekle, davacının çekin kaybından evvel yetkili hamil olduğu anlaşılmaktadır.Davacının şikayeti üzerine başlatılan İstanbul Anadolu CBS'nin 2019/149896 soruşturma sayılı dosyasında bilirkişi tarafından 29/08/2019 günü kargo çalışanının arabasında bulunan bir paketin kimliği tespit edilemeyen bir erkek şahıs tarafından çalındığı belirlenmiştir.TTK’nın 792. maddesine göre, "Çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790'ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür.''TTK'nın 790. maddesinde ise, "cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır" hükmü düzenlenmiştir.Çek istirdatı davalarında davacı çekin yetkili hamili
 olduğunu, çekin rızası hilafına elinden çıktığını ve davalının çeki kötüniyetle iktisap etmiş veya çeki iktisapta ağır kusurlu bulunduğunu kanıtlanmalıdır.Çeki elinde bulunduran davalının çeki edinme nedenini açıklama mecburiyeti bulunmamaktadır, aksi düşüncenin kabulü çekin “mücerretlik” vasfını ortadan kaldırır.Çekte davalıdan önceki cirantalar... Ltd. Şti.,... Ltd. Şti.,... Ltd. Şti. ve... Ltd. Şti. hakkında kamu düzenine ilişkin kötüniyet araştırması kapsamında UYAP İstanbul BAM kayıtlarında yapılan araştırmada; ... Şti.'nin çek istirdatı, çekten dolayı menfi tespit ve ihtiyati haciz talepli 2019 tarihli çeklerin kargoda hırsızlandığı iddialarına dayalı bir çok dosyada (örneğin İstanbul 19. ATM'nin 2020/142 E., 2021/743 K.; İstanbul 7. ATM'nin 2020/39 E., 2021/1048 K.; İstanbul 11. ATM'nin 2019/1423 D.İş, 2019/1435 K.; Bakırköy 4. ATM'nin 2019/500 D. İş, 2019/501 K. sayılı dosyaları) ciranta olduğu, bu çeklerde eldeki çekin cirantalarından olan... Ltd.
 
@@ -30,6 +32,8 @@ olduğunu, çekin rızası hilafına elinden çıktığını ve davalının çek
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 01/12/2021 Tarih 2020/89 Esas-2021/875 Karar sayılı kararının HMK'nın 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın kabulü ile; dava konusu ... Bankası ... Şubesi'ne ait keşidecisi ... Ltd. Şti.'ye ait ... nolu …
 
 ## İstanbul BAM 13. HD 2025/417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127193600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 14/04/2022 Tarih ve 2021/464 Esas - 2022/294 Karar sayılı kararında;"....Mahkememizin 2018/581 Esas sayılı dosyasında verilen 30/12/2020 tarihli kararı ile dosyamızın, İstanbul 2.Asliye Ticaret Mahkemesinin 2020/755 Esas sayılı dosyası ile birleştirilmesine karar verildiği, İstanbul 2. Asliye Ticaret Mahkemesinin 2020/755 Esas sayılı dosyasında ve 29/04/2022 tarihli karar ile dosyamızın tekrar Mahkememize iade edildiği, dosyamızın iadesi için tevzi edilirken sehven dosyamızın İstanbul 7.
 
@@ -44,6 +48,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; A-Davalı ... Şirketi ile ... vekili 
 
 ## İstanbul BAM 44. HD 2025/241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116003700)
+
 Kişiye ilişkin kanunun korumasına dahil edilmediğinden şahsi defiler' in de ileri sürülebileceğini, Davalı faktoringin davaya sunmuş olduğu faturanın müvekkili şirketin ticari defterlerinde bulunmadığını ve davaya konu çekin müvekkilinin ticari defterlerinde kaydı bulunmadığına dair bilirkişi raporu düzenlendiğini, Davalı tarafın istinaf sebeplerinin reddine, Kötü niyetli ... firmasının kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, çeke dayalı bedelsizlik iddiası nedeniyle icra takibinden sonra açılan menfi tespit istemine ilişkindir.Dava konusu çek, 30.08.2018 tarihli ... Bank ... Şubesi nezdinde... Şti tarafından ... Bankası üzerine keşide edilmiş ... seri no'lu 125.000 TL'lik çek olup çekin arka yüzündeki... firmasının cirosu (1.Ciro) iptal edildiği,.2 ciro ... firmasına ait olup ... firması cirosundan sonra çek arka yüzünde yer alan ...bank kaşesi de iptal edildiği, Çekin ... firmasınca ... A.Ş.'ye ciro ettiği ... şirketi, çeki ...
 Bankası A.Ş. ibraz etmiş fakat çek karşılıksız çıkmış ve bu husus, çek arka yüzüne yazılmıştır. Çek, ... şirketince bu kez ...Bankası A.Ş. ... şubesine ibraz edildiği hesapta bakiye bulunmadığının tespit edilip arkasına işlendiği ,Çekin ön ve arka yüzündeki kayıt ve ciroların incelenmesi sonucunda, çekin ciro silsilesinde uyumsuzluğun bulunmadığı ibraz edilen bilirkişi raporu ile de usulünce yapılmış bir faktoring ilişkisi olduğu görülmüştür. Davacı ile dava dışı...Şti arasında yapılan taşeronluk sözleşmesi gereğince mal ve hizmet karşılığında Davacı tarafça davaya konu ... bankası ... Şubesine ait 30.08.2018 keşide tarihli ... seri numaralı 125.000,00 bedelli çekin de içlerinde olduğu 9 adet çeklerin verildiği ancak sözleşmeye bağlanan ve karşılığında çekler verilen işin taşeron tarafından ifa edilmediği gibi bedelsiz kalan çeklerin de davacıya iade edilmeyerek ... Şirketlerine devredildiği, ... ve ...
 
@@ -55,6 +61,8 @@ Davalı ... şirketi antetli, 03.07.2018 Tarih seri A ...-... Numaralı 125.000,
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 15. Asliye Ticaret Mahkemesi'nin 08/03/2022 tarih ve 2021/283 E., 2022/184 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115966100)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; " AÇILAN DAVANIN KABULÜNE,1-Davaya konu ... Bankasına ait ...
 
@@ -76,6 +84,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun Bak
 
 ## İstanbul BAM 44. HD 2025/89 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107612300)
+
 05/10/2021 tarihli talimat bilirkişi raporunda özetle; dava dosyası ile ticari defterlerin tetkiki sonucunda rapor içerisinde açıklanan nedenlerle her türlü hukuki değerlendirme ve nihai kararın Mahkemeye ait olduğu işaret edilerek; davacının ticari defterlerinde davalılar ile ticari münasebete rastlanılmadığı, dava konusu çekin keşidecisi ile münasebetin 2016 yılından itibaren devam ettiği, çekin ticari kayıtlarında yer almadığı fakat borç tutarıyla uyumlu olan bedelin çek keşide tarihinde ödenmiş olduğu bildirilmiştir.6102 sayılı TTK'nın 818. maddesi yollaması ile çeklerde de uygulanması gereken aynı yasanın 677. maddesi uyarınca ''bir poliçe, poliçe ile borçlanmaya ehil olmayan kişilerin imzasını sahte imzaları, hayali kişilerin imzalarını veya imzalayan ya da adlarına imzalanmış olan kişileri herhangi bir sebeple bağlamayan imzaları içerirse, diğer imzaların geçerliliği bundan etkilenmez'' İmzaların bağımsızlığı (istiklali) şeklinde tanımlanan bu ilke, poliçeye atılan her geçerli imzanın (keşidecinin, cirantanın, avalistin, kabul eden muhatabın imzası gibi) sahibini bağladığını, geçersiz imzanın sahiplerini sorumlu kılmamalarına rağmen poliçenin geçerliliğini ortadan
 kaldırmadığını ifade eder.Geçerli imzaların sahipleri, başkasının imzasının geçersiz olduğunu ileri sürerek kambiyo sorumluluğundan kurtulamazlar. Geçersiz bir imza sahibini bağlamaz, ancak ciro zincirini de koparmaz.
 
@@ -87,6 +97,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 44. HD 2025/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108418700)
+
 …
 
 : HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Keşidecisi davacı şirket olan, lehtarının ise ... şirketi olan, 31/01/2024 keşide tarihli 1.000.000,00 TL bedelli ... Bankası Bornova ticari İzmir şubesine ait ... numaralı çekin davalı ... TİC. LTD. ŞTİ. tarafından bankaya ibraz edildiği ve İstanbul ... İcra Müdürlüğünün ...Esas sayılı dosyası ile takibe konu edildiği, İzmir 2. Asliye Ticaret Mahkemesi 2024/69 D.İş sayılı dosyası ile "İİK 72/3. Maddesi gereğinde %15'i olan 150.000,00-TL teminat karşılığında İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasındaki icra veznesine yatacak paranın alacaklıya ödenmemesi için ihtiyati tedbir konulmasına" ilişkin tedbir kararı verildiği, davalının ihtiyati tedbir kararına itiraz ettiği, mahkemece itirazın reddine dair verilen kararın istinaf edildiği anlaşılmaktadır. İİK 72/3 maddesi gereği, İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez.
@@ -97,10 +109,14 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 46. HD 2025/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107231200)
+
 Buna göre borçlu, henüz aleyhine başlatılmış bir icra takibi yokken alacaklıya karşı borçlu bulunmadığının tespiti için menfi tespit davası açabileceği gibi aleyhine icra takibine başlanmasından sonra da menfi tespit davası açması mümkündür. 6102 sayılı Türk Ticaret Kanunu’nda kambiyo senetlerine ilişkin hükümler poliçe esası üzerine kurulmuştur. Kanun koyucu, kambiyo senetlerinin ortak olan hükümlerine poliçe başlığı altında yer vermiş; bono ve çek hakkında ise, ortak hükümlere yollama yapmakla yetinmiştir (TTK m. 778 ve 818).Kambiyo senetleri mücerret kıymetli evrak niteliğine sahip olduklarından bu senetlerde yer alan hak, temel borç ilişkisinden bağımsızdır. Ancak kambiyo taahhüdünde bulunmanın temelinde, şart olmamakla birlikte, genellikle satım, bağışlama, kira, taşıma gibi bir borçlandırıcı işlem vardır. Böyle bir borçlandırıcı işlem yoksa senedin hatır için verildiği varsayılır. Temel borç ilişkisinin taraflarından birinin bir kambiyo senedi düzenleyip lehtara vermesiyle kambiyo ilişkisi diye adlandırılan ve temel borç ilişkisinden bağımsız olan ikinci bir borç ilişkisi doğar.
 Zira bir borç ilişkisi için kambiyo taahhüdünde bulunulması tarafların açık yenileme iradeleri olmadıkça 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 133/2. maddesi gereğince borcun yenilenmesi sonucunu doğurmaz; kambiyo senedinin ifa yerine değil ifa uğruna verilmiş olduğu kabul edilir. Dolayısıyla bir borç hakkında kambiyo senedi düzenlendiği takdirde, taraflar arasında biri temel borç ilişkisi, diğeri kambiyo ilişkisi olmak üzere iki çeşit ilişki bulunur. Aynı durum, kambiyo senedinin tedavülü hâlinde de karşımıza çıkar. Bir kambiyo senedi ciro edildiği zaman ciranta ile ciro edilen kişi arasında kural olarak bir temel ilişki (asıl borç ilişkisi) bulunmaktadır. Ayrıca, bu iki kişi arasında kambiyo hukukundan doğan bir kambiyo ilişkisi de mevcuttur. Bu sebeple taraflar arasındaki temel borç ilişkisindeki bozukluklar kambiyo ilişkisini etkilemez.Temel borç ilişkisinden doğan def’îler, temel borç ilişkisi ile kambiyo ilişkisinin taraflarının aynı olması ve bile bile borçlu zararına hareket edilmesi hâlleri dışında, kambiyo ilişkisinde ileri sürülemez.
 
 ## İstanbul BAM 43. HD 2025/62 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117655000)
 
 …
 
@@ -115,6 +131,8 @@ Ciro zincirinde çizilmiş cirolar varsa silsilede bunlar hiç yokmuş gibi değ
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 46. HD 2025/60 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107255600)
 
 Aynı durum, kambiyo senedinin tedavülü hâlinde de karşımıza çıkar. Bir kambiyo senedi ciro edildiği zaman ciranta ile ciro edilen kişi arasında kural olarak bir temel ilişki (asıl borç ilişkisi) bulunmaktadır. Ayrıca, bu iki kişi arasında kambiyo hukukundan doğan bir kambiyo ilişkisi de mevcuttur. Bu sebeple taraflar arasındaki temel borç ilişkisindeki bozukluklar kambiyo ilişkisini etkilemez. Temel borç ilişkisinden doğan def’îler, temel borç ilişkisi ile kambiyo ilişkisinin taraflarının aynı olması ve bile bile borçlu zararına hareket edilmesi hâlleri dışında, kambiyo ilişkisinde ileri sürülemez. Zira temel borç ilişkisi kendi hukukuna, kambiyo ilişkisi de kendi hukukuna tabidir (Bknz. Yargıtay Hukuk Genel Kurulu'nun, 17.11.2022 Tarih ve 2020/11-698 Esas-2022/1545 Karar sayılı kararı).Borçlu, kambiyo senedi nedeniyle alacaklıya karşı, genel olarak, ya kambiyo taahhüdünün hükümsüz olduğunu ya da temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek menfi tespit talebinde bulunabilir.
 Başka bir anlatımla borçlunun kambiyo senedi borcundan dolayı sorumlu olmaması, doğrudan doğruya kambiyo senetleri hukukundan doğan nedenlerden kaynaklanabileceği gibi, temel borç ilişkisine yönelik nedenlere de dayanabilir. Bununla birlikte borçlunun takas def’îni kullanması hâlinde ise, ne temel borç ilişkisine, ne de kambiyo senedi borcuna dayanılmakta, borçlu, kambiyo senedinden doğan borcu ile hamildeki alacağını takas etmektedir.Borçlunun, temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek açtığı menfi tespit davası, öğreti ve uygulamada bedelsizliğe dayalı menfi tespit davası olarak adlandırılmaktadır. Bedelsizlik ise, bir kambiyo senedinin ihdasına neden olan temel alacağın herhangi bir nedenle mevcut olmamasıdır (İnan, Nurkut: Türk Hukukunda Hatır Senetleri ve Özellikle Hatır Bonoları, Ankara, 1969, s. 16). Başka bir ifadeyle, bir kambiyo taahhüdünün temel alacağı geçersizse ya da sona ermişse, o kambiyo taahhüdü bedelsiz demektir. Bu anlamda senedin bedelsiz sayılmasında esas alınan husus, temel borç ilişkisinin kendisi değil, bu temel borç ilişkisinden doğan temel alacaktır.

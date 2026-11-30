@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2014/3965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97397500)
+
 Davacı vekili dava dilekçesinde davalı A.. K..’in kendi adına asaleten ve vekili olduğunu iddia ettiği E. E..adına vekaleten hiçbir belgeye dayanmaksızın kira alacağı için takip yaptığını, takibe itiraz edilmesi üzerine İstanbul 11.
 
 …
@@ -33,11 +35,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 12. HD 2013/32772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56091500)
+
 O halde mahkemece ispat yükünün alacaklıda olduğu gözetilerek, HMK 324. maddesi uyarınca delil avansının yatırılması için alacaklıya süre verilerek, sonuca gidilmesi gerekirken yazılı gerekçe ile İİK. nun 68/a maddesi hükmüne de aykırılık teşkil eder şekilde itirazın kaldırılmasına karar verilmesi isabetsizdir.
 
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2013/2613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409054100)
 
 İİK.nun 269/2. maddesinde ödeme emrinin tebliği üzerine borçlu yedi gün içinde itiraz sebeplerini 62.madde hükümleri dâhilinde icra dairesine bildirmeye mecburdur. Borçlu itirazında kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmez ise akti kabul etmiş sayılır. İcra İflas Kanununun 269/c maddesine göre borçlu akdi reddetmeyip, kiranın ödendiğini veya sair bir sebeple istenemeyeceğini bildirerek itiraz etmiş ise, itirazını noterlikçe re'sen tanzim veya imzası tasdik edilmiş veya alacaklı tarafından ikrar olunmuş bir belge ile ispat etmeye mecburdur.
 
@@ -47,17 +53,23 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 12. HD 2012/17490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61872600)
+
 Bu durumda ödeme iddiasının İİK.nun 68. maddesinde sayılan belgelerle ispat külfeti borçlu tarafa düştüğüne göre, borçlunun itirazında dayandığı belge ve hususlar yöntemince incelenerek sonuca gidilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/14328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689972200)
+
 Takip dayanağı sözleşme borçlu tarafından kabul edilmediğine göre ispat yükü kendisinde olan alacaklının, yetkiye yönelik itirazın haksızlığını İİK'nun 68/1. maddesinde yazılı belgelerle ispatlayamaması nedeniyle, yetki itirazının kaldırılması talebinin reddi yerine kabulü yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/10941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58906700)
 
 Mahkemece borçlu şirkete gönderilen isticvap davetiyesinde, davetiye ekinde gönderilen taşeron sözleşmesindeki imzanın borçlu şirkete ait olup olmadığı konusunda kesin sürede bilgi verilmediği takdirde imzanın kendilerine ait olacağı konusunda hüküm verileceği ihtarının yer aldığı, borçlunun bir cevap vermemesi üzerine, sözleşmedeki imzanın borçlu şirket tarafından atıldığı kabul edilerek yetki itirazının kaldırılmasına karar verildiği görülmektedir.
 
@@ -66,6 +78,8 @@ Oysa alacaklının, takip talebinde dayanmadığı sözleşme içinde yer alan y
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2012/2662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054441600)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine itirazın kaldırılması istemine ilişkindir.
 
@@ -79,6 +93,8 @@ SONUÇ: Yukarıda 2 nolu bentte yazılı nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2011/28376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67471900)
+
 Bilindiği üzere, İİK'nun 67. maddesinde "talebine itiraz edilen alacaklı, itirazın tebliğ tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağın varlığını ispat etmek suretiyle itirazın iptalini dava edebilir." hükmü düzenlenmiştir. Aynı kanunun 68. maddesinde de "Talebine itiraz edilen alacaklının... itirazın kendisine tebliğ tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebileceği" açık hükme bağlanmıştır.
 
 Her iki madde düzenlenmesine göre, alacaklının bu yönde dava açma süresi, borçlu itirazının kendisine tebliğ tarihinden itibaren işlemeye başlar. Bu süre, yasadan kaynaklanan hak düşürücü süre olup, mahkemece resen gözetilmelidir. Dosya kapsamında borçlunun takibe itiraz dilekçesinin alacaklıya tebliğ olunduğuna dair bir belge bulunmamaktadır. Bu durumda 1 yıllık ve 6 aylık sürelerin geçtiğinden söz etmek mümkün değildir.
@@ -88,6 +104,8 @@ Her iki madde düzenlenmesine göre, alacaklının bu yönde dava açma süresi,
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2011/2169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055459400)
 
 Davacı vekili, dava dilekçesinde 2007 Aralık ayı, 2008 Kasım ayı, 2009 Şubat, Haziran, Temmuz, Ağustos, Eylül ve Ekim ayları kira parası toplamı 5.800-TL asıl alacak ve 265-TL işlemiş faiz olmak üzere toplam 6.065-TL'nin tahsili için icra takibi yapıldığını, yasal 7 günlük süre içinde takibe itiraz edildiğini ileri sürerek itirazın kaldırılmasını ve temerrüt nedeni ile kiralananın tahliyesini istemiştir. Davalı, talep edilen ayların kira parasının bir kısmını sözleşmeye alınan imza karşılığı elden ve bir kısmını da PTT aracılığı ile ödediğini, aylık kiranın önce 600-TL olup sonra 650-TL olduğunu bu miktar üzerinden ödediğini bildirerek davanın reddini savunmuştur.
 
@@ -102,6 +120,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.
 
 ## Yargıtay 6. HD 2010/13453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111519800)
+
 İcra İflas Yasası’nın 68/son maddesi hükmü gereğince itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, aynı nedenlerle reddi halinde ise alacaklı diğer tarafın istemi üzerine % 40’dan aşağı olmamak üzere tazminata mahkum edilir. Hemen belirtelim ki, icra inkar tazminatına hükmedilmesi için, borçlunun ilamsız takip yolu ile vaki ödeme emrine karşı itiraz etmiş olması ve alacaklının da itirazın kaldırılması için icra hakimliğine itirazın kaldırılması davası açıp, İcra İflas Yasasının 68.maddesinin 1.fıkrasında açıklanan biçimde "alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını doğuran bir senede yahut resmi dairelerin ve yetkili makamların yetkileri dahilinde usulünce bir makbuz veya belgeye dayandığını" ispat etmesi gerekir.
 İcra İflas Yasasının 68.maddesinin son fıkrasında düzenlenen icra inkar tazminatının yasaya konuluş amacı; borçlu olduğu miktarı bilebilecek veya bu miktarı tayin edebilecek durumda olan borçlunun ödeme emri üzerine icrada borcunu inkar etmesini önlemektir (Yargıtay Hukuk Genel Kurulunun 13.12.1967 gün ve 1967/4-1344 E. ve 615 K. sayılı ve aynı kurulun 21.03.2001 gün ve 2001/19-266-273 sayılı ilamı) İcra İflas Yasasının sözü ve amacı birlikte değerlendirildiğinde, itirazın kaldırılması isteminin kabulü halinde alacaklı, reddi halinde borçlu lehine, istekleri var ve diğer koşullarda mevcutsa, iyi yada kötüniyete bakılmaksızın mutlak surette icra inkar tazminatına hükmedilmesi gerektiği sonucuna varılmaktadır.
 
@@ -111,11 +131,15 @@ SONUÇ. Yukarda ( 1 ) No’lu bentte yazılı nedenlerle tahliye isteminin reddi
 
 ## Yargıtay 12. HD 2010/6198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63107300)
+
 İcra müdürlüğünce kendisine İİK.nun 89/1 maddesi gereğince haciz ihbarı tebliğ edilen 3. kişinin itirazı üzerine, alacaklı, İİK.nun 89/4. maddesi uyarınca 3. kişinin cevabının aksini ispat etmek koşuluyla, 3. kişinin aynı yasanın 338/1. maddesine göre cezalandırılmasını ve tazminata mahkum edilmesini isteyebilir. İİK.nun 89/1 maddesi gereğince çıkartılan haciz ihbarına yapılan itirazla ilgili olarak İİK.nun 68. maddesi gereğince itirazın kaldırılması veya İİK.nun 67. maddesine göre itirazın iptali davası açılması konusunda yasada bir hüküm bulunmadığından, mahkemece 89/1 haciz ihbarına yapılan itirazın kaldırılması isteminin reddi gerekirken yazılı şekilde itirazın kaldırılmasına karar verilmesi isabetsizdir.
 
 SONUÇ : Üçüncü kişi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının hüküm fıkrasının (2) nolu bendinin yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2010/6115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794916700)
 
 Davacı alacaklı, ... 10. İcra Müdürlüğünün 2004/8871 Esas sayılı takip dosyasından borçluya ait evde yapılan 05.06.2006 tarihli haciz sırasında 3.kişi kardeşin istihkak iddiasında bulunduğunu belirterek, İİK’nun 99 maddesine dayalı olarak 3.kişinin istihkak iddiasının reddine karar verilmesini talep etmiştir, …
 
@@ -131,6 +155,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı alacaklının temyiz itirazları
 
 ## Yargıtay 6. HD 2010/4594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637319400)
+
 Taraflar arasında düzenlenen 17.12.2005 tanzim 01.03.2006 başlangıç tarihli 10 yıl süreli kira sözleşmesi hususunda bir uyuşmazlık bulunmamaktadır. Davacı bu kira sözleşmesine dayanarak 5.12.2006 tarihinde başlattığı icra takibi ile takip tarihine kadar ödenmeyen birikmiş 917.701.TL kira alacağının tahsilini istemiştir. Davalı borçlu icra takibine süresinde yaptığı itirazında sadece borca ve faize itiraz etmiştir. Bu şekildeki itiraz borca itiraz niteliğinde olup, borçlu itiraz ettiği kısmın cihet ve miktarını açıkça göstermediğinden İİK.'nun 62.maddesi gereğince takip talepnamesinde belirtilen kira miktarı kesinleşmiştir. İcra takibinin dayanağı 17.12.2005 tarihli kira sözleşmesi olduğuna göre artık davalı borçlu kira borcunu ödediğini İİK.'nun 269/c maddesindeki belgelerden biri ile kanıtlamakla yükümlüdür. Hal böyle olunca kiralayandan yazılı delil istenmesi ve ispat yükünün ona yükletilmesi kabul edilemez.
 Davalının İİK.'nun 63.maddesi gereğince itiraz sebepleri ile bağlı olduğu, bu itiraz nedenlerini değiştirip genişletemeyeceği de dikkate alındığında olayda uyuşmazlığın hallinin yargılamayı gerektirmediğinin kabulü ile işin esası hakkında bir karar vermek gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
 
@@ -139,6 +165,8 @@ Davalının İİK.'nun 63.maddesi gereğince itiraz sebepleri ile bağlı olduğ
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884642400)
 
 Davacı vekili, müvekkilinin davalıdan 28/04/2004 ve 20/03/2004 vadeli bonolardan dolayı toplam 50.000 Dolar alacağı bulunduğunu, alacağın tahsili amacıyla başlatılan kambiyo senetlerine özgü iflas yoluyla takibe itiraz edildiğini, itirazın yasal dayanaktan yoksun olduğunu ileri sürerek davalının itirazının kaldırılmasına ve iflasına karar verilmesini talep ve dava etmiştir.
 
@@ -203,6 +231,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## Adana BAM 9. HD 2026/888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207438200)
+
 Davacı şirket vekili ve diğer davacı vasisinin dava dilekçesinde özetle; müvekkili ... işletmeciliği yapmakta olduğunu, ... ili ... ilçesinde faaliyet gösterdiğini, şirketin münferit 2 yetkilisi olduğunu, birinin ... ve diğerinin ise ... olduğunu, ...'nun kısıtlı olduğunu ve hukuki ehliyetinin olmadığını, davalı şirket ... ile ... ve ... arasında hiçbir ticari ilişki söz konusu olmadığını, davalı şirket yetkilisi müvekkilinin şirket yetkilisi olan ve kısıtlı bulunan ...'yu kandırdığını, başka bir firmaya verilmek için dava konusu çeki teminat olarak istediğini ve ...nun kendisini lehtar olarak göstermek suretiyle dava konusu çeki davalı şirket yetkilisine verdiğini, her iki şirket kayıtlarının incelendiğinde görüleceği üzere müvekkili ...'nun ... şirketinden şahsi alacağının olmadığını, davalı şirket defterleri incelendiğinde ise ... ile davalı ...
 
 …
@@ -220,6 +250,8 @@ vasisinin istinaf sebepleri yerinde görülmemiştir.
 1-.... Asliye Ticaret Mahkemesi'nin ... tarihli ve ... Esas- ... Karar sayılı kararına karşı davacı şirket vekili ile davacı kısıtlı vasisi tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b.1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207698000)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının talebinin haksız ve mesnetsiz olduğu davacının T. Emlak Katılım Bankası A.Ş.
 

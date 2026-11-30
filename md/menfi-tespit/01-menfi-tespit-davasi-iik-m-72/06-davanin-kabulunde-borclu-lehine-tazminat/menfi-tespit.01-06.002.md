@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875923600)
+
 Davacı vekili, davalı tarafından müvekkili ve ... aleyhine kambiyo senetlerine mahsus takip yoluyla icra takibi başlatıldığını, dava konusu bononun müvekkiline ait olduğunu, tahsil edilmesi için dava dışı...a teslim edildiğini ve haksız şekilde davalının eline geçtiğini, Bakırköy Cumhuriyet Başsavcılığı'nın 2019/36023 esas sayılı dosya üzerinden suç duyurusunda bulunulduğunu, soruşturmanın halen devam ettiğini, dava konusu bononun müvekkilinin rızasına aykırı olarak tedavüle çıkarıldığını, davalı ... ile müvekkili arasında hiçbir ilişki bulunmadığını ileri sürerek anılan bononun haklı bir sebebe istinaden davalıda bulunmadığının tespitine, haksız takibin iptaline, karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının haksız ve mesnetsiz itirazları ile kendisine ciro yolu ile geçen senedini ödemek istemediğini, davacının tüm ifadelerinde avukatı...dan bahsettiğini ancak onun hakkında dava açmadığını, bu durumun beraber hareket ettiklerini gösterdiğini, senedin tarafına beyaz ciro yolu ile geçmiş bir senet olduğunu, senedin üzerinde nakden ibaresinin yazılı olduğunu, senedin üzerindeki bilgileri davacının kendisinin yazdırdığını savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -40,6 +42,8 @@ Karar tarihinde yürürlükte olan AAÜT’nin "Davanın konusuz kalması, ferag
 SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/9035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858981000)
 
 Davacı vekili, borçlu Hadid Metal Temizlik Hiz. İnş. Gıda San.
 
@@ -62,6 +66,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/7903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880746600)
+
 Davacı vekili, davalı tarafından, davacının şahsı ve temsile yetkili olduğu Resital Tur Seyahat Acentalığı ve Taşımacılık Turizm Tic. Ltd. Şti. aleyhine 01/02/2016 keşide tarih ve 12.000,00 Euro tutarlı çek dayanak kılınmak suretiyle Alanya 2.
 
 …
@@ -80,6 +86,8 @@ SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sa
 
 ## Yargıtay 11. HD 2022/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733933900)
+
 Mahkemece bozma ilamına uyularak yapılan yargılamaya göre; davada taraf olan şirket ortaklarının aynı kişiler olmasının her bir şirketin bağımsızlığını ortadan kaldırmayacağı, diğer yandan senedin muvazaalı düzenlendiği iddiasında bulunan asıl ve birleştirilen dosya davacısı kendi muvazaasına dayanamayacağı, bu yönde yazılı delil de sunulmadığı, ticari şirketlerin bağımsızlığı gözetildiğinde somut olayda temsilcinin temsil hakkını kötüye kullandığının da kanıtlanamadığı ve davalıların kötüniyet tazminatı şartlarının oluşmadığı gerekçesiyle asıl ve birleşen dava dosyası yönünden davanın reddine, davalıların kötü niyet tazminatı şartlarının oluşmadığından talebin reddine karar verilmiştir.
 
 …
@@ -89,6 +97,8 @@ Menfi tespit davasının reddine karar veren mahkemece borçlu, alacaklının ih
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, asıl ve birleşen davada davacı vekilinin ek karara yönelik temyiz itirazlarının reddiyle, mahkemenin 05/10/2021 tarihli ek kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2021/9456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700714900)
 
 Davacı; davalılar ile 06/09/2016 tarihli kira sözleşmesini imzaladığını, kira sözleşmesinde öngörülen ihbar süresine uyarak kiralananı tahliye edeceğini davalılara noter ihtarı ile bildirdiğini ve 06/03/2017 tarihli teslim tutanağı ile kiralananı boş ve temiz olarak tahliye ettiğini, buna rağmen davalı kiraya verenlerin erken tahliye sebebiyle kira kaybına uğradıkları gerekçesiyle aleyhine altı aylık kira bedelinin tahsili amacıyla icra takibi başlattıklarını, yasal sürede itiraz edilememesi sebebiyle takibin kesinleştiğini ileri sürerek; takibe konu edilen 94.200 TL borcu olmadığının tespitini ve davalıların kötüniyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyi
 
 ## Yargıtay 11. HD 2021/2901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655605600)
+
 Davacı vekili, davalının 15.02.2018 vade tarihli senede istinaden davacı şirket aleyhine Diyarbakır 9.
 
 …
@@ -126,6 +138,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz isteminin reddi ile
 
 ## Yargıtay 11. HD 2021/1055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646215200)
+
 Davacı vekili, davacının tefecilik yapan davalı ...'ün dava dışı ...'a borç vermesi nedeniyle boş senet imzalayıp davalıya verdiğini, alınan borcun ödenmesine rağmen senedin iade edilmediğini, davalı ...'ün gayrimenkul hissesini davacının aracılığı ile dava dışı Av. ...'na sattığını, ancak bu gayrimenkul değerlendiğinden satışın iptalini temin etmek için davacıya baskı yaptığını, amacına ulaşamayınca elindeki boş senedi 150.000.- TL olarak doldurup davacı ile hiç bir ilgisi olmayan davalı ...'ın ismini lehtar hanesine yazarak sahte ciro ile senedi devralmış gibi göstererek 120.000,00 TL asıl alacak üzerinden icra takibi başlattığını ileri sürerek, icra takibine konu senetten dolayı davacının borçlu olmadığının tespiti ile %40 tazminatın tahsiline, şu ana kadar yapılan masraflar için şimdilik 10.000,00 TL'nin davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -139,6 +153,8 @@ Menfi tespit davasının kabulü halinde davalı alacaklının tazminatla soruml
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının 2. maddesi hükümden tamamen çıkarılıp yerine "2-Koşulları oluşmadığından kötüniyet tazminatı talebinin reddine," sözcükleri yazılarak, 6100 sayılı HMK’nın geçici 3. maddesi ve 5236 sayılı Kanun’un geçici 2. maddesi yollamasıyla 1086 sayılı HUMK 5236 sayılı Kanun’un 16. maddesi ile değiştirilmeden önceki 438/7 maddesi gereğince hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 1. HD 2021/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648757900)
 
 Dava, menfi tespit ve istirdat isteğine ilişkindir.
 
@@ -158,6 +174,8 @@ Davacının bu yöne ilişkin temyiz itirazlarının kabulü ile, hükmün açı
 
 ## Yargıtay 11. HD 2020/4689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618593800)
+
 Davalı vekili, davacı tarafından atılan imzanın bankada alındığını ve davacıya ait olmamasının mümkün olmadığını, davacının iddialarının icra hukuk mahkemesinde görülen itirazın kaldırılması davasıyla reddedildiğini ve takibe devam edildiğini, icra hukuk mahkemesi hükmünün maddi anlamda kesin hüküm teşkil ettiğini belirterek davanın reddini ve % 20'den az olmamak üzere tazminata karar verilmesini talep etmiştir.
 
 İlk derece mahkemesince yapılan yargılama ve Adli Tıp Kurumundan alınan bilirkişi raporuna göre, davacının imza örneklerini içeren belge asılları ile genel kredi sözleşmesindeki imzanın yapılan karşılaştırması sonucunda sözleşmeye atılan imzanın davacının eli ürünü olmadığının tespit edilmesi üzerine mahkemece davanın kabulüne, davacının takip dosyasından dolayı davalıya borçlu olmadığının tespitine, 26.740,00 TL kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş olup, hükme karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.
@@ -167,6 +185,8 @@ Bölge adliye mahkemesince yapılan yargılama neticesinde, davalı bankanın k�
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2020/896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588659600)
 
 Davacı vekili, davacı aleyhine davalı tarafından icra takibi başlatıldığını, takip konusu senet üzerindeki yazı ve imzaların davacıya ait olmadığını, davacının mukayese imzaları ile senetteki imza arasında gözle görülecek derecede fark olduğunu ileri sürerek davacının borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -182,6 +202,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2020/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583052000)
+
 Dava, teslim fişlerine ve faturalara dayalı olarak başlatılan ilamsız icra takibine karşı açılan menfi tespit davasıdır.
 
 Mahkemece yapılan ilk yargılamada davanın 109.795,77 TL asıl alacak ve 69.763,37 TL işlemiş faiz alacağı yönünden kısmen kabul, kısmen reddine karar verilmiş, ayrıca davacı yararına 43.918,30 TL kötü niyetli takip tazminatına hükmolunmuştur. İlk yargılamada kabul edilen bu miktara yönelik davalı temyiz itirazları Dairemizin 2015/6305 esas ve 2016/4589 karar sayılı ve 16.03.2016 tarihli ilamı ile red edildiğinden anılan bu miktarlar bakımından hüküm kesinleşmiştir.
@@ -192,6 +214,8 @@ Dairemizin yukarıda anılan bozma ilamına uyulmuş olmakla davacının davalı
 Öte yandan ilk yargılama aşamasında alınan 13.11.2013 tarihli üçlü bilirkişi raporunda, malın teslim edildiği adresin mal teslimatının yapıldığı 22.05.2011-01.10.2011 tarihleri arasında davacı şirkete ait olduğu, başka bir deyişle mal teslimatının yapıldığı adresteki yerin davacı şirket tarafından işletildiği tespit edilmiş olup bu tespit karşısında davalı şirket faturalarda lehtar olmayan davacı şirket hakkında takip başlatmakta haksız ise de kötü niyetli kabul edilemez. Açıklanan bu sebeple davacı yararına hükmolunan kötü niyetli takip tazminatı (ilk yargılamada kesinleşen 43.918,30 TL dışında) şartları oluşmadığından hükmün bu yönden bozulması gerektiğini düşündüğümden sayın çoğunluğun onama yönündeki görüşüne iştirak etmemekteyim.
 
 ## Yargıtay 19. HD 2019/5444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567367500)
 
 Davacılar vekili, davalının davacılar aleyhine kambiyo senetlerine mahsus takip başlattığını, takip konusu bono bedelinin 10.500,00 TL olması gerekirken, tamamen ödenen ve iade edilemeyen bu senedin bedel hanesine rakamla 1 eklenerek '10.500' TL olan bedel kısmının 110.500,00 TL haline getirildiğini, senet bedelinde tahrifat yapıldığını ileri sürerek, takipten dolayı borçlu bulunmadıklarının tespiti ile alacağın % 20'si oranında kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir …
 

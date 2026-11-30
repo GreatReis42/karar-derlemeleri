@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189337000)
+
 6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesi görevlidir.Somut olayda, davacıya ZMSS sigortası bulunan davalı ...'a ait aracın karıştığı kaza sebebi ile, dava dışı 3. kişiye ödenen tazminatın, davalının olay yerini terk etmesi sebebi ile rücuen tahsili için başlatılan takibe yapılan itirazın iptaline karar verilmesi talep edilmektedir. Davalı sigortalı, 6502 sayılı Kanun’un 3.maddesinin k bendi kapsamında tüketici; sigortalı ile davacı arasındaki sigorta sözleşmesi ise aynı Kanun’un 3.maddesinin l bendi gereğince tüketici işlemidir. Bu durumda uyuşmazlığın tüketici mahkemesinde görülüp sonuçlandırılması gerekmektedir.Bu nedenlerle davanın Tüketici Mahkemesinde görülmesi için görevsizlik kararı verilmesi gerekirken bu husus göz ardı edilerek davanın esası hakkında yargılama yapılarak hüküm kurulması usul ve yasaya aykırı olmuştur.Açıklanan nedenlerle, davacı vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a/3. maddesi uyarınca İlk Derece Mahkemesi kararının kaldırılmasına, dava dosyasının yeniden görülmesi için mahkemesine gönderilmesine karar verilmiştir.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/3. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 12. HD 2026/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190430300)
 
 Davalılar vekili cevap dilekçesinde özetle; krediyi alan şahıs sigorta süresi içinde öldüğünde dain-i murtehin durumunda olan bankanın sigorta bedelini sigortadan alacağını, sigorta şirketinin hiçbir mazeret beyan etmeden sigorta bedelini “dönülemez yegane lehtar” olan bankaya ödeyeceğini, bankanın ölen sigortalının mirasçılarına başvurması (borç için dava açması, icra takibi yapması) için ön şartın bankanın sigorta şirketine başvurusundan eli boş dönmesi olduğunu, bunun ise imkansız olduğunu, zira sigorta şirketinin bankaya ödeme yapmak zorunda olduğunu, alacaklı bankanın sigorta şirketine karşı yasal yollara başvurmaksızın sigortalının mirasçılarına müracaat ederse TMK 2. maddesindeki dürüstlük kuralına aykırı hareket etmiş olacağını, alınan 275.000,00 TL'lik krediye karşılık bankaya 139.600,00 TL ödeme yapılmasına rağmen icra takibinde 255.000,00 TL talep edildiğini, takipte alacağın mahiyetinin açıklanmadığını, bu nedenle haksız takibe itiraz ederek takibi durdurduklarını savunarak müvekkilleri aleyhine açılan davanın reddine, Aliağa İcra Müdürlüğü'nün 2023/3365 E. sayılı icra takibinin iptaline, davacı banka, müvekkilleri aleyhine haksız ve kötü niyetle icra takibi yaptığından
 takip tutarı olan 255.790,00 TL'nin %20'si yani 51.158,00 TL kötü niyet tazminatının bankadan alınarak veraset ilamındaki payları dikkate alınarak davalılara verilmesine, borcun tamamı alacaklı tarafından tahsil edilmiş olunduğundan sebepsiz kalan ...'ya ait tapunun ....
@@ -56,6 +60,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İzmir BAM 12. HD 2026/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190423600)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, 18/09/2023 tarihinde davacının sigortalısına ait .... plakalı aracın otoyol üzerinde seyir halinde iken otoyola çıkan başıboş hayvana (köpek) çarpması sonucu tek taraflı trafik kazası meydana geldiği gerekçesiyle müvekkili hakkında icra takibi başlattığını, icra takibine ilişkin itirazın iptali davası ikame ettiğini, Turgutlu İcra Müdürlüğünün 2024/46 E. sayılı dosyası kapsamında müvekkili şirket hakkında başlatılan ilamsız icra takibine ilişkin ödeme emrine, borcu bulunmadığından bahisle borca, müvekkil şirketin ikametgâh adresi ve merkezinin “...Mah. ...Cad....Plaza ...Apt.
 
 …
@@ -64,6 +70,8 @@ Somut olayda davacı sigorta şirketi nezdinde kasko sigortası bulunan sigortal
 Başka bir anlatımla, TTK’nın yukarıda anılan hükümleri kapsamında sigortacının halefiyetine dayalı açtığı dava, mutlak ticarî dava olmayıp, dava dışı sigortalı aracın hususi nitelikteki tescil kaydına göre araç sahibi olarak ücretli otoyoldan geçen tüketici, davalı otoyol işleten hizmet sağlayıcı konumunda olup, taraflar arasındaki hukuki ilişki tüketici işlemi niteliğinde ve 6502 sayılı yasa kapsamındadır. Bu durumda görevli mahkeme Tüketici Mahkemesi olacağından inceleme konusu davanın tüketici mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 12. HD 2026/83 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190112500)
 
 …
 
@@ -75,6 +83,8 @@ VİOP piyasasında yapılan işlemler finansal okur yazarlık gerektiren yatır�
 HÜKÜM:Yukarıda açıklanan nedenlerle:Katılma yolu ile davacı ve davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192702500)
 
 Davalı müteveffa ... davaya karşı cevap dilekçesi sunmamış, yargılama sırasında davalının ....07.2019 tarihinde ölümü üzerine mirasçıları .... ... ve ... davaya dâhil edilmiş, dâhili davalı ... vekili duruşmalarda davanın reddini istemiş, diğer dâhili davalı davaya karşı cevap dilekçesi sunmamış, duruşmalara katılmamıştır.
 
@@ -98,11 +108,15 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 3. HD 2026/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187969700)
+
 Yüksek Yargıtay 3.
 Hukuk Dairesi'nin 25.03.2024 tarih ve 2024/83 Esas, 2024/1218 Karar sayılı ilamında gerekçeleri belirtilmek suretiyle kaçak elektrik tutanaklarının aksi sabit oluncaya dek geçerli belgelerden olmadığı, kaçak elektrik enerjisi tüketiminin tespit edilmesinde, ilgili tüzel kişinin tespitini doğru bulgu ve belgelere dayandırması ve tüketici haklarının ihlal edilmemesinin esas olduğu, ispat yükünün kaçak elektrik kullandığı yönündeki tespite dayanarak davaya konu bedeli talep eden şirkete ait olduğu, kaçak elektrik kullanımının çeşitli yöntemlerle yapılabilmesi nedeniyle tespit işlemleri için farklı usuller ve buna bağlı olarak yapılacak çeşitli işlemler öngörüldüğünden her uyuşmazlıkta somut olayın özellikleri ile bildirilen delillerin ayrı ayrı değerlendirilmesi gerektiği, kaçak elektrik kullandığı tespiti üzerine ilgili mevzuat uyarınca tahakkuk ettirilen faturalar nedeniyle yapılan ihtiyati haciz başvurularında; somut olayın özellikleri ile bildirilen delillerden, alacağın ve 2004 sayılı Kanun’un 257 ve devamı maddelerinde öngörülen ihtiyati haciz koşullarının varlığı kanaatine varan mahkemenin, ölçülülük ilkesine uygun düşecek şekilde ihtiyati haciz kararı verebileceğini
 belirtmiştir.Bu noktada ölçülülük ilkesinin niteliği üzerinde durulmasında fayda görülmektedir.Bir hukuk sistemi ancak ilkeler sayesinde korunur, yaşar ve gelişir. İcra hukukunda anayasal ilkeler bakımından gözetilmesi gereken en önemli ilkelerin başında ölçülülük ilkesi gelmektedir. Çünkü cebri icra tedbirlerinin birçoğu temel hak ve özgürlüklere müdahale sonucu doğurmaya elverişlidir. Bu nedenle tedbir ve işlemlerin uygulanması aşamasında ulaşılmak istenen amaca yönelik kullanılan aracın ölçülülüğü önem arzetmektedir.Ölçülülük ilkesi, Anayasa’da belirtilen sınırlama nedenlerine dayanılarak temel hak ve özgürlüklerin sınırlanmasında öngörülen amaç ile sınırlanan hak arasındaki dengeye ilişkindir.
 
 ## İstanbul BAM 12. HD 2026/25 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188434900)
 
 Somut olayda, davacı ... bu yükümlülüğü kapsamında davalı bankaya ödediği 178.849,76-TL nin Tüketici Mahkemesinin kararının zamanaşımı nedeniyle bozulması üzerine sebepsiz kaldığından iadesini davalı bankadan istemiş, ödenmemesi üzerine İstanbul 22. İcra Dairesinin ... esas sayılı takip dosyasında ...2024 tarihinde icra takibi başlatılmıştır. Davacı ... tarafından davalı bankaya 10.07.2019 tarihinde yapılan 178.849,76-TL ödeme yukarıda yazılı hisse devir sözleşmesi gereği olup; sebepsiz zenginleşme teşkil etmemektedir. Yapılan ödemenin sebebi hisse devir sözleşmesinde ki devir sözleşmesindeki yükümlülüğüdür.Ne var ki istinaf dilekçesinde detayıyla anlatıldığı üzere yaşanan süreçte 22.04.2022 tarihli İBK na kadar tüm davalarda zamanaşımı defii red edilmekte iken bu karardan itibaren 10 yıllık zamanaşımı süresi dolduğundan davalar zamanaşamı nedeniyle reddedilmiştir.
 Yargıtay'ca davanın kabulüne ilişkin karar düzeltilerek onanmış iken tashihi karar aşamasında bozulmuş olup dava red kararı ile sonuçlanmış ,kararın onanması ile ... mudisine banka tarafından ödenen bedel ... den talep edilmiş, ... de ödemeyi yapmış ike n karar tashihi karar aşamasında bozularak ödemenin sebebi sonradan ortadan kalkmıştır.Davalı banka bakımından sebepsiz zenginleşmenin doğduğu tarih kararın kesinleşme tarihidir. Bu nedenle geri ödemenin isteneceği tarih hiç bir zaman kararın kesinleşme tarihinden önce olmayacağından bu tarihden evvel başlatılan takip alacağın muaccel olmadan başlatılan takip olacaktır.Bu sebeble vaktiyle yapılan ödeme sebebsiz olmadığından ... nin ödeme tarihinden öncesi için faiz istenemeyeceği gibi ;sebebsiz zenginleşme ödemeye dayanak olan mahkeme kararının ortadan kalktığı tarihin kesinleşme tarihi olarak kabulü gerekir. Bu halde davanın reddine ilişkin karar gerekçesi eksik bulunsa da sonucu itibariyle yerindedir.
@@ -113,6 +127,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 37. HD 2025/3359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185167100)
+
 Dava, İtirazın İptali (Ticari Satımdan Kaynaklanan) talebine ilişkindir.
 
 …
@@ -121,10 +137,14 @@ Uyuşmazlığın 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi i
 
 ## İstanbul BAM 37. HD 2025/3350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185138200)
+
 Bakırköy 13. Tüketici Mahkemesince, "...davacının talebinin zorunlu mali sorumluluk sigortası kapsamında rücuen tazminat alacağı için başlatılan icra takibine yapılan itirazın iptali ile icra inkar tazminatı istemine ilişkin olduğu, sigortalı araç olan ... plakalı aracın kamyon niteliğinde olduğu ve kullanım amacının ticari olduğu,..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 8. Asliye Ticaret Mahkemesi ise, "... davaya konu aracın kamyon niteliğinde olması, davanın niteliğini ticari dava olarak nitelemek için yeterli değildir.
 Davalının tacir olduğuna ilişkin bir kayıt da bulunmayıp, taraflar arasındaki ilişkinin tüketici işlemine dayanması nedeniyle davaya bakmaya görevli mahkeme tüketici mahkemesidir...." gerekçesiyle görevsizlik yönünde karar vermiştir.Dava, davacı sigorta şirketinin, zarar gören üçüncü kişiye ödediği tazminatı, taraflar arasında münakid bulunan zorunlu mali mesuliyet sigorta sözleşmesine istinaden, olay yeri terk sebebine dayalı olarak, davalı sigortalıdan rücuen tahsili talebiyle başlatmış olduğu takibe vaki itirazın iptali istemine ilişkindir.Somut olayda, davacı taraf, ZMMS sigorta poliçesine dayalı olarak olay yeri terk rücu sebebine istinaden sigortalısı olan davalıya karşı açmış olduğu eldeki davada, sigorta sözleşmesine konu konu araç kapalı kasa kamyonet(kullanım şekli ticari) olduğuna göre, davalı sigortalının tüketici konumunda olmadığı, giderek sigorta sözleşmesinin tüketici işlemi niteliğinde bulunmadığı, dolayısıyla tüketici mahkemesinin görevinin mevzu bahis olmadığı görülmektedir.
 
 ## İstanbul BAM 3. HD 2025/3248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187260300)
 
 Davacı vekili dava dilekçesinde özetle; davalının iş yerinde kurumun bilgisi dışında dağıtım sistemine doğrudan bağlantı yaparak kurum kayıtlarında olmayan bir sayaç üzerinden kaçak elektrik kullandığının tespit edildiğini, bu hususun kurum görevlilerince tutanak altına alındığını, davalının kullandığı kaçak elektrik tüketimine karşılık olarak düzenlenen faturaları ödemediğini, bu neden İstanbul Anadolu 8. İcra Dairesinin ... Esas sayılı dosyası ile takip başlattıklarını, borca itiraz edildiğinden takibin durduğunu beyan ederek, itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
@@ -142,21 +162,29 @@ tanımlanan kaçak kullanımı şekline uyan dava konusu 06.11.2019 tarihli kaç
 
 ## İstanbul BAM 37. HD 2025/3056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178749200)
+
 İstanbul Anadolu8. Tüketici Mahkemesince, "... dosyada yer alan fatura ile dava ve cevap dilekçesi içeriğinden dava konusu ... plakalı sigortalı aracın şirket aracı olduğu, bu kapsamda tarafların tüketici sıfatının bulunmadığı, davacının ve davalının 6502 sayılı yasa kapsamında tüketici konumunda olmadığı..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 1.
 Asliye Ticaret Mahkemesi ise, "...uyuşmazlığın taraflar arasındaki sigorta sözleşmesinden kaynaklandığı, UYAP sistemi üzerinden yapılan sorgulama sonucunda davalı sigortalıya ait kazaya karışan ve sigorta sözleşmesine konu olan aracın hususi otomobil olduğunun anlaşıldığı, her ne kadar davalı tarafından aracın kiraya verildiği ve ticari amaçla hareket edildiği savunulmuş ise de davalı tarafından herhangi bir kira sözleşmesi veya ödeme alındığına ilişkin dekont sunulmadığı, yine UYAP sistemi üzerinden yapılan sorgulamada davalının araç kiralama işi yaptığına ilişkin GİB kaydının bulunmadığı, davalı tarafından aracın kiraya verildiğine yönelik savunma yapıldığı davalının ticari amaçla hareket ettiğini ispatlamayacağı ..." gerekçesiyle görevsizlik yönünde karar vermiştir.6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır.
 Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Dava, davacı sigorta şirketinin, zarar gören üçüncü kişiye ödediği tazminatı, taraflar arasında münakid bulunan zorunlu mali mesuliyet sigorta sözleşmesine istinaden, ehliyetsizlik sebebine dayalı olarak, davalı sigortalıdan rücuen tahsili talebiyle başlatmış olduğu takibe vaki itirazın iptali istemine ilişkindir.Somut olayda, davacı taraf ZMMS sigorta poliçesine dayalı olarak ehliyetsizlik sebebine istinaden sigortalısı olan davalıya karşı açmış olduğu eldeki davada, sigortaya konu araç hususi araç olup davalının da tacir sıfatı bulunmadığına göre dayanak sözleşme tüketici sözleşmesi niteliğindedir. Sigortaya konu aracın kiraya verildiği savunmasının görevi etki eden bir yanı bulunmamaktadır.(Emsalen Yargıtay (Kapatılan)17. Hukuk Dairesi'nin 2015/5263 Esas-2018/7645 Karar sayılı kararı) Bu durumda davaya bakmak görevi tüketici mahkemesine ait bulunmaktadır.
 
 ## İzmir BAM 6. HD 2025/2659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177618800)
+
 Somut olayda; Dava, itirazın iptali istemine ilişkindir. Dava konusu ZMM sigorta poliçesine konu ... plakalı Kamyonet tipi araç "Ticari" olarak tescil edilmiştir. 6502 sayılı Kanunda tarif edilen tüketici vasfı yoktur. Taraflar arasındaki uyuşmazlığın tüketici işleminden kaynaklanmadığı anlaşıldığından uyuşmazlığın çözümünde Asliye Ticaret Mahkemesi görevli olduğu sonucuna varılmıştır.
 
 ## İstanbul BAM 3. HD 2025/2623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178611500)
 
 Yapılan tüketim kıyaslamaları doğrultusunda; tutanak öncesi (harici hat çekilerek kullanıldığı iddia edilen dönem) günlük tüketim ortalamaları (45,09 ; 57,81 kwh/gün) ile tutanak sonrası bağlantılar düzel- tildikten sonraki dönem günlük tüketim ortalaması (87,68 kwh/gün) arasında bariz fark bulunmaktadır. Tutanak içeriğinde yer alan kaçak kullanım eylem iddiasının video görseli ile örtüşmekte olması da dikkate alındığında, tutanak tarihi itibariyle harici hat çekilerek kaçak elektrik kullanıldığı sabittir. Tutanak tarihi itibariyle ki davacı tüketimi Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği madde 42-b hükmü doğrul- tusunda kaçak elektrik tüketimidir....'ın talebi ile kanaatim arasındaki tek fark ... tarafından hesaplamalarda dikkate alınan güç değerine ilişkindir. Yukarıda kaçak tahakkuk hesaplamalarında harici hat üzerinde tespit edilen güce ilişkin dikkate alınabilecek değer hususunda ayrı başlık açılarak gerekçeli ve sağlamalı değerlendirme yapıl- mıştır.... elemanlarınca tutanak eki ile tespiti yapılan 25700 watt güç değerli elektrikli cihaz- ların, izlenen CD kaydındaki videoda “işletmede kullanılan tüm cihazlar olduğu” tarafımca tespit edilmiştir.
 Bu duruma rağmen tutanakta sayaç tarafından kayıt edilen 2900 watt gücün varlığı gözetilmeksizin (toplam güçten düşülmeksizin), 25700 watt gücün tamamının harici hat ile kullanılıyormuş gibi hesaplama yapılması yukarıda detayı verilen yönetmeliğin 44/3 md. hükmüne aykırıdır. Yukarıda yapılan sağlama işlemi (ihtilaflı ve ihtilafsız dönemler güç ve tüketim oran kıyaslamaları) doğrultusunda, ... kurumca hesaplamalarda 13680 watt değerin dikkate alınabileceğine kanaat getirilmiştir.Yukarıda tutanak tarihi itibariyle yürürlükte bulunan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin ilgili hükümleri huzurdaki dava konusu tutanak için tek tek uyarlanmış olup davacının 104.538,86 TL. kaçak + 42.771,61 TL. kaçak ek tahakkuku olmak üzere toplam 147.310,47 TL.
 Kaçak tahak- kukundan sorumlu tutulabileceği, borçlunun 129.410,45 TL. menfi tespit talebi olabileceği yönünde görüş ve kanaat belirtilmiştir.Kök rapora itirazlar ve birleşen dava yönünden düzenlenen ek raporda;Birleşen İstanbul 19 ATM 2023/495 E. sayılı dosya incelendiğinde,H/... seri nolu 18.10.2022 tarihli tutanağa dayalı olarak kaçak tahakkuk bedelinin öden- memesi nedeniyle ... tarafından ... adına Bakırköy 13.İcra Müdürlüğü'nün ...E. sayılı dosya ile başlatılan itirazın iptali davası olduğu anlaşılmaktadır. Harca esas değer, işlemiş faiz + KDV si dahil 281.618,88 TL. olarak belirlenmiştir.Asıl ve birleşen dosyalara konu tutanaklar aynı olduğundan taraf vekillerinin itirazlarını değerlendirme gereği duyulmuştur.
 
 ## İstanbul BAM 3. HD 2025/2604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178330400)
 
 Yukarıda belirtilmiş olduğu üzere, haksız fiile dayalı davalarda alacağın haksız fiil tari- hinde muaccel olacağından, koşulların bulunması halinde "ölçülülük ilkesi" de nazara alınarak talep edilen alacağın tamamı üzerine olmasa da, bir miktar alacak için ihtiyati haciz kararı verilebileceği tartışmasızdır.Dosya kapsamından;1- ... çalışanları tarafından davalının "Yayla Mah. Kamer Sk. ... Giriş Kat Sultan- gazi /İstanbul" adresinde 06.04.2024 tarihinde yapılan kontroller sonucu, "Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği Md.42/1-c uyarınca kofradan harici hat çekmek ve ilgili harici hattın ucuna kontaktör koymak suretiyle" kaçak elektrik kullanıldığı tespit edilmekle görevliler tarafından davalı adına H/ ... seri numaralı kaçak elektrik tespit tutanağı düzenlendiği, (tespit anında davalının hazır olmadığı, hazır olan ... 18 yaşından küçük olduğu için imzasının alınmadığı)2- Tutanak gereğince, borçlu adına 25.04.2024 son ödeme tarihli 183.035,54 TL ve 25.04.2024 son ödeme tarihli 711.786,38 TL bedelli faturanın tahakkuk edildiği,3- Faturalar son ödeme tarihinde ödenmediğinden İstanbul 26.
 İcra Müdürlüğü ...Esas sayılı dosyası üzerinden icra takibi başlatılarak, 894.911,92 TL kaçak tüketim bedeli + 29.830,39 TL gecikmiş gün faizi + 5.966,08 TL faizin KDV'sinden ibaret toplam 930.708,39 TL alacağın tahsilinin talep edildiği,4- Borçlunun, 30.05.2024 tarihli dilekçesi ile her hangi bir açıklamaya yer vermeksizin "tarafıma gönderilen ödeme emrine, borca, faize ve tüm ferilerine itiraz ediyorum" şeklinde beyanda bulun- duğu, İcra Müdürlüğü'nce takibin durdurulmasına karar verildiği,5- Davadan önce başvurulan arabuluculuk sürecinin anlaşmazlık ile sonuçlandığı,6- itirazın iptali talebiyle eldeki davanın açıldığı anlaşılmaktadır.Neticede, takibe konu alacağın varlığı ve miktarının yargılama aşamasında sunulan deliller ve bilirkişi raporuyla belirleneceği tartışmasız ise de, ibraz olunan kayıtlara göre davalı yö- nünden "yaklaşık ispat"ın sağlandığı ve ihtiyati haciz şartlarının oluştuğu değerlendirilmiştir.Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda vakıa ve hukuki değer- lendirme noktasında, usul ve esasa aykırılık tespit edilmekle, davacının istinaf başvurusunun kabu- lüne, tespit edilen eksiklik yeniden aşağıdaki şekilde ara karar tesis etmek
@@ -170,8 +198,12 @@ gerekmiştir.
 
 ## İzmir BAM 6. HD 2025/2443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171246500)
+
 Somut olayda; Dava, itirazın iptali istemine ilişkindir. Davacı sigorta şirketi kazaya karışan ve ZMM sigortası olan aracın hasarından dolayı ödediği miktarı, kaza tarihinde olay yerinden ayrılan davalı sigortalısından rücuen tahsilini istemiştir. Kazaya karışan aracın hususi araç olduğu, ticari olmadığı, davalının da tacir olmadığı gözetildiğinde uyuşmazlığın Asliye Hukuk Mahkemesince (Tüketici Mahkemesi Sıfatıyla) görülüp sonuçlandırılması gerekir.
 
 ## İzmir BAM 6. HD 2025/2365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172254500)
 
 Somut olayda; Dava, ZMSS ile sigortalı olan ..... plakalı aracın yaptığı kaza neticesinde karşı tarafa ödenen bedelin rücuen tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir. Davalı adına kayıtlı olan....plakalı araç ile ..... ile ..... plakalı araçlar arasında meydana gelen trafik kazası neticesinde,.... plakalı aracın ZMSS ile davacı sigorta şirketine sigortalı olması nedeniyle karşı araç ..... plakalı araç için rücu neticesinde davacı tarafça tazminat ödendiği, ödenen bedelin davalı sigortalıya rücuen tahsili için icra takibi başlatıldığı anlaşılmıştır. Taraflar arasında sigorta poliçesi bulunmaktadır. Sigortalı aracın ruhsata göre kullanım amacı "hususi" olarak kayıtlıdır. O halde dava sigortacı ile sigortalısı arasındadır. Taraflar arasında sigorta sözleşmesi bulunduğundan tüketici işlemi bulunmaktadır. Uyuşmazlığın tüketici mahkemesinde görülmesi gereklidir.

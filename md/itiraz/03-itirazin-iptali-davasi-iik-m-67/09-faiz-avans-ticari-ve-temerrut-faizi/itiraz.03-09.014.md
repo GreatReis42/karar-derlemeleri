@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042189700)
+
 Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Yukarıda yer alan bilgilerden de anlaşılacağı üzere; davalı hakkında 79.
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 5. Asliye Ticaret Mahkemesi'nin, 2019/646 Esas, 2021/105 Karar sayılı ve 16/02/2021 tarihli kararının HMK'nin 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2024/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010022900)
 
 DELİLLER: İstanbul ....İcra Müdürlüğü'nün ... esas sayılı takip dosyası incelendiğinde; davacı tarafından 27/07/2018 tarihinde dava dışı ... A.Ş., ... Tic. A.Ş., ...A.Ş., ...Anonim Şirketi ile davalılar ... aleyhlerine 4.809.136,31 TL asıl alacak, 18.973,03 TL işlemiş temerrüt faizi ve 3.972,94 TL ihtarname masrafı olmak üzere 4.832.082,28 TL toplam alacağın asıl alacağa takip tarihinden itibaren işleyecek % 72 temerrüt faizi ile birlikte tahsili istemli ilamsız icra takibi başlatıldığı, takip sebebi olarak Faktoring Sözleşmesi alacağı ve Beyoğlu .... Noterliğinin 25/07/2018 tarihli, ... Yevmiye numaralı ihtarnamesinin gösterildiği, fakat davalıların İİK'nun 66. maddesi uyarınca itiraz ederek takibi durdurduğu, itirazın iptali davasının İİK'nun 67. maddesinde belirtilen ve hak düşürücü nitelikte olan 1 yıllık süresi içinde açıldığı tespit olunmuştur. İcra dosyasına sunulan 26/07/2013 tarihli Faktoring Sözleşmesi incelendiğinde; davacı şirket ile ... Anonim Şirketi arasında imzalandığı, dava dışı ...Tic. A.Ş., ... A.Ş., ... Tic. A.Ş., ... A.Ş.
 İle davalılar ... adlarının müteselsil kefiller olarak sözleşmeye yazıldıkları tespit edilmiştir.Dosyaya sunulan 01/08/2017 tarihli "Ek Sözleşme" başlıklı sözleşme örneği incelendiğinde; 26/07/2013 tarihli Faktoring Sözleşmesinin tarafları arasında imzalandığı, 26/07/2013 tarihli sözleşmenin ayrılmaz bir parçası olduğunun belirtildiği, işbu sözleşme ile faktoring hacmini 5.000.000,00 TL artırıldığı ve azami faktoring hacminin 10.000.000,00 TL olduğunun kararlaştırıldığı, yine tarafların ve aynı kefillerin adlarının ve imzalarının mevcut olduğu tespit edilmiştir.Mahkemece Adli Belge İnceleme uzmanı ... alınan 30/09/2019 tarihli tarihli bilirkişi raporunda: "İnceleme konusu26.07.2013 tarihli, ... A.Ş. ile ... Tic. A.Ş. arasında imzalanmış Faktoring Sözleşmesi aslının 10.
@@ -49,6 +53,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## İstanbul BAM 14. HD 2024/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022542400)
+
 10.05.2019 tarihli bilirkişi heyet raporunda; taraflar arasındaki sözleşmede öngörülmüş olan prim oranlarının (prim sisteminin) tek taraflı olarak değiştirilmesine ilişkin olarak sözleşmenin 6.2 nolu maddesinde davalıya tanınmış olan hak kullanılmak suretiyle davalı tarafından prim sisteminde (prim oranlarında) yapılmış olan değişikliğin MK.md.2 anlamında hakkın kötüye kullanılması oluşturduğu, bu nedende geçersiz olduğu; dolayısıyla, huzurdaki itirazın iptali davasına konu fatura içeriklerindeki, Ekim 2012 -Mayıs 2014 tarihieri aralığındaki 20 aylık sözleşme dönemine ilişkin olarak davacının talebe hak kazandığı hakkediş alacakların sözleşmede öngörülmüş olan prim sistemine (eski sisteme) göre hesapilanması gerektiği; yapılan hesaplama neticesinde, huzurdaki itirazın iptali davasına konu fatura içeriklerindeki Ekim 2012 - Mayıs 2014 tarihleri ara dönemine ilişkin olarak davacının davalıdan, takip 397.955,00 TL tutarında hakkediş alacağı bulunduğu; davacının davalıyı 14.05.2014 tarihli ve ... yevmiye sayılı ihtarnamesi ile temerrüde düşürmüş olduğundan, bu ihtarnamenin tebliğ edildiği 16.05.2014 tarihinden sonra davalıya verilen 7 günlük süre sonu olan 23.05.2014 tarihinden takip
 tarihi olan 02.09.2016 tarihine kadar, talep gibi ticari faiz (avans faizi) oranı üzerinden işlemiş 95.362,01 TL temerrüt faizi alacağının bulunduğu; Davacının takip tarihi ile toplam alacağının ; Asil alacak 298.540,00TL fatura alacağı İşlemiş faizi 71.539,18 TL Asıl alacak 99.415,00TL fatura alacağı İşlemiş faiz 23.822,83 TL Toplam: 493.317,01TL olduğu, icra flas Kanunu 67/2 maddesi uyarınca davacının davalıdan icra inkar tazminatı hak edebileceği konusunda mahkemece karar verildiği takdirde %20 üzerinden hesaplanacak İİK tazminat miktarının 98.663,40 TL olduğu belirtilmiştir.
 
@@ -57,6 +63,8 @@ tarihi olan 02.09.2016 tarihine kadar, talep gibi ticari faiz (avans faizi) oran
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2024/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027865600)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, Genel Kredi Sözleşmelerinin çerçeve sözleşmeler olduğu, sözleşmeye istinaden birden çok kredi verildiğini, borçluyu ve kefilleri ağır şartlara tabi tuttuğunu, icra takip dosyasındaki alacak kalemlerinin haksız ve hukuka aykırı olduğunu, davacı ile müvekkili arasında imzalanan kefalet sözleşmesinin yasal unsurları barındırmadığından geçersiz olduğunu, kefalet sözleşmesinde kefilin sorumlu olacağı azami kefalet limitinin gösterilmesinin şart olduğunu, müvekkilinin kefaletine eşinin rızasının bulunmadığını, müvekkilinin sorumlu olduğu azami miktarın da yer almadığını ve yine kefalet tarihinin de kredi sözleşmesinde bulunmadığını, bu nedenle kefalet sözleşmesinde yer alması gereken yasal unsurları taşımadığını, kendi el yazısı ile yazılmış beyanının da bulunmadığını ve kefaletin geçersiz olduğunu, takipte müvekkili aleyhine fahiş ve hukuka aykırı olarak faiz işletildiğini, kefaletin var olduğu kabul edilecek olsa dahi, müvekkilinin ancak kredi limiti ile sınırlı olmak üzere ve ayrıca kendi termerrüdünün sonuçlarından sorumlu tutulabileceğini, fahiş faiz talep edildiğini, asıl borçludan kanunen talep edilemeyen
 alacağın, kefilden de talep edilemeyeceğini, asıl borçlu tarafından 26.03.2019 tarihinde konkordato talebinde bulunulduğunu ve 29.03.2019 tarihinde şirkete 3 ay süreyle geçici mühlet verildiği, mühlet bitiminde 2 ay süreyle uzatıldığını ve 28.08.2019 tarihinde 1 yıllık kesin mühlet kararı verildiğini, 10.03.2021 tarihi itibariyle de konkordato tasdik kararı verildiğini, asıl borçlu hakkında verilen konkordato kararı uyarınca, davacı bankanın işbu davaya konu takip alacağının tamamına, konkordato geçici mühlet kararının konkordato kesin mühlet kararını doğuracağı ve faiz işlemesinin duracağını, kredi sözleşmesinin asıl borçlusundan kanunen talep edilemeyen alacak miktarının, kredi sözleşmesinin kefilinden talep edilmesinin yasaya aykırı olduğu, borçlu şirkete kanunen başlatılamayan icra takibinin müvekkiline yönlendirilmesinin hukuka aykırı olduğunu belirtilerek, davanın reddini istemiştir.
@@ -80,6 +88,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İzmir BAM 11. HD 2024/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999988100)
+
 Davalı Kooperatif yönünden ise; dava ve dava konusu icra takibinin davalı kooperatif yönünden dayanaksız olduğunu, davacının gerek icra takibinde ve gerekse davada talep ettiği para için şimdiye kadar ödenen üyelik ücreti dediğini, yani talebin dayanağının ödenen üyelik ücretleri olduğunun belli olduğunu, ancak davacı halen kooperatifin üyesi olduğunu, yani kooperatiften çıkmamış ya da çıkarılmadığını, dolayısı ile kooperatif üyesinin hakkında bir çıkarılma kararı ya da irade çıkma beyanı/kararı olmadığı sürece ödediği kooperatif üyelik bedellerini kooperatiften talep edebilmesi mümkün olmadığını, öte yandan delillerde belirttikleri 08/05/2017 tarihli Kooperatif Olağan Üstü Genel Kurul Toplantısının 3 nolu bendinde ... ada ... parseldeki inşaatın halen bulunduğu kaba inşaat haliyle satılmasına ve bu konuda genel kurula yetki verilmesine karar verildiğini, anılı genel kurul kararı iptal edilmediğini, yine davacı yanın anılı genel kurulda sahte vekaletle işlem yapıldığı iddiasının da gerçek dışı olduğunu savunarak davanın reddine ve takibin iptaline karar verilmesini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının davalı kooperatiften mahkemece benimsenen bilirkişi raporuyla da tespit edildiği üzere alacaklı bulunduğu, davacının bu alacağın tahsili için giriştiği ilamsız icra takibine davalı kooperatif tarafından haksız bir şekilde itiraz edildiği, diğer davalı ...'ün ise bir dönem davalı kooperaitif yetkilisi olduğu, davacı ile düzenlenen taahhütname ve diğer borç doğurucu işlemleri kooperatif başkanı sıfatıyla imzaladığı, dolayısıyla kendi şahsı adına herhangi bir işlem tesis etmediği ve davalı kooperatif adına hareket ettiği, bu itibarla davacının davalı ...'den herhangi bir alacağının bulunmadığından davalı ... yönünden reddine, davanın davalı Kooperatif yönünden kabulü ile davalının İzmir 14.
@@ -94,6 +104,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 13. HD 2024/399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009442800)
+
 Davacı bankanın İstanbul ... İcra Müdürlüğünün ... Esas dosyasında takip tarihi itibariyle diğer davalı ...'dan temerrüt tarihi olan 19/01/2022 tarihi itibariyle ... referanslı krediden 333.690,98 TL asıl alacak ,1790,80 TL işlemiş faiz , 89,54 TL gider vergisi ile birlikte 335.571,43 TL alacağının hesaplandığı ve ... NOLU KREDİ'den 50.454,10 TL asıl alacak 270,77 TL işlemiş faiz ve 13,53 gider vergisi olmak üzere toplam 50.738,40 TL borcunun bulunduğu; her iki kredi için ise ödenmeyen borç toplamının kefil yönünden 386.309,72 TL olduğu sonucuna ulaşılmıştır. Bilirkişi raporunda bu tarihten itibaren gecikme faizi olan 27,60 oranı üzerinden takip sürecinin devam etmesi gerektiği belirtilmiştir. Bilirkişi raporu ile de müvekkil bankanın davalı borçlulardan olan alacakları tespit edilmiştir.
 " Muacceliyet ile temerrüt farklı kavramlar olup hukuki sonuçları da birbirinden farklı olduğunu, hesabın katı ihtarnamesinin tebliği temerrüdün başlangıcı yönünden hüküm ifade edeceğini ihtar ve ihtarın tebliği temerrüt faizinin hesabında dikkate alınması gerekli bir durum olduğunu, bu nedenle hiçbir şekilde davalıların asıl borçtan ve akdi faiz ile masraflardan sorumlu olmayacağını, zira kat ihtarında belirtilen sürenin bitimi beklenmeden takip başlatılması durumunda muacceliyet tarihinin takip tarihi olduğu yargıtay kararlarının tümünde içtihat haline geldiğini ancak yerel mahkeme tarafında bu husus göz ardı edilerek itirazın iptali davasının tümden reddine karar verilmesinin usul ve yasaya açıkça aykırılık teşkil ettiğini, Genel kredi sözleşmesinden kaynaklanan alacakların hesabın kat edildiği tarih itibariyle muaccel hale gelecekleri, muacceliyet için kat ihtarının tebliğine dahi gerek olmadığı,kat ihtarının tebliği beklenmeden takip açılması durumunda muacceliyet tarihinin takip tarihi sayılacağı ; kat ihtarının tebliğinin ancak muhatap borçlu ya da kefiller için yalnızca takip öncesi faiz durumunu etkilediği hiçbir şekilde asıl alacak ve akdi faiz kalemlerinin muacceliyet
 durumunu etkilemediğini,( Yargıtay 19. H.D 13.02.2014 tarih, 2013/18783 E., 2014/2861 K., 28.02.2017 tarih, 2016/13881 E., 2017/1590 K. Yargıtay H.G.K 24.05.2017 tarih 2017/19-815 E., 2017/1007 K.
@@ -103,6 +115,8 @@ durumunu etkilemediğini,( Yargıtay 19. H.D 13.02.2014 tarih, 2013/18783 E., 20
 MUHALEFET ŞERHİ Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkin olup …
 
 ## Ankara BAM 27. HD 2024/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030919200)
 
 Davacı vekili özetle; müvekkilinin... ile yaptığı sözleşme gereğince üstlendiği ürünü temin için 22.02.2016 tarihinde davalıdan iki adet konsantrik redüksiyon cinsi ürün talep ettiğini, davalının 25.02.2016 tarihinde teklif formu gönderdiğini, müvekkili tarafından formu imzaladığını ve iş bedelinin banka kanalıyla davalıya ödendiğini, davalının ürünleri 09.05.2016 tarihinde... ambarına gönderdiğini, aynı tarihte ürünlerin dikişli tip olduğu, giriş-çıkış iç çaplarının istenilen ölçülerde olmadığı, giriş çıkışların dairesel olmadığı tespit edilerek tutanak tutulduğunu ve ürünlerin kabul edilmediğini, müvekkilinin aynı gün ürünlerin iade edileceğini belirterek ilk teklifteki şartlara uygun ürünleri 30 gün içerisinde teslim etmesini e-posta yoluyla talep ettiğini, müvekkilinin teklifi açık olmasına rağmen davalının WELDED yazmak suretiyle müvekkilini hataya düşürdüğünü, ürünlerin 10.05.2016 tarihli sevk irsaliyesi ile iade edildiğini, iade faturası düzenlendiğini, davalının iade faturasına kötüniyetle itiraz ettiğini, müvekkili tarafından 31.05.2016/7153 yevmiye numaralı ihtarnameyle iş bedelinin iade edilmesinin talep edildiğini, 2016/18991 sayılı icra takibinin haksız itiraz sonucu
 durduğunu öne sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
@@ -121,7 +135,9 @@ davacı tarafın 30.05.2016 tarihli ihtarnamesine davalı tarafça 10.06.2016 ta
 
 ## İstanbul BAM 43. HD 2024/265 K.
 
-İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "..Alınan ek rapor ile bilirkişinin kök rapordaki hatasını düzelttiği, belirlenmekle ve alınan raporun dosya kapsamına, delil durumuna uygun, denetime elverişli olduğu tespit edilmekle anılan ek rapor mahkememizce de hükme esas alınmıştır. Davalılardan ... yargılama sırasında vefatı nedeniyle yargılamaya mirasçılarının dahil edilmesi suretiyle devam edilmiş ancak mirasçılarından üçünün mirası reddetmesi nedeniyle mirasçılarından Mine Aydın hakkında hüküm kurulmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014931500)
+
+İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "..Alınan ek rapor ile bilirkişinin kök rapordaki hatasını düzelttiği, belirlenmekle ve alınan raporun dosya kapsamına, delil durumuna uygun, denetime elverişli olduğu tespit edilmekle anılan ek rapor mahkememizce de hükme esas alınmıştır. Davalılardan ... yargılama sırasında vefatı nedeniyle yargılamaya mirasçılarının dahil edilmesi suretiyle devam edilmiş ancak mirasçılarından üçünün mirası reddetmesi nedeniyle mirasçılarından ... hakkında hüküm kurulmuştur.
 
 …
 
@@ -138,6 +154,8 @@ Euro cinsi kredi için temerrüt tarihine kadar %9 oranında akdi faiz uygulanı
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019617600)
 
 Dava; ticari satım sözleşmesine dayalı fatura alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

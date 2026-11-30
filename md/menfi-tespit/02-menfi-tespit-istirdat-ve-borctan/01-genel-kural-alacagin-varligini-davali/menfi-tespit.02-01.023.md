@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/1570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960409300)
+
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 6.Asliye Ticaret Mahkemesi'nin 28/10/2021 tarih ve 2021/319 Esas - 2021/972 Karar sayılı kararıyla; "...İİK'nın 72. maddesi uyarınca açılan menfi tespit davalarında ispat yükü kural olarak, takip alacaklısı olan davalıya aittir. Menfi tespitin konusu kambiyo senedinden dolayı borçlu olmadığının tespiti olması halinde ise ispat yükü senedin bedelsiz olduğunu iddia eden tarafa yani davacıya aittir.
 
 …
@@ -34,6 +36,8 @@ Davaya konu icra dosyasının alacaklısının dava dışı ... olup, davacı ta
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/1496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975480900)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davaya konu ... çek nolu , ... çek nolu, ... çek nolu ... çek nolu çekler yönünden davanın konusuz kalması nedeniyle bu çekler yönünden KARAR VERİLMESİNE YER OLMADIĞINA, Davaya konu (9) adet çek yönünden ise; sübuta ermeyen davanın REDDİNE, Davacı ... Ltd.Şti.yönünden taraf ehliyeti bulunmadığından davanın USULDEN REDDİNE," karar verilmiştir.
 
@@ -71,6 +75,8 @@ Somut olayda, davacının, takibe konu bonoyu eniştesinin tahliyesinin sağlanm
 
 ## İstanbul BAM 13. HD 2023/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940474000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 02/02/2021 tarih ve 2019/884 Esas - 2021/89 Karar sayılı kararında; "Dava, davalı tarafından davacı aleyhine İstanbul Anadolu ... İcra Müdürlüğünün ...
 
 …
@@ -92,6 +98,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 13. HD 2023/1429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940492700)
+
 Dava, çek nedeniyle borçlu olmadığının tespiti talebine ilişkindir.
 
 …
@@ -107,6 +115,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 61
 
 ## İstanbul BAM 44. HD 2023/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978529200)
+
 Ltd Şti arasında mal veya hizmet alımına dayalı olarak ticari ilişki olduğunu gösteren bir işlem bulunmadığı, davacının defterlerinde dava konusu edilen 25.02.2013 tarih, 25.000,00 TL tutarındaki ... çek bedelinin yer almadığı belirtilmiştir. Davanın konusu menfi tespit davası olup, takibe konu çeklerden ... Bankası Bağcılar şubesine ait 20.12.2012 tarih 42.000,00 TL bedelli çekteki keşideci imzasının davacıya ait olmadığı, Adli Tıp Kurumuna ait raporda tespit edildiği, imzaya itirazın mutlak itirazlardan olup herkese karşı ileri sürülebileceğinden mahkemece bu çek yönünden menfi tespit davasının kabulüne karar verilmesi gerekir iken reddine karar verilmesi yerinde görülmemiş, davalılar çekteki imzanın davacıya ait olmadığını bilecek durumda olmadıklarından, davacı lehine kötüniyet tazminat talebinin reddi gerektiği kanaatine varılmıştır. Dava konusu diğer çek ... Sefaköy merkez şubesine ait 25.02.2013 tarihli 25.000,00 TL bedelli çekteki imzanın davacı keşideciye ait olduğu, davacı tarafından çekin lehtarı ... Ltd. Şti'den herhangi bir hizmet ve mal almadığını ileri sürüldüğü anlaşılıyorsa da; çekin ödeme aracı olduğu, çekin ... Ltd.
 Şti.'ne verilmekle, çekin karşılığının alındığına karine teşkil ettiği, davalı alacaklı tarafın çekin hangi ticari ilişki nedeniyle verildiğini ve karşılığının ödendiğini ispatla yükümlü olmadığı, kaldı ki davalı tarafın ticari defter kayıtlarına göre davacıdan alacaklı göründüğü, karinenin aksini davacı tarafın ispat etmesi gerektiği, bu hususta davacı tarafça delil sunulmadığı, davacı tarafça borçlu bulunmadığı ispat edilemediğinden her iki davalı yönünden bu çek yönünden davanın reddine dair verilen karar isabetlidir. Tüm bu nedenlerle davacının istinaf başvurusunun 6100 sayılı HMK 353/1-b/2 maddesi gereğince kısmen kabulüne, Yargıtay içtihatları uyarınca karar bölünemeyeceğinden mahkeme kararının tümden kaldırılmasına, -Davacının İstanbul .... İcra Müdürlüğü'nün ... E. sayılı dosyasında takibe konu ... Bankası Bağcılar Şubesine ait 42.000,00 TL bedelli 20.12.2012 keşide tarihli çek yönünden davalılara borçlu olmadığının tespitine, davacının tazminat talebinin reddine -Takibe konu ...
 
@@ -115,6 +125,8 @@ Sefaköy Merkez şubesine ait 25.000,00 TL bedelli 25.02.2013 keşide tarihli ç
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile, 2- İstanbul 5. Asliye Ticaret Mahkemesinin 22/10/2019 tarih, 2015/833 E., 2019/1048 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988394700)
 
 …
 
@@ -133,6 +145,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 44. HD 2023/1232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952999700)
+
 Dava, menfi tespit ve çek istirdat istemine ilişkindir.
 
 …
@@ -148,6 +162,8 @@ Ambalaj) arasında yasa hükümlerine uygun akdedilen Faktoring Sözleşmesi kap
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf isteminin, davacılar vekilinin katılma yoluyla istinaf isteminin KISMEN KABULÜ ile, 2-İstanbul 15. Asliye Ticaret Mahkemesinin 17/12/2018 tarih, 2014/104 E. 2018/1336 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2023/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975387300)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davacı yüklenici davalı ile aralarında yapılan eser sözleşmesi kapsamında işi teslim etmesine rağmen, iş sahibi tarafından hakkında takip başlatıldığını bu sebeple takip sebebiyle borçlu olmadığının tespitini ve takibin durdurulması ile icra veznesine giren paranın davalıya ödenmemesini talep etmiştir. Mahkemece; 28.04.2023 tarihli ara karar ile takibe konu faturalara ilişkin hizmetin ayıplı olup olmadığı hususunun ispat külfetinin davalı üzerinde olması ve menfi tespit talep edilen faturalara ilişkin hizmetin yerine getirildiğine ilişkin mail içerikleri, faturalar vs. belgelerle yaklaşık ispatın yerine getirildiği gerekçesiyle ihtiyati tedbir talebinin kısmen kabulü ile 56.878,18 TL üzerinden hesaplanacak %15 teminat mukabilinde dosya davacısı tarafından İstanbul Anadolu ... İcra Müdürlüğünün davalının alacaklı olduğu ... Esas sayılı dosyasına yapacağı ödemenin İ.İ.K. 72/3 maddesi uyarınca icra veznesine yatırılan paranın alacaklıya ödenmemesine ve İİK 72/2.maddesi uyarınca takibin durdurulması talebi reddedilmesine yönelik karar verildiği görülmüştür.
 Davalı vekili tarafından yapılan itiraz sonucu mahkemece yapılan değerlendirmede, takibe konu faturalara ilişkin hizmetin ayıplı olup olmadığı hususunun ispat külfetinin davalı üzerinde olması ve menfi tespit talep edilen faturalara ilişkin hizmetin yerine getirildiğine ilişkin mail içerikleri, faturalar vs. belgelerle yaklaşık ispatın yerine getirildiği gerekçesiyle davalı vekilinin ihtiyati tedbir kararına yaptığı itirazın reddine karar verildiği görülmüştür. Davalı vekili istinafında; takibin ilerlemesine engel bir karar verildiğini, mevcut hizmetin ayıplı olduğunu, hizmeti ayıpsız şekilde yerine getirildiğine dair yaklaşık ispat kuralı sağlanmadığını belirterek kararın kaldırılmasını talep etmiştir. İİK'nın 72/3. maddesi gereğince; icra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak borçlu, gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir.

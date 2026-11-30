@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2023/5752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917453500)
+
 Uyuşmazlık, dava şartı olarak arabulucuya başvuru şartının gerçekleşip gerçekleşmediği, davacı vekilince arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin dosyaya ibraz edilmemesi hâlinde bu belgelere UYAP ile oluşturulan elektronik ortamdan ulaşılabilmesi ve kesin süreden sonra sunulması nedeniyle dava dilekçesindeki beyanın yeterli olup olamayacağı konularına ilişkindir.
 
 7036 sayılı Kanunu'nun "Dava şartı olarak arabuluculuk" kenar başlıklı 3 üncü maddesinin birinci fıkrası şöyledir:
@@ -39,15 +41,21 @@ Yönetmelik'in "Dava şartı olarak arabuluculuğa başvuru" kenar başlıklı 2
 
 ## Yargıtay 6. HD 2023/1338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908240600)
+
 Davacı vekilinin temyiz itirazları yönünden; 7036 Sayılı İş Mahkemeleri Kanunu’nun 3. maddesi ‘(1)Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır.(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir. (3) İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat ile bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz.’ şeklinde düzenlenmiştir.
 İş bu maddenin üçüncü fıkrası uyarınca; iş kazaları veya meslek hastalığından kaynaklanan maddi ve manevi tazminat davaları ile bu konulara ilişkin tespit, itiraz ve rücu davalarında arabuluculuk yoluna gidilmesi zorunluluğu aranmamaktadır. Eldeki dava iş kazasından kaynaklanan rücuen tazminat davasıdır. Bu nedenle mahkemece, birleşen davanın arabuluculuk dava şartı yokluğu nedeniyle reddedilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
 
 ## Yargıtay 9. HD 2022/4837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765794100)
+
 İnceleme konusu uyuşmazlıkta, ... Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulu tarafından, “arabuluculuk son tutanak aslının veya arabulucu tarafından onaylı suretinin mahkeme tarafından verilen bir haftalık kesin süre içerisinde ibraz edilmemesinin davanın dava şartı yokluğundan usulden reddine karar verilmesine sebebiyet verip vermeyeceği” noktasında farklı bölge adliye mahkemesi kararları arasındaki uyuşmazlığın giderilmesine dair talep Dairemize iletilmiş ise de, ...
 Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulunca aynı konuya ilişkin talep Dairemize daha önce iletilmiş ve Dairemizin 17.06.2020 T, 2020/932 E, 2020/5773 K. sayılı kararı ile “taraf veya vekillerinin 7036 sayılı Kanun’un 3/2. maddesi mucibince ‘arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini’ elden veya UYAP sistemi üzerinden dosyaya ibraz etmemesi halinde, bu belgelere UYAP sistemi üzerinden erişebilme imkânının olmasının sonuca etkisinin bulunamayacağı, bu durumda davanın dava şartı yokluğunda usulden reddinin gerekeceği; taraf veya vekillerinin arabuluculuk son tutanak fotokopisinin/suretinin dosyaya sunmasının yeterli olmadığı, 7036 sayılı Kanun’un 3/2. maddesi mucibince bu tutanağın aslının veya onaylanmış bir örneğinin elden veya UYAP sistemi üzerinden dosya ibrazının gerektiğine ve uyuşmazlığın bu şekilde giderilmesine” karar verilmiştir. Başvuru konusu uyuşmazlık hakkında Dairemizce daha önce karar verilmiş olduğundan, aynı uyuşmazlık ile ilgili olarak yeniden bir verilmesi söz konusu değildir.
 
 ## Yargıtay 9. HD 2021/15254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708222100)
 
 Kanun yararına temyize konu edilen uyuşmazlık, ıslah dilekçesi ile talep edilen kıdem tazminatı alacağı yönünden dava şartı arabuluculuk yoluna başvurulması gerekip gerekmediği noktasında toplanmaktadır.
 
@@ -74,10 +82,14 @@ Görevli veya yetkili mahkemede devam eden dava, dava şartı arabuluculuk kapsa
 
 ## İstanbul BAM 12. HD 2026/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205048000)
+
 TBK'nın 447/2 maddesinde; sözleşme haklı bir sebep olmaksızın işveren tarafından veya işverene yüklenebilen bir nedenle işçi tarafından feshedilirse, rekabet yasağının sona ereceği düzenlenmiştir. Rekabet yasağı sözleşmesinde, "Çalışan, rekabet etmeme borcuna aykırı davranır ise işverene, son brüt ücreti üzerinden hesaplanacak 12 (on iki) aylık ücretinin toplamı kadar cezai şart öder."hükmünü havidir.
 Ancak somut olayda; iş akdinin işveren tarafından haklı bir neden gösterilmeden feshedildiği, böylelikle rekabet yasağının sona erdiği belirlenmektedir.Davalı vekili arabulucu tutanağının sunulmadığını iddia etmekte ise de dava dilekçesi ekinde sunulduğu gibi, uyap sisteminde dosya kapsamında mevcut olduğu anlaşılmakla arabulucu son tutanağının sunulmadığı , rekabet yasağı sözleşmesinin geçersiz olduğuna ilişkin istinaf nedeni yerinde değildir.Açıklanan nedenlerle, TBK'nın 447/2 maddesi hükmü gereği davalı işçinin rekabet yasağı işveren tarafından haklı bir sebep gösterilmeden fesih edildiği anlaşılmakla kararlaştırılan rekabet yasağı taahhüdü sona erdiğinden bu gerekçeyle davanın reddine karar verilmesi gerekirken kabulüne karar verilmesi yerinde görülmemiş, davacı vekilinin istinaf başvurusu haklı bulunduğundan kararın kaldırılmasına, yapılan hata nedeniyle yeniden yargılama yapılması gerekmediğinden yeniden karar verilerek davanın reddine karar verilmiştir.
 
 ## İstanbul BAM 45. HD 2024/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026463100)
 
 İSTİNAF SEBEPLERİ Davacı vekili yasal süresi içinde sunmuş olduğu istinaf dilekçesinde özetle; davanın iş kazasından kaynaklandığı ve iş kazası davalarında arabuluculuğa başvurma zorunluluğunun bulunmadığı, kabul anlamına gelmemekte birlikte zorunlu arabuluculuk kapsamında olduğu düşünülse dahi mahkemece arabuluculuk sürecinin işletilmesi için süre verilmesi gerektiği belirtilmiştir .
 

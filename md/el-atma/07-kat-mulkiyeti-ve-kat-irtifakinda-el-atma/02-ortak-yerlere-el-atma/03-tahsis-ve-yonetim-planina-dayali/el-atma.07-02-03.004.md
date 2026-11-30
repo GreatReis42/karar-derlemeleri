@@ -162,7 +162,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı-birleştirilen dosya davacıs�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404997700)
 
-Mahkemece davanın kabulü ile davalı ... tarafından kullanılan Uzunçiftlik mahallesi Atakent M Özgürlük caddesi no:16 iç kapı no: J-10 Kartepe/Kocaeli adresinde bulunan ve üzerinde keşif yapılan balkondaki dış yapı kaplamasının sökülerek teras balkonunun site yönetim planına uygun olacak şekilde eski haline getirilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Mahkemece davanın kabulü ile davalı ... tarafından kullanılan ... iç kapı no: J-10 Kartepe/Kocaeli adresinde bulunan ve üzerinde keşif yapılan balkondaki dış yapı kaplamasının sökülerek teras balkonunun site yönetim planına uygun olacak şekilde eski haline getirilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Dava eski hale getirme istemine ilişkindir.
 

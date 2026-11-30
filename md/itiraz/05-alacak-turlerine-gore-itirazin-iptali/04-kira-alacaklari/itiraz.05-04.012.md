@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2010/3229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626356400)
+
 Takipte ve davada dayanılan ve hükme esas alınan 18.05.2002 başlangıç tarihli ve üç yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Anılan sözleşmenin Hususi Şartlar 5. maddesinde kira bedelinin üçüncü yıl 3.200,00 TL olacağı, 6. maddesinde stopaj,vergi fonu ile temizlik vergisinin kiracıya ait olduğu, 7. maddesinde üç yıllık kira dönemi için aylık senet düzenlendiği açıklanmış, kira parası ödendikçe senetlerin iade edileceği kararlaştırılmıştır. Bu şartlar geçerli olup tarafları bağlar. Davacı tarafından açılan kira tespit davası sonucu ... Sulh Hukuk Mahkemesinin 2005/1440 Es. 2006/919 K sayılı 29.05.2006 tarihli ilamı ile “aylık kiranın 18.05.2005 tarihinden itibaren 3.500,00TL olarak tespitine” karar verilmiş anılan karar 12.03.2007 tarihinde kesinleşmiş ise de belirlenen kiranın net ya da brüt olduğuna dair bir açıklama getirilmemiştir.Kira tespit ilamlarında açıklama yapılmayan hallerde kiranın brüt olarak ödeneceğinin kabulü gerekir.Kiracı brüt kiradan stopajı keserek vergi dairesine,kalan net kirayı da kiralayana ödemekle yükümlüdür.
 
 Öte yandan, davacı tarafından 2005 yılının Mayıs ve Haziran ayları kira parasının tahsili için ... 4. İcra Müdürlüğü’nün 2005/7654 Es.sayılı dosyası ile 29.06.2005 tarihinde, 2005 yılının Temmuz-Kasım arası aylar kira parası için ... 4. İcra Müdürlüğü’nün 2005/14386 Es. Sayılı dosyası ile 10.11.2005 tarihinde tahliye istekli takip başlaıltmış olup davalı tarafından süresi içinde yapılan itiraz üzerine itirazın iptali ya da kaldırılması istenmemiş, itirazın tebliğine rastlanmamıştır. Davacı, ... 7. İcra Müdürlüğü’nün 2007/4901 Es. Sayılı dosyası ile 26.04.2007 tarihinde başlatılan takip ile kira tespit kararı ile 3.500,00 TL olarak tespit edilen kira bedelinin sekiz ay oniki günlük kira bedelinin tahsilini istemiştir. Davalı tarafından süresinde itiraz edilmesi üzerine işbu dava açılmıştır. İİK’nun 269.maddesi gereğince itirazın tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını istemeyen alacaklı bir daha aynı alacaktan dolayı ilamsız icra yoluyla takip yapamaz. Ancak kira tespit ilamı ile belirlenen kira farklarının istnemesinde bir usulsüzlük bulunmamaktadır.
@@ -32,6 +34,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.
 
 ## Yargıtay 6. HD 2009/7944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868213700)
+
 Davacı vekili dilekçesinde 10.04.2007-10.04.2008 döneminde sözleşmedeki artış oranına göre eksik ödenen kira bedellerine ilişkin yaptığı takibe davalının itiraz ettiğini belirterek davalının itirazın iptaliyle taşınmazdan tahliyesini istemiş davalı ise sözleşmedeki artış oranının artık geçerli olmadığı gerekçesiyle davanın reddi gerektiğini savunmuştur.
 
 Davaya dayanak yapılan ve hükme esas alınan 01.04.2001 başlangıç tarihli ve 4 yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır.Bu kira sözleşmesine göre kira bedellerinin her yılın 20 Mayıs ve 20 Eylülün de olmak üzere iki taksit halinde ödeneceği kararlaştırılmış, özel şartlar 3. maddesinde de kira tutarının her sene %30 artırımlı olarak ödeneceğine dair düzenlemeye yer verilmiştir. Bu şartlar geçerli olup tarafları bağlar.Uyuşmazlığa konu dönemden bir önceki dönem olan 01.04.2006-01.04.2007 döneminde yıllık kiranın 2.784 YTL olduğunda taraflar arasında çekişme bulunmamaktadır.Bu durumda uyuşmazlığa konu dönemdeki kira bedelinin kira sözleşmesinin özel şartlar 3. maddesine göre bir önceki yıl kirasının %30 oranında artırılmasıyla bulunması gerekir.
@@ -40,6 +44,8 @@ Mahkemece bu şekilde artırılarak elde edilen kira bedeline göre eksik ödeme
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/17383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908486800)
 
 Dava, kira sözleşmesine dayalı olarak yapılan icra takibine itirazın iptali istemine ilişkindir.
 

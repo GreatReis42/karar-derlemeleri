@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2022/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758331500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ...
 
 …
@@ -40,6 +42,8 @@ Davacı tarafından takibe müvekkilinin imzasının bulunmadığı kredi sözle
 
 ## İstanbul BAM 7. HD 2021/2740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706869900)
+
 Dava, genel kredi sözleşmesinin teminatını teşkil etmek üzere tesis edilen ipoteğin hukuken geçersiz kurulduğu ve yolsuz tescil olması nedeniyle ipotekten dolayı borçlu olmadığının tespiti (menfi tespit), ipoteğin fekki istemine ilişkindir.
 
 …
@@ -48,6 +52,8 @@ Genel kredi sözleşmeleri 6102 sayılı TTK'nun 4/1-f maddesinde düzenlenen i�
 Zira taraflar arasındaki temel uyuşmazlık genel kredi sözleşmesinin teminatını teşkil etmek üzere tesis edilen ipotekten dolayı borçlu olmadığının tespiti ve ipoteğin fekki istemine ilişkin olup uyuşmazlığı doğuran temel ilişki genel kredi sözleşmesi olup genel kredi sözleşmesinden kaynaklanan uyuşmazlıklar TTK'nun 4/1-f maddesi kapsamında kalmaktadır. Genel kredi sözleşmesi yasa ve yerleşik içtihatlar dikkate alındığında bankacılık işlemi niteliğindedir. Dairemizin görev alanı HSK'nın 01.09.2021 tarihinden itibaren uygulanacak kararında belirtilen işlerle sınırlıdır. İstanbul Bölge Adliye Mahkemesi Başkanlar Kurulu'nun 01.09.2021 tarihli kararı gereğince;"Banka ve finans kuruluşlarından kullandırılan genel veya ticari kredi sözleşmelerinden kaynaklanan itirazın iptali ve menfi tespit davaları sonunda verilen hüküm ve kararlar" İstanbul Bölge Adliye Mahkemesi 12.13.14.Hukuk Dairesinin görev alanındadır.
 
 ## İstanbul BAM 16. HD 2021/2072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703548500)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 13.
 
@@ -74,6 +80,8 @@ Kimlik numarası ve açık kimliğinden bahsetmeksizin, davacıya ait ıslak imz
 Kimlik numarasının bildirildiği, banka tarafından bu kişiye ait herhangi bir hesap bilgisinin tespit edilemediği yönünde cevap sunulduğu, ilk derece mahkemesince hatalı yazılan müzekkereye verilen cevaplarının esas alınarak davanın reddine karar verildiği, davalı vekilinin istinaf taleplerinin yerinde olduğu, ilk derece mahkemesince usulüne uygun olarak yazılan müzekkerelere delillerin toplanması ve takip dosyasında alacaklı \*\*\*\*\*\*\*\*\*\* ile dosyamız davalısı \*\*\*\*\*\*\*\*\*\* A.Ş arasındaki irtibatın da sağladıktan sonra celp edilen delillere göre bir karar verilmesi gerekirken, hatalı müzekkerelere karşı verilen ve yeterli olmayan cevaplarla karar ittihazına gittiği, kararın eksik incelemeye dayalı olduğu anlaşıldığından, davalının istinaf kanun yoluna başvuru talebinin kabulü ile HMK'nın 353/1.a.6 maddesi gereğince; ilk derece mahkemesi kararının kaldırılmasına, dava dosyasının ilk derece mahkemesine gönderilmesine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Gaziantep BAM 11. HD 2021/1897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707947800)
 
 Davalı vekili, cevap dilekçesinde özetle; bahsi geçen ödemelerin müvekkiline yapılmış olsa bile ödeme takip başladıktan 2 yıl sonra yapıldığından bu tarihler arasında işlemiş olan faiz ödemesi, dosya vekalet ücreti ve daha da önemlisi tahsil harcının yatırılıp dosyanın kapanması gerektiğini, davacının ilk olarak kefalet sözleşmesinde kefalet tuatarı olan 60.000,00 TL 'nin yazıyla ALTMIŞ olarak yazıldığı bu sebeple hukuka aykırı yapıldığından bahisle geçersizliğini iddia ettiğini ancak yazım hatası ve harf eksikliği olduğunu, sözleşme imzalandığı sırada eş rızaları imza altına alınmış olup hukuka uygun davranıldığını belirterek davanın reddini talep etmiştir.
 
@@ -107,6 +115,8 @@ Bu durumda mahkemece davalı banka ile ... arasında davacının kefaletini içe
 2-6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince ANTALYA 1. ASLİYE TİCARET MAHKEMESİ'nin 16/01/2020 tarih ve ... Esas - ... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2021/1640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718086700)
 
 Davacı vekili, müvekkilinin dava dışı 3.şahıs ... ...'e, davalı bankanın Adana/Yavuzlar şubesinden kullanacağı tarımsal kredi için kefil olduğunu, tarımsal kredi olduğu için şartların daha iyi olduğunu düşünen müvekkilinin, davalı banka tarafından gerekli açıklamalar yapılmadan ve sonuçlarının ne olacağı hatırlatılmadan, iradesi sakatlanarak ve yanıltılarak müteselsil kefil yaptırıldığını, Adana İli, Seyhan İlçesi, ...Mah., ...Parselde adına kayıtlı olan taşınmazı üzerine ipotek konulduğunu, 03/07/2015 tarihinde yapılan bu işlemlerden sonra aynı gün dava dışı ... ...'e banka tarafından 81.000,00.TL tutarında kredi kullandırıldığını, en son Mayıs ayında başka bir sözleşme nedeniyle yapılmış olan fazla ödemelerin bu krediye aktarıldığını, ve 81.000,00.TL'lik kredinin geri ödemesinin tamamlandığını, müvekkilinin banka şubesine gittiği ve ipoteğin kaldırılmasını talep ettiğini, 126.900,00.TL'lık kredi borcunun ödenmesi halinde ipoteğin kaldırılacağının söylendiğini, kefillik nedeniyle müvekkilinin bakiye borcunun 101.730,00.TL'lik olduğunu yazılı olarak bildirildiğini, asıl borcun sona erdiğinde kefaletin de sona erdiğini, 25/05/2015 tarihli Genel Kredi Sözleşmesi'nde imzasının
 olmaması nedeniyle ipotek dayanağının bulunmadığı, dava dışı 3.kişinin ipotek edilmiş taşınmazları bulunduğundan öncelikle bu taşınmazların paraya çevrilmesinin gerektiğini, müvekkilinin borçlu olmadığının tespitine, müvekkili adına kayıtlı Adana İli, Seyhan İlçesi, ...
@@ -145,6 +155,8 @@ Hukuk Dairesinin 04/02/2020 tarih 2019/3298 Esas 2020/267 Karar sayılı emsal i
 
 ## İstanbul BAM 12. HD 2021/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661437800)
+
 …
 
 :Taraflar arasındaki uyuşmazlık davacıların murisi ile dava dışı temlik eden banka arasındaki genel kredi sözleşmesinden kaynaklanmaktadır. Bu durumda, tarafların tacir olup olmadığına bakılmaksızın mutlak ticari dava söz konusu olduğundan mahkemenin görevli olmadığı yönündeki istinaf nedenleri yerinde görülmemiştir.Diğer taraftan, borçlu maddi hukuk bakımından ödemekle yükümlü olmadığı bir alacak talebiyle karşılaşmışsa menfi tespit davası açmakta hukuki yararının bulunduğu kabul edilmelidir. Menfi tespit davasında borçlunun hukuki durumu tehlikede ise veya taraflar arasındaki hukuki ilişki belirsizlik içeriyorsa ve açılacak dava sonucunda verilecek kararla belirsizlik ortadan kalkacaksa hukuki yararın mevcut olduğu kabul edilmelidir. (Görgün L. Şanal, İcra Hukukunda Menfi Tespit Davası, Ankara 1977, s 62) Somut olayda; dava dışı temlik eden ... T.A.Ş. ile davacıların murisi ... arasında düzenlenen genel kredi sözleşmesinden kaynaklanan alacağın tahsili için, murisin vefatı nedeniyle temlik eden banka tarafından davacı mirasçılar aleyhinde İstanbul .... İcra Müdürlüğü'nün ...
@@ -155,6 +167,8 @@ O halde ilk derece mahkemesince açıklanan bu hususlar dikkate alınarak, davan
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 4. Asliye Ticaret Mahkemesi'nin 2018/154 Esas-2018/1338 Karar sayılı ve 11/12/2018 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Hukuki yarar yokluğundan davanın REDDİNE"İlk derece mahkemesine ilişkin olarak;"Alınması gereken 59 …
 
 ## İstanbul BAM 43. HD 2021/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670188300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Taraflar arasında akd edilen ve davacı ...'ın müteselsil kefil sıfatı ile imzası bulunan ... Bankası A.Ş.
 

@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 4. HD 2025/2818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158013800)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava;Haksız eylemden kaynaklanan istirdat davasıdır. 6098 sayılı Türk Borçlar Kanunu’nun 49. maddesi geregince,“Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür”. Bu hüküm dikkate alındığında kusur sorumluluğu olarak tanımlanan haksız fiil sorumluluğunun kurucu unsurları; Fiil,zarar, illiyet bağı, kusur ve hukuka aykırılıktır.Haksız bir eylemin tazminat sorumluluğu doğurabilmesi için kusurlu ve hukuka aykırı bir fiil sonucunda zarar doğması, zarar ile fiil arasında da illiyet bağı bulunması gereklidir.Madde 50 gereğince zarar gören, zararını ve zarar verenin kusurunu ispat yükü altındadır.
 Yine 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 190. maddesi gereğince herkes iddiasını ispatla mükelleftir.İlk Derece Mahkemesince alınan bilirkişi raporunun dosya kapsamındaki diğer delillerle örtüşmesine ve denetime elverişli olmasına, uzman bilirkişi raporunda belirtilen tespitlerin hükme esas alınmasında bir usulsüzlük görülmemesine göre davalı vekilinin bu husustaki istinaf sebepleri yerinde değildir.Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, ilk derece mahkemesi kararında davanın esasıyla ilgili tarafların gösterdiği hükme etki edecek tüm delillerin toplandığı, kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, kararın usul ve yasaya uygun olduğu anlaşıldığından davalı vekilinin yerinde bulunmayan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 2022/140 Esas 2023/1002 Karar sayılı 16/11/2023 günlü kararına yönelik davalı vekili tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180678600)
 
 Davacı vekili dava dilekçesinde özetle; davalının oto galericilik işi yaptığını, müvekkilinin, 2013 yılında davalıdan ... model ... marka bir traktör satın aldığını, ödeme için aralarında 22.10.2013 düzenlenme 30.04.2016 vade tarihli 24.000,00 TL miktarlı bono düzenlendiğini, davalının, aradan kısa bir süre geçtikten sonra söz konusu traktörü müvekkilinin evinin önüne kadar gelerek müvekkilinden geri aldığını, müvekkilin de buna karşılık aralarında düzenlenmiş olan bonoyu isteyince davalı bonoyu vermeye yanaşmadığını, daha sonra müvekkilinin, davalıya ulaşamadığını, davalının, söz konusu bu bono ile aralarındaki anlaşmadan 5 sene sonra Kayseri 1. İcra Müdürlüğü ...
 
@@ -42,6 +46,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 43. HD 2025/2058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191852200)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Yargılama sırasında uyuşmazlığın çözümlenmesi amacıyla bilirkişi incelenmesine karar verilmiştir.
 
 …
@@ -55,6 +61,8 @@ Ancak, taraflar tacir olup, davacı da istirdat istemi bakımından avans faizi 
 
 ## İzmir BAM 11. HD 2025/1948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187450400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, takibin kambiyo senedine dayandığı, davacının dava konusu senetten dolayı davalıya borçlu olmadığını ispat etmesi gerektiği, davacı tarafın yemin deliline dayandığı ve yemin metnini mahkemeye sunduğu, davalı şirket yetkilisi ....'nin 13.12.2022 günlü celsede dava konusu senede ilişkin olarak davacıdan alacaklı olduklarına dair senedi ticari alışveriş nedeniyle aldığına dair yemin ettiği, davacının senet altında bulunan imzayı inkar etmediği, senedi boş olarak dava dışı ....'a verdiğini, davalı şirket ile kendi arasında bir hiçbir ilişki bulunmadığını iddia ettiği, HMK'nın 201. maddesi uyarınca senede karşı ileri sürülen her türlü iddianın yazılı delille kanıtlanması gerektiği, senedin boş olan kısımlarının sonradan anlaşmaya aykırı olarak dolduruduğu iddiasının yazılı delille kanıtlanması gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +74,8 @@ Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; davanın muv
 Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174773000)
 
 Davacı vekili, dava dilekçesinde özetle;
 16.12.2018 tarihinde müvekkili şirketin kasasından icra takiplerine konu çekler dahil bir çok çekin çalındığını, suç duyurusunda bulunduğu gibi çek iptali davası açılarak ödemeden men kararı alındığını, çeklerin davalılar tarafından bankaya ibraz edildiğini, davalının çek iptali davasından ve çekin çalıntı olduğundan haberleri olmasına rağmen icra takibine giriştiğini, Bakırköy 6 ATM'nin 2019/229 D.iş sayılı dosyasıyla ihtiyati tedbir kararı verildiğini, takiplerin başlatılmasından sonraki aşamada çek örneğinin incelendiğini ve müvekkili şirketin kaşesi olarak basılan kaşenin ve imzaların sahte olduğunun belirlendiğini, çeklerin sahte cirolarla davalılara ciro edildiğini, ...'a ait UYAP bilişim sisteminde kayıtlı çok sayıda hırsızlık, dolandırıcılık, resmi belgede sahtecilik, bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, suç işlemek amacıyla örgüt kurmak, sahte banka veya kredi kartı kullanma suretiyle yarar sağlama suçlarından soruşturma ve davalar bulunduğunu, benzer nitelikli davalarda mahkemelerce çeki iktisap edenin ağır kusurlu olarak kabul edildiğini, müvekkili şirkete atfen atılan imzanın müvekkili şirket yöneticilerinin
@@ -86,6 +96,8 @@ Ancak dosya kapsamı incelendiğinde, davacının taraf olduğu ve dava konusu e
 HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2025/1471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182908600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacı tarafça, davalı ... arasında herhangi bir ticaretin olmadığı, davalının davacı şirkete ürün tedarik edeceği gerekçesiyle 150.000,00-TL ürün bedelinin davacı hesabından davalı adına kayıtlı ... nolu hesaba 15.05.2017 tarihinde gönderildiği ancak ürünler gönderilmeyince paranın iadesini talep ettiği, davalı hakkında Bakırköy 6.icra Müdürlüğü'nden ...
 
@@ -144,6 +156,8 @@ Dosyadaki belgelere, ilk derece mahkemesi kararının gerekçesine, kararın day
 
 ## İstanbul BAM 14. HD 2025/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178866400)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili hakkında Bakırköy 8. İcra Müdürlüğünün ... Esas sayılı dosyası ile takip başlatıldığını, takibin hukuka aykırı olarak kesinleştiğini, davalının yetkili hamili olduğu ve keşidecisi Metin ..., ciranta davacı ... ... olan bonolara ilişkin icra tehdidi altında bulunulması sebebiyle ödeme yapılmak durumunda kalındığını iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla Bakırköy 8.
 
 …
@@ -186,6 +200,8 @@ Tarımsal Analiz Laboratuvarına gönderilerek incelendiği, 24.03.2018 tarihli 
 Davacılar vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157617000)
 
 Davacı vekili dava dilekçesi ile; Adana İcra 13. Müdürlüğü'ne ait 2012/... Esas sayılı dosyası ile takibe dayanak bonolar üzerinde bulunan imzaların müvekkiline ait olmadığını, müvekkilinin davalı tarafa icra takip dosyasından talep edilen 10.943,78.TL borcunun bulunmadığını, müvekkilinin ...
 

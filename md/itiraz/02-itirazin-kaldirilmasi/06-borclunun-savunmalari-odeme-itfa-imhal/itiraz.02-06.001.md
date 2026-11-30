@@ -30,6 +30,8 @@ Hukuk Dairesi ise kararlarında takip tarihinden önce yapılan ödemelerin, naf
 
 ## Yargıtay HGK 2026/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033000)
+
 Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; somut olayda alacaklı vekili tarafından kesin aciz belgesi verilmesi istemiyle başvurulan Akçaabat İcra (Hukuk) Mahkemesinin 10.05.2019 tarihli ve 2018/157 Esas, 2019/44 Karar sayılı kararıyla şikâyetin reddine karar verilmesi ancak kararın gerekçesinde 25.09.2018 tarihli haciz tutanağının kesin aciz belgesi niteliğinde olduğunun belirtilmesi karşısında, İİK’nın 105/1 ve 143/6. maddeleri gereğince zamanaşımı süresinin yirmi yıl olup olmadığı, zamanaşımı süresinin yirmi yıl olarak uygulanmayacağının kabulü hâlinde icra dosyasında alacaklı vekilinin üç yıllık zamanaşımı süresini kesen işlemlerinin bulunup bulunmadığı noktasında toplanmaktadır.
 
 …
@@ -38,6 +40,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2024/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055797900)
+
 Buna göre; borçlunun kira ilişkisine ve kira miktarına açıkça karşı çıkmaması karşısında İİK'nun 269/2. maddesi gereğince kira ilişkisinin ve aylık kira miktarının kesinleştiğinin kabulü gerekir. Bu durumda davalı borçlu kiranın ödendiğini veya sair bir sebeple istenemeyeceğini İİK’nun 269/c maddesinde belirtilen belgelerle kanıtlamak durumunda olmakla, kira sözleşmesinin 12.maddesinde "meydana gelebilecek" bir afet durumundaki sorumluluk düzenlenmiş olup somut olayda kira sözleşmesinden sonra gerçekleşmiş bir afetten söz edilemeyeceği, sözleşmenin bu şartı ileri sürülerek kira borcunun bulunmadığına yönelik iddiaların olaya uygulanabilirliğinin mümkün olmadığı anlaşmakla mahkemece davanın kabulüne karar verilmesi gerekirken davanın reddi yönünde yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir...” gerekçesiyle karar bozulmuş, bozma nedenine göre borçlunun temyiz itirazlarının incelenmesine yer olmadığına karar verilmiştir.
 
 …
@@ -45,6 +49,8 @@ Buna göre; borçlunun kira ilişkisine ve kira miktarına açıkça karşı ç�
 Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2023/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920512800)
 
 İlk Derece Mahkemesi kararının borçlu vekili tarafından temyiz edilmesi üzerine Yargıtay 12. Hukuk Dairesince yapılan inceleme sonunda bozulmuş, İlk Derece Mahkemesince Özel Daire bozma kararına uyularak istemin reddine karar verilmiştir.
 
@@ -58,6 +64,8 @@ Hukuk Dairesinin 27/06/2019 tarihli, 2019/3817 Esas ve 2019/6604 Karar sayılı 
 Öte yandan madde gerekçesinde “kesin bozma” kavramından kanun koyucunun neyi kastettiği açıklanmış; bu kavramın “ilk derece mahkemelerinin davanın kabulüne ilişkin hükmünün reddedilmesini yahut davanın reddine ilişkin hükmünün kabul edilmesini ön gören bozma” olduğu belirtilmiştir.
 
 ## Yargıtay HGK 2022/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858613800)
 
 Mahkemece, İcra emrinin borçluya 23/08/2013 tarihinde tebliğ edildiği, şikayet ve icranın geri bırakılması talebinin ise 06/09/2013 tarihinde ileri sürüldüğü gerekçesiyle talebinin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
@@ -73,6 +81,8 @@ Mahkemece, Avukatlık Kanunu'nun 35/A maddesinde dava açılmadan önce veya dav
 
 ## Yargıtay HGK 2022/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761733100)
+
 5\.
 
 …
@@ -81,20 +91,26 @@ Alacaklı tarafından borçlu aleyhine açılan bir dava sonunda borç mahkemeni
 
 ## Yargıtay HGK 2021/1707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746178000)
+
 Takibe dayanak yapılan ve hükme esas alınan 30.07.1997 başlangıç tarihli 99 yıllık kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı bu sözleşmeye dayanarak davalı hakkında 09.04.2013 tarihinde tahliye istemli başlattığı icra takibi ile 2011-2013 yılları arası yıllık gider katılım payı bedelleri 20.449 TL asıl, 650.17 TL işlemiş faiz olmak üzere toplam 21.099.17 TL’nin tahsilini istemiştir. Ödeme emri davalıya 17.04.2013 tarihinde tebliğ edilmiştir. Davalı borçlu 24.04.2013 tarihli dilekçesi ile her türlü itiraz haklarını saklı tutarak kapak hesabının yapılmasını istemiş, bunun üzerine 10.5.2013 tarihinde takibe konu borcu 24.022.27 TL olarak icra dosyasına ödemiştir. Öte yandan davalının Antalya 4.Sulh Hukuk Mahkemesi'nin 2013/560 Esasında açtığı menfi tespit davasında verilen tedbir kararı ile icra dosyasına ödenen bu paranın menfi tespit davasının sonucuna kadar ödenmemesine karar verilmiştir.Her ne kadar takibe konu yan giderler yasal süre içerisinde icra dosyasına ödenmiş ise de icra dosyasına ödenen bu bedelin davacıya ödenmesi tedbiren engellendiğinden ödemenin yasal 30 gün içinde ödendiğinden bahsedilemez.
 O nedenle temerrüt olgusu gerçekleşmiştir. Bu nedenle tahliyeye karar verilmesi gerekirken yazılı şekilde davanın reddine karar verilmesi doğru olmadığından kararın bozulması gerekmiştir…” gerekçesi ile karar bozulmuştur.
 
 ## Yargıtay HGK 2021/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734336800)
+
 Davacı, 15.08.2014 tarihinde başlatmış olduğu haciz ve tahliye istekli icra takibi ile ödenmediğini iddia ettiği mayıs, temmuz ve ağustos 2014 ayları kira paraları, aylık 3.100.00TL’den toplam 9.300TL kira alacağı ile işlemiş faiz 68.03TL'nin davalıdan tahsilini istemiştir. Ödeme emrinin 20.08.2014 tarihinde tebliğ edilmesinden sonra itiraz süresi içerisinde 26.08.2014 tarihinde davalı vekili tarafından icra takibine itiraz edilmiş, Ağustos 2014 ayı kirasının dayanak sözleşmenin 8. maddesinde belirlenen ödeme gününe nazaran muaccel hale gelmeden istenildiğini, Mayıs ve takip dışı Haziran ayları kira bedellerinin 02.05.2014 tarihinde, Temmuz 2014 ayı kirasının ise süresinden önce 18.07.2014 tarihinde davacı kiralayanın banka hesabına ödendiği beyan edilmiştir.
 
-Dosya içerisinde mevcut banka cari hesap ödeme ekstresinde davalının savunmasında geçen 02.05.2014 tarihli 6.122.00TL tutarındaki kira ödemesinin, 2014 Mart ve Nisan aylarına ait olduğu, yine savunmada geçen ve Nursen Şahin tarafından yapılan 3100TL tutarında ödemenin Haziran ayı kirası açıklaması ile davacı hesabına ödendiği anlaşılmaktadır. Takibe konu Temmuz ayı kirasının yasal otuz günlük sürede 01.09.2014 tarihinde 3100TL olarak Temmuz ayı adı altında hesaba yatırıldığı da açıkça görülmektedir. Bu durumda davalı tarafından takibe konu edilen 2014 Mayıs ayı kirasının 02.05.2014 tarihinde ödenmediği banka ekstresinden anlaşılmaktadır. Davalı tarafın banka ödemeleri dışında başkaca yazılı ödeme belgesi ibraz etmemiş olması sebebiyle Mahkemece Mayıs 2014 ayı kira bedeli yönünden davalının temerrüde düştüğünün kabulü ile kiralananın tahliyesine ve Mayıs 2014 ayı kira alacağı için itirazın kaldırılmasına ve takibin devamına karar verilmesi gerekirken ile davalının ödeme savunmasına değer verilerek yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
+Dosya içerisinde mevcut banka cari hesap ödeme ekstresinde davalının savunmasında geçen 02.05.2014 tarihli 6.122.00TL tutarındaki kira ödemesinin, 2014 Mart ve Nisan aylarına ait olduğu, yine savunmada geçen ve ... tarafından yapılan 3100TL tutarında ödemenin Haziran ayı kirası açıklaması ile davacı hesabına ödendiği anlaşılmaktadır. Takibe konu Temmuz ayı kirasının yasal otuz günlük sürede 01.09.2014 tarihinde 3100TL olarak Temmuz ayı adı altında hesaba yatırıldığı da açıkça görülmektedir. Bu durumda davalı tarafından takibe konu edilen 2014 Mayıs ayı kirasının 02.05.2014 tarihinde ödenmediği banka ekstresinden anlaşılmaktadır. Davalı tarafın banka ödemeleri dışında başkaca yazılı ödeme belgesi ibraz etmemiş olması sebebiyle Mahkemece Mayıs 2014 ayı kira bedeli yönünden davalının temerrüde düştüğünün kabulü ile kiralananın tahliyesine ve Mayıs 2014 ayı kira alacağı için itirazın kaldırılmasına ve takibin devamına karar verilmesi gerekirken ile davalının ödeme savunmasına değer verilerek yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
 
 …
 
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/1484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744310900)
 
 Davacı alacaklı, 16/12/2014 tarihinde başlattığı icra takibinde toplam 24.400 TL ile 6,02 TL faiz alacağının tahsili ve kiralananın tahliyesini talep etmiştir. Örnek 13 ödeme emri davalı borçluya 22/12/2014 tarihinde tebliğ edilmiş, davalı borçlunun itiraz etmemesi üzerine takip kesinleşmiştir. Davacı dava dilekçesi ile kiralananın tahliyesine karar verilmesi istenmiş, davalı borçlu ise açılan davayı kabul etmediğini bildirmiştir.
 
@@ -104,9 +120,13 @@ Davacı alacaklı, 16/12/2014 tarihinde başlattığı icra takibinde toplam 24.
 
 ## Yargıtay HGK 2021/1425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726603900)
+
 İtiraz sebepleri, ileri sürülüş şekli bakımından imzaya itiraz ve borca itiraz olarak ikiye ayrılır. İmzaya itiraz, alacaklının bir âdi (hususi) senede dayanarak icra takibi yapmış olması hâlinde, borçlunun bu âdi senet altındaki imzanın kendisine ait olmadığı gerekçesiyle yapacağı itiraza, imzaya itiraz denir (İİK m. 60/3 c. l; 62/5). İmzaya itiraz dışındaki diğer bütün itirazlara, borca itiraz denir (İİK m. 60/3; c. 3; m. 60/4). Meselâ ödeme, takas, zamanaşımı, borcun müeccel olduğu, borcun şarta bağlı olduğu, icra dairesinin yetkisiz olduğu ve sıfat itirazı gibi (Kuru, s. 224-225).
 
 ## Yargıtay HGK 2021/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707349100)
 
 Kırkağaç İcra (Hukuk) Mahkemesinin 24.02.2015 tarihli ve 2015/2 E., 2015/11 K. sayılı kararı ile; Özel Dairenin önceki içtihatlarında ipoteğin paraya çevrilmesi yolu ile icra takiplerinde satış (icra) emrinin borçluya tebliğ edildikten sonra süresi içerisinde satışın istenilmesi durumunda alıcı çıkmadığından satışın düşmesi durumunda alacaklının her zaman satış harcı (avansı) ödenmeden satış talebinde bulunabileceğinin belirtildiği (Yargıtay 12. Hukuk Dairesinin 18.03.2010 tarihli ve 2009/24281 E., 2010/6450 K.; 17.10.2006 tarihli ve 2006/16238 E., 2006/19414 K.;
 01.06.2004 tarihli ve 10183 E. sayılı kararları), Özel Dairenin 2013 yılı içerisinde görüş değiştirdiği, ipoteğin paraya çevrilmesi yolu ile icra takiplerinde satış isteme süresinin satış talebi ile durduktan sonra ihalenin feshedilmesi hâlinde sürenin kaldığı yerden işlemeye devam edeceğinin, herhangi bir nedenle sürenin durması hâlinde ise sürenin kalan yerden hesaplanacağının, bir diğer ifade ile sürenin hesabında zamanaşımının kesilmesine benzer bir uygulama yapılmayıp durmaya ilişkin yöntemin izlenmesi gerektiğinin, yani 2 yıllık sürenin yeni baştan değil kaldığı yerden hesaplanması gerektiğinin belirtildiği (Yargıtay 12. Hukuk Dairesinin 24.10.2013 tarihli ve 2013/25497 E, 2013/33225 K.; 08.10.2013 tarihli ve 2013/22170 E., 2013/31844 K.; 05.12.2013 tarihli ve 2013/31677 E, 2013/38659 K.;
@@ -119,11 +139,15 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686449800)
+
 6\. ... 12.
 İcra (Hukuk) Mahkemesinin 19.03.2015 tarihli ve 2014/1070 E., 2015/261 K. sayılı kararı ile; borçlunun borca ve kira bedeline itiraz ettiği, şu hâlde yanlar arasında kira sözleşmesinin varlığının kesinlik kazandığı, borçlunun kira bedeline itiraz etmesi nedeniyle öncelikle kira bedelinin saptanması gerektiği, hesap ekstrelerinin getirtildiği, borçlunun 2009-2011 yılları arasında 950TL, 2011-2012 yılları arasında 1.000TL, 2013 yılında 1.500,00TL, 01.07.2013 tarihinden sonra 1.250TL ödeme yaptığı, takibe konu 2013 Aralık ile 2014 Ocak-Temmuz ayları arasında 1.250TL kira bedelinin ödendiğinin belirlendiği, hesap ekstrelerine göre hiç bir kira döneminde kira sözleşmesindeki bedelin ödenmediğinin anlaşıldığı, alacaklı tarafından borçluya gönderilen ihtarnamede kira bedelinin 1.250TL olduğunun beyan ve kabul edildiği, kira borcunun bulunup bulunmadığının belirlenmesi amacıyla alınan bilirkişi raporunda takip konusu döneme ilişkin aylık 1.250TL üzerinden kira bedellerinin ödendiği ve kira borcunun bulunmadığının bildirildiği, gerekçeli bilirkişi raporunun hükme esas alındığı, kira sözleşmesinden bu yana yapılan ödemeler dikkate alındığında hiç bir şekilde sözleşme uyarınca kira bedelinin
 ödenmediği, birbirini takip eden ödemeler ve borçluya gönderilen ihtarnamede alacaklının kabul beyanı da göz önüne alındığında aylık kira bedelinin 1.250TL olduğu, takibe konu kiraların bu miktar üzerinden ödendiği, kira borcunun olmadığı, direnimin gerçekleşmediği, alacağın likit olmadığı ve hukuki değerlendirmeye muhtaç olduğundan borçlunun tazminat isteminin yerinde olmadığı gerekçesiyle davanın reddine ve davalının tazminat isteminin reddine karar verilmiştir.
 
 ## Yargıtay HGK 2020/1001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638312000)
 
 Davacı vekili 12.11.2013 harç tarihli dava dilekçesinde; Kars 2. İcra Dairesinin 2012/1146 E. sayılı dosyasında yapılan icra takibinde davalının 04.11.2012 tarihli itiraz dilekçesi ile borca ve ferilerine itiraz etmesi üzerine takibin durduğunu, yapılan itirazda herhangi bir neden belirtilmediği gibi itirazın da haklı bir yanı bulunmadığını ileri sürerek takibe vaki itirazın iptaline, takibin devamına, davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
@@ -138,6 +162,8 @@ Mahkemece zamanaşımına ilişkin kurallar yerine hak düşürücü süreden s�
 
 ## Yargıtay HGK 2020/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602193300)
+
 İleri sürülüş şekli bakımından itiraz sebepleri ise imzaya itiraz ve borca itiraz olarak ikiye ayrılır. İmzaya itiraz dışındaki diğer bütün itirazlara, borca itiraz denir (m. 60/3; c. 3; m. 60/4; karş: m. 169). Meselâ ödeme, takas, zamanaşımı, borcun müeccel olduğu, borcun şarta bağlı olduğu, icra dairesinin yetkisiz olduğu ve sıfat itirazı gibi (Kuru, B.: İcra ve İflas Hukuku, Ankara 2013, s. 224 vd.). Borçlunun borcu olmadığına ilişkin itirazı, takip konusu kambiyo senedin karşılıksız olduğu (veya kaldığı), hatır senedi olduğu, anlaşmaya aykırı doldurulduğu, kambiyo senedinde tahrifat yapıldığı, borçlunun senedin düzenlendiği tarihte ayırt etme gücüne sahip olmadığı, mirası reddetmiş olduğu gibi sebeplere dayanır (Kuru, s. 787-788).
 
 …
@@ -145,6 +171,8 @@ Mahkemece zamanaşımına ilişkin kurallar yerine hak düşürücü süreden s�
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2020/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579553800)
 
 Davacı vekili 23.03.2012 tarihli dava dilekçesinde; alacağını temlik aldıkları dava dışı Denizbank A.Ş. ile dava dışı Pizaş Pamukkale El Sanatı İşleri Tic. A.Ş. arasında genel kredi sözleşmesi akdedildiğini, davalı-borçlu ...’ın da işbu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, dava dışı şirketin kredi borcunu ödememesi üzerine kredi borcunun Denizli 4.
 
@@ -158,6 +186,8 @@ Yine borçlunun cevap dilekçesinde belirttiği üzere sadece kredi sözleşmesi
 
 ## Yargıtay HGK 2019/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520399300)
+
 O halde mahkemece, taraflar arasında çekişme konusu olmayan ve fatura alacağı ile birlikte takibe dayanak olarak da gösterilen sözleşmenin celbi sağlanarak, dosya arasında bulunan ve yukarıda bahsi geçen dekonttaki sözleşmeye atfen yapılan ödemenin takip konusu borca mahsuben yapılıp yapılmadığı araştırılıp oluşacak sonucuna göre karar verilmesi gerekirken, borcun ödendiğinin İİK'nın 68. maddesinde sayılan belgelerle ispatlanamadığı gerekçesiyle hüküm tesisi isabetsiz olup, kararın bu nedenle bozulması gerekirken Dairemizce onandığı anlaşılmakla borçlunun karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir..."
 
 …
@@ -166,6 +196,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2011/378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77049800)
+
 (...İcra takibinin dayanağı olan belge TTK.nun 688 maddesinde öngörülen unsurları taşımakta olup, kambiyo senedi vasfındadır. Bu belge ile alacaklının kambiyo senetlerine mahsus haciz yolu yerine genel haciz yolunu seçmesi ve bu suretle tercih edilen takip şekli, belgenin niteliğini ve uygulanması gerekli yasa hükümlerini etkilemez. Bu durumda TTK.nun 661. maddesinde yer alan 3 yıllık zamanaşımı süresi dolduğu için, borçlunun itiraz dilekçesinde yer alan zamanaşımı itirazı yerindedir. Mahkemece itirazın kaldırılması talebinin reddine karar verilmesi gerekirken yazılı gerekçe ile istemin kabulü isabetsizdir...)
 
 …
@@ -173,6 +205,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının H.U.M.K.nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76823400)
 
 3289 Sayılı Yasanın 14/2. maddesinde belediyelerin bir sene evvelki gelir toplamlarının yüzde birini bütçelerinin tasdikini takip eden (6) ay içinde İl Spor Müdürlüğüne aktaracakları öngörülmüştür. Alacaklı, takip talepnamesinde anılan yasa hükmü uyarınca kuruma ödenmesi gerekli 1999,2000 ve 2001 yıllarına ilişkin alacağı talep ettiğini belirtmiş borçlu 1999 yılına ait borcun ödendiğini ileri sürmüş ayrıca 2000 ile 2001 yılları yönünden borca kısmen itiraz etmiştir. Alacaklı vekilince borçlu belediyece düzenlenmiş 11.2.2002 tarihli belgeye dayanılarak itirazın kaldırılması istenmiştir. Bu belgede 1999 yılına yönelik alacağın varlığına ilişkin bir kayıt yok ise de, borçlunun icra dairesine verdiği itiraz dilekçesinde (borcun ödendiğinin) ileri sürüldüğü görülmektedir. Borçlu, borç doğuran hukuki ilişkiyi kabul edip itirazını “ödeme olgusuna” dayandırdığına göre, itirazın kaldırılması isteminin icra mahkemesinde incelenmesi sırasında, alacaklının artık İİK.nun 68/1 maddesinde belirtilen bir belgesinin mevcut olup olmadığı üzerinde durulmasına gerek ve yer yoktur.
 Borçlu 1999 yılı alacağına yönelik ödeme iddiasını İİK.nun 68.maddesinde sayılan belgelerle ispatlayamadığından bu alacak kalemine yönelik itirazın kaldırılmasına karar verilmesi açıklanan nedenle doğru olup borçlu vekilinin bu yöne ilişkin temyiz itirazları yerinde değil ise de;
@@ -197,6 +231,8 @@ Alacaklıların temyiz itirazlarının kabulü ile İzmir Bölge Adliye Mahkemes
 
 ## Yargıtay 12. HD 2026/1778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209480600)
+
 Dairemizin yerleşik içtihatlarına göre, borcun olmadığı, itfa veya imhal edildiğine dair sunulan belgenin takip konusu borç sebebiyle verildiğinin kabul edilebilmesi için belgede, takip dayanağı senede açıkça atıfta bulunulması ya da alacaklının kabulü zorunludur.
 
 …
@@ -204,6 +240,8 @@ Dairemizin yerleşik içtihatlarına göre, borcun olmadığı, itfa veya imhal 
 İstanbul Anadolu 6. İcra Hukuk Mahkemesinin 15.02.2024 tarih ve 2023/645 Esas-2024/120 Karar sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 12. HD 2026/1509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208859100)
 
 …
 
@@ -215,6 +253,8 @@ Belirtilen nedenlerle istinaf isteminin esastan reddine karar verilmesi gerekirk
 
 ## Yargıtay 12. HD 2026/717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203700600)
+
 İİK'nın 269/2. maddesi gereğince borçlu itirazında kira sözleşmesini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse kira sözleşmesi kabul edilmiş sayılır. Bu hükmün anlamı, takibe dayanak kira sözleşmesinin o takip yönünden varlığının ve geçerliliğinin tartışılmayacağıdır. Kira sözleşmesine itiraz etmeyen borçlu İcra mahkemesinde kira sözleşmesini inkar edemez. İnkar etse dahi Kanun'un bu emredici hükmü gereğince icra mahkemesi hakimi kira sözleşmesinin varlığı ve geçerliliği konusunda bir araştırma yapamaz. Çünkü Kanun kira sözleşmesini o takip bakımından çekişmeli olmaktan çıkarmıştır. Maddi hukuk bakımından kira borcu olmasa bile kira sözleşmesine itiraz edilmediği için takip talebinde yazılı miktar o takip dosyası için geçerli kabul edilir. Böylece kira borcunun varlığı Kanun'un hükmü uyarınca çekişmesiz hale geleceği için ayrıca ispatına gerek kalmaz. Borçlu İİK'nın 269/c maddesi çerçevesinde kiranın ödendiğini veya sair bir sebeple istenemeyeceğini icra dairesinde itiraz olarak ileri sürmeli ve anılan maddede yazılı belgelerle ispat etmelidir.
 Borçlunun sair bir sebeple kira borcunun belli bir süre için indirimli olarak istenebileceğine ilişkin itirazını icra dairesinde ileri sürmediği görülmektedir. Bu nedenle ileri sürdüğü itiraz sebeplerini Kanun'da yazılı belgelerle ispat etmelidir. Borçlunun yargılama esnasında kira sözleşmelerine ilişkin farklı beyanları (geçerli sözleşmenin farklı sözleşme olduğu, ek protokol vs.) kesinleşen kira sözleşmesi ve kira borcu karşısında İcra mahkemesince incelenemez. Borçlu bu itirazlarını ancak genel mahkemelerde açılacak bir davada ileri sürebilir.
 
@@ -223,6 +263,8 @@ Borçlunun sair bir sebeple kira borcunun belli bir süre için indirimli olarak
 Belirtilen tüm bu nedenlerle; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının ONANMASINA karar verilmesi gerektiğinden …
 
 ## Yargıtay 10. HD 2025/13713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204514600)
 
 Davalılar cevap dilekçesinde özetle, davacı şirketin iddialarının hukuki dayanaktan yoksun soyut ve mesnetsiz olduğunu, müvekkili davalılar tarafından davacı şirkete karşı açılan maddi ve manevi tazminat talepli davayı kabul eden Ankara 11. İş Mahkemesinin 2008/142 Esas ve 2011/1883 Karar sayılı kararı Yargıtay 21.Hukuk Dairesi tarafından esastan bozulmadığını, Ankara 11.
 

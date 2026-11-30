@@ -39,6 +39,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 53. HD 2025/933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180679800)
+
 Davacı vekili dava dilekçesinde özetle; Davacı ile davacının müşterisi olan dava dışı ... ... Baskı Açıkhava Reklam Hizm.Tur.A.Ş (...) arasında imzalanmış olan faktöring sözleşmesi gereği müşterinin davalıdan olan alacağının temlik alındığını, temlik alınan takibe konu faturanın bildiriminin 29.04.2016 tarihli yazıyla 05.05.2016 tarihinde davalıya tebliğ edildiğini, bu temlikden ötürü davalının davacıya 81.420,00 TL borcu doğduğunu, davalının bu borcu ödememesi üzerine İstanbul Anadolu 24. İcra Müdürlüğü'nün ...
 
 …
@@ -62,6 +64,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İSTANBUL ANADOLU 3. ASLİY
 
 ## İstanbul BAM 13. HD 2025/932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152526700)
+
 Anılı kanuni düzenlemeye göre, bir uyuşmazlığın ticari dava sayılması için TTK 4/1.maddesine göre her iki tarafında tacir olması ve ticari işletmeleri ilgili hususlardan doğması, yahut tarafların tacir olup olmadıklarına bakılmaksızın "a-f" bentlerinde sayılan hususlardan doğmasının gerektiği açıktır. Yukarıda açıklanan hususlarda yapılan incelemede; huzurdaki davanın 6102 sayılı TTK'nın 4. maddesinin "a-f" bentlerinde sayılan mutlak ticari davalardan olmadığı, nispi ticari dava niteliğinin bulunup bulunmadığı hususunda ise her iki tarafın tacir olması ve uyuşmazlığın tarafların ticari işletmesi ile ilgili olması kriterinin bulunması gerekmektedir.Açıklanan hususlarda yapılan incelemede; davanın itirazın iptalinden kaynaklanan alacak istemine ilişkin olduğu, davacı tarafından davalı ile arasındaki ilişkinin acentelik olduğu ileri sürülmüş ise de TTK 102. ve devamında düzenlenen maddeler gereği taraflar arasında imzalanan 20/12/2023 tarihli "Üye İş Yeri Sözleşmesi"nin acentelik sözleşmesi vasıflarını taşımadığı ve bayiilik sözleşmesi olduğu görülmekle davanın mutlak ticari dava olmadığı anlaşılmıştır.
 O halde mahkememizin görevli olup olmadığının anlaşılması için TTK 4/1. maddesi gereği davanın nispi dava niteliğinde olup olmadığının tespiti gereklidir. Bu kapsamda davalı ... hakkında Kocasinan Vergi Dairesi Müdürlüğüne yazılan müzekkereye ;"...Dairemizin ... (TC Kimlik No: ...) vergi kimlik numarasında kayıtlı mükellefi ... hakkında ilgide kayıtlı yazınıza istinaden bilgisayar kayıtlarımızın tetkiki neticesinde; 07.10.2022 tarihi itibariyle şahıs mükellefiyet kaydının yapıldığı ve yazımız tarihi itibariyle mükellefiyet kaydının devam ettiği görülmüş olup ödevlinin Dairemizdeki mükellefiyeti nedeniyle son olarak 213 Sayılı VUK kapsamında İşletme Hesabı Esasına göre defter tuttuğu ve ikinci sınıf tüccar olduğu anlaşılmıştır.., " şeklinde yanıt verildiği, davacı tacir olmakla birlikte davalının tacir olmadığı böylece eldeki davanın nispi ticari dava da olmadığı anlaşılmıştır. Yapılan incelemeler sonrası somut uyuşmazlık yönünden Asliye Hukuk Mahkemelerine görevsizlik kararı vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
 
@@ -70,6 +74,8 @@ O halde mahkememizin görevli olup olmadığının anlaşılması için TTK 4/1.
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160180900)
 
 …
 
@@ -84,6 +90,8 @@ Protokol içeriğine göre çeklerin verilen siparişlere karşılık avans olar
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 17/10/2023 Tarih 2018/118 Esas 2023/781 Karar sayılı asıl ve birleşen davalara yönelik kararın HMK 353(1)a-6 gereği KALDIRILMASINA; "Asıl ve birleşen davalar yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davalı ... Tic. A.Ş. ve feri müdahil ... Faktoring AŞ vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına …
 
 ## İstanbul BAM 14. HD 2025/928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160019300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Asıl dava, ticari satımdan kaynaklı açık hesap alacağının tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67.maddesi uyarınca iptali; karşı dava ise aynı ilişkiden kaynaklı alacağın tahsili taleplerine ilişkindir.
 
@@ -100,6 +108,8 @@ HÜKÜM;Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2.maddesi uyarınca
 
 ## Sakarya BAM 7. HD 2025/923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152376900)
+
 İlk derece mahkemesince; "... Açılan davanın HMK'nın 114/2 ve 115/2 maddeleri gereğince USULDEN REDDİNE ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -111,6 +121,8 @@ Dava; taşıma işi nedeni ile dava dışı sigortalının zarar gören ürünle
 Dava dilekçesine ekli belgeler incelendiğinde, davalı ... tarafından 22.08.2021 tarihinde nakliye bedeline ilişkin fatura düzenlendiği, kaza tespit tutanağında davalı aracının kusurlu olduğunun tespit edildiği, dava konusu emtiaların araçta bulunduğu, taşıma sözleşmesinin yazılı yapılmasının geçerlilik şartı olmadığı, davalılar tarafından bu hususun inkar edilmediği, ispat şartı açısından taşıma sözleşmesinin kurulduğuna ilişkin yeterli delilin bulunduğu, bu nedenle Mahkemenin taşıma sözleşmesi bulunmadığından İcra Dairesinin yetkisi bulunmadığından, icra dairesinin yetkisi, itirazın iptali davası açısından dava şartı olduğundan davanın usulden reddine karar verilmesi hatalı bulunmuştur. Bunun yanında icra dairesinin yetkisi kamu düzenine ilişkin olmadığından, icra dairesinin yetkisine yalnız davalı ... tarafından itiraz edildiğinden, her iki davalı yönünden de, icra dairesinin yetkisizliği nedeniyle davanın usulden reddi doğru görülmemiştir.
 
 ## İstanbul BAM 15. HD 2025/887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169563400)
 
 Sayfasında belirtildiği üzere, 07.01.2017 tarihli 37.643,94 TL, 27.01.2017 tarihli 4.711,77 TL, 22.02.2017 tarihli 24.801,48 TL iade faturaları ile 1.683,92 TL alacak kaleminden kaynaklandığı,07.01.2017 tarihli 37.643,94TL iade faturasının, 4.032,00 TL, 297,00 TL, 30.499,00 TL alacak kalemlerinden oluştuğu cevap dilekçesindeki açıklamalarda dikkate alınarak ... numaralı siparişe ilişkin olduğu, raporda ve ek raporda sözleşme maddeleri, mail içerikleri de dikkate alınarak bu faturanın ayrıntılı olarak değerlendirilmesinin yapıldığı, bu açıklamalarda dikkate alınarak bu faturaların davacı alacağından düşülmesinin yerinde olmadığının değerlendirildiği,27.01.2017 tarihli 4.711,77 TL iade faturasının, 4.074,75 TL ve 288,00 TL faturalardan oluştuğu, ... ve ... numaralı siparişlere ilişkin olduğu, raporda ve ek raporda sözleşme maddeleri, mail içerikleri de dikkate alınarak bu faturaların ayrıntılı olarak değerlendirilmesinin yapıldığı, bu açıklamalarda dikkate alınarak bu faturanın davacı alacağından düşülmesinin yerinde olmadığının değerlendirildiği, 22.02.2017 tarihli 24.801,48 TL iade faturasının, 4.540,00TL (... nolu sipariş), 3.503,00TL( bu fatura kalemleri, 1.118,00 TL(... nolu
 sipariş) ve 2.385,00TL(... nolu sipariş) den oluşur), 10.063,00TL, 1.728,00 TL (... nolu sipariş), 2014,00TL(... nolu sipariş) ve 1.525,00TL (... ve ... nolu siparişlere) ilişkin olduğu, raporda ve ek raporda sözleşme maddeleri, mail içerikleri de dikkate alınarak bu faturalarnın ayrıntılı olarak değerlendirilmesinin yapıldığı, bu açıklamalarda dikkate alınarak 2.385,00TL faturanın davacının alacağından düşülmesi gerektiği diğer faturaların davacının alacağından düşülmesinin yerinde olmadığının değerlendirildiği,Dosya kapsamındaki tüm siparişlerin ve iade faturaların dosya kapsamında yer alan sözleşme maddeleri, mail yazışmaları, faturalar, sevk incelendiği, siparişlerin 2016 yılında gerçekleştirildiği, ayıplı olduğu iddia edilen kumaşların taraflar arasında gidip geldiği, kesime alındığı, üretime dahil edilmesi nedeniyle tekstil sektörü bilirkişinin dosya kapsamı üzerinden değerlendirmede bulunduğu, davalının ayıp iddiasına ilişkin davadan önce alınmış bir raporun olmadığı, davacı tarafın düzenlediği faturalarda kesime giren kumaşlarda, davacı tarafın onayı olmadığı takdirde sorumluluğun davalıda olduğu, ek ve kök heyet raporunda, dosya kapsamında yer alan diğer raporlarında
@@ -135,6 +147,8 @@ Dava, eser sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 Bu açıklamalardan sonra somut olaya gelince, davanın faturaya dayanan itirazın iptali istemi ilişkin bulunduğundan .../... fatura tarihli ....-TL faturanın hangi nedenle düzenlendiği, dava dilekçesinde sıralanan hususların faturaya dahil olup olmadığı, zararı oluşturduğu iddia olunan her bir vakıa açısından sözleşmeye göre davalıya sorumluluk yüklenip yüklenemeyeceği, yapılan masraflara ilişkin fatura ve diğer belgelerin dosyaya ibraz edilip edilmediği, taraf defterlerinde kayıtlı olup olmadığı, mahkemece yargılama sonunda verilen kararda, taraflar arasındaki sözleşmenin niteliği, tarafların mevcut sözleşmeye göre birbirlerine karşı hak ve yükümlülükleri, taraf delillerinden hangisine üstünlük tanınıp hangisine tanınmadığı ve bunların nedenlerinin açıklanmadığı, varılan hükme hangi gerekçelerle ulaşıldığının belirtilmediği HMK 297 maddesine uygun gerekçe yazılmadığı anlaşılmakla davacının istinaf nedenlerinin kamu düzeni açısından kabulü gerekmiştir.
 
 ## İstanbul BAM 14. HD 2025/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160540500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... davacı tarafından davalıdan 59.572,98 TL alacaklı olduğundan bahisle davalı aleyhine icra takibi başlatıldığı, iş bu dava konusunun davalının icra takibine yaptığı itirazın iptali ile icra inkar tazminatı hükmedilmesi talebine ilişkin olduğu, davacı tarafından davalı aleyhine 06/12/2022 tarihinde icra takibi başlatıldığı, icra ödeme emrinin 15/12/2022 tarihinde davalıya tebliğ edildiği, davalı borçlu tarafından davaya konu borcun 19/12/2022 tarihinde banka havalesi ile davalının hesabına ödendiği, daha sonra icra takibinde borca itiraz ettiği anlaşılmıştır.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2023/1174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971126100)
+
 Davalı vekili özetle; taraflarca akdedilen 30.01.2018 tarihli sözleşmede iş süresinin alt yüklenici olurunun alındığı tarihten itibaren 30 gün olarak belirlendiğini, revize tahdit krokisinin 04.06.2018 tarihli e-posta ile davacıya gönderildiğini, iş süresinin bu tarihten itibaren 30 gün olduğunu, davacının iki takım cilt ve üç takım haritayı kontrol ve onay için 07.08.2018 tarihinde bizzat idareye sunduğunu, 14.08.2018 tarihinde onaylandığını, işin 64 günde tamamlandığını, gecikilen 34 gün için günlük binde beş oranında gecikme cezası hesaplanması gerektiğini, davacının düzenlediği 28.12.2018 tarihli faturanın müvekkili tarafından noter marifetiyle 03.01.2019 tarihli ihtarname ekinde iade edildiğini savunarak davanın reddine ve kötü niyet tazminatının tahsiline karar verilmesini talep etmiştir.
 
 İlk Derece Mahkemesince; "Dosya içerisinde toplanan tüm deliller, taraf vekillerinin beyanları, bilirkişi raporu, icra takip dosyası ve tüm dosya içeriğine göre; taraflar arasında yukarıda detayları belirtilen sözleşme ile davacının davalıdan gölet yeri ve rezervuarının 1/1000 ölçekli haritasının alınması işi konusunda anlaşma yapıldığı, dava dışı DSİ kurum yazı cevabı incelendiğinde davalı ile dava dışı kurum arasında Bingöl-Çapakçur Göleti ve Sulaması Planlama Mühendislik Hizmetleri'' konusunda yapılan sözleşme uyarınca birinci ve ikinci hak ediş bedelleri toplamı 120.000,00-TL'nin davalı tarafından alındığı, tarafların usulüne uygun tutulmuş ticari defter ve kayıtlarına bakıldığından davacının fatura miktarı kadar davalıdan alacaklı olduğu, takip konusu faturanın davalı defterlerinde bir kaydının bulunmadığının tespit edildiği anlaşılmıştır.
@@ -30,6 +32,8 @@ Harita mühendisi bilirkişi marifetiyle açıklandığı üzere harita üretim 
 eklenmeyeceği, sözleşmede belirtilen davalı tarafından ödenmeyen fatura tutarı kadar davacının davalıdan alacaklı olduğu anlaşılmıştır. Dosya içerisinde toplanan deliller, icra dosyası, ticari defter kayıtları, bilirkişi raporu ve tüm dosya içeriğine göre, davacı tarafın, sözleşmeye istinaden faturadan kaynaklanan ve bilirkişi raporu ile hesaplanan alacak için icra takibi yapmakta haklı olduğu, yukarıda belirtilen olgular ve taleple bağlılık ilkesi gereği davanın kabulüne karar verilmesi" gerektiği gerekçesiyle "1-DAVANIN KABULÜ ile; Davalı hakkında başlatılan Ankara 19.İcra Müdürlüğünün 2019/470 takip sayılı dosyasına yapılan itirazın iptali ile 23.600-TL üzerinden takibin devamına, Asıl alacak miktarı likit olduğundan % 20 icra inkar tazminatının davalıdan tahsili ile davacıya ödenmesine" karar vermiştir.
 
 ## İstanbul BAM 43. HD 2023/1151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985814500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Yukarıda anılan içtihat ve yasal düzenlemeler uyarınca dava konusu uyuşmazlığı ele aldığımızda ,davacının lehtar/hamil sıfatına haiz olduğu bu iki sıfat ve talep hakkının birleştiği ,davalı keşidecinin aralarındaki temel ilişkiyi inkar etmediği bu hususun ticari defterlerden de anlaşıldığı bu hali ile davacı hamil açısından kambiyo senedinden kaynaklanan talep hakkı ile temel borç ilişkisinden kaynaklanan talep hakkının yarışması söz konusu olmakla temel borç ilişkisi (TBK 82 vd.) ile sebepsiz zenginleşme müesseseleri (TTK 732 ) birbiriyle yarışan talepler olmakla ,davacı yan 16/10/2018 takip başlattığı müracaat hakkı düşen çekin vadesinin de 27/09/2018 olduğu nazara alındığında; her iki yarışan talep hakkına göre de zaman aşımı dolmadığı gibi dava dilekçesinden davacının TBK hükümleri çerçevesinde talepte bulunduğu ve talebinde haklı olduğu anlaşılmakla açılan davanın kabulüne" karar verilmiştir.Bu karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -44,6 +48,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davalı vekilinin ist
 
 ## Ankara BAM 22. HD 2023/1148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946049500)
+
 Davalı ... ....
 
 …
@@ -55,6 +61,8 @@ Dava, faturaya dayalı alacağının tahsili için başlatılan icra takibine ka
 Ankara 31. İcra Müdürlüğünün 2017/20118 Esas sayılı icra takip dosyasının yapılan incelemesine göre, 24/10/2017 tarihinde alacaklı davacı tarafından borçlu davalılar aleyhine faturalara dayalı olarak toplam 950.881,46 TL alacağın tahsili için ilamsız icra takibi başlatıldığı, davalı borçluların süresinde borca itiraz ettiği, itirazın iptali davasının İİK 67.maddesi uyarınca süresinde açıldığı anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2023/1119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964717700)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tarafların tacir olması nedeniyle, tarafların ticari defterlerinin incelenmesine karar verilmiş, davacı tarafın ticari defter kayıtları incelenmiş, davalının defterlerini ibraz etmediği anlaşılmıştır. Dosyaya sunulan 31/05/2019 tarihli ve davacı tarafın itirazı üzerine aldırılan 01/08/2019 tarihli mali bilirkişi raporları uyarınca; davacı defterlerinin usulüne uygun olarak tutuldukları ve sahibi lehine delil niteliğinin bulunduğu, davacı defterleri uyarınca davacının davalıdan takip tarihi itibariyle 8.482,18 TL alacaklı olduğu anlaşılmıştır.
 
@@ -69,6 +77,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2023/1117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918674600)
+
 Noterliğinde düzenlenen cevabı ihtarname ile faturanın haksız olarak düzenlendiği, muhasebe kayıtlarına alınmadığı, yansıtma adı altında düzenlenen faturanın müvekkili aleyhine hangi gerekçeye dayanılarak düzenlendiğinin anlaşılamadığı, hiçbir maddi gerekçeye dayanmaksızın düzenlenmiş olan faturanın kabul edilmediğini, muhasebe kayıtlarına alınmadığının bildirildiği, taraf şirket yetkilileri arasında mail yazışmalarının olduğu, 28.04.2014 tarihli mailde yüklemenin 20.03.2014 tarihli transit süresinin 25 günü aştığı için varış firması ile problem yaşandığı, gecikmeyle alakalı taraflarının ceza durumunun söz konusu olduğu, bu durumun karşı taraftan kaynaklandığı, ilgili firmayla yazışmaların devam ettiği, kabul etmemekte direttiklerini belirtmiş oldukları 10 Mayıs 2014 tarihli ihtarname cevabında uluslararası nakliyede gümrük, çekici, roro vs gibi işlemlerden dolayı enderde olsa gecikmelerin yaşanabildiği bu sebeple bahse konu ceza faturalarının firmalarının prosedürleri gereği kabul etmediklerini yinelemek istediklerini, davacı şirket yetkilisi tarafından beyan edildiği, davalı şirket tarafından 17.06.2014 tarihinde KDV dahil 12.922,65 TL yansıtma faturası adı altında davacı şirket
 için e-fatura düzenlendiği ve devamında yukarıdaki ihtarnameler gerçekleştirildiği, davacı şirket tarafından navlun faturalarına dair alacağın tahsili amacıyla 12.12.2014 tarihinde İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında 12.922,65 TL tutarlı navlun fatura alacaklarının tahsili amacıyla ilamsız icra takibi başlatıldığı, davalı şirketin yasal sürede borca ve ferilerine itiraz ettiği, davacı şirketin ise İİK 67.maddesi gereğince itirazın iptali davasını açmış olduğu anlaşılmıştır.
 
@@ -81,6 +91,8 @@ nakliyeci firmaya fatura edilmesinin mümkün olmadığı, sonuç olarak, daval�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 17. HD 2023/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951666700)
 
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi 02/06/2022 tarihli kararı ile, davalının takibe itirazının kaldırılmasına, takibin 86.003,50- asıl alacak ve 86.003,50-₺ ₺ asıl alacağa takip tarihinden itibaren avans faizi uygulanmak sureti ile 17.200,00- inkar₺ tazminatı, 1.488,64- bakiye harç, 833,00- yargılama gideri, 9.630,28- ilam vekalet₺ ₺ ₺ ücreti, 8.568,27- işlemiş faiz ve (17.200,00- + 1.488,64- + 833,00- + 9.630,28- =₺ ₺ ₺ ₺ ₺ 29.151,92- ) 29.151,92- 'ye takip tarihinden itibaren yasal faiz oranı uygulanmak sureti ile₺ ₺ takibin devamına, davalı şirketin iflasına karar verilmiş, davalı vekili hükmü istinaf etmiştir.
 
@@ -96,10 +108,14 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1)Davalı vekilinin isti
 
 ## İstanbul BAM 15. HD 2023/1077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958569600)
+
 Davalı taraf davacının ürünleri süresinde teslim etmemesi edeniyle başka firmadan ürün alınması, davacının grafik kayıtlarını davalıya vermemesi nedeniyle yeniden grafik kaydı yapılması sonucu yapılan masraflar için söz konusu üç fatura düzenlenerek davacı hesabına borç kaydedilmiş ise de bilirkişi raporunda belirtildiği üzere, "fazla faturalandırılan ürün iadesi"ne ilişkin 5.163,90-TL bedelli fatura yönünden, ürün iadesinin yapıldığına ilişkin bir delil sunulmaması; ciro primine ilişkin 3.431,51-TL bedelli fatura dayanağının ne olduğu ve hesaplamanın ne şekilde yapıldığına ilişkin delil sunulmaması; "konteyner bekleme, işçilik, müşteri iskonto, grafik iskonto" nedeniyle düzenlenen 22.893,42-TL bedelli fatura yönünden de herhangi bir dayanak belge sunulmaması nedenleriyle söz konusu zarar kalemlerinin ispatlanamadığı, bu nedenlerle, davacının takip konusu 67.342,96-TL asıl alacağı talep etmekte haklı olduğu sonucuna varılmakla, yerel mahkemece yazılı gerekçelerle davanın kısmen kabulüne, asıl alacak üzerinden itirazın iptaline karar verilmesi yerinde olmuştur. Bilindiği üzere, muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer.
 Borcun ifa edileceği gün, kesin vade şeklinde taraflarca birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle borçlu temerrüde düşmüş olur (BK 101. TBK 117. Madde). Anılan maddeler uyarınca istenebilir hale gelen bir alacağa dava tarihinden önce faiz yürütülebilmesi için davalıya usulüne uygun ihtarname gönderilip temerrüde düşürülmesi gerekir. Kesin vade olmadığı gibi temerrüde düşüren ihtarname de çekilmeden icra takibi yapılmış ise takip tarihinde temerrüt gerçekleşir. (11.12.1957 tarih 17/29 sayılı İBK). Somut olayda, davacı tarafça usulüne uygun temerrüt ihtarı gönderilmediğinden icra takibinden önce davalı temerrüde düşürülmemiştir. Bu nedenle, yerel mahkemece işlemiş faiz talebinin reddine karar verilmesi usul ve yasaya uygun bulunmuştur. Yargıtay (Kapatılan) 15.
 
 ## İstanbul BAM 3. HD 2023/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880999400)
 
 Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.
 
@@ -117,6 +133,8 @@ B- Ticari defterler kayıtlarına göre; taraflar arasındaki akdi ilişkinin 06
 K A R A R: Yukarıda açıklanan nedenlerle; A-Davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine, B-Davacının istinaf başvurusunun kabulü ile karar HMK 353/1-b-2 maddesi uyarınca düzeltilerek ,yeniden esas hakkında; 1-Davanın KABULÜ İLE, davalının İstanbul ...İcra Müdürlüğü'nün ... Esas sayılı takibine yaptığı itirazın 58.584,22-TL asıl alacak yönünden İPTALİNE …
 
 ## İstanbul BAM 17. HD 2023/1023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948672600)
 
 Dava, ticari ilişki kapsamında fazladan tahsil edildiği belirtilen alacağın tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir.
 

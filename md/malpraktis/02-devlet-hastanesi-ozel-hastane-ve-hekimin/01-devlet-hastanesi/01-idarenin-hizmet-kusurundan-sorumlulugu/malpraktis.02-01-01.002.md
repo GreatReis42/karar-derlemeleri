@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2022/7342 E., 2025/6100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212764900)
+
 Tebliğ'in 4. maddesinin 1. fıkrasının (p) bendi ve "Renk Kodlaması ve Triyaj Uygulaması" başlıklı Ek-4'ün Yeşil renk kodlamasını içeren satırı yönünden, dava konusu düzenlemede "triyaj" uygulamasına dair yeni bir tanım yapıldığı, triyaj işleminin doğrudan tabip veya bu konuda eğitim almış sağlık personeli tarafından gerçekleştirileceği yolunda önceki Tebliğ'de yer alan belirgin ifadenin, "görevli sağlık personeli" şeklinde değiştirildiği, triyajın "öncelik belirleme" olan amacına "ilgili tedavi birimine yönlendirme"nin eklendiği, Tebliğ Ek-4te, renk kodlamasının "yeşil" olarak belirlendiği, uygulamada, "hayati tehlikesi olmayan", "basit sağlık sorunları olan", "aktif yakınması olmayan" kişilerin acil servis içinde yeşil alanda muayene edileceklerinin düzenlenmiş olduğu, ancak dayanak Yataklı Tedavi Kurumları İşletme Yönetmeliğinde "vardiya sistemi veya mesai başlangıç saatleri değiştirilerek gördürülemeyen hizmetler için" öngörülenin acil servis hizmeti değil normal nöbetler olduğu, dava konusu Tebliğ'de ve yine Acil Sağlık Hizmetleri Yönetmeliği'nde "yeşil alan" tanımının bulunmadığı, dolayısıyla dayanak mevzuatta ve kendi içinde tanımına, amacına yer verilmemiş ve esas olarak
 düzenlemenin konusu olan acil sağlık hizmetleri kapsamında da yer almayan bir uygulamanın Tebliğin ekinde yer almakta olduğu, her iki düzenleme birlikte ele alındığında acil servisin ve acil serviste hizmet sunacak hekimlerin görev tanımlarında, tıp biliminin gereklerine uyumlu olmayan hükümlerin yer aldığı, diğer yandan acil tıbba ilişkin özel eğitim almamış sağlık çalışanlarının hem "öncelik belirleme" hem de "ilgili tedavi birimine yönlendirme" olarak belirlenen görev tanımlarının, sağlık hizmetinin gereklerine, acil tıp hizmetinin hedeflerine aykırı olduğu;
 
@@ -38,6 +40,8 @@ Bu nedenlerle, 13/09/2022 tarih ve 31952 sayılı Resmî Gazete'de yayımlanan Y
 
 ## Danıştay 10. D. 2022/5590 E., 2025/5545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211688600)
+
 Dosyanın incelenmesinden, davacılardan anne ...'un 25/07/2017 tarihinde Gazi Yaşargil Eğitim ve Araştırma Hastanesine başvurduğu, saat 21:00’de NST’ye bağlandığı, çekilen USG’de baş geliş, amniyon mayi yeterli olduğu, 26/07/2017 tarihinde çekilen USG’de baş geliş, amniyon mayi yeterli olduğu, saat 11:00’de "..." isimli ilacın enjekte edildiği, 27/07/2017 tarihinde ... konsültasyon cevabında doğum planlanması önerildiği, 28/07/2018 tarihinde 19:00’da Propess uygulandığı, 29/07/2018 tarihinde Propess tedavisi sonlandırılarak sezaryen operasyonuna alındığı, küçüğün 30/07/2018 tarihinde 9/10 APGAR’lı olarak doğduğu, muayenesinde hipotonik olduğu, anne yanına verildiği, anne yanında satürasyonun yükselmemesi ve inleme şikayetleri ile yenidoğan yoğun bakım ünitesine alındığı, entübe edildiği, "ampisilin" ve "gentamisin" tedavisine başlandığı, "konjenital pnömoni" ön tanısı ile takip edildiği, 31/07/2017 tarihinde yapılan transfontanel USG’de özellik saptanmadığı, kan ve gaita kültürlerinde patojen üremediği, 04/08/2018 tarihinde extübe edilerek NCPAP’a alındığı 07/08/2018 tarihinde hood O2’ye geçildiği, 10/08/2018 tarihinde oksijen ihtiyacı olmadığı, 15/08/2018 tarihinde önerilerde
 bulunularak ve 6 (altı) ay sonra poliklinik kontrolüne çağrılarak taburcu edildiği, sonrasında Diyarbakır Çocuk Hastalıkları Hastanesince düzenlenen ...tarih ve ... sayılı "Çocuklar İçin Özel Gereksinim Raporu (ÇÖZGER)"nda çocuğun engel durumunun serebral palsi hastalığından kaynaklı olup sinir sistemi alanı bakımından özel koşul gereksiniminin olduğu hususunun belirtildiği, davacılar tarafından, 30/07/2017 tarihinde Diyarbakır Gazi Yaşargil Eğitim ve Araştırma Hastanesinde doğan ...'un, doğum sırasında ve sonrasında uygulanan yanlış tıbbi müdaheleler neticesinde engelli hale gelmesinde davalı idarenin hizmet kusurunun bulunduğundan bahisle uğranıldığı ileri sürülen zararlara karşılık maddi ve manevi tazminatın davanın açıldığı tarihten itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -46,6 +50,8 @@ bulunularak ve 6 (altı) ay sonra poliklinik kontrolüne çağrılarak taburcu e
 2\. ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/2383 E., 2025/5536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213133700)
 
 Anayasa’nın 56. maddesinde, Devletin; herkesin hayatını, beden ve ruh sağlığı içinde sürdürmesini sağlamak, insan ve madde gücünde tasarruf ve verimi artırarak, işbirliğini gerçekleştirmek amacıyla sağlık kuruluşlarını tek elden planlayıp hizmet vermesini düzenleyeceği ve bu görevini kamu ve özel kesimlerdeki sağlık ve sosyal kurumlardan yararlanarak, onları denetleyerek yerine getireceği düzenlenmiştir.
 
@@ -66,6 +72,8 @@ Açıklanan nedenlerle, Yönetmeliğin 9. maddesinin 1. fıkrasının (g) bendin
 
 ## Danıştay 10. D. 2022/3729 E., 2025/5214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228495300)
+
 Sağlık hizmet sunucularının hizmet sunumu bakımından basamağının belirlenmesi amacıyla Sağlık Bakanlığınca hazırlanan ve 10/02/2022 tarih ve 31746 sayılı Resmi Gazete'de yayımlanan Sağlık Hizmet Sunucularının Basamaklandırılmasına Dair Yönetmeliğin 5. maddesinde, birinci basamak sağlık hizmet sunucuları, ilgili mevzuatında tanımlanan, hastaların ayaktan veya yataklı teşhis ve tedavilerinin yapıldığı sağlık kuruluşları şeklinde tanımlanmış, birinci basamak ayaktan teşhis ve tedavi hizmeti sunan sağlık hizmet sunucuları sayılmış; 6. maddesinde, ikinci basamak sağlık hizmet sunucuları, ilgili mevzuatında tanımlanan ayaktan veya yataklı teşhis, tedavi ve rehabilitasyon hizmeti verilen sağlık kurumları şeklinde tanımlanmış, ikinci basamak sağlık hizmet sunucuları arasında eğitim ve araştırma hastanesi olmayan devlet hastaneleri ve dal hastaneleri ile bu hastanelere bağlı semt poliklinikleri, entegre ilçe hastanesi, Bakanlığa bağlı ağız ve diş sağlığı merkezleri, kamu kurumlarına ait olup Bakanlıkça ruhsatlandırılmış olan hastaneler, tıp merkezleri ve dal merkezleri, özel hastaneler, özel tıp merkezleri ve dal merkezleri, ağız ve diş sağlığı hastaneleri, diyaliz merkezleri, üremeye
 yardımcı tedavi merkezleri, hiperbarik oksijen tedavi merkezleri, tıbbi laboratuvarlar gibi müstakil olarak ruhsatlandırılan tanı ve tedavi merkezleri sayılmış; -dava konusu düzenleme tarihinde yürürlükte olan haliyle- 7. maddesinde, üçüncü basamak sağlık hizmet sunucuları, ilgili mevzuatında tanımlanan ileri tetkik ve özel tedavi gerektiren hastalıklar için yüksek teknoloji içeren ve/veya eğitim ve araştırma hizmetlerinin verilebileceği altyapıya sahip üst düzey hastaneler şeklinde tanımlanmış, Bakanlığa bağlı eğitim ve araştırma hastaneleri ile devlet ve vakıf üniversitelerine ait hastanelerin doğrudan üçüncü basamak olarak basamaklandırılacağı, bunlar dışında üçüncü basamak olmak isteyen hastanelerin, bu Yönetmelikte belirtilen koşul ve şartları karşıladıklarına dair hazırladıkları müracaat dosyası ile Bakanlığa başvuracağı, başvuruların Bakanlıkça koşul ve standartlar açısından değerlendirilerek uygun görülenlerin üçüncü basamak hastane olarak basamaklandırılacağı düzenlenmiştir.
 
@@ -76,6 +84,8 @@ Açıklanan nedenlerle, bu kısım yönünden davanın reddine karar verilmesi g
 …
 
 ## Danıştay 10. D. 2022/3626 E., 2025/5004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210842900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -89,6 +99,8 @@ Hastanesi Beyin ve Sinir Cerrahisi bölümüne başvurduğu, bu hastanede herhan
 2 ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/8470 E., 2025/4982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209863100)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesin ... tarih ve E:..., K:... sayılı kararıyla, davanın reddine karar verilmiştir.
 
@@ -106,6 +118,8 @@ Davanın reddine ilişkin...İdare Mahkemesi kararına yönelik olarak yapılan 
 
 ## Danıştay 10. D. 2022/4019 E., 2025/4892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210376300)
+
 Dava dosyasının incelenmesinden; ...'in gebe olarak takibinin yapıldığı Tavşanlı Doç. Dr. Mustafa Kalemli Devlet Hastanesine doğum yapmak üzere 06/10/2016 tarihinde müracaat ettiği, Tavşanlı Doç. Dr.
 Mustafa Kalemli Devlet Hastanesi acil servisinde muayenesinin ve gerekli tetkiklerinin yapıldığı, ultrasonografi ölçümlerinde bebeğin tahmini ağırlığının 3.900 gr olarak saptandığı, akabinde kadın doğum servisine yatışının yapıldığı, ...'in aynı gün akşam saat 19:00'da normal doğum yoluyla 4.470 gr ağırlığında 52,00 cm boyunda bir kız bebek dünyaya getirdiği, bebek ...in ilk muayenesinde solunum sıkıntısı olması ve annenin doğum sırasında yeterince ıkınamaması nedeniyle bebekte omuz distosisi olabileceği dikkate alınarak bebeğin çocuk sağlığı ve hastalıkları uzmanı tarafından muayenesinin yapıldığı, muayene sonucunda ''brakial pleksus zedelenmesi'' ön tanısı ile Kütahya Dumlupınar Üniversitesi Evliya Çelebi Eğitim ve Araştırma Hastanesine sevk edilerek tedavi altına alındığı, burada yapılan muayenesi sonucunda bebeğe ''brakial pleksus zedelenmesi'' tanısı konularak gerekli medikal tedavilerinin yapıldığı ve 10/10/2016 tarihinde taburcu edildiği, sonrasında davacılar tarafından, ...'in 06/10/2016 tarihinde Tavşanlı Doç. Dr.
 Mustafa Kalemli Devlet Hastanesinde gerçekleşen doğum eylemi sonucu dünyaya gelen ...'in doğumu sırasında sağ kolunda sakatlık oluşmasında davalı idarenin hizmet kusurunun bulunduğundan uğranıldığı iddia edilen zararlara karşılık maddi ve manevi tazminat ödenmesi talebiyle 31/07/2017 tarihinde davalı idareye başvuru yapıldığı, anılan başvurunun zımnen reddedilmesi üzerine bakılan davanın açıldığı anlaşılmaktadır.
@@ -116,6 +130,8 @@ Mustafa Kalemli Devlet Hastanesinde gerçekleşen doğum eylemi sonucu dünyaya 
 
 ## Danıştay 10. D. 2022/3627 E., 2025/4891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190874500)
+
 Adli Tıp Kurumunun ... tarih ve ... sayılı raporunda, anne ...’in düzenli olarak gebelik takiplerinin yapıldığı ... Devlet Hastanesinde 33. gebelik haftasından itibaren kadın hastalıkları ve doğum uzmanı .... tarafından yapılan muayenelerinde bebekte gelişme geriliğini düşündüren bulgu tespit edilmediği, her ne kadar davalı hekimin ifadesinde; 18/04/2014 tarihli NST tetkikinin reaktif, bebek hareketlerinin iyi saptandığı belirtilmiş olsa da, 18/04/2014 tarihinde saat 08:30’da çekilen NST tetkikinin 2.
 İhtisas Kurulu'nda yapılan incelenmesinde; nonreaktif olduğunun tespit edildiği ve bu tarihte kişiye obstetrik ultrasonografi tetkiki yapıldığına dair kayıt bulunmadığı, 18/04/2014 tarihli (saat 08:30) NST tetkikindeki mevcut bulgular nedeniyle fetüsun iyilik halinin obstetrik ve doppler ultrasonografi gibi tetkikler ile bir bütün olarak değerlendirilmesi gerektiği, dolayısıyla; gebeye söz konusu tetkikler yapılmadan iki gün sonrasına sezaryen ameliyatı önerilerek taburcu edilmesinin tıbbi hata olarak değerlendirildiği, tüm bu nedenlerle; kadın hastalıkları ve doğum uzmanı ...’ın uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olmadığı, söz konusu tıbbi hatanın küçükte oluşan zarar üzerine etkisinin 4/8 (dörtbölüsekiz) oranında olduğu, sağlık hizmetinin yürütülmesinde idarenin organizasyon hatasının tespit edilmediği görüşüne yer verildiği, dolayısıyla olayda davalı idarenin hizmet kusurunun bulunduğu açıktır.
 
@@ -124,6 +140,8 @@ Adli Tıp Kurumunun ... tarih ve ... sayılı raporunda, anne ...’in düzenli 
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının, manevi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/3623 E., 2025/4890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190873700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -137,6 +155,8 @@ Dosyanın incelenmesinden; davacının kanser teşhisi konularak 28/06/2013 tari
 
 ## Danıştay 10. D. 2022/3873 E., 2025/4889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190814600)
+
 Tüm bu açıklamalar ışığında, dosya kapsamından her ne kadar Adli Tıp Kurumu raporunda; "Antenatal dönemde (doğum öncesi) yapılan ultrasonografi tetkiklerinde anal atrezi tanısının tespit edilemeyeceği, bebeğin anne karnında sürekli pozisyon değiştirmesi nedeniyle antenatal dönemde yapılan mükerrer USG tetkiklerine rağmen ekstremitelerin değişik açılardan görüntülenmesi nedeniyle sağlıklı ekstremitenin büyük kemik yokluğu bulunan ekstremite olarak değerlendirilmiş olabileceği, bu nedenle anne karnında tek ekstremitede konjenital büyük kemik yokluğu tanısının konulamayabileceği, ayrıca anal atrezi, sağ tibial agenezi, pes ekinovarus gibi konjenital anomaliler anne karnında tespit edilmiş olsa dahi anne karnında tedavi edilemeyeceği ve gebeliğin sonlandırılması endikasyonunun bulunmadığı, tüm bu nedenlerle anneye ... Devlet Hastanesi’nde gebelik süresince yapılan takip muayenelerinin ve ultrasonografi tetkiklerinin tıbben uygun olduğu, ... Devlet Hastanesinde bebekte doğumdan hemen sonra tespit edilen anal atrezi hastalığının tedavisi için 29/06/2015 tarihinde ...
 Üniversitesi Tıp Fakültesi Hastanesine sevk edilmiş olmasının tıbben doğru bir yaklaşım olduğu, anal atrezi tedavisi için 29/06/2015 tarihinde ... Üniversitesi Tıp Fakültesi Hastanesinde yapılan kolostomi açılması ameliyatının, 06/12/2017 tarihinde ... Üniversitesi ... Eğitim ve Araştırma Hastanesinde yapılan anorektoplasti ameliyatının endikasyon ve tekniklerinin tıbben uygun olduğu, doğumsal kalça çıkığı tanısıyla ... Hastanesinde 20/10/2015 tarihinde yapılan açık redüksiyon+kalsülorafi+aşilotomi ameliyatının endikasyon ve tekniğinin tıbben uygun olduğu, 18/02/2019 tarihinde tibial agenezi tanısıyla yapılan sağ diz dezartikülasyonu ameliyatının endikasyon ve tekniğinin tıbben uygun olduğu, dolayısıyla küçüğün ... Devlet Hastanesi, ... Üniversitesi Tıp Fakültesi Hastanesi, ... Üniversitesi ... Eğitim ve Araştırma Hastanesi ve ...
 Hastanesinde takip ve tedavisini yapan hekimlerin uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, sağlık hizmetinin yürütülmesinde idarenin organizasyon hatası tespit edilmediği" yönünde görüş bildirilmiş ise de; raporun, ...'da doğum sonrası tespit edilen anomalilerden anal artezi, pes ekinovarus, kaval kemiğinin bulunmaması tanısının gebelik sürecinde ileri teknolojik tetkiklerle (renkli doppler USG, tarama testleri gibi) konulmasının mümkün olup olmadığı, annenin yaşı gereği hastaya üçlü tarama testi ve amniyosentez tetkiki önerisinde bulunulup bulunulmadığı, gebeye yaptırılması gereken testlerin neler olduğunun, bu testleri yaptırmasının öneminin, yaptırılmaması halinde anne ve bebek açısından ortaya çıkabilecek olası risklerin, belli hastalıkların varlığı halinde gebeliği sonlandırma haklarının olduğunun anlayabileceği şekilde anlatılıp anlatılmadığı, dolayısıyla hastanın bu konularda yeterince bildilendirilip bilgilendirilmediği, bebekte mevcut anüsünün gelişmemesi (anal atrezi) ve sağ bacağında kaval kemiğinin bulunmaması hususunun mevzuat uyarınca gebeliği sonlandırma haklarının da bulunduğu gözetildiğinde gebeliğin onuncu haftasına kadar
@@ -147,6 +167,8 @@ tespit edilip edilemeyeceği hususları yönünden idarenin hizmet kusuru bulunu
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/920 E., 2025/4878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203837700)
 
 Davacı Türk Veteriner Hekimleri Birliği tarafından, 2014 tarihli Hayvan Deneyleri Etik Kurullarının Çalışma Usul ve Esaslarına Dair Yönetmelik ile 2011 tarihli Deneysel ve Diğer Bilimsel Amaçlar İçin Kullanılan Hayvanların Refah ve Korunmasına Dair Yönetmelik yürürlükte iken, bir kısım hayvan için bir başka yönetmelik ile etik kurul oluşturulmasının karışıklığa yol açacağı, etik kurullarında veteriner hekimler dışında başka meslek gruplarına yer verilmesinin hukuki, teknik ve bilimsel yönlerden sorun oluşturacağı ileri sürülerek bu dava açılmış ise de, Yönetmeliğin amacına ve kapsamına bakıldığında, deneysel, bilimsel ve eğitsel amaçlar için kullanılacak sucul omurgalı canlıların barındıkları yerlerin genel standartları, bakımı, barınması için genel bölümlerin özellikleri, hayvan refahı biriminin oluşturulması, görevleri, üretici, tedarikçi, kullanıcı ve araştırmaya yetkili kuruluşların yetkilendirilmesi, sucul omurgalı canlıların prosedürlerde kullanılmasının, personelin nitelik, yetki ve sorumlulukları ile tutulacak kayıtlar, kuruluşların uyacağı koşullar ile ilgili usul ve esasların belirlenmesinin amaçlandığı görülmekle, dava konusu düzenlemelerde üst norma, hukuka ve kamu
 yararına aykırılık görülmemiştir.
@@ -160,6 +182,8 @@ Daha sonra, 5199 sayılı Kanun'un 9. maddesinin 5. fıkrası uyarınca Sağlık
 20/04/2019 tarih ve 30751 sayılı Resmi Gazete'de yayımlanan Bilimsel Amaçlar İçin Kullanılan Sucul Omurgalı Canlıların Refah ve Korunmasına Dair Yönetmeliğe, 23/12/2022 tarih ve 32052 sayılı Resmi Gazete'de yayımlanan Yönetmelik ile eklenen 31/A maddesinin 1. fıkrasının, Yönetmeliğin iptale konu diğer maddeleri gibi hukuka uygun olarak tesis edildiği, iptale ilişkin istemin tamamı yönünden davanın reddine karar verilmesi gerektiği oyuyla aksi yöndeki Daire kararının belirtilen kısmına katılmıyoruz.
 
 ## Danıştay 8. D. 2023/5877 E., 2025/4855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170383500)
 
 DAVALI İDARENİN SAVUNMASI :Usul yönünden, Yönetmelik hükmü yönünden yasal süresi içerisinde dava açılmadığının tespiti halinde davanın süre aşımı nedeniyle reddine karar verilmesi gerektiği, davacı sendikanın dava açma ehliyeti bulunmadığı; esas yönünden ise, dava konusu olan eczacılara ilişkin 0,50 olan taban ödeme katsayısı 07.01.2023 tarih ve 32066 sayılı Resmi Gazetede yayımlanan Yükseköğretim Kurumlarında Döner Sermaye Gelirlerinden Yapılacak Ek Ödemenin Dağıtılmasında Uygulanacak Usul Ve Esaslara İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 2. maddesinde yer alan aynı Yönetmeliğin Ek 4'ünde yer alan Taban Ödeme Katsayı Cetvelindeki eczacı kadro unvanı satırında yer alan “0,50” ibaresi “1,20” şeklinde değiştirildiği, Sağlık Bakanlığı tarafından Ek Ödemeye İlişkin Yönetmelik 12/08/2022 tarihi ve 31921 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği, yürürlüğe giren Sağlık Bakanlığı Ek Ödeme Yönetmeliği ile Bakanlık uhdesindeki sağlık çalışanlarına sabit ek ödemeleri yanında taban ödeme ve teşvik ödemesi adı altında iki farklı döner sermaye ek ödemesi yapılması hüküm altına alınarak sabit ek ödeme dışında her ay personele ayrıca ödenecek taban ek ödeme adı
 altında ücret ödenmeye başlandığı, bu düzenleme ile Bakanlık kadrosunda olan sağlık çalışanları gerek mali gerekse sosyal hakları bakımından çeşitli iyileştirmeler almış olmasına karşın üniversitelere bağlı sağlık kurum ve kuruluşları ile tıp ve diş hekimliği fakültelerinde görev yapan sağlık çalışanları açısından herhangi bir düzenleme ortaya konulmadığı, Sağlık Bakanlığına ait düzenlemede yer alan taban ek ödeme katsayılarının üniversite tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma hastanelerinde görevli benzer unvana sahip personellerde de eşit olması gerektiği, tabiplerin ek ödeme farklılığının teşvik ek ödemesi ile sağlandığı, “Yükseköğretim Kurumlarında Döner Sermaye Gelirlerinden Yapılacak Ek Ödemenin Dağıtılmasında Uygulanacak Usul ve Esaslara İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik“de değişiklik yapılması amaçlandığı, Yönetmeliğin kanuni daire içerisinde çıkarılması konusunda idarenin takdir hakkı bulunduğu, söz konusu düzenlemeler yapılırken konunun tıp fakültesi ve hastanesi olan bütün üniversitelerle istişare edildiği, alınan görüşler, öneriler, teklifler değerlendirilerek kurulca olgunlaştırıldığı ve düzenlemenin yürürlüğe girdiği,

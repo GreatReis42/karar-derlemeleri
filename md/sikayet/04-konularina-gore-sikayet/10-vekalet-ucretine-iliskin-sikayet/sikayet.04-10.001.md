@@ -33,6 +33,8 @@ Bölge Adliye Mahkemesinin 10.07.2025 tarihli ve 2025/1468 Esas, 2025/2147 Karar
 
 ## Yargıtay HGK 2025/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171874000)
+
 Alacaklı vekilinin takip talebinde ilâmda hükmedilen asıl alacak, ilâm vekâlet ücreti, yargılama giderleri ve işlemiş faiz olmak üzere 2.012.110,95 TL tutarındaki toplam alacağın tahsilde tekerrür olmamak şartıyla, takip tarihinden itibaren asıl alacağa işleyecek faiziyle birlikte tahsili, takibe dayanak ilâmda gösterilen toplam 1.286.359,98 TL ecrimisil alacağının dönem sonlarından itibaren işleyecek yasal faizleriyle birlikte tahsili, borçlunun Kayseri ili, ... ilçesi, ... Mahallesi 4190 ada, 8 parsel sayılı taşınmaz üzerinde bulunan fen bilirkişisinin rapor ve krokisinde C harfi ile gösterilen taşınmaza müdahalesinin men'i ile taşınmazdan tahliyesi talebinde bulunmuştur. İcra müdürlüğünce müdahalenin men'i ilâmının infazı için taşınmaz tahliye veya teslimine ilişkin örnek (2) No.lu icra emri ve para alacağının tahsili için örnek (4-5) No.lu icra emri düzenlenerek borçlunun vekiline gönderilmiştir.
 
 …
@@ -40,6 +42,8 @@ Alacaklı vekilinin takip talebinde ilâmda hükmedilen asıl alacak, ilâm vek�
 İcra İflas Kanunu Yönetmeliğinin 23. maddesinde; Taşınır teslimine veya taşınmaz tahliye ve teslimine ilişkin icra emri, (Örnek No 2) 25. maddesinde; Bir işin yapılmasına veya yapılmamasına, bir irtifak hakkının veya gemi üzerindeki intifa hakkının kaldırılmasına veya yükletilmesine ilişkin ilâmların yerine getirilmesinde icra emri …
 
 ## Yargıtay HGK 2024/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998078000)
 
 Bölge Adliye Mahkemesinin 19.01.2022 tarihli ve 2021/1217 Esas, 2022/125 Karar sayılı kararı ile; borçlunun 2004 sayılı Kanun’un 103 üncü maddesine göre düzenlenen davetiyenin tebliği üzerine yasal süresinde meskeniyet şikâyetinde bulunduğu, şikâyet konusu taşınmaz üzerindeki ipoteğin konut kredisine ilişkin olduğu ve borçlunun başka bir kredi çekmediğinin lehine ipotek mevcut olan bankanın cevabıyla belirlendiği, konut kredisinin meskeniyet şikâyetine engel olmadığı, 09.03.2020 tarihli bilirkişi raporunun usulüne uygun olduğu, bu nedenlerle İlk Derece Mahkemesinin meskeniyet şikâyetinin kabulü kararının hukuka uygun olduğundan alacaklı vekilinin istinaf başvurusunun esastan reddi gerektiği, meskeniyet şikâyetinin kabulüne karar verilmesine ve şikâyetin reddini isteyerek uyuşmazlık çıkaran ve sonuç olarak haczin devamını istemekte haksız çıkan taraf alacaklı olmasına rağmen şikâyetçi borçlu lehine vekâlet ücreti ve yargılama giderine hükmedilmemesinin hukuka aykırı olduğu gerekçesiyle alacaklı vekilinin istinaf başvurusunun esastan reddine, borçlu vekilinin katılma yoluyla istinaf başvurusunun kabulüyle İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm
 kurulmak suretiyle meskeniyet şikâyetinin kabulüyle taşınmaz üzerindeki haczin kaldırılmasına, borçlu lehine vekâlet ücreti ve yargılama giderine hükmedilmesine karar verilmiştir.
@@ -50,10 +54,14 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2023/1123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984063000)
+
 Bölge Adliye Mahkemesinin 17.10.2019 tarihli ve 2019/2018 Esas, 2019/1772 Karar sayılı kararı ile; icranın iadesi koşullarının takibe dayanak ilâma ilişkin bozma kararına uyularak verilen kararın kesinleşme tarihi itibarı ile doğmuş olacağı dikkate alındığında, ilâmın kesinleşme tarihi tespit edilerek, borçlu tarafa iadesi gereken tutarın söz konusu kesinleşme tarihi itibarı ile hesaplanması ve bundan sonra alacaklıya muhtıra gönderilerek istenmesi ve bu muhtıranın tebliği tarihinde temerrüt gerçekleşmiş olacağından bu tarihten itibaren yasal faiz üzerinden faiz hesaplanması gerektiği, buna göre borçlu vekilinin istinaf başvurusunun kısmen kabulü gerektiği, İlk Derece Mahkemesince alacaklının şikâyetinin kısmen kabulüne karar verildiği ve alacaklı taraf kendisini bir vekille temsil ettirdiği hâlde alacaklı yararına vekâlet ücretine hükmedilmemesi ve yargılama giderlerinin tarafların haklılık oranına göre paylaştırılmamasının isabetsiz olduğu bu nedenle alacaklı vekilinin katılma yoluyla istinaf başvurusunun bu yönüyle yerinde olduğu gerekçesiyle alacaklı vekili ile borçlu vekilinin istinaf başvurularının kısmen kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas
 hakkında hüküm kurulmak suretiyle şikâyetin kısmen kabulü ile 06.11.2017 tarihli muhtırada faiz miktarının 216.328,63 TL olarak düzeltilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 ## Yargıtay HGK 2022/924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794749700)
 
 Bu aşamada belirtmek gerekir ki icra (takip) giderleri, icra organlarının icra takibini tam ve doğru bir şekilde yürütebilmeleri için harcanan paralardır. Bu paralar, icra takibine ilişkin bir iş veya hizmetin gerektirdiği bir ücret olup, bu iş veya hizmeti yapan kişilere verilir. Vekâlet ücreti de, takip giderlerine dahildir (m. 138/3). İİK’da (m.138/3) ve Avukatlık Asgari Ücret Tarifesinde (Tarife) (m. 2/1, 11) borçluya yükletilecek vekâlet ücreti ayrıca düzenlenmiştir. İcra takibini bir vekil (avukat) ile takip ettiren alacaklıya, avukatının icra dairesindeki hizmetinden dolayı, Tarife'ye göre hesaplanacak bir vekâlet ücreti ödenir. Diğer icra giderleri gibi bu vekâlet ücreti de icra takibi sonucunda haksız çıkan borçludan alınır. İcra gideri olan vekâlet ücreti, icra müdürü tarafından, Tarife'ye göre hesaplanır (İİK m. 138/3; Tarife m. 11). Konusu para veya para ile değerlendirilmesi mümkün bir şey olan (ilâmlı veya ilâmsız) icra takiplerinde vekâlet ücreti, alacak veya şeyin değeri üzerinden nispî olarak hesaplanır (Baki, Kuru: İcra ve İflas Hukuku El Kitabı, Ankara 2013, s. 121, 123, 124, 125).
 
@@ -63,6 +71,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2021/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724741800)
+
 İtirazın iptali davasının konusu, takip konusu yapılmış ve borçlunun itiraz etmiş olduğu alacak olup, itirazın iptaline karar verilmesi üzerine alacaklı itirazın iptali kararını icra dairesine sunarak itirazın iptaline karar verilen takip alacağı yönünden icra emri tebliğ edilmeksizin icra takibine devam edilmesini yani borçlunun mallarının haczedilmesini isteyebileceğinden itirazın iptaline karar verilen takip alacağı kadar haciz yapılmasında bir usulsüzlük yoktur. Bu nedenle takibin tümden durdurulmasına dair mahkemece verilen karar doğru değildir. Ancak alacaklı vekili tarafından icra dosyasına sadece itirazın iptali ilamının sunulduğu, takip talebindeki alacak kalemleri arasında yer almayıp, itirazın iptali kararında hükmedilen inkâr tazminatı, yargılama gideri ve vekâlet ücreti alacaklarının tahsili için borçluya İİK’nın 32. maddesi uyarınca icra emri düzenlenerek tebliğ edilmediğine göre, belirtilen alacak kalemlerinin dosya hesabına dahil edilerek bu miktar yönünden de haciz yapılması mümkün değildir.
 Borçluya bu alacak kalemleri yönünden icra emri gönderilmemesi takibin iptali sebebi değil ise de, borçlu icra mahkemesine başvurusunda icra emri gönderilmeden itirazın iptali kararında hükmedilen yargılama giderleri, vekâlet ücreti ve icra inkâr tazminatının da eklenerek dosya hesabı yapılarak malvarlığına haciz konulduğunu ileri sürdüğünden icra müdürlüğünce tesis edilen 09.07.2015 tarihli dosya hesabının Mersin 1. Asliye Hukuk Mahkemesinin 12.05.2015 tarih ve 2013/437 E., 2015/213 K. sayılı kararı ile takibin devamına karar verilen takip alacağını aşan miktar yönünden iptali ile haczin bu miktar yönünden kaldırılmasına karar verilmesi gerekir.
 
@@ -71,6 +81,8 @@ Borçluya bu alacak kalemleri yönünden icra emri gönderilmemesi takibin iptal
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113463000)
 
 Yerel Mahkemece, takibe konu ilamda Hazine adına olan tapunun kısmen iptali ile davalılar adına tesciline karar verildiği, söz konusu ilamda davalıların muhatabının davacı Hazine olduğu, mahkemece Hazinenin harçtan muaf olduğunun belirtildiği, ayrıca hükmün fer’ilerinin de davacı Hazine hedef gösterilerek kurulduğu, bu itibarla mahkemenin hükümde kastettiğinin şikayetçi borçlu Hazine olduğu, gayrimenkulün Ballıkuyumcu Köyü’nde olduğunun anlaşıldığı, tapudaki iptal ve tescilin Hazine ile davacılar arasında söz konusu olduğu, icra mahkemelerinin ilamları yorumlayamasalar da hükümden bu durumun açıkça anlaşıldığı belirtilerek, davalıların hükme uygun takipte bulundukları gerekçesiyle şikayetin reddine karar verilmiştir.
 
@@ -84,6 +96,8 @@ S O N U Ç : Şikayetçi borçlu M.. H.. vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay HGK 2015/890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112597300)
+
 Öte yandan kabule göre de; üçüncü kişinin istemi şikayet niteliğinde olup, mahkemece, şikayeti reddedilen üçüncü kişi hakkında vekalet ücretinin avukatlık asgari ücret tarifesinin 11/3. maddesi gereğince maktu hesaplanması gerekirken 6.190,00 TL nispi vekalet ücretine hükmolunması da doğru görülmemiştir.)
 
 …
@@ -91,6 +105,8 @@ S O N U Ç : Şikayetçi borçlu M.. H.. vekilinin temyiz itirazlarının kabul�
 SONUÇ: Şikayetçi (alacaklı) vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76822000)
 
 Davalı davanın reddini dilemiştir.
 
@@ -176,6 +192,8 @@ Diğer yandan, ilk derece mahkemesinin 10/03/2025 T. 2025/ 19... /81 Karar sayı
 
 ## Yargıtay 12. HD 2026/1199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208360200)
+
 Somut olayda kamulaştırma bedelinin tespiti ve tescili davasında verilen kamulaştırma bedellerine işleyen faiz ve vekalet ücretinin tahsili için alacaklılar tarafından borçlu idareye karşı başlatılan ilamlı icra takibinde alacaklılar tarafından takip talebi düzenlenmesi üzerine İcra müdürlüğünce 7.11.2024 tarihinde 2942 sayılı kanuna eklenen ek 4.madde uyarınca borçlu idareye 30 gün içinde bildirilecek hesap numarasına ödenmesine ilişkin muhtıra dosyada mevcut olmadığından muhtıra tebliğine ilişkin evrakların sunulması halinde icra emrinin borçluya tebliğine karar verildiği bu kararın alacaklı vekilince şikayet konusu yapıldığı görülmektedir.
 Takip öncesinde söz konusu borçlu idareye bildirim yapılarak belirtilen hesap numarasına 30 gün içinde ödenmesi hususu takip şartı olup icra müdürünün bu yöndeki kararı ve bu karara karşı takip borçlusu kişilerin şikayetinin icra mahkemesince reddi isabetli olup bu kararın istinaf istemi üzerine Bölge adliye mahkemesince esastan red kararı verilmesi gerekirken Bölge adliye mahkemesince İlk derece mahkemesi kararının kaldırılarak şikayetin kabulüne ve İcra müdürlüğünün 7.11.2024 tarihli kararının davacılar yönünden iptaline karar verilmesi isabetsizdir. Bölge adliye mahkemesi karar gerekçesinde kamulaştırma kanununun ek 4. madde düzenlemesinin uygulanması gereken hallerde alacaklının borçluya başvuruda bulunmadığı hususunun icra müdürünün re’sen denetleme yetkisi bulunmadığından bu konudaki şikayet hakkının borçluya ait olduğundan söz edilmekte ise de bu husus takip şartı olduğundan İcra müdürlüğünce de re’sen dikkate alınması gereklidir.
 
@@ -194,6 +212,8 @@ Bu açıklamalar ışığında somut olay incelendiğinde; takip talebinde alaca
 
 ## Yargıtay 12. HD 2026/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202912400)
+
 Somut olayda, takibin iptali istemiyle icra mahkemesine başvurulduğu, Ankara 21. İcra Hukuk Mahkemesinin 17.06.2025 tarih ve 2025/120 E. 2025/340 K. sayılı kararı ile şikayetin reddine karar verildiği, davalı tarafından, İlk Derece Mahkemesi kararına karşı vekalet ücreti yönünden istinaf yoluna başvurulduğu, Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 02.10.2025 tarih ve 2025/1260 E. 2025/1314 K. sayılı kararı ile davalının istinaf başvurusunun usulden reddine kesin olmak üzere karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
 …
@@ -201,6 +221,8 @@ Somut olayda, takibin iptali istemiyle icra mahkemesine başvurulduğu, Ankara 2
 SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesinin temyiz talebinin reddine dair son kararının İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2026/605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202746800)
 
 Somut olayda, icra emrinin iptali istemiyle icra mahkemesine başvurulduğu, İstanbul 8. İcra Hukuk Mahkemesinin 17.02.2025 tarih ve 2024/276 E.-2025/85 K. sayılı kararı ile şikayetin kabulüne karar verildiği, davacı tarafından, İlk Derece Mahkemesi kararına karşı vekalet ücreti ile yargılama gideri yönünden istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 15.05.2025 tarih ve 2025/1267 E.-2025/1447 K. sayılı kararı ile davacının istinaf başvurusunun usulden reddine kesin olmak üzere karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 

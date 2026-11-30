@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/17503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483115900)
+
 Davalı vekili, bir bononun teminat bonosu olması için duraksamaya yer vermeyecek şekilde neyin teminatı olduğunun belirlenmesi gerektiğini, bononun arkasındaki yazılarda hangi çekin teminatı olduğuna ilişkin bir ibare olmadığını davacı tarafın iddialarının yazılı delillerle kanıtlanması gerektiğini belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davacının işleteceği kum ocağında kullanmak üzere davalıdan 15.000,00 TL bedelli çek aldığını, davalının da çekin ödenmeme ihtimaline karşılık olarak davacıdan 15.000,00 TL karşılığında bono aldığını, daha sonra davacının yapacağı iş olmayınca çekin yırtıldığını, ancak senedin davalıda kaldığını ve tanıkların bu durumu doğruladığı, böylece davacının, davalıdan iş kurma maksadı ile 15.000,00 TL bedelli çek aldığı, ayrıca bononun arkasında da bu yönde bir ibare olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -33,6 +35,8 @@ Dava teminat amacıyla verildiği ileri sürülen bonodan dolayı açılan menfi
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle yerel mahkemece verilen 27.06.2013 tarihli ek kararın kaldırılmasına …
 
 ## Yargıtay 19. HD 2013/14817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526245700)
 
 Davacı vekili, dava dışı ...’ın müvekkiline olan borcu nedeniyle 15.000 TL.bedelli senet verdiğini, ancak adı geçenin borcunu ödemediğini, müvekkilinin daha önceden tanıdığı, dava dışı ...’a bir sohbet sırasında bu sıkıntısını anlattığını, adı geçenin de tanıdığı avukatları olduğu ve senedi cirolayarak kendisine vermesini istediğini, müvekkilinin de güvenerek ... ve ... isimli kişilerin yanında senedi verdiğini, bir süre sonra ...’un yakın arkadaşı olan davalının söz konusu senedi müvekkili aleyhine takibe koyduğunu belirterek müvekkilinin borçlu olmadığının tespitine ve takibin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/10347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533801900)
+
 Davalı ..., duruşmadaki beyanında davacıların murisi ile alışveriş yaptıklarını, murisin verdiği senedi davalı ...'e verdiğini beyan etmiştir.
 
 Mahkemece, toplanan delillere göre; davacıların murisinin icra takibinden önce vefat ettiği, ölü kişi aleyhine icra takibi yapılamayacağı, takibe konu 01/06/2006-29/06/2006- 13/07/2006-20/07/2006 vade tarihli bonoların zamanaşımına uğraması nedeniyle kambiyo senetlerine mahsus yolla takip dayanağı yapılamayacağı, ilgili bonoların teminatı olarak ve bonoların ödenmemesi halinde kullanılmak üzere davacıların murisi tarafından davalı ...'e verilen 130.000 TL tutarlı teminat bonosunun davacıların murisine iade edildiği, bu nedenle takip konusu bonoların ödendiğinin kabulü gerekeceği gerekçesiyle davalı ... yönünden açılan davanın kabulüne, davacıların icra takibi nedeniyle borçlu olmadıklarının tespitine, davalı ... hakkındaki davanın feragat sebebiyle reddine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMAS
 
 ## Yargıtay 19. HD 2013/10332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533774900)
+
 Mahkemece yapılan yargılama sonucunda, çözümlenmesi gereken hususun bononun kumar borcuna istinaden verilip verilmediği olup, tanık dinlenmesinin zorunlu olduğu, davacı tanıklarının davacının zaman zaman kumar oynadığını ve davalının da kumar oynattığını, ayrıca 1997 yılında davalının, davacıya 110.000-USD borç vermesinin ve bunun karşılığında 10 yıl vadeli senet almasının mümkün bulunmadığını samimi bir şekilde belirttikleri, bononun 1997 tanzim tarihli, 2007 ödeme tarihli olması ve tarafların sosyal ve ekonomik durumları da birlikte değerlendirildiğinde, takip dayanağı bononun davacı tarafından davalıya kumar borcuna karşılık olarak verildiği kanaatine varıldığı belirtilerek, davanın kabulü ile İstanbul 1.
 
 …
@@ -71,6 +79,8 @@ Dava, bonodan dolayı menfi tespit istemine ilişkindir. HMK' nın 201(HUMK md.2
 Sonuç: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/10278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534044600)
 
 Davacı vekili, davalının takibe koyduğu zamanaşımına uğramış bononun dava dışı ... isimli şahıstan alınan borç paraya karşılık boş olarak verilen senet olduğunu, davalı ile ticari ilişkisinin bulunmadığını ve davalıya senet vermediğini, senetteki imzanın müvekkile ait de olmadığını ileri sürerek, takibin iptali ile borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -83,6 +93,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve ö
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün ONANMASINA …
 
 ## Yargıtay 14. HD 2013/6533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523036000)
 
 Davacı iş sahibi, davalılarla sözlü olarak pimapen yaptırmak üzere anlaştıklarını, davacının 12 adet senet düzenleyerek borçlandığını, davalıların edimlerini yerine getirmediklerini, pimapenleri takmadıklarını ileri sürerek ödediği 8 adet senet bedelinin iadesiyle, geri kalan senet bedelleri için borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -100,6 +112,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz iti
 
 ## Yargıtay 19. HD 2013/5717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574992300)
+
 Davacı vekili, müvekkilinin davalı taraftan kiraladığı araç karşılığında boş senet verdiğini, söz konusu araçla yolda seyir halinde iken birden araçta yangın çıktığını, araçta meydana gelen hasarın davalı tarafça müvekkilinden alınan senedin icraya konularak giderilmeye çalışıldığını, söz konusu senette “nakden” ibaresinin bulunduğunu ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine, %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, dava konusu senedin davacı tarafça kendi şahsi borcu için verildiğini, senet metninden de anlaşılacağı üzere alacağın nakde dayalı bir alacak olduğunu, senedin teminat senedi olduğuna dair senette bir ibare bulunmadığını, müvekkili ile davacı arasında ne bir oto kiralama sözleşmesi ne de söz konusu senedin bu amaçla verildiğine dair tutanak bulunduğunu, davacının senede karşı iddialarını yazılı delille kanıtlaması gerektiğini, tanık dinlenmesine muvafakat etmediklerini ileri sürerek davanın reddini istemiştir.
@@ -114,6 +128,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA
 
 ## Yargıtay 6. HD 2012/5150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559813700)
+
 Davacı dava dilekçesinde, davalının, iki adet bonoya istinaden, ... İcra Müdürlüğünün 2009/584 E. sayılı dosyası ile hakkında takip yaptığını, söz konusu senetlerin davacı ile aralarındaki kira sözleşmesine istinaden teminat olarak verildiğini, kiracı olduğu dönemden kira borcu olmadığını, sonrasında da kiracı olduğu, mecuru dava dışı ...'e devrettiğini, davalının çeşitli bahanelerle senetlerini iade etmediğini ve takibe koyduğunu, bu nedenle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -126,6 +142,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 19. HD 2012/1827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810934500)
+
 Davalı vekili, çekin hukuksal niteliğince sebep içermeyen bir borç ikrarı ve bir ödeme aracı olduğunu bildirerek davanın reddini ve %40'tan aşağı olmamak üzere tazminata karar verilmesini savunmuştur.
 
 Mahkemece, dava konusu çekin her iki tarafın ticari defterlerinde kayıtlı olduğu, davalı tarafın ticari defterlerinin usulüne uygun tutulmadığı davacı Tarafın ticari defterlerine göre çekten kaynaklanan borcun ödendiği borcun bulunmadığı aksine davacı tarafın alacaklı olduğunun anlaşılması nedeniyle davanın kabulüne ve %40 tazminata karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -137,6 +155,8 @@ Dava çeke dayalı icra takibinden dolayı borçlu bulunulmadığının tepitine
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/11875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811863700)
 
 Davacı vekili 22.04.2009 tarihli protokol kapsamında davalıya karşı borçlu olmadığının tespiti ile bonolarda yazılı miktarın üzerinden %40 kötüniyet tazminatının davalıdan tahsilini talep etmiştir.
 
@@ -152,6 +172,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmü temyiz eden davacı yararına B
 
 ## Yargıtay 19. HD 2011/4269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809187500)
+
 Davalı ... vekili, dava konusu senedin zamanaşımına uğramadığını, müvekkilinin davacılara koyun satıp karşılığında senet verdiklerini, davacıların kötüniyetli olarak borçtan kurtulmaya çalıştıklarını, davacıların sunduğu yazılı belgenin müvekkilini bağlamayacağını, tanık dinletilmesine de muvafakat etmediklerini öne sürerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece yapılan yargılama sonunda, davacı ... yönünden ödeme nedeni ile davacı ... yönünden ise senedin zamanaşımına uğraması nedeniyle davanın kabulüne karar verilmiş, hükmün davalı ... vekilince temyizi üzerine Dairemizin 15.7.2009 günlü ilamıyla 20.06.1998 tarihli ödeme belgesinde ödemenin yapıldığı kişi olarak gösterilen şahsın dava konusu senedin tarafı olmamasına göre, bu belgenin senedin lehdarı durumundaki davalı ...'i bağlayıcılığından sözedilemeyeceği, öte yandan dava konusu senedin zamanaşımına uğramakla olaya akdi ilişkinin satım olması nedeniyle 10 yıllık zamanaşımı süresinin uygulanması gerektiğinden bahisle hükmün bozulmasına karar verilmiş, bozma sonrası yapılan yargılamada davalılardan ...aleyhine açılan davadan feragat edildiği gerekçesiyle bu davalı hakkındaki davanın reddine, 20.06.1998 tarihli ödeme belgesinde alacaklıların ... ile ...olduğu, davaya konu senette lehdarın ise davalı ... olup, anılan ödeme belgesinin adı geçen davalıyı bağlamayacağı gerekçeleriyle davalı ... hakkındaki davanın sübut bulmadığından reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
@@ -162,6 +184,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına
 
 ## Yargıtay 19. HD 2010/8254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813275600)
+
 Davalı vekili, bonodaki imzanın inkar edilmediğini, davacının borçlu olmadığını ancak yazılı delille ispat edebileceğini belirterek davanın reddini savunmuştur.
 
 Mahkemece, senedin yediemindeyken bir haksız fiil sonucunda davacının rızası dışında ele geçirilmesi nedeniyle haksız fiil teşkil eden bu maddi vakıanın ispatı için tanık dinletilmesinin mümkün olduğu, tanık anlatımlarına göre dava konusu bononun davacıya karşı işlenen bir haksız fiil neticesinde ele geçirildiği, söz konusu def’inin icra dosyasındaki temlik alacaklısına karşı da ileri sürülebileceği belirtilerek davanın kabulüne karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
@@ -171,6 +195,8 @@ Uyuşmazlık, bononun bedelsizliğine ilişkin olup, bonoyu düzenleyen davacın
 SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/4421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17005200)
 
 Davacılar vekili, müvekkillerinden Y.. S..'ın davalı L.. P..'a kız kardeşi ile evlenebilmek için başlık parası olarak 13.000.000.000.TL bedelli senedi borçlu olarak imzalayıp verdiğini, diğer müvekkilinin senette kefil sıfatıyla imzasının bulunduğunu, senedin veriliş amacının genel ahlak ve adap kurallarına aykırı olduğunu, davalının senede dayalı olarak müvekkilleri aleyhine icra takibi yaptığını ileri sürerek müvekkillerinin senetten dolayı davalıya borçlu olmadıklarının tespitine, senedin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -183,6 +209,8 @@ Dava konusu bononun ihdas nedeni olarak "nakden"kaydına yer verilmiştir. Davac
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/6640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840907300)
 
 Davacılar, davalı ...'un 6.10.2000 vadeli 3.000.000.000 Tl bedelli bonoya dayanarak aleyhlerine icra takibi yaptığını, senetteki imzanın kendilerine ait olmadığını, bu hususta ceza soruşturması olduğunu belirterek borçlu olmadığının tespitine karar verilmesini, bu dava dosyası ile birleştirilen davalı ... tarafından açılan itirazın iptali davasının ise reddine karar verilmesini istemiştir.
 

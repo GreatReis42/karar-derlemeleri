@@ -123,6 +123,8 @@ Bu açıklamalar ışığında somut olay incelendiğinde; takip talebinde alaca
 
 ## Yargıtay 12. HD 2026/249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202379100)
+
 Şikayetçi borçlunun, ilama aykırılık şikayeti ile icra mahkemesine başvurduğu, mahkemece şikayetin kısmen kabulüne karar verildiği, iş bu karar aleyhine alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, gerekçeli istinaf dilekçesinin süresinde olmadığından bahisle kamu düzeni ile sınırlı inceleme yapıldığı ve kamu düzenine aykırılık bulunmadığı gerekçesi ile istinaf istemininin esastan reddine karar verildiği, kararın alacaklı tarafından temyiz edildiği anlaşılmaktadır.
 
 …
@@ -130,6 +132,8 @@ Bu açıklamalar ışığında somut olay incelendiğinde; takip talebinde alaca
 Alacaklının temyiz itirazlarının kısmen kabulü ile Trabzon Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 04/06/2025 tarih ve 2024/1509 E. - 2025/1032 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 371. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 6. HD 2026/249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207531600)
 
 Davacı vekili dava dilekçesinde; şikâyet olunanlar .... Tıbbi Ürün. İnş.
 
@@ -147,6 +151,8 @@ Davacı vekilinin yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kan
 
 ## Yargıtay 12. HD 2025/8151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201338000)
+
 İpotek borçlusunun, sair nedenlerle birlikte alacaklı tarafından satış isteme süresi içerisinde satış talebinde bulunulmadığını ileri sürerek ihalenin feshi istemi ile icra mahkemesine başvurduğu, İlk Derece Mahkemesince, şikayetin reddi ile şikayetçi aleyhine para cezasına hükmedilmesine karar verildiği, istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, istinaf dilekçesinde ileri sürülmemiş ise de kamu düzenine ilişkin olup mahkemece resen dikkate alınması gerektiğinden bahisle alacaklı tarafından süresinde satış talebinde bulunulmadığı gerekçesi ile istinaf başvurusunun kamu düzeni yönünden kabulü ile mahkeme kararının kaldırılmasına, şikayetin kabulü ile ihalenin feshine karar verildiği, kararın alacaklı/ihale alıcısı tarafından temyiz edilmesi üzerine, Dairemizin 23.11.2023 tarihli ve 2023/5183 E.-2023/7786 K. sayılı ilamıyla; istinaf başvuru sebepleri arasında, bir yıllık satış isteme süresi içerisinde satış istenmediği hususu ileri sürülmediği halde, kamu düzenine ilişkin olmayan ve Mahkemece re'sen ele alınamayacak bu hususun re'sen dikkate alınarak ihalenin feshine karar verilmesinin isabetsiz olduğu gerekçesi ile Bölge Adliye Mahkemesi kararının bozulduğu,
 mahkemece önceki kararda direnilerek istinaf başvurusunun kamu düzeni yönünden kabulü ile mahkeme kararının kaldırılmasına, şikayetin kabulü ile ihalenin feshine karar verildiği, bahsi geçen direnme kararının Hukuk Genel Kurulu'nun 08.10.2025 tarihli ve 2025/12-43 E.-2025/601 K. sayılı ilamı ile; İİK'nın 150/e maddesi gereğince alacaklının ödeme veya icra emrinin tebliğinden itibaren bir yıl içinde taşınmazın satışını istemesi gerektiği, bu sürenin hak düşürücü nitelikte ve kamu düzenine ilişkin olup mahkemece resen gözetilmesi gerektiğinden bahisle direnme kararının yerinde olduğuna, işin esası incelenmediğinden davalı alacaklı/ihale alıcısının temyiz itirazları ile şikayetçi ipotek borçlusunun katılma yoluyla temyiz itirazlarının incelenmesi için dosyanın Dairemize gönderilmesine karar verildiği görülmektedir.
 
@@ -156,6 +162,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 
 ## Yargıtay 12. HD 2025/8006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201195600)
+
 Bonoya dayalı kambiyo takibinde borçlunun borca itiraz ve şikayetle birlikte icra dairesinin yetkisine de itiraz ettiği, icra mahkemesinin ilk önce yetki itirazını inceleyip karara bağladığı ve icra dairesinin yetkisizliğine karar verdiği, kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesi İİK’nın 58. maddesinin kamu düzenine ilişkin ve kendiliğinden gözetilmesi gereken bir hüküm olduğunu, ödeme emrinde yabancı paranın Türk Lirası karşılığının gösterilmediği nedeniyle ödeme emrinin davacı yönünden iptaline karar verdiği, bu kararı davacı borçlu vekilinin takibin iptal edilmesi gerektiği sebebiyle temyiz ettiği anlaşılmaktadır.
 
 …
@@ -164,9 +172,13 @@ Yukarıda da belirtildiği üzere icra mahkemesinin yetkisiz olduğunu tespit ed
 
 ## Yargıtay 12. HD 2025/7702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187102300)
+
 Bölge Adliye Mahkemesi elbirliği ile mülkiyet ve zorunlu takip arkadaşlığı hükümleri gereğince adi ortaklığın tüm ortaklarının takipte gösterilmesinin zorunlu olduğu kamu düzenine ilişkin bu hususun şikayetçi borçlu tarafından ileri sürülebileceği gerekçesi ile İlk Derece Mahkeme kararının kaldırılarak şikayetçi borçlu yönünden takibin iptaline karar vermiştir.
 
 ## Yargıtay 12. HD 2025/7314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185073300)
 
 İlk Derece Mahkemesince; şikayetçi/borçlu Ankara 14. Asliye Ticaret Mahkemesinin 17.02.2021 tarihli, 2019/85 E.-2021/158 K. sayılı ilamında bulunmayan alacak kalemlerinin takibe dahil edildiğini iddia etmişse de ilgili mahkemece daha sonra tashih kararıyla 467.923,14 TL tutarındaki alacak kaleminin ilama eklendiği, işlemiş faizler yönünden ilgili bankalardan gelen faiz oranları dikkate alınarak 12.07.2024 tarihli bilirkişi raporu alındığından, işlemiş faiz talebinde bir fazlalık bulunmadığı tespit edildiğinden, şikayetin tümden reddine karar verilmiştir.
 
@@ -176,6 +188,8 @@ Ankara 14. Asliye Ticaret Mahkemesinin 17.02.2021 tarihli, 2019/85 E.-2021/158 K
 
 ## Yargıtay 12. HD 2025/7296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190959800)
+
 Somut olayda 23.10.2023 tarihli icra emrinde yabancı para alacaklarının Türk Parası karşılığının gösterilmediği görülmüştür. Bu noksanlık kamu düzeni ve devletin hükümranlık hakları ile ilgili olup, süresiz şikayet nedeni olduğu gibi, takibin her safhasında doğrudan doğruya göz önünde tutulmalıdır(Hukuk Genel Kurulunun 12.05.1999 tarih, 99/12-271 Esas, 99/301 Karar sayılı kararı).
 
 …
@@ -183,6 +197,8 @@ Somut olayda 23.10.2023 tarihli icra emrinde yabancı para alacaklarının Türk
 Borçlunun temyiz itirazlarının kısmen kabulü ile 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, re'sen Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 14.05.2025 tarih ve 2024/2036 E.-2025/1119 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 12. HD 2025/6778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186615500)
 
 O halde, İlk Derece Mahkemesince, takip talebinde İİK'nın 58/3. maddesi uyarınca yabancı paranın fiili ödeme tarihindeki kur üzerinden ödenmesi hususunun yer almadığı, yabancı paranın aynen tahsilinin talep edildiği, bu hususun kamu düzenine ilişkin olması nedeniyle mahkemece re'sen de dikkate alınması gerektiği gözetilerek; şikayetçi borçlular yönünden takibin iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz olup kararın bozulması gerekmiştir.
 
@@ -192,13 +208,19 @@ O halde, İlk Derece Mahkemesince, takip talebinde İİK'nın 58/3. maddesi uyar
 
 ## Yargıtay 12. HD 2025/6176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178917600)
+
 İİK'nın 45. maddesi kamu düzenine ilişkin olup, süresiz şikayete tabidir ve kendiliğinden dikkate alınır. Dairemizce bu hususun kamu düzenine ilişkin olduğu ve süresiz şikayete tabi olduğu kabul edilmekte ancak bu hususun kendiliğinden mahkemece dikkate alınmayacağı görüşündedir(12. HD 16.2.2022 T., 2011/8538 E-2022/1907 K.).
 
 ## Yargıtay 12. HD 2025/5875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175556400)
+
 Somut olayda İİK’nun 45/3 maddesine aykırı olacak alacaklı tercih hakkını kambiyo takibinden yana kullandıktan sonra aynı alacaklıyla ilgili başlatılan ipotekli takip derdest olup bu takip yapmasında hukuki yararı olmadığı ve kamu düzenine ilişkin süresiz şikayete tabi olduğu Yargıtay’ın yerleşik içtihatlarının bir gereğidir. O halde bu hususun ihale öncesi şikayet yolu ile ileri sürülmese de kamu düzenine ilişkin kararı nedeniyle ihalenin feshi gerekir.
 
 ## Yargıtay 12. HD 2025/5815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186355600)
 
 Kambiyo senetlerine mahsus haciz yoluyla takipte; borçlunun, imzaya ve borca itirazlarını ileri sürerek takibin iptali ve aleyhe tazminat istemiyle icra mahkemesine başvurduğu, İlk Derece Mahkemesince; davanın kabulü ile takibin davacı yönünden durdurulmasına, şartlar oluşmadığından davalı aleyhine kötü niyet tazminatı ve para cezası verilmesine yer olmadığına karar verildiği, alacaklı ve borçlu tarafından istinaf kanun yoluna başvurulması üzerine, Bölge Adliye Mahkemesince; somut olayda; ödeme emrinde yabancı para alacağının Türk Lirası karşılığı gösterilmediği gibi harca esas değerinin de Türk Lirası olarak yazılı olmadığı gerekçesiyle kamu düzeni gereği taraf vekillerinin istinaf başvurusunun resen bakılan sebeplerle kabulüne, İlk Derece Mahkeme kararının kaldırılmasına, esasa ilişkin yeni hüküm tesisi ile şikâyetin kabulüne ve ödeme emrinin iptaline karar verildiği, son kararın alacaklı tarafından temyiz edildiği görülmektedir.
 
@@ -208,6 +230,8 @@ SONUÇ: Davalı/Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile S
 
 ## Yargıtay 12. HD 2025/5731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175628400)
+
 Her ne kadar Bölge Adliye Mahkemesinin, alacağın yabancı para üzerinden talep edilmesi nedeniyle, takip talebinde harca esas değerin TL karşılığının gösterilmediğinden bahisle kamu düzenine ilişkin olan bu husus re'sen nazara alınarak itirazın kaldırılması isteminin reddine karar verilmesi gerektiğine yönelik gerekçesi yerinde ise de; icra mahkemesine yapılan başvuru, itirazın kaldırılması ve tahliye talebine ilişkin olup şikayet niteliğinde olmadığından, mahkemece, itirazın kaldırılması ve tahliye isteminin reddi ile yetinilmesi gerekirken, re'sen takibin iptaline de hükmedilmesi doğru bulunmamıştır. Bölge Adliye Mahkemesinin gerekçeli kararında, ödeme emrinin iptaline dair hükme esas alınan Dairemizin 2023/8594 Esas sayılı içtihadı, icra mahkemesine yapılan şikayete ilişkin olup, temyiz incelemesine konu olan iş bu itirazın kaldırılması ve tahliye talebinde uygulama yeri yoktur. Kaldı ki; borçlunun, İİK’nın 58. maddesine dayalı olarak takibin iptalini süresiz olarak şikayet etme hakkının bulunduğu da tabiidir.
 
 …
@@ -216,9 +240,13 @@ Alacaklının temyiz itirazlarının kısmen kabulü ile, İstanbul Bölge Adliy
 
 ## Yargıtay 12. HD 2025/5649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184282100)
+
 O halde, kira sözleşmesinin 5. sayfasında "Aylık Asgari Kira Bedeli" ve "Hasılat Kirası" başlıkları altında kira bedellerinin sabit bedele ek ciro hesabı yapılarak da belirlendiği görülmektedir. Dar yetkili icra mahkemesince ticari defterler üzerinde inceleme yapılamayacağı da dikkate alınarak, likit ve belirlenebilir bir kira bedelinin olmadığı da nazara alınarak uyuşmazlığın halli (aylık kira miktarı) genel mahkemede yargılamayı gerektirdiğinden, İlk Derece Mahkemesince de benimsenen bu gerekçe ile itirazın kaldırılması davasının reddine karar verilmesi usul ve yasaya uygundur. Belirtilen nedenlerle; Bölge Adliye Mahkemesince istinaf isteminin esastan reddine karar verilmesi gerekirken kamu düzeni gerekçesiyle re’sen yapılan incelemeye göre yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının bu nedenle bozulması gerektiğinden, Dairemizin sayın çoğunluğunun onama yönündeki görüşüne katılamıyorum. 25.09.2025 …
 
 ## Yargıtay 12. HD 2025/4932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166238500)
 
 İİK'nın 16. maddesinde; “Kanunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere İcra ve İflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır. Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir.” düzenlemesi yer almaktadır.
 
@@ -230,6 +258,8 @@ Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 13.02.2025 tarih ve 2024/153
 
 ## Yargıtay 12. HD 2025/4529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163998500)
+
 7343 sayılı İcra ve İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun’un 33. maddesi ile İİK’ya eklenen geçici 18. maddenin son fıkrası gereğince uygulanması gereken aynı Kanun’la değişik İİK’nın 134. maddesinin 5. fıkrasının 3. bendi uyarınca; icra mahkemesi işin esasına girerek talebin reddine karar verirse ihalenin feshini talep edeni feshi istenen ihale bedelinin yüzde onuna kadar para cezasına mahkum eder. Yasanın bu hükmü, emredici nitelikte bir düzenleme olup kamu düzenine ilişkin bulunduğundan mahkemece re’sen uygulanmalıdır. Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 Esas sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma yasağı ilkesi nazara alınamaz.
 
 …
@@ -238,8 +268,12 @@ Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 13.02.2025 tarih ve 2024/153
 
 ## Yargıtay 12. HD 2025/4292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159228800)
+
 Takip sonrası borçlu/mirasçının mirası usulüne uygun reddettiğine dair Edremit 2. Sulh Hukuk Mahkemesinin 09.02.2023 tarih, 2022/1460 E.-2023/189 K. sayılı kararı nedeniyle adı geçen mirasçı aleyhine takibe devam edilmesi mümkün değildir. Zira şikayetçi/mirasçı mirasın reddine dair kararı ancak 09.02.2023 tarihinde ve takip kesinleştikten sonra temin ettiğinden, doğal olarak ödeme emrinin tebliğinden(17.12.2022) itibaren 5 günlük yasal sürede adı geçen mirasçı/borçlunun mirası ret gerekçesiyle borca itirazda bulunması kendisinden beklenemez. Bu durumda, mirasçı kendisine yönelen icra takip işlemlerini (mirasın reddi nedeniyle) süresiz şikayet yoluyla ileri sürebilir(Yargıtay 12. Hukuk Dairesinin 26.09.2023 tarih, 2022/13825 E.-2023/5380 K. sayılı kararı benzer niteliktedir.).
 
 ## Yargıtay 12. HD 2025/4181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146388200)
 
 O halde mahkemece, ilamlı ipotekli takip sonuçlandıktan sonra o takibe ilişkin bir işleme karşı gerek süreli gerekse de süresiz şikayet yoluna başvurulamayacağı gerekçesiyle şikayetin reddine karar verilmesi gerekirken, işin esasına girilerek şikayetin reddine karar verilmesi doğru değil ise de sonuçta istem reddedildiğinden, sonucu itibariyle doğru olan Bölge Adliye Mahkemesi kararının onanması gerektiğinden, Dairemizin sayın çoğunluğunun aksi yöndeki "şikayetin esastan reddine" dair yalın onama görüşüne katılamıyorum.21.05.2025 …

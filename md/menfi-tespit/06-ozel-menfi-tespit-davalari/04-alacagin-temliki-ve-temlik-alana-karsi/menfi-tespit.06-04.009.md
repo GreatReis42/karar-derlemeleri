@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175729900)
+
 MAHKEME KARARI: İstanbul 15.Asliye Ticaret Mahkemesi 23/05/2023 tarihli 2022/724E. -2023/501 K. sayılı kararıyla; "...Somut olayda; senet protesto edilmemiş olup hamile yapılan ciroda tarih bulunmadığı gibi cironun vadeden sonra yapıldığı hususunda delil bulunmamaktadır. Bu durumda TTK'nın 690/2. maddesi uyarınca aksi sabit oluncaya kadar tarihsiz bir ciro protestonun düzenlenmesi için öngörülen sürenin geçmesinden önce yapılmış sayılacağından ve aksi yönde delil de sunulmadığından cironun vadeden sonra yapıldığı ve alacağın temliki hükümlerinin uygulanması gerektiği ve takip alacaklısı hamile karşı davacı/keşideci borçlunun lehdara ilişkin şahsi def'ilerini ileri sürebileceği iddiasına itibar edilmemiştir.Senet üzerinde teminat senedi ibaresi yer almadığından, hamilin taraf olarak yer almadığı ve hamil açısından bağlayıcılığı bulunmayan protokole dayanılarak senedin teminat senedi olduğu iddiasının kabulüne de olanak bulunmamaktadır.Davaya konu bono nakden kaydını içermekte olup; bu kayıt karşısında bedelsizlik bakımından açılan menfi tespit davasında da ispat yükü davacı borçludadır.
 Hamil olan davalı bu bonoyu davacının zararına, kötüniyetle iktisap ettiğinin (TTK 687, 778/1-a) ispatının davacı tarafta olduğu, yemin deliline dayanılmamış olduğu, alacaklının kötü niyetli olduğunun da dosya kapsamında yeterli düzeyde delil sunulmak suretiyle ispat edilemediği, bedelsizlik iddiası düzenleyen/keşideci davacı ve lehtar davalı arasındaki temel ilişkide şahsi def'i olup, davanın tarafları dışındaki iyiniyetli 3. kişilere karşı ileri sürülemeyeceğinden ve davalının kötüniyetli olduğu kanıtlanamadığından menfi tespit isteminin yerinde olmadığı" gerekçesiyle davanın reddi ile koşulları oluşmadığından kötüniyet tazminatı talebinin reddine karar verildiği görülmüştür …
 
@@ -31,6 +33,8 @@ Hamil olan davalı bu bonoyu davacının zararına, kötüniyetle iktisap ettiğ
 
 ## Kayseri BAM 5. HD 2025/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176282600)
+
 Dosyanın yapılan incelemesinde; davacı ... ile dava dışı ...'in Kayseri 4. Aile Mahkemesinin 2017/393 Esas 2017/813 Karar sayılı ilamı ile anlaşmalı olarak boşandıkları, boşanma ilamına konu 22/09/2017 tarihli protokolden önce tarafların düzenlediği ancak boşanma ilamına konu edilmeyen 13/07/2017 tarihli protokol uyarınca davacı tarafından keşide edilerek dava dışı ...'e teslim edilen 100.000,00 TL bedelli 4 adet bononun bir kısmının alacağın temliki suretiyle, bir kısmının ise doğrudan davalı ...'a temlik edildiği ve bu bonolara istinaden yapılan takipler sebebiyle ödemeler yapmak zorunda kaldıklarını, geçersiz hale gelen protokole dayalı verilen bonolara ilişkin borçlu olmadıklarından bahisle Kayseri 2.
 Asliye Ticaret Mahkemesine açılan 2022/150 Esas 2022/470 Karar sayılı menfi tespit davasının kabulü ile bonolar nedeniyle davalıya borçlu olmadığının tespitine ve bu senetlerin iptaline ilişkin verilen kararın 21/06/2024 tarihinde kesinleşmekle bonoların geçersiz hale geldiği belirtilerek yapılan 406.472,73 TL ödemenin sebepsiz zenginleşme hükümlerine göre sebepsiz zenginleşme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak taraflarına verilmesinin talep edildiği görülmüştür.
 
@@ -39,6 +43,8 @@ Asliye Ticaret Mahkemesine açılan 2022/150 Esas 2022/470 Karar sayılı menfi 
 Kayseri 11. Asliye Hukuk Mahkemesince kambiyo senetlerinin 6102 Sayılı TTK'nın 670 vd. maddelerinde düzenlenmiş olduğu ve kambiyo senedinden kaynaklanan hukuk davalarının mutlak ticari dava olduğundan aynı kanunun 5/1 maddesi gereğince uyuşmazlığın çözümünde Asliye Ticaret Mahkemesinin görevli olduğundan davanın usulden reddine karar verilerek dosya Kayseri 2. Asliye Ticaret Mahkemesine gönderilmiş ise de, mahkemenin de kabulünde olduğu üzere, davaya konu alacağa dayanak bonoların kesinleşen mahkeme kararıyla iptaline karar verildiği görülmekle senetlerin kambiyo vasfını yitirdiği görülmekle uyuşmazlığın mutlak ticari dava olmadığı …
 
 ## Adana BAM 9. HD 2025/1100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152949600)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ... vekilinin dilekçesi özetle: davacı tarafın iddialarını yazılı delille ispatlaması gerektiğini, ancak dosya kapsamında davacı tarafın iddialarını ispatlamaya yönelik herhangi bir yazılı delil bulunmadığını, bu nedenlerle haksız ve mesnetsiz davanın reddine karar verilmesi talep etmiştir.
 
@@ -72,6 +78,8 @@ Asıl ve birleşen davalarda davalı ... vekilinin ilk derece mahkemesi kararın
 
 ## Sakarya BAM 7. HD 2025/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153352800)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı yanın dava şartı arabuluculuk süreci yerine getirilmeksizin dava açıldığından, davanın usulden reddi gerektiği, davalının davaya konu senedin teminat senedi olmasına dayanak sözleşmenin tarafı olmadığı, anılan sözleşmenin sözleşme dışı üçüncü kişi olan davalı bakımından bağlayıcılığı olmadığı, takibe konu senedin Lotuıs Müt. Plan İnş.
 
 …
@@ -84,6 +92,8 @@ Eldeki davada; davacının, Kocaeli 8. İcra Müdürlüğünün 2019/123671 Esas
 
 ## İstanbul BAM 16. HD 2025/930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160418200)
+
 MAHKEME KARARI: İstanbul Anadolu 11.Asliye Ticaret Mahkemesi 13/09/2023 tarihli 2022/101E. - 2023/568K. sayılı kararıyla; "...Somut olayda, takip alacaklısı tarafından alacağın 28.03.2017 ve 01.06.2017 tarihlerinde iki ayrı işlemle devredildiği ancak İstanbul Anadolu ... İcra Müdürlüğü'nün ... esas sayılı dosyasından dava konusu takip dosyasındaki alacağa 07.02.2017 tarihinde haciz konulduğu, bu haliyle alacağın temlikinin dosya alacağı üzerinde haciz varken yapıldığı görülmekle her ne kadar davalı alacaklı ile davacı borçlu arasında anlaşma yapılmış ise de davalı alacaklı ... tarafından dosya alacağının hacizli temlik alındığı, alacak üzerindeki hacizden haberdar olması gerektiği, davacı borçlu ile şifaen anlaşarak dosya alacağından ivazsız olarak ve kesin surette vazgeçemeyeceği, haczin devam ettiği anlaşılmaktadır. O halde, Bölge Adliye Mahkemesince istinaf isteminin esastan reddi gerekirken yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir." şeklinde karar verilmiştir.
 Sonuç olarak her ne kadar davacı ... 'nın İstanbul Anadolu .. icra müdürlüğü ... esas sayılı dosyada yapılan temlik ve borcun ödenmiş olduğunun kendisinin ...'a borçlu olmadığının, ... tarafından da kabul edildiği ve kendisini ibra ettiğini, bu nedenle bu dosyadan dolayı borcunun bulunmadığı ileri sürülmüş ise de yukarıda açıklandığı üzere ... tarafından dosya borcunun temlik alındığı tarihinden önce bu dosya alacağına, feri müdahil tarafından alacaklı olarak takip yapılan İstanbul Anadolu ... İcra Müdürlüğü'nün ... esas sayılı dosyasından 07.02.2017 tarihinde haciz konulduğu, davalı ... bu haciz var iken alacağını temlik ettiği, bu durumda davacı borçlu ile şifaen anlaşarak dosya alacağından ivazsız olarak ve kesin suretle vazgeçemeyeceği, dosyadaki alacak üzerindeki haczin devam ettiği, bu durumda da davacının ... sayılı icra dosyasında borcun tasfiye edilmiş sayılamayacağı..." gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -92,6 +102,8 @@ Sonuç olarak her ne kadar davacı ... 'nın İstanbul Anadolu .. icra müdürl�
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152491300)
 
 İLK DERECE MAHKEMESİNİN KARARI:"....Her ne kadar davalılardan ... vekili tarafından cevap dilekçesinde davacı tarafça dava öncesinde arabuluculuğa başvurulmadığı ileri sürülerek, davanın usulden reddine karar verilmesi gerektiği savunulmuş ise de; mahkememizce 25/12/2019 tarihli ön inceleme duruşmasında ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabulucuğa gidilmesinin zorunlu olmadığı ve menfi tespit davalarında arabulucuya gidilmiş olmasının bir dava şartı olmadığı hususu dikkate alınarak, davalı banka vekilinin dava şartı yokluğuna yönelik itirazlarının reddine karar verilmiş ve işin esasına girilmiştir. ...Somut olayda; tarafların karşılıklı iddia ve savunmaları, dosyadaki tüm bilgi ve belgeler, dava konusu bono asılları ile dosyada alınan ve mahkememizce benimsenen grafolog bilirkişi raporu hep birlikte değerlendirilmiş, davaya konu bonolar üzerinde davacı şirket adına atılan imzaların hiçbirinin davacı şirketin tek yetkilisi olan ...'ın eli mahsulü olmadığı, davacı tarafça bonolardaki keşideci imzalarının sahte olduğuna yönelik olarak ileri sürülen def'inin dava konusu bonoların hükümsüzlüğüne yönelik mutlak bir def’i nieliğinde olduğu, bu nedenle
 herkese karşı (yani tüm dosya davalılarına karşı) ileri sürülebileceği kanaatine varılmış, böylece davanın kabulü ile dava konusu bonolar nedeniyle davacı şirketin davalılara ayrı ayrı borçlu olmadığının tespitine ilişkin olarak; - Davanın kabulü ile; dava konusu keşidecisi ...
@@ -103,6 +115,8 @@ GEREKÇE:Dava, imza inkarına dayalı menfi tespit istemine ilişkindir.İlk der
 HÜKÜM:Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı temlik alan ... AŞ vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158292400)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda; davacının keşidecisi olduğu dava konusu çekleri ticari ilişki kapsamında dava dışı lehtar ... Şti'ye verdiği, ancak lehtarın çekler karşılığı üzerine düşen yükümlülükleri yerine getirmediği, bu hususun Bursa 3.
 
@@ -116,11 +130,15 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin H
 
 ## İstanbul BAM 43. HD 2025/792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157588600)
+
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davanın KABULÜ İLE, davacının davaya konu 500.000,00 TL bedelli (25/06/2013 tanzim tarihli 21/04/2015 vade tarihli davacının ve ...'ün tanzim eden sıfatıyla yer aldığı ve ... Ticaret Ltd.
 Şti'nin lehtarı olduğu) bonodan dolayı davalı yana 394.259,45 TL borçlu olmadığının tespitine, 2-Alınması gereken 26.931,86-TL harçtan peşin ve ıslah olarak alınan toplam 6.732,97 TL harcın mahsubu ile bakiye 20.198,89-TL harcın davalıdan tahsili ile hazineye irat kaydına, 3-Davacının peşin ve ıslah olarak yatırdığı 6.732,97- TL harç giderinin davalıdan tahsili ile davacıya verilmesine, 4-Davacı kendisini vekille temsil ettirdiğinden, Avukatlık Asgari Ücret Tarifesi gereğince hesap ve takdir olunan 29.605,57- TL ücreti vekaletin davalıdan tahsili ile davacıya verilmesine, 5-Davacının yaptığı ilk masraf 41,05 TL, bilirkişi ücreti 700 TL, posta gideri 155,00 TL olmak üzere toplam 896,05 TL'nin davalıdan tahsili ile davacıya verilmesine, 6-Tarafların HMK 120 madde gereğince yatırdıkları gider/delil avansından kalan miktarın karar kesinleştiğinde taraflara iadesine, 7-İstinaf ve Temyiz Yargılamasına İlişkin Olarak; a-Davalı banka ve temlik alan varlık yönetimi vekilleri tarafından yatırılan istinaf karar harcının talep halinde ilk derece mahkemesince kendilerine iadesine, b-Davalı banka ve temlik alan varlık yönetimi vekilleri tarafından istinaf aşamasında sarf edilen (121,30 TL +
 220,70 TL) 342,00 TL istinaf başvuru harcı ve dosya masrafı toplamı 170,65-TL olmak üzere toplam 512,650-TL'nin davacıdan alınarak davalıya verilmesine, 8-Kararın, HMK'nın 359/4 maddesi uyarınca Dairemiz Yazı İşleri Müdürlüğünce taraflara resen tebliğine, Dair, dosya üzerinden yapılan inceleme sonunda, gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içerisinde Yargıtay'a temyiz yasa yolu açık olmak üzere oy birliğiyle karar verildi.11/06/2025 …
 
 ## Samsun BAM 3. HD 2025/713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158345200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili .... hakkında kefaletleri nedeniyle davacı şirket yönünden kredi sözleşmesine istinaden icra takipleri başlatıldığını, Samsun İcra Müdürlüğünün ....
 
@@ -135,6 +153,8 @@ Maddesi dikkate alındığında asıl borçlu olan davalı şirket ile aynı yü
 
 ## Ankara BAM 22. HD 2025/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153528800)
+
 Davacılar Tasfiye halinde ... Pazarlama Tic. San.
 
 …
@@ -148,6 +168,8 @@ Teminat senedi nedeniyle alacağın talep edilebilmesi için alacağın varlığ
 Pazarlama şirketlerinin 31/01/2018 tarihinde temerrüde düştüğü, ana paraxfaiz oranıxgün sayısı/36.500 formülü kullanılmak suretiyle yıllara göre değişen avans faizi oranları da dikkate alınarak temerrüt tarihinden takip tarihi olan 16/07/2018 tarihine kadar senet bedeli olan 1.000.000,00 TL asıl alacak için davalı ... yönünden 521 gün üzerinden 138 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 241.479,45 TL olduğu, davalı ... yönünden 520 gün üzerinden 137 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 241.212,33 TL olduğu, davalı ... yönünden 535 gün üzerinden 152 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 245.219,18 TL olduğu, davalılar ... Yapı ve ... Pazarlama şirketleri yönünden yönünden 521 gün üzerinden 158 gün için %9,75 ve 383 gün için %19,50 faiz üzerinden toplam işlemiş faizin 244.150,69 TL olduğu hesaplanmakla) birleşen itirazın iptali davasının 1.000.000,00 TL asıl alacak ile hesaplanan işlemiş faiz miktarları üzerinden kısmen kabulüne yönelik HMK 353/1-b-2 maddesine göre aşağıdaki şekilde karar verilmiştir.
 
 ## Ankara BAM 21. HD 2025/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152232000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkili ile asıl borçlu şirket arasında akdedilen genel kredi sözleşmelerinde kefil olduğunu, kredi alacağının tahsili için icra takibi başlatıldığını, davacının kefaletten ibra edilmesi veya asıl borçlu şirketin müvekkiline olan borcunun sona ermesi gibi bir durum bulunmadığını, müşteriye yeni kredi kullandırımının yeni bir kredilendirme işlemi neticesinde değil önceki genel kredi sözleşmesi kapsamında gerçekleştirildiğini, kefilin sorumluluğu açısından bu durumun bir değişikliğe neden olmadığını bildirerek davanın reddini istemiştir.
 
@@ -165,6 +187,8 @@ Hal böyle olunca, mahkemece ispat yükü üzerinde bulunan davalı bankanın da
 
 ## Adana BAM 9. HD 2025/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134121800)
+
 Yerel mahkemece verilen karar ile; " davacısının kullanmış olduğu kredi nedeniyle yapmış olduğu ödemeler de göz önüne alındığında, davalı ... AŞ'nin alacağının 75.995,01.TL olduğu, buna rağmen bankanın 18/10/2012 ve 02/01/2013 tarihlerinde yapılan ödemeler ile icra dosyasında fazladan 112.214,43.TL tahsil ettiği , davacının yatırmış olduğu bu bedeli davalıdan geri istemekte haklı olduğu, mahkememizin ...
 
 …
@@ -179,6 +203,8 @@ Varlık Yönetim AŞ'nin temlik alan sıfatıyla takip ettiği icra dosyasındak
 İcra Müdürlüğü'ne ait ... sayılı dosyada dava tarihi itibariyle icra dosyasına borcun tamamının ödenmediği bildirildiğinden ve hak düşürücü sürenin başlaması için borcun tamamının ödenmiş olması gerektiğinden, dava tarihi itibariyle istirdat davası için kanunda öngörülen hak düşürücü sürenin dolmadığı, davacının, birleşen dosya davalısı bankanın icra dosyasından fazladan tahsil ettiği 112.214,43 TL'nı davalıdan talep etmekte haklı olduğu, tüm bu nedenlerle, ana davadaki menfi tespit davasının kabulüne, istirdat talebinin ise husumet yokluğundan reddine, birleşen dosyadaki istirdat davasının ise kabulüne karar verilmiş olmasının usul ve yasaya aykırı olduğu, davalılar vekillerinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 16. HD 2025/464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129172600)
 
 DELİLLER: İstanbul ...İcra Müdürlüğünün ... esas sayılı takip dosyası incelendiğinde; davalı ... tarafından borçlular ... san.Tic. A.Ş., ... ve ... aleyhine 100.000,00 TL asıl alacak, 531,10 TL ihtarname ve 300,00 TL komisyon olmak üzere toplam 100.831,10 TL üzerinden 01/10/2018 tarihinde kambiyo senetlerine mahsus takip başlatıldığı, takip dayanağının 21/12/2017 tanzim tarihli, 100.000,00 TL bedelli senet olduğu anlaşılmıştır. Takibe konu bono incelendiğinde; 21/12/2017 tanzim, 28/12/2017 ödeme tarihli, 500.000,00 TL bedelli bono olduğu, lehtarının ..., keşidecinin ... Yapı Malzeme A.Ş., ... ve ... olduğu, bedelinin nakden ahzolunduğunun yazıldığı tespit edilmiştir. Davalı ile ... Yapı malzemeleri San. Tic. A.Ş. Arasında imzalanan Faktoring Sözleşmesi incelendiğinde; 21/12/2017 tarihinde imzalandığı, azami faktoring hacminin 500.000,00 TL olduğu, ... ve ...'ın müteselsil kefil olarak sözleşmeyi imzaladıkları tespit edilmiştir.İlk derece mahkemesince mali müşavir bilirkişiden alınan 30/03/2023 tarihli raporda; davalı ...Ş’nin dava dışı ...
 Yapı ile olan Faktoring İşlemlerinden kaynaklanan asıl alacak tutarı olan 100.000,00 TL’nın 07.07.2022 tarihinde tahsil edildiği,davalının gecikme faizlerinin de 11.11.2022 tarihinde tahsil edilerek faktoring işlemlerinden kaynaklanan gerek asıl alacak, gerekse işlemiş gecikme faizlerinin tahsil edilmiş olduğunun davalı ...’nin kayıtlarından tespit edildiği ve her hangi bir alacağının kalmadığı, davalı ...’nin faktoring işlemlerinden kaynaklanan 100.000,00 TL’lık ası alacağının kanuni takip hesaplarına aktarılması akabinde, faktoring işlemine konu edilen 25.05.2018 tarihli, ... seri nolu, 116.949,80 TL bedelli fatura alacağının temlik alındığı ve fatura borçlusu ... San. ve Tic. Ltd. Şti. keşideli 2 adette toplam 100.000,00 TL bedelli çek bedellerinin takip sonrası çek keşidecisinden kısmi tahsilatlarla 07.07.2022 tarihinde tahsil edildiği, dolayısıyla kısmi 100.000,00 TL’lik kambiyo takibinden dolayı takip alacaklısının alacağını tahsil ettiği, davanın dayanağı olan ve davalı tarafından İstanbul ... İcra Müdürlüğünün ... E sayılı kambiyo takip dosyasından başlatılan 100.000,00 TL’lik kısmi kambiyo takibinin konusuz kaldığının kabulü gerektiği, sonuç olarak, davacının İstanbul ...

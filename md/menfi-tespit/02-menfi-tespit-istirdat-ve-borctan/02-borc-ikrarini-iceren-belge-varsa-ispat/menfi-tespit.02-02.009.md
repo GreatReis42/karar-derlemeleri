@@ -40,6 +40,8 @@ Kanunda öngörülüp açık bir hükümle düzenlenen bu durumların dışında
 
 ## İstanbul BAM 3. HD 2026/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203242400)
+
 Davacı vekili dava dilekçesinde özetle ;müvekkilinin özel okul vasıflı işletmesini İstanbul 29.
 
 …
@@ -129,6 +131,8 @@ Esas hüküm yönünden yapılan değerlendirmede; istinaf talebinde bulunan dav
 
 ## İstanbul BAM 44. HD 2026/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208862400)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesin kararıyla;...Davacımızda zaten icra takibine konu edilen senetler sebebiyle davalı tarafa borçlu olduğunu, önceden aldığı bu borcu ödemek için ve senet bedellerine karşı bu paraları ödediğini iddia etmektedir. Ortada icra takibine konan 8 senet, bu senetlerin vade tarihlerine uyumlu olarak yapılan ve tam senet bedellerine eşit bir ödeme söz konusu olup; artık bu ödemelerin icra takibine konu senetlere ilişkin olmadığının; taraflar arasındaki 2. ve 3.
 
 …
@@ -141,6 +145,8 @@ Dosya kapsamına davacı tarafça sunulan ödeme belgelerinden, iki adedinde aç
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 25/12/2023 tarih, 2023/366 E. 2023/940 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2026/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201353700)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Davalının müvekkilinin yeğeni olduğunu, davalının ısrar ve tehditleri sonucunda müvekkilinin oğlunun olduğu iddia edilen borç nedeniyle 1 adet boş 1 adet de takibe konu edilen senet olan 900.000,00-TL'lik senet altına zorla imzasının alındığını, söz konusu senetlerden biri ile müvekkili aleyhine Kayseri Genel İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlattıklarını, ancak davalının, müvekkilinin oğlu ...'un borcu olduğunu iddia etmesine rağmen, ... hakkında parasının tahsiline ilişkin hiçbir işlem başlatmadığını, Müvekkilinin olay anından hemen sonra aynı gün ...
 
@@ -209,6 +215,8 @@ Kambiyo senetlerine ilişkin menfi tespit davalarında dava konusu senedin temin
 1-) Davacı ekilinin İlk Derece Mahkemesinin yukarıda anılan kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203720200)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, davalı ile aralarında kömür teslimi ve nakliyesi konusunda satım sözleşmesi ile anlaştıklarını iddia ettiğini, davada ispat yükünün ise borçlu olmadığını iddia eden borçluya ait olduğunu ancak dava dilekçesinde söz konusu sözleşme sunulmadığı gibi davacının soyut beyanlarından öteye geçmediğini, davalı ile davacı taraf arasında hiçbir şekilde kömür alım satımına ve nakliyesine ilişkin olarak sözleşme yapılmadığını, davalının, davacıya hiç bir şekilde ve hiç bir nedenden kaynaklanan borcu da bulunmadığını, davacı tarafın kötü niyetli ve hukuki dayanaktan yoksun haksız kazanç sağlamak amacıyla iş bu davayı açtığını, yine davacı tarafça kömür alım satımına ilişkin sözleşme sunulmamasının yanında, 15 ton kömürün kendilerine teslim edildiğine dair dosyaya ne bir irsaliye ne de bir fatura ibraz etmediğini, davalı ile aralarında iddia edildiği gibi bir ticari alış veriş ya da taahhüt bulunmadığını, davanın reddine karar verilmesi durumunda alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine karar verilmesini talep etmiştir.
 

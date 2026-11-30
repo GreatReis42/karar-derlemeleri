@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2015/9922 E., 2016/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174377100)
+
 İstemin Özeti : Davacının ........Hastanesinde 04.06.2007 tarihinde yapılan omurilik ameliyatında hizmet kusuru nedeniyle oluştuğu ileri sürülen 100.000,00-TL manevi, 3.000,00-TL maddi zararın; ameliyat sonrası bir hafta hastanede kaldığı, ikinci hafta dikişler alınarak taburcu edildiği, daha sonra ameliyat yerinde iltihap oluştuğu, tekrar kliniğe yatırılığı, ameliyat sonrası rahatsızlığın geçmemesi üzerine yeniden başvuruda bulunduğu, bu sefer ameliyat bölgesinde parça unuttuklarını beyan ettikleri, bunun üzerine........Devlet Hastanesinde çekilen röntgen filminde iki adet iğne ucu kaldığının öğrenildiği, bu durumdan kendisine haber verilmediği, olayın öğrenilmesinden itibaren ölüm ve felç olma, stres ve korkuyla hayatını sürdürdüğü ileri sürülerek olay tarihinden işleyecek yasal faizi ile birlikte tazminine karar verilmesi istemiyle açılan dava sonucunda, …
 
 …
@@ -36,6 +38,8 @@ Açıklanan nedenlerle; temyiz isteminin reddine,… 3. İdare Mahkemesi'nin …
 
 ## Danıştay 15. D. 2015/455 E., 2016/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180184000)
+
 Davacı taraf, Dairemiz kararının kaldırılarak usul ve hukuka aykırı olduğunu iddia ettiği İdare Mahkemesi kararının bozulmasını talep etmektedir.
 
 …
@@ -43,7 +47,7 @@ Davacı taraf, Dairemiz kararının kaldırılarak usul ve hukuka aykırı oldu�
 4 - Anılan başvuruya idare verilen yanıtta; " ... Tedavi amacıyla yapılan termal uygulamanın bilinen ve beklenen bir komplikasyonu olarak kolaylıkla yanıkların oluşabileceği, bebek ...a yapılan genel yenidoğan bebek bakımı ve izlemi yanı sıra, gelişen lezyonlardan kaynaklanabilecek sıvı eloktrolit dengesizliği ve enfeksiyon gibi olası komplikasyonlara yönelik bakım ve tedavinin gerekli şekilde uygulandığı, hastanın hastanede yattığı süre zarfında ve taburculuğu sonrasında halen uygulanmakta olan tedavinin literatüre uygun olduğu ... Hastaya uygulanan tedavi açısından tıbbi bir eksiklik olmadığı, adı geçen sağlık kuruluşunda görevli personellerin bir ihmalinin ve kusurunun bulunmadığı ... " belirtilmektedir.
 
 5 - Olayla ilgili olarak başlatılan İdari inceleme/soruşturma kapsamında; " profesör titrine sahip bir kadın hastalıkları ve doğum uzmanı, doçent titrine sahip bir plastik, estetik ve rek. cerrahi uzmanı ve doçent titrine sahip bir çocuk sağlığı ve hastalıkları uzmanı " hekimler tarafından hazırlanan ve ... Valiliği İl Sağlık Müdürlüğü'ne sunulan 27.07.2006 tarihli mütalaa şöyledir; " ... Doğum sonrası ortaya çıkan yanık benzeri lezyonların ailenin şikayetinde ifade ettiği şekilde, bebeğin ısıtılması sırasında maruz kaldığı yüksek ısı nedeniyle mi, yoksa yoksa Dr. ...'nun iddia ettiği şekilde Toxic Epidermal Necrolizis (TEN) sonucu mu olduğu hastanın bulgularının ortaya çıkış şekli ve zamanı klinik tablosu, tedaviye verdiği yanıt ve prognozu dikkate alınarak değerlendirildiğinde, kesin bir karar verebilmek mümkün olmamıştır... TEN, tüm yaş gruplarında görülebilen, etyolojisinde sıklıkla ilaç kullanımının ve enfeksiyonların sorumlu olduğu, mortalite riski yüksek, cilt bütünlüğünün bozulduğu, yanığa benzer büllöz lezyonlarla seyreden ve nadir görülen bir hastalıktır.
-Bugüne kadar dünya literatüründe yenidoğanda TEN tanısı aldığı bildirilen 5 olgu vardır ve bunların da tümü enfeksiyonlu, ilaç kullanım öyküsü olan preterm bebeklerdir... Soruşturmaya konu olan hasta ....'un lezyonlarının başlangıcında ısı uygulaması öyküsünün olması, hastanın kanıtlanmış bir enfeksiyonunun ve ilaç kullanma öyküsünün olmaması, lezyonların vücudun sınırlı bir bölümünde, özellikle ısı uygulandığı belirtilen kısımlarda ortaya çıkması, ilk ortaya çıkan lezyonlarda daha sonra artışın görülmemesi ve rutin yanık bakımı ile sistemik komplikasyonlar gelişmeksizin iyileşmenin olması (prognozun, TEN'den beklenenden çok daha iyi olması) TEN tanısından uzaklaştırmakla birlikte Rabia Koç'un lezyonları histopatolojik olarak incelenmediği için tanı hakkında kesin bir sonuç vermek mümkün değildir. ... Hasta için Plastik ve Rek. Cerrahi danışımı yapılmış ve tedavisi öneriler doğrultusunda yürütülmüştür. Ancak, tedavinin düzenlenmesi ve yönlenmesinden ziyade özellikle tesin tanının konulabilmesi açısından cildiye uzmanına danışım ve lezyonların histopatolojik incelemesinin eksik olduğu kanaatine varılmıştır .
+Bugüne kadar dünya literatüründe yenidoğanda TEN tanısı aldığı bildirilen 5 olgu vardır ve bunların da tümü enfeksiyonlu, ilaç kullanım öyküsü olan preterm bebeklerdir... Soruşturmaya konu olan hasta ....'un lezyonlarının başlangıcında ısı uygulaması öyküsünün olması, hastanın kanıtlanmış bir enfeksiyonunun ve ilaç kullanma öyküsünün olmaması, lezyonların vücudun sınırlı bir bölümünde, özellikle ısı uygulandığı belirtilen kısımlarda ortaya çıkması, ilk ortaya çıkan lezyonlarda daha sonra artışın görülmemesi ve rutin yanık bakımı ile sistemik komplikasyonlar gelişmeksizin iyileşmenin olması (prognozun, TEN'den beklenenden çok daha iyi olması) TEN tanısından uzaklaştırmakla birlikte ...'un lezyonları histopatolojik olarak incelenmediği için tanı hakkında kesin bir sonuç vermek mümkün değildir. ... Hasta için Plastik ve Rek. Cerrahi danışımı yapılmış ve tedavisi öneriler doğrultusunda yürütülmüştür. Ancak, tedavinin düzenlenmesi ve yönlenmesinden ziyade özellikle tesin tanının konulabilmesi açısından cildiye uzmanına danışım ve lezyonların histopatolojik incelemesinin eksik olduğu kanaatine varılmıştır .
 Hasta ...'a hastanede yattığı süre zarfında ve taburculuğu sonrasında halen uygulanmakta olan tedavi uygun ve yeterlidir.
 
 …
@@ -51,6 +55,8 @@ Hasta ...'a hastanede yattığı süre zarfında ve taburculuğu sonrasında hal
 Açıklanan nedenlerle, davacı tarafın kararın düzeltilmesi isteminin kabulü ve 2577 sayılı Kanun'un 49. maddesine uygun bulunan temyiz isteminin kabulü ile … 11. İdare Mahkemesi'nin … tarih ve … sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/5856 E., 2016/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210507800)
 
 İstemin Özeti : Davacıların çocuğu müteveffa ...'ın 08.06.2012 tarihinde kusma, karın ağrısı şikayetiyle başvurduğu ... Devlet Hastanesi Acil Servisinde uygulanan sağlık hizmetlerin ifasında kusurlu davranıldığından bahisle 100.000.-TL maddi; 200.000.-TL manevi zararın olayın meydana geldiği tarihten itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istemiyle açılan davada; ... İdare Mahkemesi'nce, olayla ilgili olarak yürütülen ceza yargılamasına ilişkin dava dosyasındaki 27.03.2013 tarihli Adli Tıp Kurumu Raporunda; 08.06.2012 tarihinde ...
 Devlet Hastanesine daha önceden çok su içme çok idrara çıkma şikayeti olan ve karın ağrısı şikayetiyle hastaneye başvuran çocuğa muayenesinin yapılıp serum takılmasının uygun olduğu, ancak bu şikayetlere yol açan nedenin ortaya çıkarılması ve tanı konulabilmesi için üre, açlık kan şekeri ve elektrolitlerin bakılması gerektiği, bunun yapılmadan çocuğun serum bitiminde evine gönderilmesi nedeniyle Dr. ...'ın kusurlu olduğu, doktorun kusuru nedeniyle orataya çıkan yaklaşık 24 saatlik gecikme olmaksızın zamanında tanı konulması ve tedavi edilmesi halinde de kurtulmasının kesin olmadığı tespitlerine yer verildiği, buna göre davalı idarenin sağlık hizmet sunumunda kusurlu olduğu, uyuşmazlığa konu olayda davacıların destekten yoksun kalma sonucu uğradığı maddi zarar miktarının tespiti amacıyla Mahkemece dosya üzerinde yaptırılan bilirkişi incelemesi sonucunda hesaplanan davacı baba için 20.333,42 TL ve anne için 25.290,54 TL maddi tazminat ile ölümden dolayı ağır elem ve acı duydukları açık olan davacıların, olayın meydana geliş biçimi ve manevi tazminatın manevi tatmin aracı olmasından dolayı zenginleşmeye yol açmayacak şekilde belirlenmesi gerektiği hususları dikkate alınarak
@@ -62,6 +68,8 @@ Açıklanan nedenlerle, temyiz isteminin reddine, ... İdare Mahkemesi'nin ... t
 
 ## Danıştay 15. D. 2015/1122 E., 2016/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171394400)
+
 İdare Mahkemesi'nce;
 Adli Tıp Kurumu raporunda, 10/01/2011 tarihinde davacıya yapılan katarakt operasyonunun tıbba ve fenne uygun olduğu, fakat aynı tarihte opere edilen diğer sekiz hastada da işlemden sonra endoftalminin gelişmiş olmasının, ameliyat ortamındaki sterilizasyonda bir kusur olduğunu gösterdiği belirtildiğinden, olayda ağır hizmet kusuru bulunduğu anlaşılmakta olup; bu kusur nedeniyle kesin ve gerçekleşmiş olan zararların davalı idare tarafından davacıya ödenmesi gerektiği, dosya içeriğinden, 648,00-TL'lık protez göz bedelinin davacı tarafından ödendiği anlaşılmış olup, bu haliyle kesin olan bu zararın davalı idarece tazmini gerektiği, davacı için çalışamayacağından bahisle istenilen kalan maddi tazminatın değerlendirilmesinden ise; tazmini istenilen bu zararın ne şekilde gerçekleştiğinin ve uğranıldığı iddia edilen zararın ne miktarda olduğunun kanuni delillerle birlikte açık ve somut bir şekilde ortaya konulması gerekirken ortaya konulamadığı, ayrıca 1938 doğumlu olan davacının ameliyat tarihi itibariyle 73 yaşında olduğu ve bu yaştaki bir insanın çalışma gücüne tam olarak sahip olamayacağı gibi ameliyat sonrası gözünde oluşan olumsuzluğun çalışmasına tek başına engel oluşturamayacağı
 hususları dikkate alındığında kalan maddi tazminat isteminin reddi, manevi tazminat isteminin kısmen kabulü, kısmen reddi yolunda karar verilmiştir.
@@ -71,6 +79,8 @@ hususları dikkate alındığında kalan maddi tazminat isteminin reddi, manevi 
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile … 3. İdare Mahkemesi'nin … tarih ve … sayılı kararının, maddi tazminat isteminin kısmen reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/6861 E., 2016/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219891800)
 
 …
 
@@ -85,6 +95,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 15. D. 2013/4525 E., 2016/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184896200)
+
 Düşüncesi : Adli Tıp Kurumu raporunda, iş kazası sonucu ayak parmakları ezilen ve kaldırıldığı ... Eğitim ve Araştırma Hastanesinde tedavisi yapılıp gönderildikten sonra ayak parmakları kesilen davacıya, başlangıçta uygulanan antibiyotik tedavisinin aneorob ajanların da yer alabileceği enfeksiyonlarda kısmen yetersiz kalabileceği, ortopedik sorunun ön planda ve belirleyici olduğu belirtilen bu olguda, bu antibiyotik kombinasyonunun sonuca önemli bir etkisinin olmayacağı belirtilmiş ise de; sağlık hizmetlerinde erken teşhis ve tedavinin önemi dikkate alındığında, bu durumun davacıda tedavisinin gerektiği gibi yürütülmediği yönünde şüphe, endişe ve üzüntüye yol açtığı görüldüğünden, davacının maruz kaldığı acı, elem ve üzüntünün hafifletilebilmesi amacıyla davacı lehine manevi tazminata hükmedilmesi gerektiği düşüncesiyle, temyiz istemine konu Mahkeme kararının manevi tazminat isteminin reddine ilişkin kısmı ile reddedilen maddi tazminat için nispi vekalet ücretine hükmedilmesine ilişkin kısmının bozulması, maddi tazminat isteminin reddine ilişkin kısmının onanması gerektiği düşünülmektedir.
 
 …
@@ -92,6 +104,8 @@ Düşüncesi : Adli Tıp Kurumu raporunda, iş kazası sonucu ayak parmakları e
 Yukarıdaki gerekçelerle, davacıya verilen sağlık hizmetinin kusurlu işletilmesi nedeniyle, davalı idarenin hesaplanacak maddi ve manevi tazminatla yükümlü tutulması gerektiğinden, davanın reddine yönelik yerel mahkeme kararının bozulması gerektiği görüşüyle aksi yöndeki çoğunluk kararına katılmıyorum.
 
 ## Danıştay 15. D. 2015/1411 E., 2016/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171394200)
 
 İstemin Özeti : Davacının, 18/11/2011 tarihinde Celal Bayar Üniversitesi Tıp Fakültesi Hastanesi'nde sezaryenle doğum yapmasından sonra karın bölgesinde sancı ve şiddetli ağrılar oluşmasına bağlı olarak gidilen …
 
@@ -113,6 +127,8 @@ Açıklanan nedenlerle; temyiz istemlerinin reddine,… İdare Mahkemesi'nin …
 
 ## Danıştay 15. D. 2015/2622 E., 2015/7990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172363900)
+
 Davacılar tarafından, hukuka aykırı olduğu ileri sürülen Mahkeme kararının temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -122,6 +138,8 @@ Bu durumda, davacılar murisinin genel anestezi ile yapılan ameliyatının icap
 Açıklanan nedenlerle, davacıların temyiz isteminin kısmen reddi ile ...5. İdare Mahkemesi'nin … tarih ve … sayılı kararının, maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 15. D. 2015/6394 E., 2015/7972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171199800)
 
 Davacı tarafından, davanın süresinde olduğu iddiasıyla anılan mahkeme kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -143,6 +161,8 @@ Açıklanan nedenlerle, …. 11. İdare Mahkemesi'nin … tarih ve … sayılı 
 
 ## Danıştay 15. D. 2015/171 E., 2015/7824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166019700)
+
 Olayda, İdare Mahkemesince, davacının tetkik ve tedavilerinde davalı idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla ...
 Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalına bilirkişi incelemesi yaptırılmış olup, anılan raporda özetle; olguda total tiroidektomi endikasyonunun klasik yayınlarda yer alan temel cerrahi kuralları gereği doğrulanamadığı, bu nedenle endikasyona gerek duyulmadığı, olgunun değerlendirmesinde endikasyonun en fazla, minimum lobektomi olarak belirlenmesinin daha uygun olacağı, operasyonun tekniğinin cerrahi temel ilkelere uygun olduğu, ancak sinir kesisi riskinin gerekli önlemlerin alınması koşulunda çok daha aza indirilebileceği, özellikle bilateral sinir kesisi olmasının gereken önlemler konusunda yeterince titiz davranılmadığını düşündürdüğü, operasyon sonrası hastada gelişen vokal kord paralizisi nedeniyle ortaya çıkan solunum güçlüğünün tedavisi için trakeostomiye gerek duyulduğu, ancak trakeostomi için gerekli kanüllerin hastane koşullarında bulunmadığı, bu nedenle ambu yardımı ile (zor koşullarda) trakeostominin açıldığı, operasyon öncesi gelişebilecek komplikasyonların öngörülerek gerekli hazırlıkların yapılmamış olduğu, total tiroidektomi olgularında vokal kord paralizilerinin %1 oranında görülebileceği ve buna bağlı solunum güçlüğünün ortaya çıkabileceği, tedavide
 trakeostomi açılması gerekeceği öngörülerek, tüm bu işlemlerle ilgili koşulların hastanede hazır bulundurulması gerektiği, hastanın bu işlemler sırasında solunum ve kardiyak arreste girmiş olmasının ileri derecede ve sıklıkla beklenmeyen komplikasyonlardan olduğu, hastanın ileri takiplerinin tamamının bir başka merkezde tıbbi gereklilikler ve bilgiler ışığında beklenilen biçimde yapıldığı, tüm bilgiler ve mevcut bulguların değerlendirilmesi ışığında hekimin endikasyon dışı bir girişimde bulunduğu tespitleri yapılarak hekimin bu eyleminden dolayı kusurlu olduğu, kusur nedeniyle hastada zorlu solunum zararının oluştuğu, oluşan bu zarar ile kusur arasında doğrudan ilişki olduğu belirtilmiştir.
@@ -154,6 +174,8 @@ Dolayısıyla, esas itibariyle adalet işlerinde bilirkişilik görevi yapmak ü
 Açıklanan nedenlerle, davalı idarenin temyiz isteminin kabulü ile ... 1. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/3568 E., 2015/6141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146330800)
 
 Davacılar tarafından, hukuka aykırı olduğu ileri sürülerek, anılan İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -168,6 +190,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulü ile ... İdare Mahkemesi'nin ..
 
 ## Danıştay 15. D. 2013/6225 E., 2015/5128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/153198300)
+
 1219 sayılı Kanunun 5. maddesinde, hekimlerin muayenehane açarak hasta görmesine ilişkin izin, 12. maddesinde ise hekimlerin uğraşamayacağı işler düzenlenmiştir. Kanunun 12. maddesinde; "Sanatını icra etmek üzere bir mahalde kayıtlı olan herhangi bir tabibin bizzat dükkan veya mağaza açmak suretiyle her türlü ticaret yapması memnudur. Kanuna tevkifen müsade almak suretiyle hususi hastane açması veya aynı zamanda eczacılık diplomasını haiz olan bir tabibin icrayi tebabet hakkından feragat etmek ve iki yıl bir eczanede ameliyat görmüş olduğuna dair vesika ibraz eylemek şartıyla eczane açarak idare etmesi bu hükümden müstesnadır. Bir tabibin, ikametgahı müstesna olmak üzere müteaddit yerlerde muayenehane açarak icrayi sanat etmesi memnudur." hükmü yer almıştır.
 
 …
@@ -176,11 +200,15 @@ Açıklanan nedenlerle, 07.04.2011 tarih ve 27898 sayılı Resmi Gazete'de yayı
 
 ## Danıştay 15. D. 2014/9309 E., K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166001700)
+
 Bu durumda, davacıya sunulan sağlık hizmetinde kusur olup olmadığı yönünden çelişkili raporlar mevcut olup, davacıya parsiyel protez uygulamasının gerekli olup olmadığı ile davacıya uygulanan tedavide idarenin hizmet kusurunun bulunup bulunmadığının, 2659 sayılı Kanun hükümleri uyarınca dosyanın Adli Tıp Genel Kuruluna gönderilerek saptanmasından sonra karar verilmesi gerekmektedir.
 
 Açıklanan nedenlerle, davalı idarenin temyiz isteminin kabulü ile, 2. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının tazminat isteminin kısmen kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 15. D. 2013/2164 E., 2014/3688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83903300)
 
 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunun "Sağlık Hizmetlerinin Sağlanma Yöntemi ve Sağlık Giderlerinin Ödenmesi" başlıklı 73. maddesinde, "... Acil haller dışında sözleşmesiz sağlık hizmeti sunucularından kişilerce satın alınan sağlık hizmeti bedelleri Kurumca ödenmez. Sözleşmesiz sağlık hizmeti sunucularından acil hallerde alınan sağlık hizmeti bedeli, 72 nci madde gereği sözleşmeli sağlık hizmeti sunucuları için belirlenen bedeller esas alınarak genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilere fatura karşılığı ödenir.
 Sözleşmeli ve sözleşmesiz sağlık hizmeti sunucuları, acil hallerde, sözleşmeli sağlık hizmetleri sunucuları ise Kurumun belirlediği sağlık hizmetleri için genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilerden veya Kurumdan herhangi bir ilave ücret talep edemez...." hükmüne, 28.08.2008 tarih ve 26981 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Genel Sağlık Sigortası İşlemleri Yönetmeliğinin "Acil Haller ve Acil Sağlık Hizmetleri" başlıklı 42. maddesinde de, "Acil hâller; ani gelişen hastalık, kaza, yaralanma ve benzeri durumlarda olayın meydana gelmesini takip eden ilk 24 saat içinde tıbbî müdahale gerektiren durumlar ile ivedilikle tıbbî müdahale yapılmadığı veya başka bir sağlık kuruluşuna nakli hâlinde hayatın ve/veya sağlık bütünlüğünün kaybedilme riskinin doğacağı kabul edilen durumlardır. Bu nedenle sağlanan sağlık hizmetleri acil sağlık hizmeti olarak kabul edilir." hükmüne, "Sözleşmeli Sağlık Hizmeti Sunucularının Alabileceği Fark Ücretleri" başlıklı 51. maddesinde ise, "...Acil hallerde sözleşmeli ve sözleşmesiz sağlık hizmeti sunucuları kişilerden ilave ücret talep edemez." hükmüne yer verilmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/1204 E., 2024/7572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163546400)
+
 Davalı idarenin davanın konusuz kaldığı yolundaki savunmasının öncelikle değerlendirilmesi gerekmektedir.
 
 …
@@ -38,6 +40,8 @@ Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 3. maddesi i
 
 ## Danıştay 10. D. 2023/1313 E., 2024/7535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163784700)
+
 Davacı tarafından, geçici 20. maddenin 07/01/2023 tarihinde muayenehanesi olmayanların geçici madde ile getirilen muafiyetten yararlanma haklarının elinden alındığı, eşitlik ilkesine aykırılık oluşturduğu iddialarıyla eksik düzenleme içerdiğinden bahisle tamamının iptali istenilmektedir.
 
 07/01/2023 tarihi itibarıyla muayenehane işletmekte olan hekimlere, hastalarının teşhis ve tedavilerini yapabilmeleri için sözleşme imzalayacakları özel hastanelerden biri için kadro sınırlamasından muafiyet getiren söz konusu düzenlemenin eksik düzenleme içerdiği iddiasına ilişkin hukuki denetiminin yapılabilmesi için öncelikle muayenehanesi bulunan hekimlerin, muayenehanesine başvuran hastaların tedavisini özel hastanelerde yapabilmelerini yıllık sözleşme yapma, ilgili branşta ruhsatı bulunma ve kadro sınırlaması şartına bağlayan, 07/01/2023 tarih ve 32066 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değişik Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin değerlendirilmesi gerekmektedir.
@@ -51,6 +55,8 @@ Bu durumda, davanın reddine karar verilmesi gerektiği oyuyla aksi yönde oluş
 
 ## Danıştay 10. D. 2023/2830 E., 2024/7520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163795300)
+
 Uyuşmazlığa konu Yönetmeliğin 2. maddesi ile değiştirilen Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin Ek 1. maddesinin 12. fıkrasında vaka bazlı özel izin getirilmesi konusuna gelince:
 
 Yönetmelik değişikliğinin öngördüğü "kota ve kısıtlamaya" tabi tutmanın sonucu olarak vaka bazlı özel iznin sağlık hizmetinin devamlılık gösteren yönü ve acil durumlar için öngörü içermemesi karşısında eksik düzenlenmiş olup, esasen kota ve kısıtlamaya tabi tutulmamasının gerekmesi, özel iznin sağlık hizmetinin doğası olan kesintisizliğe hizmet edecek nitelik taşımaması karşısında içerdiği eksik düzenleme nedeniyle iptali gerekir.
@@ -62,6 +68,8 @@ Uyuşmazlığa konu Yönetmeliğin 2. maddesi ile değiştirilen Ayakta Teşhis 
 Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 1. maddesi ile değiştirilen Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin ek 1. maddesinin on ikinci fıkrasının altıncı cümlesinde "... ve hastanın bilgileri tedavi olacağı tıp merkezine, Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden gönderilir." ibaresinin iptaline karar verilmesi gerektiği oyuyla bu kısım yönünden aksi yönde oluşan Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2023/1245 E., 2024/7517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163512400)
 
 A) Dava konusu Yönetmeliğin 1. maddesi ile değiştirilen Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin ek 1. maddesinin on ikinci fıkrasının birinci, ikinci, üçüncü, dördüncü ve beşinci cümlelerinin incelenmesi:
 
@@ -77,6 +85,8 @@ Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 1. maddesi i
 
 ## Danıştay 10. D. 2022/7998 E., 2024/7462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161126100)
+
 1219 sayılı Kanun'un 12. maddesi hükmü uyarınca, tabip, diş tabibi ve tıpta uzmanlık mevzuatına göre uzman olanların, anılan maddenin ikinci fıkrasının her bir bendi kapsamında olmak kaydıyla, birden fazla sağlık kurum ve kuruluşunda çalışabilme hakkına sahip oldukları ve bunlardan mesleğini serbest olarak icra edenlerin, hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, Sosyal Güvenlik Kurumu ve kamu kurumları ile sözleşmeli çalışan özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde de hastalarının teşhis ve tedavisini yapabilecekleri açıktır.Bununla birlikte, yukarıda yer verilen 3359 sayılı Sağlık Hizmetleri Temel Kanunu'nun 3. maddesi, 1 sayılı Cumhurbaşkanlığı Kararnamesi'nin 355. maddesi ve bu düzenlemelere dayanılarak çıkarılan Özel Hastaneler Yönetmeliği hükümleri gereği Sağlık Bakanlığının, mevcut sağlık insan gücünü, kamu ve özel kurum ve kuruluşlar düzeyinde planlamaya ve istihdamın bu plan çerçevesinde yürütülmesini sağlamaya ve bunu denetlemeye yetkili olduğu hususu yerleşik Danıştay içtihatları ile sabittir.
 Mevzuatla davalı idareye tanınan planlama ve denetleme yetkisi çerçevesinde, planlamanın işlevsiz kalmasının önlenmesi, istihdamda belirliliğin sağlanması, özel hastanelerde teşhis ve tedavisi yapılan hastaların ve bu hizmeti sunan hekimlerin takibinin ve denetiminin yapılabilmesi ve bu faaliyetlerin disipline edilmesi, böylece hasta sağlığının korunması ile suistimallerin önüne geçilmesini teminen, hekimlerin ülke genelinde dengeli ve adil dağılımının gerçekleştirilmesi amacıyla ve 1219 sayılı Kanun'a da uygun olarak getirildiği anlaşılan dava konusu ek 5. maddenin birinci fıkrasının (ı) bendinin birinci cümlesinde yer alan "Muayenehanesi bulunan hekimler, 1219 sayılı Kanunun 12 nci maddesinin üçüncü fıkrası gereğince hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, muayenehanesine müracaat eden hastalarının teşhis ve tedavisini yıllık sözleşme yapmak suretiyle ... özel hastanelerde yapabilir." ibaresinde ve aynı bendin dördüncü cümlesinde üst hukuk normlarına, kamu yararına ve hizmet gereklerine aykırılık görülmemiştir.
 
@@ -87,6 +97,8 @@ Dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönet
 Bu durumda, davanın reddine karar verilmesi gerektiği oyuyla aksi yönde oluşan Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2022/7946 E., 2024/7381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160776900)
 
 1219 sayılı Kanun'un 12. maddesi hükmü uyarınca, tabip, diş tabibi ve tıpta uzmanlık mevzuatına göre uzman olanların, anılan maddenin ikinci fıkrasının her bir bendi kapsamında olmak kaydıyla, birden fazla sağlık kurum ve kuruluşunda çalışabilme hakkına sahip oldukları ve bunlardan mesleğini serbest olarak icra edenlerin, hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, Sosyal Güvenlik Kurumu ve kamu kurumları ile sözleşmeli çalışan özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde de hastalarının teşhis ve tedavisini yapabilecekleri muhakkaktır.Bununla birlikte, yukarıda yer verilen 3359 sayılı Sağlık Hizmetleri Temel Kanunu'nun 3. maddesi, 1 sayılı Cumhurbaşkanlığı Kararnamesi'nin 355. maddesi ve bu düzenlemelere dayanılarak çıkarılan Özel Hastaneler Yönetmeliği hükümleri gereği Sağlık Bakanlığının, mevcut sağlık insan gücünü, kamu ve özel kurum ve kuruluşlar düzeyinde planlamaya, istihdamın bu plan çerçevesinde yürütülmesini sağlamaya ve bunu denetlemeye yetkili olduğu açık olup, bu husus yerleşik Danıştay içtihatları ile de sabittir.
 Ayrıca, Sağlık Bakanlığının genel olarak sağlık insan gücünü planlama yetkisine ilişkin anılan mevzuat hükümlerinin yanı sıra, hekimlerin birden fazla yerde çalışabilmelerine ve mesleğini serbest olarak icra eden hekimlerin, muayenehanesine müracaat eden hastalarının teşhis ve tedavisini Sosyal Güvenlik Kurumu ve kamu kurumları ile sözleşmeli çalışan özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde yapabilmelerine ilişkin olarak da 1219 sayılı Kanun'un 12. maddesinin üçüncü fıkrasının birinci cümlesine 26/07/2018 tarih ve 7146 sayılı Kanun'un 3. maddesiyle, “uzman olanlar,” ibaresinden sonra gelmek üzere “Sağlık Bakanlığınca yapılan istihdam planlamaları çerçevesinde ve” ibaresinin eklendiği ve bu değişiklikle anılan fıkranın birinci cümlesinin, “Tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanlar, Sağlık Bakanlığınca yapılan istihdam planlamaları çerçevesinde ve ikinci fıkranın her bir bendi kapsamında olmak kaydıyla birden fazla sağlık kurum ve kuruluşunda çalışabilir.” halini aldığı, 7146 sayılı Kanun'un gerekçesinde de, sağlık personelinin adil ve dengeli dağılımının sağlanması, atıl kapasiteye meydan verilmemesi ve Sağlık Bakanlığınca yapılan
@@ -100,6 +112,8 @@ Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 3. maddesi i
 
 ## Danıştay 10. D. 2022/6668 E., 2024/7344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160885000)
+
 DÜŞÜNCESİ : Dava, Plastik, Rekonstrüktif ve Estetik Cerrahi ve Ağız Yüz ve Çene Cerrahisi Uzmanı olarak mesleğini serbest olarak icra etmek üzere özel muayenehanesinde faaliyet gösteren akademik unvanı profesör olan davacının vekili tarafından, 27/03/2002 tarihli, 24708 sayılı Resmi Gazete’de yayımlanan Özel Hastaneler Yönetmeliği'nin, 06/10/2022 tarihli, 31975 sayılı Resmi Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi ile değiştirilen Ek 5. maddesinin 1. fıkrasının (ı) bendinin;
 
 …
@@ -107,6 +121,8 @@ DÜŞÜNCESİ : Dava, Plastik, Rekonstrüktif ve Estetik Cerrahi ve Ağız Yüz 
 Dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin birinci cümlesinde yer alan "... yıllık sözleşme yapmak suretiyle ilgili branşta boş uzman hekim kadrosu olması halinde ..." ibaresi ile aynı bendin ikinci, üçüncü ve dördüncü cümlelerinin İPTALİNE …
 
 ## Danıştay 10. D. 2023/2103 E., 2024/7337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163794400)
 
 Dava konusu Yönetmeliğin 2. maddesi ile değiştirilen Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin ek 1. maddesinin on ikinci fıkrasının yukarıda hukuki denetimi yapılan birinci, ikinci, üçüncü, dördüncü, beşinci ve yedinci cümleleri dışında kalan kısımlarında ise, hastaya sunulan teşhis ve tedavi hizmetlerinden muayenehane hekimi ve tıp merkezinin müştereken sorumlu olacağı; bu hekimlere hizmet sunan tıp merkezinin mesul müdürünün her ay sonu itibarıyla tedavi edilen hasta sayısı ve hekim ismi ile rıza formunu müdürlüğe bildireceği; ayrıca bu şekilde tedavi gören hastalara ayrıntılı fatura düzenleneceği öngörülmüştür.
 
@@ -120,6 +136,8 @@ Bu durumda, dava konusu Yönetmeliğin 2. maddesi ile değiştirilen Ayakta Teş
 
 ## Danıştay 10. D. 2022/6732 E., 2024/7325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163758100)
+
 DÜŞÜNCESİ : Dava konusu düzenlemenin birinci cümlesinde yer alan "yıllık sözleşme yapmak suretiyle ve ilgili branşta boş uzman hekim kadrosu olması halinde" ibaresi ve ikinci ve üçüncü cümleleri ile anılan değişikliğin 4. ve 5. maddeleri bakımından; 1219 sayılı Kanun'un 12. maddesinin üçüncü fıkrasına göre, mesleğini serbest olarak icra eden tabiplerin, Sosyal Güvenlik Kurumu ve kamu kurumları ile sözleşmesi bulunmayan özel sağlık kurum ve kuruluşları ve vakıf üniversiteleri dışında, hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, Sosyal Güvenlik Kurumu ve kamu kurumları ile sözleşmeli çalışan özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde de hastalarının teşhis ve tedavisini yapabilmeleri mümkün bulunmaktadır.
 Dava konusu edilen 06/10/2022 tarih ve 31975 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 2. maddesi ile Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin ek 1. maddesinin on ikinci fıkrasında muayenehanesi bulunan hekimlerin, muayenehanelerine başvuran hastalarının teşhis ve tedavilerini tıp merkezlerinde yapabilmeleri için 1219 sayılı Kanun'da sayılan "hizmet bedeli hasta tarafından karşılanmak" ve "Sosyal Güvenlik Kurumundan talep edilmemek" şartlarının dışında "yıllık sözleşme yapma" ve "ilgili branşta boş uzman hekim kadrosu bulunma" şartlarının getirildiği, boş uzman hekim kadrosu olmaması durumunda, ruhsatında ve/veya faaliyet izin belgesinde kayıtlı uzman hekim branşlarındaki toplam kadro sayısının %15’ine kadar uzman hekimle sözleşme imzalanabileceğinin düzenlendiği, aynı zamanda aynı branşta birden fazla hekimle sözleşme imzalanmak istenmesi durumunda da ilgili branşın toplam kadro sayısının üçte birinden fazla uzman hekim ile sözleşme imzalanamayacağının kurala bağlandığı; anılan değişikliğin 4. maddesi ile Yönetmeliğe eklenen geçici 15.
 maddede sözleşme ibrazı için süre tanındığı ve 5. maddesi ile de uygulanacak yaptırımların belirlendiği anlaşılmaktadır.
@@ -132,6 +150,8 @@ Bu durumda, dava konusu Yönetmeliğin 2. maddesi ile değiştirilen Ayakta Teş
 
 ## Danıştay 10. D. 2022/6852 E., 2024/7320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160997900)
+
 Uyuşmazlığa konu edilen yönetmelik düzenlemelerinin "kendilerini doğuran kural tasarruf" olarak dayandığı hukuksal durumu ifade eden yasanın değişmesine dayandırılmadan, sadece davalı idarenin yasayla tanınan istihdam planlaması yetki ve sorumluluğundan hareketle; muayenehaneler ile kamu özel hizmet dengesinin bozulması, akademisyenler tarafından verilen muayenehane hizmeti ile tıp eğitimi akademik bilgi ve tecrübesinin aktarılmasında ciddi aksamalara neden olunması, özel muayenehane hekimlerinin, muayenehanelerine başvuran hastalarının teşhis ve tedavilerini özel hastanelerde yapmasına herhangi bir düzenleme olmaksızın müsaade edilemeyeceği yolunda davalı idare tarafından düzenlemelerin neden unsuru yönünden açıklamalarda bulunulmaktadır.
 Ancak bu düzenlemelerle, özellikli sağlık kamu hizmetinin gereklerine uygun şekilde yürütülmesi amacıyla idarece tespiti yapılan sorunların çözümünde -adeta tek başına- düzenleyici işlemle yıllık belirli sayıda sözleşme yapma hakkı tanınarak "kota ve kısıtlamaya" tabi tutulmak suretiyle kamu özel hizmet dengesini sağlayacağı, akademisyenlerin en önemli fonksiyonu olan tıp eğitimi akademik bilgi ve tecrübesinin aktarılması imkanının arttırılmasında etkin bir yöntem olacağı öngörülmekteyse de; özel sağlık hizmet sunumu içinde yer alan muayenehanelerden özel sağlık kuruluşlarına doğru bir yönelme sonucunu ortaya çıkarabileceğinin göz ardı edilemeyecek olması, ulaşılmak istenen hedef ile kullanılan aracın -yasal dayanağın sınırları dışında yapılan değişikliklerle- idarece örnekleri verilen özellikle cerrahi branşlarda hekimlik mesleğinin serbest olarak icra edilmesini aşırı derecede zorlaştırarak adeta imkansız kılacak nitelik taşıması, muayenehanenin hizmet verdiği ilde ilgili branşta hizmet verebilmesi için getirilen kota ve kısıtlamalar nedeniyle sözleşme akdedebileceği uygun özel sağlık kuruluşu bulun(a)maması ve başka bir ilde sözleşme imzalanma zorunluluğuyla karşılaşılması,
 idarenin görev, yetki ve sorumlulukları ile idarenin organları ve hizmetlerinin ayrılmaz parçası olan hekimler (muayenehane özelinde serbest meslek icra eden hekimler) arasında sürdürülmesi gereken adil denge gözetilmeksizin ölçülülük ilkesine aykırı olacak şekilde serbest olarak da yapılabilecek Anayasal koruma gören mesleki çalışma hak ve sözleşme özgürlüğünün, kota kapsamında sınırlı sayıdaki tıp merkezleri ve/veya özel hastaneler ile ancak sözleşme yapma imkanı tanınmak suretiyle kısıtlanması, aynı zamanda özel hayata saygı hakkının ihlal edilmesi, hastanın hekim ile birlikte imkan ve kabiliyetleri farklı olan özel sağlık kuruluşunu seçme hakkının, tıbbi gerekler ile kişiye özü nedenler (kişinin mali vb şartları ile özel sağlık sigortalarının kişiye tanıdığı imkanlar gibi) dışında belirsiz şekilde daraltılması ve sağlıklı yaşam hakkının bu şekilde ihlal edilmesi sonucunu da ortaya çıkaracağından, davalı idarenin savunmasının işlemin kurulması açısından yeterli olduğunun kabulü mümkün olmamıştır.
@@ -142,6 +162,8 @@ Ayrıca, özel muayenehane hekimlerinin, muayenehanelerine başvuran hastaların
 Bu durumda, davanın reddine karar verilmesi gerektiği oyuyla aksi yönde oluşan Daire kararına katılmıyorum.
 
 ## Danıştay 8. D. 2020/772 E., 2024/7229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137339300)
 
 DÜŞÜNCESİ : Dava, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın “A5. Kapsama Giren Teminat Türleri” başlıklı maddesinin birinci fıkrasının (b) bendinde yer alan “bakıcı giderleri, tedaviyle ilgili diğer giderler ile trafik kazası nedeniyle çalışma gücünün kısmen veya tamamen azalmasına bağlı giderler” ibaresinin iptali istemiyle açılmıştır.
 
@@ -154,6 +176,8 @@ Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiği görüşüyl
 
 ## Danıştay 10. D. 2022/7437 E., 2024/7172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161450000)
+
 DÜŞÜNCESİ : Dava, plastik, rekonstrüktif ve estetik cerrahi uzman hekimi olan davacı tarafından, 27/03/2002 tarih ve 24708 sayılı Resmî Gazetede yayımlanan Özel Hastaneler Yönetmeliğinin, 06/10/2022 tarih ve 31975 sayılı Resmî Gazetede yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3'üncü maddesi ile değiştirilen ek 5'inci maddesinin 1'inci fıkrasının (ı) bendinin; 5'inci ve 6'ncı maddelerinin iptali istemiyle açılmıştır.
 
 Sağlık hizmetleri ile ilgili temel esasları belirlemek amacıyla yürürlüğe giren 3359 sayılı Sağlık Hizmetleri Temel Kanununun 2'nci maddesinde, Milli Savunma Bakanlığı hariç bütün kamu kurum ve kuruluşları ile özel hukuk tüzelkişileri ve gerçek kişileri kapsadığı; 3'üncü maddesinin I 'inci fıkrasının (a) bendinde, sağlık kurum ve kuruluşlarının yurt sathında eşit, kaliteli ve verimli hizmet sunacak şekilde Sağlık ve Sosyal Yardım Bakanlığınca, diğer ilgili bakanlıkların da görüşü alınarak plânlanacağı, koordine edileceği, mali yönden destekleneceği ve geliştirileceği; (c) bendinde, bütün sağlık kurum ve kuruluşları ile sağlık personelinin ülke sathında dengeli dağılımı ve yaygınlaştırılmasının esas olduğu, sağlık kurum ve kuruluşlarının kurulması ve işletilmesinin bu esas içerisinde Sağlık ve Sosyal Yardım Bakanlığınca düzenleneceği;
@@ -164,6 +188,8 @@ Sağlık hizmetleri ile ilgili temel esasları belirlemek amacıyla yürürlüğ
 Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin birinci cümlesinde yer alan "... yıllık sözleşme yapmak suretiyle ilgili branşta boş uzman hekim kadrosu olması halinde ..." ibaresi ile aynı bendin ikinci, üçüncü ve dördüncü cümleleri ve dava konusu Yönetmeliğin 5. ve 6. maddeleri yönünden davanın reddine karar verilmesi gerektiği oyuyla bu kısımlar yönünden aksi yönde oluşan Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2022/6915 E., 2024/7148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157722000)
 
 Davalı idarenin davanın konusuz kaldığı yolundaki savunmasının öncelikle değerlendirilmesi gerekmektedir.
 
@@ -178,6 +204,8 @@ Anayasa’nın "Özel hayatın gizliliği" kenar başlıklı 20. maddesinin 1. f
 Bu durumda, davanın reddine karar verilmesi gerektiği oyuyla aksi yönde oluşan Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2024/6262 E., 2024/6740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193070200)
 
 12/05/2003 tarihli ve 25106 sayılı Resmî Gazete'de yayımlanan (Mülga) Güzellik ve Estetik Amaçlı Sağlık Kuruluşları Hakkında Yönetmeliğin 4. maddesinin 1. fıkrasının (e) bendinde, "Sertifika", güzellik ve estetik amaçlı olarak kişilere uygulayacakları tıbbî işlemlerle ilgili olarak Bakanlıkça veya Bakanlık tarafından yetki verilen kuruluşlarca açılan eğitimi başarı ile tamamlayan tabipler adına düzenlenen belge şeklinde; (f) bendinde, "Sertifikalı Tabip", 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'a göre Türkiye’de mesleğini icra etme hak ve yetkisi bulunan ve bu maddenin (e) bendinde belirtilen sertifikaya sahip olan tabip şeklinde tanımlanmış; "Tabibin Görev ve Yetkileri" başlıklı 12. maddesinde, "Tabip, sadece bir merkezde çalışabilir. Tabip, sağlık kuruluşunda uyguladığı tıbbî işlemlerden ve bu işlemler sonucu oluşabilecek komplikasyonlardan ve hasta kayıtlarının düzenli tutulmasından, mesul müdür ile birlikte sorumludur." denildikten sonra tabiplerin uygulayacakları tıbbî işlemler sayılmıştır.
 

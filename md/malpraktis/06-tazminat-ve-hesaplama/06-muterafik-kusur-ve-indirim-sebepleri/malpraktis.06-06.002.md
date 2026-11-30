@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018727300)
+
 Davalı vekili; müvekkili hastaneye ve doktorlarına yükletilecek bir kusurun mevcut olmadığını, yapılan tüm müdahalelerin tıp literatürüne uygun olup her hangi bir ihmalin veya sorumsuzluğun mevcut olmadığını, bebeklerin oksijen tedavisi görerek tedavi süreçlerinin geçtiğini, bebeklerin hayati tehlikeyi atlatmaları sonrasında bebeklere hidrosefali, kalça çıkıklığı kontrolü yapıldığını, her iki bebeğin de gözlerinde gözle görünür bir bulguya rastlanmadığını, ancak oksijen tedavileri bittikten sonra ROP kontrolü için göz doktoruna gönderildiklerini, doğar doğmaz ağır hastalıklar geçiren ve oksijen tedavisi görmeye başlayan bebeklerin oksijen maskelerinin çıkarılarak göz muayenelerinin yapılmasının mümkün olmadığını, bebeklere yapılan muayenede gözlerinde alerjik konjonktivitin dışında bir bulguya rastlanmadığını, bahsedilen rahatsızlığın ilk kontrolden sonra oluşmuş olma ihtimalinin yüksek olduğunu, ayrıca iddia edildiği gibi bahsi geçen rahatsızlığın %100 tedavi şansı olduğu beyanının tıp literatürüyle bağdaşmadığını, davacı tarafından imzalanan aydınlatılmış rıza formunda önlenemeyen, istenmeyen durumlar nedeniyle ekip elemanları ve Gelişim hastanesinden hak talep etmeyeceğinin
 beyan edildiğini savunarak, davanın reddine karar verilmesini istemiştir.
 
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2023/13358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117154700)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davalı ... aleyhine açılan davanın reddine, davalı ... ve ... aleyhine açılan davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -55,6 +59,8 @@ Dairenin 28.12.2021 tarihli ve 2021/20638 Esas, 2021/11162 Karar sayılı ilamı
 Davacılar vekili ve davalı ... ile davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2023/10239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959617300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -76,6 +82,8 @@ Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA; bozma neden
 
 ## Yargıtay 4. HD 2023/8159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965205800)
+
 Davacı vekili, davalı ... yönetimindeki kamyonet ile davalı ... yönetimindeki aracın 21.11.2015 tarihinde çarpışması şeklinde meydana gelen trafik kazası sonucu davacı ...’in eşi, diğer davacılar...ve ...’un babaları ...’ün 05.02.2016 tarihinde vefat ettiğini, davacıların müteveffanın desteğinden yoksun kaldıklarını, davalı....., sigorta şirketinin davalı ... yönetimindeki aracın, davalı ... şirketinin davalı ... yönetimindeki aracın ... şirketi olduğunu, ......, yönetimindeki aracın davalı ......, Diyaliz Merkezleri Ltd.
 
 …
@@ -91,6 +99,8 @@ Somut olayda; davacıların desteği olan ... hakkında İstanbul ATK 1. Adli T�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/6971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006977100)
 
 Davacı vekili dava dilekçesinde; davalının zorunlu trafik sigortacısı olduğu aracın 07.01.2020 tarihinde karıştığı trafik kazası sonucunda aynı araçta yolcu olarak bulunan davacının yaralandığını ve iş gücü kaybının oluştuğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 9.900,00 TL sürekli iş göremezlik ve 100,00 TL geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 15.05.2022 tarihli ıslah dilekçesiyle taleplerini 347.683,09 TL sürekli iş göremezlik, 13.948,26 TL geçici iş göremezlik olmak üzere toplam 361.631,35 TL'ye yükseltmiştir.
 
@@ -108,11 +118,13 @@ Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan nedenl
 
 ## Yargıtay 4. HD 2023/4694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985240800)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
 
-Davacı vekili; dava dışı Abdülkerim Kilin isimli hastanın Diyarbakır Devlet Hastanesi’nde tedavi olduğunu, tedavi sürecinde ilaçlardan birinin hastaya heyet raporu ile verilmesi gerektiğinden hastanın sağlık kuruluna sevk edildiğini, hekim olarak görev yapan davalıların imzalarının bulunduğu 14.05.2002 tarihli sağlık kurulu raporunda reçeteye yazılan ilaçların dozunun haftada 3 tablet yazılması gerekirken, günde 3 tablet olarak yazıldığını, ilaçları kullanan hastanın 29.06.2002 tarihinde vefat ettiğini, vefat sebebinin yüksek dozda alınan ilaç sonucunda oluşan kemik iliği depresyonu olduğunu, müteveffa mirasçıları tarafından davacı Bakanlık aleyhine Diyarbakır 1.
+Davacı vekili; dava dışı ... isimli hastanın Diyarbakır Devlet Hastanesi’nde tedavi olduğunu, tedavi sürecinde ilaçlardan birinin hastaya heyet raporu ile verilmesi gerektiğinden hastanın sağlık kuruluna sevk edildiğini, hekim olarak görev yapan davalıların imzalarının bulunduğu 14.05.2002 tarihli sağlık kurulu raporunda reçeteye yazılan ilaçların dozunun haftada 3 tablet yazılması gerekirken, günde 3 tablet olarak yazıldığını, ilaçları kullanan hastanın 29.06.2002 tarihinde vefat ettiğini, vefat sebebinin yüksek dozda alınan ilaç sonucunda oluşan kemik iliği depresyonu olduğunu, müteveffa mirasçıları tarafından davacı Bakanlık aleyhine Diyarbakır 1.
 
 …
 
@@ -128,6 +140,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 3. HD 2023/2146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963538200)
+
 Davacılar asıl davada; çocukları ... ... ...'u davalı şirkete ait Dünya Göz Hastanesi Feneryolu Şubesine ... 2005 tarihinde yakından tv seyretme şikayeti ile muayene için götürdüklerini, muayene neticesinde küçüğün davalı şirketin ...
 
 …
@@ -138,13 +152,15 @@ Davalılar Dr. ... ve Dünya Göz Hastanesi San. ve Tic.
 
 Bölge Adliye Mahkemesinin 23.01.2020 tarihli ve 2019/404 E., 2020/186 K. sayılı kararıyla; somut olayın oluş şekli ve ortaya çıkan zararlı sonucun ağırlığı gözetilerek davacılara atfedilebilecek müterafik kusur sebebiyle aktüerya bilirkişisince usulünce hesaplanan 280.313,69 TL maddi zararın kusur oranında indirim uygulanarak 140.106 TL'sinden 02.01.2006 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı doktor ... ve davalı hastanenin sorumlu tutulmasında bir isabetsizlik olmadığı, manevi tazminatın bir tazmin aracı olmamakla beraber, olayın oluş şekli, davacı küçüğün 4 yaşında bir gözünü kaybedip %32.2 malül hale geldiği, ... zararın manevi etkilerini önündeki muhtemel ... yaşam boyunca kendisi ve diğer davacılar anne, ... ve kardeşi tarafından yaşanıp hissedileceği gözetildiğinde takdir edilen tazminat miktarının düşük olup bir miktar arttırılması gerektiği, davacı ... için 50.000 TL, davacı anne için 10.000 TL, davacı ... için 7.500'...
 TL ve davacı kardeş için taleple bağlı kalınarak 5.000 TL manevi tazminatın, 02.01.2006 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı doktor ... ve davalı hastanenin sorumlu tutulması gerektiği gerekçesiyle davalıların istinaf başvurusunun esastan reddine, davacıların istinaf başvurusunun kısmen kabulü ile esas hakkında yeniden hüküm kurulmasına, 140.106 TL maddi tazminatın 02.01.2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ... ve Dünya Göz Hastanesi San. ve Tic. A.Ş. den müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, davacıların manevi tazminat taleplerinin kısmen kabulü ile ... ... ... yönünden 50.000 TL manevi tazminatın, davacı ... yönünden 10.000 TL manevi tazminatın, davacı ... yönünden 7.500 TL manevi tazminatın, davacı ... ... yönünden 5.000 TL manevi tazminatın 02.01.2006 tarihinden itibaren işleyecek yasal faiz ile birlikte davalılardan ... ve Dünya Göz Hastanesi San. ve Tic. A.Ş.den müştereken ve müteselsilen alınarak davacıya verilmesine, davacılar ..., ... ve ... ...'un maddi tazminat taleplerinin reddine, birleşen İstanbul 16.
-Asliye Hukuk Mahkemesinin 2012/677 E. dosyasının davalısı ... Yanyalı hakkında açılan davanın reddine karar verilmiştir.
+Asliye Hukuk Mahkemesinin 2012/677 E. dosyasının davalısı ... hakkında açılan davanın reddine karar verilmiştir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981144900)
 
 Davacılar; hamile olan davacı ...’nin hamileliğin sonuna kadar da davalı doktorun kontrolünde muayene olduğunu, ultrasonografi aracılığıyla muayenesinin rutin şeklinde yapıldığını, geçekleşen doğum sonrasında bebeğin iki bacak ve sol kolunun tamamen noksan olduğunun anlaşıldığını, davalı doktorun bebekte var olan engelin ve fiziksel noksanlığın ultrasonda gözükmesine rağmen kürtajla alınmasını engellemek için bu engelden bahsetmediğini bildirdiğini, böylece davalının kürtajı engelleyerek bebeğin engelli olarak doğumuna neden olduğunu, davalı hastanenin de bu durumdan sorumluluğunun bulunduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 10.000 TL maddi tazminat ile davacı anne ve babanın her biri için 25.000 TL, bebek için de 50.000 TL manevi tazminatın davalılardan tahsilini istemiş; 14.03.2011 tarihli ıslah dilekçesi ile maddi tazminat taleplerini toplam 588.052,64 TL’ye yükseltmişlerdir.
 
@@ -160,6 +176,8 @@ olmadığı, ayrıca bakım masrafları talebi yönünden hakkaniyet indirimi ya
 
 ## Yargıtay 4. HD 2022/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774789700)
+
 Hükmüne uyulan Dairemizin 17/06/2020 tarihli ve 2017/3202 esas, 2020/2006 karar sayılı ilamında; davacının tüm, davalının diğer temyiz itirazlarının reddine karar verilerek, “davalı doktor aleyhine olayın mağduru olan dava dışı ... tarafından açılan ... Asliye Hukuk Mahkemesinin 2011/639 esas sayılı dosyasında Adli Tıp Genel Kurulundan alınan raporda, davalının aynı olayda 2/8 oranında kusurlu olduğunun tespit edildiği, hükme esas alınan bilirkişi raporunda ise idare mahkemesince ameliyatı gerçekleştiren doktorun 2/8 kusuruna göre kusur indirimi yapılmamış olduğu, şu durumda davacı idarenin yalnızca davalının kusuruna isabet eden miktarı rücu edebileceği gözetilerek davalının kusuruna göre oluşan zarara hükmedilmesi, ayrıca mahkemece, davalı doktorun kusur durumu, dava konusu olayın gerçekleşme biçimi, ağır çalışma koşulları ve iş yoğunluğu gözetilerek, tahsiline karar verilen zarar miktarından 6098 sayılı Türk Borçlar Kanunu’nun 51. ve 52. maddeleri (818 sayılı Mülga Borçlar Kanunu’nun 43. ve 44. maddeleri) gereğince uygun bir miktarda hakkaniyet indirimi yapılması” gereğine değinilerek karar bozulmuş, taraf vekillerinin karar düzeltme istemleri reddedilmiştir.
 
 …
@@ -167,6 +185,8 @@ Hükmüne uyulan Dairemizin 17/06/2020 tarihli ve 2017/3202 esas, 2020/2006 kara
 Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2021/5536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687181000)
 
 Davacılar; davacı ...'in 3. Çocukları ile ilgili gebelik ve doğum sürecinin kadın doğum uzmanı olan davalı doktor tarafından gerçekleştirildiğini, 4. çocuğa bakacak durumları olmadığından gebeliği önleyici işlem yapılması için davalı ile anlaştıklarını, doğum sırasında davalı tarafından cerrahi olarak gebeliği önleyici işlem yapıldığını, ancak iki yıldan fazla süre geçtikten sonra 4. çocuklarına hamile olduğunu öğrendiklerini, davalının gerekli özeni göstermediğini, çocuğun doğumuyla birlikte masraflarının olacağını ileri sürerek; fazlaya ilişkin hakların saklı kalması kaydıyla, 50' er TL maddi ve 25.000' er TL manevi tazminatın işlem tarihi 07/09/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmişler, 12/10/2017 tarihli ıslah dilekçeleriyle; maddi tazminat taleplerini davacı ... için 62.866,07 TL'ye, davacı ... için 47.162,83 TL'ye artırmışlardır.
 
@@ -185,6 +205,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı tarafın temyiz 
 
 ## Yargıtay 4. HD 2021/3161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685189500)
+
 …
 
 karar verilmiş, asıl ve birleşen dava davacının temyizi üzerine Dairemizin 08/03/2018 gün 2017/4941 esas ve 2018/1674 karar sayılı son ilamında özetle; Adli Tıp Kurumu Genel Kurulunun 21/12/2006 tarihli raporunda: "...
@@ -195,6 +217,8 @@ Kayseri Doğum ve Çocuk Bakımevi Hastanesinde değişik tarihlerde kişiyi mua
 SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/1966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693630700)
 
 Davacı idare vekili; davalı doktorun Bursa Devlet Hastanesi’nde görev yaptığı dönemde yanlış teşhis konularak babalarının ölümüne sebebiyet verildiği iddiasıyla muris yakınlarınca idareye karşı Bursa 3. İdare Mahkemesinde tazminat davası açıldığını, idare mahkemesince murisin laboratuvar tetkikleri ve EKG'sinde tespit edilen bulgulara göre yatarak tedavi edilmesi gerekirken, kardiyak enzim sonuçları değerlendirilmeksizin akut bronşit tanısı ile reçete düzenlendiği, hastanın yatarak tedavisi halinde kurtulacağının kesin olmamasının işlenen hizmet kusurunu ortadan kaldırmayacağı gerekçesiyle, davanın kabulüne karar verildiğini, başlatılan icra takibi sonucu tazminatın ödendiğini, bu şekilde davalı tarafından kurumun zarara uğratıldığını belirterek, uğranılan zararın ödeme tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsili isteminde bulunmuştur.
 
@@ -209,6 +233,8 @@ Somut olayda; olayın gelişimi, müteveffanın 30/03/2009 tarihinde göğüs a�
 SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının HMK 371. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/1037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647672800)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -226,7 +252,9 @@ SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenl
 
 ## Yargıtay 13. HD 2019/4748 K.
 
-Davacı, dava dışı ...'in göğüs ağrısı ve gece hırıltısı şikayeti nedeniyle 06/02/2006 tarihinde ... Kartal Eğitim ve Araştırma Hastanesine başvurduğunu, yapılan poliklinik muayenesi sonrası kendisinden istenilen bazı tahlil ve tetkiklerden bir tanesi olan akciğer tomogrofisinin tetkik raporu yerine Kazım Demir isimli başka bir hastaya ait tomografi raporunun isim karıştırılması sonucu verildiği için kendisine biyopsi işleminin hatalı ve gereksiz yere yapıldığını, bu durumun idarenin hizmet kusurundan kaynaklandığı iddiasıyla ... 7.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521778100)
+
+Davacı, dava dışı ...'in göğüs ağrısı ve gece hırıltısı şikayeti nedeniyle 06/02/2006 tarihinde ... Kartal Eğitim ve Araştırma Hastanesine başvurduğunu, yapılan poliklinik muayenesi sonrası kendisinden istenilen bazı tahlil ve tetkiklerden bir tanesi olan akciğer tomogrofisinin tetkik raporu yerine ... isimli başka bir hastaya ait tomografi raporunun isim karıştırılması sonucu verildiği için kendisine biyopsi işleminin hatalı ve gereksiz yere yapıldığını, bu durumun idarenin hizmet kusurundan kaynaklandığı iddiasıyla ... 7.
 
 …
 
@@ -238,6 +266,8 @@ Ancak karışan söz konusu grafilerin sonucuna göre davacı Bakanlığında, b
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/2901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507168200)
 
 Davacı vekili, davacı ...'ın kullandığı motosiklet ile ...'in sevk ve idaresindeki motosikletin çarpıştığını ve davacının ağır yaralandığını, kazaya sebebiyet veren motosikletin ZMSS poliçesinin bulunmadığını belirterek 5.000,00 TL maluliyet nedeniyle maddi tazminatın davalıdan ilk başvuru tarihinden itibaren veya dava tarihinden itibaren işleyecek ticari faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiş, 17/04/2015 havale tarihli dilekçesi ile bilirkişi raporu doğrultusunda maddi tazminata ilişkin talebini 30.068,42 TL'ye yükselttiğini, ıslah edilen miktara da ilk başvuru tarihinden itibaren ticari faiz işletilmesini talep etmiştir.
 

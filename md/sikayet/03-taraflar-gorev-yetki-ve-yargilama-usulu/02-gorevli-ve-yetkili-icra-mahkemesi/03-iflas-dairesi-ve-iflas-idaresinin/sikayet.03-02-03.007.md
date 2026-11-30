@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/5161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551681900)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre, iflas kararından önce borçlu müflis hakkında yapılan icra takiplerinden dolayı borçlu tarafından itiraz, menfi tespit veya ilamsız takibe vaki itiraz sebebi ile takip alacaklısı itirazın iptali veya kaldırılması davası açmış ise bu alacağın "davalı alacak, nizalı alacak, çekişmeli alacak" olarak adlandırılabileceği, iflas idaresinin bu manaya gelecek kelimeler kullanarak alacağı ret etmiş ve sıra cetveli düzenleyerek ilan ve tebliğ etmiş ise alacaklıların itirazın iptali davalarına kayıt kabul davası olarak devam edeceği, ret edilen alacaklar ile ilgili kayıt kabul davası ikame etmeleri gerektiği, davacı tarafın alacaklarının "davalı alacak" olarak sıra cetvelinde gösterilmesinde bir isabetsizlik bulunmadığı gerekçesiyle şikayetin reddine karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMAS
 
 ## Yargıtay 23. HD 2012/1262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530819000)
+
 Taraflar arasındaki şikayet davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan iflas idaresi temsilcisince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
 
 …
@@ -42,6 +46,8 @@ Taraflar arasındaki şikayet davasının yapılan yargılaması sonunda ilamda 
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunan iflas idaresi temsilcisinin temyiz itirazlarının kabulü ile hükmün, şikayet olunan yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2011/22622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64067700)
 
 Şikayetçi üçüncü kişinin, ihale konusu makinenin şikayetçi şirketin iflas masasına kayıtlı olduğu ve şikayetçi müflis şirkete ait fabrika binasında bulunan makine ve demirbaşların tapu kütüğüne teferruat olarak şerh edilmesi, yine söz konusu taşınmaz üzerinde tesis edilen ipoteklerin bulunması nedeniyle İİK.nun 83/c maddesi gereğince ana taşınmazdan ayrı haczedilemeyeceği ve satılamayacağından bahisle 18/05/2009 tarihinde yapılan ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece, takibin iflas masasına yöneltilmesi gerektiği, İİK.nun 184 ve devamı maddeleri gereğince ihalenin feshine karar verildiği anlaşılmaktadır.
 
@@ -53,6 +59,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2011/13114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63953800)
+
 Öte yandan, borçluya “ödeme emri tebliğ edilemese” bile, alacaklının anlaşmazlığı ve takibi sürdürme iradesi mevcut bulunduğu sürece borçluya ödeme emrinin tebliğ edilmemesi şikayet ve itirazda bulunmasına engel teşkil etmez. Her ne kadar borçluya ödeme emri tebliğ edilmemiş ise de alacaklı vekilinin yargılamaya katılarak itirazın reddini talep ettiği ve bu nedenlerle, anlaşmazlığı ve takibi sürdürme iradesinin mevcut bulunduğu görülmektedir. TTK. nun 690. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı kanunun 662. maddesinde zamanaşımını kesen sebepler “dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi” şeklinde sınırlı olarak sayılmıştır. TTK. nun 663/2.maddesine göre ise, zamanaşımının kesilmesi ile kesildiği tarihten itibaren yeni bir süre işlemeye başlar.
 
 …
@@ -61,9 +69,13 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 17. HD 2011/12729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802286900)
+
 Somut olayda; davacının alacağının iflas idaresince kabul edilerek sıra cetveline girdiği, ancak paranın dağıtımı sırasında davacıya ödenmediği iddiasıyla iflas idaresinin bu işleminin iptalinin talep edildiği anlaşılmaktadır. Davacının talebinin iflas idaresinin işlemini şikayet niteliğinde olduğu anlaşıldığından uyuşmazlığın Kayseri 3. İcra Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 12. HD 2011/10183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59595400)
 
 Her ne kadar şikayet tarihinde iflas masası oluşturulmamış ise de, 3226 Sayılı Kanun'un 19. maddesine göre; "kiracının iflası halinde iflas memuru, TTK'nun 221. maddesi birinci fıkrasına göre büro teşkilinden önce, finansal kiralama konusu malların tefrikine karar verir" açık hükmü karşısında iflas idaresinin henüz oluşmadığı durumlarda tefrik kararını vermek yükümlüğü icra (iflas) müdürlüğüne aittir.
 
@@ -72,6 +84,8 @@ Yine İİK'nun 208/1. maddesinde "iflasın açılması kendisine tebliğ olunur 
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 16. HD 2011/4667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794094700)
 
 Dosya kapsamına göre; Eskişehir 1.İcra ve İflas Müdürlüğünün 4/8/2005 havale tarihli dilekçesi ile; Müdürlüklerinin 2003/581 sayılı iflas dosyasında, Eskişehir Asliye Ticaret Mahkemesince 22.01.2003 tarihinde hakkında iflas kararı verilen ve 28.10.2004 tarihinde kesinleşen ...
 Gıda.San.ve Tic.A.Ş. yetkililerinin, haklarında iflas kararı verildikten sonra yasalara aykırı biçimde ihracat yaptıkları, beyanname düzenleyerek KDV iadesi isteyip vergilerini vermedikleri, Sigorta İl Müdürlüğüne işçi çalıştırdıkları gerekçesi ile bildirgeleri verip sigorta primlerini ödemediklerinden, haklarında yasal işlem yapılması için Eskişehir C.Başsavcılığına suç duyurusunda bulunulması üzerine Eskişehir C.Başsavcılığınca 24/7/2007 tarih ve 2005/13537 soruşturma ve 2007/64 sayı ile, şüphelilerin eylemlerinin İİK'nun 331.maddesindeki alacaklısını zarara uğratmak için mevcudu eksiltmek ve aczine veya durumunun ağırlaşmasına sebebiyet vermek suçlarını oluşturduğundan bahisle görevsizlik kararı vererek dosyayı icra mahkemesine gönderdiği, icra mahkemesince şirketin iflasına karar verildikten sonra yönetiminin iflas idaresine geçeceği, alacaklısını zarara uğratma kastından söz edilemeyeceği gerekçesiyle sanıkların beraatlerine karar verildiği saptanmıştır.
@@ -83,6 +97,8 @@ Bap’ında yaptırıma bağlanan eylemlerle ilişkisinin bulunmadığı, TCK’
 
 ## Yargıtay 23. HD 2011/2788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687302100)
+
 İcra Mahkemesince, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, iflas idaresince yapılması gereken eylemlerin iflas dairesince yapılması nedeniyle hukuka aykırı işlemlerin iptal edilmesi gerektiği, İİK. 197'nci maddesi nazara alındığında şikayetçi alacağının bir kısmının sıra cetveline geçirilmesinin hukuka aykırı olduğu gerekçesiyle, şikayetin kabulüne, sıra cetvelinin iptaline karar verilmiştir.
 
 …
@@ -90,6 +106,8 @@ Bap’ında yaptırıma bağlanan eylemlerle ilişkisinin bulunmadığı, TCK’
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunanın temyiz itirazlarının kabulü ile hükmün, şikayet olunan yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686625700)
 
 İflas sıra cetveline yönelik şikâyetler, sıra cetvelinin İcra ve İflas Kanunu’nun 166 ncı maddesinde gösterilen usulle ilan edilmesinden itibaren yedi günlük yasal süre içinde yapılmalıdır. Celbedilen kayıtlarda son ilanın 28.4.2009 günlü (yerel) Devrek Postası gazetesinde yapıldığı görülmüştür. Bu ilanın tarihi gözetildiğinde, şikayetin süresinde olduğu anlaşılmıştır. Bu durumda mahkemece son ilan tarihi gözetilerek bir karar verilmesi gerekirken, yerinde olmayan gerekçe ile yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 
@@ -99,11 +117,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikâyetçi vekilinin temyiz istemini
 
 ## Yargıtay 23. HD 2011/2597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687308800)
+
 Bu durumda İcra Mahkemesi'nce, katma değer vergisi alacağının kaynağını oluşturan ve maddede sayılan türdeki malların iflas masasında bulunup bulunmadığı, gerekirse yapılacak keşifle belirlenip, yasal şartların tesbiti halinde tesbit edilen tutar kadarın rüçhanlı sıraya yazılmasına karar verilmesi gerekirken, eksik inceleme ve iflas hukukunda yeri bulunmayan haciz yoluyla takibe ilişkin hükümlere atfen hüküm kurulması doğru görülmemiştir.
 
 SONUÇ: Yukarıda açıklanan nedenle, şikayetçiler vekilinin temyiz itirazlarının kabulü ile hükmün şikâyetçi yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/2234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791201100)
 
 Davacı vekili, Beyoğlu 4.İflas Müdürlüğünün 2007/4 sayılı iflas dosyasından, davacı şirket tarafından müflis şirkete finansal kiralama sözleşmesi kapsamında teslim edilen taşınır mallar ile ilgili olarak, sözleşmenin feshi ve malların iadesi için açtığı davada, Ankara 7.Asliye Ticaret mahkemesinin 2001/126 Esas ve 2004/593 Karar sayılı ilamı ile bu malların iadesine karar verildiğini, sözleşme kapsamındaki malların iflas masasına kaydedildiğini ve iflas masasına yaptıkları başvurunun ret edildiğini belirterek, İİK”nun 228 maddesine dayalı olarak açtıkları istihkak davasının kabulü ile sözleşme kapsamında kalan malların iflas masasından çıkartılmasını istemiştir.
 
@@ -121,6 +143,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle, davalı ... idaresinin t�
 
 ## Yargıtay 12. HD 2010/26250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66884500)
+
 Takip dayanağı belgeler kambiyo senedi niteliğinde bono olduğundan olaya TTK.nun 690. maddesi göndermesi ile 661., 662. ve 663. maddelerinin uygulanması gerekir. TTK.nun 662. maddesinde zaman aşımını kesen sebepler “dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi” şeklinde sınırlı olarak sayılmıştır. TTK. nun 662.maddesinde zamanaşımını keseceği belirtilen dava, alacaklı tarafından açılan dava olup, Hukuk Genel Kurulu’nun 1996/654-805 sayılı 21.11.1996 tarihli kararında da belirlendiği üzere bunun dışında sadece borçlunun açtığı menfi tespit davası zamanaşımını keser. Borçlu tarafından icra mahkemesine yapılan itiraz ve şikayetler ise takibi durdurmayacağından zamanaşımını kesmez.
 
 …
@@ -129,11 +153,15 @@ SONUÇ :Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 23.02.2010 t
 
 ## Yargıtay 12. HD 2010/19216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67007700)
+
 O halde mahkemece, ihalenin kesinleştiği ve İİK.nun 134/6.maddesine dayalı olarak şikayetçinin fesih davası açmadığı da nazara alınarak, istemin reddi yerine kabulüne karar verilmesi isabetsizdir. Dairemizce bu nedenlerle mahkeme kararının bozulması gerekirken sehven onandığı anlaşıldığından, iflas idaresi memurluğu vekilinin karar düzeltme talebinin kabulü gerekmiştir.
 
 SONUÇ :İflas İdaresi Memurluğu vekilinin karar düzeltme talebinin kabulüyle, Dairemizin 07.12.2009 tarih ve 2009/15996 esas - 24035 karar sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2010/10861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813515500)
 
 İcra Mahkemesi'nce iflasın 4.3.2003 günü açıldığı, alacağın 2008–2009 ve 2009–2010 döneminde ve iflasın açılmasından sonra doğduğu gerekçesiyle şikâyetçinin masaya kabul edilen alacağının üçüncü sıradan çıkartılarak masa borcu olarak kaydına karar verilmiş; hüküm şikâyet olunan iflas idaresi vekili tarafından temyiz edilmiştir.
 
@@ -142,6 +170,8 @@ SONUÇ :İflas İdaresi Memurluğu vekilinin karar düzeltme talebinin kabulüyl
 SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/8275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65372500)
 
 Denizli 1.İflas Müdürlüğü'nün 2000/4755 nolu dosyasında şikayetçi alacaklı bankaya sıra cetvelindeki payına göre 14.05.2008 tarihinde ödenen paradan %9 oranında tahsil harcı ve %2 oranında cezaevleri harcı alınması üzerine, bu işlemleri alacaklı vekilince şikayet edilmiş, mahkemece, iflas dairelerinde ki ödemelerde cezaevleri harcı alınmayacağından ve harcın da 14.05.2008 tarihinde alındığı, bu tarih itibariyle 492 sayılı Yasanın 123/son maddesinin son haliyle olmayıp önceki hali muhafiyeti düzenlerken yargı harçlarına açık bir atıf yapmadığından kredi geri dönüşlerinde harç alınmayacağına dair düzenleme yargı harçlarını kapsamadığından bahisle ve 492 S.Y.'ya ekli 1 sayılı tarifeye göre de iflasta paylaşılan para üzerinden %3,6 oranında harç alınması gerektiğinden, tahsil harcının %3,6 oranını aşan kısmının iadesine ilişkin olarak kısmen kabule karar verilmiş, Hazine vekilinin tahsil harcına ilişkin kısmen kabul kararı, alacaklı vekilinin de kısmen ret kısmını temyizi üzerine, Dairemizce; sehven şikayete konu harcın tahsil tarihi nazara alınmadan 06.06.2008 tarihinde yayınlanarak yürürlüğe giren 04.06.2008 tarihli 5766 Sayılı Kanunun 11.maddesiyle değişik 492 S.Y.nın 123/son
 maddesi nazara alınarak mahkeme kararı alacaklı yararına araştırmaya sevkli olarak bozulmuştur. Hazine vekilince, Dairemiz kararının düzeltilmesi talep edilmiştir.
@@ -152,6 +182,8 @@ SONUÇ :Hazine vekilinin karar düzeltilmesi talebinin kabulü ile Dairemizin 22
 
 ## Yargıtay 12. HD 2009/23589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69734900)
+
 İİK.nun 241.madde 1.fıkrasında "Masaya ait mallar iflas idaresi marifetiyle açık artırma yahut alacaklılar karar verirlerse pazarlık suretiyle satılır, açıklamasına yer verilmiştir. Anılan yasanın 242-243 ve artırma suretiyle satışın şartlarını düzenleyen 244.maddelerinde açıkça İİK.nun 117,118,124,125,130,131,133,134 ve 135.maddelere atıfda bulunulduğu halde pazarlıkla satışı düzenleyen bir hükme İİK.da yer verilmemişdir. Bu nedenledirki İİK.nun 241.maddesine göre pazarlık sureti ile yapılan ihalede İİK.nun 244 madde delaleti ile açık artırma hükümlerinin uygulanmasına yasal imkan yoktur. (Nitekim Dairemiz 21.4.1992 T E 1991/10758 K : 5219 sayılı kararında yer alan aynı görüş HGK.8.11.1989 tarih E 12-413 K:583 sayılı kararında da benimsenmişdir.) Bu gibi durumlarda anlaşmazlığın genel hükümler dairesinde B.K. 225.ve onu izleyen maddelerine göre çözümlenmesi gerekir. Açıklanan nedenle, icra mahkemesinde pazarlık suretiyle yapılan ihalenin feshinin istenmesine yasal imkan bulunmadığından mahkemece, görevsizlik kararı verilmeksizin, istemin icra mahkemesi görevi dışında olduğundan ret kararı ile yetinilmesi gerekir.
 
 …
@@ -160,11 +192,15 @@ SONUÇ : Müşteki şirket vekilinin temyiz istemlerinin reddi ile sonucu doğru
 
 ## Yargıtay 12. HD 2009/5812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68595000)
+
 Somut olayda icra mahkemesince, İİK’nun 223.maddesini dikkate alarak dağıtım cetveline tabi tutulacak miktar üzerinden iflas idaresi memurlarına, seçildikleri tarihdeki tarife itibari ile ücret ödenmesine karar verilmiştir. Yukarıda belirtilen yasa maddesi dikkate alındığında hesaplamanın iflas idaresi memurlarının görevlerinin bitimi tarihinde (kendilerine ödeme yapılacağı tarihte) yürürlükte olan ücret tarifesine göre yapılması gerekir. Aksine düşünce ile yazılı şekilde sonuca gidilmesi isabetsizdir.
 
 SONUÇ : Şikayetçi iflas idaresi memurlarının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/20304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70892300)
 
 Mahkemece de istem doğrultusunda karar verildiği görülmektedir. Müflisin, iflas açıldıktan sonra iflas masasına ait mal ve haklar üzerindeki her türlü tasarrufu alacaklılara (iflas masasına) karşı geçersizdir (İİK'nun 191/1.m.).
 
@@ -176,11 +212,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 19. HD 2008/6846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887789000)
+
 Hukuk Usulü Muhakemeleri Kanunu’nun 388 nci maddesine göre hüküm, istek sonuçlarından her biri hakkında varılacak kararı içermelidir. Tasarruf Mevduatı Sigorta Fonu tarafından iflas idaresine alacak talebi ile başvurulmuş ve bu talep iflas idaresince kabul edilmiş ise de, alacağın ne şekilde ve hangi tarihte doğduğu, şikayetçinin açık itirazına rağmen incelenmemiş ve bu husus karar yerinde ayrıca ele alınmamış olduğundan hükmün adı geçen yönünden bozulması gerekmiştir.
 
 SONUÇ: Yukarıda 1 sayılı bentte açıklanan nedenle diğer temyiz itirazlarının REDDİNE, 2 sayılı bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887323000)
 
 İflas sıra cetvelindeki sıraya yönelik şikâyetler kural olarak sıra cetvelinin ilanı tarihinden itibaren 7 gün içinde açılırlar. Ancak alacaklı, İcra ve İflas Kanunu’nun 223 ncü maddesinin üçüncü fıkrasında öngörüldüğü şekilde tebligata elverişli adres göstermiş ve Adalet Bakanlığı’nca çıkartılacak tarifede gösterilecek masraflar için avans vermişse şikâyet süresi tebliğ tarihinden itibaren işlemeye başlar. Adalet Bakanlığı’nca çıkartılan “İflas İdaresi Ücreti, Yazı ve Tebliğ Masrafı Tarifesi Hakkında Tebliğ”in (RG.: 14.07.2005, 25875) 10 ncu maddesine göre yukarıdaki hükmün uygulanması için iflas idaresinin, talep eden alacaklılardan tasfiye sonunda mahsup ve iade edilmek üzere tahmini tebligat sayısı nazara alınarak hesaplanacak masraf toplamının üç misli kadar avansı istemesi gerektiği hükme bağlanmıştır.
 
@@ -190,6 +230,8 @@ SONUÇ: Yukarıda açıklanan nedenle şikayetçi vekilinin temyiz itirazların�
 
 ## Yargıtay 12. HD 2007/9844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72773900)
+
 Müflis iflas etmekle medeni haklardan istifade ve medeni hakların kullanma ehliyetini kaybetmiş olmaz. Sadece İİK.nun 191.maddesi gereğince İflas Masasına giren hak ve mallar hakkında tasarruf hakkını kaybeder. Bu mallar için tasarruf yetkisi İflas Masasına geçer. İflas Masasına dahil olmayan hususlarda tasarruf hakkını haiz olduğu gibi şahsına merbut hakları da kullanabilir. Şikayetçi icra takibinde borçlu durumunda bulunmaları ve taşınmaz maliki olması nedeni ile İİK.134.maddesine göre dava açma hakları vardır. Bu kişilerin sonradan iflas etmeleri, şahıslarına bağlı İİK.nun 16.maddesinde öngörülen sözü edilen şikayet haklarını kullanmalarına engel teşkil etmez.TTK.nun 437 ve 440.maddeleri hükümlerine göre tüzel kişilerin organları için de aynı durum geçerlidir. Bu hakkın kullanılması İİK.nun 191.maddesinde belirlenen mal üzerinde tasarruf durumunu içermediğinden icra mahkemesinin anılan maddeye dayalı olarak şikayetçilerin aktif husumet yönünden ihalenin feshi davası açma hakları bulunmadığı yolundaki görüşünde isabet bulunmamaktadır. Şikayetin esasının incelenmesi gerekir.
 Öte yandan kişinin iflası daha önce verdiği vekalet akdinin sona ermesi sonucunu doğurmaz.Müflisin kullanabileceği hakları vekili onun adına yapabilir.
 
@@ -197,11 +239,15 @@ SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme karar�
 
 ## Yargıtay 19. HD 2006/12054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912113600)
+
 İcra Mahkemesi'nce sıra cetvelinin ilanından itibaren 7 günlük yasal süre içinde dava açılmadığı, sonradan iflas idaresine talepte bulunulup, bu talebin reddi üzerine yeniden icra mahkemesine başvurulmasına yasal imkan bulunmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm davacı Fon vekili tarafından temyiz olunmuştur.
 
 Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacı Fon alacağına iflas sıra cetveli bakımından tanınmış bir imtiyaz bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İcra Mahkemesi kararının İcra ve İflas Kanunu’nun 366 ncı maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2006/8250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74706300)
 
 4632 Sayılı Yasanın 17. maddesi gereğince fon malvarlığı rehnedilemez, teminat gösterilemez üçüncü şahıslar tarafından haciz ettirilemez ve iflas masasına dahil edilemez hükmü gereğince borçlunun bireysel emeklilik nedeniyle Anadolu Hayat Sigortasındaki yatırım fonunun haczi mümkün olmadığından Takasbankta fon malvarlığı niteliğinde bulunan bu paranın İİK'nun 89/1 haciz ihbarnamesi gönderilmesi sureti ile haczi mümkün değildir. Mahkemece fon malvarlığı olarak Takasbank uhdesinde saklanan bu paranın haczinin mümkün olamayacağına karar vermek gerekirken şikayetin bu nedenle reddi yerinde değil ise de; icra dosyasında müşteki Anadolu Hayat Emeklilik A.Ş. 89/1. haciz ihbarnamesine 4.5.2005 tarihinde muttali olup itiraz ettiğine göre 17.10.2005 tarihinde icra mahkemesine yapılan şikayet yasal süreden sonra olmakla icra mahkemesinin red kararı bu nedenle yerindedir.
 

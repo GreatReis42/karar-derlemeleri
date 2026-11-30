@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157087100)
+
 Davacı vekili, müvekkili şirketin kurucu ortağı ve müdürü olan dava dışı ...'ün müvekkili şirketteki hisselerinin tümünü 02.01.2018 tarihinde devretmesiyle müdürlük görevinin sona erdiğini, anılan kişinin asıl borçlu olarak kendisini, avalist olarak da müvekkili şirketi göstererek davalı lehine keşide tarihi 10.10.2017, vade tarihi 05.01.2019 olan 11.000.000,00 TL bedelli bir bono tanzim ettiğini, davalı tarafından... ve müvekkili şirket aleyhine bonoda yazılı tutarın bir kısmı üzerinden (9.500.000,00 TL asıl alacak) icra takibi başlatıldığını, dava dışı ...'e ödeme emrinin tebliği üzerine itiraz edilmemesi nedeniyle anılan kişi yönünden icra takibinin kesinleştiğini ve bu tarihe kadar menfi tespit davası da açılmadığını, bu durumun işbu bonoyu ...’ün tanzim ve imza etmiş olduğunu ortaya koyduğunu, ...’ün müvekkili şirket adına aval verme yetkisinin olmadığını ve müvekkilinin davalıya herhangi bir borcunun bulunmadığını, dava konusu senetteki aval imzasının müvekkili şirketin işletme amaç ve konusu dışında kaldığını, takip dayanağı senetteki fahiş miktarın bile senedin gerçek olmadığını gösterdiğini, takip alacaklısı davalının takibe konu meblağın alacaklısı olabilecek ticari ve
 malî düzeyde olmadığını, bu durumun davalı ile avalist imzasını atan eski şirket müdürü arasındaki muvazaayı ve iş birliğini gösterdiğini ileri sürerek müvekkilinin icra takibinden ve dayanağı bonodan dolayı borçlu olmadığının tespitine, müvekkili şirket yönünden takibin iptaline, davalının %20 oranında kötüniyet tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
 
@@ -40,6 +42,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2024/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008178400)
+
 Davacı vekili; müvekkilinin siparişe konu mal karşılığı davalı şirkete avans olarak 06.09.2016 ve 15.09.2016 keşide tarihli her biri 156.900,00 TL bedelli çekleri teslim ettiğini, davalı şirketin siparişe konu demir malzemelerini eksiksiz teslim edeceğini ve teslim edememesi durumunda çeklerin bedelsiz kalacağını taahhüt etmesine rağmen mal teslimini gerçekleştirmeden çekleri diğer davalı bankaya kullandığı kredilerin teminatı olarak teslim ettiğini, bedelsiz kalan çeklerin rehin cirosuyla devri nedeniyle davalı bankanın herhangi bir hak talebinde bulunamayacağını ileri sürerek bedelsiz kalan çekler nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiş, yargılama sırasında çeklerin bedelinin ödenmesi sebebiyle bu bedelin davalı bankadan istirdadına karar verilmesini talep etmiştir.
 
 …
@@ -57,9 +61,13 @@ Dolayısıyla, çekin bankaya ibrazı sırasında Çek Kanunu'nun 5 inci maddesi
 
 ## Yargıtay HGK 2023/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920492400)
+
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında, alacaklının takibe dayanak bononun lehtarı olup, senetteki imzayı kontrol etmeden aldığı, gerekli dikkat ve özeni göstermeden borçlu kooperatif aleyhine başlattığı takipte ağır kusurlu olduğu, icra mahkemesinin önüne gelen itiraz ve şikâyetleri, 2004 sayılı Kanun’da düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından hükme bağladığı, sınırlı ve biçimsel olarak incelemeye ve karar vermeye yetkili olup, genel mahkeme gibi geniş yetkili bir mahkeme olmadığı, bu nedenle borca itirazı 2004 sayılı Kanun’un 169/a maddesine göre inceleyen icra mahkemesinin ağır kusur veya kötüniyetin tespitinde defter incelemesi yapamayacağı, itirazı esasa ilişkin nedenlerle kabul edilen borçlu kooperatif lehine 2004 sayılı Kanun’un 169/a maddesinin altıncı fıkrası uyarınca kötüniyet tazminatına hükmedilmesi gerektiği, Hukuk Genel Kurulunun 11.04.2007 tarihli ve 2007/12-204 Esas, 2007/208 Karar sayılı kararında da aynı hususların benimsendiği gerekçesi ile direnme kararının bozulması gerektiği görüşü ileri sürülmüş ise de, bu görüş yukarıda açıklanan nedenlerle Kurul çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2022/233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768447900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin taşınmazındaki ağaçların kesilmesi ve çıkacak odunların alınması konusunda davalıyla anlaşma yapıldığını, kesim ve masraflar hariç müvekkiline bir miktar avans olarak ödemede bulunulduğunu, karşılığında da davalıya 25.12.2007 vade tarihli ve 17.000YTL bedelli senet verildiğini, davalıya 19.359YTL'lik odun teslimatı yapıldığını, ancak davalının yola indirilmiş odunları teslim almadığından bir kısmının kullanılamaz hâle geldiğini, bir kısmının ise çalındığını, dolayısıyla dava konusu bononun bedelsiz kaldığını ileri sürerek, müvekkilinin bu senetten dolayı davalıya borçlu olunmadığının tespitine ve senedin iptaline karar verilmesini talep etmiş; cevaba cevap dilekçesinde 04.04.2006 tarihli sözleşmedeki imzanın müvekkiline ait olmadığı yönünde beyanda bulunmuştur.
 
@@ -73,6 +81,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745832700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin nakliyecilik işi ile uğraştığını, ... plakalı çekicinin satışı konusunda davalı ... Tic. ve San.
 
 …
@@ -84,6 +94,8 @@ Davalı banka vekili cevap dilekçesinde; müvekkilinin icra takibine konu etti�
 10\. ... Asliye Ticaret Mahkemesinin 21.03.2016 tarihli ve 2015/561 E., 2016/222 K. sayılı kararı ile; davalı şirketin davacıya harici satış sözleşmesiyle araç sattığı ve karşılığında davaya konu üç adet çeki almasına rağmen aracın devrini noter yoluyla gerçekleştirmediği, bu nedenle davacının davalı şirkete karşı çekler sebebiyle sorumlu ve borçlu olamayacağı; diğer davalı bankalar yönünden ise davaya konu çeklerin davalı şirketin kredi borçlarına teminat olarak davalı bankalara verildiği ve çeklerde yer alan cironun rehin cirosu niteliğinde olduğu, çeklerde rehin/teminat cirosunun hukuken mümkün olmadığı, dolayısıyla davacının çekler sebebiyle davalı bankalara da borçlu ve sorumlu olmayacağı gerekçesiyle menfi tespit istemine yönelik asıl ve birleşen davaların kabulüne; davacının fer’î nitelikteki çek iptali ve istirdadına yönelik taleplerinin ise çekten dolayı başka kimselerin hak sahibi olması ve onların haklarının kullanılmasına engel olunmaması için reddine karar verilmiştir.
 
 ## Yargıtay HGK 2021/1350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720125200)
 
 Davacı dava dilekçesinde; davalı tarafından kendisi aleyhine Antalya 1. İcra Müdürlüğünün 2008/10170 E. sayılı dosya ile icra takibi yapıldığını, usule aykırı olarak icra takibinin kesinleştiğini, icra takibine dayanak bononun ve imzanın kendisine ait olmadığını belirterek, davalıya borçlu olmadığının tespitine ve davalı aleyhine alacağın %40’ı oranında kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -101,6 +113,8 @@ Bu durumda özel daire bozma kararına uyulması gerekirken davanın reddine dai
 
 ## Yargıtay HGK 2021/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686786200)
+
 Davalı ... vekili cevap dilekçesinde; dava konusu çekin cirantalardan ...'dan araç satışına ilişkin olarak alındığını, müvekkilinin iyi niyetli üçüncü kişi olduğunu, çekin anlaşmaya aykırı olarak doldurulduğunun iyi niyetli üçüncü kişiye karşı ileri sürülemeyeceğini belirterek davanın reddini savunmuş ve davacı alacağının %40’ı oranında tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -113,6 +127,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 
 ## Yargıtay HGK 2021/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678465000)
+
 Taraflar arasındaki “çek iptali ve menfi tespit” davalarından dolayı yapılan yargılama sonunda, Ankara 2. Asliye Ticaret Mahkemesince verilen davanın kısmen kabulüne ilişkin karar davalı şirket vekili tarafından temyiz edilmesi üzerine Yargıtay (kapatılan) 19. Hukuk Dairesince yapılan inceleme sonunda bozulmuş, Mahkemece Özel Daire bozma kararına karşı direnilmiştir.
 
 …
@@ -120,6 +136,8 @@ Taraflar arasındaki “çek iptali ve menfi tespit” davalarından dolayı yap
 Davalı şirket vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2021/417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686375000)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin yetkilisi olan ...'ın 24.06.2012 tarihinde alışveriş merkezinin otoparkında bulunan aracından evrak çantasının, çantada bulunan çeklerin, kaşelerin, bilgisayarının, telefonlarının ve kredi kartlarının çalındığını, bu hususta ... Cumhuriyet Başsavcılığı nezdinde soruşturma başlatıldığını, çalınan çeklerin iptali için ...
 
@@ -139,6 +157,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678499200)
+
 5\.
 
 …
@@ -151,6 +171,8 @@ Dosya kapsamında bulunan çek tediye makbuzlarından, dava konusu üç adet çe
 Bankaya çeklerin iade tarihlerinin bu dava tarihinden ve özellikle yenileme sözleşmesi uyarınca verilen üç adet çekin tarihleri olan 30.04.2009, 30.05.2009 ve 30.06.2009 tarihlerinden önce olduğu da sabittir (30.05.2009 tarih 11.200,00TL bedelli 7833 nolu çek Ankara 2. İcra Müdürlüğünün 2009/13255 nolu icra takibine 13.07.2009 tarihinde konu edilmiş ve 18.08.2009 tarihinde takip dosyasına ödenmiştir. 30.04.2009 tarih 11.000,00TL bedelli 7832 nolu çek zayi olduğu beyan edilmekte olup, 30.06.2009 tarihli 11.000,00TL bedelli 7834 nolu çek ibraz edilmiş, 23.07.2009 tarihinde bankaya iade ve iptal edilmiş ve bilirkişi raporuna göre üçüncü kişi tarafından tahsil edilmiştir).
 
 ## Yargıtay HGK 2021/2 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646347700)
 
 Davalı vekili cevap dilekçesinde; icra takibine konu senedin teminat olarak verilmediğini, davacının müvekkiline olan borcu nedeniyle tanzim edildiğini, davacı ile müvekkili arasında ortak iş yapmaktan kaynaklanan alacak borç ilişkisinin olduğunu belirterek haksız ve hukuki mesnetten yoksun davanın reddine ve davacının kötü niyetli olması nedeniyle %40 tazminata mahkûm edilmesine karar verilmesini istemiştir.
 

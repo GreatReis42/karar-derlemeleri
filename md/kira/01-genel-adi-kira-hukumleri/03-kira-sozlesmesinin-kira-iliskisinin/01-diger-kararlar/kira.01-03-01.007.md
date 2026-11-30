@@ -205,7 +205,7 @@ mahkemece, davacının da delilleri arasında gösterilen ilgili banka hesabınd
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521819900)
 
-Davaya ve icra takibine dayanak olan yazılı kira sözleşmesinin varlığı konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Ancak yazılı kira sözleşmesinin incelenmesinden kiraya verenin Bilgin Kısakürek'in varisleri adına kızı ... olduğu, sözleşme metninde diğer varislerin ise ... ve ... oldukları belirtilmiş, icra dosyası içerisinde bulunan mirasçılık belgesinden de bu durum doğrulanmıştır. Bu durumda sadece takibi ve davayı açan davacının değil, diğer varislerle birlikte üç kişinin kiralayan sıfatının bulunduğunun kabulü gerekir.
+Davaya ve icra takibine dayanak olan yazılı kira sözleşmesinin varlığı konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Ancak yazılı kira sözleşmesinin incelenmesinden kiraya verenin ...'in varisleri adına kızı ... olduğu, sözleşme metninde diğer varislerin ise ... ve ... oldukları belirtilmiş, icra dosyası içerisinde bulunan mirasçılık belgesinden de bu durum doğrulanmıştır. Bu durumda sadece takibi ve davayı açan davacının değil, diğer varislerle birlikte üç kişinin kiralayan sıfatının bulunduğunun kabulü gerekir.
 
 ## Yargıtay 6. HD 2013/13932 K.
 

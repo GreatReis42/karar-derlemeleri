@@ -119,7 +119,7 @@ Sonuç itibariyle yerel mahkemenin Fethiye 1. Asliye Hukuk Mahkemesinin 2004/686
 
 …
 
-Davalı vekili 26.07.2012 tarihli dilekçesinde; davacı ile müvekkiline vekâleten hareket eden Cuma Kaya arasında arsa payı karşılığı inşaat sözleşmesinin imzalandığını, davacının delil olarak dayandığı ek sözleşmedeki şartlar asıl sözleşmeye yazılabileceği hâlde ek bir sözleşme yapıldığını ve resmî şekilde yapılması zorunlu olan sözleşmeye adî şekilde hükümler ilave edildiğini, ek sözleşmenin resmî şekilde yapılmaması nedeniyle geçersiz olduğunu, müvekkilinin yapılan ek sözleşmeden haberinin olmadığını belirterek davanın reddini savunmuştur.
+Davalı vekili 26.07.2012 tarihli dilekçesinde; davacı ile müvekkiline vekâleten hareket eden ... arasında arsa payı karşılığı inşaat sözleşmesinin imzalandığını, davacının delil olarak dayandığı ek sözleşmedeki şartlar asıl sözleşmeye yazılabileceği hâlde ek bir sözleşme yapıldığını ve resmî şekilde yapılması zorunlu olan sözleşmeye adî şekilde hükümler ilave edildiğini, ek sözleşmenin resmî şekilde yapılmaması nedeniyle geçersiz olduğunu, müvekkilinin yapılan ek sözleşmeden haberinin olmadığını belirterek davanın reddini savunmuştur.
 
 …
 

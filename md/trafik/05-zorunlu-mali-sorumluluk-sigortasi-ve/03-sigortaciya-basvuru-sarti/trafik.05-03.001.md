@@ -24,14 +24,20 @@ Sigortacılık Kanunu’nun 30. maddesinin 13. fıkrasına göre; Sigorta Tahkim
 
 ## Yargıtay 4. HD 2024/4378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107729700)
+
 KTK 97 nci madde değişikliği ile sigorta şirketine başvurunun dava şartı haline getirilmesinin amacı zorunlu mali sorumluluk sigortası kapsamında dava yoluna gitmeden önce rizikonun gerçekleştiği konusunda bilgisi olmayan ilgili sigorta kuruluşuna yazılı başvuruda bulunulmasının sağlanması suretiyle taraflar arasındaki uyuşmazlığın yargıya taşınmadan çözülmesi böylece hem talepte bulunanın tazminat alacağına bir an önce kavuşmasının temini hem de yargının iş yükünün azaltılmasıdır.
 
 ## Yargıtay 4. HD 2024/2110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119594000)
 
 2918 sayılı Kanun'un 97 nci maddesi ile zorunlu mali sorumluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği düzenlenmiş olmakla birlikte, bu başvuru yapılmadan dava yoluna gidilmesi hâlinin dahi HMK'nın 115/2 nci maddesi gereği tamamlanabilir dava şartı olduğu Dairemiz'in yerleşik uygulamaları ile kabul edilmektedir. Bu başvurunun yapıldığı; ancak, eksik ya da usule uygun olmayan belge ile başvurulduğu savunmasının olduğu durumlarda ise, usule uygun olmadığı savunulan belgedeki eksikliğin her halükarda tamamlanabileceği açıktır. 6325 sayılı Arabuluculuk Kanunu'nun “Dava şartı olarak arabuluculuk” başlığı altında düzenlenen 18/A maddesinin (18) numaralı bendinde “Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hâllerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz.” hükmü yer almıştır.
 2918 sayılı Kanun'un 97 nci maddesi ile zorunlu mali sorumluluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği dava şartı olarak düzenlenmiş olup, ayrıca arabuluculuğa gidilmesinin zorunlu olmadığı ve arabulucuya gidilmiş olmasının bir dava şartı olmadığı hususu dikkate alınarak karar verilmesi gereklidir.
 
 ## Yargıtay 4. HD 2024/2004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118032800)
 
 KTK'nın 97 nci maddesi ile zorunlu mali sorumluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği düzenlenmiş olmakla birlikte başvurunun yapıldığı ancak eksik ya da usule uygun olmayan belge ile başvurulduğu hallerde bu eksikliğin tamamlanabileceği açıktır. Kaldı ki İtiraz Hakem Heyetinin karar tarihi itibariyle davacının 1 yıllık iyileşme süresinin dolduğu anlaşılmaktadır.
 

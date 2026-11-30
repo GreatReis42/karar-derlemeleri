@@ -204,9 +204,13 @@ Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki u
 
 ## Yargıtay 9. HD 2026/1065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207095600)
+
 Uyuşmazlık, taraflar arasında düzenlenen 04.09.2024 tarihli ve 2024/485548 ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığına ilişkindir.
 
 ## Yargıtay 9. HD 2026/708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202993500)
 
 Uyuşmazlık, taraflar arasındaki arabuluculuk görüşmelerinin kanuna uygun yürütülüp yütülmediği, bu bağlamda 25.05.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/5 hükmü kapsamında geçerli bir anlaşma belgesi olup olmadığı ile gerekçeye ilişkindir.
 
@@ -214,15 +218,21 @@ Uyuşmazlık, taraflar arasındaki arabuluculuk görüşmelerinin kanuna uygun y
 
 ## Yargıtay 9. HD 2026/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204670100)
+
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelenir. Mahkemece işe iade davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin bir hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden işe iade davası mahiyeti itibarıyla kesin kabul edilir.
 
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 24.04.2024 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği 24.04.2024 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 9. HD 2026/468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202626000)
+
 Uyuşmazlık, taraflar arasındaki arabuluculuk görüşmelerinin kanuna uygun yürütülüp yütülmediği, bu bağlamda 02.07.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli bir anlaşma belgesi olup olmadığı ile kararın gerekçesine ilişkindir.
 
 ## Yargıtay 9. HD 2026/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202235300)
 
 Uyuşmazlık, ihtiyari arabuluculuk son tutanağı ve anlaşma belgesinin geçersizliğinin tespiti istemine ilişkindir.
 
@@ -230,9 +240,13 @@ Uyuşmazlık, ihtiyari arabuluculuk son tutanağı ve anlaşma belgesinin geçer
 
 ## Yargıtay 9. HD 2026/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198656300)
+
 Dairemiz bozma gerekçesinde açıkça taraflar arasında aynı gün istifa ettiği ileri sürülen işçi ile işveren arasında bir uyuşmazlık bulunmadığı hâlde, usulüne uygun arabuluculuk müzakere süreci de yürütülmeksizin düzenlenen 17.02.2020 tarihli ihtiyari arabuluculuk tutanağının 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/5 hükmü kapsamında geçerli bir arabuluculuk anlaşma belgesi olarak kabulünün mümkün olmadığı, söz konusu belge yönünden, 6098 sayılı Türk Borçlar Kanunu'nun 420. maddesindeki koşullara veya ifaya ilişkin hükümlere göre değerlendirme yapılarak, oluşacak sonuca göre bir karar verilmesi gerektiği belirtilmiş olup Dairemiz kararının usul ve kanuna uygun olduğu anlaşıldığından dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
 
 ## Yargıtay 9. HD 2026/87 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204750700)
 
 Uyuşmazlık; arabuluculuk sürecinin kanuna uygun şekilde yürütülüp yürütülmediği, buna göre dava konusu ihtiyari arabuluculuk anlaşma tutanağının iptalinin gerekip gerekmediği noktasındadır.
 

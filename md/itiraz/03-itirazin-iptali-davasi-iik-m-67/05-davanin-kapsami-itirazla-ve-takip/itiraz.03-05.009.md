@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2026/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196319000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece; davanın davalı ... yönünden 2004 sayılı İcra İflas Kanunu' nun 67. maddesine dayalı itirazın iptali, davalı ... yönünden ıslahla birlikte alacak isteminden ibaret olduğu, davacı şirket tarafından davalılar aleyhine 59.820,23 TL asıl alacak ile 21.204,89 TL faizsiz esas alacak olmak üzere 81.025,12 TL toplam alacağın takip tarihinden itibaren işleyecek faizi ile tahsilinin talep edildiği, dava konusu miktarın 81.025,12 TL olduğu, takibe konu davalı ... adına kayıtlı taşınmaz üzerindeki ipotek Vezirköprü 2.
 
 …
@@ -36,6 +38,8 @@ Tarafların istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi g
 
 ## Sakarya BAM 3. HD 2026/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190339100)
+
 Davacı vekili dava dilekçesinde; davacıya ait Volvo marka çekici (tır) aracın nakliye işinde kullanıldığını, davalı şirketin maliki ve işleteni olduğu 41 ... plakalı aracın %100 kusurlu olarak karıştığı kaza sebebiyle müvekkiline ait 34 ... plakalı aracın ağır şekilde hasarlandığını ve perte ayrıldığını, müvekkilinin bu kaza nedeniyle aracı 62 gün kullanamadığı ve 62 günlük kazanç ve gelir kaybına uğradığını,Kocaeli 8. İcra Müdürlüğü'nün 2018/21995 esas sayılı icra dosyası ile icra takibi başlatıldığını, yapılan icra takibine davalının itiraz ettiğini belirterek davalının yapmış olduğu itirazın iptali ile takibin devamına karar verilmesini ve alacağın % 20 sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; davalı şirkete ait 41 ... plakalı aracın Mapfre Sigorta A.Ş.
@@ -45,6 +49,8 @@ Davalı vekili cevap dilekçesinde; davalı şirkete ait 41 ... plakalı aracın
 Somut olayda, davacıya ait araçla davalıya ait aracın karıştığı çift taraflı kaza sonucunda, davacının aracı perte ayrıldığından kazanç kaybı talep edilerek başlatılan icra takibine davalı tarafça itiraz edilmiş, takip durmuştur. Dairemizin 26.02.2020 tarihli kaldırma kararı öncesinde davanın kabulüne karar verilmiş, davalı tarafça karara karşı istinaf yoluna başvurulmuş, eksik inceleme yapılması nedeniyle ilk kararın kaldırılmasına karar verilmiş, davalı vekilince kaldırma kararı sonrası cevap dilekçesi ıslah edilerek işleten olmadıkları ileri sürülmüş, mahkemece de husumetin dava şartı olması nedeniyle her aşamada araştırılabileceği gerekçesiyle davanın pasif husumet yokluğundan reddine karar verilmiş; taraflarca itinaf yoluna başvurulmuş, Dairemizce karar ikinci kez kaldırılmış, mahkemece 25.05.2022 tarihli kaldırma kararı gereği yerine getirilmiş, davanın pasif husumet yokluğundan reddine karar verilmiştir.
 
 ## İzmir BAM 17. HD 2026/160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202364000)
 
 Davacı vekili dava dilekçesiyle, taraflar arasındaki ticari ilişki kapsamında davalı tarafça takip ve davaya konu bakiye fatura bedellerinin ödenmediği iddiası ile davacı tarafça davalı hakkında başlatılan icra takibine vaki davalının itirazının iptaliyle icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -60,6 +66,8 @@ ATM'nin 2022/199 Esas sayılı dosyası ile ilgili olarak en son 05.05.2022 tari
 İzmir 1. Asliye Ticaret Mahkemesi'nin 17/05/2022 tarih, 2021/764 Esas ve 2022/445 Karar sayılı kararına karşı davalı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194720400)
 
 Mahkemece ilk olarak 2019/643 Esas - 2020/196 Karar sayılı kararla, alınan bilirkişi raporuna göre, taraflar arasında sözleşmelerden kaynaklanan ticari ilişki uyarınca toplam 129.964,00 TL'lik hakedişlerin bulunduğu, bu hakedişlerin ödemeleri toplamının 70.000,00 TL olduğu ve bakiye hakediş alacağının 59,964,00 TL olduğu gerekçesiyle, davanın kısmen kabulüne, Bakırköy 7.
 
@@ -84,6 +92,8 @@ Sigorta tazminatı ödeme tarihi olan .. tarihinden takip tarihi olan .. tarihin
 
 ## İstanbul BAM 17. HD 2026/133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193222100)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasındaki şifahi anlaşma gereği, davalı reklam ajansı, davacının sahibi olduğu ...'da müşterilerine ait reklam yayınları verdiğini, söz konusu yayınların eksiksiz bir şekilde davacının TV kanalında yayınlandığını, takibe konu 21/12/2017, 28/04/2017, 07/05/2017, 14/04/2017, 21/04/2017 ve 14/01/2017 tarihli toplam 20.831,24 TL bedelli faturaların verilen hizmete ait olduğunu, takibe konu 6.577,53 TL bedelli faturanın ise müvekkili şirkete davalı tarafından verilen ...'a ait ... nolu ve 15/08/2017 tarihli çekin karşılıksız çıkması sonucu ciranta olarak müvekkili tarafından ödenmesi sonrasında düzenlenen ve takibe konulan faturalar olduğunu, davalı kendisine ... aracılığıyla gönderilen faturaları tebliğ aldığını fakat herhangi bir ödeme yapmadığını, bu sebeple borcun tahsili için Küçükçekmece ... İcra Müdürlüğünün ... E.
 
 …
@@ -100,6 +110,8 @@ davada verilen ikinci cevap dilekçesi ile ücrete yönelik ortaya atılan iddia
 HMK'nın 355. ve 357. maddeleri gereğince istinaf dilekçesinde belirtilen sebeplerle bağlı olarak ve kamu düzenine aykırılık hususlarını da gözetilerek yapılan inceleme neticesinde; Dava, davacıya ait TV kanalında reklam verilmesine ilişkin hizmet sözleşmesinden kaynaklanan fatura alacağı için başlatılan takibe vaki itirazın iptali istemine ilişkindir.Dosya kapsamından davacı şirketin cari hesap/faturaya dayalı toplam 27.408,77 TL alacağın tahsili için davalı aleyhine Küçükçekmece .... İcra Müdürlüğü'nde takip başlattığı, davalının, süresinde, borca ve yetkiye itiraz ettiği, bunun üzerine İİK 67. Maddesi gereğince bir yıllık hak düşürücü süre içinde eldeki itirazın iptali davasının açıldığı anlaşılmaktadır.İlk derece Mahkemesinin yetkisizlik kararı üzerine kararın istinaf edilmesi üzerine Dairemizin 2019/2734 E-2020/1491 K Sayılı 07/07/2020 Tarihli Kararı ile; davaya bakmaya Bakırköy Asliye Ticaret Mahkemesi yetkili olduğu gerekçesiyle HMK 353.1.a.3 maddesi gereğince ilk derece mahkemesi kararının kesin olarak kaldırılmasına karar verildiğinden davalı vekilinin yetkiye yönelik istinaf başvurusu yerinde değildir.Somut olayda …
 
 ## İstanbul BAM 45. HD 2026/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195498900)
 
 Davacı vekilinin sunmuş olduğu dava dilekçesinde özetle; Taraflar arasında ... Konut projesi kapsamında yapılacak her türlü cephe kaplamaları ile ilgili olarak verilecek danışmanlık hizmetler 19/01/2015 tarihinde sözleşme imzalandığını, iş bu sözleşme nedeniyle 3000 USD avansın ödendiğini, geçen zaman içerisinde hizmet alınmaması sebebiyle sözleşmenin feshedildiğini, ödenen 3000 USD ve sözleşmenin 10. maddesinin son paragrafında bahsi geçen cezai şart olan 1500 USD talep edildiğini, bu ihtara yanıt gelmemesi üzerine Bakırköy 7. İcra Müdürlüğü'nün ... esas sayılı dosyasından icra takibi başlatıldığını ancak davalı şirketin icra takibine itiraz ettiğini iddia ettiği görüldüğü, icra takibine vaki itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -121,6 +133,8 @@ a-Davalı-karşı davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın
 
 ## Ankara BAM 22. HD 2026/107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196461700)
+
 Davacı vekili, müvekkilin, satım sözleşmesini konu alan faturalardan kaynaklanan alacağının tahsili amacıyla Ankara 3. İcra Müdürlüğü'nün 2017/20182 E. sayılı dosyası ile davalı aleyhine icra takibi yaptığını, davalının haksız itirazı ile takibin durduğunu belirterek, itirazın iptali ile takibin devamına ve müvekkili lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -133,6 +147,8 @@ Bu açıklamalardan sonra somut olay değerlendirildiğinde; davacı tarafından
 
 ## İstanbul BAM 13. HD 2026/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196699600)
+
 Dava; genel kredi ve kefalet sözleşmesinden doğduğu iddia olunan kredi alacağın davalıdan müteselsil kefil sıfatıyla tahsilini teminen başlatılan ilamsız takibe davalı tarafından yapılan itirazın iptali istemine ilişkin olup, mahkemece davanın 71.254,40-TL'lik kısım yönünden kısmi feragat sebebiyle reddine, ıslahla daraltılan dava değeri olan 52.052,00-TL'lik kısım yönünden esastan reddine karar verilmiştir.Davacı tarafından karar karşı istinaf kanun yoluna başvurulmuş olup, ileri sürülen istinaf sebebi davanın ıslahla daraltılan 52.052,00-TL'lik kısım yönünden kabulüne karar verilmesi gerektiği, her ne kadar davalının 18/08/2014 tarihli genel kredi sözleşmesi dışındaki sözleşmelerde müteselsil kefil sıfatı ile imzası mevcut değil ise de, asıl borçluya kullandırılan kredilen tüm genel kredi sözleşmeleri ve teminatlar dikkate alınarak kullandırıldığı yönündedir.
 Dosya içeriği belgelere göre; davacı tarafından dava konusu takibe dayanak kredi kalemlerinin ...nolu 25.000,00-TL tutarlı taksitli ticari taşıt kredisi ile ... nolu toplam 102.000,00-TL tutarlı borçlu cari hesap kredisi olduğu, anılan kredilerden taksitli ticari taşıt kredisinin 24/03/2014 tarihinde, borçlu cari hesap kredisinin ise 01/12/2017 ve 07/12/2017 tarihlerinde kullandırıldıkları hususlarında ihtilaf bulunmadığı, mahkeme gerekçesinde de belirtildiği üzere dava dışı kredi lehdarı şirket ile davacı arasında18/08/2014 tarihli ve 20.000,00 TL limitli, 19/08/2015 tarihli, 250.000,00 TL limitli ve 14/03/2017 tarihli 250.000,00 TL limitli üç ayrı genel kredi sözleşmesi bağıtlanmış olup, davalının yalnızca 18/08/2014 tarihli sözleşmede 20.000,00-TL limit ile müteselsil kefil sıfatıyla imzasının bulunduğu, dava dışı kredi lehdarına kullandırılan kredilerin kullandırım tarihleri itibariyle davalının kefili olduğu genel kredi sözleşmesi kapsamında olmadıkları, davalının kefili olmadığı genel kredi sözleşmelerine dayalı olarak kullandırılan kredilerden müteselsil kefil sıfatıyla sorumluluğunun bulunmayacağı (bkz Yargıtay 11 Hukuk Dairesi'nin 2020/2515 esas, 2020/4224 karar sayılı
 ilamı), buna göre mahkemece davanın ıslahla daraltılan kısım üzerinden esastan reddine karar verilmesinin yerinde olduğu anlaşılmıştır. Sonuç itibariyle; ilk derece mahkemesi hüküm ve gerekçesinde usul ve yasaya aykırı bir yön bulunmadığı gibi, kamu düzenine aykırılık da saptanmadığından davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
@@ -143,6 +159,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## Adana BAM 9. HD 2026/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191256800)
+
 Davacı tarafından, davalı asıl borçlu şirket ile aralarında ... tarihli ... Genel Kredi ve Teminat Sözleşmesi imzalandığı, diğer davalının ise sözleşmede müşterek ve müteselsil kefil olduğu, sözleşme kapsamında kullandırılan kredi borçlarının ödenmemesi üzerine hesabın kat edilerek davalılara ihtarname gönderildiği, ihtarnamede verilen süreye rağmen, davalıların kredi borcunu ödemedikleri iddia edilmiş, davalılar ise, dava harcının eksik yatırıldığını, hesap kat ihtarının tebliğinin usulsüz olduğunu, takip talebindeki asıl alacak ve faiz miktarının fahiş olduğunu, davacı bankaya borcun bulunmadığını ve davanın reddi gerektiğini savunmuş, mahkemece yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -151,6 +169,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 tazminatına hükmedilemeyeceği, taraf vekillerinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı, ayrıca, davacı tarafından, takip talebinde yer alan 10 adet çekin garanti tutarları toplamı olan 8.580,00.TL nakdi teminatın depo edilmesi talebi yönünden mahkemece hüküm kurulmadığı istinaf sebebi olarak ileri sürülmüş ise de, takip talebinde yer alan bu talebin, dava dilekçesinde yer almadığı, davacı tarafından, dava dilekçesinde fazlaya ilişkin haklar saklı tutularak ve icra takibinde alınan harç mahsup edilmek suretiyle 5.170,63.TL dava değeri üzerinden harcın ikmal edilerek davanın açıldığı, depo talebi yönünden harcı yatırılarak açılmış bir dava bulunmadığı, dava dilekçesinin bu talep yönünden ıslah da edilmediği anlaşıldığından, mahkemece, depo talebi yönünden hüküm kurulmamış olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## Ankara BAM 23. HD 2026/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189295600)
 
 Davacı vekili özetle: kooperatif aidat ve gecikme faizi nedeniyle davalı üyenin borcu olduğunu, alacağın tahsili için başlatılan icra takibine haksız olarak itiraz edildiğini ileri sürerek, itirazın iptali ile takibin devamını, icra inkar tazminatının tahsilini talep etmiş, dava değerini 12.862,84-TL olarak ıslah etmiştir.
 
@@ -163,6 +183,8 @@ Kooperatif ortaklarının kooperatif amaçlarının gerçekleşmesi için genel 
 1-) Davalı vekilinin istinaf başvurusunun HMK m. 353/1.b.1 gereğince esastan reddine …
 
 ## İstanbul BAM 3. HD 2025/3198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182813600)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili adına düzenlenen 30/06/2025 tarihli DF12025000023116 nolu 212.026,40-TL tutarında fatura ve yine 30/06/2025 tarih ile DF12025000023129 nolu 104.533,64-TL faturanın hem faturalara gerekçe gösterilen kaçak elektrik kullanımı iddiasının gerçeğe aykırı olduğundan hem aynı adresteki emsal sayaçların önceki dönem tüketim değerleriyle açıkça uyumsuz olması sebebiyle ve hem de müvekkiline ait kullanım profili ile bağdaşmayacak şekilde fahiş tutarlarda düzenlenmiş olması nedeniyle hatalı olup iptalinin gerektiğini, bu faturaların ödenmemesi sebebiyle müvekkilinin binadaki tüm sayaçlarının elektrik enerjisinin müvekkili ile davalı firmaya bağlı şirket ile arasındaki sözleşmesine ve ilgili mevzuata aykırı olarak davalı firma tarafından kesildiğini, müvekkili ile üçüncü kişiler arasında telafisi zor ve imkansız zararların doğmasına yol açabilecek bu haksız, hukuka aykırı ve yasal dayanaktan yoksun uygulamanın tedbiren durdurulması amacıyla İstanbul 2.
 
@@ -184,6 +206,8 @@ Davacılar vekili, müvekkillerinin desteği ........'ın trafik kazasında vefa
 Mahkememizce yapılan yargılama neticesinde 2018/685 esas 2019/659 karar sayılı 14/02/2020 tarihli karar ile davacılar vekilinin talebi kısmen kabule değer görülerek toplam 86.605,50TL asıl alacak ve 120.551,89TL işlemiş faiz üzerinden takibin devamına ve 41.431,048TL icra inkar tazminatının davalı şirketten alınarak davacılara verilmesine karar verildiği görülmüştür. Anılan kararın davalı vekilince istinaf edilmesi üzerine Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesinin 2020/497 esas, 2020/635 karar sayılı 08/09/2020 tarihli kararı ile ıslah edilen miktar üzerinden eksik harcın tamamlanmaması, hesap raporunda davalı sigortacının sürücüsünün kusuru oranında sorumlu olduğu dikkate alınmaksızın rapor düzenlenmesi, müterafik kusur itirazları ile ilgili kararda bir değerlendirme yapılmaması ve son olarak takip konusu alacak likit olmadığı halde icra inkar tazminatına hükmedilmesinin yanlış olması gerekçeleri ile kaldırıldığı anlaşılmıştır.
 
 ## Sakarya BAM 3. HD 2025/2100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180035300)
 
 Davalı vekili cevap dilekçesinde; itirazın iptali davalarının dinlenebilmesi için yetkili icra dairesinde yapılmış bir icra takibi bulunmasının dava şartı olduğunu, dolayısıyla, mahkemenin önce icra dairesinin yetkili olup olmadığını incelemesi, icra dairesinin yetkili olmadığını tespit etmesi halinde, borcun esasına ilişkin itirazı incelemeksizin takibin yetkili icra dairesinde yapılmadığı ve geçerli bir icra takibi bulunmadığı gerekçesiyle davanın usulden reddine karar vermesi gerektiğini, huzurdaki davada davacı borçlu tarafından yetkili icra dairesinde yapılmış bir icra takibi bulunmadığından davanın usulden reddine karar verilmesi gerektiğini, her şeyden önce davacı tarafın oluştuğunu iddia ettiği zarar miktarı ve zarar kalemlerini ispatlaması gerektiğini, yalnızca davacı şirketin vermiş olduğu bilgilere göre dava dilekçesinde yazılı olan zarar kalemlerinin gerçekleştiğinin kabul edilemeyeceğini, bu yöndeki davacı taleplerini kabul etmediklerini, davacının iadia ettiği şekilde bir zarar gerçekleşmediğini, elektrik direğinin müvekkili SEDAŞ'a ait olmadığını, davacının iddia ettiği zarar ile ilgili olarak müvekkili şirkete atfedilecek hiçbir kusur bulunmadığını, yangına
 sebebiyet verdiği iadia edilen direğin müvekkil kuruma ait olmaması ve zararın meydana gelmesinde müvekkili kurumun kusuru bulunmadığından davanın reddine karar verilmesi gerektiğini, müvekkili kurumun saha elemanları tarafından yapılan kontrollerde davacının iddia ettiği kazanın 25/12/2018 tarihinde meydana geldiği anlaşıldıüğını, Kazanın meydana geldiği enerji nakil hattı Kocaeli ili.

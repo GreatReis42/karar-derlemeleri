@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126156700)
+
 Mal mukabili satımda, satılan malın teslim yerine ulaşması ve malın alıcısına teslim edilmesinden sonra satım bedeli ödenmektedir. Bu tür bir satışta, satıcının eşya üzerindeki menfaati teslime kadar devam edeceğinden taşıma sırasında hasar meydana gelmesi halinde de sorumlulara müracaat hakkı bulunmaktadır. Görüldüğü üzere mal mukabili ödemelerde mal teslimi ile ürün bedeli ödeneceğinden taşıma sırasındaki risk ihracatçı üzerindedir. Davalının takas defi/mahsup itirazına konu ettiği hasarlı yüke ilişkin taşımalara ait konteynerların ... ve ... Numaralı konişmento tahtında taşındığı anlaşılmaktadır. Dosyadaki diğer satım faturaları ve gümrük beyannameleri incelendiğinde satışın CIF ve mal mukabili olduğu kayıtları bulunmaktadır. Ancak takas defisinin dayanağı taşımaya ilişkin sadece ... nolu konişmento, dosyada bulunmakta diğer konişmento, mal fatura ve gümrük beyannameleri dosyada bulunmadığından satışın türü, mal mukabili olup olmadığı anlaşılamadığı gibi, davalı satıcının 102.168 USD zarar gördüğüne dair mal bedelini dava dışı alıcıdan tahsil edip etmediği hususları da dosyada belirsiz kalmıştır.
 Yine davalı tarafça domates emtiasının çürüme ve bozularak hasara uğramasının uygun olmayan ısı ve koşullarda taşınmasından kaynaklandığı ileri sürülmüştür. Mahkemece konteynerlerin soğutma tesisatlarının çalışır durumda olduğu, bozulmadan taşıyıcının sorumlu tutulamayacağı sonucuna varılmış ise de davalının ileri sürdüğü iddialar gereği gibi araştırılmamıştır. Domates emtiasının olgunlaşma evrelerine uygun ısı ve nem oranlarına göre taşındığı, ayrıca konşimentolarda belirtilen ısı derecesini domates emtiası için uygun olduğu hususlarının davacı taşıyıcının ispat etmesi gerekmektedir. Konteynerlerin taşınma sürecindeki ısısını gösteren kayıtlar dosyaya sunulmamıştır. Bu durumda öncelikle emtianın teslim alınmasından teslim edilmesine kadarki süreçte konteynerlerin ısı derecelerini gösteren kayıtların ibrazı sağlanmalı, sonrasında ise taşımanın uygun ısıda yapılıp yapılmadığının verilen talimatlara uyulup uyulmadığının denetlenmesi gerekmektedir.
 
@@ -32,9 +34,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusu
 
 ## Ankara BAM 22. HD 2025/179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127130800)
+
 Gerekçeli kararın hüküm fıkrasında; "2-Birleşen Ankara 4. Asliye Ticaret Mahkemesinin 2018/869 Esas bayılı dosyasında; davalının 189.097,89 USD ana para, 437,97 USD işlemiş faize yapmış olduğu itirazın iptaline asıl alacağa takip tarihinden itibaren 3095 sayılı kanunun 4-a maddesine göre faiz uygulanmasına %20 inkar tazminatı olarak hesaplanan 174.595,89 TL'nin davalıdan alınmasına, fazlaya ilişkın talebinin reddine," karar verildiği belirtilmek suretiyle gerekçe ile hüküm fıkrası arasında çelişki yaratılmıştır.
 
 ## İstanbul BAM 43. HD 2025/174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118540600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...İİK m.258'e göre, ihtiyati haciz talebinde bulunan alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur. Mahkeme iki tarafı dinleyip dinlememekte serbesttir.
 
@@ -48,6 +54,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati haciz talep eden davacı v
 
 ## İstanbul BAM 14. HD 2025/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123113300)
+
 Noterliğinde düzenlenen ihtarnamenin keşide edildiği, ihtarnamede, imzalanan sözleşmeler uyarınca cari hesap kredilerine konu borçların 06.09.2017 tarihi itibari ile kat edilerek muaccel hale geldiği, toplam 257.909,16 TL olan borcun 7 gün içinde ödenmesinin talep edildiği, ödemenin gerçekleşmemesi üzerine davacı tarafça davalılar ile birlikte dava dışı kredi müşterisi şirket ve dava dışı ... Ltd Şirketi,... Ltd Şirketi ve kefil ... aleyhine ... sayılı dosyasında 18.10.2017 tarihinde 256.415,88 TL asıl alacak ile birlikte işlemiş faiz ve ferileri olmak üzere toplam 270.686,98 TL alacağın tahsili amacı ile ilamsız icra takibi başlatıldığı, davalıların icra takibine karşı itirazı üzerine davacı banka tarafından İİK 67.maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu itirazın iptali davasını açmış olduğu anlaşılmıştır. Tarafların delillerini dosyaya ibrazı ve ilgili delillerin dosya içerisine celbi sonrasında bilirkişi incelenmesi gerçekleştirilmiştir. 20.04.2020 tarihli bilirkişi raporunda; dava dışı asıl borçlu...şti. ile davacı bankanın ... Şubesi arasında;
 21.06.2010 tarihinde 16.000,00 TL limiti ile adet Genel Kredi Ve Gayri Nakdi Kredi Sözleşmesi akdedilmiş olup sonrasında; 10.02.2011 tarihinde 281.290,00TL limit arttırımı yapıldığı ve toplam limitin 297.290,00 TL olduğu, taraflar arasında; 27.05.2011 tarihinde 468.710,00TL limit arttırımı yapıldığı ve toplam limitin 766.000,00TL olduğu, iş bu sözleşmeye ve limit arttırım bölümlerine davalı kefil ...'un müşterek borçlu ve müteselsil kefil olarak kefalet limiti dahilinde imzaladığının açıkça görüldüğü, davalı kefil ...'un sözleşmede imzası olmadığı ancak davacı bankaya hitaben vermiş olduğu beyan yazısında aynen; “....nin ...
 
@@ -57,11 +65,15 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 37. HD 2025/162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110357900)
+
 K A R A R:Büyükçekmece 1. Asliye Hukuk Mahkemesince, "...davacının dava dilekçesi ekinde kambiyo senedi sunduğu ve icra dosyasındaki takibin kambiyo senedine dayalı olduğu, bu nedenle dava kambiyo senedine dayalı itirazın iptali davası olup TTK 4. Maddesi uyarınca mutlak ticari dava olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.Bakırköy 2. Asliye Ticaret Mahkemesi ise, "...Somut olayın incelenmesinde talep zamanaşımına uğramış bonoya dayalı olarak başlatılan icra takibine itirazın iptali istemine ilişkindir. Davacı ve davalı tarafın gerçek kişi ticari işletme kaydının bulunmadığı ve tutmakla mükellef oldukları ticari defter ve belgenin bulunmadığı dosya kapsamı ile sabittir. Taraflar arasındaki uyuşmazlığın TTK m.4/1'de belirtilen mutfak ticari dava niteliğinde olmadığı..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir.6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Kambiyo senedinden kaynaklanan davalarda göreve ilişkin değerlendirme yapılırken senedin düzenlenmesine esas temel hukuki ilişki ve tarafların sıfatına da bakılması gerekmektedir.
 Somut olayda, zamanaşımına uğradığı hususunda uyuşmazlık bulunmayan davaya konu senedin, iddia olunduğu üzere, davacı ile emlakçı olan davalının birlikte yapmış oldukları taşınmaz al-sat işi nedeniyle düzenlendiği, senedin verilmesine esas uyuşmazlık, bu haliyle mutlak ticari dava niteliğinde olmadığı gibi sözleşmeye konu işin, kural olarak taraflara tacir sıfatını kazandıracak nitelikte bir iş olmadığı, diğer yandan davanın taraflarının gerçek kişi olduğu, ticaret sicil ve tacir olduklarını gösterir vergi mükellefiyet kayıtlarının bulunmadığı ve alacağın varlığı, TTK kapsamında değil, genel hükümlere göre belirleneceği nazara alındığında, uyuşmazlığın genel görevli mahkeme olan asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Ankara BAM 22. HD 2025/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125000600)
 
 Davalı ...-...
 
@@ -83,6 +95,8 @@ Ankara 28. İcra Müdürlüğünün 2019/2275 Esas sayılı takip dosyasının y
 
 ## İstanbul BAM 12. HD 2025/141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111908100)
+
 …
 
 : Taraflar arasında imzalanan sözleşme ile; davalı davacıdan ... ürünleri alıp yeniden satmayı ve gerektiğinde ... ürünlerin lisans devri yapmayı üstlenmiş; davacı taraf davalının satın aldığı ürünlerin bedelini ödemediğini ileri sürerek ödenmeyen alacak için başlattıkları ilamsız takibe itiraz ettiği ileri sürülerek açılan itirazın iptali davasında alacak miktarı kadar ihtiyati haciz kararı verilmesini talep etmiştir. İİK'nın 257/1. maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı ihtiyati haciz talebinde bulunabilir. İİK'nın 258/1. maddesinin 2. cümlesine göre: "İhtiyati haciz kararı verilebilmesi için alacaklı, alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecburdur." Bu madde uyarınca İhtiyati haciz talep eden, İİK'nın 257/1. maddesi kapsamında bir para borcunun alacaklısı olduğunu, borcun rehinle temin edilmediğini ve borcun vadesinin gelmiş olduğunu yaklaşık olarak mahkemeye kanaat getirecek tarzda ispat etmek durumundadır. İhtiyati haciz kararı verilebilmesi için muaccel bir para alacağının bulunması ön koşuldur.
@@ -94,6 +108,8 @@ Varlığı ihtilaflı ve tespite muhtaç olan bir alacak talebi yönünden ortad
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 16. Asliye Ticaret Mahkemesi'nin 07/11/2024 Tarih, 2024/645 Esas sayılı ara kararının HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "İhtiyati haciz talebinin kabulüne; 443.878 …
 
 ## İstanbul BAM 13. HD 2025/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118913900)
 
 Mahkemece taraf deliller toplanmış, kira sözleşmesi, mal teslim ve kabul tutanağı, takip dosyası, fatura, tarafların ba-bs formları, davacının hesap mutabakat talebi, davalının mutabık olunmadığına yönelik cevabı, faturanın iade edildiğine dair noter ihtarı dosya arasına alınmış, taraf defterleri üzerinde bilirkişi incelemesi yaptırılmış; taraflar arasında faturaya ce cari hesaba dayalı ticari ilişki bulunduğu, dava konusu faturanın davalıya tebliğ edildiği, faturanın mükerrer kesildiği açıklaması ile itiraza edilerek iade edildiği, fatura konusu malın alınmadığına dair itiraz bulunmadığı, davalının makine kabul ve teslim tesellüm tutanağı karşılığında fatura konusu malları almadığına dair savunma ve ispatta bulunmadığı, davacı tarafın dava konusu menkul malların satılmasına ilişkin düzenlenen faturalardan dolayı davalı şirketten alacaklı olduğunu ispat ettiği gerekçeleri ile davanın kabulüne karar verilmiştir.
 Davalı tarafından ileri sürülen istinaf sebepleri; görevli mahkemenin Sulh Hukuk Mahkemesi olduğu, davalının taraf olmadığı kira sözleşmesi bakımından husumetinin bulunmadığı, mal teslim ve kabul tutanağında ismi yer alan ...'ın davalı şirketi temsil ve ilzama yetkili olmadığı gibi, davalı çalışanı da olmadığı, bu konuda araştırma yapılması taleplerinin değerlendirilmediği, bu tutanağın davalıya karşı ileri sürülemeyeceği, inkar tazminatı koşullarının oluşmadığı, davanın reddi gerektiği yönündedir. Dava konusu takip dosyası kapsamından, davacının davalı aleyhine 07/07/2021 tarihli satış faturasına dayalı olarak, 37.878,00-TL'nin tahsili amacıyla ilamsız takip başlattığı, davalının takibe yasal sürede hem yetki hem de borç yönünden itirazda bulunulduğu, duran takibe karşı hak düşürücü süre içerisinde eldeki itirazın iptali davasının açıldığı anlaşılmıştır.
@@ -109,6 +125,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## İstanbul BAM 15. HD 2025/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115874800)
+
 Noterliği ... yevmiye nolu 14/01/2024 tarihli ihtarnamesi ile gönderilen 29/12/2023 tarih ve ... nolu fatura bedeline ilişkin takip dayanağı belgenin borcun sebebi olarak gösterilen faturadan farklı olduğu, icra takibinde borcun sebebi olarak belirtilen belgelere; itirazın iptali davalarındaki takibe sıkı sıkıya bağlılık ilkesinden hareketle, iş bu belgeler dışında takip dayanağı olarak yeni bir borç sebebi oluşturulamayacağı için davacı tarafından başlatılan usule uygun bir icra takibi bulunmadığından; davalının icra takibinin yetkisine ve mahkememize yönelik yetki itirazı hususları incelenmediği gerekçesi ile; davacı tarafından davalı aleyhine yapılmış geçerli bir takip olmadığından davanın hmk 114/2 md ve 115/2 maddesi uyarınca usulden reddine karar verilmiştir.Davacı vekili istinaf dilekçesi ile; dava şartlarında bir noksanlık bulunmadığını, sadece fatura numaralarının tutmamasına dayanıldığını, davacının e fatura ve e arşiv fatura düzeni ile tam tasdik mali müşavir ile çalıştığını, sisteme düşen faturanın 8 gün içinde iade edilmez ya da itiraz edilmez ise geçerlilik kazandığını, ekte kesilen tüm faturaların mevcut olduğunu, incelendiğinde hepsinin birbirinin aynı olduğunun
 görüleceğini, numaralar değişse de faturalar sadece yan yana konarak bile içeriğinin aynı olduğunun ve fatura numarası dışında tek bir kalemde bile farklılık olmadığının görüleceğini, fatura numarası değişiminin sistematik imkansızlıktan kaynaklandığını, kararın bu şekilde onanmasının durumdan kötü niyetle faydalanmaya, ticari ilişkilerin yıpranmasına, kanun boşluğundan haksız fayda sağlamaya sebebiyet vereceğini belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur .Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 
@@ -118,6 +136,8 @@ Bu durumda dava dilekçesi ve ön inceleme celsesine göre davacı yanın itiraz
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ'nin 15/05/2024 tarih, 2024/163 Esas, 2024/325 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122701700)
 
 Davacı; Bankanın kredili müşterilerinden olan dava dışı ... İnşaat Tur. Tic. ve San.
 
@@ -143,6 +163,8 @@ Tarafların istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ay
 
 ## İstanbul BAM 13. HD 2025/78 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117863600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/07/2024 tarih ve 2024/52 Esas- 2024/541 Karar sayılı kararında;"Dava, İİK m.67 kapsamında itirazın iptali davasıdır.Davalı vekili tarafından sunulan08/07/2024 tarihli dilekçe ile geldikleri noktada müvekkili şirketi ile davacı şirketi arasında 05/06/2024 tarihli ibraname ve sulh protokolü imzalandığını, davanın sulh ve feragat nedeniyle konusuz kaldığına ve karar verilmesine yer olmadığına, yargılama gideri ve vekalet ücretinin davacı üzerine bırakılmasına karar verilmesini talep etmiştir.Davacı vekili 16/07/2024 tarihli duruşmaya katılarak: " Sulh protokolüne bir diyeceğimiz yoktur, ancak vekalet ücreti talebimiz bulunmaktadır, davanın kabulüne karar verilsin.
 
 …
@@ -155,6 +177,8 @@ Asliye Ticaret Mahkemesi 2024/52 Esas sayılı dosyada görülen itirazın iptal
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KISMEN KABULÜ ile; İstanbul 1. Asliye Ticaret Mahkemesi'nin 16/07/2024 tarih ve 2024/52 Esas 2024/541 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2024/3381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095504600)
 
 Ancak mahkemece davalının fatura borçlarını süresi içinde ödemediği hususu dikkate alınmamıştır.Nitekim 12/12/2016 tarihli taahhüdün 3.1.15 nolu maddesinde “... işbu taahhütnamede belirtilen taahhütlerimizden bir ya da birden fazlasını kısmen ya da tamamen yerine getirmediğimizin/aykırı davrandığımızın ... tarafından tespiti durumunda, ...’in işbu taahhütname konusu servislerden birini ya da birden fazlasını durdurma hakkının olduğunu ve bu durumda, ...’in tarafımıza karşı her ne ad altında olursa olsun herhangi bir tazmin yükümlülüğü altına girmeyeceğini, servisler durdurulsun ya da durdurulmasın ...’in uğrayacağı tüm zarar ve ziyanı tazmin edeceğimizi …
 

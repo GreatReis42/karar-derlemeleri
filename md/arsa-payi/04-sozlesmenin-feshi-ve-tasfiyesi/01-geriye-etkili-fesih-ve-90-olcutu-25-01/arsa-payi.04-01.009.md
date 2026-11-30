@@ -87,7 +87,7 @@ SONUÇ:Yukarıda 1. bendde yazılı nedenlerle davacıların, davalı ...’e y�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853995900)
 
-Davacı İdris Niyazi Kıranoğlu davasında, Edremit 1. Noterliğince düzenleme şeklinde yapılan 17.02.1995 tarih ve 2951 yevmiye numaralı sözleşmenin geriye dönük olarak feshine ve 126.320,00 TL gecikme tazminatının davalı kooperatiften tahsiline karar verilmesini istemiş; davacı ...
+Davacı ... davasında, Edremit 1. Noterliğince düzenleme şeklinde yapılan 17.02.1995 tarih ve 2951 yevmiye numaralı sözleşmenin geriye dönük olarak feshine ve 126.320,00 TL gecikme tazminatının davalı kooperatiften tahsiline karar verilmesini istemiş; davacı ...
 
 …
 
@@ -96,7 +96,7 @@ Sözleşme konusu inşaatların tamamlanmış olduğunun tespiti halinde, arsa s
 
 Mahkemece, sözleşmenin ileriye etkili olarak feshine karar verildiği halde, davacı arsa sahibinin gerçekleşmiş ise olumlu zarar kapsamında gecikme tazminatının talep ve dava edebileceğinin mahkemece gözetilmemiş olması doğru olmamıştır. Yanlar arasındaki arsa payı karşılığı inşaat sözleşmesinin (7.) maddesindeki düzenleme, niteliğince “ceza koşulu” olmayıp “olumlu zarar” kapsamında gecikme tazminatıdır. Yukarıda da açıklandığı üzere, sözleşmenin ileriye etkili sonuç doğuracak şekilde feshine karar verilmesi gerektiğinde ise, dava konusu gecikme tazminatının istenebilir olup olmadığının ve istenebilir ise hak edilen tutarının mahkemece araştırılıp tespiti gerekmektedir. Bu hususlar gözetilmeden, arsa sahibinin gecikme tazminatının tahsili isteminin reddine karar verilmesi doğru değildir. Kararın bu sebeple davacı-k.davalı arsa sahibi yararına bozulması gerekmiştir.
 
-SONUÇ:Yukarıda (1.) bendde belirtilen nedenle taraf vekillerinin sair temyiz itirazlarının reddine, (2.) bendde gösterilen sebeple kararın taraflar yararına; (3.) bendde açıklanan sebeple de davacı-k.davalı arsa sahibi İdris Niyazi Kıranoğlu mirasçıları yararına BOZULMASINA …
+SONUÇ:Yukarıda (1.) bendde belirtilen nedenle taraf vekillerinin sair temyiz itirazlarının reddine, (2.) bendde gösterilen sebeple kararın taraflar yararına; (3.) bendde açıklanan sebeple de davacı-k.davalı arsa sahibi ... mirasçıları yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/4899 K.
 

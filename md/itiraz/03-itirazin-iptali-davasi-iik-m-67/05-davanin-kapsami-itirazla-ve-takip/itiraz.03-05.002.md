@@ -56,6 +56,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207932900)
+
 Davacı vekili; davalının, 1937/1997 hissesine malik olduğu 120 parsel numaralı taşınmazla ilgili davalar açılması için davacıya 17.10.2011 tarihli vekaletname verdiğini, taraflar arasında 02.11.2011 tarihli avukatlık ücret sözleşmesi imzalandığını, sözleşmeye istinaden davacının, Kayseri 1. Asliye Hukuk Mahkemesi 2012/66 E., 2013/144 K., Kayseri 1. İdare Mahkemesi 2013/985 E., 2015/1390 K.
 
 …
@@ -73,6 +75,8 @@ Mahkeme kararının, gerekçesinin yukarıda açıklanan şekilde değerlendiril
 
 ## Yargıtay 3. HD 2026/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201190800)
+
 Davacı-birleşen davada davalı vekili; davalı avukatın haklı olarak azledildiğini, 1136 sayılı Kanun'un 174. maddesi gereği vekalet ücretine hak kazanamayacağını, bu nedenle asıl davanın kabulü ile birleşen davanın reddi gerektiğini ileri sürerek kararın bozulmasını talep etmiştir.
 
 …
@@ -85,6 +89,8 @@ Kamu düzeni yönünden re'sen yapılan inceleme sonucu; Mahkemece birleşen dav
 
 ## Yargıtay 4. HD 2025/12537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184959600)
+
 Birleşen Besni 2.Asliye Hukuk Mahkemesi 'nin 2013/396 Esas sayılı itirazın iptali davasına konu ... İcra Müdülüğü'nün 2013/427 E sayılı dosyasından başlatılan icra takibinde takip miktarı 22.940,00 TL olup Bölge Adliye Mahkemesince 4.588,00 TL icra inkar tazminatına hükmedildiği, Birleşen Besni 2. Asliye Hukuk Mahkemesi'nin 2014/270 Esas sayılı itirazın iptali davasına konu .... İcra Müdürlüğü'nün 2014/365 E. sayılı dosyasından başlatılan icra takibinde takip miktarı 17.315,00 TL olup Bölge Adliye Mahkemesince 3.463,00 TL icra inkar tazminatına hükmedildiği gözetildiğinde, her iki birleşen davada davalı vekilinin temyize konu ettiği miktarlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 362 nci maddesinin birinci fıkrasının (a) bendi gereğince Bölge Adliye Mahkemesi karar tarihi (16.09.2021) itibariyle Bölge Adliye Mahkemeleri tarafından verilen kararın kesinlik sınırı olan 78.630,00 TL'nin altında kaldığı anlaşılmıştır.
 
 …
@@ -92,6 +98,8 @@ Birleşen Besni 2.Asliye Hukuk Mahkemesi 'nin 2013/396 Esas sayılı itirazın i
 Davalı vekilinin asıl davaya yönelik yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan karanın ONANMASINA …
 
 ## Yargıtay 9. HD 2025/10209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193787600)
 
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; müvekkilinin davalının alt ... nezdinde 18.09.2002-26.08.2022 tarihleri arasında temizlik personeli olarak çalıştığını, iş sözleşmesinin emeklilik nedeniyle feshedildiğini, son ücretinin 6.070,84 TL olduğunu, yol ve yemeğin işveren tarafından karşılandığını, müvekkilinin ödenmeyen başkaca işçilik alacaklarının da bulunduğunu, kıdem tazminatına ilişkin olarak davalı aleyhine başlatılan ... . İcra Müdürlüğünün 2022/18273 Esas sayılı takip dosyasına davalı tarafça haksız şekilde itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini; davalı aleyhine takip miktarının %20’sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -109,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 11. HD 2025/6294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177274600)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile dava dışı asıl borçlu ...Ltd. Şti. arasında Genel Nakdi ve Gayri Nakdi Kredi sözleşmesi imzalandığını, bu sözleşmeleri davacı ...'ın müşterek borçlu müteselsil kefil sıfatı ile imzaladığını, borcun ödenmemesi üzerine hesabın kat edildiğini ve icra takibi başlatıldığını, davalının itirazı üzerine takibin durdurulmasına karar verildiğini, davalının itirazının haksız ve hukuka aykırı olduğunu ileri sürerek davalının icra dosyasına itirazlarının iptali ile takibin devamına ve davalının takip miktarının %20'sinden aşağı olmamak üzere icra inkâr tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -125,9 +135,13 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 3. HD 2025/6143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190299200)
+
 Dosya içeriğine göre; davaya konu Büyükçekmece 2. İcra Müdürlüğünün 2017/1875 sayılı takip alacağının 236.951,66 TL olduğu, davanı öncelikle, davacı vekilince fazlaya dair hakları saklı kalmak kaydıyla takip talebine yapılan itirazın şimdilik 20.000,00 TL'lik kısmına yönelik itirazın iptaline karar verilmesini talep ettiği, 29.06.2017 tarihli ıslah dilekçesi ile talebini 216.951,66 TL arttırarak 236.951,66 TL üzerinden itirazın iptali ve takibin tamamı üzerinden devamına ilişkin ıslah ettiklerini bildirdikleri ve harcını yatırdıkları görülmekle, hükme esas alınan 27.11.2023 tarihli bilirkişi raporunda, site yönetimine düşen değerin 39.948,64 TL olduğu, yüklenici inşaat firmasına düşen değerin ise 136.666,37 TL olabileceği değerlendirilmekle, davada kabul edilen ve temyize konu edilen miktarın 136.666,37 TL olduğu anlaşılmış olup söz konusu miktar Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 544.000,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 3. HD 2025/5863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188871400)
 
 Davacı vekili; müvekkili ile davalı şirket arasında uzun yıllara dayanan vekalet ilişkisinin bulunduğunu, son olarak 12.06.2013 tarihinde bir yıl süreli olarak yenilenen vekaletnamenin herhangi bir kusuru olmaksızın davalı tarafından süre bitiminde yenilenmediği gibi müvekkilinin takip ettiği dosyalara muvafakati alınmaksızın başka avukatın vekil olarak tayin edildiğini, aralarında 10.01.2014 tarihinde bir yıl süreli imzalanan avukatlık hizmet sözleşmesinin de vekaletnamenin yenilenmemesi nedeniyle ifa edilemediğini, gönderilen ihtarnameye rağmen vekalet ücretlerinin ödenmediğini, takip edilen üç adet dosyadan hakedilen vekalet ücretlerinin tahsili amacıyla başlatılan icra takibinin davalının itirazı üzerine durduğunu, avukatlık hizmet sözleşmesinde ücrete ilişkin düzenlemelerin 1136 sayılı Avukatlık Kanunu ve Avukatlık Asgari Ücret Tarifesindeki düzenlemelere aykırı olması nedeniyle geçersiz olduğunu, kaldı ki icra takibine konu edilen dosyaların sözleşmenin imzalanması tarihinden önce üstlenildiğinden sözleşme hükümlerinin uygulanamayacağını ileri sürerek; takibe vaki itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini istemiş, 21.12.2022
 tarihli ıslah dilekçesi ile itirazın iptali davasının alacak davasına dönüştürüldüğü bildirilerek, dava değeri 57.915,59 TL'den 154.169,46 TL'ye artırılmıştır.
@@ -146,6 +160,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186719200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davadışı şirketle imzaladığı kredi sözleşmesinde davalının müşterek borçlu, müteselsil kefil olduğunu, kullandırılan kredilerin yapılan ihtara rağmen geri ödenmemesi üzerine davalı aleyhine icra takibi başlatıldığını, davalının takip konusu faiz alacağına ve faiz oranına itirazı üzerine takibin durduğunu, yapılan bu itirazın hukuki dayanaktan yoksun olduğunu ileri sürerek itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -161,6 +177,8 @@ HMK'nın "Taleple bağlılık ilkesi" kenar başlıklı 26. maddesinin birinci f
 V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bent uyarınca davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/4939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178051100)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki ticari ilişki kapsamında imzalanan 06.01.2009 protokol uyarınca müvekkili şirketçe tüm sözleşme yükümlülükleri yerine getirilmesine rağmen davalı şirketin edimlerini yerine getirmemesi üzerine fazlaya ilişkin haklar saklı tutulmak kaydıyla 100.000,00 TL alacağın tahsili talebiyle açılan dava sonunda, İstanbul 17. Asliye Ticaret Mahkemesinin 2011/156 E., 2012/104 K. sayılı kararıyla, davalının yükümlülüklerini davacıya nazaran 1.389.078,12 TL eksik yerine getirdiği, davacının davalıdan 1.389.078,12 TL alacağının bulunduğu ve ayrıca müvekkili şirketin İstanbul 12.
 
@@ -182,6 +200,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 1. HD 2025/4580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195012200)
+
 Davacı vekili dava dilekçesinde, davalı Banka tarafından ipotek borçlusu olarak kendisi ve yetkilisi olduğu Şirket aleyhine ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını, takip sonucunda 1 31... parsel sayılı taşınmazının diğer davalı ...′e ihale suretiyle satıldığını, ancak anılan takipte taşınmazın niteliğinin yanlış belirlendiğini ve kıymet takdirinin gerçeği yansıtmadığını, tescilin yolsuz olduğunu ileri sürerek tapu iptali-tescile karar verilmesini istemiş, yargılama aşamasında taşınmazın...........ya devredilmesi üzerine HMK’nın 125. maddesi gereği davasını davalı Bankaya karşı tazminat olarak devam ettirmiştir.
 
 …
@@ -198,6 +218,8 @@ Ankara Batı Cumhuriyet Başsavcılığının 2017/7122 soruşturma numaralı do
 Davalı ... vekilinin karar düzeltme isteğinin 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesi uyarınca kabulüne, Dairenin 30.05.2024 tarihli ve 2023/5831 Esas-2024/4019 Karar sayılı onama kararının ortadan kaldırılmasına …
 
 ## Yargıtay 6. HD 2025/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200212900)
 
 Davacı yüklenici vekili asıl dava dilekçesinde özetle; taraflar arasındaki arsa payı karşılığı inşaat sözleşmesinin mahkeme kararı ile feshedildiğini, fesihte davacı yüklenicinin kusurunun bulunmadığını, yüklenicinin sözleşme feshine kadar birçok harcama yaptığını ve davalı arsa sahiplerinin bu harcamalardan sebepsiz zenginleştiğini belirterek şimdilik 100.000,00 TL’nin tahsiline karar verilmesini talep etmiş, 13.03.2024 tarihli talep artırım dilekçesi ile alacağını 145.347,98 TL’ye çıkarmıştır.
 
@@ -217,6 +239,8 @@ Karşı davaya ilişkin kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180444500)
+
 Davacı vekili; müvekkili ile davalı arasındaki ticari ilişkinin sona ermesine rağmen davalının bu ilişki dolayısıyla kendisine verilen paralarla ilgili olarak yaptığı harcamaları belgelendirmediği gibi paraları iade de etmediğini, bu nedenle hakkında ilamsız icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla Ordu İcra Dairesinin 2022/5636 E. sayısı takip dosyasındaki itirazının 1.000,00 TL’lik kısmının iptaline, alacağın %20’sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -228,6 +252,8 @@ Buna göre davacının sunduğu mutabakat ekstresinde yer alan tutar ile dekont 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159352900)
 
 Davacı vekili; müvekkili ile davalıların murisi ... arasında 25.11.2019 tarihli Gayrimenkul Harici Satım ve Zilyetlik Devir Sözleşmesinin akdedildiğini, sözleşme gereği davalıların murisinin ... Merkez Mahallesi 4 ada 1993 parsel üzerindeki işyerlerini toplamda 330.000,00 TL bedelle yine ...
 

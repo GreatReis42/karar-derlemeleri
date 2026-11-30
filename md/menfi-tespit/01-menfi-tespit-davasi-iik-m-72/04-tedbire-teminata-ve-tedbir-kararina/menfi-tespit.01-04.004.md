@@ -72,6 +72,8 @@ Bu durumda davacı borçlunun tedbir talebinin kabul edilmesi ve davalı vekilin
 
 ## Sakarya BAM 7. HD 2026/829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207700300)
+
 İlk derece mahkemesince 19/11/2025 tarihli ek karar ile; "... Mahkememizin 20/10/2025 tarihli 2025/418 D.iş 2025/419 karar sayılı ihtiyati tedbir kararına ... vekilince yapılan itirazların reddine,..." şeklinde hüküm kurulmuştur.
 
 …
@@ -110,6 +112,8 @@ Somut uyuşmazlıkta; dava takipten sonra açılan menfi tespit davası olup bu 
 
 ## İstanbul BAM 16. HD 2026/636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203593300)
+
 Davalı vekili Av. ... dosyaya sunduğu 23/12/2024 tarihli dilekçesi ile, asıl davada davacı ... ile anlaşmaya varmaları nedeniyle asıl davayla ilgili istinaf talebinden feragat ettiğini beyan etmiş, dosyada mevcut Manavgat 2. Noterliğinin 23/01/2024 tarihli, ...
 
 …
@@ -122,6 +126,8 @@ mahkumiyetlerine karar verildiği, kararın istinaf edilmesi üzerine İstanbul 
 Birleşen davada davalı ... vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200721200)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " , ...İhtiyati tedbir talep eden tarafından sunulan talep dilekçesi ve ekleri ile tüm dosya kapsamı mahkememizce incelendiğinde; davacı iddialarının yargılama sürecinde incelenecek olması, davacı tarafça sunulan deliller, tedbir kararının uygulanmaması halinde davacının iş bu dava sonunda haklı çıkması halinde ödenen bedelin geri ödenmek zorunda kalınacağı, bu durumda yeni hukuki işlemler gerçekleştirilmek üzere yeni iş yükünün doğacağı, öte yandan miktar itibariyle davacının telafisi imkansız zarara uğrayabileceği, belirlenen teminat miktarı ile davalının var ise alacağına kavuşmamasından doğan zararlarının garanti altına alınacağı, tedbirde paraya bloke konulmasına karar verildiğinden doğması ihtimali bulunan alacağın da garanti altına alındığı değerlendirilerek davalı vekilinin tedbire yaptığı itirazın reddine," karar verilmiştir.Bu karara karşı ihtiyati tedbire itiraz eden vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -137,6 +143,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 Davalı vekilinin ihtiyati tedbire itirazının KABULÜ ile, İstanbul 21. Asliye Ticaret Mahkemesi'nin 2025/912 Esas sayılı dosyası üzerinden 10/12/2025 tarihli ara karar ile verilen ihtiyati tedbir kararının tüm neticeleri ile birlikte KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2026/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196150300)
 
 Davacı vekili tarafından sunulan dava dilekçesinde Davalı ile davacılardan İdealist.... A.Ş. arasında 30.05.2024 imza tarihli bir sözleşme imzalandığı ve bu sözleşmenin Kadıköy 19. Noterliğinin 25.04.2025 tarih ve ... yevmiye numaralı ihtarnamesiyle feshedildiği, ancak bu sözleşmeye dayalı olarak 138.412,00 TL bedelli ve 15.05.2025 tarihli e fatura tanzim edildiği ve davacılar aleyhine İstanbul 1.
 
@@ -154,6 +162,8 @@ Yukarıda açıklandığı üzere, İcra İflas Kanunu’nun 72/3 maddesi uyarı
 
 ## Ankara BAM 27. HD 2026/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196316600)
+
 Davacı vekili: Tarafların Hınıs Başköy Sulaması ve İnşaatı Uygulaması işi kapsamında yapılması gereken Acar Tüneli Sondaj işi konusunda sözlü olarak anlaştıklarını, müvekkili şirketin anlaşma doğrultusunda tek sorumluluğunun kuyuları açmak olduğunu, müvekkilinin işi tamamlayıp davalıya teslim ettiğini, davalının hiç bir itirazda bulunmayıp işin tam ve eksiksiz teslim edildiğini kabul ettiğini, müvekkilinin davalıya hiç bir borcu bulunmadığını belirterek yargılama aşamasında yapılacak keşif ve bilirkişi incelemesinden sonra dava değerini artırmak kaydıyla, Ankara 3. Genel İcra Dairesi'nin 2025/55932 sayılı icra dosyasına ilişkin olarak şimdilik 500,00 TL miktar üzerinden davalıya borçlu olmadığının tespitine ve takibin bu şekilde iptaline, müvekkili şirketten Ankara 3.
 
 …
@@ -170,6 +180,8 @@ Ankara 2. Asliye Ticaret Mahkemesi'nin 16.01.2026 tarih, 2025/760 Esas sayılı 
 
 ## İstanbul BAM 44. HD 2026/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194229700)
+
 Davacı vekili istinafa cevap dilekçesinde özetle; Yerel mahkemenin bölge adliye mahkemelerinin verdiği kaldırma kararlarına direnme yetkisi bulunmadığını, bu karara karşı istinaf yoluna başvurulabilmesinin de mümkün olmadığını, İstinaf mahkemesi kararında, gerekçe olarak İİK 72 inci madde hükmü değil, HMK 208 inci madde hükmü dayanak alındığını, dosyaya mübrez raporlarda sahtecilik aşikar olduğundan, istinaf mahkemesinin kaldırma kararı doğrultusunda verilen istinaf konusu kararın hukuka uygun olduğunu, hukuk hakiminin ceza hakiminin verdiği beraat kararıyla dahi bağlı olmadığını, teminat gösterip göstermemenin, doğrudan adli yardım hususuna ilişkin yasal düzenlemelerden ileri geldiğini, davalı senet üzerindeki imzanın sözde Müvekkiline ait olduğunu savunurken, dosyaya eklediği grafoloji raporunda dahi senedin "sahte belge niteliğinde olduğu" tespiti yer aldığını, davalı taraf banka kayıtlarına dayanmakta ise de, bu delili yasal süresi içinde cevap dilekçesinde bildirmediğinden, bu delile dayalı iddialar "iddia ve savunmanın genişletilmesi yasağı" kapsamında dinlenemeyeceğini, davalının istinaf itirazlarının reddine karar verilmesini talep etmiştir.
 
 …
@@ -184,6 +196,8 @@ Adli yardımdan yararlanan kimsenin teminat göstermesi gerekmez.'' şeklindeki 
 Usûl ve yasaya uygun İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 28/11/2025 tarih ve 2025/717 E, sayılı ara kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190557700)
 
 Davacı vekili Av. ... 05/11/2025 tarihli dilekçesinde özetle; taraflarından 06.03.2025 Tarihli oturumda verilen, lehtara ait 1.cirantanın sahte olduğuna ilişkin İhtiyati Tedbir verilmesi taleplerinin reddedilmesi üzerine bu celsede verilen red kararı taraflarından İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesi nezdinde itirazları üzerine incelendiğini, 44.
 

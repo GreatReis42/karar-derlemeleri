@@ -25,6 +25,8 @@ Başvuru kararında özetle itiraz konusu kuralla birinci ve ikinci haciz ihbarn
 
 ## Yargıtay HGK 2023/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909139400)
+
 Davacı vekili; Antalya 7. İcra Müdürlüğünün 2011/10029 Esas sayılı dosyası ile dava dışı Baştok Turz. Nak.
 
 …
@@ -42,6 +44,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2022/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791583500)
+
 Üçüncü kişi yedi gün içinde birinci haciz ihbarnamesine itiraz ederse ikinci haciz ihbarnamesi gönderilemez. Üçüncü kişi birinci haciz ihbarnamesine itiraz etmemiş olsa bile kendisine gönderilen ikinci haciz ihbarnamesine yedi gün içinde itiraz edebilir. Bu durumda da üçüncü haciz ihbarnamesi gönderilemez. Üçüncü kişi birinci veya ikinci haciz ihbarnamesine itiraz ederse, istenen paranın üçüncü kişinin elinde (veya borçluya ait) sayılmasına imkân yoktur. Ancak, üçüncü kişi gerçeğe aykırı olarak itirazda bulunmuşsa, alacaklı icra mahkemesinde ceza davası açıp, üçüncü kişinin verdiği cevabın gerçeğe aykırı olduğunu ispat ederek, üçüncü kişinin cezalandırılmasını (İİK m. 338/1) ve tazminata mahkûm edilmesini isteyebilir (İİK m. 89/4).
 
 …
@@ -49,6 +53,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 Şikâyetçi üçüncü kişi vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115586200)
 
 Mahkemece verilen 29.01.2013 günlü direnme kararı davacıya (gerekçeli karar üzerine şerh verilmek suretiyle) 20.06.2013 günü tebliğ edilmiş ve davacı vekilince on beş günlük yasal süre içinde, 04.07.2013 günlü dilekçe ile temyiz yoluna başvurulmuştur. Yerel mahkemece 19.09.2013 günlü kararla, süresinde olmayan temyiz isteminin reddine karar verilmiş; davacı yanca bu karar da temyiz edilmiştir.
 
@@ -97,6 +103,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205045200)
+
 Davacı vekili; müvekkili alehine 03.02.2023 tarihinde İstanbul Anadolu 24. İcra Dairesinin 2021/12257 Esas sayılı dosyasından 3. haciz ihbarnamesi gönderildiğini, bu ihbarname uyarınca müvekkilinin zimmetinde borç olduğunun kabul edildiğini, işbu ihbarnamenin hukuka aykırı olduğunu, zira müvekkilinin borçlu ve alacaklı tarafla herhangi bir ticari ilişkisinin bulunmadığını, yine taraflara karşı bir borcunun da olmadığını, müvekkilinin birinci ve ikinci haciz ihbarnamelerinden haberdar olmadığını ileri sürerek; müvekkilinin davalılara borçlu olmadığının 2004 sayılı İcra ve İflas Kanununun (2004 sayılı Kanun) 89/3 maddesi uyarınca tespitine, İstanbul Anadolu 24. İcra Dairesinin 2021/12257 Esas sayılı icra dosyasının iptaline ve davalılar aleyhine kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -113,6 +121,8 @@ ispatlanamadığından istinaf başvurusunun esastan reddine karar verilmiş; ka
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184441900)
 
 Davacı vekili; davalının dava dışı borçlusu aleyhine başlattığı icra takibi dolayısıyla müvekkiline 22.06.2023 tarihinde 89/1 haciz ihbarnamesinin gönderildiğini, söz konusu tebligatın müvekkiline ulaşamadığından iade edildiğini, bunun üzerine davalı alacaklının talebi ile 26.07.2023 tarihinde müvekkiline İİK'nun 89/1 haciz ihbarnamesinin Tebligat Kanunu m.21/2'ye göre tebliğe çıkarıldığını, söz konusu tebligatın 01.08.2023 tarihininde adres araştırması yapılmadan, en yakın komşuya haber verilmeden, haber alma kağıdı müvekkilinin kapısına yapıştırılmadan, usulsüz olarak muhtara yapıldığını, müvekkilinin 18.10.2023 tarihinde tebligattan haberinin olduğunu, akabinde gönderilen 89/2 ve 89/3 haciz ihbarlarının da usulsüz olduğunu ileri sürerek müvekkilinin davalıya ve icra dosyası borçlusu dava dışı ..'e karşı borcunun bulunmadığını belirterek, davaya konu 2021/885 Esas sayılı dosyasında dava dışı borçlu ..'e borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -131,6 +141,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159159400)
+
 Davacı vekili; davacıya üçüncü haciz ihbarnamesinin gönderildiğini, davacının takip borçlularına hiçbir borcu bulunmadığını, bu durumun resmi ve özel kayıtlar ile sabit olduğunu, takibe dayanak kararın kaldırıldığını ileri sürerek; borçlu olmadığının tespitini ve kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -147,6 +159,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2025/684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120059000)
+
 İcra İflas Kanunu'nun 89/4. maddesinde; “Üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini icra mahkemesinde ispat ederek üçüncü şahsın 338. maddenin birinci fıkrası hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. İcra mahkemesi, tazminat hakkındaki davayı genel hükümlere göre halleder." hükmü düzenlenmiş olup, mahkemece ihbarnamenin tebliğ tarihi itibariyle, borçlunun, üçüncü kişiden istenebilir, kesin nitelikte bir alacağının mevcut olup olmadığı genel hükümler çerçevesinde belirlenir, diğer bir ifade ile anılan maddeye göre tazminata ve cezalandırmaya hükmedilebilmesi için, borçlunun, haciz ihbarnamesinin üçüncü kişiye tebliği tarihi itibariyle, üçüncü kişi nezdinde kesinleşmiş, İİK.’nun 89/1. maddesi kapsamında haczedilebilecek muaccel bir alacağının bulunması zorunludur.
 
 …
@@ -154,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 Bozmayı gerektirmiş ve davalı sanık vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096457200)
 
 Davacı vekili; Konya 6. İcra Müdürlüğünün 2011/7782 Esas sayılı dosyası ile alacaklı davalı ... tarafından borçlu ...'e karşı icra takibi başlatıldığını, alacaklı/davalı vekilinin talebi üzerine müvekkiline İİK 89. maddesi gereğince birinci, ikinci ve üçüncü haciz ihbarnamelerinin gönderildiğini, ancak müvekkilinin icra dosyasının borçlusu ...'e borcu bulunmadığını belirterek icra dosyasındaki borçluya herhangi bir borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -167,7 +183,7 @@ Mahkemece 18.11.2015 tarihli, 2014/267 E., 2015/376 K. Sayılı kararıyla, dava
 
 …
 
-Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesine, yukarıda yer verilen hukuk kurallarına göre, mahkemece bozma ilamına uyularak bozma doğrultusunda inceleme yapıldığı, İİK'nın 89/3 üncü maddesinden kaynaklanan menfi tespit davalarında ispat yükü davacı üzerinde olmakla birlikte, davacının ispat faaliyetini yerine getirebilmesi için dosya alacaklısı/davalının dosya borçlusunun üçüncü kişi/davacıdan neden alacaklı olduğu hususunu açıklaması gerektiği, bozma üzerine bu hususta açıklamada bulunması için muhtıra tebliğ edilen davalı vekilinin muhtıraya cevaben verdiği 09.12.2022 tarihli dilekçesinde "...Ne var ki aynı konu Yargıtay bozma öncesi de gündeme gelmiş müvekkil asil Konya 4. Asliye Hukuk Mahkemesinin 2018/249 Talimat sayılı dosyasında beyanda ve açıklamada bulunmuş, müvekkil açıklamasında aynen; " Davacının takip borçlusu Hakkı Akgülle bir borcu var mıdır yok mudur bilmiyorum. Bilecek durumda da değilim. Ben sadece davacının ...'e borcu olduğunu duyduğum için haciz ihbarnamelerini gönderdiğim..." şeklindedir.
+Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesine, yukarıda yer verilen hukuk kurallarına göre, mahkemece bozma ilamına uyularak bozma doğrultusunda inceleme yapıldığı, İİK'nın 89/3 üncü maddesinden kaynaklanan menfi tespit davalarında ispat yükü davacı üzerinde olmakla birlikte, davacının ispat faaliyetini yerine getirebilmesi için dosya alacaklısı/davalının dosya borçlusunun üçüncü kişi/davacıdan neden alacaklı olduğu hususunu açıklaması gerektiği, bozma üzerine bu hususta açıklamada bulunması için muhtıra tebliğ edilen davalı vekilinin muhtıraya cevaben verdiği 09.12.2022 tarihli dilekçesinde "...Ne var ki aynı konu Yargıtay bozma öncesi de gündeme gelmiş müvekkil asil Konya 4. Asliye Hukuk Mahkemesinin 2018/249 Talimat sayılı dosyasında beyanda ve açıklamada bulunmuş, müvekkil açıklamasında aynen; " Davacının takip borçlusu ... bir borcu var mıdır yok mudur bilmiyorum. Bilecek durumda da değilim. Ben sadece davacının ...'e borcu olduğunu duyduğum için haciz ihbarnamelerini gönderdiğim..." şeklindedir.
 Açıklama da bu şekilde yenilenmiş veya yinelenmiştir." şeklinde beyanda bulunduğu anlaşılmakla davalı vekilinin temyiz itirazlarının reddi ile kararın onanması gerekmiştir.
 
 …
@@ -175,6 +191,8 @@ Açıklama da bu şekilde yenilenmiş veya yinelenmiştir." şeklinde beyanda bu
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092283000)
 
 Davacı vekili; davalı icra dosya alacaklısı talebiyle müvekkiline 89 uncu madde kapsamında haciz ihbarnameleri gönderildiğini, 65 yaşındaki müvekkilinin şehir dışında olduğundan ihbarnameleri tebliğ almadığını, alsa dahi herhangi bir borcu olmadığından endişe gütmediğini, nihayetinde tüm ihbarnameler muhtarlığa tebliğ olunarak yasal sürenin geçtiğini ve müvekkilinin malvarlığına haciz konulması ile dosyadan haberdar olduğunu, müvekkilinin emekli işçi olduğunu, hiçbir alacak-borç ilişkisi içerisinde yer almadığını, borçlulardan dava dışı Murat'ın müvekkilinin uzun süredir görüşmediği oğlu olduğunu, kendisine hiçbir borcu olmadığını, alacaklı davalının haksız menfaat temin gayretiyle ve oğlu için arada alacak-borç içerir bilgi ve belge olmamasına rağmen huzursuzluk vermek ve bu şekilde tahsilat yapabilmek gayesiyle haciz ihbarnamesiyle müvekkilini borçlandırdığını belirterek fazlaya dair hakları saklı kalmak kaydıyla müvekkilinin icra dosyasından borçlu olmadığının tespitine, müvekkilinin hacizleri sebebiyle dosyaya ödenen bedelin iadesine, kötü niyetli icra işlemlerinin iptaline, davalı/alacaklının %20 kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -196,6 +214,8 @@ Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 3. HD 2024/1750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086935100)
+
 Davacı vekili; davalının dava dışı ...
 
 …
@@ -212,6 +232,8 @@ Davalı vekili; müvekkilinin dava dışı şirketten olan alacaklarının tahsi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086843000)
 
 Davacı vekili; Ankara 5. İcra Müdürlüğünün 2016/4022 E. sayılı dosyasından müvekkiline haciz ihbarnameleri gönderildiğini, müvekkilinin davalıya hiçbir isim altında bir borcu bulunmadığını, asıl borçlu ...'in müvekkil plaza yönetiminin bir dönem yönetiminde bulunduğunu, yönetimde bulunduğu dönem içinde yönetim görevi sebebi ile bir ücret almadığı gibi site yönetimi ile başka bir ticari ilişkisinin de mevcut olmadığını, ticari bir alacak ve borç ilişkisi olmadığı halde yöneticiliğin banka hesaplarına haciz uygulanmasının kötü niyetli bir işlem olmasının yanında haksız ve sebepsiz zenginleşmeye neden olacağını ileri sürerek, davacı yöneticiliğin borçlu olmadığının tespiti ile sebepsiz zenginleşen davalılardan 211.151,80 TL'nin ödeme tarihinden itibaren işleyecek bankalar arasındaki en yüksek avans faizi ile tahsilini talep etmiştir.
 
@@ -230,6 +252,8 @@ Bölge Adliye Mahkemesi kararının hüküm fıkrasının 2 numaralı bendinin h
 
 ## Yargıtay 3. HD 2024/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076154000)
+
 Davacı vekili; davalı kurumun dava dışı şirketin borcu nedeniyle müvekkil şirkete haciz ihbarnamesi gönderdiğini, dava dışı şirkete herhangi bir borcunun bulunmadığını, aksine alacağının bulunduğunu ileri sürerek; haciz bildiriminin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -246,11 +270,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2023/6064 K.
 
-Davacı vekili dava dilekçesinde; davalı tarafından şirket çalışanı dava dışı Erkin Ersoy aleyhine İstanbul 34.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981926500)
+
+Davacı vekili dava dilekçesinde; davalı tarafından şirket çalışanı dava dışı ... aleyhine İstanbul 34.
 
 …
 
-Davalı vekili cevap dilekçesinde; davalı şirketin, dava dışı borçlu Erkin Ersoy aleyhine başlattığı icra takibinde davacıya 1 ve 2 nci haciz ihbarnameleri gönderildiğini, davacıya tebliğ edilen birinci ve ikinci haciz ihbarnamelerine itiraz edilmediğini, üçüncü haciz ihbarnamesine karşı ise huzurdaki davanın açıldığını, takip borçlusu Erkin Ersoy’un, davacı şirket çalışanı olduğunu, ticaret sicil kayıtlarına göre de takip borçlusu Erkin Ersoy'un, davacı şirketin yetkili müdürü olduğunu, bu bakımdan takip borçlusunun davacıdan ücret, prim, ikramiye gibi işçi alacakları veya taraflar arasında imzalanan sözleşme uyarınca diğer alacaklarının olması tabii olduğunu savunarak haksız ve hukuka aykırı davanın reddine, davacının 2004 sayılı İcra İflas Kanunu'nun (2004 sayılı Kanun) 89 uncu maddesinin üçüncü fıkrası uyarınca dava değerinin %20’sinden aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini istemiştir.
+Davalı vekili cevap dilekçesinde; davalı şirketin, dava dışı borçlu ... aleyhine başlattığı icra takibinde davacıya 1 ve 2 nci haciz ihbarnameleri gönderildiğini, davacıya tebliğ edilen birinci ve ikinci haciz ihbarnamelerine itiraz edilmediğini, üçüncü haciz ihbarnamesine karşı ise huzurdaki davanın açıldığını, takip borçlusu ...’un, davacı şirket çalışanı olduğunu, ticaret sicil kayıtlarına göre de takip borçlusu ...'un, davacı şirketin yetkili müdürü olduğunu, bu bakımdan takip borçlusunun davacıdan ücret, prim, ikramiye gibi işçi alacakları veya taraflar arasında imzalanan sözleşme uyarınca diğer alacaklarının olması tabii olduğunu savunarak haksız ve hukuka aykırı davanın reddine, davacının 2004 sayılı İcra İflas Kanunu'nun (2004 sayılı Kanun) 89 uncu maddesinin üçüncü fıkrası uyarınca dava değerinin %20’sinden aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini istemiştir.
 
 …
 
@@ -261,6 +287,8 @@ Davalı vekili cevap dilekçesinde; davalı şirketin, dava dışı borçlu Erki
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006393600)
 
 Davacı vekili; davalı ...'ın alacağı nedeniyle ... San. ve Tic. Ltd.
 
@@ -273,6 +301,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006371400)
 
 Davacılar vekili; davalının davacılardan ...'in eski gelini, ...'nin ise ağabeyinin eski eşi olduğunu, davalının eski eşi dava dışı ...hakkında ... 1.
 

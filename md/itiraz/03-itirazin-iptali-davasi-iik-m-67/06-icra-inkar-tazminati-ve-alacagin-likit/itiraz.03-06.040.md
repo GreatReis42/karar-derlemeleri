@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962345400)
+
 …
 
 : Dava; genel kredi sözleşmesinden kaynaklı başlatılan ilamsız icra takibine borçluların itirazının iptali davasıdır. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, davalı vekili tarafından yasal süresi içinde yukarıdaki nedenler ile istinaf kanun yoluna başvurulmuştur. İstinafa gelen uyuşmazlık temelde; çek depo bedeli istenilen bir kısım çekin iade edilip edilmediği, ve icra inkar tazminatına dayanak alacağın likit olup olmadığı noktasındadır. Davalılar haklarında İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile 861.911,46 TL asılı alacak, 29.100,73 TL faiz, 1.455,03 TL BSMV ve 665,97 TL masraf olmak üzere 893.133,19 TL nakdi alacağın tahsili ile birlikte 12 adet çek garanti bedeli 19.200,00 TL'nin depo edilmesi için takip başlatılmış borçluların itirazı takip durmuş ve eldeki itirazın iptali davası açılmıştır. Dosyada toplanan deliller ile alınan bilirkişi raporuna dayanılarak nakdi alacak ve çek depo bedeli yönünden ayrı ayrı hüküm kurulmuş ve nakdi alacak yönünden iptaline karar verilen miktar üzerinden davacı lehine icra inkar tazminatına hükmedilmiştir.
@@ -33,6 +35,8 @@ HÜKÜM: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalılar vekilinin
 
 ## İstanbul BAM 12. HD 2023/931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907328700)
+
 Türkiye Cumhuriyeti içinde merkez veya şubesi bulunmayan yabancı tacirler ad ve hesabına ülke içinde işlemlerde bulunanlar hakkında da olay tarihi itibariyle 6762 sayılı Kanun'nun 117/3 maddesi uyarınca Acentelik hükümlerinin uygulanması gerekir.Somut olayda ...'nun Davacı yabancı menşeili şirket için sürekli olarak ticari işletmesini ilgilendiren konularda aracılık ettiğini gösterir veya bedelde indirim yapabileceğine ilişkin özel ve yazılı izni bulunduğuna ilişkin somut delil bulunmadığı, yapılan işleme Davacının icazet verdiği kanıtlanamamış olmasına göre Davalı vekilinin dava dışı ...'nun acente olduğu ve onun aracılığıyla bedelde indirim yapıldığına yönelik istinaf sebebinin yerinde görülmemiştir. İİK’nın 67. maddesi uyarınca, itirazın iptali davasında borçlunun itirazında haksızlığının belirlenmesi ve alacağın likit olması halinde, istem varsa borçlu aleyhine icra inkar tazminatına hükmedilir. Likit bir alacaktan söz edilebilmesi için, ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi gerekmektedir.
 Bu kapsamda takip ve dava konusu alacak satım faturalarına dayalı likit nitelikde olduğundan,icra takip tarihinde yürürlükte bulunan İİK nın 67.maddesi uyarınca davacı yararına icra inkar tazminatına hükmedilmesinde bir isabetsizlik bulunmamaktadır.
 
@@ -41,6 +45,8 @@ Bu kapsamda takip ve dava konusu alacak satım faturalarına dayalı likit nitel
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2023/929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936248300)
 
 Kararın gerekçesi ile hüküm fıkrası ve kısa karar arasında çelişki yaratılması; yukarıda açıklanan ve Anayasa ile teminat altına alınan yargılamanın açıklığı, adil yargılanma hakkı prensibine ve kararların gerekçeli olması gerektiğine dair Anayasa ve yasa hükümlerine de açıkça aykırı olacaktır.
 Yukarıdaki açıklamalar ve Yargıtay kararları ışığında somut olay değerlendirildiğinde; davacı vekilince, dava dilekçesinde itirazın iptali, takibin devamı ve icra inkar tazminatı talep edildiği ve mahkemece kısa kararda " alacak niteliği itibariyle likit ve belirlenebilir olduğundan %20 oranında hesaplanan icra inkar tazminatı 5.650,00 TL'nin davalıdan alınarak davacıya ödenmesine," dendiği ve gerekçeli kararda " dava konusu alacağın önceden belirlenebilirlik, bilinebilirlik, hesap edilebilirlik vasfı ve dolayısıyla likit alacak niteliği taşıdığı, bu haliyle İİK'nın 67. maddesindeki koşullar gerçekleştiği görülmekle, davacının icra inkar tazminatı kabulü ile, alacağın % 20 si oranında icra inkar tazminatının davalıdan alınarak davacıya verilerek aşağıdaki şekilde hüküm tahsis edilmiştir." şeklinde açıklama yapıldığı halde hüküm kısmında icra inkar tazminatı ile ilgili hüküm oluşturulmadığı bunun da yukarıda açıklanan kanun maddeleri ile Yargıtay ve Anayasa Mahkemesi kararlarına aykırılık teşkil ettiği anlaşılmaktadır.
@@ -51,6 +57,8 @@ Bu durumda mahkemece Anayasa'nın 141. maddesinin 3. fıkrası ile ona koşut d�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 14. Asliye Ticaret Mahkemesi'nin 02/12/2019 tarih, 2017/641 Esas, 2019/1199 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906457700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... İstanbul 3.
 
@@ -69,6 +77,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarın
 
 ## İstanbul BAM 44. HD 2023/876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939588900)
+
 Ltd. Şti.’ne ve davaya konu .... adi ortaklığına ilişkin mutabakat formu yolladığı ve tarafların mutabık olduklarını, Bu tarihten sonra da taraflar herhangi bir ticari ilişki içerisine de girmediklerini, belirterek davanın reddini ve %20 kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir. İlk Derece Mahkemesince; "Davacı şirket ile davalı ...Tic Ltd Şti adi ortaklığı arasında 25.09.2012 tarihli Alt imtiyaz (Franchise) sözleşmesi imzalandığı davacının bilirkişi ... tarafından incelenen ve lehine delil olan ticari defterlerinden davalıdan 45.584,03 TL alacaklı olduğu , davalıların borca itiraz etmelerine rağmen, cari hesap nedeniyle, borçlu olmadığını yada borcu ödediğini ispat edecek belge ve delil sunmadığı sabittir.İspatlanan alacak nedeniyle; İstanbul .. . İcra müd ... sayılı takip dosyasında tahsilde tekerrür olmamak üzere 45.584,03 TL asıl alacak üzerinden itirazın iptaline takibin devamına ,45.584,03 TL alacağa takip tarihinden itibaren takip koşullarında yıllık %10,5 faiz yürütülmesine karar vermek gerekmiştir.
 Davacı alacağı likit nitelikte olup, davalının itirazında haksız bulunduğu anlaşıldığından İİK.nun 67/2. maddesi hükmü gereğince takdiren hüküm altına alınan miktarın % 20’si oranında icra inkar tazminatı ile sorumlu tutulması gerekmiş olup" İstanbul ... İcra müd ... sayılı takip dosyasında tahsilde tekerrür olmamak üzere 45.584,03 TL asıl alacak üzerinden itirazın iptaline takibin devamına 45.584,03 TL alacağa takip tarihinden itibaren takip koşullarında yıllık %10,5 faiz yürütülmesine ,45.584,03 TL 'nin %20 si oranında icra inkar tazminatının davacı lehine davalılardan tahsiline karar verilmiştir.Davalı ... Ltd.
 
@@ -77,6 +87,8 @@ Davacı alacağı likit nitelikte olup, davalının itirazında haksız bulundu�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalılar vekilinin istinaf isteminin KABULÜ ile,2- İstanbul 15. Asliye Ticaret Mahkemesi'nin 04/03/2019 tarih, 2017/6 E., 2019/227 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911639500)
 
 Bu nedenle mahkemece, davalı müflis şirket hakkında da maktu harç ve vekâlet ücretine hükmedilmesi gerekmektedir.İİK'nin 194. maddesine göre iflasın açılması ile, acele haller müstesna olmak üzere müflisin davacı ve davalı olduğu hukuk davaları durur ve ancak ikinci alacaklılar toplanmasından on gün sonra devam olunabilir. Bu nedenle dava baştan itibaren sıra cetveline itiraz niteliğindeki kayıt kabul davası olmadığından ve davalının yargılama devam ederken iflasına karar verilmesi nedeniyle kayıt kabul davasına dönüştüğü anlaşılmaktadır.İİK'nin 195. maddesi uyarınca, müflisin borçları iflas ile birlikte muaccel hale gelir ve iflasın açıldığı güne kadar işlemiş faiz ile takip masrafları asıl alacağa eklenir. Bununla birlikte anılan maddede takip masrafları arasında, tahsil harcı ile icra vekalet ücretine yer verilmiş değildir. İkinci alacaklılar toplantısında, itirazın iptali davasına konu alacak, masaya kabul edilirse, bu durumda itirazın iptali davasının konusuz kalacağını ve mahkemece konusuz kalan davada hüküm tesisine yer olmadığına karar verilmesi gerekeceği anlaşılmaktadır.
 Yargılamanın devamı sırasında davalı iflas idaresi vekilince 29/03/2017 havale tarihli yazılı beyanlarının iş bu nedenle ayrıca değerlendirilmesi gerekmektedir. Nitekim Yargıtay 23. Hukuk Dairesi'nin 2018/2450 E.
@@ -93,6 +105,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın isti
 
 ## İstanbul BAM 15. HD 2023/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916449100)
+
 Esas sayılı dosya üzerinden başlatılan haksız icra takibine davalı müvekkili tarafından süresi içinde itiraz edildiğini, davacının bu defa haksız iddialarını İstanbul 9 Asliye Ticaret Mahkemesi'nde açılan 2014/105 Esas sayılı itirazın iptali davası ile davalıya yönelttiğini, taraflar arasında akdedilmiş olan yüklenici sözleşmesi gereğince teminatların iadesi için kesin kabul işlemi yapılması gerektiğini, malzemelerin davalı müvekkili şirket tarafından karşılanmasına karşılık davacı şirketin hak edişlere yaklaşık %70 oranında iş artışı yansıtıldığını, tarafların karşılıklı mutabakatıyla alanında uzman bilirkişilerce yeniden kesin hesap bedeli tesbiti yapıldığını, yapılan uzman hesaplarına rağmen davacı tarafından onaysız olan 9 ve 10 numaralı hakediş raporlarının bu hesaplara uygun olarak düzenlenmediğini, davacı tarafından mutabakatın kabul edilmemesi nedeniyle mahkeme kanalıyla tespit yoluna başvurulması zarureti doğduğunu ve Kayseri Asliye Ticaret Mahkemesi'nde 2014/131 D.İş sayılı dosya ile sözleşme kapsamındaki işlerin hesaplanmasının talep edildiğini, dava konusu teminatlardan banka mektubunun vadesinin dolmuş olması sebebiyle söz konusu teminat mektubu bakımından işbu davanın
 konusuz kaldığını, davacının eldeki dava ile birlikte tazminat taleplerinin de reddini gerektiğini ve İstanbul 9.Asliye Ticaret Mahkemesi'nin 2014/105 esas sayılı dosyasının eldeki dava bakımından bekletici mesele yapılmasına karar verilmesi gerektiğini savunarak davanın reddine karar verilmesini istemiştir. Davacı vekili birleşen İstanbul 9.Asliye Ticaret Mahkemesi'nin 2014/105 Esas sayılı dosyasına verdiği 31/03/2014 tarihli dilekçesiyle, taraflar arasında imzalanan 09/06/2012 tarihli Yüklenici Sözleşmesi uyarınca müvekkili şirketin sözleşme uyarınca üstlendiği edimini eksiksiz yerine getirdiği halde davalı yanca 2013 yılı haziran ayından itibaren iş bedelinin ödenmediğini, bu nedenle fazlaya ilişkin haklarımız saklı kalmak kaydı ile davacının 556.758,36 TL alacağının tahsili için müvekkili tarafından davalı aleyhinde İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -104,6 +118,8 @@ Bankası Şişli Şubesi 04/09/2013 tarih ... nolu 200.000,00TL bedelli kesin te
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE, 2-İstanbul 10. Asliye Ticaret Mahkemesi'nin 23/11/2022 tarih, 2020/368 Esas, 2022/739 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2023/659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910760500)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava; taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için yapılan icra takibine vaki itirazın iptali, takibin devamı ve icra inkar tazminatı talebine ilişkin olup; mahkemece davanın kısmen kabulüne dair verilen karara karşı davalı vekilince istinaf talebinde bulunulmuştur. Davacı vekili, müvekkilinin, sözleşme konusu ... Projesi için kullanılacak profil, cam, kör kasa gibi malzemeler için, davalı şirkete 29/06/2015 tarihli fiyat teklifi sunduğunu, bu teklifin davalı şirketçe kabul edildiğini ve taraflar arasında 02/07/2015 tarihinde 931.340,40 TL bedelli anahtar teslimi götürü bedel sözleşmesi imzalandığını, sözleşme gereği müvekkilinin ... Mh., ... Cd., ... Sk., No...-... Kadıköy adresindeki ... konut inşaatı projesinin dış cephe doğramalarının montajı işini üstlendiğini, işin bedeli sözleşmenin 6.Maddesinde hükme bağlandığını, 265.000,00 Euro + KDV olmak üzere, 931.940,00 TL olarak belirlendiğini, (Kur 2,9803 TL), müvekkilinin ...
 Projesindeki yükümlülüklerini eksiksiz olarak yerine getirdiğini ve davalı şirketin de sözleşme bedelini taksitler halinde ödemeye devam ettiğini, sözleşmeye konu işin tesliminin ardından; davalı şirket yetkilisi ... tarafından 09/06/2016 tarihinde müvekkiline gönderilen e-postada; bakiye borcun ödenmeyeceğinin ifade edildiğini, bu mail üzerine yapılan görüşmelerde, müvekkili şirket yetkililerinin davalı şirketin iddialarını kabul etmediklerini, bu iddiaların taraflar arasındaki sözleşmeye uygun olmadığını, PVC doğrama işlerinde böyle bir hesaplama yapılamıyacağını, pencereleri oluşturan profillerin metre, camların metrekare ve aksesuarların adet olarak hesaplandığını, bu proje için özel olarak kaplattırılan profillerin başka bir iş için de kullanılamıyacağını bildirmiş olmasına rağmen, davalı şirketten olumlu bir sonuç alamadıklarını, nitekim müvekkili şirket tarafından 22/08/2006 tarihinde de sözleşmeye uygun şekilde 931.940,40 TL'lik fatura tanzim edilerek, davalı şirkete gönderildiğini, davalı şirketin bu faturaya Kadıköy ...
@@ -117,6 +133,8 @@ Davalı vekili, davacının taraflar arasında imzalanan sözleşme gereğince s
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 17/10/2019 tarih, 2017/1018 Esas, 2019/1053 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 5. HD 2023/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882312900)
 
 İlk derece mahkemesince; Davacı tarafından davalı aleyhine açılan davanın kısmen kabulüne, sabit olan 21.156,98 TL asıl alacak, 175,94 TL %18 KDV, 977,44 TL gecikme zammı üzerinden toplam 22.310,36 TL alacak bedeline ve bu bedele isabet eden takip giderleriyle davalıdan alınıp davacıya verilmek üzere borçlu davalının Adana 8.
 

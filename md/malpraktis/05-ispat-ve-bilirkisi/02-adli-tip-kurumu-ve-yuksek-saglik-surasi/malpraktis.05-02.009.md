@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/3419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063478000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ bildirim yapılmayışının da sigortalının ihmali davranışı olduğunun, s
 Davacılar vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095550600)
 
 Davalı ...
 
@@ -68,6 +72,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına 
 
 ## Yargıtay 4. HD 2023/13486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115408200)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -88,6 +94,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derec
 
 ## Yargıtay 4. HD 2023/7621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929860000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın husumetten reddine karar verilmiştir.
 
 …
@@ -107,6 +115,8 @@ Daire mahkemece, bozmaya uyulduğu halde bozmanın gereğinin yerine getirilmedi
 Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/5344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013188800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -133,6 +143,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davalı vekilinin temyiz itir
 
 ## Yargıtay 4. HD 2023/3458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984691000)
+
 Davalı vekili cevap dilekçesinde; sigortalının poliçe başlangıcından önce var olan hastalığını şirkete bildirmediğini, poliçenin tanziminden önce 17.07.2017 tarihinde Giresun Ada Hastanesinde yapılan endoskopi sonucunda gastrit, kös gevşekliği, grade 2 özafajit bulguları tespit edildiğini, beyan edilmeyen bu hastalığın mevcut şartlarda akdi yapmaya engel olduğunu, davacı bunu beyan etmiş olsaydı şirketin riski değerlendirerek ya poliçeyi hiç akdetmeyeceğini ya da şarta bağlı işlem yapacağını, bu sebeble poliçenin iptal edilmediğini ancak “üst gastrointsetinal sistem hastlalıkları kontrol ve komplikasyon tedavisi hariçtir” şeklinde muafiyet uygulaması olduğunu, rahatsızlığın poliçe öncesi varlığının kabul edilmemesi halinde alınması gereken primler ile alınan primler arasındaki oranın hesaplanarak tazminattan belirlenen oranda indirim yapılması gerektiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -148,6 +160,8 @@ O halde, davacının dava konusu olan endoskopik submukozal diseksiyon operasyon
 Değerlendirme bölümünün (2), (3) ve (4) numaralı bentlerinde açıklanan sebeblerle, davalı vekilinin temyiz itirazlarının kabulü ile ... kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963530500)
 
 2\.
 
@@ -165,6 +179,8 @@ Davacılar vekilinin, davalı ... vekilinin ve davalı Acıbadem Sağlık Hizmet
 
 ## Yargıtay 6. HD 2023/1266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906161800)
+
 Davacı vekili dava dilekçesinde özetle; davacının 2012 yılında geçirdiği bir operasyonla silikon taktırmak suretiyle göğüslerini büyüttüğünü ancak sonuçlarından rahatsız olunca göğsündeki silikonların çıkarılması için davalı hekim ile anlaştığını, davalı tarafından müvekkilinin silikonlarının çıkarılması işleminin yapılmadığını, eskileri çıkarılıp yerine yenileri konularak neredeyse eskisi kadar büyük bîr hale getirildiğini, ameliyatın yanlış planlanması nedeniyle göğüs uçlarının genişleyerek pembe renge dönüştüğü ve etrafında çıkık kocaman bir iz kaldığını, davalının hatası nedeniyle 28.04.2014 tarihinde yeniden ameliyat olmak zorunda kaldığını, davalının tedavinin başlangıcında müvekkilini aydınlatma yükümlülüğünü yerine getirmediğini, son olarak davacının yurt dışında bir kliniğe başvurarak silikonlarının çıkartıldığını, davalı hekimin taahhüt ettiği neticeyi gerçekleştiremediğini belirterek; davalı tarafından uygulanan hatalı ameliyatlar nedeni ile müvekkilinin uğradığı maddi zararlardan 35.000,00 TL ile yaşadığı üzüntü ve ruhsal çöküntü nedeni ile 250.000 TL manevi tazminatın 11/11/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep
 etmiştir.
 
@@ -181,6 +197,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; dosya kapsamı
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981707100)
 
 Davacı vekili dava dilekçesinde; tarihinde davalının trafik sigortacısı olduğu araçta yolcu olarak bulunan davacının 10.03.2016 tarihinde gerçekleşen tek taraflı trafik kazası neticesinde yaralandığını,% 20,2 maluliyet oranına istinaden davalı ... şirketine yapılan başvuru sonucunda kısmi ödeme yapıldığı, Hacettepe Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan maluliyet raporunda %38,2 oranında maluliyetin olduğu, gelişen durum neticesinde maluliyetin yükseldiğinin belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş, talebini 138.706,78 TL’ye yükseltmiştir.
 
@@ -201,6 +219,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 4. HD 2022/14776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968941500)
+
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
 …
@@ -217,6 +237,8 @@ Dalı Başkanlığının haricinde başka bir kurumdan gerekçeli, denetime elve
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE, (2) ve (3) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/9661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864621800)
 
 Davalılar vekili, 11/07/2013 tarihinde şiddetli yan ağrısı şikayeti ile tekrardan hastanelerine başvuran davacıya üriner usg yapıldığını, usg'de taşın halen üreteri tıkadığının görüldüğünü, davacıya ağrıların çok şiddetli olması nedeniyle ve böbreğinin zarar görmekte olduğu düşünülerek üreterorenoskopik cerrahi tedavisinin planlandığını, davacıya anlatılarak aydınlatılmış onam formunun imzalatıldığını ve hastaneye yatışının verildiğini, davacının kendisine bilgi verilmediği iddiasının gerçek dışı olduğunu, davacının kendisine operasyonun riskleri anlatılmasına rağmen o anda anlatılanları çok şiddetli ağrısı olması nedeniyle hatırlamıyor olabileceğini, hatta riskler anlatılırken davacının "hocam ben ölüyorum zaten ne olacaksa olsun beni bir an önce operasyona alın lütfen" diyerek serviste onam formunu imzaladığını belirterek davanın reddini dilemiştir.
 

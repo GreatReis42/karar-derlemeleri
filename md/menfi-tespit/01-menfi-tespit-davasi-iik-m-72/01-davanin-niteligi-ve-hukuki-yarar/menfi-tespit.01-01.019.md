@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109318300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "... dava konusu çek hakkında davacı tarafından Gezbe 4. Asliye Hukuk Mahkemesi'nin 2012/102 E.
 
 …
@@ -48,6 +50,8 @@ Menfi tespit davası sonucunda mahkeme, davanın haklı olduğu kanısına varı
 
 ## İstanbul BAM 44. HD 2025/73 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107607400)
+
 Bu kapsamda senet metnindeki imza inkarına dayalı menfi tespit davalarında, uyuşmazlık doğrudan doğruya kambiyo senetleri hukukundan kaynaklanmaktadır ve kural olarak, davacının bu iddiası tüm senet ilgililerine karşı öne sürülebilen mutlak def'i niteliğindedir.Grafoloji uzmanı bilirkişinin 24/02/2022 tarihli raporunda özetle; inceleme konusu 30/04/2017 tediye tarihli 7.500 TL tutarında, 30/05/2017 tediye tarihli 10.000 TL tutarında, 30/06/2017 tediye tarihli 10.000 TL tutarında ve 30/07/2017 tediye tarihli 10.000 TL tutarında senet asıllarında bulunan yazı, rakam ve imzalar ile karşılaştırma belgelerindeki ...'e ait yazı, rakam ve imza örnekleri kıyasla; ...'in eli ürünü olmadığının bildirildiği görülmüştür.Bir kambiyo senedi düzenlendiği zaman lehtar ile keşideci arasında kural olarak bir temel ilişki ve kambiyo hukukundan doğan bir kambiyo ilişkisi de mevcuttur. Bu kapsamda hükümsüzlük nedenine dayalı menfi tespit davalarında, uyuşmazlık doğrudan doğruya kambiyo senetleri hukukundan kaynaklanmaktadır.Dosya kapsamına göre ; dava, imza inkarına dayalı olarak açılmış, nitekim imza incelemesi yapılmıştır.
 
 Dava konusu bonolara dayalı takip yapıldığı, ancak takip dayanağı bonoların keşidecisi olan davacı şirket yetkilisi adına atılmış olan imzanın davacı şirketin tek yetkilisi olan davacının eli ürün olmadığının tespit edildiği bu durumda bonoların keşideci tarafından tanzim edilmemiş olması nedeniyle sahte olduğu, sahtecilik iddiası herkese karşı ileri sürülebilen mutlak defilerden olup, menfi tespit talebi yukarıda değinildiği üzere kambiyo hukukundan kaynaklanan kambiyo ilişkisinin sahtelik nedeniyle hükümsüzlüğü iddiasına dayalı olarak taraflar arasındaki temel ilişkiden (asıl alacak borç ilişkisi) bağımsız olarak incelendiğinden davalının temel ilişkide alacaklı olup olmadığı gibi savunma sebeplerinin temel ilişkiden bağımsız ele alınması gerekli kambiyo ilişkisi yönünden sonucu değiştirmeyeceği , davacının hakkında avalist olduğu iddiasıyla takip yapılmış olması nedeniyle imza inkarına dayalı menfi tespit talep etmesinde hukuki yararı bulunduğu ve bu davayı açmasına yasal bir engelin söz konusu olmadığı, davanın kabul kararının dava konusu senetlere dayalı yürütülen icra takibi nedeniyle borçlu olunmadığına ilişkin olduğu, taraflar arasında temel ilişki nedeniyle alacak borç
@@ -56,6 +60,8 @@ ilişkisinin tespitine ilişkin olmadığı tüm bu nedenlerle mahkemece davacı
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 14. Asliye Ticaret Mahkemesi'nin 28/03/2022 tarih ve 2021/342 E., 2022/225 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/2387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098066900)
 
 Davacı vekili dava dilekçesinde özetle; ... 'nun borçlusu olduğu Kayseri Genel İcra Müdürlüğünün ...esas nolu icra dosyasında 45.000,00 TL alacağa yıllık reeskont faizi yerine aylık reeskont faizi ile uygulanması sonucu toplam dosya borcu üzerinden fazla ödenen bedeller düştükten sonra fazlaya ilişkin haklarının saklı kalmak şartıyla fazla ödenen 70.000,00 TL'nin istirdadına, borçlunun kötü niyetli olması nedeniyle görünen borcunun %20'si oranında kötü niyet tazminatı ödemesine, vekalet ücreti ve mahkeme masraflarının davalı üzerinde bırakılmasına karar verilmesini arz ve talep etmiştir.
 
@@ -88,6 +94,8 @@ Buna göre ilk derece mahkemesince, davanın İİK'nın 89/5.c.2. ve 72. maddele
 
 ## İstanbul BAM 44. HD 2024/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098764600)
+
 Dava, icra takibinden sonra açılan menfi tespiti istemine ilişkindir.
 
 …
@@ -117,6 +125,8 @@ Ancak eksikliğin giderilmesi yeniden yargılama yapılmasını gerektirmediğin
 
 ## İstanbul BAM 14. HD 2024/1930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105455000)
+
 …
 
 :Dava, davacının davalı bankadan asaleten kullandığı veya kefil sıfatıyla yer aldığı kredi sözleşmeleri nedeniyle borçlu olmadığının tespiti istemiyle İİK'nın 72.maddesi uyarınca açılmış bir menfi tespit davasıdır.İlk derece mahkemesince yapılan yargılama sonucunda davanın hukuki yarar yokluğu nedeniyle reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı, banka ile düzenlenen genel kredi sözleşmeleri çerçevesinde ipotek verildiğini, ayrıca müvekkilinin dava dışı ...
@@ -135,6 +145,8 @@ KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarınc
 
 ## İstanbul BAM 14. HD 2024/1929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103970700)
+
 Kredi hesabının kat edilmesi, kredi sözleşmesinden kaynaklanan alacağın muacceliyeti için yeterli olup ayrıca kefillere ihtarın tebliği şartı aranmaz. Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, TBK’nın 586. maddesinde öngörülen müteselsil kefilin takibi koşullarının gerçekleşmesi bakımından gerekli bir unsurdur. TBK'nın 586. maddesine göre asıl borçluyu takip etmeden veya taşınmaz rehni paraya çevrilmeden kefil aleyhine takip yapılması mümkün değilse de, borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması halinde kefil aleyhine de takip yapılabilir. Kefile ihtarın tebliği ise aynı şekilde kefilin temerrütü için gerekli olup, tebliğ edilmemiş olması halinde takip tarihi itibariyle kefilin temerrüte düştüğü kabul edilir. Bankaca hesabın kat edilmesi ve borçlu şirket ile davalıya gönderilen kat ihtarının sonuçsuz kalması nedeniyle anılan madde kapsamında kefile karşı talepte bulunulması yerindedir. İncelenen sözleşmede, kefalet sözleşmesinin tüm unsurlarının bulunduğu, mahkeme tespitine göre borçluların şirket ortağı olması nedeniyle eş rızasının aranmadığı anlaşılmıştır.
 Eldeki davada davacı banka kredi borçlusu şirketten 406.337,97 TL, kefillerden 395.881,24 TL alacak talep etmektedir. Bankaca aynı kredi sözleşmesi ve taşıt rehin sözleşmesi kapsamında borçlu ... Turizm A.Ş. aleyhine İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında, menkul rehininin paraya çevrilmesi yoluyla takip başlattığı, bu takipte 406.337,97 TL'nin talep edildiği, takibe yönelik itiraz üzerine İstanbul 3. Asliye Ticaret Mahkemesinin 2018/206 Esas sayılı dosyasında mahkemece davanın kısmen kabulüne karar verildiği, UYAP ortamında bulunan ilama göre alacağın 386.250,21 TL olarak belirlendiği görülmüştür. Mahkemece bu davalı yönünden kesin hüküm nedeniyle yeniden dava açılamayacağı belirtilmiş ise de ipotekle temin edilen tutarı aşan kısım yönünden dava açılabileceği, ancak davalı şirket yönünden verilen karara karşı istinaf başvurusu bulunmaması nedeniyle bu hususta değerlendirme yapılamayacağı anlaşılmıştır. Bankaca alacağın tahsili amacıyla ayrıca davalılar aleyhine İstanbul ... İcra Müdürlüğünün ... sayılı dosyasından ilamsız takip başlatılmıştır.
 
@@ -146,6 +158,8 @@ Ancak davalının, kefiller yönünden de davanın hukuki yarar yokluğundan red
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2024/1890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093413100)
 
 TTK 21/2 gereği 8 gün içerisinde faturanın içeriğine bir itirazda bulunmayan tacirin bu içeriği kabul etmiş sayılacağını, davacının müvekkiline ait sunmuş olduğu hesap ekstresinde de borçlu göründüğünün açıkça yer almakta olduğunu; her ne kadar mahsup adı altında kendi işlemleri ile hesap bakiyesini sıfırlamış olsalar da bu işlemin resmi anlamda geçerliliği olmadığını; müvekkilinden sadır olmuş imzası ikrar edilmiş mahsuplaşıldığına dair bir belge de bulunmadığını, Bilirkişi raporunda da yer aldığı üzere müvekkili davacı şirketten alacağını tahsil edemeyince icra takibi başlattığını, icra takibinin kesinleştiğini ve son aşamaya gelindiğinde görevli olmayan mahkemede açılan menfi tespit davasında alınan ihtiyati tedbir kararı gereğince alacağını tahsil edemeyerek mağdur edildiğini, Davacının ayıplı ürün teslim ettiği iddiasının bilirkişi raporunda da yer aldığını; davacının bu yöndeki iddiasının da dayanaksız ve gerçek dışı olduğunu; müvekkilinin davacı şirkete fatura konusu ürünleri teslim ettiğini, şirket tarafından hiçbir ihtirazı kayıt ileri sürülmeden teslim alınmış faturaların deftere işlendiğini, aradan bir yıldan fazla süre geçmesinden sonra taraflarınca icra takibi
 yapılmasından sonra ayıplı mal iddiasının gündeme getirildiğini; davacı tarafından yasal süre içerisinde ayıplı mal bildirim yapılmadığını; davacının bir tacir olduğunu ve her türlü işlemlerinde basiretli davranmak zorunda olduğunu; müvekkilinin davacı şirkete ürünlerini teslim ettiğini, şirket tarafından kendisine ayıplı mal bildirimi yasal süresi içinde yapılmadığını; Türk Ticaret Kanunu’nun “Ticari Satış ve Mal Değişimi” başlıklı 23. Maddesinin (c) bendinde; “Malın ayıplı olduğu teslim sırasında açıkça belli ise alıcı iki gün içinde durumu satıcıya ihbar etmelidir.

@@ -22,20 +22,24 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/6830 K.
 
-Davacı, hakkında ...6.İcra Müdürlüğünün 2011/15562 Esas sayılı dosyası ile başlatılan takibe itiraz edilmediğinden kesinleştiğini, alacağın 14 BL 468 plakalı aracın 09/09/2009 tarihinden itibaren takip tarihine kadar işlemiş 606 günlük yediemin ücreti olarak belirtildiğini, mahcuz malın kıymetinden daha yüksek yediemin ücreti talep edildiğini ileri sürerek, borçlu olmadığının tespitine, tahsil edilen ve edilecek olan alacağın istirdatına ve %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428326000)
+
+Davacı, hakkında ...6.İcra Müdürlüğünün 2011/15562 Esas sayılı dosyası ile başlatılan takibe itiraz edilmediğinden kesinleştiğini, alacağın ... plakalı aracın 09/09/2009 tarihinden itibaren takip tarihine kadar işlemiş 606 günlük yediemin ücreti olarak belirtildiğini, mahcuz malın kıymetinden daha yüksek yediemin ücreti talep edildiğini ileri sürerek, borçlu olmadığının tespitine, tahsil edilen ve edilecek olan alacağın istirdatına ve %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece; davanın kısmen kabulüne, ...6.İcra Müdürlüğünün (... 17.İcra Dairesi) 2011/15562 Esas sayılı takip dosyasına konu alacaktan dolayı davacının 4.040,00TL borçlu olmadığının tespitine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
 
 HMK’nun 297 ve devamı maddeleri gereğince bir davada istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Somut olayda, davacı eldeki dava ile hakkında ...6.İcra Müdürlüğünün 2011/15562 Esas sayılı dosyası ile başlatılan ve kesinleşen icra dosyasında borçlu olmadığının tespiti ile tahsil edilen ve edilecek olan alacağın istirdatına ve kötü niyet tazminatına hükmedilmesini istemiştir. Mahkemece, davanın kısmen kabulü ile davacının 4.040,00.TL borçlu olmadığının tespitine karar verilmiştir. Söz konusu icra takip dosyası incelendiğinde;
-6.060,00 TL’nin yasal faizi ile birlikte tahsili amacıyla davacı aleyhine 18/05/2011 tarihinde genel haciz yoluyla takip başlatıldığı, borcun sebebi olarak davacıya ait 14 BL 468 plakalı aracın 2918 sayılı yasa gereği trafikten men edilmesi sebebiyle davalının otoparkına çekildiği ve 606 günlük devredeki günlük 10.000,00 TL'den yediemin otopark ücretinin gösterildiği, takibin kesinleştiği, 12/07/2011 tarihli kıymet takdir tutanağında aracın değerinin 500,00 TL olarak belirlendiği ve dosyaya davacı tarafından 1398,97 TL ödeme yapıldığı görülmüştür. Mahkemece, kararın gerekçesinde davalının icra takibine girişmekte kötüniyetli olduğu kanıtlanamadığından bu yöndeki istemin yerinde görülmediği belirtilmiş ise de hükümde davacının talepleri arasında olan istirdat ve kötü niyet tazminatı hakkında müspet veya menfi bir karar verilmemiştir. Oysaki, bu husus yukarıda açıklanan HMK'nun 297. maddesine aykırılık teşkil etmekte olup, davacının bu talepleri hakkında olumlu ya da olumsuz bir karar verilmemesi usul ve yasaya aykırı olup, bozma nedenidir.
+6.060,00 TL’nin yasal faizi ile birlikte tahsili amacıyla davacı aleyhine 18/05/2011 tarihinde genel haciz yoluyla takip başlatıldığı, borcun sebebi olarak davacıya ait ... plakalı aracın 2918 sayılı yasa gereği trafikten men edilmesi sebebiyle davalının otoparkına çekildiği ve 606 günlük devredeki günlük 10.000,00 TL'den yediemin otopark ücretinin gösterildiği, takibin kesinleştiği, 12/07/2011 tarihli kıymet takdir tutanağında aracın değerinin 500,00 TL olarak belirlendiği ve dosyaya davacı tarafından 1398,97 TL ödeme yapıldığı görülmüştür. Mahkemece, kararın gerekçesinde davalının icra takibine girişmekte kötüniyetli olduğu kanıtlanamadığından bu yöndeki istemin yerinde görülmediği belirtilmiş ise de hükümde davacının talepleri arasında olan istirdat ve kötü niyet tazminatı hakkında müspet veya menfi bir karar verilmemiştir. Oysaki, bu husus yukarıda açıklanan HMK'nun 297. maddesine aykırılık teşkil etmekte olup, davacının bu talepleri hakkında olumlu ya da olumsuz bir karar verilmemesi usul ve yasaya aykırı olup, bozma nedenidir.
 
 …
 
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/6081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463057700)
 
 Davacı vekili, davacının davalı ile birlikte dava dışı ...’ın bankadan aldığı krediye kefil olduğunu, davalının kefil olarak yapmış olduğu ödeme nedeniyle davacı aleyhine Ödemiş 1. İcra Müdürlüğü'nün 2014/741 esas sayılı takip dosyası üzerinden icra takibi başlattığını, takip öncesinde söz konusu borcun davalıya, dava dışı ... tarafından davacı adına ödediğini ileri sürerek, icra takibi konusu borçtan dolayı borçlu olmadığının tespitini ve kötü niyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -50,6 +54,8 @@ Mahkemece yapılan yargılama ve benimsenen bilirkişi raporuna göre, davacın�
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/2716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421528800)
 
 Davacı vekili; müvekkilinin davalı kooperatiften takibe dayanak teşkil eden kredileri kullanmamasına ve bahse konu kredi borç senedindeki imzanın kendisine ait olmamasına rağmen davalı tarafından hakkında icra takibi başlatıldığını, müvekkilinin borcunun olmadığını ileri sürerek borcunun olmadığının tespitine, icra takibinin iptaline, alacak likit olduğundan ve alacaklı görünen davalı haksız ve kötü niyetli olduğundan alacak miktarının % 20'sinden az olmamak üzere icra inkar ve kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davalı yararına BOZULMASINA
 
 ## Yargıtay 4. HD 2018/2320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418759600)
+
 Dava haksız haciz nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -82,6 +90,8 @@ Mahkemece, alınan bilirkişi raporu doğrultusunda maddi tazminat talebinin kı
 SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/1774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412001800)
 
 Davacı, 15/02/2914-03/10/2915 tarihleri arasında ... ilinde davalıya air pansiyonda ikamet ettiğini,kayıt esnasında kendisine okutturulmadan bazı belgeler ile 4.000,00 TL bedelli dava konusu senedin imzalattırıldığını, kaldığı süre boyunca ödemelerini yaptığını, makbuzların mevcut olduğunu, davalıya herhangi bir borcunun bulunmadığını buna rağmen davalı tarafından hakkında ... 1. İcra Müdürlüğü’nün 2016/3 E.
 
@@ -99,6 +109,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının sair temyiz i
 
 ## Yargıtay 19. HD 2017/6781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376900000)
+
 Davacı vekili, müvekkilinin toplam 27.899,30 TL'lik vadesi belli olmayan borcuna karşılık 06/01/2011 tarihli tahsilat makbuzu ile 25.000,00 TL bedelli üç adet çeki davalıya verdiğini, tarafların yaptıkları mutabakata göre de bakiye 2.899,30 TL borcu kaldığını, davalının ...30.İcra Müdürlüğünün 2011/27716 E.sayılı dosyası ile takip başlattığını, davacı şirketin davalı şirket takip tarihi itibari ile bakiye 2.899,30 TL borcu bulunduğunu, bu borca ilişkin kabul beyanını icra dosyasına bildirdiğini ileri sürerek davalı şirkete borçlu olmadıklarının tespiti ile takibin iptaline, davalının kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili şirketin cari hesaplarında mevcut olan alacak kalemlerini davacıdan tahsil etmek amacı ile icra takibi başlatıldığını, davacının verdiği çeklerin tahsil edildiğini,alacağın 25.000,00 TL'lik kısmından feragat edildiğini beyan etmiş ve davacı tarafça talep edilen kötü niyet tazminatı talebinin reddini istemiştir.
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda yazılı nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/6702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387357100)
+
 Kabule göre de icra takibinden önce davacı borçlunun ödemeleri olduğu halde bu ödemelere rağmen takibe koyan davalı kötüniyetli olduğundan aleyhine kötüniyet tazminatına hükmedilmesi gerektiği halde, hükmedilmemesi doğru olmadığı gibi davacı borçlu menfi tespit davasında İİK 72. madde uyarınca ihtiyati tedbir kararı alarak takibin durdurulmasını sağlamadığından İİK 72. maddeye göre davacı borçlu aleyhine icra inkar tazminatına hükmedilmesi de doğru görülmemiş bozmayı gerektirmiştir.
 
 …
@@ -118,6 +132,8 @@ Kabule göre de icra takibinden önce davacı borçlunun ödemeleri olduğu hald
 SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/4508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387184300)
 
 Dava, eser sözleşmesinden kaynaklanan alacağa ilişkin yapılan icra takibinde istenen takip konusu asıl alacağın ve işlemiş faizin bir kısmı yönünden borçlu olunmadığının tespiti ile kötüniyet tazminatı talebine ilişkin olup, mahkemece davanın kabulüne dair verilen hüküm, davalı tarafından süresi içinde temyiz olunmuştur.
 
@@ -128,6 +144,8 @@ Dava, eser sözleşmesinden kaynaklanan alacağa ilişkin yapılan icra takibind
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin diğer temyiz istemlerinin reddine, 2. bent uyarınca temyiz itirazlarının kabulüyle, gerekçeli kararın hüküm fıkrasının 2. bendinde yer alan "Borçlu olmadığının tespitine karar verilen miktar yönünden takibin haksız ve kötüniyetli olduğu anlaşılmakla kabul edilen miktar üzerinden hesaplanacak %20 oranında kötüniyet tazminatının İİK'nın 72/5. maddesine göre davalıdan alınıp davacıya verilmesine" cümlesinin karar metninden çıkartılarak yerine “şartları oluşmadığından davacının tazminat isteminin reddine” cümlesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2017/3887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394885300)
 
 Davacı vekili; müvekkilinin balık çiftliği işlettiğini, taraflar arasında süregelen ticari ilişki kapsamında müvekkilinin davalıdan balık yemi satın aldığını, davalı yanca müvekkili aleyhine 10.000,00 TL bedelli bir adet bonodan dolayı icra takibine girişildiğini, müvekkilinin takip konusu bonoyu mal siparişi karşılığında düzenlediğini, fakat davalının taahhüt ettiği malı teslim etmediğini, böylece bononun bedelsiz kaldığını ileri sürerek bono nedeniyle müvekkilinin davalıya borçlu olmadığının tespitine, takibin iptaline ve %40 oranında tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -143,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2017/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295742100)
+
 Bu durumda mahkemece teknik bilirkişiden alınacak ek raporla davalı yüklenicinin taraflar arasındaki sözleşmeye göre üstlendiği edimlerden eksik ve kusurlar dikkate alınmak ve düşülmek suretiyle gerçekleştirdiği imalâtların işin tamamına göre fiziki oranı tespit ve bu oranın götürü bedele uygulanarak hak ettiği iş bedeli hesaplattırılıp bulunacak bu rakamdan bono veya nakit olarak yapıldığı kanıtlanan ödemeler düşüldükten sonra takip dayanağı bononun bedelsiz kalıp kalmadığı değerlendirilerek sonucuna uygun bir karar verilmesi gerekirken eksik incelemeyle davanın kabulü doğru olmamıştır.
 
 Öte yandan menfi tespit davalarında İİK'nın 72/V. maddesi gereğince alacaklının kötü niyet tazminatı ile sorumlu tutulabilmesi için borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olması gerekir. Somut olayda mahkemece takibin haksız olduğu kabul edilmiş ise de; alacaklının takipte kötü niyetli olduğu kanıtlanmamıştır. Bu halde koşulları oluşmadığından davacıların kötü niyet tazminatı isteminin reddi yerine kabulüde usul ve yasaya aykırı olmuştur.
@@ -152,6 +172,8 @@ Bu durumda mahkemece teknik bilirkişiden alınacak ek raporla davalı yüklenic
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/14291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/239728200)
 
 Davacı, davalı işyerinde pazarlama elemanı olarak çalışırken iş akdinin haksız olarak sona erdirildiğini, işten ayrıldıktan sonra ilk işe girerken kendisinden alınan teminat senedine 17.000,00 TL bedel konularak icraya konulduğunu, davalıya herhangi bir borcunun olmadığını, hakkında yapılan icra takip dosyasındaki borç yönünden borçlu olmadığının tespiti ile icra takibinin iptaline karar verilmesini istemiştir.
 
@@ -164,6 +186,8 @@ Mahkemece, davanın kabulü ile davacının borçlu olmadığının tespitine ta
 SONUÇ: Yukarıda açıklanan nedenle; temyiz olunan kararın hüküm fıkrasının 1. maddesindeki “takibin iptaline ” sözcüğünün hükümden çıkartılmasına …
 
 ## Yargıtay 6. HD 2016/6716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269299500)
 
 Dava, kira alacağının tahsili amacıyla kiraya veren sıfatıyla davalı tarafından yapılan icra takibi nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
 
@@ -180,6 +204,8 @@ Menfi tespit davası, borçlu lehine sonuçlandığına göre davacı borçlu ..
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/6613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213887400)
 
 Davacı vekili, davalı ...'nin müvekkili aleyhine başlattığı icra takibine konu 2 adet senedin diğer davalıya verilen teminat senedi olduğunu, teminat vasıflarının kalmadığını, davalı şirketlerin ortakları ve adresleri aynı olduğundan iyiniyet iddiasının ileri sürülemeyeceğini belirterek, müvekkilinin takibe konu senetler nedeniyle davalılara borçlu olmadığının tespitine ve % 40 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -199,6 +225,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/6424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232168000)
+
 Mahkemece yapılan yargılama ve benimsenen bilirkişi raporuna göre, senetlerdeki borçlu imzalarının davacının eli ürünü olmadığının belirlendiği bonoların bu haliyle bedelsiz duruma geldiği (YHGK. 17.03.2010 T.
 
 …
@@ -208,6 +236,8 @@ Dava İİK'nın 72. maddesi uyarınca açılmış menfi tespit davası olup, dav
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/4695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230692100)
 
 Davacı vekili, davalı banka tarafından müvekkili hakkında .. 1. İcra Müdürlüğü'nün 2014/219 ve 2014/222 Esas sayılı dosyalarında başlatılan icra takiplerine dayanak kredi sözleşmelerindeki imzanın müvekkiline ait olmadığını ileri sürerek, müvekkilinin davalı bankaya borçlu olmadığının tespiti ile %20 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -222,6 +252,8 @@ Menfi tespit davasında ihtiyati tedbir kararı verilip, icra takibi durdurulmad
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/3728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219359100)
 
 Davacı, kendisine ait taşınmazın trampa edilmesi için davalıdan aracılık faaliyetinde bulunmasını istediğini, bu amaçla imzalı boş kağıt verdiğini,davalının trampa edilecek taşınmazın, davalık olduğunu öğrenince; aracılık faaliyetinden kendiliğinden vazgeçtiğini, bu işlemler yapılırken araçta olduklarını ve kendisine ait başka tapularınında bulunduğunu, davalının kötü niyetli olarak bu tapu bilgilerini kullanarak imzalı boş kağıdı doldurduğunu, gerçekte dava konusu taşınmaza yönelik davalının herhangi bir aracılık faaliyetinin olmadığını, tellalık ücretine ilşkin icra takibinin haksız olduğundan bahisle yapılan takip yönünden borçlu olmadığının tespitine, karar verilmesini istemiştir.
 
@@ -238,6 +270,8 @@ Her ne kadar mahkemece menfi davası yönünden, yukardaki gerekçelerle davanı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı-birleşen davalının sair temyiz itirazlarının reddine, ikinci,üçüncü,dördüncü bentlerde açıklanan nedenlerle hükmün davacı mukabil davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246394300)
 
 Davacı vekili, ... Mahkemesi'nin 2011/10 E., 2011/335 K. sayılı ilamı ile, haksız ve kanuna aykırı olarak müvekkilinden tahsil edilen 4.868,04 TL'nin 15.06.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte iadesine ve yargılama gideri ile vekalet ücretinin ödenmesine karar verildiğini, söz konusu ilamın Yargıtay 3. Hukuk Dairesi'nin 2011/21958 E., 2012/4690 K. sayılı ilamı ile onandığını, ...
 
@@ -262,6 +296,8 @@ Bu durumda mahkemece, davalının icra takibinde kısmen haksız olduğu bölüm
 SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2016/1315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156159900)
 
 Mahkemece, dayanak ilamda menfi tespit ile birlikte 10.750 TL'nin istirdatına karar verildiği,istirdat ilamlarının takibe konulması için kesinleşmesinin gerekmediği gerekçesiyle şikayetin reddine karar verilmiş, hüküm, borçlu vekilince temyiz edilmiştir.
 

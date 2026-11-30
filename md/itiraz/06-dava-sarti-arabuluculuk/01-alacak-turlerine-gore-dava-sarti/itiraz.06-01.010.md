@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2025/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183701700)
+
 12/03/2021 tarihli Bilirkişi Raporunda özetle, davacı ile davalı arasında 12.07.2017 tarihinde Asansör Temin ve Tesisi Sözleşmesi imzalanmış olduğu, davacı tarafından 60.000,00 USD + KDV fatura düzenlenmiş olduğu, davacının alacağın bir kısmını tahsil ettiği, 10.840,91 USD tutarın hala alacaklı olduğu, davalı ticari defterlerinin davacı ticari defterlerini teyit ettiği, davalı yan kayıtlarına göre de davacının 10.840,91 USD alacaklı olduğu, dava konusu asansörlerin sorunsuz ve kusursuz olarak çalıştığının davalı vekili tarafından beyan edildiği belirtilmiştir.Davalı vekili her ne kadar itirazın iptali davasının 1 yıllık sürede açılmadığını iddia etmiş ise de, icra takibine yönelik itirazın davacıya tebliğ edilmediği, davacı beyanına göre arabuluculuğa başvurulduğunda itirazın öğrenildiği, davacının bu beyanının aksini gösterir bir delilin dosyada bulunmadığı, Covid-19 salgını nedeniyle 7226 Sayılı Kanunla dava açma sürelerinin 13.3.2020-30.4.2020 tarihleri arasında durdurulduğu, sonrasında yapılan düzenlemeler ile bu sürelerin 01.5.2020-15.06.2020 tarihleri arasında da uzatıldığı, dolayısıyla arabuluculuk son tutanağından itibaren başlayan dava açma süresinin 13.3.2020-15.6.2020
 tarihleri arasında durması nedeniyle duran bu sürelerin 16.6.2020 tarihinden itibaren yeniden işlemeye başladığı, davanın 02.9.2020 tarihinde açıldığı, dolayısıyla davanın süresinde olduğu anlaşılmıştır.Diğer taraftan davalı vekili Türk Parasını Koruma Hakkında 32 sayılı Karar ilişkin Tebliğ'de değişiklik yapılmasına dair 2018-32751 Nolu Tebliğ'in uygulanması gerektiğini, emredici düzenleme gereğince müvekkil şirketin davacı şirket ile ilgili sözleşmeden kaynaklı borç bulunması halinde Tebliğ’de belirtilen ve 2/1/2018 tarihinde gösterge niteliğindeki TCMB efektif satış kurunun esas alınması gerektiğini ve bu nedenle takip talebindeki döviz kuruna itiraz ettiklerini belirtmiş ise de, söz konusu Cumhurbaşkanlığı Kararnamesi Anayasa Mahkemesi tarafından iptal edildiğinden bu yönüyle de davalı istinaf gerekçesine itibar edilmemiştir.Davalı tarafça, her ne kadar ayıp ve eksik iş iddiası ileri sürülmüş ise de, buna ilişkin ispat edici bir delil dosyaya sunulmamıştır.
 
@@ -29,6 +31,8 @@ Davalı tarafça keşif sırasında bilirkişiye söz konusu ayıbın kendi taş
 Öte yandan alacağın para borcu olduğu görülmekle nispi vekalet ücretine hükmedilmesinde de bir usulsüzlük görülmemiştir.Tüm bu nedenlerle davalı istinafının reddine karar verilmesi gerektiği anlaşılmıştır.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## Diyarbakır BAM 6. HD 2025/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179361400)
 
 Davacı vekili; ... Şubesi’ne hitaben keşide edilen, keşidecisi ...olan, .....numaralı çekin müvekkili tarafından kaybedildiğini, söz konusu çekin iptali için dava açılmış olup Diyarbakır Asliye Ticaret Mahkemesinin 2024/1130 E. sayılı dosyasında davaya konu edilen 0597299 seri numaralı çekin davalı .....A.Ş. Tarafından ibraz edildiğini, bunun üzerine çek iptali davasında istirdat davası açmak üzere süre verildiğini beyan ederek; davanın kabulü ile dava konusu edilen...... sayılı çekin davalıdan istirdadına ve müvekkiline iadesine karar verilmesini talep etmiştir.
 
@@ -45,6 +49,8 @@ Dosya kapsamından, davanın 25/03/2025 tarihinde açıldığı, dava dilekçesi
 …
 
 ## Sakarya BAM 7. HD 2025/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158860900)
 
 Davalı vekili cevap dilekçesinde özetle; dava açılırken arabuluculuk başvurusu yapılmadığını, davacı tarafın tedbir talep etmesinin haksız olduğunu, davacı aleyhine müvekkili tarafından kambiyo senedinden kaynaklanan ve ödenmeyen alacağının tahsili amacıyla Gölcük İcra Müdürlüğü'nün 2023/2488 Esas sayılı dosyası kapsamında kambiyo senetlerine özgü haciz yolu ile icra takibi başlattığını, davacı tarafın senetlerin düzenlenmesi ve bu senetlerin icra marifetiyle ileri sürülmesiyle ilgili olarak hayal ürünü iddialarında bulunduğunu, davacı tarafın müvekkili ...'nın eşinden ayrılmak istediği sırada mal kaçırmak amacıyla davacıya taşınmazlarını devrettiği ve bu nedenle senetlerin düzenlendiğini ileri sürdüğünü, ileri sürülen iddiaların herhangi bir gerçekliği olmadığını, takibin dayanağından dolayı davacı tarafça senedin sonradan doldurulduğunun iddia edildiğini, taraflarınca bu iddiaların kabulünün mümkün olmadığını, açık senet düzenlemesinde boş bırakılan yerlerin sonradan anlaşmaya aykırı şekilde doldurulduğu iddianın davacı tarafından yazılı delille kanıtlanması gerektiğini, davacı ile müvekkili arasında alacak borç ilişkisi sebebiyle takip dayanağı senedin düzenlendiğini, davacı
 tarafın icra takibi konusu senette yer alan borcun var olmadığını iddia ettiğini, bu hususla ilgili ispat yükünün kendisinde olduğunu, eğer ki dava konusu senetteki borcu ödemişse de bunu senede karşı senetle ispat kuralı uyarınca ispat etmesi gerektiğini, tüm bu nedenlerle; ihtiyati tedbir kararının kaldırılmasına ve icra takibinin tüm borcunun depo edilip bir de bunun üzerine alacağın %15'inden az olmayacak bir teminat yatırılmasına, hukuka aykırı açılan davanın reddine, davacı borçlunun takip konusu asıl alacağın %20'sinden az olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
@@ -63,6 +69,8 @@ Davacı, davalı tarafından Gölcük İcra Müdürlüğünün 2023/2488 Esas sa
 
 ## İstanbul BAM 44. HD 2025/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172429700)
+
 Dava bonoya dayalı menfi tespit davası olup, mahkemece davacı tarafça arabuluculuk dava şartının yerine getirilmediği gerekçesiyle, davanın dava şartı yokluğundan usulden reddine karar verildiği, davacı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır.6102 Sayılı TTK 5/A maddesi uyarınca , Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar (Değişik ibare: 7445 - 28.3.2023 / m.31 / Yürürlük / m.43/1-a) “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.6325 Sayılı Kanunun 18/A.2 maddesinde ise, arabulucuya başvurulmadan dava açıldığının anlaşılması durumunda bir işlem yapılmaksızın davanın usulden reddine karar verilir düzenlemesi bulunmaktadır. Dava şartları, mahkemece davanın esası hakkında yargılama yapılabilmesi için gerekli olan koşullardır. Diğer bir anlatımla; dava şartları dava açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan “kamu düzeni” ile ilgili zorunlu koşullardır.
 Mahkeme, hem davanın açıldığı günde hem de yargılamanın her aşamasında dava şartlarının tamam olup olmadığını kendiliğinden araştırıp incelemek durumunda olup; bu konuda tarafların istem ve beyanları ile bağlı değildir. Dava şartlarının davanın açıldığı günde bulunmaması ya da bu şartlardan birinin yargılama aşamasında ortadan kalktığının öğrenilmesi durumunda, mahkemenin davayı mesmu (dinlenebilir) olmadığından reddetmesi gerekir.Davacı tarafından 29/04/2025 tarihinde menfi tespit talepli eldeki davanın arabuluculuğa başvurulmadan açıldığı, 6325 sayılı Kanunun m.18/A.2 maddesi gereğince , arabuluculuk dava şartı yerine getirilmemiş olduğundan, mahkemece davaya ilişkin başkaca bir yargısal faaliyet yürütmeden davanın usulden reddine karar verilmesinde bir isabetsizlik bulunmadığı, davacı vekilinin istinaf nedenlerinin yerinde olmadığı, davacı vekilinin dilekçesinde dayandığı Yargıtay 19. Hukuk Dairesi'nin ilamı ve yargı kararlarının yasal değişiklikten önce verildiği, somut uyuşmazlıkta davanın açılış tarihi gözetildiğinde emsal olamayacağı anlaşılmıştır.
 
@@ -71,6 +79,8 @@ Mahkeme, hem davanın açıldığı günde hem de yargılamanın her aşamasınd
 Usûl ve yasaya uygun İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 14/05/2025 tarih ve 2025/368 E., 2025/357 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181709000)
 
 Davalılar vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, kredi borcunun şirket sahibi tarafından ödenerek kapatıldığını, hesap kat ihtarının müvekkillerine ulaşmadığını bildirerek davanın reddini istemiştir.
 
@@ -83,6 +93,8 @@ Davacı yan genel kredi sözleşmesinden kaynaklanan alacağının tahsili için
 Hal böyle olunca, davalılar vekilinin istinaf başvurusunun kısmen kabulüne, karar tarihinden sonra, istinaf aşamasında takip konusu borcun haricen ödenmesi sonucu davanın konusuz kaldığı gözetilerek ilk derece mahkemesi kararının kaldırılmasına, konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına, dava konusu icra takibi ile tahsili talep edilen alacağın toplam 9.740,01 TL ise de, davacının takip tarihi itibarıyla davalılardan 8.654,29 TL alacaklı bulunduğu, davacının dava tarihi itibarıyla davasında kısmen haklı olduğu gözetilerek davadaki haklılık durumu kapsamında yargılama giderleri, harç, arabuluculuk ücreti ve vekalet ücretinin hüküm altına alınmasına karar vermek gerekmiş ve takdiren aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Erzurum BAM 3. HD 2025/1191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186351400)
 
 Davalılar vekili cevap dilekçesinde özetle; davacı bankanın müvekkil şirketlere göndermiş oldukları hesap katları ve hesap özetlerinin tek taraflı olarak düzenlendiğini, davacı banka haksız ve hukuka aykırı olarak icra takibi başlattığını, davacı bankanın icra takibinden önce alacak davası açması ve alacağını ispatlaması gerektiğini, bu şekilde icra takibi yapması haksız olduğunu, haksız ve hukuka aykırı açılan bu davanın reddine karar verilmesini talep etmiştir.
 
@@ -100,6 +112,8 @@ Maddesinde de belirtildiği üzere ticaret sicil gazetesinde ilan edilmesine ba�
 Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, mahkemece verilen hükmün HMK’nın 353/(1)-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179382100)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafça İstanbul 20.İcra Müdürlüğünün ... Es. Sayılı dosyası ile adına icra takibi başlatıldığını, takip konusu senedin kim olduklarını bilmediği şahıs ve şahıslar tarafından kimlik bilgileri kullanılarak bilgisi dışında düzenlendiğini, senetteki adresin kendisine ait olmadığını, davalı tarafla herhangi bir ilişkisinin bulunmadığını ve senet de düzenlemediğini, senetteki imzanın kendisine ait olmadığını iddia ile İstanbul 20.İcra Müdürlüğünün ...
 
@@ -129,6 +143,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 15/05/20
 Somut olayda; ödeme emrinin borçluya 22/03/2022 tarihinde tebliğ edildiği, borçlunun takibe 21/03/2022 tarihinde itiraz ettiği, 21/03/2022 tarihinde takibin durdurulmasına karar verildiği, alacaklı vekiline itirazın usulen tebliğ edilmediği, bu sebeple borçlu itirazının usulen tebliğ olunmaması sebebiyle İİK'nın 67. maddesi uyarınca hak düşürücü sürenin başlamadığı, alacaklının itirazın iptaline ilişkin davayı 03/10/2024 tarihinde açtığı, davacıya itirazın en geç arabulucuya başvuru tarihinde tebliğ edilmiş sayılacağının kabul etmenin usul ve yasaya uygun olmadığı, İİK'nın 62/2 ve 67/1 maddesindeki düzenlemeler gereğince; davanın süresinde açıldığının kabulü gerektiği bu nedenle; davanın esasına ilişkin deliller toplanarak esastan değerlendirme yapılması gerekirken, 1 yıllık hak düşürücü süre geçtikten sonra açıldığından davanın usulden reddine karar verilmesi isabetli olmadığından; davacının istinaf başvuru talebinin kabulüne, HMK'nın 353/1.a.4 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, esasına ilişkin delillerin toplanıp değerlendirilmesi için dava dosyasının ilk derece mahkemesine gönderilmesine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2025/1125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170869200)
 
 Davalı ... ... Makina Sanayi ve Ticaret Şirketi davaya cevap vermemiştir.
 

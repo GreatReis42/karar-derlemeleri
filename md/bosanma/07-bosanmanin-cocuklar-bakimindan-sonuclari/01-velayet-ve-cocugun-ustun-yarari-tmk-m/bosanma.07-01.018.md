@@ -42,7 +42,7 @@ Velayetleri babaya bırakılan tarafların müşterek çocuklarından Samet 2003
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82046200)
 
-Taraflar 19.03.2009 tarihinde Türk Medeni Kanununun 166/3. maddesine dayalı olarak anlaşmalı boşanmışlar, anlaşma uyarınca 21.08.2003 doğumlu H. M..’in velayeti davalı anneye bırakılmış, davacı baba 03.11.2009 tarihinde velayetin kendisine verilmesi için bu davayı açmıştır. Yapılan soruşturma ve toplanan delillerden; boşanma kararının kesinleştiği tarihten bu davanın açılmasına kadar geçen sürede, küçük Halil Münir’in velayetinin davalı annesinden kaldırılmasına (TMK.md.348) veya değiştirilmesine (TMK.md.349) yönelik davalı-davacı annenin bir kusurunun kanıtlanmadığı anlaşılmaktadır. Davanın reddi gerekirken dosya kapsamına uygun bulunmayan bilirkişi raporuna itibar edilerek yazılı şekilde velayetin kaldırılmasına karar verilmesi doğru görülmemiştir.
+Taraflar 19.03.2009 tarihinde Türk Medeni Kanununun 166/3. maddesine dayalı olarak anlaşmalı boşanmışlar, anlaşma uyarınca 21.08.2003 doğumlu H. M..’in velayeti davalı anneye bırakılmış, davacı baba 03.11.2009 tarihinde velayetin kendisine verilmesi için bu davayı açmıştır. Yapılan soruşturma ve toplanan delillerden; boşanma kararının kesinleştiği tarihten bu davanın açılmasına kadar geçen sürede, küçük ...’in velayetinin davalı annesinden kaldırılmasına (TMK.md.348) veya değiştirilmesine (TMK.md.349) yönelik davalı-davacı annenin bir kusurunun kanıtlanmadığı anlaşılmaktadır. Davanın reddi gerekirken dosya kapsamına uygun bulunmayan bilirkişi raporuna itibar edilerek yazılı şekilde velayetin kaldırılmasına karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 2. HD 2012/7137 K.
 
@@ -138,7 +138,7 @@ Sadece ekonomik olanaklar gözönüne alınarak velayet düzenlemesi yapılamaz.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82827100)
 
-Anne yanında kalmasının çocuğun bedeni, fikri, ahlaki gelişmesine engel olacağı yönünde ciddi ve inandırıcı deliller bulunmadığı gibi hemen meydana gelecek tehlikelerin varlığı ve annenin ciddi bir ilgisizliği de kanıtlanamadığı halde, ana bakım ve şefkatine muhtaç 5.9.2007 doğumlu küçük Huriye Karagöz'ün velayetinin Türk Medeni Kanununun 182, 336/2. maddeleri uyarınca anneye verilmesi gerekirken babanın velayetine bırakılması usul ve yasaya aykırıdır.
+Anne yanında kalmasının çocuğun bedeni, fikri, ahlaki gelişmesine engel olacağı yönünde ciddi ve inandırıcı deliller bulunmadığı gibi hemen meydana gelecek tehlikelerin varlığı ve annenin ciddi bir ilgisizliği de kanıtlanamadığı halde, ana bakım ve şefkatine muhtaç 5.9.2007 doğumlu küçük ...'ün velayetinin Türk Medeni Kanununun 182, 336/2. maddeleri uyarınca anneye verilmesi gerekirken babanın velayetine bırakılması usul ve yasaya aykırıdır.
 
 ## Yargıtay 2. HD 2011/22739 K.
 

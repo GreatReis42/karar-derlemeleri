@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/2448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112697100)
+
 28 Temmuz 2020 tarihinde Resmi Gazete’de yayımlanan 7251 sayılı Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun ile 6502 sayılı Tüketicinin Korunması Hakkında Kanun’a “Dava şartı olarak arabuluculuk” başlığı ile “73/A” maddesi eklenmiş, bu maddeyle, doğrudan tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartı haline getirilmiştir.
 
 Buna göre, davanın 05.03.2019 tarihinde açılmış ve bu dava şartının da tüketici mahkemelerinde 28 Temmuz 2020 tarihi itibariyle uygulanacak olmasına göre, uyuşmazlığın mahkeme gerekçesinde yazılı olduğu gibi ticari dava niteliğinde olmadığı, 6102 sayılı Kanun gereğince arabuluculuğa başvuru şartının aranmayacağı gözetilmek suretiyle, esasa girilerek sonucuna göre karar verilmesi gerekirken, asıl davanın dava şartı yokluğundan reddine karar verilmesi doğru görülmemiş kararın bu nedenle bozulması gerekmiştir." gerekçesiyle Bölge Adliye Mahkemesi kararının kaldırılmasına, İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.

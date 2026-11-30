@@ -156,7 +156,7 @@ Bununla birlikte 3402 sayılı Kadastro Kanunu'nun 19/11. maddesi, muhdesatın a
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648088100)
 
-Muhdesat tespiti davalarında, ortaklığın giderilmesi davasının yargılaması sırasında muhdesatın davacı tarafça meydana getirildiğini açıkça kabul edenler dışında kalan ve muhdesatın üzerinde bulunduğu taşınmazda paydaş olan tüm tapu maliklerinin ya da mirasçılarının davada taraf olmaları gerekmektedir. Dosya içerisindeki bilgi ve belgelerden, dava konusu taşınmazın tarafların ortak murisi Ferhat Tocan adına kayıtlı olduğu, mirasçılardan ...'in muhdesat iddiasını kabul ettikleri gerekçesi ile davada taraf gösterilmedikleri, ancak adı geçenlerin kabul beyanı olup olmadığının, dosya getirilip denetlenmediği anlaşılmaktadır.
+Muhdesat tespiti davalarında, ortaklığın giderilmesi davasının yargılaması sırasında muhdesatın davacı tarafça meydana getirildiğini açıkça kabul edenler dışında kalan ve muhdesatın üzerinde bulunduğu taşınmazda paydaş olan tüm tapu maliklerinin ya da mirasçılarının davada taraf olmaları gerekmektedir. Dosya içerisindeki bilgi ve belgelerden, dava konusu taşınmazın tarafların ortak murisi ... adına kayıtlı olduğu, mirasçılardan ...'in muhdesat iddiasını kabul ettikleri gerekçesi ile davada taraf gösterilmedikleri, ancak adı geçenlerin kabul beyanı olup olmadığının, dosya getirilip denetlenmediği anlaşılmaktadır.
 
 ## Yargıtay 8. HD 2020/3132 K.
 

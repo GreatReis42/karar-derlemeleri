@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2019/2463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501212400)
+
 Davanın, 5434 sayılı Kanun kapsamında davacıya bağlanan ölüm aylığının sebepsiz zenginleşmeye dayalı olarak kesilmesi ile istirdatına yönelik kurum işleminin iptali istemine ilişkin olması ve davaya Asliye Hukuk Mahkemesi sıfatıyla bakılmış olması karşısında, 23 Temmuz 2016 tarih ve 29779 sayılı Resmî Gazete’de yayımlanan 6723 sayılı Kanun'un 21. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 60. maddesi uyarınca temyiz incelenmesi işi; Yargıtay Kanununun 14. maddesi ve en son iş bölümü kararı gereğince niteliği bakımından Yargıtay 3. Hukuk Dairesi'nin işbölümü alanı içine girmektedir.
 
 ## Yargıtay 19. HD 2019/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518905700)
 
 Mahkemece yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporuna göre, davacının davaya konu aracı bizzat davalıya iade etmediği, dava dışı kişiye sattığı ve parasını tahsil ettiği, davacının ödediği taksitlere ilişkin sıralı iki senedi ibraz edemediği ve taraflarca 420,00 veya 490,00 TL lik hiçbir senedin ibraz edilememesi nedeniyle sıralı senetlerin hiç düzenlenmediği ve takibe konu 6.500,00 TL'lik senedin araç satış sözleşmesi gereği bakiye satış bedelinin teminatı amacıyla düzenlenmiş olduğu, davacının 1.600,00 TL ödeme iddiası karşısında davalının bu hususu kabul etmediği gözetilerek davacıya yemin teklif etme hakkının hatırlatıldığı davacının yemin teklif etmeyeceklerini beyan ettiği, bu durumda taksitli satış bedeli olarak belirlenen 10.150,00 TL'den yapılan toplam 4.990,00 TL. ödemenin mahsubu ile 5.160,00 TL. bakiye alacağın mevcut olduğu, yapılan ödemelerin ödeme tarihleri itibariyle mahsubu sonucu davacının takip tarihi itibariyle 5.160,00 TL. asıl alacak ve 608,60 TL. işlemiş faizden sorumlu olması gerektiği gerekçesiyle davanın kısmen kabulü ile % 40 icra inkar tazminatına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -33,6 +37,8 @@ Dava icra takibine konu bonodan dolayı borçlu bulunmadığının tespiti ve is
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/5220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452147000)
 
 Davacı vekili, davalının müvekkili şirkete ait bir kısım hamiline yazılı hisse senetlerinin sahibi olduğunu iddia ederek ...
 
@@ -44,12 +50,14 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamı uyarınca dava konusu hisse sen
 
 …
 
-...- Dava, sebepsiz zenginleşmeye dayalı istirdat talebine ilişkindir. Davalı yanca, ... Eyalet Mahkemesi tarafından verilen 14...2010 tarihli 8 O 454/07 nolu kararın tenfizi istemiyle ... 4. Asliye Hukuk Mahkemesinde açılan davanın kabulüne karar verilmiş ve karar Yargıtay denetiminden geçerek 28.09.2012 tarihinde kesinleşmiştir. Kesinleşen karara istinaden davacı, 30.11.2012 tarihinde davalı avukatı Bora Berk Özyıldız hesabına 283.536,03 TL yatırmış olup bu husus tarafların kabulündedir. Mahkemece benimsenen bilirkişi raporu uyarınca, 66.953,67 EURO asıl olacak, 37.270,88 EURO işlemiş faiz olmak üzere toplam 104.224,55 EURO karşılığı Türk Lirasının davacı yanca ödenmesi gerekirken yapılan hatalı hesap sonucu 121.898,55 EURO karşılığı 283.536,03 TL’nin davalı yan avukatına ödendiği anlaşılmaktadır. Somut olayda Borçlar Kanunu 99.maddesi uyarınca yabancı para borcunun ödeme günündeki rayici üzerinden Türk Lirası karşılığı olarak borcun ifası sağlanmış olup, bu durumda davalının sebepsiz zenginleşmesi de Türk Lirası cinsinden olmuştur.
+...- Dava, sebepsiz zenginleşmeye dayalı istirdat talebine ilişkindir. Davalı yanca, ... Eyalet Mahkemesi tarafından verilen 14...2010 tarihli 8 O 454/07 nolu kararın tenfizi istemiyle ... 4. Asliye Hukuk Mahkemesinde açılan davanın kabulüne karar verilmiş ve karar Yargıtay denetiminden geçerek 28.09.2012 tarihinde kesinleşmiştir. Kesinleşen karara istinaden davacı, 30.11.2012 tarihinde davalı avukatı ... hesabına 283.536,03 TL yatırmış olup bu husus tarafların kabulündedir. Mahkemece benimsenen bilirkişi raporu uyarınca, 66.953,67 EURO asıl olacak, 37.270,88 EURO işlemiş faiz olmak üzere toplam 104.224,55 EURO karşılığı Türk Lirasının davacı yanca ödenmesi gerekirken yapılan hatalı hesap sonucu 121.898,55 EURO karşılığı 283.536,03 TL’nin davalı yan avukatına ödendiği anlaşılmaktadır. Somut olayda Borçlar Kanunu 99.maddesi uyarınca yabancı para borcunun ödeme günündeki rayici üzerinden Türk Lirası karşılığı olarak borcun ifası sağlanmış olup, bu durumda davalının sebepsiz zenginleşmesi de Türk Lirası cinsinden olmuştur.
 Bu itibarla mahkemece fazla yapılan ödemenin Türk Lirası olduğu, davalının Türk Lirası cinsinden sebepsiz zenginleştiği göz ardı edilerek, fazla ödemenin EURO cinsinden hesaplanması ve ....670 EURO’nun ödeme gününden itibaren 3095 sayılı Kanun 4/a maddesi uyarınca işleyecek faizi ile birlikte tahsiline dair hüküm kurulması doğru olmamış hükmün bu nedenle bozulması gerekmiştir.
 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/4511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454234000)
 
 Davacı vekili, müvekkil şirketin 28.02.2014 tarihinde keşide ederek dava dışı ...’a verdiği 14.400,00 TL bedelli çekin, ciro edilerek verildiği dava dışı ...’ın yedindeyken çalındığını, söz konusu çekin ... 2. Ticaret Mahkemesi’nin 2014/64 D.iş sayılı dosyası ile iptaline karar verildiğini ve ödeme yasağı konulduğunu, davalı banka tarafından yasal hamil sıfatıyla ödeme yasağı kaldırılarak icra takibi başlatıldığını ve müvekkili şirketin haciz baskısı altında çek bedelini ödemek zorunda kaldığını ileri sürerek, müvekkili şirketin ... .
 
@@ -67,6 +75,8 @@ SONUÇ :Temyiz edilen hükmün açıklanan nedenlerle DÜZELTİLEREK ONANMASINA
 
 ## Yargıtay 17. HD 2017/11718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390946700)
+
 Davacı vekili, müvekkiline zorunlu mali sorumluluk sigortalı araç sürücüsünün, davalıların desteği ...'a çarptığını, ölenin hak sahipleri olan davalılara 23/11/2009 tarihinde 16.410,51 TL destekten yoksun kalma tazminatının ödendiğini, ölenin tam kusurlu olduğundan müvekkili şirket tarafından davalılara sehven ödenen destekten yoksun kalma tazminatının iadesi amaçlı davalılar aleyhine ilamsız takip başlatıldığını, davalı - borçlular tarafından takibe itiraz edildiğini açıklayıp itirazının iptali ile takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -81,6 +91,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazının
 
 ## Yargıtay 19. HD 2016/15577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277077900)
+
 Davacı vekili, müvekkili tarafından davalı aleyhine icra takibine geçildiğini, davalının takibe itirazının haksız olduğunu, davalının müvekkili şirket ile hukuki ilişkisinin .... Ticaret Mahkemesi'nin 2011/185 Esas sayılı dosyası olduğunu, dosya konusunun davalı firma tarafından müvekkili aleyhine başlatılan icra takipleri ile müvekkilinden cebri icra tehdidi altında fazla yapılan tahsilat olduğunu, .... Ticaret Mahkemesi'nin 2011/185 E. sayılı dosyasında şimdilik 1.000,00 TL için ikame edilen istirdat davası sonucu elde edilen hüküm gereği, 1.000,00 TL ayrıca ilamlı icraya konu edildiği için, takip talebinde de belirtildiği gibi 141.130,29 TL'den mahsup edilerek, bakiye 140.130,29 TL üzerinden ilamsız icra takibi yapıldığını ileri sürerek davalının itirazının iptaline, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının talebinin zamanaşımına uğradığını savunarak, davanın reddini istemiştir.
@@ -92,6 +104,8 @@ Dava icra takibi nedeniyle borçlu olmadığı bir paranın istirdatı istemine 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün belirtilen gerekçe ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2016/10864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232216500)
 
 Davacı vekili, müvekkilinin keşidecisi olduğu 10.000,00 TL’lik çekten dolayı davalı tarafından müvekkili aleyhine takip başlatıldığını, müvekkilinin davalı ile ticari ilişkisinin bulunmadığını, çekin hatır çeki olarak dava dışı ...’e verildiğini, bu şahsın elinde iken çalındığını, bedelsiz olduğunu ileri sürerek müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir. 19.12.2012 havale tarihli dilekçesi ile davanın ıslahı ile borçlu olmadıklarının tespiti ile davalıya ödenmek zorunda kalınan paranın sebepsiz zenginleşme nedeni ile ödeme tarihinden itibaren işlemiş faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -106,9 +120,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle sonucu itibariyle doğru olan hükmün 
 
 ## Yargıtay 20. HD 2016/9311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/283274300)
+
 HMK'nın 19. maddesinin 4. bendine göre; “Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir. Uyuşmazlığın tüketici hakem heyeti tarafından verilen kararın iptali istemine ilişkin olmadığı, haciz tehditi altında ödenen bedelin istirdatı talebine yönelik olup sebepsiz zenginleşmeye dayandığı anlaşılmakla, kesin yetki kuralı bulunmayan davada davalının yetki itirazında da bulunmadığı anlaşıldığından uyuşmazlığın davanın açıldığı ... 3. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesince görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2016/7946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273365300)
 
 Davacı; bankadan kredi çeken ...’na kefil olduğunu, ...’ nun iflas etmesi üzerine kefili olduğu kredinin ödenmesi için banka tarafından kendisine başvurulduğunu, banka tarafından kendisine kredi kullanma imkanı sunulduğunu, ancak kredinin kendisine ödenmediğini, ...'nun borcu için ve ...’nun kefili olduğu ...k’in borcu için ödenmiş olduğunu, banka personelince ...'e ...'un kefil olması nedeniyle doğan borçtan da sorumlu olduğu ve ödenmemesi halinde haciz işlemleri başlatılacağının ifade edildiğini, iradesi yanıltılarak bu borcu da ödemek zorunda bırakıldığını, yapmış olduğu araştırmalar neticesinde kendisinin ...k’in borcunu ödemek zorunda olmadığını bu paranın kendisinin yanıltılarak ve zor durumundan faydalanılarak ödettirilmiş olduğunu anladığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.528,47 TL’nin ödeme tarihi olan 17.06.2005 tarihinden başlayacak en yüksek reeskont faizi ile birlikte davalı bankadan alınarak kendisine ödenmesine karar verilmesini dava ve talep etmiştir.
 
@@ -126,6 +144,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 20. HD 2016/7934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/239373700)
+
 Davacı 03.03.2015 tarihli dilekçeyle; dava dışı ...'in, davalılardan alacağını tahsil etmek üzere ... 10. İcra Müdürlüğünün 2013/9404 sayılı dosyasında icra takibinde bulunduğunu, anılan icra takip dosyasında bankaya İİK'nın 89/1. maddesi uyarınca haciz ihbarnamesi gönderildiğini, ...
 
 …
@@ -134,9 +154,13 @@ Davacı 03.03.2015 tarihli dilekçeyle; dava dışı ...'in, davalılardan alaca
 
 ## Yargıtay 20. HD 2016/7854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/239665300)
+
 Somut olayda, davacı ve davalı arasında vekâlet sözleşmesi bulunmadığı, vekalet sözleşmesinin dava dışı ... ile davalı avukat arasında olduğu, davacı ile ... arasında ise işçilik alacaklarından dolayı tazminat davası bulunduğu, davalı avukatın davacıyı ve ...'u birlikte borçlu olarak göstererek icra takibi yaptığı, icra baskısı altında ödenen bedelin davacı tarafından istirdatının talep edildiği anlaşılmakla, sebepsiz zenginleşme hükümleri çerçevesinde uyuşmazlığın genel mahkemede görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2016/7399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212113900)
 
 Davacı vekili, müvekkili bankanın müşterisi olan davalının,... ait olan seyahat çeklerini bankaya ibraz ederek tahsilini talep ettiğini, ilgili bankadan bu çeklerin basılı olduğuna ilişkin onay alınması üzerine gerekli kesintiler yapılarak davalıya ... ödeme yapıldığını, çek bedellerinin tahsil edilmesi için çek asıllarının ilgili bankaya gönderildiğini, ancak bankadan söz konusu çeklerin sahte olduğu bilgisinin alındığını ve çek bedellerinin ödenmediğini, davalıya bilgi verilerek davalı hesabında bulunan...alınarak ödenen paraya mahsup edildiğini, ancak bakiye .. ödenmesi için davalı ile defalarca görüşülmesine ve ihtarname gönderilmesine rağmen ödeme yapılmadığını, alacağın tahsili amacıyla başlatılan icra takibinin davalının haksız itirazı ile durduğunu ileri sürerek itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -152,12 +176,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 20. HD 2016/7048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236631900)
+
 …
 
 ... Sulh Hukuk Mahkemesince ise ... Sulh Hukuk Mahkemesinin 2008/620 Esas 2012/1588 Karar sayılı dosyası ile satış memurluğunun 2013/46 sayılı satış dosyası uyarınca alıcı ...'ın satış bedelini yatırmaması üzerine İİK'nın 133. maddesi gereğince satışın düşürülerek diğer alıcı hissedar ...'a 95.100,00.-TL bedelle satışın gerçekleştirildiği ve aradaki farkın İİK'nın 133. maddesi hükmüne göre satış memurluğunca doğrudan tahsil olunduğu, Satış memurluğunun işlemlerine yönelik şikayet başvurusu olması halinde görevli mahkemenin, satış memurluğunun bağlı bulunduğu Sulh Hukuk Mahkemesi olacağı ancak somut olayın özellikleri dikkate alındığında davacının davaya konu bedelin tarafına iadesi için ... Sulh Hukuk Mahkemesine sunduğu 03/03/2014 tarihli dilekçe üzerine 04/03/2014 tarihinde talebin reddine karar verildiği, davacının bunun üzerine yasal 7 günlük sürede satış memurluğunu hasım göstermek sureti ile mahkemeye şikayet niteliğinde bir dava açmadığı, 15/12/2014 tarihinde ...
 Asliye Hukuk Mahkemesine açılan dava ile de davacının davasını sebepsiz zenginleşme hukuki sebebine dayandırarak ihale alıcısı aleyhine istirdat davasını ikame ettiği, bu itibarla davada HMK'nın 2. maddesi gereğince ... Asliye Hukuk Mahkemesinin görevli bulunduğu gerekçesiyle görevsizlik kararı vermiş ve karar kesinleşmiştir.
 
 ## Yargıtay 4. HD 2016/3744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209183700)
 
 Davacı, davalı ....'nin diğer davalı ...'nden olan alacağını tahsil için başlattığı icra takibi sırasında kendisine ait adreste haciz yapıldığını, borçlu şirket ile arasında hiçbir bağ bulunmadığını, buna karşılık işyerinde haciz yapılması nedeniyle ticari itibarının zedelenmemesi için dosya borcu olan 39.290 TL'yi ihtirazi kayıt ile ödemek zorunda kaldığını, davalı alacaklı şirketin haksız haciz yaparak para tahsil etmesi, borçlu şirketin de sebepsiz zenginleşmesi nedeniyle ödediği tutardan müştereken ve müteselsilen sorumlu olduklarını iddia ederek uğradığı maddi zararın ödetilmesi isteminde bulunmuştur.
 
@@ -174,6 +202,8 @@ Dosya arasındaki bilgi ve belgelerden, davalı alacaklı şirketin davalı bor�
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve temyiz eden davalı şirket yararına takdir olunan 1.350 …
 
 ## Yargıtay 23. HD 2016/3339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233099900)
 
 Davacı vekili, davalı ile müvekkili arasında 11.06.2010, 13.07.2010, 03.10.2010 ve 28.12.2010 tarihlerinde sistem bağlantı anlaşması ve sistem kullanım anlaşması imzalandığını, sistem kullanım anlaşmasının 10. maddesinde TEİAŞ tesislerinde kullanıcının bağlı olduğu fidere 00.00-24.00 saatleri arasında üç veya daha fazla arıza intikal ederek kesicinin açması halinin bir ihlâl olarak düzenlendiğini, bu maddenin ihlâli durumunda TEİAŞ'ın yaptırım uygulayacağının ifade edildiğini, davalı TEİAŞ'ın Kasım 2011 döneminde müvekkilinin bağlı olduğu fiderlere 00.00-24.00 saatleri arasında üç veya daha fazla arızanın intikal ederek kesicinin açtığını iddia ettiğini, bu fider açmaları dolayısıyla müvekkiline 29.11.2010 tarihli yazı ile fatura muhteviyat çizelgesi ekindeki 41.893,59 TL'lik ceza faturası gönderdiğini, cezai şart faturasının müvekkili şirket tarafından usulsüzlüklere rağmen olası zararların büyümemesi ve ticari itibarının zedelenmemesi için ihtirazi kayıtla ödendiğini, sözleşmede tüm ihlâl hallerinde cezai şart uygulayabilmek için ihtar gönderilmesinin ve süre verilmesinin öngörüldüğünü, oysa TEİAŞ tarafından hiç bir ihtar gönderilmediği ve ihlâlin giderilmesi için süre
 verilmediğini, kesilen faturanın yasal dayanaktan da uzak olduğunu ileri sürerek, 41.893,59 TL'lik ceza bedelinin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
@@ -192,6 +222,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 19. HD 2016/3205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231068200)
+
 Davacılar vekili, müvekkili şirket müdürü olan diğer davacı ... tarafından davalılardan araç kiralanması sırasında istem üzerine sözleşmeye birleşik olan senedi isim ve bedel (45.000,00 TL) yazıp, diğer yerleri boş olarak imzaladığını, aracın kira bedelinin ödenip, iade edildiğini, davalı yanın kullanım sürecinde araca zarar verildiği iddia edilerek zarar bedelinin istendiğini, tespit yapılması ve zarar tutarının belirlenmesinden sonra varsa zararın tazmin edileceği bildirildiği halde senedin doldurularak kötüniyetli olarak senedi dava dışı ...'ye ciro edip, onun da ...'e ciro ettiğini, ...'in aleyhe 16.000,00 TL için icra takibine başladığını, davalılardan ...'ın zarar tazmini için senedin icraya konulduğunu savcılık ifadesinde beyan ettiğini, icra baskısı ile icra dosyasına 19.000,00 TL ödenmek zorunda kalındığını, böylece davalı yanın haksız zenginleştiğini belirterek, borçlu olunmadığının tespiti ile 19.000,00 TL'nin ödenme tarihi olan 07.04.2012 tarihinden işleyecek ticari faizi, kötüniyet tazminatı ile davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, davalılardan ...'ın senet metninde yer almaması, diğer davalı ...'ın ise giriştiği bir icra takibi bulunmaması nedeniyle pasif husumet yokluğundan davanın reddini istediği gibi, senedin teminat olarak verildiğinin de yazılı delille ispatı gerektiğini bildirerek davanın reddini istemiştir.
@@ -206,6 +238,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin da
 
 ## Yargıtay 3. HD 2016/2943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205485200)
+
 Davalı vekili cevap dilekeçesinde; davalı idarenin hatalı yaptığı ödemeyi ancak idari dava açma süresinde geri isteyebileceğini ancak bu sürenin geçmiş olduğunu, ayrıca dava konusu olayda müvekkilinin bir kusuru olmadığı gibi, yapılan döner sermaye ödemesinin müvekkilinin fiilen yürüttüğü görev üzerinden yapılmasının adil olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -217,6 +251,8 @@ Davada, davalı gerçek kişi aleyhine davacı idare tarafından yapılan fazla 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2016/2402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177974800)
 
 Davalı Banka vekili, davanın zamanaşımı, husumet ve esas yönünden reddini istemiştir.
 

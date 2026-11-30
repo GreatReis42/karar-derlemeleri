@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914794300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davalı borçlu icra dosyasına verdiği itiraz dilekçesinde borca itiraz etmiş olmakla birlikte özel bir itiraz ileri sürmediğinden ispat yükü davacı alacaklıya aittir. Davacının ticari defterlerine göre davacının davalıdan 11.100,00 TL cari hesap alacağı bulunmaktadır.
 
 …
@@ -41,6 +43,8 @@ binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235
 
 ## İstanbul BAM 15. HD 2023/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913723900)
+
 Dava; taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan ayıplı iş bedelinin tahsili için yapılan icra takibine vaki itirazın iptali, takibin devamı ve icra inkar tazminatı talebine ilişkin olup; mahkemece davanın.
 
 …
@@ -58,6 +62,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istina
 
 ## İstanbul BAM 15. HD 2023/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893479300)
+
 20/09/2018 tarihli bilirkişi raporununda birleşen dava ile ilgili davalının ticari defterlerinin incelenmesi sonucu olarak 606.318,79 TL, müvekkili şirketin defterlerinin incelenmesi sonucu olarak ise -daha önceden yapılan 50.000,00 TL'lik ödemenin düşülmesi nedeniyle- 559.048,83 TL alacaklarının olduğuna dair tespitte bulunulduğunu, asıl dava için ise "...ödemelerin dava konusu toplam 140.000,00 TL değerindeki çeklere ilişkin yapılıp yapılmadığı hakkında takdirin mahkemeye ait olduğu..." değerlendirmesi yapıldığını, müvekkili şirketin bir ödeme aracı olması nedeniyle çeki alır almaz muaccel olan cari hesabına kaydettiğini, muhasebesel anlamda doğru yöntemin de bu olduğunu, davalının kendi defter kayıtlarına dahi işlemediği bir ödemenin sadece "makbuz" üzerinden değerlendirmeye alınmasının kabul edilebilir olmadığını, çünkü TBK'nın 102.maddesinde "Makbuzda bir açıklık bulunmadığı durumda ödeme, muaccel borç için yapılmış sayılır.
 Birden çok borç muaccel ise ödemenin, borçluya karşı ilk olarak takip edilen borç için yapılmış olduğu kabul edilir." açık hükmü gereğince yapılan toplamda yapılan 50.000,00 TL'lik ödemenin, çeklere mahsuben değil; tarafların aralarında mevcut olan cari hesaptaki bakiyeye mahsuben olduğunun kabul edilmesi gerektiğini, her ne kadar davalı aleyhine delil niteliğinde olsa da müvekkilinin alacağının varlığının bilirkişi raporları ile ispatlandığını ve ikrar edildiğini, ilgili alacak bakımından defter kayıtlarının da örtüştüğünü belirterek yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur. Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Asıl ve birleşen davada davacı yüklenici, davalı ise iş sahibidir. Taraflar arasında tekstil ürünü üretim konusunda sözlü eser sözleşmesi akdedilmiş olup, somut olayda taraflar arasında sözlü eser ilişkisi kurulduğuna yönelik bir ihtilaf bulunmamaktadır. Bakırköy ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyası ile, davacı şirket tarafından davalı aleyhinde 140.615,77 TL alacağın tahsili için ilamsız takip yapıldığı, davalının itirazı üzerine takibin durdurulduğu anlaşılmakta olup.
@@ -66,6 +72,8 @@ Esas sayılı dosyası ile, davacı şirket tarafından davalı aleyhinde 140.61
 Yine, gerek doktrinde gerekse Yargıtay içtihatlarında kabul edildiği üzere; ispat yükü, hayatın olağan akışına aykırı durumu iddia eden ya da savunmada bulunan kişiye düşer. Bu kabul, adi karine niteliğindedir ( bkz. Yargıtay 6. Hukuk Dairesi'nin 17/02/2022 tarih, 2018/3698 Esas, 2018/3394 Karar sayılı kararı). Karşılıklı edimleri içeren eser sözleşmelerinde yüklenicinin görevi eseri sözleşmesine, amacına ve tekniğine uygun tamamlayarak teslim etmek; iş sahibinin görevi ise, sözleşmede kararlaştırılan yükümlülükler varsa bunların yerine getirilmesiyle eserin bedelini ödemekten ibarettir. Kural olarak eser sözleşmesi ilişkisinin kurulması herhangi bir şekil şartına tabi olmayıp, tarafların "icap" ve "kabul" iradelerinin birleşmesiyle sözleşme ilişkisi kurulur.
 
 ## İstanbul BAM 45. HD 2023/424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877174200)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Her iki tarafta dilekçelerinin deliller kısmında her iki tarafın ticari defterlerini delil olarak göstermiş olmaları nedeniyle davacının davalı taraftan alacağının bulunup bulunmadığını tespiti için 6100 sayılı HMK m. 266'ya göre taraf defterleri üzerinde bilirkişi incelemesi yapılmasına karar verilmiştir.
 
@@ -86,6 +94,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 14. HD 2023/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879105600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...
 
 …
@@ -97,6 +107,8 @@ Tarafların da kabulünde olduğu üzere ilişkinin mal alım satımlarına ili�
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1.maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2023/271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878774500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Kredi kartı ile yapılan ödemeyi nakit ödeme olarak değerlendirdiğimizde ödeme yapılır iken ödemenin ne amaçla yapıldığı hususunda borçlu tarafından ödeme sebebine ilişkin açıklama ya da herhangi bir belge dosya kapsamında bulunmamaktadır. Buna mukabil davalı taraf gerek keşide ettiği ihtara cevapta gerekse dava dosyasına cevapta ödemeye ilişkin dosyada sureti mevcut düzenlediği 19.01.2018 tarihli makbuzu düzenlemiş ve kayıtlarına söz konusu makbuz açıklaması ile 3.500 TL tahsilatı ... adına olan hesabına işlemiştir.
 
@@ -111,6 +123,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 12. HD 2023/115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851595600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, bilirkişi raporuyla; '' tarafların ticari defter kayıtları ile BA-BS bildirimlerinin birbirini teyit ettiği, takibe konu faturalardaki malların teslim edildiğine dair belge olmasada davalı tarafından iade faturası düzenlenmediği , taraf ticari defter kayıtlarına istinaden davacı şirketin takip tarihi itibari ile davalı şirketten 60.477,84 TL alacaklı olduğu....'' nun tesbit edildiği, davalı şirketin BA formalarında da faturaların kaydedildiği, buna göre içeriği kabul edildiği gibi resmi kuruma bildirilen beyannamenin delil niteliğini haiz olduğu, tarafların ticari defter ve belgeleriyle de alacağın ispatlandığını,faturaların davalı ticari defterlerinde kayıtlı olması halinde veya Vergi Dairesi BA formları ile bildirilmesi halinde fatura içeriği malların davalıya teslim edildiğinin kabulü gerektiği, (Y.19.
 
 …
@@ -123,9 +137,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 3. HD 2022/3094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833325900)
+
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava ,davalı araçlarına yapıldığı ileri sürülen bakım ve onarım bedellerine ilişkin fatura alacaklarının tahsiline yönelik yapılan takibe karşı itirazın iptali ve icra inkar tazminatına yöneliktir. Davacı davalı araçlarına bakım ve onarım yaptığını ileri sürerken, davalı davacıdan alınan araçlarda gizili ayıp bulunması nedeniyle taraflar arasında davaların açıldığını,ancak anlaşma sağlanarak protokol yapıldığını,hatta bu protokolün 4 ay uzatıldığını,davacının bu gizli ayıpları giderecek işlem yapmamasına rağmen,davalı tarafa karşı bu faturaları tek taraflı düzenleyerek takibe konulduğunu, ihtaname ile gönderilen faturalara cevabi ihtarname ile itiraz edildiğini,tüm faturaları kabul etmedikleri bildirilmiştir. Tarafların ticari defterleri incelenmiş, mali müşavir bilirkişiden kök ve ek rapor alınmıştır. Mahkeme bilirkişi kök ve ek raporunda belirlenen asıl alacak ve resen hesaplanan işlemiş faiz alacağı doğrultusunda, alacak likit kabul edilerek icra inkar tazminatı da belirlenerek hüküm kurmuştur. Dava hizmet alımına dair fatura alacaklarına dayanmaktadır. TMK'nın 6. maddesine göre;
 Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür. TBK'nın 470. ve devamı maddelerinde (BK'nın 355. ve devamı maddelerinde) düzenlenen eser sözleşmesinden kaynaklanan uyuşmazlıklarda; işin yapılıp teslim edildiğini ve iş bedeline hak kazanıldığını kanıtlama yükü yükleniciye, iş bedelinin ödendiğini ispat külfeti ise, iş sahibine düşer. Davacının, genel kurallar içinde davalıya ait araca bakım hizmeti verdiğini kanıtlaması gerekir. Tarafların incelenen ticari defter kayıt ve belgelerine göre davacının alacağının cari hesap alacağı kaynaklı olarak toplam 82.611,04 TL olduğu,davacı tarafça davalıya noter ihtarnameleri ile gönderilen faturalar sebebiyle oluşan temerrüt gözetilerek davacının 5.039,09 TL işlemiş faiz alacağının oluştuğu,bu kapsamda davacının takipte davalıdan toplamda 87.650,13 TL alacaklı olduğu belirlenmiştir.
 
 ## İstanbul BAM 46. HD 2022/2188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816940300)
 
 İspat yükümlülüğündeki davacının; davalıya ödünç verdiği iddiasını ispat edemediği ve bu haliyle başlatılan takibe yönelik itirazın yerinde olup, itirazın iptali isteminin reddi kararında bir isabetsizlik bulunmadığı anlaşılmıştır.Bu itibarla; davacının istinaf talebinin dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve 6100 sayılı HMK 355. maddedeki, kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde yapılan inceleme neticesinde; özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre istinaf talebinin HMK/353.1.b.1 maddesi gereğince esastan reddine karar vermek gerektiği kanaatine varılmakla, oy çokluğu ile aşağıdaki hükmün kurulması cihetine gidilmiştir.

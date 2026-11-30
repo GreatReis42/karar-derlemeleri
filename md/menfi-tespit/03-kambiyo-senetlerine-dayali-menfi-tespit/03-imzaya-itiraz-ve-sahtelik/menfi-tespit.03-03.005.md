@@ -70,6 +70,8 @@ Diğer yandan mahkemece davacının asıl ve birleşen davalardaki istirdat tale
 
 ## İstanbul BAM 13. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200280500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket aleyhine ......İcra Müdürlüğü’nün ... E sayılı takip dosyasında kambiyo senetlerine mahsus örnek 10 ödeme emri düzenlenerek gönderildiğinin öğrenildiğini, ödeme emrinin henüz müvekkiline tebliğ edilmediğini, takipten 01.06.2018 tarihinde .... İcra Müdürlüğü’nün ... talimat nolu dosyası ile uygulanan ihtiyati haciz nedeniyle haberdar olunduğunu ve icra takip dosyasında inceleme yapıldığını, icra takip dosyasının dayanağını oluşturan ...
 
 …
@@ -83,6 +85,8 @@ evresinde talebe bağlı kalınmaksızın Savcılık aracılığıyla re'sen top
 Davacının istinaf başvurusunun KABULÜ ile; İstanbul ..... Asliye Ticaret Mahkemesi'nin .../02/2023 Tarih ve 2018/.... Esas - 2023/.. Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203148500)
 
 Ağır Ceza Mahkemesi’nin 2023/380 esas sayılı dosyası kapsamında Resmi Belgede Sahtecilik ve Kamu Kurum ve Kuruluşlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık suçlarından iddianame düzenlendiğini, Davalı taraf, bir yandan ... ile hiçbir ilişkileri olmadığını ileri sürerken; diğer yandan bizzat ...’e atılan mesajları delil olarak sunmakta ve kendi iddialarını bizzat kendileri çürüttüğünü, alınan raporda; senet üzerinde tahrifat bulunduğu, senedin bazı bölümlerinin kesildiği, yazı ve rakam ilavelerinin sonradan ve farklı el ürünüyle oluşturulduğu, senedin tedavül kabiliyetinin bu suretle suni olarak sağlanmaya çalışıldığı teknik olarak tespit edildiğini, bu bulgular, senedin ilk düzenleme amacı dışında, hukuka aykırı şekilde yeniden düzenlenerek takip konusu yapıldığını tartışmaya yer bırakmayacak açıklıkla ortaya koyduğunu, ...'ün müvekkilinden ev satın aldığı iddiası mesnetsiz olup müvekkilinin, ...'den satın aldığı taşınmaza karşılık davaya konu senedi imzaladığını,Davalının istinaf başvurusunun reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle
 sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İstanbul Anadolu 21. İcra Müdürlüğü'nün ... sayılı dosyası yönünden borçlu olmadığının tespiti talebine ilişkindir.Davayı konu İstanbul 21.
@@ -115,6 +119,8 @@ Usûl ve yasaya uygun İstanbul .... Asliye Ticaret Mahkemesi'nin 28/09/2023 tar
 
 ## İstanbul BAM 44. HD 2026/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202206800)
+
 İcra Müdürlüğü'nün ... sayılı takip dosyasının incelenmesinde; davalı takip alacaklısı tarafından davacı takip borçlusuna karşı 250.000,00 TL'lik 3 adet bonolara dayalı olarak asıl alacak ve işlemiş faizi ile toplam 760.556,51 TL'nin tahsili için kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı görülmüştür.04/07/2023 havale tarihli alınan bilirkişi raporunda özetle; borçlusu ..., kefili ..., alacaklısı ..., düzenleme tarihleri 31.12.2021, miktarları 250.000-TL olan 3 adet senet üzerinde ...'e atfen atılmış kefil imzalarının, ...'a ait karşılaştırma imzalarına kıyasla, ...'ın eli ürünü olmadığı kanaatine varıldığı sonucu bildirilmiştir.Davalı tarafça ön inceleme duruşmasının yokluklarında yapıldığı, ileri sürülmüş ise de, davanın mutlak defi niteliğinde imza itirazından kaynaklandığı, sunulu istinaf dilekçesine bakıldığında davalı yönünden hak kaybına uğratacak bir ihlalin bulunmadığı, davalı tarafça sunulacak bir delil bulunmadığı, savunma hakkı kısıtlanmamış olmakla bu nedenle istinaf talebinini yerinde bulunmadığı anlaşılmıştır.Menfi tespit davasında borçlu borcun varlığını inkar ediyorsa, kural olarak, hukukî ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve
 alacaklı hukukî ilişkinin ( borcun ) varlığını kanıtlamak durumundadır.Senetteki imzanın borçluya ait olduğunun ispat külfeti senet elinde olup, takibe başlayan ve imzanın borçluya ait olduğunu iddia eden alacaklıya aittir. (HGK 26/04/2006 tarih, 2006/12-259 E., 2006/231 K. sayılı kararı) Bu durumda davanın niteliği itibari ile imzanın borçluya ait olduğunu kanıtlama külfeti alacaklıya aittir. Bu kapsamda imza inkarı tüm senet ilgililerine karşı öne sürülebilen mutlak def'i niteliğindedir.Bu açıklamalara göre, eldeki dava dava konusu bonolardaki kefil imzasının sahte olduğu iddiasına dayalı açılmıştır.
 
@@ -129,6 +135,8 @@ Bakırköy 4. Asliye Ticaret Mahkemesi'nin 25/10/2023 tarih, 2022/897 E., 2023/8
 
 ## İstanbul BAM 44. HD 2026/451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201784100)
+
 30.11.2021 tarihli içtihatında; somut olayda, lehtarın cirosunun sahte olması nedeniyle birbirini takip eden geçerli ciro zinciri olmadığı için davalı bankanın 6102 sayılı TTK'nın 790. maddesine göre yetkili hamil olduğunu yani kendisine çek üzerinde bulunan hakkın geçtiğini ispat edemediğinden aynı Kanun'un 792. maddesine göre ispat yükünün davacı keşidecide olduğu düşünülemeyeceği, çünkü 6102 sayılı TTK'nın 792. maddesindeki düzenleme, çeki 6102 sayılı TTK'nın 788. maddesine göre geçerli bir ciro ile hakkın devredildiği ve yine 6102 sayılı TTK'nın 790. maddesine göre birbirini takip eden geçerli ciro zinciri ile ispat eden yetkili hamiller için olduğu, bu durumda çeki elinde bulunduran davalı bankanın, çeklerdeki lehtarın cirosunun sahte olması nedeniyle çeklerdeki hakkın geçerli ve birbirine bağlı ciro zinciri ile hak sahibi olduğunu ispat edemediğinden ve keşideciye başvuru hakkı bulunmadığından davanın kabulüne karar verildiğini, YHGK içtihatında değinildiği gibi ciro silsilesinde yer alan bir imzanın sahte olması durumunda ciro silsilesinde kopukluk olacağı yetkili hamilin çekteki hakkını ispat yükünün kendisinde olacağı ,ispat edememe durumunda kopukluktan itibaren lehdara
 ve keşideciye başvurma hakkı bulunmayacağı açıkça ifade edildiğini, istinaf başvurusunun esastan reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Asıl ve birleşen davaların çeklerdeki imza inkarına dayalı olarak borçlu bulunmadığının tespiti ile çeklerin davalı tarafça kötüniyetle iktisap edildiğinden bahisle menfi tespit talepli olarak açıldığı anlaşılmaktadır.
 
@@ -137,6 +145,8 @@ ve keşideciye başvurma hakkı bulunmayacağı açıkça ifade edildiğini, ist
 İstanbul 15. Asliye Ticaret Mahkemesi'nin 18/10/2023 tarih, 2023/237 E. 2023/827 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201463600)
 
 Davalı vekili cevap dilekçesinde özetle; davacı-borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, (2022/3878 - Manisa 1. İcra Dairesi - İcra Dosyası) öncelikle dava dilekçesinde belirtilen iddialarının tümünün geçersiz olduğunu, kambiyo senetleri illetten mücerret senetler olduğunu asıl borç ilişkisinden bağımsız bir borcu ifade ettiğini, davaya konu somut olayda imzaların Borçlu-Davacıya ait olduğunu, gerçek bir kambiyo borç ilişkisini içerdiğini, dava dilekçesinde bahsedilen İzmir 17.
 

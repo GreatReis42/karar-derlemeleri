@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979404400)
+
 İLK DERECE MAHKEMESİ KARARI İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tarafların iddia ve savunmaları, toplanan deliller ile alınan bilirkişi raporları ve tüm asıl ve karşı dava kapsamı birlikte değerlendirildiğinde; taraflar arasında 16/07/2012 tarihli protokol düzenlendiği, buna göre davacının hisse devrine ilişkin anlaşma yapıldığı, anlaşma gereği hali hazırda icra takibine konu edilmiş alacakların ileriki dönemlerde tahsil edilmesi halinde yapılacak tahsilatın eşit olarak dağıtılacağı konusunda anlaştıkları, 23/12/2019 tarihli bilirkişi raporuyla davacı tarafın bu madde gereği talep edebileceği miktarın 56.837,00 TL olarak bulunduğu anlaşıldığından asıl davanın kısmen kabulüne, davalı tarafça likit ve bilinebilir borca ödeme yapılmadığı halde haksız olarak itiraz edildiğinden icra inkar tazminatına hükmedilmesine, karşı dava yönünden yapılan yargılamada; taraflar arasındaki protokolün 5 nci maddesi gereğince tarafların, protokol tarihine kadar şirketle ilgili yapılmış olan tüm işlemlerden ve hesaplardan ötürü birbirlerini ayrı ayrı gayrikabili rücu ibra ettiklerinden ve karşı davada da yanlış hesaplama
 yapıldığından bahisle talepte bulunulduğundan karşı davanın reddine" karar verilmiştir.Bu karara karşı davalılar - karşı davacılar vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -39,6 +41,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davalı-karşı davacı
 
 ## İstanbul BAM 16. HD 2023/1129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918598500)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 8.
 
 …
@@ -50,6 +54,8 @@ Ancak somut olayda, davaların ilgili icra dosyalarının, takip dayanaklarını
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 10/11/2022 tarih ve 2020/578 Esas - 2022/811 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/1093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909988600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında; "...Mahkememizce dosya arasına getirtilen tüm kayıt ve belgeler, bilirkişi raporları, icra takip dosyaları ve Kayseri 3. Aile Mahkemesi'nin 2021/180 Esas sayılı dosyası bir bütün halinde değerlendirildiğinde; Kayseri 2.
 
@@ -64,6 +70,8 @@ gerektiğini, kural olarak inşai davalarda ve eda davalarında hukuki yararın 
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/12/2022 tarih ve 2021/211 E - 2022/894 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958223000)
 
 Davalı vekili cevap dilekçesi ile, usule ilişkin olarak HMK 114/1-h,ı maddeleri uyarınca dava şartları arasında derdestlik itirazı yer aldığını, aynı icra dosyası ile ilgili mahkememizin ... Esas ...
 
@@ -83,6 +91,8 @@ Hakkı ihlal edilen bir kişi davacı olarak mahkemelere başvurabilir. Ancak ma
 
 ## İstanbul BAM 16. HD 2023/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914588400)
+
 G E R E K Ç E: Ödeme iddiasına dayalı olarak açılan menfi tespit davasında, ilk derece mahkemesince davanın konusuz kaldığından bahisle karar verilmesine yer olmadığına, yargılama gideri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verildiği, davalı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır. Davalı vekilinin usule yönelik istinaf başvurusunda; davacı tarafça 100.000 TL ödeme iddiasında bulunulmasına rağmen 10.000 TL üzerinden, menfi tespit davasının kısmi dava olarak açılmasının usul ve yasaya aykırı olduğunu, davacının dava açmakta hukuki yararının bulunmadığını ve davanın reddi gerekirken karar verilmesine yer olmadığına karar verilmesinin yerinde olmadığını ileri sürmüştür. Davacı vekilinin dava dilekçesinde, müvekkili ... İnşaat ...Ltd.
 Şti. tarafından, 19/07/2019 tarihinde davalı alacaklıya 100.000 TL ödeme yapıldığını, davalı alacaklı tarafça icra dosyasına bildirilmeyerek takibe devam edildiğini ileri sürdüğü, dava dilekçesi ekinde sunulan 17/12/2021 tarihli talep evrakından, borçlu vekili sıfatıyla 100.000 TL ödemeye ilişkin tahsilat makbuzunun da dilekçe ekinde sunularak, borçtan mahsubunun talep edildiği, İcra Müdürlüğü'nün borçlu vekilinin talebini 22 Aralık 2021 tarihli yazısı ile reddine karar verdiği anlaşılmıştır. Dosyaya sunulan Tapu ve Kadastro Genel Müdürlüğü'ne yazılan 03/11/2020 tarihli haciz müzekkeresinde ve haciz tutanağında borç miktarının davacı ödemesi düşülmeden yazıldığı anlaşılmıştır. Davalı alacaklı tarafça ....k tarafından yapılan 100.000 TL ödeme icra dosyasına davadan sonra 25/04/2022 tarihinde bildirilmiştir. Alacaklı tarafça icra takibinin ödeme mahsup edilmeksizin devam ettirildiği anlaşıldığından, davacının dava açmakta hukuki yararı bulunmaktadır.
 Davalı tarafça icra takibinden sonra davadan önce yapılan ödemenin, icra dosyasına bildirilmemesi nedeniyle dava açıldığı, dava değerinin aslında 100.000 TL olduğu, davacı tarafça 10.000 TL üzerinden kısmi dava olarak açıldığı, davalı alacaklının davacı tarafın ödeme iddiasını davadan sonra doğrulayarak icra müdürlüğüne bildirdiği anlaşılmıştır. Kural olarak menfi tespit davasının kısmi dava şeklinde açılması usule uygun olmayıp, mahkemece davacı vekiline dava değeri olan 100.000 TL üzerinden harcın tamamlatılması, bu miktar üzerinden yargılamaya devam edilmesi, daha sonrada davanın kabulüne karar verilerek, yargılama giderleri ve vekalet ücretinin davalı üzerinde bırakılması gerekirken, mahkemece kısmi dava üzerinden" karar verilmesine yer olmadığına karar verilmesi" yerinde değilse de; istinaf edenin davalı olması göz önüne alındığında, istinaf başvurusunun aleyhine sonuç doğurması mümkün bulunmadığından, davalının ileri sürdüğü istinaf sebeplerinde hukuki yararı bulunmadığından, yerinde görülmeyen istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -90,6 +100,8 @@ Davalı tarafça icra takibinden sonra davadan önce yapılan ödemenin, icra do
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918322400)
 
 Davalı vekili cevap dilekçesinde özetle; davacının iadesini istediği toplam 3 adet senet bedeli toplamı 300.000,00 TL ile 120.000,00 TL bedelli ipoteğin fekkini talep ettiği bu davada dava değerini 420.000,00 TL olarak gösterip bu miktar üzerinden harç yatırması gerekirken eksik harç yatırarak bu davayı açtığını, davacının, dava dışı ... ..Ltd.
 
@@ -118,6 +130,8 @@ Türk Medeni Kanunu’nun 881/1 maddesinde ise, "Halen mevcut olan veya henüz d
 
 ## İstanbul BAM 44. HD 2023/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912540900)
+
 72/6), yani mevcut davaya artık istirdat davası olarak devam edilmesi gerektiğini, Borçlunun menfi tespit davasında takibin durdurulması için ihtiyati tedbir kararı talep etmemiş olması ya da tedbir talebinin mahkemece reddedilmesi durumunda, menfi tespit davası devam ederken takip konusu borç ödenmişse, menfi tespit davasının artık istirdat davasına dönüşeceğini, menfi tespit davası sonuçlanmadan önce borcun alacaklıya ödenmesiyle, menfi tespit davasının kendiliğinden istirdat davasına dönüşeceğini, bu durumda mevcut davaya istirdat davası olarak kaldığı yerden devam edilmesi gerektiğini beyan ederek, Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava kambiyo senedinden kaynaklanan menfi tespit davası olup, somut olayda davacının İstanbul ...
 İcra Dairesi'nin ... esas sayılı dosyası nedeniyle borçlu olmadığının tespitini ve bu icra takibinin iptalini talep ettiği, incelenen icra dosyası içeriğine göre, davacının icra dosyasına 28.10.2022 tarihinde ödeme yaptığı ve dosyanın infazen kapatıldığı, eldeki davanın ise yapılan ödemeden sonra 31.10.2022 tarihinde açıldığı anlaşılmaktadır.
 
@@ -126,6 +140,8 @@ Hukuki yarar dava şartlarındandır. Borçlu borcunu ödedikten sonra, artık m
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 13/04/2023 tarih ve 2022/741 E., 2023/286 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 1. HD 2023/621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883454000)
 
 Dava, İİK'nın 89/3 maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan 3 kişi tarafından açılan menfi tespit isteğine ilişkindir.
 
@@ -136,6 +152,8 @@ Bu itibarla ticari iş niteliğindeki kambiyo senedine istinaden başlatılan ta
 Bu nedenle, icra takibi kambiyo senedine dayalı olup mutlak ticari dava niteliğinde olacağından eldeki dosyaya bakma görevinin Erzurum Asliye Ticaret Mahkemesi'ne ait olduğu anlaşılmaktadır.
 
 ## Ankara BAM 21. HD 2023/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909355900)
 
 Davacı vekili dava dilekçesinde özetle; davacı ile dava dışı .... Şti. arasında genel kredi sözleşmesi akdedildiğini, davalının bu sözleşmeye kefil sıfatı ile imza attığını, borçlu firmanın edimini yerine getirmemesi üzerine kredi sözleşmesinde hesabın kat edilerek taraflara ihtarname gönderildiğini, usulüne uygun tebligata rağmen borcun ödenmediğini, bunun üzerine Ankara 2. İcra Dairesinin 2015/2888 esas sayılı dosyasında ilamsız takibe giriştiklerini, davalının haksız olarak takibe itiraz ettiğini, bu nedenle takibin durdurulduğunu iddia ederek haksız itirazın iptali ile takibin devamına, alacağın %20'sinden az olmayacak şekilde icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmesini dava ve talep etmiştir.
 
@@ -149,6 +167,8 @@ Davalı birleşen davasında Ankara 22. İcra Müdürlüğünün 2015/2888 esas 
 
 ## İstanbul BAM 12. HD 2023/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884195800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 05/08/2014 tarihli ''Devir Sözleşmesi'' başlıklı belgenin içeriğinin, ... A.Ş.' nin tüm nama yazılı hisselerinin satım ve devrine ilişkin sözleşme olduğu, sözleşmenin ... ve ... ile ... arasında düzenlenmiş olduğu, davalılar sözleşmenin tarafı olmadığı gibi, senet metninde mücerret borç ikrarı niteliğini kaldıracak bir ibare de bulunmadığı, sözleşmenin 2. maddesinin son paragrafında dava konusu senede atıf yapıldığını, 2. maddenin son paragrafının aynen ''... tarafından ... ve ...' e elden verilen 800.000-TL alacak karşılığında ...'a 25/01/2014 tanzim tarihli şahsi senet 31/12/2014 tarihinde ödenecektir.
 
 …
@@ -160,6 +180,8 @@ Yukarıda da açıklandığı üzere bonoya dayalı menfi tespit davasında yeni
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 53. HD 2023/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044472200)
 
 İcra Dairesi'nin ... esas sayılı dosyasında davacı karşı davalının ödemesi sonrası bakiye 6.262 EURO'dan ve ferilerinden borçlu olmadığının tespitine, davalı-karşı davacının karşı davasının reddine karar verilmesi gerektiği gerekçesi ile; davacı-karşı davalının davasının KABULÜ ile İstanbul Anadolu ...
 İcra Dairesinin ... esas sayılı dosyasında davacı karşı davalının ödemesi sonrası bakiye 6.262 EURO'dan ve ferilerinden borçlu olmadığının TESPİTİNE, Davalı-karşı davacının karşı davasının REDDİNE, karar verilmiş karara karşı davalı- karşı davacı vekili istinafa başvurmuştur.Davalı - karşı davacı vekili istinaf dilekçesi ile; icra takibine itiraz eden davacı-karşı davalının menfi tespit davası açmakta hukuki yararı bulunmadığını, bilirkişi incelemesi neticesinde dosyaya sunulan rapora yaptıkları itirazlar değerlendirilmeden, alınan raporun hükme esas alındığını, bu yönüyle de verilen kararın usule aykırı olduğunu, müvekkili şirketin yabancı bir şirket olduğunu, yapılan işlerde, verilen hizmetlerde yabancı para cinsiyle çalıştığını, müvekkilinin, Türkiye'de çalışmaya başladığı ilk günden itibaren tüm müşterileri ile yabancı para cinsinden çalıştığını, davacı karşı davalının dava konusu işten önce aldığı servis hizmetinde verilen servis ücret tarifesine göre ödeme yaparak ve esasen ücret tarifesini kabul ettiğini, buna ilişkin belgelerin dosyaya sunulduğunu, dava konusu iş için servis talep edildiğinde sunulan maillerden ve şifahi olarak servis ücret tarifesinin görüşüldüğünü, davacı

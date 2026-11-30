@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2019/2432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503222800)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -30,7 +32,7 @@ Davalı ... vekili; davanın zamanaşımı yönünden reddi gerektiğini, durumu
 
 …
 
-Mahkemece, protokolsüz dönemde davalı bankanın, banka kartı verilmesinde ve ödemelerin yapılmasında gerekli belgeleri usulünce saklamadığı, Bağ-kur ile davalı banka arasında düzenlenen protokollü dönemdeyse emeklinin ölüm kaydının nüfustan araştırılması ve ...... kartlarının yılda bir yenilenmesi kurallarının ihlal edilmesi gerekçeleriyle davalı bankanın sorumlu olduğunun kabulüyle aleyhine açılan davanın kısmen kabulüne, sigortalı muris Şerafettin Yiğit mirasçılarının ise; murisin emekli aylığını çektikleri yönünde herhangi bir delil elde edilemediğinden sorumluluklarının bulunmadığı gerekçesiyle haklarında açılan davanın reddine, asıl alacağın %20'si oranında icra inkar tazminatının davalı ...
+Mahkemece, protokolsüz dönemde davalı bankanın, banka kartı verilmesinde ve ödemelerin yapılmasında gerekli belgeleri usulünce saklamadığı, Bağ-kur ile davalı banka arasında düzenlenen protokollü dönemdeyse emeklinin ölüm kaydının nüfustan araştırılması ve ...... kartlarının yılda bir yenilenmesi kurallarının ihlal edilmesi gerekçeleriyle davalı bankanın sorumlu olduğunun kabulüyle aleyhine açılan davanın kısmen kabulüne, sigortalı muris ... mirasçılarının ise; murisin emekli aylığını çektikleri yönünde herhangi bir delil elde edilemediğinden sorumluluklarının bulunmadığı gerekçesiyle haklarında açılan davanın reddine, asıl alacağın %20'si oranında icra inkar tazminatının davalı ...
 
 …
 
@@ -41,6 +43,8 @@ Mahkemece, protokolsüz dönemde davalı bankanın, banka kartı verilmesinde ve
 SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle icra inkar tazminatına ilişkin gerekçede yer alan ''...asıl alacağın %20'si oranında icra inkar tazminatının davalı ... Bankasından alınarak davacıya verilmesine...'' cümlesinin ve hüküm fıkrasının (1) numaralı bendinde yer alan ''asıl alacağın %20'si oranında icra inkar tazminatının davalı ... Bankasından alınarak davacıya verilmesine'' cümlelerinin çıkarılmasına, davacının tüm davalının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 18/04/2019 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2019/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479296200)
 
 Mahkemece; bozma öncesindeki 30/05/2012 tarihli gerekçeli kararda; vekaletnamede ismi geçen temsilciler ile imza sirkülerinde ismi geçen temsilcilerin farklı kişiler oldukları, imza sirkülerinde iki kişinin birlikte temsile yetkili olduğunun belirtildiği, son temsilcilerden usulünce alınacak vekaletname ibraz edilmesi hususunda iki hafta kesin süre verilmesine rağmen bir sonraki duruşmaya kadar usulüne uygun vekaletname ibraz edilmediği, davaya vekalet ehliyeti bulunmadığı, HMK 114/...-(f) maddesi uyarınca bu hususun dava şartı olduğu gerekçesiyle; davaya vekalet ehliyeti bulunmadığından davanın usulden reddine karar verilmiş, bu hükmün davalı vekilince temyiz edilmesi üzerine, hüküm Yargıtay 18.
 
@@ -59,6 +63,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın eksik ve yete
 
 ## Yargıtay 3. HD 2019/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477492400)
+
 Davacı; ... Belediyesi Yazı İşleri Müdürü olan davalıya müktesebine göre değil bulunduğu kadronun derece/kademesine karşılık olarak 01/01/2009-28/02/2013 tarihleri arasında yapılan yersiz ve fazla maaş ödemesi neticesinde doğan kamu zararının tahsili amacıyla icra takibi başlatıldığını ileri sürerek, borçlunun icra takibine yaptığı itirazının iptaline ve takip konusu alacağın %20'sinden az olmamak üzere tazminata mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı; dava dilekçesinde sunulan iddiaların hukuki dayanaktan yoksun olduğunu, ... İcra Hukuk Mahkemesi'nin 2013/16 Esas sayılı kararı ile davacı idarenin yaptığı takibin dayanağı olan belgelerin İİK'nun 68.
@@ -76,6 +82,8 @@ Mahkemece; bilirkişiler tarafından hazırlanan her iki raporda, davalıya yap�
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı tarafın karar düzeltme isteğinin kabulü ile, Dairemizin 25.12.2017 tarih 2016/12031 E. - 2017/18142 K. sayılı düzeltilerek onama kararının kaldırılmasına …
 
 ## Yargıtay 13. HD 2018/11810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477038600)
 
 Davacı, 2004 yılında davalının kurumlarına sunarak bedelini tahsil ettiği 8 adet reçetedeki 28 adet küpürün sahte olması nedeniyle reçete bedeli ve 5 katı tutarındaki ceza bedeli toplamı olan 37.975,41 TL'nın tahsili amacıyla davalı aleyhine ... 7. İcra Müdürlüğü’nün 2012/10266 E. sayılı dosyası ile başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -96,6 +104,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalının temyiz dilekç
 
 ## Yargıtay 20. HD 2018/6343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445153500)
+
 Davacı vekili dava dilekçesinde ile özetle; davalı borçluların ... ili, ... ilçesi, ...mahallesi, 4489, 4562 ve 4563 parsel sayılı taşınmazlar üzerindeki dubleks meskenlerin ve bir kısım işyerlerinin maliki olduklarını, site yönetim kurulunda aidat ödemelerinin ev sahipleri tarafından ödeneceğinin kararlaştırıldığını, 634 sayılı Kat Mülkiyeti Kanununun 20. maddesine göre de ortak gider payı ve toplanacak avansın ödenmesinden kaçınılamayacağını, aidatların ödenmesi gerektiği tarihten itibaren %5 oranında gecikme tazminatı ödenmesi gerektiğini, bağımsız bölüme (101 nolu) ait ödenmeyen aidatların tahsili amacı ile icra takibi başlatıldığını, davalı borçluların haksız itirazı nedeniyle takibin durdurulduğunu beyan ederek; öncelikle davalı borçlu ...'un ...
 
 …
@@ -114,6 +124,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın, eksik ve yet
 
 ## Yargıtay 19. HD 2018/5604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461551700)
+
 Davacı vekili, davalının borcunu ödememesi üzerine davalı hakkında icra takibi yaptığını, davalının itirazının haksız olduğunu ileri sürerek davalının icra takibine yaptığı itirazının iptaline, takibin devamına ve takip konusu alacağın %20'sinden az olmamak üzere tazminata hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, muaccel hale gelememiş bir borç için icra takibi yapılamayacağını, davacının somut bir alacağı bulunmadığını savunarak davanın reddine, davacının %20 kötü niyet tazminatına mahkum edilmesine karar verilmesini istemiştir.
@@ -128,6 +140,8 @@ Bu durumda mahkemece öncelikle taraf vekillerini de dinlemek suretiyle takip do
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/4877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171700)
 
 Davacı vekili dava dilekçesinde özetle; davalı kat malikinin ödemediği aidat ve müşterek giderlerden kaynaklanan borcu nedeniyle ... 5. İcra Müdürlüğü'nün 2014/3360 E. sayılı ile başlattıkları ilamsız icra takibine davalı borçlu tarafından işlemiş faiz ile icra giderleri ve avukatlık ücreti yönünden itiraz edilmesi üzerine takibin durduğunu beyanla davalı borçlunun icra takibine itirazının iptali ile takibin devamına, itirazında haksız bulunduğundan %...den az olmamak üzere tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -147,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalının temyiz itirazlarının kab
 
 ## Yargıtay 20. HD 2018/3383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426035300)
+
 Davacı vekili dava dilekçesinde özetle; ...'nin yönetim hizmeti verdiği ... Evlerinde, 21 adet taşınmazın maliki olan davalı ...nin aidat ve yakıt giderlerini ödemediğini, hakkında başlatılan icra takibine itiraz ettiğini, itirazının haksız olduğunu beyan ederek; davalının... İcra Müdürlüğünün 2015/1699 E. sayılı dosyasına yaptığı itirazın iptaline, asıl alacağın %20'si oranında icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 Mahkemece; bilirkişi raporuna göre davalının birikmiş aidat borcunun 14.603,20 TL olarak hesaplandığı, icra dosyasındaki itirazın kötü niyetli olduğu gerekçesiyle; davanın kabulüne,... İcra Müdürlüğü'nün 2015/1699 E. sayılı icra takip dosyasındaki takibin devamına, davalı tarafından yapılan itirazın iptaline, davalı aleyhine %20 icra inkar tazminatına hükmedilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -163,6 +179,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ve davalı vekillerinin temyiz 
 
 ## Yargıtay 19. HD 2018/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416510800)
+
 Davacı vekili, davaya konu senette borçlu olarak adı geçen kişinin ... olduğunu ancak senedi imzalayan şahsın davalı ... olduğunun tespit edildiğini, bu durumun gerek imza incelemesi gerekse davalının beyanları ile sabit olduğunu, senet borcunun ödenmediği için davalı hakkında ... 2. İcra Müdürlüğü’ nün 2009/2059 E. sayılı icra dosyası ile takip yapıldığını, davalının takibe itiraz ettiğini ileri sürerek, senetten dolayı davacının alacaklı olduğuna ve davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı, senetteki imzanın kendisine ait olduğunu, senedi imzalarken bedel ve borçlu isminin yazmadığını ve bu senedin dava dışı ...’ ye teminat olarak verildiğini, senedin bedelsiz olduğunu belirterek, davanın reddini istemiştir.
@@ -176,6 +194,8 @@ HMK’nun 119 maddesinde dava dilekçesinin içeriği açıklanmıştır. Şayet
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/9296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371642400)
 
 Davacı, konut satın almak için araştırma yaparken ... komisyonculuğu yapan davalılarla tanıştığını, kendisine... bulunan bir taşınmazın gösterildiğini, taşınmazı beğendikten sonra kredi işlemlerine başladığını ve sonuçlandıktan sonra devir işlemlerinin gerçekleşmesi için tapu müdürlüğü’ne gidildiğinde tapu memurunun taşınmazda yıkım kararı olduğunu bilip bilmediğini sorduğunu, kendisine bilmediğini söylediğini ve satış işleminden vazgeçtiğini, satış işlemleri öncesinde davalılara 2.000,00 TL kapora ile alım-satım işlemleri ve vergiler için 2.500,00 TL ödeme yaptığını, ayrıca satıştan önce kendi ikamet ettiği konutu da satmak zorunda kaldığını, 2.000,00 TL kapora bedelinin iadesi için davalılar hakkında icra takibi başlattığını, davalıların itirazı üzerine takibin derduğunu ileri sürerek itirazın iptali ile takibin devamına, % 40 icra inkar tazminatı ile ve fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000,00 TL maddi tazminat ve 6.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -193,6 +213,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenle hükmün BOZULMASIN
 
 ## Yargıtay 11. HD 2017/6708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/384877000)
+
 Davacı vekili, taraflar arasında 06/04/2012 tarihinde "hisse ve işletme devri ön protokolü" imzalandığını, protokolün 2.maddesinde ön protokolün imzalanması halinde yatırımcıların 150.000 -USD kaporayı yatırmaları gerektiğinin düzenlendiğini, müvekkili ve dava dışı ...' nin her biri 75.000-USD olmak üzere toplam 150.000-USD'yi banka havalesi yoluyla protokoldeki hüküm doğrultusunda davalı ...'nın banka hesabına gönderdiklerini, taraflar arasında ... Tic.
 
 …
@@ -208,6 +230,8 @@ Kabule göre icra takibinde asıl alacakla işlemiş faiz talep edildiği ve dav
 SONUÇ: Yukarıda açıklanan nedenlerle, (1) nolu bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalılar yararına, (3) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/7493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222222500)
 
 Davacı, dava dışı ... Yapı Kooperatifinin üyesi olduklarını, kooperatif ile dava dışı ... arasındaki inşaat sözleşmesinden kaynaklanan ihtilaflarda kooperatifi ve kooperatif ortaklarını avukat olan davalının temsil ettiğini, davalı ile arasında 15.000 TL tutarında vekalet ücreti sözleşmesi düzenlendiğini, ancak davalı avukatın ... ile işbirliği yaparak kooperatife ve ortaklarına zarar verdiğini, bu nedenle davalıyı vekillikten haklı olarak azlettiğini ileri sürerek sözleşmede kararlaştırılan vekalet ücreti yönünden davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -225,6 +249,8 @@ Birleşen dava, icra takibine vaki itirazın iptali davasıdır. İcra inkar taz
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2. ve 3. bentte açıklanan nedenle, temyiz olunan hükmün davalı (birleşen dava davacısı) yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/4980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209814400)
 
 Davacı davalı aleyhine 18. İcra Müdürlüğünün 2012/13088 sayılı takip dosyasına konu icra takibinin yapıldığını, davalı tarafından icra takibine itiraz edildiğini, borçlunun itiraz dilekçesinin kabul etmediklerini, davacı tarafından davalı şirkete 20.09.2012 tarihli noter ihtarnamesinin gönderilerek ilk ücretinden ödenmeyen net 2.000,00 TL ile son ay ücreti olan 12.000,00 TL olmak üzere 14.000,00 TL’nin talep edildiğini, davalı tarafından hiç bir ödeme yapılmadığını, davacının hastanede göz hastalıkları uzmanı ve mesul müdürü olarak çalıştığını, itirazın iptali ile %20 sinden az olmamak üzere icra inkar tazminatının tahsiline karar talep etmiştir. Davalı davanın reddedilmesi gerektiğini savunmuştur.
 

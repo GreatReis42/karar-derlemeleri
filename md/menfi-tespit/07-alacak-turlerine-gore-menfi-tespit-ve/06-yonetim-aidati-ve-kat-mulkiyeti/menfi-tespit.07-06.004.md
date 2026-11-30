@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2018/2839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431342900)
+
 Davacı davasında aleyhine davalılar tarafından haksız olarak ... 13. İcra Müdürlüğü'nün 2014/36701 Esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, icra takibinde borcun sebebi olarak 01.12.2014 tarihli fatura alacağının gösterildiğini, faturanın konusunun dış cephe mantolama ve işçilik olduğu ve KDV dahil toplam 6.586,00 TL tutarlı olduğunu takip talebinde ismi geçen davalı ...
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itira
 
 ## Yargıtay 20. HD 2018/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405338000)
+
 Davacı vekili dilekçesinde özetle, davalı yönetim tarafından aidat alacağına yönelik, ...İcra Dairesinin 2012/9090 sayılı dosyası ile 8003,00-TL'lik ve ...İcra Dairesinin 2013/5224 sayılı dosyası ile 3020,91-TL'lik müvekkilleri aleyhinde icra takibi başlatıldığını, her iki takipte %10 bileşik faiz uygulandığını, alacaklarda açıklık bulunmadığını, istenilen faize dayanak olarak 23/07/2011 ve 17/06/2012 günlü genel kurul toplantılarının gösterildiğini, alacağın kat mülkiyeti kaynaklı olmakla gecikme tazminatının % 5 olması gerektiğini, icra takibinde uygulanan faizin usulsüz olduğunu, dosyalara öncelikle borçlu olmadıklarının, borçlu iseler borç miktarlarının tespitine karar verilmesini talep etmiştir.
 
 Mahkemece, Kat Mülkiyeti Kanununa göre kat maliklerinin ortak giderlere katılma zorunluluğunun bulunduğu, geciken ödeme için kanunen %5 gecikme faizi uygulanacağı, bu oranın daha yüksek bir oranla uygulanmasının oy birliği ile alınmış karar ya da oy birliği olmasa bile buna sonradan katılma ile mümkün olacağı, buna katılmayan malikin yüksek oranda gecikme zammından sorumlu tutulamayacağına,... İcra Dairesinin 2013/5224 Esas sayılı dosyasında, borçlular ....'un takip tarihi itibariyle 1.859-TL asıl alacak ve 462,32-TL işlemiş faiz olmak üzere, toplam 2.321,32-TL miktarı aşar yönden borçlarının olmadığının tespitine, Eskişehir 6.
@@ -50,6 +54,8 @@ Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici neden
 
 ## Yargıtay 20. HD 2018/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405100400)
+
 Davacı-karşı davalı vekili, borçlu olmadığının tespiti ile icra dosyalarından tahsil edilen 50.528,84.-TL'nin iadesini, davalı-karşı davacı ise 4.106,00.-TL alacağın tahsilini istemiş, mahkemece asıl davanın kabulüne karşı davanın reddine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
 
 …
@@ -61,6 +67,8 @@ Somut olayda, öncelikle anataşınmazda ikamet etmeyen davacının, hangi gider
 SONUÇ: Yukarıda açıklanan nedenlerle; taraf vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405298500)
 
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, alacağın kaynağının kooperatif genel kurulu kararları uyarınca ödenmesi gereken aidatlar olduğunu, 28.08.2010 tarihli genel kurul kararı ile kooperatifin tasfiyesi kararı alındığını, bu kararın tescil ve ilan edildiğini, 25.06.2011 tarihli genel kurulda yeniden tasfiye kararı alındığını, bu kararın da tescil ve ilan edildiğini, 28.08.2010 tarihli genel kurulunda oluşturulan tasfiye bilançosu uyarınca 25.06.2011 tarihli genel kurula kadar doğmuş borçların ödendiği için talep edilemeyeceğini, istenilen borçlarda talep edilen faiz oranlarının fahiş olduğunu ve iptalinin gerektiğini ileri sürerek, davalının icra takibinin iptal edilmesine, takip talebinde yazılı borcun olmadığının tespit edilmesine, alacağın %50 oranında tazminata hükmedilmesine, icra takibinin yargılama sonuna kadar durdurulmasına, karar verilmesini talep ve dava etmiştir.
 
@@ -76,11 +84,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 3. HD 2017/17112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390061200)
+
 Davacı, kiracısı olduğu dava konusu taşınmazın bulunduğu ... Villa Park sitesinin tüm bağımsız bölümlerini satın alan davalının, tek başına mülkiyet hakkını elinde bulundurduğunu ve sitenin doğal olarak yöneticisi olduğunu, ancak davalı şirket yetkililerinin kötü niyetli davranarak ...
 
 …
 
-Dava dışı ... Otelcilik ve Turizm A.Ş ile Murat Serdar Kısadere arasında imzalanan 26.01.2001 başlangıç tarihli ve 99 yıl süreli mülk kullanım sözleşmesinin varlığı hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davalı ... ... Şirketinin, 11.03.2010 tarihinde, dava konusu sitenin de bulunduğu taşınmazı, kiraya veren ... Otelcilik ve Turizm ... Şirketinden satın alarak malik olduğu ve kiracı ... ... lehine 26.01.2001 tarihinden itibaren 99 yıllığına tapuya kaydedilmiş mevcut kira şerhinden kalan sürenin davacı ...’a devredildiği anlaşılmaktadır. İlgili sözleşmenin Özel Şartlar başlıklı 7/5.maddesinde; kiracının bakım-onarım-güvenlik vb harcamalar için 150- USD aylık gider katılım payını şirkete ödemekle yükümlü olduğu, aylık katılım payının her yılın 31 Ocak tarihine kadar şirkete peşin olarak ödeneceği, yıllık katılım paylarının, kiracı temsilcilerinin katılımıyla ve müştereken çalışma ile tespit edileceği ve ödemelerde gecikme olması halinde her ayın ilk beş gününden başlayarak dolar bazında aylık %1,5 temerrüt faizi ödemeyi kiracının kabul edeceği kararlaştırılmıştır.
+Dava dışı ... Otelcilik ve Turizm A.Ş ile ... arasında imzalanan 26.01.2001 başlangıç tarihli ve 99 yıl süreli mülk kullanım sözleşmesinin varlığı hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davalı ... ... Şirketinin, 11.03.2010 tarihinde, dava konusu sitenin de bulunduğu taşınmazı, kiraya veren ... Otelcilik ve Turizm ... Şirketinden satın alarak malik olduğu ve kiracı ... ... lehine 26.01.2001 tarihinden itibaren 99 yıllığına tapuya kaydedilmiş mevcut kira şerhinden kalan sürenin davacı ...’a devredildiği anlaşılmaktadır. İlgili sözleşmenin Özel Şartlar başlıklı 7/5.maddesinde; kiracının bakım-onarım-güvenlik vb harcamalar için 150- USD aylık gider katılım payını şirkete ödemekle yükümlü olduğu, aylık katılım payının her yılın 31 Ocak tarihine kadar şirkete peşin olarak ödeneceği, yıllık katılım paylarının, kiracı temsilcilerinin katılımıyla ve müştereken çalışma ile tespit edileceği ve ödemelerde gecikme olması halinde her ayın ilk beş gününden başlayarak dolar bazında aylık %1,5 temerrüt faizi ödemeyi kiracının kabul edeceği kararlaştırılmıştır.
 Davacı; şimdiye kadar 100-USD olarak ödenen aylık gider katılım payının, davalı tarafından tek taraflı ve sözleşmeye aykırı olarak 2011 yılı için aylık 800,00-TL üzerinden belirlendiğini, hukuka aykırı bir şeklide belirlenen ve haksız olarak tahsil edilmeye çalışılan bu bedelin iptali ile katılım payının aylık 100 USD olduğunun tespitini ve davalı tarafından talep edilen yıllık 9.600-TL’dan ödediği 1.200-Doların mahsubu sonrası bakiye kısımdan borçlu olmadığının tespitini istemiş, davalı; 2001 yılında imzalanan sözleşmede belirlenen aidat bedelinin, iyiniyet kuralları çerçevesinde ödeme tarihindeki yabancı paraya uygulanacak endekse göre belirlenmesini istemiştir.
 Yargılama sırasında yapılan keşif sonrasında alınan bilirkişi raporunda ise; gider katılım payı olarak dava konusu site içerisindeki kiracılara yansıtılması gereken harcama kalemleri tespit edilerek, hesaplanan genel giderler toplamının site içerisinde bulunan 153 adet bağımsız kullanım alanına bölünmek suretiyle yıllık aidat miktarı belirlenmiş ve aylık gider katılım payının 233,96 USD karşılığı 376,50-TL’na isabet edeceği vurgulanarak, davacının 2011 yılı için ödediği miktar da mahsup edilmek suretiyle 2.583,73-TL daha aidat borcu bulunduğu belirlenmiştir. Her ne kadar Mahkemece mevcut bilirkişi raporu dikkate alınarak, davacının davalıya 2.583,73 TL borcunun bulunduğu anlaşıldığından, davacının 2011 yılı aylık aidat bedelinin 100 USD olduğunun tespiti talebi ile fazlaca tutardan borçlu olmadığının tespiti talebinin reddine karar verilmiş ise de; kurulan iş bu hüküm ile davacının talebinin tam olarak karşılanmadığı anlaşılmakta olup, karar mevcut haliyle infaza elverişli değildir.
 
@@ -89,6 +99,8 @@ Yargılama sırasında yapılan keşif sonrasında alınan bilirkişi raporunda 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 20. HD 2017/10615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387671500)
 
 Mahkemece; kesilen tahsilat makbuzlarına göre ayrıntılı olarak tespit edilen 2010-2011-2012-2013 yıllarından dolayı daire başına toplamda 7.207,00.-TL gider harcamasının olduğu, 30/10/2013 tarihli oturumda davacı vekilinin, davalı vekiline elden 2.200,00.-TL ödeme yaptığını beyan ettiği, davalı vekilinin 6.800,00.-TL asıl alacağının davacının daireyi satın aldıktan sonraki borçları olduğu, ortak giderlerin apartmanda sigortalı olarak çalıştırılan kişinin maaşı, sigorta giderleri ve tamirat giderlerine ilişkin olduğu gerekçesi ile, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -100,21 +112,29 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacının temyiz itirazlarının kab
 
 ## Yargıtay 20. HD 2017/9601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379557200)
+
 Ancak; mahkemece davalı tarafın vekili olmadığı halde hüküm fıkrasının 7. bendinde “Davalı vekili için yürürlükte bulunan AAÜT'ye göre 900,00.-TL vekalet ücreti takdirine bunun davacıdan tahsili ile davalı tarafa verilmesine” karar verilmesi, dava konusu alacak kat malikleri kurulu kararı ile belirlenen ortak gider alacağı olup belirli, hesap edilebilir ve likit nitelikte olduğundan, mahkemece asıl alacak üzerinden %20 oranında icra inkar tazminatına hükmedilmesi gerekirken likit olmadığı gerekçesiyle talebin reddine karar verilmesi doğru görülmemiştir.
 
 Açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/8448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363657600)
+
 İnceleme konusu karar, apartman aidatı sebebi ile menfi tespit talebine ilişkin olup, yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 20. Hukuk Dairesi'nin görevi içine girmektedir.
 
 ## Yargıtay 20. HD 2017/3780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358258200)
 
 Somut olayda her ne kadar takip dayanağı kat malikleri genel kurul kararının tarihi yanlış yazılmış ise de davacı vekilinin dilekçesinde mükerrer takip olduğu iddiası karşısında mahkemece davacı tarafından icra takibinde söz edilen 16.000,00 TL'lik borcun ödenip ödenmediğinin araştırılması, icra takibinden veya dava tarihten sonra ödeme söz konusu ise davanın konusuz kalıp kalmayacağının değerlendirilmesi, sonuç olarak davacının davayı açmakta hukuki yararının olup olmadığı noktasında inceleme yapılarak karar verilmesi gerekirken eksik inceleme ile karar verilmesi doğru görülmemiştir.
 
 SONUÇ; Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354910400)
 
 Davacı, davalı bankanın ... şubesinden 1.850,00 TL kredi kullandığını, borcunu kapamak için 1.612,00 TL ödemesi gerektiğinin söylenmesi üzerine ... aracılığı ile bu miktarı ... yapmak suretiyle kredi borcunun tamamını ödediğini, 17/03/2010 tarihinde gönderilen yazıda 748,56 TL daha borcu olduğunun iddia edilerek bu miktarın da kendisinden tahsil edildiğini, bu nedenle ... Kaymakamlığı Tüketici Sorunları Hakem Heyeti Başkanlığına şikayette bulunduğunu, davalı bankaya fazladan ödemiş olduğu 748,56 TL’nin tarafına iadesi ile bankanın bu zamana kadar kendisinden aldığı senelik kredi kartı aidat ücretinin de tarafına iade edilmesini talep etmiştir.
 
@@ -132,11 +152,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/12399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281914300)
+
 …
 
 ... ... 7. Asliye Ticaret Mahkemesince ise davacının esnaf odasına aidat borcunun olmadığının tespit edilerek, hakkında başlatılan icra takibinin durdurulması ve iptaline karar verilmesini talep ettiği, ticari işletmeye ait borç bulunmayıp, uyuşmazlığın esnaf aidat borcundan kaynaklandığı gerekçesi ile görevsizlik kararı verilmiştir.
 
 ## Yargıtay 18. HD 2016/11045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/250258700)
 
 Dava dilekçesinde, borçlu olmadığının tespiti ile ödemek zorunda kaldığı ortak gider ve aidat alacağından kaynaklı 11.529,00 TL nin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece dava şartı yokluğundan davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -146,9 +170,13 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 4. HD 2016/8052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220067200)
+
 01/04/2015 tarihinde kabul edilip 11/04/2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kuruluna gönderecektir. Dosya içeriğine, temyizin kapsamına, uyuşmazlığın kooperatif aidat alacağına yönelik takip nedeniyle menfi tespit istemine ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 23. Hukuk Dairesine aittir. Yukarıdaki yasal düzenleme de dikkate alındığında dosyanın görevli Daire belirlenmek üzere Hukuk İşbölümü İnceleme Kuruluna gönderilmesine 17/06/2016 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 18. HD 2016/6697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230165200)
 
 Davacı vekili dava dilekçesinde; davalı site yönetimi tarafından ... ili ... ilçesi ... Mahallesi 295 ada 29 parselde yer alan C Blok 2 nolu bağımsız bölüm malikinin ... olduğundan bahisle 2011 yılı aidat ve ortak gider(mantolama) bedeli olarak 1.700-TL'nin tahsili amacıyla ... İcra Müdürlüğünün 2014/250 Esas sayılı dosyası ile davacı aleyhine takip yapıldığını, takibin kesinleşmesi ile müvekkili aleyhine haciz işlemlerinin yapıldığını, ancak müvekillinin 2013 yılında davaya konu bağımsız bölümü satın aldığını bu sebeple davalı site yönetimine karşı 2011 yılına ait aidat ve ortak gider(mantolama) borcunun bulunmadığının tespitini talep etmiş, mahkemece davanın kabulüne karar verilmiştir.
 
@@ -160,6 +188,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 6. HD 2016/5999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326187600)
+
 Asıl dava, menfi tespit, teminat mektubu için ödenen banka komisyon ücretinin, ortak gider alacağının tahsili ve manevi tazminat istemine, birleşen dava kira alacağının tahsili için başlatılan icra takibine yönelik itirazın iptali istemlerine ilişkindir. Mahkemece, asıl davanın reddine, birleşen davanın kısmen kabulüne karar verilmiş, hüküm davacı-karşı davalı vekili ve davalı-karşı davacı vekili tarafından ayrı ayrı temyiz edilmiştir.
 
 …
@@ -168,9 +198,13 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı/ birleşen dosya 
 
 ## Yargıtay 6. HD 2016/5494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240618300)
+
 Uyuşmazlık, Kat Mülkiyeti Kanunundan kaynaklanan ve ortak gider alacağının tahsili için başlatılan icra takibine karşı menfi tespit istemine ilişkindir. Taraflar arasında kira ilişkisi bulunmamaktadır. Bu durumda; Yargıtay Birinci Başkanlık Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 18. Hukuk Dairesi'nin görevi içine girmektedir.
 
 ## Yargıtay 23. HD 2016/5129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280416700)
 
 Davalı vekili, davacıların davasını tüm sonuçlarıyla kabul ettiklerini ve dava konusu genel kurul kararlarının geçersiz olduklarını savunarak, davanın kabul edilmesini istemiştir.
 
@@ -185,11 +219,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı asıllar ve davalı vekilinin 
 
 ## Yargıtay 18. HD 2016/2871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246260200)
+
 Dosyadaki bilgi ve belgelerden; dava konusu taşınmazın tek parselde kurulu olduğu, davalı tarafından 5095,12 TL aidat borcu için başlatılan icra takibinde borçlu olmadığının tespitine karar verilmesi istenildiği, bu sebeple uyuşmazlıkta Kat Mülkiyeti Kanunu hükümlerinin uygulanması gerektiğinden Ek 1. maddesi gereğince görevli sulh hukuk mahkemesinde bakılmak üzere dava dilekçesinin görev yönünden reddi yerine asliye hukuk mahkemesince işin esası hakkında karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2016/2418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244948600)
 
 Asıl dava dilekçesinde, 21.01.2010 tarihli kat malikleri kurulu kararının ve 2010 yılı işletme projesinin iptali ile geçmiş dönemlere ilişkin kesin hesabın çıkartılarak borçlu olmadığının tespiti ve şimdilik 1.000 TL nin tahsili, birleşen davada ise; 6.175,92 TL nin tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacılar vekili ile davalılardan ... vekili tarafından temyiz edilmiştir.
 
@@ -198,6 +236,8 @@ Asıl dava dilekçesinde, 21.01.2010 tarihli kat malikleri kurulu kararının ve
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247903900)
 
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatiften ihracına karar verildiğini, müvekkiline gönderilen 1. ihtarda 25.240,00 TL, 2. ihtarda 26.733,14 TL toplam borcunun bulunduğunun bildirildiğini, gerçekte borcunun bu miktarlar kadar olmadığını ileri sürerek, ihraç kararının iptaline, fazlaya ilişkin hakları saklı kalmak üzere 31.20.2010 itibariyle 10.000,00 TL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -217,6 +257,8 @@ SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2016/2292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237647400)
+
 Davacı vekili, müvekkilinin 2006 yılı Ocak ayı aidat ödemesinin yapılmadığını öğrenmesi üzerine ödeme yaptığını ve makbuz aldığını, kendisinin 214,96 TL borcu olduğunun bildirilmesi üzerine itirazi kayıt ile ödemeyi yaptığını, bu ödemenin 2006 yılı Ocak ayı aidatına işletilen faiz olduğunu öğrendiklerini, kooperatifin bildirim yapmaması nedeniyle kusurlu olduğunu, faiz miktarının fahiş olduğunu, daha sonra müvekkiline 4.184,51 TL borç bildirildiğini ve bunu da itirazi kayıt ile ödediğini, 24.09.2008 tarihli mektup ile de borcun 4.369,10 TL olduğunun bildirildiğini, davacının borçlu olmadığını aksine alacaklı bulunduğunu ileri sürerek, müvekkilinin borçlu olmadığının tespiti ile 4.184,51 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -231,6 +273,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 18. HD 2015/17322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191359500)
+
 Asıl dosya dava dilekçesinde, aidat borcuna vaki itirazın iptali ile %40 icra-inkar tazminatı, karşı dava dilekçesinde ise icra dosyasının tedbiren durdurularak borçlu olmadığının tespitine karar verilmesi istenilmiştir. Mahkemece asıl dosya yönünden davanın kısmen kabulüne karşı dava yönünden davanın reddine karar verilmiş, hüküm davalı-karşı davacı tarafından temyiz edilmiştir.
 
 …
@@ -239,9 +283,13 @@ Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici neden
 
 ## Yargıtay 20. HD 2015/10734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129727200)
+
 Dosya içindeki bilgi ve belgelerden, dava konusu ana taşınmazda kat mülkiyeti kurulmuş olduğu anlaşılmıştır. Dava dilekçesinde davacının maliklerden olduğu, kat maliki olan davalının apartman ortak giderlerini ödemediği iddiasıyla davacı hakkında icra takibi başlattığı, davacının ise borçlu olmadığının tespiti istemli iş bu davayı açtığı anlaşılmaktadır. Söz konusu uyuşmazlık, niteliği itibariyle Kat Mülkiyeti Kanunundan kaynaklanmaktadır.
 
 ## Yargıtay 6. HD 2015/9229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113928900)
 
 Menfi tesbite konu icra takibine dayanak yapılan 25.8.2008 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi konusunda bir uyuşmazlık bulunmamaktadır. Sözleşmenin 7 maddesin de "kiracı, kira borcu ortak gider borcu yönetim borçları veya kiralanan yere ait zarar ziyan elektrik, su vb. teminat teşkil etmek üzere 100.000 $ tutarında teminat senedini süresiz kaydı ile hazırlatıp kiralayana verecektir” hükmü vardır. Davacı kiracı bu hükme göre keşidecisi Y. K. A.Ş. ve alacaklısı kiraya veren U. İ. T. S. L. Şti olan 12.6.1998 keşide 30.10.2005 vadeli 100.000 $ bedeli senedi düzenleyerek kiraya verene teslim etmiştir.Kiraya veren davalı bu senedin teminat senedi olarak bildiği halde diğer davalı T.. A..den aldığı kredi borcuna karşılık davalılar arasında yapılan protokol gereği T.. A..ye ciro etmiştir. Ciro alan davalı şirket bononun tahsili için İstanbul 12. İcra müdürlüğünün 2008/18979 esas sayılı takip dosyasında 20.8.2008 tarihinde takibe koymuştur.Davalı kiraya veren U. İ L..
 Ş. takibe konulan senedi kira sözleşmesinin teminatı olarak verildiğini bilerek diger davalıya ciro etmek süretiyle takibe koymasını sağladığı, bu nedenle davalı kiraya veren şirketin kötü niyetli olduğunun kabul edilmesi gerekir. İİK 72/4 maddesine göre borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın %40 ından aşağı olamaz.Hükmüne yer verilmiştir.Bu durumda kiraya veren hakkında davanın kabulü ile icra dosyasında borçlu olmadığının kabulüne karar verildiğine göre kötü niyetli olan davalı şirket aleyhine ve davacı lehine hüküm altına alınan miktar üzerinden %40 kötü niyet tazminatına karar verilmesi gerektiği bu defaki incelemeden anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulüne karar verilmesi gerekmiştir.
@@ -249,6 +297,8 @@ Menfi tesbite konu icra takibine dayanak yapılan 25.8.2008 başlangıç tarihli
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.01.2015 gün ve 2014/6681-2015/532 sayılı onama ilamının kaldırılarak mahalli mahkeme kararının davalı T.. A.. hakkında verilen davanın reddine ilişkin hüküm kısmının ONANMASINA …
 
 ## Yargıtay 23. HD 2015/8421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161918300)
 
 Davacı vekili, davalı kooperatifin müvekkili aleyhine .. İcra Müdürlüğü'nün 2007/1708 E. sayılı dosyasında başlattığı icra takibinin haksız ve kötüniyetli olduğunu, müvekkilinin davalı kooperatife ... Noterliği'nin 02.04.2007 tarihli belgesi ile yapılan hesaplama sonucu 1.500,00 TL olarak belirlenen borcu için senet verdiğini, senedin bedelini de 06.02.2003 tarihinde ödediğinden kooperatife başkaca bir borcu kalmadığını, müvekkilinin yönetim kurulunca ibra edildiğini ileri sürerek, anılan icra takibi nedeniyle borçlu olmadığının tespiti ile %20 oranında kötüniyet tazminatının tahsilini talep ve dava etmiştir.
 

@@ -35,6 +35,8 @@ davacının borçlu olmadığının tespitine, bu dosya kapsamında davacıdan t
 
 ## Yargıtay HGK 2025/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174679400)
+
 Diğer taraftan kambiyo senetlerine özgü haciz yolu ile yapılan takipte borca itirazın düzenlendiği İİK'nın“İtirazın incelenmesi” başlıklı 169/a-1 maddesi “İcra mahkemesi hâkimi, itiraz sebeplerinin tahkiki için iki tarafı en geç otuz gün içinde duruşmaya çağırır. Hâkim, duruşma sonucunda borcun olmadığının veya itfa veya imhal edildiğinin resmî veya imzası ikrar edilmiş bir belge ile ispatı hâlinde itirazı kabul eder. İcra mahkemesi hâkimi yetki itirazının incelenmesinde taraflar gelmese de gereken kararı verir” hükmünü içermektedir.
 
 …
@@ -235,6 +237,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 11. HD 2026/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203823400)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin yaptığı mobilya dekorasyon işine ilişkin olmak üzere davalılardan ...’e muhatabı ...Bankası ... Şubesi olan 800.000,00 TL bedelli bir adet çeki teminat olarak verdiğini, teminat olarak verilen bu çekin arkasında "işbu çek ... ile 24.09.2019 tarihinde...
 
 …
@@ -250,6 +254,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı... İnş. Emlak Tur. Tic. Ltd. Şti. vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2026/850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208271400)
 
 Davacılar vekili asıl dava dilekçesinde; müvekkilleri ile davalı ve dava dışı...
 

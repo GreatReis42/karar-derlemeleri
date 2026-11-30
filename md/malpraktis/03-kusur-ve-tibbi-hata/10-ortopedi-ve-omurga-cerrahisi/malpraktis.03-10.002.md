@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/8576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177464700)
+
 Davalı vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, ... Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında yargılama aşamasında yapılan sulh protokolü kapsamında davalının davacı tarafa 05.03.2015 tarihinde 38.000,00 TL asıl alacak ve ferilerinin ödendiğini, sulhun davayı sonlandıran bir hukuki işlem olduğunu, sulh ve kesin hüküm nedeniyle davanın reddine karar verilmesi gerektiğini, davacı tarafından dosyaya sunulan maluliyet raporunun hüküm kurmaya elverişli olmadığını, müterafik kusur indirimi yapılması, kusur bilirkişi raporu alınması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -34,6 +36,8 @@ Devlet Hastanesinin raporu) sonra davacının sadece 19.01.2022 tarihinde yapıl
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/6083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205868900)
 
 Davacılar vekili; müvekkili ... 'ın bel fıtığından kaynaklanan ağrısının tedavisi amacıyla davalı şirkete ait ... astanesinde davalı doktor ... tarafından 10.09.2009 tarihinde ameliyat edildiğini, ameliyatın sonrasında ağrılarında azalma olmadığı gibi dizlerinde hafif his kaybı meydana geldiğini,05.08.2010 tarihinde ikinci ameliyatı olduğunu fakat bundan sonra müvekkilinin bacak diz ve kasık bölgelerinde çok ciddi his kaybı yaşadığını, idrarını tutamaz hale geldiğini, cinsel hayatının bittiğini, mesleğini devam ettiremeyecek duruma geldiğini, göbeğine takılı olar idrar torbasının eşiyle arasını bozduğunu, davalının kusurlu olduğunu ayrıca aydınlatma yükümlülüğünü de yerine getirmediğini ileri sürerek müvekkili ... için fazlaya dair hakları saklı kalmak kaydıyla1.000,00 TL maddi, 200.000,00 TL manevi tazminatın, müvekkili .... için 100.000,00 TL manevi tazminatın davalılardan müteselsilen ve müştereken tahsiline karar verilmesini talep etmiş 06.08.2018 tarihli ıslah dilekçesiyle maddi tazminat talebini 1.500.000,00 TL'ye yükseltmiştir.
 
@@ -52,6 +56,8 @@ Omurga Ameliyatı Bilgilendirme ve Onam Formu"nda kendisi ile birlikte eşi....n
 
 ## Yargıtay 3. HD 2025/6081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205828600)
+
 Davalı-karşı davacı vekili; davacıya uygulanan tıbbi işlemlerin tamamen bilimsel gerçeklere uygun olup müvekkilinin hiçbir kusuru bulunmadığını savunarak davanın reddini istemiş; karşı dava ile; yapılan tıbbi tedaviler için 4.500,00 TL ödemesi gerekirken, yine müvekkili hastane personeli olduğu için ücretin tahsil edilmediğini, davacının, kendisine yapılan tıbbi destek ve hizmetler nedeniyle müvekkili hastaneye olan tedavi masraflarını ödemediğini ileri sürerek; fazlaya ilişkin talep ve hakları saklı kalmak kaydı ile 4.500,00 TL tedavi hizmet alacağının hizmet tarihinden itibaren yasal faizi ile birlikte davacıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -64,6 +70,8 @@ Davalı-karşı davacı vekili, temyiz dilekçesindeki hususları tekrar ederek 
 
 ## Yargıtay 3. HD 2025/5967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205009200)
+
 Bölge Adliye Mahkemesinin 02.05.2024 tarihli kararıyla; somut olayda mahkemece kadın doğum ve çocuk hastalıkları uzmanı doktorlardan oluşan bilirkişi heyetinden alınan raporda, sezaryen doğumu gerektirir bir durumun mevcut olmadığı, brakial pleksus hasarının tıp bilimi içinde öngörülebilen komplikasyorlardan biri olduğu, doğum sürecinde davalı doktorun ortaya çıkan brakial pleksus zedelenmesini öngörebilmesini ve önleyebilmesini olanaklı kılacak bilgi ve bulgu bulunmadığı, doktorun tıbbi mesleki hatasının bulunmadığı tespit edilmiş olmakla birlikte, rapor gerek davacı itirazlarının tamamını karşılayacak nitelikte olmaması gerekse özellikle davacı tarafın doğum sonrası sürece ilişkin ihmal iddiasının hiç değerlendirilmemiş olması, davalı hastanenin sorumluluğu, organizasyon hatası olup olmadığının da değerlendirilmemesi nedeniyle yeterli görülmediği, bu durumda mahkemece, üniversite öğretim üyelerinden oluşturulacak konusunda uzman, akademik kariyere sahip 1 çocuk ortopedi uzmanı, 1 kadın-doğum uzmanı, 1 fizik tedavi ve rehabilitasyon uzmanı, 1 nöroloji uzmanından oluşturulacak bilirkişi kurulundan, tarafların iddia ve savunmaları ile tüm dosya kapsamı dikkate alınarak davalıların
 kusurlarının bulunup bulunmadığı yönünde hazırlanacak, ayrıca durumun komplikasyon olarak kabulü halinde davacıların bu hususta yeterince aydınlatılıp aydınlatılmadıkları hususunun tespitini de içeren bir rapor alınması ve sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesinin doğru görülmediği gerekçesiyle istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, açıklanan hususlar dikkate alınarak bir karar verilmek üzere dosyanın mahkemesine iadesine karar verilmiştir.
 
@@ -72,6 +80,8 @@ kusurlarının bulunup bulunmadığı yönünde hazırlanacak, ayrıca durumun k
 İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/5952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165431900)
 
 Davacılar vekili dava dilekçesinde; davacılar murisi ile davalı arasında 3 ayrı hayat sigorta poliçesi düzenlendiğini, murisin 15.05.2020 tarihinde vefatı üzerine davalıya tazminat ödemesi için yapılan başvurunun reddedildiğini, müvekkiller tarafından kredi borcunun kapatıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 230.195.42 TL tazminatın davalıdan tahsilini talep etmiştir.
 
@@ -89,6 +99,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2025/4937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189127900)
+
 Davacı vekili, çocukken attan düşerek geçirdiği kaza ve akabindeki tedavi süreci sonucunda kısa kalan bacağının uzatılması ve ağrılarının giderilmesi amacıyla davalı şirkete ait .. .. Hastanesinde davalı doktora muayene olduğunu, davalının yapacağı bir ameliyatla total kalça protezi takılarak bacağının uzatılacağını ayrıca ağrılarının da geçeceğini söylemesi üzerine müvekkilinin ameliyata onay verdiğini, ancak ameliyatın söylenenden çok uzun sürdüğünü, müvekkilinin ameliyat sonrasında 2 seneye yakın yatağa bağlı kaldığını, uzatılan bacağının diğerinden daha uzun hale geldiğini, siyatik sinirinde lezyon oluştuğunu, bacağının tamamen hissizleştiğini ve kontrol edilemez hale geldiğini, davalı doktorun siyatik sinir hasarının geçici olup medikal tedavi ile geçeceğini söylediğini müvekkilinin medikal tedavi yanında fizik tedavi de görmesine rağmen iyileşemediğini, .. ..
 
 …
@@ -105,6 +117,8 @@ Yargılama sırasında Adli Tıp Kurumu 2. İhtisas Dairesinden ve üç kişilik
 
 ## Yargıtay 3. HD 2025/4553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182819600)
+
 Davacı vekili; müvekkilinin 18.02.2013 tarihinde her iki kalçada ağrı ve topallama şikayeti ile davalı hastanede davalı doktora müracaat ettiğini, yapılan tetkikler neticesinde müvekkilinin sol kalçasına davalı doktor ... tarafından platin takılarak 20.02.2013 tarihinde taburcu edildiğini, ameliyat sonrasında müvekkilinin şikayetlerinin daha da artması ve ameliyat olduğu sol kalçasında şişlik olması nedeniyle 20.05.2013 tarihinde davalı hastaneye yeniden müracaat ettiğini, yapılan kontrolde ameliyat yerinin iltihaplandığının tespit edilmesi nedeniyle ameliyat yeri açılıp temizlenerek yaranın kapatıldığını, müvekkilinin şikayetlerinin devamı nedeniyle 01.08.2013, 08.11.2013, 07.01.2014, 10.11.2014, 26.01.2015 tarihlerinde de tekrar başvurduğunu, aynı işlemin tekrar edilip taburcu edildiğini, en son 11.11.2015 tarihli aynı şikayetlerle yaptığı başvuruda enfeksiyona neden olan protezin çıkarıldığını, müvekkilinin halen ağrıları olduğunu, sol kalçada şişlik şikayetinin devam ettiğini, müvekkilinin başkalarının desteği olmadan yürüyemediğini, bu duruma yanlış tedavi ve orijinal olmayan protezin takılmasının sebep olduğunu belirterek, şimdilik 1.000,00 TL tedavi giderleri ve iş
 göremezlik tazminatı ile 125.000,00 TL manevi tazminatın ilk ameliyat tarihi olan 18.02.2013 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan alınarak müvekkiline verilmesini istemiştir.
 
@@ -117,6 +131,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıya; al�
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/4057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195441000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin ...Diş Kliniği ... Şubesi'ne 2010 yılında kontrol amaçlı başvurduğunu, muayene sonucunda diş hekimi ... tarafından davacının dişlerinde ve ağız sağlığında bir takım rahatsızlıklar olduğu belirtilerek operasyon yapılacağının söylediğini, operasyon sonucunda 2 dişinin çekildiğini, 1 dişine kanal tedavisi ve 1 dişine de dolgu yapıldığını, bu operasyonların, dikkatsizlik ve ihmâl sonucu davacıya zarar verdiğini, 2 dişinin çekilmek zorunda kalındığı, diğer 2 dişinin ise artık işlevsiz hale gelecek dereceye ulaştığını, bu gelişmeler sonucu hastanenin ...
 
@@ -138,6 +154,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157907300)
+
 Davalılar vekili, HMK 317/2 maddesi uyarınca iki haftalık ek süre verilmesine rağmen süresinde cevap dilekçesi sunmamıştır.
 
 …
@@ -156,6 +174,8 @@ gerekçeyle eksik inceleme ile davanın reddine karar verilmesi usul ve yasaya a
 
 ## Yargıtay 3. HD 2025/3058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157233000)
+
 Davalı ...; davaya cevap vermemiştir.
 
 …
@@ -167,6 +187,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 24.12.2019 tarihli ve 2016/28428 E.,
 Davacılar vekili; bozmaya uygun yargılama yapılmadığını, bebeğin doğum esnasında omzunun takılmasının değil, bebeğin baş ve elinin aynı anda doğum kanalına girmesi ve kanalda ilerleyememesi durumunun söz konusu olduğunu, böyle bir durumda yapılması gerekenin ise bebeğin geri ittirilmek suretiyle manevra yaptırılması (zavanelli manevrası) ve annenin acil olarak sezeryana alınarak doğumun sezaryen ile gerçekleştirilmesi olduğunu, fakat müvekilin doğumunu yaptıran hekim tarafından böyle yapılmayarak bebeğin elinden çekilerek sinirlerinin kopmasına neden olunduğunu, bebek doğduğunda da bebeğin elinin üstünde ve kolunda sıkıca tutulmaktan kaynaklı morluklar mevcut olduğunu, bu durum fotoğraflarla ve tanık anlatımları ile sabit olduğunu, bilirkişi raporunun bu yöne değinmeden düzenlendiğini, eksik incelemeye dayalı hüküm kurulduğunu ileri sürerek; kararın düzeltilmesini ve Mahkeme kararının bozulmasına karar verilmesini talep etmiştir.
 
 ## Yargıtay 3. HD 2025/2538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152212800)
 
 Davacı vekili, müvekkilinin bel fıtığı ağrıları nedeniyle 30.05.2014 tarihinde davalı ... Hastanesinde davalı ... tarafından ameliyat edildiğini, ameliyat sonrası şikayetlerinin devam etmesine rağmen taburcu edildiğini, ameliyatta omurilik zarının delindiğini ve buna bağlı BOS sıvı kaçışı ve enfeksiyon oluştuğunu, ameliyatın gereği gibi yapılmadığını, fıtık parçası alınmadığı gibi ameliyat sonrası komplikasyonları önleyecek herhangi bir tedavi yapılmaması nedeniyle davacıda %11 oranında özür tespit edildiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, 10.000,00 TL maddi, 50.000,00 TL manevi tazminatın 10.06.2014 tarihinden itibaren işlayecek avans faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -183,6 +205,8 @@ Bölge Adliye Mahkemesinin 16.09.2021 tarihli kararıyla; kabule göre, uyuşmaz
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162759800)
 
 Davalı şirket vekili; davalı doktor tarafından yapılan muayene ve tetkikler sonucunda davacıya septik artrit teşhisi konulduğunu, davacıya ait epikriz raporunda yer alan bulgular dikkate alınarak hastanın daha ağır bir sonuçla karşılaşmaması için ameliyat kararı alındığını, davacıya doku kaybı nedeniyle oksijen tedavisinin önerilmesinden amputasyona kadarki süreçte takibinde olmadığını, davalı doktorun mevcut vakada tıbbın ulaştığı seviye itibari ile teşhis ve tedavide kullanılan modern teknikleri kullandığını ve deontoloji kurallarına harfiyen uyduğunu, davacının taburcu olduktan sonra önerilen tedaviye devam etmediğini, 10 ay sonra ...
 
@@ -202,6 +226,8 @@ Her iki raporda da; cerrahi debridmana rağmen neden şikayetlerin gerilemeyip a
 
 ## Yargıtay 3. HD 2025/2247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162757600)
+
 Davacı vekili; vekil edenin davalı hastanenin ortopedi bölümünde davalı ... tarafından ameliyat edildiğini, bir süre sonra ameliyat yerinin enfeksiyon kapması nedeni ile yeniden ameliyat yapıldığını, öncesinde vekil edenin hangi ilaçlara alerjisinin olduğunu söylediğini, buna rağmen kendisine yüksek doz antibiyotik verildiğini, bu nedenle gözlerinde kızarıklık ve kaşıntı ile hekimin kontrolünde cildiye bölümünde yatışının yapıldığını, davalı hekim ... tarafından verilen yanlış ilaçlar nedeni ile vekil edenin vücudunun tamamının yandığını, hekimin yanlış tedavi ile vekil edenin zararına neden olduğundan sorumlu olduğunu, hastanenin de yardımcı kişinin verdiği zarar nedeni ile sorumlu olduğunu ileri sürerek geçici iş gücü kaybı nedeni ile 200,00 TL, kalıcı iş gücü kaybı nedeni ile 200,00 TL ve manevi zararları nedeni ile 40.000,00 TL'nin olay tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 …
@@ -217,6 +243,8 @@ Savcılık aşamasında alınan bilirkişi raporu, eldeki dava yargılaması dev
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143496900)
 
 Davacı vekili; müvekkilinin sol kalçasındaki ağrılar nedeniyle davalı hastanede çalışan davalı doktor tarafından ameliyat edildiğini, ameliyat sonrasında ağrılarının şiddetlendiğini, dizine ve beline sirayet ettiğini, davalı doktorun kendisine zaman geçtikçe ağrıların azalacağını bildirdiğini, ameliyat sonrasında 3 ay kadar yürüyemediğini, davalıya başvurduğunda dizinde menüsküs yırtığı bulunduğunu ve ameliyat edilmesi gerektiğini söylediğini, müvekkilinin ameliyat öncesinde hiçbir zaman bel ve diz ağrısının olmadığını, müvekkilinin birçok farklı hastaneye başvurarak muayene olduğunu, yapılan tetkikler sonucunda yanlış ameliyat neticesinde belde kayma olduğu, sağlığına kavuşabilmesi için iki aşamalı ameliyat gerektiği, neticede kalça protezi takılması icap ettiğinin bildirildiğini, müvekkilinin bu hastane muayeneleri ve tedavileri için harcamalar yaptığını, ameliyat sonrası taburcu edildiği tarihten itibaren halen bel ve dizindeki şiddetli ağrıların devam ettiğini, şiddetli ağrılar sebebiyle 3 ay çalışamadığını ileri sürerek; müvekkilinin uğradığı geçici iş göremezlik, maluliyet ve tedavi giderleri ile tedavi için yaptığı harcamalar için 5.000,00 TL maddi, çektiği acı ve ruhsal
 çöküntü sebebiyle 45.000,00 TL manevi tazminatın ameliyat tarihinden itibaren işleyen yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.

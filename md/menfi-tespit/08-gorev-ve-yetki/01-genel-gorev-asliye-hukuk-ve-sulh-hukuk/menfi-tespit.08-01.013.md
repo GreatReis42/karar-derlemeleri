@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 1. HD 2023/247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870563300)
+
 …
 
 :Talep, merci tayinine ilişkindir.Eldeki dava dosyasının davalısı olan ... tarafından, işbu dosya davacısı aleyhine Kayseri 1.Tüketici Mahkemesinin 2020/416 Esas sayılı dava dosyası ile bonodan kaynaklanan menfi tespit davası açıldığı, akabinde işbu dosya davacısı tarafından ... aleyhine Kayseri Genel İcra Dairesinin ... sayılı takip dosyası ile faturaya dayalı icra takibi başlatıldığı ve ... tarafından bu takibe itiraz edilmesi üzerine Kayseri 1.Tüketici Mahkemesinin 2020/592 Esas sayılı dava dosyası ile itirazın iptali davası açılmış olup 2020/592 Esas sayılı dava dosyasının aynı mahkeme nezdinde yürüyen 2020/416 Esas sayılı dava dosyası ile birleştirilmesine karar verilmiş ve sonrasında Kayseri 1.Tüketici Mahkemesinin 2020/416 Esas 2021/497 Karar sayılı kararı ile görevsizlik kararı verilip dosya Kayseri 6.Asliye Hukuk Mahkemesine gönderilmiştir. Kayseri 6. Asliye Hukuk Mahkemesince, uyuşmazlığın davanın ve birleşen dosyanın kambiyo senedine ilişkin menfi tespit ve itirazın iptali davası olması nedeniyle davanın mutlak ticari dava niteliğinde olduğu, bu sebeple davaya Asliye Ticaret Mahkemesince bakılması gerektiğinden bahisle görevsizlik kararı verilmiş ve dosya Kayseri 2.
@@ -34,6 +36,8 @@ Her iki dava dosyasının dava dilekçelerinin incelenmesinde, uyuşmazlıkları
 
 ## İstanbul BAM 57. HD 2023/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947881600)
+
 Yine, 6102 sayılı TTK'nın 4/1. maddesi;"c) 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde,d) Fikrî mülkiyet hukukuna dair mevzuatta,e) Borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde,f) Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılır. Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır. ";TTK’nın 5/1 maddesi:
 "ticari davalar ile ticari nitelikteki çekişmesiz yargı işleri dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesinde görülür.";TTK'nın 5/3. maddesi: "Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır." hükmünü haizdir.Somut olayda, uyuşmazlık, davacının, bedelsizlik iddiasına dayalı menfi tespit istemine karşılık, davalının, davaya konu çeki, araç alım bedeli olarak davacı tarafından kendisine verildiği ve satışın gerçekleştiği iddiasına dayalıdır. Satıma konu araç hususi araç olup, satıcı sıfatına haiz davalının da tacir veya ticari veya mesleki amaçlarla tüketiciye mal sunan veya mal sunanın adına veya hesabına hareket eden gerçek veya tüzel kişi olmadığı, davalının, kendisine ait aracı satmak üzere tacir olan davacıyla anlaşmış olduğu ve iş bu davada bu şekilde ticari satımın söz konusu olmadığı anlaşılmaktadır.
 
@@ -42,6 +46,8 @@ Bu nedenle, davacının talebi, TTK 4.madde uyarınca ticari dava niteliğinde o
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere ;1.Davalının istinaf başvurusunun kabulüne, HMK m. 353/1-a-3 uyarınca BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 10/12/2021 tarih, 2020/385 Esas, 2021/1160 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 35. HD 2022/1841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780631000)
 
 …
 
@@ -52,6 +58,8 @@ Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk 
 H Ü K Ü M:Yukarıda açıklanan nedenlerle, Davacının istinaf başvurusunun değişik gerekçeyle göreve ilişkin KABULÜNE, İlk derece mahkemesinin kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/1797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820034400)
 
 G E R E K Ç E: Dava, İİK’nun 72. maddesi uyarınca kambiyo senedine dayalı olarak açılan menfi tespit davasıdır. Mahkeme, uyuşmazlığın bonodan değil, taraflar arasındaki taşınmaz satım sözleşmesinden kaynaklandığı, davayı görmeye Asliye Hukuk Mahkemelerinin görevli olduğu, göreve ilişkin usul kurallarının da dava şartı olduğundan bahisle, davanın dava şartı yokluğundan reddine karar vermiştir. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan aynı Kanunun 776 ve devamı maddelerinde “bono ve emre yazılı senetler” hususunda düzenleme sevk etmiş olup, 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngören 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi görevli kılınmıştır.
 Somut olayda,Taraflar arasında yapılan taşınmaz satım sözleşmesi gereğince 30/09/2015 vade tarihli 413.000,00 TL bedelli senedin davalıya verildiği,davalının 15/05/2014 tanzim ve 30/09/2015 vade tarihli 413.000,00 TL bedelli senetten davacı aleyhine 14/10/2015 tarihinde Bakırköy ... İcra Müdürlüğünün ... E. sayılı dosyasıyla kambiyo senetlerine özgü haciz yoluyla takip başlattığı, davacının da takip konusu senetten dolayı borçlu bulunmadığının tespiti için menfi tespit davası açtığı anlaşılmıştır. Taraflar arasındaki uyuşmazlık, kambiyo senedinden kaynaklanmakta olup, TTK’nın 4. maddesine göre ticari dava niteliğinde olduğundan davanın, Asliye Ticaret Mahkemelerinde görülüp sonuçlandırılması gerekmektedir. İş bu nedenle mahkemece Asliye Hukuk Mahkemelerinin görevli olduğundan bahisle verilen görevsizlik kararı usul ve yasaya aykırı olup ,görevli mahkemenin Asliye Ticaret Mahkemeleri olduğu anlaşılmakla, davalı vekilinin istinaf isteminin kabulüyle,ilk derece mahkemesinin kararının kaldırılmasına dava ile ilgili olarak yargılama yapmak üzere dosyanın ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
@@ -78,6 +86,8 @@ Doktrinde, 01/10/2011 tarihinden sonra 2004 sayılı İİK m. 89 hükmü uyarın
 
 ## İstanbul BAM 9. HD 2022/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800470000)
+
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda: Dava, İİK'nın 89/3. maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan 3. kişi tarafından açılan menfi tespit davasıdır. Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davalar ile tarafların tacir olup olmadıklarına bakılmaksızın; bu Kanun'da öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. 6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar asliye ticaret mahkemelerince görülerek karara bağlanır. HMK'nın 1.maddesine göre göreve ilişkin kurallar, kamu düzenindendir. HMK'nın 114/1-c bendi ile mahkemenin görevli olması dava şartı olarak kabul edilmiş olup 115/1. maddesine göre de mahkeme dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Somut olayda;
 İhbarnamenin gönderildiği icra dosyasındaki takip, davalı alacaklı tarafından dava dışı borçluya kambiyo senedi vasfında çek ve bonoya dayalı olarak kambiyo senetlerine özgü takip yolu ile icra takibi başlatılmıştır. Eldeki davada davacı, takip konusu kambiyo senetlerinde keşideci, lehtar, ciranta olarak taraf olmadığı gibi tacirde değildir. Başka bir ifadeyle davacı taraf olmadığı icra takip dosyasında kendisine gönderilen haciz ihbarnameleri nedeniyle borçlu olmadığından menfi tespit talep etmiş olup davacı 3.şahıs ile davalı alacaklı arasındaki ilişki, ticari iş niteliğinde de değildir. Dava, İİK'nın 89. maddesi gereğince haciz ihbarnamesi üzerine açılan menfi tespit davası olup bu davalarda görevli mahkeme genel mahkemelerdir. Dava tarihi itibariyle yürürlükte bulunan TTK'nun 5/3. maddesi gereğince Asliye Hukuk Mahkemesi ile Asliye Ticaret Mahkemesi arasında iş bölümü değil, görev ilişkisi bulunduğu göz önüne alındığında görevli mahkeme Asliye Hukuk Mahkemesidir. Mahkemece, bu husus gözetilerek işin esasına girilmeden Asliye Hukuk Mahkemesine görevsizlik kararı verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmamıştır.
 
@@ -86,6 +96,8 @@ HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı o
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/3. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2022/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845074600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Yüksek Yargıtay 11.
 
@@ -98,6 +110,8 @@ KARAR: Yukarıda açıklanan nedenlerle: 1-Davalılar ... ve ... vekili ile Dava
 
 ## İstanbul BAM 43. HD 2022/1429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845071400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda davacı vekili, davalı tarafından İstanbul ... İcra Müdürlüğünün ...
 
 …
@@ -109,6 +123,8 @@ KARAR: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 54. HD 2022/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852126400)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Yasal dayanak:Hukuk Muhakemeleri Kanunu; 4,190, 191. maddeleri, Türk Medeni Kanunu 6. maddesi, Türk Borçlar Kanunu 299 vd maddeleri, Yargılama konusu olayda: Davacılar vekili dava dilekçesinde; davalı alacaklı tarafından, müvekkilleri aleyhine, İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı dosyasından takip başlatıldığını, söz konusu takibin durdurulması taleplerinin İstanbul Anadolu 5. İcra Hukuk Mahkemesinin 2022/252 esas sayılı dosyasından reddedildiğini, müvekkillerinin davalı şirkete herhangi bir borçlarının bulunmadığını, takibe dayanak senedin teminat senedi olduğunu, müvekkili ... açısından ise husumet itirazlarının bulunduğunu, müvekkili şirket ile davalı şirket arasında yapılan iskele kiralama sözleşmesinin m bendinde teminat kararlaştırıldığını ve teminat senedinin sözleşmenin eki olarak düzenlendiğini, senedin boş olarak düzenlendiğini, davalı tarafından sonradan doldurulduğunu, söz konusu senedin teminat senedi olması sebebiyle müvekkillerinin herhangi bir borcu bulunmadığını, senedin düzenleme tarihi içermediğini belirterek, müvekkillerinin İstanbul Anadolu ...
 İcra Müdürlüğünün ... esas sayılı icra takibi ve dayanak senet sebebiyle borçlu olmadığının tespitine, %20 'den az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir. Davalı vekili sunmuş olduğu cevap dilekçesinde; davacı ...nin senedin tanzim edildiği tarihte diğer borçlu davacı şirketin yetkilisi olduğunu, davacı tarafından şirket kaşesi dışına atılan imzadan bizatihi kendisinin sorumlu olduğunu, aval olarak senetten sorumlu olduğunu, takibe dayanak olan senedin teminat senedi olmadığını, üzerinde teminat senedi olduğuna dair herhangi bir ifadenin yer almadığını, senet incelendiğinde, senedin düzenleme tarihi içerdiğinin görüleceğini, davacıların takip konusu senet kapsamında iskelenin hasarsız ve eksiksiz teslim edilmesi sebebiyle müvekkili şirkete borçlarının bulunmadığı yönündeki iddianın kabulünün mümkün olmadığını, takip konusu senette mücerretlik ilkesinin söz konusu olduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.Mahkemece; İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 2020/235 değişik iş esas sayılı dosya örneği ile İstanbul Anadolu ...
 İcra Müdürlüğünün ... esas sayılı dosya örneği dosya arasına alınmış ve ''taraflar arasında kira sözleşmesi olduğu hususunda ihtilaf bulunmadığı, kira sözleşmesinde senetten bahsedilmesi gözetildiğinde taraflar arasındaki uyuşmazlığın kira ilişkisinden kaynaklandığı, bu haliyle mahkemenin görevsiz olduğu'' gerekçesiyle davanın mahkemenin görevsizliği nedeniyle usulden reddine, dosyanın görevli İstanbul Anadolu Nöbetçi Sulh Hukuk Mahkemesine gönderilmesine karar verilmiştir. Dava, kambiyo senedine dayalı olarak başlatılan icra takibine konu edilen senedin teminat amaçlı olarak verildiği iddiası ile açılan menfi tespit davasıdır.HMK'nın 4. maddesine göre, kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalarda Sulh Hukuk Mahkemeleri görevlidir.Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine, ya da re'sen gözetilmesi gerekmektedir.
@@ -117,6 +133,8 @@ Davacı şirketin davalı ile yapmış oldukları 02/11/2019 tarihli iskele kira
 H Ü K Ü M:Yukarıda açıklanan nedenlerle,Davalının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2022/853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777549400)
 
 Davacı vekili dava dilekçesinde özetle;
 Müvekkili ile davalı şirket arasında 07/05/2012 tarihli kaba inşaat yapım sözleşmesi imzalandığını, sözleşme hükümleri gereğince iş bedeli olan 566.400,00 TL'nin % 10 tutarında 56.640,00 TL' lik müvekkilinin teminat senedi verdiğini, davaya konu olan teminat senedi dışında sözleşmenin 12/2 maddesi gereği alınmış olan 72.000,00 TL avansın bir buçuk katı bedelinde 108.000,00 TL'lik bir başka senet de verildiğini, davaya konu olan teminat senedinde vade tarihi olmamasına rağmen davalı tarafça vade tarihi sonradan yazılarak müvekkili hakkında icra takibi başlatıldığını, takip konusu yapılan senedin teminat senedi olduğundan kambiyo senedi vasfında bulunmadığını, müvekkilinin sözleşme gereğini yerine getirdiğini, işin büyük bir kısmını bitirdiği halde davalının sözleşme şartlarına uygun davranmadığını, yapması gereken ödemeleri yapmadığından, müvekkilinin ödeme güçlüğü çekmesine neden olduğunu, bu nedenle karşılıklı olarak sözleşmenin fesh edildiğini, sözleşme fesh edilmesine rağmen teminat senedinin kötü niyetli olarak takibe konu edildiğini, tarafların tacir olduklarını, davalıya ait defter ve kayıtlar incelendiğinde böyle bir borcun olmadığının ortaya çıkacağını, açıklanan nedenlerle

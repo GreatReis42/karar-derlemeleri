@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/2639 E., 2026/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233487400)
+
 Davacılar tarafından, ...'in doğumundan önce, Bayrampaşa Devlet Hastanesi'nde gebelik sürecinin takip edildiği, gebelik sürecinin takibi esnasında yapılan test ve tetkikler sonucunda sezaryen doğum yapılmasının planlandığı ancak gebenin rahatsızlanması üzerine acil olarak Bezmialem Vakıf Üniversitesi Hastanesine başvurulduğu, hastanede normal doğumun riskli olduğunun ve gebelik takibini yapan doktorlar tarafından sezaryenle doğum önerildiğinin bildirilmesine karşın (bu aşamada davacılar tarafından gebelik sürecine ilişkin belgelere bakılmadığı iddia edilmiştir.) davacı ...'in normal doğuma alınmak üzere bekletilerek kordon prolapsus (kordon sarkması) gelişmesine ve bunun neticesinde ...'de hipoksik iskemik ensefalopati oluşmasına neden olunduğu, bu durum sonucunda çocuğun engelli hale geldiği, olayda davalı idarenin hizmet kusurunun bulunduğu iddiasıyla bakılan dava açılmıştır.
 
 Olayla ilgili olarak İdare Mahkemesince bilirkişiliğine başvurulan Adli Tıp Kurumu 7. Adli Tıp İhtisas Kurulunca hazırlanan ...tarih ve ... karar sayılı raporda;
@@ -34,6 +36,8 @@ devam ettiği, Hipoksik İskemik Ensefalopati tablosunun prenatal (doğum önces
 
 ## Danıştay 2. D. 2021/15137 E., 2026/58 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1225631300)
+
 DAVALI ... BAKANLIĞININ SAVUNMASI : Dava konusu kılavuz hükmünün, dayanağı olan 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi ile Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'a uygun olduğu, üniversite hastanelerinde görev yapan personele 2019 yılında kurumlarındaki sözleşmeleri tek taraflı olarak feshedip 03/01/2019-21/01/2019 tarihleri arasında başvurdukları taktirde yerleştirildikleri kuruma atamalarının yapılacağının bildirildiği, ancak davacının eski kurumu ile sözleşmesini feshetmediği, herhangi bir başvurusunun da bulunmadığı, davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
 …
@@ -45,6 +49,8 @@ Uyuşmazlıkta, Kahramanmaraş Sütçü İmam Üniversitesi Hastanesinde, 657 sa
 de sunmak suretiyle atanma talebinde bulunması üzerine, 15/01/2019 tarihli ve 13/16 sayılı atama kararı ile Gaziantep Şehitkamil İlçe Devlet hastanesi bünyesine, 657 sayılı Yasa'nın 4/B maddesi ile 663 sayılı KHK'nin 45/A maddesi kapsamında sözleşmeli hemşire olarak atamasının yapıldığı ve davacının 22/01/2019 tarihinde görevine başladığı anlaşılmıştır.
 
 ## Danıştay 12. D. 2024/1522 E., 2025/5751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222997500)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -64,6 +70,8 @@ Açıklanan nedenlerle, Sosyal Güvenlik Kurumu Personeline Yapılacak Ek Ödeme
 
 ## Danıştay 8. D. 2025/2771 E., 2025/4635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170516700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -76,6 +84,8 @@ Nitekim, Uyuşmazlık Mahkemesi'nin 27/04/2020 tarih ve E:2020/88, K:2020/187 sa
 
 ## Danıştay 10. D. 2022/3256 E., 2025/4006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183031600)
+
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesince; davacı tarafın maddi tazminata ilişkin başvurusunun incelenmesinden; dosyadaki belgeler ile istinaf dilekçesindeki iddiaların incelenmesinden; istinaf başvurusuna konu kararın ve dayandığı gerekçenin hukuka ve usule uygun olduğu, maddi tazminata ilişkin kararın kaldırılmasını gerektirecek yasal bir sebebin bulunmadığı sonucuna varıldığı, davalı idarenin manevi tazminata ilişkin başvurusunun incelenmesinden; dava dosyasında yer alan tüm bilgi ve belgeler, Adli Tıp Kurumunca tanzim edilen rapor ve mevzuat hükümleri bir arada değerlendirildiğinde, davacılar yakınının 04/04/2016 günü kan kusma şikayetiyle getirildiği Siirt Devlet Hastanesinde hemoptizi tanısıyla göğüs hastalıkları ve göğüs cerrahisi uzmanları bulunan 3.basamak bir yoğun bakım yeri talebinde bulunmak suretiyle davacılar yakınının yoğun bakıma alınarak 05/04/2016 tarihi saat 21:00 sularında Elazığ Fırat Üniversitesi Tıp Fakültesi Hastanesinde akciğer enfeksiyonu ve buna bağlı olarak gelişen komplikasyonlar sebebiyle vefat etmesiyle sonuçlanan olayda, davacılar yakınının tedavisinde bulunan sağlık çalışanlarının tıp kurallarına uygun davrandığı hususunda herhangi bir tereddüt bulunmadığı, davacı
 yakınının Elazığ 112 servisince daha donanımlı bir hastane olan Elazığ Fırat Üniversitesi Tıp Fakültesinde yer açılması üzerine helikopter ambulans ile gitmesinin uygun olacağı değerlendirilmişse de, hastanın mahkum olması ve beraberinde güvenlik görevlilerinin de mevzuat gereği eşlik etmesi gerektiği, helikopter ambulansta refakatçi yeri olmadığından bunun mümkün olmadığı ve ambulans ile sevk edildiği, Adli Tıp raporunda da belirtildiği gibi davacılar yakınının hastalığının tüm aşamalarında sağlık hizmetine ulaştığı, idarece her acil hasta için ambulans uçak tahsis edilmesinin de beklenemeyeceği, mahkum hastanın naklinde uygulanması gerekli prosedürlerin idare tarafından yerine getirildiğinin görüldüğü, bu durumda; davacılar yakını ...'un yoğun bakımda kaldığı süre içerisinde de gerekli sağlık hizmetinin yapıldığı, tam donanımlı bir hastaneye karayolu ambulansı ile naklinin yapıldığı, hastalığının tüm aşamalarında sağlık hizmetine erişiminin sağlandığı, tıbbi kurallara uygun tedavilerin yapıldığı anlaşıldığından davacıların manevi tazminat taleplerinin reddi gerektiğinden, aksi yönde olan ilk derece mahkemesi kararının manevi tazminata ilişkin kısmının kaldırılarak, davanın
@@ -87,6 +97,8 @@ reddine karar verilmesi gerektiği gerekçesiyle davacıların istinaf başvurul
 
 ## Danıştay 10. D. 2022/462 E., 2025/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181488600)
+
 Bu durumda, davacıya yönelik yapılan tıbbi müdahalelerde idarenin hizmet kusurunun ortaya konulamadığından maddi tazminata hükmetme koşulları oluşmamış ise de davacının Samsun Kadın ve Çocuk Hastalıkları Hastanesinden Samsun Ondokuz Mayıs Üniversitesi Hastanesine sevk notunda rahimde meydana gelen yırtılmadan bahsedilmemesi ve ileri merkeze sevk esnasında yapılan bu bilgilendirmenin eksik olduğundan bahisle sevki gerçekleştiren doktorun görevi ihmal sebebiyle uyarma cezası ile tezciye edilmiş olması karşısında, bu durumun davacılarda, müteveffanın hastanede yapılan tedavisinin tıp kurallarının gerekliliklerine uygun olarak yürütülmediği yönünde şüphe, endişe ve üzüntüye yol açtığı görüldüğünden, davacıların manevi zararının anılan gerekçe ile karşılanması gerekmektedir.
 
 …
@@ -94,6 +106,8 @@ Bu durumda, davacıya yönelik yapılan tıbbi müdahalelerde idarenin hizmet ku
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyize konu kabule ilişkin kısmının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2022/885 E., 2025/2287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170421600)
 
 Olayda, ...'a yanlış ve eksik tedavi uygulanarak ölümüne sebebiyet verildiği iddiasıyla ... ve ... hakkında ... Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu, ... Cumhuriyet Başsavcılığı tarafından ...
 Soruşturma numaralı dosyasında görevsizlik kararı verilerek ilk ve son soruşturmanın açılıp açılmamasına karar verilmek üzere dosyanın Üniversite Rektörlüğüne gönderilmesine karar verilmesi üzerine davalı idare tarafından 2547 sayılı Yükseköğretim Kanunu gereğince haklarında başlatılan soruşturma sonucu düzenlenen raporda özetle, ...'ın 26/01/2016 tarihinde Mersin Üniversitesi Araştırma ve Uygulama Hastanesine başvurduğu, kendisine yumurtalık kanseri teşhisi konularak ... tarafından tedavisine başlandığı, ilk olarak 04/02/2016 tarihinde birinci cerrah ..., ikinci cerrah ... olmak üzere özel ameliyat statüsünde opere edildiği, ...'a verilen özel ameliyat makbuzu ile sistemde yapıldığı belirtilen ameliyatların birbirini tutmadığı, hastanın 2004 yılında başka bir hastanede yapılan ameliyatının da yeni yapılmış bir ameliyat gibi gösterilerek ücretlendirildiği, hastanın ilk yapılan ameliyatında alınan parçanın (spesimenin) frozen cihazının bozuk olmasından dolayı frozena yollanamadığı fakat frozena yollanması düşünüldüğüne göre malignansi ihtimalinin düşünüldüğü, frozen sonucu olmamasından dolayı nihai pataloji sonucunun beklenmesine karar verildiğinin görüldüğü, bu yaklaşımda tıbba ve
@@ -104,6 +118,8 @@ fenne aykırı bir durum olmadığı, fakat nihai pataloji raporunun overde endo
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2791 E., 2025/2260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192764700)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ...tarih ve E:...
 
@@ -120,6 +136,8 @@ Mahkeme kararının davacıların maddi tazminat istemlerinin reddine ilişkin k
 
 ## Danıştay 10. D. 2021/7331 E., 2025/2014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168680800)
+
 Uyuşmazlıkta, bilirkişiliğine başvurulan Adli Tıp Kurumu 8. İhtisas Kurulunun... tarih ve ... sayılı raporunda özetle; "... zor entübasyonun, her türlü muayene yapılıp, normal bulunsa dahi ortaya çıkabilecek bir komplikasyon olduğu, hastada zor entübasyonun düşünüldüğü, buna yönelik tedbir alındığı, akşam hastanın şikayetleri başlayınca gerekli muayene ve tetkikleri yapılıp komplikasyon tespit edilerek uygun şekilde sevk edildiği, zor entübasyon olan hastalarda entübasyon denemeleri esnasında trakea veya özefagusta komplikasyonlar olabileceğinin tıbben bilindiği, bu olguda da özefagus rüptürü geliştiği, bunun bir komplikasyon olduğu, komplikasyon tanısı konularak uygun merkeze sevkinin sağlandığı, dolayısıyla kişiye ...
 Şehir Hastanesinde yapılan tanı, tetkik ve tedavileri ile komplikasyon gelişince sevk edilmesinin tıp kurallarına uygun olduğu, kişinin tedavisinde görevli sağlık personeline ve davalı idareye atfı kabil kusur bulunmadığı, ... kişiye ...Üniversitesi Tıp Fakültesi Hastanesinde özefagus perforasyonu ve sonrasında gelişen komplikasyonlara yönelik yapılan takip ve tedavilerinin tıp kurallarına uygun olduğu, kişinin tedavisinde görevli sağlık personeline ve davalı idareye atfı kabil kusur bulunmadığı..." görüşlerine yer verilmiştir.
 
@@ -128,6 +146,8 @@ Uyuşmazlıkta, bilirkişiliğine başvurulan Adli Tıp Kurumu 8. İhtisas Kurul
 Temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin...1 tarih ve E..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/6236 E., 2025/1489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169031100)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; otopsi raporunda davacının hastaneye başvurmasına sebebiyet veren yaralanmanın müstakilen öldürücü nitelikte olduğunun tespiti ile Adli Tıp Kurumu 8.
 
@@ -143,6 +163,8 @@ tarafından müdahale kararı alındığı, üroloji uzman hekiminin böbrekleri
 
 ## Danıştay 10. D. 2024/982 E., 2025/1327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166596100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; daha önce davanın reddi yolunda verilen kararın ...
 
 …
@@ -154,6 +176,8 @@ Bu durumda, murislerinin rahatsızlıklarına rağmen tutuklanması, ilaçların
 Davanın görev yönünden reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2915 E., 2025/597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160174500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -171,6 +195,8 @@ Dava dosyasına sunulan bilgi ve belgelerin incelenmesinden; davacının ... tar
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen reddi ile temyize konu ısrar kararının maddi tazminat istemi yönünden davanın reddine ilişkin kısmının onanması …
 
 ## Danıştay 10. D. 2021/3749 E., 2025/455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165336700)
 
 Davacılar tarafından, dava konusu olayda idarenin hizmet kusurunun bulunduğu, zararının tazmin edilmesi gerektiği, tüm maddi tazminat istemlerinin, bu masrafların SGK tarafından karşılanıp karşılanamayacağı, mutad ve mutad olmayan tedavi giderleri, bakıcı giderleri yönünden bilirkişi incelemesi yaptırılması gerektiği, eksik incelemeye dayalı karar verildiği, maddi tazminat isteminin kabulü gerekirken reddine karar verilmesinin hukuka aykırı olduğu, manevi tazminat istemlerinin tamamının kabulüne karar verilmesi gerektiği ileri sürülmektedir.
 

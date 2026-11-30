@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2015/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170715000)
+
 Davacı, 16.08.2005 tarihinde şiddetli bel ve sırt ağrısı şikayetiyle davalı ...ne başvurduğunu, bel fıtığı teşhisiyle davalı doktor ... tarafından ameliyat edildiğini, 17.08.2005 tarihinde taburcu olduğunu, taburcu olduğu günün gecesi yüksek ateş ve ağrı nedeniyle tekrar davalı hastaneye başvurduğunu, ilaç tedavisine rağmen şikayetleri geçmeyince .....ne müracaat ettiğini, yapılan kontrollerde ve çekilen .... sonucunda operasyon bölgesinde hematom saptandığını, bu nedenle 20.08.2008 tarihinde ikinci kez operasyon yapıldığını ancak aynı şikayetlerin tekrar başlaması nedeniyle ...ne başvurduğunu, yapılan tahliller sonucunda sinir uçlarında operasyona bağlı enfeksiyon geliştiği sonucuna varıldığını, orada da 3. bir ameliyata alındığını, davalı hastanede doktorlar ve teknik ekip tarafından gerekli özen gösterilmediğinden enfeksiyon kaptığını, tarifi imkansız ağrılar çektiğini ve 25 gün içinde iki kez operasyon geçirdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 1.000-TL maddi tazminat ve 100.000-TL manevi tazminat olmak üzere toplam 101.000-TL tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davalı hastane ve doktorlarının davacının tedavisi için gerekli olan tüm tıbbi müdahaleleri özenle yaptıklarını, davacının başarılı bir ameliyat geçirdiğini, hastanede enfeksiyon kapmasının mümkün olmadığını, kaldı ki böyle bir bulguya da rastlanmadığını savunarak davanın reddini dilemişlerdir.
@@ -38,6 +40,8 @@ Dosya kapsamında bulunan Yüksek Sağlık Şurası’nın 12851 karar sayılı 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/13220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88280200)
 
 Davacı vekili dava dilekçesinde; Türk Hava Yolları VIP bölümünde çalışan müvekkilinin, görevi gereği daima kısa kollu giymek zorunda kaldığı için kollarındaki tüylerin lazer epilasyonla giderilmesi için davalı M.. B..'ın ortağı ve yetkilisi olduğu davalı şirkete başvurduğunu, burada davalı estetisyen S.. H..'ın 03.09.2009 günü uyguladığı lazer epilasyon işleminden sonra müvekkilinin kollarında kızarıklıklar oluştuğunu, aynı gün bu kızarıklıkların yerini siyah yanıklara bıraktığını, müvekkilinin ertesi gün Internatıonal Hospital'a giderek Dermatoloji uzmanına muayene olduğunu, burada müvekkiline "omuz ve üst ekstremitenin 1. derece yanığı" teşhisi konulduğunu, müvekkilinin 17.09.2009 tarihinde gittiği Bakırköy Dr.
 
@@ -59,6 +63,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2014/6053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102815400)
+
 Davacı, 25.12.2010 tarihinde rahatsızlanması sonucu davalı hastaneye başvurduğunu, hastanenin acil servisinde muayene edilip iğne yapıldığını, yapılan iğne sonucunda sol ayağının tamamen uyuştuğunu ve ayağa kalkamadığını ve hala ağrılarının devam edip yürümekte zorlandığını, iş gücü kaybına uğradığını ve işlerini yardımla yürütebildiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.500 TL maddi ve 50.000 tl manevi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, ilacın nörotoksit etki gösterebilceğini, bu durumdan kimsenin sorumlu tutulamayacağını savunarak davanın reddini dilemiştir.
@@ -72,6 +78,8 @@ Somut olaya bakıldığında, dava, davacının davalı hastanede kendisine yap�
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden davacı yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2013/28228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504701500)
 
 Davacılar, çocukları davacı ...'in ateşlenmesi nedeni ile 8.5.2008 tarihinde davalılara müracaat ettiklerini, orada kendisine yapılan IM enjeksiyon uygulamasından sonra yürüme güçlüğü ile bacağında şiddetli ağrı oluştuğunu, başka bir sağlık kuruluşunda 1,5 ay süre ile tedavi gördüğünü, ancak sağ ayağı üzerine basamadığından tıp fakültesine sevk edildiğini, fizik tedavi uygulamasından da sonuç alınmadığını, bu nedenle kısmi işgöremezliğinin bulunduğu gibi, çektiği ağrı ve acılar nedeni ile, yıprandıklarını ileri sürerek , tedavi giderleri ile işgöremezlik kaybından doğan maddi ve manevi tazminatın faizi ile birlikte ödetilmesini istemişlerdir.
 
@@ -90,6 +98,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacılar yarar
 
 ## Yargıtay 13. HD 2013/25137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510027200)
+
 Davacı, bacak ağrısı şikayeti ile davalı ... Gazetesi hastanesine başvurduğunu, diğer davalı doktor ...'nın kendisini muayene ettiğini, bu davalının üç ayrı ilaçtan oluşan bir karışımı vücuduna enjekte etmesini müteakip bacağının tutularak hissizlik başladığını, tarifsiz acılar çektiğini, bilahare bulantı, kusma, karın ağrısı, karında şişkinlik vb.süregeldiğini, nöroloji doktorunun sağ bacakta aşırı tahribat olduğunu, tıbbi olarak yapılacak başka birşey bulunmadığını söylediğini, fizik tedavi merkezine yönlendirdiğini, tedavi olsa dahi kısmi ... göremezliğinin devam edeceğini, 3 yıl boyunca çalışamayacağını, ileri sürerek şimdilik 5.000,00-TL maddi tazminat ve çekmiş ve çekmekte olduğu acı ve üzüntülerin tazmini için 75.000,00-TL manevi tazminat olmak üzere toplam 80.000,00 TL tazminatın 25.08.2010 tarihinden itibaren işleyecek faizi ile birlikte tahsilini istemiştir.
 
 …
@@ -106,6 +116,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davacılar yararına BOZULMASIN
 
 ## Yargıtay 13. HD 2013/13976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761637000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, Adli Tıp Kurumu 3.İhtisas Kurulu ve itiraz üzerine Adli Tıp Kurumu Genel Kurulunun düzenlemiş olduğu raporlarda küçüğün ameliyat ve tedavisi sırasında yapılan işlemlerin tıp kurallarına uygun olduğu, davalı hekim ve hastanenin küçüğün ölümünde herhangi bir kusurlarının olmadığının tespit edildiği gerekçeleri ile davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
@@ -121,6 +133,8 @@ rağmen şuurunun 45 dakika geçmesine rağmen açılmaması sonucu yoğun bakı
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden davacılar yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2013/11334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568473000)
 
 Davacılar, çocuklarının boğazına demir para kaçması nedeniyle davalı hastaneye götürdüklerini, yapılan kusurlu müdahale sonrası çocuğun vefat ettiğini belirterek; fazlaya ilişkin hakları saklı kalmak üzere 1.000 TL destekten yoksun kalma tazminatı ve 100.000 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle davalılardan tahsilini talep etmiştir.
 
@@ -141,6 +155,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden dav
 
 ## Yargıtay 4. HD 2013/10571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989120800)
+
 Davacı, kendi eczanesinden temin edilen yanlış ilacın, davalı hastane görevlisi tarafından dikkat edilmeyerek dava dışı şahsa yapılan tıbbi müdahale esnasında kullanıldığını, meydana gelen zararın, dava dışı şahıs tarafında açılan dava sonucunda ödendiğini belirterek, tek başına ödemek zorunda kaldığı meblağın davalıdan rücuen tahsilini istemiştir.
 
 Davalı, asıl tazminat dosyasında, yargı yolu yönünden davanın reddine karar verildiğinden, kendilerini bağlayan bir karar bulunmadığını, bu dosyadaki bilirkişi raporunda kendilerine kusur izafe edilmediğini belirterek, davanın reddini savunmuştur.
@@ -154,6 +170,8 @@ Dava dışı şahıslar tarafından, davacı eczane sahibi ile davalı bakanlık
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 03/06/2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2013/9491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563389400)
 
 Davacılar, kızları ...un aynı yumurta ikizi olan kardeşine göre, gelişme geriliği ve kafasınndaki şekil bozukluğu dolayısıyla 1.3.2008 tarihinde ... Hastanesine götürüldüğünü, davalı doktor ... tarafından muayene edilerek ameliyat edilmesine karar verildiğini, ameliyatın basit bir operasyon denmesine karşın uzun sürdüğünü ve yaklaşık 30 gün yoğun bakımda kaldığını ve 1.4.2008 tarihinde taburcu edildiğini, küçüğün ameliyat sebebiyle felç kaldığını, sağır ve kör olduğunu ileri sürerek, fazlası saklı kalmak kaydıyla 150.000 TL maddi ve 535.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini dilemiştir.
 
@@ -171,6 +189,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle Dairemizin 19.11.2012 gün ve 2012-1068-
 
 ## Yargıtay 4. HD 2012/6852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999688900)
+
 Davacı, davalı doktor ve hastane görevlisi tarafından, dava dışı ...'in burnuna yapılan müdahale sonrasında vazelin içinde bekletilmiş tampon uygulanması gerekirken formül isimli kimyasal sıvıda bekletilmiş tampon uygulanması nedeniyle ortaya cıkan zararın, açılan dava sonucunda hizmet kusuruna bağlı olarak davacı bakanlıkça ödendiğini, bu ödemenin davalıların kusurundan kaynaklandığını, zararın rücuen davalılardan tahsilini istemiştir.
 
 Davalı ..., davanın haksız olduğunu olayda kusurlarının bulunmadığını davanın reddini istemiştir.
@@ -185,15 +205,17 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/899 K.
 
-Davacılar, 24.04.2007 tarihinde davalı Özel İlgi Çocuk Sağlığı ve Hastalıkları Merkezine, “akut tonsilit” rahatsızlığı nedeniyle götürmüş oldukları küçük kızları ... Leventoğluna, davalı Merkezin çalışanı olan davalı ... Bozan tarafından yapılan enjeksiyon sonrasında sağ bacağında ısı artışı ve ödem oluştuğunu, ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620681600)
+
+Davacılar, 24.04.2007 tarihinde davalı Özel İlgi Çocuk Sağlığı ve Hastalıkları Merkezine, “akut tonsilit” rahatsızlığı nedeniyle götürmüş oldukları küçük kızları ...na, davalı Merkezin çalışanı olan davalı ... tarafından yapılan enjeksiyon sonrasında sağ bacağında ısı artışı ve ödem oluştuğunu, ...
 
 …
 
-Davalı Özel İlgi Çocuk Sağlığı Merkezi, enjeksiyonun usulüne uygun olarak yapıldığını, gerekli muayene, bakım ve gözetimin de Yerine getirildiğini, davalı ... Bozan ise, davalı ... merkezinde acil tıp teknisyeni olarak çalıştığını, muayene eden doktorun talimatı ile enjeksiyonu usulüne uygun olarak yaptığını, kusuru bulunmadığını savunarak, davanın reddini dilemişlerdir.
+Davalı Özel İlgi Çocuk Sağlığı Merkezi, enjeksiyonun usulüne uygun olarak yapıldığını, gerekli muayene, bakım ve gözetimin de Yerine getirildiğini, davalı ... ise, davalı ... merkezinde acil tıp teknisyeni olarak çalıştığını, muayene eden doktorun talimatı ile enjeksiyonu usulüne uygun olarak yaptığını, kusuru bulunmadığını savunarak, davanın reddini dilemişlerdir.
 
 …
 
-Somut olayda, davacıların kızları ...’in trafik kazası geçirmesi üzerine “akut tonsilit” rahatsızlığı nedeniyle götürmüş oldukları davalı tıp Merkezinin çalışanı olan davalı ... Bozan tarafından yapılan enjeksiyon sonrasında sağ bacağında ısı artışı ve ödem oluştuğu, ... Devlet Hastanesinden verilen ... kurulu raporuna göre “sağ düşük ayak tanısı” ve %20 sakatlık oranının tespit edildiği anlaşılmakta olup, Adli Tıp Kurumu 3.
+Somut olayda, davacıların kızları ...’in trafik kazası geçirmesi üzerine “akut tonsilit” rahatsızlığı nedeniyle götürmüş oldukları davalı tıp Merkezinin çalışanı olan davalı ... tarafından yapılan enjeksiyon sonrasında sağ bacağında ısı artışı ve ödem oluştuğu, ... Devlet Hastanesinden verilen ... kurulu raporuna göre “sağ düşük ayak tanısı” ve %20 sakatlık oranının tespit edildiği anlaşılmakta olup, Adli Tıp Kurumu 3.
 İhtisas Kurulu tarafından verilen 21 Mayıs 2010 tarihli raporda sonuç olarak, “24.04.2007 tarihinde yapılan enjeksiyon sonrası kişide gelişen mevcut bulguların enjeksiyon noropatisi ile uyumlu olduğu, ancak tıbbi belgelerde enjeksiyonun yanlış uygulandığına dair kayıt bulunmadığı, enjeksiyonun doğru yere yapılması durumunda dahi ödem veya hematom gibi nedenlerle sinire bası olabileceği gibi ilacın toksik etkisiyle sinirin hasar görebileceği de dikkate alındığında tablonun komplikasyon olarak değerlendirildiği, davalı idareye ait kusur tespit edilemediğinden malüliyet tayinine mahal bulunmadığı” belirtilmiş, mahkemece de bu nedenle davanın reddine karar verilmişse de anılan rapor, davacı ...’e yapılan enjeksiyon nedeniyle davalıların kusurlu olup Olmadığının tespitine yeterli değildir. Kaldı ki davacılar tarafından, “Yaptığımız tıbbi araştırmaya göre, enjeksiyonun doğru yere yapılması halinde bu kadar kısa sürede sinire böylesine bir basının oluşmayacağı, bu kadar kalıcı hasar bırakmayacağı, ilacın prospektüsü incelendiğinde ilacın yan etkilerinde nöropatiye neden olabilecek bir yan etki ve komplikasyonun olamayacağı tespit edilmiştir.
 Söz konusu enjeksiyon kas içine yapılmış olup, böyle bir uygulamada nöropatinin gelişmesi mümkün değildir. Nöropatinin gelişmesi, ancak enjeksiyonun direk sinire yapılması halinde söz konusu olabilir.” Şeklinde bilirkişi raporuna itiraz edilerek, yeniden rapor alınması talep edilmişse de, mahkemece davacıların talebi kabul edilmemiş, itiraz dilekçesinde ileri sürülen hususlar üzerinde de durulmamıştır. Eksik incelemeye dayanılarak hüküm kurulamaz.
 O halde mahkemece, davacı ...’e uygulanan enjeksiyon ve sonrasına ilişkin yapılan müdahalelerle ilgili tüm bilgi ve belgeler, hastane kayıtları, çekilen tüm filmler, epikriz ve Adli Tıp Raporu da birlikte gönderilerek, Üniversite Öğretim Üyelerinden oluşturulacak, konusunda uzman, akademik kariyere sahip üç kişilik bilirkişi kurulundan, davacı ...’e yapılan enjeksiyonun usulüne uygun olarak yapılıp yapılmadığı, hastada oluşan hasarın, “enjeksiyonun hatalı uygulanması” ya da, “verilen ilacın yan etkisi” nedenlerinden hangisine bağlı olarak gelişebileceği ve bunların gelişme olasılıkları, ilacın prospektüsündeki yan etkilerin neler olduğu, “nöropati”nin hangi hallerde oluşabileceği, kas içine ve usulüne uygun olarak yapılan bir enjeksiyon sonrasında “nöropati” gelişmesinin mümkün olup olamayacağı, mümkünse, bu durumun meydana getireceği bulguların neler olduğu, enjeksiyon öncesinde yapılması gereken muayenenin ve sonrasında gereken tüm tıbbi müdahalelerin yapılıp yapılmadığı üzerinde durulup irdelenmek suretiyle, olayda davalılara atfı kabil bir kusur bulunup bulunmadığı konusunda, nedenlerini açıklayıcı, taraf, mahkeme ve Yargıtay denetimine elverişli rapor alınarak az yukarda
@@ -202,6 +224,8 @@ açıklanan ilke ve esaslara göre davalıların kusurlu olup olmadıkları beli
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/16535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759624300)
 
 Davacılar oğulları ... adına velayeten açtıkları davada, ...'ın zatürre tanısı ile ... hastanesinde tedavi gördüğünü, tedavi neticesinde enjeksiyon yapılmasına karar verilerek buna yönelik ilaç verildiğini, verilen enjeksiyonu yaptırmak üzere davalı polikliniğe başvurduğunu, davalı ... tarafından enjeksiyonun yapıldığını, bu enjeksiyon nedeniyle bacağında rahatsızlık oluştuğunu, Hacettepe Hastanesinde "düşük ayak peroneal sinir hasarı "tanısı konulduğunu, bu durumun tamamen enjeksiyona bağlı olduğunu ileri sürerek toplam 8.000,00 Tl maddi tazminat talebinde bulunmuşlardır.Birleşen dava ilede her bir davacı için 7.000 Tl manevi tazminat istemişlerdir.
 
@@ -217,6 +241,8 @@ görevine konu işi görürken yöneldiği sonucun elde edilmemesinden sorumlu d
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı temyiz edilen hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/10360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762049100)
 
 Davacı, 4.10.2007 tarihinde rahatsızlandığını, davalı hastaneye başvurduğunu, davalı doktor ... tarafından bel fitığı teşhisi konulduğunu, ertesi gün için ameliyat kararı verdiğini, gece hastaneye yatış yaptığını, gece sol bacağına hemşinenin iğne yapması sonrası bacağında uyuşma olduğunu, ameliyat olmasından sonrada sol bacağındaki uyuşmanın halen geçmediğini, yanlış tedavi uygulandığını, davalıların özensiz ve kusurlu davranışları sonucu ortaya çıkan zarardan davalıların sorumlu olduklarını ileri sürerek 20.000 TL maddi veçektiği elem ve ıstırabın karşılığı olarak 50.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 

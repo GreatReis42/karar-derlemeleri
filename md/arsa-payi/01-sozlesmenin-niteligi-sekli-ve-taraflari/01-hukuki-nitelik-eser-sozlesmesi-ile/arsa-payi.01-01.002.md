@@ -57,7 +57,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarını
 
 Davacı vekili, arsa sahibi müvekkilleri ile dava dışı yüklenici arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, dava dışı yüklenicinin noterden yapılan devir sözleşmesi ile bütün hak ve yükümlülüklerini davalıya devrettiğini, sözleşmede inşaatın yapı ruhsat tarihinden itibaren ... ay içerisinde bitirileceğinin ve gerektiğinde üç aylık ek süre verileceğinin öngörüldüğünü, bu sürelerin geçmesine rağmen inşaatın tamamlanmadığını ve davalı yüklenicinin inşaatı bıraktığını ileri sürerek, arsa payı karşılığı inşaat sözleşmesinin feshine, yüklenici tarafından yapılan imalatın cezai şart sayılmasına ve davalı yüklenici adına olan inşaat ruhsatının iptaline karar verilmesini talep ve dava etmiştir.
 
-Davalı, davacılardan Hacere Keçici’nin eşi tarafından inşaatı bırakması konusunda tehdit ve hakaretlere maruz kaldığını, bu nedenle inşaata devam edemediğini, kendisinin sözleşmeden caymadığını savunarak, davanın reddine karar verilmesini istemiştir.
+Davalı, davacılardan ...’nin eşi tarafından inşaatı bırakması konusunda tehdit ve hakaretlere maruz kaldığını, bu nedenle inşaata devam edemediğini, kendisinin sözleşmeden caymadığını savunarak, davanın reddine karar verilmesini istemiştir.
 
 Mahkemece, iddia, savunma, toplanan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; dava tarihinde yürürlükte olan 818 s.
 
@@ -176,8 +176,6 @@ Buna göre, davanın açılmasından sonra, dava konusu davacı tarafından üç
 HÜKÜM:Yukarıda açıklanan gerekçelerle;1-Davacı sıfatıyla davaya katılmak isteyen üçüncü kişi ... Bankası AŞ'nin davada taraf olmadığı ve istinaf hakkının bulunmadığı anlaşıldığından, anılan banka vekilinin istinaf başvurusunun usulden reddine; davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca esastan reddine …
 
 ## Ankara BAM 27. HD 2024/636 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046769300)
 
 Dava, kat karşılığı inşaat sözleşmesinin haklı olarak feshedildiğinin tespiti istemiyle açılmış, mahkemesince de davaya konu sözleşmenin 19.07.2017 itibariyle ileriye etkili feshedildiğinin tespitiyle davacı arsa sahibi kooperatifin fesihte haklı olduğunun tespitine hükmedilmiş ise de Yargıtay yerleşik içtihatlarında da kabul edildiği üzere arsa payı karşılığı inşaat yapım ve gayrimenkul satış vaadi sözleşmeleri bedel olarak arsa payı devri ve satış vaadini de içerdiğinden, karma nitelikli sözleşmelerdendir. Bu tür inşaat sözleşmeleri, tapuda pay devrini de içerdiğinden, yapılması özel şekil şartına tabi olduğu gibi, dönme suretiyle sona ermesi de, tek taraflı irade beyanının karşı tarafa ulaştırılmasıyla mümkün değildir.
 

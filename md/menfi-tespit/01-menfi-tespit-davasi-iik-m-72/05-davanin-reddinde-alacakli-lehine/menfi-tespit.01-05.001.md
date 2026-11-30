@@ -27,6 +27,8 @@ Bu açıklamalar ışığında somut olay incelendiğinde başvuruya konu olayda
 
 ## Yargıtay HGK 2025/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200915000)
+
 İcra mahkemesi, 68/a maddesinin 4. fıkrasına göre yapacağı inceleme sonunda, inkâr edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. İtirazın kabulü kararı ile takip durur. Alacaklının genel hükümlere göre dava açma hakkı saklıdır. İnkâr edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip 2. fıkraya göre durdurulmuşsa, borçlu sözü edilen senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere inkâr tazminatına ve takip konusu alacağın yüzde onu oranında para cezasına mahkûm edilir ve itiraz reddedilir. Borçlu menfi tespit veya istirdat davası açarsa, hükmolunan tazminatın ve para cezasının tahsili dava sonuna kadar tehir olunur ve davanın borçlu lehine sonuçlanması hâlinde daha önce hükmedilmiş olan tazminat ve para cezası kalkar (İİK 170/3).
 
 ## Yargıtay 11. HD 2026/4974 K.
@@ -149,6 +151,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı- birleşen dav
 
 ## Yargıtay 10. HD 2025/9583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174720000)
+
 Davalı Kurum vekili cevap dilekçesinde özetle, 2020/147 Esas sayılı dosyasında, SGK denetmenlerince yapılan inceleme ve fiziki araştırmalar sonucu 13/02/2017 tarih 2018/VP/15 sayılı SGK Denetmeni Raporu ile tamamlandığını, ...'in resmi adresinde yapılan incelemesinde apartman görevlisi, karşı komşusu da dahil ifadesi alınan tüm komşularının ... ile ...'nin karı koca olduklarını bildiklerini ve incelemede yapılan adreste birlikte yaşadıklarının tespit edildiğinin anlaşıldığını belirterek; iş bu davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +165,8 @@ Eldeki davada, asıl alacak niteliğindeki ödenen ve icra takibine konu yapıla
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/6889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204375500)
 
 Davacı vekili dava dilekçesinde; taraflar arasında 08.01.2016 tarihinde inanç sözleşmesi adı altında imzalanan sözleşme gereğince müvekkilinin kendisine ait olan taşınmazı 1.250.000,00 USD karşılığında davalıya satmayı kabul ve taahhüt ettiğini, söz konusu arsaya konulacak haciz için 2.000.000,00 USD'lik bir bono düzenlendiğini ve davalıya inanç sözleşmesine ilişkin olarak işbu bonoyu teslim ettiğini, davalının ise müvekkiline işbu senetten dolayı herhangi bir hak ve alacağının olmadığını kabul ve taahhüt ettiğini, davalının sözleşme edimlerini yerine getirmeyerek müvekkili aleyhine işbu bonoya dayalı icra takibi başlattığını, müvekkilinin icra takibinden dolayı davalıya herhangi bir borcu bulunmadığını ileri sürerek Gaziantep İcra Müdürlüğü'nün 2016/167883 E. sayılı dosyasında başlatılan icra takibinin tedbiren durdurulması ile birlikte müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -180,6 +186,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 …
 
 ## Yargıtay 3. HD 2025/5761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188895700)
 
 Davacı vekili; davalı şirket adına 222.111,00 TL gümrük vergisi ile 39.960,00TL KDV olmak üzere toplamda 262.091,00 TL ek gümrük vergisi tahakkuk ettirildiğini, davalı şirket tarafından ilgili kararın iptali için İdari Yargıda dava açıldığını, yargılama sonrasında idari işlemin iptal edildiğini, davalının bu arada ihtirazi kayıtla borcu ödediğini, akabinde müvekkili Kuruma başvurmaksızın 1.239.690,43 TL asıl alacak ve 1.993.256,92 TL işlemiş faiz olmak üzere toplamda 3.232.256,35 TL alacak talebiyle aleyhinde takip başlatıldığını, asıl alacak yönünden itirazlarının bulunmadığını ileri sürerek; icra takibine konu 1.993.356,92 TL işlemiş faiz yönünden Kurumun böyle bir borcunun olmadığının tespitini, bu talep yerinde görülmediği takdirde yasal faize hükmedilmesini talep etmiştir.
 

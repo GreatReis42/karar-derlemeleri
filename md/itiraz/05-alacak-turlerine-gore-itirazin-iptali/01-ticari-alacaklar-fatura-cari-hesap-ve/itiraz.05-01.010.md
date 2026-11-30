@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/14333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807878000)
+
 Mahkemece toplanan delillere göre; davacının davasını ve iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 İtirazın iptali davasına esas takip 06.09.2008 keşide tarihli çeke dayanmaktadır. Takip konusu çekin keşidecisi davalı ... Ltd.Şti., lehdarı ise davacı ... Ltd.Şti.dir. Takip konusu çek zamanaşımına uğramış olup, zamanaşımına uğrayan çek temel ilişki bakımından yazılı delil başlangıcı niteliğindedir. Bu durumda çeke dayanan alacakla çekten dolayı alacaklı olduğunu tanık dahil her türlü delille ispat edebilir. Davacı da fatura ve sevk irsaliyesi sunmuş, ayrıca tanık dinletmiştir. Davalı vekili, 15.06.2010 tarihli celsede takip ve dava konusu çekin davacıdan alınması düşünülen mal için verildiğini, ancak daha sonra malların teslim edilmediğini beyan etmiştir. Mahkemece zamanaşımına uğrayan çek, tanık beyanı, fatura ve sevk irsaliyesi ile davalı vekilinin 15.06.2010 tarihli duruşmadaki beyanı birlikte değerlendirilerek varılacak uygun sonuç çerçevesinde bir karar verilmesi gerekirken yazılı gerekçe ile ve başka delillerle iddianın ispat edilemediği belirtilmeden davacıya yemin teklif etme hakkı hatırlatılarak yemine göre hüküm kurulması isabetsiz olup, bozmayı gerektirmiştir.
@@ -29,6 +31,8 @@ Mahkemece toplanan delillere göre; davacının davasını ve iddiasını ispatl
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/14045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808610400)
 
 Davalı vekili; takibe konu edilen faturaların davalı şirkete tebliğ edilmediğini, borcun neden kaynaklandığının anlaşılamadığını, bu nedenle yapılan takibin haksız olduğunu savunarak davanın reddini istemiştir.
 
@@ -43,6 +47,8 @@ SONUÇ : Yukarıda (1) no.lu bentte açıklanan nedenlerle davalı vekilinin öt
 
 ## Yargıtay 6. HD 2012/9601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054148700)
+
 İcra takibinde ve davada dayanılan ve hükme esas alınan 1.1.2010 başlangıç tarihli ve on yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira parası 15.000 TL'den az olmamak üzere bir aylık satış bedelinin tekel ve KDV hariç % 4'ü olarak kararlaştırılmıştır. Davalının kiralananı 7.2.2011 tarihinde tahliye etmesinden sonra davacı tarafından davalı hakkında ... İcra Müdürlüğü'nün 2011 / 3310 sayılı icra dosyası ile tahliyeden önce ödenmediğini iddia ettiği Ocak 2011 ayı kirası KDV dahil 17.700 TL ile Şubat 2011 ayından yedi günlük kira parası KDV dahil 4.310 TL'nin tahsili için 25.2.2011 tarihinde icra takibi başlatılmıştır. Davalının takibe yasal süresi içinde borcu olmadığından söz ederek itiraz etmesi üzerine, davacı itirazın iptali isteminde bulunmuştur. Taraflar arasında aylık kira parası ve kiralananın tahliye edildiği tarih konusunda uyuşmazlık bulunmamaktadır. Davadaki uyuşmazlık icra takibine konu edilen kira parasının ödenip ödenmediği noktasındadır. Yargılama sırasında davalı tarafından 2011 yılı içinde yapmış olduğu ödemelere ilişkin banka dekontları ibraz edilmiştir.
 Buna göre davalı 5.1.2011 tarihinde 17.700 TL ve 3.540 TL, ayrıca 7.2.2011 tarihinde de 1.500 TL ödemede bulunmuştur. Davacı ise bu ödeme belgelerine karşılık davalının 2010 yılından 2011 yılına 24.780 TL borçlu girdiğini, yapılan ödemelerin de 2010 yılına ait ödemeler olduğunu belirtmiştir. Mahkemece, davacı tarafın muavin defteri üzerinde Hakim tarafından yapılan inceleme sonucu davalının icra takibinden önce yapmış olduğu 1.500 TL'lik ödemenin mahsubundan sonra 17.700 TL kira borcu olduğu belirlenerek, bu miktar üzerinden itirazın iptaline karar verilmiştir. Taraflar tacir olup, kira ödemelerinin her iki tarafın ticari defterlerinde yer alması gerekir.
 Davacı davalının yapmış olduğu ödemelerin 2010 yılına ait olduğunu iddia ettiğine ve davalı delil olarak tarafların ticari defterlerine dayandığına göre, mahkemece yapılan ödemelerin niteliğinin ve döneminin tespit edilmesi, icra takibine konu edilen aylar kirasının ödenip ödenmediğinin belirlenmesi yönünden konusunun uzmanı bilirkişi marifeti ile her iki tarafın ticari defterleri üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre bir karar verilmesi gerekirken eksik inceleme sonucu yazılı şekilde hüküm kurulması doğru görülmediğinden kararın bozulması gerekmiştir.
@@ -51,12 +57,16 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz itirazlarının kabulü ile 6100 sa
 
 ## Yargıtay 6. HD 2012/9598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054146000)
+
 İcra takibinde ve davada dayanılan ve hükme esas alınan 21.12.2002 başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira parası dolar bazında ve her yıl için ayrı ayrı gösterilmiştir. Davacı tarafından davalı hakkında ... İcra Müdürlüğü'nün 2010 / 19074 sayılı takip dosyası ile kira sözleşmesinden kaynaklanan 19.132.26 TL cari hesap alacağının tahsili için 6.7.2010 tarihinde icra takibi başlatılmıştır. Takibe yasal süresi içinde davalının borcu olmadığından söz ederek itiraz etmesi üzerine, davacı, itirazın iptali isteminde bulunmuştur. Yargılama sırasında dosyaya celp edilen banka hesap ekstrelerinde davalı tarafından yapılmış bir ödeme görünmemektedir. Hukukçu bilirkişi de, davacı tarafından sunulan cari hesap tablosuna göre 2010 yılına ait olmak üzere 5.7.2010 tarihi itibariyle borç kaydının 77.331.37 TL olup bu tarihe kadar davalı tarafından yapılan ödemeler toplamının 29.141.55 TL olduğunu, 48.189.82 TL borcunun kaldığını, davacının ise icra takibinde 19.132.26 TL talep ettiğini belirtmiştir.
 Davalı ise, takip ve dava konusu alacak hakkında uyuşmazlık bulunduğunu, talep edilen cari hesap alacağının fahiş olup cari hesaba ve kira bedeline ilişkin mutabakat olmadığını, kaldı ki bir kısım ödemelerin de yapılmış olduğunu, davacıya herhangi bir borcunun bulunmadığını savunmuştur. Mahkeme sadece davacının sunmuş olduğu cari hesap tablosu üzerinde bilirkişi incelemesi yaptırarak alınan rapor çerçevesinde davanın kabulüne karar vermiştir. Oysa sözleşmenin her iki tarafı da tacirdir. Yapılan kira ödemelerinin her iki tarafın ticari defterlerinde yer alması gerekir. Davalı delil olarak tarafların ticari defterlerine dayandığına göre mahkemece icra takibine konu edilen aylar kirasının ödenip ödenmediğinin belirlenmesi yönünden konusunun uzmanı bilirkişi marifeti ile her iki tarafın ticari defterleri üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre bir karar verilmesi gerekirken, tek yanlı şekilde davacının cari hesap tablosu üzerinde yaptırmış olduğu yetersiz ve hüküm kurmaya elverişsiz bilirkişi raporuna dayanarak yazılı şekilde hüküm kurması doğru görülmediğinden kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/9107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810297200)
 
 Davacı vekili, kalorifer yakıtı satışından kaynaklanan alacağın tahsili için .... İcra Müdürlüğünün .... sayılı dosyasında faturalara dayalı alacağın tahsili için icra takibine girişildiğini, davalı borçlunun icra dairesinin yetkisine ve borca itiraz ettiğini, yetki itirazının kabulü ile dosyanın ... İcra Müdürlüğüne (2009/845) gönderildiğini, bu dosyada tebliğ edilen ödeme emrinede haksız olarak itiraz edildiğini, takipden sonra davalının toplam 30.500,00 TL ödeme yaptığını, icra masraf ve vekalet ücretinden ve takipden sonra ödeme tarihine kadar işleyen faiz alacağından kaynaklanan toplam 3.868,00 TL alacağın bulunduğunu ileri sürerek bu miktar yönünden itirazın iptali ile takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -73,6 +83,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2012/7716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810666400)
+
 Davacı vekili, müvekkilinin davalı şirkettten olan fatura ve cari hesap alacağı için başlattığı icra takibi sırasında, ödeme emrinin davalıya tebliğinden sonra davalıca kargo ile üç adet çek gönderildiğini, bu çeklerin henüz müvekkili şirket eline geçmeden davalının takibe itiraz ettiğini ve takibe konu borç için 3 adet müşteri çeki gönderildiğinden bahisle borçlu olmadıklarını belirttiğini, davalının takibe sebebiyet vermesinden sonra gönderilen çeklerden 31.05.2008 tarihli 1.431 TL'lik çekin ödendiğini, diğer 31.10.2008 ve 31.09.2008 keşide tarihli toplam 20.000 TL'lik çekler için keşidecisi tarafından ödemeden men talimatı olduğundan arkalarına meşruhat düşürüldüğünü, müvekkilinin seçimlik hakkını itirazın iptli davası açmaktan yana kullandığını ileri sürerek takipten sonra 31.05.2008 tarihinde tahsil edilen 1.431 TL'nin BK'nun 84. maddesi uyarınca öncelikle takip konusu fer'ilerinden mahsubuna ve bilirkişi incelemesi sonucu bakiye alacak yönünden takip çıkışı esas alınarak davalının itirazının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -86,6 +98,8 @@ Taraflar arasındaki uyuşmazlık, dava konusu icra takibine konu edilen borcun 
 SONUÇ:Yukarıda açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/7175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556279900)
 
 Davacı vekili, müvekkili ile davalı arsa sahibi arasında imzalanan 13.11.2006 tarihli arsa payı karşılığı inşaat sözleşmesinin 9. maddesine göre arsa sahiplerinin daha önce yüklenicilerle veya üçüncü şahıslarla yapmış oldukları sözleşmelerden dolayı doğabilecek maddi ve manevi tazminatların müvekkili tarafından ödeneceğinin kararlaştırıldığını, davalının daha önce anlaşma yaptığı ilk yüklenici firmanın açtığı dava sonucunda davalı aleyhine hükmedilen tazminat için yüklenicinin başlattığı icra takip dosyasına davalı yerine 21.000,00 TL'yi müvekkilinin anılan sözleşmenin 9. maddesi doğrultusunda ödediğini, ancak kararın Yargıtay'dan bozularak gelmesi halinde davalının bu parayı iade edeceğine ilişkin 19.12.2006 tarihli belge imzalayıp verdiğini, kararın davalı lehine bozulmasına rağmen davalının parayı iade etmemesi üzerine davalı aleyhine icra takibi başlattıklarını, takibin davalının haksız itirazı üzerine durduğunu ileri sürerek, davalının itirazın iptali ile %40'tan az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -106,6 +120,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2011/14838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812403800)
+
 Davalı, borç tutarının 1.384,92 TL olması gerektiğini belirterek davanın reddini savunmuştur.
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davalının ticari defterlerini ibraz etmediği, davacı defterlerine göre davalıdan 4.765,96 TL. alacaklı olduğu gerekçesiyle davanın kısmen kabulü ile takibin 4.765,96 TL. asıl alacak üzerinden devamına, %40 tazminatın davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
@@ -115,6 +131,8 @@ Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davalının ticari d
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/7620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791181000)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -128,6 +146,8 @@ Davacı vekili, davalının 2003 yılı Mart ayına kadar davacı şirketin yön
 Ancak Karşıyaka Asliye Ticaret Mahkemesi davalının ikametgahına göre yetkili olduğu halde, davacı şirketin adresine göre hatalı biçimde yetkisizlik kararı vermiştir. Bu durumda uyuşmazlığın davalının ikametgahına göre yetkili olan Karşıyaka Asliye Ticaret Mahkemesinde görülerek sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 13. HD 2010/10185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772273800)
 
 Davacı, davalının Kooperatife olan borcunu ödemediğini, yapılan takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile %40 tazminata karar verilmesini istemiştir.
 
@@ -143,11 +163,15 @@ SONUÇ: Birinci bentte açıklanan nedenlerle davacının diğer temyiz itirazla
 
 ## Yargıtay 19. HD 2010/2199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814095000)
+
 Birleşen ... Asliye Ticaret Mahkemesinin 2005/111 Esas sayılı itirazın iptali davası kısmen reddedilmiş olduğundan reddedilen kısım yönünden kendisini vekil ile temsil ettiren o davanın davalısı yararına hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerekirken bu yönde bir karar verilmemesi isabetsiz ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK’nun 438/7.maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
 
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz eden vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hüküm fıkrasının “birleşen ... Asliye Ticaret Mahkemesinin 2005/111 Esas sayılı itirazın iptali davası yönünden” başlıklı bölümünün 6.bendinin sonuna “davalının reddedilen kısmı yönünden kendisini vekil ile temsil ettiren davalı ....yararına takdir ve tayin edilen 575.00 YTL maktu vekalet ücretinin o davanın davacısı ...’dan alınarak davalısı ....’ye ödenmesine sözcük dizisinin yazılması suretiyle hükmün düzeltilmiş bu şekli ile ONANMASINA …
 
 ## Yargıtay 13. HD 2007/7830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838718100)
 
 Davacı, davalı Belediyenin açmış olduğu ihaleyi kazanarak davalıya 150 ton yıkanmış linyit kömürü sattığını, toplam satış bedeli olan 24.399.450.000 TL’nin 10.151.300.000 TL’lik kısmının 27.3.2004 tarihinde ödendiğini, kalan miktarın ise ödenmediğini, ayrıca davalı Belediyenin talebi üzerine daha sonra ihalesiz olarak davalıya teslim etmiş olduğu 22.425 kg kömür bedelinin de ödenmediğini, her iki alacağının tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -164,6 +188,8 @@ O halde mahkemece 11.3.2004 tarihli fatura bedelinden bakiye kalan alacak miktar
 SONUÇ : 1. bent gereğince davacının diğer temyiz itirazlarının reddine, 2. bentde açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINApeşin harcın istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2006/16424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842996100)
 
 Davacı, davalıdan beş adet fatura gereğince toplam 5.402.061.750 TL alacaklı olduğunu, alacağının tahsili için başlatmış olduğu icra takibine itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 

@@ -151,7 +151,7 @@ Yukarıda 2. bentte açıklandığı üzere davacı-karşı davalı erkek, boşa
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449959000)
 
-Mahkemece, davalı kadının tam kusurlu olduğu gerekçesiyle evlilik birliğinin temelden sarsıldığı kabul edilmiştir. Davalı kadına kusur olarak yüklenen vakıalara ilişkin dinlenen tanık Mehmet Koçan'ın beyanları zaman ve mekan belirtmeyen, sebep ve saiki açıklanmayan ve inandırıcı olmaktan uzak soyut izahlardan ibaret olup hükme esas alınması mümkün değildir. Bu itibarla davanın reddi gerekirken delillerin takdirinde hataya düşülerek yetersiz gerekçe ile boşanmaya karar verilmesi usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
+Mahkemece, davalı kadının tam kusurlu olduğu gerekçesiyle evlilik birliğinin temelden sarsıldığı kabul edilmiştir. Davalı kadına kusur olarak yüklenen vakıalara ilişkin dinlenen tanık ...'ın beyanları zaman ve mekan belirtmeyen, sebep ve saiki açıklanmayan ve inandırıcı olmaktan uzak soyut izahlardan ibaret olup hükme esas alınması mümkün değildir. Bu itibarla davanın reddi gerekirken delillerin takdirinde hataya düşülerek yetersiz gerekçe ile boşanmaya karar verilmesi usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2018/10384 K.
 

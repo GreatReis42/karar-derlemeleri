@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2022/5294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768943400)
+
 Ülkemizde ilk olarak 07.06.2012 tarihli ve 6325 sayılı Kanun ile tarafların iradesine bağlı ve dostane bir çözüm yolu olarak öngörülen arabuluculuk kurumu, 25.10.2017 tarihli ve 7036 sayılı İş Mahkemeleri Kanunu’nun yürürlüğe girmesi ile birlikte dava şartı olarak uygulanmaya başlamıştır.
 
 İş yargılamasında arabuluculuğun dava şartı olarak öngörülmesi, bir uyuşmazlığın dava yoluyla mahkeme tarafından esas yönünden incelenebilmesinin arabulucuya başvurma koşuluna bağlanması anlamına gelmektedir. Söz konusu kuralın hak arama hürriyeti ve bu kapsamda mahkemeye erişim hakkına getirilen bir sınırlama niteliğinde olduğu açıktır (AYM, 2017/178 E., 2018/82 K. § 23). Ancak Anayasa Mahkemesince, bu sınırlamanın hakkın özüne dokunup dokunmadığı ve ölçülülük ilkesine aykırı bir sınırlama olup olmadığı noktasında çeşitli yönlerden değerlendirme yapıldıktan sonra, sonuç olarak arabuluculuğa başvuru zorunluluğunun yalnızca arabuluculuğa başvuru ile sınırlı olduğu, arabuluculuk sürecinin işleyişi ve sonucu üzerinde taraf iradelerinin egemen olduğu da dikkate alındığında kuralın Anayasa’nın ilgili maddelerine aykırı olmadığı sonucuna varılmıştır.

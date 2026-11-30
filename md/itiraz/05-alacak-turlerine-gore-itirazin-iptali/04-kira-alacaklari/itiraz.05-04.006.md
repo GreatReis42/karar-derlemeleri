@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2016/2125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209995000)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -41,6 +43,8 @@ Bu nedenle sözleşme sonunda kiracı tarafından sözleşmenin ne şekilde sona
 SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/1734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209265800)
 
 Dava, kira sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -62,6 +66,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2016/643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207979200)
+
 Dava, bir kısım kira bedelinin tahsili için başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
 …
@@ -76,6 +82,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle her iki tarafın temyiz itirazlarının 
 
 ## Yargıtay 20. HD 2016/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/157065300)
+
 Dava, icra takibine yapılan itirazın kaldırılması istemine ilişkindir.
 
 …
@@ -85,6 +93,8 @@ Bu durumda alacaklının hangi yolu seçeceği konusunda kısıtlayıcı bir hü
 Somut olayda davacı, kira alacağının tahsili için başlatılan takibe yapılan itirazın iptali ile temerrüt nedeni ile kiralananın tahliyesini ve kira bedelinin tahsilini talep etmiş, davalı ise hakkında yapılan icra takibine, davacı ile kira akdi yapmadığı ve davacıya bir borcu bulunmadığını ileri sürerek itiraz etmiştir. Sulh hukuk mahkemelerinin görevinin belirlendiği HMK'nın 4. maddesinin birinci fıkrasının a bendinde ilâmsız icra yoluyla tahliye hükümleri ayrık tutulduğu gibi İİK'nın 269/b maddesinin birinci fıkrası uyarınca icra mahkemesinden itirazın kaldırılabileceğinin isteneceği düzenlenmiştir.
 
 ## Yargıtay 6. HD 2016/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208413300)
 
 Dava, kira alacağının tahsili amacı ile başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -98,6 +108,8 @@ SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kab
 
 ## Yargıtay 6. HD 2016/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159286700)
+
 Takibe dayanak yapılan ve hükme esas alınan 20.4.2010 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır.
 Sözleşmede kira bedeli aylık 450 TL, yıllık 5,400 TL olarak belirlenmiş ve kira bedelinin sözleşmenin ön yüzünde yıl sonu fatura karşılığında ödeneceği özel şartların 4.maddesinde ise her ayın ilk gününde her ay peşin olarak ödeneceği kararlaştırılmıştır.Davacı kiraya veren şirket tahliye talepli olarak 9.8.2011 tarihinde başlattığı icra takibi ile 2010 Haziran 2011 Mart ayları arası aylık 450 TL den toplam işlemiş faiziyle birlikte 3.360.71 TL nin tahsilini talep etmiştir.Ödeme emri davalıya 16.8.2011 tarihinde tebliğ edilmiştir.Davalı süresinde yaptığı itirazında ”ibraz edilen faturalardan da anlaşılacağı üzere 20.4.2010-20.4.2011 tarihi aralığını kapsayan bir yıllık kira bedelinin davacı şirkete ödendiğini ve karşılığında da fatura düzenlenip verildiğini belirterek borca ve ferilerine itiraz ettiğini" beyan etmiştir.Davacı vekili dava dilekçesinde davalının takibe konu aylar kirasını ödemediğini,kiraların bir kısmını banka kanalı ile ödediğini itiraza dayanak yaptığı faturalarda müvekkil şirketin imzasının bulunmadığını,fatura incelendiğinde tüm kiraları kapsadığını,davalının tüm kiraları fatura karşılığı ödediğinin kabul edilmesi halinde banka kanalı ile ödenen kira
 bedellerinin ödenmemesinin gerektiğini, ibraz edilen faturaların davalının ödeme yaptığını göstermediğini belirterek davalı tarafından yapılan haksız itirazın iptali ile kiralanın tahliyesi ve %20 icra inkar tazminatının tahsilini talep etmiştir.Davalı ise cevap dilekçesinde itirazını tekrar ederek, davacının kira bedelini tahsil ettiğini ve karşılığında fatura tanzim edip verdiğini, kira bedelinin bir kısmının bankadan bir kısmının da elden ödendiğini bildirmiştir. Davacının aldığı kira bedeli için fatura ibraz ettiğini, bankaya yatan kira bedeli dışındaki kira bedelleri için de takip yaptığını, davacı tarafın ticari defterleri incelendiğinde bunların deftere işlendiğinin açıkca görüleceğini belirterek davanın reddini savunmuştur. Davalı vekili delillerinde davacının ticari defterlerine dayanmıştır.
@@ -106,6 +118,8 @@ Mahkemece 13.5.2013 tarihli ara kararında dosya üzerinde bilirkişi incelemesi
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/11193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149618200)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine itirazın iptali ve tahliye istemine ilişkindir.
 
@@ -118,6 +132,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz itirazlarının 
 
 ## Yargıtay 6. HD 2015/11142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148845000)
+
 Davacı, 12.03.2015 tarihinde başlatılan icra takibi ile 30.06.2008 başlangıç tarihli ve 5 yıl süreli yazılı kira sözleşmesine dayanarak 2009, 2010, 2011, 2012 ve 2013 yıllarına ait toplam 14.813,85 TL kira alacağının davalıdan tahsilini istemiştir. Ödeme emrinin davalıya 19.03.2015 tarihinde tebliğinden sonra aynı gün davalı icra takibine itiraz ederek, borcunun bulunmadığını ve borcun zamanaşımına uğradığını beyan etmiş, davalı yargılamada ise davanın reddini savunmuştur.
 
 Tarafar arasında uyuşmazlık konusu yapılmayan yazılı kira sözleşmesinde 2008 yılı kira bedeli 1.800,00 TL olarak belirlenmiş, taraflarca sözleşmede artış şartı kararlaştırılmamıştır. Davacı icra takibinde her yenilenen yıl kira bedellerini %10 artışlı talep etmiştir. Taraflar arasında artış şartı kararlaştırılmadığından davacının artışlı yıllık kira bedel tutarını istemesi usulsüzdür. Davacı ancak sözleşmedeki bedel üzerinden ödenmediğini iddia ettiği yıllar kirasını isteyebilir. Bu durumda mahkemece sözleşmede kararlaştırılan 2008 yıl kirası esas alınarak alacağın belirlenmesi gerekirken %10 artışlı olarak istenen kira bedelleri üzerinden itirazın iptaline karar verilmesi doğru değildir.
@@ -127,6 +143,8 @@ Tarafar arasında uyuşmazlık konusu yapılmayan yazılı kira sözleşmesinde 
 SONUÇ:Yukarıda 2. bentte açıklanan nedenlerle itirazın iptaline ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/10709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141721400)
 
 Dava, kira bedelinin tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -144,6 +162,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2015/10562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/150203000)
+
 Dava, depozitonun iadesine yönelik başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -157,6 +177,8 @@ Davalı kiraya veren ise anahtarı 31.07.2012 tarihinde yönetimden aldığını
 SONUÇ : Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/10170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149743100)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
@@ -173,6 +195,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2015/9992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149535400)
+
 Takibe dayanak yapılan ve hükme esas alınan 1.7.2007 başlangıç tarihli ve 2 yıl süreli A-16 nolu dükkan için düzenlenen kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmenin hususi şartlarının 13. maddesinde: “dönem sonunda kiracılar kiralananda oturmaya devam etmek isterlerse taraflar, yeniden bir araya gelerek, yeni döneme ilişkin olarak yazılı sözleşme yapacaklardır. Gerek bu halde gerekse sözleşmenin kendiliğinden yenilenmesi halinde gelecek her bir yeni dönem kira bedeli 2.yıl için kira artışı %10 oranında artırılarak ödenecektir.” hükmüne yer verilmiştir. Birleşen davanın davacısı kiraya veren tarafından bu kira sözleşmesine dayanılarak tahliye talepli olarak 10.1.2012 tarihinde başlatılan Sincan 2 İcra Müdürlüğünün 2012/115 sayılı takip talebi ile 1.7.2008 -1.7.2009-1.7.2010 ve 1.7.2011 tarihlerinde başlayan dönem kira bedelleri farkı olan toplam 174.100 TL kira alacağının tahsilini talep etmiştir. Ödeme emri davalı borçluya 16.1.2012 tarihinde tebliğ edilmiştir. Davalı borçlu süresinde yaptığı itirazında "borca ve ferilerine itiraz ettiğini” beyan etmiştir.
 Borçlu kiracı Ankara Batı 2 SHM 2012/1003 Esas sayılı 31.1.2014 tarihinde açtığı dava ile Sincan 2 İcra Müdürlüğünün 2012/115 Esas sayılı takip sebebiyle borçlu olmadığının tespitini talep etmiştir. Kiraya veren alacaklı ise Sincan 1 S.H.M. 2013/211 esas sayılı 10.8.2012 tarihinde açtığı dava ile itirazın iptalini talep etmiştir. Her iki dosya birleştirilerek Ankara Batı 2 SHM 2012/1003 esas sayılı dosya üzerinden yargılamaya devam edilmiştir. Yapılan yargılama sonunda birleşen davanın kabulüne karar verilerek itirazın iptaline ve takibin 78.959 TL miktar üzerinden devamına ve kabul edilen miktar üzerinden davacı lehine %20 icra inkar tazminatının tahsiline karar verilmiştir. Birleşen davanın dava dilekçesinde dava değeri 195.922.41 TL olarak belirtilip bu miktar üzerinden harç yatırılmış isede takip talebinde alacak miktarı 174.100 TL olup ve bu miktar üzerinden itirazın iptali istendiğine göre kabul edilen miktar bu miktardan mahsup edildiğinde itirazın iptal davasının 94.141 TL kısmı yönünden red edildiğinin kabulü gerekir.
 O nedenle menfi tespit davasının bu miktar üzerinden kabulü ile Sincan 2 İcra Müdürlüğünün 2012/115 Esas sayılı takip dosyasında asıl davanın davacısı kiracının 94.141 TL borçlu olmadığının tespitine karar verilmesi ve bu miktar üzerinden talep doğrultusunda asıl davanın davacısı lehine icra inkar tazminatına hükmedilmesi gerekirken yazılı şekilde menfi tespit davasının reddine karar verilmesi doğru değildir.
@@ -182,6 +206,8 @@ O nedenle menfi tespit davasının bu miktar üzerinden kabulü ile Sincan 2 İc
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/9829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113751100)
 
 Dava, kira alacağının tahsili için tahliye istekli olarak başlatılan icra takibine vaki itirazın iptali ve tahliye istemine ilişkindir.
 
@@ -194,6 +220,8 @@ Davaya dayanak yapılan ve hükme esas alınan 01.10.2011 başlangıç tarihli v
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/9688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149162300)
 
 Dava, ödenmeyen kira bedellerinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ve tahliye istemine ilişkindir.
 
@@ -212,6 +240,8 @@ Davalı kiracılar kira paralarının %10 indirimli ödeneceğine dair savunmala
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/8747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128224700)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 

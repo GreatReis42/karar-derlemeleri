@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/6873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953009100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -44,6 +46,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/5303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943229200)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabul kısmen reddine dair, karar verilmiştir.
 
 …
@@ -60,6 +64,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 12. HD 2023/5127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988763900)
+
 Davacı borçlu vekili dava dilekçesinde; müvekkili aleyhine başlatılan bonoya dayalı kambiyo takibinde özellikle 2011 yılı ve sonrasındaki dönemlerde usulüne uygun bir yenileme ve dosyayı ilerletici işlemler yapılmadığını, ortada derdest bir takip dosyasının ve geçerli bir haczin bulunmadığını, müvekkilinin 07.06.2022 tarihinde yapılacak taşınmaz satışlarının durdurulmasını talep ettiğini, icra müdürlüğünce dosyanın ve hacizlerin düşmediği gerekçesiyle talebi reddettiğini belirterek, icra müdürlüğünün 07.06.2022 tarihli işleminin iptaline, 3 yıllık zamanaşımı süresi dolduğu için İİK71 ile İİK33/a maddesi uyarınca icranın geri bırakılmasına, takibin iptaline, tüm hacizlerin kaldırılmasına karar verilmesini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ süresinin dolmadığı gerekçesiyle başvurunun reddine karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111877200)
 
 Davacılar vekili asıl davaya ilişkin dava dilekçesinde; davacılardan ...'nun eşi muris ... ile alacağını davalıya devreden Akbank...A.Ş. arasında 1997 yılında genel kredi sözleşmesi akdedildiğini, müvekkili ... ...'nin anılan sözleşmeyi müteselsil kefil sıfatıyla imzaladığını, kredinin ödenmemesi nedeniyle 2000 yılında icra takibi başlatıldığını, icra takibinin takipsiz bırakıldığını, 2012 yılında icra takip dosyasının yeniden işleme alındığını, sözleşme konusu alacaklarda zamanaşımının on yıl olduğunu, ayrıca talep edilen faiz oranının fahiş olduğunu ileri sürerek, öncelikle borcun zamanaşımına uğramış olması nedeniyle davacıların borçlu olmadığının tespitine, olmadığı takdirde sözleşmenin uyarlanmasına karar verilmesini talep etmiştir.
 
@@ -89,6 +97,8 @@ sözleşmenin uyarlanması yönünden yapılan değerlendirmede; somut olayda ic
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/3209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942579400)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı şirketin borçları nedeniyle davacıya gönderilen ödeme emirlerine konu Kurum alacaklarının zaman aşımına uğradığını ileri sürerek, ödeme emirlerinin iptaline ve davacının Kuruma borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -112,6 +122,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/3102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927901200)
+
 Borçlunun takibin kesinleşmesinden sonraki devrede icra mahkemesine başvurarak, takip konusu senedin zamanaşımına uğradığını ileri sürerek icranın geri bırakılmasına karar verilmesini talep ettiği, mahkemece zamanaşımı itirazının kabulüne, icranın geri bırakılmasına karar verildiği, alacaklının istinaf kanun yoluna başvurması üzerine Bölge Adliye Mahkemesince, borçlu tarafından alacaklı aleyhine açılan menfi tespit davasında verilen ihtiyati tedbir kararının takibin durdurulmasına yönelik olmadığı gerekçesiyle istinaf başvurusunun reddine karar verdiği anlaşılmaktadır.
 
 …
@@ -119,6 +131,8 @@ Borçlunun takibin kesinleşmesinden sonraki devrede icra mahkemesine başvurara
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin istinaf talebinin esastan reddine ilişkin 08/06/2022 tarih …
 
 ## Yargıtay 11. HD 2023/2685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111197100)
 
 Davacı vekili dava dilekçesinde; davacının 1991 yılından itibaren davalı şirketin acentesi olarak çalıştığını ancak davalının bölge müdürünün değişmesinden sonra davacının hesapları üzerinde oynama yapılmaya başlandığını ve sözleşmenin davalı tarafından feshedildiğini ardından davalının davacı hakkında icra takibi başlattığını ileri sürerek, davacı hakkındaki icra takibi nedeniyle 73.167,24 TL borçlu olmadığının tespitine, 15.000,00 TL alacak ile 20.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +156,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 12. HD 2023/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895557800)
+
 Davacı vekili dava dilekçesinde; icra takibinde son 5 yıldır alacaklı tarafından hiçbir takip işlemi yapılmadığını, takip sonrasında 3 yıllık zamanaşımının dolduğunu, alacaklı aleyhine menfi tespit davası açıldığını dava tarihinden itibaren hiçbir işlem yapılmadığını ileri sürerek zaman aşımı nedeniyle icranının geri bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -153,6 +169,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile me
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934616400)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatif tarafından müvekkiline iki ayrı borç ihtarnamesi gönderdiğini, ilk ihtarname sonrasında ana para borcunu ödediğini, gecikme faizi olarak herhangi bir ödeme yapmaması üzerine müvekkilinin ortaklıktan ihraç edildiğini, talep edilen faizin 6098 sayılı Türk Borçlar Kanununun 120/2 nci maddesine aykırı hesaplandığını ileri sürerek ortaklıktan çıkarma kararının mutlak butlanla batıl ve yok hükmünde olduğunun tespitine, gecikme faizi ve ihtarname masrafı yönünden kooperatife borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -170,6 +188,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 3. HD 2023/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981033200)
+
 Davacı vekili; dava ve ıslah dilekçeleri ile, davalı avukatın, Kütahya 1. Asliye Hukuk Mahkemesinin 2002/677 E., 2003/106 K. sayılı kamulaştırmasız el atma davasında, yedi hissedarla birlikte kendisini vekil olarak temsil ettiğini, kendisi ve dava dışı ...’ın haricindeki beş hissedarın davalıyı azlettiğini, davalının, tüm vekalet verenler hakkında Kütahya 2.
 
 …
@@ -186,6 +206,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894664400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin daha önceden davalı bankadan krediler kullandığını, söz konusu kredilerin müvekkili tarafından düzenli şekilde ödemesinin yapıldığını, ancak müvekkili tarafından talep edilmemesine rağmen talep edilmiş gibi gösterilerek, davalı bankaca 10.500,00 TL ve 16.572,09 TL ana para tutarlı krediler kullandırıldığını, söz konusu işlemler sonrası banka çalışanı tarafından zimmetine geçirildiğini ileri sürerek, müvekkilinin borçlu olmadığının tespitine ve ödenen miktarın istirdadına karar verilmesini talep etmiştir.
 
 …
@@ -201,6 +223,8 @@ Mahkemec, 10.02.2015 tarih, 2014/475 E. ve 2015/72 K. sayılı kararıyla davac�
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885254000)
 
 Davacı; 25.03.1994 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi ile otogarda yer alan 2 adet işyerinin kiracısı olduğunu, uzayan dönem kira bedellerini %10 oranında artırarak ödemesine rağmen davalı Belediyenin tek taraflı olarak belirlediği kira bedelleri üzerinden kira farkı ve gecikme zammı olmak üzere 54.234,20 TL borcu olduğunu bildirdiğini, bu borç nedeniyle davalı Belediyenin kiracı olduğuna ilişkin kendisine belgeyi vermediğini ve ihalelere katılamadığını ileri sürerek, davalıya 54.238,20 TL borcu olmadığının tespitini talep etmiştir.
 
@@ -222,6 +246,8 @@ Temyiz olunan mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarı
 
 ## Yargıtay 3. HD 2022/9028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854403100)
+
 Davacı; davalı şirketin elektrik abonesi olduğunu, davalı tarafından çarpan hatası nedeniyle faturaların eksik tahakkuk ettirildiğinden bahisle, 01/01/1983 ile 10/03/2009 tarihleri arası dönem için toplam 26.175,90 TL tutarında fark tahakkuk yapıldığını, tarafına kusur atfedilemeyeceğinden sorumluluğuna da gidilemeyeceğini, tahakkuk işleminin hukuka aykırı olduğunu, talep edilen alacağın zamanaşımına uğradığını ileri sürerek; faturanın iptali ile toplam 26.175,90 TL'den davalıya borçlu olmadığının tespitini talep etmiştir.
 
 Davalı; çarpan hatasından kaynaklı eksik tahakkuk yapılmış olması nedeniyle davaya konu faturanın mevzuata uygun olarak tahakkuk ettirildiğini, davacının süresinde faturaya itiraz etmediğini, gerçekleşen olayda davacının kusurunun bulunmamasının sorumluluğuna gidilemeyeceği anlamına gelmeyeceğini savunarak, davanın reddini istemiştir.
@@ -235,6 +261,8 @@ Bozmaya uyan mahkemece; davaya konu alacağın zamanaşımına uğradığı gere
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle hükmün HUMK'nın 428inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842004600)
 
 Davacı vekili; müvekkilinin davalının hakim ortağı olduğu dava dışı Global Food GMBH ve MG Food SA adlı şirketlerle akdedilen 10.11.2006 ve 08.02.2007 tarihli cari hesap sözleşmeleri uyarınca bu şirketlere 200.000 Euro kredi kullandırdığını, davalının da bu sözleşmeleri kefil sıfatıyla imzaladığını, kullandırılan krediler geri ödenmediği gibi şirketlerin malvarlığı bulunmadığından tüzelkişiliklerine son verildiğini, 04.02.2015 tarihli hesap özetine göre müvekkilinin bu şirketlerden toplam 138.584 Euro alacaklı olduğunu, bu borca karşılık davalının dava dışı ... isimli şahıstan olan toplam 378.885.- TL tutarındaki alacağını müvekkiline temlik ettiğini, buna karşılık ...’ın bu takibe ilişkin menfi tespit davası açtığını ve davanın kısmen kabulüne ve müvekkili aleyhine tazminat, harç ve vekalet ücretine karar verildiğini, ...’ın alacaklı olduğu tutarı takibe konu ettiğini, dolayısıyla bu temlikname uyarınca müvekkiline devredilen alacak karşılıksız çıktığı gibi müvekkilinin menfi tespit davası nedeniyle 103.060,72 TL borca girdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 176.060.- Euro karşılığı 492.932,78 TL alacağın aynen veya fiili ödeme günündeki kur
 üzerinden dava tarihinden itibaren işletilecek avans faiziyle davalıdan tahsiline karar verilmesini talep etmiş, 20.05.2015 tarihli dilekçesinde ise, fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 175.462,52 Euro karşılığı 490.347,55 TL alacağın aynen veya fiili ödeme günündeki kur üzerinden dava tarihinden itibaren işletilecek avans faiziyle davalıdan tahsiline karar verilmesini talep ettiklerini bildirmiştir.

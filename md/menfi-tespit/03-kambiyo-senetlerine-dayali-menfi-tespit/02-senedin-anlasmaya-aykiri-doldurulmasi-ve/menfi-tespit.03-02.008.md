@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029189000)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasındaki 05.12.2011 tarihli hisse devir sözleşmesinde davacının, ... şirketindeki %15 hissesini davalıdan 1.000.000-USD karşılığında almayı, davalının da bu bedel karşılığında anılan hisseyi devretmeyi kabul ve taahhüt ettiği, sözleşmenin 4. maddesine göre sözleşmenin imza tarihinden 15 gün içinde devir işlemi yapılmazsa anılan meblağın geri istenebileceği, sözleşmedeki ...’e ait imzanın davalının eli mahsulü olduğunun ATK Fizik İhtisas Dairesi raporuyla tespit edildiği, sözleşmede imza davalı tarafından iddia edildiği gibi boş kağıda atılmış olsa dahi, Yargıtay 14. HD’nin 2006/14101 esas 2007/914 karar sayılı ilamında belirtildiği üzere geçerli olup, aksini yazılı delille menfi tespit davasında belirlemek mümkün ise de, bu doğrultuda dosyada bir belge bulunmadığı, açığa imza atılması halinde sözleşmenin anlaşmaya aykırı olarak doldurulduğunu ispat külfeti bunu ileri sürene ait olup, bunun yazılı delille ispat edilmesi gerektiği, Yargıtay 13.
 Hukuk Dairesinin 2015/350 esas, 2015/17409 karar sayılı ilamında, Adli Tıp Kurumunun yaş tespitinin yapılmasında bilimsel bir yöntem olmadığına ilişkin raporların olduğu, Yargıtay HGK nın 2017/13-665 esas 2018/1465 karar sayılı ilamında, ülkemiz koşullarında mürekkep yaşı tespitinin mevcut durumda mümkün olmadığı, yargı camiasında bilinmesi ve kabul edilmesi gerektiği şeklinde olduğudur.." denildiği, ayrıca taraflar arasındaki sözleşmenin noterce tasdik ettirilmesi, ilanı, pay defterine işletilmesi ve ticaret sicile ilanı hususunda anlaştıkları ve bu sözleşmenin 3. ve 4. madde şartlarına uymasının davalının yükümlülüğüne bırakıldığı, hisse devir sözleşmesinde şirket kaşesi de mevcut olup protokolün 5. maddesinde işbu sözleşmenin aynı zamanda makbuz hükmünde olduğunun kararlaştırıldığı, ayrıca ...'tan gönderilen bir çok yazışmada, imza yaşı adli tıbbın yazı ve imza belirlenmesinin bu tür ölçümleri analitik yöntemlerle yapan teknolojinin dünyada mevcut olmadığı yönünde görüş bildirdiği, bu nedenle davalı vekilinin bu taleplerinin HMK nın 266. madde kapsamında değerlendirmeye alınmadığı, sözleşmenin 5. maddesinde anılan belgenin 1.000.000-USD’nin ödendiğine ilişkin makbuz niteliği
 taşıdığının belirtildiği, makbuzun geçerli olduğu, sözleşmede, karşı tarafın ediminin yerine getirilmesi tarafların ortak iradeleri doğrultusunda belirli bir tarihe bağlandığından (20.12.2011) ihtarname çekmeye gerek bulunmadığı, BK 61. maddeye göre, davalının zenginleşmesi gerçekleşmemiş bir sebebe dayandığından, sebepsiz zenginleşme hükümleri uygulama alanına girecek olup, davacının verdiği miktarı talep edebileceği, davalının 20/12/2011 tarihinde temerrüde düştüğü, 24/07/2014 takip tarihi itibarı ile davacının davalıdan 1.000.000-USD asıl alacak ve 114.171,23-USD işlemiş faiz olmak üzere toplam 1.114.171,23-USD alacaklı olduğu gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
@@ -32,6 +34,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## Ankara BAM 22. HD 2024/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038048700)
+
 Mahkemece; Ankara 2. Asliye Ticaret Mahkemesi'nin 2023/141 D.İş sayılı kararı ile talebe konu bonoya ilişkin yapılan icra takibinin durdurulması hususunda ihtiyati tedbir kararı verildiği, davalı vekilinin itirazının 28/12/2023 tarihli duruşma açılarak değerlendirildiği, Ankara 2.
 
 …
@@ -39,6 +43,8 @@ Mahkemece; Ankara 2. Asliye Ticaret Mahkemesi'nin 2023/141 D.İş sayılı karar
 Dosya kapsamına göre, davacı borçlu olmadığına dair iddiasını HMK'nun 390.maddesi gereğince "yaklaşık ispat" ölçüsünde dava konusu 26/06/2023 tanzim ve 26/09/2023 vade tarihli 15.000.000,00TL bedelli bonoya ilişkin kanaat uyandıracak ölçüde senedin anlaşmaya aykırı doldurulduğuna dair delillerini dosyaya sunması gerekir.
 
 ## İstanbul BAM 16. HD 2024/584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010770900)
 
 DELİLLER: İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyasının incelenmesi sonucu; 15/06/2016 tanzim 15/12/2017 vade tarihli 600.000,00 TL bedelli davacı ...'ın tanzim ettiği bono nedeniyle takibe geçildiği anlaşılmıştır. Takibe konu bono incelendiğinde; 15/06/2016 keşide tarihli, 15/12/2017 vade tarihli, keşidecisi ..., lehtarı ... olan 600.000,00 TL bedelli bono olduğu, bedelinin nakden ahzolunduğunun yazılı olduğu, bono üzerinde damga pulunun mevcut olduğu tespit edilmiştir. İstanbul Anadolu Cumhuriyet Başsavcılığınca grafoloji uzmanından alınan 08/10/2018 tarihli bilirkişi raporu incelendiğinde;
 İnceleme konusu senette mevcut yazılar ile müşteki ... ve şüpheli ...'e ait karşılaştırma yazıları arasında yazı incelemesinde kullanılan grafolojik ve kaligrafik tanı unsurları bakımından çok önemli farklılıklar saptandığından, söz konusu yazıların, mevcut karşılaştırma yazılarına kıyasla müşteki ... ve şüpheli ...'in eli ürünü OLMADIĞI, İnceleme konusu senette borçlu ...'a atfen atılmış imzalar ile müşteki ...'a ait karşılaştırma imzaları arasında imza incelemesinde kullanılan grafolojik ve kaligrafik tanı unsurları bakımından çok önemli uygunluk ve benzerlikler saptandığından, söz konusu imzaların müşteki ...'ın eli ürünü OLDUĞU kanaatine varıldığına dair görüş bildirildiği anlaşılmıştır.
@@ -51,9 +57,13 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf istem
 
 ## Bursa BAM 5. HD 2024/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212205200)
+
 Yukarıda anılan ilke ve esaslar çerçevesinde somut olayın değerlendirilmesinde; ihtiyati haciz talebine konu kambiyo senedinin bononun tüm unsurlarını taşıdığı, her ne kadar borçlular vekilince teminat olarak verilen bononun bedel hanesinde tahrifat yapıldığı ve beyaza imzalı bononun sonradan anlaşmaya aykırı doldurulduğu ileri sürülmüşse de, bu hususlar açılacak bir menfi tespit davasının konusu olabilecek nitelikte olup, İİK m.265’de sınırlı sayıda sayılan sebeplerden olmadığı, somut olayda yaklaşık ispatın sağlandığı nazara alındığında, mahkemece ihtiyati haciz kararı verilmesi ve bu karara yapılan itirazın reddine karar verilmesinde usul ve yasa aykırılık görülmemiştir.
 
 ## İstanbul BAM 16. HD 2024/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006026300)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; davacının imza örneklerinin toplandığı, ATK'dan imza incelemesine ilişkin rapor alındığı, raporun hüküm kurmaya ve denetime elverişli olduğu, bonodaki imzanın davacıya ait çıktığı, davacının tedbir talebinin mahkememizce reddedildiği, alacaklının alacağını geç tahsil etmediği gerekçesiyle, davanın reddine, davalının tazminat talebinin reddine karar verilmiştir.
 
@@ -81,6 +91,8 @@ Taraflar vekilinin istinaf taleplerinin KABULÜ ile; Konya .. Asliye Ticaret Mah
 
 ## Ankara BAM 22. HD 2024/106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002356000)
+
 Davacılar vekili; taraflar arasında et alım satım ilişkisi bulunduğunu, bu ilişki kapsamında teminat olarak verilen senetlerin eksik unsurlarının sonradan anlaşmaya aykırı doldurularak icra takibine konu edildiğini, tarafların ticari defter kayıtlarının bu durumu doğruladığını, belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -88,6 +100,8 @@ Davacılar vekili; taraflar arasında et alım satım ilişkisi bulunduğunu, bu
 Uyuşmazlık; takip dayanağı senetlerin et satım sözleşmesinin teminatı olarak verilip verilmediği, senetlerin imza haricindeki bölümlerin davalı tarafından anlaşmaya aykırı doldurulup doldurulmadığı, davacı tarafın senetlerden dolayı borçlu olup olmadığı, hususuna ilişkindir.
 
 ## İstanbul BAM 16. HD 2024/77 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988131300)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; menfi tespit davasının yargılama aşamasında kanun gereği istirdat davasına dönüştüğü, davacının senetteki imzasını inkar etmediği, davada ispat yükünün davacıda olduğu, dava konusu bonoyla ilgili dolandırıcılık ve boş imzalı kağıdın kambiyo senetlerinden olan bono haline getirmek suretiyle açığa atılan imzanın kötüye kullanılması istinadıyla, İstanbul 17.
 
@@ -99,6 +113,8 @@ Bu nedenle "Bononun açığa imzalı bir kâğıttan bilgisayar çıktısı alı
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE,2-İstanbul 2.Asliye Ticaret Mahkemesi'nin 24/12/2021 tarih ve 2013/230 E-2021/953 K. sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 13. HD 2024/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998934800)
 
 Davacı avukatı tarafından verilen 01/11/2023 tarihli istinaf kanun yoluna başvuru dilekçesinde özetle; hukuki vasıflandırma ve maddi olgu yönüyle, küçükbaş hayvan alım satımının olmadığının ispati olarak, karşıyaka 2.Asliye Ceza Mahkemesinin 2018/447 E., 2019/175 K. sayılı ilamı ile ceza-mahkumiyet alan davalının, sahte özel evrak düzenlemek ve davaya konu 125.000,00-TL. tutarlı senedin de aslında bir başka yazılı belge ile bir borç iradesi ile düzelenmediğinin kabulü ile davanın kabulü yönünde karar verilmeli iken aksi yöndeki karar yasaya ve usule aykırılık teşkil ettiğini, gerçekte hiç bir zaman mevcut olmayan bir hayvan alış verişine dair sahte bir belge düzenlenmesinin tek nedeninin icra takibine konmuş bonoya bir borç sebebi yarattığını, davalının kabul ettiği iş bu belge ve içeriğinin sahte olması, gerçekçe bononun da gerçek bir borcu göstermediği açıkça anlaşıldığını, esas hakimliği delil değerlendirmesini eksik yapmış ve hükümde yasaya aykırı bir gerekçe oluşturmak suretiyle, yanılgıya düştüğünü belirterek kararın kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -124,9 +140,13 @@ Taraf vekillerinin istinaf taleplerinin KABULÜ ile; Konya .. Asliye Ticaret Mah
 
 ## Ankara BAM 22. HD 2023/1699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981458000)
+
 Uyuşmazlık; senedin teminat senedi olarak verildiği anlaşmaya aykırı doldurulduğu iddiasının usulüne uygun delillerle kanıtlanıp kanıtlanamadığı, davacılardan aval verenin senet tanzim tarihinde fiili ehliyetinin bulunup bulunmadığı, senedin geçersiz olup olmadığının tespitiyle davacıları menfi tespit talebinin yerinde bulunup bulunmadığı hususuna ilişkindir.
 
 ## İstanbul BAM 16. HD 2023/1526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950421400)
 
 DELİLLER: İstanbul Anadolu ... İcra Dairesinin ... E. Sayılı takip dosyasının incelenmesinde; davalı alacaklı ... tarafından 19/06/2019 tarihli takip talebi ile davacı borçlu ... hakkında 10.000,00 TL asıl alacak, 571,64 TL işlemiş faiz olmak üzere toplam 10.571,64 TL alacak için kambiyo senetlerine mahsus takip başlatıldığı, takip dayanağı olarak 03/01/2019 düzenleme, 04/03/2019 vade tarihli, 10.000,00 TL bedelli bononun gösterildiği, fotokopisinin dosya içinde mevcut olduğu, ödeme emrinin davalı takip borçlusuna 24/06/2019 tarihinde tebliğ edildiği anlaşılmıştır.Takibe konu bono örneği incelendiğinde; 03/01/2019 düzenleme tarihli, 04/03/2019 vade tarihli, İstanbul'da keşide edildiği yazılı olan, 10.000,00 TL bedelli, alacaklısı ..., borçlusu ... olan senet olduğu, bedelinin nakden alındığının yazıldığı tespit edilmiştir.
 İstanbul Anadolu CBS'nın 2020/15003 soruşturma sayılı dosyasının incelenmesinde; davacının şikayeti üzerine davalılar hakkında Kamu Kurum ve Kuruluşları, vb.Tüzel Kişiliklerin Araç Olarak Kullanılması Suretiyle Dolandırıcılık, Açığa İmzanın Kötüye Kullanılması suçlarından soruşturmaya başlandığı, 06/03/2020 tarihli ve 2020/28004 Karar sayılı karar ile “müşteki ve şüpheli ifadeleri ile tüm dosya kapsamı ve deliller birlikte değerlendirildiğinde; müştekinin yazılı bir delile dayanmayan, söz konusu senedin, açığa imzanın kötüye kullanılması suretiyle düzenlenip icraya konulduğu iddiasının 6100 sayılı Hukuk Muhakemeleri Kanunu hükümleri uyarınca ispatlanamadığı, açığa atılan imzanın kötüye kullanılması suçunun yazılı delille ispatının ise açıklanan nedenlerle zorunlu olduğu, bu sebeplerle şüphelilerin atılı suçları işlediğine dair haklarında kamu davası açmaya yeterli şüphe oluşturacak delil bulunmadığı” gerekçesiyle kovuşturmaya yer olmadığına karar verildiği, şikayetçinin itirazı üzerine kararının İstanbul Anadolu 3. Sulh Ceza Hakimliği'nin 2020/4293 D.
@@ -138,6 +158,8 @@ HD.'nin 11.09.2020 tarih ve 2020/1732-1313 E./K. sayılı kararı ile istinaf ta
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916455700)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 4.Asliye Ticaret Mahkemesi'nin 02/06/2021 tarih ve 2015/584 Esas - 2021/539 Karar sayılı kararıyla; "TMK'nin 15. maddesinde de ifade edildiği üzere, ayırtım gücü bulunmayan kimsenin geçerli bir iradesinin bulunmaması nedeniyle, kanunda gösterilen ayrık durumlar saklı kalmak üzere, yapacağı işlemlere sonuç bağlanamayacağından, karşı tarafın iyiniyetli olması o işlemi geçerli kılmaz.
 
@@ -151,6 +173,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacılar vekilinin istinaf talebin
 
 ## Ankara BAM 22. HD 2023/990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915012000)
+
 Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin Asliye Ticaret Mahkemesi olduğunu, davanın görevsiz mahkemede açıldığını, davacıların iddialarının tamamen gerçek dışı olduğunu, iddia edilen ibranamenin müvekkil ile tanzim edilmediğini, dava dışı bir şirket tarafından tanzim edildiğini, kaldı ki, söz konusu belgede takip dayanağı senetlerle ilgili hiçbir ibare ve konunun olmadığını, müvekkilinin, davacılara elden nakit borç verdiğini, dava konusu bonoların da bu nakit borç karşılığı alındığını, bonolarda nakden ibaresinin mevcut olduğunu, bu senetlerin davacıların, dava dışı şirket ile yapmış oldukları ticaret ile hiçbir ilgisinin olmadığını, bonoların düzenlendiği tarihin ibranamenin düzenlediği tarihten sonra olduğunu, bonolardan kaynaklı müvekkilinin, davacılardan olan alacağının söz konusu ibranameden sonra doğduğunu, özelikle senetteki nakden tarihi ve düzenleme tarihinin bizzat davacı ... tarafından yazıldığını, davacıların iddiasının gerçeğe aykırı olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -158,6 +182,8 @@ Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin Asliye Ticaret M
 Davanın açıldığı Elmadağ Asliye Hukuk Mahkemesinin 18/08/2021 tarih ve 2021/401 Esas 2021/431 Karar sayılı görevsizlik kararı üzerine mahkemece yapılan yargılama sonucunda, takip dayanağı senet metinleri üzerinde senetlerin teminat senedi olduğuna ilişkin bir ibarenin yer almadığı, davacı tarafından dosyaya sunulan 10/08/2016 tarihli ....Sözleşmesi/Protokol başlıklı sözleşmenin ve 20/10/2016 tarihli ibranamenin davalı tarafça yetkilisi olduğu dava dışı ......adına imzalanmış olduğu, takiplerin dayanağı senetlerin lehtarının ise davalı ... olduğu, senetlerin ihdas nedeni olarak "nakden" ibaresinin yazılı olduğu, senetlerin teminat senedi olduğu ve senetlerin anlaşmaya aykırı doldurulduğuna dair iddialarını ispat yükünün davacı tarafta olduğu, davacı tarafın sunmuş olduğu delillerle iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2023/980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916727000)
 
 İLK DERECE MAHKEMESİNİN KARARI: "...Yapılan yargılama sonucu dosya Mahkememizce kül olarak değerlendirildiğinde; dava hukuki niteliği itibariyle İİK 72 maddesinde düzenlenen menfi tespit davası olup, Bakırköy Cumhuriyet Başsavcılığının 2019/53442 karar sayılı KYOK kararında müşteki ( davacı ) tarafından davalılar aleyhine açılan resmi belgede sahtecilik ....soruşturmasında davaya konu senet asılları üzerinde yapılan bilirkişi incelemesinde alınan 08/11/2019 tarihli bilirkişi raporunda senetlerdeki borçlu imzalarının ... nin eli ürünü olduğu, senetler üzerinde herhangi bir ekleme yada değiştirme bulgusunun saptanamadığı açıklandığından şüpheliler ( davalılar ) hakkında kovuşturmaya yer olmadığına dair karar verildiği ve bu kararın Bakırköy 6.Sulh Ceza Hakimliğinin 2020/578 D.iş sayılı kararı ile müştekinin yapmış olduğu itirazının reddine karar verilerek kesinleştiği, dolayasıyla davacının takibe konu senetlerde tahrifat olduğuna ilişki iddiasının subut bulmadığı.." gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -171,6 +197,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İzmir BAM 11. HD 2023/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898000400)
+
 Somut olayda menfi tespit davasına konu senette ''nakden'' kaydı bulunmakta olup, davalı tarafça, ... İlçesi, ..., ... mevkii ... ve ... parsel sayılı taşınmazlarda davacı ...'a ait 1/7 hisselerin davacıya satışı konusunda tarafların anlaştıkları, davacının ödediği taşınmaz bedeli karşılığında davacılardan 108.000,00 TL tutarında bono alındığı, tapu devirlerinin yapılmaması üzerine bononun icra takibine konulduğu iddia edilmektedir. Davacı tarafça, davalı ile taşınmaz satışı konusundaki anlaşma kabul edilmiş, ancak bononun davacıların cahilliklerinden faydalanılarak hile ile açığa imza attırmak suretiyle düzenletildiği iddia edilmekte olup, dava konusu senetteki ihdas nedeni olarak gösterilen ''nakden' kaydı, davalının iddia ettiği hukuki ilişkiye ve vakıalara uygundur.
 Bu durumda, davacıların tüm iddialarını yazılı delillerle ispatlayamamasına, senede dayalı davalıya herhangi bir borçlarının bulunmadığını senetle ispatlayamamış olmalarına, davalı hakkında dolandırıcılık ve açığa atılan imzanın kötüye kullanılması suçlarından yapılan yargılama sonucunda beraatine karar verilmiş olmasına ve bu kararın Yargıtay tarafından onanarak kesinleşmiş olmasına göre, ilk derece mahkemesince davanın reddine karar verilmesinde usul ve yasaya aykırılık bulunmamaktadır. Davacı vekilinin istinaf sebepleri yerinde değildir.
 
@@ -180,6 +208,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## Bursa BAM 4. HD 2023/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879562400)
+
 Davacı vekili dava dilekçesinde; Gemlik İcra Dairesi 2020/333 E. Sayılı dosya kapsamında müvekkil aleyhine başlatılan icra takibine ilişkin örnek no:7 ödeme emri taraflarına 19.03.2020 tarihinde tebliğ edildiğini, Ödeme emrine karşı süresi içerisinde itiraz edilmiş olup ayrıca icra takibine karşı Gemlik İcra Hukuk Mahkemesi'nde borca itiraz davası açıldığını , Gemlik İcra Hukuk Mahkemesi'nde açılan 2020/39 E.
 
 …
@@ -187,6 +217,8 @@ Davacı vekili dava dilekçesinde; Gemlik İcra Dairesi 2020/333 E. Sayılı dos
 Dava Orhangazi 1.Asliye Hukuk Mahkemesi'nin 2021/363 Esas sayısında açılmıştır. Mahkemece yapılan yargılamada eldeki davanın, davacının dava dışı eski iş yerinde kendisine boş senet imzalattırıldığı ve işten ayrıldıktan sonra senedin davalı tarafından icra takibi başlatıldığı iddiasına dayandığı, tarafları ve konusu itibariyle ticari dava niteliğinde olduğu anlaşılan davanın, 6102 sayılı Türk Ticaret Yasası'nın uygulanmasından kaynaklanan ticari nitelikli uyuşmazlık olması nedeniyle, aynı yasının 1,3,4, ve 5. maddeleri uyarınca Asliye Ticaret Mahkemelerinde görülmesi gerektiği gerekçesi ile görevsizlik kararı verilmiştir.
 
 ## Sakarya BAM 7. HD 2023/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888198400)
 
 Davacı vekili dava dilekçesinde özetle; Ağabeyi olan ...'in Körfez'de emlak işleriyle uğraştığını, karlı bir arsa işi olduğundan, biraz nakite sıkıştığını ve arsayı alabilmek için kendisinin 25 yıllık arkadaşı olduğunu düşündüğü ...'ndan borç istediklerini, kendisinin de teminat olmadan bu kadar meblağı veremeyeceğini söylediğini, abisi ...'in de iyi niyetini göstermek için ailece içerisinde oturmakta olduğu damadı ...'in tapusu olan ... adresinde oldukça merkezi bir yerde bulunan piyasa değeri 250,000-300,000 TL vivarında 3+1 evini kendisine teminat olarak verebileceğini söylediğini ve bu şekilde aralarında anlaşma olduğunu, bu sözlü anlaşmaya göre ...'nun abisine 150.000,00 TL borç verecek, arsa satılınca 225.000,00 TL yanı 75.000,00 TL Kar payı ya da faiz alacaktı.
 

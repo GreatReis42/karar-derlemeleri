@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2023/1906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912410700)
+
 K A R A R Dava, itirazın iptaline ilişkindir. Bakırköy 13. Asliye Hukuk Mahkemesince, "... Somut olayımızda dava konusu alacağın kaynağı kambiyo senetidir.Taraflar arasında kambiyo senedi haricinde temel ilişki olmayıp kambiyo senetloeri Türk Ticaret Kanununda düzenlenmiş olduğundan TTK 4/1-A maddesi gereği görevli mahkemenin Ticaret mahkemesi olduğu değerlendirilmekle mahkememizce görevsizlik kararı verilip..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 4. Asliye Ticaret Mahkemesi ise, "... HMK 115.
 Maddeye göre dava şartları bakımından yapılan inceleme sonucunda;" Somut olayda, davacı, davalının bir güzellik merkezine ortak olması düşüncesi ile davalıya 1 adet 10.000 TL bedelli hatır çeki verdiği ve kredi kartından 2.800 TL kozmetik malzeme satın aldığı, çekin ödeme tarihi geldiğinde davalının çeki ödememesi nedeniyle çekin karşılığını kendisinin ödediği, kredi kartı borcunu davalının ödemediği, bu nedenle davalıya karşı icra takibi başlattığı, davalının icra takibine itiraz ettiği, davacının yapılan itirazın iptali ile takibin devamına karar verilmesini talep ettiği, taraflar arasında ticari bir ilişki olmadığı, davacının davalı adına ödemiş olduğu bedelin tahsilini talep ettiği, uyuşmazlığın genel hükümlere göre çözüme kavuşturulması gerektiği, bu nedenle uyuşmazlığa asliye hukuk mahkemesinde bakılıp sonuçlandırılması gerekmektedir. T.C.İSTANBULBÖLGE ADLİYE MAHKEMESİ 37. HUKUK DAİRESİ DOSYA NO: 2017/920 KARAR NO:
 2017/924 " Dava konusu alacak temelinde de tarafların tacir olmadığı , davacının yapılan itirazın iptali ile takibin devamına karar verilmesini talep ettiği, taraflar arasında ticari bir ilişki olmadığı, davacının davalı adına ödemiş olduğu bedelin tahsilini talep ettiği, uyuşmazlığın genel hükümlere göre çözüme kavuşturulması gerektiği anlaşılmakla aşağıdaki şekilde Mahkememizin karşı görevsizliği ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Diğer yandan, aynı Kanunun 778/I-1. maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılınmıştır.Somut olayda, davacı ile davalı arasındaki hukuki ilişkide takibe konu senedin sahte olarak düzenlendiği kambiyo senedinin geçersiz olduğu iddia edildiğinden kambiyo senedinden kaynaklanan uyuşmazlığın Bakırköy 4. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir. (T.C. YARGITAY 20. Hukuk Dairesi ESAS NO : 2019/6372 -KARAR NO : 2020/712)
 
 ## Ankara BAM 21. HD 2023/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982372200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın kredi sözleşmelerine dayalı olarak alacağının tahsili amacı ile davalı borçlular hakkında icra takibi başlattıklarını, davalıların haksız ve takibi sürüncemede bırakmak amacıyla takibe itiraz ettiklerini iddia ederek borçluların haksız itirazının iptaline karar verilerek takibin devamını, %20 oranında icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +55,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2023/1887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984601600)
+
 Davacı vekili dava dilekçesinde özetle; birleşen dosyada davalı ... ile müvekkili banka arasında imzalanan genel kredi sözleşmesi ve taksitli kredi sözleşmesine istinaden rotatif kredi kullandırıldığını, davalı ...'in işbu kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, kredi borcunun vadesinde ödenmemesi sebebiyle borçlulara ... 2. Noterliği'nin 15.10.2018 tarihli kat ihtarının keşide edilerek tebliğ edildiğini, ancak kat ihtarına rağmen kredi alacağının tahsil edilememesi üzerine işbu kredi alacağının tahsili için başlatılan ilamsız icra takibine haksız itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -70,6 +76,8 @@ Açıklanan bu nedenlerle asıl davada davalı kefil hakkında açılan itirazı
 
 ## İstanbul BAM 13. HD 2023/1831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972060000)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın asıl borçlu ve müteselsil kefillerden tahsili için başlatılan icra takibine itirazın iptali talebine ilişkindir.
 
 …
@@ -86,6 +94,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların
 
 ## Ankara BAM 21. HD 2023/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984092200)
+
 Davacı vekili dava dilekçesinde özetle; davalılardan ... Tic. Ltd.
 
 …
@@ -101,6 +111,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla baş
 Ankara 7. İcra Müdürlüğü'nün 2018/9438 Esas sayılı dosyasının incelenmesinde; davacı tarafından davalılara karşı nakde dönen teminat mektubundan ve ticari kredi kartından kaynaklanan toplam 143.668,10 TL nakit alacağın tahsili, 1600 TL gayri nakdi alacağın depo edilmesi amacıyla başlatılan icra takibinin davalıların süresinde itirazı üzerine durduğu, İİK.nun 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde eldeki itirazın iptali davasının açıldığı görülmüştür.
 
 ## Ankara BAM 21. HD 2023/1823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977744100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil bankanın ... Şubesi kredili müşterilerinden ... Sanayii ve Ticaret A.Ş.’ye 18.07.2012 tarihli, 2.000.000,00-TL ve 13.03.2015 tarihli 5.000.000,00-TL bedelli Genel Kredi Sözleşmesi gereğince kredi kullandırıldığını, Sözleşmelerden doğan borcun ödenmemesi üzerine müvekkil banka tarafından akit firma ve davalı-kefile Eskişehir 9.
 
@@ -123,6 +135,8 @@ Noterliğinin17.01.2020 tarih ve 02473 yevmiye numaralı hesap kat ihtarnamesi i
 Maddesindeki hesabın kat edilmesi hakkının oluştuğu, davacı banka tarafından dava dışı asıl borçlu şirkete 02.09.2019 tarihinde 1.812.757,45 TL limitli ve 03.09.2019 tarihinde 131.513,93TL limitli genel kredi kullandırıldığı, haciz ihbarnamelerinin 08.12.2019- 15.01.2020 -18.01.2020- 01.02.2020 tarihlerinde davacı bankaya tebliğ edildiği davacı bankaca, dava konusu bu krediler için 17.01.2020 tarihinde hesaplar kat edilerek muacceliyet kazandırıldığı ve iki adet haciz ihbarnamenin tebliğinden sonra yapılan hesap katının GKS'nin 4. Maddesine uygun olduğu, asıl borçlu şirketle 23.01.2020 tarihinde tebliğ edildiği 7 günlük mehil sonrasında asıl borçlunun muacceliyet kazansa da TTK 7. Maddesine göre davalı kefile takipten önce tebligat yapılmadığından temerrüdün sonuçlarından kefilin sorumlu tutulmayacağı gözetilerek Dairemizce (Bilirkişinin 36.000 üzerinde yapılan hesaptan ayrılarak 36.500 oranı ile) ve 24.02.2020 icra takip tarihi itibari ile yapılan hesaplama ile, …
 
 ## Ankara BAM 21. HD 2023/1812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983850900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile davalı ... İnşaat ...
 
@@ -148,6 +162,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2023/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978725500)
+
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... Şubesi ile davalı “.... San.
 
 …
@@ -168,6 +184,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2023/1763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987342700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile asıl borçlu ... Hizmetleri Ltd.Şti arasında Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalandığını, diğer davalıların da bu alacağa müşterek borçlu/müteselsil kefil olduklarını, asıl borçlunun yükümlülüğünü yerine getirmemesi sebebiyle davalılara Ankara 37.Noteri aracılığıyla ihtarname keşide edildiğini, borcun ödenmemesi üzerine Ankara 3.Asliye Ticaret Mahkemesinden ihtiyati haciz kararı alınarak Ankara 19.İcra Müdürlüğünün 2015/10629 sayılı dosyasında icra takibi yapıldığını, davalıların takibe itiraz ederek takibin durmasına neden olduklarını,davalıların itirazlarının yasal dayanağının olmadığını iddia ederek itirazın iptali ile takibin devamına, %20 inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava edilmektedir.
 
 …
@@ -179,6 +197,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla baş
 Ankara 19. İcra müdürlüğünün 2015/10629 Esas sayılı dosyasının incelenmesinde; davacı tarafın davalılara karşı kredili mevduat hesabı, ticari kredi ve teminat mektubundan kaynaklanan borç miktarları ayrı ayrı gösterilmek suretiyle toplam 191.572,32 TL'nin tahsili, 1.200 TL çek sorumluluk bedelinin depo edilmesi istemiyle başlatılan ilamsız icra takibinin davalıların süresinde itirazları üzerine durduğu, asıl borçlu şirketin rehinle teminat altına alınan 563.640 TL düşüldükten sonra kalan 27.638,45 TL'den sorumlu olduğunun belirtildiği, İİK.nun 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde eldeki itirazın iptali davasının açıldığı görülmüştür.
 
 ## Ankara BAM 21. HD 2023/1630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978686700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile davalı şirket arasında 14/06/2017 tarihli genel kredi sözleşmesi imzalandığını, diğer davalının kefil sıfatıyla imza koyduğunu, sözleşme kapsamında krediler kullandırıldığını, teminat mektupları düzenlendiğini, borcun ödenmemesi nedeniyle hesabın kat edildiğini ve Ankara 12. İcra Müdürlüğünün 2019/14086 E. sayılı takip dosyasından takibe geçildiğini, takibin davalıların haksız itirazları nedeniyle durduğunu iddia ederek itirazların iptali ile takibin devamına ve %20’den az olmamak üzere tazminatının davalılardan tahsili ile davalıların 5.000 TL disiplin cezasına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -199,6 +219,8 @@ Ankara 12. İcra Müdürlüğünün 2019/14086 E. sayılı takip dosyasının in
 Ltd. Şti.'nin sorumlu olduğu şerhinin düşüldüğü, davalılar/borçlular vekilinin 24/10/2019 tarihinde borca süresinde itirazı üzerine takibin durduğu, eldeki itirazın iptali davasının İİK.nun 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde açıldığı görülmüştür.
 
 ## İstanbul BAM 14. HD 2023/1570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954244400)
 
 Dava, İİK'nun 67/1 maddesinde düzenlenen itirazın iptali davasıdır.
 

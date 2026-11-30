@@ -44,7 +44,7 @@ SONUÇ: Açıklanan nedenlerle, davalının yukarıda belirtilen temyiz itirazla
 
 Davacı vekili, tarafların dava konusu 568 ada 23 parsel ve üzerindeki binalara müşterek malik olduklarını, davalıların davacının payına düşen dükkan ve meskenlerin bazılarının kendileri tarafından kullanıldığı bazılarının ise kiraya verilmek suretiyle kullanıldığını, davalılara ... 2. Noterliğinden 10.11.2010 tarihinde ihtar çekildiğini, ancak yanıt alınmadığını bu nedenle dava konusu taşınmaz üzerindeki dükkan ve dairelerdeki davacı payına düşen bedelinin fazlaya ilişkin haklar saklı kalmak kaydıyla 2006 yılı için 1000 TL, 2007 yılı için 1500 TL, 2008 yılı için 2000 TL, 2009 yılı için 2500 TL, 2010 yılı için ise 3000 TL ecrimisilin her yıl için ocak ayından itibaren yasal faiz işletilerek müştereken müteselsilen davalılardan tahsilini talep etmiş, daha sonra ise bilirkişi tarafından belirlenen miktarlar üzerinden taleplerini ıslah etmiştir.
 
-Davalı ...; 1975 yılından beri başka şehirde ikamet ettiğini, senede 1 haftalığına gidip evde kaldığını, dükkanın ise annesi ........ Topaloğlu’nun isteği üzerine vergi indirimden yararlanılması amacıyla ruhsatının alındığını, ancak kardeşleri ........’ın çalıştığını, davanın reddini savunmuştur.
+Davalı ...; 1975 yılından beri başka şehirde ikamet ettiğini, senede 1 haftalığına gidip evde kaldığını, dükkanın ise annesi ........’nun isteği üzerine vergi indirimden yararlanılması amacıyla ruhsatının alındığını, ancak kardeşleri ........’ın çalıştığını, davanın reddini savunmuştur.
 
 …
 
@@ -105,7 +105,7 @@ SONUÇ: Yukarıda yazılı nedenlerle davalının temyiz itirazları yerinde gö
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429492600)
 
-Davacı vekili, dava konusu 953 ada 11 parsel sayılı taşınmazdaki 16 nolu bağımsız bölümün muris Avram Albohayre’den müvekkiline kaldığını ve müvekkilinin ... . Sulh Hukuk Mahkemesi'nin 07.02.2012 tarihli 2012/33 Esas 2012/21 Karar sayılı ilamı ile murisin tek yasal mirasçısı olduğunu, davalının murisin ölüm tarihinden itibaren taşınmazda oturmasının haksız olduğunu belirterek 04.01.2012 ile 04.09.2012 tarihlerini kapsayan dönem için aylık 2.000 TL üzerinden toplam 16.000 TL ecrimisilin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davacı vekili, dava konusu 953 ada 11 parsel sayılı taşınmazdaki 16 nolu bağımsız bölümün muris ...’den müvekkiline kaldığını ve müvekkilinin ... . Sulh Hukuk Mahkemesi'nin 07.02.2012 tarihli 2012/33 Esas 2012/21 Karar sayılı ilamı ile murisin tek yasal mirasçısı olduğunu, davalının murisin ölüm tarihinden itibaren taşınmazda oturmasının haksız olduğunu belirterek 04.01.2012 ile 04.09.2012 tarihlerini kapsayan dönem için aylık 2.000 TL üzerinden toplam 16.000 TL ecrimisilin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
 
@@ -137,7 +137,7 @@ Dava, ecrimisil isteğine ilişkindir.
 
 …
 
-Hal böyle olunca, ortaklığın giderilmesi dava dosyasının getirtilip dava dilekçesinin hangi tarihte davalıya tebliğ edildiğinin saptanması, ihtarname tarihinden önce ise dilekçenin tebliği tarihinden itibaren ecrimisile karar verilmesi ve ayrıca 34 BC 0698 plaka sayılı araç için de belirlenecek ecrimisilin hüküm altına alınması gerekirken anılan hususlar gözardı edilerek yazılı şekilde karar verilmiş olması doğru değildir.
+Hal böyle olunca, ortaklığın giderilmesi dava dosyasının getirtilip dava dilekçesinin hangi tarihte davalıya tebliğ edildiğinin saptanması, ihtarname tarihinden önce ise dilekçenin tebliği tarihinden itibaren ecrimisile karar verilmesi ve ayrıca ... plaka sayılı araç için de belirlenecek ecrimisilin hüküm altına alınması gerekirken anılan hususlar gözardı edilerek yazılı şekilde karar verilmiş olması doğru değildir.
 
 Davacı tarafın bu yöne değinen temyiz itirazları yerindedir. Kabulü ile hükmün belirtilen nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 22. HD 2016/17467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219509400)
+
 Davacı vekili, müvekkilinin ...... Belediyesi Anka Spor Klubü Derneğinde voleybol antrönörü olarak çalıştığını, ücretlerinin ödenmemesi sebebi ile, tahsili için, aralarında organik bağ bulunan ...... Spor Klubü Derneği ve ... aleyhine yaptıkları icra takibine davalı ... tarafından itiraz edildiğini belirterek itirazın iptali ve icra takibinin devamına karar verilmesini talep etmiştir.
 
 Davalı vekili, ..... Spor Klübü Derneği ile aralarında organik bağ bulunmadığını belirterek davanın husumet yönünden reddini savunmuştur.
@@ -38,6 +40,8 @@ SONUÇ: Hükmün yukarıda açıklanan sebepten BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/10350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230135800)
+
 Davalı vekili, taraflar arasındaki sözleşmede kararlaştırılan hakem şartı nedeniyle davanın hakemde görülmek üzere reddi gerektiğini, davacının gönderdiği faturayı kabul etmediklerini ve malın ayıplı olduğunu, davacının hakkı olan miktarı icra dosyasına ödediklerini savunarak, davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama sonunda; taraflar arasındaki sözleşme ile sözleşmeden kaynaklı uyuşmazlıkların öncelikle tahkim kuruluna başvurmak suretiyle çözümleneceği, tahkim yolu ile çözüm sağlanamaması halinde kanun yollarına başvurulacağının kararlaştırıldığı, davacının hakeme başvurmaksızın dava açtığı, tahkim yolu itirazının süresinde verilen cevap dilekçesi ile ileri sürüldüğü gerekçesi ile davanın HMK'nın 413/1 ve 116. maddeleri gereğince usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -47,6 +51,8 @@ Bir davanın hakemde görüleceğine dair hakem sözleşmesinin veya bir sözle�
 SONUÇ:Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/8731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277504900)
 
 Davacı, kendisi ile davalılardan ...'ın dava dışı .. ... ....Ltd. Şti'nin ortağı olduklarını, müvekkili ile davalılardan ... ve ...’ın şirket müdürü olduklarını, davalılardan ... ile ... .... arasında ........2013 tarihinde tesis edilen hakem kararı ile müvekkilinin şirket hisselerine dair bir takım kararlar alındığını, şirket tarafı olmayan kişilerce hisse devrine dair verilemeyeceğini, hakem kararının geçersiz olduğunu ileri sürerek, ........2013 tarihli hakem kararının ve bu karara dayanarak yapılmış tüm işlemlerin geçersizliğinin tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -68,11 +74,15 @@ SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle hükmün re'sen BOZUL
 
 ## Yargıtay 15. HD 2016/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199906200)
+
 Bu durumda mahkemece tahkim şartının geçersiz olması sebebiyle tahkim ilk itirazı reddedilerek, işin esasına girilip taraf delilleri toplandıktan sonra sonucuna uygun bir karar verilmesi gerekirken bu husus gözden kaçırılarak davanın görev yönünden reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225450000)
 
 Davacılar vekili, ....'da mukim davalının ipoteğin paraya çevrilmesi yoluyla başlattığı takibe müvekkilince itiraz edilmesi üzerine davalının itirazın iptali için tahkim yoluna başvurduğunu, hakem heyetince verilen kararın, hukuka aykırı olarak yetkili olduklarına karar vermeleri, tahkim yargılamasını usul açısından tarafların anlaşmalarına ve Türk hukukuna uygun olarak yürütülmemesi, tarafların eşitliği ilkesinin gözetilmemesi ve kamu düzenine aykırı karar verilmesi nedenleriyle iptali koşullarının oluştuğunu ileri sürerek 17.03.2015 tarihli hakem kararının iptalini talep ve dava etmiştir.
 
@@ -88,9 +98,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 11. HD 2015/13332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152625300)
+
 Hukuk Usulü Muhakemeleri Kanun’nun 440.maddesinin 3.fıkrasının 4 numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanun’un tahkim hükümlerine göre mahkemece verilecek kararların onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz. Davacı vekilinin karar düzeltme istemi; mahkemenin 19.06.2014 tarihli davalının tahkim itirazının yerinde olduğu, her ne kadar davacı kanuni rehin hakkı istemine ilişkin davada mahkeme'nin görevli olduğu ileri sürülmüşse de davada asıl talebin itirazın iptali olduğu gerekçesiyle tahkim itirazının kabulü ile dava dilekçesinin görev yönünden reddine dair kararına ilişkin olduğundan, anılan Yasa hükmü gereğince davacı vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2015/6696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137191600)
 
 Davacı vekili, müvekkili ile davalı arasında taşımadan kaynakla cari hesap ilişkisinin bulunduğunu, müvekkilinin davalıdaki alacağının tahsili için Bakırköy 5. İcra Müdürlüğü'nün 2012/20739 esas sayılı dosyasında takip başlattığını, davalının borca itirazı nedeniyle takibin durduğunu ileri sürerek davalının icra takibine yaptığı itirazın iptaline ve takibin devamına, asıl alacağın % 40'ından aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -111,11 +125,15 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 15. HD 2015/6564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182397400)
+
 Taraflar arasında imzalanan sözleşmenin 32. maddesinde, tahkim şartı kararlaştırılmış, ancak 2. fıkrasında, "taraflar bu süre içinde tek hakem üzerinde yazılı olarak anlaşamazlarsa, anlaşmazlıkların halli için Bodrum Mahkemeleri ve İcra Daireleri yetkili kılınmıştır." düzenlemesi bulunmaktadır. Yanlar arasında kararlaştırılan bu yetki sözleşmesi 6100 sayılı HMK'nın 17. maddesi uyarınca taraflar tacir olmakla bağlayıcıdır. Bu nedenle mahkemece yetkili icra dairesinde takip başlatılmadığından davanın bu sebeple reddi gerekirken, mahkemenin yetkisizliği sebebiyle davanın reddi doğru olmamış, kararın bu sebeple bozulması gerekirken, bu husus yeniden yargılam yapılmasını gerektirmediğinden, sonucu itibariyle doğru olduğundan hükmün HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hüküm fıkrasının 1, 2, ve 3. paragraflarının çıkartılarak yerine, "Yetkili ... icra Müdürlüğünde takip başlatılmadığından davanın usulden reddine (HMK'nın 115/2.md.), davalı vekili için Avukatlık Asgari Ücret Tarifesi'nin 7/2. maddesi gözetilerek takdir olunan 1.500,00 TL maktu vekâlet ücretinin davacıdan alınarak davalıya verilmesine, mahkeme masraflarının davacı üzerinde bırakılmasına," cümlesinin yazılarak kararın bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2014/36650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103390000)
 
 Davacı, davalı spor kulübü ile aralarında 5.7.2010 başlangıç ve 31.05.2012 bitiş tarihli TFF profesyonel futbolcu transfer sözleşmesi imzalandığını , görev aldığı maçlardan doğan 139.705,86 TL alacağının ödenmediğini ,alacağının tahsili için başlattığı icra takibine davalının haksız itirazının iptali ile % 20 icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -129,6 +147,8 @@ Zira, davalıya tebligat yapılmadan karar verilmiştir.Ancak mahkemece bu husus
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/19386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102154500)
 
 Davacı vekili, taraflar arasında imzalanan hisse devri ve sulh sözleşmeleri gereği davalıların üstlendiği yükümlülüklerin ifası sırasında davalılarca nakdi sıkıntılar yaşandığından yapılması gereken ödemelerin daha sonra kendilerine rücu edilmesi kaydı ile müvekkili tarafından yapılmasının talep edildiğini, davacı tarafından davalılar adına bir takım ödeme ve harcamalar yapıldığını, ancak davalıların bunları müvekkiline ödemediğini, bunun üzerine takip başlattıklarını, davalı borçluların itirazı üzerine takibin durduğunu, davalı B..
 
@@ -146,6 +166,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2014/6788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361048300)
+
 Davacı vekili, müvekkili şirket ile davalı arasındaki taşıma ilişkisi nedeniyle sunulan hizmet karşılığında düzenlenen faturadan kaynaklanan borcun davalı tarafından eksik ifa edildiğini, müvekkili tarafından başlatılan icra takibine de haksız olarak itiraz edildiğini ileri sürerek, davalının itirazının iptali ile icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında imzalanan sözleşmede tahkim şartı öngörüldüğünü ayrıca, taraflar arasındaki ihtilaf deniz ticaretine ilişkin bulunduğundan görevli mahkemenin deniz ticaret mahkemeleri olduğunu savunarak, davanın reddini istemiştir.
@@ -159,6 +181,8 @@ Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere ve tah
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2014/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345577100)
 
 Davacı vekili, davacının uluslararası nakliye faaliyeti yürüttüğünü ve 1.150 çuval pirinç yükünün transit olarak Hindistan'dan Dohuk/Irak'a taşınması işini üstlendiğini, Mersin Limanı'na gelen emtianın karayolu ile Irak'a taşınması gerektiğini, akdedilen sözleşmeye göre davalının emtiayı iki parçaya bölüp konteynerle gemiye yükleyerek Mersin'e taşıdığını, Mersin Limanı'nda liman görevlileri tarafından emtia boşaltılması sırasında konteynerlerden birinin üst kısmının delindiğini ve delikten suyun akarak emtianın 379 çuvallık kısmının tamamen ıslanarak tam olarak hasarlandığının belirlendiğini, hasarın 16.827,00 USD olduğunu ve bu bedelin davacı şirketten tahsil edildiğini, hasardan tamamen davalının kusurlu olduğunu, bedelin ödenmesi için davalı şirkete ihtarname gönderildiğini, ancak ödeme yapılmaması üzerine Mersin 4.
 
@@ -180,6 +204,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2013/14255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525628700)
+
 Davalı vekili, davacı Yunan uyruklu şirket olduğundan teminat yatırmakla yükümlü olduğunu, dava konusu olayda Türk mahkemelerinin milletlerarası yetkisinin bulunmadığını, zira taraflar arasındaki münhasır ithalat sözleşmesinin (K) bendinde taraflar arasında doğabilecek her türlü uyuşmazlıkların karşılıklı anlayış içinde çözümleneceği ancak anlaşmaya varılamaması durumunda uyuşmazlığın davacının faaliyet gösterdiği mahaldeki mahkeme tarafından nihai olarak karara bağlanacağının açıkça belirtildiğini, sözleşmede mevcut tahkim şartı gereği dava konusu uyuşmazlığın tahkim usulü ile çözülmesi gerektiğini ileri sürerek davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama sonunda toplanan delillere göre; taraflar arasında geçerli bir tahkim antlaşması ve süresi içinde yapılmış bir tahkim itirazının varlığı da gözetilmek sureti ile MÖHUK 40-47. ve HMK 9. ve devamı maddelerindeki yetkiye ilişkin hükümler değerlendirilmek sureti ile ;HMK'nın 407. md. kapsamında ve özellikle sözleşmenin K maddesi ile taraflar arasındaki ihtilafta tahkim şartının öngörüldüğü, öncelikle ve bağlayıcı biçimde tahkim süreci tamamlandıktan sonra uygulanacak hukukun belirleneceğine ilişkin tarafların iradelerinin uyuştuğu görülmekle, HMK'nın 114. md. kapsamında mahkemenin yargı hakkının bulunmadığı, tahkim şartının bulunduğu, mahkemenin münhasır yetkili mahkeme olmadığı, yabancılık unsuru taşıyan iş bu davada tarafların iradelerine üstünlük tanınmasının zorunlu olduğu gerekçesiyle HMK'nın 115/2. md. uyarınca dava şartı noksanlığı nedeniyle ve bu noksanlığın giderilmesi mümkün olmamakla dava şartı yokluğundan davanın usulden reddine, 5718 Sayılı MÖHUK 40. ve 47. maddeleri ve HMK'nın 9 vd. .maddelerine işbu dava yönünden Mahkemenin milletlerarası yetkisinin bulunmadığı sonucuna varıldığından yetki itirazının kabulüne, dava dilekçesinin yetki yönünden
@@ -194,6 +220,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle taraflar arasındaki sözleşmenin (K)
 
 ## Yargıtay 11. HD 2013/7612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508226200)
+
 Davacı vekili, müvekkili ile davalı şirket arasında 07/09/2009 tarihli bir çarter sözleşmesi aktedildiğini, bu anlaşma sonucunda bakır yükünün İspanya Huelva’dan İskenderiye’ye taşınması işinin müvekkili tarafından üstlenildiğini, taşımanın gerçekleştirilmiş olmasına rağmen davalıların 89.976,50 USD navlun bedelini ödemediğini ileri sürerek, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40’dan aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, tahkim şartı bulunduğunu savunarak davanın reddini istemiştir.
@@ -207,6 +235,8 @@ edilerek dava konusu uyuşmazlığın yabancılık unsuru taşıdığı ve taraf
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/3570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487827500)
 
 Davacı vekili, müvekkili ile davalı arasında çelik hasır yükünün ...-...arası taşınması konusunda çarter yapıldığını, navlun bedelinin 60.000 USD olarak belirlendiğini, ancak davalının 9.166 USD eksik ödeme yaptığını, yine ... günlük starya süresi tayin edildiği halde boşaltmada gecikmeler olduğunu, geminin limanda beklediği günler için 30.666 USD demuraj hakları doğduğunu, yapılan takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -224,6 +254,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 19. HD 2012/16283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818403100)
+
 Mahkemece, davalının HMK.nun 116 ve 117.maddelerinde belirlendiği gibi süresinde tahkim itirazında bulunduğu, HMK.nun 138.maddesi gereği dosya üzerinde yapılan inceleme ile davalının tahkim itirazının yerinde olduğu gerekçesiyle HMK.nın 413.maddesine göre süresinde yapılan tahkim itirazının kabulü ile davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -233,6 +265,8 @@ Somut olayda dava dilekçesinin davalı yana 25.01.2012 Çarşamba günü tebli�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/10192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749647700)
 
 Davacı, yeminli mali müşavir olduğunu, davalı ile yeminli mali müşavirlik denetim ve tasdik sözleşmesi bulunduğunu, sözleşmesinin haksız olarak feshedildiğini,uzayan dönem için sözleşme bedelinin ödenmediğini bildirerek tahsili için başlattığı icra takibine yapılan itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -245,6 +279,8 @@ Taraflar arasındaki sözleşmenin 7.maddesinde tahkim şartı kararlaştırılm
 SONUÇ:Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/6989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057989500)
 
 Davalı vekili, davanın reddi gerektiğini savunmuş, 29.07.2008 tarihli ek cevap layihasında ise tahkim ve yetki itirazında bulunmuştur.
 

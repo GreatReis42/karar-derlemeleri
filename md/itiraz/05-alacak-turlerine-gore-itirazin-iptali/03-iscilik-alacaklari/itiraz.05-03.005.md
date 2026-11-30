@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188202100)
+
 Davalılar vekili cevap dilekçesinde özetle; davalı şirketin merkezi Bakırköy /İstanbul olup yargı çevresi itibarı ile Bakırköy Mahkemelerinin yetkili olduğunu, dava süresinde açılmamış olduğundan zamanaşımı itirazlarının bulunduğunu, davacının işçilere karşı muvazalı işlem yapmış olması nedeniyle sorumlu olduğuna, davalı şirketlerin ise davaya konu işçilerin bu nedenle başlangıçtan itibaren davacının işçisi olarak kabul edilmiş olması nedeniyle husumetini bulunmadığına ilişkin kesinleşmiş olan mahkeme kararı mevcut iken davanın öncelikle mahkeme kararları da dikkate alınarak husumet nedeniyle reddine karar verilmesi gerektiğini, davayı kabul anlamına gelmemek üzere davaya konu işçilere ödenen ücret fark alacağının nedeni davacı kurumun muvazalı işlem yapmış olması ve işçilerin başlangıçtan itibaren işvereni olarak kabul edilmiş olması olup, davanın kabulü halinde dahi ücret fak alacağının davalı şirketlerden rücuen talep edilemeyeceğini, işçilerin sevk ve idaresinin idareye ait olup işçilerin işe alınması ve işten çıkarılmasının da idare tarafından yapıldığını, teknik şartnamelerin tek yanlı ve şart işlem niteliğinde idari bir işlem olduğunu, tamamen idarenin tek yanlı iradesi ile
 düzenlendiğini, ihale süresinin sonunda hangi personellerin işe devam edeceğini idarenin belirlediğini, bu nedenlerle öncelikle davanın husumet yokluğu nedeniyle, zamanışımı ve husumet itirazları kabul görmez ise davanın esastan reddine, alacağın %20'sinden aşağı olmamak üzere kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -37,6 +39,8 @@ Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sa
 
 ## İstanbul BAM 12. HD 2025/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167333800)
+
 GEREKÇE: Dava, rekabet yasağına aykırılık nedeniyle cezai şart alacağının tahsili istemine ilişkindir. 6098 sayılı TBK'nın 444 ve devamı maddelerindeki düzenleme uyarınca; rekabet yasağı sözleşmesinin geçerli olabilmesi için, işveren tarafından sözleşmenin haklı nedenle feshedilmiş veya ayrılan işçi tarafından haksız olarak feshedilmiş olması, davalı işçinin iş akdinin devamı sırasında işyerinin önemli müşteri çevresi veya üretim yönünden ticari sırlarına vakıf olabilecek bir pozisyonda çalışmış ve ayrıldıktan sonra yasaklı süre içerisinde rakip bir işyerinde çalışmaya başlaması veya kendisinin bu tür bir faaliyeti icra etmesi, önceki işyerinde edindiği bilgileri yeni işyerinde kullanmasının önceki işverene önemli zarar verebilme ihtimalinin varlığı yeterlidir. Yani, rekabet yasağı kaydı karşısında, işverenin somut bir zarara uğraması gerekmemekte olup, işçinin yaptığı iş nedeniyle edindiği bilgileri, çalışmaya başladığı başka bir rakip işletmede kullanarak davacı işverene önemli ölçüde zarar verme ihtimalinin bulunması yeterli görülmektedir.
 TBK'nın 447/2 maddesinde; sözleşme haklı bir sebep olmaksızın işveren tarafından veya işverene yüklenebilen bir nedenle işçi tarafından feshedilirse, rekabet yasağının sona ereceği hüküm altına alınmıştır. İş sözleşmesinin 5 maddesinde, çalışanın, iş sözleşmesinin sona ermesini takip eden 24 ay müddet ile İstanbul ili sınırları içerisinde çalışmamayı, ortak olmamayı, danışmanlık yapmamayı, kendisi ya da birinci dereceden akrabaları adına bir işletme kurmamayı veya kurdurmamayı aksi halde çalışanın son aylık bürüt ücretinin 6 katını tazminat olarak ödemeyi kabul ve taahhüt ettiği düzenlenmiştir. İş sözleşmesinin feshini takiben davalı işçi tarafından davacı işveren aleyhine açtığı haklı fesih iddiasına işçilik alacaklarına ilişkin dava red edilmiş ise de , İstanbul BAM 32. HD'nin 2020/1088 Esas 2025/2 Karar sayılı ilamı ile " istinaf incelemesi sonucunda kararın kaldırılarak davanın kabulüne,davacıya kıdem tazminatı ve ihbar tazminatı ödenmesi gerektiğine hükmedilmesine kesin olarak karar verilmiştir. İşçi belirsiz iş sözleşmesini haklı nedenle veya işverenin haksız bir nedenle feshetmesi halinde işçi kıdem tazminatına hak kazanır .
 Davalı işçi tarafından iş sözleşmesinin davalı işveren tarafından haksız fesih edildiği ileri sürülmüş, istinaf kararında da bu sonuca varıldığı ,böylelikle davalı işverenen iş akdini haksız fesih ettiği kesin hükümle belirlendiğinden davalı vekilinin sadece ihbar ve kıdem tazminatına hükmedildiği, cezai şart koşulları bakımından bir değerlendirme yapılmadığına ilişkin istinaf nedeni yerinde bulunmamıştır. Böylelikle iş akdinin işveren tarafından haksız olarak feshedildiği, böylelikle rekabet yasağının sona erdiği kesinleşen mahkeme kararı ile belirlenmiştir.Açıklanan nedenlerle, TBK'nın 447/2 maddesi hükmü gereği davalı işçinin rekabet yasağı işveren tarafından haksız fesih edildiği kesin karar ile belirlendiğinden iş sözleşmesinde kararlaştırılan rekabet yasağı sona erdiğinden bu gerekçeyle davanın reddine karar verilmesinde bir isabetsizlik görülmemiş, istinaf nedenleri yerinde olmayan davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -44,6 +48,8 @@ Davalı işçi tarafından iş sözleşmesinin davalı işveren tarafından haks
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186244700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin 1983 yılında kurulduğunu, cam imalatı alanında faaliyet gösterdiğini, müvekkili şirketin paydaşlar arası ihtilaflar yaşanması nedeniyle 2015 yılı Eylül ayından itibaren kısmi bölünmeye gidildiğini ve 15 Haziran 2016 yılında tamamlandığını ve kapanış sözleşmesi imzaladıklarını, sözleşmede davalıların ...'ın ve ... Pazarlama'nın 01.09.2015 tarihinden önceki dönemlere ilişkin ticari faaliyetleri sonucunda doğacak her türlü kamu alacağı, vergi, SGK pirim ve borçları, gümrük idari para cezaları dahil tüm idari ve kamu soruşturma ve cezalarından doğabilecek borçlara payları oranında müştereken ve müteselsilen sorumluluklarının olduğunun taahhüt altına alındığını, müvekkili şirket çalışanlarından ...'in Ankara 34.
 
@@ -64,6 +70,8 @@ Somut olayda, işbu davanın dayanağı ve alacağın kaynağı olan Ankara 34. 
 B)1-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2025/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163271200)
 
 Davalı .... Ltd.
 
@@ -112,6 +120,8 @@ Sağlık Hizmetleri A.Ş.'nin işçisi olup olmadığı ile alakalı "Tüm dosya
 
 ## Ankara BAM 31. HD 2025/886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177237400)
+
 Tüm dosya kapsamında yapılan incelemeler neticesinde; taraflar arasında 09.02.2020 tarihinde Taşeron Sözleşmesi imzalandığı, sözleşme konusunun asıl işverenle taahhüt edilen inşaat işinin bir parçası olan duvar Gaz Beton İmalatları/Duvar Tavan Alçı/Sıva İmalatları yapım işinin ana sözleşme ve eki teknik şartname ve eki teknik ve idari şartnamelere, iş bu sözleşme ve eklerine ve verilen projelere uygun bir biçimde yapılması işi olduğunu, sözleşmenin 6.
 Maddesinde “Bu Sözleşme'nin akdine ve taahhüdün ifasına ait her türlü vergi, resim, harç ile taşeron işçilerine ilişkin sigorta primleri, işçi ve işveren hisseleri, işsizlik Sigortası primleri, fazla mesai ve ikramiye ve pazar yevmiyeleri, muhtasar, konut edindirme fonu, zorunlu tasarruf ve ilerde çıkabilecek her türlü mükellefiyetler ve İş Kanununun gerektirdiği bilcümle vecibeler ve diğer masraflardan taşeronun sorumlu olduğu, sözleşmenin 12. maddesine göre işverenin tasdikini müteakip hakkediş tutarından varsa vergi, yasal kesinti, yüklenici adına yapılan ödemeler, gecikme cezası ve tazminatlar ve sair giderler kesilerek kalan bedelin taşerona yatırılacağının kararlaştıorıldığı, davacı tarafından davalıya 09.02.2021 tarihli fatura ile 175.000,00 TL lik İSG ceza bedeli, sigorta bedeli yansıtması, yemek bedeli yansıtması, nam-ı hesabına yapılan imalatlar olmak üzere KDV dahil toplam 175.000,00 TL lik Fatura kesildiği, ancak 31.03.2020 tarihli 3 nolu hakediş raporu kapak sayfasının Kesintiler Kısmının Cezalar (İSG, İdari, İş Gecikmesi, Yasal v.b) başlığında toplam 17.850,00 TL nin kesildiğinin görüldüğü, sözleşmenin 6 ve 12 inci maddeleri uyarınca davacının fatura konusu alacak
 kalemlerini davalıdan talep edebileceği, davacı yanın incelen ticari defter ve kayıtlarında davalı yandan 146.836,03-TL alacaklı olduğu, davalıya yansıtılan 8.024-TL'nin düşülmesi ile davacının 138.812,03-TL alacağının bulunduğu anlaşılmakla davanın kısmen kabulüne, alacağın likit olduğu anlaşılmakla kabul edilen miktarın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesi gerektiği kanaati ile davanın kısmen kabulüne, davalının hakkında yapılan icra takibinin 138.812,03 TL'lik kısmına yaptığı itirazın iptaline, takibin bu miktar üzerinden devamına, fazlaya ilişkin talebin reddine ve kabul edilen miktarın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine dair karar verildiği görülmüştür.
@@ -121,6 +131,8 @@ kalemlerini davalıdan talep edebileceği, davacı yanın incelen ticari defter 
 Ankara 11. Asliye Ticaret Mahkemesi'nin 17/02/2023 tarihli ve 2021/380 Esas 2023/129 Karar sayılı kararının, 6100 sayılı HMK’nun 353/1-a-4 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2025/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152241600)
 
 Davacı vekili dava dilekçesinde özetle; Davalı şirketler ile temizlik hizmeti konusunda hizmet alım sözleşmeleri imzalandığını, hizmet alım sözleşmesi imzalayan davalıların işçisi olan dava dışı ...'ın , müvekkili idare tarafından İzmir 2.İş Mahkemesi'nin 2014/644 Esas ve 2015/492 Karar sayılı kararı ile ve icra takibi gereğince ödenmek zorunda kalınan işçilik alacaklarından davalıların sorumlu olduğunu, bu nedenlerle fazlaya ilişkin hakları saklı kalmak kaydı ile müvekkili İdarenin dava dışı ...'a İzmir 20.İcra Müdülüğü'nün 2015/17317 E. sayılı icra dosyasında ödediği kıdem tazminatı ve yıllık izin ücreti olan 21.108,30 TL ve mahkeme masrafları 1.371,06 TL olmak üzere toplam 22.479,36 TL' nin davalılar ... Ltd.Şti (01.05.2018-30.04.2009) ... Ltd.Şti (05.05.2009-30.06.2009/01.07.2009-31.12.2009) ve ...
 
@@ -140,6 +152,8 @@ Ltd Adi ortaklığı için toplam 4.420,19 TL'nin dava tarihinden itibaren işle
 
 ## İzmir BAM 17. HD 2025/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149239800)
+
 Davalı ...
 
 …
@@ -156,6 +170,8 @@ Alt işveren yükleniciler, asıl işverene karşı kıdem tazminatından işçi
 
 ## Ankara BAM 23. HD 2025/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148074700)
+
 Davacı vekili; müvekkili ile davalı arasında imzalanan 28.05.2015 tarihli sözleşme uyarınca, müvekkilinin davalıya Acil Sağlık ve Personel Periyodik Sağlık Taraması hizmeti verdiğini, müvekkilinin edimini eksiksiz olarak yerine getirdiğini ve sözleşmenin 28.12.2018 tarihinde sona erdiğini, davalının müvekkilinden çalışan işçilerin (3) yıllık kıdem tazminatlarının ödenmesini talep ettiğini ancak taraflar arasındaki sözleşmede bu konuda bir hüküm bulunmamasına rağmen davalının hukuka aykırı olarak müvekkilinin hakedişlerinden kıdem tazminatı başlığı altında çalışanlarına ödeme yaptığını, bu nedenle müvekkilinin zor durumda kaldığını ve haksız olarak hakedişlerden kesilen paranın tahsili için takibe geçildiğini, ancak davalının itirazı sonucu takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına ve %20 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili; taraflar arasındaki sözleşmenin 4.10-11. maddelerinde; çalışan personelin İş Kanunu'ndan kaynaklanan yükümlülüklerinin yüklenici tarafından ödeneceğinin hüküm altına alındığını, ayrıca Yargıtay içtihatlarında da sorumluluğun yüklenici firmalarda olacağının belirtildiğini, davacının kendi yükümlülüğünü yerine getirmediği için müvekkilinin sözleşmenin 11.2. maddesi uyarınca ödemeleri davacının hakedişinden kesinti yaparak ödediğini savunarak davanın reddi ile %20 kötüniyet tazminatına hükmedilmesini talep etmiştir.
@@ -165,6 +181,8 @@ Davalı vekili; taraflar arasındaki sözleşmenin 4.10-11. maddelerinde; çalı
 Toplanan delillere göre davacı her ne kadar sözleşme hükmünde olmamasına rağmen kıdem tazminatı adı altında yapılan kesintinin haksız olduğunu iddia ederek iş bu itirazın iptali davasını açmış ise de; belirtilen sözleşmelere göre ödenen kıdem tazminatından davacının sorumlu olması nedeniyle kesintinin haklı yapıldığı, davacı iddiasının yerinde olmadığı kanaatine varılarak haksız davanın reddine, davacı kıdem tazminatı yönünden takip başlatmakta haksız ve kötüniyetli olduğundan kötüniyet tazminatının davacıdan alınarak davalıya verilmesine" karar verilmiştir.
 
 ## Adana BAM 9. HD 2024/1753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080265000)
 
 Davacı vekilinin dava dilekçesi ile; davalı ile imzalanmış olan hizmet alım sözleşmesi ve eki şartnamelere göre davalının çalıştırılan işçilerin işçilik alacaklarından sorumlu olduğu ancak dava dışı işçilerin açmış olduğu davalar neticesinde müvekkilinin .... İcra Müdürlüğü'nün ... Esas, ...
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2025/3593 E., 2026/983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1229044000)
+
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı kararda; uyuşmazlıkta, UYAP sistemi üzerinden yapılan incelemede, davacı tarafından aynı olayla ilgili olarak dava dışı T.I. isimli kişiye karşı geçici ve sürekli iş göremezlikten kaynaklanan maddi zararların tazmini istemiyle açılan davada, ...Asliye Hukuk Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararı ile maddi tazminat isteminin kabulü ile 166.209,00-TL maddi tazminatın 05/09/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya ödenmesine karar verildiği, anılan karara karşı yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi ... Hukuk Dairesinin ... tarih E:..., K:... sayılı kararı ile esastan reddedildiği, kararın temyiz edildiği ve temyiz incelemesinin devam ettiği, söz konusu alacağın tahsili amacıyla T. I. aleyhine ...
 İcra Müdürlüğü'nün ... sayılı dosyası üzerinden icra takibinin başlatıldığı, alacağın tahsil edilip edilmediğinin icra takip dosyasından anlaşılmadığı, takip sırasında borçlu T.I.'nın mülkiyetinde bulunan taşınmaza haciz konulduğu, sonrasında hacze yapılan şikayet üzerine İcra Mahkemesi'nce haczin kaldırıldığı, olayda, davacı tarafından hem adli yargı hem de idari yargı mercilerinde aynı olay sebebiyle aynı maddi tazminat istemlerine yönelik dava açıldığı anlaşıldığından, görülmekte olan davada maddi tazminata hükmedilebilmesi için, diğer dava dosyasında aynı neviden maddi tazminata hükmedilmemiş olması gerektiği, alacağın tahsil edilip edilmemesinin önemli olmadığı, halen tahsil edilmemiş olan tazminat miktarının sonradan tahsil edilebilir duruma da gelebileceği ve bu durumun mükerrer tahsilata yol açabileceği, öte yandan tazminat tahsil edilmemiş bile olsa davalı idarenin kusuru oranında tazminata hükmedilmesi halinde de diğer zarardan sorumlu olanlar için İdare Mahkemesince aynı miktarla ilgili olarak adli yargı mercinde davalı olan gerçek kişiyle ilgili olarak müşterek ve müteselsilen sorumlu olunduğuna karar verilemeyeceğinden aynı tazminat kalemi yönünden hukuk aleminde
 birbirinden farklı iki ayrı mahkeme kararının oluşacağı ayrıca adli yargıda verilmiş mahkeme kararı uyarınca davacıya ödenecek miktarın, sorumluluk oranlarına göre davalı idare ve diğer davalı arasında rücu davasına konu olabilmesinin her zaman mümkün olduğu, bu durumda, davacının maddi tazminat kalemi olarak talep ettiği geçici ve sürekli iş göremezlik zararından kaynaklanan tazminat alacağı miktarının tamamı yönünden ...
@@ -32,6 +34,8 @@ Asliye Hukuk Mahkemesince maddi tazminat isteminin kabulü ile tazminat tutarın
 c) Maddi tazminata yönelik kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/71 E., 2026/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233824000)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; olay hakkında başlatılan ceza soruşturması kapsamında alınan Adli Tıp Kurumu raporunda, hastanın dahiliye konsültasyonu yapılmış ise konsülte eden dahiliye uzmanının tıbbi uygulama hatası bulunduğunun, konsülte edilmemiş olması halinde acil serviste hastaya müdahale eden acil hekiminin tıbbi uygulama hatası bulunduğunun belirtildiği, daha sonra davalı yanında müdahil hakkında açılan ceza davasında alınan raporda ise, kişinin tedavisine katılan hekimlerin uygulamalarının tıp kurallarına uygun olduğunun belirtildiği, düzenlenen ilk raporda dahiliye uzmanının yer almadığı, ikinci raporda ise hem acil tıp uzmanının hem de dahiliye uzmanının yer aldığı, öte yandan düzenlenen ikinci raporun daha detaylı bir inceleme sonucunda düzenlendiği hususları göz önüne alındığında, konuya ilişkin olarak düzenlenen ikinci ve son/güncel Adli Tıp Kurumu raporuna itibar edilebileceği kanaatine varıldığı, Kepez Devlet Hastanesinde davacılar murisine tıbbi müdahalede bulunan hekimlerin tıbbi uygulama hatasının bulunmadığı, davacıların maddi tazminat isteminin reddine karar verilmesi gerektiği, olayda,
 manevi tazminat ödenmesinin şartlarının da oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -48,6 +52,8 @@ manevi tazminat ödenmesinin şartlarının da oluşmadığı gerekçesiyle dava
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/1605 E., 2026/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233549300)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla; sağlık hizmetlerinin niteliği ve taşıdığı risk dikkate alındığında idarelerin yürüttükleri sağlık hizmetinden dolayı sorumlu tutulabilmeleri için ortada ağır bir hizmet kusuru bulunması gerektiği, Adli Tıp Kurumu 8.
 
@@ -69,6 +75,8 @@ Davanın reddine ilişkin... İdare Mahkemesi kararına yönelik istinaf başvur
 
 ## Danıştay 10. D. 2023/3806 E., 2026/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234091000)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp 8.
 
 …
@@ -86,6 +94,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2023/3807 E., 2026/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233816000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -97,6 +107,8 @@ TEMYİZ_EDENİN_İDDİALARI : Davacı tarafından, operasyonu yapan hekimin yete
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2023/2172 E., 2026/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233823600)
 
 Öncelikle, Adli Tıp Kurumu raporunda belirtilen oranın, hesaplanan çalışma gücü kaybı (efor) tazminatına uygulanıp uygulanamayacağı hususunun ele alınması gerekmektedir.
 
@@ -110,6 +122,8 @@ Ayrıca, davalı idarelerin hizmet kusuru neticesinde davacının zararına sebe
 2\. ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin... tarih ve E:..., K:...sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/2325 E., 2026/197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233821300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; tazminat istemine konu olayla ilgili olarak İstanbul Adli Tıp Kurumu 7.
 
@@ -125,6 +139,8 @@ Dosya içerisinde yer alan hastane kayıtları incelendiğinde, "Doğum Eylemi S
 
 ## Danıştay 8. D. 2022/3297 E., 2025/10308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221213800)
+
 Dairenin yaptığı ara kararına verilen cevaptan, Tıpta Uzmanlık Kurulunca (TUK), Tıpta Uzmanlık Kurulu Müfredat Oluşturma ve Standart Belirleme Sistemi (TUKMOS) Komisyonlarının oluşturulduğu; davaya konu ''abdominoplasti'' uygulamasının yetkinlik düzeyinin Plastik, Rekonstrüktif ve Estetik Cerrahi Çekirdek Eğitim Müfredatında (4) olarak belirlendiği, Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliği'nin 5. maddesinin (c) bendi ile TUK'a verilen görev çerçevesinde, talepte bulunan dal olan Genel Cerrahi dalı TUKMOS Komisyonundan ve Türk Cerrahi Derneğinden alınan görüş çerçevesinde değerlendirme yapıldığı belirtilmiştir. Ayrıca; TUK'un bilimsel bir kurul niteliğinde olduğu, davaya konu işlem ile ilgili düzenleme yapmadan önce herhangi bir görüş alma zorunluluğunun bulunmadığı; Plastik, Rekonstrüktif ve Estetik Cerrahi Çekirdek Eğitim Müfredatında yer alan ''abdominoplasti'' uygulaması ile ilgili bir sınırlandırmanın bulunmaması ve buna ilişkin bir değişiklik yapılmaması nedeniyle Plastik, Rekonstrüktif ve Estetik Cerrahi TUKMOS Komisyonundan ayrıca görüş alınmasına ihtiyaç duyulmadığı, Genel Cerrahi Çekirdek Eğitim Müfredatına yetkinlik düzeyi (3) olarak ekleme yapıldığı;
 Plastik, Rekonstrüktif ve Estetik Cerrahi uzmaları tarafından, primer (birincil) olarak yapılan uygulamanın, Genel Cerrahi uzmanlarınca sekonder olarak yani Genel Cerrahi uzmanı tarafından farklı bir tanı ile opere edilmekte iken, karın duvarının kapatılması esnasında gelişebilecek asimetrik durumların engellenmesi amacıyla amaliyatın sonlandırılmasından önce kesi yapılan bölgenin hastaya uygun şekle getirilmesi kapsamında yapılabileceği, ayrıca hazırlanmış bir rapor bulunmadığı açıklanmıştır.
 
@@ -133,6 +149,8 @@ Plastik, Rekonstrüktif ve Estetik Cerrahi uzmaları tarafından, primer (birinc
 Bu itibarla; Sağlık Bakanlığının bilimsel ve sürekli kurulu niteliğinde olan Tıpta Uzmanlık Kurulu tarafından, 1219 sayılı Kanunun Ek 14. maddesi ve mülga Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliğinin 5. maddesinin verdiği yetkiye dayanılarak, Genel Cerrahi TUKMOS Komisyonundan ve Türk Cerrahi Derneğinden alınan görüşlerin dikkate alınması suretiyle Genel Cerrahi Uzmanlık Eğitimi Çekirdek Eğitim Müfredatında yapılan davaya konu değişikliğin, sağlık hizmeti sunumunda etkinlik ve verimliliğin arttırılması ve nitelikli sağlık hizmeti sunumu amacı taşıdığı, üst hukuk normlarına aykırılık taşımadığı anlaşıldığından, davanın reddine karar verilmesi gerektiği görüşüyle çoğunluk kararına katılmıyoruz.
 
 ## Danıştay 8. D. 2022/6720 E., 2025/8541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195960700)
 
 Ülkemizde tıpta uzmanlık eğitimi ile ilgili tüm iş ve işlemlerin 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun, 2547 sayılı Yükseköğretim Kanunu ile 1 sayılı Cumhurbaşkanlığı Teşkilâtı Hakkında Cumhurbaşkanlığı Kararnamesi'nin 355. ve 369. maddelerine istinaden 03/09/2022 tarihli ve 31942 sayılı Resmi Gazete'de yayımlanan Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliği’nde belirtilen esaslar çerçevesinde Bakanlıkça yürütüldüğü, 1219 sayılı Kanun'un 1. maddesi ile Ülkemizde tababet icra ve herhangi surette olursa olsun hasta tedavi edebilme yetkisinin tıp fakültesinden diploma sahibi olan ve diplomaları Bakanlıkça tescil edilenlere verildiği, aynı Kanun’un ek 14. maddesi ile de tıpta ve diş hekimliğinde uzmanlık eğitiminin genel çerçevesinin çizildiği, Kanun'da tabip dışında başkaca bir meslek mensubunun tıpta uzmanlık eğitimine cevaz veren bir düzenlemeye yer verilmediği, 992 sayılı Seriri Taharriyat ve Tahlilat Yapılan ve Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji ve Kimya Laboratuvarları Kanunu’nun 1. maddesindeki “Muayyen ücret mukabilinde veya meccanen sariri taharriyat ve tahlilat yapılan veya masli teamüller aranılan umuma mahsus
 bakteriyoloji ve kimya laboratuvarları, yapılacak tahfilat ve taharriyatın cinsine göre ihtisas vesikasına malik ve Türkiye'de icrayı sanata mezun tabip, baytar, eczacı veya kimyagerler tarafından Sıhhiye ve Muaveneti İçtimaiye Vekaletinin müsaadesi istihsal edilmek suretiyle açılır." hükmü ile bu maddede belirtilen laboratuvarların ihtisas vesikasına malik tabip, veteriner, eczacı veya kimyagerler tarafından açılmasının öngörüldüğü, ilk olarak 28/12/1955 tarihli ve 6379 sayılı İcra Vekilleri Heyeti kararı ile yürürlüğe giren Tababet İhtisas Nizamnamesi'nin 3. maddesinin 2. fıkrasında yer alan “Hayati ve tıbbi kimya ihtisasını tabiplerden maada kimyagerlerle, kimya yüksek mühendisleri, eczacılar ve veterinerler; bakteriyoloji ve parazitoloji ihtisasını da, tabiplerden başka veterinerlerle Fen Fakültesi biyoloji şubesi mezunları yapabilirler.” yolundaki hüküm ile veterinerlerin uzmanlık eğitimi alabileceği alanların, aynı Nizamnamenin 2. maddesi ile tıpta ve tıpla ilgili ihtisas şubelerinde uzman olabilmek için belirlenen uzmanlık dallarından hayati ve tıbbi kimya ile bakteriyoloji ve parazitoloji olarak belirlendiği, yürürlüğe konulan tüzük ve yönetmeliklerle de “veteriner” veya
@@ -144,6 +162,8 @@ bakteriyoloji ve kimya laboratuvarları, yapılacak tahfilat ve taharriyatın ci
 
 ## Danıştay 8. D. 2022/6726 E., 2025/8358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233460700)
+
 Davalı idareler savunmalarında Yönetmelik hazırlanma aşamasında Avrupa Birliği müktesebatı incelenerek çevirisi yapıldığını; çevirisi yapılan mevzuat öğretim üyesi düzeyinde katılımcının yer aldığı her bir branş için ayrı ayrı bilimsel komisyon oluşturularak mevzuat ülkemiz şartlarına uygun hale getirildiğini ayrıca sağlık rapor formatı ve düzenleme esaslarına dair çalıştay düzenlenerek çalışmaya nihai şekli verildiğini, yapılan değişiklik öncesinde kişinin sürücü olup olamayacağı yönünde değerlendirme yapılarak sürücü olup olamayacağı, özel tertibatlı araç kullanıp kullanamayacağı ve hangi tür tertibat gerektiği, engele bağlı sağlık kurulu raporu düzenlenmesi aşamasında belirlenmekte iken Yönetmelik değişikliğinden sonra özel tertibatlı aracın modifikasyonlarının belirlenmesi işlemi "Sürücü Adayları ve Sürücülerde Aranacak Sağlık Şartları İle Muayenelerine Dair Yönetmelik" hükümleri kapsamında yürütülmeye başlandığını, özel tertibatlı araç kullanıp kullanamayacaklarına ilgili uzman tabip/tabiplerin karar verdiğini, Yönetmeliğin 4'üncü maddesinin sekizinci fıkrası hükmü kapsamında İl Sağlık Müdürlüğü bünyesinde kişi adına düzenlenen sağlık raporunda belirtilen tanı ile ilgili branş
 uzmanı/uzmanları ve valilikçe kamu kurum/kuruluşlarından veya ilgili meslek odalarından görevlendirilecek bir makine ve elektrik mühendisinden oluşturulan komisyon tarafından özel tertibat kod numarası ile hangi sınıf sürücü belgesi alabileceğinin belirlendiğini belirtmektedir.
 
@@ -153,6 +173,8 @@ uzmanı/uzmanları ve valilikçe kamu kurum/kuruluşlarından veya ilgili meslek
 Ancak bu belgelerle iki tekerlekli motorlu araçlar kullanılamaz. c) El eklemleri, her iki elin baş ve işaret parmaklarının hareketlerinin % 75’ten fazla kaybında ortopedi ve travmatoloji ve/veya fizik tedavi rehabilitasyon uzmanı raporu ile birinci grup sürücü belgesi sınıfları verilebilir. Ancak bu belgelerle iki tekerlekli motorlu araçlar kullanılamaz. Bundan daha az hareket sınırlılığı yapan el parmaklarında fonksiyonel durumdaki ankiloz ve artrodezlerde ortopedi uzmanı ve/veya fizik tedavi ve rehabilitasyon uzmanının raporu ile birinci grup sürücü belgesi sınıfları verilebilir. Bir eldeki baş ve işaret parmağı dışındaki iki parmaktaki ankilozlarda ikinci grup sürücü belgesi sınıfları verilemez." hükmü yer almakta olup, işbu dava 8. maddenin 1. fıkrasının (a) bendi ile bu Yönetmelik maddesine dayanılarak davacı hakkında tesis edilen T.C. Sağlık Bakanlığı İstanbul Fatih Sultan Mehmet Eğitim ve Araştırma Hastanesinin ... tarih ve ... numaralı "Sürücü Olamaz" açıklamalı raporunun iptali istemiyle açılmıştır.
 
 ## Danıştay 8. D. 2025/2788 E., 2025/7234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201858400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararda; İdare Mahkemesi'nce; davacılardan ...’un 05/08/2016 günü, saat 14.30 sıralarında iş yerine ait motosiklet ile sipariş götürürken, merkez ...
 
@@ -166,6 +188,8 @@ koşulları, benzer olaylardaki yargı kararları ve hakkaniyet ilkeleri çerçe
 hükmüne, 13. maddesinde; “1. İdari eylemlerden hakları ihlal edilmiş olanların idari dava açmadan önce, bu eylemleri yazılı bildirim üzerine veya başka suretle öğrendikleri tarihten itibaren bir yıl ve her halde eylem tarihinden itibaren beş yıl içinde ilgili idareye başvurarak haklarının yerine getirilmesini istemeleri gereklidir. Bu isteklerin kısmen veya tamamen reddi halinde, bu konuda işlemin tebliğini izleyen günden itibaren veya istek hakkında altmış gün içinde cevap verilmediği taktirde bu sürenin bittiği tarihten itibaren dava açma süresi içinde dava açılabilir. 2. Görevli olmayan adli ve askeri yargı mercilerine açılan tam yargı davasının görev yönünden reddi halinde sonradan idari yargı mercilerine açılacak davalarda, birinci fıkrada öngörülen idareye başvurma şartı aranmaz.'' hükmüne, 14. maddesinin 3. fıkrasında dilekçelerin hangi yönlerden inceleneceği belirtilmiş ve e bendinde süre hususuna yer verilmiş, 6. fıkrasında, yukarıdaki hususların ilk incelemeden sonra tespit edilmesi halinde de davanın her safhasında 15 nci madde hükmünün uygulanacağı kurala bağlanmış, 15. maddesinin 1/b bendinde ise, süre aşımı halinde davanın reddine karar verileceği öngörülmüştür.
 
 ## Danıştay 10. D. 2022/4463 E., 2025/7170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219724400)
 
 Bu amaçla; dava konusu uyuşmazlığın çözümünde hükme esas alınan bilirkişi raporunun ilgili uzman hekimlerinin katılımının sağlandığı Adli Tıp Üst Kurulundan tarafların iddialarının dikkate alındığı, posterior segmental enstrümantasyon, torakol laminektomi ameliyatı ve buna bağlı gelişen komplikasyonların neler olduğunun ve nasıl geliştiğinin ayrıntılı, açık ve anlaşılabilir şekilde cevaplandığı bir rapor alınarak davalı idarenin olayda bir hizmet kusurunun bulunup bulunmadığının belirlenmesi gerekmektedir.
 

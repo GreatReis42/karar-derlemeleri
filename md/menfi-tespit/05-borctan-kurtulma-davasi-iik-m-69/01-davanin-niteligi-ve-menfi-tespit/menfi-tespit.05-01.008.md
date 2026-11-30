@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/57 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191727900)
+
 …
 
 b/Karayolları Trafik Kanunu'nun 88. maddesinde "Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur" düzenlemesine yer verilmiş olup; motorlu araçların işletilmesi neticesi üçüncü kişinin zarar görmesi durumunda o aracın işleteni, aracın sürücüsü ve varsa teşebbüs sahibinin müştereken ve müteselsilen sorumlu olduğu;ayrıca, birden fazla kişinin zararı tazmin ile yükümlü olması durumunda, zarar görene karşı müteselsil sorumlu oldukları belirtilmiştir. Bu haliyle Karayolları Trafik Kanunu, trafik kazaları neticesi doğacak zarar sorumluluğunda müteselsillik esasını benimsemiştir.Yine 6098 sayılı TBK'nun 61. maddesinde "Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır" demekle birden çok kişinin zarardan aynı sebeple ya da çeşitli sebeplerden dolayı sorumlu olabileceği vurgulanmıştır (818 sayılı BK'nun 51. maddesinde de paralel düzenleme mevcuttur).
@@ -39,6 +41,8 @@ bulunmadığından davacı vekilinin istinaf kanun yolu başvurusunun reddine ka
 
 ## İstanbul BAM 43. HD 2025/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185441000)
+
 İİK'nın 63/2. maddesinde "...Borçlu itiraz sebeplerini değiştirmez ve genişletemez..." düzenlemesi bulunmasına göre davacı alacaklının da takip talebine sonradan belge ekleyebilmesi ve takip talebine eklemediği belgeyi itirazın kaldırılması davasında bu belgeye dayanması mümkün değildir.Alacaklı, dar yetkili icra tetkik hukuk mahkemesi yerine doğrudan genel mahkeme de itirazın iptali davası açtığı taktirde alacaklının elinde İİK 68-68a maddelerinde belirtilen belgelerden birisi olabilir ya da olmayabilir. Bu durumda davanın konusu normal bir alacak davası ile aynı olup, dava normal bir alacak davasının tabi olduğu usul ve ispat kurallarına tabidir.Yargıtay Hukuk Genel Kurulunun 08.03.2022 tarihli ve 2019/(19)11-718 E., 2022/274 K. sayılı ilamı ile Yargıtay Hukuk Genel Kurulunun 11.02.2020 tarihli ve 2017/19-2076 E., 2020/117 K. sayılı ilamında itirazın iptali davasının takip talebiyle sıkı sıkıya bağlantılı olduğu ve takip talebinde dayanılan borç ve borcun sebebi ile bağlılığın asıl olduğu vurgulanmıştır. İtirazın iptali davası müddeabihi takip konusu yapılmış ve borçlunun itiraz ettiği alacak üzerine açılan bir eda davasıdır.
 Madde metninde de açıkça belirtildiği üzere, takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan takip borçlusuna karşı genel mahkemede açılır ve genel hükümlere göre görülür. (Emsal Yargıtay 3. H.D.'nin 2015/18122 Esas, 2016/1805 Karar sayılı 15/02/2016 tarihli ilamı) Davada toplanacak ve ispata ilişkin deliller de takibe konu alacağın niteliği ve niceliğine göre belirlenecektir. Eldeki dava itirazın iptali istemine ilişkin olup, takip dayanağı faturaların takip talebine eklenmemiş olması takip hukukunu ilgilendiren bir husustur. Davacı tarafça dava dilekçesinde borcun sebebini açıklanarak ön inceleme aşamasında dayanak belgeler delil olarak sunulmuş olup, İİK'nun 58. ve 60. Maddeleri gereğince takip talebinde gösterilmesi zorunlu olan borcun sebebinin davaya konu icra takibinde belirtildiği gözetildiğinde bu yönüyle takipte bir eksiklik yoktur.
 
@@ -51,6 +55,8 @@ Borçtan kurtulma imkanı tanıya yönüyle zamanaşımı maddi hukuka ilişkin 
 Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183254200)
 
 Dava, davacının dava dışı eşi ile birlikte müşterek çocukları yararına hazineye ait taşınmazın kiralama/satın alma işlemleri için davalı ile yaptığı 15/04/2025 tarihinde üç sözleşmede üstlenilen edimlerin yerine getirilmesi için yapılacak masraflara karşılık davalıya teslim edilen çeklerin sözleşmenin gereği gibi ifa edilmemesi nedeniyle bedelsiz kaldığı iddiasıyla borçlu olmadığının tespiti, çeklerin iptali ve iadesi; çekler üzerine tedbiren ödeme yasağı konulması, icra takibine konulmasını önlemek amacıyla teminatlı veya teminatsız olarak icra takibine konulmaması ve muhatap banka tarafından çek bedelinin lehtara ödenmesinin önlenmesi hususunda ihtiyati tedbir kararı verilmesi istemine ilişkindir.Davalı vekili tarafından sunulan cevap dilekçesinde , taraflar arasında 15.04.2025 tarihinde sözleşme düzenlendiği, davalının sözleşmeden kaynaklı edimini ifa ettiği, 2023 tarihli yine taraflar arasında sözleşme yapıldığı ve anılan bu sözleşmeden kaynaklı davacıdan , davalının alacağı bulunmasına rağmen güvene dayalı olarak yeni tarihli (15.04.2025) sözleşmede işlemlere başlanıldığı , uyuşmazlığa konu edilen çeklerin de davacının nakitinin olmadığının belirtilmesi nedeniyle davacı
 tarafça verildiği, ancak davacının borçtan kurtulmak adına kötü niyetli olarak iş bu davayı açtığı belirtilmiştir. Mahkeme tarafından 08.10.2025 tarihinde verilen ara karar ile '' .... Çatalca Tapu Müdürlüğü'nden gelen tapu kayıtları incelendiğinde, sözleşmelere konu taşınmazların bir kısmı Hazine adına kayıtlı değil ise de bir kısmının Hazine adına kayıtlı olduğu, İstanbul Avrupa Yakası Milli Emlak Dairesi Başkanlığından gelen müzekkere cevabında sözleşmelere konu taşınmazlar yönünden davalı tarafından yapılan başvurulara ilişkin dilekçelerin sunulduğu bu hususlar birlikte değerlendirildiğinde, çeklerin avans olarak verildiğine, davalının sözleşme yükümlülüklerini yerine getirmediğine ve çeklerin bedelsiz kaldığına ilişkin davacı iddialarının ve taleplerinin yargılamayı gerektirdiği, yaklaşık ispatın bu aşamada sağlanamadığı, ihtiyati tedbirin şartlarının oluşmadığı '' gerekçesiyle talebin reddine karar verilmiştir.
@@ -67,6 +73,8 @@ Teminatın geçerliliği bu bildirimin yapılmasına bağlıdır." denildiği ay
 bulunmadığından davanın kabulü yönünde verilen karar isabetli görülmüştür.
 
 ## Ankara BAM 27. HD 2025/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173935100)
 
 6098 Sayılı Türk Borçlar Kanunu yürürlüğe girinceye kadar ibra sözleşmesi Yargıtay’ın konuya ilişkin içtihatları ile şekillenmiş, 6098 Sayılı TBK’nın 132. maddesi ile yasal dayanağa kavuşmuş olup, Yargıtay’ın konuya dair içtihatlarının TBK’da aynen korunduğu anlaşılmıştır. İbra sözleşmesi ile taraflar, mevcut bir borcu kısmen veya tamamen ortadan kaldırarak borçlunun borçtan kurtulmasını sağlamaktadırlar. Bu özelliğiyle ibra, borcu sona erdiren sebeplerden birini oluşturmaktadır. İbraname belgesi, borcu sona erdiren, uygulamada ki söyleyişle borcu söndüren belge niteliğinde olduğundan yargılamanın her aşamasında ileri sürülebilir ve her aşamada dikkate alınabilir belgelerdendir.
 
@@ -89,6 +97,8 @@ Poliçe limiti oranında davalının borçtan kurtulması nedeniyle, bilirkişi 
 
 ## İstanbul BAM 14. HD 2024/1930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105455000)
+
 İİK'nın 72. maddesinde düzenlenen menfi tespit davası başlatılmış bir icra takibine karşı açılabileceği gibi, icra takibinin olmadığı bir aşamada da açılması mümkündür.Gerçekte bulunmayan bir borç yada bir sona erdiği iddia edilen bir hukuki ilişki nedeniyle icra takibine maruz kalma ihtimali bulunan kişinin, gerçekte borçlu olmadığını tespit edilmesini istemekte hukuki yararı bulunmaktadır. Somut olayda da bankanın savunmasına göre davacının gerek asaleten gerekse kefaleten borçlu olduğu, banka ile borçlular arasında düzenlenen protokol ve vefa sözleşmesi kapsamında devir edilen bir kısım taşınmazlar hakkında açılan tapu iptali ve tescil davaları ile ipotekli taşınmaz hakkında Büyükçekmece 6. Aile Mahkemesinin 2019/967 Esas sayılı dosyasındaki aile konutu şerhinin tespiti ve tapu iptali davasında verilen karara göre riskin devam ettiğini savunmasına göre, davacının yapılan sözleşmeler kapsamındaki ödemeleri ve diğer nedenlerle bankaya borçlu olmadığının tespitini talep etmesinde hukuki yararı bulunmaktadır. Mahkeme, bankanın 30.04.2021 tarihli yazısında, davacının açık kredi riskinin bulunmadığını kabul etmiştir.
 Ancak davalı banka yargılama sırasındaki beyanlarında bu yazıya rağmen davacının borçlu olduğunu savunmuştur. Özellikle kefalet borcu nedeniyle ipotekleri fek etmemesi ile dayanılan yazının anlamsız kaldığı görülmektedir. Kaldı ki dava dilekçesine ekli 30.04.2021 tarihli Bankanın ... Şubesinden verilen yazıda, banka aleyhine açılan derdest davadan söz edilerek bu dava sonucu oluşacak masraflar nedeniyle doğabilecek kredi, dava masrafı, vekalet ücreti gibi borçlar saklı olmak üzere açık kredi riskinin bulunmadığı belirtilmiştir. Bu nedenle belirtilen yazı nedeniyle menfi tespit davası açılmasında hukuki yarar bulunduğu kabul edilmelidir.
 
@@ -98,6 +108,8 @@ Yapılacak incelemede bankaya karşı açılan derdest davaların sonucuna göre
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2024/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100564400)
 
 34/3 anlamında davacı ... ve davalı ... arasındaki ilişkide Almanya'ya göre daha sıkı ilişkili bir hukuk da mevcut değildir.Tüm bu sebepler ışığında davacının haksız fiil sorumluluğuna dayalı talepleri bakımından uygulanacak hukuk ALMAN hukukudur.Yine MÖHUK'un 2. maddesi gereğince "Hâkim, Türk kanunlar ihtilâfı kurallarını ve bu kurallara göre yetkili olan yabancı hukuku re'sen uygular."Bu anlamda her iki tarafın da Türk Ticaret Kanunu ve Türk Borçlar Kanunu'na dayalı iddia ve taleplerinin derdest davada uygulanması olanağı mevcut değildir.İcra ve iflas hukuku devletin egemenlik hakları kapsamında yürütülen iş ve işlemlerden oluşmakta olup, bu konu mülkilik ilkesi gereği sadece yapıldıkları ülke hukukuna tabidir. Dolayısıyla davalı ... hakkında Almanya'da yürütülmüş olan iflas süreci bir bütün olarak ALMAN hukukuna tabidir.Davalının zamanaşımı itirazı bakımından;MÖHUK m.
 8'de düzenlenmiş olup "Zamanaşımı, hukukî işlem ve ilişkinin esasına uygulanan hukuka tâbidir."Buna göre haksız fiil sorumluluğunun varlığı ve koşulları bakımından esasa Alman hukuku uygulanacağı tespit edildiğinden, haksız fiile dayalı talepler bakımından zamanaşımı süresi de ALMAN hukukuna göre belirlenecektir.Davacı vekili taraflar arasındaki iddia edilen ilişkide alacağın 01/09/2008 tarihinde doğduğunu beyan etmiştir.... sayılı dosyasında davacı 15/02/2017 tarihinde alacak talebinde bulunmuştur.
@@ -112,6 +124,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KA
 
 ## İstanbul BAM 12. HD 2024/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101256900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davalı şirketin de kabulünde olduğu üzere taraflar arasında borç-alacak ilişkisi bulunmadığı, bir seferde davalı şirkete sehven 32.030,86-TL EFT yapıldığı, davalı bankanın diğer davalının borçları için gelen parayı bloke ederek diğer davalıdan alacağını işbu parayla tahsil etmesi, davalı şirketin ise gönderilen para oranında bankaya karşı borçtan kurtulması nedeniyle her iki davalının da davacıya karşı sebepsiz zenginleştiği gerekçesiyle, davanın kabulü ile 32.030,86-TL'nin 27.12.2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müteselsilen alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -119,6 +133,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KA
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı ... Sağlık Hiz. Ve Tic. Ltd. Şti. vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078572600)
 
 İLK DERECE MAHKEME KARARI:Mahkemece; alınan bilirkişi kurulu raporunda, haksız fiilin işlendiği yer ve zararın meydana geldiği yerin Almanya olduğu, MÖHUK m.
 34/3 anlamında davacı ... ve davalı ... arasındaki ilişkide Almanya'ya göre daha sıkı ilişkili bir hukuk da mevcut olmadığı, davacının haksız fiil sorumluluğuna dayalı talepleri bakımından uygulanacak hukukun Alman hukuku olduğu, yine MÖHUK'un 2. maddesi gereğince "Hâkim, Türk kanunlar ihtilâfı kurallarını ve bu kurallara göre yetkili olan yabancı hukuku re'sen uygular." Bu anlamda her iki tarafın da TTK ve TBK'ya dayalı iddia ve taleplerinin derdest davada uygulanması mümkün olmadığı, davalı ... hakkında Almanya'da yürütülen iflas sürecinin Alman hukukuna tabii olduğu, davacının 01.09.2008 yılında Almanya'da iflas masasına başvurduğu ancak talebinin reddedildiği, akabinde davacının 02.06.2010 yılında tekrar masaya başvurduğu ve bu sefer alacağa ilişkin kayıt talebinin kabul edildiği, Alman ...göre iflas takibinde bulunmanın zamanaşımı süresini durdurduğu, kişisel iflas yolu ile borçtan kurtulma talepli iflas tasfiyesinin Hamburg Sulh Hukuk mahkemesinin 17.02.2014 tarihli kararıyla sonlandırıldığı tarihte tekrar başladığı, 16.02.2018 tarihinde Türkiye'de İstanbul ....
@@ -131,6 +147,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İzmir BAM 17. HD 2024/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025951000)
+
 Yukarıda yapılan açıklamalar ışığında müflis şirketin iflas içi konkordato talebi değerlendirildiğinde müflis tarafından sunulan konkordato projesinin İİK 302 ve devamında düzenlenen koşulları taşımadığı anlaşılmıştır. Sunulan projeye göre müflisin borçları kabul edilen alacak tutarı olan 9.595.729,83 TL'nin 8.237.471,00 TL. nin üyelere teslim edilecek dairelerle kooperatif borç yükümlülüğünden kurtulacağı geriye kalan 1.358.258,83 TL ile mahkeme tahmini masraf bütçesi 340.000,00 TL dahil 1.698.258,83 TL.yi 40 üyeden üye başına 43.000,00 TL. olmak üzere 1.720.000,00 TL. toplanıp borçlar ödenerek borçtan kurtulmasının hedeflendiği bildirilmiştir. Kooperatif genel kurulunda ise yönetim kuruluna kooperatife ait kabul edilen borçların en az %75'inin faizsiz ve 3 taksit halinde ödenmesi şeklinde iflas içi konkordato teklif etmek ve konkordato projesini yürütmek için yetki verilmiştir.
 Ancak söz konusu toplantıda borçların nasıl ödeneceği, üyelere ek ödeme yükümlülükleri getirilip getirilmeyeceği, getirilmesi halinde üyeler tarafından ödenmesi gereken tutarların ne kadar olduğu tartışılmamış ve bu hususta genel kurul tarafından karar alınmamış, yönetim kuruluna da bu hususta herhangi bir yetki verilmemiştir. Oysa, müflis kooperatif tarafından sunulan konkordato projesinde, kooperatif üyelerince yapılacak ek ödemeler ile borçların tasfiyesinin sağlanacağı belirtilmiştir. Kaldı ki kooperatif üyelerine ek ödeme yükümlülüğü getirme hak ve yetkisi münhasıran kooperatif genel kuruluna aittir.
 
@@ -139,6 +157,8 @@ Ancak söz konusu toplantıda borçların nasıl ödeneceği, üyelere ek ödeme
 Konkordato talep eden Müflis S.S. ... Kooperatifi vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2024/536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008607400)
 
 Davalı vekili cevap dilekçesinde;
 

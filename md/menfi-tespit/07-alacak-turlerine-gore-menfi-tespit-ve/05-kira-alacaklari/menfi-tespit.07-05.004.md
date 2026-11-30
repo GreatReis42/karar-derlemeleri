@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016317800)
+
 Yargıtay (Kapatılan) 6.
 Hukuk Dairesinin 18.11.2014 tarihli ve 2014/8740 E., 2014/12606 K. sayılı ilamıyla; temyiz eden asıl davanın davacısı-davalı ... vekilinin tüm asıl ve birleşen davanın davalısı, birleşen diğer davaların davacısı ... vekilinin sair temyiz itirazlarının reddiyle; davacı ... vekilinin birleşen 2004 / 565 E. sayılı dosyaya ilişkin temyiz itirazları yönünden, icra takibinde ve davada dayanılan ve hükme esas alınan 15.10.1998 başlangıç tarihli ve beş yıl süreli kira sözleşmesi ile kiracılara bir yandan kiralananda tadilat yapma yetkisi verilirken, diğer yandan tahliye halinde kiralananın eski hale getirilmesi yükümlülüğü de getirildiğini, kiracıların, kira süresi sonunda kiralananı tahliye ederlerken anılan sözleşme maddeleri hükmünü yerine getirmedikleri, gerek tespit, gerek yargılama sırasında alınan bilirkişi raporları ile belirlendiği üzere, kiralananı eksik ve hasarlı şekilde bıraktıkları, söz konusu bilirkişi raporlarında kiralananın eski hale getirilebilmesi için beş aylık süreye ihtiyaç olduğunun saptandığı, bu süre zarfında kiralananın davalı- karşı davacı kiraya verenin tasarrufunda olamayacağı, kiralanan taşınmazdan yararlanamayacağı ve kira geliri elde edemeyeceğini, bu
 durumda kiracıların onarım süresince kiraya verenin uğrayacağı kira kaybını da karşılaması gerektiği, bu itibarla Mahkemece onarım süresi kira parası yönünden de davanın kabulüne karar verilmesi gerekirken, yazılı şekilde bu konudaki istemin ret edilmesinin usul ve yasaya aykırı olduğu; davacı ... vekilinin birleşen 2006/246 E. sayılı dosyaya ilişkin temyiz itirazları yönünden ise; kiracıların sözleşme süresi içinde, sözleşme süresi sonunda akdi feshedeceklerini bildirdiklerine göre, yasaya uygun bir fesih ihbarının olması durumunda kiraya verenin tahliye sonrasında kiracılardan talep edebileceği bir kira parası olmayacağı, bununla birlikte ihtarnamelerin kiraya verene ne zaman tebliğ edildiğine ilişkin dosyada bir bilgi ve belge bulunmadığı, bu durumda öncelikle fesih ihbarnamelerinin hangi tarihte tebliğ edildiğinin belirlenmesi ve bu tarih itibariyle sözleşmenin yasaya uygun şekilde feshedilip edilmediğinin tespit edilmesinin zorunlu olduğu, eğer sözleşme yasaya uygun şekilde feshedilmemiş ise, kira sözleşmesinin kendiliğinden bir yıl süreyle uzamasının gündeme geleceği, bu durumda da kiracıların tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe
 kadar boş kaldığı süreye ilişkin kira parasından sorumlu olacakları, kiracıların sözleşmeyi feshettikten sonra kiralananın anahtarlarını 15.10.2003 tarihinde notere tevdi ederek, keyfiyeti aynı tarihli ihtarname ile kiraya verene bildirdikleri, ne var ki bu ihtarnamelerin de ne zaman tebliğ edildiğine ilişkin dosyada bir belge bulunmadığı, o halde Mahkemece öncelikle fesih ihbarnamelerinin ve kiralananın anahtarlarının notere teslim edildiğine ilişkin ihtarnamelerin kiraya verene ne zaman tebliğ edildiği üzerinde durularak, sözleşmenin usulüne uygun olarak feshedildiğinin saptanması halinde kira alacağı isteminin reddine, aksi halde, yani sözleşme yöntemine uygun feshedilmemiş ise, kiralananın erken tahliyesi nedeniyle kiraya verenin yoksun kaldığı kira alacağının tahsiline karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığı gerekçesiyle; asıl davaya ilişkin hükmün onanmasına, birleşen 2004 / 565 E. 2006/246 E. sayılı davaların davacısı ... vekilinin temyiz itirazlarının kabulü ile bu davalara ilişkin hükmün bozulmasına karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/5311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966250900)
 
 Davacılar vekili dava dilekçesinde; davacı şirket ile davalı ... şirketi arasında üç adet makinenin kiralanması konusunda finansal kiralama sözleşmesi imzalandığını, davacı gerçek kişinin sözleşmeye kefil olduğunu ve bu sözleşmeden kaynaklanan doğmuş ve doğacak alacakların teminatı olmak üzere davalı şirket lehine davacı şahsın pay sahibi olduğu parsel üzerinde ipotek tesis edildiğini, ancak sözleşme konusu makinelerin vaat edilen sürede teslim edilmediğini, teslim edildikten sonra da çalışmadığını, davalı şirketin hiçbir suretle destek hizmeti vermediğini, bu nedenle sözleşmeye dayalı alınan bonolardan dolayı başlatılan kambiyo senedine özgü takip ve ipoteğin paraya çevrilmesi yoluyla takipten dolayı borçlu olmadıklarının tespitini, ipoteğin fekkini, davalının ipotek bedelinin %20’sinden aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -47,6 +51,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/4009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954245200)
+
 Davalı ... vekili cevap dilekçesinde; davacı ve diğer mirasçıların Küçükçekmece 1.
 
 …
@@ -58,6 +64,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; "
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933345700)
 
 Davalı vekili cevap dilekçesinde; alacakların karşılıklı, aynı nitelikte, muaccel ve dava edilebilir olmasının takasın olumlu şartlarını oluşturduğunu, karşılıklılık şartının bu davada mevcut olmadığını, takasa konu edilmek istenen kira alacağı üzerinde davacının ve kiracılarının tasarruf hakkı bulunmadığını, bu nedenle davacı tarafın dava dışı kiralayan şahıslardan olan şahsi alacaklarını, müvekkili bankanın ipotek hakkı kapsamında olan ayni nitelikteki alacağına takas olarak ileri sürmesinin hukuken mümkün olmadığını, şikayetin reddine ilişkin İcra Mahkemesi kararının Yargıtayca onandığını savunarak; haksız ve hukuki dayanaktan yoksun davanın reddine karar verilmesini istemiştir.
 
@@ -74,6 +82,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929413800)
 
 Davacı alacaklı vekili dava dilekçesinde; davalı borçlu ile akdedilen 20.05.2020 imza, 01.06.2020 başlangıç tarihli kira sözleşmesine istinaden 01.06.2021 ila 31.05.2022 kira dönemine ilişkin 01.06.2021 tarihinde ödenmesi gereken 50.000 USD kira bedelinin kiracı olan davalı tarafından ödenmediğini, bu nedenle tahliye ve haciz talebiyle icra takibi başlattığını, ödeme emrinin borçluya 16.06.2021 tarihinde tebliğ edildiğini, borçlunun usulsüz tebliğ şikayetinin ... 2. İcra Hukuk Mahkemesinin 2021/397 esas sayılı kararı ile kabul edilerek tebliğ tarihinin öğrenme tarihi olan 13.07.2021 olarak düzeltildiğini, borçlunun bu tarihten itibaren 7 gün içerisinde takibe itiraz etmediği gibi 30 gün içerisinde de borcunu ödemediğini ve takibin kesinleştiğini beyan ederek temerrüt nedeniyle davalının kiralanandan tahliyesine karar verilmesini talep etmiştir.
 
@@ -92,6 +102,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 3. HD 2023/3321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996177100)
+
 Davalı vekili; iddiaların gerçek dışı olduğunu, davacının kira bedellerini ödememesi üzerine bir kısım borçları için verdiği bononun takibe konulduğunu, ihtiyati hacizde davacı borçlunun borca itiraz etmediğini, kiralananın kendisine ait olmadığını beyan ettiğini, görüşmeden sonra teminatın iadesine muvafakat ettiğini, yapılan uzun görüşmeler neticesinde borç hesabı çıkartılarak 31.12.2018 tarihine kadar olan borç tutarı ile ödeme şartları üzerinde anlaşmaya varıldığını, tüm ödemeler dikkate alınarak bakiye borcun hesaplandığını ve mutabakata varıldığını, takip konusu senet bedelinin 400.000,00 TL olup protokolde çıkarılan borç üzerinden 590.000,00 TL'nin 31.12.2019 tarihine kadar asıl borçları kapsadığını, takip masraflarının protokol dışında tutulduğunu, 31.12.2019 tarihine kadar olan borcun toplam tutarının 590.000,00 TL olduğunun davacının kabulünde olduğunu, davacının protokol hükümlerine uymadığını, yurdu, ruhsat ve eşyalarıyla teslim etmediğini, eşyaları üçüncü şahıslara satarak eylemli olarak protokolün feshedilmesi ve ifasının artık imkansız hale gelmesi sebebiyle takibe devam edildiğini, yurdun eşyalarını üçüncü şahıslara satması sonucunda işletme devir sözleşmesinin
 iptal edildiğini, alacaklıya devir yapılmadığını, yurt ve yurdun eşyalarının teslim edilmediğini, eylemli olarak protokolün feshedildiğini savunarak, davanın reddini istemiştir.
 
@@ -109,6 +121,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 
 ## Yargıtay 12. HD 2023/3241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929061400)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı yazılı kararı ile; borçlu tarafından takipte dayanılan yazılı kira sözleşmesinin imzasının inkar edilmediği, buna göre takip hukuku açısından ve eldeki takip yönünden kira ilişkisinin ve kira borcunun kesinleştiği, yargılama sürecinde bu yönde bir delil sunulmadığından mahkemece davanın itirazın kaldırılması istemi yönünden kabulüne karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, borçlunun sair iddiaların dar yetkili ve şekli inceleme yapılan icra mahkemesinde tartışılamayacağı, bu iddiaların genel yetkili bir mahkemede açılacak menfi tespit davasında ileri sürülebileceği, öte yandan kural olarak taşınmaz hisseli dahi olsa kira sözleşmesi sözleşmenin tarafları arasında geçerli olup kiraya verenin sözleşmenin tarafı olarak kira alacağının tahsil ve tahliye hakkı bulunduğu dolayısı ile somut olayda alacaklı ...’ın dava konusu kira sözleşmesini kiralayan sıfatıyla tek başına imzaladığı, buna göre mahkemece tahliye istemi yönünden tüm paydaşların birlikte takip yapmadıkları yönündeki red gerekçesinin hatalı olduğu gerekçesiyle; davalı vekilinin istinaf kanun yolu başvurusunun reddine; ayrıca davacı vekilinin istinaf kanun
 yolu başvurusunun HMK'nun 353/1-b.2 maddesi gereğince kabulü ile ilk derece mahkeme kararının kaldırılmasına, buna göre; davanın kısmen kabulüne, ... 1. İcra Müdürlüğünün 2021/3876 Esas sayılı dosyasına davacı borçlunun yaptığı itirazın 955.619,56 TL üzerinden kaldırılmasına, takibin bu miktar üzerinden devamına ve davacının tahliye talebinin kabulü ile kiralananın tahliyesine karar verilmiştir.
 
@@ -117,6 +131,8 @@ yolu başvurusunun HMK'nun 353/1-b.2 maddesi gereğince kabulü ile ilk derece m
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897796100)
 
 Davacı alacaklı vekili, temyiz dilekçesinde; borçlu tarafından kira sözleşmesine itiraz edilmediğini, bölge adliye mahkemesinin çekişme konusu olmayan sözleşmenin varlığı, şartları gibi konularda alacaklının ispat sorumluluğunu yerine getirmediği yönündeki tespitinin isabetsiz olduğunu, mahkemelerin gerekçelerinin aynı doğrultuda olmasına rağmen Bölge Adliye Mahkemesince istinaf başvurusunun kabulüne karar verilmesinin hatalı olduğunu, ... 9.
 
@@ -132,9 +148,13 @@ Temyiz olunan, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/1221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887236100)
+
 Kural olarak ilamsız icra para (ve teminat) alacakları için öngörülmüştür. Ancak bir kuralın istisnasını oluşturan taşınmazların ilamsız icra yolu ile tahliyesi İİK 269-276 maddelerinde özel olarak düzenlenmiştir. Tahliye takibine özgü kurallar dışında ilamsız icraya ilişkin konularda Kanunun üçüncü babında yer alan kurallara gönderme yapıldığı görülmektedir. Taşınmazların ilamsız icra yolu ile tahliyesi, kira bedelinin ödenmemesi veya kira süresinin sona ermesi sebeplerinden birine dayalı olarak yapılabilir. Kira borcunun ödenmemesine dayalı olarak taşınmazlara ilişkin icra yolu ile tahliyesi talep edildiğinde takip talebinde tahliye talebinin olması, borçluya tahliye ihtarlı ödeme emrinin gönderilmesi gerekmektedir. Bu ödeme emrinde ödenmemiş kira borcu için ilamsız icra takibi, tahliye tehdidi ile birleştirilmektedir. Asıl amaç kira borcunun ödenmesi olup icra takibine rağmen ödenmez ise kiraya verilenin tahliyesi de talep edilmektedir.
 
 ## Yargıtay 3. HD 2023/711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980513300)
 
 Davalı ... vekili; muris ... ile müvekkili arasında 25.06.2006 tarihli “Lokanta Çalıştırma Sözleşmesi” bulunduğunu, sözleşmenin kira sözleşmesi niteliğinde olduğunu, günlük 35 TL kira bedeli ödendiğini, murisin vefatından sonra mirasçılardan Konuralp’e aylık 1.050 TL ödenmeye devam edildiğini, müvekkilinin borcu bulunmadığını, davacıların taleplerinin fahiş olduğunu savunarak davanın reddini istemiştir.
 
@@ -152,6 +172,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 12. HD 2023/702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888701700)
+
 Bölge Adliye Mahkemesinin yukarıda belirtilen kararı ile ilk derece mahkemesince borçlu tarafından alacaklının banka hesabına yapılan ödemelere ilişkin hesap ekstrelerinin celp edildiği, bu belgeler incelendiğinde yapılan ödemelerin tamamının kira bedeli ödemesi olduğuna ilişkin herhangi bir açıklamanın yer almadığı, alacaklı tarafça sunulan cari hesap ekstresinde kira borcu dışında sair alacakların da gösterildiği, bu sebeple alacaklı tarafça kabul edilen ödemeler mahsup edildiğinde alacaklı tarafın takibe koyduğu alacaklardan 01.08.2018-31.12.2018 tarihleri arasındaki döneme ilişkin toplam bakiye kira alacağının 53.708,92 TL olduğu, 01.01.2019-31.05.2019 tarihleri arasındaki döneme ilişkin bakiye kira alacağının ise 99.444,93 TL olduğu, 01.08.2018-31.12.2018 tarihleri arasındaki dönem için talep edilen 150.645,03 TL alacak yönünden ise kira bedeli dışındaki yan giderler yönünden alacak miktarının ne kadar olduğunun genel mahkemelerde yapılacak yargılama sonucunda belli olacağı gerekçesi ile borçlunun istinaf başvurusunun kısmen kabulü ile mahkeme kararının kaldırılmasına, istemin kısmen kabul kısmen reddi ile takibe konu edilen 01.08.2018-31.12.2018 tarihleri arasındaki döneme
 ilişkin toplam 53.708,92 TL kira alacağı yönünden ve 01.01.2019-31.05.2019 tarihleri arasındaki döneme ilişkin toplam 99.444,93 TL kira alacağı yönünden davalının itirazın kaldırılmasına, 01.08.2018-31.12.2018 tarihleri arasındaki döneme ilişkin 150.645,03 TL alacak yönünden ise davanın reddine, kabul edilen asıl alacak miktarı olan 153.153,85 TL'nin %20'si oranında hesaplanan 30.630,77 TL icra inkar tazminatının borçludan alınarak alacaklıya verilmesine, borçlunun tazminat isteminin koşulları bulunmadığından reddine karar verilmiştir.
 
@@ -160,6 +182,8 @@ ilişkin toplam 53.708,92 TL kira alacağı yönünden ve 01.01.2019-31.05.2019 
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873218500)
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan 12.09.2011 tarihli ipotek sözleşmenin 8. maddesinde inşa edilecek yapının teminatı olmak üzere arsa sahibi davalı lehine (bütün paydaşları temsilen) 500.000,00 TL'lik ipotek tesis edileceğinin öngörüldüğünü, 9. maddesinde de ipotek sözleşmesinin 13.07.2007 tarihli arsa payı karşılığı inşaat sözleşmesinin eki niteliğinde olduğunun açıkça yazıldığını, müvekkili şirket tarafından binanın zamanında ve eksiksiz olarak inşa edilip, hakları nispetinde arsa sahiplerine teslim edildiğini, teminat ipoteğinin kaldırıldığını düşünen müvekkili şirket aleyhine ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını, ipotek sözleşmesinin bütün arsa paydaşları adına imzalanmasına rağmen davalı tarafından tek başına icra takibine girişildiğini, teminat amacıyla verilen ipoteğin kesin borç ipoteği imiş gibi davalı tarafından takibe konulmuş olmasının davalının kötü niyetinin açık göstergesi olduğunu ileri sürerek müvekkili şirketin takibe konu ipotek senedinden dolayı davalıya borçlu olmadığın tespitine ve kötüniyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -176,6 +200,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile inşaattaki eksikl
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885254000)
 
 Davacı; 25.03.1994 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi ile otogarda yer alan 2 adet işyerinin kiracısı olduğunu, uzayan dönem kira bedellerini %10 oranında artırarak ödemesine rağmen davalı Belediyenin tek taraflı olarak belirlediği kira bedelleri üzerinden kira farkı ve gecikme zammı olmak üzere 54.234,20 TL borcu olduğunu bildirdiğini, bu borç nedeniyle davalı Belediyenin kiracı olduğuna ilişkin kendisine belgeyi vermediğini ve ihalelere katılamadığını ileri sürerek, davalıya 54.238,20 TL borcu olmadığının tespitini talep etmiştir.
 
@@ -197,6 +223,8 @@ Temyiz olunan mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarı
 
 ## Yargıtay 3. HD 2022/8750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866228600)
+
 Davacı; ev yemekleri işletmesi bulunduğunu, davalı ...’in alışveriş merkezinde birlikte iş yapmayı teklif ettiğini, davalı ile mekanın kullanımının kendisine sunulması, işletmenin elde edeceği aylık gelirden KDV, yemek çekleri ve komisyon düşüldükten sonra yarısının kendisinin ve çocuklarının emekleri ve hammadde karşılığı mal bedeli altında bırakılacağı, kalan meblağın personel, kira vs giderler düşüldükten sonra kar/zarar miktarının eşit paylaşılacağı yönünde karma sözleşme yaptığını, AVM yönetimi ile alt kiraya muvafakat edilmesine dair protokol düzenlediğini, davalıların işletme gelirleri nedeniyle kendisine borçlarının bulunduğunu, davalı ... tarafından borç verme açıklaması ile gönderilen havalelerin ortaklıktan kaynaklı ödemeler olduğunu, kötü niyetli olarak bu şekilde açıklama yazıldığını, bu havaleler nedeniyle başlatılan icra takibi nedeniyle borcunun bulunmadığını ileri sürerek; davalıların her ikisine de borçlu olmadığının tespitini, İstanbul 5.
 
 …
@@ -212,6 +240,8 @@ Buna göre, ilk derece mahkemesince; ortaklar arasındaki hukuki bağın, tasfiy
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/6696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821008400)
 
 Davacı; imzaladığı 01/06/2012 başlangıç tarihli ve 10 yıl süreli kira sözleşmesiyle kiralanan binanın iskan ruhsatının davalı kiraya veren tarafından 4 ay gecikmeli olarak Ekim/2012 başında teslim edildiğini, 07/08/2012 tarihli iskan belgesinde birinci ve ikinci bodrum katların da otopark olarak tahsis olunduğunun anlaşıldığını, Eylül 2012 başlarında birinci ve ikinci bodrum katlar ofis olarak düzenlenmiş ise de; bu değişikliğin belediyeden izin alınmadan yasaya aykırı olarak yapıldığının anlaşıldığını, bu durumda ruhsat alınamayacağı ve amaçlanan kullanım şekline göre en az 60-100KW enerji ihtiyacı olduğu halde binada sadece 18 KW lık bir enerji kapasitesi bulunduğunu, bu eksikliğin de davalı tarafından giderilmediğini, davalının TBK'nın 301. maddesinde düzenlenen ve aksi kararlaştırılamayacak nitelikte olan “amaca elverişli teslim” yükümlülüğünü yerine getirmediği için aynı Kanun'un 304.
 

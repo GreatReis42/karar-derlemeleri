@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/11783 E., 2020/3823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663956100)
+
 Muayenehanede yapılabilecek işlemlerin belirlenmesine yönelik dava konusu düzenlemenin bilimsel ve tıbbi niteliğinin bulunduğu dikkate alındığında, bu konunun bilimsel ve uzmanlık alanları itibarıyla yeterli, başka bir ifade ile tüm uzmanlık alanlarını temsil edebilecek nitelikte bir komisyon tarafından belirlenmesi gerektiği, tıp biliminin gerekleri doğrultusunda tüm uzmanlık alanlarını temsil kabiliyetini haiz bir bilimsel komisyon oluşturulup muayenehanelerin fiziki ve teknik standartları gözetilerek muayenehanelerde yapılabilecek işlemlerin mi yoksa yapılamayacak işlemlerin mi sayma suretiyle belirlenmesinin uygun olacağının bilimsel komisyonca tespit edilmesi, muayenehanelerde yapılacak işlemlerin tahdidi olarak belirlenmesinin uygun olduğuna karar verilmesi halinde ise hangi işlemlerin hangi uzmanlık dalında yapılabileceğinin her uzmanlık dalı itibarıyla ayrı ayrı belirlenmesi gerektiği;
 
 ## Danıştay 10. D. 2019/11779 E., 2020/3813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660791800)
 
 Mülga 181 sayılı Sağlık Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 30. maddesinde ise; Sağlık Bakanlığının sürekli kurulunun, Yüksek Sağlık Şurası olduğu; 31. maddesinde, Bakanlıkça verilecek önemli sağlık konuları hakkında görüş bildirmek ve tababet şubeleri sanatlarını ifadan doğan adli konularda görüş vermek üzere onbir üyeli bir Yüksek Sağlık Şurası kurulduğu; Bakanlığın, ülkenin sağlık ile ilgili konularında danışma fonksiyonu yapmak üzere Şûra'ya bağlı olarak danışma kurulları ve tababet şubeleri sanatlarını ifadan doğan adlî konularda dosyaları inceleyip Şûra’ya sunmak üzere ihtisas komisyonları oluşturabileceği öngörülmüştür.
 
@@ -35,6 +39,8 @@ Yine Sağlık Bakanlığının bir diğer sürekli kurulu olan Tıpta Uzmanlık 
 Dava konusu 15/02/2008 tarih ve 26788 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin 16. maddesinin 3. fıkrası ve Ankara Valiliğinin … tarih ve … sayılı işleminin "davacının mesul müdürü olduğu merkezde yapabildiği cerrahi müdahaleler dışında kalan, ancak plastik cerrahi dalı uzmanlarının yapması gereken ameliyat ve operasyonları, mesul müdür olarak çalıştığı merkezin 08.00-17.00 arasındaki mesai saatleri dışında kalan zamanda davalı idarece uygun görülecek bir hastanede yapmak üzere çalışma belgesi düzenlenmesi" istemiyle yaptığı başvurunun reddine ilişkin kısmı yönünden davanın reddine …
 
 ## Danıştay 10. D. 2020/4572 E., 2020/3599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639549500)
 
 Sulh Hukuk Mahkemesi'nin …
 
@@ -94,6 +100,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin … İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2019/6367 E., 2020/3122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782748900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararla; olaya ilişkin olarak Adli Tıp 2.
 
 …
@@ -113,6 +121,8 @@ gerekirken manevi tazminat talebinin reddinde hukuka uyarlık görülmemiştir.
 
 ## Danıştay 10. D. 2019/6432 E., 2020/3096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782748500)
+
 Adli Tıp Kurumu 3. Adli Tıp İhtisas Kurulundan alınan ... tarih ve ... sayılı raporda; "Davacıya Dargeçit Devlet Hastanesinde 16/08/2011 tarihinde uygulanan enjeksiyon sonucu gelişen bulguların enjeksiyon nöropatisi ile uyumlu olduğu, tıbbi belgelerde enjeksiyonun yanlış yere uygulandığına dair kayıt bulunmadığı, enjeksiyonun doğru bölgeye uygulanması durumlarında da ödem, hematom, ilacın difüzyon yoluyla sinire toksik etkisi, vücut yapısı, siyatik sinirin anatomik lokalizasyon farkı gibi nedenlerle nöropatinin gelişebileceği, nöropatinin enjeksiyon uygulamalarının beklenebilir komplikasyonu olarak değerlendirildiği, idareye yönelik hizmet kusuru tespit edilemediği" yönünde görüş bildirilmiştir.
 
 …
@@ -120,6 +130,8 @@ Adli Tıp Kurumu 3. Adli Tıp İhtisas Kurulundan alınan ... tarih ve ... sayı
 2\. ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının maddi tazminat isteminin reddine yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6336 E., 2020/3078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630748100)
 
 Davacı, 23/10/2007 tarihinde inşaatta çalıştığı sırada düşmesi üzerine davalı idareye bağlı Erzincan 13 Şubat Devlet Hastanesi acil servisine müracaat etmiş, burada yapılan tetkiklerin ardından sol tibia kırığı saptanmış, ancak bacağın şiş olması sebebiyle şişlik ininceye kadar yatarak takip edilmiş, şişliğin inmesinin ardından alçı uygulaması yapılarak 01/11/2007 tarihinde taburcu edilmiş, 09/11/2007 tarihinde aynı sağlık kuruluşuna ayak ve bacakta ağrı şikayetiyle tekrar başvurmuş, 15/11/2007 tarihinde ameliyata alınmış, 21/11/2007 tarihinde taburcu edilmiş, sonrasında sol bacakta ağrı, hareket kısıtlılığı, şişlik ve morarma şikayetleriyle muhtelif tarihlerde başvurduğu farklı sağlık kuruluşlarında venöz dolaşım bozukluğu tanılarıyla tedavi görmüş, 18/09/2009 tarihli Cumhuriyet Üniversitesi Sağlık Araştırma ve Uygulama Hastanesi Özürlü Sağlık Kurulu Raporunda davacının %55 oranında engelli olduğu belirtilmiş, davacı tarafından, ilk olarak 24/05/2010 tarihinde ...
 
@@ -136,9 +148,13 @@ Yukarıda özetlenen gerekçeyle davanın reddine ilişkin temyize konu ... İda
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/1803 E., 2020/1633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628922800)
+
 Hekim gözetiminde bizzat hekim tarafından yapılacak olan robotik fizik tedavi rehabilitasyon uygulamalarının sınırsız şekilde yapılmasının sağlık hizmetinin kalitesiz sunumuna neden olacağı, fizik tedavi uygulamalarının uzun zaman alması, hekimin bizzat bu tedavilere zaman ayırarak tedaviyi bizzat yönlendiren ve denetleyen kişi olması nedeniyle sınırlandırmaya gidilebileceği, robotik fizik tedavi uygulamalarının ağır nitelikteki travmalarda uygulandığı, diğer fizik tedavi uygulamaları ile kıyaslandığında nitelik olarak farklılık arz ettiği özel düzenlemelere tabi tutulabileceği, özel sağlık kuruluşlarında hastaların daha kaliteli hizmet alabilmesi için 15 hasta sayısının 8'e indirildiği, bunun nedeninin Sağlık Uygulama Tebliği'nin 2.4.4.F.3. maddesinin 1. fıkrasının (ç) bendinde yer alan; "Fiziksel tıp ve rehabilitasyon branşında ayaktan başvurularda özel sağlık hizmeti sunucuları için günlük muayene sınırı acil servis/polikliniğe başvurular hariç olmak üzere, sağlık hizmeti sunucusundaki sözleşme kapsamında çalışan hekimlerin çalışma saatlerinin 6 ile çarpılması ile bulunur. Her bir hekim için günlük muayene sayısı her halükarda 48’i geçemez." düzenlemesinin olduğu, …
 
 ## Danıştay 15. D. 2014/3146 E., 2019/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513690600)
 
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince verilen … tarih ve E:… K:...sayılı kararda; olaya ilişkin Adli Tıp ...
 
@@ -158,6 +174,8 @@ Maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 15. D. 2017/414 E., 2019/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478125600)
+
 Ceza yargılaması ile ilgili olarak Adlî Tıp Kurumundan alınan 09/05/2012 tarihli 1676 Karar numaralı raporda özetle; "Ölümün lokal anestezik madde toksisitesi ve gelişen komplikasyonlardan ileri geldiğinin, Anestezi Teknisyeni 'ın ameliyathanede serum bulunmaması üzerine açılmamış serumu depodan ya da bir başka ameliyathane odasından temin etmesi gerekirken, dinlenme odasında yer alan serumu getirmesinin tıbben uygun olmadığının, Anestezi Teknisyeni 'nin, içine Marcaine adlı ilacı koyarak hazırladığı serumların üzerine mutlaka etiketini yapıştırarak ilacın ne olduğu ve dozunu yazması ve denetimsiz bırakmaması gerektiği halde ameliyathane bölümünde dinlenme odası olarak kullanılan yere, üzerine etiket koymadan ilaçlı serumu denetimsiz olarak bırakmasının tıbben uygun olmadığı" belirtilmiştir.
 
 …
@@ -166,6 +184,8 @@ Ceza yargılaması ile ilgili olarak Adlî Tıp Kurumundan alınan 09/05/2012 ta
 
 ## Danıştay 15. D. 2017/1798 E., 2019/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478155600)
+
 Hastanın aynı gece saat 01:30'da tekrar rahatsızlanması ve ateşinin yükselmesi üzerine aynı hastanenin acil servisine götürüldüğü, burada daha önce de hastaya bakan Dr. tarafından, hastanın pediatrik grupta olduğu için Çocuk Acil Servisine götürülmesi gerektiğinin söylendiği, buradan da hastanın 13 yaş üstü olduğu için geri gönderildiği, hastaya müdahale edilmediği anlaşılmıştır.
 
 …
@@ -173,6 +193,8 @@ Hastanın aynı gece saat 01:30'da tekrar rahatsızlanması ve ateşinin yüksel
 Davalı ile davalı yanında müdahillerin temyiz istemlerinin kısmen reddi ile kararın diğer kısımlarının ONANMASINA …
 
 ## Danıştay 15. D. 2016/10078 E., 2018/8418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460864300)
 
 Davacılar tarafından mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
@@ -183,6 +205,8 @@ Bu durumda, İdare Mahkemesince öncelikle bebeğini doğumdan sonra taburcu edi
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2016/2055 E., 2018/8407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467075300)
 
 Davacı tarafından mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
@@ -195,6 +219,8 @@ Adli Tıp Raporunda, ameliyat sonrası davacıda gelişen şikayetlerin gösteri
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:...; K:... sayılı kararının manevi tazminat isteminin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 15. D. 2018/3251 E., 2018/8233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513948100)
 
 Davacılar tarafından, İdare Mahkemesi kararının hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -210,6 +236,8 @@ Açıklanan nedenlerle, davacıların temyiz istemlerinin kabulü ile ... İdare
 
 ## Danıştay 15. D. 2018/1892 E., 2018/7983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513753500)
+
 Davacılar tarafından, İdare Mahkemesi kararının hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -222,6 +250,8 @@ Açıklanan nedenlerle, davacıların temyiz istemlerinin kabulü ile .... İdar
 
 ## Danıştay 15. D. 2013/5966 E., 2018/7175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500021800)
+
 Davacı tarafından; Ek-1'de Sağlık Hizmet Sunucusunda çalışacak hekimlere ilişkin belgeler kısmında " Oda kayıt belgesi" ve "başka muayenehane veya sağlık kuruluşunda çalışıp çalışmadığına yönelik "oda onayına" yer verilmediği gerekçesiyle eksik düzenleme nedeniyle iptalinin istenildiği, sözleşmenin 2007 ve 2009 tarihli olanlarında oda onayının olduğunu, 2012 tarihli sözleşme ile kaldırıldığını, bunun yerine dava konusu halinde hekimlere personel çalışma belgesi (noter onaylı) düzenlemesine yer verildiğini, bu düzenleme ile odaların denetim yetkisinin kaldırılmaya çalışıldığı bu durumun Türk Tabipler Birliği Kanunu ve yargısal içtihatlara aykırı olduğu, gerekli denetim için oda kayıt belgesi veya onayın aranması gerektiği, hekimin odaya kaydının olduğuna dair belge aranmamasının kayıt yaptırmadan hekim çalışması sonucunu doğuracağı, ve bu hekimlerin deontoloji ve hekimlik mesleği etik kurallarına aykırı davranışlarının denetiminin de yapılamaması sonucu doğuracağı, dava konusu işlemdeki eksik düzenleme nedeniyle odanın bu yetkilerini kullanmasının engellendiği, iddia edilmektedir.
 
 …
@@ -229,6 +259,8 @@ Davacı tarafından; Ek-1'de Sağlık Hizmet Sunucusunda çalışacak hekimlere 
 .... Odası tarafından, yetki sınırları dahilindeki hekimlerin hangi sağlık kuruluşunda çalıştıklarının tespiti ve takip edilmelerini sağlamak amacıyla da söz konusu belgenin alınmasının zorunlu olduğu ileri sürülse de, hekimlerin çalışma müracaatlarına esas olmak üzere çalışmak istedikleri yeni sağlık kuruluşunu belirterek, alacakları bu belgeye istinaden görev yerlerinin sağlıklı olarak tespit etmenin mümkün olamayacağı, nitekim çalışma izni verilmeyen hekimler açısından bu durumun ortaya çıkacağı, ayrıca 6023 sayılı Kanun'un 5. maddesinin son fıkrası uyarınca, gerek hekimlerin ve gerekse bunları istihdam eden müesseselerin tayin, nakil, işten ayrılma ve benzeri değişiklikleri en geç 15 gün içerisinde ilgili tabip odasına bildirme mecburiyetinde oldukları da açıktır.
 
 ## Danıştay 15. D. 2013/9326 E., 2018/6067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480698400)
 
 Davacılar tarafından, anılan Mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -242,6 +274,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 15. D. 2014/84 E., 2018/5698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416294000)
+
 Adli Tıp Raporunda davacıda gelişen durumun kortizon uygulamalarının komplikasyonu olarak kabul edilmesi karşısında, idari eylemle zarar arasında nedensellik bağı kurulamadığından maddi tazminata hükmedilmesinin koşulları oluşmamakla birlikte, kortizon uygulamasından önce yan etkilerinin anlatılıp davacıya aylık kontrol önerilmesi gerektiği bilirkişi raporunda Romatoloji Anabilimdalı Başkanının da belirttiği gibi kortizonun 1 ay içerisinde bu yan etkiye başlayacağının bilindiği bu riski ilk tedaviyi veren nöroloji doktorunun hastaya belirterek takibinin sağlamasının gerektiği, bilirkişi raporunda görüşüne başvurulan Fiziksel Tıp ve Rehabilitasyon Anabilimdalında görevli hekim tarafından davacının yaşadığı aseptik femurbaşı nekrozunun kortizon kullanımın bağlı çok nadir görülen bir yan etki olduğu, bu arada ortaya çıkan bel ağrısı nedeniyle İnegöl Devlet Hastanesi fizik tedavi uzmanı hekim tarafından muayene edilen hastaya bel fıtığı konmuş ve buna uygun tedavi yapılmış olduğu, fizik tedavinin bu hastalığa neden olmayacağı, ve zarar vermeyeceği, daha sonraları hastaya çekilen MR'da bunu destekleyen bulgu olmadığı, bel ağrısı çeken her hastada bel fıtığı olmayabileceği, mekanik
 nitelikteki bel ağrılarına da fizik tedavi uygulanabileceği, hastada tümör, enfeksiyon enflamasyon bulunmadığı için fizik tedavi ile zarar oluşmayacağı, bu süreçte fizik tedavi uzmanının hastanın aseptik femurbaşı nekrozuna teşhis koyamamış olmasının bir eksiklik olduğunun beliritlidği hususları da dikkate alınırsa belirtilen bu eksikliklerin yürütülen sağlık hizmetinin gereği gibi işletilmediği konusunda davacıda endişe ve üzüntüye yol açacağından davacının manevi tazminat talebinin, manevi tazminatın zenginleşme aracı olamayacağı ilkesi de gözetilerek değerlendirilmesi gerekmektedir.
 
@@ -251,6 +285,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 15. D. 2013/10566 E., 2018/4519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416089600)
+
 İdare Mahkemesince; Adli Tıp Kurumu 3. Adli Tıp İhtisas Kurulunca düzenlenen 12.11.2012 gün ve 6895 sayılı bilirkişi raporundaki; kişi adına anestesi sonrası derlenme odasında tutulan kayıtlarda derlenme odasından çıkartılması için gereken şartların oluştuğunun görüldüğü, hastanın servise gönderilmesi için kullanılan skorlama sistemi ile gerekli puanı aldığı, bu durumda derlenme odasında yeteri kadar tutulduğunu kabul etmek gerektiği, kişide servise gönderilirken oluşan arrest tablosunun anestezi ve ameliyat sonrası oluşan bir komplikasyon olarak kabul etmek gerektiği, kişiye uygulanan anestezi, cerrahi ve oluşan komplikasyonun yönetiminin tıp kurallarına uygun olduğu yönündeki tespit üzerine davanın reddine karar verilmiş, davalı idare lehine 5.750,00 TL nisbi vekalet ücretine hükmedilmiştir.
 
 …
@@ -258,6 +294,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulüne, …. İdare Mahkemesinin … tarih ve E:….; K:…. sayılı kararının, reddedilen maddi tazminata ilişkin davalı idare lehine nisbi vekalet ücretine hükmedilmesine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 15. D. 2013/10821 E., 2018/4516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408269700)
 
 Davacı tarafından mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
@@ -271,6 +309,8 @@ Tüm bu unsurlar birlikte değerlendirildiğinde, dava konusu uyuşmazlığın �
 
 ## Danıştay 15. D. 2013/9100 E., 2018/4153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414355700)
+
 Davacılar tarafından mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
 …
@@ -282,6 +322,8 @@ Bu durumda, annede diabetin, yukarıda anılan bilirkişi raporunda omuz takılm
 Açıklanan nedenlerle, … İdare Mahkemesi'nin … tarih ve E:…; K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2015/10115 E., 2018/3875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413812600)
 
 15/02/2008 tarihli ve 26788 sayılı Resmî Gazete'de yayımlanan, Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin Geçici 4. maddesinde ise; "Güzellik ve estetik veya bu amaçla açılan merkezlerin ve ünitelerin uyumu" başlıklı bir geçiş maddesi düzenlenmiştir. Geçici 4. maddenin 1. fıkrasında; "(1) 39 uncu maddenin birinci fıkrasının (b) bendi ile yürürlükten kaldırılan Yönetmeliğe göre açılan merkezlerin ve ünitelerin uygunluk belgelerinin geçerlilik ve faaliyet süresi, 01/01/2010 tarihinde sona erer." kuralına, 4. fıkrasında ise "(4) 39 uncu maddenin birinci fıkrasının (b) bendi ile yürürlükten kaldırılan Yönetmelikte sayılan tıbbî işlemlerin tamamı, sertifika veya buna benzer yetki belgesine dayanılarak unvanlarda, “estetik” veya bu anlama gelecek herhangi bir ibare kullanılmaksızın tıp mesleğini icra yetkisi sahasına göre tabip veya uzman tabiplerin tıbbi uygulaması şeklinde yürütülür." kuralına yer verilmiştir.
 

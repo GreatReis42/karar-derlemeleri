@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/3340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159031700)
+
 Davacı vekili; müvekkilinin 14.08.2015 tarihinde geçirmiş olduğu trafik kazası sonucu bacağında oluşan kesiğin tedavisi amacıyla davalı Hastaneye başvurduğunu, hastanede o anda ortopedi uzmanı bulunmaması nedeniyle 2 saat oyalanarak hiçbir işlem yapılmadan beklediğini, sonradan gelen davalı doktor tarafından operasyona alındığını, 17.08.2015 tarihinde müvekkilinin bacağındaki sargıyı açan davalı doktorun bacağın haddinden fazla şiştiği, damarların kan akışını engellediği ve bu nedenle tekrar ameliyat edeceğini söylediğini, daha sonrasında ise müvekkilini ... Üniversitesi Tıp Fakültesi ...
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/3192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178892900)
+
 Davacılar vekili dava dilekçesinde; davacılardan ...'ın vücudunda sağlık sorunlarına neden olan yağların alınması ve burnundaki tıbbi sorunun tedavisi için davalılardan Dr. ...'nin özel muayenesine gittiğini ve ... tarafından muayene neticesinde ameliyat olması gerektiğinin bildirilmesi üzerine 28.07.2017 tarihinde ... Özel ...
 
 …
@@ -55,6 +59,8 @@ Ayrıca; olaydan önce Rusça, İngilizce ve Türkçe olmak üzere üç dil bild
 
 ## Yargıtay 3. HD 2025/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142226100)
+
 Davalı ... vekili; davacı ...'in "ROP" muayenelerinin zamanında yapıldığını, kendisinin herhangi bir kusuru bulunmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -67,6 +73,8 @@ olduğu, İlk Derece Mahkemesi kararının gerekçesinde dayanılan delillerle, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/11006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115070300)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 24.04.2020 tarihinde yaptığı trafik kazası sonucu araçta yolcu olarak bulunan müvekkilinin malul kaldığını, arabuluculuk anlaşması sonucu sigorta şirketi tarafından müvekkiline 104.120,00 TL sürekli iş göremezlik, geçici iş göremezlik tazminatı ve geçici bakıcı gideri ödemesi yapıldığını, tazminat ödemesi yapıldıktan sonra müvekkilinin geçirdiği ameliyat sonrası sürekli iş göremezlik oranında %4 artış olduğunu, artan maluliyet nedeniyle sigorta şirketine yapılan başvuruya red cevabı verildiğini belirterek fazlaya ait ve munzam zarardan kaynaklanan talep hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatı ile yargılama gideri olarak kabul edilecek olan vekalet harcı, vekalet pulu, komisyona başvuru ücreti, bilirkişi ücreti, adli tıp rapor ücreti ve takdir edilecek yol masrafının ve AAÜT madde 17/2 hükmü gereği vekalet ücretinin tam miktar üzerinden hesaplanarak davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 97.869,96 TL’ye yükseltmiştir.
 
@@ -85,6 +93,8 @@ nedeniyle 16.11.2021 tarihinde temerrüdün gerçekleştiği belirtilerek hükme
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101120800)
 
 Davacılar vekili dava dilekçesinde;
 24.08.2017 tarihinde müvekkillerinden ..., ... ve ...'ın davalı şirkete ait otobüste yolcu olarak bulunduğunu, sürücünün direksiyon hakimiyetini kaybetmesi sonucu tek taraflı trafik kazası meydana geldiğini, kazada 8 kişinin öldüğünü, 35 kişinin de yaralandığını, kaza neticesinde müvekkillerinden ...'ın çene kemiğinin kırıldığını, yüzünde sabit eser kaldığını, ...'in basit tıbbi müdahale ile giderilemeyecek derecede yaralandığını, ...'in ise çok ağır surette yaralandığını, uzun süre yoğun bakımda kaldığını, konuşma yeteneğini yitirdiğini, motor değerlerinin halen çok düşük olduğunu, epilepsi nöbetleri olduğunu, bakıcı olmaksızın yaşamasının mümkün olmadığını, bu süreçte müvekkillerinin yüksek miktarda harcama yaptığını, manevi zarara uğradığını, davacılardan ...'nın da annesinin bakımını üstlenip anne sevgi ve şefkatinden yoksun kalması nedeniyle büyük üzüntü yaşadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere müvekillerinin maddi zararları nedeniyle herbiri için şimdilik 1.000,00'er TL olmak üzere toplam 3.000,00 TL'nin ve manevi tazminat olarak ... için 50.000,00 TL, ... için 100.000,00 TL, ... için 100.000,00 TL ve ... için 600.000,00 TL'nin kaza tarihinden
@@ -105,6 +115,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2024/4285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125320900)
+
 Davacı vekili; müvekkilinin 19.09.2010 tarihinde davalı hastaneye başvurarak iki yıldır sürmekte olan bel ve sol bacak ağrısı nedeniyle tedavi olmak istediğini, yapılan tetkikler sonucu acil ameliyat olmasının önerildiğini ve ertesi gün ameliyata alındığını, ameliyattan sonraki gün iyi olduğu söylenerek çelik korse ile taburcu edildiğini ancak ağrılarının artarak devam etmesi üzerine tekrar hastaneye başvurduğunu ve yapılan tetkikler sonucu ilk ameliyatın başarısız olduğu anlaşıldığından 13.10.2010 tarihinde tekrar ameliyata alındığını, ameliyattan sonraki ikinci gün daha da ağırlaşarak yürümekte zorluk çekmeye başladığını, yapılan tetkikler sonucu ilk ameliyattan önce yarım santim olan omur açıklığının ikinci ameliyattan sonra iki santime çıktığının anlaşılması üzerine 15.10.2010 tarihinde üçüncü kez ameliyata alındığını, iyileşmemesine rağmen 29.10.2010 tarihinde hastaneden taburcu edildiğini, şiddetli ağrılarının devam etmesi üzerine davalıları aradığını ve kendisine 6 ay sonra düzeleceğinin ve günde iki kez ağrı kesici ve B12 vitamini içmesinin söylendiğini, bunlara rağmen iyileşmeyen müvekkilinin Irak'ta gitmiş olduğu hastanelerde yapılan tetkikler sonucu ameliyatının
 başarısız olduğunun anlaşıldığı, Maslak ...
 
@@ -123,6 +135,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/4227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109147300)
+
 Yargıtay (kapatılan) 13. Hukuk Dairesinin 28.06.2016 tarihli ve 2015/12242 E., 2016/15688 K. sayılı kararıyla; "Dosya kapsamı incelendiğinde, mahkemece maddi tazminatın hesaplanması için bilirkişi raporu alındığı görülmektedir. 6100 sayılı HMK’nın 266. maddesine göre, Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Aynı Kanun’un 267. maddesi uyarınca, Mahkeme, bilirkişi olarak, yalnızca bir kişiyi görevlendirebilir. Ancak, gerekçesi açıkça gösterilmek suretiyle, tek sayıda, birden fazla kişiden oluşacak bir kurulun bilirkişi olarak görevlendirilmesi de mümkündür. Uyuşmazlığın çözümünde, bilimsel teknik inceleme gerektiği açıktır. Ne var ki mahkemece, bir adli tıp uzmanı ve bir hukukçu bilirkişi heyetinden rapor alınarak hüküm kurulmuştur. Bilirkişi raporunda, davalının itirazları karşılanmamıştır. Yetersiz bilirkişi raporu esas alınarak hüküm kurulamaz.
 Davalının itirazları da gözetilmek suretiyle, konusunda uzman üç kişilik aralarında aktüerya, tıbbi bilirkişi ve davaya konu olay ile ilgili uzmanlığı bulunan bilirkişilerden teşekkül eden yeni bir bilirkişi heyeti oluşturularak, bu heyetin hazırlayacağı, taraf, mahkeme ve Yargıtay denetimine elverişli rapor sonucuna uygun karar verilmesi gerekirken yazılı şekilde eksik inceleme ve yetersiz bilirkişi raporu ile hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir." gerekçesiyle karar bozulmuş, davacılar vekili ve davalı ... vekili tarafından karar düzeltme isteminde bulunulmuş, Yargıtay (kapatılan) 13. Hukuk Dairesinin 07.02.2018 tarihli ve 2016/26939 E., 2018/1413 K. sayılı kararıyla karar düzeltme istemlerinin reddine karar verilmiştir.
 
@@ -131,6 +145,8 @@ Davalının itirazları da gözetilmek suretiyle, konusunda uzman üç kişilik 
 davada davalılar vekilleri temyiz isteminde bulunmuşlar ve maddi tazminat hesabının hatalı olduğu, bozma sonrası tazminat hesabına yönelik hiçbir itirazlarının incelenmediği de belirtilmek suretiyle kararın bozulmasını istemişlerdir. Yargıtay (kapatılan) 13. Hukuk Dairesinin 28.06.2016 tarihli ve 2015/12242 E., 2016/15688 K. sayılı ilamında, " Davalının itirazları da gözetilmek suretiyle, konusunda uzman üç kişilik aralarında aktüerya, tıbbi bilirkişi ve davaya konu olay ile ilgili uzmanlığı bulunan bilirkişilerden teşekkül eden yeni bir bilirkişi heyeti oluşturularak, bu heyetin hazırlayacağı, taraf, mahkeme ve Yargıtay denetimine elverişli rapor sonucuna uygun karar verilmesi gerekirken yazılı şekilde eksik inceleme ve yetersiz bilirkişi raporu ile hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir." gerekçesiyle karar bozulmuştur. Mahkemece bozma ilamına uyulduktan sonra, bozma kapsamı dışına çıkılarak yeniden kusur incelemesi yapılmış ve neticede asıl ve birleşen davanın reddine karar verilmiş ise de davacı taraf yararına oluşan usuli müktesep hak gözetilmemiştir. Hal böyle olunca davalılar vekillerinin karar düzeltme taleplerinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2024/4061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114359700)
 
 Davacı vekili; müvekkilinin 2016 yılında davalı hastanedeki KBB servisine müracaat ettiğini, bu servisin müvekkilini davalı doktorun bulunduğu beyin ve sinir cerrahisi servisine sevk ettiğini, davalı hekimin müvekkiline boyun fıtığı teşhisi koyduğunu ve ameliyata ikna ettiğini, müvekkilinin ameliyatın riskleri ve olası sonuçları hakkında bilgilendirilmediğini, yapılan ilk ameliyattan sonra şiddetli ağrılarının devam etmesi üzerine üç ameliyat daha geçirdiğini, omurgasına plak ve vidalar takıldığını, yapılan işlemlerin tıp bilimi kurallarına ve etiğe aykırı olduğunu, davalıların kusurlu olduklarını ileri sürerek; şimdilik 1.000,00 TL iş göremezlik tazminatının, 1.000,00 TL tedavi giderinin, 500,00 TL kazanç kaybının, 200,00 TL bakıcı giderinin ve 70.000,00 TL manevi tazminatın ilk ameliyat tarihinden itibaren işleyen yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 22.11.2022 tarihli ıslah dilekçesi ile maddi tazminat talebini toplam 160.468,27 TL'ye yükseltmiştir.
 
@@ -149,6 +165,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 
 ## Yargıtay 3. HD 2024/3590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107659700)
+
 Davacı vekili; müvekkillerinin çocuğu olan davacı ...'ın 22.09.2013 tarihinde davalı şirkete ait Hastanede 28 haftalık ve 1.500 gr olarak dünyaya geldiğini, 80 gün küvezde kaldığını, 09.12.2013 tarihinde taburcu olurken ... bebeğin sağlıklı olduğu bilgisinin verildiğini ve bebeğin hastanede kaldığı süre boyunca herhangi bir şekilde göz muayenesinin yapılmadığını, 20.12.2013 tarihinde yapılan göz muayenesinde göz iltihabı teşhisi konularak evlerine gönderildiklerini, ... Üniversitesi Hastanesinin önerisi ile 25.12.2013 tarihinde ...
 
 …
@@ -166,6 +184,8 @@ yaşına kadar efor tazminatı olarak hesaplanmasında ve görme yetisi kaybı n
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062235200)
 
 Davalılar vekilleri asıl ve birleşen davada kendilerine yüklenebilecek bir kusur bulunmadığını savunarak davanın reddini dilemişlerdir.
 

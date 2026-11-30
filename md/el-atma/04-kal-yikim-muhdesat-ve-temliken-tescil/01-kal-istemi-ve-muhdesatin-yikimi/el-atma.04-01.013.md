@@ -60,7 +60,7 @@ Davacılar, kayden maliki bulundukları ..parsel sayılı taşınmazı komşu pa
 
 Davalı, ..no’lu parselde babasının haricen kendisine verdiği yere iyiniyetle yapılandığını, yanlışlığın kadastro tespitinden kaynaklandığını ileri sürüp uygun bedel karşılığında evin ve seranın bulunduğu taşınmazın tapusunun iptali ile adına tescilini istemiş, asıl davanın reddini savunmuştur.
 
-Mahkemece, davacı M...Gidiş’in açtığı davanın HUMK 409/5 maddesi gereğince Açılmamış Sayılmasına, birleşen dosyada davacı M...T..’ın açtığı davanın reddine, davacı H.. I..’ın açtığı davada, davalının davacılara ait taşınmaza elatmasının keşfen sabit olduğu, evin yıktırılmasından aşırı zarar doğacağı ve davacının da binayı mülk edinmeye razı olmadığı gerekçeleriyle elatmanın önlenmesi ve seranın yıkımı isteğinin kabulüne, evin yıkımı talebinin reddine karar verilmiştir.
+Mahkemece, davacı ...’in açtığı davanın HUMK 409/5 maddesi gereğince Açılmamış Sayılmasına, birleşen dosyada davacı M...T..’ın açtığı davanın reddine, davacı H.. I..’ın açtığı davada, davalının davacılara ait taşınmaza elatmasının keşfen sabit olduğu, evin yıktırılmasından aşırı zarar doğacağı ve davacının da binayı mülk edinmeye razı olmadığı gerekçeleriyle elatmanın önlenmesi ve seranın yıkımı isteğinin kabulüne, evin yıkımı talebinin reddine karar verilmiştir.
 
 …
 

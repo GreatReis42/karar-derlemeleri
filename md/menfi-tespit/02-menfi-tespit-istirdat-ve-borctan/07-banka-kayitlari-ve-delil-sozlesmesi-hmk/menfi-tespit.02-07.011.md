@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182234600)
+
 Davacı vekili dava dilekçesinde özetle; davalının dava dışı asıl borçlu ... ... Ltd. Şti ile aralarında akdedilen sözleşmelerle müvekkilinin bir ilgisinin bulunmadığını, davalının bu sözleşmelere dayanarak müvekkili aleyhine icra takibi başlattığını, sözleşmelerde müvekkilinin kefalet imzası da bulunmadığını, müvekkiline ait olduğu iddia edilen herhangi bir imza varsa bu imzaların müvekkiline ait olup olmadığının tespit edilmesi gerektiğini, dava dışı asıl borçluya hesap kat ihtarı tebliğ edilmeden kefile müracaat edilemeyeceği gerekçesiyle sözleşmelerde kefil olan dava dışı ... hakkındaki itirazın iptali davasının reddedildiğini belirterek müvekkilinin icra takibi nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -56,6 +58,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 14. HD 2025/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160533200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda davalı tarafından davacı aleyhine İstanbul ... İcra Dairesi'nin ... takip sayılı icra dosyası ile 30.000 TL bedelli 31.08.2020 keşide tarihli çek nedeni ile toplam 30.771,70 TL alacak için kambiyo senetlerine mahsus haciz yolu ile takibe başlandığı, davacı borçlu tarafından dava konusu çekin aralarında ki ticari ilişki kapsamında avans olarak verildiği 3.972 TL dışında kalan kısım için davalı yana borçlarının bulunmadığı iddia edilerek eldeki dava açılmış, yargılama sırasında davalı vekiline yapılan ödemelerle eldeki davanın istirdat davasına dönüştüğü anlaşılmıştır.
 
 …
@@ -70,6 +74,8 @@ Takipten sonra yapılan ödemelerin menfi tespitte dikkate alınamayacağı bu �
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Sakarya BAM 7. HD 2025/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155672900)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından müvekkilinin de içinde olduğu 6 kişiye karşı 04/02/2022 tarihinde ilamsız takip başlatıldığını, ödeme emrinin müvekkiline 15/02/2022 tarihinde tebliğ edildiğini, müvekkilinin dava dışı Özel Kocaeli Akademi Sosyal Hizmetler ve Eğitim İşletmeleri Tic.
 
@@ -93,6 +99,8 @@ Taraflarca ibraz edilen deliller dosyamız arasına konulmuş, bankacı bilirki�
 
 ## Adana BAM 9. HD 2025/986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149806300)
+
 İlk Derece Mahkemesi kararında özetle; "... Mahkememizce yapılan yargılama neticesinde; ....
 
 …
@@ -109,6 +117,8 @@ Somut olayda, Mahkemece mali müşavir bilirkişiden alınan 30.01.2020 tarihli 
 
 ## İstanbul BAM 13. HD 2025/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160337300)
+
 Yapılan incelemede, davacının banka kayıtlarına göre, dava dışı ...'ya kefil olduğu, ayrıca ... ve ... ile birlikte senet borçlusu bulunduğu:Anlaşmazlık halinde, sözleşmelerin 6.1 md. uyarınca hanka defter ve kayıtları HMK 193. Md. uyarınca geçerli, bağlayıcı ve kesin delil kabul edildiği; Ancak;7.1) Davacı yanın sadece 24.07.2013 tarihinde kullandırdan krediden sorumlu olduğu değerlendirildiğinde, takip tarihi itibariyle, davacının sorumlu olduğu borç miktarının alternatifli olarak aşağıda gösterildiği: a) % 23,40 Temerrüt faizinden: Asıl Alacak Faiz Gider Ver. Toplam (TL) 30.309,88 2.764,77 138,24 33.212,89 …
 
 …
@@ -116,6 +126,8 @@ Yapılan incelemede, davacının banka kayıtlarına göre, dava dışı ...'ya 
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168039600)
 
 Mahkemece; dava konusu genel kredi sözleşmesi kapsamında davacının kefaletine ilişkin yazı ve rakamların kendi el yazısı olmadığına dair iddiaya ilişkin toplanan bilgi, belgeler ve alınan bilirkişi raporu kapsamında sözleşme kapsamında kefilin, sorumlu olduğu azamî miktarın, kefalet tarihinin ve müteselsil ifadesinin kendi el yazısı olduğu anlaşılmakla kefaletin geçerli olduğu sonucuna varılarak davanın reddine karar verilmiştir.
 
@@ -132,6 +144,8 @@ Somut olayda genel kredi sözleşmelerinde takibe dayanak bonoya herhangi bir at
 Ankara 11. Asliye Ticaret Mahkemesi'nin 23/09/2022 tarih , 2021/277 Esas 2022/652 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2025/942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131110300)
 
 TL için takip 11.08.2021 tarihinden itibaren 3095 Sayılı yasanın 2/2 maddesine uygun olarak %16,75 ve değişen oranlarda ticari avans faizi ve faizin %18 KDV ile birlikte talep edilebileceği belirlenmekle,bilirkişi raporunun taraf,mahkeme ve Yargıtay denetimine elverişli olduğu anlaşılmıştır.Bu durumda kaçak tespit tutanaklarının, kaçak elektrik kullanan suç failini açıkça belirtir ve doğru tespitlere yönelik düzenlenmesi halinde bundan sonra değerlendirilebilecektir.6100 sayılı Hukuk Muhakemeleri Kanunu'nun 204. maddesinin ikinci fıkrası uyarınca; "İlgililerin beyanına dayanılarak noterlerin tasdik ettikleri senetlerle diğer yetkili memurların görevleri içinde usulüne uygun olarak düzenledikleri belgeler, aksi ispatlanıncaya kadar kesin delil sayılırlar." Özel hukuk tüzel kişisi olan şirkette hizmet akdiyle çalışan görevliler tarafından düzenlenen kaçak tespit tutanaklarının, 6100 sayılı Kanun'un 204 üncü maddesinin ikinci fıkrasında sayılan belgelerden olmadığı tartışmasızdır. Eş söyleyişle, kaçak elektrik tutanağı, aksi sabit oluncaya kadar geçerli belgelerden değildir ( Y.3.HD 2021/4894 E., 2021/10580 K.; 2022/8164 E-2023/954 sayılı ilamları da aynı yöndedir.).
 Somut olayda, özel hukuk tüzel kişisi olan şirket tarafından düzenlenen kaçak elektrik tespit tutanağı ve bu tutanağa dayalı tahakkuk ettirilen faturalar nedeniyle takibe konu kaçak tahakkuka dair alacağın davalı-birleşen davada davacı ... tarafça ispatlanamadığı,sayaca müdahale yapıldığı da ispatlanamadığı gibi ayrıca elektriğin kesildiği sonrasında ise asıl davada davacı-birleşen dosya davalısı ... Tekstil ..şirketince açıldığı da ispatlanamadığından normal tüketim hesabına göre elektrik tüketimi hesabı yapılmasında aykırılık bulunmamaktadır. Mahkemenin kararı usul ve hukuka uygun bulunmuştur. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre asıl ve birleşen dava yönünden davalı-birleşen davada davacı ...'ın istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
@@ -174,6 +188,8 @@ Davacılar vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusu
 
 ## İstanbul BAM 44. HD 2025/895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150605100)
+
 …
 
 : İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava davacının davaya konu 4 adet toplamda 2.232.000 TL tutarlı çekler nedeniyle davalıya borçlu olmadığının tespiti ve yargılama sonuna kadar dava konusu çeklerin ödenmemesi yönünde tedbir talebiyle açıldığı, mahkemenin 25/03/2025 tarihli ara kararıyla ihtiyati tedbir isteminin reddine karar verildiği, davacı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır.
@@ -183,6 +199,8 @@ Mahkemenin 12/03/2025 tarihli duruşma ara kararıyla, asıl dava yönünden rap
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 25.03.2025 tarih ve 2023/539 E. Sayılı ara kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147845700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının sahtelik iddiasına dayanmasına karşın, alınan imza incelemesine ilişkin rapora göre bono üzerinde yer alan imzanın davacının eli ürünü olduğu, davaya ve takibe konu bono üzerinde "malen" kaydı yer alması nedeniyle ispat yükünün davacıda olup bu hususta herhangi bir delil de ibraz edemediği, bu itibarla davaya konu senet üzerindeki imzanın davacıya ait olması, davacının davasını ispata yarar bir delil ibraz edememiş olması birlikte değerlendirildiğinde davacının davasının reddine, yargılama esnasında icra dosyasının tedbiren durdurulması yönünde bir karar verilmemiş olmakla davalı alacaklının uğramış olduğu bir zarar bulunmadığından davalının tazminat talebinin reddine karar verilmiştir.
 
@@ -195,6 +213,8 @@ Somut olayda, davalı tarafından davacı aleyhine Karşıyaka 3. İcra Müdürl
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2025/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170613700)
 
 Davacı vekili, müvekkilinin, kreş, okul ve okul öncesi eğitim için gerekli olan tüm araç ve gereçleri satan imalatını yapan bir firma olduğunu, davalı taraf ile, yine davalı firmanın işletmesine yapılacak olan mobilya vb. işlerin yapılması için aralarında sözlü anlaşma yaptıklarını, davalı yanın müvekkili şirketten fiyat teklifi istediğini ve müvekkilinin de fiyat listesini sunduğunu ve anlaşmanın sağlandığını, davalı yana mal verildiğini ancak bu malların bedellerinin bir kısmının müvekkiline ödenmediğini, yapılan işin bedeli olan 20.11.2017 tarih 015604 sıra no.lu faturanın kesilerek davalı şirkete kargo ile gönderildiğini, 05.12.2017 tarihinde tebliğ edildiğini, verilen mal ve imalatların toplam bedelinin 248.441,34 TL olduğunu, davalı yanın bu miktarların bir kısmını 15.07.2017 tarihli 4.000,00 TL'lik, 15.08.2017 tarihli 1.500,00 TL'lik senet, 28.07.2017 tarihli 9.097,20 TL, 30.09.2017 tarihli 17.995,00 TL'lik çek, 29.07.2017tarihli 20.000,00 TL'lik çek, 26.07.2017 tarihli ...
 
@@ -223,6 +243,8 @@ a-Takip ve davaya konu bononun teminat bonosu olup olmadığı hususunun değerl
 2-6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince Antalya 3.Asliye Ticaret Mahkemesi'nin 15/12/2021 tarihli ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139515300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davanın icra takibine konu bonodan dolayı borçlu olmadığının tespiti istemine ilişkin olduğu, menfi tespit davalarında ispat yükü kural olarak alacaklıda olduğunu, ancak kambiyo senetleri sebepten mücerret olduğundan borçlu olunmadığının ispat yükümlülüğü davacı borçluya ait olup, borçlu bononun tarafların iradesi dışında düzenlendiğini veya teminat bonosu olduğunu yazılı delil ile ispatlaması gerektiği (Yargıtay 11.
 

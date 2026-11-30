@@ -222,7 +222,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878902200)
 
-Davacı vekili dava dilekçesinde, müvekkilinin de bağımsız bölüm maliki olduğu anataşınmazın çatısına AVEA İletişim Hizmetleri A.Ş. tarafından baz istasyonu kurulduğunu, bu tesisatın kurulması için davalı şirketin diğer davalı yönetici Nusret Şenalp ile kira sözleşmesi imzaladığını, kendilerinin baz istasyonunun kurulmasına onaylarının bulunmadığını ileri sürerek haksız elatmanın önlenmesini, kurulan tesisin kal'i ni istemiş mahkemece davanın kabulüne karar verilmiştir.
+Davacı vekili dava dilekçesinde, müvekkilinin de bağımsız bölüm maliki olduğu anataşınmazın çatısına AVEA İletişim Hizmetleri A.Ş. tarafından baz istasyonu kurulduğunu, bu tesisatın kurulması için davalı şirketin diğer davalı yönetici ... ile kira sözleşmesi imzaladığını, kendilerinin baz istasyonunun kurulmasına onaylarının bulunmadığını ileri sürerek haksız elatmanın önlenmesini, kurulan tesisin kal'i ni istemiş mahkemece davanın kabulüne karar verilmiştir.
 
 …
 

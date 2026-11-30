@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2019/5579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560644000)
+
 Davacı vekili, dava dışı ... ile davalı arasındaki cari hesaptan doğan 130.428,00 TL alacağın tahsili amacıyla davalı hakkından başlatılan icra takibinden kaynaklanan alacağın davacıya temlik edildiğini, yapılan takibe davalı tarafından itiraz edildiğini ileri sürerek itirazın iptali ile davalı aleyhine % 20 oranından az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, icra takibine konu edilen cari hesap ekstresinin davalıya ihbar yada ihtarla gönderilmediğini, dolayısıyla borcun doğduğunun ve muaccel hale geldiğinin ispatlanması gerekeceğini, ayrıca davacının borcun sebebi olarak cari hesap ekstresi olarak isimlendirdiği muavin defter çıktısını dayanak gösterdiğini, bu çıktının hiçbir resmi yönü ve bağlayıcılığı bulunmadığını, davacının kendi edimlerini yerine getirdiğini ispatla mükellef olduğunu savunarak davanın reddi ile % 20 oranında kötüniyet tazminatının davacıdan tahsiline karar verilmesini istemiştir.
@@ -34,6 +36,8 @@ Mahkemece, toplanan deliller ve yapılan yargılama sonucunda, akdi ilişkiyi ka
 
 ## Yargıtay 19. HD 2019/5366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560577800)
+
 Davalı vekili, davalı şirketin merkezinin Ankara olduğunu, icra takibinde Ankara icra dairelerinin yetkili olduğunu, taraflar arasındaki distribütörlük anlaşmasının süresinin dolduğunu, takibe konu fatura nedeniyle davacının TTK’nın 21/2. maddesindeki karineden faydalanamayacağını, ticari defterlerin incelenmesi halinde alacak iddiasının haksızlığının ortaya çıkacağını savunarak davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporuna göre, davalı ile davacı arasında ticari ilişki bulunduğu, davalı tarafın kesilen son faturalar nedeniyle yapması gereken 10.203,34 TL ödemeyi yapmamış olduğu, açılan icra takibine haksız olarak itiraz edildiği, distribütörlük sözleşmelerinin yazılı şekilde yapılmasına yönelik bir zorunluluk olmadığı, taraflar arasında süregelen bir cari hesap ilişkisi olduğu, davacının takip tarihi itibariyle 10.203,34 TL alacaklı olduğu gerekçesiyle davanın kabulü ile asıl alacağın % 20’si oranında icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilinin temyizi üzerine Dairemizin 2016/14170 esas ve 2017/4672 karar sayılı ve 07.06.2017 tarihli ilamında “Dava, faturadan kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir. Davalı borçlu icra müdürlüğünün yetkisine itirazda bulunmuştur. Mahkemece öncelikli olarak itirazın iptali davasında dava şartı mahiyetinde icra müdürlüğünün yetkisine yapılan itiraz konusunda karar verilmesi gerekir.
@@ -44,6 +48,8 @@ Mahkemece yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporu
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2019/5333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565795600)
 
 Davacı vekili, taraflar arasındaki ticari ilişkiden kaynaklanan alacağın tahsili için başlattığı takibin davalının itirazı üzerine durduğunu, 31/10/2014 tarihli mutabakat formu ile davacının alacağının sabit olduğunu ileri sürerek itirazın iptali ile takibin devamına ve %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -57,6 +63,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2019/3068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516695700)
+
 Mahkemece asıl dosyadan 16.10.2012 tarihinde 19.840,18 TL üzerinden davanın kısmen kabul, kısmen reddine yönelik olarak verilen hüküm taraf vekillerince temyiz edilmiş, Dairemizin 07.05.2015 gün, 2014/9545 E.-2015/6803 K. sayılı ilamı ile hükmün gerekçesiz olması nedeniyle bozulmasına, bozma nedenine göre taraf vekillerinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına karar verilmiş, mahkemece bozma ilamına uyulmuştur.
 
 …
@@ -67,6 +75,8 @@ Asıl ve birleşen davalar, cari hesap alacaklarına dayalı olarak başlatılan
 SONUÇ: Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/2477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519570800)
 
 Davalı vekili, davalının takipten önce temerrüde düşürülmediği için takipte faiz talep edilemeyeceğini, ayrıca davacının aynı faturalar ile daha önce de icra takibi yaptığını, bu takibe itirazın iptaline dair yargılamanın da Devrek Asliye Hukuk Mahkemesi’nin 2011/50 Esas nolu dosyasında devam ettiğini, bu şekilde mükerrer tahsilat yapılmaya çalışıldığını savunarak davanın reddini istemiştir.
 
@@ -81,6 +91,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme istem
 
 ## Yargıtay 20. HD 2019/1868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493212600)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -88,6 +100,8 @@ Dava, itirazın iptali istemine ilişkindir.
 ... 1. Asliye Ticaret Mahkemesince ise, itirazın iptali davası devam ederken iflas kararı verilmiş ise mahkeme yetkisizlik kararı veremez, davaya kayıt kabul davası olarak devam eder. İflas kararı verildikten sonra açılan Kayıt Kabul davalarında iflas kararının verildiği yani şirketin ticaret siciline kayıtlı olduğu yer mahkemeleri İİK'nın 235. maddesine göre kesin yetkilidir. Mahkememize yetkisizlikle gönderilen dosyada dava açıldığı tarihte davalılar henüz iflas etmedikleri için henüz bir sıra cetveli de iflas masası da iflas masasına başvuru da yoktur. Ticaret mahkemesinin dosyası Kayıt Kabul davası olarak devam edecektir. İflas kararının bozulması halinde ilgili mahkeme bu davaya yine itirazın iptali olarak devam edecektir. Oysa İİK'nın 235. maddesine göre açılan kayıt kabul davası iflas masasına karşı açılır, iflas masasına alacak başvurusunda bulunulur ve red halinde 15 gün içinde iflas masasının ve dolayısıyla iflas kararını veren Ticaret Mahkemelerinin bulunduğu yerde sıra cetveline itiraz davası olarak bakılacağı gerekçesiyle karşı yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 23. HD 2019/1251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499300400)
 
 Davalı vekili; davanın reddini savunmuştur.
 
@@ -103,6 +117,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2019/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513956200)
+
 Davacı vekili, davalı ile davacı arasında 04.02.2010 tarihinden beri süregelen ticari ilişki kapsamında davalıya ürünlerin USD üzerinden satıldığını ileri sürerek, kur farkı faturasının tahsili için yapılan ilamsız icra takibine vaki itirazın iptali ile takibin devamına, %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -117,6 +133,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2019/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500413800)
+
 Davacı vekili, davacının faturaya dayalı alacağının tahsili amacıyla başlattığı icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına ve %20 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
 …
@@ -129,6 +147,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/13448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467952500)
+
 Alacaklı tarafından 41.547,85 Euro asıl alacak ve işlemiş faizinin tahsili talebiyle faturaya dayalı olarak genel haciz yolu ile ilamsız icra takibi başlatıldığı, borçlunun borca ve faize itiraz ettiği, alacaklının takibin devamının sağlanması amacıyla itirazın iptali davası açtığı, ... 1. Asliye Ticaret Mahkemesi’nin 14.12.2010 T. ve 2008/401 E.- 2010/940 K. sayılı ilamıyla” 1-Davanın kısmen kabulüne, 2-Davalı borçlunun 2008/1295 Esas sayılı dosyasına yaptığı itirazın asıl alacak bölümü olan 41.547,85 EURO'luk kısmı için iptaline, takibin bu miktar üzerinden devamına” karar verildiği, borçlunun icra müdürlüğüne başvurarak, itirazın iptali ilamını tehiri icra talepli olarak temyiz ettiklerini belirterek, teminat sunabilmek için teminat miktarının takdirini talep etmesi üzerine, icra müdürlüğünce 23.03.2011 tarihinde dosya hesabı yapıldığı, borçlunun 23.03.2011 tarihli dosya hesabına ilişkin işlemin iptalini talep ederek şikayet yoluyla icra mahkemesine başvurduğu, icra mahkemesince, şikayetin kabulü ile;
 Kartal 2.İcra Müdürlüğünün 2008/1295 Esas sayılı dosyasının 23.03.2011 tarihi itibariyle dosya borcu hesabı toplamının 114.903,48 TL olduğunun tespitine, buna aykırı olarak yapılan icra müdürlüğü işleminin iptaline karar verildiği, Dairemizin 27.12.2012 T. ve 2012/25605 E.- 2012/40370 K. sayılı ilamıyla “...borçlunun talebi ile bağlı kalınarak, icra müdürlüğünce yapılan dosya hesabında ... 1. Asliye Ticaret Mahkemesi'nin 2008/401E.-2010/940K. sayılı itirazın iptali hakkındaki ilamı gereğince asıl alacağa faiz işletilmesinin ilama aykırı olup olmadığının tespit edilip, bu hususta bir karar verilmesi ile yetinilmesi gerekirken, talep aşılarak borçlunun icra müdürlüğünce hesaplanan diğer alacak kalemleri ile ilgili bir şikayeti de bulunmadığı halde, 23.03.2011 tarihi itibariyle tüm dosya borcu ile ilgili bilirkişi incelemesi yaptırılarak yazılı şekilde hüküm tesisi isabetsiz ...” gerekçesiyle icra mahkemesi kararının bozulduğu, icra mahkemesince bozma ilamına uyulduktan sonra 12.12.2017 tarihinde “Şikayetin Kabulüne, Kapatılan Kartal 2.
 İcra Müdürlüğünün 2008/1295 E sayılı dosyasında icra emrinin asıl alacağa faiz işletilmeden düzenlenmesine, “ karar verildiği, icra mahkemesi kararının alacaklı tarafından temyiz edildiği anlaşılmaktadır.
@@ -138,6 +158,8 @@ Kartal 2.İcra Müdürlüğünün 2008/1295 Esas sayılı dosyasının 23.03.201
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2018/8173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465794800)
 
 Davacı, davalı şirket ve yöneticisine avukat olarak hizmet ettiğini, ücretlerinin ödenmemesi nedeniyle haklı olarak istifa ettiğini, sözleşmenin 1.ve 2. maddesinde ücretin hesaplanmasına ve dosya bazında kararlaştırılan vekalet ücretlerine ilişkin hüküm olduğunu, ancak davalıların sorumlu oldukları vekalet ücretlerini ve masrafları ödemediklerini, bu nedenle ... ... 11. İcra Müdürlüğü’nün 2013/18320 E. sayılı dosyasında icra takibi yaptığını, davalıların itiraz ettiklerini belirterek itirazın iptaline, takibin devamına, ve ayrıca davalıların ...
 
@@ -161,6 +183,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ve davalıların sair
 
 ## Yargıtay 19. HD 2018/6543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468565800)
+
 Mahkemece yapılan yargılama neticesinde,taraflar arasında orman ürünleri alımı ve satımı hususunda ticari ilişki bulunduğu, davacı-karşı davalı tarafın davalı-karşı davacı tarafa teslim ettiği orman ürünlerine ilişkin takip konusu 9 adet fatura kestiği ve kesilen bu faturaların her iki tarafında ticari defterlerinde kayıtlı olduğu, taraf defterlerinin birbirini doğruladığı,davacı-karşı davalı defterlerine göre 35.355,92 TL fatura bedelinin 11.826,22 TL sinin peşin satış,23.529,70 TL sinin vadeli satış olarak kayıtlı olduğu,davalı-karşı davacı tarafından takip dayanağı faturalara konu malların tesliminin kabul edildiği, fatura bedellerinin ödendiğinin ispat yükünün davalı-karşı davacıda olduğu, davacı - karşı davalı tarafından, davalı-karşı davacı tarafından takip konusu faturalar karşılığı 12.500 TL bedelli çek ile ödeme yapıldığı kabul edildiğinden 35.355,92 TL davacı alacağından 12.500 TL çek bedelinin mahsubu ile davacı-karşı davalı alacağı 22.855,92 TL alacaklı olduğu gerekçesiyle asıl davanın bu miktar yönünden kısmen kabulüne, ispatlanamayan karşı davanın reddine dair karar verilmiş hüküm davalı-karşı davacı tarafından temyiz edilmiştir.
 
 Dava faturaya dayalı ilamsız takibe ilişkin itirazın iptali davasıdır .Davalı savunmasında takip dayanağı faturadaki malların bedelini 15 adet çek ile ödediğini ve fazla ödeme nedeniyle karşı davada davacıdan alacaklı olduğunu belirtmiştir. İtirazın iptali davaları takibe sıkı sıkıya bağlı davalardandır. Dava konusu takip faturaya davalı takiptir. Davalının çeklerle yaptığı ödemelere davacının bir itirazı olmayıp bu ödemelerin takip konusu faturalara ilişkin olmadığını ileri sürmüştür. Bu durumda asıl davanın çözümlenmesi için takip konusu fatura tarihlerinden sonra keşide edilmiş çeklerin bu faturalara ilişkin ödeme olduğunun kabul edilip, davacının takibe koyduğu faturalarla bu çeklerle ödenmemiş kısmı için itirazın iptaline karar vermek gerekir.
@@ -171,6 +195,8 @@ SONUÇ: Yukarıdaki gerekçelerle hükmün davalı-karşı davacı yararına BOZ
 …
 
 ## Yargıtay 19. HD 2018/5635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461451400)
 
 Davacı vekili, müvekkilinin davalıya mal satıp teslim ettiğini, ancak satış bedelinin davalı tarafından ödenmediğini, hakkında başlatılan ilamsız icra takibine de davalının itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve % 20 oranında icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -188,6 +214,8 @@ Asliye Hukuk Mahkemesi’nde itirazın iptali davası açıldığı, mahkemenin 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/4783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462752200)
 
 Mahkemece, taraflar arasındaki bayilik sözleşmesi gereği davacı-birleşen dosya davalısı Üçel…Ltd. Şti.’nin elinde kalan malları, davalı-birleşen dosya davacısı Yataş…A.Ş.’ne iade ettiği, iade karşılığı fatura düzenlendiği, fatura bedellerinin normal değerlere göre daha düşük olduğu, Yataş’ın iddia ve savunmalarını usulüne uygun delillerle ispat edemediği, Üçel…Ltd.
 

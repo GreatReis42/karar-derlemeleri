@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2015/4291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152810900)
+
 Davacı vekili; davacı ve davalının bir süre birlikte yaşadıklarını, davacının ayrılacağını söylemesi üzerine davalının davacının imzasının bulunduğu senet üzerinde tahrifat yaparak icra takibine koyduğunu; açtıkları menfi tespit davasında bir kısma yönelik borcun olmadığının tespitine karar verildiğini; ayrıca davalının resmi belgede sahtecilik suçundan cezalandırıldığını ve kararın kesinleşmiş olduğunu; davacının belirtilen davalar ve işlemler nedeni ile 2005 yılından bu yana sürdürdüğü hukuk mücadelesinde maddi ve manevi zarara uğradığını beyan ederek uğramış oldukları maddi ve manevi zararların tazminini talep etmiştir.
 
 Davalı davanın reddini savunmuştur.
@@ -35,6 +37,8 @@ Dava dilekçesi incelendiğinde, davacının maddi tazminat isteminin bir bölü
 SONUÇ: Temyiz edilen kararın yukarıda (2/a-b) no'lu bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/2377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201408700)
 
 Mahkemece, şikayetçi alacağının İİK'nın 206. maddesinde düzenlenen imtiyazlı alacaklardan olmadığı ve birinci sıradaki hacze iştirak şartlarını da taşımadığından bahisle şikayetin reddine dair verilen karar, Dairemizin 04.03.2013 tarih ve 557 E., 1236 K. sayılı ilamıyla, şikayetçinin sıra cetveline giren alacağının, 1136 sayılı Avukatlık Kanunu'nun 166/2. maddesi hükmü kapsamında olup olmadığı üzerinde durulup, bu kapsamda olduğunun belirlenmesi halinde, rüçhan hakkının alacağı sıranın belirlenmesi ve sonuca ulaşılması gerektiği belirtilerek bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda, iddia, savunma ve dosya kapsamına göre, şikayetçi avukata azil nedeniyle vekalet ücreti ödenmediği, bunun tahsili için şikayetçinin başlattığı takibin kesinleştiği, nedeniyle söz konusu vekalet ücreti alacağının rüçhanlı alacaklardan olduğu, bu durumda, paylaşıma konu paradan öncelikle, şikayetçi avukatın vekalet ücretinin tahsili için başlattığı icra takibi nedeniyle alması gereken nispi vekalet ücretinin hesap edilerek verilmesi (İİK'nın 138/3. mad.) ve artan paranın sıra cetvelinde yer alan diğer alacaklılara haciz tarihleri ile şikayetçi açısından İİK'nın 100. maddesindeki
 koşulların bulunup bulunmadığı gözetilerek dağıtılması gerektiği, şikayete konu sıra cetvelinin açıklanan bu genel ilkelere uygun olarak düzenlenmediği gerekçesiyle, şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir.
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan ... vekilinin temyiz i
 
 ## Yargıtay 3. HD 2015/1257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142730400)
+
 Davalı vekili cevap; haksız yere açılan davanın reddine karar verilmesini dilemiştir.
 
 Mahkemece sübut bulmayan davanın reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
@@ -61,6 +67,8 @@ Ancak, karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Ta
 Ne var ki, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden; temyiz olunan hükmün kanuna uymayan bölümü hakkında yeniden yargılama yapılmasına ihtiyaç duyulmadığı taktirde HUMK. 438/7. maddesi gereğince, bu yöne ilişkin temyiz itirazlarının kabulü ile hüküm fıkrasının 3.bendinde yer alan "...1.320 TL vekalet..." ifadesi çıkartılarak yerine “...440 TL vekalet...” ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 19. HD 2015/1218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191587600)
 
 Davacı vekili, davalı şirketin, dava dışı ...A.Ş nam ve hesabına düzenlenmiş bir kısım faturalara dayanarak müvekkili aleyhine icra takibi yaptığını, usulsüz tebligat sonucu takibin kesinleştiğini, sözkonusu faturalardan müvekkilinin şahsen sorumlu tutulamıyacağını, yine icra dosyasına sunulan taahhütname kapsamındaki borcun ödendiğini, taahhüt edilen borcun kapsamına girmeyen ve taahhüt tarihinden çok sonra düzenlenen faturalara dayalı takip yapan davalının kötüniyetli olduğunu, talep edilen akdi tazminat ve cezai şartın dayanağı bulunmadığını, %2 oranında faizin de fahiş olduğunu iddia ederek borçlu olmadıklarının tespiti ile davalının tazminata mahkum edilmesini talep ve dava etmiştir.
 
@@ -74,6 +82,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair
 
 ## Yargıtay 10. HD 2015/326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/165238100)
+
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -85,6 +95,8 @@ Mahkemece, davanın kısmen kabulüne karar verilmiştir.
 S O N U Ç : Hükmün, 3 numaralı bendinde yer alan ”davalıdan alınarak davacı tarafa” sözcüklerinin çıkartılarak yerine “davacıdan alınarak davalı Kuruma” sözcüklerinin yazılmasına, 4 numaralı bendinde yer alan “2926” rakamlarının çıkartılarak yerine “2.936,50” rakamlarının, “davacıdan alınarak davalı” sözcüklerinin çıkartılarak yerine “davalı Kurumdan alınarak davacı” sözcüklerinin yazılmasına, 5 numaralı bendinde yer alan “77.97” rakamlarının çıkartılarak yerine “261,00” rakamlarının yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2014/36729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364406500)
 
 Davacı, davalı bankanın dava dışı .... ile imzaladığı kredi sözleşmesine kefil olduğunu, asıl borçlunun kredi borcunu ödememesi nedeniyle hesabın kat edilerek hem asıl borçlu hem kendisi aleyhine icra takibi başlatıldığını, asıl borçlu hakkında takip sonuçlanmadan kefil hakkında icra takibi yapılamayacağını ileri sürerek, icra takibi nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -99,6 +111,8 @@ Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. m
 SONUÇ:Yukarıda açıklanan nedenlerle mahkeme kararının “Hüküm” başlıklı bölümünün (2) no’lu bendinde bulunan“...A.A.Ü.T'nin 3.,12. md. uyarınca hesaplanan taktiren 3.650,00-TL vekalet ücretinin” söz ve rakamlarının karardan çıkartılarak, yerine “...karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/2 maddesi gereğince hesaplanan 1.320,00-TL vekalet ücretinin” söz ve rakamlarının yazılmasına, (4) nolu bendinde bulunan “...2.109,70-TL nisbi karar harcı olmak üzere toplam 2.134,00-TL harcın” söz ve rakamlarının karardan çıkartılarak, yerine “24,30-TL maktu karar harcı olmak üzere toplam 48,60-TL harcın” söz ve rakamlarının yazılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2014/32537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103191100)
 
 Davalı S... Vuslat Konut Yapı Kooperatifi, davacıların diğer davalı ...
 
@@ -116,6 +130,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle hükmün davalı S...V... Konu
 
 ## Yargıtay 10. HD 2014/24836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352908900)
+
 Mahkemece, davanın reddine karar verilmiştir.
 
 …
@@ -128,6 +144,8 @@ S O N U Ç : Hükmün birinci paragrafında yer alan “Davanın REDDİNE,” s�
 
 ## Yargıtay 7. HD 2014/20792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/313277600)
+
 İİK.'nun 67/2. maddesindeki %40 ibaresi 02/07/2012 tarihinde ve 6352 sayılı Kanunun II. maddesi ile %20 olarak değiştirilmiştir. Mahkemece icra inkar tazminatı oranının %20 olarak belirlenmesi gerekirken %40 olarak belirlenmiş olması ayrıca davacı dava dilekçesinde talep ettiği icra-inkar tazminatı miktarını rakamsal olarak açıklayıp harcını yatırmadığı halde hükmedilen icra-inkar tazminatı oranının belirlenmesi ile yetinilmesi gerekirken icra-inkar tazminatına rakamsal olarak hükmedilmiş olması ve bu miktar üzerinden davacı yararına avukatlık ücreti verilmiş olması ve harca hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, kararı diğer davalının temyiz etmediği de gözetilerek düzeltilerek onanmalıdır.
 
 …
@@ -135,6 +153,8 @@ S O N U Ç : Hükmün birinci paragrafında yer alan “Davanın REDDİNE,” s�
 Karar tarihinde yürürlükte bulunan AAÜT gereğince 4.150,00 TL avukatlık ücretinin davalı ...'ın sorumluluğu 3.000,00 TL ve diğer davalı ile birlikte sorumlu ve sınırlı olmak üzere davalılardan tahsili ile davacıya verilmesine" rakam ve sözcüklerinin yazılmasına, hükmün düzeltilen bu şekliyle ONANMASINA …
 
 ## Yargıtay 19. HD 2014/17453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107291400)
 
 Davacı vekili, müvekkilinin davalı bankadan tarımsal amaçlı, bir yıl vadeli kredi kullandığını, 15 Mayıs 2010-20 Temmuz 2010 tarihleri arasında meydana gelen dolu, sel ve aşırı yağış nedeniyle zarar gören çiftçilerin kredi borçlarının Bakanlar Kurulu Kararı ile ertelenmesine karar verildiğini, hasar tespit komisyonu tarafından içerisinde müvekkilinin de bulunduğu 73 çiftçinin zarar gördüğü belirlenerek kredi borcu ertelenen çiftçilerin listesinin davalı bankaya bildirildiğini, müvekkilinin tarımsal kredi borç vadesinin Haziran 2012 tarihine ertelendiğini, kredinin ertelenmesi safhasında davalı bankanın müvekkilinden teminat senedi istediğini, borcu ertelenen müvekkilinin teminat senedini verdiğini, kredi borcunun vadesi gelmeden davalı bankanın teminat senedini haksız ve kötüniyetle doldurarak takibe giriştiğini, toplam 18.275.18 TL.ödeme yapıldığını, müvekkilinin davalı bankaya kredi borcu kalmadığını, buna rağmen müvekkilinin bankaya yaptığı ödemeler dikkate alınmaksızın takibe devam edildiğini, takip tarihi olan 28.11.2011 tarihi itibariyle davalı bankanın muaccel bir alacağı bulunmadığını, takibin haksız ve kötüniyetli olduğunu iddia ederek müvekkilinin davalıya borçlu
 olmadığının tespitine, davalının tazminata mahkum edilmesine karar verilmesini talep ve dava etmiştir.
@@ -151,6 +171,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm,
 
 ## Yargıtay 21. HD 2014/17397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/384824900)
+
 Davacı, prim ve gecikme zammı borcu olmadığının ve yaşlılık aylığı almaya hak kazandığının tespitine karar verilmesini istemiştir.
 
 …
@@ -164,6 +186,8 @@ Somut olayda, davacının prim borçlarını ödediği 25.1.2013 tarihini takip 
 SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 1. bendindeki yaşlılık aylığı başlangıç tarihi olarak kabul edilen "25/01/2013" rakamlarının silinerek yerine "01.02.2013" rakam ve sözcüklerinin yazılmasına, ayrıca 7.bent eklenerek “7)-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 1.028,51-TL avukatlık ücretinin davacıdan alınarak davalı Kuruma verilmesine,” rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekli ile ONANMASINA …
 
 ## Yargıtay 3. HD 2014/16394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88399500)
 
 Davacı vekili dava dilekçesinde; tarımsal sulama abonesi olan müvekkilinin elektrik sayacının davalı kurum elamanlarınca 20.11.2009 günü değiştirildiğini, sayacın değiştirilmesinden yaklaşık 2 ay sonra kaçak elektrik kullanıldığı gerekçesiyle müvekkili hakkında kaçak elektrik tutanağı düzenlendiğini ve 24.346,10 TL bedelli fatura tanzim edildiğini, müvekkilinin kaçak elektrik kullanmamasına rağmen cebri icra tehdidi altında fatura bedeline ilişkin olarak davalı kurumla taksitlendirme anlaşması yaptığını belirterek; yargılama sırasında yapılacak bilirkişi incelemesiyle müvekkilinin gerçek tüketim miktarının saptanmasını ve davalıya 24.346,10 TL borçlu olmadığına karar verilmesini talep etmiştir.
 
@@ -181,6 +205,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 9. HD 2014/10612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365398400)
+
 Mahkemece bozma üzerine yapılan yargılama sonunda, davanın kabulüne karar verilmiştir.
 
 …
@@ -190,6 +216,8 @@ Menfi tespite konu edilen senet miktarının karar tarihi itibari ile 3.666,66 T
 SONUÇ: Temyiz olunan kararda hüküm fıkrasının 4. bendinde yazılı olan Karar tarihinde yürürlükte olan Av. Ücret Tarifesi Uyarınca belirlenen 1.320,00 TL. maktu Vekalet ücretinin davalılardan müştereken ve müteselsilen tahsili ile davacı tarafa ödenmesine” cümlesinden “1.320,00 TL” nin çıkarılmasına ve yerine “440,00 TL” nin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2014/8306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94853300)
 
 Davalı, feragat ile sonuçlanan işlerde her iki tarafın vekalet ücreti alacağından müteselsilen sorumlu olduğunu, bu nedenle davacının isteminin haksız olduğunu belirterek, davanın reddi gerektiğini savunmuştur.
 
@@ -202,6 +230,8 @@ Avukatlık Yasası'nın 165. maddesi uyarınca; iş sahibinin birden çok olmas�
 SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/5800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/346213100)
 
 Davacı, 16 ay taksitle 2800 TL ye kitap seti aldığını, imzaladığı kapıdan satış sözleşmesini cayma hakkını kullanmak sureti ile iptal ettiğini ileri sürerek sözleşmenin feshi ile 2800,00 TL'den borçlu olmadığının tespitini istemiştir.
 
@@ -216,6 +246,8 @@ Dava sözleşmenin iptali ve menfi tespit davası olup, Karar tarihinde yürürl
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz talebinin kabulü ile “ Yerel mahkeme kararının hüküm fıkrasının 4. paragrafında yer alan ”hesap olunan 660,00 TL vekalet ücretinin” ibarelerinin hüküm fıkrasından çıkarılmasına yerine “ hesap olunan 440,00 TL vekalet ücretinin ” ibarelerinin yazılmasına, kararın değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2014/5065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103090200)
 
 Davacı, davalılardan M.. Ö..’e vekaleten diğer davalıya karşı, Ankara 18. Asliye Ticaret Mahkemesinin 2011/445 esas sayılı dosyası üzerinden menfi tespit davası açıp takip ettiğini, ne var ki davalılar arasında 16.3.2012 tarihinde sulh sözleşmesi imzalandığını, mahkemece talep üzerine davanın feragat nedeniyle reddine karar verildiğini, bu durumda Avukatlık Kanununun 165. maddesi gereğince her iki davalının da kendisine karşı gerek akdi, gerekse karşı taraf vekalet ücretinden sorumlu olduklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 33.446,50 TL vekalet ücretinin faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -232,6 +264,8 @@ Avukatlık Kanununun 165.maddesinde, “sulh veya her ne suretle olursa olsun ta
 SONUÇ : 1. bent gereğince, davalı M.. Ö..’in tüm temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden davalı A. A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/4369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103031400)
 
 Davacı, davalı avukatın 28.04.2009 tarihinde ücretinin ödenmediğinden bahisle istifa ettiğini ve 13.05.2009 tarihinde de Bursa 5. İcra Müdürlüğünün 2008/1981 Esas sayılı icra dosyası ile ilgili yasal ve karşı yan icra vekalet ücretine istinaden toplam 15.600.00.TL' nın tahsili için aleyhine icra takibinde bulunduğunu, davalının kendi isteği ile istifa ettiğini ve istifanın haksız olduğunu, davalının vekilliğini yaptığı tüm icra dosyalarında ücrete hak kazanıp kazanmadığının belirlenmesi gerektiğini ileri sürerek davalı tarafından yapılan Bursa 9. icra Müdürlüğünün 2009/8395 Esas sayılı icra takibinden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -250,6 +284,8 @@ O halde mahkemece haklı nedene dayanmadan istifa etmesi nedeniyle davalının �
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/3748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102933400)
 
 Davacı, davalının avukat olup ayrıca kooperatif ortağı olduğunu, kendilerinin avukatlığını yaptığını, avukatlık hizmetinden dolayı 90.525TL alacağı olduğu iddiası ile alacağın 9.052,50 TL'lik kısmı yönünden Kartal 6.İcra Müdürlüğünün 2006/246 esas sayılı dosyası ile kendileri aleyhine icra takibi başlattığını, itiraz üzerine takibin durduğunu, davalının bu kez aynı iddia ile kendileri aleyhine 81.471,05 TL üzerinden Kartal 2. İcra Müdürlüğünün 2006/440 esas sayılı dosyası ile ikinci bir icra takibi başlattığını, takibin kesinleştirilerek 15.000 TL tahsil etmek suretiyle zarara uğrattığını, takibe dayanak yapılan 1.6.2001 tarihli avukatlık sözleşmesi altındaki imzanın kime ait olduğunun belli olmadığını, avukatlık hizmeti karşılığı davalıdan ortaklık aidatı alınmadığını ileri sürerek, fazlası saklı kalmak üzere 15.000TL'nin faiziyle tahsilini, icra takibinin iptalini istemiştir.
 

@@ -214,7 +214,7 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati tedbire itiraz eden 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762452800)
 
-İhtiyati tedbirin kaldırılmasını isteyen ... ile ihtiyati tedbir isteyen Saffet Ulusoy, ... arasındaki davadan dolayı Mersin 1. Asliye Ticaret Mahkemesince verilen 07.06.2012 gün ve 2011/20 Esas sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İhtiyati tedbirin kaldırılmasını isteyen ... ile ihtiyati tedbir isteyen ..., ... arasındaki davadan dolayı Mersin 1. Asliye Ticaret Mahkemesince verilen 07.06.2012 gün ve 2011/20 Esas sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 
 ## Yargıtay 14. HD 2012/5384 K.
 

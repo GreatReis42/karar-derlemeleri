@@ -26,7 +26,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 BK.nun 533. maddesi gereğince, şirket işlerini idare yetkisini haiz her ortak, ortakları üçüncü şahıslara karşı temsil yetkisine de sahiptir. Bu nedenle ortaklığı, bütün ortaklar elbirliği ile yönetiyorsa bütün ortakların; bir veya birkaç ortak yönetiyorsa bu yönetici ortak veya ortakların birlikte olmak koşulu ile adi ortaklığı veya diğer ortakları temsil yetkisi bulunmaktadır. Yani iç ilişkide idare, dış ilişkide temsil yetkisine tekabül eder.
 
-Adi ortaklıkta, ortaklar adına yapılan veya ortakların sonradan icazet (olur) verdikleri işlemlerden doğan borçlar nedeniyle BK.nun 534. maddesi gereğince bütün ortaklar sorumludur. Ortaklardan Şebnem Demir 20.07.2004 tarihli vekaletname ile şirketin diğer ortağı ...’a şirketi temsil etmek üzere vekaletname verdiğine göre ...’ın yönetici ortak olduğunun ve yaptığı işlemlerden dolayı diğer ortakların da yukarıda açıklanan hukuki durum karşısında BK.nun 534. maddesi gereğince sorumlu olduklarının kabulü gerekir.
+Adi ortaklıkta, ortaklar adına yapılan veya ortakların sonradan icazet (olur) verdikleri işlemlerden doğan borçlar nedeniyle BK.nun 534. maddesi gereğince bütün ortaklar sorumludur. Ortaklardan ... 20.07.2004 tarihli vekaletname ile şirketin diğer ortağı ...’a şirketi temsil etmek üzere vekaletname verdiğine göre ...’ın yönetici ortak olduğunun ve yaptığı işlemlerden dolayı diğer ortakların da yukarıda açıklanan hukuki durum karşısında BK.nun 534. maddesi gereğince sorumlu olduklarının kabulü gerekir.
 
 ## Adana BAM 9. HD 2026/1364 K.
 

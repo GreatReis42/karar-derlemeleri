@@ -56,10 +56,14 @@ esas hakkında hüküm kurulmak suretiyle şikâyetin usulden reddine, ihale bed
 
 ## Yargıtay HGK 2025/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196650500)
+
 "...Somut olayda alacaklı vekili tarafından 06.10.2016 tarihinde satış talep edildiği, taşınmazlar üzerinde ise icra müdürlüğünce konulan 25.04.2014, 03.02.2016, 04.11.2016 tarihli hacizlerin bulunduğu tapu kaydından anlaşılmıştır. 30.11.2021 tarihinde yayımlanan 7343 S.K. ile İİK madde 1 06... ’da değişikliklerin yapıldığı, buna göre değişiklik sonrası ilgili 106/3 maddesinde “Satış talebiyle birlikte kıymet takdiri ve satış giderlerinin tamamının peşin olarak yatırılması zorunludur.” hükmünün yer aldığı, 7343 Sayılı Kanunun 33. maddesiyle İcra İflas Kanununa geçici madde 18’in eklendiği, geçici madde 18/2 gereğince 106. ve 110. maddelerde yapılacak değişikliklerin 111/b maddesinin uygulanmasına ilişkin yönetmeliğin yürürlüğe girdiği tarihten itibaren başlanacağı, bu yönetmeliğin de 08.03.2022 tarihinde yürürlüğe girdiği, geçici madde 18/3'de “106 ncı madde uyarınca çıkarılacak tarifenin yürürlüğe girdiği tarihten önce satış talep edilmiş olmasına rağmen kıymet takdiri ile muhafaza ve satış giderlerinin tamamının yatırılmadığı hallerde bu tarifenin yürürlüğe girdiği tarihten itibaren bir yıl içinde tarifede belirlenen giderlerin yatırılması zorunludur.
 Bu süre içinde giderler peşin olarak yatırılmazsa satış talebi vaki olmamış sayılır.” hükmünün yer aldığı, tarifenin de 08.03.2022 tarihinde yürürlüğe girdiği, buna göre tarifenin yürürlüğe girmesinden önce satış talep edilmiş ve satış giderlerininin tamamı yatırılmamışsa, tarifede yer alan ücretin 08.03.2023 tarihine kadar yatırılması gerektiği, alacaklı her ne kadar kendisine muhtıra çıkarılması gerektiğinden bahsetmişse de yukarıda işaret edildiği üzere geçiş düzenlenmesinde muhtıra çıkarılmasına ilişkin bir hüküm olmadığı, bu kapsamda icra müdürlüğünün muhtıra çıkarma yükümlülüğünün de bulunmadığı, mevzuattan kaynaklanmayan bir yükümlülüğün icra müdürlüğüne yüklenemeyeceği, anılı yasada satış masraflarının tamamlanması için alacaklıya süre verilmesine ilişkin bir düzenleme bulunmadığı, yasanın yürürlüğe girdiği tarihten itibaren 1 yıllık sürede masrafın yatırılmadığı değerlendirildiğinde, İlk Derece Mahkemesince verilen karar isabetli olup, Bölge Adliye Mahkemesi kararının bozulması gerekmiştir ..." gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2025/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178783300)
 
 7\. 30.11.2021 tarihli ve 31675 sayılı Resmî Gazete'de yayımlanan 7343 sayılı İcra ve İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun'un 12. maddesiyle İİK'ya eklenen 111/a maddesiyle borçluya satış yetkisi verilmiştir. İİK’nın 111/a maddesinin 3. fıkrasında borçluyla anlaşan alıcının belirlenen bedeli birinci fıkra uyarınca borçluya verilen on beş günlük süre içinde dosyaya ödemesi hâlinde icra müdürünün gerekli bilgi ve belgeleri temin ettikten sonra ikinci fıkrada belirtilen şartların bulunduğunu tespit ederse satışın onayı ile malın devir ve teslim işlemlerinin yapılmasına karar verilmesi için dosyayı derhâl icra mahkemesine göndereceği, icra mahkemesinin en geç on gün içinde yapacağı inceleme sonucunda dosya üzerinden talebin kabulüne veya reddine kesin olarak karar vereceği düzenlenmiştir.
 
@@ -69,18 +73,26 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2025/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163363000)
+
 Kabule göre de, 7343 sayılı Kanunla değişik İİK'nın 134/5-3 maddesine göre ihalenin feshi şikayetinin reddi halinde, ihalenin feshini talep edenin feshi istenen ihale bedelinin % 10'una kadar para cezasına mahkum edileceği düzenlemesine yer verildiği halde, Bölge Adliye Mahkemesince ihale bedeli yerine muhammen bedel üzerinden para cezasına hükmedilmesi yerinde olmadığı gibi 11.478.180,00 TL'nin %1'i 114.781,8 TL'ye tekabül etmesine rağmen 1.147.818,00 TL'ye hükmedilmesi de doğru görülmemiştir..." gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2025/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157382400)
 
 İcra ve İflas Kanunu'nun 03.07.1940 tarihli ve 3890 sayılı Kanun ile değişik 363. maddesinde tefhim yeterli görülmeyerek icra mahkemesi kararının tebliğ edilmesi şartı konulmuş, icra mahkemesi kararının tebliğ tarihinden itibaren on gün içinde temyiz edilebileceği kabul edilmişti. 18.02.1965 tarihli ve 538 sayılı Kanun ile değişiklikten önce temyiz süresinin başlangıcını kararın tebliği teşkil etmekteydi. Uygulamada ilgililerin gereken özeni zamanında göstermemeleri nedeniyle kararın oluşturulmasından uzun süre geçtikten sonra kararın tebliğ edilmesi üzerine haksız çıkan tarafın temyiz etmeyebileceği bir karar için dahi temyiz yoluna başvurduğu görülüyordu. Bu nedenle de işler sürüncemede kalıyor ve bu durum doğal olarak işlerin çoğalmasına yol açıyordu. Buna son vermek için 18.02.1965 tarihli ve 538 sayılı 2004 sayılı İcra ve İflâs Kanununun Bazı Maddelerinde Değişiklik Yapılmasına ve Bu Kanuna Bazı Madde ve Fıkralar Eklenmesine Dair Kanun (538 sayılı Kanun) ile değişiklik yapılarak kararın yüze karşı açıklandığı durumlarda on günlük temyiz süresinin yüze karşı bildirme tarihinden itibaren başlayacağı düzenlenmiştir.
 Temyiz süresinin başlangıcı için yasanın kabul ettiği ölçüt karar yüze karşı açıklanmışsa açıklanma tarihi, yüze karşı açıklanmamışsa tebliğ tarihidir (E. İlhan Postacıoğlu, İcra Hukuku Esasları, İstanbul, 2010, s.930).
 
 ## Yargıtay HGK 2023/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003407900)
+
 10\. 2004 sayılı Kanun'un 5311 sayılı Kanun'un 24 üncü maddesi ile değişik 363 üncü maddesi, maddenin değişiklik öncesi hâlinin aksine icra mahkemesinin hangi kararlarına karşı istinaf yolunun kapalı olduğunu düzenlemiştir. Bu düzenlemeye göre 2004 sayılı Kanun'un 363 üncü maddesinde gösterilmeyen icra mahkemesi kararlarına karşı ait olduğu hak, alacak veya malın değer veya miktarının yasada öngörülen parasal miktarı geçmesi şartıyla istinaf yolu açıktır. 2004 sayılı Kanun'un 363 üncü maddesinin birinci fıkrasına göre istinaf yoluna başvuru süresi tefhim veya tebliğden itibaren on gündür.
 
 ## Yargıtay HGK 2023/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891567700)
 
 Davacı-üçüncü kişi vekili dava dilekçesinde; alacaklı tarafından borçlu aleyhine ... 1. İcra Müdürlüğünün 2013/9569 Esas sayılı dosyasında başlatılan ilâmlı icra takibinde 28.12.2017 (doğrusu 26.12.2017) tarihinde davacı üçüncü kişinin ticari merkezinin bulunduğu adreste haciz yapıldığını, davacıya ait malların haczedilmesi üzerine istihkak iddiasında bulunduklarını, ...
 
@@ -142,6 +154,8 @@ K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 12. HD 2025/8171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201339000)
+
 Her ne kadar Bölge Adliye Mahkemesinin gerekçeli kararı ile, İİK'nın geçiçi 18. maddesinde Elektronik Satış Uygulamasına geçilen mahallerde geçiş tarihinden önce haczedilen mallar hakkında önceki hükümlerin uygulanacağının düzenlendiği, bu kapsamda şikayete konu haciz tarihinin 22.10.2009 olması nedeniyle 7343 sayılı Yasa ile getirilen değişiklikten önceki hükümlerin uygulanacağı sonucuna varılmış ise de; somut uyuşmazlıkta, şikayete konu taşınmazlar üzerine 22.10.2009 tarihinde haciz tesis edildiği, alacaklı tarafından 13.06.2011 tarihinde satış talebinde bulunulduğu ve aynı tarihte bir miktar satış avansının yatırıldığı, 7343 sayılı Yasa ile ilgili maddelerde yapılan değişikliklerin Adalet Bakanlığının resmi sitesinden yapılan duyuruya göre Kayseri il ve ilçelerinde 01.06.2022 tarihi itibariyle ilanı yapılacak artırmalar hakkında uygulanacağının belirlendiği, buna göre haciz tarihi itibariyle tarife hükümleri uygulanmayacağından alacaklı tarafından tarifede belirlenen giderlerin peşin olarak yatırılması zorunlu değil ise de, İİK'nın geçici madde 18/3. uyarınca tarifenin yürürlük tarihi olan 08.03.2022 tarihinden itibaren bir yıl içinde (08.03.2023 tarihine kadar) tarifede
 belirlenen miktarın altında kalan satış avansının tamamlanması zorunludur.
 
@@ -153,11 +167,15 @@ belirlenen miktarın altında kalan satış avansının tamamlanması zorunludur
 
 ## Yargıtay 12. HD 2025/8020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201200900)
+
 Yukarıda yazılı nedenlerle; Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 09.07.2025 tarih ve 2025/403 E.-2025/747 K. sayılı kararının hüküm bölümünün para cezasına ilişkin 2 nolu bendinde yer alan; "Şikayet esastan reddedildiğinden 7343 sayılı yasa ile değişik İİK.nun 134/5 maddesi gereğince bu taşınmazın ihale bedelinin (51.925,00-TL'nin) % 5'i oranında para cezasının davacıdan alınarak hazineye irat kaydına," ibaresinin silinerek karar metninden tamamen çıkarılmasına, yerine; "Şikayet esastan reddedildiğinden 7343 sayılı Yasa ile değişik İİK'nın 134/5. maddesi gereğince bu taşınmazın ihale bedelinin (1.038.500,00 TL'nin) %5'i oranında para cezasının davacıdan alınarak Hazineye irat kaydına," yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın ESAS NO : 2025/8347 …
 
 370/2. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2025/8007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186656000)
 
 İlk Derece Mahkemesince şikayetin kabulüne karar verilmiş, yasal sürede davalı/borçlu ... tarafından bu kararın istinafı üzerine Bölge Adliye Mahkemesince; "...İcra dosyasında borcun tamamen ödenip ödenmediği konusu şikayet konularından biri olmadığından davalı borçlunun borcun ödendiğine ilişkin istinaf dilekçesindeki iddiası hakkında istinaf incelemesi yapılmamıştır.(HMK 357. madde)
 
@@ -172,6 +190,8 @@ açıkça "haczolunan mal" bakımından düzenleme yapıldığı ifadesi yer alm
 
 ## Yargıtay 12. HD 2025/5055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169738400)
+
 7343 sayılı İcra ve İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun’un 33. maddesi ile İİK’na eklenen geçici 18. maddenin son fıkrası gereğince uygulanması gereken aynı Kanun’la değişik İİK’nın 134. maddesinin 5. fıkrasının 1. bendi uyarınca; icra mahkemesi, satış isteyen alacaklı, borçlu, mahcuzun resmî sicilinde kayıtlı olan ilgililer ve sınırlı ayni hak sahipleri ile pey sürmek suretiyle ihaleye iştirak edenler dışında kalan kişilerce talep edilmesi nedeniyle, talebin reddine karar verirse ihalenin feshini talep edeni feshi istenen ihale bedelinin yüzde onuna kadar para cezasına mahkûm eder.
 
 …
@@ -179,6 +199,8 @@ açıkça "haczolunan mal" bakımından düzenleme yapıldığı ifadesi yer alm
 Yukarıda yazılı nedenlerle; 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, Diyarbakır Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 20.03.2025 tarih ve 2024/1948 E.-2025/386 K. sayılı kararının para cezasına hasren ve re'sen BOZULMASINA …
 
 ## Yargıtay 12. HD 2025/4330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157930300)
 
 Şikayetçi alacaklının icra mahkemesine başvurusunda; takip alacaklısı olduğu dosyada icra müdürlüğünce satış dosyasına İİK'nun 100. maddesi gereğince verilen cevapta, 7343 sayılı İcra ve İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun'un geçici 18/3 maddesi gereğince 2004 sayılı İcra ve İflas Kanunu’nun 106’ncı maddesinin değiştirilmesi nedeniyle, alacaklı tarafından peşin satış avansının tamamlanmadığı belirtilerek haczin düştüğüne dair yazı cevabının hatalı olduğundan bahisle yazı cevabı düzeltilerek satış dosyasına dosya kapak hesabı hakkında bilgi verilmesi isteminin reddine dair 19.11.2024 tarihli kararın iptalini talep ettiği, İlk Derece Mahkemesince şikayetin esastan reddine hükmedildiği, kararın alacaklı tarafından istinaf edilmesi üzerine İlk Derece Mahkemesinin ek kararı ile istinaf talebinin reddine karar verildiği, ek kararın alacaklı tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, ek kararın İİK’nın 363/1. maddesi gereğince kesin olduğundan bahisle istinaf başvurusunun usulden reddine karar verildiği, kararın alacaklı tarafından temyiz edilmesi sonucunda Bölge Adliye Mahkemesinin ek kararı ile kesin karar olduğu belirtilerek, temyiz
 başvurusunun reddine hükmedildiği, bu ek kararın da alacaklı tarafından temyiz edildiği görülmüştür.
@@ -189,6 +211,8 @@ başvurusunun reddine hükmedildiği, bu ek kararın da alacaklı tarafından te
 
 ## Yargıtay 12. HD 2025/3105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144700800)
+
 Şikayetçi 3. kişilerin icra mahkemesine başvurarak, taşınmazlara konulan 22.08.2014 ve 20.08.2021 tarihli hacizlerin İİK'nın 106-110. maddelerine ve 7343 sayılı kanunla İİK'ya eklenen geçici 18. maddesi düzenlemesi gereğince kaldırılması istemine ilişkin icra müdürlüğününce reddine dair verilen kararın kaldırılmasını talep ederek icra mahkemesine başvurduğu, İlk Derece Mahkemesince şikayetlerin reddine karar verildiği, karara karşı şikayetçiler tarafından istinaf talebinde bulunulması üzerine, Bölge Adliye Mahkemesince, başvurunun kısmen kabulüyle mahkeme kararı kaldırılarak yeniden hüküm kurulmak suretiyle 20.08.2021 tarihli hacizlerin kaldırılmasına ve 22.08.2014 tarihli hacizlere yönelik şikayetin ise İİK'nın geçici 18/2-1. bendi uyarınca geçiş tarihinden önce haczedilen mallar hakkında değişikliklerden önceki hükümler ile ilga edilen hükümlerin uygulanmasına devam olunacağından bahisle reddine hükmedildiği ve şikayetin reddine ilişkin kararın şikayetçi 3. Kişiler tarafından temyiz edildiği anlaşılmıştır.
 
 …
@@ -196,6 +220,8 @@ başvurusunun reddine hükmedildiği, bu ek kararın da alacaklı tarafından te
 SONUÇ : 3. Kişilerin temyiz itirazlarının kabulü ile Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 09.01.2025 tarih ve 2025/16 E. - 2025/36 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2025/2560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142305000)
 
 Şikayetçi alacaklının icra mahkemesine başvurusunda; icra müdürlüğünün, 7343 sayılı İcra ve İflas Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun ile 2004 sayılı İcra ve İflas Kanunu’nun 106’ncı maddesinin değiştirilmesi nedeniyle, alacaklı tarafından bakiye satış avansının sürede tamamlanmadığı belirtilerek satış talebinin vaki olmamış sayılmasına ve satış talebinin reddine dair verdiği 21.11.2023 tarihli kararının hatalı olduğunu ileri sürerek anılan kararın iptalini talep ettiği, İlk Derece Mahkemesince, şikayetin kabulü ile söz konusu icra müdürlüğü kararının iptaline ve talep gibi işlem yapılmasına hükmedildiği, borçlular tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, kararın İİK’nın 363/1. maddesi gereğince kesin olduğundan bahisle istinaf başvurusunun usulden reddine karar verildiği, kararın borçlular tarafından temyiz edilmesi sonucunda Bölge Adliye Mahkemesinin ek kararı ile kesin karar olduğu belirtilerek temyiz dilekçesinin reddine hükmedildiği, bu ek kararın da borçlular tarafından temyiz edildiği görülmüştür.
 

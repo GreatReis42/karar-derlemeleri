@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2026/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203719700)
+
 Davalılar ... ile ...
 
 …
@@ -33,6 +35,8 @@ Davacı vekili cevap dilekçesinde özetle; tüm dosya kapsamı itibariyle; somu
 Dava; Makine Kırılması Geniş Kasko Sigorta Poliçesi kapsamında davacı sigorta şirketi tarafından sigortalısına ödenen hasar bedelinin halefiyete dayalı olarak haksız fiil sorumlusu davalılardan rücuen tahsili için başlatılan takibe itirazın iptali istemine ilişkindir.
 
 ## İstanbul BAM 3. HD 2026/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203005400)
 
 Davalı vekili cevap dilekçesinde özetle; menfi tespit davalarının kısmi dava olarak açılamayacağını, davacı tarafın dosyaya hiçbir ıslah dilekçesi sunmadan 03/05/2023 tarihinde 5.827,00 TL tamamlama harcı adı altında dosyaya harç yatırıldığını ancak sadece tamamlama harcı yatırılarak, ıslah dilekçesi sunulmadan dava değerinin artırılmasına olanak olmadığını, huzurdaki davanın usulden reddi gerektiğini, davanın kısmı dava olarak açılabileceği kanaatinde ise davacıya ıslah dilekçesi sunulmak üzere kesin süre verilmesi gerektiğini, davacının kaçak elektrik kullanmadığı yönündeki iddiasını ispat edemediğini, sayaçlardaki mührün koparılmış olması durumunun, sayaca dışarıdan müdahale edildiğini gösterdiğini, elektrik sayacının muhafazasının yükümlülüğünün abonede olduğunu, müvekkil firmanın kaçak elektrik kullanıldığına yönelik tespitin, bu tespite yönelik yürüttüğü sürecin yönetmeliğe uygun olduğundan bahisle davanın reddine, İİK 72/4 maddesi uyarınca %20den az olmamak üzere müvekkili lehine tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -46,6 +50,8 @@ Tesbit edilen bu hususlar yeniden yargılama gerektirdiğinden, eçıklanan nede
 
 ## Adana BAM 14. HD 2026/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203210500)
+
 …
 
 .... Asliye Ticaret Mahkemesi;
@@ -53,6 +59,8 @@ Tesbit edilen bu hususlar yeniden yargılama gerektirdiğinden, eçıklanan nede
 ya da nispi ticari dava olmadığı değerlendirilerek mahkememizin görevsizliğine karar vermek gerekmiş ve ... Asliye Hukuk Mahkemesinin yukarıda anlan gerekçeyle görevsizlik kararı verme gerekçesi mahkememizce benimsenmediği" gerekçesiyle karşı görevsizlik kararı vermiştir.
 
 ## Tekirdağ BAM 4. HD 2026/584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207591900)
 
 Davalı ......... vekili cevabında yangının meydana geldiği yerin görev ve sorumluluk sahalarında olmadığını, kendilerine husumet yöneltilemeyeceğini, davada davada idari yargı yolunun caiz olduğunu, davacı tarafın sigortalısının kusurunun da araştırılması gerektiğini belirterek, davanın reddini savunmuştur.
 
@@ -65,6 +73,8 @@ Davacı vekili istinafında; yerel mahkemece yargı yolunun caiz olmadığından
 İtiraz konusu kural, trafik kazasında zarar görenin asker kişi ya da memur olmasına, aracın askeri hizmete ilişkin olmasına, kamu ya da özel araç olmasına veya olayın hemzemin geçitte meydana gelmesi durumlarına göre farklı yargı kollarında görülmekte olan 2918 sayılı Kanun'dan kaynaklanan tüm sorumluluk davalarının adli yargıda görüleceğini öngörmektedir. İtiraz konusu düzenlemenin gerekçesinde de ifade edildiği gibi, askeri idari yargı, idari yargı veya adli yargı kolları arasında uygulamada var olan yargı yolu belirsizliği giderilerek, söz konusu davalarla ilgili olarak yeknesak bir usul belirlenmektedir. Aynı tür davaların aynı yargı yolunda çözümlenmesi sağlanarak davaların görülmesi ve çözümlenmesinin hızlandırıldığı, bu suretle kısa sürede sonuç alınmasının olanaklı kılındığı ve bunun söz konusu davaların adli yargıda görüleceği yolunda getirilen düzenlemenin kamu yararına yönelik olduğu anlaşılmaktadır.”.
 
 ## Ankara BAM 20. HD 2026/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202168200)
 
 Son olarak, dava konusu olay tazminat hukukunu ilgilendirdiğinden ve tazmini gerekecek bedel taraflar arasında açıkça kararlaştırılmadığından, tazminat alacağı önceden belirlenebilirlik, bilinebilirlik, hesap edilebilirlik vasfı ve dolayısıyla likit alacak niteliği taşımadığından ve bağlamda da İİK'nın 67. maddesindeki koşullar gerçekleşmediğinden, icra inkar tazminatına hükmedilmesi de hatalıdır.
 
@@ -86,6 +96,8 @@ Mahkemece; davacının ticari defterlerinde 09/05/2014 takip tarihi itibariyle d
 GEREKÇE : Asıl dava, cari hesaptan kaynaklanan bakiye alacağının tahsili için başlatılan icra takibine itirazın iptali istemine, birleşen 2018/302 sayılı dava teminat mektubunun haksız olarak nakde çevrilmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptali istemine, birleşen 2018/889 sayılı dava ise bayilik sözleşmesinin sona ermesinden kaynaklanan tazminat alacağı istemine ilişkindir.
 
 ## Ankara BAM 35. HD 2026/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204696100)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ait otobüsün davacı şirket tarafından 30.12.2022 -30.12.2023 tarihleri arasında ZMM Sigorta Poliçesi ile sigortalandığını, sigortalı aracın 10/10/2023 tarihinde ehliyeti bulunmayan/yetersiz ehliyetli dava dışı sürücü ...'ın sevk ve idaresinde olduğu sırada dava dışı ... plakalı araca çarptığını, davacı şirket tarafından zarar görene ödenen hasar tutarının tazmini doğrultusunda davacı şirket tarafından davalı aleyhine Ankara 3.
 
@@ -126,9 +138,13 @@ Dosya içeriği ve toplanan delillerden; davacı sigorta şirketi ile davalı ..
 
 ## Adana BAM 4. HD 2026/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195750800)
+
 Somut olayda, davalı ...'in maliki olduğu, dava dışı ...'in sürücüsü olduğu ... plakalı araç ile davacı sigortalısına ait ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiği, ... plakalı aracın ... numaralı sigorta poliçesi ile davacı ... Sigorta A.Ş.'ne sigortalı olduğu, ....Genel İcra Dairesinin 2024/44115 E. Sayılı dosyasında 3. kişiye yapılan ödemenin rücuen tazmini için icra takibi başlatıldığı, davalının borca itirazı üzerine takibin durdurulmasına karar verilmesi nedeniyle eldeki itirazın iptali davasının açıldığı, davaya konu ... plakalı aracın trafik tescil kayıtlarına göre "Hususi Kullanım" amacıyla kullanıldığının belirtildiği ve poliçenin ruhsat bilgileri doğrultusunda düzenlendiği, davacı ile davalı arasında tüketici ilişkisi bulunduğu anlaşılmakla uyuşmazlığın tüketici mahkemesince çözümlenmesi gerektiği kanaatine varılmıştır.
 
 ## Kayseri BAM 3. HD 2026/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200280600)
 
 Davalı ...
 
@@ -151,6 +167,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Adana BAM 14. HD 2026/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196620000)
+
 Davacı vekili dilekçesinde özetle; müvekkili sigorta şirketine sigortalı olan araç davalıya ait araç arasında meydana gelen trafik kazası sebebiyle oluşan maddi zararın müvekkili şirketin sigortalısına ödendiğini, ödenen meblağın rücuen tahsili amacıyla davalı hakkında başlatılan icra takibine haksız olarak itiraz edildiğini beyan etmiş, itirazın iptaline ve inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -159,6 +177,8 @@ Dosyanın tetkikinde, davacı sigorta şirketinin ... plakalı aracın zmms sigo
 
 ## Adana BAM 14. HD 2026/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196624300)
+
 Davacı vekili dilekçesinde özetle; davalı ile müvekkili şirket arasında ... plakalı aracın ZMMS poliçesi bulunduğunu, davalı sigortalıya ait araç ile ... plakalı araç arasında trafik kazası meydana geldiğini, kazada davalı sigortalının kusurlu olması sebebiyle müvekkili şirket tarafından 209.325,35 TL değer kaybı tazminatı ödendiğini, ancak ZMMS poliçesine göre en fazla 200.000,00 TL ödenebileceğini, bu nedenle 9.325,35 TL nin fazladan ödendiğini, yapılan bu fazladan ödemeden esasında sigortalı davalının sorumlu olduğunu, bundan ötürü fazladan yapılan ödemenin tahsili amacıyla davalı sigortalıya karşı icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini beyan etmiş, itirazın iptaline ve inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -166,6 +186,8 @@ Davacı vekili dilekçesinde özetle; davalı ile müvekkili şirket arasında .
 Dosyanın tetkikinde, davacı sigorta şirketi ile davalı şirket arasında ... plakalı aracın ZMMS poliçesi bulunduğu, davalı sigortalıya ait araç ile ... plakalı araç arasında trafik kazası meydana geldiği, kazada davalı sigortalının kusurlu olması sebebiyle davacı şirket tarafından 209.325,35 TL değer kaybı tazminatı ödendiği, ancak ZMMS poliçesine göre en fazla 200.000,00 TL ödenebileceği ileri sürülerek, fazladan ödendiği iddia olunan 9.325,35 TL nin tahsili amacıyla davacı sigorta şirketi tarafından davalı sigortalıya karşı icra takibi başlatıldığı, davalının takibe itiraz etmesi üzerine iş bu itirazın iptali davasının açıldığı anlaşılmıştır.
 
 ## Ankara BAM 35. HD 2026/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203069400)
 
 Davacı vekili dava dilekçesinde; dava dışı ... İş Makineleri İnşaat Madencilik Sanayi ve Ticaret A.Ş. adına kayıtlı, davalı ... Sigorta A.Ş. tarafından 565089151 no.lu poliçe ile sigortalanmış ... plakalı aracın, 22.03.2024 tarihli kazada, davacıya ait aydınlatma direğine çarpması ile telafisi maliyetli hasar meydana geldiğini, hasar davalıya ihbar edildiği halde hasarın giderilmediğini, davalı adına 34.557,92-TL miktarlı e-arşiv faturası düzenlendiğini fatura, hasar tutanağı ve diğer belgeler davalıya bildirildiği halde davalı tarafça herhangi bir ödeme yapılmadığını, ödeme yapılmaması üzerine davalı hakkında Ankara 3.
 
@@ -185,6 +207,8 @@ Tüm dosya kapsamından; olay tarihi olan 22/03/2024 günü Şaşmaz Bulvarı ü
 
 ## Sakarya BAM 7. HD 2026/468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202291200)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın iddialarının haksız ve yersiz olduğunu, yasal dayanaktan yoksun olduğunu, kazanın meydana gelmesinde kusurun tamamının kazaya sebebiyet veren karşı araç sürücüsüne ait olduğunu, davacının talep ettiği hasar miktarını kabul etmediğini, hasar miktarının fahiş olduğunu, bu kadar hasar oluşmasının mümkün olmadığını, zira davacı tarafça takip dosyasında söz konusu kaza nedeniyle sigortalıya ödenen miktar ve borcun kaynağının ne olduğu yönünde hiçbir somut açıklama yapılmadığını, müvekkil firmanın Ankara Anonim Türk Sigorta Şirketi tarafından tanzim edilen ... poliçe nolu trafik sigortasının mevcut olduğunu, davacı tarafın öncelikle sigorta firmasına başvurması gerektiğini, davacının icra dosyasında ödeme ile bir takım açıklamaları mevcut ise de tam olarak net olmadığını, davacı tarafın faiz isteminin yasal olmadığını, temerrüt oluşmadığını, yasal dayanaktan yoksun davanın reddini, davanın Ankara Anonim Türk Sigorta Şirketi'ne ihbarını talep etmiştir.
 
 …
@@ -201,6 +225,8 @@ Dosyanın incelenmesinde, Davacı tarafından, dava dışı ...'ya ait 34 ... pl
 
 ## İstanbul BAM 3. HD 2026/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194892800)
+
 Davacı vekili dava dilekçesinde; Müvekkilinin '' Katip Kasım Mah. ... Sokak ...
 
 …
@@ -210,6 +236,8 @@ Takip formunun dosya kapsamına sunulmadığı,Birleşen dosyada harca esas değ
 denilmektedir. Borçlunun icra inkar tazminatı ile mahkumiyeti açısından itirazın kötü niyetli olması şartı aranmayıp geçerli bir takibin ve itirazın bulunması, takip konusu alacağın belirlenebilir (likid) alacak olması ve davalının itirazında haksız olması gerekmektedir. Eldeki davada, borçlunun itirazında kısman haksız olduğu tespit edilmiş ise de, takip konusu alacağın haksız fiil niteliği arz eden kaçak elektrik tüketiminden kaynaklandığı ve yar- gılamaya muhtaç olduğu,dolayısıyla "likit" olmadığı gözetildiğinde icra inkar tazminatı şartlarının oluşmadığı değerlendirilmiştir.Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda vakıa ve hukuki değer- lendirme noktasında, usul ve esasa aykırılık tespit edilmediğinden, tarafların asıl ve birleşen davaya ilişkin istinaf başvurusunun HMK 353/1-b-1 md gereğince ayrı ayrı reddine karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2026/412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198121400)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; davacı tarafından dava dışı ...Lojistik .... Şti adına düzenlenen Yurtiçi Taşıyıcı Mali Mesuliyet Sigortası Poliçesi ile 01.05.2019 – 01.05.2020 tarihleri arasında yapılacak taşımalarda beher seferde araç başı 100.000-USD bedelinde azami teminat sağlandığı, "Özel Şart ve Teminat Kapsamı" başlığında sıralanan ...’nın sorumluluğu olmadan meydana gelen trafik kazaları nedeniyle tazminat taleplerinin 26.500-USD ile teminata dahil edildiği, davacı ...AŞ’nin eksper raporuna dayanarak 28.01.2020 tarihinde sigortalısına 37.485,38-USD, 28.05.2020 tarihinde 3.765,43-USD ödeme yaptığı, davacının sigortalısının dava dışı farklı müşterilerine ait farklı tür ve miktarda emtianın Ankara’dan .........’a nakliyesini akdi taşıyıcı sıfatı ile üstlendiği, fiili taşımayı davalı ... ..... .... Şti’ne devrettiği, davalı fiili taşıyıcının taşımayı mülkiyeti diğer davalı... .......
 Şti’ne ait olan çekici ve yarı römork ile yaptığı, nakliye esnasında tek taraflı meydana gelen trafik kazası sonucunda bir kısım emtianın zarar gördüğü, bir kısmının kaybolduğu, emtianın tam ve sağlam olarak alıcılarına tesliminin sağlanamadığı, davacı sigorta şirketinin ihbar üzerine atadığı eksper marifeti ile yapılan ekspertiz sonrası, eksper raporuna dayanarak, zarar için sigortalısına açılan hasar dosyası kapsamında önce 37.485,38-USD daha sonra da 3.765,43-USD tazminat ödeyerek halefiyet kazanması ve aynı zamanda bu tutarlarda temlik almasıyla, davalılar hakkında icra takiplerini başlattığı, taşımanın kısmen veya tamamen üçüncü bir kişi olan fiilî taşıyıcı tarafından yerine getirilmesi halinde bu kişinin eşyanın zıyaı, hasarı veya gecikmesi nedeniyle kendisi tarafından yapılan taşıma sırasında ortaya çıkan zarardan asıl taşıyıcı gibi sorumlu olduğu, kendi sigortalısının yardımcısı konumunda olan davalılara karşı davacı sigorta şirketinin halefiyet ilkesi kapsamında tazmin ettiği zararı rücu edemeyeceği, davalıların somut olayda sigortalının yardımcısı konumunda olduğu, bu haliyle davalıların eylemlerinden kaynaklı oluşan zarardan sigorta şirketinin sorumlu olduğu gerekçesiyle

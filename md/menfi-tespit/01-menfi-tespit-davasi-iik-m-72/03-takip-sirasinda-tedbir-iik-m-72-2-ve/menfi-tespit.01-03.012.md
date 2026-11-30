@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/2337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180799200)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... tarafından borçluları diğer davalı ... ve müvekkil ... olan keşide tarihi 07.08.2020, vade tarihi 07.10.2020 tarihli 230.000-USD meblağlı senede dayanılarak ... Asliye Ticaret Mahkemesi'nin 2023/161 D. İş ve 2023/160.
 
 …
@@ -38,6 +40,8 @@ Bu hukuk dalının amacı, bir yandan takip alacaklısının alacağına kavuşm
 6100 sayılı Hukuk Muhakemeleri Kanunu ise, İcra ve İflas Kanunu'nda bir hüküm olmayan hallerde, ancak İcra ve İflas Kanunu'nda açıkça gönderme olması (İİK 50, 68/a-4 gibi) veya bu kanunun özel veya genel hükümlerine aykırı olmaması (zorunlu dava arkadaşlığı) hallerinde uygulanabilir. Bu ilkeler ışığında HMK'nın 209/1. maddesinin ilamsız icra takiplerine etkisi değerlendirilmelidir. Bu maddeye göre “adi bir senetteki yazı veya imza inkar edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz.” Bu maddenin icra takiplerinde uygulanması gerektiğine ilişkin olarak İcra ve İflas Kanunun'da bir hüküm bulunmamaktadır.
 
 ## Sakarya BAM 7. HD 2025/2240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190366600)
 
 Davacı vekilinin dava dilekçesinde özetle; davacı aleyhine davalı tarafından Sakarya 3. İcra Dairesi 2023/3945 esas numaralı dosya ile haksız şekilde icra takibi başlatıldığını, davacı aleyhine başlatılan söz konusu haksız icra takibinde takibe konu edilen 25.000,00 euro bedelli senetten dolayı davacının, davalıya borçlu olmadığını, işletilmiş olan faiz ve talep edilen faiz oranlarının yüksek olduğunu ve itiraz ettiğini, Takibe konu 25.000,00 Euro bedelli 31.03.2023 vade tarihli senet içeriği incelendiğinde senet bedelinin nakten ödendiği yazıldığını; senet metninde bedelin nakden ödendiği yazılı olduğu için ispat yükünün nakden verdiği para karşılığı senet aldığını ileri süren davalı - alacaklıda olduğunu, Sakarya 3.
 
@@ -61,6 +65,8 @@ Bilindiği üzere, kambiyo senetleri soyut borç ikrarı niteliğinde olup, sene
 
 ## İstanbul BAM 13. HD 2025/2240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186814900)
+
 İlk Derece Mahkemesi 17/11/2025 tarih ve 2025/575 Esas sayılı ara kararında;"...Talep ihtiyati tedbire yöneliktir.Gaziantep İcra Dairesinin ... esas dosyası celp edilmiş incelenmesinde davacının taraf sıfatının bulunmadığı, borçlu konumda olmadığı anlaşılmıştır. Davacı dava konusu çekin zayi olması nedeniyle iptali kararı aldıklarını, çekte yetkili hamil olduklarını istirdatını talep etmektedir. İİK 72/3 m.gereği menfi tespit davasında borçlunun teminat karşılığı icra veznesindeki paranın alacaklıya ödenmemesini isteyebileceği, eldeki davanın menfi tespit olmayıp, davacının da borçlu olmadığı, bu nedenle paranın ödenmemesi yönündeki talebin reddi gerektiği, yine takip dosyasının tedbiren durdurulmasına imkan bulunmadığı, anlaşılmış, çek istirdatı davası olan işbu davada davacı tarafça sunulan belgelere göre istirdat davasında davacının haklılığını yaklaşık olarak ispatlayamadığından tedbir talebinin reddine dair aşağıdaki şekilde karar vermek gerekmiştir." gerekçesi ile, ''1-Tedbir talebinin reddine, '' karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -69,11 +75,15 @@ Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gere�
 
 ## İstanbul BAM 3. HD 2025/2184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167601700)
+
 Davanın kısmen kabulüne, Davacıların davalı kuruma 38.705,35-TL fatura bedelinden borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine, Verilmiş olan ihtiyati tedbir kararının karar kesinleşinceye kadar devamına, B-Birleşen Dava YönündenDavanın kısmen kabulüne, Bakırköy 7. İcra Müdürlüğünün ... esas sayılı icra takip dosyasında davalının yaptığın itirazın kısmen iptali ile takibin 52.153,85-TL asıl alacak 29.376,74-TL işlemiş faiz, 5.287,81-TL faizin KDV'si olmak üzere 86.818,40-TL toplam alacağın asıl alacağa takip tarihinden itibaren işleyecek yıllık %16,80 oranında faizi ve faizin KDV'si yürütülmek suretiyle devamına, fazlaya ilişkin istemin reddine, karar verilmiştir.Karara karşı davacı ve davalı tarafça istinaf kanun yoluna başvurulmuştur.Davacı/ birleşen dosya davalısı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak;
 EPTHY'nin 29-1-b-2 maddesine göre 1-b-1 'de belirtilen sürenin dışında, tüketicinin kaçak elektrik enerjisi kullanım başlangıç tarihinin doğru bulgu ve belgelerle tespit edilmesi halinde, kaçak tüketime ek olarak 1-b-12'de belirlenen başlangıç tarihinden itibaren ,doğru bulgu ve belgelerle tespit edilmiş kaçak elektrik enerjisi kullanım başlangıç tarihine kadar geriye dönük normal tüketim hesabı yapılır hükmün havi olduğunu, 06.01.2016 tarihli raporda Bilirkişi ... tarafından 27.12.2013 ile 29.08.2014 tarihleri arasındaki tüketim değerleri ay ay gösterilip, ani bir düşüş veya dikkat çekici bir değişiklik görülmediğinden bahisle eksik tüketim hesabı yapılmadığını, bilirkişi heyeti tarafından ise 10.01.2014 ile 29.08.2014 tarihleri arasındaki 234 gün üzerinden ek tüketim hesabı yapılmış olup, bu süre içindeki 26.02.2014-ile 29.08.2014 tarihleri arasındaki her bir ayın ortalama tüketim değerinin , tutanak sonrası yükseldiği kabul edilen 160 kwh. seviyesinden bile yüksek olduğu gerçeğini göz ardı edildiğini, Davalı şirket tarafından 36.768,70-TL tutarlı EK TÜKETİM faturası düzenlenmiş olup, bilirkişi heyetinin talebi de aşar şekilde 46.744,77-TL ek tüketim hesaplaması yapılmasının
 hatalı olduğunu ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir.
 
 ## Kayseri BAM 6. HD 2025/2164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179421900)
 
 Davacı vekilinin 07/10/2025 tarihli talep dilekçesi özetle; 01/10/2025 tarihli talep dilekçelerinde daha önce verilen ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbirin yerine icra takibinin durdurulmasına yönelik İİK 72/2 maddesi kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep ettiklerini, mahkemece 09/10/2025 tarihli ara karar ile ihtiyati tedbir taleplerinin reddine karar verildiğini, her ne kadar istinaf ilamının kesinleşmemesi sebebiyle talepleri reddedilmiş ise de, icra müdürlüğü kararı ile kesinleşme beklenmeden takibin iptali edildiğini, ayrıca istinaf karar ilamı davalı tarafa tebliğ edilmiş olup 15/10/2025 tarihi itibarıyla davalı tarafın kararı temyiz etme süresi de dolduğundan istinaf mahkemesi kararı kesinleşmiş olup davalı tarafın müvekkili aleyhine başlattığı icra takibi kesin olarak ortadan kalktığından dolayı taleplerinin tekrar değerlendirilmesi gerektiğini bildirerek ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbir kararı yerine İİK 72/2 maddesini kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep etmiştir.
 
@@ -88,14 +98,20 @@ Kayseri 2. Asliye Ticaret Mahkemesi'nin 17/10/2025 tarihli, 2025/595 Esas sayıl
 
 ## Adana BAM 9. HD 2025/2105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175318000)
+
 Somut olayda, davacı tarafından ihtiyati tedbir yoluyla davalıya ait ... antrepo kod nolu antrepodaki davacı şirkete ait 4.356,10 ton amonyum sülfat gübresi ürünleri üzerinde davalı tarafından uygulanan hapis hakkının tedbiren kaldırılması talep edilmiş ise de, davanın icra takibinden sonra açılan menfi tespit talebine yönelik olup, 2004 sayılı İİK'nun 72/3 maddesi ve 6100 sayılı HMK 390/3 maddesi gereğince davacı tarafından, davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat edecek nitelikte delillerin dosyaya sunulmadığı, antrepo kirasının ödenmemesi nedeniyle, davalı tarafından uygulanan hapis hakkının, ihtiyati tedbir yoluyla kaldırılması yönündeki talebin yargılamayı gerektirdiği ve uyuşmazlığın esasını çözümler nitelikte olduğu, tüm bu nedenlerle, ilk derece mahkemesince ihtiyati tedbir talebinin reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İstanbul BAM 3. HD 2025/2104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167346200)
 
 İhtiyati tedbir şartlarının oluşmadığı, kaçak elektrik tespit tutanaklarının aksi ispat edilinceye kadar geçerli belgelerden olduğu, %100 oranında teminat alınmadan tedbir kararı verilmiş olmasının hukuka aykırı olduğu, öncelikle ihtiyati tedbir kararının kaldırılması, aksi halde %100 oranında teminata hükmedilmesi istenmiştir.HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; ilk derece mahkemesindeki dava ,menfi tesbit ve tedbir talebine ilişkindir.Mahkemece öngörülen teminat davacı tarafça 30/05/2025 tarihinde yatırılmıştır.Dava ve talebin niteliğine göre ; somut olayda davacının menfi tespit talebine ilişkin asıl talebi yönünden uyuşmazlık yargılamaya muhtaç durumda olup, davanın henüz devam ettiği,davacının yargılamada kaçak tutanağının aksinin isbatı yönünden delil sunma imkanının bulunduğu , dava konusu yerin işyeri vasfında olması ve işyeri faaliyetinin devamı yönünden , elektriğin kesilmesi halinde ciddi bir zararın doğacağı hususunda yaklaşık ispat koşulunun yerine getirildiği, elektriğinin kesilmesinin , tedbir talep eden açısından telafisi zor ya da imkansızlık halinin bulunması karşısında ,somut olayda HMK.
 389 ve devamı maddelerde düzenlenen ihtiyati tedbir karar verilmesi için gerekli şartların mevcut olduğu anlaşılmakla , tedbir kararı verilmesinde ve bu gerekçelerle itirazın reddine karar verilmesinde usul ve hukuka aykırılık bulunmamaktadır.Bu tedbir ile ilgili olarak ,davacı taraftan yeterli teminat da alınmış olduğu anlaşılmıştır.Bu itibarla, ilk derece mahkemesince verilen kararın mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 43. HD 2025/2040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185477600)
 
 Asıl ve birleşen menfi tespit davalarında talep: İİK'nın 72/3. Maddesi kapsamında icra takibinin durdurulması yönünde ihtiyati tedbir kararı verilmesi istemidir.İstinafa gelen uyuşmazlık temelde, ihtiyati tedbir şartlarının oluşup oluşmadığı noktasındadır.İhtiyati tedbir isteyenler; davalı tarafın güvenilir kişi belirlenmesi nedeniyle yapılan bir takım işlemler ile, gerçekte kredi borcunun davalı tarafça ödenmemesine rağmen onların aracılığıyla ödenmesi nedeniyle alacağın temliğinin davalılar adına yapıldığını ve davalı tarafın icra dosyalarında gerçek bir alacağı bulunmadığı gerekçesiyle açılan menfi tespit davasında icra takiplerinin durdurulması yönünde ihtiyati tedbir kararı verilmesini talep etmiştir. İlk derece mahkemesince; değişik tarihlerde aynı gerekçe ile talep edilen ihtiyati tedbir talebinin reddine ilişkin kararların istinaf incelemesi dairemizce yapılmış ve istinaf taleplerinin reddine kesin olarak karar verilmiştir. Davacı taraf bu sefer dosyaya yeni sunulan hukuki mütalaaya dayanarak tedbir talebini yenilemiş ilk derece mahkemesince de talebin reddine karar verilmiştir. 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu(HMK)'nun 389/1.
 Maddesi, mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir, şeklindedir. HMK'nın 390/2 maddesine göre de, tedbir talep eden taraf, dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır. Ayrıca bu kapsamda ihtiyati tedbir talebinin somutlaştırılması gerekir.Yukarıda ifade edildiği üzere HMK'nın 390/2 maddesine göre, tedbir talep eden taraf, davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır. Yaklaşık ispattan anlaşılması gereken ise usul hukuku kurallarına göre kesin veya tam olarak ispat edilmesi değildir. Buradaki amaç davaya ilişkin yargılamadan farklı olarak, maddi hukuka dayanan hak bakımından nihai bir karar verip, uyuşmazlığı esastan sona erdirmek değildir. Yani ihtiyati tedbir kararı verilebilmesi için tam ispat gerekmez.
@@ -108,6 +124,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 
 ## İstanbul BAM 13. HD 2025/1992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184394200)
+
 …
 
 .....Tüm dosya kapsamında yapılan inceleme sonucunda; Talebin ... Bankası, Gebze/İzmit Şubesi'ne ait, 05/10/2025 tarihli , 100.000,00 TL bedelli, 2061041 seri nolu çek, ... Bankası, Gebze/İzmit Şubesi'ne ait, 05/11/2025 tarihli , 150.000,00 TL bedelli, 2061042 seri nolu çek, ... Bankası, Gebze/İzmit Şubesi'ne ait, 05/12/2025 tarihli , 150.000,00 TL bedelli, 2061043 seri nolu çek, ... Bankası, Gebze/İzmit Şubesi'ne ait, 31/12/2025 tarihli , 200.000,00 TL bedelli, ... seri nolu çeklerin icra takibine konu edilmemesi ve çeklerin ödenmesinin durdurulması talebine ilişkin olduğu, dosyaya sunulan ve incelenen evraklar gözetildiğinde ihtiyati tedbir talep edenin HMK 389 vd.
@@ -119,6 +137,8 @@ isteyen davacı vekilinin talebinin İİK 72/2.maddesi gereğince kabulü KABUL�
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178416100)
 
 İlk derece mahkemesince 21/07/2025 tarihli ara karar ile; " ... Talep eden vekilinin ihtiyati tedbir talebinin reddine ...
 
@@ -135,6 +155,8 @@ Dava; menfi tespit istemine ilişkindir.
 Davanın 2004 sayılı İİK'nın 72-(2) maddesinden kaynaklanan icra takibi öncesi menfi tespit davası olması nedeniyle tedbir kararı verilebilmesi için teminat yatırılmasının yeterli olması ile dosyadaki deliller dikkate alındığında çeklerin düzenlenerek verildiği Tufan Food Baharat Tarım Ürünleri Sanayi İç ve Dış Ticaret Anonim Şirketi ile Nabo Baharat Tarım Ürünleri Gıda Otomotiv Sanayi ve Ticaret Limited Şirketi yönünden ihtiyati tedbir talebinin kabulüne, bu aşamada kötü niyetli iktisabı yaklaşık olarak ispat edilemeyen Parafinans Faktoring A.Ş. ile dava dışı üçüncü kişiler yönünden ihtiyati tedbir talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2025/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158685700)
 
 HMK 389 maddesi kapsamında davacının tedbir talebinin kabulü ile, 20.02.2025 tarihli, ... nolu, ... tesisat/hizmet numaralı 1.708.331,58 -TL bedelli faturadan dolayı ihtiyati tedbir talep edenin talebi doğrultusunda 1.708.331,58 TL'nin %20'si oranında teminatın 341.666,316 -TL davacı tarafından yatırılması durumunda elektriğin kesilmemesi elektrik kesilmiş ise yeniden davalı şirket tarafından davacıya ait işletmeye enerji verilmesine, HMK 392/2 maddesine göre tedbir kararının uygulanması kararı veren mahkemenin yargı çevresinde bulunan veya tedbir konusu mal ya da hakkın bulunduğu yer icra dairesinde talep edilebileceğinden, tedbirin uygulanmasında yazı işleri müdürünün görevlendirilmesi talebinin reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur. " gerekçeleriyle 1-Davacının tedbir talebinin HMK.nun 389. Maddesi kapsamında kabulü ile;
 20.02.2025 tarihli, ... nolu, ... tesisat/hizmet numaralı 1.708.331,58 -TL bedelli faturadan dolayı ihtiyati tedbir talep edenin talebi doğrultusunda 1.708.331,58 TL'nin %20'si oranında teminatın 341.666,316 -TL nakit teminat (kesin ve süresiz teminat mektubu) davacı tarafından yatırılması durumunda tedbiren dava sonuna kadar davacıya ait işyerinde elektriğin kesilmesinin durdurulmasına, elektrik kesilmiş ise yeniden davacıya ait işyerine davalı şirket tarafından enerji verilmesine, karar verilmiştir. Bu karar itiraz üzerine duruşmalı olarak yapılan inceleme sonunda İlk Derece Mahkemesi tarafından; " Dava konusu mahal işyeri olup elektrik enerjisi iş yeri için "olmazsa olmaz" koşuludur. Kesintinin, davacının ticari işletme faaliyetinin durmasına sebep olacağı, bu haliyle davacının ağır ekonomik kayıplara uğrayacağı, hukuk güvenliği bakımından şirketlerin ticari faaliyetlerinin devam ettirilmesi, ekonomik canlılığın devamının sağlanması, enerji ihtiyacının kesilmesi halinde sekteye uğrayacağı ve enerjinin kesilmesi halinde davacının telafisi güç zararının doğacağı hususunda yaklaşık ispat vasıtası getirilmiş olmakla HMK 389 md gereğince, dava konusu "... Mah. ... cad. No:...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/2261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162759800)
+
 Davalı şirket vekili; davalı doktor tarafından yapılan muayene ve tetkikler sonucunda davacıya septik artrit teşhisi konulduğunu, davacıya ait epikriz raporunda yer alan bulgular dikkate alınarak hastanın daha ağır bir sonuçla karşılaşmaması için ameliyat kararı alındığını, davacıya doku kaybı nedeniyle oksijen tedavisinin önerilmesinden amputasyona kadarki süreçte takibinde olmadığını, davalı doktorun mevcut vakada tıbbın ulaştığı seviye itibari ile teşhis ve tedavide kullanılan modern teknikleri kullandığını ve deontoloji kurallarına harfiyen uyduğunu, davacının taburcu olduktan sonra önerilen tedaviye devam etmediğini, 10 ay sonra ...
 
 …
@@ -42,6 +44,8 @@ Buna göre, İlk Derece Mahkemesince; akademik kariyer sahibi, genel cerrah, ort
 
 ## Yargıtay 3. HD 2025/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155389200)
+
 Davalılar vekili; davacı ...'in 21.06.2010 tarihinde müvekkili şirkete ait hastaneye doğum için müracaat ettiğini, saat 11.00’da yatışı yapıldığını, saat 12.45’te müvekkil Op. Dr.
 
 …
@@ -57,6 +61,8 @@ O halde Mahkemece; bebeğe enfeksiyon buluşmasına neden olabilecek sebepler de
 İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154738400)
 
 Davacı vekili; müvekkili Hatice'nin 2016 yılının Mayıs ayında davalı şirkete ait hastanede rahminin alındığını, ancak ameliyatta doktorun hatasından kaynaklı olarak çok fazla kan kaybettiğini, kendisine 10 ünite kan verildiğini, 13 gün hastanede yattığını, bundan bir yıl sonra hastane tarafından kendisine ulaşılarak Kızılaydan gelen bilgiye göre ameliyat sırasında verilen kanda Hepatit B virüsünün bulunduğunun bildirilmesi üzerine müvekiline yapılan kan tahlilleri sonucunda müvekkilinde Hepatit B virüsü tespit edildiğini, hem hastanenin hem de Kızılayın gerekli özeni göstermeyerek müvekkilinin hastalanmasına sebep oldukları için sorumlu olduklarını, müvekkilinin, sürekli olarak kontrollere gitmek zorunda kaldığını, eşi ve çocuklarına bulaştırma korkusu taşıdığını, hastalığın kronikleşmesi durumunda olayın siroz veya karaciğer kanseri ile sonlanabileceğini, müvekkilinin eşinin de bu durum nedeniyle tedirgin olduğunu ve sürekli tahlil yaptırmak zorunda kaldığını ileri sürerek; müvekkili Hatice için 400.000,00 TL, Tamer için 100.000.00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte, davalılardan müteselsilen ve müştereken tahsiline karar verilmesini
 talep etmiştir.
@@ -76,6 +82,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2025/1216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149694100)
+
 Davacı vekili; 04.04.2014 tarihinde öksürük şikayeti ile davalı şirkete ait ...
 
 …
@@ -87,6 +95,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 12.02.2020 tarihli ilamıyla; bilirk
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145479100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin eğlence sektöründe oryantal olarak çalıştığını, fiziki görünümündeki hoşnutsuzluk ve kaygıları nedeniyle kalçalarına davalı hastanede diğer davalı doktor ...’ın gerçekleştirdiği operasyonla silikon taktırdığını, ancak yapılan operasyondan sonra müvekkilinin kalçalarındaki şişme, morarma ve şiddetli ağrılardan dolayı hastanede tedavi görerek sağlığına kavuşmak için yeniden ameliyat olmak zorunda kaldığını, davalıların edimlerini gereği gibi ifa etmediklerini, ameliyattan önce müvekkiline ameliyat ve riskleri konusunda gerekli aydınlatma ve bilgilendirmeyi yapmadıklarını, davalı doktorun hiçbir teknik inceleme ve araştırma yapmaksızın müvekkilini ameliyat ederek yüksek özen yükümlülüğüne, meslek etik ve kurallarına aykırı davrandığını, her iki davalının kusurlu eylemleri nedeniyle müvekkilinin maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat, ilaç, hastane masrafları, yol vs. giderler için şimdilik 15.000,00 TL, müvekkilinin çalışamamasından kaynaklanan kazanç kaybı ve olumsuz sonuçlanan operasyon nedeniyle ekonomik geleceği sarsıldığından ileride uğraması muhtemel kazanç kaybı için
 şimdilik 8.000,00 TL, müvekkilinin eski hâline dönebilmesi için yapılacak tedavi ve her türlü tıbbî müdahale, ilaç vs. giderler için şimdilik 7.000,00 TL olmak üzere neticede 30.000,00 TL maddi tazminat ile davalıların kusurlu eylemlerinden dolayı başarısızlıkla sonuçlanan estetik operasyon nedeniyle müvekkilinin yaşadığı ciddi ruhsal sıkıntı ve bozulan psikolojisine karşılık 50.000,00 TL manevi tazminat olmak üzere toplam 80.000,00 TL’nin davalılardan müştereken ve müteselsilen tahsiline; tüm alacak kalemleri için ilk ameliyat tarihi 20.11.2010 tarihinden itibaren yasal faiz uygulanmasına karar verilmesini talep etmiştir.
@@ -104,6 +114,8 @@ Bakırköy 8. Asliye Hukuk Mahkemesi'nin 26.02.2019 tarihli ve 2018/688 E., 2019
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142248600)
 
 Davacılar vekili, müvekkili ...'in eşi ve diğer müvekkillerinin annesi müteveffa Remziye'nin hamileliğinin son haftalarında yüksek ateş ve öksürük şikayeti ile Kızıltepe Devlet Hastanesine gittiğini ve 17 ila 20 Ocak 2013 tarihleri arasında yatarak tedavi gördüğünü ve kendi rızası ile taburcu olarak ayrıldığını, aynı gün şikayetleri hakkında bilgi sahibi olan davalı doktora göründüğünü, doğum için daha zaman olmasına ve ateş ile öksürüğünün olduğunu bildirmesine rağmen doktorun 21.01.2013 günü sezeryan ile doğumu gerçekleştirdiğini, Remziye’nin doğumdan sonraki gün solunum sıkıntısının arttığını ve nefes alamaz hale geldiğini, bunun üzerine ambulans uçakla Adana Çukurova Üniversitesi Tıp Fakültesi Balcalı Hastanesi Sağlık, Eğitim ve Araştırma Hastanesine kaldırıldığını, 17 gün yoğun bakımda kaldıktan sonra 16.02.2013 tarihinde vefat ettiğini, ölüm sebebinin kayıtlara ARDS, H1N1 enfeksiyonu ve sezaryen sonrası solunum sıkıntısı olarak geçtiğini, davalının müteveffanın ateş ve öksürük şikayetini ve yatarak tedavisinde çok miktarda ilaç ve serum aldığını bildiğini, davalı Hastanede yapılan tetkiklerde hastalığının tanısının konamadığını, hastane tetkiklerinin yanlış olduğunu, davalı
 doktorun bu şikayetleri basite aldığını, gerekli tetkikleri yaptırmadan riskli doğum yaptırdığını ve ölüme sebebiyet verdiğini, müvekkili Ayşenur’un annesini hiç göremediğini, diğer çocuklarının da en büyüğünün 8 yaşında olup anne şefkatinden mahrum kaldıklarını ileri sürerek müvekkillerinin her biri için 25.000,00 TL manevi tazminat ile 100,00 TL maddi tazminatın davalılardan müteselsilen ve müştereken tahsiline karar verilmesini talep etmiştir.
@@ -123,6 +135,8 @@ yapılan uygulamaların tıp kurallarına uygun olduğu kanaatine varıldığı,
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142127700)
 
 Davacılar vekili; murisleri ...'in artan bel ve kalça ağrıları nedeniyle davalı ...
 
@@ -144,6 +158,8 @@ Hükme esas alınan bilirkişi raporunda açıklandığı üzere, davacılar mur
 
 ## Yargıtay 6. HD 2025/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139032700)
+
 Davalılar vekili cevap dilekçesinde: söz konusu müdahaleden müvekkili şirketin mesul tutulmaması gerektiğini bu yönde husumetten reddini talep ettiklerini, esasa ilişkin olarak da yapılan tevdi ve müdahalelerin tıbbi gereklere uygun olduğunu, dava dilekçesinde anlatılan olay şeklinin tıbbi gerçeklikten uzak olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -156,6 +172,8 @@ sonuç ve komplikasyonların meydana gelebileceği bilgisinin detaylı şekilde 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141176900)
 
 Davacı vekili; müvekkilinin doğuştan sağ ayağının dış yan kısmında deformite bulunduğunu, tedavi için davalı doktorun çalıştığı davalı şirketin işlettiği özel hastaneye başvurduğunu, davalı doktorun bunun basit bir operasyon olduğunu, ayağındaki deformitenin düzeleceğini ve iki ay içinde hiçbir şeyinin kalmayacağını belirtmesi üzerine 29.08.2006 tarihinde ameliyat olduğunu ancak ayağındaki ağrıların geçmediğini, ayaktaki deformitenin artarak devam etmesi üzerine başka bir doktor tarafından olaydan bir yıl sonra tekrar aynı operasyonu geçirmek zorunda kaldığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi, 50.000,00 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan tahsilini istemiş, 23.05.2012 tarihli ıslah ile maddi tazminat talebini 14.644,47 TL'ye yükseltmiştir.
 
@@ -172,6 +190,8 @@ Bir mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda, ken
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107967000)
 
 Davacılar vekili; müvekkili ...'nın davalı hastanede diğer davalı doktor kontrolünde 22.05.2017 tarihinde sezeryan doğumuna alındığını, doğum sonrasında sondasının içinde aşırı kan olduğunun fark edildiğini, kanın idrar yolu enfeksiyonu ile ilgili olup olmadığını davalı doktora sorduklarında enfeksiyona tedbiren önlem aldığını söyleyerek ve sonda takarak 23.05.2017 tarihinde taburcu edildiğini, ağrılarının ve sancılarının devam ettiğini, davalı doktorun durumun geçici olduğunu belirterek yine ağrı kesici gibi bir takım ilaçlarla taburcu ettiğini, müvekkilinin tekrar fenalaştığını, bu defa Uludağ Üniversitesine başvurduğunu ve yatışının yapıldığını, yapılan kontroller sonucunda mesanesinde yaklaşık 3 cm'lik açık olduğunun tespit edildiğini ve ameliyata alındığını, kısa aralıklarla üç kez cerrahi müdahale geçirdiğini, davalı doktorun olumsuz ihtimalleri düşünmeksizin ve gerekli tedbirleri almaksızın müvekkilinin sağlığını tehlikeye attığını, bu süreçte müvekkilinin eşinin ve çocuklarının olumsuz etkilendiğini, manevi zarar gördüklerini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 200,00 TL maddi ve 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek
 yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
@@ -190,6 +210,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2024/4095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112844900)
+
 Davalı ... vekili cevap dilekçesinde; olay günü anjio laboratuarında işlemci hemşire olarak çalıştığını, hasta ...'yu anjio işlemine hazırladığını, bu arada anjio cihazını kullanan ...’ın hastanın üzerini steril örtü ile örttüğünü, ameliyathane içerisinde belli bir görev paylaşımlarının olmaması nedeniyle teknisyenlerin de hasta hazırlamada yardımcı olduğunu, olay günü ...'ın temizlik görevlisi ...'tan oradaki kaba serum fizyolojik dökmesini istediğini, ...’un da döktüğünü, bu sırada kendisinin de hasta başında EKG elektrotlarını taktığını, davalı Dr. ...'un da anjioya başladığını, bu sırada sheath (kılıf) yerleştirdiğini, serum fizyolojik çekerek damara verdiğini, hastanın bağırdığını, bu işlem tekrarlanınca hastanın tekrar bağırdığını ve işlemin sonlandırıldığını, bu sırada kendisinin de kumanda odasında olduğunu, davalı doktor ...'un sıvıda bir problem olduğunu düşündüğünü, serum fizyolojiği kimin döktüğünü sorduğunu, hizmetli ...'un “Ben döktüm” dediğini, hizmetliden şişe istendiğinde alkol koktuğunun anlaşıldığını, kendisinin kardiyoloji bölümünde 17.10.2005 tarihinde göreve başladığını, göreve başladığında kendisine hangi işi yapacağı konusunda bir şey tebliğ edilmediğini,
 görev bölümü yapılmadığını, olay günü serum fizyolojik dökülmesi konusunda kendisinin bir talimatının olmadığını ve tarafına kusur atfedilemeyeceğini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -206,6 +228,8 @@ Dosya kapsamından, Zonguldak Karaelmas Üniversitesi Araştırma ve Uygulama Ha
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle taraf vekillerinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104987500)
 
 Davacı vekili; müvekkillerinin çocuğu olan ...'nın öksürük, hırıltı şikayetiyle davalı hastaneye başvurduğunu, gereken tedavinin geciktirildiğini, bu süreçte çocuğun karnının şişmeye devam ettiğini, daha sonra çocuğun Hatay Devlet Hastanesi'ne sevk edildiğini, burada yoğun bakıma alınan çocuğun bağırsak ve midesinin delindiğinin anlaşıldığını, çocuğa uygulanan tedavinin hatalı olduğunu, hastane ve hekim tarafından aydınlatılmış onam yükümlülüğünün de yerine getirilmediğini beyanla çocuğun kalıcı maluliyetinin belirlenerek maluliyet kaynaklı maddi zararının tespiti ve tazmini, tıbbi tedavi kaynaklı tedavi gideri ile yol ücretleri ile refakatçi zararının HMK 107 maddesi uyarınca belirlenerek avans faizi ile birlikte tahsilini talep etmiştir.
 

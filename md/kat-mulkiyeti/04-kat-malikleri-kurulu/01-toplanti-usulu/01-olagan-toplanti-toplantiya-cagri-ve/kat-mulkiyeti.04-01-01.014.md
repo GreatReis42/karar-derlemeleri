@@ -207,7 +207,7 @@ Dosya kapsamından ve özellikle iptali istenilen kararlar ile dava dilekçesi i
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876058900)
 
-Dosya içindeki bilgi ve belgelerin incelenmesinden 5.9.2005 günlü kat malikleri kurulu toplantısına katılan 11 numaralı bağımsız bölümün maliki Dehri Tiflis'in davada taraf gösterilmediği anlaşılmıştır. Yargıtay uygulamalarında kat malikleri kurulu toplantılarına katılıp oyuyla kararın oluşmasını sağlayan tüm kat maliklerinin, iptali istenen kararla ilgili olarak açılan davada davalı olarak gösterilmesi bir zorunluluk olarak kabul edilmektedir.
+Dosya içindeki bilgi ve belgelerin incelenmesinden 5.9.2005 günlü kat malikleri kurulu toplantısına katılan 11 numaralı bağımsız bölümün maliki ...'in davada taraf gösterilmediği anlaşılmıştır. Yargıtay uygulamalarında kat malikleri kurulu toplantılarına katılıp oyuyla kararın oluşmasını sağlayan tüm kat maliklerinin, iptali istenen kararla ilgili olarak açılan davada davalı olarak gösterilmesi bir zorunluluk olarak kabul edilmektedir.
 
 ## Yargıtay 18. HD 2008/7197 K.
 

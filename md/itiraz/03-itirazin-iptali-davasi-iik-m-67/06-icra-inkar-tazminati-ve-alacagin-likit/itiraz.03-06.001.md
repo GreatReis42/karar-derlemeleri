@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920490900)
+
 Davacı ... vekili asıl dava dilekçesinde; müvekkiline eşinden boşandıktan sonra babasından dolayı ölüm aylığı bağlandığını, ev sahiplerinin dul kadına evlerini kiraya vermek istememeleri sebebiyle eski eşinin kira sözleşmesini imzaladığını ancak boşandıktan sonra eski eşiyle aynı evde birlikte yaşamadıklarını, Kurum tarafından müvekkilinin boşandıktan sonra eski eşi ile birlikte yaşadığı gerekçesiyle aylığı kesildiğini ve 13.043,98 TL borç çıkarıldığını, Kurum işleminin hukuka aykırı olduğunu ileri sürerek Kurum işleminin iptali ile kesilen aylıkların faiziyle ödenmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ miktara ilişkin olmadığı, tespit hükmü de içerdiği, bu nedenle ön sorun
 
 ## Yargıtay HGK 2020/904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638624900)
+
 26\. 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 67. maddesi uyarınca itirazın iptali davası; alacaklının, icra takibine karşı borçlunun yaptığı itirazın iptali ile İİK’nın 66. maddesine göre itiraz üzerine duran takibin devamını sağlamayı amaçladığı bir eda davası olup, itirazın tebliğinden itibaren bir yıllık süresinde açılan davada borçlunun itirazında haksızlığının belirlenmesi ve alacağın likit olması hâlinde, istem varsa borçlu aleyhine icra inkâr tazminatına da hükmedilebilir (Kuru, B.: İcra ve İflâs Hukuku, 2006, s. 219, 223).
 
 Yargıtay Daireleri ile Hukuk Genel Kurulunun kararlılık kazanmış uygulamasına göre; itirazın iptali davalarında 2004 sayılı İİK’nın 67/2. maddesi çerçevesinde alacaklı yararına icra inkâr tazminatına hükmedilebilmesi için, usulüne uygun şekilde yapılmış bir icra takibinin bulunması, borçlunun süresi içerisinde ödeme emrine itiraz etmesi, alacaklının bir yıl içinde itirazın iptali davasını açması ve davasında haklı çıkarak icra inkâr tazminatı talep etmiş olması gereklidir. Burada, borçlu itirazının kötü niyetle yapılmış olması ve alacağın bir belgeye bağlanmış bulunması koşulları aranmaz.
@@ -47,6 +51,8 @@ Yargıtay Daireleri ile Hukuk Genel Kurulunun kararlılık kazanmış uygulamas�
 Birleşen dava yönünden, davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2017/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332564800)
 
 Davalı vekili davanın reddini istemiştir.
 
@@ -70,6 +76,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2012/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58805600)
+
 Mahkemece itirazın iptali ile asıl alacak ve faiz yönünden takibin devamına ve alacak likit olduğundan % 40 icra inkar tazminatı ile tahsiline karar verilmiş ve bu karar süresinde taraflar vekillerince temiz edilmiştir.
 
 …
@@ -83,6 +91,8 @@ Somut olayda davacıların kesinleşen 2004/655 Esas sayılı dosyada hak ettikl
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17004000)
 
 Davalı vekili, dava konusu bilgisayarların müvekkilinin davacı banka ile çalışmaya başlaması için hediye olarak verildiğini, malların mülkiyetinin davalıya ait olduğunu, bu durumun bankacılıkta yaygın bir uygulama olduğunu, ödeme emrinde cihazlar için talep edilen miktarların fahiş olduğunu bildirerek davanın reddini savunmuştur.
 
@@ -106,6 +116,8 @@ S 0 N U Ç : Davacı/Alacaklı vekilinin temyiz itirazlarının reddi ile, diren
 
 ## Yargıtay HGK 2006/341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76828000)
+
 Davalı vekili davacının %1 karla asfalt satmayı taahhüt etmesine rağmen %35 kar ekleyerek fatura tanzim ettiğini beyan ederek davanın reddini savunmuştur.
 
 Mahkemece davacının ton başına uyguladığı birim fiyatın yasa ve tarafların iradesine uygun olduğu gerekçesiyle davanın kısmen kabulüne, davacının itirazının 9.770.327.784.- TL.’lik kısmının iptaline, bu miktara takip tarihinden itibaren %70 oranını geçmemek üzere yasal faiz uygulanmasına, davacının icra inkar tazminatı talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -125,6 +137,8 @@ Yargıtay Daireleri ve Hukuk Genel Kurulu’nun kararlılık kazanmış uygulama
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile,direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76678500)
 
 Mahkemece benimsenen bilirkişi raporu doğrultusunda, davanın kısmen kabulüne, davalıların itirazlarının iptaline dava tarihi itibariyle 1.043.561.848 TL. asıl alacak olmak üzere 1.909.042.839 TL. üzerinden takibin devamına takdiren %40 itibariyle 736.617.135 TL. icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
@@ -155,6 +169,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile,direnme kararının y
 
 ## Yargıtay 3. HD 2026/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198225200)
+
 Davacı vekili; müvekkili ile davalılar arasında 2005 yılında adi ortaklık kurulduğunu, bu ortaklığın tasfiyesi amacıyla 15.03.2011 tarihinde "Mutabakat Zaptı" başlıklı Protokolün düzenlendiğini, bu Protokole göre davalıların müvekkiline 106.000 Euro ödemeyi kabul ettiklerini, 70.000 Euroyu tahsil ettiklerini, kalan 36.000 Euro için Protokolün ikinci maddesinde, "... adına yapılan icra takibinde ...'tan alınacak 36.000 Euro ...'a ödenecektir. Takip semeresiz kalırsa ... ...'a 18.000 Euro ödeyecektir." şeklinde düzenleme yapıldığını, dava yoluyla davalılardan 11.139 Euro daha tahsil edildiğini, kalan 24.861 Euro için Kırşehir 2.
 
 …
@@ -170,6 +186,8 @@ Yabancı para cinsinden yapılan icra takiplerine vaki itirazın iptali davasın
 Temyiz olunan Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/9115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111246500)
 
 Davacı vekili dava dilekçesinde; davacı ile davalının toplam 336.300,00 USD bedel ile ...
 
@@ -190,7 +208,9 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin ve katılma yoluyl
 
 ## Yargıtay 4. HD 2024/7815 K.
 
-Davacı vekili dava dilekçesinde; davacı şirket ile ... arasındaki 'Edirne Belediyesi Kent Güvenlik Yönetim Sistemi, Trafik Elektronik Denetleme Sistemleri Kurulumu, Bakımı ve Onarımı ve 5 yıl süre ile İşletilmesi İşi' sözleşmesi kapsamında kurulan bir elektronik denetleme cihazına, davalı ...’in, ruhsatı diğer davalı ...’e ait 22 HR 601 plakalı traktörü ile kasten çarparak zarar verdiği, davalı ...’in mala zarar verme suçundan Edirne 3. Asliye Ceza Mahkemesinin 2016/100 E, 2016/466 K. sayılı kararı ile cezalandırıldığı, elektronik cihazın Belediyece henüz kesin kabulü yapılmadan bu zarar verildiği için, davacının cihazı yenisi ile değiştirmek zorunda kaldığı, bununla ilgili olarak 116.820 EURO para ödemek zorunda kaldığı, bunun 69.665 TL'nin Mapfre Sigorta A.Ş. (cihazın sigortacısı) tarafından ödendiği, kalan Euro’nun TL karşılığı 332.768,33 TL üzerinden Edirne 3.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112693300)
+
+Davacı vekili dava dilekçesinde; davacı şirket ile ... arasındaki 'Edirne Belediyesi Kent Güvenlik Yönetim Sistemi, Trafik Elektronik Denetleme Sistemleri Kurulumu, Bakımı ve Onarımı ve 5 yıl süre ile İşletilmesi İşi' sözleşmesi kapsamında kurulan bir elektronik denetleme cihazına, davalı ...’in, ruhsatı diğer davalı ...’e ait ... plakalı traktörü ile kasten çarparak zarar verdiği, davalı ...’in mala zarar verme suçundan Edirne 3. Asliye Ceza Mahkemesinin 2016/100 E, 2016/466 K. sayılı kararı ile cezalandırıldığı, elektronik cihazın Belediyece henüz kesin kabulü yapılmadan bu zarar verildiği için, davacının cihazı yenisi ile değiştirmek zorunda kaldığı, bununla ilgili olarak 116.820 EURO para ödemek zorunda kaldığı, bunun 69.665 TL'nin Mapfre Sigorta A.Ş. (cihazın sigortacısı) tarafından ödendiği, kalan Euro’nun TL karşılığı 332.768,33 TL üzerinden Edirne 3.
 
 …
 
@@ -198,7 +218,7 @@ Davalı vekili cevap dilekçesinde; dava konusu olayın, ceza mahkemesinde de te
 
 …
 
-Davacı şirket tarafından ihalesi alınarak kurulumu yapılan ve ihbar olunan belediyenin geçici kabulünü yaptığı elektronik denetleme cihazına, davalı ...'in, diğer davalı ... adına kayıtlı 22 HR 601 plakalı traktörü ile kasten çarparak zarar verdiği, davalı ...'in bu eyleminin Edirne 3.
+Davacı şirket tarafından ihalesi alınarak kurulumu yapılan ve ihbar olunan belediyenin geçici kabulünü yaptığı elektronik denetleme cihazına, davalı ...'in, diğer davalı ... adına kayıtlı ... plakalı traktörü ile kasten çarparak zarar verdiği, davalı ...'in bu eyleminin Edirne 3.
 Asliye Ceza Mahkemesinin 2016/100 Esas 2016/466 Karar sayılı kararı ile tespit edildiği, yargılama sırasında yaptırılan bilirkişi incelemesine göre; cihaza verilen ve davacı tarafa ödenmesi gereken zarar miktarının 153.449,65 TL olduğu, bu zarar miktarından eylemi kasten gerçekleştiren davalı ... ile eylemin gerçekleştirilmesinde kullanılan motorlu araç sahibi olan davalı ...'in müteselsil olarak sorumlu oldukları, davalı ...'in; kasıtlı eyleminden kaynaklanan %100 kusuru nedeniyle, davalı ...'nin ise Borçlar Kanunu'nun "kusursuz sorumluluk" hükümleri gereğince sorumlu oldukları, her ne kadar davalılar vekilinin savunmasında "eylemin kasıtlı bir eylem olması nedeniyle kusursuz sorumluluk hükümlerinin araç sahibi hakkında uygulanamayacağı" ileri sürülmüş ise de, Borçlar Kanunu'nun haksız eylem sorumluluğunu düzenleyen hükümleri gereğince; haksız eylemin bir unsuru olan "kusur" genel kavramının içinde "kasıt" unsurunun da yer aldığı, yani aslında kastın da genel anlamda bir kusur türü olduğu göz önüne alındığında, kasıtlı eylem için de, bir motorlu aracın işletilmesinden kaynaklanan zarar verme eylemi bakımından kusursuz sorumluluk ilkelerinin uygulanması gerektiği, diğer taraftan;
 yine davalılar vekilinin savunmasına göre "EDS cihazı ile ilgili gerekli güvenlik önlemleri alınmadığı için müterafik kusur uygulanması gerektiği" dile getirilmiş ise de, bir taraftan;
 EDS cihazı ile ilgili sigorta poliçesindeki "malzemelerin depolandığı alanın etrafının çitle çevrilecek olması" koşulunun yere sabitlenen böyle bir cihaz için değil, hırsızlığa konu olabilecek menkul eşyalar için konulmuş matbu bir hüküm olmasına, diğer taraftan ise; cihazın belediye tarafından geçici kabulü yapılmış olsa bile, ceza mahkemesi kararında da belirtildiği üzere, "kamu malı" olup herhangi bir koruması olmasa bile kamunun (şehirde yaşayan tüm insanların) tekafülü (koruması) altında olmasına, ayrıca zaten kasten gerçekleştirilen bir eylem için cihazın etrafının bir güvenlik çemberiyle çevrilmesinin faydasız olması hususuna göre, olayda müterafik kusur durumunun uygulanmayacağı, dolayısıyla; bilirkişi incelemesi sonucunda belirlenen zarar miktarından araç sahibi (işleteni) olan davalı ... ile aracı kasten cihaza çarpan davalı ...'in müteselsilen sorumlu oldukları, konu ile ilgili yapılan icra takibine yaptıkları itirazda belirlenen miktar kadar haksız oldukları, ancak davacı tarafın da icra takip miktarını 327.768,33 TL olarak başlatması nedeniyle 153.449,65 TL miktarın dışında kalan kısım ile ilgili olarak haksız olduğu, diğer taraftan; her ne kadar icra inkar tazminatı
@@ -209,6 +229,8 @@ istenmiş ise de, zarar miktarının yargılama sonucunda bilirkişi incelemesi 
 Değerlendirme bölümününde açılanan sebeple; davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 7. HD 2024/4352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095761600)
 
 Davacı vekili; Burdur...Üniversitesine ait olan belirli taşınmazlar üzerinde 3000 kişilik Öğrenci yurdu ile en fazla 5000 m2 alana sahip ticari alan ve idarenin göstereceği başka bir bölgede kapalı alana sahip Turizm Yüksekokulu Uygulama alanları ile misafirhane yapılmak amacıyla üniversite ile ... Yapı Sanayi Enerji ve Mühendislik A.Ş. arasında 35 yıllık irtifak hakkı sözleşmesi imzalandığını, daha sonra ... Yapı Sanayi Enerji ve Mühendislik A.Ş. tarafından davalı adına bir şirket kurulduğunu, sırf bu sözleşmede belirtilen işleri rahat ve düzgün yapabilmek için ...
 
@@ -231,6 +253,8 @@ Somut olayda; davacı ile davalı arasında imzalanan 11.12.2017 tarihli sözle�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104980400)
 
 Davacı vekili; davalının kaçak elektrik kullandığının 21.11.2012 tarihli tutanakla belirlendiğini, kaçak elektrik kullanım bedeli, gecikme zammı ve gecikme zammı KDV'sinden oluşan toplam 56.146,69 TL alacağının tahsili için girişilen icra takibine davalının itirazının haksız olduğunu ileri sürerek itirazın iptali ile takibin devamına, davalının icra inkar tazminatına mahkum edilmesini talep etmiştir.
 

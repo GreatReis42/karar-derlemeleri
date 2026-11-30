@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824292300)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile dava dışı ... Makina Ltd.
 
 …
@@ -33,6 +35,8 @@ Eldeki dava; genel kredi sözleşmesine kefaletten kaynaklanan alacağın tahsil
 konu borç ve fer’ileri yönünden (rakam olarak) davalı tarafın bir itirazı olmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 ## Yargıtay HGK 2022/894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790213100)
 
 4\.
 
@@ -49,6 +53,8 @@ Yukarıdaki açıklamalar ışığında somut olaya gelindiğinde; eldeki dava 2
 Davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717220800)
 
 Davacı vekili dava dilekçesinde; müvekkili bankanın dava dışı ...’e kredili mevduat hesabı ile cari hesap kullandırdığını ve çek koçanları tahsis ettiğini, ayrıca taksitli krediler de kullandırdığını, davalının 12.03.2010 tarihli genel kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, kredi ödemelerinin yapılmaması üzerine borçlulara ihtarname gönderildiğini ve borcun ödenmemesi nedeniyle icra takibi başlatıldığını, davalının haksız olarak icra takibine itiraz ettiğini, davalının 10.000TL limitli kefaleti nedeniyle bu meblağ ile borçtan sorumlu olduğunu ileri sürerek itirazın iptali ile takibin devamına ve asıl alacağın %40’ı oranından az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -72,6 +78,8 @@ Bu durumda uyuşmazlığın çözümü için davacı banka tarafından, dava dı
 
 ## Yargıtay HGK 2020/117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579553800)
+
 Davacı vekili 23.03.2012 tarihli dava dilekçesinde; alacağını temlik aldıkları dava dışı Denizbank A.Ş. ile dava dışı Pizaş Pamukkale El Sanatı İşleri Tic. A.Ş. arasında genel kredi sözleşmesi akdedildiğini, davalı-borçlu ...’ın da işbu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, dava dışı şirketin kredi borcunu ödememesi üzerine kredi borcunun Denizli 4.
 
 …
@@ -87,6 +95,8 @@ Davalı vekili 09.04.2012 tarihli cevap dilekçesinde; dava dilekçesi ekinde ta
 Direnme kararının temyizi üzerine Genel Kurul çoğunluk görüşü özel dairenin bozma gerekçesini benimseyerek direnme kararının bozulmasına karar verilmiştir.
 
 ## Yargıtay HGK 2016/146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232538500)
 
 Davalı, davanın reddini savunmuştur.
 
@@ -104,6 +114,8 @@ Davacı vekili, müvekkili banka tarafından davalı lehine Kredi Kartı Üyelik
 
 ## Yargıtay HGK 2015/1277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169410000)
+
 Dava, itirazın iptali ve kötüniyet tazminatı istemine ilişkindir.
 
 …
@@ -120,6 +132,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının reddi ile direnme kararın
 
 ## Yargıtay HGK 2015/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112994600)
+
 Davacı banka vekili, Karşıyaka Asliye Ticaret Mahkemesi'nin 2008/349 Esas sayılı dosyasında müvekkili ile dava dışı B. Ltd. Şti. arasında yapılan genel kredi sözleşmesini davalı H..
 
 …
@@ -135,6 +149,8 @@ Bankanın temyizine gelince; Kredi sözleşmesinin kefil olarak imzalayan N.. N.
 S O N U Ç : Asıl ve birleşen davacı banka vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/10084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188913400)
 
 Davalı vekili cevap dilekçesinde; davalı banka ile dava dışı ...
 
@@ -157,6 +173,8 @@ Yukarıda (2) numaralı bentte açıklanan sebeplerle; davacı vekilinin temyiz 
 
 ## Yargıtay 12. HD 2025/1152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127090300)
+
 Borçlunun icra mahkemesine başvurusunda, alacağın ipotekle teminat altına alınması nedeniyle İİK'nın 45. maddesi gereğince, hakkında öncelikle rehnin paraya çevrilmesi yoluyla takip yapılması gerekirken alacaklı tarafından önce genel kredi sözleşmesi ve hesap kat ihtarnamesine dayalı olarak genel haciz yolu ile ilamsız icra takibi başlatıldığı ileri sürerek ilamsız icra takibinin iptalini talep ettiği, İlk Derece Mahkemesince şikayetin reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince aynı iddiaların itirazın iptali davasında Asliye Ticaret Mahkemesince değerlendirilerek reddedildiği gerekçesi ile istinaf isteminin kabulüne, mahkeme kararının kaldırılmasına ve şikayetin reddine karar verildiği, kararın borçlu tarafından temyiz edildiği görülmektedir.
 
 İİK'nın 45. maddesi, asıl borçlular ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin “rehni veren” hakkında doğrudan doğruya genel haciz yolu ile takibe geçmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tâbi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğine ilişkin bulunmaktadır. Bir diğer anlatımla İİK'nın 45. maddesi, asıl borçlu için getirilmiş bir kural olup, kefiller hakkında uygulanmaz. 6098 sayılı Türk Borçlar Kanunu'nun müteselsil kefalet başlıklı 586. maddesinde (eski Borçlar Kanunu'nun 487. maddesi) ise, “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir” hükmü yer almaktadır. Bu konudaki başvurular, bir hakkın yerine getirilmemesine ilişkin bulunduğundan, İİK’nın 16/2. maddesi uyarınca süresiz şikayet yoluyla icra mahkemesinde ileri sürülebilir.
@@ -166,6 +184,8 @@ Borçlunun icra mahkemesine başvurusunda, alacağın ipotekle teminat altına a
 Yukarıda yazılı nedenlerle, borçlunun temyiz itirazlarının kabulü ile, Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 17.09.2024 tarih ve 2023/2757 E. 2024/1980 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2024/9268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112256500)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Kağıt ... Ltd.
 
@@ -188,6 +208,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, tarafların temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2024/8520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112145900)
+
 Davacı vekili, müvekkili ile davalı ... Orman Ürünleri Otom. İnş. ve Tur.
 
 …
@@ -206,6 +228,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalıların temyiz itirazlarının
 
 ## Yargıtay 11. HD 2024/8289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101199200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin genel kredi sözleşmesinden kaynaklanan alacağının tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek davalıların icra takibine itirazının iptaline, %20 oranında icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -223,6 +247,8 @@ rehni sözleşmesinde davalı gerçek kişilerin yer alan müteselsil kefaletler
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071196900)
 
 Davalı vekili cevap dilekçesinde; taraflar arasında 21.05.2014 tarihli DBS sözleşmesi imzalandığını, Adana 1. Asliye Ticaret Mahkemesinin 2018/1109 Esasında kayıtlı konkordato davasında davadışı DBS üyesi ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2011/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17074400)
+
 Davalı şirket vekili, dosyada bulunan 17.09.2009 tarihli davaya cevap dilekçesinde husumet itirazında bulunmamış, çeklerin illetten mücerret olup, nakit yerine geçen ödeme vasıtaları olduğunu savunmuştur.
 
 …
@@ -34,9 +36,11 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2007/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76770200)
+
 Davalı vekili, aynı konuda açılan davanın reddedildiği ve kesin hüküm bulunduğu, davanın zamanaşımına uğradığı, taraf ehliyetinin bulunmadığı, mahkeme kararları için yargısal denetim yolunun açık olduğu, karar ile iddia edilen zarar arasında illiyet bağı bulunmadığı, davanın hakkın kötüye kullanılması niteliğinde olup reddini savunarak lehlerine tazminata hükmedilmesini talep etmiştir.
 
-Dava konusu olayın incelenmesinde, Ankara 14.İcra Müdürlüğünün 2002/5588 esas sayılı dosyası ile alacaklı Fatma Aysoy tarafından davacılar hakkında borçlu sıfatı ile ilamsız icra takibi yapıldığı, imzaya itirazları üzerine takibin durduğu, alacaklının Ankara 17.İcra Mahkemesinin 2003/4-332 sayılı, 30.04.2003 tarihli kararı ile itirazın muvakkaten kaldırılmasına karar verildiği, davacı borçluların 7 günlük sürede 07.05.2003 tarihinde Ankara 4.Asliye Ticaret Mahkemesine 2003/293 esas sayılı dosyası ile borçtan kurtulma davası açtıklarına dair derkenar dilekçe sunarak İİK.nun 66 ve 69.maddesi uyarınca icra müdürlüğünden takibin durdurulmasını talep ettikleri ve icra müdürlüğünün 07.05.2003 tarihinde talebi kabul ederek borçluların müddeti içinde borçtan kurtulma davası açmış olmaları nedeniyle İİK.nun 69.maddesi uyarınca takibin durdurulmasına karar verildiği görülmüştür.
+Dava konusu olayın incelenmesinde, Ankara 14.İcra Müdürlüğünün 2002/5588 esas sayılı dosyası ile alacaklı ... tarafından davacılar hakkında borçlu sıfatı ile ilamsız icra takibi yapıldığı, imzaya itirazları üzerine takibin durduğu, alacaklının Ankara 17.İcra Mahkemesinin 2003/4-332 sayılı, 30.04.2003 tarihli kararı ile itirazın muvakkaten kaldırılmasına karar verildiği, davacı borçluların 7 günlük sürede 07.05.2003 tarihinde Ankara 4.Asliye Ticaret Mahkemesine 2003/293 esas sayılı dosyası ile borçtan kurtulma davası açtıklarına dair derkenar dilekçe sunarak İİK.nun 66 ve 69.maddesi uyarınca icra müdürlüğünden takibin durdurulmasını talep ettikleri ve icra müdürlüğünün 07.05.2003 tarihinde talebi kabul ederek borçluların müddeti içinde borçtan kurtulma davası açmış olmaları nedeniyle İİK.nun 69.maddesi uyarınca takibin durdurulmasına karar verildiği görülmüştür.
 Alacaklı vekilinin icra memurunun takibin durdurulması yönündeki kararını şikayet konusu yapması sonucunda ise davalı hakim tarafından Ankara 17.İcra Mahkemesinin 2004/176 esas dosyasından verilen 28.04.2004 tarihli karar ile icra müdürünün takibin durdurulmasına yönelik işleminin yasaya ve hadiseye uygun olmadığı nedeniyle kaldırılmasına ve takibin devamına karar verildiğı, daha sonra davacı borçluların temyizi üzerine kararın Yargıtay 12.Hukuk Dairesi’nin 30.09.2004 tarih ve 2004/16481-20679 sayılı ilamıyla İİK.nun 66-69.maddeleri uyarınca süresinde açılan borçtan kurtulma davası ile takibin ken diliğinde duracağı ve bu nedenle şikayetin reddinin gerektiği nedeniyle bozulduğu, davalı hakim tarafından 29.12.2004 tarihinde bozmaya uyulması yönünde karar verildiği, daha sonra davaya bakan başka bir hakim tarafından da bozma kararı doğrultusunda şikayetin reddine karar verildiği anlaşılmıştır.
 
 …
@@ -44,6 +48,8 @@ Alacaklı vekilinin icra memurunun takibin durdurulması yönündeki kararını 
 S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile 12.Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2007/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76562400)
 
 Yerel mahkemece, Borçlar Yasası'nın 18. maddesi gereğince muvazaa olabilmesi için davacının bir haktan yoksun bırakılması gerektiği, ceza ve tazminat davası henüz elde olduğundan doğmuş bir hak bulunmadığı, İcra ve İflas Yasası'nın 277 ve 283. maddeleri yönünden de mevcut bir alacağa karşılık mal bulunmayışı, alacaklıdan mal kaçırma gayesi ortaya konulmadığı, henüz aciz halinin de bulunmadığı gerekçesiyle istemin reddine karar verilmiştir.
 
@@ -60,6 +66,8 @@ Olaydan kısa bir süre sonra yapılan satışın borçtan kurtulmak amacıyla y
 Sonuç olarak, İİK nun 277 ve devamı maddelerindeki koşullar oluşmadan açılacak alacak veya tazminat davalarına dayanılarak borçlu (davalı) olduğu iddia edilen kişilerin alacak veya tazminat hakkının doğum tarihine yakın tarihlerde 3. kişilerle yaptıkları hukuki işlemlerin (tasarrufların) iptaline ilişkin açılan davaların yasal dayanağı yoktur. B.K nun 18. maddesi yeterli ve bu davaların yasal dayanağı değildir. Ayrıca …
 
 ## Yargıtay 4. HD 2025/8699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167581300)
 
 Davacı vekili dava dilekçesi ile; sürücü olan davacı ile davalıya sigortalı araç sürücüsü arasındaki 17.11.2018 tarihli kazada müvekkilinin malul kaldığını, tedavi masrafları ve faturalandırılan diğer giderlerinin olduğunu belirterek fazlaya ilişkin hakları saklı kalmak ve sonradan artırılmak kaydı ile şimdilik 500,00 TL alacağın 13.12.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 29.05.2019 tarihli açıklama dilekçesi ile 500,00 TL tazminat miktarının, 200,00 TL'sinin sürekli iş göremezlik tazminatı, 200,00 TL'sinin geçici iş göremezlik tazminatı, 100,00 TL'sinin bakıcı gideri talebi olduğunu beyan etmiştir.
 
@@ -78,9 +86,13 @@ bu durumda CMK'nın 253/19. maddesindeki uzlaşmanın sağlanması nedeniyle "so
 
 ## Yargıtay 5. HD 2025/4073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143648700)
+
 2004 sayılı İcra ve İflas Kanunu'nda(2004 sayılı Kanun) borçtan kurtulma, istirdat ve menfi tespit davaları için özel yetki hükümleri kabul edilmiş ise de itirazın iptali davası için özel bir yetki kuralı düzenlenmediği, 6100 sayılı Hukuk muhakemeleri Kanunu'nun(6100 sayılı Kanun) yetkiye ilişkin düzenlemelerinin uygulanması gerektiğini, adı geçen Kanunda da bu davalar açısından kesin yetki kuralı bulunmadığı, kesin olmayan yetki kuralları uygulanacağından taraflar arasındaki bayilik sözleşmesinde sözleşmenin ifa yeri Karşıyaka olarak belirlendiğinden yetkili mahkemenin Karşıyaka Asliye Hukuk Mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 3. HD 2025/3756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158346200)
 
 Davacı vekili, müvekkilinin dava dışı asıl borçlu...'ya elden ve banka yoluyla para verdiğini, ancak asıl borçlu tarafından dolandırıldığını, asıl borçlunun borcunu kabul ederek taraflar arasında 30.05.2022 tarihli sözleşmenin imzalandığını, sonrasında asıl borçlunun şehri terk ederek birçok kişiyi dolandırması ve saadet zinciri kurduğunun anlaşılması üzerine savcılığa şikayette bulunduklarını, bunun üzerine ...'ın babası olan davalının borcu ödemeyi üstlendiğini, hatta teminat olarak taşınmazların verileceğinin belirtildiğini, ancak tapuda devrin yapılmaması üzerine davalı hakkında icra takibi başlatıldığını, davalının itirazı üzerine asıl borçlu ...'a yönelik de takip yaptığını, ancak asıl borçlunun da takibe itiraz ettiğini, asıl borçlunun diğer alacaklılara ilişkin borçlarını bir şekilde ödeyerek kapattığını, ancak geriye sadece müvekkilinin alacağının kaldığını, davalının haksız olarak ihtar çekerek sözleşmeden döndüğünü, taraflar arasında imzalanan sözleşmenin TBK'nın 196. maddesinde düzenlenen borcun dış yüklenilmesi olduğunu, bu sözleşme ile asıl borçlunun borçtan kurtulduğu, onun yerini borcu üstlenen kişinin aldığını, borcu üstlenen davalı yönünden takibe konu sözleşmenin
 bağlayıcı olduğunu, davalının, sözleşmenin hile ve korkutma ile yapıldığı iddiasının doğru olmadığını, sözleşmenin gerek asıl borçlunun gerekse davalının vekilinin bilgilendirmesi, onayı ve imzası ile imzalandığını, Mahkemece sözleşmenin borcun üstlenilmesi olarak kabul edilmesi dahi TBK'nın 201. maddesi uyarınca borca katılma sözleşmesi olarak kabul edilmesi gerektiğini ve davalının müteselsilen sorumlu olacağını ileri sürerek; itirazın iptali ile takibin devamına ve davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
@@ -100,13 +112,19 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155461800)
+
 Yargıtay 11. Hukuk Dairesi tarafından temyiz inceleme görevinin Dairemize ait olduğu gerekçesiyle gönderilen dava dosyası üzerinde, 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, İcra ve İflas Kanunu'nun 69. maddesinde düzenlenen "borçtan kurtulma davası" niteliğinde olduğu anlaşılmıştır.
 
 ## Yargıtay 11. HD 2025/906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131677800)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, kambiyo senedi niteliğinde bulunmayan adi yazılı ödeme taahhüdünden kaynaklanan borçtan kurtulma davası olduğu ve Asliye Hukuk Mahkemesince karar verildiği anlaşılmıştır.
 
 ## Yargıtay 4. HD 2024/12263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155371500)
 
 Davacı vekili dava dilekçesinde; davalı ... nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan araç ile davacı motorsiklet sürücüsü arasında meydana gelen çift taraflı trafik kazası sonucu davacının yaralandığını ve % 5 oranında malul kaldığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 5.100,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; ıslahla talebini yükseltmiştir.
 
@@ -124,18 +142,22 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2024/9732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139114400)
+
 Davalı ... vekili, davalı ... vekili ve davalı ... vekili davanın reddine karar verilmesini savunmuştur.
 
 …
 
 avacı ...’nın alacağının doğum tarihinin 07.02.2015 olması ve tasarrufların borcun doğumundan sonra yapıldığı, davalı ...'e 13/03/2015 tarihinde yapılan devirde 4 nolu dairenin tapu satış bedeli 300.000,00 TL ile iken 13.03.2015 tarihindeki gerçek değeri olan 1.480.000 TL arasında beş misline yakın fahiş farkın bulunduğu, üçüncü kişi ...'in tapuda belirtilen satış bedelinden başka bu taşınmaz nedeni ile borçluya bankayla 300.000,00 TL ödeme yaptığına dair ileri sürdüğü bedel nazara alındığında dahi yine de edimler arasında iki buçuk misli fahiş fark bulunduğu, 24 numaralı dairede borçlu ...'e ait 1/2 payının tapu devir bedeli 250.000,00 TL ile tasarruf tarihindeki gerçek değeri 588.000,00 TL arasında da bir mislini aşan değer farkının bulunduğu, tasarrufların borçtan kurtulmaya yönelim muvazaalı olduğu, (İİK 278/III-2) olduğu ve böyle bir durumun varlığı halinde 3. kişinin iyiniyeti ya da borçlunun alacaklısından mal kaçırmak kastıyla hareket ettiği konusunu bilip bilmediğinin önem arz etmediği, ilk haciz tarihinden geriye doğru iki sene içinde yapılan (acizden önceki 2 seneyi geçmeyen) ve satış bedeli ile rayiç bedel arasında fahiş fark nedeniyle İİK'nın 278-III-2 maddesi gereği
-bağış hükmünde sayılan bu tasarruflar butlan hükmünde olduğundan, davalıların nüfus kayıtları ile sabit olan akrabalık bağı yanında aralarındaki fiili, hukuki ve ticari organik bağların varlığı nedeniyle borçlunun içinde bulunduğu mali durumun ve zarar verme kastının işlemin diğer taraflarınca bilindiği veya bilinmesini gerektiren açık emarelerin varlığı nedeniyle 3. kişi ... ile 4. kişi ...'in iyi niyet savunmasının ispatlanamadığı, kısa kararda "Bakırköy ilçesi, Kartaltepe mah. 1188 ada, 1 parsel, D-33 Blok, No:24 bağımsız bölüm taşınmazın" şeklinde yazıldığı, 1/2 hissesinin maddi hata neticesinde yazılmadığı fark edildiğinden HMK 305/A maddesi gereğince esas ve birleşen dosyalar yönünden kısa kararın 1 maddesinin (a) bendinde yazılı , ...Bakırköy ilçesi, ... mah. 1188 ada, 1 parsel, D-33 Blok, No:24 bağımsız bölüm taşınmazın 1/2 si.." şeklinde düzeltilerek asıl davanın ve birleşen davaların kabulüne karar verilmiştir.
+bağış hükmünde sayılan bu tasarruflar butlan hükmünde olduğundan, davalıların nüfus kayıtları ile sabit olan akrabalık bağı yanında aralarındaki fiili, hukuki ve ticari organik bağların varlığı nedeniyle borçlunun içinde bulunduğu mali durumun ve zarar verme kastının işlemin diğer taraflarınca bilindiği veya bilinmesini gerektiren açık emarelerin varlığı nedeniyle 3. kişi ... ile 4. kişi ...'in iyi niyet savunmasının ispatlanamadığı, kısa kararda "Bakırköy ilçesi, Kartaltepe mah. ... bağımsız bölüm taşınmazın" şeklinde yazıldığı, 1/2 hissesinin maddi hata neticesinde yazılmadığı fark edildiğinden HMK 305/A maddesi gereğince esas ve birleşen dosyalar yönünden kısa kararın 1 maddesinin (a) bendinde yazılı , ...Bakırköy ilçesi, ... mah. ... bağımsız bölüm taşınmazın 1/2 si.." şeklinde düzeltilerek asıl davanın ve birleşen davaların kabulüne karar verilmiştir.
 
 …
 
 Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin ve davalı ... mirasçıları vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/4444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115036600)
 
 İlk Derece Mahkemesi kararına karşı davalı vekilince istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -149,6 +171,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 
 ## Yargıtay 6. HD 2024/3484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109180700)
+
 İlk derece mahkemesince; arsa payı karşılığı inşaat sözleşmesine dayalı asıl ve birleşen alacak davalarında, sözleşmeye göre verilmesi gereken 4. kat 8 numaralı daire yerine, 3. kat 7 numaralı dairenin tahsis edildiği, sözleşmede belirtilen katın bir alt katı olması nedeniyle dairede değer eksikliği yaratacağı, müteahhidin Kültür Tabiat Koruma Kurulu kararı gereği imara yasak olduğu yönündeki mücbir sebebe dayanmasının mümkün olmadığı, oluşan zarardan mesleki bilgi ve tecrübesi nedeniyle müteahhidin sorumlu olduğu gerekçesiyle, asıl ve birleşen davaların kabulüne karar verilmiştir.
 
 …
@@ -160,6 +184,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesinin ilk derece mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095210900)
 
 Davacı vekili, davalı ile 13/03/2012 tarihli turşuluk biber alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeye göre davalı alıcıya ihracata hazır hale getirilmiş olarak toplam 350 ton kırmızı kardola ve makedon cinsi biber temin edeceğini, teslim edilen kardola cinsi biberin kilogram fiyatının 1,75 TL, makedon cinsi biberin kilogram fiyatının 1,50 TL üzerinden hesaplanacağını, haziran ayında hasadın başlamasından sonra davalıya ürün teslim etmeye başladığını, 10.08.2012 tarihine kadar davalıya yaklaşık olarak 35 ton biber ile 12 ton da saplı biber teslim ettiğini, davalının kalan biberleri teslim almadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -177,6 +203,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/13611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115258900)
+
 Davacı vekili dava dilekçesinde; 18.09.2019 tarihinde davalının trafik sigortacısı olduğu aracın davacının sürücüsü olduğu araca çarpması neticesinde meydana gelen trafik kazasında davacının yaralandığını, davalının kaza nedeniyle davacıya eksik ödeme yaptığını, belirsiz alacak davası açtıklarını belirterek şimdilik 5.000,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
 …
@@ -192,6 +220,8 @@ Davalı vekili cevap dilekçesinde; kaza nedeniyle açılan soruşturma dosyası
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/8521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015560400)
 
 Davacı vekili dava dilekçesinde; davacının yolcu olduğu davalıca zorunlu mali sorumluluk sigortası (...) poliçesi ile sigortalı aracın 18.08.2015 tarihinde karıştığı trafik kazası sonucu davacının yaralandığını, davalının %12 maluliyet oranına dayanarak ödeme yaptığını, ancak davacının maluliyetinde gelişen durum nedeniyle artış olduğunu, %43.2 oranında artan maluliyeti olduğunu belirterek, fazlaya dair hakları saklı kalmak kaydı ile şimdilik 20.000,00 TL bakiye sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla talebini 93.778,00 TL'ye yükseltmiştir.
 
@@ -210,6 +240,8 @@ Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici 
 
 ## Yargıtay 7. HD 2023/4761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963167800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... arasında 11.12.2006 tarih ve 3261 yevmiye numaralı düzenleme şeklinde gayrimenkul satış vadi sözleşmesi akdedildiğini, bu sözleşme ile davalının 602 parselde kayıtlı taşınmazda bulunan 25920/1244160 payının 51.780,08 TL karşılığında davacıya satmayı vaat ettiğini, dava konusu hissenin tapuda devrinin talep edilmesine rağmen bu isteğin davalı tarafından yerine getirilmediğini belirterek, sözleşmeye konu taşınmaz hissesinin davalı adına olan tapu kayının iptali ile müvekkili adına tapuya kayıt ve tesciline karar verilmesini, bu taleplerinin kabul edilmemesi halinde sözleşme ile satışı vaadolunan hissenin dava tarihi itibarı ile değerinin tespiti ile şimdilik 51.780,08TL'nin işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -226,6 +258,8 @@ Mirasın hükmen reddinde, terekenin bilinen borçları ile birlikte, muhtemel b
 
 ## Yargıtay 12. HD 2023/3865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935952000)
+
 Borçlunun itiraz dilekçesinde kira sözleşmesini ve imzasını inkar etmediği, takip konusu borcu ödediğini İİK'nın 269/c maddesinde yazılı belgelerle kanıtlaması gerektiği, bu nitelikte bir belge sunmadığı gerekçesi ile istemin kabulü ile itirazın kaldırılmasına, borçlunun Kayseri İli, Pınarbaşı İlçesi, ....., Mah. bulunan ...Erişim numaralı 59257 sicil numaralı maden sahasından tahliyesine, asıl alacak miktarı olan 399.129,60 TL'nin % 20'si oranında 79.825,92 TL'nin borçludan alınarak alacaklıya verilmesine, borçlu borçtan kurtulma, menfi tespit veya istirdat davası açarsa hükmolunan tazminatın tahsilinin dava sonuna kadar tehir olunmasına ve dava lehine sonuçlanırsa daha önce hükmedilmiş olan tazminatın kalkmasına karar verilmiştir.
 
 …
@@ -233,6 +267,8 @@ Borçlunun itiraz dilekçesinde kira sözleşmesini ve imzasını inkar etmediğ
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/3072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911605600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -249,6 +285,8 @@ Sigortalının devir tarihlerinden önce çalıştığı işverenler yanında Ku
 Açıklanan sebeplerle, davacı Kurum ve davalı ...Ş. vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942554100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -270,6 +308,8 @@ Davalı alacaklı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının
 
 ## Yargıtay 12. HD 2023/1980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888753900)
+
 Davacılar/borçlular vekili istinaf dilekçesinde; şikayet dilekçesindeki sebepleri tekrar ederek icra emrinin hukuka aykırı olduğunun bilirkişi raporu ile ispatlandığı, Mahkemece şikayetin kabulüne karar verilmesi gerektiğini beyan ederek kararın kaldırılmasını istemiştir.
 
 …
@@ -281,6 +321,8 @@ Davacılar/borçlular vekili istinaf dilekçesinde; şikayet dilekçesindeki seb
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894440000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 

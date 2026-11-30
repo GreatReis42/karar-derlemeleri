@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2018/4150 K.
 
-Davacı vekili, davacı ile davalılardan ... arasında yapılan sözleşme uyarınca 03 AD 403 plaka sayılı aracın davacıya satıldığını, satım bedeli olarak davacının davalı ...’a toplam 65.000,00 TL bedelli üç adet çek verdiğini, ancak aracın mahrumiyetlerinden ari olarak davacıya teslim edilmediğini, verilen çeklerin bu şekilde bedelsiz kaldığını, davalı ... tarafından teslim edilen çeklerden 15.000,00 TL ve 22.500,00 TL bedelli iki adedinin ... Bank’a takas için verildiğinin öğrenildiğini iddia ederek çeklerden dolayı borçlu olmadığının tespitine ve yargılama giderlerinin davalı ...’a yükletilmesine karar verilmesini talep ve dava etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462819100)
+
+Davacı vekili, davacı ile davalılardan ... arasında yapılan sözleşme uyarınca ... plaka sayılı aracın davacıya satıldığını, satım bedeli olarak davacının davalı ...’a toplam 65.000,00 TL bedelli üç adet çek verdiğini, ancak aracın mahrumiyetlerinden ari olarak davacıya teslim edilmediğini, verilen çeklerin bu şekilde bedelsiz kaldığını, davalı ... tarafından teslim edilen çeklerden 15.000,00 TL ve 22.500,00 TL bedelli iki adedinin ... Bank’a takas için verildiğinin öğrenildiğini iddia ederek çeklerden dolayı borçlu olmadığının tespitine ve yargılama giderlerinin davalı ...’a yükletilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı .... vekili, dava konusu çeklerden iki adedinin bankanın uhdesinde bulunduğunu, bankanın iyi niyetli hamil olduğunu savunarak davanın reddi ile % 20 oranında tazminata karar verilmesini istemiştir.
 
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) nolu bend uyarınca davacı vekilinin sair temyiz itirazla
 
 ## Yargıtay 12. HD 2018/868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407093100)
+
 İİK'nun 72/4. maddesinde ise; menfi tespit davasının alacaklı lehine neticelenmesi halinde ihtiyati tedbir kararının kalkacağı, buna dair hükmün kesinleşmesi halinde alacaklının ihtiyati tedbir dolayısıyla alacağını geç almış bulunmaktan doğan zararlarını, gösterilen teminattan alacağı ve alacaklının uğradığı zararın aynı davada takdir olunarak karara bağlanacağı hüküm altına alınmıştır.
 
 Kural olarak, borçlu tarafından, İİK’nun 72/3. maddesi koşullarında menfi tespit davası açılması halinde, alacağın %15’inden aşağı olmamak üzere teminat karşılığında mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya ödenmemesi istenebilir. Borçlunun, mahkemece tayin edilen teminattan ayrı olarak, icra müdürlüğüne talep anına kadar fer'ileri ile birlikte hesaplanan dosya borcunun tamamını nakit olarak depo etmesi ya da bu miktar muteber ve kesin banka teminat mektubunu sunması halinde, alacaklı tarafından takibe devam edilemez.
@@ -48,6 +52,8 @@ Kural olarak, borçlu tarafından, İİK’nun 72/3. maddesi koşullarında menf
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2017/17575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388708500)
 
 Davacı; davalının, kendisinden kira alacağı olduğundan bahisle icra takibi başlattığını, oysa davalı ile aralarında yazılı veya şifahi kira akdinin bulunmadığını, mecurda kendisinin şahsen değil ortağı ve yöneticisi olduğu dava dışı ... İnşaat Taahhüt San.Tic. Ltd.
 
@@ -67,11 +73,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı taraf ya
 
 ## Yargıtay 12. HD 2017/11497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369637400)
+
 İİK’nun 72/4 fıkrası davanın reddi halinde ihtiyati tedbir kararının kalkacağını, hükmün kesinleşmesi halinde alacaklının ihtiyati tedbir dolayısı ile alacağını geç almış bulunmaktan doğan zararlarını gösterilen teminattan alacağını hükme bağlamıştır. Şikayete konu icra takibinde bu dava nedeniyle verilen ihtiyati tedbir olmadığı için bu maddenin uygulanması da söz konusu değildir. Alacaklı, menfi tespit isteminin reddi kararının kesinleşmesi halinde kesinleşen bu kararın, alacaklının açacağı alacak davasında kesin delil olarak mahkemece dikkate alınır.
 
 O halde takibe konu çekin bayilik sözleşmesi gereğince verildiği çekişmesiz olup, alacağın varlığı ve miktarı yargılamayı gerektirdiğinden borca itirazın kabulü yerine kesinleşmeyen menfi tespit isteminin reddi kararı gerekçe yapılarak istemin reddi isabetsiz olup hükmün bu gerekçe ile bozulması kanısında olduğum için, kararın onanması yönündeki Dairemizin sayın çoğunluğunun görüşüne katılamıyorum.27/09/2017 …
 
 ## Yargıtay 13. HD 2017/9580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/375598600)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -86,6 +96,8 @@ Mahkemece, davanın kabulü ile, ... 3.
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/6001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379128100)
 
 Davacı asil, ticari ilişki nedeni ile davalı ...’a çek verdiğini, davalı ...’ın çeki kaybetmesi nedeni ile çek iptali davası açtığını, çekin haksız olarak takibe konu edildiğini, davalılar ile ticari ilişki içinde bulunmadığını ileri sürerek, borçlu olmadığının tespitine takibin iptaline karar verilmesini talep ve dava etmiş, davacı vekili duruşmadaki beyanında davanın kabulüne karar verilmesini talep etmiştir.
 
@@ -105,6 +117,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerden dolayı davacı vekili
 
 ## Yargıtay 15. HD 2017/4217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391011200)
+
 İcra İflas Kanunu'nun 72/VI. maddesinde borçlu menfi tespit davası sırasında tedbir kararı almamış ve borç da ödenmiş olursa davaya istirdat davası olarak devam edileceği hükmü mevcuttur. Buna göre menfi tespit davasının devamı sırasında borcun herhangi bir nedenle ödendiği iddiası üzerine mahkemece bu iddia araştırılıp ödemenin kanıtlanması halinde talep olmasa dahi dava kendiliğinden istirdat davasına dönüşeceğinden açılan menfi tespit davasına istirdat davası olarak devam edilmelidir. Hâl böyle olmasına rağmen davacı yargılama devam ederken ödeme yaptığını ileri sürerek yetkili hamil ... Hidrolik Mak. San. Tic. Ltd. Şti. aleyhine istirdat davası açmıştır.
 
 Az yukarıda açıklandığı üzere borcun ödenmesi halinde menfi tespit davası İİK'nın 72/VI. maddesi hükmünce kendiliğinden istirdat davasına dönüştüğünden ve menfi tespit davası da halen derdest olduğundan mahkemece asıl davada davaya istirdat davası olarak devam edilip sonucuna uygun bir hüküm kurulması, birleşen davanın hukuki yarar yokluğundan reddine karar verilmesi gerekirken bu husus gözden kaçırılarak asıl davada istirdat konusunda karar verilmemesi ve hukuki yarar bulunmayan birleşen davada işin esasının incelenmesi doğru olmamış, kararın bozulması uygun bulunmuştur.
@@ -112,6 +126,8 @@ Az yukarıda açıklandığı üzere borcun ödenmesi halinde menfi tespit davas
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/4127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332431100)
 
 Alacaklının 23/06/2015 tarihli bu müdürlük kararının iptali ile talebi gibi işlem yapılması yönündeki icra mahkemesine yaptığı bu şikayetin de İİK 72/4 maddesine göre menfi tespit davasının reddi kararı ile ihtiyati tedbirin re’sen kalkacağı, kesinleşmesine gerek olmadığı için teminat mektubunun paraya çevrilmesi gerektiğini ileri sürmüştür.
 
@@ -122,6 +138,8 @@ Somut olayda ise menfi tespit davasının reddi kararının kesinleşmesinden ö
 
 ## Yargıtay 8. HD 2017/1845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318343100)
+
 Menfi tespit davası icra takibinden sonra İİK'nın 72. maddesine dayalı olarak açılmıştır., Anılan Kanun maddesinin 3. fıkrasında tedbir kararının verilmesinin koşulları belirlenmiş, 4. fıkrasının ilk cümlesi ise "Dava alacaklı lehine neticelenir ise ihtiyati tedbir kararı kalkar" hükmünü haizdir. Bu nedenle alacaklının kendi lehine hükmedilen kısmın ödenmesini istemesinde yasaya aykrılık yoktur.Mahkemece özel hüküm niteliğinde olup, somut olay bakımından uygulama zorunluluğu olan İİK'nın 72. maddesi hükmünün uygulanması doğru olup şikayetin kabulü ile 18.12.2012 tarihli kararın iptaline, alacaklı vekilinin talebi gibi işlem yapılması yönündeki kararının onanması gerekirken; Dairemizce bozulduğu anlaşılmakla, direnme kararının onanmasına karar vermek gerekmiştir.
 
 …
@@ -129,6 +147,8 @@ Menfi tespit davası icra takibinden sonra İİK'nın 72. maddesine dayalı olar
 Borçlu vekilinin temyiz itirazlarının reddi ile Antalya 4. İcra Hukuk Mahkemesi’nin 03/07/2014 tarihli 2014/230 Esas 2014/736Karar sayılı sayılı kararının İİK'nun 366 ve HUMK.nun 438. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2016/13930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/270526500)
 
 Mahkemece, menfi tespit davasının reddi halinde kesinleşmeden icraya konulabileceği gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekilince temyiz edilmiştir.
 
@@ -141,6 +161,8 @@ Kural olarak ilama dayalı olarak takip yapılabilmesi için hükmün kesinleşm
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/12720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279263600)
 
 Davacı vekili, müvekkili hakkında icra takibine konu edilen çekin imzalı ve boş bir şekilde müvekkilinin çekmecesinde muhafaza edilmekte iken rızası hilafına elinden çıktığını, müvekkilinin çek hamili ve davalılarla hiçbir ticari münasebeti bulunmadığını ileri sürerek müvekkilinin takibe konu çek nedeniyle davalılara borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -158,6 +180,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 12. HD 2016/10394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216447200)
+
 Tedbir kararının uygulanmasından önce, borçlunun, icra dairesince 14.02.2014 tarihinde konan hacizlerin kaldırılması amacı ile menfi tespit davasında verilen tedbir kararının %20 teminatından başka, 26.02.2014 tarihinde dosya borcu olan 60.919,00 TL'nin tamamını takip dosyasına yatırdığı, bu tahsilat sebebi ile hacizlerin icra müdürlüğünce fekkedildiği, bu aşamadan sonra alacaklı vekilinin dosyadaki tahsilatın ödenmesi isteminin icra müdürlüğünce reddedildiği görülmektedir.
 
 Menfi tespit davasına bakan mahkemece verilen tedbir kararı uyarınca takip 19.02.2014 tarihinde durmuştur.... icra takibinde icra işlemi yapılamayacağına göre, alacaklı tarafa, alacağın tahsilini sağlar biçimde dosyada mevcut paranın ödenmesi de mümkün değildir.
@@ -167,6 +191,8 @@ Menfi tespit davasına bakan mahkemece verilen tedbir kararı uyarınca takip 19
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2016/9377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329987900)
 
 Davacı vekili asıl dosyada; davacının kömür satışı karşılığı ...Ticaret'ten çek aldığını, bu çekin ...i Bankası ...
 
@@ -186,6 +212,8 @@ Bu durumda, tedbir kararı ile alacağın tahsilinin geciktiği sabit olup, yere
 
 ## Yargıtay 19. HD 2016/4695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230692100)
+
 Davacı vekili, davalı banka tarafından müvekkili hakkında .. 1. İcra Müdürlüğü'nün 2014/219 ve 2014/222 Esas sayılı dosyalarında başlatılan icra takiplerine dayanak kredi sözleşmelerindeki imzanın müvekkiline ait olmadığını ileri sürerek, müvekkilinin davalı bankaya borçlu olmadığının tespiti ile %20 tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davaya konu kredi sözleşmelerinin davacının verdiği vekaletnameye istinaden dava dışı vekil.. tarafından imzalandığını, 2014/219 Esas sayılı dosyanın borcu kapandığından bu dosya bakımından davanın konusuz kaldığını savunarak, davanın reddi ile %20 tazminata karar verilmesini istemiştir.
@@ -200,7 +228,9 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 3. HD 2016/4616 K.
 
-Davalı vekili cevap dilekçesi ile; ilgili yere 24.04.1999 yılında Hüseyin Erol Ayangil adına sözleşme yapılarak su bağlandığını, borç ödenmediğinden 20.01.2001 tarihinde sözleşmenin iptal edildiğini, ilgili yerin 2007'den bu yana faaliyette olduğu ve ...'ye müracaat edilmeden sözleşme yapılmadan su kullanıldığını yapılan tahakkukun doğru yapıldığını belirterek davanın reddini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213687300)
+
+Davalı vekili cevap dilekçesi ile; ilgili yere 24.04.1999 yılında ... adına sözleşme yapılarak su bağlandığını, borç ödenmediğinden 20.01.2001 tarihinde sözleşmenin iptal edildiğini, ilgili yerin 2007'den bu yana faaliyette olduğu ve ...'ye müracaat edilmeden sözleşme yapılmadan su kullanıldığını yapılan tahakkukun doğru yapıldığını belirterek davanın reddini talep etmiştir.
 
 Mahkemece; davacının 2007 yılından bu yana kiracı olarak kullandığı işyerine ait su aboneliğinin 22.3.2012 tarihinde yapıldığı, öncesinde su sarfiyatını önceki aboneden dolayı iş yerine takılı olan saatten kapama bağ ve mührünü kopararak usulsüz yaptığı, faturanın tanziminden sonra yapılan incelemede mevcut saatte bir arızanın bulunmadığını, aksine davacıya ait iş yerinin iç tesisatında bir kaçağın mevcut olduğu, iç tesisatın bakım ve onarımı ile sorumluluğunun aboneye ait olduğu, tahakkuk eden fatura ile gecikme cezasının yasal ve yerinde olduğu belirtilerek davanın reddine ve 31.01.2013 tarihli tedbir kararı üzerine alacağın geç alınmasından dolayı alacaklı davalı lehine İİK.nun 72/4 maddesi gereği tazminata karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -213,6 +243,8 @@ Eldeki dava da ise; mahkemece, icra takibinin durdurulması ya da icra veznesind
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2016/4353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211896500)
 
 Davalı ... vekili, müvekkilinin iyi niyetli ciranta olduğunu, davanın kötüniyetli olarak açıldığını bildirerek, davanın reddini istemiştir.
 
@@ -228,6 +260,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin d
 
 ## Yargıtay 20. HD 2016/2392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/234527700)
+
 Dava, haksız ihtiyati tedbir nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -239,6 +273,8 @@ kaynaklandığı, kaldı ki, teminat mektubu nedeniyle komisyon ödemek suretiyl
 Somut olayda, davacı vekili, davalının ... 1. İcra Müdürlüğünün 2006/16175 Esas sayılı dosyasında müvekkili hakkında başlatılan takip nedeniyle ... Asliye 2. Ticaret Mahkemesinin 2006/534 Esas sayılı dosyasında menfi tespit davası açıldığını, ihtiyati tedbir nedeniyle icra dosyasına ... alınan 40.000,00.-TL'lik, mahkemenin dosyasına ise 10.000,00.- TL'lik teminat mektubu ibraz edildiğini, teminat mektupları nedeniyle üç ayda bir teminat mektubu nedeniyle komisyon ödemek zorunda kaldığını, menfi tespit davasının müvekkili lehine sonuçlanıp, kararın kesinleştiğini ileri sürerek teminat mektupları için bankaya ödenen 9.570,00.-TL komisyon ücreti nedeniyle uğradığı zararın davalıdan tahsili için ... 11. İcra Müdürlüğünün 2013/5134 Esas sayılı dosyasında takip başlatılmış ise de, davalının haksız itirazı nedeniyle itirazın iptaline karar verilmesini talep etmiştir.
 
 ## Yargıtay 7. HD 2016/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232006300)
 
 Davacı, davalının radyoloji uzmanı olarak çalışırken işten çıktığını, şirket aleyhine ücret alacağına istinaden ilamsız icra takibi başlattığını, başlatılan icra takibinin kesinleştiğini, icraya konu borcun tümünü nakit olarak dosyaya yatırdığını, alacaklı olduğunu iddia eden davalının şirketten herhangi bir alacağının bulunmadığından borcu bulunmadığının tespitini istemiştir.
 
@@ -254,6 +290,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/20222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172109300)
+
 Öte yandan, menfi tespit davasında 07.02.2007 tarihinde icra takibinin durdurulması yönünde ihtiyati tedbir kararı verildiği görülmektedir. Buna göre, ihtiyati tedbir kararı süresince zamanaşımının duracağı tabiidir. Anılan bu tedbir kararı ise, İİK'nun 72/4. maddesinde yer alan “dava alacaklı lehine neticelenirse ihtiyati tedbir kararı kalkar” düzenlemesi uyarınca davanın açılmamış sayılmasına ilişkin kararın verildiği 25.06.2013 tarihinde sona ermiştir.
 
 …
@@ -261,6 +299,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 02.03.2015 tarih ve 2014/27431 E., 2015/4320 K. sayılı onama ilâmının kaldırılmasına …
 
 ## Yargıtay 13. HD 2015/18827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172698500)
 
 Davacı, davalıya TÜBİTAK proje hazırlama danışmanlığı yaptıklarını, davalının da hizmetleri karşılığı kendilerine ödeme yaptığını ancak daha sonra ilamsız icra takibi yapmak suretiyle ödemiş olduğu hizmet bedelini talep ettiğini, takibin haksız olduğunu ileri sürerek borçlu olmadığının tespitine karar verilmesini istemiştir.
 

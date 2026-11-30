@@ -245,7 +245,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazları ye
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453703000)
 
-Davacı vekili, vekil edeninin ve davalının paydaşı bulunduğu, davaya konu edilen ...... parsel sayılı taşınmaz üzerinde dört adet bina mevcut olduğunu, ayrıca ...... işletmesi bulunduğunu, taşınmaz üzerindeki binalardan 107 m2 olan binanın, vekil edeni ... ve dava dışı ...... Şayir'in ortağı olduğu ......... Ltd.Şti tarafından kullanıldığını, binalardan kalan alanın ise ...... olarak davalı tarafından işletildiğini, ...... işletmesinden vekil edenine herhangi bir ödeme yapılmadığını açıklayarak, davalının taşınmaza el atmasının önlenmesine, taşınmazın eski hale getirilmesine ve vekil edeni lehine ecrimisile hükmedilmesine karar verilmesini istemiştir.
+Davacı vekili, vekil edeninin ve davalının paydaşı bulunduğu, davaya konu edilen ...... parsel sayılı taşınmaz üzerinde dört adet bina mevcut olduğunu, ayrıca ...... işletmesi bulunduğunu, taşınmaz üzerindeki binalardan 107 m2 olan binanın, vekil edeni ... ve dava dışı ......'in ortağı olduğu ......... Ltd.Şti tarafından kullanıldığını, binalardan kalan alanın ise ...... olarak davalı tarafından işletildiğini, ...... işletmesinden vekil edenine herhangi bir ödeme yapılmadığını açıklayarak, davalının taşınmaza el atmasının önlenmesine, taşınmazın eski hale getirilmesine ve vekil edeni lehine ecrimisile hükmedilmesine karar verilmesini istemiştir.
 
 Davalı vekili, taşınmazda fiili kullanım anlaşması olduğunu, taşınmazın 1325 m2 lik kısmının vekil edeni tarafından ...... olarak kullanıldığını, davacının da payından çok fazlasını kiraya vermek suretiyle kulandığını beyanla davanın reddini savunmuştur.
 

@@ -125,7 +125,7 @@ Velayet kendisine bırakılmayan ana veya baba ile çocuk arasındaki kişisel i
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81400200)
 
-Küçük Habibe 06.07.2000 doğumlu olup, boşanma kararıyla velayeti anneye verilmiş, baba ile çocuk arasında boşanma kararında gösterilen sürelerde kişisel ilişki kurulmuştur. Davacılar, çocuğun babaannesi ve büyük babasıdır. Oğullarının çocukla kişisel ilişki hakkını kullanması halinde, davacılar torunlarını görme ve torun sevgisini tatma olanağına sahip olacaklardır. Ancak, kendisine kişisel ilişki hakkı tanınmış olan babanın yurtdışında olması nedeniyle, davacıların torunlarını babaya tanınan kişisel ilişki süresinde fiilen görme olanağını bulamadıkları da açıktır. Öyleyse babaya tanınan kişisel ilişki süresinden davacıların da yararlanabilme olanaklarının bulunduğu da dikkate alınarak; çocukla davacılar arasında daha kısa süreli ve annenin velayet hakkını kullanmasına engel oluşturmayacak şekilde kişisel ilişki tesisi gerekirken yazılı şekilde hüküm kurulması doğru bulunmamıştır.
+Küçük ... ... doğumlu olup, boşanma kararıyla velayeti anneye verilmiş, baba ile çocuk arasında boşanma kararında gösterilen sürelerde kişisel ilişki kurulmuştur. Davacılar, çocuğun babaannesi ve büyük babasıdır. Oğullarının çocukla kişisel ilişki hakkını kullanması halinde, davacılar torunlarını görme ve torun sevgisini tatma olanağına sahip olacaklardır. Ancak, kendisine kişisel ilişki hakkı tanınmış olan babanın yurtdışında olması nedeniyle, davacıların torunlarını babaya tanınan kişisel ilişki süresinde fiilen görme olanağını bulamadıkları da açıktır. Öyleyse babaya tanınan kişisel ilişki süresinden davacıların da yararlanabilme olanaklarının bulunduğu da dikkate alınarak; çocukla davacılar arasında daha kısa süreli ve annenin velayet hakkını kullanmasına engel oluşturmayacak şekilde kişisel ilişki tesisi gerekirken yazılı şekilde hüküm kurulması doğru bulunmamıştır.
 
 ## Yargıtay 2. HD 2010/4792 K.
 
@@ -137,7 +137,7 @@ Kişisel ilişkinin düzenlenmesinde aslolan çocuğun yararıdır. ... ... 31.0
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81336400)
 
-Toplanan delillerden küçük Yasemin Nur 09.02.2006 doğumlu olup davalı annesiyle birlikte İzmir’de yaşadığı, küçüğün babası İlker’in ise Amerika Birleşik Devletleri’nde kaldığı, davacının da İzmir’de yaşadığı anlaşılmaktadır. Davacının torununu görmek ve onunla uygun kişisel ilişki kurmak, torun sevgisini tatmak ve çocuğa da bu sevgiyi vermek hakkıdır. Davacının bu hakkını amacına aykırı kullanacağına dair dosyada bir delil de bulunmamaktadır. O halde davacı ile torunu arasında uygun kişisel ilişki tesisine karar vermek gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Toplanan delillerden küçük ... ... doğumlu olup davalı annesiyle birlikte İzmir’de yaşadığı, küçüğün babası İlker’in ise Amerika Birleşik Devletleri’nde kaldığı, davacının da İzmir’de yaşadığı anlaşılmaktadır. Davacının torununu görmek ve onunla uygun kişisel ilişki kurmak, torun sevgisini tatmak ve çocuğa da bu sevgiyi vermek hakkıdır. Davacının bu hakkını amacına aykırı kullanacağına dair dosyada bir delil de bulunmamaktadır. O halde davacı ile torunu arasında uygun kişisel ilişki tesisine karar vermek gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 ## Yargıtay 2. HD 2010/4189 K.
 
@@ -293,7 +293,7 @@ Velayeti anneye verilen ortak çocukla davacı baba arasındaki kişisel ilişki
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80573000)
 
-Kişisel ilişki düzenlenirken mahkemece öncelikle küçüğün bedeni ve fikri gelişimi dikkate alınmalıdır. Velayeti anneye verilip baba ile kişisel ilişki kurulan küçük İrem 12.1.2006 doğumludur. Anne bakım ve şefkatine muhtaçtır. Her yıl Temmuz ayının tamamı ve sömestre tatilinin 2. haftasında babanın yanında kalacak şekilde kurulan kişisel ilişkinin küçüğü olumsuz etkileyeceği açıktır. Bu yönün dikkate alınmaması isabetsizdir.
+Kişisel ilişki düzenlenirken mahkemece öncelikle küçüğün bedeni ve fikri gelişimi dikkate alınmalıdır. Velayeti anneye verilip baba ile kişisel ilişki kurulan küçük ... ... doğumludur. Anne bakım ve şefkatine muhtaçtır. Her yıl Temmuz ayının tamamı ve sömestre tatilinin 2. haftasında babanın yanında kalacak şekilde kurulan kişisel ilişkinin küçüğü olumsuz etkileyeceği açıktır. Bu yönün dikkate alınmaması isabetsizdir.
 
 ## Yargıtay 2. HD 2008/12111 K.
 

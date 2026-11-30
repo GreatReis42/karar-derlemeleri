@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2019/10073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503366200)
+
 Davacı işçi 20.03.2018 tarihinde açtığı dava ile davalı işveren nezdinde 29.09.2017 – 22.01.2018 tarihleri arasında çalıştığını iddia ederek bir kısım işçilik alacaklarını tahsili davalıdan talep etmiş olup, dosya kapsamında 31.01.2018 tarihli ”Arabulucuk Son Tutanağı” ve 22.01.2018 tarihli “Arabuluculuk Başvuru Formu” yer almaktadır.
 
 Taraflar arasında "Arabuluculuk Son Tutanağı" 31.01.2018 tarihinde düzenlenmiş ve uyuşmazlık konusu "işçi-işveren uyuşmazlığı" olarak açıklanmıştır. Aynı tarihli uzlaşamama tutanağında ise işveren tarafın arabuluculuk oturumuna katılmaması ve geçerli bir mazeret de sunmaması üzerine tarafların anlaşmaya varamadıkları belirtilmiştir. 22.01.2018 tarihli “Arabulucuk Başvuru Formu”nda ise dava türü “İşçi İle İşveren İlişkisinden Kaynaklanan (Nisbi)” şeklinde belirtilmiş olup genel bir içerik taşımaktadır.
@@ -62,6 +64,8 @@ Somut uyuşmazlıkta, Bursa Arabuluculuk Bürosu tarafından dosyaya sunulmuş 2
 
 ## Yargıtay 9. HD 2019/3278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484459600)
+
 Davacı işçi 04.04.2018 tarihinde davalı işverene gönderdiği ihtarnamede kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla çalışma ücreti, bayram ve genel tatil ücreti ile asgari geçim indirimi taleplerinden bulunmuştur. Aynı tarihte dava şartı olarak arabuluculuk başvurusunda bulunmuş olup başvuru evrakı dosyaya celp edilmemiştir.
 
 Taraflar arasında "Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağı" 13.04.2018 tarihinde düzenlenmiş ve uyuşmazlık konusu "işçi-işveren uyuşmazlığı" olarak açıklamıştır. Aynı tarihli uzlaşamama tutanağında ise tarafların anlaşmaya varamadıkları belirtilmiştir.
@@ -99,6 +103,8 @@ Başvuru formu uygulamasının başladığı 02.08.2018 tarihinden sonraki başv
 Bu nedenlerle, somut uyuşmazlıkta, davacı arabuluculuğa başvururken taleplerini başvuru sırasında belirttiğini iddia ettiğinden; Mahkemece, arabulucuya başvuru evrakının arabulucu onaylı sureti getirtilmeli, davaya konu tazminat ve alacak kalemlerinin belirtilmesi veya işaretlendiğinin tespiti halinde dava şartının ikmal edildiği kabul edilerek işin esasına girilmeli ve yargılamaya devam olunmalıdır. Başvurunun “ işçilik alacakları, işçi-işveren ilişkisi'' şeklinde genel bir içerik taşıması durumunda ise başvuru tarihinin yönetmelikten öncesine ait oluşu nedeni ile dava şartının gerçekleştiği kabul edilmelidir.
 
 ## Yargıtay 9. HD 2019/3277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484457600)
 
 Davacı işçi 04.04.2018 tarihinde davalı işverene gönderdiği ihtarnamede kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla çalışma ücreti, bayram ve genel tatil ücreti ile asgari geçim indirimi taleplerinden bulunmuştur. Aynı tarihte dava şartı olarak arabuluculuk başvurusunda bulunmuş olup, başvuru evrakı dosyaya celp edilmemiştir.
 

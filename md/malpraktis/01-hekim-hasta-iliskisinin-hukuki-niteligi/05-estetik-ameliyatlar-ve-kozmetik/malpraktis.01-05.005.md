@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/1785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919318700)
+
 İlk Derece Mahkemesi kararı davalı ... vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 09.05.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ Davalının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve k
 
 ## Yargıtay 6. HD 2023/1677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919450400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -50,6 +54,8 @@ Davalı Davalı ... Sağlık Tesisleri Limited Şirketi cevap dilekçesinde; 11.
 Eser sözleşmesinde güzelleşme amaçlı estetik ameliyatta yüklenici olduğu kabul edilen doktorun yükümlülüğü taahhütlerine, tıbbın gereklerine ve iyi niyet kurallarına uygun şekilde ameliyatı yapmak, davacı iş sahibinin sorumluluğu bedeli ödemektir. Somut olayda davacı, davalı yüklenicilerin edimlerini yerine getirmediği, taahhüt ve tıbbın gereklerine uygun ameliyat yapmadığı ve estetik ameliyatın başarısız olduğunu ileri sürerek davasını açmıştır. Mahkemece hükmüne uyulan bozma ilamı ile davalıların sorumlu olduklarının kabulü ile konusunda uzman bilirkişi heyeti oluşturularak davacının talep edebileceği maddi tazminat miktarının hesaplattırılması, uygun miktarda manevi tazminat miktarını belirleyip sonucuna göre karar verilmesi gerektiği belirtilmiştir.
 
 ## Yargıtay 6. HD 2023/1061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897245300)
 
 Davalı vekili cevap dilekçesinde; davacının 2007 Ağustos ayında müvekkilinin muayenehanesine gelmiş olup yapılan muayene sonucu göğsünde bulunan fibroadenomun operasyon ile alınarak göğsüne protez takılmasına karar verildiğini, göğse yerleştirilen protezin büyük ve yanlış kullanılmadığı gibi cilt altına da konmadığını, mentor marka protezlerin dünyanın en iyi protezi olduğunu, ameliyat sonrası çekilen fotoğraflarda memelerinde herhangi bir morluk, şişlik ya da şekil bozukluğunun mevcut olmadığını, davacının en son 26/09/2007 tarihinde kontrole geldiğini, en son kontrolden 1,5 sene sonra 03.03.2009 tarihinde kist şikayetiyle geldiğinde ise sağ ve sol memede kistler tespit edildiğini, kendisinden ultrasonografi istendiğini ancak hastanın bir daha gelmediğini, protezlerin kas altına konduğunu, kistlerin meme dokusunda olup protezler ile ilgili olmadığını, davacının, müvekkilinin ameliyatı gerçekleştirmiş olduğu 08/08/2007 tarihinden sonra 2010 yılında doktor ... ...'na iki kez ve aynı doktora üçüncü kez ameliyat olduğunu bu ameliyatlar protez konması, protez koyma işlemi yönünden her hangi bir sakınca olmadığını gösterdiğini, ayrıca doktor ... ... tarafından yapılan 3 ameliyattan
 sonra müvekkilimin davacıya yaptığı ameliyatların tarafsız bir bilirkişi tarafından değerlendirilmesinin mümkün olmadığını çünkü bu durumdan sonra yapılacak değerlendirmelerin müvekkili tarafından yapılan ameliyat sonuçları değil doktor ... ... tarafından 2010 ve 2011 yılında yapılan toplam 3 ameliyatın sonucunu göstereceğinin, öncesinde alınan bir doktor raporu olmadığından dava dilekçesinde beyan edilen hususların ispat edilmesinin mümkün olmadığını belirterek, usul ve yasaya aykırı olarak haksız yere dava ikame eden davacının davasının reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
@@ -63,6 +69,8 @@ Yargıtay 15. Hukuk Dairesi 26.11.2018 tarih ve 2018/4621 Esas, 2018/4686 Karar 
 Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886115900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın maddi tazminatın reddine, manevi tazminatın kısmen kabulüne karar verilmiştir.
 
@@ -84,6 +92,8 @@ Açıklanan sebeplerle; taraf vekillerinin yerinde görülmeyen tüm temyiz itir
 
 ## Yargıtay 6. HD 2023/457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876826400)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -104,6 +114,8 @@ Açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulüne, 6100
 
 ## Yargıtay 3. HD 2022/7359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829443300)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiş, hükmün davacı, davalı ... ve ... Sağlık Eğitim San.Tic.
@@ -118,6 +130,8 @@ Asliye Ceza Mahkemesinin 2018/246 Esas sayılı dosyasında TCK.nın 89/1, 2-e t
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar ... ve ... Sağlık Eğitim San. Tic. A.Ş.'nin tüm temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/8637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697818200)
 
 Davalılar; davacıya yapılan burun ameliyatının 25/06/2012 tarihinde gerçekleştirildiğini, davanın zamanaşımına uğradığını, yapılan ameliyatta herhangi bir eksikliğinin olmadığını, hastane ve hekimin eylemleri ile gerçekleştiği iddia edilen sonucun meydana gelmesinde illiyet bağı da bulunmadığını savunarak, davanın reddini dilemişlerdir.
 
@@ -136,6 +150,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle davacının tüm, davalıla
 
 ## Yargıtay 15. HD 2021/619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651722100)
+
 Dava, eser sözleşmesi niteliğinde estetik amaçlı tıbbi müdahaleden kaynaklanmakta olup, mahkemece davanın reddine dair verilen karar davacı vekilince yasal süresi içerisinde temyiz edilmiştir.
 
 …
@@ -144,6 +160,8 @@ Davalı şirket vekili, aydınlatılmış onam formunda bütün olasılıklar ko
 
 ## Yargıtay 15. HD 2020/1408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589146700)
+
 Dava, eser sözleşmesi niteliğinde estetik tıbbı müdahaleden kaynaklanan maddi ve manevi tazminat talebine ilişkindir. Davacı iş sahibi, davalılar ise yüklenicidir.
 
 …
@@ -151,6 +169,8 @@ Dava, eser sözleşmesi niteliğinde estetik tıbbı müdahaleden kaynaklanan ma
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600545800)
 
 Davacılar vekili; 05.12.2009 tarihinde davalının maliki ve sürücüsü olduğu araç ile davacıların desteği ...'ın maliki ve sürücüsü olduğu aracın karıştıkları kazada davacı ...'in eşi, ... ve ...'in babaları ...'ın vefat ettiğini, araçta yolcu olarak bulunan ...'in de yaralandığını belirterek fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla davacılar için 1.000,00'er TL destekten yoksun kalma tazminatı ile 40.000.00'er TL manevi tazminatın, yine davacı ...'ın yaralanması nedeniyle maluliyeti ile ilgili çalışma gücü kaybından dolayı 1.000,00 TL, geçirmesi muhtemel estetik ameliyat ve sair giderleri için 1.000,00 TL, tedavi giderleri için 1.000,00 TL ve iktisadi geleceğinin sarsılmış olmasından dolayı yoksun kaldığı gelir yönünden 500,00 maddi tazminat ile yaralanmasından dolayı 40.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -167,6 +187,8 @@ Bu bakımdan, davacıda meydana gelen yaralanmanın estetik olarak kusura neden 
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının REDDİNE, (2), (3), (4) ve (5) numaralı bentlerde açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine …
 
 ## Yargıtay 13. HD 2019/11197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645890000)
 
 Davacı, dava dışı bir hastanede kronik sinüzüt ile uyumlu bulgular ve nazal septumda sola deviasyon teşhisi konduğunu, bir an önce ameliyat olması gerektiğinin bildirildiğini, ameliyat olmadan deviasyon probleminin halledilemeyeceğinin söylendiğini, bunun üzerine davalı hastaneye başvurup diğer davalı Dr. ... tarafından yapılan muayenede aynı teşhisin konduğunu ve ameliyat olması gerektiğinin söylendiğini, bu ameliyat sırasında burnun üst kısmında bulunan kemiği de düzeltip düzeltemeyeceklerini sorduğunda doktorun yeterince bilgi vermediğini, törpüleme istediğini ancak çok derin törpü nedeniyle içe çökük ve kötü bir görüntü oluştuğunu, asıl problemin de ortadan kaldırılmadığını, tekrar ameliyat olmak zorunda kalacağını, eksik ve yanlış bilgilendirme ve ameliyat sonrası kontrollerin yapılmaması sebebiyle istediği dışında burnunun şeklinin bozulduğunu, hekimin aydınlatma yükümlülüğünün yerine getirilmediğini, olası sonuçlar hakkında yeterince aydınlatılmadığını, hastanenin doğan zararları engellemek için gerekli özeni göstermediğini, bu sebeple fazlaya ilişkin hakları saklı kalmak üzere, 1.500,00 TL maddi ve 50.000,00 TL.manevi tazminatın davalılardan müştereken ve müteselsilen
 tahsilini talep etmiştir.
@@ -186,6 +208,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 17. HD 2019/6211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518597000)
+
 Davacı vekili, davalıların sürücüsü, maliki olduğu araç ile davacılardan ...’ın maliki, ...’in ise sürücüsü olduğu aracın karıştığı trafik kazası neticesinde, davacı malik kazanç kaybına uğramasından dolayı 500,00 TL, davacı sürücü ise geçici iş göremezlikten kaynaklanan 500,00 TL, tedavi gideri olarak 350,00 TL ile 20.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile maddi tazminat talebini artırmıştır.
 
 Davalılar, davanın reddine karar verilmesini savunmuştur.
@@ -200,6 +224,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin s
 
 ## Yargıtay 15. HD 2019/801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482688000)
+
 Taraflar arasında sözleşmenin kurulduğu tarih itibariyle yürürlükte bulunan 6098 sayılı TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesi bulunduğu uyuşmazlık konusu değildir. Sözleşme ile birleşen davada davacıya estetik müdahalelerde bulunulması kararlaştırılmıştır. Birleşen dosyada davacı hasta iş sahibi, davalı hekim ise yüklenicidir. Eser sözleşmesini düzenleyen TBK'nın 470. maddesi uyarınca yüklenicinin edimi bir eser meydana getirmeyi, iş sahibinin edimi ise karşılığında bedel ödemeyi üstlenmesidir. Eser sözleşmesinin niteliği gereği yüklenici sonucu garanti etmektedir. Davacı, kaş kaldırma ve liposuction (yağ aldırma) operasyonları neticesinde yüzünde ve vücudunda düzgün görünüm için estetik gayeyle davalıya başvurmuş olduğuna göre estetik ameliyat yapılmak suretiyle istenilen ve …
 
 …
@@ -208,6 +234,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle asıl dosya davacısının t�
 
 ## Yargıtay 15. HD 2019/326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478545700)
+
 Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklanan maddi ve manevi tazminat talebine ilişkin olup, mahkemece bozmaya uyularak yapılan yargılama sonucu verilen hüküm davalılar vekillerince temyiz olunmuştur.
 
 …
@@ -215,6 +243,8 @@ Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklan
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478041000)
 
 Davacı vekili, müvekkilinin 28.04.2012 tarihinde burnunda yıllar önce meydana gelen kırık nedeniyle estetik ameliyat ile düzeltilmesi konusunda davalı hastaneye başvurarak diğer davalı doktor ile görüştüğünü, burun ameliyatının yanı sıra yüzünü gerdirmek ve karnındaki yağları alması konusunda anlaştıklarını, bu operasyonlarının aynı anda yapılarak davacının 04.05.2012 tarihinde taburcu olduğunu, ne var ki, yüz germe ameliyatı neticesinde sağ ve sol yüzü arasında orantısızlık oluştuğunu, sağ göz kapağının her zaman diğerine oranla ve normale göre açık daha açık bir görünüme kavuştuğunu ve bu durumun son derece rahatsız edici olduğunu, sağ gözünde sürekli olarak yaşarma meydana geldiğini ve bu yüzden sokağa çıkamaz hale geldiğini, karnından yağ alma operasyonu sonucunda da davacının karnının son derece şekilsiz bir görünüme dönüştüğünü, yamukluk ve tümsekler meydana geldiğini, bu durumun davalı doktora bildirilmesine rağmen ilgilenilmediğini ve 2 hafta içerisinde iyileşeceğinin söylenmesine karşın zamanla şikayetlerinin arttığını davacının bedeninde güç kaybı ve hasar oluştuğundan yaklaşık 1 yıl boyunca çalışamadığını iddia ederek 10.000,00 TL maddi ve 50.000,00 TL manevi tazminatın
 davalılardan tahsilini istemiştir.
@@ -232,6 +262,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477651400)
+
 Dava, eser sözleşmesi niteliğinde bulunan estetik amaçlı tıbbi müdahaleden kaynaklanan zararın tahsili istemiyle açılmış olup, mahkemece bozmaya uyularak yapılan yargılama sonucu davanın ... yönünden kabulüne, diğer davalılar ... ve ... Özel ... Hastanesi yönünden ise reddine dair verilen karar, davacı ve davalı ... vekilince temyiz olunmuştur.
 
 …
@@ -240,6 +272,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar vekilinin tüm, da
 
 ## Yargıtay 15. HD 2018/3529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444856200)
+
 Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklanan maddi ve manevi tazminat talebine ilişkindir. Davacı ameliyat edilen iş sahibi, davalı doktor ise yüklenicidir.
 
 …
@@ -247,6 +281,8 @@ Dava, eser sözleşmesi niteliğinde estetik ameliyat sözleşmesinden kaynaklan
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/3025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432459100)
 
 Davacı, gerçekleştirilen birinci ameliyatın usulüne uygun yapılmadığı ve ameliyata dair yeterince aydınlatılmaması nedeniyle maddi ve manevi zararlarının tazmini talebinde bulunmuş olup, Adli Tıp Kurumu 2.
 
@@ -259,6 +295,8 @@ Eser sözleşmesi niteliği gereği tam iki tarafa borç yükleyen bir sözleşm
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/2644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429631000)
 
 Davalı ... vekili cevap dilekçesinde, davacının ameliyat öncesi ve sonrası yapacaklarını söylendiği ve aydınlatma görevinin yerine getirildiğini, davacıya ameliyat sonrasında kullanması gereken sporcu sütyenini yanında getirmesi gerektiğinin bildirildiği ve sigara içme öyküsü bulunması nedeniye sigara içmemesi ve içilen ortamlardan uzak durması gerektiğinin bildirilmesine rağmen hastanın ameliyat sonrası kontrole geç geldiği gibi, 6 ay boyunca kullanması gereken sporcu sütyeninin yerine sentetik kumaştan oluşan bir sütyenle geldiğini, anılan balenli dar sütyeni sekiz saat boyunca kullandığını, bu nedenle iki memesinde de komprese olduğunu, hastanın iskemi repervüzyon hasarının kalıcı olması olasılığı için gerekli olan 6 saatlik iskemi süresinin aşıldığını, yapılan muayene sonucunda davacının sol meme başında kapilatire azlığı gözlendiğini, dar sütyenin çıkartılarak takibe alındığını, tedaviye uymadığı verilen ilaçları almadığı anlaşıldığından tedavisine hastane koşullarında damar yolu açılarak sabah akşam antibiyotik ve ... kesici tedavisi uygulandığını, davacının isteği üzerine 2008 yılının ocak ayında tedaviye başlandığını ve meme başı bölgesindeki deri kazınarak greft ile tekrar
 oranımına karar verildiğini, greft seçeneği için hastanın sezeryan yara izlerinden faydalanıldığını, ancak davacının verilen talimatlara uymaması kontrollere düzensiz gelmesi ve sigara kullanması nedeniyle iki kez greft konulmak zorunda kaldığını, yere düşen greftin hastaya kullanılmayıp yeni dönor alındığını, greft tuttuktan sonra meme ucunun oluştulmasının planlandığını, ilk olarak kalıcı dolgu yöntemini denendiğini, dolgunun yetersiz kalması üzerine iki kez flep cerrahi yönteminin de denendiğini, ancak istenilen yükseltinin yakalanamaması üzerine delay flep ile onarımının altı ay sonra yapılmasına karar verildiğini, davacının bu süre dolmadan davayı açtığını, kendi kusurlu davranışları sonucu komplikasyon olarak çıkan sonuçtan sorumlu olmadıklarını savunarak davanın reddini istemiştir.
@@ -273,6 +311,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 15. HD 2018/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405645800)
+
 Dava, eser sözleşmesi kapsamında hatalı olarak yapıldığı ileri sürülen estetik müdahaleden kaynaklanan maddi ve manevi tazminata ilişkin olup, mahkemece maddi tazminatın reddine, manevi tazminatın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz olunmuştur.
 
 …
@@ -284,6 +324,8 @@ Yüklenici hangi yöntemi kullanırsa kullansın eserin ayıpsız olarak ortaya 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/17849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388010400)
 
 Davacılar; davacı ...'a 05.04.2008 tarihinde davalı doktor tarafından meme küçültme, yağ alma ve karın gerdirme ameliyatlarının yapıldığını, ancak ameliyat sonrasında davacı ...'ın karnında kalın bir ameliyat izinin kaldığını, karnının bir yanının içeri çöktüğünü, diğer yanında ise bir çıkıntının mevcut olduğunu, yine davacının göğüsleri arasındaki simetri bozulduğu gibi göğüslerinde düzensiz izler kaldığını, davalı doktorun ikinci bir ameliyatla sorunların giderilebileceğini bildirerek hatasını kabul ettiğini, ayrıca davalı doktorun gerek ameliyat öncesi, gerekse ameliyat sonrasında gerekli bilgilendirmeleri yapmadığını, bu nedenlerle davacıların evlilik ve cinsel hayatlarının bozulduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, davacı ... için 1.000 TL maddi ve 125.000 TL manevi, davacı ... için 25.000 TL manevi tazminatın 05.04.2008 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmişlerdir.
 

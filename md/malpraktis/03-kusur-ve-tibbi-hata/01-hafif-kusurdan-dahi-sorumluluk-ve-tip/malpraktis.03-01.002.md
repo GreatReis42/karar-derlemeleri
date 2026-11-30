@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/3296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219008400)
+
 Davacılar vekili; müvekkillerinden ...'ın hamileliği sırasında kontrollerinin davalı kadın doğum uzmanı ... tarafından yapıldığını, 08.03.2009 tarihinde davalı ... Ltd.
 
 …
@@ -37,6 +39,8 @@ Dosyanın incelenmesinde, yargılama sırasında alınan bilirkişi raporlarınd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218625400)
 
 Davacı vekili; müvekkilinin burnundan nefes almada zorluk yaşadığı için davalı doktora Aralık 2022 tarihinde muayene olduğunu, davalı doktorun "burun kemiğinde eğrilik olduğu için nefes alamadığını ve ameliyat olması gerektiğini" söylemesi üzerine müvekkilinin ameliyat olduğunu, ancak ameliyattan sonra müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, bunun üzerine 13.08.2023 tarihinde ikinci ameliyatı olduğunu, bu ameliyattan sonra da müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, nefes alamadığı gibi bu defa kulağından alınan kıkırdak dokunun burnunda bir çıkıntı oluşturarak kalın bir iz bıraktığını, müvekkilinin genel görünümünün bozulduğunu ileri sürerek; belirsiz alacak olarak, maluliyet için 100,00 TL, geçici iş göremezliği için 100,00 TL, 16.000,00 TL tedavi ücreti, 2.000,00 TL yol gideri ve 500.000,00 TL manevi tazminatın Aralık 2022 tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219371700)
+
 Davacılar vekili; müvekkillerinin çocuğu olan ...'in 27.05.2018 tarihinde davalı hastanede dünyaya geldiği, doğumundan üç gün sonra ...'in sağ elini kullanamadığını fark ettiklerini, doğumu yaptıran doktorla görüştüklerinde doğum esnasında çocuğu hızlı çektiğini belirttiğini, yapılan ameliyat sonrasında kısmen düzelme olsa da sağ elinin % 30 oranında çalıştığını, doktorların yanlış tanı ve tedavi yüzünden kalıcı bedensel zararların doğduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, 100,00 TL maddi ve 500.000,00 TL manevi tazminatın olay tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -69,6 +75,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218569400)
 
 Davacı vekili; müvekkiline, davalı şirket nezdindeki ortopedi polikliniğinde diğer davalı hekim tarafından sol el orta parmakta "tetik parmak" teşhisi konduğu, ufak ve risksiz cerrahi müdahale ile sağlığına kavuşacağının söylendiği, gerekli tetkikler yapılmadan, MR çekilmeden 04.05.20 13... .05.2013 tarihlerinde gerçekleşen ameliyatların ardından davacının ağrılarının arttığını ve sol kolunu kullanamaz hale geldiğini, 16.12.2013 tarihinde ...
 
@@ -86,6 +94,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219266200)
+
 Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hakim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, özellikle hükme esas alınan denetime elverişli bilirkişi raporlarında, davacı bebekte meydana gelen brakiyal pleksus yaralanmasının doğum eyleminin öngörülemeyen ve önlenemeyen bir komplikasyonu olarak nitelendirilmesine, doğumdan beş gün sonra ortopedi hekimi tarafından yapılan muayenesinde brakial paralizi tespit edildiği, fizik tedavi doktoruna gitmesi önerildiği dikkate alındığında komplikasyonun doğru şekilde yönetilmiş olmasına, davacıda davalı doktorun eylemlerinin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu ve sağlık hizmetinin yürütülmesinde idarenin organizasyon hatası tespit edilmediğinin belirtilmesine göre, davacılar vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 …
@@ -93,6 +103,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218011000)
 
 Davalılar vekili; davacıların işlemlerin tüm aşamalarında bilgilendirildiğini ve aydınlatılmış onam formlarının imzalatıldığını, her türlü özene rağmen gelişebilen komplikasyonun erken dönemde teşhis edilip, tedavinin ivelidilikle sağlandığını, davacılardan ...'e uygulanan tıbbi müdahalenin mevzuata uygun olduğunu, müvekkillerinin herhangi bir ihmal ve hatalarının bulunmadığını, iddia edilen hususları kabul etmemekle birlikte talep edilen tazminat miktarının fahiş olduğunu savunarak, davanın reddini istemiştir.
 
@@ -105,6 +117,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216729600)
 
 Davacı vekili; müvekkiline 23.08.2017 tarihinde davalı hastanede davalı doktor ... tarafından laparoskopik nefrektomi ameliyatı yapıldığını, ameliyatında davalı ...’in yeterli özeni göstermediğini, ameliyat sırasında bağırsağının delindiğini, 7 gün hastanede kaldığını, ağrılarının geçmediğini, hastaneden çıktıktan sonra tekrar ağrıları nedeniyle ...
 
@@ -123,6 +137,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2026/2956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1224331300)
+
 Davacı vekili dava dilekçesinde; hatalı estetik ameliyat nedeniyle davacının maddi ve manevi zararlarının karşılığı olarak fazlaya ilişkin talep ve dava hakkı saklı kalmak kaydı ile 4.500,00 TL maddi ve 50.000,00 TL manevi tazminatın 19.08.2014 tarihinden işleyecek ticari faizi ile birlikte davalılardan tahsili ile davacıya ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -139,6 +155,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 3. HD 2026/2947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216724700)
+
 Davacı vekili; müvekkilinin 2013 yılından beri takipte olan makatta zaman zaman akıntı şikayetine yönelik 06.05.2015 tarihinde davalı hastaneye yaptığı başvuruda alınan biyopsinin dava dışı ... Üniversitesi Tıp Fakültesi Patoloji Anabilim dalında yapılan değerlendirmesinde adenokarsinom olarak rapor edilmesi üzerine davalı Özel ...
 
 …
@@ -154,6 +172,8 @@ Uyuşmazlık, davalı özel sağlık kuruluşunun vekalet sözleşmesinden kayna
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216358800)
 
 Davacı vekili; müvekkilinin 26.06.2021 tarihinde düşerek sol ayağından yaralanması üzerine ambulans ile acil servise gittiğini, doktor olmadığından iki kırık nedeniyle ameliyat olmadan önce ayağına atel takılarak taburcu edildiğini, müvekkilinin 28.06.2021 tarihinde dava dışı tıp merkezindeki davalı doktor ...'ye gittiğini, film ve mr çekildiğini, müvekkilinin üç kırığı ve topuğunun çıkık olduğu tespit edilerek ertesi gün davalı şirkete ait hastanede ameliyat olacağının söylendiğini, 29.06.2021 tarihinde PCR testi dahi alınmaksızın spinal anestezi altında müvekkilinin ameliyat olduğunu, iki adet plak ve vida takıldığını, 01.07.2026 tarihinde hastaneden çıkış yapan müvekkilinin yara bölgesinde kanama ve yanma olması üzerine davalı doktorun hem telefonda hem de muayenede bunun normal olduğunu ilettiğini, ancak müvekkilinin ayağındaki yarada enfeksiyon oluşması nedeniyle üç kez daha ameliyat olmak zorunda kaldığını, son yapılan ameliyatla ilk ameliyatla takılan platin ve vidaların çıkartıldığını, müvekkilinin geçirdiği ilk ameliyattan sonra üç tane daha ameliyat geçirerek yeni yeni yürümeye başladığını ve fizik tedaviye ihtiyaç duyduğunu, maddi ve manevi anlamda zarar gördüğünü ileri
 sürerek; belirsiz alacak davası olarak açtıkları davada fazlaya ilişkin hakları saklı kalmak üzere, 5.000,00 TL maddi ve 100.000,00 TL manevi tazminatın 29.06.2021 tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
@@ -172,6 +192,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/2829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216316300)
+
 Davacılar vekili; müvekkillerinden Mina'nın kısırlık tedavisi amacıyla tüplerinin açılması için davalı hastanede diğer davalı doktora muayene olduğunu, davalı doktorun tüplerin tıkalı olduğunu ve çocuk sahibi olabilmesi için tüplerinin ameliyatla açılması gerektiğini söylemesi üzerine, müvekkilinin 09.03.2017 tarihinde operasyona girdiğini ancak, davalı doktorun tüpleri hatalı olarak bağladığını ve bunu yaparken de müvekkilinin ince bağırsağını 0,5 cm kesmesi sonucu akut batın ve karın içi iltihabı zehirlenmesi oluşturarak hayati tehlike geçirmesine neden olduğunu, ayrıca müvekkilinin apandisinin de alındığını, operasyon ve buna bağlı gelişen tıbbi sorunların dosya özetine yazılmayarak suç delillerinin gizlenildiğini ve değiştirildiğini, ayrıca müvekkilinin hatalı ameliyat ve tedavilerinin bir sonucu olarak akciğerine pıhtı attığını, olay ile ilgili olarak davalı doktor hakkında ...
 
 …
@@ -186,6 +208,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/2799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216313200)
+
 Davalı ... vekili; müvekkilinin tıbbi kusurunun ya da ihmalinin bulunmadığını, davacı küçüklerin muayene ve kontrollerinin zamanında yapıldığını, ROP gelişiminin başladığı noktada tedavinin yapılabilmesi için derhal sevk edildiklerini, sevk tarihinden sonra sevk edilen birimlerce gerekli müdahalenin yapılmaması halinde illiyet bağının kesilmiş olduğunu, taleplerin fahiş olduğunu savunarak; davanın reddini istemiştir.
 
 …
@@ -194,6 +218,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayılı belirtilen kararıyla; da
 alınıp asgari ücret üzerinden hesaplama yapıldığı, tazminat miktarlarının belirlenmesinden sonra asıl davada talep edilen miktarı aşan kısımlar yönünden ek dava açıldığı, bilirkişi raporunda asgari ücret miktarının esas alınmasında hata olmadığı gibi bu yöndeki raporun tebliğine rağmen süresinde davacılar tarafından rapora yapılan bir itiraz olmadığı, hüküm altına alınan manevi tazminat miktarında hukuka aykırılık bulunmadığı, davalı şirket vekili ile davalı ... vekili ek dava yönünden zamanaşımı itirazında bulunmuşlar ise de zamanaşımı süresinin zarar miktarının öğrenilmesi ile başlayacak olması, davacıların zarar miktarını 14.02.2024 tarihli bilirkişi raporu ile öğrenmeleri dikkate alındığında ek davanın süresinde açıldığı, davalıların hakkaniyet indirimi yapılmasına ilişkin istinaf sebeplerinin yerinde olmadığı gerekçesiyle; taraf vekillerinin istinaf başvurularının esastan reddine karar verilmiş; karara karşı, süresi içinde davacılar vekili, davalı ... A.Ş. vekili ile ... vekili temyiz isteminde bulunmuşlardır.
 
 ## Yargıtay 3. HD 2026/2794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218272300)
 
 Davacılar vekili; müvekkili ...'in 04.10.2015 tarihinde baş ağrısı şikayetiyle uyandığını, aniden bayıldığını, şuurunun yerinde olmadığını, yoğun kusma şikayetiyle saat 23:30 sularında davalı Hastanenin acil servisine müracaat ettiğini, teşhis için tomografi çekildiğini, intraserebral hemoraji, subaraknoid hemoraji ve anevrizma saptantığını, 05.10.2015 tarihinde saat 00:30 sularında icapçı Beyin ve Sinir Cerrahı Uz. Prof.
 
@@ -213,6 +239,8 @@ tedaviye devam edildiği ve yoğun bakım ünitesinde takip edildiği göz önü
 
 ## Yargıtay 3. HD 2026/2756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212653400)
+
 Davacılar vekili; müvekkili ...'in eşi müteveffa ...'yi gebelik süresince düzenli olarak Özel ... Hastanesine kontrollere götürdüğünü, kontrollerini kadın doğum doktoru ...'nun yaptığını, hamileliğinin 7 ve 8. aylarında nefes darlığı ve göğüs ağrısı şikayetiyle karşılaştıklarında bu durumu ...'ya bildirdiklerini, doktorun çocuk büyüyor normaldir diyerek başından savdığını, doğumun normal şartlarda 20-25 mayıs tarihleri arasında olacağını, ancak 1 ay kadar önce 29 Nisan ve 30... tarihi akşamında fenalaştığını ve davalı hastanelerin acil servisine başvurduğunu, kendisine bir adet serum takılıp taburcu edildiğini, 1 Mayıs 2013 günü tekrar rahatsızlanarak ...
 
 …
@@ -229,6 +257,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA
 
 ## Yargıtay 3. HD 2026/2386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222823400)
+
 İlk Derece Mahkemesince Adli Tıp Kurumundan alanın raporlar hükme esas alınmak suretiyle davanın reddine karar verilmiş ise de davacı tarafından yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince, davacının bilirkişi raporuna yaptığı itirazları değerlendirilip tartışılmak üzere üniversite öğretim üyelerinden oluşturulacak, konusunda uzman akademik kariyere sahip yeni bilirkişi kurulundan denetimine elverişli bir rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerektiğinden bahisle mahkeme kararın kaldırılmasına ve yeniden yargılama yapılmak üzerine dosyanın mahkemesine gönderilmesine karar verilmiştir.
 
 …
@@ -241,6 +271,8 @@ bozmayı gerektirmiştir.
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -261,6 +293,8 @@ Vekil, vekalet görevine konu işi görürken yöneldiği sonucun elde edilmemes
 Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı hastane, 3 nolu bentte açıklanan nedenlerle davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221632500)
 
 Davacı vekili asıl davada, müvekkilinin boğazında küçük çaplı bir nodül bulunması nedeniyle davalı hastanede davalı doktor tarafından 08.10.2014 tarihinde ameliyat edildiğini, ameliyat sonrası 3 gün hastanede kaldığını, öksürük ve nefes almada sıkıntı yaşadığını, katı yiyemediği için sıvı almak zorunda kaldığını ve onu dahi yutmakta zorlandığını, eve çıkışı sonrası nefes almakta zorlandığı için yeniden hastaneye döndüğünü ve 2 gün daha hastanede kaldığını, bekleme süresi olarak belirtilen 6 aylık süreçte de sıkıntılarının sona ermediğini uyku ve nefes alamama sorunlarının artarak devam ettiğini, başka bir hekim tarafında yapılan muayenesinde ses tellerinin hasar gördüğü, yeni bir ameliyat yapılarak kısmen sesinin ve nefesinin düzelebileceğinin belirtildiğini, 09.04.2015 tarihinde dava dışı hastanede gerçekleşen ameliyat sonrası çok az bir düzelme yaşayan müvekkilinin şikayetlerinin devam ettiğini, bu durumun hayatını çekilmez hale getirmesi üzerine 04.12.2015 tarihinde ikinci ameliyatını olduğunu, ameliyat sonrası davacıya yaklaşık 1 yıllık dinlenme ve iyileşme süreci önerildiğini, ancak sürecin tamamlanmasına rağmen şikayetlerinin geçmediğini ileri sürerek; belirsiz alacak olarak
 maddi tazminat hak ve alacaklarının hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep etmiş, 13.02.2025 tarihli dilekçe ile talebini 2.589.786,00 TL olarak belirlemiştir.

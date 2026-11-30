@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2017/7134 K.
 
-Davacı, burun ve göğüs estetiği olmak üzere davalıya başvurduğunu ve bu başvuru neticesinde davalı tarafından ... bünyesinde 22.03.2011 tarihinde 10342050 protokol numarası ile cerrahi operasyon gerçekleştirildiğini, burun ameliyatında herhangi bir sorun olmamasına rağmen yapılan göğüs estetiği ameliyatının son derece başarısız olduğunu, davalı tarafça gereken özen ve dikkat gösterilmediğini, göğüslerinin ameliyat öncesine göre çok daha kötü bir duruma geldiğini, bunun üzerine yeniden davalı hekime başvurarak ikinci bir operasyon geçirdiğini, ancak bu operasyonun da başarısız olduğunu, bu süreçte gerek maddi gerek manevi olarak çok yıprandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, yapılan masraflar nedeniyle 3.500.-TL maddi tazminat ile 50.000.-TL manevi tazminatın işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363847300)
+
+Davacı, burun ve göğüs estetiği olmak üzere davalıya başvurduğunu ve bu başvuru neticesinde davalı tarafından ... bünyesinde 22.03.2011 tarihinde ... protokol numarası ile cerrahi operasyon gerçekleştirildiğini, burun ameliyatında herhangi bir sorun olmamasına rağmen yapılan göğüs estetiği ameliyatının son derece başarısız olduğunu, davalı tarafça gereken özen ve dikkat gösterilmediğini, göğüslerinin ameliyat öncesine göre çok daha kötü bir duruma geldiğini, bunun üzerine yeniden davalı hekime başvurarak ikinci bir operasyon geçirdiğini, ancak bu operasyonun da başarısız olduğunu, bu süreçte gerek maddi gerek manevi olarak çok yıprandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, yapılan masraflar nedeniyle 3.500.-TL maddi tazminat ile 50.000.-TL manevi tazminatın işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, iddiaları kabul etmediğini, davacıya burun güzeltme ve göğüs büyültme olmak üzere iki ayrı ameliyat yaptığını, ameliyat öncesinde, her iki ameliyatın taşıdığı riskler konusunda davacıyı detaylı olarak bilgilendirdiğini, gerekli onam formlarının hastaya imzalatıldığını, gerçekleştirilen operasyonların tümüyle tıbbi kurallara uygun olarak yapıldığını, ameliyatlardan sonra davacının sınavlarının olması nedeniyle düzenli olarak muayenelere gelmediğini, davacının göğüslerinde ameliyat sonrası oluşan durumun her tüelü önleme rağmen bu tür operasyonlarda görülme riski olan bir komplikasyon olduğunu ileri sürerek, davanın reddini talep etmiştir.
 
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 17. HD 2017/4410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361734600)
+
 Davacı vekili; 12/08/2012 tarihinde davacının yolcu olarak bulunduğu, davalı ...'ın sürücüsü olduğu ve diğer davalı tarafından zorunlu trafik sigortası ile sigortalı aracın karıştığı kazada davacının kolunda, omuzunda ve yüzünde ciddi yaralanmaların meydana geldiğini, uzun süre tedavi gördüğünü ve ameliyatlar olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi tazminatın ... ... A.Ş. poliçe limit ile sınırlı olmak üzere davalılardan, ayrıca 20.000,00 TL manevi tazminatın davalı ...'dan dava tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ...Ş. Vek
 
 ## Yargıtay 3. HD 2016/6558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208918100)
+
 Davacı vekili; davacının büyük ve sarkık meme şikayeti ile davalı ... Hastanesine giderek plastik ve rekonstrüktif cerrahi estetik alanında uzman davalı Dr....'na estetik amaçlı ameliyat olduğunu, meme uçlarının yerlerinin değiştirilmesine doktorun istemi üzerine müsaade ettiğini, ancak bu ameliyatın hangi riskleri taşıdığının davalı tarafından anlatılmamış olduğunu, enfeksiyon ve yanlış operasyon sonucu meme uçlarını kaybettiğini ve memenin görünümünün tamamen estetikten yoksun, bakılamaz bir hal aldığını, bu durumdan davacının son derecede etkilendiğini, buna sebep olan davalıların sorumlu bulunduklarını ileri sürerek, 100.000 TL.manevi ve 5.000 TL.maddi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 …
@@ -71,6 +77,8 @@ Hal böyle olunca, davalı doktorun yaptığı kusurlu estetik operasyon sonucun
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/5505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207484900)
 
 Davacı vekili, dava dilekçesi ile; davacının 2007 yılında davalı hekim tarafından burnundan estetik ameliyat olduğunu, ameliyattan 10 gün sonra burnunda göçük bulunduğunu ve nefes darlığı çektiğini, 2-3 ay sonraki kontrolde davalı tarafından yeni bir ameliyat kararı alınarak 1 yıl sonra tekrar ameliyat olduğunu, ameliyattan sonra burnundaki göçüklerin ve nefes darlığının düzelmediğini ve yeni bir ameliyat kararı daha alındığı, 2009 yılında üçüncü ameliyatını olduğunu, sağlık sorunlarının düzelmediğini burnunda kanamalar olduğunu, sonrasında hekimin dördüncü ameliyat kararı aldığını ve 2011 yılında tekrar ameliyat olduğunu, sıkıntıları geçmeyen davacıya beşinci ameliyatı öneren davalı hekimin önerisinin reddedildiğini, hala nefes problemlerinin bulunduğunu, inşaatta demirci olarak çalışması sebebi ile rahat çalışamadığını, ameliyatlar sonucunda yıprandığını, psikolojik olarak sorunlar yaşadığını, toplam süreç boyunca yaklaşık 5.000,00 TL masrafı olduğunu, davalının özen yükümlülüğünü yerine getirmediğini ve kusurlu olduğunu ileri sürerek dört ameliyattan manevi olarak yıpranması sebebi ile 50.000,00 TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik
 5.000,00 TL maddi tazminatın yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -93,6 +101,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2016/4827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213805000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin arkadaşının estetik ameliyatı sonrasında kendisini ziyarete gittiğini ve davalı doktor ile tanıştığını, doktorun telkinleri ile ameliyata teşvik eden konuşmaları sebebiyle müvekkilinin karın germe ameliyatı yaptırmaya karar verdiğini ve davalı doktorun tavsiyesi ile diğer davalı Nişantaşı Hospital'e başvurarak davalı doktor başkanlığında karın bölgesinde estetik ameliyatı yaptırmak istediğini, söz konusu karın germe ameliyatı için davalıların ameliyat öncesi gereken tetkikleri yaptığını ve bu sonuçlara göre müvekkilin ameliyata girmesinde hiçbir sakınca olmadığına kanaat getirilerek 16/03/2012 tarihinde ameliyat yapıldığını, müvekkilinin ameliyattan sonra nefes darlığı, kalp sıkışması, üşüme titreme ve baygınlık geçirmesi üzerine müvekkile müdahalede bulunularak ilerleyen aşamada müvekkiline büyük tüplerle kan verildiğini, tansiyonun tehlike sınırlarına dayandığı, kritik aşama nedeniyle müvekkilinin yeniden acilen ameliyata alındığını, estetik operasyonun dışında gerçekleşen bu beklenmedik ameliyatın saatlerce sürdüğünü ve müvekkilinin de bu durum nedeniyle ölümle burun buruna geldiğini, 2 ay …
 
 …
@@ -114,6 +124,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 7. HD 2016/3451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213473900)
+
 Davacı vekili, müvekkilinin 18.11.2008 tarihinden beri araç muayene teknisyeni olarak çalıştığını, sağlık problemleri nedeniyle aldığı raporlar hakkında savunması alınarak iş akdinin sözlü feshedildiğini, davacının işyerinde birkaç kez iş kazası geçirdiğini ve belinden ve yüzünde sabit iz kalacak şekilde kazalandığını, raporlarının geçirdiği ameliyat ve fizik tedaviye dair olduğunu, iş kazası sonrası da çoğunlukla rapor almayarak çalıştığını feshe neden hiçbir davranışı bulunmadığını belirterek, feshin geçersizliğine ve davacının işe iadesine karar verilmesini talep etmiştir.
 
 Davalı işveren vekili, davacının 01.01.2014-12.08.2014 tarihleri arası 11 adet rapor ile 31 gün devamsızlık yaptığını, rapor aldığı tarihlerin incelenmesinde 10 adedinin hafta tatilinden önceki veya sonraki günle birleştirildiğinin tespit edildiğini, işyerinde olumsuzluğa neden olan bu davranışı nedeni ile 12.08.2014 tarihinde iş akdinin haklı nedenle feshedildiğini davanın reddi gerektiğini savunmuştur.
@@ -130,6 +142,8 @@ Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2016/1256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205162600)
+
 Davacı vekili dilekçesinde; müvekkilinin annesi ...'ın davalı şirkete bağlı ... hastanesinde plastik cerrah olarak çalışan diğer davalı doktor ... tarafından yapılan ameliyat sonrasında hayatını kaybettiğini, ameliyat öncesinde ...'ta bulunan rahatsızlıkların davalı doktora anlatılarak uyarıldığını, doktorun gerekli tahlilleri yapacakları yönünde beyanda bulunduğunu, fakat buna rağmen müvekkilin annesinin ameliyat sonrasında vefat ettiğini, henüz 13 yaşında olan müvekkilinin annesini kaybetmesi neticesinde ruhsal anlamda büyük bir çöküş yaşadığını ileri sürerek; 20.000 TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000 TL maddi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı şirket vekili cevap dilekçesinde; ...'ın müvekkili şirkete ait hastaneye karnında yağ oluşumu şikayeti ile başvurduğunu, akabinde gerekli tüm tıbbi tetkik ve tahlillerin yapılmasından sonra ameliyat edildiğini, ameliyat sonrasında da gerekli takiplerin yapıldığını ve herhangi bir olumsuz durumla karşılaşılmadığını, 25.01.2008 günü hastanın aniden kötüleşmesi üzerine derhal müdahalenin yapıldığını ancak hastanın vefat ettiğini, tüm bu aşamalarda müvekkili şirketin üzerine düşen yükümlülükleri yerine getirdiğini, herhangi bir kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -144,6 +158,8 @@ Buna göre, işi yüklenen doktorun, hasta üzerinde kararlaştırılan edimleri
 SONUÇ: Mahkeme kararının yukarıda açıklanan gerekçe ile bozulması gerekirken zuhulen onandığı anlaşılmakla, davacı tarafın karar düzeltme taleplerinin kabulü ile Dairemizin 17.02.2015 günlü ve 2014/9313 E. 2015/2405 K. sayılı onama kararının kaldırılarak mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230990800)
 
 Davacı vekili dilekçesinde; burnundan estetik ameliyat olmak isteyen davacının, davalı tarafından ortaya çıkacak olumsuzluklar konusunda bilgilendirilmeden, sadece kan tahlili istenerek 30.08.2010 tarihinde ameliyat edildiğini, sonrasında davacının nefes almakta güçlük çektiğini, kontrole gidişlerinde davalı tarafından sorun olmadığı ve zamanla düzeleceğinin söylendiğini, daha sonra başka hastanede muayene olan davacının yapılan estetik ile burun kanatlarında çökme olduğu, burun kemiklerinin çok fazla daraltılması nedeniyle nefes alma sorununun kalıcı olacağının belirtildiğini, taraflar arasındaki eser sözleşmesi uyarınca davalının hastayı aydınlatmadığı, sadakat ve özen borçlarını yerine getirmediğini ileri sürerek; 3.000 TL ödenen ameliyat ücreti ile 100.000 TL manevi tazminatın tahsilini talep etmiştir.
 
@@ -160,6 +176,8 @@ Davaya dayanak yapılan maddi olgu, estetik ameliyat yapılmak suretiyle istenil
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/19759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162779600)
 
 Davacı vekili 11.11.2013 havale tarihli dilekçesi ile; talep ettiği maddi tazminatın 4.000 TL'nin ameliyat ücreti, 500,00 TL'nin ulaşım masrafları, kalan miktarın da ilaç masrafları ve zorunlu giderler kaleminden olduğunu açıklamıştır.
 
@@ -179,6 +197,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/19534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145654400)
+
 Davacı vekili dava dilekçesi ile; davacının, 2011 yılı Mayıs ayında davalı Dr.A.. A..'a başvurarak burnunun estetik olarak düzeltilmesini talep ettiğini, davalı doktorun hastane masraf ve ücretleri davacıya ait olmak üzere 1.000 TL ameliyat ücreti talep ettiğini ve sonucunda 23/05/2011 tarihinde Kocaman Özel Ege Hastanesinde davacıyı ameliyat ettiğini, ameliyat sonrasında davacının burnunda herhangi bir düzelme olmadığı gibi burnunun üzerinde yanık izi ve şişlikler oluştuğunu, davacının müracaatı üzerine davalı doktorun, davacıyı 22/09/2011 tarihinde Ö.. H..nde tekrar ameliyat ettiğini, davacının yine burnunun düzelmediği, yaraları olduğundan bahisle davalı doktora durumu bildirdiğini ancak doktorun bir süre beklemesi gerektiğini söylemesi üzerine beklemesine rağmen bir düzelme olmadığını, davalı Dr.A..
 
 …
@@ -187,7 +207,7 @@ Davalılar Gazi Özel Sağlık Hizmetleri AŞ ve A.. A.. vekili tarafından yap�
 
 …
 
-Mahkemece; "Davalı Şahin Arıkan'ın yaptığı komplikasyonları gidermeye yönelik yöntemin uygun olduğu, dolayısıyla davalıya atfı kabil kusur tespit edilemediği, davalı şirketin ise hizmet kusuru bulunmadığından, Davacının koşulları oluşmayan maddi ve manevi tazminat taleplerinin ayrı ayrı reddine", karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mahkemece; "Davalı ...'ın yaptığı komplikasyonları gidermeye yönelik yöntemin uygun olduğu, dolayısıyla davalıya atfı kabil kusur tespit edilemediği, davalı şirketin ise hizmet kusuru bulunmadığından, Davacının koşulları oluşmayan maddi ve manevi tazminat taleplerinin ayrı ayrı reddine", karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
 
 …
 
@@ -198,6 +218,8 @@ Aynı olaya ilişkin Ege Üniversitesi Tıp Fakültesi Plastik Rekonstrüktif ve
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/19069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143286100)
 
 Davacı vekili dava dilekçesiyle; müvekkiline davalı Tıp Merkezinde diğer davalı doktor tarafından estetik burun ameliyatı yapıldığını, vekalet sözleşmesinin tarafı olan doktorun özen görevini verine getirmeyip yanlış uyguladığı tedavi sonucu davacının burnunda kalıcı izler meydana geldiğini ileri sürerek, 7.000,00 TL maddi ve 93.000,00 TL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -217,6 +239,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/9348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145337800)
+
 Davalı vekili cevap dilekçesinde; davanın edimin gerektiği gibi yerine getirilmediği iddiası ile açıldığını, hizmet bedelinin tümünün istenmesinin mümkün olmadığını, eğer varsa eksik kısmın tamamlanmasına ilişkin masrafın tazminin talep edilebileceğini, taleplerin geçersiz tespit dosyasına dayandığını, ayrıca kişisel durumdan kaynaklanan masraf ve zararların davalıdan talep edilemeyeceğini ifade ederek, davanın reddini talep etmiştir.
 
 Mahkemece; tedaviye ilişkin olarak 100 EURO 'nun yasal faizi ile birlikte davalıdan tahsiline, uçak masrafı için 100 USD'nin de dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline, bu alacaklara yönelik fazlaya ilişkin hakların saklı tutulmasına, ev kirasına yönelik talebin reddine ve 5.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
@@ -230,6 +254,8 @@ Somut olayda; davacı 04.07.2008 tarihinde Şişli 3. Sulh Hukuk Mahkemesi'nin 2
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/6880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144230200)
 
 Davacı vekili dilekçesi ile; müvekkilinin doğum sonrası karnında oluşan sarkmalardan estetik açıdan rahatsızlık duyması nedeniyle davalı Dr. T..
 
@@ -247,6 +273,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/5441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140107700)
+
 Davacı vekili dilekçesinde, müvekkili olan davacıya davalı doktor tarafından göğüs ve burun estetiği ameliyatları yapıldığını, ancak davalının vaat ettiği görünümden çok kötü bir sonuç meydana geldiğini, davacının manken ajansına bağlı olarak çalıştığını, bu yeni görünüm nedeni ile iş kaybına uğradığını beyan ederek, davalıya ödenen operasyon ücreti olan 7.500 TL maddi tazminat, 50.000 TL manevi tazminatın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında davasını ıslah ederek, iş kaybı nedeni ile uğradığı 50.000TL zararının da maddi tazminat kapsamında karşılanmasına karar verilmesini talep etmiştir.
 
 Davalı savunmasında; davanın zamanaşımına uğradığını, yapılan operasyonların usulüne uygun olduğunu, ancak davacının oluşan sonuçtan bir türlü tatmin olmaması nedeni ile bu davayı açtığını, davacıdan toplam 6.500 TL alınmış olup, bunun sadece 2.000 TL'nin kendisi tarafından alındığını, geri kalan bedelin botoks işlemi, ameliyat ücreti gibi giderlere kullanıldığını beyan ederek, davanın reddine karar verilmesini talep ve dava etmiştir.
@@ -262,6 +290,8 @@ Estetik amaçlı yapılan ameliyet neticesinde, davalı doktorun göğüs ve bur
 SONUÇ: Yukarıda 1.bendde açıklanan nedenle davalının sair karar düzeltme talebinin reddine, 2.bendde açıklanan nedenlerle davalının karar düzeltme isteminin kabulü ile hükmün davalı lehine de değişik gerekçe ile BOZULMASINA ve peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine …
 
 ## Yargıtay 17. HD 2014/19008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106737700)
 
 Davacı vekili, müvekkili idaresindeki motosikletle davalıların işleteni, sürücü ve trafik sigortacısı olduğu aracın karıştığı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydıyla motosiklet hasarı, çalışma gücü kaybı ve tedavi gideri nedeni ile toplam 8.000,00.-TL maddi tazminatın tüm davalılardan, ayrıca 20.000,00.-TL manevi tazminatın sigorta şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiştir.
 

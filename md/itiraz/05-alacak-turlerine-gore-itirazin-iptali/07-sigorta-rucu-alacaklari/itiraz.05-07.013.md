@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036309300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "dava konusu teknenin hasarlanmasına dava konusu kazaya teknedeki kıç tarafta bulunan elektronik gaz kolunun takılı kalmasının neden olduğu, olabilecek olumsuzluklarla ilgili davalının tekne sahibini bilgilendirmesine rağmen arızanın giderilmediği anlaşılmakla her ne kadar dosyadaki eksper raporunda teknenin 19/10/2017 tarihinde deneme seyrinde gaz kolunda bir olumsuzluk tespit edilmemişse de bilirkişi raporunda açıklandığı üzere bu tip bir arızanın her kullanımda ortaya çıkması kesin olan türden bir arıza olmadığı tespiti karşısında kaza nedeniyle davalıya atfedilebilecek bir kusurun bulunmadığı mahkemece kabul olunmuştur.
 
 …
@@ -33,6 +35,8 @@ Maddelerine göre kaptanın, donatanı temsil yetkisi bulunmaktadır. Buna göre
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043530500)
 
 …
 
@@ -48,6 +52,8 @@ TTK m.1472 gereği, davacının halefiyet ve rücu hakkı tanındığı ihtilaf 
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007844000)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı tarafın, davaya konu ettiği maddi hasarlı trafik kazasında taraf olduğu iddia olunan aracın ... Tic.
 
@@ -65,6 +71,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 9. HD 2024/239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010185600)
+
 İlk Derece Mahkemesi tarafından, dava açılma aşamasında rücu sebebi olarak belirtilen ve yargılama sürecinde de yinelenen “Olay Yeri Terk” rucu sebebi olarak değerlendirilmeden davanın reddine karar verildiğini, Oysaki 01.06.2015 tarihinde yürürlüğe giren Zorunlu Mali Mesuliyet Sigorta Poliçesi Genel Şartlarının “Zarar Görenlerin Haklarının Saklı Tutulması ve Sigortacının Sigortalıya Rucu hakkı” başlıklı B.4 maddesinin (f) bendinde;“(f) Bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesi veya kaza tutanağı, alkol raporu vb. kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması halinde” sigorta şirketinin sigortalısına rucu edebileceği düzenleme altına alındığını, olay yerini terk, sigortalıya rücu edilebilecek haller arasında sayılmış olmasına rağmen Yerel Mahkemece dikkate alınmadığını, dava dışı sürücünün kaza anında alkollü olduğu Mahkemenin de kabulünde olduğunu, bilirkişi raporundaki kazanın alkolün etkisi altında meydana gelmediği
 tespitinde hatalı olduğunu, kaza alkolün etkisi altında meydana geldiğini, yasal düzenlemeler ve emsal kararlar gereğince kazanın salt alkolün etkisi altında gerçekleşmesi rucu şartı olarak kabul edilemeyeceğini, hükmedilen vekalet ücreti de avukatlık asgari ücret tarifesine aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, sigorta sözleşmesinden doğan rücuan tazminata dayalı itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece ilk verilen davanın kabulüne ilişkin hükmün istinaf edilmesi üzerine Dairemizin 24/12/202 tarih, 2019/2816 Esas ve 2021/2250 Karar sayılı kararı ile "...
 
@@ -77,6 +85,8 @@ Karayolları Motorlu Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın " 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992364100)
 
 Genel Şartların bu maddesinde “tam kusur” dan değil, “kasıt” veya “ağır kusur”'dan söz edilmekte olup, ağır kusur kavramının kasta yakın bir kusurun varlığını ifade ettiği kabul edilmektedir. İlgili madde de tam kusurdan değil kasıt veya ağır kusurdan söz edilmektedir. Somut olay değerlendirildiğinde, davaya konu trafik kaza tutanağına göre, davacıya ait araç sürücüsünün kırmızı ışık ihlali yaparak kazaya neden olmuştur. Ağır kusur kavramı bir özel hukuk kavramı olup, kasıtlı olmamakla beraber kasta yakın bir kusurun mevcudiyetini ifade eder. Dava konusu olayda ise sigortalı araç sürücüsü kırmızı ışıkta geçmesinden dolayı %100 kusurlu olmakla, ağır kusurlu olmadığının kabulü gerekir. (Emsal Yargıtay Kapatılan 17 HD'nin 2015/16576 E-2016/3671 K.sayılı kararı) Davaya konu kazada, Bu nedenle davalı sigortacının 3.kişiye ödediği hasar bedelini sigortalısı olan davacıdan tahsil etmesinin yasal dayanağı bulunmayıp, davacı sebepsiz zenginleşme hükümleri uyarınca ödediği parayı geri istemekte haklıdır. Davacı vekili davaya konu icra takibinde asıl alacak, 1.507,86-TL işlemiş yasal faiz talep etmiştir.
 Faiz hesabı mahkeme hakiminin basit matematik bilgisiyle yapabileceğinden, asıl alacak tutarı olan 58.000-TL'nin 01/07/2022 tarihinden, takip tarihi olan 13/10/2022 tarihine kadar işlemiş yasal faizi Mahkememizce de 1.507,86-TL olarak hesaplanmıştır. Açıklanan nedenlerle, davalının icra dosyasına yaptığı itiraz haksız olduğundan itirazın iptaline karar vermek gerekmiştir. Davalı dava dilekçesinde icra inkar tazminatı talep etmiştir. İİK'nın 67/2.maddesine göre "Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın "yüzde yirmisinden" aşağı olmamak üzere, uygun bir tazminatla mahkum edilir." Buna göre davacı lehine icra inkar tazminatına hükmetmek için İİK 67.maddesindeki itirazın iptaline özgü dava şartlarının yanında, davalının haksız olması, itirazın iptaline karar verilen alacağın likit olması ve davacının talebi gerekir.
@@ -94,6 +104,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 1. Asliye Ticar
 
 ## İstanbul BAM 40. HD 2024/40 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002581700)
+
 HMK'nin 355'nin maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Somut olayda uyuşmazlık; sigorta şirketi tarafından kasko sigorta teminatı altına alınan dava dışı ...'nin kullandığı ... plakalı ... marka ... tipi 2013 model aracın kaput bölgesinde aniden yangın çıktığı, motor dairesinin komple yanmasına sebep olan yangının; aracın fabrikasyon imalatında teknik donanıma ait parçalarından olan egzoz sistemindeki yüksek ısı arızası sebebiyle motor çevresinde bulunan muhtelif plastik imalli veya yanmaya müsait parçalarına sirayet etmesi neticesinde meydana geldiği iddiasıyla, davacı sigorta şirketi tarafından sigortalısına ödenen tazminat bedeli ile ilgili olarak, halefiyet hakkını kullanarak davalıdan rücuan tahsili istemi ile başlattığı takibe yapılan itirazın iptali istemine ilişkindir. 03/07/1944 tarihli ve 5746 sayılı Resmî Gazetede yayımlanan Yargıtay İçtihadı Birleştirme Genel Kurulunun 22/03/1944 tarih ve 37 E. - 9 K. sayılı kararında bu husus "Sigortacının sorumlu kişi aleyhine açacağı dava sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz.
 Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur." şeklinde vurgulanmaktadır.
 
@@ -106,6 +118,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf 
 
 ## İstanbul BAM 37. HD 2023/3624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977254400)
+
 K A R A R Dava, itirazın iptaline ilişkindir. Asliye Hukuk Mahkemesince, "... sigortacının halefiyete dayalı olarak açtığı davada, davanın nitelendirmesi yapılırken, davacının sigortalısı ile zarara neden olduğu iddia edilen arasındaki hukuki ilişkiye bakılması gerektiği, davacı sigorta şirketi ile dava dışı ... San. ve Tic. Ltd. Şti. arasında ... plakalı otomobil için kasko sigorta poliçesi imzalandığı, sigortalı araç ile davalı ...'ın işleten, diğer davalı ...'ın şoför olduğu ... plaklı kamyon arasında gerçekleşen trafik kazasında davacı sigorta şirketinin dava dışı sigortalının hasarını karşılayarak haklarına halef olduğu, sigortalı aracın şirket adına kayıtlı olduğu ve bu suretle ticari amaçla kullanıldığı, davalı ... adına kayıtlı aracın ise yük nakli için ticari amaçla kullanılan kamyon olduğu, davacının 6102 sayılı TTK'nın 1472. maddesi uyarınca halefiyete dayalı olarak açtığı rücuen tazminat davasının TTK'nın 4/1. maddesinde açıklandığı şekilde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan ticari bir dava olduğu, uyuşmazlığın çözümünde Asliye Ticaret Mahkemesi görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir.
 Asliye Ticaret Mahkemesi ise, "... toplanan deliller birlikte değerlendirdiğinde, davalı ...'ın gelirinin esnaf işletmesi sınırını aşmadığı, işletme esasına göre defter tuttuğu, diğer davalının da tacir sıfatının bulunmadığı, dava konusunun poliçeye göre ödeme yapan sigortacının haksız fiil hükümlerine göre ödenen bedelin rücuen tazmini istemine dayalı itirazın iptali istemi olduğu, dava konusu itibariyle mutlak ticari davalardan olmadığı, her iki tarafın ticari işletmesiyle ilgili bir dava bulunmadığı, yukarıdaki içtihatlarda yapılan açıklama ve mevzuat değişikliği birlikte değerlendirildiğinde salt kazaya karışan aracın ticari araç olması durumunun davayı ticari dava haline getirmeyeceği, nispi ticari dava olarak bir davanın ticarî dava sayılabilmesi için, hem iki tarafın ticarî işletmesini ilgilendirmesi hem de iki tarafın tacir olması gerekli olduğu, özel yetkili olan Mahkememizce TTK 4. Maddede düzenlenen ticari davaların görülüp karara bağlanabileceği, davaya bakmaya genel yetkili mahkemelerin görevli olduğu ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 Yargıtay İçtihadı Birleştirme Genel Kurulunun, 3 Temmuz 1944 tarih ve 5746 sayılı Resmî Gazetede yayımlanan 22.3.1944 tarih ve 37 E. - 9 K. sayılı kararında halefiyet "sigortacının sorumlu kişi aleyhine açacağı dava sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır. Somut olayda, uyuşmazlık, 6102 sayılı TTK'nın 1472. maddesi uyarınca sigorta şirketi tarafından "Kasko Poliçesi" kapsamında sigortalısına ödenen tazminatın, trafik kazasının meydana gelmesinde kusurlu bulunan kişilerden rücuan tahsili isteminden kaynaklanmaktadır.
@@ -113,11 +127,15 @@ Davacı sigorta şirketi ise de, halefi olduğu dava dışı sigortalının taci
 
 ## İstanbul BAM 37. HD 2023/3419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975192900)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul 14. Asliye Hukuk Mahkemesince, "... rücuen tahsile konu araç ticari araç olup, yine de davacı ile sigortalısının her ikisinin de ticari şirket olduğu anlaşılmaktadır. Yine birleşen dosya davalısı da gerçek kişi tacir olup, aracın otoparkta kalması amacıyla yapılan bir sözleşme kapsamında araç park halinde iken zararın gelmesi nedeniyle, istemin TTK kapsamında ticari işletmeyi ilgilendirdiği kanaatine varılmakla, yine davacı sigortanın davasının da halefiyete dayanması nedeniyle asıl ilişkideki mahkeme görevli olacağından ticari dava niteliğindeki davada Asliye Ticaret Mahkemelerinin görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 3.
 Asliye Ticaret Mahkemesi ise, "... davacı sigorta şirketinin kasko poliçesi ile sigortaladığı ... plakalı binek taksiye davalı ...'un işlettiği otoparkta park halindeyken üzerine ağaç devrilmesi sonucu, araçta meydana gelen hasar, onarım bedeli ve değer kaybı zararının rücuen tazmini için dava edildiği,araç malikinin tacir olmadığı , davanın mutlak ticari davalardan olmadığı ve olayın haksız fiilden kaynaklandığı uyuşmazlığın nispi ticari dava niteliğinde de bulunmadığı anlaşılmakla, uyuşmazlığın Asliye Hukuk Mahkemesinde görülerek çözümlenmesi gerekmektedir ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Yargıtay İçtihadı Birleştirme Genel Kurulunun, 3 Temmuz 1944 tarih ve 5746 sayılı Resmî Gazetede yayımlanan 22.3.1944 tarih ve 37 E. - 9 K. sayılı kararında halefiyet "sigortacının sorumlu kişi aleyhine açacağı dava sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır.
 Somut olayda, uyuşmazlık, 6102 sayılı TTK'nın 1472. maddesi uyarınca sigorta şirketi tarafından "Kasko Poliçesi" kapsamında sigortalısına ödenen tazminatın, kazasının meydana gelmesinde kusurlu bulunankişlerde rücuan tahsili isteminden kaynaklanmaktadır. Davacı sigorta şirketi ise de, halefi olduğu dava dışı sigortalı tacir olduğuna dair dosyada bir delilin bulunmadığı, bu yönde araştırmanın yapılmadığı, araç her ne kadar münibüsse de niteliğinde sigortalının tacir olduğuna dair delil bulunmadığı, davalılarında tacir olmadığı, uyuşmazlığın haksız fiilden kaynaklandığı anlaşıldığından, davanın İstanbul 14. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 4. HD 2023/3357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959166200)
 
 …
 

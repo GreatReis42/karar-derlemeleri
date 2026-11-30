@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2024/1832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068594400)
+
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Müvekkilinin eşi ...'in davalı şirkete olan borcundan dolayı hakkında icra takibi başlatıldığını, ... bu dosyaya ödeme taahhüdünde bulunduğunu, ancak borcunu ödeyemediği için hakkında taahhüdü ihlalden ceza aldığını ve cezası kesinleşerek hapse girdiğini, müvekkilinin eşini hapisten kurtarmak adına davalı şirket sahibi ... ile görüşmüş olduğunu, ödeme konusunda yardımcı olmasını istemiş olduğunu, müvekkilinin eşi ...68.000 TL'lik borçtan dolayı hapse girdiğini, müvekkilinin bu borcun ödenmesi için tescili...üzerinde bulunan ...marka aracın devrini... üzerine verdiğini,... bu aracı değeri daha fazla olmasına rağmen 40.000-TL saydığını, müvekkiline eşinin borcu, avukat ücreti, mahkeme masrafı vs.
 
 …
@@ -38,6 +40,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin is
 
 ## İstanbul BAM 3. HD 2024/1780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040552100)
+
 İcra Müdürlüğünün ... esas sayılı icra dosyalarının tarafların iş bu dosya tarafları olduğu, bu dosyaların dayanağının "karşılıksız yararlanma", "elektrik enerjisi hakkında hırsızlık " suçlarına ilişkin Ceza Mahkemelerine yapılan yargılama sonucu verilen vekalet ücretlerinin tahsiline yönelik olduğu, takibin dayanağının elektrik faturasına yönelik olmadığı, Ceza Mahkemesi kararlarının kesinleştiği de dikkate alınarak davacının bu dosyalar yönünden menfi tespit talebinin yerinde görülmediği,Davaya konu Adalar İcra Müdürlüğünün ... esas sayılı icra dosyasına ilişkin, icra dosyasının tarafların iş bu dosya tarafları olduğu, menfi tespit davasında kural olarak alacaklı olduğunu iddia eden davalının alacağını ispat etmesi gerektiği, davalı tarafın beyan dilekçelerinde bu icra dosyası yönünden ... seri numaralı tutanağın sehven sisteme ... olarak kaydedildiğini, ..., ...,... tutanaklar ile mükerrer olduğundan iptal edildiği, icra dosyasını kapatıldığını belirttiği ancak Adalar İcra Müdürlüğü yazı cevabında, 28.12.2018 takipsizlik sebebiyle icra dosyasının işlemden kaldırıldığının anlaşıldığı, takibin iptal edildiği ya da takipten feragat edildiğine ilişkin bir durum olmadığı, dava
 tarihinin 26.01.2018 tarihi olduğu da dikkate alınarak davacının menfi tespit davası açmakta hukuki yararının bulunduğu bu icra dosyasında davalıya faturanın sehven düzenlemesi nedeniyle borcu olmadığının değerlendirildiği, Davaya konu Bakırköy ... İcra Müdürlüğünün ... esas sayılı icra dosyası ile iş bu dava dosyasının taraflarının aynı olduğu, takibe dayanak alacağın 2006 yılı 11 ve 12. Aylara konu elektrik faturası ile 2007 yılı 1,2,3,4 ve 8.
 
@@ -45,6 +49,8 @@ Aylara konu sekiz adet elektrik faturalarına ilişkin olduğu, asıl alacak mik
 İcra Müdürlüğünün ... esas sayılı dosyasının taraflarının iş bu dosya tarafları olduğu, takibe konu alacağın 2016 yılı 11,12 aylara, 2017 yılı 1,2,3,4,8 aylara, 2018 yılı 5,11,12 aylarına, 2009 yılı 6 ve 9. aylara ilişkin toplam 14 adet elektrik faturalarına yönelik olduğu, bu faturaların 8 adetinin Bakırköy ... İcra Müdürlüğünün ... esas sayılı icra dosyası ile takibinin yapıldığı kalan 6 tanesinin ise mükerrer olmadığı, 26.792,40 TL asıl alacak, 39.122,49 TL işlemiş faiz, 7.042,06 TL faizin KDV'si olamk üzere 72.956,95 TL'nin talep edildiği, Her ne kadar davalı taraf Bakırköy .. İcra Müdürlüğünün ... esas sayılı icra dosyası ile İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasının birleştirilerek tahsilde tekerrür olmadan icra takibine devam edildiğini beyan etmiş ise de icra dosyalarına yazılan yazıya verilen cevapta bu dosyaların birleşmediğinin anlaşıldığı, 13.10.2022 tarihli bilirkişi raporunun 12.
 
 ## İstanbul BAM 13. HD 2024/1773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085202400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/06/2024 tarih ve 2020/68 Esas - 2024/480 Karar sayılı kararında; "...Davacı banka vekilince 13/12/2022 tarihli beyan dilekçesinde İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 
@@ -63,6 +69,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 …
 
 ## İstanbul BAM 16. HD 2024/1765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089079800)
 
 G E R E K Ç E:Dava; markaya tecavüz edilmediğinin tespiti, davacının ticaret unvanını kök unsuru olan davacı adına tescilli ve tanınmış olduğu iddia edilen "..." ibareli markaların varlığına 7 yılı aşkın süre sessiz kalan davalının hak kaybına uğradığının tespiti ve tedbir talebine ilişkindir.Mahkemece davanın kabulüne karar verilmiş, karara karşı davalı vekili tarafından istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalının tescilli "..." markasından kaynaklanan haklarına dayanarak davacı şirket aleyhine delil tespiti yapılması ve ihtiyati tedbir kararı verilmesini talep etmesi üzerine, davacı tarafından muarazanın giderilmesi ve "..." markasının sigortacılık faaliyetlerinde kullanılmasının davalının marka haklarına tecavüz teşkil etmediğinin tespiti için dava açılmıştır.
 SMK’nun 154/1. maddesinde "..menfaati olan herkes, Türkiye'de giriştiği veya girişeceği ticari veya sınai faaliyetin ya da bu amaçla yapmış olduğu ciddi ve fiili girişimlerin sınai mülkiyet hakkına tecavüz teşkil edip etmediği hususunda, hak sahibinden görüşlerini bildirmesini talep edebilir. Bu talebin tebliğinden itibaren bir ay içinde cevap verilmemesi veya verilen cevabın menfaat sahibi tarafından kabul edilmemesi halinde, menfaat sahibi, hak sahibine karşı fiillerinin tecavüz teşkil etmediğine karar verilmesi talebiyle dava açabilir." şeklinde yer alan hüküm, esas itibariyle hukuki menfaat ve menfi tespit davası açılabilmesi koşullarını birlikte düzenlemektedir.Söz konusu madde metninden de anlaşılacağı üzere, böyle bir menfi tespit davasının amacı Türkiye'de ticari veya sınai faaliyette bulunan veya bulunacak kişinin fiillerinin başkası adına tescilli bir sınai mülkiyet hakkına tecavüz oluşturup oluşturmadığı hususundaki belirsizliğin giderilmesine yöneliktir. Bu durumda menfi tespit davasını açan davacının fiillerinin marka hakkına tecavüz niteliğinde bulunup bulunmadığının tespitini istemekte hukuki menfaati olacağı tabiidir.
@@ -137,6 +145,8 @@ Eldeki menfi tespit davasının icra takibinden sonra açıldığı , davacını
 
 ## Ankara BAM 22. HD 2024/1623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102977500)
+
 Davalı vekili, davacının açmış olduğu davasının görevsizlik ve dava şartları yönünden usulden reddine karar verilmesi gerektiğini, dava konusu bono üzerinde bulunan yazıları kardeşi ...' nın yazdığını, bononun tanzim tarihinde davacının imam nikahlı eşi olan ... isimli kişinin söz konusu bononun borçlu kısmına yazıldığını, borçluya kefilin kim olacağının sorulması üzerine Sivrihisar Devlet Hastanesinde çalışan ve düzenli geliri olan imam nikahlı eşi ...'nın kefil olabileceğini beyan etmesi üzerine davacının iş yerine gidilerek davacının isminin söz konusu bononun kefil kısmına yazıldığını, davacının kendisinin bizzat bonoyu imzaladığını, bu nedenle bono üzerindeki imzanın davacıya ait olduğunu bu nedenlerle davanın reddini talep etmiştir.
 
 …
@@ -159,11 +169,15 @@ Davacı vekili istinaf dilekçesinde özetle;....... esas sayılı davasında da
 
 ## Ankara BAM 13. HD 2024/1530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085216000)
+
 İİK'nın 89/3. maddesinin, üçüncü cümlesi, "..İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü şahsa onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması, aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağı bildirilir.
 
 Bu bildirimi alan üçüncü şahıs, icra takibinin yapıldığı veya yerleşim yerinin bulunduğu yer mahkemesinde süresi içinde menfi tespit davası açtığına dair belgeyi bildirimin yapıldığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde, hakkında yürütülen cebri icra işlemleri menfi tespit davası sonunda verilen kararın kesinleşmesine kadar durur..." hükmünü içermektedir. Bu hükümde belirtilen mahkemenin hangi mahkeme olduğu konusunda bir açıklık bulunmamakla birlikte dayanak takibin türüne göre görevli mahkemenin belirlenmeye çalışılması halinde tereddütler ortaya çıkacağı, İİK'nın 235/1. maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için Ticaret Mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından bu mahkemenin Asliye Hukuk Mahkemesi olduğunun kabulü gerekir. Yargıtay 19. Hukuk Dairesinin 12.04.2016 tarih ve 3568 E., 6425 K. ve 17.12.2015 tarih ve 7065 E., 17162 K., sayılı, Ankara 23. Hukuk Dairesinin 2022/792-2022/847 E-K sayılı emsal ilamları)
 
 ## İstanbul BAM 43. HD 2024/1524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087300700)
 
 Dava, yetkili hamilin rızası hilafına elden çıkan çekin istirdatı, çek nedeniyle borçlu olmadığının tespiti(menfi tespit) ve icra dosyasına ödenen çek bedelinin istirdatı davasıdır.
 
@@ -194,6 +208,8 @@ Davalı vekili istinafa cevap dilekçesi ile, müvekkilinin talebe konu çekte 3
 Menfi tespit davası, alacağın tahsiline yönelik olmaması nedeniyle itirazın iptali ve alacak davasından farklıdır. Bu nedenle menfi tespit davasına bakan mahkemenin alacağın esasına bakan mahkeme olarak nitelendirilmesi suretiyle görevsizlik kararı verilmesi usul ve yasaya aykırıdır." denilmektedir. Somut olayda Bursa Asliye Ticaret Mahkemesindeki dava menfi tespit davası olduğundan alacağın esasına bakan mahkeme olarak nitelendirilmesi mümkün olmadığından dosyanın Karşıyaka Asliye Ticaret Mahkemesine gönderilmesi gerekirken Karşıyaka Asliye Ticaret Mahkemesinin 07/02/2024 tarih ve .. D.İş Esas .. Karar sayılı ihtiyati haciz kararına yapılan itirazın reddine ilişkin karar yerinde görülmemiştir.
 
 ## Sakarya BAM 7. HD 2024/1418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076362500)
 
 İlk derece mahkemesince; "...Davanın 6100 sayılı HMK'nın 114/2 ve 115/2. maddeleri gereğince USULDEN REDDİNE, ..." şeklinde hüküm kurulmuştur.
 

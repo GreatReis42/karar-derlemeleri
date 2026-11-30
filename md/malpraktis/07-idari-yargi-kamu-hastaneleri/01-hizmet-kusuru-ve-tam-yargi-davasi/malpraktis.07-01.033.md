@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6833 E., 2021/4876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760525100)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesi'nce; ...Cumhuriyet Başsavcılığına sunulan Adli Tıp Kurumu raporu hükme esas alınmak suretiyle; çocuğun ölümünün akciğer enfeksiyonuna bağlı olarak gelişen solunum yetmezliği sonucu meydana geldiği, ölüm sebebinin davalı idareye atfedilebilecek bir kusurdan kaynaklanmadığı, tedavi sürecinde hekimlerce hatalı bir tedavi usulü uygulanmak suretiyle zararın meydana gelmesine ya da artmasına etki edilmediği de anlaşıldığından, küçüğün ölümü nedeniyle uğranıldığı ileri sürülen maddi ve manevi zararların davalı idarece giderilme olanağının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 TEMYİZ_EDENLERİN_İDDİALARI :
@@ -33,6 +35,8 @@ kullandırılmadığı, belirtilen nedenlerle hizmet kusurunun sabit olduğu ve 
 Davanın reddine ilişkin temyize konu ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6939 E., 2021/4861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743324700)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce; olayla ilgili olarak ...
 
@@ -48,6 +52,8 @@ Davanın reddine ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:..
 
 ## Danıştay 10. D. 2019/12377 E., 2021/4701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719581700)
+
 DAVANIN_KONUSU : 30/09/2014 tarih ve 29135 sayılı Resmî Gazete'de yayımlanan Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkında Yönetmeliğin; 1. maddesinde yer alan "evli" ibaresinin, 4. maddesinin (ğ) bendinde yer alan "kocanın" ve "Anne adayının yumurtası ile kocanın sperminin" ibarelerinin, 2. maddesinde, 17. maddesinin 2. fıkrasının (ç), (d) ve (e) bentlerinde, 25. maddesinin 4. fıkrası ile bu fıkranın (b) bendinde yer alan "işleten" ibarelerinin, 9. maddesinin 2. fıkrasında yer alan "Müstakil merkez açılamaz." ibaresinin, 13. maddesinin 1. fıkrasının (a) bendinin 3 numaralı alt bendinin, 17. maddesinin 2. fıkrasının (c) bendinin, aynı maddenin 3. fıkrasında yer alan "ÜYTE ünite sorumlusu tam zamanlı/kadrolu çalışır." ibaresinin, 19. maddesinin 7. fıkrasının, 20. maddesinin 4. fıkrasında yer alan "verici aday" ibaresinin, 26. maddesinin 3. fıkrasında yer alan "Merkezler, bu Yönetmeliğin öngördüğü form ve dokümanları en az otuz yıl saklar" ibaresinin, 26. maddenin 4. fıkrasında yer alan "Müstakil merkezlerde doğum yaptırılamaz.
 Ancak, merkezler ÜYTE uygulaması sonucu oluşan gebeliklerin akıbetini idari olarak takip eder" ibaresinin, 28. maddesinin 1. fıkrasında yer alan "Ek-17’de yer alan müeyyideler uygulanır." ibaresinin, 30. maddesinin 1. fıkrasının (a) bendinde yer alan "sorumlu olmayan" ibaresi ile "Müeyyide Formu" başlıklı eki EK-17'nin iptali istenilmiştir.
 
@@ -62,6 +68,8 @@ ilkesinin ihlal edildiği iddia edilmiştir.
 
 ## Danıştay 10. D. 2019/5441 E., 2021/4643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721349500)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla;
 İstanbul Üniversitesi İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından hazırlanan 18/05/2015 tarihli raporda, davacı … 'da meydana gelen durumun enjeksiyonu yapan sağlık personelinin tıbbi uygulama hatası (dikkat ve özen eksikliği) kapsamında değerlendirildiği, kişide kalıcı iş görmezlik durumuna neden olacak düşük ayak ya da benzeri kalıcı bir sekel durumunun tespit edilemediği ve maluliyet oranının tespitine mahal olmadığı, kişinin olay tarihinden itibaren on iki ay geçici iş görmezlik durumunun söz konusu olduğu, anılan dönem için yüzde yüz oranında maluliyet durumunun bulunduğu yönünde görüş belirtildiği, tazminat miktarının belirlenebilmesi için yaptırılan bilirkişi incelemesi neticesinde hazırlanan 21/04/2016 tarihli raporda da, kişinin çalışamadığı süredeki kazanç kaybının 733,20 TL olarak belirlendiği anlaşıldığından, maddi tazminat isteminin 733,20 TL'lik kısmının ve manevi tazminat isteminin … için 20.000,00 TL'lik kısmının, … için 10.000,00 TL'lik kısmının, … için 10.000,00 TL'lik kısmının, … için 5.000,00 TL'lik kısmının kabulüne, fazlaya ilişkin kısımlar yönünden ise davanın reddine karar verilmiştir.
 
@@ -74,6 +82,8 @@ ilkesinin ihlal edildiği iddia edilmiştir.
 Davanın kısmen kabulü, kısmen reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:… , K:… sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6857 E., 2021/4642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730846100)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; olaya ilişkin olarak hazırlanan Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulunun 08/07/2015 tarihli raporunda, Gevaş Devlet Hastanesinde davacıya uygulanan tedavide davalı idarenin herhangi bir hizmet kusuru tespit edilemediğinden, davacıların öne sürdüğü zarar ile idari eylem arasında tazmin yükümlülüğünü gerektirecek nitelikte illiyet bağı kurulamadığı, bu nedenle, davacıların maddi ve manevi tazminat talebinin yerinde görülmediği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -89,6 +99,8 @@ Buna göre; Tıbbi Farmakoloji uzmanının da katılımının sağlandığı ilg
 
 ## Danıştay 10. D. 2019/6801 E., 2021/4641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794186900)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince; .... Sulh Ceza Mahkemesince alınan Adli Tıp Kurumu Başkanlığı 3.
 
 …
@@ -102,6 +114,8 @@ Bununla birlikte, enjeksiyon uygulamasından önce risklerin anlatılıp davacı
 
 ## Danıştay 10. D. 2019/6771 E., 2021/4636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794186800)
+
 İlk Derece Mahkemesi kararının özeti: ....
 
 …
@@ -113,6 +127,8 @@ Bu durumda; bilirkişi raporunda, "varikosel tanısının, ameliyat endikasyonun
 2\. .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı temyize konu kararının, manevi tazminat isteminin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6626 E., 2021/4555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719322000)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 2. İhtisas Kurulunca düzenlenen raporda; enjekte edilen ilaçların doku içi yayılımı ile sinir hasarına neden olabileceklerinin tıbben bilindiği, bu durumun her türlü özene rağmen oluşabilecek herhangi bir kusur ve ihmalden kaynaklanmayan komplikasyon olarak nitelendirildiği yönünde görüş bildirildiğinden, tazminat isteminin yasal dayanağının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -128,6 +144,8 @@ Davanın reddi yolundaki temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 10. D. 2019/6597 E., 2021/4553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719322400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 2. İhtisas Kurulunca düzenlenen raporda; tüm bulgular bir bütün olarak değerlendirildiğinde, yapılan enjeksiyon işlemi nedeniyle ilgili hekim ve sağlık personeline atfı kabil bir kusur saptanmadığı yönünde görüş bildirildiğinden davalı idarenin tazminat sorumluluğu bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -141,6 +159,8 @@ Bakılan davada, her ne kadar hükme esas alınan Adli Tıp Kurumu raporunda, me
 Davanın reddi yolundaki temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/5617 E., 2021/4549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718819600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararıyla; davanın kısmen kabulü ile davacının 175.000,00 TL'lik manevi tazminat isteminin kabulüne, kabul edilen manevi tazminatın idareye başvuru tarihi olan 16/08/2017 tarihinden itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesine, 75.000,00 TL manevi tazminat istemi yönünden ise davanın reddine karar verilmiştir.
 
@@ -158,6 +178,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2019/6812 E., 2021/4424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713755900)
+
 TEMYİZ_EDENİN_İDDİALARI :
 Davalı idare tarafından, usul yönünden davanın süresi içinde açılmadığı, esas yönünden ise, olaya yönelik olarak başlatılan soruşturmanın devam ettiği, maddi ve manevi tazminat isteme koşulu olan hizmet kusurunun dava konusu olayda bulunmadığı, idarenin her hizmet kusurunun tazminat ödenmesine yol açmayacağı, ...'a uygulanan teşhis ve tedavide eksik ve hatalı uygulama olmadığı, adı geçenin mesanesinden çıkartılan üç adet spançın davalı idare hastanesinde sezaryen sonrası batın içi kanama ön tanısı ile yapılan relaparatomi ameliyatı sırasında unutulduğunu kanıtlayan bulgu olmadığı, bu spançların ...'ın daha önceki ameliyatlarında unutulma ihtimalinin yüksek olduğu, sezaryen ameliyatından önce de mesane ile ilgili şikayetlerinin olduğu, eksik araştırma ile karar verildiği, maddi ve manevi tazminata faiz işletilemeyeceği, bilirkişi raporuna yapılan itirazların dikkate alınmadığı, davacıların miktar artırım yoluyla artırdıkları tazminat tutarı yönünden zamanaşımı bulunduğu, miktar artırım dilekçesi ile manevi tazminat miktarının artırılamayacağı, manevi tazminat yönünden kısmi istekte bulunulamayacağı, miktar artırım sebebiyle ortaya çıkan tüm yargılama giderinin davacılara ödetilmesi
 gerektiği, harçtan muaf olduğu halde aleyhlerine harca hükmedildiği ileri sürülmektedir.
@@ -170,6 +192,8 @@ Davanın kısmen kabulü, kısmen reddi yolundaki ... İdare Mahkemesinin ... ta
 
 ## Danıştay 10. D. 2019/6650 E., 2021/4423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716520200)
+
 DÜŞÜNCESİ : Adli Tıp Kurumu 3. İhtisas Kurulu tarafından hazırlanan 05/12/2008 tarihli raporda apandisit ameliyatı sırasında kişinin sağ yumurtalığının endikasyonsuz alınmasının tıp kurallarına uygun olmadığı, ameliyat sonrası patolojik incelemenin overde herhangi bir patoloji bulunmadığını gösterdiği, bu nedenle genel cerrahi uzmanının kusurlu olduğu ifade edilmesine rağmen aynı Kurul tarafından hazırlanan 06/08/2012 tarihli raporda genel cerrahi uzmanı kadın doğum uzmanı konsültasyonu sonrası sağ yumurtalığa yönelik ameliyat yapmış ise bu durumun tıp kurallarına uygun olduğu belirtilmiştir. Aynı zamanda dosya kapsamında yer alan ultrason ve tomografi incelemelerine ilişkin tıbbi belgelerden de kişinin sağ yumurtalığının olup olmadığı anlaşılamamaktadır. Bu durumda; raporlar arasındaki çelişkilerin giderilmesi, davacı …
 
 'nın daha sonraki tarihlerde bir operasyon geçirip geçirmediğinin ve 07/10/1999 tarihinde yapılan tıbbi müdahalenin kapsamının açık bir şekilde saptanması amacıyla Adli Tıp Üst Kurulundan rapor alınarak olayda idarenin hizmet kusurunun bulunup bulunmadığının belirlenmesi gerektiği sonucuna varıldığından temyiz istemlerinin kabulü ile İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
@@ -179,6 +203,8 @@ DÜŞÜNCESİ : Adli Tıp Kurumu 3. İhtisas Kurulu tarafından hazırlanan 05/1
 Davanın reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 8. D. 2020/474 E., 2021/4327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716351000)
 
 03.01.2018 tarih ve 30290 sayılı Resmi Gazete'de yayımlanan ve dava konusu işlemin tesis edildiği tarihte yürürlükte bulunan Emniyet Teşkilatı Sağlık Şartları Yönetmeliği'nin "Öğrenci adaylarının giriş raporlarının Daire Başkanlığına gönderilmesi " başlıklı 9 uncu maddesinde; "(1) Öğrenci adayı, sağlık bilgi formunu doğru olarak doldurmak ve sağlık geçmişine ait tüm raporları okula bildirmek zorundadır. Öğrenci adayının geçirdiği hastalıklarına veya ameliyatlarına dair raporlar, askerlikle ilgili hava değişimi raporları, “askerliğe elverişli değildir” kararlı raporları, daha önce öğrenci adaylığına başvurarak işlemlerini yarıda bırakanlara ve sağlık nedeniyle elenenlere ait tüm belgeler ile öğrenci adayının sağlık geçmişine ait diğer raporlar okul tarafından giriş raporlarına ilave edilerek Daire Başkanlığına gönderilir." hükmüne, …
 
@@ -194,6 +220,8 @@ Anılan Yönetmeliğin hastalık branşlarının sınıflandırılmasına ilişk
 
 ## Danıştay 8. D. 2019/9483 E., 2021/4226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702216100)
+
 Diğer taraftan, 03.01.2018 tarih ve 30290 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Emniyet Teşkilatı Sağlık Şartları Yönetmeliği'nin Ek-3 kısmında ise, "Hastalık Branşlarının Sınıflandırılması" başlığı altında 1- Dahiliye ve Enfeksiyon Hastalıkları bölümünün (A) alt bölümünde; "Bu sisteme ait kronik hastalığı, sürekli diyet veya ilaç tedavisiyle kontrol altında tutulmayı gerektirecek bir hastalığı, organ ve sistem fonksiyonlarını etkileyen bir hastalığı, sakatlığı olanlar ile doğuştan (konjenital) veya sonradan (cerrahi-travmatik) organ eksikliği veya organ yokluğu olanlar (aşağıdaki istisnai maddeler hariç) öğrenciliğe kabul edilmezler.Bu bölümde ifade edilmemiş tanılarda, kişinin muayenesini yapan ilgili uzman doktor ve sağlık kurulu doktorları, hastalığın seyri ve derinliğini dikkate alarak, bu Yönetmeliğin 21 nci maddesine göre uygun olan dilim için karar verir.B-C-D dilimlerinde tanımlanan hastalıklar öğrenciliğe engeldir." hükmüne yer verilmiş, yine 1- Dahiliye ve Enfeksiyon Hastalıkları bölümünün (B) alt bölümünde ise;
 " organ ve sistem fonksiyonlarını bozmayan bozulmuş glikoz toleransı, bozulmuş açlık glikozu ve ilaçla kontrol altına alınabilen diyabetes mellitusun öğrenciliğe engel olduğu düzenlenmiştir.
 
@@ -202,6 +230,8 @@ Diğer taraftan, 03.01.2018 tarih ve 30290 sayılı Resmi Gazete'de yayımlanara
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/2996 E., 2021/4226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793197600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; olaya yönelik olarak Adli Tıp 1.
 

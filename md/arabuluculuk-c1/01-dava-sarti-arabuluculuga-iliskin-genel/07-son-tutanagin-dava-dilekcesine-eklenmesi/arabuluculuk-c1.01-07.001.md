@@ -28,8 +28,12 @@ Bakılmakta olan davada davacı tarafça arabulucuya usulüne uygun olarak başv
 
 ## Yargıtay 4. HD 2024/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008967700)
+
 Vekâletnamesinde davadan feragat yetkisi bulunan davacı vekili Av. ... 15.11.2023 tarihli dilekçesi ile feragat beyanını bildirmiş, dilekçesine ek olarak davacı ile davalı arasında yapılan 05.11.2023 tarihli ihtiyari arabuluculuk anlaşmasına ait son tutanağı eklemiştir.
 
 ## Yargıtay 4. HD 2023/2641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915589700)
 
 Vekâletnamesinde sulh yetkisi bulunan davalı vekili Av. ..., 25.12.2022 tarihli dilekçesi ile sulh beyanını bildirmiş, dilekçesine ek olarak davacı ile davalı arasında yapılan 22.11.2022 tarihli ihtiyari arabuluculuk anlaşmasına ait son tutanağı eklemiştir.

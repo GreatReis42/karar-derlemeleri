@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670528300)
+
 Müvekkiline ait ticari defterlerin usulüne uygun tutulmuş ve onaylatılmış olup, lehine kesin delil vasfına haiz olduğunu, davalı taraf defterlerinin usulüne uygun tutulmaması nedeni ile kendi lehine delil olmadığı, buna rağmen müvekkili şirket faturalarının tümünün davalı taraf defterlerinde kayıtlı olduğunun tespit edildiğini, davalı tarafın mal teslim alınmadığı iddiasının yersiz olduğunun imzalı irsaliyeler ve defter kayıtları ile tespit edildiğinden, davalının alacağı ödemekten kaçınmak için kötü niyetle borca itiraz ettiğini,Davalı tarafın mal teslim alınmadığı yönündeki itirazının; itiraza ve davaya konu tüm faturaların davalı taraf defterlerinde kayıtlı olması karşısında yersiz olduğundan, davalı taraf defterleri ile de teyit edilmiş alacağın mahkemece hüküm altına alınmasının ve haksız itiraz eden davalının icra inkar tazminatına mahkum edilmesinin usul ve yasaya uygun olduğunu, davalı tarafın istinaf kanun yoluna dair tüm itirazların reddine ve kararın onanmasına karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup
 olmadığı gözetilerek yapılmıştır.Bakırköy ....
 
@@ -39,6 +41,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun B
 
 ## İstanbul BAM 17. HD 2021/775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665384000)
+
 …
 
 : Dava, hizmet sözleşmesinden kaynaklanan cari hesap alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.Tarafların sıfatı dikkate alınarak öncelikle mahkemenin görevli olup olmadığına dair dava şartının resen incelenmesi uygun görülmüştür.Taraflar arasında dosya içerisindeki örnek sözleşmelerden, temizlik hizmet sözleşmesi ve danışmanlık hizmet sözleşmesinin imzalandığı anlaşılmıştır. 28.11.2013 tarihli Resmî Gazetede yayınlanan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun, yasanın 87.maddesi gereğince yayım tarihinden itibaren altı ay sonra 28.05.2014 tarihinde yürürlüğe girmiştir. Dava tarihinde yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 3.maddesine göre, tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi, mal veya hizmet piyasalarında kamu tüzel kişileride dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına veya hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmelerde dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
@@ -51,6 +55,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı vekilinin isti
 
 ## İstanbul BAM 17. HD 2021/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665385100)
+
 Esas sayılı dosyasında 28/12/2016 tarihli 3.557,20 TL harca esas değer olmak üzere 1.038,40 Euro fatura bedeli, 66,32 Euro işlemiş faiz olmak üzere toplam 1.104,72 Euro alacağın tahsili amacıyla icra takibi başlattığı, takibe konu faturanın 30/01/2016 tarihli olduğu, fatura konusunun alan kirası 46.000 Euro ve operasyon hizmet bedeli 2.180,00 Euro olmak üzere toplam %18 KDV dahil 56.802,40 Euro olarak düzenlendiği, davalı vekilinin süresinde takibe, icra dairesinin yetkisine ve alacak ile tüm ferilerine itiraz ettiği, davacının ise İİK 67.maddesi gereğince bir yıllık hak düşürücü süre içerisinde itirazın iptali davasını açtığı, taraflar arasında 18/01/2016 tarihinde " İstanbul Kongre Merkezi Alan Kiralama Kontratı" 'nın imzalandığı, sözleşmede davalının organizasyon sahibi olduğu, sözleşmenin konusunun davacı tarafından İKM'nde detayları verilen organizasyon ile ilgili olarak organizasyon sahibine, katılımcılara ve ziyaretçilere sözleşme ve eklerinde belirtilen hizmetlerin verilmesi ve bu hususta tarafların hak ve yükümlülüklerinin belirlenmesi olarak belirtildiği, üçüncü maddede fiyatların düzenlendiği, 3.1.bentte sözleşme kapsamında, organizasyon sahibi tarafından davacıya
 ödenmesi gereken tutarların alan kiralama bedeli olarak 46.000,00 Euro + KDV, iki gün 20 MB internet kullanımı 1.300,00 Euro + KDV olmak üzere toplam 55.814,00 Euro olarak belirlendiği, ödemelerin 5.500,00 Euro ve 50.314,00 Euro şeklinde ödeneceğinin belirtildiği, 4.maddede, alan kiralama dışındaki hizmetlerin organizasyon sahibi tarafından talep edilmesi halinde bedeli karşılığında ayrıca verileceği, bu hizmetlerin davacı dışındaki kişi ve kurumdan alınmasının kesinlikle yasak olduğunun belirtildiği, davacı şirket tarafından davalı şirkete gönderildiği anlaşılan 05/02/2016 tarihli mailde, mail konusunun mutabakat olarak belirtildiği, içeriğinde, telefon görüşmesinde vermiş oldukları onaya istinaden ekte yer alan mutabakat doğrultusunda tarafınıza faturanın hazırlanıp ulaştırılacağının belirtildiği, davalı şirketin herhangi bir kabulüne dair belgenin dosya içerisinde bulunmadığı, mutabakat şeklinde olduğu kabul edilen miktarın ise davacı şirketin muavin defteri çıktısına yazılmış olan 1.038,40 Euro olduğu, söz konusu defter örneğinde herhangi bir imza veya onayın mevcut olmadığı, davalı şirket tarafından davacı tarafa tarafların kabulünde olduğu üzere banka havalesi yoluyla
 ödemelerin yapılmış olduğu anlaşılmıştır.
@@ -59,6 +65,8 @@ Esas sayılı dosyasında 28/12/2016 tarihli 3.557,20 TL harca esas değer olmak
 faturanın efektif satış kuru üzerinden Türk Lirası olarak hesaplanacağının düzenlendiği, buna göre toplam 53.704,04 Euro olduğu, netice itibariyle davalı tarafından davacıların oluşturduğu adi ortaklığa yapılan ödemelerin Euro karşılığının 56.788,14 Euro olduğunun hesaplandığı, sonuç olarak, davacı tarafından düzenlenen fatura bedelinin kontrattakinden fazla olduğuna ilişkin veyahut söz konusu hizmetlerin adi ortaklık tarafından eksik verildiğine yada hiç verilmediğine dair herhangi bir itirazın mevcut olmadığı, mali incelemeye nazaran taraflar arasındaki ihtilafın ödeme tutarları yönünden olduğu, ihtilafın teknik yönünün bulunmadığı, değerlendirme yapılmasının mümkün olmadığı, yapılan hesaplamaya göre hizmet bedelinin esas alınması durumunda davalı tarafından adi ortaklığa ( 56.788,14 - 55.814,00 = ) 974,14 Euroluk fazladan ödeme yapıldığı, bu durumda davacıların herhangi bir alacak talebinde bulunamayacağı belirtilmiştir.
 
 ## İstanbul BAM 17. HD 2021/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665387100)
 
 …
 
@@ -74,6 +82,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere, 1- Davacı vekili ve da
 
 ## İstanbul BAM 17. HD 2021/766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665382600)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesi 2015/803 E. 2016/830 K. sayılı kararı ile davacının bilirkişi ücretini yatırmadığından bahisle davanın usulden reddine karar vermiş, karar davacı vekili tarafından istinaf edilmiştir.
 
 …
@@ -86,6 +96,8 @@ Asliye Ticaret Mahkemesi'nin 2009/692 Esas sayılı dosyasında hasar bedelinin 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-İstanbul 15. Asliye Ticaret Mahkemesinin 2018/987 Esas, 2019/1044 Karar,12/11/2019 tarihli kararının HMK'nın 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2021/747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666258300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...Tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı/takip alacaklısının davalı/takip borçlusu hakkında faturaya/cari hesap ilişkisine dayalı olarak takip başlattığı, davalı/takip borçlusunun tebliğ edilen ödeme emri üzerine takibe borca ve fer'ileri yönünden süresinde itiraz ettiği ve takibin durduğu, eldeki itirazın iptali davasının süresinde açıldığı, taraflar arasındaki ihtilafın takip dayanağı belgeye konu mal ve/veya hizmetin teslim edilip edilmediği ve/veya sunulup sunulmadığı hususundan kaynaklandığı, uyuşmazlığın halli ve taraflar arasındaki ticari ilişkinin tespiti için defter incelemesine karar verildiği, tarafların ticari defterlerinin bilirkişi incelemesine sunulmak üzere ibraz ettiği, tarafların defterlerinin usulüne uygun tutulduğu, SMMM bilirkişi tarafından hazırlanan raporda davacının ve davalının defterlerine göre davacının, davalı taraftan 74.229,78 TL alacaklı olduğu, davalının ticari defterlerinin davacı defterleri ile uyumlu olduğu, bir tacirin almadığı bir hizmet/mal için düzenlenen faturayı ticari defterlerine kaydetmesinin hayatın olağan akışına ve ticari teamüllere uygun olmadığı, diğer yandan da davalının davacıdan aldığı
@@ -102,6 +114,8 @@ Dosyaya bilirkişi raporunda belirlenenin haricinde davalının borcu ödediğin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2021/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660390000)
 
 İLK DERECE MAHKEMESI KARARI: Mahkemece, davacının 2016 yılında düzenlediği 3 adet fatura toplamı 31.660,83-TL davalıdan alacaklı olduğu,davalının takip ve dava konusu borcuna istinaden 07.01.2017 tarihinde 31.663-TLbedelli çek ile davacıya ödemede bulunduğu,çekin vadesinin 17.02.2017 olduğu, çekin davacı tarafından vadesinde tahsil edildiği, takip tarihi olan 03.01.2017 tarihinde davalının davacıya takip tutarı olan 31.663-TL borcu olduğu, ancak dava tarihi olan 03.04.2017 tarihinde davacının davalıya borcunun kalmadığı, faturalarda 60 gün vade öngörüldüğü, dava tarihi olan 03.04.2017 tarihinde davalının borcunun kalmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

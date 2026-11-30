@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2026/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206599700)
+
 Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; kefaletin geçerli olabilmesi için yazılı şekilde yapılmasının, kefilin sorumlu olacağı azami miktar ile kefalet tarihinin ve müteselsil kefil olması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğinin kefalet sözleşmesinde kendi el yazısıyla belirtmesinin ve davacı kefilin eşinin kefalete rıza göstermesinin şart olmasına, dava dosyası kapsamında ATK Fizik İhtisas Dairesi Adli Belge İnceleme Şubesince düzenlenen raporda, dava konusu genel kredi sözleşmesinde "kefilin sorumlu olacağı azami miktar ile müteselsil kefil olduğu miktar yazısının" davacı eli ürünü olmadığının tespit edilmesine, İzmir 27.
 Asliye Ceza Mahkemesinin 2018/884 Esas 2022/82 Karar sayılı dosyasında sanık (eldeki davada dava dışı) banka çalışanı...'ün davacının eşinin imzasının taklit ettiğinin tespit edilmiş olmasına, eldeki dosyada alınan bilirkişi raporlarının hüküm kurmaya ve denetime elverişli olmasına, kefaletin geçerli olmadığının anlaşılmasına, geçerli bir kefalet sözleşmesine dayanmayan takip nedeniyle davacının takibe konu kredi sözleşmesinden ve verilen çekten kaynaklı borçtan sorumlu olmadığının anlaşılmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazlarının reddi gerekmiştir.
 
@@ -31,6 +33,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İzmir BAM 11. HD 2026/753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207055100)
+
 GEREKÇE : Dava, genel kredi sözleşmesine dayalı olarak davacı kefiller aleyhine başlatılan icra takipleri nedeniyle davalı bankaya borçlu olunmadığının tespiti istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -38,6 +42,8 @@ GEREKÇE : Dava, genel kredi sözleşmesine dayalı olarak davacı kefiller aley
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203163000)
 
 Davalı vekilinin cevap dilekçesinde özetle;Davalı vekilinin cevap dilekçesinden özetle; Davacı aleyhine ilk olarak dava dışı ... A.Ş. tarafından Kayseri Banka Alacakları İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatıldğını, icra takibinin kesinleştiğini,akabinde Beyoğlu 23.
 
@@ -52,6 +58,8 @@ davacı firmadan dava tarihi 28.03.2020 tarihi itibariyle 32.171,14 TL alacaklı
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 26/12/2025 tarih ve 2024/507 E - 2025/1132 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı tarafın istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203494400)
 
 Davacı vekili dava dilekçesinde özetle; Davalı şirket tarafından Çorlu ..... İcra Müdürlüğü .........E sayılı dosya ile müvekkili aleyhine takibin başlatıldığı, Takipte 61.660,97t asıl alacak, 6.479,21t 9657,60 orandan işlemiş temerrüt faizi, 323,96t BSMV ve 133,11t masraf olmak üzere toplam 68.597,25t banka alacağının tahsilinin talep edildiği, Dosyada gelinen aşama itibariyle t68.597,25 asıl alacak ve t111.804,68 işlemiş faizin mevcut olduğu, ancak müvekkilinin davalı şirkete talep ettikleri miktarda borçlu olmadığı, Mentfi tespit davalarının kısmi dava olarak açılmasının önünde de hiçbir engel bulunmadığı, Yargıtay 3. Hukuk Dairesinin 30.06.2020 tarih, 2020/2651 esas, 2020/3672 karar, Yargıtay 3.
 
@@ -93,6 +101,8 @@ Mahkemece, davacının dava dilekçesinde ileri sürmediği ve talep kalemleri a
 
 ## İzmir BAM 11. HD 2026/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203932200)
+
 GEREKÇE : Dava; genel kredi sözleşmesine dayalı icra takibinden sonra açılan menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -100,6 +110,8 @@ GEREKÇE : Dava; genel kredi sözleşmesine dayalı icra takibinden sonra açıl
 Aydın Asliye Ticaret Mahkemesinin 20.09.2023 tarih 2023/90 E. - 2023/508 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2026/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203037600)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasında 23/07/2014 tarihli 500.000-TL tutarlı genel kredi sözleşmesi akdedildiği, dava dışı ... ve ...' in işbu sözleşmede kefaletleri bulunduğu,davalı alacaklıya, borçlusu ....Şti., kefilleri ... ve ...olan, 30.03.2016 vadeli ve 500.000- TL bedelli senedin verildiği, üçüncü şahıs ... adına kayıtlı taşınmaz üzerinde 06.08.2014 tarihinde davalı banka lehine 1.200.000-TL tutarında ipotek tesis edildiği,bono ve banka lehine tesis edilen ipoteğe istinaden davalı banka tarafından davacı şirkete, 07.08.2014 tarihinde yıllık %20,60 faiz oranlı 610-KL-38331 no.lu 100.000-TL tutarlı kredi kullandırıldığı,hesabın 31.03.2016 tarihinde kat edildiği, kat tarihi itibariyle davacı asıl borçlu şirketin davalı bankaya toplam 110.414,09-TL nakit borcu bulunduğu, davalı banka tarafından davacı asıl borçlu ile ipotek borçlusu adına gönderilen ihtarnamenin 05/04/2016 tarihinde tebliğ edildiği, 07/04/2016 tarihinde temerrüde düştükleri , aynı kredi borcu nedeniyle davalı banka tarafından; davacı şirket ile dava dışı kefiller ... ve ...aleyhine, ...
 İcra Dairesinin ... esas sayılı dosyası ile 113.216,27 TL asıl alacak için 14.04.2016 tarihinde, kambiyo takibi başlatıldığı,kambiyo takibinin 31.08.2023 tarihinde yapılan kapak hesabı ile 113.216,27 TLsi asıl alacak, 87.708,49- TL'si işlemiş faiz ve ferileri ile toplam 229.549,48- TLnin icra dosyasına ödendiği,ayrıca, davacı şirket ile ipotek borçlusu ... aleyhine, İstanbul GSİ Dairesinin ... esas sayılı dosyasından;
@@ -131,6 +143,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Sakarya BAM 7. HD 2026/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204129900)
+
 Davacı vekili dava dilekçesinde özetle; Türkiye İş Bankası Maltepe Şubesi ile Amasyalı Yapı İnşaat San. ve Tic. Ltd Şti. arasında 15.12.2009 tarihinde ... referans numarası ile 830.980,00.-TL için Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalanarak Krediler kullandırıldığını; davacı, eşi ... ve oğlu ...'nın söz konusu sözleşmeye kefil olarak imza attığını, faiz oranlarının tek haneli yıllık rakamlara düşmesi nedeniyle alacaklı bankanın borç muaccel olmadan kredilerin ivedi geri ödenmesini talep ettiğini, devamında müvekkiline ve diğer borçlulara Kartal 11.nci noterliğinin 27.08.2010 gün ... yevmiyeli numaralı ihtarnamesi ile Türkiye İş Bankasına olan borçların ödenmesini istediğini, alacaklı İş Bankasının kötü niyetli olduğunu, Kadıköy 2.
 
 …
@@ -152,6 +166,8 @@ Hukuk Dairesi tarafından yargı yeri olarak Gebze Asliye Ticaret Mahkemesinin b
 
 ## İzmir BAM 11. HD 2026/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203755800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, bilirkişi raporunda belirlenen banka alacağı miktarına göre somut olayda borç ödenmesine rağmen eldeki dava borcun ödenmesinden sonra menfi tespit istemiyle açılmış, sonradan istirdat davası olarak ıslah da edilmediği, borcun ödenmesi dava tarihinden sonra olmadığından davanın kendiliğinden istirdat davasına dönüşmesi ve davaya istirdat davası olarak devam edilmesi mümkün olmadığı, borcun ödenmesinden sonra menfi tespit davası açılmasında hukuki yarar bulunmadığından ve hukuki yarar dava şartı olduğundan davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
 …
@@ -163,6 +179,8 @@ Somut olayda, davalı banka şubesi ile davacı arasında 07/01/2016 tarihli 300
 Manisa Asliye Ticaret Mahkemesinin 12.06.2025 tarihli, 2024/286 Esas ve 2025/563 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2026/651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203049800)
 
 GEREKÇE: Dava; genel kredi sözleşmesinden kaynaklanan, davacı adına kayıtlı taşınmaz üzerinde 15.02.2007 tarihinde tesis edilen 1. dereceden 375.000-TL bedelli ipoteğin kaldırılması istemine ilişkindir. Alacak sona erdiği halde alacaklı, terkin taahhüdünü iradesiyle yerine getirmezse, taşınmaz maliki ipoteğin fekkini (kaldırılmasını) dava yolu ile isteyebilir. Somut uyuşmazlıkta, 15.02.2007 günlü resmi akit tablosu içeriği gereği ipotek “ ...kredi sözleşmelerden doğmuş, doğacak bilcümle alacakların, kambiyo senetlerinden asaleten ve kefaleten alacaklarına karşılık teminat olarak” tesis edilmiştir. Bu durumda ipotek ileride gerçekleşecek veya gerçekleşmesi muhtemel olan bir alacağın teminatı olarak tesis edilmiştir. Bu haliyle ipotek, azami meblağ (üst sınır ipoteği) ipoteğidir. Esasen bu konu uyuşmazlık olmayıp, banka icra takibinde de limit miktarı ile sınırlı olarak talepde bulunmuştur. Davacının borcun varlığına bir itirazı olmadığı gibi; borcunu mahkeme veznesine yatıracağını beyan ederek elde ki davayı açmıştır.
 Somut olaya emsal olan Yargıtay 19 HD nin 2018/2119 esas,2019/4616 esas sayılı ve 3/10/2019 tarihli ilamında "Elbette genel olarak dava, dava tarihindeki hukuki duruma göre sonuçlandırılır. Ancak somut olayda usul ekonomisi de gözetilerek ipotekle teminat altına alınan davalı alacağının davacı tarafından mahkemenin göstereceği bir mercie veya mahkeme veznesine yatırıldığı takdirde davanın kabul edilmesi gerekir. Davalı, dava tarihi itibariyle haklı olduğu için karar harcı ile davacının yargılama giderleri ve vekalet ücreti ile sorumlu olmaz iken, davacı ise karar harcı ile davalının yargılama gideri ve vekalet ücretinden sorumlu olacak ve ipoteğin de fekkine karar verilecektir." denilmiştir. Dava konusu ipoteğin fekkine konu değer 375.000-TL'dir. İpoteğin kaldırılmasına ilişkin davalar menfi tespit istemini de içerdiğinden ipotek değeri üzerinden nispi harca ve vekalet ücretine tabiidir. Açıklanan nedenlerle; yukarıda yazılı Yargıtay ilamında yazıldığı üzere ipoteğin fekki istemlerine özgü olarak davacının ipotek sorumluluğundan doğan borcunun yargılama sırasında ödendiği anlaşılmakla ipoteğin fekkine karar verilmesi gerektiğinden, davanın kabulüne karar verilmesi yerindedir.
@@ -178,6 +196,8 @@ Kat ihtarının davalı kefile takip öncesi tebliğ edilmemiş olması, sadece 
 Anılan hüküm asıl borçluya yönelik olup, davacıya kat ihtarının tebliğ edilmediği gözetildiğinde mahkemenin davacı yönünden temerrüdün takip tarihi itibariyle gerçekleştiği yönündeki kabulü yerindedir. Buna göre mahkemece davacının işlemiş faiz ve BSMV yönünden davacının davalıya borçlu olmadığının tespitine karar verilmesinde isabetsizlik yoktur.
 
 ## Ankara BAM 21. HD 2026/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208460300)
 
 Mahkemece yapılan yargılama sonunda 2017/17 Esas 2019/508 Karar sayılı karar ile davanın reddine karar verildiği, davacılar iflas idaresi vekilinin istinaf kanun yoluna başvurması üzerine Dairemizin 2021/253 Esas 2023/170 Karar sayılı kararıyla dosyanın heyetçe bakılması gerektiği gerekçesiyle ilk derece mahkemesi kararının kaldırılmasına, dosyanın mahkemesine gönderilmesine karar verildiği görülmüş, anılan karar üzerine dosya 2023/261 Esas sırasına kaydı yapılmıştır.
 
@@ -204,6 +224,8 @@ b-Davacı ........'ın davasının kısmen kabulü ile davacının, davalı ....
 Davacı ........'ın istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208040600)
 
 Davalı cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı tarafın icra takibine konu senedin teminat senedi oluğu iddiasının gerçeği yansıtmadığını, söz konusu gayrimenkulün satışı sebebiyle 5.000.000,00-TL nin tahsil edilmiş olmasının davaya konu senedin teminat senedi olduğunu göstermediğini, davacı tarafın bu iddiasını yazılı delille ispatlaması gerektiğini, davaya konu senedin "teminat senedi" olduğu iddiasını kabul etmediğini, Eskişehir 4. Asliye Hukuk Mahkemesi'nin 2019/96 esas sayılı dosyasında, kısmi dava değeri olarak şimdilik 2.180.024,29-TL alacak için Eskişehir 7.
 

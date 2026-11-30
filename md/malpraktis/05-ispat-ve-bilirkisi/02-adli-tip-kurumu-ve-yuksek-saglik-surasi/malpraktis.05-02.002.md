@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/2362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222816000)
+
 Davacılar vekili, müvekkillerinin küçük kızı ...'in davalıların mesleki kusurları nedeniyle vefat ettiğini, ...
 
 …
@@ -39,6 +41,8 @@ tedavi yöntemi konusunda aydınlatma külfetinin yerine getirilip getirilmediğ
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -62,6 +66,8 @@ Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı h
 
 ## Yargıtay 6. HD 2026/2157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219962800)
+
 Davalı vekili cevap dilekçesinde; davacı tarafın bilgilendirildiğini ve serbest iradesi ile yazılı onayının alındığını, söz konusu müdahale nedeniyle maddi ve manevi zarara uğradığını iddia eden davacının zararını ispatlamak zorunda olduğunu, davacının davaya konu operasyon nedeniyle herhangi bir manevi zararı söz konusu olmadığı gibi manevi tazminata hak kazandığı varsayımında bile dava dilekçesinde talep edilen manevi tazminat miktarının fahiş olduğunu, davanın ...'ne ihbar edilmesi gerektiğini, müvekkilinin mesleki faaliyetlerini ifa ederken yaptığı tıbbi müdahale sebebiyle talep edilen tazminata ilişkin olarak davaya konu olayın poliçe süresi içinde meydana gelmiş ve hekim sigorta poliçesi kapsamında üzerine düşen yükümlülüklerini yerine getirmiş olması sebebiyle dava sonunda mahkeme tarafından hükmedilmesi muhtemel tazminatın ilgili sigorta şirketi tarafından ödeneceğini beyan ederek müvekkili aleyhine açılan haksız davanın reddini istemiştir.
 
 …
@@ -74,6 +80,8 @@ Adli Tıp Raporunda ise özetle; yapılan ameliyatların ameliyat tekniğine uyg
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221632500)
 
 Davacı vekili asıl davada, müvekkilinin boğazında küçük çaplı bir nodül bulunması nedeniyle davalı hastanede davalı doktor tarafından 08.10.2014 tarihinde ameliyat edildiğini, ameliyat sonrası 3 gün hastanede kaldığını, öksürük ve nefes almada sıkıntı yaşadığını, katı yiyemediği için sıvı almak zorunda kaldığını ve onu dahi yutmakta zorlandığını, eve çıkışı sonrası nefes almakta zorlandığı için yeniden hastaneye döndüğünü ve 2 gün daha hastanede kaldığını, bekleme süresi olarak belirtilen 6 aylık süreçte de sıkıntılarının sona ermediğini uyku ve nefes alamama sorunlarının artarak devam ettiğini, başka bir hekim tarafında yapılan muayenesinde ses tellerinin hasar gördüğü, yeni bir ameliyat yapılarak kısmen sesinin ve nefesinin düzelebileceğinin belirtildiğini, 09.04.2015 tarihinde dava dışı hastanede gerçekleşen ameliyat sonrası çok az bir düzelme yaşayan müvekkilinin şikayetlerinin devam ettiğini, bu durumun hayatını çekilmez hale getirmesi üzerine 04.12.2015 tarihinde ikinci ameliyatını olduğunu, ameliyat sonrası davacıya yaklaşık 1 yıllık dinlenme ve iyileşme süreci önerildiğini, ancak sürecin tamamlanmasına rağmen şikayetlerinin geçmediğini ileri sürerek; belirsiz alacak olarak
 maddi tazminat hak ve alacaklarının hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep etmiş, 13.02.2025 tarihli dilekçe ile talebini 2.589.786,00 TL olarak belirlemiştir.
@@ -93,6 +101,8 @@ Dr. ...’ın uygulamalarının tıp biliminin genel kabul görmüş ilke ve kur
 
 ## Yargıtay 6. HD 2026/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219945100)
+
 Davalı ... vekili cevap dilekçesinde, davacının ilk ve ikinci ameliyat öncesinde iz kalabileceği ve göz kapağı düşüklüğünün tekrarlanabileceği hususlarında bilgilendirildiğini ve davacının taburcu olduktan sonra bir daha başvurusunun olmadığını, davacının tıp biliminin gereklerine uygun şekilde ameliyat edildiğini, maddi ve manevi zarar istek kalemlerinin ameliyat ile illiyet bağının bulunmadığını, ekast kısaltma olmadığını ve gözün üst rektus kasına müdahalenin söz konusu olmadığını, kendisinden kaynaklandığını savunarak davanın reddini istemiştir.
 
 …
@@ -105,6 +115,8 @@ Tüm bu açıklamalardan sonra somut olay incelendiğinde; Yargıtay (Kapatılan
 Davacı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221332200)
 
 Davacı vekili, davalı şirketin ...
 
@@ -126,6 +138,8 @@ Davacı vekilinin vekalet ücretine yönelik temyiz itirazının kabulü ile Bö
 
 ## Yargıtay 3. HD 2026/1916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218928400)
+
 Davacı vekili; müvekkillerinden ...'in sağ göz alt kapağında oluşan şalazyon nedeniyle daha önce ... Üniversitesi Tıp Fakültesinde operasyon geçirdiğini ancak şalozyon kitlesinin yeterince küçülmemesi nedeniyle, davalı ...'nin göz doktoru olarak çalıştığı diğer davalı Özel ...
 
 …
@@ -142,6 +156,8 @@ Yargılama sırasında Mahkemece alınan 25.10.2019 tarihli raporda da; davalı 
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/1911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218926200)
 
 Davacı vekili; müvekkilinin göğsünde sertlik hissetmesi üzerine 22.06.2011 tarihinde davalı şirkete ait hastaneye başvurduğunu ve diğer davalı tarafından tetkiklerinin yapıldığını, mamografik incelemede sağ memede malin kriterler taşıyan kitlesel lejyon ve her iki aksiller bölgede benign görünümünde lenf nodları izlendiği belirtilerek histopatolojik tetkik önerildiğini, belirtilen histopatolojik tetkikler yapılmadan ve biyopsi alınmadan veya meme ultrasonu çekilmeden 23.06.2011 tarihinde sağ meme segmental mastektomi yapıldığını, operasyon sırasında cerrahi sınırları negatif geldiği ve aksiller ganglionları palpaple olduğu gerekçesiyle; level 1-2 aksiller diseksiyon yapıldığını, sol memedeki kistlerin eksize edildiğini, erken teşhis yerine acele teşhis ve tedavinin kanserin önlenmesi açısından gerekli olduğunu, müvekkiline alternatif tedavi yolları sunulmadan aceleyle cerrahi müdahale yapıldığını, bilgilendirildiğine dair onam formunun bulunmadığını, ameliyat sırasında frozen seksiyon yapıldığına ve bu safhada patolojik rapor alındığına dair herhangi bir bilgi ve belge olmadığını, gerekli dikkat ve özenin gösterilmemesi nedeniyle müvekkilinin beden ve ruh sağlığının bozulduğunu
 ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkilinden faturasız olarak elden alınan 12.000,00 TL'nin iadesini, sözleşmeye aykırılık nedeniyle 3.000,00 TL, beden zararı ve iş gücü kaybı nedeniyle 5.000,00 TL olmak üzere toplam 20.000,00 TL maddi ve 180.00,00 TL manevi tazminatın faizi ile birlikte davalılardan müştereken tahsilini talep etmiştir.
@@ -161,6 +177,8 @@ tarihli bilirkişi raporu arasındaki çelişkinin giderilmesi için üç Genel 
 
 ## Yargıtay 3. HD 2026/1910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218925800)
+
 Davalı ...
 
 …
@@ -179,6 +197,8 @@ Her ne kadar İlk Derece Mahkemesince, 18.11.2022 tarihli bilirkişi kurulu rapo
 
 ## Yargıtay 3. HD 2026/1818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218546900)
+
 Davacı vekili; müvekkilinin davalı şirketin işlettiği hastanede, diğer davalı doktor ... tarafından 10.09.2008 tarihinde bel fıtığı ameliyatı olarak 14.09.2008 tarihinde taburcu edildiğini, ameliyattan iki hafta sonra başlayan şiddetli ağrı sebebi ile davalı doktora başvurarak şiddetli ağrıları olduğunu, hareket edemediğini, yürüyemediğini, eğilip doğrulamadığını, yatakta dahi yardım olmadan sağa sola dönemediğini söylediğini, ancak yapılan tetkiklerde şikayetlerinin nedeninin bir türlü bulunamadığını ve yaklaşık 6 ay boyunca durumun böyle devam ettiğini, bu sırada davalı şirket hastanesinde görevli dava dışı ortopedi doktoru tarafından rahatsızlıklarından dolayı kalça eklemlerinde kireçlenme olabileceği düşüncesi ile her iki kalçasından iğneler yapıldığını, bu süreçten sonra ağrıların nedeni olarak enfeksiyon teşhisi konularak tedavisine başlandığını, uzun süren ilaç tedavisinden sonuç alınamayınca davalı doktor tarafından 2010 Nisan ayında dava dışı ...
 
 …
@@ -196,6 +216,8 @@ Davacılar vekilinin vekalet ücretine yönelik temyiz itirazının kabulü ile 
 
 ## Yargıtay 3. HD 2026/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219261100)
+
 Davalılar vekili; savunmalarını tekrarla, 29.09.2023 tarihli celsede ıslah için 1 haftalık süre verildiğini ancak davacılar vekilinin 5 ay sonra ıslah dilekçesi sunduğunu, zamanaşımı yönünden davanın reddi gerektiğini, şirket yönünden haksız fiil, müvekkil hekim yönünden vekalet zamanaşımının esas alınması gerektiğini, 8 yıllık ceza zamanaşımı değerlendirmesi yapılmışsa da ceza zamanaşımının öğrenme tarihlerinin belirlenmediği hallerde uygulanabileceğini, 26.03.2012 tarihinden sonra davacı ... ile herhangi hekim-hasta ilişkisi olmadığını, davacının görme kaybının bulunmadığını, 26.03.2012 tarihinde kontrole geldiğinde uzmana götürülmediğini, genel durumun düzelmediğinin müvekkil hekim tarafından gözlemlendiğini, ...
 
 …
@@ -212,6 +234,8 @@ Anabilim Dalı Öğretim Üyesi, Beyin ve Sinir Cerrahisi Anabilim Dalı Öğret
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/1780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219270300)
 
 Davacılar vekili asıl davada; 23.05.2017 tarihinde müvekkili ... ...'in davalı hastanede 26 haftalık, prematüre olarak doğduğunu, prametürelik ve solunum sıkıntısı nedeniyle davalı hastanenin yenidoğan yoğun bakımına alındığını ve 2 ay 8 gün burada kaldığını, çocuğun taburcu olduktan sonra da aynı hastaneye birçok kez muayeneye götürüldüğünü, en son 08.09.2017 tarihinde acilen göz doktoruna sevk edildiğini, sevk olunan hastanede her iki gözde evre ... olduğunun tespit edildiğini, yoğun bakımda kaldığı dönemde göz muayenesinin usulüne uygun yapılmadığını, sadece bir kez ... muayenesine tabi tutulduğunu, onun da 13.06.2017 tarihi olup, çocuk henüz 3 haftalıkken yapıldığını, ondan sonra da muayenenin tekrar edilmediğini, 13.06.2017 tarihli ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138427000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...taraflar arasında akdedilen genel kredi sözleşmesi, davalı bankanın tahsilatlar sonrası bakiye alacak durumu, davalı tarafından davacı aleyhine yapılan icra takipleri sonucunda tahsil edilen tutarlar sonrası bakiye alacak miktarı yönünden davacının davalı banka tarafından ibra edildiği gözetildiğinde 28/05/2020 tarihli bilirkişi raporunun dosya kapsamında toplanan delillerle uyumlu ve denetime elverişli olduğu, davalı bankanın davacıyı ibra etmiş olması sebebiyle davacının davalı bankaya borçlu bulunmadığı, davalı bankanın ibrası sebebiyle davacının borçlu olmadığı tespit edildiğinden yani esasen davacının ibra olmasa idi davalı bankaya halihazırda borçlu olduğu anlaşıldığından icra yoluyla yapılan satışların iptali talebinin reddine, davacının istirdat talebi yönünden ise davaya konu iki ayrı icra takip talep miktarları gözetildiğinde harcı yatırılmak suretiyle usulüne uygun açılmış bir dava bulunmadığından bu talep yönünden karar verilmesine yer olmadığı gözetilerek..." gerekçesiyle davanın kısmen kabulü ile davacının menfi tespit talebinin kabulüne, davacının İstanbul ...
 
 …
@@ -32,6 +34,8 @@ Ne var ki söz konusu hata yeniden yargılama yapılmasını gerektirmediğinden
 H Ü K Ü M/Yukarıda açıklanan nedenlerle; HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararının ve 08.02.2021 tarihli tavzih kararının kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2025/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142738200)
 
 Dava, avans olarak verilen çekler karşılığında ürün teslim edilmemesi nedeniyle çekler nedeniyle borçlu olmadığının tespiti(menfi tespit), ipoteğin fekki, teminat mektubunun iadesi ile maddi ve manevi zararların tazmini davasıdır.
 
@@ -47,6 +51,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin isti
 
 ## İstanbul BAM 14. HD 2025/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139859800)
+
 704\. madde ile de “çek, herhangi bir suretle hamilinin elinden çıkmış bulunursa ister hamile yazılı bir çek bahis mevzuu olsun, ister ciro suretiyle nakledilebilen bir çek bahis mevzuu olup da hamil hakkını 702. maddeye göre ispat etsin çek eline geçmiş bulunan yeni hamil ancak çeki kötü niyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle mükelleftir.” hükmü getirildiği, somut olayda dava, davalı banka yönünden lehdar tarafından ciro suretiyle çekin hamili olan banka aleyhine açılan menfi tespit davası olduğu, ispat yükü kendisine düşen davacının, davaya konu çekin, lehtar tarafından kullanılan kredi borcuna mahsup edilmek üzere davalı bankaya verilmiş olduğu, banka kaydı niteliğinde olan çek tevdi bordrosu da bu hususu doğrulandığı, dolayısıyla davaya konu çekin yetkili hamilinin davalı banka olduğu, bu durumda davalı bankaya karşı sadece mutlak def'iler ileri sürülebilecği, şahsi def'ilerin ileri sürülemeyeceği olduğu, davacı yanın, çekte ciro yoluyla yetkili hamil olan davalı bankaya karşı çeki kötüniyetle iktisap ettiğini, ya da iktisapta ağır kusuru olduğunu ispatı halinde davalı bankanın çeki geri verme yükümlülüğünün var
 olduğu, davalı bankanın muntazam ciro silsilesi ile çekin meşru hamili olduğu, dosya kapsamına göre çekin kötüniyetle veya çekin iktisabında ağır kusurlu olduğunu kabul etme olanağı bulunmadığı, bu bilgiler ışığında sözkonusu çeke davalı bankanın iyiniyetli hamil olmasının hukuka ve hakkaniyete uygun olduğu, açılan menfi tespit davasının davalı banka yönünden de yerinde olmadığı, bu nedenlerle kök raporda herhangi bir değişikliğin söz konusu olmadığı sonuç ve kanaatine varıldığı belirtilmiştir. Davacı vekili ek rapora karşı itirazda bulunmuştur. Önceki itirazlarını tekrar ederek, yeni bir heyetten rapor alınmasını i aksi takdirde davanın kabulüne karar verilmesini talep etmiştir. Mahkemece, yukarıda yer verilen gerekçelere istinaden davanın davalı ... Şirketi yönünden kabulüne, icra takip dosyasında ödenen bedelin davacı tarafa iadesine, banka yönünden ise davanın reddine karar verilmiştir. Dava konusu çek emre yazılıdır.
 
@@ -55,6 +61,8 @@ olduğu, davalı bankanın muntazam ciro silsilesi ile çekin meşru hamili oldu
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 15. HD 2025/485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144140600)
 
 Dava; ticari satımdan kaynaklanan menfi tespit ve alacak istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karara karşı taraf vekillerince istinaf talebinde bulunulmuştur.
 
@@ -81,6 +89,8 @@ Somut olayda, asıl davada davacı borçlu, birleşen dosya ile açılan itiraz�
 
 ## İstanbul BAM 13. HD 2025/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127487200)
+
 8087/2298 ; Y.19.HD. 26.06.2008 T. 11563/7097). Süresi içinde hakkında yapılmış olan genel haciz yolu ile takibe itiraz etmemiş ya da itiraz edememiş olan borçlu, takip kesinleştikten sonra menfi tespit davası açabilir (Av.Talih UYAR, Menfi Tespit ve İstirdat Davası, 5.Baskı, Ankara 2022, s.14). İİK.m.72’ye göre borçlunun icra takibi kesinleştikten sonra borcunun bulunmadığının ispatında hukuki yararı bulunduğundan menfi tespit davası açmasında herhangi bir sakınca yoktur (Y.4.HD. 05.04.2012 T. 3239/5744 ; Av.Talih UYAR, Menfi Tespit ve İstirdat Davası, 5.Baskı, Ankara 2022, s.122). Bu dava zamanaşımına da tabi değildir (İstanbul Hakimi İsmail ERCAN, İcra ve İflas Hukuku El Kitabı, Ankara 2021, s.341). Yargıtay 13.Hukuk Dairesinin 02.05.2005 Tarihli 2005/1661 E. 2005/7411 K.sayılı kararında da aynı hususun vurgulandığını;
 
 …
@@ -92,6 +102,8 @@ Sözleşme ilişkisinin bulunduğu hallerde zamanaşımı süresi B.K.’nın ge
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 14/11/2024 Tarih ve 2024/137 Esas - 2024/1104 Karar sayılı kararının HMK'nın 355, 353/1-a4 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2025/311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112825500)
 
 Fatih/İstanbul" adresinde 24.05.2022 tarihinde yapılan kontrollerde, mahalde sayaca ait giriş-çıkış sigortaları arasına bakır tel vasıtası ile "şönt" yapılarak kaçak elektrik kulla- nıldığının tespit edildiğini ve dava adına ... seri numaralı kaçak tespit tutanağı tanzim edildi- ğini, bilahare iş bu tutanağa istinaden 24.05.2022 ve 14.05.2022 tarihleri arasında 10 günlük süre için 3422 kWh karşılığı 18.327,95 TL kaçak faturası ve 14.05.2022 - 24.05.2021 tarihleri arasında 355 günlük süre için 121131 kWh karşılığı 212.848,98 TL ek tüketim faturası tahakkuk edildiğini, davacı taraf "kaçak tespitine ilişkin olarak sayaç değişim belgesi ve laboratuvar raporu belgelerinin bulunmadığını" iddia etmişse de, sayacın giriş-çıkış sigortalarına müdahale edildiğini, sigortaların tesisattan alındığını ancak sayaca sökme işlemi uygulanmadığını, tüm bunlarla birlikte dava konusu kaçak kullanımın dışında 03.01.2019 tarihinde ... seri numaralı tutanak ile "davacının borcundan dolayı elektriği kesilmiş olan sayacı kullanıma açarak kaçak elektrik kullandığı"nın tespit edildiğini, davacı mükerrer kaçak kullanıcısı olup, müvekkili şirket tarafından yapılan hesaplamalarda da her hangi bir hata
 bulunmadığını, somut olayda tedbir koşullarının oluşmadığını ,mahkemenin aksi görüşte olması halinde % 100 oranında teminat alınmasının gerektiğini beyanla ; davanın reddini savunmuştur.Birleşen İstanbul 16.asliye Ticaret Mahkemesi'nin 2022/781 Esas sayılı dosyasında;Davacı vekili dava dilekçesinde; davalı kullanımında olduğu belirtilen tesisatta müvekkili şirket tarafından yapılan kontrolde sayacın giriş çıkış sigortaları arasına bakır tel vasıtası ile "şönt" yapılarak kaçak elektrik kullanıldığı tespit edilmekle davalı adına ... seri numaralı 24.05.2022 tarihli tutanağın düzenlendiğini, iş bu tutanak gereğince 24.05.2022 - 14.05.2022 tarihleri arasında 10 günlük süre için 3422 kWh karşılığı 18.327,95 TL kaçak elektrik faturası ve 14.05.2022 - 24.05.2021 tarihleri arasında 355 günlük süre için 121131 kWh karşılığı 212.848,98 TL ek tüketim faturası tahakkuk edildiğini, faturaların son ödeme tarihinde ödenmemesi üzerine tahakkuk ettirilen toplam 231.176,93 TL kaçak elektrik bedeline, 986,36 TL gecikmiş gün faizi ve 177,55 TL faizin KDV'si ilave edilerek toplam 232.340,84 TL alacağın tahsili talebiyle borçlu aleyhine İstanbul 6.İcra Müdürlüğü'nün 2022/16905 esas sayılı takip dosyası
@@ -105,6 +117,8 @@ Asliye Ticaret Mah- kemesi'nde menfi tespit talebiyle 2022/781 E. sayılı davay
 ,b.)EPTHY'nin 43.md. gereğince mevcut sayacın sökülüp yerine uygun sayaç takılması gerekirken bu yönde yapılmış bir işlem olmadığını, dolayısıyla ortada usule uygun bir tespit bulun- madığını, c.)Ayrıca bilirkişi raporlarında 03.09.2019 tarihli tutanaktan bahsedilmiş ise de, bu tutanakta müvekkilinin kaçak elektrik kullandığına ilişkin bir tespit bulunmadığını, kullanıma açılmış olduğunun yazıldığını,d.)Kabul anlamına gelmemek kaydıyla davalı kurum tarafından 10 günlük bir kaçak kullanımı tespit edilmesine ve kaçak kullanım için esas alınabilecek maksimum süre 90 gün olmasına rağmen bilirkişi tarafından 350 gün üzerinden hesaplama yapıldığını, yine 1 vardiya üzerinden hesap- lama yapılması gerekirken 2 vardiya üzerinden hesaplama yapılmasının hatalı olduğunu,e.) Kurum nazarında dahi 1 çarpan kabul edilmiş iken bilirkişi raporunda 2 çarpanın alındığını, çelişkilerin giderilmesi için ek rapor alınmasının gerektiğini beyanla kararın kaldırılmasını , neticede asıl davanın kabulü ile birleşen davanın reddine karar verilmesini istemiştir.İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre; Asıl dava İİK 72. Maddesine dayalı menfi tespit …
 
 ## İstanbul BAM 3. HD 2025/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107647200)
 
 Zemin Dükkan (Tekel Bayisi) Fatih /İstanbul adresinde kurulu bulunan , ... hizmet nolu tesisat üzerinden, EPDK Müşteri Hizmetleri Yönetmeliği'nin 42.madde 1/b bendine göre ilgili kullanım yerinde, dağıtım sistemine müdahale ederek; ayrı bir hat çekmek suretiyle sayaçtan geçirilmeksizin mevzuata aykırı bir şekilde elektrik enerjisi tüketildiğinin tespit edildiğini ve davacı adına 26.04.2024 tarihli ... numaralı kaçak elektrik tespit tutanağı düzenlendiğini, iş bu tutanağa istinaden davacı hakkında 09.05.2024 tarihli,... fatura seri nolu 149.993,22 TL ve 09.05.2024 tarihli DA ... fatura seri nolu 109.236,52 TL bedelli tüketim faturası tahakkuk olunduğunu, kaçak elektrik tespit tutanakları, düzenlendiği tarih itibariyle maddi olgulara ilişkin tespitleri içermekte olup, aksi sabit oluncaya kadar geçerli olan belgelerden olduğunu, tutanağın aksinin iddia edilmesi halinde bundan kendisine hak bahşeden kişinin aksini ispat etmesinin gerektiğini, davacının kaçak elektrik kullan- dığının gerek dava dosyasına sunulan belge ve fotoğraflar ve video kayıtları gerekse mahkeme huzu- runda dinletecekleri tanıklar, yapılacak yargılama sonucunda da ortaya çıkacağını,ayrıca davacının itirazlarının
 aksine kaçak elektrik tüketimi ile yapılan hesaplamaların EPTHY MADDE 42,43,44, 45,46.madde düzenlenen kural ve kaidelere uygun olarak yapıldığını, davacının elektriğinin kesil- memesi yönünde talebinin ancak kaçak elektrik kullanımdan kaynaklı fatura bedellerinin tamamının teminat olarak yatırılması halinde kabul edilebileceğini ,kaçak elektrik kullanımı sabit iken bu konuda herhangi bir bilirkişi raporu alınmadan , davacının dava dilekçesindeki iddiaları ile yetinilerek mah- kemece tedbir kararı verilmesinin hukuka aykırı olduğunu beyanla kararın kaldırılmasını istemiştir. İstinaf sebepleri ve 6100 sayılı HMK'nun 355 md. ile sınırlı olarak yapılan incelemeye göre; Davada asıl talep menfi tespite ilişkindir.

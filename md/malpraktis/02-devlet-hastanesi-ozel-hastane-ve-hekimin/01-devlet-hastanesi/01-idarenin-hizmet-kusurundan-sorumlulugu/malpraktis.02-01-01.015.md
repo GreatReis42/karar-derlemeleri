@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 5. D. 1993/392 E., 1994/3967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17814900)
+
 Devlet Su işleri Genel Müdürlüğü ... Bölge Müdürlüğünde memur olarak görev yapan davacının oğluna "Kronik Böbrek Yetmezliği (Hemodiyaliz Programında)" teşhisi konularak, canlı böbrek vericisi olmadığından ve yurt içinde kadavral böbrek temin edilemediğinden bahisle kadavral transplantasyon için yurt dışında bir merkeze refakatli olarak gitmesi gerektiği yolunda S.S.Y.B. Türkiye Yüksek ihtisas Hastanesi Sağlık Kurulunca raporun düzenlendiği, söz konusu raporun ...
 Hastanesi Sağlık Kurulunun raporuyla teyit edilerek Sağlık Bakanlığınca onaylandığı, bunun üzerine davacının, oğlunun tedavisi için onun refakatinde ...'ye gitmesi ve tedavi ve refakat masraflarının Genel Müdürlükçe ödenmesi hususunda genel müdürlük olur'unun alındığı, oğlunun tedavisi amacıyla onunla birlikte ...'ya giden davacının oğluna böbrek nakli ameliyatı yapıldığı ve ameliyat öncesi hastanın çok sayıda hemodiyaliz seanslarına alındığı, yurt dışında yapılan hastane masraflarına (böbrek nakli ameliyatı, ilaç, yatak, hemodiyaliz v.b. masraflara) ilişkin faturaların davacı tarafından dava dosyasına sunulduğu, yurda döndükten sonra 26.10.1989 günlü dilekçeyle davalı idareye başvurup hastane masraflarının ödenmesini isteyen davacının isteğinin zımnen reddedilmesi üzerine yukarıda anılan istemle bakılan davanın açıldığı, idare Mahkemesince yaptırılan bilirkişi incelemesi sonucunda düzenlenen raporda, 1989 yılı Sağlık Bakanlığı Fiat Tarifesine göre bir transplant hastasının yaklaşık tahmini masraflarının ...- lira olduğunun belirtildiği, söz konusu raporda hastanın gireceği hemodiyalizin 10 seans olarak kabul edildiği, ancak davacının eklediği faturalardan hastanın perçok
 hemodiyaliz seanslarına girdiği, mahkemece sözü geçen bilirkişi raporu esas alınarak davanın ...-liraya ilişkin kısmının kabul edildiği, diğer kısım hakkında ise ret hükmü verildiği dosyadaki bilgi ve belgelerin incelenmesinden anlaşılmıştır.
@@ -34,6 +36,8 @@ hemodiyaliz seanslarına girdiği, mahkemece sözü geçen bilirkişi raporu esa
 Açıklanan nedenlerle, davacının temyiz isteminin kabulü davalı idarenin temyiz isteminin ise reddiyle, ... İdare Mahkemesinin ... günlü, ... sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanununun 49.maddesinin 1/b fıkrası uyarınca bozulmasına karar verildi.
 
 ## Yargıtay HGK 2024/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
 
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
@@ -58,6 +62,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2023/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888590900)
+
 Davacı vekili; 01.01.2003 doğum tarihli müvekkilinin duchenne musküler distrofi (DMD/kas erimesi) teşhisi sebebiyle tedavi gördüğünü, ayak uçlarına basabildiğini ancak yürüyemediğini, tedavisini yapan doktor tarafından ataluren etken maddeli translarna isimli ilacın kullanımı amacıyla izin talebinde bulunulması üzerine Türkiye İlaç ve Tıbbi Cihaz Kurumu tarafından 15.06.2015 tarihli ve 75023 sayılı yazı ile sözü edilen ilacın ambulatuvar olmayan hastalarda etkinliği ve güvenirliği olmadığı gerekçesiyle başvurunun reddedildiğini, Ankara 11.
 
 …
@@ -73,6 +79,8 @@ Maddede Kurumun, finansmanı sağlanacak sağlık hizmetlerinin teşhis ve tedav
 Öte yandan somut olayda söz konusu ilacın kullanımıyla ilgili olarak idari yargıda görülen bir davanın bulunduğu anlaşılmaktadır. Bu kapsamda davacı, tedavisinde kullanılan tanslarna isimli ilacın kullanımına izin verilmesi istemiyle Sağlık Bakanlığına başvurmuş; anılan istemin reddedilmesi üzerine açtığı davada İdare Mahkemesi, işlemin iptaline karar vermiş ve hüküm Danıştay tarafından onanarak kesinleşmiştir.
 
 ## Yargıtay HGK 2012/710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77407700)
 
 Davacı ile davalı Dr........kararın tashihini talep etmiştir.
 
@@ -96,6 +104,8 @@ S O N U Ç : Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme 
 
 ## Yargıtay HGK 2012/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53267000)
+
 Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları tazminat davasıdır.
 
 …
@@ -111,6 +121,8 @@ Bu hüküm gereğince ve zararın kamu hizmetinin yürütülmesi sırasında do�
 SONUÇ: Davalı Sağlık Bakanlığı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76930700)
 
 Yerel mahkemece açıklanan bu yön gözetilmeden, döner sermaye gelirinin geçici iş göremezlik zararı olarak davalıdan alınmasına karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
 
@@ -130,6 +142,8 @@ Davalı vekili cevap dilekçesinde; 750.00 YTL döner sermaye zararının istene
 
 ## Yargıtay HGK 2008/631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76961600)
+
 5283 sayılı “Bazı Kamu Kurumu ve Kuruluşlarına Ait Sağlık Birimlerinin Sağlık Bakanlığına Devredilmesine Dair Kanun”un 4/a maddesi uyarınca SSK Başkanlığına ait Sağlık birimleri Sağlık Bakanlığına devredilmiş, aynı Yasanın 4/c maddesi bu birimlerin sağlık hizmeti sunumundan kaynaklanan davaların Sağlık Bakanlığı husumeti ile yürütüleceğini öngörmüştür. Söz konusu 5283 sayılı Kanun 19.01.2005 tarihli ve 25705 mükerrer sayılı Resmi Gazetede yayınlanmış; 10. madde uyarınca da 4/a ve 4/c maddeleri yayımı tarihinden 1 ay sonra yani 20.2.2005 tarihinde yürürlüğe girmiştir. Eldeki dava 18.3.2005 tarihinde yani 5283 sayılı Kanun 4/a ve 4/c maddeleri yürürlükte iken açılmıştır. Şu durumda dava tarihinde dava konusu tedavinin yapıldığı hastane Sağlık Bakanlığına devredilmiş olduğundan olayda hizmet kusuru olup olmadığı araştırılacaktır. O halde uyuşmazlığın idari yargı yerinde çözümlenmesi gerekir. Anılan yön gözetilmeden işin esasının incelenmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
 …
@@ -137,6 +151,8 @@ Davalı vekili cevap dilekçesinde; 750.00 YTL döner sermaye zararının istene
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile hükmün yukarıda gösterilen nedenlerden dolayı HUMK nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -157,6 +173,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/4076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231803800)
+
 Davacı vekili; müvekkilinin 31.03.20davalı doktor... arasında yapılan mail yazışmalarında ameliyat esnasında müvekkilinin toplardamarının yanlışlıkla kesildiğinin belirtildiğini, müvekkilinin davalı doktorun yanlış müdahalesi sonucu böbrek fonksiyonlarını ciddi oranda yitirdiğini, haftanın 3 günü diyalize girmek zorunda kaldığını, tansiyon hastalığının ortaya çıktığını ileri sürerek, fazlaya dair hakları sakla kalmak kaydıyla, şimdilik 10.000,00 TL maddi ve 100.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -176,6 +194,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/2829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216316300)
+
 Davacılar vekili; müvekkillerinden Mina'nın kısırlık tedavisi amacıyla tüplerinin açılması için davalı hastanede diğer davalı doktora muayene olduğunu, davalı doktorun tüplerin tıkalı olduğunu ve çocuk sahibi olabilmesi için tüplerinin ameliyatla açılması gerektiğini söylemesi üzerine, müvekkilinin 09.03.2017 tarihinde operasyona girdiğini ancak, davalı doktorun tüpleri hatalı olarak bağladığını ve bunu yaparken de müvekkilinin ince bağırsağını 0,5 cm kesmesi sonucu akut batın ve karın içi iltihabı zehirlenmesi oluşturarak hayati tehlike geçirmesine neden olduğunu, ayrıca müvekkilinin apandisinin de alındığını, operasyon ve buna bağlı gelişen tıbbi sorunların dosya özetine yazılmayarak suç delillerinin gizlenildiğini ve değiştirildiğini, ayrıca müvekkilinin hatalı ameliyat ve tedavilerinin bir sonucu olarak akciğerine pıhtı attığını, olay ile ilgili olarak davalı doktor hakkında ...
 
 …
@@ -191,6 +211,8 @@ Her ne kadar derece Mahkemelerince mezkur rapor gerekçe gösterilerek; maddi ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219101600)
 
 Davacılar vekili; müvekkillerinden ...'ın dava dışı hastanede 08.01.2018 tarihinde 25 haftalık (prematüre) dünyaya geldiğini, bebeğin 1 ay 27 gün bu hastanede yenidoğan yoğun bakım ünitesinde kaldığını, müvekkillerinin bebeğin sürekli aynı kiloda kalması ve enfeksiyon kapması sebebiyle daha iyi şartlarda bakılmasını istediği için yaptıkları araştırmalar sonucu davalı hastaneye sevkini talep ettiklerini, burada durumun iyiye gittiğinin söylendiğini ancak 17.04.2018 tarihinde bebeğin koluna sargı yapıldığının fark edildiğini, sebebini sorduklarında kolunun kırık olduğunun ve bunun 16.04.2018 tarihinde görevli hemşire tarafından fark edildiğini söylediklerini, akabinde davalı doktor ile görüşüldüğünde 14.04.2018 tarihinde çekilen grafi ile kırığın tespit edildiğini, kırığın yeni değil 2 haftalık bir kırık olduğunu, 16.04.2018 tarihinde ise kolunun alçıya alındığını söylediklerini, kırığın iki hafta sonra fark edilmesi ve müvekkiline herhangi bir bilgi verilmemesi nedeniyle 19.04.2018 tarihinde bebeğin hastaneden çıkarıldığını, bu hastanedeki ilgili kişilerin ihmali davranışları sebebiyle bebeğin kolunun sürekli işlev kaybına uğradığını, hastaneye sevk esnasında böyle bir durum
 bulunmadığından mağdurun kolundaki kırığın davalı hastanede meydana geldiğini müvekkilerinin bu olay nedeniyle hem maddi hem de manevi zarara uğradıklarını ileri sürerek; davacılardan ... için 1.000,00 TL maddi ve 80.000,00 TL manevi, davacı anne ... için 25.000,00 TL, davacı baba ... için 20.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
@@ -208,6 +230,8 @@ Hükme esas alınan raporların Yargıtay denetimine elverişli bulunduğu, basi
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2026/2102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230038600)
 
 Davalılar vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, iki farklı yargı kolu tarafından aynı konuda aynı kusur durumuna göre verilmiş iki ayrı tazminat kararının söz konusu olmadığını, zira Ankara 13. Asliye Hukuk Mahkemesinin ve Ankara 6.
 

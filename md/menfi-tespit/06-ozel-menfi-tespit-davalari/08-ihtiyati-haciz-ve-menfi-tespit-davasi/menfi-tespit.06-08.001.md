@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2026/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041500)
+
 5\.
 
 …
@@ -38,6 +40,8 @@ Taraf vekillerinin temyiz itirazlarının kabulüyle direnme kararının Özel D
 
 ## Yargıtay HGK 2024/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087929100)
+
 2\.
 
 …
@@ -50,6 +54,8 @@ Taraf vekillerinin temyiz itirazlarının kabulüyle direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724670200)
+
 4\.
 
 …
@@ -61,6 +67,8 @@ Taraf vekillerinin temyiz itirazlarının kabulüyle direnme kararının Özel D
 Mersin 1. Asliye Ticaret Mahkemesinin 22.05.2015 tarihli ve 2014/347 E., 2015/279 K. sayılı kararı ile; çek bedelinin tahrifattan önceki tarih olan 25.03.2011'den sonra ibraz süresinde 30.03.2011 ödendiği, çekin bankaya ibraz edilerek bedelinin alınması ve üzerinde tahrifat yapılmasından sonra çekin davacı borçlu ile ilişkisi ve ilgisini ispatlayamayan ödemeden sonra davalı ciranta ...'e geçtiğinin anlaşıldığı, davalı ...'in ise çeki nasıl elde ettiği ve davacıdan ne tür bir alacağı olduğu hususunda bir delil sunmadığı, davalının çek üzerindeki tahrifatı görmesine rağmen hiçbir araştırma yapmadan çeki kabul etmesi ve ihtiyati haciz başlatmasının da iyi niyetli bir tutum olarak değerlendirilmeyeceği gerekçesi ile davanın kabulü ile davacının dava konusu çekten dolayı davalıya borçlu olmadığının tespitine ve alacağın %20’si olan 2.920TL tazminatın davalıdan tahsiline karar verilmiştir.
 
 ## Yargıtay HGK 2019/1220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579508400)
 
 “...Alacaklının İstanbul 12. Asliye Ticaret Mahkemesi'nin 09.01.2015 tarih ve 2015/23 D.İş sayılı ihtiyati haciz kararının infazı isteğiyle icra dairesine başvurduğu ve aynı tarihte borçlunun menkul malları ile üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz uygulandığı, daha sonra alacaklı tarafından 13.01.2015 tarihinde çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibinin başlatıldığı, bilahare örnek 10 numaralı ödeme emri tebliğ edilen borçlu şirketin diğer borçlu ve alacaklı şirket aleyhine icra takibinden önce açtığı İstanbul 12. Asliye Ticaret Mahkemesi'nin 2014/1473 Esas sayılı dosyasında görülen menfi tespit davası kapsamında takip konusu çekle ilgili olarak ''İİK. 72/2. maddesi gereğince takibe konu edilmemesi yönünde'' verilen ihtiyati tedbir kararına istinaden icra müdürlüğünden ihtiyati hacizlerin kaldırılması talebinde bulunduğu, anılan istemin icra müdürlüğünce reddine karar verildiği ve borçlu tarafından sözü edilen icra müdürlüğü işlemine karşı şikayet yoluyla icra mahkemesine başvurulduğu anlaşılmaktadır.
 
@@ -84,6 +92,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle asıl davada d
 
 ## Yargıtay 12. HD 2025/4096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151260100)
+
 TTK'nın 662. maddesinde dava açılması ile kastedilen kambiyo senetleri hukukuna ilişkin bir talep dolayısıyla yetkili mahkeme nezdinde usulüne uygun bir davanın açılmış bulunmasıdır. Örneğin senet borçlusunun açtığı senet iptal davası zamanaşımını kesmez(TTK 669 vd. Md.). Keza ihtiyati haciz, ihtiyati tedbir, önceki davada fazlaya ilişkin hakların saklı tutulması vs. davaları da zamanaşımını kesici nitelikte değildir. Zira açılmış bulunan davanın, HUMK'nın 237. maddesindeki kesin hükme konu teşkil edecek biçimde nizalı kazaya konu edilmesi gerekir(12. H.D. 07.04.1983-1439 K.-2701 E.). Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacağı hususunda bir açıklık bulunmamaktadır. Ancak borçlu tarafından açılacak davada, alacaklı durumundaki davalının, itirazını def’i yolu ile ileri sürmesi halinde borçlu tarafından alacaklı aleyhine açılan menfi tespit davasının da bu nedenle zamanaşımını kesmesi gerekir. Nitekim, Yargıtay HGK’nın 20.01.1996 tarih 1996/12–654 Esas 1996/805 K. sayılı kararı ile de aynı ilke kabul edilmiştir.
 
 …
@@ -91,6 +101,8 @@ TTK'nın 662. maddesinde dava açılması ile kastedilen kambiyo senetleri hukuk
 Kahramanmaraş İcra Hukuk Mahkemesinin 18.07.2024 tarih ve 2024/202 E.-2024/558 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/2727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158221200)
 
 Davacılar vekili dava dilekçesinde; davalıya borçlarının bulunmadığını, takibe konu bononun sonradan doldurulmuş olabileceğini, kullanılan kredi için fazlasıyla ipotek verildiğini, davalı tarafında ihtiyati haciz kararı alınmış ise de itiraz üzerine kaldırıldığını ileri sürerek Uşak 1. İcra Müdürlüğünün 2018/2116 E. sayılı takip dosyasının dayanağı olan bonodan ötürü borçlu olmadıklarının tespiti ile takibin iptaline ve %40 kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -108,6 +120,8 @@ V. SONUÇ: Yukarda açıklanan nedenlerle, davacı/temlik alan ... vekilinin ve 
 
 ## Yargıtay 12. HD 2024/10577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114297400)
+
 Taşınmaza ve buna ilişkin ayni haklara, aile ve kişiler hukukuna ilişkin ilamlar (HMK 367/2. madde), mahkûmiyete ilişkin ceza ilamlarının tazminat ve yargılama giderlerine ilişkin kısımları, (5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 4. maddesi), Kira tespit ilamları (12.11.1979 tarih 1979/1-3 Sayılı İçtihadı Birleştirme Kararı.), menfi tespit davasına ilişkin ilamlar ( İİK 72. madde.), Yabancı Mahkeme ilamlarının tenfizi hakkındaki kararlar (5718 sayılı Kanun 57/2 ), Sayıştay Kararları (6085 sayılı Sayıştay Kanunu 53. madde), İdare aleyhine açılan haciz veya ihtiyati haciz uygulamaları ile ilgili davalarda verilen kararlar (2577 sayılı İYUK 28/1) kesinleşmeden takibe konu edilemezler. Menfi tespit istemi yargılama aşamasında istirdata dönüşse bile, yasa gereği bu tür ilamların icrası için kesinleşme şartı aranmalıdır.
 
 …
@@ -115,6 +129,8 @@ Taşınmaza ve buna ilişkin ayni haklara, aile ve kişiler hukukuna ilişkin il
 Borçlunun temyiz itirazının kabulü ile yukarıda yazılı nedenlerle Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 02.04.2024 tarih ve 2024/322 E. - 2024/703 K. sayılı kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981723000)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinden ... ile davalı şirket arasında ... plaka sayılı MAN marka 2006 model çekici ile ... plaka sayılı SERİN marka 2012 model yarı römorkun (açık kasa) satımını konu alan bir satış sözleşmesi yapıldığını, taraflar 17.07.2012 tarihinde yarı römork nitelikli araç için .... Noterliği 4368 yevmiye numaralı ve çekici nitelikli araç için ise ....
 
@@ -133,6 +149,8 @@ Teminat senedi değildir." yönündeki beyanı senedin ihdas nedeninin talili ni
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019185300)
 
 Davalı vekili cevap dilekçesinde özetle; bugüne kadar sözleşmede belirlenen iş planına aykırı davranarak işi kesin teslime sunmayan, işin gecikmesine sebebiyet vererek davalı şirketi ciddi oranda zarara sokan davacı şirkete, davalı şirket tarafından sözleşme konusu işlerin yapımında gecikme olmasına karşın sözleşme ile belirlenen bedeller üzerinde fazlaya ilişkin hakları saklı kalmak koşulu ile 3.295.965,90 TL ödeme yapıldığını, davacı ile davalı şirket defter ve kayıtları incelendiği görüleceği üzere davacının alması gerektiği halde almadığı sarf malzemeleri, ödemesi gerektiği halde ödemediği işçilik ücretlerinin davalı şirket tarafından ödendiğini, tarafların yükümlülükleri sözleşme ile açıkça belirlenmiş olmasına karşın davacının sözleşme ile belirlenen yükümlülüklerini açıkça ihlal ettiğini, davalının davacıdan alacaklı olduğunu, sözleşme ile belirlenen sürelere riayet etmeyen, işi geçici ve kesin kabule sunmayan, yapmış olduğu iş ile ilgili hak edilen tutar üzerinde kendisine ödeme yapılan, sözleşme ile üstlenilmiş olduğu işleri davalı şirket tarafından yerine getirilen davacı tarafça hakkaniyetten uzak ikame edilen işbu davanın reddi gerektiğini, ayrıca davaya konu
 sözleşmenin 17. maddesi gereğince geciken her gün için 400,00 TL cezai şarta hükmedileceği taraflarca kararlaştırıldığını, halihazırda yükümlülüklerini yerine getirmeyerek sözleşme ile belirlenen sürenin uzamasına sebebiyet veren davacı taraf hakkında sözleşme ile belirlenen cezai şart tutarını talep etme haklarını saklı tuttuklarını belirterek, haksız davanın reddine karar verilmesini talep etmiştir.
@@ -153,7 +171,9 @@ ihtiyati haciz talebi ile ilgili karar verilmesine yer olmadığına karar veril
 
 ## Yargıtay 11. HD 2023/3734 K.
 
-Davacı vekili; davalının davacı hakkında icra takibine konu ettiği bononun bedel hanesinde tahrifat yaparak 60.000,00 TL olan miktarı 160.000,00 TL yaptığını, bu nedenle davacının İcra Hukuk Mahkemesine şikayette bulunduğunu, tarafların bir araya gelerek dava dışı Şuayip Akkır'ın da borçlarını birleştirerek borç yenilemesi ve karşılıklı olarak icra takibi ile icra hukuk mahkemesi dosyalarından feragat edilmesine yönelik 28.01.2014 tarihli anlaşma düzenlendiğini, anlaşmanın yürürlükte olmasına rağmen davalının icra takibinden feragat etmeyerek takibe devam ettiğini ileri sürerek tahrif edilen bonoya dayalı takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946980100)
+
+Davacı vekili; davalının davacı hakkında icra takibine konu ettiği bononun bedel hanesinde tahrifat yaparak 60.000,00 TL olan miktarı 160.000,00 TL yaptığını, bu nedenle davacının İcra Hukuk Mahkemesine şikayette bulunduğunu, tarafların bir araya gelerek dava dışı ...'ın da borçlarını birleştirerek borç yenilemesi ve karşılıklı olarak icra takibi ile icra hukuk mahkemesi dosyalarından feragat edilmesine yönelik 28.01.2014 tarihli anlaşma düzenlendiğini, anlaşmanın yürürlükte olmasına rağmen davalının icra takibinden feragat etmeyerek takibe devam ettiğini ileri sürerek tahrif edilen bonoya dayalı takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
 
@@ -164,6 +184,8 @@ Davalı vekili; davacının tecdit iddiasının doğru olmadığını, taraflar 
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile borcun dayanağının bir kambiyo senedi olduğu, takip dayanağı 160.000,00 TL bedelli bononun gerçekte 60.000,00 TL bedelli iken davalı tarafından 160.000,00 TL'lik senet haline getirildiği, bu nedenle tahrifat öncesi şekline göre davacı bakımından 60.000,00 TL bedelli senet olduğu, hesap bilirkişi tarafından işlemiş faizin taleple bağlı kalınarak %9 yasal faiz olarak 1.740,00 TL olarak hesap edildiği, davalı tarafından icra takibinde talep edilen ihtiyati haciz masrafı ve vekalet ücreti bakımından ise Lüleburgaz 1. Asliye Hukuk Mahkemesinin 2013/343 Değişik İş sayılı dosyasında ihtiyati haciz isteyen ... tarafından yapılan yargılama giderinin 68,05 TL, vekâlet ücretinin ise 245,00 TL olduğu tespitleri yapılarak davanın kısmen kabul kısmen reddiyle Lüleburgaz 2. İcra Müdürlüğünün 2013/15201 E. sayılı takip dosyasında davacının davalıya 103.045,34 TL'lik kısımdan dolayı borçlu olmadığının tespitine ve 62.053,05 TL miktara yönelik menfi tespit talebiyle koşullar oluşmadığından tazminat talebinin reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920538500)
 
 Davacı vekili dava dilekçesinde; davalı banka ile dava dışı asıl borçlu arasında imzalanan genel kredi sözleşmesine davacının 26.000,00 TL limitle kefil olduğunu, davalının 147.750,00 TL asıl alacak ve fer'ileri için icra takibi yaptığını ileri sürerek 26.000,00 TL dışında kalan miktar için davacının borçlu olmadığının tespitini ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -181,6 +203,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2022/7493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840690400)
+
 Davacı vekili, davalı bankanın Konya Asliye 1. Ticaret Mahkemesi’nin 17.09.2018 tarih, 2018/1341-1339 D. İş sayılı ihtiyati haciz kararını müvekkili aleyhine alarak Konya 3.
 
 …
@@ -194,6 +218,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/4984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793487200)
 
 Davacı ... vekili, müvekkili aleyhine 26.9.1995 tarihli Genel Kredi Sözleşmesinin Yurt Ticaret ve Kredi Bankası A.Ş. ile aralarında düzenlendiği belirtilerek icra takibi başlatıldığını, hesap kat ihtarnamesi ve hesap ekstresine dayanarak 11.12.2000 tarihinde İstanbul 3.İcra Müdürlüğü'nün 2000/23038 esas sayılı dosyasında takip yapıldığını, takipten haciz nedeniyle haberdar olduğunu, sözleşmedeki imzanın müvekkiline ait olmadığını, kredi kullanmadığını ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine ve %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -211,6 +237,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 10. HD 2019/3751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512364600)
+
 Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
 
 …
@@ -222,6 +250,8 @@ Somut olaya bakıldığında; dava dışı Ltd Şti'nin prim borcundan dolayı d
 Dava dışı limited şirketin, 1998/11 ila 2000/2. aylara ait prim borcundan dolayı ortak sıfatıyla davacı adına düzenlenen 2011/55771 takip no'lu ödeme emrinin davacıya tebliğ edilemediği ancak 21.07.2014 tarihinde davacı adına kayıtlı araç üzerine davalı Kurumca ihtiyati haciz konulduğu hususu Daire çoğunluğunun kabulünde olup, eldeki davayla da zamanaşımı nedeniyle ödeme emrinin iptali ile ihtiyati haczin kaldırılması talep edilmiş, mahkemece zamanaşımının geçmesi nedeniyle yapılan takip ve konulan ihtiyati haczin yerinde olmadığı gerekçesiyle takip ve haczin kaldırılmasına hükmedilmiştir. Daire çoğunluğu ise davanın ödeme emrinin iptali davası olmayıp menfi tespit davası niteliğinde bulunduğuna ve davacının anılan ödeme emrine konu borçtan sorumlu olmadığının tespiti ile konulan ihtiyati haczin kaldırılmasına karar vererek hükmü düzelterek onamıştır.
 
 ## Yargıtay 19. HD 2019/3261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508041000)
 
 Davalı ... vekili, davaya konu senetlerde borçlunun davacı ... olduğundan davacı şirketin taraf sıfatının olmadığını, davaya konu icra takip dosyasını diğer davalı şirkete temlik edildiğinden bu davalının taraf sıfatının kalmadığını, davacının irade bozukluğu nedeniyle imzaladığını iddia ettiği sözleşme ve senetler nedeniyle bir yıllık hak düsürücü sürede davayı açmadığını, davacının imzaladığı sözleşme ve senetler altındaki imzayı inkar etmediğini, sözleşme gereği üzerine düşen edimi yerine getirmediğini, davalı ile vekalet ilişkisi devam ederken başka avukata vekalet çıkarması ile davalının vekillik görevini sürdürme olanağı olamadığını ve ücretlerini alamadığını haklı takip yaptığını savunarak davanın reddini istemiştir.
 

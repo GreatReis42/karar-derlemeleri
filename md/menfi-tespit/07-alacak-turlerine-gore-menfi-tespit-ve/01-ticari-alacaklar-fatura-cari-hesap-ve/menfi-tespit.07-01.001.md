@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720122900)
+
 4\.
 
 …
@@ -41,6 +43,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay 11. HD 2024/8727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109870500)
+
 Bölge Adliye Mahkemesince, davacıya fatura veya ürünlerin teslim edildiğine ilişkin bir belgenin sunulamamış olmasının yanı sıra davacı kayıtlarında da faturalara rastlanmaması nedeniyle gerçekte kredi temini için oluşturulan ilişkide davacı ... İnşaat ve Tüketim Maddeleri Ticaret A.Ş. ile gerçeğe aykırı sözleşme ve fatura ilişkisi oluşturulmasına rağmen karşılığının mal veya hizmet olarak verilmediğinin sabit olması karşısında Mahkemece asıl davanın kabulüne karar verilmesinde isabetsizlik bulunmadığı, birleşen davalarda ise davacı ...'in asıl davanın davacısı ...
 İnşaat ve Tüketim Maddeleri Ticaret A.Ş.'nin ortağı ve yönetim kurulu üyesi olduğu, asıl davaya konu olan çeklerin ödenmemesi nedeniyle davalı ...Ş. tarafından başlatılan icra takibinde davacı ...'in dava dışı adres ve şirketlerinde haciz işlemleri yapılması nedeniyle davacının icra dosyası alacaklarını 20.000.000,00 TL karşılığında temlik almak zorunda kaldığı, temlik bedelinin 2.000.000,00 TL'sinin peşin, kalan kısmının ise bonolara bağlandığı, bono bedellerinin ödenmemesi üzerine davacı ...'e yönelik başlatılan icra takipleri nedeniyle davacı tarafından menfi tespit ve istirdat isteminde bulunulduğu, asıl borç ilişkisinin gerçeği yansıtmaması nedeniyle asıl borç ilişkisine dayalı temlikin de geçersiz hâle geldiği, asıl davanın davacısı ...
 İnşaat ve Tüketim Maddeleri Ticaret A.Ş.'nin borçlu olmadığına karar verilmesi nedeniyle aynı borç ilişkisi kapsamında temlik yoluyla borçlandırılan davacı ... yönünden de menfi tespit ve istirdat isteminin kabulüne karar verilmesinde isabetsizlik bulunmadığı gerekçesiyle davalı ... vekili ile davalı ... vekilinin istinaf taleplerinin ayrı ayrı esastan reddine karar verilmiş, karar, asıl davada davalı ... vekili ile asıl ve birleşen davalarda davalı ... vekilince temyiz edilmiştir.
@@ -50,6 +54,8 @@ Bölge Adliye Mahkemesince, davacıya fatura veya ürünlerin teslim edildiğine
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı ... vekili ile asıl ve birleşen davalarda davalı ... vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064959600)
 
 Davacı şirketi temsilen kayyım heyeti tarafından sunulan bila tarihli dilekçede; davacı şirkete Denizli 1. Asliye Ticaret Mahkemesine ait 2009/307 E. sayılı dosyasında verilen 02.06.2014 tarihli ara karar ile idare ve temsil kayyımı olarak atandıklarını, davacı şirket vekili sıfatıyla Av.... tarafından açılan davanın kendilerinin atanma tarihinden sonra açılmış olduğunu, açılan davaya muvafakatlerinin olduğunu, yargılamaya devam edilmesine karar verilmesini talep ettiklerini ancak Av.... tarafından davacı şirket adına verilen vazgeçme/feragat dilekçesini kabul etmediklerini, davanın ''belirsiz alacak/menfi tespit'' davası olarak görülmesini istediklerini, harcın bilirkişi incelemesinden sonra ikmal edileceğini belirterek, kredi sözleşmelerinin iptaline, icra takiplerinin durdurulmasına ve davalı bankaya borçlu olmadıklarının tespitine karar verilmesini istemiştir.
 
@@ -72,6 +78,8 @@ Nitekim davalı vekili de cevap dilekçesinde, davacı şirketle anılan kararda
 
 ## Yargıtay 11. HD 2024/5324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062660400)
+
 Davalı, davaya cevap dilekçesi sunmamıştır.
 
 …
@@ -88,6 +96,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/1138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018347500)
+
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine ipoteğin paraya çevrilmesi yoluyla takip başlattığını, müvekkilinin davalı ile dava dışı kiracı ... ... arasında düzenlenen finansal kiralama sözleşmesi için davalı lehine taşınmazı üzerinde ipotek tesis ettiğini, kiracının 13.11.2009 tarihine kadar kira bedellerini düzenli olarak ödediğini, 13.11.2009 tarihinde ise finansal kiralama konusu aracın yandığını, olayda araç sürücüsünün kusurlu olmadığının anlaşıldığını, aracın kiralayan tarafından sigortalattırıldığını ve sigorta şirketi tarafından tam zayi hali kabul edilerek 57.500,00 TL'nin davalı şirkete ödendiğini, ayrıca aracın satışından elde edilen 40.000,00 TL'nin de davalı şirkete ödenerek müvekkilinin ödemesi gereken kira bedellinin üstünde araç için ödeme yapıldığını, 3226 sayılı Finansal Kiralama Kanunu'nun (3226 sayılı Kanun)14 ncü maddesinin kiracının sorumluluğunun sigortanın ödeme yapmadığı kısımla sınırlandırıldığını, ortada ödenmemiş borç kalmadığı halde davalının takip yaptığını ileri sürerek müvekkilinin davalıya borcu olmadığının tespitine ve davalının %40 oranında tazminatla sorumlu tutulmasına karar verilmesini talep etmiştir.
 
 …
@@ -103,6 +113,8 @@ Mahkemece 25.12.2012 tarih, 2011/191 E. ve 2012/321 K. sayılı kararı ile dava
 Ek bilirkişi raporu davalının itirazını karşılamaktan uzak olup yapılan incelemede, davalının bakiye alacağının kiracının bakiye borcunun 29.04.2010 tarihli 27 nolu muhasebe fişinde 882 diğer giderler ve zararlar hesabına kaydedilerek düzenlendiği ve aynı tarihli 22883 sayılı yevmiye maddesi ile ticari defterlere kaydedildiği, bu durumun da 09.04.2012 ve 28.04.2017 tarihli bilirkişi raporlarının 8/a eki olarak dosya ibraz edilen ticari defter sayfasında yer aldığı görülmekle, açılan menfi tespit davasının bu miktar yönünden kısmen reddedilmesi gerekirken, tam kabul kararı verilmesi doğru olmamış, hükmün temyiz eden davalı yararına bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2023/6023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978278300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -128,6 +140,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 3. HD 2022/9028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854403100)
+
 Davacı; davalı şirketin elektrik abonesi olduğunu, davalı tarafından çarpan hatası nedeniyle faturaların eksik tahakkuk ettirildiğinden bahisle, 01/01/1983 ile 10/03/2009 tarihleri arası dönem için toplam 26.175,90 TL tutarında fark tahakkuk yapıldığını, tarafına kusur atfedilemeyeceğinden sorumluluğuna da gidilemeyeceğini, tahakkuk işleminin hukuka aykırı olduğunu, talep edilen alacağın zamanaşımına uğradığını ileri sürerek; faturanın iptali ile toplam 26.175,90 TL'den davalıya borçlu olmadığının tespitini talep etmiştir.
 
 Davalı; çarpan hatasından kaynaklı eksik tahakkuk yapılmış olması nedeniyle davaya konu faturanın mevzuata uygun olarak tahakkuk ettirildiğini, davacının süresinde faturaya itiraz etmediğini, gerçekleşen olayda davacının kusurunun bulunmamasının sorumluluğuna gidilemeyeceği anlamına gelmeyeceğini savunarak, davanın reddini istemiştir.
@@ -142,6 +156,8 @@ Rapor, bu haliyle hüküm kurmaya ve denetime elverişli olmadığı gibi konunu
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle hükmün HUMK'nın 428inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859867700)
 
 Davacı vekili, taraflar arasında 03/08/2010 tarihinde akaryakıt bayilik sözleşmesi imzalandığını, akaryakıt alımı ve satımı hususunda cari hesap anlaşması bulunduğunu, işbu cari hesaba dayanarak davalı tarafından cari hesap dışı cezai şart alacağından bahisle 340.151,00 TL’nin ödenmesi talebini içerir ihtarname gönderildiğini, cevaben davalıya cari hesap borcunun bulunmadığı ve cari hesap dışındaki borçların da kabul edilmediğinin bildirildiğini, cari hesapla ilgili cezai şart kararlaştırılmasının Yargıtay’ın çeşitli içtihatlarına göre mümkün olmadığını, müvekkili ile davalı arasında 21/05/2014 tarihinde yapılmış cari hesap teminat sözleşmesi ile davalı şirkete cari hesap borcuna karşılık Akbank ... Şubesinin 25592 hesap numaralı 9081870 numaralı 800.000,00 TL tutarlı keşidecisi Özden Petrol Ürünleri Tic. Ltd.
 
@@ -160,6 +176,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 12. HD 2022/3472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767430800)
+
 İİK’nun 72. maddesinin beşinci fıkrası gereğince; menfi tespit davası borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir.
 
 O halde mahkemece; dosyada mübrez İstanbul ... 3. Asliye Ticaret Mahkemesi’nin 14.4.2021 tarih ve 2014/563 E. - 2021/600 K. sayılı ilamı ile davanın kabulüne ve takibe konu senetten dolayı davacının davalılara borçlu olmadığının tespitine karar verildiği görüldüğünden; İİK’nun 72/5. maddesi gereğince takibin derhal durdurulmasına karar verilmesi gerekirken, usuli kazanılmış hak ilkesine aykırı olacak şekilde istemin reddi yönünde hüküm tesisi isabetsizdir.
@@ -167,6 +185,8 @@ O halde mahkemece; dosyada mübrez İstanbul ... 3. Asliye Ticaret Mahkemesi’n
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2021/10565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704439800)
 
 Davacı; 01/05/1998 tarihinde konut elektrik abonesi olduğunu, aylık 150-200 TL civarında elektrik kullandığını, 28/12/2004 tarihinden sonra 6 aylık dönem boyunca düzenlenen faturalarda ödemenin görünmemesi üzerine davalı nezdinde yapılan sorgulamada 05/07/2004 tarihinde 14.817,80 TL'lik bir fatura düzenlendiğini, bedele itiraz üzerine sayacın sökülerek kontrole götürüldüğü, inceleme sonucunda sayaç ile oynandığı gerekçesiyle ayrıca 4.610,45 TL'lik ceza faturası düzenlendiğini, faturaların hukuksuz olduğunu ileri sürerek; davalı tarafından düzenlenen altı aylık fatura bedeli ve ceza faturası bedeli yönünden borçlu olmadığının tespitini talep etmiştir.
 
@@ -180,6 +200,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm, daval�
 
 ## Yargıtay 12. HD 2021/1514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641918500)
+
 Somut olayda; borçlu tarafından ... 8. Asliye Ticaret Mahkemesinde açılan davada mahkemece davanın İİK'nun 89/3. maddesi kapsamında açılan menfi tespit davası olduğu değerlendirilerek yasada öngörülen 15 günlük süre geçtikten sonra dava açıldığı tespit edilmek suretiyle davanın süreden reddine karar verildiği, Bölge Adliye Mahkemesince ise; davanın süresinde açılmadığı gerekçesiyle menfi tespit davasının İİK'nun 89/3. maddesi kapsamında olmayıp İİK'nun 72. maddesi kapsamında olduğu değerlendirilerek sonuca gidildiği, oysa İİK'nun 89/3. maddesine göre açılan menfi tespit davasında; davanın red veya kabulü yönünde kanunda bir ayrım olmadığı, aksine her halükarda, cebri icra işlemlerinin kararın kesinleşmesine kadar duracağının belirtildiği, genel mahkemede menfi tespit davasında tedbir kararı verilmesi için teminat alınmasının da sonuca etkili olmadığı anlaşılmıştır.
 
 …
@@ -188,9 +210,13 @@ SONUÇ : Davalı borçlunun temyiz itirazlarının kabulü ile ... Bölge Adliye
 
 ## Yargıtay 19. HD 2020/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582771200)
+
 Bakırköy 3. Asliye Ticaret Mahkemesi Başkanlığı tarafından İstanbul Bölge Adliye Mahkemesi Başkanlığı’na yazılan 09.12.2019 tarihli ve 2019/755 muhabere sayılı yazıyla; Antalya BAM 11. Hukuk Dairesi’nin 2019/2414 esas, Sakarya BAM 7. Hukuk Dairesi’nin 2019/907 esas, İstanbul BAM 16. Hukuk Dairesi’nin 2019/2568 esas, Konya BAM 6. Hukuk Dairesi’nin 2019/1683 esas, İstanbul BAM 19. Hukuk Dairesi’nin 2019/1734 esas, İstanbul BAM 12. Hukuk Dairesi’nin 2019/1121 esas, Adana BAM 9. Hukuk Dairesi’nin 2019/274 esas, Erzurum BAM 3. Hukuk Dairesi’nin 2019/531 esas ve İstanbul BAM 14. Hukuk Dairesi’nin 2019/521 esas sayıları dosyalarında verilen kesin nitelikteki kararlar arasında ticaret mahkemesinin görev alanına giren menfi tespit davalarında 7155 sayılı kanunla 6102 sayılı TTK’na eklenen 5/A maddesi uyarınca arabuluculuğa başvurunun dava şartı olup olmadığı hususunda çelişki bulunduğu belirtilerek; bu çerçevede uyuşmazlığın giderilmesi ve içtihat birliğinin sağlanmasının gerektiği gerekçesiyle İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulu’nca uyuşmazlığın giderilmesi için Yargıtay’ın ilgili Dairesi’nden karar alınması için gereğinin yapılması talep edilmiştir.
 
 ## Yargıtay 23. HD 2019/4611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564900600)
 
 Davacı vekili, taraflar arasında sistem kullanım ve iletim sistemi kullanım anlaşmaları bulunduğunu, davalı ...’ın hatalı ölçümlere dayalı olarak müvekkkili hakkında ceza faturaları tanzim ettiğini, faturaların KDV mevzuatına aykırı olduğunu ve süresinde olmadığını ileri sürerek, müvekkilinin davalıya, 26 adet faturanın toplam tutarı olan 1.124.966,69 TL kadar, borçlu bulunmadığının tespitini talep ve dava etmiştir.
 
@@ -215,6 +241,8 @@ Bu durumda, mahkemece, bağlantı anlaşması ve sistem kullanım anlaşması h�
 Davacı tarafın “ihlallerin yapılmadığına” davalı tarafın ise, “uyarı yapıldığına” dair iddiaları bulunmadığına ve dava konusu faturalar, dönemlerine göre, 31.07.2012 tarihinden önceki ve sonraki dönemlere ayrılarak hesaplama yapıldığına ve 31.07.2012 tarihinden sonra davalının uyarı yapmadan ceza tahakkuk ettirebileceği ve bu döneme ilişkin 602.937,03 TL ile ilgili menfi tespit talebinin reddine, geri kalan 591.999,66 TL ile ilgili olarak menfi tespit talebinin kabulüne yönelik yerel mahkeme kararı doğru ve yerindedir. Bu nedenlerle yerel mahkeme kararının onanması gerekirken Dairemizin Sayın çoğunluğunun kararın bozulmasına dair görüşüne muhalifim.
 
 ## Yargıtay 19. HD 2019/1952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518881700)
 
 Davalılar davaya cevap vermemiştir.
 

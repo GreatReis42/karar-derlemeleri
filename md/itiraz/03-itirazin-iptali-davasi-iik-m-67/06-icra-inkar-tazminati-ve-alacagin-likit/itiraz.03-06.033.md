@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011906800)
+
 Tüm bu nedenlerle bilirkişi raporunda da tespit edildiği üzere tarafların bildirmiş olduğu yasal defter ve kayıtlardan davacının davalıdan 73.353,93 TL alacaklı olduğu, davalı tarafından tahsil edildiği belirtilen bahse konu çeklerin tahsil edildiğine dair davalı tarafından dosya içerisine bilgi ve belge sunulmadığı, dolayısıyla davalı tarafın ödeme iddiasını ispat edemediği anlaşılmış ve davacının alacağının varlığını ispat ettiği anlaşılmıştır. Dosyaya mübrez işbu bilirkişi raporunun dosya kapsamı ile uyumlu, gerekçeli, denetime açık, hüküm kurmaya elverişli ve yerinde olduğu kabul ve takdir edilerek davacının davasının kabulü ile davalının İstanbul Anadolu .... İcra Dairesinin ... esas sayılı dosyasına karşı yapmış olduğu itirazının İİK'nın 67/1. maddesi gereğince iptali ile takip tarihinden itibaren asıl alacağa avans faiz uygulanmak suretiyle devamına karar verilmiştir.
 Davacının İcra İnkar Tazminatı İsteğine ilişkin yapılan değerlendirmede ise Yargıtay'ın kararlılık kazanmış uygulamasına göre itirazın iptali davalarında İİK’nın 67/2. maddesi çerçevesinde alacaklı yararına icra inkar tazminatına hükmedilebilmesi için usulüne uygun şekilde yapılmış bir icra takibinin bulunması, borçlunun süresi içerisinde ödeme emrine itiraz etmesi, alacaklının bir yıl içinde itirazın iptali davasını açması ve davasında haklı çıkarak inkar tazminatı talep etmiş olması gereklidir. Burada borçlu itirazının kötü niyetle yapılmış olması ve alacağın bir belgeye bağlanmış bulunması koşulları aranmamaktadır. Bu yasal koşullar yanında takibe konu alacağın likit olması da zorunludur. Her uyuşmazlığın kendine özgü somut özelliklerine göre değişmekle birlikte, bir uyuşmazlıkta alacağın likit olup olmadığı belirlenirken, alacak ve onun borçlusu birlikte değerlendirilmelidir.
 Buna göre likit bir alacaktan söz edilebilmesi için ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi veya bilinmesinin gerekmekte olması böylece borçlunun borç tutarını tahkik ve tayin etmesinin mümkün bulunması başka bir ifadeyle, borçlunun yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda olması gerekir.
@@ -37,6 +39,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 13. HD 2024/536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011886300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 13/07/2021 tarih ve 2019/716 Esas - 2021/549 Karar sayılı kararı ile; " Dava, 2004 sayılı İcra ve İflas Kanunu'nun 67. Maddesine göre açılmış itirazın iptali davasıdır.
 
 …
@@ -50,6 +54,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 12. HD 2024/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013222000)
+
 …
 
 :Dava; kredi sözleşmesine dayalı başlatılan İstanbul Anadolu .... İcra Dairesinin ... E. Sayılı icra takibine davalıların yaptığı itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.
@@ -60,6 +66,8 @@ tarihi itibariyle davadaki haklılık durumuna göre taraflar yararına yargı g
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 2021/396 Esas - 2023/635 Karar sayılı 18/07/2023 tarihli kararının, HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "Konusu kalmayan dava nedeniyle bir karar verilmesine yer olmadığına …
 
 ## İzmir BAM 11. HD 2024/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006418500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, dava dışı ...'nın İzmir 1. Asliye Ticaret Mahkemesinde görülen davada feragat dilekçesi vermeden bir gün önce borcuna karşılık olmak 12.04.2017 tarihli alacağın devri sözleşmesiyle, 18.05.2015 tarihinde meydana gelen trafik kazası nedeniyle doğan tazminat alacağının 30.000,00-TL’lik kısmını davacıya devrettiği, dava dışı ...'nın tazminat alacağından feragat ettikten sonra zararın tazmini için Sigorta Tahkim Komisyonuna başvurduğu, komisyonca verilen karara itiraz edilmesi üzerine İtiraz Hakem Heyetinin kararı ile İzmir 1.
 
@@ -79,6 +87,8 @@ Davacının istinaf başvurusunun KABULÜ ile İzmir 6.Asliye Ticaret Mahkemesin
 
 ## İstanbul BAM 13. HD 2024/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009300800)
+
 Asliye Ticaret Mahkemesi'nin 2022/863 E. sayılı dosyası üzerinden ikame edilen davanın da davalının ...'in ürünü olan bilgi ve belgeler ile ...'ın bilgi ve belgelerini ...'ye aktarması sebebiyle davalının gizlilik yükümlülüğü ve rekabet yasağına aykırı davranışlarına son verilmesi ile Sözleşme’nin “Gizlilik” başlıklı 2. maddesi doğrultusunda davalının gizlilik yükümlülüğüne aykırı davranışları sebebiyle ... ve ...'ın uğramış olduğu zararların tahsili amacıyla ikame edildiğini, nitekim Sözleşme’nin Cezai Şart başlıklı 5.maddesinin;
 "Çalışan işbu Sözleşme'de düzenlenen yükümlülüklerinden herhangi birine aykırı davranması halinde ...'ın talebi üzerine derhal, ihlal ettiği her bir yükümlülük için ...'ya vereceği zarar ziyan hariç olmak üzere son bir yıllık brüt maaşı tutarında cezai şart ödeyecektir." hükmünü havi olup davalının ihlal ettiği her bir yükümlülük sonucunda ... ve ...’ın uğramış olduğu zararları tahsil edebileceğinin düzenlendiğini;Huzurdaki itirazın iptali davasının, davalının ...'ın işbu dava tarihi itibarıyla yeni istifa etmiş olduğu eski müvekkili ... ile ...'ın, ...'dan istifa ettiği tarih itibarıyla vekilliğini üstlenen ...'de işe başlaması sebebiyle Sözleşme’nin “Rekabet Yasağı” başlıklı 3. maddesi doğrultusunda davalının rekabet yasağından kaynaklı olarak Sözleşme’nin “Cezai Şart” başlıklı 5. maddesinde öngörülen cezai şartın ...’a ödenmesi amacıyla ikame edilmiş iken İstanbul 5.
 
@@ -92,6 +102,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 12. HD 2024/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042401900)
+
 Bu durumda emtiaların taşımaya elverişli olmayan konteyner içerisinde gerçekleştirildiği, emtianın buna bağlı olarak suya maruz kalması neticesinde hasara uğradığı anlaşıldığından, hasarın hangi aşamada meydana geldiği tespit edilemese de hem kara hem de deniz taşıması üstlenen davalı akdi taşıyıcının hasardan sorumlu olduğu açıktır. Hasar, yükün ambalajının kifayetsiz ya da ambalajsız olmasından veya hatalı istiflenip, sabitlenmesine bağlı tertipleme hatalarından dolayı değil, konteynerin hasar görmesinden kaynaklanmıştır. Konteynerin hasarlanmasında sigortalı firmanın kusuru bulunmadığı dikkate alındığında Konvansiyon'un 17/2. maddesi gereğince taşıyıcının hasarın kendi kusurundan kaynaklanmayan bir sebepten ileri geldiğini ispat edemediği, eşyaya gelen hasarı tazmin borcu altında olduğu sonucuna varılmıştır. Hasara uğrayan 26.440 kg sac emtiasının değeri bilirkişi heyeti tarafından 17.979,20-Euro olarak tespit edilmiştir. Davacı, takipte ilave bedel bakımından da talepte bulunmuş ise de dava dilekçesinde ilave bedele isabet eden 397,34-Euro dışında kalan gerçek zarar tutarı 8.196,40-Euro yönünden itirazın iptalini talep etmiştir.
 Bu durumda hasara uğrayan emtia bedeli 17.979,20-Euro'dan bilirkişi heyeti tarafından hesaplanan 9.782,80-euro sovtaj değerinin düşülmesi ile sigortalının gerçek zararının 8.196,40-euro olduğu anlaşılmaktadır. CMR Konvansiyonunun 23/3. Maddesinde tazminatın, eksik brüt ağırlığın beher kilogramı başına 8,33-SDRbirimini aşamayacağı düzenlenmiştir. İlk derece mahkemesinin karar tarihindeki SDR kurunun 12,2710-TL olduğu dikkate alındığında (26.440 kg X 8,33 X 12,2710= 2.702628,84-TL) gerçek zararın sınırlı sorumluluk üst limitinin altında kalmaktadır. İİK’nın 67. maddesi uyarınca, itirazın iptali davasında icra inkar tazminatına hükmedilebilmesi için alacaklının talebinin bulunması, borçlunun itirazında haksızlığının belirlenmesi ve alacağın likit olması gerekir. Takip ve dava konusu alacak, taşıyıcının sorumluluğuna dayalı hasar bedeli istemine ilişkin olduğundan, likit olmayıp miktarının tespiti yargılamayı gerektirdiğinden icra inkar tazminatı koşulları oluşmamıştır.
 
@@ -100,6 +112,8 @@ Bu durumda hasara uğrayan emtia bedeli 17.979,20-Euro'dan bilirkişi heyeti tar
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 17. Asliye Ticaret Mahkemesi'nin 2019/191 Esas - 2021/339 Karar sayılı 13/07/2021 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulüne …
 
 ## İstanbul BAM 13. HD 2024/429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009739300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 29/04/2021 tarih ve 2018/65 Esas - 2021/400 Karar sayılı kararı ile; " Mahkememizin 31/01/2019 tarihli celsesi 7 nolu ara kararı gereğince, dosyamızda bilirkişi incelemesi yaptırılmasına karar verildiği, bilirkişinin 28/05/2019 tarihli raporunda özetle; İddia, savunma, sunulan deliller, sözleşmeler, tarafların ilişkin dönemine dair ticari defter kayıt ve belgeleri ile takip dosyası incelenerek davacının davalıdan takibe konu alacağının bulunup bulunmadığı, varsa miktarının, tespiti, tespit edilen miktara göre icra inkar tazminatı miktarı yönünden rapor alınmasına karar verildiğini, ancak mahkemece istenen raporun düzenlenebilmesi için Bakırköy ....
 
@@ -117,6 +131,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 8. HD 2024/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013161100)
+
 Şti'nin sorumlu olmasına) yönünden devamına, fazlaya ilişkin istemin reddine, Asıl alacağa takip tarihinden itibaren yasal faiz uygulanmasına, Davacı yanın icra inkar tazminatı talebinin reddine" karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; mahkemece hükme esas alınan bilirkişi raporunda sadece aracın onarım bedelinin değerlendirildiği, montaj ve işçilik bedeline ilişkin herhangi bir değerlendirme yapılmadığı, oysaki icra takibinde montaj ve işçilik bedelinin ayrı alacak kalemi olarak talep edildiği, Torsten Franz Motorlu Taşıt faturasında hasar toplam tutarının 4.184,04 Euro, işçilik ücretinin 1.470 Euro olarak belirtildiği, araç için belirlenen değer kaybı tazminatının düşük olduğu, müvekkili tarafından yaptırılan delil tespiti sırasında alınan bilirkişi raporunun oluşa daha uygun olduğu, icra inkar tazminatı talebinin kabulü gerektiği hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan araç hasarının tazmini için başlatılan takibe yapılan itirazın iptali talebine ilişkindir.Yargıtay'ın yerleşmiş içtihatlarında da belirtildiği üzere; değer kaybı, aracın kaza tarihi itibariyle serbest piyasadaki
 hasarsız 2. el piyasa rayiç değeri ile aracın hasarı onarıldıktan sonraki haline göre serbest piyasadaki 2. el piyasa değeri arasındaki farktır.İlk derece mahkemesince hükme esas alınan bilirkişi raporunda; davacı tarafça yurt dışında yapılan onarıma ilişkin sunulan faturada onarım bedelinin KDV ile birlikte 4.184,04 Euro olduğu, olay tarihinde Euro kuru üzerinden karşılığının 13.493,11-TL olduğu, davacı tarafça yaptırılan delil tespitinde belirlenen 40.000,00-TL değer kaybı bedelinin kabul edilebilir nitelikte olmadığı, dava konusu yabancı plakalı aracın yurt içindeki değerler dikkate alınarak değer kaybı hesaplanmasının yerinde olmadığı, aracın kaza tarihinde 10 yaşında olduğu, üst segment bir araç olması, hasar durumu ve onarımın yetkili serviste orjinal parçalar ile yapıldığı dikkate alındığında değer kaybının 500 Euro olduğu ve kur karşılığının 1.612,45-TL olduğu kanaatine varıldığı bildirilmiş, değer kaybı tazminatının Yargıtay'ın yerleşik içtihatlarında belirtildiği gibi belirlenmediği görülmüştür.
 
@@ -133,6 +149,8 @@ Davalı . . . . cevap dilekçesinde: dava dosyasına delil olarak sunulan eksper
 Ancak bakıldığı zaman eldeki davada itirazın iptali talep edilen alacağın tamamı ...... para birimi üzerindendir. ....... bu noktadaki yerleşik içtihatları uyarınca icra inkar tazminatının yabancı para birimi üzerinden hükmedilmesi mümkün bulunmayıp yabancı para biriminin takip tarihindeki TL karşılığı üzerinden hükmedilmesi gerekmektedir. Bu bağlamda hüküm altına alınan ..... asıl alacağın icra takip tarihi olan.... tarihindeki...... TL kuru üzerinden çevrildiğinde ....TL üzerinden..'sine tekabül eden .......TL icra inkar tazminatına hükmedilmiştir.
 
 ## Ankara BAM 23. HD 2024/333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008562400)
 
 Dava, İcra ve İflas Kanunu'nun 177'nci maddesinin 4'üncü fıkrası gereğince açılan doğrudan iflas talebine ilişkindir.
 
@@ -152,6 +170,8 @@ HMK m. 353/1-a.4. gereğince Ankara 2. Asliye Ticaret Mahkemesi'nin 2023/165 E.,
 
 ## İstanbul BAM 3. HD 2024/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990391600)
+
 Şti.'den 35.499,08TL'yi talep etme hakkı olduğu, alacak miktarının yargılama sonucunda ortaya çıktığı için likit olmadığı, dolayısıyla icra inkar tazminatına hükmedilemeyeceği, davacının kötü niyetli olduğuna dair kanaat oluşmadığı..." gerekçeleriyle 1-Davanın KISMEN KABUL, KISMEN REDDİNE, 2-İstanbul Anadolu ... İcra Dairesi'nin ... Esas sayılı icra dosyasına yapılan İTİRAZIN İPTALİNE, duran takibin 35.499,08-TL üzerinden reeskont-avans faizi ile birlikte DEVAMINA, fazlaya ilişkin talebin REDDİNE, 3-İcra inkar ve kötü niyet tazminat taleplerinin şartları oluşmadığından reddine karar verilmiştir. Karara karşı davacı ve davalı tarafça istinaf kanun yoluna başvurulmuştur. Davacı vekil istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; müvekkili şirketin başlattığı icra takibinde ayrıntılı bir fatura sunduğunu ve toplam alacağın ayrıntısı olan alacak kalemlerini tek tek belirttiğini, alacağın ancak yargılama sonunda belirlenebilir olması diye bir durumun söz konusu olmadığını, davalı aleyhine icra inkar tazminatına hükmedilmesi gerektiğini ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir.
 Davalı vekil istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; davacı yan tarafından talep edilen masrafların kasko poliçesi teminatları kapsamında olduğundan ilgili onarım ve tamir masraflarının sigorta şirketinden talep edilmesi gerektiğini, eksper tarafından tamiri onaylanmış kaza masrafları poliçe teminatları kapsamında olduğundan müvekkilinin sorumluluğuna gidilemeyeceğini, kazanın, hükme esas alınan bilirkişi raporunda belirtildiğinin aksine sadece su kanalına düşme şeklinde değil, su kanalına düşüp kanalda bulunan yüksek beton logara aracın ön sol lastikten darbe alması sonucunda gerçekleştiğini, bu hususun dikkate alınmadığını, müvekkile şirketten, sigorta şirketinin "ödemenin yapılacağına dair beyanına" duyduğu güvenle aracı davalının tamir servisine teslim ettiğini, sigorta şirketinin aldatıcı beyanları müvekkilin zararına sebebiyet verdiğini ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir.
 
@@ -160,6 +180,8 @@ Davalı vekil istinaf başvurusunda önceki iddialarını tekrarla birlikte öze
 K A R A R: Yukarıda açıklanan nedenlerle; A-Davalının istinaf talebinin HMK 353/1-b-1 maddesi gereğince reddine, B-Davacının istinaf talebinin kabulüyle HMK 353/1-b-2 maddesi gereğince karar kaldırılarak yeniden esas hakkında; 1-Davanın KISMEN KABUL, KISMEN REDDİNE, 2-İstanbul Anadolu ... İcra Dairesi'nin ... Esas sayılı icra dosyasına yapılan İTİRAZIN İPTALİNE …
 
 ## İstanbul BAM 12. HD 2024/309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017106700)
 
 Buna göre, mahkemece bilirkişi raporuna dayanılarak tespit edilen 529.837-TL cari hesap alacağından mahsup edilmiş olan 200.000-TL çek bedeline ilişkin önceki (+) kaydın, sonraki (-) kayıtla nötürlendiği tespit edilmiştir. Ancak bilirkişi bu işlemin muhasebe uygulamalarına uygun olmadığını belirtmiştir. Fakat muhasebe ilkelerine aykırı olarak yapılan kayıt açık hesapda doğan borca etkisi olmadığından, davanın çözümü için davacının davalıdan senet alınmayan ne kadar açık hesap alacağı olduğunun tespiti gerekmektedir. "Mevcut bir borç için kambiyo taahhüdünde bulunulması, tahsilde tekerrüre yer vermeyecek biçimde alacağın temel ilişkide talebine engel değildir." (Yargıtay kapatılan 19. HD'nin 2016/10886 E., 2699 K. sayılı ve 16/06/2016 tarihli; 2014/11052 E.,17097 K. sayılı ve 27/11/2016 tarihli ilamları).
 Mahkemece kambiyo takibine konu edilen çek, mükererrer olacağından ilamsız takibe konu açık hesap alacağından düşülmesi gerektiği gerekçesiyle karar verilmişse de,çeke dayalı ayrı bir icra takibi başlatılması tahsilde tekerrür olmamak üzere başlatılan temel ilişkiye dayalı icra takibine engel teşkil etmeyecektir.Tahsilde tekerrür olmamak kaydı ile icra takipleri aynı zamanda yürütülecektir. Davacı asıl davaya konu icra takibinde % 9,75 orandan 441.510-TL için 01/08/2017 tarihinden itibaren 79 gün için 9.317,07-TL,kalan miktar için 13/10/2017 tarihinden itibaren 6 gün için 141,57-TL olmak üzere toplam 9.458,64-TL işlemiş faiz talep etmiştir.Davacı davalıyı 20/07/2017 tarihli ve 10/10/2017 tarihli ihtarnamelerle temerrüde düşürdüğünden,davacı talep olunan miktar kadar işlemiş faize hak kazandığı hesaplanmakla asıl davada davaya konu icra takibine itirazın iptaline karar verilmesi gerekmektedir.
@@ -170,6 +192,8 @@ Mahkemece kambiyo takibine konu edilen çek, mükererrer olacağından ilamsız 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 13. Asliye Ticaret Mahkemesi'nin 18/02/2021 Tarih 2017/1137 Esas 2021/146 Karar sayılı kararının HMK 353(1)b-2 gereği KALDIRILMASINA; 1-"Asıl Davada; davanın kabulü ile İstanbul ... İcra Müdürlüğü ... esas sayılı dosya ile tahsilde tekerrür olmamak kaydıyla İstanbul ... İcra Dairesi'nin ... esas sayılı dosyasına davalı tarafından yapılan itirazın 529.837-TL asıl alacak ve 9.458 …
 
 ## Sakarya BAM 5. HD 2024/304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994988300)
 
 Davalı vekili cevap dilekçesinde özetle;
 

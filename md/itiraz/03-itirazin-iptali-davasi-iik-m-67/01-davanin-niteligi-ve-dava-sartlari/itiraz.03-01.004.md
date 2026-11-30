@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/19572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480977500)
+
 Davalı vekili davanın reddini istemiştir.
 
 Mahkemece toplanan delillere göre; davanın kısmen kabulüne, takibin 8.862,86 TL asıl alacak üzerinden devamına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -31,6 +33,8 @@ Mahkemece toplanan delillere göre; davanın kısmen kabulüne, takibin 8.862,86
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/16549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511040200)
 
 Mahkemece yapılan yargılama sonucunda toplanan delillere göre davacı birleşen davanın davalısı ...'un ... ve İht. Mad. ve İma.
 
@@ -44,6 +48,8 @@ SONUÇ: Yukarda açıklanan nedenlerle hükmün asıl davanın davalısı, birle
 
 ## Yargıtay 19. HD 2013/5520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806119800)
+
 Davacı vekili, davalının kullanmış olduğu çeklerin kanuni karşılığının tazmini ve masraflar için girişilen icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -55,6 +61,8 @@ Dava konusu icra takibinde ödeme emrinin borçluya 25.09.2008 tarihinde tebliğ
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/14908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809004100)
 
 Davacı vekili, müvekkili bankanın genel kredi sözleşmesinden kaynaklanan alacağını tahsil için giriştiği icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -70,6 +78,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA �
 
 ## Yargıtay 3. HD 2012/4536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613762000)
+
 Dava hukuksal nitelikte, araç tamirinden kaynaklanan alacağın tahsili için girişilen takibe yapılan itirazın iptaline ilişkindir.
 
 …
@@ -77,6 +87,8 @@ Dava hukuksal nitelikte, araç tamirinden kaynaklanan alacağın tahsili için g
 İtirazın iptali davası, açılış, şekil ve doğurduğu sonuçlar yönünden ilamsız icra takibinin devamı niteliğinde görülen ve dayanağı İİK 67/1 md. hükmünde bulunan bir eda davasıdır. TTK'nun 151/1 maddesinde düzenlenen, şirketlerin birleşmesi neticesinde bütün hak ve borçların yeni kurulan şirkete intikal edeceğine ilişkin amir hüküm gereğince, aleyhine takip yapılan ... İçecek Nak. Gıda Oto San. ve Tic. A.Ş'nin ... Soda ve Meşrubat A.Ş ile birleşmesi neticesinde tüzel kişiliğinin ... İçecek San. Ve Tic. A.Ş olduğu üzerinde bir uyuşmazlık bulunmadığının sicil kayıtlarından anlaşılması üzerine, davanın ve takibin bu nedenle doğru yöneltildiği anlaşıldığından taraf ve dava sıfatına göre husumet yokluğundan davanın reddine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 7. HD 2012/4239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100670500)
 
 Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
 
@@ -93,6 +105,8 @@ Hal böyle olunca, mahkemece yukarıda açıklanan maddi ve hukuki olgular dikka
 SONUÇ :Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/2191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490884300)
 
 Davacı, davalı banka çalışanının zimmetine para geçirdiği iddiası ile aldığı ihtiyati haciz kararına istinaden icra takibi başlattıklarını ancak davalının takibe haksız yere itiraz ettiğini iddia etmiştir.
 

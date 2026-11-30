@@ -27,7 +27,7 @@ Dava, bir adet taşınmaz mal paydaşlığının giderilmesine ilişkindir.
 
 …
 
-Olayımıza gelince; davaya konu edilen 134 ada 4 nolu parsel sayılı taşınmaz dava açılış tarihinde borçlu davalı ...'in miras bırakanı Mehmet Yaşar adına kayıtlıdır. Ancak yargılama sırasında bu taşınmazdaki elbirliği mülkiyeti 15.7.2009 tarihinde müşterek mülkiyete dönüştürülerek paylı mülkiyet şeklini almış ve tapudaki intikal işlemleri ile de 1/5'er pay üzerinden mirasçılar adına tescil edilmiştir. Bu durumda, borçlu olan ...'in 1/5 müşterek payı müstakilen haciz edilip ve satışa da konu edilebileceğinden mahkemece davanın reddine karar verilmesi gerekirken yazılı gerekçe ile satış kararı verilmesi hatalı olmuştur. Hüküm bu nedenle bozulmalıdır.
+Olayımıza gelince; davaya konu edilen 134 ada 4 nolu parsel sayılı taşınmaz dava açılış tarihinde borçlu davalı ...'in miras bırakanı ... adına kayıtlıdır. Ancak yargılama sırasında bu taşınmazdaki elbirliği mülkiyeti 15.7.2009 tarihinde müşterek mülkiyete dönüştürülerek paylı mülkiyet şeklini almış ve tapudaki intikal işlemleri ile de 1/5'er pay üzerinden mirasçılar adına tescil edilmiştir. Bu durumda, borçlu olan ...'in 1/5 müşterek payı müstakilen haciz edilip ve satışa da konu edilebileceğinden mahkemece davanın reddine karar verilmesi gerekirken yazılı gerekçe ile satış kararı verilmesi hatalı olmuştur. Hüküm bu nedenle bozulmalıdır.
 
 ## Yargıtay 18. HD 2010/15907 K.
 

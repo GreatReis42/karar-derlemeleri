@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135750100)
+
 Davacı vekili, taraflar arasında diş tedavisi ve estetiği konusunda anlaşmaya varıldığını, davalıların tıbbi uygulama hatası nedeniyle, davacının çene, diş ve dudak yapısında geri dönülemez şekilde anatomik bozulmalar meydana geldiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, sözleşmenin feshi nedeniyle davalı tarafa ödenen 12.500,00 TL'nin iadesine, yarım kalan işi tamamlama ve tedavi masrafları için 10.000,00 TL maddi tazminatın ve ihlal edilen kişilik hakları ve bozulan vücut bütünlüğü nedeniyle 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -37,6 +39,8 @@ Yukarıda yer verilen ilke ve açıklamalar ışığında somut olay değerlendi
 Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140128500)
 
 Davacı vekili dava dilekçesinde; Almanya'da çalışan ve yaşayan müvekkilinin 15.09.2014 ve 18.09.2014 tarihlerinde davalının hastanesinde karın ve göğüs bölgesinde estetik operasyon geçirdiğini, karşılığında 6.750,00 Euro ve şirketin ortağına 1.250,00 Euro olmak üzere 8.000,00 Euro ödendiğini, karın ve göğüs bölgesinde sorunlar yaşanması üzerine görüşmelere rağmen sorunun devam ettiğini, davacının Almanya'ya dönmek zorunda kaldığını, ... isimli sağlık kuruluşunun 07.10.2014 tarihli belgesi ile yara iyileşmesinde komplikasyon ve sütur açılması, karın germe ameliyatından sonraki duruma ilişkin rapor verildiğini, davalı şirketin kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat bedeli olarak ödenen 8.000,00 Euro karşılığı 22.500,00 TL'nin, Almanya'da yapılmakta ve yapılması gereken sağlık giderleri için şimdilik 5.000,00 TL'nin, çalışamadığı günler için gelir kaybı açısından şimdilik 5.000,00 TL'nin ve 1.000,00 TL manevi tazminat olmak üzere toplam 132.500,00 TL'nin hakkın doğum tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -56,6 +60,8 @@ incelenerek alınacak rapora yapılacak itirazlar da dikkate alınıp maddi ve m
 
 ## Yargıtay 6. HD 2025/514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139480200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin göğüslerine estetik ameliyat yapılması için davalı hastane çalışanı davalı doktorla yaptığı görüşme sonrasında göğüslerinde istediği görünümün sağlanacağına dair ikna edeci konuşmalar nedeniyle estetik ameliyat olmaya karar verdiğini, ancak ameliyattan sonra istenilen görünümün sağlanmadığını, göğüslerinin birini büyük birinin küçük olduğunu, toparlanma sağlanamadığını, daha sarkık durduğunu, müvekkilinin devamlı ağrı sızı çektiğini, 2 ay boyunca davalıya yaptığı başvurular ve kontroller neticesinde müvekkilinin durumunda bir değişiklik olmaması nedeniyle Denizli Devlet Hastanesinde tekrar ameliyat olmak zorunda kaldığını, davalı doktorun vaat ettiği görünümün gerçekleşmediğini, ameliyat sonrası göğüslerinin aldığı hal nedeniyle psikolojisinin bozulduğunu, ağır acı ve ağrılara maruz kaldığını, nişanlılık döneminde olup nişanının bozulduğunu, belirtilen nedenlerle müvekkilinin maddi ve manevi zararının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; her ne kadar m
 
 ## Yargıtay 6. HD 2024/4934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112645900)
+
 İlk Derece Mahkemesince; eser sözleşmesi niteliğinde estetik amaçlı tıbbi müdahaleden kaynaklanan maddi ve manevi tazminat istemine ilişkin davada, davacıya yapılan ameliyatta davalı hastane ve davalı doktorun herhangi bir kusuru bulunmadığından tazminat koşullarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -81,6 +89,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle, Diyarbakır Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddi ile usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112575000)
 
 Davacı vekili, davalı ...’nın müvekkilini on beş yaş gençleşme vaadi ile yüz germe ameliyatı için ikna ettiğini, operasyonun 07.11.2013 tarihinde uygulandığını ve müvekkilinin 08.11.2013 tarihinde taburcu olduğunu, ne var ki, yüz germe ameliyatı neticesinde müvekkilinin yaşadığı hissizlik, batma ve duyma kaybı şikayetlerinin geçmediğini ileri sürerek, 6.400,00 TL maddi ve 6.000,00 TL manevi tazminatın 07.11.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -100,6 +110,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2024/4448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122684900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 2016 yılında Gazi Üniversitesi Diş Hekimliği Fakültesinde diş hekimi olarak görev yapmakta olan davalı ... tarafından ağız ve diş sağlığı bölümünde implant ve buna bağlı tedaviler amacıyla tedavi edildiğini, müvekkiline yapılan implantların ömürlük olduğunun söylenmesine rağmen düşmeye başladığını, davalı doktorun hatalı işlem uyguladığını belirterek implant ve buna bağlı tedaviler ile porselenlerin düşmesinden kaynaklı olarak uğramış olduğu zararların tespiti ile uygulanacak implant ve buna bağlı tedaviler ile porselen dişlerin bedeli olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 12.000,00 TL maddi tazminat ile 8.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde; müvekkilinin Gazi Üniversitesi Diş Hekimliği Fakültesinde kadrolu çalışan bir diş hekimi olduğunu, müvekkilinin yapmış olduğu işlemlerin kendi nam ve hesabına yapmadığını, husumetin ancak idareye yöneltilebileceğini, görevli mahkemenin idare mahkemeleri olduğunu, zamanaşımı itirazlarının bulunduğunu, müvekkilinin hiçbir zaman ömür boyu garanti vermediğini, müvekkilinin tıbbi müdahalenin sonucunu garanti edemeyeceğini, müvekkilinin tıp ilminin tüm gereklerine uygun olarak hareket ettiğini ve tedaviyi tamamladığını belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -113,6 +125,8 @@ Davalı ... vekili cevap dilekçesinde; müvekkilinin Gazi Üniversitesi Diş He
 Taraflar arasındaki uyuşmazlık, implant ve buna bağlı tedavilerin yapılmasına ilişkin eser sözleşmesinden kaynaklanmakta olup, davalı üniversite döner sermaye işletmesi olarak davacıya estetik operasyonlar yapılmasını üstlenmiştir. 6102 Sayılı Türk Ticaret Kanunu'nun 16/1. maddesinde, "Ticaret şirketleriyle, amacına varmak için ticari bir işletme işleten vakıflar, dernekler ve kendi kuruluş kanunları gereğince özel hukuk hükümlerine göre yönetilmek veya ticari şekilde işletilmek üzere Devlet, il özel idaresi, belediye ve köy ile diğer kamu tüzel kişileri tarafından kurulan kurum ve kuruluşlar da tacir sayılırlar" hükmüne yer verilmiştir. Buna göre davalı ... özel hukuk tüzel kişisi ve tacir sıfatı taşımakta olup yapılan iş de ticari iş niteliğindedir. Dolayısıyla davaya konu uyuşmazlık tacir olan tarafların ticari işletmeleriyle ilgili hususlardan doğduğundan adli yargı görevlidir.
 
 ## Yargıtay 6. HD 2024/3353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120966300)
 
 Davacı vekili; müvekkilinin davalılardan ... ile estetik ameliyat olmak üzere 17.200,00 Türk Lirası karşılığı anlaştığını, ameliyatın davalıya ait olan diğer davalı şirket kliniğinde gerçekleştirildiğini, ameliyattan sonra vücudunun olağan yapısının estetik müdahale sonucu tamamen bozulduğunu, ameliyattan sonra 2 gün boyunca kaybettiği aşırı kan sebebiyle kalbinde halen daha devam etmekte olan çarpıntılar yaşadığını ileri sürerek, ödenen ameliyat bedelinin şimdilik 1.000,00 Türk Lirasının ödeme tarihinden itibaren işleyecek yasal faiziyle, yeni bir estetik ameliyat ve tedavi giderleri için şimdilik 1.000,00 Türk Lirası maddi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle, 150.000,00 Türk Lirası manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -130,6 +144,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İlk Derece Mahkemesi kararı ile bu ka
 
 ## Yargıtay 4. HD 2024/2644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108392800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin...
 
 …
@@ -145,6 +161,8 @@ Ağır Ceza Mahkemesinin 2012/141 Esas sayılı dosyası üzerinde devam ettiği
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086447000)
 
 Davalılar vekili cevap dilekçesinde özetle; davacıya yapılan ameliyatın bir estetik operasyonu olduğunu, bu suretle taraflar arasındaki akdi ilişkinin, TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklı olduğunu, zaman aşımı defi ileri sürdüklerini, davacıya uygulanan tıbbi operasyonda, öncelikle kendisine sözlü bilgilendirme yapıldığını, ilaveten, yazılı bilgilendirme ve onam formu verilerek okuması sağlandığını ve bu onam formunun da kendisi tarafından imzalandığını, olası komplikasyonlar hakkında bilgi verildiğini, her jinekomasti hastasına açıkça söylendiği gibi görüntüye yönelik belirtilen tüm müdahalelere rağmen, operasyon sonrasında meme başı altında ya da yanlarında dokuların alındığı bölgelerde deri çöküntü oluşabileceği, bunun, bu tür operasyonların komplikasyonu olduğu, her şey planlandığı gibi olsa da ameliyat sonrası dokuların alınması yetersiz kalırsa tekrar revizyon gerekebileceği, hem muayene sırasında sözlü olarak hem de ameliyat bilgilendirme ve onam formunda yazılı olarak beyan edildiğini, davacının ameliyatının tamamen tıbbi koşullara uygun ve normal bir seyir içinde gerçekleştirildiğini, operasyon sonrasında, hastada beklenmeyen bir
 kanama veya başka bir tıbbi problem ile karşılaşılmadığını, davacının daha sonra en son 22 Ekim 2013 tarihinde kontrole geldiğini, bu dönemde davacının herhangi bir şikayeti bulunmadığını, bu tarihten sonra yaklaşık 4 yıl boyunca bir daha kontrole gelmediğini, herhangi bir kusurları olmadığını, bu tür operasyonlar sonrası meme başı altında ya da yanlarında dokuların alındığı bölgede deri çökmesi oluşmasının en sık karşılaşılan komplikasyon olduğu, kaldı ki bu komplikasyon hakkında davacıya önceden bilgi verildiğini ve onam formunda hastaya ayrıca aktarıldığını belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -165,6 +183,8 @@ Diğer yandan, 04.04.1997 tarihinde imzalanan ve 09.12.2003 tarihinde 25311 say�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095527500)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile göğüs protezi yapılması için görüştüğünü, tıbbi durumunun müsait olduğunun belirtilmesi üzerine, 20.01.2016 tarihinde yapılan operasyon sonucu takılan protezlerde sıvı birikmesi oluştuğunu, doktor tarafından protezlerin çıkarılıp temizlenip tekrar takılması gerektiğini söylemesi üzerine ikinci kere operasyon yapıldığını ve bu operasyon sonucunda da göğüslerinde sıvı biriktiğini, yaralar çıktığını ve dikişlerinin açıldığını, bunun üzerine protezlerin çıkarıldığını, davacının başına gelen olumsuzlukların davalı doktorun tıbbi hata ve ihmallerinin yanı sıra davalı hastanenin ameliyathanesinden mikrop kapılmasından ve hastanenin usulsüz işlemler yapmasından kaynaklandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin yapmış olduğu tedavi giderleri için 100,00 TL, müvekkilinin bedensel bütünlüğünün zarara uğraması sebebiyle çalışma gücünün kalıcı olarak azalmasından dolayı 100,00 TL ve müvekkilinin tedavi gördüğü süreçte tespit edilecek tedavi süresine göre tam malul sayılacağı süre için 100,00 TL olmak üzere toplam 300,00 TL tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline, müvekkilinin başarısız geçen operasyon için davalı doktora ödediği 3.000,00 TL bedelin ve 2.000,00 TL protez bedelinin 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, müvekkilinin 1. operasyon ve 2. operasyon için ödediği toplam 2.100,00 TL'nın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline, 125.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, 75.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline karar verilmesini talep ve dava etmiştir.

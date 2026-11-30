@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/4009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054527300)
+
 Davalı vekili cevap dilekçesinde; hekim ...'nın müvekkili tarafından 17.08.2018-2019 vadeli poliçe ile sigortalandığını, davacının gebelik takibinde sigortalı tarafından takip edildiği dönemdeki tüm test ve tetkiklerin eksiksiz yapıldığını, mevcut tıbbi yöntemlerle down sendromunun %100 tespitinin mümkün olmadığını, eğer test ve tetkiklerde düşük risk çıktı ise bu durumda da hekime kusur atfedilmesinin mümkün olmadığını, testlerin tespit oranları değişkenlik gösterdiği gibi her doğum öncesi anomalinin doğumu sonlandırma endikasyonu da bulunmadığını, hastanın ikili tarama testi gibi yöntemlerle yüksek risk grubunda bulunmadığı durumlarda, amniyosentez, kordosentez ve CVS gibi invazif işlemlerin yapılmasının tıbbi açıdan mümkün olmadığını, ayrıca davacı küçüğün doğum tarihi dikkate alındığında, davacının sigortalı hekime gebeliğin çok ileri döneminde geldiğini, bahsi geçen haftaların, down sendromunun teşhisi için kritik önem arzeden 2'li ve 3'lü tarama testlerinin yapılabildiği dönem içinde olmadığını, üstelik ileri gebelik haftasında gebeliğin tahliyesi imkanının da ortadan kalktığını, hastada amniyosentez veya kordosentez endikasyonu yok ise hekimin down sendromunu teşhis
 etmesinin tıbben mümkün olmadığını, hastanenin ve hekimin sorumluluğunun doğabilmesi için gerçekleştirilen teşhis ve tedavi yöntemlerinde tıbbi standartın uygulanmamış olması gerektiğini, tıbbi standardın uygulandığı yerde, hekimin müdahalesi tıp biliminin gereklerine de uygun ise hekimin kusur veya sorumluluğundan söz edilemeyeceğini, davacıların tazminat taleplerinin dayanaksız ve fahiş olduğunu, dava konusu olayda davalı hekimin herhangi bir kusuru bulunmadığı gibi iddia edilen zarar ve gerçekleştirilen tedavi arasında illiyet bağı da bulunmadığını, ilgili mevzuat ve tıbbi standarda uygun olarak gerçekleştirilen teşhis ve tedavi işlemlerinin, hukuka aykırı eylem niteliği de taşımadığını savunarak davanın öncelikle zaman aşımı nedeniyle olmadığı takdirde esastan reddine karar verilmesini istemiştir.
 
@@ -36,6 +38,8 @@ kaynaklanan özen borcuna aykırı davranışından dolayı sorumlu olduğu, dav
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107659700)
 
 Davacı vekili; müvekkillerinin çocuğu olan davacı ...'ın 22.09.2013 tarihinde davalı şirkete ait Hastanede 28 haftalık ve 1.500 gr olarak dünyaya geldiğini, 80 gün küvezde kaldığını, 09.12.2013 tarihinde taburcu olurken ... bebeğin sağlıklı olduğu bilgisinin verildiğini ve bebeğin hastanede kaldığı süre boyunca herhangi bir şekilde göz muayenesinin yapılmadığını, 20.12.2013 tarihinde yapılan göz muayenesinde göz iltihabı teşhisi konularak evlerine gönderildiklerini, ... Üniversitesi Hastanesinin önerisi ile 25.12.2013 tarihinde ...
 
@@ -55,6 +59,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/2862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098358400)
+
 Davalı Antalya Deva Sağlık Hizmetleri A.Ş vekili; davacının ilk etapta müvekkili hastaneye ya da davalı doktora başvurmadığını, önce Antalya Eğitim ve Araştırma Hastanesine başvurduğunu ve ilk müdahale ve tanının bu hastanede yapıldığını, Antalya Eğitim ve Araştırma Hastanesinde tespit edilen kırığın alçıya alınması nedeniyle stabilizasyonun korunması için alçı çıkarılmadan kontrol grafisi çekildiğini, 28.07.2017 tarihinde müvekkili hastaneye ilk gelişinde 4. parmağındaki ağrıdan hekime bahsetmediğini, muayene formunda duvara vurdum beyanında bulunduğunu, Antalya Eğitim ve Araştırma Hastanesinde çekilmiş ve raporlanmış olan sol iki yönlü el grafisi raporunda da belirtildiği üzere davacının şikayete konu olan 4. parmakta bir patolojiye rastlanmadığını, davacının sol el 4. parmağındaki mevcut durum ile müvekkili hastanede yapılan işlemler arasında illiyet bağı kurulamayacağını savunarak davanın reddini istemiştir.
 
 …
@@ -71,6 +77,8 @@ kavuşturulduğu anlaşılmakla davacı vekilinin temyiz itirazlarının reddi i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/2628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107480600)
 
 Davacılar vekili dava dilekçesinde; davacılardan ...'nın eşi ve diğer davacıların babası olan ...'nın rahatsızlığı nedeniyle 08.09.2003 tarihinde... Hastanesine kaldırıldığını, yapılan tetkikler sonucunda koledokta genişlemesi ve taş olduğu düşüncesi ile 10.09.2003 tarihinde ameliyat olduğunu, bir süre hastanede kaldıktan sonra 27.09.2003 tarihinde taburcu edildiğini, şikâyetlerinin devam etmesi üzerine ... Uygulama ve Araştırma Hastanesine sevk edildiğini, 14.11.2003 tarihine kadar bu hastanede yattıktan sonra ...Tıp Fakültesi Hastanesine yatırıldığını, tedavisi devam ederken ameliyatlı bölgede apse oluşması nedeniyle 18.11.2003 tarihinde vefat ettiğini, olayla ilgili olarak davalılar hakkında Konya 5.
 
@@ -89,6 +97,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2024/2179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088197500)
+
 Davacı vekili; müvekkilinin memede şişlik ve ağrı şikayetiyle davalı doktorun çalıştığı hastaneye başvurduğunu, davalı doktor tarafından yapılan değerlendirmede sadece basit bir yağ bezesi olduğu, endişelenecek bir durum olmadığı ifade edilerek antibiyotik tedavisi uygulandığını, rahatsızlığa yol açan kitlenin büyümesini sürdürmesi ve bunun devamlılık göstermesi nedeniyle tekrar davalıya ait aynı hastaneye başvurduğunu, bu sefer de ilaç tedavisiyle kitlenin geçmeyeceği, opere edilerek kitlenin alınması gerektiğinin önerildiğini, ameliyatla bu kitlenin alındığını, daha sonra yapılan patoloji sonucunda müvekkiline kanser teşhisi konulduğunu ve göğsünün alınması gerektiğinin ifade edildiğini, başka bir hastanede göğsünün ve lenf nodlarının alındığını, ilk muayenede biyopsi almayan doktorun kusurlu davranışı nedeniyle erken teşhis ve tedavi hakkının elinden alındığını, kanserli dokunun hızla yayıldığının tespit edildiğini, yapılan ikinci ameliyat sonrası kolunu kullanamaz hale geldiğini, davalı doktor tarafından yapılan yanlış kesi sonucu ise meme ucunun iyileşemediğini, kemoterapi ve radyoterapi aldığını, sonrasında tekrar ameliyat olarak bu sefer sağ göğsünün tamamıyla alındığını,
 müvekkiline yanlış teşhis ve tedavi uygulayan davalıların kusurlu olduklarını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 350.000,00 TL maddi ve 250.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama sırasında vefat ile mirasçıları davaya devam etmişlerdir.
 
@@ -105,6 +115,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ya
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035459500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -127,6 +139,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2024/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005714300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -143,6 +157,8 @@ Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371 inci madd
 
 ## Yargıtay 3. HD 2024/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011206000)
+
 Yargıtay (Kapatılan) 13.
 Hukuk Dairesinin 14.01.2020 tarihli ve 2018/6045 E., 2020/98 K. sayılı ilamıyla; yargılama sırasında Yüksek Sağlık Şurasından raporlar alındığı, raporlarda davalı doktor ile hastanenin herhangi bir kusuru olmadığı belirlenmiş ise de; anılan raporların taraf iddialarını yanıtlayacak ve davalı doktorun teşhis ve tedavide yeterli özen ve dikkati gösterip göstermediğini ortaya koyacak nitelikte yeterli açıklamayı içermediği, olayda davalıların kusurlu olup olmadığının tespiti için bu raporlara dayanılarak hüküm kurulamayacağı, nitekim davacı tarafça bu raporlara itiraz edildiği, o halde mahkemece, doğum öncesindeki muayene ve tedavilere ilişkin tüm bilgiler, kayıtlar ilgili hastaneden celp edilerek üniversitelerin tıp fakültelerinde görevli öğretim üyelerinden kadın hastalıkları ve doğum konusunda uzman, akademik kariyere sahip üç kişilik bilirkişi kurulundan, davalı doktorun doğum esnasında aldığı kararlar, özellikle doğum haftası ve bebeğin kilosu dikkate alınarak normal doğum için yeterli şekilde aydınlatıp aydınlatmadığı, hastaneye yatırıldığından sonraki saat 16:00 ile 18:00 saatleri arasında anne ve bebeğin takibinin düzenli olarak yapılıp yapılmadığı, normal doğumun
 gerçekleşmesi için uygulanan ilaçların ve yöntemlerin tıbben uygun olup olmadığı, doğum saati ve tüm aşamalar birlikte değerlendirildiğinde doktorun sezeryan kararı almasında bir gecikme olup olmadığı konularında, nedenlerini açıklayıcı, davacı iddialarını karşılayacak şekilde taraf, mahkeme ve Yargıtay denetimine elverişli rapor alınarak, sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulmuş olmasının usul ve yasaya aykırı olduğu gerekçesiyle kararın bozulmasına karar verilmiştir.
@@ -152,6 +168,8 @@ gerçekleşmesi için uygulanan ilaçların ve yöntemlerin tıbben uygun olup o
 Davacılar vekilinin karar düzeltme talebinin kabulü ile Dairece verilen 21.03.2023 tarihli ve 2022/5015 Esas, 2023/691 Karar sayılı onama ilamının kaldırılarak Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/13358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117154700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davalı ... aleyhine açılan davanın reddine, davalı ... ve ... aleyhine açılan davanın kısmen kabulüne karar verilmiştir.
 
@@ -169,6 +187,8 @@ Davacılar vekili ve davalı ... ile davalı ... vekilinin yerinde görülmeyen 
 
 ## Yargıtay 4. HD 2023/8951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024787900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -178,7 +198,7 @@ Davacı vekili dava dilekçesinde; dava dışı ...'in 19.05.1997 tarihinde meyd
 …
 
 Davalı vekili cevap dilekçesinde; hastanın 19.05.1997 tarihinde acil servise müracaat ettiğini, ilk muayenesinin acil serviste yapıldığını, ardından davalıdan konsültasyon istendiğini, davalının hastayı muayene ettiğini, hiçbir felç durumu söz konusu olmadığını, şuurunun açık olduğunu ve hastanın kafasındaki yaranın kendisi gelmeden önce dikildiğini, kafa travması olduğu için bilgisayarlı beyin tomografi istediğini, aynı zamanda yan boyun filmi istediğini ve sonuçlarını incelediğini, acil serviste boyunluk olmadığı için hasta yakınlarına boyunluk reçetesi yazdığını, 19 mayıs tatil günü olduğu için temin edileceği yerlerin bile tarif edildiğini, acil serviste boyunluk olmamasının hastanenin hizmet kusuru olduğunu, hastanın servis dosyasında boyunluk reçetesinin yazıldığı ve hasta yakınlarına verildiği notunun mevcut olduğunu, hasta yakınlarının kendilerinin tercih ettiği özel bir ambulans ile hastayı Ankara’ya götürdüklerini, ceza dosyasında yakınlarının hasta götürülürken boyunluk takılmadığını söylediklerini, özel bir ambulansta boyunluğun bulunması gerektiğini, travmalı bir hastanın yanlış nakil edilmesi suçunun kendisine yüklenemeyeceğini, hastanın 19.05.1997 tarihinde beyin
-cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum Tolga Demiralp‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
+cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum ...‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
 
 …
 
@@ -189,6 +209,8 @@ Dosyadaki bilgi ve belgelerden, dava dışı şahıs tarafından davacı idareye
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/5679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933866500)
 
 Davacılar vekili dava dilekçesinde; davalıya hayat sigortası ile sigortalı davacıların mirasçısının 18.10.2020 tarihinde hayatını kaybetmesi nedeni ile poliçe teminatını davalıdan talep etmelerine rağmen sigorta şirketi tarafından olumsuz cevap verildiğini, sigortalının kanser hastalığı sebebiyle vefat etmediğini, yüksek tansiyon ve kan dolaşımı enfeksiyonu nedeni ile vefat ettiğini iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -205,6 +227,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile;
 Davacılar vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995404500)
 
 Davacı; bel fıtığı şikayetiyle davalı hastaneye başvurduğunu ve diğer davalı doktor ... tarafından 04.03.2009 tarihinde ameliyatının gerçekleştirildiğini, ameliyat sonrasında bir iyileşme olmadığı gibi vücudunda kasılmalar ve belden aşağısında kısmi felçlik yaşadığını ve hiçbir iyileşme belirtisi bulunmamasına rağmen davalı hastaneden 17.03.2009 tarihinde taburcu edildiğini, devam eden süreçte davalı doktor tarafından sürekli kendisine düzeleceğinin bildirdiğini, fizik tedaviye başlatmadığını, durumunda bir değişiklik olmaması nedeniyle bir başka doktora muayene olması neticesinde kendisine ameliyatın yanlış yapıldığı bilgisinin verildiğini ve fizik tedaviye başlatıldığını, ancak eski sağlığına kavuşamadığını, ortaya çıkan bu sonucun davalıların kusuru nedeniyle oluştuğunu ileri sürerek fazlaya ilişkin hakkı saklı kalmak kaydıyla; 10.000,00 TL maddi ve 30.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 

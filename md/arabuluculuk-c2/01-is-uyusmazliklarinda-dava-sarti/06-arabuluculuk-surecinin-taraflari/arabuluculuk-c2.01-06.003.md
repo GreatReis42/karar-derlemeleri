@@ -24,6 +24,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/4645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951786700)
+
 Dosya içeriğine göre davacıların murisinin davalı A. Şirket işyerine 11.08.2015 tarihinde kapı montaj işçisi olarak girdiği ve 09.03.2018 tarihinde iş kazası geçirerek öldüğü anlaşılmaktadır. Ölümden sonra murisin eşi ve oğlu mirasçıları ile hak sahipleri, anne, baba ve kardeşler ile 27.03.2018 tarihinde ayrı iki adet arabuluculuk anlaşma tutanağı ile davacı eş için 15.000,00 TL, davacı çocuk için 15.000,00 TL ve davacı anne için 2.000,00 TL manevi tazminatı, davacı eş ve çocuk için toplam 30.000,00 TL ve davacı anne için 4.000,00 TL maddi tazminatın ödenmesi konusunda davalılardan şirket ile anlaştıkları, bu şekilde arabuluculuk anlaşma tutanağının düzenlendiği, ayrıca arabuluculuk faaliyeti dışında 13.04.2018 tarihinde yapılan protokol ile davalı müteahhit ... tarafından Mamak ilçesi 50989 ada 2 parselde kain 7 nolu taşınmazı davacı eşe devredeceği, sigorta poliçesi kapsamında sigorta şirketince yapılacak kusur incelemesi sonucunda tazminat miktarının 100.000,00 TL altında kalması halinde farkı davalı müteahit tarafından tamamlanacağı kararlaştırılmıştır.
 
 İş uyuşmazlıklarında arabuluculuğun maddi hukukta yaratacağı en önemli sorun; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/5 maddesi düzenlemesi nedeni ile “Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz” düzenlemesidir. Bu kural bir dava şartı düzenlemesi niteliğinde değildir. Zira mah-keme kararı olmadığından maddi ve şekli anlamda kesin hüküm kabul edilemez. Bu hükmün, arabuluculuk tutanağının hukuki niteliği ile birlikte Anayasa ve İş Hukukunun emredici kuralları kapsamında değerlendirilmesi gerekir. “Dava açılamaz” düzenlemesinin, Anayasa’nın ilgili hükümleri değerlendirildiğinde pek de isabetli olmadığı, aslında alacaklarla ile ilgili tarafların hak ve yükümlülüklerinin sona erdiği, dava açılabileceği, ancak anlaşmanın geçerli olması halinde anılan alacak hakkının doğmadığı kabul edilmelidir.
@@ -47,9 +49,13 @@ Taraflar arasındaki ihtiyari arabuluculuk tutanağı, maddi anlamda bir sulh s�
 
 ## Yargıtay 9. HD 2023/1636 K.
 
-Somut uyuşmazlıkta davacının, işçilik alacaklarına ilişkin dava şartı arabuluculuk başvurusunda kat maliki ...'nu taraf gösterdiği, arabuluculuk görüşmelerinin davacı ile kat maliki ... arasında yapıldığı ancak davacının konut kapıcısı olarak çalıştığını ileri sürdüğü taşınmazın ... malikinin ... olmadığı, 634 sayılı Kanun kapsamında 33 bağımsız bölümden oluşan söz konusu taşınmazın 15 bağımsız bölümünün ...'na ait olduğu, davacı ile kat maliki ... arasında yapılan arabuluculuk görüşmelerinin anlaşamama ile sonuçlanması üzerine ... aleyhine husumet yöneltilerek dava açıldığı, kat maliki ... tarafından davalı ... adına davaya cevap dilekçesi verilmiş ise de karar defterine göre davacının çalıştığı taşınmazın yöneticisinin dava dışı Mehmet Salih Uslu olduğu anlaşılmıştır.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896228300)
+
+Somut uyuşmazlıkta davacının, işçilik alacaklarına ilişkin dava şartı arabuluculuk başvurusunda kat maliki ...'nu taraf gösterdiği, arabuluculuk görüşmelerinin davacı ile kat maliki ... arasında yapıldığı ancak davacının konut kapıcısı olarak çalıştığını ileri sürdüğü taşınmazın ... malikinin ... olmadığı, 634 sayılı Kanun kapsamında 33 bağımsız bölümden oluşan söz konusu taşınmazın 15 bağımsız bölümünün ...'na ait olduğu, davacı ile kat maliki ... arasında yapılan arabuluculuk görüşmelerinin anlaşamama ile sonuçlanması üzerine ... aleyhine husumet yöneltilerek dava açıldığı, kat maliki ... tarafından davalı ... adına davaya cevap dilekçesi verilmiş ise de karar defterine göre davacının çalıştığı taşınmazın yöneticisinin dava dışı ... olduğu anlaşılmıştır.
 
 ## Yargıtay 9. HD 2023/279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924250100)
 
 İnceleme konusu uyuşmazlıkta davacı 20.03.2015-31.08.2021 tarihleri arasında davalılara ait işyerinde kamyon şoförü ve nakliye aracı sürücüsü olarak çalıştığını, ... sözleşmesini haklı nedenle feshettiğini ancak kıdem tazminatı alacağının eksik ödendiğini, diğer alacaklarının ise hiç ödenmediğini ileri sürerek fark kıdem tazminatı ile fazla çalışma, yıllık izin, ... bayram ve genel tatil ücreti alacaklarının davalılardan tahsilini talep etmiştir. Davalılar, davacının talep ettiği alacakların ihtiyari arabuluculuk faaliyetine konu edildiğini, yapılan müzakereler sonucunda anlaşmaya varıldığını ve ihtiyari arabuluculuk anlaşma tutanağı düzenlendiğini, anlaşılan konularda dava açılamayacağını savunarak davanın reddini istemiştir.
 
@@ -59,17 +65,23 @@ Belirtilen sebeple somut uyuşmazlıkta; davacıya, anlaşma belgesinin iptali k
 
 ## Yargıtay 9. HD 2023/41 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864619800)
+
 Uyuşmazlık, asıl işveren alt işveren ilişkisinin muvazaalı olup olmadığı ile muvazaanın varlığı hâlinde gerçek işveren tarafından imzalanan toplu ... sözleşmesinden yararlanma koşulları ve talep konusu alacakların hesabına esas alınacak ücret, hesaplama yöntemi, dava türü, zamanaşımı, faiz, yargılama ve arabuluculuk gideri ve vekâlet ücreti noktalarındadır.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) "Dava şartı olarak arabuluculuk" kenar başlıklı 18/A maddesinin on bir ila on dördüncü fıkraları şöyledir:
 
 ## Yargıtay 9. HD 2022/16753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861201900)
+
 Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık; asıl işveren alt işveren ilişkisinin kanuna uygun kurulup kurulmadığı, muvazaaya dayanıp dayanmadığı ile yargılama gideri ve arabuluculuk ücretinin hesaplanması, hükmedilen faiz ve talebe uygun hüküm kurulup kurulmadığı noktalarında toplanmaktadır.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) "Dava şartı olarak arabuluculuk" kenar başlıklı 18/A maddesinin on bir ila on dördüncü fıkraları şöyledir:
 
 ## Yargıtay 9. HD 2022/16745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861249600)
 
 Uyuşmazlık, asıl işveren alt işveren ilişkisinin muvazaalı olup olmadığı ile muvazaanın varlığı hâlinde gerçek işveren tarafından bağıtlanan toplu ... sözleşmesinden yararlanma koşulları ve talep konusu alacakların hesabına esas alınacak ücret ile hesaplama yöntemi, dava türü, zamanaşımı, faiz, yargılama ve arabuluculuk gideri ve vekâlet ücreti noktalarındadır.
 
@@ -79,14 +91,20 @@ Uyuşmazlık, asıl işveren alt işveren ilişkisinin muvazaalı olup olmadığ
 
 ## Yargıtay 9. HD 2022/11572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836479400)
+
 İnceleme konusu uyuşmazlıkta; ... Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulu tarafından işe iade talebi ile açılan davalardan önce başvurulması gereken arabuluculuk aşamasında asıl işveren ile alt işverene karşı birlikte başvuru zorunluluğunun bulunup bulunmadığı noktasındaki çelişkinin giderilmesine dair talep Dairemize iletilmiş ise de, aynı konuya ilişkin talep daha önce ... Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulunun 21.04.2021 tarihli ve 2021/1 Esas 2021/1 Karar sayılı kararı ile Dairemize iletilmiş ve Dairemizin 13.10.2021 tarihli 2021/9540 Esas, 2021/14240 Karar sayılı ilâmı ile “...Asıl işveren-alt işveren ilişkisinin varlığı hâlinde, işe iade talebiyle arabulucuya başvuru dava şartının yerine getirilmesi için asıl işveren ile alt işverene karşı birlikte arabulucuya başvurulmasının zorunlu olduğuna, sadece asıl işveren yahut sadece alt işverene karşı arabulucuya başvurulduktan sonra anlaşma olmadığı için işe iade davası açılması durumunda, arabuluculuk dava şartının yerine getirilmemesi sebebiyle davanın usulden reddi gerektiğine, ..” kesin olarak karar verilmiştir.
 
 ## Yargıtay 9. HD 2022/10408 K.
 
-Diğer taraftan her ne kadar İlk Derece Mahkemesince, zorunlu dava arkadaşlığı dışında dahili davalı adında bir müessese bulunmadığı, husumetin yöneltildiği kişi dışında başka bir kişinin davaya dahlinin mümkün olmadığı gerekçesiyle davanın pasif husumet yokluğundan reddine karar verilmiş ise de; taraf sıfatı bulunmayan Yeniceoba Aile Sağlığı Merkezine husumet yöneltilmesinin temsilcide yanılma mahiyetinde olduğu açıktır. Buna göre davacının Aile Sağlığı Merkezi bünyesindeki çalışmaları yönünden temsilcide yanıldığı ve davalı Sağlık Bakanlığına husumet yöneltilebileceği kabul edilmelidir. Ancak dava dilekçesinin ekinde yer alan arabuluculuk tutanağın aslına göre arabuluculuk görüşmelerine Yeniceoba Aile Sağlığı Merkezini temsilen Dr. Vatan Potuk'un katıldığı ve dosya kapsamında yer alan 09.09.2021 tarihli arabuluculuk son tutanağın da Dr. Vatan Potuk tarafından imzalandığı görülmektedir. 6325 sayılı Kanun ve ilgili Yönetmelik hükümlerine göre idareler arabuluculuk görüşmelerine üst düzey yönetici tarafından belirlenen iki üye ile hukuk birimi amiri veya onun belirleyeceği bir avukat ya da hukuk müşavirinden oluşan komisyon aracılığıyla katılabilirler.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848324600)
+
+Diğer taraftan her ne kadar İlk Derece Mahkemesince, zorunlu dava arkadaşlığı dışında dahili davalı adında bir müessese bulunmadığı, husumetin yöneltildiği kişi dışında başka bir kişinin davaya dahlinin mümkün olmadığı gerekçesiyle davanın pasif husumet yokluğundan reddine karar verilmiş ise de; taraf sıfatı bulunmayan Yeniceoba Aile Sağlığı Merkezine husumet yöneltilmesinin temsilcide yanılma mahiyetinde olduğu açıktır. Buna göre davacının Aile Sağlığı Merkezi bünyesindeki çalışmaları yönünden temsilcide yanıldığı ve davalı Sağlık Bakanlığına husumet yöneltilebileceği kabul edilmelidir. Ancak dava dilekçesinin ekinde yer alan arabuluculuk tutanağın aslına göre arabuluculuk görüşmelerine Yeniceoba Aile Sağlığı Merkezini temsilen Dr. ...'un katıldığı ve dosya kapsamında yer alan 09.09.2021 tarihli arabuluculuk son tutanağın da Dr. ... tarafından imzalandığı görülmektedir. 6325 sayılı Kanun ve ilgili Yönetmelik hükümlerine göre idareler arabuluculuk görüşmelerine üst düzey yönetici tarafından belirlenen iki üye ile hukuk birimi amiri veya onun belirleyeceği bir avukat ya da hukuk müşavirinden oluşan komisyon aracılığıyla katılabilirler.
 Somut olayda ise İdareyi temsilen bir komisyon aracılığıyla arabuluculuk faaliyetinin yürütülmediği açıktır. Dolayısıyla davacının temsilcide yanıldığı ve husumetin Sağlık Bakanlığına yönetilebileceği kabul edilse dahi dosya kapsamında davanın açıldığı tarih itibarıyla Sağlık Bakanlığı aleyhine Kanun'un öngördüğü şekilde, komisyon aracılığıyla yürütülen arabuluculuk faaliyeti sonucunda düzenlenen arabuluculuk son tutanağının bulunmadığı anlaşılmaktadır. Hâl böyle olunca temsilcide yanılma kabul edilerek taraf teşkili sağlansa dahi davanın arabuluculuk dava şartının yokluğu nedeniyle reddi gerekeceği açıktır. Mahkemece davanın bu gerekçe ile usulden reddine karar verilmesi gerekirken pasif husumet yokluğu sebebiyle reddine karar verilmesi hatalıdır.
 
 ## Yargıtay 9. HD 2022/9508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837055600)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 26 ncı maddesi, 369 uncu maddesinin birinci fıkrası ile 371 inci maddesi, 4857 sayılı ... Kanunu'nun 22 ve 34 üncü maddeleri, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu, 7036 sayılı ... Mahkemeleri Kanunu, 6356 sayılı Sendikalar ve Toplu ... Sözleşmesi Kanunu (6356 sayılı Kanun), 6772 sayılı Devlet ve Ona Bağlı Müesseselerde Çalışan İşçilere İlave Tediye Yapılması ve 6452 sayılı Kanunla 6212 sayılı Kanun'un 2 nci maddesinin Kaldırılması Hakkında Kanun hükümleri ile 696 sayılı KHK ile 375 sayılı Kanun Hükmünde Kararname'ye (375 sayılı KHK) eklenen geçici 23 üncü madde.
 
@@ -105,9 +123,13 @@ Talep edilen fark alacaklar, davacı ve ile davalı arasında kadroya geçiş s�
 
 ## Yargıtay 9. HD 2022/8056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792614400)
+
 Yukarıda yazılı uyuşmazlıkla doğrudan ilgili Kanun hükümleri ile dosya kapsamı bir bütün olarak değerlendirildiğinde; arabuluculuk görüşmelerine konu edilen işçilik alacakları bakımından açılan alacak davasında davacı işveren ile dava dışı şirket arasında zorunlu dava arkadaşlığının bulunmadığı, ilk oturum tutanağında davacı şirketin taraf eklenmesine ilişkin beyanı yer almakla birlikte, iptali istenen tutanağın taraflar arasında düzenlenen anlaşmamaya ilişkin son tutanak olduğu, söz konusu tutanakta davacı tarafın diğer dava dışı şirketin taraf eklenmesine ilişkin herhangi bir beyanının da yer almadığı anlaşılmaktadır.
 
 ## Yargıtay 9. HD 2022/7511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793682600)
 
 7036 sayılı Kanun'un 3 üncü maddesi, dava şartı olarak arabuluculuk düzenlemesine ilişkindir. Adı geçen Kanun'un 38 inci maddesine göre ise 3 üncü madde, 01.01.2018 tarihinde yürürlüğe girmiştir. Dolayısıyla 10.07.2017 olan dava tarihi itibarıyla 7036 sayılı Kanun'un dava şartı olarak arabuluculuk hükümleri henüz yürürlüğe girmemiştir. Davacı da dava açmadan önce arabulucuya başvurmuş değildir. Açıklanan sebeplerle; İlk Derece Mahkemesi hükmünün (7) numaralı bendinde "Zorunlu arabuluculuk giderinin UYAP'tan hesaplanamadığı görülmekle bu hususta sarf miktarının belirlenmesi amacıyla Yazı İşleri Müdürlüğünce Arabuluculuk Yazı İşleri Müdürlüğüne müzekkere yazılarak arabuluculuk ücretinin sorulmasına, bildirilen miktarın davalılardan müştereken ve müteselsilen tahsili amacıyla harç tahsil müzekkeresi yazılmasına," karar verilmesi hatalıdır.
 

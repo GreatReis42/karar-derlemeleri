@@ -28,12 +28,18 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2025/4049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180336100)
+
 İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; davanın arabuluculuk dava şartı yokluğu sebebiyle HMK'nın 114 ve 115/2. maddeleri uyarınca usulden reddine karar verilmiştir.
 
 ## Yargıtay 7. HD 2025/3928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178324600)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A hükmünde "dava şartı arabuluculuk" müessesesi düzenlenmiştir. 6100 sayılı Kanun'un 115/2 hükmüne göre arabuluculuk faaliyeti gerçekleştirilmeden davanın açılmış olması hâlinde davanın usulden reddine karar verilmesi gerekmektedir. Bu davadaki arabuluculuk şartı, yargılama esnasında tamamlanması gereken bir müessese olmayıp bu doğrultuda, davacıya dava açıldıktan sonra dava şartının tamamlanması hususunda süre verilmesi doğru değildir. Bu nedenle; kanuni dayanağını 6325 sayılı Kanun'un 18/B-1-(ç) hükmünden alan komşu hakkına yönelik zorunlu dava şartı, 6100 sayılı Kanun'un 115/2 hükmüne göre sonradan tamamlanabilecek usulî bir işlem niteliğinde değildir.
 
 ## Yargıtay 7. HD 2025/2765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169456500)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinde "dava şartı arabuluculuk" müessesesi düzenlenmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 115. maddesinin 2. fıkrasına göre, arabuluculuk faaliyeti gerçekleştirilmeden davanın açılmış olması halinde davanın usulden reddine karar verilmesi gerekmektedir. Bu davadaki şartı, yargılama esnasında tamamlanması gereken bir müessese olmayıp bu doğrultuda, davacıya dava açıldıktan sonra dava şartının tamamlanması hususunda süre verilmesi doğru değildir. Bu nedenle; yasal kaynağını, HUAK'ın 18/B-1-(ç) hükmünden alan komşu hakkına yönelik zorunlu dava şartı, HMK'nın 115. maddesinin 2. fıkrasına göre sonradan tamamlanabilecek usulî bir işlem niteliğinde değildir.

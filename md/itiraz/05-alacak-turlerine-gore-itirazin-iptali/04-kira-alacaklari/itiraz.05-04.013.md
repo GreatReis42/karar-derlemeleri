@@ -32,6 +32,8 @@ Dosyaya toplanan deliller ve tüm dosya kapsamından somut olayda, davalı şirk
 
 ## İstanbul BAM 3. HD 2026/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203076900)
+
 …
 
 ... A.Ş ile 28.03.2011 tarihli kira sözleşmesi ve 11.03.2013 tarihinde ek Sözleşmeyi akdettiği, 28.03.2011 tarihli sözleşme uyarınca ... ... A.Ş hesabına yatırılması gereken 31.03.2014- 30.03.2015 dönemine ait 31.704,43 TL ve 31.03.2015 - 30.03.2016 dönemine ait 29.437,88 TL tutarındaki kira bedellerinin sehven davalı ....A.Ş. hesabına yatırıldığı,Yapılan bu hatanın davacı tarafından 08.06.2017 tarihinde tespit edilmesi üzerine duru- mun davalı tarafa elektronik posta ve telefon yoluyla bildirildiği,ayrıca ihtarname gönderildiği,Davalının iadeden kaçınması nedeniyle davacı tarafından davalı aleyhine İstanbul 12. İcra Müdürlüğü'nün ...
@@ -115,6 +117,8 @@ Dosya kapsamında bulunan belgelerden, davalı tarafça Finansal Kiralama Sözle
 
 ## Ankara BAM 21. HD 2026/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209844700)
+
 Davalı cevap dilekçesinde özetle; takibe konu 180.100,00 TL alacak kapsamında, kendisi tarafından ödenen işletmenin faaliyetlerini gerçekleştirdiği alanın alımı için yapılan ödeme bulunduğunu, tapu kayıtlarında sabit olan 195.000,00 TL'nin bu güne kadar kendisine ödenmediğini, ...
 
 …
@@ -131,6 +135,8 @@ Hal böyle olunca davacı yanın, takibe konu ettiği kira alacağına ilişkin 
 
 ## İstanbul BAM 43. HD 2026/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204490900)
+
 GEREKÇE:Dava, kira sözleşmesinin sonraki dönemleri için ödenen bedelin karşılıksız kalması nedeniyle karşılıksız kalan kısma isabet eden tutarın iadesi istemiyle başlatılan icra takibini vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, kira sözleşmesinin ikince ve üçüncü dönem uygulanmadan sona ermesi nedeniyle bu dönemlere ilişkin olarak ödenen kira bedelinin iadesinin gerekip gerekmediği, faiz ve icra inkar tazminatı noktasındadır.Taraflar arasında 27/10/2010 tarihinde (5+5+2) yıl süreli kira sözleşmesi imzalanmıştır.Kira sözleşmesinin ikinci döneme geçilmeden 27/10/2015 tarihi itibariyle sona erdiği taraflar arasında ihtilaf konusu değildir.Davacı tarafından davalıya 30/10/2015 tarihinde kira sözleşme fesih bedeli açıklamalı 680.975,64 USD(KDV dahil) bedelli fatura ile 30/10/2015 tarihli kira sözleşme fesih bedeli faizi açıklamalı 196.304,16 USD(KDV dahil) bedelli fatura tanzim edilmiştir.Davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul 11.
 İcra Müdürlüğünün ... sayılı takip dosyasında, "kira sözleşmesi, faturalar" sebebine dayalı olarak 680.975,64 USD asıl alacağın, 228.664,04 USD işlemiş faiziyle birlikte tahsili istemiyle 24/10/2016 tarihli takip talebi ile ilamsız icra takibi başlatılmış, takip borçlusunun itirazı üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Taraflar arasında 27/10/2010 tarihinde imzalanan kira sözleşmesinin 7 Maddesinde kiralayanın bizzat veya bağlantılı olduğu gerçek veya tüzel kişiler vasıtasıyla mecurda kurulu akaryakıt istasyonun ...bayiisi olarak fiilen işleticilik faaliyetinde bulunuyorsa her hangi bir sebep göstermeksizin kira dönemlerinin hitamından en az 3 ay öncesinde ikinci veya üçüncü kira dönemine tekabül eden kira süresince sözleşmeye devam iradesini yazılı olarak göstermediği takdirde (...) kiralayanın 2. veya 3. kira dönemine ilişkin kabul iradesini yazılı olarak göstermeyerek ilk beş yıllık veya ikinci beş yıllık kira süresinin hitamında tek taraflı olarak feshetmesi halinde, …
 
@@ -139,6 +145,8 @@ GEREKÇE:Dava, kira sözleşmesinin sonraki dönemleri için ödenen bedelin kar
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202433200)
 
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; finansal kiralama sözleşmesine konu malların aynen iadesi istemine ilişkindir.İlk derece mahkemesi tarafından; davanın kabulüne karar verildiği, davalı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür. Davalı vekilinin istinaf başvurusundaki usule ilişkin itirazında arabuluculuk başvurusunun dava şartı olduğu ve bu şart yerine getirilmeden dava açıldığı savunulmuş ise de 6102 sayılı TTK'nın 5/A maddesi uyarınca; bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar (Değişik ibare:
 7445 - 28.3.2023 / m.31 / m.43/1-a) “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında” dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olarak belirtildiği, somut uyuşmazlık malın iadesi istemine ilişkin olup arabuluculuk dava şartına tâbi olmadığından aksi yöndeki istinaf sebeplerine itibar edilmesi mümkün olmamıştır.Davalı vekilinin esasa ilişkin istinaf sebepleri tetkik edildiğinde; davalı tarafın sözleşme uyarınca ödemesi gereken bedelleri tam ve zamanında ödemediği, davacı tarafın kira bedelinin ödenmemesi üzerine 6361 sayılı Kanun'un 31.md uyarınca Beşiktaş ...Noterliğinin 24/10/2018 tarih ve ..., ..., ..., ..., ..., ...,..., ... ve ... yevmiye numaralı ihtarnameleri ile 3.505.067,81- Euro ve 8.995.802,35- USD ile masraf ve faiz toplamı olan 7.227,91-TL'nin 60 günlük süre içinde ödenmesinin ihtar edildiği, ihtarnamelerin 30/10/2018 tarihinde tebliğ edildiği, ancak borcun süresinde ve eksiksiz şekilde ödenmediği hususunun davacı tarafın usulüne uygun tutulmuş ticari defterleri ile tespit edilmiş olduğu, böylece davacı tarafın sözleşmeyi 6361 sayılı Kanun hükümleri uyarınca feshetmesinin haklı sebebe dayandığı ve 6361 sayılı
@@ -191,6 +199,8 @@ Davacının, geçmişe yönelik mülkiyet tespiti talebinde hukuki yarar bulundu
 Asıl ve birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196121600)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin davalıdan bir kısım alacağının tahsili amacıyla .. .....İcra Müdürlüğü'nün ... Esas sayılı dosyası ile davalı aleyhine icra takibi başlattıklarını, davalının yetki ve takibe itiraz ettiğini, davalının sadece yetki itirazı kabul edilerek dosyanın Kütahya .....İcra Müdürlüğü'nün.... Esas sayılı dosyasına kaydolduğunu, davalı yanın bu icra takibine de itiraz ettiğinden takibin durduğunu, yine müvekkil şirket tarafından davalıdan kalan bakiye alacağının tahsili amacıyla İstanbul ...İcra Müdürlüğü'nün
 

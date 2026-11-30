@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151167500)
+
 …
 
 : Dava; icra takibi nedeniyle borçlu olmadığının tespiti ile ipoteğin fekkine ilişkindir. İlk derece mahkemesince dosyaya toplanan deliller çerçevesinde davanın kabulüne karar verilmiş, taraf vekillerince istinaf yasa yoluna başvurulmuştur. İstinafa konu uyuşmazlık temelde; takip konusu alacağın bulunup bulunmadığı, davalının icra takibi yapmakta kötü niyetli olup olmadığı noktalarındadır. Taraflar arasında 14/09/2015 tarihli "avrupa satış koordinatörlüğü sözleşmesi" ve "broker sözleşmesi" düzenlendiği, davacının davalıya ait bir kısım ürünün yurt dışında pazarlamasını üstlendiği, davacıya ait Didimde bulunan taşınmaz üzerine, davacıya ait ... şirketinin davalı ... Ltd.Şti ne yetkili satıcılık ve cari hesap sözleşmesi kapsamında aldığı ve alacağı ticari emtia, 3. Şahıs lehine taahhüt ve kefalet ve sair her nevi şahsi ticari borç ilişkisi ile alacaklı nezdinde doğmuş ve doğacak borçlarının toplam 170.000 TL ye dek teminat teşkil etmek üzere 19/01/2015 tarihinde 1. Dereceden azami had ipoteği verildiği anlaşılmaktadır.
@@ -36,6 +38,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2025/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134674400)
+
 16\. maddesinde, (a) görevi çerçevesinde hareket eden bir görevli bankanın varsa bir teyit bankası veya amir banka bir ibrazın uygun olmadığını belirlediğinde, ibrazı karşılamayı veya iştira etmeyi reddedebileceği; "Ticari Fatura" başlıklı 18. maddesinde, (a) bir ticari faturanın, (i) lehtar tarafından düzenlenmiş olarak gözükmesi, (ii) akreditif amiri adına düzenlenmesi, (iii) akreditifin para cinsi üzerinden düzenlenmesi ve (iv) imzalanmış olmasının gerekmeyeceği;
 "Belgelerin Geçerliliğine İlişkin Sorumluluk Üstlenilmemesi" başlıklı 34. maddesi, bir bankanın belgelerin şekli, yeterliliği, doğruluğu, gerçek/sahte olup olmadığı veya herhangi bir belgenin hukuki etkisi/sonucu veya bir belgede şarta bağlanan veya o belgeye sonradan eklenen genel veya özel şartlar dolayısıyla hiçbir yükümlülük veya sorumluluk üstlenmediği gibi herhangi bir belgenin temsil ettiği malların, hizmetlerin veya yapılan diğer işlerin mevcut olup olmadığı veya tanımı, miktarı, ağırlığı, kalitesi, durumu, ambalajı, teslimatı ve değerine veya malları gönderenin, taşımacının, navlun komisyoncusunun, alıcının veya malları sigorta edenin veya diğer herhangi bir kişinin iyi niyetine veya eylemine veya ihmallerine, mali durumlarına, icraatına veya ticari itibarına ilişkin olarak hiçbir yükümlülük veya sorumluluk üstlenmeyeceği düzenlenmiştir. Eldeki davada davacı, davalı ... ... Ltd.
 Şti.'nin akreditif kapsamında ibraz ettiği belgelerin uygun olmadığı, belgeler usulüne uygun olmadığından ve hakkın kötüye kullanılması durumu bulunduğundan müvekkilinin borçlu olmadığının tespitine ve akreditif kapsamında ödeme yükümlülüğünün bulunmadığının tespitine karar verilmesini talep etmiştir. Davacı (alıcı) ile davalı ... ...Ltd. Şti. (satıcı) arasında satım sözleşmesi bulunduğu hususunda uyuşmazlık bulunmamaktadır.
@@ -45,6 +49,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusun
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalılar vekillerinin istinaf başvurularının HMK 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144504600)
 
 Dava, taraflar arasındaki taşıma sözleşmesi kapsamında davacının davalıya verdiği ve tahsili için icra takibi başlatılmış çekten dolayı borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -59,6 +65,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 15. HD 2025/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146167000)
+
 Sicil Numaralı mükellefi olduğu, ilgili faturaların kesildiği Haziran 2013 donemi KDV beyannamesinde 57,869,49 TL KDV matrahı beyan ettiği, Eylül 2013 dönemi İçin 512.184,69 TL KDV matrahı beyan ettiği, davalı tarafından beyan edilen tutarların, davacıya düzenlenen fatura tutarlarından fazla olduğu, mükellef işletme defteri tuttuğu için VUK' na göre Ba ve Bs formu verme yükümlülüğü bulunmadığı, beyan ettiği faturaların kime düzenlendiğinin Vergi dairesi kayıtlarından tespitinin mümkün olmadığı, bu durumda davalının başlattığı icra takibindeki alacak miktarlarının kesin olarak tespit edilemeyeceği gerekçesi ile davanın kabulü ile davacının ... sayılı dosyasından borçlu bulunmadığının tespitine karar verilmiştir.Davalı vekili istinaf dilekçesi ile; taraflar arasında eser sözleşmesi imzalandığını, davalının 335.880 TL +%18 kdv bedel karşılığında sözleşme ile belirlenen işleri yapmayı üslendiğini, devam eden süreçte çıkan ek işler ile birlikte davalının ifa yükümlülüğünü eksiksiz yerine getirdiğini, sözleşme bedeli ve KDV' si ile ek işlerle birlikte toplam 458.405,00 TL alacak tahakkuk ettiğni, tarafların bu miktar üzerinde mutabık kaldıklarını, davacının icra dosyası dayanağı toplam
 tutarı 458.405,00 TL olan üç adet faturayı tebliğ aldıktan sonra, defterlerine ve ticari kayıtlarına işlediğini, herhangi bir itirazda bulunmadığını, davacının üslenilen işin eksik yapıldığını iddia etmiş olmasına rağmen, ayıp ihbarında bulunmadığını, başkasına yaptırdığını iddia ettiği eksik işlere ilişkin, ödeme veya başka bir belge sunamadığını, davacının başkasına yaptırdığı ek iş olmadığını, ödediğini beyan ettiği kişilerin kim oldukları davalı ile ne ilişkilerinin olduğunu ispatlayamadığı gibi, ödemeye ilişkin herhangi bir belgede sunmadığını, beyan ettiği miktarların kabul halinde dahi davalının takip miktarı kadar bakiye alacağının kaldığının bilirkişi raporu ile tespit edildiğini,belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur.Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.Davacı iş sahibi, davalı ise yüklenicidir.
 
@@ -71,6 +79,8 @@ Davacı iş sahibi, davalının işi yarım bıraktığını ve 3. Kişilere tam
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;A)1-Davalı vekilinin istinaf talebinin KABULÜNE 2-İSTANBUL 18. ASLİYE TİCARET MAHKEMESİ'nin 01/03/2021 tarih ve 2017/174 Esas, 2021/158 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145703300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Eldeki dosyada olduğu üzere, çeklerin çalındığı ya da kaybolduğu iddiasıyla, faktoring şirketleri aleyhine çek istirdadı davalarının da açıldığı görülmektedir. Aleyhine bu iddialarla dava açılan faktoring şirketinin, dava konusu çek ya da çekleri, FKFFŞK m.
 
@@ -85,6 +95,8 @@ Açıklanan bu gerekçelerle, HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca 
 HÜKÜM:Yukarıda açıklanan gerekçelerle;HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca, davacı tarafından ileri sürülen istinaf nedenleri yerinde görülmemekle birlikte, resen yapılan değerlendirme sonucu ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2025/341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118665900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/12/2024 Tarih ve 2024/888 Esas sayılı ara kararında; ".......Somut davada, ihtiyati tedbir kararının verilmesi için tam bir ispat aranmadığı, dosya kapsamına göre; talep edenin tedbir talebi yönünden dosyaya sunulu bilgi, belge ve delillerden yaklaşık ispata kanaat getirilmiş olup, itiraza konu hususların yargılama safahatında değerlendirilmesi gerektiği ihtiyati tedbirin kaldırılmasını gerektirir bir hususun bulunmadığı anlaşılmakla ihtiyati tedbire itirazın reddine karar verilmiş ve aşağıda yazılı olduğu biçimde hüküm kurulmuştur. ..."gerekçesi ile, '' İHTİYATİ TEDBİRE İTİRAZIN REDDİNE '' karar verilmiş ve karara karşı davalılar vekili tarafından itiraz eden her bir davalı hakkında ayrı ayrı istinaf dilekçesi ile istinaf başvurusunda bulunulmuştur.
 
@@ -102,6 +114,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati tedbire itiraz eden daval
 
 ## İzmir BAM 11. HD 2025/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125235400)
+
 Somut olayda;yerel mahkemece hükme esas alınan kök ve ek bilirkişi raporunda davacı taraf ticari defterlerinde takibe konu 07/03/2018 tarihli 34101 nolu 15.000,00 TL bedelli çekin kayıtlı olmadığı, ancak davalı şirket tarafından düzenlenen fatura bedellerinin davacı tarafından icra takip tarihinden sonra tahsilat makbuzları ve araç satışı ile ödendiğinin belirtildiği gerekçesiyle davacının davasının kabulüne, Menderes İcra Dairesinin 2018/270 Esas sayılı takip dosyasında takibe dayanak ...bank Fevzipaşa Şubesine ait keşide tarihi 07/03/2018, keşide yeri İzmir, keşidecisi ..., alacaklısı ...
 A.Ş olan 0341101 seri nolu 15.000,00 TL bedelli çek nedeniyle icra takibi kapsamında davacının davalıya borçlu olmadığının tespitine karar verilmiş ise de, takip tarihinden sonra davacı borçlu tarafından ödemenin çek hamiline yapılarak takip konusu çekin geri alınması gerektiği, zira kambiyo senedi niteliğindeki çekin illetten mücerret olup, şahsi defilerin hamile karşı ileri sürülemeyeceği, davacının kendisinden sonraki cirantaya aralarındaki temel ilişki nedeniyle yaptığı ödeme iddiasını çeki elinde bulunduran hamile karşı ileri sürülemeyeceği, çekin davalı bankada bulunmasının kendisinin alacaklı olduğuna karine teşkil ettiği, dolayısıyla çek bedelini hamil yerine cirantaya yapan davacının ödemesinin usulsüz bir ödeme olup, hamil konumundaki davalı bankaya karşı ileri sürülemeyeceği, bu itibarla davalı banka vekilinin istinaf itirazının haklı ve yerinde olduğu, ancak iş bu hususun da yeniden yargılama yapılmasını gerektirmediği değerlendirilerek, HMK'nun 355. maddesi uyarınca istinaf nedenleriyle sınırlı olarak yapılan inceleme sonucunda HMK'nun 353/1-b.2 maddesi gereğince ilk derece mahkemesi kararının kaldırılarak esas hakkında yeniden karar verilmesi gerekmiştir.
 
@@ -110,6 +124,8 @@ A.Ş olan 0341101 seri nolu 15.000,00 TL bedelli çek nedeniyle icra takibi kaps
 Davalı ...bankası aleyhine açılan davanın reddine …
 
 ## İstanbul BAM 3. HD 2025/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119126400)
 
 Akabinde kesinleşmiş mahkeme ilamı doğrultusunda iptaline karar verilen fatura müvekkil şirket tarafından ilama uygun olarak revize edilmiş ve davalının borçlu olduğu tespit edilen tutar olan 189.497,16- TL asıl alacak ile 271.039,05-TL Miktarı için icra takibi yapılmıştır. Ancak yukarıda da izah edildiği üzere; kesinleşen mahkeme ilamı ile borçluluğu sabit olan fatura borcuna dair yapmış olduğumuz icra takibine davalı tarafın haksız ve kötü niyetli olarak itiraz etmesi üzerine takip durmuştur. Mahkemece feragate yanlış anlam yüklenmiştir. Mahkeme feragate davayı geri alma anlamında vazgeçme olarak kabul etmiştir. Halbuki Feragat sadece şekli anlamda davayı sona erdirme değil aynı zamanda feragat maddi hukuka dair sonuç doğuran kişinin ileri sürdüğü haktan vazgeçtiğini belirten bir işlemdir.
 Nitekim itirazın iptali davamızla aynı alacak için açılan menfi tespit davasında Yargıtay 3 HD 2019/4523 E 2020/1599 K. sayılı ekli ilamı ile şu şekilde karar vermiştir."Somut olayda; davacının dava konusu fatura bedeline ilişkin davalı şirket nezdindeki itirazı üzerine 234.446,00 TL olan fatura bedeli 209.605,90 TL olarak düzeltilmiş, bu durum üzerine davacı 16.06.2015 havale tarihli ıslah dilekçesi ile alacağın belirsiz alacak haline geldiği gerekçesiyle dava miktarının şimdilik 20.000,00 TL kısmının menfi tespiti ile 20.000,00 TL üzerinden yatırılacak teminat karşılığında ihtiyati tedbir kararının devamına karar verilmesini talep etmiştir. 6100 sayılı HMK'nun 176/1. maddesine göre, "taraflardan her biri yapmış olduğu usul işlemlerini kısmen veya tamamen ıslah edebilir." Eldeki davada davacının talebi, bir usul işlemi olmayıp maddi hukuka taalluk eden kısmi feragattir. " ,Bu bozma kararına göre verilen karar kesinleşerek aynı alacak konusunda kesin hüküm ve kesin delil oluşmuştur. Kaldı ki; 23.01.2023 tarihli bilirkişi raporu alacağımızı ayrıca tespit etmiştir HMK m.
@@ -135,6 +151,8 @@ Asliye Ticaret Mahkemesinde...Esas sayılı dava dosyasıyla, eldeki dava aynı 
 2-6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince Antalya 2. Asliye Ticaret Mahkemesi'nin 01/10/2024 tarih ve ... Esas..Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116208300)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın kabulü ile; İstanbul Anadolu ... İcra Müdürlüğünün ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134735300)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ... isimli internet sitesi finans piyasasında aracılık hizmeti verdikleri yönünde reklam yapıp müşteri çektiklerini, müvekkilin de kendisi ile konuşan firma yetkilisi ile görüştüğünü, şahıslara inanıp işlem yapmaya başladığını, finans piyasalarında işlem yapan şirketler sermaye piyasası kurulundan izin alarak faaliyette bulunduklarını, ancak bu şahısların herhangi bir izin almadan topladıkları para ile hiç bir işlem yapmadıklarını, müvekkilini sanki işlem yapıyormuş gibi dolandırdıklarını, müvekkilinin belirtilen yasa dışı ... firmasına işlem yapmak üzere IBAN istediğini, ilgili firmanın davalı ...'a ait olan ... İnşaat Sanayi ve Ticaret Ltd. Şti IBAN hesabını paylaşarak bu hesaba 10.000,00-TL para gönderdiğini, sonrasında şahısların ortadan kaybolarak müvekkilinin telefonlarını engellendiğini, müvekkilinin dolandırıldığını anlayarak ...
 
 …
@@ -70,6 +72,8 @@ Davacı tarafından dosya kapsamına sunulan 11/07/2024 tarihli dilekçede; "Yuk
 
 ## Sakarya BAM 7. HD 2025/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129278800)
+
 Davalı vekili cevap dilekçesinde özetle; Davacının işbu davayı açmakta hukuki yararı bulunmadığından dava şartı yokluğundan davanın reddine karar verilmesi gerektiğini, davacı tarafın takip açılış tarihi itibariyle şirkete olan sermaye borcunu ödeyip ödemediğinin taraflarınca bilinmediğinden davacının söz konusu takipte borçlu olarak gösterildiğini, zira sermaye koyma borcunu ödemeyen ortak taahhüt ettiği sermaye oranında üçüncü kişilere karşı şahsen sorumludur, Sermaye taahhüdünün yerine getirilmemesi ile ilgili olarak yönetim kurulu üyelerinin, yöneticilerin ve tasfiye memurlarının sorumluluklarının bulunduğunu, bu kişilerin, kanundan ve esas sözleşmeden doğan yükümlülüklerini kusurlarıyla ihlâl ettikleri takdirde, hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumlu olduklarını, (TTK Md: 553/1) bununla birlikte davacı tarafın müvekkili şirkete şahsen borçlu olup taraf ticari defterleri ile dava dışı Sanlı Nak.
 
 …
@@ -92,6 +96,8 @@ Yukarıda açıklandığı üzere 2004 sayılı yasanın 72.maddesi gereği bor�
 
 ## İstanbul BAM 44. HD 2025/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132733500)
+
 Şti'ye reddiyat yapıldığı dosya kapsamından sabittir.Davalı istinafında davacı tarafından arabuluculuğa başvurulmadığı davanın dava şartı yokluğundan usulden reddine karar verilmesi gerektiği ileri sürülmüştür.7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı TTK'ya eklenen dava şartı olarak arabuluculuk başlıklı 5/A maddesinde; "(1) Bu kanunun 4'üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi getirilmiştir. 28/3/2023 tarihli ve 7445 sayılı Kanunun 31 inci maddesiyle bu fıkrada yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir. 7445 Kanunun Geçici 1.maddesine göre;
 6102 sayılı Kanunun 5/A maddesinin birinci fıkrası ile 7036 sayılı Kanunun 3 üncü maddesinin birinci fıkrasına eklenen menfi tespit ve istirdat davaları hakkındaki hüküm, 01/09/2023 tarihinde ve sonrasında açılacak davalar hakkında uygulanacağı belirtiltiği, dava tarihi 23/02/2022 tarihi olduğu, ara buluculuğa başvurulmasının zorunlu olmadığı anlaşılmakla davalının bu istinaf sebebi yerinde görülmemiştir.
 
@@ -100,6 +106,8 @@ Yukarıda açıklandığı üzere 2004 sayılı yasanın 72.maddesi gereği bor�
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 04/07/2022 tarih ve 2022/202 E., 2022/561 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137514300)
 
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili aleyhine Ankara Batı İcra Müdürlüğünün 2022/57753 Esas sayılı dosyası üzerinden kambiyo takibi ve 2022/57752 Esas sayılı dosyası üzerinden ipoteğin paraya çevrilmesi yoluyla icra takibi başlattığını, davalının tefecilik eylemleri kapsamında müvekkilinin oğluna toplam 450.500,00 TL para gönderdiğini, gönderilen para karşılığında baskı uygulayarak teminat talep ettiğini, müvekkilinin baskılar nedeniyle takibe konu senedi ve ipoteği verdiğini, alınan paranın fazlasıyla ödenmesine rağmen davalının belirtilen icra takiplerini başlattığını, davalının tefecilik suçundan yargılandığını ve mahkum edildiğini belirterek müvekkilinin takipler nedeniyle borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -135,6 +143,8 @@ Bunun yanında, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na 
 
 ## İstanbul BAM 16. HD 2025/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115929100)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda, davanın mahkemenin 2024/363 E. sayılı dosyasında devam eder iken 03/10/2024 tarihli celsesinin verilen 2 no'lu ara karar ile tefrik edilerek 2024/720 esas numarasına kaydedildiğini, davacı vekiline tefrik öncesi 2023-363 E. dava açılmadan önce arabulucuya başvurup anlaşamama tutanağının aslının veya onaylı örneğinin mahkemeye sunmak üzere 24/05/2024 tarihli tensip tutanağı ile 1 haftalık kesin süre verilmesine rağmen, tanınan süre içerisinde arabuluculuk son tutanağının sunulmadığı, 6102 sayılı kanunun 5/a maddesinin birinci fıkrasında yer alan paranın ödenmesi amaçlı ve tazminat talebi hakkında ibaresi para olan olarak tazminat, itirazın iptali, menfi tespit ve istirdat davaları şeklinde değiştirildiği, davanın 21/05/2024 tarihinde açıldığı, dava açıldığı tarih itibari ile arabuluculuğa başvurmanın zorunlu olduğu buna rağmen davacı tarafça belirtilen yükümlülüğün yerine getirilmeden davanın açılmış olduğu gerekçesiyle, davanın dava şartı yokluğundan reddine karar verilmiştir.
 
 …
@@ -148,6 +158,8 @@ Davacı vekili tarafından, verilen kesin süre içinde davacı ..Ltd.Şti ile d
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf isteminin kabulüne, 2-İstanbul 10.Asliye Ticaret Mahkemesinin 07/10/2024 gün ve 2024/720-581 E-K sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Tekirdağ BAM 4. HD 2025/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123777200)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -164,6 +176,8 @@ Mahkemece 11/09/2024 tarihli celsede davacı yani itirazın iptali davası konus
 TTK'nin 5/A maddesinde belirtilen uyuşmazlıklar hakkında tarafların serbestçe tasarruf etme imkanına sahip olduğu gözetilerek bu uyuşmazlıkları bir alternatif çözüm yöntemi olarak arabuluculuk yoluyla çözmeyi amaçladığı, bu şekilde daha az zaman, daha az emel ve masrafla alacağın tahsili amacına ve tarafların alacak miktarı üzerinde serbestçe anlaşabilmelerine ve tasarrufta bulunabilmelerine imkân sağlamak istediği gözetildiğinde, ticari dava niteliğindeki itirazın iptali davalarının zorunlu arabuluculuğa tabi olacağı kuşkusuzdur ( Yargıtay 23. HD'nin 04/12/2020 tarih ve E.2020/1943, K.2020/4052 sayılı kararı da bu yöndedir.)
 
 ## Diyarbakır BAM 6. HD 2025/143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109133800)
 
 Davacı vekili; taraflar arasında yüklü miktarda hırdavat malzemesi alımı için anlaşma yapıldığını, bunun karşılığında müvekkili tarafından davalıya çek verildiğini, davalının edimini peşinen gerçekleştirecek olmasına rağmen anlaşılan ürünlerden yalnızca çok düşük bir miktarı gönderdiğini, müvekkilinin defalarca kendisinin çek verdiğini, ürünlerin tamamının ivedilikle gönderilmesini talep etmesine rağmen davalının ürünlerin tamamını göndermediğini, esasen müvekkili tarafından şimdiye kadar ödenen toplam 572.000,00 TL'nin karşılığının dahi gönderilmediğini, vadesi gelmeyen çeklerin toplamının 1.550.000,00 TL olduğunu, müvekkilinin ödediği çeklerin karşılığı olan malları dahi almadığını beyan ederek taraflar arasındaki satış sözleşmesine istinaden davalı tarafından gönderilmesi gereken ürünlerin gönderilmemesi nedeniyle sözleşmenin feshi, müvekkilinin daha fazla mağdur olmaması amacıyla ....Bank'a ait .... seri numaralı ..... vade tarihli çek ile aynı bankaya ait ... seri numaralı... vade tarihli çekler ile Ziraat Bankasına ait .... seri numaralı ....vade tarihli çek ile aynı bankaya ait ... seri numaralı .... vade tarihli çeklerin bedelsiz kaldığının tespiti ile müvekkiline iadesine
 karar verilmesini talep etmiştir.
@@ -185,6 +199,8 @@ Yukarıda anılan ilke ve esaslar çerçevesinde yapılan değerlendirmede; 7445
 
 ## İstanbul BAM 43. HD 2025/23 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110764700)
+
 …
 
 :Talep, derdest İİK'nın 72 maddesine dayanılarak açılan menfi tespit davasında ihtiyati tedbir yolu ile icra takiplerinin durdurulması istemidir. İlk derece mahkemesince icra takibinden sonra menfi tespit davası açılmış olduğu, İİK 72/3 maddesi gereği takibin durdurulmasına karar verilemeyeceği gerekçesiyle talebin reddine karar verilmiş, karara karşı davacı vekilince istinaf isteminde bulunulmuştur. Davalılardan ... Ltd. Şti. tarafından davalı hakkında İstanbul Anadolu ... İcra müdürlüğünün ... Esas dosyası ile 2 adet çeke dayalı olarak ferileriyle birilikte 917.711,83 TL alacağın tahsili için 18/04/2024 tarihinde kambiyo senetlerine özgü haciz yolu ile takip başlatılmıştır. Yine aynı alacaklı tarafından borçlu hakkında İstanbul Anadolu ... İcra müdürlüğünün ... Esas dosyası ile 5 adet çeke dayalı olarak ferileriyle birilikte 2.456.899,31 TL alacağın tahsili için 10/05/2024 tarihinde kambiyo senetlerine özgü haciz yolu ile takip başlatılmıştır. Davalı tarafça İstanbul Anadolu Arabuluculuk Bürosuna 26/04/2024 tarihinde davalı ... Ltd. Şti taraf gösterilerek başvurulmuştur. Başvuruda İstanbul Anadolu ... İcra müdürlüğünün ...
@@ -199,12 +215,16 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati tedbir talep eden davacı 
 
 ## İstanbul BAM 3. HD 2024/3229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091487500)
+
 Fatih/İST. '' adresindeki işyerinde kullanılan elektriğe yönelik davalı tarafça tahakkuk ettirilen, davaya konu 18/10/2024 son ödeme tarihli toplam 2.007.231,34 TL fatura bedeline ilişkin yapılacak icra takibinin durdurulması (takip başlatılmaması ve başlatılmış ise durdurulması yönünde) ihtiyati tedbir tesis edilmesi yönündeki talebimizin reddine dair yerel mahkeme kararının kaldırılması ve talebimiz gibi karar verilmesini talep ve istinaf etmiştir. Uyuşmazlık, kaçak tahakkuk nedeniyle elektriğin kesilmemesi ve takip başlatılmaması için ihtiyati tedbir talebine ilişkindir.İstinafa gelen uyuşmazlık, talep edenin menfi tespit davası açmadan önce ihtiyati tedbir yoluyla takibin durdurulmasını talep edip edemeyeceği noktasındadır. 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu (HMK)'nın 389/1. Maddesi, "mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir" şeklindedir.
 İİK'nun Menfi Tesbit ve istirdat davaları başlıklı 72.maddesinde:"Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir. İcra takibinden önce açılan menfi tesbit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir.İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." hükmüne yer verilmiştir.İİK 72. Madde menfi tespit davalarında ihtiyati tedbir ile ilgili özel düzenleme olup davanın takipten önce veya sonra açılması, verilecek tedbirin şekli yönünden değişikliğe yol açmaktadır.
 
 Buna göre talep eden hakkında kaçak tahakkuku yapılmış olduğu, tarafların tacir olup olmadığının bu aşamada araştırılmadığı, davanın ticari dava olması nedeniyle menfi tespit davasından önce arabuluculuğa başvurmanın dava şartı olarak düzenlendiği, bu halde de talep edenin tahakkuk tarihinden sonra arabuluculuk süreci içinde hakkında takip başlatılabileceği anlaşılmakla mahkemece elektriğin kesilmemesi yönündeki tedbir yanında takip başlatılmaması yönündeki tedbir talebinin de kabulüne karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesi isabetli değildir.Açıklanan nedenlerle, talep edenin istinaf başvurusunun kabulüne, HMK 353/1-b-2 md gereğince ilk derece mahkeme kararının kaldırılarak yeniden talep hakkında hakkında aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## Erzurum BAM 3. HD 2024/1663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083779900)
 
 Davalı cevap dilekçesi sunmamıştır.
 

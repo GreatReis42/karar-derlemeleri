@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2021/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658638900)
+
 Davacı vekili özetle; müvekkili tarafından başlatılan ......./...... sayılı takibin davalının icra dairesinin yetkisine ve borca itirazı sonucu durduğunu, takibin dayanağı fatura ve cari hesap ekstresi gereğince davalının 15.050 TL borçlu olduğunu, malın davalıya teslim edildiğini, para alacağına ilişkin takipte alacaklının yerleşim yeri icra dairesinde de takip yapılabileceğini öne sürerek itirazın iptaliyle takibin devamına ve icra inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili özetle; müvekkilinin yerleşim yerini Maltepe/İstanbul olduğundan İstanbul Anadolu Mahkemesinin yetkili olduğunu, takibin de yetkisiz icra dairesinde yapıldığını, davacı tarafından düzenlenen faturalara konu malların teslim edilmediğini, davacı tarafça teslime ilişkin sevk irsaliyesi sunulmadığını, faturadaki imzanın müvekkili çalışanına ait olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -82,6 +84,8 @@ yapılarak giderilemeyeceğini rapor ettiği, davalı tarafından ibraz edilen .
 
 ## İzmir BAM 14. HD 2021/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640642800)
+
 Davacı avukatı tarafından verilen dava dilekçesinde özetle; Davalı şirketin müteahhitlik işleri ve bina yapım alım satımı işleri ile uğraştığını, müvekkili şirketin ise davalı şirketin yaptığı binaların yalıtımı ve su yalıtımı işlerini yaptığını müvekkili şirketin muhtalif bedellerde yapılan işlerin karşılığı olarak fatura kestiğini ve davalı şirkete teslim ettiğini davalı şirketin kısmi ödemelerde bulunduğunu ancak bakiye alacağı ödemediğini, müvekkili şirket tarafından yalıtım işlerinin malzeme ve işcilik hizmetlerinden kaynaklanan alacağı için İzmir 28.
 
 …
@@ -128,6 +132,8 @@ Bu yasal koşullar yanında, takibe konu alacağın likit olması da zorunludur.
 Somut olayda taraflar arasındaki eser sözleşmesi ilişkisi sabit olmakla davacı yüklenicinin talep ettiği eksik iş bedeli ve cezai şart alacağı ile davalının iş bedeline yönelik itirazın iptali davasında tarafların alacakların var olup olmadığı, bundan mahsup edilebilecek taleplerin olup olmayacağı yargılamayı gerektireceğinden inkar tazminatı talebinin reddine karar verilmesi gerekir.
 
 ## İstanbul BAM 43. HD 2021/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649417900)
 
 İLK DERECE MAHKEMESİ KARARI:
 İlk derece mahkemesince yapılan yargılama sonucunda, taraflar arasında davacının davalıya sattığı araca ilişkin olarak motor silindir hacmi 2000 cm3'ü geçen araçlar için hesaplanan vergi ile 2003/6257 sayılı Bakanlar Kurulu Kararı ile belirtilen oranlarda hesaplanan vergi arasındaki farkın borçlu davalı şirketten alınmasına ilişkin Taahhütname akdedilmiş olup davacı delil olarak bildirdiği Taahhütnameye dayanarak davalıya sattığı araca ilişkin olarak, bakanlar kurulu kararına göre belirlenen özel tüketim vergisi oranı ile satış tarihinde tahsil edilen özel tüketim vergisi oranı arasındaki farktan kaynaklanan alacağını talep ettiği, davalı tarafça Taahhütnamedeki imzaya itiraz edildiği, dosyaya sunulan davalı şirket yetkilisinin imza sirkülerindeki imza ile Taahhütnamedeki imzanın birbirleri ile uyuşmadığı gözlemlenmekle öncelikle Taahhütnamede yer alan imzanın davalı yetkilisine ait olup olmadığının tespit edilmesi gerektiği, taahhütnamedeki imzanın incelenmesi yönünden grafolog bilirkişiden rapor aldırılmasına karar verildiği, Alım Satım Sözleşmesi ve Taahhütname aslının dosyaya sunulması hususunda taraf vekillerine iki haftalık süre verildiği, verilen kesin süre içerisinde belge

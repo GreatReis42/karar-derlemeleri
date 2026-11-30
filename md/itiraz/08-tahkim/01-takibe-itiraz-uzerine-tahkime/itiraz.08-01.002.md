@@ -75,6 +75,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. HD 2026/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203558400)
+
 Davacı vekili dava dilekçesinde; kullanım hakkı davacıya ait ...alanının, davalılar tarafından ihalesi alınan ...r Su Ürünleri Hal Dolgu Alanı Tahkimatı ve Balıkçı Barınağı işi kapsamındaki malzemenin deniz yoluyla naklinin sağlanması için kendilerine yapılan başvuru sonucu, davalıların davacıya ait bahse konu alanı kullanmaları karşılığı ...
 
 …
@@ -95,6 +97,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 11. HD 2026/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203542700)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 18.11.2013 tarihli,...Enerji...Ltd. Şti.'nin ortaklığının giderilmesi ve tasfiyesine ilişkin protokol imzalandığını, müvekkilinin protokolün tarafların hak ve yükümlülüklerini düzenleyen maddesindeki hisse devri yükümlülüğünü yerine getirdiğini, davalının ise ödemekle yükümlü olduğu 1.800.000,00 TL'nin ilk 4 taksitini ödemek dışında yükümlülüğünü yerine getirmediğini, müvekkilinin 16.04.2015 tarihli ihtarnamesi ile davalının temerrüde düştüğünü, sözleşmedeki tahkim şartının geçersiz hale geldiğini, davalı hakkında başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek itirazın iptaline, icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -109,6 +113,8 @@ Dosyadaki yazılara, Bölge Adliye Mahkemesince 6100 sayılı Hukuk Muhakemeleri
 V. SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2025/13647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188859800)
 
 Davacı vekili dava dilekçesinde; 23.12.2021 tarihinde davacının sevk ve idaresindeki kamyonet ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik belirsiz alacak olarak 15.005,00 TL sürekli iş göremezlik tazminatı, 70,00 TL geçici iş göremezlik tazminatı ve 25,00 TL geçici bakıcı gideri tazminatı olmak üzere toplam 15.100,00 TL tazminatın kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini toplam 430.000,00 TL’ye yükseltmiştir.
 
@@ -127,6 +133,8 @@ Yukarıda (2), (3), (4) ve (5) numaralı bentlerde açıklanan nedenlerle daval�
 
 ## Yargıtay 3. HD 2025/5155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195920400)
+
 Davalı vekili; rücu talebinin 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 591. maddesine aykırı olduğunu davacının yersiz olarak İtalyan makamlarına ödediği miktarı müvekkilinden isteyemeyeceğini, müvekkilinin her türlü yasal yükümlülüğünü yerine getirdiğini, geçici ithal edilen eşyayı eksiksiz ve aynen .. gümrüğünün onayıyla yurda soktuğunu, davacının .. gümrüğünün haksız tahakkukuna karşı herhangi bir itirazda bulunmadan veya yasal yollara başvurmadan sadece kefil kuruluş olması nedeniyle ödeme yaptığını, oysa kefilin bütün def'ileri alacaklıya karşı ileri sürmek zorunda olduğunu, kefilin bu def'ileri bildiğini veya bilmesi gerektiğini ispat eden asıl borçlunun bu defiler ileri sürülmüş olsaydı ödemeden kurtulacağı ölçüde rücu hakkını kaybedeceğini, davacının da malın süresi içinde yurda sokulduğunu bildiği halde itiraz etmediğini, dolayısıyla rücu talep edemeyeceğini savunarak, davanın reddini istemiştir …
 
 …
@@ -138,6 +146,8 @@ Davalı vekili; rücu talebinin 6098 sayılı Türk Borçlar Kanunu'nun (6098 sa
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180826700)
 
 Davacı vekili; müvekkilinin davalı ...’ın vekili olarak takip ettiği tahkim davasında verilen Hakem Kurulu Kararına istinaden hükmedilen alacak kalemlerinin tahsili için diğer davalı şirket aleyhine İstanbul 32. İcra Müdürlüğünün 2014/9737 E. sayılı dosyası ile ilamlı icra takibi başlattığını, icra emrinin diğer davalı şirkete gönderilmesi üzerine davalı ...'ın başka bir vekille anlaşarak kendisini azlettiğini, ayrıca icra dosyasından da her iki tarafın sulh olmaları nedeni ile feragat ettiğini, yapılan azlin haksız olması nedeniyle vekalet ücretlerinin tahsili amacıyla davalılar aleyhine .. 21.
 
@@ -154,6 +164,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; dosya ka
 Davacı vekili; Mahkemece, davalı .. İnşaatında talep edilen alacak kalemlerinden müştereken ve müteselsilen sorumlu olması gerektiğini, davalı ... bakımından Mahkemece, tahkim yargılamasından kaynaklı olarak; 84.433,11 TL hakem yargılaması vekalet ücreti, 19.268,94 TL icra dosyası vekalet ücreti ile 14.261,10 TL işlemiş faiz toplamı 117.963,15 TL için itirazın iptaline karar verilmesi gerekirken …
 
 ## Yargıtay 6. HD 2025/3478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182185300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen Ortak Transit Sistemi Sözleşmesi kapsamında davalının taşıyıcı müvekkiline ücreti mukabilinde kendi sisteminde üzerinden Ortak Transit Sistemini kullanmasına izin verdiğini, müvekkilinin dava dışı gönderici ile taşıma anlaşması yaptığını, emtiaları belirlenen şart ve koşullarda İspanya’daki alıcısına teslim ettiğini, davalının dava dışı İspanya Gümrük Müdürlüğü’ne yaptığı ödemelerden müvekkiline husumet yöneltilemeyeceğini, taşıyıcı müvekkilinin gümrük işlemlerini yapmadığını bu işlemlerin gönderici ve alıcı tarafından yapıldığını, hakem kurulu kararının kamu düzenine aykırı olduğunu, tahkim davasına konu talebin zamanaşımına uğradığını, itirazın iptali davasının tahkim yargılamasına konu edilemeyeceğini, itirazın iptali olarak açılan davada talep sonucunun değiştirilmesinin mümkün olmadığını, davalı hakkında kötüniyet tazminatına hükmedilmesi gerekirken reddedilmesinin hatalı olduğunu, bilirkişi raporunda yapılan hesaplamalarda hatalar yapıldığını, davalının sigorta şirketinden tüm zararını tazmin etmesine rağmen aynı bedelleri hakkı olmamasına rağmen mükerrer olarak talep ettiğini ileri sürerek; ....
 
@@ -172,6 +184,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 11. HD 2025/3436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166211100)
+
 İlk Derece Mahkemesince 09.07.2021 tarihli ek karar ile tamamlama talebinin kısmen kabulü ile Mahkemenin 2011/233 E., 2021/8 K. sayılı ve 12.01.2021 tarihli gerekçeli kararına "19-Birleşen Kadıköy 2. Asliye Ticaret Mahkemesi'nin 2012/170 Esas ve 2012/874 karar sayılı dosyasında karşı davada peşin yatırılan karar ve ilam harcı 2.167.958,75 TL'nin davalı ... .
 
 …
@@ -183,6 +197,8 @@ Karşı davada her ne kadar sözleşmeler arasında bağlantı var ise de; tahki
 SONUÇ:Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle asıl davada davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/3024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147082900)
 
 Davacı vekili dava dilekçesinde; dava konusu hakem heyeti karanının açıkça hukuka aykırı olduğunu, ipotek veren 3. kişi ...İnş. Tur. San. ve Tic.
 
@@ -202,6 +218,8 @@ V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 3. HD 2025/2605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158063300)
+
 Davacı vekili; taraflar arasında yapılan 26.12.2013 tarihli sözleşme gereğince davacı avukatın davalıların taraf olduğu ... - ... Metro hattı ihalesine ilişkin ... Büyükşehir Belediyesi Başkanlığı aleyhine yürütülen Milletlerarası Tahkim dosyasında vekil olarak yer aldığını, tahkim dosyasının başarı ile sonuçlandığını, davalılar lehine 33.791.730,66 Euro bedelin, ...
 
 …
@@ -219,6 +237,8 @@ Asliye Hukuk Mahkemesinin 2022/176 E. sayılı dosyası üzerinden dava açıld�
 
 ## Yargıtay 6. HD 2025/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157569200)
+
 1\.
 
 …
@@ -230,6 +250,8 @@ Asliye Hukuk Mahkemesinin 2022/176 E. sayılı dosyası üzerinden dava açıld�
 Yukarıda (7) no'lu bentte yazılı sebeplerle temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/1795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136981800)
 
 Davalı vekili cevap dilekçesinde; davacının sözleşmeden doğan hisse bedelini ödeme yükümlülüğünü yerine getirmemesi nedeniyle icra takibi başlattıklarını, itiraz üzerine de haklı olarak hakemde dava açtıklarını, müvekkilinin bakiye 2.400.000,00 TL alacağının kaldığını, bu paranın ödenmesini karşı tarafa ihtar etmelerine rağmen sonuç alınamaması üzere davaya konu icra takibinin başlatıldığını, karşı tarafın bu takibe haksız olarak itiraz ettiğini, iş bu iptal davasına konu tahkim yargılaması sonucunda verilen hakem kararıyla itirazın iptaline hükmedildiğini, müvekkilinin karşı tarafa herhangi bir taşınmaz değil, şirket hissesi sattığını, şirket hisselerinin şirkete ait aktif ve pasiflerle devredilmiş olduğunu, bu nedenle bodrumdaki villalar ile ilgili gizli ayıp iddialarının müvekkiline karşı ileri sürülemeyeceğini, üç yılı aşkın süredir müvekkilinin alacağının ödenmediğini, aynı sözleşme uyarınca hisse devreden diğer hissedarlar tarafından ... aleyhine ilamsız icra takipleri yapıldığını, bu takiplere itiraz üzerine İSTAC nezdinde itirazın iptali davasının açıldığını, o davada da hakem heyetince tıpkı eldeki davada olduğu gibi itirazın iptali ile takibin devamına hükmedildiğini,
 kararın derecattan geçerek onandığını, hakem heyetinin itirazın iptali davası bakımından yetkisinin bulunduğunun yerleşik Yargıtay içtihatlarıyla ve öğretide benimsendiğini, bu yöne ilişkin iptal talebinin de haksız olduğunu savunarak davanın reddini istemiştir.

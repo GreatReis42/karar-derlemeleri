@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971514800)
+
 …
 
 :Asıl ve birleşen dava, gemi ve deniz alacaklarının tahsili istemiyle başlatılan icra takiplerine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, davalı gemi malikinin takip konusu alacaklardan sorumlu olup olmadığı noktasındadır. Alacağı temlik eden dava dışı .... İle 12 adet gemi maliki/donatınına atfen 14/04/2016 tarihinde "Borcun Yeniden Yapılandırılması Sözleşmesi" imzalanmıştır. Dava dışı temlik eden ... İle davacı temlik alan ... Limited Şirketi arasında 27/01/2017 tarihinde imzalanan "Temlikname" ile 14/04/2016 tarihli "Borcun Yeniden Yapılandırılması Sözleşmesi"nden doğan tüm alacaklar davacıya temlik edilmiştir.Daha sonra davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul .... İcra Müdürlüğü'nün ...
@@ -37,6 +39,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 53. HD 2023/1102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970857400)
+
 Maddesine göre sözleşmenin konusunun; davalı işverene ait otelde faaliyete geçecek gece klübü ve restaurant bölümünde kullanılmak üzere ses, ışık, konferans, video projektör sistemlerine ait malzemelerin temini ve montajı işi olduğu, sözleşme ekinde ise bu işlerde kullanılacak malzemelerin cins, marka, model ve birim fiyatlarının belirtildiği, gerek sözleşme içeriğinden ve gerekse de ekindeki listeden ses izolasyonunun yapılması işinin anılan sözleşme ile davacıya verilmediği anlaşılmakta ise de; hem işin doğası gereği ses izolasyonu işinin de davacı tarafça üstlenilmesi gerektiği; hem de, dosyada mevcut bilirkişi raporları ile de sabit olduğu üzere, ses izolasyonu işinin davacı tarafça yapıldığı, ancak bu işlerin eksik ve ayıplı olarak yerine getirildiği, bu hali ile davacı tarafça ses izolasyonuna ilişkin olarak iş bedeli talep edilemeyeceği, ancak eldeki davanın itirazın iptali davası olduğu, itirazın iptali davalarının icra takibi ile sıkı sıkıya bağlı olduğu, takibe konu alacak kalemleri haricindeki alacak miktarlarının dava konusu olmadığı, eldeki davada da, davacı tarafça sözleşme gereği yapılan iş bedellerine yönelik olarak kesilen faturalardan bakiye kalan iş bedellerinin
 tahsilinin talep edildiği, ses izolasyonuna ilişkin yapılan iş bedellerinin talep edilmediği anlaşılmakla; ses izolasyonuna ilişkin olarak eksik iş bedellerine konu alacağın davacı alacağından tenzili gerekmediği, Sözleşme konusu işler bakımından ise; alınan bilirkişi raporları ile de sabit olduğu üzere, davacı tarafça yapılan imalatlarda kullanılan malzemelerin sözleşmede belirtilen cins, marka ve modellerden farklı olduğu, bu hali ile yapılan işlerin ayıplı olarak yapıldığının kabulünün gerektiği (Yargıtay 15. H.D. 2015/4879 E. 2016/104 K. Sayılı İlamı), eserin tesliminden sonra iş sahibinin o eseri makul bir süre içerisinden muayene edip kusurları varsa yükleniciye bildirmesi gerektiği, makul süre içerisinde ayıp ihbarında bulunulmaması halinde yüklenicinin ayıplar nedeniyle sorumluluğunun sona ereceği, ancak eldeki dava bakımından; taraflar arasında imzalanan sözleşmenin 8.
 
@@ -49,6 +53,8 @@ Hukuk Dairesi'nin 2018/1094 Esas 2019/3453 Karar Sayılı İlamı, Yargıtay 17.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının KABULÜNE,2-İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 18/06/2020 tarih, 2016/333 Esas, 2020/295 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2023/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951666700)
 
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi 02/06/2022 tarihli kararı ile, davalının takibe itirazının kaldırılmasına, takibin 86.003,50- asıl alacak ve 86.003,50-₺ ₺ asıl alacağa takip tarihinden itibaren avans faizi uygulanmak sureti ile 17.200,00- inkar₺ tazminatı, 1.488,64- bakiye harç, 833,00- yargılama gideri, 9.630,28- ilam vekalet₺ ₺ ₺ ücreti, 8.568,27- işlemiş faiz ve (17.200,00- + 1.488,64- + 833,00- + 9.630,28- =₺ ₺ ₺ ₺ ₺ 29.151,92- ) 29.151,92- 'ye takip tarihinden itibaren yasal faiz oranı uygulanmak sureti ile₺ ₺ takibin devamına, davalı şirketin iflasına karar verilmiş, davalı vekili hükmü istinaf etmiştir.
 
@@ -64,12 +70,16 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1)Davalı vekilinin isti
 
 ## İstanbul BAM 43. HD 2023/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967842800)
+
 Ancak somut olayda davacının, davalıyı takipten önce temerrüde düşürdüğünü ispat edemediği gibi taraflar arasında ödeme günü kararlaştırıldığı da ileri sürülmediği dikkate alındığında davacı, icra takip tarihinden önceki dönem için işlemiş faiz talebinde bulunamayacağından mahkemece takip öncesi işlemiş faize ilişkin talebin kabulüne karar verilmesi isabetsiz olmuştur. HMK'nın 355.
 Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda, yukarıda açıklanan nedenlerle davalı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ancak yeniden yargılama yapılmasına gerek olmadığından dairemizce esas hakkında yeniden karar verilmek suretiyle davanın kısmen kabulü ile 4.254,51 TL alacak yönünden itirazın iptali ile takibin son ödeme tarihi olan 17/06/2016 tarihinden itibaren talep gibi yasal faiz ile devamına, fazlaya ilişkin asıl alacak ve işlemiş faiz isteminin reddine , takibe konu cari açık hesaptan kaynaklanan likit ve belirlenebilir alacağın %20 si oranında davacı lehine icra inkar tazminatına hükmedilmesine, hukuki yarar bulunmayan asıl alacak kısmı yönünden davacının kötü niyeti ispat edilmediğinden istinaf dilekçesi ile talep edilen davalının kötü niyet tazminatı talebin reddine dair aşağıdaki şekilde karar vermek gerekmiştir …
 
 HÜKÜM: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İstanbul 6. Asliye Ticaret Mahkemesinin 2017/140 Esas - 2019/747 Karar sayılı kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA 1-Davanın kısmen kabulü ile; davalının İstanbul ... İcra Müdürlüğünün ... esas sayılı takip dosyasına yaptığı itirazın 4.254 …
 
 ## İstanbul BAM 45. HD 2023/1024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916490700)
 
 Yargıtay 23. Hukuk Dairesinin 08/02/2016 tarihli 2015/4521 E. 2016/549 K. sayılı ilamı; "...Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 27/062003 tarih ve 2001/1 E., 2003/1 K. sayılı ilamında da açıklandığı üzere; Bir faturayı alan kişi aldığı tarihten itibaren sekiz gün içinde faturanın içerdiği bilgilere itiraz etme hakkına sahiptir. Aksi taktirde faturanın içeriğini kabul etmiş sayılır. (Faturalar ve dava tarihinde yürürlükte olan 6102 sayılı TTK'nın m. 21/2.) Bu hüküm, fatura içeriğinden kabul edilen hususlara ilişkin olarak, faturayı düzenleyenin lehine; adına fatura düzenlenenin aleyhine bir karine getirmektedir. Bu karine, faturanın ispat gücüne yönelik bir düzenlemeyi ortaya koymaktadır...
 Faturaların tebliğ edildiğinin alacaklı tarafça kanıtlanamaması ya da kanıtlanıp da süresinde iade edildiğinin borçlu tarafça kanıtlanması halinde, borçlu taraf alacaklının hizmet vermediğini savunmakta ise, faturaya konu hizmetin verildiğinin alacaklı tarafça kanıtlanması; borçlunun faturaları tebliğ alıp süresinden sonra iade etmesi halinde de faturanın alacaklı tarafça gönderilmesi şeklindeki icabı, borçlunun (faturayı defterine kaydetmemek ve hizmet almadığını savunmak suretiyle), kabul etmemesi ya da borçlunun faturayı kendi defterine kaydetmekle birlikte süresinde itiraz ve iade etmesi halinde hizmetin verildiğini yine alacaklının kanıtlaması gerekeceğinden, bu doğrultuda alacaklının delillerinin toplanıp değerlendirilmesi, şayet borçlunun faturaları kendi defterlerine kaydetmesi (faturaları deftere kayıt öncesinde ya da sonrasında süresi geçtikten sonra itiraz ve iade etmiş olması) halinde alacaklının (hizmet vermiş olsun ya da olmasın) HMK'nın 222. (6762 sayılı TTK'nın 84. ve 85.) maddesi uyarınca alacağını ispatladığının kabul edilmesi gerektiği gözetilmelidir.." şeklindedir. Yargıtay 23. Hukuk Dairesinin 10/02/2016 tarihli 2015/4576 E. 2016/621 K. sayılı, Yargıtay 23.
@@ -88,6 +98,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 15. HD 2023/1013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950386000)
+
 Asıl ve birleşen davada davacı ve davalı arasında davacının Antalya Belek'de işlettiği otelin inşaat işlerinin yapılmasına ilişkin 02/01/2015, 02/01/2015, 16/01/2015 tarihli üç ayrı eser sözleşmesi bulunmaktadır. Davacı asıl davada, sözleşme kapsamı dışında yapılan işlerden ödenmeyen kısmi alacağın tahsili için açılan icra takibine yapılan itirazın iptaline; birleşen davada ise sözleşme dışı yapılan işlerden ödenmeyen ve icra takibi dışında kalan bakiye işler bedeline ilişkin alacağın tahsiline karar verilmesi talep ve dava edilmiş; mahkemece, Dairemizin kaldırma kararı sonrasında mahallinde bilirkişi incelemesi yaptırılmak sureti ile alınan 14/11/2022 tarihli bilirkişi raporuna göre asıl ve birleşen davaların kabulüne karar verilmiştir. Mahkemece, Dairemizin kaldırma kararı sonrasında mahallinde yapılan keşif ve alınan bilirkişi raporu esas alınarak asıl ve birleşen dava yönünden kararda yazılı gerekçelerle davanın kabulüne karar verilmesi usul ve yasaya uygun bulunmuştur. Asıl ve birleşen davalarda davacı vekili asıl davada icra inkar tazminatına hükmedilmemesinin hatalı olduğunu belirterek istinaf talebinde bulunmuştur.
 Mahkemece her ne kadar bilirkişi incelemesi yaptırılarak sonuca ulaşılmış ise de davacı tarafça icra takibinde istenilen alacağın tamamına hükmolunduğu, bu kapsamda asıl davadaki alacağın likit ve bilinebilir olduğu anlaşıldığından, asıl alacak olan 630.507,97 TL üzerinden %20 oranında icra inkar tazminatına hükmedilmesi gerektiği halde icra inkar tazminatı talebinin reddine karar verilmesi yerinde olmamıştır. Açıklanan nedenlerle, davalı vekilinin istinaf talebinin reddine, davacı vekilinin istinaf talebinin kabulü ile yerel mahkeme kararının HMK'nın 353/1-b-2. bendi gereğince kaldırılarak, asıl davanın kabulü ile davalının İstanbul ...
 
@@ -97,6 +109,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1- Davacı vekilinin ist
 
 ## İstanbul BAM 13. HD 2023/854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898989600)
+
 Şti. tarafından davacıya ödendiği, davacının takip ve dava ile 131.200 TL'den sovtaj bedelinin indirilmesi neticesinde kalan 126.511 TL ile dava dışı sigortalıya ödenen bedel arasındaki 24.098,44 TL'nin tahsilini talep ettiği, Mahkemece alınan bilirkişi raporunda aracın Noter satış sözleşmesinde yer alan bilgileri nazara alınarak satış tarihindeki ikinci el piyasa değerinin tespit edildiği ve sovtaj bedeli indirilmeksizin 131.200 TL üzerinden değerlendirme yapıldığı, resmi senet olan Noter satış sözleşmesi nazara alınarak ve aracın çalınıp bulunmuş olması sebebiyle ikinci el niteliğinde olduğunun kabulü ile piyasadaki emsal araç değerleri gösterilmek suretiyle düzenlenen bilirkişi raporunun, taraflarca aracın bulunduğunda hasarlı olup olmadığı, km'si ve sair mevcut durumuna ilişkin bir delil sunulmaması karşısında dosya kapsamına uygun ve denetime açık olduğu, davacı tarafından aracın 144.900 TL üzerinden satışı mümkün iken, daha düşük model üzerinden 131.200 TL'ye satılması nedeniyle oluşan 13.700 TL farkı davalıdan talep edemeyeceği, satış bedelinin içerisine davacı tarafından dava dilekçesinde sovtaj bedeli olduğu beyan edilen 4.394 TL'nin de dahil edildiği, bu nedenle Mahkemece
 bilirkişi raporunun hükme esas alınması ile davalı tarafından karşılanması gereken zarar miktarının 5.909,44 TL olarak kabul edilmesinin usul ve yasaya uygun olduğu, taraf vekillerinin bu yönde ileri sürdükleri istinaf sebeplerinin haksız olduğu anlaşılmıştır. Bununla birlikte Mahkemece, davacı tarafından dava dışı sigortalısına 29.06.2017 tarihinde 90.483,89 TL tazminatın ödendiği ve davalıdan rücuan tazmininin talep edildiği, bu sebeple ödeme tarihinden itibaren faiz talep edilebileceği gözetilerek ödeme tarihi ile takip tarihi arasında işlemiş 380,91 TL avans faizi yönünden de itirazın iptaline karar verilmesi gerekirken, davalının takipten önce temerrüde düşürülmediğinden bahisle bu yöndeki talebin reddine karar verilmiş olması hatalı olmuştur. Davacı vekilinin işlemiş faize yönelik istinaf sebebi yerinde görülmüştür.
 
@@ -105,6 +119,8 @@ bilirkişi raporunun hükme esas alınması ile davalı tarafından karşılanma
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947685600)
 
 …
 
@@ -120,6 +136,8 @@ Davacının ticari defterlerinde kayıtlı olmayan iade faturasının dayanağı
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davalı vekilinin asıl ve birleşen dava yönünden istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909538000)
 
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davalı şirket hakkında Ankara 3.
 

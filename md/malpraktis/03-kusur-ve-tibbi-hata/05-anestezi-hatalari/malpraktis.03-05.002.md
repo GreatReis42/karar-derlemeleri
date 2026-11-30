@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107417100)
+
 Davacı vekili; müvekkilinin 25.04.2010 tarihinde davalı şirketin işlettiği ...
 
 …
@@ -42,6 +44,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 6. HD 2024/2204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095550600)
+
 Davalı ...
 
 …
@@ -54,6 +58,8 @@ somut ve anlaşılır izahının bulunmadığı, mahkememizce benimsenen ve yete
 Davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005714300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -76,6 +82,8 @@ Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371 inci madd
 
 ## Yargıtay 6. HD 2023/4081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989747900)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının 20/04/2016 tarihinde popo bölgesine hacim kazandırmak, popo dolgunlaştırmak amacıyla müvekkili hekimin kliniğine başvurduğunu, davacı ile karşılıklı yapılan görüşmeler neticesinde her iki popoya toplam 500 gr Aquafilling uygulanması yapılmasına karar verildiğini, uygulama ile davacının iddialarının aksine bir gamzenin yok edilmesi değil poponun büyütülmesi ile dolgun hale getirilmesinin amaçlandığını, davacının iddia ettiği şekilde bir gamzesinin bulunmadığını, davacıya yapılan uygulamanın genel anestezi altında değil lokal anestezi ile yapılan ameliyatsız bir dolgu işlemi olduğunu, davacıya yapılacak işlem ile ilgili gerekli tüm tedbirlerin alındığını, uygulama sonrası yapılan kontrolde hiçbir problem görülmediğini, uygulama sonrası gerçekleştirilen ikinci kontrolde muayenesinde, davacının poposunun şeklini beğenmediğini, yeterli dolgunlukta olmadığını, tam olarak istediği alanların dolmadığını belirttiğini ve bunun için Dora Hospital' de muayene olup tekrar aynı dolgu olan Aquafilling dolgusunu yaptıracağını belirttiğini, müvekkili tarafından davacıya dolgu işlemi sonrası üç ay süreyle beklenmesi gerektiğinin, yeni bir
 dolgunun yapılması için dokuların yumuşamasının gerektiğinin, aşırı miktarlarda yapılacak dolgunun uygun görülmeyeceğinin izah edildiğini, davacının kendi isteği ile müvekkili hekim ile arasındaki tedavi ilişkisine son verdiğini ve müvekkilinin müdahale imkanının ortadan kaldırıldığını, ancak davacının tedavi ilişkisine son vermeden önceki dönemde yeterli hacim kaygısı haricinde hiçbir şikayeti bulunmadığını beyanla davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -89,6 +97,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 3. HD 2023/3311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003357200)
+
 Davalılar vekili; davacıya tıbbin gerektirdiği tetkik ve tedavinin başarı ile uygulandığını, davalı hastane ve doktora kusur izafe edilmesinin mümkün olmadığını, davacının dilekçesinde de bahsettiği üzere başka bir merkezde başka bir doktor tarafından da ameliyat edildiğini, şikayetlerinin bu operasyon sebebiyle olup olmadığının tespit edilemediğini, davacının kistlerinin de alınmadığını iddia ettiğini ancak yapılan operasyonla kistinin alındığının sabit olduğunu, tazminat talepleri bakımından illiyet bağının tespitinin gerektiğini belirterek, davacının haksız ve yersiz davasının reddini istemiştir.
 
 …
@@ -101,6 +111,8 @@ Tüketici Mahkemesinin istinafa konu edilen 06.10.2022 tarihli ve 2018/199 E., 2
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964095400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin bacak şeklinden rahatsız olması sebebiyle estetik ameliyat olmak üzere davalı doktor ile görüştüğünü, ameliyat öncesinde muayene sırasında doktor tarafından lokal anestezi ile ameliyat yapılacağının söylendiğini, müdahale edilecek bölgelerin keçeli kalemlerle çizildiğini ve sedyeye uzandığını, muayene sırasında söylenen anestezi şeklinin değiştirilip genel anestezi uygulanacağını ameliyat masasında öğrendiğini, öncesinde lokal anestezi konusunda anlaştıklarını ancak müvekkilin genel anestezi istemediğini, ameliyathaneyi bu stres ve şok etkisinde terk ettiğini, bu stres ve şokla ameliyattan vazgeçen davacının günler sonra kendisine gelebildiğini, davalıların yaşattıklarından ötürü davacının travma yaşadığını, genel anestezi uygulanabilmesi için gerekli tüm tahlil ve tetkiklerin yapılıp yapılmadığının tespitinin yapılmasına, davacının psikolojik durumunun tespiti için Adli Tıp Kurumuna yönlendirilmesine ve oradan alınacak rapor ve sevk edilecek psikiyatristlerin uygulayacağı tedavinin tüm giderlerinin davalılara yükletilmesine, şimdilik davalı aleyhine ameliyat ücretinin ödenmesi için başlatılan takip için avukatına ödediği avukatlık
 ücreti 1.173,66 TL ve 30.000,00 TL manevi tazminatın toplamda 31.173,66 TL’nin davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -119,14 +131,18 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 3. HD 2023/2288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963603400)
+
 Davacılar; ... ve ...'in kızı, ...'in ve ...'nin torunu ve ...'in kardeşi olan 9 yaşındaki ... ...'in 11.03.2004 tarihinde bademcik ameliyatı için davalı hastaneye yatırıldığını, ancak yanlış anestezi uygulaması nedeni ile bitkisel yaşama girdiğini ve yaklaşık 11 ... yoğun bakım sonrasında akabinde Samatya SSK İstanbul Eğitim Hastanesinde yaşamını yitirdiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 60.000,00 TL maddi, her bir davacı için 100,000,00 TL olmak üzere 500.000,00 TL manevi olmak üzere toplam 560.000,00 TL tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmişler, 16.01.2020 havale tarihli ıslah dilekçesi ile; fazlaya ilişkin hakları saklı kalmak üzere, maddi tazminatın 188.397,87 TL arttırılarak 248.397,87 TL'nin tahsiline karar verilmesini talep etmişlerdir.
 
 …
 
-Yargıtay (kapatılan) 13. Hukuk Dairesinin 28.05.2013 tarihli 2013/6529 E., 2013/13976 K, sayılı ilamıyla; ''dava konusu olay nedeniyle davalı doktorlar hakkında devam eden ceza davası zamanaşımı nedeniyle düşmüş ise de temyiz incelemesinin devam ettiği, davalı doktorlardan KBB Hastalıkları Uzmanı Dr. ... ve Anestezi ve Reanimasyon Uzmanı Dr. ... Ozan hakkında İstanbul Tabip Odası ... Kurulunca her iki hekime 15 ... meslekten alıkoyma cezası verilmiş olup, itiraz üzerine hekim ... hakkındaki ceza bozulsa bile, hekim ... Ozan hakkındaki cezanın onandığı, davalı doktorlar hakkındaki ceza davasının henüz kesinleşmemiş olması ve dosyaya kazandırılan raporlar ile İstanbul Tabip Odasının olaya yaklaşımı arasındaki farklılık dikkate alınarak dosyanın üniversitelerden seçilecek konusunda uzman -özellikle Anestezi ve Reanimasyon Uzmanı ile Kulak Burun Boğaz Hastalıkları Uzmanının da bulunduğu bilirkişi heyeti oluşturularak, toplanan diğer deliller, ceza soruşturması ve İstanbul Tabip Odası tarafından doktor ...
-Ozan'a uygulanan cezanın dayanakları tartışılmak suretiyle taraf, mahkeme ve Yargıtay denetimine açık, ayrıntılı ve gerekçeli rapor tanzim edilmesinin istenmesi, bundan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesis edilmesinin usul ve yasaya aykırı olduğu'' gerekçesiyle karar bozulmuştur.
+Yargıtay (kapatılan) 13. Hukuk Dairesinin 28.05.2013 tarihli 2013/6529 E., 2013/13976 K, sayılı ilamıyla; ''dava konusu olay nedeniyle davalı doktorlar hakkında devam eden ceza davası zamanaşımı nedeniyle düşmüş ise de temyiz incelemesinin devam ettiği, davalı doktorlardan KBB Hastalıkları Uzmanı Dr. ... ve Anestezi ve Reanimasyon Uzmanı Dr. ... hakkında İstanbul Tabip Odası ...
+Kurulunca her iki hekime 15 ... meslekten alıkoyma cezası verilmiş olup, itiraz üzerine hekim ... hakkındaki ceza bozulsa bile, hekim ... hakkındaki cezanın onandığı, davalı doktorlar hakkındaki ceza davasının henüz kesinleşmemiş olması ve dosyaya kazandırılan raporlar ile İstanbul Tabip Odasının olaya yaklaşımı arasındaki farklılık dikkate alınarak dosyanın üniversitelerden seçilecek konusunda uzman -özellikle Anestezi ve Reanimasyon Uzmanı ile Kulak Burun Boğaz Hastalıkları Uzmanının da bulunduğu bilirkişi heyeti oluşturularak, toplanan diğer deliller, ceza soruşturması ve İstanbul Tabip Odası tarafından doktor ...'a uygulanan cezanın dayanakları tartışılmak suretiyle taraf, mahkeme ve Yargıtay denetimine açık, ayrıntılı ve gerekçeli rapor tanzim edilmesinin istenmesi, bundan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesis edilmesinin usul ve yasaya aykırı olduğu'' gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay 3. HD 2023/2264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979068200)
 
 Davacı vekili müvekkilinin;
 22.09.2015 tarihinde böbreğindeki ağrı nedeniyle davalı hastaneye başvurduğunu, doktorların kendisinde ... taşı olduğundan hastaneye yatırılması gerektiğini söylediğini, aynı ... hastaneye yatışının gerçekleştiğini, cerrahi operasyonun ertesi günü uyandığında sağ bacağının alt kısmını hareket ettiremediğini ve his kaybı yaşamaya başladığını, kendisine bu durumun geçici olmasının umulduğunun söylendiğini, birkaç ... sonra davalı hastaneye tekrar gittiğinde ayağındaki his kaybından ve yürüyememe durumundan bahsettiğini ancak yakında geçer denilerek tekrar evine gönderildiğini, bilahare İzmir Bozyaka Eğitim ve Araştırma Hastanesine başvurduğunu, bu kurumda yapılan tetkikler sonucunda ... taşı ameliyatı sırasında doktorun bir hatasının mevcut olduğunu, yaşadığı bu sağlık skandalının olağan bir komplikasyon olmadığını öğrendiğini, organının işlevini yitirmesinin söz konusu olduğunu, şu an yürüyemediğini ve bacağının diğer bacağa oranla inceldiğini belirterek maddi tazminat taleplerinin sürekli ve geçici iş göremezlikten ... tazminat ile tedavi ve yol masrafları olduğunu beyan ederek fazlaya ilişkin hakkı saklı kalmak kaydıyla şimdilik 5.000,00 TL maddi, 25.000,00 TL manevi tazminatın
@@ -148,6 +164,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ...
 
 ## Yargıtay 3. HD 2023/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980231500)
+
 Davacılar,... 14. Asliye Ticaret Mahkemesine verdikleri dava dilekçesinde, on beş aylık bebeklerinin cinsel organının şişmesi üzerine...
 
 …
@@ -166,6 +184,8 @@ Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885136500)
+
 Davalı vekili; hastanede çalışmayan doktor tarafından anjiyo işleminin yapıldığını, taraflarına husumet yöneltilemeyeceğini, konulan tanıda kusurunun bulunmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -176,13 +196,17 @@ usul ve yasaya aykırı olduğu gerekçesiyle kararın bozulmasına karar verilm
 
 ## Yargıtay 3. HD 2023/10 K.
 
-Yargıtay (Kapatılan) 13. Hukuk Dairesi'nin 28.05. 2013 tarih 2013/6529 E. 2013/13976 K sayılı ilamı ile; dava konusu olay nedeniyle davalı doktorlar hakkında devam eden ceza davası zamanaşımı nedeniyle düşmüş ise de temyiz incelemesinin devam ettiğini, davalı doktorlardan KBB Hastalıkları Uzmanı Dr. ... ve Anestezi ve Reanimasyon Uzmanı Dr. Ercüment Ozan hakkında İstanbul Tabip Odası Onur Kurulunca her iki hekime 15 gün meslekten alıkoyma cezası verilmiş olup, itiraz üzerine hekim ... hakkındaki ceza bozulsa bile, hekim... hakkındaki cezanın onandığı, davalı doktorlar hakkındaki ceza davasının henüz kesinleşmemiş olması ve dosyaya kazandırılan raporlar ile İstanbul Tabip Odasının olaya yaklaşımı arasındaki farklılık dikkate alınarak üniversitelerden seçilecek bilirkişi heyeti oluşturularak gerekçeli rapor tanzim edilmesi gerektiği belirtilerek hükmün bozulmasına karar verilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885403900)
+
+Yargıtay (Kapatılan) 13. Hukuk Dairesi'nin 28.05. 2013 tarih 2013/6529 E. 2013/13976 K sayılı ilamı ile; dava konusu olay nedeniyle davalı doktorlar hakkında devam eden ceza davası zamanaşımı nedeniyle düşmüş ise de temyiz incelemesinin devam ettiğini, davalı doktorlardan KBB Hastalıkları Uzmanı Dr. ... ve Anestezi ve Reanimasyon Uzmanı Dr. ... hakkında İstanbul Tabip Odası Onur Kurulunca her iki hekime 15 gün meslekten alıkoyma cezası verilmiş olup, itiraz üzerine hekim ... hakkındaki ceza bozulsa bile, hekim... hakkındaki cezanın onandığı, davalı doktorlar hakkındaki ceza davasının henüz kesinleşmemiş olması ve dosyaya kazandırılan raporlar ile İstanbul Tabip Odasının olaya yaklaşımı arasındaki farklılık dikkate alınarak üniversitelerden seçilecek bilirkişi heyeti oluşturularak gerekçeli rapor tanzim edilmesi gerektiği belirtilerek hükmün bozulmasına karar verilmiştir.
 
 …
 
 Açıklanan nedenlerle; Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2022/9263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854464000)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -191,14 +215,16 @@ Davalılar, davanın reddini dilemişlerdir.
 …
 
 Bu genel açıklamalardan sonra somut olaya bakılacak olursa; yargılama sırasında Adli Tıp Kurumu Başkanlığı 1. İhtisas Kurulu tarafından düzenlenen 18/12/2017 tarihli raporda; "Kişinin 09/09/2016 tarihinde sancı şikayeti ile Özel ...
-Kadın Hastalıkları ve Doğum Hastanesine getirildiği, kadın hastalıkları ve doğum uzmanı Dr. ... tarafından muayenesinin yapıldığı, tanısının konulduğu, doğum için yatışının yapılarak takibe alındığı, takipleri sırasında ağrısız doğum için epidural anestezi yönünden anestezi ve reanimasyon uzmanı Dr. ... tarafından bilgilendirilip onamının alındığı, epidural anestezi ve doğum için gerekli preanestezik muayenesinin yapıldığı, yapılan epidural anestezinin tıp kurallarına uygun olduğu, işlem sırasında kişinin solunum değerlerinin düşmesi ve konuşmasının bozulması üzerine oksijen verilerek genel durumunun düzeltilerek gerekli müdahalelerin yapıldığı, doğum eyleminin tıp kurallarına uygun şekilde yapıldığı, doğum sonrası gerekli takiplerin yapıldığı, 10/09/2016 tarihinde saat 00.00-00.30 sıralarında ağrılarının artması nedeni ile nöbetçi hemşire İlkay Şimşek tarafından, anestezi ve reanimasyon uzmanının direktifleri doğrultusunda epidural kateterden epidural anestezi dozunu uyguladığı, uygulanan epidural ilacın doğru endikasyon ile uygun dozda tatbik edilmiş olduğu, işlem yapıldıktan kısa bir süre sonra kişinin genel durumunun bozulması nedeni ile mavi kod verildiği, ortaya çıkan klinik
-tablonun bir komplikasyon olduğu, ilk müdahalenin yapılarak nöbetçi doktora, anestezi ve reanimasyon uzmanına ve kadın hastalıkları ve doğum uzmanına zamanında haber verilerek yeniden canlandırma işlemi yapıldığı, işleme yanıt alınarak uygun endikasyon ile ... Devlet Hastanesine sevk edildiği, yapılan işlemlerin tıp kurallarına uygun olduğu cihetle; ölümde kadın hastalıkları ve doğum uzmanı Dr. ..., anestezi ve reanimasyon uzmanı Dr. ... ve Hemşire İlkay Şimşek’e kusur atfedilemeyeceği, olayda Özel ... Kadın Hastalıkları ve Doğum Hastanesi İdaresi'ne kusur atfedilemeyeceği" bildirilmiştir.
+Kadın Hastalıkları ve Doğum Hastanesine getirildiği, kadın hastalıkları ve doğum uzmanı Dr. ... tarafından muayenesinin yapıldığı, tanısının konulduğu, doğum için yatışının yapılarak takibe alındığı, takipleri sırasında ağrısız doğum için epidural anestezi yönünden anestezi ve reanimasyon uzmanı Dr. ... tarafından bilgilendirilip onamının alındığı, epidural anestezi ve doğum için gerekli preanestezik muayenesinin yapıldığı, yapılan epidural anestezinin tıp kurallarına uygun olduğu, işlem sırasında kişinin solunum değerlerinin düşmesi ve konuşmasının bozulması üzerine oksijen verilerek genel durumunun düzeltilerek gerekli müdahalelerin yapıldığı, doğum eyleminin tıp kurallarına uygun şekilde yapıldığı, doğum sonrası gerekli takiplerin yapıldığı, 10/09/2016 tarihinde saat 00.00-00.30 sıralarında ağrılarının artması nedeni ile nöbetçi hemşire ... tarafından, anestezi ve reanimasyon uzmanının direktifleri doğrultusunda epidural kateterden epidural anestezi dozunu uyguladığı, uygulanan epidural ilacın doğru endikasyon ile uygun dozda tatbik edilmiş olduğu, işlem yapıldıktan kısa bir süre sonra kişinin genel durumunun bozulması nedeni ile mavi kod verildiği, ortaya çıkan klinik tablonun
+bir komplikasyon olduğu, ilk müdahalenin yapılarak nöbetçi doktora, anestezi ve reanimasyon uzmanına ve kadın hastalıkları ve doğum uzmanına zamanında haber verilerek yeniden canlandırma işlemi yapıldığı, işleme yanıt alınarak uygun endikasyon ile ... Devlet Hastanesine sevk edildiği, yapılan işlemlerin tıp kurallarına uygun olduğu cihetle; ölümde kadın hastalıkları ve doğum uzmanı Dr. ..., anestezi ve reanimasyon uzmanı Dr. ... ve Hemşire ...’e kusur atfedilemeyeceği, olayda Özel ... Kadın Hastalıkları ve Doğum Hastanesi İdaresi'ne kusur atfedilemeyeceği" bildirilmiştir.
 
 …
 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının HMK'nin 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/3002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766099200)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -214,6 +240,8 @@ Mahkemece davacının rapora karşı itirazlarını karşılamak üzere, Adli T�
 SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara yönelik istinaf başvurusunun reddine dair Sakarya Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 27.10.2021 gün 2021/234 Esas, 2021/1834 Karar sayılı kararının kaldırılarak, Kocaeli 2. Asliye Hukuk Mahkemesinin 2016/147 Esas, 2020/338 Karar sayılı kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748247200)
 
 Davacı; 06/04/2011 tarihinde Özel ...
 
@@ -231,6 +259,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereği
 
 ## Yargıtay 3. HD 2021/10420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707318900)
+
 Davacılar, 12/02/2016 tarihinde davalı hastanede bebeklerinin doğumun gerçekleştiği sırada bebeğin saçlı başının görünmesine rağmen davalı hastane çalışanı...'in ilgili doktorun gelmediği gerekçesi ile doğumu başlamış olan bebeği davacı anne ...’in uyarısına rağmen önce eli ile itekleyerek bebeğin rahim içinde kalmasına neden olduğunu, tampon yaparak bebeğin ana rahminden çıkışını engellediğini, bebeğin uzunca bir süre bu şekilde kaldığını ve doktorun gelmesinin beklendiğini, bilahare doktorun gelmesi ile bebeğin başının serbest bırakıldığını ve doğumun gerçekleştiğini, bebeğin yaklaşık onbeş dakika kadar ana rahmine geri itilmesi ile havasız kaldığını, bu durumdan dolayı bebeğin yoğun bakım ünitesine alınması gerektiği davalı hastanede de yoğun bakım ünitesi bulunmadığından İzmir Egepol Hastanesine sevk edilerek yoğun bakıma alındığını, ancak 02/05/2016 tarihinde Burak bebeğin vefat ettiğini, İzmir Cumhuriyet Başsavcılığınca konu ile ilgili başlatılan soruşturma kapsamında takipsizlik kararı verildiğini, maddi ve manevi yönden zarara uğradıklarını ileri sürerek;
 4.000,00 TL maddi, 800.000,00 TL manevi tazminatın 12/02/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınmasına karar verilmesini talep ve dava etmiştir.
 
@@ -240,7 +270,7 @@ Davalı hastane vekili, davacı annenin Ebe Nigar tarafından muayenesi yapıld�
 
 …
 
-Ankara Üniversitesinde görev yapan Anestezi ve Reanimasyon Anabilim Dalı Başkanı Prof.Dr.Neslihan Alkış’tan alınan 15.08.2018 tarihli raporda; Hastanın anestezi uygulamaları açısından bir sorun yaşamadığının anlaşıldığı, davacı ...'e ağrısız doğum amacı ile epidural analjezi uygulandığının gözlendiği, bu girişimle ilgili olarak herhangi bir hatalı uygulama ve istenmeyen yan etkinin ortaya çıktığına dair bir kayıt bulunmadığı, ayrıca anestezi doktorunun yenidoğanın resüsitasyonunda (yeniden canlandırma işlemlerinde) rol aldığı , bu dönemde pediatri doktoru ile birlikte tıbben doğru kararlar vererek bebeğinin entübe edildiği, yoğun bakıma güvenli ve doğru bir şekilde transfer ettiklerinin anlaşıldığı, bebeğin yoğunbakım süreçlerinin de yapılan takip ve tedavilerin güncel tıbbi bilgilere uygun olduğu kanaatine varılmıştır.
+Ankara Üniversitesinde görev yapan Anestezi ve Reanimasyon Anabilim Dalı Başkanı Prof.Dr....’tan alınan 15.08.2018 tarihli raporda; Hastanın anestezi uygulamaları açısından bir sorun yaşamadığının anlaşıldığı, davacı ...'e ağrısız doğum amacı ile epidural analjezi uygulandığının gözlendiği, bu girişimle ilgili olarak herhangi bir hatalı uygulama ve istenmeyen yan etkinin ortaya çıktığına dair bir kayıt bulunmadığı, ayrıca anestezi doktorunun yenidoğanın resüsitasyonunda (yeniden canlandırma işlemlerinde) rol aldığı , bu dönemde pediatri doktoru ile birlikte tıbben doğru kararlar vererek bebeğinin entübe edildiği, yoğun bakıma güvenli ve doğru bir şekilde transfer ettiklerinin anlaşıldığı, bebeğin yoğunbakım süreçlerinin de yapılan takip ve tedavilerin güncel tıbbi bilgilere uygun olduğu kanaatine varılmıştır.
 
 …
 

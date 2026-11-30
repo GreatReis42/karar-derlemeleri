@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2012/9881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001019200)
+
 Davacı, evinde düşüp yaralanması nedeniyle ambulansla Kayseri Devlet Hastanesine götürüldüğünü, davalı uzman doktor tarafından muayene edilerek kalça kemiğine protez takma şeklinde müdahale yapıldığını, ancak ameliyatın ayrıntıları konusunda kendisine bilgi verilmemesi ve yaşam kalitesinin düştüğü gerekçesiyle davalı doktor ve ...'ndan maddi ve manevi tazminat talebinde bulunmuştur.
 
 Davalı doktor, davanın husumetten reddi, ... ise; yargı yolu bakımından reddini savunmuşlardır.
@@ -37,6 +39,8 @@ Davaya konu edilen olayda; Kayseri Devlet Hastanesinde ortopedi uzmanı olarak k
 SONUÇ: Temyiz olunan kararın yukarıda (1ve2) no'lu bentlerde gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/10360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762049100)
 
 Davacı, 4.10.2007 tarihinde rahatsızlandığını, davalı hastaneye başvurduğunu, davalı doktor ... tarafından bel fitığı teşhisi konulduğunu, ertesi gün için ameliyat kararı verdiğini, gece hastaneye yatış yaptığını, gece sol bacağına hemşinenin iğne yapması sonrası bacağında uyuşma olduğunu, ameliyat olmasından sonrada sol bacağındaki uyuşmanın halen geçmediğini, yanlış tedavi uygulandığını, davalıların özensiz ve kusurlu davranışları sonucu ortaya çıkan zarardan davalıların sorumlu olduklarını ileri sürerek 20.000 TL maddi veçektiği elem ve ıstırabın karşılığı olarak 50.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden dav
 
 ## Yargıtay 4. HD 2011/5138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002306200)
+
 Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları tazminat davasıdır.
 
 Yerel mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekilleri tarafından temyiz olunmuştur.
@@ -65,6 +71,8 @@ Davaya konu edilen olayda; davacılar, devlet hastanesinde ortopedi uzmanı olan
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774609500)
 
 Davacı, 25.9.2006 tarihinde geçirmiş olduğu trafik kazası nedeniyle getirildiği davalı Hastanede, her iki bacağında baldır ve diz tibia şaft kırığı, baldır açık yarası ve tendom kopma tanısı ile acilen ameliyata alındığını, 40 gün Hastanede kaldığını, iki kez daha ameliyat edilerek, 6.11.2006 tarihinde taburcu olduğunu, ancak hatalı ameliyat nedeniyle her iki ayağının da sakat kaldığını, öte yandan ameliyat sırasında sol ayak bileğinde sert bir cisim de unutulduğunu, kazadan sonra çalışamadığı gibi bundan sonra da çalışabileceği bir ... bulmasının imkansız olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, 500,00 YTL maddi, 15.000,00 YTL manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden dava
 
 ## Yargıtay 13. HD 2009/10460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833713700)
+
 Davacılar, Almanya’da ikamet etmekte olup, Türkiye’de tatilde oldukları sırada çocukları ...’in ağaçtan düşerek yaralanması üzerine davalı doktorun özel muayenehanesine götürdüklerini, davalının, çocuğun sol kolunun çıkık olduğunu belirterek alçıya aldığını, ağrıları devam eden çocuklarını, izin sürelerinin bitimi üzerine dönmüş oldukları Almanya'da, 30.8.2005 tarihinde tekrar doktora götürdüklerini, yapılan muayene ve çekilen film sonunda ...’in kolunda çıkık değil birden çok kırık olduğunun belirlendiğini, 31.8.2005 ve 26.9.2005 tarihlerinde iki kez ameliyat edildiğini, buna rağmen sağlığına kavuşamadığını, davalının yanlış teşhis ve tedavisi nedeniyle maddi manevi zarara uğradıklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, ... için 1.000,00 YTL maddi, 20.000,00 YTL manevi, kendileri için ise ayrı ayrı 15.000,00 YTL manevi tazminatın 30.8.2005 tarihinden itibaren yasal faizi ile birlikte ödetilmesine karar verilmesini istemişlerdir.
 
 Davalı, teşhis ve tedavide herhangi bir tıbbi hatanın söz konusu olmadığını savunarak, davanın reddini dilemiştir.
@@ -95,6 +105,8 @@ Dosyadaki mevcut delillere göre değerlendirme yapılmadan ve bilirkişi görü
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830690000)
 
 Davacı, oto tamir ustası olarak çalışırken aracın yayının fırlayıp sağ el baş parmağının tırnak altını parçaladığını ve davalı hastane ile doktora müracaat ettiğini, davalı doktor İlker’in 21.3.2002 tarihindeki ilk operasyonunda, yandaki işaret parmağını yararak yaralı baş parmağını içine koyarak bandajladığını, akabinde başka ameliyat ve operasyonlar uyguladığını, ancak ağrı ve acıyı dindiremediği gibi, yanlış tedavi nedeni ile tırnak altında 2-3 cm. uzunluğunda bir tel parçasını unuttuğunu ve sağ elini kullanamaz hale geldiğini ileri sürerek, fazla hakları saklı 2.500 YTL.maddi ve 2.500 YTL. manevi tazminatın olay tarihinden faizi ile ödetilmesine karar verilmesini istemiştir.
 
@@ -112,6 +124,8 @@ SONUÇ:Yukarıda açıklanan nedenle temyiz olunan kararın davacı yararına BO
 
 ## Yargıtay 13. HD 2009/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830689600)
+
 Davacı, ... mahkemesinde açtığı dava ile; 6.2.2004 tarihinde geçirdiği trafik kazası nedeniyle Özel Halkalı Kent Hastanesine kaldırıldığını, ertesi sabah doktor gelmeyince, SSK ... Eğitim Hastanesine kaldırıldığını, SSK hastanesince 6 gün sonraya ameliyat günü verilmesi nedeniyle tekrar Özel Halkalı Kent Hastanesine kaldırıldığını, burada ameliyat edilip bacağına platin konulduğunu, birkaç gün sonra bacağının morarıp şişmeye başlaması nedeniyle tekrar hastaneye geldiğini ve tekrar ameliyat edilerek bacağının kesildiğini ileri sürerek, davalılar ve dava dışı işverenleri aleyhinde 25.000,00 YTL maddi, 150.000,00 Ytl manevi tazminat isteminde bulunmuş, ... mahkemesince davalı Halkalı Kent ... Tesisleri Ticaret ve Sanayi Ltd.Şti, ... ve ...
 
 …
@@ -128,6 +142,8 @@ SONUÇ:Yukarıda birinci ve ikinci bette açıklanan nedenlerle temyiz edilen ka
 
 ## Yargıtay 13. HD 2008/2315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837583900)
+
 Davacı, 27.6.2000 tarihinde geçirdiği trafik kazası sonucu yaralandığını, olay günü götürüldüğü Numune Hastanesinde ön tedavisinin yapılarak taburcu edildiğini, 30.6.2000 günü ağrılarının çoğalması üzerine ambulansla davalı hastaneye götürüldüğünü, yapılan muayene sonunda ciddi bir sorun bulunmadığına dair rapor yazılarak eve gönderildiğini, ağrılarında bir azalma olmayınca 11.7.2000 günü tekrar davalı hastaneye gittiğini, yine muayene sonucu istirahat önerilerek eve gönderildiğini ancak ağrılar dayanılmaz hal alınca 4.8.2000 tarihinde başvurduğu SSK hastanesinde yapılan tetkikler sonucu sağ kalçada parçalı eklem kırığı teşhisi ile ameliyata alınarak platin takıldığını, davalı hastane ve doktorların zamanında gerekli tetkik tedaviyi başlatmayarak, yanlış teşhis koyarak tedavisinin gecikmesine neden olduklarını, 1,5 ay boyunca acılar içinde kaldığını, bu kadar süre ile iyileşmesinin ertelendiğini, maddi ve manevi zarara uğradığını ileri sürerek 10.000,00 YTL maddi, 15.000,00 YTL manevi tazminatın davalılardan tahsilini istemiştir.
 
 Davalılar, davacının olay günü götürüldüğü Numune Hastanesinde gerekli filmlerin çekilerek tedavisinin yapıldığını, davacının 30.6.2000 tarihinde gece ağrılarının artması üzerine kendilerine geldiğinde çekilen film ve grafileri istediklerini, incelenen grafilerde kırık tespit edilmediğini, hastaneye yatmasını önermelerine rağmen davacının kabul etmediğini, yumuşak doku injurisi teşhisi ile istirahat önerdiklerini, 11.7.2000 tarihinde gece yeniden gelmesi üzerine muayene ve filmlerin tekrar incelenmesi sonucu, nöbetçi hekim tarafından ortopedi uzmanının da görüşü alınarak fizik tedavi önerdiklerini, çekilmiş olan filmlere göre teşhis ve tedavi yaptıklarını, kusurları bulunmadığını, daha önce Numune Hastanesinde de aynı teşhisin konulduğunu, davalılardan ...’ın, muayene ve tedavi ile ilgisi olmayıp sadece düzenlenen rapora başhekim yardımcısı olarak imza attığını, kusurları bulunmadığını savunarak davanın reddini dilemişlerdir.
@@ -143,6 +159,8 @@ Bu nedenlerle, mahkemece, dosya içindeki tüm raporlar, hastane kayıt ve belge
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840327200)
 
 Davacı, geçirdiği trafik kazası nedeni ile 20.9.1999 tarihinde acil olarak davalı hastaneye yatırıldığını, 15 gün süren tedavisi sonucu 4.10.1999 tarihinde taburcu edildiğini, ancak aynı gün evde ayağa kalkmak isterken bacağının vücudunu tartmaması nedeni ile düştüğünü, bilahare 5.10.1999 tarihinde davalıya müracaatında çekilen MR sonucu sağ dizde kapsül yırtığının bulunduğunun, fizik tedavi sonucu ameliyat edilebileceğinin bildirildiğini ancak fizik tedaviden sonuç alamadığını, kaza anında davalı tarafından gerekli müdahalenin yapılmaması nedeni ile davalının kusurlu ve özensiz davranışı nedeni ile ayağının sakat kaldığını ileri sürerek, fazla hakları saklı kalarak 1.000 YTL. maddi ve 25.000 YTL: manevi tazminatını ödetilmesini istemiştir.
 
@@ -161,6 +179,8 @@ Somut olayda, davacının yaya halinde iken otomobil çarpması sonucu yaralanma
 SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840282000)
 
 Davacı, şiddetli bel ve bacak ağrıları nedeniyle 3.9.2003 tarihinde davalı Hastanenin nöroşirurji servisinde görevli diğer davalı Dr. ...’a muayene olduğunu, 8.9.2003 tarihinde de aynı doktor tarafından ameliyat edildiğini, ağrılarının devam etmesi nedeniyle 9.9.2003 tarihinde ikinci kez ameliyat edildiyse de sağlığına kavuşamadığını, ilk ameliyat sırasında omirilik zarının hata sonucu yırtıldığını, bu yırtığın tutkalla yapıştırılmaya çalışıldığını, kullanılan tutkalın sinirlere baskısı sonucu ağrıların oluştuğunu, ikinci ameliyatla tutkalın çıkarıldığını davalı Hastanede görevli başka bir doktordan öğrendiğini, davalı Hastaneye güveni kalmadığından 17.9.2003 tarihinde Alman Hastanesinde yeniden tedavi edildiğini, operasyonla belkemiği içine ince bir hortum takıldığını, evinde 26.9.2003 tarihine kadar yatmak zorunda kaldığını ileri sürerek, yanlış tedavi nedeniyle yaşadığı stres, üzüntü ve sıkıntılar nedeniyle 30.000.000.000 TL manevi tazminatın ilk ameliyat tarihi olan 8.9.2003 tarihinden itibaren işleyecek faiziyle birlikte ödetilmesine karar verilmesini istemiştir.
 
@@ -181,6 +201,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden dava
 
 ## Denizli BAM 4. HD 2026/2183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235669000)
+
 Davalı sigorta şirketi vekili cevap dilekçesinde özetle; kazaya karışan ... plakalı aracın müvekkili şirket nezdinde kaza tarihinde ZMMS ile sigortalı olduğunu, davacının talep sonucu HMK 119/1-ğ maddesi kapsamında açık olmadığını, davacı yanın kazanın oluşumuna ve kusur durumuna ilişkin iddialarının taraflarınca kabulünün mümkün olmadığını, kusura yönelik itirazlarının bulunduğunu, somut olayda davalı sigorta şirketinin sorumluluğunun bulunmadığını, şirketlerinin sorumluluğunun sigortalısının kusuru ve poliçe limitleri ile sınırlı olduğunu, geçici iş göremezlik tazminatı ve sağlık masraflarının poliçe teminat kapsamı dışında yer aldığını, davacı tarafın maluliyetinin oluşmadığını belirterek taleplerinin hukuki dayanaktan yoksun bulunduğunu, somut olayda müterafik kusur indirimi uygulanması gerektiğini, davacı tarafın usulüne uygun şekilde müvekkil şirkete başvuruda bulunmadığını ve faize yönelik itirazlarının bulunduğunu belirterek davanın reddine karar verilmesini talep ve beyan etmiştir.
 
 …
@@ -197,6 +219,8 @@ Mahkemece, davacıya ait Muğla Sıtkı Koçman Üniversitesi Adli Tıp Anabilim
 
 ## Adana BAM 3. HD 2026/1744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210493600)
+
 Davalı ... vekili cevap dilekçesinde özetle; dava konusu olayda alınan kesinleşmiş bir kesin ve kalıcı maluliyet hakkında sağlık raporunun olmadığını, maluliyetin kaza sonucunda oluştuğunun anlaşılmasının mümkün olmadığını, maluliyete sebebiyet veren başka bir olayın mevcut olması dava konusu olayda illiyet bağını keseceğini, dosyadan alınacak bilirkişi raporu ile trafik uzmanları ve uzman hukukçudan oluşacak bilirkişi kurulu tarafından, hem trafik kurallarına aykırı davranışlar incelenmeli hem de bu davranışların zararın doğumunda ne derece etken oldukları araştırılıp nedensellik bağının irdelenmesi gerektiğini, ..., kapsamına giren kazalarda zorunlu sigortaların sağladığı güvencelerden yoksun kalınması nedeniyle kişilerin uğrayacakları bedeni zararların karşılanması amacıyla kurulduğunu, ...'na başvuruda eğer sürekli sakatlık var ise dilekçede belirtilen belgeler istenmekte ve başvuru komisyonca değerlendirmeye alındığını, bu nedenle başvurucu/davacı tarafından başvuru evraklarının eksiklikleri giderilmesi talep edildiğini, ..., kapsamına giren kazalarda zorunlu sigortaların sağladığı güvencelerden yoksun kalınması nedeniyle kişilerin uğrayacakları bedeni zararların karşılanması
 amacıyla kurulduğunu, ayrıca kazaya karışan araç malikinin kusurlu bulunması halinde, herhangi bir ödeme sorumluluğu doğduğu taktirde rücu edileceğinden davanın sürücü ... ve malik ...' e ihbar edilmesi gerektiğini, mahkememizin, iddia edildiği üzere dava konusu trafik kazasına sebebiyet veren araçlar için kusur incelemesi yaptırması gerektiğini, davanın öncelikle usulden reddine mahkememiz aksi kanaatteyse esastan reddine, yargılama giderleri ve ücreti vekâletin davalıya tahmiline; karar verilmesini talep etmiştir.
 
@@ -205,6 +229,8 @@ amacıyla kurulduğunu, ayrıca kazaya karışan araç malikinin kusurlu bulunma
 Dava konusu olayda; davacı ... plakalı otomobilin arka koltuğunda yolcu konumunda olup emniyet kemerinin takılı olup olmadığının belirsiz olduğu, kaza sebebiyle araç dışına fırlama olayının yaşanmadığı; sürücü ...'nin B sınıfı sürücü belgeli olduğu; sürücü alkol ölçüm sonucunun 0.00 promil olduğu; maluliyet raporunda davacının yaralanmasının sağ dirsekteki kırıktan kaynaklandığı tespit edilmekle, müterafik kusur indirimi yapılmasına yönelik istinaf başvurusu yerinde görülmemiştir.
 
 ## İzmir BAM 11. HD 2026/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216839900)
 
 DAİREMİZİN (1.) KALDIRMA KARARI: Dairemizin 10.02.2020 tarihli 2017/1633 E. 2020/205 K.
 Sayılı kararı ile, kısa süreli zamanaşımının başlaması için zarar görenin, zarar ile birlikte zararın sorumlusunu öğrenmesi gerektiği, birinin öğrenilmemesi hâlinde zamanaşımı süresinin işlemeye başlamayacağı, zarar ve tazminat sorumlusundan hangisi daha sonra öğrenilirse, zamanaşımı süresinin son öğrenme gününden itibaren işlemeye başlayacağı, zararın öğrenilmesinden amacın, zarar verici olayı değil, zararın varlık ve niteliğini, unsurlarını, kapsamını öğrenmek olduğu, bedensel zararlarda, uğranılan zararın tespit edilebilmesi için, meydana gelen yaralanmanın niteliği de nazara alınarak, öncelikle zarar nedeniyle gerekli tedavi sürecinin bitmiş olması gerektiği, zira, tedavi devam ederken zarar gören kişinin sürekli ve geçici işgöremezlik durumunun tam olarak tespit edilemeyeceği, zararın niteliği ve kapsamının sonradan öğrenildiği hallerde zamanaşımının zararın kesin miktarının öğrenildiği tarihten başlayacağının Yargıtay Hukuk Genel Kurulunun bir çok kararında belirtildiği; somut olayda, 29.09.2006 tarihinde meydana gelen trafik kazası sonucunda davacının sol kalçasında oluşan kırık ve hareket kısıtlılığı nedeniyle tedavi gördüğü, protez ve bir süre sonra protez revizyonu
@@ -215,6 +241,8 @@ uygulandığı, bu tedavi sürecinin bir süre devam ettiği, 11.12.2015 tarihli
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2026/953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206352600)
 
 Davacı vekili 28/01/2020 tarihli değer artırım dilekçesi ile; ıslaha ve tüm fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL olarak istedikleri maddi tazminat/sürekli iş göremezlik tazminatını 318.516,40 TL olarak belirli hale getirdiklerini belirterek, 318.516,40 TL’nin haksız fiil tarihi olan 01/10/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketi hariç diğer tüm davalılardan müştereken müteselsilen tahsiline, 60.000,00 TL manevi tazminatın haksız fiil tarihi olan 01/10/2015 tarihinden itibaren yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 

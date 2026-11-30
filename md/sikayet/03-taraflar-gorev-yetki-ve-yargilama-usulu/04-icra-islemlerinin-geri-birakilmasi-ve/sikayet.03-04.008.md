@@ -8,7 +8,7 @@ konu:
   - "IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR"
 bolum: "03-04"
 parca: "8/11"
-sira: "3244-3266"
+sira: "3245-3267"
 karar_sayisi: 23
 onceki: "sikayet.03-04.007.md"
 sonraki: "sikayet.03-04.009.md"
@@ -18,20 +18,11 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR
 
-> Av. Hakan Dimdik, "İcra Hukukunda Şikâyete İlişkin Emsal Kararlar" › §3. TARAFLAR, GÖREV, YETKİ VE YARGILAMA USULÜ › IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR · parça 8/11 · sıra 3244-3266. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 12. HD 2015/15898 K.
-
-Takip dosyası incelendiğinde; alacaklı tarafından, ... Asliye Hukuk Mahkemesi'nin 17.12.2013 tarih ve 2013/181 D.İş sayılı ihtiyati haciz kararına dayanılarak 23.12.2013 tarihinde takibe başlandığı, 20.12.2013, 24.12.2013, 30.12.2013 tarihlerinde borçlu şirket ile ilgili haciz yapılması konusunda alacaklının talebi bulunduğu, ödeme emrinin borçlu tarafa 31.12.2013 tarihinde tebliğ edildiği, ...
-Asliye Ticaret Mahkemesi'nin 2013/435 E. sayılı iflasın ertelenmesi davasında verilen 11.12.2013 tarihli ihtiyati tedbir kararı ile, İİK'nun 206. maddesinin 1. fıkrasında yazılı alacaklar hariç olmak üzere, 6183 sayılı Yasaya ilişkin icra takipleri de dahil olmak üzere davacı şirket hakkında yapılmış ya da yapılacak olan takiplerin ihtiyati tedbir yolu ile durdurulmasına karar verildiği, tedbir kararında ihtiyati haciz kararlarının infazına dair hüküm bulunmadığı, ancak aynı mahkemece şikayet tarihinden sonra 05.06.2014 tarihinde verilen ara kararda "İİK'nun 206/1. maddesindeki alacaklar hariç olmak üzere, 11.12.2013 tarihinden sonra davacının menkul gayrimenkul hak ve alacakları üzerine konulan tüm hacizlerin (ihtiyati hacizler de dahil) tedbir kararına aykırı olduğuna" şeklinde karar verildiği anlaşılmıştır.
-
-İİK.nun 179/b maddesi hükmü gereğince açılan iflasın ertelenmesi davası nedeniyle verilen tedbir kararı üzerine, borçlu aleyhine 6183 sayılı Kanuna göre yapılan takipler de dahil olmak üzere evvelce başlamış veya başlatılacak takipler durur.
-
-…
-
-SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
+> Av. Hakan Dimdik, "İcra Hukukunda Şikâyete İlişkin Emsal Kararlar" › §3. TARAFLAR, GÖREV, YETKİ VE YARGILAMA USULÜ › IV. İCRA İŞLEMLERİNİN GERİ BIRAKILMASI VE TEDBİR · parça 8/11 · sıra 3245-3267. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 12. HD 2015/5205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174157100)
 
 2004 sayılı İcra ve İflas Kanunu'nun 62. maddesi gereğince takibin durdurulmuş olması, 4077 sayılı Tüketicinin Korunması Hakkında Kanun'un 10. maddesinden kaynaklanan şikayet ile İcra ve İflas Kanunu'nun 58. maddesinden kaynaklanan şikayetin incelenmesine engel olmadığı gibi her davanın açıldığı tarihteki koşullara göre değerlendirilip karara bağlanması gerekeceği dikkate alındığında şikayet tarihinden sonra borcun ödenmiş olması da keza anılan şikayetlerin incelenmesine engel değildir.
 
@@ -40,6 +31,8 @@ O halde mahkemece her iki şikayetin de esası incelenerek oluşacak sonuca gör
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2015/4022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202029000)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; şikayet olunan alacaklının icra dosyasında takibin durdurulmasına karar verildiği, bu sebeple hacizlerin düşmediği, yapılan sıra cetvelinin usul ve yasaya uygun olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -51,6 +44,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlar
 
 ## Yargıtay 12. HD 2014/24637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86852700)
+
 Bu nedenle Ağır Ceza Mahkemesindeki yargılama gerekçe gösterilerek icranın geri bırakılmasına karar verilmesi usulsüz ise de, İİK. nun 170/a-2 maddesi gereğince hakim, yasal sürede yapılan itiraz veya şikayet nedeniyle icra mahkemesine intikal eden işlerde, öncelikle, takip dayanağı senedin kambiyo vasfında olup olmadığını ve alacaklının kambiyo senetlerine özgü yol ile takip hakkının bulunup bulunmadığını re’sen inceleyerek, takibin iptaline karar verir.
 
 …
@@ -59,6 +54,8 @@ SONUÇ : Alacaklının temyiz itirazlarının yukarıda (1) nolu bentte yazılı
 
 ## Yargıtay 12. HD 2014/15585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85552400)
+
 Alacaklı tarafından borçlular ..... Kalıp Sanayi Kollektif Şirketi, .... Otomotiv Tic. Ltd. Şti, Ö.. D.. ve H.. D.. hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin borçlu k....şirket ile şikayetçi borçlular H.. ve Ö..'e 23.01.2013 tarihinde tebliğ edildiği, .... Kollektif Şirketi vekilinin 02.09.2013 tarihinde, Gebze 4. Asliye Hukuk Mahkemesinin 15.03.2013 tarihli ve 2012/680 esas, 2013/413 karar sayılı kararını icra dairesine sunarak takibin durdurulmasını talep ettiği, icra müdürlüğünce talep gibi işlemin ifasına karar verilerek takibin adı geçen şirket hakkında durdurulduğu anlaşılmaktadır. Borçlu k.. şirket ortakları Ö.. ve H..'in de icra mahkemesine başvurarak, diğer şikayetleri ile birlikte menfi tespit kararının kendilerini de kapsadığından bahisle takibin durdurulması gerekirken haciz işlemi yapılmasının usulsüz olduğunu ileri sürerek işlemin iptalini talep ettikleri, mahkemece borçluların talebinin kabulüne karar verildiği görülmektedir.
 
 …
@@ -66,6 +63,8 @@ Alacaklı tarafından borçlular ..... Kalıp Sanayi Kollektif Şirketi, .... Ot
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/13649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86902800)
 
 Borçlunun icra mahkemesine başvurusu; sair itirazları ile birlikte, usulsüz tebligat şikayeti ve İİK'nun 71. maddesine dayalı takibin kesinleşmesinden sonraki döneme ilişkin zamanaşımı şikayetidir. Mahkemece usulsüz tebligat şikayeti esastan, sair itiraz ve şikayetleri de süre yönünden reddedilmiştir.
 
@@ -77,6 +76,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2014/10755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87470800)
+
 Alacaklının borçlu aleyhine bir adet bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlattığı, takibin kesinleştiği, borçluların takibin kesinleşmesinden sonra Asliye Ticaret Mahkemesinde menfi tespit davası açtıkları, bu davada verilen tedbir kararı gereği ibraz edilen teminat mektubu karşılığında takibin durdurulduğu, bundan sonra borçluların Cumhuriyet Savcılığı’na yaptıkları şikayet üzerine alacaklı hakkında resmi belgede sahtecilik suçundan Ağır Ceza Mahkemesine dava açıldığı, bunun üzerine borçlular vekilinin icra müdürlüğüne başvurarak Ağır Ceza Mahkemesinde açılan dava nedeniyle icra takibinin HMK.nun 209. maddesi uyarınca durması gerekeceği iddiasıyla daha önce Asliye Ticaret Mahkemesinin tedbir kararı doğrultusunda verdikleri teminat mektubunun kendilerine iadesi talebinde bulunduğu, bu talebin reddi üzerine icra mahkemesine şikayet yoluna başvurduğu, mahkemece şikayetin kabulü ile HMK.nun 209. maddesi uyarınca takibin durdurulmasına, teminat mektubunun da iadesine karar verildiği anlaşılmaktadır.
 
 …
@@ -84,6 +85,8 @@ Alacaklının borçlu aleyhine bir adet bonoya dayalı olarak kambiyo senetlerin
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/2256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85630300)
 
 Yargıtay Hukuk Genel Kurulunun 16/03/2012 tarih ve 2012/12-47 E.-172 K.sayılı ilamında da açıklandığı üzere, genel mahkemede İİK.nun 72.maddesi anlamında menfi tespit davası açılmış olması, icra mahkemesinde görülmekte olan şikayet bakımından bekletici mesele yapılmasını gerektirmez. Hukuk Genel Kurulunca yapılan inceleme safhasında Asliye Hukuk Mahkemesinin ihale konusu taşınmazın tesliminin durdurulması hakkındaki ihtiyati tedbir kararı mevcut olup, 16/03/2012 tarihli ilamda menfi tespit davasının bekletici mesele yapılmasının gerekmediği belirtilmiş ise de, şikayet konusu edilen hususun içeriği itibariyle sözkonusu ihtiyati tedbir kararının değerlendirilmediği anlaşılmaktadır. Bu nedenle, üçüncü kişinin asliye hukuk mahkemesince verilen tedbir kararının teslime engel olacağı yönündeki şikayetinde ihtiyati tedbir kararının taşınmazın teslimine engel olup olmayacağının irdelenmesi gerekir.
 
@@ -93,11 +96,15 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme karar
 
 ## Yargıtay 12. HD 2013/29119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55763000)
+
 İİK'nun 276/3. maddesinde; icranın geri bırakılmasına ilişkin 36. madde hükümlerinin burada da uygulanacağı belirtilmiş olup, somut olayda icra müdürü tarafından belirlenen teminatın şikayetçi tarafından yatırılmamış olması sebebi ile şikayetin reddine karar verilmesi gerekirken, İİK'nun 276. maddesi gereğince verilen kararlarda icranın geri bırakılmasına dair hükümlerin uygulanmayacağı gerekçesi ile yazılı şekilde hüküm tesisi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
 
 SONUÇ : Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2013/22804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52439600)
 
 Buna göre şikayetin konusu Asliye Ticaret Mahkemesinden verilen tedbir kararının infazı ile ilgili olup, ihtiyati tedbir kararının uygulanması icra işlemi sayılmayacağından tedbir kararının infazı ile ilgili şikayetleri inceleme görevi kararı veren Asliye Ticaret Mahkemesine aittir. Zira icra müdürünün görevi ihtiyati tedbir infaz memurluğu niteliğindedir.
 
@@ -106,6 +113,8 @@ O halde icra mahkemesince ihtiyati tedbir kararının infazı ile ilgili olarak 
 SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/36081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57012900)
 
 Mahkemece, evrak üzerinde, şikayet dilekçesi borçlulara tebliğ edilmeksizin alacaklı bankanın şikayeti kabul edilerek işlemin iptaline karar verilmiştir.
 
@@ -119,11 +128,15 @@ SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2012/28112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57674900)
+
 Borçlu hakkındaki icra takibi bahsi geçen tedbir kararından önce başlatılmıştır. Söz konusu bu tedbir kararı, bu karardan önce yapılan takiplerin durdurulmasına neden olur. Somut olayda iflasın ertelenmesi kararından önce alacaklının takip yaptığı ve şikayet eden borçlunun araçları üzerine de tedbir kararından sonra haciz konulduğu görülmektedir. O halde mahkemece şikayetin kabulü ile borçlu hakkındaki haciz işlemlerinin iptaline ve araçlar üzerine konulan hacizlerin kaldırılmasına karar verilmesi gerekirken yazılı şekilde şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57651600)
 
 İİK. nun 33/a-2.maddesi uyarınca; “Alacaklı, icranın geri bırakılması kararının kesinleştiğinin kendisine tebliğinden sonra, zamanaşımının vaki olmadığını ispat sadedinde ve 7 gün içinde umumi mahkemelerde dava açabilir. Aksi takdirde icrası istenen ilamın zamanaşımına uğradığı hususu kesin hüküm teşkil eder.” Buna göre icra mahkemesince zamanaşımı itirazının kabulüne karar verilmesi ile icra takibi son bulur. Ancak, bunun için alacaklının İİK. nun 33/a-2.maddesine göre yedi gün içinde dava açıp açmayacağı beklenmelidir. Dava için maddede öngörülen yedi günlük sürenin bitimine kadar icra takibi olduğu yerde durur. Alacaklı bu süre içinde dava açarsa, bu davanın sonucuna kadar takip durmaya devam eder. Alacaklı bu davayı kazanır ise duran icra takibine devam edilir. Kaybetmesi veya yedi gün içinde dava açmaması halinde ise alacağın zamanaşımına uğradığı hususu kesin hüküm teşkil eder ve icranın geri bırakılması kararı, takibin iptaline ilişkin sonuçları doğurur. (Prof. Dr. Baki KURU İcra ve İflas Hukuku C.3,5.2300-2301)
 
@@ -134,6 +147,8 @@ Somut olayda, alacaklının çeke dayalı olarak başlattığı kambiyo senetler
 SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile Gaziantep 1.İcra Mahkemesi'nin 15/02/2011 tarih ve 2011/8-111 K.sayılı kararının hüküm bölümünün birinci paragrafında yer alan “ihale bedelinin %10'u oranında para cezasının davacıdan alınarak hazineye irat kaydına” sözcüklerinin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2009/22581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68840200)
 
 Takibe konu yapılan karar, ilam niteliği taşımadığından icra-i takip konusu yapılamaz. Zira anılan karar HUMK. 101. vd. maddelerine uygun olarak verilmiş bir tedbir kararı olup, icra müdürünün buradaki görevi ara kararının infazına ilişkin olmakla, takip hukuku bakımından bir görevi bulunmamaktadır. Bu tedbir kararının infazına ilişkin şikayetleri inceleme makamı tedbiri veren mahkemeye ait olacağından, icra mahkemesi şikayeti incelemeye görevli değildir. O halde mahkemece görev nedeniyle istemin reddi gerekirken işin esasının incelenerek sonuca gidilmesi isabetsizdir.
 
@@ -236,3 +251,24 @@ A.Ş. tarafından borçlular dava dışı ....Şti. ve .... ile davalı aleyhine
 …
 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
+
+## İstanbul BAM 44. HD 2026/1118 K.
+
+Davalı vekili cevap dilekçesinde özetle; Müvekkili ...'un 19/03/2019 tarihine kadar davacı şirketin ortağı olduğunu, .... Noterliğinin 19/03/2019 tarihli ... yevmiye nolu Limited Şirket Pay Devri Sözleşmesi ile şirkette bulunan ortaklık hissesini...'a devrettiğini, davalının, şirket ortağı olduğu süre içerisinde Türk Ticaret Kanunu hükümlerine uygun olarak şirkete defalarca borç para verdiğini, şirkete borç olarak verilen paraların bir kısmı şirket tarafından davalı müvekkiline ödendiğini, ancak 277.985,00 TL bakiye borcun ödenmediğini, davalı tarafından borçlu şirkete, bakiye alacağın ödenmesi için ....
+
+…
+
+İlk Derece Mahkemesi kararıyla; Davanın açıldığı 23/12/2021 tarihi itibarıyla icra takibinin kesinleşmesi nedeniyle davacı tarafından ... ....İcra Müdürlüğü'nün ... Esas sayılı dosyasındaki borcun davacı tarafından tamamen ödendiği anlaşılmaktadır.
+
+…
+
+Davacı vekili istinaf dilekçesinde özetle; davalı tarafça başlatılan ilamsız icra takibinde ödeme emrinin usulsüz tebliğ edildiğini, bu durumun... 3.
+
+…
+
+İstanbul .... İcra Müdürlüğü'nün ... Esas sayılı dosyasında, davalı alacaklı tarafından, davacı aleyhine 277.985,00 TL., asıl alacak, 3.358,67 TL., işlemiş faiz olmak üzere toplam 281.343,67 TL., alacağın tahsili amacı ile ilamsız icra takibi başlatıldığı, davacı tarafından icra mahkemesinde, icra dosyasından gönderilen ödeme emrinin usulsüz tebliğ edildiği gerekçesi ile dava açıldığı, İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2019/983 Esas, 2019/1026 Karar sayılı kararı ile yapılan tebligatın usule uygun yapıldığı gerekçesiyle şikayetin reddine karar verildiği, işbu karara karşı istinaf başvurusunun esastan reddine karar verildiği, kararın temyiz edilmesi neticesinde, Yargıtay 12. Hukuk Dairesinin 2021/934 Esas-2021/7122 Karar sayılı ilamı ile usulsüz tebligat şikayeti yerinde görülerek ilk derece mahkemesi kararının bozulmasına karar verildiği, bozma kararı neticesinde, İstanbul Anadolu 3. İcra Mahkemesi'nin 26/10/2021 tarihli, 2021/379 esas, 2021/676 karar sayılı kararı ile, İstanbul ....İcra Müdürlüğü'nün ...
+Esas sayılı dosyada borçluya gönderilen ödeme emri tebliğ tarihinin 27.09.2019 tarihi olarak DÜZELTİLMESİNE, davacı borçlu hakkında yapılan takibin DURDURULMASINA karar verildiği, kararın 13/01/2022 tarihinde kesinleştiği, davacı tarafından 09.03.2021 tarihinde icra dosyasına 372.407 TL’nin ödendiği anlaşılmıştır.
+
+…
+
+Usûl ve yasaya uygun ... .... Asliye Ticaret Mahkemesi'nin .../12/2023 tarih ve 2021/... E., 2023/... K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …

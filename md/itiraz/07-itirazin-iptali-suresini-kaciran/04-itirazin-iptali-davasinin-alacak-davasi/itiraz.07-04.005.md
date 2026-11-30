@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/9369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854519300)
+
 Davacı, 2012 yılından 2017 yılı sonuna kadar davalı bankanın Erzincan Şubesinin vekilliğini yaptığını, bu süreçte vekalet ücretlerinin ödenmediğini, ayrıca aynı dönemde şubeye ait takip dosyalarının kendisine haber verilmeksizin, bu konuda muvafakati ve onayı alınmaksızın İstanbul ilindeki sözleşmeli avukatlar tarafından takibine karar verildiğini ve kendisine yeni dosya ataması yapılmayarak zımnen azledildiğini, bunun üzerine davalıya .... Noterliğinin 01/08/2017 tarih ve 7449 yevmiye nolu ihtarnamesini gönderdiğini, hem takibinde olan ceza, hukuk ve dava dosyaları ile icra takipleri, hem de temlik edilmek suretiyle varlık şirketlerine satılan icra takiplerinden doğan vekalet ücretlerinin ödenmesini talep ettiğini, davalının bu taleplerine olumsuz cevap vermesi ve vekalet ücretlerini ödemekten imtina etmesi nedeniyle ....
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacının sair temyiz itiraz
 
 ## Yargıtay 3. HD 2022/9198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854444800)
+
 Davacı; işlettiği yol kenarı otopark ücretinin tahsili için hakkında başlattığı takibe, davalının takibe haksız olarak itiraz ettiğini ileri sürerek; takibe vaki itirazın iptaline, lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı, davanın reddini istemiştir.
@@ -56,6 +60,8 @@ Adalet Bakanlığının 20/10/2022 tarihli yazısında; davacı vekilinin, 23/06
 SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının kanun yararına temyiz talebinin kabulü ile HMK'nın 363 üncü maddesinin ikinci fıkrası uyarınca kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/4197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790157500)
 
 Davacı vekili, davalının temsilcisi bulunduğu dava dışı şirketin dava dışı bankaya kredi sözleşmesinden kaynaklanan borcuna müvekkilinin, davalının ve dava dışı ...'un müşterek borçlu müteselsil kefil olduklarını, kredi borcunun ödenmemesi üzerine borcun müvekkili ve dava dışı ... tarafından 1/2 oranında paylaşılarak ödendiğini, müvekkilinin yaptığı ödemenin 1/3'nün davalıdan tahsili için girişilen takibe davalı tarafından itiraz edildiğini ileri sürerek, icra takibine itirazın iptalini talep ve dava etmiş; yargılama aşamasında ıslah dilekçesiyle alacak talebinde bulunmuştur.
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün te
 
 ## Yargıtay 3. HD 2022/3257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760101300)
+
 Taraflar arasında karşılıklı olarak görülen itirazın iptali ve alacak davasının mahkemece yapılan yargılaması sonucunda, asıl ve karşı davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalı / karşı davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
 
 …
@@ -78,6 +86,8 @@ Taraflar arasında karşılıklı olarak görülen itirazın iptali ve alacak da
 Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2022/2308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751271300)
 
 Davacı; davalının 05/02/2017 başlangıç tarihli kira sözleşmesi ile dava konusu taşınmazda kiracı olduğunu, sözleşme ile aylık kira bedelinin 11.000 TL olduğunun ve kira bedellerinin her ayın 9. günü akşamına kadar belirtilen banka hesabına ödeneceğinin kararlaştırıldığını ancak davalının bugüne kadar hiçbir kirayı zamanında ödemediğini, 11/10/2017 tarihli ihtarname ile peşin ödenmesi gereken 2017 Ağustos, Eylül ve Ekim aylarına ilişkin kira bedellerinin 30 gün içinde ödenmesi hususunun davalıya bildirildiğini, ödeme yapılmaması nedeniyle davalı hakkında Bakırköy 10.
 
@@ -94,6 +104,8 @@ Bölge adliye mahkemesince; itirazın iptali davasının belirsiz alacak davası
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uyarınca bölge adliye mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/1932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750468600)
 
 Davacı vekili, davacı ile davalı arasında alım satım sözleşmesi imzalandığını, ürünlerin davalıya teslim edildiğini, ürünlerin bedelinin ödenmemesi üzerine başlatılan icra takibe davalının vadesi gelmiş herhangi bir borcu olmadığını belirterek itiraz ettiğini, TBK’nın 207/2. maddesinde sözleşmede aksi kararlaştırılmadıkça satıcı ve alıcının edimlerinin aynı anda ifa etmekle yükümlü olduğunu, taraflar arasındaki sözleşmede satışın vadeli şekilde yapıldığını düzenleyen bir hüküm olmadığını, taraflar arasındaki sözleşmenin 7.5. maddesinde, sözleşme bedelinin %30'u oranında ön avans, %30'u oranında ham madde bedeli, geri kalan bedelin ise ürün tesliminden ve fatura tarihinden sonraki 90-120-150 gün vadeli olarak çek olarak verileceğinin düzenlendiğini, vade kararlaştırılmadığını, davalı tarafından ödeme yapılmadığını, herhangi bir çekin de teslim edilmediğini ileri sürerek, itirazın iptalini ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -113,6 +125,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 3. HD 2021/9901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710379900)
+
 Davacı asıl davasında; arsa sahibi davalılar tarafından verilen vekaletname ile sözleşme yapma yetkisi verilen ... Konut Yapı Kooperatifi ile 24/08/2005 tarihinde Yapı Denetimi ve Hizmet Sözleşmesi imzaladıklarını, sözleşmedeki yükümlülüklerini yerine getirdiklerini, ancak hizmet bedelinin ödenmediğini, ödenmeyen alacağın tahsili için başlattıkları icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek, davalıların icra takibine vaki itirazlarının iptali ile icra inkar tazminatına hükmedilmesini istemiş, birleşen davasında ise asıl davadaki davalı ...'ın davadan önce vefat etmesi nedeni ile mirasçıları olan davalılardan aynı sebeplerle 104.897,00 TL alacağın faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -128,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 11. HD 2019/4998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517153400)
+
 Davacı vekili, gerçek kişi davalılar ile bu dosyadan tefrik kararı verilen Alfa ... AŞ, Asya Akaryakıt .. AŞ, Fullgaz Petrol Ürünleri ....AŞ ve Arista Yatırım ...
 
 …
@@ -142,9 +158,11 @@ Ancak yukarıda yapılan özetten de anlaşıldığı üzere dava terditli olara
 
 …
 
-SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ..., ..., ... ve Mahmut Arslan vekilinin adli yardım talebinin kabulü ile temyiz itirazlarının incelenmesine, (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalılar ..., ..., ... ve Mahmut Arslan vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ..., ..., ... ve ... vekilinin adli yardım talebinin kabulü ile temyiz itirazlarının incelenmesine, (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalılar ..., ..., ... ve ... vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2019/3427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515598300)
 
 Davalı, davaya cevap vermemiştir.
 
@@ -162,6 +180,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Yargıtay Cumhuriyet Başsavcılığı
 
 ## Yargıtay 20. HD 2018/7511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465764200)
+
 Davacı vekili 22/12/2014 tarihli ıslah dilekçesi ile itirazın iptali olan davasını alacak davasına dönüştürmüş ve 6.966.00 TL ortak gider alacağının davalıdan tahsilini istemiştir.
 
 Mahkemece ... 8.
@@ -175,6 +195,8 @@ HMK'nın 176. maddesine göre taraflardan her biri, yapmış olduğu usul işlem
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/1951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420925800)
 
 Davacı vekili, davalı ile aralarındaki sözlü anlaşmaya binaen dava dışı firmadan satın alınan kömürlerin nakliyesinin yapılarak davalı adına dava dışı şirkete teslim edildiğini, kömür bedeli ve nakliye için fatura düzenlenerek davalıya gönderildiğini, bedelin ödenmemesi üzerine icra takibine geçildiğini, davalının açılan bu takibe itiraz ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000 TL’nin faizi ile birlikte davalıdan tahsilini talep etmiş, 14.12.2015 tarihli ıslah dilekçesi ile talebini 99.004,59 TL’ye yükseltmiştir.
 
@@ -190,6 +212,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409757200)
+
 Davacı vekili; müvekkiline zorunlu mali sorumluluk sigortalı, davalı ...'a ait, diğer davalı ...'nin sürücüsü olduğu araç ile, sürücüsünün alkollü iken gerçekleşen kazasında ölen kişinin hak sahiplerine 15.371,00 TL ödendiğini, ödenenin rücuan tahsili amacı ile takip başlatıldığını açıklayıp itirazın iptali ile 15.271,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ..., aracı diğer davalıya sattığını, sorumluluğunun bulunmadığını savunmuştur.Davalı ..., kaza sırasında alkollü olduğunu belirtmiştir.Mahkemece yapılan yargılama neticesinde, alınan bilirkişi raporu ve tüm dosya kapsamına göre davacının davalı ... (mirasçıları) aleyhine açmış olduğu itirazın iptali davasının reddine, davacının davalı ... aleyhine açmış olduğu davanın kabulü ile 15.371,00 TL rücuen tazminat alacağının bu davalıdan tahsiline karar verilmiş; hüküm, davalı ... ve ...'nin vasisi ... tarafından temyiz edilmiştir.
@@ -204,6 +228,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... ve ...'nin va
 
 ## Yargıtay 19. HD 2017/6925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376130600)
+
 Davacı vekili, davalı ... Ltd.Şti.nin müvekkili şirketin akaryakıt bayisi olduğunu, cari hesap ilişkisinden kaynaklanan borcun davalı şirket tarafından ödenmemesi üzerine başlatılan ipoteğin paraya çevrilmesi yoluyla takibe davalıların itiraz ettiğini ileri sürerek itirazın iptali ile %20 oranında tazminata karar verilmesini talep ve dava etmiş, yargılama sırasında ıslah yolu ile davayı alacak davasına çevirerek 721.587,67 TL alacağın avans faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -217,6 +243,8 @@ Asıl borçlu... Ltd. Şti. yönünden ise ; İİK 45. maddesi uyarınca, alaca�
 SONUÇ: Yukarıda açıklanan nedenle hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/3940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358406600)
 
 Davacı vekili asıl dava dilekçesinde; .... Belediyesine ait ....’te bulunan AVM nin 01/02/2011 başlangıç tarihli 10 yıl süreli kira sözleşmesi ile kiralandığını, ....
 
@@ -234,6 +262,8 @@ SONUÇ:Yukarıda 2 ve 3 No'lu bentlerde açıklanan nedenlerle davalı-birleşen
 
 ## Yargıtay 13. HD 2015/29503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134808500)
+
 Davacı, davalı borçludan olan alacağına karşılık 03.07.2002 keşide tarihli 107.640,00 TL’lik çek tanzim ederek verdiğini, ancak çekten doğma borcun ödenmemesi üzerine İstanbul 2.İcra Müdürlüğü'nün 2006/2036 esas sayılı dosyası üzerinden takip yapıldığını, davalının itirazı üzerine takibin durduğunu ileri sürerek, davalının icra takibine vaki itirazın iptali ile %40 icra inkar tazminatına karar verilmesini istemiş ise de; davacı, 24.10.2011 tarihli ıslah dilekçesiyle davaya alacak davası olarak devam edilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -247,6 +277,8 @@ Davacı eldeki dava ile, itirazın iptaline karar verilmesini istemiş ise de 24
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı lehine BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/8359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365853000)
 
 Davacı vekili, müvekkiline kasko sigorta sözleşmesi ile sigortalı araçın davalıya ait iki adet büyükbaş hayvanın yola çıkması sonucu meydana gelen trafik kazasında hasarlandığını belirtip, sigortalıya ödenen hasar bedelinin tahsili için yapılan icra takibine vaki itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/1620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975360100)
+
 Dava , menfi tespit ve senedin iptali istemine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ Rapor konusunda uzman bilirkişi tarafından gerekli teknik cihazlar kullanılma
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 10/12/2019 tarih ve 2017/620 E. 2019/954 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969624500)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 5.Asliye Ticaret Mahkemesi'nin 22/06/2022 tarih ve 2020/16 Esas - 2022/565 Karar sayılı kararıyla; "...Yapılan yargılama sonucu davacı taraf her ne kadar dava konusu edilen İstanbul Anadolu ...
 
@@ -46,6 +50,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-Davacı vekilinin istinaf iste
 
 ## İstanbul BAM 44. HD 2023/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979111400)
+
 2015/218 K. sayılı dosyasında, sanıklardan ...'in nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlemediğinden ayrı ayrı beraatine, sanıklardan ... üzerine atılı nitelikli dolandırıcılık suçundan unsurları oluşmadığından beraatine, sanık ...'ün resmi belgede sahtecilik suçundan mahkumiyetine, HAGB'ye, icra takibine konu çekin karar kesinleştiğinde son yetkili hamil ...'e iadesine, beraat kararları yönünden temyiz yolu açık, ... resmi belgede sahtecilik suçundan itiraz yolu açık olmak üzere karar verildiği görülmüştür. Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. Davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukukî ilişkiyi (meselâ borcu) sadece inkâr etmekle yetinmekte ise, yani bu hukukî ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise ispat yükü davalıya düşer. Çünkü hukukî ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıya düşer (6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) m. 190;
 4721 sayılı Türk Medeni Kanunu (TMK) m.6).Fakat, menfi tespit davasını açan davacı (borçlu), davalının (alacaklı) varlığını iddia ettiği hukukî ilişkinin hiç doğmadığını iddia etmeyip, bilakis bu ilişkinin doğduğunu bildirerek başka bir nedenle hukukî ilişkinin geçersiz olduğunu veya son bulduğunu ileri sürmekte ise bu iddiayı ispat yükü TMK’nın 6. maddesi gereğince davacıya düşer. Örneğin; alacaklının dayandığı senedin karşılıksız olduğunu ispat yükü, davacıya (borçluya) düşer. Bunun gibi, davacı (borçlu), davalının (alacaklının) iddia ettiği alacağın ödeme, ibra ve takas gibi bir nedenle son bulduğunu ileri sürerse, bu iddiayı ispat yükü de davacı borçluya düşer (Kuru-El Kitabı, s.370 ilâ 372).Somut olayda takibe konu çekin bankaya ibraz tarihi itibariyle lehtar ...'nın isminin üzeri çizilerek ... olarak lehtar isminin yazıldığı, paraf imzasının keşideciye ait olduğu, 25/02/2013 keşide tarihinin düzeltilerek 25/06/2013 tarihinin yazıldığı, keşideci parafının yer aldığı, daha sonra çekin lehtar ... imzası ile ciroya çıkarıldığı, ...'nın kaşesinin ve imzasının iptal edildiği, altında tekrar ... kaşesi ve imzası bulunduğu, bu kişi tarafından ...
 
@@ -57,6 +63,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 16. HD 2023/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947403800)
+
 G E R E K Ç E: Dava; kıymetli evraktan ötürü borçlu olunmadığına dair açılan menfi tespit davasıdır. Davacılar tarafından zayi olduğu ve üzerindeki imzanın davacı ... Limited Şirketi yetkilisine ait olmadığı iddia edilen çekin icra takibine konu edilmemesi, icra takibine konu edilmişse takibin durdurulması için ihtiyati tedbir kararı talep edilmesi üzerine Mahkemece "İİK'nın 72/2. maddesi uyarınca icra takibine başlanmadan önce açılan menfi tespit davalarında talep üzerine takibin durdurulmasına karar verilebileceğinden ihtiyati tedbir talebinin %20 oranında teminat mukabilinde kabulüne; ihtiyati tedbir talebinin KABULÜ ile; dava konusu ... Uncalı/Antalya Şubesine ait, 28/02/2023 tarihli, ... çek numaralı, 50.000,00 TL bedelli çekin dava tarihi olan 02/03/2023 tarihi itibarıyla icra takibine konu edilmemesine, dava konusu çekin 02/03/2023 dava tarihinden sonra icra takibine konu edilmiş ise icra takibinin durdurulmasına," karar verilmiş, davalılardan ... Anonim Şirketi'nin karara itiraz etmesi üzerine duruşma yapılarak, itirazın reddine karar verilmiş, davalı ... Anonim Şirketi'nin vekili karara karşı istinaf yargı yoluna başvurulmuştur.
 İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Dosya incelendiğinde; çeki keşide eden davacı ... Sanayi ve Ticaret Limited Şirketi tarafından imza inkarında bulunulmadığı, çekte lehtar ve ilk ciranta olan davacı ... Ticaret Limited Şirketi tarafından imza inkarında bulunulduğu, ancak çekteki imzanın imza inkarında bulunan davacı şirketin yetkilisine ait olmadığına dair dosyaya bir delil sunulmadığı, iddianın yaklaşık olarak ispat edilemediği, bu nedenle çeki ciro yoluyla devralan son hamil davalı ... Anonim Şirket'nin ihtiyati tedbir kararına yaptığı itirazda haklı olduğu, bu davalı yönünden tedbirin kaldırılması gerektiği anlaşılmakla, davalının istinaf talebinin kabulüne, İstanbul 8. Asliye Ticaret Mahkemesi'nin tarihli 26/04/2023 tarihli, 2023/145 E. sayılı ara kararının kaldırılmasına, yeniden yargılama yapılması gerekmediğinden hüküm kurularak, davalı ... Anonim Şirketi'nin ihtiyati tedbir kararına yapmış olduğu itirazın kabulüne, İstanbul 8. Asliye Ticaret Mahkemesi 07/03/2023 tarihli 2023/145 sayılı ihtiyati tedbir kararının itiraz eden ...
 Anonim Şirketi için kaldırılmasına karar vermek gerekmiştir.
@@ -64,6 +72,8 @@ Anonim Şirketi için kaldırılmasına karar vermek gerekmiştir.
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalı ... Anonim Şirketi vekilinin istinaf isteminin esastan KABULÜNE, 2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İSTANBUL 8. ASLİYE TİCARET MAHKEMESİ'nin 26/04/2023 tarihli 2023/145 E. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2023/1451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948638300)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 15.Asliye Ticaret Mahkemesi'nin 10/11/2021 tarih ve 2020/771 Esas - 2021/892 Karar sayılı kararıyla; "...Mahkememizin önceki kararında, Adli Tıp Kurumu Başkanlığından alınan rapora istinaden imzanın davacının eli ürünü olmaması nedeni ile davanın kabulüne karar verildiği anlaşılmıştır. Bakırköy 16.
 
@@ -77,6 +87,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## İstanbul BAM 44. HD 2023/1417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978507800)
+
 Davanın konusu menfi tespit davasıdır. İstanbul ... İcra Müdürlüğünün ... E. sayılı dosyasında alacaklı ... tarafından borçlular ... Bankası A.Ş. ve ... aleyhine dava konusu çeke istinaden kambiyo senedine dayalı icra takibi başlatılmıştır.Davacı banka tarafından davalılardan ... ... ... araba almak isteği ile bankadan kredi çekmek istediği, kredi işlemlerinin başlatıldığı, kredi talebinin uygun görüldüğü, krediye istinaden diğer davalı ... adına dava konusu 1.000.000,00 TL'lik çekin düzenlendiği, daha sonra ... kredi çekmekten vazgeçtiğini beyan etmesi üzerine çekin geri istendiği, iade edilmediği, proforma faturanın da sahte olduğunun bu aşamada tespit edildiği, banka adına çeki imzalayarak veren kişilerin yetkili olmadıklarını belirterek dava konusu çek nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.Davalılardan ... hakkında açılan davanın imza incelemesi gerektiği belirtilmek suretiyle bu davanın tefriki ile mahkemenin 2019/620 Esasına kaydedildiği görülmüştür. İstanbul 8. İcra Mahkemesinin 2014/1320 E.
 2014/1156 K. sayılı kararında davacının ..., davalının ... olduğu, dava konusunun imzaya itiraz olduğu, davanın feragat nedeniyle 09.12.2014 tarihinde reddine karar verildiği görülmüştür. İstanbul CBS 2014/110606 E. 2015/45322 karar sayılı kararında 28.05.2015 tarihinde kovuşturma yapılmasına yer olmadığına karar verilmiştir. İstanbul CBS 2015/109244 E. 2015/78577 K. sayılı kararı ile CBS'nin 2014/110606 sr. numarasında KYOK kararı verildiği, itiraz üzerine kararın kaldırıldığı, proforma faturanın aslının elde edilemediği sahtecilik incelemesinin yaptırılması mümkün olmadığından 03.11.2015 tarihinde kovuşturmaya yer olmadığına karar verilmiştir. Dava konusu çekin ... Bankası Kapalı Çarşı şubesine ait olduğu, çek keşide tarihinin 18.08.2014 tarihi, çek bedelinin 1.000.000,00 TL olduğu, keşidecisinin ... Bankası A.Ş.'yi temsilen ... tarafından düzenlendiği, lehtarın ... olduğu, işbu çekin ... emrine 1.000.000,00 TL bloke edildiğinin 18.08.2014 tarihinde belirtildiği, akabinde davacı bankaya ait kaşenin .. kaşe ve imzasının yer aldığı görülmüştür.
 
@@ -85,6 +97,8 @@ Davanın konusu menfi tespit davasıdır. İstanbul ... İcra Müdürlüğünün
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 14. Asliye Ticaret Mahkemesi'nin 05/12/2019 tarih ve 2014/1109 E., 2019/1229 K. sayılı kararına karşı davalı .... vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/1375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978874900)
 
 Dava, icra takibinden sonra açılan ve kambiyo senedine bağlı olarak başlatılan icra takibinden dolayı borçlu olmadığının tespit istemine ilişkin olup, istinafa konu uyuşmazlık, mahkemece verilen, icra takibinin teminatsız olarak tedbiren durdurulmasına yönelik ara kararın kaldırılması istemine ilişkindir.
 
@@ -95,6 +109,8 @@ Dava, icra takibinden sonra açılan ve kambiyo senedine bağlı olarak başlat�
 Kambiyo senedine dayanan ve icra takibinden sonra açılan menfi tespit davasında 6100 sayılı HMK'nın 209. maddesi uyarınca takibin durdurulmasına karar verilemeyecek ise de; takibe konu senedin sahte olduğunun ceza mahkemesi ile ortaya çıkması ya da bir ceza soruşturmasında senedin geçersizliği ile ilgili yeterli delillerin mevcut olması halinde davacının artık soyut bir iddiasından bahsetmek mümkün olmayacağından 6100 sayılı HMK.'nın 389. maddesi nazara alınarak takibin durdurulmasına karar verilebilecektir. Davacının sahtecilik iddiası soyut bir iddia olmaktan çıkıp somut bir hal aldığında, mahkemenin açılan davayı sadece 2004 sayılı İİK.'nın 72. maddesine göre açılmış bir dava olması nedeniyle bu maddede öngörülen tedbirler dışındaki tedbirleri uygulamaması davacının sahte senede dayalı başlatılan takip nedeniyle ileride telafisi mümkün olmayan zararlara uğramasına yol açabilecektir. Bu nedenle mahkemenin 6100 sayılı HMK.'nın 389 maddesi gereğince bir karar vermesi gerekecektir.
 
 ## İstanbul BAM 44. HD 2023/1226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954573500)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın KISMEN KABULÜ İLE 20/02/2015 tanzim tarihli 30/04/2015 vadeli 26.000,00-TL bedelli senet yönünden davacının davalı ... Taş.
 
@@ -127,6 +143,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/1158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975292200)
+
 …
 
 : Dava; kambiyo senedine (Çek) dayalı icra takibi nedeniyle borçlu olunmadığının tespiti(menfi tespit) davasıdır. İlk derece mahkemesince davanın kabulüne karar vermiş, karara karşı davalılardan ... Ltd.Şti. vekilince istinaf yasa yoluna başvurulmuştur. İstinafa gelen uyuşmazlık temelde; Çek üzerindeki imzanın davacı şirket yetkililerine ait olup olmadığı ve davalıya yükletilen yargılama giderlerinin doğru olup olmadığı noktasındadır. Davaya konu çek, davalı keşideci ... İnşaat Ltd. Şti. tarafından, davacı lehtar olarak gösterilerek 28/02/2018 tarihide keşide edilmiş, bilahare çek üzerindeki tarih 28/04/2018 olarak değiştirilerek paraflanmış olduğu, çekte ilk cirantanın lehtar davacı, sonraki cirantaların sırasıyla ... Ltd. Şti., ...Ltd. Şti., ... Elektronik A.Ş. olduğu bu haliyle takasa ibraz edildiği, takastan sonra ... Ltd. Şti. tarafından bankaya yeniden ibraz edilerek çek yaprağı teminat bedelinin tahsil edildiği, çeke dayanarak ... Ltd. Şti. tarafından İstanbul ... İcra Müdürlüğü'nün ... Esas dosyası ile kendisinden önceki cirantalar ciranta ... Ltd. Şti., davacı lehtar ... A.Ş ve keşideci ... Ltd. Şti. hattında takip başlattığı görülmektedir.
@@ -136,6 +154,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... ve Müh. San. ve Tic. Ltd. Şti. vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916552200)
 
 G E R E K Ç E: Çeke dayalı menfi tespit davasında, ilk derece mahkemesince çekteki imzanın lehtar davacı ...Ltd. Şti.'ne ait olmadığı, ciro silsilesinde şeklen kopukluk bulunduğu, ilk cironun lehtara ait olması gerekirken, lehtar ile ilk ciro edenin farklı olması durumunda ciro silsilesinde kopukluk olması durumunda, davalı hamilin meşru hamil kabul edilemeyeceği gerekçesiyle, davanın kısmen kabulüne, davacıların İstanbul ... İcra Müdürlüğü’nün ... E. sayılı ve İstanbul ... İcra Müdürlüğü’nün ... E. sayılı icra dosyalarının dayanağını oluşturan çeklerden dolayı davalıya borçlu olmadıklarının tespiti ile takiplerin iptaline, çeklerin iptali talebi ile kötüniyet tazminatı talebinin reddine karar verilmiştir. Davalı vekili istinaf başvurusunda bulunmuştur. İstinaf incelemesi 6100 Sayılı HMK 355. Madde gereğince, istinaf dilekçesinde ileri sürülen sebepler ile kamu düzeniyle ilgili hususlarla sınırlı olarak yapılmıştır. Dava dilekçesinde davacılar vekilinin, müvekkillerinin ... A.Ş. Merter Şubesine ait ... numaralı 07/09/2018 tarihli 89.000,00 TL tutarında ve ... A.Ş.
 Merter Şubesine ait ... numaralı 14/09/2018 tarihli 89.099,07 TL tutarında iki tane çekten kaynaklanan borcunun bulunmadığının tespitini talep ettiği, mahkemece alınan bilirkişi raporunda bu iki çek aslının İcra Mahkemelerinden getirtilerek incelendiği ancak dava dilekçesinde ... A.Ş. Merter Şubesine ait ... numaralı 07/09/2018 tarihli 89.000,00 TL bedelli çekin İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı icra dosyasında takibe konu edildiği beyan edilmiş ve mahkemece bu icra dosyasına konu borçtan davacıların borçlu bulunmadığına karar verilmişse de, bu icra dosyasına konu çekin ... Beşiktaş Şubesi'ne ait 06/09/2018 keşide tarihli 60.000,00 TL bedelli çek olduğu, davacıların icra takibinde borçlu olarak yer almadıkları gibi, çekte de ciro ve imzalarının bulunmadığı, mahkemece incelenen çek ile takibe konu çekin farklı çekler olduğu ve davacıların çekte kaşe ve imzalarının bulunmadığının dikkate alınmaksızın, eksik inceleme ile İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı icra dosyası yönünden kabul kararı verilmesinin yerinde olmadığı kanaatine varılmıştır. Mahkemenin kabulü yönünden de; davada keşideci davacı şirket ...

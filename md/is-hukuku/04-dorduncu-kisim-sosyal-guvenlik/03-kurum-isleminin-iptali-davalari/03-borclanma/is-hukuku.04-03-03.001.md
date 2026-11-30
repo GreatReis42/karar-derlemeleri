@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2005/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76685600)
+
 1479 sayılı Kanunun ek 9. maddesi hükmüne göre, sigortalılara askerlikte er olarak geçen hizmet süreleriyle yedek subay okulunda geçen sürelerinin tamamını borçlanma olanağı getirilmiştir. Bu yönde, askerlik borçlanmasıyla askerlikte geçen süreler borçlanılarak sigortalılık süresine eklenmektedir. Askerlikte geçen sürelerin sigortalılık süresi olarak değerlendirilebilmesi için de; öncelikle borçlanma iradesinin Kuruma karşı ortaya konması, borçlanılan primin hak düşürücü süre niteliğindeki yasal süre içerisinde Kuruma ödenmesi gerekmektedir.
 
 ## Yargıtay 10. HD 2026/6121 K.

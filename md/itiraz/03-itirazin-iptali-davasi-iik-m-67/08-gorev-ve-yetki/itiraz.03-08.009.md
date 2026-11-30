@@ -56,6 +56,8 @@ Somut olayda davacı tarafından iflas yoluyla yapılan icra takibinin itirazla 
 
 ## İstanbul BAM 13. HD 2026/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203487300)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında; iş güvenlik koruyucu malzemeleri, iş elbiseleri, iş güvenlik malzemeleri, paketleme bantları vb malzemelerin alım satımına yönelik ticari ilişki bulunduğunu, davalının 13/08/2024 tarihinde davacıya gönder-diği "... olarak ana yüklenicisi olduğumuz ...Projesi kapsamında malzeme tedariki için şirketinizden birim fiyat usulü teklif almaktan memnuniyet duyacağımızı bildiririz.
 
 …
@@ -69,6 +71,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## Adana BAM 14. HD 2026/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203210500)
+
 …
 
 .... Asliye Ticaret Mahkemesi;
@@ -76,6 +80,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 ya da nispi ticari dava olmadığı değerlendirilerek mahkememizin görevsizliğine karar vermek gerekmiş ve ... Asliye Hukuk Mahkemesinin yukarıda anlan gerekçeyle görevsizlik kararı verme gerekçesi mahkememizce benimsenmediği" gerekçesiyle karşı görevsizlik kararı vermiştir.
 
 ## Adana BAM 9. HD 2026/582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201868800)
 
 Davacı vekili dava dilekçesi ile; davacı ile davalının, imzaladıkları 15.02.2022 tarihli Acentelik Sözleşmesi uyarınca acentelik hizmeti konusunda anlaştıklarını, davacının sözleşme uyarınca kendisine yüklenen tüm edimleri eksiksiz yerine getirdiğini, ancak davalının üzerine düşen edimleri yerine getirmediğini, davacının borcun ödenmesi hususunda davalıyı sözlü ve yazılı olarak ihtarda bulunduğunu, ancak davalının borcunu ödemediğini, davalının yazılı ve sözlü ihtarlara rağmen borcunu ödememesi üzerine borcun tahsili amacıyla ....
 
@@ -89,9 +95,13 @@ Davalı vekili cevap dilekçesi ile; taraflar arasındaki sözleşmenin, 15.02.2
 
 ## Kayseri BAM 5. HD 2026/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203512500)
+
 Yeşilhisar Asliye Hukuk Mahkemesince; davanın itirazın iptali davası olup ticari nitelikte olduğu, davacı vekilinin dava dilekçesinde görevli mahkemeyi Asliye Ticaret Mahkemesi olarak yazdığı ancak Yeşilhisar'da davayı açtığı; HSK'nın 25.11.2021 tarih 1235 sayılı kararı ile Adliyemiz yargı çevresi için, Asliye Ticaret mahkemesinin görev alanına giren dava ve işlere bakma görevi Kayseri Asliye Ticaret Mahkemelerine verildiği, bu nedenle davayı görmekle görevli ve yetkili mahkemenin, mahkememizin Asliye Ticaret sıfatı bulunmadığından Kayseri Asliye Ticaret Mahkemeleri olduğu, buna göre davaya bakmakla Asliye Ticaret Mahkemesinin görevli olduğu, davacı vekilinin de dava dilekçesini Asliye Ticaret mahkemesine hitaben yazdığı gözetilerek HSK' nın 25.11.2021 Tarih 1235 sayılı kararı gereği, Dosyanın Ticari Davalara Bakmakla Görevli Mahkemeye" tevzi edilmek üzere Kayseri Hukuk Mahkemeleri Tevzi Bürosuna gönderilmesine, şeklindeki gerekçesiyleKayseri Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine ilişkin karar verilmiştir.
 
 ## Adana BAM 3. HD 2026/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194853900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 6100 sayılı HMK’nın 114/1-c ve 115/2 maddeleri uyarınca mahkemenin görevsizliği sebebi ile davanın usulden reddine, işbu davaya bakmakla görevli olan mahkemenin aynı yargı çevresinde bulunan...Asliye Hukuk Mahkemesi olduğunun tespitine karar verilmiştir.
 
@@ -101,6 +111,8 @@ Yeşilhisar Asliye Hukuk Mahkemesince; davanın itirazın iptali davası olup ti
 Yani belirtilen kararların görülmekte olan bir dava içinde verilmesi halinde vekalet ücretine hükmedilmeyeceği açıktır.
 
 ## İstanbul BAM 37. HD 2026/560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202637500)
 
 İstanbul 16. Asliye Ticaret Mahkemesince,"...davacı kendi sigortalısı konumunda bulunan davalıya rücuen tazmin istemli davasını yöneltmiş olup huzurdaki davanın 6102 sayılı TTK'nın 4. maddesinin "a-f" bentlerinde sayılan mutlak ticari davalardan olmadığı, nispi ticari dava niteliğinin bulunup bulunmadığı hususunda davalı hakkında Manisa Vergi Dairesi'ne yazılan müzekkereye "Mükellefin işletme hesabı esasına göre defter tuttuğu, VUK'nun 177. maddesi uyarınca 1. Sınıf tacir sayılmadığı" ve Manisa Ticaret Sicil Müd.'ne yazılan müzekkereye "davalının 6102 Sayıl Türk Ticaret Kanunu'nun 12. Maddesinde tanımlı gerçek kişi tacir niteliği taşımadığı" şeklinde yanıt verildiği anlaşılmıştır.
 Yapılan araştırma neticesinde eldeki davanın nispi ticari dava da olmadığı ve davanın davacı sigorta şirketi tarafından davalı aleyhine açılan İİK. 67. maddesine dayanan itirazın iptaline dair rucuen tazminat davasından kaynaklanan sigorta hizmetinine dayalı olduğunu ve davalının tüketici konumunda bulunduğu anlaşıldığından dava tarihinde yürürlükte bulunan ilgili hükümler gereği işbu uyuşmazlığın çözümünde görevli mahkemenin Tüketici Mahkemeleri olduğu tespit edilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.
@@ -118,6 +130,8 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde, mahkemenin istinaf inceleme
 Davalı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203324700)
 
 DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE:HMK'nin 355. ve 357. maddeleri gereğince istinaf dilekçesinde belirtilen sebeplerle bağlı olarak ve kamu düzenine aykırılık hususlarını da gözetilerek yapılan inceleme neticesinde;Dava otoyol geçiş ücretinden kaynaklı davalıya ait araçların ihlalli geçişlerine ilişkin geçiş ücreti ve ceza tutarı ile ferilerin tahsili amacıyla başlatılan takibe yapılan itirazın iptali istemine ilişkindir.Mahkemece yapılan yargılama sonucunda; davalının tacir olmadığı iş bu nedenle görevli mahkemenin Asliye Hukuk Mahkemeleri olduğu belirtilerek davanın görev yönünden usulden reddine dair karar verilmiş, iş bu karar yönünden davacı ve davalı vekilince istinaf yasa yoluna başvurulmuştur.
 
@@ -138,6 +152,8 @@ Yukarıda izah olunan ve mahkeme tarafından resen dikkate alınacak diğer nede
 İzmir 4. Asliye Ticaret Mahkemesi'nin 04.02.2026 tarih ve 2025/1043 Esas, 2026/80 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacı vekilinin istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2026/517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207088800)
 
 Mahkememizce davacı yönünden yaptırılan tacir araştırmasından davanın her iki tarafının da tacir olduğu görülmekle somut olayda nispi ticari davanın varlığı sabit olmakla beraber davalı vekilinin süresinde sunduğu cevap dilekçesinde mahkememizin yetkisine itiraz edilerek yetkili mahkemenin Kayseri Asliye Ticaret Mahkemeleri olduğu savunulmuş olduğundan işin esasına girmeden önce davalının yetki ilk itirazının değerlendirilmesi gerekmiştir.
 
@@ -163,6 +179,8 @@ Buna göre davanın tarafları arasında doğrudan bir ilişki bulunmaması ve u
 
 ## İstanbul BAM 13. HD 2026/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200829100)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık varsa resen gözetilmek suretiyle yapılmıştır. Dava, taraflar arasında imzalanan anonim şirket hisse devri sözleşmesinde belirlenen hisse devir bedelinin tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ve icra inkar tazminatı taleplerine ilişkindir. Mahkemece, yukarıda açıklanan gerekçe ile davanın yetkisizlik nedeniyle usulden reddine karar verilmiş, karara karşı davalı vekili istinaf başvurusunda bulunmuştur. Dosya kapsamından; taraflar arasında Anonim Şirket Hisse Devir Sözleşmesi ve Ortaklık İlişkisinin Tasfiyesi Protokolü'nün düzenlendiği, sözleşmenin 3. maddesi ile davacının, dışı ... A.Ş. ile....A.Ş.'deki hisselerinin tamamını davalıya devrettiği ve sözleşmenin 5. maddesinde devir bedelinin 19.410.687,00 USD olarak belirlendiği, sözleşmenin 6. maddesi ile ödemelerin 4 taksit şeklinde yapılacağının kabul edildiği ve davanın, davalının 2. taksiti ödemediğinden bahisle başlatılan ilamsız icra takibine yapılan itiraz üzerine açıldığı, sözleşmede yer alan şirketlerin merkezlerinin ....../İstanbul'da bulunduğu sabittir.
 HMK'nın 14/2. maddesi uyarınca; özel hukuk tüzel kişilerinin, ortaklık veya üyelik ilişkileriyle sınırlı olmak kaydıyla, bir ortağına veya üyesine karşı veya bir ortağın yahut üyenin bu sıfatla diğerlerine karşı açacakları davalar için, ilgili tüzel kişinin merkezinin bulunduğu yer mahkemesi kesin yetkilidir. Yine Yargıtay 11. Hukuk Dairesi'nin; Bölge Adliye Mahkemeleri Hukuk Dairelerinin Kesin Nitelikteki Kararları Arasındaki Uyuşmazlığın Giderilmesine Yönelik 2021/9104 Esas, 2022/2412 Karar sayılı ve 25.03.2022 Tarihli kararı ile;
 "...Bu itibarla Dairemizin yerleşik uygulamaları ve yukarıda açıklanan hususlar doğrultusunda dava tarihinden önce şirket ortağı olan ve ancak "dava öncesi ortaklık sıfatı sona eren" kişinin, daha sonra ortaklık ilişkisinin mevcut olduğu tarihlerden kaynaklanan hukuki uyuşmazlık nedeni ile ortak veya ortaklığa dava açması ya da bu kişiye dava açılması durumunda HMK’nın 14/2. maddesinde düzenlenen kesin yetki kuralının uygulanması gerektiği"ne karar verildiği, somut uyuşmazlığın sözleşmede belirtilen şirketlerin eski ortağı tarafından yeni ortağına karşı hisse devir bedelinin tahsili için açıldığı, yani şirketlerin eski ve yeni ortağı arasında ortaklık ilişkisi ve alacaklarından kaynaklandığı, şirketlerin merkezinin bulunduğu adres itibariyle Bakırköy Asliye Ticaret Mahkemelerinin kesin yetkili olduğu, kesin yetkinin olduğu hallerde taraflarca yapılan yetki sözleşmesinin geçersiz olduğu, bu itibarla Mahkemece davalının yetki itirazının reddine karar verilerek işin esası yönünden yargılamaya devam edilmesi gerekirken, hatalı gerekçe ile davanın yetkisizlik nedeniyle usulden reddine dair verilen kararın isabetsiz olduğu anlaşılmıştır.
@@ -173,6 +191,8 @@ Açıklanan nedenlerle, davalının istinaf başvurusunun usulen kabulü ile, il
 Davalının istinaf başvurusunun KABULÜ ile; Bakırköy ... Asliye Ticaret Mahkemesi'nin .../10/2025 tarihli, 2025/.. Esas ve 2025/. Karar sayılı kararının HMK'nın 353/1-a3 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202409100)
 
 ÖNCEKİ KARARLAR:İlk derece mahkemesinin 10/09/2020 tarihli, 2019/371 esas, 2020/441 karar sayılı kararı ile; ''TTK'nın 3. maddesinde sayılan haller nazarında dava mutlak nitelikte ticari davalardan olmadığı gibi davacının tacir sıfatı bulunmamaktadır. Taraflar arasında imza edilen 09/12/2010 tarihli temlik sözleşmesine konu edilen alacağın borçlusu durumundaki tasfiye halindeki ... A.Ş. ise bu davada taraf olmadığı gibi, uyuşmazlık konusu alacak da doğrudan doğruya davalının ticari işletmesiyle ilgili değildir. Dolayısıyla yargılamanın Asliye Ticaret Mahkemesi nezdinde icra edilmesini gerektiren bir durum olmadığı gibi (emsal için bknz. Yargıtay 11. H.D 2017/1069 E. 2018/5194 K. Sayılı ilamı, İstanbul BAM 16. H.D 2018/2997 E. 2018/2194 K. Sayılı ilamı, İstanbul BAM 16. H.D 16.03.2020 tarih 2017/4320 E. 2020/684 K.
 Sayılı ilamı) görev hususu kamu düzeninden ve dava şartı olduğundan taraflarca ileri sürülmese bile resen takdir edileceğinden uyuşmazlığı çözmekte genel yetkili mahkeme olan Asliye Hukuk Mahkemelerinin görevli olduğu anlaşılmakla mahkememizin görevsizliği nedeniyle davanın usulden reddine'' karar verildiği, kararın taraf vekilleri tarafından istinaf edilmesi üzerine Dairemizin 11/02/2021 tarihli, 2021/133 esas, 2021/123 karar sayılı ilamı ile; ''Davaya konu temlik sözleşmesinde temlike konu edilen alacağın ... Kurumundan olan alacak olması, ... şirketi olması sebebiyle takibe konu alacak 6102 Sayılı TTK'nın 4/1-f maddesi kapsamında kalması nedeniyle mutlak ticari dava niteliğinde olduğundan uyuşmazlığın TTK 4/1-f ve 5/1 maddesine göre, İstanbul 10. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiğinden, davalı vekilinin istinaf talebinin kabulü ile, İstanbul 10. Asliye Ticaret Mahkemesi'nin 10/09/2020 tarih ve 2019/371 esas ve 2020/441 karar sayılı kararının 6100 sayılı HMK'nın 353/1-a/3 maddesi gereğince kaldırılmasına'' kesin olarak karar verilmesi nedeni ile dosya ilk derece mahkemesine gönderilmiştir.
@@ -192,6 +212,8 @@ Dosya arasındaki belgeler incelendiğinde; davacı tarafından davalılar aleyh
 
 ## Adana BAM 14. HD 2026/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196623500)
+
 Davacı vekili dilekçesinde özetle; müvekkilinin meyve ve sebze üreticisi olduğunu, davalının da komisyoncu olduğunu, müvekkili tarafından üretilen meyve ve sebzelerin satılmak üzere davalı komisyoncuya teslim edildiğini, davalının bu ürünleri satmasına rağmen müvekkilinin payını ödemediğini, bunun tahsili amacıyla icra takibi başlatıldığını ancak davalının takibe haksız olarak itiraz ettiğini beyan etmiş, itirazın iptaline ve inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -199,6 +221,8 @@ Davacı vekili dilekçesinde özetle; müvekkilinin meyve ve sebze üreticisi ol
 Belirtmek gerekir ki görev kamu düzenine ilişkin olup, kanunla belirleneceğinden Hal Hakem Heyeti kararına itiraz halinde görevli mahkemenin Asliye Ticaret Mahkemesi olduğuna dair yukarıda anılan yasal düzenleme iş bu davada kıyas yoluyla uygulanamaz.
 
 ## Adana BAM 14. HD 2026/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196620000)
 
 Davacı vekili dilekçesinde özetle; müvekkili sigorta şirketine sigortalı olan araç davalıya ait araç arasında meydana gelen trafik kazası sebebiyle oluşan maddi zararın müvekkili şirketin sigortalısına ödendiğini, ödenen meblağın rücuen tahsili amacıyla davalı hakkında başlatılan icra takibine haksız olarak itiraz edildiğini beyan etmiş, itirazın iptaline ve inkar tazminatına karar verilmesini talep etmiştir.
 

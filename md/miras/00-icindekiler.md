@@ -6,10 +6,10 @@ derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
 alan: "Aile ve miras hukuku"
 sayfa: 3253
 karar_sayisi: 7713
-dosya_sayisi: 321
+dosya_sayisi: 320
 kaynak_pdf: "https://drive.google.com/file/d/1s4Uxu30tKzleDbePq996nvHd_TTgqDlP/view"
 paylasim: "https://x.com/hakandimdik/status/2124817867946266977"
-surum_tarihi: "2026-11-27"
+surum_tarihi: "2026-11-28"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # Miras Hukukuna İlişkin Emsal Kararlar
 
-> Av. Hakan Dimdik, "Miras Hukukuna İlişkin Emsal Kararlar (V2)" · 3.253 sayfa · 7.713 karar · 321 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Miras Hukukuna İlişkin Emsal Kararlar (V2)" · 3.253 sayfa · 7.713 karar · 320 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır.
 
@@ -59,8 +59,8 @@ Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanı
   - [I. TEREKENİN TESPİTİ VE KORUMA ÖNLEMLERİ (TMK m. 589-594)](06-terekenin-korunmasi-ve-yonetimi/01-terekenin-tespiti-ve-koruma-onlemleri/miras.06-01.001.md) — 48 karar · 2 dosya
   - [II. RESMÎ DEFTER VE RESMÎ TASFİYE (TMK m. 619-636)](06-terekenin-korunmasi-ve-yonetimi/02-resmi-defter-ve-resmi-tasfiye-tmk-m-619/miras.06-02.001.md) — 52 karar · 2 dosya
   - [III. TEREKEYE (MİRAS ORTAKLIĞINA) TEMSİLCİ ATANMASI (TMK m. 640/3)](06-terekenin-korunmasi-ve-yonetimi/03-terekeye-miras-ortakligina-temsilci/miras.06-03.001.md) — 185 karar · 8 dosya
-- §7. MİRAS ORTAKLIĞI VE PAYLAŞMA — alt başlıklarıyla 1.156 karar · 49 dosya
-  - [I. ELBİRLİĞİ MÜLKİYETİ, BİRLİKTE HAREKET ZORUNLULUĞU VE MİRAS ORTAKLIĞI (TMK m. 640, 701-703)](07-miras-ortakligi-ve-paylasma/01-elbirligi-mulkiyeti-birlikte-hareket/miras.07-01.001.md) — 863 karar · 35 dosya
+- §7. MİRAS ORTAKLIĞI VE PAYLAŞMA — alt başlıklarıyla 1.156 karar · 48 dosya
+  - [I. ELBİRLİĞİ MÜLKİYETİ, BİRLİKTE HAREKET ZORUNLULUĞU VE MİRAS ORTAKLIĞI (TMK m. 640, 701-703)](07-miras-ortakligi-ve-paylasma/01-elbirligi-mulkiyeti-birlikte-hareket/miras.07-01.001.md) — 863 karar · 34 dosya
   - [II. MİRAS TAKSİM (PAYLAŞMA) SÖZLEŞMESİ VE PAYLAŞMA DAVASI (TMK m. 642, 676-681)](07-miras-ortakligi-ve-paylasma/02-miras-taksim-paylasma-sozlesmesi-ve/miras.07-02.001.md) — 266 karar · 12 dosya
   - [III. TARIMSAL ARAZİLERİN MİRAS YOLUYLA GEÇİŞİ VE PAYLAŞILMASI (TMK m. 659 vd., 5403 SAYILI KANUN)](07-miras-ortakligi-ve-paylasma/03-tarimsal-arazilerin-miras-yoluyla-gecisi/miras.07-03.001.md) — 27 karar · 2 dosya
 - §8. SAKLI PAY VE TENKİS — alt başlıklarıyla 1.175 karar · 48 dosya

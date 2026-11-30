@@ -98,6 +98,8 @@ davanın istirdat davasına dönüştüğü beyan edilerek, yapılan ödemeye da
 
 ## İstanbul BAM 3. HD 2026/975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203080400)
+
 Davalı vekili cevap dilekçesinde; davacı her ne kadar "kaçak elektrik kullanmadığını" beyanla menfi tespit talebinde bulunmuş ise de, 10.02.2023 tarihinde, müvekkili şirket çalışanlarınca davacının kullanımında olan ... hizmet nolu "Bahçelievler Mah.... Cad.No: ...
 
 …
@@ -185,6 +187,8 @@ O halde mahkemece yapılacak işlem; birleşen davanın açıldığı tarihten �
 
 ## Adana BAM 17. HD 2026/707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201669500)
+
 DAVALI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: yerel mahkemenin asıl ve birleşen dava dosyalarını birleştirme kararının müvekkile tebliğ edilmediğini, birleşen dava dosyasında cevap süresi tanınmadan ve savunma hakkı kısıtlanarak karar verildiğini, adil yargılanma hakkının ihlal edildiğini, bilirkişi raporlarının fahiş hatalar içerdiğini ve denetime elverişsiz olduğunu, itirazların bilirkişi heyetince değerlendirilmediğini, yerel mahkemenin eksik ve hatalı bilirkişi raporunu hükme esas aldığını, bilirkişi heyetinin yönetmelikte yer almayan metotlarla hesaplama yaptığını, yeni bir bilirkişi heyetinden rapor alınması talebinin reddedildiğini, Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin 44. maddesinin yanlış yorumlandığını, kaçak kullanımın başlangıç tarihinin tespiti için 12 aylık sürenin bir sınırlama değil azami faturalandırma süresi olduğunu, bilirkişi heyetinin 12 aydan uzun süreli kaçak kullanımları tespit edemediğini, davacının 14.06.2011 tarihinden beri abone olduğunu, kaçak kullanımın 22.08.2022 tarihinden itibaren başladığının dikkate alınmadığını, yönetmeliğin 42/1-b ve 44/2. maddeleri uyarınca yapılması gereken hesaplamanın usulüne uygun
 gerçekleştirilmediğini, günlük 20 saatlik kullanım süresi ve 0,60 kullanım faktörü üzerinden 22.822,00 kWh kaçak tüketim miktarının doğru hesaplanmadığını, yerel mahkemenin eksik inceleme ile davanın kısmen kabulüne karar verdiğini belirterek, 05.03.2025 tarihli kararın istinaf incelemesi neticesinde kaldırılarak asıl ve birleşen davanın tümden reddine, aksi kanaatte ise kararın bozulmasına ve yargılama giderleri ile vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
@@ -197,6 +201,8 @@ Dava, asıl dosya yönünden kaçak elektrik kullanımından kaynaklanan fatura 
 Öncelikle 2004 Sayılı İİK MADDE 72/6: "Borçlu, menfi tesbit davası zımmında tedbir kararı almamış ve borç da ödenmiş olursa, davaya istirdat davası olarak devam edilir." şeklinde düzenlenmiş olup, kanunun açık hükmü gereği menfi tespit davası devam ederken ödeme yapılması halinde, yasanın açık hükmü gereği davaya istirdat davası olarak devam edileceğinden, davacı tarafça menfi tespit davasına konu fatura nedeniyle yapılan ödeme için ayrı bir dava açmasında hukuki yararının bulunup bulunmadığının değerlendirilmesi gerekmektedir.
 
 ## İzmir BAM 11. HD 2026/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203755800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, bilirkişi raporunda belirlenen banka alacağı miktarına göre somut olayda borç ödenmesine rağmen eldeki dava borcun ödenmesinden sonra menfi tespit istemiyle açılmış, sonradan istirdat davası olarak ıslah da edilmediği, borcun ödenmesi dava tarihinden sonra olmadığından davanın kendiliğinden istirdat davasına dönüşmesi ve davaya istirdat davası olarak devam edilmesi mümkün olmadığı, borcun ödenmesinden sonra menfi tespit davası açılmasında hukuki yarar bulunmadığından ve hukuki yarar dava şartı olduğundan davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 

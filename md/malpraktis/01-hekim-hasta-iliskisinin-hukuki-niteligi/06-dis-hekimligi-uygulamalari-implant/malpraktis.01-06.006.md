@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2015/19001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139419000)
+
 Davalı Esteworld Sağlık Hizm. A.Ş.vekili cevap dilekçesinde; davacının yaşı, mesleği, eğitim durumu ve dünya tecrübesi gereği her ameliyatın bir komplikasyon riski olduğunu ve olabileceğini bilecek durumda olduğunu, müvekkili firma ve doktorun ne kontrol için ne de sonrasında kendisine ulaşıp muayeneye ve kontrole gelmesini sağlayamadıklarını, davacının kendi üzerine düşen yükümlülüklerini yerine getirmediğini, gerekli kontrolleri tam ve zamanında yaptırmadığını, bu nedenle iddia ettiği durumun neden kaynaklandığının dahi incelenemediğini, kendi rızası ile Bükreş'e döndüğünü, amacının maddi menfaat sağlamak olduğunu bildirerek, davanın reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Adlı Tıp Kurumu Başkanlığı 2.İhtisas Kurulu'nun 14/05/2014 tarihli raporu
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/17507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132290400)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/17155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131710000)
+
 Davacı vekili dilekçesinde; müvekkilinin 2008 yılında davalı şirkete ait hastanede diğer davalılar tarafından diş tedavisi işlemleri (üst çene orta hattının düzeltilmesi ve eksik olan sol ikinci kesici dişin yerine implant yapılması için yer açılmasını içeren ortodontik tedavi) başlatılıp 2011 yılı Nisan ayına kadar adı geçen hastanede tedavilerinin sürdüğünü, daha sonra başka bir hastaneye başvurduğunda müvekkiline uygun olmayan tedavi ve implant uygulamaları hazırlığı yapıldığının belirlendiğini, bu tedaviler nedeniyle müvekkilinin 4 yıl boyunca ağrılar yaşayıp, sıkıntılar çektiğini olumlu sonuç alamadığını, bu nedenle yanlış uygulamalardan doğan eylemleri nedeniyle 3.143.39 TL maddi, 50.000 TL manevi tazminatın davalılardan tahsilini talep etmiştir.
 
 Davalı E..
@@ -74,6 +80,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/11622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145193700)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin davacıyı muayene ederek gerekli tedaviye başladığını, ancak davacının sonradan randevularına gelmediğini savunarak, davanın reddini istemiştir.
 
 Mahkemece; “...Adli Tıp Kurumu 2 . İhtisas Dairesi'nin davacıyı da muayene ederek düzenlediği ayrıntılı ve gerekçeli raporu ve tüm dosya kapsamı ile; davacının şikayetlerinin davalının yaptığı diş tedavisi nedeniyle meydana geldiğinin tespit edilememesi ve davalı diş hekimine yapılan tedavi nedeniyle herhangi bir kusur yükletilmemesi, tanık anlatımları ile davalı diş hekiminin davacıyı aydınlatma görevininde yerine getirmediği iddiasının ispatlanamaması...” gerekçe gösterilerek davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/11116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144718900)
+
 Davalı vekili savunmasında, müvekkili olan davalının uyguladığı tedavinin kurallarına uygun olduğunu, tazminatı gerektiren bir durum bulunmadığını beyan ederek, davanın reddine karar verilmesini istemiştir.
 
 Mahkemece, 2.932 TL maddi tazminatın davalı taraftan alınarak davacıya verilmesine, 12/03/2010 tarihinden itibaren yasal faiz uygulanmasına, fazla isteğin ve manevi tazminat isteminin reddine karar verilmiş, verilen bu hüküm süresi içinde taraf vekilleri tarafından temyiz edilmiştir.
@@ -97,6 +107,8 @@ Hal böyle olunca, davalı diş hekiminin uyguladığı hatalı tedavi sonucunda
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/9348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145337800)
 
 Davalı vekili cevap dilekçesinde; davanın edimin gerektiği gibi yerine getirilmediği iddiası ile açıldığını, hizmet bedelinin tümünün istenmesinin mümkün olmadığını, eğer varsa eksik kısmın tamamlanmasına ilişkin masrafın tazminin talep edilebileceğini, taleplerin geçersiz tespit dosyasına dayandığını, ayrıca kişisel durumdan kaynaklanan masraf ve zararların davalıdan talep edilemeyeceğini ifade ederek, davanın reddini talep etmiştir.
 
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/8381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143118500)
+
 …
 
 başarılı biri, ailesine karşı olan hal ve tutumları gereğince hayırlı bir evlat, genel kişilik özellikleri itibari ile faydalı bir vatandaş iken davalılardan Y.. Ü..'ın usulsüz müdahalesi, davalılardan diş hekimi olan T.. G..'in ise çalıştırdığı personelin seçiminde ve denetiminde gerekli özeni göstermemiş olması nedeni ile hayata veda etmiş ve davacıların bu olay nedeni ile hayata küsmüş olup gerçek yaşama adapte olamamış aşırı derecede acı ve üzüntü yaşadıklarını ileri sürerek davacı baba N.. K.., anne A.. K.. için ayrı ayrı 500,00'er TL maddi, 20.000,00' er TL manevi, davacı ağabey Y.. K.. ve davacı küçük kardeşi S.. K.. için ayrı ayrı 500,00'er TL maddi, 10.000,00'er TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
@@ -121,6 +135,8 @@ başarılı biri, ailesine karşı olan hal ve tutumları gereğince hayırlı b
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2015/6389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143577000)
 
 Davalılar vekili cevap dilekçesinde; davacıların iddialarının doğruyu yansıtmadığını, davacı Gülseren ile yapılan sözlü anlaşma gereği alt çeneye 6 implant ve alt full implant destekli porselen yapımı hususunda; davacı Yusuf ile alt çene 8 implant üst çene 8 implant olmak üzere 16 implant ve alt üst implant destekli porselen yapımı hususunda mutabakata varıldığını, anlaşma gereğince her iki davacının da üstlenilen işlerinin özen ve itina ile tamamlandığını, ayıplı iş bulunmadığını, davacı Yusuf ile 8.550 Euro'ya, davacı Gülseren ile 3.550 Euro'ya anlaşmaya varıldığını, davacılar tarafından 15/08/2011 tarihinde 1.000,00 TL ödeme yapıldığını, geri kalan bedelin ödenmediğini, savunarak davanın reddini istemiştir.
 
@@ -135,6 +151,8 @@ Somut olayda; tarafların iddia ve savunmaları doğrultusunda öncelikle, davac
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/5589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140747000)
 
 Davacı vekili, dava dilekçesi ile; davalının davacı şirketin ortağı olan diş hekimine diş tedavisi yaptırdığını, toplam tedavi bedelinin 3.030.00.- TL olduğunu, davalının bu bedelin 500.00.- TL'sını ödediğini, kalan 2.530.00.- TL borcu ödemediğini; alacağın tahsili için girişilen takibe davalının haksız itiraz ettiğini ileri sürerek; itirazın iptaline, takibin devamına ve %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -152,6 +170,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/5441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140107700)
+
 Davacı vekili dilekçesinde, müvekkili olan davacıya davalı doktor tarafından göğüs ve burun estetiği ameliyatları yapıldığını, ancak davalının vaat ettiği görünümden çok kötü bir sonuç meydana geldiğini, davacının manken ajansına bağlı olarak çalıştığını, bu yeni görünüm nedeni ile iş kaybına uğradığını beyan ederek, davalıya ödenen operasyon ücreti olan 7.500 TL maddi tazminat, 50.000 TL manevi tazminatın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında davasını ıslah ederek, iş kaybı nedeni ile uğradığı 50.000TL zararının da maddi tazminat kapsamında karşılanmasına karar verilmesini talep etmiştir.
 
 Davalı savunmasında; davanın zamanaşımına uğradığını, yapılan operasyonların usulüne uygun olduğunu, ancak davacının oluşan sonuçtan bir türlü tatmin olmaması nedeni ile bu davayı açtığını, davacıdan toplam 6.500 TL alınmış olup, bunun sadece 2.000 TL'nin kendisi tarafından alındığını, geri kalan bedelin botoks işlemi, ameliyat ücreti gibi giderlere kullanıldığını beyan ederek, davanın reddine karar verilmesini talep ve dava etmiştir.
@@ -167,6 +187,8 @@ Dosyada mevcut Adli Tıp Kurumunun raporunun incelenmesinden; "Burun operasyonu 
 SONUÇ: Yukarıda 1.bendde açıklanan nedenle davalının sair karar düzeltme talebinin reddine, 2.bendde açıklanan nedenlerle davalının karar düzeltme isteminin kabulü ile hükmün davalı lehine de değişik gerekçe ile BOZULMASINA ve peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine …
 
 ## Yargıtay 3. HD 2015/4121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143534700)
 
 Davacı vekili dava dilekçesi ile davacının diş hekimi olduğunu, davalının diş tedavisini yaptığını, toplam tedavi bedelinin 9.000 TL olduğunu, davalının bu bedelin 7.000 TL'sini ödediğini, kalan 2.000 TL borcu ödemediğini, alacağın tahsili için girişilen takibe davalıınn itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve %20 icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -184,6 +206,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2014/22576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103019900)
+
 Davacı,11.05.2008 tarihinde dişindeki ağrı üzerine tedavi için davalıya başvurduğunu, davalının bir adet morfin iğnesi yaptığını,fenalaşıp çenesinin kilitlenerek normal fonksiyonunu göremediğini,davalının kas gevşetici yazarak başkaca bir tedavi uygulamadığını,bir hafta kas gevşeticiyi kullanmaya devam ettiğini ancak,hiç bir gelişme göstermemesi üzerine davalıya yeniden müracat ettiğini,davalının kas gevşetici kullanmaya devam etmesini önermesi üzerine ikna olmayarak Kocaeli S..
 
 …
@@ -200,6 +224,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına
 
 ## Yargıtay 3. HD 2014/12973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88249100)
+
 Davalı cevap dilekçesinde; Tıp biliminin bütün kurallarına uygun bir müdahale yapılmış olduğundan müvekkiline kusur izafe edilemeyeceğini belirterek, davanın reddini talep etmiştir.
 
 …
@@ -209,6 +235,8 @@ Olay akabinde alınan 23.09.2008 tarihli rapor, 11.02.2009 tarihli fezleke ile 2
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2014/12748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88480800)
 
 Davacı vekili dilekçesi ile; müvekkili davacının, davalı diş hekimiyle (1998 yılında) üst dişler çekilerek yerlerine kemik tozu konulduktan sonra 4 adet implant yapılması ve her iki çene için 28 porselen diş yapımı hususunda anlaştıklarını (karşılığında 4000 Dolar+4000 Mark verileceğini); tedavinin başlamasından itibaren 10 yıllık bir süre geçtiği halde tedavinin tamamlanamadığını ve ciddi sağlık problemleri yaşadığını, 10 yıllık süre geçtiğinden implantların kullanma süresinin de dolduğunu; bu konuda daha uzman olan (Prof.) hocaya giderek tedavisini yaptırdığını; ancak, davalının, davacı ile birlikte hocaya giderek ücreti (21.750 TL) üstlendiği halde, edimini yerine getirmediğini, kendisinin ödemek zorunda kaldığını ileri sürerek; ödediği ücret ve diğer tedavi süresince yaptığı masraflar nedeniyle 30.000 TL maddi ve çektiği acı ve ızdırap nedeniyle de 100.000 TL manevi tazminatın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -224,6 +252,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2013/7287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255779200)
+
 Davacı vekili dava dilekçesinde, müvekkilinin dişindeki problemler nedeniyle tedavisine 22.12.2010 tarihinde başlandığını, yapılacak iş için 6.000,00 TL talep edildiğini, 4.000,00 TL'nin peşin olarak verildiğini, müvekkilinin ağzına porselen köprü takılarak tedaviye son verildiğini, ancak ağrı ve acıların geçmediği, davalı doktorun kendisi ile ilgilenmediği için, diş hekimleri odasına başvurduğu ve oda tarafından görevlendirilen diş hekiminin 29.04.2011 tarihli raporu ile hatalı işlemler tespit edilerek para cezası verildiği, müvekkilinin ödediği 4.000,00 TL dışında odaya başvuru ve bilirkişi işlemleri için 299,30 TL harcadığı, müvekkilinin bu kez başka bir diş hekimine başvurduğu, takılan implantların çıkarılarak yenilerinin takıldığı, müvekkilinin bu olayda ağrı ve acılar çektiği gibi, çene kemiğinde erimeler meydana gelmesine sebep olduğu belirterek, 5.000,00 TL maddi tazminatın ve 10.000,00 TL manevi tazminatın dava tarihinden itibaren yasal faizi ile tahsilini istemiştir.
 
 …
@@ -232,13 +262,15 @@ Davalı cevap dilekçesinde, uyguladığı tedavinin yanlış ya da eksik olduğ
 
 …
 
-Ancak, davacı tarafından 13.04.2011 tarihinde implant tedavisi nedeniyle dayanılmaz ağrı ve acılar çekmeye başladığı, ...Diş Hekimleri Odasına başvurduğu ve 29.04.2011 tarihinde de hatalı işlemleri içeren rapor düzenlendiği sabittir. DR. Sedat Bayık; hatalı işlemleri tespit ederek "implantların yerleştirildiği bölge çapı ve tipi endikasyona uygun seçilmediği için ağrı ve acı oluştuğu-alt çene kemiğinde erime meydana gelmeye başladığı" belirtilmiştir. Her ne kadar; ...Diş Hekimleri Odası tarafından verilen ceza Türkiye Diş Hekimleri Odaları Birliği tarafından kaldırılmış ise de cezanın kaldırılmasına karar verilir iken hasta üzerinde inceleme yapılmadığı gibi soyut ifadeler kullanılmıştır.
+Ancak, davacı tarafından 13.04.2011 tarihinde implant tedavisi nedeniyle dayanılmaz ağrı ve acılar çekmeye başladığı, ...Diş Hekimleri Odasına başvurduğu ve 29.04.2011 tarihinde de hatalı işlemleri içeren rapor düzenlendiği sabittir. DR. ...; hatalı işlemleri tespit ederek "implantların yerleştirildiği bölge çapı ve tipi endikasyona uygun seçilmediği için ağrı ve acı oluştuğu-alt çene kemiğinde erime meydana gelmeye başladığı" belirtilmiştir. Her ne kadar; ...Diş Hekimleri Odası tarafından verilen ceza Türkiye Diş Hekimleri Odaları Birliği tarafından kaldırılmış ise de cezanın kaldırılmasına karar verilir iken hasta üzerinde inceleme yapılmadığı gibi soyut ifadeler kullanılmıştır.
 
 …
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2012/20496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492132900)
 
 Eser sözleşmesinde, işinin uzmanı sayılan davalı yüklenici, yapımını yüklendiği işi, özen borcu gereği olarak fen ve sanat kurallarına, sözleşme hükümlerine, kendisine duyulan güvene ve beklenen amaca uygun şekilde yapmakla ödevlidir.İş-eser, ayıplı yapılmış ise, açık ayıplarda BK.nun 359.maddesi, gizli ayıplarda 362.maddesine uygun olarak "ihbarda" bulunulması koşulu ile iş sahibi 360.maddede düzenlenen üç seçimlik haklarından birini kullanabilir. Ayıp, bir eserde bulunması gereken vasıfları taşımaması ya da bulunmaması gereken vasıfların eserde bulunmasıdır. Eserin vasıfları önceden kararlaştırılmamış olsa bile, işin uzmanı yüklenicinin eseri, iş sahibinin beklediği amacına uygun meydana getirmesi gerekir.
 Burada "amaca uygunluktan" maksat, eserin benzeri imalatlarda bulunan değer ve kaliteyi taşımasıdır.Dosyanın incelenmesinden, hükme dayanak yapılan bilirkişi raporunun özel bir sağlık kuruluşundan alındığı ve Yargıtay denetimine elverişli ve yeterli olmadığı anlaşılmıştır.Bu durumda mahkemece yapılacak iş, üniversite hastanelerinde görevli konusunda uzman bilirkişi kurulu aracılığı ile tüm belgeler incelenerek ve gerekirse tanık ifadelerine başvurmak suretiyle davalının yaptığı impilant diş tedavisinin ayıplı yapılıp yapılmadığı, ayıplı ise derecesi ile zararın ayıplı imalat (tedavi) sonucu oluşup oluşmadığı, yapılan implantların kullanılacak halde bulunup bulunmadığı kullanılacak halde değil ise, ne yapılması gerektiği ve bu tedaviler nedeni ile davacının uğradığı zarar bedelinin belirlenmesinden sonra oluşacak sonuca göre karar vermek olmalıdır.Eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.

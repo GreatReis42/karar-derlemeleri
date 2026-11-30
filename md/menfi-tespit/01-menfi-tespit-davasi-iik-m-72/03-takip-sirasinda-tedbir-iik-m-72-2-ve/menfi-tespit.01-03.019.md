@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049646200)
+
 Poliçenin bir kredi vasıtası olmasına karşı çek, nakit para yerine ödeme amacıyla kullanılır. Çekin şartlarından da anlaşıldığı üzere kambiyo senetleri temel hukuki ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir. Diğer taraftan peşin satışta mal ve bedel aynı anda ödenir. 6098 sayılı TBK'nın 207 maddesine göre asıl olan peşin satıştır. Bir başka anlatımla alıcı ve satıcının yüklendiği edimler aynı anda ifa edilmektedir. Kural olarak menfi tespit davalarında ispat yükü davalı olan alacaklıdadır. Ancak bu kuralın bazı istisnaları bulunmaktadır. örneğin; somut olayda olduğu üzere menfi tespit davasında davaya konu kambiyo senedinin bedelsizliğini ileri süren davacı olan borçlunun bu iddiasını ispat ile mükelleftir. Somut olayda, davacılar davalının taahhüt etmiş olduğu malları teslim etmeyerek çeklerin sebepsiz kaldığını iddia etmişlerdir. Hukuki ilişkiden mücerret olan çekteki imzada inkar edilmemiştir. Ödeme vasıtası olarak düzenlenen çeklerin avans olarak verilmesine rağmen malın teslim edilmediği iddia edilmiştir.
 Bu durumda, ispat yükü yer değiştirmiş ve somut olayda edimlerin aynı anda ifası gerektiğinden bu karinenin aksinin ispat külfeti davacıya geçmiştir. Kambiyo senedi hukuken geçerli olduğundan eldeki menfi tespit davasında davacılar-borçlular malların tesliminden önce avans olarak çeklerin verildiğini, malın teslim edilmediğini ve senedin bedelsizliğini usul hükümleri gereğince yazılı delille ispatlaması gerekmektedir. Ancak bilirkişi raporunda da belirtildiği üzere davacılar iddialarını ispatlayacak delil ibraz edememişlerdir. Bu sebeplerle davacıların buna yönelik aksine iddiaları yerinde görülmemiştir. İİK 72. maddesinde, menfi tespit ve istirdat davaları düzenlenmiştir. İİK 72/2 fıkrada; "... İcra takibinden önce açılan menfi tesbit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir..." düzenlemesi mevcuttur. İİK'nın 72/4. maddesinde; "Dava alacaklı lehine neticelenirse ihtiyati tedbir kararı kalkar.
 
@@ -32,6 +34,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2 maddesi uyarınc
 
 ## İstanbul BAM 14. HD 2024/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043059800)
+
 AŞ'inin gelecekte açacağı özel okullarda genel müdür olarak çalışma işini üstlenmiştir.Taraflar arasında düzenlenen belirsiz süreli iş sözleşmesi, şirket hisse devri vaadi sözleşmesi, 20/07/2017 tarih, 2017/4 nolu hisse devrinin davacı adına tesciline dair karar ve dava konusu bonoların hisse devir bedeli olarak verilmesi kararlaştırılan bonolar olduğu da gözetildiğinde, dava konusu bonoların tehdit ve ikrar sonucu imzalandığı iddiasının kanıtlanmadığı anlaşılmakla, bu surette davacının bu bonolar nedeniyle davalıya borçlu olmadığının tespitine karar verilmesi gerektiği yönündeki davacı vekili istinaf nedenleri yerinde görülmemiştir. Birleşen İstanbul Anadolu 4 ATM 2018/198 E sayılı davasında, davalı ... ' ın dava konusu bonoyu lehtarı ... dan ciro yolu ile devralan hamil konumunda olduğu ve bonoyu takip konusu yaptığı, bonoda ciro silsilesinde kopukluk bulunmadığı gibi, davacının davalı lehtar yönünden tehdit ve ikrar iddialarının da kanıtlanmadığı dikkate alındığında, davacı vekilinin iş bu dava dosyası kapsamında davalı ... yönünden de menfi tespit isteminin reddi kararının da yasa ve usule aykırı olduğu yönündeki istinafı yerinde görülmemiştir.
 Menfi tespit davasının reddine karar verilmesi halinde ihtiyati tedbir kararı ile bono alacaklısı alacağını geç almış olacağından, davalı lehine talebe gerek olmaksızın resen % 20 oranından az olmak üzere tazminata hükmedilir. Somut olayda asıl ve birleşen İstanbul Anadolu 4 ATM 2018/198 E sayılı davalarında davacı talebi ile ihtiyati tedbir kararı verilip uygulandığı, ancak davaların davalıları lehine sonuçlandığı anlaşılmakla, ilk derece mahkemesince davalılar lehine inkar tazminatına hükmedilmesi doğru olup, aksi yöndeki davacılar vekili istinaf nedeni de yerinde değildir. Asıl ve birleşen İstanbul Anadolu 3. ATM 2018/107 E sayılı davasında davalı vekilinin istinaf başvuru nedenlerinin incelenmesinde;Dava konusu bonoların incelenmesinde, bono borçlusu olarak ... isim ve adresi ile ... Tic. AŞ nin kaşesinin yer aldığı, bono da iki imza bulunduğu anlaşılmaktadır. Bunların dışında ilk derece mahkemesi gerekçesinde de işaret edildiği üzere dava konusu 30.11.2017 ve 30.01.2018 ödeme tarihli bonolar yönünden davacı ....
 
@@ -41,6 +45,8 @@ HMK 312 maddesinde " davalı, davanın açılmasına kendi hal ve davranışlar�
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda davacı vekilinin ve asıl ve birleşen İstanbul Anadolu 3. ATM 2018/107 E sayılı davalarında davalı ... vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 43. HD 2024/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036280700)
 
 …
 
@@ -53,6 +59,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati tedbire itiraz eden daval�
 
 ## Sakarya BAM 7. HD 2024/862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035927800)
+
 İlk derece mahkemesince; "... İhtiyati tedbir talebinin reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -63,6 +71,8 @@ istenilmesinde ihtiyati tedbir talep edenin hukuki yararının bulunmadığı an
 Tüm bu açıklamalara, dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ileri sürülen istinaf sebepleri dikkate alındığında; mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmamasına, HMK'nın 355. maddesi uyarınca; kamu düzenine ilişkin konularda da kararın esasına etkili bir aykırılık bulunmaması nazara alınarak, ihtiyati tedbir talep edenin istinaf sebepleri yerinde görülmediğinden istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 44. HD 2024/854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027132900)
 
 …
 
@@ -76,6 +86,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin yerin
 
 ## İstanbul BAM 15. HD 2024/826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077124000)
+
 İlk derece Mahkemesi ise davanın dayanağı olan ihtiyati tedbir nedeniyle tazminatta görevli mahkeme HMK 399/2 "Haksız ihtiyati tedbirden kaynaklanan tazminat davası, esas hakkındaki davanın karara bağlandığı mahkemede açılır. "fıkrası ile düzenlenmiş olduğunu madde metninde açıkça belirtildiği üzere davaya bakma görevi esas hakkındaki davanın karara bağlandığı mahkeme olan Bakırköy 5. Asliye Ticaret Mahkemesi olduğu gerekçesiyle mahkemenin görevsizliğine karar vermiştir.Somut olayda; teminat senedi, İstanbul 49. Asliye Ticaret Mahkemesinin 2013/144 D.İş yoluyla ihtiyati haciz alınarak müvekkili şirket aleyhine icra takibinin... ile başlatıldığı, söz konusu bu takip ile ilgili olarak davalı şirket ve dava dışı lehtar ...'e karşı Bakırköy 5.
 Asliye Ticaret Mahkemesinin 2018/1339 Esas 2022/173 Karar sayılı dosyası ile menfi tespit ve istirdat davaları açıldığı söz konusu kararın Dairemizin 2023/104 Esas, 2023/195 Karar sayılı ilamıyla, her iki davalının arasındaki ilişkinin varlığının değerlendirilmediği, taraflar arasında ilişki ve alacağın bulunup bulunmadığının değerlendirilmesi gerektiği, ...'ün davalıdan alacaklı olup olmadığı, iyiniyetli alacaklı olup olmadığı hususlarının araştırılması ve sonucuna göre karar verilmesi gerekçesiyle kaldırılmıştır.HMK 399 maddesi gereği haksız ihtiyati tedbirlerde dayanan tazminat davaları esas hakkında dava açılmış ise de, esas hakkında davanın karara bağlandığı mahkeme davaya bakmakla yükümlüdür. Haksız ihtiyati hacze dayanan tazminat davaları ise genel mahkemelerde normal bir tazminat davası olarak görülür. Yetkili ve görevli mahkeme genel hükümlere göre belirlenir. Bundan başka tazminat davası ihtiyati haciz kararını vermiş olan mahkemede de açılabilir. İlk derece mahkemesi görevli olduğundan esasa girmesi gerekirken hatalı şekilde görevsizlik kararı vermiştir.
 Davacının istinaf sebepleri isabetli bulunmuştur.Açıklanan nedenlerle, davacı vekilinin istinaf talebinin usul yönünden kabulü ile usul ve yasaya uygun bulunmayan yerel mahkeme kararının 6100 sayılı HMK'nın 353/1-a-3. maddesi gereğince kaldırılmasına karar verilmesi gerekmiştir.
@@ -83,6 +95,8 @@ Davacının istinaf sebepleri isabetli bulunmuştur.Açıklanan nedenlerle, dava
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE,2 - Bakırköy 6. Asliye Ticaret Mahkemesi'nin 13/02/2024 tarih, 2024/101 Esas, 2024/180 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034777100)
 
 …
 
@@ -121,6 +135,8 @@ Yukarıda da açıklandığı üzere, İİK'nın 89/5. c.2. maddesine dayalı ol
 
 ## İstanbul BAM 12. HD 2024/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033708200)
+
 Bu durumda aynı faturaya dayalı alacak iddiası nedeniyle işbu dava davacısı tarafından hem menfi tespit davasındaki ihtiyati tedbir talebi nedeniyle 427.446,06-TL fatura bedelinin %115'i oranında 491.562,97-TL teminat yatırılmış, hem de fatura alacaklısı tarafından yapılan başvuru sonucunda İstanbul 17. ATM nin 2023/73 D.İş sayılı dosyasında davacıya ait gemi üzerine konulan ihtiyati haczin kaldırılarak teminat üzerine ihtiyati haciz konulmasını teminen 571.575,48-TL alacak ile alacağın %10'u olan 57.157,54-TL toplamı 628.733,02-TL teminat yatırılmıştır. Dolayısıyla aynı faturaya dayalı alacak iddiası nedeniyle menfi tespit davasında verilen tedbir kararı ile borç miktarının tamamı yatırılmış,alacaklının ihtiyati haciz talebi nedeniyle verilen ihtiyati haciz kararı ile de aynı borç mükerrer olarak teminat altına alınmıştır.
 Bu nedenle mahkemece teminatın iadesi isteminin reddine karar verilmesi ihtiyati hacizde yatırılan teminatın iadesi isteminin reddine kesin olarak verilmesi nedeniyle mükerrer hale geldiği anlaşılmakta olup, alacağın %15'i oranındaki ihtiyati tedbir teminatı dosyada kalmak üzere, fatura (borç) miktarı olan 427.446,06-TLtutarındaki teminatın davacıya iadesine karar verilmesi gerekmektedir. Diğer yandan İİK'nın 72/2 maddesinde, icra takibinden önce açılan menfi tespit davasına bakan mahkemenin, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebileceği düzenlenmiş olup, maddede ihtiyati tedbir kararı verilebilmesi için %15'ten aşağı olmayacak tutardaki teminat ile birlikte ayrıca alacak tutarının da teminat olarak yatırılması gerektiğine ilişkin bir düzenleme bulunmamaktadır. Bu nedenle mahkemece alacağın %15'i oranında teminat ile birlikte alacak miktarının tamamı da eklenerek %115 oranında teminat takdir edilmesi doğru olmamıştır.
 
@@ -129,6 +145,8 @@ Bu nedenle mahkemece teminatın iadesi isteminin reddine karar verilmesi ihtiyat
 HÜKÜM:Yukarıda açıklanan nedenlerle: Teminatın iadesini talep eden davacı vekilinin istinaf başvurusunun kabulüne; Tekirdağ Asliye Ticaret Mahkemesi'nin 2023/415 Esas sayılı 05/12/2023 tarihli ara kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davacı vekilinin teminatın iadesi isteminin kısmen kabulüne …
 
 ## İstanbul BAM 16. HD 2024/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012478800)
 
 İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesinin 30.03.2022 Tarihli ara kararında; "...icra takibinin durdurulması talebinin reddine dair kararın, İstanbul BAM 16.
 

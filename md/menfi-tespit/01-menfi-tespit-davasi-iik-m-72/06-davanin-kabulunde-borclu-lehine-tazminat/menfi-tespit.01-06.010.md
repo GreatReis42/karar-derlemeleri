@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2026/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188123200)
+
 Davalı vekili cevap dilekçesinden özetle; Davalı vekili cevap dilekçesinde özetle davacı iddia ve taleplerinin usul ve yasaya aykırı olduğunu, icra takibine konu senedin sebepsiz borç ikrarı niteliği taşıdığını ve davacının borçlu olduğunu, davacının iddia ettiği hususların gerçeği yansıtmadığını, emsal niteliğindeki Yargıtay kararlarını dosyaya sunduklarını, emsal niteliğindeki kararlardan da görüleceği üzere icra takibine konu senedin borçlusunun davacı olduğunu, ödeme yapmaması sebebiyle gerekli işlemler yapıldığını belirterek davanın reddine karar verilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 18/11/2025 tari
 
 ## İstanbul BAM 43. HD 2026/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192089400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Dava, İstanbul Anadolu 23.İcra Müdürlüğünün ... esas sayılı icra dosyasındaki takip yönünden davacının davalıya borçlu olup olmadığına yönelik menfi tespit davasıdır.Tüm dosya kapsamından, her ne kadar davacı tarafça menfi tespit talepli dava açılmış ise de, sunulan beyanlardan icra dosyasının haricen tahsil ile kapatıldığı anlaşılmakla konusuz kalan dava bakımından karar verilmesine yer olmadığına karar vermek gerekmiştir.Ayrıca, davacı tarafça icra dosyasına ödemelerin yapıldığı ve haricen tahsil ile icra dosyasının kapatıldığı anlaşıldığından, yargılama giderleri, yapan üzerinde bırakılmış ve davacı lehine vekalet ücreti takdir edilmeyerek aşağıdaki şekilde hüküm tesis edilmiştir.Ayrıca her ne kadar davacı tarafça icra takibinde mahsup talebinde bulunulmuş ise de, bahse konu talebin İcra Mahkemelrinde ayrı bir eda davasına konu edilmesi gereken talep olduğu, iş bu davanın ise tespit davası olduğu nazara alınarak bahse konu talep hakkında herhangi bir karar verilmemiştir.
 
 …
@@ -47,6 +51,8 @@ Esas sayılı icra dosyasına verilen dilekçede, takibe konu alacağın 160.000
 Buna göre mahkemece davacının kötüniyet tazminatı talebinin reddine karar verilmesinde isabetsizlik yoktur.6100 sayılı HMK’nın 326/2. maddesi gereğince; kural olarak yargılama giderleri, davadaki haklılık oranına göre haksız çıkan tarafa yükletilir. Yine aynı Kanun'un 331/1. maddesinde de; "...Davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hallerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder..." biçiminde düzenleme bulunmaktadır. Somut olayda davacının İstanbul Anadolu 21. İcra Müdürlüğünün ... Esas sayılı takip dosyasına 10.05.2023 tarihinde 220.718 TL ve 09.11.2023 tarihinde 77.443,28 TL ödeme yaptığı ve icra müdürlüğünce aynı tarihli reddiyat makbuzlarıyla davalı alacaklıya ödeme yapıldığı açık olup, gerek bu ödemelerin gerekse şartlı ibra belgesi kapsamında yapılan ödemelerin varlığından haberdar olan davalının, dava tarihine kadar icra dosyasına herhangi bir bildirimde bulunmadığı gözetildiğinde davanın açılmasına davacının sebebiyet vermediğinin kabulü gerekir.
 
 ## İstanbul BAM 44. HD 2026/50 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191505400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ve dava dışı ... aleyhine davalı tarafça İstanbul 11. İcra Müdürlüğü'nün ... E sayılı dosyasından kambiyo senetlerine özgü icra yoluyla takip başlatıldığını, takibe dayanak bononun sahte olarak düzenlendiğini, bono üzerindeki imza ve yazıların müvekkiline ait olmadığını, yaptırılacak bilirkişi incelemesi ile bu durumun tespit edileceğini; taraflar arasında talep konusu herhangi bir ilişkinin bulunmadığını, müvekkilinin davalıya borçlu olmadığını ileri sürerek dilekçesinde bildirdiği diğer nedenlerle müvekkilinin davalıya borçlu olmadığının tespitine, davalının kötüniyet tazminatına mahkumiyetine karar verilmesini talep ve dava etmiştir.
 
@@ -63,6 +69,8 @@ kararının eksik inceleme neticesinde verilmiş hatalı bir karar olduğunu, da
 İstanbul 11. Asliye Ticaret Mahkemesi'nin 13/07/2023 tarih, 2023/38 E. 2023/583 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/11 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188608700)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine İstanbul 36. İcra Müdürlüğü’nün ...
 
@@ -91,6 +99,8 @@ Bu nedenle ilk derece mahkemesince hiçbir gerekçeye yer verilmeksizin İİK 72
 
 ## Adana BAM 9. HD 2025/2617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185625200)
+
 Davacı vekili dava dilekçesinde özetle; davalı alacaklı tarafından Adana 4. İcra Müdürlüğünün 2020/... esas sayalı dosyası ile 21/01/2011 tarihli sözleşme başlıklı belge dayanarak gösterilerek ilamsız icra başlatıldığını, sözleşmenin ... ile .... Muh.
 
 …
@@ -113,6 +123,8 @@ eldeki davada davalı alacaklının kötü niyetli olarak takip başlattığın�
 
 ## Adana BAM 9. HD 2025/2612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185621200)
+
 Davalı vekili cevap dilekçesinde özetle; davacı taraf davaya konu çeklerin müvekkili tarafından keşide edilen bir başka çeke istinaden verildiğini, icra takibi konusunu oluşturan çeklerin borcunun bu sebeple ortadan kaltığını iddia etmiş ise de dosyaya sunulan belgeyi kabul etmediklerini, bu belgedeki imzanın müvekkili şirket yetkilisine ait olmadığını, söz konusu belgenin müvekkilinin çekten alacağının ortadan kalktığı anlamına gelmediği, icra takip dosyasında Hüsetin şen'in borçlu olmadığını, menfi tespit davası açmakta hukuki yararının bulunmadığını, davacı tarafın bu senetten borçlu olmadığını usulüne uygun yazılı belgelerle ispatlaması gerektiğini, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -133,6 +145,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 Şti ye ciro edildiği, davalı şirket yetkilisi adına usulüne uygun çıkartılan isticvap davetiyesine rağmen şirket yetkilisinin duruşmaya katılmadığı, bu durumda mahkemece dava ve takip konusu çek bedelinin davacı tarafından iki ayrı çekle ödendiğinin kabul edilerek davanın kabulüne karar verilmesinin usul ve yasaya uygun olduğu, İİK’nın 72/5. maddesinde, menfi tespit davasının davacı lehine sonuçlanması üzerine, takibin haksız ve kötü niyetli olması halinde davacı lehine kötü niyet tazminatına hükmedileceğinin düzenlendiği, somut olayda davalının kötü niyetli olduğunun ispat edilemediği, davalı tarafından davacı ... hakkında icra takibi yapılmadığı bu nedenle davacı ... yönünden davanın aktif husumet yokluğundan reddine karar verilmiş olmasının yerinde olduğu, sonuç olarak ilk derece mahkemesince verilen kararın usul ve yasaya uygun olduğu taraf vekillerinin aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Kayseri BAM 6. HD 2025/2164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179421900)
 
 Davacı vekilinin 07/10/2025 tarihli talep dilekçesi özetle; 01/10/2025 tarihli talep dilekçelerinde daha önce verilen ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbirin yerine icra takibinin durdurulmasına yönelik İİK 72/2 maddesi kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep ettiklerini, mahkemece 09/10/2025 tarihli ara karar ile ihtiyati tedbir taleplerinin reddine karar verildiğini, her ne kadar istinaf ilamının kesinleşmemesi sebebiyle talepleri reddedilmiş ise de, icra müdürlüğü kararı ile kesinleşme beklenmeden takibin iptali edildiğini, ayrıca istinaf karar ilamı davalı tarafa tebliğ edilmiş olup 15/10/2025 tarihi itibarıyla davalı tarafın kararı temyiz etme süresi de dolduğundan istinaf mahkemesi kararı kesinleşmiş olup davalı tarafın müvekkili aleyhine başlattığı icra takibi kesin olarak ortadan kalktığından dolayı taleplerinin tekrar değerlendirilmesi gerektiğini bildirerek ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbir kararı yerine İİK 72/2 maddesini kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep etmiştir.
 

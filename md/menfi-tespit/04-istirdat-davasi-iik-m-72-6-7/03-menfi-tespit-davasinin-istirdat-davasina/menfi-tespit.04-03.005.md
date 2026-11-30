@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/1712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939064400)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 12.09.2011 tarihli taşınmaz satış sözleşmesinin imzalandığını, sözleşmeye istinaden davacı tarafından 100.000,00 TL bedelli teminat senedinin düzenlenip davalıya verildiğini, senedin davalı tarafından icra takibine konulduğunu, taraflar arasında düzenlenen sözleşmenin resmi şekilde düzenlenmemesi nedeniyle geçersiz olduğunu ileri sürerek davacının davalıya senet nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacının 52.500
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964427200)
 
 Davacı vekili; davalı ile davaya konu taşınmazın kiralanması konusunda 20.10.2014 başlangıç tarihli kira sözleşmesi akdedildiğini, kendileri tarafından hem kira bedellerini garanti altına almak hem de meydana gelebilecek zararları teminat altına almak amacıyla alacaklısı davalı ..., kefili dava dışı ... olan 20.10.2014 tanzim tarihli 54.000 TL bedelli senet keşide edilerek davalıya teslim edildiğini, kendilerinin bir takım nedenlerle kira sözleşmesini devam ettiremediklerini ve 17.01.2015 tarihinde taşınmazı tahliye ederek, anahtarını davalı mal sahibine teslim ettiğini, bu tarihe kadar müvekkilinin ödenmemiş kira borcunun bulunmadığı gibi taşınmazı da aldığı gibi davalıya teslim ettiğini ancak davalı tarafından senedin iade edilmeyerek haksız ve kötü niyetli olarak Kuşadası 2.
 
@@ -54,6 +58,8 @@ Bozmaya uyan mahkemece; davalı tarafça imzasının inkar edilmediği 17.01.201
 
 ## Yargıtay 3. HD 2023/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981033200)
+
 Davacı vekili; dava ve ıslah dilekçeleri ile, davalı avukatın, Kütahya 1. Asliye Hukuk Mahkemesinin 2002/677 E., 2003/106 K. sayılı kamulaştırmasız el atma davasında, yedi hissedarla birlikte kendisini vekil olarak temsil ettiğini, kendisi ve dava dışı ...’ın haricindeki beş hissedarın davalıyı azlettiğini, davalının, tüm vekalet verenler hakkında Kütahya 2.
 
 …
@@ -69,6 +75,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; davacının açm�
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891107100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı şirket ile beş bin adet VIP tanıtım kataloğunun yapımı için 28.500,00 TL’ye anlaştığını, birkaç ay sonra katalogların kendiliğinden dağıldığının görülmesi üzerine bu durumun davalıya bildirilerek yüz civarında ayıplı kataloğun iade faturası düzenlenip gönderildiğini, davalının bu katalogları incelemesi sonucu gizli ayıp olduğunu kabul ettiğini bunların yerine geçmek üzere yeni kataloglar yaparak gönderdiğini, ancak birkaç ay sonra davalının ikinci parti kataloglar için müvekkili aleyhine haksız olarak icra takibi başlattığını, davacının takibe itirazı üzerine Bakırköy 3.
 
@@ -89,6 +97,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920655900)
+
 Davacılar dava dilekçesinde; davalıların murisi ...'e aralarındaki sözleşmeye istinaden verilen kum, çimento, demir, kireç, tuğla malzemelerin bedelinin davalıların murisi tarafından peşin ödenmesi nedeniyle aralarında 04.12.2012 vade 09.11.2012 tanzim ve 129.500,00 TL bedelinde bir adet kambiyo senedi düzenlendiğini, kambiyo senedinin karşılığı edimlerini yerine getirdiklerini, senet bedelsiz kalmasına rağmen davalılar tarafından aleyhlerine icra takibi başlatıldığını belirterek borçlu olmadıklarının tespitine ve Konya 8. İcra Müdürlüğünün 2012/11069 sayılı dosyasında takibe konulan senedinin iptali ile inkâr tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -100,6 +110,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile me
 Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf kanun yolu başvurusunun HMK 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesi kararının usul ve yasaya uygun bulunmasına, 6102 sayılı Yasa'nın 5/a maddesinde getirilen düzenlemenin dava çeşidine ilişkin olmayıp madde metninde de açıkça ifade edildiği üzere dava konusuna ilişkin olmasına, menfi tespit davalarının da konusu itibariyle bir alacağın tahsiline ilişkin bulunmasına göre davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesi kararının onanmasına karar verilmesi gerekirken yazılı gerekçe ile bozulmasına ilişkin sayın çoğunluk görüşüne karşıyım.
 
 ## Yargıtay 3. HD 2023/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979968300)
 
 Davacı; davalı ile imzaladığı 20.04.2010 başlangıç tarihli kira sözleşmesini 26.01.2012 tarihli ihtarname ile feshettiğini, kiralananın anahtarlarını 04.05.2012 tarihinde notere teslim ettiğini, kiralanan hasarsız ve borçsuz olarak davalıya teslim edildiği halde sözleşmeye istinaden verilen 5.000 Euro nakit ve 42.800 Euro bedelli teminat mektubunun iade edilmediğini, teminat mektubunun her an nakde çevrilmek üzere bankaya ibraz edilebilme riski bulunduğunu ileri sürerek; davalıya borçlu olmadığının tespiti ile depozito mahiyetinde verilen 5000 Euro nakit ve 42.800 Euro bedelli teminat mektubunun iade edilmesini talep etmiş; yargılamada davalı tarafından teminat mektubunun bankaya ibraz edilmesi üzerine 42.800 …
 
@@ -113,11 +125,13 @@ Dairemizin, 21.06.2022 tarihli ve 2022/4223 E., 2022/6018 K. sayılı ilamıyla;
 
 ## Yargıtay 4. HD 2022/16655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943829200)
+
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
-İlk derece mahkemesince, 6183 Sayılı Kanun kapsamında üçüncü şahsın borçlu sayılmasının ön şartının, haciz ihbarnamesinin usulüne uygun olarak tebliğ edilmiş olması olduğu, 7201 sayılı Tebligat Kanunu'nun 12 ve 13. maddelerinde hükmü şahıslara, ticarethanelere, hükmü şahısların memur ve müstahdemlerine tebligat esaslarının düzenlendiği, anılan Kanunun 12/1 maddesi gereğince; hükmü şahıslara tebliğin, yetkili mümessillere, bunlar birden fazla ise yalnız birine yapılacağı, aynı Kanunun 13. maddesine göre de tebliğ yapılacak bu kişilerin herhangi bir sebeple mutad iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak halde oldukları takdirde tebliğin orada hazır bulunan memur ve müstahdemlerinden birine yapılacağı, Tebligat Tüzüğünün 18. maddesine göre de salahiyetli kişilerin bulunmadığının tebliğ mazbatasında gösterilmesi gerektiği, somut olayda kurum borçlusunun prim ve fer'ilerinden oluşan borcundan dolayı 6183 Sayılı Kanunun 79. maddesi kapsamında gönderilen 69.756.00 TL tutarlı 06.07.2015 tarihli haciz bildirisinin, 29.07.2015 tarihinde Levent Karaca'ya tebliğ edildiği, Levent Karaca'nın işçi olduğu, yetkili kişilerin bulunmadığının tebliğ mazbatasında
-gösterilmediği dolayısıyla haciz bildirisinin yöntemince tebliğ edilmediğinin anlaşılmış olması nedeniyle borcun davacı üçüncü şahsın zimmetinde sayılmasının mümkün olmadığı, bu nedenle sonraki aşamada düzenlenen ödeme emrinin iptali gerektiği, davacı tarafın ödeme emrinin tebliği ile maaş haciz ihbarnamesinden haberdar olduğu, bu tarihten itibaren dava dışı ...'ın davacı iş yerinde çalıştığı süre ile sınırlı olarak maaşından haczedilen miktarın işveren tarafından ilgili dosyaya ödendiği, davacının, menfi tespit ve ödeme emrinin iptali isteminde bulunarak açtığı davada bilahare zimmetinde sayılan borcun fer'ileri ile birlikte yargılama sürecinde Kuruma ödediğini iddia ederek davasını tamamen ıslah edip talep sonucunu değiştirerek istirdat davasına dönüştürdüğü, kurumdan gelen cevabi yazıda da 28.04.2016 tarihinde 76.350.00 TL’nin davacı tarafından ödendiğinin bildirildiği, her ne kadar 6183 sayılı Kanunda 2004 sayılı İcra ve İflas Kanunun 72. maddesindeki "Borçlu, menfi tespit davası zımmında tedbir kararı almamış ve borç da ödenmiş olursa, davaya istirdat davası olarak devam edilir." hükmü kapsamında bir düzenleme yok ise de menfi tespit ve ödeme emri iptali kararı sonucunun,
-istirdat istemini de kapsadığı, davaya istirdat davası olarak devam edilerek davacı tarafından ödenen 76.350.00 TL’nin istirdadına karar verilmesi gerektiği gerekçesiyle davanın kabulü ile; Fethiye Sosyal Güvenlik Merkez Müdürlüğü'nün 2015/10091 sayılı takip dosyasından gönderilen 16.10.2015 tarihli 71.683,91 TL bedelli ödeme emrinin iptaline, davacının istirdat talebinin kabulü ile davacı tarafından ödenen 76.350,00 TL’nin davalıdan alınarak davacıya verilmesine karar verilmiş; karara karşı davalı vekili tarafından istinaf yoluna başvurulmuştur.
+İlk derece mahkemesince, 6183 Sayılı Kanun kapsamında üçüncü şahsın borçlu sayılmasının ön şartının, haciz ihbarnamesinin usulüne uygun olarak tebliğ edilmiş olması olduğu, 7201 sayılı Tebligat Kanunu'nun 12 ve 13. maddelerinde hükmü şahıslara, ticarethanelere, hükmü şahısların memur ve müstahdemlerine tebligat esaslarının düzenlendiği, anılan Kanunun 12/1 maddesi gereğince; hükmü şahıslara tebliğin, yetkili mümessillere, bunlar birden fazla ise yalnız birine yapılacağı, aynı Kanunun 13. maddesine göre de tebliğ yapılacak bu kişilerin herhangi bir sebeple mutad iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak halde oldukları takdirde tebliğin orada hazır bulunan memur ve müstahdemlerinden birine yapılacağı, Tebligat Tüzüğünün 18. maddesine göre de salahiyetli kişilerin bulunmadığının tebliğ mazbatasında gösterilmesi gerektiği, somut olayda kurum borçlusunun prim ve fer'ilerinden oluşan borcundan dolayı 6183 Sayılı Kanunun 79. maddesi kapsamında gönderilen 69.756.00 TL tutarlı 06.07.2015 tarihli haciz bildirisinin, 29.07.2015 tarihinde ...'ya tebliğ edildiği, ...'nın işçi olduğu, yetkili kişilerin bulunmadığının tebliğ mazbatasında gösterilmediği
+dolayısıyla haciz bildirisinin yöntemince tebliğ edilmediğinin anlaşılmış olması nedeniyle borcun davacı üçüncü şahsın zimmetinde sayılmasının mümkün olmadığı, bu nedenle sonraki aşamada düzenlenen ödeme emrinin iptali gerektiği, davacı tarafın ödeme emrinin tebliği ile maaş haciz ihbarnamesinden haberdar olduğu, bu tarihten itibaren dava dışı ...'ın davacı iş yerinde çalıştığı süre ile sınırlı olarak maaşından haczedilen miktarın işveren tarafından ilgili dosyaya ödendiği, davacının, menfi tespit ve ödeme emrinin iptali isteminde bulunarak açtığı davada bilahare zimmetinde sayılan borcun fer'ileri ile birlikte yargılama sürecinde Kuruma ödediğini iddia ederek davasını tamamen ıslah edip talep sonucunu değiştirerek istirdat davasına dönüştürdüğü, kurumdan gelen cevabi yazıda da 28.04.2016 tarihinde 76.350.00 TL’nin davacı tarafından ödendiğinin bildirildiği, her ne kadar 6183 sayılı Kanunda 2004 sayılı İcra ve İflas Kanunun 72. maddesindeki "Borçlu, menfi tespit davası zımmında tedbir kararı almamış ve borç da ödenmiş olursa, davaya istirdat davası olarak devam edilir." hükmü kapsamında bir düzenleme yok ise de menfi tespit ve ödeme emri iptali kararı sonucunun, istirdat istemini
+de kapsadığı, davaya istirdat davası olarak devam edilerek davacı tarafından ödenen 76.350.00 TL’nin istirdadına karar verilmesi gerektiği gerekçesiyle davanın kabulü ile; Fethiye Sosyal Güvenlik Merkez Müdürlüğü'nün 2015/10091 sayılı takip dosyasından gönderilen 16.10.2015 tarihli 71.683,91 TL bedelli ödeme emrinin iptaline, davacının istirdat talebinin kabulü ile davacı tarafından ödenen 76.350,00 TL’nin davalıdan alınarak davacıya verilmesine karar verilmiş; karara karşı davalı vekili tarafından istinaf yoluna başvurulmuştur.
 
 …
 
@@ -126,6 +140,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin red
 …
 
 ## Yargıtay 3. HD 2019/3503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515705100)
 
 Davacı, yazlık olarak kullandığı meskeninde 11318620 no.lu su aboneliğinin bulunduğunu, davalı kurumun görevlilerinin 04.11.2011 tarihinde yaptıkları kontrolde sayacın endeksini 3.981 ton olarak okuduklarını ve davalının bu endeks üzerinden Kasım/2011 dönemi için 18.656,60 TL borç tahakkuk ettirdiğini, oysa yazlık olarak kullanılan evde bu miktar su kullanılmasının mümkün olmadığını, öyle ki kendisinin Almanya'da yaşadığını ve yazlık evine yılın en fazla birkaç ayı geldiğini, bu fatura döneminden önce sayacının son olarak 2009 yılında 395 endeks ile iki yıllık bir süre içerisinde bu kadar artış olamayacağını, bu hatanın sayacın endeksinin okunması sırasında ondalık işaretinin yanlış yazılmış olmasından kaynaklanabileceğini ve sayacın endeksinin gerçekte en fazla 398,1 ton olabileceğini ileri sürerek, davalı kuruma 18.656,60 TL borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -145,6 +161,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan esaslar gözönünde tutulmaksızı
 
 ## Yargıtay 15. HD 2017/4217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391011200)
+
 İcra İflas Kanunu'nun 72/VI. maddesinde borçlu menfi tespit davası sırasında tedbir kararı almamış ve borç da ödenmiş olursa davaya istirdat davası olarak devam edileceği hükmü mevcuttur. Buna göre menfi tespit davasının devamı sırasında borcun herhangi bir nedenle ödendiği iddiası üzerine mahkemece bu iddia araştırılıp ödemenin kanıtlanması halinde talep olmasa dahi dava kendiliğinden istirdat davasına dönüşeceğinden açılan menfi tespit davasına istirdat davası olarak devam edilmelidir. Hâl böyle olmasına rağmen davacı yargılama devam ederken ödeme yaptığını ileri sürerek yetkili hamil ... Hidrolik Mak. San. Tic. Ltd. Şti. aleyhine istirdat davası açmıştır.
 
 Az yukarıda açıklandığı üzere borcun ödenmesi halinde menfi tespit davası İİK'nın 72/VI. maddesi hükmünce kendiliğinden istirdat davasına dönüştüğünden ve menfi tespit davası da halen derdest olduğundan mahkemece asıl davada davaya istirdat davası olarak devam edilip sonucuna uygun bir hüküm kurulması, birleşen davanın hukuki yarar yokluğundan reddine karar verilmesi gerekirken bu husus gözden kaçırılarak asıl davada istirdat konusunda karar verilmemesi ve hukuki yarar bulunmayan birleşen davada işin esasının incelenmesi doğru olmamış, kararın bozulması uygun bulunmuştur.
@@ -152,6 +170,8 @@ Az yukarıda açıklandığı üzere borcun ödenmesi halinde menfi tespit davas
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/7483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214416200)
 
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda, takip konusu bononun keşidecisinin davadışı ... olduğu, davacının bonoda lehtar olup, davacının cirosu ve temlikler neticesinde takip alacaklısı olan ...'e geçtiği, davalı ...'in yetkili hamil olduğu, bono bedelinin keşideci tarafından ödenmediği, bononun protesto edilmediği, bozma ilamında da belirtildiği üzere, bonoda hamil-davalı ...' in, takip tarihinde yürürlükte bulunan 6762 sayılı TTK'nun 690. maddesi yollamasıyla 642. maddesi gereğince keşideciye ödememe protestosu keşide etmeden bonoda lehtar-ciranta olan davacıya karşı kambiyo senetlerine özgü haciz yoluyla takip yapamayacağı, yetkili hamilin keşideciye karşı ödememe protestosu keşide etmediğinin sabit olduğu, takip konusu alacak cebri icra yoluyla tahsil edildiğinden davanın istirdat davasına dönüştüğü gerekçeleriyle, davacının davalı ... hakkında açtığı davanın kabulü ile, davacı hakkında Mersin 2.
 
@@ -162,6 +182,8 @@ Dava, menfi tespit davası olup, İİK'nun 72. maddesi uyarınca açılmıştır
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246394300)
 
 Davacı vekili, ... Mahkemesi'nin 2011/10 E., 2011/335 K. sayılı ilamı ile, haksız ve kanuna aykırı olarak müvekkilinden tahsil edilen 4.868,04 TL'nin 15.06.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte iadesine ve yargılama gideri ile vekalet ücretinin ödenmesine karar verildiğini, söz konusu ilamın Yargıtay 3. Hukuk Dairesi'nin 2011/21958 E., 2012/4690 K. sayılı ilamı ile onandığını, ...
 
@@ -183,11 +205,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazl
 
 ## Yargıtay 6. HD 2016/1128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208969400)
+
 İİK 72/6 maddesi hükmü gereğince menfi tespit davası sırasında borcun ödenmiş olması halinde davaya istirdat davası olarak devam edilir. Mahkemece davacı kiracının, davalı kiralayan tarafından... 15. İcra Müdürlüğünün 2010/9883 sayılı icra dosyasında başlatılan icra takibinden dolayı da borçlu olmadığının tespitine karar verilmiş olmasına rağmen, bu dosyaya konu borç için ödenmiş olan 3.976,00 TL nin istirdadı talebinin yazılı gerekçe ile reddine karar verilmiş olması doğru görülmediğinden hükmün bu sebeple bozulması gerekmiştir.
 
 SONUÇ:Yukarıda (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/35401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182335500)
 
 Davacı şirket, davalının 30 kalem ilaç hammaddesinin alımı için ihale açtığını, 5 kalem malzemenin temini için sözleşme imzalandığını, 4 kalem malzemenin davalı idare tarafından teslim alındığını, ancak Sumtamisilin hammaddesinin evsafa uygun olmadığı gerekçesiyle reddedildiğini, sözleşmenin 30.1.9 maddesi gereğince kısmi kabul halinde bir kez daha uygun malzeme getirme hakları bulunduğu halde bu taleplerinin reddedildiğini, yatırılan teminatın tamamı olan 45.200,00-TL'nin irat kaydedildiğini, bu işlemin hukuka aykırı olduğunu, ayrıca bu nedenle kazanç kaybına uğradığını ileri sürerek muarazanın giderilmesi ile 45.200,00-TL yönünden borçlu olmadığının tespitine ve fazlaya ilişkin hakları saklı kalmak üzere 1.000,00-TL mahrum kalınan kazancın ticari faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -203,6 +229,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının
 
 ## Yargıtay 15. HD 2015/2039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181749800)
+
 Dava, eser sözleşmesinden kaynaklanan menfi tespit ve istirdat istemine ilişkindir.
 
 …
@@ -217,6 +245,8 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalının tüm, davacının sa
 
 ## Yargıtay 8. HD 2014/17310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98846100)
+
 2004 sayılı İcra İflas Kanunu'nun 72. maddesinin 4 ve 5. fıkralarına göre, menfi tespit konulu ilamın kesinleşmeden takibe konulabilmesi olanaklı değildir. Menfi tespit istemi yargılama aşamasında istirdata dönüşse de yasa gereği bu tür ilamların icrası için kesinleşme şartı aranmalıdır. Yine T.B.K. 100. maddesinde; borçlunun faiz veya giderleri ödemede gecikmemesi halinde, kısmen yaptığı ödemeyi ana borcundan düşme hakkına sahip olduğu belirtilmiştir.
 
 …
@@ -224,6 +254,8 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalının tüm, davacının sa
 SONUÇ: Alacaklı vekilinin temyiz isteminin kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. ve İİK'nun 366 .maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/4139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103001200)
 
 Davacı, davalı bankanın İzmir 20.İcra Müdürlüğü'nün 2009/14758 sayılı icra takip dosyasıyla kızının kredi kartı borcunun tahsili için babası olarak kendisinin evine hacze gelindiğini, evde bulunan eşyaların borçluya ait olmadığı beyan edilmesine rağmen haciz işlemine geçildiğini, baskı altında haciz işlemi yapılmaması için icra kefili olmak zorunda kaldığını oysa kendisinin 71 yaşında ve Alzheimer hastası olduğunu, düzenli ilaç kullandığını belirterek, icra kefaletinin iptali ile icra takibi sebebiyle borçlu olmadığının tespitini talep etmiştir.
 
@@ -238,6 +270,8 @@ Mahkemece, davacının İzmir 20.İcra Müdürlüğü'nün 2009/14758 Esas sayı
 SONUÇ:1. bent gereğince davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/3060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107037000)
 
 Davacı vekili, davalı bankadan kullanılan krediler sonucu hesabın kat edildiğini, davalı tarafa banka yoluyla ödemeler yaptığını ve ipotekli iki taşınmazının satıldığını, toplam ödemenin 320.000 TL olduğunu ileri sürerek, davalıya icra takibinde yazılı miktar kadar borçlu olmadıklarının tespiti ile icra takibindeki borç sebebiyle fazla ödenen miktarın icraya ödendiği tarihten itibaren ticari faizi ile istirdadına karar verilmesini talep ve dava etmiştir.
 

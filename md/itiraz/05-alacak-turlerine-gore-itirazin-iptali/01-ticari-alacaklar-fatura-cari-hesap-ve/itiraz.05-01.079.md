@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2022/2557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809014300)
+
 İcra Dairesi'nin ... E sayılı icra takibine yapmış olduğu İTİRAZININ İPTALİ ile davacının davasının kısmen kabulüne, İstanbul ... İcra Dairesi'nin ... E sayılı icra takibinin 8.214,40-TL asıl alacak, 10.823,22-TL gecikmiş gün faizi, 1.948,18-TL faizin KDV'si olmak üzere toplamda 20.985,80-TL üzerinden devamına, 8.214,40-TL'ye icra takip tarihinden itibaren fiili ödeme gününe kadar %16,80 oranında gecikme faizi ve gecikme faizinin 18 KDV işletilmesine, 8.214,40-TL'nin %20'si icra inkar tazminatının davalıdan alınarak davacıya ödenmesine, fazlaya dair taleplerin reddine" karar vermiştir. Kararı davalı vekili istinaf etmiştir.İstinaf dilekçesinde; Davanın elektrik kurumunca 2009-2010 yıllarında tutulan kaçak elektrik faturalarının tahsili talebiyle itirazın iptali davasına ilişkin olduğunu,davalının borç ile ilgisinin olmadığını,davacı tarafça gerekli belgelerin abonelik dahil sunulmadığını,davalının kaçak faturaların düzenlediği iş yerini 2000 li yıllarda çalıştırmış akabinde ...
 İsimli şahsa devrettiğini,daha sonra ... isimli şahıs ile davacı kurum arasında abonelik sözleşmesi düzenlenerek davalının devre dışı kaldığını,davacı kurumun abonelik sözleşmesini sunmadığını,araştırma neticesinde kaçak elektrik kullanımının kesildiği tarihte ... ile davacı kurum arasındaki abonelik sözleşmesine ulaşılarak mahkemeye ibraz edildiğini,buna rağmen davalının sorumlu tutulduğunu,davalının 2000-2001 yılında söz konusu yeri işlettiği,ancak daha sonra bu yeri ...'a kiraladığını, kiraladığı bu kişinin davacı ile abonelik sözleşmesi yaptığını, kaçak kullanımı yapan ve elektriği kullanan şahısın ... olduğunu,davacıya borcu yoktur kağıdı verilerek ilişiğinin kesildiğini davalının 2 adet dilekçeyle hem kaçak takip şefliğine hemde Bedaş Bayrampaşa işletme müdürlüğüne başvuru dilekçeleriyle başvurduğunun sabit olduğunu,ayrıca hiçbir çevre araştırması yapılmadığını,,dosyanın sürekli hatalı bilirkişilere teslim edildiğini,mali müşavir raporuna da itirazları olduğunu, alınan bilirkişi raporlarının kabul edilemez olduğunu,reddedilen kısım için davalı lehine maktu vekalet ücreti gerektiğini, davanın ...'a açılması gerektiğini belirterek kararın kaldırılmasını talep etmiştir.
 
@@ -32,6 +34,8 @@ Dosyada farklı bilirkişilerden rapor alınmış,mali müşavir,daha sonra elek
 
 ## İstanbul BAM 3. HD 2022/2355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801109400)
+
 Maddesinde yer alan düzenleme karşında genel yetkili icra müdürlüğünün İstanbul Anadolu İcra Müdürlükleri olduğu, davalı tarafından usulüne uygun şekilde dile getirildiği anlaşılan yetki itirazı ile icra dairesinin yetkisine itiraz edildiği, neticede davalı/borçlunun yetki itirazının yerinde olduğu, yetkili icra dairesinde usûlüne uygun takip yapılmaması karşısında, geçerli bir ilamsız icra takibi bulunmadığı gerekçesiyle; "Dava şartı yokluğundan davanın usûlden reddine" karar vermiştir.
 Kararı davacı vekili istinaf etmiştir.İstinaf dilekçesinde; yetkiye itiraz durumunda sistem üzerinden yetki itirazının kabulü seçeneğinin seçileceği belirtildiğini, bu kapsamda hem borca hem de yetkiye itiraz durumunda izlenecek yolun düzenlenmediğini, hem yetki hem de borca itiraz durumunda takibin yetkili icra dairesine gönderilmesi gibi bir buton veya seçenek bulunmadığını, yönetmelik ve kanunda borçlu tarafından borca ve yetkiye itiraz durumunda izlenecek yol düzenlenmediğini,itirazın iptali davasının da Anadolu Asliye Ticaret Mahkemesinde açıldığının da mahkemece gözetilmediğini belirterek ,usul ekonomisi açısından hem mahkemenin yetkisi,hemde borca yönelik hüküm kurulması gerekirken davanın usulden reddine karar verilmesinin yerinde olmadığını beyanla kararın kaldırılmasını talep etmiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Davada ödenmeyen fatura alacağının tahsili yönünden yapılan takibe itirazın iptali ve icra inkar tazminatı talep edilmektedir. Dosyadaki bilgi ve belgelere göre ; takibin konusu fatura alacağına ilişkindir.
 İlamsız bir takipte yetkili icra dairesi de İİK 50. maddesinin yollaması ile HMK genel hükümlerine göre belirlenecektir. HMK'nın 6. maddesine göre genel yetkili icra dairesi, davalı gerçek veya tüzel kişinin takibin yapıldığı tarihteki yerleşim yeri icra dairesidir. Aynı Kanunun 10.maddesine göre ise sözleşmeden doğan takiplerde, sözleşmenin ifa edileceği yer icra dairesi de yetkilidir. Bu da özel yetkiye ilişkin bir düzenlemedir. Takip davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir.
@@ -40,6 +44,8 @@ Takibin konusu para borcu olduğunda ise, davanın açıldığı tarihte yürür
 Maddesinde ödeme emrine itiraz üzerine yapılacak işlemler düzenlenmiştir. Kanunda borçlunun kendisine gönderilen ödeme emri üzerine nelere itiraz edebileceği sayılmıştır. Yetkiye, borcun tamamına veya bir kısmına ya da alacaklının takibat icrası hakkına itiraz yolu açıktır. Ancak 7155 sayılı yasanın 7/5.maddesine göre , sadece yetkiye itiraz hâlinde alacaklı avukatı, yetki itirazında gösterilen icra dairesinde haciz işlemlerini başlatabilir. Takip talebinde belirtilen icra dairesinde haciz işlemlerinin başlatılabilmesi için bu dairenin bağlı bulunduğu mahkemede yetki itirazının kaldırılması şarttır. Sadece yetkiye itiraz hâlinde, alacaklı avukatı MTS üzerinden yetki itirazının kabulü seçeneğini seçerek, UYAP üzerinden entegre bilişim sistemleri vasıtasıyla borçlunun mal, hak veya alacağı olup olmadığını sorgulayabilir veya yetki itirazında gösterilen icra dairesinde haciz işlemlerini başlatabilir. Yetki itirazını kabul eden avukatın, icra dairesinde takibe devam edebilmesi için;
 
 ## Sakarya BAM 7. HD 2022/2348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855707500)
 
 Davalı tarafça davaya cevap verilmediği anlaşılmıştır.
 
@@ -56,6 +62,8 @@ Somut uyuşmazlıkta taraflar arasındaki ticari ilişki uyarınca davacı taraf
 
 ## Sakarya BAM 7. HD 2022/2306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855765800)
+
 İlk derece mahkemesince; "... Davanın dava şartı yokluğu nedeni ile usulden reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -71,6 +79,8 @@ Dava; davacı tarafından başlatılan icra takibine vaki itirazın iptali ile t
 Eldeki uyuşmazlıkta, ilk derece mahkemesince; tüm dosya kapsamı birlikte değerlendirildiğinde; davacı ile davalı arasında alım satım ilişkisi olduğu ve kesilen faturalara istinaden alacağın tahsili amacıyla davacı tarafından Kocaeli ilinde icra takibi başlatıldığı, yetkili icra dairesinin 6100 sayılı Yasa'nın 6. ve 2004 sayılı Yasa'nın 50. maddesi uyarınca davalının ikamet adresi olan Yalova İcra Daireleri olduğu, davalının icra dairesinin yetkisine itiraz ettiği ve yetkili icra dairesinin Yalova icra daireleri olduğunu belirttiği bu suretle itirazın iptali davalarında özel dava şartı olan yetkili icra dairesinde yapılmış icra takibinin bulunması şartının gerçekleşmediği anlaşılmakla davanın HMK115/2 uyarınca özel dava şartı yokluğu nedeni ile reddine şeklinde karar verilmişse de verilen kararın eksik inceleme ve araştırmaya dayalı yanılgılı kanaatle verildiği anlaşılmıştır.
 
 ## İstanbul BAM 15. HD 2022/2088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851923100)
 
 Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı - karşı davalı yüklenici, davalı- karşı davacı ise iş sahibidir. Taraflar arasında 22/04/2011 tarihinde düzenlenen sözleşme ile davalının üstlendiği ... projesinin PVC doğrama alüminyum ve cam temini ve montajının yapımı kararlaştırılmıştır. Sözleşmenin 3. maddesinde işin toplam bedeli KDV hariç 2.350.001,97 TL'dir. Sözleşmenin 7. maddesinde işin süresi yer tesliminden itibaren 300 gün olarak düzenlenmiştir. Yer teslimi, 17/06/2011 tarihidir. Buna göre işin bitim tarihinin 17/04/2012 tarihi olması gerekmektedir. Sözleşmenin 49/a maddesinde yüklenicinin sözleşmede yazılan sebepler dışında işi kısmen veya tamamen yerine getirmemesi veya işi süresinde bitirmemesi üzerine sözleşmenin 25. maddesinde düzenlenen gecikme cezası uygulanacağı ve işverenin en az 15 gün süreli ve nedenleri açıkça belirtilen ihtarına rağmen aynı durumun devam etmesi halinde ayrıca protesto çekmeye gerek kalmaksızın işverenin tek taraflı olarak sözleşmeyi feshedebileceği düzenlenmiştir.
 Sözleşme kapsamında davacı işe başlamış olup, 01/09/2011, 12/01/2012 ve 29/02/2012 tarihli üç hakedişin itirazsız ödendiği tarafların kabulündedir. Bu durum bilirkişi raporu ile de tespit edilmiştir. Ancak, 02/04/2012 tarihli 4 nolu hakediş ise davalı iş sahibi tarafından kabul edilmemiştir. 01/06/2012 tarihli toplantı tutanağından, iş sahibi davalı ... San.ve Ticaret A.Ş ile dava dışı ... firması arasında anlaşma yapıldığı, buna göre 01/06/2012 tarihinden itibaren ... projesinde C ve D bloklardaki geriye kalan montaj ve işçiliğinden ... firmasının sorumlu olmadığı, ..., ... firmasının fabrikasında duran C ve D bloklara ait üretimi tamamlanmış doğramaların ve camlarının sevkiyatını 02/12/2012 tarihi itibariyle sağlayacağı, üretimi tamamlanmamış doğramaların üretimini tamamlatıp en geç bir hafta içinde sevkiyatını tamamlatacağını kabul ettiği; davalı ...
@@ -95,6 +105,8 @@ muhasebeci bilirkişi ...'ya incelettirildiği, bilirkişiden alınan 09/08/2018
 
 ## İstanbul BAM 13. HD 2022/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849690800)
+
 Dava, davacı aleyhine başlatılan icra takibinde haksız yere fazladan tahsilat yapıldığından bahisle istirdat davasıdır.
 
 …
@@ -107,6 +119,8 @@ Alınan son bilirkişi heyet raporunda; hem satış yolu ile hem de haricen yap�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/2007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819080000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında; "...Dava, taşıma sözleşmesinden kaynaklı demuraj (sürastarya) ücretinin tahsili istemine ilişkindir. Mahkememizce yapılan yargılama ve toplanan deliller sonucunda; her ne kadar davacı taşıyan tarafından taşıma sözleşmesine konu malların davalı gönderilen tarafından gümrükten geç teslim alınması nedeniyle oluşan demuraj bedelinin tahsili talep edilmiş ise de; tarafları, konusu, dava sebebi aynı olan Kayseri 1.
 
@@ -121,12 +135,16 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 16. HD 2022/2000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831381500)
+
 G E R E K Ç E: Dava, taraflar arasında düzenlenen alacağın temliki sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptali taleplidir. 6102 Sayılı TTK'nun 3.maddesinde "bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiillerin ticari işlerden olduğu" belirtilmiş, aynı kanunun 4.maddesinde ise ticari dava ve işler sayılmıştır. Davalı vekilinin istinaf dilekçesinde, dava konusu uyuşmazlığın TTK 4/1-f bendi gereğince ticari nitelikte olduğu ileri sürülmüşse de, ... bu davada taraf değildir ve uyuşmazlık taraflar arasındaki temlik sözleşmesinde, davalının üzerine düşen edimlerini yerine getirmediği iddiasından kaynaklanmıştır. Benzer uyuşmazlıklara konu davalarda verilen (Bakınız Yargıtay 11.HD'sinin 2015/14950 Esas, 2016/3539 Karar; 2017/1069 Esas, 2018/5194 Karar ve Yargıtay 13.HD'sinin 2015/15096 Esas, 2017/2181; 2017/8010 Esas, 2017/9945 Karar; 2015/39733 Esas, 2018/4765 Karar sayılı ilamları) kararlar ile, benzer bir uyuşmazlığa konu Yargıtay Hukuk Genel Kurulu 2017/11-2630 E,- 2019/328 K.sayılı 21/03/2019 tarihli kararında da; "davacının temlik sözleşmesine konu yaptığı alacağın borçlusu durumundaki ...
 A.Ş'nin bu davada taraf olmadığı gibi uyuşmazlık konusu alacağın da doğrudan davalının ticari işletmesi ile ilgili olmadığı, davacının da tacir olmadığı, uyuşmazlığın çözümünde 6098 sayılı TBK'nun 183. vd. maddeleri hükümlerinin uygulanacağı, dava konusu uyuşmazlığın ticari dava niteliği taşımadığına " karar verildiği anlaşılmakla, mahkeme kararının usul ve yasaya uygun olduğu kanaatiyle davalı vekilinin istinaf başvurusunun reddine karar verilmiştir.Davalı vekilinin istinaf dilekçesi ekinde, Dairemizin 07/07/2020 tarihli 2020/1100 Esas-2020/1219 Karar sayılı karar örneğini ibraz ile emsal olarak dayanmışsa da, Dairemizin kararı incelendiğinde, Tasfiye Halinde ... A.Ş.'nin o davada davalı sıfatıyla yer alması nedeniyle, TTK 4-f maddesi nedeniyle davanın ticari dava olduğu ve Ticaret Mahkemesinde görülmesine karar verildiği, işbu davada ise ...'nun taraf olmadığı, temlik eden davacılar tarafından sadece alacağı temlik alan ... A.Ş. aleyhine dava açıldığı anlaşılmakla, ibraz edilen kararın bu davada emsal olmayacağı kanaatine varılmıştır.
 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2022/1927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839008600)
 
 Dava; eser sözleşmesinden kaynaklanan cari alacağa ilişkin itirazın iptali talebine ilişkin olup, mahkemece kısmen kabulüne dair verilen karara karşı davalı yanca istinaf talebinde bulunulmuştur.
 
@@ -137,6 +155,8 @@ Mahkemece alınan bilirkişi raporunda, davacıya ait 2016, 2017 ve 2018 yıllar
 belirtilmiştir. Somut olayda, davacı taraf, davalının verdiği numuneye göre tshirt ve sweatshirt ürettiğini, 4 parti şeklinde mal teslim ettiğini, bir kısım ödemelerin yapıldığını, bakiye alacak ödenmediğinden icra takibi yapıldığını, itiraz üzerine takibin durduğunu, faturalara itiraz edilmediğini, ayıp ihbarında bulunulmadığını belirterek, itirazın iptali ile icra inkar tazminatı talep etmiştir.
 
 ## Ankara BAM 22. HD 2022/1924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848737600)
 
 Davalı vekili cevap dilekçesinde özetle; faturaların müvekkiline usulüne uygun tebliğ edilmediğinden içeriğine itiraz etme imkanının olmadığını, faturaların sadece ticari defterlerde değil, aynı zamanda davacı şirketin otomasyon kayıtlarında da yer alması gerektiğini, faturaların otomasyon sistemine kayıtlı olup olmadığı ve ürünlerin stoklara girip girmediğinin araştırılmasını talep ettiklerini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -159,6 +179,8 @@ Ankara 14. İcra Müdürlüğü'nün 2016/13138 esas sayılı dosyasının yapı
 Taraflar arasındaki 11/12/2013 tarihli bayilik sözleşmesinin Fiyat ve Ödeme Usulleri başlıklı 9.maddesinin 3. fıkrasında "Vadeli alımlarda ödemeler, TP tarafından belirlenen vade sonunda ve TP'nin faturası esas alınarak yapılır. Vade süresi, TP'nin onayına bağlı olarak değişebilir...", 9/6 maddesinde, "Bayi tarafından akaryakıt ve türevleri bedelinin vadesinde ödenmemesi halinde, gecikilen süre boyunca işleyecek ticari faiz ve diğer tüm masraflar ana borca ilaveten bayiden tahsil edilir.", 9/8.maddesinde, "TP'nin belirlediği plana göre ödemelerin bayi tarafından vadesinde yapılmadığı taktirde hiçbir ihbara gerek kalmaksızın tüm borç muaccel hale gelir ve herhangi bir ihtara gerek kalmaksızın borçlu mütemerrit duruma düşmüş olur.." hükmünün bulunduğu ve davaya konu faturalarda son ödeme tarihinin yazılı olduğu görülmüştür.
 
 ## Gaziantep BAM 11. HD 2022/1918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842910600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya .... tarihli taşıma sözleşmesine istinaden .... arasında taşıması yapıldığını, bu nedenle müvekkilinin davalıya... tarihli ...TL tutarlı ....tarihli ...TL tutarlı faturaları düzenlediğini, davalının düzenlenen bu fatura bedellerinden kalan .... TL tutarı müvekkiline ödemediğini, bu nedenle davalı aleyhine .... İcra Müdürlüğünün ....Esas numaralı dosyası ile icra takibi başlattıklarını, davalının haksız ve kötü niyetli olarak takibe itiraz ettiklerini ve borca itiraz ettiklerini, itiraz neticesinde takibin durduğunu, açıklanan nedenlerle itirazın iptaline takibin devamına karar verilmesini talep etmiştir.
 

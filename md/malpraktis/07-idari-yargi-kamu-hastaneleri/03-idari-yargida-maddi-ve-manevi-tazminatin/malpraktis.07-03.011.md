@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2019/5417 E., 2022/4392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831157200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; okulda meydana gelen olay nedeniyle davalı idarenin kusursuz sorumluluğunun bulunduğu, verilen ara kararı ile davacının iş gücü kaybına uğrayıp uğramadığı uğradıysa iş gücü kaybı oranını gösterir maluliyet raporunun gönderilmesinin istenilmesi üzerine Sakarya Üniversitesi Eğitim ve Araştırma Hastanesi Sağlık Kurulu raporunda, "Ameliyat sonrası bel kırığı, belin bükülmesi 75 derece, sağa hareket(bükülme) 15 derece ve sola hareket(bükülme) 15 derece olduğu, vücut kayıp oranının %11 olduğu"nun belirtildiği, davacının uğradığı maddi zararın tespitine yönelik hesap bilirkişisi marifetiyle dosya üzerinde bilirkişi incelemesi yaptırılmasına karar verildiği, hazırlanan raporun hükme esas nitelikte bulunduğu, vücut bütünlüğünde oluşan iş gücü kaybı nedeniyle uğradığı maddi zararın 69.477,93-TL olduğunun tespit edildiği, davacının maddi tazminatı ıslah ederek 107.221,58-TL olarak talep etmek suretiyle, 2577 sayılı Kanun'un 16/4. maddesi uyarınca ıslah talebinde bulunduğu, davacının vücut bütünlüğünde oluşan iş gücü kaybı nedeniyle uğradığı zararın karşılığı 69.477,93-TL maddi tazminatın, 50.000,00-TL'sinin davalı idareye başvuru tarihi olan 23/11/2015 tarihinden itibaren,
@@ -40,12 +42,16 @@ Davacının tazminat istemine konu zararın nedeni olan 18/11/2014 tarihli kaza 
 
 ## Danıştay 10. D. 2019/7069 E., 2022/2291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943295700)
+
 Sağlık Bakanlığı izni ile yurt dışından temin edilerek tedavide kullanılan ilacın/ilaçların ülkemizde ruhsat alarak satış izni alması durumunda; EK-4/A Listesine giriş talebinden itibaren, talebin sonuçlandırılacağı maksimum süre içerisinde, SUT ve eki listelerde yer alan özel hükümler saklı kalmak kaydıyla, uzman hekim raporuna ve Sağlık Bakanlığınca verilecek kullanım onayına dayanılarak söz konusu kullanım onayında belirtilmiş süre boyunca uzman hekimlerce en fazla birer aylık miktarlarda reçete edilmesi koşuluyla, Sağlık Bakanlığınca ilaca verilen perakende satış fiyatı üzerinden SUT’un 4.4.1 maddesinde tanımlı indirim oranları (firmalar tarafından verilen özel iskontolar dahil) uygulandıktan sonra kademeli eczane iskontosu uygulanarak sözleşmeli eczanelerden şahıslara düzenlenecek faturalara dayanılarak ödemesi yapılacaktır. Ödemelerde, faturada yer alan her bir kutu ilaç için ödenecek tutar her hâlükârda Yurt Dışı İlaç Fiyat Listesi’nde (EK-4/C) kayıtlı fiyatın standart kamu kurum iskontosu olarak oranı SUT’un 4.4.1 maddesinde tanımlı baz iskonto uygulandıktan sonra bulunacak tutarından daha fazla olamaz.
 (Ek cümle:RG-9/9/2017-30175) Ancak, Sağlık Bakanlığınca ilaca verilen perakende satış fiyatı nedeniyle, bu fıkra kapsamında yapılan hesaplama sonucu bulunacak tutarın fazla olması halinde, bu durumdaki ilaca ilişkin MEDULA sistemi kayıtları, EK-4/C’de kayıtlı fiyatının EK-4/A Listesine giriş talep tarihindeki T.C. Merkez Bankası efektif döviz satış kuru üzerinden TL karşılığına çevrilerek SUT’un 4.4.1 maddesinde tanımlı baz iskontonun uygulanmasını müteakip bulunacak tutar üzerinden yapılır. Bu ilaçların temin edilmesinde SUT’un 4.5.2 maddesinin birinci fıkrasında belirtilen 4 iş günlük süre aranmaz. Bu ilaçlardan EK-4/D Listesi kapsamında olanlardan hasta katılım payı alınmaz.
 
 Sağlık Hizmetleri Fiyatlandırma Komisyonunca fiyatları güncellenenler ile listeye ilave edilerek ödenmesine karar verilen ilaçların onaylanan fiyatları EK-4/C Listesinde yayınlanır." şeklinde düzenlenmiştir.
 
 ## Danıştay 10. D. 2019/5684 E., 2022/1463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847502500)
 
 Davacı tarafından, meydana gelen zararın davalı idarenin hizmet kusuru ile güvenlik önlemi almamış olmasından kaynaklandığı iddiasıyla bakılmakta olan dava açılmış olup; olayda, daha önce yaralanmış ve ameliyatta olan kişinin, davacı ile davacıyı yaralayan şahısların arkadaşları olduğu ve davacı ile davacıyı yaralayan şahıslar arasında husumet olduğu, daha önce meydana gelmiş olan adli vaka nedeniyle hastane önünde davacıyı da yaralayan şahısların bulunduğu kalabalık bir grubun beklediği, davacıyı yaralayan şahısların ifadelerine göre alkollü oldukları anlaşılmakta ve güvenlik tedbiri alınması veya alınmış olan güvenlik tedbirlerinin artırılmasının gerektiği bir ortamın oluşmuş olduğu açık olmakla birlikte; kalabalık gruptan üç kişinin güvenlik görevlisinin yol göstermesi ile herhangi bir tedbir alınmadan hastane içerisine alındığı ve bu kişilerın yanında getirmiş oldukları ruhsatsız silahları ile davacıyı yaraladığı görülmüştür.
 
@@ -58,6 +64,8 @@ Bu itibarla, davacının güç (efor) kaybından doğan zararı; aktif dönemde,
 Davanın kısmen kabulüne, kısmen reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/7211 E., 2022/853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819840000)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -74,6 +82,8 @@ Geçici iş göremezlik tazminatının hak edildiği durumlarda, sürekli iş g�
 2\. .... İdare Mahkemesinin davanın kısmen kabulüne, kısmen reddine yönelik temyize konu ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/5350 E., 2022/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810048400)
 
 Bölge İdare Mahkemesi kararının özeti:
 
@@ -100,6 +110,8 @@ Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiğinden …
 
 ## Danıştay 10. D. 2020/6447 E., 2021/5850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797340900)
+
 İlk Derece Mahkemesi kararının özeti: ....
 
 …
@@ -111,6 +123,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacı tarafından, meydana gelen olayda müte
 Maddi tazminat isteminin kabulüne, manevi tazminat isteminin kısmen kabulüne, kısmen reddine ilişkin .... İdare Mahkemesi kararına yönelik olarak davalı idare tarafından yapılan istinaf başvurusunun kısmen kabulü, kısmen reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdare Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının, manevi tazminatın temyize konu kısmen kabulüne ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2016/3699 E., 2021/5171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793768700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -126,6 +140,8 @@ Davalı idarenin temyiz isteminin kabulü ile davanın kısmen kabulü, kısmen 
 
 ## Danıştay 10. D. 2016/2259 E., 2021/4991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727226400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -137,6 +153,8 @@ Bununla birlikte, işbu bozma kararı üzerine davacı hakkında yeniden düzenl
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6792 E., 2021/4899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723661100)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 1.
 
@@ -152,6 +170,8 @@ Davanın kısmen kabulü, kısmen reddi yolundaki temyize konu … İdare Mahkem
 
 ## Danıştay 10. D. 2019/6857 E., 2021/4642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730846100)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; olaya ilişkin olarak hazırlanan Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulunun 08/07/2015 tarihli raporunda, Gevaş Devlet Hastanesinde davacıya uygulanan tedavide davalı idarenin herhangi bir hizmet kusuru tespit edilemediğinden, davacıların öne sürdüğü zarar ile idari eylem arasında tazmin yükümlülüğünü gerektirecek nitelikte illiyet bağı kurulamadığı, bu nedenle, davacıların maddi ve manevi tazminat talebinin yerinde görülmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -163,6 +183,8 @@ Bu itibarla, Mahkemece, yaptırılacak bilirkişi incelemesi sonucu enjeksiyonun
 …İdare Mahkemesinin davanın reddine yönelik …tarih ve E:…
 
 ## Danıştay 10. D. 2021/5617 E., 2021/4549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718819600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararıyla; davanın kısmen kabulü ile davacının 175.000,00 TL'lik manevi tazminat isteminin kabulüne, kabul edilen manevi tazminatın idareye başvuru tarihi olan 16/08/2017 tarihinden itibaren hesaplanacak yasal faiziyle birlikte davacıya ödenmesine, 75.000,00 TL manevi tazminat istemi yönünden ise davanın reddine karar verilmiştir.
 
@@ -179,6 +201,8 @@ TARAFLARIN_SAVUNMALARI : Davacı tarafından, davalı idarenin ağır hizmet kus
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2020/4654 E., 2021/4225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717321700)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesince; davacıların yargılanmanın yenilenmesi dilekçesinde yalnızca maddi tazminat yönünden talepte bulunduğu, Avrupa İnsan Hakları Mahkemesinin 25/06/2019 tarih ve 54969/09 başvuru numaralı kararında İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşmenin 8. maddesinin esas yönünden ihlal edilmediğine ve davacıların maddi tazminat taleplerinin reddine karar verildiği, davacıların taleplerinin yalnızca maddi tazminata ilişkin olması ve anılan Avrupa İnsan Hakları Mahkemesi kararında davacıların maddi tazminat talebinin kabul edilmemesi ve bu yönüyle haklarının esas yönünden ihlal edilmediğine karar verilmesi nedeniyle, Avrupa İnsan Hakları Mahkemesi tarafından davacılar lehine manevi tazminata hükmedildiği ve davacıların yargılamanın yenilenmesi dilekçesinde manevi tazminat talebi olmadığı dikkate alındığında, maddi tazminat talebinin reddine ilişkin kararın İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşmenin 8. maddesini ihlal etmediği ve bu konuda Avrupa İnsan Hakları Mahkemesi tarafından ihlal kararı verilmediğinden, olayda yargılamanın yenilenmesi koşullarının oluşmadığı gerekçesiyle yargılamanın yenilenmesi isteminin reddine karar
@@ -199,6 +223,8 @@ Yukarıda özetlenen gerekçeyle, davacıların yargılamanın yenilenmesi istem
 
 ## Danıştay 10. D. 2021/1360 E., 2021/4223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793185000)
+
 Davalı idare yanında müdahillerden ... tarafından, hesap bilirkişisi tarafından hazırlanan raporda fahiş bir hesaplama yapıldığı, bu hesaplamaya belgelendirilmeyen giderlerin de eklenmesinin sebepsiz zenginleşmeye konu olacağı, küçüğün ileride ameliyat olmasının gerekip gerekmediği, gerekmesi halinde niteliği, sayısı ve masrafının önceden tespit edilemeyeceği, farazi olarak talep edilen tedavi kaleminin hukuki dayanağının olmadığı, hükmedilen manevi tazminat tutarının fahiş olduğu belirtilerek davacıların temyiz istemlerinin reddi gerektiği savunulmuş olup, davalı idare ve davalı idare yanında müdahillerden ... tarafından savunma verilmemiştir.
 
 …
@@ -212,6 +238,8 @@ Söz konusu hesap bilirkişi raporunda, dosyaya sunulan tüm fatura ile tahsilat
 Davalı idare ve davalı yanında müdahillerin maddi tazminata yönelik temyiz istemlerinin kısmen kabulüne, kısmen reddine, temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, davacıların maddi tazminat istemlerinin kısmen kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/2950 E., 2021/4220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716070800)
 
 İSTEMLERİN_KONUSU : Davacıların eşi/annesi olan …
 
@@ -240,6 +268,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, bozma kararında belirt
 Davanın kısmen kabulü, kısmen reddi yolundaki … İdare Mahkemesinin … tarih ve E: …, K: … sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2016/2923 E., 2021/3749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788888600)
 
 İlk Derece Mahkemesi kararının özeti: ....
 

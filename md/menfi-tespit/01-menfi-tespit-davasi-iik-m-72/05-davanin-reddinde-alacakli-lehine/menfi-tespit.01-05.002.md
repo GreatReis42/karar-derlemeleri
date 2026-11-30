@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183566000)
+
 Davalı vekili; azlin haksız olduğunu ve Avukatlık Kanunu gereği ücret sözleşmesinin geçerli olduğunu savunarak davanın reddini, İİK'nın 72/4. maddesine göre dava konusu miktarın %20'si oranında tazminatın davacıdan tahsilini istemiştir.
 
 …
@@ -34,6 +36,8 @@ Bölge Adliye Mahkemesinin 09.09.2022 tarihli kararıyla; İlk Derece Mahkemesin
 Dahili davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177039900)
 
 Davacı vekili; müvekkili aleyhine Bursa 17. İcra Müdürlüğünün 2020/4015 E. sayılı dosyasında tarihi belli olmayan adi bir senet dayanak gösterilerek icra takibi başlatıldığını, aynı senede dayanılarak ... Noterliği'nin 31.12.2019 tarihli ihtarnamesi ile alacak talebinde bulunulduğunu, müvekkilinin ihtarname ile itiraz ettiğini, davalıya senet vermesini gerektirir bir ilişkileri bulunmadığını, tebligatın usulsüzlüğü nedeniyle itiraz edemediğinden takibin kesinleştiğini, imzanın kendisine ait olmadığını, alacağın varlığını kabul etmemekle birlikte zamanaşımına uğradığını belirterek, takip konusu senetten dolayı müvekkilinin borçlu olmadığının tespiti ile kötü niyet tazminatına hükmolunmasını talep etmiştir.
 
@@ -51,6 +55,8 @@ Davalı vekili; müvekkilinin, elden davacıya 750.000,00 TL borç verdiğini, k
 
 ## Yargıtay 11. HD 2025/3496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160296000)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında herhangi bir hukuki ilişki veya sözleşme söz konusu olmayıp varlığı iddia edilen sözleşmenin de müvekkil şirket tarafından imzalanmadığını, herhangi bir borcu olmadığı halde, müvekkili hakkında davalılarca İstanbul 11. İcra Müdürlüğünün 2018/35635 E. ve İstanbul 24. İcra Müdürlüğünün 2018/29621 E. sayılı takip dosyalarında icra takibi başlatıldığını, tebligatların usulsüzlüğüyle ilgili şikayet ve takibin iptali taleplerinin İstanbul 16.
 
 …
@@ -66,6 +72,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152621100)
 
 Davacılar vekili dava dilekçesinde; davalının müvekkilleri aleyhine, Ankara 3. Genel İcra Dairesi'nin 2023/80517 Esas sayılı (Kapatılan Ankara 22. İcra Müdürlüğü’nün 2023/12915 Esas sayılı) dosyası ile icra takibi başlattığını, yapılan usulsüz tebligatlarla takibin kesinleştiğini ve müvekkillerinin hesapları üzerine haciz işlemleri yapıldığını, takipten haberdar oldukları gün icra dosyasına itiraz ettiklerini, ilgili icra dosyası incelendiğinde taraflar arasında eser sözleşmesine dayalı 08.03.2023 tarihli fatura alacağı olduğunu, davalının müvekkillerinden hiçbir alacağı olmadığını, sözleşmeye aykırı eksik ve kusurlu işler nedeniyle müvekkillerinin alacaklı olduğunu belirterek fazlaya ilişkin tüm dava ve talep hakları saklı kalmak kaydıyla, müvekkillerinin Ankara 3.
 
@@ -83,6 +91,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170234700)
+
 Davacı vekili; Torbalı İcra Dairesinin 2020/2964 E. sayılı takibi ile hakkında icra takibi açıldığını, söz konusu dosyanın içeriğinde alacaklı olarak görünen davalının ev alımında elden verilen nakit para adı altında 510.000,00 TL alacak istediğini, davalıya böyle bir borcunun olmadığını, kendisini tanımadığını, bu nedenle kendisi hakkında Cumhuriyet Başsavcılığına dolandırıcılıktan suç duyurusunda da bulunduğunu, davalının böyle bir borcu verdiğine dair belge veya dekont da sunmadığını ileri sürerek borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -99,6 +109,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla;
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/1507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130366100)
 
 Davacı vekili dava dilekçesinde; taraflar arasında adi ortaklık ilişkisi kurulduğunu, ihalelere adi ortaklık adına müvekkilince girildiğini, adi ortaklığa özgü defter ve kayıt tutulmadığı halde davalının sanki aralarında bir alım satım ilişkisi varmış gibi cari hesap alacağına istinaden müvekkili aleyhine takip başlattığını ileri sürerek taraflar arasındaki adi ortaklık ilişkisinin ve takip dosyasına konu toplam 1.611.844,62 TL bedelli cari hesap alacağına dayanak kılınan faturalar sebebiyle müvekkilinin borçlu olmadığının tespitini, kötüniyet tazminatının tahsilini talep etmiştir. Davacı vekili 13.02.2014 tarihli dilekçesi ile dava konusu tutarın icra dosyasına ödendiğini belirterek davasını istirdat davasına dönüştürmüştür.
 
@@ -118,6 +130,8 @@ V. SONUÇ: Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının r
 
 ## Yargıtay 11. HD 2025/1083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131765200)
+
 Davacı vekili dava dilekçesinde; 1.930.000,00 TL bedelli, lehtarı ..., keşidecisi ... olan bonodan dolayı müvekkiline ihtarname tebliğ edildiğini, müvekkilinin bu senetten ya da başka bir sebepten dolayı davalıya bir borcunun bulunmadığını, keşideci ... tarafından böyle bir senedin müvekkiline verilmediğini, müvekkilinin de cirolamadığını, davalının sahte bir senet düzenleyerek ...'ı borçlu gösterdiğini, senedin arkasına hile ile müvekkiline imza attırıldığını, senet suretindeki imzanın incelenmesinde imzanın sol alt kısmının olmadığının ve imzanın yarım kaldığının görüldüğünü, konu ile ilgili olarak Gaziantep Cumhuriyet Başsavcılığına suç duyurusunda bulunduklarını ileri sürerek söz konusu bono nedeniyle müvekkilinin davalıya borcu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -134,6 +148,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 3. HD 2025/757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135009500)
+
 Davacı vekili; müvekkilinin maliki olduğu taşınmazları 02.10.2015 tarihli sözleşme ile davalıya kiraladığını, taraflar arasında karşılıklı davalar açıldığını ve bu davalar birleştirilerek yapılan yargılama sonucunda İstanbul 16.
 
 …
@@ -149,6 +165,8 @@ Davalı vekili; davacının ilamlı takibe karşı menfi tespit davası açabilm
 İlk Derece Mahkemesi Kararının 6100 sayılı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2024/16254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108068400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -170,6 +188,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899828100)
+
 İstanbul 8. İcra Müdürlüğünün 2004/9698 E. sayılı takip dosyasında birleşen davada davalı ..., asıl ve birleşen davada davacı ... ve asıl davada davalı ... hakkında 160.263,00 euro karşılığı 283.759.905.000 eski TL üzerinden kambiyo senetlerine mahsus yol ile takip başlatmıştır. 2004 sayılı Kanun'un 72 nci maddesinin beşinci fıkrası; "Dava borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırşa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde yirmisinden aşağı olamaz. (2/7/2012 tarihli ve 6352 sayılı Kanunun 15 inci maddesiyle, 72 nci maddenin dördüncü fıkrasında yer alan “yüzde kırktan” ibaresi “yüzde yirmiden” ve beşinci fıkrasında yer alan “yüzde kırkından” ibaresi “yüzde yirmisinden” olarak değiştirilmiştir.)" düzenlemesini içermektedir.
 Bu düzenleme uyarınca birleşen davada davalı ... aleyhine takip çıkış miktarı olan 283.759.905.000,00 eski TL'nin % 40'ı oranında (takip tarihinin 2004 tarihi olması sebebiyle) tazminata karar verilmesi gerekirken 349.042,00 TL'nin %40'ı oranında 139.616,80 TL tazminata karar verilmiş olması bozmayı gerektirmiştir.
 
@@ -178,6 +198,8 @@ Bu düzenleme uyarınca birleşen davada davalı ... aleyhine takip çıkış mi
 Birleşen davada davalı ... vekilinin temyiz itirazının kabulü ile mahkeme kararının hüküm fıkrasının (4) numaralı bendinde yer alan "Davalı alacaklı ...'in senedi iktisap anında davacı zararına hareket ettiği sabit olduğundan İİK 72/4. Maddesi uyarınca takip ve ilk dava tarihindeki şekline göre hükmedilen alacak bedeli olan 349.042,00 TL'nin %40'ı oranında olmak üzere 139.616,80 TL icra inkar tazminatına hükmedilmesine, bunun davalı ...'ten alınarak davacıya verilmesine,” ibaresinin çıkartılarak yerine “Davalı alacaklı ...'in senedi iktisap anında davacı zararına hareket ettiği sabit olduğundan 2004 sayılı Kanun'un 72 nci maddesinin beşinci fıkrası uyarınca takip çıkış miktarı 283.759,10 TL'nin (283.759.905.000 eski TL) % 40'ı oranında olmak üzere 113.503,64 TL icra inkar tazminatına hükmedilmesine, bunun davalı ...'ten alınarak davacıya verilmesine," ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2022/6237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795917300)
 
 Davacı; 01/02/2001 tarihli kira sözleşmesi ve 17/03/2010 tarihli temliknameye dayalı olarak davalıların hakkında icra takibi başlattıklarını, alacağın zamanaşımına uğradığını, kiraya veren konumundaki davalı ...nin sözleşmeye konu taşınmazın maliki olmadığı gibi taşınmazı kiraya verme konusunda yetkisininde bulunmadığını, kira ilişkisinin taraflar arasında hiç doğmadığını, taşınmazın davacının kayın pederi ve davalıların akrabası olan eski başbakanlardan ... ...’ın ikametine tahsis edildiğini, uyuşmazlığa konu olayda tarafların gerçek iradelerine uymayan ve aralarında hüküm ve sonuç meydana getirmeyen görünürde bir işlem yapıldığını, tarafların gerçek iradeleri sonucunda oluşmuş bir kira sözleşmesi olmadığını ileri sürerek sözleşmenin geçersizliğine, icra takibinin iptaline ve borçlu olmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -197,6 +219,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz itira
 
 ## Yargıtay 11. HD 2021/6366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712742700)
+
 Davacı şirket vekili, davacı yetkilisi ...'in davacı şirketin en büyük hissedarı ve temsile yetkili kişisi olduğunu, şirkette ...'in kızı ve damadı ...'ın çalıştığını, aradaki güven ilişkisi nedeniyle şirketin finans işlerinin damadına verildiğini ve çelik kasanın yedek anahtarının da teslim edildiğini, 12/02/2013 tarihinde çek hesabının bulunduğu, Finansbank tarafından aranılarak keşidecisi davacı şirket, lehtarı ... olan 5.000.000,00 TL bedelli çekin bankaya ibraz edildiğinin ve arkasına karşılıksız şerhinin vurulduğunun bildirildiğini, bu çekin davalı ... ve kızı ... tarafından çelik kasadan çalınmış olduğunu, şirket işleri sebebiyle alış verişlerde sürekli olarak çeklere imza atıldığından ve damadı ... ile kızı ...'a güvendiğini, bazen çeklerin boş olarak imzalandığı, daha sonra doldurulduğunu, davalının da bundan faydalanarak imzalatmış olabileceğini, davacı şirket ile davalının herhangi bir ticari ilişkisinin bulunmadığını ileri sürerek keşide tarihi 12/02/2013, keşidecisi Deska Orman Ürünleri Dış Tic.Ltd Şirketi, lehtarı ... olan 5.000.000,00 TL bedelli çekten dolayı borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili, davalının davacı şirketin kurucu ortağı ve hissedarı olduğunu, davacı şirketin ...'in yönetim ve kontrolünde bulunduğunu, davacının çeklerin boş olarak imzalandığı iddiasının doğru olmadığını, davacı şirketin bir kısım taşınmazlarına Karayolları Genel Müdürlüğü tarafından kamulaştırma çalışmaları yapıldığını, bu çalışmalar başlayınca ...'in davalıya hisselerini kendisine devretmesi teklifinde bulunduğunu, teklifi kabul ettiğini ve hisselerini devrettiğini, bu devir karşılığında da ...'den taşınmazların tahmini değeri üzerinden 5.000.000,00 TL alacağının kararlaştırıldığını, bu alacağına karşılık dava konusu çeki verdiğini, bu sebeple davacının iddialarının doğru olmadığını savunarak davanın reddini talep etmiştir.
@@ -214,6 +238,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 6. HD 2021/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696628000)
 
 Davacı-birleşen dava davalısı vekili; müvekkili şirket ile Milli Savunma Bakanlığı İstanbul Tedarik Bölge Başkanlığı arasında 2014/38360 İhale kayıt numaralı sözleşme imzalandığını, ihale konusu işlerin yapılması için davalı şirket ile akdedilen 12.06.2014 tarihli sözleşme gereğince müvekkilinin edimlerini tam ve eksiksiz yerine getirdiğini, ödemeye ilişkin davalı tarafa çek ve teminat mektubu verildiğini, ancak davalı tarafça boyalı kumaşın teknik şartnamesindeki kumaş özelliklerine uygun olarak sağlam ve noksansız olarak teslim edilmediğini, teslim edilen malın renk tonu farklılığı nedeniyle teknik şartnameye uygun olmadığından ihale makamı tarafından reddedildiğini, malların tamamının kararlaştırılan tarihte teslim edilmeyip 10.09.2014 tarihinden sonra teslim edildiğini, davacı şirket tarafından 12.06.2014 tarihli sözleşmeye istinaden verilen 500.000,00 TL bedelli çekin; muaccel olması ve muaccel olduğu tarih itibariyle malın reddine ilişkin yapılan itirazın henüz sonuçlanmaması nedeniyle ödendiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile Finansbank A.Ş.
 

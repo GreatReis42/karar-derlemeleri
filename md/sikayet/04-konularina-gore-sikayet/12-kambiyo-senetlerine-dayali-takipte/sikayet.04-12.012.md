@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193254500)
+
 Şti. arasında noterde... ilçesi... köyü 1201 ada 1, 2 ve 3 parseller ile 1202 ada 6 parseldeki taşınmazlar için yapılmış 11/08/2014 ve 06/03/2015 tarihli taşınmaz satış vaadi ve arsa payı karşılığı inşaat sözleşmelerinin feshedildiği belirlenmiştir.Davacının davalı aleyhine 02/02/2022 tarihinde Büyükçekmece 3. İcra Dairesi'nin ... (yeni: Büyükçekmece İcra Dairesi'nin ...) esas sayılı dosyasında başlattığı, 3.000.000-TL bedelli 22/03/2017 (takipte bu şekilde belirtilmiş) tanzim tarihli 20/07/2017 vadeli senede istinaden kambiyo senetlerine mahsus haciz yoluyla icra takibinde, takip dayanağı incelemeye konu davadaki 3.000.000-TL bedelli 20/07/2017 vade tarihli senede istinaden 1.500.000-TL'nin tahsilini istemiştir.Büyükçekmece 1. İcra Hukuk Mahkemesi'nin 2022/652 esas ve 2022/1473 karar sayılı dosyasında, ödeme emrinin usulsüz tebliğ edildiği, senet teminat senedi olduğundan ve zamanaşımına uğradığından kambiyo senedi niteliğinin bulunmadığından kambiyo takibi yapılamayacağı ileri sürülerek takibin iptalinin istenildiği, mahkemece davanın kabulüyle takibin iptaline karar verildiği; karara karşı taraflarca istinafa başvurulduğu, İstanbul BAM 23.
 HD'nin 2022/4289 E., 2025/565 K. sayılı ve 03/04/2025 tarihli ilamıyla, borçlunun usulsüz tebligat şikayetinin reddine karar verilmesi gerektiği, bu nedenle kambiyo şikayetinin de süresinde olmadığı, borçlunun bu yöne ilişkin isteminin de süre aşımı nedeniyle reddinin gerektiği gerekçesiyle, davacı-borçlunun istinaf başvurusunun esastan reddine; davacı-alacaklının istinaf başvurusunun kabulüyle kararın kaldırılmasına, davacının usulsüz ödeme emri tebliği şikayetini reddine, sair borca ve takibe itirazının süre aşımından reddine karar verildiği; kararın davacının temyizi üzerine Yargıtay 12. HD'nin 22/10/2025 tarihli ilamıyla onandığı ve aynı tarihte kararın kesinleştiği belirlenmiştir Davaya konu 3.000.000-TL bedelli senette keşidecinin davalı ..., lehtarın davacı ..., düzenleme tarihinin 22/09/2017, vade tarihinin 20/07/2017, olduğu görülmüştür. Büyükçekmece 1.
 
@@ -30,6 +32,8 @@ HD'nin 2022/4289 E., 2025/565 K. sayılı ve 03/04/2025 tarihli ilamıyla, borç
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194846300)
 
 Mahkemece; somut olayda iflas takibi aşamasında borçluların takibe herhangi bir itirazının bulunmaması nedeniyle takibin kesinleştiği, iş bu davanın açıldığının İİK'nın 173. maddesi uyarınca İİK'nın 166. maddesinde yer alan usul ile ilân edildiği, İİK'nın 160. maddesi gereğince davacı tarafça iflas avansının mahkeme veznesine yatırıldığı, davalı borçlulara İİK'nın 173. maddesi uyarınca duruşma tarihi itibarıyla hesaplanan depo emrinin usulüne uygun olarak tebliğ edildiği, davalı borçlular tarafından, davaya cevap verilmediği, depo emrine itiraz edilmediği ve usulüne uygun tebliğe rağmen verilen 7 günlük süre içerisinde mahkeme veznesine, icra veznesine veya alacaklıya herhangi bir ödemenin yapılmadığı, duruşma gün ve saati itibariyle de ödemenin gerçekleşmediği gerekçesiyle davalı şirketlerin iflasına karar verilmiştir.
 
@@ -51,6 +55,8 @@ yapılmadığı, bunun üzerine mahkemece bir sonraki celse davalı şirketlerin
 
 ## İstanbul BAM 12. HD 2025/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171272800)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takipleri nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
 …
@@ -67,6 +73,8 @@ Buna göre davacının takipte 16.811,25-TL asıl alacak ve 4.021,27-TL işlemi�
 Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 31/03/2022 Tarih 2021/738 Esas 2022/260 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davalı ... Bankası AŞ aleyhine açılan davanın pasif husumet ehliyeti yokluğu nedeniyle reddine …
 
 ## İstanbul BAM 14. HD 2025/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178866400)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili hakkında Bakırköy 8. İcra Müdürlüğünün ... Esas sayılı dosyası ile takip başlatıldığını, takibin hukuka aykırı olarak kesinleştiğini, davalının yetkili hamili olduğu ve keşidecisi Metin ..., ciranta davacı ... ... olan bonolara ilişkin icra tehdidi altında bulunulması sebebiyle ödeme yapılmak durumunda kalındığını iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla Bakırköy 8.
 
@@ -89,6 +97,8 @@ ise Bakırköy 3. Sulh Ceza Hakimliğinin 21.10.2020 tarihli 2020/5217 D.İş sa
 Davacı ve davalı vekilleri tarafından ileri sürülen istinaf başvuru nedenleri yerinde görülmemekle birlikte, HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca resen yapılan inceleme sonucunda, ilk derece mahkemesi kararının resen düzeltilmesi gerektiğinden, ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2025/1341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182779700)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, müvekkili olan şirkete keşide etmiş olduğu huzurdaki davada iptali talep edilen 5 adet çekin teminat çeki olduğunu iddia etmekte olduğunu, bir çekin teminat çeki vasfına sahip olması için birtakım unsurları taşıması gerekmekte olduğunu, senet metninde teminat sözleşmesine atıf yapılmalı ve hangi konu için teminat senedinin hazırlandığı özetlenmesinin gerektiğini, davaya konu çeklerin ön yüzünde teminat sözleşmesine atıf yapılmadığını ve arka yüzünde de hangi konu için teminat sözleşmesi hazırlandığına dair bir kayıt da düşülmediğini, zira davacı tarafından keşide edilen çeklerin karşılıksız çıkması sebebi ile müvekkili tarafından İstanbul Anadolu 7.
 
@@ -142,6 +152,8 @@ O halde mahkemece takip itirazsız olarak kesinleştiğinden talep edilen faizde
 
 ## İstanbul BAM 44. HD 2025/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114127100)
+
 İlk Derece Mahkemesi Kararı: Mahkememizce yapılan yargılama sonucunda "...TTK'nın 776. maddesinde bononun taşıması gereken zorunlu unsurlar belirtilmiş, bu madde kapsamında belirtilen unsurları taşımayan bononun geçerli olmayacağı ise TTK'nın 777. maddesinde hükme bağlanmıştır. Davaya konu bononun parmak izi basılarak davalıya verildiği anlaşılmaktadır. Davacı taraf parmak izinin kendisine ait olmadığını da iddia etmektedir. TTK'nın 776. maddesi g bendine göre bono üzerinde düzenleyenin imzasının bulunması gerektiği belirtilmiş olması dikkate alındığında dava konusu bononun kambiyo vasfında olmadığı, geçersiz olduğu görülmektedir.Somut olayda; dava konusu bonoda imza bulunmadığından geçersiz olup bu durumda davacının bono nedeniyle sorumluluğu bulunmamaktadır." gerekçesiyle davanın kabulüne karar verilmiştir. Mahkemece verilen bu karar Dairemizin 2023/789 Esas ve 2023/634 Karar sayılı ilamıyla "Bakırköy 7.
 İcra mahkemesinin 2020/624 E. sayılı dosyasını getirterek incelenmesi, taraflar arasında borcun ödenmesi konusunda harici anlaşma olup olmadığının araştırılarak sonucuna göre hüküm kurulması gerekirken eksik inceleme neticesinde karar verildiği..." gerekçesiyle kaldırılmış, yargılamaya devamla Mahkemece; 2023/643 E. - 2023/1008 K. Sayılı karar ile "davanın reddine" karar verilmiştir. Dairemizin 2024/148 Esas- 2024/574 Karar sayılı kararı ile eksik harcın tamamlatılması gerektiği gerekçesi ile mahkeme kararı kaldırılmış , 2024/353 Esas- 2024/761Karar sayılı karar ile eksik harç tamamlatıldıktan sonra " davanın reddine " karar verilmiştir.
 
@@ -150,6 +162,8 @@ O halde mahkemece takip itirazsız olarak kesinleştiğinden talep edilen faizde
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun Bakırköy 5. Asliye Ticaret Mahkemesi'nin 09/07/2024 tarih ve 2024/353 E. 2024/761 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104951600)
 
 E. sayılı dosyasının incelenmesinde davalı alacaklı tarafından davacı borçlu ve diğer takip borçluları aleyhine 15/09/2012 tarih ve 5.700,00 TL bedelli çeke dayalı olarak 30/11/2012 tarihinde kambiyo senetlerine özgü icra takibi başlatıldığı, 14/01/2019 tarihinde dosyanın yenilenerek davacı borçluya yenileme emri tebliğ edildiği, davacı borçlu tarafından ihtirazı kayıtla 15/02/2019 tarihinde dosya kapak hesabı borcunun ödenerek, ödeme emrinin usulsüz tebliğ edildiği ve borçlu olmadıkları ve alacağın zamanaşımına uğradığı iddiasıyla icra hukuk mahkemesinde dava açıldığı görülmektedir. İstanbul Anadolu 15.
 İcra Hukuk Mahkemesinin 27/02/2019 tarihli , 2019/204 Esas, 2019/154 Karar sayılı ilamında 27/02/2019";"Takip konusu çekin vade tarihi 15/09/2012 olup, takibin başlatıldığı 30/11/2012 tarihinden davacı şirkete ödeme emrinin tebliğe çıkarıldığı tarihe kadar davacı yönünden herhangi bir işlemin yapılmadığı, TTK 750.maddede sayılmış olan zamanaşımını kesen sebepler, davalı tarafından ileri sürülmediğinden ve dosyada da bu yönde bir bilgi ve belge bulunmadığından takip konusu çekin davacı borçlu yönünden zamanaşımına uğradığı anlaşılmaktadır. bu nedenlerle zamanaşımı itirazı yerinde görüldüğünden iik 169/a-5. maddesi gereğince takibin durdurulmasına, ödeme emri tebligatının usulsüzlüğünün ve öğrenme tarihinin 13/02/2019 olduğunun tespitine," kesin olmak üzere karar verilmiştir. Davacı, İstanbul Anadolu 15. İcra Hukuk Mahkemesi 2019/204 Esas, 2019/154 Karar sayılı, 27/02/2019 tarihli kesin kararı ile usulsüz tebligat şikayeti ve zamanaşımı itirazı kabul edilip takibin durmasına karar verilmesine rağmen karar öncesi haciz baskısı altında İstanbul Anadolu ... İcra Müdürlüğü ...
@@ -160,6 +174,8 @@ Esas sayılı dosyasına 15.02.2019 tarihinde ödenmek zorunda kaldıkları 11.4
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 25/03/2022 tarih, 2020/447 E., 2022/218 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2024/1008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036247600)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; davalı tarafından davacılar aleyhine, keşidecisi davacıların murisi ..., lehdarı davacı olan 20.000.000-TL bedelli, 09/04/2019 keşide tarihli, ... Bankası Gemlik/Bursa şubesi nezdindeki hesaptan keşide edilen ... numaralı çeke dayalı olarak İstanbul ...
 
@@ -172,6 +188,8 @@ sonra alınan ve bir kısım hukuki görüşlerden ibaret olan uzman görüşün
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051031200)
 
 Şti. ve dava dışı …
 

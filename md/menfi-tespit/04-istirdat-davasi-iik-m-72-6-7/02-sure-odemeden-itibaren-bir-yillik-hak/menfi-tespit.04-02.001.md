@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3743 E., 2023/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989922000)
+
 Öte yandan, adli yargıda açılan davanın bir yıllık istirdat davası süresinde açıldığı ve bu davada verilen görevsizlik kararının kesinleşmesi üzerine otuz günlük dava açma süresi içerisinde İdare Mahkemesinde dava açıldığı hususları ile hangi yargı yoluna başvurulacağı konusundaki karmaşıklık göz önünde bulundurulduğunda, 2577 sayılı Kanun'un 9. maddesinin 1. fıkrasının ikinci cümlesi olan "Görevsiz yargı merciine başvurma tarihi, Danıştaya, idare ve vergi mahkemelerine başvurma tarihi olarak kabul edilir." şeklindeki kuralın, işbu davada uygulanmasının aşırı katı ve şekilci bir yorum olacağı ve uyuşmazlığın kendine has özellikleri dikkate alındığında adil yargılanma hakkı ile mahkemeye erişim hakkının ihlali sonucunu doğurabileceği sonucuna varılmıştır.
 
 …
@@ -28,6 +30,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 İdari yargıda istirdat davası şeklinde bir dava türü olmamakla birlikte, kişilerden herhangi bir kamu alacağının istenilmesine ilişkin idari işlemin iptaline karar verilmesi istemiyle dava açılmamış olsa dahi …
 
 ## Yargıtay HGK 2016/961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252817000)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -51,6 +55,8 @@ Yukarıda (II) numaralı bentte açıklanan nedenlerle, davacı/borçlu vekilini
 
 ## Yargıtay HGK 2014/15 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83997300)
+
 Davalı, davanın reddini savunmuş, davanın reddine dair mahkeme kararı dairemizce onanmıştır.
 
 Davacı, bu kez karar düzeltme talebinde bulunmuştur.
@@ -69,6 +75,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararının 
 
 ## Yargıtay HGK 2009/478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77002900)
+
 Mahkemece, davanın reddine karar verilmiştir.
 
 …
@@ -78,6 +86,8 @@ Buna göre, yerel mahkemenin verdiği ilk kararda dava konusu taşınmazın dava
 istenebileceği, bunun için de bir yıllık hak düşürücü sürenin dolduğu, davacının bu yola da gittiği ve haksız çıktığı, artık yolsuz tescil ve tapu iptali talebinin dinlenemeyeceği gerekçesi ile dava reddedilerek, direnme kararı vermiştir.
 
 ## Yargıtay HGK 2007/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16604500)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -107,6 +117,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının 
 
 ## Yargıtay 3. HD 2025/3313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158159800)
+
 Davacı vekili; müvekkilinin davalı ile 01.10.2002 başlangıç tarihli ve 01.01.2008 başlangıç tarihli kira sözleşmelerini düzenlediğini, 2008 yılının Eylül ayına kadar kira bedellerinin belirlenmesi ve ödenmesi konusunda taraflar arasında bir ihtilaf yaşanmadığını, davacı ile aynı gruba bağlı bir başka tüzel kişilik olan dava dışı ... Sağlık Kompleksi San. ve Tic. Ltd.
 
 …
@@ -129,6 +141,8 @@ Dairenin 12.03.2024 tarihli ilamıyla, temyizen incelenen Mahkeme kararının; b
 
 ## Yargıtay 11. HD 2024/7157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104310200)
+
 Davacı vekili dava dilekçesinde, müvekkili aleyhine Malatya 8.
 
 …
@@ -138,7 +152,7 @@ Davalılar vekili cevap dilekçesinde; istirdat davasının ödemeden sonraki 1 
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; icra dosyasındaki borç tamamen kapatılmadığı sürece 2004 sayılı İcra ve İflas Kanunu'nun (2004 sayılı Kanun) 72 nci maddesinde belirtilen 1 yıllık hak düşürücü süre işlemeye başlamayacağından somut olayda 11.03.2016 ve 18.03.2016 tarihli ödemeler nedeniyle 14.03.2017 tarihinde açılan davanın süresinde olduğu, davalı ... tarafından Malatya İcra Dairesinin 2015/102347 sayılı (eski numara 2012/3289) icra takip dosyası ile davacı ... aleyhine dört ayrı çeke dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibi yapıldığı, takip dayanağı çeklerin davacı ... tarafından ... lehine keşide edildiği, lehtar ... tarafından ...'ya ciro edildiği, ...'nın takip alacaklısı olmadığı, dava dışı Fatih Usta tarafından 11.03.2016 tarihinde 40.000,00 TL, 18.03.2016 tarihinde 100.000,00 TL olmak üzere toplam 140.000,00 TL'nin 2012/3289 sayılı icra dosya borcuna mahsuben açıklaması ile ...'e gönderildiği, icra dosyasına sunulan Malatya 2. Noterliği'nin 24.10.2014 tarihli ve 23193 sayılı alacağın devri sözleşmesi ile ...'nın Malatya 6.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; icra dosyasındaki borç tamamen kapatılmadığı sürece 2004 sayılı İcra ve İflas Kanunu'nun (2004 sayılı Kanun) 72 nci maddesinde belirtilen 1 yıllık hak düşürücü süre işlemeye başlamayacağından somut olayda 11.03.2016 ve 18.03.2016 tarihli ödemeler nedeniyle 14.03.2017 tarihinde açılan davanın süresinde olduğu, davalı ... tarafından Malatya İcra Dairesinin 2015/102347 sayılı (eski numara 2012/3289) icra takip dosyası ile davacı ... aleyhine dört ayrı çeke dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibi yapıldığı, takip dayanağı çeklerin davacı ... tarafından ... lehine keşide edildiği, lehtar ... tarafından ...'ya ciro edildiği, ...'nın takip alacaklısı olmadığı, dava dışı ... tarafından 11.03.2016 tarihinde 40.000,00 TL, 18.03.2016 tarihinde 100.000,00 TL olmak üzere toplam 140.000,00 TL'nin 2012/3289 sayılı icra dosya borcuna mahsuben açıklaması ile ...'e gönderildiği, icra dosyasına sunulan Malatya 2. Noterliği'nin 24.10.2014 tarihli ve 23193 sayılı alacağın devri sözleşmesi ile ...'nın Malatya 6.
 İcra Müdürlüğü'nün 2012/3289 sayılı dosyasındaki alacağının tamamını ...'ya devrettiği, kendisine iki taksit halinde toplam 140.000,00 TL havale edilen ...'in hem ...'nın hem de ...'nın vekili olduğu, bu durumda dosya alacağının devrinden yaklaşık bir buçuk yıl sonraki havalenin, vekili vasıtasıyla ...'ya yapıldığının kabulü gerektiği, hal böyle olunca mahkemece davalı ... aleyhine açılan davanın alacağını temlik etmiş olması ve ödemenin de alacağı temlik alan ...'ya yapılması nedeniyle, yine davalı ... aleyhine açılan davanın ise takip alacaklısı olmaması ve ödemenin de kendisine değil ve dava dışı ...'ya yapılması nedeniyle taraf sıfatı (pasif husumet) yokluğu nedeniyle reddine karar verilmesi gerekirken, yazılı gerekçe ile davanın kabulüne karar verilmesinin doğru olmadığı gerekçesiyle davalılar vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, yeniden hüküm kurulmasına, buna göre davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -147,6 +161,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının te
 
 ## Yargıtay 3. HD 2024/4220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109147000)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; dava tarihi itibariyle tüketici işlemlerinin zorunlu arabuluculuğa tabi olmadığı, başlatılan takipten sonra borçlu tarafından, icra dosyasına 05.07.2018 tarihinde 478.734,51 TL'nin ödendiği, davanın 1 yıllık hak düşürücü süre içinde açıldığı, somut olayda, takip konusu senetlerin nama düzenlenmemiş olması sebebiyle geçersiz bulunduğu, tüketici yönünden senedin geçersiz sayılması nedeniyle davacı tüketici bakımından senedin geçersizliğine ve dolayısıyla davalı Bankaya ödenen bedelin istirdatına karar verilmiş olmasında bir isabetsizlik bulunmadığı, kararda davalı ... Yapı Şirketi aleyhine, birleşen davanın tarafı gibi birleşen davanın yargılama harç ve giderlerinde hesaplama yapılmış ise de bu davalının bu yönde istinafı bulunmadığı gibi her iki davada dava konusu edilen toplam bedelin tamamından davalı şirketin sorumlu olması nedeniyle bu husus inceleme konusu yapılmadan sadece davalı Bankanın istinaf itirazlarının değerlendirildiği gerekçesiyle davalı Banka vekilinin istinaf başvurusunun oy çokluğu ile esastan reddine karar verilmiştir.
 
 …
@@ -154,6 +170,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Birleşen dava yönünden İlk Derece Mahkemesi hüküm fıkrasının 1,2,3, numaralı bentlerinde yer alan " davalı ... ve ... Yapı'dan müştereken ve müteselsilen tahsili ile" ile 4. bentte yer alan "davalı ... Arazi Geliştirme İnşaat San. ve Tic. A.Ş.den" ibarelerinin hükümden çıkartılarak yerine; '' davalı ...A.Ş.den tahsiline '' ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053432300)
 
 Davacı asıl dava dilekçesinde; davalının aleyhine icra takibi başlattığını, takibin kesinleştiğini, takibe konu kambiyo senedinin davalıya verilme sebebinin taşınmaz satımında ilişkin olduğunu, tarafların imar uygulaması sonucunda kat karşılığı inşaat yapılması için anlaştığını, davalıya teminat olarak söz konusu bononun verildiğini, bonoda tanzim tarihinin yazılmadığını, bononun hileyle alındığını ileri sürerek davalıya borcu olmadığının tespitini ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -171,6 +189,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/3066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098364100)
+
 Mahkemece verilen 28.06.2011 tarihli ve 2009/110 E., 2011/113 K. sayılı kararla; asıl davanın kısmen kabulüne, 10.12.2009 tarihli bilirkişi kurulu raporunda belirtilen bina içinde onarıma muhtaç hasarlı yerlerin onarımı için gerekli malzeme ve işçilik bedeli 2.000,00 TL, paratoner ve bahçe giriş demir kapısı için gerekli malzeme ve işçilik bedeli 3.750,00 TL, arka bahçedeki prefabrik tarzında yapılmış olan yapının sökülmesi için gerekli donanım ve işçilik bedeli 636,48 TL, arka bahçedeki prefabrik tarzında yapılmış olan yapının çatısının sökülmesi için gerekli donanım ve işçilik bedeli 604,80 TL ile arka bahçedeki bitki örtüsü için hesaplanan 850,00 TL olmak üzere toplam 7.841,20 TL’nin dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline; birleşen davanın kısmen kabulüne, fazla ödenen 11.718,98 TL kira bedelinin davalılardan tahsiline karar verilmiştir.
 
 …
@@ -184,6 +204,8 @@ konulduğu, feshi ihbar bildirimi ile anahtar teslimi arasındaki sürenin sözl
 Temyiz olunan Mahkeme kararının hüküm fıkrasının 1- (A) bendi çıkartılarak yerine "10.000 USD'nin (ödeme tarihindeki kur üzerinden Türk Parası karşılığı olarak icra işlemlerine esas olmak üzere) fiili ödeme tarihindeki Türk Lirası karşılığının, dava tarihinden itibaren 3095 sayılı Kanun'un 4/a maddesi gereğince Devlet Bankalarının Dolar ile açılmış bir yıl vadeli mevduat hesabına ödenen en yüksek faiz işletilmek suretiyle davalıdan tahsili ile DAVACILARA ÖDENMESİNE” ibaresinin yazılması ve mükerrer olarak yazıldığı anlaşılan hüküm fıkrasının (9) nolu bendinin çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086841700)
 
 Davacı vekili; davalılardan Birleşik Dağıtım Pazarlama Turizm Tic. ve San. A.Ş. tarafından diğer davalı ... Dağıtım Pazarlama San. ve Tic.
 
@@ -201,7 +223,9 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/335 K.
 
-Davacı taşeron vekili dava dilekçesinde özetle; davalı şirketlerin ortak girişim olarak TOKİ'ye ait iki ayrı işin yüklenicisi olduklarını, yapılacak inşaatların konut bölümlerinin elektrik işlerinin davacı tarafça yapılmasına dair 01.01.2007 tarihli sözleşme imzalandığını, davacının edimlerini yerine getirmekteyken mali sıkıntıya düştüğünü, bu sebeple bir kısım malzeme alımının davalı şirketlerce yapılmasına ilişkin ek protokol imzalandığını, protokol uyarınca ... bitiminde çözülmesi kaydıyla davacıya ait bir taşınmazın davalı şirketlerden birinin yetkilisi olan davalı ... lehine ipotek ettirildiğini, davacının yarım bıraktığı işlerin üçüncü kişilere tamamlattırıldığını ve işin TOKİ'ye teslim edildiğini ancak davacının taşınmazı üzerindeki ipoteğin kaldırılmadığını, hatta kötü niyetli biçimde ipoteğin paraya çevrildiğini, cebri icra satışında taşınmazın ...’ya, ondan Hasan Yıldız'a, Hasan Yıldız'dan da davalı ... isimli kişiye satıldığını, davacının ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004063000)
+
+Davacı taşeron vekili dava dilekçesinde özetle; davalı şirketlerin ortak girişim olarak TOKİ'ye ait iki ayrı işin yüklenicisi olduklarını, yapılacak inşaatların konut bölümlerinin elektrik işlerinin davacı tarafça yapılmasına dair 01.01.2007 tarihli sözleşme imzalandığını, davacının edimlerini yerine getirmekteyken mali sıkıntıya düştüğünü, bu sebeple bir kısım malzeme alımının davalı şirketlerce yapılmasına ilişkin ek protokol imzalandığını, protokol uyarınca ... bitiminde çözülmesi kaydıyla davacıya ait bir taşınmazın davalı şirketlerden birinin yetkilisi olan davalı ... lehine ipotek ettirildiğini, davacının yarım bıraktığı işlerin üçüncü kişilere tamamlattırıldığını ve işin TOKİ'ye teslim edildiğini ancak davacının taşınmazı üzerindeki ipoteğin kaldırılmadığını, hatta kötü niyetli biçimde ipoteğin paraya çevrildiğini, cebri icra satışında taşınmazın ...’ya, ondan ...'a, ...'dan da davalı ... isimli kişiye satıldığını, davacının ...
 
 …
 
@@ -213,6 +237,8 @@ Davalı ...
 Çoğun içinde azı var kuralı gereği davacının tapu iptal tescil istemi yerinde görülmediği takdirde bunun bedeline ilişkin alacak isteminin mahsubu yapılan 102.677,10 TL'yi kapsadığı da kuşku götürmez bir gerçektir. İpoteğin dayanağı olan temel borcun 13/03/2007 tarihli tutanak olduğuna ve bu tutanağa ilişkin temin edilen malzeme bedelinin de ... 1. Asliye Ticaret Mahkemesinin dosyasında davacı alacağından mahsup edildiğine göre bu mahsup işleminde ortaya çıkan ve istirdat isteminin sonucunu doğuran 102.677,10 TL'lik miktar yönünden davacının davalılar ... İnşaat ... Ltd. Şti. ve ... Elektrik ... Ltd. Şti.'den alacağı kalmıştır.
 
 ## Yargıtay 11. HD 2023/7694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003549900)
 
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; davalı tarafından müvekkili aleyhine avalist olarak gözüktüğü bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığını, takibin usulsüz olarak kesinleşmesini müteakip müvekkiline ait iş makinesinin 26.06.2012 tarihinde haczedildiğini ve 06.09.2012 tarihinde yapılan açık artırmayla da 122.000,00 TL bedelle alacağına mahsuben davalıya ihale edildiğini, ancak müvekkilinin davalıya senet verilmesini gerektirir bir borcu bulunmadığını gibi senette müvekkili adına atılan imzanın da geçersiz olduğunu, zira davaya konu bononun müvekkili adına ...
 
@@ -230,6 +256,8 @@ tarihinde haricen tahsil edildiği, davacının usulsüz takip nedeniyle iş mak
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977943100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sahibi bulunduğu firmanın reklamının yapılabilmesi için dava dışı ... Basım Yay. İnş.
 
@@ -250,6 +278,8 @@ Dairemizin 28.02.2019 tarihli ve 2017/4550 E., 2019/1674 K. sayılı kararıyla 
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978740200)
 
 Davacı vekili dava dilekçesinde; Kartal 1. İcra Müdürlüğünün 2004/5045 E. sayılı dosyası ile alacaklısı ..., takip borçlusu davacı ... hakkında icra takibine geçtiğini, ödeme emrinin davacıya tebliğ edildiğini, davacının dosyaya 4.130,00 TL ödediğini, icra takibine konu edilen çekin arkasındaki cironun davacıya ait olmadığını ve alacaklıya herhangi bir borcunun bulunmadığını, çekin arkasındaki imzayı ...'in kendisinin attığını Kartal 4. Asliye Ceza Mahkemesi huzurunda itiraf ettiğini, bu hususun Kartal 4.
 

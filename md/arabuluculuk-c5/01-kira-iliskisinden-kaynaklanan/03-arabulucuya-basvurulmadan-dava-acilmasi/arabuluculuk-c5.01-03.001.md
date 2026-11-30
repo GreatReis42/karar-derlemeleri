@@ -20,9 +20,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177113400)
+
 Temyiz olunan kararda belirtilen gerekçeye, davanın 7155 sayılı Kanunun 20. maddesi hükmünün 01.01.2019 tarihinde yürürlüğe girdiği tarihten sonra 11.06.2021 tarihinde açılmasına, davanın tacirler arasındaki ticari nitelikteki kira sözleşmesinden kaynaklanan, kiralananda meydana gelen zarar ve eski hale getirme tazminatı istemine ilişkin olmasına ve davanın açılmadan önce arabulucuya başvurulmamış olmasına göre; davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2025/2823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158089100)
 
 04.2023 tarihli Resmi Gazete'de yayımlanan 7445 sayılı İcra ve İflas Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 37. maddesi ile değiştirilen 6325 sayılı Kanunun 18/B maddesi ile kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yolu ile tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar bakımından 01.09.2023 tarihinden itibaren dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak öngörülmüştür.
 
@@ -31,6 +35,8 @@ Temyiz olunan kararda belirtilen gerekçeye, davanın 7155 sayılı Kanunun 20. 
 Yapılan bu açıklamalar ışığında somut olay incelendiğinde; davacı tarafça itirazın iptali ve tahliye istemli eldeki davanın arabulucuya başvurulmadan doğrudan açıldığının anlaşılmasına göre, davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2022/6115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795007300)
 
 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın 9. maddesinde yer alan düzenleme uyarınca, ülkemizde yargı yetkisi, Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılacağı, 36. maddesinde de herkesin, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahip olduğu, mahkemelerin ise görev ve yetkisi içindeki davaya bakmaktan kaçınamayacakları esası benimsenmiştir. Bununla birlikte, 07/06/2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiştir.
 

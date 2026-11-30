@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015424000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; cari hesap alacağının dayanağı faturaların davacı borçlunun ticari defterlerine kayıtlı olmaması nedeniyle davalının cari hesaptan kaynaklı 13.935,68 TL alacağı bulunmadığı, bu nedenle davacının icra takibinde ödediği 13.936,68 TL'nin davalıdan istirdadı gerektiği, ayrıca davacının 15/03/2011 tarihli sözleşmeye taraf olmadığı, 18/08/2011 tarihli sözleşmede ise cihazların mülkiyetinin davalıya ait olduğunun kararlaştırıldığı, bu nedenle iade edilmeyen cihaz bedeli yönünden davalının alacağı bulunduğu, ancak yıpranma bedeli düşüldüğünde cihazların her birinin rayiç değerinin 48,75 USD olduğu, bu nedenle davalının 32 araç bedeli için toplam 1.560,00 USD alacağı olup, icra dosyasında 840,00 USD'nin (1.327,00 TL) fazladan tahsil edildiği ve istirdadı gerektiği gerekçesiyle davanın kısmen kabulü ile 13.935,68 TL hizmet bedeli ile 1.327,00 TL araç takip cihaz bedelinin ödeme tarihinden işleyecek ticari faizi ile birlikte davalıdan tahsiline, istirdat davasında kötü niyet tazminatı düzenlenmediğinden davacının kötü niyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere,1-Davacı vekilinin istina
 
 ## İzmir BAM 11. HD 2024/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998727000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, ve tüm dosya kapsamına göre; İzmir 10.
 
 …
@@ -49,6 +53,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 12. HD 2024/231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007272900)
+
 16/06/2016 tarihli sipariş onay formuna göre de sözleşmede kararlaştırılan 6 adet ... cihazının 30/06/2016 tarihinde Tuzla'da bulunan hastane şantiyesine teslim edileceğinin kararlaştırıldığı, ödeme şeklinin "180 gün çek" şeklinde belirtildiği, formun altındaki "Sipariş Genel Şartları"nda projede gerekleştirilen değişiklik sebebiyle kesilen 928598 numaralı faturaya karşılık iade faturasının düzenleneceği, yerine satıcının 79.420-USD tutarında yeni fatura düzenleyeceği, ödemenin eski fatura ve yeni kesilecek fatura arasındaki farkın ödenmesi şeklinde olacağı, sevk irsaliyesinin mal ile birlikte teslim edileceği, devreye alma keşfi için randevu alınması gerektiği, devreye almanın satıcı tarafından bundan sonra gerçekleştirileceği düzenlenmiştir. Davaya konu 30/10/2016 keşide tarihli çekin keşidecisi davacı, lehtarı ve son hamili davalı olup, 31/10/2016 tarihinde de davalı tarafından bankaya ibraz edilmiş ve karşılıksız şerhi yazılmıştır.
 Alınan bilirkişi raporunda, davalının davacıya düzenlediği 25/02/2016 tarihli 243.166,14-TL bedelli faturanın, 194.532-TL bedelli 30/08/2016 keşide tarihli ve davaya konu 48.633-TL bedelli 30/10/2016 keşide tarihli çeklerle (toplam 243.165-TL) ödendiği, projedeki değişiklik nedeniyle o faturanın iade edilerek 30/06/2016 tarihli 271.662,76-TL bedelli faturanın düzenlendiği, aradaki 28.497,76-TL'lik fark için de 31/12/2016 keşide tarihli çekin davalıya verildiği belirlenmiştir. Taraflar arasında işbu davadan önce görülmüş ve kesinleşmiş, aynı sözleşme kapsamında cihazların bedelinin 194.532-TL'lik kısmı için verilen çek nedeniyle açılan menfi tespit davası kabulle sonuçlanmış ve sözleşmeye konu cihazların davalı tarafından davacıya teslim edilmediği kesinleşen karar ile belirlenmiştir. Kesinleşen bu hüküm ile, artık aynı satış sözleşmesine konu malların teslim edilmeme vakıası açısından kesin delil teşkil eder. Kesin delille ispat edilen bir olgu artık doğru olarak kabul edilerek bir daha teslimin yapılıp yapılmadığı tartışılamaz.
 Bu nedenle, davalı tarafın teslim hususunda delil olarak ileri sürdüğü sevk irsaliyesinin açılan ikinci davada incelenmesi mümkün bulunmamaktadır (Kuru, Baki: HUMK şerhi, C:V,s.5067-5092).
@@ -58,6 +64,8 @@ Bu nedenle, davalı tarafın teslim hususunda delil olarak ileri sürdüğü sev
 HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2024/195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990143900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatifin 2048 numaralı üyesi olduğunu, uzun yıllardır kooperatiften zirai ürünle ilgili mal aldığını ve kredi kullandığını, davalı kooperatifin muhasebe bölümünde görev yapan ... ve diğer birkaç personel hakkında zimmet, görevi kötüye kullanma ve nitelikli dolandırıcılık iddiası ile Kayseri Cumhuriyet Savcılığı'nca soruşturma başlatıldığını, iddiaya göre kooperatifte kimi üyelerin yerine sahte imza atılarak kredi çekildiğini, kimilerine ise alınmayan mal ve hizmet karşılığında karışıklığa getirilerek senet imzalattırıldığını, kimi üyelerin yaptığı ödemelerin ise yazıcı çalışmıyor vs. gibi sebeplerle makbuzunun verilmediğini ve yapılan ödemenin kayda alınmadığını, bu usulsüzlüklerin ortaya çıkması üzerine müfettiş görevlendirildiğini ve soruşturma açıldığını, müvekkilin tüm alışveriş kayıtlarının araştırıldığını ve bu kayıtlardan 07/10/2013 tarihli, 12226 numaralı, 3.094,83 TL bedelli senede konu malı ve 07/10/2013 tarihli 13090 numaralı 8.488,01 TL bedelli krediyi kullanmadığının tespit edildiğini ileri sürerek, müvekkilinin 12223 nolu ve 12226 nolu senetlere ilişkin borcunun olmadığının tespitine, karar verilmesini
 talep ve dava etmiştir.
@@ -74,6 +82,8 @@ HMK m. 353/1,b,1 gereğince; Kayseri 1. Asliye Ticaret Mahkemesi'nin 2015/1189E.
 
 ## İstanbul BAM 16. HD 2024/172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990486600)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 20/12/2022 tarih ve 2022/101 Esas - 2022/909 Karar sayılı kararıyla; "...
 
 …
@@ -85,6 +95,8 @@ Her ne kadar davalı tarafça "Davacının 2014 - 2015 kayıtlarının incelenme
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı ... San. ve Tic. Ltd. Şti vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998717600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı ...'in hamili olduğu keşide tarihi 05/08/2015, vadesi 01/09/2015, bedeli 10.000,00 TL, keşidecisi ... ve ..., lehtarı ... olan iki ayrı bonoya istinaden davacılar aleyhinde İzmir 25.
 
@@ -98,6 +110,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İstanbul BAM 16. HD 2024/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990464800)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 6. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2018/463 Esas - 2020/410 Karar sayılı kararıyla; "...Toplanan deliller ve tüm dosya kapsamına göre; davacının keşidecisi olduğu takip ve dava konusu üç ayrı bononun elden ödenmeleri nedeniyle bedelsiz bulunduklarını iddia ettiği, takip ve dava konusu bono bedellerinin ödendiklerinin ancak yazılı delil ile ispat edilebileceği, yazılı delil sunamayan davacının dava dilekçesinde yemin deliline de dayanmadığı ve ödeme olgusunu ispat edemediği anlaşılmakla davanın reddine" karar verilmiştir.
 
 …
@@ -109,6 +123,8 @@ Mahkemece istinaf kararına uygun olarak davacı tarafa verilen sürenin ardınd
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988562900)
 
 Davalı ... vekili 29.01.2018 tarihli cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, İstanbul Mahkeme ve İcra Dairelerinin yetkili olduğunu, davacının faturaya dayalı alacağı için takip yaptığını, ancak sadece fatura düzenlenip ticari defterlere kaydedilmesinin davacıyı alacaklı kılamayacağını, fatura konusu mal ve hizmetin usulüne uygun olarak teslim ve ifa ettiğini ispatlaması gerektiğini, davacının kurulumunu yaptığı malların ayıplı olduğunu, cihazların montajından sonra yapılan kontrollerde ayıplı olduğunun anlaşıldığını, müvekkilinin TTK ve TBK hükümlerine göre ayıp ihbarını yaptığını, davacı şirket yetkililerine ve müşteri temsilcilerine cihazların mevcut haliyle kabul edilemeyeceğinin bildirildiğini, satım konusu olan malların ayıbının tespit edildiği anda davacıya bildirildiğini belirterek davanın reddine ve %20 kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -125,6 +141,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## Ankara BAM 31. HD 2024/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993438900)
+
 Davacı vekili tarafından verilen 27/06/2016 tarihli dava dilekçesinde özetle; Davacı ile davalı arasında 20/05/2014 tarihli "15 ton/saat Buğday Tohum Eleme ve İlaçlama Fabrikası" kurulması konusunda imzalanan sözleşmeye istinaden makinelerin tamamının fabrikanın montaj tarihinde bitmiş ve çalışmaya hazır halde tesliminin gerektiğini, her ne kadar montajı tamamlanmış olsa da fabrikanın çalışır vaziyette teslim edilmediğinden davalının sözleşmeye aykırı davrandığını, bu sebeple davalıya iş bedeli karşılığı olarak verilen çeklerin iptali ile davacıya borçlu olunmadığının tespitine ve kar kaybı tazminatı nedeni ile belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL'nin işletilecek en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -139,6 +157,8 @@ Mahkememizce mali müşavir bilirkişiden rapor alınmasının elzem olduğu, ak
 
 ## İstanbul BAM 16. HD 2024/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987017100)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; bono nedeniyle borçlu olunmadığının tespitini içeren davada ispat yükünün, kural olarak senedin bedelsiz olduğunu iddia eden tarafa ait olduğu, söz konusu senedin teminat senedi olarak düzenlendiği iddia edilmiş ise de davacı tarafından bu iddiasını ispatlayacak nitelikte yazılı bir delil dosyamıza sunulmadığı, yemin hakkının hatırlatılması sonucu davacının davalıya yemin teklifinde bulunması üzerine davalının usulüne uygun olarak yemini eda ettiği gerekçesiyle ispat edilemeyen davanın reddine; davacının talebi üzerine mahkememizce İİK'nın 72/3. maddesi uyarınca tedbir kararı verilerek tedbir kararı uygulandığından talep aranmaksızın İİK'nın 72/4. maddesi uyarınca takdiren dava değerinin %20'si oranında hesaplanan 18.892,67 TL tazminatın davacıdan alınarak davalıya verilmesine karar verilmiştir.
 
 …
@@ -148,6 +168,8 @@ GEREKÇE: Dava, menfi tespit istemine ilişkindir. İnceleme, 6100 sayılı Huku
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2023/3036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943466800)
 
 A.Ş. tarafından yatırılan teminat hakkında ileride alacaklıya karşı açacakları tazminat davasına esas olmak üzere, davacı ihtiyati haciz izteyen tarafından yatırılan teminat üzerine ihtiyati tedbir konulması talebimizin reddine dair verilen kararın kaldırılarak, mahkemenizce tedbir konulması talebimizin kabulü yönünde karar verilmesini talep ve istinaf etmiştir.
 Davalı ... vekili ihtiyati haczin kaldırılmasına ilişkin karara karşı yaptığı istinaf başvurusunda özetle; davacının kaçak elektrik kullanımının, kaçak elektrik tutanakları ve video kayıtları ile sabit olduğunu, davanın esası yönünden haklılıklarının tam olarak ispat edildiğini, ihtiyati hacze konu olan alacağın, kesin delil niteliğindeki kaçak tutanağına, kaçak tutanağına ek olarak video kaydına ve yetkililer tarafından kesin delil niteliğindeki tutanağa binaen düzenlendiğini ve vadesinde ödenmeyen faturalara dayandığını, alacağın Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinden doğmakta olup kamu alacağı hükmünde olduğunu ileri sürerek kararın kaldırılmasını istemiştir.Dava, kaçak tahakkukuna dayalı menfi tespit talebine ilişkindir.İstanbul 18 Asliye Ticaret Mahkemesinin 2023/269 D.iş, 2023/272 Karar sayılı 02/08/2023 tarihli ilamı ile; İİK 258 ve 259/1 maddeleri uyarınca İstanbul ... İcra Müdürlüğünün ... E.sayılı dosyasındaki takibin henüz kesinleşmemesi, Cumhuriyet Savcılığı soruşturma dosyasında alınan bilirkişi raporu dikkate alınarak 13.761.215,92 TL'nin %15'i oranında teminat mukabilinde ihtiyati hacze itiraz eden ...

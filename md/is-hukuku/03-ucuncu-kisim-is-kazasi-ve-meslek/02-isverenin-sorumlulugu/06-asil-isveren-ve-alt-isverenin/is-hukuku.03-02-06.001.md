@@ -21,13 +21,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685836000)
+
 4857 sayılı İş Kanunu’nun 2/6. maddesinde “…Bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir….” şeklinde tanımlanmakta olup, işveren niteliği işçi çalıştırmanın doğal sonucudur. Yasanın tanımından hareketle, “asıl işveren-alt işveren” ilişkisi için, işyerinde iş sahibinin de işçi çalıştırıyor olması koşulu aranır. Sigortalı çalıştırmayan “işveren” sıfatını kazanamayacağı için, bu durumdaki kişilerden iş alanlarda aracı sayılmayacak ve anılan madde kapsamında dayanışmalı sorumluluk doğmayacaktır.
 
 ## Yargıtay HGK 2011/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17083100)
+
 Asıl işverenden alınan iş onun sigortalı çalıştırdığı işe göre ayrı ve bağımsız bir işyeri olarak işi alanın adına tescil edilmiş ise, işi alan kimse kural olarak alt işveren değil, işveren sayılır (A. Can TUNCAY: Sosyal Güvenlik Hukuku Dersleri, İstanbul, 2002, B. 10, s. 207). Bu noktada belirleyici yön, yapılan işin, diğerinin bütünleyici, yardımcı parçası olup olmadığıdır. İşyerindeki üretimle ilgili olmayan ve asıl işin tamamlayıcısı niteliğinde bulunmayan bir işin üstlenilmesi halinde, 506 sayılı Yasa uygulaması yönünden aracıdan söz etme olanağı kalmayacak, ortada iki bağımsız işveren bulunacaktır. Aracının aldığı iş, işverenin sigortalı çalıştırdığı işe göre ayrı ve bağımsız bir nitelik taşıyorsa, işveren üçüncü kişinin aracılığı nedeniyle doğan ödevlerden sorumlu tutulamaz (Yargıtay 21. Hukuk Dairesinin 14.10.1996 gün ve E: 3281, K: 5643 sayılı kararı). Nitekim, Yargıtay Onuncu Hukuk Dairesinin 13.09.2001 gün ve E: 4151, K: 5593 sayılı kararında da, sadece işyerinin temizlenmesi işini alan temizlik şirketinin aracı niteliği kazan-madığından, asıl İşverenin temizlik şirketinin borcundan ötürü Kuruma karşı teselsül hükümleri uyarınca sorumlu tutulamayacağı belirtilmiştir.
 
 ## Yargıtay HGK 2006/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77191100)
 
 Yasa, alt işverenlik için, bir işte, bir işin bölüm yada eklentilerinde işverenden iş almayı aramaktadır. 87.madde anlamında aracıdan söz edebilmek için, aracının aldığı iş, işverenin asıl işinin bölüm ve eklentilerindeki işin bir kesimi yada yardımcı işler kapsamında bulunmalıdır. Bir diğer anlatımla, bir işverene ait işyerindeki üretim sürecine, başka bir işverenin dahil olması durumunda “aracıdan” söz edilebilecektir. Bu anlamda bir bağlantının varlığı için işyerinde üretilen mal yada hizmetin niteliğine bakılması gerekir. Asıl işverenden alınan iş, onun sigortalı çalıştırdığı işe göre ayrı ve bağımsız bir nitelik taşımaktaysa, işi alan kimse alt işveren değil, bağımsız işveren sayılacaktır. Bu noktada belirleyici yön; yapılan işin, diğerinin bütünleyici, yardımcı parçası olup olmadığıdır. İşyerindeki üretimle ilgili olmayan, ve asıl işin tamamlayıcısı niteliğinde bulunmayan bir işin üstlenilmesi halinde, 506 sayılı Yasa uygulaması yönünden aracıdan söz etme olanağı kalmayacak, ortada iki bağımsız işveren bulunacaktır.
 

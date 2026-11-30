@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672593200)
+
 Şti'ye teslim edileceğinin düzenlendiğini, 01.11.2018 vade ve 750.000,00 TL bedelli senedin bu kapsamda davalı şirket tarafından elde edildiğini, dava ve takip konusu senedin hisse devir sözleşmesi'nin 12. maddesi gereğince alacağın temliki hükümleri kapsamında ... A.Ş.tarafından cirolanarak ... San. Tic. Ltd. Şti'ye teslim edildiğini, bu nedenle davacının senet nedeniyle alacak ve takip hakkı bulunmadığı iddiasının da bir dayanağının bulunmadığını savunmuştur. İlk Derece Mahkemesince; ''Davanın İİK m.72 hükmüne istinaden açılmış menfi tespit davası olduğu, davacılar vekilinin 06/04/2021 tarihli cevaba cevap dilekçesini sunmuş olmakla davacı yönünden dilekçelerin verilmesi aşaması tamamlandığından, bu aşamadan sonra davacı tarafından iddianın değiştirilmesi ve genişletilmesinin mümkün olmadığı,Davacıların menfi tespit talebine konu olan bonodan dolayı kayden alacaklı durumda gözüken davalı borçlu ... San. Tic. Ltd. Şti vekilinin beyanı, ayrıca davacı vekilinin dayandığı dilekçe içeriği ve dayanak sözleşme tarihleri, sözleşme içerikleri dikkate alındığında kambiyo senedinin her iki tarafın delil olarak dayandığı 01/12/2018 tarihli sözleşme çerçevesinde ...
 A.Ş.'nin hisse satış sözleşmesine konu ve dosya davalısının satıcı, dosya davacılarından ...'ın alıcı konumunda olduğu, sözleşmenin 12. maddesi çerçevesinde dayanak kambiyo senedinin davalı satıcıya hisse devir bedeli karşılığı düzenlendiğinin, dava konusu olan bonodaki isim ve imza sahiplerinin sözleşmenin 12. maddesi gereği yer aldığının savunulduğu, bu itibarla davalı şirketin dava konusu ... A.Ş.'nin hisselerini devreden, satan şirket konumunda olması sebebiyle devrin bedeli olarak bonoyu haklı sebeple elinde bulunduran kişi konumunda olduğunun savunulduğunun tartışmasız olduğu,... A.Ş,'de hisse sahibi olan davalı şirketin, hisselerini dava konusu bono karşılığı devrettiğini savunması karşısında, dava konusu bononun davalının savunduğu üzere bedelsiz olarak davalının elinde olup olmadığının tartışılması, özellikle ...A.Ş.'nin hissedarlarından ... ile adı geçen ve davacı durumunda olan ...
 
@@ -33,6 +35,8 @@ Dava konusu yapılan talebin ona ait olmadığı aşikar olsa bile, bu yetkiye e
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/06/2017 tarih ve 2021/48 E. 2021/263 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2021/799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670257300)
 
 Davacı vekili 20.06.2018 tarihli istinaf dilekçesinde özetle;Yerel mahkemenin gerekçeli kararında,dava konusu uyuşmazlığa ilişkin olarak İzmir 1. Asliye Ticaret Mahkemesinin 1997/1189 E, 2013/332 K,sayılı ilamı ile karar verildiği belirtilmişsede,davalı bankanın ...
 
@@ -50,6 +54,8 @@ Ancak her iki dosyada, tarafların sıfatları farklı ise de; takip dosyasını
 
 ## İstanbul BAM 12. HD 2021/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661437800)
+
 …
 
 :Taraflar arasındaki uyuşmazlık davacıların murisi ile dava dışı temlik eden banka arasındaki genel kredi sözleşmesinden kaynaklanmaktadır. Bu durumda, tarafların tacir olup olmadığına bakılmaksızın mutlak ticari dava söz konusu olduğundan mahkemenin görevli olmadığı yönündeki istinaf nedenleri yerinde görülmemiştir.Diğer taraftan, borçlu maddi hukuk bakımından ödemekle yükümlü olmadığı bir alacak talebiyle karşılaşmışsa menfi tespit davası açmakta hukuki yararının bulunduğu kabul edilmelidir. Menfi tespit davasında borçlunun hukuki durumu tehlikede ise veya taraflar arasındaki hukuki ilişki belirsizlik içeriyorsa ve açılacak dava sonucunda verilecek kararla belirsizlik ortadan kalkacaksa hukuki yararın mevcut olduğu kabul edilmelidir. (Görgün L. Şanal, İcra Hukukunda Menfi Tespit Davası, Ankara 1977, s 62) Somut olayda; dava dışı temlik eden ... T.A.Ş. ile davacıların murisi ... arasında düzenlenen genel kredi sözleşmesinden kaynaklanan alacağın tahsili için, murisin vefatı nedeniyle temlik eden banka tarafından davacı mirasçılar aleyhinde İstanbul .... İcra Müdürlüğü'nün ...
@@ -61,6 +67,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 45. HD 2021/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674403600)
+
 Asliye Ticaret Mahkemesinde 2011/491 E ve 2019/120 K sayılı dosyası, davacının alacaklı olmadığına dair dava dışı ... şirketinden danışıklı olarak alacak tesis ettiği gerekçesine dayanan menfi tespit davası kabul edilmişse de halen istinaf aşamasında olduğu, bu sebeple davacının müvekkile ait mal varlığını teşkil eden taşınmazı hukuka aykırı şekilde haksız ve kötü niyetle iktisap etme çabası söz konusu menfi tespit davası ile kökten çözülmüş olacağını, müvekkilin sahibi olduğu taşınmaz mal varlığı olan İstanbul İli, Büyükçekmece İlçesi, ... ... ada, ... parselde kayıtlı taşınmazın güncel değeri ise yaklaşık 50.000.000,00 TL değerinde olup dolayısıyla bu taşınmazın da menfi tespit davasının sonucunda serbest kalacak olması karşısında davacının davasının yersiz olduğu açıklığa kavuşacağını, bu nedenle İstanbul 3. Asliye Ticaret Mahkemesinde 2011/491 E ve 2019/120 K sayılı dosyasının bu dava yönünden bekletici mesele olarak kabul edilmesi gerektiğini ileri sürmüştür. Davalı vekili savunmasında, davacının alacağının muvazaalı olduğu, davacı hakkında açılmış menfi tespit davası bulunduğunu savunmuş ise de taşınmazın satışına dayanak yapılan kesinleşmiş mahkeme kararı ve İstanbul ...
 İcra Müdürlüğünün ... sayılı takip dosyası ile İstanbul 3. Asliye Ticaret Mahkemesinde 2011/491 E ve 2019/120 K sayılı dosyası getirtilmediğinden davalının hangi alacak için muvazaa iddiasına bulunduğu, menfi tespite konu dava dosyasının ne olduğu, tarafların kim olduğu, o dosyanın sonucunun, taşınmazın cebren satışına bir etkisi olup olmadığı anlaşılamamış olup mahkemece davalının bu yöndeki savunması konusunda bir değerlendirme de yapılmamıştır. O halde mahkemece, taşınmazın satışına dayanak yapılan kesinleşmiş mahkeme kararı ve İstanbul ... İcra Müdürlüğünün ... sayılı takip dosyası ile İstanbul 3. Asliye Ticaret Mahkemesinde 2011/491 E ve 2019/120 K sayılı dosyası getirtildikten sonra menfi tespite konu dava dosyanın, taşınmazın cebren satışına bir etkisi olup olmadığı değerlendirerek sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmesi hatalı olmuştur.
 
@@ -69,6 +77,8 @@ Asliye Ticaret Mahkemesinde 2011/491 E ve 2019/120 K sayılı dosyası, davacın
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesinin 2019/313 E. 2020/725 K. sayılı 04/11/2020 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658849800)
 
 Dava, davalı tarafça davacı hakkında başlatılan icra takibine konu bononun taraflar arasında yapılan taşınmaz satış sözleşmesi kapsamında taşınmazın geri kalan bedelinin ödenmesi amacıyla verilip, senet bedelinin taşınmaz satışı ile birlikte ödendiği ileri sürülerek açılan menfi tespit istemine ilişkindir.
 
@@ -80,6 +90,8 @@ Buna göre, somut olayda davacı tarafça açıkça taşınmaz satış sözleşm
 
 ## İstanbul BAM 14. HD 2021/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653309300)
+
 Bankası Suluova Şubesi ile dava dışı ... arasında düzenlenen 13.09.2011 tarihli genel kredi sözleşmesine davacının 20.000 TL limitle kefil olduğu, bu kredi sözleşmesine dayalı olarak dava dışı borçluya kredi açılıp kullandırıldığı ve bu kredi cari hesabının 03.08.2012 tarihinde tamamen kapatıldığı tespit edilmiştir. Bu kredi kapandıktan sonra asıl borçlu ...'in yeni kredi kullanmak üzere banka ile görüştüğü, tamamen ayrı ve yeni bir kredi kullandığı, son kullanılan kredi ile ilgili ayrı bir genel kredi sözleşmesi imzalandığı ve bu son sözleşmede davacının herhangi bir kefaletinin bulunmadığı belirlenmiştir. Buna rağmen davalı banka şubesinin sistem üzerinde takip aşamasına geçerken hesap kat ihtarında davacının da kefilmiş gibi gösterilerek ihtar gönderdiği tespit edilmiştir. Bilirkişi ek raporunda tekrar vurgulandığı üzere davalı banka hukuk müşavirliği tarafından Suluova Şubesi yetkililerine gönderilen e-posta yazısında, kredi borçlusunun kullandığı son kredi nedeniyle davacının kefalet borcunun bulunmadığının, kendisi hakkında takip yapılmaması gerektiğinin bildirildiği tespitleri yapılmıştır.
 İlk derece mahkemesince talimat yoluyla alınan kök ve ek raporlardaki tespitler doğrultusunda davacının menfi tespit talebi kabul edilmiştir. Dosya kapsamındaki delillere, talimat yoluyla alınan bilirkişi kök ve ek raporlarındaki tespitlere ve bankanın kendi kayıtları ile iç yazışma içeriklerine göre; davacının 20.000 TL limitle kefili olduğu kredinin tamamen ödenmek suretiyle kapatıldığı, asıl kredi borçlusunun daha sonra yeni bir kredi sözleşmesi imzalamak suretiyle kullandığı kredileri ödememesi üzerine düzenlenen hesap kat ihtarının, asıl borçlu ile birlikte, bu kredi sözleşmesinde kefaleti bulunmadığı halde davacıya da tebliğ edildiği anlaşılmaktadır. Davacının kefili olduğu kredi sözleşmesi kapsamında kullandırılan kredi tamamen kapatılmış olup, ihtara konu kredi borcu bütünüyle ayrı bir kredi sözleşmesine ilişkin olduğundan, davacının ihtara konu borçtan sorumlu olmadığı yönündeki ilk derece mahkemesi gerekçeleri isabetlidir.
 
@@ -89,6 +101,8 @@ Nitekim iş bu incelemeye konu istinaf başvurusunda dahi davalı vekili davalı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; HMK'nın 353/1.b.1 ve 2751 sayılı Kanun'la değişik 356/2. maddeleri uyarınca davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2021/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648339400)
 
 Her ne kadar istinaf incelemesi için dosya Dairemize gönderilmiş ise de, inceleme konusu ilk derece mahkemesi kararına konu uyuşmazlık, hukuki niteliği itibariyle kıymetli evraka dayalı icra takibine karşı açılmış bir menfi tespit davasıdır. Davacının menfi tespit talebi herhangi bir temel ilişkiye dayanmamaktadır. Bononun sahte olarak doldurulduğu iddiasına dayalıdır. Dava, bu haliyle ticari dava niteliğinde menfi tespit davası olduğundan, Hakimler ve Savcılar Kurulunun 25.06.2020 gün ve 564-586 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 16-44. Hukuk Dairesine ait olduğundan, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.
 
@@ -108,6 +122,8 @@ Diğer taraftan ödeme üzerine açılan menfi tespit davasında hukuki yarar bu
 
 ## İzmir BAM 20. HD 2021/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660054100)
+
 Davacı vekilinin dava dilekçesini özetle, davalı ... 07.06.2015 tarihinde gerçekleşen trafik kazası sebebiyle sigortalısının 143.764,29-TL tutarındaki hasarını karşıladığı ve müvekkil şirketin kazada kusurlu olduğu iddiasına dayanarak müvekkil şirkete karşı İzmir 20.İcra Müdürlüğünün 2017/12811 esas sayılı dosyasından icra takibi başlatıp rücuen tahsil talebinde bulunduğunu, müvekkil şirketin davalı ... şirketine bir borcu bulunmadığını, meydana gelen kazada kaza sonrasında araçta bulunan sürücünün 17 yaşındaki kızı .... yaşanan karışıklık dolayısıyla ehliyetsiz araç sürücüsü olarak kaydedildiği ancak hatanın fark edilmesiyle aracın sürücüsünün .... olduğu tespit edildiğini bu durumun Urla 1.
 
 …
@@ -124,6 +140,8 @@ Somut olayda; davalı yan 17/06/2020 tarihinde icra dosyasına verdiği dilekçe
 
 ## İstanbul BAM 44. HD 2021/399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652887900)
+
 Her halde, üçüncü şahsın genel hükümlere göre borçluya karşı müracaat ve tazminat hakkı saklıdır. (Değişik son cümle: 4949 - 17.7.2003 / m.22) Her halde üçüncü şahıs, borçlu ile kötü niyetli alacaklıya karşı dava açarak ödemek zorunda kaldığı paranın veya teslim ettiği malın iadesini isteyebilir..."şeklindedir.Bu davada, ödemeyi yapan üçüncü kişinin (davacının) takip borçlusuna (davalıya) karşı haciz ihbarnamelerinin tebliği tarihinde doğmuş bir borcunun bulunup bulunmadığı hususunun araştırılması gerekmektedir. İİK 89/ 3 maddesine göre haciz ihbarnamelerine süresinde itiraz etmeyen üçüncü kişinin onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması gerekir. Bu davada üçüncü kişi, takip borçlusuna borçlu olmadığını veya malın takip borçlusuna ait olmadığını ispat etmeye mecburdur. Gönderilen 1. ve 2. haciz ihbarnamelerine süresinde itiraz etmeyen davacı üçüncü kişi zimmetinde sayılan bu borcu ödemekten kurtulmak için takip alacaklısına karşı, takip borçlusunun kendisinden böyle bir alacağı olmadığını tespit için menfi tespit davası açabilir.
 İİK 89/3 maddesi gereği açılan bu menfi tespit davasının davacısı yürütülen icra takibinin borçlusu olmayan üçüncü kişidir. İş bu davanın İİK’nın 89/3. maddesine göre açılan borçlu olmadığının tespiti istemine ilişkin olduğu anlaşılmaktadır. Dava dilekçesindeki açıklamalar ve davanın dayandırıldığı vakıalar da davacının isteminin bu yönde olduğunu göstermektedir.
 
@@ -133,6 +151,8 @@ Bu yön gözetilmeden, davacının aktif dava ehliyetinin bulunduğu kabul edile
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul 19. Asliye Ticaret Mahkemesi'nin 14/12/2020 gün ve 2020/25 Esas, 2020/803 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642552900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İ.İ.K.'nın 257. maddesinde belirtilen şartların oluştuğu gerekçesiyle alacaklı vekilinin talebinin kabulü ile İ.İ.K.'nun 257. vd maddeleri gereğince %15 teminat karşılığında borçluların 343.500-TL'lik borcuna yeterli miktarda taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz konulmasına karar verilmiştir.
 
@@ -145,10 +165,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz edenler vekili
 
 ## İstanbul BAM 16. HD 2020/1734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599028000)
+
 GEREĞİ DÜŞÜNÜLDÜ:Davacı tarafından davalılar aleyhine açılan menfi tespit davası sonunda davanın kısmen kabulüne, davacının takibe ve davaya konu çek nedeniyle davalılara borçlu olmadığının tespitine, davalı ... aleyhine istenen kötüniyet tazminatı talebinin de koşulları oluşmadığından reddine ve icra dosyasına yatan paranın alacaklıya ödenmemesi konusunda İİK'nun 72/3 maddesi uyarınca ihtiyati tedbire hükmedilmiş olup kararı davalılardan ... vekili ile davacı vekili katılma yolu ile istinaf etmiştir. Davalı ... vekiline mahkemece istinaf harçlarının ikmali için çıkarılan 14/07/2020 tarihli muhtıranın 06/08/2020 tarihinde usulüne uygun bir şekilde tebliğ edildiği, ancak istenen harçların bir haftalık kesin süre geçtikten sonra 17/08/2020 tarihinde ikmal edildiği görülmüştür. HMK'nun 344.maddesi uyarınca eksik yatırılan harcın bir haftalık kesin süre içinde tamamlanmaması halinde mahkemece istinaf talebinden vazgeçmiş sayılmasına karar verilmesi gerekirdi.
 Ancak mahkemece bu yönde ek karar tesis edilmeksizin dosya istinaf incelemesine gönderilmiş olup HMK'nun 360.maddesinde yapılan genel atıf nedeniyle dairemizce de istinaf talebinden vazgeçmiş sayılmasına karar verilebileceği kanaatine varılmış ve bu doğrultuda aşağıdaki karar oluşturulmuştur. Öte yandan davacı vekili de harç yatırmaksızın katılma yoluyla istinaf talebinde bulunmuş ise de, gerek harç yatırılmaması gerekse katılma yolu ile istinaf talebi, asıl istinaf talebine bağlı olduğundan, asıl istinaf talebi yönünden de HMK'nun 344.maddesi uyarınca karar verildiğinden davacı vekilinin de katılma yoluyla istinaf talebinin reddine dair karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2020/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619948500)
 
 Maddesi ile ismen aldırılan PSH bedellerinin nihai fiyat içinde yer aldığı, nihai fiyat içinde PSH bedelinin ne miktarda yer aldığının belirlendiği anlaşılmıştır.Somut olayda taraflar arasında satıma konu elektirk enerji birim fiyatının nasıl tespit edileceği protokol ile kararlaştırılmış olup protokolde yer alan açık düzenlemeye göre parakende satış hizmetleri (PSH) bedelleri birim fiyatın belirlenmesinde hesaplamaya dahil edilmeyecektir. 2015 yılı ve öncesi elektrik enerjisi fiyatlarının tespitinde PSH bedelleri ayrı bir kalem halinde belirlenerek fiyatlar içine dahil edilirken tüketicilerin açtığı davalar sonucunda nihai tüketici fiyatlarına bu bedellerin yansıtılmasının haksız olduğuna mahkemelerce karar verilmiş olup, enerji fiyatlarının içinde ayrı bir kalem olarak PSH bedellerinin yer alması uygulamasına 2016 yılından itibaren son verilmiştir. Ancak PSH bedelleri fiyat tespitinde ismen kaldırılmış ise de elektrik enerjisi birim fiyatları içinden bu bedeller tamamen çıkartılmamış olup, nihai fiyat içinde örtülü olarak yer almaya devam etmiştir. EPDK tebiliğinin geçici 3. Maddesinde de PSH bedellerinin nihai fiyat içinde yansıma oranları belirtilmiştir.
 Buna göre taraflar arasında imzalanan protokolle belirlenen fiyat içinde PSH bedelinin yer almayacağı açıkça kararlaştırıldığından. 2016 yılından itibaren düzenlenen faturalarda nihai bedel içinde yer almaya devam eden ve tebliğin geçici 3 maddesinde belirlenen PSH bedeline tekabul eden kısmın davalı tarafça düzenlenen fatura bedellerinden indirilmesi gerekmektedir.Bilirkişilerce tebliğ ile belirlenen PSH katsayısı davalı tarafça düzenlenen fatura bedellerinden düşülmüş ve davacıdan fazladan tahsil edilen miktar belirlenmiştir. Mahkemece de dava belirlenen bu bedel üzerinden kabul edilmiştir.Davalının 2016 yılı enerji bedellerinden PSH bedelinin düşülmesi gerekmediğine ilişkin istinaf sebebi yerinde değildir. İİK 72. Maddesinde borçlunun takipten önce de borçlu olmadığının tespiti davası açabileceği düzenlenmiştir. Menfi tespit davasının açılması için borçlu hakkında takip yapılmış olması şart değildir.

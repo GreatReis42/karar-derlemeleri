@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/9279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086161700)
+
 Davacı vekili dava dilekçesinde özetle; ... Başkanlığınca müvekkili hakkında 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu uyarınca tebliğ olunan Eskişehir Spor Kulübüne ait sosyal sigorta prim borcu, işsizlik sigortası prim borcu, damga vergisi borcu ve idari para cezası borcuna ilişkin 2019/030039 - 2019/030032 - 2019/030017 - 2015/030028 - 2019/030031 takip numaralı usulsüz şekilde düzenlenen ve tebliğ edilen ödeme emirlerinin iptaline ve müvekkilinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ yönünden yasaya aykırılık bulunmadığı'' gerekçesi ile davacı vekilinin
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/8912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074219500)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -65,6 +69,8 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 10. HD 2024/8911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083231900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -86,6 +92,8 @@ Davacı vekili ve davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm
 
 ## Yargıtay 10. HD 2024/8879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080544700)
+
 Davacı vekili; 44221 0101 1008372 045 01-82 sicil numaralı Manisa DDY Üsteçit İnşaatı işi işyerine ilişkin Kurum tarafından talep edilen 1997/6 dönemi prim borcundan zaman aşımı nedeni ile borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -103,6 +111,8 @@ yerinde görülmediği gerekçesiyle davalı Kurum vekilinin istinaf başvurusun
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/8321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073138400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -125,6 +135,8 @@ Davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm temyiz itirazlar�
 
 ## Yargıtay 10. HD 2024/7821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064515100)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -144,6 +156,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/5561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042957300)
+
 Davalı Kurum vekili cevap dilekçesinde özetle; davanın hak düşürücü süre içinde açılmadığını, Gaziantep Spor Kulubü Derneğinin 08.08.2022 tarihi itibariyle Kuruma 18.390.608,97 TL borcu bulunduğunu, tüzel kişiliğe ait gayrimenkullerin hisseli olması, gayrimenkuller üzerinde müvekkil kurumun hacizlerinden önce hacizlerin olması ve araçların henüz yakalanmamış olması nedeniyle söz konusu borcun dernek tüzel kişiliğinden tahsil edilemeyeceğini, bu nedenle dernek yöneticileri hakkında işlem yapılmaya başlandığını, söz konusu borçlardan dolayı 14.09.2017 ile 12.05.2018 tarihleri arasında Gaziantep Spor Klübü Derneği "yönetim kurulu üyeliği" görevinde bulunan davacı ...'e ödeme emri gönderildiğini, davacının Gaziantep Spor Kulübü Derneği üyesi seçilmiş olduğu genel kurulun geçmişe etkili olarak iptal edildiği hükmüne dayanarak, borçlu olmadığını iddia etmesinin hukuki ve yasal dayanaktan yoksun olduğunu, adli yargı tarafından verilmiş olan iptal kararlarının idari yargıdan farklı olarak karar tarihinden itibaren hüküm ifade edeceğinden karar tarihine kadarki yöneticilerin sorumlulukları devam edeceğini beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -156,6 +170,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı özetl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/4843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038557300)
 
 Davacı vekili dava dilekçesinde özetle; davacı şirketin Konya Büyükşehir Belediyesi Koski Genel Müdürlüğü tarafından ihalesi yapılan muhtelif çapta çelik boru temini ve döşenmesi işini aldığı, geçici iş yeri numarası ile işe başladığı ve işi 28.11.2007 tarihinde tamamladığı, davalı Kurumca dosyanın asgari işçilik yönünden müfettişliğe gönderildiği ve müfettiş raporu üzerine borç tahakkuk ettirildiği, davacının müteahhit firma olması nedeniyle sürekli borcu yoktur belgesi alması gerektiğinden bahse konu prim borcunu ihtirazı kayıt koyarak fark işçilikten dolayı prim ve gecikme zammı olmak üzere toplam 28.333,73 TL 'yi banka yolu ile ödediği, davacının süresinde itirazda bulunduğu ancak davalı Kurumun müfettiş raporu gereğince itirazı reddettiği iddiasıyla davacı şirketin borcu yoktur belgesi alabilmesi için Kurum hesabına ihtirazi kayıtla ödemek zorunda kaldığı 28.170,30 TL 'nin iadesine ve borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -173,6 +189,8 @@ Davalı Kurum vekili cevap dilekçesinde özetle; davacı şirketin itirazı üz
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2024/4835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038551400)
 
 Davacı vekili dava dilekçesinde özetle; davacının ... Unlu Mamuller Gıda İnş. Taatı.
 
@@ -197,6 +215,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 10. HD 2024/4613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061065300)
+
 Davalı Kurum vekili cevap dilekçesinde; 5510 sayılı Kanunun 8 inci maddesi gereğince Araklı Ziraat Başkanlığı kayıtlarına istinaden tarımsal faaliyette bulunduğu tespit edilen \[TCKN] TC kimlik numaralı ...'nin 22.01.2015 tarihinden itibaren Tarım Bağ-Kur sigortalılığı başlatıldığını, 11.08.2016 tarih 4440950 sayılı yazı ile iadeli taahhütlü yazı yazıldığını, 18.08.2016 tarihinde tebliğ edildiğini, resen yapılan tescillerde ise tescil tebligatının yapıldığı tarihten itibaren on gün içinde ziraat odasından alacağı muafiyet belgesini bir ay içerisinde kuruma intikal ettirmesi halinde tescil tarihinden itibaren sigortalılığı bitirebilecektir denildiğini, tarım bağ kur sigortalısının Araklı Ziraat Odası Başkanlığından almış olduğu 10.02.2020 tarihli tarım sigortalılık muafiyet belgesini 13.02.2020 tarihinde kuruma ibraz ettiğini, 10.02.2020 tarihi itibari ile kuruma 14.482,28-TL asıl prim 3.020,97 TL faiz olmak üzere toplam 17.503,25-TL prim borcu bulunduğunu, davalı kurum tarafından gerçekleştirilen işlemlerde herhangi bir hata veya hukuka aykırılık bulunmadığını beyanla davanın reddini istemiştir.
 
 …
@@ -209,6 +229,8 @@ Kurum harçtan muaf olduğundan harç alınmasına yer olmadığına karar veril
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114523900)
 
 Davacı vekili; Manisa Büyükşehir Belediyesi Başkanlığı Mali Hizmetler Daire Başkanlığı Gelir Şube Müdürlüğünün 6183 sayılı Kanun kapsamında gönderilen 08.01.2015 tarihli ve 238 sayılı haciz bildirisi ve eki 24 kişilik listenin 14.01.2015 tarihinde taraflarına tebliğ edildiğini, bahsi geçen haciz bildirisi gereğince Asya Katılım Bankası A.Ş. tarafından tüm şubelerin kayıtlarında yapılan araştırma neticesinde 24 kişilik listeden sadece ...'ın Manisa Şubesinde, ...'in Kütahya ve Manisa Şubelerinde, ...'un Mersin Şubesinde, ...'un Manisa Şubesinde hesaplarının bulunduğunun ancak hesap bakiyelerinin 0 TL olduğunun tespit edildiğini, bu nedenle haciz talebinin yerine getirilemediğini belirterek, dava konusu kişiler yönünden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -223,6 +245,8 @@ vekalet ücreti ve yargılama giderlerine yönelik temyiz itirazlarının kabul�
 
 ## Yargıtay 3. HD 2024/4271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109051100)
+
 Davacı vekili; davalı Kurum tarafından müvekkiline tebliğ edilen 01.06.2012 ve 04.06.2012 tarihli haciz yazılarına verilen cevabi yazının sehven 7 günlük yasal süre geçirildikten sonra davalı İdareye teslim edilebildiğini, haciz yazılarında isimleri belirtilmiş bulunan borçluların müvekkili Banka nezdinde bulunan hesaplarındaki tutarlar üzerinde banka riskleri bulunduğunu ve hesapların rehinli olup üzerlerinde hacizler olduğunu, bu sebeple haciz tatbik edilemediğini ve Banka nezdinde hiçbir hak ve alacağının da bulunmadığını ileri sürerek, haciz yazılarına süresinde cevap verilemediğinden borçlu olmadığının tespitini istemiştir.
 
 …
@@ -234,6 +258,8 @@ Davalı; davaya cevap vermemiştir.
 Yargıtay (Kapatılan) 21. Hukuk Dairesinin 10.11.2014 tarihli ve 2014/19628 E., 2014/23367 K. sayılı ilamıyla; haciz bildirisine süresinde itiraz etmeyen ve bu nedenle Kurumun prim alacağı zimmetinde kabul edilen davacının 6183 sayılı Kanun'un 79 uncu maddesinin dördüncü fıkrasına dayalı olarak açtığı menfi tespit istemine ilişkin eldeki davada İş Mahkemesinin görevli olduğu gerekçesiyle, karar bozulmuştur.
 
 ## Yargıtay 10. HD 2024/4231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042008200)
 
 Davacı vekili dava dilekçesinde özetle; davalı Kurum tarafından düzenlenen 2003 yılı 3.ay ile 8.aya ilişkin prim borcuna ilişkin ödeme emrinin müvekkili ...'e 25.10.2022 tarihinde tebliğ edildiğini, ödeme emrinin usul yönünden hukuka aykırı olduğunu ve kanunun aradığı şartları taşımadığını, ödeme emrine konu olan borçların ... Tekstil San. ve Tic. A.Ş.'ye ait olduğunu, müvekkili ... böyle bir borcu olmadığı gibi ödeme emrine konu borç zamanaşımına da uğradığından müvekkil tarafından 28.10.2022 tarihli dilekçe ile davalı Kuruma başvurularak söz konusu ödeme emrinin iptalini talep ettiğini, şirket yönetim kurulu üyeliği nedeniyle kendisine ödeme emri tebliğ edilmiş olsa da müvekkilin sadece 17 gün yönetim kurulu üyeliğini yaptığını, imza yetkisinin bulunmadığını, şirketin 02.02.2003 tarih ve 2003/2 nolu kararı ile ...
 

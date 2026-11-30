@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2021/16264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718752900)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 11,12,13 ve 14’üncü fıkraları;…
 
 Somut uyuşmazlıkta, tarafların zorunlu arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları, davalı tarafın arabuluculuk toplantısına mazeretsiz olarak katılmadığı ve sürecin bu nedenle sona erdiği anlaşılmıştır. Bölge Adliye Mahkemesince yapılan yargılama sonunda Hazine tarafından karşılanan arabuluculuk ücretinin davalıdan alınarak davacıya verilmesine karar verilmiştir.Yukarıda belirtilen mevzuat uyarınca söz konusu ücretin, arabuluculuk görüşmesine katılmayan davalıdan alınarak Hazineye gelir kaydına karar verilmesi gerekirken yanılgılı değerlendirme ile “davalıdan alınarak davacıya verilmesine” şeklinde karar verilmesi hatalı olmuştur. Açıklanan husus bozma sebebi ise de, yeniden yargılama yapılmasına ihtiyaç duyulmadığından, Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2’nci maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
@@ -30,6 +32,8 @@ Somut uyuşmazlıkta, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanu
 SONUÇ: Yukarıda yazılı sebeplerden, temyiz olunan Bölge Adliye Mahkemesi kararının, hüküm fıkrasının 2’inci bendinde geçen “arabuluculuk yargılama giderinin arabuluculuk görüşmesine katılmayan davalıdan alınarak davacıya verilmesine,” sözcüklerinin karar metninden çıkarılarak yerine, “arabuluculuk yargılama giderinin arabuluculuk görüşmesine katılmayan davalıdan alınarak Hazineye gelir kaydına” sözcüklerinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 07.12.2021 tarihinde oybirliği ile karar verildi.
 
 ## Yargıtay 9. HD 2021/16263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718751600)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 11,12,13 ve 14’üncü fıkraları;…
 
@@ -41,6 +45,8 @@ SONUÇ: Yukarıda yazılı sebeplerden, temyiz olunan Bölge Adliye Mahkemesi ka
 
 ## Yargıtay 9. HD 2021/16262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718745100)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 11,12,13 ve 14’üncü fıkraları;…
 
 Somut uyuşmazlıkta, tarafların zorunlu arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları, davalı tarafın arabuluculuk toplantısına mazeretsiz olarak katılmadığı ve sürecin bu nedenle sona erdiği anlaşılmıştır. Bölge Adliye Mahkemesince yapılan yargılama sonunda Hazine tarafından karşılanan arabuluculuk ücretinin davalıdan alınarak davacıya verilmesine karar verilmiştir.Yukarıda belirtilen mevzuat uyarınca söz konusu ücretin, arabuluculuk görüşmesine katılmayan davalıdan alınarak Hazineye gelir kaydına karar verilmesi gerekirken yanılgılı değerlendirme ile “davalıdan alınarak davacıya verilmesine” şeklinde karar verilmesi hatalı olmuştur. Açıklanan husus bozma sebebi ise de, yeniden yargılama yapılmasına ihtiyaç duyulmadığından, Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2’nci maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
@@ -51,6 +57,8 @@ SONUÇ: Yukarıda yazılı sebeplerden, temyiz olunan Bölge Adliye Mahkemesi ka
 
 ## Yargıtay 9. HD 2021/16261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718744000)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 11,12,13 ve 14’üncü fıkraları;…
 
 Somut uyuşmazlıkta, tarafların zorunlu arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları, davalı tarafın arabuluculuk toplantısına mazeretsiz olarak katılmadığı ve sürecin bu nedenle sona erdiği anlaşılmıştır. Bölge Adliye Mahkemesince yapılan yargılama sonunda Hazine tarafından karşılanan arabuluculuk ücretinin davalıdan alınarak davacıya verilmesine karar verilmiştir. Yukarıda belirtilen mevzuat uyarınca söz konusu ücretin, arabuluculuk görüşmesine katılmayan davalıdan alınarak Hazineye gelir kaydına karar verilmesi gerekirken yanılgılı değerlendirme ile “davalıdan alınarak davacıya verilmesine” şeklinde karar verilmesi hatalı olmuştur. Açıklanan husus bozma sebebi ise de, yeniden yargılama yapılmasına ihtiyaç duyulmadığından, Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2’nci maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
@@ -60,6 +68,8 @@ Somut uyuşmazlıkta, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanu
 SONUÇ: Yukarıda yazılı sebeplerden, temyiz olunan Bölge Adliye Mahkemesi kararının, Hüküm fıkrasının 4’üncü bendinde geçen “Alınması gereken 30.061,47 TL harçtan peşin alınan 135,16 TL istinaf harcının mahsubu ile bakiye 29.926,31 TL harcın davalıdan tahsili ile hazineye gelir kaydına” rakam ve sözcüklerinin karar metninden çıkarılarak yerine, “Alınması gereken 540,64 TL harçtan peşin alınan 135,16 TL istinaf harcının mahsubu ile bakiye 405,49 TL harcın davalıdan tahsili ile hazineye gelir kaydına” rakam ve sözcüklerinin yazılmasına, Hüküm fıkrasının 3’üncü bendinde geçen “arabuluculuk yargılama giderinin arabuluculuk görüşmesine katılmayan davalıdan alınarak davacıya verilmesine,” sözcüklerinin karar metninden çıkarılarak yerine, “arabuluculuk yargılama giderinin arabuluculuk görüşmesine katılmayan davalıdan alınarak Hazineye gelir kaydına” sözcüklerinin yazılmasına, ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 07.12.2021 tarihinde oybirliği ile karar verildi.
 
 ## Yargıtay 9. HD 2021/16260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718743100)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 11,12,13 ve 14’üncü fıkraları;…
 
@@ -91,6 +101,8 @@ SONUÇ: Yukarıda yazılı sebeplerden, temyiz olunan Bölge Adliye Mahkemesi ka
 
 ## Yargıtay 9. HD 2021/16256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716700000)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 11,12,13 ve 14’üncü fıkraları;…
 
 Somut uyuşmazlıkta, tarafların zorunlu arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları, davalı tarafın arabuluculuk toplantısına mazeretsiz olarak katılmadığı ve sürecin bu nedenle sona erdiği anlaşılmıştır. Bölge Adliye Mahkemesince yapılan yargılama sonunda Hazine tarafından karşılanan arabuluculuk ücretinin davalıdan alınarak davacıya verilmesine karar verilmiştir.Yukarıda belirtilen mevzuat uyarınca söz konusu ücretin, arabuluculuk görüşmesine katılmayan davalıdan alınarak Hazineye gelir kaydına karar verilmesi gerekirken yanılgılı değerlendirme ile davalıdan alınarak davacıya verilmesine şekilde hükmedilmesi hatalı olmuştur.
@@ -98,6 +110,8 @@ Somut uyuşmazlıkta, tarafların zorunlu arabuluculuk kapsamında arabuluculuk 
 Somut uyuşmazlıkta, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 11’inci fıkrası hükmü uyarınca geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf lehine vekâlet ücretine hükmedilemeyeceği gözetilerek mazeretsiz olarak arabuluculuk sürecine katılmayan davalı lehine duruşmalı olarak yapılan temyiz incelemesi nedeniyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 2/2’nci maddesinde düzenlenen duruşma vekalet ücretine hükmedilmemiştir.
 
 ## Yargıtay 9. HD 2021/15041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699355300)
 
 Kabule göre de zorunlu arabuluculuk giderine yönelik hatalı şekilde hüküm kurulduğu saptanmıştır.
 
@@ -127,9 +141,13 @@ Arabuluculuk masrafı dışındaki yargılama giderleri, yargılama harçları v
 
 ## Diyarbakır BAM 6. HD 2025/1408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186730800)
+
 Son olarak, davalı vekili, arabuluculuk görüşmesinin vekil ile temsil edilmesi nedeniyle arabuluculuk vekalet ücretine hükmedilmesini talep etmiştir. 2022 yılı Avukatlık Asgari Ücret Tarifesi’nin m. 16(2)-c hükmü "Arabuluculuk faaliyetinin anlaşmazlık ile sonuçlanması halinde, avukat, 2.400,00 TL maktu ücrete hak kazanır. Ancak, bu ücret asıl alacağı geçemez." şeklindedir. Söz konusu yasal düzenlemenin avukat ile müvekkili arasındaki vekalet ilişkisine dayanan akdi vekalet ücretinin miktarına yönelik olduğu, arabuluculuk sonrasında açılan davadaki yargılama gideri kapsamında karşı tarafın sorumlu olacağı vekalet ücreti olarak değerlendirilemeyeceği, bu itibarla davacı yararına Avukatlık Asgari Ücret Tarifesi’nin 16. maddesine göre ayrıca bir vekalet ücretine hükmedilmesinin mümkün olmadığı anlaşılmakla davacı vekilinin bu yöndeki istinaf istemi de yerinde görülmemiştir (Aynı yönde bkz. Yargıtay 9. HD'nin 19/04/2022 tarih ve 2022/3979 E., 2022/4838 K. sayılı uyuşmazlığın giderilmesi kararı).
 
 ## İstanbul BAM 17. HD 2025/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122318900)
 
 İSTİNAF NEDENLERİ Karar yasal süresinde davalı vekili tarafından istinaf edilmiştir.Davalı vekili istinaf nedenleri olarak; davaların ayrı ayrı açılması gerektiğini, birlikte dava açıldığında eksik harç ödendiğinden kamu zararı oluştuğunu, davanın arabuluculuğa tabi olduğunu, alacağın ilama dayalı olduğu gerekçesiyle borcun olmadığı yönündeki itirazlarının değerlendirmeye alınmasının ve bu konudaki delillerinin toplanmasının hatalı olduğunu, iş davalarına konu ilamların kesinleşmesi gerektiğini, dolayısıyla bu dosyaların bekletici mesele yapılması gerektiğini, ilk ilamlı takiplerdeki icra emirleri ile iflas yoluyla takipteki ödeme emirlerinin alacak miktarlarının, alacak türlerinin, faiz başlangıçlarının farklı olduğunu, bu nedenle ortada geçerli bir takibin bulunmadığı ileri sürülerek mahkeme kararının kaldırılarak davanın reddine karar verilmesi talep edilmiştir.
 

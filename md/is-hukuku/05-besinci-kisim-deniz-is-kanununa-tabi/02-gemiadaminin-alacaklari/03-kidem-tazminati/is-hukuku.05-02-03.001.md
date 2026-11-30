@@ -21,4 +21,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520420400)
+
 Kıdem tazminatının yasal dayanağı 4857 sayılı İş Kanunu'nun (4857 sayılı Kanun/İş Kanunu/İK) 120'nci maddesi uyarınca yürürlükte bulunan mülga 1475 sayılı İş Kanunu'nun 14'üncü maddesidir. Ayrıca Deniz İş Kanunu ile Basın İş Kanunu'nda da kıdem tazminatı ile ilgili düzenlemeler bulunduğunu belirtmek gerekir.

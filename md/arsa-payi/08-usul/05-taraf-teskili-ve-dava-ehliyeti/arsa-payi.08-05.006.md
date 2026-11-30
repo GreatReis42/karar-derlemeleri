@@ -58,7 +58,7 @@ SONUÇ: Yukarıda (1.) bendde yazılı nedenlerle davalının diğer temyiz itir
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859404900)
 
 Davada taraf teşkili kamu düzenine ilişkin olup dava şartlarındandır. Bu nedenle adlarına kayıtlı olan tapuların iptâline karar verilen müdahiller hakkında da usulen dava açılması zorunludur. Dosyada bulunan tapu kaydına göre, müdahiller adlarına kayıtlı bağımsız bölümleri doğrudan davalı yüklenici şirketten satın almamışlardır. Gerçekten, yüklenici şirket tarafından;
-19 nolu daire, 18.06.2004 tarihinde dava dışı ....’na, bu kişi tarafından da 01.10.2004 tarihinde müdahil ....a, 21 nolu daire 17.05.2004 tarihinde dava dışı ...’e, bu kişi tarafından da 03.09.2004 tarihinde müdahil ...’e, 22 nolu daire 17.05.2004 tarihinde dava dışı ...e, onun tarafından 15.10.2004 tarihinde dava dışı Genson İnşaat Otomasyon Tekstil Gıda Turizm Sanayi ve Ticaret Limited Şirketine, bu şirket tarafından da 17.11.2004 tarihinde müdahil Baransel Saygı’ya, 24 ve 25 nolu dairelerden 24 nolu daire 30.07.2004 tarihinde, 25 nolu daire de 26.10.2004 tarihinde dava dışı ....’e, bu kişi tarafından da 24 nolu daire 23.09.2004 tarihinde 1/2’şer hisse itibariyle müdahiller... ve ....’na, 25 nolu daire ise 09.11.2004 tarihinde müdahil ....’e, 2 nolu daire 02.09.2005 tarihinde dava dışı...’e, bu kişi tarafından 16.09.2005 tarihinde ...a, ... tarafından da 27.09.2005 tarihinde müdahil ...e satılmıştır. Bu durumda yükleniciden ve yüklenicinin sattığı kişilerden bağımsız bölümleri satın alarak müdahillere devreden yukarıda isimleri yazılı …
+19 nolu daire, 18.06.2004 tarihinde dava dışı ....’na, bu kişi tarafından da 01.10.2004 tarihinde müdahil ....a, 21 nolu daire 17.05.2004 tarihinde dava dışı ...’e, bu kişi tarafından da 03.09.2004 tarihinde müdahil ...’e, 22 nolu daire 17.05.2004 tarihinde dava dışı ...e, onun tarafından 15.10.2004 tarihinde dava dışı Genson İnşaat Otomasyon Tekstil Gıda Turizm Sanayi ve Ticaret Limited Şirketine, bu şirket tarafından da 17.11.2004 tarihinde müdahil ...’ya, 24 ve 25 nolu dairelerden 24 nolu daire 30.07.2004 tarihinde, 25 nolu daire de 26.10.2004 tarihinde dava dışı ....’e, bu kişi tarafından da 24 nolu daire 23.09.2004 tarihinde 1/2’şer hisse itibariyle müdahiller... ve ....’na, 25 nolu daire ise 09.11.2004 tarihinde müdahil ....’e, 2 nolu daire 02.09.2005 tarihinde dava dışı...’e, bu kişi tarafından 16.09.2005 tarihinde ...a, ... tarafından da 27.09.2005 tarihinde müdahil ...e satılmıştır. Bu durumda yükleniciden ve yüklenicinin sattığı kişilerden bağımsız bölümleri satın alarak müdahillere devreden yukarıda isimleri yazılı …
 
 …
 
@@ -82,7 +82,7 @@ Dava, kat karşılığı inşaat sözleşmesi uyarınca eksik ve kusurlu işler 
 
 …
 
-Dava konusu taşınmaz üzerinde arsa payı karşılığı inşaat yapımı ve taşınmaz satış vaadine ilişkin 10.12.2001 tarihli sözleşme ile davalı yüklenici ...’in taraf olduğu 06.03.2002 tarihli devir sözleşmesinde apartman yöneticiliği taraf olmadığı ve uyuşmazlık 634 Sayılı Kat Mülkiyeti Yasasına göre yöneticiye verilen görevden kaynaklanmadığından apartman yöneticiliğinin tüm eksik ve kusurlu işlerle ilgili aktif dava ehliyeti bulunmamakta ise de; davacı yönetici Baki Haydaroğlu sözleşmenin tarafı ve arsa sahibi olduğundan kendisine düşen bağımsız bölümler ve ortak alanlar yönünden aktif husumet ehliyeti bulunmaktadır. Bu durumda Baki Haydaroğlu sözleşme gereği kendisine isabet eden bağımsız bölümlerdeki eksik ve kusurlu işler bedeli ile ortak alanlardaki eksik ve kusurlu işlerin arsa payına düşen kısmını istemekte haklı olduğundan mahkemece bu konularda bilirkişi kurulundan ek rapor alınıp davanın sonuçlandırılması gerekirken yanlış değerlendirme ve eksik inceleme sonucu eksik ve kusurlu işlerin tamamının giderilme bedelinin hüküm altına alınması doğru olmamıştır.
+Dava konusu taşınmaz üzerinde arsa payı karşılığı inşaat yapımı ve taşınmaz satış vaadine ilişkin 10.12.2001 tarihli sözleşme ile davalı yüklenici ...’in taraf olduğu 06.03.2002 tarihli devir sözleşmesinde apartman yöneticiliği taraf olmadığı ve uyuşmazlık 634 Sayılı Kat Mülkiyeti Yasasına göre yöneticiye verilen görevden kaynaklanmadığından apartman yöneticiliğinin tüm eksik ve kusurlu işlerle ilgili aktif dava ehliyeti bulunmamakta ise de; davacı yönetici ... sözleşmenin tarafı ve arsa sahibi olduğundan kendisine düşen bağımsız bölümler ve ortak alanlar yönünden aktif husumet ehliyeti bulunmaktadır. Bu durumda ... sözleşme gereği kendisine isabet eden bağımsız bölümlerdeki eksik ve kusurlu işler bedeli ile ortak alanlardaki eksik ve kusurlu işlerin arsa payına düşen kısmını istemekte haklı olduğundan mahkemece bu konularda bilirkişi kurulundan ek rapor alınıp davanın sonuçlandırılması gerekirken yanlış değerlendirme ve eksik inceleme sonucu eksik ve kusurlu işlerin tamamının giderilme bedelinin hüküm altına alınması doğru olmamıştır.
 
 …
 
@@ -171,8 +171,6 @@ Bu nedenle ilk derece mahkemesi kararı kaldırılarak davalı kooperatif yönü
 
 ## Konya BAM 5. HD 2025/1778 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185520300)
-
 Davalı - karşı davacı ........ Şirketi vekili davaya cevap ve karşı dava dilekçesinde özetle; müvekkili şirketin, davalı arsa sahibi ........
 
 …
@@ -185,8 +183,6 @@ Davacı şirket, davacı ile davalılar arasında adi ortaklık ilişkisini bulu
 Bu nedenle mahkemece asli talebin sözleşmenin geçersizliğinden reddi ve tali alacak talebi açısından ise ........ ve Ticaret A.Ş yönünden husumet nedeniyle reddine karar verilmesi doğru olmuştur.
 
 ## Antalya BAM 16. HD 2025/1456 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189303100)
 
 Davacı vekili, davalılar ile kat karşılığı inşaat sözleşmesi yaptıklarını yaptıkları sözleşme ve protokol gereğince davalıların yapacakları bir kısım harcamalar için para ve senet verileceğinin kararlaştırıldığını verilen bu senedin teminat senedi olduğunu, senet verilmesine rağmen herhangi bir inşaat faaliyetinde bulunulmadığını buna rağmen senedin takibe konulduğunu öne sürmüş bu takipten borçlu olmadıklarının tespitini talep etmiştir.
 
@@ -213,8 +209,6 @@ Kabule göre de takipte ve bonoda davalı şirketin alacaklı olarak yer almamas
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ANTALYA 1. ASLİYE TİCARET MAHKEMESİ'nin 08/05/2023 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Bursa BAM 14. HD 2025/1077 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156921600)
 
 Davacı vekili, davalılardan ....
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Konya BAM 3. HD 2023/1204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902572800)
+
 Davalı ... vekili cevap dilekçesinde özet olarak; davaya konu ... plaka sayılı araç müvekkili şirket nezdinde ... tanzim ve ... vade tarihli ...
 
 …
@@ -41,6 +43,8 @@ Davalı vekilinin istinaf itirazının reddi ile davacı vekilinin istinaf başv
 
 ## İstanbul BAM 40. HD 2023/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913863200)
+
 Eldeki davada olduğu gibi, TBK'nın 54. maddesi kapsamında çalışma gücünün azalmasından doğan kayıp nedeniyle açılan davalarda, beden ve ruh tamlığı ihlallerinin, zarar görenin sanatına veya mesleğine yapmış olduğu etkinin ve bunun oranının gözetilmesi ile belirlenmesi gerekir. 2918 sayılı kanunun 90. maddesinde zorunlu mali sorumluluk sigortası kapsamındaki tazminatlar anılan kanunda öngörülen usul ve esaslara tabi olup ayrıca bu kanunda düzenlenmeyen hususlarda TBK'daki haksız fiillere ilişkin hükümlerin uygulanacağı öngörülmüştür. Bu maddedeki, maddi tazminatın genel şartlara göre hesaplanacağına ilişkin ibareler, Anayasa Mahkemesi’nin 17/7/2020 tarihli ve 2019/40 Esas, 2020/40 Karar sayılı kararı ile iptal edilmiştir.Davacı ...'ın meslekte kazanma gücü kaybı oranının belirlenmesi bakımından (somut olayda) kaza tarihi itibarıyla yargısal uygulamalarda uygulanması kabul edilen Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik yürürlükte olduğu gibi, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği de yürürlüktedir.
 Bu yönetmeliğin (Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği) "Dayanak" başlıklı 3. maddesinde; 5510 sayılı Kanunun 107. maddesi hükmüne dayanılarak hazırlandığı belirtilmiş; "Kapsam" başlıklı 2. maddesinin (1) nolu bendinde de yönetmeliğin, "5510 sayılı Kanunun 4. maddesinin birinci fıkrasının (a) ve (b) bentleri kapsamındaki sigortalıların iş kazası ile meslek hastalığı sonucu sürekli iş göremezlik hâllerinin meslekte kazanma gücünü ne oranda azaltacağına," ilişkin usul ve esasları kapsadığı belirtilmektedir.
 
@@ -55,6 +59,8 @@ Mahkemece, davacıların maluliyet durumunun tespitine yönelik olarak ATK 3. İ
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacılar vekilinin reddedilen maddi tazminata yönelik istinaf dilekçesi ile davalılar ... Sigorta AŞ, ... AŞ ve ... Şirketi vekillerinin davacılar ... ve ... için hükmedilen maddi tazminata yönelik istinaf dilekçelerinin HMK'nın 352/1-b maddesi uyarınca ayrı ayrı reddine, B-Davalılar ... Sigorta AŞ, ... AŞ ve ... Turizm Şirketi vekillerinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## Ankara BAM 26. HD 2023/944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973958000)
 
 Davacı vekili, 02/08/2016 tarihinde davalı ...’ün maliki, davalı ...’ün sürücüsü olup davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ... plakalı aracın davacının yolcu olarak bulunduğu ... plakalı araca çarpması sonucunda davacının hayati tehlike geçirecek şekilde ağır derecede yaralandığını, ilk tedavisinin Konya İli Selçuk Üniversitesi Tıp Fakültesi Hastanesi'nde yapıldıktan sonra tedavisine Çin Halk Cumhuriyeti'nde devam edildiğini, davacının hayat boyu bakıma muhtaç ve tekerlekli sandalyeye mahkum şekilde felç kalarak konuşma kabiliyetini yitirdiğini, kaza ile ilgili olarak ceza soruşturmasının devam ettiğini, trafik tespit tutanağı ve soruşturma aşamalarında alınan bilirkişi raporuna göre olayın oluşumunda davalı araç sürücüsünün tam kusurlu olduğunu, davacının sürekli ve kalıcı sakatlığı olduğunun belirlendiğini, tedavi, protez, medikal cihazlar, ilaç, yol, bakıcı vb maddi zararları oluştuğunu ve olmaya da devam edeceğini, davalı sigorta şirketinin tüm giderlerden sorumlu olduğunu, yapılan başvurudan sonuç alınamadığını, davacının hayat boyu bir daha iyileşemeyecek şekilde yatağa mahkum hale gelmesi nedeniyle içine kapandığını, yaşam sevincini
 yitirdiğini ve olumsuzlukların davacının hayatı boyunca devam edeceğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla dava tarihine kadar yapılan bakıcı, tedavi, protez, ambulans, ilaç, özel yemek, ulaşım, refakat vb giderleri için kısmi dava olarak 5.000,00 TL, dava tarihinden sonra oluşacak bakıcı, tedavi, protez, ambulans, ilaç, özel yemek, ulaşım, refakat vb giderler için belirsiz alacak davası olarak 1.000,00 TL’nin (davalı sigorta şirketi yönünden poliçe limit ve hükümleri ile sınırlı olmak üzere) her bir giderin yapıldığı tarihten işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline, 400.000,00 TL manevi tazminatın kaza tarihi olan 02.08.2016 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ...'den müştereken ve müteselsilen tahsiline karar verilmesini istemiş, yargılama sırasında 24.02.2020 tarihli dilekçe ile davalı sigorta şirketi ile yapılmış olan sulh protokolü uyarınca sigorta şirketinin poliçe nedeniyle sorumlu olduğu borç tutarı, asıl alacak, faizi ve yargılama giderini ödediğini, yapılan ödeme nedeniyle davalı sigorta şirketi yönünden davadan feragat edildiğini, sigorta poliçe limitini aşan maddi ve
@@ -77,6 +83,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddes
 
 ## İstanbul BAM 43. HD 2023/922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952964500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ",Dosyaya sunulan uzman görüşleri ve davacı vekilinin 07/05/2019 tarihli, davalı vekilinin 16/05/2019 tarihli dilekçelerinde bilirkişilerden cevaplanmasını istediği sorularda değerlendirilmek suretiyle, dava konusu doğum olayında hekim tarafından mesleki yükümlülüklerin yerine getirilip getirilmediği, hamilelik döneminde yapılması gerekli olan tüm test, tanı ve tedavilerin uygulanıp uygulanmadığı, aynı zamanda aydınlatma ve bilgilendirme yükümlülüğün yerine getirilip getirilmediği, down sendorum olarak gerçekleşen doğumda veya doğumun önlenememesinde hekimin ihmal ya da özen eksikliği olup olmadığı ve davacıların uğradığı maddi zararın tespiti noktasında 1 sağlık hukuku uzmanı, 1 kadın doğum uzmanı, 1 tıbbi genetik uzmanı bilirkişisinden rapor aldırılmasına karar verilmiş olup, sunulan 16/07/2019 tarihli raporda özetle;
 DOWN Sendromunun genetik bir farklılık, bir kromozom anomalisi olduğunu, sıradan bir insan vücudunda bulunan kromozom sayısı 46 iken Down sendromlu bireylerde bu sayı üç adet 21. kromozom olması nedeniyle 47 olduğunu, Down sendromu tedavi edilmesi gereken bir hastalık değil, genetik bir farklılık olduğunu, tarama testleri 2 li test, 3 lü test, 4 lü test, NIFTY, üst düzey ultrasonografiden, tanı testleri amniyosentez ve kordosentez ile DOWN sendromunun teşhisi %99 olarak koymak mümkün olmakta olup, tarama testleri ile yaşa bağlı riskleri ile birlikte değerlendirilip yüksek risk görülürse hekim ileri tarama testleri amniyosentez ve kordosentez önerilebileceğini, gebeliğe ve bebeğe invazıf müdahale gerektiren (gebelik sıvısı ve kordon) aspirasyonun belli riskler (düşük yapma gibi) taşıyan operasyonlar olduğu için tarama testlerinde şüphe varsa yapılması gerektiğini, bu tanı testleri ile tanı konulursa gebelik sonlandırılması 24. haftaya kadar yapılabileceğini, (bu haftadan sonra tüzük ayarında bir düzenlemede süreye bakılmadan rahim tahliyesinin mümkün olması insan hayatına son verme kararı için dayanak olup olmayacağı, bu heyetin yetki alanında olmadığını), Eğitim ve Üniversite
 hastanelerinde ileri haftalarda rahim tahliyesi için sağlık heyet kararı aranması gerektiğini, hastanelerde gebelik takibine ait hazırlanmış standart bir onam formu olmadığını, bu yönde yeni yeni çalışmalar yapıldığını, davacının yapılan ikili tarama testi sonucu 1:8040 olarak tespit edilen test sonucunun cutf off değerinin (1/250) altında olması Down Sendromlu doğma ihtimalinin düşük olduğu, üçlü tarama testi sonucunun 1:1150 olarak tespit edilen sonucun test sonucunun cutf off değerinin down sendromlu bebek doğurma ihtimalinin düşük olduğu, annenin yaşının 25 olduğu, tarama testlerinin yapıldığı tarihten sonra başkaca hekimlere hastanın muayene olduğu, sigortalı hekime atfı kabil kusur olmadığı mütaala edilmiş olup, sigortalıya yüklenen kusur bulunmadığından davanın reddine" karar verilmiştir.
@@ -90,6 +98,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacılar vekilinin istinaf başvurus
 
 ## İzmir BAM 11. HD 2023/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904996800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, ... aleyhine açılan dava tefrik edilerek mahkemenin 2017/1392 Esasına kaydedildiği ve bu esas üzerinden yapılan yargılamda hizmet kusuru sebebiyle yargı yolu idari yargı yolu olduğundan davanın usulden reddine karar verildiği, ... yönünden davadan feragat edildiği, kaza nedeniyle davacının oranı olay tarihindeki yaşına göre % 68 rapor tarihindeki yaşına göre % 69 oranında sürekli 6 ay süre ilegeçici iş gücü kaybına uğradığı, kazanın oluşumunda davacının % 60 oranında asli davalı sürücüsü ...'ın ile yolun yapımından ve bakımından sorumlu ...'nün % 20 oranında ayrı ayrı tali kusurlu olduğu, davacının yaralanması sebebiyle ve sigortalı araç sürücüsünün % 20 kusuruna göre 1.624,99-TL geçici iş gücü kaybı 87.589,38-TL kalıcı iş gücü kaybı 1.662,82-TL bakıcı gideri 4.100,00-TL sağlık gideri zararının oluştuğu, davacı lehine 35.000,00-TL manevi tazminatın takdir edilmesi gerektiği, belirtilerek; davanın davalı ... yönünden feragat nedeniyle reddine, diğer davalılar yönünden kısmen kabulüne fazlaya ilişkin talebin reddine, karar verilmiştir.
 
 …
@@ -102,6 +112,8 @@ Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yöneli
 İzmir 5.Asliye Ticaret Mahkemesinin 26.12.2019 tarih 2017/481 E. - 2019/1340 K. sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2023/822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891559700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının efor kaybı tazminatı ve sürekli iş görmezlik tazminat talebinin reddine, 1.566,16TL geçici iş görmezlik; 1.566,16TL bakıcı giderinin tazminatının davalılardan alınarak davacıya verilmesine, davalı Sigorta şirketi için temerrüt tarihi olan 13/05/2014 tarihinden itibaren, diğer davalı ... için kaza tarihinden itibaren yasal faiz uygulanmasına, fazlaya ilişkin istemin reddine, 1.500,00TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiz ile birlikte davalı ...'dan alınarak davacıya verilmesine, fazlaya ilişkin manevi tazminatın reddine karar verilmiştir.
 
@@ -118,6 +130,8 @@ Dava, trafik kazası nedeniyle talep edilen maddi ve manevi tazminat davasıdır
 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918986800)
 
 Dava; tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -136,6 +150,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı, davalı ... Sigorta A.Ş. 
 
 ## Ankara BAM 26. HD 2023/137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882230500)
+
 Davacı, dava dilekçesinde 11.04.2012 tarihinde yolcu olarak bulunduğu davalılardan ... Sigorta Aracılık İşlemlerine Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı, ...’a ait ...’ın sevk ve idaresindeki ... plakalı araca ...’e ait ...’in sevk ve idaresindeki ... Şti 'ne kasko sigorta poliçesi, ...’a zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın çarpması sonucu sağ kolunda pekçok kırık oluştuğunu, halen 11 adet vida bulunduğunu, kaza tarihinde özel bir şirkette hizmet sözleşmesi ile çalışırken 18.09.2020 tarihinde işten ayrıldığını, davalı ... hakkındaki Ankara 4.
 
 …
@@ -151,6 +167,8 @@ Dava, trafik kazasında yaralanmadan kaynaklanan sürekli ve geçici iş görmez
 Hükme esas alınan genel cerrahi ve adli tıp uzmanı bilirkişiden alınan 23.11.2018 tarihli kök ve 02.05.2019 tarihli ek bilirkişi raporunda davacının Ankara Özel Turgut Özal Üniversitesi Araştırma Uygulama Hastanesinde sekiz gün, Özel Sıla Fizik Tedavi Merkezinde otuzyedi gün tedavi olduğu, bu sürelere ilişkin refakatçi giderinin 1.053,00-TL, ulaşım giderinin 7.668,00-TL, ameliyat sonrası pansuman, ilaç farkı, katkı payı ve diğer malzemeler nedeniyle SGK’ca karşılanmayan tedavi giderinin 4.840,00-TL olduğu belirlenmiş ise de davacı vekili anılan raporlara itiraz ederek Genelkurmay Başkanlığı Türk Silahlı Kuvvetleri Rehabilitasyon Merkezinde gördüğü 28 günlük fizik tedavi süresince yapılan giderlerinin hesaplanmadığını bu konuda ek rapor alınmasını talep etmiş olmasına rağmen davacının bu yöndeki itirazlarının değerlendirilmediği anlaşılmaktadır. Bu durumda mahkemece davacının Genelkurmay Başkanlığı Türk Silahlı Kuvvetleri Rehabilitasyon Merkezinde gördüğü 28 günlük fizik tedavi süresince yaptığı giderler yönünden ek rapor alınarak sonucuna göre karar verilmesi gerekirken, eksik incelemeye dayalı yazılı olduğu gibi hüküm tesisi doğru görülmemiştir.
 
 ## İzmir BAM 11. HD 2023/15 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847127500)
 
 Davalı ... vekili, davacının KTK'nın m.98'e göre öncelikle sigorta şirketine başvurarak dava açması gerektiğini, davanın dava şartı yokluğu nedeniyle usulden reddi gerektiğini, kazanın meydana gelmesinde müvekkilinin kusursuz olduğunu, beton pompa aracının müvekkilinin sevk ve idaresinde bulunmasına rağmen eski model olması nedeniyle kullanmak istemediğini ancak kullanmak zorunda bırakıldığını, dik rampadan aşağıya doğru kontrollü bir şekilde inmekte iken fren şişmesi nedeniyle aracın freninin tutmadığını ve kazanın meydana geldiğini, ceza dosyasında alınan raporu kabul etmediklerini, SGK tarafından ödenecek tedavi giderlerinin müvekkilinden istenemeyeceğini, zararı görenin zararının ve zarar verenin kusurunun ispatlanması gerektiğini, talep edilen manevi tazminatın fahiş olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 

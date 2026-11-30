@@ -54,7 +54,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786110200)
 
-Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 2015 doğumlu Asel Ayan'ın ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4 üncü maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
+Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 2015 doğumlu ...'ın ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4 üncü maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2022/5854 K.
 
@@ -102,7 +102,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774490200)
 
-Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 2018 Doğumlu Nazlı Su Küçük yararına takdir edilen iştirak nafakası çoktur. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
+Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 2018 Doğumlu ... yararına takdir edilen iştirak nafakası çoktur. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2022/4666 K.
 
@@ -336,7 +336,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626623000)
 
-Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 2006 doğumlu Zehra Sude Başdağ yararına takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
+Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 2006 doğumlu ... yararına takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2020/5628 K.
 
@@ -445,7 +445,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545613800)
 
-Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 12.09.2007 doğumlu Lea Levi'ye hükmedilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre ortak çocuk 12.09.2007 doğumlu ...'ye hükmedilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanunu'nun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
 ## Yargıtay 2. HD 2019/9999 K.
 

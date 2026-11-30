@@ -77,6 +77,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Adana BAM 9. HD 2026/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203714200)
+
 Davalı vekili, davacı, dilekçesinde müvekkil ile aralarında faize para alışverişinden dolayı müvekkilden birden fazla borç senedi aldığını beyan etmiş ise de bu durum gerçeği yansıtmadığını, müvekkilinin davalıdan almış olduğu borca karşılık alacağını tahsil edebilmek amacıyla icra takibinde bulunmuş ve akabinde icra dairesi tarafından ödeme emri düzenlendiğini, müvekkil hiç bir zaman vermiş olduğu borç para için faiz talep etmediğini, HMK madde 200 "Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin yapıldıkları zamanki, miktar veya değerleri ikibinbeş yüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 
 …
@@ -183,6 +185,8 @@ Esas hüküm yönünden yapılan değerlendirmede; istinaf talebinde bulunan dav
 "davacının 2008 yılında paranoid bozukluğu olduğu, bir süre etken maddeli ilaç kullandığı, 2013 yılandan itibaren psikiyatrik muayene tanısının tıbbi kayıtlarda görülmediği, kişinin aktif psikiyatrik tanısı ve kendi yakınması olmaması, yakınlarının verdiği beyanlar üzerine akıl noksanlığı hali hazır muayenede temerküs etmediği, bununla birlikte kişinin savurganlığı, kendisini ve yakınlarını sürekli maddi ve manevi sıkıntı içine sokabileceği anlaşıldığından vasi atanmasının uygun olduğu" şeklinde kanaat bildirildiği, senedin 2018 tarihinde düzenlendiği, davacı da akıl hastalığı tespit edilmediği, savurganlık dolayısıyla vasi atanmasının uygun olduğu, bu sebeple yargılama aşamasında ileri sürülmeyen ve istinaf aşamasında da ispatlanamayan iddiaya itibar edilmemiş, davacı vekilinin yerinde bulunmayan istinaf talebinin esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Sakarya BAM 7. HD 2026/694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205764200)
 
 Davalı vekili cevap dilekçesinde özetle; davalının davacı taraftan bulunan alacağının tahsili amacıyla Kocaeli 8. İcra Dairesinin 2021/51449 Esas sayılı dosyasında borçlu ... hakkında girişilen bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığını ve sonrasında borçlu tarafından borca itiraz edildiğini, Kocaeli 2.
 

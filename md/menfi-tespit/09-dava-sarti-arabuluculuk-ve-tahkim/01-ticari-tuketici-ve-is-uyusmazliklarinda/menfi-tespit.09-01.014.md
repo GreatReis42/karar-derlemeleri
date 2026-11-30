@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2023/3830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977849400)
+
 Bu nedenle iş bu davanın 6102 Sayılı TTK'nun 01/01/2019 tarihinde yürürlüğe giren 5/A maddesinin 1.fıkrasına aykırı olarak arabuluculuk kurumuna başvuru yapılmadan açılmış olması nedeniyle..." gerekçeleriyle dava şartı yokluğundan reddine karar verilmiştir. Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur. Davalı vekil istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; davanın 21.09.2023 tarihinde açıldığını, dava dilekçesi ve tensip zaptı 25.09.2023 tarihinde davalı müvekkili şirkete E-tebliğ edildiğini, UYAP üzerinden 27.09.2023 tarihinde davalı müvekkili şirkete ait vekaletnamenin dosyaya sunulduğunu, mahkemece 02.10.2023 tarihinde karar verildiği halde müvekkili lehine vekalet ücretine hükmedilmediğini, tavzih taleplerinin de reddine karar verildiğini ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir. Dava, kaçak elektrik tahakkuku nedeniyle menfi tespit talebine ilişkindir. İstinafa gelen uyuşmazlık ise, dava şartı yokluğundan davanın reddine karar verilmesi halinde vekalet ücretine hükmedilip hükmedilmeyeceği noktasındadır.
 7155 sayılı Yasanın 20. maddesi ile 6100 sayılı TTK'na eklenen 5/A maddesinde; konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkındaki ticari davalarda, dava açılmadan önce arabulucuya başvurulması dava şartı olarak düzenmiştir. HMK'nın 114. Maddesinde belirtilen dava şartları, öğretide üç ana başlık altında incelenmektedir: 1- Mahkemeye ilişkin dava şartları (mahkemenin görevli olması, yargı yolunun caiz olması vb.); 2-Tarafa ilişkin dava şartları (tarafların taraf ve dava ehliyetinin, dava takip yetkisinin bulunması); 3-Davanın konusuna ilişkin dava şartları (davayı açmakta hukuki yararın bulunması, tasarrufun iptali davasında aciz belgesinin alınmış olması, davanın derdest olmaması vb) (Pekcanıtez Usul, C:II, s. 927-950) Bu ayrıma göre, zorunlu arabuluculuğa başvurulmuş olması, davanın konusuna ilişkin dava şartlarındandır. Dava şartlarının hangi sırayla inceleneceğine dair kanunda açık bir hüküm bulunmamakla birlikte bu konuda, usul ekonomisi gibi, yargılama hukukuna hakim olan ilkeler yanında, dava şartının niteliğinin de dikkate alınması gerektiği açıktır.
 
@@ -31,6 +33,8 @@ Mahkemece dava dilekçesi ile tensip zaptı, 08.12.2023 tarihli duruşma günüy
 
 ## İstanbul BAM 3. HD 2023/3696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983005500)
+
 E. sayılı takip dosyasına konu fatura borçlarını süresinde ödemediğini ,davacının fatura borçlarını süresi içinde ödememesi, ihtar yapıldığı halde ödememesi nedeniyle müvekkili şirket tarafından ve haklı olarak Yönetmelik hükmünün 15 maddesi uyarınca sözleşmenin feshedildiğini, Sözleşmenin feshine sebep olan hususun davacının zamanında ve ihtara rağmen fatura borçlarını ödememesi olup, bu şekilde yapılan feshin haklı bir fesih olduğu, taraflarca imzalanan 05.12.2014 tarihli Elektrik Enerjisi Sözleşmesinin 12 maddesinin haklı sebeple sözleşmenin feshi durumunda, sözleşmenin feshine sebep olan kusurlu tarafın diğer tarafa ödeme yapması gerektiğini belirttiğini, bu madde uyarınca müvekkili şirketin taahhüt çıkış bedeli ifadeli, 26.05.2017 son ödeme tarihli ve 84.531,00 TL.bedelli faturayı kestiğini , müvekkili kurum kayıtları üzerinde bilirkişi incelemesi yapılması taleplerinin Mahkemece yerine getirmediğini, ayrıca davacının aynı tesisatta farklı tedarik şirketi ile abonelik sözleşmesi düzenleyerek elektrik tüketmeye başladığını, davacı şirketin farklı tedarik şirketi ile anlaşarak elektrik tüketmesi üzerine de müvekkil ile olan anlaşmasına aykırı davranmış olup bu aykırılıktan
 dolayı da davacının sorumlu olduğu, davacı şirketin dava konusu tesisata ilişkin olarak başka bir tedarik şirketi ile abonelik sözleşmesi düzenleyip düzenlemediği, düzenledi ise bu tedarik şirketi hakkında tüm bilgilerin araştırılması talebini Mahkemenin kabul etmediğini, davacının başka bir tedarik şirketi ile abonelik sözleşmesi yaparak elektrik tüketmesi nedeniyle müvekkili şirketin ihtarının gerektiğinin aranmasının doğruluk ve dürüstlük kuralı ile bağdaşmadığı, bu durumun eylemsel olarak sözleşmenin davacı tarafından da feshedildiği anlamına geldiğini ,bu sebeplerle kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , menfi tesbit talebine ilişkindir. Davanın dayanağı olan İstanbul Anadolu ... İcra Müdürlüğünün ...
 
@@ -39,12 +43,16 @@ Esas sayılı dosyasıyla talep edilen takip konusu alacak ve 26/05/2017 son öd
 
 ## İstanbul BAM 3. HD 2023/2494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936022800)
+
 Maddesinde ;" tespit davası yoluyla, mahkemeden bir hakkın veya hukuki ilişki- nin varlığının ya da yokluğunun yahut bir belgenin sahte olup olmadığının belirlenmesi talep edilebilir." 2004 sayılı İİK’nun 72. maddesinde “ Borçlu icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir.” denilmiştir.TTK’nın 5/A maddesi “Bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari da- valardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.” hükümlerini içermektedir. 05/04/2023 tarih 32154 sayılı Resmi Gazete'de yayınlanan Orman kanunu ve bazı kanunlarda değişiklik yapılmasına dair 7442 sayılı Kanunun 31.maddesinde "6102 sayılı kanunun 5/A maddesinin 1.fıkrasında yer alan "paranın ödenmesi, alacak ve tazminat talepleri hakkında " ibaresi "para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında " şeklinde değiştirilmiş, Aynı yasanın geçici 1.maddesinde "bu maddeyi ihdas eden kanunla 6102 sayılı kanunun 5/A maddesinin 1. fıkrası ve 7036 sayılı kanunun 3.
 
 Maddesinin 1. fıkrasına eklenen menfi tespit ve istirdat davaları hakkındaki hüküm 01/09/2023 tarihinde ve sonrasında açılacak davalar hakkında uygulanır" denilmiştir.Netice itibariyle, eldeki davanın açıldığı tarih itibariyle menfi tespit davalarının zorunlu arabuluculuğa tabi olduğuna dair yasal bir düzenleme de bulunmadığından TTK 5/A maddesi kapsamında yer alan arabuluculuğa ilişkin dava şartı aranmayacaktır.Esas yönden;Somut olayda, davalı şirket görevlileri tarafından 21.01.2019 tarihlinde yapılan kontrolde 1 adet 12,5 kW gücünde kompresörün, 1 adet 12,5 kW gücünde pres makinası ve 1 adet 2,2 kW gücünde kurutma amaçlı fanın sayaç harici kaçak (gizli) hatla kullanıldığını tespit ederek tutanak düzenlendiği, kaçak hatta bağlı olan cihazların toplam kurulu gücünün 27,2 kW olduğu, sözü edilen cihazların kofreden sayaç harici bağlanmak suretiyle tüketimleri kaydedilmeden çalıştırıldığını tespit edildiği, tutanağa istinaden davacı adına 25.07.2018 - 21.01.2019 tarihleri arası kaçak hat nedeniyle 2x90-180 gün karşılığı 180 gün x 27,2 kW x (2x7) h/gün - 68.544kWh tüketim için kaçak tahakkuku yapıldığı ve 180 gün için ek tahakkuk bedeli de 31.814,66 TL.
 Hesaplandığı anlaşılmaktadır.Tutanak tarihi olan 21.01.2019 tarihinde yürürlükte bulunan 30.05.2018 tarih 30436 sayılı Resmi Gazetede yayımlanmış olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğine göre değerlendirme ve kaçak elektrik bedeli hesabı yapılması gerektiği kuşkusuzdur.Mahkemece hükme esas alınan bilirkişi raporu incelendiğinde ise tutanak tarihinde geçerli Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin kaçak kullanım ile ilgili 26. vd maddelerinin uygulandığı görülmektedir.Tutanak tarihinde yürürlükte olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğine göre kaçak kullanım ve hesaplama yöntemleri ise 42.
 
 ## İstanbul BAM 12. HD 2023/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972909400)
 
 …
 
@@ -75,6 +83,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/1618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975372200)
+
 Bakırköy Cumhuriyet Başsavcılığı’nın 2019/70109 sayılı ve 27.09.2019 tarihli yazısına istinaden işlemsiz olarak iade edildiğini, çek bedeli hesapta bloke olduğunu, bu sebeplerle yerel mahkemece verilen kararın usul ve yasaya aykırı olduğunu belirterek ilk derece mahkemesi kararının kaldırılmasına karar verilmesini talep etmiştir. Gerekçe ve Sonuç:Dava çek istirdadı ve terditli olarak bedelleri ödenmiş ise bedellerinin tahsili istemine ilişkindir. Davacı vekili dava dilekçesinde , davacı şirkette gerçekleşen hırsızlık sonucu kasa içerisinde bulunan 65 adet çek ve yine boş çek yapraklarının çalındığını, davalının dava konusu 7 adet çekin meşru hamil ve alacaklı sıfatının bulunmadığını, öncelikle çeklerin davacıya ait olduğunun tespiti ve çeklerin istirdadı ile terditli olarak çek bedelleri ödenmiş ise tahsilini talep etmiştir. Görüldüğü üzere davacının terditli olarak açtığı davada öncelikli talebi çeklerin istirdadına ilişkindir. Terditli davalarda tek bir dava söz konusu olup, yargılama sonunda tek bir hüküm kurulur. Öncelikli talep değerlendirilmeden terditli talep hakkında karar verilemez.
 Mahkemece "dava konusunun dilekçede betimlenen bir kısım çeklerin davacıya iadesi ve çek bedellerinin istirdadı istemine yönelik, konusu bakımından bir miktar paranın ödenmesine ve para alacağına ilişkin olup bu bakımından işbu davada zorunlu arabuluculuk dava şartı mevcut olmakla birlikte davacı yanın davadan önce arabuluculuk yoluna başvurmadığı " gerekçesi ile dava şartı yokluğundan davanın reddine karar verilmiştir. Uyuşmazlık; çek istirdadı davasında arabulucuk dava şartının uygulanıp uygulanamayacağının tespitine ilişkindir.Dava tarihinde yürürlükte bulunan 7155 Sayılı Kanun'un 20. maddesiyle değişik 6102 Sayılı TTK 5/A maddesinde, ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olduğu düzenlenmiştir.
 
@@ -84,6 +94,8 @@ Hukuk Dairesi, 2019/3048 - 2020/1093) Bu açıklamalara göre , eldeki davada ye
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜ ile;2-İstanbul 16. Asliye Ticaret Mahkemesi'nin 06/02/2020 tarih, 2020/45 E. 2020/55 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-4-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044701700)
 
 Hukuk güvenliğinin, normların öngörülebilir olmasını, bireylerin tüm eylem ve işlemlerinde devlete güven duyabilmesini, devletin de yasal düzenlemelerde bu güven duygusunu zedeleyici yöntemlerden kaçınmasını gerekli kılacağını, Hukuk Devleti'nin unsurlarının doktrinde de belirlenmiş olup, bunlardan konuyla ilgili iki tanesinin 'Hukuki Güvenlik' ve “'Belirlilik' ilkeleri olduğunu, bireyin devlete güven duymasının, ancak hukuki güvenliğin sağlandığı bir hukuk devleti düzeninde mümkün olabileceğini, anayasada öngörülen hak ve hürriyetlerin kullanılması ve insan haklarının insan hayatına egemen kılması için devletin, bireylerin hukuka olan inançlarını ve güvenlerini korumakla yükümlü olduğunu, AYM'nin hukuki belirlilik ilkesini, yasal düzenlemelerin herhangi bir duraksamaya ve kuşkuya yer vermeyecek şekilde açık, net, anlaşılır ve uygulanabilir olması şeklinde tanımlayarak, bu sayede kişilerin kendisine düşen yükümlülükleri, kanundan doğacak sonuçları öngörüp, davranışlarını buna göre düzenleyebilme imkanına kavuşmasının hukuk devletinin temel ilkelerinden olduğuna karar verdiğini, Nitekim;
 Türk Ticaret Kanunun “Dava şartı olarak arabuluculuk” başlıklı 5/A maddesinin(Ek:6/12/2018-7155/20 md.), “(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, (2) Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır.
@@ -97,6 +109,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## Sakarya BAM 7. HD 2023/1300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936559500)
+
 Davalı vekili cevap dilekçesinde özetle; takibe konu çekin davalı tarafından ciro yolu ile çekin hamili olduğunu, davacının cirosundan sonra ise başka borçluların cirosunun bulunduğunu, davanın reddine, davacının %20'den az olmamak kaydıyla inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -108,6 +122,8 @@ Dava; menfi tespit istemine ilişkindir.
 Kamu düzeni yönünden re'sen yapılan incelemede ise,dava tarihi itibariyle yürürlükteki mevzuat hükümleri uyarınca; bir ticari davanın açılmasından önce arabulucuya başvurulmuş olmasının dava şartı olabilmesi için, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talebi şeklinde olması gereklidir. Bu nitelikte bir talep içermeyen menfi tespit davasını açmak isteyen kişinin önce arabulucuya başvurması (7445 S.Yasanın 31.maddesi ile menfi tespit davaları da zorunlu arabuluculuk kapsamına alınmış ise de, bu düzenlemenin aynı yasanın 43.maddesi uyarınca 01.09.2023 tarihinde yürürlüğe girecek olmasına ve dava tarihi olan 08.11.2022 itibariyle menfi tespit davaları zorunlu arabuluculuk kapsamında olmamasına göre) zorunlu değildir. Davacı tarafça arabuluculuğa başvurulmaksızın dava açılabilecekken, arabuluculuğa başvurulmuş olduğu anlaşılmakla, mahkemece sarf edilen 1.560,00-TL arabuluculuk ücretinin davacı tarafa yüklenmesi gerekirken, bu hususta karar verilmemesi doğru görülmemiştir.
 
 ## İzmir BAM 17. HD 2023/1202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924886400)
 
 Davalı ... vekili sunduğu cevap dilekçesinde özetle; davacı iddialarını kabul etmediklerini, dava şartı yokluğunda davanın reddi gerektiğini, davalı ile davacı arasında alacak borç ilişkisi bulunmadığını, basit husumet yokluğundan davanın reddi gerekeceğini, ... 'un ne hamil ne ciranta olduğunu, senet dolayısı ile davalıya dava ikame edilmesinin yersiz ve hukuki yarardan yoksun bulunduğunu bildirmiş ve husumetten davanın reddine karar verilmesini savunmuştur.
 
@@ -135,12 +151,16 @@ Her ne kadar 6102 sayılı TTK nın 7445 sayılı kanunun 31. Maddesi ile deği�
 
 ## Gaziantep BAM 11. HD 2023/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960672900)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 Mahkemece; "...nitelik itibariyle taraflar arasındaki uyuşmazlığın bir miktar para yönünden davacının davalıya borçlu olup olmadığına dair bulunması nedeniyle arabuluculuk dava şartına tabi olduğu, davacının arabulucuya başvuru yaptığına dair herhangi bir kayıt veya belgenin olmadığı gerekçesiyle davanın usulden reddine" karar verilmiş olup, davacı tarafın kararı istinaf etmesi üzerine dosya Dairemize gelmiş, Dairemizin 2019/1200 Esas, 2021/454 Karar sayılı 17/03/2021 tarihli ilamı ile; "... 19.12.2018 tarihli Resmi Gazete'de yayımlanan ve 01.01.2019 tarihinde yürürlüğe giren 7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı Türk Ticaret Kanunu’na 5/A maddesi eklenmiştir. Anılan maddeye göre; "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. (2) Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir.” denilmiştir.
 Görüldüğü üzere, 6102 sayılı TTK’ye eklenen 5/A maddesinde, Kanun’un 4. maddesinde ve diğer kanunlarda belirtilen konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri olan ticari davalarda, arabuluculuk dava şartı olarak belirlenmiş olup Yargıtay 19. Hukuk Dairesi'nin 2020/85 Esas, 2020/454 Karar sayılı "Bölge Adliye Mahkemeleri Hukuk Dairelerinin Kesin Nitelikteki Kararları Arasındaki Uyuşmazlığın Giderilmesine Yönelik Karar"ında da belirtildiği üzere menfi tespit davalarında dava açılmadan önce arabuluculuğa gidilmesi zorunlu değildir. Bu nedenle mahkemece dava şartlarının mevcut olduğu kabul edilerek işin esasına girilip oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından davacı vekilinin istinaf başvurusunun kabulüne" karar verilmiştir.
 
 ## Bursa BAM 5. HD 2023/1017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933959300)
 
 İlk derece mahkemesince yapılan yargılama sonucunda, dava konusu çek bedeli ödenmiş olmakla davanın istirdat davasına dönüştüğü, çekin bankaya ibraz edildiğinde keşide yeri bulunmaması nedeniyle herhangi bir işlem yapılmadığı şeklinde çek arkasına banka tarafından şerh düşüldüğü, sonrasında dava konusu olan çekin icra takibine konu edildiğinde keşide yerinin Bursa olarak yazıldığı tespit edilmişse de üzerinde keşideciye ait bir parafın da mevcut olmadığı, dolayısıyla çekin geçersiz olduğu, senet metninden anlaşılabilen eksikliğin herkese karşı ileri sürülebileceği gerekçesiyle davanın kabulüne, 20.569,07.- TL'nin davalıdan istirdatına ve %20 kötü niyet tazminatına karar verilmiştir.
 

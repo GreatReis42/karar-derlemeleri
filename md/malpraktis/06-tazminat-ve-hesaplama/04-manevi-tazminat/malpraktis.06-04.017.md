@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Antalya BAM 14. HD 2025/576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170147100)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... sevk ve idaresindeki ... plaka sayılı araç ile davacıya ait ... plakalı aracın çarpışması sonucu oluşan trafik kazası neticesinde yaralanan müvekkilinin maddi ve manevi olarak zarara uğradığını, trafik kazasında müvekkilinin herhangi bir kusurunun bulunmadığını, davalı araç sürücüsü ...'ın tam kusurlu olduğunun trafik kaza tespit tutanağı ile tespit edildiğini, olayla ilgili olarak Antalya Cumhuriyet Başsavcılığı ... soruşturma numaralı dosya ile davalı ... hakkında soruşturma başlatıldığını ve incelemenin devam ettiğini, müvekkilinin kaza sebebi ile malul kaldığını, eskisi gibi hareket edemediğini ve çalışamadığını, davalılara ait aracın kaza esnasında ... poliçe numarası ile davalı sigorta şirketi tarafından ZMMS'si kapsamında olduğunu, kaza sonrası başvuru yapıldığını ancak herhangi bir ödeme yapılmadığını, müvekkilinin ...
 
 …
@@ -38,6 +40,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜYLE; yeniden yargılama yapılmas
 
 ## Antalya BAM 13. HD 2025/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164196400)
+
 Davacı vekili dava dilekçesinde özetle; 12/10/2017 tarihinde, davalı ...
 
 …
@@ -50,6 +54,8 @@ Somut olayda, olay tarihi, tarafların sosyal ve ekonomik durumları, davalını
 
 ## Denizli BAM 4. HD 2025/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126043800)
+
 Davalı .... vekili cevap dilekçesinde özetle; davacı tarafın 19.08.2014 tarihinde, .... plakalı aracın karıştığı iddia edilen, kaza sonucu davacının yaralanmış olması sebebi ile, maddi tazminat talepli bu davayı açtığını, kazaya karışan ....
 
 …
@@ -61,6 +67,8 @@ Davacı yaya ....... 19/08/2014 tarihli kaza nedeniyle sürekli ve geçici işg�
 Dosyadaki belgelere, kararın dayandığı delillerle gerektirici nedenlere göre ve özellikle, kabul edilen tarafların kusur oranlarına göre hükmedilen manevi tazminat miktarının fahiş olarak kabul edilebilecek miktarda olmamasına, emekli olan davacının geçici işgöremezlik süresi içerisinde gelir kaybı olmadığından geçici işgöremezlik talebinin reddinde usul ve yasaya aykırı bir durum bulunmamasına, davalı sigorta şirketinin SGK tarafından karşılanmayan tedavi giderlerinden sorumluluğunun bulunmasına göre taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi uyarınca ayrı ayrı esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Antalya BAM 13. HD 2025/441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144289100)
 
 Davacılar vekili dava dilekçesinde özetle; 02/09/2015 tarihinde ihbar olunan ... 'in sevk ve idaresindeki ve davalı ... Ticaret A.Ş.'nin maliki bulunduğu ve diğer davalı ...
 
@@ -78,6 +86,8 @@ Antalya 2. Asliye Ticaret Mahkemesinin 08/11/2021 tarihli ve ... Esas, ... Karar
 
 ## Adana BAM 3. HD 2025/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117013400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacı ...'ün maddi tazminat talepli davasının kabulü ile; 4.163,40 TL geçici iş göremezlik tazminatı ve 325.386,60 TL kalıcı iş göremezlik tazminatı olmak üzere toplam 330.000,00 TL alacağın 16/06/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, davacı ...'ün maddi tazminat talepli davasının reddine karar verilmiştir.
 
 …
@@ -91,6 +101,8 @@ Adana 1. Asliye Ticaret Mahkemesinin 22.10.2024 tarih ve 2021/181 Esas, 2024/800
 
 ## Konya BAM 3. HD 2025/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118345000)
+
 Davalı ........... vekilinin cevap dilekçesinde özet olarak; 30.09.2022 tarihinde sürücü ...........'in sevk ve idaresindeki ........... plakalı kamyoneti ile ........... Caddesinden ...........
 
 …
@@ -98,6 +110,8 @@ Davalı ........... vekilinin cevap dilekçesinde özet olarak; 30.09.2022 tarih
 Dava, trafik kazasından kaynaklı, sürekli, geçici iş göremezlik tazminatı, bakıcı gideri, tedavi gideri ile araç değer kaybı ve manevi tazminat isteklerine ilişkindir. Mahkemece yazılı gerekçe ile davanın kısmen kabulüne dair verilen karara karşı davalılarca aşağıdaki sebeplerle istinaf başvurusunda bulunulmuştur.
 
 ## Samsun BAM 3. HD 2025/131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125199300)
 
 Davalı ... vekilinin cevap dilekçesinde özetle: .... isimli hastanın mirasçıları tarafından manevi tazminat talebiyle açılan Samsun 2. Asliye Hukuk Mahkemesi'nin ....
 
@@ -112,6 +126,8 @@ Karar sayılı kararı ile kesinleştiği, aynı olaya ilişkin olarak farklı t
 
 ## Konya BAM 3. HD 2025/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118023200)
+
 Davacı vekilinin sunmuş olduğu dava dilekçesinde özetle; ......... idaresinde bulunan ......... plaka sayılı aracı ile ......... caddesini takiben .........
 
 …
@@ -123,6 +139,8 @@ Davalı .........
 Somut olayda; davacılar ......... ve .........'ın, gerek kaza tespit tutanağında yaralandıklarının belirtilmesi gerekse kaza sonrası hastaneye yaptıkları başvuru sonucunda basit tıbbi müdahale ile giderilebilir şekilde tedavi gördükleri anlaşılmasıyla herhangi bir geçici ve sürekli maluliyet durumları oluşmasa da basit şekilde yaralandıkları sabit olmakla, yaralanma durumlarına, manevi tazminat kriterleri, olayın meydana geliş şeklinin davacı üzerindeki etkisi, zararın ağırlığı, tarafların sosyal ve ekonomik durumları, kazanın tarihindeki paranın alım gücü göz önünde bulundurulduğunda davacılar ......... ve ......... için istemlerinin de fazla olmadığı görülmekle, tam kabul yapılarak manevi tazminat istemlerinin kabulüne karar verilmesi yerine, yasaya uygun olmayan biçimde rapor alınmadığı gerekçesiyle istemlerinin reddine karar verilmesinde isabet bulunmadığından, bu davacıların bu hususa yönelik itirazlarının da kabulü ile kararın kaldırılarak gönderilmesi gerekmiştir.
 
 ## Konya BAM 3. HD 2024/2613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100368900)
 
 Davacı vekili dava dilekçesinde özetle;
 11/07/2015 tarihinde davalı ..... idaresindeki ..... plakalı araç ile sola dönülmez işareti bulunan yoldan tersten gelerek "U" dönüşü yasak olan yerden sola dönmek istediği sırada orta şeritte seyir halinde olan ve müvekkili ...'ın yolcu olarak içerisinde bulunduğu .... plakalı araca çarpması sonucu yaralanmalı ve maddi hasarlı bir kazanın meydana geldiğini, kaza sonucunda müvekkili ...'ın basit tıbbi müdahale ile giderilemez şekilde yaralandığını, yüzünde sabit bir iz kaldığını, 17 yaşındaki müvekkilinin yüzündeki bu sabit iz ile yaşamak zorunda kaldığını, sosyal hayatının tümüyle değiştiğini, manevi yıkım yaşaması nedeniyle müvekkili ... hakkında şimdilik 20.000,00-TL manevi tazminata hükmedilmesini, yine müvekkilinin anne babasının da bu tedavi süreci ve sonrasında çocuklarının yaşadıkları karşısında derinden etkilendiklerini ve bir nebze destek olması amacıyla anne ve babasına her biri için 5.000,00'er-TL manevi tazminata hükmedilmesini, müvekkilinin maluliyet oranının tespit edilerek belirlenecek olan tazminatın davalılar tarafından müştereken ve müteselsilen ödenmesi gerektiğini, kazaya karışan araçlardan davalı .....'in maliki olduğu ..... plakalı aracın kaza tarihinde diğer
@@ -137,6 +155,8 @@ Davalı ...
 Mahkememizce yapılan yargılama neticesinde dosya kül halinde değerlendirildiğinde; aktüerya bilirkişisinden alınan rapora göre; iyileşme süresinde efor kaybı nedeniyle uğranılan zarar 5.561,38-TL, sürekli iş göremezlik zararı 144.044,38-TL ve kaçınılmaz tedavi gideri olan 3.594,64-TL'den %20 oranında emniyet kemeri takılmaması nedeniyle hakkaniyet indirimi yapılarak 4.449,10-TL iyileşme süresince efor kaybı, 115.235,50-TL sürekli iş göremezlik tazminatı ve 2.375,71-TL kaçınılmaz tedavi gideri olmak üzere toplam 122.060,31-TL maddi tazminata, olayın şartları, tarafların kazadaki kusur durumu ve tarafların sosyal ve ekonomik durumları dikkate alındığında, davacı ..... için meydana gelen kaza nedeniyle duyduğu ızdırap, acı ve elem nedeniyle takdiren 10.000,00-TL, annesi için 3.000,00-TL ve babası için 3.000,00-TL manevi tazminata hükmetmek gerekmiş ve Davacının davasının ıslah dilekçeside nazara alınmak suretiyle KISMEN KABULÜ İLE;
 
 ## Ankara BAM 26. HD 2024/1676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109493600)
 
 Davacılar vekili, 09.06.2018 tarihinde, davalı ... idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın, davacı ...'ın idaresinde bulunan ... plakalı araca çarptığını, davacı sürücü ve araçta yolcu olan diğer davacıların yaralandığını, davacıya ait aracın hasar görmesi nedeniyle araçta değer kaybı meydana geldiğini, davadan önce yapılan başvuru üzerine sigorta şirketi tarafından 1.478,00 TL ödeme yapıldığını, ancak ödemenin yetersiz olduğunu, aracın hasar görmesi nedeniyle perte çıkması gerektiğini ancak yüksek maliyetle onarıldığını, araçta değer kaybı meydana geldiğini, Kayseri C.
 
@@ -156,6 +176,8 @@ Davacılarda meydana gelen yaralanmanın niteliği, kusur durumu, tarafların so
 
 ## Antalya BAM 4. HD 2024/1512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111437800)
+
 Davalı ... vekilinin cevap dilekçesinde özetle; davacının tazminat talebinin zamanaşımına uğradığını, .... plakalı aracın müvekkili şirket nezdinde karayolları zorunlu mali mesuliyet sigortası kapmasında sigortalı olduğunu, manevi tazminat hususunda müvekkili şirketinin herhangi bir sorumluluğunun bulunmadığını, sigorta şirketinin sigortalasının kusurlu oranında tazminat ödemesi yapmakla yükümlü olduğunu, müvekkili şirket sigortalısı bulunan ... plakalı aracın dava konusu kazanın meydana gelmesinde kusuru bulunduğunun ispat edilmesi gerektiğini, davacının maluliyet oranının hesaplanması gerektiğini, müvekkili şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -169,6 +191,8 @@ alınarak, günün ekonomik şartlarına ve talep tarihindeki paranın satınalm
 
 ## Konya BAM 3. HD 2024/1175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056751100)
+
 Davalı Sigorta vekilinin davaya cevap dilekçesi özetle; davası konusu trafik kazasında anılan zamanaşımı sürelerinin geçtikten çok sonra açılmış olduğundan zamanaşımı itirazları doğrultusunda davanın reddine karar verilmesi gerektiğini, başvuran tarafın, genel şartlarda belirtilen belgeler ile müvekkilli şirkete resmi bir başvuru yapmadığını, hasar başvurusu yapılmadığını, bu nedenle dava şartı noksanlığı nedeniyle davanın usulden reddinin gerektiğini, sadece dosyaya sunulan sağlık raporu üzerinden doğru bir maluliyet değerlendirmesinin yapılması mümkün olmadığından Adli Tıp 3.
 
 …
@@ -180,6 +204,8 @@ Davacı vekili sunduğu istinaf başvuru dilekçesinde özetle; yerel mahkemece 
 Yukarıda yapılan açıklamalar çerçevesinde, ilk derece mahkemesinin kararında yukarıda belirtilenler dışında HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden herhangi bir yanlışlığın da bulunmadığı gözetilerek manevi tazminatın 30.000,00 TL olarak belirlenip, davacı vekilinin istinaf başvurusunun yukarıda belirtilen gerekçeler doğrultusunda manevi tazminat açısından kabulüne, incelenen kararın HMK’nin 353/1-b maddesinin (2) numaralı alt bendi uyarınca düzeltilmek üzere kaldırılması ve yeniden hüküm tesis edilmesine dair, aşağıda belirtildiği şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2024/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027418900)
 
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ....davacı ... 'ın down sendromlu olarak dünyaya geldiği ve %100 malul olduğunun belirlendiği, yaşı ve maluliyet durumuna göre hayat boyu bakıcıya ihtiyaç duyacağı, dolayısıyla davacılar anne ve babanın da çocukla birlikte ömür boyu bu sendromun getirdiği zorlukları birlikte yaşayacakları, sürecin ağır ve meşakkatli bir süreç olduğu bu durumun çocuk yanısıra anne ve baba içinde ciddi bir travma yarattığı, sigortalı hekimin ağır kusurlu olduğu, davalının sigortalısının kusurundan kaynaklı bu zarardan da poliçe limitleri dahilinde sorumluluğunun bulunduğu sonucuna varılarak davacıların manevi tazminat istemlerinin de kabulüne karar verilmiş, her ne kadar davacı taraf tazminat taleplerine dava tarihinden itibaren avans faizi yürütülmesini talep etmiş is de davacıların tacir olmadığı, davalı ... şirketinin sigortalısının da doktor olup, tacir vasfında olmadığı, davalı ... şirketinin tacir olmasının ise işin vasfını ticari kılmayacağı, dolayısıyla avans faizi talebinin yerinde olmadığı sonucuna varılarak davalının zaman aşımı itirazının TTK 1478 ve 1482 maddeleri ile genel
@@ -201,6 +227,8 @@ Uyuşmazlık konusu sigorta poliçelerinde de aynı hüküm yer almakta birlikte
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999307100)
 
 Davalı ... vekili cevap dilekçesinde, zamanaşımı itirazında bulunduklarını, dava açmak için yasada öngörülen sürenin mağdurun uğradığı zararı ve failini öğrendiği tarihten itibaren iki yıl olduğunu, uyuşmazlığın, haksız fiile dayalı alacak davası olduğunu, görevli mahkemenin Asliye Hukuk Mahkemesi olduğunu, davacının sağlık sorunlarının, mevcut sağlık sorunlarından kaynaklanıp kaynaklanmadığı hususunun açıklığa kavuşturulması gerektiğini, meydana gelen kazada, şoförün kusurlu bulunması halinde bunun kişisel kusur sayıldığını, idareleri aleyhine açılan davanın reddi gerektiğini belirterek; davanın reddini talep etmiştir.
 

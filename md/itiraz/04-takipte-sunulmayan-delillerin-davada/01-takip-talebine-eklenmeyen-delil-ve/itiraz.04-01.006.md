@@ -151,6 +151,8 @@ Alacağın Türk parası ile tutarının takip talepnamesinde gösterilmesi mecb
 
 ## Sakarya BAM 7. HD 2026/768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206381100)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından davalı şirket aleyhine İstanbul 8.İcra Dairesi'nin 2022/13312 Esas sayılı dosyası ile 64.229,98.-TL bedelli icra takibi başlatıldığını, yetkiye borca, faize ve ferilerine itiraz edilmesi neticesinde davacı tarafından yetkili Gebze İcra Dairesi'nin 2022/13490 Esas sayılı dosyasında takibin durduğunu, her ne kadar davacı şirketin dava dilekçesinde taraflar arasında 3 ayrı sözleşme olduğu beyan edilse de sözleşme ekinde taraflarına tebliğ edilmiş herhangi bir sözleşmenin bulunmadığını, davacı şirketin beyanının aksine müvekkil şirket ile davacı şirket arasında 01.01.2019-31.12.2019 ve 01.01.2021-31.12.2021 tarihleri arasında geçerli olmak üzere, İş Sağlığı ve Güvenliği hizmeti alınması hususunda sadece 2 ayrı sözleşmenin imzalandığını, 01.01.2020-31.12.2020 dönemi için ise 1 aylık feshi ihbarda bulunulmadığı için otomatik yenilenmiş olduğunu taraflar arasında imzalanan bir sözleşme bulunmadığını, davacı tarafın sözleşmeden doğan yükümlülüklerini yerine getirmediği gibi, davalı aleyhinde düzenlemiş olduğu sözleşmeye aykırı faturalarla haksız kazanç elde etmeye çalıştığını, davalı şirket ile davacı şirket arasında İş Sağlığı ve
 Güvenliği hususunda imzalanan hizmet sözleşmeleri kapsamında, davacı tarafın davalı şirkete iş güvenliği hususunda rehberlik etme, risk değerlendirmesi yapma, çalışma ortamını İş Sağlığı ve Güvenliği mevzuatı çerçevesinde düzenleme, çalışanlara iş sağlığı ve güvenliği eğitimi verme, davalı şirkette düzenli olarak işyeri hekimi ve iş güvenliği uzmanı bulundurma gibi paket bir yükümlülük altına girdiğini, bunun karşılığında davalı şirketin sözleşmede belirtilen hizmet bedelini davacı şirkete ödemeyi taahhüt ettiğini, davalı şirketin sözleşmeden doğan edimleri eksiksiz bir şekilde yerine getirmiş olmasına rağmen, davacı tarafın hizmetlerini aksattığını, davalı şirketin davacı tarafa herhangi bir borcu bulunmadığını, davalı şirket aleyhine açılmış bulunan işbu itirazın iptali davasının esastan reddine, takibinde haksız ve kötü niyetli olan ve tahsil ettiği halde tahsil ettiği miktarı da dava eden davacı alacaklı hakkında takip konusu alacağın %20'sinden az olmamak üzere tazminata mahkum edilmesini talep etmiştir.
 
@@ -188,6 +190,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## Ankara BAM 22. HD 2026/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208050600)
+
 Davalı vekili, HMK madde 5-19'daki yetki kuralları ile ilgili hükmünde de belirtildiği üzere yetkili mahkeme davalının yerleşim yeri mahkemeleri olduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -219,6 +223,8 @@ Mahkemece yazılı gerekçeyle, davanın kısmen kabulüne karar verilmiştir.
 Antalya 1. Asliye Ticaret Mahkemesi'nin 20/02/2023 tarih ve ... Esas ... Karar sayılı, ... Harç sayılı harç tahsil müzekkeresinin İlk Derece Mahkemesince İPTALİNE …
 
 ## İstanbul BAM 12. HD 2026/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201114800)
 
 Davacı banka tarafından 05.03.2024 tarihinde ödenen 53.794,46+57.922,29= 111.716,75-TL asıl alacağın icra takip tarihinden itibaren %24 oranda temerrüt faizi ile tahsili için davacı tarafından davalılar aleyhine icra takibi başlatılmıştır. Davalı vekili temerrüt faizinin fahiş olduğunu ileri sürmekte ise de 01.04.2024 tarihinden itibaren TCMB tarafından belirlenen avans faiz oranı %51,75 orandadır. Bu haldetalep edilen %24 faiz oranı fahiş sayılamaz.Takipte talep olunan 4.110,66-TL masraf +1.438,35-TL noterlik makbuzlarının dava dilekçesi ekinde sunulduğu anlaşılmakla davalı vekilinin dayanaksız taleplerde bulunulduğu,takipden öncesi için işlemiş faiz talep edilmediğinden temerrüt tarihinin hatalı belirlendiğine ilişkin istinaf nedeni yerinde değildir.
 

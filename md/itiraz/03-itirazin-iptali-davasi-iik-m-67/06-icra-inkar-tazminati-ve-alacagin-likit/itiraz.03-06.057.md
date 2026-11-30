@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 6. HD 2021/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660804000)
+
 İcra Müdürlüğünün ... sayılı takip dosyasına yaptığı itirazın kısmen iptali ile, takibin 7.057,26 TL asıl alacak üzerinden devamına, Fazlaya ilişkin talebin reddine, 7.057,26 TL Asıl alacağa takip tarihinden itibaren avans faizi uygulanmasına, Davalı itirazında haksız çıktığı ve alacağın likit olduğu anlaşılmakla, davacının icra inkar tazminatı talebinin kabulü ile, 7.057,26 TL'nin %20 si oranında hesaplanan icra inkar tazminatının davalıdan alınarak davacı tarafa verilmesine, karar verilmiş; karar davacı vekilince istinaf edilmiştir.
 Davacı vekili istinaf dilekçesinde; bilirkişinin ek raporunda değinilen eksiklikler tamamlanmadan, eksik inceleme ile karar verildiğini, dosyaya üç kez gönderilen mail çıktılarının okunamaması nedeniyle değerlendirme dışı tutulmasının doğru olmadığını, bunların UYAP’ta okunaklı olarak göründüğünü, mahkemenin yazıcısında sorun varsa, kendilerine bu konuda süre verilmesi halinde çıktılarını kendilerinin de sunabileceğini, davacı dayanağı olan 11/12/2015 tarihli ve 9.440 TL bedelli faturanın iade faturası olduğunu ve kendilerine tebliğ edilmediğini, irsaliyeye dair evrak da sunulmadığını, buna rağmen kabul etmedikleri bu faturanın da hükme esas alındığını, dava dışı üçüncü kişilere verdikleri eğitim hizmetine dair bilgi ve belgelerin, taraflar arasındaki sözleşmeyi ve ilişkiyi doğrulamak için getirtilmeden verile kararı eksik incelemeye ve araştırmaya dayalı olduğunu savunarak, kararın kaldırılmasını istemiştir. Dava, tacir olan taraflar arasındaki cari hesap ilişkisine dayalı alacak nedeniyle başlatılan icra takibinde, itirazın iptali ile takibin devamı isteğine ilişkindir. Dosya kapsamından; davacı tarafın ticari defterlerinden davalıdan 25.324,93 TL alacaklı göründüğü, ... Ltd.
 Şti’ne satılan yazılımın eğitim hizmeti ve ... Ltd.
@@ -34,6 +36,8 @@ H Ü K Ü M: 1-Bakırköy 6. Asliye Ticaret Mahkemesi'nin 2019/751 Esas 2020/628
 
 ## İstanbul BAM 44. HD 2021/1284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695789800)
+
 AŞ nezdinde mevcut alacaklarını davalıya sattığı, sözleşmede davalının satın aldığı alacağın bedelini ödemesine ilişkin takvim mevcut olup ödemelerin dava dışı finans kurumunun tasfiyesi sonrası yapılacağına ilişkin hüküm bulunmadığı, davacının ihtarnameye ve icra takibine konu 6.488,17 USD ve 3.630 Euro alacağını kanıtladığı gerekçesiyle davanın kabulüne, icra takibine yapılan itirazın iptaline ve takibin devamına, asıl alacağın % 20 si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine'' karar verilmiştir.Davalı vekili istinaf dilekçesinde; Taraflar arasındaki sözleşmede, alacağın temliki değil, borcun nakli söz konusu olduğunu, bu nedenle borcu devralan yeni borçlunun, eski borçlunun alacaklıya karşı ileri sürebileceği itiraz ve defileri alacaklıya karşı ileri sürebileceğini, bu kapsamda, alacağın miktarının ancak tasfiye sonucunda belli olacağını, Dava dışı ...
 A.Ş.'nin tasfiye halinde olduğunu, taraflar arasındaki sözleşmeye konu alacağın ancak tasfiye işlemleri sonucunda netleşeceğini, dolayısıyla alacağın muaccel olmadığını, Davacı tarafın icra takibinde talep ettiği % 9 faiz oranının yasal karşılığının bulunmadığını, Mahkemece bu hususun değerlendirilmeden aynı şartlarla takibin devamına karar verilmiş olmasının hatalı olduğunu,İcra inkâr tazminatının açık, anlaşılabilir ve hesaplanabilir şeklinde belirtilmediğini, takip tarihindeki güncel kur üzerinden hesaplama yapılması gerektiğini beyan ederek Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, taraflar arasında düzenlenen alacağın temliki sözleşmesi nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -43,11 +47,15 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 45. HD 2021/1264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704508800)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava hukuki niteliği itibariyle asıl davanın icra müdürlüğünce yapılan icra takibine İİK 67. maddesi uyarınca itirazın iptali ile icra inkar tazminatına hükmedilmesine, karşı davanın ise sözleşme gereğince davacı-karşı davalının edimini yerine getirmemesi nedeniyle tazminata hükmedilmesine ilişkindir. İlk derece mahkemesinin 19/06/2019 tarihli kararı ile, Davacının ticari defter ve kayıtları için mahkemece gün tayin edilerek denetime uygun olarak düzenlenen bilirkişi raporu dikkate alınarak davacının takip tarihi itibariyle davalıdan 282.495.00 TL alacağı olduğu, davalı/karşı davacının ise, davacı/karşı davalıdan bir alacağının bulunmadığı, davacı ve davalının ticari defter ve kayırları birbirini doğrular nitelikte olduğu kanaatine varılarak davacı- karşı davalının davasının kabulü ile, davalı- karşı davacının İstanbul Anadolu ... İcra müdürlüğü ... Esas sayılı dosyasına yapmış olduğu itirazın iptali ile takip şartlarındaki haliyle aynen devamına, İİK 67/2 maddesi gereğince icra inkar tazminat talebinin reddine, Davalı- karşı davacının davasının reddine karar verilmiştir.
 Karara karşı taraf vekillerince istinaf yoluna başvurulması üzerine dosya Dairemize gönderilmiş ise de; taraf vekilleri Av. ... ile Av. ... dilekçeleri ile taraf vekillerinin karşılıklı masraf ve vekalet ücreti talep etmemesi kaydıyla davadan ve istinaftan feragat ettiklerini bildirmişlerdir. Davacı-Karşı Davalı vekili tarafından dosyaya sunulan Beykoz 2. Noterliği'nin 25/01/2016 tarih ve ... yevmiye numaralı ile Davalı-Karşı Davacı vekili Konya ... Noterliği'nin 12/02/2020 tarih ve ... yevmiye numaralı dosyaya sunulan vekaletnameleri davadan feragat yetkilerinin olduğu anlaşılmıştır. 7251 sayılı Kanun'un 29.maddesiyle değişik HMK'nun 310. maddesinde "(1) Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. (2) (Ek:22/7/2020-7251/29 md.) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir." hükmü yer almaktadır.
 Yasal düzenleme uyarınca, taraf vekillerinin davadan feragat taleplerinin, ilk derece mahkemesince verilecek ek kararla değerlendirilmesi gerektiğinden, bu hususta karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2021/1248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699598400)
 
 09.09.2017 tarihli proforma faturaya konu emtianın halen davacının uhdesinde bulunduğu, dolayısıyla bu fatura yönünden teslimin gerçekleşmediği yönünden taraflar arasında ihtilaf yoktur. Takibe konu 09.09.2017 tarihli fatura açısından davacı satıcı, TBK'nın 107. maddesi gereğince emtiayı teslim ettiğini, teslim almaktan kaçınılması halinde tevdi etmek suretiyle kendi edimini yerine getirdiğini iddia ve ispat etmemiştir. O halde somut uyuşmazlıkta davacı satıcı açısından halen borç ifa edilmemiştir. İtirazın iptali davaları takibe sıkı sıkıya bağlı olmakla, takip tarihi itibariyle alacaklı satıcının bu 09.09.2017 tarihli proforma fatura yönünden borçluyu takip hakkı bulunmadığından, 09.09.2017 tarihli proforma fatura tutarı olan 23.850 Euro asıl alacak ve ferileri yönünden davalı vekili icra dosyasına yapmış olduğu itirazında haklıdır. O halde davalı vekilinin 09.09.2017 tarihli fatura yönünden yapmış olduğu istinaf başvurusunun haklı olması nedeniyle, ilk derece mahkemesinin istinafa konu kararının bu yönden düzeltilmesi gerekmiştir. Bu düzeltme sonucunda, davacı vekilinin hükmün şartlı olarak kurulmuş olduğu yönündeki istinaf başvurusu da konusuz kalmaktadır.
 Davacı vekili, istinaf başvurusunda müvekkili lehine icra inkar tazminatı ödenmesi gerektiğini öne sürmüştür. 10.03.2017 tarihli fatura tutarı olan 10.099,82 Euro açısından davalı takibe itirazında haksız olmakla, itirazın kısmen iptaline karar verilmiştir. Alacak faturaya dayalı ve likit olduğundan, kabul edilen tutar üzerinden davacı yararına icra inkar tazminatına hükmedilmesi gerekirken, reddine karar verilmesi usul ve yasaya aykırı olmuş, bu yöne ilişkin istinaf başvurusunun kabulü ile hükmün düzeltilmesi gerekmiştir. Davacı vekilinin icra inkar tazminatı açısından yapmış olduğu istinaf başvurusunun bu nedenle kabulüyle, takip tarihindeki kur olan 4,826 TL üzerinden yapılacak hesaplama neticesi 10.099,82 Euro fatura bedelinin Türk lirası karşılığının % 20'sine tekabül eden 9.748,34 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar vermek gerekmiştir.
@@ -69,6 +77,8 @@ Bu tibarla; davacının davalıdan alacaklı olduğu miktar 22.417,33 TL olup, d
 
 ## İstanbul BAM 12. HD 2021/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680155700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, bilirkişi raporuna göre; davalının kendi ticari kayıtlarına nazaran 28.05.2019 takip tarihi ve 29.12.2019 dava itibariyle davacı yana 406.803,64-TL borçlu olduğu, davacının kendi ticari defter kayıtlarına nazaran 28.05.2019 takip tarihi ve 29.12.2019 dava itibariyle davalıdan 407.995,64-TL alacaklı olduğu, taraflar arasındaki cari hesap farklılığının dövizli çek tahsilatı kayıtlarındaki farklı kur uygulamasına dayalı 1.192-TL tutarındaki muhtelif kayıttan kaynaklandığı, 407.995,64-TL asıl alacak yönünden davalı borçlunun itirazının haksız olduğu,davalının İstanbul ...
 
 …
@@ -82,6 +92,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2021/1211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696553200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince, asıl ve birleşen davaların yapılan yargılaması sonucunda; "...asıl davada iş sahibi olan davacı kumaşların hatalı olduğundan bahisle ayıptan kaynaklı maddi ve manevi zararını talep etmektedir.
 
 …
@@ -94,6 +106,8 @@ Birleşen davada davacı vekili hükmün inkar tazminatı verilmemesi bölümü 
 HÜKÜM :Yukarıda açıklanan nedenlerle; A)Asıl davada davacı- birleşen davada davalı vekilinin istinaf başvurusu yönünden:1-Asıl davada davacı- birleşen davada davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 13. HD 2021/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668377600)
 
 ATM 2018/419 Esas sayılı dosyasında 03/04/2019 tarihinde verilen "Davacının davasının kabulü" kararının kaldırılarak iptaline, bu sebeple de itirazın iptali davasının reddine, Gerekçeli itirazı uyarınca dava dosyasındaki beyanları dikkate alınmadan, dava konu sözleşmenin asıl taraflarından biri bulunan ... Ltd. Şti. Firmasının resmi belge ve defterleri tetkik edilmeden, gene davacı banka hakkında dava dışı firmanın menfi tespit davası işbu davayı temelden etkileyecek unsurları barındırdığından, anılan dava hakkında bilgi sahibi olunmadan tanzim edilmiş bulunan bilirkişi raporuna itirazı uyarınca 6100 sayılı HMK mad.285 hükmüne göre bu ahvaldeki rapora itibar edilerek hakkında hüküm tesis olmasından dolayı İstanbul 10.
 ATM 2018/419 Esas sayılı dosyasında hakkında verilen tüm nihai kararların istinaf incelemesi ile bozulmasına, Gerekir ise HMK 281/3 hükmü uyarınca talepte bulunduğu hususları gözeterek tekrar inceleme yapılması yönünde dosyanın yeni bilirkişiye tevdiine ve ek rapor alınmasına hükmedilmesine, HMK 17.maddeki hükmü gerekçesi ve Yargıtay HGK'nın 15/01/2014 tarih ve 2013/12-476 Esas 2014/5 karar sayılı kararı doğrultusunda ve bu kararı emsal alarak hüküm veren diğer Yargıtay Hukuk Daireleri kararlarında gidilmiş olan içtihat değişikliği gereği, ihtiyati haciz kararı veren mahkemeni bulunduğu yer icra dairesinde takip yapılabileceğine ilişkin İİK'nın 50.maddesi yollaması ile kıyasen uygulanması gereken 1086 sayılı HUMK'nın 12.maddesinin HMK'da karşılığı olan bir düzenleme bulunmaması ve bu nedenle ihtiyati haciz kararının uygulanmasından sonra bu kararı veren mahkemenin bulunduğu yer icra dairesinin salt o yer mahkemesince ihtiyati haciz kararı verilmesi nedeniyle yetikli hale gelmeyeceğinin kabul edilmesinden dolayı İstanbul ... İcra Müdürlüğü ...
@@ -124,6 +138,8 @@ Davalı vekili özetle; taraflar arasında hükümet konağında bir kısım dek
 
 ## İstanbul BAM 13. HD 2021/959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666523000)
+
 İleri sürerek, yerel mahkeme kararının kaldırılmasının, davanın kabulüne ve itirazın iptali ile icra inkar tazminatına hükmedilmesine davanın istinaf mahkemesinde yeniden görülmesi mümkün değilse hükmün kaldırılmasına ve dosyanın yeniden karar verilmek üzere yerel mahkemeye gönderilmesine yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir. Davalı vekili istinaf dilekçesi sunmuş ise de herhangi bir istinaf gerekçesi belirtmemiştir.
 
 …
@@ -145,6 +161,8 @@ Asıl dava, İİK'nun 67. maddesi uyarınca, davacı yüklenicinin eser sözleş
 Asıl davada verilen karar yönünden her iki taraf vekilinin, birleşen davada verilen karar yönünden ise, davacı şirket vekilinin istinaf başvurularının HMK'nun 353/1-b/1 maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661191000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davacı yana taraflar arasındaki sözleşme gereği denetim hak ve yetkisi verilmiş olduğu, denetim sonucu ortaya çıkan bulguların sözleşme kapsamında davalı aleyhine değerlendirilmesinin sözleşme hükmü olduğu, aynı dönemde davacının birden çok şirket nezdinde denetim yaptığı ve bunlardan büyük kısmı ile sözleşmenin devam ettiği, tarafların tacir olup sözleşme koşullarını serbestçe kararlaştırıldığı, davalı tarafından benimsenmiş faturadan kaynaklı alacağın takas mahsup talebi de değerlendirilmek sureti ile, davacının cezai şart talebinin kısmen kabulü ile 93.225,60-TL alacak üzerinden itirazın iptali ile davalının bu miktarın % 20 si oranında tazminat ile mahkumiyetine karar verilmiştir.
 

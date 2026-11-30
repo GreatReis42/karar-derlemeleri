@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782774400)
+
 İlk derece mahkemesince; "... 6100 sayılı Hukuk Mahkemeleri Kanunu'nun 389. maddesinde düzenlenen ihtiyati tedbir için gerekli şartları taşımayan ve yargılamayı gerektiren tedbir talebinin reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -32,6 +34,8 @@ Dosyanın yapılan incelemesi sonucunda; davacı tarafından dava dilekçesi eki
 Dava; niteliği itibari ile İİK'nın 72-(2) maddesi uyarınca, icra takibinden önce açılan menfi tespit davasıdır. Davacı ile davalı arasında ticari satım sözleşmesi olduğu, sözleşme uyarınca davalı şirket çalışanına verilen;10/11/2021 ve 10/12/2021 vadeli 20'şer bin TL bedelli hamiline yazılı çek bedellerinin davacı tarafından ödendiği, bu belirlemelere göre; davacı vekilince ortaya konulan deliller geçici hukuki koruma için yaklaşık ispata yeter mahiyettedir. İlk derece mahkemesince; İİK'nın 72-(2) maddesi uyarınca, davalı tarafından malların süresinde teslim edilmemesi, ekipmanın kurulmaması iddiasıyla, kalan 10/01/2022 ve 10/02/202 vadeli 20.000,00'er TL bedelli çeklerin dava sonuna kadar çeklerin ödenmesinin durdurulmasına yönelik geçici koruma talebi ile takibin durdurulması talebinin kabulü gerekirken aksi yönde talebin reddine karar verilmesi dosya kapsamı deliller ile yukarıda anılan yasal düzenleme ve açıklamalara aykırı olup, davacı vekilinin istinaf sebepleri yerindedir.
 
 ## İstanbul BAM 44. HD 2022/1368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811368100)
 
 Davacı taraf sahte bonolara ilişkin alacaklı görünen davalıya teminat olarak ipotek alacağı tesis edildiğini ve bu ipotek alacağının daha sonra müşteri çekleri ile ödenmesi ile ipoteğin fekkedildiğini ve davalının sahte bonoları teslim etmeyerek senedin zorunlu unsurlarını kendisi doldurmak suretiyle icra takibine konu ettiğini ve mahkemece maddi vakıaların yanlış tespit edildiği iddiasında ise de, temelde mahkemece yapılan hatalı bir tespit bulunmadığı, ipoteğin fekkine yönelik iddianın yargılama gerektirdiği ve sonuç olarak sahtelik iddiasını aynı vakıada bulunduğu görülmüştür. 6100 Sayılı HMK'nın 209. maddesi; "MADDE 209- (1) Adi bir senetteki yazı veya imza inkâr edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz. (2) Resmî senetlerdeki yazı veya imza inkâr edildiğinde, senetteki yazı veya imzanın sahteliği, ancak mahkeme kararıyla sabit olursa, bu senet herhangi bir işleme esas alınamaz. (3) Senede dayanılarak verilmiş olan ihtiyati tedbir, o senet hakkındaki sahtelik iddiasından etkilenmez ve gerektiğinde senet sahibi haklarının korunması için yeni tedbirler talep edebilir." Şeklindedir.
 2004 Sayılı İİK'nın 72. maddesinin konuyla ilgili kısmı ise; "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir. İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir.
@@ -45,6 +49,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 44. HD 2022/1353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815442100)
+
 İcra Dairesi'nin ... Esaslı dosyasında alacaklının davalı ..., borçlunun ise davacı dışında ... Ltd. Şti. olduğundan, taraflar arasında davaya konu senetlerle ilgili bir icra takibi olmadığı anlaşıldığından, yetkili mahkemenin sadece davalının ikametgahı mahkemesi olacağı, davalı taraf süresinde yetki itirazında bulunduğundan ve İİK'nın 72/son maddesine göre yetkili mahkeme İzmir Asliye Ticaret Mahkemesi olduğundan, yetkisizlik kararı verilmiştir. Karar aleyhine davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Menfi tespit davası İİK'nun 72.maddesinde düzenlenmiş olup; icra takibinden önce ve icra takibinden sonra açılabilir. İİK 72/son maddesindeki düzenleme uyarınca; menfi tespit davaları, icra takibinden sonra açılması halinde takibin yapıldığı icra dairesinin bulunduğu yer mahkemesi ile davalının yerleşim yeri mahkemesinde açılabilir ise de; icra takibinden önce açılacak menfi tespit davasının davalının yerleşim yeri mahkemesinde açılması gerekir.
 Davaya konu 15/03/2022 vade tarihli 161.908,00 TL bedelli, 15/02/2022 vade tarihli 161.908,00 TL bedelli, 15/04/2022 vade tarihli 161.908,00 TL bedelli senetlerin keşidecisi, davacı ..., keşide yeri İstanbul, keşide tarihi 03/02/2022 ve hamiline düzenlenmiş olup, mevcut hali ile TTK'nun 776. maddesi hükümlerine uygun düzenlenmiş bono vasfında kambiyo senedidir. Yargıtay 11. Hukuk Dairesi'nin 13/02/2017 tarihli 2016/6766 esas ve 2017/1045 karar sayılı kararında; Dava İİK 72. maddesi uyarınca açılan menfi tespit istemine ilişkin olduğu, dava icra takibinden önce açıldığından İİK 72/son maddesi uyarınca yetkili mahkemenin, davalının yerleşim yeri mahkemesi olup, 6100 sayılı HMK'nın 7. maddesi uyarınca davalı birden fazla ise dava, davalıların birinin yerleşim yerinde açılabileceği belirtilmiştir. İİK 72/son maddesinin düzenlemesinden ve yerleşmiş Yargıtay kararlarından, icra takibinden önce açılan menfi tespit davalarında HMK'daki genel yetki kuralları ve taraflar arasındaki hukuki ilişkiye uygulanması gereken yetki kuralına göre yetkili mahkemenin belirlenmesi gerektiği anlaşılmaktadır.
 
@@ -53,6 +59,8 @@ Davaya konu 15/03/2022 vade tarihli 161.908,00 TL bedelli, 15/02/2022 vade tarih
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 1. Asliye Ticaret Mahkemesi'nin 21/06/2022 tarih, 2022/221 E. 2022/608 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802733400)
 
 Davacı vekili dava dilekçesinde özetle; davalının, müvekkilinden bankada kullanmak maksadı ile çeke ihtiyacı olduğunu belirttiğini, müvekkilinin de buna istinaden davalıya Türkiye ... Bankası Karaçulha Fethiye Şubesine ait bulunan 25.04.2022 vade tarihli 2001621 seri no.lu 100.000,00-TL bedelli çek ile Türkiye ...
 
@@ -74,6 +82,8 @@ Davacı vekilinin istinaf itirazlarının ESASTAN KABULÜNE; Muğla Asliye Ticar
 
 ## İstanbul BAM 13. HD 2022/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805544800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 24/06/2022 tarih ve 2018/1165 Esas sayılı Ara Kararı ile; " İİK 72/2 md gereğince takibin durdurulabilmesi için menfi tespit davasının davalısı olan alacaklı tarafından çeklerin takibe konulmuş olması gerekir. Çeklerin ciro yolu ile iyiniyetli 3.
 
 …
@@ -91,6 +101,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 44. HD 2022/1280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814298000)
+
 Firuzköy Şubesi'nden ...Şti. tarafından, ....Şti. emrine keşide edilmiş ... seri no'lu 23.000,00 TL'lık 30/01/2020 keşide tarihli çekin, lehtar ....Şti. tarafından ... İnş. Tic. Ltd. Şti.'ne, ... Hayvancılık ve İnş. Tic. Ltd. Şti. tarafından ...'e, ... tarafından ... A.Ş.'ne ciro edildiği, bankaya ... A.Ş. tarafından ibrazında kısmen karşılıksız olduğu kaşesinin basıldığı tespit edilmiştir. Menfi tespit davası, 2004 Sayılı İİK’nun 72. maddesinde düzenlenmiş olup, maddeye göre, borçlu, icra takibinden önce veya takip sırasında yada icra takibinden sonra borçlu bulunmadığını ispat için menfi tespit davası açabilir. Dava maddi hukuk ve usul hukuku bakımından genel hükümlere dayalı hukuk davası olarak açılır. Maddenin düzenlemesi uyarınca menfi tespit davasının borçlu tarafından, alacaklıya karşı açılması gerekir. Davacı vekili 11/01/2022 tarihli oturumda; müvekkilinin davaya konu çekte ciranta konumundaki ... Hayvancılık şirketi eski ortağı olabileceğini, bu doğrultuda Antalya'da müvekkilinin adresine haciz işlemleri için gelindiğini, müvekkilinin borçla alakası olmadığını ve kaşe üzerindeki imzanın müvekkiline ait olmadığını beyan ettiğinden, davaya konu çekte ciranta ...
 Hayvancılık Şirketi adına atılan imzanın ve borcun inkar edildiği tespit edilmiştir. Davacının borçlu olmadığının tespitini talep ettiği ... A.Ş. Firuzköy Şubesi'nden keşide edilen ... seri no'lu 23.000,00 TL'lık 30/01/2020 keşide tarihli çek ile ... bank A.Ş. Avcılar Şubesi'nden keşide edilmiş ... seri no'lu 23.500,00 TL'lık 14/01/2020 keşide tarihli çekte şahsi olarak keşideci ve ciranta sıfatının bulunmadığı tespit edilmiştir. Her ne kadar ticaret sicil müdürlüğünden çeklerin keşide tarihi itibariyle şirketi temsile yetkili kişi yada kişiler sorulmamış ise de; takibin kambiyo niteliği bulunan çeke dayalı olması sebebiyle borçlu sıfatının TTK'daki şirketler ve kambiyo hukukuna göre belirlenmesi gerekir. ... Hayvancılık ve İnş. Tic. Ltd.
 
@@ -99,6 +111,8 @@ Hayvancılık Şirketi adına atılan imzanın ve borcun inkar edildiği tespit 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 19. Asliye Ticaret Mahkemesi'nin 11/01/2022 tarih ve 2021/530 E. 2022/18 K. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814312600)
 
 290 uyarınca tedbir (icra takibinin durdurulması) kararı verilmesi gerekirken, bu yön göz ardı edilerek İİK’nın 72/III uyarınca tedbir kararı verilmesini hukuka aykırı bulduğunu, (Y.19. HD., 17.5.2012, 3644/8311 (www...com). (Y. 19. HD., 16.10.2012, 11268/15122 (www....com) bu nedenle, mahkemenin sahtelik iddiası nedeni ile resen ve HMK hükümleri gereğince tedbiren icra takibinin durdurulmasına karar vermesi gerekirken, yazılı şekilde ret kararı vermesinin usul ve yasaya aykırı olduğunu, 2-Haksız icra takibinden dolayı, 64.678,51 TL tahsil edildiği ve icra takibi devam ettiğinden, halen haksız ödeme tehdidinin de devam ettiğini, İstanbul BAM ... Hukuk Dairesi'nin ... K.
 Sayılı kararında, alacağın varlığı konusunda yaklaşık ispat durumunda ihtiyati haciz kararı verilmesi gerektiğini belirttiğini, dosyaya, pasaport kayıtları, icra dosyası belgeleri, müvekkilinden tahsil edilen makbuzlar sunulmuş olduğundan ve sahtecilik iddiası ile ilgili suç duyurusunda da bulunulduğundan, alacak yaklaşık olarak ispat edildiğinden, açılan istirdat davasının konusuz kalmaması için, davalı adına kayıtlı taşınır, taşınmaz malları ile adına kayıtlı araçların trafik kayıtlarına, üçüncü kişilerdeki, bankalardaki hak ve alacakları üzerine teminatsız olarak ihtiyati haciz konulmasına karar verilmesi gerekirken, ret kararı verilmesinin yerinde olmadığını, açıklanan ve re’sen dikkate alınacak tüm nedenlerle; 12.04.2022 tarihli ihtiyati tedbir ve ihtiyati haciz talebinin reddine dair ara kararının kaldırılmasına, ihtiyati tedbir ve ihtiyati haciz taleplerinin kabulüne karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
@@ -116,6 +130,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İzmir BAM 20. HD 2022/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785956700)
+
 Davalı vekili cevap dilekçesinde özetle; her davanın açıldığı zaman hal ve şartlara göre değerlendirileceği, İzmir 5. İcra Dairesi'nin 2013/11394 Esas sayılı takip dosyası ile girişilen takibin hukuki dayanaktan yoksun kaldığı iddiasının dinlenemeyeceğini, 29/06/2013 tarihli genel kurulda alınan 10. maddenin yok hükmünde olduğuna dair İzmir 15.
 
 …
@@ -127,6 +143,8 @@ Mahkemece;"....Davanın kabulüne, davacının borçlu olmadığının tespiti i
 Menfi tespit davası, 2004 sayılı İİK'nın 72.maddesinde düzenlenmiş olup, menfi tespit davasında amaç, bir hukuki ilişkinin veya bir hakkın gerçekte mevcut olmadığının tespitine yöneliktir. Gerçekte var olmayan bir borç ya da geçersiz bir hukuki ilişki sebebiyle icra takibine maruz kalan veya kalması muhtemel olan bir kimsenin borçlu bulunmadığını ispat için açacağı dava menfi tespit davasıdır. Anılan Maddenin 1. fıkrasında; "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir.” düzenlemesi yer almaktadır.
 
 ## İstanbul BAM 44. HD 2022/1016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783944800)
 
 Ağır Ceza Mahkemesi 12.11.2020 gün, E.2019/294 ve K.2020/351 sayılı ilamın kesinleşmiş olmadığını, -Takip ve dava konusu olan alacağın 389.008USD iken ve 19012022 tedbir kararı tarihindeki TL karşılığı da (389.008USD X13.594TL=5.288.174.75TL iken ve kabul edilecek ihtiyati tedbir için öngörülen % 15 teminatın da bu tutar üzerinden hesaplanması gerekirken: takip açılış tarihindeki harca esas değeri olan 389.008USD x5.670USD=.2.205.675.36TL karşılığı üzerinden belirlenen ve tedbir kararı tarihindeki alacağa göre % 5 gibi bir orana karşılık gelen teminat karşılığında …
 
@@ -140,6 +158,8 @@ icra veznesindeki paranın alacaklıya verilmemesi..” yolundaki tedbir kararı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 03/02/2022 ve 2019/595 E. Sayılı ara kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2022/948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788216900)
 
 Davacılar vekili; ilk derece mahkemesi, eksik inceleme sonucu hatalı karar verdiğini, davalıya lehtar tarafından yapılmış usulüne uygun bir cironun bulunmadığını, takip alacaklısının gerçek hak sahibi olmadığını, senet incelendiğinde de davacı şirket adına atılı bulunana kaşe üzerinde imzanın bulunmadığını, istirdat davasının temel amacı taraflar arasındaki alacak/borç ilişkisinin mevcudiyetinin tespiti ile edimlerin iadesi taleplerinin değerlendirilmesi olduğunu ticari defter kayıtlarının incelenmemesinin önemli bir eksiklik olduğunu, temel alacak/borç ilişkisi tespit edilmeden davanın esası hakkında karar vermeni de mümkün olmadığını, bu noktada temel borç ilişkisini tespite yarar şirket ticari defterinin bilirkişi incelemesinin reddine karar verilmesinin hatalı olduğunu, zira ... ile de ... ile de müvekkillerin ticari ilişkisinin bulunmadığını, bu nedenle şirkete ait ticari defterlerin incelenmesi gerektiğini belirterek ilk derece mahkemesinin kararının kaldırılarak müvekkillerinin davalıya ve senet lehtarına borçlarının bulunmadığının tespiti ile ödenen paranın istirdadına karar verilmesini istemiştir.
 

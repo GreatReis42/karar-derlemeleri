@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2022/11198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794301200)
+
 7036 sayılı İş Mahkemeleri Kanunu’nun 5. maddesi uyarınca iş mahkemeleri; 5953 sayılı Kanun’a tabi gazeteciler, 854 sayılı Kanun’a tabi gemiadamları, 22/5/2003 tarihli ve 4857 sayılı İş Kanunu’na veya 11/1/2011 tarih ve 6098 sayılı Türk Borçlar Kanunu’nun ikinci kısmının altıncı bölümünde düzenlenen hizmet sözleşmelerine tabi işçiler ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına, idari para cezalarına itirazlar ile 5510 sayılı Kanun’un geçici 4. maddesi kapsamındaki uyuşmazlıklar hariç olmak üzere Sosyal Güvenlik Kurumu veya Türkiye İş Kurumu’nun taraf olduğu iş ve sosyal güvenlik mevzuatından kaynaklanan uyuşmazlıklara, diğer kanunlarda iş mahkemelerinin görevli olduğu belirtilen uyuşmazlıklara, ilişkin dava ve işlere bakar.
 
 ## İstanbul BAM 40. HD 2026/990 K.

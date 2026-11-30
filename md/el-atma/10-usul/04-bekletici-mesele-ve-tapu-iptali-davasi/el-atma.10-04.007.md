@@ -168,7 +168,7 @@ Davacı ..., ... Kesikkapı Mahallesi 1053 ada 9 parsel sayılı taşınmazın k
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901946800)
 
-Orman Yönetimi 11.4.1988 havale tarihli dilekçe ile ..., ... İnce ve ... Yağmuroğlu aleyhine Karadeniz Ereğlisi Sulh Hukuk Mahkemesinde 1988/298 esas sayılı tapu iptali ve el atmanın önlenmesi davasını açmıştır..Çekişme konusu taşınmazlar hakkında 251, 268, 291, 295, 301 ve 305 parsel sayılı kadastro tespit tutanaklarının düzenlenmesi üzerine dava dosyası 3402 Sayılı Yasanın 27. maddesi uyarınca Kadastro Mahkemesine aktarılmıştır.
+Orman Yönetimi 11.4.1988 havale tarihli dilekçe ile ..., ... ve ... aleyhine Karadeniz Ereğlisi Sulh Hukuk Mahkemesinde 1988/298 esas sayılı tapu iptali ve el atmanın önlenmesi davasını açmıştır..Çekişme konusu taşınmazlar hakkında 251, 268, 291, 295, 301 ve 305 parsel sayılı kadastro tespit tutanaklarının düzenlenmesi üzerine dava dosyası 3402 Sayılı Yasanın 27. maddesi uyarınca Kadastro Mahkemesine aktarılmıştır.
 
 …
 

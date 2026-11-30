@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022516000)
+
 Davalı Kuveyt Türk Katılım vekili cevap dilekçesi ile; takip dayanağı çek üzerinde yer alan imzanın şirket yetkilisine ait olmadığını, diğer davalı ...tarafından davalıya ciro edilen çek üzerindeki imzaların geçerliliğini davalının kontrol etme yükümlülüğü bulunmadığını, çekte bulunan ciro silsilesinin düzgün olması nedeniyle davacının iddialarının çeke bakıldığında anlaşılamayacağını, takibe konu çek hakkında davacı tarafından çek iptaline ilişkin dava da açılmadığını ve dava ile haberdar oldukları Kocaeli Cumhuriyet Başsavcılığının 2015/2369 nolu soruşturma dosyasında da imza incelemesi yapılmadığı, soruşturmanın devam ettiğini öğrendiklerini, soruşturma neticesinin bekletici mesele yapılmasını talep ettiklerini, davacının söz konusu çekin zamanaşımına uğradığını belirttiğini bu sebeple taraflarınca kambiyo takibi değil ilamsız takip başlatıldığını, çekin zamanaşımına uğraması halinde, kambiyo hukukundan doğan haklar yitirildiğini bu durumda taraflar arasında temel ilişki bulunması halinde bu belgelerin yazılı delil başlangıcı niteliği kazandığını, davacı ile diğer davalı ...arasında temel ilişki bulunup bulunmadığı, bulunuyorsa buna istinaden ödeme yapılıp yapılmadığı, ilişkinin
 sona erip ermediği hususlarında ispat yükü davacı tarafta olmakla davalı bankanın bu hususları kontrol yükümlülüğü bulunmadığını, iyi niyetli hamil olarak çeki elinde bulundurduğunu, tüm bu nedenlerle davacının davasının ve tazminat talebinin reddini ve takip konusu alacağın %20’sinden aşağı olmamak üzere icra inkar tazminatına ve takip konusu alacağın %10’u oranında para cezasına mahkum edilmesine talep etmiştir.
 
@@ -52,6 +54,8 @@ Kambiyo senetlerinde imzanın keşideciye ait olduğuna yönelik ispat yükü se
 
 ## İzmir BAM 11. HD 2024/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996787100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, her ne kadar davacılar vekili tarafından davacı ... ...'ün senet üzerinde yer alan imzasının kendisine ait olmadığı iddia edilmiş ise de, bu iddianın yerinde olmadığının ATK Fizik İhtisas Dairesi raporu ile sabit olduğu; davacı ... adına atılı imzanın ise diğer yönetim kurulu üyeleri ile birlikte dava dışı kooperatif adına atıldığı gerekçesiyle davanın kısmen kabulüne, ... yönünden icra takibe dayanak senette adı geçen ... tarafından atılı imzanın dava dışı ... adına atıldığı kanaati ile ... yönünden takibin iptaline, takip alacaklısının kötü niyeti sübut bulmadığından ... lehine kötü niyet tazminatı verilmesine yer olmadığına; davacı ... yönünden İzmir 19.
 
 …
@@ -74,6 +78,8 @@ isabetsizlik görülmediği, davanın kabulüne ilişkin kararda kamu düzenine 
 
 ## İstanbul BAM 16. HD 2023/2000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977197800)
+
 GEREKÇE: Dava; İstanbul ... İcra Müdürlüğü’nün ... Esas sayılı dosyasında, davacı tarafından, davalıya ödenen 33.663,15-TL'nin istirdadı istemine ilişkindir. Mahkemece davanın hak düşürücü süreden sonra açıldığı gerekçesiyle davanın reddine karar verilmiş, karara karşı davacı vekili istinaf yargı yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. İİK’nun 72/7. maddesi uyarınca açılacak istirdat davasının ödeme tarihinden itibaren bir yıllık hak düşürücü sürede açılması gerektiği düzenlenmiştir. Davacının, davalı tarafça hakkında İstanbul ... İcra Müdürlüğü’nün ... Esas sayılı dosyası ile başlatılan icra takibi nedeniyle davalıya 16/01/2018 tarihinde 33.663,15 TL’yi banka havalesi ile gönderdiği, aynı tarihte haricen tahsil harcı alınarak, dosyanın haricen tahsil nedeniyle kapatıldığı, çek aslının davacıya (keşideci) teslim edildiği, davanın ise dosya borcunun ödeme nedeniyle sona erdiği bu tarihten itibaren 1 yıllık hak düşürücü süre geçtikten sonra 07/04/2023 tarihinde açıldığı tespit edilmiştir. Davacı vekili İstanbul 16.
 İcra Hukuk Mahkemesinde açtıkları imzaya itiraz davasının devamı sırasında zamanaşımı süresinin işlemeyeceğini iddia ederek istinaf talebinde bulunmuşsa da, İİK'nun 72/7. maddesindeki 1 yıllık süre hak düşürücü süre olup, takibin iptali davası açılması hak düşürücü sürenin başlamasına engel teşkil etmediği gibi, hak düşürücü süreyi kesen bir işlem de olmadığından, Mahkemece davanın hak düşürücü süreden sonra açılması nedeniyle reddedilmesinde bir hukuka aykırılık bulunmadığı kanaatiyle, davacı vekilinin istinaf talebinin reddine karar vermek gerekmiştir.
 
@@ -89,6 +95,8 @@ Bu durumda daha sonradan davalı hakkındaki kamu davasının zamanaşımı nede
 
 ## İstanbul BAM 16. HD 2023/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959501900)
+
 İNCELEME İstanbul ... İcra Müdürlüğünün ... Esas (yeni esas ...) sayılı dosyasının incelenmesinde, davalılardan ... Faktoring A.Ş. Tarafından, davacılar ile diğer davalılar ... (...) ve ... (...) hakkında, ... Denizli şubesine ait, ... çek nolu ve 14/03/2013 keşide tarihli 16.520.00 TL. bedelli çek ile ... Denizli şubesine ait, ... çek nolu ve 12/04/2013 keşide tarihli, 16.520.00 TL. Bedelli 2 adet çeke dayanarak Kambiyo Senetlerine Özgü icra takibi yaptığı görülmüştür. İstanbul ... İcra müdürlüğünün ... Esas (Yeni Esası: ... Esas) sayılı dosyasının suretinin incelenmesinde; davalılardan ... Faktoring A.Ş. Tarafından, davacılar ile diğer davalılar ... (...) ve ... (..) hakkında, ... Denizli şubesine ait, ... çek nolu ve 02/05/2013 keşide tarihli, 22.000.00 TL. bedelli çeke dayanarak Kambiyo Senetlerine Özgü icra takibi yaptığı görülmüştür.
 Denizli CBS'nin 2013/7492 Soruşturma sayılı dosyası incelendiğinde, Müştekisinin ..., Şüphelisinin Faili Meçhul, Suçun Bina İçinde Muhafaza Altına Alınmış Olan Eşya Hakkında Hırsızlık, Mala Zarar Verme, İşyeri Dokunulmazlığını İhlal olduğu, 16/11/2015 tarihinde Daimi Arama Kararı verildiği, Zamanaşımı süresinin 8 Yıl ve Zamanaşımı tarihinin de 03/02/2021 tarihi olduğu anlaşılmıştır. ATK Fizik İhtisas Dairesi 'nin raporunda ... çek nolu ve 02/05/2013 keşide tarihli, 22.000.00 TL. bedelli çek, ... Denizli şubesine ait, ... çek nolu ve 14/03/2013 keşide tarihl,i 16.520.00 TL. bedelli çek ve ... Denizli şubesine ait, ... çek nolu ve 12/04/2013 keşide tarihli, 16.520.00 TL. Bedelli 3 adet çekte 1. ciranta ... Mer.San.Tic.Ltd.Şti. imzaların kuvvetle muhtemel ...'in eli ürünü olmadığı..." şeklinde tespitler yapılmıştır.Bilirkişi ... raporunda özetle; "İncelenen davacılar ticari defterlerin açılış ve kapanış tasdikleri bulunduğu, ... Bankası ... nolu 14/03/2023 vade 16.520,00 TL lik 2 adet çekin davacıların ticari defterlerinde ve kendi aralarında tuttukları cari hesaplarda kayıtlı olduğu, ... ile 3.
 Ciranta ... arasında çeklerin keşide tarihinde önce ticari bir ilişki bulunmadığı söz konusu çeklerin davalara verilmesi gerektirecek herhangi bir borçlandırıcı yada alacaklandırıcı ticari ilişkiye defter kayıtlarında rastlanmadığı" şeklinde görüş bildirmiştir. İStanbul 6.İCRa HM 2013/525, 2014/434 K sayılı ilamında; İstanbul ... İCra ... esas sayılı dosya yönünden davacı ...nin imza itirazının kabulü ile takibin durdurulmasına karar verildiği, İstanbul ...İcra Md nün ... ...K sayılı ilamında; İstanbul ... İCra ... esas sayılı dosya yönünden davacı ...nin imza itirazının kabulü ile takibin durdurulmasına karar verildiği, kararın kesinleştiği görülmüştür. UYAP üzerinden yapılan incelemede İstanbul 3.Ağır Ceza Mahkemesinin 2016/355, 2017/46 K sayılı dosyasının İstanbul 2.Ağır CEza MAhkemesinin 2016/345e sayılı dosyası ile birleştirildiği , İstanbul 2.
@@ -100,6 +108,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davacılar vekili ile davalı ... 
 
 ## İstanbul BAM 16. HD 2023/1425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941314100)
+
 MAHKEME KARARI: İstanbul 11. Asliye Ticaret Mahkemesi'nin 31/05/2021 tarihli E. - K. sayılı kararıyla; "...Taraflar arasındaki ihtilafın; senedin kambiyo vasfının haiz olup olmadığı, zamanaşımı süresinin geçirilip geçirilmediğinin tespiti noktalarında toplandığı görülmüştür.Davacı tarafın talebinin İcra İflas Kanunu'nun 71/2 del. 33/a maddesi kapsamında zamanaşımı nedeniyle icranın geri bırakılmasına ilişkin olduğu, işbu hususta icra mahkemesinden talepte bulunulması gerektiği kanaatine varıldığından, davanın reddine" karar verilmiştir.
 
 …
@@ -107,6 +117,8 @@ MAHKEME KARARI: İstanbul 11. Asliye Ticaret Mahkemesi'nin 31/05/2021 tarihli E.
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL 11. ASLİYE TİCARET MAHKEMESİ'nin 31/05/2021 tarihli 2020/630 E. - 2021/390 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2023/1409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938434400)
 
 MAHKEME KARARI: Bakırköy 5. Asliye Ticaret Mahkemesi'nin 19/10/2021 tarihli 2017/594 E. -2021/806 K. sayılı kararıyla; "... dava dışı ...'nın davacının kardeşi konumunda olduğu ve daha önce aynı şekilde imzalanan çeklerin ödenmesi nedeniyle ticari teamül halini aldığı, bu durumun aksinin takip başlatıldıktan sonra iddia edilmesinin iyiniyet kurallarına aykırı olduğu, bu durumda imzaya itirazın da kötüniyetli olduğu, söz konusu çek keşide tarihi ile takip tarihi arasında 3 yıllık zamanaşımı süresinin dolmaması nedeniyle davacı vekilinin senedin adi yazılı senet haline dönüştüğüne ilişkin iddialarına da itibar edilmemesi gerektiği kanaatine varılmıştır. Bu nedenle iyiniyetin korunması gerektiğinden davanın reddine, davalı tarafın kötüniyetli hareket ettiğine dair kanaat edinildiğinden davalı tarafın kötüniyet tazminat talebinin kabulü ile %20 oranında olmak üzere 10.000,00TL tazminatın davacıdan alınarak davalı tarafa verilmesine," karar verilmiştir.
 
@@ -116,9 +128,13 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## İzmir BAM 23. HD 2023/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931669300)
+
 Dosyanın gönderildiği Manisa Asliye Ticaret Mahkemesince ise eldeki davada zamanaşımına uğramış bonoya (senete) dayalı olarak girişilen icra takibine yönelik menfi tespit isteminde bulunulduğu, bononun zamanaşımına uğradığı, Hukuk Genel Kurulu'nun 04.04.2007 gün ve 2007/18-153 E-2007/183 sayılı kararında da benimsendiği gibi zamaşımına uğrayan bononun temel borç ilişkisi bakımından yazılı delil başlangıcı niteliğinde olduğu, TTK hükümleri anlamında bono vasfında olmadığı anlaşılmaktadır. Bu nedenle uyuşmazlık mutlak ticari dava niteliğinde değildir. Davalı taraf tacir olsa da, davacı ... tacir değildir. Bir kimsenin şirket ortağı olması, ona, tek başına tacir sıfatı kazandırmaz. Bu nedenle temel ilişki bakımından nispi ticari dava koşulları da sağlanamamıştır. Hal böyle olunca uyuşmazlığın niteliğine göre Asliye Hukuk Mahkemesinin görevli olduğu anlaşıldığından, davanın, 6100 Sayılı HMK'nun 114/1-c ve 115/2 maddeleri gereğince usulden reddine, görevli mahkemenin Akhisar 2. Asliye Hukuk Mahkemesi olduğu gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## Ankara BAM 22. HD 2023/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951138300)
 
 Mahkemece; takip konusu edilen ve yukarıda ayrıntıları belirtilen çekin süresinde bankaya ibraz edilmediğinden kambiyo senedi vasfını yitirdiği, delil başlangıcı vasfında olduğu, borçlunun TK 35'e göre yapılan takip nedeniyle süresinde takibe itiraz edemediğinden takibin kesinleştiği bu nedenle bu davayı açmakta hukuki yararı bulunduğu, dava ve takip dayanağı teminat amaçlı olarak lehtarına verilen çekin, bankaya süresinde ibraz edilememesi nedeniyle kambiyo vasfını yitirdiği, takibi yapan son ciranta alacaklı açısında yazılı delil başlangıcı vasfını dahi yitirdiği ,bu nedenle söz konusu menfi tespit davasında alacağın varlığını ispat etmesi gereken takip alacaklısı davalı hamil ...'ün, alacağının varlığını ve miktarını yazılı belge ile kanıtlaması gerektiği, ancak alacaklı davalı ...'ün alacağını ispat edemediği, yine çek vasfını yitiren belgeye dayalı olarak iyiniyetli yetkili hamil alacaklı olunduğu itirazının kabul edilmeyeceği, açılan davanın takip alacaklısı davalı ... yönünden kabulü ile davacının adı geçene borçlu olmadığının tespitine, diğer davalıların kambiyo vasfını yitiren çekten dolayı ciro zincirindeki, ciroların etkisini kaybettiği, kambiyo hukuku yönünden herhangi
 bir sıfatlarının bulunmadığı, davacı aleyhinde takip başlatmadıklarından anılan davalılara karşı pasif husumetin bulunmadığı aleyhlerindeki davanın husumet yokluğundan reddine, davalının takibi kötü niyetli olarak başlattığı hususu tam ve kesin olarak ispat edilmediğine karar verilmiş, hükme karşı davalı vekilince istinaf yasa yoluna başvurulmuştur.
@@ -140,6 +156,8 @@ Mahkemece, davacı defterlerinde 2 adet fatura karşılığında 519.200,00.-TL�
 Tarafların istinaf nedenlerine göre; mahkemece tarafların isticvabı ile takip konusu senetlerin hangi nedenle verildiğinin taraflardan sorulması, alınacak beyana göre davacının iddiasını ve davalının savunmasını dayandırdığı maddi vakıaların ayrı ayrı tespit edilmesi ve delillerinin toplanması, 45.000,00.-TL, 5.000,00.-TL, 5.000,00.-TL ve 1.000,00.-TL’lik ödemelerin davalıya yapılıp yapılmadığı hususunda davacı delilerinin toplanarak iddianın ispatı noktasında ve alacaklı defterlerinde kayıtlı olmayan senetler ve “malen” kaydı içeren senetler nedeniyle borçlu olmadığının tespiti bakımından ispat yükünün hangi tarafa düştüğü hususunu açıklığa kavuşturulması ve istirdat davası bakımından zamanaşımının başlangıç tarihi gerekçede gösterilmeden iddia ve savunma kapsamında uyuşmazlığı çözüme ulaştırmaktan uzak iki mali müşavir bilirkişi raporu ile karar verilmesi usul ve yasaya uygun bulunmadığından davacı ve davalının istinaf nedenleri yerinde görülmüştür.
 
 ## Ankara BAM 31. HD 2023/1194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961557200)
 
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Davanın belirsiz alacak davası olarak açılamayacağını, davacının alacağına geç kavuşmasında müvekkili kuruluşun kusurlu bulunduğunun kabulü anlamına gelmemek kaydıyla davacı tarafından da belirtildiği üzere teminat mektubu bedeli olan 4.000.000,00 USD'nin, davacının seçimlik hakkını bu yönde kullanmış olması nedeniyle 23/03/2012 (fiili ödeme tarihi) günü tahsil edilmesinin nedeninin 2004 yılında bu taleple ikame olunan davaya ilişkin yargılama sonucuna göre alacağın anılan tarih itibariyle ödenebilir hale gelmiş olması olduğunu, bu noktada müvekkili kuruluşa atfedilebilecek bir kusur bulunmadığının aşikar olup eldeki davaya konu munzam zarar isteminin koşullarının somut olayda vücut bulmadığını, bu itibarla davanın reddine karar verilmesi gerektiğini, kaldı ki Ankara 3.
 

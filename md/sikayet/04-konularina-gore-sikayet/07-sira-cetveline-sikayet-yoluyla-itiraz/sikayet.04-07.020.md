@@ -21,11 +21,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2024/1727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048711500)
+
 K A R A R Dava, Sıra Cetveline İtiraz talebine ilişkindir. Bakırköy ... İcra Hukuk Mahkemesince,"...Bakırköy ... İcra iflas Müdürlüğünün ... iflas sayılı dosyasında iflas idare memurlarınca düzenlenen sıra cetvelinde şikayet edenin alacağının 4. Sıra kaydına alındığı söz konusu alacağın kabul edildiği görülmüştür. Yukarıda icra iflas kanunu madde 235/4 ve 227 maddede sıra cetveline şikayet koşulları anlatılmıştır. Şikayet şartları sayılıdır, bu şikayet nedenleri usulüdür, işçilik alacağının iflas masasına imtiyazlı alacak olarak 1. Sırada kayıt edilmesi istemli şikayet kayıt kabul davasının konusudur, kayıt kabul davası sıra cetveline itiraz dava yoludur ve Asliye Ticaret Mahkemesinde görülür (İİK 235/1 Hükmü gereğince) şikayetçinin şikayeti Asliye Ticaret Mahkemesinin yargılama konusuna girdiği..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 3. Asliye Ticaret Mahkemesince,"..
 Davacının dava dilekçesinde uyuşmazlığın sıra cetvelinde yer alan alacağın esası ve miktarına ilişkin olmadığı, davacının yalnızca sıraya ilişkin itirazda bulunduğu, esasen davacı alacağının iflas masasına kayıt ve kabulüne karar verildiği(4.sırada kayıt olduğu), ancak tüketici olması ve tüketici alacağının olduğu belirtilen alacağın 1.sıraya kaydı yerine 4.sıraya kaydının yapılmasından ötürü davacının yalnızca sıraya ilişkin itirazda bulunduğu, alacak iflas masasına kayıt ve kabul edildiği dolayısıyla alacağın esası ve miktarı hakkında ihtilaf da bulunmadığı, İİK 142/3. maddesi hükmü uyarınca sıra cetvelinde yalnızca sıraya yönelik yapılan itirazların İcra Mahkemesinin görev alanında kaldığı anlaşıldığından eldeki uyuşmazlık bakımından İcra Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. İcra ve İflas Kanununun 142 nci maddesine göre sıra cetveline itiraz davaları, kural olarak genel mahkemede görülür; itiraz, sadece sıraya ve icra müdürünün icra hukuku kurallarına uygun davranmadığına ilişkin ise görev icra mahkemesindedir (İİK.m.142/son). Somut olayda, davacı müflis şirket aleyhine açmış olduğu tazminat davası sonucu Bakırköy 1.
 Tüketici Mahkemesince verilen tazminat kararı doğrultusunda iflas masasınca düzenlenen sıra cetvelinde tüketici konumunda olması sebebiyle ilk sırada olması gerekirken 4. Sırada yer aldığı belirtilerek sıra cetveline itirazda bulunmuştur. Davacının itirazının, alacağı imtiyazlı alacak olması ve üst sırada olması gerekirken 4.Sıraya alındığı iddiası olduğu, alacağın esasına ve miktarına yönelik bir şikayet bulunmadığı, itirazın şikayet niteliğinde bulunduğu anlaşılmakla, uyuşmazlığın Bakırköy 9. İcra Hukuk Mahkemesince görülüp sonuçlandırılması gerektiği anlaşılmıştır.
 
 ## İstanbul BAM 45. HD 2024/653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027032800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; ''... İstanbul ...
 
@@ -45,6 +49,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 3. HD 2023/1462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891979300)
+
 Tic.Ltd.Şti sadece 110.000,00 TL'yi iade etmekle yükümlüdür." hükmünün muacceliyet şartının da gerçekleştiğini ileri sürerek kararın kaldırılmasıı talep ve istinaf etmiştir. Dava, taraflar arasında yapılan protokol hükümlerine dayalı alacağın tahsili talebiyle başlatılan takibe vaki itirazın iptali istemine ilişkindir. Davacı, dava dışı borçlusu hakkında yaptığı takip sırasında İİK'nın 89. Maddesi gereğince borçlunun alacaklısı şirket olan ... A.Ş. Tarafından icra dosyasına yapılan ve dosyadan kendisine ödenen bedelin, aynı borçlunun alacaklısı davalı şirket tarafından da borçlu aleyhine takip yapıldığı, takibin kesinleştiği nedenleriyle icra dosyasından yapılan ödemenin aralarında paylaştırılıdığını, bilahare şikayet taleplerinin kabulü sonucu icraya ödeme yapıldığından ödenen paranın iadesini talep etmektedir. Taraflar arasında yapılan 04.06.2014 tarihli protokolde " İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosya alacaklısı ... Tic.Ltd.Şti. ile Ankara ... İcra Müdürlüğü'nün ... Esas sayılı dosya alacaklısı ... Ltd.Şti arasında dosyaya üçüncü şahıs ... İşletmecilik A.Ş. Tarafından yatırılan parayla aşağıdaki şekilde anlaşılmıştır. Sıra cetveli düzenlenmesi halinde ...
 Tic.Ltd.Şti.'ne isabet edecek Miktar k toplam 110.000,00 TL(Yüzonbin)üzerinde taraflar anlaşmışlardır.... Çekler ödendiğinde üçüncü şahıs ... A.Ş. Tarafından yatırılan miktar ile ilgili yapılacak sıra cetvelinden kaynaklanan ... Tic.Ltd.Şti. tarafından ... Ltd.Şti.'den hiç bir hak talep edilmeyecektir. Sıra cetveline itiraz olması ve paranın iadesinin istenilmesi durumunda ... Tic.Ltd.Şti. Sadece 110.000,00 TL'yi ödemekle yükümlü olacaktır" şeklinde düzenlenmiştir. Protokole ilişkin taraflar arasında ihtilaf yoktur. Ankara 16. İcra Hukuk Mahkemesi'nin 10/10/2013 tarih ve 2013/404 E/- 2013/634 K sayılı dosyasında davacı ... tarafından davalı ... aleyhine, Ankara ... İcra Müdürlüğünün ... esas sayılı dosyasıyla icra takibi başlatıldığını, ödeme emrinin borçluya tebliğ edildiğini ancak borcun ödenmediğini, borçlunun ... İşl.
 
@@ -53,6 +59,8 @@ A.Ş'nin Ankara ... icra müdürlüğü dosyasına 20.02.2013 havale tarihli ver
 sonunda verdiği raporunda; icra müdürlüğü tarafından 3.kişideki alacak üzerindeki hacizler dikkate alındığında İİK.nun 140.maddesi uyarınca sıra cetveli düzenlenmesi için işlem yapması gerekirken davalıya ödenmesini uygun olmadığı, sıra cetveli düzenlemei yetkisinin de sıra cetvelinde ilk ve kesin haciz sahibi olan alacaklı icra müdürlüğünce düzenlenmesi gerektiği şeklinde rapor vermiştir. Tüm dosya kapsamına göre, İstanbul'dan gönderilen 17.10.2012 tarihinde haciz yazısının yazıldığı ve 17.10.2012'de ödeme emrinin borçluya tebliğ edildiği ve ... A.Ş'nin kendilerine haciz müzekkeresinin 17.10.2012'de tebliğ edildiğinin dilekçelerinde belirterek 15.10.2012'de Ankara ...İcra Müdürlüğü tarafından haciz konulduğu şeklinde cevap verildiği, Ankara ...
 
 ## İzmir BAM 17. HD 2023/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910365800)
 
 Davacı vekili istinaf dilekçesinde özetle; İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/992 Esas sayılı dosyasında müvekkili tarafından, İzmir 2. İcra Müdürlüğü 2017/3784 Esas sayılı dosyasından 13.10.2022 tarihli sıra cetveline esas olmak karar tensip tutanağı ile düzenlenmiş olan sıra cetveline itiraz davası açıldığını, mahkeme tarafından, dava dosyasından verilen 19.12.2022 tarihli karar ile Ticaret Mahkemesinin görevsiz olduğuna, Asliye Hukuk Mahkemesinin görevli olduğuna karar verildiğini, İzmir 7.
 
@@ -70,6 +78,8 @@ Dava, sıra cetvelindeki davalının sıra ve alacak miktarına itirazına iliş
 
 ## İstanbul BAM 17. HD 2022/1410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832257100)
+
 …
 
 : Dava, İİK'nun 235. maddesi gereği alacağın masaya kaydına yöneliktir. İİK'nun 235. maddesinde, sıra cetveline itiraz edenlerin, cetvelin ilanından itibaren 15 gün içinde iflasa karar verilen yerdeki Asliye Ticaret Mahkemesine dava açmaya mecbur oldukları, 223’üncü maddenin üçüncü fıkrası hükmünün mahfuz olduğu belirtilmiştir. Maddede düzenlendiği üzere, sıra cetveline itiraz davası açma süresi 15 gündür. Süre, sıra cetvelinin ilanından itibaren başlar. İİK'nun 166. maddedeki gazetelerde yapılan ilanlardan en son ilan tarihinden itibaren işlemeye başlar. İflas masasına alacak yazdırırken, tebligatı kabulü elverişli adres gösterilerek, Adalet Bakanlığınca çıkarılan tarifede gösterilen yazı ve tebliğ giderlerini avans olarak vermek suretiyle, İflas idaresince alınacak kararların kendisine tebliğ edilmesini istemiş olan alacaklılara, alacaklarının kabul veya ret edildiği ayrıca tebliğ edilir (İİK 223. M). Bu alacaklılar için sıra cetveline itiraz davası açma süresi, sıra cetvelinin ilanından itibaren değil, bu tebligatın yapıldığı tarihten itibaren işlemeye başlar. Çünkü 235. maddede açıkça 223. maddesi saklı tutulmuştur.
@@ -83,6 +93,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın istin
 
 ## İstanbul BAM 17. HD 2020/1675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592847600)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, İİK 235. maddesi gereğince açılmış olan sıra cetveline itiraz ( kayıt kabul) davasıdır. İİK 235. maddede, sıra cetveline itiraz edenlerin, cetvelin ilanından itibaren 15 gün içinde iflasa karar verilen yerdeki ticaret mahkemesine dava açmaya mecbur oldukları, 223’üncü maddenin üçüncü fıkrası hükmünün mahfuz olduğu belirtilmiştir. Maddede düzenlendiği üzere, sıra cetveline itiraz davası açma süresi 15 gündür.Süre, sıra cetvelinin ilanından itibaren başlar. İİK 166. maddedeki gazetelerde yapılan ilanlardan ,en son ilan tarihinden itibaren işlemeye başlar.İflas masasına alacak yazdırırken, tebligatı kabule elverişli adres gösterilerek, Adalet Bakanlığınca çıkarılan tarifede gösterilen yazı ve tebliğ giderlerini avans olarak vermek suretiyle, İflas idaresince alınacak kararların kendisine tebliğ edilmesini istemiş olan alacaklılara, alacaklarının kabul veya ret edildiği ayrıca tebliğ edilir (İİK 223. m).Bu alacaklılar için sıra cetveline itiraz davası açma süresi , sıra cetvelinin ilanından itibaren değil, bu tebligatın yapıldığı tarihten itibaren işlemeye başlar.Somut olayda, İstanbul Anadolu ... İcra Müdürlüğünün ...
 İflas dosyası için verilen 13.02.2014 tarihli İflas Müdürlüğü yazı cevabında, Kadıköy 1. Asliye Ticaret Mahkemesinin 2011/655 Esas sayılı dosyasında 26.12.2012 tarihinde iflasına karar verilen müflis ... A.Ş ‘nin tasfiye işlemlerinin basit tasfiye olarak yapılmasına karar verildiği, İflas kararının kesinleştiği, davacıların 377.889,09 TL ‘lik alacak talebinde bulunduğu, alacağa konu Bakırköy 13. Asliye Ticaret Mahkemesinin 2013/289 Esas, 2013/99 Karar sayılı ilamının kesinleşmemiş olduğundan alacağın ihtilaflı olarak kabulü ile kesinleşmeye göre işlem yapılmasına, müflis masasına başvuran alacaklıların alacağı için İİK ‘nın 206. maddesi, gereğince yapılacak olan sıra cetveli ile değerlendirileceği ve sıra cetveline göre dağıtım söz konusu olacağı için adi alacağa konu takas mahsup talebinin reddine karar verildiği, sıra cetvelinin 30.01.2014 tarihli ...
 
@@ -91,6 +103,8 @@ DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, İİK 235. maddesi gereğince aç�
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere,1- Davacılar vekilinin istinaf başvurusunun KABULÜNE,2- İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2014/1221 Esas, 2019/803 Karar ve 18.09.2019 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2019/2220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550370200)
 
 …
 

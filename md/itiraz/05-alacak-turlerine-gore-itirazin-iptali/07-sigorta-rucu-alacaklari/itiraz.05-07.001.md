@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/1001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638312000)
+
 Davacı vekili 12.11.2013 harç tarihli dava dilekçesinde; Kars 2. İcra Dairesinin 2012/1146 E. sayılı dosyasında yapılan icra takibinde davalının 04.11.2012 tarihli itiraz dilekçesi ile borca ve ferilerine itiraz etmesi üzerine takibin durduğunu, yapılan itirazda herhangi bir neden belirtilmediği gibi itirazın da haklı bir yanı bulunmadığını ileri sürerek takibe vaki itirazın iptaline, takibin devamına, davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
 …
@@ -119,6 +121,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2024/705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124193200)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket tarafından yurtiçi karayolu taşıyıcı sorumluluk sigorta abonman poliçesi ile sigortalanan emtianın davalı ...'ın sevk ve idaresindeki araç ile taşınması sırasında 29.08.2010 tarihinde meydana gelen yangın sebebiyle hasar gördüğünü, davalılardan ...'un araç maliki, taşıyan ve işleten sıfatına sahip olduğunu, sigortalı emtianın zarar görmesi nedeni ile oluşan 16.949,70 TL hasar bedelinin sigortalıya ödendiğini, bu kapsamda davalılar aleyhine icra takibi başlatıldığını, ancak itiraz üzerine takibin durduğunu ileri sürerek, itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -141,6 +145,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının değiş
 
 ## Yargıtay 4. HD 2023/8867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961125900)
+
 İlk derece mahkemesince; davalının süresi içerisinde yerleşim yeri mahkemesi olan Urla Mahkemelerinin yetkili olduğu yönündeki yetki itirazında HMK'nın 6 ve 6502 ... yasanın 73/5. maddesi uyarınca haklı olduğu gerekçesiyle davanın yetkisizlik nedeniyle usulden reddine, kararın kesinleşmesini müteakip süresi içerisinde yapılacak talep halinde dosyanın yetkili Urla Asliye Hukuk Mahkemesine (Tüketici Mahkemesi sıfatıyla) gönderilmesine karar verilmiştir.
 
 …
@@ -153,6 +159,8 @@ Zarar gören hak sahiplerine ödemede bulunan zorunlu trafik sigortacısı, kend
 Kanun'un genel yetki kuralları çerçevesinde ve özellikle anılan yasanın 6, 15 ve 16 ncı maddelerinin birinci fıkraları ile 6502 ... Kanun'un 73 üncü maddesinin beşinci fıkrasına göre belirlenecektir. (Yargıtay Hukuk Genel Kurulu’nun 19.10.2005 gün ve 2005/11-543 esas, 2005/590 karar ... kararı ile Yargıtay (Kapatılan) 17. Hukuk Dairesi'nin 26.05.2008 tarihli, 2008/1337-2018/2939 ... kararı ile 10.11.2008 tarihli, 2008/3753-2008/5181 ... kararı da bu yöndedir.) Dolayısıyla uyuşmazlığın İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi'nin ilgili kararına göre giderilmesi gerekir.
 
 ## Yargıtay 11. HD 2022/4805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793136700)
 
 Davacı vekili, müvekkili tarafından sigortalı Heper Metal Döküm Sacaret A.Ş.'ye ait emtianın nakliyat emtia sigorta poliçesi ile teminat altına alındığını, sigortalıya ait av saçması cinsi emtianın toplam 24.480 brüt ağırlığında ve 24 adet olarak ...numaralı konteynere yüklenerek 02/07/2017 tarihli ve LH003815 nolu konişmento tahtında Northern Debonair gemisi ile İzmir'den Fransa'nın Fos Sur Mer Limanına taşındığını, emtiaların alıcıya teslimi sırasında bir kısmının hasarlı ve patlak olduğunun tespit edildiğini, hasar ile ilgili ekspertiz incelemesinin yapıldığını, ekspertiz raporunda konteynerin taban tahtalarının iki yerden kırıldığının ve bu kırılmaların konteynerlerin elleçlenmesi sırasında bir darbe aldığının ve sert şekilde gemiye, diğer konteynerlerin üzerine istiflendiğinin tespit edildiğini, hasarın davalıya sigortalı tarafından ihtar edildiğini, hasar nedeniyle alıcı firmanın sigortalı firmaya 14.724,36 Euro eksik ödeme yaptığını, emtia ile ilgili sovtaj araştırmasının yapıldığını ve bir kısım alıcı firma tarafından başka bir firmaya hurda olarak satıldığını, bu tutarın zarar hesaplaması yapılırken düşürüldüğünü, davalı tarafından hasar bedelinin ödenmemesi nedeniyle
 davalı hakkında başlatılan takibe itiraz edildiğini ileri sürerek itirazın iptali ile %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
@@ -170,6 +178,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 17. HD 2018/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409757200)
+
 Davacı vekili; müvekkiline zorunlu mali sorumluluk sigortalı, davalı ...'a ait, diğer davalı ...'nin sürücüsü olduğu araç ile, sürücüsünün alkollü iken gerçekleşen kazasında ölen kişinin hak sahiplerine 15.371,00 TL ödendiğini, ödenenin rücuan tahsili amacı ile takip başlatıldığını açıklayıp itirazın iptali ile 15.271,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ..., aracı diğer davalıya sattığını, sorumluluğunun bulunmadığını savunmuştur.Davalı ..., kaza sırasında alkollü olduğunu belirtmiştir.Mahkemece yapılan yargılama neticesinde, alınan bilirkişi raporu ve tüm dosya kapsamına göre davacının davalı ... (mirasçıları) aleyhine açmış olduğu itirazın iptali davasının reddine, davacının davalı ... aleyhine açmış olduğu davanın kabulü ile 15.371,00 TL rücuen tazminat alacağının bu davalıdan tahsiline karar verilmiş; hüküm, davalı ... ve ...'nin vasisi ... tarafından temyiz edilmiştir.
@@ -185,6 +195,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... ve ...'nin va
 
 ## Yargıtay 17. HD 2017/10972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385289800)
+
 Davacı vekili, davacıya sigortalı konuta, davalı tarafından kurulan güvenlik kamera kayıt sisteminde başlayan yangın nedeniyle sigortalı konutta hasar oluştuğunu, yangından önce de kamera kayıt sisteminden kıvılcımlar çıktığı için sigortalının davalıdan arızayı gidermesini talep ettiğini, ancak davalının sattığı maldaki ayıbı gidermediğini, yangında oluşan hasar nedeniyle sigortalıya ödenen 4.140,78 TL'nin davalıdan rücuen tahsili için başlatılan takibe davalının itiraz ettiğini, itirazın haksız olduğunu belirterek ... takibine yapılan itirazın iptalini ve ... inkar tazminatının davalıdan tahsilini talep etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -198,6 +210,8 @@ Somut olayda; davacının sigortalısı olan ... 'a ait konuta, davalı tarafın
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/5299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360967300)
 
 Davacı vekili, müvekkili olan şirkete 0001-0210-039226955 poliçe nosu ile zorunlu trafik sigortalı ... plakalı aracın 17.06.2012 tarihinde araç maliki ...'in sevk ve idaresindeyken ... plakalı araca çarparak aracın hasar görmesine sebebiyet verdiğini, ... plakalı aracın malikine müvekkil şirket tarafından ... koşulları gereğince düzenlenen ekspertiz raporuna müsteniden ve sigortalı araç sürücüsünün (davalının) kusurlu olması nedeniyle 7.060,88 TL hasar tazminatının 12.02.2013 tarihinde ödendiğini, 7.060,88 asıl alacak, 539,72 TL işlemiş faiz olmak üzere toplam 7.660,60 TL için ... 1. ... müdürlüğünün 2013/9338 Esas sayılı dosyası ile alacağın rücuen tahsili için ... takibi başlatıldığını belirterek, davalı borçlunun takibe itirazının iptaline karar verilmesini talep etmiştir.
 
@@ -214,6 +228,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2017/2497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328741400)
+
 Dava, trafik kazası nedeniyle sigortalıya ödenen tazminatın rücuan tahsili amacıyla yapılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -222,15 +238,19 @@ Somut olayda, uyuşmazlık, 6102 sayılı TTK'nın 1472. (6762 sayılı TTK'nın
 
 ## Yargıtay 20. HD 2017/580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319039900)
+
 …
 
 ... 9. Asliye Hukuk Mahkemesince, davanın site yönetimi sigorta poliçesine dayalı olarak yapılan ödemeye dayalı rücu talepli takibe yönelik itirazın iptali talebiyle açıldığını, davacı ... şirketinin poliçe ile bağlantılı olarak açtığı davanın halefi olduğu sigortalının tabi olduğu hükümlere göre değerlendirilmesi gerektiği, sigortalı ... Evleri Site Yöneticiliği tarafından poliçeye dayalı yapılan takip sonrası davacı ... şirketince sigortalıya ödeme yapıldığı, ekspertiz raporu ve dosya kapsamına göre site eski yöneticisi ...'dan yapılan ödemenin rücuen tahsili talebinin site yönetimi adına halefiyet yoluyla yapılan bir talep olduğu, bu nedenle davada 634 sayılı Kat Mülkiyeti Kanununun uygulanması gerektiği, davalı ...'un da taraf olarak yer aldığı ... 20. Asliye Hukuk Mahkemesinin 2011/38 E. sayılı dosyasında yönetim planı ve tapu kayıtlarına göre taşınmazda toplu yapı yönetimine geçildiğinin belirlendiği, 634 sayılı Kanunun Ek-1 maddesine göre davada sulh hukuk mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 …
 
-Dosya kapsamında, davacı ... şirketi tarafından site yönetimi sigorta poliçesi ile dava dışı sigortalı bulunan ... Evleri Sitesinin 24.05.2009 ile 10.10.2010 tarihleri arasında site yönetiminde bulunan Yönetim Kurulu Başkanı davalı ... ile site müdürü dava dışı Yaşar Saraç'ın 18.01.2011 ve muhtelif tarihlerde görevi kötüye kullanarak asılsız faturalar alma, faturalarda yapılan gider veya alımlara fiyatları gerçeklerin üzerinde gösteren faturalar alma ve siteye ait parayı kendi zimmetine geçirme suretiyle emniyeti suistimal etmesi ve site yönetiminin zarar görmesi nedeniyle, 6102 sayılı TTK'nın 1472 (6762 sayılı TTK.nin 1301) maddesi uyarınca sigorta şirketi tarafından sigortalısına ödenen tazminatın, davalılardan rücuan tahsili istemiyle başlatılan icra takibine yapılan itirazın iptaline karar verilmesi isteminden kaynaklanmaktadır.
+Dosya kapsamında, davacı ... şirketi tarafından site yönetimi sigorta poliçesi ile dava dışı sigortalı bulunan ... Evleri Sitesinin 24.05.2009 ile 10.10.2010 tarihleri arasında site yönetiminde bulunan Yönetim Kurulu Başkanı davalı ... ile site müdürü dava dışı ...'ın 18.01.2011 ve muhtelif tarihlerde görevi kötüye kullanarak asılsız faturalar alma, faturalarda yapılan gider veya alımlara fiyatları gerçeklerin üzerinde gösteren faturalar alma ve siteye ait parayı kendi zimmetine geçirme suretiyle emniyeti suistimal etmesi ve site yönetiminin zarar görmesi nedeniyle, 6102 sayılı TTK'nın 1472 (6762 sayılı TTK.nin 1301) maddesi uyarınca sigorta şirketi tarafından sigortalısına ödenen tazminatın, davalılardan rücuan tahsili istemiyle başlatılan icra takibine yapılan itirazın iptaline karar verilmesi isteminden kaynaklanmaktadır.
 
 ## Yargıtay 12. HD 2015/30996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174048400)
 
 Alacaklı .... tarafından, borçlular aleyhine, sigortalı araç hasar bedelinin rücuen tahsili amacıyla yapılan genel haciz yoluyla takipte; şikayetçi borçluların icra müdürlüğüne itiraz ettikleri, icra müdürlüğünce takibin durmasına karar verilmesi ile duran takibin devamını sağlamak için alacaklı vekilinin, itirazın iptali istemi ile ....Sulh Hukuk Mahkemesine başvurduğu 15.02.2012 tarih ve 2011/471 Esas 2012/149 Karar sayılı ilamı ile itirazın iptaline, takibin devamına ve alacaklı aleyhine %40 tazminata hükmedilmesine karar verildiği, kararın borçlular tarafından temyiz edildiği ve Yargıtay 17.Hukuk Dairesinin 10/10/2012 tarih 2012/5906 Esas-10810 Karar sayılı bozma ilamı sonrasında yerel mahkemeye iadesi ile yeniden esasa kaydı ile ....Sulh Hukuk Mahkemesinin 27/11/2013 tarih ve 2013/192 Esas 2013/1252 Karar sayılı ilamında takip edilmeyen davanın HMK'nun 320/4 maddesi gereğince davanın açılmamış sayılmasına karar verildiği, bu kararın bu kez alacaklı tarafından temyizi ve Yargıtay denetimi neticesinde bozulması sonrasında ...Sulh Hukuk Mahkemesinin 29/12/2014 tarih ve 2014/724 Esas 2014/ 1335 Karar sayılı ilamı ile davanın HMK'nun 150.maddesi gereğince davanın açılmamış
 sayılmasına karar verilerek kesinleştiği ve bu süreç içerisinde borçluların icra tehdidi altında icra dosyasına takip borcunu yatırmış olduğu anlaşılmıştır.

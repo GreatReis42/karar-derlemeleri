@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2016/3096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209578900)
+
 Dava, davalı kiraya verenin tek taraflı olarak belirlediği kira artışından dolayı talep ettiği kira farkı ve gecikme zammı nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -42,6 +44,8 @@ SONUÇ:Yukarıda açıklanan nedenle davalının temyiz itirazının kabulü ile
 
 ## Yargıtay 6. HD 2015/11450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141916400)
+
 Dava, davacı kiracı tarafından davalı kiraya veren aleyhine açılan menfi tespit istemine ilişkindir.
 
 …
@@ -53,6 +57,8 @@ Dava, davacı kiracı tarafından davalı kiraya veren aleyhine açılan menfi t
 SONUÇ:Yukarıda (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/11073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146077700)
 
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibi nedeniyle kiracının borçlu olmadığının tespiti istemine ilişkindir.
 
@@ -71,6 +77,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2015/9992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149535400)
+
 Takibe dayanak yapılan ve hükme esas alınan 1.7.2007 başlangıç tarihli ve 2 yıl süreli A-16 nolu dükkan için düzenlenen kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmenin hususi şartlarının 13. maddesinde: “dönem sonunda kiracılar kiralananda oturmaya devam etmek isterlerse taraflar, yeniden bir araya gelerek, yeni döneme ilişkin olarak yazılı sözleşme yapacaklardır. Gerek bu halde gerekse sözleşmenin kendiliğinden yenilenmesi halinde gelecek her bir yeni dönem kira bedeli 2.yıl için kira artışı %10 oranında artırılarak ödenecektir.” hükmüne yer verilmiştir. Birleşen davanın davacısı kiraya veren tarafından bu kira sözleşmesine dayanılarak tahliye talepli olarak 10.1.2012 tarihinde başlatılan Sincan 2 İcra Müdürlüğünün 2012/115 sayılı takip talebi ile 1.7.2008 -1.7.2009-1.7.2010 ve 1.7.2011 tarihlerinde başlayan dönem kira bedelleri farkı olan toplam 174.100 TL kira alacağının tahsilini talep etmiştir. Ödeme emri davalı borçluya 16.1.2012 tarihinde tebliğ edilmiştir. Davalı borçlu süresinde yaptığı itirazında "borca ve ferilerine itiraz ettiğini” beyan etmiştir.
 Borçlu kiracı Ankara Batı 2 SHM 2012/1003 Esas sayılı 31.1.2014 tarihinde açtığı dava ile Sincan 2 İcra Müdürlüğünün 2012/115 Esas sayılı takip sebebiyle borçlu olmadığının tespitini talep etmiştir. Kiraya veren alacaklı ise Sincan 1 S.H.M. 2013/211 esas sayılı 10.8.2012 tarihinde açtığı dava ile itirazın iptalini talep etmiştir. Her iki dosya birleştirilerek Ankara Batı 2 SHM 2012/1003 esas sayılı dosya üzerinden yargılamaya devam edilmiştir. Yapılan yargılama sonunda birleşen davanın kabulüne karar verilerek itirazın iptaline ve takibin 78.959 TL miktar üzerinden devamına ve kabul edilen miktar üzerinden davacı lehine %20 icra inkar tazminatının tahsiline karar verilmiştir. Birleşen davanın dava dilekçesinde dava değeri 195.922.41 TL olarak belirtilip bu miktar üzerinden harç yatırılmış isede takip talebinde alacak miktarı 174.100 TL olup ve bu miktar üzerinden itirazın iptali istendiğine göre kabul edilen miktar bu miktardan mahsup edildiğinde itirazın iptal davasının 94.141 TL kısmı yönünden red edildiğinin kabulü gerekir.
 O nedenle menfi tespit davasının bu miktar üzerinden kabulü ile Sincan 2 İcra Müdürlüğünün 2012/115 Esas sayılı takip dosyasında asıl davanın davacısı kiracının 94.141 TL borçlu olmadığının tespitine karar verilmesi ve bu miktar üzerinden talep doğrultusunda asıl davanın davacısı lehine icra inkar tazminatına hükmedilmesi gerekirken yazılı şekilde menfi tespit davasının reddine karar verilmesi doğru değildir.
@@ -80,6 +88,8 @@ O nedenle menfi tespit davasının bu miktar üzerinden kabulü ile Sincan 2 İc
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/3198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146769100)
 
 Dava, kiracı tarafından açılan kira sözleşmesiyle kurulmuş bulunan hukuki ilişkiden dolayı borçlu olmadığının tespiti ile fazladan ödenen kira bedelinin iadesi ve yapılan ek bina bedelinin tahsili istemine ilişkindir.
 
@@ -99,6 +109,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2015/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146996300)
+
 Dava, kira alacağının tahsili için başlatılan icra takibinden dolayı borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -114,6 +126,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 6. HD 2015/846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148023800)
+
 İcra takibinde ve davada dayanılan ve hükme esas alınan 20.08.2010 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile ... uçak davalı kiracıya kiralanmıştır. Sözleşmenin özel şartlar bölümü 4 / e maddesinde, kiraya verenin bugüne kadar olan uçuş saatleri ve sorumlulukları kabul ettiği, bundan doğacak olan masrafları üstleneceği, kiracının uçağı işletmesine devraldığı motor, pervane ve uçuş saatinden geçerli olmak üzere uçağın 50-100 ve 200 saatlik bakımlarından ve uçağın uçuşa elverişiliklerini yaptırmaktan sorumlu olduğu, ancak uçağı devrederken uçuşa elverişli olarak devredeceği ya da uçuşa elverişlilik masraflarını karşılayacağı, 4 / h maddesinde, kiracının uçuş saati olarak aylık 50 Dolar ödeyeceği, 4 / ı maddesinde de, kiraya verenin ... Kulübü'ne olan 12.000 Dolarlık borcunun kiracı tarafından ödendiği, bu meblağın yapılacak uçuş saatlerinden 240 saati karşılamak suretiyle düşüleceği kararlaştırılmıştır. Bu şartlar geçerli olup tarafları bağlar.
 Davalı kiracı, sözleşme gereğince davacı kiraya verenin sorumluluğunda olmasına karşın, kendisi tarafından yapılan kiralanan uçağın zorunlu masraflarının tahsili için davacı hakkında İstanbul 21. İcra Müdürlüğü'nün 2012 / 2207 sayılı dosyası ile 24.02.2012 tarihinde icra takibi başlatmıştır. Takip itiraz edilmeksizin kesinleşmiştir. Davacı 16.03.2012 tarihinde açmış olduğu işbu dava ile söz konusu icra takibi dolayısıyla borçlu olmadığının tespitini talep etmektedir. Sözleşmenin özel hükümleri gereği davacı kiraya veren kiralanan uçağın bakım ve onarım masraflarından sorumludur. Bu konuda davalının sunmuş olduğu ticari defterler, belge ve faturalar ile mahkemece yapılan keşif ve alınan bilirkişi raporunda uçağın uçuşa elverişli hale getirilmesi için yapılan bakım ve onarım masraflarının 12.556.45 TL olduğu saptanmış, bu bedele sözleşme gereği davalının davacı adına İstanbul Havacılık Kulübü'ne yapmış olduğu 12.000 Dolar karşılığı 21.141.60 TL ödeme de eklenerek davacının sorumlu olduğu borç miktarı 33.698.05 TL olarak hesaplanmıştır.
 Her şeyden önce icra takibinin konusunu davalının davacının sorumluluğunda olmasına karşın kendisi tarafından uçak için yapılan zorunlu masraflar, bakım ve onarım giderleri oluşturmaktadır. Hesaplamaya dahil edilen 12.000 Dolar davalının sözleşme gereğince ödemesi ve kira bedelinden mahsup edilmesi gereken bir miktar olup, davalı tarafından icra takibinde ve takip talepnamesinde alacağın kaynağı uçak için yapılan zorunlu masraflar olarak gösterilmiştir. İşbu davanın konusu ise, anılan icra takibi dolayısıyla borçlu olunmadığının tespitidir. Bu durumda mahkemenin uyuşmazlığı bu çerçevede inceleyip değerlendirmesi gerekir. Kaldı ki, yukarıda açıklandığı üzere, 12.000 Dolarlık ödeme kira bedeline mahsuben davalı kiracı tarafından ödenmesi gereken bir miktar olup, kira sözleşmesi halen feshedilmemiş olduğundan ve geçerliliğini sürdürdüğünden, bu bedel ancak kira sözleşmesinin sonunda davalının ödemesi gereken kira borcunun bu miktarın altında kalması halinde, fazla ödenen kira parası olarak talep konusu yapılabilir.
@@ -125,11 +139,15 @@ SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 6. HD 2015/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148162700)
+
 Hükme esas alınan 07.09.2011 başlangıç tarihli ve bir yıl süreli sözleşmede kiraya veren M.. E.. adına Annesi D.. K.., kiracı ise ... Plan Seyahat İnşaat Turizm Proje Yönetim Danışmanlık Sanayi Ticaret ve Limited şirketi olup sözleşmeyi T.. S.. müşterek ve müteselsil kefil olarak imzalamıştır. Takibe konu kira bedelleri kefilin sorumlu olduğu süre içinde kalan ay kira bedellere ilişkin bulunduğundan sözleşmeyi kefil olarak imzalayan T.. S.. anahtar teslim tarihi olan 30.03.2012 tarihine kadar kira bedellerinden sorumludur. Bu nedenle sözleşmenin müşterek ve müteselsil kefili olan T.. S..’ın tahliye tarihi 30.03.2012 tarihine kadar kiralardan sorumlu tutulması gerekirken yazılı gerekçeyle bu kefil hakkında da borçlu olmadığının tespitine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan 2 nolu bentte yazılı nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca asıl davaya ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/14673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97568700)
 
 Dava kira sözleşmesinin baştan itibaren geçersizliğinin tespiti ve feshi ile ilk yıl kira bedeline karşılık verilen beş adet bononun iptali istemine ilişkindir.
 
@@ -169,6 +187,8 @@ SONUÇ:Yukarıda 2 ve 3 nolu bentlerde açıklanan nedenlerle hükmün BOZULMASI
 
 ## Yargıtay 6. HD 2014/12579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520229600)
+
 Davacılar vekili asıl ve birleşen davada; davalı ... ile müvekkili şirket arasında davalıya ait tesisin kiralanması konusunda 29.02.2012 başlangıç tarihli ve 10 yıl süreli sözleşme yapıldığını, sözleşmeyi diğer davacıların şahit ve kefil olarak imzaladıklarını, müvekkilinin kira sözleşmesi uyarınca 30.06.2012 tarihli 37.000 bedelli çek ve 15.05.2013 vade tarihli 40.000 TL bedelli senet düzenleyip davalıya verdiğini, ancak davalının kiralanan yeri müvekkiline teslim etmeden önce dava dışı ...’a kiralayarak sözleşmenin ifasını imkansız kıldığını, ifa imkanı kalmayan sözleşme uyarınca alınan çek ve senetlerin iadesi gerektiğini, davalının söz konusu çek ve senedi kötü niyetli olarak ... devir ve ciro ederek takibe koyduklarını belirterek sözleşmenin feshine, kira bedeli karşılığı davalıya verilen çek ve senedin iptaline, mecur için yapılan 500 TL harcamanın davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -181,6 +201,8 @@ Nitekim davalı sıfatı taşımadığı halde davalı sıfatı ile beyanı alı
 SONUÇ: Davacı vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 30.01.2014 gün ve 13990-1170 sayılı bozma kararının kaldırılarak yerel mahkeme hükmünün yukarıda açıklanan değişik gerekçe ile BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/5786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97283300)
 
 Dava, davacı kiracı ve davacı kefil tarafından açılmış, davalı kiraya verenin kiracı ve kefile karşı kira alacağının tahsili için başlattığı icra takibinde borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -198,6 +220,8 @@ SONUÇ:Yukarıda (2), (3) nolu bentlerde açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 6. HD 2014/3994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97400500)
+
 Dava, kira farkı borcu nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -211,6 +235,8 @@ Davada dayanılan ve hükme esas alınan 25/03/1994 başlangıç tarihli ve on y
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/12295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534425800)
 
 Dava kira sözleşmesinden kaynaklanan alacak nedeniyle borclu olmadığının tespiti istemine ilişkindir.
 

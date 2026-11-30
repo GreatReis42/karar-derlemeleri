@@ -69,9 +69,13 @@ Bu durumda, itirazın iptali kararı tamamen kaldırıldığı için borçlular�
 
 ## Yargıtay HGK 2025/764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200745500)
+
 "....Dava sıra cetvelinin iptali istemine ilişkin olup şikayet olunan sıra cetvelinde ilk sıra alacaklısının geçerli bir haczi olmadığı gerekçesi ile şikayetin kabulüne karar verilmiş ise de şikayet olunanın 01.08.2016 tarihinde koyulan hacze henüz satış süresi içerisinde 02.06.2017 tarihinde satış avansı olarak 500,00 TL para yatırıldığı, buna göre satış avansını yatıranın satış talebinde bulunmuş olduğu da kabul edilmesi gerektiği, bu durumda mahkemece şikayet olunan ...’nın alacaklı olduğu dosyada haczinin geçerli olduğunun kabulü gerektiği dikkate alınarak şikayetin reddine karar verilmesi gerekirken yazılı gerekçe ile kabulüne karar verilmesi doğru görülmemiştir,..." gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2025/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200892500)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; takip hukukunda asıl olan borcun ödenmesi olduğu, ancak borcun ödenmesi sağlanmaya çalışılırken borçlunun (ve ailesinin) Anayasa ile güvence altına alınan hak ve hürriyetlerinin de dikkate alınması gerektiği, İİK'nın 82/1-12. maddesiyle getirilen borçlunun hâline münasip evinin haczedilemeyeceği kuralının bunun bir yansıması olduğu, günün ekonomik koşulları, paranın satın alma gücünde yaşanan değer kaybı ve taşınmaz değerlerinde meydana gelen ciddi artışlar dikkate alındığında belirtilen bu tarihlerin hükme esas alınmasının somut olayın özelliklerine göre borçlunun hâle münasip ev alabilmesini mümkün kılmayacak sonuçlar doğuracağı, somut olayda haciz tarihinin 19.08.2019, şikâyet tarihinin ise 31.08.2020 olduğu, inceleme sırasında alınan raporlarda taşınmazın değerinin haciz tarihi itibarıyla 205.236,00 TL, şikâyet tarihi itibarıyla 270.000,00 TL, son değerlendirmenin yapıldığı tarih itibarıyla 1.600.000,00 TL olarak belirlendiği, inceleme devam ederken taşınmazın değerinin altı kata yakın arttığının anlaşıldığı, bu durumda borçlunun hâline münasip ev alabileceği değerin haciz tarihi veya şikâyet tarihi
 itibarıyla kabul edilmesinin borçlu yönünden hiç bir anlam ifade etmeyeceği, belirlenen bu değerler üzerinden hüküm kurulması durumunda borçlunun bu miktarla hâline münasip ev alabilmesinin mümkün olmayacağı, taşınmazın kıymet takdirinin yapıldığı tarih nazara alındığında İİK'nın 128. maddesi gereği güncel bir kıymet takdiri işlemi yapılarak taşınmazın satılabileceği göz önüne alındığında taşınmazın olası muhammen bedelinin daha da yükseleceği, İİK'nın 129. maddesi gereği belirlenecek ihale bedelinin yasanın izin verdiği en düşük bedel olması hâlinde dahi bu bedelin borçlunun hâline münasip ev alabileceği değerin çok üzerinde olacak iken borçluya sadece haciz veya şikâyet tarihi itibarıyla belirlenen değerin bırakılmasının pratikte borçluya hiç bir imkân sağlamayacağı gerekçesiyle direnme kararı verilmiştir.
@@ -82,10 +86,14 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2025/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163363000)
+
 Bölge Adliye Mahkemesinin 22.09.2023 tarihli ve 2023/2763 Esas, 2023/2591 Karar sayılı kararı ile; alacaklı vekilinin istinaf başvurusunun süre aşımı nedeniyle reddinin gerektiği, ihale alıcısı vekilinin istinaf başvuru nedenlerinin incelenmesinde ise, borçlunun vasisinin tutuklu olması nedeniyle ceza infaz kurumunda bizzat 14.02.2023 tarihinde tebligat yapıldığına dair evrakın 15.03.2023 tarihli müzekkere cevabı ile UYAP sistemindeki satış dosyası içerisinde bulunduğu, bu durumda 21.03.2023 tarihli ihaleden makul süre önce borçlunun vasisine bizzat satış ilanı tebliğ edilmiş olup satış ilanı tebliğ işleminin usulsüzlüğüne ilişkin iddianın yerinde olmadığı, usulüne uygun satış ilanı tebliği nedeniyle süresinde ileri sürülmeyen kıymet takdirine ilişkin şikâyetin fesih sebebi olmayacağı, kıymet takdirinden itibaren iki yıl içerisinde satış yapıldığı, satış bedelinin muhammen bedelinin %50'sini ve satış masraflarını karşıladığı, ihalede herhangi bir usulsüzlük bulunmadığı gerekçesiyle alacaklı vekilinin istinaf başvurusunun usulden reddine, ihale alıcısı vekilinin istinaf başvurusunun kabulüyle İlk Derece Mahkemesi kararının kaldırılarak yeniden hüküm kurulmak suretiyle ihalenin
 feshine ilişkin şikâyetin reddine, şikâyet konusu taşınmazın ihale bedeli olan 11.478.180,00 TL'nin %1'i oranında 1.147.818,00 TL para cezasının borçludan tahsiliyle hazineye irat kaydına karar verilmiştir.
 
 ## Yargıtay HGK 2022/987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794716200)
 
 İcra ve İflas Kanunu’nun şikâyete konu ihalenin yapıldığı tarihte yürürlükte bulunan 126. maddesinin 1. fıkrası “Satış, açık artırma ile yapılır. Birinci ve ikinci ihalenin yapılacağı yer, gün ve saat önceden ilan edilir.” düzenlemesini, 4. fıkrası “Açık artırmaya elektronik ortamda teklif verme yoluyla başlanır. Elektronik ortamda teklif verme, birinci ihale tarihinden yirmi gün önce başlar, ihalenin tamamlanacağı günden önceki gün sonunda sona erer; ikinci ihalede ise elektronik ortamda teklif verme birinci ihaleden sonraki beşinci gün başlar, en az yirmi gün sonrası için belirlenecek ikinci ihalenin tamamlanacağı günden önceki gün sonunda sona erer. Elektronik ortamda verilecek teklifler haczedilen malın tahmin edilen kıymetinin yüzde ellisinden az olamaz; teklif vermeden önce, haczedilen malın tahmin edilen kıymetinin yüzde yirmisi nispetinde teminat gösterilmesi zorunludur.” düzenlemesini içermektedir.
 
@@ -109,6 +117,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2022/828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794749500)
+
 Bu genel açıklamalar ışığında ön sorun değerlendirildiğinde; Özel Dairenin, mahkemece re'sen alacaklı sıfatı bulunmayan borçlu şirkete husumet yöneltilerek gerekçeli karar başlığında şikâyet olunan şeklinde yazılması ve aleyhine hüküm kurulmasının doğru olmadığı, 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 106. maddesi uyarınca bir yıl içinde satış talebinde bulunulması ve İİK’nın 59. maddesi gereğince masrafının yatırılması hâlinde şikâyet olunan alacaklının Kanun ile kendisine yüklenen işlemleri yerine getirdiğinin ve haczinin ayakta olduğunun kabulü gerektiği, icra müdürünün satış isteme talebinin reddi kararına karşı süreli şikâyet yoluna başvurulmadığı gerekçesiyle haczin düştüğü sonucuna varılmasının yerinde olmadığı, mahkemece şikâyet olunanın alacaklı olduğu İstanbul 11.
 İcra Müdürlüğünün 2007/779 E. sayılı dosyasında, haciz tarihinden sonra iflas erteleme davasında verilen ihtiyati tedbir süresinin dikkate alınmasıyla İİK'nın 106. maddesinde belirtilen sürede satış talebinde bulunularak avansın yatırıldığı, şikâyet olunanın ilk sırada bulunan 10.02.2006 tarihli kesin haczinin ayakta olduğunu belirten bozma kararına karşı yerel mahkemenin direnme kararında hangi gerekçeyle direnildiğine, bozma kararının neden doğru bulunmadığına ilişkin herhangi bir gerekçeye yer verilmediği anlaşılmaktadır.
 
@@ -117,6 +127,8 @@ Bu genel açıklamalar ışığında ön sorun değerlendirildiğinde; Özel Dai
 Direnme kararının yukarıda gösterilen nedenlerden dolayı usulden BOZULMASINA …
 
 ## Yargıtay HGK 2021/1723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746178700)
 
 Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 29.06.2018 tarihli ve 30463 sayılı Resmî Gazete’de yayımlanan 2016/4 E., 2018/1 K. sayılı İçtihadı Birleştirme Kararında; satış isteme süresinin kesin haciz tarihinden başladığı, İİK'nın 59. maddesi uyarınca bir işlemin yapılmasını isteyen tarafca o işlemin yapılması için gerekli masrafların avans olarak yatırılması, İcra ve İflas Kanunu Yönetmeliğinin 6. maddesine göre bu masrafların tahsilat makbuzu karşılığında para olarak alınması gerektiği, aksi takdirde talebin yapılmamış sayılacağı, satış talebinde bulunan alacaklının satış giderlerini peşin yatırması gerektiği, süresi içinde satış istenmesine rağmen satış avansının süresinde yatırılmaması hâlinde satışın süresinde istenmemiş sayılacağı ve haczin kalkacağı, az da olsa satış avansının yatırılmış olmasının usulüne uygun bir satış talebinin bulunduğu anlamına geleceği, yatırılan masrafın yetmeyeceğinin sonradan anlaşılması hâlinde bunun tamamlanması istenebilirse de, masrafın hiç yatırılmaması hâlinde geçerli bir talebin varlığından söz edilemeyeceği, alacaklı kanuni süreler içerisinde hacizli malın satışını talep etmiş ve gerekli giderleri peşin olarak ödemişse veya gerekli
 giderleri süresi içinde depo etmişse, artık icra müdürünün usulüne uygun olarak yapılmış bu talebi kabul etme yükümlülüğünün olduğu, icra müdürünün kıymet takdirinin yapılmadığı gerekçesiyle veya diğer sebeplerle satış talebini reddedemeyeceği, alacaklı tarafından süresinde satış talebinde bulunulmuş ve avansı da yatırılmış ise satış talebine ilişkin ret kararının, İİK’nın 106. maddesine uygun olan satış talebindeki haklılığı ortadan kaldıran bir karar niteliğinde bulunmadığı, sadece satışın fiilen yapılamayacağına yönelik bir tespitten ibaret olduğu, satış masraflarının alacaklıdan tahsil edilmesi hâlinde satış talebinin geçersizliğinden bahsedilemeyeceği, icra müdürü satış talebini reddetmiş olsa dahi ret kararının yasal bir dayanağının bulunmaması nedeniyle geçerli bir satış talebinin varlığını koruduğu ve haczin kalkmayacağı, satış talebi reddedilmiş olmasına rağmen bu işlemin iptali için şikâyet yoluna gidilmediğinden bahisle, geçerli bir satış talebinin bulunmadığından söz edilemeyeceği kabul edilmiştir.
@@ -127,6 +139,8 @@ Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının değiş
 
 ## Yargıtay HGK 2021/1521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724698900)
+
 İcra Müdürlüğünce sıra cetveli yapılmaması hâlinde bu husus, İİK’nın 16. maddesinin 2. fıkrasına göre bir hakkın yerine getirilmemesine ilişkin olduğundan alacaklılar icra mahkemesine şikâyet yolu ile başvurarak aynı Kanun’un 17. maddesinin 2. fıkrasına göre sıra cetveli yapılmasının emredilmesine karar verilmesini talep edebilirler. Nitekim aynı ilkelere Hukuk Genel Kurulunun 16.03.2021 tarihli ve 2017/12/729 E., 2021/265 K. sayılı kararında da değinilmiştir.
 
 Tüm bu açıklamalar ışığında somut olaya gelince; alacaklı ... tarafından yediemin muhafaza alacağının tahsili amacıyla Kocaeli 7. İcra Müdürlüğünün 2014/8512 E. sayılı dosyasında taşınır rehninin paraya çevrilmesi yolu ile icra takibi başlatıldığı, takibin itirazsız kesinleşmesi üzerine Osmaneli İcra Müdürlüğünün 2014/428 Talimat sayılı dosyasına rehin konusu aracın satışı amacıyla yazılan talimat gereğince aracın satışının yapıldığı ve ihale bedelinin asıl icra dosyasına gönderildiği, asıl icra dosyasında icra müdürünün 27.03.2015 tarihli sıra ve derece kararı ile, takip dosyasının yediemin muhafaza ücreti alacağından kaynaklı hapis hakkına ilişkin olması ve bu tür alacakların İİK’nın 138/2. maddesi gereği herkesi ilgilendiren masraflardan olması nedeniyle ihale bedelinin alacaklı tarafa ödenmesine, para artmadığından ve rüçhanlı alacak olmaması nedeniyle MTV borcunun ödenmesine yer olmadığına, diğer haciz alacaklılarının tamamının paylaştırma haricinde bırakılmasına karar verildiği, şikâyetçi Sakarya Vergi Dairesi Başkanlığının icra mahkemesine başvurarak icra müdürünün sıra ve derece kararının iptalini talep ettiği görülmektedir.
@@ -136,6 +150,8 @@ Tüm bu açıklamalar ışığında somut olaya gelince; alacaklı ... tarafınd
 Bu nedenle şikâyetçinin mevzuata uygun yapılmayan sıra cetvelinin iptali talebi sıra cetveli düzenlenmeden önce İİK 138/2. maddesine uymayan muhafaza masrafı belirlenmesi yönündeki İcra Müdürü işlemini de kapsadığından, başvurunun şikâyet olarak incelenmesi, İcra Müdürünün muhafaza bedelini doğru belirleyip satış bedelinden düşüldükten sonra varsa bakiye satış bedeli için sıra cetveli düzenlemesini sağlayacak şekilde karar verilmelidir. İcra dosyasında bulunan Sıra ve Derece kararı başlıklı 27.03.2015 tarihli belge yasada belirtilen prosedüre uygun bir belge olmayıp sıra cetveli niteliği de taşımamaktadır. Sıra cetvelinin usulüne uygun düzenlenmesi İcra Müdürünün görevi olup, denetimi ise İcra Mahkemesine aittir. Şikâyetin usulsüz düzenlenen bu belgenin iptaline ilişkin şikâyet niteliğinde olduğu ve belirtilen gerekçelerle bozulması gerektiği kanaatiyle Sayın Çoğunluğun belgenin sıra cetveli olduğu kabulü ve başvurunun bu belgedeki sıraya itiraz davası nitelemesi ile verdiği onama kararına katılamıyoruz.
 
 ## Yargıtay HGK 2020/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638238700)
 
 Davalı vekili cevap dilekçesinde; davanın açılmasında hukuki yarar olmadığını, ihalenin herkese açık yapıldığını ve taşınmazın değerinin yükseldiğini (muhammen bedelin üzerinde satıldığını), diğer iddialarının da yerinde olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -152,6 +168,8 @@ Kıymet takdirine itiraz, icra müdürlüğünce (satış memurluğunca) satış
 Şikâyetçiler vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328559200)
 
 Buna göre ihaleye katılım durumu ve satış bedeli dikkate alındığında icra müdürlüğünce yapılan ilanlardan beklenen faydanın sağlanmadığı ve icra müdürlüğünün kararının borçlunun menfaatine aykırı bulunduğu şüphesizdir. Gayrimenkul satışının en azından mahalli bir gazete ile ilan edilmesi teamül haline gelmiş olup, taraflarında menfaatinedir. İcra müdürünün bu genel uygulamadan ayrılması ile ihaleye yeterli katılım sağlanamamış ve ilandan beklenen amaç gerçekleşmemiştir.
 

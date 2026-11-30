@@ -111,6 +111,8 @@ O halde, açıklanan bu hukuki ve maddi olgular ile Türk Medeni Kanunu'nun 2.ma
 
 ## Ankara BAM 21. HD 2026/1350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235789400)
+
 Genel Kurul kararlarının meydana gelişlerinde kurucu unsurlardan birinin olmaması veya konuları bakımından emredici hükümlere aykırı olan genel kurul kararları ise yokluk müeyyidesine tabidir. Genel kurul kararlarının yokluk ile butlan sebepleri birbirinden farklı olmakla birlikte müeyyidesi bakımından bir farklılık yoktur. Her iki sebebe dayanan tespit istemleri zamanaşımı ve hak düşürücü süreye tabi olmadan ilgili herkes tarafından ileri sürülebilir. Genel kurul kararlarının butlanı yada yokluğunun tespiti istemi kural olarak herhangi bir süreye tabi değilse de bu hak hakkın kötüye kullanılması niteliğinde olmayacak şekilde dürüstlük kuralı çerçevesinde kullanılmalıdır.
 
 ## Konya BAM 6. HD 2026/1259 K.
@@ -119,7 +121,5 @@ Zamanaşımı bir maddi hukuk kurumu olmadığından borcu sona erdiren değil, 
 Dürüstlük Kuralı ve Hakkın Kötüye Kullanılması Yasağı, İstanbul 2006, s. 65).
 
 ## Ankara BAM 22. HD 2022/994 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783956400)
 
 4721 sayılı Türk Medeni Kanunu’nun (TMK) “dürüst davranma” başlıklı 2. maddesine göre; herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır ve bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz. Aynı Kanun’un “iyiniyet” başlığını taşıyan 3. maddesinde; Kanun’un iyiniyete hukuki bir sonuç bağladığı durumlarda, aslolanın iyiniyetin varlığı olduğu belirtilmiş; ancak, durumun gereklerine göre kendisinden beklenen özeni göstermeyen kimsenin iyiniyet iddiasında bulunamayacağı da açıkça vurgulanmıştır. TMK’nın 5. maddesinde ise; TMK ve Türk Borçlar Kanunu’nun (TBK) genel nitelikli hükümlerinin, uygun düştüğü ölçüde tüm özel hukuk ilişkilerine uygulanacağı kuralı getirilmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 13. HD 2023/2173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970249900)
+
 Davacı vekili dava dilekçesinde özetle; davalının işyeri olarak kullandığı ...... Mh. ....... Cd.
 
 …
@@ -40,12 +42,16 @@ Bununla birikte, davacı vekili dava dilekçesinde alacak davası olarak talepte
 
 ## İstanbul BAM 37. HD 2023/1906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912410700)
+
 K A R A R Dava, itirazın iptaline ilişkindir. Bakırköy 13. Asliye Hukuk Mahkemesince, "... Somut olayımızda dava konusu alacağın kaynağı kambiyo senetidir.Taraflar arasında kambiyo senedi haricinde temel ilişki olmayıp kambiyo senetloeri Türk Ticaret Kanununda düzenlenmiş olduğundan TTK 4/1-A maddesi gereği görevli mahkemenin Ticaret mahkemesi olduğu değerlendirilmekle mahkememizce görevsizlik kararı verilip..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 4. Asliye Ticaret Mahkemesi ise, "... HMK 115.
 Maddeye göre dava şartları bakımından yapılan inceleme sonucunda;" Somut olayda, davacı, davalının bir güzellik merkezine ortak olması düşüncesi ile davalıya 1 adet 10.000 TL bedelli hatır çeki verdiği ve kredi kartından 2.800 TL kozmetik malzeme satın aldığı, çekin ödeme tarihi geldiğinde davalının çeki ödememesi nedeniyle çekin karşılığını kendisinin ödediği, kredi kartı borcunu davalının ödemediği, bu nedenle davalıya karşı icra takibi başlattığı, davalının icra takibine itiraz ettiği, davacının yapılan itirazın iptali ile takibin devamına karar verilmesini talep ettiği, taraflar arasında ticari bir ilişki olmadığı, davacının davalı adına ödemiş olduğu bedelin tahsilini talep ettiği, uyuşmazlığın genel hükümlere göre çözüme kavuşturulması gerektiği, bu nedenle uyuşmazlığa asliye hukuk mahkemesinde bakılıp sonuçlandırılması gerekmektedir. T.C.İSTANBULBÖLGE ADLİYE MAHKEMESİ 37. HUKUK DAİRESİ DOSYA NO: 2017/920 KARAR NO:
 2017/924 " Dava konusu alacak temelinde de tarafların tacir olmadığı , davacının yapılan itirazın iptali ile takibin devamına karar verilmesini talep ettiği, taraflar arasında ticari bir ilişki olmadığı, davacının davalı adına ödemiş olduğu bedelin tahsilini talep ettiği, uyuşmazlığın genel hükümlere göre çözüme kavuşturulması gerektiği anlaşılmakla aşağıdaki şekilde Mahkememizin karşı görevsizliği ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Diğer yandan, aynı Kanunun 778/I-1. maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılınmıştır.Somut olayda, davacı ile davalı arasındaki hukuki ilişkide takibe konu senedin sahte olarak düzenlendiği kambiyo senedinin geçersiz olduğu iddia edildiğinden kambiyo senedinden kaynaklanan uyuşmazlığın Bakırköy 4. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir. (T.C. YARGITAY 20. Hukuk Dairesi ESAS NO : 2019/6372 -KARAR NO : 2020/712)
 
 ## Ankara BAM 24. HD 2023/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965957700)
 
 Mahkemece asıl dava ile birleşen Ankara 2. Asliye Ticaret Mahkemesi'nin 2010/764 E., Ankara 16.
 
@@ -54,6 +60,8 @@ Mahkemece asıl dava ile birleşen Ankara 2. Asliye Ticaret Mahkemesi'nin 2010/7
 HMK.'nun 26.maddesi gereğince; "Hakim, tarafların talep sonuçlarıyla bağlıdır, ondan fazlasına veya başka birşeye karar veremez." Nitekim Yargıtay 13. Hukuk Dairesinin 09/02/2009 tarih, 2008/9694 E., 2009/1327 K.sayılı ilamında "Davacı ıslah dilekçesindeki talebi ile bağlı olup, bu nedenle davanın alacak davası olarak görülüp sonuçlandırılması zorunludur. Mahkemece davaya alacak davası olarak bakılarak oluşacak sonuca uygun karar verilmesi gerekirken itirazın iptali olarak karar verilmesi usul ve yasaya aykırıdır." denilmektedir.
 
 ## İstanbul BAM 12. HD 2023/1357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931093800)
 
 …
 
@@ -65,6 +73,8 @@ HMK.'nun 26.maddesi gereğince; "Hakim, tarafların talep sonuçlarıyla bağlı
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940068500)
 
 Davacı vekili bedel artırım dilekçesinde özetle; dava dilekçesi ile talep etmiş oldukları miktarları 6.538,00-TL hasar bedeli, 6.441,00-TL değer kaybı ve 1.500,00-TL kazanç kaybı olmak üzere toplam 14.479,00-TL talebinde bulundukları görülmüştür.
 
@@ -108,6 +118,8 @@ Bununla beraber asıl dava itirazın iptali davası olup niteliği itibariyle be
 
 ## Ankara BAM 21. HD 2023/1127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938014500)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı bankaya herhangi bir kötü niyetli eylemi olmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -124,6 +136,8 @@ Bu durumda mahkemece açılan davanın itirazın iptali davası olduğu, davanı
 
 ## İstanbul BAM 14. HD 2023/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919521500)
+
 Taraflar arasındaki itirazın iptali ve alacak davasının ilk derece mahkemesince yapılan yargılaması sonunda ilamda yazılı nedenlerle asıl davanın davalı ... Ltd. Şti.yönünden kısmen kabulüne, asıl davalı ... AŞ yönünden reddine; karşı davanın kabulüne dair verilen karara karşı, asıl davada davacı-karşı davada davalı vekili tarafından istinaf yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyası incelendi, gereği konuşulup düşünüldü.
 
 …
@@ -131,6 +145,8 @@ Taraflar arasındaki itirazın iptali ve alacak davasının ilk derece mahkemesi
 HÜKÜM;Yukarıda açıklanan gerekçelerle; Asıl davada davacı-karşı davada davalı vekilinin asıl davaya yönelik istinaf başvurusunun HMK'nın 353.1.b.2. maddesi uyarınca, asıl davaya yönelik olarak kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905940600)
 
 İcra Müdürlüğü'nün ... esas sayılı takibine yapılan itirazın iptali davası açmadığı, eldeki davanın alacak davası olduğu, her ne kadar dilekçede bu alacak davasının İİK'nun 264 maddesi kapsamında ihtiyati haczi tamamlayan merasim olduğu belirtilmiş ise de; anılan ihtiyati haciz kararı icra takibinden sonra alındığından ve takip dosyasında infaz edildiğinden, diğer ifade ile zaten açılmış bir takip bulunduğundan, İİK'nun 264 maddesi kapsamında ihtiyati haczi tamamlamak için ayrıca dava açılmasına gerek bulunmadığı, öte yandan asıl dava dilekçesinde anılan takip dosyasına konu alacağın değil, arabuluculuğa başvuru tarihi itibariyle henüz muaccel olmamış 2019 yılı Mart, Nisan ve Mayıs ayları dışında kalan açık hesaba konu faturalardan doğan bakiye alacağın talep edildiği, asıl davada davacı talebinin bilirkişi raporunda yapılan tespit ve dairemizce yukarıda yapılan açıklamalara göre yalnızca asıl alacağı içerdiği anlaşılmış olup, asıl davada faize faiz işletildiği yönündeki istinaf sebebi yerinde görülmemiştir.
 Birleşen davada; davacının asıl davadan sonra muaccel olmuş 2019 yılı Mart, Nisan, Mayıs ayları faturaları toplamı 2.362.082,35-TL'nin şimdilik 1.169.293,17-TL'sini talep ettiği, bu faturaların davalı defterlerinde de kayıtlı olduğu, son alınan bilirkişi raporunda bu hususun tespit edildiği, bu faturaların ödendiğin davalı tarafından ispat olunamadığı, ödenmesinin abonelerden tahsilat yapılamaması nedeniyle ertelenmesi gerektiğinin de ispat olunamadığı, son bilirkişi raporunda yapılan dökümden asıl ve birleşen davalarda talep edilen alacakların varlığı ve miktarının ayrı ayrı tespitinin mümkün bulunduğu, mahkemece bu yönde tespit yapılarak asıl ve birleşen davalarda talep edilen tutarlara hükmedilmesinde isabetsizlik bulunmadığı anlaşıldığından, bilirkişi raporlarında asıl ve birleşen davalara konu taleplerin ayrı ayrı irdelenmediği yönündeki istinaf sebebi de yerinde görülmemiştir.
@@ -141,6 +157,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl ve Birleşen dosyalarda daval
 
 ## İstanbul BAM 12. HD 2023/958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907331800)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece; davalı ... ve ...'un ödeme emrine itirazının süresinde olmadığından davanın usulden reddine , diğer davalılar bakımından; taraflar arasındaki sözleşmenin 4. maddesinde devir bedeli ve ödeme şeklinin hükme bağlandığı, 23.05.2013 tarihi itibariyle oluşacak borçlardan 2.000.000-TL'nin çıkartılarak bulunacak tutarın tamamı için payları oranında davacıya borçlanacakları, 6. maddede, satıcıların müştereken ve müteselsilen sorumlu olduklarını, 4. maddede faiz oranına ilişkin olarak, bedelin geri ödenmesine kadar geçen sürede ... şirketinin ...bank'tan kullandığı kredinin faiz oranı kadar bir faiz ilave edileceği, 14/05/2013 tarihli sözleşmenin 4. maddesi, 22/06/2013 tarihli mutakabat belgesi ve bu belgenin ekindeki 01/07/2013 tarihli beyan ve taahhütnameye göre, davalıların söz konusu borçtan müteselsilen sorumlu oldukları, buna göre davacının toplamda talebiyle bağlı kalınarak 691.000-TL asıl alacağının mevcut olduğu, ...bank'tan bildirilen kredi faiz oranının %15,25 olması nedeniyle takip tarihine kadar hesaplanan faiz alacağının 103.645,27-TL olduğu, icra takibinde 93.621,03-TL talep edilip işbu dava ile faiz oranına göre ek olarak 61.513,20-TL talep edildiği gerekçesiyle,
 davalılar ... ve ... aleyhine açılan itirazın iptali davasının usulden reddine, diğer davalılar aleyhine açılan itirazın iptali davasının kabulüne, tüm davalılar aleyhine açılan alacak davasının ise kısmen kabulü ile 10.024,24-TL faiz alacağının davalılardan tahsiline,fazla istemin redddine karar verilmiştir.
@@ -150,6 +168,8 @@ davalılar ... ve ... aleyhine açılan itirazın iptali davasının usulden red
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun kabulüne; İstanbul 7. Asliye Ticaret Mahkemesi'nin 2015/824 Esas - 2020/663 Karar sayılı ve 15/10/2020 Tarihli kararın HMK'nın 353(1)a-4 gereği KALDIRILMASINA; "Harç tamamlandıktan sonra yargılamaya devam olunmak üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Davalılar tarafından yatırılan 13.570-TL peşin istinaf karar harcının istek halinde kendilerine iadesine …
 
 ## İstanbul BAM 12. HD 2023/818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897398700)
 
 TMK'nın 887. maddesi gereğince; ipotekli taşınmazın maliki borçtan şahsen sorumlu değil ise de, alacaklının ödeme isteminin ona karşı etkili olması, bu istemin hem borçluya hem kendisine karşı yapılmış olmasına bağlıdır, takip dosyasında taşınmaz maliki takipte zorunlu takip arkadaşı olduğundan usulüne uygun bir takip bulunmamaktadır. İİK 45. maddesinin 1. fıkrası uyarınca rehinle temin edilmiş bir alacağın borçlusuna karşı yalnız rehinin paraya çevrilmesi yolu ile takip yapılabilir. Başka türlü takip yapılamaz. Ancak anılan madde hükmü, borçluya karşı alacak davası açılmasını engelleyen bir düzenleme içermemektedir. Zira alacaklı açtığı bu alacak davası sonunda elde edeceği ilama dayalı olarak ipotek hakkında ipoteğin paraya çevrilmesi yolu ile ilamlı takip başlatabilecektir. (Yargıtay 19. HD'nin 2017/2886 E. - 2019/3446 K. sayılı emsal ilamı) Davacı tarafından açılan asıl dava, alacak davası olup 06/04/2012 tarihinde açılmıştır. İpoteğin paraya çevrilmesi yolu ile yapılan takip tarihide 06.04.2012 başlatılmıştır. Birleşen dava ipoteğin paraya çevrilmesi yolu ile yapılan takip için açılan itiraz iptali davasının açılış tarihi ise 10/04/2013 tarihidir.
 İtirazın iptali davası alacak davası ile birleştirilmiştir. İtirazın iptali davasının konusu olan 500.000-TL alacak, itirazın iptali davasından önce açılan alacak davası içinde talep edilmiş olduğundan itirazın iptali davasında derdestlik durumu oluşturulmuştur. HMK’nın 114. maddesinin birinci fıkrasının “ı” bendinde düzenlenen aynı davanın, daha önce açılmış ve hâlen görülmekte olmaması dava şartı olup mahkemece re’sen dikkate alınmalıdır. Bu itibarla davalı vekilinin reddedilen icra inkar tazminatı bakımından vekalet ücretine hükmedilmesi ve sözleşme sonlandıktan sonra 10 yıllık zamanaşımı süresi dolmadığından zamanaşımına yönelik istinaf nedenleri yerinde değildir. Ancak asıl ve birleşen davaya yönelik ileri sürdüğü diğer istinaf nedenleri yerinde görülmüş olup, birleşen davanın derdestlik dava şartı yokluğundan reddine karar verilmek gerekirken itirazın iptaline karar verilmesi doğru görülmemiştir.
@@ -163,6 +183,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1- Asıl ve birleşen davada; davacı
 
 ## İstanbul BAM 3. HD 2023/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858290000)
+
 DR ...'dan 13/01/2022 tarihli bilirkişi heyet raporunun alındığı,bilirkişi raporlarının birbiri ile örtüştüğü,bilirkişi heyet raporunda ;davacının takip ve dava konusu ettiği fatura alacağına yönelik olarak taraflar arasında 28.11.2014 tarihinde imzalanan Perakende Elektrik Satış Sözleşmesi bulunduğu, işbu sözleşme akabinde taraflar arasında yapılan 04.02.2015 tarihli Ek Protokol incelendiğinde,sözleşmenin “Fiyat” konulu 7.1. maddesi ve “Sözleşmenin Süresi” konulu 14.
 Maddesi uyarınca;" İndirim sonrası fiyata, yı teki Dağıtım Sistemi Kullanım Bedeli, Kayıp/Kaçak Bedeli,Perakende Satış Hizmet Bedeli (Sayaç Okuma), İletim Sistem Kullanım ve İşletim Bedeli ve dağıtım şirketlerince uygulanacak diğer bedelleri ile yasal fonlar/paylar ayrıca eklenecektir..." hükmünün açık olduğu, davacı şirketçe davalı şirket adına düzenlenmiş olan icra takip konusu 20.06.2016 son ödeme tarihli elektrik fatura bedelinin taraflar arasında imzalanmış olan sözleşmenin 04.02.2015 tarihli Ek Protokolü 7.1 maddesi uyarınca 2015/01 - 2015/12 dönemleri arasındaki faturalara yansıtılması gerekirken yansıtılmamış olan dağıtım ve iletim bedelleri olduğu anlaşılarak; davacı şirketçe davalı taraftan 11.01.2018 icra takip tarihi itibariyle;
 
@@ -172,6 +194,8 @@ bilirkişiden alınan ilk rapor ön rapor niteliğinde olup,sonradan alınan kö
 yansıtılmayan ve tahsil edilemeyen dağıtım ve iletim bedelleri toplamına ilişkin olmakla,davacının davalıya ilgili dönemlerde yani 12 fatura döneminde düzenlediği faturalarda iletim ve dağıtım bedellerinin bulunmadığı,bu tutarların takibe konu fatura ile talep edildiği,davada da bu faturaya dayanıldığı,dava ıslah edilmekle artık itirazın iptali davasına dair hususlarda sistematik değerlendirme yapılmasının yerinde olmadığı,davacının davalıdan 81.055,07 TL alacaklı olduğu tespit edilmiştir.Davacı hernekadar asıl alacak ve işlemiş faiz yönünden toplam alacak tutarında ıslah talebinde bulunmuş ise de, davacının sistemsel arıza nedeniyle talep ettiği iletim ve dağıtım bedelleri yönünden takipten önce davalının temerrüde düştüğü ispatlanamamıştır.Bu nedenle alınan bilirkişi raporlarının taraf,mahkeme ve Yargıtay denetimine elverişli olduğu anlaşılmıştır.Mahkemenin kararı usul ve hukuka uygun bulunmamıştır.Bu itibarla davacının istinaf başvurusunun kabulü ile karar HMK 353/1b-2.madde gereği kaldırılarak aşağıdaki şekilde yeniden esas hakkında kararı verilmesi gerekmiştir.
 
 ## Ankara BAM 31. HD 2023/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868952600)
 
 Davacı vekili tarafından verilen 12/01/2021 tarihli dava dilekçesinde özetle; Davacı şirket ile davalı arasında yapılan muhtelif tarihli sözleşmeler ile, yüklenici-alt yüklenici ilişkisinin kurulduğu, bu ilişki kapsamında yapılan iş sırasında meydana gelen iş kazası sebebi ile Ödemiş 1. Asliye Hukuk Mahkemesinin 2013/699 Esas sayılı dosyası ile açılan tazminat davası sonucunda verilen kararın, Ödemiş İcra Müdürlüğü'nün 2019/2018 sayılı dosyası ile takibe konulduğu, olayda, davacının %40, davalının %60 oranında müteselsil sorumlu olduklarına karar verildiği, buna karşın toplam 477.417,92-TL tutarındaki borcun 02.04.2019 tarihinde 1.
 

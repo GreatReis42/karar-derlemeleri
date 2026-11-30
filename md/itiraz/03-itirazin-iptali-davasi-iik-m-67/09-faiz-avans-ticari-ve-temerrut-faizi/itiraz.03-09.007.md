@@ -196,6 +196,8 @@ Taraflar arasında imzalanan sözleşme ile daha yüksek gecikme faizi kararlaş
 
 ## Ankara BAM 21. HD 2026/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209615200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile dava dışı ... Lazer Kesim Asansör Balata Otomotiv Gıda İnş.
 
 …

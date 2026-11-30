@@ -134,7 +134,7 @@ Alacaklı tarafından borçlu aleyhine, 01.04.2013 tarihli kira sözleşmesinin 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149404900)
 
-Takibe dayanak yapılan ve hükme esas alınan 17.10.2001 tarihli ön protokol belgesinin varlığı konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Protokolde simit dünyası isminde dükkan ve demirbaşların davacı K.. U.. ve dava dışı Hakan Sarı' ya kiraya verileceği, demirbaş ve giderler için 50.000 TLdepozito alınacağı, ödemelerin peşin 10.000 TL , 18.10.2001 de 5.000 TL, 22.10.2001 de 10.000 TL, 08.11.2001 de 12.500 TL, 28.11.2001 de 12.500 TL olarak yapılacağı, protokolün depozito ödenmesinden sonra geçerli olacağı kararlaştırılmıştır.
+Takibe dayanak yapılan ve hükme esas alınan 17.10.2001 tarihli ön protokol belgesinin varlığı konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Protokolde simit dünyası isminde dükkan ve demirbaşların davacı K.. U.. ve dava dışı ...' ya kiraya verileceği, demirbaş ve giderler için 50.000 TLdepozito alınacağı, ödemelerin peşin 10.000 TL , 18.10.2001 de 5.000 TL, 22.10.2001 de 10.000 TL, 08.11.2001 de 12.500 TL, 28.11.2001 de 12.500 TL olarak yapılacağı, protokolün depozito ödenmesinden sonra geçerli olacağı kararlaştırılmıştır.
 
 ## Yargıtay 6. HD 2015/9751 K.
 

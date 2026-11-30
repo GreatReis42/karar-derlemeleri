@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 4. HD 2024/4247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089484000)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; Haksız fiil iddiasına dayanılarak yapılan icra takibine vaki itirazın iptali talebine ilişkindir. 6098 sayılı Türk Borçlar Kanunu’nun 49. Maddesi geregince, “Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür”. Bu hüküm dikkate alındığında kusur sorumluluğu olarak tanımlanan haksız fiil sorumluluğunun kurucu unsurları; fiil, zarar, illiyet bağı, kusur ve hukuka aykırılıktır. Haksız bir eylemin tazminat sorumluluğu doğurabilmesi için kusurlu ve hukuka aykırı bir fiil sonucunda zarar doğması, zarar ile fiil arasında da illiyet bağı bulunması gereklidir. TMK'nın 6. maddesine göre; “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür.” TMK'nın bu hükmü 6100 sayılı HMK'ın 190/1. maddesinde bir başka biçimde yinelenmiş olup;
@@ -31,6 +33,8 @@ Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeri�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 19. Asliye Ticaret Mahkemesi'nin 2021/75 Esas 2022/743 Karar sayılı 05/12/2022 günlü kararına yönelik davacı vekili tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 4. HD 2024/3882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080780500)
 
 …
 
@@ -42,10 +46,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 3. HD 2024/2689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073807600)
+
 Bu bağlamda ispat yükü, tutanağın aksini iddia eden tarafa aittir.(HGK’nın 16/03/2016 tarihli ve 2014/19-894 E. 2016/323 K. sayılı ilamı da aynı yöndedir.) diğer yandan İcra inkar tazminatı talebinin reddinin de hatalı olduğu, bu sebeple kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; asıl dava menfi tesbit ve birleşen dava itirazın iptali talebine ilişkindir.Dosyadaki bilgi ve belgelere göre ; ... görevlilerince , ... Beylikdüzü adresinde, davacı şirket tarafından ticari faaliyet yürütülen iş yerindeki tesisatta kofradan harici hat çekmek suretiyle kaçak elektrik kullanıldığı tespiti yapılarak 12.01.2022 tarihinde tutanak tutulduğu ve 84.435,12 TL. kaçak , 16.675,63 TL. kaçak ek tahakkuku olmak üzere toplam 101.110,75 TL. kaçak elektrik tüketim faturaları düzenlendiği görülmektedir.Mahkemece yargılamada alınan bilirkişi raporunda özetle;Dosya kapsamına dava konusu olmayan 04.01.2022 tarihli mükerrer kaçak elektrik tespit tutanağı sunulmuştur.
 Yönetmelik Madde-46-(3) hükmü gereği; davacının mükerrer (tekrar eden) kaçak elektrik enerjisi kullandığı hususu ispat edildiğinden, fonsuz tarifenin 2 katı kadar faturaya ceza enerji bedeli yansıtılabileceği kanaatine varılmıştır.Video kaydındaki harici bağlantı tespiti gözetildiğinde, tutanak tarihi itibariyle ki davacı tüketiminin Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği madde 42-b hükmü doğrultusunda kaçak elektrik tüketimi olduğu görüş ve kanaatine varılmıştır. |Mevzuat madde 44 (3) hükmü gereği, Tutanak içeriği harici hat çekerek elektrik kullanım içerikli olduğundan kaçak ve kaçak ek tahakkuk hesaplamalarında sadece bu hat (harici hat) üzerindeki cihazların kurulu gücü dikkate alınmalıdır. Tutanakta tespit edilen 10700 watt güç değeri tutanak kayıtlarında toplam güç olarak belirtilmiştir. Tutanakta harici hat üzerinde 27 amper akım çekildiği tespit edilmiştir. Bu harici akıma tekabül eden güç değeri;
 
 ## İstanbul BAM 13. HD 2024/2115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106629400)
 
 Asliye Ticaret Mahkemesinin 2021-127 Talimat Sayılı Dosyası 15.06.2021 tarihli bilirkişi raporu ile incelendiği, Bilirkişi raporunun sonuç kısmında özetle, Davalı tarafın 2012-2013-2014-2015-2016-2017 yılı ticari defterlerinin açılış ve kapanış tasdiklerinin, 2018 yılı açılış tasdikinin TTK nın 69. ile 213 sayılı V.U.K. nun 220-222 maddelerinde öngörülmüş esaslarına uygun yaptırıldığının, 2018 yılı kapanış tasdikinin sunulmadığının, 2019-2020 yıllarında e-deftere geçildiğinin, defterlerin kayıtlama sistemi olarak tek düzen muhasebe sistemi uygulama genel tebliğine ve muhasebe ilke ve kurallarına uygun olarak tutulduğunun ve tutulması zorunlu diğer defterlerin birbirini doğruladığının beyan edildiği, Davalı ticari defter ve kayıtlarına göre; davacının davalıdan 27.12.2019 takip tarihi itibariyle davalının fatura kesmesi neticesinde alacağın görülmediğinin, ancak takip tarihinden sonra muhtelif tarihlerde aynı tutar üzerinden karşılıklı olarak fatura düzenlemeleri devam ettiğinden 31.12.2019 tarihinde davacının davalıdan 2.166,88-TL alacaklı görüldüğünün, davalının fazla fatura düzenlemesi sebebiyle 31.12.2020 tarihinde davacının davalıya 4.494,04-TL borçlu göründüğünün bildirildiği,
 Netice itibariyle, yukarıda detaylı olarak izah edilen nedenlerden dolayı davacı tarafın ticari defterler ve kayıtlarının incelenemediği, dolayısıyla taraflar arasındaki cari hesap ilişkisinin/borç alacak bakiye durumunun karşılaştırmalı olarak irdelenemediği, borç veya alacak bakiye durumunun da tespit edilemediği, davacı tarafın takip tarihi itibariyle talep ettiği alacağı ticari defter, kayıt ve belgeleriyle ispat etmesi gerektiği, tarafların tazminat, muhakeme masrafları ve benzeri taleplerinin mahkemenin kanaatinde olduğu bildirilmiştir.Davacı tarafça yemin deliline dayanılmış olmakla, davalı tarafa yemin teklifinde bulunup bulunmayacağı hususunda beyanda bulunmak, yemin teklif edecek ise yemin metnini ibraz etmek üzere kesin süre verilmiş, verilen kesin süre içerisinde davacı tarafça yemin metni ibraz edilmemiştir.Tüm dosya kapsamı hep birlikte değerlendirilmesinde;Dava cari hesaptan kaynaklı alacağın tahsili için başlatılan ilamsız takibe davalı tarafından yapılan itirazın iptali talebine ilişkin olup dosyada alınan bilirkişi raporunda davacı taraftan 2012-2019 yılları arası ticari defter ve kayıtlarının tamamının belgeleri ile birlikte inceleme yapabilmek adına talep
@@ -75,6 +83,8 @@ Davalı vekilinin istinaf talebinin KABULÜ ile; Konya.... Asliye Ticaret Mahkem
 
 ## İstanbul BAM 44. HD 2024/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084602400)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın reddine, davacı aleyhine icra inkar tazminatına hükmedilmesine yer olmadığına," karar verilmiştir.
 
 …
@@ -87,6 +97,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istin
 
 ## İstanbul BAM 17. HD 2024/1606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105755100)
+
 …
 
 :Uyuşmazlık; davalıya ait araçların, davacı şirket tarafından işletilmekte olan otoyoldan ücret ödemeden ihlalli geçiş yapması nedeniyle, ilgili kanun uyarınca tahakkuk ettirilen bedelin tahsili için girişilen icra takibine vaki itirazın iptali istemine ilişkindir. 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un (6001 sayılı Kanun) 30 uncu maddesinin beşinci ve yedinci fıkrasının ilgili bölümleri şöyledir; "...,...ve ... sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin dört katı tutarında ceza, genel hükümlere göre tahsil edilir.”"7. Geçiş ücretlerini ödemeden geçiş yapanlardan, ödemesiz geçiş tarihini izleyen on beş gün içinde yükümlü olduğu geçiş ücretini usulüne uygun olarak ödeyenlere, bu maddenin birinci fıkrası ile beşinci fıkrasında belirtilen cezalar uygulanmaz."Y. 3. HD. 29.11.2022 T. 2022/7541 E. , 2022/8964 K. sayılı ilamının ilgili bölümü şöyledir:
@@ -97,6 +109,8 @@ Söz konusu düzenlemeler somut olay özelinde değerlendirildiğinde; davalıya
 İtirazın iptaline ilişkin olarak davada, davalının otoyoldan geçtiğini ispat yükü davacıdadır. davalının otoyoldan geçtiği ispatlanırsa, borcu ödediğini ispat yükü davalı tarafta olacaktır.Dosya kapsamında alınan bilirkişi raporuna göre, geçiş tarihlerinde araçların davalı şirket adına kayıtlı olduğu, araçların otoyoldan geçtiğinin ispatlandığı, takip talebinde belirtilen borç miktarı kadar davalı şirketin borçlu olduğu tespit edilmiştir.
 
 ## İstanbul BAM 16. HD 2024/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073536400)
 
 G E R E K Ç E: Asıl dava, itirazın iptali, birleşen dava borçlu olmadığının tespiti davasıdır.
 Mahkemece asıl davanın kabulüne, birleşen davanın hukuki yarar yokluğundan usulden reddine karar verilmiş, karara karşı davalı-birleşen davada davacı vekili tarafından istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı, birleşen davada davacı ... vekilinin asıl davayla ilgili istinaf talepleriyle ilgili yapılan incelemede; davaya ve takibe konu çekin süresi içerisinde bankaya ibraz edildiği, ancak okunaksız olması nedeniyle kambiyo senedi olma vasfını yitirdiğinden işleme alınmadığı, bu sebeple davacı tarafından davalı aleyhine ilamsız takiplere mahsus takip yolu başlatıldığı, davacı kambiyo senetlerine mahsus takip yapmadığından alacağın varlığını ispat yükünü üzerinde taşıdığı, davalı-birleşen davada davacının asıl davaya süresinde cevap vermemiş olmasının HMK’nun 128. maddesi uyarınca davacının dava dilekçesinde ileri sürdüğü tüm vakıaları inkar ettiği sonucunu doğurduğu, bu nedenle davacının alacağını ispat etmesi gerektiği halde, çek fotokopisi ve çekin iptaline ilişkin Mahkeme kararı dışında dosyaya bir delil sunmadığı, delilleri arasında
@@ -124,6 +138,8 @@ Buna göre; somut olayda ispat yükü üzerinde olan davalı tarafın, davacı t
 makbuz gibi borcun ödendiğini tevsik edici belgenin ibraz edilmediği, nazara alındığında mahkemece davanın kabulü ile itirazın iptaline ve takibin devamına karar verilmesinde ve alacak faturadan kaynaklı olup likit olduğundan icra inkar tazminatına hükmedilmesinde bir isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 13. HD 2024/1493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073130400)
 
 Fatura içeriği malın teslim edildiğinin/hizmetin verildiğinin, düzenleyen tarafça ispat edilmesi gerekir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 222. maddesi uyarınca ticari defterlerin, ticari davalarda delil olarak kabul edilebilmesi için, kanuna göre eksiksiz ve usulüne uygun olarak tutulmuş, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması ile diğer tarafın aynı şartlara uygun olarak tutulmuş ticari defterlerindeki kayıtların bunlara aykırı olmaması, diğer tarafın ticari defterlerini ibraz etmemesi (Ek cümle:
 22/7/2020-7251/23 md.) veya defter kayıtlarının aksinin senet veya diğer kesin delillerle ispatlanmamış olması gerekir.Dosyadaki belgelere, duruşma sürecini yansıtan tutanak ve gerekçe içeriğine göre; tarafların ticari defterleri ile dayanak kayıtları üzerinde ayrı ayrı yapılan incelemeler neticesinde düzenlenen bilirkişi raporlarında, takip ve dava konusu iade faturasının davacının defterlerinde kayıtlı olduğu, davalının defterlerinde kayıtlı olmadığı, öte yandan davalı tarafından faturanın bağlı olduğu vergi dairesine sunulan BA formu ile bildirildiği, bu bildirimden üç ay sonra yapılan başka bir bildirim ile de kayıtlarından çıkarıldığının tespit edildiği, buna göre her ne kadar davalı taraf iade faturasını ticari defterlerine kaydetmemiş ise de, ticari defterler ile bağlantılı kayıt olan BA formu ile faturayı tebliğ ve kayıtlarına aldığını kabul ettiği, bu tarihten itibaren sekiz günlük yasal süre içerisinde fatura içeriğine itiraz etmediği, davacının takipte talep ettiği alacağını HMK madde 222'de sayılan şartları sağlayan ticari defter ve kayıtları ile ispat ettiği, yasal süreden sonra davalının tek taraflı olarak BA kayıtlarında yaptığı düzeltmenin bu sonucu

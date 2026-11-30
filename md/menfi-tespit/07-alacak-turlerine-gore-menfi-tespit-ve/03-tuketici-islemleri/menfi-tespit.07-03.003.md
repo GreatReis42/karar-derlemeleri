@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155463900)
+
 Davacı vekili; müvekkilinin davalı bankadan 24.03.2006 tarihinde 130.000,00 TL tutarlı konut kredisi kullandığını, kullandığı kredi karşılığı İzmir ili, Karşıyaka ilçesinde bulunan bağımsız bölüm üzerine ipotek tesis edildiğini, taksit ödemelerinde mücbir sebeplerden dolayı gecikme olması üzerine davalı banka tarafından alacağın tamamının muaccel olduğunu belirterek faizleriyle beraber toplam 140.649,90 TL'nin 30 gün içerisinde ödenmesini noter aracılığıyla 26.01.2009 tarihinde ihtar edildiğini, ihtar tebliğinin 06.02.2009 tarihinde müvekkilinin adreste tanınmadığından bahisle iade edildiğini, kredi borcu ödenmeyince davalı bankanın İzmir 18.
 
 …
@@ -37,6 +39,8 @@ Bodrum 2. Asliye Hukuk (Tüketici Mahkemesi) Mahkemesinin 2013/182 E., 2016/601 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154742400)
 
 Davacı vekili; müvekkilinin, davalılardan Neo Yapı A.Ş. ile 19.09.2017 tarihinde gayrimenkul satış vaadi ve inşaat yapım sözleşmesi imzaladığını, satın aldığı dava konusu taşınmazın peşinat tutarı olan 90.000,00 TL'yi ödediğini, yine vadesi gelmiş olan 15.12.2017, 15.03.2018 ve 15.06.2018 tarihli bonolara ilişkin toplam 99.000,00 TL ödeme yaptığını ancak davalı şirketin işlerinin bozulması nedeniyle taşınmazı teslim etme imkanının bulunmadığını ileri sürerek; öncelikle sözleşme konusu taşınmazın üzerindeki her türlü takyidattan ari olarak adına adına tescilini, bu talebin kabul edilmemesi halinde ödenen toplam 189.000,00 TL’nin ödeme tarihinden itibaren işleyecek en yüksek mevduat faiziyle birlikte davalı şirketten tahsilini, bu bedelin 99.000,00 TL’sinin davalı şirket tarafından verilen senetler nedeniyle davalı bankaya ödenmiş olması nedeniyle davalılardan müştereken tahsilini istemiştir.
 
@@ -55,6 +59,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2025/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154459900)
+
 Davacı vekili; borçlu davalı ile müvekkili arasında Konut Finansmanı Kapsamında Kredi Sözleşmesi akdedildiğini ve konut kredisi kullandırıldığını, Ankara 5. Tüketici Mahkemesinin 2009/584 E ve 2009/585E sayılı dosyalarında borçlu ... tarafından 74 ve 76 numaralı bağımsız bölümlerin hukuki ve fiili ayıplar içermesi iddiasına dayalı kötü niyetli olarak dava dışı Gestaş İnş. San.
 
 …
@@ -70,6 +76,8 @@ Ankara 2. Tüketici Mahkemesinin 2012/143 Esas, 2017/843 Karar sayılı ve 11.07
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371/1 maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125099200)
 
 Davacı vekili; davalı ile 31.12.2012 tarihinde teslim edilmek üzere 21.07.2011 tarihli sözleşme ile daire satın aldığını, 70.000,00 TL olan daire bedelinin 55.000,00 TL'sini peşin olarak ödendiğini, 15.000,00 TL için senet verildiğini, senet bedeli ödenmesine rağmen evin teslim edilmediğini, senedin de teslim edilmeyerek ciro edildiğini, ciro edilen senetlerdeki alacaklı davalı ...'ın kötüniyetli olduğunu belirterek müvekkili aleyhine başlatılan icra takibinin iptaline, davalıların kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -89,9 +97,13 @@ Davacı tarafın harca ve vekalet ücretine yönelik temyiz itirazının kabulü
 
 ## Yargıtay 11. HD 2024/5111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043268500)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, murisin davala bankadan aldığı tüketici kredisi sebebiyle mirasçıların borçlu olmadığının tespiti ve ödenen bedellerin istirdadı istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 3. HD 2024/4127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117418900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kabulüne; birleşen davanın reddine karar verilmiştir.
 
@@ -115,9 +127,13 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2024/4000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107914900)
+
 Taraflar arasında birleştirilerek görülen sözleşmenin iptali, alacak, menfi tespit ve senet iptali davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince, asıl davanın kısmen kabulüne, birleşen (İstanbul Anadolu 7. Tüketici Mahkemesinin 2018/898E sayılı) davanın reddine, birleşen (İstanbul 10. Tüketici Mahkemesi'nin 2020/25E. sayılı) dava ile birleşen (Bursa 2. Tüketici Mahkemesi'nin 2021/110E sayılı) davanın kabulüne, karar verilmiştir.
 
 ## Yargıtay 3. HD 2024/3774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097372700)
 
 Davacı vekili; davalı bankanın şubesi tarafından müvekkilinin kredi kullandırıldığının beyan edildiğini, müvekkili tarafından her hangi bir kredi çekilmediğini, söz konusu kredi çekilirken kullanılan kimliğin, imza ve el yazılarının müvekkiline ait olmadığını, kimlikteki fotoğraf ve arkasında yer alan yetkili imzaların farklı olduğunu, davalı çalışanlarının özen yükümlülüğünü yerine getirmediğini ileri sürerek; dava konusu kredi ile ilgili borçlu olunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -135,6 +151,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2024/3017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107416300)
+
 Davacı vekili; müvekkilinin davalılardan ... Gayrimenkul Yatırım Ortaklığı A.Ş. (...
 
 …
@@ -151,6 +169,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 3. HD 2024/2911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091640200)
+
 Davacı vekili; müvekkilinin 29.08.2017 tarihli mesken kira sözleşmesi gereğince kira yükümlülüğünü daima eksiksiz, tam ve zamanında yerine getirdiğini, davalı kiraya verenin müvekkili aleyhine Gaziosmanpaşa 1. İcra Müdürlüğünün 2022/178706 sayılı dosyası ile başlatılan icra takibi dayanak gösterilerek Gaziosmanpaşa 1.
 
 …
@@ -166,6 +186,8 @@ Hal böyle olunca İlk Derece Mahkemesince; davacı kiracının sözleşmenin ba
 Adalet Bakanlığının kanun yararına temyiz isteminin kabulü ile 6100 sayılı Kanun'un 363 üncü maddesinin ikinci fıkrası uyarınca kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098717400)
 
 Davacı vekili; müvekkilinin davalı ... Ticaret A.Ş. (...
 
@@ -185,6 +207,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/2364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105055000)
+
 Davacı vekili; davalı banka tarafından müvekkiline gönderilen 30.12.2013 tarihli kredi kartı hesap özetindeki harcama tutarlarını ve faizlerini kabul etmediklerini, hesap özetinde belirtilen toplam 19.636,86 TL tutarındaki harcamaların müvekkilinin bilgisi dahilinde yapılmadığını ileri sürerek; bu harcamalar nedeniyle davacının borçlu olmadığının tespiti ile harcama tutarlarının iadesine karar verilmesini talep etmiştir.
 
 …
@@ -202,6 +226,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'a eklenen Geçici 3 üncü
 
 ## Yargıtay 3. HD 2024/2265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088988500)
+
 Mahkemece tüketici mahkemesi sıfatı verilen 22.03.2016 tarihli ve 2014/235 E., 2016/107 K. sayılı kararla; davanın kısmen kabulü ile 41.519,40 TL bedelli faturadan dolayı davacının davalı şirkete dava tarihi itibariyle 29.942,46 TL borçlu olmadığının tespitine karar verilmiştir.
 
 …
@@ -213,6 +239,8 @@ Dairemizin 24.02.2022 tarihli ve 2021/6823 E., 2022/1492 K. sayılı ilamıyla; 
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088184800)
 
 Davacı vekili, davalı yüklenici şirketten 07.05.2018 tarihinde İnnovia-4 adlı projeden 181 nolu bağımsız bölümü satın aldığını, sözleşme kapsamında davalı yüklenici şirkete 30 adet nama yazılı tüketici senedi verdiğini, sonrasında 11.07.2018 tarihinde satış sözleşmesinin karşılıklı olarak feshedildiğini, fesihnamede yer alan düzenlemede; "Düzenleme Şeklinde Gayrimenkul Satış Vaadi Fesih Sözleşmesi imzası sırasında alıcının satıcıya teslim ettiği ve bordroda belirtilen senet/senetler alıcıya iade edilecektir." denilerek senetlerin iadesinin kararlaştırıldığını, ancak davalı yüklenici şirketin tüketici senetlerini teminat karşılığı diğer davalı bankaya temlik ettiğini, nama yazılı senetlerden dolayı her iki davalıya da borcu olmadığını ileri sürerek; yargılamaya konu senetler nedeniyle müvekkilinin borçlu olmadığının tespitine, fesih nedeniyle konusuz kalan dava konusu bonoların geçersizliği ile iptaline karar verilmesini istemiştir.
 
@@ -231,6 +259,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/2113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088054800)
+
 Davacı vekili, müvekkilinin Halk Bankasından uyuşmazlığa konu daireyi satın aldığını, davalının müvekkili hakkında emlak komisyon alacağı olduğundan bahisle icra takibi başlattığını ve taraflar arasında simsarlık sözleşmesi bulunmadığını belirterek müvekkilinin borçlu olmadığının tespitini ve davalının kötü niyet tazminatı ödemesine karar verilmesini talep etmiştir.
 
 …
@@ -242,6 +272,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; "S
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092674400)
 
 Davacı vekili; taraflar arasında 10.11.2008 tarihli ve 30 yıl süreli kira sözleşmesi düzenlendiğini, kira ilişkisi devam ederken 2018 yılından itibaren kira artış oranının ne şekilde belirleneceği hususunda taraflar arasında ortaya çıkan uyuşmazlığın çözümü amacıyla tahkim yoluna başvurulduğunu, hakem heyeti tarafından yapılan yargılama sonucunda verilen kararın haksız ve hukuka aykırı olduğunu, Yüksek Planlama Kurulunun Kararı ile müvekkili İdarenin kira işlemlerindeki yetkisinin ihale şartnamesi ve kira sözleşmesinde yer alan hükümlerle sınırlandırıldığını, kira sözleşmesinde yer alan hükümlerde değişiklik yapma yetkisi bulunmayan müvekkilinin iradesine tabi olmayan işten kaynaklı uyuşmazlığın tahkime elverişli olmadığını, hakem kararının gerekçesiz olması nedeniyle kamu düzenine aykırı olduğu gibi esas hakkında verilen kararın da kamu düzenine aykırı olduğunu, karar verilirken tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini, kararların somut ve açık olarak gerekçelendirilmesinin hukuki dinlenilme hakkının da bir gereği olduğunu ancak bu zorunlu unsurlar da yer almadığından kararın iptali gerektiğini, kararın sözleşmede kararlaştırılan süre içerisinde
 verilmediğini ileri sürerek; 25.11.2022 tarihli hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
@@ -260,6 +292,8 @@ Hal bu ki yenilenen veya uzun süreli olan kira sözleşmesinin konut ve çatıl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080986900)
 
 Davacı vekili; davalı ... Factoring A.Ş. tarafından davacı aleyhine kambiyo senetlerine özgü takip yapıldığını, diğer davalı şirketlerin senetlerde ciranta olarak bulunduğunu, dava ve takip konusu senetlerin davalılar Özkent Girişim A.Ş. ve Varyap Varyaplılar A.Ş. ile 18.10.2016 tarihinde düzenlenen ...
 

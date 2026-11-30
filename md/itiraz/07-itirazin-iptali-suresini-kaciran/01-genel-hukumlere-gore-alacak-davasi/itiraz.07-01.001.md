@@ -37,6 +37,8 @@ Bilindiği üzere icra mahkemeleri "dar yetkili" (sadece imza itirazına odaklan
 
 ## Yargıtay HGK 2021/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685819100)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirket arasındaki ticari ilişki nedeniyle icra takibine konu edilen faturaların tanzim edilerek davalıya tebliğ edildiğini ancak borcun ödenmediğini, davalının gönderilen cari hesap ekstresine de cevap vermediğini, borcun ödenmemesi üzerine icra takibi başlatıldığını ancak takibe davalı tarafından haksız olarak itiraz edildiğini, söz konusu malların faturalarının ve sevk irsaliyelerinin de olduğunu ileri sürerek itirazın iptali ile icra takibinin devamına, asıl alacağın %40’ı oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -57,6 +59,8 @@ Bu açıklamalar ışığında somut olaya gelince, davacı alacaklı takip taki
 
 ## Yargıtay HGK 2020/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615719100)
+
 Davacı vekili 19.01.2009 harç tarihli asıl dava dilekçesinde ve 10.07.2009 harç tarihli birleşen dava dilekçesinde; alacaklı Toprakbank A.Ş. ile dava dışı kredi borçlusu Bileks Tekstil San ve Ticaret Ltd. Şti. arasında, asıl ve birleşen dosya davalılarının müşterek borçlu ve müteselsil kefil oldukları genel kredi sözleşmeleri akdedildiğini, kredi devre sonu faizlerinin ödenmemesi nedeniyle kredi hesabının 03.10.1997 tarihi itibariyle kat edilerek, kat tarihi itibariyle bakiye 64.565,99TL alacağın ödenmesi gerektiği hususunda kredi borçlusuna ve müşterek borçlu müteselsil kefil sıfatıyla sorumlu bulunanlara Üsküdar 4.
 
 …
@@ -74,6 +78,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579553800)
+
 Davacı vekili 23.03.2012 tarihli dava dilekçesinde; alacağını temlik aldıkları dava dışı Denizbank A.Ş. ile dava dışı Pizaş Pamukkale El Sanatı İşleri Tic. A.Ş. arasında genel kredi sözleşmesi akdedildiğini, davalı-borçlu ...’ın da işbu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, dava dışı şirketin kredi borcunu ödememesi üzerine kredi borcunun Denizli 4.
 
 …
@@ -89,6 +95,8 @@ Mahkeme, itirazın iptali davasında bir alacak davasında olduğu gibi taraflar
 Direnme kararının temyizi üzerine Genel Kurul çoğunluk görüşü özel dairenin bozma gerekçesini benimseyerek direnme kararının bozulmasına karar verilmiştir.
 
 ## Yargıtay HGK 2018/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412632300)
 
 Davalı vekili, yetkili mahkemenin İstanbul Mahkemeleri olduğunu, ayrıca davacının sattığı malların ayıplı olduğunu belirterek davanın reddini istemiştir.
 
@@ -108,6 +116,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2014/716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84038000)
+
 Davalı S.. D.. vekili, talebin zamanaşımına uğradığını, davacının faiz talebinin haksız ve fahiş olduğunu, ticari faiz istenemeyeceğini ileri sürerek davanın reddini savunmuştur.
 
 …
@@ -124,6 +134,8 @@ Alacaklı takip konusu alacakla ilgili, borçlunun itiraz ettiği alacağı içi
 
 ## Yargıtay HGK 2008/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76717500)
+
 Dava, ayıplı mal teslimi nedeniyle uğranılan ek zararın tazmini amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -135,6 +147,8 @@ Hukuk Usulü Muhakemeleri Kanunu’nun 427/2.maddesi, taşınır mal ve alacak d
 Yapılan temyiz incelemesi sonucunda davanın açılmamış sayılmasına karar verilmesi gerektiğinden yukarıda açıklanan nedenlerle HUMK.429 maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76952400)
 
 Davalı vekili cevabında davanın reddi gerektiğini savunmuştur.
 
@@ -170,6 +184,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 
 
 ## Yargıtay 3. HD 2025/3696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161162700)
+
 Davacı vekili; müvekkilinin Türkiye'de yerleşmek için gayrimenkul almak isteyen bir yabancı olduğunu, davalı ...'ın diğer davalı şirketin genel müdürü olduğunu, müvekkilinin kendisine 2013 yılında gösterilen iki gayrimenkulü beğenerek haricen gayrimenkul satış sözleşmesi imzaladığını, fakat müvekkiline resmi bir satış ve devir yapılmadığını, ...'te bulunan için ... .İcra Dairesinin 2015/23422 dosyası ile takip yaptıklarını ve itirazın iptali davası açtıklarını, bu davanın konusu olan ..., ..., ... mahallesi 206 ada, 9 parselde bulunan zemin kat 4 numaralı bağımsız bölüm için 22.01.2014 tarihinde imzalanan sözleşme uyarınca müvekkilinin davalı ...'ın şahsi hesabına toplam 157,004,00 USD, diğer davalı şirketin hesabına toplam 130,894,00 USD ve üçüncü şahıs firmaya havuz kapatma bedeli olarak 30.000,00 USD bedelli 10.12.2014 tarihli faturayı ödediğini ve bunların iadesi için icra takibi yaptıklarını ileri sürerek; takip yaptıkları ... .
 
 …
@@ -193,6 +209,8 @@ Eldeki davada öncelikle sözleşmeye konu taşınmazın takip sırasında davac
 
 ## Yargıtay 6. HD 2025/2245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160481200)
+
 Birleşen 2023/389 E. sayılı dosyada davacı yüklenicinin bakiye kâr kaybı alacağına ilişkin icra takibi başlattığı, takibin iptali istemiyle açılan davada İlk Derece Mahkemesince takibin iptaline karar verilmesi üzerine davanın alacak davası olarak açıldığı, takibin iptaline ilişkin kararın Bölge Adliye Mahkemesince kaldırılması ve şikayetin reddine karar verilmesi üzerine alacak davasının ıslahla itirazın iptali davasına dönüştürüldüğü sabittir. Buna göre, alacak davasının açıldığı sırada mevcut bir takibin olması nedeniyle ıslahla itirazın iptali davasına dönüştürülmesinde hukuka aykırılık görülmemiştir. Yine takibin iptaline ilişkin şikayetin reddine ilişkin kararın Yargıtay 12. Hukuk Dairesinin 16.04.2025 tarihli, 2025/1232 E., 2025/3280 K. sayılı kararı ile onandığı anlaşılmakla bu davanın bekletici mesele yapılması yönündeki temyiz itirazının da reddi gerekmiştir.
 
 …
@@ -200,6 +218,8 @@ Birleşen 2023/389 E. sayılı dosyada davacı yüklenicinin bakiye kâr kaybı 
 Davacı 04.11.2024 tarihli tam ıslah dilekçesi ile alacak davacının itirazın iptali davasına dönüştürülmesini talep etmiş, mahkemece de ıslah dilekçesi kabul edilerek yargılama sonucunda itirazın iptaline ilişkin hüküm kurulmuştur.
 
 ## Yargıtay 3. HD 2025/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145509400)
 
 Davalı vekili; davaya konu borç ilişkisinin 2019/18248 Esas sayılı icra dosyasından kaynaklandığını, bu icra dosyasında davacı borçluya ödeme emrinin 07.11.2019 tarihinde tebliğ edildiğini, borçlu davacı tarafından 10.11.2019 tarihinde borca itiraz edildiğini, icra dosyasında görüleceği üzere 13.01.2022 tarihinde icra müdürü tarafından icranın durdurulmasına karar verildiğini, vaki itiraz ve icranın durdurulmasına ilişkin icra müdürlüğü kararının borçluya 21.01.2022 tarihinde e-tebliğ edildiğini ve 23.01.2022 tarihinde mevzuat gereği belirlenen süre sonunda otomatik olarak okundu sayıldığını, bu durumda borçlunun itirazının iptalini isteyebilecekleri bir yıllık sürenin 26.01.2022 tarihinde başlamış olup 26.01.2023 tarihinde bu sürenin sona erdiğini, bu tarihten sonra davaya konu takip için itirazın iptali istenemeyeceğinden davacının eldeki davayı açmakta hukuki yararı bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -212,6 +232,8 @@ Davacı vekili; müvekkilinin icra dosyasında iddia edilmiş olan borç ilişki
 Somut olayda; her ne kadar Bölge Adliye Mahkemesince, davalının 1 yıllık hak düşürücü sürede itirazın iptali davası açmadığından bahisle davacının eldeki menfi tespit davasını açmakta hukuki yararının bulunmadığı gerekçe gösterilerek, davanın dava şartı yokluğundan usulden reddine karar verilmişse de, davalı alacaklının 2004 sayılı Kanunun 67/4 maddesi uyarınca umumi hükümler dairesinde alacağını eda davası niteliği ile alacak davası olarak dava edebilmesi her zaman mümkün olup borçlunun bu dava tehdidinden bir an önce açacağı menfi tespit davasıyla kurtulmak istemesinde hukuki yararının bulunduğunun kabulü gerekir.
 
 ## Yargıtay 3. HD 2025/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127111600)
 
 Davacı vekili; müvekkilinin avukatı olan davalı ... tarafından 4 adet bononun tahsili amacıyla icra takipleri başlatıldığını, takiplerin itirazlar neticesinde durması üzerine itirazların iptali için 31.12.2010 tarihi itibariyle icra borçluları aleyhine açılan davaların takiplerin işlemsiz bırakılması nedeniyle bonoların zamanaşımına uğratıldığı gerekçesiyle reddolunduğunu ve bu red kararlarının da Yargıtay denetiminden geçerek kesinleştiğini, takip tarihleri itibariyle zamanaşımına uğramamış bonoların davalı tarafından icra dosyalarının uzun bir süre işlem görmemesi nedeniyle işlemden kaldırılması sebebiyle zamanaşımına uğradığını, davalılara çekilen ihtarnameye rağmen 4 icra dosyasından kaynaklanan zararının giderilmediğini, davalı ... şirketinin sorumluluğunun davalı avukatın kusurlu eylemlerinden kaynaklı olarak poliçe tarihinden beş yıl geriye dönük işlemleri de kapsadığını ileri sürerek; şimdilik 28.062,00 TL’nin her bir alacağın icra takip tarihi itibariyle hesaplanacak reeskont avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -230,6 +252,8 @@ verilmiştir.
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064738700)
 
 Davalı vekili cevap dilekçesinde; müvekkilinin yerleşim yerinin Antalya ili olması nedeniyle yetkili icra dairesinin Antalya icra daireleri olduğunu, davanın yetkisiz icrada takip yapılması nedeniyle usulden reddine karar verilmesini, davacının takip ve dava konusu ettiği sebepsiz zenginleşmeye dayalı alacağının davayı kabul anlamına gelmemek kaydıyla zaman aşımına uğradığından davanın zaman aşımı nedeniyle reddine karar verilmesini, bu da kabul edilmediği takdirde davacı şirketin Konya 1.
 

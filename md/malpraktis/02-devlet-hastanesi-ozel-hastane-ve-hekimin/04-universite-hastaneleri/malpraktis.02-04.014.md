@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/7148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109887700)
+
 Davacı vekili dava dilekçesinde; davalıya sigortalı aracın, yaya haldeki müvekkiline çarpması sonucunda davacı çocuk Ada'nın yaralandığını, davadan önce sigorta şirketine başvurduklarını ancak ödeme yapılmadığını, bu sebeple fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 15.001,00 TL sürekli iş göremezlik tazminatının faizi ile birlikte davalı taraftan tahsilini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ belirtilmiştir. Hakem Heyetince işbu rapora göre davanın reddine karar veril
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/6033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108463100)
 
 Davacılar vekili dava dilekçesinde; davacıların murisi müteveffa ...’in Ziraat Bankası A.Ş.'den kullanmış olduğu kredilerini güvence altına almak amacıyla davalı Ziraat Hayat Emeklilik A.Ş. ile akdedilen ..., ...,..., ..., ..., ..., ..., ... ve ....poliçe numaralı kredi hayat sigortaları imzalandığını, ...’in poliçe süresi içerisinde 15.04.2019 tarihinde vefat etmesi nedeniyle kredi hayat sigorta bedellerinin müteveffanın mirasçılarına ödenmesi gerektiğini, mirasçı davacıların davalı sigorta şirketine başvurduklarını, ancak davalı sigorta şirketince müteveffanın kanser hastası olduğu, hastalığını gizlediği, bu hastalık nedeniyle vefat ettiği ve bu nedenle ödeme yapılmayacağı gerekçesi ile talebin reddedildiğini, davalı sigorta şirketinin iddiasının gerçeği yansıtmadığını, müteveffanın gerek Ziraat Bankası ile kredi sözleşmesi imzalarken gerekse davalı ile hayat sigortası sözleşmesi imzalarken ya da imza tarihinden önce herhangi bir şekilde kanser veya başkaca bir hastalığı bulunmadığını, müteveffanın kanser rahatsızlığının daha sonradan ortaya çıktığını, davacıların müteveffanın Ziraat Bankası A.Ş.'ye olan kredi borçlarını yapılandırıp borcunu kapattıklarını, bu nedenle davalı
 sigorta şirketinin poliçe numaraları yazılı söz konusu kredi hayat sözleşmeleri bedellerini davacılara ödemesi gerektiğini belirterek şimdilik 1.000,00 TL hayat sigortası tazminatının 15.09.2019 başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tazmini ile davacılara ödenmesine karar verilmesini talep etmiştir.
@@ -58,6 +62,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/5053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123538900)
+
 Davalılar vekili; şirkete ait hastaneye ve hastanede görevli hekime yükletecek bir kusur bulunmadığını, müvekkili hekimin operasyonların tamamında tıbbın gereklerine uygun davrandığını, davacı hastayı yapılan müdahaleler konusunda aydınlattığını ve onayını aldığını, davacının şikayetlerinin ameliyattan önce var olan rahatsızlıklardan kaynaklandığını belirterek, davanın reddini istemiştir.
 
 İlk Derece Mahkemesince; dosyanın ATK 2. ve 3. İhtisas Dairelerine gönderilerek rapor alındığı, dava konusu edilen işlemler bakımından davalı doktor ve sağlık kurumunun kusurunun tespit edilemediği, davalı doktorun dikişlerin aldırılmasının gerekip gerekmediği hususunda davalıların davacıya yeterli bilgilendirmeyi yapıp yapmadığı bakımından da dinlenen davacı tanıklarının görgüye dayalı tanıklıklarının bulunmadığı, bu hususun sadece davacı beyanı ile sınırlı olduğu gibi davacının buna ilişkin başka bir delil de sunmadığı gerekçeleriyle, davanın reddine karar verilmiştir.
@@ -71,6 +77,8 @@ Somut olayda; Mahkemece kaldırma öncesi Adli Tıp Kurumu Başkanlığı 2. İh
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüne, (4) numaralı paragrafta açıklanan nedenlerle HMK'nın 373/1. maddesi gereğince İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi’nin 25.05.2023 tarih 2023/125 E., 2023/1638 K. sayılı kararının KALDIRILARAK, İstanbul Anadolu 4. Tüketici Mahkemesi’nin 07.11.2022 tarih ve 2021/928 E., 2022/1143 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109081600)
 
 1\.
 
@@ -88,6 +96,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/4296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117699500)
+
 Davacı vekili; müvekkilinin ... Madencilik İşletme Ltd Şti'nin yer altı linyit madeni kömür ocağında çalışmakta iken 16.01.2006 tarihinde gözüne kömür parçası ve çamur gelmesi neticesinde iş kazası geçirdiğini, bir gözündeki görme işlevini kaybettiğini, davalı Göz Hastalığı Uzmanı tarafından yeterli dikkat ve özen gösterilmediğini, yapılan tedavinin iyileşme sağlamayarak tam tersine durumunu kötüleştirdiğini, eksik ve yanlış tedavi nedeniyle, görme kaybının önlenemediğini, görme kaybı oluşmasında kusur ve ihmali bulunan davalı doktor tarafından maddi ve manevi olarak zarara uğratıldığını ileri sürerek; fazlaya ilişkin dava ve hakları saklı tutularak 100,00 TL maddi, 100.000,00 TL manevi olmak üzere toplamda 100.100,00 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -99,6 +109,8 @@ Davalı vekili; davacının iddialarının doğru olmadığını, davacının 10
 Yargıtay (Kapatılan) 13. Hukuk Dairesinin 09.12.2019 tarihli ve 2016/28162 E., 2019/12211 K. sayılı ilamıyla; ".... Dosya içerisinde olayla ilgili Adli Tıp Kurumu tarafından alınan 20.09.2013 tarihli raporda, davalı doktorun tıbbi ihmali olmadığı belirtilmiş, Adli Tıp Kurumu İhtisas Kurulu tarafından verilen 05.05.2014 tarihli raporda da doktorun kusuru bulunmadığı hususu tekrar mütalaa olunmuştur. Davacı, alınan raporlara itiraz etmiş, özellikle üniversite hastanesinden konu ile ilgili yeniden bir rapor alınmasını mahkemeden istemişse de, bu husus Mahkemece değerlendirilmemiştir. O halde mahkemece, davacının iddiaları ve özellikle bilirkişi raporlarına yaptıkları itirazlar da değerlendirilip tartışılmak üzere üniversite öğretim üyelerinden oluşturulacak, konusunda uzman, akademik kariyere sahip yeni bir bilirkişi kurulundan nedenlerini açıklayıcı, taraf, mahkeme ve Yargıtay denetimine elverişli bir rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir. " gerekçesiyle, karar bozulmuştur.
 
 ## Yargıtay 3. HD 2024/2336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089264800)
 
 Davacı vekili; müvekkilinine davalı doktor tarafından böbrek taşının lazerle kırılması ameliyatı yapıldığını, lazer dışarıya çekilirken takılıp mesaneyi yırtması sonucunda açık ameliyata dönüldüğünü, devam eden süreçte müvekkilinin davalı tarafından 3 kez ameliyat edildiğini ve davalı hastane tarafından tedavinin devamı için devlet hastanesi doktoruna yönlendirilmek istendiğini, davalıların hatalı ve kusurlu eylemleri nedeni ile çok sıkıntılı aylar geçirdiğini ve zarara uğradığını belirterek şimdilik 10.000,00 TL maddi ve 200,000 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -112,6 +124,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/2204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095550600)
+
 Davalı ...
 
 …
@@ -124,6 +138,8 @@ somut ve anlaşılır izahının bulunmadığı, mahkememizce benimsenen ve yete
 Davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095527500)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile göğüs protezi yapılması için görüştüğünü, tıbbi durumunun müsait olduğunun belirtilmesi üzerine, 20.01.2016 tarihinde yapılan operasyon sonucu takılan protezlerde sıvı birikmesi oluştuğunu, doktor tarafından protezlerin çıkarılıp temizlenip tekrar takılması gerektiğini söylemesi üzerine ikinci kere operasyon yapıldığını ve bu operasyon sonucunda da göğüslerinde sıvı biriktiğini, yaralar çıktığını ve dikişlerinin açıldığını, bunun üzerine protezlerin çıkarıldığını, davacının başına gelen olumsuzlukların davalı doktorun tıbbi hata ve ihmallerinin yanı sıra davalı hastanenin ameliyathanesinden mikrop kapılmasından ve hastanenin usulsüz işlemler yapmasından kaynaklandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin yapmış olduğu tedavi giderleri için 100,00 TL, müvekkilinin bedensel bütünlüğünün zarara uğraması sebebiyle çalışma gücünün kalıcı olarak azalmasından dolayı 100,00 TL ve müvekkilinin tedavi gördüğü süreçte tespit edilecek tedavi süresine göre tam malul sayılacağı süre için 100,00 TL olmak üzere toplam 300,00 TL tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline, müvekkilinin başarısız geçen operasyon için davalı doktora ödediği 3.000,00 TL bedelin ve 2.000,00 TL protez bedelinin 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, müvekkilinin 1. operasyon ve 2. operasyon için ödediği toplam 2.100,00 TL'nın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline, 125.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, 75.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline karar verilmesini talep ve dava etmiştir.
@@ -144,6 +160,8 @@ gözetilmesine rağmen bu hususta değerlendirme içermeyen bilirkişi raporlarl
 Aldırılan uzman heyet raporlarına göre davalıların yapılan operasyonda sözleşmeye aykırı işlemlerinin bulunmadığı olayda davalılara affedilecek herhangi bir kusur bulunmadığı ayrıca olayda kusursuz sorumluluk hallerinin de olmadığı bu haliyle davanın reddine dair verilen hükmün onanması gerektiği kanaatinde olduğumuzdan sayın çoğunluğun bozma kararına katılamamaktayız.
 
 ## Yargıtay 6. HD 2024/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094687300)
 
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -166,6 +184,8 @@ Davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı y
 
 ## Yargıtay 3. HD 2023/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981043700)
+
 Davacı; teşhis ve tedavilerin ilgili hekimin onayı ile yapıldığını, ilgili tıbbi malzemelerin de hekimce tedavide kullanıldığını, radyofarmasötik işlemlerde hastanın daha önce bu tedavileri başka bir sağlık kurumunda aldığını denetlemek imkanının kendisinde olmadığını, hemodiyaliz faturalarında yapılan kesintinin de yerinde olmadığını, adli vakaların kabulünün zorunluluk olduğunu, dava tarihinden itibaren faize hükmedilmesinin doğru olmadığını ileri sürerek; ilk derece mahkemesi kararın kaldırılmasına karar verilmesini talep etmiştir.
 
 Davalı; yerel mahkemece davalının cevapları ve sunulan belgeler yeterince incelenmeden, ayrıca bilirkişi raporuna yapılan itirazlar karşılanıp ek rapor alınmadan karar verildiğini ileri sürerek; ilk derece mahkemesi kararın kaldırılmasına karar verilmesini talep etmiştir.
@@ -181,6 +201,8 @@ Kamu idaresi sağlık hizmeti sunucuları dışındaki vakıf üniversiteleri da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981707100)
 
 Davacı vekili dava dilekçesinde; tarihinde davalının trafik sigortacısı olduğu araçta yolcu olarak bulunan davacının 10.03.2016 tarihinde gerçekleşen tek taraflı trafik kazası neticesinde yaralandığını,% 20,2 maluliyet oranına istinaden davalı ... şirketine yapılan başvuru sonucunda kısmi ödeme yapıldığı, Hacettepe Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından hazırlanan maluliyet raporunda %38,2 oranında maluliyetin olduğu, gelişen durum neticesinde maluliyetin yükseldiğinin belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş, talebini 138.706,78 TL’ye yükseltmiştir.
 
@@ -200,6 +222,8 @@ Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkın
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/5978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623131300)
 
 Davacılar, müşterek kızları ...'un davalı hastanede, davalı doktor ... tarafından 20.05.2009 tarihinde sol gözünden ameliyat edildiğini, doktorun kusuru nedeni ile sol gözünün görme yeteneğini kaybettiğini ileri sürerek; küçük ... için 150.000 TL maddi, 200000 TL manevi tazminat ile diğer davacılar ... ve ... için 75.000'er TL manevi tazminatın davalılardan tahsilini istemişler, yargılama sırasında maddi tazminat taleplerini ıslah ile 172.341,27 ye yükseltmişlerdir.
 

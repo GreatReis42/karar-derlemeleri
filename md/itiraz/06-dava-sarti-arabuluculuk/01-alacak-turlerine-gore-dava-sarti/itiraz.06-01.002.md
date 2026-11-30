@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/8092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179877500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Şirkette 13.08.2011 tarihinde işe başladığını, davalı tarafça ödenmesi gereken ücretlerin davacıya ödenmediğini, bu nedenle 09.06.2021 tarihinde davalı Şirkete ihtarname gönderdiğini, davalı Şirket tarafından müvekkiline işe başlamadan önce vade tarihi, keşide tarihi, borç miktarı ve alacaklı kısımları boş olarak senetler imzalatıldığını, bu senetlere ilişkin olarak 16.06.2021 tarihinde müvekkili aleyhine ... Asliye Ticaret Mahkemesinden ihtiyati haciz talebinde bulunduklarını, müvekkilinin hiçbir borcu olmadığını ileri sürerek müvekkilinin davalı tarafa borçlu bulunmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Davalı vekili cevap dilekçesinde; davacının görevini kötüye kullanmak sur
 İlk Derece Mahkemesi kararının usulden BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/7799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199881000)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... şubesi ile davalı arasında genel nakdi ve gayri nakdi kredi sözleşmesi imzalandığını, sözleşmeye dayalı olarak davalıya kullandırılan kredilerin geri ödememesi üzerine hesapların kat edildiğini, keşide edilen ihtarnameye rağmen davacı banka alacağının ödenmediğini, alacağın tahsili amacıyla ... 27. İcra Müdürlüğünün 2018/...
 
@@ -56,6 +60,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/7367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198571300)
+
 Davacı vekili dava dilekçesinde; dava dışı ...'ın müvekkilinin eşi olduğunu, davalı banka lehine kredi borçlusu dava dışı ...'in kredi borcunun teminatı olarak ...'ın maliki olduğu ... ili, ... ilçesi, ... Mah. 2 22...
 
 …
@@ -71,6 +77,8 @@ Davalı vekili cevap dilekçesinde; davaya konu bağımsız bölüm üzerine mü
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/6626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199899500)
 
 Davacı vekili dava dilekçesinde; davacının lehdarı oluğu 60 adet her biri 600,00 USD olan senetleri davalılara emaneten verdiğini, davalılar tarafından 8 adet senedin tahsil edilip bedelinin müvekkiline ödendiğini, ancak diğer 8 adet bononun bedeli tahsil edilmesine rağmen tahsil edilen mablağın müvekkiline verilmediğini ileri sürerek tahsil edilip davacıya verilmeyen 8 adet bono bedelinin davalılardan müştereken ve müteselsilen yasal faizi ile birlikte tahsili ile davalılar elinde emanet bulunan 44 adet bonodan dolayı borçlu olmadığının tespitine ve davalıların haklı hamil olmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 6. HD 2025/2914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178832700)
+
 Davacı vekili dava dilekçesinde özetle; davacı müflis kooperatif hakkında Ankara Batı Asliye Ticaret Mahkemesi'nin 19.06.2012 tarih ve 2011/294-E ve 2012/158-K sayılı kararı ile iflasına karar verildiğini, verilen kararın 12.03.2013 tarihinde kesinleştiğini, iflasın açılması ile birlikte mülkiyeti müflise ait olan 110 adet taşınmazın masa mal varlığına dahil olduğunu, bu taşınmazlar üzerine iflasın açılması ile birlikte iflas şerhleri konulduğunu, iflas masa mal varlığına dahil olan taşınmazlardan bazılarının işgal edildiğini, konut olarak kullanılmakta olduğunun tespit edildiğini, bu tespitin üzerine mülkiyeti müflis kooperatife ait olan ve iflas masa mal varlığına dahil olan taşınmazlardaki haksız işgalin sona erdirilerek işgalcinin/işgalcilerin taşınmazdan tahliye edilebilmesi ve bu taşınmazlardan haksız olarak fayda sağlayan kişiden faydalanma bedeli kadar ecrimisilin (şimdilik 10.000,00 TL'nin) yasal faiziyle birlikte tahsiline karar verilmesi için iş bu davayı açma zaruretinin doğduğunu ileri sürerek, davalı işgalcinin dava konusu olan taşınmazdan tahliyesine, dava konusu taşınmazdan haksız olarak faydalanmasının karşılığı olan ecrimisilin haksız fiilden kaynaklanması
 nedeniyle iflas tarihinden itibaren işleyecek yasal faizi ile birlikte (şimdilik 10.000,00 TL'nin) davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -103,6 +113,8 @@ Davalı vekili cevap dilekçesinde özetle; ecrimisil konusunda zamanaşımı me
 
 ## Yargıtay 11. HD 2024/5947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080810200)
+
 İcra Müdürlüğünün 2016/9152 E. sayılı takip dosyasında birleşen davacı ... tarafından 5.400,00 TL ödeme yapıldığı, bu ödemelerden 3.900,00 TL'nin 27.07.2013, 1.500,00 TL'sinin 05.09.2013 tarihinde işleyecek faizle iadesinin gerektiğinin belirtildiği; alınan ve hükme elverişli görülen rapora göre dava ve takibe konu kredilerin tamamının davalı ...'in imzası bulunmayan 10.02.2011 tarihli 750.000,00 TL limitli genel kredi sözleşmesi kapsamında kullandırıldığı anlaşılmakla davalı ...'in kendi kefaleti bulunmayan sözleşme kapsamında kullandırılan krediden ötürü sorumlu tutulamayacağı, öte yandan birleşen davada asıl davanın davalısı birleşen dosyanın davacısı ...'in dava ve takibe konu kredilerin kullandırıldığı genel kredi sözleşmesinde kefalet imzası bulunmadığı halde takip dosyasında 5.400,00 TL ödeme yaptığı, ödemenin asıl dava dosyasının davacısına iadesi gerektiği, her ne kadar davalı bankaca açılan davada menfi tespite yönelik arabuluculuk başvurusu yapılmasına rağmen istirdat istemine ilişkin olarak arabuluculuk başvurusu bulunmadığı iddia edilmiş ise de, dosya kapsamına göre davacı yanın takip dosyasından ötürü borçlu bulunmadığının tespiti ile bu dosyaya ödemiş olduğu miktarın
 tahsiline yönelik olarak birleşen davanın açıldığı, bilindiği üzere menfi tespit davasında borçlunun borçlu olmadığının anlaşılması halinde borçlu olunmayan kısım belirtilmek suretiyle olumsuz tespit hükmü kurulacağı, menfi tespit davasının istirdat davasına dönüştüğü hâllerde dahi olumsuz tespit hükmü kurulması gerektiği, bu nedenle talebin zorunlu arabulucuğa tabi olmadığı, bununla birlikte kötü niyet tazminatına hükmedilebilmesi için borçlu aleyhine başlatılan icra takibinin haksız olmasının yanı sıra kötü niyetli olarak başlatılması gerektiği, somut olayda ise davacı banka ile dava dışı şirket arasında birden fazla genel kredi sözleşmesi imzalandığı, dava dışı şirketin kullanmış olduğu krediyi ödememesi üzerine alacağın tahsiline yönelik olarak icra takibinin yapıldığı gibi davacının davalı aleyhine icra takibi başlatmakta haksız ise de, kötü niyetli olduğuna ilişkin davalı tarafça herhangi bir iddia ve delil sunulmadığından davalı yanın kötü niyet tazminatı talebinin reddine karar verilmesi gerekirken yazılı şeklide hüküm kurulmuş olmasının hatalı olduğu ve hükmün bu yönden kaldırılmasına karar verilmesi gerektiği gerekçesiyle, asıl davada davacı birleşen davada davalı
 vekilinin istinaf başvurusunun kısmen kabulü ile, İlk Derece Mahkemesi kararının kaldırılmasına, asıl davanın reddine, kötü niyet tazminat isteminin reddine; birleşen davanın kısmen kabulü ile Ankara 14.
@@ -112,6 +124,8 @@ vekilinin istinaf başvurusunun kısmen kabulü ile, İlk Derece Mahkemesi karar
 Asıl davaya yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940979400)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile dava dışı Argon ...Ltd. Şti. arasında genel kredi sözleşmeleri düzenlendiğini, davalının müşterek borçlu ve müteselsil kefil olarak sözleşmeleri imzaladığını, kredi borcunun ödenmemesi üzerine borçlulara 27.08.2019 tarihli ihtarname gönderildiğini, buna rağmen borcun ödenmemesi üzerine İzmir 20. İcra Müdürlüğünün 2019/12607 E. sayılı dosyasında icra takibi başlattıklarını, davalının itirazı üzerine takibin durduğunu, dava açılmadan önce arabuluculuğa başvurduklarını, anlaşmaya varılamadığını beyan ederek itirazın iptaline, %20'den aşağı olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini, talep etmiştir.
 

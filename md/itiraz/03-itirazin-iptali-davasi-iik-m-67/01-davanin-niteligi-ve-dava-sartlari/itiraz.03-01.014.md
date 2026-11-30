@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943902000)
+
 Dava; davacı ile davalı şirket arasında akdedilen bayilik sözleşmesinin davalı şirket tarafından haksız olarak feshedildiği iddiası ile sözleşme kapsamında verilen yatırım katılım bedelinin iadesi için başlatılan icra takibine itirazın iptaline ilişkindir.
 
 …
@@ -56,6 +58,8 @@ Davalılar vekili cevap dilekçesinde özetle; müvekkilleri adına borca itiraz
 
 ## İstanbul BAM 37. HD 2023/1403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896005700)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul 22. Asliye Hukuk Mahkemesince, "... TTK'nın 4/1-a maddesinde, “TTK'nda öngörülen” hususlardan kaynaklanan hukuk davaları, mutlak ticari davalar arasında sayılmıştır. Kambiyo senetleri, 6102 sayılı TTK'nun 670 ve devamı maddelerinde düzenlenmiştir. Bu nedenle, TTK'nda düzenlenmiş olan kambiyo senedinden kaynaklanan hukuk davaları, mutlak ticari dava olup, aynı yasanın 5/1. maddesi gereğince uyuşmazlığın Asliye Ticaret Mahkemesi'nde çözümlenmesi gerekmektedir. Bononun kambiyo senedi vasfı taşıyıp taşımadığı hususu da görevli Asliye Ticaret Mahkemesi tarafından değerlendirilmelidir. Yargıtay 20.Hukuk Dairesi'nin güncel uygulaması da aynı yöndedir. Açıklanan gerekçelerle görev yönünden dava şartı eksikliği nedeniyle HMK 114/1-c ve 115 maddeleri gereğince davanın usulden reddine ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 1. Asliye Ticaret Mahkemesi ise, "... tacir sıfatını haiz olmayan kardeşler arasında düzenlenen senetlerin kambiyo senedi vasfı bulunmayıp, senetler adi senet hükmündedir.
 Bu itibarla mahkemece davaya bakma görevinin Asliye Hukuk Mahkemesinde olduğu gerekçesiyle görevsizlik kararı verilmesi gerekirken yanılgılı değerlendirme ile işin esasına girilerek yazılı şekilde karar verilmesi doğru görülmemiş ve davalı vekilinin temyiz itirazlarının kabulü ile hükmün bu yönden bozulmasına karar vermek gerekmiştir..." ilamında belirtildiği üzere kambiyo vasfı bulunmayan senetten kaynaklanan ve davacı tarafın tacir fakat davacı vekilinin de 6 nolu celsedeki beyanlarından davaya konu zamanaşımına uğramış kambiyo vasfı bulunmayan adi senedin davacının ticari işletmesi ile ilgili olmadığını, tacir olmayan davalı yana borç olarak verilmesi karşılığından davalıdan alındığı, davalının 03.01.2022 tarihli dilekçesi ile kendisinin tacir olmadığı vergi mükellefi olmadığı ve herhangi bir odaya da kayıtlı olmadığını bildirdiği anlaşılmakla, davacının ticari işletmesi ile de ilgili olmayan uyuşmazlıkla ilgili davaya bakma görevinin Asliye Hukuk Mahkemesine ait olduğu 6102 sayılı TTK 4. Maddesinden anlaşılmaktadır.
 Davanın bu özelliği itibariyle mutlak ve nispi ticari dava olarak nitelendirilemeyeceği ve TTK hükümlerinin veya özel kanun hükümlerinin uygulanmasını gerektirir ticari bir uyuşmazlıktan söz edilemeyeceği, uyuşmazlığın çözümünün genel mahkemelerin görev kapsamında kaldığı sonucuna ulaşılmakla aşağıdaki şekilde hüküm kurulmuştur. Davacı tarafın, kambiyo vasfı bulunmayan senette yazılı bedelin tahsili için başlatılan takibe itirazın iptali istemine ilişkin davaya bakma görevinin ASLİYE HUKUK MAHKEMESİNDE olduğu anlaşılmakla ,mahkememizin görevsizliği ile; 6100 sayılı kanunun 114/1-c ve 115/2 maddeleri uyarınca, Davanın dava şartı noksanlığı-görev yönünden USULDEN REDDİNE, ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
@@ -63,11 +67,15 @@ Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki
 
 ## İstanbul BAM 17. HD 2023/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964949800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince, davacının, davalı şirkete ait hastanede doktor olarak çalıştığı, Çerkezköy Vergi Dairesi Müdürlüğü ve Tekirdağ Ticaret Sicil Müdürlüğü cevabi yazılarında davacının serbest meslek kazancı esasına göre mükellefiyetinin bulunduğu ve gerçek kişi tacir kaydının bulunmadığının anlaşıldığı, davanın nispi ticari dava kabul edilebilmesi için her iki tarafın tacir olması gerekmekte olup davacı gerçek kişinin tacir olmadığı, uyuşmazlık konusunun da mutlak ticari davalara ilişkin olmaması hususları bir arada düşünüldüğünde davanın genel hükümler dairesinde çözümlenmesi gerektiği, davaya bakma görevinin yetkili ve görevli Bakırköy Asliye Hukuk Mahkemelerine ait olduğu anlaşılmakla, Mahkemenin görevli olmaması nedeniyle HMK'nun 114/.1.(c).b, 115. maddeleri gereğince davanın dava şartı yokluğundan reddine karar verilmiştir. Verilen karar, davalı vekili tarafından yasal süresi içerisinde istinaf edilmiştir. Dava, hizmet sözleşmesinden kaynaklanan itirazın iptali davasıdır. İtirazın iptali davası ilamsız icra takibine itiraz üzerine duran takibin devamını sağlamaya yönelik açılan bir davadır.
 Bu nedenle hangi takibe yönelik açılmış ise o takipte belirtilen alacakla ilgili yargılama yapılarak hüküm kurulması gerekir. Diğer bir ifade ile itirazın iptali davası takibe bağlı bir davadır. Takipte belirtilen miktardan fazlasına karar verilemez. Davacı tarafından, 10.000,00 TL alacağının tahsili amacıyla davalı aleyhine icra takibi başlatılmış, davalının itirazı üzerine icra takibinin durmasına karar verilmiştir. Yargılama neticesinde, mahkemece görev sebebiyle, HMK'nın 114/.1.(c).b,115. maddeleri gereğince davanın dava şartı yokluğundan reddine karar verilmiştir. İş bu karar davalı vekili tarafından istinaf edilmiştir. Kararın verildiği tarih olan 2023 tarihi itibariyle kesinlik sınırı nazara alındığından ilk derece mahkemesi kararı, kararı istinaf eden davalı yönünden kesin niteliktedir. HMK'nın 341/2 maddesi gereğince miktar veya değeri 3.000,00 TL'yi geçmeyen mal varlığı davalarına ilişkin kararlar kesindir. Bu miktar, yeniden değerleme oranı ile hüküm tarihi olan 2023 yılı itibariyle 17.830,00 TL'ye ulaşmıştır.
 HMK'nın 346. maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi bu konuda olumlu yada olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1. maddesi gereğince istinaf mahkemesince de karar verilmesi mümkündür. Bu yasal düzenlemeler karşısında, kanun yoluna başvurusu konu edilen kararın, karar tarihi itibariyle kesin nitelikte olması nedeniyle istinafı kabil bir karar bulunmadığından davalı vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2023/1246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929931600)
 
 Dava, davalı şirketin iflası istemine ilişkin olup, yargılama devam ederken 09/10/2014 tarihinde davalı şirketin ticaret sicilinden re'sen terkin edildiği anlaşılmaktadır.
 
@@ -88,6 +96,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davalı ... vekilinin istinaf ba
 
 ## Ankara BAM 24. HD 2023/1141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914339300)
+
 Ankara 9. Asliye Ticaret Mahkemesinin, 29/11/2021 tarih, 2021/562 E., 2021/772 K. sayılı “ icra takibinin adi ortaklığı oluşturan tüm kişi yada şirketlere karşı başlatılması gerekli olup, somut olayda icra takibinin ortaklığı oluşturan şirketlerden hiç bahsedilmeksizin "... ADİ ORTAKLIĞI" na karşı başlatıldığı, bu hali ile usulüne uygun şekilde başlatılmış icra takibinin varlığından söz edilemeyeceği gerekçesiyle HMK.'nun 114/2. ve 115/2. maddeleri gereğince; usulüne uygun şekilde başlatılmış icra takibi bulunmasına ilişkin dava şartı yokluğu nedeniyle davanın usulden reddine,” ilişkin kararına karşı davacı vekilinin istinaf başvurusu üzerine Dairemizin 05/10/2022 Tarih, 2022/873 Esas, 2022/1091 Karar sayılı ilamı ile …
 
 …
@@ -99,6 +109,8 @@ Dosya kapsamından, her ne kadar takip talepnamesi ve buna uygun olarak düzenle
 1-)Ankara 9. Asliye Ticaret Mahkemesinin, 20/03/2023 tarih, 2022/772 E., 2023/184 K. sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2023/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951666700)
 
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi 02/06/2022 tarihli kararı ile, davalının takibe itirazının kaldırılmasına, takibin 86.003,50- asıl alacak ve 86.003,50-₺ ₺ asıl alacağa takip tarihinden itibaren avans faizi uygulanmak sureti ile 17.200,00- inkar₺ tazminatı, 1.488,64- bakiye harç, 833,00- yargılama gideri, 9.630,28- ilam vekalet₺ ₺ ₺ ücreti, 8.568,27- işlemiş faiz ve (17.200,00- + 1.488,64- + 833,00- + 9.630,28- =₺ ₺ ₺ ₺ ₺ 29.151,92- ) 29.151,92- 'ye takip tarihinden itibaren yasal faiz oranı uygulanmak sureti ile₺ ₺ takibin devamına, davalı şirketin iflasına karar verilmiş, davalı vekili hükmü istinaf etmiştir.
 
@@ -126,9 +138,11 @@ Dava, itirazın iptali istemine ilişkindir.
 
 …
 
-Davalının davacı şirkette, şirket ortağı Ömer Lütfü Ulusoy'dan 950 adet hisseyi 21/11/2016 tarihinde devir aldığı, hissesini 03/11/2017 tarihinde ... 'a devrettiği, davanın şirket ile ortağı arasındaki alacağa ilişkin itirazın iptali davası olduğu, HMK'nın 14/2., İİK'nın 50. maddesine göre, bu davalarda şirket merkezinin bulunduğu yer mahkemesinin / icra dairesinin kesin yetkili olduğu, dava tarihi itibariyle ortaklık sona ermiş olsa bile yine aynı yetki kuralının geçerli olduğu (Y 11. HD 2021/9104 esas 2022/2412 karar sayılı ilamı), takibin şirket merkezinin bulunduğu İzmir'de yapılmadığı, Antalya'da yapıldığı, dolayısıyla şirket merkezinin bulunduğu İzmir'de usulüne uygun yapılan takip bulunmadığından davanın dava şartı yokluğundan usulden reddine karar verilmesi gerekirken yazılı şekilde yetkili icra dairesinin Yalova İcra Dairesinin olduğu belirtilerek dava şartı yokluğundan davanın usulden reddine karar verilmesi usul ve yasaya uygun değildir.
+Davalının davacı şirkette, şirket ortağı ...'dan 950 adet hisseyi 21/11/2016 tarihinde devir aldığı, hissesini 03/11/2017 tarihinde ... 'a devrettiği, davanın şirket ile ortağı arasındaki alacağa ilişkin itirazın iptali davası olduğu, HMK'nın 14/2., İİK'nın 50. maddesine göre, bu davalarda şirket merkezinin bulunduğu yer mahkemesinin / icra dairesinin kesin yetkili olduğu, dava tarihi itibariyle ortaklık sona ermiş olsa bile yine aynı yetki kuralının geçerli olduğu (Y 11. HD 2021/9104 esas 2022/2412 karar sayılı ilamı), takibin şirket merkezinin bulunduğu İzmir'de yapılmadığı, Antalya'da yapıldığı, dolayısıyla şirket merkezinin bulunduğu İzmir'de usulüne uygun yapılan takip bulunmadığından davanın dava şartı yokluğundan usulden reddine karar verilmesi gerekirken yazılı şekilde yetkili icra dairesinin Yalova İcra Dairesinin olduğu belirtilerek dava şartı yokluğundan davanın usulden reddine karar verilmesi usul ve yasaya uygun değildir.
 
 ## İstanbul BAM 12. HD 2023/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911256300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, icra dosyasında; alacaklı vekilinin talebi doğrultusunda tüm borçlular vekili olarak itiraz eden Av ...'a ... yönünden vekaletname sunmaları için muhtıra gönderildiği, ... adına vekaletin yine sunulmadığı, Av. ...'ın davalı ...'dan vekaletname bulunmadığını ve sunamayacaklarını bildirir dilekçe verdiği, davalı ...'ya; takipte itiraz yönünden icazet ve vekaletname verip vermediği hususunun açıkça sorulması kapsamında tebligat çıkarıldığı, çıkarılan tebligatın bila iade edildiği, mernisde adresinin ABD gözüktüğü, dolayısı ile takipte süresinde usulüne uygun yapılmış itiraz bulunmadığı ve bu durumda takibin takip koşulları ile kesinleştiği, alacaklı yanın iş bu davayı açmakta hukuki yararı bulunmadığı gerekçesiyle davanın dava şartı yokluğu nedeni ile HMK 114(1)-h ve 115 (2) maddesi uyarınca usulden reddine karar verilmiştir.
 

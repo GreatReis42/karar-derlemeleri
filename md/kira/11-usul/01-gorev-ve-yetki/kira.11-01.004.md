@@ -134,7 +134,7 @@ Olayımızda; taraflar arasındaki uyuşmazlık kira ilişkisinden kaynaklanmakt
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280948000)
 
-... 2. Sulh Hukuk Mahkemesi ise davacı tanığı ve o tarihte davalı şirketin resmi çalışanı ...'un "taraflar arasında kira sözleşmesi bulunmadığını, kira sözleşmesinin İbrahim Öztaş ile davacı arasında yapıldığını" beyan etmesi karşısında davanın kira sözleşmesinden kaynaklanmadığı, bu nedenle TTK 4 ve 5. maddelerine göre asliye ticaret mahkemesinin görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+... 2. Sulh Hukuk Mahkemesi ise davacı tanığı ve o tarihte davalı şirketin resmi çalışanı ...'un "taraflar arasında kira sözleşmesi bulunmadığını, kira sözleşmesinin ... ile davacı arasında yapıldığını" beyan etmesi karşısında davanın kira sözleşmesinden kaynaklanmadığı, bu nedenle TTK 4 ve 5. maddelerine göre asliye ticaret mahkemesinin görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 20. HD 2016/11186 K.
 

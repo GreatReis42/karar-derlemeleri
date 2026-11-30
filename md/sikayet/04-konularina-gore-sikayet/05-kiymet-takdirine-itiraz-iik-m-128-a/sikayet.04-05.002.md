@@ -46,9 +46,13 @@ Edirne İcra Hukuk Mahkemesinin 27.02.2025 tarih ve 2023/606 Esas-2025/70 Karar 
 
 ## Yargıtay 12. HD 2026/827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204657500)
+
 İİK’nun 364. maddesi istinaf mahkemesinin hangi kararlarının temyiz konusu yapılabileceği açıkça yazılı olup, Bölge Adliye Mahkemelerince verilen görevsizlik kararlarına karşı temyiz yolu açık bulunmaktadır. İcra ve İflas Kanununda İİK m. 128/a-2 maddesinde düzenlenen kıymet takdirine ilişkin şikayetin ve ihalenin feshi ile ilgili olarak İİK m. 134/6 fıkrası uyarınca icra mahkemesinin vereceği görevsizlik ve yetkisizlik kararlarının kesin olduğu açıkça düzenlenmiştir. Kanun koyucu HMK’nın 362/1-c maddesi hükmünün icra mahkeme kararlarında da uygulanacağını öngörmüş olsa idi bu hükümlerin ayrıca icra ve iflas kanununda yer almasına gerek kalmaz idi.
 
 ## Yargıtay 12. HD 2026/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205211100)
 
 Şikayetçi borçlunun icra mahkemesine başvurusunda; ihale konusu taşınmazın hatalı kıymet takdiri üzerinden ve gerçek değerinin altındaki bir değerle satışa çıkarıldığı ile sair iddialarını ileri sürerek tapunun 1 parselinde kayıtlı 56 bağımsız bölüm numaralı taşınmazın ihalesinin feshini talep ettiği, İlk Derece Mahkemesince, kıymet takdirine itiraz incelemesini yapan icra mahkemesince muhammen değerin belirlenmesi sonucunda değerin kesinleştiğine işaret edilerek, bu iddianın fesih nedeni yapılamayacağı gerekçesiyle şikayetin reddi ile birlikte şikayetçi aleyhine %5 oranında para cezasına hükmedildiği, borçlu tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddedildiği ve kararın şikayetçi borçlu tarafından temyiz edildiği anlaşılmıştır.
 
@@ -60,6 +64,8 @@ Edirne İcra Hukuk Mahkemesinin 27.02.2025 tarih ve 2023/606 Esas-2025/70 Karar 
 
 ## Yargıtay 12. HD 2025/5959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186366200)
+
 Şikayetçi takibin borçlusu olmadığından kıymet takdiri raporu ve satış ilanının kendisine tebliği zorunlu değildir. Her ne kadar taşınmazın maliki sıfatı bulunması nedeniyle ihalenin feshini isteyebilecek ilgililerden kabul edilse de müflisi temsil yetkisi iflas idaresindedir ve tebligatın da temsilciye yapılması gerekir. Bölge Adliye Mahkemesinin bu husustaki gerekçesi isabetli ise de şikayetçinin taşınmazın maliki olduğu gözetildiğinde toplu rehin iddiası, zorunlu takip arkadaşlığının sağlanmadığı iddiası, Eskişehir 1.İcra Hukuk Mahkemesinin 2022/481 E sayılı dosyasında ikame edilen dava sonucu beklenmeden satış yapıldığı iddiası, ipoteğin bölünmezliği iddiası, mükellefiyetler listesinin kesinleşmediği iddiası ve gazete ilanına ilişkin iddiaları yönünden borçlu sıfatı bulunmadığından üçüncü kişi tarafından fesih nedeni kabul edilemeyeceği yönündeki gerekçesi isabetsizdir.
 
 …
@@ -67,6 +73,8 @@ Edirne İcra Hukuk Mahkemesinin 27.02.2025 tarih ve 2023/606 Esas-2025/70 Karar 
 Şikayetçinin temyiz itirazlarının kısmen kabulü ile Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 06.03.2025 tarihli ve 2025/213 E.-2025/415 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2025/2648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156387100)
 
 Somut olayda; şikayetçi/borçlu tarafından takibe konu asıl alacak yabancı para cinsinden olup, harca esas değer gösterilmediğinden takibin iptalini, dayanak ilam nedeniyle tehir-i icra talep edildiğinden henüz karar verilmediği için satışın yapılamayacağını, taşınmazların tamamı hakkında aynı güne satış kararı verilmesinin usule aykırı olduğunu, kıymet takdirine yönelik itiraz süresi ile İİK'nın 111/a maddesine göre "Borçlu, kıymet takdirinin tebliğinden itibaren yedi gün içinde haczedilen malının rızaen satışı için kendisine yetki verilmesini talep edebilir...'' şeklindeki düzenlemeye rağmen bu süre beklenilmeden satış kararı verildiğini belirtir nedenlerle öncelikle satışın durdurulmasını ve takibin iptaline karar verilmesini istediği, İlk Derece Mahkemesince şikayetin reddine karar verildiği, kararın istinaf edilmesi üzerine Bölge Adliye Mahkemesince satışın durdurulması ve İİK'nın 111/a maddesine aykırılık nedeniyle istinaf başvurusunun İİK'nın 363/1. ve 365/1-son maddeleri gereğince usulden reddi ile "takibin iptaline" yönelik kısım yönünden ise istinaf başvurusunun esastan reddine karar verildiği, bu kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
@@ -76,6 +84,8 @@ Borçlunun temyiz itirazlarının kısmen kabulü ile İstanbul Bölge Adliye Ma
 
 ## Yargıtay 12. HD 2025/2021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137391100)
+
 Her ne kadar mahkemece, bilirkişi raporu alınarak şikayete konu taşınmazın satışa esas alınan muhammen değerinin gerçeğe uygun olup olmadığı hususunda tespit yapılmış ise de; mahkemenin gerekçesinde de yerinde olacak şekilde belirlendiği üzere, şikayetçiye yapılan kıymet takdir raporu tebligatının usulüne uygun olduğu belirlendiğinden ve kıymet takdir raporunun tebliğ tarihi olan 10.02.2021 tarihinden itibaren İİK’nın 128/a maddesindeki yasal 7 günlük süre içerisinde şikayetçi borçlu tarafından kıymet takdir raporuna itiraz edilmediğinden, satışa esas alınan muhammen değerin kesinleştiğinin kabulü gerekir. Buna göre de; mahkemece, kıymet takdirine yönelik fesih iddiasının, bilirkişi raporu alınmadan reddi gerekirken, taşınmazın kıymetinin belirlenmesi maksadıyla rapor alınmak suretiyle sonuca gidilmesi doğru bulunmamıştır.
 
 …
@@ -83,6 +93,8 @@ Her ne kadar mahkemece, bilirkişi raporu alınarak şikayete konu taşınmazın
 Şikayetçi borçlunun temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/4. maddesi uyarınca, Foça İcra Hukuk Mahkemesinin 05.06.2024 tarih ve 2024/8 E. - 2024/43 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2025/1835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137004400)
 
 30.11.2021 tarihinde yayımlanan 7343 S.K. ile İİK madde 106 ve 110’da değişikliklerin yapıldığı, buna göre değişiklik sonrası ilgili 106/3 maddesinde “Satış talebiyle birlikte kıymet takdiri ve satış giderlerinin tamamının peşin olarak yatırılması zorunludur.” hükmünün yer aldığı, 7343 Sayılı Kanunun 33. maddesiyle İcra İflas Kanununa geçici madde 18’in eklendiği, geçici madde 18/2 gereğince 106. ve 110. maddelerde yapılacak değişikliklerin 111/b maddesinin uygulanmasına ilişkin yönetmeliğin yürürlüğe girdiği tarihten itibaren başlanacağı, bu yönetmeliğin de 08.03.2022 tarihinde yürürlüğe girdiği, geçici madde 18/3. bendinde “106 ncı madde uyarınca çıkarılacak tarifenin yürürlüğe girdiği tarihten önce satış talep edilmiş olmasına rağmen kıymet takdiri ile muhafaza ve satış giderlerinin tamamının yatırılmadığı hallerde bu tarifenin yürürlüğe girdiği tarihten itibaren bir yıl içinde tarifede belirlenen giderlerin yatırılması zorunludur.
 Bu süre içinde giderler peşin olarak yatırılmazsa satış talebi vaki olmamış sayılır.” hükmünün yer aldığı, tarifenin de 08.03.2022 tarihinde yürürlüğe girdiği, buna göre tarifenin yürürlüğe girmesinden önce satışın talep edildiği ve satış giderlerinin tamamının yatırılmadığı anlaşılmakla, tarifede yer alan ücretin 08.03.2023 tarihine kadar yatırılması gerektiği, yasanın yürürlüğe girdiği tarihten itibaren 1 yıllık sürede masrafın yatırılmadığı için şikayetin kabulüne ve İcra Müdürlüğünün 18.04.2023 tarihli işlemin şikayetçi-3. kişi yönünden iptali ile taşınmazın üzerindeki 16.11.2015 ve 05.07.2019 tarihli hacizlerin kaldırılmasına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının kaldırılmasına, İlk Derece Mahkemesi kararının bozulmasına karar vermek gerekmiştir.
@@ -92,6 +104,8 @@ Bu süre içinde giderler peşin olarak yatırılmazsa satış talebi vaki olmam
 Şikayetçi 3.kişinin temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesinin 16.10.2024 tarih ve 2024/33 E. - 2024/1441 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 12. HD 2025/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127089800)
 
 Her ne kadar şikayetçi ipotek borçlusu, kendisine ait taşınmaza ilişkin ihalenin feshini istediğinden takip dosyasında borçlu sıfatı bulunmakla beraber, 31.01.2022 tarihli şikayet dilekçesine ekli 22.12.2020 tarihli vekaletnamede yurt içinde bir adres (... Mh. ... Cd. ... Sk. ... Pasajı No: 3 / 86 Ümraniye / İstanbul) göstermiş ise de; takip dosyasında yer alan yurt içi adreslerinin hiç birisini benimsemediği, zira; şikayet dilekçesinde, yurt dışında yaşadığından bahisle kıymet takdiri ve satış ilanı tebligatlarının usulsüz olduğunu ileri sürerek ihalenin feshini talep ettiği, söz konusu tebligatların gönderildiği adresin, ödeme emrinin de şikayetçiye bizzat tebliğ edildiği ipotek belgesinde yazılı adres olduğu görülmüştür.
 İpotek borçlusunun, şikayet dilekçesinde yurt içinde kayıtlı bir adres bildirmemiş olması, işbu şikayetini de, yurt içindeki adrese yapılan kıymet takdir raporu ve ilan tebligatlarının, yurt dışında yaşaması nedeniyle usulsüz olduğuna dayandırması, bizzat kendisine yapılan ödeme emri tebligatında yazılı adresi de benimsememesi, kıymet takdiri ve satış ilanı tebliğ tarihleri ile iş bu şikayet tarihinde, nüfusta kayıtlı adresinin yurt dışı adresi olması hususları birlikte değerlendirildiğinde, ödeme emri tebligatında ya da vekaletnamede yazılı olan yurt içi adreslere itibar edilemeyeceğinin kabulü gerekir.
@@ -104,6 +118,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 
 ## Yargıtay 12. HD 2024/8209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117028700)
+
 İpoteğin paraya çevrilmesi yoluyla takipte, borçlular icra mahkemesine başvurarak 18 adet taşınmazın takibe konu edildiği, ipoteğin toplu ipotek olduğu, aynı alacak için birden fazla taşınmazın ipotek verildiği durumlarda tüm taşınmazlar için kıymet takdirinin yapılması gerektiği, toplu rehinlerde tüm taşınmazların aynı anda satışının istenmesinin bir zorunluluk olduğu ileri sürülerek satışı istenen taşınmazların eksiksiz bir şekilde kıymet takdirinin yapılması amacıyla şikayet yoluyla icra mahkemesine başvurulduğu, Ankara 1.İcra Hukuk Mahkemesinin 29/12/2023 tarih ve 2023/1226 E.- 2023/1706 K. sayılı kararı ile şikayetin reddine karar verildiği, davacılar tarafından, talebin reddine dair ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 22/04/2024 tarih ve 2024/651 E. 2024/841 K. sayılı kararı ile istinaf başvurusunun İİK’nun 365/3. maddesi gereği reddedildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
 …
@@ -112,9 +128,13 @@ Davacı/borçluların temyiz isteminin kabulü ile Ankara Bölge Adliye Mahkemes
 
 ## Yargıtay 12. HD 2024/8110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100059600)
+
 Somut olayda, temyizen incelenmesi istenen karar, alacaklının kıymet takdir raporunun tebliği talebinin, icra müdürlüğünce İİK’nın 106 -110. maddeleri uyarınca hacizlerin düştüğü, kıymet takdirinin hükümsüz kaldığı gerekçesi ile reddine karar verilmesi işlemini şikayete ilişkin olup, bu karar İİK'nın 363. maddesinde istinaf yolu kapalı olan kararlar arasında sayılan "kıymet takdirine ilişkin şikayet" kapsamında olup kararın istinaf ve dolayısı ile temyiz kabiliyeti bulunmamaktadır.
 
 ## Yargıtay 12. HD 2024/1060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006528800)
 
 Şikayetçilerin satış ve kıymet takdiri işlemlerinin durdurulması, ipoteğin kaldırılması ve yeniden kıymet takdiri yapılması istemleriyle icra mahkemesine başvurduğu, mahkemece ipoteğin kaldırılması ve satış işlemlerinin durdurulmasına yönelik talebin reddine, kıymet takdirine ilişkin şikayetin kabulü ile taşınmaz değerinin 780.000 TL olduğunun tespitine karar verildiği, şikayetçiler tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince kıymet takdirine itiraz ve satışın durdurulması talepleri yönünden istinaf başvuru dilekçesinin İİK'nın 363/1, 365/son ve HMK'nın 352/1-b maddeleri gereğince reddine; ipoteğin kaldırılması talebi yönünden ise istinaf başvurusunun HMK‘nın 353/1-b-1 maddesi gereğince esastan reddine karar verildiği, bu kararın şikayetçiler tarafından temyiz edilmesi üzerine Bölge Adliye Mahkemesi 22.03.2023 tarihli ek kararı ile temyiz talebinin süre yönünden reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
@@ -123,6 +143,8 @@ Somut olayda, temyizen incelenmesi istenen karar, alacaklının kıymet takdir r
 Şikayetçilerin temyiz itirazlarının reddi ile sonucu doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle İİK'nın 364. maddesi göndermesiyle uygulanması gereken HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2024/378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005698100)
 
 Alacaklı tarafından borçlu hakkında başlatılan ilamlı takipte, alacaklının icra mahkemesine başvurusunda, İİK’nın 24. maddesi uyarınca kıymet takdiri yaptırılarak aracın güncel değerinin belirlenmesini talep ettiği, mahkemece, icra müdürlüğünce alınan bilirkişi raporunun yerinde olduğu gerekçesi ile şikayetin reddine karar verildiği, alacaklı tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği, hükmün alacaklı tarafından temyiz edildiği anlaşılmıştır.
 
@@ -134,6 +156,8 @@ Alacaklının temyiz isteminin kabulü ile, yukarıda yazılı nedenlerle 5311 s
 
 ## Yargıtay 12. HD 2024/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005636100)
+
 İcra müdürlüğünce aldırılan kıymet takdir raporu ile itiraz üzerine mahkemece bilirkişi kurulundan aldırılan kıymet taktir raporu, günümüz ekonomik koşulları ile taşınmazın niteliğinin ülkemiz ekonomisi için önem arz eden doğalgaz çevrim santrali tesisi ve arsası olduğu birlikte değerlendirildiğinde; taşınmazın arsa ve bina değeri ile tüm makine ve ekipmanlar ile elektrik ekipmanları toplam değerinin, 2018 yılında daha yüksek belirlenmiş iken 11.3.2020 tarihi itibariyle, dolar kurunun da yükseldiği dikkate alındığında, hangi gerekçe ile düştüğüne dair net değerlendirmeler içermediği, bu haliyle ihale konusu taşınmazın gerçek değerinin tespit edilemediği görülmekle, kıymet takdir raporlarında, ihale konusu taşınmazın tespit edilen değerleri arasında fahiş fark bulunduğu anlaşılmakta olup bu durumda, ihalenin feshi davasına bakan mahkemece, raporlar arası farklı değerlendirmelerin neden kaynaklandığının tespiti ile denetime elverişli ayrıntılı bir rapor alınmak sureti ile sonuca gidilmesi gerekmektedir.
 
 O halde; mahkemece taşınmazın değerine yönelik itirazlar doğrultusunda taşınmazın vasfı da gözetilerek; uzman bilirkişilerden oluşturulacak bir bilirkişi heyeti vasıtasıyla mahallinde keşif ve satışa esas alınan kıymet takdirinin yapıldığı tarih itibariyle (mahkeme keşif tarihi 11.3.2020) kapsamlı bir inceleme yaptırılmak suretiyle oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi ve şikayetçilerin istinaf başvurusunun Bölge Adliye Mahkemesince esastan reddi isabetsiz olup,Bölge Adliye Mahkemesi kararı kaldırılarak ilk derece mahkemesi kararının bozulması gerekmiştir.
@@ -143,6 +167,8 @@ O halde; mahkemece taşınmazın değerine yönelik itirazlar doğrultusunda ta�
 Borçluların temyiz isteminin kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 05.05.2023 tarih ve 2023/6 E. - 2023/1197 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2023/8839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998068900)
 
 Şikayetçi ... ve müflis borçlu ... Akaryakıt Dağıtım Pazarlama A.Ş'nin icra mahkemesine başvurularında, sair fesih iddialarının yanı sıra kıymet takdirine itiraz üzerine taşınmazın değeri yeniden belirlenmiş ise de gerçek değerinin tespit edilmediğini ve ihaleye fesat karıştırıldığını ileri sürerek 14.12.2020 tarihli ihalenin feshini istedikleri, İlk Derece Mahkemesince, şikayetçi ...'ın İİK'nın 134/2 maddesinde sayılan ve ihalenin feshini isteyebilecek kişilerden olmadığı gerekçesi ile şikayetin usulden reddine ve para cezasına hükmedilmesine yer olmadığına; müflis borçlu ...
 Akaryakıt Dağıtım Pazarlama A.Ş. yönünden ise taşınmazın muhammen bedelin üstünde bir bedelle satıldığı, borçlunun ihalenin feshini istemekte hukuki yararının bulunmadığı gerekçesi ile şikayetin usulden reddi ile para cezasına hükmedilmesine yer olmadığına karar verildiği, karara karşı her iki şikayetçi tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, yargılama aşamasında dinlenen tanıkların beyanları ile ihaleye fesat karıştırıldığının ispatlanamadığı ancak bu durumda işin esasına girilmiş olacağından şikayetçi borçlu aleyhine para cezasına hükmedilmemesinin yerinde olmadığı gerekçesi ile kamu düzeni yönünden mahkeme kararının kaldırılmasına, borçlu şirket yönünden şikayetin reddine, ihale bedelinin % 5'i oranında para cezasının borçludan alınarak Hazineye gelir kaydına, şikayetçi borçlu şirket yetkilisi ...'ın şikayetinin aktif husumet yokluğundan reddine, aleyhine para cezasına hükmedilmesine yer olmadığına karar verildiği anlaşılmıştır.
@@ -155,6 +181,8 @@ Borçlunun temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemes
 
 ## Yargıtay 12. HD 2023/8824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999763100)
+
 İİK’nın 128/a maddesinin 2. fıkrasında yer alan 2 yıllık sürenin, taraflar yönünden getirilen bir itiraz yada hak düşürücü süre niteliğinde olmayıp, taşınmazın değerinde oluşacak muhtemel değişimler nedeniyle taraf menfaatlerini korumaya yönelik bir süre olduğu tabii olup, her ne kadar bölge adliye mahkemesi tarafından ilk kıymet takdirinin üzerinden iki yıl geçmeden tekrar kıymet takdiri yapıldığı gerekçesiyle ihalenin feshine karar verilmiş ise de, tüm bu açıklamalar birlikte değerlendirildiğinde; İİK’nın anılan hükmünde güdülen amacın kesinleşen kıymet takdirinden sonra 2 yılın geçmesi halinde bu kıymet takdirine dayalı olarak ihalenin yapılamayacağı zorunluluğuna ilişkin olduğu açıktır. Bu durumda somut olayda yeniden kıymet takdiri yapılarak satışa gidilmemiş olsaydı ihale tarihi (28/06/2022) ile ilk kıymet takdiri keşif tarihi (30/01/2020) arasında iki yıllık sürenin geçeceği de görülmektedir.
 Kaldı ki, ihalenin feshini talep eden şikayetçi borçlu olduğundan, alacaklının yeniden kıymet takdiri talebi üzerine icra müdürlüğünce yapılan son kıymet takdiri ile taşınmazın satışa esas değeri daha da artmış olup bu durum borçlunun menfaatine olduğu gibi, borçlu tarafından da bu husus fesih nedeni olarak ileri sürülmediğinden Bölge Adliye Mahkemesince resen değerlendirilmesi de doğru görülmemiştir.
 
@@ -163,6 +191,8 @@ Kaldı ki, ihalenin feshini talep eden şikayetçi borçlu olduğundan, alacakl�
 SONUÇ :İhale alıcısının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 18/05/2023 tarih ve 2023/364 E. - 2023/725 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/8508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993250900)
 
 Borçlu şirket icra mahkemesine başvurusunda, 48 ACP ... Plakalı Mercedes Benz Marka, E 180 Exclusive model, 2018 model otomobilin ihalesinin feshini istediği;
 İlk Derece Mahkemesince; şikayetçi her ne kadar icra müdürlüğü tarafından tanzim edilen satış ilanı ve şartnamesinin taşınırla ilgili bilgileri içermediğini ve ihaleye hazırlık işlemlerinin usul ve yasaya aykırı olduğunu belirtmiş ise de şikayetçinin ihalenin feshi sebebi olarak ileri sürdüğü nedenlerini şikayet olarak süresinde talep etmediğinden artık söz konusu iddiayı ihalenin feshi sebebi olarak ileri süremeyeceği, icra müdürlüğünün kararına rağmen satış ilanının ilgililere tebliğ edilmediğine yönelik fesih iddialarının isabetli olmadığı, ihalenin feshini isteyen şikayetçinin kendisi dışındaki diğer ilgililere satış ilanının tebliğ edilmediğini ve/veya usulsüz tebliğ edildiğini ileri süremeyeceği, kıymet takdiri raporunun 21.08.2022 tarihinde; satış ilanının ise 23.01.2023 tarihinde şikayetçi borçlu vekiline e-tebligat yolu ile usulüne uygun şekilde tebliğ edildiği, şikayetçi vekilinin takip dosyasına sunduğu vekaletnamenin bulunduğu ve şikayetçinin takip dosyasında vekil ile temsil edildiğinin sabit olduğu, taşınır açık arttırma tutanağının bir suretinin adliye ilan panosuna asıldığına dair icra müdürlüğü tarafından tutanağın tanzim edildiğinin görüldüğü, şikayetçi borçlunun
@@ -176,6 +206,8 @@ SONUÇ: Borçlu şirket vekilinin temyiz itirazlarının kabulü ile yukarıda y
 
 ## Yargıtay 12. HD 2023/7709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980003200)
+
 Borçlunun icra mahkemesine başvurusunda, satış ilanının usulsüz tebliği şikayeti ile ... ve 8 nolu bağımsız bölüm kayıtlı taşınmazlara ilişkin ihalenin feshini istediği;
 İlk Derece Mahkemesince, ihale bedellerinin muhammen bedelin üzerinde olduğu ancak şikayetçinin kıymet takdirine itiraz ettiği bu nedenle yapılan keşif ve alınan bilirkişi raporuna göre taşınmazların değerinin 161.346,79 TL olarak belirlendiği, belirlenen bu bedellerin de ihale bedelinin altında kaldığı, ihale bedelinin malın muhammen değerinin üzerinde olması nedeniyle zarar unsuru gerçekleşmediğinden şikayetçinin ihalenin feshi isteminde hukuki yararı bulunmadığı gerekçesiyle davanın hukuki yarar yokluğu nedeni ile usulden reddine ve İİK'nın 134/2. maddesi uyarınca, işin esasına girilmediğinden davacı aleyhine para cezasına hükmolunmasına yer olmadığına karar verildiği, şikayetçi borçlu tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, kıymet takdirine itirazların ileri sürülemeyeceği gözetilerek keşif ve bilirkişi incelemesi yapılmaksızın şikayetin hukuki yarar yokluğu nedeniyle reddine karar verilmesi gerekirken, keşif ve bilirkişi incelemesi yapılarak belirlenen bedellerin ihale bedelinin altında kaldığı yönünde hatalı gerekçe ile şikayetin hukuki yarar yokluğu nedeniyle reddine karar verilmiş olmasının usul ve yasaya aykırı olduğu gerekçesi ile İlk
 Derece Mahkemesi hükmü kaldırılarak yeniden hüküm kurulmak suretiyle şikayetin hukuki yarar yokluğundan reddine ve para cezasına yer olmadığına karar verildiği, kararın borçlu tarafından temyiz edildiği görülmüştür.
@@ -186,13 +218,17 @@ Yukarıda yazılı nedenlerle ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi’ni
 
 ## Yargıtay 12. HD 2023/5071 K.
 
-Şikayete konu 16 SFS 05 plaka sayılı araca ait kıymet takdirinin hatalı olduğu, icra dairesi tarafından yeni bir kıymet takdiri yapılması gerektiği, aracın kıymet takdirinin bir buçuk yıl önce yaptırıldığı, alınan emsal fiyatlarda aracın değerinin 320.000-TL ile 350.000-TL arası değiştiği, şu anki fiyatı 350.000,00-TL olan bir aracın 134.000,00-TL kıymet takdiri olan bir rapor ile ihale ettirilmesinin alacaklının zararına bir durum oluşturacağı ileri sürülerek mahkeme kararının kaldırılması talep edilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983312000)
+
+Şikayete konu ... plaka sayılı araca ait kıymet takdirinin hatalı olduğu, icra dairesi tarafından yeni bir kıymet takdiri yapılması gerektiği, aracın kıymet takdirinin bir buçuk yıl önce yaptırıldığı, alınan emsal fiyatlarda aracın değerinin 320.000-TL ile 350.000-TL arası değiştiği, şu anki fiyatı 350.000,00-TL olan bir aracın 134.000,00-TL kıymet takdiri olan bir rapor ile ihale ettirilmesinin alacaklının zararına bir durum oluşturacağı ileri sürülerek mahkeme kararının kaldırılması talep edilmiştir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/3533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918649300)
 
 İİK'nın 128/a-1. maddesinin ilk cümlesine göre; kıymet takdirinin tebliğ edildiği ilgililer, raporun tebliğinden itibaren yedi gün içinde raporu düzenleten icra dairesinin bulunduğu yerdeki icra mahkemesinde şikayette bulunabilirler. Kıymet takdirine itiraz üzerine mahkemece verilecek kararlar kesin olmakla beraber süresinde şikayet hakkının kullanıldığı hallerde icra mahkemesi kararının, ihalenin feshinin istenmesi sırasında incelenmesi mümkündür (HGK'nın 17.03.1999 tarih - 1999/12-161 E.- 148 K. sayılı kararı). Ancak, kıymet takdirine süresinde itiraz etmeyerek yasanın öngördüğü bu olanağı kullanmayanlar, kıymet takdirine ilişkin hususları ihalenin feshi sebebi olarak ileri süremezler.
 
@@ -201,6 +237,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 SONUÇ :Şikayetçi ipotek borçlusunun temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesinin 27.12.2022 tarih ve 2022/3371 E. - 2022/3329 K. sayılı kararının KALDIRILMASINA ve İstanbul 6. İcra Hukuk Mahkemesinin 20.6.2022 tarih ve 2022/277 E. - 2022/1031 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/3470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903613700)
 
 Bu amaç doğrultusunda İİK’nın 128/a maddesinin 2. fıkrasındaki “Kesinleşen kıymet takdirinin yapıldığı tarihten itibaren iki yıl geçmedikçe yeniden kıymet takdiri istenemez. Ancak, doğal afetler ve imar durumundaki çok önemli değişiklikler meydana getiren benzer hallerde yeniden kıymet takdiri istenebilir.” düzenlemesinin incelenmesinde; Hukuk Genel Kurulu'nun 26.02.1992 tarih ve 1992/4-70 E. - 1992/130 K. sayılı kararında da vurgulandığı üzere, İİK'nın 128. maddesinde öngörülen iki yıllık sürenin başlangıcı, sonradan kesinleşmesi koşulu ile kıymet takdirinin fiilen yapıldığı keşif tarihidir. Dairemizin yerleşik içtihatları gereğince; kıymet takdiri tarihi kural olarak icra dairesince fiilen yapılan keşif tarihidir ve satışın kıymet takdirinin esas alındığı tarihten itibaren 2 yıl sonra yapılması başlı başına ihalenin feshi sebebi olup bu hususun, 2 yıl içinde taşınmazın değerinde oluşacak muhtemel değişiklikler nedeniyle hem borçlu hem de alacaklı tarafın menfaatlerini korumaya yönelik bir düzenleme olması nedeniyle, kamu düzenine ilişkin olduğundan re'sen gözetilmesi gerekir.
 

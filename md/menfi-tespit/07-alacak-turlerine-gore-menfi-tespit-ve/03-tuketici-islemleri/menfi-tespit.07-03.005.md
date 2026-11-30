@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/3912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940211200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı bankadan 04.08.2011 tarihli ve 15.000,00 TL bedelli bir adet kredi kullandığını, aracını da krediye teminat olarak gösterdiğini, borcu ödemeye çalışırken kendisinin muvafakati olmadan davalı bankaca müvekkiline yeni krediler açıldığını ve borcun katlandığını, borç sebebiyle müvekkili aleyhine başlatılan icra takibindeki faiz miktarının fahiş olduğunu, ayrıca takipten önce müvekkilinin yapmış olduğu ödemelerin asıl alacaktan mahsup edilmediğini ileri sürerek, yapılan icra takibi sebebiyle müvekkilinin davalıya borçlu olmadığının tespiti ile haksız tahsil edilen bedelin istirdatına karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Yargıtay 19. Hukuk Dairesinin 24.05.2017 tarih, 2016/13546 E. ve 2017/4148 K. s
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002953600)
 
 Davacı vekili; müvekkili hakkında başlatılan icra takibinin ödeme emri usulsüz olduğu halde kesinleştiğini, kesinleşen takip sebebiyle müvekkilinin tüm menkul, gayrimenkul varlığı ve bankalarda bulunan mevduatlarının haczedildiğini, müvekkilinin tacir olduğunu ve ticari faaliyetine devam edebilmek için ferileri ile birlikte 54.050,00 TL'yi 30.05.2012 tarihinde icra dosyasına yatırdığını, usulsüz tebligata dayanarak ilamsız takibin kesinleştirilmesinin şikayet edildiğini, Mahkemece usulsüz tebligat yapıldığı ve hacizlerin kaldırılması gerektiğine dair verilen kararın kesinleştiğini, mevduatın 30.07.2013 tarihinde taraflarına geri ödendiğini, yine bu takibe karşı haczedilen mevduatın alacaklıya ödenmemesi için ihtiyati tedbir talepli menfi tespit davası açıldığını, bu davada da ihtiyati tedbir kararının teminatı olarak 28.05.2012 tarihinde 6.560,00 TL yatırıldığını, bu paranın da 18.07.2013 tarihinde geri alındığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, yatırılan 60.610,00 TL nedeniyle mahrum kalınan 6.000,00 TL mevduat faizi gelirinin davalıdan tahsilini talep etmiştir.
 
@@ -62,6 +66,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2023/3443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996799800)
+
 Davacı vekili; müvekkili ...'ın davalı üniversitenin önce ... bölümünde okuduğunu, mezun olamadan okuldan ayrıldığını, daha sonra da ...
 
 …
@@ -79,6 +85,8 @@ Bu fıkra hükümlerine aykırı olarak düzenlenen senetler tüketici yönünde
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012238700)
 
 Davacı vekili; davacının kendisi ve kirada oturan üç oğlunun konut ihtiyaçlarını gidermek için, davalı şirketin ... İli ... İlçesi ...
 
@@ -98,6 +106,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994371800)
+
 Davacı dava dilekçesinde; davalı ... İnşaat Taahhüt Sanayi ve Ticaret A.Ş. ile 18.10.2017 tarihli gayrimenkul satış vaadi sözleşmesi imzalayarak Kentplus ... Projesi ile yapılacak C Blok, 6.
 
 …
@@ -115,6 +125,8 @@ Bankası ... borçlu olmadığının tespitine, dava konusu senetlerin davacıya
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994360900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -135,6 +147,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; dava konusu kredin
 Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111197100)
 
 Davacı vekili dava dilekçesinde; davacının 1991 yılından itibaren davalı şirketin acentesi olarak çalıştığını ancak davalının bölge müdürünün değişmesinden sonra davacının hesapları üzerinde oynama yapılmaya başlandığını ve sözleşmenin davalı tarafından feshedildiğini ardından davalının davacı hakkında icra takibi başlattığını ileri sürerek, davacı hakkındaki icra takibi nedeniyle 73.167,24 TL borçlu olmadığının tespitine, 15.000,00 TL alacak ile 20.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -158,6 +172,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2023/2676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976890000)
+
 Davacı; aleyhine 29.07.2010 tarihinde kaçak tespit tutanağı düzenlendiğini ve 90 gün üzerinden kaçak tüketim tahakkuku yapıldığını, alacağın 46.283,61 TL asıl alacak, 4.667,39 TL gecikme cezası ve 840,13 TL KDV olmak üzere toplam 51.791,13 TL olarak icra takibine konu edildiğini, hakkındaki ceza davasında beraat kararı verildiğini, ceza yargılamasında dinlenen mahalli bilirkişi beyanlarından da anlaşıldığı üzere davalı şirketin söz konusu tutanağı hayali ve tahmini olarak tuttuğunu, adına kayıtlı bulunan 52 nolu parselde sulama kuyusu ya da tesisi bulunmadığını ileri sürerek; davalı şirkete borçlu olmadığının tespiti ile lehine tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -175,6 +191,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2023/2616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979660100)
+
 Davalı ... ... A.Ş., bonoları nama düzenlenen ve bir kısım satış bedelini ödeyen davacının kendisi olduğunu, davacının daha sonra satıcı ... ...
 
 …
@@ -190,6 +208,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ic
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979659100)
 
 Davacı; davalı ile imzalandığı 10.12.2016 tarihli sözleşme ile ... İli, ... İlçesi, ...
 
@@ -208,6 +228,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371 inc
 
 ## Yargıtay 3. HD 2023/2607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994264300)
+
 Davacı; davalı yüklenici şirket ile 12.05.2014 tarihinde haricen imzalanan taşınmaz satış vaadi sözleşmesi ile daire satın aldığını, satış bedelinin 2 taksit halinde ödenmesinin kararlaştırıldığını ve 15.7.2014 vade tarihli 100.000,00 TL bedelli, 10.8.2014 tarihli 115.000,00 TL bedelli iki adet emre muharrer bono verildiğini, sözleşme imzalandıktan sonra davalı ile anlaşarak sözleşmenin sona erdirildiğini, bonoların geri iade edilmesi gerekirken davalı şirket tarafından diğer davalı bankaya ciro edildiğini ve söz konusu bonolara istinaden davalı banka tarafından aleyhine icra takibi başlatıldığını, söz konusu bonoların teminat amaçlı verildiğini ileri sürerek; bonoların geçersizliğinin tespiti ile borçlu olunmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -221,6 +243,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2023/2244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891662500)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; dayanak senetlerin kambiyo vasfına haiz olduğu, davacı tarafça her ne kadar takip dayanağı senetlerin tüketici kapsamında dava dışı ...-Koza....A.Ş.'ye verildiği ve tamamının ödendiği iddia edilmiş ise de ödeme husususun senedi ciro yolu ile teslim alan yetkili hamil davalı-alacaklıya karşı ileri sürülmesinin mümkün olmadığı, mahkemece davanın reddine yönelik olarak verilen kararın usul ve yasaya uygun olduğu gerekçesiyle davacının istinaf talebinin HMK 353/1/b/1 maddesi gereğince esastan reddine karar verilmiştir.
 
 …
@@ -228,6 +252,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963499900)
 
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; Yargıtay bozma ilamında da belirtildiği gibi; 25.07.2011 tarih ve 14974 yevmiye nolu ipotek senedinde yazılı olan; "…..doğmuş ve doğacak diğer bütün borçlardan ve sebepsiz zenginleşme, haksız fiil, kanun gibi diğer her türlü sebeplerden bankanın merkez ve şubelerine karşı doğmuş ve doğacak tüm borçlarının 900.000 TL’sına kadar olan alacakları taşınmazın teminatı olarak bankaya 1. derecede, fekki bankadan bildirilinceye kadar süresiz olarak ipotek etmeyi kabul ettiği” düzenlemesinin haksız şart niteliğinde olduğu, dava dışı ... ... tarafından davalı bankadan çekilen konut kredisine ait borcun ödenmek suretiyle kapatıldığı anlaşıldığından, asıl ve birleşen davanın kabulüne; Mersin ili, ... ilçesi, Menteş Köyü, 7705 ada, 4 parsel sayılı taşınmazın B blok, 12. Kat, 23 nolu bağımsız bölümü üzerine davalı banka lehine konulan 25.07.2011 tarihli ipoteğin kaldırılmasına, Mersin 1. Tüketici Mahkemesinin 2018/34 Esas sayılı dosyası ile açılan birleşen davanın kabulüne; davacının Ankara 15. İcra Müdürlüğünün 2017/22825 Esas sayılı dosyasından dolayı borçlu olmadığının tespitine karar verilmiştir.
 
@@ -237,6 +263,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/2013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957783300)
+
 Davacı karşı davalı vekili dava dilekçesinde özetle; davacının avukat olduğunu, davalının işlerini yapmak konusunda anlaşmaya vardıklarını, verilen vekaletname ile davalı adına davaları ve dosyaları takip ettiğini ancak 20.07.2017 tarihinde davacının muvafakati olmadan ... 10. Tüketici Mahkemesi dosyasına başka avukatlara verilmiş vekaletnamenin harçlandırılarak sunulduğunu, Avukatlık Kanunu'nun 172 nci maddesi uyarınca başka bir avukatın daha görevlendirilmesi hususunun haklı istifa nedeni olduğunu, davacının haklı olarak istifa ettiğini, davalıya ...
 
 …
@@ -245,13 +273,15 @@ Davacı karşı davalı vekili dava dilekçesinde özetle; davacının avukat ol
 
 …
 
-... 10. Tüketici Mahkemesinin 2017/412 E. sayılı dosyasının incelenmesinde; davalı ... ve ... Girit vekili olarak davacı ... tarafından 05.06.2017 tarihinde menfi tespit davası açıldığı, mahkemece tensiben 28.06.2017 tarihinde görevsizlik kararı verildiği, gerekçeli kararın aynı gün yazıldığı, davacı ... tarafından ... ve ... Avukatlık Ortaklığı adına düzenlenen ... 1. Noterliğinin 20.07.2017 tarih ve 08123 yevmiye numaralı vekaletnamesinin 20.07.2017 tarihinde vekalet harcı da ödenmek suretiyle dosyaya sunulduğu ve ... ve ... Avukatlık Ortaklığında görev yapan Avukat ... ... tarafından çalışan Ece Nur Ökmen'e verilen yetki belgesi ile ...'in dosyadan örnek alma talebinde bulunduğu, davacı tarafından Tüketici Mahkemesi dosyasına 02.08.2017 tarihinde dilekçe sunularak, dosyaya sunulan vekaletnamenin ve makbuzların onaylı örneğinin talep edildiği anlaşılmıştır.
+... 10. Tüketici Mahkemesinin 2017/412 E. sayılı dosyasının incelenmesinde; davalı ... ve ... vekili olarak davacı ... tarafından 05.06.2017 tarihinde menfi tespit davası açıldığı, mahkemece tensiben 28.06.2017 tarihinde görevsizlik kararı verildiği, gerekçeli kararın aynı gün yazıldığı, davacı ... tarafından ... ve ... Avukatlık Ortaklığı adına düzenlenen ... 1. Noterliğinin 20.07.2017 tarih ve 08123 yevmiye numaralı vekaletnamesinin 20.07.2017 tarihinde vekalet harcı da ödenmek suretiyle dosyaya sunulduğu ve ... ve ... Avukatlık Ortaklığında görev yapan Avukat ... ... tarafından çalışan ...'e verilen yetki belgesi ile ...'in dosyadan örnek alma talebinde bulunduğu, davacı tarafından Tüketici Mahkemesi dosyasına 02.08.2017 tarihinde dilekçe sunularak, dosyaya sunulan vekaletnamenin ve makbuzların onaylı örneğinin talep edildiği anlaşılmıştır.
 
 …
 
 Davacı-karşı davalı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968072200)
 
 Davalı Albaraka Türk Katılım Bankası A.Ş.
 

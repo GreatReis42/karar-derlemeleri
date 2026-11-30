@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2025/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149223700)
+
 Davacı vekili dava dilekçesinde özetle; Davalı tarafından müvekkili aleyhine İzmir 15.
 
 …
@@ -38,6 +40,8 @@ Eldeki davaya konu icra takibi, kambiyo senetlerinden bonoya dayalı olup, davan
 
 ## İstanbul BAM 16. HD 2025/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155794500)
+
 MAHKEME KARARI: İstanbul 2.Asliye Ticaret Mahkemesi'nin 25/04/2023 tarihli 2022/105 E. - 2023/369K. sayılı kararıyla; "...Somut olayda, TTK'nun 818. maddesi delaletiyle çeklerde de uygulama imkanı bulunan TTK'nun 732.
 Maddesinde ise, hamilin, zamanaşımı süreleri geçtikten sonra 1 yıl içinde keşideciye karşı sebepsiz zenginleşmeye dayalı olarak talep hakkı yönünden yapılan değerlendirmede de davacı keşideci yönünden ibraz süresinin bitiminden itibaren 3 yıl geçmekle zamanaşımına uğrayan takibe dayanak çekler yönünden, davalının TTK m.732 kapsamında sebepsiz zenginleşme iddiasına dayalı bir davası da uyuşmazlık konusu olmadığından ispat külfetinin davalı alacaklıda olduğu sabittir.Bu haliyle davanın dava konusu çeklerin konu edildiği kambiyo takibi niteliğindeki ... sayılı takip dosyası yönünden ibraz süresinin bitiminden itibaren 3 yıl geçmiş olduğundan ve ilamsız takip yoluyla yine aynı çeklerin dayanak yapıldığı ... dosyasında takibe konu çeklerin zamanaşımına uğradıktan sonra ilamsız icra takibine konu edildiği, zamanaşımına uğramış çekin kambiyo vasfını yitirdiği, zamanaşımına uğramış çeklerin adi senet niteliği taşımadığı, davalının takip konusu çeklerin yazılı delil başlangıcı sayılacağına ilişkin iddiası bulunmadığı, çeklerin asıl borç ilişkisine dayanak yapıldığına dair iddiası veya dosyaya sunmuş olduğu bir delili bulunmadığı, zamanaşımına uğrayan bu çeklerin tek başına ilamsız icra
 takibine konu edinilemeyeceği (İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesinin 2019/1627 Esas, 2022/1492 Karar sayılı ilamı) de gözetilerek davacının davalıya İİK 72. Maddesi uyarınca borçlu olmadığının tespitine, davalı tarafın kötüniyetli olduğu dosya kapsamındaki delillerle sabit olmadığından davacının kötüniyet tazminatı talebinin reddine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur. Ancak dava konusu ... takip dosyası hakkında ise İstanbul 3. İcra Hukuk Mahkemesi tarafından 2020/14 esas 2020/506 karar sayılı ilamı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiği ilgili kararın İstanbul BAM 21. HD. 2021/951 Esas 2021/3448 sayılı karar ilamı ile kesinleştiği anlaşılmaktadır. Bu takdirde bu takip yönünden menfi tespit davası açılmasında hukuki yarar olup olmadığının ayrıca tetkiki gerekir. ... dosyası hakkında İstanbul 3. İcra Hukuk Mahkemesi tarafından 2020/14 esas 2020/506 karar sayılı ilamı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verilip, bu karar kesinleştiğinden artık davacının iddiasına konu takip zaten geri bırakılmış olduğundan, bu takip nedeniyle menfi tespit iddiasında bulunmasında bu aşamada hukuki yararı bulunmamaktadır.
@@ -48,6 +52,8 @@ takibine konu edinilemeyeceği (İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 341/2. maddesi uyarınca davacı vekilinin ... sayılı dosyası ile ilgili açılan davanın usulden reddine dair kararına karşı yaptığı istinaf başvurusunun USULDEN REDDİNE, 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin kötüniyet tazminatına ilişkin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139201700)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın Mersin 8. İcra müdürlüğü'ne sunmuş olduğu 08/03/2021 tarihli ... kurumsal şube adındaki bankadan aldığı teminat mektubu sahte bir belgedir...Mersin 8.İcra Müdürlüğü'nün 2021/1140 e.
 
@@ -81,12 +87,16 @@ tazminata hükmedilmediği, yine her ne kadar dava ... yönünden kabul edilmiş
 
 ## İstanbul BAM 37. HD 2025/693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127119200)
+
 K A R A R Dava, menfi tespit istemine ilişkindir. İstanbul Anadolu 15. Asliye Hukuk Mahkemesince, "...davalı tarafından davacı borçlular aleyhine gerçekleştirilen icra takibinde takibin dayanağı bonodur ve uyuşmazlık bono nedeniyle borçlu bulunmadığının tespiti istemine ilişkin olup, niteliği itibari ile TTK 4. maddesi uyarınca mutlak ticari davalardandır.Bononun zamanaşımına uğramasının Yargıtay 19. Hukuk Dairesi'nin 17/04/2019 tarih ve 2017/4810 Esas 2019/2622 karar sayılı ilamında da (Aynı yönde Yargıtay 19.Hukuk Dairesi'nin 06/04/2017 tarih ve 2016/8498 Esas - 2017/2846 Karar sayılı ilamı) belirtildiği üzere kıymetli evrak niteliğini etkilememesi, Zamanaşımına uğramış bono ile ilgili TTK hükümlerinin tartışılması ve değerlendirilmesi gerektiği, kıymetli evraklar ile ilgili davalara bakma görevinin asliye ticaret mahkemesinde olduğu, taraflara arasındaki ilişkinin TTK 19. Maddesi bakımından ticari iş sayılıyor olması görevli mahkemenin Asliye Hukuk Mahkemesi değil Asliye Ticaret Mahkemesi olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 3.
 Asliye Ticaret Mahkemesi ise, "...dava konusu uyuşmazlıkta taraflar tacir olmadığı gibi uyuşmazlık nisbi yahut mutlak ticari dava niteliğinde değildir. Tacir olmayan şahıslar arasında zamanaşımına uğramış, kambiyo senedi vasfını yitirmiş, yazılı delil başlangıcı sayılan bonolardan kaynaklanan uyuşmazlıkların genel görevli asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir. Yargıtay Hukuk Genel Kurulu'nun 2014/19-1241 E., 2016/1033 K. sayılı, 09/11/2016 tarihli kararı, Yargıtay 20. Hukuk Dairesi'nin 2016/8698 E., 2017/9727 K. Sayılı, 17/10/2016 tarihli kararı, İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nin 2019/423 E., 2019/1853 K. Sayılı 12/07/2019 tarihli, Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi'nin 2018/190 E., 2018/126 K. Sayılı 27/02/2018 tarihli, 2017/1366 E., 2017/1363 K. Sayılı 18/12/2017 tarihli kararları da bu yöndedir. Açıklanan nedenlerle, davacı ile davalı arasındaki uyuşmazlıkta görevli mahkemenin genel görevli Asliye Hukuk Mahkemesi olduğu..." gerekçesiyle karar vermiştir.
 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan, aynı Kanunun 778/I-ı. maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılınmıştır.
 Somut olayda; tarafların tacir olduğuna dair dosyada bir delil bulunmadığı, takip dayanağının zamanaşımına uğramış bono olması, ilamsız icra takibine dayanması, zamanaşımına uğrayan senetlerin kambiyo senedi niteliğinde olmayıp, yazılı delil başlangıcı sayılması (HGK'nın 09/11/2016 tarih, 2014/19-1241 Esas ve 2016/1033 Karar sayılı ilâmı), ticari dava niteliğinde bulunmayan uyuşmazlığın 6100 sayılı HMK'nın 2. maddesi uyarınca genel hükümlere göre İstanbul Anadolu 15.Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Sakarya BAM 7. HD 2025/548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130406300)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlular ile davacının eşinin akraba olduklarını, davalıların davacıdan borç para aldıklarını, bugüne kadar ödemediklerini, davalılar 04.09.2018 günü Bursa'ya geldiklerinde borcu ifa etmelerini kendilerinden istendiğini, davalıların bu kez ekte sunulan bonoları imzalayarak davacıya teslim ettiklerini, bonoların vadesi geldiğinde ödeme güçleri olmadığını ileri sürdüklerini, bu kez kötüniyetli olarak lehtar kısmına da kendilerinin yazılmasını bahane ederek, bonoların bono vasfında olmadığını ve bu kağıt parçalarıyla kendilerinden tahsilat yapılamayacağını ancak beklerlerse borçlarını ileride durumları düzeldiğinde ödeyeceklerini ileri sürerek davacıyı tahsil kabiliyeti olmadığına ikna etmeye çalıştıklarını, bir süre daha bekleyen davacının, ödeme gerçekleşmeyince dava konusu alacağın tahsili için Gebze İcra Dairesinin 2022/7440 E. sayılı dosyası ile ilamsız takibe giriştiğini, davalıların 21.03.2022 tarihinde takibe itiraz ettiklerini ve takibin durduğunu, evrakların bono vasfını yitirmiş ise de halen delil başlangıcı vasfını haiz olduğunu, davalıların davacıya takip tutarı miktarınca borçlu olduklarını belirterek;
 Gebze İcra Dairesinin 2022/7440 E sayılı dosyasına yapılan itirazın iptaline, davalıların %20'den aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
@@ -102,6 +112,8 @@ Davalılar vekili cevap dilekçesinde özetle; davacı tarafından açılmış i
 Somut olayda, dava konusu takibin dayanağı olan bonoların keşideci ve lehtarının aynı kişi olduğu, bunun hukuken mümkün olmadığı, o halde takip konusu senetlerin bono vasfı olmadığı, yazılı delil başlangıcı da sayılamayacağı, taraflar arasında temel ilişki bulunduğu kabul edilerek uyuşmazlığın temel ilişkiye göre çözümlenmesi yani davalıların davacıdan borç para alıp almadıkları, ödeyip ödemediklerinin irdelenmesi gerekir.
 
 ## Tekirdağ BAM 4. HD 2025/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141554700)
 
 Davalı ....... vekili cevap dilekçesinde özetle; ....... İcra Hukuk Mahkemesinin .......
 
@@ -124,6 +136,8 @@ Menfi tespit davalarında ispat yükü kural olarak alacaklıdadır. Ancak daval
 
 ## İstanbul BAM 16. HD 2025/372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124506200)
+
 MAHKEME KARARI: Bakırköy 5.Asliye Ticaret Mahkemesi'nin 06/04/2023 tarihli 2019/573E. - 2023/314K. sayılı kararıyla; "... Somut olayda da davaya konu çekin keşide tarihlerinin boş olarak verildiği iddiasına yönelik davacı tarafından bu hususta yazılı delil sunulamamıştır. 6100 sayılı HMK'nun 201/ 1 maddesi hükmü "Senede bağlı her çeşit iddiaya karşı ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemler ikibinbeşyüz Türk Lirasından az bir miktara ait olsa bile tanıkla ispat olunamaz. " düzenlemesini içermektedir.HMK’nun 201. maddesi uyarınca senede karşı ileri sürülen her türlü iddia ve def’inin senetle ispatı gerekir. Ayrıca önemli olan senedin boş olarak verilmesi değil anlaşmaya aykırı doldurulduğunun kanıtlanmasıdır. Öte yandan takip dayanağı senedin teminat senedi olduğu iddiasının, hangi ilişkinin teminatı olduğu senet üzerine yazılmak suretiyle ya da yazılı bir belge ile ispatlanması gerekir (HGK'nun 06.03.2013 tarih ve 2012/12-768 E., 2013/312 K. sayılı ve yine HGK'nun 20.06.2001 tarih ve 2001/12-496 sayılı kararları).
 Mahkememizce aldırılan bilirkişi raporunda; davaya konu çeklerin tarafların ticari defter ve kayıtlarında olmadığını, davacının davalıya 142.975,83 TL borçlu olduğu tespit edilmiştir. Çeklerin davalıya teminat olarak verildiğine dair başkaca sözleşme veya belgenin dosya içerisinde olmadığı, hususları bir bütün olarak değerlendirildiğinde davaya konu 25.000,00 TL çekin davalıya teminat olarak verildiği ispatlanamamıştır. Ciro silsilesinde kopukluk yoktur. Yine davalının davaya konu çeki kötü niyetli iktisap ettiği yada iktisabında ağır kusurunun olduğu hususları da ispat edilememiştir. Bu sebeple davanın 25.000,00 TL çek yönünden reddine dair aşağıdaki şekilde hüküm kurulmuştur. Mahkememizce ihtiyati tedbir kararı uygulanmadığı, dolayısıyla davalı alacaklının alacağına geç kavuşması durumu söz konusu olmadığı hususları göz önünde bulundurularak, koşulları oluşmadığından kötüniyet tazminatına hükmedilmemiştir.
 
@@ -132,6 +146,8 @@ Mahkememizce aldırılan bilirkişi raporunda; davaya konu çeklerin tarafların
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-Davacı vekilinin yerinde görülmeyen istinaf isteminin 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126392500)
 
 Davacı vekili dava dilekçesi ile; Davalı ... İnş. Adana 13.
 
@@ -151,6 +167,8 @@ Tüm bu açıklamalar ışığında davacı istinafında, davalının babasına 
 TL'yi elden aldığını ikrar ettiği, bunun aksinin tanıkla da ispatının caiz olmadığı, dosyadaki anlatımlara nazaran bononun para borcuna istinaden verildiği, bu nedenle talilin de söz konusu olamayacağı anlaşılmakla yerel mahkemenin yazılı gerekçelerle davanın reddine karar verilmesinde usul ve yasaya aykırı bir yön görülmemiştir.
 
 ## İzmir BAM 11. HD 2025/223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125277700)
 
 13.06.2018 tarihli banka dekontunda belirtilen 10.000,00 TL'sının davacı tarafından davalı ...'ün oğlu ...'ün ... Bankası hesabına "... bey 11.06.2018 tarihli senede mahsuben" açıklamalı olarak ödendiği, davalı tarafından 11.06.2018 tarihli başka bir senedin varlığının ispatlanamadığı, dekontta dava ve takip konusu bononun vade tarihinin 10.06.2018 yerine zuhulen 11.06.2018 olarak yazıldığı, kısmi ödeme halinde senet bedelini ödeyen tarafın senet aslını da alması gerektiği hususunun hukuka ve ticaret hayatına uygun düşmediği, böylece davacı tarafından davalıya yapılan 13.06.2018 tarihli 10.000,00 TL ödemenin dava ve takip dayanağı 10.06.2018 vadeli 38.000,00 TL bedelli bonoya mahsuben yapıldığı, dava konusu senedin bedeli ve dava değeri dikkate alındığında davacının davasını tanıkla ispat edemeyeceği yazılı delillerle davanın ispatının gerektiği, bu bağlamda davacı tarafın kesin delilleri içerisinde yer alan yemin delili nedeniyle İzmir BAM 17. H.D'sinin 17.02.2022 tarih 2019/680 E. 2022/305 K.
 Sayılı kaldırma kararı doğrultusunda davalı tarafa yemin teklifi hakkının hatırlatıldığı, davalı yanca yemin teklifinde bulunulması üzerine davacının usulüne uygun olarak duruşmaya daveti ile 02.06.2022 tarihli oturumda davalının yemin teklifinde belirttiği hususlarda yeminin eda kılındığı anlaşılmıştır.
@@ -175,6 +193,8 @@ Ayrıca davacı, senet lehtarı ......... tarafından kendisine gönderilen what
 T.C. Konya Bölge Adliye Mahkemesi .. Hukuk Dairesi'nin .... esas, .... karar sayılı ilamı da gözetilerek; davacı tarafça, takip konusu bononun davacı tarafından davalıdan alınan traktör karşılığında teminat olarak verildiği iddiasında bulunulduğu, T.C.Akşehir Cumhuriyet Başsavcılığı'nca verilen 03/10/2023 tarihli cevabi yazıda dosya kapsamında aldırılmış bir bilirkişi raporunun bulunmadığının bildirildiği, davacının iddiasını usulünce ispatlayamadığı, Boş olarak düzenlenen bononun anlaşmaya aykırı olarak doldurulduğuna ilişkin iddiaların da ancak yazılı delillerle ispatı mümkün olup, ispat külfeti davacı borçlu üzerinde olduğu, davalını tanık dinlenmesine muvafakatinin bulunmadığı, davacı tarafından açıkça yemin deliline de dayanılmadığı görülmekle, davanın reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur..." gerekçesiyle, davanın reddine karar verilmiştir.
 
 ## Bursa BAM 14. HD 2024/1744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219445200)
 
 Davacı vekili, müvekkilinin ... senesinde ... ile ticari ilişkide bulunduğunu, bu ticari ilişki nedeni ile eser sözleşmesi akdedildiğini ve tarafların arasındaki ticaretin noktalandığını, tarafların ticaretleri sırasında müvekkilinin işlerinin geçici olarak bozulduğunu ve müvekkilinin ...'a 15.000,00 TL borcu kaldığını, bu borç sebebiyle tarafların 03.06.... düzenleme tarihli bono imzalandığını ve ... tarihini de ödeme günü olarak kararlaştırıldığını, nihayetinde müvekkilinin ...'a borcunu ödediğini, ...'ın müvekkiline senedi kaybettiğini söylediğinden de senedi geri alamadığını, davalının müvekkili ile arasında ticari ilişkiden dolayı müvekkilinden herhangi bir alacağı kalmamasına rağmen senedi kaybettiğini söylemesine karşın anılan senedin ödeme gününü tahrif ettiğini ve oğlu ...'a muvazalı şekilde devrettiğini, ve takip başlatıldığını, davaya konu senedin zaman aşımına uğradığını, bu nedenle de senedin kambiyo senedi vasfını kaybettiğini, vade tarihinden itibaren 3 yıllık zamanaşımı süresinin çoktan geçtiğini, takibe konu edilen alacağın takip tarihinde zaten zamanaşımına uğradığını, davacının hafriyat işi ile uğraştığını ve borcun da ... yılında ... ile aralarında yaptıkları
 eser sözleşmesinden kaynaklandığını, eser sözleşmelerinde alacağın 5 yıllık zamanaşımına tabi olduğunu, zamanaşımı def’ini ileri sürdüklerini, beyan ederek davanın kabulüne, müvekkilinin borçlu olmadığının tespiti ile ... ....

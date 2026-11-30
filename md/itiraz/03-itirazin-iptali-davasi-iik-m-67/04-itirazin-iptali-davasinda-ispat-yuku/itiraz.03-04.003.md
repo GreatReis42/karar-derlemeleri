@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2011/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558244200)
+
 Davacı vekili, davalıların tasfiye kurulu üyesi oldukları dava dışı ... Konut Yapı Kooperatifi'nin müvekkili birliğin ortağı olduğunu, kooperatifin, müvekkiline olan aidat borcu ödenmeden davalılarca tasfiye edildiğini, müvekkilince aidat alacağının tahsili amacıyla başlatılan takibe vaki itirazın iptaline karar verildiğini, davalıların anılan dava tarihinde kooperatifin yöneticisi olmaları nedeniyle dava ve alacaktan haberdar olmalarına rağmen kötü niyetli olarak müvekkilinin alacağını ödemeden tasfiyeyi gerçekleştirdiklerinden TTK nun 445 ve 224 ncu maddeleri uyarınca borçtan sorumlu olduklarını ileri sürerek, şimdilik 10.000,00 TL tazminatın davalı tasfiye memurlarından tahsiline veya alacağın tahsili için kooperatif tüzel kişiliğinin ihyasına karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, borcun tasfiye memurlarına ait olmadığını,tasfiye kararından iki yıl önce müvekkillerinin tasfiye memuru oldukları kooperatif aleyhine girişilen takip sonucu alacağın kesinleşmesine rağmen davacı tarafından tahsil edilmediğini, tasfiye sürecinin usulüne uygun gerçekleştirildiğini, davacının tasfiye sürecinde de yapılan ilanlara rağmen alacağını kayıt ettirmediğini savunarak, davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 19. HD 2010/7247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813489300)
+
 Davalı vekili, davanın bir yıllık hak düşürücü sürede açılmadığını, 31.07.2005 fatura tarihi itibari ile davacının müvekkiline 60.848.52 TL borçlu olduğunu, fatura ile davacıya 45.516,68 YTL borçlu duruma düştükleri bunu da ödediklerini belirterek davanın reddini istemiştir.
 
 Mahkemece, davacının davalıdan alacaklı olduğunu kanıtlayamadığından davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -51,6 +55,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 11. HD 2010/5308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018450800)
+
 Davacı vekili, davalının müvekkili şirket tarafından taşınacak yurtdışı gönderisine ilişkin olarak "collect gönderi taahhütnamesini" imzaladığını, taahhütnameye göre davalı şirketin, "alıcısı tarafından herne sebeple olursa olsun ödenmeyen taşıma bedelinin gönderici olarak kendisine fatura edileceğini ve bu bedeli kayıtsız, şartsız, nakden ve defaten davacı şirkete ödeyeceğini" kabul ve taahhüt edildiğini, müvekkili tarafından alıcı ödemeli olarak yurt dışına taşınan emtianın alıcısı tarafından kabul edilmediğini, müvekkili tarafından gönderilen yazıya rağmen davalı tarafın gerekli talimatı vermemesi üzerine taşınan emtianın Kazakistan'da imha edildiğini, "collect gönderi taahhütnamesi" gereğince alıcı tarafından ödenmeyen taşıma ücretinin davalı tarafa fatura edildiğini, alacağın tahsili amacıyla başlatılan icra takibine davalının itiraz ettiğini ileri sürerek 14.144,91 YTL yönünden itirazın iptali ile icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili şirketin merkezinin Tuz la olması nedeniyle Tuzla İcra Müdürlüğü'nün yetkili olduğunu, işbu davada da Kadıköy Asliye Ticaret Mahkemesi'nin yetkili olup, İstanbul Mahkemelerinin yetkili olmadığını, davacı tarafın düzenlediği faturanın müvekkili aleyhinde bir borç doğurmadığını savunarak, yetki ve esas yönden davanın reddini istemiştir.
@@ -64,6 +70,8 @@ Taşıma ücretinin ne miktar olduğunu ispat yükü davacı taşıyıcıda olup
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/4457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889586100)
 
 Davacı vekili davalı şirkete 16.09.2005 tarihli irsaliye ile teslim olunan tavukların bedelinin ödenmediğini, alacağın tahsili için başlatılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
 

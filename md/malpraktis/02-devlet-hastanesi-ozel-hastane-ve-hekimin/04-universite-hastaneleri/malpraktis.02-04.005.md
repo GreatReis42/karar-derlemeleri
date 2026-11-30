@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/5008 E., 2025/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169095900)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, Adli Tıp Kurumu raporunun taraflara tebliğ edildiği, davacı tarafından bilirkişi raporuna karşı yapılan itirazların raporu kusurlandırıcı nitelikte olmadığı, söz konusu raporun hükme esas alınabilir nitelikte bulunduğu, kusursuz sorumluluk halleri hariç olmak üzere tazminat sorumluluğunun doğmasının temel prensibinin zarar verenin meydana geldiği iddia edilen zararın oluşumunda bir kusurunun bulunması gerektiği, Adli Tıp Kurumu 7.
 
 …
@@ -33,6 +35,8 @@ Uyuşmazlıkta, bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurul
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/4315 E., 2025/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166360500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumunca düzenlenen raporda davacıların yakını müteveffa ...'nun tanı, teşhis ve tedavisiyle ilgili olarak gerek Ankara Üniversitesi Tıp Fakültesi İbni Sina Hastanesi gerekse Ankara Numune Eğitim ve Araştırma Hastanesinde yapılan eylemlerin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu ve bu hususta idarelere kusur yüklenemeyeceği nazara alındığında uyuşmazlık bakımından davalı idarelerin hizmet kusurunun bulunduğundan söz edilemeyeceği sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -49,6 +53,8 @@ E.Ç. tarafından öksürük ilacı yazıldığı ve acil servisten taburcu edil
 
 ## Danıştay 10. D. 2021/3747 E., 2025/617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166385800)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -63,6 +69,8 @@ tazminatın olay tarihinden itibaren işletilecek yasal faiziyle birlikte ödenm
 
 ## Danıştay 10. D. 2021/3629 E., 2025/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165337600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; sağlık hizmetlerinin niteliği ve taşıdığı risk dikkate alındığında idarelerin yürüttükleri sağlık hizmetinden dolayı sorumlu tutulabilmeleri için ortada ağır bir hizmet kusuru bulunması gerektiği, dava konusu olaya ilişkin alınan Adli Tıp Kurumu 7.
 
 …
@@ -76,6 +84,8 @@ bulgular, alt özefagus sfinkter gevşemesinde yetersizlik izlendiği, akalazya 
 
 ## Danıştay 10. D. 2021/3772 E., 2025/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165481800)
+
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesince; manevi tazminata hükmedilebilmesi için idarenin yürütmekle yükümlü olduğu kamu hizmetini gereği gibi eksiksiz olarak sunamaması sebebiyle ilgililerin yeterli hizmet alamamalarından dolayı üzüntü ve sıkıntı duymaları gerekmekte olup, uyuşmazlık konusu olayda, Uludağ Üniversitesi Tıp Fakültesi Hastanesinde gerçekleştirilen doğum esnasında plasenta ve eklerinin davacılardan ...'ın rahimde unutulmasının gerçekleşmediği, idarece sunulan sağlık hizmetinin hatalı olduğuna dair herhangi bir tespit bulunmadığı, dolayısıyla idarenin tazminata yönelik sorumluluğu olmadığı sonucuna varıldığından, davacıların manevi tazminat talebinin tamamının reddi gerekirken, manevi tazminat talebinin kısmen kabul edilerek 150.000,00 TL manevi tazminatın davalı idareye başvuru tarihi olan 13/02/2017 tarihinden itibaren işletilecek yasal faiziyle birlikte davacılara ödenmesine ilişkin İdare Mahkemesi kararında hukuki isabet görülmediği gerekçesiyle davalı idarenin istinaf başvurusunun kabulüne, Mahkeme kararının davacıların manevi tazminat isteminin kısmen kabulüne ilişkin kısmının kaldırılmasına, davanın reddine karar verilmiştir.
 
@@ -84,6 +94,8 @@ Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ...
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 8. D. 2022/2676 E., 2025/225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152670400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:...
 
@@ -98,6 +110,8 @@ Belediyesine 17/10/2018 tarihinde maddi manevi tazminat talepli olarak başvurul
 
 ## Danıştay 10. D. 2024/6555 E., 2025/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206504100)
+
 Davacılar ..., ... ve ... vekili Av. ... tarafından, Afyon Kocatepe Üniversitesi Hastanesi, Afyonkarahisar İl Sağlık Müdürlüğü ve Ege Üniversitesi Hastanesinde yakınları ...’in sağlığını korumak ve hukuka uygun tıbbi müdahale ve tedavide bulunmak adına gerekli tüm tedbirleri alma yükümlülüğü yerine getirilmeyerek yakınlarının ölümüne sebebiyet verildiği ve olayda idarelerin hizmet kusurunun bulunduğu iddia edilerek meydana geldiği ileri sürülen zararlara karşılık davacıların her biri için ayrı ayrı 5.000,00 TL maddi tazminat ile 250.000,00 TL manevi tazminatın hukuka aykırı eylemlerin gerçekleşme tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle Sağlık Bakanlığına, Afyonkarahisar Sağlık Bilimleri Üniversitesi Rektörlüğüne ve Ege Üniversitesi Rektörlüğüne karşı açılan davada; Afyonkarahisar İdare Mahkemesince verilen, uyuşmazlığın görüm ve çözümünde İzmir İdare Mahkemesinin yetkili olduğuna ilişkin 04/10/2024 tarih ve E:2024/1113, K:2024/767 sayılı karar ile İzmir 8.
 
 …
@@ -107,6 +121,8 @@ Dairesinin 20/12/2022 tarih E:2022/2207, K:2022/2052 sayılı kararında bahsi g
 doktorlarının eksik ve hatalı olarak tıbbi belge tanzim etmeleri neticesinde hukuki sorumlulukları bulunmakta olduğu iddialarına yer verildiği, davacıların ileri sürdüğü maddi ve manevi zararının kaynağının yoğunlukla Afyon Kocatepe Üniversitesi Hastanesindeki tedavi sürecinden ve hastanın Ege Üniversitesi Hastanesine sevki aşamasında ambulans temin edilmemesinden kaynaklandığı anlaşılmaktadır.
 
 ## Danıştay 10. D. 2023/3001 E., 2024/7708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160996600)
 
 10/07/2018 tarih ve 30474 sayılı Resmî Gazete'de yayımlanan 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin 355. maddesinin 1. fıkrasının (a) bendinde, her türlü koruyucu, teşhis, tedavi ve rehabilite edici sağlık hizmetlerini planlamak, teknik düzenleme yapmak, standartları belirlemek ve bu hizmetler ile sunucularını sınıflandırmak, bununla ilgili iş ve işlemleri yaptırmak; (c) bendinde, kamu ve özel hukuk tüzel kişileri ile gerçek kişilere ait sağlık kurum ve kuruluşlarına izin vermek ve ruhsatlandırmak, bu izin ve ruhsatları gerektiğinde süreli veya süresiz iptal etmek; (k) bendinde, sağlık insan gücü planlaması yapmak, sayı ve nitelik olarak ihtiyaca uygun insan gücü yetiştirilmesi için ilgili kurum ve kuruluşlarla işbirliği yapmak; (l) bendinde ise, mevcut sağlık insan gücünü, kamu ve özel kurum ve kuruluşlar düzeyinde planlamak ve istihdamın bu plan çerçevesinde yürütülmesini denetlemek Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğünün görevleri arasında sayılmıştır. Aynı Kararname'nin 508. maddesi ile de Bakanlıklara görev, yetki ve sorumluluk alanına giren konularda idari düzenlemeler yapabilme yetkisi verilmiştir.
 
@@ -120,6 +136,8 @@ Yasal düzenlemeye göre, Tabipler, diş tabipleri ve tıpta uzmanlık mevzuatı
 Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 1. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin eksik düzenleme iddiası yönünden ve anılan bendin birinci cümlesinde yer alan "... yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan ..." ibaresi, ikinci cümlesi, üçüncü cümlesinde yer alan "... sözleşme yaptığı hastanelerin birinde..." ibaresi, dördüncü cümlesinde yer alan "... İl Sağlık Müdürlüğü tarafından vaka bazlı özel izin verilebilir." ibaresi, beşinci cümlesi ve dava konusu Yönetmeliğin 2. maddesi ile eklenen geçici 20. maddesinde yer alan "... sözleşme yapacakları hastanelerin birinde ..." ibaresi yönünden davanın reddine karar verilmesi gerektiği oyuyla bu kısımlar yönünden aksi yönde oluşan Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2022/8220 E., 2024/7140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161616600)
 
 Davalı idarenin davanın konusuz kaldığı yolundaki savunmasının öncelikle değerlendirilmesi gerekmektedir.
 
@@ -135,6 +153,8 @@ Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 3. maddesi i
 
 ## Danıştay 10. D. 2021/3640 E., 2024/6591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163807400)
+
 Daire kararının özeti:
 Tarafların ve davalı yanında müdahilin temyiz başvuruları üzerine Danıştay Onuncu Dairesince, uyuşmazlıkta, müdahil doktor hakkında açılan ceza davası neticesinde verilen kararın, kamu davasının düşürülmesine ilişkin olması nedeniyle eylemin idariliğinin bu kararla öğrenilmesinin söz konusu olmadığı; kaldı ki, 06/07/2006 tarihinde Babaeski Asliye Hukuk Mahkemesinde, müdahil doktor aleyhine tazminat davası açılmış olduğu, dolayısıyla ilgili doktor hakkında ceza davası neticesinde verilen kararın kesinleşme tarihinden itibaren idari yargıdaki dava açma süresinin başlatılmasının kabul edilemeyeceği, davacının Babaeski Devlet Hastanesinde 12-16/06/2002 tarihleri arasında yatarak tedavi gördüğü, 16/06/2002 tarihinde Trakya Üniversitesi Tıp Fakültesi Eğitim ve Araştırma Hastanesinde bebeğin ex olarak doğurtulduğu, bakılan davanın hem Babaeski Devlet Hastanesi hem Edirne Devlet Hastanesinde sağlık hizmetlerinin kusurlu şekilde yürütülmesi sebebiyle çocuk sahibi olamadığı iddiasından kaynaklandığı dikkate alındığında, 16/06/2002 tarihinden itibaren 2577 sayılı Kanunun 13. maddesi uyarınca 1 yıl içinde idareye başvurma süresinin başladığının kabulü gerektiği, davacı tarafından, en geç
 16/06/2003 tarihine kadar, davalı idareye tazminat istemiyle başvuruda bulunularak bu istemin reddi üzerine 60 günlük dava açma süresi içerisinde dava açılması gerekirken, bu tarihten sonra 06/07/2006 tarihinde Babaeski Asliye Hukuk Mahkemesi nezdinde müdahil doktor aleyhine tazminat davası açıldığı, bu dava neticesinde verilen davanın pasif husumet yokluğu nedeniyle reddi yolundaki kararın dava açma süresini canlandırmayacağı, aksi yorumun 2577 sayılı Kanun'un süreye ilişkin mevzuat kurallarının işlevsiz bırakılmasına sebebiyet vereceğinin anlaşıldığı, bu itibarla, davacının Babaeski Devlet Hastanesinde yürütülen sağlık hizmetinin kusurlu olduğu iddiası yönünden de davanın süre aşımı nedeniyle reddi gerekirken, davanın kısmen kabulü, kısmen reddine karar verilmesinde hukuki isabet bulunmadığı gerekçesiyle İdare Mahkemesi kararının kısmen onanmasına, kısmen bozulmasına karar verilmiştir.
@@ -144,6 +164,8 @@ Tarafların ve davalı yanında müdahilin temyiz başvuruları üzerine Danış
 2\. ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2024/4458 E., 2024/6504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159699000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -157,6 +179,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin, ... İdare Mahkemesinin ..
 
 ## Danıştay 10. D. 2024/6037 E., 2024/6101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163049000)
+
 Daire kararının özeti:
 Davalı idarelerin temyiz başvurusu üzerine Danıştay Onuncu Dairesince, dava konusu olay kapsamında düzenlenen bilirkişi raporunda, davacının tedavisine yönelik Çanakkale 18 Mart Üniversitesi Tıp Fakültesi Acil Servisi ve Çanakkale Devlet Hastanesi Acil Servisinde yapılan tıbbi müdahale ve yaklaşımlar ile davacının Ege Üniversitesi Tıp Fakültesi Hastanesinden İzmir Atatürk Eğitim ve Araştırma Hastanesine sevki konusunda idareye atfedilebilecek bir kusur bulunmadığı değerlendirilmesinin yapıldığı, davacının Ege Üniversitesi Tıp Fakültesi Hastanesinden mikrocerrahi konusunda icapçı olan İzmir Atatürk Eğitim ve Araştırma Hastanesine sevk işlemi ile Çanakkale Devlet Hastanesindeki ambulans temin işlemlerinin hukuksal takdirinin mahkemeye ait olduğunun belirtildiği, öte yandan dosyada yer alan Çanakkale Valiliği İl Sağlık Müdürlüğü Komuta Kontrol Merkezi Başhekimliğinin bila tarih ve ... sayılı resmi yazısında, hava ambulansının gün doğumu ve gün batımı esasına göre çalıştığı, gece görüşünün bulunmadığı, 07/04/2012 tarihinde gün batımı saaitinin 18.49 olduğu ve hava ambulansının gece görüşü olmadığından dolayı bu saaten sonra uçmasının mümkün olmadığının belirtildiği, uyuşmazlıkta;
 davacının elinin testereye çarpması üzerine parmaklarının kopmasıyla sonuçlanan dava konusu olayda, hizmet kusurunun hava ambulansının gece görüş sistemi bulunmadığından davacıya yetkin tıbbi müdahale imkanı tanıyacak şartların sağlanamamasından kaynaklandığının görüldüğü, nitekim bireysel başvuru sonucu Anayasa Mahkemesince verilen ihlal kararında da olaydaki hizmet kusuruna ilişkin olarak bu hususun vurgulandığının görüldüğü, bu durumda, davacının dava konusu olay sebebiyle uğradığı maddi zararların ödenmesine karar verilmesi gerekmekle birlikte; olayda kusurlu olarak işletildiği tespit edilen hizmetin davalı idarelerden Sağlık Bakanlığının uhdesinde bulunduğu, diğer davalıların olayda hizmet kusurlarının bulunmadığı dikkate alındığında, İdare Mahkemesince davanın, sadece davalı Sağlık Bakanlığı yönünden kabulüne, davalılar Ege Üniversitesi Rektörlüğü ve Çanakkale 18 Mart Üniversitesi Rektörlüğü yönünden ise reddine karar verilmesi gerekirken bu hususa dikkat edilmeksizin uğranılan zararlardan davalıların hepsinin müştereken sorumluluğuna gidilerek davanın kabulüne karar verilmesinde hukuka uygunluk bulunmadığı gerekçesiyle davalı Ege Üniversitesi Rektörlüğü ve Çanakkale 18 Mart
@@ -167,6 +191,8 @@ davacının elinin testereye çarpması üzerine parmaklarının kopmasıyla son
 Davanın kabulüne ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2020/6325 E., 2024/5911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156436900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -179,6 +205,8 @@ Bebeğin sezaryen ile 33 hafta 6 günlük 2100 gr doğduğu, prematürite ve sol
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2024/5210 E., 2024/5908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156439700)
 
 Davacı tarafından, doğum esnasında ve sonrasında yapılan hatalı uygulamalar nedeniyle engelli hale geldiği ileri sürülerek maddi ve manevi tazminat istemiyle ... Asliye Hukuk Mahkemesinde açılan davanın görev yönünden reddine karar verilmesi üzerine bakılan dava açılmıştır.
 
@@ -195,6 +223,8 @@ Bu nedenle, öncelikle Mahkemece davacının nörolojik muayenesi ile beyin tomo
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/5036 E., 2024/4391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124773200)
 
 (1) Sözleşmeli/protokollü sağlık kurumları, asgari banyo, TV ve telefon bulunan; 2 yataklı odalarda sundukları otelcilik hizmetleri için SUT eki EK-2/B Listesinde 510.010 kod ile yer alan “Standart yatak tarifesi” işlem bedelinin 1,5 katını, tek yataklı odalarda ise 3 katını geçmemek üzere kişilerden ilave ücret alabilir. Günübirlik tedavi kapsamındaki işlemler sırasında verilen otelcilik hizmeti için ise en fazla SUT eki EK-2/B Listesinde yer alan “Gündüz yatak tarifesi” işlem bedelinin 3 katına kadar ilave ücret alınabilir. SUT eki (Değişik ibare: RG-12/11/2013-28819) EK-1/C Listesinde yer alan istisnai sağlık hizmetlerinde otelcilik hizmetleri için ayrıca ilave ücret uygulanmaz" hükmü getirilmiştir.
 

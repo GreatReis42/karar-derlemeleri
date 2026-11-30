@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2023/957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959654800)
+
 Davacı vekili dava dilekçesinde özetle; davacının davalı firmadan almayı kararlaştrıdığı altı ton pompalı ... ... Su deposu için davacı şirket tarafından 25/07/2019 keşide tarihli ... ... Bankası ... seri nolu 12.250,00 TL bedelli çek keşide edilerek davalıya verildiğini, bu çek ödemesine karşılık davalı tarafın 18/04/2019 tarih ... irsaliyeli faturayı düzenlemiş olduğunu ve bu faturanın görüntüsünü müvekkili şirketin temsilsicisine gönderdiğini, ancak irsaliyeli fatura aslı ile altı ton pompalı ... ... su deposunun müvekkiline teslim edilmemesi sebebiyle davalıya verilen çekin bedelsiz kaldığını, müvekkilinin bedelsiz kalan çekten dolayı borçlu olmadığının tespitine ve 25/07/2019 keşide tarihli ... ...
 
 …
@@ -30,6 +32,8 @@ Davacı vekili dava dilekçesinde özetle; davacının davalı firmadan almayı 
 Bankası ... seri nolu 12.250 TL bedelli çekten kaynaklı menfi tespit talebine ilişkin olduğu, hükme esas almaya elverişli bilirkişi raporuna göre davalı tarafın davacı tarafa düzenlediği 18/04/2019 tarih ... seri numaralı irsaliyeli faturanın sağ altında eksiksiz teslim eden bölümünde davalı şirket kaşe ve imzasının bulunmasına rağmen eksiksiz teslim alan bölümünde kaşe ve imza olmadığının tespit edildiği, dava konusu çekin davalıya altı ton pompalı ... ... su deposuna karşılık verilmiş olmasına rağmen, dava dosyası kapsamında ürünün davacıya teslim edilmediği anlaşıldığından dava konusu çekin dava dışı başka bir şirkete ciro edilerek tahsil edilmiş olması nedeni ile davacının davasının istirdat davasına dönüştüğü, sebepsiz zenginleşme nedeni ile davalının davacıya çek bedelinini ödeme tarihi olan 26/07/2019 itibari ile 12.250,00 TL borçlu olduğu gerekçesiyle davanın kabulü ile 12.500 TL'nin ödeme tarihi olan 26/07/2019 gününden itibaren işleyecek avans faizi ile davalıdan tahsili ile davacıya verilmesine, davacının kötü niyet tazminat talebinin dava çeşidine göre koşulları oluşmadığından reddine karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2023/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913794500)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 4.Asliye Ticaret Mahkemesi'nin 29.04.2021 tarih ve 2019/84 Esas - 2021/480 Karar sayılı kararıyla; "Asıl davada; 12.09.2017 tarihinde yapılan Faktoring işlemleri ile; keşidecisi (davacı) ..., Lehtarı (davalı) ... ve Temlik edileni (davalı) ... Şti olan; 14 adette toplam 12.700.000,-TLlık çeklerden dolayı, 15.12.2017 tarihinde yapılan faktoring işlemeleri ile ilgili olmak üzere; keşidecisi (davacı) ..., Lehtarı (davalı) ... ve Temlik edileni (davalı) ...
 
@@ -43,11 +47,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekili ile Davalı ... 
 
 ## İstanbul BAM 44. HD 2023/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912540900)
+
 Hukuki yarar dava şartlarındandır. Borçlu borcunu ödedikten sonra, artık menfi tespit davası açamaz. Bu halde borçlunun sırf borçlu olmadığının tespitinde hukuki yararı bulunmamaktadır. Zira borçlu, ancak ödediği paranın iadesi amacıyla dava açabilecektir. Davacı vekilinin iddia ettiği gibi eldeki davanın İİK'nun 72.maddesi hükümleri gereği kendiliğinden istirdat davasına dönüşebilmesi için, yapılan ödemenin menfi tespit davası devam ederken gerçekleşmesi gerekmektedir. Oysa somut olayda, yukarıda açıklandığı üzere belirtilen şart gerçekleşmemiştir.Açıklanan nedenlerle, davacının istinaf başvuru nedenleri yerinde görülmemiştir.Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, ilk derece mahkemesi kararında davanın esasıyla ilgili tarafların gösterdiği hükme etki edecek tüm delillerin toplandığı, kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, kararın usul ve yasaya uygun olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 13/04/2023 tarih ve 2022/741 E., 2023/286 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2023/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931454600)
 
 Davacı vekili, dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San. ve Tic. Ltd.
 
@@ -57,13 +65,15 @@ Davalı, ipoteğin paraya çevrilmesi yoluyla başlatılan takipte taraf olmadı
 
 …
 
-Mahkemece yapılan yargılama neticesinde, davacının miras bırakanı İlhan Ulusoy, davalı ve dava dışı Mehmet Ulusoy'un dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San.
+Mahkemece yapılan yargılama neticesinde, davacının miras bırakanı ..., davalı ve dava dışı ...'un dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San.
 
 …
 
 O halde dava konusu olayda, nispi harca tabi davada, davacı tarafça açılan menfi tespit davasının istirdat davasına dönüştüğü de nazara alınarak eksik harcın tamamlatılması, tamamlanmaması durumunda 6100 sayılı HMK’nın 150. maddesi hükmüne göre işlem yapılması gereklidir. Bu husus kamu düzeninden olup mahkemece resen gözetilmesi zorunludur. Zira dava değerinin belirlenmesi ve harçlandırılan dava değeri, verilecek kararın kesin ya kanun yoluna tabi (istinaf ve temyiz) olup olmadığının tespiti açısından önemli olduğu gibi, alınacak karar ve ilâm harcının miktarı bakımından da önemlidir. Mahkemece, açıklanan hususlar ve Harçlar Kanunu’ndaki açık hükümler göz ardı edilerek yazılı şekilde hüküm kurulması isabetli değildir.
 
 ## İzmir BAM 20. HD 2023/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889687400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... isimli kişi ile askeri ihalelere girebilmek için vekaletname verilmesi konusunda anlaştıklarını ve bu amaçla ...'a 10.12.2015 tarihli vekaletnameyi verdiğini, ...'ın bu vekaletname ile müvekkili adına girdiği bir askeri ihaleyi alarak güven tesis ettiğini, daha sonra Yeni Foça'da askeri malzeme satan bir arkadaşının işyerini devretmek istediğini ve çok kar edeceğini söyleyerek müvekkilini ... isimli bir kişi ile tanıştırdığını, ...'ın bu işyerini resmi olarak arkadaşı olan davalı ... adına açtığını ve devretmek istediklerini söyleyerek müvekkilini ikna ettiğini, söz konusu işyerinin 2016 Şubat, Mart ve Nisan aylarında 3 taksit halinde ödemek şartıyla toplam 25.000,00-TL karşılığında müvekkiline devri konusunda 2016 yılı Ocak ayında sözlü anlaşma yapıldığını, işyerinin resmi işleteni olan ... ile de tanışan müvekkiline davalının da işyerinin çok karlı olduğunu ancak fazla ilgilenemediğini söylediğini, işyerini teslim alacağı gün işyerinin mal sahibi olan ...'ın işyerine geldiğini ve ...'in kendisine 5.000,00-TL kira borcu olduğunu, bu borcu ödemesi şartıyla müvekkili ile kira sözleşmesi yapacağını söylediğinden 5.000,00-TL
 eski kira borcunu ...'a müvekkilinin ödemek zorunda kaldığını, işyerinin devir alınıp kira akdi yapıldıktan sonra ...'ın bu işyerini kendisinin daha iyi işleteceğini söyleyerek müvekkilinden 01/03/2016 tarihli ikinci vekaletnameyi aldığını, bu arada ...'ın müvekkilini arayarak 5.000,00-TL'ye acil ihtiyacı olduğunu, taksitleri davalı ...'a değil kendisine ödemesi gerektiğini söylemesi üzerine müvekkilinin 5.000,00-TL nakit gönderdiğini, ...'ın müvekkiline taksitler konusunda acele etmesine gerek olmadığını, arkadaşı olan ...'la müvekkili namına devir sözleşmesi yaptığını ve senet verdiğini, bu senetleri ödediğine dair yazılı belge aldığını ve senetleri de yırtarak iptal ettiğini, işyerinin mülk sahibi olan ...'a verdiği 5.000-TL için de yazılı belge aldığını, ...'a herhangi bir borcunun kalmadığını, kalan 15.000-TL'yi kendisine ödemesi gerektiğini, dükkanda para kazandıkça peyderpey ödeyebileceğini söyleyerek bir yandan müvekkilini rahatlatırken diğer yandan müvekkilini oyaladığını sonradan öğrendiğini ve verdiği vekaletnameleri daha sonra iptal ettirdiğini, müvekkilinin ... veya ... ile hiçbir yazılı sözleşme yapmadığını, senet vermediğini, işyerinin devrinden kalan 15.000-TL borcu
@@ -90,6 +100,8 @@ Davacı vekilinin istinaf itirazlarının KISMEN KABULÜ ile; Karşıyaka Asliye
 
 ## İzmir BAM 21. HD 2023/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883194500)
+
 Davacı vekili, davalıya 02.10.2003 tarihinde 1.500,00 TL'si havale edildiğini, taraflar arasında borçlandırıcı başka bir akit bulunmadığını ve buna ilişkin bir savunma da bulunmadığından bu ödemenin borçtan düşülmesi gerektiğini, borcun 1.000,00 TL'si karşılığı 1(bir) baş büyükbaş hayvan teslim edilen davacı tanığı ...’ın yeminli beyanlarına itibar edilmediğini, dosyaya sunulan 9 adet haricen ödeme makbuzları ile karşı tarafa 2.150,00 TL'nin ödenmiş olduğunu, bu ödemenin ve önceki beyanlarda belirtilen hayvan bedeli ile 1.500,00 TL'nin hesaba katılması ile dosya borcunun bitmiş olmasının kabulünün gerektiğini, ödemeler hiç yapılmamış gibi davanın tümüyle reddedilmesinin hiçbir yerindeliği olmadığını, dava devam ederken takip dosya borcunun tamamı olan 15.759,97 TL'nin 27.06.2018 tarihinde ödenmiş olduğunu ve bu tarihten sonra davanın istirdat davası olarak devamını talep ettiklerini beyan ederek yerel mahkeme kararının kaldırılmasına karar verilmesini talep etmiştir.
 
 …
@@ -102,6 +114,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-a.6 maddesi uyarınca kab
 
 ## İstanbul BAM 15. HD 2023/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910750600)
+
 Asliye Ticaret Mahkemesinin 2022/344 Esas sayılı D.İş dosyası ile 510.000 Euro bedelli teminat mektubunun bozdurulmaması yönünde ihtiyati tedbir kararı aldıklarını ve süresinde menfi tespit ve istirdat davası açtıklarını, İstanbul 4.Asliye Ticaret Mahkemesi’nin 2022/344 d.iş sayılı dosyasında verilen 20.01.2023 tarihli hatalı ek karar ile 510.000 Euro bedelli teminat mektubunun bozdurulmamasına yönelik ihtiyati tedbir kararının kaldırıldığını, ihtiyati tedbir kararının kaldırılması sonrasında davalı tarafın 510.000 Euro tutarlı teminat mektubunu bozdurduğunu ve 24.01.2023 tarihinde tahsil ettiğini, teminat mektubunun bozdurulması ve tahsili sonrasında, 510.000 Euro borçlu olmadıklarının tespitine yönelik menfi tespit davalarının istirdat davasına dönüştüğünü, davanın 510.000 Euro’nun davalıdan istirdadının gerektiğini, mahkememizce 441.498,67 Euro alacak talebi bakımından, dava dilekçesine ek olarak sundukları belgeler ve davalının tevilli ikrarı sonrası yaklaşık ispat koşulunun sağlandığı gerekçesiyle 27.01.2023 tarihinde ihtiyati haciz kararı verildiğini ve kararın infaz olunduğunu ancak, ihtiyati tedbir kararının kaldırılması sebebiyle bozdurulan teminat mektubu tutarı olan
 510.000 Euro bakımından dava istirdat davasına dönüştüğünden 510.000 Euro alacak bakımından da ihtiyati haciz kararı verilmesi gerektiğini, davalının , alacaklı olmadığı halde teminat mektubu bozdurmuş olduğunu, parayı yurtdışına kaçırma niyeti ve hazırlığında olduğunu belirterek alacağa dönüşen, bozdurulan teminat mektubu bedeli olan 510.000 Euro’nun TL karşılığı borcundan dolayı borçlunun gösterilecek adreslerindeki menkul ve gayrimenkul mallarıyla, 3.şahıslardaki mevduat, şirket hissesi, hakediş, hak ve alacaklarının ihtiyaten haczi ile menkullerinin muhafaza altına alınmasına karar verilmesini talep etmiştir.
 
@@ -111,6 +125,8 @@ olayda, davacı tarafın 27/01/2023 tarihli dilekçe ile ihtiyati haciz talep et
 
 ## İstanbul BAM 12. HD 2023/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892493700)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasında davalı tarafından davacıya karşı 27/03/2012 keşide tarihli ... çek numaralı 46.000 -TL bedelli çek nedeniyle 46.000 TL asıl alacak 12.246,86 TL işlemiş faiz olmak üzere icra takibi başlatıldığı, dosya davacısı tarafından icra takibine konu çekin keşide tarihinde tahrifat yapıldığı beyan edilerek İstanbul 13. ATM'nin 2017/594 Esas sayılı (bozma öncesi 2014/1245 Esas) sayılı dosyasında menfi tespit davası açıldığı, yargılama sırasında davacı tarafça İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasına 16/05/2014 tarihinde 30.000 TL, 20/05/2014 tarihinde 20.000 TL, 18/06/2014 tarihinde 26.300- TL ve 27/06/2014 tarihinde 285- TL olmak üzere toplamda 76.585- TL ödeme yapıldığı, davacı tarafça açılan menfi tespit davasının istirdat davasına dönüştüğü, İstanbul 13. ATM'nin 2017/594 Esas sayılı dosyasında davanın kabulü ile 76.585 TL'nin davalıdan alınarak davacıya verilmesine karar verildiği, faiz talebi bulunmadığından faiz yönünden hüküm verilmediği, davacı tarafça davalıya karşı başlatılan davaya konu İstanbul ...
 İcra Dairesinin ... esas sayılı dosyasında istirdadına karar verilen 76.585- TL yönünden İstanbul ... İcra Dairesi'nin ... esas sayılı dosyasında ilk ödeme tarihi olan 16/05/2014 tarihinden karar tarihi olan 24/05/2019 tarihine kadar işleyen faizin talep edildiği, işlemiş temerrüt faizinin asıl alacaktan ayrı olarak başlatılacak ayrı bir takipte veya açılacak ayrı bir davada talep edilebileceği ancak asıl alacaktan ayrı olarak talep edilen faiz yönünden de asıl alacağa uygulanan zamanaşımı ve hak düşürücü sürelerin uygulanması gerektiği, İİK'nun 72/7 maddesinde istirdat davasının ödemeden itibaren 1 yıllık hak düşürücü süre içerisinde açılması gerektiği,somut olayda davacı tarafça İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyasına son olarak 27/06/2014 tarihinde ödeme yapıldığı, 1 yıllık hak düşürücü süre geçtikten sonra faiz talebinde bulunulduğu gerekçesiyle davanın hak düşürücü süre nedeniyle reddine karar verilmiştir.
 
@@ -119,6 +135,8 @@ olayda, davacı tarafın 27/01/2023 tarihli dilekçe ile ihtiyati haciz talep et
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 19. Asliye Ticaret Mahkemesi'nin 2022/451 Esas - 2022/832 Karar sayılı 27/12/2022 tarihli kararının, HMK.'nun 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafından yatırılan 179 …
 
 ## İzmir BAM 17. HD 2023/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882211300)
 
 Davalı ... 'na dava dilekçesi tebliğ olunmuş, süresinde davaya cevap vermemiş, 09/12/2016 tarihli duruşmaya katılarak beyanda bulunmuş, çek bedellerinin biri haricinde tahsil etmediğini, çeklerin kendisinde olduğunu, davanın reddi gerektiğini savunmuştur.
 
@@ -132,6 +150,8 @@ Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan daval
 
 ## Ankara BAM 22. HD 2023/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883140100)
+
 Davalı vekili, senetlerin arkasında borçluya ait aval imzası adı ve soyadının yer aldığını, kanunda aval imzalasının senedin ön yüzünde olduğuna dair açıklık bulunmadığını, Yargıtay içtihatlarında da bu yönde olduğunu, davacının kimin için olduğu belirtilmeksizin bono arkasına aval olduğunu belirterek imza atmış olup, TTK'nun 701/4 maddesinde açıkça belirtildiği üzere kimin için verildiği belirtilmeyen avalin düzenleyici olarak verilmiş sayılacağını, davacının mevcut borcu ödemekten kaçınmak için ileri sürüdüğü hususların gerçek dışı olduğunu, davacının 13 adet senede kefil olduğunu belirten teslim alındığı belgesi imzaladığını, bu nedenle ileri sürdüğü hususların kabulü mümkün olmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -143,6 +163,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, davacının imzala
 Somut olayda Mahkemece, hüküm kısmında HMK’nın 297/2. maddesine uygun bir hüküm kurulmadığı gibi davacı yanın Ankara 30. İcra Müdürlüğü’nün 2014/5779 E. sayılı dosyası kapsamında dava dilekçesindeki maaş haczi nedeniyle istirdat istemi ile ilgili de olumlu ya da olumsuz bir hüküm tesis edilmediği, dava tarihinden sonra da istirdata dönüşen kısım bulunup bulunmadığı araştırılmaksızın karar verildiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2023/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884020100)
 
 Davacı banka vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile dava dışı ...Şirketi arasında genel kredi sözleşmesi imzalandığını, dava dışı şirkete kredi kullandırıldığını, davalının sözleşmenin aynı limitle kefili olduğu, borcun ödenmemesi üzerine hesabın kat edildiğini, kat ihtarına rağmen borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak Ankara 14. İcra Müdürlüğünün 2016/9152 esas sayılı dosyası üzerinden ilamsız icra takibi başlatıldığını, ayrıca Ankara 14.
 
@@ -161,6 +183,8 @@ Bilindiği üzere menfi tespit davasında borçlunun borçlu olmadığının anl
 
 ## İstanbul BAM 16. HD 2023/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873696400)
+
 İLK DERECE MAHKEMESİNİN KARARI: "...-Davanın KABULÜ ile, davacının İstanbul ... İcra Müdürlüğü'nün ...
 
 …
@@ -172,6 +196,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı
 
 ## İstanbul BAM 14. HD 2023/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879084800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Toplanan deliller, dava dilekçesi, cevap dilekçesi, banka kayıtları, bilirkişi raporu ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; Bankaca kredi sözleşmesinin 12.
 
 …
@@ -182,6 +208,8 @@ belirlenen 276,26 TL'lik bölümünün davacıdan alınarak davalıya verilmesin
 
 ## İstanbul BAM 16. HD 2023/275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867788300)
+
 DAİREMİZ KARARI: Dairemizin 30/12/2019 tarihli, 2019/3030E.-2019/2903K. Sayılı kararı ile; "...Kanun koyucu zorunlu arabuluculuğa tabi tuttuğu dava türlerini istem sonucuna göre sınırlamış ve istem sonucunun bir miktar alacağın ödenmesi ve tazminat olarak açıklamıştır. Menfi tespit davası ise esasen bir eda davası değil " tespit " davasıdır. Dava devam ederken alacağın ödenmesi ve istirdata dönüşmesinde de durum değişmeyecektir.Zira istirdat istemi menfi tespit isteminin kabul edilmesine bağlıdır ve terditli bir talep olarak ileri sürülmektedir. Somut uyuşmazlık menfi tespit istemine ilişkin olup menfi tespit istemi; 6102 sayılı TTK 5/A maddesi gereğince arabuluculuğa tabi değildir ve somut uyuşmazlıkta davacı tarafın arabulucuya başvuru zorunluluğu bulunmamaktadır. Açıklanan nedenle davacı vekilinin istinaf isteminin kabulü ile HMK'nin 353/(1).a. 4 ve 6. maddesi uyarınca kararın kaldırılmasına..." şeklinde karar verilmiştir.
 
 …
@@ -189,6 +217,8 @@ DAİREMİZ KARARI: Dairemizin 30/12/2019 tarihli, 2019/3030E.-2019/2903K. Sayıl
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865781100)
 
 Davalı vekili davanın reddi gerektiğini savunmuştur. Mahkemece davanın reddine karar verilmiştir.
 
@@ -201,6 +231,8 @@ Dava ve takip konusu bono 16/02/2014 tanzim, 02/02/2015 vade tarihli, 20.000,00 
 İzmir 3. Asliye Ticaret Mahkemesi'nin13/12/2018 tarih ve 2017/594 Esas 2018/1400 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875081600)
 
 Davacı vekili, müvekkili ile davalı şirket arasında müvekkili şirketin pişirdiği yemeklerin malzemesinin temini hususunda ticari ilişki olduğunu, bu işlemlerde davalının isteği üzerine kendisine 05/05/2018 tarihli 100.000,00 TL bedelli ... aracılığı ile düzenlenen örneği dilekçeye ekli çekin teminat olarak verildiğini, çekin 31/01/2018 tarihinde müvekkiline iade edileceği hususunun şirket temsilcisi ...’nün 29/12/2017 tarihinde imzası ile teyit edildiğini, ancak çekin müvekkiline iade edilmediği gibi teminatın içeriğini oluşturulan malzemeninde teslim edilmediğini, davalı firmanın ekonomik dar boğazda olduğunu, çekin tahsili halinde haksız kazanç sağlayacağı iddiaları ile dava sonuna kadar çekin tahsilinin tedbiren durdurulması ve iptalini karar verilmesini talep ve dava etmiştir.
 

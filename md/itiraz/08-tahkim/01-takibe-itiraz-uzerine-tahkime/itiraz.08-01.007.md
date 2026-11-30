@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2017/13098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389589000)
+
 Davacı futbolcu, davalı ... kulübü ile aralarında yaptıkları 30.06.2014 başlangıç, 31.05.2015 bitiş tarihli Profesyonel Futbolcu Sözleşmesi kapsamında, kulüpten, toplam 31.591,00 TL ücret alacağının bulunduğunu, bunun tahsili amacıyla başlattığı takibe itiraz edildiğini ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
 Davalı kulüp vekili, ödemeler mahsup edildikten sonra bakiye alacağın talep edildiği kadar olmadığını beyanla; davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ Statüsü'nün, bahsedilen ilgili hükümlerinin değiştirildiği tarih olan 11
 SONUÇ: Yukarıda açıklanan nedenlerle, kararın davalı yararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/9409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372367900)
 
 Davacı, davalı bankadan tüketici kredisi kullandığını, söz konusu kredi kullandırılırken tahsis ücreti adı altında 2.100,00TL kesinti yapıldığını, yapılan haksız kesintinin faizi ile birlikte tahsili için icra takibi başlatıldığını, davalının borca ve ferilerine itiraz ettiğini ve takibin durduğunu ileri sürerek; itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -50,6 +54,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararına
 
 ## Yargıtay 11. HD 2017/6730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387345000)
+
 Davacı vekili, müvekkilinin davalı bankadan kullanmış olduğu kredi karşılığında masraf adı altında kesintiler yapıldığını, müvekkilinin bu haksız masrafların iadesi için ... Tüketici Hakem Heyetine müracaat ettiğini, heyetin müvekkilinin 3.000,00 TL haksız para ödediğini ve bu bedelin tüketiciye iade edilmesi gerektiğine karar verdiğini, davalının da hakem kararına itirazda bulunmadığını, müvekkilinin bu bedelin tahsili için icra takibi başlattığını, davalının takibe haksız ve mesnetsiz olarak itiraz ettiğini ileri sürerek itirazının iptaline, takibin devamına, borçlu aleyhine alacağın %20'sinden aşağı olmamak üzere inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının davalı bankadan kullanmış olduğu herhangi bir tüketici kredisi bulunmadığını, davalı banka ile münasebetinin yalnızca kullanmış olduğu Tarımsal Kredilerle ilgili olduğunu, öte yandan bankaların kâr amacıyla kurulmuş ticari müesseseler olduğunu savunarak davanın reddini istemiştir.
@@ -63,6 +69,8 @@ Mahkemenin 18.12.2015 tarihli kararına yönelik temyiz itirazlarına gelince, d
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle, davalı vekilinin temyiz itirazlarının kabulü ile mahkemenin tavzihe ilişkin 08.02.2016 tarihli ek kararının bozularak ortadan kaldırılmasına …
 
 ## Yargıtay 13. HD 2017/4409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355250300)
 
 Davacı, ... Valiliği Tüketici Sorunları Hakem Heyetinin 29/12/2014 tarih ve 2014/7393 karar sayılı ilamı ile davaya konu dizüstü bilgisayarın ürün bedeli olan 2.799,00 TL ile 535,00 TL tamir ücretinin tarafına iadesine karar verildiğini, ilgili Tüketici Hakem Heyeti kararının Sivas 3. İcra Müdürlüğü 2015/1777 Esas sayılı dosyası ile takibe konulduğunu, davalı tarafın ödeme emrine itiraz ettiğini, itirazının iptali ve takibin devamına karar verilmesini istemiştir …
 
@@ -78,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/2988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321357300)
+
 İtirazın iptali ile ilgili kısa karara ilişkin duruşma tutanağı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesindeki unsurları taşımadığı ve dolayısıyla itirazın iptaline dair ilam niteliğinde sayılamayacağı için, gerekçeli karar ibraz edilmeden, duran takibin kısa karar ile devamının sağlanması olanaklı değildir.
 
 …
@@ -85,6 +95,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün davacı yararına BOZULMASINA …
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2017/1461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/299487200)
 
 Davacı, davalı bankadan konut kredisi kullandığını ve kendisinden haksız yere 2.180,00 TL kesinti yapıldığını ileri sürerek, yapılan bu kesintinin iadesi için tüketici hakem heyetine başvurduğunu, 13.12.2013 tarihli kararla talebinin kabulüne karar verilmesi üzerine 2.180,00 TL üzerinden ... İcra Müdürlüğü’nün 2014/1431 Esas sayılı takip dosyası ile başlattığı icra takibine davalı tarafından yapılan itirazın iptali ile %20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -101,6 +113,8 @@ Somut olayda davacı, davalı bankadan kullandığı kredi nedeniyle kendisinden
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294233200)
 
 Davacı, 28.10.2011 tarihinde konut kredisi kullandığını, davalı banka tarafından "kredi kullandırım masraf tutarı" adı altında 1.850 TL kesinti yapıldığını, ... Tüketici Sorunları Hakem Heyeti'nin 14.11.2013 tarihli kararı ile bunun iadesine karar verildiğini, Tüketici Sorunları Hakem Heyetinin bu kararın ... İcra Müdürlüğü'nün 2015/1372 sayılı dosyasında takibe konulduğunu, ancak davalı bankanın haksız itirazda bulunduğunu ileri sürerek, itirazın iptaline ve takibin devamına karar verilmesini istemiştir.
 
@@ -119,6 +133,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz olunan kararın 
 
 ## Yargıtay 12. HD 2016/25581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331134700)
+
 Mahkemece, icra takip dosyalarına sunulan hakem heyeti kararının itirazın iptali kararı mahiyetinde olduğu ve hakem heyeti kararında yer alan alacak kalemlerinin icra emri ile uyumlu olduğundan bahisle ve sair gerekçelerle şikayetlerin tamamının reddine karar verilmiştir.
 
 …
@@ -132,6 +148,8 @@ Mahkemece, icra takip dosyalarına sunulan hakem heyeti kararının itirazın ip
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2016/14133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224412900)
 
 Davacı banka, davalının kullandığı tüketici kredisi borcunu ödemediğinden 2.096,56 TL alacağın tahsili için yapılan icra takibine 1.200,00 TL’lik kısmı hariç 896,56 TL’lik kısmına itiraz ettiğini, bu kısım yönünden takibin durduğunu ileri sürerek, vaki itirazın iptali ile takibin devamın ve icra inkâr tazminatına karar verilmesini istemiştir.
 
@@ -153,6 +171,8 @@ Mahkemece de, miktar itibariyle uyuşmazlığı çözme görevinin Tüketici Hak
 
 ## Yargıtay 3. HD 2016/5789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207397800)
+
 Davalı vekili, cevap dilekçesinde; taraflar arasında söz konusu sözleşmenin mevcut olduğunu, ancak resmi bir ortaklığın söz konusu olmadığını, davacının 100.000 TL sermayeyi müvekkili ile birlikte ...Merkezinin kurulması için verdiğini, söz konusu işyerinin halen faaliyette bulunduğunu, savunarak; davanın reddini istemiştir.
 
 Mahkemece; adi ortaklığın tasfiyesi için TBK. 639 ve devamı maddelerinde belirtilen prosedür takip edilmeden sermaye payının tahsili için yapılan takibin haksız olduğu gerekçesiyle, davanın reddine karar verilmiş; hüküm, davalı vekili tarafından süresi içerisinde vekalet ücretine ilişkin olarak temyiz edilmiştir.
@@ -166,6 +186,8 @@ Davacı icra takibinde; 100.000 TL asıl alacak, 1.050 TL işlemiş faiz olmak �
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 4. HD 2016/2977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177136300)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -187,6 +209,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 12. HD 2016/1920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236685200)
+
 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 22.maddesi gereğince il ve ilçe merkezlerinde bu kanunun uygulanmasından doğan uyuşmazlıklara çözüm bulmak amacıyla Tüketici Sorunları Hakem Heyeti kurulmuştur. Değeri beşyüzmilyon liranın altında bulunan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetine başvuru zorunludur. Bu kararlar İcra İflas Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirilir. Taraflar bu kararlara karşı 15 gün içinde Tüketici Mahkemesi'ne itiraz edebilirler. Tüketici Sorunları Hakem Heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir. Değeri beşyüzmilyon lira ve üstündeki uyuşmazlıklarda tüketici sorunları hakem heyetlerinin verecekleri kararlar tüketici mahkemelerinde delil olarak ileri sürülebilir. Kararların bağlayıcı veya delil olacağına ilişkin parasal sınırlar her yılın Ekim ayı sonunda Devlet İstatistik Enstitüsünün Toptan Eşya Fiyatları Endeksinde meydana gelen yıllık ortalama fiyat artışı oranında artar. Bu durum, Bakanlıkça her yıl Aralık ayı içinde Resmi Gazetede ilan edilir.” hükmü yer almaktadır.
 Yasadaki bu parasal sınır 01.01.2015'den itibaren İlçe tüketici hakem heyetleri için üst parasal sınır, 2.200 Türk Lirası, Büyükşehir statüsünde olan illerdeki il tüketici hakem heyetleri için parasal sınır, 2.200 Türk Lirası ile 3.300 Türk Lirası arası, olarak belirlenmiştir.
 
@@ -197,6 +221,8 @@ Somut olayda takip dayanağı ...Tüketici Sorunları İl Hakem Heyeti Başkanl�
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2015/31577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183358600)
 
 Davacı, bankadan konut kredisi kullandığını, faizlerin düşmesi üzerine kullandığı krediyi yapılandırdığını, bu işlemler nedeniyle davalının 2.980,00 TL dosya masrafı aldığını, ... İlçe Tüketici Hakem Heyetince 12.5.2014 tarihinde 2.980,00 TL masrafın iadesine karar verildiğini, bu paranın tahsili için icra takibine geçtiğini, davalının itirazı üzerine takibin durduğunu, davalının haksız itirazının iptali ile takibin devamına, % 20 oranında icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -220,6 +246,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 13. HD 2015/21047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474876600)
+
 Davacı, davalı banka şubesinden konut kredisi kullandığını, kullanmış olduğu kredi sebebiyle haksız olarak dosya masrafı, yapılandırma ücreti, istihbarat ücreti ve ekspertiz komisyonu adı altında toplam 2.859,33 TL tahsil edildiğini, bu alacağın tahsili için ... 11. İcra Müdürlüğü'nün 2014/4251 Esas sayılı dosyası ile icra takibi yapıldığını, alacak miktarı sebebiyle hakem heyetine başvuru zorunlu olouğundan davalının borca itirazının iptali için ...
 
 …
@@ -237,6 +265,8 @@ Mahkemece, tüketici mahkemelerinin görev alanına giren tüm uyuşmazlıklarda
 SONUÇ:Yukarıda açıklanan sebeplerle sonucu itirabiyle doğru olan kararın değiştirilen gerekçeyle düzeltilerek ONANMASINA …
 
 ## Yargıtay 6. HD 2015/11193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149618200)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine itirazın iptali ve tahliye istemine ilişkindir.
 

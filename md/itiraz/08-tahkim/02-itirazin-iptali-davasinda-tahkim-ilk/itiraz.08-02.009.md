@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662093700)
+
 805 sayılı İktisadi Müesseselerde Mecburi Türkçe Kullanılması Hakkındaki Kanun'un 1.maddesi; "Türk tabiiyetindeki her nevi şirket ve müesseseler,Türkiye dahilindeki her nevi muamele, mukavele, muhabere, hesap ve defterlerini Türkçe tutmağa mecburdurlar.", 2.maddesinde; "Ecnebi Şirket ve müesseseler için bu mecburiyet Türk müessesatı ile ve Türkiye tebaasından olan efrat ile muhabere, muamele ve temaslarına ve devair ve memurini Devletten birine ibraz mecburiyetinde bulundukları evrak ve defterlerine hasredilmiştir.", 3.maddesinde; "İkinci maddede mezkür şirket ve müesseseler muamelatında Türkçeden başka bir lisanı dahi ilaveten kullanabilirlerse de asıl olan Türkçe olup mesul imzaların Türkçe metin zirine vaz'ı mecburidir. Bu memnuiyete rağmen imza diğer lisanla yazılmış kısım veya nüshanın altına mevzu olsa dahi Türkçesi muteberdir.", 4.maddesinde; "Bu kanunun mevkii meriyete vaz'ından sonra birinci ve ikinci maddeler ahkamına muhalif olarak tanzim kılınmış olan evrak ve vesaik şirket ve müesseseler lehine nazarı itibara alınmaz." hükümleri yer almaktadır. Yargıtay 11. Hukuk Dairesinin 05/02/2019 tarihli, 2017/5003 E. 2019/842 K. sayılı ilamı;
 "...805 Sayılı İktisadi Müesseselerde Mecburi Türkçe Kullanılması Hakkındaki Kanun'un 1. maddesi Türkiye Cumhuriyet taabiyetindeki şirket ve müesseselerin ülke içindeki her türlü sözleşmeleri hesap ve defterlerini Türkçe olarak düzenlemek zorundadır. Bu zorunluluğa uyulmaksızın düzenlenen sözleşmeler ise aynı Kanun'un 4. maddesine göre geçersizdir. Somut olayda taraflar arasındaki tahkim şartını içeren acentalık sözleşmesi yabancı dilde düzenlenmiş olmakla yukarıda sözü edilen yasa gereğince geçersizdir. İlk derece mahkemesince davalının tahkim ilk itirazının reddedilmesi gerekir iken, yazılı gerekçe ile görevsizlik kararı verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir."Yargıtay 11. Hukuk Dairesinin 01/12/2016 tarihli, 2015/11036 E.
 
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 (faturayı defterine kaydetmemek ve hizmet almadığını savunmak suretiyle), kabul etmemesi ya da borçlunun faturayı kendi defterine kaydetmekle birlikte süresinde itiraz ve iade etmesi halinde hizmetin verildiğini yine alacaklının kanıtlaması gerekeceğinden, bu doğrultuda alacaklının delillerinin toplanıp değerlendirilmesi, şayet borçlunun faturaları kendi defterlerine kaydetmesi (faturaları deftere kayıt öncesinde ya da sonrasında süresi geçtikten sonra itiraz ve iade etmiş olması) halinde alacaklının (hizmet vermiş olsun ya da olmasın) HMK'nın 222. (6762 sayılı TTK'nın 84. ve 85.) maddesi uyarınca alacağını ispatladığının kabul edilmesi gerektiği gözetilmelidir.Somut olayda davacının, davalı tarafından düzenlenen faturaları ticari defterlerine kaydetmiş olduğu, bu faturalara süresinde itiraz ve iade ettiğine ilişkin savunma ve delil ileri sürmediği de dikkate alındığında, davalının alacağının varlığının HMK'nın 222. maddesi uyarınca ispatlanmış olduğunun kabulü gerekmektedir.Bu durumda mahkemece, davacının dava konusu edilen 8 adet faturayı ticari defterlerine kaydettiği, böylece davalının alacağını kanıtlamış olduğu gerekçesiyle, davanın reddine karar verilmesi gerekirken …
 
 ## İstanbul BAM 13. HD 2020/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601299600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/06/2020 tarih ve 2020/76 Esas - 2020/259 Karar sayılı kararında; ".... Bir dava için birden fazla (genel ve özel) yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda seçimlik hakka sahiptir.
 
@@ -43,6 +47,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KAB
 
 ## İstanbul BAM 13. HD 2020/705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582694100)
+
 Belirtilen sözleşme maddesi gereği taraflar arasında acentelik sözleşmesi sona erdikten yaklaşık bir buçuk ay sonra davacıya gönderilen 14/02/2012 tarihli yazıda özet olarak davacının "...Gemisinin tersaneye girmesi ve tersaneden ayrılması ile ilgili olarak acente sıfatıyla davacıyı tayin ettikleri" bildirilmiştir. Tahkim şartını içeren acente sözleşmesi sona erdikten sonra tahkim koşulunu içermeyen yazılı bildirim üzerine davacının davalıya ait geminin onarım işlerini acente sıfatıyla takip ettiği, davaya konu uyuşmazlığın bu yetkilendirme yazısı kapsamından kaynaklandığı, yetkilendirme yazısında tahkim koşulunun bulunmadığı, son yetkilendirme yazısının önceki acente sözleşmesinin devamı mahiyetinde olmadığı da anlaşıldığından, ilk derece mahkemesinin tahkim itirazının reddine dair kararı taraflar arasındaki anlaşmalara uygun olduğundan, davalı vekilinin tahkim itirazına ilişkin istinaf talebinin reddine karar vermek gerekmiştir. Davalı vekili ikinci istinaf sebebi olarak; davaya ve takibe konu davacı alacağının davalı müvekkili şirket ve müvekkili şirketin off shore şirketi olan ...
 Şirketi aracılığı ile bakım, onarım ve boya işlerinin yapılmasına ilişkin sözleşmeler kapsamında dava dışı yüklenici şirket olan ... Denizcilik Şirketi ile bu şirketin off shore şirketi olan ... Şirketine ve bizzat davacı ile davacının off shore şirketi olan ... Şirketlerinin hesaplarına fazlasıyla ödemeler yapıldığı, ödemelere ilişkin fatura ve dekontların ibraz edilmesine rağmen ilk derece mahkemesi tarafından alınan bilirkişi raporlarında hatalı ve eksik inceleme yapılarak dikkate alınıp değerlendirilmediğini, rapora itirazlarının da mahkemece değerlendirilmeksizin, hatalı ve eksik bilirkişi raporlarını dikkate alarak davanın kabulüne karar verdiğini belirterek, mahkeme kararının kaldırılıp davanın reddine karar verilmesini istemiştir. Davaya ve istinafa konu uyuşmazlık, icra takibine konu alacağın davalı şirket ve onun off shore şirketi tarafından icra takibinden önce ödenip ödenmediği noktasındadır. Davacının, acentelik yetkilendirme yazısı kapsamında icra takibine konu alacağı dava dışı yüklenici firma olan ... Şirketine ödediği sabittir.
 
@@ -51,6 +57,8 @@ Belirtilen sözleşme maddesi gereği taraflar arasında acentelik sözleşmesi 
 HÜKÜM:Yukarıda açıklandığı üzere; A-Davalının istinaf talebinin HMK'nın 353/1-b1 mad. uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569939100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının dava dışı şirket ile davalı arasında Çarterparti, Bağlantı Teyidi şeklinde akdededildiği, konişmento ön yüzünde "Çarterpartilerle birlikte kullanılacaktır" kaydının yanısıra " navlun 19/10/2017 tarihli Çarterparti uyarınca ödenecektir" kaydının yer aldığı, konşimento örneğinin arka yüzünde yer alan taşıma şartlarının 1.
 
@@ -63,6 +71,8 @@ GEREKÇE: TTK nun 1237(1) maddesi uyarınca "Taşıyan ile konişmento hamili ar
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 17. Asliye Ticaret Mahkemesi'nin 20/06/2019 Tarih, 2018/445 Esas-2019/286 Karar sayılı hükmün HMK 353(1)a-3 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 17. HD 2019/2272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555117500)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; ''..Davanın KABULÜNE,İstanbul Yeminli Mali Müşavirler Odası Hakem Heyetinin 2017/4 nolu 10.12.2017 tarihli kararının İPTALİNE,Hakem kararının icraya konulduğu İstanbul Anadolu .... İcra Dairesinin ...
 
@@ -91,6 +101,8 @@ Tahkim itirazının kabulü halinde, mahkeme davayı usulden reddeder.Yargılama
 
 ## İstanbul BAM 12. HD 2019/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503001000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; mahkemenin 28/05/2018 günlü celsesine mazeret bildirmeksizin katılmadığından, dava dosyasının HMK.150.maddesi gereğince işlemden kaldırıdığı, dosya işlemden kaldırıldıktan sonra HMK.nun 150/4,5.maddesi gereğince taraflarca usülüne uygun olarak 3 aylık yasal süre içerisinde yenilenmediğinden, HMK.nun 150/5 maddeleri uyarınca, davanın açılmamış sayılmasına karar verilmiştir.
 
 …
@@ -105,12 +117,16 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2019/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473075200)
+
 Şirketine yapılan ödemeler de dahil edildiğinde toplamda 1.522.342,05 USD ödeme yapıldığının tespit edildiği, söz konusu ödemelerin davacı ve dava dışı yüklenici şirket tarafından düzenlenen proforma faturalar karşılığında TBK 101. maddesi kapsamında davalı tarafça yapıldığı, düzenlenen proforma faturaların içeriklerinin incelenmesinde de, davacı tarafça icra takibine konu edilen havuzlama / tamir ve boya sözleşmeleri ile ilgili olduklarının açıkça tespit edildiği, ödemelerin büyük çoğunluğunun davacı tarafından düzenlenen takibe konu iki fatura tarihinden(09/03/2012) önce 2012 şubat ayı içerisinde olduğu, davalının ödeme iddiasını HMK 200 vd. maddeleri uyarınca yazılı delil ile kanıtladığı, davacı taraf, ödemelerin başka hukuki ilişkiler kapsamında olduğunu, nitekim taraflar arasında sonuçlanan ve devam eden davalar olduğunu ileri sürmüş ise de, davacının bu iddiasını HMK 200 vd.maddeleri kapsamında yazılı delillerle kanıtlaması gerektiği halde bu konuda yazılı belge ibraz edemediği gibi karar örnekleri dosyada mübrez icra dosyaları ve dava dosyalarının, eldeki davadaki taraf ve uyuşmazlık konusu icra takibine dayanak olan fatura alacağı ile doğrudan bağlantısının kurulamaması
 nedeniyle, davalının icra takibinden önce takibe konu fatura bedellerini davacıya fazlasıyla ödediği yönünde ispat ve kanaat hasıl olduğundan, davalının ödemeye ilişkin istinaf talebinin kabulüne karar vermek gerekmiştir.Davalı vekili, istinaf incelemesi sırasında 26/09/2018 havale tarihli rapora beyan dilekçesinde kötü niyet tazminatı ödenmesini talep etmiştir.Daha önce böyle bir talebinin olmadığı anlaşılmıştır. Kötü niyet tazminatı talebinin ilk derece mahkemesinde tahkikat bitirilinceye kadar yapılması zorunludur. HMK.nun 357.maddesi gereğince, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez.
 
 Belirtilen nedenlerle davalının istinaf aşamasındaki tazminat talebi kabul edilmemiştir.Sonuç olarak; davalının istinaf talebinin kısmen kabul kısmen reddi ile, davalının tahkim itirazına ilişkin istinaf talebinin reddine, davalının esasa ilişkin istinaf talebinin kabulü ile, Gebze Asliye Ticaret Mahkemesi'nin 16/03/2017 gün ve 2016/551 Esas 2017/212 Karar sayılı kararının HMK 353/1-b2.maddesi uyarınca kaldırılarak davanın reddine, davalının yasal süresi içerisinde usulüne uygun yapılmayan kötü niyet tazminatı talebinin de reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/2176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457110100)
 
 Davalı vekili cevap dilekçesinde özetle; ...'ye ait Ordu Limanı'nın, Özelleştirme Yüksek Kurulu'nun 07/04/1997 tarih ve 1997/13 sayılı kararına istinaden, taraflar arasında 30/06/1997 tarihinde imzalanan "Ordu Limanı İşletme Hakkı Devir Sözleşmesi" ile 30 yıl süre ile işletmek üzere müvekkili şirkete devredildiğini, halen müvekkili şirket tarafından işletildiğini, takip konusunun, işletme hakkı devir sözleşmesinin 4. maddesinden kaynaklandığını, anılan sözleşmenin 37.
 
@@ -125,6 +141,8 @@ Davacı, İstanbul ... İcra Müdürlüğünün... E. sayılı dosyası ile 06/0
 İcra takibindeki borca itiraz edildiğine göre itirazın kaldırılması için açılan dava tarihinde ve takibe başlanıldığı tarihte davalının kesinleşmiş bir ikrarı bulunmamaktadır. Yargılama devam ederken ikrarın yapıldığı dava dosyasının ilamını kesinleşmiş olması sonuca etkili değildir. Her dava, açıldığı tarihteki maddi olgulara ve şartlara göre değerlendirilir. Bu sebeple ilk derece mahkemesi kararında bu yönüyle bir isabetsizlik bulunmadığından davacı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 19. HD 2018/2085 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453435600)
 
 Davacı vekili, dava dilekçesinde özetle; fazlaya ilişkin ve dava tarihinden teslim tarihine kadar geçecek sürede doğacak zararlar ile ilgili talep ve dava hakları saklı kalmak kaydıyla, davanın kabulü ile davalının borcun tamamı için yapmış olduğu itirazın iptalini, ve icra takibinin devamını, Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyanın takip tarihinden itibaren işleyecek olan yasa faizini, davalı iddia konusu alacağın asgari %20'inden az olmamak üzere icra inkar tazminatı ödemeye mahkum edilmesini, yargılama masraf ve giderleri ile vekalet ücretinin karşı taraf üzerine yükletilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -141,6 +159,8 @@ Davacı gerçek kişi olup tacir olduğuna ilişkin dosyada bir iddia ve bilgi b
 
 ## İstanbul BAM 16. HD 2018/2046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435556400)
+
 Davalı vekili cevap dilekçesinde özetle; hakem kararının, hukuk usulüne, hakkaniyet ve nesafet kurallarına aykırı olarak verildiğini, tahkim yargılamasının hem de maddi ve şekil usul hukukunun tüm ilkelerine aykırı olarak tarafların savunma hakkını yok sayacak nitelikte olduğunu, bu nedenle başta HMK olmak üzere geçerli bir tahkim sözleşmesi olmaksızın hiçbir usulü hükme riayet edilmeksizin sözlü yargılama ile icra niteliği olmayan bir karara dayanarak ikame edilen davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -153,6 +173,8 @@ Davalı vekili cevap dilekçesinde özetle; hakem kararının, hukuk usulüne, h
 
 ## İstanbul BAM 17. HD 2018/1878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453057800)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında düzenledikleri ayrılık sözleşmesine göre bu davadaki yargılamanın Alman hukukuna tabi ve uyuşmazlığın esasının Düsseldorf' ta bulunan tahkim mahkemesi tarafından incelenmesi gerektiğini, bu durumun sözleşmenin 8.
 
 …
@@ -164,6 +186,8 @@ Davalı vekili cevap dilekçesinde özetle; taraflar arasında düzenledikleri a
 Sonuç olarak, taraflar arasında düzenlenen 23 Şubat 2016 tarihli sözleşmenin 3 ve 4 maddelerine göre, yukarıda da açıklandığı üzere sözleşmeden doğan her türlü anlaşmazlık için Alman hukukunun geçerli olacağı, sözleşmeden kaynaklı anlaşmazlık veya sözleşmenin geçerliliği hakkında oluşabilecek anlaşmazlıklar hakkında Alman Hakem Kurulu Enstitüsünce karar verileceğinin açıkça düzenlendiği, olağan yargı yolunun hariç bırakıldığı, davalı tarafça usulüne uygun şekilde ve süresinde tahkim itirazında bulunulduğu, bu bağlamda ilk derece mahkemesince tahkim itirazı nedeni ile davanın usulden reddine dair verilen kararın esas ve usul yönünden hukuka uygun olduğu anlaşıl- dığından davacı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2018/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456946400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin, ... ve ...markalarının Türkiye işletmecisi olduğunu, davalılar ile 25/09/2014 tarihli Franchise Sözleşmesi akdederek müvekkil şirketin sahip olduğu ... ve ... markaların Karabük ilinde kullanım hakkını 10 yıl süreyle kullanmaları için davalıları yetkili kılındığını, sözleşme uyarınca satış yapılan tüm ürünler üzerinden hesaplanan brüt cironun aylık %5 + KDV aylık Franchising bedelini müvekkil şirkete ödenmesi gerektiğini, ancak ödeme yapılmadığını, ayrıca gizli müşteri yoluyla sisteme bir kısım satışların girilmediğinin tespiti üzerine, sözleşmeye aykırılık nedeniyle davalılara sözleşmenin feshedileceğinin bildirilip sözleşmeye aykırılık nedeniyle 10.000 USD cezai şart bedelinin ödenmesinin talep edildiğini ancak cezai şart ve cari hesap borcunun ödenmemesi nedeniyle İstanbul ....
 
@@ -181,9 +205,13 @@ HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kar
 
 ## İstanbul BAM 15. HD 2018/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428305700)
+
 Tüm bu açıklamalar kapsamında istinafa konu dosyanın incelenmesinde taraflar arasındaki sözleşmenin "ihtilafların çözümü" başlıklı 46. Ve "tahkim" başlıklı 47.maddesi düzenlemeleri değerlendirildiğinde, "anlaşmazlığın nihai olarak Türkiye Odalar ve Borsalar Birliği (TOBB) tahkim tüzüğü hükümlerine göre TOBB'un tahkim heyeti tarafından karara bağlanacağını" kabul edildiği görülmüştür. Taraflar arasındaki sözleşmede tahkim şartının kesin olarak kararlaştırıldığı, sözleşmenin eser sözleşmesi niteliğinde olduğu, talebin de sözleşme kapsamında hakediş alacağının tahsiline yönelik olduğu görülmüş olmakla tahkime elverişli olduğu davalı tarafça da dava dilekçesinin tebliği üzerine yasal süresi içerisinde tahkim itirazında bulunduğu tespit edilmiş olmakla mahkemesince davanın hakem şartı nedeniyle usulden reddine karar verilmiş olması, taraflar arasındaki sözleşmeye, dosya kapsamına, usul ve yasaya uygun olduğu kanaatine varılmış, davacı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 18. HD 2018/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395333300)
 
 Davalı vekili; yabancı uyruklu olması nedeniyle MÖHÜK m.
 

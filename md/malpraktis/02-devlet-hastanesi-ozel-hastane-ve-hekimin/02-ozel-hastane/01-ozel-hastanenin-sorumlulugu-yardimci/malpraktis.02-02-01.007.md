@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/1239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051658000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -44,6 +46,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 45. HD 2024/962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050821000)
+
 Doğalgaz Toptan Satış şirketi yetkilisi ..., tahliye vanasını kapatmadan tanka dolum yaptığından çevreye ve davacı şirkete ait fabrikaya rahatsız edici ve dolayısıyla mide bulandırıcı gazın yayılmasına neden olduğu, bu nedenle davacı şirket işçilerinin zehirlenmelerine neden olan olayda davalı şirket çalışanı ...'ün %100 oranında asli ve tam kusurlu olduğu, davacı şirketin, davalı şirketin uzmanlığına dayalı olan sıvı doğalgaz tankına gaz dolum prosedürüne müdahale etmesi ve yapılan işlemleri denetlemesi söz konusu olamayacağından, ani olarak başlayan ve çok kısa sürede yayılan kötü koku zehirlenmesini önleme bakımından alabileceği bir iş güvenliği tedbiri olmayan davacı şirkete yüklenebilecek bir kusur olmadığı, Dosyada bulunan vizite kağıtlarının incelenmesinden, davacı şirketin çalışanlarının olay günü zehirlenme belirtileriyle hastaneye sevk edildiği ve dolayısıyla davacı şirketin 1 gün süreyle faaliyetine ara vermek zorunda kaldığı anlaşıldığı, dosyadaki evraklara göre davacı şirketin 1 günlük faaliyet yapamaması nedeniyle uğradığı zararı 28,351,01 TL olduğu " yönünde görüş ve kanaat bildirmişlerdir.
 Birden çok kişinin aynı zarardan çeşitli sebeplerden dolayı sorumlu olması konusu borçlar hukukunda düzenlenmiş olup yardımcı kişinin işin görülmesi sırasında başkalarına vermiş olduğu zarardan adam çalıştıranın sorumluluğu iki ayrı şekilde ele alınmıştır. Somut olayda tatbiki gereken yardımcı kişinin davranışından sorumluluğun ikinci türü olan, TBK 116. maddede düzenlenmiştir. Burada borçlu, borcun ifasında yardımcı kişi kullanmaktadır. TBK 116’da zarar gören alacaklı ile borçlu arasında daha önce kurulmuş bir sözleşme ilişkisi vardır. Bu maddede, sözleşmeden doğan borç ilişkilerinde borçlunun, borcun ifasında veya bir borçtan doğan hakkın kullanılmasında, çalıştırdığı yardımcı kişinin işini gördüğü sırada alacaklıya vermiş olduğu zarardan sorumluluğu düzenlenmiştir.
 
@@ -55,6 +59,8 @@ Uyuşmazlık, dolum sırasında yayılan gazdan dolayı çalışanların rahats�
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin istinaf başvurusunun HMK 353/1.b.1 bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2024/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018359000)
 
 Davacı vekili Asliye Hukuk Mahkemesine sunduğu dava dilekçesinde; müvekkilinin 2008 yılında ikinci çocuğuna hamile kaldığını ve hamilelik süresince gerekli muayene ve takibin ... Hastanesinde kadın doğum uzmanı olan davalı ... tarafından yapıldığını, 30.11.2008 tarihinde ise sezaryenla doğumun gerçekleştiğini, davalı doktor tarafından doğum sırasında müvekkilinin sol yumurtalığında bulunan kistin temizlendiğinin söylendiğini, müvekkilinin taburcu edildikten sonra karnında şişlik ve ağrı şikayetlerinin başladığını, gitmiş olduğu muhtelif doktorlarca bu rahatsızlıkların sebebinin teşhis edilemediğini, ... Hastanesinde 03.11.2012 tarihinde yapılan ameliyatında vücudundan etrafı zarla çevrili havlu parçası çıkarıldığını, davalı aleyhine Kayseri 2.
 
@@ -68,6 +74,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 
 ## Konya BAM 3. HD 2024/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010698100)
+
 Davalı .....
 
 …
@@ -80,6 +88,8 @@ Somut olayda, kazanın oluş şekli ve sonucu, davacının yaralanması, tarafla
 Taraf vekillerinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Yerel Mahkeme kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Konya BAM 3. HD 2024/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993634400)
 
 Davalı taraflara usulüne uygun olarak davetiye tebliğ edilmiş, davalı ...
 
@@ -96,9 +106,13 @@ Yukarıda yapılan açıklamalar, amir kanun hükmü, bilirkişi raporları ve Y
 
 ## İstanbul BAM 8. HD 2023/2152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982370800)
+
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca 1/Dairemizin 2018/2304 esas - 2020/3813 karar sayılı ve 26/11/2020 günlü kararının Yargıtay 4. Hukuk Dairesi'nin 2021/14169 esas - 2023/4963 karar sayılı ve 05/04/2023 günlü ilamında bozma sebebi sayılan hususlar hariç olmak üzere diğer yönlerden kesinleştiğinden, kesinleşen hususlarda yeniden karar verilmesine yer olmadığına, 2/4.000,00-TL ameliyat giderinden oluşacak maddi tazminatın davalılardan ... A.Ş dışındaki diğer davalılar olan ... , ... Tic A.Ş'den 13/09/2012 tarihinden itibaren işleyecek yasal faizi ile müştereken ve müteselsilen tahsili ile davacıya verilmesine, bu hususta SGK'ya yöneltilen davanın reddine,3/Dairemizin 2018/2304 esas - 2020/3813 karar sayılı ve 26/11/2020 günlü kararı ile harç, yargılama giderleri hüküm altına alındığından bu hususta karar verilmesine yer olmadığına, dairemizin 2018/2304 esas - 2020/3813 karar sayılı ve 26/11/2020 günlü kararından sonra yapılan yargılama giderlerinin yapan üzerinde bırakılmasına, 4/Kalan gider avansının yatıran tarafa iadesine,Yapılan açık yargılama sonucunda davacı vekilinin yüzüne karşı HMK'nın 362/1-a maddesi gereğince, kesin olmak üzere oy birliği ile karar verildi.19/12/223 …
 
 ## Konya BAM 3. HD 2023/2077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947300500)
 
 Davacı taraf vekili dava dilekçesi ile özetle; 03/06/2018 tarihinde...sevk ve idaresindeki ...plakalı aracın geri geri hızlı bir şekilde hareket etmesi sonucunda pazar alışverişi yapan müvekkili ...' ın yaralandığını, kaza ile ilgili Konya Cumhuriyet Başsavcılığının...
 
@@ -114,6 +128,8 @@ TBK 56. Maddesinde "Hakim, bir kimsenin bedensel bütünlüğünün zedelenmesi 
 
 ## Konya BAM 3. HD 2023/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937635600)
+
 Davacı taraf vekili dava dilekçesi ile özetle; davalılardan ...' un sevk ve idaresindeki ......... plakalı aracın motosiklet sürücüsü müvekkili ...' in gidiş yolunu kapatarak meydana gelen kazaya sebebiyet verdiğini, davalı tarafın yolun en sağından sola dönüş yapmak için manevra yaptığını, davalının arkadan gelen araçların yolunu kapatarak geçtiği sırada müvekkilinin aniden önüne geçen araca çarpmak zorunda kaldığını, müvekkilinin refleksle araca çarpmaktan kurtulmak istemiş ise de aracın manevrayı geniş almasından dolayı müvekkilinin başarılı olamadığını, davalının sinyalsiz yolun en sağından en soluna dönüş yapması sonucu oluşan kaza nedeniyle asli kusurlu olduğunu, kaza anının olduğu kamera kaydını dosyaya sunduklarını, kaza ile ilgili soruşturmanın Konya Cumhuriyet Başsavcılığının .........
 
 …
@@ -122,6 +138,8 @@ Konya .... Asliye Ticaret Mahkemesi ...... Esas ....... Karar sayılı gerekçel
 Hukuk Dairesinin güncel kararları doğrultusunda PMF 1931 yaşam tablosu ve progresif rant yöntemi ve TRH 2010 yaşam tablosu ve progresif rant yöntemi kullanılarak alternatifli aktüerya raporu alınmış, ancak "TRH 2010" adı verilen "Ulusal Mortalite Tablosu" ülkemize özgü ve güncel verilen içermesi nedeniyle mahkememizce bu tablo esas alınarak yapılan aktüerya raporu hükme esas alınmış ve sonuç olarak davacı vekilinin 12.09.2022 tarihli talep artırım dilekçesi de nazara alınmak suretiyle davacının davasının kısmen kabulü ile davalı ... şirketin sorumluluğu sigorta poliçe teminat limiti ile sınırlı olmak kayıt ve şartıyla 1.103.059,69 TL sürekli iş göremezlik tazminatı, 33.041,29 TL geçici iş göremezlik tazminatı, 22.374,00 TL bakıcı gideri olmak üzere toplam 1.158.474,98 TL tazminatın davalılar ... ve ... yönünden kaza tarihinden, davalı ... yönünden ise temerrüt tarihi olan 06.08.2019 tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davacının ekonomik geleceğin sarsılmasından kaynaklı olduğu ileri sürülen sair tazminat talebinin ise reddine karar verilerek ;
 
 ## İstanbul BAM 40. HD 2023/1193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963244200)
 
 Dava, trafik kazasından kaynaklanan maddi zararın tazminatına ilişkindir.
 
@@ -139,6 +157,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ v
 
 ## İzmir BAM 11. HD 2023/626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885941100)
+
 Davacı vekili 19.12.2019 tarihinde sunmuş olduğu ıslah dilekçesi ile 1.000,00 TL geçici işgöremezlikten kaynaklı maddi tazminat alacağı yönünden davayı ıslah ederek ...'ün ve ...'in ayrı ayrı geçici işgöremezlikten kaynaklı talep miktarını 836,54 TL arttırarak 1.336,54 TL şerh olmak üzere toplam 2.673,08 TL maddi tazminatın dava tarihinden itibaren işleyecek reeskont faizi ile birlikte davalılardan (sigorta şirketi bakımından poliçede belirtilen limitler ile sınırlı) müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -155,6 +175,8 @@ giderilebilecek şekilde ve yaşamsal tehlike meydana getirmeksizin kemik kırı
 Davalılar ... ve .... Şti. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943550800)
 
 Davacı vekili, 17.09.2017 tarihinde davalılardan .... AŞ tarafından yapımı üstenilen Beypazarı –Kabaca mahallesi yol yapımını çalışması sırasında ... Sigorta AŞ.’ye ZMMS poliçesi ile sigortalı ....
 
@@ -176,6 +198,8 @@ Türk Borçlar kanunun müteselsil borçluluk ve dış ilişki de borçluların 
 Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 5. HD 2023/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880839100)
 
 İlk derece mahkemesince; davanın reddine karar verildiği görülmüştür.
 

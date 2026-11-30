@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
+
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
 
@@ -42,6 +44,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2022/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845505600)
+
 5\.
 
 …
@@ -57,6 +61,8 @@ Adli Tıp Kurumu Genel kurulunun 24 Ekim 2002 tarihli raporunda; Dr ... in sempt
 Davacının temyiz itirazlarının reddi ile Yargıtay 3. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın ONANMASINA …
 
 ## Yargıtay HGK 2022/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
 
 4\.
 
@@ -75,6 +81,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay HGK 2021/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724731300)
+
 Davacı vekili; müvekkilinin makatta ağrı ve kanama şikayeti ile geldiği davalı hastanede, 14.10.2009 tarihinde ameliyat edildiğini, ertesi gün hemşire tarafından ağrı kesici iğne yapılarak taburcu edildiğini, taburcu olmasından sonra bacağında ağrı, hareketsizlik, güçsüzlük ve uyuşma başladığını, bunun üzerine gittiği görüntüleme merkezinde 30.10.2009 tarihli rapor ile siyatik sinir lezyonu teşhis edildiğini, adam çalıştıran sıfatıyla sorumlu olan davalı hastanenin kusuru nedeniyle sakat kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -87,6 +95,8 @@ Hastane işleticisinin “hastane bakımı” kavramı içinde yer alan edimleri
 Örneğin, bir görevin uzmanı olmayan bir kişiye verilmesi hâlinde organizasyon kusuru söz konusudur ve yönetimin tazminat sorumluluğu söz konusu olur (Hakeri, s.166; Hatırnaz Erol, Gültezer: Özel Hastanelerin Hukuki Sorumluluğu ve Hasta Hakları, 2. Baskı, Ankara 2009, s.58-59).
 
 ## Yargıtay HGK 2021/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686500200)
 
 Davacı vekili 20.03.2009 tarihli dava dilekçesiyle; diş sağlığı problemi nedeniyle davalı diş hekimine başvuran müvekkiline 02.02.2009 tarihinde operasyon yapıldığını ancak davalının hatalı ve kötü müdahaleleri nedeniyle müvekilinin zarar gördüğünü, rahatsızlığının ise tedavi edilemediğini, davalının vekil sıfatıyla en hafif ihmal ve özensizliğinden dahi sorumlu olduğunu, iyileşme süresinin olağandışı uzaması ve çekilen ıstıraplar nedeniyle müvekkilinin maddi, manevi zarara uğradığını ileri sürerek 10.000TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslahla maddi tazminat talebini 1.965,39TL’ye yükseltmiştir.
 
@@ -108,6 +118,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sa
 
 ## Yargıtay HGK 2020/187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602261800)
+
 4\.
 
 …
@@ -125,6 +137,8 @@ Yukarıda (13) ve devamı bentlerinde açıklanan nedenlerle; davalılar ... ve 
 
 ## Yargıtay HGK 2011/430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77079800)
+
 Davalı Sosyal Güvenlik Kurumu vekili, faturaların dava dışı şirket tarafından ibrazı sonrasında sigortalı ile yapılan görüşmede cihazların henüz teslim edilmediğinin belirlendiğini, davacının teslim almadığı cihaz bedelinin ödenmesini talep edemeyeceğini belirterek davanın reddini savunmuştur.
 
 …
@@ -140,6 +154,8 @@ a)Hekime muayene ettirilmesi, hekimin göstereceği lüzum üzerine teşhis içi
 S O N U Ç : Davalı SGK vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı H.U.M.K.nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -160,6 +176,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231235900)
+
 Davalılar vekili; tıp bilimi ve mesleğin kurallarına uygun ve özenle hareket etmekle yükümlü olan hekimin hiçbir şekilde hastaya sağlığını garanti etmediğini, bu nedenle hekimin sorumlu tutulamayacağını, komplikasyon halinde hekime kusur izafe edilemeyeceğinden hekime ve dolayısıyla da hastaneye dava açılmasının mümkün olmadığını, müvekkili tarafından onam alınmasına gerek görülmediğini, davacının şikayetleri ile ilgili davalı hastaneye başvurduğunu ve tedaviye başlandığını, yapılan fiziki muayene o an için DVT'nin düşünülmediğini ve bu nedenle yazılı onam alınmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -177,6 +195,8 @@ Bu haliyle hükme esas alınan bilirkişi raporu kendi içerisinde çelişkilidi
 
 ## Yargıtay 3. HD 2026/3315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219075200)
+
 Davalılar vekilleri; yapılan tedavi ve uygulamaların doğru olduğunu, müvekkillerine atfedilecek bir kusur bulunmadığını savunarak davanın reddini istemişlerdir.
 
 …
@@ -193,6 +213,8 @@ Davacılar vekili; bilirkişi raporunda iddia ve itirazların karşılanmadığ�
 
 ## Yargıtay 3. HD 2026/2386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222823400)
+
 İlk Derece Mahkemesince Adli Tıp Kurumundan alanın raporlar hükme esas alınmak suretiyle davanın reddine karar verilmiş ise de davacı tarafından yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince, davacının bilirkişi raporuna yaptığı itirazları değerlendirilip tartışılmak üzere üniversite öğretim üyelerinden oluşturulacak, konusunda uzman akademik kariyere sahip yeni bilirkişi kurulundan denetimine elverişli bir rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerektiğinden bahisle mahkeme kararın kaldırılmasına ve yeniden yargılama yapılmak üzerine dosyanın mahkemesine gönderilmesine karar verilmiştir.
 
 …
@@ -205,6 +227,8 @@ bozmayı gerektirmiştir.
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222816000)
 
 Davacılar vekili, müvekkillerinin küçük kızı ...'in davalıların mesleki kusurları nedeniyle vefat ettiğini, ...
 
@@ -224,6 +248,8 @@ tedavi yöntemi konusunda aydınlatma külfetinin yerine getirilip getirilmediğ
 
 ## Yargıtay 3. HD 2026/2124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221357000)
+
 Davacı vekili; müvekkilinin, anal bölgesinde devam eden ağrı ve şişlik sebebiyle 18.11.2016 tarihinde davalı şirket tarafından işletilen ... Hastanesine gittiğini ve genel cerrahi uzmanı dava dışı hekime muayene olduğunu, 19.11.2016 tarihinde hastaneye yatışının yapıldığını, genel anestezi ile apse drenajı uygulandığını ve ertesi gün taburcu edildiğini, ağrı ve şişliğin geçmemesi üzerine 30.11.2016 tarihinde kontrole gitse de durumun operasyon sonrası normal olduğunun söylendiğini, ağrılarının azalmaması üzerine 05.12.2016 tarihinde ... Kadıköy Hastanesine gittiğini, burada müvekkilinin acil drene edilmesi gerektiğinin söylendiğini, 07.12.2016 tarihinde ...
 
 …
@@ -239,6 +265,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/1910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218925800)
 
 Davalı ...
 
@@ -257,6 +285,8 @@ Somut uyuşmazlıkta; davacıların murisi ...'ın, 10.04.2020 tarihinde nefes a
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218546900)
 
 Davacı vekili; müvekkilinin davalı şirketin işlettiği hastanede, diğer davalı doktor ... tarafından 10.09.2008 tarihinde bel fıtığı ameliyatı olarak 14.09.2008 tarihinde taburcu edildiğini, ameliyattan iki hafta sonra başlayan şiddetli ağrı sebebi ile davalı doktora başvurarak şiddetli ağrıları olduğunu, hareket edemediğini, yürüyemediğini, eğilip doğrulamadığını, yatakta dahi yardım olmadan sağa sola dönemediğini söylediğini, ancak yapılan tetkiklerde şikayetlerinin nedeninin bir türlü bulunamadığını ve yaklaşık 6 ay boyunca durumun böyle devam ettiğini, bu sırada davalı şirket hastanesinde görevli dava dışı ortopedi doktoru tarafından rahatsızlıklarından dolayı kalça eklemlerinde kireçlenme olabileceği düşüncesi ile her iki kalçasından iğneler yapıldığını, bu süreçten sonra ağrıların nedeni olarak enfeksiyon teşhisi konularak tedavisine başlandığını, uzun süren ilaç tedavisinden sonuç alınamayınca davalı doktor tarafından 2010 Nisan ayında dava dışı ...
 

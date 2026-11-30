@@ -35,6 +35,8 @@ Sekizinci Hukuk Dairesi ve Onikinci Hukuk Dairesi görüş yazılarında özetle
 
 ## Yargıtay HGK 2025/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
+
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1.
 
 …
@@ -47,6 +49,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; b
 Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -68,6 +72,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2025/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131846800)
+
 Davacı ... İl Özel İdaresi (İdare) vekili dava dilekçesinde; davalılarca Dicle Nehri kıyısından kaçak kum çıkarıldığının müvekkilince tespit edilmesi üzerine 5177 sayılı Kanunla değişik 3213 sayılı Maden Kanunu'nun (3213 sayılı Kanun) 12. maddesi ile 1(a) Grubu Madenleri İle İlgili Uygulama Yönetmeliğinin 18. maddesi gereğince davalı şirketler aleyhine idari para cezası düzenlendiğini, 05.05.2005 tarihli yazı ile ödenmesi istenen idari para cezasının süresinde ödenmemesi üzerine Diyarbakır 3.
 
 …
@@ -88,6 +94,8 @@ Kamu alacakları; 6183 sayılı Kanun'un 3. maddesinde Kanun'un 1 ve 2. maddesi 
 
 ## Yargıtay HGK 2023/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919423600)
+
 Davacı vekili; müvekkilinin davalı ...’ın vekili olarak Kemer Kadastro Mahkemesinin 1995/140 Esas (yeni esas 2006/6) sayılı dava dosyasını takip ettiğini, taraflar arasındaki 01.07.2003 tarihli avukatlık ücret sözleşmesine göre bu dosya için 500.000 USD vekâlet ücretinin 10.12.2006 tarihinde ödeneceğinin kararlaştırıldığını, müvekkilinin üzerine düşen edimi ifa ettiğini, on yıl boyunca davayı kesintisiz olarak takip ederek lehe sonuçlandırdığını ve kararın kesinleşerek infaz edilmesini müteakip vekillik görevini başarıyla tamamladığını, buna rağmen vekâlet ücretinin ödenmediğini, ücret alacağının tahsili için başlatılan icra takibinde davalının hem imzaya hem de borca haksız şekilde itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -107,6 +115,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2023/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909126000)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında “Askerî Hastane (GATA) Tıbbi Cihazlar Danışmanlık Hizmetleri Sözleşme No: GATA. CON.
 
 …
@@ -123,6 +133,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
+
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
 …
@@ -135,6 +147,8 @@ Somut olayda, davacı iddiaları; HMK 439/2-b bendinde düzenlenen hakem veya ha
 Somut olayda; Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama sonucu davanın kabulüne, HMK’nın 439/2-a maddesinde düzenlenen “Tahkim sözleşmesinin taraflarından birinin ehliyetsiz ya da tahkim sözleşmesinin geçersiz olduğu” ve 439/2-f maddesinde düzenlenen “Tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği” gerekçesiyle ... Ticaret Odası Hakem Heyetinin 2019/2 ve birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin 05.03.2021 tarihli kararının iptaline dair verilen karar davalı vekilinin temyizi üzerine …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -156,6 +170,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 
 ## Yargıtay HGK 2020/205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602260100)
+
 4\.
 
 …
@@ -175,6 +191,8 @@ Kazanın meydana geldiği ve davanın açıldığı tarihte yürürlükte buluna
 Asıl ve birleşen dosyada davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/1053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570946200)
 
 Davalı, diğer hissedarlarla birlikte takip miktarından müteselsilen sorumlu olan davacının, iş bu davayı açmakta hukuki yararının bulunmadığını savunarak, davanın reddini dilemiştir.
 
@@ -196,6 +214,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2018/1859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478959400)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, davanın kabulü ile itirazın iptaline, takibin kaldığı yerden devamına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -209,6 +229,8 @@ Davacı vekili, müvekkilinin davalı bankadan tüketici kredisi kullandığı s
 Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; itirazın iptali davalarının tüketici sorunları hakem heyetleri nezdinde karara bağlanmasının mümkün olup olmadığı noktasında toplanmaktadır.
 
 ## Yargıtay HGK 2016/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233345600)
 
 Dava, eser sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

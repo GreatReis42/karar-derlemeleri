@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878679700)
+
 İLK DERECE MAHKEMESİNİN KARARI: "...Davacının dava konusu çekte lehtar olduğu, davalının çekte son yetkili hamil olduğu, sebepten mücerret çekte arada cirantaların bulunduğu, imzanın davacı şirket yetkilisinden sadır olduğunu davalının bilemeyeceği, çek hakkındaki soruşturma dosyasının hala derdest olduğu, bu soruşturma dosyası kapsamında arada cirantaların olması nedeniyle davalı son hamilin geçerli ciro silsilesi ile çeki alması nedeniyle davacının kendisinden sonraki cirantaya ileri süreceği imza itirazını son hamil davalıya ileri süremeyeceği dikkate alındığında ceza soruşturma dosyasının sonucunun beklenilmesine gerek bulunmadığı kanaatine varılarak davalının ağır kusurlu ve kötü niyetli olduğu hususunda tanık dinlenmesi hususunda mahkememizce yapılan değerlendirmelerde son yetkili hamil davalı ile davacı arasında cirantaların bulunması nedeniyle davalının ağır kusurlu ve kötü niyetli olduğu hususunda tanıkların doğrudan bilgisi ve görgüsü olamayacağından dosya kapsamındaki belgelerden davalının ağır kusurlu ve kötü niyetli olduğu ispatlanamadığından davacının çekin iadesi davasının reddine karar vermek gerekmiştir.
 
 …
@@ -35,6 +37,8 @@ ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı 
 
 ## İstanbul BAM 16. HD 2023/547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877272800)
+
 İNCELEME ... Ordu Şubesine ait 20.12.2017 tarihli 42.300 TL bedelli çekte keşideci ...Şti, lehtar ..Şti,sırasıyla cirantalar ...şti, ..., ...Şti, ... olarak yazılı olup hamil tarafından Cizre İcra md nün ... Esas sayılı dosyasında kambiyo senedine dayalı haciz yolu ile takip başlatıldığı, takibe borçlu ...ştinin yetki itirazının İcra HM kabul edildiği görülmüştür. Davalı iddiasına ilişkin protokol ve çek suretlerini sunmuştur. Yeni verildiği iddia edilen çekler incelendiğinde; keşidecinin davacı lehtarın davalı olduğu he riki çekin 42.300TL bedelli olduğu, birinci çekin 20.12.2017 tarihli 2.çekin 20.01.2018 tarihli olduğu, davalı vekilinin cari hesap özetini sunduğu, 27.11.2017 Tarihinde ... şirketinden gelen 42.300TL havale kaydının ve 30.11.2017 tarihinde 42.300TL bedelli 2 adet çek kaydının olduğu görülmüştür. Protokoldeki imza davacı tarafça inkar edilmemiştir.
 Protokol incelendiğinde; dava konusu çekin de bulunduğu 42.300TL bedelli 3 adet çekin kargoda çalındığı/kaybolduğu belirtilerek hukuki sürece ilişkin düzenleme yapıldığının belirtildiği, davalı lehtar İnci ..şti nin çek iptal davası açması için masrafların davacı ... tarafından karşılanacağı, ödemeden men yasağı için teminatın keşideci tarafından lehtar hesabına yatırılıp mahkeme kararı kesinleşince keşideci hesabına iade edileceği, ilgili çeklerden kaynaklı oluşabilecek tüm zarar ziyanın ... firmasına ait olacağının düzenlendiği görülmektedir.
 SMM bilirkişi ... tarafından düzenlenen raporda davalının 2017 yılı ticari defter kayıtlarında davacıdan 60.677,35 TL alacaklı olduğu ve dava konusu 20.12.2017 vadeli çekin 30.11.2017 tarih ... yevmiye numarası ile ticari defterine işlendiği ve davacının cari hesabından alacak olarak düşüldüğü, davacının sunduğu defteri kebir kayıtlarından davalının vermiş olduğu 3 adet her biri 42.300,00 TL çek ticari defterlerine işlendiği ve davalının hesabına borç kaydı işlendiği, davalı ile davacının ticari defter bakiyelerinde 60.677,35 TL (-) 11.677,36 TL - 48.999,99 TL fark olduğu bunun da davacının defterine işlenen ancak davalının defterine işlenmeyen 49.000,00Tl çekten kaynaklandığı beliritlmiştir. İstanbul Anadolu CBS 2018/148675 sor sayılı dosyasının derdest olduğunun mahkemeye bildirildiği, müştekinin ... ve ... Sağlık Hizmetleri olduğu, atılı suçun özel belgede sahtecilik olduğu, şikayet konusunun 42.300TL bedelli ... seri nolu çek olduğu, yetksiizlik kararı ile kaydının yapıldığı anlaşılmıştır.
@@ -45,6 +49,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 13. HD 2023/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876298200)
+
 B)... İŞLEM ... A.Ş. İtiraz eden borçlu vekili itiraz dilekçesinde; itiraz nedeni olarak farklı hususlara dayanmıştır. Öncelikle belirtmek gerekir ki, ihtiyati haciz talebine konu çek hakkında ödeme yasağı kararı verilmesinin alacaklı / ihtiyati haciz talep eden açısından ihtiyati haciz kararı istenilmesine engel değildir. Bu hususta, ne TTK ne de İİK' da engel bir yasağı hükmü bulunmamaktadır. İhtiyati haciz talep eden alacaklı için çekle ilgili yükümlülük, kanuni ibraz süreleri içinde muhatap bankaya ibraz ederek çek bedelinin tahsili sağlamaktır. Çekle ilgili iptal davası açılması ve bu kapsamda verilen ödeme yasağı tedbir kararı çekin ödenmesine engel olsa da; çek hamili alacaklının mahkemeden ihtiyati haciz kararı istemine engel değildir. Hem açıklanan hususlar hem de mevcut itiraz nedeninin ihtiyati hacze itiraz sebebi olmaması sebebiyle itiraz kabul edilmemiştir. Öte yandan; ihtiyati haciz talebine konu çekin çalıntı çek olması, davalının kötü niyetli hamil olması ve taraflar arasında borç ilişkisinin bulunmadığına yönelik itiraz nedenleri, tıpkı az önce açıklandığı üzere İİK 265.maddesinde düzenlenen ihtiyati hacze itiraz sebeplerinden değildir.
 Elbette, mevcut iddialara dayanılarak alacaklı hamile karşı genel mahkemelerde menfi tespit davası açılması mümkündür, ancak anılan Yasa hükmünde ihtiyati hacze itiraz sebepleri sınırlı olarak sayıldığından bu yöndeki itirazlar da itiraz sebebi olarak gösterilmediğinden ayrı ayrı tüm itirazlarının reddine karar verilmiştir.
 
@@ -53,6 +59,8 @@ Elbette, mevcut iddialara dayanılarak alacaklı hamile karşı genel mahkemeler
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Muterizlerin istinaf başvurularının 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882134600)
 
 Davacı vekili; müvekkilinin dava dışı ... Şti ile arasındaki ticari ilişki nedeniyle ödeme için verilen Keşidecisi ... olan 31/09/2018 tarihi 10.000 TL bedelli, ... Şubesindeki hesaptan sadır çek ile keşideci ...
 
@@ -65,6 +73,8 @@ Mahkemece; davacı tarafından, hamili olduğu çekin iadesi istemiyle, son hami
 Dava, takibe konu çeklerdeki davacı hamilin cirosu ile zayi olan çeklere daha sonra hamil olan davalıların usulüne uygun ciro yoluyla hamil olmadığı davacının davalılara borçlu olmadığının tespiti istemine ilişkindir.
 
 ## Ankara BAM 22. HD 2023/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885750900)
 
 Davalı cevap dilekçesi sunmamıştır.
 
@@ -82,9 +92,13 @@ Dava konusu kambiyo senetlerine mahsus haciz yolu ile icra takibine konu edilen 
 
 ## İstanbul BAM 44. HD 2023/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883033900)
+
 MUHALEFET ŞERHİ: Her ne kadar lehdar davacı tarafından dava konusu çeklerin çalındığı ve çeklerde kendisine atfen atılı imzaların kendisine ait olmadığı gerekçesiyle, çekleri ciro silsilesi yoluyla dava dışı ... TİC. LTD. ŞTİ.'nden faktoring sözleşmesi uyarınca devralan davalıya karşı çeklerin istirdatı talep edilmiş ise de; BDDK'nın, 04.02.2015 tarihli resmi gazetede yayımlanan, ''Faktoring İşlemlerinde Uygulanacak Usûl ve Esaslar Hakkındaki Yönetmeliğin, ''istihbarat çalışması'' başlıklı 5. maddesinde, faktoring şirketinin araştırma yükümlülüğü sınırlı şekilde düzenlenmiş olup, şirketin kambiyo senetlerini ilgili bankalardan sorma yükümlülüğünün bulunduğuna dair bir düzenleme yer almadığı, somut olayda şirketin yönetmelikte belirtilen yükümlülükleri yerine getirdiğinin sabit olduğu, ayrıca dosyaya yansıyan delil durumuna göre, TTK'nın 790. ve 792. maddeleri kapsamında davalının çeki iktisabında kötüniyetli veya ağır kusurlu olduğunun ispatlanamadığı, belirtilen hususlar dikkate alınarak, davanın esastan reddine dair İlk Derece Mahkemesi kararında bir isabetsizlik bulunmadığı kanaatinde olduğumdan, sayın çoğunluğun görüşüne katılmıyorum.
 
 ## İstanbul BAM 12. HD 2023/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872469400)
 
 GEREKÇE: Talep, icra takibi nedeniyle açılan menfi tespit davasında icra veznesindeki paranın alacaklıya ödenmemesi yönünde verilen ihtiyati tedbir kararına itiraza ilişkindir.İİK 72/3 maddesi “İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini istiyebilir.” şeklinde düzenlenmiştir. İİK 72.maddesi uyarınca talep edilen ihtiyati tedbir istemleri değerlendirilirken HMK 389 vd. maddelerinin de dikkate alınması gerekir. HMK 390/3 maddesi “Tedbir talep eden taraf, ...tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır. “hükmünü haizdir.
 Somut olayda, icra takibinden sonra açılan menfi tespit davasında, icra veznesine girecek paranın alacaklıya ödenmemesi talep edildiği, davacı tarafından çekin çalındığına ve çekte sahtecilik yapıldığına ilişkin şikayette bulunarak soruşturma başlatıldığı, mahkemece, yapılan incelemede İstanbul C.Başsavcılığının 2022/102316 soruşturma sayılı dosyasının celbine karar verildiği, çekin çalınmasına ilişkin şikayet nedeniyle soruşturmanın halen devam ettiği, icra veznesindeki paranın alacaklıya verilmemesine yönelik tedbir bakımından bu aşamada yaklaşık ispat şartının gerçekleştiği anlaşıldığından mahkemece davalının ihtiyati tedbir kararına karşı itirazının reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Açıklanan nedenlerle, ihtiyati tedbire itiraz eden davalı vekilinin istinaf sebepleri yerinde görülmediğinden istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -92,6 +106,8 @@ Somut olayda, icra takibinden sonra açılan menfi tespit davasında, icra vezne
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861879300)
 
 İLK DERECE MAHKEMESİNİN KARARI: "....Davacının Davasının KISMEN KABULÜ İLE, 24.200,00TL nin 04/07/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte, davalıdan istirdatı ile, davacıya verilmesine, Davacının İstanbul ... İcra müdürlüğü' nün ...
 
@@ -107,6 +123,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekil
 
 ## Sakarya BAM 7. HD 2023/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875106100)
+
 İlk derece mahkemesince; "... davacılar tarafından açılan davanın reddine, asli müdahil tarafından açılan davanın reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -121,6 +139,8 @@ Asliye Ticaret Mahkemesinde 2018/1147 Esas sayılı davayı ikame ettikleri, aç
 
 ## İstanbul BAM 16. HD 2023/125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859806100)
+
 DELİLLER: \*Bakırköy 7.ATM'nin 2015/57 Esas sayılı dosyasnda; dosya davacısı tarafından 22/01/2015 tarihinde açılan çek iptali davası olduğu, 09/09/2015 tarihinde dava konusu bir kısım çekler yönünden davanın kabulüne, mahkemede davaya konu edilen çek yönüden ise çekin ibraz edildiği anlaşılmakla bu çek yönünden konusuz kalan dava hakkında karar verilmesine yer olmadığına, bu çek yönünden ödeme yasağının devamına ve iyiniyetli 3.şahısların hak ve menfaatlerinin saklı tutulmasına karar verildiği anlaşılmıştır. \*Küçükçekmece C.Başsavcılığının 2015/3507 Soruştuma sayılı dosyasında; şikayetçinin ... ve ... San.ve Tic.Ltd.Şti., şüphelilerin ... ve diğer şüpheliler, suçun nitelikli hırsızlık, gece vakti hırsızlık, mala zarar verme, suç tarihinin 16/01/2015 olduğu, davaya konu edilen çekin hırsızlık suretiyle çalınması nedeniyle şikayette bulunulduğu anlaşılmıştır. \*İstanbul 16.İcra Hukuk Mahkemesinin 2015/920 esas sayılı dosyasında; davacının ...San.ve Tic.Ltd.Şti., davalının ...
 A.Ş., davanın 31/07/2015 tarihinde açılan İstanbul ...İcra Müdürlüğünün ... esas sayılı dosyasında takibe ilişkin ödeme emrine konu çekteki imzaya itiraz davası olduğu, 21/02/2017 tarihinde davacı yanın imzaya itirazının kabulü ile takibin davacı şirket yönünden durdurulmasına karar verildiği anlaşılmıştır. \*İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında; alacaklının ... A.Ş., borçluların ... San.ve Tic.Ltd.Şti., ..., ... Yapı Malz.... ve ... san.ve Tic.Ltd.Şti., takip tarihinin 28/07/2015 olduğu, 12.000 TL asıl alacak olmak üzere toplam 13.278 TL üzerinden takip başlatılmış, davacı tarafından 07/01/2016 tarihinde dosyaya 16.349,02 TL ödeme yapıldığı anlaşılmıştır.
 
@@ -129,6 +149,8 @@ A.Ş., davanın 31/07/2015 tarihinde açılan İstanbul ...İcra Müdürlüğün
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 10.Asliye Ticaret Mahkemesi'nin 06/05/2019 tarih, 2015/821 E. - 2019/339 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2023/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854144100)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; "... davacı şirket yetkilisinin ve davacı şirket yetkilisi adına çek keşide etmeye yetkili kişilerin isimlerinin ve imza sirkülerinin dosya arasına alındığı, şirketin yetkili temsilcilerinin ..., ... ve ... olduğu, bu şahısların şirketi münferiden temsil ettikleri, imza örneklerinin alındığı ve imza incelemesine örnek imzalarının celp edildiği ve imza incelemesi sonucunda söz konusu çekteki imzaların kendilerine ait olmadığı anlaşıldığından grafolog Bilirkişi Raporuna itibar edilerek davacının davasının kabulü ile davacının dava konusu ...
 
@@ -143,6 +165,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı ... ve ... A.Ş vekillerinin
 
 ## İstanbul BAM 16. HD 2022/2052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837953300)
+
 GEREKÇE: Dava, icra takibinden sonra açılan menfi tespit istemine ilişkindir. İlk derece mahkemesi tarafından, "...davacının senetteki imzayı inkar ettiği ve takibin durdurumasını talep ettiği, HMK’nun 209/1 hükmüne göre adi senetteki imzanın inkarı halinde bu konuda karar verilinceye kadar o senedin herhangi bir işleme esas alınamayacağı belirtildiğinden, her ne kadar İİK'nın 72. Maddesi özel hüküm kapsamında olsa da 6100 Sayılı HMK genel kanun olsa da sonraki kanun olduğu, senetteki imzanın inkar edilmiş olması ve dosyadaki deliller gözetildiğinde takibin durdurulması talebinin kabulüne" karar verilmiş; ihtiyati tedbir kararına davalı vekili tarafından yapılan itiraz mahkemece aynı gerekçelerle reddedilmiştir. Karar davalı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İİK m72/3 maddesinde; "İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez.
 Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." hükmü düzenlenmiştir. Davacı tarafça somut olayda HMK'nun 209.maddesi uyarınca karar verilmesi gerektiği ileri sürülmüş ve mahkemece bu madde uyarınca takibin durdurulması yönünde ihtiyati tedbir kararı verilmiş ise de; bononun sahteliğinin iddia edilmesi HMK'nun 209. maddesi uyarınca takibin durdurulması sonucunu doğurmaz. Somut olay ve dosya kapsamına göre, HMK.209 maddesi gereğince tedbir kararı verilmesini gerektirecek herhangi bir imza incelemesi içeren bilirkişi raporu bulunmadığı gibi ceza soruşturması ya da bir ceza davasının da bulunmadığı, mevcut delil durumu gözetildiğinde ilk derece mahkemesinin ihtiyati tedbir talebinin reddine karar verilmesi gerekirken kabulüne karar verilmesi hatalı olduğundan davalı vekilinin isteminin kabulüne karar verilmiştir.
 
@@ -151,6 +175,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 …
 
 ## İstanbul BAM 16. HD 2022/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843406300)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 11. Asliye Ticaret Mahkemesi 19/10/2020 tarihli, 2015/489E.-2020/590K.
 
@@ -164,6 +190,8 @@ Sayılı dosyasında aralarında dava konusu çeklerin de bulunduğu bir kısım
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/1953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832225100)
 
 İLK DERECE MAHKEMESİNİN KARARI: "...Davalı vekilinin savunması ile dava konusu çek üzerindeki keşideci imzasının davacı şirket yetkilisine ait olmadığı ihtilaf konusu olmaktan çıktığından Mahkememizce çek üzerinde imza incelemesi yaptırılmamıştır. Davacı şirket tarafından bir kısım işlerin yapılması için ...'a vekaletname verdiği anlaşılmış ve söz konusu vekaletname dosya arasına alınmıştır.
 

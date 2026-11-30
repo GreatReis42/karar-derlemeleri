@@ -32,6 +32,8 @@ Davacı tarafın sair istinaf sebeplerine gelince; .....maddesi anlamında takip
 
 ## İstanbul BAM 14. HD 2024/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020402900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "Dava hukuki niteliği itibariyle, alacağın devri sözleşmesine dayalı başlatılan icra takibine vaki itirazın iptali davasıdır. Davanın açıldığı tarihte yürürlükte bulunan usul hükümleri doğrultusunda yazılı yargılama usulüne tabi olarak oluşturulan tensibe istinaden yargılamaya başlanmış yöntemine uygun ön inceleme duruşması açılarak öncelikle dava şartları ve ilk itirazlar incelenmiş, hukuki ihtilaf noktaları belirlenmek suretiyle tahkikat aşamasında deliller toplanmış, bilirkişi raporu alınmış, yargılama sırasında 7251 sayılı yasanın 58.
 
 …
@@ -44,6 +46,8 @@ Davacının temlik sözleşmesine ve takibe konu alacağı İİK'nın 67/2 madde
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 31. HD 2024/415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016780600)
 
 Davacı vekili; davacının davalı tarafa reklam hizmeti verdiğini, verilen hizmet nedeniyle fatura kesildiğini, davalının fatura konusu borcu ödememesi sebebiyle Ankara 16. İcra Müdürlüğünün 2021/12411 Esas sayılı dosyası ile icra takibi yapıldığını, davalı tarafından takibe itiraz edilerek, takibin durduğunu ileri sürerek, yapılan itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
 
@@ -89,6 +93,8 @@ Antalya 1. Asliye Ticaret Mahkemesi'nin 23/05/2021 tarih ve ... Esas - ... Karar
 
 ## İstanbul BAM 3. HD 2023/3836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977965200)
+
 Mahkememizce ön inceleme duruşmasında 1 nolu ara karar ile taraflara eksik delillerini bildirmeleri ve sunmaları hususunda kesin süre verilmiş aksi taktirde bu delillere dayanılmış olmaktan vazgeçilmiş sayılacağı hususu davacı vekilinin yüzüne karşı ihtar edilmiştir. Safahatta bilirkişinin eksik belgeler nedeni ile hesaplama yapamaması nedeni ile davacı vekiline 09.09.2020 tarihli celsede keza 09.12.2020 tarihli celsede hesaplama yapılabilmesi için alacağının dayanağı belgeleri sunması hususunda süre verilmiştir. Eksik belgeler nedeni ile raporun bir türlü tanzim edilememesi nedeni ile davacı vekiline 19.01.2022 tarihli celsede alacağın dayanağını gösterir yazılı belgeleri ibraz etmek üzere kesin süre verilmiş, sonuçları ihtar edilmiş, bu ihtaratlı duruşma zaptı davacı vekiline 24.01.2022 tarihinde tebliğ edilmiştir. Esasen ön inceleme duruşması tamamlandıktan sonra tahkikat aşamasında delil ibrazı da mümkün değildir. Davacının ibraz ettiği faturalarda ilk endeks/son endeks bilgileri olmadığından ve alacağın hesaplanmasına yarar bilirkişi raporunda değinilen bilgiler, somut veriler olmadığından davacı alacağı hesaplanamamıştır. 6100 sayılı HMK'nın ispat yükü başlıklı 190.
 Maddesi "ispat yükü kanunda özel bir düzenleme bulunmadıkça iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. " hükmüne haizdir. Davacı yan davacının enerji tüketim bedeli borcu olduğunu ispat külfeti altında olup bu yükümlülüğünü yerine getirememiştir. Her ne kadar karar celsesinde aslında davalıdan talep ettikleri bedelin dağıtım ve iletim bedeli olduğu ifade edilmiş ise de icra takibine enerji tüketim bedeli için başlanmıştır. İcra takibinde de borcun nedeni olarak enerji tüketim bedeli gösterilmiştir. Davacı yanca dava ispat edilememiştir.Bu nedenle davanın reddine karar verilmiştir. Keza aynı taraflar arasında mahkememizde görülmüş olan 2018/368 E, 2018/373 E. Sayılı dosyalarda da davalar red edilmiştir. Bunlardan 2018/368 E. Sayılı dosya istinaf edilmeksizin kesinleşmiş diğer dosya ise istinaf edilmiştir.
 
@@ -98,6 +104,8 @@ olup, bu doğrultuda söz konusu tutarın sebepsiz zenginleşme kapsamında müv
 
 ## İstanbul BAM 3. HD 2023/2802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938925100)
+
 Yerel mahkemece dairemizin kaldırma kararında işaret olunan hususlar doğrultusunda, davacının ticari defterleri inceleme dışında bırakılmış, davalının ticari defter ve kayıtları ile dosya içeriğine göre bilirkişi incelemesi yapılmış, neticede davacının tahsili gereken alacağının 60.257,21 TL asıl alacak + 824,34 TL takip öncesi işlemiş (avans ) faizinden ibaret 61.081,55 TL olduğu tespit edilmiştir. Bilirkişi raporu dosya içeriğine uygun hükme ve denetime elverişlidir. Dosya içeriğinde sayacın arızalı olduğuna dair tutanak,inceleme raporu vs bilgi belge bulunmamaktadır.Kötü niyet tazminatı yönünden;Yasa hükmü uyarınca itirazın iptali davası; alacaklının, icra takibine karşı borçlunun yaptığı itirazın iptali ile İİK’nın 66. maddesine göre itiraz üzerine duran takibin devamını sağlamayı amaçladığı bir eda davası olup, itirazın tebliğinden itibaren bir yıllık süresinde açılan davada borçlunun itirazında haksızlığının belirlenmesi ve alacağın likit olması hâlinde, istem varsa borçlu aleyhine icra inkâr tazminatına da hükme- dilebilir (Kuru,Baki:İcra ve İflas Hukuku, 2006, s. 219, 223).
 İcra ve İflas Kanunu’nun 67. maddesinin 2. fıkrası uyarınca alacaklının kötü niyet tazminatına mahkûm edilebilmesi için takibin haksız ve kötü niyetle yapılmış olması gerekir.Hemen belirtilmelidir ki, alacaklının icra takibini kötü niyetli olarak yaptığı hususu, borçlu tarafından kanıtlanmalıdır. Öğretide ve Yargıtay'ın yerleşik uygulamalarına göre, alacağının bulunmadığını bildiği veya bilmesi gereken bir durumda olduğu hâlde, icra takibine girişen alacaklının kötüniyetli olduğu kabul edilmektedir.Anılan yasa hükmünde düzenlenen ve ‘kötü niyet tazminatı’ olarak adlandırılan tazminat, yukarıdaki açıklamalar çerçevesinde takibe girişmekte kötü niyetli bulunduğu borçlu tarafından açıkça kanıt- lanmış olan ya da öyle olduğu ayrıca kanıtlanmasına gerek bulunmaksızın dosya kapsamından açıkça anlaşılabilen alacaklıya yönelik bir yaptırım niteliğindedir.
 
@@ -105,6 +113,8 @@ Hemen belirtilmelidir ki, alacağının varlığına maddi hukuk kuralları çer
 Burada takibin haksız olması tek başına yetmemekte, ayrıca kötü niyetli olması da gerekmekte olup, ispat yükü; takibin kötü niyetli olduğunu iddia eden davalı (borçlu)’nun üzerindedir.Somut olayda, davacı tarafın maddi hukuk kurallarına göre alacaklı olduğuna inanarak takibe giriştiği anlaşılmış olup takipte kötü niyetli olduğuna dair bilgi ve belge bulunmadığından red olunan kısım ile ilgili olarak kötü niyet tazminatının şartları oluşmamıştır.
 
 ## İstanbul BAM 14. HD 2023/2054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984901200)
 
 Alacaklardan biri çekişmeli olsa bile takas ileri sürülebilir ." düzenlemesi ile takas beyanının ne şekilde ileri sürülebileceği düzenlenmiştir. Takasın ne şekilde hüküm ifade edeceği ise 143. maddede düzenlenmiştir. Buna göre, takas, borçlunun takas iradesini alacaklıya bildirmesiyle gerçekleşir. Bu durumda her iki borç, takas edilebilecekleri anda daha az olan borç tutarınca sona erer. Yani takas beyanı, tıpkı ifa gibi borcu sona erdiren bir hukuki işlemidir. TBK'nın 139. maddesinde, alacaklardan biri çekişmeli olsa bile takas ileri sürülebileceği açıkça düzenlenmiş olduğundan, takasa konu alacak hakkında dava açılmış olması takas hakkının kullanılmasına engel olmayacaktır. Bu konuda birleşen davada davalı vekili tarafından sunulan dilekçelerde emsal Yargıtay kararlarına da yer verilmiştir. Bu açık yasal düzenlemeye karşın ilk derece mahkemesince alacağın dava konusu edildiği gerekçesiyle takas hakkının kullanılamayacağına ilişkin gerekçesi hukuka aykırı olmuştur. Somut olayda asıl dava 03.11.2017 tarihinde açılmıştır. Birleşen davada itirazın iptaline konu icra takibi ise bu tarihten sonra 03.05.2018 tarihinde başlatılmıştır.
 Borçlu (asıl davada davacı) tarafından bu takibe karşı verilen itiraz dilekçesinde, borcun tümüne ve ferilerine esas bakımından itiraz edilmiş; ayrıca terditli olarak da takas beyanı ileri sürülmüş ve asıl davaya konu alacaklarının takibe konu alacağa yeter kısmını takas ettiklerini belirtmiştir. Takibe konu edilen alacak iddiasına karşı, borçlunun kendi alacağını takas etmesine hukuki engel bulunmadığından, buradaki takas beyanı, TBK'nın 139. maddesi anlamında geçerli bir takas beyanıdır ve aynı Kanun'un 143. maddesindeki sonucu kendiliğinden doğurur.
@@ -119,6 +129,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarın
 
 ## İstanbul BAM 14. HD 2023/2046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979264100)
+
 Somut olayda, TBK hükümleri kapsamında, davalı kefilin takibe konu edilen kredi sözleşmesinde kefil olarak imzasının bulunmadığı dikkate alınarak bu savunması doğrultusunda ek bilirkişi raporunda belirtildiği üzere adı geçen davalının takip konusu borçtan sorumlu olmadığının göz önünde bulundurularak davalı ... hakkında açılan davanın tümden reddine karar verilmesi gerekirken somut olaya uygun düşmeyen gerekçelerle sorumluluğunun kabulü yerinde olmamıştır. Bu nedenle, davanın açıldığı tarih itibariyle davacının, davalı ... aleyhine açtığı davada haklı olduğundan söz edilemeyeceğinden, HMK'nın 331/1.maddesi uyarınca yargılama giderlerinden ve bu kapsamda vekalet ücretinden davacının sorumlu tutulması ggrekmiştir. Davalı ayrıca kötü niyet tazminat talebinde bulunmuştur. İİK'nın 67. maddesi gereğince, davacı alacaklı aleyhine tazminata karar verilebilmesi için davacının takibinde haksız olması ile birlikte kötü niyetli olması da gerekmektedir. Talebin niteliği dikkate alındığında, davacının kötü niyetli olduğuna dair bir olgu mevcut değildir. Bu nedenle davalının kötü niyet tazminat talebinin yerinde olmadığı sonucuna ulaşılmıştır.
 Açıklanan tüm nedenlerle, karar ve istinaf tarihinden sonra, dava konusu icra takip alacağı kefil ... tarafından ödenerek buna ilişkin 18.07.2023 tarihli reddiyat makbuzu ibraz edildiğinden, davalılardan ... vekili ve davacı banka vekilinin buna dair beyan ve talepleri de dikkate alınarak, istinaf yoluna başvuran davalı ... hakkındaki davanın konusuz kalmasından dolayı esas hakkında karar verilmesine yer olmadığı şeklinde hüküm tesisi gerekmiştir. Ancak davalılardan istinaf kanun yoluna başvuran ... yönünden başlatılan takip ve eldeki dava tarihi itibariyle davacının davasında haksız olduğu kanaatine varıldığından, HMK'nın 331/1. maddesi kapsamında yargılama giderlerinden davacı sorumlu tutulmuştur.
 
@@ -127,6 +139,8 @@ Açıklanan tüm nedenlerle, karar ve istinaf tarihinden sonra, dava konusu icra
 HÜKÜM: Yukarıda açıklanan gerekçelerle; A- Haklarındaki hükme karşı istinaf kanun yoluna başvurmayan davalılar ..., ... ve ... hakkında ilk derece mahkemesince verilen hüküm kesinleşmiş olduğundan bu davalılar hakkında yeniden hüküm verilmesine yer olmadığına, B-HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davalı ... vekilinin istinaf başvurusunun kısmen kabulüne, ilk derece mahkemesinin istinafa konu kararının sadece davalı ... yönünden kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974104800)
 
 Dava, davalılar tarafından taşınan emtiada oluşan zararı tazmin eden davacı sigorta şirketinin rücuen tazminat istemiyle yapılan ilamsız icra takibine yönelik itirazın iptali istemine ilişkindir.
 
@@ -143,6 +157,8 @@ Bu nedenle davalı, davacının icra takibini yaparken veya dava açarken kötü
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının ayrı ayrı 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972272400)
 
 Takibe sıkı sıkıya bağlı olan itirazın iptali davasında, mahkemece, tarafların iddia, savunma ve delillerinin yalnızca takibe konu belgeler çerçevesinde değerlendirilip incelenerek varılacak uygun sonuç dairesinde bir karar verilmesinin gerektiği, aksi yönde yapılacak araştırmanın ise itirazın iptali davasının niteliği ile bağdaşmayacağı açıktır.Somut olayda takip dayanağı, davacı tarafından davalının donatanı olduğu ... isimli gemiye verilen bakım onarım hizmeti için düzenlenen 550.000 USD bedelli fatura bedelinden kalan bakiye alacak ve ödeme garanti protokolü olarak belirtilmiştir.İlk derece mahkemesinin kabulüne göre ve gerekçesinde de belirttiği üzere, taraflar arasında davalının donatanı olduğu gemiye bakım ve onarım hizmeti verilmesine ilişkin anlaşma yapıldığı, verilen bu hizmet sonucu düzenlenen 550.000 USD bedelli faturanın ödenmesi konusunda borç ödeme garanti protokolü düzenlendiği, protokolde söz konusu borcun ödeme vadelerinin gösterildiği, borç ödeme protokolüne uygun şekilde davalı tarafından keşide edilmiş 480.000 USD bedelli çeşitli keşide tarihli 12 adet çekin davacıya verildiği, verilen bu çeklerin bir kısmının ödendiği, bir kısmının ise keşide tarihlerinde
 bankada karşılığının çıkmadığı bunun üzerine, ödenmeyen çeklerin davalıya iade edildiği, bundan sonra tarafların anlaşmaları ile davalının yeni keşide tarihli toplam bedeli 390.000 USD olan 18 adet çek verdiği, davalı tarafından sonradan verilen çeklerin keşide tarihlerinin ödeme garanti protokolünde belirlenen vadelerden farklı olması ve davacının 08/09/2011 tarihli ihtarnamesi gözetildiğinde borç ödeme garanti protokolünde belirlenen vadelerin davacı tarafından tecil edildiği anlaşıldığından, tecil edilen borçtan dolayı takip tarihi itibarıyla alacak muaccel olmadığından davacının alacağın tahsilini talep hakkı bulunmamaktadır.Davaya konu takibin dayanağı fatura ve borç ödeme garanti protokolü olup, tarafların anlaşması sonucu söz konusu fatura borcundan bakiye kalan miktarın davalı tarafından verilen ileri keşide tarihli çeklerle ödendiği anlaşıldığından, davacının önceki borç ödeme garanti protokolüne dayanarak takip yapması mümkün değildir.
@@ -164,6 +180,8 @@ Esas sayılı dosyalarında ise davalı ................. hakkında ipoteğin pa
 yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2023/1580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951568400)
 
 Bu nedenle, işlemiş faiz yönünden harcı yatırılarak açılmış usulüne uygun bir itirazın iptali davası bulunmadığından mahkemece, takipteki 24.356,03 TL işlemiş faize yönelik de itirazın iptali davası açılmış gibi bu miktarın da reddi ile bu miktar üzerinden davacı aleyhine kötü niyet tazminatına hükmedilmesi HMK'nın 26.maddesindeki taleple bağlılık ilkesine aykırı olmuştur.
 Bu durumda mahkemece, dava konusu edilen 30.393.000,00 TL yönünden davanın kabulü ile davacı lehine icra inkar tazminatına karar verilmesi ile yetinilmesi gerekirken, yazılı şekilde karar verilmesi hatalı olduğundan ilk derece mahkemesi kararının Dairemizce resen kaldırılması ile mahkeme kararının gerekçesi ve hükmü düzeltilerek yeniden esas hakkında hüküm kurulması gerekmiştir.Açıklanan bu gerekçelerle, davacı ve davalı vekillerinin istinaf başvuruları yerinde görülmemekle birlikte, HMK'nın 33., 355 ve 353/1.b.2 maddeleri uyarınca ilk derece mahkemesinin istinafa konu kararının resen düzeltilmek üzere kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına ve neticede davalının 30.393.000,00 TL asıl alacağa yönelik itirazı haksız olduğundan itirazın iptali talebinin taleple bağlı kalınarak asıl alacak yönünden kabulüne, işlemiş faiz talebi yönünden usulüne uygun açılmış bir dava bulunmadığından bu yönden itirazın iptali talebi hakkında karar verilmesine yer olmadığına dair aşağıdaki hüküm verilmiştir.

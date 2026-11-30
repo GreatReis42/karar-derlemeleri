@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182857700)
+
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın, dava şartı olan mecburi arabuluculuk sürecine başvurup sonuçlandırmadan bu davayı açmış olduğunu, her ne kadar menfi tespit davası için arabuluculuk sürecine başvurulmasının dava şartı olmadığı düzenlenmişse de burada davacı tarafın, davalı müvekkilinden 401.413,70-TL nin %20 si oranında tazminat talep ettiğinden artık arabuluculuğa başvurmanın zorunlu hale geldiğini, bu sebeple davacı tarafın dava şartı olarak arabuluculuk sürecine başvurmadığı için davasının dava şartı yokluğundan reddi gerektiğini, davalı müvekkilinin davacıdan olan kambiyo alacağına ilişkin olarak Bakırköy 9.
 
 …
@@ -56,6 +58,8 @@ Genel olarak ispat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia ed
 
 ## İstanbul BAM 15. HD 2025/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183542800)
+
 İnşaat Şirketi arasındaki sözleşmenin kurulmasına aracılık edildikten sonra davalıya verildiği, davalının da bunun karşılığında sözleşme kapsamında edimini yerine getirdikten sonra ihbar olunana karşı oluşacak alacağının çek bedelleri kadar olan kısmının davacıya ödenmesi yönünde ihbar olunana virman talimatı yazdığı, ihbar olunan şirketin sözleşmeyi fesih etmesi üzerine; davalının ihbar olunan ... İnşaat Şirketine karşı herhangi bir alacağının oluşmaması sonucunda; davacıların davalıya verdikleri çeklerin bedelsiz kaldığı, fakat dava konusu çeklerde davacı ... keşideci olup, lehdar olan diğer davacı ...Ş.'ye dava konusu çekleri ciro ettikten sonra lehdarında davalıya ciro ettiği, virman talimatının da ... tarafından ihbar olunana gönderilmiş olduğu nazara alındığında keşideci ile davalı arasında yukarıda belirtilen ilişkinin mevcut olmadığı anlaşılmakla, keşideci ... yönünden dava açmakta hukuki yararı bulunmaması nedeniyle davanın reddine karar verildiği, diğer davacı yönünden dava konusu çeklerin bedelsiz kalması nedeniyle davalıya borçlu olmadığının tespitine karar verildiği, Birleşen Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2016/1092 esas sayılı dosyasında;
 10/12/2016 tarihli 7571 çek numaralı 31.500 TL bedelli çekin keşidecisinin davacı ..., lehdar cirantanın ..., ilk cirantanın davalı ..., sonraki cirantanın ... ve son hamilin ... olduğu, Birleşen İstanbul 15. Asliye Ticaret Mahkemesi'nin 2017/58 esas sayılı dosyasında dava konusu 10/12/2016 tarihli ... çek numaralı 31.500 TL bedelli çekin keşidecisinin ..., lehdar cirantanın ..., ilk cirantanın davalı ..., sonraki cirantanın ... ve son hamilin ... olduğu, söz konusu çekin ... tarafından icra takibine konu edildiği, birleşen davalarda davalı ...'a karşı borçlu olunmadığının tespiti ve çek bedellerinin icra baskısı altında ödenmesi halinde çek bedellerinin istirdatı istemiyle dava açıldığı, 6102 sayılı TTK.'nın 790. Maddesindeki “ Cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır”. yine TTK.'nın 792.
 
@@ -67,6 +71,8 @@ Maddesindeki “Çek herhangi bir suretle hamilin elinden çıkmış bulunursa, 
 BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 16/05/2019 tarih ve 2016/1147 Esas, 2019/541 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160533200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda davalı tarafından davacı aleyhine İstanbul ... İcra Dairesi'nin ... takip sayılı icra dosyası ile 30.000 TL bedelli 31.08.2020 keşide tarihli çek nedeni ile toplam 30.771,70 TL alacak için kambiyo senetlerine mahsus haciz yolu ile takibe başlandığı, davacı borçlu tarafından dava konusu çekin aralarında ki ticari ilişki kapsamında avans olarak verildiği 3.972 TL dışında kalan kısım için davalı yana borçlarının bulunmadığı iddia edilerek eldeki dava açılmış, yargılama sırasında davalı vekiline yapılan ödemelerle eldeki davanın istirdat davasına dönüştüğü anlaşılmıştır.
 
@@ -82,6 +88,8 @@ Takipten sonra yapılan ödemelerin menfi tespitte dikkate alınamayacağı bu �
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178549600)
 
 Davalı ... vekili cevap dilekçesinde özetle; müvekkili, davalı şirketin ortaklarının aynı zamanda icra takibine konu senedin lehdarı ... inş. Mimarlık Müh, San. ve Tic.
 
@@ -99,6 +107,8 @@ Asıl ve birleşen davada davalılar vekilinin istinaf başvurusunun HMK'nın 35
 
 ## İstanbul BAM 43. HD 2025/1155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175770000)
+
 …
 
 :Talep; İİK 72/3 hükmünce icra takibi sonrası açılan menfi tespit davasında icra veznesindeki paranın alacaklıya ödenmemesi yönünde verilen ihtiyati tedbir kararının kaldırılması istemidir.İstinafa gelen uyuşmazlık temelde, ihtiyati tedbir şartlarının oluşup oluşmadığı noktasındadır. İİK 72/3.maddesi " İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde on beşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." düzenlemesini içermektedir.6100 Sayılı HMK 389 . Maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.
@@ -110,6 +120,8 @@ A.Ş. nin davalıdan olan alacağını temlik aldığına dair temlikname, bu te
 İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2025/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174834200)
 
 Mahkeme, davacı yüklenicinin edimini yerine getirerek bitirildiğini ve teslim edildiğini, teminat senedin amacına uygun olarak verildiğini ancak kötüniyetli olarak icra takibine konulduğunu belirterek, davanın kabulüne, kötüniyetli icra takibine konulması sebebiyle %20 kötüniyet tazminatının tahsiline karar vermiştir. Dava dosyasına celp edilen dava konusu İstanbul 27.İcra müdürlüğünün ... esas sayılı icra takip dosyasında, takip alacaklısı davaclı DFK yapı inşaat şirketi , takip borçlusu davacı ... mimarlık şirketi, asıl alacak 150.000,00 TL bedelli 27.08.2018 tarih 28.08.2013 tarihli senet, takip öncesi faiz ve komisyon ile birlikte 151.331,51 TL üzerinden 07.09.2018 tarihinde icra takibi yapıldığı anlaşılmıştır.
 İstanbul 15.Asliye Ticaret mahkemesinin 06.07.2018 tarih 2016/362 esas ve 2018/732 karar sayılı ilamı ile, davacı ... şirketi davalı ... yapı şirketine yönelik 29.01.2015 tarihinde, taraflar arasında imzalanan imzalan sözleşme kapsamında bakiye iş bedeli alacağı olan 265.761,41 TL nin bir kısmının ödendiğini ancak 101.573,96 TL kısmının ödenmediğini ancak bakiye kısmının ödenmemesi sebebiyle bakiye iş bedelinin tahsili için açılan davada mahkemece davanın kısmen kabulü ile 101.573,96 kısmın davacıdan alınarak davacıya verilmesine karar vermiştir. Mahkeme kararı temyiz edilmesi üzerine, Yargıtay 15 Hukuk Dairesi 2018/5699 esas ve 2019/4392 karar numarası ile mahkeme kararının temerrüt tarihini değiştirmek suretiyle onanmasına karar vermiştir. Karar kesinleşmiştir. Taraflar arasında imzalanan sözleşmenin 23.1 maddesinde teminat başlığı ile, " Yüklenici sözleşme konusu işler için sözleşme tutarı üzerinden %10 nispetinde işverene verilmek üzere banka teminat mektubu veya %15 tutarında borç senedi düzenleyecektir. Bu teminatlar geçici kabule müteakip çözülecektir." düzenlemesi bulunmaktadır.
@@ -123,6 +135,8 @@ Geçici kabul tutanağı itirazsız olarak 07.07.2014 tarihinde imzalanmış olu
 Davalı, İstanbul 15 Asliye Ticaret Mahkemesinin 2016/362 esas ve 2018/732 karar sayılı ilamı ile; taraflar arasındaki sözleşmeden dolayı bir alacağının bulunmadığını bilmekte ve yine taraflar arasındaki sözleşme 23.1 maddesi kapsamında geçici kabule rağmen senedi vermemek ve akabinde icra takibi yapmak suretiyle kullanmış olmasından dolayı davalının kötüniyetli olduğunun kabulü gerekir.
 
 ## İstanbul BAM 44. HD 2025/1099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178306000)
 
 Davacı vekili dava dilekçesinde özetle; Davalı ... tarafından davacı müvekkil hakkında İstanbul Anadolu 20.İcra Müdürlüğü ... sayılı dosyası ile Kambiyo senetlerine özgü icra takibi yapıldığını, ancak müvekkili davacının davalıya böyle bir borcu olmadığını, müvekkilinin ve davalının yetkilisi oldukları şirketler arasında ticari ilişki bulunduğunu fakat müvekkilinin kendisi ile davalı arasında ticari ilişki bulunmadığını, müvekkiline davalı tarafından herhangi bir şekilde para transferi yapılmadığını, takibe konu senetlerden dolayı davalıya borcunun bulunmadığını, senetlerin teminat olarak verildiğini, bu nedenlerle dava konusu;
 16.03.2015 düzenleme tarihi,30.08.2015 ödeme tarihli 10.000 Euro senet, 16.03.2015 düzenleme tarihi,30.09.2015 ödeme tarihli 12.000 Euro senet, 19.03.2015 düzenleme tarihi,06.07.2015 ödeme tarihli 18.000 Euro senet, 29.06.2015 düzenleme tarihi,14.08.2015 ödeme tarihli 18.000 Euro senet, 16.03.2015 düzenleme tarihi, 30.07.2015 ödeme tarihli 10.000 Euro senetler hakkında davalıya borcunun bulunmadığının tespitini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince Dairemiz kaldırma kararı öncesi yapılan yargılama sonunda; davanın kısmen kabulüne karar verilmiştir.İstanbul Bölge Adliye Mahkemesi 44.

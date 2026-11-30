@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858588800)
+
 4\.
 
 …
@@ -37,6 +39,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686500200)
+
 Davacı vekili 20.03.2009 tarihli dava dilekçesiyle; diş sağlığı problemi nedeniyle davalı diş hekimine başvuran müvekkiline 02.02.2009 tarihinde operasyon yapıldığını ancak davalının hatalı ve kötü müdahaleleri nedeniyle müvekilinin zarar gördüğünü, rahatsızlığının ise tedavi edilemediğini, davalının vekil sıfatıyla en hafif ihmal ve özensizliğinden dahi sorumlu olduğunu, iyileşme süresinin olağandışı uzaması ve çekilen ıstıraplar nedeniyle müvekkilinin maddi, manevi zarara uğradığını ileri sürerek 10.000TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslahla maddi tazminat talebini 1.965,39TL’ye yükseltmiştir.
 
 …
@@ -52,6 +56,8 @@ Yargıtay uygulamasında diş hekimi ile hasta arasındaki ilişki bilhassa teda
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602261800)
 
 4\.
 
@@ -73,6 +79,8 @@ Yukarıda (13) ve devamı bentlerinde açıklanan nedenlerle; davalılar ... ve 
 
 ## Yargıtay 3. HD 2026/3293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218625400)
+
 Davacı vekili; müvekkilinin burnundan nefes almada zorluk yaşadığı için davalı doktora Aralık 2022 tarihinde muayene olduğunu, davalı doktorun "burun kemiğinde eğrilik olduğu için nefes alamadığını ve ameliyat olması gerektiğini" söylemesi üzerine müvekkilinin ameliyat olduğunu, ancak ameliyattan sonra müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, bunun üzerine 13.08.2023 tarihinde ikinci ameliyatı olduğunu, bu ameliyattan sonra da müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, nefes alamadığı gibi bu defa kulağından alınan kıkırdak dokunun burnunda bir çıkıntı oluşturarak kalın bir iz bıraktığını, müvekkilinin genel görünümünün bozulduğunu ileri sürerek; belirsiz alacak olarak, maluliyet için 100,00 TL, geçici iş göremezliği için 100,00 TL, 16.000,00 TL tedavi ücreti, 2.000,00 TL yol gideri ve 500.000,00 TL manevi tazminatın Aralık 2022 tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -89,6 +97,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2026/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219945100)
+
 Davalı ... vekili cevap dilekçesinde, davacının ilk ve ikinci ameliyat öncesinde iz kalabileceği ve göz kapağı düşüklüğünün tekrarlanabileceği hususlarında bilgilendirildiğini ve davacının taburcu olduktan sonra bir daha başvurusunun olmadığını, davacının tıp biliminin gereklerine uygun şekilde ameliyat edildiğini, maddi ve manevi zarar istek kalemlerinin ameliyat ile illiyet bağının bulunmadığını, ekast kısaltma olmadığını ve gözün üst rektus kasına müdahalenin söz konusu olmadığını, kendisinden kaynaklandığını savunarak davanın reddini istemiştir.
 
 …
@@ -101,9 +111,13 @@ Davacı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının BOZULMA
 
 ## Yargıtay 3. HD 2026/1039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220256500)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, eser sözleşmesi niteliğinde estetik amaçlı tıbbi müdahaleden kaynaklı tazminat istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 6. HD 2026/713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1224954300)
 
 Davacı vekili dilekçesinde; davalının davacıya estetik amaçlı burun ameliyatı yaptığını, ameliyat sonrasında şişliklerin inmesi neticesinde burnunda eğirilik olduğunun fark edildiği, 2. kez davalı tarafından düzeltme ameliyatı yapıldığını ancak buna rağmen nefes alma problemi yaşadığını ve burun şeklinin kendisine taahhüt edildiği gibi olmadığını, başka bir doktorda yapılan muayenesinde septumda yırtık olduğunun öğrenildiğini belirterek maddi ve manevi tazminat talep etmiştir.
 
@@ -120,6 +134,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; her ne kadar b
 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2026/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220757300)
 
 Davacı vekili dava dilekçesinde; davacının 2012 yılında geçirdiği bir operasyonla silikon taktırmak suretiyle göğüslerini büyüttüğünü ancak sonuçlarından rahatsız olunca göğsündeki silikonların çıkarılması için davalı hekim ile anlaştığını, davalı tarafından müvekkilinin silikonlarının çıkarılması işleminin yapılmadığını, eskileri çıkarılıp yerine yenileri konularak neredeyse eskisi kadar büyük bir hale getirildiğini, ameliyatın yanlış planlanması nedeniyle göğüs uçlarının genişleyerek pembe renge dönüştüğünü ve etrafında çıkık kocaman bir iz kaldığını, davalının hatası nedeniyle 28.04.2014 tarihinde yeniden ameliyat olmak zorunda kaldığını, davalının tedavinin başlangıcında müvekkilini aydınlatma yükümlülüğünü yerine getirmediğini, son olarak davacının yurt dışında bir kliniğe başvurduğunu silikonlarının çıkartıldığını, davalı hekimin taahhüt ettiği neticeyi gerçekleştiremediğini belirterek; davalı tarafından uygulanan hatalı ameliyatlar nedeni ile müvekkilinin uğradığı maddi zararlardan 35.000,00 TL ile yaşadığı üzüntü ve ruhsal çöküntü nedeni ile 250.000,00 TL manevi tazminatın 11.11.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep
 etmiştir.
@@ -140,6 +156,8 @@ Mahkemece davanın reddine karar verilmiş …
 
 ## Yargıtay 6. HD 2026/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207372800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ile bir kısım estetik operasyonların gerçekleştirilmesi için 4.000,00 TL bedel karşılığında anlaştığını, müvekkilinin yüzüne 17.04.2018 tarihinde dolgu işlemi uygulandığını, operasyonu takip eden 8. günde müvekkilinin yüzünün şiştiğini, iki kez anjiyo ödem atağı geçirdiğini, yüzünde kistler oluştuğunu, davalının kistleri alıp düzeltme yapmadığını, müvekkilinin kendi imkanları ile tedavi olduğunu, yüzünde sabit iz kaldığını, davalının uyguladığı işlem sonrasında istenen sonucun elde edilemediğini, göçükler, apseler oluştuğunu, maddi ve manevi zarar gördüğünü ileri sürerek, 4.000,00 TL maddi, 20.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -157,6 +175,8 @@ Davalı vekilinin yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kan
 
 ## Yargıtay 6. HD 2025/4460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200507700)
+
 Davacı vekili dava dilekçesinde; davacının alt yüzünün gevşemiş olması sebebiyle görüştüğü davalı doktorun bu operasyonu sorunsuz halledeceği, istediği sonuca ulaşacağı ve bir komplikasyon olmayacağı konusunda taahhütte bulunması üzerine davalıya muayene olup yüz germe operasyonuna karar verdiğini, alt yüzle ilgili operasyon isterken doktorun daha iyi olacağı ve komplikasyon oluşmayacağı konusunda güvence vererek üst yüze de ikna ettiğini, ameliyat esnasında müvekkilinin izinsiz gıdısının da alındığını, çenesinin altının boydan boya yarıldığını, ameliyat sonrasında müvekkilinin üst dudağını rahat hareket ettiremediğini, taburcu olduktan sonra da yüzünün inanılmaz derecede şiştiğini ve iki ay kadar çiğneme yapamadığını, geçirdiği operasyona rağmen müvekkilinin yüzünün hala gevşek olduğunu, yapılan işlemin hiçbir işe yaramadığını, 24 ay geçmesine rağmen hala yoğun his kaybı olduğunu, doktorun onamsız, izinsiz boyna müdahalesi yüzünden davacının ağır mağduriyet yaşadığını ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 22.000,00 TL maddi, 250.000,00 TL manevi tazminatın işlem tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -173,6 +193,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/3909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193850900)
+
 Davalı vekili cevap dilekçesinde; estetik operasyonun iyileşme sürecinin 6 ay ila 1 yıl arasında olduğunu, müvekkili tarafından davacıya gerekli bilginin verildiğini, davacının bu bilgilendirmeler ışığında operasyonu talep etmesi üzerine davacıdan onam formu alındığını, onam formunda operasyona ilişkin muhtemel tüm risk ve komplikasyonlar ile sonuçlar konusunda davacının bilgilendirildiğini ve davacı tarafından bu hususların kabul edildiğini, operasyon sırasında hiçbir olumsuz durumun meydana gelmediğini, operasyonun müvekkilince planlanan şekilde, tıbbi kural ve tekniğe uygun olarak tamamlandığını, operasyon sonrasında davacıya iyileşme süreci ve kontrollere gelmesi gerektiği hususunda gerekli uyarılar yapılarak uğurlandığını, davacının gerekli talimatlara ve kontrol yükümlülüğüne uymayarak operasyon sonrasında kontrole gelmeyerek 25 gün sonrasında dava açtığını, davacınının soyut ve mesnetsiz iddialarını kabul etmediklerini savunarak davanın reddini istemiştir.
 
 …
@@ -184,6 +206,8 @@ Somut olayda, davalı estetik ve plastik cerrahi uzmanı, davacı ise dudak buru
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin …
 
 ## Yargıtay 6. HD 2025/3903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193677100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin göğüs küçültme ameliyatı içi davalı doktor ile görüştüğünü, ilk ameliyatın 01.07.2017 tarihinde diğer davalıya ait hastanede yapıldığını, ancak davalı tarafından gerçekleştirilen operasyondan yaklaşık 2 ay sonra operasyonun etkilerinin geçmesi üzerine göğüs küçültme ameliyatı yapılmasına rağmen ameliyat sonrası göğüslerin önceki haline göre dahada büyümüş olduğunu ve yaraların iyileşmediğini, davalı doktorun revize ameliyat olarak isimlendirilen ikinci ameliyatı da 03.03.2018 tarihinde davalı hastanede yaptığını, revize ameliyatın da herhangi bir sonuç vermediğini, her iki göğüsün de küçültülemediğini, izlerin ikinci ameliyattan sonra daha da büyüdüğünü, bugüne kadar herhangi bir iyileşme veya görüntüde değişiklik meydana gelmediğini, müvekkilinin tekrar eski göğsüne ve sağlığına kavuşabilmesi için ve hatalı yapılan operasyonun etkilerini düzeltmek adına yeni operasyonlar geçirmesi zorunluluğu doğduğunu ileri sürerek operasyon için toplamda ödediği 10.000,00 TL'nin, tıbbi hatanın düzeltilmesi ve izlerin giderilmesi için uygulanacak tedavi yönünden tespit edilecek ilave tedavi masrafları ile sağlığına kavuşması için ileride tekrardan
 olması zorunlu muhtemel ameliyat ücreti yönünden fazlaya ilişkin haklarını saklı tutarak şimdilik 5.000,00 TL'nin ve manevi tazminata ilişkin 70.000,00 TL'nin ilk ameliyat olan 01.07.2017 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -202,6 +226,8 @@ Somut olayda, davacı ile davalı arasında eser sözleşmesi niteliğinde estet
 
 ## Yargıtay 6. HD 2025/3241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180319100)
+
 Davalı ....Sağlık Eğitim Tıbbi Malzeme Teks. Tur.
 
 …
@@ -216,6 +242,8 @@ Sonucun gerçekleşmemesi halinde yüklenicinin edimi ifa etmediğinin kabulü g
 
 ## Yargıtay 6. HD 2025/3024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178219200)
+
 Davalılar vekili cevap dilekçesinde; açılan davanın tamamen haksız ve hukuki dayanaktan yoksun olduğunu, davacıya asla hatalı tedavi uygulanmadığını, huzurdaki dava ile ilgili olarak davacının ... Hekimleri Odasına şikayette bulunduğunu, oda tarafından yapılan inceleme neticesinde verilen kararda dava konusu tedavide müvekkillerinin hiçbir kusuruna rastlanmadığına karar verildiğini, davacı tarafça dava dilekçesi ekinde sunulan faturalarda müvekkili şirket ve labaratuar faturalarında davacının ...
 
 …
@@ -227,6 +255,8 @@ Dava konusu uyuşmazlık dikkate alındığında taraflar arasındaki sözleşme
 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186885400)
 
 Davacı vekili dava dilekçesinde; davacının, göğüslerinin büyük olması nedeniyle sırtında ağrıya yol açtığından 08.04.2016 tarihinde ...
 
@@ -244,6 +274,8 @@ Hukuk Dairesince, davacının meme küçültme, dikleştirme ve kol germe ile il
 Davacı vekilinin, davalı ... vekilinin, davalı ... vekilinin ve davalı ... vekilinin yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157105400)
 
 Davacı vekili dava dilekçesinde; müvekkiline davalı hekim tarafından kendisine ait Tıp Merkezinde 2017 yılı Aralık ayında birtakım estetik operasyonlar uygulandığını, çene altı bölgeye liposuction uygulanması sonrası solda ağız çevresinde güç kaybı geliştiğini, sinir hasarı oluştuğunu, yurtdışında yaşayan müvekkili tarafından his kaybı ve yüz felci şikayeti ile davalıya başvurulduğunu ancak gerekli destek ve tedavinin yapılmadığını, ameliyatta gerekli dikkat ve özenin gösterilmediğini, 03.09.2018 tarihinde özel bir merkezde yapılan muayenede durumun belgelendiğini, 03.11.2018-26.11.2018 tarihleri arasında özel bir fizik tedavi ve rehabilitasyon merkezinde tedavi gördüğünü, psikolojik tedaviler için harcama yapmak zorunda kaldığını, psikolojisinin bozulduğunu, kalıcı yüz felci nedeniyle maddi manevi zarar uğradığını belirtilen nedenlerle fazlaya ilişkin hakları saklı kalmak üzere maddi ve manevi zararlarının tazminine karar verilmesini talep etmiştir.
 

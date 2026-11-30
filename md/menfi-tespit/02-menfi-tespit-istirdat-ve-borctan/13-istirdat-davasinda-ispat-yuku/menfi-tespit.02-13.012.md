@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2022/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747412500)
+
 …
 
 : Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit - istirdat davasıdır. İlk derece mahkemesi tarafından, "... 'İcra memuru tarafından yapılan işlemlerin yasaya aykırı olduğu, takibin zaman aşımına uğramış olduğu' yönündeki iddialarının icra hukukuna ilişkin talepler olduğu, kaldı ki davacının bu talepleri yönünden İstanbul Anadolu 13. İcra Hukuk Mahkemesi ve İstanbul Anadolu 7. İcra Hukuk Mahkemesinde açmış olduğu davaların reddine karar verildiği ve kararların kesinleştiği, huzurdaki davanın ise menfi tespit ve istirdat davası olduğu ve davacının davalıya borçlu olmadığı yönündeki ispat külfetinin kesinleşmiş bir takip dosyası olmakla davacıda olduğu, davacı her ne kadar icra takibinde borçlu olmadığını ve davalı tarafından uygulanan % 120 oranındaki faiz oranının kamu düzenine aykırı olduğunu iddia etmiş ise de İstanbul BAM 19.
@@ -36,6 +38,8 @@ Somut olayda davacı takip borçlusunun 16.12.2009 tarihinde icra dairesine gide
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728171100)
 
 Davacı vekili dava dilekçesi ile, müvekkilinin yaklaşık 15 yıldır Rusya da ikamet etmekte ve ticaret yapmakta olduğunu, müvekkilinin daha önceki yıllarda 2012 senesinde Rusya'daki iş yerleri için mal almak üzere davalı şirkete çekler vermiş olduğunu, bu çeklerin karşılığında davalı şirketten herhangi bir mal teslim almamış olduğunu, malları teslim alamayan müvekkilinin çekleri davalı şirketten geri istediğinde ise davalı şirketin bu çeklerin tarihi geçti işlem yapmamız mümkün değil Türkiye ye geldiğinde sana teslim ederiz diyerek müvekkilini oyaladığını, aradan geçen süreden dolayı müvekkilinin Rusya da ikamet ettiği için Türkiye ile bağının çoğu zaman kopmuş olduğunu, müvekkilinin Rusya da yaşamasına fırsat bilen davalı tarafın müvekkilinin tarafından keşide edilen 30/06/2013 tarihli 25.000,00-USD bedelli, 30/11/2013 tarih 25.000,00-USD bedelli, 30/11/2013 tarihli 25.000,00-USD bedelli, 30/12/2013 tarihli 25.000,00-USD bedelli çekler ile ilgili Bakırköy ...
 
@@ -54,6 +58,8 @@ Mal teslimini ispata yönelik 29/03/2021 tarihli duruşmada, çek fotokopisi alt
 
 ## Kayseri BAM 6. HD 2021/1754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690385700)
+
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ: Öncelikle, menfi tespit davası ile ilgili genel bir açıklama yapılmasında ve ilgili yasal düzenlemelerin irdelenmesinde yarar vardır:Gerçekte var olmayan bir borç ya da geçersiz bir hukukî ilişki nedeniyle icra takibine maruz kalması muhtemel olan veya icra takibine maruz kalan bir kimsenin (borçlunun) gerçekte borçlu bulunmadığını ispat için açacağı dava, menfi tespit davası olarak adlandırılmaktadır.Menfi tespit davası 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 72. maddesinde düzenlenmiştir.Bu maddeye göre, borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir. İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde on beşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir. İcra takibinden sonra açılan menfi tespit davasında ise ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez.
 Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde on beşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya ödenmemesini isteyebilir.Bu düzenlemeden de anlaşılacağı üzere menfi tespit davasında amaç bir hukukî ilişkinin veya bir hakkın gerçekten mevcut olmadığının tespitidir.Başka bir deyişle hukukî bir yarar bulunması koşuluyla sonuçta alacak-borç ilişkisi doğuracak bir durumun olmadığının tespiti amaçlanır. Dayanılan hukukî ilişkinin gerçekten mevcut olmadığı icra takibine maruz kalmadan önce ileri sürülebileceği gibi, icra takibinden sonra da ileri sürülebilir.İİK'nın 72. maddesinin 5. fıkrası gereğince borçlunun açmış olduğu menfi tespit davasında ihtiyati tedbir kararı almamış veya verilmiş olan ihtiyati tedbir kararının herhangi bir sebeple kaldırılmış olması nedeniyle dava konusu borcu alacaklıya ödemiş olursa açılmış olan menfi tespit davasına istirdat davası olarak devam edilir. Bu durumda borçlunun menfi tespit davasının istirdat davasına dönüştürülerek devam edilmesi için bir talepte bulunmasına gerek yoktur.
 
@@ -68,6 +74,8 @@ Borçlu (davacı) menfi tespit davasına konu senedin teminat, hatır senedi old
 Kayseri 2. Asliye Ticaret Mahkemesi'nin 23/06/2021 tarih, 2019/142 Esas, 2021/473 Karar sayılı kararının HMK'nın 353/1-a.6 maddeleri uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2021/1565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693463500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile ....Petrol arasında 04/11/2014 tarihinde yapılan sözleşme gereğince müvekkili şirketin davalıya toplamda ....TL değerindeki çekleri teslim ettiğini, karşılığında taraflarına bu miktar değerinde mazot teslim edilmesi gerektiğini, ... TL değerinde mazotun taraflarına teslim edilmediğini, karşı tarafa verilen çeklerden ...bank ... Şubesine ait ... tarih ve ...numaralı ...
 
@@ -86,12 +94,16 @@ Dava menfi tespit davası olarak açılmış, bedelin ödendiği anlaşılınca 
 
 ## İstanbul BAM 44. HD 2021/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704080300)
+
 Bu düzenlemelere göre, rıza hilafına elden çıktığı ileri sürülen çekin istirdatına yahut menfi tespite karar verilebilmesi için davacının, dava konusu yaptığı çekin yetkili hamili olduğunu kanıtlaması yanında, çeki elinde bulunduran yeni hamilin çeki kötü niyetle iktisap ettiğini ya da iktisapta ağır kusuru bulunduğunu ispat etmesi gereklidir. Bu durum karşısında davada ispat yükü çekin istirdatına karar verilmesini talep eden davacıya ait olup aksinin kabulü kıymetli evrakın mücerretlik ilkesini ortadan kaldıracaktır. Somut olayda davacı taraf, çekin iradesi ile elinden çıktığını ikrar etmiş, davalıların ağır kusuru yada kötü niyetle çeki iktisap ettiklerine yada danışıklı olarak birlikte davrandıklarına dair dosyaya herhangi bir delil sunmamıştır.
 Birleşen dosya yönünden yukarıda da açıklandığı üzere, davacının birleşen dosya davalısının çeki kötü niyetle iktisap ettiğini ya da iktisapta ağır kusuru bulunduğunu ispat edemediği, davacının asıl dava davalısının imza sahteliğine ilişkin savunmasının ise 3. kişi durumundaki birleşen dosya davalısına karşı ileri süremeyeceği, çekin ciro silsilesinin düzgün ve şeklen geçerli olduğu, imza inkarının asıl dava davalısı tarafından ancak birleşen dosya davalısına karşı ileri sürülebileceği anlaşılmakla, davacı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 10. Asliye Ticaret Mahkemesi'nin 24/10/2017 tarih ve 2014/1017 E., 2017/1239 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700358400)
 
 Dava, çek bedelinin istirdadı istemine ilişkindir.
 
@@ -106,6 +118,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 3. HD 2021/1018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644085500)
+
 Dava, ödenmeyen elektrik kullanım bedelinin tahsili talebiyle başlatılan takip nedeniyle menfi tespit talebine ilişkindir.
 
 …
@@ -114,6 +128,8 @@ A.Ş tarafından davacı aleyhine 12 adet elektrik faturasına dayalı olarak as
 Menfi tesbit davalarında ispat yükü kural olarak alacaklı olduğunu iddia eden davalı taraf üzerindedir. Takip dayanağı faturaya davacı tarafça itiraz edilmediğinden,bu durumda ispat yükü kendisinde bulunan tarafça alacağın ispatlandığının kabulü gerekmektedir. Ayrıca davacı tarafça alacağın zamanaşımına uğradığı iddia edilmekte ise de ödeme emrine itiraz etmemiş (böylece zamanaşımını ileri sürmemiş) olan borçlu, takip konusu alacağın takip talebinden önceki dönemde zamanaşımına uğramış olduğunu bildirerek menfi tespit davası açamaz. (Prof. Dr. Baki Kuru, Menfi Tespit Davası ve İstirdat Davası, Ankara, 2003, Sh 40) Borçlunun zamanaşımı def'ine takibe itiraz aşamasında dayanmamış olması, bundan vazgeçtiği anlamına gelir ve takip öncesi dönemde borcun zamanaşımına uğramış olduğunu bildirerek menfi tespit davası açamaz. (YHGK'nın 15.04.1972 tarih ve 265 E., 242 K; 11. HD'nin 07.07.1975 tarih ve 2912 E., 4679 K; 21.12.1979 tarih ve 5603 E., 5827 K; 15. HD'nin 21.05.1993 tarih ve 3966 E., 2466 K;
 
 ## İstanbul BAM 43. HD 2021/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670219100)
 
 …
 
@@ -129,6 +145,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin isti
 
 ## İstanbul BAM 13. HD 2020/1574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619694200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/11/2018 tarih ve 2016/940 Esas - 2018/1026 Karar sayılı kararı ile; " ...
 
 …
@@ -141,6 +159,8 @@ bulunmadığından davalının çeki iktisap ederken bile bile davacı müvekkil
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585918200)
 
 …
 

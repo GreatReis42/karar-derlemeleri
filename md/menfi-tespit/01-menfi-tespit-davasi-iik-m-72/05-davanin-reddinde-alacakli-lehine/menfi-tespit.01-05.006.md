@@ -115,6 +115,8 @@ Somut olayda; davanın ilk açıldığı Alanya 5. Asliye Hukuk Mahkemesi taraf�
 
 ## İstanbul BAM 12. HD 2026/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203037600)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasında 23/07/2014 tarihli 500.000-TL tutarlı genel kredi sözleşmesi akdedildiği, dava dışı ... ve ...' in işbu sözleşmede kefaletleri bulunduğu,davalı alacaklıya, borçlusu ....Şti., kefilleri ... ve ...olan, 30.03.2016 vadeli ve 500.000- TL bedelli senedin verildiği, üçüncü şahıs ... adına kayıtlı taşınmaz üzerinde 06.08.2014 tarihinde davalı banka lehine 1.200.000-TL tutarında ipotek tesis edildiği,bono ve banka lehine tesis edilen ipoteğe istinaden davalı banka tarafından davacı şirkete, 07.08.2014 tarihinde yıllık %20,60 faiz oranlı 610-KL-38331 no.lu 100.000-TL tutarlı kredi kullandırıldığı,hesabın 31.03.2016 tarihinde kat edildiği, kat tarihi itibariyle davacı asıl borçlu şirketin davalı bankaya toplam 110.414,09-TL nakit borcu bulunduğu, davalı banka tarafından davacı asıl borçlu ile ipotek borçlusu adına gönderilen ihtarnamenin 05/04/2016 tarihinde tebliğ edildiği, 07/04/2016 tarihinde temerrüde düştükleri , aynı kredi borcu nedeniyle davalı banka tarafından; davacı şirket ile dava dışı kefiller ... ve ...aleyhine, ...
 İcra Dairesinin ... esas sayılı dosyası ile 113.216,27 TL asıl alacak için 14.04.2016 tarihinde, kambiyo takibi başlatıldığı,kambiyo takibinin 31.08.2023 tarihinde yapılan kapak hesabı ile 113.216,27 TLsi asıl alacak, 87.708,49- TL'si işlemiş faiz ve ferileri ile toplam 229.549,48- TLnin icra dosyasına ödendiği,ayrıca, davacı şirket ile ipotek borçlusu ... aleyhine, İstanbul GSİ Dairesinin ... esas sayılı dosyasından;
 104.805,93- TL asıl alacak, 334.288,64-tl işlemiş faiz, 16.714,44-TL BSMV ve 10.601,78-TL masraf olmak üzere toplam 466.410,79- TL alacak tutarı üzerinden 04.08.2023 tarihinde ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığı, Yargıtay İçtihadı BBGKnın 20/01/2023 tarih, 2021/2 esas-2023/1 karar sayılı ilamında;" rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda ve sıra gözetilmeksizin hem rehnin paraya çevrilmesi yolu ile, hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı"nın karar bağlandığı davalı banka tarafından, YİBK tarihinden sonra davacı şirket ve ipotek borçlusu aleyhine rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacak olmasına rağmen borçlu aleyhine tahsilde tekerrür olmamak kaydı ile ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığı, ...
@@ -125,6 +127,8 @@ Somut olayda; davanın ilk açıldığı Alanya 5. Asliye Hukuk Mahkemesi taraf�
 Asıl ve birleşen davada davalı vekilinin asıl ve birleşen davaya yönelik istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205780800)
 
 Genel işlem koşullarının sözleşme içeriğine dâhil sayılabilmesi ve geçerli olabilmesi için şu iki şartın bir arada bulunması yeterlidir:Genel işlem koşullarını kullanan taraf, (i) karşı tarafı genel işlem koşulları kullandığı konusunda açıkça uyarmalı ve (ii) genel işlem koşulları metninden haberdar olma imkânını karşı tarafa vermelidir. Bu iki şarttan birinin gerçekleşmemesi durumunda genel işlem koşulları yazılmamış sayılır.Sözleşmenin yazılmamış sayılan genel işlem koşulları dışındaki hükümleri geçerliliğini korur (TBK. m. 22). ... sözleşmesinin, sözleşme yapma özgürlüğü çerçevesinde yapılmış olduğu, kanunun emredici hükümlerine, ahlaka ve kamu düzenine aykırı bir durumun söz konusu olmadığı, davalının tacir ve yapılan işin de ticari bir iş olduğu davacının basiretli iş adamı gibi davranma yükümlülüğü bulunduğu anlaşılmakla sözleşme genel işlem koşullarına aykırı değildir.Somut olayda, İstanbul 23.
 İcra Dairesi'nin ... sayılı icra dosyasında alacaklı tarafından borçlular, ... ve dava dışı ....Şti. aleyhine, Entegresyon bedelinin iadesine ilişkin fatura ve franchise hizmet bedeli faturalarına istinaden, 119.950,41 TL., toplam alacağın tahsili amacı ile ilamsız icra takibi başlatıldığı, takibin dayanağı olan alacağın franchise sözleşmesinden kaynaklandığı, franchise sözleşmesinde davalının franchise veren, dava dışı borçlulardan ...Şti.’nin franchise alan ve davacının franchise alan şirketi tamsilen ve imza sahibi sıfatıyla sözleşmeyi imzaladığı anlaşılmaktadır.Sözleşme hükümlerinin incelenmesinde; franchise alan şirketin ve imza sahibinin yükümlülüklerinin ayrı ayrı belirlendiği, imza sahibinin rekabet etmeme, sözleşme nedeniyle edindiği know how konusunda gizlilik kurallarına uyma gibi yükümlülüklerinin bulunduğu, franchise ücretleri ve ödeme yükümlülüklerinden franchise alanın sorumlu olduğu, davacının franchise alan şirketin mali borçları konusunda kefaleti yada garantör sıfatının bulunmadığı, sözleşmenin 18. Maddesinde, franchise alanın sözleşmeyi 19. Madde de belirtilen koşullar uyarınca fesih hakkı saklı kalmak kaydıyla, sözleşmenin 11.1- 13.2.2- 13.3 ve 14.
@@ -164,6 +168,8 @@ Davacı ........'ın istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200280500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket aleyhine ......İcra Müdürlüğü’nün ... E sayılı takip dosyasında kambiyo senetlerine mahsus örnek 10 ödeme emri düzenlenerek gönderildiğinin öğrenildiğini, ödeme emrinin henüz müvekkiline tebliğ edilmediğini, takipten 01.06.2018 tarihinde .... İcra Müdürlüğü’nün ... talimat nolu dosyası ile uygulanan ihtiyati haciz nedeniyle haberdar olunduğunu ve icra takip dosyasında inceleme yapıldığını, icra takip dosyasının dayanağını oluşturan ...
 
 …
@@ -192,6 +198,8 @@ bulduğu, bu çerçevede işlemiş faiz bedelinin talep edilemeyeceği, alacağ�
 
 ## Kayseri BAM 6. HD 2026/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195946800)
+
 Davacı vekili dava dilekçesinde özetle; " Davalı tarafından müvekkili aleyhine icra takibi başlatıldığını, müvekkilinin sahibi olduğu ... şirketi, ...ve davalının ortak olduklarını, Kayseri 12. Noterliğinin ... yevmiye numaralı sözleşmesi ile müvekkili ile davalının davaya konu taşınmazda ve müvekkilinin maliki olduğu arsa üzerinde 5 konuttan iki konutu arsa sahibine verme ve parsel üzerinde varsa imar, tevhit vs işlemleri yapmak üzere KKİS yaptıklarını, akabinde Kayseri 17.
 
 …
@@ -200,6 +208,8 @@ Davacı vekili dava dilekçesinde özetle; " Davalı tarafından müvekkili aley
 Sayılı ilamı) 25/11/2025 tarihli hükümde bu hususta karar verilmediği anlaşılmakla bu yöndeki talebin kabulü ile davalı tarafça daha fazlasının ispatlanmamış olduğu dikkate alınarak "İİK'nın 72/4. maddesi uyarınca alacağın %20'si tutarında inkar tazminatının davacıdan tahsili ile davalıya ödenmesine'' karar verilmiş, yine davalı alacaklı kendisini vekille temsil ettirmiş olduğu için lehine vekalet ücretine hükmedilmesi gerektiği halde sehven bu hususta da karar verilmediği anlaşılmış olup, açıklanan bu hususların 6100 sayılı HMK'nın 305/A maddesi uyarınca tamamlanması gerektiği anlaşılmakla bu taleplerin kabulü ile hükmün aşağıdaki şekilde tamamlanmasına, ihtiyati tedbirin kalktığına ilişkin hükme yer verilmediği, hükmün bu yönden tamamlanması talebi yönünden ise bu hususun 305/A maddesi uyarınca tamamlanması gereken/ hükümde bulunması zorunlu hususlardan olmadığı dikkate alınarak bu talep yönünden reddine karar vermek gerekmiş ve hükmün aşağıdaki şekilde düzeltilmesine karar vermek gerektiği anlaşılmış ve aşağıdaki şekilde karar tesis edilmiştir.
 
 ## İstanbul BAM 12. HD 2026/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198637900)
 
 İLK DERECE MAHKEME KARARI: Mahkemece;dava konusu çekin avans olduğuna dair yazılı bir delil bulunmadığı, davacı tarafça, çekin avans olarak verildiği ve malların teslim edilmediğine dair ticari defter kayıtları dışında herhangi bir delil ibraz edilmediği, davacının avans kaydıyla tek taraflı olarak tuttuğu ticari defter kayıtları da tek başına iddiayı ispata yeterli olmadığı,tarafların ticari defterlerinden sadece aralarındaki ticari ilişki kapsamıyla alacaklılık borçluluk durumunun tespit edilebildiği, doğrudan dava konusu çeke açık atıf yapan bir tespitin bulunmadığı gerekçesiyle, davanın reddine, İİK 72/4 maddesi uyarınca takip durdurulup davalı alacaklının alacağına ulaşması bu suretle geciktiğinden davalının %20 oranda tazminata karar verilmiştir.
 

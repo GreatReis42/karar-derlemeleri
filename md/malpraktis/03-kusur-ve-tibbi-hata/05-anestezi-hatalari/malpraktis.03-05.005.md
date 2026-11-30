@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2008/10749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837361200)
+
 Davacılar, davacılardan ... ve ...’nin, 4.1.1999 doğumlu küçük kızları ...’un rahatsızlığı üzerine götürdükleri hastanede Subaortik çıkıntı teşhisi nedeniyle açık kalp ameliyatı önerilerek davalı Kardioloji ... Hastanesine sevkedildiğini, bu hastanede yapılan tetkik ve tahlillerden sonra 12.11.1999 tarihinde küçüğe açık kalp ameliyatı yapıldığını, ameliyattan sonra ateşi yükselen ...’un 16 gün yoğun bakımda kalmasına rağmen durumunun giderek kötüleştiğini, aradan geçen zamanda hiçbir iyileşme olmadığı gibi bitkisel hayata mahkum olduğunu, davalı hastane ve doktorların özensiz ve kusurlu davranışları nedeniyle zarara uğradıklarını ileri sürerek Küçük ... için 25.000,00 YTL, anne-baba ... ve ... için ayrı ayrı 25.000,00 YTL, ...’un kardeşleri ..., ..., ..., ... ve ... için ayrı ayrı 5.000,00’er YTL olmak üzere toplam 100.000,00 YTL manevi tazminatın davalılardan tahsilini istemişlerdir.
 
 …
@@ -31,7 +33,7 @@ Mahkemece, ceza yargılaması sırasında alınan Adli Tıp raporlarına göre, 
 
 …
 
-Somut olaya bakıldığında, davalılardan ...’ın ameliyat ekibinin şefi, ...’nun ameliyat ekibindeki doktor, ...’nun anestezi uzmanı, Seyfi Yalım ...’ın küçüğün ameliyat öncesi ve sonrası tedavi ile ilgilenen çocuk kalp hastalıkları uzmanı oldukları anlaşılmaktadır. Mahkemece hükme esas alınan Adli Tıp raporları ceza yargılaması sırasında alınmış olup, Asliye Ceza Mahkemesince davanın zamanaşımı nedeniyle düşürülmesine karar verildiği görülmektedir. 27.2.2006 tarihli raporda; küçüğe uygun cerrahi tedavi yapıldığı, postoperatif dönemde ortaya çıkan tablonun görülebilen komplikasyonlardan olduğu, mevcut tıbbi belgelere göre, küçüğün yoğun bakım takiplerinin (tıbbi belgelerin tamamının mevcut olmaması nedeniyle) ortaya çıkan komplikasyonlara zamanında ve doğru müdahale yapılıp yapılmadığı konusunda görüş bildirilemeyeceği açıklanmıştır.
+Somut olaya bakıldığında, davalılardan ...’ın ameliyat ekibinin şefi, ...’nun ameliyat ekibindeki doktor, ...’nun anestezi uzmanı, ... ...’ın küçüğün ameliyat öncesi ve sonrası tedavi ile ilgilenen çocuk kalp hastalıkları uzmanı oldukları anlaşılmaktadır. Mahkemece hükme esas alınan Adli Tıp raporları ceza yargılaması sırasında alınmış olup, Asliye Ceza Mahkemesince davanın zamanaşımı nedeniyle düşürülmesine karar verildiği görülmektedir. 27.2.2006 tarihli raporda; küçüğe uygun cerrahi tedavi yapıldığı, postoperatif dönemde ortaya çıkan tablonun görülebilen komplikasyonlardan olduğu, mevcut tıbbi belgelere göre, küçüğün yoğun bakım takiplerinin (tıbbi belgelerin tamamının mevcut olmaması nedeniyle) ortaya çıkan komplikasyonlara zamanında ve doğru müdahale yapılıp yapılmadığı konusunda görüş bildirilemeyeceği açıklanmıştır.
 Bu rapordan sonra temin edilen bir kısım belge dosya içine sunulduktan sonra düzenlenen Adli Tıp Kurumunun 8.1.2007 tarihli raporunda ise, anestezi uzmanı ... ile çocuk kardiologu ... ...’ın uygulamalarının tıp kurallarına uygun olduğu, ameliyat ekibinin şefi ... ile ameliyat ekibinde yer alan ...’nın da uygun tedaviyi yapmış olduğu, küçüğün takiplerin de de uygun tedavinin yapılmış olduğu ancak bu tip ameliyatlardan sonra beklenir komplikasyonlardan olan kalp ritminin yavaşlaması ve durmasının meydana geldiği, tıbbi kayıtların düzenli olarak tutulma zorunluluğu bulunduğu, dosyadaki takip belgelerinde eksiklik olduğu bildirilmiştir. Mahkemece, tıbbi kayıtların düzenli olarak tutulmaması nedeniyle davalıların gerekli dikkat ve özeni göstermedikleri ve kusurlu oldukları kabul edilerek davanın kısmen kabulüne karar verilmiş ise de hangi davalının hangi tıbbi kayıtları eksik tuttuğu belirlenmemiş, hangi davalının kusurlu olduğu hususu açığa kavuşturulmamıştır. O halde mahkemece, ...
 8.Asliye Ceza Mahkemesinin 2004/654 esas, 2007/510 karar sayılı dava dosyası ve içindeki tüm tıbbi belgeler celbedilerek dosyanın tomar halinde üniversitelerden seçilecek konusunda uzman bilirkişilere teslimi ile küçüğün tedavisinde yer alan hangi 2008/4215-10749 …
 
@@ -40,6 +42,8 @@ Bu rapordan sonra temin edilen bir kısım belge dosya içine sunulduktan sonra 
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/13288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16516900)
 
 Davacılar, müşterek murisleri S......'nin 24.08.1998 tarihinde davalı şirkete ait özel hastanede sezeryan ameliyatı ile doğum yaparken beyin fonksiyonlarının durup komaya girdiğini,anestezi uzmanı davalı doktorun kusurlu davranışı nedeniyle komadan çıkamayıp 04.09.1998 tarihinde vefat ettiğini ileri sürerek toplam 100.000.000.000 TL maddi ve manevi tazminatın davalılardan alınmasını istemişlerdir.
 
@@ -57,6 +61,8 @@ SONUÇ: 1. Bent gereği temyiz olunan hükmün davalılar yararına BOZULMASINA 
 
 ## Ankara BAM 23. HD 2026/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207985200)
+
 Davacı vekili özetle: Davacının ... olarak teşhis edilen göz hastalığı nedeni ile Hacettepe Üniversitesi Göz Hastalıkları Anabilim Dalında Prof. Dr. ...' ın hastası olarak 13.06.2012 tarihinde tedaviye girdiğini, davacının görme işlevinin azalması nedeni ile uygulanan ilacın göz tansiyonu yapacağını, göz tansiyonun hissedilmeyeceğini, sürekli kontrolü ve müdahale gerektiği konusunda kendisine bilgi verilmeyen, bunun için aydınlatılmış onamı alınmayan hastaya ilaç uygulanmasından sonra yüksek tansiyon nedeni ile göz sinirlerinin harap olduğunun öğrenildiğini ileri sürerek davanın belirsiz alacak davası olarak kabulü ile istenebilir maddi tazminat tutarının tespiti ile şimdilik 10.000,-TL çalışma gücü kaybı karşılığı maddi tazminat ile 50.000,-TL manevi tazminatın poliçe kapsamında olay tarihinden işleyecek ticari faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili: Tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigortası genel şartları uyarınca öncelikli olarak sigortalıya bir tazminat talebinde bulunulup bulunulmadığı tespit edilmesi gerektiğini, eğer dava öncesi davalıya yapılmış bir başvuru yoksa riziko tarihinin davalı şirkete ihbar tarihi olduğunu, dava konusu olayın öncelikle hekim hatasından mı kaynaklandığı yoksa komplikasyon mu gerçekleştiği araştırılması gerektiğini, davanın doğrudan sigortalı doktorun uygulamalarına ilişkin olması sebebiyle savunma imkanı tanımak için davanın sigortalı ...' a ihbar edilmesi gerektiğini ileri sürerek davanın reddine, yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini istemiştir.
@@ -71,6 +77,8 @@ Tarafların itirazlarını karşılamak için alınan 02.04.2021tarihli ek rapor
 
 ## İstanbul BAM 17. HD 2023/847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936331700)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davacı sigorta şirketine sigortalı ... Hastanesinde 14/08/2016 tarihinde meydana gelen yangın olayında davalılar tarafından sigortalı hastaneye satılan hava temizleme cihazı ile anestezi cihazının herhangi bir etkisinin olmadığı, rücu davasında zararın meydana gelmesinde davalı tarafın sorumlu olduğunun ispat külfetinin davacı tarafa ait olduğu, olay sonrasında İtfaiye Müdürlüğü tarafından düzenlenen yangın raporu ve bilirkişi heyeti tarafından düzenlenen 17/05/2019 tarihli raporlarda yangının çıkmasında ameliyathanede kullanılan priz ve çoklu fişlerin etkili olduğu, bu nedenlerle davacı tarafından davalılar aleyhine açılan davanın sübuta ermediğinden davanın reddine karar verilmiştir.
 
 …
@@ -78,6 +86,8 @@ Tarafların itirazlarını karşılamak için alınan 02.04.2021tarihli ek rapor
 vadeli elektronik cihaz sigortası ile sigortalı olduğu, 14/08/2016 tarihinde gerçekleşen yangın nedeniyle sigortalı hastanede hasar meydana geldiği ve davacı sigorta şirketince sigortalıya 2.935.440,23 TL ve 200.000 USD tazminat ödendiği, davacı sigorta şirketince yangının çıkmasına davalı ... A.Ş tarafından satılmış olan anestezi cihazı ile diğer davalı ... Şirketi tarafından sigortalıya satılan hava temizleme cihazının sebebiyet verdiği, dolayısıyla ödenen tazminattan sorumlu oldukları iddiasıyla, ödenen bedelin her iki davalıdan rücuen tahsili talebini içeren eldeki davayı açtığı anlaşılmaktadır. Mahkemece alınan bilirkişi raporu ve itfaiye yangın raporu ile yangının çıkış sebebinin davalılarca sigortalıya satılan cihazlardan kaynaklanmadığı, aynı hattan beslenen 4 adet prize takılı ve ameliyathane içinde kullanımı ve devamında çoklu priz kullanımı ile ısınma artacağı bu da kablo ve priz ve çoklu priz girişlerinde, yerine tam oturmamış priz gevşek bağlantı ve hareketli cihazların ileri geri itilerek priz ve fişlerin yerinden oynaması daha fazla akım çekimine ve dolayısıyla priz başı ve fiş yuvalarında yangın başlangıcına neden olduğu gerekçesiyle davanın reddine karar verilmiş …
 
 ## Trabzon BAM 4. HD 2022/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761582300)
 
 Davacı vekili dava dilekçesinde özetle; davacının 28/08/2012 tarihinde 14 yaşındayken Karadeniz Teknik Üniversitesi Farabi Hastanesinde geçirmiş olduğu kalça ameliyatı sonucunda sağ ayağı ile sağ ayak bileği sağa doğru eğilmesi suretiyle en az %73 oranında sakat kaldığını, ihbar olunan doktorun davalı sigorta şirketinin Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk sigortalısı olduğunu, davacının zararın doğduğunu 27/09/2016 tarihinde öğrendiğini, davalı sigorta şirketinin ise davacının sakatlık halinden dava tarihi itibariyle öğrendiğini, tüm bu nedenlerle davalarının kabulü ile davacı için 5.000,00 TL sürekli sakatlık tazminatının ve 200.000,00 TL manevi tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden tazminine karar verilmesini talep ettiği görülmüştür.
 
@@ -98,6 +108,8 @@ Dava, tıbbi kötü uygulamadan kaynaklı maddi ve manevi tazminat istemine ili�
 Eldeki dosyada tedavinin yapıldığı hastaneden gönderilen evraklardan anestezi uygulaması ile ilgili aydınlatılmış onamın alındığı ancak zarara yol açan operasyon ile ilgili hastanın aydınlatılıp aydınlatılmadığı anlaşılamamaktadır. Mahkemece bu hususun ilgili hastaneden sorulup, aydınlatmanın usulüne uygun yapılıp yapılmadığının değerlendirilmemesi doğru görülmemiştir.
 
 ## Konya BAM 6. HD 2019/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704117000)
 
 Davalı ... İnş. ve Özel Sağlık Hiz.
 

@@ -8,8 +8,8 @@ konu:
   - "IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)"
 bolum: "01-04"
 parca: "10/11"
-sira: "387-403"
-karar_sayisi: 17
+sira: "388-403"
+karar_sayisi: 16
 onceki: "arsa-payi.01-04.009.md"
 sonraki: "arsa-payi.01-04.011.md"
 kaynak_pdf: "https://drive.google.com/file/d/1LDO38F_FatbwhaymCt75ai9Oz0D_evMe/view"
@@ -18,21 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)
 
-> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 10/11 · sıra 387-403. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 15. HD 2008/5097 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859045100)
-
-Davacı yüklenici ... ile yükleniciden bağımsız bölüm satın alan diğer davacıların arsa sahibi davalılar aleyhine tapu iptali ve tescil istemişle açtıkların dava sonucu, davanın kabulüne, dava konusu bağımsız bölümlerin davacılara aidiyetinin tespiti ile adlarına tesciline dair verilen karar, arsa sahibi İffet mirasçısı ... (...) tarafından temyiz edilmiştir.
-
-…
-
-Arsa sahibi ... ve ... ile akdedilen 25.07.1985 tarihli, diğer arsa sahipleri ... mirasçıları ile akdedilen 19.07.1985 tarihli kat karşılığı inşaat sözleşmelerine konu taşınmazlar 1055 ve 1056 parsel sayılı taşınmazlar iken tevhid edilerek 1536 parsel oluşmuştur. Toplam 9 dükkân, 8 daireden oluşan bina 1536 parsel üzerine inşa edilmiştir. ... tapu kaydına göre tapuda kat irtifakı kurulmamıştır. Sözleşme gereği 9 dükkân, 2 daire yükleniciye, 6 daire ise arsa sahiplerine aittir. Davacı yüklenici ile yükleniciden bağımsız bölüm satın alan 3. kişiler kendilerine ait olan bağımsız bölümlerin tapu kayıtlarının iptali ile adlarına tescili isteminde bulunduklarından fiilen yapılan binadaki her bir bağımsız bölüme düşen arsa paylarının tayin olunacak uzman bilirkişi aracılığıyla belirlenmesi ve bu bağımsız bölümlerin numaraları ve ait olduğu arsa payları zikredilmek suretiyle yüklenici ve 3. şahıslar adına tesciline karar verilmesi gerekir. Bilirkişiden kat irtifakı kurulmasına esas olacak şekilde bağımsız bölümleri ve arsa paylarını gösterir şekilde rapor alınmadan infazı kâbil olmayacak şekilde karar verilmesi HUMK’nın 388 ve 389. maddelerine aykırıdır.
-
-…
-
-SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz eden davalının sair temyiz itirazlarının reddine, 2. bent gereğince temyiz olunan kararın BOZULMASINA …
+> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 10/11 · sıra 388-403. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 15. HD 2008/2364 K.
 
@@ -205,7 +191,7 @@ Davalı vekili cevap dilekçesinde özetle; davacı tarafın iddialarının ası
 
 …
 
-İlk derece mahkemesince;"...Davanın KISMEN KABULÜ ile, Kocaeli ili, Derince ilçesi Ş.Çınarlı mah. 2662 ada 18 parselde kayıtlı taşınmazın 23.11.2021 tarihli harita mühendisi bilirkişisi Mehmet Rıfat Baltacı’nın raporunun 4.sayfasında kırmızı renkle işaretlenen bölümdeki ipoteğin fekkine, tahsil edilen 256.000,00-TL nin davalıdan alınıp davacılara verilmesine, Fazlaya ilişkin talebin reddine ..." şeklinde hüküm kurulmuştur.
+İlk derece mahkemesince;"...Davanın KISMEN KABULÜ ile, Kocaeli ili, Derince ilçesi Ş.Çınarlı mah. 2662 ada 18 parselde kayıtlı taşınmazın 23.11.2021 tarihli harita mühendisi bilirkişisi ...’nın raporunun 4.sayfasında kırmızı renkle işaretlenen bölümdeki ipoteğin fekkine, tahsil edilen 256.000,00-TL nin davalıdan alınıp davacılara verilmesine, Fazlaya ilişkin talebin reddine ..." şeklinde hüküm kurulmuştur.
 
 …
 

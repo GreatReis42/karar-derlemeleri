@@ -25,12 +25,18 @@ Kıdem tazminatına esas alınacak olan ücretin tespitinde 4857 sayılı İş K
 
 ## Yargıtay HGK 2022/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770042300)
+
 Kıdem süresinin hesaplanması ise 1475 sayılı İş Kanunu’nun 14. maddesinin 2. fıkrasında düzenlenmiştir. Anılan maddeye göre; işçilerin kıdemlerinin, hizmet akdinin devam etmiş veya fasılalarla yeniden akdedilmiş olmasına bakılmaksızın aynı işverenin bir veya değişik işyerlerinde çalıştıkları süreler gözönüne alınarak hesaplanacağı hüküm altına alınmış; işyerlerinin devir veya intikali yahut herhangi bir suretle bir işverenden başka bir işverene geçmesi veya başka bir yere nakli hâlinde işçinin kıdeminin, işyeri veya işyerlerindeki hizmet akitleri sürelerinin toplamı üzerinden hesaplanacağı düzenlenmiştir. Bununla birlikte her bir fesih şeklinin kıdem tazminatına hak kazanacak şekilde gerçekleşmesi, hizmet birleştirmesi için şarttır. İstifa etmek suretiyle işyerinden ayrılan işçi kıdem tazminatına hak kazanmayacağından, istifa yoluyla sona eren çalışmalar kıdem tazminatı hesabında dikkate alınmaz.
 
 ## Yargıtay HGK 2022/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761757700)
+
 4857 sayılı İş Kanunu uyarınca bazı ödemelerde geniş anlamda ücret dikkate alınmaktadır. Örneğin Kanun’un 17. maddesinin son fıkrasına göre ihbar tazminatının hesabında 32. maddenin 1. fıkrasında yazılan ücrete ek olarak işçiye sağlanmış para veya para ile ölçülmesi mümkün sözleşme ve Kanundan doğan menfaatler de göz önünde tutulur. Benzer durum kıdem tazminatının hesabında da görülmektedir. Zira 4857 sayılı İş Kanunu’nun 120. maddesi ile hâlen uygulanmakta olan mülga 1475 sayılı İş Kanunu’nun 14. maddesi uyarınca, asıl ücrete ilaveten işçiye sağlanmış olan para ve para ile ölçülmesi mümkün akdî ve kanundan doğan menfaatler de kıdem tazminatı hesabında dikkate alınır.
 
 ## Yargıtay HGK 2021/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720110500)
 
 4857 sayılı İş Kanununda kıdem tazminatı ile ilgili bir düzenlemeye yer verilmemiş, Kanun’un Geçici 6. maddesinde kıdem tazminatı fonu kurulması öngörülmüştür. Ancak, kıdem tazminatı fonuna ilişkin kanunun yürürlüğe gireceği tarihe kadar işçilerin kıdemleri için 1475 sayılı İş Kanununun 14. maddesi hükümlerine göre kıdem tazminatı hakları saklı tutulmuştur. 4857 sayılı İş Kanunu’nun 120. maddesi ile de 25.08.1971 tarihli ve 1475 sayılı İş Kanunun 14. maddesi dışındaki diğer maddelerinin yürürlükten kaldırıldığı belirtilmiştir.

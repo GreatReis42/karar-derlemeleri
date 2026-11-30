@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2009/11473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887384900)
+
 İcra ve İflas Kanunu'nun 138 inci maddesine göre satış ve paraya çevirme gibi bütün alacaklıları ilgilendiren masrafların öncelikle ayrılacağı ifade edilmiştir. Vekâlet ücreti ise bütün alacaklıları ilgilendiren alacaklardan olmadığından, ancak ilgili sıranın hesaplanmasında dikkate alınabilir. Bu itibarla şikâyetçinin bu kalem alacağa yönelik itirazının kabulü gerekirken, yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
 
 …
@@ -125,6 +127,8 @@ Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık gö
 
 ## Ankara BAM 21. HD 2026/228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200484900)
+
 Davacı dava dilekçesinde özetle; Davalı Banka tarafından Gaziantep 3. Noterliği'nin 26/11/2017 tarih ve 25154 yevmiye no'su ile ... Bankası A.Ş. tarafından gönderilen hesap kat ihtarnamesi ile kredi hesaplarının kat edildiğini, usulüne uygun eş muvafakati alınmadığını, bu nedenle kefaletin geçerli olmadığını, Davacı bankanın, aleyhine başlattığı Gaziantep 13.İcra Müdürlüğü'nün 2017/107358 Esas sayılı icra takibinin kefaletin geçerli olmaması nedeni ile iptali gerektiğini ileri sürerek borçlu olmadığının tespitine ve davalı tarafın kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -162,6 +166,8 @@ Asıl ve birleşen dava davalısı ... ... Sigorta Şirketi vekilinin istinaf ka
 
 ## İstanbul BAM 17. HD 2026/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189089200)
+
 Karar davalı vekili tarafından istinaf edilmiştir.DAİREMİZİN 2025/928 E- 2025/1016 K SAYILI 16/07/2025 TARİHLİ KARARI İLE; Davacı dava dilekçesinde, İİK 177/4. fıkrası yanında, İİK 177/1 ve 2. Fıkra hükümlerine de dayanarak doğrudan iflas talebinde bulunduğu, davaya dayanak ilamlı takibin iptaline karar verildiğine göre, bu durumda Mahkemece ilamlı takibinin iptaline ilişkin İcra Mahkemesi kararının akıbetinin ve İcra mahkemesince verilen karara karşı kanun yollarına başvuruda bulunulup bulunulmadığının araştırılarak, kanun yoluna başvurulmuş ise İstinaf incelemesi sonucu ortadan kaldırılması veya temyiz incelemesi sonucu bozulması halinde ve takibin usulüne uygun yapıldığına sonuç itibariyle karar verilmesi halinde, yargılama yapılarak İİK 177/4 fıkrası gereğince değerlendirme yapılarak sonucuna göre karar verilmesi, İcra mahkemesinin takibin iptaline ilişkin kararının bu şekilde kesinleşmesi halinde ise, davacının dayandığı İİK 177/1 ve 2.
 Fıkrasındaki diğer doğrudan iflas nedenleri bakımından gerekli araştırma yapılarak, dayanılan doğrudan iflas koşullarının oluşup oluşmadığının değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmesinin isabetli görülmediği, diğer taraftan dosya kapsamında, İİK 166/2 fıkrası uyarınca usulüne uygun ilanların yapıldığına dair ilanlara da rastlanılmadığı, somut olayda Mahkemece İİK 166/2 fıkrasında öngörülen usulüne uygun ilanların yapılıp yapılmadığı araştırılmadan, ilanlara ilişkin müzekkere cevapları dosya kapsamına eklenmeden, karar tarihli duruşma zaptında ilanların yapıldığı belirtilerek yazılı şekilde karar verilmesi de isabetsiz olduğu gerekçesi ile ilk derece Mahkemesi kararının kaldırılmasına karar verilmiştir.Dairemizin kaldırma kararından sonra ilk derece Mahkemesinin 2025/697 E-2025/1136 K sayılı 16/10/2025 tarihli kararı ile;Küçükçekmece 4.
 İcra Hukuk Mahkemesi’nin 2024/910 Esas – 2024/1009 Karar sayılı ve 31.12.2024 tarihli kararı ile söz konusu takibin 250.000 USD asıl alacak ve 5.388,70 USD faiz yönünden iptaline karar verildiği, kararın asıl alacak yönünden iptali içermekte ise de bununla birlikte takibe konu ilamdaki birlikte asıl alacak ve faiz yönünden iptal kararı verilmiş olup icra takibi vekalet ücreti ve yargılama gideri alacağı yönünden takibin devam ettiğinin anlaşıldığı, İcra ve İflas Kanunun 177/1-4. bendinde, ilama müstenit alacağın icra emriyle istendiği halde ödenmediği takdirde, Türkiye’de bir yerleşim yeri veya mümessil, bulunan borçlunun dinlenmek için kısa bir müddetle mahkemeye çağırılacağı düzenlendiği, somut davada, davacı alacağı ilama dayanmakla birlikte, ilamdaki faiz ve ferileri bakımından takibin aynen devam ettiği dikkate alındığında davacının söz konusu ilama dayanan alacağın ödenmesi için icra takibi başlattığı ve yapılan tebligatlara rağmen davalı borcu ödediğine dair beyanda bulunmadığı, eldeki davada davacı alacaklı İİK 177/4 uyarınca bendine göre doğrudan doğruya iflas talebinde bulunduğu belirtilerek davanın kabulüne;
@@ -172,6 +178,8 @@ Fıkrasındaki diğer doğrudan iflas nedenleri bakımından gerekli araştırma
 Bakırköy 1. Asliye Ticaret Mahkemesinin 2025/697 Esas, 2025/1136 Karar sayılı ve 16/10/2025 tarihli kararının 6100 sayılı HMK'nun 353/1-a.6 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148344800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İlk derece Mahkemesi kararı ile; İİK'nun 265. maddesi gereğince ihtiyati hacze itiraz nedenleri sınırlı olup, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edilebileceği düzenlenmiştir. İtiraz eden vekili itiraz dilekçesinde, ihtiyati haczin şartları oluşmadığından bahisle itiraz etmiştir.
 
@@ -186,6 +194,8 @@ Haczin kaldırılıp mahcuzun istihkak davacısına teslimi takip hukuku yönün
 "1-Aleyhine ihtiyati haciz kararı verilen ... Ltd. Şti. vekilince ihtiyati haciz kararına karşı yapılmış itirazın kabulü ile, 06/12/2024 tarihli ihtiyati haciz kararının mahkemenin görevsizliği yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152889100)
 
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesin kararıyla; Asıl dava açısından durum değerlendirildiğinde; çekteki imzanın davacıya ait olup olmadığının tespiti uzmanlık gerektirdiğinden bilirkişi raporu alınması gerekmiştir. Dosya içerisinde yer alan bilirkişi raporunda; davaya konu çekteki imzanın davacı şirketin yetkilisine ait olmadığı şeklinde görüş ve kanaat bildirilmiş olup, imza itirazının mutlak def'ilerden olması karşısında davacının davaya konu çek nedeniyle davalılara borçlu olmadığının tespitine,Birleşen dava açısından durum değerlendirildiğinde ise; birleşen davacı çekin keşidecisi olup, imzasını inkar etmemektedir.
 

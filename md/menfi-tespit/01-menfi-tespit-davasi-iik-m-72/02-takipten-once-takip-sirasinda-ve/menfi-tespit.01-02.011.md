@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983971600)
+
 Dava; ticari satım sözleşmesinden kaynaklanan açık hesap alacağının tahsili istemiyle başlatılan icra takibin nedeniyle borçlu olmadığının tespitine ilişkindir.
 
 …
@@ -39,6 +41,8 @@ HÜKÜM:Yukarıda ayrıntısı ile açıklanan nedenlerle;Davacı vekilinin isti
 
 ## İstanbul BAM 43. HD 2023/1156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951690700)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati tedbir talebi hakkında yapılan inceleme ve değerlendirme sonunda, "...İİK'nin 72/2. maddesine göre İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir. İİK'nin 72/3. maddesinde ise İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez.
 
 …
@@ -53,6 +57,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati tedbir talep eden davacı 
 
 ## İstanbul BAM 12. HD 2023/1150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916414500)
+
 …
 
 : Açılan dava, İİK 72. maddesi uyarınca icra takibinden önce açılan kambiyo senetlerine dayalı menfi tespit davasıdır. İİK nın 72. maddesine göre, borçlu, icra takibinden önce veya icra takibinden sonra borçlu bulunmadığını ispat için menfi tespit davası açabilir. Bu dava maddi hukuk ve usul hukuku bakımından genel hükümlere dayalıdır. Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. Davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukukî ilişkiyi (meselâ borcu) sadece inkâr etmekle yetinmekte ise, yani bu hukukî ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise ispat yükü davalıya düşer.Menfi tespit davasını açan davacı (borçlu), davalının (alacaklı) varlığını iddia ettiği hukukî ilişkinin hiç doğmadığını iddia etmeyip, bilakis bu ilişkinin doğduğunu bildirerek başka bir nedenle hukukî ilişkinin geçersiz olduğunu veya son bulduğunu ileri sürmekte ise bu iddiayı ispat yükü yine davacıya düşer. Kambiyo senetleri mücerret kıymetli evrak niteliğine sahip olduklarından bu senetlerde yer alan hak, temel borç ilişkisinden bağımsızdır.
@@ -63,6 +69,8 @@ Temel borç ilişkisinin taraflarından birinin bir kambiyo senedi düzenleyip l
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/1089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915693100)
 
 Davacı vekili dava dilekçesinde özetle; Davacı müvekkili ile davalı arasında iki adet aracın satışı ve iki adet aracın alımı sözleşmesi yapıldığını, müvekkili üzerine de 130.000,00 TL vermeyi borçlandığını, müvekkilinin borcunu ifa ettiği halde davalı bir türlü ifaya yanaşmadığını, kendi vermesi gereken araçların devrini vermediğini, müvekkilinin çok zorlanarak, araya ortak tanınan bir çok hatırlı insanlar sokarak, çok zorla araçların devrini aldığını, buna rağmen davalı Gebze İcra Müdürlüğü'nün 2021/19466 Esas sayılı takibi ile örnek (7) ödeme emri gönderdiğini, fazlaya ilişkin haklarını saklı tutarak faiz talebi ile beraber 81.000,00 TL. para istediğini, buna ilişkin ödeme emrinin müvekkiline 16.08.2021 tarihinde tebliğ edildiğini, 17.08.2021 tarihinde de müvekkilinin Iğdır İcra Dairesinden 2021/1476 Muh. numarası ile itiraz ettiğini, takibin bu şekilde durdurulduğunu, davalı müvekkilini icra tehdidi altında bıraktığını, her ne kadar süresinde itiraz edilmiş olsa da, icra takibi durmuş olsa da tehdidin ortadan kalkmadığını, davacının iş bu davayı borca itiraz sonrasında açmasında Yargıtay Hukuk Genel Kurulu'nun 18.01.2021 tarih, 2011/19-622 Es.
 
@@ -84,6 +92,8 @@ Dava; menfi tespit istemine ilişkindir.
 
 ## İstanbul BAM 17. HD 2023/1074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952423000)
+
 …
 
 : Dava, sözleşme ilişkisine istinaden verildiği iddia edilen senet sebebiyle borçlu olmadığının tespiti talebine ilişkin olup aynı zamanda söz konusu senedin, 3. kişileri kapsayacak şekilde ödenmemesi yönünde ihtiyati tedbir kararı verilmesi talep edilmiştir. İhtiyati tedbir, 6100 sayılı Hukuk Muhakemeleri Kanununun onuncu kısım birinci bölümünde geçici hukuki korumalar üst başlığı ile 389 ve devamı maddelerinde düzenlenmiştir. Kanunun 389/1 maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." ve yine Kanunun 390/3 maddesi "Tedbir talep eden taraf, dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır." hükümlerini içermektedir.
@@ -94,6 +104,8 @@ Ayrıca söz konusu maddenin 2. ve 3. fıkralarında ise, icra takibinden önce 
 
 ## İstanbul BAM 14. HD 2023/1037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912157900)
+
 Davacı ise çekin dava tarihinden sonra iade edildiğini ve dava tarihi itibariyle güncel bir icra tehdidi altında bulunan davacının menfi tespit davası açma hakkının bulunduğunu ileri sürmektedir. Çekin Cumhuriyet Savcılığına dava tarihinden sonra iletilmiş olması ve çekin henüz davacıya iade edilmemiş olması nedeniyle, menfi tespit davası açılmasından davacının hukuki yararı bulunmaktadır. İİK'nın 72. maddesi gereğince, icra takibinden önce veya takip sırasında menfi tespit davası açılabilir. Bu nedenle, henüz hakkında icra takibi başlatılmamış olan bir borçlu güncel bir icra tehdidi altında bulunduğu takdirde borçlu olmadığının tespitine karar verilmesini talep edebilir. Davacının, dava konusu çeki düzenleyerek davalı şirkete teslim ettiği ve bu çekin davalılar arasındaki kredi sözleşmesine istinaden davalı bankaya verildiği sabittir. Davacının iddiası çekin bedelsizliği ve tahrifatı iddiasına dayanmakta olup kural olarak bu tür bir davayı açmakta davacının hukuki yararı bulunmaktadır.
 Bu nedenle davacı ile davalı şirket arasındaki ilişkide sözleşme ve kambiyo hukukunun tahrifata ilişkin ilkelerinin, banka yönünden ise tahrifata yönelik ilkelerinin değerlendirilerek ve çekin dava tarihi ile dava tarihinden sonraki akıbeti araştırılarak, bu çek nedeniyle davacının ayrı ayrı davalılara borçlu olup olmadığının değerlendirilerek karar verilmesi gerekir. Davacı tarafından ileri sürülen sahtelik iddiası mutlak defi olup herkese karşı ileri sürülebilir. Mahkemece menfi tespit ilkelerine göre uyuşmazlığın çözümlenmesi gerekirken, bir tazminat davası bulunmadığı halde çekten kaynaklı bir zarar bulunup bulunmadığı ile bankanın çekleri iade etmesi nedeniyle bir zarar bulunmadığı gerekçesiyle talebin reddine karar verilmesi doğru görülmemiştir.
 
@@ -102,6 +114,8 @@ Bu nedenle davacı ile davalı şirket arasındaki ilişkide sözleşme ve kambi
 KARAR: Yukarıda açıklanan gerekçelerle: 1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Adana BAM 9. HD 2023/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961498700)
 
 Davacı vekili, müvekkilinin kardeşi olan ... ...'ın 05/04/2016 tarihinde vefat ettiğini, müvekkilinin kardeşinin borçlarından sorumlu olmamak için yasal süresi içinde mirası reddettiğini, alacaklı banka tarafından mirası red süresi dolmadan mirasçılar hakkında icra takibi başlatıldığını, müvekkiline gönderilen ödeme emrinin, tebligat üzerinde mernis şerhi olmamasına rağmen TBK 21 gereği muhtara tebliğ edildiğini, müvekkili yönünden takibin usulsüz olarak kesinleştirildiğini, davalı bankanın mirası red süresi geçmeden takip başlattığını, müvekkilinin icra dosyasından habersizken mirası reddettiğini ve borçlu olmadığını, dava konusu icra dosyasının davalı ... ...
 
@@ -123,6 +137,8 @@ Menfi tespit davası, icra takibinden önce açılabileceği gibi, takipten sonr
 
 ## İstanbul BAM 44. HD 2023/999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942058400)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın KABULÜNE, Davacının İstanbul ... İcra Dairesinin ...
 
 …
@@ -135,6 +151,8 @@ Dayanılan hukukî ilişkinin gerçekten mevcut olmadığı icra takibine maruz 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 1. Asliye Ticaret Mahkemesi'nin 02/05/2019 tarih ve 2017/53 E. 2019/433 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943874700)
 
 Sayılı dosyasındaki takibe konu bono üzerindeki ciranta imzasının kendisine ait olmadığını iddia etmiş ise de yapılan incelemeler sonrası bu imzanın davacı tarafa ait olduğu ortaya çıktığını, kararda icra inkar tazminatına ilişkin taleplerinin red diğini, müvekkilin alacağını tahsil edemediğinden ekonomik zarara uğradığını, yapılan bilirkişi incelemeleri sonucunda takibe konu çek üzerindeki imzanın davacı tarafa ait olduğu kesinleştiğini, Mahkeme tarafından davanın reddine karar verilip tarafıN haklı bulunmasına, davalının borçlu olduğu sabit olamasına rağmen kötü niyet tazminatına hükmedilmediğini, İstinaf incelemesi sonucunda işbu haksız kararın icra inkar tazminatına ilişkin hükmümün kaldırılarak davacının icra inkar tazminatına hükmedilmesi gerekmektedir. Davacının dava miktarının %20'sinden aşağı olmamak kaydıyla icra inkar tazminatına mahkum edilmesini talep ettiğini, bu sebeplerle yerel mahkemece verilen kararın usul ve yasaya aykırı olduğunu belirterek ilk derece mahkemesi kararının kaldırılarak davanın düzeltirelerek ononmasını, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir. Gerekçe ve Sonuç:HMK'nın 355.
 Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;Dava İİK'nın 72/1. maddesi uyarınca icra takibinden sonra açılan menfi tespit, istemine ilişkindir. Somut olayda ; takip konusu bonodaki imzanın davacı borçluya ait olmadığı ileri sürülmüş, yargılamanın devamında mahkemece imza incelemesi yaptırılmış, ibraz olunan bilirkişi raporunda "inceleme konusu, 06/11/2013 tanzim tarihli 67.000/Altmışyedibin TL bedelli, 05/08/2014 tediye tarihli senedin arka yüzünde "..." içerikli el yazıları altında atılı bulunan 1.ciranta imzasının ve cirantaya ilişkin yazıların davacı ...'in el ürünü olduğu " tespit edilmiş, davacı vekili 28.03.2019 tarihli ıslah dilekçesi ile uyuşmazlık konusu bononun davalı alacaklıya bono bedelini tahsil etmesi için ciro yoluyla verildiği , bononun mal, hizmet veya para karşılığının bulunmadığı iddiasına dayanılarak borçlu olunmadığının tespiti talep edilmiştir.
@@ -149,6 +167,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 14. HD 2023/960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919884100)
+
 Zira borçlunun icra takibinden önce veya sonra menfi tespit davası açabilmesi için borçlu olmadığının tespitinde hukuki yararının bulunması şarttır. Somu olayda da asıl dava, karşı davacının borçlu olmadığının tespitini istediği icra takibine ilişkin itirazın iptali davası olup karşı davacı-asıl davalı, borçlu olmadığına ilişkin savunma sebeplerini asıl davada ileri sürebilecektir. Bu nedenle, karşı davası ile bu yönde de ayrı bir menfi tespit davası açmasında hukuki yararı bulunmamaktadır. Bu nedenle mahkemece karşı davada menfi tespit talebi yönünden usulden ret kararı verilmemesi hatalı olmuştur. Ayrıca, mahkemece bu ayırım yapılmadan karşı davadaki toplam dava değeri olan 163.335,60 TL üzerinden karşı davacı aleyhine tek ve daha fazla vekalet ücretine hükmedilmesi de hatalı olmuştur.
 Açıklanan bu sebeplerle, dosya üzerinden yapılan incelemede, HMK'nın 352/1.b.2 maddesi uyarınca, asıl davalı- karşı davacı vekilinin istinaf sebeplerinin (karşı davada hükmedilen vekalet ücretine ilişkin) kısmen kabulü ile karşı davanın menfi tespit talebi yönünden usulden reddine; diğer hususlarda ilk derece mahkemesi hükmü aynen tekrar edilerek, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına karar vermek gerekmiştir. Yeniden hüküm kurulurken istinaf edenin sıfatı nazara alınarak ilk derece mahkemesi karar tarihine göre karşı davada karşı taraf lehine vekalet ücretine hükmedilmiştir.
 
@@ -157,6 +177,8 @@ Açıklanan bu sebeplerle, dosya üzerinden yapılan incelemede, HMK'nın 352/1.
 Karşı dava yönünden; 1-Karşı davadaki menfi tespit talebinin HMK'nın 114/1-h ve 115/2.maddeleri uyarınca usulden reddine, mal bedelinin iadesi talebinin esastan reddine …
 
 ## İstanbul BAM 12. HD 2023/932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907326100)
 
 …
 

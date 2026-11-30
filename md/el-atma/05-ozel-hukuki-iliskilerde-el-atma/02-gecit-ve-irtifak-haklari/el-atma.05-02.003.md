@@ -8,8 +8,8 @@ konu:
   - "II. GEÇİT VE İRTİFAK HAKLARI"
 bolum: "05-02"
 parca: "3/5"
-sira: "1343-1357"
-karar_sayisi: 15
+sira: "1343-1358"
+karar_sayisi: 16
 onceki: "el-atma.05-02.002.md"
 sonraki: "el-atma.05-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1GHPDJqIk8VpBFaT41bxJtvhVlCTxoY0O/view"
@@ -18,13 +18,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # II. GEÇİT VE İRTİFAK HAKLARI
 
-> Av. Hakan Dimdik, "El Atmanın Önlenmesine İlişkin Emsal Kararlar" › §5. ÖZEL HUKUKİ İLİŞKİLERDE EL ATMA › II. GEÇİT VE İRTİFAK HAKLARI · parça 3/5 · sıra 1343-1357. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "El Atmanın Önlenmesine İlişkin Emsal Kararlar" › §5. ÖZEL HUKUKİ İLİŞKİLERDE EL ATMA › II. GEÇİT VE İRTİFAK HAKLARI · parça 3/5 · sıra 1343-1358. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 11. HD 2020/2721 K.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606432100)
 
-Davacı vekili, müvekkili şirket aleyhine kamulaştırmasız el atma sebebiyle açılan davada Silivri Asliye Hukuk Mahkemesi’nin 2006/50 E. - 2006/988 K. sayılı kararı ile davacının davasının kısmen kabulüne karar verildiğini, anılan davanın davacısı Sebahat Keskin tarafından müvekkili şirket aleyhine başlatılan icra takibi sonucunda 3.931,50 TL ödeme yapıldığını, mahkeme kararına konu olayın dağıtım sisteminin işletilmesi ile ilgili olup, müvekkili ile davalı arasında imzalanan 24/07/2006 tarihli İşletme Hakkı Devir Sözleşmesinin 7.4 ve 7.6 maddeleri gereğince sorumluluğun davalıya ait olduğunu ileri sürerek, mahkeme kararına istinaden dava dışı şahsa icra takibi sonucu ödenen 3.931,50 TL'nin 10/05/2007 ödeme tarihinden itibaren uygulanacak avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davacı vekili, müvekkili şirket aleyhine kamulaştırmasız el atma sebebiyle açılan davada Silivri Asliye Hukuk Mahkemesi’nin 2006/50 E. - 2006/988 K. sayılı kararı ile davacının davasının kısmen kabulüne karar verildiğini, anılan davanın davacısı ... tarafından müvekkili şirket aleyhine başlatılan icra takibi sonucunda 3.931,50 TL ödeme yapıldığını, mahkeme kararına konu olayın dağıtım sisteminin işletilmesi ile ilgili olup, müvekkili ile davalı arasında imzalanan 24/07/2006 tarihli İşletme Hakkı Devir Sözleşmesinin 7.4 ve 7.6 maddeleri gereğince sorumluluğun davalıya ait olduğunu ileri sürerek, mahkeme kararına istinaden dava dışı şahsa icra takibi sonucu ödenen 3.931,50 TL'nin 10/05/2007 ödeme tarihinden itibaren uygulanacak avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, rücu davalarındaki zamanaşımı süresinin 2 yıl olduğunu, ödeme yapıldığı tarih dikkate alındığında bu sürenin geçtiğinden dolayı alacağın zamanaşımına uğradığını, özelleştirme modeli gereği bilanço çalışmaları yapılarak şirket tarafından devre esas mizan düzenlendiğinden ve beyan edilen mizan kayıtları esas alınarak “devre esas bilanço” düzenlendiğinden bu suretle geçmişe yönelik borç ve alacak işlemlerinin kesinleştiğini, bu sebeple müvekkilinden talepte bulunulmasının ihale şartnamesi ve hisse satış sözleşmesine aykırı olduğunu, ayrıca davacının İşletme Hakkı Devir Sözleşmesinin 18.6 maddesi gereğince de müvekkilinden herhangi bir talepte bulunamayacağını, davacı tarafından Silivri Asliye Hukuk Mahkemesi'nde açılan davadan müvekkiline haber verilmediğinden faiz ve icra giderleri talebinin taraflar arasında imzalanan İHDS’ye aykırı olduğunu, davanın kabul edilmesi halinde dahi müvekkilinin sadece mahkemece hükmedilen bedel kadar olduğunu savunarak, davanın reddine karar verilmesini talep etmiştir.
 
@@ -162,7 +162,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı ...'ın temyiz itirazlarının
 
 …
 
-... 5. Asliye Hukuk Mahkemesinin 2008/140 Esas sayılı dosyası ile verilmiş ve kesinleşmiş mahkeme kararı bulunduğundan kesin hüküm nedeniyle davanın reddi gerektiğini, mülkiyet hakkının ihlal edilmesi nedeniyle davanın reddi gerektiğini savunmuşlar, mahkemece davacılardan 6 parsel maliki Yüksel Perihan Demiriz davasından feragat ettiğinden bu davacı yönünden açılan davanın feragat nedeniyle reddine, davacı 40 parsel yöneticisi tarafından açılan dava nedeniyle yapılan incelemede; dava konusu 40 ve 6 parsel sayılı taşınmazların birbirleri lehine ve aleyhine konulmuş irtifak haklan bulunduğu, mülkiyet hakkına ilişkin bulunan irtifak hakkının kullanımını engelleyici her iki parsel yönetimleri tarafından alınacak kararların tüm malikleri katılımı ve onayı halinde geçerli kat malikleri kurulu karan haline gelebileceği bunun dışında sayısal çoğunlukla alınan kararların mülkiyet hakkı kapsamında hiçbir geçerliliğinin bulunmadığı, mahkemece yapılan keşif ve dava konusu taşınmazla ilgili ... 5. Asliye Hukuk Mahkemesinin (.... Asliye Hukuk Mahkemesi) 2008/140 E. - 2009/160 K. sayılı kararının incelenmesi sonucu;
+... 5. Asliye Hukuk Mahkemesinin 2008/140 Esas sayılı dosyası ile verilmiş ve kesinleşmiş mahkeme kararı bulunduğundan kesin hüküm nedeniyle davanın reddi gerektiğini, mülkiyet hakkının ihlal edilmesi nedeniyle davanın reddi gerektiğini savunmuşlar, mahkemece davacılardan 6 parsel maliki ... davasından feragat ettiğinden bu davacı yönünden açılan davanın feragat nedeniyle reddine, davacı 40 parsel yöneticisi tarafından açılan dava nedeniyle yapılan incelemede; dava konusu 40 ve 6 parsel sayılı taşınmazların birbirleri lehine ve aleyhine konulmuş irtifak haklan bulunduğu, mülkiyet hakkına ilişkin bulunan irtifak hakkının kullanımını engelleyici her iki parsel yönetimleri tarafından alınacak kararların tüm malikleri katılımı ve onayı halinde geçerli kat malikleri kurulu karan haline gelebileceği bunun dışında sayısal çoğunlukla alınan kararların mülkiyet hakkı kapsamında hiçbir geçerliliğinin bulunmadığı, mahkemece yapılan keşif ve dava konusu taşınmazla ilgili ... 5. Asliye Hukuk Mahkemesinin (.... Asliye Hukuk Mahkemesi) 2008/140 E. - 2009/160 K. sayılı kararının incelenmesi sonucu;
 120 blok numaralı (40 parsel) malikler tarafından 118 numaralı (6 parsel) malikleri aleyhine apartmanların inşaatının bittiği tarihten itibaren 30 yıldan beri 2 parsel arasına engelleyici herhangi bir sınır işareti konulmadığı halde davalıların 2 parsel arasına duvar ve çit çekerek irtifaklı alanlara tecavüz edildiğini ve bunun önlenmesinin istendiğini, yapılan keşif sonucu bilirkişi krokisinde gösterilen B kapısının açık tutulduğu A kapısının kapalı veya açık olmasının önemi bulunmadığı B kapısı kullanılarak irtifak hakkından yararlanmanın mümkün bulunduğu C kapısının her iki tarafın denize ulaştıkları kapı olduğundan kapalı tutulmasının davacı tarafın deniz tarafına gitme haklarını kısıtladığı bu sebeple A ve B harfleriyle gösterilen noktalar arasındaki çitle ilgili davanın reddi, C harfli kapı ile ilgili davanın kabulü ile müdahalenin önlenmesine karar verildiği, kararın yargıtay incelemesi sonucu onanarak kesinleştiği anlaşılmış olup mahkeme kararı ile birlikte değerlendirildiğinde dava konusu 6 sayılı parselin mülkiyet hakkının sınırlarını belirleyici şekilde tel çit çekmesi halinde 40 parselin havuz ve tenis kortuna ulaşımını sağlayan B kapısının açık bulunması irtifak
 hakkının kullanımını engellenmediği gibi, aynı konuda bir kısım kat malikleri arasında görülen ve bu dosya bakımından da kuvvetli delil teşkil eden mahkeme kararı nazara alınarak davacı 40 parsel yönetimini açtığı davanın reddi gerektiği her ne kadar bu davanın 6 parsel maliklerinin tamamına yönelik açılması gerekmekte ise de davanın reddi gerektiğinden işin uzamaması bakımından bu eksikliğin giderilmesi gerekli olmadığı, müdahillerin talebinin 6 parsel yönetimi aleyhine açılan davanın danışıklı olması gerekçesi karşısında 6 parsel maliki olmaları nedeniyle iddia ve taleplerinin kabulüne karar verilmiş, hüküm davacı ...Büyük Blok Yönetimi vekili tarafından temyiz edilmiştir.
 
@@ -247,5 +247,17 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 Tarafların temyizi üzerine kararı bozulan mahkemece bozma ilamına uyulduğuna göre, salt bozmada değinilen hususların eksiksiz yerine getirilmesi gerekir. Dairenin 04.03.2014 gün 2013/16443 E.-2014/3854 K. sayılı bozma ilamında, dava konusu taşınmazda DSİ kanalet hattının bulunduğu, kanalet geçirilmesi ile davalı ... lehine irtifak hakkı kurulmuş sayılacağından, idarenin taşınmaza müdahalesinin önlenmesi istenmeyip, sadece mecra hakkı karşılığı bedelin tazminat olarak talep edilebileceği belirtildiği halde mahkemece yerinde yaptırılan inceleme sonucu alınan bilirkişi kurulu rapor ve ek raporunda kanaletin geçtiği 178,79 m²'lik kısmın dışında kalan, yerinde yol olarak kullanılan ve davalılarca el atıldığı kanıtlanamadığından bozma öncesi verilen kısmi ret kararı kesinleşen 2491,42 m²'lik alanın da irtifak değeri olarak bir bedel belirlenip mahkemece bu rapora itibarla bozma kapsamı dışına çıkılarak hüküm kurulması, …
 
 …
+
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
+
+## Yargıtay 18. HD 2015/18172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195469600)
+
+Davacı vekili dava dilekçesinde,davalı idare tarafından direk dikilmek ve irtifak geçirilmek suretiyle el atıldığını ileri sürerek el atmanın önlenmesi talep etmiş, mahkemece davanın kabulüne karar verilmiştir.
+
+…
+
+Enerji nakil hattının davacının arazisi üzerinde ve açıktan geçirilmiş olması nedeniyle el atma gününde yürürlükte olan 743 sayılı Türk Kanunu Medenisi'nin 653/son maddesine göre idare lehine davacının taşınmazı üzerinde irtifak hakkı kurulmuş sayılır.Bu durumda kamu yararı kararı alınmamış olsa bile, irtifak kurulmuş sayılacağından idarenin o taşınmaza el atmasının önlenmesi istenmeyip, sadece irtifak hakkı karşılığı ve pilon yeri bedeli istenebilir. Bu husus nazara alınmadan yazılı gerekçeyle davanın kabulü doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …

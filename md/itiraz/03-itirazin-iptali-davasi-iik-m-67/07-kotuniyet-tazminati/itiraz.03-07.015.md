@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2023/1014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948844000)
+
 Anılan faturaların davalıya tebliğ ve teslim edildiğine dair bilgi ve belge de bulunmamaktadır. Tek başına fatura düzenlenmesi alacağın varlığını kanıtlamaya yeterli olmayıp, davacı, bu faturalara konu hizmeti verdiğini usulüne uygun delillerle ispatlayamamıştır. Buna göre mahkemece 2018 yılı Nisan ve Mayıs aylarına ilişkin faturalar yönünden davanın reddine karar verilmesinde de isabetsizlik bulunmamaktadır. 2-Ancak davacı 2017 yılından devredilen 7.524,95 TL cari hesap alacağı için de takip başlatmış, takibe itiraz üzerine bu alacak kalemi de dava değerine dahil edilerek takibe itirazın iptali talep edilmiştir. Her iki taraf ticari defterlerinde davacının 2017 yılından devredilen 7.524,95 TL alacağı bulunduğu konusunda uyuşmazlık bulunmamaktadır. Yine tarafların ticari defterlerinde 2018 yılı ilk ayında davalının 6.138,66 TL ödeme kaydı da işlenmiştir.
 Bu ödemenin mahsubundan davacının 1.386,29 TL daha cari hesap alacağı bulunmasına rağmen, mahkemece 2017 yılından devredilen alacak ile ilgili hiçbir değerlendirilme yapılmadan, bu alacak kaleminin de tamamen reddedilmesi doğru olmamıştır.3-Öte yandan mahkemece 2018 yılı Nisan ve Mayıs aylarına ilişkin faturaların sözleşmenin feshinden sonra düzenlendiği, davacının sözleşmenin feshinden sonra fatura düzenleyip takibe koyması nedeniyle kötü niyetli olduğu gerekçesiyle, bu faturalar yönünden davacı alacaklı aleyhine kötü niyet tazminatına hükmedilmiştir.İİK'nın 67/2 fıkrası uyarınca takibinde haksız ve kötü niyetli görülürse alacaklı, diğer tarafın talebi üzerine sonra kötü niyet tazminatına mahkum edilebilir. Davacı takipten önce düzenlediği ihtarnamede feshi kabul etmediği ve hizmet vermeye devam ettiğini beyan etmiştir. Davacı sözleşmenin halen yürürlükte olduğunu ileri sürmüş olup, davacının Nisan ve Mayıs ayları fatura alacağını kötü niyetli takibe konu ettiğine dair dosyada bilgi ve belge bulunmamaktadır.
 
@@ -31,6 +33,8 @@ ile kabulü ile HMK'nın 353/1.b.2 bendi gereğince ilk derece mahkemesi kararı
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan REDDİNE,2-Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2018/672 Esas, 2019/878 Karar ve 19/09/2019 tarihli kararının HMK'nın 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920474300)
 
 21/2.) Bu hüküm, fatura içeriğinden kabul edilen hususlara ilişkin olarak, faturayı düzenleyenin lehine; adına fatura düzenlenenin aleyhine bir karine getirmektedir. Bu karine, faturanın ispat gücüne yönelik bir düzenlemeyi ortaya koymaktadır...
 Faturaların tebliğ edildiğinin alacaklı tarafça kanıtlanamaması ya da kanıtlanıp da süresinde iade edildiğinin borçlu tarafça kanıtlanması halinde, borçlu taraf alacaklının hizmet vermediğini savunmakta ise, faturaya konu hizmetin verildiğinin alacaklı tarafça kanıtlanması; borçlunun faturaları tebliğ alıp süresinden sonra iade etmesi halinde de faturanın alacaklı tarafça gönderilmesi şeklindeki icabı, borçlunun (faturayı defterine kaydetmemek ve hizmet almadığını savunmak suretiyle), kabul etmemesi ya da borçlunun faturayı kendi defterine kaydetmekle birlikte süresinde itiraz ve iade etmesi halinde hizmetin verildiğini yine alacaklının kanıtlaması gerekeceğinden, bu doğrultuda alacaklının delillerinin toplanıp değerlendirilmesi, şayet borçlunun faturaları kendi defterlerine kaydetmesi (faturaları deftere kayıt öncesinde ya da sonrasında süresi geçtikten sonra itiraz ve iade etmiş olması) halinde alacaklının (hizmet vermiş olsun ya da olmasın) HMK'nın 222. (6762 sayılı TTK'nın 84. ve 85.) maddesi uyarınca alacağını ispatladığının kabul edilmesi gerektiği gözetilmelidir.." şeklindedir. Yargıtay 23. Hukuk Dairesinin 10/02/2016 tarihli 2015/4576 E. 2016/621 K. sayılı, Yargıtay 23.
@@ -75,6 +79,8 @@ ATK raporuyla kefalet sözleşmesindeki imzaların davalıya ait olduğu kesin o
 
 ## İstanbul BAM 17. HD 2023/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916457000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; bilirkişi rapor ve ek raporuna göre, davacının davalıdan 14.091,47 TL gecikme cezası talep edebileceği, bakiye 23.408,21 TL'lik gecikme cezasının talep edilemeyeceği, kabul edilen kısım yönünden davacı lehine icra inkar tazminatı, reddedilen kısım yönünden ise davalı lehine kötü niyet tazminatına hükmedilmesi gerektiği gerekçesiyle davanın kısmen kabulü ile, takibin 14.091,47 TL gecikme cezası yönünden devamına, bakiye 23.408,21 TL gecikme cezası yönünden davanın reddine, kabul edilen miktarın % 20'si tutarında davacı lehine icra tazminatına, reddedilen miktarın % 20'si tutarında davalı lehine kötü niyet tazminatına hükmedilmesine karar verilmiştir.
 
 …
@@ -87,6 +93,8 @@ Kaldı ki davacının daha önce düzenlediği vade farkı faturasının davalı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KISMEN KABULÜ ile, İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2017/827 Esas, 2019/345 Karar ve 09/04/2019 tarihli kararının HMK'nın 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2023/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893635200)
 
 Davalı vekili cevap dilekçesinde; davanın görevli mahkemede açılmadığını, taraflar arasında mevcut uyuşmazlığın görevli mahkemenin Ticaret Mahkemesi olduğunu, tarafların tüzel kişi tacir olduğunu ve uyuşmazlık konusunun eser sözleşmesi ile ilgili olduğu, taraflar arasındaki işin işletmeyle ilgili ticari iş olduğu ve ilişkinin TTK da düzenlenen bir konu olduğundan görevli mahkemenin Ticaret Mahkemesi olduğunu, davacı şirket ile aralarında 18/07/2018 tarihinde 151.040,00 TL bedelli sözleşme imzalandığını, buna göre müvekkili adına 01/09/2018 tarihli 80.000,00 TL, 15/12/2018 tarihli 71.040,00 TL bedelli iki adet fatura düzenlendiğini, davacı şirketin üzerine düşen edimi 30 gün içerisinde yapacak ve bunun karşılığında müvekkili şirketçe 151.040,00 TL ödeme yapılacağını, işin süresinde bitirilmemesi halinde işin bitim tarihini geçen her gün için 500,00 TL cezai şart öngörüldüğünü, işin bitim tarihinin 18/08/2018 olmasına rağmen davacı şirketçe o tarihte işe başlandığını, buna rağmen müvekkili şirketçe iyi niyetli olarak bütün ödemeler yapıldığını, davacı tarafça işin tesliminin 2019 yılı Nisan Mayıs aylarını bulduğunu, işin geç teslim edilmesinin müvekkili şirketi zor duruma düştüğünü,
 müvekkili şirkete kötü niyetli olarak icra takibi başlatıltıldığını beyanla davanın reddine karar verilmesini talep etmiştir.
@@ -113,6 +121,8 @@ Somut olayda, yukarıda açıklandığı üzere davacının kendi defter ve kay�
 
 ## Ankara BAM 27. HD 2023/682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909222700)
+
 Davacı vekili: Müvekkili şirket ile ... adi ortaklığı arasında ticari ilişki bulunduğunu, adi otaklığın yeni unvanının ... A.Ş olduğunu, müvekkili şirket tarafından davalı yararına "... Riskli Alanda Kentsel Tasarım Projesi, 3 Boyutlu Görsellerin Hazırlanması ve Mimari Uygulama Projeleri Yapımı" işinin üstlenildiğini, bu kapsamda 20/01/2014 tarihli ve 236.000,00 TL bedelli faturanın düzenlendiğini, faturaya süresi içinde itiraz edilmeksizin kesinleştiğini, müvekkilinin söz konusu işi tam ve eksiksiz olarak yerine getirmesine rağmen alacağının 136.000,00 TL’lik kısmının tahsil edilemediğini, borcun ödenmesi için davalıya gönderilen 23.11.2017 tarihli ihtarnamenin sonuçsuz kaldığını, alacağın tahsili için davalı aleyhine Ankara 14.
 
 …
@@ -127,6 +137,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## Ankara BAM 21. HD 2023/603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893110900)
+
 Davalı ... vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davalının bahsi geçen şirketin ne ortağı ne de yönetim kurulu üyesi olduğunu, SGK kayıtlarından anlaşılacağı üzere davacının 18.02.2013 - 06.05.2014 tarihleri arasında SGK'lı bir çalışanı olup şirketi temsil ve ilzama yetkili olmadığını, davacının 18.02.2013'de kurumsal yönetim ve iç denetim koordinatörü ünvanı ile çalışmaya başladığını, görevi yatırım ilişkisi sorumlusu olan davalının SPK tebliğinde belirlenen görevlerini yönetim kurulu kararları çerçevesinde yerine getirdiğini, TTK 336/2 maddesinde belirtildiği gibi şirkette bir yönetim kurulu üyesi iki bağımsız yönetim kurulu üyesi ile birlikte davalının da yer aldığı kurumsal yönetim komitesi kurulmuş olduğunu, ancak bu komitenin fiilen hiç toplanmadığını, davalının şirket ve şirket hissesini satın alan yatırımcıyı zarara uğratacak herhangi bir fiilinin bulunmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -140,6 +152,8 @@ Kötü niyet tazminatına hükmedilebilmesi için borçlu aleyhine başlatılan 
 Davalılar ..., ..., ... ve ... vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2023/495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894052100)
 
 Sözleşmenin 5.4.2. maddesinde, "Bir kira dönemi içerisinde herhangi 2 aya ait kira bedeli 2 kere yazılı ihtar edilmesine rağmen zamanında ödenmezse veya eksik ödenirse, gelecek bir yıllık kira bedeli ayrıca gerek kalmaksızın muaccel hale gelecek ve kiralayan bu miktarı talep ve tahsil haiz olacaktır." düzenlemesi yer almakta olup 5.4.1. maddesinde ise, aylık asgari kira bedelinin, her ayın beşinci gününe kadar ödeneceği belirtilmiştir. Davanın dayanağı olan sözleşmenin, muacceliyet şartına ilişkin 5.4.2. maddesi açık olup buna göre, 1 yıllık kira bedelinin muaccel hale geldiğinden bahisle talep edilebilmesi için bir kira dönemi içerisinde herhangi 2 aya ait kira bedelinin 2 kere yazılı ihtar edilmesine rağmen zamanında ödenmemesi veya eksik ödenmesi gerektiği, somut olayda ise, Ankara ... Noterliğinin 18.07.2018 tarih ve ... yevmiye ile 02.11.2018 tarih ve ... yevmiye sayılı ihtarnamelerinde, hangi kira dönemine ait olduğu belirtilmeden hangi aya ait kira bedellerinin ödenmediği veya ödenmesinin talep edildiği belli olmadığından bu anlamda ihtarnamelerin usulüne uygun olduğu söylenemez.
 Kaldı ki davacının defterinde kayıtlı olup davalının defterinde kayıtlı olmayan 2017 yılı 1.246.707.24 TL ciro farkı kira bedeli faturası davalı tarafından itiraza uğradığından ve belli bir aya özgü fatura olarak nitelendirilemeyeceğinden Ankara ... Noterliğinin 18.07.2018 tarih ve ... yevmiye sayılı ilk ihtar tarihi itibariyle sözleşmenin 5.4.2. maddesinde belirtilen talep hakkını kullanabilmek bakımından gerekli şartların mevcut olduğu da söylenemez. Bu sebeple, Mahkemece, davacı ... A.Ş. tarafından açılan davanın kanıtlanamadığından bahisle reddine karar verilmesinde bir isabetsizlik görülmemiştir. Bu hususa yönelik istinaf talebi yerinde görülmemiştir. Öte yandan, her ne kadar kira sözleşmesi ve ek sözleşme davalı ile ... A.Ş. arasında yapılmış ise de, davaya dayanak ihtarnamelerin davalı ... A.Ş. tarafından keşide edildiği, mecurun da bulunduğu söz konusu AVM, ... A.Ş. adına kayıtlı iken 28/12/2016 tarihinde ... A.Ş.'ye devredildiği, ayrıca dava dilekçesinde, bu devir sebebiyle, kira sözleşmesinin davalı şirket ile ...

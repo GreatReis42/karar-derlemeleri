@@ -25,10 +25,14 @@ Sosyal güvenlik hukukunun hem kamu hukuku hem de özel hukuk alanında kalan ö
 
 ## Yargıtay HGK 2024/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021969800)
+
 Dava, 5510 sayılı Kanun m.86/9 hükmüne dayalı sigortalı hizmetlerin tespiti hakkındadır. Bu davaların kamu düzeniyle ilgili olması nedeniyle özel bir duyarlılıkla ve özenle yürütülmesi gerekir. Hak kayıplarının ve gerçek dışı sigortalılıkların önlenmesi amacıyla tarafların gösterdiği kanıtlarla yetinilmeyip, mahkemece resen gerekli deliller toplanmalı ve tüm deliller serbestçe değerlendirilmelidir. Hizmet tespiti davalarının amacı, hizmetlerin karşılığı olan sosyal güvenlik haklarının korunmasıdır. Kurum sicil dosyası, işyeri özlük dosyası temin edilip iş yerinin kanun kapsamında olup olmadığı belirlenmeli; iddia edilen çalışmanın başlangıç ve bitiş tarihleri, hangi işyerinde ne işinin yapıldığı, işyerinin kapsam, kapasite ve niteliği; çalışmanın sürekli veya kısmi zamanlı olup olmadığı eksiksiz biçimde açıklığa kavuşturulmalıdır. Tanıkların ifadeleri değerlendirilirken inandırıcılığı üzerinde durulmalı, verdikleri bilgilere nasıl vakıf oldukları; işveren, işçi ve işyeriyle ilişkileri, uzun yıllar öncesine ait bilgileri nasıl hafızalarında korudukları üzerinde durulmalıdır.
 Resen araştırma kapsamında taraf tanıkları ile yetinilmeyip mümkün olduğunca işyeri yetkilileri ve işyerinde çalışan diğer kişiler ile başka bilebilecek tanıklar dinlenerek beyanlar denetlenmeli, böylece çalışma olgusu hiçbir kuşkuya yer bırakmayacak şekilde belirlenmelidir.
 
 ## Yargıtay HGK 2019/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571015800)
 
 Hizmet tespiti davası 506 sayılı Kanun'un 79/10. maddesinde ve 01.10.2008 tarihinden sonraki dönemler yönünden ise 5510 sayılı Kanun'un 86. maddesinde düzenlenmektedir. Bu tür davalar olumlu tespit davalarıdır. Sosyal Güvenlik Hukukunun hem kamu hukuku, hem de özel hukuk alanında kalan özellikleri dikkate alındığında, özellikle hizmet tespiti davalarında kendiliğinden araştırma ilkesinin ağır bastığı görülür. Gerçekten hizmet tespiti davaları, taraflarca hazırlama ilkesi kapsamı dışında olup, kendiliğinden araştırma ilkesi söz konusudur.
 

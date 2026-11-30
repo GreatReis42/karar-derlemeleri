@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 13. HD 2022/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809968300)
+
 Davalılar ... ve ... vekili cevap dilekçesinde, dava konusu trafik kazasında inşaat çukuru dolayısıyla aracından inen müvekkilinin mağdurenin alnındaki kanı görünce şok olduğunu, kazanın meydana geldiği yer mağdurun evinin yanı olması dolayısıyla ailesi ve komşuları hemen kaza yerine geldiğini ve çocuğu hastaneye götürdüklerini, kazanın şokunun üstünden mağdur ...'ın evine geçmiş olsun ziyaretine gidildiğini ve çocuğun tedavisini kusura bakılmaksızın ellerinden geldiğince yaptırmaya çalışacaklarını ve bu konuda kendilerine anlayışlı ve yardımcı olunması talebinde bulunulduğunu, ancak aile tarafından işbu durumun bir fırsat gibi görülecek para pazarlığına girildiğini, müvekkillerinin ailenin etik olmayan bu yaklaşımından dolayı çaresiz kaldıklarını, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -32,6 +34,8 @@ Mahkemece, davacı tarafın maddi tazminat talebinin kısmen kabulü ile, 342,00
 Somut olayda, uzman doktor bilirkişinin de yer aldığı bilirkişi heyeti 15/04/2020 tarihli raporunda, yol gideri 150 TL olarak hesaplanmış olup, hesaplanan yol giderinin makul olduğu, gerekli olduğu, davalıların sorumluluğunda bulunduğu göz önüne alındığında, davalı sürücünün kusuru nispetinde yol giderine hükmedilmesinde isabetsizlik bulunmamaktadır. Davalı ... AŞ vekilinin bu yoldaki istinaf sebebi yerinde değildir.
 
 ## İstanbul BAM 13. HD 2022/817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771112100)
 
 Dava, Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -45,6 +49,8 @@ Yine ek rapora göre davacı annenin üçlü tarama test sonucunun yüksek riskl
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726599300)
 
 Davacı vekili, 21.08.2016 tarihinde davalıların işleteni, sürücüsü ve Zorunlu Mali Sorumluluk Sigortacısı olduğu aracın davacı idaresinde bulunan araca çarpması sonucu davacının yaralandığını, davalı araç sürücüsünün kazada tam kusurlu olduğunu,.......Başkanlığınca hazırlanan 24.07.2017 tarih raporda çalışma ve meslekte kazanma gücü kaybı oranının %3.3 olduğu, bakıcı ihtiyaç suresinin 3 ay ve geçici iş göremezlik süresinin 9 ay olduğunun belirlendiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00TL sürekli iş göremezlik, 500,00TL geçici iş göremezlik tazminatı, 500,00 TL bakım giderinin davalılardan müştereken ve müteselsilen tahsiline, 20.000,00 TL manevi tazminatın davalılar ... ve ...'dan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama aşamasında sürekli iş göremezlik talebini 61.086,99 TL, geçici iş göremezlik talebini 8.665,00 TL, bakıcı gideri talebini 3.902,97 TL olmak üzere toplam 73.590,61 TL olarak belirlemiştir.
 
@@ -64,6 +70,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile; HMK.nın 
 
 ## Ankara BAM 26. HD 2021/1997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697931000)
+
 Davacı vekili dava dilekçesinde; davalılardan ... kullandığı ve sahibi olduğu, davalı şirkete ZMMS poliçesi ile sigortalı aracın 06/02/2015 tarihinde yaya olan davacı ...'a çarparak yaralanmasına yol açtığını, davalı sürücünün kusurlu olduğunu belirterek şimdilik 3.000,00 TL maddi tazminat ile ağır yaralanma nedeni ile duyulan elem ve ızdıraptan ötürü, 10.0000,00 TL manevi tazminatın (sadece davalı ...’tan) davalılardan kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş; 21/06/2018 tarihli ıslah dilekçesi ile maddi tazminat talebini 21.477,35 TL'ye yükseltmiştir.
 
 Davalı ... Sigorta AŞ. vekili cevap dilekçesinde; aracın kaza tarihi itibari ile davalı şirket nezdinde sigortalı olduğunu, araç sürücüsünün kusuru oranında olmak kaydı ile, bedeni zararlarda sorumluluklarının poliçede belirlenen teminat tutarı ile sınırlı olduğunu, usulünce başvuru olmadığı için dava tarihi öncesi temerrütün oluşmadığını belirterek davanın reddini savunmuştur.
@@ -79,6 +87,8 @@ Davalı ... ... vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2021/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643125400)
+
 Dava, " Sağlık Hizmeti Satın Alma Sözleşmesi " nin haksız feshi iddiasına dayanan cezai şart alacağının tahsili istemine ilişkindir.
 
 …
@@ -91,6 +101,8 @@ olmasının da yine onay vermiş bulunduğu anlamını taşıdığı, bu nedenle
 ağır bir sonucu doğurmak için elverişli bulunmadığı, davalının fesih beyanının haksız olduğu için davacının sözleşmenin 8/h maddesiyle düzenlenen cezai şart tazminatını talep edebileceği belirtilmiştir.
 
 ## Konya BAM 3. HD 2020/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716370600)
 
 Davacı vekili dava dilekçesinde özetle; 02/10/2016 tarihinde ... sevk ve idaresinde, ...'in maliki olduğu, ...
 

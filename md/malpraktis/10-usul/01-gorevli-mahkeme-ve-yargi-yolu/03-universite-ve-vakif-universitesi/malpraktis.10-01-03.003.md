@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/12537 E., 2023/7104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063842400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ Koagülasyon (yaygın damar içi pıhtılaşma-kanama bozukluğu) tablosuna gird
 
 ## Danıştay 10. D. 2022/2280 E., 2023/6708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047083200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Danıştay Onuncu Dairesinin 23/10/2019 tarih ve E:2019/6107, K:2019/7074 sayılı bozma kararına uyularak, Adli Tıp Kurumu 7.
 
 …
@@ -54,6 +58,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/8188 E., 2023/6517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053503400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla; davanın reddine karar verilmiştir.
 
 …
@@ -68,6 +74,8 @@ Davanın reddine ilişkin ...İdare Mahkemesi kararına karşı davacılar taraf
 
 ## Danıştay 10. D. 2022/1658 E., 2023/5579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047535400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -81,6 +89,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2019/8791 E., 2023/2945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015392800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın kısmen kabulü ile toplam 50.000,00 TL manevi tazminatın idareye başvuru tarihi olan 15/07/2015 tarihinden itibaren işleyecek yasal faiz ile birlikte davalı idareden alınarak davacılara verilmesine, maddi tazminat istemi ile fazlaya ilişkin manevi tazminat isteminin ve tazminata olay tarihi olan 17/05/2008 tarihinden itibaren faiz işletilmesi talebinin reddine karar verilmiştir.
 
 …
@@ -92,6 +102,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5664 E., 2023/2627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004028300)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; bebeğin doğum öncesi ve sonrasında yapılan, uygulanan tetkik ve tedavi yöntemleri ile geçirmiş olduğu operasyonlarda herhangi bir hata olmadığının, uygulamaların bilimsel ve tıbbi kurallara uygun olduğunun olay kapsamında düzenlenen Adli Tıp Kurumu raporunda ortaya konulduğu, müteveffa çocuğa hastanelerde yer bulunamamasının sağlık hizmetinin yetersizliğini gösterdiği kabul edilse dahi bebeğin doğuştan ölüm riski çok yüksek hastalığının bulunduğu dikkate alındığında söz konusu eksiklik ile zarar arasında uygun illiyet bağının kurulamadığı, bu nedenle olayda hizmet kusurunun bulunmadığı gerekçesiyle maddi tazminat istemine yönelik olarak davanın reddine; her ne kadar bilirkişi raporunda doğum öncesi ve sonrasında yapılan tedavi ve tetkiklerde hata olmadığı belirtilmiş ise de tüm dosya kapsamından ve bilirkişi raporundan davacıların, bebeğin doğumu sonrasında yaşadığı travmaların Devletin vatandaşına sağlaması gereken sağlık hizmetlerinin kusurlu veya kusursuz sorumluluk ilkesi aranmaksızın doğrudan 1982 Anayasası´nın 2. maddesinde öngörülen Sosyal Devlet ilkesi kapsamında toplumla paylaşılması gerektiği gerekçesiyle anne ...
@@ -111,10 +123,14 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin Bursa İdare Mahkemesi kara
 
 ## Danıştay 10. D. 2019/8433 E., 2023/767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987739000)
+
 Olayda bilirkişiliğine başvurulan Adli Tıp Kurumu 8. Adli Tıp İhtisas Kurulunun … tarih ve … sayılı raporunda özetle;
 "......'un 28/10/2010 tarihinde sağ bacak altında kızarıklık ve ağrı nedeniyle fakülte hastanesine başvurusunda, acil tıp araştırma görevlisi Dr. ... tarafından muayene sonrası Ortopedi ve Travmatoloji, KDC ve Enfeksiyon Hastalıkları AD'larından konsültasyon istenmesinin uygun olduğuna karar verildiği, yapılan konsültasyonlar ve öneriler doğrultusunda hastanın bilgilendirildiği, tedavisinin düzenlendiği, tıbbi kayıtlardan hastanın kendi isteği ile Mersin Devlet Hastanesine başvurduğu, anılan hastanede acil serviste pratisyen hekim olarak görev yapan Dr. … tarafından yapılan muayene sonrası gerekli konsültasyonların istendiği, hastanın kliniği ve mevcut patolojisinin hızlı seyri dikkate alındığında yeniden fakülteye sevk edildiği, Mersin Üniversitesinde yapılan muayene, konulan tanı ve ameliyatının tıp kurallarına uygun olduğu, ...'un, dava konusu olayda muayene, takip ve tedavisine katılan tüm sağlık çalışanlarına ve sağlık hizmetini sağlık personeli vasıtası ile veren Mersin Üniversitesi Tıp Fakültesi ve Mersin Devlet Hastanesine atf-ı kabil kusurun bulunmadığı" görüş ve kanaatine yer verildiği görülmektedir.
 
 ## Danıştay 10. D. 2017/2902 E., 2022/3449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862421300)
 
 İlk Derece Mahkemesi kararının özeti: (… İdare Mahkemesi İkinci Dairesince; dava dosyasında bulunan tıbbi kayıtlar ve bilirkişi raporu dikkate alındığında, davacının askerliğe elverişsiz hale gelmesine sebep olan "tüberküloz, menenjit" rahatsızlığının oluşumunda askerlik görevinin sebep ve tesirinin olmadığı, davacıya uygulanan teşhis ve tedavilerde hata ya da gecikme bulunmadığı anlaşıldığından, idarenin meydana gelen zararın ödenmesinden sorumlu tutulamayacağı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -128,6 +144,8 @@ değerlendirilmiştir.
 Davanın reddi yolundaki (… İdare Mahkemesi İkinci Dairesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/3044 E., 2022/2942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787749700)
 
 İdare Mahkemesinin …
 
@@ -175,6 +193,8 @@ Bu durumda, ilk derece Mahkemesi olarak Danıştayın görevinde olmayan ve İda
 
 ## Danıştay 10. D. 2019/5446 E., 2022/2711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856720900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 1.
 
 …
@@ -186,6 +206,8 @@ Müteveffanın eşi tarafından ilgili kamu görevlileri hakkında savcılığa 
 Anılan kararın, İdare Mahkemesi kararının, manevi tazminat isteminin kısmen kabulüne, kısmen reddine yönelik kısmına karşı yapılan istinaf başvurularının reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6851 E., 2022/2569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848797100)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; hizmet kusurunun tespiti açısından Uludağ Üniversitesi Tıp Fakültesinden alınan rapor ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesi neticesinde, davalı idareye bağlı sağlık kuruluşunda görevli sağlık personelinin davacıların yakınına gerekli takip ve tedavilerini yapmakta özensiz ve dikkatsiz davranması ve hastayı tam olarak iyileşmeden taburcu etmesi nedeniyle olayda davalı idarenin hizmet kusuru ve tazmin sorumluluğu bulunduğu, davacıların yakınının vefatı neticesinde uğranılan destekten yoksun kalma zararının tespiti için alınan bilirkişi raporunun hükme esas alınabilir nitelikte görüldüğü gerekçesiyle maddi tazminat isteminin kabulü ile eş … için 91.627,05 TL, kızı … için 19.515,77 TL, oğlu …için 28.873,90 TL olmak üzere toplam 140.016,72 TL maddi tazminatın ödenmesine, manevi tazminat istemlerinin kısmen kabulü ile her bir davacı için 50.000,00 TL olmak üzere toplam 150.000,00 TL manevi tazminatın davacılara ödenmesine, hükmedilen toplam 290.016,72 TL maddi tazminatın 180.000,00 TL'lik kısmının …
 Asliye Hukuk Mahkemesindeki dava tarihi olan 18/12/2013 tarihinden itibaren, 110.016,72 TL'lik kısmının ise miktar artırım tarihi olan 25/11/2015 tarihinden itibaren hesaplanacak yasal faiz işletilmesine, fazlaya ilişkin manevi tazminat ve faiz isteminin ise reddine karar verilmiştir.
@@ -224,6 +246,8 @@ durumların varlığı halinde kusurunun ortadan kalkabileceği gibi hafifleyebi
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/8160 E., 2022/2302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856481600)
 
 Söz konusu Standardın, eğitimin amacını düzenleyen 2. maddesinde, "Üremeye yardımcı tedavi laboratuvar uygulamaları yapacak; a) Tabiplere, b) Tıpta uzmanlık mevzuatına göre histoloji ve embriyoloji uzmanlık belgesine sahip olanlara, c) 22.5.2014 tarihli ve 29007 sayılı Resmi Gazetede yayımlanan 'Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmelik'te belirlenen sağlık meslek mensubu, veteriner hekim veya biyologlardan, tıp fakültesi histoloji ve emriyoloji anabilim dalında doktora programını tamamlayanlara görevlerini eksiksiz yerine getirebilmeleri için gerekli bilgi, beceri ve tutum kazandırmaktır." ibaresine; katılımcılar ve niteliklerini düzenleyen 6. maddesinde ise, "Eğitime; a) Histoloji ve embriyoloji uzmanlık dalında TUKMOS'a göre ÜYTE yetkinliklerini düzey 4'e çıkaramayan uzman tabipler, b) Tabipler, c) 22.5.2014 tarihli ve 29007 sayılı Resmi Gazetede yayımlanan 'Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmelik'te belirlenen sağlık meslek mensubu, veteriner hekim veya biyologlardan, tıp fakültesi histoloji ve emriyoloji
 anabilim dalında doktora programını tamamlayanlar katılır." ibaresine yer verilmiştir.

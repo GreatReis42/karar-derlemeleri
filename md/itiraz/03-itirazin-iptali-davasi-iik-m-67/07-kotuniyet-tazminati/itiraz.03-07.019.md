@@ -57,6 +57,8 @@ Dava; genel kredi ve teminat sözleşmelerinden kaynaklanan alacağın tahsili a
 
 ## İstanbul BAM 44. HD 2021/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644629100)
+
 2013/19950 K.) davacının, sözleşmenin sona ermesine yakın bir zamana kadar olağan şekilde ürün teminine ve bedelini tahsile devam ettiğinden sözleşmenin bu konudaki taahhüt sınırının fiilen değişmesine zımni rıza gösterdiğini, Davacı tarafın, ürün alım taahhüdünün 5 yıllık süreyi kapsadığı ve ürün taahhüdünün yerine getirilip getirilmediğinin 5 yılın sonunda ortaya çıkacağından, ihtirazi kayıt öne sürülmediği iddiasının yerinde olmadığı savunmasının, alım taahhüdünün bölünemez olarak 5 yıllık toplam alımı ortaya koyduğu kabulüne dayanmakta ise 5 yılın sonunun beklemesi gerekirken sözleşme sona ermeden icra takibine başlanamayacağını, 28/07/2010 tarihli taahhütnameye göre müvekkilinin “ayda 208 tondan az olmamak üzere” alım taahhünde bulunduğundan ve “beher sözleşme yılının sonunda eksik alınan beyaz ürünün her tonu için” cezai şart taahhüt edildiğinden, müvekkilin alım taahhüdünün her ay denetlenmesi ve cezai şart ödeme talebinin de her bir sözleşme yılı süresi sonunda ileri sürülmesi gerekli ve mümkün olduğunu, davacının, sözleşmenin hitamına aylar kalıncaya kadar ürün taahhüdünü yerine getirmedikleri konusunda hatırlatmada bulunulmadığını ve geçen 4 sözleşme yılında cezai şart
 talep edilmediğini, sözleşme süresi boyunca ihtirazi kayıt sayılabilecek beyanda dahi bulunmadığını, bu şekilde davacının, sözleşmenin sona ermesine kadar olağan şekilde ürün teminine ve bedelini tahsile devam ettiğinden, sözleşmenin bu konudaki taahhüt sınırının fiilen değişmesine zımni rıza gösterdiğinden, mahkeme kararı hukuken yerinde ve oluşa uygun olduğundan, kararın kaldırılması yönündeki istinaf talebinin reddini,Davacı taraf aleyhinde kötüniyet tazminatına hükmedilmesi gerekirken, taleplerinin reddinin doğru olmadığını, bu husus ile sınırlı olmak üzere ilk derece mahkemesi kararına ilişkin olarak katılma sureti ile istinaf taleplerinin kabulü ile davacı aleyhinde kötüniyet tazminatı ödenmesine ve istinaf giderlerinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir. İnceleme 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355.
 
@@ -65,6 +67,8 @@ talep edilmediğini, sözleşme süresi boyunca ihtirazi kayıt sayılabilecek b
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 14/06/2017 tarih ve 2016/890 E. 2017/639 K. sayılı kararına karşı davacı vekili ve davalı vekili tarafından yapılan istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644170500)
 
 Dava; Faturadan kaynaklı itirazın iptali istemine ilişkin olup, uyuşmazlık teslimin gerçekleşip gerçekleşmediği, mail yazışmalarının teslime ispat olup olmayacağı, davalının kötü niyet tazminatına hak kazanıp kazanmadığı hususlarına ilişkindir.
 
@@ -80,6 +84,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 12. HD 2021/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633152500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, takibe konu faturalara ilişkin tutarın 21/05/2018 tarihinde icra takibinin başlatılmasından iki saat önce ödendiği hususunda taraflar arasında ihtilaf bulunmadığı, takibe konu borcun tamamen ödenmiş olması halinde alacaklının itirazın iptali davası açmakta hukuki yararı bulunmadığını; 21/05/2018 tarihinde takipten önce davacıya toplam 64.253,92- TL ödeme yapıldığının sabit olduğu, hal böyle olunca davacının, dava konusu icra takip tarihinden önce ödenen miktar yönünden davalı aleyhine icra takibi yapmasında kötüniyetli olduğu gözetilerek , davanın hukuki yarar yokluğundan reddine , davalı yararına kötüniyet tazminatına hükmedilmesine karar verilmiştir.
 
 …
@@ -90,6 +96,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 2019/498 Esas-2020/335 Karar sayılı ve 07/07/2020 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın hukuki yarar yokluğu nedeniyle USULDEN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596691300)
 
 Maddesi uyarınca beş yıllık zamanaşımı süresine tabi olduğu, somut olayda takip tarihinden 5 yıl öncesinin 21/01/2011 olduğu ve davalının da davacı şirketten aldığı ilk ödemenin 25/01/2011 olduğu nazara alındığında zamanaşımı süresinin dolmadığı, d)Davacı tarafın yaptığı ödemelerde davalıya banka yoluyla yapılan havalelerde bir açıklama bulunmadığından yapılan ödemenin mevcut bir borcun ifası amacıyla yapıldığının kabulü gerekeceği iddia edilmiş ise de, öncelikle davalı, davacı şirketin ortağı olup, taraflar arasında ticari ilişki bulunmadığı, davalıya yapılan ödemelerin davacı şirketin banka hesaplarından yapılmış olduğu nazara alındığında davalının basiretli bir iş adamı gibi davranıp kendisine yapılan ödemelerin hangi alacağından kaynaklandığını sorgulaması veya eğer iddiasındaki gibi bir durum var ise giderlerinin nelerden oluştuğunu işbu davada kanıtlaması gerektiği halde kanıtlayamadığı, bu nedenle davalı vekilinin bu itirazının da yerinde olmadığı, e)Davacı şirketin 2011 yılı ticari defterleri usulüne uygun tutulmamış olmasına karşın 200.000,00 TL kaydın delil olarak kullanılamayacağı konusunda itirazda bulunulmuş ise de, davacı şirket tarafından 25/01/2011 tarihinde
 davalıya ödenen 200.000,00 TL tutara ait dekont bilirkişi tarafından düzenlenen kök rapor ekinde yer aldığından davacı şirketin ticari defterlerinin usulüne uygun tutulmamış olmasının davalının 200.000,00 TL'yi almadığını göstermeyeceği, bu nedenle davalı vekilinin bu yöndeki itirazlarının da yerinde olmadığı ve takip tarihi itibariyle davalının davacıya 349.431,42 TL borçlu olduğu kanaatine varılmıştır. 4-Davacı taraf, davalıdan icra-inkar tazminatı istemiştir. İcra ve İflas Kanunu’nun 67.maddesinin 2. Fıkrası hükmünce, icra inkar tazminatına hükmedilebilmesi için, borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması yasal koşullardandır. Borçlunun itirazının kötüniyetli olması ise yasal koşul değildir. İcra inkar tazminatı, aleyhindeki icra takibine itiraz eden ve işin çabuk bitirilmesine engel olan borçluya karşı konulmuş bir yaptırımdır. Bunlardan başka, alacağın likit ve belli olması da gerekir.
@@ -103,6 +111,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 17. HD 2020/939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578536500)
+
 Tarafların bilirkişi raporuna karşı itirazlarının karşılanması ve özellikle davalının kabulünde olan İstanbul 'da 14-15-16 Nisan 2014 tarihlerinde 4'er saat süreyle verilen temel iş sağlığı güvenliği eğitimine katılanların imzalı listeleri de ekli olarak eğitime katılanlara ilişkin hesaplamaları yapmak üzere dosya yeniden ek rapor için bilirkişiye tevdi edilmiş olup bilirkişi ek raporuna göre davacının davalının 135 çalışanına 14-15-16 Nisan 2014 tarihlerinde 4'er saatlik eğitim verildiğini, taraflar arasında imzasız sözleşme uyarınca kişi başı iş güvenliği uzmanlığı için 11,00 TL + KDV, işyeri hekimliği için 13,00 TL + KDV olmak üzere kişi başı 24,00 TL + KDV şeklinde kararlaştırılan ücretine göre eğitim bedelinin 3.647,70 TL olduğunu bildirmiştir.Somut olay incelendiğinde taraflar arasında Ortak Sağlık ve Güvenlik Birimi İle İşyeri Arasında İş Güvenliği Hizmet ve İşyeri Hekimi Hizmetine İlişkin Sözleşme düzenlemesi husunda taraflar arasında görüşmeler yapıldığı, sözleşme taslağı davalıya e-mail ile gönderildiği, her ne kadar sözleşme taraflarca imzalanmamış ise de davacının icabı, davalının,135 personeline 3 gün 4'er saat davacıdan iş güvenliği ve iş yeri hekimliği eğitimin
 aldırması suretiyle kabul edildiği, dosyaya sunulan sözleşme taslağında belirtildiği şekilde taraflar arasında şifaen hizmet sözleşmesinin kurulduğu anlaşılmıştır. Sözleşme konusunun, İşveren'in, İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği'nde belirtilen iş güvenliği ve iş sağlığı hizmetlerini yürütmek üzere, davacıdan hizmet alımına ilişkin olduğu, davacının görev ve sorumluluklarını düzenleyen sözleşmenin 6. Maddesinde; davacı adıra görev yapan iş güvenliği uzmanı, işyerinde güvenli bir çalışma ortamı oluşturmak amacıyla iş güvenliği uzmanların görev, yetki, sorumluluk ve eğitimleri hakkında yönetmelik hükümlerine göre ve işyerinde güvenli bir ortamı oluşturmak amacıyla işyeri hekimin görev, yetki, sorumluluk ve eğitimleri hakkında yönetmelik hükümlerine hizmet vermekle yükümlü olduğu, hizmet bedelinini düzenleyen 4.
 
@@ -112,6 +122,8 @@ Kaldı ki 14-15-16 nisanda verilen hizmetler karşılığında 30/04/2016 tarihl
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı ile davalı vekilinin kötü niyet tazminat talebi dışındaki tüm istinaf başvurularının HMK' nın 353/1.b.1 maddesi gereğince esastan REDDİNE,2- Davalının kötü niyet tazminat talebi yönünden hüküm kurulmadığından hükmün düzeltilmesi cihetine gidilerek HMK 353/1.b.2 maddesi gereğince yeniden hüküm kurulmasına, İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2015/385 E. 2017/524 K. 02/06/2017 tarihli kararının KALDIRILMASINA 3- Davanın KISMEN KABUL KISMEN REDDİ İLE …
 
 ## İstanbul BAM 13. HD 2020/705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582694100)
 
 Şirketine yapılan ödemeler de dahil edildiğinde toplamda 1.522.342,05 USD ödeme yapıldığının tespit edildiği, söz konusu ödemelerin davacı ve dava dışı yüklenici şirket tarafından düzenlenen proforma faturalar karşılığında TBK 101. maddesi kapsamında davalı tarafça yapıldığı, düzenlenen proforma faturaların içeriklerinin incelenmesinde de, davacı tarafça icra takibine konu edilen havuzlama / tamir ve boya sözleşmeleri ile ilgili olduklarının açıkça tespit edildiği, ödemelerin büyük çoğunluğunun davacı tarafından düzenlenen takibe konu iki fatura tarihinden(09/03/2012) önce 2012 şubat ayı içerisinde olduğu, davalının ödeme iddiasını HMK 200 vd. maddeleri uyarınca yazılı delil ile kanıtladığı, davacı taraf, ödemelerin başka hukuki ilişkiler kapsamında olduğunu, nitekim taraflar arasında sonuçlanan ve devam eden davalar olduğunu ileri sürmüş ise de, davacının bu iddiasını HMK 200 vd.maddeleri kapsamında yazılı delillerle kanıtlaması gerektiği halde bu konuda yazılı belge ibraz edemediği gibi karar örnekleri dosyada mübrez icra dosyaları ve dava dosyalarının, eldeki davadaki taraf ve uyuşmazlık konusu icra takibine dayanak olan fatura alacağı ile doğrudan bağlantısının kurulamaması
 nedeniyle, davalının icra takibinden önce takibe konu fatura bedellerini davacıya fazlasıyla ödediği yönünde ispat ve kanaat hasıl olduğundan, davalının ödemeye ilişkin istinaf talebinin kabulüne karar vermek gerekmiştir.Davalı vekili, istinaf incelemesi sırasında 26/09/2018 havale tarihli rapora beyan dilekçesinde kötü niyet tazminatı ödenmesini talep etmiştir.Daha önce böyle bir talebinin olmadığı anlaşılmıştır. Kötü niyet tazminatı talebinin ilk derece mahkemesinde tahkikat bitirilinceye kadar yapılması zorunludur. HMK.nun 357.maddesi gereğince, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez. Belirtilen nedenlerle davalının istinaf aşamasındaki tazminat talebi kabul edilmemiştir." gerekçesi ile;Davalı vekilinin istinaf talebinin KISMEN KABUL KISMEN REDDİNE;
@@ -136,6 +148,8 @@ Menfi tespit davasında dava borçlu lehine hükme bağlandığında borçluyu m
 
 ## İstanbul BAM 13. HD 2020/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578551400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 08/05/2018 tarih ve 2017/529 Esas - 2018/412 Karar sayılı kararında; "Somut olayda hukuki ihtilaf davacının " takibe konu ettiği " alacaktan davalı yanın sorumlu olup olmadığı noktasındadır. Davacı ile dava dışı kredi borçlusu ...A.Ş. arasında 2 ayrı genel kredi sözleşmesi imzalandığı tarafların sunduğu sözleşmelerden anlaşılmaktadır.
 
 …
@@ -151,6 +165,8 @@ Alacaklının icra takibini kötü niyetli olarak yaptığı hususu, borçlu tar
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/1821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553509300)
 
 2 maddesi gereği ret edilmesine yönelik istinaf sebebi incelendiğinde,Dava, 3 adet fatura alacağının tahsili için yapılan icra takibine itiraz üzerine açılan itirazın iptali davası olup davacının itiraz üzerine duran icra takibine karşı itirazın iptali davası açmasında hukuki menfaati olup davalı tarafın boşanma davasında ileri sürdüğü hususlar eldeki davanın açılmasına engel olmayıp hakkın açıkça kötüye kullanılması ve TMK.nun 2 maddesinde düzenlenen dürüstlük kurallarına aykırı bir durum olmadığından davalı vekilinin bu yöndeki istinaf sebebi yerinde görülmemiştir.Davalı vekilinin icra takibinden önce davalı tarafın temerrüde düşürülmediğinden işlemiş faiz şartları oluşmadığı halde mahkemece bu yönde bir karar verilmediğine yönelik istinaf sebebi incelendiğinde,Davacı davaya konu Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyası ile, 3 adet fatura asıl alacağı 101.662, 14 TL. , 3.452,07 işlemiş faiz olmak üzere toplam:
 105.114,21 TL. üzerinden 09/02/2017 tarihinde ilamsız icra takibinde bulunduğu, takibe itiraz üzerine 105.114,21 TL. üzerinden itirazın iptali davası açıldığı görülmüştür.Mahkemece aldırılan bilirkişi raporunda asıl alacak yönünden inceleme yapıldığı halde, işlemiş faiz yönünden inceleme yapılmadığı ve mahkemecede bilirkişi raporunda tespit edilen alacak yönünden davanın kısmen kabulüne karar verilmiş isede, gerekçeli kararında kubul edilen miktarın asıl alacakmı yoksa işlemiş faizde olup olmadığı yönünde gerekçe olmasada bilirkişi raporu kabul edilerek kurulan hükümde, '' Davacının davasının kısmen kabul kısmen reddi ile; Davacının davasının 68.940,21 TL sinin kabulü ile bu miktar itibariyle Bakırköy ....

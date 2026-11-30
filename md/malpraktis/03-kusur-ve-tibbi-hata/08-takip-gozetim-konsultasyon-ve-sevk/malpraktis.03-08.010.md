@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/2499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781097200)
+
 Davalı, kusur bulunmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle hükmün HUMK'nın 428. mad
 
 ## Yargıtay 3. HD 2021/13003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728085200)
+
 Davalı ... Özel Sağlık Hizmetleri A.Ş., davaya konu olayla ilgili yapılan suç duyurusu nedeniyle soruşturmanın devam ettiğini, bu durumun bekletici mesele yapılması gerektiğini, hastada doktor kusuru bulunmadığını, komplikasyon geliştiğini ve komplikasyon sonrası tedavilerin de sonuç vermediğini, hastaların ameliyatından önce aydınlatılmış yazılı onam belgeleri alındığını, davalı hastanenin ekipman ve teçhizat yönünden İzmir'in en iyileri arasında olduğunu savunarak, davanın reddini dilemiştir.
 
 …
@@ -43,6 +47,8 @@ Hal böyle olunca, Bölge Adliye Mahkemesince; davalı doktorun 14.10.2015 tarih
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların tüm temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/12141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719623300)
 
 Davacılar; müşterek çocukları ...'ın, davalı hastanede diğer davalı doktor ...’in kontrolünde doğduğunu, hamilelik döneminde tüm kontrol, muayene ve takibinin davalı doktor tarafından davalı hastanede yapıldığını, davalı doktorun ısrarı üzerine gerçekleştirilen normal doğumda davacı ...'ın sinirlerinin zarar gördüğünü, sol kolunda fiziksel sorun oluştuğunu ve işlev kaybı meydana geldiğini, bu durumun davalı doktorun mesleğin gerektirdiği gerekli özen ve ihtimamı göstermemesinden kaynaklandığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, davacılardan ... için 50.000 TL maddi ve 50.000 TL manevi, ... için 50.000 TL maddi ve 50.000 TL manevi, ... için 100.000 TL maddi ve 200.000 TL manevi olmak üzere toplam 500.000 TL tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmişlerdir.
 
@@ -59,6 +65,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacıların tüm, dava
 
 ## Yargıtay 4. HD 2021/10574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736195400)
+
 Davacı vekili; 25/07/2011 tarihinde davalıya sigortalı aracın tek taraflı trafik kazası neticesinde davacının desteği sürücü ...’in vefat ettiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla 200,00 TL tazminatın dava tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir. Davacı vekili bedel artırım dilekçesi ile talebini 116.758,84 TL'ye yükseltmiştir.
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
@@ -72,6 +80,8 @@ Dosyanın incelenmesinde; 25/07/2011 tarihinde davacının murisi ...’in sevk 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının HMK 373/1. maddesi gereğince kaldırılmasına ve İlk Derece Mahkemesi kararının HMK 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/10420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707318900)
 
 Davacılar, 12/02/2016 tarihinde davalı hastanede bebeklerinin doğumun gerçekleştiği sırada bebeğin saçlı başının görünmesine rağmen davalı hastane çalışanı...'in ilgili doktorun gelmediği gerekçesi ile doğumu başlamış olan bebeği davacı anne ...’in uyarısına rağmen önce eli ile itekleyerek bebeğin rahim içinde kalmasına neden olduğunu, tampon yaparak bebeğin ana rahminden çıkışını engellediğini, bebeğin uzunca bir süre bu şekilde kaldığını ve doktorun gelmesinin beklendiğini, bilahare doktorun gelmesi ile bebeğin başının serbest bırakıldığını ve doğumun gerçekleştiğini, bebeğin yaklaşık onbeş dakika kadar ana rahmine geri itilmesi ile havasız kaldığını, bu durumdan dolayı bebeğin yoğun bakım ünitesine alınması gerektiği davalı hastanede de yoğun bakım ünitesi bulunmadığından İzmir Egepol Hastanesine sevk edilerek yoğun bakıma alındığını, ancak 02/05/2016 tarihinde Burak bebeğin vefat ettiğini, İzmir Cumhuriyet Başsavcılığınca konu ile ilgili başlatılan soruşturma kapsamında takipsizlik kararı verildiğini, maddi ve manevi yönden zarara uğradıklarını ileri sürerek;
 4.000,00 TL maddi, 800.000,00 TL manevi tazminatın 12/02/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınmasına karar verilmesini talep ve dava etmiştir.
@@ -92,6 +102,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1. maddesi u
 
 ## Yargıtay 3. HD 2021/9514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715250200)
+
 Davalılar, ameliyat sonunda davacıda BOS kaçağı olduğunun saptandığını ve bunun durdurulduğunu, 01.03.2012 tarihinde yapılan kontrolde akıntının devam etmesi üzerine davacının İstanbul ... Tıp Fakültesine sevk edildiğini, orada tamamen iyileştiğini ve taburcu edildiğini, ameliyat sonrası oluşan BOS kaçağının bir komplikasyon olduğunu, nadir de olsa kişinin anatomisine bağlı olarak meydana gelebileceğini, hastayı bilgilendirip rıza almadan hiçbir ameliyat yapılmadığını, yazılı onam formlarının davacı ...
 
 …
@@ -108,6 +120,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı Doktor ... Sağl
 
 ## Yargıtay 4. HD 2021/3161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685189500)
+
 …
 
 karar verilmiş, asıl ve birleşen dava davacının temyizi üzerine Dairemizin 08/03/2018 gün 2017/4941 esas ve 2018/1674 karar sayılı son ilamında özetle; Adli Tıp Kurumu Genel Kurulunun 21/12/2006 tarihli raporunda: "...
@@ -118,6 +132,8 @@ Kayseri Doğum ve Çocuk Bakımevi Hastanesinde değişik tarihlerde kişiyi mua
 SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2021/2974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660256900)
 
 Davacılar vekili; davacıların murisi ...'in dava dışı bankadan kullandığı kredi nedeniyle davalı sigorta şirketi ile hayat sigortası yapıldığını, davacıların murisinin 16.02.2014 tarihinde ölümü üzerine poliçe teminatının ödenmesi talebine rağmen ödeme yapılmadığını belirterek poliçe bedeli olan 40.000,00 TL'nin murisin ölümü tarihinden itibaren işleyecek ticari faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2021/2380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683053700)
+
 Davacı vekili, davalı doktorun ameliyat ettiği dava dışı hasta tarafından davacı bakanlık aleyhine, yapılan operasyon sonrası kırık kaynağının kaynamaması nedeniyle oluşan zararın tazmini amacıyla açılan dava sonucu ödenen tazminatın davalıdan rücuen tahsilini talep etmiştir.
 
 Davalı vekili, davanın reddine karar verilmesi gerektiğini savunmuştur.
@@ -153,6 +171,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA ve peş
 
 ## Yargıtay 4. HD 2021/1966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693630700)
+
 Davacı idare vekili; davalı doktorun Bursa Devlet Hastanesi’nde görev yaptığı dönemde yanlış teşhis konularak babalarının ölümüne sebebiyet verildiği iddiasıyla muris yakınlarınca idareye karşı Bursa 3. İdare Mahkemesinde tazminat davası açıldığını, idare mahkemesince murisin laboratuvar tetkikleri ve EKG'sinde tespit edilen bulgulara göre yatarak tedavi edilmesi gerekirken, kardiyak enzim sonuçları değerlendirilmeksizin akut bronşit tanısı ile reçete düzenlendiği, hastanın yatarak tedavisi halinde kurtulacağının kesin olmamasının işlenen hizmet kusurunu ortadan kaldırmayacağı gerekçesiyle, davanın kabulüne karar verildiğini, başlatılan icra takibi sonucu tazminatın ödendiğini, bu şekilde davalı tarafından kurumun zarara uğratıldığını belirterek, uğranılan zararın ödeme tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsili isteminde bulunmuştur.
 
 Davalı vekili; müteveffanın bazı şikayetlerle acil servise getirildiğini, acil doktoru tarafından muayene edilerek rutin tetkiklerin istendiğini, konsültasyon için davalının acil servise çağırıldığını, müvekkilinin, hastanın şikayetlerini, EKG ve hemogram raporunun incelendiğinde, kanında bronşit olduğunu gösterir mikroplar tespit edildiğini, ayrıca her ne kadar hastanın kalple ilgili bir sıkıntısı yok ise de, kan sonuçlarında kesin olarak kalp krizi geçirdiğini gösterir miyoglobin testi sonuçlarının bildirilmesi talimatını acil doktoruna verdiğini, sonuçlarda yüksek değer çıkması halinde kendisinin bilgilendirilmesini istediğini, değerler normal çıktığı taktirde bronşit tanısı koyarak reçete hazırlanmasını ve hastanın taburcu edilmesini istediğini, değerler yüksek çıkmasına rağmen acil doktoru tarafından müvekkiline haber verilmediğini, hastanın bilgisi dışında taburcu edildiğini ve henüz hastaneden ayrılmadan kalp krizi geçirdiğini, defibrilasyon yapılmak üzere cihazın bulunduğu yere alındığını, ancak işlemin yapılamadığını, olayda bir kusuru bulunmadığını belirterek, davanın reddi gerektiğini savunmuştur.
@@ -167,6 +187,8 @@ SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle; temyiz olunan Bölge A
 
 ## Yargıtay 3. HD 2020/5299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605199400)
+
 Davalılar davacının ameliyatı sonrasında dosyada mevcut kayıtlara göre ayağının üzerine basmamasına ilişkin eğitimleri yapılarak taburcu edildiğini, davacının düzenli olarak pansumanlara gelmediğini, 16.07.2010 tarihinde vidanın çıkarılması sırasında uyacağı kurallar ve kontrole gelmesi konusunda bilgilendirilmesine rağmen 6-7 aylık sürede kontrole gelmediğini, 2011 yılında tekrar geldiğinde ayağında artroz geliştiği ve kırığın kaynamadığının tespit edildiğini, hastaya ayak bileğinin sabitlenmesi gerektiğinin söylenerek operasyon önerildiğini, meydana gelen durumun bir komplikasyon olduğunu, ayağa baskı yapılmamasına ilişkin önerilere uyulmamasının bu riski artırdığını, davacının ameliyat sonrası bakım sürecini aksatması nedeniyle ihmalinden kaynaklandığını savunarak, davanın reddini dilemişlerdir.
 
 Mahkemece, bozmaya uyularak yapılan yargılama sonucu davanın reddine, karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
@@ -179,6 +201,8 @@ Bu durumda mahkemece, hastane tarafından gönderilen tedavi evraklarında davac
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/10975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562388000)
 
 Davalılar, kusur bulunmadığını savunarak davanın reddini dilemişlerrdir.
 
@@ -195,6 +219,8 @@ Hal böyle olunca, özellikle davacıların mütevefanın tadilat halindeki hast
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/6411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515045300)
 
 Davacılar, davalı hastane ve doktorun gözetiminde ...'in dünyaya geldiğini, doğumu sırasında ve doğum sonrasında davalıların kusurlu davaranışları sonucunda bebeğin havale geçirdiğini, kalıcı "Mental Reterdasyon" tanısı konduğunu, gerekli dikkat ve özen gösterilmediği için çocuğun ömür boyu özürlü olarak yaşayacağını ileri sürerek, fazlaya dair hakları saklı tutularak, 10.000,00TL maddi, anne ve baba için 10.000,00TL'şer çocuk için 20.000,00TL manevi tazminatın faizi ile ödetilmesine karar verilmesini istemişlerdir.
 

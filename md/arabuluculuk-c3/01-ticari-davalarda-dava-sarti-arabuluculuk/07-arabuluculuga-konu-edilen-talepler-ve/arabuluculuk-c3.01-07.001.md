@@ -31,6 +31,8 @@ Açıklanan nedenlerle, davaya konu icra takibinin davacı yönünden hukuksal d
 
 ## Yargıtay 4. HD 2024/7426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111067300)
+
 6102 sayılı Türk Ticaret Kanunu'na 7155 sayılı Kanun'un 20 nci maddesi ile 06.12.20218 tarihinde eklenen 5/A maddesi ile; "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi ile konusu bir miktar paranın ödenmesine ilişkin olan alacak ve tazminat taleplerine ilişkin ticari davalarda arabulucuya başvurulması dava şartı olarak getirilmiştir.
 
 Ancak TTK'nın 5/A maddesi ile konusu para alacağına ilişkin ticari davalarda arabulucuya başvurulması dava ön şartı olarak düzenlenmişken 26.04.2016 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6704 sayılı Kanun'un 5 inci maddesi ile Karayolları Trafik Kanunu'nun 97 nci maddesinde yapılan değişiklik ile;" zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir. Sigorta Kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması halinde zarar gören dava açabilir veya 5684 sayılı Kanun çerçevesinde tahkime başvurulabilir." ifadesi ile zorunlu mali sorumluluk sigortasına karşı açılacak davalarda dava açmadan önce sigortacıya yazılı başvuru yapılması ve bu süre içinde hiç cevap verilmemesi veya verilen cevabın zarar görenin talebini karşılamaması halinde yani zarar gören ile sigortacı arasında uyuşmazlık çıkmasından sonra dava açılabileceği düzenlenmiştir.
@@ -49,9 +51,13 @@ Bir başka deyişle tahkimin veya başka alternatif uyuşmazlık çözüm yollar
 
 ## Yargıtay 6. HD 2024/3115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108975300)
+
 İstinaf Mahkemesinin bu kararına karşı davacı vekilinin temyizi üzerine Dairemiz'in 11.04.2022 tarih, 2021/3989 E., 2022/2012 K. sayılı ilamıyla; İİK’nın 308/b. maddesinde düzenlenen çekişmeli alacaklarla ilgili davanın açılmasından önce arabuluculuğa başvurulması zorunluluğu; konkordato hukukunun kamusal karakteri, tüm alacaklıları ilgilendirmesi, tarafların iradeleri ile kendi aralarında yapacakları anlaşmanın konkordato alacaklıları arasında eşitsizlik yaratacak ve konkordatoda ödemeler dengesini bozacak nitelikte olabileceği gerekçesiyle, yasal düzenlemelere uygun görülmediği belirtilerek ilk derece mahkemesi kararı bozulmuştur…
 
 ## Yargıtay 6. HD 2023/4076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989746800)
 
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup, davacı vekilinin, Ankara 13.
 Asliye Ticaret Mahkemesi 2022/374 sayılı dosyasında kendisi aleyhine eser sözleşmesine dayanılarak proje kapsamında tamamlandığı ileri sürülen elektrik işi bedeli için verilmesi kararlaştırılan dairenin tapu iptali tescil, olmadığı taktirde değerinin tespiti ile cezai şart alacağının tahsili için açılan davada; cevap süresini geçirerek karşı dava ile işin eksik bırakılıp tamamlanmadığı,başkasına yaptırıldığı, gecikmeye sebep olanın davacı olduğu ileri sürülerek cezai şart bedelinin tahsili talebinde bulunduğu ancak davaya cevap süresi içerisinde cevap dilekçesi sunulmamış olduğundan cevap dilekçesi ile birlikte açılan karşı davanın(incelemeye tabi olan bu dosya) tefrik edilerek ayrı bir esasla görüldüğü, her ne kadar asıl davada arabuluculuk dava şartı yerine getirilmiş ise de; karşı dava artık ayrı bir esas ile görüldüğü için asıl davada yerine getirilen arabuluculuk dava şartının karşı davaya sirayet etmeyeceği, karşı dava açısından yapılan incelemede de davalının işletmesini ticaret siciline işletmiş olduğu, karşı davanın arabuluculuk dava şartına tabi olduğu ve bu şartın yerine getirilmediği dosya kapsamından anlaşılmakla davacı vekilince temyiz dilekçesinde ileri sürülen
@@ -59,9 +65,13 @@ nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 3. HD 2023/2801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979243600)
+
 6325 sayılı Kanun'un ''Dava şartı olarak arabuluculuk'' kenar başlıklı 18/A maddesinin on birinci fıkra hükmü şöyledir: "(11) Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile yargılama giderinin tamamından sorumlu tutulur. Ayrıca bu taraf lehine vekâlet ücretine hükmedilmez. Her iki tarafın da ilk toplantıya katılmaması sebebiyle sona eren arabuluculuk faaliyeti üzerine açılacak davalarda tarafların yaptıkları yargılama giderleri kendi üzerlerinde bırakılır."
 
 ## Yargıtay 11. HD 2022/8477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868142800)
 
 Dava, ödendiği belirtilen ve takibe konulan kambiyo senedinden dolayı borçlu olunmadığının tespiti istemine ilişkin olup İlk Derece Mahkemesince yukarıda özetlendiği üzere davanın TTK'nun 5/A ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-2.maddesi ile HMK'nın 114/2 ve 115.maddeleri gereğince dava şartı yokluğundan usulden reddine karar verilmiştir. Karara karşı davacının istinaf talebi ise Bölge Adliye Mahkemesince esastan reddedilmiştir.
 
@@ -73,11 +83,15 @@ Bu dava sonucunda, borçlunun borçlu olmadığının anlaşılması halinde bor
 
 ## Yargıtay 11. HD 2022/2552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755353900)
+
 Konuya ilişkin 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun “Dava şartı olarak arabuluculuk” başılığını taşıyan 18/A-(11) (Ek:6/12/2018-7155/23 md.)maddesinde “Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile yargılama giderinin tamamından sorumlu tutulur. Ayrıca bu taraf lehine vekâlet ücretine hükmedilmez." denilmektedir. Yine Hukuk uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin “Dava şartı olarak arabuluculukta arabuluculuk faaliyeti” başlığında 25. maddesi de “Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile yargılama giderinin tamamından sorumlu tutulur. Ayrıca bu taraf lehine vekâlet ücretine hükmedilmez.” şeklindedir.
 
 Davalının davacı tarafından arabuluculuğa davetine katılmayan ve son tutanaklada tespit altına alınması karşısında, mahkemece davanın kısmen reddine karar verilmesi durumunda davalı lehine vekalet ücretine hak kazanamayacak olup ayrıca ilk derece mahkemesince de yapılan vekalet ücret hesaplaması gayri nakdi kredi hesabı da katılarak tüm talep edilen alacak üzerinden yapılması da doğru olmamıştır. Zira gayri nakdi kredi alacağına ilişkin hükmedilecek vekalet ücreti maktu olmalıdır. Bu nedenle davacı vekilinin bu yönde ki temyiz itirazının kabulü ile kararın bozulması gerekmiştir.
 
 ## Yargıtay 11. HD 2021/7089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729216300)
 
 Yapılan açıklamalardan sonra somut olaya dönülecek olursa, dava menfi tespit istemine ilişkin olup, İlk Derece Mahkemesince, menfi tespit davasının arabuluculuğa tabi olduğu ve dava açılmadan önce arabuluculuğa başvurulmadığı gerekçesiyle davanın dava şartı yokluğundan usulden reddine karar verilmiş, karara karşı davacı vekilince yapılan istinaf başvurusu ise Bölge Adliye Mahkemesince esastan reddedilmiştir. Ancak gerekçeleri aşağıdaki bentte ayrıntılı olarak izah edileceği üzere menfi tespit davaları arabuluculuğa tabi değildir. Dolayısıyla huzurdaki menfi tespit davası bakımından, dava açılmadan önce arabuluculuğa başvurulması şeklinde bir dava şartı bulunmamaktadır. Bu nedenle somut olayda 353/(1)a-4 maddesinde belirtilen “diğer dava şartlarına aykırılık bulunması hali de söz konusu olmayıp, kararın 362/1-g hükmüne göre kesin olduğundan söz edilemez. Belirtilen gerekçelerle, davacı vekilinin 04.02.2020 tarihli ek karara yönelik temyiz itirazlarının kabulü ile ek kararın kaldırılmasına ve davacı vekilinin asıl karara yönelik temyiz itirazlarının incelenmesine karar vermek gerekmiştir.
 
@@ -85,6 +99,8 @@ Yapılan açıklamalardan sonra somut olaya dönülecek olursa, dava menfi tespi
 Hal böyle iken, menfi tespit davalarının ticari bir dava olduğu için TTK'nın 5/A maddesi kapsamına alınması ve böyle bir davayı açmak isteyen kişinin önce arabulucuya başvurmaya zorlanması, kanuna aykırı olduğu gibi ticari davalarda arabuluculuğa başvuruyu dava şartı olarak öngören madde hükmünün amaçsal yorumundan da Yasa Koyucu'nun bilinçli olarak menfi tespit davalarını arabuluculuk dava şartına tabi tutmadığı anlaşılmaktadır. Açıklanan nedenlerle ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabuluculuğa gidilmesinin zorunlu olmadığı ve arabulucuya gidilmiş olmasının bir dava şartı olmadığı hususu dikkate alınarak karar verilmesi gerekirken İlk Derece Mahkemesince bu hususlar gözetilmeden yazılı şekilde hüküm kurulmasının isabetsiz olduğu nazara alınmaksızın istinaf başvurusunun esastan reddine karar verilmesi doğru görülmemiş, Bölge Adliye Mahkemesi kararının bozulmasına karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2021/1179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667173300)
 
 Karara karşı davacı vekilince istinaf başvurusunda bulunulmuş ... Bölge Adliye Mahkemesi .... Hukuk Dairesi 7155 sayılı Yasa’nın 20. maddesi ile TTK 5. maddesine eklenen 5/A maddesi gereğince menfi tesbit davalarında arabulucuya başvurmasının dava şartı olduğu gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -105,6 +121,8 @@ Tüm bu gerekçeler ışığında menfi tesbit davalarında dava açılmadan ön
 Somut olayda davacı, davalıyla yapmış oldukları sözleşme gereği kendi üzerine düşen bedel ödeme edimini yerine getirdiğinden davalıya borçlu olmadığının tesbitini talep etmiş, yani menfi tesbit davası açmıştır. İlk derece mahkemesi menfi tesbit davalarında arabulucuya başvurunun dava şartı olduğu gerekçesiyle davanın usulden reddine karar vermiş, kararın istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesi başvuruyu esastan reddetmiştir. Yukarıda açıklandığı üzere menfi tesbit davalarında dava açılmadan önce arabulucuya başvuru dava şartı olarak kabul edilmeyeceğinden kararın davacı yararına bozulmasına karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2021/996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666968200)
 
 Karara karşı davacı vekilince istinaf başvurusunda bulunulmuş ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi 7155 sayılı Yasa’nın 20. maddesi ile TTK 5. maddesine eklenen 5/A maddesi gereğince menfi tesbit davalarında arabulucuya başvurmasının dava şartı olduğu gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -127,6 +145,8 @@ Somut olayda davacı tarafı olmadığı bir sözleşmenin feshi nedeniyle daval
 
 ## Yargıtay 15. HD 2021/864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666893300)
+
 Karara karşı davacı vekilince istinaf başvurusunda bulunulmuş ... Bölge Adliye Mahkemesi .... Hukuk Dairesi 7155 sayılı Yasa’nın 20. maddesi ile TTK 5. maddesine eklenen 5/A maddesi gereğince ... tesbit davalarında arabulucuya başvurmasının dava şartı olduğu gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
 
 6325 sayılı Hukuk Uyuşmazlıklarında ... Kanunu’nun 18/A maddesi “(1) ilgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise ... süresine aşağıdaki hükümler uygulanır.”
@@ -148,11 +168,15 @@ Somut olayda davacı tarafı olmadığı bir sözleşmenin feshi nedeniyle daval
 
 ## Yargıtay 17. HD 2020/8778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659704700)
+
 Yerel mahkemece, davanın ticari dava niteliğinde olduğu, bu nedenle 6102 sayılı Kanunun 5/A maddesi gereğince özel dava şartı olan arabuluculuğa başvuru şartı dava açılmadan önce yerine getirilmediğinden davanın usulden reddine, dair karar verilmiş, karara karşı davacı vekilinin istinaf yoluna başvurması üzerine…
 
 Bu durumda uyuşmazlığın mahkeme gerekçesinde yazı olduğu gibi ticari dava niteliğinde olmadığı, 6102 sayılı Kanun gereğince arabuluculuğa başvuru şartının aranmayacağı, asliye hukuk mahkemesinde davanın görülüp sonuçlandırılması gerektiği gözetilmeksizin yazılı şekilde eksik inceleme ve hatalı değerlendirme sonucu karar verilmesi doğru görülmemiş kararın bu nedenle bozulması gerekmiştir.
 
 ## Yargıtay 23. HD 2020/4052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617838100)
 
 Başvuru ve başvuru üzerine verilen ... Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulu’nun kararı gereğince, ticari nitelikteki itirazın iptali davalarında dava açılmadan önce arabuluculuğa başvurulmasının zorunlu olup olmadığına ve arabulucuya gidilmiş olmanın bir dava şartı olup olmadığına ilişkin Dairemiz'ce kesin bir karar verilmesi gerekmektedir.
 
@@ -171,6 +195,8 @@ Dolayısıyla bir menkul eşyanın teslimi, eserin tamir edilmesi, komşuluk huk
 Bu nedenlerle ticari uyuşmazlıklarda zorunlu arabuluculuğu öngören 7155 sayılı Kanun'un 20. maddesiyle eklenen Türk Ticaret Kanunu'nun 5/A maddesinin para alacağının tahsilini amaçlayan uyuşmazlıklar hakkında tarafların serbestce tasarruf etme imkanına sahip olduğu gözetilerek bu uyuşmazlıkları bir alternatif çözüm yöntemi olarak arabuluculuk yoluyla çözmeyi amaçladığı, bu şekilde daha az zaman, daha az emek ve masrafla alacağın tahsili amacına ve tarafların alacak miktarı üzerinde serbestce anlaşabilmelerine ve tasarrufta bulunabilmelerine imkân sağlamak istediği gözetildiğinde, ticari dava niteliğindeki itirazın iptali davalarının zorunlu arabuluculuğa tâbi olduğu ve bu nedenle başvuru konusu Bölge Adliye Mahkemesi Hukuk Daireleri arasındaki içtihat farklılığının ticari nitelikteki itirazın iptali davalarının zorunlu arabuluculuğa tâbi olduğu ve davadan önce arabulucuya başvurulmasının dava şartı olduğu yönünde birleştirilmesi gerekmiş, bölge adliye mahkemeleri daireleri arasındaki uyuşmazlığın bu şekilde giderilmesine karar verilmiştir.
 
 ## Yargıtay 11. HD 2020/1578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599754600)
 
 Dava, geçerli bir ortaklık ilişkisi kurulmadığının tespiti ve bu amaçla verilen paranın tahsili istemine ilişkin olup, ilk derece mahkemesince, dava türü itibariyle dava açılmadan önce arabulucuya müracaat edilmesinin dava şart olduğundan bahisle davanın usulden reddine karar verilmiş, karara karşı davacı tarafından yapılan istinaf başvurusu da bölge adliye mahkemesince aynı gerekçeyle esastan reddedilmiştir. Davanın 7115 sayılı yasanın 20. maddesi ile TTK’nin 5. maddesine eklenen 5/A maddesinin yürürlüğe girmesinden sonra açıldığı uyuşmazlık konusu değildir. Bahse konu maddeye göre, TTK’nin 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. Somut olayda, 6100 sayılı HMK’nın 110. maddesiyle düzenleme altına alınan “davaların yığılması” durumu söz konusu olup, uyuşmazlık, verilen paranın tahsili ve ortak olmadığının tespiti olmak üzere iki ayrı dava içermektedir.
 Konusu bir miktar paranın ödenmesi olan tahsil davası arabuluculuğa tabi ise de, geçerli bir ortaklık ilişkisinin kurulmadığının tespitine ilişkin dava, konusu bir miktar paranın ödenmesi olan bir alacak ya da tazminat davası olmadığından arabuluculuğa tabi değildir. Bu durumda, arabuluculuğa tabi olmayan bir dava ile birlikte açılan tahsil davası da arabuluculuk dava şartına tabi olmayacağından aksi yöndeki mahkeme gerekçesi isabetli görülmemiştir.

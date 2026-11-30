@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2024/958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012988900)
+
 Esas sayılı takip dosyası ile ödeme emri gönderildiğini, davalı borçlu tarafından borca itiraz edilmesi üzerine takip durduğunu, kaçak elektrik kullanımı tutanaklar ile sabit olduğundan, davalı borçlu mevzuata uygun olarak düzenlenen kaçak elektrik tespit tutanağına ilişkin tahakkuku ödemekle yükümlü olup; söz konusu borca itirazı yerinde olmadığını, kaçak elektrik tutanakları, düzenlendiği tarih itibariyle maddi olgulara ilişkin tespitler içermekte olup, aksi sabit oluncaya kadar geçerli olduğunu, bu bağlamda ispat yükü, tutanağın aksini iddia eden davacı tarafa ait olduğunu, taraflar arasındaki ilişkinin kaçak elektrik kullanımından doğması sebebiyle taraflar arasındaki uyuşmazlık, 6502 sayılı Kanun kapsamında olmadığından davanın ''haksız fiil'' hükümlerine göre Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiğini, kaçak elektrik kullanımı eyleminin niteliği itibariyle ''haksız fiil'' teşkil etmesi ve haksız fiilden doğan davalarda ''zarar görenin yerleşim yeri'' icra daireleri ve mahkemelerinin de yetkisinin bulunması dolayısıyla zarar gören müvekkili şirketin yerleşim yerinin tabi olduğu İstanbul Adliyesinin icra daireleri ve mahkemeleri de İİK 50. maddesinin atfı
 ile HMK'nın 16. Maddesi gereği yetkili olduğunu, kaçak tespit tutanağına dayanılarak tahakkuk ettirilen faturalar borçlu tarafa bildirildiğinden alacak likit olup, hükmolunacak meblağın % 20’sinden az olmamak üzere icra inkâr tazminatına hükmedilmesi gerektiğini, ayrıca davalı tarafından işbu davaya konu kaçak elektrik bedelinden sorumlu olunmadığının tespiti maksadıyla İstanbul 20. Asliye Ticaret Mahkemesinin 2022/165 Esas sayılı dosyasına kayden menfi tespit davası ikame edilmiş olup huzurdaki itirazın iptali davası ile ilgili menfi tespit davasının tarafları ile dava konusunun aynı olması davalar arasında irtibat bulunması nedeniyle bu dosyasının HMK m.166 gereği birleştirilmesine karar verilmesini, açıklanan ve re'sen nazara alınacak nedenlerle; davalının İstanbul 14. İcra Müdürlüğü ...
 
@@ -29,6 +31,8 @@ Esas sayılı takip dosyasına yapmış olduğu haksız ve yersiz itirazının i
 Bayrampaşa/İstanbul adresinde yapılan kontrolde harici hat üzerinden enerji kullanıldığını tespit ettiklerini, tutanak altındaki isim ve imzanın kendisine ait olduğunu beyan etmiştir. Mahkeme, asıl davada davacının harici hat çekerek kaçak elektrik kullandığının tespit edildiğini,bilirkişi kök ve ek raporu yeterli teknik inceleme ve değerlendirme içermekte olup hükme ve yargısal denetime de elverişli görülmekle hükme esas alınmış olup davacı taraf 20/03/2023 tarihli ıslah dilekçesi ile dava değerini 42.368,59 TL arttırarak ıslah etmişse de ıslah harcını verilen kesin süre içerisinde yatırmadığı anlaşılmakla ıslah hakkından vazgeçmiş sayılmasına karar verildiği, asıl dava yönünden davacı tarafından davalı aleyhine açılan davanın kabulü ile davacının 28/02/2022 tarihli 91.539,80 TL bedelli ve 28/02/2022 tarihli 18.551,59 TL kaçak elektrik faturalarından kaynaklı olarak davacının talebi ile bağlı kalınarak davalıya 10.000,00 TL İİK 72. maddesi uyarınca borçlu olmadığının tespitine, birleşen dava yönünden ise davacı tarafın başlattığı İstanbul .... İcra Müdürlüğü'nün ...
 
 ## İstanbul BAM 14. HD 2024/932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049646200)
 
 Dava, yukarıda belirtildiği üzere icra takibinden önce açılan menfi tespit istemine ilişkindir.
 
@@ -44,6 +48,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2 maddesi uyarınc
 
 ## İstanbul BAM 14. HD 2024/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042361800)
+
 Menfi tespit davasının reddine karar verildiği yani takip alacaklısı lehine sonuçlandığı anlaşılmakla, İİK'nın 72/4 maddesine göre, talebe bağlı olmaksızın mahkeme tarafından resen %20 oranından az olmamak üzere davalı lehine tazminata hükmedilmesi gerekirken, yazılı gerekçe ile tazminata hükmedilmemesi hatalı olup, davalı vekilinin bu yöndeki istinafı yerinde görülmüş ve ilk derece mahkemesi hükmünün bu yönden düzeltilmesi gerekmiştir.Yukarıdaki açıklamalar ışığında, taraf vekillerinin istinaf başvuru nedenleri kapsamında dosya üzerinde yapılan istinaf incelemesi sonucunda, davacı vekilinin istinaf başvurusunun HMK 353/1.b.1 maddesi uyarınca reddine; davalı vekilinin istinaf başvurusununa kısmen kabulü ile İlk derece mahkemesinin istinafa konu kararının HMK'nın 353/1.b.2 maddesi uyarınca icra inkâr tazminatı yönünden düzeltilmek üzere kaldırılarak davanın esası hakkında Dairemizce yeniden karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan gerekçelerle;A-Davacı vekilinin istinaf başvurusu yönünden: 1-Davacı vekilinin istinaf başvurusunun HMK 353/1.b.1. maddesi uyarınca esastan reddine
@@ -51,6 +57,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;A-Davacı vekilinin istinaf başvur
 …
 
 ## İzmir BAM 17. HD 2024/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017343600)
 
 Dava; davaya konu icra takip dosyasına konu borçtan dolayı davacının davalıya borçlu olmadığının tespiti istemine yönelik menfi tespit davasıdır.
 
@@ -70,6 +78,8 @@ Davacı vekili; davalı tarafça davacı hakkında İzmir 9.
 
 ## İstanbul BAM 12. HD 2024/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047502800)
+
 …
 
 : Dava, takibe konu bonodan dolayı borçlu olmadığının tespiti talebine ilişkindir. İstanbul ... İcra Müdürlüğü ... sayılı dosyası ile keşidecisi davacılar, lehtarı ... Tic. Ltd. Şti olup davalıya ciro edilen 28.3.2013 tanzim, 20.3.2018 vade 55.550-USD'lik bonoya dayanılarak 25.800-USD bono bedeli, 1.564,96-USD işlemiş faiz, 51.60-USD bono komisyonu toplamı 27.416,56-USD için davacılar aleyhine kambiyo takibi yapıldığı,bononun bedelsiz olduğunun ileri sürüldüğü, bilahare kendilerini dolandıran ...'in davalı şirketin gizli ortağı olup lehtar ... makinenin da tek sahibi olduğunu, ... Ltd. Şti.'nin de %50 ortağı olup hisse devri için 172.000 USD ve 13.7.2018 tarihinde 58.000-TL para ödenmesine rağmen şirket hissesini vermediğini, bunun dışında ticari ilişkinin olmadığını, suç duyurusunda bulunduklarını, İstanbul C. Savcılığı 2018/213024 sayılı soruşturma dosyası olduğunu, hisse satın alma vaadi ile dolandırıldıklarını, Akalite şirketinde %25 er ortaklıklarının olduğunu bildirmişlerdir. Davacı ...'nin 28.2.2020 tarihli dilekçesi ile bononun ... model ... seri nolu makine satışı için verildiğini, makinenin halen kullanılmakta olup Bakırköy ... İcra Dairesinin ... Tal.
@@ -82,6 +92,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ... vekilinin istinaf başvur
 
 ## İstanbul BAM 44. HD 2024/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018576300)
+
 6361 Sayılı Kanun Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmeliğinin 8.maddesini gözeterek, alacağının vadesinde ödenmediği, sorunlu hale geldiği, kambiyo senedi ilgililerine finansman sağlamadığı ve muhasebe kayıtlarında, "alınan teminatlar" hesabına kaydettiği, ayrıca, icra dosyası incelendiğinde, bono üzerindeki 1.000.000,00.TL tutarındaki bedel üzerinden değil, davalı faktoring şirketinin asıl alacağını teşkil eden, ödenmeyen çeklerin toplam tutarı (297.624,69.TL) üzerinden takip talebinin başlatıldığı, takibe konu senedin teminat senedi şartlarını taşımamakla birlikte sözleşme tarihinde düzenleşmiş olması ve sözleşmedeki edimlerin yerine getirilmesi için ek teminat olarak tevdi edildiği anlaşıldığı, davalı faktoring şirketinin 6361 sayılı kanun Faktoringi işlemlerinde uygulanacak usul ve esaslar hakkında yönetmeliğin 8.mad. gözetilerek alacağın vadesinde ödenmediği, sorunlu hale geldiği, kambiyo senedi ilgililerine finansman sağlamadığı, ve muhasebe kayıtlarında alınan teminatlar hesabına kaydettiğinin tespit edildiği, icra takibinin bono üzerinde yazılı olan bedel üzerinden değil davalı faktoring şirketinin asıl alacağını teşkil eden ödenmeyen çeklerin
 toplam tutarı üzerinden takibin başlatıldığı belirtilmiştir. Faktoring İşlemlerinde Uygulanacak Usul ve Yönetmeliğin 8.maddesine göre faktoring şirketinin ek teminat olarak kambiyo senedi alması mümkün ise de bu senedin tahsile konu edilebilmesi için alacağın vadesinde ödenmeyip sorunlu hale gelmesi gerekmektedir. Alacaklı faktoring şirketi tarafından Beşiktaş ...
 
@@ -91,6 +103,8 @@ Tüm bu nedenlerle davacıların istinaf başvurusunun 6100 sayılı HMK 353/1-b
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 10. Asliye Ticaret Mahkemesinin 05/04/2021 tarih, 2020/337 E., 2021/276 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004568400)
 
 Davalı vekili cevap dilekçesinde özetle; dava değerinin 747.382,00-TL'dan gösterildiğini oysaki Kayseri Genel İcra Dairesi'nin ... Esas sayılı dosyasında takipte kesinleşen miktarın yani menfi tespit davasına konu harcın miktarının 975.800,17-TL olduğunu, eksik harç ikmal edilmeden, davaya devam edilmesinin mümkün olmadığını, eksik harcın ikmali için davacı tarafa kesin süre verilmesini, harcın, verilen kesin sürede ikmal edilmemesi durumunda, dava şartlarından olan harcın ikmal edilmemiş olması nedeniyle davanın reddine karar verilmesini, ikame olunan davanın diğer bir mahkeme olan Kayseri 4.
 
@@ -107,6 +121,8 @@ Esas sayılı takip dosyasına müzekkere yazılmasına, İİK'nun 72/5. maddesi
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/01/2023 tarih ve 2021/400 E - 2023/1034 K sayılı EK kararın KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014517300)
 
 Davacı vekili dava dilekçesinde özetle;
 Davalı tarafın, müvekkili hakkında Gebze İcra Müdürlüğü 2020/32423 Esas sayılı dosyası ile Kambiyo Senetlerine Özgü haciz yolu ile icra takibi başlattığını, müvekkili davalı taraftan 2012-2013 yıllarında araç kiraladığı zaman, kazalara karşı teminat olarak davalı tarafa boş senet verdiğini, müvekkili davalı taraftan kiraladığı aracı kazasız ve hasarsız şekilde teslim etmesine rağmen, müvekkilinin senedi istediğinde davalı taraf senedin kaybolduğunu, bulamadığını bahane ederek senedi iade etmediğini, müvekkilinin sadece imza attığı diğer kısımları tamamen boş olan senedi davalı tarafa verdiğini, davalı taraf bahse konu senedin boş kısımlarını daha sonra doldurarak icra takibi başlattığını, hukuka aykırı şekilde sonradan doldurulan senet sebebiyle müvekkilinin davalı tarafa herhangi bir borcu olmadığını, senet üzerinde bulunan imza ve diğer yazıların bilirkişi marifetiyle incelendiğinde farklı zamanlarda senede dahil edildiği ortaya çıkacağını, incelenmesi mümkün ise senette bulunan imza ve diğer yazıların yaşının, hangi tarihlerde yazıldığının bilirkişi marifetiyle incelenerek ortaya çıkarılmasını talep ettiklerini, davalı taraf birçok kişiye de bu şekilde icra takibi başlattığını,
@@ -129,6 +145,8 @@ Eldeki davada; İcra İflas Kanunu'nun 72/4. maddesi gereğince, menfi tespit da
 
 ## İstanbul BAM 53. HD 2024/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028467000)
+
 İcra Müdürlüğü'nün ... sayılı icra dosyasıyla takibe konulan senetlerden ve takip dosyalarından müvekkilinin borçlu olmadığının tespitini, takiplerin iptalini, davalı taraftan bu takipler sebebiyle %20 kötüniyet tazminatını hükmedilmesini talep etmiştir. Davalılar vekili; davacı şirket ile işveren şirket arasında akdedilen sözleşmenin 31.2. Maddesinde "Bu Sözleşme'nin yorum ve icrasından doğacak anlaşmazlıklar karşılıklı görüşmeler yolu ile çözümlenmeye çalışılacak, tarafların mutabakatıyla çözülemeyen bütün uyuşmazlıklarıa ise T.C.
 İstanbul Mahkemeleri ve İcra Daireleri bakmaya yetkili olacaktır" şeklinde ifade edildiğini ve sözleşmeye yetki şartı eklendiğini,bu nedenle işbu davanın yetkili Mahkemede ikame etmediğini, davaya konu alacak talebi bakımından zamanaşımı sürelerinin dolduğunu ve zamanaşımı itirazlarının bulunduğunu, davacı şirket ile müvekkilleri şirket arasındaki sözleşmenin haklı nedenle feshedildiğini, davacı şirketin hakediş alacağı olduğu iddiasının gerçekliği yansıtmadığını, davacı şirketin dava dilekçesi ekinde sunduğu 5 ve 9 nolu hakediş raporlarında işveren şirketin onayının bulunmadığını, işveren şirket ile davacı şirketin cari hesabında davacı şirketin 305.330,90-TL borçlu bulunduğunu, davacı şirketin avans karşılığı ibraz ettiği senetler bulunduğu iddiasının gerçeği yansıtmadığını, işveren şirket tarafından davacı şirket aleyhine başlatılmış olan icra takibine dayanak 300.000,00.-TL tutarındaki senedin teminat senedi niteliği bulunmadığını, davacı şirketin, işbu davaya konu icra takipleri kapsamında borcun mevcut olmadığına yönelik iddiasını ispatlayamadığını iddia ederek davanın reddini istemiştir.
 
@@ -137,6 +155,8 @@ Eldeki davada; İcra İflas Kanunu'nun 72/4. maddesi gereğince, menfi tespit da
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 19. Asliye Ticaret Mahkemesi'nin 22.06.2023 tarih, 2021/536 Esas, 2023/481 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003514100)
 
 …
 

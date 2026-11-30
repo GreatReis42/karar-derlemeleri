@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/2137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186812700)
+
 Davacılar vekili dava dilekçesinde özetle; taraflar arasında, merkezi Karadağ'da bulunan şirketteki davalı hisselerinin davacılara devri amacıyla hisse devir protokolü imzalandığını, porotokole Karadağ Hukuku'nun uygulanacağının kararlaştırıldığını, davalıya 30.000,00-Euro ödeme yapıldığını, ayrıca beş bono düzenlenerek verildiğini, ancak taraflar arasındaki sözleşmenin geçersiz olduğunu, bu nedenle bonoların bedelsiz kaldığını ve yapılan ödemenin istirdadı gerektiğini, davalının davacılar aleyhine 30/09/2025 tarihli ve 10.000,00-Euro bedelli bonoya dayalı olarak kambiyo takibi başlattığını ileri sürerek; 30/12/2024 tarihli hisse devir protokolünün geçersiz olduğunun tespitine, bu protokol kapsamında düzenlenip davalıya verilen 30.03.2025 tarihli 10.000,00 Euro bedelli, 30.09.2025 tarihli 10.000,00 Euro bedelli, 30.10.2025 tarihli 10.000,00 Euro bedelli, 30.11.2025 tarihli 10.000,00 Euro bedelli ve 25.12.2025 tarihli 44.500,00 Euro bedelli senetlerin geçersizliğinin, bu senetlerden ötürü davalıya borçlu olunmadığının tespitine, davalıya ödenen 30.000,00 Euro'nun iadesine karar verilmesini talep etmiş;
 16/10/2025 tarihli talep dilekçesinde özetle; davacılar aleyhine davalı tarafından 30.09.2025 tarihli 10.000,00 Euro bedelli bonoya dayalı başlatılan Bakırköy 13.
 
@@ -47,6 +49,8 @@ Her ne kadar davalı .. Limited Şirketi davacı .. Limited Şirketinden.. düze
 Zira ihtiyati haczin kaldırılması ile, ihtiyati haciz nedeniyle muaccel hale gelen müeccel alacak yeniden müeccel olacak ve alacaklı vadesi gelmemiş olan alacağı için dava açmış yada takip başlatmış duruma düşecektir.), bu kabul üzere davalı alacaklının takip tarihinde vadesi gelmiş .. USD tutarındaki alacaklar yönünden icra takibi başlatmakta haklı olduğu, henüz vadesi gelmemiş alacaklar yönünden istemin ise haksız olduğu kanaatine varılmıştır.
 
 ## İstanbul BAM 16. HD 2025/1622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187257700)
 
 DELİLLER: İstanbul 34.İcra Dairesinin...esas sayılı dosyasının örneği incelendiğinde; alacaklının ..., borçlunun ... olduğu, takibin 150.000,00-TL asıl alacak ve 36,99-TL işlemiş faizi olmak üzere toplam 150.036,99-TL alacağa ilişkin 18/01/2018 tarihinde kambiyo senetlerine mahsus icra takibi başlatıldığı, takip dayanağının 21/06/2017 düzenleme tarihli, 16/01/2018 vade tarihli senet olduğu görülmüştür. İstanbul 34.İcra Dairesinin ... esas sayılı dosya örneği incelendiğinde; alacaklının ..., borçlunun ... olduğu, takibin 150.000,00-TL asıl alacak ve 160,27-TL işlemiş faizi olmak üzere toplam 150.160,27-TL alacağa ilişkin kambiyo senetlerine mahsus takip olduğu, takip dayanağının 21/06/2017 düzenleme tarihli, 26/01/2018 vade tarihli senet olduğu, takip talebinin 30/01/2018 tarihli, ödeme emrinin 14/04/2021 tarihli olduğu, davacı borçluya ödeme emrinin 12 Haziran 2021 tarihinde tebliğ edildiği görülmüştür. İstanbul 2. İcra Hukuk Mahkemesinin 2021/217 Esas sayılı dosyası incelendiğinde; davacı ... tarafından davalı ... hakkında İstanbul 27. İcra Müdürlüğü ...
 E. sayılı dosyasında 01.03.2021 tarihinde yapılan hacizlerin iptali için şikayette bulunduğu, Mahkemenin 2021/94 Esas sayılı dosyasında yapılan yargılama sonucu 20.05.2021 tarihinde verilen 2021/426 Karar. sayılı kararı ile hacze konulan icra dosyasının vekalet ücreti alacağına ilişkin olduğu gözetilerek şikayetin kabulü ile İstanbul 34. İcra Müdürlüğünün...E. sayılı dosyasından İstanbul 27. İcra Müdürlüğü ... E. sayılı dosyadaki alacaklarına tatbik edilen haczin iptaline, İstanbul 34. İcra Müdürlüğü...E sayılı dosyasında tahsil edilmiş olan bedelin İstanbul 27. İcra Müdürlüğünün ... E. sayılı dosyasına iadesine karar verilmiştir.İstanbul 8.
@@ -87,6 +91,8 @@ Uygulamada birçok banka davacıların belirttiği türden bonolar alarak kredi 
 
 ## İstanbul BAM 16. HD 2025/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177996700)
+
 DELİLLER: İstanbul 2.İcra Müdürlüğünün ... Esas sayılı dosyası incelendiğinde; Ankara 6. İcra Müdürlüğünün ... Esas sayılı dosyası ile takip başlatıldığı, yetkisizlik nedeniyle dosyanın İstanbul 2. İcra Müdürlüğüne gönderildiği, alacaklının ..., borçluların ... ve ... olduğu, 64.241,40 TL asıl alacak olmak üzere toplam 65.720,55 TL alacak için 22/03/2024 tarihinde kambiyo senetlerine mahsus icra takibi başlatıldığı, takip dayanağının 2.000,00 USD miktarlı, 05/01/2023 tanzim tarihli, 12/11/2023 vade tarihli senet olduğu tespit edilmiştir.Takibe konu bono örneği incelendiğinde; 05/11/2023 tanzim tarihli, 2.000,00 USD bedelli bono olduğu, ödeyecek borçluların ... ve ..., lehtarının ... oldukları, bedelinin nakden ahzolunduğunun yazıldığı, vade tarihinin 12/11/2024 olarak yazıldıktan sonra 4 rakamının üzeri çizilerek 3 rakamının yazıldığı, senet metninde ise 12/11/2023 tarihinde bono mukabilinde ...’na ödeme yapılacağının yazılı olduğu tespit edilmiştir.İstanbul 11. İcra Hukuk Mahkemesinin 05/12/2024 tarihli, 2024/461 Esas, 2024/675 Karar sayılı ilamı incelendiğinde; davacıların ... ve ..., davalının ... olduğu, davalı alacaklı tarafından davacılar aleyhine İstanbul 2.
 İcra Müdürlüğünün ... esas sayılı dosyasından kambiyo senetlerine özgü haciz yolu ile icra takibi başlatıldığı, takibe konu bonoda her ne kadar vade tarihi 12/11/2024 yazılmış ise de senet metninde tahrifat yapılarak vade kısmının 12/11/2023 olarak değiştirildiği, senedin vadesi gelmeden takibe konulduğu, alacaklı tarafın senette tahrifat yaparak senedin vadesi gelmiş gibi göstermeye çalıştığı iddiasıyla takibin iptalini talep ettikleri, yargılama sonucunda şikayetin kabulüne ve icra takibinin davacılar yönünden iptaline kesin olarak karar verildiği tespit edilmiştir.
 
@@ -123,6 +129,8 @@ Arsa paylı .. blok zemin katta bulunan .. nolu iş yeri üzerindeki ipoteğin f
 
 ## İzmir BAM 17. HD 2025/909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145385800)
+
 Davacı vekili 03/03/2025 tarihli dilekçesinde; Eksik peşin harcın tamamlandığını, davacıların kız kardeşler olup, davacı ... 'in, davalı şirket ile hiçbir ticareti olmadığını, şirketten kendi hesabına para gelmediğini ve davalı şirket bünyesinde hiçbir çalışmasının olmadığını, İzmir Bölge Adliye Mahkemesinin kararının 5. ve devamı sayfalarında yer alan tespitlerden de anlaşılacağı gibi şirket çalışanı olanın davacı ... olup, davalı tarafça iddia edilen mesajların adı geçen davacıyla hiçbir alakasının bulunmadığını, davalı şirket ile hiçbir ilgisi olmamasına rağmen icraya konu senette keşideci olarak gösterildiğini, bu durumun hukuka ve usule aykırı olduğunu bildirmiş, davacı ... yönünden davaya konu icra takibinin teminatsız olarak durdurulması konusunda ihtiyati tedbir kararı verilmesini talep etmiştir.
 
 …
@@ -134,6 +142,8 @@ Menfi tespit davasının, alacağın dayanağı belgenin sahteliği veya suç ü
 İzmir 7. Asliye Ticaret Mahkemesi'nin 07/03/2025 tarih, 2025/176 Esas sayılı ara kararına karşı davacı ...'ın istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159574500)
 
 GEREKÇE: Asıl dava, faktoring sözleşmesinin haksız olarak feshedildiği iddiasıyla, davacı tarafından davalıya verilen çeklerin istirdatı, çekler tahsil edilmişse çek bedellerinin davalıdan tahsili, davacının davalıya borçlu bulunmadığının tespiti, haksız feshe dayalı fazladan ödenen faizin tahsili, haksız fesih nedeniyle maddi ve manevi tazminat; birleşen dava ise davaya konu çekten dolayı davacının davalıya borçlu bulunmadığının tespiti,, çek bedelinin davalıdan tahsili, aksi halde çekin istirdatı talebine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde asıl ve birleşen davanın kısmen kabulüne karar verilmiştir. Karar taraf vekilleri tarafından istinaf edilmiştir. 1-Birleşen dava yönünden;
 12/03/2020 tarihinde açılan birleşen davanın dava değerinin 4.900-TL olduğu, dava sonunda 4.900-TL'nin davalıdan alınarak davacıya verilmesine karar verildiği, dava tarihinde istinaf kesinlik sınırın 5.390-TL olduğu, bu nedenle ilk derece mahkemesinin kararı miktar yönünden kesin nitelikte olduğu anlaşılmakla, davacı vekili ve davalı vekilinin istinaf talebinin usulden reddine karar vermek gerekmiştir.
@@ -158,6 +168,8 @@ HMK'nun 353/1.a-4-6 maddesi uyarınca Antalya 2. Asliye Ticaret Mahkemesi 05/10/
 
 ## Ankara BAM 22. HD 2025/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129237100)
+
 Davacılar vekili, ..., ... gibi markaların Türkiye Genel Distrübütörü olan davalı tarafından müvekkili şirkete 2005 yılında LCD TV ve müzik aletleri gibi ürünlerin satışı ile ilgili yetkili bayi belgesi verdiğini, 2005 yılında kısa dönemde 132.424,92 TL ciro yaptığını, 2006 yılında hedeflenenin 7 katı oranında ciro yapıldığını, 2007 yılında taraflarca belirlenen ciro hedefinin 4.579.580,00 TL olduğunu, müvekkilinin taahhütlerini gerçekleştirmek ve hedeflenen ciroya ulaşmak için personel istihdam ettiğini, reklam hazırladığını, müvekkili şirketin 2007 yılında ciddi bir hazırlığa girmişken davalının aynı semtteki bayisi olan ... Ticaret ... ... firmasının bayiliğini iptal ettiğini, ...
 
 …
@@ -169,6 +181,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, taraflar arasında
 Somut olayda dava dilekçesinde davacının iadesini talep ettiği çek ve senetlerin yenilemeye konu muhtelif tarih ve bedelli toplam 417.000,00 TL bedelli çekler ile yenileme sırasında henüz vadesi gelmemiş muhtelif tarih ve bedelli 258.144,00 TL bedelli çekler olduğu, yine ikinci yenileme sırasında verilen muhtelif tarih ve bedelli toplam 785.000,00 TL değerinde çekler olduğu, ayrıca 6 tanesi icra takibine konu edilen 4’ü ise icra takibine konu edilmeyen 10 adet bono olduğu, bir başka ifade ile iadesi talep edilen menfi tespit istemine konu bono ve çek bedellerinin toplamının toplam 1.910.000,00 TL olduğu anlaşılmıştır.
 
 ## Ankara BAM 22. HD 2025/40 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121299100)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacının müvekkilinin yeğeninin eşi olduğunu, çeklerde lehtar olarak yer alan ... Madencilik Sanayi ve Ticaret A.Ş.'nin müvekkili ve davacı tarafından ortak olarak kurulduğunu, davacının ...
 
@@ -182,6 +196,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; mahkemece davalılar aras
 yükümlülüklerini yerine getirmediği konusunda açıklama yapması gerektiği bildirilmiştir.
 
 ## İstanbul BAM 7. HD 2024/2546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096443300)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava, komşuluk hukukuna dayalı olarak davalı tarafça, davacı aleyhine başlatılan ... sayılı icra takip dosyasına cebri icra tehdidi altında ödenen 1.033.698,21 TL'nin avans faizi ile birlikte istirdadına ilişkindir.İhtiyati haciz müessesesi İİK'nin 257. ve devamı maddelerinde düzenlenmiş olup, İİK'nin 257.maddesinde "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacakları ile diğer haklarını ihtiyaten haczettirebileceği, borçlunun muayyen ikametgâhının bulunmaması veya taahhütlerinden kurtulmak maksadı ile mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunması halinde vadesi gelmemiş borçtan dolayı da ihtiyatî haciz istenebileceği", 258.maddesinde "Alacaklının alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecbur olduğu, ihtiyati haciz talebinin reddi halinde alacaklının kanun yoluna başvurabileceği" hükmüne yer verilmiş, 265.maddesinde ise ihtiyati haciz kararına karşı itiraz ve kanun yollarına
 başvuru düzenlenmiştir. İİK’nin 257.maddesinde hem vadesi gelmiş hem de henüz vadesi gelmemiş para alacakları için ihtiyati haciz şartları düzenlenmiştir. Muaccel alacaklar için alacağın vadesinin gelmiş olması ve alacağın rehinle temin edilmemiş olması, müeccel (vadesi gelmemiş) alacaklar yönünden ise, borçlunun belli bir adresinin bulunmaması veya borçlunun taahhütlerinden kurtulmak amacıyla hileli işlemlerde bulunması koşullarının varlığı halinde ihtiyati haciz kararı verilebileceği öngörülmüştür. 2004 sayılı İcra İflas Kanunun 72 maddesi"...Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını istiyebilir. Menfi tesbit ve istirdat davaları, takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının yerleşim yeri mahkemesinde de açılabilir.

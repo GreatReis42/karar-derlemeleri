@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202258000)
+
 Davacı vekili dava dilekçesinde özetle; davalıya ait ... plakalı aracın ZMMS poliçesi ile sigortalandığını, bu aracın 31/01/2019 tarihinde yaya ...'e çarpması neticesinde yayanın vefat ettiğini, kaza sonrasında davacı şirketin ... mirasçılarına sulh görüşmeleri neticesinde yapılan protokole istinaden 43.659 TL ödeme yaptığını, bu ödemenin rücuen tahsili için davaya konu ....İcra Müdürlüğünün ...esas sayılı dosyasında icra takibi başlattıklarını, kazadan sonra davalının aracının kullananın olay yerinden firar ettiğini ve rücu şartlarının oluştuğunu belirterek, itirazı iptali ile takibin devamına, davalı aleyhine %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -39,6 +41,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numa
 
 ## İstanbul BAM 37. HD 2026/560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202637500)
+
 Dava, İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) talebine ilişkindir.
 
 …
@@ -47,6 +51,8 @@ Dava, İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) talebine ilişkin
 Yapılan araştırma neticesinde eldeki davanın nispi ticari dava da olmadığı ve davanın davacı sigorta şirketi tarafından davalı aleyhine açılan İİK. 67. maddesine dayanan itirazın iptaline dair rucuen tazminat davasından kaynaklanan sigorta hizmetinine dayalı olduğunu ve davalının tüketici konumunda bulunduğu anlaşıldığından dava tarihinde yürürlükte bulunan ilgili hükümler gereği işbu uyuşmazlığın çözümünde görevli mahkemenin Tüketici Mahkemeleri olduğu tespit edilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Adana BAM 14. HD 2026/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196620000)
 
 Davacı vekili dilekçesinde özetle; müvekkili sigorta şirketine sigortalı olan araç davalıya ait araç arasında meydana gelen trafik kazası sebebiyle oluşan maddi zararın müvekkili şirketin sigortalısına ödendiğini, ödenen meblağın rücuen tahsili amacıyla davalı hakkında başlatılan icra takibine haksız olarak itiraz edildiğini beyan etmiş, itirazın iptaline ve inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -57,6 +63,8 @@ Buna göre davacının, halefiyet ilkesi kapsamında sigortalısının yerine ge
 Yukarıda da belirlendiği üzere davacının sigortalısının gerçek kişi olduğu ve tacir sıfatının bulunmadığı görülmektedir. Buna göre davacı sigorta şirketi yerine davacının sigortalısının bu takibi başlattığı düşünüldüğünde açılacak olan itirazın iptali davasının haksız fiilden kaynaklı olması sebebiyle Asliye Hukuk Mahkemesi'nde görülüp sonuçlandırılması gerekeceğinden, halefiyet ilkesi kapsamında açılan iş bu davaya bakmakla görevli mahkeme de Asliye Hukuk Mahkemesidir.
 
 ## Ankara BAM 35. HD 2026/266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197256600)
 
 Davacı vekili dava dilekçesinde; davacı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk sigorta poliçesi ile sigortalı araç ve bu araca bağlı dorsenin 15/08/2022 tarihinde KGYS'ye ait direğe çarparak direğin hasarlanmasına sebebiyet verdiğini, kaza nedeni ile davacı tarafından üçüncü kişilere ödeme yapıldığını, araç sürücüsünün kaza sonrası olay yerini terk ettiğini, davacının davalıya rücu hakkının doğduğunu, ödenen zarara ilişkin davalı aleyhine icra takibine geçildiğini ve davalının itirazı üzerine takibin durduğunu beyan ederek, fazlaya ilişkin hakları saklı kalmak kaydı ile Ankara 3.Genel İcra Dairesi 2023/218516 Esas sayılı dosyası ile başlatılan takibe itirazın iptali ile takibin devamına, davalının %20 icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -147,6 +155,8 @@ oranlarının tespitine, ayrıca davalı sigortalıya ait aracın sürücünün 
 
 ## İzmir BAM 12. HD 2026/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190423600)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, 18/09/2023 tarihinde davacının sigortalısına ait .... plakalı aracın otoyol üzerinde seyir halinde iken otoyola çıkan başıboş hayvana (köpek) çarpması sonucu tek taraflı trafik kazası meydana geldiği gerekçesiyle müvekkili hakkında icra takibi başlattığını, icra takibine ilişkin itirazın iptali davası ikame ettiğini, Turgutlu İcra Müdürlüğünün 2024/46 E. sayılı dosyası kapsamında müvekkili şirket hakkında başlatılan ilamsız icra takibine ilişkin ödeme emrine, borcu bulunmadığından bahisle borca, müvekkil şirketin ikametgâh adresi ve merkezinin “...Mah. ...Cad....Plaza ...Apt.
 
 …
@@ -172,6 +182,8 @@ Somut olayda konişmentoda yer alan hüküm ve koşullara itiraz edildiğinin id
 
 ## İstanbul BAM 13. HD 2026/63 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189301900)
+
 Davalı vekili cevap dilekçesinde özetle; Davaya konu faturanın bir deniz taşımasına ilişkin olması sebebiyle görevli mahkemenin mahkememiz olduğunu, her ne kadar satış şekli DAP olarak belirtilmiş olsa da, taşımaya konu konşimento üzerinde alıcı adresi değil, Vietnam yazdığını, bu sebeple ilgili yüklerin Vietnam'da limana indirilmesiyle teslimin gerçekleştiği kabul edilmesi gerektiğini, tüm talep ve dava hakkı gönderilen de olduğunu, davanın aktif husumet yokluğu sebebiyle reddi gerektiğini, müvekkilinin taşıyan olmadığını, taşıyanın ... ...
 
 …
@@ -188,6 +200,8 @@ Ayrıca davadaki yanlış hasmın düzeltilmesi icra takibindeki borçlunun da d
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189274900)
 
 Davalılar vekili cevap dilekçesinde özetle; Davacının açmış olduğu dava usul ve esas bakımından yersiz olduğunu, müvekkil şirketler yönünden davanın husumet yokluğu nedeniyle reddine karar verilmesi gerektiğini, 1 numaralı davalı ... ... Acenteliği ve ... ...
 

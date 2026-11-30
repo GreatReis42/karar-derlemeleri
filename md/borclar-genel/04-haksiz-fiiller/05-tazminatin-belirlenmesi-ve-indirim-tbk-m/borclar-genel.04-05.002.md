@@ -90,7 +90,7 @@ Destekten yoksun kalma tazminatına ilişkin davalarda, aktüerya alanında uzma
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/242929700)
 
-Ancak, yukarıda açıklandığı üzere BK 43. vd. (TBK 51. vd.) maddelerinde, tazminatın kapsamı ve miktarı ile hakkaniyet gereği tazminattan yapılacak indirimin belirlenmesinde göz önüne alınacak hususlar açıklanmış olup, zararın tespit edilebilir olması durumunda, tazminat miktarından indirim yapılması mümkün değildir. Eldeki davada, dosyada mevcut 14.03.2013 tarihli itfaiye amirliği yangın raporunda samanlık içinde tahmini 5000 balye samanın yandığı belirtilmiş, yine dinlenen davacı tanığı Sabri Bektaş beyanında olay günü samanlık içinde yaklaşık 5000 balya saman olduğunu ve hepsinin yandığını ifade etmiştir. Hükme esas alınan bilirkişi raporu da davacının ticari defterler ve kayıtlarında yer alan faturalar ile ilgili kurumlardan gelen resmi belgelere göre düzenlenmiştir.
+Ancak, yukarıda açıklandığı üzere BK 43. vd. (TBK 51. vd.) maddelerinde, tazminatın kapsamı ve miktarı ile hakkaniyet gereği tazminattan yapılacak indirimin belirlenmesinde göz önüne alınacak hususlar açıklanmış olup, zararın tespit edilebilir olması durumunda, tazminat miktarından indirim yapılması mümkün değildir. Eldeki davada, dosyada mevcut 14.03.2013 tarihli itfaiye amirliği yangın raporunda samanlık içinde tahmini 5000 balye samanın yandığı belirtilmiş, yine dinlenen davacı tanığı ... beyanında olay günü samanlık içinde yaklaşık 5000 balya saman olduğunu ve hepsinin yandığını ifade etmiştir. Hükme esas alınan bilirkişi raporu da davacının ticari defterler ve kayıtlarında yer alan faturalar ile ilgili kurumlardan gelen resmi belgelere göre düzenlenmiştir.
 
 ## Yargıtay 4. HD 2016/10210 K.
 
@@ -126,6 +126,8 @@ Müterafik kusur indiriminde her somut olayın özelliğine göre olayın meydan
 
 ## Adana BAM 3. HD 2026/2796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1236347500)
+
 Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan müterafik kusur 6098 sayılı TBK'nın md. 52. maddesinde (Borçlar Kanunu'nun 44.) düzenlenmiştir. Zarar görenin kusurunun, zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.
 
 ## Konya BAM 3. HD 2026/2749 K.
@@ -138,13 +140,19 @@ Müterafik kusur indiriminde her somut olayın özelliğine göre olayın meydan
 
 ## Adana BAM 3. HD 2026/2727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233695700)
+
 Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan müterafik kusur 6098 sayılı TBK'nın md. 52. maddesinde (Borçlar Kanunu'nun 44.) düzenlenmiştir. Zarar görenin kusurunun, zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.
 
 ## Adana BAM 3. HD 2026/2677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235173600)
+
 Müterafik kusur; aynı şartlar altındaki makul, dürüst ve ortalama bir kişinin, kendi menfaati icabı, zarara uğramamak için kaçınacağı veya kaçınması gereken bir davranış tarzını ifade etmektedir. TBK'nın 52.maddesinde; zarar gören taraf, zarara razı olduğu veya kendisinin eylemi zararın doğmasına ya da zararın artmasına yardım ettiği ve zararı yapan kişinin durum ve mevkiini ağırlaştırdığı takdirde hakimin, zarar ve ziyan tutarını indirebileceği veya zarar ve ziyanı hüküm altına almaktan vazgeçebileceği belirtilmiştir. Davacıların müşterek çocuğu müteveffa ..., alkollü olduğunu bildiği sürücünün kullandığı araca binmiş olup, müterafik kusurundan dolayı tazminat tutarından içtihatlara uygun olarak zaten %20 oranında indirim yapılmıştır. Bu nedenle bu yöndeki istinaf yerinde değildir.
 
 ## Adana BAM 3. HD 2026/2653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233089400)
 
 Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan müterafik kusur 6098 sayılı TBK'nın md. 52. maddesinde (Borçlar Kanunu'nun 44.) düzenlenmiştir. Zarar görenin kusurunun, zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.
 
@@ -153,6 +161,8 @@ Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunma
 Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan müterafik kusur 6098 sayılı TBK'nın md. 52. maddesinde (Borçlar Kanunu'nun 44.) düzenlenmiştir. Zarar görenin kusurunun, zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.
 
 ## Ankara BAM 35. HD 2026/1582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1236023000)
 
 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 52. maddesi uyarınca zarar gören, zararı doğuran fiile razı olmuş veya zararın doğmasında ya da artmasında etkili olmuş yahut tazminat yükümlüsünün durumunu ağırlaştırmış (müterafik kusur hâli söz konusu) ise hâkim, tazminatı indirebilir veya tamamen kaldırabilir. Müterafik kusura ilişkin savunma bir def’i olmadığından bu yönde bir savunma olmasa da re'sen dikkate alınması gerekir.
 
@@ -188,25 +198,17 @@ Borçlar Kanunu hükümlerine göre tazminatın saptanması için öncelikle zar
 
 ## Ankara BAM 35. HD 2022/458 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840967500)
-
 Haksız fiilden kaynaklanan bedensel zararlar nedeniyle maddi tazminat davalarında, tazminat miktarının belirlenmesinde, zarar miktarı belirlendikten sonra, sorumluluk ilkelerine göre tazminat miktarı tespit edilir, bu şekilde tespit edilen zarar miktarından mahsubu gereken rücuya tabi ödemeler ve ifa amacı ile belirlenen ödemeler mahsup edildikten sonra tazminat miktarı belirlenir. Nitekim kaza tarihinden sonra yürürlüğe giren TBK'nın 55. maddesinde de; “Destekten yoksun kalma zararları ile bedensel zararlar, bu Kanun hükümlerine ve sorumluluk hukuku ilkelerine göre hesaplanır....ifa amacını taşımayan ödemeler, bu tür zararların belirlenmesinde gözetilemez; zarar veya tazminattan indirilemez.” denilerek, aksi durumda ifa amacı taşıyan ödemelerin zarar veya tazminattan indirilmesi gerektiği düzenlenmiştir. Bu çerçevede Yargıtay 17.
 Hukuk Dairesi tazminat hesaplanmasında öncelikle zararın belirlenmesi, kusur oranında indirim gerekmesi halinde indirimin yapılması, sonrasında ise ifa amaçlı ödeme var ise bu miktarın indirilmesi, bu şekilde tazminat miktarı tespit edildikten sonra, TBK'nın 51-52 (818 Sayılı Yasanın 43-44) maddeleri uygulanmak suretiyle hakkaniyet indirimi sonrasında sorumluğa karar verilmesi gerektiğini kabul edilmiştir. (Yargıtay 17. Hukuk Dairesi'nin 2016/2599 E. 2018/11822 K., 2019/934 E. 2020/6205 K. "Borçlar kanunu hükümlerine göre tazminatın saptanması için öncelikle zararın belirlenmesi gerekir. Bu nedenle ilk olarak zararla ilgili indirim sebepleri uygulanarak gerçek zarar belirlenecek (önce kusur indirimi, sonra yapılan ödemeler), sonra da tazminattan indirim nedenleri olan 6098 sayılı TBK’nın 51. maddesinde (mülga 818 sayılı BK'nın 43. maddesi) düzenlenen hatır taşıması indirimi ve 6098 sayılı TBK’nın 52. maddesinde (mülga 818 sayılı BK'nın 44. maddesi) düzenlenen müterafik kusur indirimi uygulanacaktır.")…
 
 ## Ankara BAM 26. HD 2021/1794 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699612400)
-
 Araç sürücüsü ile davacının arkadaş olmasına, kazanın piknik dönüşü meydana gelmiş olmasına ve alınan alkol promili nazara alındığında davacının, araç sürücüsü olan arkadaşının alkollü olduğunu bilemesinin mümkün olmadığına dair savunması hayatın olağan akışına uygun olmamasına göre, mahkemece davacının zararın meydana gelmesinde müterafik kusurlu görülerek tazminat miktarının indirim yapılmasında isabetsizlik yok ise de; TBK kapsamında mahkemece zararın belirlenmesinden sonra tazminattan indirim nedenleri olan 6098 sayılı TBK’nın 51. maddesinde (mülga 818 sayılı BK'nun 43. maddesi) düzenlenen hatır taşıması indirimi ve 6098 sayılı TBK’nın 52. maddesinde (mülga 818 sayılı BK'nun 44. maddesi) düzenlenen müterafik kusur indirimi sırasıyla uygulanarak, davalının sorumlu olacağı tazminat miktarı belirlenmelidir. (Yargıtay 17. Hukuk Dairesi 2018/3903 E. 2020/3867 K.; 2018/3173 E. 2020/2190 K. Emsal kararları )…
 
 ## Konya BAM 3. HD 2021/1433 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738207900)
-
 Borçlar kanunu hükümlerine göre tazminatın saptanması için öncelikle zararın belirlenmesi gerekir. Bu nedenle ilk olarak zararla ilgili indirim sebepleri uygulanarak gerçek zarar belirlenecek (önce kusur indirimi, sonra yapılan ödemeler), sonra da tazminattan indirim nedenleri olan 6098 sayılı TBK’nın 51. maddesinde (mülga 818 sayılı BK'nun 43. maddesi) düzenlenen hatır taşıması indirimi ve 6098 sayılı TBK’nın 52. maddesinde (mülga 818 sayılı BK'nun 44. maddesi) düzenlenen müterafik kusur indirimi uygulanacaktır. Yani yapılan indirimlerin toplanarak değil de, sıra ile uygulanması asıldır. Buna göre, müteveffanın müterafik kusuru BK 52.maddeye göre zararla ilgili indirim nedeni olup, tespit edilen tazminat öncelikle bu indirimin yapılması gerekmektedir. Daha sonra ise, tazminat ile ilgili indirim nedeni olan ve KTK'nun 87.maddesi ile BK 51.maddeye dayanan hatır taşıması indiriminin (ŞAHISTAN KAYNAKLI )yapılması gerekmektedir.(Yargıtay 17.Hukuk Dairesi 2016/3675 E,2018/12189 K ;2016/1525 E, 2018/11250 K)…
 
 ## Bursa BAM 13. HD 2021/395 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719430600)
 
 Ancak sonuç tazminat hesaplanırken, müterafik kusur için belirlenen %20 ve hatır taşıması için belirlenen %20 oran toplanarak, indirim yapılması isabetsiz olmuştur. 6098 sayılı TBK hükümlerine göre tazminatın saptanması için öncelikle zararın belirlenmesi gerekir. Bu nedenle ilk olarak zararla ilgili indirim sebepleri uygulanarak gerçek zarar belirlenecek (önce kusur indirimi, sonra yapılan ödemeler), sonra da tazminattan indirim nedenleri olan 6098 sayılı TBK 51 maddesinde (mülga 818 sayılı BK 43 maddesi) düzenlenen hatır taşıması indirimi ve 6098 sayılı TBK 52 maddesinde (mülga 818 sayılı BK 44 maddesi) düzenlenen müterafik kusur indirimi uygulanacaktır (Yargıtay 17 HD, 2019/2279 E.,2021/1262 K. sayılı, 11/02/2021 tarihli ilam). Kabule göre de, hakimin takdir hakkını kullanarak yapmış olduğu indirim nedeniyle, davacıların talebinden daha az miktarda tazminata hükmedilmesi halinde davalı lehine vekalet ücreti takdir edilmesi isabetsizdir. Taraf vekillerinin bu yoldaki istinaf sebebi ayrı ayrı yerindedir.

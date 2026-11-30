@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629756900)
+
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; her ne kadar davacı tarafça kayıtlarına alınarak ödenen faturanın taşıma yapılmadığından iade faturası düzenlenerek takibe konulmuş ise de, iade faturasının iki ay sonra düzenlendiği, TTK 21.maddesinde belirtilen sürelere riayet edilmediği, iade faturası tanzimi hususunda taraflar arasında mutabakatın sabit olmadığı, davalının düzenlediği faturanın sözleşmeye uygun olduğu, davacı alacağının dosya kapsamında sabit olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 16. HD 2020/2321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620998200)
+
 G E R E K Ç E: İtirazın iptali talepli davada,davacı tarafça cari hesaba dayalı olarak takip başlatılmış, cari hesap alacağının, çeklerle yapılan ödemelere kur farkı işletilmesinden kaynaklandığı, davacı tarafça dört adet çekin ödeme tarihindeki kur farkından kaynaklanan 6.676,04 TL+534,15 TL KDV =7.210,99 TL bedelli fatura düzenleyerek, davalı çalışanı ... imzası ile teslim ettiği ancak davalı tarafın kur farkı faturasını, defterlerine kaydetmediği anlaşılmıştır. Faturanın içeriğine TTK 23. Madde gereğince, 8 günlük yasal süre içerisinde itiraz edilmemesi, faturada belirtilen verilerin doğru olduğu karinesini doğurmakla beraber, tek başına kur farkı istenebileceğine dair taraflar arasında sözleşme bulunduğu sonucunu doğurmaz. Davacı tacir olup 6102 sayılı TTK'nun 18.maddesi uyarınca bütün fiil ve işlemlerinde basiretli davranması gerekir. Davacı tarafça düzenlenen çek teslim bordrolarından, davacı alacaklarının TL cinsi çeklerle tahsil edildiği, davacının davalıdan çeklerin dolar üzerinden düzenlemesini istemediği gibi, TL üzerinden düzenlenen çekleri alırken ihtirazi kayıt koymadığı anlaşılmıştır.
 Davacı tarafça kur farkının tahsil edileceğine dair taraflar arasında sözleşme yahut teamül bulunduğu ispatlanamamıştır. Ayrıca çeklerle yapılan ödemelerde kur farkı istenemeyeceği yönünde, yerleşik uygulama bulunmaktadır.
 
@@ -42,6 +46,8 @@ Davacı tarafça kur farkının tahsil edileceğine dair taraflar arasında söz
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalı vekilinin istinaf isteminin esastan KABULÜNE, 2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince Bakırköy 4. Asliye Ticaret Mahkemesi'nin 05/06/2017 tarihli 2016/425 E. - 2017/581 K. Sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/2205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621759700)
 
 …
 
@@ -57,6 +63,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Asıl davanın davalısı, birleş
 
 ## İstanbul BAM 16. HD 2020/2111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615419000)
+
 G E R E K Ç E: İtirazın iptali talepli davada, davacı tarafça cari hesaba dayalı olarak ilamsız takip başlatılmıştır. Mahkemece alınan bilirkişi raporu ile; davacı ticari defter ve kayıtlarında, davacı tarafın icra takip tarihinde, davalıdan 29.566,00 TL alacaklı olduğu, davalı ticari defter ve kayıtlarında ise davacıya 33.764,34 TL borçlu olduğu tespit edilmiştir. Davalı defterlerinde alacak miktarının farklı olmasının sebebinin, 10.12.2014 tarihli ... Seri No’lu 948,34 TL. Tutarlı faturanın davacıya iade edilmesine rağmen, defterinde kayıtlı olması ve ayrıca davacı defterinde de kayıtlı olan 65 adet tablete ilişkin iade faturası bedelinin 38.350,00 TL olmasına rağmen, davalı tarafça 35.100,00 TL. olarak kayıt edilmesinden kaynaklandığı, sonuç olarak her iki taraflın ticari defterine, göre davacının davalıdan 29.566,00 TL alacaklı olduğu tespit edilmiştir.
 Davalı tarafça ibraz edilen tutanaklardan, 65 adedinin iade faturasının tarafların ticari defterlerine kaydedildiği, ancak 37 adet iade edilen tabletten, 17'sinin tekrar davalıya iade edildiği, 20 adedinin iade edilmediği, yine 8 adet tabletin davalı tarafça davacıya iade ve teslim edilmesine rağmen, cari hesaptan düşülmediği anlaşılmıştır.
 Davacı tarafça, süresinde ayıp ihbarının yapılmadığı ileri sürülmesine rağmen, "Bozuk Tablet" yazılı teslim tutanaklarında, davacı çalışanının isminin ve imzasının bulunduğu, tabletlerin davacı tarafça teslim alındığı, kaldı ki davacı vekilinin cevaba cevap dilekçesinde de, bu 28 adet tablet bedelinin mahsup edildiği beyan edilmesine rağmen alınan raporda bu bedellerin cari hesaptan mahsup edilmediğinin anlaşıldığı, bu durumda 28 adet tablet bedeli 14.000 TL'nın cari hesap alacağından mahsup edilerek bakiye 15.566 TL alacak yönünden davanın kabulüne karar verilmesi gerekirken, davanın tümüyle kabulüne karar verilmesi yerinde görülmediğinden davalının istinaf başvurusunun kısmen kabulüne, kısmen reddine, mahkeme kararının HMK 353/1-b-2 maddesi gereğince kaldırılmasına, davanın kısmen kabulüne kısmen reddine karar verilerek aşağıdaki hüküm kurulmuştur.
@@ -64,6 +72,8 @@ Davacı tarafça, süresinde ayıp ihbarının yapılmadığı ileri sürülmesi
 H Ü K Ü M /Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun KISMEN KABULÜNE,KISMEN REDDİNE 2-Bakırköy 4.Asliye Ticaret Mahkemesinin 19.102017 tarihli 2016/82 E. - 2017/1033 K sayılı kararının 6100 Sayılı HMK 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/2104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614924200)
 
 DELİLLER; İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyada; davacı tarafça davalı aleyhine 11 adet çeke ait banka sorumluluk bedellerinin takip tarihinden itibaren yıllık %10,50 ticari faiziyle birlikte tahsili talebiyle ilamsız takip başlattığı, davalı bankanın borca itiraz ettiği görülmüştür. Mahkemece bankacı bilirkişiden alınan 08/05/2017 tarihli raporda; takibe konu çeklerin ibraz tarihinden önce İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2015/782 Esas sayılı iflas erteleme talepli davada 24/07/2015 tarihinde tedbir kararı verildiğini, çeklerin arkasında bu tedbir kararının gerekçe gösterilerek, çekte kayyum uygunluğu bulunmadığından işlem yapılmadığına dair şerh düşüldüğünü, tedbir kararının 25/11/2015 tarihinde kaldırıldığını, davacının 08/12/2015 ve 10/12/2015 tarihlerinde başvuruda bulunduğunu, iflas erteleme davasında davalı bankanın taraf olmadığını, tedbir kararında bankanın çek sorumluluğunun ödenmemesi yönünde bir hüküm bulunmadığını, davalı bankanın 11 adet çekten dolayı 13.200 TL ödemesi gerektiğini beyan etmiştir.
 
@@ -74,12 +84,16 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 
 ## İstanbul BAM 16. HD 2020/2102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615432800)
+
 G E R E K Ç E: İtirazın iptali talepli davada; icra takibi 8.224,60 TL cari hesap alacağına dayanmaktadır. Taraflar arasındaki ticari ilişkide, 27/04/2015 tarihli fatura ile 100 adet ... güneş gözlüğü davalıya satılarak teslim edilmiş, fatura konusu gözlüklerden 18 adedi için düzenlenen iade faturası davacı cari hesabına kaydedilerek fatura bedelinden mahsup edilmiştir. Satış ve teslim tarihinden iki ay sonra, 57 adet güneş gözlüğünün iadesine ilişkin 17/06/2015 tarihli 5.717,10 TL bedelli fatura ve fatura içeriği mallar davacı tarafa iade edilmesine rağmen teslim alınmamıştır. Davalı tarafça ürünlerin ayıplı olduğu ileri sürülmemiş, aynı ürünlerden gönderildiği ileri sürülmüşse de; bu hususun davalı tarafça hemen tespiti mümkün bulunduğundan, 8 gün içerisinde itiraz edilerek iadesi gerekirken, iki ay sonra iadesinin TTK 23. Madde hükmüne aykırı olduğu, davalının fatura bedelinden kalan alacağı ödemekle yükümlü olduğu kanaatine varılmıştır. Alacak likit ve belirlenebilir olduğundan inkar tazminatına hükmedilmesi de yerindedir. HMK 10.
 Madde ve TBK 89/1-b maddesi gereğince, faturadan kaynaklanan para alacağı götürülecek borçlardan olmakla, davacının ikametgahının bağlı olduğu İstanbul İcra Müdürlüğünde takip yapılarak, İstanbul Mahkemelerinde dava açılması da yasaya uygundur. İlk derece mahkemesinin yetkili mahkeme sıfatıyla yargılamaya devam ederek, davanın kabulüne karar vermesi yerinde olduğundan , davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/2077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613818600)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; iddia, savunma ve bilirkişi raporuna göre; taraflar arasında danışmanlık konusunda bir sözleşmenin bulunmadığı, cari hesap karşılaştırma belgesine göre davacının davalıdan 6.339,07 TL alacaklı, davalının ticari defter ve belgelerine göre davalının davacıya 6.239,07 TL borçlu gözüktüğü, gümrükteki gecikmenin davacı-davalıdan kaynaklı olmadığı gerekçesi ile 1-Davanın Kısmen Kabulüne, Davalı borçlunun Gebze ... İcra Müdürlüğü'nün ...
 
@@ -97,10 +111,14 @@ HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere;1-Davacı-davalının ist
 
 ## İstanbul BAM 3. HD 2020/2032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619878200)
+
 Davacının bayisi olan İnanç Kurumsal İletişim şirketinin yetkililerinin müvekkilimizin imzasını taklit ederek adına sahte hat açtıkları, bu şekilde davacı tarafından kendilerine getirilen kotayı doldurmuş gibi göstererek ek kazanç elde edildiği müvekkilimizin durumu tespitinden sonra şikayetçi olmaması yönünde telkinde bulunup, bu faturaların ödeneceği ve hatların en kısa sürede kapatılacağı yönünde taahhütte bulunduğu, İhtilafa konusu borcun dayanağı hatların tamamının, müvekkilin firmasının kapanışının yapılmasından sonra adına tahsis edildiği, dosyada mübrez vergi dairesi kayıtlarından ve abonelik sözleşmelerinden anlaşıldığı, bu durum karşısında faaliyetini sonlandırmış bir işletmenin davacı şirketten GSM hattı alımı yaptığını iddia etmek hayatın olağan akışına aykırı olduğu, müvekkilin adına sahte imza ile açılan hatları hiç kullanmadığı, davacı şirketin defterlerinin kesin delil niteliği olmadığı, mahkeme tarafından faiz kabulü hakkındaki tespitlerin hatalı olduğu, davanın yasal 1 yıllık sürede açılmadığı belirtilerek mahkeme kararı istinaf edilmiştir.HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucu;Dava, tip abonelik
 sözleşmesi gereği ödenmeyen faturadan kaynaklı borcun ödenmesi için başlatılan takibe itirazın iptali talebidir.Taraflar arasında 20.01.2011 tarihli telefon hizmeti için "Tip Abonelik Sözleşmesi" imzalanmış olup bu sözleşmeye dayalı telefon numaralarına ait faturaya dayalı başlatılan takip sonu mahkeme tarafından dosya içine 21.01.2018 tarihli heyet raporu ve 26.03.2018 tarihli ek rapor uyarınca davanın kısmen kabulüne dair hüküm kurulmuştur.Davalı vekili cevap dilekçesinde müvekkili tarafından imzalanmış bir sözleşme olmadığı,delil olarak sunulan abonelik sözleşmesinde ki imzanın müvekkiline ait olmadığı belirtilerek sözleşme ve altındaki imza inkar edilmesine rağmen mahkeme tarafından bu konu hakkında hiçbir inceleme yapılmadığı tespit edilmiştir.
 
 ## İstanbul BAM 37. HD 2020/1939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599720300)
 
 K A R A R Dava, itirazın iptaline ilişkindir. Küçükçekmece 4. Asliye Hukuk Mahkemesince, "... TTK'nın 4/1-a ve 5. maddesi hükümleri karşısında, her iki tarafın ticari faaliyetleri ile ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Davacı ile davalı arasında ticari nitelikli araçların alım satım işlemi esnasında yaşanan husumet nedeni ile iş bu dava açılmıştır. Ticari dava niteliğinde olan somut olayda 6102 sayılı TTK'nın geçici 9. maddesindeki özel TTK'nın 4/1. maddesine göre düzenleme sebebiyle Asliye Ticaret Mahkemesince görülüp sonuçlandırılması gerekmektedir. ..." gerekçesiyle görevsizlik kararı vermiştir.Bakırköy 5.
 Asliye Ticaret Mahkemesince ise, "...davacı ...'in Edirne ili, Havsa ilçesi ... köyünde çiftçilikle uğraştığı, davacının tacir olduğuna ilişkin dosyaya herhangi bir delil sunulmadığı gibi bu yönde bir iddianın da söz konusu olmadığı, TTK 4.maddesine göre bir davanın ticari dava olarak kabul edilebilmesi için her iki tarafın tacir olması ve ihtilafın da tarafların ticari işletmesiyle ilgili olması gerektiği, olayımızda davacı tarafın tacir olmadığı sabit olduğuna göre davanın ticari dava olarak değerlendirilmesinin mümkün olmadığı, taraflar arasındaki ihtilafın TBK'da düzenlenen satım sözleşmesine ait genel hükümlere tabi ihtilaf olduğu, bu nedenlerle davaya bakma görevinin genel hükümlere göre Küçükçekmece 4.AHM'ye ait olduğu..." gerekçesiyle görevsizlik kararı vermiştir. T.T.K.'nun 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
@@ -111,6 +129,8 @@ Vergi Usul Kanunu’na istinaden birinci sınıf tacir sayılan ve bilanço esas
 
 ## İstanbul BAM 17. HD 2020/1926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601394300)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, hizmet fatura bedelinin tahsili amacı ile başlatılan icra takibine karşı itirazın iptali davasıdır. Taraflar arasında, dava dosyasının 11.08.2018 tarihli celsede, davacı vekilinin mazeretsiz olarak duruşmaya katılmaması ve davalı vekilinin davayı takip etmeyeceğine dair beyanı doğrultusunda HMK 150. madde gereğince 1.kez işlemden kaldırıldığı, 27.05.2019 tarihli celsede aynı gerekçeyle 2. kez işlemden kaldırıldığı ve dosyanın yenilendiği konusunda herhangi bir uyuşmazlık yoktur. Uyuşmazlık, duruşma gününün uyap ortamında öğrenilmesi kararı sonrasında, davanın, HMK 150/6. maddesi gereğince ilk yenilemeden sonra bir defadan fazla takipsiz bırakılamayacağı düzenlemesi kapsamında açılmamış sayılmasına karar verilmiş olmasının usul ve yasaya uygun olup olmadığıdır. Dosya kapsamından, davacı şirketin İstanbul 4.
 Asliye Ticaret Mahkemesinin 2015/1146 Esas sayılı dosyasında 19.10.2017 tarihli karar ile iflasına hükmedildiği, davacı şirketin İflas kararı öncesinde vekilliğini yerine getiren vekilin 17.07.2018 tarihli dilekçe ile İflas kararının kesinleştiği, davacı şirketin iflasına karar verilmesi üzerine vekaletname ile kendisine verilen vekillik görevinin sona erdiğini bildirerek dosyadaki bildirim ve tebligatların İflas idaresine yapılmasını belirttiği, şirketin İflas tasfiyesinin gerçekleştirildiği İstanbul ... İflas Müdürlüğünün ...
 
@@ -119,6 +139,8 @@ Asliye Ticaret Mahkemesinin 2015/1146 Esas sayılı dosyasında 19.10.2017 tarih
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 4. Asliye Ticaret Mahkemesinin 2016/877 Esas, 2020/250 Karar ve 06.07.2020 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/1882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608987600)
 
 Taraf vekillerinin itirazları doğrultusunda alınan 06/03/2013 tarihli ek raporda önceki raporda varılan sonuç ve kanaatlerinin değiştirilmesini gerektirecek bir keyfiyete rastlanılmadığı belirtilmiştir.
 Mahkemece alınan 02/03/2016 havale tarihli ikinci raporda ;her iki yan ticari defterleri üzerinde yapılan inceleme sonucunda takip tarihi itibarı ile davalının davacıya 15.921,41 TL borçlu olduğu, akabinde 21/12/2011 tarihinde davalının düzenlediği 3.571,12 TL.lik iade faturasının davacı tarafından kabul edildiği, bunun davalı borcundan tenzili ile borç rakamının 12.350,29 TL.ye indiği, taraflar arasında ödemelerin ne zaman yapılacağına dair bir sözleşmeye veya bir temerrüt ihtarına rastlanmadığından davacının işlemiş faiz talebinin mümkün olmadığı, takipten itibaren faiz talep edebileceği, mahrum kalınan kazanç miktarı yönünden davacının bu zararının ne kadar olduğuna dair dosyaya somut bir veri sunmadığı, dosya kapsamında 7 adet iade ürün faturası ve elinde kalmış olan ilk bilirkişi heyetince mahkeme kaleminde sayılan 51 adet ürün haricinde iş ve itibar kaybına dair bir belge bulunmadığı, İTÜ laboratuvarına test için gönderilen 10 adet ürün de dahil edildiğinde toplam 61 adet ürün nedeniyle davalının uğramış olduğu zararın tutarının 5.489,50 TL olarak hesaplandığı, sonuç olarak davacının davalıdan takip tarihi itibarı ile 10.431,91 TL tutarında, dava tarihi itibarıyla ise

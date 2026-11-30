@@ -42,6 +42,8 @@ Davacı vekili istinaf dilekçesinde özetle; Mahkemenin hak düşürücü süre
 
 ## Bursa BAM 14. HD 2023/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210181100)
+
 Davacı-Karşı Davalı vekili, müvekkili firmanın Türkiye’nin her yerine lojistik hizmeti veren bir firma olduğunu, hizmeti verebilmesi için sahip olduğu tırlara lastik alımı için davalı taraf ile anlaştığını yaklaşık 200.000 adet lastik satın alındığını ancak lastiklerin kalitesinde sorunlar yaşandığını, bu hususun defatle davalı tarafa iletilmesine rağmen çözüm getirilmediğini müvekkilinin sık sık lastikleri değiştirmek zorunda kalması ve aksayan işlerinden dolayı maddi zararının meydana geldiğini, müvekkilinin yaşadığı zarar nedeniyle davalıya ........ seri numaralı 37.712,80 TL tutarlı fiyat farkı faturasının düzenlendiğini ancak davalı tarafça söz konusu faturanın kabul edilmeyerek faturanın iade edildiğini, garanti kapsamında bulunan lastiklerin hasarı nedeniyle uğranılan zararın giderilmesi için ... ...İcra Müdürlüğü’nün .../... esas sayılı icra dosyası ile faturaya dayalı icra takibi başlattıklarını, davalının söz konusu icra takibine itiraz ile takibi durdurduğunu, yapılan itirazın haksız ve yerinde olmadığı ileri sürerek itirazın iptali ve alacağın % 20’sinden aşağı olmayacak şekilde icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -50,6 +52,8 @@ kabul edilemeyeceği, davacı-karşı davalı tarafça borçtan kurtulma amaçl�
 oluşturacağı, düzenlenen fiyat farkı faturası ve ayıp ihtarnamesine de bu sebeple itibar olunmadığı, yapılan teknik bilirkişi incelemesinde hatalı üretim yapıldığı belirtilen lastikler üzerinde yapılan incelemede de üretim kaynaklı bir ayıbın bulunmadığı, teknik bilirkişi tarafından bildirilmiş olmakla davacı karşı davalının ayıp nedeniyle fiyat farkı faturası kesmesinin yerinde olmadığı, borcu ödemekten kaçınmaya ve ödediği bedelleri geri almaya yönelik kötüniyetli bir davranış içerisinde olduğu asıl davasını da ispat edemediği kabul edilmekle açmış olduğu davasının reddi ile kötüniyetli icra takibi nedeniyle %20 kötüniyet tazminatı ödemesine yine karşı dava haklı kabul edilerek davanın kabulü ile icra takibine itirazın iptaline, alacak likit ve yasal şartlar oluşmakla takip konusu alacağın %20’si tutarında icra inkar tazminatının karşı davalıdan alınarak karşı davacıya verilmesine karar verilmiştir.
 
 ## Adana BAM 9. HD 2023/1550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982109800)
 
 Davalı vekilinin cevap dilekçesi ile; davalı müvekkili tarafından icra takibine 17.07.2018 tarihinde itiraz edildiğini, davanın 1 yıllık zamanaşımı süresi içerisinde açılmadığını, müvekkilinin davacı şirketten çok kez mal satın aldığını, bu malların alımına ilişkin davacı şirket ile aralarında bulunan güven ilişkisi nedeniyle sözleşme yapılmadığını, şifai olarak düzenlenen faturalara ilişkin ödeme tarihi ve ödeme şekilleri belirlendiğini, ancak davacı tarafça aralarında belirlenen iş bu sürelerin beklenilmeden ve müvekkil tarafından yapılan ödemeler dikkate alınmadan icra takibi başlatıldığını, müvekkili şirketin davacı şirketten almış olduğu ancak kullanmadığı 3 adet mala ilişkin davacı yanla görüşmeler yaptıklarını ve bu malların davacının kabulü doğrultusunda ve süresi içerisinde 20.04.2018 tarihinde iade edildiğini, bu malların iade bedelleri olan 11.210,00.TL ve 5.605,01.TL'ye ilişkin faturaların davalı tarafından kesilip davacı şirkete gönderildiğini, davacı şirket tarafından iade edilen malların teslim alındığını, ayrıca müvekkili şirket tarafından 22/05/2018 tarihinde 10.000,00.TL havale yolu ile 05.06.2018 tarihinde ise ... kredi kartı ile 10.000,00.TL ödeme yapıldığını,
 iade edilen mallara ilişkin müvekkili tarafından 08.03.2018 tarihinde kesilen ve davacı şirkete gönderilmiş olan 6.067,95.TL'lik fiyat farkı düşümünün de davacı tarafından yapılmadığını ve borç bakiyesine eklendiğini belirterek, açılan davanın reddine, aksi halde davalı şirket tarafından yapılan ödemeler dikkate alınarak davanın kısmen kabulüne, alacağın likit olmaması, hesaba muhtaç olması ile davalı müvekkilin icra takibine itirazında kötüniyetli olmadığı açık ve net olduğundan % 20 icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
@@ -65,6 +69,8 @@ iade edilen mallara ilişkin müvekkili tarafından 08.03.2018 tarihinde kesilen
 bulunmadığından ve davada reddedilen kısım yönünden davacının haksız ve kötü niyetli takip başlattığı davalı tarafından ispat edilemediğinden, davalı yanın tüm istinaf sebepleri yerinde görülmemiştir.
 
 ## İstanbul BAM 45. HD 2023/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920981300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " kooperatifin ana sözleşmesinde, kooperatifin süresinin 20 yıl olarak belirlendiği, sürenin 25.07.2016 tarihinde dolduğu, ancak davalı kooperatifin nihai amacının henüz gerçekleşmediği, davacının istifa beyanını noter vasıtası ile 16.06.2014 tarihinde davalı kooperatife bildirdiği, KK'nun 13.maddesi gereği istifa beyanının kooperatifin kabulüne bağlı olmadığı, davacının kendisine tahsis edilen taşınmazı üçüncü şahsa sattığı, üçüncü şahsın kooperatifin üyesi olmadığı, ortağın çıkma hakkının kullanılması halinde davacının kooperatiften elde ettiği menfaatleri yani bağımsız bölümü iade etmesi ve hesaplaşması sonucu ortaya çıkan tutarın iadesini kabul ve talep etmesi gerektiği, davacının tapuyu üçüncü şahsa devrettiği için bağımsız bölümü kooperatife devretmesinin mümkün olmadığı, kooperatifin amacına ulaşmadığı ve dağılma sürecinin de söz konusu olmadığı, kooperatifin mali yükümlülüklerinin devam ettiği, davacının çıkma hakkının kabul edilmesi halinde davacının sebepsiz olarak zenginleşeceği ve çıkma hakkının kullanılmasının dürüstlük kuralına aykırı olacağı ve genel kurul kararı ile alınan tüm aidat borçlarından sorumlu olduğu," gerekçesiyle
 davanın reddine karar verilmiştir.
@@ -100,6 +106,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Sakarya BAM 5. HD 2023/756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899957800)
+
 Davalı vekili 07.07.2021 cevap dilekçesinde özetle; yetki sözleşmesi uyarınca dosyaya bakmakta yetkili mahkeme İstanbul Asliye Ticaret Mahkemesi olduğundan yetkisizlik kararı verilmesini, yetki itirazının reddi halinde davanın belirsiz alacak davası olarak açılmasında davacının hukuki yararı bulunmadığından davanın usulden reddine, mahkemece davanın esasına girilmesi halinde haksız ve hukuka aykırı davanın reddine, yargılama giderleri ve vekalet ücretinin davacı yana yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -116,6 +124,8 @@ Buna göre, davalının kendi ticari defterlerlerine kaydedildikten sonra iade f
 
 ## İzmir BAM 11. HD 2023/675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888143400)
+
 DAİREMİZİN KALDIRMA KARARINDAN SONRAKİ İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, İDM'ce Dairemizin kaldırma kararından sonra uzman kardiyolog doktor bilirkişinin de bilirkişi heyetine ilave edilerek alınan bilirkişi heyet raporunda, malların incelenmesi sonucunda davaya konu olan davalı şirketin ... Müdürlüğüne yapmış olduğu 21.01.2014 tarihli dava dışı şirketin kadro ve demirbaşlarını devralarak ...
 Tıp Merkezi adı altında sağlık hizmeti sunmaya devam etme başvurusu ve müdürlükçe istenen diğer belgelerin müdürlüğe ibrazı ile birlikte davalı şirket adına müdürlükçe onaylanmış belgelerin davalı şirket yetkilisine teslimi ile birlikte sağlık hizmeti sunucusu olarak faaliyetine başladığı dolayısı ile açıkça işletme devrinin söz konusu olduğu, davalının cevap dilekçesini ıslah beyanlarında belirttiği dava dışı şirket yöneticilerinin ve davacının şikayet edilmiş ise de, davacı hakkındaki istinaf öncesi verilen sahtecilik suçlaması ile ilgili takipsizlik kararı verildiği, aynı şikayet konuları ile ilgili olarak dava dışı şirket hakkındaki şikayet dilekçesinde de yine davacı ... ile ilgili olarak gerçekte var olmayan alacak yaratıldığı savunmasının davacı ile ilgili olarak verilen takipsizlik kararı dikkate alınarak borçtan kurtulmaya yönelik olarak değerlendirilmek suretiyle, davanın kabulü ile, İzmir 16. İcra Müdürlüğü'nün 2015/7849 Esas sayılı takip dosyasında tahsilde tekerrür olmamak kaydıyla 47.568,40.-TL'nin 28/12/2014 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -124,6 +134,8 @@ Tıp Merkezi adı altında sağlık hizmeti sunmaya devam etme başvurusu ve mü
 İzmir 2.Asliye Ticaret Mahkemesince verilen 16.11.2021 gün ve 2019/248 Esas 2021/995 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2023/459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885508100)
 
 Mahkemece; tespit davasının dinlenebilmesi için cebri icraya yetki vermeyen tespit hükmünün bu tehlikeyi ortadan kaldırmaya elverişli olması gerektiği, ancak davacı şirket tarafından açılan dava konusu senetler nedeniyle borçlu olmadığının tespiti davasının hasımsız olarak dinlenmesinin mümkün olamayacağı, ayrıca bu şekilde verilecek hükmün de alacağın yokluğu anlamına gelmeyeceği, davacı yan dilekçesi ekinde çekleri sunmamış ise de çeklerin keşidecisinin devralınması nedeniyle borçlu duruma geldiği iddiası karşısında, zayi nedeniyle çek iptali davasının keşideci tarafından açılmasının mümkün olmaması gerekçesiyle dava şartı yokluğu nedeniyle reddine karar verilmiştir.
 
@@ -137,6 +149,8 @@ Menfi tespit davası adından da anlaşılacağı üzere başlı başına bir da
 
 ## İzmir BAM 11. HD 2023/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853387900)
+
 DAİREMİZİN KALDIRMA KARARI ÖZETİ : Davalılar gerçek zarardan sorumlu olup dava konusu vergi cezasının affa uğraması gibi sebeplerle davacının borçtan kurtulması halinde ortada gerçek bir zarar söz konusu olmayacağı için davalıların sorumlu tutulması mümkün değildir. Gerçek zarar vergi dairesine yapılan ödemeden ibaret olmayıp vergi cezasının azaltılması için uzlaşma, yapılandırma, af gibi yollardan yararlanılması mümkün ise bu yollar uygulanması halinde ne kadar ödeme yapılması gerektiği belirlenmelidir. Yine vergi cezası ödenmeden dava açılmış ise bu ön şart tamamlanabilecek bir şart olduğu için mahkemece usulünce kesin süre verilerek sonuca gidilmelidir. Davacının yargılama sırasında vergi borcunu ödemesi mümkün olup davanın erken açıldığı gerekçesiyle davanın reddi usul ekonomisiyle bağdaşmayacağı gibi davacının ek dava açma süresini kaçırması halinde zamanaşımı def'i ile karşılaşması ve böylelikle hak kaybına uğraması söz konusu olacaktır. Buna göre mahkemece öncelikle dava konusu 2009 yılına ait belgelerin eksik bildirilmesiyle ilgili İzmir 2.
 Vergi Mahkemesinin 13.03.2014 tarih 2012/1168E, 2014/357K sayılı kararı, Danıştay onama ilamı ile karar düzeltme isteminin reddine dair kararları eklenerek dava konusu vergi cezasıyla ilgili olarak davacı tarafından ödemesi gereken miktarın belgeleriyle bildirilmesi için Vergi Dairesine yazı yazılmalı, yazı geldikten sonra ek bilirkişi raporu alınarak vergi afları, yapılandırma vs gibi vergi mevzuatı hükümlerine göre davacı tarafından ödenmesi gereken vergi borcu bulunup bulunmadığı, dolayısıyla gerçek zarar miktarının ne olduğu hususlarında rapor alınarak, davacı vekiline bilirkişi raporunda belirlenen vergi cezasını kuruma ödemesi ve ödemeye dair belgeyi mahkemeye sunulması için usulüne uygun kesin süre verilerek ortaya çıkacak sonuca göre karar verilmesi gerektiği, belirtilerek; kararın kaldırılmasına karar verilmiştir.
 
@@ -145,6 +159,8 @@ Vergi Mahkemesinin 13.03.2014 tarih 2012/1168E, 2014/357K sayılı kararı, Dan�
 Davacı ve ... Sigorta Şirketi A.Ş'n,n istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/2232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824074600)
 
 Davalı tarafın cevap dilekçesi sunmadığı bu şekilde HMK 128 md gereği bütün vakaları inkar etmiş sayıldığı anlaşılmıştır.
 
@@ -158,6 +174,8 @@ Buna karşılık, iflâs kararının kesinleşmesi ile düşen icra takipleri (m
 
 ## Bursa BAM 5. HD 2022/1940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860478900)
+
 Mahkemece, toplanan deliller ve yapılan yargılama sonucunda; davacı tarafından ödenen 34.500,00-TL karşılığında, davalının 14 adet kit, 25.919,62-TL bedelli teslim edilen cihaz ve iade edilen 4.189,47 TL karşısında davacının alacağı bulunmadığından davanın reddine karar verilmiştir.
 
 …
@@ -170,6 +188,8 @@ Taraflar arasında iki tarafa borç yükleyen satım sözleşmesi ilişkisinde d
 
 ## İstanbul BAM 12. HD 2022/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831184900)
+
 EK KARAR: Mahkemece, ihtiyati hacze konu borcun sebebi 4 adet bono olmakla mahkemenin sadece bu bonoların geçerlilik şartlarını değerlendireceğinin geçici hukuki korunma müessesesinin gereği olduğu ,bononun sıhhatini etkileyecek bir geçerlilik şartı eksikliğinin bulunmadığı,yaklaşık isbat şartının yerine geldiği değerlendirilmekle talebin kabul edildiği,her ne kadar itiraz eden vekili davacıya borcu bulunmadığını iddia etmiş ise de bu hususların ihtiyati haciz kararı verirken inceleme alanı olmayıp bu hususta borçlunun genel mahkemelerde borçtan kurtulma, menfi tespit davası açabileceği,muterizin ihtiyati haciz talep edene borcu bulunmadığı yönündeki itirazının İİK'nın 265. maddesinde sınırlı olarak sayılan itiraz sebeplerinden olmadığı, ancak açılabilecek bir menfi tespit davasına konu edilebileceği, bonoların ödendiğine ilişkin olarak bir takım dekontlar sunulmuş ise de dekontlarda ödemelerin bonolar sebebiyle yapılan ödemeler olup olmadığının anlaşılamadığı, zira dekontlarda bunu belirtir açıklama da olmadığı gerekçesiyle itirazın reddine karar verilmiştir.
 
 …
@@ -177,6 +197,8 @@ EK KARAR: Mahkemece, ihtiyati hacze konu borcun sebebi 4 adet bono olmakla mahke
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/1514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843622500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; taraflar arasındaki sözleşmede içeriğin davacıya teslimi konusunda hüküm bulunduğu, ancak kaynak kodlarının da teslimine ilişkin herhangi bir hükme yer verilmediği, bilirkişi kurulu raporu ile de tespit edildiği üzere içeriğin davalı tarafça kabul edildiği şekilde SWF formatında verilmesi halinde dosyaların herhangi bir harici kaynak veya ayara gerek olmaksızın birçok programda görüntülenebileceği, DVD, harici bellek gibi aygıtlara yüklenmesinin mümkün olduğu, ayrıca ses dosyalarını da içinde barındırdığı, bu haliyle çalıştırılabilir nitelikte bulunduğu, ayrı bir sözleşme hükmü bulunmadığından dosya üzerinde düzenleme ve değişiklik yapma imkanlarını sağlayan kaynak kodlarının münhasıran davalıya ait olması nedeniyle, davacının kaynak kodlarını davalıdan talep etme hakkının bulunmadığı ve davalının tüm edimlerini yerine getirdiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -186,6 +208,8 @@ MUHALEFET ŞERHİ Davaya konu eğitim içeriklerinin tamamının DVD, harici bel
 Baskı, sh 358).Somut davada, davacı işveren, haklı nedene dayanmaksızın eğitim içeriklerini teslim almaktan kaçınmasına rağmen anılan içeriklerin bedelini talep etmektedir. Davacının ifayı kabul etmekten kaçınması, davalının sözkonusu eğitim içeriklerini teslim etme borcunu sona erdirmemekle birlikte, ifayı kabul etmekte temerrüde düşen davacının kendi temerrüdüne dayanarak ürünlerin bedelini talep etmesi doğru değildir. Bu nedenlerle mahkemece davanın reddine karar verilmesi sonucu itibarıyla doğrudur. Ancak davalının sözkonusu eğitim içeriklerini teslim etme borcu devam etmesine rağmen mahkemenin davalının tüm edimlerini yerine getirdiğinin kabul edilmesi doğru olmamıştır. Ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden ve kararın gerekçesinde hata edildiğinden, davacı vekilinin istinaf başvurusunun kabulü ile yeniden esas hakkında davanın reddine karar verilmesi görüşünde olduğumdan karara muhalif kaldığımı bildiririm.
 
 ## İstanbul BAM 17. HD 2022/1111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815284000)
 
 İLK DERECE MAHKEME KARARI: İlk derece mahkemesince; davacı tarafından davalı aleyhine başlatılan genel haciz yoluyla takiplerin davalının itirazı ile durduğu, icra aşamalarının devam ettiği, davalının taahhütlerinden ve borçtan kurtulmak amacıyla mallarını saklaması, alacaklının haklarını ihlal eden hileli işlemlerde bulunması iddialarının ispat edilemediği, bununla birlikte dava tarihi itibariyle davacının kesinleşmiş bir alacağı bulunmadığı, dolayısıyla doğrudan doğruya iflas koşullarının oluşmadığı gerekçeleri ile açılan davanın reddine dair karar verilmiştir.
 

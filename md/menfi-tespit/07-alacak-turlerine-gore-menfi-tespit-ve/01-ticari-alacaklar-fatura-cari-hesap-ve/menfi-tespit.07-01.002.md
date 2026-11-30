@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2019/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493815700)
+
 İlk derece mahkemesince, davacı ile dava dışı asıl borçlu şirket arasındaki ticari ilişkinin 27.08.2002-01.05.2003 tarihleri arasında mevcut olduğu, 21.04.2004 tarihi itibariyle davacı ... şirketinin bakiye alacağının 1.099.232,50 TL, asıl ve birleşen davaya konu miktarın da bu miktar olduğu, dava dışı şirketçe 01.05.2003 tarihinde cari hesap alacağına karşılık dört adet toplam 1.549.180,00 TL’lik çek verildiği, bu şekilde cari hesap bakiyesinin kapatıldığı, bu dört adet çekle ilgili ...1.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ...Bölge Adliye Mahkemesi 22. Hukuk Da
 
 ## Yargıtay 2. HD 2018/10674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449848000)
+
 Anayasanın 141/3. maddesi "Bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır" buyurucu hükmünü içermektedir. Huıkuk Muhakemeleri Kanunu'nun 297. maddesinde de kararın kapsayacağı hususlar ayrıntılı biçimde belirtilmiş olup, bu maddenin 3. bendine göre, mahkeme kararlarında iki tarafın sav ve savunmalarının özeti, anlaştıkları ve anlaşmadıkları hususlar, çekişmeli konular hakkında toplanan deliller, delillerin tartışılması, ret ve üstün tutulma nedenleri, sabit görülen vakıalarda bunlardan çıkarılan sonuç ve hukuki sebebin açıkça gösterilmesi zorunludur. Yerel mahkemenin hangi delillerle sonuca ulaştığını değil, dayanılan delillerde yer alan hangi vakıanın kabul edildiğini Yargıtay denetimine elverişli şekilde gerekçeli olarak açıklaması zorunludur. Somut olaya gelince; mahkemece davacı-davalı ...'in menfi tespit, istirdat ve ADSL fatura ödemelerine yönelik istirdat davalarına yönelik davalarının reddine karar verildiği halde, bu ret hükümlerine dair gerekçe yazılmamıştır. Bu haliyle karar yeterli gerekçeden yoksun olup, Hukuk Muhakemeleri Kanunu'nun 297/1-e maddesindeki unsurları içermemektedir. Hüküm bu haliyle Yargıtay denetimine elverişli değildir.
 Gerekçesiz şekilde hüküm kurulması usul ve yasaya aykırı olup, davacı-davalı ...'in menfî tespit, istirdat ve ADSL fatura ödemelerine yönelik istirdat davalarına yönelik hükümlerin bu sebeple bozulması gerekmiştir.
 
@@ -42,6 +46,8 @@ Gerekçesiz şekilde hüküm kurulması usul ve yasaya aykırı olup, davacı-da
 SONUÇ: Temyiz edilen hükmün yukarıda 2. ve 3. bentlerde gösterilen sebeplerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/4743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421942600)
 
 Davacı vekili, müvekkilinin tarımsal sulama abonesi olduğunu, davalıya 21.488,00 TL fatura bedeli ödediğini, ödediği bu miktarın 11.000,00 TL'sinin davacıdan haksız yere tahsil edildiğini ileri sürerek, davalı şirkete borçlu olmadığının tespiti ile fazla ödenen 11.000,00 TL'nin tarafına iadesine karar verilmesini talep ve dava etmiştir.Davalı vekili, davacının toplam 18.194,20 TL elektrik kullanım bedelinden ve 09.09.2011 tarihli Kaçak Elektrik Tespit Tutanağına istinaden tahakkuk ettirilen 21.488,00 TL'den sorumlu olduğunu belirterek, davanın reddi ile davalı lehine % 20 kötüniyet tazminatına hükmedilmesi gerektiğini savunmuştur.Mahkemece, davanın kısmen kabul kısmen reddi ile, davacının davalı kuruma borçlu olmadığının tespitine, davacının fazla ödemenin iadesine yönelik talebinin reddine karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine;
 Dairemizin 18.06.2014 tarih ve 2014/3773 -9818 E.-K. sayılı ilamı ile “... hükme esas alınan 05.07.2013 tarihli bilirkişi raporunda; davacının tahakkuk eden 21.488,00 TL'yi, 22.09.2011 son ödeme tarihinde ödediği, taraflar arasında alacak-verecek ilişkisinin kalmadığının belirtildiği, raporda kaçak elektrik bedelinin hesaplanmadığı, davacının talebi de dikkate alındığında davalıya fazla ödeme yapılıp yapılmadığının değerlendirilmediği anlaşılmakta olup, mahkemece öncelikle dosyanın önceki bilirkişi dışında oluşturulacak üç kişilik uzman bilirkişi kuruluna verilmesi, davalı kurumun davacı taraftan isteyebileceği kaçak elektrik bedelinin tutanak tarihi gözetilerek Enerji Piyasası Düzenleme Kurumu tarafından yayımlanan 29.12.2005 günlü 622 sayılı kararı ve Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği hükümlerine göre hesaplanması konusunda denetime elverişli rapor alınarak sonucuna göre karar verilmesi...” gereğine değinilerek bozulmasına karar verilmiştir.Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda; alınan bilirkişi raporu doğrultusunda davacının davalı kuruma ...nolu 21.488,00 TL bedelli faturaya dayalı olarak borçlu olmadığının tespiti ile davacı tarafından
@@ -53,6 +59,8 @@ Bir mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda, ken
 Ancak mahkemece, bozma ilamı sonrası alınan bilirkişi raporu doğrultusunda davacı tarafından davalı kuruma fazla ödenen 325,62 TL bedelin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı kurumdan alınarak davacıya verilmesine şeklinde hüküm kurulmuştur. Mahkemece, istirdat istemine ilişkin önceki tarihli hükmün bozma kararı kapsamı dışında kalarak kesinleşmiş olduğu hususu dikkate alınarak istirdat istemi yönünden davanın reddine karar verilmesi gerekirken, bu husus gözden kaçırılarak yukarıda açıklandığı şekilde taraflar yararına oluşan usuli müktesep hak ihlal edilmek suretiyle bozma kararı dışında kalan istem hakkında yeniden bir hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle hükmün HUMK'nun 428.
 
 ## Yargıtay 13. HD 2016/7431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222240000)
 
 Davacı, davalı avukat ile 07.03.2012 tarihli “Avukatlık ve Hukuki Danışmanlık Ücret Sözleşmesi” imzaladıklarını, avukatlık ücreti olarak 1.000.000,00-TL belirlendiğini, ancak davalı avukatın sadece Asliye Ticaret Mahkemesinde genel kurul kararlarının iptali ve şirkete kayyum tayini konusunda dava açtığını, başkaca hukuki yardımda bulunmadığını, sözleşmede kararlaştırılan ücret ile hizmet arasında makul bir oranın söz konusu olmadığını, Borçlar Kanununun amir hükümleri dikkate alındığında iyiniyet ve ahlak kurallarına aykırı olan bu ücret sözleşmesinin geçersiz olduğunu, Avukatlık Kanunu'nun 164. maddesinin uygulanmasının gerektiğini, davalının takipten önce 35.000,00 TL'yi tahsil ettiğini, Ankara 16.
 
@@ -72,6 +80,8 @@ Borçlar hukukumuzun ana ilkelerinden biri sözleşme serbestisi olup, basiretli
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/6396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94740300)
 
 Dava, haksız haciz sonucu muhafaza altına alınan malların iadesi, borçlu olmadığının tespiti, borçlu olunmadığı halde davalı adına keşide edilen çeklerin iadesi istemine ilişkindir.
 
@@ -99,6 +109,8 @@ SONUÇ; Temyiz olunan kararın (1) nolu bentte gösterilen nedenlerle ... EDAŞ 
 
 ## Yargıtay 23. HD 2012/2729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535177200)
+
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, ancak borcu olmamasına rağmen müvekkiline ve kefil olduğu iddia edilen kişilere yazı gönderilerek mevcut borcun ödenmesinin istenildiğini, ayrıca önceki yıllardan da müvekkilinin borcu bulunmamasına rağmen müvekkilinden ve kefillerden haksız yere tahsilat yapıldığını,davalı tarafından müvekkiline gönderilen yazıda fer'ileri hariç 661,46 TL. borcun 31.08.2008 tarihine kadar ödenmesi aksi takdirde icra takibi başlatılacağının bildirildiğini, ayrıca müvekkiline kefil oldukları belirtilen..., .... ve ...'e gönderilen yazıda 3.752,38 TL'yi 31.08.2008 tarihine kadar ödemelerinin istendiğini, böylece müvekkilinin kefiller ile birlikte 4.413,84 TL. borcu bulunduğu iddia edilerek ödenmesinin istenildiğini, müvekkilinin kooperatife borcu olmadığını, kendisini borç altına sokacak bir işlem yapmadını ileri sürerek, kooperatife 4.413,84 TL. borcu olmadığının tespiti ile daha önceden kendisinden ve kefillerden haksız olarak tahsil edilen 8.314,58 TL'nin davalıdan istirdatını talep ve dava etmiştir.
 
 Davalı vekili, davacının kooperatif ortağı olduğunu, 02.04.2002 tarihinde havuç tohumu satın aldığını, bu nedenle borcu bulunduğunu, zamanında açılmayan dava hakkında zamanaşımı def'inde bulunduklarını, ayrıca davacı ve kefillerden yapılan tahsilatın haksız olmadığını, ihtarnamelerde talep edilen borcun da ödenmeyen tohum bedeline ilişkin olduğunu savunarak, davanın reddini istemiştir.
@@ -118,6 +130,8 @@ Menfi tespit davası mahkemece kısmen kabul, kısmen reddedilmiştir. Bu husus 
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/11592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841790500)
 
 Davacı, davalılardan ... ile imzalamış olduğu 26.12.1994 tarihli protokol ile kendisinin, ... Mahallesi 291 Adada bulunan, ... ... adına kayıtlı 3 ve 4 no’lu arsaların 1.600.000 DM karşılığında ipotekli olarak davalı ...’ye devredilmesi, adı geçen davalının ise, arsaların bedellerinin 525.000 DM’lık kısmını nakden, 1.075.000 DM’lık kısmını ise temlik yoluyla ödeme yükümlülüğü altına girdiğini, protokolün gereği olarak aynı tarihli iki adet temlik senedi ile ...’nin, Müflis ... Bankasından olan toplam 28.889.120.000 TL alacağını kendisine temlik ettiğini, temlik almış olduğu söz konusu bu alacağının, aynı bankadaki kredi borcu ile takas edilmesine ilişkin talebinin ise banka tarafından kabul edilmediğini, protokol gereğince durumu bildirmesi üzerine, davalı ...’nin görevlendirdiği avukat tarafından ...
 

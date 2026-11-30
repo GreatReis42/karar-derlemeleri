@@ -22,15 +22,21 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127481400)
+
 Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık, iş sözleşmesine uygulanacak hukuk, davanın süresinde açılıp açılmadığı, zamanaşımı ve arabuluculuk ücreti noktalarında toplanmaktadır.
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134303300)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan Belarus hukukundaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2024/15863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160868400)
 
 7036 sayılı Kanun'un 3 üncü maddesinin on beşinci fıkrası uyarınca “Asıl işveren-alt işveren ilişkisinin varlığı hâlinde işe iade talebiyle arabulucuya başvurulduğunda, anlaşmanın gerçekleşebilmesi için işverenlerin arabuluculuk görüşmelerine birlikte katılmaları ve iradelerinin birbirine uygun olması aranır”. Buna göre sözü edilen fıkra ile işe iade davaları öncesindeki arabuluculuk usulü özel olarak düzenlenmiş olup bu özel düzenlemenin sebebi maddenin Hükümet gerekçesinde, “... Uygulamada alt işverenin çalıştırdığı işçi tarafından işe iade talebiyle açılan davalarda, asıl işveren-alt işveren ilişkisinin geçersiz olduğunun veya muvazaaya dayandığının belirlenmesine bağlı olarak, davalının gerçek işveren olmadığının belirlenmesi halinde taraf sıfatı sorunu ortaya çıkmaktadır. Davanın sıfat yokluğu sebebiyle (husumet nedeniyle) reddi durumunda ise işçinin gerçek işverene karşı dava açması gerektiğinden işçi, işe iade davaları için öngörülen bir aylık dava açma süresini kaçırma tehlikesiyle karşı karşıya kalmaktadır. Bu durum işçiyi mağdur etmekte ve bir aylık süre geçmemişse yeni bir dava açılması zorunluluğu da usul ekonomisine aykırı düşmektedir ...
 Dolayısıyla asıl işveren-alt işveren ilişkisinin söz konusu olduğu durumlarda, işe iade davalarına özgü olarak, davalı taraf yönünden mecburi dava arkadaşlığının var olduğunun kabulü gerekir. Bu sebeple Tasarıda, asıl işveren-alt işveren ilişkisinin varlığı halinde işe iade talebiyle arabulucuya başvurulduğunda, anlaşmanın gerçekleşebilmesi için işverenlerin arabuluculuk görüşmelerine birlikte katılmaları ve iradelerinin birbirine uygun olması aranmaktadır. Bu düzenleme ile, hem işçi hem de işveren tarafının haklarının ve çıkarlarının daha iyi bir şekilde korunması amaçlanmaktadır. ...” şeklinde açıklanmıştır. Görüldüğü gibi, kanun koyucu asıl işveren alt işveren ilişkisinin varlığı halinde açılacak işe iade davaları yönünden, bu ilişkinin tüm taraflarının hak ve çıkarlarını korumak üzere özel bir yöntem öngörmüştür.
@@ -50,11 +56,15 @@ Yapılan açıklamalara göre başvuru konusu Bölge Adliye Mahkemesi kararları
 
 ## Yargıtay 9. HD 2024/15359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131464900)
+
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.
 
 Somut uyuşmazlıkta dava tarihi dikkate alındığında; davacı aleyhine vekâlet ücreti ile yargılama giderine hükmedilmemesi isabetli ise de; Dairemizin sözü edilen uygulaması davalı tarafça yapılan yargılama giderlerine ilişkindir. Davanın ret sebebi ne olursa olsun Hazineye gelir kaydına karar verilmesi gereken arabuluculuk giderini kapsamamaktadır. Bu nedenle İlgili Hukuk kısmının (4) numaralı paragrafında yer verilen 7036 sayılı Kanun'un 3 üncü maddesinin on dördüncü fıkrasının son cümlesi uyarınca; arabuluculuk giderinin, haksız çıkan taraftan tahsil edilmesi gerekirken davalıdan tahsiline karar verilmesi hatalı olmuştur. Diğer yandan, davacının yaptığı yargılama giderlerinin de kendi üzerinde bırakılması gerekirken davalıdan tahsiline karar verilmesi hatalıdır.
 
 ## Yargıtay 9. HD 2024/13583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097471700)
 
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en sonunda arabulucunun sorumluluğuna neden olabilmektedir.
 
@@ -78,6 +88,8 @@ Bu durumda 7036 sayılı Kanun'un 3 üncü maddesi ve 6325 sayılı Hukuk Uyuşm
 
 ## Yargıtay 9. HD 2024/8934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053631900)
+
 İşçinin, hak ve alacaklarını en kısa sürede ve en basit yoldan almasını sağlamaya yönelik getirildiği anlaşılan arabuluculuk kurumun, işçinin aleyhine yorumlanması doğru olmaz. Aksine 7036 sayılı Kanun’un gerekçesinde belirtildiği gibi zayıf konumda olan işçinin korunması esastır.
 
 Kaldı ki arabuluculuğa başvurma işçi açısından olduğu gibi işveren açısından da zorunluluktur.
@@ -97,6 +109,8 @@ Dava açılmadan önce arabulucuya başvurulmuş olup dosyada 11.09.2020 tarihli
 Hükme esas alınan bilirkişi raporunda davacının ücret farkı alacağı 02.04.2018-15.01.2021 tarihlerini kapsayacak şekilde hesaplanmıştır. Ücret farkı 11.09.2020 tarihli arabuluculuk son tutanağında uyuşmazlık konusu yapılmış olup bu tarihten sonra hesaplanan ücret farkı alacağı bakımından arabuluculuk dava şartı yerine getirilmemiştir. Bu nedenle 11.09.2020-15.01.2021 tarihleri arasındaki dönemde hesaplanan ücret farkı alacağı yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir…
 
 ## Yargıtay 9. HD 2024/8260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051840200)
 
 İşçinin, hak ve alacaklarını en kısa sürede ve en basit yoldan almasını sağlamaya yönelik getirildiği anlaşılan arabuluculuk kurumun, işçinin aleyhine yorumlanması doğru olmaz. Aksine 7036 sayılı Kanun’un gerekçesinde belirtildiği gibi zayıf konumda olan işçinin korunması esastır. Kaldı ki arabuluculuğa başvurma işçi açısından olduğu gibi işveren açısından da zorunluluktur.
 
@@ -120,6 +134,8 @@ Somut uyuşmazlıkta Yönetmelik yürürlük tarihinden sonra davacı vekili tar
 
 ## Yargıtay 9. HD 2024/7086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049347700)
+
 Gerek Samsun Bölge Adliye Mahkemesi gerekse Sakarya Bölge Adliye Mahkemesi kararlarına konu davalarda, davacıların işe iade ile birlikte kıdem ve ihbar tazminatı, yıllık izin ücreti talebiyle yaptıkları arabuluculuk başvurusu anlaşmama ile sonuçlanmıştır. Kesinleşen işe iade kararına rağmen işe başlatılmayan davacılar kıdem tazminatı, ihbar tazminatı ve yıllık izin ücreti alacaklarının tahsili talebiyle alacak davası açmış iseler de bu davadan önce yeni bir arabuluculuk başvurusunda bulunmadıkları dosya kapsamından anlaşılmaktadır.
 
 Samsun Bölge Adliye Mahkemesi 8. Hukuk Dairesince; dosyadaki arabuluculuk tutanağının geçersizliğine karar verilen önceki feshe ilişkin olduğu, eldeki davaya konu 05.08.2021 tarihli fesihten kaynaklanan alacak talepleri yönünden arabuluculuk başvurusunda bulunulmadığı, davacının işe başlatmamak suretiyle fesih olgusuna bağlı feshe bağlı alacaklar yönünden arabuluculuk dava şartının gerçekleşmediği sonucuna ulaşılmıştır.
@@ -140,6 +156,8 @@ Açıklanan nedenlerle, işe iade davasından önce düzenlenen ve işe iade tal
 
 ## Yargıtay 9. HD 2024/4200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019509200)
+
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretlerinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en nihayet arabulucunun sorumluluğuna neden olabilecektir. Bu tür anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri ... ... belirtilmelidir.
 Dairemizce; dava şartı arabuluculuk uygulamalarında başlangıçta hem talepte bulunanlar ve hem de arabulucular tarafından yapılan bu tür hatalar tarafların mağduriyetlerine sebebiyet verdiği gibi arabuluculuk uygulamasının amaçlandığı gibi uygulanmasına engel olduğundan arabuluculuğa hangi konularda başvurulduğuna ilişkin başvuru formu uygulamasının başladığı 02.....2018 tarihine kadar arabuluculuk anlaşamama tutanağında arabuluculuğa konu alacaklar ... ... belirtilmeden “işçilik alacakları” veya “işçi işveren uyuşmazlığı” gibi soyut ifadeler kullanılmış ise taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiğinin kabul edilmesi gerektiği görüşü benimsenerek arabuluculuk uygulamasının amaçlandığı şekilde uygulanmasına yönelik ... üretilmiştir.
 
@@ -150,6 +168,8 @@ Somut olayda; dava 04.11.2019 tarihinde ... 11. Asliye Hukuk Mahkemesinde açıl
 Davacı tarafça sunulan arabuluculuk son tutanağı içeriğinden, arabuluculuk sürecinin başlama tarihinin 21.10.2020, bittiği tarihin 02.11.2020 olduğu görülmektedir. Buna göre davacı tarafça asliye hukuk mahkemesine dava açılmadan önce arabuluculuğa başvurulmadığı; ancak dosyanın görevli olan ... mahkemesinin esasına kaydedilmesinden önce arabulucuya başvurulup sürecin sonuçlandırıldığı tartışmasızdır. Böylece 7036 ... Kanun'un 3 üncü maddesi ve 6325 ... Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun uygulanmasındaki amaç ve usul ekonomisi gözetildiğinde; dava şartının yerine getirildiği kabul edilip işin esasına girilerek oluşacak sonucu göre karar verilmesi gerekirken yazılı şekilde davanın dava şartı yokluğundan usulden reddine karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 9. HD 2024/2139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017797600)
 
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretlerinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en nihayet arabulucunun sorumluluğuna neden olabilecektir. Bu tür anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri ... ... belirtilmelidir.
 Dairemizce; dava şartı arabuluculuk uygulamalarında başlangıçta hem talepte bulunanlar ve hem de arabulucular tarafından yapılan bu tür hatalar tarafların mağduriyetlerine sebebiyet verdiği gibi arabuluculuk uygulamasının amaçlandığı gibi uygulanmasına engel olduğundan arabuluculuğa hangi konularda başvurulduğuna ilişkin başvuru formu uygulamasının başladığı 02.....2018 tarihine kadar arabuluculuk anlaşamama tutanağında arabuluculuğa konu alacaklar ... ... belirtilmeden “işçilik alacakları” veya “işçi işveren uyuşmazlığı” gibi soyut ifadeler kullanılmış ise taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiğinin kabul edilmesi gerektiği görüşü benimsenerek arabuluculuk uygulamasının amaçlandığı şekilde uygulanmasına yönelik ... üretilmiştir.
@@ -162,6 +182,8 @@ Davacı tarafça; uyuşmazlığın, işçi ile işveren arasında ... ilişkisi 
 Bu husus gözetilmeden yazılı şekilde davanın dava şartı yokluğundan reddine karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 9. HD 2024/1701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004578000)
 
 Başvuru konusu dosyalar incelendiğinde; ... Bölge Adliye Mahkemesi 30. Hukuk Dairesinin 18.07.2023 tarihli ve 2023/2424 Esas, 2023/3285 Karar ... dosyasına konu olayda; davalı ... Müşavirlik AŞ ile dava dışı TOKİ Başkanlığı arasında “İdaremiz Uygulamaları Kapsamında Yapım İşlerinin İnşaat Aşaması ve İnşaat Sonrası Danışmanlık Hizmetleri” işine ait hizmet alım sözleşmelerinin imzalandığı, bu sözleşmeler uyarınca dava dışı TOKİ Başkanlığının ihale makamı konumunda olduğu, davalı Şirkette kontrol amiri olarak çalışan davacı işçinin Şirkete karşı açtığı işe iade davasında arabuluculuk dava şartının yerine getirildiği ve taraf teşkilinin de sağlandığı kabul edilmiştir.
 

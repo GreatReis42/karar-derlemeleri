@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002899200)
+
 Ancak sigorta ettirene, sigortalıya veya lehdara karşı açılacak davalarda yetkili mahkeme, onların Türkiye’deki yerleşim yeri veya mutad meskeni mahkemesidir.” düzenlemesi ve HMK m.6 genel yetki esasları doğrultusunda taraflarınca işbu davanın; davalı şirketin resmi ticaret sicil kayıtlarında yer alan yargı çevresi de gözetilerek, dosya özel uzmanlık gerektiren bir uyuşmazlık olduğundan görev-iş bölümü doğrultusunda denizcilik ihtisas mahkemesinde ikame edildiğini; Denizcilik İhtisas Mahkemesi sıfatına haiz Yerel Mahkemenin işbu davaya bakmakla görevli ve yetkili olduğunun sabit olup görev/yetki itirazı bu nedenle de ayrıca yerleşmiş içtihatlar uyarınca iyiniyet kuralına aykırı olup; kabulüne olanak olmadığını; Yargıtay Yerleşik içtihatlarında da yer aldığı üzere, yetki/görev itirazlarının dürüstlük kurallarına uygun ve iyiniyetli bir biçimde yapılmasının esas olarak kabul görmekte olduğunu; Yargıtay 11. Hukuk Dairesi’nin E.2008/5454, K.2009/2604 Sayılı ve 6.3.2009 tarihli kararında, yabancı mahkeme lehine yapılan yetki anlaşmasına dayanan yetki itirazının dürüstlük kuralı ile bağdaşmadığı sonucuna vararak, yetki itirazını kabul eden alt mahkeme kararını bozduğunu;
 Yüksek Mahkeme'nin ilgili kararında “somut olayda yabancı devlet mahkemesini yetkilendiren yetki sözleşmesine rağmen, yabancı uyruklu taşıyan Türk uyruklu bulunan davalının ikametgâh mahkemesinde dava açtığından ve kendi ikametgâh mahkemesinde kendisini daha iyi savunabilecek olan davalının davaya bakmaya Bremen mahkemelerinin yetkili bulunduğu yolundaki yetki itirazı MK’nın 2. maddesi hükümleri ile bağdaşmaz” ifadeleri ile dürüstlük kuralının hukuk sisteminde ne denli önem arz ettiğini bir kez daha vurguladığını, Yine Yargıtay 11. Hukuk Dairesi’nin E.2018/2354, K.2019/833 Sayılı ve 05.02.2019 tarihli kararında somut uyuşmazlıkları ile birebir örtüşen, tahkim şartına ilişkin olarak da şu ifadelere yer verildiğini; “Somut olayda davacı taşıtan, davalılar ise taşıyan konumundadır.
 
@@ -35,6 +37,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 43. HD 2024/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043190600)
+
 Yine ... dijital fotoğraf makinası sözleşmesi davacı tarafından haksız olarak, monitör ve hard disk ürünleri yönünden sözleşmenin davalı tarafından haklı olarak fesih edilmiş olup; bu hale göre feshe bağlı yasal koşulları oluşmayan maddi ve manevi tazimat taleplerinin de mahkemece reddine karar verilmesinde de bir isabetsizlik bulunmamaktadır. ... Sözleşmesinden kaynaklanan talepler yönünden;
 Karşı davalı ... sözleşmesinde tahkim şartı bulunuğunu belirterek tahkim ilk itirazında bulunmuş ise de ... sözleşmesi .taraflar arasındaki kurulan sözleşmelere bağlı bir sözleşme niteliğinde olup davalı ... tarafından taraflar arasındaki ticari ilişki nedeniyle fatura alacağına ilişkin asıl davaya konu Tuzla İcra müdürlüğünde başlattığı takibe borçlu ...A.Ş 'nin itiraz etmesi üzerine Kadıköy 2.ATM de itirazın iptali davası açarak HDD ürünlerin satımı ile ilgili olarak,taraflar arasında görülen diğer davalarda Türk Mahkemelerinin yetkisi ve Türk Hukukunun uygulanması benimsendikten sonra bu davada takibe konu faturaların tamiri ve iadesi ile ilgili ... sözleşmesinden kaynaklanan alacakları nedeniyle açılan karşı dava da tahkim ilk itirazında bulunulması dürüstlük kuralına aykırı olduğundan mahkemece yerinde görülmemesi doğrudur. Davalı ... Limited Şirketi ile karşı davacı ...A.Ş arasında imzalanan Hard Disk Drive (HDD) Garantisi ve ... hizmetlerine ilişkin ... Ltd. ... sözleşmesi başlıklı 7.07.2008 tarihli sözleşmenin HDD ... şartları başlıklı 3.
 Maddesinde maddesinde "Belirli bir modelin tek bir sebepten kaynaklanan arıza oranı malzeme problemleri, kötü işçilik ve /veya tasarım problemleri nedeniyle %3 oranında yaygın seviyeye ulaşırsa ... Yenilenmiş ... hizmeti ve teknik yardım sürecinde süratle destek verecektir. Bu türden yaygın halini almış kusurlu ürünlerde tüm ... navlum bedelleri ve her türlü gümrük vergisi ve gümrükten çekme masrafları ... tarafından ödenecektir NF sabit disk sürücüleri kusuru oranı hesaplanmasına dikkate alınmayacaktır.
@@ -44,6 +48,8 @@ Maddesinde maddesinde "Belirli bir modelin tek bir sebepten kaynaklanan arıza o
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı- birleşen dava davacısı ... Co. Ltd. Şti. vekilinin gerekçeli Karar ile Ek Karara ilişkin istinaf başvurusunun; Davacı-birleşen davalı ... Dış Tic. A.Ş. vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007429700)
 
 Hakemler üçüncü hakemin atanması konusunda hemfikirdir. Söz konusu hakemler üçüncü hakemin atanması konusunda anlaşamazlarsa, Türk hukukunda belirtilen uzlaştırma ve tahkim kuralları ile Türkiye'nin ilgili ve yetkili mahkemelerinin hükümlerine göre seçilir. Tahkim Türkiye Cumhuriyeti'nde yapılacaktır. Tahkim kararı her iki taraf için de nihai ve bağlayıcı olacak ve her iki taraf da karara iyi niyetle uyacaklardır. Tahkim kararına ilişkin hüküm, davada oldugu gibi adli kabul veya icra emri için mahkemeye sunulabilir. Taraflardan her biri kendi seçeceği hakemin masraf ve hizmetlerini üstlenecek ve üçüncü hakemin masraflarını birlikte paylaşacaklardır. İşlemlerin tahkime konu olan kısımları dışında, kalan işlerin yapılmasına taraflar titizlikle devam edeceklerdir.’’ hükmünü düzenlemektedir. 1-Davacı vekili, tahkim şartında, tahkimin nerede ve hangi tahkim merkezinde yapılacağının belli olmadığını, hakem veya hakem heyeti belirlenebilir değilse tahkim şartının geçerli olmayacağını ileri sürmüştür.Hukuk Muhakemeleri Kanunu’nun 407. maddesinde yer alan;
 "Bu Kısımda yer alan hükümler, 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununun tanımladığı anlamda yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar hakkında uygulanır." hükme gereğince yabancılık unsuru taşıyan uyuşmazlıklarda Milletlerarası Tahkim Kanunu, yabancılık unsuru taşımayan uyuşmazlıklarda ise Hukuk Muhakemeleri Kanunu’nun ilgili hükümleri uygulanacaktır. Davaya konu olayda hakem heyetinin seçimi tamamlandıktan sonra hakem heyeti uyuşmazlığın yabancılık unsuru taşıyıp taşımadığı hususunu öncelikle inceleyecek ve uygulanması gereken kanunu ve sonrasında tahkim yerini belirleyecektir. HMK'nın 425/1 fıkrası; "Tahkim yeri, taraflarca veya onların seçtiği bir tahkim kurumunca serbestçe kararlaştırılır. Bu konuda bir anlaşma yoksa tahkim yeri, hakem veya hakem kurulunca olayın özelliklerine göre belirlenir." hükmünü düzenlemektedir. Milletlerarası Tahkim Kanununun 9/1 fıkrası da aynı düzenlemeyi içermektedir.
@@ -55,6 +61,8 @@ Aynı yasanın 12. maddesi ise; "Tarafların uyuşmazlığın esasına uygulanac
 3-Davacı vekili ayrıca, davalının aynı sözleşmeden kaynaklı alacağın tahsili için icra takibi yaptığını ve takibe itiraz üzerine zorunlu arabulucuya başvurduğunu, arabuluculuk tutanağında, itirazın iptali davası açılması için arabulucuya başvurulduğu beyan ettiğinden tarafların uyuşmazlığın tahkim yolu çözülmesine yönelik iradesinin ortadan kalktığını ileri sürmüştür. Davalının aynı sözleşmelerden kaynaklı alacağı için icra takibi başlatması, tahkim şartından vazgeçildiği olarak değerlendirilemez. Tahkim anlaşması alacaklının icra takibi başlatmasına engel değildir. Öte yandan zorunlu arabulucuk, uyuşmazlığın esasının çözülmesi için yapılan bir yargılama olmayıp, zorunlu arabulucuya başvurulması da tahkim iradesinde vazgeçilmesi ve tahkim şartından vazgeçildiği olarak değerlendirilemeyeceğinden, davacının tarafların tahkim iradesinden vazgeçtiğine yönelik itirazının da reddi gerekmiştir.
 
 ## İzmir BAM 11. HD 2024/245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998430300)
 
 İlk derece mahkemesince davanın reddine, davalılar vekilinin tazminat isteminin reddine karar verilmiş, taraf vekillerince yasal süresi içinde istinaf kanun yoluna başvurulmuş ise de, davalılar vekili 07.05.2021 tarihinde Uyap'tan gönderdiği dilekçesi ile, İzmir 4.Asliye Ticaret Mahkemesinin 2019/102 E. - 2021/126 K. sayılı itirazın iptali davasının konusu, İzmir 23.İcra Müdürlüğünün 2018/16254 E.sayılı dosyası borçlularının takibe vaki itirazlardan feragat ettiklerini, bu sebeple davanın konusuz kaldığını, ayrıca davacı bankadan avukatlık ücreti ve yargılama gideri ile tazminat talebi bulunmadığını beyan etmiştir.
 
@@ -70,6 +78,8 @@ Taraf vekillerinin istinaf kanun yolu başvurusundan sonra davalı tarafların i
 
 ## İstanbul BAM 15. HD 2024/48 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988292300)
+
 Dava; eser sözleşmesinden kaynaklı alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali talebine ilişkin olup, mahkemece davanın tahkim itirazı nedeniyle usulden reddine dair verilen karara karşı davacı yanca istinaf talebinde bulunulmuştur.
 
 …
@@ -77,6 +87,8 @@ Dava; eser sözleşmesinden kaynaklı alacağın tahsili için başlatılan icra
 Maddesinde ihtilafların halli başlığı altında sözleşmeden doğan her türlü ihtilafların hakem yolu ile çözümleneceği, hakem yolu ile halledilemeyen ihtilafların İstanbul mahkemelerinde çözümleneceği kararlaştırılmış olup, hakem yoluna başvurulmadan dava yoluna gidilmesi hatalı olmuştur. Bu nedenle mahkemenin tahkim itirazı nedeniyle davanın usulden reddine dair verdiği karar dosya kapsamına göre isabetli olup, davacının istinaf talebinin reddi gerekmiştir.
 
 ## İzmir BAM 14. HD 2023/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977826000)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Taraflar arasındaki sözleşmenin 18. Maddesi uyarınca; Sözleşmeden doğan uyuşmazlıkların tahkim yolu ile çözülmesi kararlaştırılmış olup, İzmir Ticaret Odası tahkim merkezi olarak belirlendiği, davacı tarafça da tahkim yoluna gidilmiş ve İzmir Ticaret Odası Uzlaştırma ve Tahkim Merkezince, taraflardan birinin oda üyesi olmaması nedeniyle tahkim başvurusu reddedildiği, söz konusu karara karşı davacı tarafça İzmir 5.
 
@@ -95,6 +107,8 @@ Kişiler arasında çıkan ihtilâfların kural olarak mahkemeler eliyle çözü
 İzmir 7. Asliye Ticaret Mahkemesi'nin 23.06.2022 tarih ve 2021/810 Esas, 2022/569 Karar sayılı kararının, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/(1)-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/1516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969292100)
 
 Davacı vekili dava dilekçesinde; 16/11/2017 tarihinde, müvekkili sigorta şirketine ZMMS ile sigortalı ... plakalı aracın karıştığı kaza sonucunda, zarar gören dava dışı ...'ın yaralanması nedeniyle, sigorta tahkim komisyonu kararı gereğince, müvekkili şirket tarafından İstanbul Anadolu 2.
 
@@ -116,6 +130,8 @@ Davacı vekilinin istinaf taleplerinin HMK'nın 353/1-a-6 maddesi gereğince KAB
 
 ## Adana BAM 9. HD 2023/1452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985081800)
+
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 
 …
@@ -135,6 +151,8 @@ Dava hukuki niteliği itibarıyla "İtirazın İptali (Rücuen Tazminattan Kayna
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davalı ... ... Ltd Şti'nin sadece İskenderun tahliye limanı acentası olması sebebiyle tahliye limanı acentasına bir kusur atfedilemeyeceği, TTK 1110/1 maddesine göre "taşıyan ile gönderilen arasındaki hukuki münasebetlerde konşimento esas tutulur" şeklinde düzenlenme gereğince Çarterpartinin konşimentonun eki niteliğinde olduğundan çarterpartide düzenlenen tahkim şartının davada uygulama yeri bulunduğuna dair mahkemenin yerinde bir değerlendirme yaptığı anlaşılmakla, mahkemece verilen davalı ... ... Tic. Ltd Şti. açısından davanın husumetten reddine ve davalı ... Lojistik AŞ'nin tahkim itirazının kabulü ile bu davalı açısından görevsizlik nedeniyle davanın reddine dair kararların usul ve yasaya uygun olduğu kanaatiyle davacı yanın yapmış olduğu istinaf başvurusunun reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## Adana BAM 9. HD 2023/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948611700)
 
 Davacı vekili dava dilekçesi ile; davacı ile davalı arasında limon ticaretinin olduğunu, davacının davalıdan limon satın aldığını, bu sebeple davacı tarafından davalıya 13.12.2021 tarihinde 20.000,00 TL limon avansı gönderildiğini ancak davalının bedeli ödenen limonları davacıya teslim etmediğini, bunun üzerine davacı tarafça Silifke İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlattığını, davalının bu takibe yasal süresi içerisinde itiraz ettiğini, yapılan arabuluculuk görüşmelerinde de tarafların anlaşamadıklarını, bu nedenlerle davanın kabulüne, Silifke İcra Müdürlüğü'nün ...
 
@@ -172,11 +190,15 @@ Hal Hakem Heyeti ve Toptancı Hal Konseyi Hakkındaki Yönetmeliğinde de benzer
 
 ## İstanbul BAM 17. HD 2023/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894368400)
+
 DAİREMİZİN 11/04/2018 TARİH VE 2018/628 ESAS 2018/676 KARAR SAYILI KARARI İLE:
 Dosya kapsamından, taraflar arasında, müşterinin davalı şirket, yeminli mali müşavirin ise davacı şirket olduğu birden fazla sözleşmenin imzalandığı, davalı şirketin Tahkim ilk itirazına konu ettiği sözleşmenin, 24.01.2012 tarihli sözleşme olduğu, taraflar arasında imzalanan 27.01.2015 tarihli sözleşmede, bir önceki sözleşmede olduğu gibi, uyuşmazlıkların çözüm yeri olarak hakem kurulunun belirlenmediği, takip konusu faturanın ise bu sözleşmenin konusunu ve dönemini oluşturduğu, yani bu sözleşmede Hakem Kurulunun görevli kabul edilmediği belirtilerek Mahkemece, öncelikle davalı tarafın Tahkim ilk itirazına ilişkin savunması doğrultusunda davacı vekilinden beyanının alınması ve gerekirse 6100 sayılı Hukuk Muhakemeleri Kanunun 31. maddesi gözetilerek, davacı tarafa takip konusu fatura alacağının dayanağı sözleşme konusunda açıklama yaptırması ve sonucuna göre karar vermesi gerekirken, usul kurallarının hatalı uygulanması ve farklı sözleşmenin karara esas alınarak davanın usulden reddinin yerinde görülmediği, ayrıca kabul şekline göre ise, Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 297. maddesinde düzenlenen, hükmün kapsamına dair usul kuralına da uygun olmadığı ve
 yasanın belirlediği şekilde verilmiş bir gerekçeli karardan bahsetmenin mümkün görülmediğinden bahisle davacı vekilinin istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin kabulü ile mahkemece tesis edilen kararın kaldırılmasına dair karar verilmiştir.
 
 ## İzmir BAM 17. HD 2023/523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882339500)
 
 " ...Tüm dosya kapsamı, tarafların iddia ve savunmaları, İzmir Arabuluculuk Bürosu'nun 2021/7082 Dosya 2021/134014 Arabuluculuk numaralı Arabuluculuk Son Anlaşamama Tutanağı, taraflar arasında imzalanan 24/01/2020 tarihli Mühendislik Hizmet Sözleşmesi, İzmir 6. Noterliğinin 22/03/2021 tarih ve 02245 yevmiye numaralı ihtarname sureti, İzmir 13. İcra Dairesinin 2021/3884 Esas sayılı icra takip dosyası, davacı şirkete ait ticaret sicil kayıtları, davalı şirkete ait ticaret sicil kayıtları ve sair deliller birlikte değerlendirildiğinde, dava konusu uyuşmazlığın taraflar arasında imzalanan 24/01/2020 tarihli Mühendislik Hizmet Sözleşmesi kapsamında davacı şirket tarafından üstlenilen ... İli, ... ilçesi sınırları içerisinde yer alan davalı ... Şirketine ait olan ... Önlisans numaralı ...
 Rüzgar Enerji Santraline İlişkin Kamulaştırması Yapılan Parsellerin Tescil İşlemlerinin Yapılması (Mera Vasıf Değişikliklerinin / tahsis Amacı Değişikliklerinin Yapılması, Kamulaştırma Tescillerinin Yapılması) İşinin sözleşme gereğince tüm edimlerinin eksiksiz olarak ifa edilmesine rağmen, davacı şirket tarafından davalı şirket adına düzenlenen 02/08/2020 tarihli GIB 2020000000035 numaralı fatura bedelinin ise 47.200,00-TL'lik kısmı ile 15/03/2021 tarihli GIB2021000000012 numaralı fatura bedelinin tamamının mesnetsiz iddiaların gerekçe gösterilmesi neticesinde ödenmediği iddiası çerçevesinde davacı şirket tarafından davalı şirket adına düzenlenen 02/08/2020 tarihli GIB 2020000000035 numaralı fatura bedelinin ise 47.200,00-TL'lik kısmı ile 15/03/2021 tarihli GIB2021000000012 numaralı fatura bedelinin tamamından kaynaklanan alacağın davalı şirkettten tahsili amacıyla davalı şirket aleyhine başlatılan icra takibine davalı şirket tarafından süresinde yapılan itirazın iptali ve asıl alacak miktarının %20'sinden az olmamak üzere icra inkar tazminatının davalı şirketten tahsili ile davacı şirkete verilmesi taleplerine ilişkin olduğu, taraflar arasında tanzim olunan ve imza altına alınan

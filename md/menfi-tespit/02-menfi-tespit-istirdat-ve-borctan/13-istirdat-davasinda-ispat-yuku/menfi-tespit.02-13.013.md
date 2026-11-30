@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/1229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615716100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, karine olarak çek bir ödeme aracı olup avans olarak verildiğinin yazılı delillerle iddia edilen tarafından ispat edilmesi gerektiği, alınan bilirkişi raporunda her ne kadar davaya konu çek davacı ticari defterlerinde kayıtlı olsa da davacı defterlerinde çekin kayıtlı olması tek başına dayanak belgelerle doğrulanmadığı takdirde söz konusu çekin avans olarak verildiğini, ispata yeterli olmadığı, tüm dosya kapsamından davacının davalıya çeki avans olarak verdiğini yazılı delillerle ispatlayamadığı, mahkemece verilmiş herhangi bir ihtiyati tedbir bulunmadığından davalı tarafın kötü niyet tazminatı şartlarının oluşmadığı gerekçesiyle ispatlanılamayan davanın reddine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı asilin istinaf başvurusunun H
 
 ## İstanbul BAM 12. HD 2020/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577633800)
+
 …
 
 : 6100 Sayılı HMK 389(2) Maddesi :"Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. " Aynı yasanın 390 Maddesi :"... davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır." hükmünü içermektedir.Geçiçi hukuki koruma yargılamasında yaklaşık ispatla yetinilmiş olması, ispatın aranmayacağı ya da ispat kurallarının tamamen dışına çıkılacağı anlamına gelmez. Yaklaşık ispat durumunda; hakim o iddianın ağırlıklı ihtimal olarak doğru olduğunu kabul etmekle birlikte; zayıf bir ihtimal de olsa, aksinin mümkün olduğunu gözardı etmez. Bu sebepledir ki;ihtiyati tedbire, karar verilirken haksız olma ihtimalide dikkate alınarak talepte bulunandan teminat alınması öngörülmüştür.
@@ -42,6 +46,8 @@ TTK nun 792(1) maddesi “Çek, herhangi bir suretle hamilin elinden çıkmış 
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbir isteyen/davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617951300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, benimsenen bilirkişi raporu doğrultusunda, takibe dayanak irsaliyeli 11 adet faturadan, toplam 1.235,45 TL bedeli 4 adet adetinin davacı defterlerinde kayıtlı olduğu ve bedelinin ödendiği, 22/06/2012 tarih 50249 seri nolu, 2.916,00 TL bedelli faturadaki imzanın davacının eli ürünü olmadığının İstanbul 3.
 
@@ -55,6 +61,8 @@ ATM nin 2014/818 esas sayılı dosyasında anılan fatura ile ilgili alınan gra
 HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE 2-Alınması gerekli 1407 …
 
 ## İstanbul BAM 14. HD 2020/288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577431200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava, 6102 sayılı TTK'nın 792. (6762 sayılı Rıza hilafına elden çıktığı ileri sürülen çekin istirdatına karar verilebilmesi için davacının dava konusu yaptığı çekin yetkili hamili olduğunu kanıtlaması yanında, çeki elinde bulunduran yeni hamilin çeki kötü niyetle iktisap ettiğini ya da iktisapta ağır kusuru bulunduğunu ispat etmesi gereklidir.
 
@@ -70,6 +78,8 @@ Somut uyuşmazlıkta, çekin son hamili olan faktoring şirketi çeki, çek metn
 
 ## İstanbul BAM 12. HD 2020/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576168500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacının icra takibine konu senedin teminat senedi olduğunu belirtmesine rağmen bu senedin teminat senedi olduğuna ilişkin dosyaya yazılı bir belge sunmadığı, davacı dava dilekçesinde davalıdan borç para aldığını ve icra takibine konu senedi teminat senedi olarak verdiğini belirtmiş ve akabinde aldığı borç para karşılığında borcuna karşılık davacının oğluna 94.000-TL karşılığında taşınmaz sattığını yazılı bir delille ispat edemediği, senede karşı senet ile ispat geçerli olduğundan ve davacının senede karşı yazılı bir belge sunmadığından ispat edilemeyen davanın reddine karar verilmiştir.
 
 …
@@ -83,6 +93,8 @@ Davacı taşınmaz devretmek suretiyle senet bedelini ödendiği iddia etmiş ve
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570072600)
 
 E. sayılı dosyası üzerinden davalı ve dava dışı ... aleyhine icra takibi başlatmış olduğu, ancak bu icra takibinin davacı tarafça ... aleyhine açılıp lehine sonuçlanan çek istirdatı davasında verilen karar ilamına dayalı olup esas olarak çekin teminine ilişkin olduğu ve yine davalı-k.davacı tarafın beyanlarına göre icra hukuk mahkemesince söz konusu takibin iptaline karar verildiği, dolayısıyla davalı-k.davacı tarafın mükerrer takip itirazının yerinde olmadığı sonucuna varılmıştır. Davalı-k.davacının asıl davaya ilişkin zamanaşımı definin değerlendirilmesi gerekirse; dava konusu çek 15/03/2003 keşide tarihli olup, 27/01/2003 tarihinde bankaya ibraz edilmiştir, ibraz tarihi itibariyle yürürlükte olan 6762 sayılı TTK’nun 726.maddesi uyarınca, dava konusu icra takip tarihi olan 25/12/2012 tarihi itibariyle 6 aylık zamanaşımı süresinin dolduğu açıktır.
 Zamanaşımına uğramış olan çek yazılı delil başlangıcı niteliğinde olup, hamil kendisinden önce gelen cirantaya karşı temel ilişkiye dayanarak, keşideciye karşı ise sebepsiz zenginleşmeye dayalı olarak alacak talebinde bulunabilir (Yargıtay 19.Hukuk Dairesi’nin 20/05/2015 tarihli 2014/17762 E., 2015/7433 K. sayılı emsal kararı) Somut olayda davacı-k.davalı icra takibini sebepsiz zenginleşmeye dayalı olarak başlatmış ise de, çekte lehdar konumunda olduğundan ancak keşideci ile arasındaki temel ilişkiye dayanabilir. Dolayısıyla icra takibine konu alacak talebinin temel ilişkiye dayalı olduğunun kabulü gerekir. Taraflar arasına mal satışına ilişkin temel ilişki bulunmakla, çeke dayalı alacak talebi yönünden 10 yıllık zamanaşımı süresi geçerli olacaktır. İcra takip tarihi itibariyle 10 yıllık süre dolmamış, takiple zamanaşımı süresi kesilmiştir. Dolayısıyla asıl davanın zamanaşımı süresi içinde açıldığı kabul edilmiştir. Somut olayda asıl davada ispat yükü davacı-k.davalıdadır. Bu durumda davacı-k.davalı, davalı-k.davacı ile aralarında temel ilişki bulunduğunu ve alacağını tanık dahil her türlü delille ispatlayabilir. Karşı davada ise ispat yükü davalı-k.davacıdadır.

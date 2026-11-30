@@ -30,6 +30,8 @@ Tarafların istinaf başvuru taleplerinin KABULÜ ile; Konya .... Asliye Ticaret
 
 ## İstanbul BAM 44. HD 2026/186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194441800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı ... Ltd. Şti. arasında, diğer davalıların müşterek borçlu ve müteselsil kefil kefaletiyle Beyoğlu 24.
 
 …
@@ -47,6 +49,8 @@ GEREKÇE: İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi h�
 İstanbul 11. Asliye Ticaret Mahkemesinin 13/04/2023 tarih, 2021/515 E. 2023/312 K. sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193147400)
 
 Davalı vekili cevap dilekçesinde özetle;
 Taraflar arasında, müvekkilinin dorselerini davacının garajına koyması konulu bir garaj kira sözleşmesi imzalandığını, sözleşmenin dorselerin davacının garajına koymasıyla başlayacağını kararlaştırıldığını, 18.01.2023 tarihinde 8 dorse ile garaja giriş yapıldığını ve sözleşme bu tarih itibariyle başladığını, ,işbu sözleşmede garaj kira bedeli olarak aylık 15.000 TL + KDV olarak belirlendiğini, taraflar bu bedelin 18.01.2024 tarihine kadar 1 yıl süreyle geçerli olacağı ve devam eden yıllarda kira bedeline %10 artış uygulanacağı konusunda anlaştıklarını, bu suretle 18.01.2023 tarihinden , 18.01.2024 tarihine kadar kira bedeli aylık 15.000 TL+KDV olmak üzere toplam 17.700 TL olduğunu, 18.01.2024 tarihinden itibaren 18.01.2025 tarihine kadar geçerli kira bedeli aylık KDV dahil 23.364 TL olduğunu, Davacının davaya konu ettiği faturalarının 17.02.2023 tarihinde .... nolu ve 15.000 TL bedelli faturanın dorselerin garaja konulmasından bir önceki aya ilişkin kesildiğini, yine 17.02.2023 tarihli ve .... nolu faturanın da müvekkilinin Ocak ayında garajı 18.01.2023 tarihinde kullanmaya başlamasına rağmen 30 gün üzerinden kesildiğini, davalı yine anlaşılamayan biçimde kira bedeline sözleşmeye
@@ -68,6 +72,8 @@ Takiple sıkı bağlılık kuralına aykırı şekilde takip dayanağı yapıld�
 Davacı yanın istinaf başvurusunun HMK 353/1-a-3 maddesi gereğince KABULÜ ile İstanbul Anadolu ....Asliye Ticaret Mahkemesi'nin 2024/405 Esas 2024/1020 Karar 19/12/2024 Tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2026/46 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192647500)
 
 Davalılar ..., ..., ... ve ... vekili istinafa cevap dilekçesi ile, dosyada içerisinde mevcut mutabakatnamenin sahte imzalarla düzenlenmesi sebebi ile yok hükmünde olması, ispat yükünün davacı yanın üzerinde olması ve alacak iddiasının somut bir delile dayandırılamaması, yerel mahkemenin vermiş olduğu kararın usule ve yasaya uygun olması nedeniyle istinaf talebinin reddine, kararın onanmasına karar verilmesini talep etmiştir.
 
@@ -91,6 +97,8 @@ verilen ../04/2019 tarihli ilk karara yönelik olarak bu davalılar tarafından 
 
 ## İzmir BAM 6. HD 2025/3172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188971500)
+
 Mahkemece davanın kısmen kabulüne fazla ilişkin istemi reddine karar verilmiştir.
 
 …
@@ -109,6 +117,8 @@ davalıların temyiz itirazlarının reddi ile kanuna uygun bulunan kararın ona
 
 ## İzmir BAM 13. HD 2025/2308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187227100)
+
 Kaldırma kararı sonrası yeniden yapılan yargılama neticesinde Mahkemece;
 Davalı tarafça araçların rayiç değeri itibariyle 100.000,00-TL bedel ile satışının gerçekleştirilemeyeceği savunulmuş ise de davalı tarafça gönderilen bedelin kira bedeli olduğuna dair savunmasının ispat edilememesi nedeniyle davacının gönderdiği paranın iadesini talep edebileceği, araç bedeli kaydıyla gönderilen paranın araçların mülkiyetinin tamamen nakli sebebiyle mi yoksa kısmi bir ifa olarak mı gönderildiği hususunda davacının ayrıca bir delil göstermesinin gerekmediği, davalı tarafça sunulan Whatsapp konuşma kayıtlarında davalıya ait araçların dağıtımda kullanılmasının kararlaştırıldığı anlaşılmakta ise de bunun bir araç kiralama sözleşmesinden ziyade davacı ile davalı arasındaki ortaklık çerçevesinde kullanımın kararlaştırıldığını gösterdiği dikkate alınarak davalının üzerine aldığı ispat külfetini yerine getiremediği değerlendirilmiş, davalı tarafa yemin delili hatırlatılmakla birlikte yemin teklif edilmeyeceği açıkça beyan edildiğinden davacının karşılıksız kaldığı anlaşılan 100.000,00-TL para tediyesi nedeniyle davalıdan alacaklı olduğu kabulüyle davanın kısmen kabulüne karar verilmiş, takip öncesinde davalının temerrüde düşürüldüğüne dair bir kayıt ve delil
 sunulmadığından işlemiş faize yönelik kısım yönünden kısmen ret kararı verilmiştir.
@@ -118,6 +128,8 @@ sunulmadığından işlemiş faize yönelik kısım yönünden kısmen ret karar
 İzmir 2.Asliye Ticaret Mahkemesi'nin 10/04/2025 Tarih ve 2025/147 E. 2025/342 K.sayılı kararının usul ve esas yönünden hukuka uygun bulunduğundan, davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180678600)
 
 Davacı vekili dava dilekçesinde özetle; davalının oto galericilik işi yaptığını, müvekkilinin, 2013 yılında davalıdan ... model ... marka bir traktör satın aldığını, ödeme için aralarında 22.10.2013 düzenlenme 30.04.2016 vade tarihli 24.000,00 TL miktarlı bono düzenlendiğini, davalının, aradan kısa bir süre geçtikten sonra söz konusu traktörü müvekkilinin evinin önüne kadar gelerek müvekkilinden geri aldığını, müvekkilin de buna karşılık aralarında düzenlenmiş olan bonoyu isteyince davalı bonoyu vermeye yanaşmadığını, daha sonra müvekkilinin, davalıya ulaşamadığını, davalının, söz konusu bu bono ile aralarındaki anlaşmadan 5 sene sonra Kayseri 1. İcra Müdürlüğü ...
 
@@ -132,6 +144,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 12. HD 2025/2096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186048000)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasında 19.03.2018 tarihli sözleşme imzalandığı, sözleşmenin 3.b. maddesinde; "müşteri, iş bu sözleşmenin süresi boyunca, gerek bizzat gerekse başka kişi ve kuruluşların aracılığı ile taşınmaza ilişkin kiraya verme ve kiralama vaadi işlemlerinde bulunmamayı peşinen kabul ve taahhüt eder." düzenlemesinin yer aldığı, sözleşmenin 3.e. maddesine göre ise müşterinin işbu sözleşmenin 3. maddesindeki taahhütleri yerine getirmemesi halinde davacıya yıllık maksimum kira bedelinin %12+KDV'yi (17.280 USD) cezai şart olarak ödeyeceğinin kararlaştırıldığı, sözleşmenin sözleşme serbestisi ilkesi çerçevesinde geçerli ve tarafları bağlayıcı olduğu, davalı her ne kadar husumet itirazında bulunmuş ise de, taraflar arasında 19.03.2018 tarihli sözleşmenin sağ üst köşesinde davacının ticari ünvanına yer verildiğinden davacının aktif husumet ehliyetinin bulunduğu,taşınmazın dava dışı ...'e 15.01.2019 tarihinde davalı ... ve dava dışı ... tarafından dava dışı ...
 Turizm şirketine şirket yetkilisi dava dışı ...imzası ile kiralandığı, dava konusu simsarlık sözleşmesinin imzalandığı tarih itibariyle yürürlükte bulunmayan 05.06.2018 tarihli RGde yayımlanarak yürürlüğe giren 30442 sayılı TTH Yönetmelik hükümlerinin uyuşmazlığa uygulananamayacağı,sözleşmede azami süre belirtilmediği, aksine sözleşmenin 4. maddesinde süre sonundan 15 gün önce feshedilmediği takdirde 90 gün uzayacağının kararlaştırıldığı, davacının yetkilisi tarafından taşınmazın 01.10.2018 tarihinde kiralayan dava dışı ...'e gösterildiği, sözleşmenin 90 günlük süre sonunda dahi ayakta olduğu ve sözleşmeye aykırı olarak davacı simsarın devre dışı bırakılarak taşınmazın kiralanması nedeniyle, davacı simsarın cezai şarta hak kazandığı, sözleşmede yıllık kira bedelinin %12+KDV'si olarak belirlenen cezai şartın tenkisinin gerekip gerekmediğinin değerlendirilmesi gerektiği,kararlaştırılan cezai şart fahiş olup, 20.390,40-USD cezai şarttan yarı oranda tenkis edilmesi gerektiği , ancak hüküm kurulurken davacı yanca talep edilmeyen 10.195,20-USD hizmet bedeline hükmedildiği anlaşılmakla, HMK'nın 305. maddesi kapsamında hükmün tavzih edildiği, sözleşmede faiz yönünden düzenleme
 bulunmadığından ve davalı temerrüde düşürülmediğinden işlemiş faiz talebinin reddinin gerektiği, cezai şart alacağı likit olmadığından icra inkar tazminatına hükmedilemeyeceği, davacının borcun yabancı para üzerinden tahsilini talep ettiği, bu nedenle kabul edilen 10.195,20-USD alacağın karar tarihindeki TCMB efektif satış kuru üzerinden 1-USD 18,6479 TL olacak şekilde TL'ye çevrilerek hesaplanan 190.119,07-TL alacak üzerinden harç ve vekalet ücretine hükmedildiği gerekçesiyle, davanın kısmen kabulüne, davalının takibe itirazının kısmen iptali ile takibin 10.195,20-USD hizmet bedeli, 10.195,20-USD cezai şart ile takibe esas 20.390,40-USD asıl alacağa takip tarihinden itibaren işleyecek yıllık %5 kamu bankalarınca USD hesaplarına uygulanacak faiz üzerinden devamına, fazla talebin reddine, alacak likit olmadığından icra inkâr tazminatı talebinin reddine karar verilmiştir.
@@ -142,9 +156,13 @@ Taraf vekillerinin istinaf başvurusunun kabulüne; İstanbul 4. Asliye Ticaret 
 
 ## Sakarya BAM 5. HD 2025/1911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185366800)
+
 DAVA-KARŞI DAVA :Eser sözleşmesinden kaynaklı davacı iş sahibinin teslim tarihinin geciktirilmesi iddiası ile cezai şart alacağı ile ihtilaf konusu eserde bulunan iki normal daire, bir dublex daire ve bir bodrum katlı dükkanın yoksun kalınan kira bedellerinin tazmini istemi, karşı dava ise; sözleşme dışı ek işler bedelinin tahsili için davalı-karşı davacı yüklenici tarafından başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatı ile davacı-karşı davalı iş sahibine verilen teminat senetlerinin iadesi …
 
 ## Kayseri BAM 6. HD 2025/1502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167434600)
 
 İİK'nun 58/4. maddesi gereğince takip konusu alacak senede (belgeye) bağlı ise, senedin tarihi ve (varsa) numarası ile özetinin takip talebinde yazılması gerekir. Alacak senede (belgeye) bağlı değilse, alacaklının takip talebinde borcun sebebini göstermesi gerekir (İİK md 58/4.). Mesela, kira bedeli, satılan malın bedeli, ödünç alınan para ve sair gibi (Baki Kuru-İcra İflas Hukuku, İstanbul-Kasım 2004).
 
@@ -153,6 +171,8 @@ DAVA-KARŞI DAVA :Eser sözleşmesinden kaynaklı davacı iş sahibinin teslim t
 Kayseri 1.Asliye Ticaret Mahkemesi'nin 2025/355 Esas sayılı, 26/05/2025 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle itiraz eden karşı taraf davalı ... LTD. ŞTİ vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2025/1261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179351500)
 
 Davacı vekili; müvekkili şirket ile davalı şirket arasında yapılan sözleşme mukabilinde müvekkili şirkete ait araçların karşı şirket bünyesinde kiraya verildiğini ve işbu araçların şirket bünyesinde çalıştıklarını, müvekkili şirkete ait araçların kira bedeli olarak doğmuş bulunan alacağının faturalandırıldığını, ancak davalı şirket tarafından fatura bedelinin ödenmediğini, müvekkili şirkete ait araçların çalışmış oldukları süreye ilişkin olarak müvekkili şirket doğmuş bulunan alacağını 11/04/2025 tarihli, ..... TL bedelli ve ...... numaralı fatura ile faturalandırıldığını, işbu faturanın Iğdır İcra Müdürlüğünün ......
 
@@ -166,6 +186,8 @@ Somut olayda, davaya konu icra takibine dayanak .....tarihli, .....TL bedelli ve
 
 ## İzmir BAM 11. HD 2025/1237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168345600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının davalı kooperatife karşı akçalı yükümlülüklerini eksik olarak yerinde getirmediği, adlarına taşınmaz tescil edilen ve teslim edilen diğer üyeler ile akçalı yükümlülükler bakımından aynı konumda olmadığı gibi davalı kooperatif uhdesinde herhangi bir taşınmazın kalmadığı, tüm bağımsız bölümlerin üyeler arasında dağıtıldığı anlaşılmakla davacının tapu iptal ve tescil talebinin reddine, ödemeler ve taşınmaz değerlerinin oranlanması ile tespit edilen tazminat yönünden davasının kabulüne, akçalı yükümlülüklerini yerine getirmediğinden tapu iptal tescil talebi olmadığından ve doğal sonucu olarak da kira kaybı tazminatı da talep edemeyeceğinden bu yöndeki talebinin de reddine ve açılan davanın kısmen kabul kısmen reddi ile, davacının bakiye miktarın depo edilerek tapu tescil ve iptale yönelik davasının reddine, 154.794,37-TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının kira kaybı alacağına yönelik davasının reddine karar verilmiştir.
 
 …
@@ -178,6 +200,8 @@ Karşıyaka ATM'nin 2020/518 Esas ve 2021/511 Karar sayılı kesin nitelikteki i
 Taraf vekillerinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2025/1060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187625200)
 
 Davacı - karşı davalı vekili tarafından verilen 21/10/2019 tarihli dava dilekçesinde özetle: Müvekkili şirket ile davalı şirket arasında 2014-2015 yıllarında ticari nitelikte alım ve satımlar yapıldığını, yapılan bu alım satımlar ile tarafların yüklenecekleri edimlerin belirlendiğini, müvekkili şirket tarafından davalı şirkete faturalar karşılığı işlerin yapıldığını ancak fatura bedellerinin borçlu tarafından ödenmediğini, söz konusu satıma konu mallar ve faturaların;
 31/05/2014 düzenleme tarihli, 7970 nolu 387.567,52 TL tutarındaki fatura karşılığındaki çeşitli inşaat malzemeleri ve iş makinaları kullanımı karşılığında bakiye bedelli 32.564,88 TL, 30/09/2015 düzenleme tarihi 0075778 sıra nolu 11.210,00 TL tutarındaki fatura karşılığındaki nakliye gideri, inşaat malzemeleri ve iş makinaları kullanım bedeline istinaden 43.774,88 TL olan bakiye borç tutarını ödemediğini, davalı hakkında daha önce başlatılan icra takibine borcu bulunmadığı iddiasıyla davalının haksız ve kötü niyetli olarak itiraz ettiğini beyanla, 31/05/2014 tarihli fatura bakiye bedeli 32.564,88 TL ve 30/09/2015 tarihli fatura bedeli olan 11.210,00 TL'nin fatura tanzim tarihlerinden itibaren işleyecek ticari temerrüt faizi ile birlikte davalıdan tahsili ile müvekkili davacıya ödenmesine karar verilmesini talep ve dava etmiştir.
@@ -193,6 +217,8 @@ Bam kaldırma ilamından sonra; dosya uyuşmazlık konusunda BAM kaldırma karar
 olmak üzere, davalı/karşı davacının dosyaya sunmuş olduğu yansıtma faturalarının içeriğinin davacı/karşı davalı namına ifa olduğu tespit edilemediğinden karşı dava kapsamında, davalı/karşı davacının alacağının tespit edilemediği, bununla birlikte yansıtma faturası haricinde taraf defter ve kayıtları birbirini doğruladığından, davacı/karşı davalının, davalı/karşı davacıdan asıl dava kapsamında 42.725,84 TL alacak talep edebileceği rapor edilmiştir.
 
 ## Diyarbakır BAM 2. HD 2025/935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151670900)
 
 Somut olayda; davanın, davacı şirketin dava dışı kiraya veren şirketten temlik aldığı iş makinesinin kiralanması sözleşmesinden doğan kira alacağından kaynaklanan itirazın iptali istemine ilişkin olduğu anlaşılmaktadır. 01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nın sulh hukuk mahkemelerinin görevini düzenleyen 4. maddesinin 1/a bendi gereğince kiralanan taşınmazların İcra ve İflas Kanunu'na göre ilamsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar sulh hukuk mahkemesinin görevine girmektedir. Mülga 1086 Sayılı HMUK'dan farklı olarak bu düzenlemede miktar ayırımı yapılmaksızın tahliye, alacak, tazminat, kiracılık sıfatının tespiti gibi tüm kira ilişkisinden kaynaklanan uyuşmazlıkların çözüm yeri sulh hukuk mahkemesi olarak gösterilmiştir.
 Somut olayda, davacı şirkete alacağını temlik eden dava dışı kiraya veren şirket ile davalı kiracı şirket arasında iş makinesi kiralama sözleşmesi imzalanmış olup; dosyaya sunulan iş makinesi kiralama sözleşmesinin incelenmesinde; sözleşmenin 5. maddesinde "Kiracı tüm iş makineleri için ruhsatlı operatör, filtre ve yakıt temin etmekten sorumludur." düzenlemesine yer verildiği göz önüne alındığında sözleşmenin operatör olmaksızın iş makinesi kirasına yönelik olduğu anlaşılmaktadır. O halde; uyuşmazlığın kira sözleşmesinden kaynaklanması sebebiyle Diyarbakır 1. Sulh Hukuk Mahkemesince çözülmesi gerekmektedir.

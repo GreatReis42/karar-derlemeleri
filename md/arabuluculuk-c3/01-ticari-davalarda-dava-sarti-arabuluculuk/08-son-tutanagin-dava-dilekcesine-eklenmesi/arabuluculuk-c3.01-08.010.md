@@ -28,6 +28,8 @@ durumda Arabuluculuk Kanunu'nun 18/A maddesinde belirtilen dava şartının ger�
 
 ## İzmir BAM 11. HD 2026/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204068600)
+
 01.2019 tarihinde yürürlüğe giren 7155 sayılı yasanın 20. maddesi ile 6102 sayılı Türk Ticaret Kanununun 5. maddesine eklenen 5/A- 1 maddesinde "Bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." hükmüne, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 2. Fıkrasında ise "davacı arabuluculuk faaliyeti sonucunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması halinde mahkemece davacıya, son tutanağın 1 haftalık kesin süre içerisinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içerir davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesine yer verilmiştir.
 
 Dava açılmadan önce arabulucuya hiç başvurulmamış olması dava şartı yokluğu sebebiyle davanın reddini gerektiren bir husus olup, arabulucuya başvurulmuş olmakla birlikte anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin mahkemece verilen kesin süre içerisinde sunulmamış olması ise davanın usulden reddi yaptırımına bağlanmıştır.
@@ -60,9 +62,13 @@ Bu durum karşısında, yukarıda da açıklandığı, Yargıtay 11. HD'nin 2022
 
 ## Kayseri BAM 6. HD 2026/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198891600)
+
 Davalı tarafça cevap dilekçesinde karşı dava talebinde bulunulmuş, mahkememizce 6102 sayılı TTK nun 5/A maddesi gereğince dava açılmadan önce arabulucuya başvurulmasının dava şartı olması, 6325 sayılı yasanın 18/A maddesi gereğince dava açılırken arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin tutanağın sunulmasını gerekmesi nedeniyle karşı davacıya karşı dava tarihinden önce karşı davaya konu uyuşmazlık hakkında arabulucuya başvurulduğunu ve arabuluculuk faaliyeti sonunda anlaşmaya varılamadığını gösterir son tutanağın aslının veya arabuluculuk tarafından onaylanmış örneğini sunması hususunda davalı-karşı davacı tarafa süre verilmiş, belirtilen süre içerisinde eksikliklerin giderilmemiş olması nedeniyle dosya mahkememizin işbu esasından tefrik edilerek 2021/630 esas sırasına kaydedilmiştir.
 
 ## İzmir BAM 11. HD 2026/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203081600)
 
 01.2019 tarihinde yürürlüğe giren 7155 sayılı yasanın 20. maddesi ile 6102 sayılı Türk Ticaret Kanununun 5. maddesine eklenen 5/A- 1 maddesinde " Bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. " düzenlemesi getirilmiş olup, bu madde hükmüne göre, Türk Ticaret Kanunu’nun 4. maddesinde ve diğer kanunlarda belirtilen mutlak ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuğa başvurulmuş olması dava şartı olarak kabul edilmiştir. Aynı yasanın 23. maddesiyle 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununa eklenen 18/A-(2) maddesinin dördüncü cümlesinde "Arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir" düzenlemesine yer verilmiştir.
 
@@ -92,6 +98,8 @@ Yasa maddelerinden de anlaşılacağı üzere, konusu bir miktar para olan alaca
 
 ## Ankara BAM 26. HD 2026/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203337900)
+
 Dava, trafik kazasından kaynaklanan araç mahrumiyet zararı talebine ilişkin olup mahkemece arabuluculuk dava şartı yokluğu nedeniyle davanın usulden reddine ilişkin karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 06.2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiştir.
@@ -107,10 +115,14 @@ Bu itibarla, görevli mahkeme olan ticaret mahkemesine dosya gönderilmeden önc
 
 ## Kayseri BAM 6. HD 2026/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195946800)
+
 Tekmil dosya mündericatı birlikte değerlendirildiğinde; "... 7445 sayılı Kanun'un 43/1-a maddesi uyarınca 01/09/2023 tarihinden itibaren yürürlüğe giren 6102 sayılı TTK'nun 5/A. maddesinde (Ek:6/12/2018-7155/20 maddesi): "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." şeklinde getirilen düzenleme ile arabuluculuk müessesesine başvurunun bir dava şartı olduğunu benimsenmiştir. İşbu karşı dava söz konusu Yasa değişikliğinin yürürlüğe girdiği tarih olan 01/09/2023'den sonra açılmıştır. Dosya incelendiğinde bu aşamadaki talep ve davanın niteliğine göre, davanın da ticari bir dava olduğu ve 3. şahıs tarafından açılan menfi tespit istemine ilişkin olduğu görüldüğünden dava açılmadan önce arabulucuya başvurulmuş olması dava şartının mahkememizce resen aranması gerektiği anlaşılmıştır.
 İzah edilen nedenle karşı davacı vekiline arabuluculuk faaliyeti sonucunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış örneğini sunması için kesin süre verilmiştir. Davacı vekilince arabuluculuk son tutanağı sunulmamıştır. Bu nedenle, dava dosyası ele alınarak incelenmiş dava dilekçesi tebliğe çıkarılmaksızın ve herhangi bir işlem yapılmaksızın arabulucuya başvurulmadan işbu davanın açıldığının anlaşılması nedeniyle 6102 sayılı TTK'nun 5/A. maddesi ile 6325 sayılı Kanun'un 18/A. maddesi uyarınca davanın dava şartı yokluğu sebebiyle usulden karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
 
 ## İstanbul BAM 15. HD 2026/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208306100)
 
 6325 sayılı Hukuk uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesine göre, ilgili kanunlarda arabulucuya başvurulmuş olmasının dava şartı olarak kabul edilmiş olması durumunda, davacının arabuluculuk faaliyeti sonunda anlaşmaya varılmadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorunda olduğu, bu zorunluluğa uyulmaması halinde mahkemece, davacıya son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiyenin gönderilmemesi gerektiği düzenlenmiştir. Yine mahkemece gönderilen ihtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın mahkemece davanın usulden reddine karar verilmesi ayrıca arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerektiği hüküm altına alınmıştır.
 
@@ -120,11 +132,15 @@ Bu açıklamalar doğrultusunda, 06/12/2018 tarihinde 7155 sayılı Yasa ile de�
 
 ## Ankara BAM 22. HD 2026/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203626400)
+
 TTK'nun 5/A maddesinde "(1)Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.", 6325 sayılı Kanun'un 18/A-2. maddesinde ise "(2)Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmüne yer verilmiştir.
 
 Somut olayda, davanın borç para verme iddiasına dayalı itirazın iptali davası olması nedeniyle ticari dava olduğu, 23/10/2024 tarihinde açılan davanın TTK'nun 5/A maddesi uyarınca dava şartı niteliğindeki zorunlu arabuluculuğa tabi olduğu, davacı yanca dava dilekçesi ekinde sunulan son tutanağın incelenmesinde son tutanağın düzenlenme tarihinin 08/11/2023 olduğu anlaşılmaktadır.
 
 ## İzmir BAM 14. HD 2026/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200821100)
 
 -Aksi halde, dava dilekçesi ekinde yer alan ve dava şartı olan "arabuluculuk son tutanağı"nın da usulsüz olduğunu, dava dilekçesi ekindeki "Arabuluculuk Son Tutanağı" incelendiğinde davalı müvekkili ...
 Şti vekili olarak Av.... yazmakta ise de, tutanakta ismimin yanında "telekonferans yöntemi ile katıldı" şeklinde şerh düşüldüğünü, tutanakta başvurucu vekili olan Av....'nin imza kısmının boş bırakıldığını, başvurucu vekilinin ıslak imzası olmadığı gibi e-imza ile imzalandığına dair bir şerh de bulunmadığını, tarafı yönünden ise telekonferans ile katılmış isem e-imza ile imzalandığına dair bir şerhin de bulunmadığını, vekil olarak geçmiş maillerini araştırdığında arabulucudan gelen veya kendisinin göndermiş olduğu herhangi bir maile de rastlamadığını, tutanak tarihine göre üzerinden 2,5-3 yıl gibi bir süre geçmiş olması ve iş yoğunluğu sebebiyle de bu şekildeki bir arabuluculuk sürecini de hatırlayamadığını, mahkeme tarafından dava şartı olması sebebi ile arabuluculuk son tutanağındaki imza eksiklikleri bakımından araştırma yapması ve buna göre yargılamaya devam edilmesi gerekir iken eksik arabuluculuk son tutanağı ile yargılamaya devam ederek, karar yoluna gidilmesinin hatalı olduğunu, belirttikleri bu sebeplerle, eksikliğin giderilerek yeniden yargılama yapılmak üzere dosyanın geri çevrilmesini ve mahkemesine iadesine yada dava şartı yokluğundan davanın reddine karar verilmesini

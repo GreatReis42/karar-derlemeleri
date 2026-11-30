@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2022/247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733317300)
+
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili bankadan 02.03.2016 tarihli TK2 01403671 nolu ticari kart sözleşmesi uyarınca Ticari Kredili Mevduat Hesabı Kredisi kullandığını, kullanmış olduğu krediyi öngörülen vadeler içinde ödememesi sebebi ile borcun ödenmesi yönünde davalıya ihtar gönderildiğini bun rağmen borcun ödenmemesi üzerine davalı aleyhine Fethiye İcra Müdürlüğünün 2020/8770 E. Sayılı dosyasından takip başlatıldığını, davalı tarafından takibe itiraz edilmesi ile takibin durduğunu, davalı itirazlarının taraflar arasındaki sözleşme hükümlerine göre yerinde olmadığını belirterek davalı itirazlarının iptaline, takibin devamına, borçlunun azami orandan aşağı olmamak üzere tazminat ödemesine, yargılama giderleri ile vekalet ücretinin davalı tarafa yüklenmesine karar verilmesini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ Muğla Asliye Ticaret Mahkemesinin 06/11/2021 tarihli ve 2021/1012 Esas-2021/718
 
 ## İstanbul BAM 12. HD 2022/242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731792200)
+
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece, davacı banka tarafından genel kredi sözleşmesinin asıl borçlusu aleyhine ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde asıl borçlu şirket tarafından açılan dava sonucunda İstanbul 19. İcra Hukuk Mahkemesi kararının Yargıtay 12.
 
 …
@@ -53,6 +57,8 @@ Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; taki
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalılar vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731575600)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -91,6 +97,8 @@ Eskişehir Asliye Ticaret Mahkemesi'nin 17/10/2019 tarih ve 2018/948 Esas 2019/7
 
 ## İstanbul BAM 13. HD 2022/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725249800)
+
 10.06.2013 takip talep tarihi itibariyle 6.000TL asıl alacak tutarı üzerinden yapılması ve 10.06.2013 takip talep tarihinden itibaren de 6.000TL asıl alacak matrahı üzerinden yıllık %44 temerrüt faizi ve faizin %5'i oranında BSMV tutarının davacı banka tarafından talep edilebileceği, ile Yüksek Mahkemece kanaat getirildiği takdirde taraflarınca kat tarihi ile temerrüt tarihi arasında hesaplanan ve toplam talep dahilinde kalan 45.990,08TL akdi faiz ve bunun fer'i 2.299,50TL BSMV tutarının da davacı banka alacağı olarak itirazın iptaline dahil edilebileceği,” değerlendirmesi yapıldığını, Sonuç olarak “davalı kefillerin takip tarihinden önce temerrüde düşürüldükleri, ihtarname tebliğ şerhi ile ispat edilemediğinden takip tarihinin temerrüt tarihi olarak Kabul edilmesi gerektiği, kefalet limitleri dikkate alınarak...takip tarihi itibariyle 6.000TL talep edebileceği dikkate alınarak...” gerekçesi ile 17.07.2017 tarihli ek rapor doğrultusunda davanın kısmen kabulüne karar verildiğini, Verilen kararın haksız olmakla birlikte, Genel Kredi Sözleşme şartlarına ve dolayısıyla hukuka aykırı olduğunu, Genel Kredi Sözleşmesi 62. Maddesinin;
 “Taahhütlerimizin tamamen yerine getirilmesi için aşağıdaki adresimizi ikametgah edindiğimizi ve sözü geçen yere yapılacak tebliğlerin şahsımıza yapılmış sayılmasın, o yerde bulunmasak bile, tebligatın iade edilmeyip, TK. 21. Maddesinin uygulanmasını kabul ederiz. İşbu ikametgahımızı değiştirdiğimiz takdride, aynı şekilde derhal yeni ikametgahı göstermeyi taahhüt ederiz.
 
@@ -120,6 +128,8 @@ Maddesi uyarınca davalılar vekilinin takipteki itirazlarından feragati uyarı
 
 ## İstanbul BAM 12. HD 2022/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725679200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafça davalı tarafa kullandırıldığı iddia edilen ticari kredilere ilişkin, ilgili genel kredi sözleşmesinin asıl veya onanmış örneklerinin tamamının dava dosyasına sunulamadığı, sadece 1. ve 51. Sayfalarının dava dosyasına sunulabildiği, ayrıca dava dosyasındaki kredi sözleşmesini de kapsayacak şekilde, kredinin kullanıldığı iddia olunan tarihte, bankada görevli ilgili personel hakkında İstanbul 8.
 
 …
@@ -133,6 +143,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2022/105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725703400)
+
 …
 
 : İcra takibinde usd,euro cinsi dövize endeksli krediler ile kredi kartı hesabından kaynaklanan üç kalem alacağın tahsili talep edilmiştir. Kredi kartı alacağı asıl alacak ve ferileri bakımından tümüyle itirazın iptaline karar verildiği anlaşılmakla red edilen kısmı bulunmamaktadır. Euro cinsinde kullandırılan kredi için talep olunan asıl alacak ise, 141.142,13-TL bakımından red edilen kısım olmayıp ,işlemiş faiz de ise 27.852,10 -TL takipte,1392,60-TL bsmv talep edilmiş iken ,27.475,67-TL işlemiş faiz,1.373,78-TL bsmv bakımından itirazın kısmen iptaline karar verildiği ,böylelikle işlemiş faiz ve bsmv den 395.65-TL nin red edildiği anlaşılmaktadır.
@@ -145,6 +157,8 @@ Euro cinsi kredi nedeniyle 18.6.2015 kat tarihinden temerrüt tarihine kadar akd
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725254500)
 
 Dava, genel kredi sözleşmesinden kaynaklı nakdi alacağın tahsili ve gayrinakdi alacağın depo edilmesi talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
@@ -161,6 +175,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KIS
 
 ## İstanbul BAM 18. HD 2021/2395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709751300)
+
 Dava, taraflar arasındaki bankacılık sözleşmesinden kaynaklanan ve kredi kartı borcuna dair alacağın tahsili için başlatılan takibe vaki itirazın iptaline ilişkindir.
 
 …
@@ -169,6 +185,8 @@ Bu şekilde konusu kredi kartı borcundan kaynaklanan alacağın tahsili için b
 Ayrıca her ne kadar davalı taraf itirazlarında lehlerine vekalet ücretine hükmedilmediğini de belirtse de, emsal Yargıtay kararları ve alacağın niteliği dikkate alındığında, icra inkar tazminat talebinin reddi halinde davalı yönünden vekalet ücretine hükmedilemeyeceği açık olduğundan bu istinaf nedenleri de yerinde değildir,davalının istinaf isteminin esastan reddi gerektiği kanaatine varılmıştır. Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler doğrultusunda, tüm dosya kapsamında toplanan delillere göre davalının istinaf başvurusunun HMK m.353/1-b-1 uyarınca oybirliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 37. HD 2021/2199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715833100)
 
 K A R A R: Dava, banka dışındaki diğer kredi kuruluşlarına ilişkin düzenlemelerden kaynaklanan itrazın iptaline ilişkindir. İstanbul Anadolu 2. Tüketici Mahkemesince, "... HMK'nun 114/1-c. maddesinde mahkemenin görevli olması dava şartları arasında sayıldığı, Mahkemenin görevi kamu düzenine ilişkin olup, mahkemenin görevli olup olmadığını yargılamanın her aşamasında re'sen nazara alması gerekmekte olduğu, HMK'nun 320/1 maddesi gereğince karar verilebileceği gözetilmek suretiyle daha özel düzenleme olan 5464 sayılı yasa uyarınca görevli mahkemenin İstanbul Anadolu Ticaret Mahkemesi olduğu anlaşılarak görevsizlik kararı verilmiş..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 2. Asliye Ticaret Mahkemesince ise, "...talebin ilamsız icra takibine itirazın iptali olduğu, davacı tarafça davalıya kullandırılan kredi kartı nedeniyle doğan borcun ödenmediğinden bahisle itirazın iptalinin talep edildiği, dosya kapsamına alınan ve hüküm vermeye ve denetime elverişli olan bilirkişi raporunda da icra takibinin davalıya verilen kredi kartı borcundan kaynaklandığının belirtildiği görülmüştür.
 TTK'nın 4.maddesinde ticaret mahkemelerinin görev alanı belirlenmiş olmakla, söz konusu maddede de belirtildiği üzere bir davanın ticari dava olması için ya tarafların ikisinin de tacir olması ve dava konusunun ticari işletmeden kaynaklanması dolayısıyla nisbi ticari dava olması veya Kanun maddesinde yer alan işlemlere ilişkin olması gerekmektedir. Eldeki davamız bakımından davalının tacir olduğuna ilişkin herhangi bir iddia ve delillin yer almadığı dolasıyla da nisbi ticari davanın bulunmadığı anlaşılmıştır. Yargıtay 20. Hukuk Dairesi'nin 27/03/2017 tarihli 2017/5048 - 2504 Esas ve Karar sayılı ilamı ile benzer nitelikteki bir çok ilamında da belirtildiği üzere "...6502 sayılı Kanunun yürürlüğe girdiği 28.05.2014 tarihinden sonra açılan davalarda görevli mahkeme, dava açanın sıfatına (Kart hamili ya da kartı veren kuruluş olup olmamasına) bakılmaksızın tüketici mahkemeleridir...". HMK'nın 114.maddesinde dava şartları düzenlenmiş ve Mahkemenin görevi dava şartı olarak belirlenmiş, 115.

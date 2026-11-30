@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651598200)
+
 Davalı ...; anestezi uzmanı olduğunu, davacının ameliyatının basit bir bademcik ameliyatı olmadığını, hastaya rutin testlerin yapıldığını, operasyon ile bilgiler verildiğini, ...
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 13. HD 2020/5072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588586800)
+
 Davacılar, murisleri ...'in 25/02/2005 günü davalı şirketin işlettiği ... Hastanesinde davalı hekim tarafından safra kesesi ameliyatına alındığını, durumunun bozulması üzerine acilen sevk edildiği ... Üniversitesi ...
 
 …
@@ -63,6 +67,8 @@ Uyulmasına karar verilen bozma kararı doğrultusunda yargılama yapılarak kar
 
 ## Yargıtay 13. HD 2019/12706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560512100)
+
 Davacı, çocuğunun olmaması üzerine tüp bebek uygulamasına başladıklarını, bu nedenle davalı ... Sistem Özel Tıp Hizmetleri Merkezi A.Ş.'nin işletiminde bulunan tıp merkezine giderek rahim içi filminin çekilmesini istediğini, fakat merkezde çalışan diğer davalı doktorun filmi çekemediğini, tampon uygulandığını ve başkaca bir işlem yapamayacaklarını beyan ederek gönderdiklerini, uygulamadan hemen sonra kendisini kötü hissettiğini, başının döndüğünü ve acı içerisinde kaldığını, dışarı çıktıklarında aşırı kanama olduğunu fark ettiklerini, bunun üzerine ...
 
 …
@@ -80,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/5854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515020100)
+
 Davalılar vekili, hastanın ameliyatı yapılmadan önce oluşabilecek tüm komplikasyonların kendisine anlatıldığını akabinde gerek cerrahi gerekse anestezi için ayrı ayrı onay formlarını bizzat imzaladığını, imzalanan ...
 
 …
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın temyiz eden dava
 
 ## Yargıtay 4. HD 2019/5396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562494300)
+
 Davacı ..., davalı doktorun tedavi hatası nedeniyle dava dışı hastaya Sakarya 1. İdare Mahkemesi'nin 2004/1906 Esas ve 2007/1991 Karar sayılı ilamı nedeni ile ödenen tazminatın davalıdan rücuen tahsilini istemiştir.
 
 Davalı ise, davanın reddi gerektiğini savunmuştur.
@@ -102,13 +112,15 @@ Davalı ise, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece bozma ilamına uyulmuş, raporlar arasındaki çelişkinin giderilmesi için yeniden kusur raporu alınarak istemin kısmen kabulüne karar verilmiştir.
 
-Dosya içeriğinden; Adli Tıp Genel Kurulundan alınan 06/04/2017 tarihli kusur raporunda; dava dışı hasta İlayda Ergin’de düşmeye bağlı suprakondiller humerus kırığı meydana geldiği, bu nedenle genel anestezi altında kapalı repozisyon ve alçı uygulandığı, takiplerde alçının sıkı yapıldığının anlaşıldığı, daha sonra gevşetildiği ifade edilmesine rağmen küçükte gelişen patoloji dikkate alındığında bu gevşetmenin yeterli olmadığı, bu nedenle küçükte sıkı alçı uygulayan ve uygun gevşetmeyi yapmayan Op.Dr....’nün kusurlu olduğu, kusur oranının 4/8 düzeyinde bulunduğu mütalaa edilmiştir.
+Dosya içeriğinden; Adli Tıp Genel Kurulundan alınan 06/04/2017 tarihli kusur raporunda; dava dışı hasta ...’de düşmeye bağlı suprakondiller humerus kırığı meydana geldiği, bu nedenle genel anestezi altında kapalı repozisyon ve alçı uygulandığı, takiplerde alçının sıkı yapıldığının anlaşıldığı, daha sonra gevşetildiği ifade edilmesine rağmen küçükte gelişen patoloji dikkate alındığında bu gevşetmenin yeterli olmadığı, bu nedenle küçükte sıkı alçı uygulayan ve uygun gevşetmeyi yapmayan Op.Dr....’nün kusurlu olduğu, kusur oranının 4/8 düzeyinde bulunduğu mütalaa edilmiştir.
 
 …
 
 SONUÇ: Temyiz edilen kararın yukarıda (2/a-b) nolu bentte açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/4923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512099600)
 
 Davacı, 17/10/2013 tarihinde kavanoz kapağı açmaya çalışırken kavanozun patladığını ve parmaklarının kesildiğini, ......giderek müdahale edilmesini istemiş ise de kesiğin derin olması nedeni ile müdahale edilemediğini, oradan ...
 
@@ -128,6 +140,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacının adli yardım talep
 
 ## Yargıtay 15. HD 2019/2441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518820300)
+
 Dava, davacının tedavisini üstlenen davalı hastane ve çalıştırdığı elemanın tedavi sırasındaki kusurları nedeniyle oluşan zararın giderilmesine ilişkindir.
 
 …
@@ -140,6 +154,8 @@ Esasında uyuşmazlık anestezi uygulamasından kaynaklandığı halde sonradan 
 Hükmün bu nedenlerle bozulması uygun bulunmuştur.SONUÇ: Yukarida açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/10756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695439900)
 
 Davacı, sol dizinde ağrı ve hareket kısıtlılığı şikayeti ile 17.04.2012 tarihinde davalı hastaneye başvurduğunu, yapılan tetkik ve tahliller sonucu sol dizinde menisküs yırtığı saptandığını ve ameliyata alındığını, davalı doktorun anestezi uzmanı olduğunu, ameliyat sırasında lokal anestezi uygulandığını ve bu amaçla sol kasığından uyuşturucu iğne yapıldığını, ameliyat sonrası 18.04.2012 tarihinde taburcu edildiğini, ancak sol ayağında tahribat oluştuğunu ve aksamaya başladığını, bu nedenle 03.05.2012 tarihinde yeniden aynı hastaneye başvurduğunu ve yapılan tetkik ve tahliller sonucu sol bacak kaslarında ileri derecede tahribat olduğu ve tedavi görmesi gerektiğinin belirlendiğini, son olarak Kocaeli Devlet Hastanesininden alınan 12.06.2012 tarih ve 1587 sayılı Özürlü ...
 
@@ -162,6 +178,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının maddi 
 
 ## Yargıtay 13. HD 2018/6144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426204400)
+
 Davacı, baş ağrısı nedeni ile davalı hastaneye başvurduğunu, KBB muayenesi sonucunda ameliyat olması gerektiğinin söylendiğini ve yapılan kulak ameliyatının başarılı bir şekilde sonuçlandığını, kulak ameliyatı sırasında herhangi bir komplikasyon olmadığını, ancak narkoz verilmesi sırasında ayağının çok sıkı bağlanması nedeni ile ameliyat sonrasında bacağını hissetmediğini ve ayağa kalkamadığını, ameliyat sırasında yardımcı personel olarak çalışan kişilerin kusurlu hareketleri nedeniyle ayağında ve diz kapağında sorunlar başladığını ve halen devam ettiğini, yaşadığı ve halen devam eden acılı tedavisinin telafisinin olmadığını ileri sürerek; 50.000,00 TL manevi 10.000,00 TL maddi tazminatın ameliyat tarihinden yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı, hastanın ameliyatı ve ameliyat sonrası gelişen bacak ağrılarının teşhis ve tedavisi için şirket hekimleri ve diğer sağlık çalışanları tarafından her türlü özen ve ihtimamın gösterildiğini, dava konusu olayda kurumun bir kusur ve sorumluluğu bulunmadığını savunarak davanın reddini dilemiştir.
@@ -170,11 +188,13 @@ Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz
 
 …
 
-Somut olayda alınan Adli Tıp raporunda ve bilirkişi heyet raporunda operasyon sırasında gerekli önlemler alınmış olmasına rağmen riskin tamamının ortadan kaldırılamayabileceği, bu durumun ameliyat sırasında her türlü özene rağmen oluşabilecek herhangi bir kusur ya da ihmale izafe edilemeyen komplikasyon olduğu bildirilmiştir. Mahkemece, 30.3.2010 tarihli celsede tanık olarak dinlenen ve davacının ameliyatı sırasında anestezi uzmanı olarak görevli bulunan Nurcan Öztürk Yumuk “Davacıya bu ameliyattan önce bu tür bir sonucun doğabileceğini yazılı ya da sözlü iletmemiş olabilirim sanırım iletmedim ancak bundan sonra tüm hastalara iletiyorum” şeklinde beyanda bulunmuştur. O halde mahkemece, bu konuda ispat külfetinin davalıda olduğu hususu dikkate alınarak ve adı geçen tanık beyanı da gözetilerek tedavi yöntemi konusunda aydınlatma külfetinin yerine getirilip getirilmediğinin değerlendirilmesi ve sonucuna göre karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm kurmuş olması usul ve yasaya aykırı olup, bozmayı gerektirir …
+Somut olayda alınan Adli Tıp raporunda ve bilirkişi heyet raporunda operasyon sırasında gerekli önlemler alınmış olmasına rağmen riskin tamamının ortadan kaldırılamayabileceği, bu durumun ameliyat sırasında her türlü özene rağmen oluşabilecek herhangi bir kusur ya da ihmale izafe edilemeyen komplikasyon olduğu bildirilmiştir. Mahkemece, 30.3.2010 tarihli celsede tanık olarak dinlenen ve davacının ameliyatı sırasında anestezi uzmanı olarak görevli bulunan ... “Davacıya bu ameliyattan önce bu tür bir sonucun doğabileceğini yazılı ya da sözlü iletmemiş olabilirim sanırım iletmedim ancak bundan sonra tüm hastalara iletiyorum” şeklinde beyanda bulunmuştur. O halde mahkemece, bu konuda ispat külfetinin davalıda olduğu hususu dikkate alınarak ve adı geçen tanık beyanı da gözetilerek tedavi yöntemi konusunda aydınlatma külfetinin yerine getirilip getirilmediğinin değerlendirilmesi ve sonucuna göre karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm kurmuş olması usul ve yasaya aykırı olup, bozmayı gerektirir …
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/9622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377555400)
 
 Davacı, SLE rahatsızlığı olduğu için çocuk sahibi olamadığını, çeşitli hastanelerde tedavi gördüğünü ancak kan değerleri düzelmediği için tüp bebek tedavisine başlanamayacağı, böyle bir süreç sonrası kalınan gebelik ve gerçekleşebilecek doğumun çocukta yada kendisinde ciddi rahatsızlıklara sebebiyet verebileceği, kan değerleri düzeltildikten sonra ancak tüp bebek sahibi olabileceğinin söylendiğini, ...'nde Kadın Hastalıkları uzmanı Opr.
 
@@ -193,6 +213,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2017/8617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369137700)
+
 Davacılar vekili, davacılardan ...'in davalıya ait hastanede epidural anestezi yöntemi ile doğum yaptırılırken felç olduğunu, belden aşağı bölümünün uyuştuğunu ve işlevini yitirdiğini, davalının özenli bir organizasyon gerçekleştiremediğini, meydana gelen “kauda equina” sendromu ile ilgili bilgi verilmediğini ileri sürerek, davacılar lehine maddi manevi tazminat isteminde bulunmuştur.
 
 Davalı, davanın reddini dilemiştir.
@@ -208,6 +230,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davalı yararın
 
 ## Yargıtay 13. HD 2017/3513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322196100)
+
 Davacı, dava dışı ... tarafından çocukları ... ameliyatı sonrasında gerekli özen ve dikkatin gösterilmemesi nedeniyle ... ölümüne sebep olunduğu iddiasıyla... 2. Asliye Hukuk Mahkemesi nezdinde açılan tazminat davasında 200.000TL manevi tazminattan sorumlu tutulduklarını, yapılan icra takibi üzerine icra dosyasına 378.410,00TL ödemede bulunduklarını ileri sürerek, davalı doktorun kusurundan kaynaklanan ölüm sebebiyle, kendilerinin ödemiş oldukları 378.410,00TL'nin ödeme tarihinden itibaren yasal faizi ile birlikte rücuan davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -220,6 +244,8 @@ Asliye Hukuk Mahkemesi'nin 2010/425E.-2012/418K. sayılı ilamdaki tespite dayan
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/14290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224610900)
 
 Davacılar, davacı küçük İsmail'in davalı hastanede sünnetinin yapıldığını, sünnet sonrası sağ ayağında uyuşma tespit edilmesi üzerine davalı hastaneye başvurduklarını, sonrasında çocuğu ... Üniversitesi hastanesine götürdüklerini, bu hastanenin yönlendirmesi ile davalı hastane yetkililerine hastaya yapılan işlemi sorduklarında ağrı kesici iğne uygulandığının söylendiğini, hatalı iğne uygulaması sonucu hastanın sakat kaldığını ileri sürerek; fazlaya ilişkin haklarını saklı tutarak 1.000 TL maluliyet sebebiyle ortaya çıkan işgöremezlik tazminatı ve 1.000 TL tedavi masrafına ilişkin maddi tazminat ile 100.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 

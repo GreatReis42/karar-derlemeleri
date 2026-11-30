@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/65 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131810300)
+
 Davacı vekili; müvekkili aleyhine davalı ... tarafından iki adet bonoya dayalı olarak icra takibi başlatıldığını, icra takibine konu bonoların müvekkili ile davalılardan ...'in birlikte dava dışı ...'in kullanmış olduğu üretici kredi sözleşmesine kefalet nedeniyle düzenlendiğini, dava dışı asıl borçlunun borcunu ödemediğini, bunun üzerine davalı ...'in borcu ödeyerek bonoları bir tutanakla dava dışı bankadan teslim aldığını, babası olan davalı takip alacaklısı ...’e ciro ettiğini, bonolarda müvekkili ile davalı ...'in hukuken aval veren durumunda olduklarını, bu nedenle müvekkilinin borcun 1/3 ünden sorumlu olduğunu ileri sürerek müvekkilinin icra takibine konu borcun 2/3 oranına isabet eden 3.455.000.000,00 TL’lik (3.455,00 TL) kısmından borçlu olmadığının tespitine ve davalılar aleyhine kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2021/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724670200)
+
 4\.
 
 …
@@ -56,6 +60,8 @@ Başka bir şekilde ifade etmek gerekirse, menfi tespit davası icra takibinden 
 Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. Davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukukî ilişkiyi (meselâ borcu) sadece inkâr etmekle yetinmekte, yani bu hukukî ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise, hukukî ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıya düşer (6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) m. 190; 4721 sayılı Türk Medeni Kanunu (TMK) m.6). Fakat, menfi tespit davasını açan davacı (borçlu), davalının (alacaklı) varlığını iddia ettiği hukukî ilişkinin hiç doğmadığını iddia etmeyip, bilakis bu ilişkinin doğduğunu bildirerek başka bir nedenle hukukî ilişkinin geçersiz olduğunu veya son bulduğunu ileri sürmekte ise bu iddiayı ispat yükü TMK’nın 6. maddesi gereğince davacı tarafa aittir. Örneğin; alacaklının dayandığı senedin karşılıksız olduğunu ispat yükü, davacıya (borçluya) düşer. Bunun gibi, davacı (borçlu), davalının (alacaklının) iddia ettiği alacağın ödeme, ibra ve takas gibi bir nedenle son bulduğunu ileri sürerse, bu iddiayı ispat yükü de davacı borçluya düşer (Kuru-El Kitabı, s.370 ilâ 372).
 
 ## Yargıtay HGK 2021/1017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707376100)
 
 Davalı vekili cevap dilekçesinde; dava konusu ipoteğin davalı ...’nun para ihtiyacı için tesis edilmediğini, davacı mirasçılarından ...’ün gelini olan dava dışı ...'e ait Türkcan Gıda firması ile davalı şirket arasındaki ticari ilişkiden kaynaklanan alacakların teminat altına alınması için ipoteğin tesis edildiğini, borcun ödenmemesi üzerine icra takibine girişildiğini, davacıların durumu bilmelerine rağmen kötü niyetle eldeki davayı açtıklarını, ipotek senedinde bahsi geçen malların dava dışı Türkcan Gıda firmasına verilen mallar olduğunu belirterek davanın reddini savunmuştur.
 
@@ -74,6 +80,8 @@ Ayrıca ipoteğin paraya çevrilmesi yolu ile ilamsız icra takibi ile ilgili "�
 Davacılar vekilinin temyiz itirazlarının kabulüyle, direnme kararının yukarıdaki değişik gerekçe ve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA oy çokluğuyla (III- B)
 
 ## Yargıtay HGK 2021/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660667500)
 
 Menfi tespit davasının istirdat davasına dönüşmesi üzerine, mahkemenin davanın kabulüne karar vermesi hâlinde, bu kararın icra takibinde ödenmiş olan paranın borçluya geri verilmesine ilişkin bölümü için, borçlunun ayrı bir ilamlı takip yapmasına olanak ve gerek yoktur. Borçlunun, m. 72/5, c.2 hükmüne göre icranın eski hâle getirilmesini istemesi gerekli ve yeterlidir. Bu hâlde de icranın eski hâle getirilebilmesi için istirdat davasının kabulü kararının kesinleşmesi gerekir (m. 72/5, c.2). Borçlu, İİK'nın 72. maddesinin 6. fıkrasına göre menfi tespit davasından dönüşen istirdat davasının kabulü kararının faiz, tazminat ve yargılama giderlerine ilişkin bölümü için ilâmlı icra yoluna başvurabilir; fakat, bunun için de, istirdat davasının kabulü kararının kesinleşmesi gerekir (Kuru, s. 390-391). Nitekim bu hususlar Hukuk Genel Kurulunun 11.02.2020 tarihli ve 2018/8-55 E., 2020/130 K. sayılı kararında da benimsenmiştir.
 
@@ -196,6 +204,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 10. HD 2025/13276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195087000)
+
 Davalı Kurum vekili, müvekkili Kurum tarafından yapılan işlemin usulüne uygun ve doğru bir işlem olduğunu bu sebeple iptal edilmesinin yasaya uygun olmayacağını dava, dilekçesini ve davacının taleplerini kabul etmediklerini, davanın reddi gerektiğini talep ve savunmuştur.
 
 …
@@ -208,6 +218,8 @@ Hukuk Dairesinin 2023/11448 Esas, 2024/585 Karar sayılı son bozma ilamında da
 Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/7407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198805100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı şirket ile davalı arasındaki genel kredi sözleşmesini müşterek borçlu müteselsil kefil olarak imzaladığını, daha sonra şirket ortaklığından ayrılıp davalıya bu tarihten sonra verilecek kredilerden dolayı sorumluluğunun bulunmadığına dair faks gönderdiğini, buna rağmen davalı bankanın davacı aleyhine genel haciz yoluyla takip başlattığını, davacının kefaletinin sona erdiğini ileri sürerek davacının borçlu olmadığının tespitini talep etmiştir.
 
@@ -229,6 +241,8 @@ V.SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair kara
 
 ## Yargıtay 11. HD 2025/7367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198571300)
+
 Davacı vekili dava dilekçesinde; dava dışı ...'ın müvekkilinin eşi olduğunu, davalı banka lehine kredi borçlusu dava dışı ...'in kredi borcunun teminatı olarak ...'ın maliki olduğu ... ili, ... ilçesi, ... Mah. 2 22...
 
 …
@@ -242,6 +256,8 @@ Dava, ipoteğin fekki davası olup, yargılamanın devamı esnasında dava konus
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/6698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200048400)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin davalı şirketin hissedarı olduklarını, davalı şirketin 29.08.2023 tarihinde olağan genel kurul toplantısında sermaye artırım kararı ve değişen esas sözleşmenin sermaye başlıklı maddesi gereğince; sermaye artırımına, artılan sermayenin nakden taahhüt edilen kısmının 1/4'ünü, sermayeyi artıran genel kurulun tescili öncesinde davalı şirkete ödeyerek iştirak etmiş olan müvekkillerin, artılan sermayenin nakden taahhüt edilen kısmının 3/4'ü yönünden esas sözleşmede yazılı olan 24 aylık vadenin hitamı öncesinde, davalı şirkete muaccel bir borçlarının bulunmadığı hususunun tespitine karar verilmesini talep etmiştir.
 

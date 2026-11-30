@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 49. HD 2024/1608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049500900)
+
 Maddesine göre tahliye emri gönderildiğini, davacı tarafın fuzuli işgalci olduğunu, davacının 31/12/2010 tarihinde tahliye ettiğine yönelik beyanlarının gerçek dışı olduğunu, deniz tahkimatının ihale öncesi var olduğunun taşınmazın kıymet takdiri raporundan anlaşılacağını, davacı tarafın tahkimatı kendisi tarafından yapıldığını iddia etmesinin kötü niyetli olduğunu, birleşen davanın reddine karar verilmesini savunmuştur. Mahkemece keşif yapıldığı, alınan bilirkişi rapor ve ek raporunda; 04/11/2014 tarihli bilirkişi raporuna göre; asıl kira alacağının 318.386,00 TL ve işlemiş faizin 311.670,92 TL olduğu, ecrimisil alacağının 252.763,00 TL, işlemiş faizinin 62.368,36 TL olarak hesaplandığı, 10/03/2016 tarihli bilirkişi raporuna göre; davacının asıl kira alacağının 239,312,00 TL ve işlemiş faizin 235.735,77 TL olduğu, ecrimisil alacağının 172.940,00 TL , işlemiş faizinin 311.670,92 TL olarak hesaplanmıştır. Davacı, davalı yana tahliye emrinin 17/10/2007 tarihinde tebliğ edildiği, Bakırköy 2. İcra Hukuk Mahkemesinin 2007/1507Esas 2008/340 Karar sayılı ilamı ile davalının tahliye emrine vaki itirazın kaldırılması talebinin reddine karar verilmiştir. Mahkemenin; Asıl davada;
 Davanın kısmen kabulü ile; davalının İstanbul ... İcra(Kapatılan Şişli ... İcra)Müdürlüğü'nün ... Esas sayılı takip dosyasına vaki itirazlarının kısmen iptali ile, takibin 239.312,00 TL kira alacağı ve 235.735,77 TL işlemiş faizi üzerinden ve ayrıca 172.940,00 TL ecrimisil alacağı ile bunun 41.781,91 TL işlemiş faiz miktarı üzerinden ve her iki asıl alacak miktarına takip tarihinden itibaren reeskont oranı üzerinden faiz yürütülmesi suretiyle devamına,1-a)Fazlaya ilişkin yerinde görülmeyen istemin reddine,1-b)Hükmolunan kira alacağı esas alınmak suretiyle hesap ve taktir olunan %40 oranında 190.018 TL icra inkar tazminatının davalıdan alınıp davacıya verilmesine, 1-c)-Ecrimisil talebine ilişkin icra inkar tazminatı talebinin şartları bulunmadığından reddine, 2-b) Birleşen davada; yerinde görülmeyen davanın reddine karar verilmiştir.Uyuşmazlık, İtirazın iptali ve Alacak ile takas ve mahsup istemine ilişkindir. Dava konusu taşınmazın dava dışı ... San. A.Ş. tarafından davalı ... San. Tic.
 
@@ -33,6 +35,8 @@ A.Ş.ye 15/03/2003 başlangıç tarihli 1 yıl süreli fabrika binası- imalat o
 H Ü K Ü M:Yukarıda açıklanan nedenlerle, Davacı- birleşen davada davalının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048065000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 08/12/2023 tarih 2023/891 Esas - 2023/1108 Karar sayılı kararında;
 " Söz konusu alacağın CMR Konvansiyonu'na (Emtiaların Karayolunda Uluslararası Nakliyatı İçin Mukavele Sözleşmesi) dayandığı, bu tür alacakların 1 (bir) yıllık zaman aşımına tabi olduğu, zaman aşımı süresinin sözleşmenin akdedildiği tarihten sonraki 3 (üç) aylık dönemin sonunda başladığı, taraflar arasındaki sözleşme tarihinin 03/08/2021 olduğu dikkate alındığında zaman aşımı süresinin 03/11/2021 tarihinde işlemeye başladığı ve 03/11/2022 tarihinde dolduğu, bu tarih öncesinde davacı tarafça takip başlatılmış ise de söz konusu takibin yabancı para cinsinden başlatılması nedeniyle geçerli bir takip olmadığı gerekçesiyle davacının davasının reddine karar verilmiş ve davacı tarafından daha sonra başlatılan takibin zaman aşımı geçtikten sonra başlatılmış olması, zaman aşımı süresi içerisinde başlatılan takibin geçerli bir takip olmaması nedeniyle zaman aşımının kesilmesinin söz konusu olmadığı kabul edilmiş ve davalı tarafça cevap dilekçesinde zaman aşımı definde bulunulduğunun tespiti karşısında davanın reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, davanın zamanaşımı nedeniyle reddine, karar verilmiş ve karara karşı davacı ve davalı vekili tarafından
@@ -70,6 +74,8 @@ Birleşen dosya yönünden davalının istinaf başvurusunun kabulüne yerel mah
 
 ## İstanbul BAM 14. HD 2024/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039660000)
+
 Bu nedenle ilk derece mahkemesinin bu konudaki gerekçesi Dairemiz çoğunluğunca benimsenmemiştir. Takip konusu alacakla ilgili olarak, sadece arabulucuya başvurulmuş olması tek başına İİK'nın 67. maddesinde öngörülen bir yıllık hak düşürücü sürenin başlaması sonucunu doğurmaz. Zira arabulucuya başvuran taraf, arabuluculuk faaliyetinden sonuç alınamaması hâlinde, mutlaka itirazın iptali davası açmak zorunda değildir; alacak davası da açabilir. Bu nedenle, icra dosyası bakımında bir "taraf takip işlemi" olan "tebliğ" işlemi gerçekleşmeden, salt arabulucuya başvurulmuş olmasının İİK'da düzenlenmiş olan bir süreyi başlatmayacağı açıktır. İİK'nın 67.maddesindeki açık düzenleme karşısında, TMK'nın 2. maddesinde düzenlenmiş olan dürüstlük kuralından hareketle aksi sonuca varmak da mümkün görülmemiştir. İİK'nın 67.maddesindeki hak düşürücü süreyi başlatmadan, alacaklının arabulucuya başvurmasını engelleyen bir yasal düzenleme bulunmamaktadır.
 Buna göre somut olayda davalı borçlu itirazının alacaklıya tebliğ edilmediği ilk derece mahkemesince kabul edildiği hâlde, daha önce arabulucuya başvurulduğu ve arabulucu tarafından son tutanağın düzenlendiği tarihte hak düşürücü sürenin başlayacağı gerekçesiyle davanın usulden reddine karar verilmesi usul ve yasaya aykırı bulunmuş, davacı vekilinin istinaf başvurusunun bu nedenle kabulü gerekmiştir.Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, ilk derece mahkemesince işin esasına girilip deliller toplanarak bir karar verilmesi gerekirken davanın hak düşürücü süre bakımından reddine karar verilmiş olması nedeniyle, işin esası incelenmeksizin, ilk derece mahkemesini istinafa konu kararının kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
 
@@ -80,6 +86,8 @@ Yani alacaklı, alacağı zamanaşımına uğramadığı sürece, genel mahkemel
 Açıklanan bu düzenlemeden de anlaşılacağı üzere, alacaklı tarafından itirazın iptali davasının, borçlunun icra dosyasına yaptığı itirazın tebliğ tarihinden itibaren bir yıl içinde açılması zorunludur. Nitekim Yargıtay Hukuk Genel Kurulunun 27.11.2013 tarihli ve 2013/11-360 E., 2013/1605 K. sayılı kararında da aynı ilke benimsenmiştir. İİK’nın 67. maddesinde gösterilmiş olan süre hak düşürücü süredir. Hak düşürücü süre hak sahibinin hakkın korunması için kanun veya sözleşme ile belirlenen süre içerisinde belirlenen eylem veya işlemleri yapmaması nedeniyle hakkın sona ermesi sonucunu doğuran süredir. Hak düşürücü sürelerin kanunla düzenlenmesi asıldır. Tarafların sözleşme ile hak düşürücü süreleri belirlemeleri, bu süreleri değiştirmeleri veya ortadan kaldırmaları mümkün değildir Hak düşürücü süreler hakkı tamamen sona erdiren, yok eden, düşüren sürelerdir.
 
 ## İstanbul BAM 43. HD 2024/945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054152200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Taraflar arasında CMR Konvansiyonu kapsamında emtianın Sakarya'dan Polonya'daki alıcısına teslimi konusunda taşıma sözleşmesi düzenlendiği, emtianın 01/03/2018 tarihinde Sakarya'da yükleneceğinin ve 07/03/2018 tarihinde ise Polonya'da teslim edileceğinin kararlaştırılmasına rağmen teslimin 21/03/2018 tarihinde gerçekleştiği, davacının Bakırköy ... İcra Müdürlüğünün ...
 
@@ -101,6 +109,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 12. HD 2024/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027240100)
+
 Dava, genel kredi sözleşmelerinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine vâki itirazın iptali istemine ilişkindir.
 
 …
@@ -118,6 +128,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2024/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026782600)
+
 …
 
 : İİK nın 67. maddesi uyarınca "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat etmek suretiyle itirazın iptalini dava edebilir.Alacaklı bir yıl içinde itirazın iptali davası açmazsa, yaptığı ilâmsız takip düşer, alacağı zamanaşımına uğramadığı sürece, genel mahkemelerde bir alacak (tahsil) davası açabilir. Ancak, alacaklının açacağı bu alacak (tahsil) davası sonucunda alacağı ilâm ile düşmüş olan icra takibine devam edilmesini isteyemez; ancak bu ilâma dayanarak ayrıca ilâmlı icra takibine girişebilir. İtirazın iptali davası bir yıl içinde açılmakla, derdest olan ve itiraz ile durmuş olan icra takibi iptal edilmiş olmaz; takip durmaya devam eder. Bu durumda, davayı kazanan alacaklı, “mahkemeden” alacağı ilâm ile, itiraz üzerine durmuş olan ilâmsız takibe devam edilmesini isteme, dolayısıyla da haciz olanağı elde eder.(İİK.
@@ -129,6 +141,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027280100)
 
 AŞ Şirketinden 01.10.2018 tanzim tarihli kira sözleşmesi ile kiralanmış olduğu, kira süresinin 4 yıl + 4 yıl olmak üzere toplam 8 yıl süreli belirlendiği, kira başlangıç tarihinin 01.11.2018 olarak tespit edildiği, aylık kira bedelinin ilk yıl için 79.500,00 TL olarak KDV dahil belirlendiği, taraflar arasındaki 23.02.2018 tarihli sözleşmeden yaklaşık 8-9 ay sonra kira sözleşmesinin gerçekleştirildiği, ancak simsarlık sözleşmenin bir yıl süreli olarak belirlenmiş olması nedeniyle sözleşme süresi içerisinde davacı emlak komisyoncusunun kendisinin devre dışı bırakılarak kira sözleşmesinin gerçekleştirilmiş olduğu iddiası ile yıllık kira bedelinin %12 tutarı oranında 77.000,00 TL asıl alacağın tahsili amacıyla davalı şirket hakkında İstanbul Anadolu ... İcra Müdürlüğünün ...
 Esas sayılı dosyasında 14.05.2019 tarihinde 23.02.2018 tarihli yer gösterme hammaliye sözleşmesi gereğince hak kazanılan emlak komisyon/tellaliye ücret alacağının tahsili amacıyla ilamsız icra takibi başlattığı, davalı borçlu şirket tarafından borca ve ferilerine itiraz edildiği, itiraz dilekçesinde sözleşmedeki imzanın müvekkili şirket yetkilisi tarafından imzalanmadığı hususuna yer verildiği, davacı şirket tarafından İİK 67 maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu itirazın iptali davasını açmış olduğu anlaşılmıştır. Mahkemece taraf delilleri dosyaya celp ve ibraz edildikten sonra, taraflarca gösterilen tanıklar dinlenilerek ,resen yapılan hesaplama neticesinde davanın kabulüne karar verilmiştir.

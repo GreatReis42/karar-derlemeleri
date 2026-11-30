@@ -29,6 +29,8 @@ Somut olayda, davacının alacağının tahsili için ... İcra Dairesinde takip
 
 ## Yargıtay 5. HD 2026/5277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205441400)
+
 Taraflar arasında imzalanan davacının dava dilekçesi ekinde yer alan 146500973 poliçe numaralı, 23.11.2021-23.11.2022 vadeli Nakliyat Emtia Sigorta Poliçesinde 4 üncü sayfa hükümlerine göre "İhtilaf halınde işbu abonman sözleşmesinin 12 inci maddesinde belirtildiği üzere İstanbul Mahkemeleri ve icra daireleri yetkili olacaktır " hükmü uyarınca, yetki konusunda özel hüküm bulunduğu anlaşılmakla, her iki davalı vekilinin süresinde yapmış olduğu yetki itirazlarının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) sözleşmeden doğan davalarda yetkiyi düzenleyen 10 uncu maddesinde "Sözleşmeden doğan davalar, sözleşmenin ifa edileceği yer mahkemesinde de açılabilir." şeklinde düzenlendiği, davaya dayanak teşkil eden taraflar arasında Abonelik Sözleşmesinin 9 uncu maddesinde "İşbu abonelik sözleşmesinin uygulanmasından doğan anlaşmazlıklarda, abonenin tüketici olması halinde abonenin ikametgahı mahkemeleri ve icra daireleri, bunun dışında kalan hallerde ise İstanbul Mahkemeleri ve İcra Dairelerinin yetkili olacağı" yönünde yanlar arasında sözleşme düzenlendiği anlaşılmakla bu davada İstanbul Ticaret Mahkemelerinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 5. HD 2026/4740 K.
@@ -199,7 +201,7 @@ Davacı vekili; müvekkilinin avukat olduğunu, davalıya vekaleten 8 farklı do
 
 …
 
-Davalı vekili; müvekkilinin davacıya hissedarı olduğu taşınmazda dava dışı ... Adil tarafından yapılan haksız işgalin son bulması için müdahalenini meni ve ecrimisil davası açması için vekalet verdiğini, ecrimisil bedeli üzerinden makul bir ücret ödeneceği konusunda anlaşıldığını, tereke dosyasının da müvekkilinin bilgisi dahilinde yürütüldüğünü, davacının diğer hukuki süreçler için müvekkilinden talimat almadığını bu konuda müvekkilinin kendisine yetki vermediğini, taşınmazın değerinin istinaf aşamasında 2.000.000,00 TL olarak belirlendiğini, müvekkilinin hissesinin 1/3 olduğunu, 40.000,00 TL vererek edimini fazlasıyla ifa ettiğini savunarak davanın reddini istemiştir.
+Davalı vekili; müvekkilinin davacıya hissedarı olduğu taşınmazda dava dışı ... tarafından yapılan haksız işgalin son bulması için müdahalenini meni ve ecrimisil davası açması için vekalet verdiğini, ecrimisil bedeli üzerinden makul bir ücret ödeneceği konusunda anlaşıldığını, tereke dosyasının da müvekkilinin bilgisi dahilinde yürütüldüğünü, davacının diğer hukuki süreçler için müvekkilinden talimat almadığını bu konuda müvekkilinin kendisine yetki vermediğini, taşınmazın değerinin istinaf aşamasında 2.000.000,00 TL olarak belirlendiğini, müvekkilinin hissesinin 1/3 olduğunu, 40.000,00 TL vererek edimini fazlasıyla ifa ettiğini savunarak davanın reddini istemiştir.
 
 …
 

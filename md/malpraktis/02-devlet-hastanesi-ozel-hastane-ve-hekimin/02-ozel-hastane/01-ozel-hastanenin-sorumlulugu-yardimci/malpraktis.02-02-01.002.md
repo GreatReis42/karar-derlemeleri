@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/2360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
+
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -45,6 +47,8 @@ Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı h
 
 ## Yargıtay 3. HD 2026/1288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216799300)
+
 Davacılar vekili; müvekkili ...'in 14.07.2016 tarihinde davalı hekimlerin görev yaptığı davalı hastanede doğum yaptığını, bebeklerinin sağ eli olmadan doğduğunu, gebelik dönemindeki tetkik, tedavi ve kontrollerinin tamamının davalı hastanede yapıldığını, gebelik boyunca anormal bir durumun gözlemlenmediğinin bildirildiğini, tüm gebelere uygulanan tarama testinin dâhi müvekkiline yapılmasının gerek görülmediğini, 2'li tarama ve 3'lü tarama yapılmadığını, organ anomalisi ultrasonu çekilmediğini, sağlıklı bir bebekleri olacağını düşünen müvekkillerinin doğumla birlikte bebeklerinin sağ elinin olmadığını gördüklerinde büyük bir şok ve üzüntü yaşadıklarını ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, her bir müvekkili için şimdilik 500,00 TL olmak üzere toplam 1.000,00 TL maddi ve her bir müvekkili için 40.000,00 TL olmak üzere toplam 80.000,00 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -61,6 +65,8 @@ Davacılar vekilinin vekalet ücretine yönelik temyiz itirazının kabulü ile 
 
 ## Yargıtay 3. HD 2026/1284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216786100)
+
 Davacı vekili; müvekkilinin 2014 yılı Kasım ayında davalı şirket hastanesinde davalı doktor tarafından burnundan sinüs ve polip ameliyatı yapıldığını, bu ameliyat nediyle müvekkilinin sağ gözünün şaşı olduğunu ve çift görme başladığını, müvekkilinin başvurduğu dava dışı hastanelerde yapılan muayeneler sonunda gözdeki şaşılığın sinüs ameliyatı sırasında göz kas ve damarlarına verilen zarar sonucu oluştuğunun tespit edildiğini, dava dışı hastanede ameliyat olmasına rağmen sorunun giderilemediğini, müvekkilinin bu durumla ilgili iki operasyon daha geçirmesi gerektiğini ve yapılacak bu ameliyatların %100 başarı garantisi olmadığının bildirildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00 TL maddi tazminatın ve 300.000,00 TL manevi tazminatın dava tarihinden işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş;12.03.2024 tarihli ıslah dilekçesi ile 1.000,00 TL olan maddi tazminat talebini 812.981,02 TL olarak ıslah etmiştir.
 
 …
@@ -76,6 +82,8 @@ Temyiz olunan kararda belirtilen gerekçeye ve özellikle alınan ATK raporları
 Temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının (7) numaralı maddesinin çıkartılarak yerine; "7-Reddedilen maddi tazminat yönünden; davalı ... ve davalı .... kendisini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 13/3 maddesi uyarınca reddedilen 34.356,58 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine," bendinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2026/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216414000)
 
 Davacı vekili; müvekkilinin 20.02.2015 tarihinde gece vakti davalı şirketin işlettiği ...Restaurant'ta iken masada bulunan bardaklardan birinin yere düşüp kırıldığını, zeminde cam kırıkları ile birlikte ıslanma meydana geldiğini, cam kırıklarının temizlendiğini, ancak kırılma nedeni ile dökülen sıvının silinmediğini, müvekkillinin bu hususta uyarılmadığını, müvekkilinin lavaboya gitmek için kalktığında ıslak yere basması sonucu kayarak sırt ve kalça üzerine düştüğünü, meydana gelen kaza nedeni ile ameliyat edildiğini, ameliyat sonrası taburcu edilmiş ise de kemik kırıklarının iyileşmediğini, bacağına protez takıldığını, davalı otelin müdürü ve otel işletmesinin ihmali ve tedbirsizliği nedeni ile müvekkilinin çok sayıda ameliyat geçirdiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL geçici, 100,00 TL sürekli iş göremezlik tazminatının, 15.606,36 TL tedavi giderlerinin, 50.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş; davacı vekili 04.11.2024 tarihli ıslah dilekçesiyle, toplam 2.576,91 TL geçici işgörmezlik tazminatı, 1.037.213,80 TL sürekli işgörmezlik
 tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
@@ -94,6 +102,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/1147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216328600)
+
 Davalılar vekili; hastanın bünyesel sebeplerinin ve ameliyat komplikasyonlarının beraber değerlendirilmesi gerektiğini, bünyesel sebeplerle hastanın istenmeyen netice ile bir tablo çizmesinin yapılan müdahelenin bir sonucu olmadığını, her tıbbi işlemin prosedürünün belirli komplikasyon risklerine sahip olduğunu, hastada ortaya çıkan durumun sadece bu tür operasyonlara mahsus ortaya çıkabilecek bir durum olmadığını, hastanenin bölgenin en iyi şartlarda hizmet yürüten hastanesi olup yapılan müdahele açısından her türlü teknik donanım ve cihaza sahip kendisini ispatlamış bir sağlık kuruluşu olduğunu, günümüz teknolojisi ile tüm tıbbi ve hukuki etik kurallar ve yasal çerçeve dahilinde öngörülebilecek tüm tedavi ve takip prosedürlerinin doğru olarak uygulandığını savunarak davanın reddini istemiştir.
 
 …
@@ -106,6 +116,8 @@ tarihinden itibaren ıslah edilen miktara faiz uygulanmasında isabetsizlik bulu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220301600)
 
 Davacılar vekili, müvekkilleri ... ile ... 'ın 15 yıldır evli olup, uzun yıllar çocuk sahibi olamadıklarını, evlenmelerinin üzerinden 14 yıl geçtikten sonra, 6.tüp bebek denemesi sonucunda müvekkillerinin bebeklerinin beklenenden erken dünyaya geldiğini, prematüre doğan ... bebeğin 2,5 ay boyunca yeni doğan yoğun bakımında kuvözde kaldığını, davalı hastanede geçirmiş olduğu bu süreçte, hastane ile davalı hekimin hatalı ve ihmali davranışları nedeniyle telafisi olmayacak surette zarara uğradığını, davalıların hatalı tıbbi uygulamaları ve ihmalleri neticesinde ... bebeğin gözlerinden birinin görme yetisini tamamen kaybettiğini, diğerinin ise çok az gördüğünü, bebeğin gözlerindeki rahatsızlık son evreye geldiğinde, davalı hastanenin gelinen aşama itibariyle herhangi bir müdahalede bulunamayacaklarını belirterek müvekkillerini başka şehirlere yönlendirildiklerini, müvekkillerinin bir çok hastaneye başvurduğunu, ancak hastalık ileri evrede olduğu için bir şey yapılamadığını ileri sürerek; bilirkişiler tarafından belirlenecek zarar miktarına ilişkin talep ve dava haklarının saklı kalınması kaydıyla şimdilik 1.000,00 TL maddi tazminat ile müvekkillerinin her biri için ayrı ayrı
 500.000,00'er TL olmak üzere toplam 1.500.000,00 TL manevi tazminatın 23.05.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 12.11.2021 tarihli dilekçe ile maddi tazminata ilişkin talebini 4.514.741,00 TL'ye yükselterek, alacağa dava tarihinden itibaren yasal faiz işletilmesini istemiştir.
@@ -125,6 +137,8 @@ Bölge Adliye Mahkemesi kararının II-2. maddesinde yer alan "dava tarihi olan 
 
 ## Yargıtay 3. HD 2026/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234176200)
+
 Davacılar vekili; davacılardan ...'nin ikiz bebeklerine hamile kaldığı tarihten itibaren davalı doktorun gözetimi altında olduğunu, en son kontrolde davalı doktorun doğumu sezeryan ile yapılması gerektiğini ve sezeryanı davalı şirketin tıp merkezinde yapacağını söylediğini, 10.10.2005 tarihinde davalı doktorun davacı ...'yi ameliyata aldığını, bir saat sonra ikiz çocuklarının olduğunu, ancak davacının dört saat ameliyatta kaldığını, ameliyathaneye bu sırada birçok doktorun girip çıktığını, hasta yakınlarının ...'nin durumunun kötüye gittiğini anlayınca ...
 
 …
@@ -142,6 +156,8 @@ etmesi, annelerinin bakım desteğinden mahrum kaldıkları gözönüne alınara
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195765100)
 
 İlk Derece Mahkemesince bozmaya uyularak verilen karar, davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 13.01.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -163,6 +179,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207728500)
+
 Davacılar vekili; 11.07.2012 tarihinde müvekkili ...'nin... Hastanesinde 30 haftalık erken doğumla ikiz bebek dünyaya getirdiğini, ikizlerinin isminin ... ve ...olduğunu, davalılardan doktor ... nezaretinde yeni doğan çocukların yoğun bakım servisine yatırıldıklarını, her gün durumlarının iyi olduğunun sağlıklarının iyiye gittiğinin bildirildiğini, 49 gün sonra 28.08.2012 tarihinde... Tıp Fakültesine sevkedildiklerini, muayenelerinde...'in gözlerinin durumunun ciddi olduğunun ve ... hastası olduğunun söylendiğini, ameliyat ve tedaviler yapılmasına rağmen İstanbul .....
 
 …
@@ -181,6 +199,8 @@ Dairenin 07.04.2025 tarihli ilamıyla; Mahkemece bozma ilamında belirtilen huku
 
 ## Yargıtay 3. HD 2025/6198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207223500)
+
 Davacı vekili; müvekkiline 25.11.2014 tarihinde davalı doktor tarafından kalp ameliyatı yapıldığını, ameliyattan sonra davacının vücudunun sağ tarafında kol ve bacak bölgesinde yanıklar oluştuğunu, yataklı servise çıkarıldıktan sonra yanık tedavisi yapıldığını ancak taburcu olduktan sonra davacının yanıkların durumu ve şişen bacağı nedeniyle dayanılmaz ağrılar yaşadığını, Antalya'da özel hastaneye giderek muayene olduğunu, kendisine acil ameliyata alınması gerektiği, yaraların iyileşmeyeceği ve kangrene dönüşebileceğinin belirtildiğini, ....
 
 …
@@ -196,6 +216,8 @@ O hâlde Mahkemece, davacının ameliyatı sonrası yoğun bakım ünitesine al�
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184236700)
 
 Davacılar vekili; 1984 doğumlu murisleri ... davalı şirkete ait Hastanede, davalı doktor tarafından 09.06.2004 tarihinde ameliyatla safra kesesinin alındığını, ameliyat sonrası iyileşemeyen ... rahatsızlığını dile getirmek üzere aynı Hastane ve doktora aralıklarla üç kez gitmesine karşın gerekli tıbbi müdahalenin yapılmadığını, ...
 
@@ -214,6 +236,8 @@ anlaşıldığından, bozmaya uyularak verilen kararda manevi tazminat talebinin
 Davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189132100)
 
 Birleşen 2020/214 E. sayılı davada davacı hasta vekili; asıl davaya ilişkin iddialarını tekrarlayarak davalı ... Hastanesinin doktor ile birlikte müştereken ve müteselsilen sorumlu olduğunu ileri sürerek fazlaya ilişkin haklar saklı kalmak üzere şimdilik 200,00 TL geçici iş göremezlik, 200,00 TL kalıcı iş göremezlik tazminatı, 100,00 TL bakıcı giderinin ve 100.000,00 TL manevi tazminatın ameliyat tarihi olan 29.08.2018 tarihinden itibaren işleyecek yasal faiziyle tahsilini istemiştir.
 

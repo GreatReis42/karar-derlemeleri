@@ -46,6 +46,8 @@ Bölge İdare Mahkemesi kararının özeti: Olayda, ödeme emrinin dayanağı ha
 
 ## Danıştay 13. D. 2024/1831 E., 2025/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161330100)
+
 Bakılan uyuşmazlıkta; davacı şirket tarafından, ilk olarak davalı idareye, dava konusu fazla ödeme tutarı olan 28.236.347,06-TL borçlu olmadığının tespiti için ...
 Asliye Ticaret Mahkemesinin ... esas sayılı dosyasında açılan menfi tespit davasında, anılan Mahkemenin ...tarih ve E:..., K:... sayılı kararı ile söz konusu uyuşmazlık bakımından idari yargının görevli olduğu gerekçesiyle dava şartı yokluğundan davanın reddine karar verilmesi üzerine açıldığı, söz konusu menfi tespit davasında, tarafların iddia ve savunmaları doğrultusunda, genel aydınlatma komisyon nihai raporu ile talep edilen miktarla ilgili alacak talebinin yerinde olup olmadığı ve şayet yerinde ise bu miktarın ne kadar olduğu hususlarının belirlenebilmesi için Mahkemesince bilirkişi incelemesi yaptırıldığı, söz konusu bilirkişi incelemesi neticesinde bilirkişi raporu hazırlandığı, bu rapora tarafların itirazı üzerine iki kez ek rapor alındığı ve daha sonra yeni bir bilirkişi heyetinden yeni rapor hazırlandığı görülmekle, 05/03/2020 tarihli ek rapor ile alınan son rapor olan 12/07/2021 tarihli bilirkişi raporunun uyuşmazlığın çözümünün teknik ve özel bilgiyi gerektirdiği hususları açıklığa kavuşturmaya yeterli olduğu anlaşıldığından yeniden bilirkişi incelemesi yaptırılarak rapor alınmasına gerek görülmediği;
 
@@ -54,6 +56,8 @@ Asliye Ticaret Mahkemesinin ... esas sayılı dosyasında açılan menfi tespit 
 Açıklanan nedenlerle, temyize konu kararın, ... tarih ve E.... sayılı işlemin 1.689.454,23-TL'lik kısmının iptaline …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2024/668 E., 2025/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183516300)
 
 Davacı şirket tarafından, haciz bildirisi üzerine verilen 12/12/2019 tarihli dilekçede, şirket yetkilisinin sağlık sorunları nedeniyle süresi içinde itirazda bulunulamadığı beyan edilmiştir. Bu husus, yargılama aşamasında da ileri sürüldüğünden sağlık mazeretine ilişkin iddianın değerlendirilmesi gerekli görülmüştür. Şirket yetkilisi ...'nun teşhis ve tedavi durumuna ilişkin sağlık raporu ve ilgili belgelerin ibraz edilmesi istenilmiştir.
 
@@ -67,6 +71,8 @@ Tüm bu hususlar dikkate alındığında, 27/11/2019 tarihinde tebliğ edilen ha
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2024/477 E., 2025/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163535200)
+
 Haciz bildirisi düzenlenerek tebliğ edilen kişinin Kanun'da öngörülen seçimlik haklarından hangisini kullandığına bağlı olarak açılacak dava türü ve kimin dava açacağı ayrı ayrı kurala bağlanmıştır. Haciz bildirisi düzenlenen kişinin Kanun'un 79. maddesinin üçüncü fıkrası uyarınca bildirimde bulunması halinde idarenin genel mahkemelerde dava açacağı; bildirimde bulunmaması halinde ise kendisinin dava açacağı düzenlenmek suretiyle idare ve haciz bildirisi tebliğ edilen kişi arasında bir denge sağlanmış, karşılıklı olarak iddialarını ileri sürmeleri için taraflar eşit silahlarla donatılmıştır. Ayrıca, düzenlemede, amme borçlusu ile haciz bildirisi tebliğ edilen kişi arasındaki özel hukuk ilişkisinden doğan borcun sona erip ermediği, böyle bir borcun gerçekte olup olmadığı hususunun çözümlenmesinde genel mahkemeler görevli kabul edilmiştir. Dolayısıyla, menfi tespit davasında adli yargı yeri tarafından tespit edilecek hususların, ödeme emrine karşı açılacak davada "borcum yoktur" ibaresinin olağan anlamı dışında yorumlanmak suretiyle vergi mahkemesince çözümlenmesi "kanuni hakim ilkesi"ne aykırı nitelik taşımaktadır.
 
 Öte yandan, idari yargıda tespit davası açılmasına hukuken imkan bulunmamaktadır. Vergi mahkemesi, yalnızca 6183 sayılı Kanun'un "Üçüncü şahıslardaki menkul malların, alacak ve hakların haczi" başlıklı 79. maddesinde hükme bağlanan şartların yerine getirilip getirilmediğini inceleyebilir. Ayrıca, öngörülen süre içinde itiraz edilip edilmediği, menfi tespit davası açılıp açılmadığı ve adli yargıda açılan tespit davası sonucunda verilen karara göre, davacının esas borçlu şirkete borcunun olup olmadığı veya ödemelerin haciz bildirisi öncesinde mi, yoksa sonrasında mı yapıldığı hususları da değerlendirilebilir.
@@ -79,6 +85,8 @@ Davacının temyiz dilekçesinde ileri sürülen iddialar, dayandığı hukuksal
 
 ## Danıştay 9. D. 2022/1868 E., 2023/4686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036266900)
+
 Bölge İdare Mahkemesi kararının özeti: Vergi Mahkemesi kararında, davacıya gönderilen … tarih ve … sayılı yazı ekinde yer alan haciz bildirisinde haciz konusu muhtelif borçların 627.721,24-TL, haczedilen mal, alacak ve hakların ise 127.000,00-TL olarak gözüktüğü, dosya kapsamında yer alan belgelerde de davacı şirketin ... İnşaat Nakl. Gıda San. Tic. Ltd. Şti.'ne olan borcunun 127.000,00-TL olduğu dikkate alındığında, dava konusu ödeme emrinin ... İnşaat Nakl. Gıda San. Tic. Ltd.
 Şti.'nin tüm borçlarını kapsayacak şekilde 627.721,24-TL olarak düzenlenmesinde hukuki güvenlik, vergide adalet ilkesi uyarınca hukuka uyarlık görülmediği gerekçesi ile davanın kabulüne, dava konusu ödeme emrinin iptaline karar verilmiş ise de, Mahkemece davacı tarafından menfi tespit davası açılıp açılmadığının araştırılmadığı; bu sebeple Dairelerince ara kararla, menfi tespit davası açılıp açılmadığının davacıdan sorulduğu, ancak davacı tarafından herhangi bir cevap verilmediğinden menfi tespit davasının açılmadığının anlaşıldığı, bu durumda, usulüne uygun tebliğ edilen haciz bildirisine yedi günlük sürede itiraz etmeyen ve haciz bildirisinin tebliğinden itibaren bir yıl içinde adli yargıda menfi tespit davası açmamış olan davacı şirketin, mal elinde ve borç zimmetinde sayılacağından ödeme emrinin 127.000,00-TL'lik kısmında hukuka aykırılık, kalan kısmında ise hukuka uyarlık bulunmadığı gerekçesiyle davalı istinaf başvurusunun kısmen reddine, kısmen kabulüne, Vergi Mahkemesi kararının kısmen kaldırılmasına, dava konusu ödeme emrinin 127.000,00-TL'lik kısmının reddine, Mahkeme kararının diğer kısmının ise aynı gerekçe ile onanmasına karar verilmiştir.
 
@@ -87,6 +95,8 @@ Bölge İdare Mahkemesi kararının özeti: Vergi Mahkemesi kararında, davacıy
 … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 9. D. 2022/3715 E., 2023/4675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036418500)
 
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; dava dışı …'nun 2019 yılı Bs formunda davacıya 10.135.055,00 TL mal ve hizmet tesliminde bulunduğunu bildirmesi üzerine anılan kişinin vergi borçları nedeniyle davacıya 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 79. maddesi kapsamında haciz bildirisi düzenlenerek 15/01/2020 tarihinde tebliğ edildiği, süresinde itiraz edilmediğinden bahisle davacı adına ödeme emri düzenlenerek 29/09/2020 tarihinde tebliğ edildiği, bu ödeme emrinin iptali istemiyle ...
 
@@ -101,19 +111,23 @@ gidildiği, davacının zimmetinde sayılarak takibe konu yapılabilecek borç m
 
 ## Danıştay 9. D. 2023/1527 E., 2023/4674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081835600)
+
 İlk Derece Mahkemesi kararının özeti: .... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dışı ...'nun borçları dolayısıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 79. maddesi kapsamında düzenlenen haciz bildirisinin 29/09/2020 tarihinde elektronik ortamda davacıya tebliğ edildiği ve bu haciz bildirisine yasal süresi içerisinde itiraz edilmemesi nedeniyle düzenlenen ... tarih ve ... sayılı ödeme emrinin iptali istemiyle açılan davada ...
 
 …
 
 Bölge İdare Mahkemesi kararının özeti:
-Davacı adına düzenlenen ödeme emrinin uyuşmazlık konusu olduğu davada, davacı tarafından yapılan temyiz başvurusu üzerine Danıştay Dokuzuncu Dairesinin 25/05/2022 tarih ve E:2022/1955 sayılı kararı ile "davacının borcu olduğuna ve borcun miktarına ilişkin somut bir tespitte bulunulmaksızın, sadece Bs formunda davacının ismi yer aldığından bahisle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 79. maddesinin uygulanması yoluna gidildiği, haciz bildirisine süresinde itiraz etmeyen, davacı tarafından da Erol Durdu'ya borçlu olunmadığının tespiti amacıyla, menfi tespit davası açıldığı ve derdest olan menfi tespit davasında halihazırda bir karar verilmediği için üçüncü şahıs olan davacı nezdindeki alacağın somut olarak ortaya konulamadığı uyuşmazlıkta, davacının zimmetinde sayılarak takibe konu yapılabilecek borç miktarının davalı idarece tespit edilmeksizin ödeme emri düzenlenmesinde hukuka uygunluk bulunmadığı" gerekçesiyle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 52. maddesi ile 27. maddesinde öngörülen koşulların gerçekleştiği anlaşıldığından yürütmenin durdurulması isteminin kabulüne karar verildiği görülmekte olup, açıkça hukuka aykırı olduğu anlaşılan ödeme
-emrine konu borcun terkini talebiyle yapılan başvurunun reddine dair işlemde ve aksi yönde verilen Mahkeme kararında hukuka uyarlık bulunmadığı gerekçesiyle, davacının istinaf başvurusunun kabulüne, Vergi Mahkemesi kararının kaldırılmasına, davanın kabulüne, dava konusu işlemin iptaline karar verilmiştir.
+Davacı adına düzenlenen ödeme emrinin uyuşmazlık konusu olduğu davada, davacı tarafından yapılan temyiz başvurusu üzerine Danıştay Dokuzuncu Dairesinin 25/05/2022 tarih ve E:2022/1955 sayılı kararı ile "davacının borcu olduğuna ve borcun miktarına ilişkin somut bir tespitte bulunulmaksızın, sadece Bs formunda davacının ismi yer aldığından bahisle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 79. maddesinin uygulanması yoluna gidildiği, haciz bildirisine süresinde itiraz etmeyen, davacı tarafından da ...'ya borçlu olunmadığının tespiti amacıyla, menfi tespit davası açıldığı ve derdest olan menfi tespit davasında halihazırda bir karar verilmediği için üçüncü şahıs olan davacı nezdindeki alacağın somut olarak ortaya konulamadığı uyuşmazlıkta, davacının zimmetinde sayılarak takibe konu yapılabilecek borç miktarının davalı idarece tespit edilmeksizin ödeme emri düzenlenmesinde hukuka uygunluk bulunmadığı" gerekçesiyle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 52. maddesi ile 27. maddesinde öngörülen koşulların gerçekleştiği anlaşıldığından yürütmenin durdurulması isteminin kabulüne karar verildiği görülmekte olup, açıkça hukuka aykırı olduğu anlaşılan ödeme emrine
+konu borcun terkini talebiyle yapılan başvurunun reddine dair işlemde ve aksi yönde verilen Mahkeme kararında hukuka uyarlık bulunmadığı gerekçesiyle, davacının istinaf başvurusunun kabulüne, Vergi Mahkemesi kararının kaldırılmasına, davanın kabulüne, dava konusu işlemin iptaline karar verilmiştir.
 
 …
 
 2.... Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2023/1974 E., 2023/2618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009852800)
 
 DÜŞÜNCESİ : İdare Mahkemesi kararının, davacının 6183 sayılı Kanun'un 79. maddesi uyarınca düzenlenen haciz bildirisine 7 günlük süre içinde itiraz etmediği, asıl borçlu şirkete karşı borcu bulunmadığını kanıtlayacak bir menfi tespit davası açtığına ilişkin de dosyaya herhangi bir bilgi ve belge sunmadığı, bu nedenle borç zimmetinde sayılarak davacı adına ödeme emri düzenlenmesinde hukuka aykırılık bulunmadığı gerekçesiyle onanması gerektiği düşünülmektedir.
 
@@ -123,6 +137,8 @@ Davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayı
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3743 E., 2023/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989922000)
+
 Öte yandan, adli yargıda açılan davanın bir yıllık istirdat davası süresinde açıldığı ve bu davada verilen görevsizlik kararının kesinleşmesi üzerine otuz günlük dava açma süresi içerisinde İdare Mahkemesinde dava açıldığı hususları ile hangi yargı yoluna başvurulacağı konusundaki karmaşıklık göz önünde bulundurulduğunda, 2577 sayılı Kanun'un 9. maddesinin 1. fıkrasının ikinci cümlesi olan "Görevsiz yargı merciine başvurma tarihi, Danıştaya, idare ve vergi mahkemelerine başvurma tarihi olarak kabul edilir." şeklindeki kuralın, işbu davada uygulanmasının aşırı katı ve şekilci bir yorum olacağı ve uyuşmazlığın kendine has özellikleri dikkate alındığında adil yargılanma hakkı ile mahkemeye erişim hakkının ihlali sonucunu doğurabileceği sonucuna varılmıştır.
 
 …
@@ -131,6 +147,8 @@ Davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayı
 
 ## Danıştay 3. D. 2021/338 E., 2023/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956854600)
+
 Vergi Mahkemesi kararının, dava konusu e- haczin, … tarih ve … ile … takip numaralı ödeme emirlerinden kaynaklanan kısmı yönünden davanın reddi ile … tarih ve … takip numaralı ödeme emrine isabet eden kısmının kaldırılmasına ilişkin hüküm fıkralarına yöneltilen istinaf başvuruları sözü edilen hüküm fıkralarının kaldırılmasını sağlayacak nitelikte görülmediği gerekçesiyle reddedilmiştir.
 
 …
@@ -138,6 +156,8 @@ Vergi Mahkemesi kararının, dava konusu e- haczin, … tarih ve … ile … tak
 Vergi Dava Dairesi kararının temyize konu hüküm fıkrasının ONANMASINA …
 
 ## Danıştay 9. D. 2021/4349 E., 2022/5671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879238700)
 
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davalı idareye borcu bulunan ...
 
@@ -151,6 +171,8 @@ Bölge İdare Mahkemesi kararının özeti: Davacı tarafından süresinde açı
 
 ## Danıştay 9. D. 2021/88 E., 2022/5669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879201100)
+
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin .. tarih ve E:..., K:...sayılı kararıyla; davalı idareye borcu bulunan ...
 
 …
@@ -162,6 +184,8 @@ Bölge İdare Mahkemesi kararının özeti: 6183 sayılı Amme Alacaklarının T
 2\. ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 9. D. 2019/6707 E., 2022/599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794069800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -175,6 +199,8 @@ Bölge İdare Mahkemesi kararının özeti: Harç tahsil müzekkeresinin dayana�
 
 ## Danıştay 3. D. 2018/6825 E., 2022/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750777800)
+
 Bölge İdare Mahkemesi kararının özeti: 6183 sayılı Kanun'un 79. maddesine göre vergi borçlusunun üçüncü kişiden olan alacağı nedeniyle vergi dairesince haciz bildiriminde bulunulduğunda, üçüncü kişinin kamu alacağının borçlusuna borcu olmadığı iddiasını haciz bildirisinin tebliğinden itibaren yedi gün içinde tahsil dairesine yazılı beyanla bildirmeye mecbur olduğu, böyle bir bildirim yapmadığı takdirde borcun zimmetinde sayılacağı, olayda, haciz bildirisi tebliğ edilen Adalar Belediye Başkanlığı'nın yedi gün içinde …
 
 …
@@ -187,6 +213,8 @@ Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 3. D. 2017/4515 E., 2021/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687502000)
+
 Bölge İdare Mahkemesi kararının özeti: Davacı şirket haciz bildirisinin tebliğinden itibaren 7 gün içinde itirazda bulunmamış ise de, menfi tespit davası açılması ve ödeme emrinin tebliğinden önce asıl borçlu şirkete borcun ödendiğine dair ödeme belgelerinin ibraz edilmesi karşısında 6183 sayılı Yasanın 79. maddesi uyarınca tanzim ve tebliğ olunan ödeme emrinde hukuka uyarlık bulunmadığı gerekçesiyle istinaf başvurusu kabul edilerek mahkeme kararı kaldırıldıktan sonra dava konusu ödeme emri iptal edilmiştir.
 
 …
@@ -194,6 +222,8 @@ Bölge İdare Mahkemesi kararının özeti: Davacı şirket haciz bildirisinin t
 … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2020/6289 E., 2021/612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673596200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, IPARD programı kapsamında davacı ile davalı idare arasındaki sözleşme uyarınca davacının, yatırımını sözleşme süresi boyunca korumak, tamamen gerçekleştirmek ve yatırımın uygulanmasıyla ilgili değişiklik söz konusu olduğunda bunu Kuruma bildirmekle yükümlü bulunduğu açık olup, yatırımın gerçekleştirileceği arazi ile ilgili olarak 2016 yılında açılan kamulaştırma davası ile kamulaştırma süreci başladığı halde davacının bu süreçten idareyi haberdar etmediği, böylelikle, sözleşme hükümlerine aykırı davrandığı sonucuna varıldığından, projenin büyüklüğü ve destek tutarı da dikkate alındığında, davalı idarenin hak ve menfaatlerini korumak amacıyla önleyici bir tedbir olarak ihtiyati haciz uygulamasının kanuni şartları oluştuğu anlaşılmakla dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -206,6 +236,8 @@ Asliye Hukuk Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile karar v
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2020/6027 E., 2021/611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673594900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -220,6 +252,8 @@ Asliye Hukuk Mahkemesince karar verildiği, söz konusu karar içeriğinde meyda
 
 ## Danıştay 4. D. 2016/17439 E., 2020/6163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656825000)
+
 İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; davacı tarafından her ne kadar haciz bildiriminin tebliğinden itibaren 7 gün içinde tahsil dairesine yazılı bildirimde bulunulmamış ise de, idarece davacının asıl amme borçlusu olan şirkete borcu olduğuna ve borcun miktarına ilişkin somut bir tespit yapılmadığı, anlaşıldığından davacı adına, borç zimmetinde sayılmak suretiyle 6183 sayılı Kanun'un 79. maddesine dayanılarak ödeme emri düzenlenmesinde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
 
 …
@@ -227,6 +261,8 @@ Asliye Hukuk Mahkemesince karar verildiği, söz konusu karar içeriğinde meyda
 … Radyo Televizyon Yayımcılık Anonim Şirketi'nin muhtelif vergi borçlarının tahsili amacıyla 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanun'un 79. maddesi uyarınca davacı adına düzenlenen … tarih ve …sayılı ödeme emrinin 130, 132, 134, 136, 143, 144, 149, 150, 151, 154, 158, 161, 163, 166, 171, 172, 173, 175, 184, 186, 187, 192, 194, 195, 196, 197, 199, 202, 205, 214, 215 takip numaralı kısımlarının iptali istemiyle açılan davanın kabulüne dair Vergi Mahkemesi kararı davalı idare tarafından temyiz edilmiştir.
 
 ## Danıştay 4. D. 2010/8630 E., 2013/4481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54770100)
 
 İstemin Özeti :Davacı şirket adına düzenlenen 14.12.2009 gün ve … sayılı ödeme emrinin iptali istemiyle dava açılmıştır. ... Vergi Mahkemesinin … günlü ve E:…, K:… sayılı kararıyla; davacı şirketin mal aldığı …'ın ödenmeyen vergi borçları nedeniyle adı geçenin davacı şirket nezdinde bulunan hak ve alacaklarının haczi için 6183 sayılı Kanun'un 79'uncu maddesi uyarınca davacı şirket adına 12.11.2009 tarih ve 52923 sayılı haciz bildirisinin düzenlenerek 25.11.2009 tarihinde tebliğ edildiği, 7 günlük süre içerisinde itiraz edilmediğinden dava konusu ödeme emrinin düzenlendiği, uyuşmazlıkta usulüne uygun olarak tebliğ edilen haciz bildirisine süresinde itiraz edilmediği ve Adli Yargı mahkemelerinde menfi tespit davası açılmadığı dikkate alındığında davacı adına düzenlenen ödeme emrinde hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir. Hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
@@ -238,6 +274,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulüyle, …. Vergi Mahkemesinin …
 
 ## Danıştay 3. D. 2008/5465 E., 2010/3134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18475000)
+
 İstemin Özeti : Davacının kanuni temsilcisi bulunduğu …. Gıda Tekel Maddeleri Tekstil Petrol Ürünleri İthalat İhracat Sanayi ve Ticaret Limited Şirketinden tahsil edilemeyen vergi borçlarının davacının malvarlığından tahsili amacıyla ortağı bulunduğu bir başka şirket olan … ve Dış Ticaret Limited Şirketi adına 6183 sayılı Kanunun 79'uncu maddesi uyarınca düzenlenen haciz bildirisine karşı açılan davayı;
 2577 sayılı Kanunun 2'nci maddesine göre idari yargıda iptal davası açılabilmesinin menfaat ihlali koşulunun gerçekleşmesine bağlı olduğu, iptali istenen işlemle, meşru, güncel ve doğrudan bir menfaati ihlal olmayan kişinin iptal davası açamayacağı, olayda, iptali istenen haciz bildirisi davacı adına düzenlenmeyip, davacının ortağı bulunduğu …. ve Dış Ticaret Limited Şirketi adına 6183 sayılı Kanunun 79'uncu maddesi uyarınca düzenlenen ve üçüncü kişilerde bulunan mal ve alacakların haczine yönelik bir işlem olduğu, 6183 sayılı Kanunun 79'uncu maddesine göre muhatap şirketin bu bildiriye karşı itiraz ve adli yargıda menfi tespit davası açma haklarının bulunduğu, davacının muhatap şirketin ortağı olması, muhatap şirket adına düzenlenen haciz bildirisine karşı davacıya dava açma hakkı vermediği, bu işlemin iptali isteminin haciz varakasına yönelmiş bir iptal istemi olarak değerlendirilmesinin de mümkün bulunmadığı, ayrı bir tüzel kişiliği bulunan şirket adına 6183 sayılı Kanunun 79'uncu maddesi uyarınca düzenlenen haciz bildirisinin iptalini istemesinde davacının menfaatinin bulunmadığı gerekçesiyle ehliyet yönünden reddeden …
 Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının; üçüncü kişi adına tesis edilen işlemden doğrudan kendisinin zarar gördüğü ve işlemin iptalinde menfaatinin bulunduğu ileri sürülerek bozulması istenmiştir.
@@ -248,6 +286,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulü ile … Vergi Mahkemesinin … 
 
 ## Danıştay 3. D. 2007/4962 E., 2009/3113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18419400)
+
 Düşüncesi : Davacı şirket adına ödeme emri düzenlenebilmesi için öncelikle asıl vergi borçlusunun davacı nezdinde doğmuş bir hak ve alacağının bulunması gerektiği halde davacı şirket nezdinde ödeme emrinin düzenlenmesini gerektirecek bir alacak ya da hak olduğu yolunda bir saptama bulunmadığı gibi asıl amme borçlusunun vergi borcu tutarında düzenlendiği anlaşılan ödeme emrine karşı davacının ileri sürdüğü "borcum yoktur" kapsamındaki iddialar değerlendirilmeksizin karar verildiği anlaşıldığından, haciz bildirisine süresinde itiraz etmeyen davacının borcu olmadığını ancak 6183 sayılı Yasanın 79'uncu maddesi gereğince menfi tespit davası açmak suretiyle ispatlayacağı yolundaki düzenlemenin, dava konusu uyuşmazlıkta vergi mahkemesinin alacak-borç ilişkisini saptamasına engel teşkil etmeyeceği gözardı edilerek verilen kararın bozulması gerektiği düşünülmektedir.
 
 …
@@ -255,6 +295,8 @@ Düşüncesi : Davacı şirket adına ödeme emri düzenlenebilmesi için öncel
 Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi Mahkemesi kararı, aynı gerekçe ve nedenlerle Dairemizce de uygun görülmüş olup, temyiz istemine ilişkin dilekçede ileri sürülen iddialar sözü geçen kararın bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına …
 
 ## Yargıtay HGK 2022/1757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847728200)
 
 Davacı vekili asıl dava dilekçesinde; müvekkili şirkete 2014/17273 numaralı takip dosyası üzerinden gönderilen ödeme emrinin 2012/8. ve 2013/12. aylara ilişkin idari para cezaları ve gecikme zammı olmak üzere toplam 12.597,68TL borçla ilgili olduğunu ancak idari para cezalarının yasal dayanağının bulunmadığını ileri sürerek ödeme emrinin iptalini talep etmiştir.
 
@@ -277,6 +319,8 @@ Mahkemesi'nde davanın açılmaması nedeniyle idari aşamada kesinleşen idari 
 Bir (1) numaralı uyuşmazlık yönünden davalı ... Kurum vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi uyarınca BOZULMASINA (III-B)
 
 ## Yargıtay HGK 2021/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734267600)
 
 Davacı vekili dava dilekçesinde; ...
 

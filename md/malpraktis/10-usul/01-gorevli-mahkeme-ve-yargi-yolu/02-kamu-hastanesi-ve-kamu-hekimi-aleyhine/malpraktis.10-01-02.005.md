@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/2771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155925900)
+
 Mahkemece bozmaya uyularak verilen karar, davacı vekili tarafından adli yardım talepli olarak duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 13.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -43,6 +45,8 @@ Temyiz olunan Mahkeme kararının HMK'nın Geçici 3. maddesi atfıyla 1086 say�
 
 ## Yargıtay 4. HD 2025/2673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151798700)
+
 Davalı ... vekili cevap dilekçesinde; davacıda gelişen komplikasyonda davalı doktorun kusurlu işlemi ve özensizliğinin bulunmadığını, davacının operasyon sonrası tek başına ayağa kalkmasını engelleyecek nitelikte denge problemi olduğu iddiasının gerçeği yansıtmadığını, talep edilen tazminat miktarının fahiş olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -54,6 +58,8 @@ Davalı ... vekili cevap dilekçesinde; davacıda gelişen komplikasyonda daval�
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı ... vekili ile davalı ... ile feri müdahil vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının 1 numaralı bendinin üçüncü paragrafında yer alan "işleyecek" ibaresinden sonra gelmek üzere "yasal faizi ile birlikte" ibaresinin eklenmesine ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 6. HD 2024/4448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122684900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 2016 yılında Gazi Üniversitesi Diş Hekimliği Fakültesinde diş hekimi olarak görev yapmakta olan davalı ... tarafından ağız ve diş sağlığı bölümünde implant ve buna bağlı tedaviler amacıyla tedavi edildiğini, müvekkiline yapılan implantların ömürlük olduğunun söylenmesine rağmen düşmeye başladığını, davalı doktorun hatalı işlem uyguladığını belirterek implant ve buna bağlı tedaviler ile porselenlerin düşmesinden kaynaklı olarak uğramış olduğu zararların tespiti ile uygulanacak implant ve buna bağlı tedaviler ile porselen dişlerin bedeli olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 12.000,00 TL maddi tazminat ile 8.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -68,6 +74,8 @@ Davalı ... vekili cevap dilekçesinde; müvekkilinin Gazi Üniversitesi Diş He
 Gerek adli yargı gerekse idari yargı uygulamalarında gerekse Uyuşmazlık Mahkemesi kararlarında sağlık kamu hizmetinin sunulduğu üniversite veya sağlık bakanlığına bağlı hastanelerde döner sermaye işletmesi kurulup kurulmadığına bağlı olarak bir ayrım yapılıp sağlık hizmetinin işleyişindeki kusura dayalı bazı davaların idari yargı yerine adli yargıda görülmesi gerekeceğine dair yerleşik bir yargısal uygulama ve yorum bulunmadığı gibi yukarıda açıklanan nedenlerle mevcut düzenlemeler aksine bir yorum ve uygulamayı da gerektirmemektedir.
 
 ## Yargıtay 5. HD 2024/1382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025090600)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu Ankara ili, Yenimahalle İlçesi, ... Mahallesi 44801 ada 35 parsel sayılı taşınmazda müvekkilinin paydaş olduğunu, taşınmazın bulunduğu alanın nazım imar planı ile ağaçlandırma alanı olarak ayrıldığını, bu hususun tapuda tescil edildiğini, davalı idarece dava konusu taşınmaza fiilen de el atıldığını ileri sürerek davacının payının bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyl
 
 ## Yargıtay 3. HD 2024/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011180500)
+
 Davacı vekili, davalı doktor ...'in 11.08.2009 tarihinde tüm karşı gelmelerine rağmen iki gözüne birden katarakt ameliyatı yaptığını ve ameliyat sırasında steril olmayan cihazların kullanılması sonucu gözlerinde oluşan komplikasyon sebebiyle her iki gözünü kaybettiğini, davalı doktor ...'in kendisinin hatalı olduğunu kabul ettiğini ve bir kısım hastane masraflarını karşıladığını ancak daha fazlasını karşılayamayacağını, kendisinin sigortalı olduğunu, sigortasına başvurmaları halinde tazminat ve masrafların sigorta tarafından karşılanacağını söylediğini ve bunun üzerine davalı ... şirketine müracaat ettiklerini, ancak sigorta şirketince önce doktor aleyhine dava açılması gerektiği, mahkemece tazminata hükmedilmesi halinde sigortanın bu tazminatı poliçe kapsamında ödeyeceğinin bildirildiğini ileri sürerek, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla, şimdilik 10.000,00 TL maddi tazminatın ameliyat tarihinden ödeme tarihine kadar işleyecek en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 200.000,00 TL manevi tazminatın olay tarihinden itibaren en yüksek faiziyle birlikte davalılardan sigorta şirketi bakımından poliçe limiti ile sınırlı
 olmak üzere müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiş, 06.04.2018 tarihli ıslah dilekçesi ile de toplam 337,086,64 TL maddi tazminat ile 200.000,00 TL manevi tazminatın dava tarihi olan 23.07.2010 tarihinden tahsil tarihine kadar işleyecek en yüksek banka reeskont faizi ile birlikte davalılardan (davalı ... şirketinin poliçe miktarı kadar sorumlu tutularak) tahsilini istemiştir.
 
@@ -96,6 +106,8 @@ olmak üzere müştereken ve müteselsilen tahsiline karar verilmesini talep ve 
 Yargıtay (Kapatılan) 13. Hukuk Dairesinin 19.06.2014 tarihli ve 2014/2829 E., 2014/19675 K. sayılı ilamında; Özel Tıp Merkezinde tedavi ve ameliyat yapılması konusunda vekalet hükümlerine dayalı özel hukuk sözleşmesinin taraflar arasında gerçekleştiği, 818 sayılı Borçlar Yasasının vekalet akdine dair hükümlerin uygulanmasının söz konusu olup bu haliyle davada, adli mahkemelerin görevli olduğu, Özel hastaneler ve muayenehanelerle ilgili davaların adli yargıda görülmekte olup, gerek Daire gerekse Yargıtay HGK.nun uygulamasının da bu yönde olduğu, doktorun özel hastanede yapmış olduğu müdahale nedeniyle az yukarıda açıklanan hususlar doğrultusunda, mahkemece, işin esası incelenerek sonuca uygun bir karar verilmesi gerektiği gerekçesiyle bozulmuştur.
 
 ## Yargıtay 4. HD 2023/11009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114359800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 30.09.2009 tarihinde Tatvan Devlet Hastanesinde göz doktoru olarak görev yapan davalı tarafından katarakt ameliyatının yapıldığını, ameliyat esnasında retinaya zarar verilmesi nedeniyle görme işlevini tamamen kaybettiğini, kornea nakli yapılması gerektiğini, davalının kusurlu davranışı nedeniyle zarar gördüğünü beyan ederek fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL maddi tazminat, 100.000,00 TL manevi tazminatın davalıdan tahsilini talep etmiştir.
 
@@ -112,6 +124,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile T�
 Davacı vekili tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/9690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025459200)
 
 Davacılar dava dilekçesinde; davacılardan Deniz'in annesi, Embiye'nin kızı ...'ın rahatsızlığı nedeniyle Çekirge Devlet Hastanesine başvurduğunu, davalıların Çekirge Devlet Hastanesinde görevli doktorlar olduğunu, davalı doktorların hastaya kanser teşhisi koyduklarını, davalı doktorların yanlış teşhis ve tedavileri sonucu hastaya kanser tedavisi uygulandığını ve hastanın ameliyat edildiğini, hastanın 19.06.2004 tarihinde vefat ettiğini, müteveffanın ölümünde davalı doktorların kusurlu olduklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik davacıların her biri için 10.000,00’er TL destekten yoksun kalma tazminatı ve 490.000,00’er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmişlerdir.
 
@@ -131,6 +145,8 @@ Davacıların yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve
 
 ## Yargıtay 4. HD 2022/10791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868639600)
+
 Hükmüne uyulan Yargıtay (kapatılan) 13.
 Hukuk Dairesi bozma ilamında özetle; davacının, ...’na bağlı Çerkezköy Devlet Hastanesi ile bu hastanede Devlet Memurları Kanununa tabi olarak çalışan doktor ...'u da zarardan sorumlu tutarak eldeki davayı açtığına, bu davalıların sorumluluğuna dayanak yapılan olguların, kamu hizmetiyle ilgili ve hizmet kusuruna ilişkin olduğuna, idarenin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince idareye karşı idari yargı yerinde tam yargı davası açılması gerektiğine, 6100 sayılı HMK'nın 114. maddesinde de yargı yolu dava şartları arasında sayılmış olup dava şartlarının mevcudiyetinin mahkemece yargılamanın her aşamasında kendiliğinden gözetilmesi gerektiğine ve Anayasa’nın 129/5 maddesi uyarınca davalı doktorun kamu görevlisi olup; doğrudan kendisine karşı dava açılmasının mümkün olmadığı hususu da gözetilerek, bu davalılar yönünden tefrik kararı verilmesi ve davaya yalnızca davalı Çorlu Şifa Hastanesi Özel Sağlık Hizmetleri A.Ş. yönünden devam edilmesi ve yalnızca bu davalı yönünden inceleme yapılarak hüküm kurulması gerekirken, tüm davalılar yönünden davanın esasına girilerek davanın reddine karar
 verilmesinin usul ve yasaya aykırı olduğuna değinilmiştir.
@@ -140,6 +156,8 @@ verilmesinin usul ve yasaya aykırı olduğuna değinilmiştir.
 Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 80 …
 
 ## Yargıtay 4. HD 2022/10741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877109000)
 
 Davacı vekili,kardeşi...'in 15.08.2019 tarihinde mide bulantısı ve kusma şikayeti ile Elazığ Fethi Sekin Şehir Hastanesine gittiğini, doktorun serum uygulamak suretiyle kardeşini sakinleştirdiğini, kardeşinin iyileştiği düşüncesiyle evine gittiğini ancak üç-dört saat sonra tekrar fenalaşarak aynı gün aynı hastaneye gittiğini ve 16.08.2019 tarihinde vefat ettiğini, kardeşinin yanlış teşhisten dolayı vefat ettiğini, kardeşinin ilk muayenesini yapan davalı doktor ... başta olmak üzere Elazığ Valiliğince haklarında inceleme yapılan davalı doktorların yargılanmasının yapılarak kardeşinin ölümü nedeniyle uğradığı manevi zarara karşılık manevi tazminatın davalı doktorlardan tahsiline karar verilmesini talep etmiştir.
 
@@ -153,6 +171,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici n
 
 ## Yargıtay 11. HD 2022/609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755529800)
+
 Davacı vekili, davalı sigortacı nezdinde Mesleki Sorumluluk Sigorta Poliçesi bulunan Rentıp Hastanesi-Rentıp Medikal Ürünler ve Özel Sağlık Hiz. San. ve Tic.
 
 …
@@ -161,13 +181,15 @@ Davalı vekili, kusurun sigortalı hastane personelinden kaynaklandığını, ma
 
 …
 
-Dava, davalı şirket nezdinde mesleki sorumluluk sigorta poliçesi ile sigortalı Rentıp Hastane'sinde doğum yapan davacının, hastanenin kusuru ile vücudunda meydana gelen 3. derece yanık nedeni ile maddi ve manevi zararın tazmini istemine ilişkindir. Uyuşmazlık Hakem Heyetince verilen karara davacı vekilinin itirazı üzerine İtiraz Hakem Heyetince ilk hakem heyeti kararının infazını temin amacıyla kararın düzeltilmesine, başvuru konusu ihtilafın adli yargıya intikal ettirilmiş olması sebebiyle reddine karar verilmiştir. Oysa Bursa 4. Tüketici Mahkemesi 2015/690 Esas sayılı dosyası ile görülmekte olan davada davalılar Rentıp Hastanesi ve doktor Murat Eldemir olup adli yargıda aynı konuda davalı ... Şirketine karşı açılan bir dava bulunmamaktadır. Bu nedenlerle İtiraz Hakem Heyetince İlk Derece Mahkemesinde dava olduğundan bahisle başvurunun reddine karar verilmesi doğru olmamış, kararın davacı yararına bozulmasını gerektirmiştir.
+Dava, davalı şirket nezdinde mesleki sorumluluk sigorta poliçesi ile sigortalı Rentıp Hastane'sinde doğum yapan davacının, hastanenin kusuru ile vücudunda meydana gelen 3. derece yanık nedeni ile maddi ve manevi zararın tazmini istemine ilişkindir. Uyuşmazlık Hakem Heyetince verilen karara davacı vekilinin itirazı üzerine İtiraz Hakem Heyetince ilk hakem heyeti kararının infazını temin amacıyla kararın düzeltilmesine, başvuru konusu ihtilafın adli yargıya intikal ettirilmiş olması sebebiyle reddine karar verilmiştir. Oysa Bursa 4. Tüketici Mahkemesi 2015/690 Esas sayılı dosyası ile görülmekte olan davada davalılar Rentıp Hastanesi ve doktor ... olup adli yargıda aynı konuda davalı ... Şirketine karşı açılan bir dava bulunmamaktadır. Bu nedenlerle İtiraz Hakem Heyetince İlk Derece Mahkemesinde dava olduğundan bahisle başvurunun reddine karar verilmesi doğru olmamış, kararın davacı yararına bozulmasını gerektirmiştir.
 
 …
 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/6716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713150700)
 
 Hükmüne uyulan Dairemizin 30/09/2019 tarihli bozma ilamında; “Davaya konu edilen olayda; İstinye Devlet Hastanesinde doktor olarak görev yapan davalının, görevi sırasında ve görevinden dolayı davacıyı zarara uğrattığı ileri sürülmüştür. Davalı doktor kamu görevlisi olup, Anayasa’nın 129/5 ve Devlet Memurları Kanunu'nun 13/1. maddesi uyarınca doğrudan kendisine karşı dava açılması mümkün değildir. Davanın idari yargı yerinde ve idareye karşı açılması gerekir. Şu durumda davanın husumet yokluğu nedeniyle reddine karar verilmesi gerekirken, işin esasına girilerek karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.” gerekçesiyle hükmün bozulmasına karar verilmiştir.
 
@@ -176,6 +198,8 @@ Hükmüne uyulan Dairemizin 30/09/2019 tarihli bozma ilamında; “Davaya konu e
 Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 4. HD 2021/3853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686860800)
 
 Davacı vekili; davacıların desteği ...'nın 18/07/2007 ilaç içmek suretiyle intihara teşebbüs ettiğini, hastanedeki bir takım ihmaller zinciri neticesinde hayatını kaybettiğini, hastanın direnç göstermesi sebep gösterilmek suretiyle hiçbir tedavi uygulanmadığını, Mut Asliye Ceza Mahkemesi’nin 2012/738 esas 2014/769 karar sayılı dosyası ile davalı sanığın 9 ay hapis cezası ile cezalandırılmasına dair verilen kararın kesinleştiğini, müteveffanın ölümüne davalının ihmalinin neden olduğunu belirterek; fazlaya ilişkin haklar saklı kalmak kaydıyla, davacılar ... ve ... için 1.000,00’er TL maddi tazminatın davacılar ... ve ... için 60.000,00’er TL davacılar ... ve ... için 20.000,00’er TL manevi tazminatın olay tarihi olan 18/07/2007 tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -198,6 +222,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 4. HD 2021/3793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697735900)
+
 …
 
 vakıf hastanelerinin devlet hastanelerinden farklı tutulmasının hukuken olanaksız olduğu, İdarenin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı idari yargı yerinde tam yargı davası açılması gerektiği, diğer davalı doktorun da kamu tüzel kişiliğinde çalışan sıfatının bulunduğu gerekçesiyle, davalılar vekillerinin istinaf başvurularının kabulü ile HMK 353-1-b-2 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına ve yeniden esas hakkında hüküm kurulmak suretiyle davalı hastane yönünden yargı yolu caiz olmadığından davanın usulden reddine, diğer davalı doktor yönünden davanın husumet yokluğundan reddine karar verilmiş; hükmün temyiz edilmesi üzerine de Dairemizce bölge adliye mahkemesi kararı yukarıda özetlenen gerekçeyle bozulmuştur.
@@ -207,6 +233,8 @@ vakıf hastanelerinin devlet hastanelerinden farklı tutulmasının hukuken olan
 SONUÇ : Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının HMK 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2020/4031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617220400)
 
 Dava, davalı hekimin kamu hastanesinde görev yapmakta iken hizmet kusuru nedeniyle oluşan manevi zararların giderilmesi istemine ilişkindir.
 
@@ -223,6 +251,8 @@ Mahkemece; ...1. Asliye Hukuk Mahkemesinin 2007/211 esas ve 2013/319 karar sayı
 Davaya konu edilen olayda; hekim olan ve kamu görevlisi sıfatını taşıyan davalı ...’ün eylemi nedeniyle tazminat isteminde bulunulmuştur. Yukarıda açıklanan ilkeler ışığında, davanın idari yargı yerinde ve idareye karşı açılması gerekir. Davalıya husumet yöneltilemez. Davanın pasif husumet yokluğu nedeniyle reddi gerekir. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre, davacının diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 18/11/2020 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2019/11933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556366000)
 
 Davacı, 9.5.2014 tarihinde bel ve bacak ağrıları şikayeti ile gittiği davalı ...’na bağlı ... ... Şehir Hastanesi Beyin Cerrahi servisinde görevli doktor tarafından yapılan muayene sonucu "Bel Fıtığı ve Bel Kayması" teşhisi konulduğunu ve aynı tarihte Beyin Cerrahisi servisine yatırıldığını, 12.5.2014 tarihinde ameliyat edildiğini, 29.5.2014 tarihinde ise 6 aylık ... raporu verilerek 6 ay fizik tedavi görme gerektiğinin söylendiğini, düzenli olarak fizik tedaviye gitmesine rağmen durumunda iyileşme olmadığı gibi durumunun daha da kötüleştiğini, yaşamını fiziki destekle sürdürmek zorunda kaldığını, 100.000,00 TL manevi tazminat ile fazlası saklı, 20.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiştir.
 

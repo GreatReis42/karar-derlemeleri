@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/5338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175417900)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/5 hükmü uyarınca geçerli bir anlaşma belgesi olup olmadığına ve iptalinin gerekip gerekmediğine ilişkindir.
 
 Somut uyuşmazlıkta; davacı dava dilekçesinde, davalı işyerinde çalıştığı süre içerisinde davalı işverenin baskısı ile istifaya zorlandığını, akabinde yine zorlama ile arabuluculuk toplantısı yapıldığını, arabuluculuk sürecinin tarafsız, bağımsız olarak ve kanun ile yönetmeliğe uygun olarak yürütülmediğini, iradesini açıkça bozan sebepler ve işverenin aşırı yararlanma durumu bulunduğunu ileri sürerek ihtiyari arabuluculuk faaliyeti sonrası düzenlenen anlaşma tutanağının iptal edilmesini talep etmiştir.
@@ -36,13 +38,19 @@ Tüm dosya kapsamı dikkate alındığında; dinlenen taraf tanık beyanları da
 
 ## Yargıtay 9. HD 2025/5167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174393700)
+
 Somut uyuşmazlıkta, 05.07.2019 tarihinde iş sözleşmesi feshedilen davacı, 05.07.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile tazminat ve işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 05.07.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiş, Bölge Adliye Mahkemesince de davacının istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/5099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170148400)
+
 Uyuşmazlık, 11.08.2022 tarihli ihtiyari arabuluculuk tutanağının 6325 sayılı Kanun'un 18/5 hükmüne uygun bir anlaşma belgesi olup olmadığı ve iptalinin gerekip gerekmediği noktasındadır.
 
 ## Yargıtay 9. HD 2025/4991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174033300)
 
 Uyuşmazlık, dava konusu ihtiyari arabuluculuk anlaşma belgesinin iptalinin gerekip gerekmediği ve vekâlet ücreti noktalarında toplanmaktadır.
 
@@ -54,9 +62,13 @@ Uyuşmazlık, dava konusu ihtiyari arabuluculuk anlaşma belgesinin geçerli olu
 
 ## Yargıtay 9. HD 2025/4921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175779700)
+
 Somut uyuşmazlıkta; iş sözleşmesi feshedilen davacı, 25.12.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince, ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiş, Bölge Adliye Mahkemesince de tarafların istinaf başvurularının esastan reddine karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/4852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175650200)
 
 Uyuşmazlık, işçilik alacaklarının tahsili için açılan alacak davası ile ihtiyari arabuluculuk anlaşma belgesinin iptali davasının birlikte görülüp görülemeyeceği noktasında toplanmaktadır.
 
@@ -72,9 +84,13 @@ Hâl böyle olunca Mahkemece, birleştirilen Ankara 13. İş Mahkemesinin 05.03.
 
 ## Yargıtay 9. HD 2025/4730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173862200)
+
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelenir. Mahkemece alacak davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 
 ## Yargıtay 9. HD 2025/4292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171934500)
 
 Ülkemizde hukuk uyuşmazlıklarında alternatif bir uyuşmazlık çözüm yöntemi olarak arabuluculuk, ilk defa 07.06.2012 tarihli ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu (6325 sayılı Kanun) ile kabul edilmiştir. Daha sonra başta 12.10.2017 tarihli ve 7036 sayılı İş Mahkemeleri Kanunu (7036 sayılı Kanun) olmak üzere bazı kanunlarla arabuluculuk, dava şartı hâline getirilmiştir.
 
@@ -120,15 +136,21 @@ Yukarıdaki açıklamalar ışığında somut olay değerlendirildiğinde; davac
 
 ## Yargıtay 9. HD 2025/4205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170341400)
+
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelenir. Mahkemece işe iade davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin bir hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden işe iade davası mahiyeti itibarıyla kesin kabul edilir.
 
 Somut uyuşmazlıkta, davacı işçi ihtiyari arabuluculuk tutanağının geçersizliğini de ileri sürerek feshin geçersizliğini ve işe iadesini talep etmiş; Bölge Adliye Mahkemesince ihtiyari arabuluculuk anlaşma belgesinin geçersiz olduğu sonucuna varılarak davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/4056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168999900)
+
 Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin iptalinin gerekip gerekmediğine ilişkindir.
 
 ## Yargıtay 9. HD 2025/4035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168577300)
 
 Dairemiz uygulamasına göre arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelenebileceğinden kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 

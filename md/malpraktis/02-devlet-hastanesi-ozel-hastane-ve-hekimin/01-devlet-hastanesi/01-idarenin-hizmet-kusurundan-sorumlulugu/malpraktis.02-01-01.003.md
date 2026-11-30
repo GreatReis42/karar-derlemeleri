@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2022/1680 E., 2025/4813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191074800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyada bulunan bilgi ve belgeler ile Adli Tıp Kurulu raporu bir bütün olarak incelenip değerlendirildiğinde, doğum eyleminde ve sonrasında küçüğün tedavisi ile ilgilenen sağlık personelinin uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallara uygun olduğu, sağlık hizmetini sağlık personeli aracılığıyla yürüten idarenin hizmet işleyişinde hatasının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2022/1638 E., 2025/4812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207575300)
+
 Uyuşmazlıkta, ... İdare Mahkemesince davalı idarenin hizmet kusuru bulunup bulunmadığı hususunun tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 8. İhtisas Kurulu tarafından hazırlanan ... tarih ve ... karar sayılı raporda özetle; "... kişinin ölümünün genel beden travmasına bağlı humerus, radius ve patella kırıkları ve gelişen komplikasyonları sonucu meydana gelmiş olduğu ... kişinin Okmeydanı Eğitim ve Araştırma Hastanesine müracatı sonrasında muayenelerinin yapıldığı, gerekli tetkiklerin istendiği, kişide oluşan travmatik kırıklar tespit edilerek alınan ameliyat kararının uygun olduğu, ameliyat öncesi tetkikler tamamlanarak kişinin uygun teknikle ameliyat edildiği ve multitravmalı olduğu dikkate alınarak postoperatif ilk takibinin yoğun bakım şartlarında yapılmasının uygun olduğu, durumunun stabil olması üzerine çıkarıldığı serviste nefes darlığı şikayeti üzerine kan gazı ve anestezi konsültasyonlarının istenmesinin uygun olduğu, yapılan işlemlerin tıp kurallarına uygun olduğu ..." yönünde görüş belirtilmiştir.
 
 …
@@ -44,6 +48,8 @@ Uyuşmazlıkta, ... İdare Mahkemesince davalı idarenin hizmet kusuru bulunup b
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda yer verilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2022/4096 E., 2025/4802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190796200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumu raporunda, 18/12/2017 tarihinde ...
 
@@ -59,6 +65,8 @@ Bölge Eğitim ve Araştırma Hastanesinde apandisit tanısıyla yapılan hatal�
 
 ## Danıştay 10. D. 2022/3068 E., 2025/4789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190868500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -72,6 +80,8 @@ gibi işletilmediği konusunda davacıda şüphe, endişe ve üzüntüye yol aç
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat istemi yönünden ONANMASINA …
 
 ## Danıştay 10. D. 2022/3801 E., 2025/4763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190877000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -87,6 +97,8 @@ spontan solunumu olmayan 3300 gr ağırlığında erkek bebek doğurtulduğu, do
 
 ## Danıştay 10. D. 2022/3889 E., 2025/4757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203872000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacıya 05/05/2011 tarihinde gerçekleştirilen ameliyatta kullanılan malzemelerin FDA ve CE belgelerine sahip olduğunun anlaşıldığı, bu durumda, dava dosyasındaki bilgi ve belgeler ile Adli Tıp Kurumu raporu birlikte değerlendirildiğinde; davacının servikal vertebra kırığına yönelik (boyun kısmına denk gelen omur kırığı) ...
 
 …
@@ -101,6 +113,8 @@ bakımından istenmeyen olumsuz sonucun yaşanmasında, tıbbi malzeme standard�
 
 ## Danıştay 10. D. 2022/3830 E., 2025/4751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190814100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -114,6 +128,8 @@ Devlet Hastanesinde tedavi görmekte iken 06/01/2019 tarihinde vefat etmesinde d
 
 ## Danıştay 10. D. 2022/1062 E., 2025/4696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190814200)
+
 Dava konusu istem: Davacılar tarafından, yakınları ...'un 08/07/2019 tarihinde T.F. isimli şahıs tarafından darp edilerek ağır şekilde yaralanmasının ardından 21/90/2019 tarihinde vefat etmesinde, tutuklanmadan önce gerekli tetkik ve muayenenin yapılmaması ve tutuklanmasının ardından gerekli tedavinin yaptırılmaması nedeniyle davalı idarelerin ağır hizmet kusuru bulunduğundan bahisle toplam 340.000,00 TL manevi tazminatın davalı idarelere başvuru tarihinden itibaren işleyecek faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -121,6 +137,8 @@ Dava konusu istem: Davacılar tarafından, yakınları ...'un 08/07/2019 tarihin
 Davanın süre aşımı nedeniyle reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/2780 E., 2025/4632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194888200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -136,6 +154,8 @@ giderilebilir nitelikte lezyonlar bulunduğunun Şemdinli Devlet Hastanesinin ay
 
 ## Danıştay 10. D. 2022/4746 E., 2025/4608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194888500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ...
 
 …
@@ -149,6 +169,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 12. D. 2024/3431 E., 2025/4557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203902800)
+
 Öte yandan, dosyanın incelenmesinden, 30/03/2022 tarihinde "apandisit" ameliyatı olan davacının, 31/03/2022 tarihinde hastaneden çıkış yaptığı ve bu tarihten sonra Kilis Devlet Hastanesince "karın ağrısı diğer ve tanımlanmamış" tanısıyla 01/04/2022 - 30/04/2022 tarihleri arasında olmak üzere (30 gün) iş göremezlik raporu verildiği anlaşılmakla; davacının almış olduğu 30 günlük raporun ameliyat sonrası tedavi sürecinden sayılması gerektiği ve 3269 sayılı Uzman Erbaş Kanunu'nun 10. maddesinde, uzman erbaşların hava değişimi ve istirahat süresinin toplamı, tedavi süresi hariç olmak üzere istirahat ve hava değişiminin başladığı tarihten geriye doğru son bir yıl içerisinde üç ayı geçemeyeceği şeklinde beliritlen "üç aylık süreye" dahil edilemeyeceği sonucuna ulaşıldığından, dava konusu işlemde bu yönüyle de hukuka uygunluk bulunmamaktadır.
 
 …
@@ -157,17 +179,21 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline …
 
 ## Danıştay 10. D. 2022/5447 E., 2025/4536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194888600)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
 
-Dava dosyanın incelenmesinden; Adana Şehir Hastanesi Çocuk Nöroloji bölümünde epilepsi tanısıyla takipli olan davacılar yakını bebeğin, pediatrik muayenesinde kardiak üfürüm duyulması üzerine Pediatrik Kardiyoloji bölümüne yönlendirildiği, bebeğin 02/01/2019 tarihinde Adana Şehir Hastanesi Çocuk Kardiyolojisi Polikliniği'nde muayene edildiği, yapılan EKO tetkikinde primer pulmoner hipertansiyon, ASD (sağ sol şant), 1 derece mitral yetmezlik, total anormal pulmoner venöz dönüş ön tanılarıyla ileri tetkikler için 02/01/2019 tarihinde Çukurova Üniversitesi Hastanesi Çocuk Kardiyolojisi Kliniği'ne sevk edildiği, ailenin bu hastanede başvurduğu sekreterlik tarafından hastaya 04/03/2019 tarihine randevu verildiği, ancak randevu tarihinden önce bebeğin 25/01/2019 tarihinde, Adli Tıp Kurumu raporuna göre, tanısı konulamamış kompleks (sağdan sola şantlı ASD ve primer pulmoner hipertansiyona neden olan) konjentinal kalp hastalığı sonucu vefat etmesi üzerine, davacılar tarafından, yakınları Ritec Hudeyir'in vefat etmesinde davalı idarelerin hizmet kusurunun bulunduğu ileri sürülerek bakılan davanın açıldığı anlaşılmaktadır.
+Dava dosyanın incelenmesinden; Adana Şehir Hastanesi Çocuk Nöroloji bölümünde epilepsi tanısıyla takipli olan davacılar yakını bebeğin, pediatrik muayenesinde kardiak üfürüm duyulması üzerine Pediatrik Kardiyoloji bölümüne yönlendirildiği, bebeğin 02/01/2019 tarihinde Adana Şehir Hastanesi Çocuk Kardiyolojisi Polikliniği'nde muayene edildiği, yapılan EKO tetkikinde primer pulmoner hipertansiyon, ASD (sağ sol şant), 1 derece mitral yetmezlik, total anormal pulmoner venöz dönüş ön tanılarıyla ileri tetkikler için 02/01/2019 tarihinde Çukurova Üniversitesi Hastanesi Çocuk Kardiyolojisi Kliniği'ne sevk edildiği, ailenin bu hastanede başvurduğu sekreterlik tarafından hastaya 04/03/2019 tarihine randevu verildiği, ancak randevu tarihinden önce bebeğin 25/01/2019 tarihinde, Adli Tıp Kurumu raporuna göre, tanısı konulamamış kompleks (sağdan sola şantlı ASD ve primer pulmoner hipertansiyona neden olan) konjentinal kalp hastalığı sonucu vefat etmesi üzerine, davacılar tarafından, yakınları ...'in vefat etmesinde davalı idarelerin hizmet kusurunun bulunduğu ileri sürülerek bakılan davanın açıldığı anlaşılmaktadır.
 
 …
 
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/2587 E., 2025/4535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194887900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; uygulanan teşhis ve tedavinin tıp bilimine uygun olduğu ve sağlık çalışanlarına herhangi bir kusur atfedilemeyeceğinin Adli Tıp Kurumu Başkanlığı 7.
 
@@ -182,6 +208,8 @@ muayenesi istendiği, 17/01/2019 tarihli muayenesinde USG’de FKA +, asi normal
 
 ## Danıştay 10. D. 2025/1314 E., 2025/4493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191782800)
+
 27/05/2014 tarihinde saat 22:50 sıralarında Kartal İlçe Emniyet Müdürlüğü Önleyici Hizmet Büro Amirliği'ne bağlı polis ekibinin, İstanbul ili, Kartal ilçesi, ... Mahallesi, ... Sokak, ...
 Parkında meydana gelen "Meskun Mahalde Silahla Ateş Etme" anonsu üzerine olay yerine gittiği, söz konusu park içinde ve civarında herhangi bir silah sesi duyulmadığı, bu sırada polis memurlarının park içinde bulunan yaşları 15-18 civarında olduğu düşünülen 8 erkek şahsı görerek kimlik kontrollerini yaptıkları sırada ...'ın polislere yaklaştığı, kimlik kontrolü yapılan şahıslara müdahale etmeye çalıştığı, bu sırada polis memuru ...'nın ...'a müdahale etmesi üzerine, ...'ın belinden silahını çıkardığı, polis memurlarının da silahlarını çekerek ...'a "dur, polis, bırak silahını" diye bağırarak uyarıda bulundukları, ancak ...'ın bu uyarılara rağmen polis memuru ...'ya yaklaşarak kafasına ve boyun bölgesine silahın kabza kısmı ile vurduktan sonra bir adım geri çekilerek silahını doldurduğu, bu sırada sürgüden bir adet dolu fişeğin yere düştüğü, polis memurları ... ve ...'ın da silahlarını doldurarak ateşe hazır hale getirdikleri, bu sırada ...'ın polis memuru ...'ya doğru sağ elindeki tabancayı doğrulttuğu ve tekrar hamle yaparak polis memurunun tabancasını elinden almaya çalıştığı, yaşanan arbedede polis memuru ...'nın silahının ateş aldığı ve ...'ın yere düştüğü, boyun kısmından
 yaralandığının görülerek hastaneye götürüldüğü, akabinde olayla ilgili adli işlemlerin başlatıldığı, bu kapsamda alınan Kartal Adli Tıp Şube Müdürlüğü'nün ... tarih ve ... sayılı raporunda, "yaralanmanın kişinin yaşamını tehlikeye sokan bir durum olduğu, basit bir tıbbi müdahale ile giderilebilecek nitelikte olmadığı ve vücuttaki kemik kırıklarının hayat fonksiyonlarını ağır 5. derecede etkileyecek nitelikte olduğu" tespitlerine yer verildiği, daha sonra Ümraniye Eğitim ve Araştırma Hastanesince tanzim edilen ... tarih ve ... sayılı Sağlık Kurulu Engelli Raporunda müteveffa ...'la ilgili "Spinal Kord Yaralanması Sekeli ve Mesanenin Nöromusküler Fonksiyon Bozukluğu" tanısı konularak özür oranının %98 olduğu ve sürekli nitelikte olduğunun belirtildiği, bu olay sonrası ...'ın polis memurunun kendisini yaralaması nedeniyle maddi ve manevi zararlarının karşılanması istemiyle 28/05/2015 tarihinde davalı idareye başvuruda bulunduğu, bu başvurunun davalı idarenin... tarih ve ... sayılı işlemi ile reddi üzerine, müteveffa ...'ın uğramış olduğu maddi ve manevi zararlara karşılık 500.000,00 TL maddi ve 500.000,00 TL manevi tazminatın yasal faizi ile birlikte ödenmesi istemiyle bakılan dava
@@ -193,6 +221,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu ... İdare Mah
 
 ## Danıştay 10. D. 2022/1967 E., 2025/4278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191791200)
+
 Dosyanın incelenmesinden, davacılar yakını ...'nın 14/08/2017 tarihinde Çanakkale Devlet Hastanesinde Laparoskopik Sleeve Gastrektomi (morbid obezite ameliyatı) geçirdiği, ameliyattan 2 ay sonra kusma şikayetleri başlayan hastada herhangi bir tıkanıklık, yada komplikasyon bulunmadığından bahisle taburcu edildiği,19/10/2017 tarihinde göğüs ağrısı şikayetiyle gittiği hastanede EKG bulguları normal olarak değerlendirilerek taburcu edildiği, 27/10/2017 tarihinde bacaklarda güç kaybı nedeniyle gittiği hastanede beyin tomografisi ve diffüzyon MR çekilerek nörolojiye sevk edildiği, oradan da ileri tetkik ve tedavi için sevkinin istenildiği, 28/10/2017 tarihinde Bursa Yüksek İhtisas Eğitim ve Araştırma Hastanesine sevk edilen hastanın solunum yetersizliği üzerine entübe edildiği, genel durumu kötü olan hastanın 04/11/2017 tarihinde vefat ettiği, davacılar tarafından 05/11/2018 tarihinde maddi ve manevi zararların ödenmesi istemiyle idareye yapılan başvurunun reddedilmesi üzerine ...'nın gerçekleştirilen mide küçültme ameliyatı sonrasında vefat etmesinde davalı idarenin hizmet kusurunun bulunduğundan bahisle uğranıldığı iddia edilen zararlara karşılık ... için 5.000,00 TL maddi ve 5.000,00
 TL manevi, ... için 5.000,00 TL maddi ve 5.000,00 TL manevi, ... için 5.000,00 TL maddi ve 5.000,00 TL manevi tazminatın ölüm tarihi olan 04/11/2017 tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -202,6 +232,8 @@ TL manevi, ... için 5.000,00 TL maddi ve 5.000,00 TL manevi, ... için 5.000,00
 
 ## Danıştay 10. D. 2025/3995 E., 2025/4277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191802200)
+
 Dosyanın incelenmesinden, davacılar tarafından, müşterek çocukları ...'ya 07/05/2021 tarihinde İstanbul Heybeliada Aile Sağlığı Merkezinde uygulanan BCG, Pnömokok ve Karma aşılarının koldan yapılması gerekirken hatalı şekilde bacağa ve kas dokusuna enjekte edildiği, ayrıca BCG aşı dozunun normalden fazla enjekte edilmesi nedeniyle küçükte lezyon oluştuğundan bahisle Acıbadem Dr Şinasi Can Hastanesinde anestezi altında ameliyat olmak durumunda kaldığı ve bacağında kalıcı boşluk/ iz kaldığı belirtilerek, davalı idareye bağlı aile sağlığı merkezinde hatalı uygulanan enjeksiyon nedeniyle küçüğün bedensel zarara uğramasında hizmet kusuru bulunduğundan bahisle maddi ve manevi tazminat ödenmesi istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
 …
@@ -209,6 +241,8 @@ Dosyanın incelenmesinden, davacılar tarafından, müşterek çocukları ...'ya
 Bu nedenle, davalı idarenin temyiz isteminin reddedilerek temyize konu Bölge İdare Mahkemesi kararının onanmasına karar verilmesi gerektiği oyuyla Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2022/1719 E., 2025/4237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191142400)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; dava dosyasında yer alan bilgi ve belgeler ile Adli Tıp Kurumu 7.
 
@@ -223,6 +257,8 @@ idarenin dosya içerisindeki mevcut belgelere göre görünür bir hatasının s
 Temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin... tarih ve E:..., K:... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/1816 E., 2025/4235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190671200)
 
 Uyuşmazlıkta, rahatsızlığı nedeniyle davacıya yönelik tıbbi uygulamalarda davalı idarenin hizmet kusuru bulunup bulunmadığı hususunun tespiti amacıyla ... İdare Mahkemesince bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulu tarafından hazırlanan ... tarih ve ... sayılı raporda özetle;
 "... kişiye İzmit Seka Devlet Hastanesinde 12/05/2016 tarihinde çekilen torakolomber vertebra BT tetkikinin Kurulumuzca yapılan incelenmesinde elde edilen bulgulara göre; kişinin 01/06/2016 tarihinde sırtta kamburluk şikayetiyle başvurduğu İzmit Seka Devlet Hastanesinde kifoz tanısıyla 08/06/2016 tarihinde nöromonitörizasyon eşliğinde yapılan T4-L4 vertebralar arasında posterior enstrümentasyon uygulanması + T12 vertebraya posterior kolon osteotomisi ameliyatının endikasyon ve tekniğinin tıbben uygun olduğu, ameliyat sonrası gelişen parapleji tablosunun ameliyatın her türlü dikkat ve özene rağmen ortaya çıkabilen komplikasyonu olarak nitelendirildiği, parapleji tespit edildikten sonra Prednol tedavisi verildiği ve fizik tedaviye yönlendirildiği birlikte değerlendirildiğinde, komplikasyon yönetiminin tıbben uygun olduğu, ancak tüm tedavilere rağmen parapleji tablosunda düzelme olmayabileceğinin tıbben bilindiği, tüm bu nedenlerle, ortopedi uzmanı Dr. R.M.'nin uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, sağlık hizmetinin yürütülmesinde idarenin organizasyon hatasının tespit edilmediği ..." yönünde görüş belirtilmiştir.

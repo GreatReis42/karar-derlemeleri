@@ -68,6 +68,8 @@ Yakuplu şubesinden icra dosya borçlarına mahsuben haricen ödendiği, davacı
 
 ## İstanbul BAM 12. HD 2025/1855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183917900)
+
 İLK DERECE MAHKEME KARARI : İstanbul 21. Asliye Hukuk Mahkemesi'nin 16/06/2016 Tarih ve 2014/378 E. 2016/231 K. sayılı görevsizlik kararı üzerinemahkemece; davanın niteliği ve talebin ileri sürülüş şekli bakımından icra takip dosyası kapsamında alacaklı olduğunu ispat yükünün davalıda olduğu, bu kapsamda ispat yükü kendisinde olan davalıya davacı ile akdedilen sözleşmeleri sunmak üzere kesin süreler verildiği ve dava dışı temlik eden...i Bankası'na da sözleşmeleri göndermek üzere müzekkereler yazıldığı, davalı-temlik alan yanca sözleşmeler sunulmadığı gibi, dava dışı temlik eden-bankaya yazılan müzekkerelere de olumsuz cevap verildiği, bilirkişi raporuna göre İstanbul 6. İcra Dairesi'nin... Esas sayılı (Eski Esas no: ... Esas) dosyasından takip tarihi olan 06.08.2007 tarihi itibarıyla 1.012,31-TL alacak talep edebileceği, ancak davalının icra takibinde 60.481,28 TL'lik talepte bulunduğu, bu haliyle yapılan değerlendirmede davacının (60.481,28-TL - 1.012,31-TL=) 59..468,97 TL yönünden dava açmakta haklı ve hukuki yararının bulunduğu gerekçesiyle davanın kısmen kabulü ile davacının davalıya İstanbul 6.
 İcra Dairesi'nin... sayılı dosyasından 59.468,97 TL yönünden borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine, kötü niyet tazminatı isteminin reddine karar verilmiştir.
 
@@ -76,6 +78,8 @@ Yakuplu şubesinden icra dosya borçlarına mahsuben haricen ödendiği, davacı
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158558400)
 
 Davalı vekili cevap dilekçesi ile; davacı ile yapılan canlı hayvan alım satımına ilişkin müvekkili şirketin davacı şirkete karşı herhangi bir borcunun bulunmadığını, davacı şirket tarafından gönderilen canlı hayvanlara ilişkin alım bedelinin şirkete ödenmiş olduğunu, ödemelerin müvekkili şirketin ... Bankası ...
 
@@ -157,9 +161,13 @@ Somut olayda, davacının davalı hakkında Konya .. İcra Müdürlüğünün ..
 
 ## İzmir BAM 17. HD 2023/2282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993608600)
+
 İhtiyati haciz isteyen vekilinin ileri sürdüğü vakıalar, dilekçesine eklediği deliller ve ihtiyati haciz istemi dilekçesindeki ifadeleri değerlendirildiğinde; söz konusu talebin, İcra ve İflâs Kanunu'nun ihtiyati haczi düzenleyen İİK’nın 257’nci maddesine ilişkin olduğu anlaşılmaktadır. Bu hükümde ihtiyati haciz talebine ilişkin iki hukukî sebep yer almaktadır. Birincisi, vadesi gelmiş (muaccel) bir para borcunun ödenmemesi hâlinde uygulanması gereken İİK’nın 257/I hükmüdür. İkincisi ise vadesi gelmemiş (müeccel) bir alacak için öngörülen İİK’nın 257/II’deki kuraldır. Bu iki kuralın yanı sıra ispat yüküne ilişkin İİK’nın 258’inci maddesi de somut olay açısından önemlidir.
 
 ## İstanbul BAM 12. HD 2023/1802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960947500)
 
 GEREKÇE:
 Talep ihtiyati haciz kararına itiraza ilişkindir.Alacaklı karşı yan tarafından İstanbul Anadolu 3.ATM'nin, istinaf incelemesinden geçen 27/12/2022 tarihli 2022/1158 D.İş ve 2022/1111 Karar sayılı kararında ihtiyati haciz talebine dayanak olarak taraflar arasında düzenlenen 01/02/2018 tarihli "protokol" başlıklı belge ile 01/02/2018 düzenleme tarihli, 28/02/2019 vadeli ve 250.000- Euro bedelli bono sunulduğu ve ihtiyati haciz kararının dayanağını oluşturan bononun teminat amacıyla düzenlendiği ve hangi hukuki sebebin teminatı oluğunun senedin arkasına yazıldığı, teminat şartının geçerli olduğu hususları belirlendikten sonra ihtiyati haciz isteminin teminat koşulunun gerçekleştiğini ispat etmesine bağlı olduğu, bu hususun yargılamayı gerektirdiği gerekçesi ile ihtiyati haciz talebinin reddine karar verilmiştir.Alacaklı karşı yan ikinci kez İstanbul Anadolu 8.Asliye Ticaret Mahkemesi'ne başvurduğu ve 23/03/2023 tarihli 2023/230 D.İş ve 2023/246 Karar sayılı kararı talebin aynı gerekçelerle red edildiği istinaf başvuru dilekçesine ekli karardan anlaşılmaktadır.Son olarak bu kez protokolü ibraz etmeden yeniden aynı mahkemeden ihtiyati haciz talebinde bulunulması üzerine itiraza ve
@@ -169,6 +177,8 @@ istinafa konu ihtiyati haciz kararı verilmiştir. İlk derece mahkemesince teor
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden karşı yan borçlu vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2023/338 D.iş - 2023/331 Karar sayılı 05/07/2023 tarihli itirazın reddine ilişkin ek kararın HMK 353(1)b-2 gereği KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2023/918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899782800)
 
 Davalı vekili istinaf dilekçesinde özetle; davacı şirketin hem müvekkili şirkete İzmir 15. İcra Dairesi 2016/6043 Esas sayılı dosyası ile hem de müvekkili şirket ortağı ve yetkili müdürü ...'ye İzmir 2.
 
@@ -182,6 +192,8 @@ Davalı vekili istinaf dilekçesinde özetle; davacı şirketin hem müvekkili �
 
 ## İstanbul BAM 12. HD 2023/263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879844600)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, davacının hesabından davalının hesabına toplam 500.000-USD havale yapıldığı, bu miktarda bir havalenin hiçbir ticari ilişki içerisinde bulunulmayan birinin hesabına gönderilmesinin hayatın olağan akışına aykırı olacağı, takibe dayanak dekontlarda yer alan "Borç/Kredi" ibaresinden takip konusu tutarın ödünç verildiği kanısına ulaşıldığı, bu durumda davacı tarafından havale yolu ile gönderilen tutarın davacı iddiasının aksine ödünç alınmadığının ispat yükünün davalıya ait olduğu, davalının takip konusu tutarı ödünç almadığı savunmasını HMK 200 md. uyarınca yazılı delil ile ispat edemediği, davalının açıkça yemin deliline de dayanmadığı, davacının iş bu davayı açmakta ve davalı hakkında icra takibi yapmakta haklı olduğu gerekçesiyle davanın kabulü ile; davalının İstanbul ... İcra Dairesi'nin ... esas sayılı takip dosyasına yaptığı itirazın iptali ile takibin devamına, hüküm altına alınan 500.000-USD asıl alacağın takip tarihi itibari ile karşılığı 1.086.300-TL'nin %20'si üzerinden hesaplanan 217.260-TL icra inkar tazminatının davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
 …
@@ -189,6 +201,8 @@ Davalı vekili istinaf dilekçesinde özetle; davacı şirketin hem müvekkili �
 HÜKÜM: Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 3. Asliye Ticaret Mahkemesi'nin 2017/398 Esas - 2019/1113 Karar sayılı 05/12/2019 tarihli kararının, HMK.'nun 353(1)-b-2 gereği KALDIRILMASINA;"Davanın kabulü ile; davalının İstanbul ... İcra Dairesi'nin ... Esas sayılı takip dosyasına yaptığı itirazın iptali ile takibin 500.000-USD üzerinden bu miktara takip tarihinden itibaren 3095 sayılı kanunun 4.a maddesi uyarınca Devlet bankalarınca 1 yıllık vadeli USD mevduata uygulanan en yüksek oranda faiz işletilerek devamına …
 
 ## Kayseri BAM 6. HD 2022/2067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819714300)
 
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Borçlularından ...’ın müvekkiline borcu bulunduğunu, bu nedenle ... alacaklısının kendisi olduğunu, borçluları ... ve ... olan bir senedi ciro etmeden daha doğrusu ciro etmeye fırsat dahi bulamadan müvekkiline verdiğini, senet ... tarafından bakma bahanesi ile müvekkilimden alınıp yırtıldığını, müvekkile söz konusu senedin ciro edilmesinin engellendiğini, olay tarihi olan 17/07/2019 günü ..., ... ve ...; müvekkilinin o dönemde yanında çalıştığı Av. ... ... ’nın bürosuna senet ile ilgili konuşmaya gittiklerini, ... ise senedin müvekkiline ödenmesi konusunda anlaşmaya varılamazsa o zaman müvekkiline senedi ciro etme niyetinde olduğunu ancak söz konusu senedin müvekkilime ciro edilmesi ... tarafından bilerek ve istenerek engellendiğini, ... senede bakma bahanesi ile görüşmeler esnasında müvekkilinden senedi alıp yırttığını, müvekkilim ve yanında çalıştığı avukatın hemen polisi arayıp ...’ün polisler gelene kadar bürodan çıkmasını engellediklerini, polislerin gelmesinin akabinde senet yırtık dahi olsa ekiplerce teslim alındığını, Kayseri 14.
 

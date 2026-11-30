@@ -26,14 +26,20 @@ Diğer taraftan, gene 3. maddenin II-C bendine göre "2. madde gereğince sigort
 
 ## Yargıtay HGK 2025/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206048300)
+
 … a) 4 üncü maddenin birinci fıkrasının (b) (…) bendi hariç olmak üzere bu Kanuna göre veya yabancı bir ülke mevzuatı kapsamında çalışmaya başlayanların yaşlılık aylıkları, çalışmaya başladıkları tarihi takip eden ödeme dönemi başında kesilir. Bunlardan bu Kanuna tabi çalıştıkları süre zarfında 80 inci maddeye göre belirlenen prime esas kazançları üzerinden 81 inci madde gereğince kısa ve uzun vadeli sigorta kolları ile genel sağlık sigortasına ait prim alınır. Yaşlılık aylığı kesilenlerden, işten ayrılarak (…) yeniden yaşlılık aylığı bağlanması için yazılı istekte bulunanlara ya da emekliye ayrılan veya sevk edilenlere, yazılı istek tarihini veya görevinden ayrıldığı tarihi takip eden ödeme döneminden itibaren yeniden yaşlılık aylığı hesaplanarak bağlanır. Yeni aylık, eski aylığın kesildiği tarihten sonra aylıklara yapılacak artışlar uygulanarak bu fıkrada belirtilen aylık başlangıç tarihi itibarıyla bulunan tutarı ile emeklilik sonrası çalışmaya ait kısmi aylığın toplamından oluşur.
 Emeklilik sonrası çalışmaya ait kısmı aylık, talep tarihindeki emeklilik öncesi ve sonrası prim ödeme gün sayısı ve emeklilik sonrası çalışmaya ait prime esas kazançları üzerinden 29 uncu maddeye göre hesaplanan aylığın emeklilik sonrası prim ödeme gün sayısına orantılı bölümü kadardır..." şeklinde düzenlenmiştir.
 
 ## Yargıtay HGK 2024/39 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007551900)
+
 Sosyal Sigortalar Kanunu'nun geçici 81 inci maddesinin (C) bendinin (a) alt bendinde ise 23.05.2002 tarihinde 15 yıl sigortalılık süresini kadın ise 50, erkek ise 55 yaşını doldurmuş ve 3600 gün malûllük, yaşlılık ve ölüm sigortaları primi ödemiş bulunanlara istekleri hâlinde yaşlılık aylığı bağlanacağı belirtilmiştir. Sözü edilen bu bentteki koşulları 23.05.2002 tarihi itibariyle yerine getirmeyenler yönünden de yine kademeli bir geçiş düzenlenmiştir. Bu bendin (be) alt bendine göre 23.05.2002 tarihinde (a) bendinde öngörülen şartları yerine getirmeyenlerden bu şartları 24.05.2014 tarihinden sonra yerine getiren erkeklerin 60 yaşını doldurmuş olmaları hâlinde yaşlılık aylığına hak kazanacağı hüküm altına alınmıştır.
 
 ## Yargıtay HGK 2018/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403678300)
 
 4447 sayılı Kanun ile 506 sayılı Kanuna eklenen Geçici 81’inci maddenin “C” bendi uyarınca ise sigortalılardan 08.09.1999 tarihi itibariyle 15 yıllık sigortalılık süresini, kadın ise 50, erkek ise 55 yaşını doldurmuş ve 3600 gün malûllük, yaşlılık ve ölüm sigortaları primi ödemiş bulunanlara istekleri hâlinde yaşlılık aylığı bağlanabilecektir. Görüldüğü üzere Geçici 81’inci maddenin “C” bendi ile “A” bendine ayrık bir düzenleme getirilerek aynı koşullarda yaşlılık aylığı bağlanmasına imkân veren iki farklı uygulamaya yer verilmiştir. Geçici 81/A maddesinin ikinci cümlesine göre 08.09.1999 tarihi itibariyle 18 yıldan fazla sigortalılık süresi bulunanlardan kadın ise 50, erkek ise 55 yaşını doldurmuş ve 3600 gün malûllük, yaşlılık ve ölüm sigortaları primi ödemiş olması hâlinde 2422 sayılı Kanunun ile değişik 506 sayılı Kanunun 60’ıncı maddesinin “b” bendine göre yaşlılık aylığına hak kazanırken, 08.09.1999 tarihine kadar 15 yıldır sigortalı olanlar aynı şartlarla Geçici 81’inci maddenin “C” bendi uyarınca yaşlılık aylığına hak kazanabileceklerdir.
 Bu durumda daha az sigortalılık süresine sahip olanların Geçici 81’inci maddenin “A” bendinin ikinci cümlesine giren sigortalılarla aynı zamanda yaşlılık aylığına hak kazanmaları mümkün olabilecek, “b” bendinin uygulanmasının pratikte bir önemi kalmayacaktır. Bu hâliyle kanunun yazım tekniği ve sistematiği değerlendirildiğinde, aylık şartları yönünden Geçici 81/A maddesi ikinci cümlesine giren sigortalılar hakkında uygulanması gereken Kanun maddesi 2422 sayılı Kanunun ile değişik 506 sayılı Kanunun 60’ıncı maddesinin “b” bendi değil, 4447 sayılı Kanun ile 506 sayılı Kanuna eklenen Geçici 81’inci maddenin “C” bendi olmalıdır.

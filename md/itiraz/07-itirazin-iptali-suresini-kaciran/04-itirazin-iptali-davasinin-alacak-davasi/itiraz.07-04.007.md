@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 6. HD 2026/1169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208675200)
+
 Davacı vekili dava dilekçesinde özetle; Taraflar arasında imzalanan 29.03.2016 tarihli Sözleşme ve Eki birim maliyet tablosu ile onaylı proje doğrultusunda davacı “... İç Mimarlık San. ve Tic. Ltd.
 
 …
@@ -141,6 +143,8 @@ Bu durumda her iki tarafın herhangi bir itirazı olmayan sulh belgesi dikkate a
 
 ## Ankara BAM 22. HD 2026/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208105800)
+
 Davacı vekili 19/11/2018 tarihli ıslah dilekçesinde ise özetle; itirazın iptali istemli eldeki davayı tam ıslah yolu ile alacak davasına dönüştürdüklerini beyanla, fazlaya ilişkin hakları saklı kalmak kaydıyla, 112.251,23 TL'nin temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 …
@@ -174,6 +178,8 @@ Bu durumda mahkemece, tam ıslah sonrasında davanın hukuki niteliğinin artık
 
 ## Ankara BAM 22. HD 2026/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206871200)
+
 Davalı vekili, Ankara 3. Asliye Ticaret Mahkemesi’nde açılan davanın fatura alacağına dayalı kısmi dava olduğunu, dolayısıyla belirsiz alacak olarak nitelendirilemeyeceğini, bu nedenle zamanaşımı ve hak düşürücü süre itirazında bulunduklarını, dava şartı arabuluculuktan 1 yıldan fazla süre sonra davanın açıldığını, bu nedenle itirazın iptali dava açma süresinin aşıldığını, davacının düzenlediği faturaların sahte olduğunu, şirketin ortada olmadığını, fatura gereği teslim etmesi gereken malları da teslim etmediğini bildirerek davanın reddini istemiştir.
 
 …
@@ -185,6 +191,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, davacı tarafında
 Somut olayda, davacı tarafından icra takibine itiraz üzerine 512.222,87 TL dava değeri üzerinden itirazın iptali davası açıldığı, yargılama sırasında dava dilekçesinin tamamının ıslahı yönünde 08/05/2023 tarihli ıslah dilekçesi sunularak 304.953,80 TL'nin 11.10.2018 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline dair alacak talebinde bulunulduğu anlaşılmıştır. Davacı yanın 08/05/2023 tarihli ıslah dilekçesi ile itirazın iptali davası alacak davasına çevrilmiştir. Bundan böyle alacak davasına ilişkin şartlar değerlendirilecek olup, takibin mükerrer nitelikte olup olmadığı denetlenemeyecektir.
 
 ## İstanbul BAM 17. HD 2026/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204368900)
 
 Davacı vekili 27.08.2018 tarihli ıslah dilekçesi ile; itirazın iptali davasının alacak davasına dönüştürdüklerini, bu doğrultuda davanın kabulü ile cezai şart olan 11.343,73 Amerikan Doları'nın dava tarihi itibariyle hesaplanacak olan 3095 Sayılı Kanun'un 4/A maddesine göre devlet bankalarının Amerikan Doları ile açılmış vadeli mevduat hesabına ödediği en yüksek faiz oranı ile davalının fiili ödeme tarihindeki TCMB'nin efektif satış kuru üzerinden müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
@@ -202,6 +210,8 @@ Mahkemece; sözleşmenin 9. maddesi incelendiğinde, kiracı imzalamış olduğu
 İtirazın iptali davası, davacı takip alacaklısı tarafından ödeme emrine itiraz eden takip borçlusuna karşı açılır. Ancak somut olayda, ilamsız icra takibinin alacaklısı .... A.Ş. iken dava ... Ltd. Şti. tarafından açılmıştır. Bir başka anlatımla dava takip alacaklısı tarafından açılmadığına göre ortada usulüne uygun bir dava bulunmadığından ıslah işlemi ile itirazın iptali davasının alacak davasına dönüştürülebilmesi de mümkün değildir. Bu nedenle ıslah işlemine itibar edilmeden usulüne uygun olarak açılmış bir itirazın iptali davası bulunmadığından bahisle davanın reddine karar verilmesi gerektiği görüşünde olduğumdan bu yönden karara muhalif kaldığımı bildiririm.
 
 ## Ankara BAM 27. HD 2026/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206837000)
 
 Davacı vekili özetle; taraflar arasında 13.08.2014 tarihli inşaat yapım sözleşmesi imzalandığını, müvekkilinin tarih ve numaraları yazılı 8 adet fatura düzenlediğini, fatura bedellerinin ödenmediğini, tahsili için başlatılan takibin davalının haksız itirazı sonucu durduğunu öne sürerek itirazın iptaline ile takibin devamına, inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 

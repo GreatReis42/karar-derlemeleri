@@ -265,7 +265,7 @@ Mahkemece; paylı mülkiyete tabi 1181 ada, 27 sayılı kadastral parselde davac
 
 …
 
-Davacı; paydaşı olduğu çekişmeli taşınmazda özel parselasyon planı ve fiili kullanım biçiminin oluştuğunu, her paydaşın kullanımına özgülenen yeri olduğunu, parselasyon planına göre kullanımına bırakılan yere davalının taşkın yapılanmak suretiyle müdahale ettiğini, taşınmazda başkaca kullandığı ve kullanabileceği bir yer olmadığını ileri sürerek elatmanın önlenmesi, yıkım ve ecrimisil isteğinde bulunmuş, yargılama sırasında da yıkımın mümkün olmaması halinde elatılan bölümün bedeli karşılığında temliken tescili isteğinde bulunarak davasını ıslah etmiş, davalı ise; taşınmazda dava dışı Hüseyin Karabacak'tan 310 m² yer aldığını, payına isabet eden bölümün 15 ve 26 nolu özel parsellere isabet ettiğini, davacının payına müdahalesinin bulunmadığını savunmuştur.
+Davacı; paydaşı olduğu çekişmeli taşınmazda özel parselasyon planı ve fiili kullanım biçiminin oluştuğunu, her paydaşın kullanımına özgülenen yeri olduğunu, parselasyon planına göre kullanımına bırakılan yere davalının taşkın yapılanmak suretiyle müdahale ettiğini, taşınmazda başkaca kullandığı ve kullanabileceği bir yer olmadığını ileri sürerek elatmanın önlenmesi, yıkım ve ecrimisil isteğinde bulunmuş, yargılama sırasında da yıkımın mümkün olmaması halinde elatılan bölümün bedeli karşılığında temliken tescili isteğinde bulunarak davasını ıslah etmiş, davalı ise; taşınmazda dava dışı ...'tan 310 m² yer aldığını, payına isabet eden bölümün 15 ve 26 nolu özel parsellere isabet ettiğini, davacının payına müdahalesinin bulunmadığını savunmuştur.
 
 …
 

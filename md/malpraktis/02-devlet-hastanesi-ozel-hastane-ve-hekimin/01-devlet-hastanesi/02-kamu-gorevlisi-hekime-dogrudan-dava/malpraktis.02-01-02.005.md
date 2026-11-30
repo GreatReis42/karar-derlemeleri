@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2014/12169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94783700)
+
 Mahkemece; Anayasa'nın 129/5 maddesi ve 657 sayılı Devlet Memurları Kanunu'nun 13. maddesi uyarınca kamu görevlilerinin görevlerini yaparken verdikleri zararlar nedeniyle açılacak tazminat davalarının kamu görevlisinin bağlı bulunduğu idare aleyhine açılması gerektiği, davacı-karşı davalı emniyet amirine husumet yöneltilemeyeceği gerekçesi ile karşı davanın husumet yokluğu nedeniyle reddine karar verilmiştir.
 
 …
@@ -32,7 +34,9 @@ Bunlardan birincisi elbette ki kamu düzeninin hakim olması gereken yerlerde ç
 
 ## Yargıtay 4. HD 2014/9624 K.
 
-Davacılar, murisleri Hüseyin Buz'un devlet hastanesinde davalı doktorların yanlış teşhis ve tedavide gecikmeleri sonucu ölümü nedeniyle uğradıkları maddi ve manevi zararın ödetilmesini istemişlerdir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/298863100)
+
+Davacılar, murisleri ...'un devlet hastanesinde davalı doktorların yanlış teşhis ve tedavide gecikmeleri sonucu ölümü nedeniyle uğradıkları maddi ve manevi zararın ödetilmesini istemişlerdir.
 
 Davalılar ise, davanın zamanaşımı nedeniyle, olmadığı takdirde esas yönünden reddini savunmuşlardır.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının gerekçesinin
 
 ## Yargıtay 4. HD 2014/8817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95009500)
+
 Davaya konu edilen olayda, Tire Devlet Hastanesi'nde doktor olan davalının, davacıların ateşli hastalık geçiren çocuklarına tedavi uyguladığı, davalının yanlış teşhis ve tedavisi nedeniyle çocuklarının işitme kaybına neden olduğu belirtilerek; maddi ve manevi tazminat istemiyle dava açıldığına göre, Anayasanın 129/5. maddesi gereğince husumet nedeniyle davanın reddine karar verilmesi gerekir.
 
 …
@@ -54,9 +60,13 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 4. HD 2014/8246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296834300)
+
 Fatih 4. Asliye Hukuk Mahkemesinin T: 28/03/2006, E: 2006/37, K: 2006/60 sayılı kararı ile Sağlık Bakanlığı yönünden idari yargının görev alanına girdiği, doktor olan diğer davalılar yönünden husumet yokluğu gerekçesiyle reddedilmiş, davacının temyizi üzerine bu karar dairemizin T:16/10/2006, E: 2006/11177, K: 2006/11020 sayılı ilamıyla, Sağlık Bakanlığı yönünden onanmış, diğer davalılar yönünden ise, kişisel kusura dayanıldığından bozulmuştur.
 
 ## Yargıtay 4. HD 2014/7585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/293692100)
 
 Sabahleyin aracı ile kamu hizmetini yapmak için çalıştığı hastaneye gelen doktorun aracını park ederken kendisinden önce tedavi olmak için hastaneye gelmiş olan bir hastanın aracına çarpıp zarar vermesi halinde bu, doktorun kamu hizmetiyle alakalı olmayan kişisel kusurudur. Aynı doktorun aracını park ettikten, hastanedeki poliklinik odasına girdikten sonra görevi olan sağlık hizmeti ile ilgili yaptığı (teşhis, tedavi ve ameliyat gibi) eylemlerde bir kusur olursa bu kusur hizmet kusurudur. Yukarıda açıklanan sorun konusunda sağlıklı bir sonuca Ulaşmak için öncelikle konuya ilişkin yasal düzenlemeleri incelememiz gerekir.
 
@@ -65,6 +75,8 @@ Sabahleyin aracı ile kamu hizmetini yapmak için çalıştığı hastaneye gele
 hükümlerinin bu şekilde bir yoruma ve uygulama yapılmasına müsait olmaması, kişisel kusur iddiasıyla açılan davalarda hakimin maddi vakıa ile bağlı olmasına karşılık hukuki tavsif ile bağlı olmaması nedeniyle hakimin konu ile ilgili Anayasa ve Devlet Memurları Yasası’nın açık hükümlerine göre aykırı olarak kamu görevlisi hakkında esasa girip kişisel kusur araştırması doğru olmadığı gibi, taraf teşkili kamu düzeni ile ilgili olup, hakimin re’sen nazara alacağı hususlardan olması nedeniyle kişisel kusur iddiası ile dava açılmasının neticeye etkili olmayıp nazara alınmamasının gerekmesine görev yönünden de İdari Yargı’nın görevine giren konularda kamu düzenine aykırı sonuç doğuracak şekilde Adli Yargı’da bu davaların görülmesinin mümkün olmaması, sayın çoğunluğun uygulamasının yasal dayanağının bulunmaması göz önüne alınarak kamu görevlileri hakkında Adli Yargı’da kişiler hakkında açılan davalar hakkında kasıt ve kusur araştırması yapılmaksızın kamu görevlileri hakkında husumet yönünden davanın reddine karar verilmesi gerekir düşüncesi ile sayın çoğunluğun görüşlerine katılmıyorum.12/05/2014 …
 
 ## Yargıtay 4. HD 2014/6302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94662000)
 
 Dava, tedavi hatası nedeni ile uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -84,6 +96,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/6057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94651300)
+
 Dava, haksız eylem nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
 …
@@ -96,6 +110,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 4. HD 2014/4696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94774900)
+
 Davaya konu edilen olayda, Manavgat Devlet Hastanesi'nde doktor olan davalı E.. A..'ın, nöbetçi olduğu ve doğum için hastaneye yatan davacı E.. Ç..'a müdahale için arandığı halde gelmeyerek, davacının ölü doğum yapmasına neden olduğu iddiasıyla manevi tazminat istemiyle dava açıldığına göre, Anayasanın 129/5. maddesi gereğince kamu görevlisi hakkında adli yargı yerinde dava açılamayacağından kast ve kusur aranmaksızın husumet nedeniyle davanın reddine karar verilmesi gerekir.
 
 …
@@ -104,11 +120,15 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle davalılardan E.. 
 
 ## Yargıtay 4. HD 2014/3762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94771600)
+
 Eldeki dava, tıbbi teknisyen olarak çalışan davacılara aynı hastanede kamu görevlisi olan davalılar tarafından görev sırasında hakaret-tehdit ve haksız şikayet edildiği iddiasına dayalı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Adı geçen davalılar, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı eylem nedeniyle dava edildiğine göre Anayasa'nın 129/5. maddesi uyarınca kamu görevlisi durumundaki davalılara husumet yöneltilmesi doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/1806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94501500)
 
 Dava, tedavi hatası nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -130,11 +150,15 @@ SONUÇ: Temyiz olunan kararın yukarıda (1) sayılı bentte gösterilen nedenle
 
 ## Yargıtay 4. HD 2014/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94554200)
+
 Eldeki dava; Alpu Devlet Hastanesi'nde görev yapan davalı doktor ile davacı hasta yakını arasında tedavi nedeniyle yapılan görüşme sırasında gerçekleşen münakaşada davalının davacıya hakaret etmesi nedeniyle manevi tazminat istemidir. Adı geçen davalı, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı eylem nedeniyle dava edildiğine göre, Anayasanın 129/5 maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez. Açıklanan nedenlerle adı geçen davalının taraf sıfatı olmadığından davanın reddine karar verilmesi gerekirken işin esasına girilerek tazminata hükmedilmesi doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/20152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/267333400)
 
 Dava, yersiz ödenen tıbbi malzeme bedelinin tahsili istemine ilişkindir.
 
@@ -152,6 +176,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda (1) no'lu bentte gösterilen nedenlerl
 
 ## Yargıtay 4. HD 2013/19652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/266261800)
+
 Davacılar, dava dışı yakınları ...'un tutuklu bulunduğu cezaevinde doktor olarak görevli olan davalı ... tarafından gerekli şekilde muayenesinin yapılmadığı, gerektiği ve talep edildiği halde hastaneye sevk edilmediği, daha sonra sevk edilip akciğer kanseri olduğu anlaşılsa da tedaviye rağmen vefat ettiği belirtilerek maddi ve manevi tazminat talep etmişlerdir.
 
 Davalılar, davanın reddini savunmuşlardır.
@@ -166,6 +192,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda (1) nolu bentte gösterilen nedenle da
 
 ## Yargıtay 4. HD 2013/19125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264446100)
+
 Davaya konu edilen olayda, ........ ... ......ve Araştırma Hastanesinde doktor olarak görev yapan davalının ameliyatla beline taktığı platinleri doğru şekilde takmaması nedeniyle zarara yol açtığı iddia edildiğine göre Anayasanın 129/.... maddesi gereğince davalı kamu görevlisi hakkında adli yargı yerinde dava açılamayacağından kast ve kusur aranmaksızın bu davalı hakkında husumet nedeniyle davanın reddine karar verilmesi gerekir.
 
 …
@@ -174,11 +202,15 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 4. HD 2013/16792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/265138900)
+
 Eldeki dava; davalı doktorun davacıya uyguladığı apandist ameliyatı sonrası davacıda oluşan cismani zararın tahsili istemine ilişkindir. Davalı doktor, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı eylem nedeniyle dava edildiğine göre, Anayasa'nın 129/5 maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez. Açıklanan nedenlerle adı geçen davalı yönünden işin esasına girilerek karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/16480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/261068100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin, burnunda var olan tıbbi sorunlar nedeniyle davalı doktor tarafından 2005 yılında ameliyat edildiğini, davalı doktorun hatalı müdahalesi sonucu müvekkilinin burnundaki sağlık problemlerinin arttığını, bunun üzerine müvekkilinin dava dışı bir sağlık kurumunda yeniden ameliyat olduğunu, bu ameliyat için 5.000,00 TL ödemek zorunda kaldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı doktordan tahsiline karar verilmesini talep etmiştir.
 
@@ -197,6 +229,8 @@ Hal böyle olunca; dosyadaki yazılara, mahkemece uyulan bozma kararı gereğinc
 
 ## Yargıtay 4. HD 2013/15024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/282310900)
+
 Eldeki dava; aynı hastanede görev yapan davalı doktor ile davacı hemşire arasında, davalının görev ve sorumluluğundaki bölümde davacının vizitelere katılması gerektiği konusunda çıkan tartışmada söylenen sözler nedeniyle manevi tazminat istemine ilişkindir. Adı geçen davalı, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı eylem nedeniyle dava edildiğine göre, Anayasa'nın 129/5 maddesi ve 657 Sayılı Devlet Memurları Kununu'nun 13. maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez.
 
 …
@@ -204,6 +238,8 @@ Eldeki dava; aynı hastanede görev yapan davalı doktor ile davacı hemşire ar
 SONUÇ:Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/13821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/282743300)
 
 Dava, haksız eyleme dayalı maddi tazminat istemine ilişkindir.
 
@@ -223,6 +259,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/12817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264343100)
+
 Davacılar, .... Devlet Hastanesinde kadın doğum uzmanı olarak görev yapan davalı doktor....'in hatası nedeniyle bebeklerinin hayatını kaybettiğini, bu nedenle büyük elem ve ızdırap çektiklerini belirterek uğranılan maddi ve manevi zararın davalılardan dayanışmalı olarak tazminini talep etmişlerdir.
 
 Davalılar davanın reddini savunmuşlardır.
@@ -237,6 +275,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (1 ve 2) nolu bentlerde gösterilen ned
 
 ## Yargıtay 4. HD 2013/12424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989947600)
+
 Dava, tedavi hatası nedeni ile uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
 …
@@ -249,17 +289,23 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/10592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989158900)
+
 Eldeki dava, doktor olan ve kamu görevlisi sıfatı taşıyan davalılardan ...'ın uyguladığı iddia edilen hatalı tedavi nedeniyle maddi ve manevi tazminat istemine ilişkindir. Adı geçen davalı, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı tedavi nedeniyle dava edildiğine göre, Anayasa'nın 129/5 maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez. Açıklanan nedenlerle söz konusu davalı hakkındaki davanın husumetten reddi gerekirken işin esasına girilerek reddedilmiş olması doğru değildir. Bu nedenlerle kararın, temyiz incelemesi sırasında davalılardan ... yönünden de bu gerekçeyle bozulması gerekir ise de, bozma kapsamı dışında bırakıldığından, davacıların karar düzeltme isteminin HUMK.440-442 maddeleri uyarınca kabulü ile; hükmün davalılardan ... yönünden de bozulması gerekmiştir.
 
 SONUÇ: Davacıların karar düzeltme isteminin yukarıda (2) nolu bentte gösterilen nedenlerle kabulü ile; hükmün davalılardan ... yönünden de açıklanan nedenlerle BOZULMASINA; davacıların diğer karar düzeltme istemlerinin (1) numaralı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 03/06/2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2013/10001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262800100)
+
 Anayasa'nın 129/5 maddesi ile 657 sayılı Devlet Memurları Yasası'nın 13/1 maddesi gereğince memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen biçim ve koşullara uygun olarak idare aleyhine açılabilir.Kamu görevlisi aleyhine adli yargı yargı yerinde dava açılamıyacağına göre kamu görevlisi hakkında adli yargıda açılan tazminat davasında kast ve kusur aranmaksızın taraf sıfatı yokluğundan (husumet nedeniyle) taraf sıfatı yokluğundan davanın reddine karar vermek gerekir. Mahkemece davalı doktorlar hakkında taraf sıfatı yokluğundan red kararı verilmesi gerekirken işin esasının incelenmiş olması usul ve yasaya uygun olmadığından kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/8985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614926400)
 
 Davacılar vekili, davalıların sürücüsü ve işleteni oldukları ambulansın, 12.08.2005 tarihinde müvekkillerinin desteği olan ... ’nın kullandığı araca çarpması sonucunda adı geçen kişinin yaşamını yitirdiğini belirterek ölenin anne ve babası olan davacılar için 2.500,00 er TL maddi ve 50.000,00 er TL manevi tazminatın, ölenin kardeşleri; ...,... için 25.000,00 er TL manevi, diğer kardeş ... için de 35.000,00 TL olmak üzere toplam 190.000,00 TL tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir. Dava dilekçesinde fazlaya ilişkin haklar saklı tutulmuştur. Davacılar vekili tarafından 11.09.2009 tarihli ıslah dilekçesi verilerek maddi tazminat istemi, yargılama sırasında düzenlenen bilirkişi raporu doğrultusunda artırılmıştır.
 
@@ -275,7 +321,7 @@ Davalı ...’nın tüm, davacıların aşağıdaki bendin kapsamı dışında k
 
 davacılardan Nilüfer ve ...’nın oğlu 26 yaşındaki ..., otoyolda emniyet geçidi olan orta refüjdeki boşluktan geri dönmeye çalışan ambulansa çarparak hayatını kaybetmiştir. Davalı sürücü ceza mahkemesinde tam kusur ile mahkum olmuştur …
 
-Somut olayda, olayın oluşu, ölenin yaşı, davacılara yakınlığı, kusur durumu ve yukarıda açıklanan ilkeler ışığında mahkemece anne ve baba lehine hükmedilen manevi tazminat davacıların acılarını hafifletmekten uzaktır. Yerel mahkemece, anne ve baba yararına daha yüksek miktarda manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir. 3- Davalı ... Bahçeli’nin temyiz itirazlarına gelince; dava, kamu görevlilerinin yetkilerini kullanırken ve görevlerini yaparken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları tazminat davasıdır …
+Somut olayda, olayın oluşu, ölenin yaşı, davacılara yakınlığı, kusur durumu ve yukarıda açıklanan ilkeler ışığında mahkemece anne ve baba lehine hükmedilen manevi tazminat davacıların acılarını hafifletmekten uzaktır. Yerel mahkemece, anne ve baba yararına daha yüksek miktarda manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir. 3- Davalı ...’nin temyiz itirazlarına gelince; dava, kamu görevlilerinin yetkilerini kullanırken ve görevlerini yaparken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları tazminat davasıdır …
 
 Kamu görevlisinin buradaki kusuru hizmet kusurunu oluşturur …
 
@@ -293,6 +339,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 
 ## Yargıtay 4. HD 2013/8888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264885600)
+
 …
 
 b)Dosya içeriğine göre; davalı ...’ın desteğin tedavisini yapan görevli doktor olduğu, davaya konu zararlı sonucun da davalı doktor ...’ın görevi sırasında oluştuğu anlaşılmaktadır. Adı geçen davalı doktor, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı eylem nedeniyle dava edildiğine göre, Anayasa'nın 129/5 maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez. 2577 sayılı İdari Yargılama Usul Kanununa göre de gerçek kişiler aleyhine idari yargı yerinde dava açılamayacağına göre, adı geçen davalı yönünden husumet düşmediğinden davanın reddine karar verilmesi gerekirken yargı yolu bakımından dava dilekçesinin reddine karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir …
@@ -301,11 +349,15 @@ SONUÇ: Temyiz olunan kararın, yukarıda (2/a) nolu bentte gösterilen nedenle 
 
 ## Yargıtay 4. HD 2013/8843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264838300)
+
 Dosya kapsamından, davalılardan ...'ın davacı idareye ait hastanede ortopedi uzmanı olarak görev yaptığı, davalı tarafından yapılan ameliyat sonrasında hastanın kardiak arrest sonucu öldüğü, uyandırma işlemi sırasında davalının hastanede bulunmadığı, yine ameliyat tarihinde anestezi uzmanının izinli olduğu ve anestezi teknikerleri ile operasyonun yapıldığı anlaşılmaktadır. Davalının, hastanın ölümünde kişisel kusurunun hangi oranda olduğuna dair bir bilirkişi raporu alınmamıştır. Şu durumda, hastane şartları, beklenmeyen durumlar gibi ölüm olayına etkili olabilecek hususlar araştırılarak, davalının kusur oranı konusunda uzman bilirkişi heyetinden rapor alınmalı ve rücuun kapsamı buna göre belirlenmelidir. Bu husus gözönüne alınmaksızın eksik incelemeye dayalı kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalılardan ... yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/6465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262115700)
 
 Dava, haksız fiil nedeniyle uğranılan zararın tazmini istemine ilişkindir.
 
@@ -323,6 +375,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/5831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/266338400)
+
 Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan tazminat davasıdır.
 
 …
@@ -333,10 +387,14 @@ SONUÇ : Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/17453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008604800)
+
 Yapılan incelemede; davanın, hatalı tedavi nedeniyle uğranılan zararın ödetilmesi istemine ilişkin olduğu ve davanın, davalı doktor ...' ün görevi sırasında görevi ile ilgili operasyonu yaparken zarar verdiği iddiasına dayandırıldığı anlaşılmaktadır. Adı geçen davalı, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı tedavi nedeniyle dava edilmiştir. Anayasa'nın 129/5 maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez. Adı geçen davalı yönünden işin esasına girilerek karar verilmiş olması doğru değildir Bu nedenle kararın bozulması gerekmiştir. Ne var ki, mahkemece verilen davanın reddine dair karar bozulmuştur. Açıklanan nedenlerle davalının karar düzeltme istemi HUMK nun 440-442 maddeleri uyarınca kabul edilmeli, 27/3/2012 tarih 2011/2944 Esas ve 2012/4985 Karar sayılı bozma kararı kaldırılmalı ve karar açıklanan nedenlerle bozulmalıdır.
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle davalı ...'ün karar düzeltme isteminin kabulüne, 27/3/2012 tarih 2011/2944 Esas ve 2012/4985 Karar sayılı bozma kararının kaldırılmasına ve kararın yazılı olan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 21/11/2012 gününde oyçokluğuyla karar verildi.
 
 ## Yargıtay 4. HD 2012/16592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007107200)
 
 Dava dilekçesinde belirtilen maddi olgulardan davalının salt kişisel kusuruna dayanıldığınınanlaşılması karşısında öncelikle bu iddia doğrultusunda delillerin toplanıp değerlendirilerek sonuca varılması gerekir. Açıklanan nedenlerle dairemizin çoğunluğunun davalılardan doktora yönelik kararına katılmıyorum. 09/11/2012 …

@@ -43,6 +43,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2024/684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346900)
+
 Davalı ...
 
 …
@@ -56,6 +58,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile Yargıtay 11. Hukuk Dairesini
 
 ## Yargıtay HGK 2022/1582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870268900)
+
 Ankara 5.
 İcra (Hukuk) Mahkemesinin 21.04.2015 tarihli ve 2015/326 E., 2015/349 K. sayılı kararı ile; dosya üzerinde yapılan inceleme sonucunda, borçlu tarafça takipten sonra menfi tespit davası açıldığı, mahkemece veznedeki paranın alacaklıya ödenmemesi için ihtiyatî tedbir kararı verildiği, aynı kararda öngörülen alacağın %15 tutarı olan 60.750TL bedelli teminatın 09.04.2015 tarihli ve 24848 nolu makbuz ile 2 nolu mahkeme veznesine depo edildiği, her ne kadar 405.000TL tutarında bir teminat mektubu dosyaya ibraz edilmiş ise de, bu teminat mektubunda takip borçlularının adının yer almadığı, ayrıca "....borcun dosya borçlusu tarafından ödenmediğini bildiren ilk yazılı talebiniz üzerine..." şeklinde şartlı bir teminat mektubu sunulduğu, bu hâli ile teminat mektubunun kesin ve süresiz nitelikte olmadığı, icra müdürlüğünce teminat mektubunun kabul edilip edilemeyeceği yönünde mahkemeden bir görüş alınmadığı ve teminat mektubunun borç tahsilatı sayılamayacağı şeklinde bir gerekçe ile borçluların talebinin reddedildiği, teminat mektubunun niteliği düşünüldüğünde İİK'nın 72/3. maddesi anlamında bir ödeme yapılmadığı, İİK'nın 72/4. maddesine göre açılan menfi tespit davasının alacaklı lehine
 sonuçlanması hâlinde alacaklının ihtiyatî tedbir dolayısıyla alacağını geç almaktan doğan zararının bu aşamada karşılanamadığı, icra veznesinde tüm borcun teminatı ile birlikte yatırılmadığı, bu hâli ile icra müdürlüğünün işleminin sonucu itibariyle yerinde olduğu gerekçesi ile şikâyetin reddine karar verilmiştir.
@@ -66,11 +70,13 @@ Borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yuka
 
 ## Yargıtay HGK 2020/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615719700)
+
 5\.
 
 …
 
-Davacı vekili dava dilekçesinde; taraflar arasında imzalanan 15.06.2011 tarihli Okul Servis Hizmet Sözleşmesinin 03.01.2012 tarihli ek protokol ile karşılıklı olarak feshedildiğini, ek protokolde tahsil edilmemiş tüm komisyon çekleri ile teminatların müvekkiline iade edileceğinin belirtildiğini, davalının teminat olarak verilen 300.000,00TL bedelli teminat mektubunu paraya çevirdiğini, ayrıca teminat olarak verilen 400.000,00TL bedelli çeki de bankaya ibraz ettiğini ve tahsil etmeye çalıştığını, oysa söz konusu çekin müvekkiline iade edilmesi gerektiğini, çekin ciro zincirinde yer alan davalı ... Arat’ın davalı şirketin çalışanı olduğunu ve iyiniyetli olarak kabul edilemeyeceğini ileri sürerek müvekkilinin davalıya teminat çeki olarak verilen 400.000,00TL bedelli çek nedeniyle borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep etmiştir.
+Davacı vekili dava dilekçesinde; taraflar arasında imzalanan 15.06.2011 tarihli Okul Servis Hizmet Sözleşmesinin 03.01.2012 tarihli ek protokol ile karşılıklı olarak feshedildiğini, ek protokolde tahsil edilmemiş tüm komisyon çekleri ile teminatların müvekkiline iade edileceğinin belirtildiğini, davalının teminat olarak verilen 300.000,00TL bedelli teminat mektubunu paraya çevirdiğini, ayrıca teminat olarak verilen 400.000,00TL bedelli çeki de bankaya ibraz ettiğini ve tahsil etmeye çalıştığını, oysa söz konusu çekin müvekkiline iade edilmesi gerektiğini, çekin ciro zincirinde yer alan davalı ...’ın davalı şirketin çalışanı olduğunu ve iyiniyetli olarak kabul edilemeyeceğini ileri sürerek müvekkilinin davalıya teminat çeki olarak verilen 400.000,00TL bedelli çek nedeniyle borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep etmiştir.
 
 …
 
@@ -82,6 +88,8 @@ Asıl davada davacıya teminat çeki ve teminat mektubu verildiği, teminat çek
 Asıl davada ve birleşen İstanbul 30. Asliye Ticaret Mahkemesinin 2013/29 E. sayılı dosyasında davacı-birleşen İstanbul 12. Asliye Ticaret Mahkemesinin 2012/56 E. sayılı dosyasında davalı ... Turizm Taşımacılık A.Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen ve yukarıda açıklanan ilave gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17226100)
 
 …
 
@@ -113,6 +121,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 371. mad
 
 ## Yargıtay 12. HD 2026/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201023700)
+
 Somut olayda, Ankara 13. Sulh Hukuk Mahkemesi'nin 2023/475 Esas sayılı menfi tespit dosyasında 24/03/2023 tarihli ara karar ile; “Davacının ihtiyati tedbir talebinin İİK'nun 72/3.maddesi uyarınca KABULÜ ile ... Gayrimenkul Satış Dairesi 2022/1466 Esas sayılı dosyasında borç miktarı olan 611.295,43 TL asıl alacağın %15'i oranında nakdi teminat veya kayıtsız şartsız, süresiz ve kat'i banka teminat mektubu alınmak suretiyle icra veznesindeki paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir konulmasına” karar verildiği, 27.03.2023 tarihinde 92.000,00 TL teminatın mahkeme veznesine yatırıldığı, icra dosyasına da dosya kapak hesabı doğrultusunda dosya borcunu karşılar miktarda tutar olan 787.800,00 TL'nin "teminat bedeli" açıklamasıyla 28.03.2023 tarihinde yatırıldığı, menfi …
 
 …
@@ -121,10 +131,14 @@ Alacaklının temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 
 
 ## Yargıtay 12. HD 2026/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202380000)
+
 Takibe konu ilamın hüküm kısmının 2. ve 3. fıkrasında davacının menfi tespit talebi yönünden davanın kabulü ile davacının davalıya ... Bankası A.Ş.'nin ... mektup numaralı ve 6.249.500,00 TL tutarındaki kesin teminat mektubundan dolayı borçlu olmadığının tespitine ve işbu teminat mektubunun davacıya iadesine, hükmün 4., 5., 6. ve 7. fıkralarında ise "...davacının alacak talebi yönünden davanın kısmen kabul, kısmen reddi ile 8.000,00 TL ödenmeyen iş bedelinin dava tarihinden itibaren işleyecek reeskont faiziyle birlikte davalıdan alınarak davacıya verilmesine, 1.049.136,99 TL ödenmeyen iş bedelinin ıslah tarihi olan 16.02.2024 tarihinden itibaren işleyecek reeskont birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya yönelik talebinin reddine, 495.417,48 TL faiz alacağının davalıdan alınarak davacıya verilmesine..." şeklinde hüküm kurulmuş olup, hükmün içeriğinin aynen infazı zorunludur.
 Gerek icra dairesi gerekse icra mahkemesi işleminin infaz edilecek kısmının yorum yolu ile belirleme yetkisine sahip değildir.Hukuk Genel Kurulunun 08.10.1997 tarih ve 1997/12-517 Esas-1997/776 Karar, 22.03.2006 tarih, 2006/12-92 Esas-2006/95 Karar, 25.06.2008 tarih, 2008/12-451 Esas-2008/453 Karar sayılı kararlar)
 
 ## Yargıtay 3. HD 2025/5926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204925300)
 
 Davacı vekili; müvekkilinin Ankara 15. İcra Müdürlüğünün 2007/9040 Esas sayılı dosyasıyla icra takibi başlattığı dava dışı borçlu şirketin Ankara 2. Asliye Ticaret Mahkemesinin 2009/415 Esas sayılı dosyası ile menfi tespit davası açtığını, talep üzerine Mahkemece 01.07.2009 tarihinde takibe konu alacağın tamamının borçlu-davacı tarafından icra veznesine yatırılması halinde 555.111,96 TL'nin alacaklıya ödenmemesi hususunda dava sonuna kadar ihtiyati tedbir kararı verildiğini, borçlu şirketin 21.08.2009 tarihli dilekçesiyle icra dosyasına .....bankası ......
 
@@ -143,6 +157,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 10. HD 2025/5555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157201400)
+
 Davalı Kurum vekili cevap dilekçesinde özetle;
 6100 sayılı HMK'nın 119. maddesi gereğince talep sonucunun açık olması hususuna riayet edilmeyerek hangi ödeme emirlerinin ve bunların toplam ne kadarlık kısmının iptalinin talep edildiğinin açıklanmadığını, davanın istirdat davası olması nedeniyle bu davalarda hak düşürücü sürenin 1 yıl olduğunu, buna göre davanın 1 yıllık hak düşürücü süre içerisinde açılmadığından süre yönünden reddi gerektiğini, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 88/20. maddesi gereğince limited şirket müdürlerinin görev yaptıkları süre içerisinde tahakkuk eden şirket borçlarının tamamından Kuruma karşı şirket tüzel kişiliği ile birlikte müştereken ve müteselsilen sorumlu olduğunu, hacizlerin davacılara tebliğ edilmemiş veya usulsüz tebliğ edilmiş olduğu iddialarının mesnetsiz olduğunu, davacı ... adına 2010 yılında muhtelif tarihlerde düzenlenen ödeme emirlerinin bizzat kendisi ya da davacı ... tarafından tebliğ alındığını, davacı ...'in her iki şirketin borcunu 6111 sayılı Kanun ve 5510 sayılı Kanun kapsamında yapılandırdığını, yine şahsın icraya intikal eden borçları için 26.01.2017 tarihinde adına ilanen tebligat yapıldığını, dolayısıyla 6183 sayılı Kanun'un 103. maddesi
 gereğince zamanaşımını kesen haller mevcut olduğundan Kurum işlemlerinin hukuka ve mevzuata uygun olduğunu beyanla; davanın reddini talep etmiştir.
@@ -156,6 +172,8 @@ gereğince zamanaşımını kesen haller mevcut olduğundan Kurum işlemlerinin 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178472100)
 
 Davacı vekili dava dilekçesinde; taraflar arasında yapılan 15.06.2011 tarihli Okul Servis Hizmet Sözleşmesi kapsamında ... ...
 
@@ -173,6 +191,8 @@ Dava, dava dışı ... Koleji Eğitim Kurumları Anonim Şirketi ve Asist Öğre
 V. SONUÇ: ... Turizm Taşımacılık A.Ş. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160336900)
 
 İlk Derece Mahkemesince bozmaya uyularak verilen karar davalı vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 27.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -192,6 +212,8 @@ Davalı vekilinin yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kan
 
 ## Yargıtay 6. HD 2025/1955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156923700)
+
 Mahkemenin 31.05.2012 tarihli kararının süresi içinde taraf vekilleri tarafından temyiz edilmesi üzerine Yargıtay (Kapatılan) 15. Hukuk Dairesi'nce, hükme esas alınan bilirkişi raporunun denetime elverişli olmadığı, istinat duvarındaki ayıp bedelinin yeniden belirlenerek birleşen davada yüklenici alacağından düşüldükten sonra kalanının hüküm altına alınması, asıl davada koşulları gerçekleşmeyen teminat mektubunun iadesi ve menfi tespit isteminin tümüyle reddine karar verilmesi gerektiği belirtilerek davacının tüm, davalının sair temyiz itirazları reddedilerek hükmün bozulmasına karar verilmiştir.
 
 …
@@ -199,6 +221,8 @@ Mahkemenin 31.05.2012 tarihli kararının süresi içinde taraf vekilleri taraf�
 Davacı vekilinin karar düzeltme talebinin KABULÜ ile Dairemizin 19.12.2024 tarih ve 2023/1123 Esas, 2024/5029 Karar sayılı onama ilamı KALDIRILARAK yerel mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/1715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154737500)
 
 Davacı vekili asıl dava dilekçesinde; müvekkili ile davalılar arasında ''Saha Gücü Bayilik Sözleşmesi'' imzalandığını, davalı tarafından sözleşmenin haklı bir sebep olmaksızın sonlandırıldığını, sözleşme süresince davalıya binlerce abone kazandırdığını, sözleşmenin en az on yıl devam edeceği yönünde güvenin verildiğini ve buna istinaden yatırımlar yaptığını, davalılarca müvekkiline dayanağı bulunmayan ceza faturalarının kesildiğini ve hak ediş tutarlarının düşürüldüğünü, bununla ilgili müvekkiline yeterli bilginin verilmediğini belirterek 4054 sayılı Rekabetin Korunması Hakkındaki Kanun'un 58. maddesi uyarınca müvekkilinin elde etmesi muhtemel olan karların üç katı oranında tazminat, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100 TL yoksun kalınan kârın, 100 TL ceza faturalarına ilişkin bedelin ve 100 TL denkleştirme tazminatının sözleşmenin sona erme tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 

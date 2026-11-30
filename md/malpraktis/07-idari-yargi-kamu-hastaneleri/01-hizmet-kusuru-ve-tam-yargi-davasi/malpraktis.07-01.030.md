@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6716 E., 2021/6161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802503300)
+
 Davacılar murisi ....'ın, hipertansiyon, diyabet ve kronik böbrek yetmezliği hastalıklarının bulunduğu, 24/10/2010 tarihinde nefes almada güçlük şikayetiyle önce ...
 
 …
@@ -36,6 +38,8 @@ doktorun hastaneye gelip hastayı muayene etmemesinin kusur olduğu, davalı ida
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, maddi tazminat istemlerinin reddine reddine ilişkin kısmının oy birliğiyle ONANMASINA …
 
 ## Danıştay 10. D. 2016/2350 E., 2021/6108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819881800)
 
 Davalı idare tarafından; bakılmakta olan davanın yasal süre içerisinde açılmadığından süre aşımı nedeniyle reddine karar verilmesi gerektiği, vefat edenin çoklu ilaç toksikasyonu nedeniyle hayatını kaybettiği olaya ilişkin savunma dilekçesi ekinde sunulan tutanak ve ifadelere göre, mahkumlarca koğuşta bulunan butona basılması üzerine koğuşa gidildiğinde adı geçenin yüzündeki kızarıklık haricinde sağlık açısından herhangi bir olumsuz duruma rastlanmadığı, defalarca kendisine ilaç alıp almadığının sorulmasına rağmen ısrarla ilaç almadığını, iyi olduğunu, kimsenin kendisine zarar vermediğini ve kimseden şikayetçi olmadığını söylediği, hastaneye gönderilmek istendiğinde ise ısrarla iyi olduğunu ve gitmek istemediğini beyan etmesi karşısında, olayın gelişim safhasında gereken bütün tedbirlerin alındığı ve kontrollerin usulüne uygun yapıldığı görülmekle birlikte davacılar yakını ...'un hayatını kaybetmesinde idarelerinin herhangi bir kusurunun bulunmadığı, söz konusu olayların cezaevinde meydana gelmiş olmasından hareketle hizmetin kusurlu işletildiğini söylemenin mümkün olamayacağı, ayrıca uğranılan zararın, dava konusu olayda olduğu gibi, bütünüyle zarar görenin kusurundan kaynaklanmış
 olması halinde yürütülen hizmet ile zarar arasındaki illiyet bağı kesileceğinden hizmet kusuru veya kusursuz sorumluluk ilkelerinden hareketle idarelerinin hukuken sorumlu sayılmasına olanak bulunmadığı, Mahkeme kararının gerekçesinde oksibutinin hidroklorül etken maddesini içeren Uropan tabletin oda ve koğuşlara verilmesinin uygun olmadığı belirtilmişse de, ceza infaz kurumlarında bulunan hastaların ilaçlarının dağıtımı hakkında Ceza ve Tevkifevleri Genel Müdürlüğünün 12/02/2009 tarih ve 15035 sayılı işlemi ile ilaçların türüne göre dağıtım şekli belirlendiği ve ceza infaz kurumlarındaki uygulamanın da söz konusu işlem doğrultusunda yapılmakta olduğu, olayın hafta sonu gerçekleştiği ve söz konusu ilacın mesai saatleri dışında kurum revirinde bulundurulması gerektiği düşünüldüğünde vefat edene 3 günlük ilacın tek seferde verilmesinde idarelerinin kusurunun bulunmadığı ileri sürülerek İdare Mahkemesi kararının davacıların manevi tazminat isteminin kısmen kabulüne ilişkin kısmının bozulması istenilmektedir.
@@ -55,6 +59,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu .... İdare Ma
 
 ## Danıştay 10. D. 2016/1022 E., 2021/6106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819861200)
+
 İlk Derece Mahkemesi kararının özeti: ....
 
 …
@@ -73,12 +79,14 @@ Davanın reddine ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:..
 
 ## Danıştay 10. D. 2020/6234 E., 2021/6096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780369000)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; dava dosyasındaki bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden, müteveffanın mantar zehirlenmesi şikayetiyle başvurduğu Tokat Devlet Hastanesinde sunulan sağlık hizmeti ve sonrasında yapılan sevk işlemlerinin tıp kurallarına uygun olduğunun, müteveffa ile birlikte aynı olayda zehirlenen eşinin kan tetkiklerinin karıştırılmış olması ile ölüm olayı arasında illiyet bağı kurulamayacağının Adli Tıp Kurumu raporu ile ortaya konulduğu dikkate alındığında, sunulan sağlık hizmetinin tıp kurallarına aykırı yürütüldüğü yolunda herhangi bir tespite rastlanmadığı anlaşıldığından, davacıların maddi tazminat isteminin yerinde bulunmadığı; manevi tazminat istemine gelince, olayda, kan örneklerinin karıştırıldığında ihtilaf bulunmadığı, her ne kadar bu karışıklık ile ölüm hadisesi arasında illiyet bağı kurulmasına imkan bulunmasa da sağlık hizmeti sunan davalı idarenin dikkatsiz ve özensiz hareket ettiği sonucuna ulaşıldığından, davacıların bu durum nedeniyle duydukları acı ve elemin kısmen de olsa hafifletilebilmesi amacıyla manevi tazminat istemlerinin tamamının kabul edilmesi gerektiği gerekçesiyle davanın
 manevi tazminat istemleri yönünden kabulüne, maddi tazminat istemleri yönünden reddine karar verilmiştir.
 
 …
 
-Müteveffa Hüseyin Dündar, 08/06/2012 tarihinde saat 05.58 sıralarında, akşam mantar yeme öyküsü, bulantı, kusma, halsizlik şikayetleriyle Tokat Devlet Hastanesi'ne başvurmuş, acil serviste görevli olan doktor tarafından, Ulusal Zehir Danışma Merkezi aranmış, önerilerine göre, mide lavajı yapılmış, aktif kömür 6 saatte bir uygulanmaya başlanmıştır. Hasta, serum, antibiyotik, mide koruyucu ilaç verilerek takibe alınmıştır. Eşinin de mantar yeme öyküsü olduğundan klinik bulgu görülmese de o da aynı tedavi uygulanmak suretiyle takibe alınmıştır. Aynı gün bakılan kan tetkiklerinde karaciğer fonksiyon testleri normal olarak değerlendirilmiştir. 09/06/2012 tarihinde alınan kan tetkiklerinde müteveffanın karaciğer fonksiyon testleri ALT: 205, AST: 209, eşinin ise ALT: 35, AST: 35 olarak tespit edilmiştir. 10/06/2012 tarihinde saat 06.40 sıralarında tekrar alınan kan örneklerine ilişkin raporlarda müteveffanın kan testinde ALT: 39, AST: 44, eşinin ALT: 2338, AST: 2185 olarak belirtilmiştir.
+Müteveffa ..., 08/06/2012 tarihinde saat 05.58 sıralarında, akşam mantar yeme öyküsü, bulantı, kusma, halsizlik şikayetleriyle Tokat Devlet Hastanesi'ne başvurmuş, acil serviste görevli olan doktor tarafından, Ulusal Zehir Danışma Merkezi aranmış, önerilerine göre, mide lavajı yapılmış, aktif kömür 6 saatte bir uygulanmaya başlanmıştır. Hasta, serum, antibiyotik, mide koruyucu ilaç verilerek takibe alınmıştır. Eşinin de mantar yeme öyküsü olduğundan klinik bulgu görülmese de o da aynı tedavi uygulanmak suretiyle takibe alınmıştır. Aynı gün bakılan kan tetkiklerinde karaciğer fonksiyon testleri normal olarak değerlendirilmiştir. 09/06/2012 tarihinde alınan kan tetkiklerinde müteveffanın karaciğer fonksiyon testleri ALT: 205, AST: 209, eşinin ise ALT: 35, AST: 35 olarak tespit edilmiştir. 10/06/2012 tarihinde saat 06.40 sıralarında tekrar alınan kan örneklerine ilişkin raporlarda müteveffanın kan testinde ALT: 39, AST: 44, eşinin ALT: 2338, AST: 2185 olarak belirtilmiştir.
 Yaklaşık 17 saat sonra 11/06/2012 tarihinde saat 00.16 sıralarında eşinden alınan kan tetkikinde ALT:31, AST:33, müteveffadan saat 00.22 sıralarında alınan kan tetkikinde ALT:4429, AST:3147 olarak tespit edilmiş ve bir önceki tetkik sonuçlarının kan örneklerinin karışması sonucu hatalı çıktığı anlaşılmıştır. 11/06/2012 tarihinde saat 08.48 sıralarında müteveffadan tekrar alınan kan sonucunda ALT:4838, AST:3598 olarak görülmüştür. Kan testlerindeki yükselme ve hastanın halsizliğinin artması nedeniyle hepatik komaya girdiği düşünülerek Ankara Üniversitesi Tıp Fakültesi Hastanesine sevk kararı alınmıştır. Sevk işlemleri gerçekleştirilinceye kadar hastaya kristalize penisilin uygulanmış, saat 14.00 - 16.00 arası hemodiyalize alınmış, saat 16.30'da hava ambulansıyla bilinci açık olarak sevk edilmiştir.
 
 …
@@ -86,6 +94,8 @@ Yaklaşık 17 saat sonra 11/06/2012 tarihinde saat 00.16 sıralarında eşinden 
 …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının manevi tazminat istemlerinin kabulüne yönelik kısmının 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca BOZULMASINA oy çokluğuyla …
 
 ## Danıştay 10. D. 2019/6873 E., 2021/5997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796480200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Mahkemelerince yaptırılan bilirkişi incelemesi sonucunda düzenlenen rapor ile verilen ara kararına istinaden davalı idare tarafından yaptırılan ve dava dosyasına eklenen Hacettepe Üniversitesince düzenlenen bilirkişi raporlarının birlikte değerlendirilmesinden; davacının ilk ameliyatında batında yabancı cisim unutulduğuna ilişkin bulgunun bulunmadığı, dolayısıyla davalı idarenin hizmet kusurunun bulunmadığından davacının maddi ve manevi tazminat istemlerinin kabulüne hukuken olanak bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -104,6 +114,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2019/6867 E., 2021/5992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797339900)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce; Adli Tıp Kurumu raporu ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; dava konusu olayda idareyi tazminata ödeme yükümlülüğü ile sorumlu tutmaya elverişli maddi ve hukuksal bir durumun olmadığı, gerçekleşen zararda idareye yüklenebilecek bir kusurun bulunmadığı ve idarenin sorumluluğuna gidilebilecek bilgi ve belgenin de dava dosyasında mevcut olmadığı, bu haliyle olayda gerçekleşen zarar ile tıbbi müdahale arasında bir illiyet bağı bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -120,6 +132,8 @@ Davanın reddine ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:..
 
 ## Danıştay 10. D. 2019/6804 E., 2021/5964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750731900)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 3.
 
 …
@@ -134,6 +148,8 @@ Asliye Hukuk Mahkemesince son olarak, Gölcük Devlet Hastanesinde yapılan amel
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6843 E., 2021/5896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778083700)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce; olayla ilgili ...Cumhuriyet Başsavcılığınca yürütülen soruşturma kapsamında Adli Tıp Kurumu 1.
 
@@ -154,11 +170,13 @@ Davanın reddine ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:..
 
 ## Danıştay 10. D. 2019/6885 E., 2021/5895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777653100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce; Adli Tıp Kurumundan alınan bilirkişi raporunda, davacıların çocuğuna uygulanan tıbbi tedavi sürecinde bir eksiklik olup olmadığının söylenemeyeceği, ancak mevcut verilerle idareye atfı kabil bir kusur bulunmadığı yolunda görüş bildirildiği anlaşıldığından, davalı idarenin hizmet kusurundan söz edilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
 
-Davacılar tarafından, çocuklarına başlanılan ilaç tedavisi ve dozlarının karaciğer ve mide iflasına neden olduğu, ilaç dozları ayarlanırken kan tahlili ve karaciğer enzimlerinin de takibi gerekirken koordineli bir şekilde takip yapılmadığından çocuklarının vefat ettiği iddia edilerek maddi ve manevi tazminat istemiyle Yüzüncü Yıl Üniversitesi Rektörlüğü ve doktor İbrahim Tekeoğlu aleyhine 05/03/2012 tarihinde ... Asliye Hukuk Mahkemesinde açılan davanın, Mahkemenin ... tarihli ve E:..., K:... sayılı kararı ile Yüzüncü Yıl Üniversitesi Rektörlüğü bakımından yargı yolu yönünden, ... bakımından ise husumet yönünden reddi ve söz konusu kararın 21/08/2013 tarihinde davacılara tebliği üzerine 09/09/2013 tarihinde bakılan dava açılmıştır.
+Davacılar tarafından, çocuklarına başlanılan ilaç tedavisi ve dozlarının karaciğer ve mide iflasına neden olduğu, ilaç dozları ayarlanırken kan tahlili ve karaciğer enzimlerinin de takibi gerekirken koordineli bir şekilde takip yapılmadığından çocuklarının vefat ettiği iddia edilerek maddi ve manevi tazminat istemiyle Yüzüncü Yıl Üniversitesi Rektörlüğü ve doktor ... aleyhine 05/03/2012 tarihinde ... Asliye Hukuk Mahkemesinde açılan davanın, Mahkemenin ... tarihli ve E:..., K:... sayılı kararı ile Yüzüncü Yıl Üniversitesi Rektörlüğü bakımından yargı yolu yönünden, ... bakımından ise husumet yönünden reddi ve söz konusu kararın 21/08/2013 tarihinde davacılara tebliği üzerine 09/09/2013 tarihinde bakılan dava açılmıştır.
 
 …
 
@@ -169,6 +187,8 @@ Davacılar tarafından, çocuklarına başlanılan ilaç tedavisi ve dozlarını
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6895 E., 2021/5894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775965700)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince; dava dosyasındaki bilgi ve belgeler ile bilirkişi raporunun ve ....
 

@@ -134,6 +134,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İzmir BAM 11. HD 2026/811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207071300)
+
 Davalı ..., kira sözleşmesine konu bonoların kendisine hiçbir zaman teslim edilmediğini, davalılar ... ve ...'ü tanımadığını, bonolarda cirosunun da olmadığını savunarak davanın husumet yokluğu nedeniyle reddine karar verilmesini talep etmiştir.
 
 …
@@ -198,6 +200,8 @@ Bu durumda davalı ..., 6102 sayılı TTK’nın 790. maddesine göre yetkili ha
 
 ## Kayseri BAM 6. HD 2026/574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198403400)
+
 Mahkemece yapılan yargılama sonucunda hükme esas alınan rapora göre takip dayanağı çekteki keşideci imzasının davacıya ait olmadığı, davacının çek bedeli ile sorumlu tutulamayacağı gerekçesiyle davanın kabulüne, davacının çek nedeniyle davalılara borçlu olmadığının tespitine karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
 
 …
@@ -209,6 +213,8 @@ Mahkemenin de kabulünde olduğu üzere, davalı dava konusu icra takibine konu 
 Kayseri 2. Asliye Ticaret mahkemesi'nin 2026/110 Esas sayılı, 03/02/2026 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle davacı vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201804400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, hükme esas alınan bilirkişi raporunda 11.08.2021 keşide yer ve tarihli 85.000,00 TL bedelli çek aslı ile 22.08.2021 keşide yer ve tarihli 70.000,00 TL bedelli, lehtarı ..., keşidecisi davacı ... Şti. olan çek asıllarının arka yüzlerinde bulunan “...” adına atılı 1. ciro imzalarının ve ciro yazılarının davacı ...’ün eli ürünü olmadığı yönünde görüş bildirildiği, dava konusu 11.08.2021 keşide tarihli 85.000,00 TL bedelli davacı ...
 
@@ -225,6 +231,8 @@ Dava, davacıların keşidecisi ve lehtarı olduğu çekler nedeniyle menfi tesp
 Davalı ....Şti. vekili, davalı ... Şti. vekili ve davalılar .... Şti. ve ... vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201784100)
 
 30.11.2021 tarihli içtihatında; somut olayda, lehtarın cirosunun sahte olması nedeniyle birbirini takip eden geçerli ciro zinciri olmadığı için davalı bankanın 6102 sayılı TTK'nın 790. maddesine göre yetkili hamil olduğunu yani kendisine çek üzerinde bulunan hakkın geçtiğini ispat edemediğinden aynı Kanun'un 792. maddesine göre ispat yükünün davacı keşidecide olduğu düşünülemeyeceği, çünkü 6102 sayılı TTK'nın 792. maddesindeki düzenleme, çeki 6102 sayılı TTK'nın 788. maddesine göre geçerli bir ciro ile hakkın devredildiği ve yine 6102 sayılı TTK'nın 790. maddesine göre birbirini takip eden geçerli ciro zinciri ile ispat eden yetkili hamiller için olduğu, bu durumda çeki elinde bulunduran davalı bankanın, çeklerdeki lehtarın cirosunun sahte olması nedeniyle çeklerdeki hakkın geçerli ve birbirine bağlı ciro zinciri ile hak sahibi olduğunu ispat edemediğinden ve keşideciye başvuru hakkı bulunmadığından davanın kabulüne karar verildiğini, YHGK içtihatında değinildiği gibi ciro silsilesinde yer alan bir imzanın sahte olması durumunda ciro silsilesinde kopukluk olacağı yetkili hamilin çekteki hakkını ispat yükünün kendisinde olacağı ,ispat edememe durumunda kopukluktan itibaren lehdara
 ve keşideciye başvurma hakkı bulunmayacağı açıkça ifade edildiğini, istinaf başvurusunun esastan reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Asıl ve birleşen davaların çeklerdeki imza inkarına dayalı olarak borçlu bulunmadığının tespiti ile çeklerin davalı tarafça kötüniyetle iktisap edildiğinden bahisle menfi tespit talepli olarak açıldığı anlaşılmaktadır.

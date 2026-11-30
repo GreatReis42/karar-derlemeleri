@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662022900)
+
 Mahiyetleri gereği özel dava şartları 6100 Sayılı ...nun 114. maddesinde düzenlenen genel dava şartlarından önce incelenmesi gerekmektedir. TTK'nun 5/A maddesindeki düzenlemeye göre, "Bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir."6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A/2. maddesinde "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.
 Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü düzenlenmiştir. 6102 sayılı TTK' nun 4. maddesinde belirtilen uyuşmazlıklardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri olan davalarda, arabuluculuk dava şartı olarak belirlenmiştir. Somut olayda; itirazın iptali ve icra inkar tazminatı davasında davacının davasını görevsiz mahkemede (Asliye Hukuk) açtığı, mahkemece Asliye Ticaret Mahkemeleri'nin görevli olduğu gerekçesiyle görevsizlik kararı verilmesinden sonra yargılamaya görevli Asliye Ticaret Mahkemesi'nce devam edilirken arabuluculuk son tutanağının ibrazı için davacıya 25.11.2020 tarihli ara karar ile 1 haftalık kesin süre verildiği, davacı vekilinin Uyap sistemi üzerinden gönderilen 27.11.2020 tarihli beyan dilekçesi ekinde 18.11.2020 tarihli anlaşamama tutanağını ibraz ettiği ve tutanak tarihinin mahkeme ara karar tarihinden önce olduğu anlaşılmaktadır.
 
@@ -31,6 +33,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın isti
 …
 
 ## İstanbul BAM 13. HD 2021/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642166700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 26/12/2019 tarih ve 2019/1346 D.İş Esas 2019/1367 D.İş Karar sayılı ek kararında; "İİK 265 maddesi uyarınca 26/12/2019 tarihinde duruşmalı olarak itirazın incelenmesine karar verilerek taraflara usulünce tebligat yapılmıştır. İtiyati hacze itiraz eden vekili duruşmaya katılmış olup beyanı alınmış ve alacaklı vekili duruşmaya katılmamıştır.
 
@@ -62,6 +66,8 @@ Ticaret Mahkemesince de dava açılmadan önce arabuluculuğa başvurulmadığı
 
 ## İstanbul BAM 17. HD 2020/1686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591244700)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE Dava, itirazın kaldırılması ve iflas talebine ilişkindir. Dosya kapsamından, temlik edenin davalı şirket hakkında İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyası ile iflas yolu ile adi takip başlattığı, ödeme emrinin borçlu şirkete 30/10/2018 tarihinde tebliğ edildiği, borçlunun yasal süresinde takibe itirazı üzerine takibin durduğu, takip konusu alacağı temlik alan davacının 24/09/2019 tarihinde arabuluculuğa başvurduğu, ancak sonuç alınamadığı ve 25/10/2019 tarihinde anlaşmazlık tutanağı düzenlendiği, eldeki davanın 19/11/2019 tarihinde açıldığı anlaşılmaktadır.Mahkemece, davanın ödeme emrinin tebliğinden itibaren bir yıllık hak düşürücü sürede açılmadığı gerekçesiyle davanın reddine karar verilmiştir. Davacı vekili, alacak vekalet sözleşmesinden kaynaklandığından, tarafların üzerinde serbestçe tasarruf edebileceklerini, bu nedenle dava şartı olan arabulucuk yoluna başvurduklarını, arabulucukta geçen sürenin hak düşürücü sürenin hesabında dikkate alınmayacağını belirterek kararın kaldırılmasını talep etmiştir. Öncelikle eldeki davada, dava şartı olarak arabuluculuk şartının uygulanıp uygulanmayacağının tartışılması gerekir.
 19/12/2018 tarihinde Resmi Gazete’de yayımlanan 7155 sayılı Abonelik Sözleşmesinden Kaynaklanan Para Alacaklarına İlişkin Takibin Başlatılması Usulü Hakkındaki Kanun’un 20. maddesi ile 6102 sayılı Türk Ticaret Kanunu’nun 5. maddesine ek düzenleme getiren 5/A maddesi ile “(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. (2) Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir. “ hükmü getirilmiştir. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 07.06.2012 tarihinde kabul edilerek, 22.06.2012 tarihli Resmî Gazetede yayımlanmıştır.
 Kanunun amacı ve kapsamı 1. maddede, hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesinde uygulanacak usul ve esasları düzenlemek olarak ifade edilmiş, 2. fıkrada ise, bu kanunun yabancılık unsuru taşıyanlar da dahil olmak üzere ancak tarafların üzerinde serbestçe tasarruf edebilecekleri iş ve işlemlerden doğan özel hukuk uyuşmazlıklarının çözümlenmesinde uygulanacağı, aile içi şiddet iddiasını içeren uyuşmazlıkların arabuluculuğa elverişli olmadığı belirtilmiştir.
@@ -74,6 +80,8 @@ Somut olaya gelince, iflas davasının tarafların üzerinde serbestçe tasarruf
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-İstanbul 1. Asliye Ticaret Mahkemesinin 2019/666 Esas, 2019/1101 Karar, 26/12/2019 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2020/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603564100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın arabuluculuğa tabi bir dava olduğu ancak davadan önce arabulucuya başvurulduğuna dair hiçbir belge ve delil olmadığından ve HMK 114/2 maddesi yollamasıyla TTK nın 5/A ve HMK 115.maddesi uyarınca dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf yoluna başvurulmuştur.
 
@@ -88,6 +96,8 @@ Davacı vekili, dava dilekçesinde 2019/93944 dosya numarası ile arabulucuya ba
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜNE; Bakırköy 6.Asliye Ticaret Mahkemesi'nin 23/03/2020 Tarih 2020/218 Esas 2020/254 Karar sayılı hükmünün HMK.'nın 353(1)a-4 gereği KALDIRILMASINA; 2-Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" 3-İstinaf yoluna başvuran davacı tarafından yatırılan 54 …
 
 ## İstanbul BAM 45. HD 2020/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612377400)
 
 Dava, İİK'nun 154 vd maddelerinde düzenlenmiş olan, iflas yoluyla takip sonucu, borçlunun icra takibine itirazı nedeniyle açılan itirazın kaldırılması ve iflas davasıdır.
 

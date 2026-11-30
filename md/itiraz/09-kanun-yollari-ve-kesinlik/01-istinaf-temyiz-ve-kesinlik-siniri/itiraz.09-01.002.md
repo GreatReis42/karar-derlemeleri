@@ -122,6 +122,8 @@ Davalı ... vekili tarafından temyiz olunan Bölge Adliye Mahkemesi kararının
 
 ## Yargıtay 12. HD 2026/1704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209407400)
+
 Somut olayda, alacaklının; 14.970,00 TL asıl alacağın tahsili amacıyla başlatılan örnek 13 takibe borçlu tarafından yapılan itirazın kaldırılması ile mecurdan tahliyesi talebiyle icra mahkemesine başvurduğu, İstanbul Anadolu 16. İcra Hukuk Mahkemesinin 25.01.2024 tarih ve 2023/491 Esas-2024/59 Karar sayılı kararı ile davanın kabulüne, itirazın asıl alacak üzerinden kaldırılmasına, takibin bu miktar üzerinden devamına, davalının davaya konu taşınmazdan tahliyesine karar verildiği, davalı tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 59. Hukuk Dairesinin 07.11.2025 tarih ve 2024/6469 E.- 2025/4629 K. sayılı kararı ile istinaf başvurusunun reddine kesin olarak karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
 …
@@ -189,9 +191,13 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınc
 
 ## Yargıtay 12. HD 2026/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203702100)
+
 Lakin yukarıda açıklanan nedenlerle; tahliye taahhüdüne dayalı itirazın kaldırılması davasında “dava tarihi itibariyle 1 yıllık kira miktarının" kıstas alınması gerektiği görüşündeyim. Şöyle ki, her dava açıldığı tarihteki hukuki şartlar, miktar/değer dikkate alınarak istinaf ve temyiz yasa yolunun açık olup olmadığının "öngörülebilirlik" ilkesi açısından değerlendirilmesi gerekmektedir. Anayasa Mahkemesinin malum/mezkur iptal gerekçesi, yukarıdaki yasal mevzuat hükümleri ve madde gerekçesi bir arada değerlendirildiğinde; tahliye taahhüdüne dayalı icra mahkemesinde açılan itirazın kaldırılması istemi yönünden de dava tarihi (25.08.2022) itibariyle 1 yıllık kira miktarı göz önüne alınarak istinaf/temyiz kesinlik sınırının tespiti gerektiğinden, “…takip tarihi itibariyle bir yıllık kira bedeli...” şeklindeki karar gerekçesindeki açıklama yönünden Dairemizin sayın çoğunluğunun görüşüne katılamıyorum. 10.02.2026 …
 
 ## Yargıtay 12. HD 2026/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203700600)
 
 İİK'nın 269/2. maddesi gereğince borçlu itirazında kira sözleşmesini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse kira sözleşmesi kabul edilmiş sayılır. Bu hükmün anlamı, takibe dayanak kira sözleşmesinin o takip yönünden varlığının ve geçerliliğinin tartışılmayacağıdır. Kira sözleşmesine itiraz etmeyen borçlu İcra mahkemesinde kira sözleşmesini inkar edemez. İnkar etse dahi Kanun'un bu emredici hükmü gereğince icra mahkemesi hakimi kira sözleşmesinin varlığı ve geçerliliği konusunda bir araştırma yapamaz. Çünkü Kanun kira sözleşmesini o takip bakımından çekişmeli olmaktan çıkarmıştır. Maddi hukuk bakımından kira borcu olmasa bile kira sözleşmesine itiraz edilmediği için takip talebinde yazılı miktar o takip dosyası için geçerli kabul edilir. Böylece kira borcunun varlığı Kanun'un hükmü uyarınca çekişmesiz hale geleceği için ayrıca ispatına gerek kalmaz. Borçlu İİK'nın 269/c maddesi çerçevesinde kiranın ödendiğini veya sair bir sebeple istenemeyeceğini icra dairesinde itiraz olarak ileri sürmeli ve anılan maddede yazılı belgelerle ispat etmelidir.
 Borçlunun sair bir sebeple kira borcunun belli bir süre için indirimli olarak istenebileceğine ilişkin itirazını icra dairesinde ileri sürmediği görülmektedir. Bu nedenle ileri sürdüğü itiraz sebeplerini Kanun'da yazılı belgelerle ispat etmelidir. Borçlunun yargılama esnasında kira sözleşmelerine ilişkin farklı beyanları (geçerli sözleşmenin farklı sözleşme olduğu, ek protokol vs.) kesinleşen kira sözleşmesi ve kira borcu karşısında İcra mahkemesince incelenemez. Borçlu bu itirazlarını ancak genel mahkemelerde açılacak bir davada ileri sürebilir.
@@ -201,6 +207,8 @@ Borçlunun sair bir sebeple kira borcunun belli bir süre için indirimli olarak
 Belirtilen tüm bu nedenlerle; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının ONANMASINA karar verilmesi gerektiğinden …
 
 ## Yargıtay 11. HD 2026/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202935700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıdan 777.516,02 TL alacaklı olduğunu, davalı şirket hakkında ...İcra Müdürlüğünün 2021/2997 E. sayılı dosyası ile ticari alacak nedeni ile icra takibi başlatıldığını, davalının haksız olarak borca itiraz ettiğini, hem müvekkilinin hem de davalının ticari kayıtlarında davalı şirketin müvekkiline borçlu olduğunun görüldüğünü, davalının itirazının haksız olduğunu, davalının borçlarından kurtulmak için mal kaçırma çabası içerisinde olduğunun küçük olan ilde herkes tarafından bilindiğini ileri sürerek itirazın iptaline, %20'den aşağı olmamak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

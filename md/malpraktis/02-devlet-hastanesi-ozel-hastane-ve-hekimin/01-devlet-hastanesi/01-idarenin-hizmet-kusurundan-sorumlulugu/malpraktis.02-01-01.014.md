@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2013/4292 E., 2018/1953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415329000)
+
 Davanın Özeti : 28/09/2011 tarih ve 39617 sayılı Onay ile yürürlüğe konulan na Bağlı İlçe Devlet Hastanelerinde Entegre Sağlık Hizmeti Sunulmasına İlişkin Usul ve Esaslar Hakkında Yönergenin; anılan düzenleme ile koruyucu sağlık hizmetleri ile tedavi edici sağlık hizmetlerinin bir araya getirilerek entegre sağlık hizmet modeli şeklinde yeni bir hizmet sunum modeli oluşturulduğu, böylesi bir hizmet sunum modelinin Kanun ya da Yönetmelik ile düzenlenmesi gerektiği; Yönerge'de geçen "ilçe devlet hastanesi" tanımının Yataklı Tedavi Kurumları İşletme Yönetmeliği'nde mevcut tanıma uymadığı; bu düzenleme ile hastanelerin sağlık ocaklarına dönüştürülmesinin amaçlandığı; E-II ve E-III grubu İlçe Devlet Hastanelerinin de kapatılarak aile hekimliği merkezine dönüştürüldüğü, bu yünüyle düzenlemenin hukuka aykırı olduğu; yeni hizmet sunumunda personele yönelik olarak yapılan düzenlemenin özlük haklarının ihlali niteliğinde olduğu;
 E-II ve E-III grubu İlçe Devlet Hastanelerinde 6'dan az hekim bulunması halinde acil nöbetlerinin yardımcı sağlık personeli tarafından tutulacağı hususunun düzenlendiği; muayene yetkisi bulunmayan, tanı koyma ve tedavi etme yetki ve bilgisi olmayan yardımcı sağlık personeline çok ağır bir sorumluluk yüklendiği; düzenlemenin kamu yararı ve hukuka aykırı olduğu; ek ödeme mevzuatında düzenlenmeyen bir hususun Yönerge ile düzenlendiği, belirtilen nedenlerle anılan Yönergenin tümünün şekil, sebep ve amaç unsurları yönünden hukuka ve normlar hiyerarşisine aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
@@ -36,6 +38,8 @@ Yönergenin 8. maddesi ile yardımcı sağlık personeline hasta muayene etme, t
 Açıklanan nedenlerle, 28/09/2011 tarih ve 39617 sayılı Onay ile yürürlüğe konulan na Bağlı İlçe Devlet Hastanelerinde Entegre Sağlık Hizmeti Sunulmasına İlişkin Usul ve Esaslar Hakkında Yönerge'nin İPTALİNE …
 
 ## Danıştay 15. D. 2017/2232 E., 2017/6560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380765200)
 
 İstemin Özeti : Davacının …
 
@@ -65,6 +69,8 @@ Açıklanan nedenlerle; temyiz isteminin reddine, …. Mahkemesi 2. Dairesi'nin 
 
 ## Danıştay 15. D. 2013/2688 E., 2017/1278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343705400)
+
 Davanın Özeti : 25.03.2010 tarih ve 27532 mükerrer sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinin 6.2.24.B maddesinin; sayılan etken maddeli ilaçların kardiyoloji uzman hekimleri dışında hekimlerce reçete edilmesi halinde kamu sağlığı açısından sorun doğacağı, KOAH hastalığının şiddetini ve yaşam kalitesine etkisini değerlendirme ve uygun tedaviyi belirlemede bu hastalığa bağlı sistemik etkilerin ve ek hastalıkların dikkate alınması gerektiği, kardiyak ilaçların ve KOAH tedavi ilaçlarının kardiyovasküler komplikasyonlar yönünden araştırılması ve klinik pratiğe aktarılması gerektiği, KOAH gibi havayolu hastalıklarında inhaler tedavinin en etkili uygulama olduğu, KOAH ile kardiyolojinin ilişkisinin her geçen gün arttığı, dava konusu maddenin 2. fıkrasında rapor düzenleme yetkisi olan hekimlerin sıralandığı, bu hekimlere kardiyoloji hekimlerinin dahil edilmemesinin kamu yararına aykırı olduğu, kardiyoloji uzman hekimlerince reçete yazılmasını sınırlayan düzenlemenin tıp bilimine ve hekimlerin aldığı uzmanlık eğitimine uygun olmadığı ileri sürülerek iptali istemiyle açılmıştır.
 
 Savunmanın Özeti :
@@ -73,6 +79,8 @@ sağlığı ve hastalıkları uzmanları tarafından raporu düzenlenmiş tüm h
 
 ## Danıştay 15. D. 2016/3335 E., 2016/4715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257997800)
+
 İdare hukuku ilkeleri ve Danıştay'ın yerleşik içtihatlarına göre, zarar gören kişinin hizmetten yararlanan durumunda olduğu ve hizmetin riskli bir nitelik taşıdığı hallerde, idarenin tazmin yükümlülüğünün doğması için; zararın oluşması ve bu zararın, idarenin hizmet kusuru sonucu meydana gelmiş olması gerekmektedir. Bünyesinde risk taşıyan hizmetlerden olan sağlık hizmetinden yararlananın zarara uğraması halinde, bu zararın tazmini, idarenin hizmet kusurunun varlığı halinde mümkün olabilir.
 
 …
@@ -80,6 +88,8 @@ sağlığı ve hastalıkları uzmanları tarafından raporu düzenlenmiş tüm h
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:...; K:... sayılı kararının maddi tazminat isteminin reddi ile manevi tazminat isteminin kısmen reddine ilişkin kısımlarının ONANMASINA …
 
 ## Danıştay 15. D. 2013/4462 E., 2016/4033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222255000)
 
 Davacılar tarafından, hukuka aykırı olduğu ileri sürülerek, anılan İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -105,9 +115,13 @@ Açıklanan nedenlerle, .. 1. İdare Mahkemesi'nin … tarih ve E:…. sayılı 
 
 ## Danıştay 15. D. 2016/4408 E., 2016/3585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221565600)
+
 Öte yandan, davacıların, idarenin hizmet kusuru nedeniyle engelli kaldığından bahisle uğranıldığı ileri sürülen maddi ve manevi zararın tazminine karar verilmesi istemiyle açılan bu dava, Danıştay'da ilk derece görülecek dava niteliği taşımadığından, uyuşmazlığın görüm ve çözümü yukarıda açıklanan kanun hükümleri uyarınca idare mahkemesinin görev alanı içinde bulunmakta olup, davacının doğum sonrasında konrollerinin ... Kadın Doğum, Çocuk Sağlığı ve Hastalıkları Eğitim ve Araştırma Hastanesi'nde gerçekleştirildiği dikkate alındığından uyuşmazlığın görüm ve çözümünde yetkili yer mahkemesinin 2577 sayılı Kanun'un 36 (b) maddesi uyarınca Ankara İdare Mahkemesi olduğu sonucuna varılmıştır.
 
 ## Danıştay 15. D. 2013/4153 E., 2016/3522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210859800)
 
 İstemin Özeti : 30.06.2009 tarihinde V......Devlet Hastanesi'nde yapılan ameliyat sırasında davacıların çocukları İ.... H.....'nın boğazında gazlı bez unutulduğundan bahisle uğradıklarını iddia ettikleri zararın tazmini talebiyle 06.11.2009 tarihinde yaptıkları başvurunun reddine dair 28.12.2009 gün ve 49724 sayılı işlemin iptali ile davacılardan her birisi için 10.000,00 TL olmak üzere toplam 30.000,00 TL manevi zararın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tazmini istemiyle açılan davada; ... 2. İdare Mahkemesi'nce, olayda davacıların çocuğu İ....... .....'nın, 30.06.2009 tarihinde V.... Eğitim Ve Araştırma Hastanesine tekrarlayan bademcik iltihabı, boğazda ağrı, şişlik ve burun tıkanıklığı şikayetleri ile başvuruda bulunduğu, burada görevli Op. Dr. S...
 T.... tarafından yapılan muayene ve tetkikler neticesinde, kronik tonsillit tanısı ile hastalığın tedavisi için cerrahi operasyon yapılmasına karar verilerek 02.07.2009 tarihinde ameliyat edildiği, ertesi gün taburcu edildiği, 06.07.2009 tarihinde kontrole geldiği, yapılan kontrolde şikayetlerinin zamanla geçeceği söylenerek gönderildiği, şikayetlerinin artması üzerine 09.07.2009 tarihinde 8 nolu Sağlık Ocağına başvurduğu, aynı gün dizanteri teşhisi ile Acil Pediatri Polikliniğine sevk edildiği, burada kendisine ilaç yazılarak gönderildiği, bu ilaçları da kullanmasına rağmen şikayetlerinin geçmediği, annesi ile birlikte 15.07.2009 tarihinde Özel D.... H....
@@ -120,6 +134,8 @@ Açıklanan nedenlerle, temyiz isteminin reddine, ... 2. İdare Mahkemesi'nin ..
 
 ## Danıştay 15. D. 2015/8934 E., 2016/2093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500041100)
+
 İdare Mahkemesince;..... Eğitim ve Araştırma Hastanesi tarafından düzenlenen 29.08.2008 tarihli ilk sağlık kurulu raporunda davacının (%74) özürlü olduğu ve özrünün sürekli olduğunun belirtildiği dikkate alındığında, davacının bu tarih itibariyle özrünün geçici olmadığı ve idarenin kusurlu eylemi nedeniyle zarara uğradığını öğrendiği ve dava açma süresinin başladığının kabulü gerektiği, bu durumda, kalıcı özrün öğrenildiği tarih olan 29.08.2008 tarihinden itibaren bir yıl içinde başvuru yapılıp dava açılması gerekirken, bu süre geçirildikten sonra 23.12.2013 tarihinde açılan davanın süre aşımı yönünden reddine karar verilmiştir.
 
 …
@@ -127,6 +143,8 @@ Açıklanan nedenlerle, temyiz isteminin reddine, ... 2. İdare Mahkemesi'nin ..
 Açıklanan nedenlerle, temyiz istemlerinin reddine, ... İdare Mahkemesi'nin... günlü, E:...; K:... sayılı kararının belirtilen GEREKÇEYLE ONANMASINA …
 
 ## Danıştay 15. D. 2013/12 E., 2016/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212120900)
 
 Davacı tarafından, iptali istenen maddeler nedeniyle özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularında yapılan diş tedavi bedellerinin Kurumca karşılanmasında, ödenecek miktarın, tedavinin yapıldığı ildeki en düşük fatura miktarı olarak belirlenmesinin, hukuk devleti ilkelerinden olan hukuki güvenlik ilkesine aykırılık oluşturduğu, gerek hasta ve gerek diş tedavisini yapacaklar için miktarı belli olmayan bir tedaviden kaçınılmasına neden olunduğundan sağlık hakkına ve sosyal devlet ilkesinin işletilmesine engel oluşturduğu ileri sürülerek iptali istenilmektedir.
 
@@ -148,6 +166,8 @@ Açıklanan nedenlerle, 09.11.2012 tarih ve 28462 sayılı Resmi Gazete'de yayı
 
 ## Danıştay 15. D. 2015/9922 E., 2016/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174377100)
+
 İstemin Özeti : Davacının ........Hastanesinde 04.06.2007 tarihinde yapılan omurilik ameliyatında hizmet kusuru nedeniyle oluştuğu ileri sürülen 100.000,00-TL manevi, 3.000,00-TL maddi zararın; ameliyat sonrası bir hafta hastanede kaldığı, ikinci hafta dikişler alınarak taburcu edildiği, daha sonra ameliyat yerinde iltihap oluştuğu, tekrar kliniğe yatırılığı, ameliyat sonrası rahatsızlığın geçmemesi üzerine yeniden başvuruda bulunduğu, bu sefer ameliyat bölgesinde parça unuttuklarını beyan ettikleri, bunun üzerine........Devlet Hastanesinde çekilen röntgen filminde iki adet iğne ucu kaldığının öğrenildiği, bu durumdan kendisine haber verilmediği, olayın öğrenilmesinden itibaren ölüm ve felç olma, stres ve korkuyla hayatını sürdürdüğü ileri sürülerek olay tarihinden işleyecek yasal faizi ile birlikte tazminine karar verilmesi istemiyle açılan dava sonucunda, …
 
 …
@@ -161,6 +181,8 @@ davanın reddi yolunda verilen kararın, kabule ilişkin kısmının hukuka uygu
 Açıklanan nedenlerle; temyiz isteminin reddine,… 3. İdare Mahkemesi'nin … tarih ve … sayılı kararının ONANMASINA …
 
 ## Danıştay 12. D. 2012/9507 E., 2015/5347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176168900)
 
 Eğitim ve Araştırma Hastanesi’nde 657 sayılı Kanun’un 4/B maddesi uyarınca sözleşmeli personel statüsünde görev yapmakta iken görevinden ayrılarak askere giden davacının, askerlik dönüşü görevine başlamak için yaptığı başvurunun reddine ilişkin 20.02.2008 tarih ve 21059 sayılı işlemin …
 
@@ -185,6 +207,8 @@ sayılı kararın, dilekçede yazılı nedenlerle 2577 sayılı İdari Yargılam
 Açıklanan nedenlerle, davacının temyiz isteminin kabulü ile Mahkeme kararının bozulmasına …
 
 ## Danıştay 15. D. 2013/2164 E., 2014/3688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83903300)
 
 5326 sayılı Kabahatler Kanunu'nun 19. maddesindeki emredici hüküm gereği bir meslek ve sanatın yerine getirilmemesi, işyerinin kapatılması, ruhsat veya ehliyetin geri alınması gibi idari yaptırımları düzenleyen mevzuatta bu Kanunun genel hükümlerine uygun değişiklik yapılması gerekmesine rağmen özel hastaneler mevzuatında bu konuya ilişkin herhangi bir düzenleme yapılmamıştır. Ancak cezai niteliği ağır basan bu tür idari yaptırımların dava konusu edilmesi halinde bu düzenlemenin gözardı edilerek karar verilmesi mümkün olmadığı gibi, kendisine söz konusu yaptırımın uygulandığı kişileri günümüz temel ceza hukuku ilkesi olan lehe kanun uygulamasından faydalandırmak suretiyle hukuk güvenliği sağlanması gerektiğinde de kuşku bulunmamaktadır.
 Nitekim Avrupa İnsan Hakları Mahkemesinin Evrenos Önen/Türkiye (Başvuru Numarası 29782/02) davasında, idari düzenlemelere uymadığı gerekçesiyle para cezasına çarptırılan başvurucunun, tesis edilen idari işlemlerin iç hukukta “cezai” olarak sınıflandırılmamasına rağmen, suçun niteliğini, başvuranın maruz kaldığı cezanın niteliğini ve ciddiyet derecesini göz önüne alarak, başvurana verilen para cezasının Avrupa İnsan Hakları Sözleşmesi uyarınca “cezai” olduğu görüşüne varılarak olayı Sözleşmenin 6. maddesi çerçevesinde değerlendirmiş ve ihlal kararı vermiştir.
@@ -215,6 +239,8 @@ Açıklanan nedenlerle, … İdare Mahkemesinin … tarih ve E:.., K:… sayıl�
 
 ## Danıştay 1. D. 2011/74 E., 2011/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18442200)
+
 10.9.1982 tarihli Yataklı Tedavi Kurumları İşletme Yönetmeliğinin 110 uncu maddesinde, eğitim ve araştırma hastanelerinin Sağlık Bakanlığınca atanacak baştabipler tarafından yönetileceği, baştabiplerin kurumun tıbbi, idari ve eğitim hizmetlerinin en iyi şekilde yürütülmesini sağlayacağı, bu hizmetlerin yapılmasını izleyeceği, denetleyeceği, kurumda bulunan bütün fenni alet ve cihazlarla ecza ve laboratuvar malzemesinin, eşya, mefruşat ve demirbaşların icabına göre saklanmalarını, kullanılmalarını, bozulanların mevzuata uygun olarak onarımlarını sağlayacağı, 111 inci maddesinde de Baştabip yardımcısının her hususta baştabibe yardım edeceği düzenlenmiştir.
 
 Dosyanın incelenmesinden, 2003 doğumlu …’ın nefes alma zorluğu şikayetiyle …
@@ -226,6 +252,8 @@ arasında iki ayrı hastaya daha anestezi verdiği, anestezi uygulaması doğru 
 satın alınması için Hastane idaresine talepte bulunulduğu, Satın Alma Komisyonu Başkanı Başhekim Yardımcısı … tarafından 2006 yılı içerisinde söz konusu cihazların alımının bütçe imkanları doğrultusunda gerçekleştirilemeyeceğinin bildirildiği, …’ın ameliyatından sonra ameliyathaneye yeni pulse oksimetre cihazlarının alındığı, ancak söz konusu ameliyatta, pulse oksimetre cihazının ve bu cihazın monitöre girişini sağlayan probunun olmamasından dolayı hastanın solunumunun anestezi ekibince gözle kontrol edildiği, bu nedenle oksijen seviyesinin anlık olarak takip edilemediği, tüpün soluk borusundan çıkıp yemek borusuna girdiğinin erken tespit edilemediği, gerekli müdahalenin geciktiği, oksijensizliğe bağlı olarak hastanın sakat kaldığı, hastanın bu duruma gelmesinde Hastane ameliyathanesinde hasta takibine yarayan ve komplikasyonlara karşı erken uyarı sağlayan gerekli teknik ve elektronik donanımı kurmayan hastane idaresinin sorumlu olduğu, bu nedenlerle … ve …’a isnat edilen eylemin haklarında soruşturma yapılmasını gerektirecek nitelikte bulunduğu anlaşıldığından, itirazın kabulüyle, yetkili merci kararının … ve … için soruşturma izni verilmemesine ilişkin kısmının kaldırılmasına …
 
 ## Danıştay 10. D. 2009/3329 E., 2011/52 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18453400)
 
 181 sayılı Sağlık Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 2. maddesinde; Bakanlığın görevleri ayrıntılı olarak düzenlenmiş; 43. maddesinde, Bakanlığın, kendisine yasayla verilen görevleri yürütürken, bu hizmetleri tüzük, yönetmelik, tebliğ, genelge ve diğer idari metinlerle düzenlemekle görevli ve yetkili olduğu kurala bağlanmıştır.
 
@@ -239,6 +267,8 @@ Açıklanan nedenlerle, 23.12.2008 tarih ve 27089 sayılı Resmi Gazete'de yayı
 
 ## Danıştay 10. D. 2008/2007 E., 2010/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18468200)
+
 Düşüncesi : Davacılardan ...'ın, …
 
 …
@@ -250,6 +280,8 @@ Hastanesinde yaptığı doğum sonrasında anal sfinkter yetmezliği oluşmasın
 Açıklanan nedenlerle, 2577 sayılı Yasanın 49. maddesine uygun bulunan davacının temyiz isteminin kabulüyle, ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının, maddi ve manevi tazminatın reddine ilişkin kısımlarının BOZULMASINA; davalı idarenin temyiz isteminin reddi ile 1.000 TL maddi ve 15.000 TL manevi tazminatın kabulüne ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2005/3719 E., 2007/4316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18343700)
 
 Ayrıca Adli Tıp 3. İhtisas Kurulu tarafından düzenlenen raporda; davacılar murisine uygulanan tedavinin yerinde olduğu, sağlık personeline yüklenecek bir kusur olmadığı belirtilmekle birlikte, yoğun bakım ünitesinin şartları konusunda değerlendirme yapılmamakta; ancak, ölüm olayının yoğun bakımdaki davacılar murisinin maskesini çıkarması sonucunda oluştuğu ifade edilmektedir. Bu nedenle, olayla ilgili Yüksek Sağlık Şurası kararına itibar edilmesi gerekmektedir.
 

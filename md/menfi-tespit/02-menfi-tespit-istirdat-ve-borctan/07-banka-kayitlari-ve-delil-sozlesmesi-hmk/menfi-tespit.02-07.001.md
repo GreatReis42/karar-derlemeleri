@@ -34,6 +34,8 @@ Bilirkişi Ek Raporuna göre; banka kayıtlarına göre, hesabın kat edildiği 
 
 ## Yargıtay HGK 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039007400)
+
 Davacı vekili; müvekkili şirketin sipariş usulü ile davalı şirketten krema (ham yağ) satın aldığını, bu kapsamda Ziraat Bankası A.Ş'ye ait 0012038 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli ve Türk Ekonomi Bankası A.Ş'ye ait 7128900 seri numaralı 07.10.2015 keşide tarihli 150.000,00 TL bedelli iki adet çekin davalıya verildiğini, sipariş maksatlı olarak önceden verilen çeklere karşılık kremaların müvekkiline teslim edilmediğini ileri sürerek müvekkilinin söz konusu çekler nedeniyle davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı, usulüne uygun tebligata rağmen davaya cevap vermemiştir.
@@ -48,6 +50,8 @@ A.Ş'ye karşı borçlu olmadığı, ancak söz konusu çek üzerinde çekin ban
 Birleşen dava yönünden davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2023/1068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976700100)
 
 4\.
 
@@ -122,6 +126,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2026/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203853200)
+
 Davalı vekili cevap dilekçesinde; senetteki keşideci...Yapı...Ltd.
 
 …
@@ -131,6 +137,8 @@ Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması ger
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180444200)
 
 Davalı vekili cevap dilekçesinde; müvekkili bankanın Gaziantep Ticari Şubesi ve dava dışı kredi borçlusu ... Gıda ve Kimya A.Ş. arasında GKS imzalandığını, bu sözleşmeleri davacı kefillerin de müteselsil kefil sıfatıyla imzaladığını, anılan sözleşmeye istinaden nakdi ve gayrinakdi krediler kullandırılmış olduğunu, kredinin ihtarname ile muaccel hale getirildiğini, davacıların müvekkili bankaya borçlarının olmadığı yönündeki iddialarının hiçbir dayanağının olmadığını savunarak davanın reddini istemiştir.
 
@@ -145,6 +153,8 @@ Borca Mahsuben Alınan Senet" açıklaması düşülmüş olup davaya konu bonon
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174297200)
 
 Davacılar vekili dava dilekçesinde; davalının 14.07.2011 tanzim, 02.08.2013 vade tarihli 15.000.000,00 TL bedelli senede dayalı olarak müvekkilleri aleyhine takip başlattığını, senetteki imzaların müvekkili şirket yetkilileri ... ve ...'e ait olmadığını, müvekkillerinin icra hukuk mahkemesinde borca ve imzaya itiraz ettiklerini, davanın derdest olduğunu, davalı hakkında ceza soruşturmasının da devam ettiğini, davalının icra dosyasına sunduğu ve müvekkili şirkete ait olduğu iddia edilen imza sirkülerinin de müvekkilince düzenlenmediğini, şirkette bir ara çalışan ve şirketin katıldığı sözleşmeleri imzalama yetkisi verilen E. ...'a ait olduğunu, anılan kişi hakkında da suç duyurusunda bulunduklarını, davalının davacılar aleyhine benzer nitelikteki 8 adet senede dayalı olarak da icra takibi başlattığını ve anılan senetlerdeki imzalara da itiraz edildiğini ileri sürerek müvekkillerinin Ankara 27.
 
@@ -164,6 +174,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vek
 
 ## Yargıtay 3. HD 2025/4888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184982900)
+
 Davacı vekili; davalı şirketin borcu dolayısıyla verilen ve davalı ... adına kayıtlı meskenin tapu kaydı üzerine .. Tapu Sicil Müdürlüğünün 11.06.2009 tarihli ve ... yevmiye nolu ipotek belgesi ile müvekkili lehine 2. derecede ipotek tesis edildiğini, borcun ödenmemesi üzerine davalılar hakkında İzmir 6. İcra Müdürlüğünün 2013/2573 E. sayılı dosya ile ipoteğin paraya çevrilmesi yoluyla icra takibi başlatıldığını, davalıların takibe yetki ve esas yönünden itiraz ettiklerini, itiraz üzerine takibin durduğunu ileri sürerek; itirazın iptaline ve davalılar lehine inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -179,6 +191,8 @@ Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165727700)
 
 Davacı vekili dava dilekçesinde; davalı şirketin ortağı ...'ın davacı şirketin de kurucu ortağı olduğunu, hisselerini önce eşine sonrasında kayınvalidesine devretmekle fiili ortaklığının devam ettiğini, davalı tarafça icra takibine konu iki adet faturanın yazılım programına ilişkin olduğunu, ancak fatura içeriği programın müvekkiline teslim edilmediğini, faturaya konu yazılımın ... denetiminde üretilmesi gerektiğini, fatura içeriği teslim edilmediğinden faturaların bedelsiz kaldığını ileri sürerek müvekkilinin, davalı tarafından düzenlenen iki adet faturadan dolayı borçlu olmadığının tespiti ile icra takibinin iptaline karar verilmesini talep etmiştir.
 
@@ -196,6 +210,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2025/4122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164364600)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri aleyhinde Akçaabat İcra Dairesinin 2020/3709 E. sayılı dosyasında 42.000,00 USD miktarlı bonoya dayalı takip başlatıldığını, müvekkillerinin bonodan doğan borcunun 40.000,00 USD'lik kısmını elden davalının oğlu ve temsilcisine ödediğini ancak akrabalık ilişkisi ve kalan bakiye nedeniyle bononun teslim edilmediğini, daha sonra anılan takibin haksız şekilde açıldığını, müvekkillerinin aleyhlerinde başlatılan takip miktarı kadar borçları bulunmadığını ileri sürerek müvekkillerinin davalıya 40.000,00 USD borçlu olmadıklarının tespiti ile takibin bu miktar kadar iptaline ve bu miktar üzerinden kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -211,6 +227,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157913100)
 
 Davacı vekili; davacı ile davalı ... A.Ş. (...) arasında imzalanan 19.09.2017 tarihli gayrimenkul satış vaadi sözleşmesi ile 2945 ada, 59 nolu parselde bulunan taşınmaz üzerindeki ...
 

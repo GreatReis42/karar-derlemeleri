@@ -38,6 +38,8 @@ Menfi tespit davası, alacağın tahsiline yönelik olmaması nedeniyle itirazı
 
 ## İzmir BAM 20. HD 2024/1476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089689900)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile dava dışı ... A.Ş ... Şubesi arasında imzalanan genel kredi sözleşmesine istinaden, davalı şirkete kredi açılıp kullandırıldığını, müvekkilinin bu genel kredi sözleşmesinin kefili olup ...
 
 …
@@ -63,6 +65,8 @@ Asıl davada davacı ... vekilinin, Birleşen İzmir 8. Asliye Hukuk Mahkemesi'n
 
 ## İstanbul BAM 44. HD 2024/1413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063122300)
+
 Asliye Ticaret Mahkemesi'nin 09.05.2024 tarihli ara kararının kaldırılarak ihtiyati tedbir taleplerinin reddine hükmedilmesi halinde haklılığı sabit olan müvekkilinin yaşayacağı maddi ve manevi zorluklar tasvir dahi edilemeyeceğini, davalının istinaf sebeplerinin reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Talep, ihtiyati tedbir kararının kaldırılması istemine ilişkindir. Davacı vekilinin dava dilekçesinde; müvekkilinin davalılara borçlu olmadıklarının tespiti ile İstanbul Anadolu ... İcra Müdürlüğü'nün ... E. sayılı icra dosyası ile başlatılan takibin şimdilik 100.000,00 USD üzerinden iptalini talep ettiği, davaya konu İstanbul Anadolu ...İcra Müdürlüğünün ...
 Esas sayılı dosyası incelendiğinde; takibin 500.000,00 USD asıl alacak ve 13.184,95 USD işlemiş faiz üzerinden başlatıldığı, davacı vekilinin daha sonra 09/05/2024 tarihli dilekçesi ile dava değerini takipte kesinleşen miktar üzerinden artırdığı, dosyanın heyete tevdi edildiği, mahkeme heyetince davacının adli yardım talebinin kabulüne, ihtiyati tedbir talebinin teminatsız olarak kabulüne karar verildiği anlaşılmıştır.Davalı vekilinin menfi tespit davasının kısmi dava olarak açılamayacağı, davacının Türkiyede ikameti olmadığından ve harcın noksan alındığına yönelik itirazlarının, gerek davacı tarafça dava değerinin arttırılarak adli yardım talebinin kabul edilmiş olması, gerekse ileri sürülen istinaf sebebinin dava şartlarına ilişkin olup ilk derece mahkemesince bu yönde verilmiş nihai bir karar da bulunmadığından bu aşamada ileri sürülen istinaf sebebi yerinde görülmemiştir.Davacı vekilinin dava dilekçesinde İstanbul Anadolu ... İcra Müdürlüğünün ... E.
 Sayılı icra dosyasına konu 500.000 USD bedelli senedin teminat senedi olduğunu ve senet nedeniyle borçlu bulunmadığını ileri sürmüş ancak dava dilekçesi sunmuş ve istem kısmında şimdilik 100.000 USD borçlu olmadığının tespit ile takibin bu miktar üzerinden iptaline karar verilmesini talep etmiştir.
@@ -83,6 +87,8 @@ Somut olaya gelince; menfi tespit davası 1. Kalite koyun derisi satımı kapsam
 
 ## İstanbul BAM 14. HD 2024/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065104300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı vekili Bakırköy ... İcra Müdürlüğü’nün ...
 
 …
@@ -99,12 +105,16 @@ HÜKÜM: Yukarında açıklanan gerekçelerle;HMK'nın 353/1.b.2 maddesi uyarın
 
 ## İstanbul BAM 44. HD 2024/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038080500)
+
 Esas sayılı dosyası incelendiğinde; takibin 500.000,00 USD asıl alacak ve 13.184,95 USD işlemiş faiz üzerinden başlatıldığı ancak eldeki menfi tespit davasının 100.000,00 USD üzerinden açıldığı görülmüştür.Mahkemece, icra veznesine giren paranın 288.000,00 TL 'lik kısım ve buna isabet eden ferilerinin alacaklıya ödenmemesi şeklinde tedbirin uygulanmasına karar verildiği anlaşılmıştır.Davalı vekilinin menfi tespit davasının kısmi dava olarak açılamayacağı, davacının Türkiyede ikameti olmadığından ve harcın noksan alındığına yönelik itirazlarının dava şartlarına ilişkin olup ilk derece mahkemesince değerlendirilmesi gerektiği, bu hususta mahkemece verilmiş karar bulunmadığından, bu aşamada istinaf incelemesinin yapılamayacağı anlaşılmıştır. Davacı vekilinin dava dilekçesinde İstanbul Anadolu ... İcra Müdürlüğünün ... E. Sayılı icra dosyasına konu 500.000 USD bedelli senedin teminat senedi olduğunu ve senet nedeniyle borçlu bulunmadığını ileri sürmüş ancak dava dilekçesi sunmuş ve istem kısmında şimdilik 100.000 USD borçlu olmadığının tespit ile takibin bu miktar üzerinden iptaline karar verilmesini talep etmiştir.
 Kısmi davaya ilişkin olarak HMK 109/1 maddesinde; talep konusunun niteliği itibariyle bilinebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir hükmü düzenlenmiştir. Dosyanın UYAP üzerinden yapılan incelemesinde davacı vekilinin 09/05/2024 tarihli dilekçesi ile dava değerini takipte kesinleşen miktar üzerinden arttırdığı ve takibe konu borç yönünden borçlu bulunmadığının tespitini talep ettiği, İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nce 24/04/2024 tarihli duruşmada dosyanın heyete tevdi edildiği, İstanbul Anadolu 7. Asliye Ticaret Mahkemesi heyetinin 09/05/2024 tarihinde duruşmada, davacının adli yardım talebinin kabul edildiği ve 2 nolu duruşma ara kararı ile teminatsız olarak tedbir kararı verildiği anlaşılmakla, istinaf başvurusu konusuz kaldığından, davalı vekilinin istinaf başvurusunun kısmen kabulüne, mahkeme kararının 6100 Sayılı HMK 353/1-b-2 maddesi gereğince kaldırılmasına, davalı itirazı konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KISMEN KABULÜNE, 2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 26/01/2024 tarihli 2023/558 E sayılı ara kararının 6100 Sayılı HMK 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/1068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050262500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından açılmış davaya dayanak tüm beyanlar ve delillerin haksız mesnetsiz olduğundan kötüniyetli açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -137,6 +147,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İstanbul BAM 43. HD 2024/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059280400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " , ...İzah olunan gerekçeler ile davanın kabulü ile davacı şirketin İstanbul Anadolu ... İcra müdürlüğünün ...
 
 …
@@ -150,6 +162,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2024/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041334400)
+
 Ltd. Şti'nin çekleri teslim almasına rağmen taahhüt ettiği işleri yapmadığını, davalı faktoring şirketinin elinde olan dava konusu 3 adet çek yönünden davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir. ... Bankası'na ait 15/12/2017, 19/01/2018 ve 16/02/2018 keşide tarihli çeklerde keşidecinin ... Ltd Şti lehtarın ... Tic. Ltd. Şti, olduğu ve her bir çekin 20.000,00 TL bedelli olduğu görülmüştür. 18/09/2017 tarihli faturaların ... Tic. Ltd. Şti tarafından ... Ltd Şti adına kesildiği, alacak bildirim formunda faturaların numarasının yer aldığı çek tevdi bordrosunun yer aldığı görülmüştür.Mahkemece bilirkişi incelemesi yaptırıldığı, 13/08/2020 tarihli bilirkişi raporunda özetle; Asıl dosyada;Davacının Davalı şirkete avans ödemesi olarak verilen ve dava konusu edilen 3 adette toplam 60.000,00 TL bedelli çeklerden dolayı 52.438.48 TL alacaklı durumda olduğu. Davalı ...
 Ltd Şti tarafından mal teslim taahhüdü karşılığı avan olarak alınan çeklerden dolayı teslim taahhüdünde bulunulan malların davacıya testim edilmediğinden söz konusu çeklerden 52.438.48 TL'lık kısmın konusuz kaldığı ve işbu çeklerden 52.438.48 TL'lık kısmından borçlu olunmadığının kabulü gerektiği, Birleşen dosyada; İşbu raporun değerlendirme başlığı altında özetlenen bilgiler çerçevesinde davacının 52.438.48 TL'lık kısımdan da borçlu olup olamayacağına ilişkin yapılan değerlendirmeler çerçevesinde, faktöring İşlemine konu edilen faturalardan iki adet faturanın davacı şirket kayıtlarında bulunmadığı, faktoring işleminin de fatura tarihleri olan 18.09.2017 tarihinde gerçekleştirilmiş olması ile Söz konusu faturaların davalı ... A.Ş tarafından her hangi bir araştırma, sorgulama yapılamadığını veya söz konusu faturalar konusu davalı ... Ltd Şti tarafından taahhüt edilen malların davacı şirkete teslim edilmediği bilgisi ile Faktöring işlemi yapıldığı ve birleşen dosyadan da davacının 52.438.48 TL'lık kısmından borçlu olmadığının kabulü gerekeceği belirtilmiştir.Bilirkişi raporunda davacı ve davalı faktoring şirketinin ticari defter ve belgeleri incelenmiştir.
 
@@ -158,6 +172,8 @@ Ltd Şti tarafından mal teslim taahhüdü karşılığı avan olarak alınan ç
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 13. Asliye Ticaret Mahkemesi'nin 06/01/2021 tarih ve 2018/997 E., 2021/21 K. sayılı kararına karşı Birleşen davada davalı ... A.Ş. vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2024/735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072779000)
 
 Davalı tarafa usulüne uygun tebligat yapılmış olup, yazılı cevap dilekçesi verilmemiştir.
 
@@ -170,6 +186,8 @@ Davalı tarafa usulüne uygun tebligat yapılmış olup, yazılı cevap dilekçe
 
 ## İstanbul BAM 44. HD 2024/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035553400)
+
 Kazakistan'da ... firmasının 06.03,2017 tarihinde kurulduğu davalının 2017 yılında ... firması adına fatura düzenlemiş olduğu, davalının 30,03.2017, 23.06.2017 tarihlerinde ... firmasına mezkur ürünleri göndermiş olduğu (Gümrük Beyannamesi), 04,08.2017 tarihli Gümrük Beyannamesi ile ... firmasına ürünlerin gönderildiği, ... tarafından ... AŞ lehine 12.09.2018 tarih ... no’lu 300.000 TL bedelli. 01.04.2018 tarih ... no’lu 300.000 TL bedelli, ... tarafından ... no’lıı 01.09.2018 keşide tarihli 200.000 TL bedelli çeklerin düzenlenmiş olduğu, taraf yetkililerinin e-mail yazışmalarından ve gümrük beyannamelerinden mezkur markalı ürünlerin davacıya Kazakistan'da teslim edilmek üzere gönderildiği davacı şirket ve ... tarafından davalı şirket lehine üç adet 300.000 TL, 300.000 Tl- vc 200.000 TL bedelli çek keşide edildiği, ... Bankasına ait ... no’lu 300.000 TL bedelli OL04.2018 keşide tarihli senet için davalı şirketin bayilik sözleşmesinin teminatı olarak 27.03.2017 tarihinde çeki elden aldığına dair. ...
 Bankasının 01.09.2018 keşide tarihli 200.0TL bedelli davalı lehine düzenlenen çekin teminat olarak tanzim edildiğine ilişkin yazının çeki keşide eden ... tarafından yazılıp imza edildiği, asıl davada davacının şimdilik ... no'lu 01.04.2018 keşide larihli çeklen dolayı borçlu olmadığının tespitini talep ettiği belirlidir...Bu hale göre Ön Sözleşmenin imzalanmasını takiben 40 günlük süre yaklaşık 13.02.2017 tarihinde sona ermiş, dava dışı ... 01.03.2017 tarihinde kurulmuştur. Şirketin kuruluşundan sonra da davalı ile ... arasında franchise sözleşmesi imzalandığına dair dosyada herhangi bir belge mevcut değildir.
 
@@ -178,6 +196,8 @@ Bankasının 01.09.2018 keşide tarihli 200.0TL bedelli davalı lehine düzenlen
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf isteminin KABULÜ ile;2-Bakırköy 4. Asliye Ticaret Mahkemesi'nin 27/10/2020 tarih, 2018/317 E. 2020/612 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018874200)
 
 Dava, yurt içi taşıma sözleşmesi kapsamında alıcısına teslim edilmediği/zayi edildiği iddia edilen ürün bedelinin tahsili talebine ilişkindir.
 

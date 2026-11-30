@@ -244,7 +244,7 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenle davacının diğer temyiz itirazl
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534429800)
 
-Davacılar ... ve arkadaşları vekili, miras yoluyla intikal ve kazanmayı sağlayan eklemeli zilyetlik nedeniyle Hazine adına kayıtlı bulunan 105 ada 96, 232 ve 109 ada 1 parsellere ait tapu kayıtlarının kısmen iptaliyle miras bırakan İbrahim Etem İmamoğlu mirasçıları olan vekil edenleri adına miras payları oranında tapuya kayıt ve tesciline karar verilmesini istemiştir.
+Davacılar ... ve arkadaşları vekili, miras yoluyla intikal ve kazanmayı sağlayan eklemeli zilyetlik nedeniyle Hazine adına kayıtlı bulunan 105 ada 96, 232 ve 109 ada 1 parsellere ait tapu kayıtlarının kısmen iptaliyle miras bırakan ... mirasçıları olan vekil edenleri adına miras payları oranında tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 Davalı Hazine temsilcisi, davanın reddine karar verilmesini savunmuştur.
 

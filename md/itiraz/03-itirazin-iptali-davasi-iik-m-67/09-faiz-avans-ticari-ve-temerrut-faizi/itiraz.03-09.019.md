@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731805900)
+
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece; davacının dava tarihi itibariyle davalıdan herhangi bir alacağının kalmadığı, davalının icra ödeme emrinin kendisine tebliğinden sonra yasal süresi içerisinde davaya konu asıl alacağı ödediğinin yapılan bilirkişi incelemesi ile sabit olduğu ve bu nedenle davacının bu davayı açmasında hukuki yararının bulunmadığı, davacının işlemiş faiz talebi bakımından davalıyı temerrüte düşürdüğüne dair dosyaya herhangi bir delil sunmadığı bu nedenle asıl alacak bakımından davanın konusuz kaldığı, işlemiş faiz bakımından ise talebin ispat edilememesi nedeniyle reddedilmesine, davacının icra inkar tazminatı ve kötü niyet tazminatı taleplerinin reddine karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ Davacı vekilinin borcun ferilerini de hesaplayarak itirazın iptalini talep etm
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 03.07.2019 Tarih 2018/248 Esas- 2019/655 Karar sayılı hükmün HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davalının Bakırköy ... İcra Dairesi'nin ... Esas sayılı takibe vaki itirazının 885 …
 
 ## Kayseri BAM 6. HD 2021/1773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690356100)
 
 Davalılar ... ve ... vekili tarafından mahkememize sunulan cevap dilekçesinde özetle; müvekkillerinin ikamet adreslerinin ... olduğunu, kredi sözleşmesinde Kayseri mahkemeleri ve icra dairelerinin yetkili olduğu belirtilmişse de dilekçelerinde açıkladıkları nedenlerle Kayseri icra dairesinin ve Kayseri mahkemesinin yetkisiz olduğunu, dosyanın yetkili Niğde Asliye Hukuk (Ticaret) Mahkemesine gönderilmesi gerektiğini, davacı bankanın bu takiple ilgisi olmayan ihtiyati haciz kararı aldırarak müvekkilinin malvarlığına haciz koydurduğunu, davacı banka tarafından ilamsız icra takibine başlandıktan sonra davacı bankanın Kayseri 2.
 
@@ -52,6 +56,8 @@ suretiyle takibin devamına karar verilmesi gerekmiştir. Dosya kapsamındaki de
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 26/04/2021 tarih ve 2017/193 E - 2021/452 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalılar ... ve ... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717234500)
 
 Mahkemece davanın kısmen kabulüne, İstanbul ...İcra Müdürlüğü'nün ... sayılı takip dosyasına yapılan itirazın iptali ile, takibin 19.330,92 TL asıl alacak, 4.370,72 TL işlemiş faiz toplamı olan 23.701,64 TL üzerinden devamına, fazlaya dair talebin reddine, alacağın %20'si 3.866,18 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,2.860,00 TL ücreti vekaletin davalı taraftan alınarak davacı tarafa ödenmesine, davacı tarafça yapılan giderlerin davalı taraftan tahsiline, davalı giderlerinin üzerinde bırakılmasına karar verilmiştir. Dava itirazın iptali davası olup, İİK 67/2 maddesi uyarınca borçlunun itirazının haksızlığına karar verildiği taktirde alacak likit ise, haksız itirazı sebebiyle alacaklının alacağına geç ulaşmasına sebebiyet veren borçlunun %20 'den az olmamak üzere icra inkar tazminatı ile mahkumiyetine karar verilmesi yasa gereğidir. Alacağın gerçek miktarı belli, sabit veya borçlu tarafından belirlenebilmesi için bütün unsurlar bilinmekte yada bilinmesi gerekiyor ve borçlu tarafından borcun tutarı tespit edebiliyorsa, alacağın likit ve muayyen olduğunun kabulü gerekir.
 Yerleşmiş Yargıtay uygulaması uyarınca tebliğ edilmesine rağmen itiraz edilmemek suretiyle kesinleşen fatura miktarı bu hali ile likit alacak niteliğinde olduğundan, kabul edilen miktar üzerinden icra inkar tazminatına hükmedilmesinde yasaya aykırılık bulunmamaktadır. İİK 67/2. maddesinin ikinci cümlesinde; takibinde haksız ve kötü niyetli görülen alacakının tazminata mahkum edileceği belirtilmiş olduğundan, davalı borçlu yararına tazminata karar verilebilmesi için, alacaklının takibi yaparken kötü niyetli olduğunun davalı tarafça kanıtlanması gerekir. Davacı taraf faturaya dayanarak 19.330,92 TL asıl alacak ve sözleşmedeki aylık %8 temerrüt faizi oranı üzerinden 17.158,83 TL işlemiş faiz yönünden takip yapmıştır. Yaptırılan bilirkişi incelemesi ile asıl alacağın 19.330,92 TL, işlemiş faizin yeni Borçlar Kanunu'ndaki düzenleme uyarınca 4.370,92 TL olduğu tespit edildiğinden, davacı tarafın kötü niyetli olduğu kabul edilemez.
@@ -77,6 +83,8 @@ Diğer taraftan, gerek birleşen 2016/1401 Esas sayılı itirazın iptali dava d
 
 ## İstanbul BAM 3. HD 2021/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660742700)
+
 İcra Müd. ... e sayılı dosyası takip talebi incelenirse ... no ‘lu hattın icra takibine konu edilen hatlar arasında olmadığı, bilirkişinin yaptığı hesaba kaltılmaması gerekeceği , raporun hükme esas alınmasının hatalı olduğu, gerekçeli karardaki sabit ücret değerlendirmesinin somut durumla bağdaşmadığı, müvekkili şirket tarafından tarife ve paket ücretleri üzerinden yapılan indirimler neticesinde taahhüt edilen fatura tutarının davalıya fatura edilldiği, ek paket, paket aşım ücretleri ve yurtdışı kullanımlarının davalının mesuliyetinde olan ücretlendirmeler olduğu , çıkan erken iptal bedellerinde de hata bulunmamadığı ,ayrıca davalının hatlarını ...’ya taşıyarak mevcut sözleşmenin iptalini sağladığı Müşteri Temsilcisinin teklifte ilettiği rakamın indirimler sonrası paket ücretler toplamı olduğu, Katma Değerli Servis kullanımları, Ekip Mobil Hizmeti, ek kullanımlar, paket aşımları ve cihaz taksitlerinin dahil olmadığı, bu bilgi davalıyla paylaşılmış olmasına rağmen rakip operatör tarafından ihtarname göndermesi durumunda cayma bedeli yansıtılamayacağı bilgisi verildiği için ihtarname gönderdiğini ,bu hususun değerlendirme dışı bırakıldığı ,eksik inceleme ve hatalı bilirkişi raporuna
 dayalı olarak verilen kararın usul ve hukuka aykırı olduğu ileri sürülmüştür. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava, telefon borcu sebebiyle yapılan takipte ,borca itirazın iptali talebine ilişkindir. Davanın dayanağı olan, Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında , davacı alacaklı tarafından davalı borçlu aleyhine 7.200,35 TL asıl alacak, 1,20 TL faizsiz istenen asıl alacak, 891,10 TL işlemiş yıllık faiz (%48 oranından hesaplanmış) 160,40 TL işlemiş faizin KDV'si, 222,78 TL işlemiş faizin ÖİV'si olmak üzere toplam 8.475,83 TL üzerinden ilamsız icra takibi başlatıldığı ve davalı borçlu tarafından süresi içerisinde takibe itiraz edilerek takibin durduğu anlaşılmıştır.
 
@@ -93,6 +101,8 @@ yürütülen bir dava türü olmakla, davacı vekilinin işletilecek faizin tür
 
 ## İstanbul BAM 17. HD 2021/988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682302900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davalının fuara katılmaması halinde sözleşme bedelinin ve cezai şartın ödenmesi gerektiği, davalının sözleşmeyi tek taraflı fesih yetkisi bulunmadığı, tek taraflı feshin ancak sözleşmede belirtilen tarihlere kadar ve belirli oranlarda bedel ödenmesi ile mümkün olduğu, davalının sözleşme bedeli 17.936,00 TL ile sözleşmede belirlenmiş ödeme vadelerine göre 1.485,90 TL işlemiş faiz olmak üzere toplam 19.421,90 TL ödemesi gerektiği gerekçesiyle davanın kısmen kabulü ile davalının 17.936,00 TL asıl alacak ve 1.485,90 TL işlemiş faiz yönünden takibe itirazının iptaline, davalının asıl alacağın % 20'si tutarında icra tazminatına mahkum edilmesine karar verilmiştir.
 
 …
@@ -102,6 +112,8 @@ Taraflar arasında 30/11/2015 tarihinde REW İstanbul 2016 Stand Alanı Kira Sö
 Sözleşmenin belirli tarihlere kadar ve belirli bedel ödenerek tek taraflı feshi mümkünse de somut olayda bu şartların gerçekleşmediği görülmektedir. Buna göre davalının sözleşme bedelini ve ödeme vadelerine göre takip tarihine kadar hesaplanan işlemiş faizi ödemekle yükümlü olduğundan, mahkemece takibin 17.936,00 TL asıl alacak ve 1.485,90 TL işlemiş faiz yönünden devamına karar verilmesi yerindedir.
 
 ## İstanbul BAM 45. HD 2021/965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693082000)
 
 Dava, cari hesap alacağının tazmini için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -118,6 +130,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın isti
 
 ## İstanbul BAM 13. HD 2021/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666506400)
+
 Maddesinde; sözleşmede aynen ödeme veya bu anlama gelen bir ifade bulunmadıkça borcun, ödeme günündeki rayiç üzerinden ülke parasıyla ödenebileceğinin belirtildiği, davacı da aynen bu şekilde davalı tarafından yapılan ödemeleri, ödeme günündeki rayiç bedel üzerinden USD'ye çevirerek fatura bedelinden düştüğü, davacının bu şekilde fatura alacağından bakiye davacının talep ettiği şekilde 6.195,92 USD alacağının kaldığı, davacı tarafın aynı zamanda tır paleti karşılığı 600,00 USD alacak talebinde bulunduğu, davacı vekilinin davalı tarafın bu paletleri aralarındaki teamül gereği kendilerine iade ettiklerini, ancak son seferde paletlerin iade edilmediğini, ileri sürmüş olsa da paletlerin davalı tarafa teslimine ilişkin herhangi bir delil sunulmadığı, dosyada taraflar arasında buna ilişkin teamül olduğuna yönelik herhangi bir delilde bulunulmadığı, dolayısıyla palet bedeli 600,00 USD hesaplanamadığından buna yönelik talebin reddine karar vermek gerektiği, davacının bakiye fatura bedeli olan 6.195,92 USD alacağı talep etmekte haklı olduğu, davacı tarafından davalıya Van ...
 Noterliğince söz konusu bedelin ödenmesi amacıyla ihtarname tebliğ edildiği, söz konusu ihtarnamenin davalıya 22/12/2015 tarihinde tebliğ edildiği, davalının 23/12/2015 tarihinde temerrüte düştüğü, davacı tarafın temerrüt tarihi olan 23/12/2015 tarihi ile takip tarihi olan 14/01/2016 tarihleri arasında faiz talep etmekte haklı olduğu, bu faizin TCMB'nin yayınladığı faiz oranları üzerinden 3095 sayılı Kanunun 4/a maddesi uyarınca mahkememizce resen hesaplandığı, davacının 26,50 USD işlemiş faiz talep edebileceği anlaşılmakla davanın kısmen kabulü ile, davalının İstanbul Anadolu ....İcra Müdürlüğünün ... esas sayılı dosyasına yapmış olduğu itirazın iptali ile takibin 6.195,92 USD asıl alacak, 26,50 USD işlemiş faiz üzerinden devamına, bakiye talebin reddine, asıl alacağa takip tarihinden itibaren 3095 sayılı Kanunun 4/a maddesi uyarınca faiz işletilmesine, alacak likit olduğundan, hüküm altına alınan 18.818,86 TL'nin % 20'si oranında inkar tazminatının davalıdan alınarak davacıya verilmesine yönelik aşağıdaki şekilde hüküm kurulmuştur. (Emsal;
 
@@ -126,6 +140,8 @@ Noterliğince söz konusu bedelin ödenmesi amacıyla ihtarname tebliğ edildiğ
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2021/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692717100)
 
 Davacı vekili, genel kredi sözleşmesine kefil olan davalı hakkında başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamı ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

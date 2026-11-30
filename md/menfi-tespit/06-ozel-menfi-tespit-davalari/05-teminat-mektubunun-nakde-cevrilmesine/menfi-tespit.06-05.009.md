@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173417900)
+
 Davalı ... Yönetimi A.Ş. vekili cevap dilekçesinde özetle; dava dışı ...
 
 …
@@ -35,6 +37,8 @@ borçları ile yıllık %18 temerrüt faizi ödemekten borçlu bulunduğu, TOKİ
 Ankara 14. Asliye Ticaret Mahkemesi'nin 04/04/2024 tarih ve 2023/741 Esas 2024/278 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159313200)
 
 Davalı banka vekili cevap dilekçesinde özetle; davalı banka ile dava dışı ... İnş.
 
@@ -58,6 +62,8 @@ Ankara 9. Asliye Ticaret Mahkemesinin 23.01.2024 gün ve 2021/455 Esas -2024/56 
 
 ## Adana BAM 9. HD 2025/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134121800)
+
 Yerel mahkemece verilen karar ile; " davacısının kullanmış olduğu kredi nedeniyle yapmış olduğu ödemeler de göz önüne alındığında, davalı ... AŞ'nin alacağının 75.995,01.TL olduğu, buna rağmen bankanın 18/10/2012 ve 02/01/2013 tarihlerinde yapılan ödemeler ile icra dosyasında fazladan 112.214,43.TL tahsil ettiği , davacının yatırmış olduğu bu bedeli davalıdan geri istemekte haklı olduğu, mahkememizin ...
 
 …
@@ -73,10 +79,14 @@ Varlık Yönetim AŞ'nin temlik alan sıfatıyla takip ettiği icra dosyasındak
 
 ## İstanbul BAM 3. HD 2025/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119586600)
+
 B-İhtiyati tedbir talep edenin istinaf talebinin kabulüyle HMK 353/1-b-2 maddesi gereğince karar kaldırılarak yeniden esas hakkında; 1-Talebin kabulü ile İİK'nın 72/2 maddesi gereğince ihtiyati tedbir talebinin kabulüyle, davacının davaya konu abonelik sözleşmesi kapsamındaki elektrik enerjisi talep eden şirket adresi olarak belirtilen ... Mah. ... Sok. No...
 Fatih/İstanbul adresi ve dava konusu 08/10/2024 tarihli ve ... no'lu 1.079.738,36 TL bedelli kaçak elektrik tüketim faturası ile 08/10/2024 tarihli ... no'lu 927.492,98 TL faturaları ile sınırlı olacak şekilde taraflar arasında hüküm doğurmak üzere icraya konu edilmemesi, takip başlatılmış ise durdurulmasına, 2- Davaya konu edilen faturalar toplamının %15 i oranında nakti yada kesin ve süresiz banka teminat mektubunun kararın davacıya tebliğinden itibaren bir hafta içinde davacı tarafça süresinde yatırıldığında yada sunulduğunda işbu faturaların takibe konulmaması yönünden ihtiyati tedbir kararı verilmesine,teminatın ilk derece mahkemesince alınmasına, Peşin alınan istinaf karar harcının, istinaf eden davacıya isteği halinde ilk derece mahkemesince iadesine, İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine,Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 20/02/2025 …
 
 ## Ankara BAM 21. HD 2025/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152162300)
 
 Davalı vekili cevap dilekçesinde özetle; davacılar tarafından keşide edilerek müvekkiline sunulan vekaletnameye göre kredinin yetkili kişi tarafından kullanıldığını, kullanılan kredinin bch kredisi olduğunu, 24/12/2017 tarihinden bu yana farklı tarihlerde kullanılan kredilerin şirketin bilgisi dışında kullanıldığı iddiasının hayatın olağan akışına aykırı olduğunu, davacının iradesi dışında kullanıldığını ileri sürdüğü krediyi bir yıl boyunca harcadığını, kredinin varlığından habersiz olmadığını, dava konusu hesap üzerinde yapılan işlemler karşısında herhangi bir ihtirazi kayıt ileri sürmediğini, çek sorumluluk bedellerinin sözleşme gereğince müvekkili tarafından talep edilebileceğini, takip tarihinden sonra davacı tarafından bazı çeklerin iade edildiğini, cevap dilekçesi tarihi itibarıyla 7 adet çek yaprağının iade edilmemiş durumda bulunduğunu, 7.840,00 TL bedelin depo edilmesi gerektiğini belirterek davanın reddini istemiştir.
 
@@ -103,7 +113,7 @@ MUHALEFET ŞERHİ: Davacının eşi .......'ın kefalet sözleşmesinde eş rız
 
 ## Bursa BAM 17. HD 2025/179 K.
 
-Davalılar Özge Sivaslıoğlu ve Mesut Bilin vekili cevap dilekçesi ile; açılan davayı kabul etmediklerini, davanın hak düşürücü süre sonunda açıldığını, Bursa ...İcra Müd. ... sayılı dosyasının feragat ile neticelendiğini, icra takibinden sonra taraflar arasında 2 adet protokol yapıldığını belirterek davanın reddini talep etmiştir.
+Davalılar ... ve ... vekili cevap dilekçesi ile; açılan davayı kabul etmediklerini, davanın hak düşürücü süre sonunda açıldığını, Bursa ...İcra Müd. ... sayılı dosyasının feragat ile neticelendiğini, icra takibinden sonra taraflar arasında 2 adet protokol yapıldığını belirterek davanın reddini talep etmiştir.
 
 …
 
@@ -118,6 +128,8 @@ Bu yönde delil ibraz etmediklerinden borçları olmadığı yönündeki savunma
 
 ## İstanbul BAM 44. HD 2025/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111690400)
+
 MAHKEME KARARI; İstanbul 16. Asliye Ticaret Mahkemesi'nin 09/10/2024 tarihli 2024/589 Esas sayılı kararıyla; " davanın icra takibinden sonra açılan menfi tespit davası olduğu anlaşılmakla, İstanbul ... İcra Müdürlüğü ... esas sayılı dosyasında takibe konu alacak 315.698,01 TL miktarı yönünden, %15'i oranında 47.354,71 TL nakit teminat yatırılması veya kesin ve süresiz teminat mektubu sunulması şartı ile İİK'nın 72/3. maddesi gereğince, icra veznesine yatırılacak paranın alacaklıya ödenmesinin İHTİYATİ TEDBİR YOLUYLA ÖNLENMESİNE,47.354,71 TL nakdi teminat veya muteber bir bankanın aynı miktarda kesin ve süresiz teminat mektubu ibraz edildiğinde, kararın İstanbul ... İcra Müdürlüğü ... Esas sayılı dosyasına GÖNDERİLMESİNE" karar verildiği anlaşılmıştır.
 
 …
@@ -126,12 +138,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 16. HD 2025/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110060600)
+
 GEREKÇE: Dava, menfi tespit talebine ilişkindir. Dairemiz önüne gelen somut uyuşmazlık, davacının ihtiyati tedbir talebinin reddine dair 23/10/2024 tarihli ara karara ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde ihtiyati tedbir talebinin davanın reddine karar verilmiştir. Karar davacı vekili tarafından istinaf edilmiştir.
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davacı vekilinin istinaf dilekçesinde, mahkemenin İİK 72/3.maddesi uyarınca tedbir kararı verebileceğini ileri sürdüğü, ancak davacı vekilinin dava dilekçesinde icra dosyasındaki teminat mektubunun kabul edilerek, ihtiyati tedbir kararı verilmesine ve dava sonuçlanıncaya kadar icranın geriye bırakılmasına karar verilmesini talep ettiği, dolayısıyla davacı vekilinin dava dilekçesinde İİK'nın 72/3.maddesi uyarınca icra veznesine girecek paranın alacaklıya ödenmemesi yönünde bir tedbir talebinde bulunmadığı, İİK'nın 72/2.maddesinin amir hükmü uyarınca takipten sonra açılan menfi tespit davasında, dava sonuçlanıncaya kadar icranın geriye bırakılmasına karar verilmesi yönünde tedbir kararı verilemeyeceği, hakimin taleple bağlı olduğu, ilk derece mahkemesinin ihtiyati tedbir talebinin reddine dair kararının yerinde olduğu anlaşılmakla, davacı vekilinin yerinde görülmeyen istinaf isteminin reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127402300)
 
 Davacı vekili dava dilekçesinde özetle; davalı banka ile dava dışı ... Ltd. Şti şirketi arasında 21.03.2011 tarih, 16.09.2011 tarih, 04.11.2015 tarih ve 21.12.2017 tarihli genel kredi sözleşmeleri imzalandığını, müvekkilinin, yalnızca son sayfalarını müteselsil kefil sıfatıyla imzaladığını, öncelikli olarak kefaletlerin yasal olarak geçerli olup olmadığının re'sen araştırılmasını, şartları taşımıyor ise geçersiz olduğunun kabulünü talep ettiklerini, kefalet geçerli ise, genel kredi sözleşmelerinin kefalete ilişkin bölümleri ile teminat mektubuna ilişkin bölümlerinde gayri nakdi kredilerin depo edilmesinin kefilden istenebileceğinin düzenlenmediğini, düzenlenmiş ise bu düzenlenmenin genel işlem koşulu olduğunu, bu sebeple depo talebinin haksız olduğunu, dolayısıyla müvekkilinin depo borcu ile bu borca ilişkin fer'i taleplerden sorumluluğunun bulunmadığının ve dolayısıyla İzmir 2.
 
@@ -150,6 +166,8 @@ olmadığının tespitine karar verilmiş olmasında usul ve yasaya aykırı bir
 
 ## İstanbul BAM 13. HD 2025/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109271300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 24/12/2024 tarih ve 2024/950 Esas sayılı ara kararı ile;"Davacı tarafın dava dilekçesine arabuluculuk tutanağı, bir adet tahsilat makbuzu, ilgili çeklerin fotokopileri, teslim tesellüm belgesi dışında hiçbir delil eklemediği anlaşılmıştır.
 
 …
@@ -159,10 +177,14 @@ olmadığının tespitine karar verilmiş olmasında usul ve yasaya aykırı bir
 
 ## İstanbul BAM 3. HD 2025/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107159900)
+
 K A R A R:Yukarıda açıklanan nedenlerle;Davalının faturaların icraya konulmamasına dair tedbir kararına karşı istinaf talebinin teminat yönünden kabulü ile buna dair karar HMK 353/1b-2.madde gereği kaldırılarak,"1-Talebin kabulü ile davacının davaya konu abonelik sözleşmesi kapsamındaki elektrik enerjisi talep eden davacı şirket adresi olarak belirtilen ... mah...
 Beyoğlu/İstanbul adresinde bulunan dava konusu yer ve dava konusu 206.269,69 TL bedelli kaçak ve 127.551,17 TL bedelli kaçak ek faturaları ile sınırlı olacak şekilde taraflar arasında hüküm doğurmak üzere icraya konu edilmesi halinde İİK'nın 72/2. maddesi uyarınca takibin tedbiren durdurulmasına,2- Davaya konu edilen 206.269,69 TL bedelli kaçak ve 127.551,17 TL bedelli kaçak ek faturaları toplamı olan 333.820,86-TL nın %15 i oranında 50.073,12 TL lık nakti yada kesin ve süresiz banka teminat mektubunun kararın davacıya tebliğinden itibaren bir hafta içinde davacı tarafça süresinde yatırıldığında yada sunulduğunda işbu faturaların takibe konulmaması yönünden ihtiyati tedbir kararı verilmesine,teminatın ilk derece mahkemesince alınmasına, Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine,İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine,Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 13/01/2025 …
 
 ## Ankara BAM 31. HD 2025/25 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104071500)
 
 Yüklenici iş ortaklığının imzasını içeren "Tutanak" içeriğine göre alt yüklenici sözleşmesine konu deniz deşarj hattı inşaatı yapım işleri kapsamında birleşen davaya ve takibe konu olan 100.000,00 Euro bedelli bononun performans garantisi karşılığı teminat olarak verildiği, alt yüklenici sözleşmesinin ifa ile sonuçlanarak dava dışı idare tarafından geçici ve kesin kabullerin yapıldığı, işbu dava tarihinden önce 10.08.2018 tarihinde idare tarafından yükleniciye kesin teminat mektubu iade edilmiş olmakla alt yüklenici sözleşmesinin 13. maddesindeki koşulun gerçekleştiği, öte yandan yüklenicinin alt yükleniciden performans garantisi kapsamında bir alacağının varlığına ilişkin iddia ve ispat vasıtası sunulmadığı dosya kapsamından anlaşılmakla davacı ... İnş. ... Ltd. Şti. ve ... ... tarafından aynı zamanda yüklenici iş ortaklığının ortaklarından olan lehdar ... Müh. ... Ltd. Şti.'ne yönelik menfi tespit talebi yerinde görülmüştür.
 
@@ -171,6 +193,8 @@ Yüklenici iş ortaklığının imzasını içeren "Tutanak" içeriğine göre a
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1931 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107508200)
 
 İLK DERECE MAHKEME KARARI:Mahkemece; İstanbul 15. ATM'nin 2015/1137 esas sayılı asıl dava dosyasında; davacı ...Ltd Şti menfi tespit ve iade istediği 15.000-TL bedelli, 15/01/2016 tarihine kadar süreli teminat mektubunun süresi dolduğu için hükümsüz kaldığı, asıl dosya davalısı ... AŞ tarafından nakde çevirilmediği, hükümsüz kaldıktan sonra muhatap bankaya iade edildiği, bu nedenle asıl dava dosyasındaki talebin konusuz kaldığı, birleşen dava dosyasında; davacı ...
 A.Ş. ile davalı ..Ltd Şti arasında 13/04/2015 imza 30/08/2015 yürürlük tarihli 5 yıllık süreli, "Otogaz Bayilik Sözleşmesi" ve "İstasyonlu Bayilik Sözleşmesi" ile 30/08/2015 tarihli, 5 yıllık süreli çerçeve yürürlük sözleşmelerinin geçerli olduğu, sözleşmelerin bağıtlanmasının Rekabet Kurulunun 05/03/2009 tarih ve 09-09/187-56 ile 09-09/187-57 sayılı kararlarına aykırı olmadığı, sözleşmelerin belirli süreli olması nedeniyle hükümlerinin kurul kararlarına aykırılık taşımadığı, davalı...Ltd Şti'nin sözleşme hükümlerinin geçersizliği iddialarının TTK 20/2 gereği basiretli tacir tanımı çerçevesinde kabul edilemeyeceği, TBK kapsamında yanılma veya aldatmanın koşullarının incelenen sözleşme metinlerine ve Akyazı Noterliği'nin 05/08/2015 tarih ve ... yev. no'lu ihtarnamesi içeriğine göre oluşmadığı, davalı ...Ltd Şti'nin Beyoğlu ...Noterliği'nin 09/09/2015 tarih ve ... sayılı ihtarnamesi ile başka bir dağıtım şirketi ile anlaşma yapılacağından bahisle bayilik sözleşmesini fesih etmekte kusurlu olduğu, bu kusuru nedeniyle sözleşmenin davalı tarafından haksız olarak fesih edildiği, sözleşmenin haksız fesih edilmesi nedeniyle davacı ...

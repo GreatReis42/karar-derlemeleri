@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207932900)
+
 Davacı vekili; davalının, 1937/1997 hissesine malik olduğu 120 parsel numaralı taşınmazla ilgili davalar açılması için davacıya 17.10.2011 tarihli vekaletname verdiğini, taraflar arasında 02.11.2011 tarihli avukatlık ücret sözleşmesi imzalandığını, sözleşmeye istinaden davacının, Kayseri 1. Asliye Hukuk Mahkemesi 2012/66 E., 2013/144 K., Kayseri 1. İdare Mahkemesi 2013/985 E., 2015/1390 K.
 
 …
@@ -39,9 +41,13 @@ Mahkeme kararının, gerekçesinin yukarıda açıklanan şekilde değerlendiril
 
 ## Yargıtay 5. HD 2023/6847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921737800)
+
 Uyuşmazlığın işçi ile işveren arasındaki rekabet yasağının ihlalinden ... alacağın tahsiline ilişkin başlatılan icra takibine davalı borçlu tarafından yapılan itirazın iptaline ilişkin olup kesin yetkinin söz konusu olmadığı, genel yetkili mahkemenin davanın açıldığı zaman davalının yerleşim yeri mahkemesi olduğu, somut olayda davanın icra takibine dayanak işçi ile işveren arasında akdedilen belirsiz süreli iş sözleşmesinin 9 uncu maddesindeki rekabet yasağının ihlalinden ... alacağın tahsiline ilişkin olduğu, davalının yerleşim yerinin Derince/Kocaeli olduğu, davalı tarafça cevap dilekçesi ile yetki ilk itirazında bulunulduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 5. HD 2022/2625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735637200)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -54,6 +60,8 @@ Takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan 
 
 ## Yargıtay 20. HD 2018/6149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444841900)
+
 Dava, itirazın iptali isteğine ilişkindir.
 
 …
@@ -65,6 +73,8 @@ Dava, itirazın iptali isteğine ilişkindir.
 
 ## Yargıtay 12. HD 2017/6913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360608600)
+
 Şikayetçinin itirazın iptali istemiyle icra mahkemesine başvurduğu, icra mahkemesinin İİK'nun 67. maddesi kapsamında itirazın iptali davasında görevli olmadığı gerekçesi ile icra mahkemesinin görevsizliğine, dosyanın görevli Asliye Hukuk Mahkemesine gönderilmesine karar verildiği görülmektedir. Genel haciz yolu ile ilamsız icra takibinde ödeme emrine itirazla duran takibi devam ettirebilmek için alacaklı genel mahkemelerde İİK'nun 67. maddesine dayalı itirazın iptali davası açabileceği gibi İİK'nun 68 ve devamı maddeleri uyarınca icra mahkemesinden itirazın kaldırılmasını talep edebilir. Alacaklının icra mahkemesine verdiği dilekçede, "itirazın kaldırılması" yerine "itirazın iptali" ibaresini kullanması başvurulan mahkeme icra mahkemesi olduğundan itirazın kaldırılması istemi olarak kabul edilmelidir. Bu halde icra mahkemesi itirazın kaldırılması talebini esastan inceleyip sonucuna göre bir karar vermekle görevlidir.
 
 …
@@ -72,6 +82,8 @@ Dava, itirazın iptali isteğine ilişkindir.
 SONUÇ : Borçlu ... mirasçılarının temyiz itirazının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 20. HD 2015/10166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128819500)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -82,6 +94,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Somut olayda; borçlu, borca, takibe ve yetkiye itiraz etmiştir. Bu durumda, akdî ilişkinin çekişmesiz olduğu kabul edilemeyeceğinden, TBK'nın 89/1. (eski 73.) maddesi uygulanmaz. Davalının dava tarihindeki ikametgâhı "Büyükçekmece/İSTANBUL"dur. Davalı yetki itirazında kendi ikametgâhına göre yetkili mahkemenin "Büyükçekmece sınırları içindeki Beylikdüzü" olduğunu bildirmiştir.
 
 ## Yargıtay 3. HD 2014/7871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88760600)
 
 Davacı vekili, davalının kaçak elektrik kullandığının tutanaklarla tespit edildiğini ve davalı hakkında ödenmeyen kaçak elektrik bedellerinin tahsili amacıyla Bakırköy 7. İcra Müdürlüğünün 2010/27715 esas sayılı dosyası ile icra takibi başlatıldığını, davalının itirazı üzerine takibin durduğunu, itirazın haksız olduğunu ileri sürerek, davalının toplam 7.822,53 TL alacağa ilişkin itirazın iptaline, takibin devamına, davalı aleyhine % 40 inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -99,6 +113,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 6. HD 2014/2963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97277700)
+
 Dava, kira alacağının tahsili ve tahliye istemi ile yapılan icra takibine vaki itirazın iptali ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -112,6 +128,8 @@ Somut olayda davacı alacaklı tercihini itirazın iptali ile kiralananın tahli
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/14105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757232100)
 
 Davacı, davalının hizmet bedelini ödemediğini, tahsili için yapılan takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile inkar tazminatına karar verilmesini istemiştir.
 
@@ -127,7 +145,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar yarar
 
 ## Yargıtay 11. HD 2011/1162 K.
 
-Davacılar vekili, müvekkillerin yakını olan müteveffa ...’in sevk ve idaresindeki 07 Y 8062 plakalı araç ile Antalya iline yolcu almaya giderken tek taraflı trafik kazasında vefat ettiğini, kazaya karışan aracın davalı şirket nezdinde zorunlu koltuk ferdi sigortası kapsamında sigortalı olduğunu, sigorta poliçesi gereği davalının 80.000,00 TL ödemesi gerektiğini, ödeme taleplerinin davalı şirketçe kabul edilmemesi üzerine başlatılan icra takibine haksız itiraz edildiğini ileri sürerek, itirazının iptali icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014163000)
+
+Davacılar vekili, müvekkillerin yakını olan müteveffa ...’in sevk ve idaresindeki ... plakalı araç ile Antalya iline yolcu almaya giderken tek taraflı trafik kazasında vefat ettiğini, kazaya karışan aracın davalı şirket nezdinde zorunlu koltuk ferdi sigortası kapsamında sigortalı olduğunu, sigorta poliçesi gereği davalının 80.000,00 TL ödemesi gerektiğini, ödeme taleplerinin davalı şirketçe kabul edilmemesi üzerine başlatılan icra takibine haksız itiraz edildiğini ileri sürerek, itirazının iptali icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -147,6 +167,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2010/17536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963176300)
+
 Dava; itirazın iptaline ilişkindir. İtirazın iptali davalarında yargılama usulü olarak genel hükümler uygulanır. Kural olarak; alacağa ilişkin davalar, genel yetki kuralınca (HUMK md.9) davalının yerleşim yeri mahkemesinde açılabileceği gibi HUMK'nun 22.maddesi uyarınca sözleşme ile kararlaştırılan yer mahkemesinde de açılabilir. Ancak tarafların sözleşmede özel yetki kuralı belirlemeleri genel yetkili mahkemelerin yetkisini ortadan kaldırmaz. Davacı ister genel yetkili isterse özel yetkili mahkemelerden birinde dava açabilir.
 
 Somut olayda; davalı her ne kadar yetki itirazında bulunmuş ise de HUMK'nun 10. maddesine göre sözleşmeden ... davalarda tarafların sözleşmenin yerine getirileceği yer hakkında açık ve zımnı isteğinin anlaşılamadığı hallerde BK'nun 73.maddesine göre belirlenir. Tedavi görülen yer Sivas olup sözleşme (tahhütname) de Sivas'da yapılmıştır. Bu nedenle sözleşmenin yapıldığı yer olan Sivas İcra Daireleri ve mahkemeleri yetkilidir. Ayrıca sözleşmenin konusu tedavi karşılığında para ödemesi olup para borçları götürülebilecek borçlardan olduğundan alacaklının (davacı kurumun) ikametgahı mahkemeleri ve icra dairelerinde yetkilidir.
@@ -156,6 +178,8 @@ Somut olayda; davalı her ne kadar yetki itirazında bulunmuş ise de HUMK'nun 1
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 14. HD 2008/14266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849634100)
 
 Mahkemece asıl davanın reddine, birleşen davanın da kısmen kabulü ile icra takibinin 300 YTL'lik kısmına itirazın iptaline, takibin bu miktar üzerinden devamına tahliye isteminin reddine, davalı karşı davacı ...'ın 29.01.2007 tarihli ıslah dilekçesinin görev yönünden reddine, Asliye Hukuk Mahkemesine gönderilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 

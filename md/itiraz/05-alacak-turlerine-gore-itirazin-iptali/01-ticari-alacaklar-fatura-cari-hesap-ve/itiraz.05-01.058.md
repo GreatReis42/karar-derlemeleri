@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009878200)
+
 Davalı vekili cevap dilekçesinde özetle; Müvekkili ile davacı arasında sözleşme ve ek protokolün akdedildiği, sözleşmenin 4.1 nolu maddesinde, sunulacak hizmetlerin, şişe ve palet bazındaki birim fiyatlarının tespit edildiğini, müvekkilinin sözleşme şartlarına göre bedelleri muntazaman ödediğini, davacı şirketin 2013 Eylül ayında kapasite artırımına yönelik, müvekkiline yeni teklif sunduğunu, bu teklife göre ürün miktarının, 60 paletten 400 palete çıkarılacağını, davacı şirketin, sevk edilen mal miktarının artması sebebiyle elleçme bedelini depolama bedeline dahil edeceğini, söz konusu teklife göre en az 400 palet mal üzerinden sunulan teklife göre;
 Depolama(400 palet) ve sevkiyat elleçme 11.520,00-TL/aylık, Depolanacak ürün 400 paletten fazla ise 0,62-TL palet/günlük, Tek etiketleme 0,06-TL/şişe, şeklinde düzenlendiğini, Müvekkilinin bu teklifi imzaladığını fakat davacı şirket yetkilisinin yurt dışında olduğu görüşme sırasında belirtilerek, yurt dışından dönünce sözleşmeyi imzalayacağının belirtildiği, fakat sözleşmenin geçerli olduğunun belirtildiği, davacı şirketin anlaşılan fiyat teklifi sonrasında düzenlediği faturalarda depolama ücretinin, fiyat teklifinde ilettikleri üzere 400 palet üzerinden düzenlediği, bu durumun dava dilekçesi ekinde sunulan faturalara ilişkin hesaplamanın nasıl yapıldığını gösteren evraklardan da anlaşıldığı, davacı tarafın mal kabul palet üzerinden fiyatlandırma yapması gerekirken, mal kabul elleçme üzerinden faturalandırma yapmasının hukuka aykırı olduğu, faturaların usule uygun tebliğ edilmediği, bu nedenle icra inkar tazminatı ve faiz talep edilemeyeceği, davacı tarafın hapis hakkını kullanamayacağı, müvekkilinin fazla hesap edilen sevkiyat faturalarından takas mahsup talebinin olduğu, ayrıca 17.
 
@@ -45,11 +47,15 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların
 
 ## İstanbul BAM 44. HD 2024/427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008754300)
+
 Davacı tarafından, davalı aleyhine İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile, 15.02.2017 tarihli ... ve ... nolu faturalara dayanan 15.540,60 TL tutarında asıl alacak, 208,29 TL tutarında KDV ve 1.157,24 TL tutarında işlemiş faiz ile birlikte toplam 16.906,13 TL alacağın tahsili amacıyla ilamsız icra takibi başlatılmış, davalının süresi içerisinde borca ve ferilerine itirazı üzerine takip durmuş, davacı eldeki dava ile takip konusu faturalarda yer alan marka kullanım bedellerinin ödemediğini beyan ederek itirazın iptalini talep etmiş, Mahkemece yukarıda açıklanan gerekçe ile davanın kısmen kabulüne karar verilmiş ve verilen karara karşı davacı vekili istinaf başvurusunda bulunmuşlardır. İflas idaresinden davalı hakkında İstanbul Anadolu 3.
 ATM 2016/849 E. sayılı dosyasından 30.05.2018 tarihinde iflas kararı verildiği ve davalının iflas tasfiyesine devam edildiği bildirilmiştir.6100 sayılı HMK 341/2. maddesinde miktar veya değeri Üçbin Türk Lirasını geçmeyen mal varlığına ilişkin davalar hakkındaki kararların kesin olduğu ve istinafa konu edilemeyeceği düzenlemesine yer verilmiş; üç bin liralık kesin sınırı, HMK'nın Geçici 1. maddesi hükmü gereğince 2017 yılında verilen kararlar için 3.110,00 TL, 2018 yılında verilen kararlar için 3.560,00 TL, 2019 yılında verilen kararlar için 4.400,00 TL, 2020 yılında verilen kararlar için ise 5.390,00 TL olarak belirlenmiştir.Somut olayda; davacı taraf, işlemiş faiz, icra inkar tazminatı ve KDV alacağına ilişkin toplam 4.473,65 TL'lik meblağa denk gelen masraflara ilişkin istinaf isteminde bulunmuş olup, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 341/2 maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanun'un 41. Maddesiyle HMK'ya eklenen Ek-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında karar yılı olan 2020 yılı için 5.390,00 TL olduğundan, dava değerinin kesinlik sınırının altında kaldığı anlaşılmıştır.
 İstinafa konu edilen miktar itibariyle mahkeme kararı kesin niteliktedir.
 
 ## İstanbul BAM 44. HD 2024/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008748100)
 
 Asliye Ticaret Mahkemesi'nin 2011/555 E sayılı dosyasının celbi ile dosyada bahsi geçen müzekkereye banka tarafından verilen cevabın ödemeden men kararının uygulanıp uygulanmadığının tespiti açısından dosyaya celbi talep edildiğini , Sayın mahkemece dosya celp edildiğini fakat mahkeme kararında davacı tarafından sunulan ödemeden men kararı müzekkeresinin uygulanıp uygulanmadığının irdelenmediğini, müvekkili şirkete hiçbir şekilde çek iptali kararı tebliğ edilmediğini, banka yazısına göre de ödemeden men kararının banka tarafından uygulanmaması sonucunda müvekkilinden bağımsız çeki elinde bulunduran ciranta tarafından çekin tahsil edildiğini ve bu durumda müvekkilinin davacı tarafa bir sorumluluğunun olmadığının da irdelenmediğini, -dava dışı bankanın müzekkere cevabında kayıp çeklerin bankaya iade edildiği belirtilmiş olup çeklerin kim tarafından teslim edildiğinin teslim belgesi ile birlikte çek asıllarının veya aslı gibidir onaylı fotokopilerinin dosyaya sunulması için bankaya müzekkere yazılmasını talep edildiğini ancak dava dışı banka tarafından çeklerin kim tarafından teslim edildiğinin net olarak belirtilmediğini, şüpheye yer vermeyecek şekilde irdeleme yapılmadan karar
 verildiğini, İstanbul 8. Asliye Ticaret Mahkemesi'nin 2011/555 dosyasının celbi ile dosyada bahsi geçen ödemeden men kararının uygulanması için yazılan ve elden teslim edilen müzekkereye banka tarafından verilen cevabın ödemeden men kararının uygulanıp uygulanmadığının tespiti açısından dosyaya celbini ve cevap verilmediğinin anlaşılması halinde bankaya tekrar müzekkere yazılarak ödemeden men kararı müzekkeresinin uygulanıp uygulanmadığının ve kayıp çeklerin kim tarafından teslim edildiğinin teslim belgesi ile birlikte çek asıllarının veya aslı gibidir onaylı fotokopilerinin dosyaya sunulması için bankaya müzekkere yazılarak mevcut çelişkinin giderilmesi sonrasında yazı cevaplarının geldiğinde bilirkişiye tevdiine karar verilmesi gerektiğini, -dosyada mevcut bilirkişi raporunda ve davacı tarafın 08.12.2017 tarihli Eyüp ...
@@ -85,6 +91,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İstanbul BAM 43. HD 2024/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024873100)
+
 …
 
 : Dava; sigorta aracılık hizmeti ilişkisine dayalı cari(açık) hesaptan kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. İlk derece mahkemesince davanın kabulüne karar verilmiş olup davalı vekilince süresinde istinaf başvurusunda bulunulmuştur. İstinafa gelen uyuşmazlık; davalı taraf defterlerinin incelenmesine ilişkin usulü eksiklik bulunup bulunmadığı noktasındadır. İstanbul Anadolu ...İcra Müdürlüğünün ... E. sayılı takip dosyasının incelenmesinde; davacı tarafça davalı aleyhine ''cari hesap alacağına'' dayalı 8.420,29 TL asıl alacak ve 2.279,71 TL işlemiş faiz olmak üzere toplam 10.700,00 TL alacağın tahsili için takip başlatıldığı, takip dosyasında ödeme emrinin tebliği ile davalının süresinde takibe itiraz ederek borcunun bulunmadığını bildirdiği, itiraz dilekçesinin davacı tarafa tebliğ edilmediği, davanın süresinde açıldığı tespit edilmiştir.
@@ -96,6 +104,8 @@ Her ne kadar davalı taraf kendi ticari defter ve dayanaklarının incelenmeksiz
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021347200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin Milli Savunma Bakanlığı Tedarik Bölge Başkanlığı tarafından yapılan 17/06/2011 tarihli 1.110 kg sim ipliğin temini ihalesi ile 03/06/2011 tarihli 3.800 kg 38/2 polipoli dikiş ipliği ihalesini kazandığını, ihale konusu ipliklerin davacıdan temini konusunda tarafların anlaştığını, 03/06/2011 tarihli ihaleye konu 3.800 kg ipliğin davacı tarafından 15 gün gecikmeli teslim edildiğini, 17/06/2011 tarihli ihaleye konu 1.110 kg ipliğin ise hiç teslim edilmediğini belirterek davanın reddine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -117,6 +127,8 @@ Dayanak Ankara 30. İcra Müdürlüğü’nün 2014/1252 Esas sayılı dosyasın
 
 ## İstanbul BAM 12. HD 2024/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004487900)
+
 VE SÜREÇ: Asıl dava; İ.İ.K.nun 67. maddesi hükmüne dayalı olarak açılmış olup; davacı alacaklının İstanbul Anadolu ... İcra Dairesinin ... esas sayılı takip dosyası ile davalı borçlu aleyhine başlattığı ilamsız takibe (taraflar arasındaki alım- satım ticari ilişkisinden doğan, 20.03.2015 tarihli açık hesap ekstresinde gösterilen 564.360,14-Euro fatura alacakları bakiyesi ile Kadıköy .... Noterliğinin 02.04.2015 tarihli ... yevmiye numaralı ihtarname konusu 756.316,44-Euro fatura alacağı bakiyesinden kaynaklanan, 564.360,14-Euro asıl alacağa davalının vaki itirazlarının iptali istemine ilişkindir. Dairemizce yapılan istinaf incelemesi soncunda; 2019/1581 esas, 2021/1735 karar sayılı 25.11.2021 tarihli karar ile "İstanbul Anadolu ... İcra Dairesinin ... sayılı takip dosyasında davacının davalı hakkında başlattığı ilamsız icra takibinde 564.360,14-Euro açık hesap alacağının tahsilini talep ettiği, takibin sebebinin 20.03.2015 tarihli açık hesap ekstresinde gösterilen 564.360,14-Euro bedelli fatura alacakları bakiyesi ile Kadıköy ... Noterliğinin 02.04.2015 tarihli ... yevmiye numaralı ihtarname konusu 756.316,44-Euro alacağın bakiyesi olarak gösterildiği anlaşılmaktadır.
 Davacı tarafından davalıya hitaben düzenlenen ihtarname ile davacı kayıtlarına göre mezkur faturaların vadesinin geçtiği ve halen ödenmediği belirtilerek 21 adet fatura bedelinden dolayı 756.316,44-Euro alacak bulunduğu belirtilmiş, söz konusu faturaların 2013 ve 2014 yıllarında düzenlendikleri, ihtarnamede listelenerek tarih ve miktarlarına da yer verildiği anlaşılmıştır. Davacı tarafça, davalı şirket ile devam eden ticari ilişkiden doğan ödemeler düşüldükten sonra bakiye alacağın mevcut olduğu takip talebinde borcun dayanağı olarak 21 adet fatura gösterilmiş ve listelenen faturalardan dolayı alacaklı olduğu bildirilerek bakiyesinin tahsili talep edilmiştir. Uyuşmazlığın eldeki itirazın iptali davasında incelemenin takip ve dava konusu faturalarla sınırlı olarak mı yoksa taraflar arasındaki tüm ticari ilişki değerlendirilerek mi yapılması gerektiği noktasında toplandığı anlaşılmaktadır.
 
@@ -129,6 +141,8 @@ Yevmiye No'lu İhtarname konusu alacak bakiyesi" olduğu belirtilmiştir. Takipt
 HÜKÜM: Yukarıda açıklanan nedenlerle: Asıl davada davalı-birleşen davada davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 27/03/2019 Tarih 2015/966 Esas 2019/357 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "1-Asıl davanın kabulü ile; davalı borçlunun İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı icra takip dosyasına yaptığı itirazın …
 
 ## İzmir BAM 21. HD 2024/366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000678200)
 
 Davacı vekili (Esas dava yönünden), müvekkili şirket ... tesisat, ... sözleşme hesap, ... Ticarethane tarifeli elektrik abonesi olduğunu, müvekkili şirket tıp merkezi işlettiğini, işletilen Tıp Merkezinin dönüşüm çalışmaları nedeniyle ve Sağlık Bakanlığının belirtttiği teknik özelliklere uymak adına 15.09.2020 tarihinden bu yana tadilat yapıldığını, tadilatın halen devam ettiklerini, tadilat süresince sadece kliniğin acil müdahale bölümü aktif durumda olduğunu, Acil Bölümde de sadece 1 salon tipi klima ile 2 bilgisayar, 1 buzdolabı ve 1 derin dondurucu bulunduğunu, müvekkili şirketin işlettiği tıp merkezinin tadilatta olması ve acil bölümdeki sınırlı cihazlar dışında elektrikli cihaz kullanılmadığını, ... A.Ş.
 

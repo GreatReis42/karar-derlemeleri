@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000453400)
+
 Davacı vekili, 15.08.2016 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç sürücünün neden olduğu tek taraflı kazası sonucu araçta yolcu olarak bulunan davacının eşi olan ...'in 13.03.2019 tarihinde vefat ettiğini belirterek HMK'nın 107. maddesi gereğince 10.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, ölüm olayı ile kaza arasında iki buçuk yıl süre olup illiyet bağı olmadığını, davadan önce kendilerine başvuru yapılmadığı için özel dava şartının gerçekleşmediğini, alacağın zamanaşımına uğradığını, ceza yargılaması sırasında uzlaşma olduğu için talepte bulunulamayacağını belirterek davanın reddini savunmuştur.
@@ -47,6 +49,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca ESA
 
 ## İzmir BAM 11. HD 2023/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966338300)
+
 KALDIRMA KARARINDAN ÖNCEKİ İLK DERECE MAHKEMESİ KARARI ÖZETİ : Mahkemece, davacıların murisi olan sigortalının, sigorta sözleşmesinin kurulması aşamasında kanser hastalığını bildirilmediği ve kanser hastalığının teminat dışında olması nedeniyle davalı tarafından tazminat talebinin reddedildiği, murisin ölüm nedeninin ilk olarak 23.02.2015 tarihinde radyolojik olarak teşhis edilen sol temporo occipital bölge yerleşimli beyin tümörünün pregresyon göstererek solunum, dolaşım arresti olduğu, ölüm ile 23.02.2015 tarihli tanı arasında illiyet bağının mevcut olduğu, davalı sigorta şirketi tarafından davacı talebinin reddine karar verilmesinin mevzuata uygun bulunduğu, aralarında patoloji uzmanının da bulunduğu bilirkişi kurulu tarafından düzenlenen rapor ve ek raporun hüküm kurmaya yeterli olduğu gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -54,6 +58,8 @@ KALDIRMA KARARINDAN ÖNCEKİ İLK DERECE MAHKEMESİ KARARI ÖZETİ : Mahkemece, 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/1496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706757600)
 
 Davalı .... vekili, zamanaşımı def'inde bulunarak davanın reddini istemiştir.
 
@@ -70,6 +76,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 45. HD 2020/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605297500)
+
 Bağımsızlık mesleğin temeli ve vazgeçilmez bir unsurudur." Sözleşme Yapılması başlıklı 24.maddesinde; defter tutmak, süreklilik arz eden müşavirlik hizmetinde, inceleme, tahlil ve denetim yapmak ve bunlarla ilgili, rapor ve benzerlerini düzenlemek, yeminli mali müşavirlerin tasdik işlemlerinde sözleşme yapılmasının zorunlu olduğu, Sözleşmede Bulunması Gereken Asgari Bilgiler başlıklı 25.maddesinde; tarafların açık adresleri, vergi daireleri ve vergi daireleri sicil numaraları, yapılacak işlerin amacı, kapsamı, tarafların karşılıklı sorumluluk ve yükümlülükleri, ücret tutarı ve ödeme şekli, sözleşme yeri, tarihi ve süresinin sözleşmelerde yazılı olarak belirtilmesi gerektiği, Sözleşmenin Feshi başlıklı 26.maddesinde; taraflar haklı nedenlerle veya karşılıklı rızaları ile aralarındaki sözleşmeyi her zaman feshedebileceği, tarafların tazminat haklarının genel hukuk kurallarına tabi olduğu, ücretin ödenmemesi ve meslek mensubuna tevdi edilen belgelerin sağlıklı ve güvenilir olmaması gerekçesiyle sözleşmenin meslek mensubu tarafından feshi halinin haklı gerekçe olduğu düzenlenmiştir.
 Sorumluluk başlıklı 41.maddesinde "Yeminli mali müşavirler, ilgili Kanunlar, yönetmelikler ve tebliğlere göre yaptıkları tasdikin doğruluğundan sorumludurlar. Yaptıkları tasdikin doğru olmaması halinde, tasdikin kapsamı ile sınırlı olmak üzere, ziyaa uğratılan vergilerden ve kesilecek cezalardan mükellefle birlikte müştereken ve müteselsilen sorumlu olurlar. Yeminli mali müşavirler yaptıkları tasdikin kapsamını raporda açıkça belirtirler.", Hizmet Akdi İle Çalışamama başlıklı 44.maddesinde "(Mülga ibare:RG-22/5/2015-29363) ( …
 
@@ -80,6 +88,8 @@ Sorumluluk başlıklı 41.maddesinde "Yeminli mali müşavirler, ilgili Kanunlar
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ve davalı vekilinin istinaf başvurularının ayrı ayrı KABULÜNE, 2-İstanbul 7. Asliye Ticaret Mahkemesinin 2015/217 E., 2016/807 K., sayılı 06/12/2016 tarihli kararının HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394869000)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinin murisi ...'ın kendisi ve eşinin kapsamda olduğu sağlık sigorta poliçesini ilk olarak 1997 yılında aldığını ve her yıl yenilendiğini, ....'ın 2010 yılında geçirdiği rahatsızlık sonrasında 2011 yılı yenileme döneminde poliçesine " kalp damar hastalıkları için " sürprim uygulandığını, 2012 yılı yenileme döneminde ise kalp damar sistemi hastalıkları, kontrol, komplikasyon ve tedavi hariç olarak poliçenin yenilendiğini, davalı ... şirketinin müvekkillerinin murisi ....'ın sağlık harcamalarını bu usulsüz işleme dayanarak ödemekten imtina ettiğini, herhangi bir teşhis ve tedavisi yapılmış kalp damar hastalığı bulunmamasına rağmen keyfi şekilde muafiyetle düzenlendiğini, murisin poliçelerinin sürprim tahakkuk ettirilmeksizin ve tedavi giderlerinin muafiyetsiz olan poliçe teminat limitleri dahilinde ödenmesi gerektiğinin tespitine, müteveffanın mirasçıları tarafından ödenmek zorunda kalınan sağlık harcamalarının 405.240,00 TL'sinin 02.05.2013 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065605500)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A/2. maddesi; "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir.
 
 …
@@ -34,6 +36,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 45. HD 2024/1273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076341000)
+
 Her ne kadar takipten önce iptal kararı davalılara bildirildiğine ilişkin dosya sunulmuş bilgi ve belge bulunmadığı ve iptal kararı takip dosyasına eklenmemiş ise de takipten sonra taraflar arasında arabuluculuk görüşmelerine başlanmış olup müzakereler sonucunda anlaşmaya varılamadığı, açılan dava ile davanın reddi talep ettikleri görülmüştür. Bu nedenle davalıların açılan davadan önce söz konusu çekin zayi olduğunu, arabulucuk görüşmelerinde öğrendikleri kabul edilmekle çek bedeli yönünden vaki itirazın iptaline, kabul edilen miktar üzerinden yargılama giderlerine hükmedilmesinde hukuka aykırılık görülmemiştir. Davalılar vekilinin diğer bir istinaf nedeni; reddedilen işlemiş faiz üzerinden kötüniyet tazminatına karar verilmesini talep etmişlerdir. İİK 67/2 maddesinde "...borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir." düzenlemesi yer almaktadır. İcra ve İflas Kanunu'nun 67.
 Maddesi'nde düzenlenen ve uygulamada “kötüniyet tazminatı” olarak adlandırılagelen tazminat türü, sadece ve ancak, yukarıdaki açıklamalar çerçevesinde takibe girişmekte kötüniyetli bulunduğu borçlu tarafından açıkça kanıtlanmış olan ya da öyle olduğu ayrıca kanıtlanmasına gerek bulunmaksızın dosya kapsamından açıkça anlaşılabilen alacaklıya yönelik bir yaptırım niteliğindedir. Bu itibarla işlemiş faiz talebi reddedilen davacı alacaklı, İİK'nın 67. Maddesi anlamında “haksız” ise de, kötüniyetli olarak kabul edilebilmesine ve dolayısıyla, bu iki koşulun birlikte gerçekleşmesini açıkça şart koşan söz konusu hüküm çerçevesinde tazminatla sorumlu tutulmasına hukuken olanak yoktur. Tersinin kabulü, hak arama özgürlüğünü düzenleyen Anayasa'nın 36. Maddesi hükmüne de aykırı düşer. Hal böyle olunca, takipten önce davalıların temerrüde düşürüldüğü davacı tarafça ispatlanamamasının, davacının açıkça kötüniyetli olduğunu göstermeyeceğinden davalıların bu yöndeki istinaf nedeni yerinde görülmemiştir.
 
@@ -43,6 +47,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davalılar vekilinin i
 
 ## İstanbul BAM 13. HD 2024/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048342200)
+
 Aksi taktirde tazminat miktarı taşıma ücretiyle sınırlıdır." Bu doğrultuda davalı şirket davacıya taşıma hizmetlerinden kaynaklı 14.031,46 TL nin ödenmesi yönünde 28.08.2018 tarihinde ihtarname göndermiş akabinde davacı şirket 04.09.2018 tarihinde fatura bedelini ihtirazı kayıtla ödemiş ve sonrasında Kadıköy ... Noterliği 15.10.2018 tarih ve ... yevmiye nolu ihtarname ile kargolanan mallardan irsaliyesi eksik olanlara ilişkin bildirim yapılmış ve bu malların kdv dahil fatura bedeli davalı kargo şirketine yansıtıldığı anlaşılmıştır. Dolayısıyla taraflar arasındaki sözleşme hükümleri doğrultusunda kargo esnasında kaybolan mallara ilişkin bildirim yapıldığı, davalı kargo şirketinin gerekli dikkat ve özeni göstermediği TTK 886. Maddesi uyarınca sorumlu olduğu ve TTK 882. Maddesi uyarınca sınırlı sorumluluktan yararlanamayacağı ve dosya kamsamındaki tüm beyan ve belgeler değerlendirildiğinde; davacı ...’ın davalı ...’den toplam 19.561,75 TL Asıl Alacak talep edebileceği, İstanbul ... İcra Müdürlüğü’nün ... Esas sayılı dosyasında, takip tarihi 27.11.2018 itibariyle yapılan hesaplamalara göre, Davacı/Alacaklı ....
 A.Ş.nin, Borçlu ...A.Ş’den 20.079,68 TL alacaklı olduğu kanaatine varılmıştır. İtiraza uğrayan alacak miktarının likit ve borçlu tarafından da belirlenebilir olmaması nedeniyle icra inkar tazminatı taleplerinin reddi gerekmiştir. HUAK 18/A- (14). Fıkrası: "Bu madde uyarınca arabuluculuk bürosu tarafından yapılması gereken zaruri giderler; arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde anlaşma uyarınca taraflarca ödenmek, anlaşmaya varılamaması hâlinde ise ileride haksız çıkacak taraftan tahsil olunmak üzere Adalet Bakanlığı bütçesinden karşılanır." hükümleri gereğince arabuluculuk gideri olarak Arabuluculuk Dava Şartı Dosya No: 2019/1126 sayılı dosyasından arabulucu ... ekte sunulan 1.320,00 TL tarife bedeli üzerinden kesilen 16.05.2019 tarihli 188266 sıra nolu Serbest Meslek Makbuzu doğrultusunda ödeme yapıldığı tespit edilerek taraflar aleyhine kabul red oranında arabulucuk giderlerinin de yükletilmesi gerektiği anlaşılmıştır."gerekçesi ile, "Davacı tarafından davalı aleyhine açılan davanın kısmen KABULÜ ile;İstanbul .... İcra Müdürlüğünün ...
 
@@ -51,6 +57,8 @@ A.Ş.nin, Borçlu ...A.Ş’den 20.079,68 TL alacaklı olduğu kanaatine varılm
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2024/1134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018726700)
 
 İcra Dairesinde ... esas numarasına kayden ilamsız icra takibi başlatıldığı, takibe konu alacak bir fatura alacağı olmayıp kaçak elektrik kullanım bedeline ilişkin olduğu, elektrik tüketimi hususunda fatura ve kaçak elektrik kullanımının farklı şekilde düzenlenmiş olup her ikisi için izlenecek hukuki prosedür, tebligat işlemleri gibi hususlar farklılık gösterdiği, kaldı ki, borcun sebebinin bir Fatura alacağı olsaydı söz konusu takip normal icra daireleri üzerinden değil Abonelik Sözleşmeleri İcra Daireleri üzerinden yapılması gerekeceği, başlatılan ilamsız icra takibinde borcun sebebi olarak her ne kadar sehven maddi hata ile " Asıl Alacak" şeklinde yazılmışsa da abonelik sözleşmeleri icra dairesinde yapılan bir takip olmaması söz konusu borcun fatura borcu olmadığına karine oluşturduğu, bu hususta ... gibi elektrik dağıtım firmalarının yaptığı icra takiplerinin sadece fatura borcu ve kaçak elektrik kullanım bedeli olduğu yadsınamaz bir gerçekken sırf takibin konusu "Kaçak elektrik kullanım bedeli" maddi hatadan dolayı yazılmadı diye bütün bir icra takibini geçersiz saymak hukuk ve hakkaniyet ile bağdaşmadığı, ayrıca ikame edilen dava bir itirazın iptali davası olup dava öncesi
 zorunlu arabuluculuk kapsamında olup İstanbul Anadolu ... sayılı arabuluculuk dosyasında zaten talep edilen tutarın kaçak elektrik kullanım bedeline ilişkin olduğu noktasında karşı tarafın bilgilendirildiği gibi , huzurdaki itirazın iptali davasında kaçak elektik kullanımına ilişkin delil, belge ve fotoğrafların mahkeme dosyasında mübrez olduğu, bu sebeplerle kararın usul ve hukuka aykırı olduğu ileri sürülerek, kaldırılması istenmiştir.HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , itirazın iptali talebine ilişkindir. Davanın dayanağı olan İstanbul Anadolu ...İcra Dairesinin ... Esas sayılı dosyasında; asıl alacak 5.090,84, diğer asıl alacak 19.631,05 TL ve işlemiş faizler için genel haciz yolu ile ilamsız takip yapılmış, davalı-borçlunun itirazı üzerine ilamsız takip durmuştur. Takip dayanağı olarak herhangi bir sebep gösterilmemiş ve belge bildirilmemiştir.
@@ -74,6 +82,8 @@ Birleşen dosya yönünden davalının istinaf başvurusunun kabulüne yerel mah
 
 ## Ankara BAM 22. HD 2024/1096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078203400)
+
 Davalı vekili cevap dilekçesinde özetle; Tüketici Mahkemelerinin görevli olduğunu, davacının gayrimenkul sahibi ile imzaladığı sözleşme süresinin dolduğunu, sözleşme süresi dolduğu için satışın müvekkilinin babasına yapıldığına, sözleşmenin genel işlem koşulu olduğunu, davacının belirttiği sözleşme hükmünün haksız şart niteliğinde bulunduğunu, taraflar arasında müzakere edilmediğini, sözleşmenin 12 punto olarak düzenlenmediğini savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -91,6 +101,8 @@ Somut olayda dava 08/03/2021 tarihinde Asliye Hukuk Mahkemesinde açılmış, 08
 Elde ki dosyada istisnai olarak görevsiz mahkeme aşamasında bu eksikliğin giderildiği ve görevli mahkeme olan ticaret mahkemesinde davanın esasına girilmeden arabuluculuk işleminin tamamlandığı anlaşıldığından mahkemece esasa girilerek karar verilmesi gerekirken ilk dava tarihine göre arabuluculuk dava şartının yerine getirilmediği gerekçesiyle davanın reddine karar vermek yasanın uygulanmasındaki amacına uygun düşmeyeceğinden davacı tarafın istinaf itirazlarının kabulüne karar verilerek HMK 353/1-a-4 maddesi uyarınca aşağıdaki şekilde hüküm kurulmuştur (Aynı yönde Yargıtay 3.Hukuk Dairesinin 21/09/2023 Esas, 2023/616 Esas, 2023/12371 Karar, 04/10/2022 Tarih, 2022/573 Esas, 2022/7275 Karar, Yargıtay 17. Hukuk Dairesinin 04/02/2021 Tarih, 2020/3187 Esas, 2021/762 Karar sayılı ilamları).
 
 ## İstanbul BAM 16. HD 2024/1067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036139400)
 
 …
 
@@ -128,6 +140,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 14. HD 2024/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039660000)
+
 İİK'nın 67. maddesinde "Takip talebine itiraz alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptaline dava edebilir." şeklende düzenlenmiş olup, itirazın iptali davası açmak için hak düşürücü sürenin, takip alacaklısına itirazın tebliğinden itibaren başladığı açıkça hüküm altına alınmıştır. Kanun, itirazın iptali davası açılması için hak düşürücü sürenin başlayacağı tarihi, açıkça itirazın alacaklıya tebliğ edildiği tarih olarak belirlemiştir. Bir hakkın düşmesi sonucunu doğuracak bir sürenin başlangıcı konusunda, kanuni düzenlemeye sıkı sıkıya uymak gerekir. Yargıtayın yerleşik içtihatlarında da bu hak düşürücü sürenin itirazın tebliği ile başlayacağı, tebliğ dışında başka bir yoldan itirazın öğrenilmesinin hak düşürücü süreyi başlatmayacağı benimsenmiştir. Yargıtay bu kuralın tek istisnasının, alacaklının itirazın kaldırılması talebiyle icra hukuk mahkemesine başvurmuş olmasını kabul etmektedir (Yargıtay 11.Hukuk Dairesinin 2011/2033 E- 2012/8652 K sayıl, 23.05.2012 tarihli kararı;
 Yargıtay Hukuk Genel Kurulunun 2013/11-360 E- 2013/1605 K sayılı, 27.11.2013 tarihli kararı). İlk derece mahkemesi karar gerekçesinde Dairemizin 2023/1280 E- 2023/1540 K sayılı kararı emsal gösterilmiş ise de anılan kararın gerekçesinde vurgulandığı üzere, anılan dosyanı davacısının daha önce aynı alacakla ilgili olarak başka bir itirazın iptali davası açtığı, bu nedenle hak düşürücü sürenin önceki itirazın iptali davasının açıldığı tarih itibariyle başlayacağının kabulü gerektiği sonucuna varılmıştır. Anılan kararda arabulucuya başvuru tarihinin öğrenme tarihi olarak kabulü gerektiği yönündeki açıklama fazladan yazılmış ve bu husus dikkatten kaçmıştır. Nitekim, arabulucuya başvuru yapılmasının İİK'nın 67. maddesindeki bir yıllık hak düşürücü süreyi başlatmayacağı hususu, Dairemizin 2024/120 E- 2024/472 K sayılı, 21.03.2024 tarihli kararında açıkça vurgulanmıştır. Eldeki davada, davadan önce sadece arabulucuya başvuru söz konusu olup, eldeki davadan önce açılmış bir itirazın kaldırılması ya da başkaca bir itirazın iptali davası söz konusu değildir.
 
@@ -137,6 +151,8 @@ Buna göre somut olayda davalı borçlu itirazının alacaklıya tebliğ edilmed
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2024/945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054152200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Taraflar arasında CMR Konvansiyonu kapsamında emtianın Sakarya'dan Polonya'daki alıcısına teslimi konusunda taşıma sözleşmesi düzenlendiği, emtianın 01/03/2018 tarihinde Sakarya'da yükleneceğinin ve 07/03/2018 tarihinde ise Polonya'da teslim edileceğinin kararlaştırılmasına rağmen teslimin 21/03/2018 tarihinde gerçekleştiği, davacının Bakırköy ... İcra Müdürlüğünün ...
 

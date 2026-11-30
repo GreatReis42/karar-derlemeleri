@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2008/1726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71302000)
+
 Alacaklı tarafından borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yoluyla icra takibi sonucu borçlunun menkul ve gayrimenkullerine haciz uygulandığı, ancak borçlunun takibin başlatıldığı gün vefat ettiği, takipte taraf olmayan 3. kişilerin icra mahkemesine başvurarak ölü kişiye karşı takip yapılamayacağından bahisle konulan hacizlerin kaldırılmasını istedikleri görülmektedir. Takipte taraf olmayan 3. kişilerin 16. ve müteakip maddelerine göre bu yönde bir istemde bulunmaları mümkün bulunmamaktadır. Bu iddiaların ilerde yapılacak sıra cetvelinde ileri sürmeleri gerekmektedir.Şikayetin reddi yerine aksine düşünceyle kabulü usulsüzdür.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
@@ -77,6 +79,8 @@ Konya .... Asliye Ticaret Mahkemesi ... Esas ... Karar sayılı gerekçeli karar
 
 ## İstanbul BAM 45. HD 2025/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183257700)
+
 Davalı şirkete tebligat yapılmış olup cevap dilekçesi sunulmamıştır.
 
 …
@@ -90,6 +94,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 3. Asliye Ticaret 
 
 ## İstanbul BAM 12. HD 2025/336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121550900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının çekin lehtarı olduğu, çekteki ilk cironun lehtar davacıya, sonrasında 2. cironun ...Ltd Şti'ne ait olduğu, sonraki üçüncü cironun davalı ... Tic Ltd Şti'ne ait olduğu, alınan bilirkişi raporlarında da belirlendiği üzere davalı ...
 
 …
@@ -101,6 +107,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2022/430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746665200)
+
 Esasen yargılama sırasında bu dosyada alınan bilirkişi raporları getirtilerek dosya içerisine konulmuştur. Mahkemece farklı bir bilirkişi kurulundan alınan 23.07.2020 tarihli bilirkişi raporunun incelenmesinde; önceki raporlara yönelik itirazlarda değerlendirilerek, sözleşme kapsamında borçlu ... şirketine kredi kullandırıldığı, takip sonrası yapılan protokolün muacceliyeti etkilemeyeceği sonucuna varılmıştır. İtiraz üzerine bilirkişi kurulundan alınan 24.12.2020 tarihli raporda önceki görüşler tekrar edilmiştir. İlk derece mahkemesince her bir davalının ayrı harç ödemesi amacıyla muhtıra tebliğ edilmiş, harcın 11.06.2021 tarihinde yatırılmasına rağmen mahkemece her bir davalı yönünden ayrı ayrı harç ödenmediği gerekçesiyle istinaftan vazgeçilmiş sayılmaya ilişkin 16.06.2021 tarihli ek kararın yok hükmünde olduğu, aynı takip nedeniyle müteselsilen borçlu olan davalılarca tek harç ödenmesinin yeterli olması nedeniyle, HMK'nın 344. maddesi uyarınca verilen ek kararın yok hükmünde olduğu kabul edilerek istinaf başvurusunun esastan incelenmesine karar verilmiştir.
 Davalılar, davacı bankanın protokol hükümlerini ihlal ettiğini, protokolün 6/c maddesi uyarınca, bankanın davalılar hakkındaki takibi satış aşamasına kadar getirerek bırakacağı, davalıların protokoldeki yükümlülüklerine aykırı davranmadıkları sürece satış işleminin gerçekleştirmeyeceğinin taahhüt edildiğini belirtmişlerdir. Taraflar arasındaki protokolün 6/c maddesinde, davalıların protokolün 3. maddesinde belirlenen vadelerle ödeme yapmaları halinde takiplerin satış aşamasına kadar getirileceği, ancak satışın talep edilmeyeceği düzenlenmiştir. Taraflar arasında düzenlenen protokolün borcun yenilenmesine ilişkin bir protokol olmadığı ve genel kredi sözleşmesinin ayrılmaz bir parçası olması nedeniyle borçlu ve kefillerin genel kredi sözleşmesi kapsamındaki borç ve yükümlülükleri devam etmektedir. Protokol uyarınca davalıların 25.01.2012 tarihinde 15.559 TL ilk taksit ödemesini yapmaları gerekir. Ancak, protokolden sonra 17.07.2011 tarihli faks ile borçlu ... şirketine ati dört adet aracın satılması talep edilmiştir. Borçlular anılan faksın sahte olarak oluşturulduğunu ileri sürerek şikayette bulunmuşlardır.
 
@@ -109,6 +117,8 @@ Davalılar, davacı bankanın protokol hükümlerini ihlal ettiğini, protokolü
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 9. HD 2021/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643790400)
 
 Dava, yargılamanın iadesi istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -27,6 +27,8 @@ Kurum tarafından davalı işverenden 03.06.2022 tarihli yazı ile işleme yöne
 
 ## Yargıtay HGK 2017/1426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386878800)
+
 Somut olayda, sendikanın toplu iş sözleşmeleri görüşmeleri sırasında, resmi arabuluculuk raporu alınmasından sonra toplu iş sözleşmesi yapılması için Yüksek Hakem Kurulu’na başvurduğu ve Yüksek Hakem Kurulu’nca uyuşmazlıkla ilgili karar verildiği, YERELSEN tarafında işyerlerinin grev yasağı kapsamında olmadığına ilişkin itirazın ise yine Yüksek Hakem Kurulu tarafından reddedildiği görülmektedir.
 
 Sendikanın resmi arabulucu aşamasından sonra Yüksek Hakem Kurulu’na başvurması ve davacının şirkette grev yasağı kapsamında yer alan iş ve yerlerin mevcut olmadığını iddia etmesi karşısında bir işin veya işyerinin grev ve lokavt yasağı kapsamında olup olmadığının belirlenmesi görevinin iş mahkemesine ait olması sebebi ile mahkemece yapılacak iş, mahallinde keşif yapılıp şirket kayıtları da incelenerek, TİS kapsamındaki işyerlerinde hangi işlerin yapıldığı tespit edilerek, yetki tespitine konu işyerlerinde tespit tarihinde çalışan işçiler listesi ile yetki tespit tarihinden sonra Yüksek Hakem Kurulu’na başvuru tarihine kadar geçen sürede ihale ile alınan başka işler var ise, ihalelere ilişkin belgeler ile bu kapsamda çalışan işçilere ait listeler, şirket ana sözleşmesi, ticaret sicil kayıtları getirtilip incelenerek, işçilerin fiilen hangi işlerde çalıştıkları belirlenerek, grev ve lokavt yasağı kapsamına giren yerler ya da işlerin bulunup bulunmadığı tespit edilerek sonucuna göre karar vermek olmalıdır.
@@ -57,6 +59,8 @@ Uyuşmazlık, arabuluculuk dava şartı, 6360 sayılı Kanun gereğince 31.03.20
 
 ## Yargıtay 9. HD 2024/11833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090229000)
+
 Dairemiz bozma kararı üzerine İlk Derece Mahkemesince yapılan yargılamada bozmaya uyulmuş ve davalı Millî Savunma Bakanlığı ile davacının üyesi olduğu Türk Harb-İş Sendikası arasında imzalanan 24, 25, 26 ve 27. Dönem Toplu İş Sözleşmesi hükümleri dikkate alındığında (C) grubu idareci primi yönünden bir ödeme günü tespit edilmediğinden kısmen kabulüne karar verilen alacak miktarının tamamı için arabuluculuk son tutanak tarihinden itibaren faiz uygulanmıştır.
 
 Dava konusu (C) grubu idareci primi alacağının ödenmesi yönünden 01.03.2019-28.02.2021 yürürlük süreli 27. Dönem Toplu İş Sözleşmesi'nin yürürlük tarihi başlangıcı olan 01.03.2019 tarihinden itibaren bir ödeme gününün belirlendiği anlaşılmaktadır. Bu itibarla İlk Derece Mahkemesince toplu iş sözleşmesine uygun olarak temerrüt tarihleri belirlenen 06.01.2024 tarihli bilirkişi ek raporu nazara alınarak 01.03.2019 tarihinden itibaren hesaplanan miktarlara ödeme tarihlerinden itibaren ve bu tarihten önceki alacaklara ise daha önce olduğu gibi arabuluculuk son tutanak tarihinden itibaren faiz işletilmesi gerekirken yazılı şekilde hüküm kurulması bozmayı gerektirir.
@@ -69,6 +73,8 @@ Dava konusu (C) grubu idareci primi alacağının ödenmesi yönünden 01.03.201
 
 ## Yargıtay 9. HD 2024/11832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090215700)
+
 Dairemiz bozma kararı üzerine İlk Derece Mahkemesince yapılan yargılamada bozmaya uyulmuş ve davalı Millî Savunma Bakanlığı ile davacının üyesi olduğu Türk Harb-İş Sendikası arasında imzalanan 24, 25, 26 ve 27. Dönem Toplu İş Sözleşmesi hükümleri dikkate alındığında (C) grubu idareci primi yönünden bir ödeme günü tespit edilmediğinden kısmen kabulüne karar verilen alacak miktarının tamamı için arabuluculuk son tutanak tarihinden itibaren faiz uygulanmıştır.
 
 Dava konusu (C) grubu idareci primi alacağının ödenmesi yönünden 01.03.2019-28.02.2021 yürürlük süreli 27. Dönem Toplu İş Sözleşmesi'nin yürürlük tarihi başlangıcı olan 01.03.2019 tarihinden itibaren bir ödeme gününün belirlendiği anlaşılmaktadır. Bu itibarla İlk Derece Mahkemesince toplu iş sözleşmesine uygun olarak temerrüt tarihleri belirlenen 06.03.2024 tarihli bilirkişi ek raporu nazara alınarak 01.03.2019 tarihinden itibaren hesaplanan miktarlara ödeme tarihlerinden itibaren ve bu tarihten önceki alacaklara ise daha önce olduğu gibi arabuluculuk son tutanak tarihinden itibaren faiz işletilmesi gerekirken yazılı şekilde hüküm kurulması bozmayı gerektirir.
@@ -79,11 +85,15 @@ Dava konusu (C) grubu idareci primi alacağının ödenmesi yönünden 01.03.201
 
 ## Yargıtay 9. HD 2024/9317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053760800)
+
 Uyuşmazlık, davalı ... İl Özel İdaresi yönünden arabuluculuk dava şartının gerçekleşip gerçekleşmediği, 6360 sayılı Kanun'la davalı Millî Eğitim Bakanlığına devredilen davacı işçinin devirden önce çalıştığı Belediyedeki toplu iş sözleşmesi ile protokolden yararlanıp yararlanamayacağı, yararlanabileceği süre, devir tarihindeki ve sonraki dönemdeki ücretinin buna göre belirlenmesi ile fark ücret alacağının hespalanmasına ilişkindir.
 
 ## Yargıtay 9. HD 2024/7316 K.
 
 ## Yargıtay 9. HD 2024/2590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006899000)
 
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 13.01.2021 tarihli son tutanak dava dilekçesine eklenerek 29.01.2021 tarihinde somut dava açılmıştır. Davacının fark ücret alacağı arabuluculuk son tutanak tarihine kadar hesaplanmış ise de, davacı ile davalı İdare arasındaki belirsiz süreli ... sözleşmesinin 7 nci maddesinde yer alan "İşçiye yapılacak ödemelere ilişkin hesap dönemi her ayın 15'i ile bir sonraki ayın 14 üncü günüdür." şeklindeki düzenlemenin göz ardı edildiği anlaşılmaktadır. Arabuluculuk son tutanak tarihi itibarıyla henüz ödeme günü gelmeyen ücret alacakları bakımından hesaplama yapılması hatalı olup kararın bu sebeple de bozulması gerekmiştir.
 
@@ -100,6 +110,8 @@ Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonu�
 ## Yargıtay 9. HD 2024/2584 K.
 
 ## Yargıtay 9. HD 2023/20046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118447800)
 
 Taraflar arasında, hüküm altına alınan alacağın hesap yöntemi ve unsurları konusunda uyuşmazlık bulunmaktadır. Hükme esas alınan bilirkişi raporu incelendiğinde, 01.01.2021 tarihi ve sonrasındaki dönem için fark ücret alacağı tespit edilirken, 08.09.2021 imza tarihli ve 01.01.2021–31.12.2022 dönemini kapsayan toplu iş sözleşmesinin “Ücret zammı” başlıklı 33 üncü maddesi doğrultusunda hesaplama yapıldığı görülmektedir. Ancak dosya kapsamına göre arabuluculuğa başvuru tarihinde imzalanmış bir toplu iş sözleşmesi mevcut değildir. Toplu iş sözleşmesinin 08.09.2021 tarihinde imzalanması karşısında, arabuluculuk başvuru tarihinde henüz mevcut olmayan bir toplu iş sözleşmesinin uygulanmasının talep edilmesi fiilen mümkün değildir. Bu açıklamalara göre arabuluculuk başvuru tarihindeki koşullar göz ardı edilerek 01.01.2021 tarihinden sonraki döneme ilişkin fark alacakların hesaplanmasında 08.09.2021 imza tarihli toplu iş sözleşmesinin ilgili maddelerindeki düzenlemelerin dikkate alınması hatalıdır.
 Hükme esas alınan bilirkişi raporunda bu yönlerin dikkate alınmadığı ve talep de mevcut olmadığı hâlde bireysel iş sözleşmesi doğrultusunda belirlenmiş ücrete 08.09.2021 imza tarihli ve 01.01.2021-31.12.2022 yürürlük süreli toplu iş sözleşmesinde öngörülen ücret zamlarının uygulandığı, bu şekilde belirlenen ücret esas alınarak fark ücret alacağının hesaplandığı anlaşılmakta olup hatalı bilirkişi raporuna itibar edilerek hüküm kurulması yerinde görülmemiştir.
@@ -125,6 +137,8 @@ Somut uyuşmazlıkta davacı ile davalı İdare arasındaki belirsiz süreli iş
 ## Yargıtay 9. HD 2023/20038 K.
 
 ## Yargıtay 9. HD 2023/17546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984066800)
 
 ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 26.05.2022 tarihli ve 2020/2913 Esas, 2022/1837 Karar sayılı kararı ile; davacının davalıya ait ... Tersanesi Komutanlığı 39 İzolasyon Fabrikasında yer kaplamacı ... kolunda 15.....2010 tarihinde çalışmaya başladığı, çalışmasının dava tarihi itibarıyla devam ettiği, işyerinde bağıtlanan toplu ... sözleşmesinin tarafı olan ... ...
 Sendikasına üye olduğu, davacının çalıştığı işyerinde yapılan 2011 tarihli ölçümde gürültünün 95,4 desibel olarak ölçüldüğü, davacının gürültülü ortamda çalıştığından günlük 7,5 saat çalıştırılması gerekirken 8,5 saat çalıştırılması sebebiyle günlük yarım saat fazla çalışmasının bulunduğu, ayrıca toplu ... sözleşmesinin 52 nci maddesinin ( c ) bendinde düzenlenen kısa çalışma primine de hak kazandığı, bilirkişi tarafından hesaplama yapılırken arabuluculuk sürecinde geçen sürenin davalının zamanaşımı savunması dikkate alınırken göz önünde bulundurulduğu, davacının 659 sayılı Kanun Hükmüne Kararname'nin (659 sayılı KHK) 9 ve 10 uncu maddeleri uyarınca sulh olmak için işverene başvurdukları ve KHK hükümleri gereği 29.05.2019-29.07.2019 tarihleri arasında zamanaşımı süresinin durduğu yönünde istinafı bulunmakta ise de, 659 sayılı KHK’nın 9 uncu maddesinde idareye kendisine dava açılması ihtimali bulunduğu hâllerde karşı tarafla sulh olma yükümlülüğü getirildiği, buradaki sulh olmanın idare bakımından geçerli olup davacının üyesi olduğu sendika tarafından 659 sayılı KHK uyarınca idareye yapılan sulh teklifinin neticelendirilmesi gereken 60 gün süre boyunca zamanaşımını durdurmayacağı ve

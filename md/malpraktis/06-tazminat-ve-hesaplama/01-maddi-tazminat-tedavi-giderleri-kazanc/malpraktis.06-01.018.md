@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 13. HD 2024/81 K.
 
-Davacı vekili dilekçesinde, 07.02.2015 tarihinde davalılardan ...'un sevk ve idaresindeki 16 JH 140 plakalı araç ile seyir halinde iken davacı ...'a çarparak yaralanmasına sebebiyet verdiğini, ...'a ait ...plakalı araç diğer davalı ... Türk Sigorta Şirketi'ne ZMMS poliçesi ile sigortalı bulunduğunu, davalı ... hakkında taksirle yaralamaya neden olmak suçundan ... 2.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197346300)
+
+Davacı vekili dilekçesinde, 07.02.2015 tarihinde davalılardan ...'un sevk ve idaresindeki ... plakalı araç ile seyir halinde iken davacı ...'a çarparak yaralanmasına sebebiyet verdiğini, ...'a ait ...plakalı araç diğer davalı ... Türk Sigorta Şirketi'ne ZMMS poliçesi ile sigortalı bulunduğunu, davalı ... hakkında taksirle yaralamaya neden olmak suçundan ... 2.
 
 …
 
@@ -39,6 +41,8 @@ Davacının yaya konumunda ve yaya geçidinden geçerken gerçekleşen olayda ka
 16 Temmuz 2015 tarihli Resmi Gazetede yayınlanan 2013/114 E sayılı Anayasa Mahkemesi kararında; Anayasa'da meslek odalarına asgari tarife yetkisi verilmediği ve serbest diş hekimlerine sundukları sağlık hizmeti yönünden uyulması zorunlu asgari ücret tarifesi belirleme uygulamasından vazgeçilerek bunun yerine uyulması ihtiyari olan bir rehber ücret tarifesi öngörülmesinde anayasaya aykırılık olmadığı belirlenmiştir. Bu nedenle hekim ücreti ile işveren arasında ücretin serbestçe kararlaştırılabilmesi mümkün ise de, yukarıda belirtildiği üzere özel poliklinikte yapılan diş tedavi giderinin makul miktarının belirlenmesi açısından Türk Hekimler Birliği Rehber Tarifesinin hükme esas alınmasında isabetsizlik görülmemiş, buna ilişkin istinaf isteminin reddi gerekmiştir.
 
 ## Konya BAM 3. HD 2023/2077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947300500)
 
 Davacı taraf vekili dava dilekçesi ile özetle; 03/06/2018 tarihinde...sevk ve idaresindeki ...plakalı aracın geri geri hızlı bir şekilde hareket etmesi sonucunda pazar alışverişi yapan müvekkili ...' ın yaralandığını, kaza ile ilgili Konya Cumhuriyet Başsavcılığının...
 
@@ -57,6 +61,8 @@ Genel olarak sağlık hizmeti giderleri, fatura ile ispat edilmelidir. Ancak baz
 
 ## İstanbul BAM 13. HD 2023/1914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974071800)
+
 Arif Barış Özbilen, İnsan Kökenli Biyolojik Maddelere İlişkin Hukuki İşlemler, İstanbul 2011, s.7-8 vd. ) Somut olaya konu önerilen amniyosentez işlemi ise; tıbbi literatüre göre fetusun anne karnında içinde yaşadığı amniotik sıvıdan örnek alınarak incelenmesi işlemidir. Yani insan kökenli biyolojik sıvı alınması işlemidir. Uygulamada bu operasyon poliklinikte ultrasonografi eşliğinde yapılmaktadır. Enfeksiyon riskine karşı anne karnı steril olarak hazırlandıktan sonra 9-15 cm. arasında ince bir iğne ile annenin karnından girilerek fetusun içinde yaşadığı amniotik sıvıdan 15-20 ml örnek alınarak yapılmaktadır. Dolayısıyla, TMK'nın 23/3 maddesi kapsamında kalan bir işlem olduğu belirgindir. Bu bağlamda mutlaka uygulanmadan evvel sonuçları, yararları ve olası risklerin açıklanmasına müteakiben yazılı rıza alınmalıdır. Kaldı ki, aynı yönde Hasta Hakları Yönetmeliği'nin 25. maddesinde de, "Kanunen zorunlu olan haller dışında ve doğabilecek olumsuz sonuçların sorumluluğu hastaya ait olmak üzere; hasta kendisine uygulanması planlanan veya uygulanmakta olan tedaviyi reddetmek veya durdurulmasını istemek hakkına sahiptir.
 Bu halde, tedavinin uygulanmamasından doğacak sonuçların hastaya veya kanuni temsilcilerine veyahut yakınlarına anlatılması ve bunu gösteren yazılı belge alınması gerekir." şeklinde düzenleme mevcuttur. Yani tedavinin ya da tıpkı somut olayımızda olduğu gibi amniyosentez işleminin uygulanmasının reddedilmesi halinde yazılı beyan alınması zaruridir. Bu düzenleme hukuki niteliği itibariyle geçerlilik şartıdır. Tanıkla ispatı caiz değildir. Kanun koyucu burada zayıf durumda olan ve özel hastaneye karşı hukuken tüketici konumunda bulunan anneyi korumak için sıkı şekil şartı getirmeyi amaçlamıştır.
 
@@ -68,6 +74,8 @@ Anılan işbu raporda tatbik olunan yönetmelik hükümleri meydana gelen sakatl
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 14. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih ve 2017/115 Esas - 2021/401 Karar sayılı kararının HMK' nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983646100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ... 11.03.2013 tarihinde meydana gelen trafik kazası neticesinde dava konusu yaralanma nedeniyle yapılan tedavinin, davacının sağlık sigorta poliçesi teminat kapsamında olduğu, TTK 1418.
 
@@ -92,11 +100,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekili ile davalı SGK veki
 
 ## İzmir BAM 17. HD 2023/1332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928105200)
+
 Trajik Kazasına Bağlı T4,T10,L1 Kemiklerinde Çökme meydana geldiği, Hastaya Lombev Korse, İstirahat ve İlaç Verilerek Tedavi Edilmiş ve 5 Ay çalışamadığı, hayati tehlike geçirmemiş olduğu, 2. dereceden travma geçirmiş olduğu, ilaç ve korse tedavisi ve istirahat ile iyileştiği, vücuduna ağrı vermiş olduğu, 5 ay iş gücü kaybı olduğunun bildirildiğinin belirtildiğini, müvekkilinin kaza sonrasında tedavisinin devamında uzun süre işine gidemediği gibi belindeki ağrı ve acıdan dolayı halen çalışamadığını, kaza tarihinden buyana müvekkilinin kazanç kaybı olduğunu, davaya konu kaza sebebiyle, davacı meslekte sürekli kazanma gücü kaybına uğramakla, zararının tazmini gerektiğini, davaya konu kaza sebebiyle davacının “Meslekte sürekli kazanma gücü kaybı oranı” ile ilgili olarak öncelikle, üniversite/adlî tıp kurumundan alınacak raporla müvekkilin kaza sebebiyle meslekte sürekli kazanma gücü kaybı oranının tespitini, bu tespitin akabinde müvekkilinin boya/badana işini yapmakta oluşuna göre, meslekte sürekli kazanma gücü kaybı oranına göre yapılacak hesaplamayla meslekte sürekli kazanma gücü kaybı zararı karşılığı maddi tazminatın tespitini, davaya konu kaza sebebiyle, davacıya bir yıl çalışmaz
 raporu verilmiş olmakla, davacının çalışamadığı bu süredeki kazanç kaybı zararının tazmini gerektiğini, müvekkilinin boya/badana işini yapmakta oluşuna göre, bir yıl çalışmadığı süredeki kazanç kaybı karşılığı zararı olarak maddi tazminat hesabının tespitini, müvekkilinin kaza sebebiyle bel ve kalça bölgesindeki kırıklar sebeplerle tedavi olması ve sürekli olarak hareket ederken dikkatli olması gerektiğini, davaya konu kaza sebebiyle çalışamaz hale gelen davacının efor kaybına uğramışdığını, ekonomik geleceği sarsılmış olmakla maddi zarara uğradığını, davacı müvekkilinin kazadan önceki sağlığına ve çalışma gücüne kavuşabilmesinin artık asla mümkün olamayacağını, müvekkilinin kalıcı bir mesleği olmadığı gibi iş gücüne ve bedeni çalışmasına dayalı meslek kollarında çalışması olmakta ve kaza sebebiyle vücudunda meydana gelen hasar ve efor kaybı nedeniyle ekonomik geleceğinin sarsıldığını, Adli Tıp Kurumu'nun tanzim edeceği rapor ile meslekte sürekli kazanma gücü kaybına ve efor kaybına uğradığının ortaya çıkacağını, davacı müvekkilinin 4 çocuğu ve bakmak zorunda olduğu ailesi bulunduğunu, davaya konu kazada yaralanan müvekkilinin tedavisi sırasında ve halen müvekkili ile bakmakta
 olduğu ailesinin duymuş olduğu manevi acı ve ıstırabın telafisinin mümkün olmadığını, davacının davaya konu kaza sebebiyle duyduğu manevi acı ve ıstırabının kısmen de olsa telafisini teminen, tarafların ekonomik sosyal durumuna, hakkaniyete, günün ekonomik şartlarına göre manevi tazminat olarak, tazminat talebine hakkı bulunduğunu, davacı müvekkilinin kazadan önce son fiili çalışmasını yaptığı işyerinde işverence sigorta bildirimi ve sigorta primleri yatırılmadığı için SGK'nın sağlık güvencelerinden faydalanamadığını, kaza sonrasında yeşil kart çıkartması neticesinde bir kısım tedavi masrafının SGK tarafından karşılandığını, davacının tedavisinin devamındaki ve istirahatli sayıldığı günler için, SGK tarafından davacıya "geçici işgöremezlik" ile ilgili olarak herhangi bir ödeme gerçekleştirilemediğini, davacının ileride kaza sebebiyle tedavi, ameliyat vs. olması sebebiyle doğacak olan tedavi giderleri ile ilgili haklarını saklı tuttuklarını, davaya konu kaza sebebiyle kaza ile ilgili olarak yapılan ceza soruşturması akabinde araç sürücü ...'ın cezalandırılması talebiyle iddianame tanzimi ile Menemen 1.
 
 ## Ankara BAM 35. HD 2023/1240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942386100)
 
 Davacı vekili dava dilekçesinde; davalı ... adına trafikte kayıtlı olup diğer davalı ...'in kullandığı, davalı sigorta şirketi tarafından Zorunlu Trafik Sigorta Poliçesi düzenlenen ...plaka sayılı araç ile davacının kullandığı ... plaka sayılı aracın 03/11/2014 tarihinde neden oldukları trafik kazası sonucu davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla geçici iş gücü kaybı için 100,00 TL, ikame araç için 100,00 TL, şoför ücreti için 1.000,00 TL, tedavi ve yol giderleri için 300,00 TL ve sürekli çalışma gücü kaybı için 100,00-TL olmak üzere toplam 1.600,00 TL maddi tazminatın tüm davalılardan, 50.000,00-TL manevi tazminatın gerçek kişi davalılardan kaza tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -110,6 +122,8 @@ Faturalandırılamayan tedavi giderine ilişkin olarak, Yargıtay 17. Hukuk Dair
 H.D'nin 11.06.2020 tarih 2019/2585 Esas- 2020/3385 Karar, 28.02.2019 tarih 2016/4476 Esas- 2019/2293 Karar, 27.09.2017 tarih 2015/1535 Esas- 2017/8273 Karar, 09.04.2015 tarih 2015/1134 Esas - 2015/5600 Karar ve 12.11.2012 tarih 2012/32523 Esas-2012/12417Karar). Dosya kapsamına göre, doktor bilirkişiden alınan rapor usul ve yasaya uygun olduğundan mahkemece hükme esas alınması yerinde bulunmuştur.
 
 ## Konya BAM 3. HD 2023/1204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902572800)
 
 Davalı ... vekili cevap dilekçesinde özet olarak; davaya konu ... plaka sayılı araç müvekkili şirket nezdinde ... tanzim ve ... vade tarihli ...
 
@@ -130,6 +144,8 @@ Davalı vekilinin istinaf itirazının reddi ile davacı vekilinin istinaf başv
 
 ## İzmir BAM 11. HD 2023/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910937800)
+
 Davacı vekili 06.12.2022 tarihli bedel arttırım dilekçesi ile, sürekli iş göremezlik tazminatı alacağını 118. 576,88 TL daha arttırılmasını talep etmiştir.
 
 …
@@ -146,6 +162,8 @@ Taraf vekillerinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1
 
 ## İstanbul BAM 40. HD 2023/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913863200)
+
 ATK Trafik İhtisas Dairesi'nden alınan raporun dosya kapsamına ve kazanın oluş şekline uygun olması göz önüne alındığında mahkemece davalı sürücünün % 100 kusurlu kabul edilmesinde usul ve yasaya aykırılık bulunmamaktadır.Davalı ... Şirketi ve davalı ... AŞ vekillerinin kusura yönelik istinaf itirazları yerinde görülmemiştir. 4-Maluliyet raporuna yönelik istinaf itirazlarının incelenmesi; İlk derece mahkemesince hükme esas alınan, ATK 3. İhtisas Kurulu'ndan alınan 21/03/2018 tarihli üç adet raporda, davacı ...'ın %6 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin kaza tarihinden itibaren 4 aya kadar uzayabileceği, davacı ...'ın trafik kazasına bağlı yaralanmasının maluliyetine neden olacak düzeyde araz bırakmadığından sürekli maluliyet tayinine mahal olmadığı, iyileşme süresinin kaza tarihinden itibaren 1 aya kadar uzayabileceği, davacı ...'ın trafik kazasına bağlı yaralanmasının maluliyetine neden olacak düzeyde araz bırakmadığından sürekli maluliyet tayinine mahal olmadığı, iyileşme süresinin kaza tarihinden itibaren 21 güne kadar uzayabileceği belirtilmiştir.
 Davacıların maluliyetinin tespitine yönelik ATK'ndan alınan her üç raporda, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre değerlendirme yapılmıştır. TBK'nın 54. maddesi kapsamında açılan davalarda, maddede öngörülen meslekte kayıp oranının belirlenmesinde yargısal uygulamalarda, kaza tarihi itibarıyla ayırım yapılarak kaza tarihi 11/10/2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01/09/2013-01/06/2015 tarihleri arası Maluliyet Tespiti İşlemleri Yönetmeliği, 01/06/2015 tarihinde yürürlüğe giren genel şartlardaki atıf gereğince 01/06/2015-20/02/2019 tarihleri arası Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik, 20.02.2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri dikkate alınarak maluliyet raporu alınması gerektiği kabul edilmektedir.
 
@@ -160,6 +178,8 @@ Buna göre -adli tıp öğretisinde de kabul edildiği üzere- Çalışma Gücü
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacılar vekilinin reddedilen maddi tazminata yönelik istinaf dilekçesi ile davalılar ... Sigorta AŞ, ... AŞ ve ... Şirketi vekillerinin davacılar ... ve ... için hükmedilen maddi tazminata yönelik istinaf dilekçelerinin HMK'nın 352/1-b maddesi uyarınca ayrı ayrı reddine, B-Davalılar ... Sigorta AŞ, ... AŞ ve ... Turizm Şirketi vekillerinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## Ankara BAM 26. HD 2023/774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962980800)
 
 Davacı vekili, 14.04.2012 tarihinde davalılardan ... Sigorta AŞ’ne zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ...’ya ait sevk ve idaresindeki davacının yolcu olarak bulunduğu ... plakalı araçla ... Sigorta AŞ’ne zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ...’ye ait ...’ın sevk ve idaresindeki ... plakalı aracın karıştığı kazada davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.500 TL sürekli, 1.500 TL geçici iş görmezlik tazminatı olmak üzere toplam 3.000 TL maddi tazminatın kaza tarihinden itibaren işleyecek reeskont faiziyle birlikte davalılardan müştereken ve müteselsilen; 20.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek reeskont faiziyle birlikte sigorta şirketleri dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; 15.05.2018 tarihli dilekçesi davalı ...
 

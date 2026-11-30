@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185667200)
+
 Davacı vekili dava dilekçesinde; müvekkilleri ile davalı ... Otel İşletmeleri Turizm İnşaat Ticaret Anonim Şirketi'nin tarafı olduğu Yalova 4. Asliye Hukuk Mahkemesi'nin 2022/1715 E., 2023/745 K. sayılı dosyasında 43.392,00 TL'nin dava tarihinden itibaren işletilecek avans faiz ile birlikte, 1.897,25 TL yargılama gideri ve 6.942,72 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine yönünde hüküm kurulduğunu, mahkemece verilen kararın İstanbul Anadolu 18.
 
 …
@@ -44,6 +46,8 @@ Ancak alacaklı, ilamlı icra takip talebinde haciz istediğini bildirmiş olsa 
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 2. Asliye Ticaret Mahkemesinin 2023/855 E. 2024/810 K. Sayılı 23/10/2024 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/1279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158856300)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı şirket adına kayıtlı ... plakalı araç 25/09/2021 tarihinde Tekirdağ ili, Şarköy ilçesinde tek taraflı yaralamalı trafik kazası geçirdiğini, Kazayı takiben ... plakalı araç ile ilgili açılan hasar dosyasında yapılan inceleme sonucu araca pert işlemi uyugulanmış ve Sompo Sigorta Anonim Şirketi tarafından davalı tarafa hasar tazminatı ödendiğini, Kazaya karışan ve pert işlemi uygulanan araç 17.11.2021 tarihinde trafikten çekilmiş ve dosyada mevcut bulunan Üsküdar 7.
 
@@ -73,6 +77,8 @@ Davalı vekili istinaf dilekçesinde özetle; davacının İİK'nın 308/b.madde
 
 ## Ankara BAM 22. HD 2025/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152318700)
+
 Davalı vekili, davacı yanca yasal süresi içerisinde dava açılmadığını, müvekkili tarafından ödeme yapılarak icra dosyasının kapatıldığını bildirerek davanın reddini istemiştir.
 
 …
@@ -85,6 +91,8 @@ Takip konusu alacak İİK’nın 68.ve 68-a maddelerindeki belgelerden birine da
 
 ## Adana BAM 14. HD 2025/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117309600)
+
 Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra Müdürlüğünün ... E sayılı dosyası ile icra takibi başlatıldığını, borçluya ödeme emrinin 18/03/2022 tarihinde tebliğ edildiğini, borçlu icra müdürlüğüne verdiği dilekçe ile borca itirazda bulunduğu, borçlunun itirazının yersiz olduğunu, kötü niyetli olarak ödemek istemediğini, davacı ile borçlu arasındaki ticari ilişkiden dolayı borçlunun davacıdan hayvanların yem ihtiyacını karşılamak için süt ve besi yemi aldığını, borçluyu defalarca aradığını, ancak ödeme yapılmadığını, borçlunun itirazının haksız olduğunu, davanın kabulüne, ...
 
 …
@@ -95,6 +103,8 @@ Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra M
 
 ## Ankara BAM 31. HD 2025/142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119621900)
+
 İlamsız takipte borçlunun yetkiye ve borca birlikte itirazı nedeniyle takibin aynı yasanın 68. maddesi gereğince durması karşısında İcra İflas Kanunu; bunu kabul etmeyen alacaklıya takibin devamını sağlamak için iki yol tanımıştır. Bunlardan birisi İcra İflas Yasasının 68 ve 69.maddelerine göre icra mahkemesinden itirazın kaldırılmasını istemek, diğeri ise aynı yasanın 67.maddesi gereğince mahkemeye başvurmak suretiyle itirazın iptalini istemektir.
 
 …
@@ -103,13 +113,15 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 24/10/2024 tarihli 2024/523 Esas 2024/724
 
 ## İstanbul BAM 13. HD 2024/1990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105547300)
+
 Alman Mahkemesince tanzim edilen iflas tablosu aposille şerhi ihtiva ettiği için Türk Hukuku ve Türk makamları nezdinde de resmi belge olarak kabul edilme zorunluluğunun bulunmakta olduğunu; buna bağlı olarak, yabancı iflas tablosunda yer verilen alacak da İİK m.68 anlamında resmi dairelerin veya yetkili makamlarının yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit bir alacak kabul edilmesi gerektiğini; dava konusu alacaklarının resmi belge niteliğindeki bir delil ile ispat edilmiş durumda olduğunu, diğer taraftan müvekkilinin, davalının Almanya'da malvarlığının aktifi bulunmayıp iflas masası dahi oluşmadığından Almanya'da bu alacağını -kısmen dahi- tahsil edemediğini; davalının bu belgenin alman hukukuna göre geçersiz olduğunu ya da dava konusu tutarı tahsil etmediğini iddia etmemekte olduğunu; davalının, dava konusu alacağın doğumu ile ilgili olarak kusursuz olduğunu ispata yönelik esasa dair hiçbir geçerli delil gösteremediğini; davalının savunmasını sadece usuli itirazlarına dayandırdığını, oysa ki hukuki dayanakları ile açıklandığı üzere, ispat yükü bu davada davalıya geçmiş olmakla, davalı bu tutarı almadığını veya amaca uygun şekilde
-kullandığını ispat etmesi gerektiğini; buna rağmen davalı tarafından ne taraflarınca sunulan mahkeme kararlarının inkar edildiğini ne de davalı tarafından bir ödeme yapıldığının iddia edildiğini; davalının aslında böyle bir borcun varlığını kabul bile etmiş durumda olduğunu, Seri dosyalardan alınan emsal bilirkişi raporlarının mahkemece dikkate alınmadığını, İstanbul 3. Asliye Ticaret Mahkemesi 2021/894 Esas Sayılı Dosyası Prof. Dr. Emre Esen (istanbul Üniversitesi Hukuk Fakültesi Milletlerarası Özel Hukuk Anabilim Dalı), M. Uğur Üstün (muhasebe Finans Uzmanı) raporuna göre sunulan iflas tablosunun türk hukuku açısından değerlendirildiğini, söz konusu raporun daha önce dosyaya 12.11.2021 tarihli dilekçelerinin ekinde sunulduğunu; aşağıda raporun 15. sayfasında PROF. DR... değerlendirmesinden alıntı yaptıklarını, "Alman mahkemesi tarafından tanzim edilen İflas tablosu "ilâm" değildir, ancak bir devlet mahkemesi tarafından tanzim edilmiş olması itibariyle "resmî belge" niteliği taşır.
+kullandığını ispat etmesi gerektiğini; buna rağmen davalı tarafından ne taraflarınca sunulan mahkeme kararlarının inkar edildiğini ne de davalı tarafından bir ödeme yapıldığının iddia edildiğini; davalının aslında böyle bir borcun varlığını kabul bile etmiş durumda olduğunu, Seri dosyalardan alınan emsal bilirkişi raporlarının mahkemece dikkate alınmadığını, İstanbul 3. Asliye Ticaret Mahkemesi 2021/894 Esas Sayılı Dosyası Prof. Dr. ... (istanbul Üniversitesi Hukuk Fakültesi Milletlerarası Özel Hukuk Anabilim Dalı), ... (muhasebe Finans Uzmanı) raporuna göre sunulan iflas tablosunun türk hukuku açısından değerlendirildiğini, söz konusu raporun daha önce dosyaya 12.11.2021 tarihli dilekçelerinin ekinde sunulduğunu; aşağıda raporun 15. sayfasında PROF. DR... değerlendirmesinden alıntı yaptıklarını, "Alman mahkemesi tarafından tanzim edilen İflas tablosu "ilâm" değildir, ancak bir devlet mahkemesi tarafından tanzim edilmiş olması itibariyle "resmî belge" niteliği taşır.
 
 Yabancı resmi belgeler; 6100 sayılı Hukuk Muhakemeleri Kanunu \[HMK] m.224 uyarınca ilgili devletteki Türk konsolosu tarafından tasdik edildikleri veya Türkiye'nin de taraf oluğu 1961 tarihli Yabancı Resmi Belgelerin Tasdiki Mecburiyetinin Kaldırılması Hakkında La Haye Sözleşmesi çerçevesinde apostille şerhi ile donatıldıkları takdirde Türk hukuku nezdinde de "resmî belge" niteliğine ve gücüne sahip olurlar. Davacı tarafından ibraz edilen iflas tablosunun, apostille şerhi taşıması sebebiyle, Türk hukuku ve Türk mahkemeleri nezdinde "resmî belge" olarak kabul edilmesi gerekmektedir. Türk İİK m.68 uyarınca; talebine itiraz edilen alacaklının takibi, İmzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dâhilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebileceği öngörülmüştür.
 Yukarıda izah edildiği üzere, Alman mahkemesince tanzim edilen iflas tablosu apostille şerhi ihtiva ettiği için, Türk hukuku ve Türk makamları nezdinde de "resmî belge" olarak kabul edilme zorunluluğu bulunmaktadır. Buna bağlı olarak, yabancı iflas tablosunda yer verilen alacak da İİK m.68 anlamında "resmî dairelerin veya yetkili makamların yetkileri dâhilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit" bir alacak kabul edilmelidir. İflas tablosunda; alacaklının "..." (yani işbu davanın davacısı} olduğu, borçlunun "..." (yani işbu davanın davalısı) olduğu, alacağın gerekçesinin dava dışı Şirketteki kötü yönetiminden kaynaklanan tazminat talebi olduğu, nitelik olarak "kasten işlenen haksız fiil" niteliğinde bir alacak olduğu, borçlu ve iflas temsilcisi tarafından alacağa yönelik İtirazlarda bulunulduğu ancak bu itirazların reddedildiği ve 11.880,35€ tutarındaki alacağın iflas tablosuna işlendiği anlaşılmaktadır. Yukarıdaki açıklamalara göre, davacının, talep ettiği alacağı "resmî belge" niteliğindeki bir delil ile ispat ettiği anlaşılmaktadır.
 
-HMK m.204(2) uyarınca, yetkili memurların görevleri içinde usulüne uygun olarak düzenledikleri belgeler, aksi ispatlanıncaya kadar kesin delil sayılır."İstanbul 20. Asliye Ticaret Mahkemesi 2020/225 Esas Sayılı Dosyası- Prof. Dr. M. .. (marmara Üniversitesi Hukuk Fakültesi Medeni Usul Ve İcra-iflas Hukuku Anabilitaı Dalı Başkanı), Cengiz Şeker (işletmeci), ... (...) raporunun da dosyaya sunulduğunu, raporun 3. sayfasında Prof. Dr. ... (Marmara Üniversitesi Hukuk Fakültesi Medeni Usul Ve İcra-iflas Hukuku Anabilitaı Dalı Başkanı) değerlendirmesinden alıntı yaptıklarını, "...Bu bağlamda özetle Federal Mahkeme Hamburg Ceza Mahkemesinde dolandırıcılık suçundan yargılanan davalı ...’nin beraatine değil, dolandırıcılığın nitelikli halleri bakımından eksik inceleme ve tespit yapıldığına karar vermiştir. Ayrıca Federal Mahkeme, Hamburg Ceza Mahkemesinin davalı ... dava dışı şirketin yöneticisi olduğuna, şirketin yatırılan sermayeyi amaca aykırı olarak kullandığına yönelik yapılan tespitleri kabul etmiştir. Bu hususlar davalı tarafından da derdest dosyada inkar edilmemiştir.
+HMK m.204(2) uyarınca, yetkili memurların görevleri içinde usulüne uygun olarak düzenledikleri belgeler, aksi ispatlanıncaya kadar kesin delil sayılır."İstanbul 20. Asliye Ticaret Mahkemesi 2020/225 Esas Sayılı Dosyası- Prof. Dr. M. .. (marmara Üniversitesi Hukuk Fakültesi Medeni Usul Ve İcra-iflas Hukuku Anabilitaı Dalı Başkanı), ... (işletmeci), ... (...) raporunun da dosyaya sunulduğunu, raporun 3. sayfasında Prof. Dr. ... (Marmara Üniversitesi Hukuk Fakültesi Medeni Usul Ve İcra-iflas Hukuku Anabilitaı Dalı Başkanı) değerlendirmesinden alıntı yaptıklarını, "...Bu bağlamda özetle Federal Mahkeme Hamburg Ceza Mahkemesinde dolandırıcılık suçundan yargılanan davalı ...’nin beraatine değil, dolandırıcılığın nitelikli halleri bakımından eksik inceleme ve tespit yapıldığına karar vermiştir. Ayrıca Federal Mahkeme, Hamburg Ceza Mahkemesinin davalı ... dava dışı şirketin yöneticisi olduğuna, şirketin yatırılan sermayeyi amaca aykırı olarak kullandığına yönelik yapılan tespitleri kabul etmiştir. Bu hususlar davalı tarafından da derdest dosyada inkar edilmemiştir.
 Bu noktada tartışılması gereken husus söz konusu kararların ve yapılan tespitlerin hukukumuz ve derdest dosya bağlamında nasıl bir etki yaratacağıdır. MÖHUK madde 50/1 'e göre; ‘"'Yabancı mahkemelerden hukuk davalarına ilişkin olarak verilmiş ve o devlet kanunlarına göre kesinleşmiş bulunan ilâmların Türkiye'de icra olunabilmesi yetkili Türk mahkemesi tarafından lenfiz kararı verilmesine bağlıdır\\ 2. Fıkraya göre ise; ”Yabancı mahkemelerin ceza ilâmlarında yer alan kişisel haklarla ilgili hükümler hakkında da tenfiz kararı istenebilir. Buna göre söz konusu karar hukukumuzda tenfıze konu olamayacaktır. Ancak bu durum kararın hiçbir hukuki sonuç doğurmayacağı anlamına gelmez. Zira Türk mahkemelerince hakkında tanıma veya tenfız kararı verilmeyen yabancı mahkeme kararı takdiri delil olarak kullanılabilir.
 
 …
@@ -117,6 +129,8 @@ Bu noktada tartışılması gereken husus söz konusu kararların ve yapılan te
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesi' nin 19/01/2023 tarih ve 2019/463 Esas - 2023/32 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091669600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının bu davayı açmakta hukuki yararı bulunmadığını, davalı tarafından davacı aleyhine başlatılan icra takibine itiraz edildiğini ve icra hukuk mahkemesinde açılan davada mahkemece itirazın kesin olarak kaldırılmasına ve tazminata karar verildiğini, davacının iş bu davayı ancak kendi muhatabı temlik eden bankaya karşı açabileceğini, davacının salt satış işlemlerini sürüncemede bırakmak amacıyla eldeki davayı açtığını, davacının temlik sözleşmesi gereği bankanın halefi konumunda olan müvekkiline borçlu olduğunu, temlik alan müvekkili açısından ne kadar alacağın olduğu ya da ne sebeple olduğunun araştırılmasının hatalı olduğunu ve temliğe ait hususların ancak temlik eden bankaya karşı ileri sürülebileceğini, alacağın temliki hükümlerine göre alacaklı hak ve yetkilerine sahip olan davalı tarafından Ankara 5.
 
@@ -131,6 +145,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 43. HD 2023/1474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047826600)
+
 İcra Müdürlüğü'nün ... takip sayılı icra dosyasının yapılan incelemesinde; takibin davacı tarafça davalı aleyhine taşınır rehni olan ..., ... plaka sayılı otomobillerin paraya çevrilmesi yolu ile 44.521,37TL asıl alacak (ihtiyaç), 27.634,67TL işlemiş faiz, 1.368,23TL uygulanmış BSMV, 32.999,95 TL asıl alacak (taşıt kredisi), 4.398,02 TL uygulanmış faiz, 219,90 TL uygulanmış BSMV, 63,57 TL asıl alacak (kredi kartı), 2.61 TL uygulanmış faiz, 0,13TL uygulanmış BSMV olmak üzere toplam 510.929,45TL asıl alacak 337.420,00TL gayri nakdi risk olmak üzere genel toplam 848.349,45TL alacağın tahsili için yapılan ilamsız icra takibinden ibaret bulunup davalının vekili marifetiyle yasal süre içerisinde sunduğu itiraz dilekçesi ile; ödeme emrine, borca ve ferilerine ve yetkili icra dairesinin Sivas/Koyulhisar İcra Daireleri olduğunu beyanla itiraz ettiği, takibin durduğu ve davanın yasal süre içerisinde; 510.929,45 TL nakti ve 278.420 TL gayri nakti alacak üzerinden açıldığı açıldığı anlaşılmıştır. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.
 Yargıtay 19.Hukuk Dairesi 21.09.2004 tarih 2004/488 - 8998 E.K. Sayılı kararında da belirtildiği gibi kredinin kat edildiği tarih itibariyle alacağın ulaştığı miktar belirlenip, bu miktara kat tarihinden temerrüt tarihine kadar faiz ve faizin gider vergisi hesaplanıp, kapitalize edilerek temerrüt tarihindeki asıl alacağın bulunması ve bu alacağa takip tarihine kadar temerrüt faizi ve faizin gider vergisi işletilerek takip tarihindeki toplam alacak miktarı bulunması gerekir.
 
@@ -143,6 +159,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## Ankara BAM 22. HD 2023/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945805300)
+
 Davacı vekili; müvekkili firma ile davalı firma arasında ticari ilişkinin mevcut olduğunu, bu kapsamda cari hesaptan kaynaklı alacakları nedeniyle müvekkili aleyhine başlatılan takipten dolayı davalıya borçlu olmadıklarının süresi içinde takibe itiraz edildiğini belirterek müvekkilinin icra takibi nedeniyle borçlu olmadığının tespitine, takibinin iptaline, davalının haksız ve kötü niyetli takip nedeniyle %20’den az olmayan tazminata mahkum edilmesine, karar verilmesi dava ve talep etmiştir.
 
 …
@@ -154,6 +172,8 @@ Mahkemece; davacı aleyhinde başlatılan ve "01.01.2022 -31.12.2022 " tarihleri
 Alacaklının elinde İİK’nun 68. maddesinde sayılan belgeler bulunmaması, borçlu hakkında başlattığı icra takibine, borçlunun itiraz etmek suretiyle takibi durdurması da borçlunun menfi tespit davası açmakta hukuki yararı bulunmadığını kabule yeterli olmayıp, bu halde dahi borçlu borç tehdidi altında olup, bu nedenle de menfi tespit davası açmakta hukuki yararı vardır.
 
 ## İstanbul BAM 12. HD 2023/153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858291700)
 
 GEREKÇE: Dava, davalı tarafından İstanbul ... İcra Dairesi'nin ... takip sayılı dosyasına yapılan itirazın iptali istemine ilişkindir.İtiraz üzerine duran ilamsız icra takibinin sürdürebilmesi için ya, İİK.nun 68 maddesi gereği itirazın tebliği tarihinden itibaren 6 aylık hak düşürücü sürede İcra Mahkemesinde itirazın kaldırılması davası açılmalı yada İİK.nun 67 maddesi gereği genel hükümlere göre yasal 1 yıllık hak düşürücü sürede itirazın iptali davası açılmalıdır.Elde ki dava itirazın iptali davası olduğundan , borca itiraz dilekçesinin alacaklıya tebliğinden itibaren 1 yıllık hak düşürücü süre içerisinde açılmalıdır.6235 sayılı HUAK 16 maddesi (1); Arabuluculuk sürecinin başlaması ve sürelere etkisi başlıklı 16.maddesinde – (1)" Arabuluculuk süreci, dava açılmadan önce arabulucuya başvuru hâlinde, tarafların ilk toplantıya davet edilmeleri ve taraflarla arabulucu arasında sürecin devam ettirilmesi konusunda anlaşmaya varılıp bu durumun bir tutanakla belgelendirildiği tarihten itibaren işlemeye başlar... (2)Arabuluculuk sürecinin başlamasından sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz." denilmiştir.
 Aynı Kanunun 18/A-(15) maddesinde "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez ."denilmiştir. Arabuluculuk Anlaşamama tutanağına göre Arabuluculuk Bürosuna başvuru tarihinin 1.8.2022 tarihi olduğu, Arabulucu tarafından 18.8.2022 tarihi ilk oturum olarak belirlendiği, ikinci oturum tarihi olan sürecin bittiği tarihin 23.8.2022 olarak tutanağa yazılı bulunduğu anlaşılmaktadır. Ancak kanunda Arabuluculuk Bürosuna başvuru ile hak düşürücü sürenin duracağı düzenlenmiştir.
@@ -178,6 +198,8 @@ Mahkemece yapılan yargılama neticesinde, Bursa ..İcra Müdürlüğünün ... 
 İİK'nın 67/1 maddesi uyarınca takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. Aynı yasanın 67/4 m. uyarınca ise birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır. Bununla birlikte İİK'nın 68/1 maddesi uyarınca alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilamsız takip yapılamaz. Usulüne uygun yapılmış bir takip bulunması ise itirazın iptali davasının görülmesi için dava şartıdır.
 
 ## İzmir BAM 17. HD 2022/1120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783816900)
 
 Davalı taraf, usulüne uygun olarak tebligat yapılmasına rağmen, cevap dilekçesi sunulmamıştır.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911943500)
+
 Davacı; böbrek taşı kırdırmak için gitmiş olduğu Özel Medical Park Hastanesinde gözünde oluşan ağrı nedeniyle de muayene olduğunu, yapılan yanlış teşhis ve tedaviler sonucunda sol gözünde %100 görme kaybının oluştuğunu, estetik olarak da gözün çıplak kullanılamayacak bir hal alarak renginin grileştiğini, tek gözüyle yaşamaya çalıştığını, davalı doktorların gerek teşhis gerek tedavi sürecinde özen yükümlülüklerine yerine getirmediklerini, hastane, ilaç muayene ve ameliyat masrafları yönünden de maddi zarara uğradığından olay tarihinden itibaren mevduata uygulanan en yüksek faizi ile birlikte 1.000 TL maddi, 250.000 TL manevi tazminata karar verilmesini istemiştir.
 
 …
@@ -33,6 +35,8 @@ Davalı ... Hiz.
 Yargıtay (Kapatılan) 13. Hukuk Dairesince verilen 12.11.2013 tarihli ve 2013/14847 E., 2013/15812 K. sayılı ilamla; Mahkemece alınan Adli Tıp ve Üniversite Kurulu bilirkişi raporlarının hüküm vermeye elverişli olmadığı, raporda sol gözde meydana gelen mantarın ne zaman oluştuğu, katarakt ameliyatından önce olup olmadığı, bu ameliyatta ve sonrasında yapılan tahlillerin, tanının, ameliyat kararının doğruluğu ve yerindeliğinin tartışılmadığı, hasta kayıtlarının düzenli tutulup tutulmadığına da yer verilmediği belirtilerek; göz hastalıkları konusunda rapor düzenlemeye ehil ve donanımlı bir üniversiteden alınacak, akademik kariyere sahip üç (3) kişilik bilirkişi kurulundan, yukarıdaki saptamalar ışığında davalı hekimlere atfı kabil bir kusur olup olmadığı hususlarında, nedenlerini açıklayıcı, davacı tarafın itirazlarını karşılayacak mahiyette, Mahkeme ve Yargıtay denetimine elverişli rapor alınarak, davalıların kusurlu olup olmadığının belirlenmesi gerektiğinden bahisle karar bozulmuştur.
 
 ## Yargıtay 3. HD 2023/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980625800)
 
 Davacı vekili; davalı hastanede 19.10.2009 tarihinde ameliyat olduğunu, ameliyattan çıktıktan sonra istirahat odasında hemşirenin kendisine ... kesici iğne yaptığını, iğnenin o anda bacakta kasılma yapmaya başlayarak fonksiyon kaybına neden olduğunu, davalı hastanenin gerekli cihaz bulunmaması nedeniyle kendisini ... Hastanesine yönlendirdiğini, burada sağ bacakta enjeksiyon sonucu güç kaybının teşhis edildiğini, 09.12.2009 tarihinde ...ve 21.12.2009 tarihinde...
 
@@ -55,6 +59,8 @@ Temyiz olunan mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarı
 
 ## Yargıtay 10. HD 2022/12627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856746900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili sigortalının 16.01.2013 tarihli iş kazası neticesinde sürekli iş göremezliğe uğraması nedeniyle fazlaya ilişkin talep hakkı saklı kalmak üzere 10.000,00 TL maddi ve 20.000,00 TL manevi tazminatın davalıdan tahsilini talep etmiş, yargılamanın devamında maddi tazminat istemini 147.909,54 TL’ye artırmıştır.
 
 …
@@ -72,6 +78,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi kararının HMK'nın 373/1
 
 ## Yargıtay 4. HD 2022/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731410500)
+
 Hükmüne uyulan bozma ilamında özetle; mahkemece, murisin rahatsızlandığı ilk andan itibaren tarih aralığı da belirtilerek, ilgili hastanelerden tetkik, tahlil, film, rapor, CD ve hasta tabela müşahede kayıtları istenerek dosya içine alınması ve oluşturulacak uzman bilirkişi kurulu ile gerekirse mahallinde evraklar üzerinde inceleme yapılması, bu inceleme ve araştırma sonucu toplanan delilerle birlikte davalı doktorun kusur oranı konusunda düzenlenecek bilirkişi raporu sonucuna ve dosya kapsamına göre bir karar verilmesi gerekirken eksik inceleme ve yanılgılı değerlendirme ile davanın ispat edilemediği gerekçesiyle reddine karar verilmesinin usul ve yasaya uygun bulunmadığına değinilmiştir.
 
 …
@@ -79,6 +87,8 @@ Hükmüne uyulan bozma ilamında özetle; mahkemece, murisin rahatsızlandığı
 Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 21 …
 
 ## Yargıtay 3. HD 2021/1146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653149000)
 
 Davacı vekili dava dilekçesinde, 28.12.2009 tarihinde davalı hastanede davacı asile biyopsi yapıldığını ancak patolojiye incelenmek üzere gönderilmesi gereken biyopsi örneğinin davalı hastane çalışanlarının özen yükümlülüğüne aykırı davranışı nedeniyle kaybedildiğini ve bu nedenle hekimin herhangi bir tedavi verememesi nedeni ile bekleme sürecinde kesin tanıyı öğrenememe, tedaviye başlayamama ve bir kez daha cerrahi müdahaleye maruz kalma ihtimali nedeni ile davacı asilin ruh sağlığının bozulduğunu ileri sürerek 300.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini dilemiştir.
 
@@ -93,6 +103,8 @@ Takdir edilecek manevi tazminat, zarara uğrayanda manevi huzuru gerçekleştire
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/1053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651831100)
 
 Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr. ...tarafından ameliyat yapıldığını, şikayetlerinin geçmemesi üzerine davalıya müracaat ettiğini, 2005 yılında ikinci ameliyatını davalıya Özel ... Hastanesinde yaptırdığını ve sağ yumurtalığının alındığını zannettiğini, 2007 yılında ... Hastanesinde tüp bebek tedavisine başladığı sırada sağ yumurtalığının yerinde durduğunu, sol yumurtalığının alındığını öğrendiğini ve büyük psikolojik travma yaşadığını, yanlış alınan yumurtalığına rağmen tüp bebek tedavisini Özel Batı ...
 
@@ -114,6 +126,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacı yarar�
 
 ## Yargıtay 3. HD 2020/6663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624339100)
+
 Davacılar, anneleri ...
 
 …
@@ -133,6 +147,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle temyiz edilen kararın davacı
 
 ## Yargıtay 3. HD 2020/6407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618136600)
+
 Davalılar, olay günü hastaneye başvuran davacıya hayati tehlikeye ilişkin tetkik ve müdahaleleri yapıldıktan sonra hastanın durumu acil servis kapsamı dışında kaldığından ertesi gün ortopedi polikliniğine gelmesi gerektiğinin bildirildiğini, ertesi gün ise davacının kontrole gelmediğini,hasta yakınının hastaneye gelerek, davalı hastanede tedavisinin yapılmasını tercih etmediklerini, davacıya ait röntgen ve dokümanların kendisine teslim edilmesini istediğini söyledikten sonra belgelerin 24/05/2004 tarihinde davacı yakınına teslim edildiğini belirterek davanın reddini dilemişlerdir.
 
 Mahkemece, genel mahkemenin görevli olduğuna ilişkin bozma ilamına uyularak sübut bulmayan davanın reddine, karar verilmiş; hüküm, dahili davacılar tarafından temyiz edilmiştir.
@@ -148,6 +164,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün 
 
 ## Yargıtay 13. HD 2019/12604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646030900)
+
 Davalılar, davanını reddini dilemişlerdir.
 
 …
@@ -159,6 +177,8 @@ Somut olayda yargılama sırasında, gerek dairemizin bozma ilamının öncesind
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacıların temyiz itirazlarının reddine, 2. bent gereğince hükmün temyiz eden davalılar ...Vakfı ... Hastanesi ile ... yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/7732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539395600)
 
 Davacılar vekili, davacıların miras bırakanı ...'nın dava dışı ... A.Ş’den kredi sözleşmesi ile kredi kullandığını, kredi taksitleri devam ederken 22.11.2014 tarihinde vefat ettiğini, bu kredi kapsamında davacıların murisine davalı sigorta şirketi nezdinde 01.11.2011, 02.12.2011, 24.02.2012 başlangıç tarihli 3 adet hayat sigorta poliçesi tanzim edildiğini bildirerek şimdilik 3.500,00 TL riziko bedelinin ödeme tarihinden itibaren başlayacak en yüksek banka faiziyle birlikte davalıdan tahsilini istemiş, ıslah dilekçesi ile talebini 15.700,00 TL’ye çıkarmıştır.
 
@@ -177,7 +197,9 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 4. HD 2018/2441 K.
 
-Davacı idare vekili, dava dışı Veysel Çakır ve Türkan Çakır'ın müşterek çocuğu olan Döne Çakır'ın idarelerine bağlı hastanelerde tedavi görmekte iken vefat etmesi üzerine tanı ve tedavinin yanlış yapıldığı ve bu nedenle küçüğün ölümüne sebebiyet verilmiş olduğu iddiası ile idare mahkemesinde Sağlık Bakanlığı ve Ege Üniversitesi aleyhine manevi tazminat talebiyle dava açıldığını, İzmir 2. İdare Mahkemesinin 17/09/2009 tarih ve 2005/1467 esas, 2009/1341 karar sayılı ilamı ile; küçüğün ilk olarak tedavi gördüğü İzmir SSK Tepecik Hastanesi Patoloji Laboratuvarı tarafından eksik işlem yapıldığı, bu nedenle davalılardan Sağlık Bakanlığının ağır hizmet kusurunun bulunduğu gerekçesiyle manevi tazminat ödemesine karar verildiğini, sözü edilen ilama dayalı olarak İzmir 22.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418893700)
+
+Davacı idare vekili, dava dışı ... ve ...'ın müşterek çocuğu olan ...'ın idarelerine bağlı hastanelerde tedavi görmekte iken vefat etmesi üzerine tanı ve tedavinin yanlış yapıldığı ve bu nedenle küçüğün ölümüne sebebiyet verilmiş olduğu iddiası ile idare mahkemesinde Sağlık Bakanlığı ve Ege Üniversitesi aleyhine manevi tazminat talebiyle dava açıldığını, İzmir 2. İdare Mahkemesinin 17/09/2009 tarih ve 2005/1467 esas, 2009/1341 karar sayılı ilamı ile; küçüğün ilk olarak tedavi gördüğü İzmir SSK Tepecik Hastanesi Patoloji Laboratuvarı tarafından eksik işlem yapıldığı, bu nedenle davalılardan Sağlık Bakanlığının ağır hizmet kusurunun bulunduğu gerekçesiyle manevi tazminat ödemesine karar verildiğini, sözü edilen ilama dayalı olarak İzmir 22.
 
 …
 
@@ -192,6 +214,8 @@ Dosyadaki bilgi ve belgelerden; davalının olay tarihinde SSK İzmir Tepecik Ha
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213805000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin arkadaşının estetik ameliyatı sonrasında kendisini ziyarete gittiğini ve davalı doktor ile tanıştığını, doktorun telkinleri ile ameliyata teşvik eden konuşmaları sebebiyle müvekkilinin karın germe ameliyatı yaptırmaya karar verdiğini ve davalı doktorun tavsiyesi ile diğer davalı Nişantaşı Hospital'e başvurarak davalı doktor başkanlığında karın bölgesinde estetik ameliyatı yaptırmak istediğini, söz konusu karın germe ameliyatı için davalıların ameliyat öncesi gereken tetkikleri yaptığını ve bu sonuçlara göre müvekkilin ameliyata girmesinde hiçbir sakınca olmadığına kanaat getirilerek 16/03/2012 tarihinde ameliyat yapıldığını, müvekkilinin ameliyattan sonra nefes darlığı, kalp sıkışması, üşüme titreme ve baygınlık geçirmesi üzerine müvekkile müdahalede bulunularak ilerleyen aşamada müvekkiline büyük tüplerle kan verildiğini, tansiyonun tehlike sınırlarına dayandığı, kritik aşama nedeniyle müvekkilinin yeniden acilen ameliyata alındığını, estetik operasyonun dışında gerçekleşen bu beklenmedik ameliyatın saatlerce sürdüğünü ve müvekkilinin de bu durum nedeniyle ölümle burun buruna geldiğini, 2 ay …
 
@@ -214,6 +238,8 @@ Raporu hazırlayan diğer hekimlerin konunun uzmanı olmadığı görülmektedir
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/2024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237436800)
 
 Davacı, ailesinden dolayı yatkınlığı bulunması endişesi ile tıbbi kontrol açısından davalılara müracaat ettiğini ve 13.7.2010 tarihinde, davalı merkezde davalı doktor nezdinde mamografi ve ultrason kontrölü yaptırdığını , davalının küçük fibrokistler nedeni ile 6 ayda bir kontrol önerdiğini, ekim 2011 tarihinde bel rahatsızlığı nedeni ile yapılan kan tahlillerinde sedimantasyon ve crp oranlarının yüksekliği nedeni ile ramatolog doktor tarafından vücutta kanser oluşumu bulunabileceğinin belirtilmesi üzerine davalıya müracaat ettiğini, bu kontrolde ve akabindeki kontrollerde bir sorun bulunmadığının bildirildiğini ancak eylül 2012 tarihinde göğsündeki sertlik nedeni ile dava dışı hastaneye müracaatında 3 evre kanser teşhis edilerek tedaviye alındığını sıkıntılı bir süreç yaşadığını ve halen de tedavinin devam ettiğini ileri sürerek, davalıların kusuru nedeni ile yaşadığı sağlık sorunları nedeniyle 25.000 TL maddi, 100.000 TL manevi tazminatın faizi ile tahsiline karar verilmesini talep etmiştir.
 

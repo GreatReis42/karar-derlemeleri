@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910052500)
+
 İNCELEME VE GEREKÇE Talep, İİK'nın 257 vd. maddeleri uyarınca verilen ihtiyati haciz kararının İİK 266. maddesi gereğince taşınmaz rehin gösterilmek suretiyle kaldırılması talebine ilişkindir.İlk derece mahkemesince, İİK'nın 266. maddesine yönelik talebin reddine karar verilmiş; bu ara karara karşı, davalılar vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönleriyle sınırlı olarak yapılmıştır. İİK'nın 266. maddesi uyarınca, "Borçlu para veya mahkemece kabul edilecek rehin veya esham yahut tahvilat depo etmek veya taşınmaz rehin yahut muteber banka kefaleti göstermek şartı ile ihtiyati haczin kaldırılmasını mahkemeden isteyebilir. Takibe başlandıktan sonra yetki, icra mahkemesine geçer". HMK'nın 341/1.b maddesinde istinafa tabi kararlar açıkça sayılmıştır.
 İhtiyati tedbir ve ihtiyati haciz taleplerinin reddi kararları, karşı tarafın yüzüne karşı verilen ihtiyati tedbir ve ihtiyati haciz kararları, karşı tarafın yokluğunda verilen ihtiyati tedbir ve ihtiyati haciz kararlarına karşı yapılan itiraz üzerine verilen kararlara karşı istinaf yoluna başvurulabilir. Yine, İİK'nın 258/son maddesi uyarınca ihtiyati haciz talebinin reddi kararlarına; 265/son maddesi uyarınca ihtiyati hacze itiraz üzerine verilen kararlara karşı istinaf kanun yolu açılmıştır. İİK'nın 266. maddesine dayalı talep ve bu kapsamda verilen kararlara karşı istinaf kanun yolu açık değildir. Bu nedenle davalılar vekilinin bu yöndeki talebi üzerine verilen ara karara karşı istinaf başvurusunun usulden reddine karar verilmesi gerekmiştir.Yukarıdaki açıklamalar ışığında davalılar vekilinin İİK'nın 266. maddesi uyarınca verilen ara karara yönelik istinaf başvurusunun, bu kararın istinafı kabil bir karar olmaması nedeniyle usulden reddine dair aşağıdaki karar verilmiştir.
 
 ## Gaziantep BAM 11. HD 2023/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888012900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 22/03/2019 tarihinde babası .......'dan gelen mirası reddettiğini, ....Sulh Hukuk Mahkemesinin ...Esas ....
 
@@ -40,6 +44,8 @@ Eldeki dava 15/04/2021 tarihinde açılmış olup, mirasın reddi kararı davac�
 Açıklanan nedenle ilk derece mahkemesi tarafından davalının davanın açılmasına sebebiyet vermediğinin kabulü ile yargılama giderlerinin davacı üzerinde bırakılması ve davacı lehine vekalet ücretine hükmedilmemesi yerinde değildir.
 
 ## Ankara BAM 21. HD 2023/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872911500)
 
 Davacı yan genel kredi sözleşmesinden kaynaklanan alacağı bulunduğunu, alacağın tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini iddia etmiş, mahkemece yapılan yargılama sonunda bilirkişi raporu hükme esas alınmak suretiyle yukarıda özetlendiği şekilde davanın kısmen kabulüne karar verilmiştir.
 

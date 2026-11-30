@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196139400)
+
 Davacı vekili dava dilekçesinde özetle; davalının tarafına Bakırköy 7. İcra Müdürlüğü ...
 
 …
@@ -42,6 +44,8 @@ Usûl ve yasaya uygun Bakırköy 3. Asliye Ticaret Mahkemesinin 24/10/2023 tarih
 
 ## İstanbul BAM 44. HD 2026/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194229700)
+
 Davacı vekili istinafa cevap dilekçesinde özetle; Yerel mahkemenin bölge adliye mahkemelerinin verdiği kaldırma kararlarına direnme yetkisi bulunmadığını, bu karara karşı istinaf yoluna başvurulabilmesinin de mümkün olmadığını, İstinaf mahkemesi kararında, gerekçe olarak İİK 72 inci madde hükmü değil, HMK 208 inci madde hükmü dayanak alındığını, dosyaya mübrez raporlarda sahtecilik aşikar olduğundan, istinaf mahkemesinin kaldırma kararı doğrultusunda verilen istinaf konusu kararın hukuka uygun olduğunu, hukuk hakiminin ceza hakiminin verdiği beraat kararıyla dahi bağlı olmadığını, teminat gösterip göstermemenin, doğrudan adli yardım hususuna ilişkin yasal düzenlemelerden ileri geldiğini, davalı senet üzerindeki imzanın sözde Müvekkiline ait olduğunu savunurken, dosyaya eklediği grafoloji raporunda dahi senedin "sahte belge niteliğinde olduğu" tespiti yer aldığını, davalı taraf banka kayıtlarına dayanmakta ise de, bu delili yasal süresi içinde cevap dilekçesinde bildirmediğinden, bu delile dayalı iddialar "iddia ve savunmanın genişletilmesi yasağı" kapsamında dinlenemeyeceğini, davalının istinaf itirazlarının reddine karar verilmesini talep etmiştir.
 
 …
@@ -57,6 +61,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 28/11/2
 
 ## İstanbul BAM 13. HD 2026/183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193354200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:Mahkemece, davacının sahte ciro ve imza itirazına esas olmak üzere, dava konusu çek üzerinde bilirkişi incelemesi yapılması amacı ile çek hesabının bulunduğu ...
 
 …
@@ -70,6 +76,8 @@ olmadığı olduğudur. Bu itibarla Mahkemece davanın niteliğinde hataya düş
 İstanbul 7. Asliye Ticaret Mahkemesi'nin 20/12/2022 tarihli, 2021/229 Esas ve 2022/835 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191310400)
 
 Davacı vekili istinafa cevap dilekçesinde özetle; tedbir kararının usulüne uygun olduğunu, 6100 sayılı kanunun 389. Maddesine göre İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesi'ninb2022/1278 E.
 
@@ -85,6 +93,8 @@ Bakırköy 4. Asliye Ticaret Mahkemesi'nin 31/01/2024 tarih, 2022/530 E. 2024/92
 
 ## İstanbul BAM 44. HD 2026/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192712800)
+
 Davalı vekili cevap dilekçesinde özetle; davacının imzası sahte düzenlendiğini iddia ettiği çek, ekte bulunan dekonttan da anlaşılacağı üzere dava dışı ...'e verilen borç karşılığı olarak dava dışı ... tarafından ciro edilerek müvekkile geldiğini, yani müvekkili işbu çeke gerçek bir hukuki ilişki kapsamında hamil olduğunu, çeke hamil olma sürecinde müvekkilinin hiçbir muvazaalı hareketi olmadığı gibi kötü niyeti de olmadığını, müvekkili de her hamil gibi keşide tarihinde iyiniyetli hamil olarak çeki bankaya ibraz ettiğinde muhatap banka tarafından söz konusu çeke karşılıksız işlemi yapıldığını, davacı ile dava dışı ... karı koca olup şirketin tüm işleyişini vekaleten koca ...'ün yürüttüğünü beyanla davacılar aleyhine İstanbul Anadolu 15.
 
 …
@@ -93,6 +103,8 @@ Bankası Sancaklepe Şubesi tarafından gönderilmiş, tahsil edilmiş olduklar�
 ancak Mahkemece daha önce benzer çeklerin ödendiği gerekçesi ile davanın reddine karar verildiği, her ne kadar Mahkemece benzer çeklerin ödendiği gerekçesi ile davanın reddine karar verilmiş ise de, benzer çeklerin ödenmiş olmasının iş bu dava dosyasında değerlendirmeye alınamayacağı, delil olarak dikkate alınamayacağı, imza itirazının mutlak defi olup, herkese karşı ileri sürülebileceği, davanın kabulüne karar verilmesi gerekirken davanın reddine karar verilmesinin yerinde olmadığı anlaşılmakla Davacı vekilinin istinaf başvurusunun kabulü ile HMK 353/1-b-2. maddesi gereğince kararın kaldırılmasına, yeniden esas hakkında; Davanın kabulü ile, icra dosyasında takibe konu çek bakımından davacının davalıya borçlu olmadığının tespitine, kötü niyet tazminat talebinin reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2026/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190557700)
 
 Davacı vekili Av. ... 05/11/2025 tarihli dilekçesinde özetle; taraflarından 06.03.2025 Tarihli oturumda verilen, lehtara ait 1.cirantanın sahte olduğuna ilişkin İhtiyati Tedbir verilmesi taleplerinin reddedilmesi üzerine bu celsede verilen red kararı taraflarından İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesi nezdinde itirazları üzerine incelendiğini, 44.
 
@@ -114,11 +126,13 @@ Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 14/01/20
 
 ## İstanbul BAM 44. HD 2026/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190548000)
+
 Davalı vekili cevap dilekçesinde özetle; Davalı aleyhinde açılan davaya karşı yasal süresi içinde usul ve esasa ilişkin itirazları doğrultusunda davanın reddine karar verilmesine, dava eksik harç ile açıldığını, bu nedenle Harçlar Kanunun 30.
 
 …
 
-Davacı-birleşen davalı vekili tarafından süresinde istinaf yoluna başvurulmuş olup istinaf dilekçesinde özetle; Davacı-karşı davalı müvekkilin, yerel mahkemenin bozma sonrası verdiği hatalı kararın kaldırılması ve davanın kabulü ile karşı davanın reddi talebiyle istinaf kanun yoluna başvurduğunu, senedin verildiği tarihte müvekkilin ve beraberindeki tanığın elektronik kilitli ve içeriden açılması mümkün olmayan bir odaya hapsedilerek tehdit ve baskı altında hukuken geçersiz senedi imzalamaya zorlandığını, olaya ilişkin savcılık dosyasındaki tanık beyanları, telefon kayıtları ve icra takibinin zamanlamasının bu organize yapıyı ve cebir halini kanıtladığını, senedin Necla Güler tarafından el yazısıyla "kur farkı" iddiasıyla düzenlenmesine rağmen ortada bu iddiayı destekleyen hiçbir ticari kayıt veya fatura bulunmadığını, müvekkilin imza itirazına rağmen imza kendisine ait olsa dahi senedin bedelsiz olduğunu ve doğrudan lehtara karşı bu defilerin ileri sürülebileceğini, mahkemenin eksik inceleme ve taraflı tutumla maddi gerçekleri görmezden gelerek verdiği hükmün usul ve yasaya aykırı olduğunu belirterek, haksız kararın bozulmasına karar verilmesini talep etmiştir.
+Davacı-birleşen davalı vekili tarafından süresinde istinaf yoluna başvurulmuş olup istinaf dilekçesinde özetle; Davacı-karşı davalı müvekkilin, yerel mahkemenin bozma sonrası verdiği hatalı kararın kaldırılması ve davanın kabulü ile karşı davanın reddi talebiyle istinaf kanun yoluna başvurduğunu, senedin verildiği tarihte müvekkilin ve beraberindeki tanığın elektronik kilitli ve içeriden açılması mümkün olmayan bir odaya hapsedilerek tehdit ve baskı altında hukuken geçersiz senedi imzalamaya zorlandığını, olaya ilişkin savcılık dosyasındaki tanık beyanları, telefon kayıtları ve icra takibinin zamanlamasının bu organize yapıyı ve cebir halini kanıtladığını, senedin ... tarafından el yazısıyla "kur farkı" iddiasıyla düzenlenmesine rağmen ortada bu iddiayı destekleyen hiçbir ticari kayıt veya fatura bulunmadığını, müvekkilin imza itirazına rağmen imza kendisine ait olsa dahi senedin bedelsiz olduğunu ve doğrudan lehtara karşı bu defilerin ileri sürülebileceğini, mahkemenin eksik inceleme ve taraflı tutumla maddi gerçekleri görmezden gelerek verdiği hükmün usul ve yasaya aykırı olduğunu belirterek, haksız kararın bozulmasına karar verilmesini talep etmiştir.
 
 …
 
@@ -127,6 +141,8 @@ HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar
 İcra Hukuk Mahkemesinin 20/01/2022 tarih, 2020/911 Esas- 2022/85 Karar sayılı kararı ile imzaya itirazın reddine dair verilen kararın İstanbul BAM 22.H.D.nin 2022/1217 - 2022/3447 sayılı kararı ile kaldırıldığı ve imzaya itirazın kabulü ile takibin iptaline karar verildiği bu kararın Yargıtay 12.
 
 ## İstanbul BAM 16. HD 2026/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190371800)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirketin takip konusu çeke ilişkin alacağı usul ve yasaya uygun bir şekilde Faktoring Sözleşmesi, alacak bildirim formu, fatura tevsik edilerek ...-...'nden ciro yolu ile iktisap ettiğini, davalı şirketin dava konusu çeke ilişkin alacağı devralırken ...-...'ne ciro eden ...Şti. ile aralarındaki ticari ilişkiyi gösterir fatura ile tevsik edildiğini, davalı şirket alacağı usul ve yasaya uygun olarak üstlenmiş olup alacaklı sıfatını kazandığını, iyiniyetli son meşru hamil olduğunu, davacıların mesnetsiz ve hukuki dayanaktan yoksun iddialarının reddi gerektiğini, söz konusu çek vadesinde ve tutarında ödenmemiş olup; işbu çekin son yasal meşru hamili olan müvekkil tarafından takibe konulmasında ve çekte keşideci, lehtar ve cirantalar hakkında icra takibi yürütülmesinde usul ve yasaya aykırı hiçbir durum bulunmadığını, zira ödemeden men yasağına ilişkin tedbir kararı hasımsız olarak verildiğini, müvekkili ödemeden men yasağı kararı verilen Bursa 2.
 
@@ -148,6 +164,8 @@ Ancak kabule göre de; Davacı tarafından imza inkarında bulunulmamış ve yar
 
 ## İstanbul BAM 44. HD 2026/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192113200)
+
 Şti.'nin münferiden şirketi temsile yetkili temsilcisi olduğunu, Müvekkilinin, cirodaki imzanın şirketin yetkilisi olan kişinin eli ürünü olup olmadığını araştırma ve tespit etme yeterliliği ve yükümlülüğü bulunmadığını, hükme esas alınan bilirkişi raporunda da imzanın davacının el ürünü olup olmadığına ilişkin net bir kanaatin oluşmadığının görüldüğünü, somut olayda dosyanın ATK'ya sevki ile alanında uzman heyetten rapor alınması gerekirken, mevcut raporun hükme esas alınması ve rapora itirazlarına itibar edilmemesi nedeniyle de kararın kaldırılmasını talep etme mecburiyeti hasıl olduğunu,-dava konusu borcun dayanağı çeke ilişkin soruşturma dosyasının akıbeti sorulmadan, sahtecilik ve dolandırıcılık suçlarından dava açılıp açılmadığı tespit edilmeden, anılan dosya bekletici mesele yapılmadan karar verilmemesinin eksik ve hatalı incelemenin bir diğer büyük göstergesi olduğunu, Ankara CBS 2021/12138 Sor. dosyasının akıbeti sorulması ve ceza yargılamasının bekletici mesele yapılması gerektiğini, bu nedenlerle kararın kaldırılmasına karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen
 sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; sahtecilik iddiasına dayalı menfi tespit davasıdır.İstanbul 23. İcra Müdürlüğü'nün ... Esas Sayılı icra dosyası incelendiğinde; davalı ... ...A.Ş. tarafından borçlular ... ... Ltd. Şti., ... Ltd. Şti., ... aleyhine toplam 83.580,98 TL üzerinden kambiyo senetlerine mahsus haciz yoluyla icra takibi yapıldığı anlaşılmıştır.Davaya ve takibe konu çek incelendiğinde; ...Bankası A.Ş.'ye ait 30/10/2018 keşide tarihli keşidecisi ... ... Ltd. Şti. lehtarı ... Ltd. Şti., birinci ciranta olan ... Ltd. Şti.'den sonra imzası ve T.C.'si bulunan avalisti, hamili ... ...A.Ş. Olan 75.520,00 TL bedelli çek olduğu anlaşılmıştır. Dosya Grafoloji Uzmanı bilirkişiye tevdi olunmuş, düzenlenen 19/06/2022 tarihli raporda; davaya konu çek aslının arka yüzündeki ... Ltd.
 
@@ -159,6 +177,8 @@ Adli Tıp Grafolojı Uzmanı tarafından verilen raporda şüpheye yer vermeyece
 Usûl ve yasaya uygun İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/05/2023 tarih ve 2021/153 E., 2023/373 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183187400)
 
 "....İİK 'nın 72/3 maddesi hükmüne göre "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yoluyla takibin durdurulmasına karar verilemez."
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864338900)
+
 İLK DERECE MAHKEMESİNİN KARARI: "...Dosya içerisine sunulan sicil kayıtlarının incelenmesinde; ... Ltd.
 
 …
@@ -34,6 +36,8 @@ LTD ŞTİ unvanlı şirketteki hisselerimin bir kısmının veya tamamını dile
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KISMEN KABULÜNE,2- 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince Bakırköy 1. Asliye Ticaret Mahkemesi'nin 2020/474 Esas, 2020/984 Karar sayılı, 01.12.2020 Tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/2018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833048400)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 5. Asliye Ticaret Mahkemesi 29/09/2020 tarihli, 2016/873E.-2020/468K.
 
@@ -49,6 +53,8 @@ Sigortaya ödenmesi gereken toplam 2.692,79 TL tutarın toplamından fazla oldu�
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 34. HD 2021/885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656301700)
 
 K A R A R İstanbul Bölge Adliye Mahkemesinin Hukuk Daireleri arasındaki iş bölümü, 7035 sayılı yasa ile değişik 5235 sayılı Yasa'nın 35/4. maddesi gereğince Hâkimler ve Savcılar Kurulu Birinci Dairesi tarafından 25.06.2020 tarihli ve 584, 586 sayılı kararları ile 01.09.2020 tarihinden geçerli olmak üzere belirlenmiştir. Anılan karara göre ise, Dairemizin hasren Sosyal Güvenlik Hukukundan kaynaklanan uyuşmazlıklara ilişkin olarak; Sosyal Güvenlik Hukukundan Kaynaklanan davalara bakmaya yetkili iş mahkemelerinden veya iş mahkemesi sıfatıyla verilen hüküm ve kararları inceleyeceği öngörülmüştür. Dairemizin ilk derece mahkemesince verilen bir kararın istinaf incelemesin yapabilmesi için mahkemeye ve konuya ilişkin iki koşul bulunmaktadır.Öncelikle istinaf konusu kararın Sosyal Güvenlik Hukukundan Kaynaklanan davalara bakmaya yetkili iş mahkemesince veya iş mahkemesinin bulunmadığı yerler bakımından ise iş mahkemesi sıfatıyla verilmesidir.
 Karar belirtilen mahkemeler dışında verilmiş ise Dairemizin istinaf incelemesi yapması iş bölümü gereğince mümkün değildir.İkinci olarak istinaf konusu karar Sosyal Güvenlik Hukukundan Kaynaklanan davalara bakmaya yetkili iş mahkemesince veya iş mahkemesinin bulunmadığı yerler bakımından ise iş mahkemesi sıfatıyla verilmiş bile olsa bu kez ise bu kez uyuşmazlığın sosyal güvenlik hukukundan kaynaklanması gerekir. İş mahkemesince karar verilmiş bile olsa uyuşmazlık sosyal güvenlik hukukundan kaynaklanmıyorsa istinaf incelemesi dairemizce değil iş bölümüne göre konu bakımından görevli dairece yapılmalıdır.

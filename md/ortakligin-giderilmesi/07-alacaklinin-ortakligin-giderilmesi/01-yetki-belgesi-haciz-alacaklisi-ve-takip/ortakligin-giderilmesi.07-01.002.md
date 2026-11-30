@@ -154,7 +154,7 @@ Dava, borçlu ortağın alacaklısı tarafından açılan, ortaklığın gideril
 
 …
 
-Olayımıza gelince; İİK.nun 121.maddesi uyarınca icra hakiminden alınan yetki belgesi gereği alacaklı tarafından, borçlu İbrahim Kandemir'in, miras nedeniyle, elbirliği mülkiyeti hükümlerine göre, ortağı olduğu 4547 sayılı parselin satışı istenmiştir. Dava tarihinde 18 yaşından küçük olan ortaklardan ... ve ...'in kanuni temsilcisi hasım gösterilerek dava açılması gerekirken bu kişilerin bizzat hasım gösterilerek dava açılması doğru değildir. Bu itibarla, adı geçenlerin kanuni temsilcisine husumet yöneltilerek, yasaya uygun taraf teşkili sağlanmak üzere hükmün bozulması gerekmiştir.
+Olayımıza gelince; İİK.nun 121.maddesi uyarınca icra hakiminden alınan yetki belgesi gereği alacaklı tarafından, borçlu ...'in, miras nedeniyle, elbirliği mülkiyeti hükümlerine göre, ortağı olduğu 4547 sayılı parselin satışı istenmiştir. Dava tarihinde 18 yaşından küçük olan ortaklardan ... ve ...'in kanuni temsilcisi hasım gösterilerek dava açılması gerekirken bu kişilerin bizzat hasım gösterilerek dava açılması doğru değildir. Bu itibarla, adı geçenlerin kanuni temsilcisine husumet yöneltilerek, yasaya uygun taraf teşkili sağlanmak üzere hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2012/2235 K.
 

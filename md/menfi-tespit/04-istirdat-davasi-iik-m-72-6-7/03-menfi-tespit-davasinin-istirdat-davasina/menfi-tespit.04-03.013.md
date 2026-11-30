@@ -42,6 +42,8 @@ Bu durumda; davacı vekilinin dava devam ederken ödeme yaptığını beyan etme
 
 ## Ankara BAM 22. HD 2024/670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032532100)
+
 Davacı vekili, müvekkili aleyhine davalı tarafından Gölbaşı İcra Müdürlüğü’nün 2017/1317 E. sayılı icra dosyası ile kambiyo senetlerine mahsus takip yoluyla icra takibi başlatıldığını, icra takibine konu edilen senette lehtar sıfatına sahip olan davacı ... hakkında davalının kambiyo yolu ile takip yapabilmesi için 6762 sayılı TTK'nın 690. maddesinin yollaması ile 642. maddesi uyarınca senet lehtarı olan davacıya protesto çekmesi zorunlu olduğu, aksi takdirde müracaat hakkının kaybolacağını, davalının Gölbaşı İcra Müdürlüğü’nün 2017/1317 E. sayılı icra dosyası ile takip yapmadan önce, davacı borçlu İbrahim'e sözde 125.000,00 TL alacaklı olduğunu iddia ettiği senet dolayısıyla ödememe protestosu çektiğine dair icra dosyanında herhangi bir belge ve bilgi bulunmadığını, davalı ...'in ödememe protestosu çekmediğinden lehtar ciranta davacıya karşı müracaat hakkının düştüğünü, taraflar arasında temel ilişki de olmadığını belirterek müvekkilinin icra takibi nedeni ile davalıya borçlu olmadığının tespitine, kötüniyet tazminatının davalıdan alınmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -58,6 +60,8 @@ Dava, İİK 72. maddesine dayalı açılan menfi tespit davasıdır. Yargılama 
 
 ## İstanbul BAM 16. HD 2024/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010770900)
+
 G E R E K Ç E :Dava, icra takibinde sonra açılan borçlu olmadığının tespiti davasıdır. Yargılama sırasında borç ödenmekle dava istirdat davasına dönüşmüştür. Mahkemece davanın reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf yargı yoluna başvurulmuştur.
 Davacı vekilince icra takibine konu edilen bononun vade tarihinde tahrifat yapıldığına dair iddialarıyla ilgili mahkemece inceleme yapılmadığına dair istinaf talebinde bulunulmuş olmakla, yapılan incelemede; senedin boş olarak saklandığı yerden davacının bilgisi dışında alındığı ve senedin vade tarihinde 1 rakamının 2 rakamı olarak, 9 rakamının ise 0 rakamı olarak tahrif edildiğinin gözle dahi görüldüğü iddialarıyla ilgili Mahkemece hiçbir inceleme yapılmadığı gibi, mahkeme kararında da bu iddiaların neden reddedildiğine dair bir gerekçe bulunmadığı, Mahkemece Cumhuriyet Başsavcılığınca alınan bilirkişi raporu delil olarak kabul edilemeyecek olmakla birlikte, bu raporda da tahrifat iddiasına ilişkin bir inceleme yapılmamış olduğu, yalnızca senet üzerindeki yazıların ve imzanın kime ait olduğuna dair inceleme yapıldığı, senetteki imzanın davacıya ait olduğu gerekçesiyle senette sahtecilik suçundan takipsizlik kararı verildiği, senedin vade tarihinde tahrifat yapıldığı iddiasıyla ilgili bir soruşturma ve inceleme yapılmadığının anlaşıldığı, bu nedenle mahkemece eksik inceleme ile davanın reddine karar verilmesinin doğru olmadığı kanaatine varılmakla, davacı vekilinin diğer istinaf
 talepleri incelenmeksizin istinaf talebinin kısmen kabulüne, ilk derece mahkemesinin kararının kaldırılmasına, Mahkemece senedin vade tarihide tahrifat bulunup bulunmadığı, varsa bu değişikliğin davacının eli ürünü olup olmadığına dair Adli Tıp Kurumu’dan rapor alınarak değerlendirme yapılarak yargılamaya devam edilmek üzere dosyanın mahkemesine iadesine karar verilmiştir.
@@ -66,6 +70,8 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf istem
 
 ## İstanbul BAM 14. HD 2024/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011934800)
+
 İNCELEME VE GEREKÇE Dava, TTK'nın 792. maddesi uyarınca çek istirdatı istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda dava şartı yokluğundan davanın usulden reddine, karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. 7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanunu’na eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile getirilen “Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.” hükmü uyarınca, konusu bir miktar para alacağı olan talepler hakkındaki ticari davalarda dava açmadan önce arabuluculuğa başvurmak zorunlu hale getirilmiş, yani arabuluculuğa başvurmak dava şartı haline getirilmiş bulunmaktadır.
 05.04.2023 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 7445 sayılı Kanunun 31.maddesi ile TTK'nın 5/A maddesinde değişiklik yapılarak, "6102 sayılı Kanunun 5/A maddesinin birinci fıkrasında yer alan “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde değiştirilmiştir." düzenlemesi getirilmiştir. Somut olayda ise uyuşmazlık TTK'nın 792. maddesi uyarınca çek istirdatı istemine ilişkin olup, konusu bir miktar para alacağı olmadığı gibi itirazın iptali ya da menfi tespit talebine ilişkin bir talep değildir. Dava devam ederken çekin bedelinin davalı tarafça tahsil edilmesi hâlinde davanın çek bedelinin istirdatına dönüşmesi durumunda da sonuç değişmeyecektir. Zira çekin istirdatı, davadaki asli taleptir. Bu yasal düzenlemenin yürürlükte olduğu dönemde çek istirdatı talebinin TTK'nın 5/A maddesi gereğince arabuluculuk dava şartına tabi olmadığı açıktır.
 Mahkemece davanın esasına ilişkin deliller toplanarak işin esası incelenmesi gerekirken, dava şartı yokluğundan davanın usulden reddine karar verilmesi yerinde görülmediğinden, davacı vekilinin istinaf başvurusunun kabulüne karar vermek gerekmiştir. Açıklanan bu gerekçelerle, HMK'nın 353/1.a.4 maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, ilk derece mahkemesince dava şartlarının yanlış değerlendirilerek karar verildiği anlaşıldığından, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına dair aşağıdaki karar verilmiştir.
@@ -73,6 +79,8 @@ Mahkemece davanın esasına ilişkin deliller toplanarak işin esası incelenmes
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.4. maddesi uyarınca İlk Derece Mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2024/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002640200)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince yeniden yapılan yargılama sonucunda; İstanbul ... İcra Dairesi'nin cevabi yazısında, ... esas sayılı dosyasında davacı borçlu tarafından 04/10/2017 tarihinde 37.514,35 TL ödeme yapıldığı gerekçesiyle, 17/05/2016 keşide tarihli, 25.000,00 TL bedelli, ...
 
@@ -102,6 +110,8 @@ Menfi tespit davası devam ederken borç alacaklıya (davalıya) ödenmiş olurs
 
 ## İstanbul BAM 16. HD 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991468800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince 05/06/2017 tarih ve 2016/558 E.- 2017/579 K.sayılı karar ile davanın kabulüne karar verilmiş, davalının istinafı üzerine verilen bu karar; Dairemizin 09/07/2020 tarih ve 2017/4914 -2020/1237 K.sayılı ilamı ile kaldırılmıştır.
 
 …
@@ -112,6 +122,8 @@ GEREKÇE: Dava, menfi tespit ve çekin istirdatı istemine ilişkindir.İnceleme
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin ve davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991456600)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince 13/11/2018 tarih, 2016/996 E. 2018/1162 K.sayılı kararı ile davanın reddine karar verilmiş, davacının istinafı üzerine verilen karar, Dairemizin 17/11/2021 tarih, 2019/519 E. ve 2021/1946 K.sayılı ilamı ile kaldırılmıştır.İlk derece mahkemesince Dairemizin kaldırma kararından sonra yapılan yargılama sonucunda tüm dosya kapsamına göre; davacının açığa attığı aval niteliğindeki imzası nedeniyle senetten dolayı şahsi sorumluluğunun bulunduğu, İstanbul Anadolu Cumhuriyet Başsavcılığı'nın 2016/138742 sayılı soruşturma dosyasında, davalı ... yönünden tefecilik yapmak, tehdit suçlarından kovuşturmaya yer olmadığına karar verildiği, İstanbul ..
 
@@ -152,6 +164,8 @@ Somut olayda, taraflar arasındaki yazılı ortaklık sözleşmesinin 7. maddesi
 
 ## İstanbul BAM 3. HD 2024/132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984698300)
+
 Tekstil tarafından icra takibinden sonra yapılan ve yukarıda belirtilen ödemelerin ise infaz aşamasında değerlendirilmesine dair aşağıdaki şekilde karar vermek gerekmiştir.İcra takibine konu alacak 20.10.2020 tarihli, ... seri nolu Kaçak/Usulsüz Elektrik Tespit Tutanağı uyarınca tahakkuk edilen kaçak kullanım ve kaçak ek tahakkuk bedellerine ilişkin olup, bilirkişi heyeti tarafından yapılan tespitler neticesinde kaçak kullanımın sabit olduğu ve ilgili yönetmelik hükümleri uyarınca yeniden yapılan hesaplamalar uyarınca tahakkuk bedellerinin belirlenmiş olması nedeniyle icra takibine konu iş bu alacak kalemleri likit olmadığı kabul edilmiş ve davacı ...'ın icra inkar tazminatı talebinin reddine karar vermek gerekmiştir.
 Davacı tarafından icra takibin kötüniyetli yapıldığı ispatlanamadığından, davalı ... kötüniyet tazminatı talebinin de reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir." gerekçeleriyle A-Davacı ... firmasının davalı ... aleyhine açmış olduğu menfi tespit davasının KISMEN KABULÜ ile,Dava ve takibe dayanak 20.10.2020 tarihli, ... seri nolu Kaçak/Usulsüz Elektrik Tespit Tutanağı uyarınca 521.365,11 TL kaçak kullanım ve 634.715,16 TL kaçak ek tahakkuku olmak üzere toplam 1.156.080,27 TL'nin 267.396,64 TL'sinden davacının davalıya BORÇLU OLMADIĞININ TESPİTİNE, Dava tarihinden sonra, davalı ... tarafından söz konusu tutanak uyarınca İstanbul ... İcra Müdürlüğünün ... esas sayılı takip dosyası üzerinden icra takibi yapılması nedeniyle davacı tarafından yapılan ödemelerden icra kapak hesabının düşümü neticesinde fazladan ödenen 417.462,04 TL bedelin davalı ...'dan istirdadı ile davacı tarafa verilmesine,B-Birleşen Davanın KISMEN KABULÜ İLE, 1-Dava konusu İstanbul ...
 İcra Müdürlüğünün ... esas sayılı takip dosyasına yapılan itirazın kısmen iptali ile, 871.194,41 TL asıl alacak, 112.777,90 TL işlemiş faiz ve 20.300,02 TL işlemiş faiz KDV'si olmak üzere toplam 1.004.272,33 TL üzerinden TAKİBİN DEVAMINA,Asıl alacağa takip tarihinden itibaren avans faiz uygulanmasına, 2-Davalı borçlu ...
@@ -160,6 +174,8 @@ Tekstil firması tarafından dava tarihinden sonra yapılan ödemelerin infaz a�
 24.12.2021 tarihinden, 11.475,50-TL kısmına ödeme günü olan 11.01.2022 tarihinden ve 9.187,58-TL kısmına ödeme günü olan 16.05.2022 tarihinden itibaren olmak üzere işleyecek avans faiziyle birlikte davalıdan tahsilinin talep edildiğini, mahkemece 417.642,04-TL'nın davacı müvekkiline iadesine karar verildiğini, hüküm altına alınan alacak tutarının ödeme tarihinden itibaren işleyecek avans faizi hüküm altına alınmadığını, davanın İİK.m.72/6 hükmü uyarınca menfi tespit davasından istirdat davasına dönüştüğüne ve 417.462,04-TL hüküm altına alındığına göre, davacı müvekkili lehine, hüküm altına alınan 417.462,04-TL üzerinden karar tarihi itibariyle yürürlükte olan AAÜT'ne göre nispi vekâlet ücreti olarak 61.444,69-TL takdir edilmesi gerekirken, sadece menfi tespiti kabul edilen 267.396,64-TL üzerinden 40.435,53-TL vekâlet ücret takdir edilmiş olması da hukuka aykırı olduğunu ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir.
 
 ## İstanbul BAM 16. HD 2024/62 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988136500)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi tarafından yapılan yargılama sonucunda benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davalı faktoring şirketinin söz konusu çekin yasal hamili olduğu, davalı şirketin kuruluş amacı ve faaliyetlerini düzenleyen mevzuat hükümleri gereğince, faktoring şirketinin kambiyo senedine dayalı bile olsa devraldığı alacağa ilişkin fatura, sözleşme veya benzeri belgeleri kontrol etme yükümlülüğü bulunduğu, faktoring şirketlerinin bu konuda özen yükümlülüğünün de ötesinde yasal yükümlülüğünün söz konusu olduğu, buna karşılık davalı faktoring şirketinin yeterli ve gerekli araştırmayı yapmadan kambiyo senedini kabul ettiği gerekçesiyle, davanın kabulü ile 25.860,00-TL'nin davalıdan tahsili ile davacıya verilmesine karar verilmiştir.
 
@@ -173,6 +189,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin 
 
 ## Ankara BAM 31. HD 2024/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984194100)
+
 Mahkemece yapılan yargılama sonucunda yukarıda belirtilen gerekçelerle asıl ve birleşen davanın kısmen kabulüne karar verilmiş, bu karara karşı asıl ve birleşen dosyada davalı vekilinin yukarıda belirtilen gerekçelerle istinaf yoluna başvurduğu anlaşılmıştır.
 
 …
@@ -180,6 +198,8 @@ Mahkemece yapılan yargılama sonucunda yukarıda belirtilen gerekçelerle asıl
 Yukarıda yer verilen açıklamalar ışığında somut olay değerlendirildiğinde, yargılama esnasında ve dosyada mevcut tahsilat makbuzlarına göre, davacının menfi tespit istemine konu çek bedellerini dava dışı üçüncü kişi tarafından yapılan takip nedeniyle icra dosyasına ödemesi ve icra dosyanın infazen kapatılması halinde bu durumda menfi tespit talepli olarak açılan asıl davanın İİK'nın 72/VI. maddesi gereğince kendiliğinden istirdat davasına dönüşeceği gözetilerek ve bu sebeple davacının ödediği çek bedellerinin ödeme tarihinden itibaren faizi ile birlikte davalıdan eldeki davada tahsili konusunda karar elde etme imkanı varken ödediği çek bedellerini davalıdan ayrı bir icra takibi yaparak tahsil etmek istemesinde ve bu takibe itiraz üzerine birleşen davaya konu itirazın iptali istemli davayı açmasında dava şartlarından olan hukuki yararı bulunmadığından birleşen davanın mahkemece hukuki yarar yokluğu nedeniyle usulden reddine karar verilmesi gerekirken yukarıda yazılı gerekçelerle davanın açılmasında hukuki yararın bulunduğu kabul edilerek davanın esastan sonuçlandırılmış olması nedeniyle davalı vekilinin birleşen davadaki istinaf başvurusunun kabulü gerekmiştir.
 
 ## Gaziantep BAM 11. HD 2024/30 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984718300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından............. lehine illeri vadeli olarak keşide edilen çekin, ............. Şirketi tarafından müvekkiline ciro edilmek suretiyle teslim edildiğini, müvekkilinin dava konusu çeki teslim aldığı zaman çeki kontrol ettiğini, çekin düzenleme tarihinde değişiklik olduğunu fark ettiğini, söz konusu değişikliğin paraflandığını ve bu parafın ise çekteki imza ile aynı olduğunu görünce çeki kabul ettiklerini, çekin vade tarihi geldiğinde müvekkil çeki süresinde ............. şubesine ibraz ettiklerini, çekin üzerinde ................
 
@@ -192,6 +212,8 @@ Mahkemece; "....Dosya kapsamında bulunan raporlardan da anlaşıldığı üzere
 Dosyanın incelenmesinde, Mahkemece, davacının davaya konu.......... 2018/15472 Esas sayılı dosyasına 15/05/2019 tarihinde............TL ödeme yapmış olduğundan istirdat davasına dönüşen menfi tespit isteminin kabulüne, ancak faiz faiz yürütülemeyeceğinden icra dosyasına ödenen................'lik faiz düşüldükten sonra bu alacağın geriye kalan....................TL'lik kısmına ödeme tarihinden itibaren yasal faiz işletilmesine, davalının kötü niyetli olduğu ispat edilemediğinden kötü niyet tazminatı talebinin reddine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 3. HD 2023/3428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963929100)
 
 Buna göre davacının davaya konu tutanak ve tahakkuklar açısından 03.06.2020 tarihinde 23.120,00TL ve 19.06.2020 tarihinde 24.650,00TL olmak üzere toplam 47.770,00 TL yı davalı şirkete ödediği anlaşılmakla,menfi tespit davasında ödeme ile davanın istirdat davasına kendiliğinden dönüştüğü değerlendirildiğinde , davacının söz konusu tahakkukları nedeniyle davalıya toplamda 13.679,90 TL borçlu olduğu,bu sebeple davacının ödediği 47.770,00 TL dan borçlu olduğu 13.679,90 TL çıkartıldığında, 34.090,10 TL fazla ödeme yaptığı açıklığa kavuşmuştur. Dava değerinin 47.770,00 TL olduğu görülmekle,ödenen her iki fatura nedeniyle istirdata dönüşen davada mahkemenin talepten fazlasına hükmetmediği de görülmüştür.Bilirkişi raporu taraf,mahkeme ve Yargıtay denetimine elverişlidir. Mahkemenin kararı usul ve hukuka uygun bulunmuştur. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 

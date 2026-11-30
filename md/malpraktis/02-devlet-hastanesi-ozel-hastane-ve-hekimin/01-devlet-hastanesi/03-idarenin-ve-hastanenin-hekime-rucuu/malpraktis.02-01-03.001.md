@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/3640 E., 2024/6591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163807400)
+
 Diğer taraftan, İdare Mahkemesince anılan raporda belirtilen 1/8 kusur oranının uygulanması suretiyle yapılan hesaplamaya dayanılarak davacının manevi tazminat isteminin kısmen kabulüne, kısmen reddine karar verilmiş olup, kusur oranlarının belirlendiği Yüksek Sağlık Şurası kararının incelenmesinden; meydana gelen zararın, tümüyle sağlık hizmetinin kusurlu yürütülmesinden kaynaklandığı, raporlarda yazılı kusur oranının, her bir sağlık çalışanının uygulamalarının diğer koşullar ve hekimlerin fiillerinden bağımsız olarak tek başına zararlı sonuca etki ve kusur oranını ifade ettiği, bu anlamda rücu ilişkisi bakımından önem arz ettiği, raporlarda irdelenen müdahil hekimin uygulamaları ve sağlık sisteminin işleyişi birlikte dikkate alındığında, bütün tıbbi işlem ve müdahalelerin birleşerek zararlı sonucun doğmasına neden olduğu, başka bir ifadeyle, olayda davacının herhangi bir kusuru bulunmadığından, Mahkemece zarar hesabına esas alınan Yüksek Sağlık Şurası kararında belirlenen 1/8 oranını aşan zarara davacıların katlanması düşüncesinin hakkaniyet ile bağdaşmayacağı, hükmedilecek tazminat hesabında davalı idarenin tam kusurlu kabul edilmesi ve kusur indirimi uygulanmaması gerektiği
 sonucuna varılmıştır.
 
@@ -31,6 +33,8 @@ sonucuna varılmıştır.
 
 ## Danıştay 10. D. 2021/5350 E., 2022/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810048400)
+
 Öte yandan, anılan raporda Beyin ve Sinir Cerrahisi Uzmanı …'ya kusur izafe edildiği anlaşılmakta olup, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesi ile anılan maddenin atıfta bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 61. ve devamı maddeleri uyarınca üçüncü kişilere davanın ihbarı için gerekli koşulların oluştuğu sonucuna varıldığından, Mahkemece, esas hakkında yeniden karar verilirken olay nedeniyle idare ile arasında rücu ilişkisi doğabilecek söz konusu hekime müdahil olabilme hakkını kullanabilmesini teminen davanın re'sen ihbarı gerekmektedir.
 
 …
@@ -38,6 +42,8 @@ sonucuna varılmıştır.
 Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiğinden …
 
 ## Danıştay 10. D. 2019/1178 E., 2021/6289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802537400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması için ceza soruşturması ve kovuşturması aşamasında Adli Tıp Kurumu 3.
 
@@ -52,11 +58,13 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesinin ...
 
 ## Danıştay 10. D. 2019/6885 E., 2021/5895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777653100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce; Adli Tıp Kurumundan alınan bilirkişi raporunda, davacıların çocuğuna uygulanan tıbbi tedavi sürecinde bir eksiklik olup olmadığının söylenemeyeceği, ancak mevcut verilerle idareye atfı kabil bir kusur bulunmadığı yolunda görüş bildirildiği anlaşıldığından, davalı idarenin hizmet kusurundan söz edilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
 
-Davacılar tarafından, çocuklarına başlanılan ilaç tedavisi ve dozlarının karaciğer ve mide iflasına neden olduğu, ilaç dozları ayarlanırken kan tahlili ve karaciğer enzimlerinin de takibi gerekirken koordineli bir şekilde takip yapılmadığından çocuklarının vefat ettiği iddia edilerek maddi ve manevi tazminat istemiyle Yüzüncü Yıl Üniversitesi Rektörlüğü ve doktor İbrahim Tekeoğlu aleyhine 05/03/2012 tarihinde ... Asliye Hukuk Mahkemesinde açılan davanın, Mahkemenin ... tarihli ve E:..., K:... sayılı kararı ile Yüzüncü Yıl Üniversitesi Rektörlüğü bakımından yargı yolu yönünden, ... bakımından ise husumet yönünden reddi ve söz konusu kararın 21/08/2013 tarihinde davacılara tebliği üzerine 09/09/2013 tarihinde bakılan dava açılmıştır.
+Davacılar tarafından, çocuklarına başlanılan ilaç tedavisi ve dozlarının karaciğer ve mide iflasına neden olduğu, ilaç dozları ayarlanırken kan tahlili ve karaciğer enzimlerinin de takibi gerekirken koordineli bir şekilde takip yapılmadığından çocuklarının vefat ettiği iddia edilerek maddi ve manevi tazminat istemiyle Yüzüncü Yıl Üniversitesi Rektörlüğü ve doktor ... aleyhine 05/03/2012 tarihinde ... Asliye Hukuk Mahkemesinde açılan davanın, Mahkemenin ... tarihli ve E:..., K:... sayılı kararı ile Yüzüncü Yıl Üniversitesi Rektörlüğü bakımından yargı yolu yönünden, ... bakımından ise husumet yönünden reddi ve söz konusu kararın 21/08/2013 tarihinde davacılara tebliği üzerine 09/09/2013 tarihinde bakılan dava açılmıştır.
 
 …
 
@@ -67,6 +75,8 @@ Davacılar tarafından, çocuklarına başlanılan ilaç tedavisi ve dozlarını
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6841 E., 2021/5618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743717600)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesi'nce; olayda annenin çok sayıda doğum yapmış olması ve ileri yaşı, amniyotik sıvının azalmış olması gibi incelmiş rahim duvarına neden olabilecek yüksek risk faktörlerinin bulunduğu, sezaryen kararının acil koşullarda plansız olarak ve bebek sağlığı açısından alındığı, ailenin yüksek risk faktörleri konusunda ve genel olarak sezaryen ile doğum risklerinden olan bebekte cilt kesisi ve sıklığı konusunda bilgilendirilip yazılı rızalarının alındığı, bebek sağlığı açısından kesi riski nedeniyle ameliyat kararının değiştirilemeyeceği, dosyada da yer alan bilimsel görüş ve yayınlara göre söz konusu yaralanma türüne sezaryen yöntemi ile yapılan doğumlarda %3'e kadar yükselebilen oranlarda karşılaşıldığı, acil yapılan ameliyatlarda bu tip yaralanmaların daha sık görüldüğünün ifade edildiği hususları ile doğum sonrası bebekte tespit edilen yüzeysel 2 cm'lik kesinin sütüre (dikiş) edildiği, bebeğin çocuk ve beyin cerrahisi ve sonrasında plastik cerrahi kliniğine sevki sağlanıp konsülte edilerek değerlendirildiği ve dikiş yapılan kesinin muayenesinde sütür hattı iyileşmesinin normal olduğunun tespit edildiği, saçla kaplı deride iz kalmayacağı hususları ile birlikte
@@ -82,6 +92,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2020/5607 E., 2021/3442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692934100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu ...
 
 …
@@ -94,6 +106,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin ... İdare Mahkemesi kararın
 
 ## Danıştay 10. D. 2019/6852 E., 2021/3277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691888500)
+
 Bu durumda davalı idarenin dava konusu olaya ilişkin olarak sorumluluğu olan hekime rücu edebileceği hususu dikkate alındığında davanın hekimin menfaatinin etkileneceği açıktır.
 
 …
@@ -102,6 +116,8 @@ Davanın kabulüne ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:
 
 ## Danıştay 10. D. 2019/6785 E., 2021/2711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683066400)
+
 Bakılan davada, davacılar tarafından, davacılardan ...'in sezaryenle gerçekleşen doğumunda karın bölgesinde gazlı bez unutulmasında idarenin hizmet kusuru bulunduğu, bu sebeple uterusunun tamamen alındığı, doğurganlık yeteneğini kaybettiği iddialarıyla davalı idare aleyhine açılan tam yargı davasında yapılacak yargılama sonucunda idarenin tazmin yükümlülüğünün olduğuna hükmedilmesi halinde davalı idarenin dava konusu olaya ilişkin olarak sorumluluğu olan kişi veya kişilere rücu edebileceği dikkate alındığında bu kişilerin menfaatlerinin etkileneceği açık olup, davalı idarenin, Mahkemenin kayıtlarına 22/02/2013 tarihinde giren dilekçe ile adı geçenin sezaryen ameliyatını gerçekleştiren Doktor ... ile doktorun tıbbi sorumluluk sigortası imzaladığı ... Sigorta A.Ş.'ne davanın ihbar edilmesi isteminde bulunduğu görülmektedir.
 
 …
@@ -109,6 +125,8 @@ Bakılan davada, davacılar tarafından, davacılardan ...'in sezaryenle gerçek
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ... , K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6629 E., 2021/1920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686879900)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; adli yargı yerince alınan Adli Tıp 3.
 
@@ -121,6 +139,8 @@ Bu itibarla, söz konusu raporların taraflara tebliğ edilmek suretiyle karar v
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2021/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720124200)
 
 Mahkemece 07.04.2004 tarihli duruşmada SSK ile davalı doktorlar hakkındaki davanın mahkemenin görevsizliği nedeniyle reddine, davalı şirket hakkındaki davanın ise tefrikine karar verilmiş olup eldeki davaya davalı şirkete karşı devam edilmiştir.
 
@@ -140,6 +160,8 @@ Davalı .... İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi vekil
 
 ## Yargıtay HGK 2010/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77027100)
+
 Dava, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 573/2 maddesine dayalı tazminat istemine ilişkindir.
 
 …
@@ -155,6 +177,8 @@ Diğer taraftan, 5271 sayılı CMK’nun “Tazminatın Geri Alınması” başl
 Tüm bu nedenlerle; T.C.Anayasasının 129/5, 40/3, 138. maddelerine, CMK.’nun 141, 142. maddelerine, 2802 sayılı kanunun 4. maddesi ile HUMK. 573/2, 575. maddelerine aykırı bulunan özel dairenin tazminata ilişkin kararının bozulması gerekmekteyken aksine düşüncelerle onanmasına dair sayın çoğunluğun görüşüne katılmıyorum. 05.11.2010 …
 
 ## Yargıtay 4. HD 2026/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207818900)
 
 Davacı vekili dava dilekçesinde; müteveffa ...'e gerekli teşhis ve tedavinin uygulanmaması sebebiyle hayatını kaybettiğini, müteveffanın yakınları tarafından kurum aleyhine açılan Elazığ 2. İdare Mahkemesinin 2013/4 39... /1074 karar sayılı dosyası ile tazminata hükmedildiğini, ilamlı takip sonucu ödeme yapıldığını, ...'in hayatını kaybetmesi sebebi ile ...
 
@@ -173,6 +197,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2026/870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230859600)
+
 Davacı vekili dava dilekçesinde; davalı ...'in olay tarihinde ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalında görevli doktor, davalı ...'ın ise ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalı Başkanı olarak görevli olduğunu, 01.12.2005 tarihinde dava dışı ... isimli kişinin ...
 
 …
@@ -188,6 +214,8 @@ Resmi Gazetede 27.05.2022 tarihinde yayımlanarak aynı gün yürürlüğe giren
 kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/14403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192278000)
 
 Davacı vekili asıl dava dilekçesinde; davalıların olay tarihinde ... Devlet Hastanesi'nde görevli doktorlar ve sağlık çalışanı olduğunu, davalılardan ... ve ...'ın acil serviste görevli pratisyen hekim, davalı ...'ın ortopedi ve travmatoloji uzmanı, davalı ...'in acil serviste görevli hekim ve davalı ...'ın ise sağlık çalışanı olduğunu, 02.07.2002 tarihinde dava dışı kişi ...'in sol kolunun kırılması nedeniyle ... Devlet Hastanesi acil servisine başvurduğunu, yapılan işlemler sonucu şikayetlerinin geçmemesi nedeniyle 04.07.2002 tarihinde gazlı kangren teşhisiyle ...
 
@@ -207,6 +235,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı ..., ... ve ...'in
 
 ## Yargıtay 4. HD 2025/13328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184002300)
+
 Davacı vekili dava dilekçesinde; dava dışı ...'in Şanlıurfa İdare Mahkemesine eşi ...'in ölümü nedeniyle idarenin hizmet kusuru bulunduğundan bahisle dava açtığını, Şanlıurfa İdare Mahkemesi tarafından 20.07.20 11... /9 70... /1221 sayılı karar ile davanın kısmen kabulüne karar verildiğini, Şanlıurfa İcra Müdürlüğünün 2011/3112 Esas sayılı dosyasında Şanlıurfa İdare Mahkemesinin ilamı icraya konulduğundan idare tarafından ödeme yapıldığını, davalının tıbbi müdahalede hizmet kusurunun bulunduğunu belirterek 241.294,92 TL'nin ödeme tarihi olan 02.12.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -219,6 +249,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle, temy
 
 ## Yargıtay 4. HD 2025/9937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179266300)
+
 Davacı vekili asıl dava dilekçesinde; ... Devlet Hastanesinde ... isimli şahsın göz hekimi operatör Dr. ... tarafından 15.09.2005 tarihinde sol gözünden katarakt ameliyatı yapıldığını, hastanın operasyon sonucunda gerçekleşen komplikasyonlar sonucu sol gözünü kaybettiğini, ...'nin İzmir 1. İdare Mahkemesinin 2005/511 Esas sayısına kayden açtığı manevi tazminat davası neticesinde 2007/1003 Karar sayılı ilamla 25.000,00 TL tazminatın ... tarafından ...'ye ödenmesine hükmedildiğini, tazminatın faizleri, vekalet ücreti, yargılama gideri ile birlikte 34.055,20 TL olarak ilgilisine ödendiğini öne sürerek, bu miktarın kusurlu olan davalıdan rücuen tazminine karar verilmesini talep etmiştir.
 
 …
@@ -230,6 +262,8 @@ Dosya kapsamından, davalıların ... Devlet Hastanesinde doktor olduğu, dava d
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle, temyiz edilen kararın resen BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/9771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179250800)
 
 Davacı vekili dava dilekçesinde; ... Kadın Doğum ve Çocuk Hastanesi'nde yapılan tıbbi uygulamalarda hizmet kusuru işlendiği iddiası ile davacı kurum aleyhine Sakarya 1. İdare Mahkemesinde maddi manevi tazminat davası açıldığını, idarenin ağır hizmet kusuru bulunduğu sonucuna ulaşıldığını, davacı kurum aleyhine tazminata hükmedildiğini, zararın 20.04.2018 tarihinde 138.863,13 TL ve 25.04.2018 tarihinde 2.404,01 TL olarak ödendiğini, zararın faizi ile birlikte rızaen tahsili için yazı yazıldığını, yazının davalıya tebliğ edildiğini, davalının ödeme yapmayacağını bildirmesi üzerine dava açıldığını, davanın kabulü ile davalının haksız ve hukuka aykırı eylemleri nedeniyle meydana gelen 141.267,14 TL kamu zararının ayrı ayrı ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -247,9 +281,13 @@ Yukarıda (1) numaralı bentte açıklanan sebeplerle, davalı vekilinin temyiz 
 
 ## Yargıtay 3. HD 2025/1649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158424700)
+
 Yargıtay 11. Hukuk Dairesi tarafından temyiz inceleme görevinin Dairemize ait olduğu gerekçesiyle gönderilen dava dosyası üzerinde, 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; taraflar arasında sözleşme ilişkisi bulunmadığı ve dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, kamu görevlisi olarak çalışan doktorun hatalı tedavisi sonucu dava dışı üçüncü kişiye ödenen tazminatın, davalı doktor ve sigorta şirketinden rücuen tahsili ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 4. HD 2024/1126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108246900)
 
 Davacı vekili dava dilekçesinde; davalının olay tarihinde ... Çocuk Hastalıkları Hastanesi'nde uzman çocuk doktoru olarak görev yaptığını, 28 haftalık doğan bir bebeğin göz muayenesi sonrası görme yetisini kalıcı olarak kaybetmesi olayı nedeniyle dava dışı hak sahipleri tarafından ... 1.
 
@@ -267,7 +305,9 @@ Dosya kapsamından, davalı doktor ...'ın olay tarihinde ... Çocuk Hastalıkla
 
 ## Yargıtay 4. HD 2024/380 K.
 
-Davacı vekili dava dilekçesinde; dava dışı...tarafından Kocaeli 2. İdare Mahkemesinin 2013/54 Esas sayılı dosyası ile müvekkili aleyhine maddi ve manevi tazminat davası açıldığını, mahkemece davanın kabulüne karar verildiğini, mahkeme kararına istinaden müvekkili tarafından yasal kesintiler yapıldıktan ve müvekkili lehine hükmedilen vekalet ücreti mahsup edildikten sonra toplam 396.395,56 TL'nin 22.06.2016 tarihinde dava dışı Kazım Barış Tan'a ödendiğini, davalı doktorun hatalı tedavisi nedeniyle müvekkilinin tazminat ödemek zorunda kaldığını, davalının kusurlu hareketi ile müvekkilini zarara uğrattığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 418.385,32 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan rücuen tazminini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105055800)
+
+Davacı vekili dava dilekçesinde; dava dışı...tarafından Kocaeli 2. İdare Mahkemesinin 2013/54 Esas sayılı dosyası ile müvekkili aleyhine maddi ve manevi tazminat davası açıldığını, mahkemece davanın kabulüne karar verildiğini, mahkeme kararına istinaden müvekkili tarafından yasal kesintiler yapıldıktan ve müvekkili lehine hükmedilen vekalet ücreti mahsup edildikten sonra toplam 396.395,56 TL'nin 22.06.2016 tarihinde dava dışı ...'a ödendiğini, davalı doktorun hatalı tedavisi nedeniyle müvekkilinin tazminat ödemek zorunda kaldığını, davalının kusurlu hareketi ile müvekkilini zarara uğrattığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 418.385,32 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan rücuen tazminini talep etmiştir.
 
 …
 
@@ -283,6 +323,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; �
 
 ## Yargıtay 4. HD 2023/13795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115734200)
+
 Taraflar arasındaki davalı hekimin hatalı tedavisi nedeniyle ödenen tazminatın rücuen tahsili davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kısmen kabulü karar verilmiştir.
 
 …
@@ -290,6 +332,8 @@ Taraflar arasındaki davalı hekimin hatalı tedavisi nedeniyle ödenen tazminat
 Değerlendirme bölümünde açılanan sebeple davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/13755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117260000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonunda; davanın usulden reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665339800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacı tarafından komisyon bedeli alacağına dayalı olarak İst. Anadolu ...
 
 …
@@ -41,6 +43,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekillerinin istin
 
 ## İstanbul BAM 44. HD 2021/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672591300)
+
 Ancak, borçlu gecikmeden doğan zararı karşılamak ve alacağın %15'inden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir" 6100 Sayılı HMK'nın 389. maddesi, "Mevcut durumda meydana gelebilecek bir değişme sebebiyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkansız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hallerinde uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. "şeklindedir. Aynı yasanın 390/3 maddesi,'' Tedbir talep eden taraf, dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır'' düzenlemelerini içermektedir.İhtiyati tedbir, geçici hukuku korumalardandır. Tedbir talepli davanın icra takibinden sonra açıldığı anlaşılmaktadır. 1-Davacı vekili; icra veznesine yatırılacak paranın alacaklıya ödenmemesi için talepte bulunduklarını, İİK 72 açıkça yazılmadığından mahkemenin taleplerini anlamadığını ifade etmiştir.
 Yasa koyucu yanlış anlamaları engellemek amacı ile 6100 Sayılı HMK'nın 390/3. maddesinde tedbir talep eden tarafın "dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek" zorunluluğu getirmiştir. Dava vekil aracılığı ile açılmış ve dava dilekçesinde tedbir isteğinin açıklandığı bölümün başlığında, 5. sayfada açıklama bölümü ile netice-i talep kısmında açıkça takibin durdurulması talebinde bulunulduğunu tekrar edildiğinden, mahkemece nitelendirme doğru olarak takibin durdurulmasına ilişkin olduğu yönünde yapılmıştır.
 
@@ -52,12 +56,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 44. HD 2021/779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669024400)
+
 E sayılı dosyasında, 5.067,00 TL bedelli senedin Denizli ... İcra Dairesi'nin ... Esas sayılı dosyasındaki takibe konu edildiği, her iki takip dosyasında da senetlerin vade tarihlerinden itibaren işlemiş faizi, çek komisyonu, ihtiyati haciz masrafı ve ihtiyati haciz vekalet ücreti ile birlikte talep edilmiş olup, mahkemece Denizli ... İcra Dairesi'nin ... Esas sayılı dosyası getirtilerek, bilirkişiden, her iki takip dosyası ve ticari defterler üzerinde inceleme yapılarak, takip tarihleri itibariyle takip konusu alacak miktarı fer'ileri ile birlikte belirlendikten sonra, ödeme tarihi itibariyle işlemiş faiz ve diğer masraflar dahil takip dosyasında tahsili gereken miktar belirlenerek, mevcut ise fazla ödeme miktarının tespiti gerekirken, karar vermeye yeterli olmayan rapora dayanarak karar verilmesi dosya kapsamına uygun olmadığından, davacının istinaf sebebinin kabulüne karar verilmiştir.
 3- Davacı tarafın son istinaf sebebi red edilen kısım için karşı tarafa vekalet ücreti verildiğine ilişkin olup, HMK 323/1-ğ maddesine göre karşı taraf vekalet ücreti yargılama gideri olduğundan, HMK 326/1 maddesi uyarıca "kanunda yazılı haller dışında, yargılama giderlerinin, aleyhine hüküm verilen taraftan alınmasına karar verilir" hükmü ve menfi tespit davaları için yasanın aksine düzenleme bulunmadığı nazara alındığında, reddedilen miktar için davalı yararına takdir edilecek yasal vekalet ücretinin davacı taraftan tahsili gerekip, davalı yararına vekalet ücreti hükmedilmesinde yasaya aykırılık olmadığından, istinaf sebebinin reddi gerektiği kanaatine varılmıştır. Tüm dosya kapsamına göre; davacı vekilinin 1 ve 3 numaralı bentteki istinaf sebebinin reddine, 2 numaralı bentteki istinaf sebebinin kabulü ile İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 2015/311 Esas ve 2017/78 Karar sayılı kararının HMK 353/1-a/6. maddesi uyarınca kaldırılmasına mahkemesine iadesine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 31/01/2017 tarih ve 2015/311 E. 2017/78 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648807000)
 
 …
 
@@ -80,6 +88,8 @@ Somut olayda 28/04/2018 tarihli, 80.500,01 TL ile 10/06/2018 tarih, 79.952,00 TL
 
 ## İstanbul BAM 19. HD 2021/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642130800)
+
 …
 
 : Davacı taraf davalılarla ticari karz niteliğinde alacak borç ilişkisinin bulunduğunu ileri sürerek bileşik faiz ve aşkın zararı talep etmektedir. İlk derece mahkemesi yaptığı yargılama sonucunda, davacı tarafın bileşik faiz istemiyle ilgili olarak Kadıköy 3. Asliye Ticaret Mahkemesinin 2011/271 Esas sayılı dosyasıyla yargılama yapıldığı, bileşik faiz istenmeyeceğine dair verilen kararın Yargıtayca onandığı bu nedenle bu talebe ilişkin kesin hüküm bulunduğu gerekçesiyle ret kararı vermiş; aşkın zarara ilişkin olarak ise davacının talebi doğrultusunda davalılara yemin yaptırıldığı yapılan yeminde davalıların borç verilmesi için gayrimenkul satılmasının kararlaştırıldığına dair bir anlaşmanın bulunmadığına dair yemin etmiş olmaları nedeniyle ret kararı vermiştir. Dosya kapsamında bulunan Kadıköy 3. Asliye Ticaret Mahkemesinin 2011/271 Esas 2012/100 Karar sayılı kararı bulunmakta, bu davada ... ve ...'ın ... aleyhine 30/03/2011 tarihinde menfi tespit istemli dava açtıkları görülmektedir. Karar incelendiğinde, ...'in Kartal ... İcra Müdürlüğünün ... sayılı dosyası ile takibe koyduğu 600.000,00 TL'lik senet üzerine ... ve ...'ın Kartal 3.
@@ -91,6 +101,8 @@ Müspet zarar bakımından ilk derece mahkemesince davalılara yemin yaptırılm
 HÜKÜM: Yukarıda açıklanan nedenlerle:Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk bakımından incelemeye tabii tutarak yapmış olduğu istinaf incelemesinde; İstinafa konu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından HMK 353/1-b maddesi gereğince istinaf kanun yolu başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649661600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/03/2019 tarih 2018/698 Esas - 2019/342 Karar sayılı kararında;
 "Mahkememizin 25/11/2014 Tarih 2014/1121 Esas, 2017/861 Karar sayılı kararı ile; sorumluluk davalarında zararın ispatının davacıda olduğu, her türlü defter ve kaydı elinde bulunduran davacının, davalı tarafından sebebiyet verildiğini iddia ettiği zararların ispatını sağlayacak kasa sayım tutanağı sunamadığı, Yapı Kredi Bankasından kullanılan kredinin davalının şirket müdürlüğünden azlinden sonraki dönemde çekildiği, diğer bankalara olan borçların yapılandırılması suretiyle ödemelerin düzenli yapıldığı, kredi hesaplarının kat edilmediği, şirketin kredi hesabının yapılandırılmasının usulsüz işlemler yapıldığını göstermediği, diğer bir ifadeyle borç yapılandırılmasının usulsüz bir işlemin ispat aracı olamayacağı, İstanbul ...İcra Müdürlüğü takip dosyalarına konu bonoların tanzim tarihlerinde (11.04.2013, 29.05.2013 ) davacı şirketin müdürünün davalı ... olmadığı, Bakırköy 3.Asliye Ticaret Mahkemesinin 2015/7 Esas sayılı menfi tespit dosyasına konu olan 25.07.2014 tanzim tarihli 2 adet bononun ise davacı şirket ticari defterlerinde sipariş avans hesabında kayıtlı olduğu, hali hazırda menfi tespit davasının devam ettiği, davacının anılan bonolardan dolayı zarara uğratıldığı iddiasının
@@ -110,6 +122,8 @@ Yine dosya içine getirtilen ilgili mahkeme dosyalarından davacı şirketin bir
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631955900)
 
 Dava, çekten kaynaklanan menfi tespit ve icra takibinin iptali istemine ilişkindir.
 
@@ -145,10 +159,14 @@ Hal böyle olunca, mahkemece Asliye Hukuk Mahkemesine görevsizlik kararı veril
 
 ## İstanbul BAM 3. HD 2020/1986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620115300)
+
 Mahkeme ... alına kök raporda eksik belgelerin istenildiği, ek raporda ise, bilirkişi raporunda; davaya konu 2065243 sayılı tesisata ait aboneliğin 31/5/2011 tarihinde başladığı, 30/10/2014 tarihinde sonlandırıldığı, daha sonra aynı tesisata 24/12/2014 tarihinde tekrar abone olunup, 04/02/2015 tarihinde sonlandırıldığı, yine aynı tesisata 24/02/2015 tarihinde abone yapılıp, aboneliğin halen devam ettiği, 08/08/2002 tarihinde bu tesisata takılan ... marka ... seri nolu sayacın 26/11/2014 tarihinde zayiinden dolayı kaldırılıp yerine, tutanaklarda da yer alan ... marka ... seri nolu sayacın takıldığı, 11/09/2013 tarihli abone borç görüntüleme föyünde gösterilen 08/05/2012 son ödeme tarihli 2012/4 dönem 2.320,00-TL bedelli faturanın 12/06/2012 tarihli zabıt varakası için, 15/10/2012 son ödeme tarihli 2012/9 dönem 3.387,40-TL bedelli faturanın 20/9/2012 tarihli zabıt varakası için, 04/04/2013 son ödeme tarihli 2013/3 dönem 6.036,60-TL bedelli faturanın 09/03/2013 tarihli zabıt varakası için, 08/07/2013 son ödeme tarihli 2013/6 dönem 2.978,00-TL bedelli faturanın da 10/06/2013 tarihli zabıt varakası için tanzim edilmiş olduğu tahakkukların kaçak kullanım tarifesinden yapıldığı,
 faturaların toplam tutarının 14.724,00-TL olup, 11/9/2013 tarihi itibariyle gecikme cezası ve KDV ile birlikte toplam tutarının 16.607,74-TL ye ulaştığı, davalı kuruluşun faturaları iptal ederek yerlerine zabıt varakaları üzerinde gösterilen sayaç işaretlerine göre normal tüketim faturaları tanzim ettiği, bu duruma göre yukarıda belirtilen 4 dönem faturanın toplam tutarının 7.982,60-TL olarak gösterildiği, bu faturaların zati sayaç işaret farklarına göre tahakkuk ettirildiği, bu hesaplamanın EPDK tarafından belirlenen fiyatlar üzerinde tahakkuk ettirilmekle, 4 dönem fatura için tahakkuk ettirilen bedelin son ödeme tarihlerinden 11/09/2013 valör tarihine kadar hesaplanan gecikme zammı ve KDV ile birlikte (6.741,40-TL asıl alacak+776,22-TL gecikme zammı + KDV) 7.517,62-TL olması gerektiğinin hesaplandığı, buna göre, davacının davaya konu 4 adet kaçak tahakkuk işlemi sebebiyle davalıya 9.090,12-TL borçlu olmadığının tespit edildiği gerekçesiyle; "Davanın kısmen kabulü ile, davacının davaya konu 4 adet kaçak tahakkuk işlemi nedeniyle davalıya 9.090,12 TL borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine" karar vermiştir.Kararı davalı vekili istinaf etmiştir.
 
 ## İstanbul BAM 16. HD 2020/1898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606287700)
 
 …
 
@@ -159,6 +177,8 @@ Nitekim 6100 sayılı HMK'nun 114. maddesinin "4" fıkrası ile hukuki yarar dav
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353-1-a 4ve 353/1-a-6 maddesi gereğince KABULÜNE ; ilk derece mahkemesi kararının KALDIRILMASINA ; Dosyanın ilk derece mahkemesine GÖNDERİLMESİNE 2- Davacı yanca yatırılan peşin harcın talebi halinde davacı yana iade edilmesine 3- İstinaf yargılama gideri olan başvuru harcı gideri 148 …
 
 ## İstanbul BAM 3. HD 2020/1594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609257000)
 
 Maddede yer alan ödeme bildirimi,13.maddede yer alan faturalarda ve faturalandırmaya esas unsurlarda hata tespiti,14.maddesinde yer alan sayacın hiç veya doğru tüketim kaydetmemesi halinde tüketim miktarının tespiti maddeleri göz önüne alınarak tekbik bilirkişiden rapor ve itiraz üzerine ek rapor alınmıştır. Tahakkuka esas süresinin doğru bulgu ve belgelerin bulunması halinde 12 ayı,bulunmaması halinde ise faturaya esas sürenin başlangıcı olarak son edeks okuma ile tutanak düzenlenmiş olması kaydıyla kontrol, mühürleme, kesme-bağlama, sayaç değiştirme işlemleri gibi sayaç mahallinde dağıtım şirketince gerçekleştirilmiş olan en son işlem tarihinden esas alınacağı ancak bu sürenin hiçbir şekilde 90 günü geçemeyeceği belirtilmiştir. Elektrik Tarifeleri Yönetmeliğinin Abonenin Kusuru Dışındaki Hususları başlıklı 44. Maddesinde abonenin kusuru dışında olan hususlara kaçak elektrik uygulanmaz,hatanın başlangıç tarihi itibariyle doğru kayıt yapmış sayaç değeri var ise sayaç değerine göre ,yoksa aylık tüketime göre ait olduğu tüketim dönemindeki birim fiyatlar dikkate alınarak gecikme faizi alınmaksızın fatura düzenlenenir hükmü bulunmaktadır.
 Menfi tespit için yapılan hesaplama ile 21.06.2014 tarihli tutanak ,30.05.2014 son okuma tarihli fatura üzerinde EPDK ve EPTHY hükümlerine göre yapılan hesaplama ile 19.252,42 TL olduğu,istirdat yönünden yapılan hesaplama ile 22.997,70 TL bedelli faturanın 5.003,41 TL ödendiği, son ödeme tarihi 13.08.2014 tarihli 3.745,28 TL bedelli faturadan yapılan ödeme düşüldükten sonra 1.254,01 TL fazla ödeme olduğu ,ödenen fatura bedellerinin toplamının 18.310,80 TL olduğu ve yapılan ödemeler ile birlikte davacının borcunun 2014 yılı 7. Ay için normal tüketim ile borcunun 3.749,40 TL olduğu, menfi tespit talabenin 19.252,42 TL ,davacından peşin alınan 5.003,41 TL ödeme itibariyle istirdatı gereken bedelin 1.254,01 TL olduğu, ve toplam 18.310,80 TL bedelitalep edebiliceği şeklinde denetile elverişli rapor verildiğinden ve mahkeme tarafından verilen rapora göre hüküm kurulduğundan davalı vekilinin istinaf talebinin HMK 3653/1-b-1 maddesi uyarınca reddine karar vermek gerekmiştir. Davalı ...

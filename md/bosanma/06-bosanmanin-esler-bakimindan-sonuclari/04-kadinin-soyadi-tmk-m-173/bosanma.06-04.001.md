@@ -90,7 +90,7 @@ Boşanma halinde kadın evlenme ile kazandığı kişisel durumunu korur; ancak,
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83034400)
 
-Talep, Türk Medeni Kanununun 173/2. maddesine dayanan "boşanılan eşin soyadını taşımaya izin verilmesi" davasıdır. Bu dava, boşanılan eşe karşı açılır ve talep nüfus kayıt düzeltimi niteliğinden olmadığından; nüfus idaresine husumet düşmez. Talebin bu niteliği gereği; sadece boşanılan eşin soyadını taşımaya izin verilmesi kararı ile yetinilmesi gerekirken; nüfus kayıtlarında düzeltme sonucu doğuracak şekilde "davacının soyadını Varol Akbulut olarak kullanmasına" da karar verilmiş olması; ayrıca davalı olarak gösterilen nüfus idaresine karşı açılan davanın husumet (pasif taraf sıfatı) yokluğu nedeniyle reddi yerine nüfus idaresini de bağlayacak şekilde hüküm kurulması doğru görülmemiştir.
+Talep, Türk Medeni Kanununun 173/2. maddesine dayanan "boşanılan eşin soyadını taşımaya izin verilmesi" davasıdır. Bu dava, boşanılan eşe karşı açılır ve talep nüfus kayıt düzeltimi niteliğinden olmadığından; nüfus idaresine husumet düşmez. Talebin bu niteliği gereği; sadece boşanılan eşin soyadını taşımaya izin verilmesi kararı ile yetinilmesi gerekirken; nüfus kayıtlarında düzeltme sonucu doğuracak şekilde "davacının soyadını ... olarak kullanmasına" da karar verilmiş olması; ayrıca davalı olarak gösterilen nüfus idaresine karşı açılan davanın husumet (pasif taraf sıfatı) yokluğu nedeniyle reddi yerine nüfus idaresini de bağlayacak şekilde hüküm kurulması doğru görülmemiştir.
 
 ## Yargıtay 2. HD 2012/16695 K.
 

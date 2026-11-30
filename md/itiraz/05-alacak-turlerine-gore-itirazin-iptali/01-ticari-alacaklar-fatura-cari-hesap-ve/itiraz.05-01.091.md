@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2022/277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731958400)
+
 No’lu Ekipman Satın Alma Sözleşmesi (Ana Sözleşme) uyarınca 28 adet ısıtma-soğutma cihazı (Indirect Evaporative Cooler - Dolaylı Buharlaşmalı Soğutma Sistemi) tedariği işini üstlendiğini, bu sözleşme kapsamında müvekkilinin, çok büyük ebatlarda olan 28 adet cihazı ana sözleşme kapsamında imal etmesi karşılığında sözlemenin “Bölüm A- Özel Şartlar” başlıklı maddesinde belirtilen “Ödeme Vadesi” şeması içerisinde yer alan ödemelere hak kazanacağının, cihazların bedelinin %22'sinin teminat mektubu sonrasında, %28'sinin Level-2 testi tamamlanan cihaz başına 24.920,00 Euro olarak testin tamamlanmasından itibaren 10 gün içerisinde, bakiye %50’si olan 1.246.000,00 Euro bedelin ise Level 5 testi tamamlanan cihaz başına tüm cihazların testlerinin tamamlanması beklenmeden her bir cihaz için 44.500,00 Euro olarak 10 gün içerisinde ödenmesinin kararlaştırıldığını, müvekkili şirketin Level 5 testlerinin tamamlandığını öğrendiğini ve cihazların kabulünün yapılmış olması sebebiyle bakiyenin tamamının tarafına ödenmesini talep ettiğini, ancak, davalının en son 23/09/2019 tarihinde ..., ... seri nolu çek ile yaptığı ödeme sonrasında bakiye tutar için hiçbir ödeme alamadığını ve tarafların cari
 hesabına işlediği ... nolu 210.040,00 Euro bedelli faturanın bir kısmının, ... nolu, 210.040,00 Euro bedelli, ... nolu, 210.040,00 Euro bedelli, ... nolu 210.040,00 Euro bedelli, ... nolu, 210.040,00 Euro bedelli fatura karşılıklarının ödenmediğini, karşılıklı yürütülen görüşmeler neticesinde bir sonuç elde edilememesi üzerine bakiye 869.720,00 Euro ile işlemiş faizi yönünden İstanbul Anadolu ...İcra Müdürlüğü'nün ... Esas sayılı dosya üzerinden takip yapıldığını, ancak davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiş, akabinde davalının ekonomik durumunun bozuk olması sebebiyle, dava sonunda alacağın tahsil kabiliyetinin bulunmaması halinde müvekkilinin ticari hayatının mahvolacağını belirterek davalının menkul ve gayrimenkul malları ile banka kayıtları üzerine ihtiyati tedbir konulmasını istemiştir.
 
 ## İstanbul BAM 14. HD 2022/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740877300)
 
 İstinaf incelemesine konu talep, taraflar arasındaki satım sözleşmesi uyarınca başlatılan ilamsız icra takibine vaki itirazın iptali davası içinde İİK'nın 257 vd. maddeleri uyarınca ihtiyati hacze ilişkindir. İlk derece mahkemesince ihtiyati haciz talebinin reddine dair ara karar verilmiş; bu ara karara karşı, davacı vekilince, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönleriyle sınırlı olarak yapılmıştır. İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahkemenin ''alacağın varlığı ve mikterı hakkında kanaat edinmiş olması'' yeterlidir. Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşılması gereken alacağın usul hukuku kurallarına göre kesin veya tam olarak ispat edilmesi değildir. Burada aranan ispat, kesin bir ispat olmayıp yaklaşık ispattır. Somut olayda; ihtiyati haciz talep edilirken cari hesap ekstresi ve faturalar ibraz edilmiştir. Bunun dışında sevk irsaliyesi ve cari hesap mutabakatı bulunmamaktadır.
 Dosya kapsamında bir kısım Ba-Bs formları bulunmakta ise de davacı yanca, davalı tarafından vergi dairesine davalı tarafından sunulan formlarda faturaların kayıtlı olduğu ileri sürülmemiştir. Bu durumda, satım sözleşmesinden kaynaklanan alacağının varlığı ve miktarının yaklaşık ispat ölçüsünde kanıtlandığından söz edilemez. İlk derece mahkemesince tarafların ticari defter ve belgeleri üzerinde inceleme yapılmasına karar verilmiş olup, elde edilecek delilere göre, yeniden talep edilmesi halinde her zaman geçici hukuki koruma tedbirleri ile ilgili mahkemesince değerlendirme yapılabileceği dikkate alındığında, mahkeme kararı ve gerekçesinde bir isabetsizlik bulunmadığından, davacı vekilinin tüm istinaf başvuru nedenlerinin reddi gerekmiştir. Açıklanan bu gerekçelerle, ilk derece mahkemesi kararı isabetli olup davacı vekilinin istinaf nedenleri yerinde görülmediğinden, istinaf başvurusunun HMK'nın 353/1.b.1 ve İİK'nın 258/3. maddesi gereğince reddine dair aşağıdaki karar verilmiştir.
@@ -33,6 +37,8 @@ Dosya kapsamında bir kısım Ba-Bs formları bulunmakta ise de davacı yanca, d
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 ve İİK'nın 258/3. maddeleri uyarınca, ihtiyati haciz talep eden davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2022/244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731797500)
 
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece, davacının ticari defterleri üzerinde yapılan incelemede dava konusu olan faturaların kayıtlı bulunduğu defterlerin kanuna uygun olarak tutulduğu,davacının davalıya düzenlediği iki adet toplamda 12.095-TL tutarlı "İç Taşıma Bedeli" açıklamalı faturalardan kaynaklı olup ancak düzenlenen faturalardaki hizmetin davalıya verildiğine ilişkin hiçbir belgenin bulunmadığı, bu konuda ispat yükünün yerine getirilmediği,davalının ticari defterlerini ibrazdan kaçındığı, ticari ilişkiyi kanıtlayacak yazılı bir sözleşme bulunmadığı,ticari ilişkinin kanıtlanması için davacı tarafların ticari defterlerine dayandığı,her ne kadar davacı tarafındın düzenlenen faturalar usulüne uygun tutulan ticari defterlerine işlenmiş ise de fatura içeriğindeki hizmetin verildiği, davacı tarafından ispatlanamadığından davanın reddine karar verilmiştir.
 
@@ -46,6 +52,8 @@ Sevk irsaliyelerinde görünen taşıma hizmeti verilmesi ile takibe konu 10.207
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2018/115 Esas - 2019/643 Karar sayılı ve 12/06/2019 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA;"Davanın KABULÜNE; Küçükçekmece .. İcra Dairesi'nin ... Esas sayılı takibe vaki davalı itirazının iptaline …
 
 ## İstanbul BAM 12. HD 2022/180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731579500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalıya ait havayolu kargo gönderileri ile ilgili taraflar arasında bir çekişmenin bulunmadığı,ihtilaf konusu olayda, davacı yan lojistik hizmet üreten taşımacı sıfatıyla, davalı yan gönderen firmadan muhtelif gönderileri teslim aldığı, gönderici talimatına göre alıcılarına adreslerinde teslim işlevlerini gerçekleştirildiği, ancak varış noktası olan Brezilya'daki yerel gümrüklerde işlemlerin tamamlanması aşamalarında gönderilen kargo/eşyalar için gümrük vergisi tahakkuk ettirildiği, somut olayda, dosya içeriği bilgi ve belgeler üzerinde yapılan sektörel inceleme ve tespitler doğrultusunda üç ayrı hava gönderisi için nihaî varış yerlerinde kargo alıcıları adına, taşımacının Brezilya Maliye Bakanlığına gümrük vergi, ceza ve KDV ödediği, Brezilya Reali (BRL) yerel para birimi ile ödenen giderleri partneri akdi taşıyıcı ...
 
@@ -61,6 +69,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2022/172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730187600)
+
 İLK DERECE MAHKEMESİNİN KARARI: Taraflar arasındaki cari hesap ilişkisi kapsamında davacı tarafından davalıya medikal malzeme satışının yapıldığı, bu kapsamda takibe ve davaya dayanak 25 adet fatura konusu malların 3 adet fatura konusu mallar haricinde davalıya imza ile teslim edildiği, faturalarda teslim alan isim ve imzasının bulunduğu, teslim alan imzası bulunmayan 3 adet fatura konusu malların da teslim edildiğinin kabulünün gerektiği, zira cari hesap ilişkisi kapsamında dönem içerisinde düzenlenen faturalardan daha fazla miktarlı ödemelerinin bulunduğu, davalı tarafından yapılan ödemelerin düşülmesi sonucunda davacının bakiye 19.683,73 -TL alacağının bulunduğu gerekçesiyle davanın kabulüne ve alacak likit olması davalının itirazında haksız olması nedeniyle davacı yararına tazminata karar verilmiştir.
 
 …
@@ -75,12 +85,16 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 3. HD 2022/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729148700)
+
 Her ne kadar davalı tarafça, teklif mektubu dışındaki fatura kalemleri yönünden onay verilmediği ve bunlar yönünden tamir/değişim zorunluluğunun isbatı gerektiği istinaf sebebi olarak ileri sürülmüş ise de, alınan uzman bilirkişi raporunda yapılan tamir,bakım ve parça değişimlerinin bu kapsamda yapıldığı, bedellerinin kadri marufunda olduğu tesbit ve beyan edilmiş olup,davacı tarafça yapılan bu kalem işlerin bedelinin vekaletsiz iş görme hükümleri uyarınca davalıdan talep hakkının bulunduğu kabul edilmiştir.Bu sebeple davalının asıl alacağa itirazı haksız olduğundan, asıl alacağa itirazın iptaline karar verilmesinde hata bulunmamaktadır.Ancak işlemiş faiz 614,38 TL olarak hesaplanmış olup,takipte istenen faiz 739,31 TL'dir.Davalı tarafın istinaf talebinin bu sebeple kabulü ile , HMK 353/1-b-2 maddesine göre , takipte istenen faiz yönünden kararın düzeltilmesi gerekmiştir.
 Davacı istinafının incelenmesi sonucunda ; likit alacağa itiraz haksız olmakla,bu talebin kabulü gerekirken reddine karar verilmesi hukuka aykırı olmakla,istinaf talebinin kabulüne ve HMK 353/1-b-2 maddesi uyarınca karar bu yönden düzeltilerek ,esas hakkında yeniden aşağıda yazılı olduğu şekilde karar verilmesi gerekmiştir.
 
 K A R A R: Yukarıda açıklanan nedenlerle; Tarafların istinaf taleplerinin kabulü ile,istinaf konusu karar HMK 353/1-b-2 maddesine göre kaldırılarak,yeniden esas hakkında: 1-Açılan davanın kısmen kabulüne, 2-Büyükçekmece ...İcra dairesinin ... esas sayılı dosyasında, davalının asıl alacağa yönelik itirazının iptaline …
 
 ## İstanbul BAM 37. HD 2022/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724021500)
 
 K A R A R Dava kambiyo vasfını kaybeden çeke dayalı itirazın iptali talebine ilişkindir. İstanbul Anadolu 30. Asliye Hukuk Mahkemesince "... dava, süresinde ibraz edilmeyen çekten kaynaklı alacağın tahsili için başlatılan ilâmsız icra takibine vaki itirazın iptali istemine ilişkindir. 6102 sayılı TTK'nın 4/1-a ve 5/1. maddeleri uyarınca uyuşmazlığın çözümünde görevli mahkeme Asliye Ticaret Mahkemesidir...." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 4. Asliye Ticaret Mahkemesince "... işin ticari nitelikte olmadığı, davanın da mutlak ya da nispi ticari dava sayılamayacağı anlaşıldığından davanın asliye ticaret mahkemesinde değil asliye hukuk mahkemesinde görülmesi gerektiği ..." gerekçesi ile görevsizlik kararı verilmiştir.
 Somut olayda, davalının, tacir olduğuna ilişkin dosyada delil bulunmadığı gibi uyuşmazlığın kaynağının kambiyo vasfını kaybeden çeke dayanması, süresinde ibraz edilemeyen çekin kambiyo senedi niteliğinde olmayıp yazılı delil başlangıcı sayılması (HGK'nın 20.02.2008 gün ve 2008/3-159 E. - 2008/158 K. sayılı ilâmı), kambiyo senedinin kaynağının ödünç akdi olması sebebiyle ticari dava niteliğinde bulunmayan uyuşmazlığın 6100 sayılı HMK'nın 2. maddesi uyarınca genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
@@ -101,6 +115,8 @@ Davacının takip dayanağı faturalar nedeniyle davalıdan 7.896,30 USD alacakl
 
 ## İstanbul BAM 43. HD 2022/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734885300)
+
 …
 
 : Dava, 3 adet faturaya dayalı alacağın tahsili için başlatılan icra takibine vaki itirazın iptali davasıdır. İlk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda, davanın kısmen kabulüne karar verilmiş, bu karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -115,6 +131,8 @@ hükmedilmesinde usul ve yasaya aykırılık bulunmadığı göz önüne alınd�
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2022/131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741186700)
 
 …
 
@@ -145,6 +163,8 @@ Kaldı ki davacı-temlik edenin şirket ortağı ve yetkili müdürü olduğu d�
 İstinafa başvuran davacı vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737098700)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacının cari hesaba dayalı icra takibi başlatmış olduğu, taraflara defterlerini belirlenen günde ibraz etmeleri için kesin süre verildiği ,davalının defterleri belirlenen günde ibraz etmediği anlaşılmış, davacı delil listesinde münhasır davalının ticari defterlerine de dayanmadığından, davalının defterleri ibraz etmemiş olması malın ya da hizmetin teslimini kabule yeterli olmayıp davacı tarafından cari hesaba konu olan faturalara konu mal ya da hizmetin davalı tarafa teslimine ilişkin irsaliye faturası ya da başkaca yazılı delil sunulmaması ayrıca yemin deliline de dayanmamış olması nedeniyle davalıdan alacaklı olduğunu kanıtlayamadığından davanın reddine," karar verilmiştir.
 

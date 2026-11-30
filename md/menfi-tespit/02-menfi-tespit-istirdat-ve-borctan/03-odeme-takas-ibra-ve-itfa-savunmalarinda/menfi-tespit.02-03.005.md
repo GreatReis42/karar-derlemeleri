@@ -193,6 +193,8 @@ Davalının asıl ve birleşen davalara yönelik istinaf başvurusunun 6100 say�
 
 ## Adana BAM 9. HD 2026/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207535100)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının dayandığı hukuki sebepler dilekçede belirtilmediğinden davanın usul yönünden reddini talep ettiğini, davacının borçtan kurtulmak adına hayal ürünü gerçek dışı iddialarda bulunduğunu, ...
 
 …

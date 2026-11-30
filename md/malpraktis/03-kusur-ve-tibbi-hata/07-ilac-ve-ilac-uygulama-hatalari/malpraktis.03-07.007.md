@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/14640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778024000)
+
 Davacılar, oğulları ...’ın davalı hastaneye ait İlgi Hastanesinde kasık fıtığı ve inmemiş testis ameliyatı olduğunu, ameliyattan sonra hemşire tarafından “Voltoren ve Novalgine” iğnesi yapılınca ...’ın sol ayağında uyuşma olduğunu, bacağını hareket ettiremez hale geldiğini, ayak bileğinden itibaren felç olduğunu, tedavisinin mümkün olmadığının ortaya çıktığını, davalıların ... Bakanlığı tarafından yasaklanan Voltoren isimli ilacı vererek ve hemşirenin yanlış yere iğne vurarak bu sonuca neden olduklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 10.000-TL maddi, 50.000-TL manevi tazminatın olay tarihinden itibaren yasal faizi ile tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, Voltoren yerine muadili bir ilacın yapıldığını, ilacın kullanımının yasaklanmadığını, ameliyatla ilgili bir komplikasyon olmadığını, hastanın sol ayağında hareket azlığı meydana geldiğini, düşük ayak teşhisi konulduğunu, hastanede ücretsiz ve sürekli fizik tedavi gördüğünü, büyük ölçüde iyileştiğini, ameliyat dahil bütün ihtiyaçların hastane tarafından karşılandığını savunarak, davanın reddini dilemişlerdir.
@@ -36,6 +38,8 @@ SONUÇ:Açıklanan nedenlerle davacılar tarafından temyiz olunan kararının d
 
 ## Yargıtay 4. HD 2010/10931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008266500)
+
 Dava, Devlet hastanesinde görevli doktor ve hemşire olan davalılar tarafından, hatalı tedavi uygulanıp, hatalı enjeksiyon yapılması nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, Devlet hastanesindeki tedavi ve enjeksiyon yapılmasına ilişkin hatanın hizmet kusuru niteliğinde olduğu ve ilgili kamu kuruluşu aleyhine idari yargı yerinde dava açılması gerektiği gerekçesiyle istem reddedilmiş; karar, davacı ve davalılardan ... tarafından temyiz olunmuştur.
 
 …
@@ -43,6 +47,8 @@ Dava, Devlet hastanesinde görevli doktor ve hemşire olan davalılar tarafında
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre davalının tüm …
 
 ## Yargıtay 4. HD 2010/4310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013655900)
 
 Davacılar, davalı doktorun 2/8 orandaki kusurlu eylemi nedeniyle mirasbırakanlarının yaşamını yitirdiğini belirterek, uğradıkları manevi zararlarının ödetilmesini istemişlerdir.
 
@@ -56,7 +62,9 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; boz
 
 ## Yargıtay 13. HD 2010/3694 K.
 
-Davacı, gebeliğinin 10. haftasında küçük bir kanama ile davalı Çamlıca Medicana Hastanesine başvurduğunu, diğer davalı doktor ...’ın kendisine ilaç vererek kontrole çağırdığını, bir hafta sonra kontrole gittiğinde, bebeğin öldüğü belirtilerek, kürtajla alındığını, kürtaj sonrasında olağandışı bir kanama olduğunu, 3-4 saat gözlem altında tutulduğunu, bir hafta sonraki kontrolde ise, rahimde hematom olduğu gerekçesiyle ikinci kez kürtaj yapıldığını, kanama şikayetinin devam etmesi üzerine başvurduğu dava dışı doktor Turhan Kavas tarafından yapılan ultrason incelemesi sonucunda, rahim içinde cenin parçaları bulunduğunun, yeni bir operasyon yapılması gerektiğinin bildirildiğini, üçüncü kez kürtaj olmak zorunda kaldığını, kanamanın durmaması ve hayati tehlike nedeniyle kaldırıldığı ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772836200)
+
+Davacı, gebeliğinin 10. haftasında küçük bir kanama ile davalı Çamlıca Medicana Hastanesine başvurduğunu, diğer davalı doktor ...’ın kendisine ilaç vererek kontrole çağırdığını, bir hafta sonra kontrole gittiğinde, bebeğin öldüğü belirtilerek, kürtajla alındığını, kürtaj sonrasında olağandışı bir kanama olduğunu, 3-4 saat gözlem altında tutulduğunu, bir hafta sonraki kontrolde ise, rahimde hematom olduğu gerekçesiyle ikinci kez kürtaj yapıldığını, kanama şikayetinin devam etmesi üzerine başvurduğu dava dışı doktor ... tarafından yapılan ultrason incelemesi sonucunda, rahim içinde cenin parçaları bulunduğunun, yeni bir operasyon yapılması gerektiğinin bildirildiğini, üçüncü kez kürtaj olmak zorunda kaldığını, kanamanın durmaması ve hayati tehlike nedeniyle kaldırıldığı ...
 
 …
 
@@ -67,13 +75,15 @@ Mahkemece, hükme esas alınan, 6.2.2009 havale tarihli bilirkişi raporuna gör
 …
 
 Somut olayda, davacının gebeliğinin 10. haftasında kanama şikayeti ile davalı Hastaneye geldiği, davalı doktor tarafından ilaç tedavisi uygulandığı, bir hafta sonraki kontrolde ise ana rahminde ölen ceninin aynı doktor tarafından kürtajla alındığı, kısa süre sonra hematom oluştuğu gerekçesiyle aynı Hastanede 2. kez kürtaj yapıldığı, şikayetlerin devam etmesi üzerine ise bu kez başka bir doktor tarafından özel bir muayenehanede 3. kürtajın yapıldığı, kanamanın durmaması üzerine de acilen kaldırıldığı ... Eftal Hastanesinde davacının rahminin alındığı anlaşılmakta olup, mahkemece görüşüne başvurulan ...
-Üniversitesi Cerrahpaşa Tıp Fakültesi Kadın Hastalıkları ve Doğum Ana Bilim Dalı öğretim üyelerinden oluşan üç kişilik bilirkişi kurulundan alınan 6.2.2009 havale tarihli bilirkişi raporunda, “Histerektomi yapılmasına neden olan durdurulamayan kanama durumuna, patolojik incelemede saptanmış olan küretaj sonucunda oluşmuş olan perforasyon ya da plesenta increatanın neden olmuş olabileceği, küretaj sırasında oluşan uterus perforesyonunun, yapılan küretaj işleminin komplikasyonu olarak kabul edilmesi gerektiği, toplamda üç kez küretaj işlemi uygulanan hastanın hangi işlem sırasında uterus perforasyonuna uğradığının belirlenmesinin mümkün olmadığı, plesentanın rahim duvarına ilerlemesi durumu olan “plesenta increata”nın özellikle erken gebelikte, uterus operasyonla çıkarılmadan tanısının konulmasının oldukça zor olduğu, tıbbi tedavilere yanıtsız uterus kanamalarında total abdominal histerektominin sıklıkla başvurulan bir yöntem olduğu, devam eden kanamalar ve son kürtaj sonrasında hastaneye başvurulması göz önüne alındığında, yapılan operasyonun hayat kurtarıcı olduğu belirtilerek, davalı doktor ve 3. kürtajı gerçekleştiren dava dışı Türker Kavas’ın olayda herhangi bir ihmal ve
-kusurlarının olmadığı” mütalaasında bulunulmuş, mahkemece de bu gerekçeyle davanın reddine karar verilmişse de anılan rapor, davacıya uygulanan tedavi ve yapılan operasyonlarda özen borcunun yerine getirilip getirilmediği hususunda yetersiz olduğundan, olayda davalıların kusurlu olup olmadığının tespitine yeterli değildir. Eksik incelemeye dayanılarak hüküm kurulamaz.
+Üniversitesi Cerrahpaşa Tıp Fakültesi Kadın Hastalıkları ve Doğum Ana Bilim Dalı öğretim üyelerinden oluşan üç kişilik bilirkişi kurulundan alınan 6.2.2009 havale tarihli bilirkişi raporunda, “Histerektomi yapılmasına neden olan durdurulamayan kanama durumuna, patolojik incelemede saptanmış olan küretaj sonucunda oluşmuş olan perforasyon ya da plesenta increatanın neden olmuş olabileceği, küretaj sırasında oluşan uterus perforesyonunun, yapılan küretaj işleminin komplikasyonu olarak kabul edilmesi gerektiği, toplamda üç kez küretaj işlemi uygulanan hastanın hangi işlem sırasında uterus perforasyonuna uğradığının belirlenmesinin mümkün olmadığı, plesentanın rahim duvarına ilerlemesi durumu olan “plesenta increata”nın özellikle erken gebelikte, uterus operasyonla çıkarılmadan tanısının konulmasının oldukça zor olduğu, tıbbi tedavilere yanıtsız uterus kanamalarında total abdominal histerektominin sıklıkla başvurulan bir yöntem olduğu, devam eden kanamalar ve son kürtaj sonrasında hastaneye başvurulması göz önüne alındığında, yapılan operasyonun hayat kurtarıcı olduğu belirtilerek, davalı doktor ve 3. kürtajı gerçekleştiren dava dışı ...’ın olayda herhangi bir ihmal ve kusurlarının
+olmadığı” mütalaasında bulunulmuş, mahkemece de bu gerekçeyle davanın reddine karar verilmişse de anılan rapor, davacıya uygulanan tedavi ve yapılan operasyonlarda özen borcunun yerine getirilip getirilmediği hususunda yetersiz olduğundan, olayda davalıların kusurlu olup olmadığının tespitine yeterli değildir. Eksik incelemeye dayanılarak hüküm kurulamaz.
 O halde mahkemece, davacının tedavi ve kürtaj operasyonlarına ilişkin tüm tıbbi bilgi ve belgeler, varsa çekilen film ve sonografik inceleme raporları ile 6.2.2009 havale tarihli bilirkişi raporu da birlikte gönderilerek, Adli Tıp Kurumundan, davacıya uygulanan tedavi ve yapılan kürtaj operasyonlarında gerekli özenin gösterilip gösterilmediği, komplikasyon olasılığına karşı yapılması gereken işlemlerin yapılıp yapılmadığı, bu tip komplikasyonlara hangi sıklıkta ve ne gibi durumlarda rastlandığı, böyle bir sonuca meydan verilmemesi için, tüm tedbirlerin alınıp alınmadığı ve yapılması gereken tüm tıbbi müdahalelerin yapılıp yapılmadığı üzerinde durulup irdelenmek suretiyle, olayda davalılara atfı kabil bir kusur bulunup bulunmadığı konusunda, nedenlerini açıklayıcı, taraf, mahkeme ve Yargıtay denetimine elverişli rapor alınarak az yukarda açıklanan ilke ve esaslara göre davalıların kusurlu olup olmadığı belirlenmeli, sonucuna göre karar verilmelidir. Eksik inceleme ile yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/13668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836714500)
 
 Davalılar, MR çekimi ile kürtaj arasında nedensellik bağı bulunmadığını, MR çekiminde röntgen ışığı kullanılmadığını, düzenlenen raporun doğru olduğunu, karaciğerde kitle görüntüsü olmasaydı BT çekilmesinin istenmeyeceğini, kusur ve ihmallerinin bulunmadığını savunarak davanın reddini dilemişlerdir.
 
@@ -93,6 +103,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların sair tem
 
 ## Yargıtay 13. HD 2009/5671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840126400)
+
 Davacı,29.9.2004 gününde davalı hastanenin işlettiği kadın doğum servisine başvurduğunu, burada ilgili doktorun düşük yaptığını söyleyip, reçete yazdığını, reçetede yazılan ilaçları kullanırken baş ağrısı baş gösterip, ateşinin yükseldiğini, bu kez 5.10.2004 gününde aynı hastanenin kulak burun boğaz servisine gittiğini, kendisine kriptik tonsilit teşhisi konulup, herhangi bir test yapılmadan pensilin iğnesi enjekte edildiğini, yüksek ateş ve şok geçirdiğini, derisinin döküldüğünü, ... hastanelerde tedavi gördüğünü,halen iyileşmediğini, tüm bunlardan diğer davalı doktorlarında sorumlu bulunduğunu ileri sürerek 60.000 YTL maddi ve 100.000 YTL manevi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalılar, tıbbın gereklerini yerine getirdiklerini ve olayda kusurlarının bulunmadığını savunarak davanın reddini dilemişlerdir.
@@ -110,6 +122,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden dav
 
 ## Yargıtay 13. HD 2007/12645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839451800)
+
 Davalı ... Ltd.Şti davanın reddini dilemiş, diğer davalı doktor ..., doğumdan sonra aşamaların normal seyrinde gittiğini,8. gün kontrol muayenesi yaptığını, bir süre sonra göğüslerin iyi boşalmaması nedeniyle enfeksiyon başladığı için antibiyotik tedavisi uyguladığını, 29.8.2002 tarihinde karnında şişlik ve ... ile geldiğinde çekilen usg ile 10 cm kitle görüldüğünü, derhal ameliyat önerildiği halde davacının gecikerek 6.9.2002 tarihinde başka bir hastanede ameliyat olduğunu, gecikme nedeniyle zararın çoğaldığını savunarak davanın reddini dilemiştir.
 
 Mahkemece, alınan raporlar doğrultusunda, sezeryan sırasında unutulmuş gazlı bez yada kompresin söz konusu olmadığı, olayın ameliyat esnasında kullanılan gazlı bez veya kompreslerden dökülen iplikçikler, ameliyat ipliği artıklarından meydana gelebileceği, davalılara yüklenecek bir kusur bulunmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -121,6 +135,8 @@ Bu nedenlerle, mahkemece, dosya içindeki tüm raporlar, davalının tuttuğu am
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840282000)
 
 Davacı, şiddetli bel ve bacak ağrıları nedeniyle 3.9.2003 tarihinde davalı Hastanenin nöroşirurji servisinde görevli diğer davalı Dr. ...’a muayene olduğunu, 8.9.2003 tarihinde de aynı doktor tarafından ameliyat edildiğini, ağrılarının devam etmesi nedeniyle 9.9.2003 tarihinde ikinci kez ameliyat edildiyse de sağlığına kavuşamadığını, ilk ameliyat sırasında omirilik zarının hata sonucu yırtıldığını, bu yırtığın tutkalla yapıştırılmaya çalışıldığını, kullanılan tutkalın sinirlere baskısı sonucu ağrıların oluştuğunu, ikinci ameliyatla tutkalın çıkarıldığını davalı Hastanede görevli başka bir doktordan öğrendiğini, davalı Hastaneye güveni kalmadığından 17.9.2003 tarihinde Alman Hastanesinde yeniden tedavi edildiğini, operasyonla belkemiği içine ince bir hortum takıldığını, evinde 26.9.2003 tarihine kadar yatmak zorunda kaldığını ileri sürerek, yanlış tedavi nedeniyle yaşadığı stres, üzüntü ve sıkıntılar nedeniyle 30.000.000.000 TL manevi tazminatın ilk ameliyat tarihi olan 8.9.2003 tarihinden itibaren işleyecek faiziyle birlikte ödetilmesine karar verilmesini istemiştir.
 
@@ -141,6 +157,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın temyiz eden dava
 
 ## Yargıtay 13. HD 2006/13842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16516800)
+
 Davacı, rahatsızlığı nedeniyle 13.9.2003 tarihinde davalı hastahanede diğer davalı doktor tarafından muayene edilip, tahlil ve filim sonuçlarına göre reçete yazılıp, ilaçların kullanılarak on gün sonra kontrole gelmesinin söylendiğini, ancak 9.günde kullandığı ilaçlar nedeniyle mide kanaması geçirdiğini, ardından ameliyat olmak durumunda kaldığını ileri sürerek 2.850.000.000 TL maddi 10.000.000.000 TL manevi tazminatın davalılardan tahsilini istemiştir.
 
 Davalılar, davacıya idrar tahlili sonrası iltihap yada taş teşhisi konulup kombine olarak 10 günlük bir ilaç tedavisine başlandığını, antienflamatuar ilaçların mide hassasiyeti olan hastalarda ekşime, yanma ve ağrı yapabildiğini, ancak bu tür etkilerin tedavinin erken döneminde ortaya çıktığını ve mide kanaması için hastanın hassasiyetinin son seviyesinde olmasının gerektiğini, 9 gün boyunca doktora gidilmemesinde davacının ihmalinin olduğunu, ayrıca kendisine mide şikayeti olup olmadığının sorulduğunu, ancak davacının böyle bir şikayet olduğunu bildirmediğini, mide kanaması geçirmesinde kusurlarının olmadığını savunarak davanın reddini dilemişlerdir.
@@ -157,6 +175,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı temyiz edilen hükmün davacı
 
 ## Ankara BAM 23. HD 2026/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207985200)
+
 Davacı vekili özetle: Davacının ... olarak teşhis edilen göz hastalığı nedeni ile Hacettepe Üniversitesi Göz Hastalıkları Anabilim Dalında Prof. Dr. ...' ın hastası olarak 13.06.2012 tarihinde tedaviye girdiğini, davacının görme işlevinin azalması nedeni ile uygulanan ilacın göz tansiyonu yapacağını, göz tansiyonun hissedilmeyeceğini, sürekli kontrolü ve müdahale gerektiği konusunda kendisine bilgi verilmeyen, bunun için aydınlatılmış onamı alınmayan hastaya ilaç uygulanmasından sonra yüksek tansiyon nedeni ile göz sinirlerinin harap olduğunun öğrenildiğini ileri sürerek davanın belirsiz alacak davası olarak kabulü ile istenebilir maddi tazminat tutarının tespiti ile şimdilik 10.000,-TL çalışma gücü kaybı karşılığı maddi tazminat ile 50.000,-TL manevi tazminatın poliçe kapsamında olay tarihinden işleyecek ticari faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili: Tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigortası genel şartları uyarınca öncelikli olarak sigortalıya bir tazminat talebinde bulunulup bulunulmadığı tespit edilmesi gerektiğini, eğer dava öncesi davalıya yapılmış bir başvuru yoksa riziko tarihinin davalı şirkete ihbar tarihi olduğunu, dava konusu olayın öncelikle hekim hatasından mı kaynaklandığı yoksa komplikasyon mu gerçekleştiği araştırılması gerektiğini, davanın doğrudan sigortalı doktorun uygulamalarına ilişkin olması sebebiyle savunma imkanı tanımak için davanın sigortalı ...' a ihbar edilmesi gerektiğini ileri sürerek davanın reddine, yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini istemiştir.
@@ -171,6 +191,8 @@ Tarafların itirazlarını karşılamak için alınan 02.04.2021tarihli ek rapor
 
 ## Ankara BAM 23. HD 2026/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199701600)
+
 Davacı vekili özetle: Müvekkilinin 23/07/2016 tarihinde davalının iş yerinde çalıştığı sırada elektrik akımına kapılarak elektrik direğinden düşmesi sonucunda yaralandığını, davalı sigorta şirketi tarafından müvekkil işçi için Ferdi Kaza Sigorta poliçesi yapıldığını ileri sürerek geçici ve sürekli iş gücü kaybı zararı için 1.000,00 TL, bakıcı ihtiyacı için 1.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -182,6 +204,8 @@ Davalı vekili özetle: Görev ve yetki itirazında bulunarak dava konusu poliç
 Ancak; Tedavi giderlerinde sorumluluk süresi genel şartlarda düzenlenmiş olup buna göre “Tedavi masraflarının da sigorta teminatına dahil olduğu poliçede ayrıca belirtilmiş olması şartı ile sigortacı, kaza gününden itibaren bir yıl süresince ödenecek doktor ücreti ile ilaç, radyografi, banyo, masaj, hastahane ve diğer tedavi masraflarını (nakil ücretleri hariç) poliçede bu teminat için tesbit olunan tutara kadar öder” denilmiştir. Dolayısıyla mahkemece davacının tedavi gideri kapsamında bir yıllık bakıcı giderini isteyebileceği bu miktarında alınan bilirkişi raporuna göre 9500.76 TL olduğu gözetilmeden hüküm kurulması doğru görülmemiş bu nedenle davalı sigorta şirketinin bu yöndeki istinaf isteminin kabulüyle, HMK 353/(1)-b.2. madde uyarınca hükmün kaldırılmasına davanın kısmen kabulüne, 150.000 TL iş gücü kaybı-sakatlık tazminatı ile 9500,76 TL bakıcı-tedavi giderinin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alarak davacıya ödenmesine fazlaya ilişkin talebin reddine, dair aşağıdaki şekilde karar verilmiştir.
 
 ## Antalya BAM 13. HD 2025/539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164196400)
 
 Davacı vekili dava dilekçesinde özetle; 12/10/2017 tarihinde, davalı ...
 
@@ -195,6 +219,8 @@ Davalı ... davaya cevap dilekçesinde özetle; kazadan dolayı üzüldüğünü
 
 ## Adana BAM 9. HD 2023/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976039700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 08.07.2014 tarihinde saat 20:00-21:00 sıralarında bel ağrısı nedeniyle Adana Yüreğir Numune ve Eğitim Araştırma Hastanesi acil servisine gittiğini, burada davalı sigorta şirketinin tedavilerini teminat altına almış olduğu Dr. ... ... tarafından, kısa bir muayenenin ardından ağrıyı gidermek amacıyla enjeksiyon yapmaya yetki ve görevi olmayan acil tıp teknisyeni ... ... ...'e enjeksiyon yaptırdığını ve teknisyenin de özensizce ağrı kesici dicloren iğneyi yapması sonucunda aniden ve olağan iğne acısının dışında çok fazla acı hissettiğini, olaydan sonra hiçbir müdahale yapılmadan müvekkilinin gönderildiğini, müvekkilinde hatalı enjeksiyon sonucu siyatik siniri kalıcı zarar gördüğünü ve düşük ayak halinin oluştuğunu, maddi ve manevi zarardan davalı sigorta şirketinin hekim sorumluluk sigorta poliçesi limiti dahilinde, davalı Sağlık Bakanlığın'ın ise, kusursuz sorumlukluk ilkesi gereğince TBK'nın 61. maddesi gereğince müştereken ve müteselsilen sorumlu olduklarını belirterek müvekkilinin maddi ve manevi zararının değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğunda arttırılmak üzere 1.000,00 TL maddi, 200.000,00 TL manevi
 tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -207,6 +233,8 @@ Adana 1. Asliye Ticaret Mahkemesi'nin 14/11/2019 tarih ve ... Esas, ... Karar sa
 İhtisas Kurulu'ndan alınan raporda davaya konu olayda davacıya bel ağrısı nedeniyle gluteal bölgeden intramüsküler enjeksiyon yapıldığı, şikayetlere yönelik uygulanan tedavinin endikasyonunun bulunduğu, enjekte edilen ilaçların doku içi yayılımı ile sinir hasarına neden olabileceklerinin tıbben bilindiği, bu durumun enjeksiyonların tekniğine uygun yapılması durumunda da daha önceden öngörülemeyecek ve önlenemeyecek arazlara sebep olabildiği, bu durumun her türlü özene rağmen oluşabilecek herhangi bir kusur ve ihmalden kaynaklanmayan komplikasyon olarak nitelendirildiği, enjeksiyonun yapılış tekniği ve uygulanan bölgenin uyumsuzluğu yönünden tıbbi bir delil de tanımlanmadığı, tüm bulguların tetkiki ile enjeksiyonu uygulayan sağlık personeline ve enjeksiyon yapılma talimatı veren ilgili hekime herhangi bir kusur izafe edilemediği bu nedenle somut olayda davalı sigorta şirketinin sorumluluğundan bahsedilemeyeceği anlaşıldığından davacının ispatlanamayan davasının reddine karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2018/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394869000)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinin murisi ...'ın kendisi ve eşinin kapsamda olduğu sağlık sigorta poliçesini ilk olarak 1997 yılında aldığını ve her yıl yenilendiğini, ....'ın 2010 yılında geçirdiği rahatsızlık sonrasında 2011 yılı yenileme döneminde poliçesine " kalp damar hastalıkları için " sürprim uygulandığını, 2012 yılı yenileme döneminde ise kalp damar sistemi hastalıkları, kontrol, komplikasyon ve tedavi hariç olarak poliçenin yenilendiğini, davalı ... şirketinin müvekkillerinin murisi ....'ın sağlık harcamalarını bu usulsüz işleme dayanarak ödemekten imtina ettiğini, herhangi bir teşhis ve tedavisi yapılmış kalp damar hastalığı bulunmamasına rağmen keyfi şekilde muafiyetle düzenlendiğini, murisin poliçelerinin sürprim tahakkuk ettirilmeksizin ve tedavi giderlerinin muafiyetsiz olan poliçe teminat limitleri dahilinde ödenmesi gerektiğinin tespitine, müteveffanın mirasçıları tarafından ödenmek zorunda kalınan sağlık harcamalarının 405.240,00 TL'sinin 02.05.2013 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

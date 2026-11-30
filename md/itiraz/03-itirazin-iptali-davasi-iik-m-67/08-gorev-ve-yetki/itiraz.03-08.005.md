@@ -110,6 +110,8 @@ Somut uyuşmazlıkta asıl ve birleşen davada davacı şirket, davalı şirketl
 
 ## Adana BAM 4. HD 2026/1145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207309400)
+
 …
 
 ... Asliye Ticaret Mahkemesi; "Davacının davalı aleyhine takip başlattığı, davalının itiraz etmesi nedeniyle takibin durduğu ve davacı tarafından itirazın iptali için eldeki davanın açıldığı, işin niteliğine bakıldığında davanın mutlak ticari davalardan olmadığı, ilgili takibin 07/07/2021 tarihli faturaya istinaden başlatıldığı, her ne kadar görevsizlik kararı veren mahkemece davalının 2022 yılı itibari ile bilanço esasına göre tuttuğu defter itibari ile tacir olması gözetilerek değerlendirilme yapılmışsa da uyuşmazlığın ortaya çıkış tarihindeki değerlerin esas alınması gerektiği, davalının uyuşmazlığın ortaya çıktığı 07/07/ 2021 tarihi için gelen kayıtlar itibari ile (... Malmüdürlüğü'nün davalının 01/07/2021 tarihi itibari ile gerçek usul vergi mükellefi olduğuna dair yazısına istinaden) kazancının VUK 177. maddesindeki tutarları aşmadığı bu suretle tacir sıfatının bulunmadığı anlaşılmakla; mahkememizin görevsizliğine, görevli mahkemenin ... Asliye Hukuk Mahkemesi olduğu" gerekçesi ile karşı görevsizlik kararı vererek dosyayı merci tayin talebi ile Dairemize göndermiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/4742 E., 2024/2209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176703900)
+
 İSTEMLERİN_KONUSU : Davacılar tarafından, 10/09/2007 doğumlu kızları ...'a 21/10/2009 tarihinde kalça çıkığı teşhisi konulması üzerine uygulanan yanlış tedavi sonucu çocuklarının sakat kaldığından bahisle davalı idarece hizmet kusuru işlendiğinden dolayı baba ... için 50.000,00 TL maddi, 50.000,00 TL manevi, anne ... için 50.000,00 TL maddi, 50.000,00 TL manevi tazminatın yanlış ve eksik tedavi sonucu sakat kalan küçük kızları ... için 100.000,00 TL maddi, 100.000,00 TL manevi tazminat olmak üzere toplam 400.000,00 TL tazminatın olay tarihi olan 13/01/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davacılara ödenmesine karar verilmesi istemiyle açılan dava sonucunda; davanın reddi yolunda verilen ilk kararın temyiz incelemesinden geçerek kesinleşmesi üzerine davacı tarafından yapılan 2018/24798 numaralı bireysel başvuru neticesinde Anayasa Mahkemesi tarafından verilen 17/11/2021 tarihli kararda; "Anayasa'nın 17. maddesinde güvence altına alınan kişinin maddi ve manevi varlığını koruma hakkının ihlal edildiği" yönündeki ihlal kararı uyarınca yeniden yapılan yargılama sonucunda, ...
 İdare Mahkemesince davanın kısmen kabulü, kısmen reddi yolunda verilen ... tarih ve E:..., K:... sayılı kararın taraflarca aleyhlerine olan kısımlarının temyizen incelenerek bozulması istenilmektedir.
 
@@ -33,19 +35,23 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, hükme esas alınan Adl
 
 ## Danıştay 10. D. 2020/2161 E., 2024/2112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082588600)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
 
 Bunun üzerine davacı tarafından, uygulanan hatalı tedavi nedeniyle uzun yıllar tüberküloz tedavisi göreceği ileri sürülerek olayda davalı idarenin hizmet kusuru bulunduğu iddiasıyla bakılan dava açılmıştır.
 
-Olayda idarenin hizmet kusurunun bulunup bulunmadığının tespiti amacıyla İlk Derece Mahkemesince bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulunca hazırlanan 30/11/2018 tarih ve 4061 sayılı raporda; "...Mesane tümörü nedeniyle intravezikal BCG uygulanması amacıyla 31.05.2017 tarihinde Denizli Devlet Hastanesi Acil Birimine başvurduğu, burada Acil Uzmanı tarafından intravenöz uygulama yapılması için order verildiği, ilacın damar içine uygulanmasından sonra kendisinde BCG enfeksiyonu geliştiği ve bu nedenle yoğun bakım ünitesinde tedavi olduğu bildirilen Durali oğlu, 04.05.1948 doğumlu Mehmet Ali Barutcu hakkında düzenlenen adli ve tıbbi belgelerin değerlendirilmesinde;
+Olayda idarenin hizmet kusurunun bulunup bulunmadığının tespiti amacıyla İlk Derece Mahkemesince bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulunca hazırlanan 30/11/2018 tarih ve 4061 sayılı raporda; "...Mesane tümörü nedeniyle intravezikal BCG uygulanması amacıyla 31.05.2017 tarihinde Denizli Devlet Hastanesi Acil Birimine başvurduğu, burada Acil Uzmanı tarafından intravenöz uygulama yapılması için order verildiği, ilacın damar içine uygulanmasından sonra kendisinde BCG enfeksiyonu geliştiği ve bu nedenle yoğun bakım ünitesinde tedavi olduğu bildirilen ... oğlu, ... doğumlu ... hakkında düzenlenen adli ve tıbbi belgelerin değerlendirilmesinde;
 
 …
 
 2\. ... Bölge İdare Mahkemesi .... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, maddi tazminata ilişkin kısmı ile ... TL'lik manevi tazminat isteminin kabulü yolundaki İdare Mahkemesi kararına karşı davalı idare tarafından yapılan istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2020/2972 E., 2024/2111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082209800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -62,6 +68,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı
 
 ## Danıştay 10. D. 2020/3522 E., 2024/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082541300)
+
 Anılan hastanede yapılan tetkiklerde de bir sorun olmadığının beyan edilmesinin ardından birkaç gün sonra davacılar yakınının rahatsızlığının artması nedeniyle Karabük Eğitim ve Araştırma Hastanesi acil servisine başvuru yapılmış, acil serviste görevli doktorun hastanın ileri derecede kanser hastası olduğunu beyan etmesi ve tedavi imkanlarının gelişmiş olduğu başka bir şehre gitmeleri gerektiği hususunda yönlendirmesi üzerine hasta tedavi amacıyla 07/01/2016 tarihinde İstanbul Süreyya Paşa Göğüs Hastalıkları Eğitim ve Araştırma Hastanesine götürülmüş, yapılan tetkikler neticesinde hastaya ileri derecede akciğer kanseri teşhisi konulmuş, 29/01/2016 tarihinde kemoterapi tedavisine başlanılmış ancak davacıların murisi ... 31/07/2016 tarihinde vefat etmiştir.
 
 Bunun üzerine davacılar tarafından, murisleri ...'ın yanlış teşhis ve tedavi uygulanması nedeniyle öldüğünden bahisle bakılan dava açılmıştır.
@@ -73,6 +81,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin Kastamonu İdare Mahkemesi 
 …
 
 ## Danıştay 10. D. 2020/648 E., 2024/1861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082526800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -89,6 +99,8 @@ Eğitim ve Araştırma Hastanesinden dönüşünde kalmış olduğu çoklu odala
 
 ## Danıştay 10. D. 2020/155 E., 2024/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081547400)
+
 Bu itibarla; 15/01/2004 tarihinde gerçekleştirilen sol katarakt ameliyatının sonuçlarının ve olası komplikasyonlarının anlatıldığına ve davacının bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamın alınıp alınmadığı hususunun araştırılması suretiyle davacının manevi tazminat istemi hakkında karar verilmesi gerekirken, bu durum araştırılmadan eksik inceleme ile manevi tazminat isteminin reddi yönünde verilen İdare Mahkemesi kararında hukuka uyarlık görülmemiştir.
 
 …
@@ -96,6 +108,8 @@ Bu itibarla; 15/01/2004 tarihinde gerçekleştirilen sol katarakt ameliyatının
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2023/4426 E., 2024/1840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081060700)
 
 Davacı tarafından, davalı idarelerin hizmet kusuru nedeniyle sol gözünde görme kaybı oluştuğu ileri sürülerek, uğranıldığı iddia edilen zararların tazmini istemiyle ... Mahkemesinde açılan davada verilen görevsizlik kararının kesinleşmesi üzerine bakılmakta olan dava açılmıştır.
 
@@ -110,6 +124,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin... tarih ve E:...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/3055 E., 2024/1768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108279800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; olayla ilgili olarak bilirkişiliğine başvurulunan Adli Tıp Kurumu 2.
 
 …
@@ -121,6 +137,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, Adli Tıp Kurumunun tanzim
 Bu haliyle hükme esas alınabilecek nitelikte olmayan Adli Tıp raporuna dayanılarak eksik inceleme ile davanın reddine karar verildiği anlaşıldığından …
 
 ## Danıştay 10. D. 2020/6612 E., 2024/1768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082503700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -139,6 +157,8 @@ yersiz ıkınması nedeniyle doğumun erken gerçekleşebileceği, kişiyi ebele
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 12. D. 2022/4684 E., 2024/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103586300)
 
 DAVALI İDARENİN SAVUNMASI :
 Yönetmeliğin "Amaç" başlıklı 1. maddesinde yer alan "disiplin durumu" ibaresi, ''Personele yapılacak ek ödeme dağıtımı” başlıklı 6. maddesinin üçüncü fıkrasının (a) bendinin 2 numaralı alt bendinde yer alan "Bu ödeme disiplin cezası alanlardan; uyarma ve kınama cezası alanlara bir ek ödeme dönemi, aylıktan kesme cezası alanlara iki ek ödeme dönemi, kademe ilerlemesi cezası alanlara üç ek ödeme dönemi süresince yapılmaz." şeklindeki cümle ile ''Ek ödeme” başlıklı 14. maddesinin beşinci fıkrasının (b) bendinde yer alan "Bu ödeme disiplin cezası alanlardan; uyarma ve kınama cezası alanlara bir ek ödeme dönemi, aylıktan kesme cezası alanlara iki ek ödeme dönemi, kademe ilerlemesi cezası alanlara üç ek ödeme dönemi süresince yapılmaz." düzenlemesi yönünden; mülga ek ödeme Yönetmeliklerindeki, disiplin cezası alan personele verilen cezanın nitelik ve ağırlığına göre belirli bir süre ek ödeme yapılmayacağına ilişkin düzenlemelerin yargı kararıyla iptali üzerine, Anayasa’nın 2. ve 138. maddeleri ile 2577 sayılı İdari Yargılama Usulü Kanunu’nun 28. maddeleri gözetilerek, konunun kanuni düzenlemeye kavuşturulması gerektiğinden, 16/06/2022 tarih ve 7411 sayılı Kanun ile 209 sayılı Sağlık
@@ -160,6 +180,8 @@ Yönetmeliğin ''Temel esaslar’’ başlıklı 5. maddesinin sekizinci fıkras
 arasında değişen katsayılar ile çarpılarak uygulanır. Bu hedefler belirleninceye kadar" ibaresinin, beşinci fıkrasının (b) bendinde yer alan "Bu ödeme disiplin cezası alanlardan; uyarma ve kınama cezası alanlara bir ek ödeme dönemi, aylıktan kesme cezası alanlara iki ek ödeme dönemi, kademe ilerlemesi cezası alanlara üç ek ödeme dönemi süresince yapılmaz." cümlesinin, EK-3A sayılı Taban Ödeme Katsayıları Tablosu'nun, EK-2 sayılı Hizmet Alanı - Kadro Unvan Katsayıları Listesi'nde "Ana dal ve Yan dal Uzman Tabip ve TUTG Uzman Olanlar" başlığı altında yer alan "Halk Sağlığı (2,3); Tıbbi Biyokimya (2,3); Tıbbi Mikrobiyoloji (2,3); Tıbbi Histoloji ve Embriyoloji (2,3)'' hizmet alanı- kadro unvan katsayılarının, EK-3A sayılı Taban Ödeme Katsayıları Tablosu'nun Hizmet Sınıfı (Tabip) kısmının 2 nolu sırasında düzenlenen "Profesör, Doçent, Doktor Öğretim Üyesi, Uzman Tabip (Ana dal - Yan dal) (Gelire Katkısı Olmayan-Temel Tıp)- 1,50” ve 7. sırasındaki "Asistan / Araştırma Görevlisi (Gelire Katkısı Olmayan-Temel Tıp, Diğer)- 0,80" ve Hizmet Sınıfı (Tabip Dışı) kısmının 1 nolu sırasında düzenlenen "Profesör, Doçent, Doktor Öğretim Üyesi (Gelire Katkısı Olmayan)- 0,32" ibarelerinin İPTALİNE …
 
 ## Danıştay 12. D. 2022/4904 E., 2024/1557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103586400)
 
 Yönetmeliğin ''Personele yapılacak ek ödeme dağıtımı'' başlıklı 6. maddesinin üçüncü fıkrasının (a) bendinin (2) nolu alt bendinde yer alan ''Bu ödeme disiplin cezası alanlardan; uyarma ve kınama cezası alanlara bir ek ödeme dönemi, aylıktan kesme cezası alanlara iki ek ödeme dönemi, kademe ilerlemesi cezası alanlara üç ek ödeme dönemi süresince yapılmaz.'' ibaresi yönünden; madde kapsamında taban ödemenin tanımı ve hesaplama yöntemine yer verilirken, disiplin cezası alan sağlık çalışanları yönünden de, bu ek ödemeden yararlanama yaptırımının öngörüldüğü, böylece hukuka aykırı olduğu tespit edilen fiili yönünden aynı amaçla başka bir yaptırımın daha uygulandığının görüldüğü, dolayısıyla düzenlemenin, aynı fiilden dolayı birden fazla cezalandırma kuralına aykırılık oluşturduğu, oysa Anayasa’nın 128. maddesi gereğince, kamu görevlilerinin hangi eylemleri nedeniyle hangi disiplin cezası yaptırımı ile karşılaşacaklarının, kanunda gösterilmesinin gerektiği, 657 sayılı Devlet Memurları Kanunu’nun 125. maddesinde ek ödemeden yararlanmama şeklinde bir yaptırımın öngörülmediği, anılan maddede ücretten kesinti yapılacak haller aylıktan kesme cezası başlığı altında düzenlenmiş olup, bu
 maddede ek ödemenin ayrıca tanımlanmadığı, aynı şekilde 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanun’da disiplin durumu ibaresine yer verilmekle birlikte, hangi eylem nedeniyle hangi süreyle ek ödemeden yararlanılamayacağının açıkça gösterilmediği, sonuçta; düzenlemenin kanuni dayanağının bulunmadığı;

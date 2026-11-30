@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/5773 E., 2024/4023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119710600)
+
 İlk Derece Mahkemesi kararının özeti:...
 
 …
@@ -38,6 +40,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2024/518 E., 2024/3966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186998900)
+
 Dava; 10/02/2021 tarihinde Diyarbakır Kadın Doğum ve Çocuk Hastalıkları Hastanesi'nde gerçekleştirilen sezaryen ameliyatı sırasında davacılardan ...'ın tüplerinin bağlanması gerekirken bağlanmaması nedeniyle istenmeyen bir gebelik gerçekleştiği ileri sürülerek şimdilik 20.000,00 TL maddi, 80.000,00 TL manevi olmak üzere toplam 100.000,00 TL tazminatın idareye başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
 
 …
@@ -45,6 +49,8 @@ Dava; 10/02/2021 tarihinde Diyarbakır Kadın Doğum ve Çocuk Hastalıkları Ha
 Anayasa Mahkemesinin 26/07/2023 tarih ve E:2023/36, K:2023/142 sayılı kararıyla 2577 sayılı İdari Yargılama Usulü Kanunu'nun 18/6/2014 tarihli ve 6545 sayılı Kanun’un 20. maddesiyle değiştirilen 46. maddesinin birinci fıkrasının (b) bendinde yer alan “Konusu yüz bin Türk lirasını aşan...” ibaresinin iptaline karar verilmiş …
 
 ## Danıştay 10. D. 2023/6681 E., 2024/3890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119921800)
 
 İSTEMİN_KONUSU : Davacı tarafından, oğlu ...'in 22/05/2009 tarihinde Celal Bayar Üniversitesi Tıp Fakültesi Çocuk Cerrahi Servisinde yapılan ameliyat ile boynundaki kitlenin alındığı, ancak ameliyat sonrası ağzında kaymalar olmaya başladığı, defalarca hastaneye götürülmesine rağmen hiçbir sonuç alınamadığı, bu durumun ameliyat sonrasında geliştiği ancak doktorların o esnada 1 yaşında olan çocuğun 5 yaşına geldiğinde düzeleceğini söyleyerek hiçbir müdahalede bulunmadığı iddia edilerek 70.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda, davanın kısmen kabulü ile kısmen reddi yolunda verilen ilk kararın Danıştay Onuncu Dairesinin 23/12/2020 tarih ve E:2019/6540, K:2020/6842 sayılı kararı ile davanın re'sen ilgililere ihbar edilmesi gerektiği gerekçesiyle bozulması üzerine …
 
@@ -62,6 +68,8 @@ sayılı kararın temyizen incelenerek bozulması istenilmektedir.
 
 ## Danıştay 10. D. 2021/1534 E., 2024/3763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115372200)
+
 Olayla ilgili bilirkişiliğine başvurulan ... Üniversitesi Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Adli Tıp Anabilim Dalı Başkanlığının ... tarih ve ... karar numaralı raporunda; "...adı geçenin yapılan fıtık ameliyatı neticesinde gelişen komplikasyona bağlı olarak organ kaybına uğramış olduğu, organ kaybına uğraması sürecinde hastanın herhangi bir kusurunun bulunmadığı, ... Devlet Hastanesinde görev yapan ve davacıya tıbbi operasyonları gerçekleştiren Genel Cerrah Dr....'ın ortaya çıkan komplikasyonun yönetiminde ve uygun müdahalenin yapılmasında kusurlu olduğu, bununla birlikte zamanında gerekli müdahale yapılsa da organın kurtulmasının garanti olamayacağı da göz önüne alındığında, bunun hafif kusur niteliğinde olduğu, tanı ve tedavi aşamasında tıbbi gereklilikler içinde davrandığı belirlenen Üroloji Doktoru Uzm. Dr. ...'a atfı kabil kusurun bulunmadığı, Acil Polikliniğinde hastayı değerlendiren Acil Hekimi Dr. ...'ın genel cerrahi konsültasyonu istemiş olduğundan dolayı kusurunun bulunmadığı, diğer hastane çalışanlarına atfı kabil kusur gözlenmediği" tespitlerine yer verilmiştir.
 
 …
@@ -70,15 +78,19 @@ Olayla ilgili bilirkişiliğine başvurulan ... Üniversitesi Tıp Fakültesi Da
 
 ## Danıştay 10. D. 2021/1219 E., 2024/3762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117782600)
+
 Olayda idarenin hizmet kusurunun bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulunca düzenlenen ... tarih ve ... karar numaralı raporda;
-"Anne Elif Bulut’un Bağcılar Eğitim ve Araştırma Hastanesine 37 haftalık sancılı gebelik nedeniyle başvurduğu 19/10/2016 tarihinde yapılan muayenesinde; servikste 4 cm dilatasyon, %50 efasman, posh+, fetal kalp atımı+, baş geliş tespit edildiği ve doğum öncesi yapılan USG’de bebeğin ağırlığının 3910 gr ölçüldüğü, miadında doğumlarda doğum eylemi esnasında ve makrosomik bebekte yapılan obstetrik USG tetkikinde bebeğin ağırlığı hususunda yanılma payının yüksek olduğunun tıbben bilindiği ve bebeğin 4400 gr ağırlığında doğduğu birlikte dikkate alındığında; söz konusu bulguların vajinal yoldan doğum yaptırılma sınırları içinde değerlendirildiği, sezaryen endikasyonunun bulunmadığı, gebenin ifadesinde ve Bağcılar Eğitim ve Araştırma Hastanesinde hakkında düzenlenen doğum epikrizinde; gebelik takipleri sırasında gestasyonel DM tanısı için kan ve şeker yükleme testi önerildiği, ancak kişinin kabul etmediği, 19/10/2016 tarihinde kan glukoz düzeyinin 98 ölçüldüğü, kişi hakkında düzenlenmiş tıbbi belgelerde kişide diabetes mellitus hastalığı olduğuna dair herhangi bir tıbbi kayıt bulunmadığı, dolayısıyla mevcut tıbbi bulgularla kişiye normal doğum yaptırılmasının doğru bir yaklaşım olduğu,
-vajinal doğum sırasında omuz distosisi geliştiği, Mc Roberts Manevrası, Woodun Vida Manevrası ve Rubin Manevrası uygulanarak doğumun gerçekleştirildiği, doğum sonrası küçükte sol kolda brakial pleksus paralizisi tespit edildiği, bu nedenle fizik tedaviye yönlendirildiği birlikte değerlendirildiğinde; omuz distosisi nedeniyle yapılan manevraların tıbben uygun olduğu, doğumdan sonra küçükte saptanan brakial pleksus lezyonunun normal doğum eylemi sırasında tüm özenin gösterildiği durumlarda dahi bebeğin vaginal yoldan çıkartılması sırasındaki manevralara bağlı olarak görülebildiği, doğum eyleminin komplikasyonu olarak nitelendirildiği ve komplikasyon yönetiminin tıbben uygun olduğu, tüm bu nedenlerle kişinin Bağcılar Eğitim ve Araştırma Hastanesinde doğumunda görev alan hekimlerin uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, sağlık hizmetininin yürütülmesinde idarenin organizasyon hatası tespit edilmediği " yönünde görüş bildirilmiştir.
+"Anne ...’un Bağcılar Eğitim ve Araştırma Hastanesine 37 haftalık sancılı gebelik nedeniyle başvurduğu 19/10/2016 tarihinde yapılan muayenesinde; servikste 4 cm dilatasyon, %50 efasman, posh+, fetal kalp atımı+, baş geliş tespit edildiği ve doğum öncesi yapılan USG’de bebeğin ağırlığının 3910 gr ölçüldüğü, miadında doğumlarda doğum eylemi esnasında ve makrosomik bebekte yapılan obstetrik USG tetkikinde bebeğin ağırlığı hususunda yanılma payının yüksek olduğunun tıbben bilindiği ve bebeğin 4400 gr ağırlığında doğduğu birlikte dikkate alındığında; söz konusu bulguların vajinal yoldan doğum yaptırılma sınırları içinde değerlendirildiği, sezaryen endikasyonunun bulunmadığı, gebenin ifadesinde ve Bağcılar Eğitim ve Araştırma Hastanesinde hakkında düzenlenen doğum epikrizinde; gebelik takipleri sırasında gestasyonel DM tanısı için kan ve şeker yükleme testi önerildiği, ancak kişinin kabul etmediği, 19/10/2016 tarihinde kan glukoz düzeyinin 98 ölçüldüğü, kişi hakkında düzenlenmiş tıbbi belgelerde kişide diabetes mellitus hastalığı olduğuna dair herhangi bir tıbbi kayıt bulunmadığı, dolayısıyla mevcut tıbbi bulgularla kişiye normal doğum yaptırılmasının doğru bir yaklaşım olduğu, vajinal
+doğum sırasında omuz distosisi geliştiği, Mc Roberts Manevrası, Woodun Vida Manevrası ve Rubin Manevrası uygulanarak doğumun gerçekleştirildiği, doğum sonrası küçükte sol kolda brakial pleksus paralizisi tespit edildiği, bu nedenle fizik tedaviye yönlendirildiği birlikte değerlendirildiğinde; omuz distosisi nedeniyle yapılan manevraların tıbben uygun olduğu, doğumdan sonra küçükte saptanan brakial pleksus lezyonunun normal doğum eylemi sırasında tüm özenin gösterildiği durumlarda dahi bebeğin vaginal yoldan çıkartılması sırasındaki manevralara bağlı olarak görülebildiği, doğum eyleminin komplikasyonu olarak nitelendirildiği ve komplikasyon yönetiminin tıbben uygun olduğu, tüm bu nedenlerle kişinin Bağcılar Eğitim ve Araştırma Hastanesinde doğumunda görev alan hekimlerin uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, sağlık hizmetininin yürütülmesinde idarenin organizasyon hatası tespit edilmediği " yönünde görüş bildirilmiştir.
 
 …
 
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat istemlerinin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2021/1252 E., 2024/3561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116088500)
 
 Olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulu tarafından düzenlenen ... tarih ve ... karar numaralı raporda; "..Piriformis sendromunda; fizik tedavi ve enjeksiyon uygulaması ile geçmeyen şikayetleri olan hastalara endoskopik cerrahi tedavinin hastanın onamı alınarak uygulanabilecek yeni bir yöntem olduğu, kişiye Dokuz Eylül Üniversitesi Hastanesinde 17/02/2015 tarihinde yapılan operasyon öncesi fizik tedavi ya da enjeksiyon uygulaması yapıldığına dair tıbbi kayıt bulunmadığı, bu nedenle kişiye fizik tedavi ve enjeksiyon uygulanmadan cerrahi uygulanmış olmasının tıbbi bir eksiklik olduğu, operasyonda gelişen siyatik sinir hasarının bir komplikasyon olduğu, gelişen komplikasyona yönelik durumun hemen fark edilerek 18/02/2015 tarihinde hastaya tekrar operasyon yapılmasının endikasyonu bulunduğu ve tekniğin uygun olduğu, postoperatif dönemde kişinin fizik tedaviye yönlendirilmesinin uygun olduğu, dolayısıyla komplikasyon yönetiminin uygun olarak yapılmış olduğu, sağlık hizmetinin yürütülmesinde idarenin organizasyon hatası tespit edilmediği .." yönünde görüş bildirildiği, …
 
@@ -89,6 +101,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 …
 
 ## Danıştay 10. D. 2024/361 E., 2024/3558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115978500)
 
 Davacılar tarafından, babaları ...'nin ölümünün davalı idarenin hizmet kusurundan kaynaklandığı iddiasıyla bakılmakta olan davanın açıldığı, …
 
@@ -103,6 +117,8 @@ Dr. ... tarafından muayene edildiği, TİT, Hemogram, Direkt Üriner Sistem Gra
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6594 E., 2024/3495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116787800)
 
 Davacı tarafından birinci fıkrada yer alan hasta iletişim birimlerinin isimleri dışında bu birimlerin nasıl oluşturulacağı nasıl çalışacağı yönünde hiç bir düzenlemeye yer verilmediği belirtilerek düzenlemenin eksik olduğu iddia edilmiş ise de, Yönetmelikte kurulması öngörülen iletişim birimlerine ilişkin uygulamaların alt düzenlemelerde gösterilmesinde hukuka aykırılık görülmemiştir.
 
@@ -123,6 +139,8 @@ Dava konusu Hasta Hakları Yönetmeliği'nin 42/B maddesinin 4. fıkrası yönü
 
 ## Danıştay 10. D. 2020/845 E., 2024/3459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114541400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -138,6 +156,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2020/3167 E., 2024/3452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116807000)
+
 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanunun 1. maddesinde, "Bu Kanunun amacı, terör eylemleri veya terörle mücadele kapsamında yürütülen faaliyetler nedeniyle maddî zarara uğrayan kişilerin, bu zararlarının karşılanmasına ilişkin esas ve usulleri belirlemektir." hükmüne; 2. maddesinde, "Bu Kanun, 3713 sayılı Kanunun 1 inci, 3 üncü, 4 üncü maddeleri kapsamına giren eylemler veya terörle mücadele kapsamında yürütülen faaliyetler nedeniyle zarar gören gerçek kişiler ile özel hukuk tüzel kişilerinin maddî zararlarının sulhen karşılanması hakkındaki esas ve usullere ilişkin hükümleri kapsar." hükmüne;
 "Karşılanacak zararlar" başlıklı 7.maddesinde, "Bu Kanun hükümlerine göre sulh yoluyla karşılanabilecek zararlar şunlardır:a) Hayvanlara, ağaçlara, ürünlere ve diğer taşınır ve taşınmazlara verilen her türlü zararlar. b) Yaralanma, engelli hâle gelme ve ölüm hâllerinde uğranılan zararlar ile tedavi ve cenaze giderleri." hükmüne, 8. maddesinde, "7 nci maddede belirtilen zararlar, zarar görenin beyanı, adlî, idarî ve askerî mercilerdeki bilgi ve belgeler göz önünde tutularak olayın oluş şekli ve zarar görenin aldığı tedbirlere göre, zarar görenin varsa kusur veya ihmalinin de gözönünde bulundurulması suretiyle, hakkaniyete ve günün ekonomik koşullarına uygun biçimde komisyon tarafından doğrudan doğruya veya bilirkişi aracılığı ile belirlenir." hükmüne yer verilmiş, "Yaralanma, sakatlanma ve ölüm hâllerinde yapılacak ödemeler" başlıklı 9. maddesinde ise, nakdi ödemenin şekli, tutarı, yaralanma ve sakatlık derecelerinin tespitine ilişkin esas ve usullerin yönetmelikle belirleneceği kurala bağlanmıştır.
 
@@ -149,6 +169,8 @@ Komisyon tarafından görevlendirilen kamu görevlileri öncelikli olarak komisy
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının davacıların manevi tazminat istemine yönelik kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2020/717 E., 2024/3445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114467400)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; davacılar murisinin davalı Dicle Üniversitesi Tıp Fakültesi Hastanesinde gerçekleştirilen tedavisi sonrası vefatı olayında Adli Tıp Kurumu 8.
 
@@ -170,6 +192,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2020/1269 E., 2024/3444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114467200)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen... tarih ve E:..., K:...sayılı kararla; kişide düşme sonrası oluşan tibia ve fibula kırığına yönelik yapılan ameliyatın endikasyonun uygun olduğu, ameliyat tekniğinin de tıp bilimince genel kabul görmüş yöntemler arasında yer aldığı, ortaya çıkan klinik tablonun bu tür operasyonlar sonrası her türlü özene rağmen oluşabilecek herhangi bir tıbbi kusur ya da ihmalden kaynaklanmayan "komplikasyon" olarak nitelendirildiği dolayısıyla yapılan eylemlerin tıp biliminin genel kabul görmüş ilke ve kurallara uygun olduğu, söz konusu sağlık hizmetini sağlık personeli aracılığı ile yürüten idareye atfı kabil kusur bulunmadığı, olayda kusursuz sorumluluk ilkelerinin uygulanmasını gerektiren bir durumun da tespit edilmemesi nedeniyle davacıların maddi ve manevi tazminat talebinin reddi gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -189,6 +213,8 @@ Davanın reddine ilişkin ...İdare Mahkemesi kararına yönelik olarak yapılan
 
 ## Danıştay 10. D. 2023/5843 E., 2024/3121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112560000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -202,6 +228,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 …
 
 ## Danıştay 10. D. 2023/6094 E., 2024/3110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112370900)
 
 Adı geçen hastanede kan, akciğer grafisi, batın grafisi, batın USG tetkikleri yapılmış, dahiliye ve genel cerrahi bölümlerinden konsültasyon istenilmiş, genel cerrahi asistanı tarafından saat 00.50 sıralarında muayene edilmiş, ilgili doktor tarafından, muayene ve tetkik sonuçlarına göre acil cerrahi girişim düşünülmemiş, hastanın dahiliye bölümü tarafından değerlendirilmesi önerilmiştir. Dahiliye asistanı tarafından, kan tetkikleri değerlendirilerek "akut pankreatit ve akut böbrek yetmezliği" ön tanısı dahiliye gözlem odasında takibine karar verilmiş, ilaç tedavisi düzenlenmiştir. Saat 02.00 sıralarında dahiliye gözlem odasına alınan hastanın 2 saatte bir nabız, tansiyon takipleri yapılmış, saat 12.00'den itibaren tansiyon değerlerinde düşme görülmüş, saat 14.43 sıralarında hastanın akut batın tablosunda olduğu belirtilerek genel cerrahi bölümünden konsültasyon istenmiştir. Saat 16.10 sıralarında hasta arrest olmuş, yapılan resüsitasyona yanıt alınamamış, saat 16.40'ta hayatını kaybetmiştir. Genel cerrahi uzmanının saat 16.48'de kayıt altına alınan konsültasyon cevabında, dahiliye gözlem odasına gidildiğinde hastanın hayatını kaybettiğinin öğrenildiği belirtilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195199100)
+
 Davalı ... cevap dilekçesinde özetle; müvekkilinin davacının ortağı ve yetkilisi olduğu ...A.Ş'nin uzun yıllardan beri gizli ortağı olduğunu, bunun 20.01.2012 tarihli protokol ve taahhütname başlıklı belge içeriğinden de anlaşıldığını, müvekkilinin gizli ortaklıktan ayrılma karşılığında dava konusu senedin verildiğini, davacının iddialarının gerçeği yansıtmadığını bildirerek, davanın reddini istemiştir.
 
 …
@@ -39,6 +41,8 @@ dinlenmesinin de sonuca etkili olmayacağı, Mahkeme kararının yeterli gerekç
 
 ## İstanbul BAM 44. HD 2026/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195744200)
+
 Davacı vekili dava dilekçesinde özetle; davalının İstanbul Anadolu 16. İcra Müdürlüğü'nün ... esas sayılı kambiyo takibine konu 20/01/2015 vade tarihli, 15/11/2014 (tahrifatlı) tanzim tarihli, 45.000 TL bedelli senedin haksız ve hukuka aykırı bir şekilde tüm fer'ileri ile birlikte ödenmesini talep ettiğini, müvekkilinin davalı ...'a herhangi bir borcu bulunmadığını, bu hususta tarafların arabuluculuğa başvurulmuş olup anlaşma sağlanamadığını belirterek, takibin iptaline, müvekkilinin takip konusu yapılan 15/11/2014 tanzim(tahrifatlı), 10/01/2015 vade tarihli ve 45.000,00 TL bedelli bonodan dolayı davalıya borçlu olmadığının tespitine, müvekkilinin henüz takibe konu edilmeyen bila tarihli 50.000 TL değerindeki bonodan dolayı davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı tarafın davaya cevap vermediği tespit edilmiştir.
@@ -51,6 +55,8 @@ Böylece zamanaşımına uğramış bononun aralarında temel ilişki bulunmayan
 Dava konusu olup takibe konu edilmediği ve bila tarihli olduğu ileri sürülen bono yönünden ise davacının keşideci, davalının hamil olduğunu gösterir ispata elverişli delil bulunmadığından işbu bonoya yönelik istemin reddine karar verilmesi gerektiği anlaşılmıştır. Tüm bu nedenlerle istinaf edenin sıfatı ile HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince kısmen kabulüne, mahkeme kararının kaldırılmasına, '' Davanın kısmen kabulüne, İstanbul Anadolu 16. İcra Müdürlüğünün ... esas numaralı takip dosyasına dayanak 15/11/2014 düzenlenme tarihli, 10/01/2015 ödeme tarihli, 45.000-TL bedelli senet nedeni ile davacının davalıya borçlu olmadığının tespitine, takibe konu edilmediği ve bila tarihli olduğu iddia edilen bono yönünden istemin reddine'' karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 20. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201463600)
 
 Davalı vekili cevap dilekçesinde özetle; davacı-borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, (2022/3878 - Manisa 1. İcra Dairesi - İcra Dosyası) öncelikle dava dilekçesinde belirtilen iddialarının tümünün geçersiz olduğunu, kambiyo senetleri illetten mücerret senetler olduğunu asıl borç ilişkisinden bağımsız bir borcu ifade ettiğini, davaya konu somut olayda imzaların Borçlu-Davacıya ait olduğunu, gerçek bir kambiyo borç ilişkisini içerdiğini, dava dilekçesinde bahsedilen İzmir 17.
 
@@ -86,6 +92,8 @@ Takibe konu yapılan senet metninden bu durum anlaşılamadığı gibi, davacıl
 
 ## İstanbul BAM 16. HD 2026/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193698500)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin, İstanbul ili ... ilçesi, ... mah. .... ada .. parsel numaralı taşınmazın 1/2'sinin maliki olan muris... mirasçıları ile inşaat yapmak amacıyla irtibata geçtiğini, davacı ile dava dışı diğer mirasçı mirasın paylaşımı konusunda anlaşmaya vararak, proje içindeki taşınmazın diğer mirasçıya düştüğünü, parası müvekkili tarafından ödenerek davacının projeye dahil edildiğini, müvekkilinin davacıya ödediği 200.000,00 TL için 20/06/2019 vadeli 200.000-TL bedelli senedin davacı tarafından müvekkiline teslim edildiğini, bu senede ilişkin yapılan 100.000-TL ödemenin davalıdan tahsil edilerek, bu senede ilişkin bu bedel düşülerek icra takibine konu edildiğini, müvekkilinin 850.000-TL'yi davacıya verdiğini, bunun üzerinde davacı tarafından 31/07/2020 vadeli 850.000 bedelli senedin müvekkiline teslim edildiğini, bu senede ilişkin hiçbir ödemenin yapılmadığını, davacının elden ödeme yaptığı iddialarının asılsız olduğunu belirterek, davanın reddi ile takip alacağının %40 ından aşağı olmamak üzere icra inkar tazminatının davacıdan alınarak müvekkiline verilmesini talep etmiştir.
 
 …
@@ -119,6 +127,8 @@ Davacıların İlk Derece Mahkemesi kararına ilişkin istinaf başvurularının
 
 ## İstanbul BAM 44. HD 2026/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192717900)
+
 Davacı vekili dava dilekçesinde özetle; İstanbul 1.İcra Müdürlüğünün ...
 
 …
@@ -143,6 +153,8 @@ Zira bir kambiyo senedine bağlı her çeşit iddiaya karşı ileri sürülen ve
 
 ## İstanbul BAM 16. HD 2026/12 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188672900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilleri aleyhine İstanbul Anadolu 6.İcra Müdürlüğü'nün ... Esas ve İstanbul Anadolu 18.İcra Müdürlüğü'nün ... Esas sayılı dosyaları ile takibe geçildiğini, müvekkillerinin takip alacaklısı görünenene hiç bir borcu bulunmadığını, takibe dayanak senetlerin teminat olarak verildiğini, açıkça üçüncü şahıslara ciro edilemez kaydı içermekte olduğunu, teminat senedi bir kambiyo senedi olmadığından teminat senedi ile kambiyo senetlerine mahsus takip yoluna başvurulamayacağını, senetlerin mücerretlik taşımadığını, müvekkili şirket ile dava dışı ....Tic.Ltd Şti ve ...Tic.Ltd.
 
 …
@@ -161,6 +173,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/11 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188608700)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine İstanbul 36. İcra Müdürlüğü’nün ...
 
@@ -182,11 +196,15 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 
 ## İstanbul BAM 37. HD 2025/2285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167022000)
+
 K A R A R İstanbul 33. Asliye Hukuk Mahkemesince, "...Dava, menfi tespit talebine yöneliktir. Kambiyo senetleri ve çek TTK'da düzenlendiğinden, çeke dayalı olarak açılan davalar TTK 4. Madde gereğince mutlak ticari dava olduğundan, zamanaşımına uğramış dahi olsa çekten dolayı açılacak menfi tespit davalarının Asliye Ticaret Mahkemesi'nde görülmesi gerektiği..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 20. Asliye Ticaret Mahkemesi ise, "... her ne kadar Asliye Hukuk Mahkemesince davanın ticari dava olduğu belirtilerek görevsizlik kararı verilmişse de; davanın ilamsız icra yoluyla davacı aleyhine ... Bankası A.Ş.'nin 31.12.2015 tarih ...
 Seri numaralı 32.000,00 TL bedelli çekten kaynaklı icra takibine dayalı olarak menfi tespit istemine ilişkin olduğu, icra takibinin ilamsız icra takibi olduğu, davacının ve davalının tacir olduğuna dair dosya kapsamında evrak bulunmadığı, çekin keşide edildiği tarih itibariyle zamanaşımı süresinin dolmuş olduğu ve delil başlangıcı niteliğinde olan senedin kambiyo senedi vasfını kaybetmiş bulunduğu, bu durumda davanın mutlak ticari dava sayılamayacağı, somut olayda 6102 sayılı TTK hükümlerinin uygulanamayacağı ve uyuşmazlığın çözümünde Asliye Ticaret Mahkemelerinin görevli olmadığı..." gerekçesiyle görevsizlik yönünde karar vermiştir. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. Somut olayda, davalının dayandığı çek zamanaşımına uğramış ise de gerek çek üzerinde "tacir çeki" olduğunun yazıyor olması ile çekin düzenleme tarihi olarak gözüken tarihte davacının ticaretle iştigal ettiğine dair beyanı ve gerekse GİB ve SGK kayıt sorgulamasına göre davalının vergi kaydına göre kumaş toptan ticareti ile iştigal etmesi ile tekstil ürün alım satımına dair bir iş yeri kaydının olması ve diğer bir ticari iştigaline dair de "...Tekstil İthalat İhracat Ticaret-..." şeklinde ticari ad ve ünvanının bulunmasından anlaşıldığı üzere tacir konumunda olduğu nazara alındığında nisbi nitelikteki ticari davaya bakmak görevi asliye ticaret mahkemesine ait bulunmaktadır.
 
 ## İstanbul BAM 12. HD 2025/2037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186641000)
 
 İLK DERECE MAHKEME KARARI : Mahkemece, davaya konu senette teminat senedi olduğuna dair bir kayıt bulunmadığı, nakden kaydı içeren bononun yasal unsurlarının bulunduğu, eldeki menfi tespit davasında ispat yükünün davacı borçluda olduğu, senedin sebepten mücerret olduğu, davacının teklif ettiği yeminin davalı tarafından eda edildiği, yemin metninde senedin teminat olarak verilmediğinin saptandığı, davacının iddiasını yazılı delille ispatlayamadığı ve miktar itibariyle tanıkla ispatın mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -195,6 +213,8 @@ Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/1982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182113800)
 
 Davacı vekili dava dilekçesinde özetle;
 Müvekkilinin uzun yıllardır Fransa da ikamet ettiğini, davalının da müvekkilinin öz kardeşi olduğunu, yıllardır Fransa’da ikamet ettiğini, davalının 11 yılı aşkın süredir müvekkiline husumet beslediğini, kendisini sürekli ölümle tehdit ettiği gibi davalı tarafın, müvekkilini maddi ve manevi olarak zarara uğrattığını, davalı ... tarafından, müvekkili tarafından düzenlendiği iddia edilen, 13/02/2014 düzenleme tarihli, 13/02/2015 ödeme tarihli 200.000,00 TL‘lik bono ile ilgili, Kandıra İcra Müdürlüğü’nün 2018/47 E sayılı icra dosyası ile kambiyo senetlerine özgü haciz yoluyla müvekkili hakkında icra takibi başlatıldığını, takibe konu senedin, müvekkili tarafından verilmediğini, senedin ve senetteki imzanın sahte olduğunu, müvekkilinin davalıya herhangi bir borcunun bulunmadığı ile ilgili Kandıra İcra Hukuk Mahkemesi 2018/9 E sayılı dosya ile dava açıldığını ve Kandıra Cumhuriyet Başsavcılığı’na 2021/21 Soruşturma sayılı dosya ile de müvekkili adına suç duyurusunda bulunulduğunu, Kandıra İcra Müdürlüğü’nün 2018/ 47 E sayılı icra dosyası ile davalı ... tarafından icra takibine konu edilen 200.000,00 TL’lik bonodan dolayı senetteki imzanın müvekkili ...’a ait olmaması, imza müvekkiline

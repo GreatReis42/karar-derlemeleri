@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6920 E., 2021/5893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777644800)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce; Adli Tıp Kurumundan alınan rapor ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; davacıya yönelik teşhis ve tedavilerde hizmet kusuru bulunduğuna yönelik bir saptama bulunmadığından, manevi tazminat koşullarının gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2019/6768 E., 2021/5806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743281600)
+
 Dosyanın incelenmesinden, davacılar yakınının gerçekleştirilen ameliyattan önce aydınlatıldığına yönelik onam formunun hasta dosyası içerisinde bulunmadığı görülmekle birlikte; tüm dosya kapsamı ve taraf beyanlarından, gerekli aydınlatma ve bilgilendirme yapılarak ameliyat kararının alındığı ve davacıların da aksi bir duruma yönelik herhangi bir iddia ve itirazlarının olmadığı anlaşılmaktadır.
 
 …
@@ -45,6 +49,8 @@ Dosyanın incelenmesinden, davacılar yakınının gerçekleştirilen ameliyatta
 Açıklanan nedenlerle, davacıların temyiz istemlerinin kabulü ile davanın reddine yönelik İdare Mahkemesi kararının bozulması gerektiği oyuyla Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2019/6654 E., 2021/5729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797108500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 3. İhtisas Kurulu tarafından düzenlenen raporda, jinekolojik operasyon sırasında yakın anatomik komşuluk nedeniyle gelişen mesane hasarının komplikasyon niteliğinde olduğu, komplikasyon yönetiminin tıp kurallarına uygun gerçekleştirildiği yönünde görüş bildirildiğinden, zarara sebebiyet verdiği iddia edilen eylem ile zarar arasında illiyet bağı bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -60,10 +66,14 @@ c)Reddedilen maddi tazminat miktarı üzerinden davalı idare lehine nispi vekal
 
 ## Danıştay 10. D. 2019/6824 E., 2021/5492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778288100)
+
 Öte yandan uyuşmazlıkta, davacılardan …'un sol bacak ağrısı ve bel ağrısı şikayetiyle başvurduğu Van Bölge Eğitim ve Araştırma Hastanesi'nde çekilen lomber MR ile nüks bel fıtığı tanısı konulması akabinde yapılan ameliyat sonrasında hastanede devam eden tedavisi esnasında tedavinin 6. günde sol kalçaya uygulanan intramüsküler enjeksiyon sonucu sol düşük ayak gelişmesi ve çekilen EMG ile sol siyatik sinir hasarının oluştuğunun tespit edilmesi ile sonuçlanan olayda, enjeksiyonun yetkili sağlık görevlisi tarafından yapıldığı ve oluşan hasarın komplikasyon olduğu konusunda duraksama olmadığından maddi tazminat şartları oluşmamakla birlikte, ameliyat için alınan onamda yapılacak cerrahi işlemlere rıza göstermiş olsa da, bu durumun ameliyat esnasında ve ameliyata bağlı işlemler için geçerli olduğu, ameliyattan altı gün sonra ağrıların geçmesi için yapılan enjeksiyon için yeni bir onam alınması gerektiği, bu işlemin ameliyatın devamı olarak değerlendirilemeyeceği, bu itibarla davacının bu işleme rıza gösterdiğinde dair yazılı ve imzalı aydınlatılmış onamın alınıp alınmadığı hususunun araştırılarak onamın alınmamış olması durumunda olay nedeniyle duyulan elem ve ızdırabı kısmen de olsa
 hafifletmek, manevi tatmin sağlamak amacıyla, olayın, zararın ve idarenin kusurunun ağırlığını ortaya koyacak, hukuka aykırılığı özendirmeyecek, olayın meydana geliş şekli ve idari faaliyetin niteliği gözetilerek hakkaniyetli makul bir miktar manevi tazminata hükmedilmesi gerektiğinden Mahkeme kararının manevi tazminat yönünden ve vekalet ücreti hakkında yeniden bir karar verilmek üzere bozulması gerektiği oyuyla Daire kararına bu yönlerden katılmıyorum.
 
 ## Danıştay 10. D. 2019/6657 E., 2021/5316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727426200)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen raporda, davalı idare tarafından uygulanan tıbbi müdahalenin, tıp kurallarına uygun olduğu görüşüne yer verildiğinden, olayda idarenin hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -82,6 +92,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6611 E., 2021/4898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791687200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 2. İhtisas Kurulunca düzenlenen raporda, meydana gelen durumun her türlü özene rağmen oluşabilecek, herhangi bir ihmal ve kusurdan kaynaklanmayan komplikasyon olarak nitelendirildiği yönünde görüş bildirildiğinden, olayda bir hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -93,6 +105,8 @@ DÜŞÜNCESİ : Dava konusu enjeksiyon uygulamasından önce, 02/09/2009 tarihin
 Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6892 E., 2021/4881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797563500)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesi'nce; Adli Tıp Kurumu raporunda belirtilen hususlar ve dosyada bulunan tüm bilgi ve belgeler bir bütün olarak değerlendirildiğinde, iddia olunan zarar ile davalı idare tarafından verilen sağlık hizmeti arasında illiyet bağının kurulamadığı, idarenin eylemlerinin kusurlu olduğuna ilişkin bir tespitin de yapılamadığı anlaşıldığından tazmini gereken bir husus bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -106,10 +120,14 @@ Bu itibarla, temyize konu karara dayanak alınan bilirkişi raporunda somut olay
 
 ## Danıştay 10. D. 2019/6882 E., 2021/4854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722882300)
+
 Uyuşmazlıkta, hukuka uygun bir tıbbi müdahaleden söz edilebilmesi için hastanın aydınlatılarak rızasının (onam) alınması gerektiği, aydınlatılmış onamın sadece hastaya imzalatılan bir form olarak değerlendirilmemesi gerektiği, geçerli yazılı onamdan bahsetmek için karar verme yeterliliğine sahip bir hastanın, kendisine uygulanacak tanı ve tedavi yöntemleri ile öteki uygulamaları ve bunlara seçenek oluşturabilecek uygulamalarla tüm bu yöntemlerin olası olumlu ve olumsuz sonuçlarına ilişkin bilgilendikten sonra bu bilgileri açıkça ve anlayarak kabul etmesinin gerektiği, somut olayda da bu bilgilendirmenin ve hasta tarafından anlaşıldığının ortaya konulması gerektiği, her ne kadar ameliyat öncesi alınan yazılı onamda takılan kataterin (stentin) ameliyat sonrasında alınması gerektiği alınmazsa enfeksiyona, taşlaşmaya, idrar şikayetlerine neden olacağı yazılmış olsa da onamın davacının eşi tarafından imzalandığı ve tarihsiz olduğu, onamın hasta tarafından imzalanması için onam alınamayacak derecede acil bir endikasyonla hastaneye gelmesi gibi zaruri bir halin olması gerektiği, dosyada onamın hasta yerine kanuni temsilci sıfatıyla eşinden alınmasını gerektirecek zaruri bir halin
 bulunmadığı, dolayısıyla hastanın ameliyattan belirli süre sonra alınması gerektiği ve alınmazsa oluşacak komplikasyonları hakkında bilgilendirildiği hususunun tam olarak yerine getirilmediği, öte yandan epikrizde kontrole gelmek üzere taburcu edildiğinin yazıldığı ve sözel olarak takılan katater(stentin) belirli süre sonra çıkarılması gerektiğinin sözel olarak da ifade edildiği iddia edilse de bu durumun da tek başına aydınlatma sayılamayacağından, bu eksiklikler nedeniyle idarece sunulan sağlık hizmetinin gerektiği gibi yürütülmediği konusunda davacıda oluşacak endişe ve üzüntünün karşılığı olan manevi tazminatın ödenmesine karar verilmek suretiyle giderilmesi gerekeceğinden Mahkeme kararının manevi tazminat isteminin reddine ilişkin kısmında hukuki isabet bulunmamaktadır.
 
 ## Danıştay 10. D. 2019/6771 E., 2021/4636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794186800)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -123,6 +141,8 @@ Nitekim, davacının hasta dosyasında, hastalık tanısının yer aldığı, il
 
 ## Danıştay 10. D. 2019/6578 E., 2021/4545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718819900)
+
 İSTEMİN_KONUSU : Davacı tarafından; el bileğindeki rahatsızlık nedeniyle Batman Bölge Devlet Hastanesinde yapılan ameliyat hakkında yanlış bilgilendirildiği, söylenenden farklı bir işlemin yapıldığı, aydınlatma yükümlülüğünün yerine getirilmediği ileri sürülerek davalı idarenin hizmet kusurunun bulunduğundan bahisle 5.000,00 TL maddi ve 60.000,00 TL manevi tazminatın olay tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda, ... İdare Mahkemesince davanın reddi yolunda verilen ... tarih ve E: ..., K: ... sayılı kararın, temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -130,6 +150,8 @@ Nitekim, davacının hasta dosyasında, hastalık tanısının yer aldığı, il
 Davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6910 E., 2021/4514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760540600)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; … Cumhuriyet Başsavcılığı'nın … soruşturma no.lu dosyasında yapılan başvuru üzerine Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulu'nun resmi bilirkişi sıfatıyla düzenlediği … tarih ve … sayılı raporun incelenmesinden, davacıya yapılan enjeksiyon nedeniyle davacıda oluşan vücut hasarında davalı idarenin bir hizmet kusurunun bulunmadığı anlaşıldığından, tazminat isteminin şartlarının gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -139,13 +161,15 @@ Davacılar tarafından, enjeksiyonu yapan personelin hatırlanmadığı, fakat 2
 
 …
 
-Buna göre, uyuşmazlığın çözümü için öncelikle Adli Tıp Kurumunun 11/11/2015 tarihli yazısına konu istemin yerine getirilerek davacı … 'nın güncel tarihli EMG ve lomber MR tetkiklerinin, kişi tutuklu ise, gerekli adli mercilerle yazışmak suretiyle ilgili hastaneye sevk edilerek çekilmesinin ve EMG ile lomber MR raporlarının düzenlenmesinin sağlanması, ardından kişide siyatik sinir hasarı oluşup oluşmadığı, oluşmuşsa gelişen sinir hasarının Dikloron ampulün kas içine uygulanmasından, diğer bir ifadeyle ilacın ve enjeksiyonun özelliklerinden mi, yoksa kişide var olan kronik periodontit, periferik sinir sisteminin diğer bozuklukları, lumbar ve diğer intervertebral disk bozuklukları, radikütopati rahatsızlıklarından mı kaynaklandığı; enjeksiyondan kaynaklanmışsa, kişinin mevcut rahatsızlığına yönelik olarak "Dikloron" uygulanmasının tıp kurallarına uygun olup olmadığı ile davalı idare tarafından yapılan enjeksiyon öncesinde, uygulamanın sonuçlarının ve olası komplikasyonlarının anlatıldığına ve davacı Kemaliye Karğı'nın bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınıp alınmadığı hususlarının açıklığa kavuşturulması gerekmektedir.
+Buna göre, uyuşmazlığın çözümü için öncelikle Adli Tıp Kurumunun 11/11/2015 tarihli yazısına konu istemin yerine getirilerek davacı … 'nın güncel tarihli EMG ve lomber MR tetkiklerinin, kişi tutuklu ise, gerekli adli mercilerle yazışmak suretiyle ilgili hastaneye sevk edilerek çekilmesinin ve EMG ile lomber MR raporlarının düzenlenmesinin sağlanması, ardından kişide siyatik sinir hasarı oluşup oluşmadığı, oluşmuşsa gelişen sinir hasarının Dikloron ampulün kas içine uygulanmasından, diğer bir ifadeyle ilacın ve enjeksiyonun özelliklerinden mi, yoksa kişide var olan kronik periodontit, periferik sinir sisteminin diğer bozuklukları, lumbar ve diğer intervertebral disk bozuklukları, radikütopati rahatsızlıklarından mı kaynaklandığı; enjeksiyondan kaynaklanmışsa, kişinin mevcut rahatsızlığına yönelik olarak "Dikloron" uygulanmasının tıp kurallarına uygun olup olmadığı ile davalı idare tarafından yapılan enjeksiyon öncesinde, uygulamanın sonuçlarının ve olası komplikasyonlarının anlatıldığına ve davacı ...'nın bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınıp alınmadığı hususlarının açıklığa kavuşturulması gerekmektedir.
 
 …
 
 Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6832 E., 2021/4513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775645000)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nce; Mahkemelerince Bülent Ecevit Üniversitesi Tıp Fakültesi öğretim üyelerinden oluşan heyete yaptırılan bilirkişi incelemesi üzerine hazırlanan ve 08/01/2016 tarihinde kayda giren bilirkişi raporunda; birinci ameliyatta normal şekilde anastomoz yapılamayarak torsoanastomoz şeklinde uygulanıp acil koşullarda ikinci ameliyat olunmasının ve üreter kesisinin bir komplikasyon olarak değerlendirildiği, çocuğun halen kaka kontrolü yapıp yapamadığının, çocuğa uygulanacak defakogram ve anorektal manometri eşliğindeki muayene ile tespit edilebileceği yönünde görüş verilmesi üzerine, Zonguldak ilinde mevcut sağlık kurumlarında uygulanmayan anılan tetkik ve muayenenin yapılmasını teminen çocuğun Hacettepe Üniversitesi Tıp Fakültesi Hastanesi 'ne sevkine karar verildiği, ancak davacılar tarafından bu kararın yerine getirilmemesi nedeniyle uyuşmazlık konusu ameliyatlara bağlı olarak …'in halen kaka kontrolü yapıp yapamadığının tespit edilemediği, bu haliyle davacılar tarafından ameliyat nedeniyle oluştuğu ileri sürülen kaka kontrolünün halen yapılamadığının ispat edilemediği, diğer yandan …
 Cumhuriyet Başsavcılığı tarafından yapılan soruşturma aşamasında alınan Adli Tıp Kurumu raporunda da, davacı …'e yapılan tedavi ve uygulanan ameliyatları gerçekleştiren doktor …'ın kusurunun bulunmadığı yolunda görüş verildiği dikkate alındığında, davacıların maddi ve manevi tazminat istemlerinin hukuki dayanağının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -162,10 +186,14 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6875 E., 2021/4512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717998400)
+
 Bu itibarla, hastanın özgürce ve bilgilendirilmiş olarak tedavi hakkını kullanabilmesi yeterince aydınlatılmasına bağlı olduğundan tıbbi işlemlerden önce usulüne uygun düzenlenmiş ve ayrıntılı olarak oluşabilecek her komplikasyonun ve durumun yazıldığı onamın alınması gerektiği, onam hakkının niteliği itibarıyla kişinin vücut bütünlüğünün yanında tedaviyi durdurma ve reddetme hakkını da koruduğundan onam alınmamasının kişinin bu haklarının da ihlali anlamına geleceği, hekimin yapacağı tıbbi müdahalelerin temelinin hastanın aydınlatılmış onamı oluşturduğundan, hasta gerekli bilgiyi hekimden aldıktan sonra tedavi hakkında karar verme hakkı bağlamında müdahaleye rıza gösterip, göstermeyeceği, dosyaya sunulan hasta dosyasının incelenmesinden, ameliyat öncesinde yapılacak cerrahi girişim için alınması gereken onamın yer almadığı, Mahkeme tarafından da araştırılmadan eksik inceleme sonucu karar verildiği, Mahkemece yapılacak araştırmada yazılı onam alınmadığı sonucuna varılırsa ameliyat öncesi aydınlatılmış onamının alınmamış olmasından kaynaklı idarece sunulan sağlık hizmetinin gerektiği gibi yürütülmediği konusunda davacılarda oluşacak endişe ve üzüntünün karşılığı manevi zararının,
 manevi tazminatın zenginleşme aracı olamayacağı ilkesi de gözetilerek manevi tatmin sağlayacak, idarenin kusurunu ortaya koyacak makul bir tutarın ödenmesine karar verilmek suretiyle giderilmesi gerekeceğinden, eksik inceleme sonucu verilen Mahkeme kararında hukuki isabet bulunmamaktadır.
 
 ## Danıştay 10. D. 2019/6628 E., 2021/4419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717355200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; Adli Tıp Kurumu 3. İhtisas Kurulu ve Ege Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca hazırlanan raporlarda; davacıya konulan tanı ve yapılan tıbbi müdahalenin tıp kurallarına uygun olduğu, operasyon sırasında gelişen üreter kopmasının komplikasyon niteliğinde bulunduğu yönünde görüş bildirildiğinden olayda davalı idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -183,9 +211,13 @@ Davanın reddi yolundaki temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 10. D. 2019/6633 E., 2021/4417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713755000)
+
 Bu durumda; Adli Tıp Kurumu raporunda herhangi bir kusurlu uygulama olmadığı, tedavi sürecinin usulüne uygun yürütüldüğü belirtilmiş ise de söz konusu tıbbi müdahalelerin öncesinde aydınlatma yükümlülüğünün yukarıda yer verilen düzenlemeler ile amaçlandığı şekilde yerine getirilmediği, bu nedenle sağlık hizmetinin eksik yürütüldüğü, müteveffanın yakınları olan davacıların manevi tazminat istemlerinin karşılanması gerektiği sonucuna varılmış olup, davacıların temyiz istemlerinin kabulü ile temyize konu Mahkeme kararının bozulmasına karar verilmesi gerektiği oyuyla çoğunluk kararına katılmıyorum.
 
 ## Danıştay 10. D. 2019/6648 E., 2021/4090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789293500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 1.
 
@@ -198,6 +230,8 @@ Bu durumda; gerçekleştirilen buji dilatasyonu işleminin komplikasyonları hak
 Hükme esas alınan Adli Tıp Kurumu raporunda herhangi bir kusurlu uygulama olmadığı, komplikasyon olduğu belirtilmiş ise de; olayda özefagus perforasyonu şeklinde ortaya çıkan komplikasyona sebebiyet veren tıbbi müdahale öncesinde müteveffanın aydınlatılarak onamının alınmadığı, kişinin bu müdahaleye özgürce ve oluşabilecek tüm komplikasyonlar hakkında bilgilendirilmiş bir şekilde muvafakat etmesinden sonra gerekli işlemin gerçekleştirilebileceği, aydınlatma yükümlülüğünün yerine getirilmemesinin somut olay bakımından sağlık hizmetinin eksik yürütüldüğünü gösterdiği, bu nedenle müteveffanın yakınları olan davacıların maddi ve manevi tazminat istemlerinin karşılanması gerektiği sonucuna varılmış olup, davacıların temyiz istemlerinin kabulü ile temyize konu Mahkeme kararının bu gerekçeyle ve tamamen bozulmasına karar verilmesi gerektiği oyuyla çoğunluk kararına katılmıyorum.
 
 ## Danıştay 10. D. 2019/6681 E., 2021/4046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717019200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen raporda, her iki hastanede davacıya uygulanan ameliyat ve tedavilerin tıp kurallarına uygun olduğu, ameliyatlar sonucu gelişen rahatsızlıkların komplikasyon niteliğinde bulunduğu yolunda görüş bildirildiği anlaşıldığından, olayda davalı idarenin kusura dayalı ya da kusursuz sorumluluğu bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -215,6 +249,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6636 E., 2021/2443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684830200)
+
 Davacı tarafından, Gümüşhane Devlet Hastanesinde yapılan enjeksiyon sonrası sol bacağında zayıflama ve kas kaybı olduğu, bu durumun iş gücü kaybına neden olduğu, olayda idarenin hizmet kusurunun bulunduğu, kararın aleyhine olan kısımlarının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -223,6 +259,8 @@ Dosya içerisinde mevcut "Hastane Giriş Kağıdı"ndan, davacının hastaneye g
 
 ## Danıştay 10. D. 2019/6940 E., 2021/2425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692455000)
+
 Bununla birlikte, yeniden verilecek kararda olaya ilişkin olarak İdare Mahkemesince enjeksiyonun hatalı yapılıp yapılmadığı, bu nedenle davacının iş gücü kaybına uğrayıp uğramadığı, davacının tedavisinde idarenin hizmet kusuru olup olmadığı hususları tespit edilirken Dairemizin enjeksiyon uygulamasından önce risklerin anlatılıp davacıdan yazılı onamın alınmamış olması durumunda, yukarıda aktarılan mevzuat hükümleri uyarınca davacının aydınlatılarak onay verme hakkı elinden alınmış olacağından bu yükümlülüğün yerine getirilmemesi nedeniyle uğranılan manevi zararın, manevi tazminatın, zenginleşme aracı olamayacağı ilkesi de gözetilerek takdiren belirlenecek makul bir miktarın ödenmesine hükmedilmesi suretiyle karşılanması gerekeceği yönündeki içtihatı da göz önüne alınarak davalı idare tarafından davacıya enjeksiyonun sonuçlarının ve olası komplikasyonlarının anlatıldığına ve davacının bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınıp alınmadığı araştırılarak, sonucuna göre karar verilmesi gerekmektedir.
 
 …
@@ -230,6 +268,8 @@ Bununla birlikte, yeniden verilecek kararda olaya ilişkin olarak İdare Mahkeme
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6703 E., 2021/1933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674315100)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesince, davanın reddi yolunda verilen kararın Danıştay (Kapatılan) Onbeşinci Dairesinin 19/04/2018 tarih ve E:2014/920, K:2018/3882 sayılı kararı ile maddi tazminat isteminin reddine ilişkin kısmının onanması, manevi tazminat isteminin reddine ilişkin kısmı ile reddedilen maddi tazminat yönünden idare lehine nispi vekalet ücretine hükmedilmesine ilişkin kısmının bozulması üzerine bozma kararına uyularak bozulan kısım yönünden davanın incelenmesi neticesinde verilen … tarih ve E:…, K:… sayılı kararla; davacıya enjeksiyon uygulaması öncesi enjeksiyonun sonuçlarının ve olası komplikasyonlarının anlatılarak bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınmadığının ara kararına verilen cevaptan anlaşıldığı, buna göre davacının aydınlatılma ve onay verme hakkının elinden alınması sebebiyle yürütülen sağlık hizmetinin gereği gibi işletilmediği, bu durumun davacıda endişe ve üzüntüye yol açacağı gerekçesiyle davacının manevi tazminat isteminin kısmen kabulü ile 40.000,00 TL manevi tazminatın 20/12/2010 tarihinden itibaren işleyecek yasal faiziyle birlikte davacıya ödenmesine fazlaya ilişkin istemin reddine karar verilmiştir.
@@ -243,6 +283,8 @@ Dosyanın incelenmesinden, davacının enjeksiyon öncesi enjeksiyonun komplikas
 Davanın kısmen kabulü ile kısmen reddi yolunda verilen temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/9688 E., 2021/1558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674899700)
 
 Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ...
 İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararıyla; sözü edilen raporda davacıda gelişen siyatik sinir hasarının enjeksiyon uygulamalarının komplikasyonu olarak kabul edilmesi ve enjeksiyonun hatalı bölgeye uygulandığına dair dosya içeriğinde delil bulunmaması karşısında, idari eylemle zarar arasında nedensellik bağı kurulamadığından maddi tazminata hükmedilmesinin koşulları oluşmamakla birlikte, enjeksiyon uygulamasından önce risklerin anlatılıp davacıdan yazılı onamın alınmamış olması durumunda, yukarıda aktarılan mevzuat hükümleri uyarınca davacının aydınlatılarak onay verme hakkının elinden alınmış olacağı ve bu yükümlülüğün yerine getirilmemesi, yürütülen sağlık hizmetinin gereği gibi işletilmediği konusunda davacıda endişe ve üzüntüye yol açacağından davacının manevi tazminat talebinin, manevi tazminatın zenginleşme aracı olamayacağı ilkesi de gözetilerek değerlendirilmesi gerektiği, Dairenin 09/04/2019 tarihli ara kararı ile davacıya yapılan enjeksiyon öncesi aydınlatılmış onam formunun imzalattırılıp imzalattırılmadığının sorulduğu, ara kararına verilen cevapta onam formunun bulunamadığının belirtildiği, bu durumda, davalı idare tarafından davacıya enjeksiyonun

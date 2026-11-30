@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2018/13317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471842600)
+
 Alacaklı tarafından borçlu aleyhine ... İcra Müdürlüğü'nün 2010/5328 E. sayılı dosyasında başlatılan ipoteğin paraya çevrilmesi yoluyla ilamlı takipte alınan rehin açığı belgesine dayanılarak, rehin açığı belgesinde adı geçenlere karşı Örnek 4-5 icra emri düzenlenmek suretiyle ilamlı takip başlatıldığı, borçlularca Asliye Hukuk Mahkemesi'ne açılan davada, 2010/5328 E-5329 E. sayılı icra takip dosyalarında aynı borç için 2 farklı takip yapıldığı, borcun toplamda 535.257,00 TL bulunarak bu miktar üzerinden işlemlere devam edildiği, 2010/5328 E. sayılı takip dosyasında rehinli gayrimenkulün 130.100,00 TL'ye satıldığı, alacaklının yanlış hesaplama ile rehin açığı belgesi aldığı ve belirlenen bu yanlış rakamla davaya konu ilamlı takibin başlatıldığı, oysa borcun bu miktar olmayıp, bilirkişi marifeti ile hesaplanıp bulunacak miktarın borç olarak kabulü ile rehin açığı belgesine dayanılarak başlatılan 2014/3199 E. sayılı ilamlı icra takip dosyasındaki borcun tespitine icra takibinin bu rakam üzerinden devamına karar verilmesinin talep edildiği, mahkemece şikayetin reddine karar verildiği ve borçluların temyiz üzerine Yargıtay 8.
 Hukuk Dairesi'nin 19.01.2017 tarih 2016/14250 E.-2017/441 K. sayılı ilamı ile; ''İpoteğin paraya çevrilmesi yoluyla başlatılan ilamlı takip sonucunda alınan rehin açığı belgesiyle ilamlı takip yapılabilir. Bu nitelikteki takip nedeniyle verilen rehin açığı belgesi takip hukuku açısından ilam niteliğinde olup içerisinde yazılı alacağın varlığı ve miktarı icra mahkemesince tartışılamaz ise de; borçlu dayanak belgedeki alacağın miktarını asliye hukuk mahkemesinde dava konusu yapmıştır. Bu durumda rehin açığı belgesinde yazılı olduğu kadar borcun bulunmadığı yönündeki bu dava, Asliye Hukuk Mahkemesi'ne açılan menfi tespit davası olup mahkemece incelenip karara bağlanması gerekir. Asliye Hukuk Mahkemesi'nce görevsizlik nedeniyle davanın usulden reddine karar verilmiş ise de; anılan bu karar temyiz edilmeksizin kesinleştiği için bağlayıcı değildir.
 İcra Mahkemesi'nce görevsizlik kararı verilmesi gerekirken işin esası incelenerek yazılı şekilde karar verilmesi doğru değildir'' gerekçesi ile hükmün bozulduğu, mahkemece anılan bozma ilamına uyularak ''dava dilekçesinin görev yönünden reddi ile; mahkememizin görevsizliğine, HMK'nun 20. maddesi gereğince karar kesinleştiğinde yasal 2 haftalık süre içerisinde taraflardan birinin talebi halinde takip dosyasının görevli ... Asliye Hukuk Mahkemesi'ne gönderilmesine, aksi takdirde HMK'nun 20/son cümle gereği takibin açılmamış sayılacağına,'' karar verildiği görülmektedir.
@@ -32,9 +34,11 @@ SONUÇ: Alacaklının temyiz itirazlarının kabulü ile ... İcra Hukuk Mahkeme
 
 ## Yargıtay 13. HD 2018/10534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460015600)
+
 Davalı, davanın reddini dilemiştir.
 
-Mahkemece, açılan davanın kısmen kabul ve kısmen reddi ile davacı ... Şaşarın 13/11/2008 tarihli resmi senedi, aynı tarihli olup dava dışı ... ile yapılan ''sabit faizli konut finansmanı sözleşmesi''nin teminatı olarak verdiğinin tespiti ile bu alacak nedeniyle ...
+Mahkemece, açılan davanın kısmen kabul ve kısmen reddi ile davacı ... 13/11/2008 tarihli resmi senedi, aynı tarihli olup dava dışı ... ile yapılan ''sabit faizli konut finansmanı sözleşmesi''nin teminatı olarak verdiğinin tespiti ile bu alacak nedeniyle ...
 
 …
 
@@ -47,6 +51,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen kararın davac�
 
 ## Yargıtay 20. HD 2018/7230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465035300)
+
 Dava dilekçesinde; ...13. İcra Müdürlüğü tarafından başlatılan icra takibi sonucu davacının maliki olduğu taşınmazlar üzerine Kat Mülkiyeti Kanununun 22. maddesi gereği ipotek konulacağının muhtıra yolu ile tarafına tebliğine karar verildiği, ancak muhtıranın tebliğ edilmediği, daha sonra haberdar olduğu ve borçlu olmadığı ve blokta bulunan sahibi olduğu tüm bağımsız bölümlere ait aidatların ödendiğini gösteren banka havale dekontları da eklenerek işlemin durdurulmasının talep edildiği belirtilerek davanın kabulü ile ...13. İcra Müdürlüğünün 2011/22891 Esas sayılı dosyasından 33.070,00.-TL borçlu olmadığının tespiti ile aleyhine yöneltilen icra takibinin iptaline karar verilmesi istenilmiştir.
 
 …
@@ -54,6 +60,8 @@ Dava dilekçesinde; ...13. İcra Müdürlüğü tarafından başlatılan icra ta
 edilmiş icra müdürlüğü tarafından yasa prosedürüne uygun bulunan isteminin yerine getirilmesine karar verilmiştir. Tüm bu açıklanan nedenlerle ...Sitesi T Blok maliklerinden olan davacının ...Sitesi Genel Yönetim Kurulu Üyeleri olan davalılara karşı dava açılmasında hukuki yararı olduğu anlaşılmakla mahkemece yazılı şekilde karar verilmesinde isabetsizlik bulunmayıp dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 14. HD 2018/6256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443992600)
 
 Davacı vekili 10.02.2016 tarihli dilekçesi ile davalının davacıya 05.11.2015 tarihli ve 2015/7095 sayılı ipoteğin (95.117 TL miktarlı) paraya çevrilmesi yolu ile takipte ödeme emrini gönderdiğini, takibin dayanağı olan davalının maliki bulunduğu 438 sayılı parselde 3 nolu mesken cinsli taşınmazın davacıya 08.04.2015 tarih 7213 yevmiye nolu resmi senet ile satması nedeniyle düzenlenen ve davacıyı 95.000,00 TL borçlandıran bu resmi ipotekli borç senedinin geçersiz olduğunu, söz konusu vekaletnameyle vekilin müvekkili adına gayrimenkul satın alırken dava konusu resmi ipotekli borç senedini imzalamaya yetkisinin olmadığını, İİK 148/a maddesine göre "ipotek senedinin tarafları Türkiye'de adres bildirmedikçe görevliler ipotek sözleşmesi düzenleyemezler" amir hükmüne rağmen Türkiye'de adres göstermeyip ... adresini gösteren davacı vekili...'ı görmezden gelerek dava konusu ipotek sözleşmesi düzenlemeleri için yine ipotek sözleşmesinde adları bulunan 5 memuru ikna edip onları kendi suçlarına ortak eden kişilerden birisinin vekil... ise diğerinin evi satan davalı ... olduğunu, söz konusu ipotekten dolayı borçlu olmadığının tespitine, ipoteğin fekkine ve icra takibinin iptaline va davacı
 lehine icra inkar tazminatı verilmesini istemiştir.
@@ -72,6 +80,8 @@ SONUÇ: Yukarıda açıklanan nedenle davalılar vekilinin temyiz itirazının k
 
 ## Yargıtay 13. HD 2018/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411338600)
+
 Davacı, 2009 yılında davalı bankadan kullanmış olduğu 55.000,00 TL bedelli konut kredisine teminat olarak taşınmaz üzerine ipotek konulduğunu, 27.02.2014 tarihinde kredi borcu tamamen ödenmiş olmasına ve yazılı başvuru yapılmasına rağmen 400,00 TL ipotek fek ücreti ödenmesinin talep edildiğini ve ipoteğin kaldırılmadığını, imzalanan kredi sözleşmesinde ipotek fek ücreti talep edileceğine ilişkin düzenlemenin haksız şart olduğunu ileri sürerek, kredi sözleşmedeki ipotek fek ücreti talep edilmesine ilişkin düzenlemenin haksız şart olduğunun tespiti ile ipoteğin fekkine karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -86,6 +96,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalının tüm temyi
 
 ## Yargıtay 19. HD 2018/1284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416513100)
+
 Taraflar arasındaki menfi tespit ve ipotek terkini davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
 
 …
@@ -94,11 +106,15 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2017/6580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378304200)
+
 Dava ipotek nedeniyle borçlu olmadığının tespiti ve istirdata ilişkindir. Mahkemece toplanan deliller doğrultusunda ipotek işlemine esas olan vekaletnamedeki imzanın sahte olduğu tespit edilmiştir. Bu durumda menfi tespit davası hakkında bir karar verildikten sonra istirdat talebinin değerlendirilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 SONUÇ: Yukarıda (1) nolu bentte belirtildiği üzere davacının sair temyiz itirazlarının reddine, (2) nolu bentte belirtildiği üzere kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394655800)
 
 Davacılar vekili, davalı banka tarafından müvekkilleri hakkında icra takibine konu edilen bono nedeniyle müvekkillerinin davalı bankaya borçlu olmadığını, senedin müvekkili şirketler ile davalı banka arasında imzalanan genel kredi sözleşmesinin teminatı olarak verildiğini, davalı bankaya ayrıca teminat olarak ipotek de verildiğini, bankanın ipoteğin paraya çevrilmesi yolu ile takibe giriştiğini, müvekkillerinin davalıya başkaca bir borçlarının da bulunmadığını ileri sürerek müvekkillerinin söz konusu bono nedeniyle davalı borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -114,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2016/15350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331005300)
+
 Davacı vekili, müvekkilinin davalılara ait Yener Otomotiv isimli işyerinden 2005 yılında 1991 model Ford Transit marka aracı 9.250 TL karşılığında satın aldığını, 1,000 TL'sini peşin verdiğini, kalan borca karşılık senet düzenlendiğini, borcun ödendiğini, yine müvekkilinin 2007 yılında davalılardan 1997 model Fort Transit marka aracı 14.500 TL'ye satın aldığını, 3.500 TL peşinat verdiğini, 1991 model aracın takas olarak 8.500 TL bedelle davalılara verildiğini, geriye kalan 2.500 TL borç için satın aldığı araç üzerine 5.000 TL'lik rehin konulduğunu, müvekkili borcu ödeyemeyince eşine ait aracı davalılara 8.500 TL bedelle verdiğini ileri sürerek, müvekkilinin 2005 yılında aldığı 1991 model araç nedeniyle 9.250 TL borçlu olmadığının tespitini ve % 40 tazminata hükmedilmesini, bu araç nedeniyle tanzim edilen senetlerden dolayı borçlu olmadığının tespitini ve % 40 tazminata hükmedilmesini, 2007 yılında aldığı 1997 model araç nedeniyle 14.500 TL borçlu olmadığının tespitini ve % 40 tazminata hükmedilmesini, araç üzerindeki rehin nedeniyle borçlu olmadığının tespitini, rehnin kaldırılmasını ve % 40 tazminata hükmedilmesini, müvekkilinin davalılardan 3.500 TL alacaklı olduğunun tespitini
 talep ve dava etmiştir.
 
@@ -127,6 +145,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/8340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274798800)
+
 Mahkmece, iddia, savunma ve tüm dosya kapsamına göre; karşı taraf ( alacaklı ) tarafından sunulan bononun kambiyo senedi vasfında olduğu, senedin anlaşmaya aykırı olarak doldurulduğu, senedin teminat senedi olduğuna ilişkin iddiaların yazılı delille kanıtlanması gerektiği, itiraz edenlerin buna ilişkin iddialarını kanıtlayan yazılı belge sunmadıkları, ayrıca borcun rehinle teminat altına alındığına ilişkin delil ibraz edilmediği, kanunda sınırlı sayıda sayılan itiraz sebeplerinin bulunmadığını, müterrizin itirazlarının ise ancak açılacak menfi tespit davasında incelenebileceği gerekçesiyle, itirazın reddine karar verilmiştir.
 
 …
@@ -135,9 +155,13 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati hacze itiraz eden (b
 
 ## Yargıtay 4. HD 2016/8187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207472800)
+
 01/04/2015 tarihinde kabul edilip 11/04/2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kuruluna gönderecektir. Dosya içeriğine, temyizin kapsamına, uyuşmazlığın ipotek sözleşmesine dayalı menfi tespit istemine ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 13. Hukuk Dairesine aittir. Yukarıdaki yasal düzenleme de dikkate alındığında dosyanın görevli Daire belirlenmek üzere Hukuk İşbölümü İnceleme Kuruluna gönderilmesine 22/06/2016 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2015/32266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175934100)
 
 Davacı, dava dışı borçlu ... isimli kişiden üzerinde davalı alacaklı lehine 500.000 TL ipotek bulunan taşınmazın 4/21 hissesini satın aldığını, davalı alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde 500.000 TL talep edildiğini, ancak kendisinin satın aldığı hisse oranında sorumlu olduğunu, yapılan icra takibine itiraz etmesi üzerine davalı tarafından icra mahkemesinde açılan itirazın kaldırılması talebli dava sonucu itiraz kaldırılarak icra inkar tazminatına mahkum edildiğini, ileri sürerek; ipoteğe konu 500.000 TL bedelden sorumlu olmadığının tespiti ile icra mahkemesi tarafından hükmedilen ve icra takibine konulan icra inkar tazminatının kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -151,6 +175,8 @@ SONUÇ: Yukadıra 1. bentte açıklanan nedenlerle davacının tüm, davalının
 
 ## Yargıtay 12. HD 2015/12392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100019600)
+
 Alacaklı tarafından çeke dayalı olarak keşideci borçlu hakkında kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda, takip dayanağı çekin lehtar tarafından rehin cirosu ile teminat olarak alacaklı bankaya verildiğini, menfi tespit davasında verilen tedbir kararı gereğince takibe konu edilemeyeceğini ileri sürerek takibin iptali isteğinde bulunduğu, mahkemece takip dayanağı çekin rehin cirosu ile alacaklı bankaya verildiği, çekin rehin cirosu ile devrinin mümkün olmadığı gerekçesiyle takibin iptaline karar verildiği anlaşılmaktadır.
 
 …
@@ -159,6 +185,8 @@ SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yuk
 
 ## Yargıtay 12. HD 2015/6983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177326800)
+
 Temlik alacaklısı ...'nın limit ipoteğine dayalı ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibi talebi üzerine hazırlanan 23.11.2011 tarihli icra emrinin, mahkeme kararı ile iptal edildiği, bu sefer alacaklının, ipotek borçlusu tarafından açılıp karara bağlanan Asliye Hukuk Mahkemesi'nin 10.12.2013 tarih, 2013/547 Esas, 657 Karar sayılı menfi tespit kararına dayanarak ipotek borçlusuna icra emri gönderilmesini istediği, icra emri tebliğ edilmeden, borçlu tarafından yapılan şikayet de; sair nedenler yanında muacceliyet ihtarının gönderilmediği ileri sürülerek takibin iptalinin istendiği, mahkemece şikayetin reddine karar verildiği anlaşılmıştır.
 
 …
@@ -166,6 +194,8 @@ Temlik alacaklısı ...'nın limit ipoteğine dayalı ipoteğin paraya çevrilme
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2015/5351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193119500)
 
 Davalı vekili; davanın reddini istemiştir.
 
@@ -181,11 +211,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/16946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373373200)
+
 …
 
 ... Asliye Hukuk (Ticaret) Mahkemesi'nce, ipotek bedelinin ödenmesi sebebiyle borçlu olmadığının tespiti ve buna bağlı olarak fazla ödeme ile ilgili istirdat ve ipoteğin terkini istemiyle icra dosyasına bağlı olarak açılan davanın icra dairesinin bulunduğu yer mahkemesinde görülmesi gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 11. HD 2014/13126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101930200)
 
 Davacı vekili, müvekkili şirketin .... RUNNER isimli gemiyi Cebelitarık'ta gerçekleştirilen resmi icra ihalesi ile her türlü takyidat rehin ve borçtan arındırılmış olarak satın aldığını, davalının yaptığı icra takibi nedeniyle geminin seferden men edilmesine karar verildiğini, TTK'nın 1245. maddesine göre geminin kamu otoritesi tarafından ihale yolu ile satılmış olması halinde gemi üzerindeki rehin haklarının kalkacağını ileri sürerek, davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -201,9 +235,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2014/12769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88363700)
+
 İnceleme konusu karar, satış bedeli bakiyesi borç için konulan kanuni ipotek nedeni ile borçlu bulunmadığının tespiti talebine ilişkin olup, yukarıda sözü edilen Yargıtay Büyük Genel Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 14. Hukuk Dairesinin görevi içine girmektedir.
 
 ## Yargıtay 19. HD 2014/8192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107232900)
 
 Davacılar vekili, davalı Halk Bankası’nın Korkuteli Şubesinden kredi kullanıp teminat olarak taşımaz ipoteği verdiklerini, bankanın 23.885.56 TL.alacak için 2008/1088 Esas sayılı icra takibi yaptığını, itiraz üzerine takibin durduğunu ve itirazın iptali davası açtığını, daha sonra Halk Bankası 100.Yıl Şubesine hiçbir borçları olmadığı halde anılan şubenin aleyhlerine 2008/1400 Esas sayılı ipoteğin paraya çevrilmesi yolu ile icra takibinde 130.000 TL.alacak talep ettiğini, oysa borcun Korkuteli Şubesine ve 23.885.56 TL.olduğunu ileri sürerek 2008/1400 Esas sayılı icra takibinde 106.114.44 TL.borçlu olmadıklarının tespitini ve takibin bu kısmının iptalini talep ve dava etmiştir.
 
@@ -220,6 +258,8 @@ haksız ve kötü niyetli olması halinde davacı lehine kötü niyet tazminatı
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/7348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105463500)
 
 Davacı, davalıdan aldığı 40.000 TL borç karşılığında..parsel sayılı taşınmazdaki .. numaralı meskene 04.10.2007 tarihinde davalı yararına ipotek tesis edildiğini, ipotek bedelinin ödenmesine rağmen Kırıkkale 1. İcra Müdürlüğü’nün 2012/846 sayılı dosyasıyla ipoteğin paraya çevrilmesi yoluyla takip yapıldığını ileri sürerek, davalıya borcunun bulunmadığının tespitiyle takibin durdurulmasını ve % 40 tazminatın alınmasını istemiştir.
 
@@ -238,6 +278,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2013/16748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520267000)
+
 Davacılar vekili müvekkili şirket ile davalı şirket arasında süregelen bir ticari ilişki bulunduğunu, diğer müvekkili ...'a ait taşınmaz üzerinde davalı lehine 100.000,00 TL bedelli ipotek tesis edildiğini, bu ipoteğin müvekkili şirketin borçlarının teminatı olmak üzere davalı lehine düzenlendiğini, müvekkili şirket ile davalı arasındaki ticari ilişkinin sonaerdiğini, müvekkili şirketin davalıya herhangi bir borcunun olmadığını buna rağmen davalının ipoteğin fekkine yanaşmadığını ileri sürerek davacı şirketin davalıya borçlu olmadığının tespitine, davacı ... adına kayıtlı taşınmaz üzerindeki ipoteğin kaldırılmasına ve davalı tarafın %40 dan aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -247,6 +289,8 @@ Dava, davacı asıl borçlu ... Banyo Mutfak Aksesuar Ltd Şti'nin davalı şirk
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/3105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804751200)
 
 Davacı vekili, müvekkilinin adına kayıtlı taşınmazlar üzerinde dava dışı ... Ltd. Şirketi lehine ipotek tesisi hususunda davalı ...
 

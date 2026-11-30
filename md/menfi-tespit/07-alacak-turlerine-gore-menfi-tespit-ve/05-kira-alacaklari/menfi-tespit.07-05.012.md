@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2013/3205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411477200)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -40,6 +42,8 @@ SONUÇ:Yukarıda açıklanan 2 ve 3 nolu bentlerde yazılı nedenlerle temyiz it
 
 ## Yargıtay 3. HD 2012/11576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549929300)
+
 Davalı taraf, yıllık kira bedelinin 2.500,00 TL olacağı hususunda davacıyla anlaştıklarını ancak kira süresinin 10 yıl olacağının ve davacının yapacağı masrafların kiradan mahsup edileceğinin kararlaştırılmadığını söyleyerek davanın reddini savunmuştur.
 
 …
@@ -49,6 +53,8 @@ TMK'nun 6. maddesi gereğince herkes iddiasını ispat etmekle mükelleftir. Men
 Bu itibarla, davacının mahsup iddiasını kanıtlayamadığı ve kira bedelinin yıllık 2.500 TL olarak belirlendiği hususları gözetilmek suretiyle mahkemece hüküm tesisi gerekirken yanılgılı gerekçeyle davanın kabulüne karar verilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2011/3820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963702400)
 
 Mahkemece; takibe konu alacağın 450 TL'si yönünden davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -79,6 +85,8 @@ Dosya kapsamında bulunan belgelerden, davalı tarafça Finansal Kiralama Sözle
 
 ## İstanbul BAM 13. HD 2026/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203511800)
+
 Davacı vekili istinaf dilekçesinde özetle;
 Davalı tarafça ilk sözleşmede yazılı müspet zarar tazminini içeren madde hükmüne dayana -rak icra takibine geçtiğini iddia ettiğini, ayrıca senet bedeli 75.000,00 TL olmasına rağmen "iyi niyetli" bir şekilde zararı kadarını takibe konu ettiğini beyan ettiğini, burada iyi niyetten bahsetmenin mümkün olmadığını, şayet iyi niyetli davranış iade etmesi gereken sene di takibe konu etmenin değil, kabul ettikleri satış sözleşmesindeki cezai şartın yani gecikilen her ay için 2.000 TL olarak belirledikleri kira bedelinin tahsili yoluna gitmek olacağını, davaya konu taşınmaza ait tapu kaydında görüleceği üzere taşınmazın kat irtifakı 30.11.2016 tarihinde kurulduğunu, davalı tarafa taşınmaz devri yapılabileceği söylenmesine rağmen devralmadığını, bağımsız bölümü üçüncü kişiye devredeceğini iki defa tapuda harç ödemek istemediğini beyan ettiğini sonrasında ise sonra senetleri icra takibine koyduğunu, taşınmazın devir ve teslimini kasten ve planlı bir şekilde kabul etmeyen davalı taraf icra takibi ile birlikte haksız yere kazanç elde ettiğini, Yerel mahkemece verilen kararda talep sonucundan bağımsız bir değerlendirme yapıldığını ve davalının müspet zararının hesaplanması yoluna gidildiğini,
 davanın istirdat davası olduğuınu, davalının müspet zararının tazmini davası olmadığını, gerekçeli kararda taşınmaz devir ve teslimine ilişkin herhangi bir delil bulunmadığından bahsettiğini, bu halde ise müvekkilinin taşınmazı "devretmediği" senaryosu ile karar verilmiş demek olduğunu, …
@@ -91,6 +99,8 @@ bono verildiği, bu sözleşmede belirlenen tarihte de davacı tarafından taş�
 
 ## İstanbul BAM 44. HD 2026/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202433200)
+
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; finansal kiralama sözleşmesine konu malların aynen iadesi istemine ilişkindir.İlk derece mahkemesi tarafından; davanın kabulüne karar verildiği, davalı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür. Davalı vekilinin istinaf başvurusundaki usule ilişkin itirazında arabuluculuk başvurusunun dava şartı olduğu ve bu şart yerine getirilmeden dava açıldığı savunulmuş ise de 6102 sayılı TTK'nın 5/A maddesi uyarınca; bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar (Değişik ibare:
 7445 - 28.3.2023 / m.31 / m.43/1-a) “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında” dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olarak belirtildiği, somut uyuşmazlık malın iadesi istemine ilişkin olup arabuluculuk dava şartına tâbi olmadığından aksi yöndeki istinaf sebeplerine itibar edilmesi mümkün olmamıştır.Davalı vekilinin esasa ilişkin istinaf sebepleri tetkik edildiğinde; davalı tarafın sözleşme uyarınca ödemesi gereken bedelleri tam ve zamanında ödemediği, davacı tarafın kira bedelinin ödenmemesi üzerine 6361 sayılı Kanun'un 31.md uyarınca Beşiktaş ...Noterliğinin 24/10/2018 tarih ve ..., ..., ..., ..., ..., ...,..., ... ve ... yevmiye numaralı ihtarnameleri ile 3.505.067,81- Euro ve 8.995.802,35- USD ile masraf ve faiz toplamı olan 7.227,91-TL'nin 60 günlük süre içinde ödenmesinin ihtar edildiği, ihtarnamelerin 30/10/2018 tarihinde tebliğ edildiği, ancak borcun süresinde ve eksiksiz şekilde ödenmediği hususunun davacı tarafın usulüne uygun tutulmuş ticari defterleri ile tespit edilmiş olduğu, böylece davacı tarafın sözleşmeyi 6361 sayılı Kanun hükümleri uyarınca feshetmesinin haklı sebebe dayandığı ve 6361 sayılı
 Kanun'un 32.md ve 33.md uyarınca davalı kiracının malı iade etme yükümlülüğünün bulunduğu, fesih tarihinden sonra yapılan bir tadil sözleşmesinin mevcut olmadığı da anlaşılmakla; ilk derece mahkemesince davanın kabulüne, infaz aşamasında gerekirse İİK'nın 24. maddesinin uygulanmasına karar verilmesinde usul ve esas yönünden hukuka aykırılık görülmemiştir. Tüm bu nedenlerle; davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -100,6 +110,8 @@ Kanun'un 32.md ve 33.md uyarınca davalı kiracının malı iade etme yükümlü
 Usûl ve yasaya uygun İstanbul 4. Asliye Ticaret Mahkemesinin 30/01/2020 tarih ve 2019/83 E., 2020/34 K. sayılı kararına karşı, davalı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196149600)
 
 Davacı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; müvekkili şirketin davalı finansal kiralama şirketinden iş makinesi ve hidrolik kırıcı kiraladığını, kira ödemelerinin büyük kısmının yapılmasına ve iade edilen makinenin piyasa değerinin çok altında bir bedelle satılarak borca mahsup edilmesine rağmen davalı tarafından mükerrer ve haksız icra takipleri başlatıldığını, yerel mahkemenin eksik inceleme ve yetersiz bilirkişi raporuna dayanarak davanın reddine karar verdiğini, sözleşmenin rıza dışında ağırlaştırılarak yenilendiğini, dövizle sözleşme yasağına ve pandemi koşullarına riayet edilmediğini, ödemelerin mahsup edilme şeklinin hatalı olduğunu, faturası kesilmeyen alacaklar için KDV ve faiz talep edilmesinin usulsüz olduğunu, senet tutarları ile ödeme planının uyuşmadığını ve kefillerin sorumluluğunu aşan taleplerde bulunulduğunu belirterek; usul ve yasaya aykırı olan ilk derece mahkemesi kararının kaldırılmasını, tehiri icra taleplerinin kabulünü ve davanın tüm talepler doğrultusunda kabulüne karar verilmesini talep etmiştir.
 
@@ -116,9 +128,13 @@ Ancak hükme esas alınan bilirkişi raporunun mali müşavir bilirkişi tarafı
 
 ## Sakarya BAM 5. HD 2025/1911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185366800)
+
 DAVA-KARŞI DAVA :Eser sözleşmesinden kaynaklı davacı iş sahibinin teslim tarihinin geciktirilmesi iddiası ile cezai şart alacağı ile ihtilaf konusu eserde bulunan iki normal daire, bir dublex daire ve bir bodrum katlı dükkanın yoksun kalınan kira bedellerinin tazmini istemi, karşı dava ise; sözleşme dışı ek işler bedelinin tahsili için davalı-karşı davacı yüklenici tarafından başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatı ile davacı-karşı davalı iş sahibine verilen teminat senetlerinin iadesi …
 
 ## Kayseri BAM 6. HD 2025/1501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167371100)
 
 İİK'nun 58/4. maddesi gereğince takip konusu alacak senede (belgeye) bağlı ise, senedin tarihi ve (varsa) numarası ile özetinin takip talebinde yazılması gerekir. Alacak senede (belgeye) bağlı değilse, alacaklının takip talebinde borcun sebebini göstermesi gerekir (İİK md 58/4.). Mesela, kira bedeli, satılan malın bedeli, ödünç alınan para ve sair gibi (Baki Kuru-İcra İflas Hukuku, İstanbul-Kasım 2004).
 
@@ -135,6 +151,8 @@ Mahkemece yapılan yargılama sonucunda yazılı gerekçe ile asıl ve birleşen
 Asıl dava konusu olup, tefrik edilen, akdedilen kira sözleşmesi kapsamında kira bedeli olarak verilen senetten kaynaklı borçlu olunmadığının tespiti için Konya.... Sulh Hukuk Mahkemesi'nin ... E. sayılı dosyasında görülen davada, ... K. sayılı kararla davanın kabulüne, kararın istinaf edilmesi üzerine, Konya BAM...HD'nin ... E-... K. sayılı ilamı ile ilk derece mahkemesi kararının arabuluculuk dava şartı yokluğundan kaldırılmasına kesin olarak karar verildiği, davalı tarafından davacı aleyhine açılan tahliye davasının da Konya.... Sulh Hukuk Mahkemesi'nin E. sayılı dosyasında derdest olduğu, davacı tarafça asıl ve birleşen davaya konu tüm senet bedellerinin gerek icra dosyalarına gerekse de tevdi mahalli tayini kararı alınarak ödendiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2025/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127126800)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin dava dışı ... Makine Sanayi ve Ticaret Ltd.
 
@@ -168,6 +186,8 @@ Karşı taraf vekilinin Denizli 2. Asliye Ticaret Mahkemesinin 13/06/2024 tarihl
 
 ## İstanbul BAM 44. HD 2024/1709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074862200)
+
 Noterliği'nin .... yevmiye numaralı ihtarnamesi ile beyan ettiklerini ve davalı şirketin bu durum karşısında sözleşmeyi yeniden düzenlemek ya da vadeleri ertelemek yerine Beşiktaş .....
 Noterliği'nin .... yevmiye numarası ile ihtarnameye karşı cevap vererek sözleşmeyi yeniden düzenlemek ya da vadeleri ertelemek gibi bir durumun söz konusu olmadığını, kendilerini kapsamadığını beyan ettiğini ve daha sonrasında da sözleşmeyi tek taraflı feshettiklerini, davalı şirketin sözleşmede belirtilen kira bedelinin zamanında ödenmemesi gerekçesiyle sözleşmeyi tek taraflı feshettiğini ve müvekkili ...'un finansal kiralamaya konu olan malı teslim ettikten sonra davalı şirketin sözleşmeye devam ediyormuş gibi ayrıca finansal kiralama sözleşmesinde verilen bonolar nedeniyle 06.05.2019 tarihinde davacı müvekkillerine karşı....sayılı dosyası ile kambiyo senetlerine mahsus icra takibi başlatıldığını, takibin dayanağı olarak her biri 11.12.2015 düzenleme tarihli ve 2.637 Euro bedelli olan ve vade tarihlerinin 11.01.2019, 11.02.2019, 11.03.2019, 11.04.2019, 10.05.2019, 11.06.2019, 11.07.2019, 09.08.2019, 11.09.2019, 11.10.2019 ve 11.11.2019 olan toplamda 11 bonoyu gösterdiğini, davacı müvekkillerinin herhangi bir borcununu bulunmadığını, bononun genel olarak kayıtsız şartsız ödeme vaadini içerdiğini ve davalı şirket tarafından kira sözleşmesi bitmesine rağmen ve özellikle taraflar
 arasında yapılan finansal kiralamanın kira bedelli için davacı müvekkillerine imzalatılan bonoların sözleşmede de açıkça tarih, para cinsi ve miktar olarak birebir yazdığını ve söz konusu bonoların mücerret borç içermediğini, bononun bir sözleşmeye bağlanması ve taraflar arasındaki sözleşmenin de ortadan kalktığı için ilgili bonoların da davalı şirket tarafından iade edilmesi gerektiğini ve kötü niyetli olarak davalı tarafça ilgili bonoların takip konusu yapıldığını ve müvekkillerinden ...'un taşınmazlarına haksız olarak haczedildiğini, davalı şirketin kambiyo senetlerine mahsus yolla icra takibi yapmasının usulsüz olduğunu, öncelikle hukuka aykırı olarak takibe konulan senetler için teminatsız veya uygun teminat mukabilinde icranın durdurulmasına, söz konusu davaya konu olan senetlerin kambiyo vasfında olmaması ve bedelsiz olması nedeni ile yine temel borç ilişkisinin 29.11.2018 tarihinde ortadan kalmış olması nedeniyle takip kapsamındaki tüm bonoların bedelsiz/karşılıksız olduğuna karar verilmesini, müvekkillerinin borçlu olmadığının tespiti ile davanın kabulüne, Mahkeme aksi kanaatte olması halinde takip tarihinde vade tarihleri 10.05.2019, 11.06.2019, 11.07.2019, 09.08.2019,
@@ -178,6 +198,8 @@ arasında yapılan finansal kiralamanın kira bedelli için davacı müvekkiller
 Davacılar vekilinin davadan feragat etmesi nedeniyle; İstanbul 20. Asliye Ticaret Mahkemesi'nin 14/06/2023 tarih, 2021/307 E.-2023/479 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2024/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038863400)
 
 G E R E K Ç E: Dava; kira sözleşmesine dayalı olarak başlatılan icra takibi sırasında icra dosyasında taraf olmayan davacı tarafından haczin önlenmesi için ödendiği iddia edilen paranın istirdatı davasıdır. Mahkemece sulh hukuk mahkemesinin görevli olduğu gerekçesiyle davanın görev nedeniyle usulden reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dosya incelendiğinde; davalı şirket ile dava dışı şirket arasında icra takibine konu edilen alacağın kira alacağına ilişkin olduğu, davalı tarafça davacı şirket ile hakkında icra takibi yapılan dava dışı şirketin aralarında bağlantı bulunduğunun iddia edildiği, bu durumda icra takibinde alacaklı ve borçlu arasındaki temel ilişki kira sözleşmesinden kaynaklandığından ve HMK’nun 4/1-a maddesi uyarınca kira alacağı ile ilgili davalara bakma görevi sulh hukuk mahkemesine ait olduğundan, Mahkemece görevsizlik kararı verilmesinin yerinde olduğu anlaşılmakla, davacı vekilinin istinaf talebinin reddine karar vermek gerekmiştir.
 

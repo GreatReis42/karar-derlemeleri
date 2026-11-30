@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2022/1408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785949800)
+
 10.5. maddesinde ise "yüklenici, yapılan iş süresince .../... tarafından verilebilecek talimatların kendisine sözleşme eklerinde verilenlerin, teslim edilen işyerinin veya malzemenin veyahut talimatn, sözleşme ve eklerine, aykırı olduğunu veya fen ve sanat kurallarına uymadığı hususundaki karşı görüşlerini talimat alış tarihinden başlayarak 7 gün içinde iş sahibi'ne yazı ile bildirmek zorundadır." hükümleri düzenlenmiştir. Taraflar arasında ayrıca 05/04/2011 tarihli protokol ile iş artışı nedeniyle 15/06/2011 tarihine kadar yapılacak iş için 440.796,20TL, (430.796,20 TL olarak paraflanmış) revize yapılmıştır. Davacı taşeron tarafından davalı yüklenici hakkında bakiye iş bedeli alacağına istinaden İstanbul 22. İcra Müdürlüğünün 2012/11352 E. sayılı dosyası ile davacı taraından davalı aleyihine 24.05.2012 tarihinde başlatılan ilamsız takipte 32.068,00 TL cari hesap, 51.135,00 TL fatura olmak üzere toplam 83.203,00 TL asıl alacağın yıllık 9417,75 oranından baslayan ticari faizi ile tahsilini talep ettiği; davalının itirazı üzerine takibin durdurulduğu anlaşılmaktadır.
 Somut olayda, davacı tarafından bakiye iş bedelinin tahsili için başlatılan icra takibine karşı açılan itirazın iptali davasında; davalı karşı davacı tarafından açılan kısmi dava ile işin eksik ve ayıplı yapıldığı belirtilerek zarar ve tazminat talep edilmiş; mahkemece davanın kabulüne, karşı davanın ıslah talebi doğrultusunda kabulüne karar erilmiş; karara karşı davacı ve karşı davacı tarafından istinaf yoluna başvurulmuştur. Mahkemece yargılama sırasında bilirkişilerden dosya üzerinde ticari defterler incelenmek suretiyle rapor alınmıştır.
 
@@ -30,6 +32,8 @@ Somut olayda, davacı tarafından bakiye iş bedelinin tahsili için başlatıla
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı-karşı davacı vekilinin istinaf talebinin REDDİNE, Davacı- karşı davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 14. Asliye Ticaret Mahkemesi'nin 29/09/2021 tarih, 2012/158 Esas, 2021/820 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822406500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacı şirket ile davalı şirket arasında Personel Taşımacılığı Sözleşmesinin akdedildiği, bu hususa tarafların itirazı bulunmadığını, dolayısı ile akdi ilişkinin ispat edildiğinin anlaşıldığını, konusunda uzman mali müşavir bilirkişi tarafından yapılan inceleme sonucunda davalının defterlerinin incelenmesinde davacıya 10.821,29-TL borcunun bulunduğu, davacının defterlerinde de davalıdan takip tarihi itibari ile 10.821,29-TL alacaklı olduğunun kayıtlı olduğunu, tarafların ticari defter ve kayıtlarının usulüne uygun olarak tutulduğunun tespit edildiğini,tarafların birbiri ile uyumlu ticari defter ve kayıtlarına göre davacının davalıdan 10.821,29-TL alacaklı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -41,6 +45,8 @@ Taraflar arasında 05.04.2016 tarihli taşıma sözleşmesi tanzim edildiği, ta
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816365700)
 
 Dava, ticari satış ilişkisine dayalı tanzim edilen mal iade faturasından bakiye alacağın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın iptali iptali istemine ilişkin olup, mahkemece yukarıda açıklanan gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 
@@ -59,6 +65,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davalının istinaf ba�
 
 ## İstanbul BAM 17. HD 2022/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832724100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davalı tarafından alınarak davacının kullanımıma verilen ürünün bilgisayar yazılımı olduğu, ... Sıra No.lu Vergi Usul Genel Tebliğinin ”4-3" bölümünde, bilgisayar yazılımları amortisman süresinin 3 yıl olarak belirlendiği, 27/12/2018 havale tarihli bilirkişi heyet raporunda tespit edildiği üzere lisans ile yazılım arasında amortisman farkı olmaksızın 3 yıl uygulanması uygun görüldüğünden 61.349,00 TL fatura edilebileceği gerekçesiyle davanın kısmen kabulü ile davalının takibe itirazının 61.349,00 TL yönünden iptaline, fazlaya ilişkin talebin reddine, davalının alacağın % 20'si oranında ( 12.269,80 TL) icra tazminatına mahkum edilmesine karar verilmiştir.
 
 …
@@ -74,6 +82,8 @@ Buna göre dava tarihi itibariyle ödenmeyen bu kısım yönünden de davanın k
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan REDDİNE, 2-Davacı vekilinin yapmış olduğu istinaf başvurusunun 2 nolu bentte belirtilen nedenler ile KABULÜ ile, Bakırköy 7. Asliye Ticaret Mahkemesinin 2014/915 Esas, 2019/43 Karar ve 17/01/2019 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846918000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...bilirkişilerce yapılan tespite göre dava ve takip konusu faturaların her iki tarafın kayıtlarında da yer aldığı, bunun üzerine İstanbul ... İcra müdürlüğünün ... sayılı dosyası ile takip yapıldığı, itiraz üzerine takibin durduğu, davanın İ.İ.K nun 67.
 
@@ -94,6 +104,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin isti
 
 ## İstanbul BAM 43. HD 2022/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847075600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " taraflar arasındaki ticari ilişki kapsamında davacı tarafından davalıya toplam 34.860,65 TL tutarında satış yapıldığı, yapılan satış karşılığında davalı tarafından davacıya 20.000,00 TL ödeme yapıldığı, ödemenin düşülmesi sonucunda davacının 18.908,03 TL alacağının kayıtlı olduğu, ancak bu tutar içerisinde geçen 2.428,96 TL tutarlı ve 1.618,42 TL tutarlı toplam 4.047,38 TL tutarındaki 2 fatura konusu malların teslimine ilişkin delil bulunmadığı, bu tutardaki malın tesliminin kanıtlanamadığı, davacının yemin deliline de dayanmamış olduğu, dolayısıyla davacının talep edebileceği bakiye alacak tutarının 14.860,65 TL olduğu" gerekçeleriyle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -108,6 +120,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 12. HD 2022/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805895000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, İstanbul 18. ATM'nin 2021/490 Esas sayılı dava dosyasında, davacı tarafından davalı ...
 
 …
@@ -120,6 +134,8 @@ Asliye Ticaret Mahkemesinin 2021/490 Esas sayılı dosyasında itirazın iptali 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı tasfiye memuru vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806927100)
 
 …
 
@@ -148,6 +164,8 @@ Davalının istinaf talebinin KABULÜ ile; Konya ... Asliye Ticaret Mahkemesi'ni
 
 ## İstanbul BAM 13. HD 2022/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805721800)
+
 TTK 732. madde ve eski TTK 644. Maddesi uyarınca sebepsiz zenginleşme nedeniyle doğrudan dava açılabileceği gibi bu hakkın itirazın iptali davasında da ileri sürülebilmesinin mümkün olduğunu, davaya konu çekin süresinde bankaya ibraz edilmediğinden ilamsız takibe konu edildiğini ve davalı tarafın haksız itirazı neticesinde işbu davanın açıldığını (Yargıtay 19.Hukuk Dairesi 2017/893 E. 2018/6431 K. ve 10.12.2018 tarihli kararı- Yargıtay 11.Hukuk Dairesi 2020/3478 E. 2021/267 K. Ve 21.01.2021 tarihli kararı), davalı hakkında ikame edilen davanın, TTK 732. madde hükmüne dayalı olarak başlatılan takibe yönelik itirazın iptali olduğunu ve doğrudan TTK da düzenlendiğini, bu nedenle davanın TTK 4. maddesinde düzenlenen ticari davalardan olduğunu, taraflar arasındaki uyuşmazlığın Türk Ticaret Kanunu'ndan kaynaklandığını, dolayısıyla yerel mahkeme tarafından verilen görevsizlik kararının usul ve yasaya aykırılık teşkil ettiğini, Yargıtay Hukuk Genel Kurulu 2017/106 E.
 2018/925 K. ve 18.04.2018 tarihli ilamında, süresinde bankaya ibraz edilemeyen çek hamili kambiyo hukukuna dayalı müracat hakkını kaybetmiş olsa dahi TTK 818. hükmü yollaması ile TTK 732. gereğince sebepsiz zenginleşme davasına başvurabileceği, hal böyle olunca çek kambiyo vasfını taşımaya devam etmektedir denildiğini, Yargıtay kararları çerçevesinde davaya konu uyuşmazlığın Türk Ticaret Kanunu'nda yer alan hükümlere dayanılarak karara bağlanacağını ve doğrudan dava konusu ile ilgili Türk Ticaret Kanununda hüküm bulunduğundan Asliye Ticaret Mahkemelerinin görevli olduğunu, mahkemece görevsizlik kararı verilmesinin usul ve yasaya aykırı olduğunu belirterek, ilk derece mahkemesinin görevsizlik kararının kaldırılarak Asliye Ticaret Mahkemesi'nin görevli olduğuna karar verilmesini talep etmiştir.
 
@@ -156,6 +174,8 @@ TTK 732. madde ve eski TTK 644. Maddesi uyarınca sebepsiz zenginleşme nedeniyl
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 4. Asliye Ticaret Mahkemesi'nin 01/10/2021 tarih ve 2020/702 Esas - 2021/948 Karar sayılı kararının HMK'nın 353/1-a3 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2022/1293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785325100)
 
 Bildirilmezse satılan bu ayıpla birlikte kabul edilmiş sayılır.” hükmüne yer verildiği, 6102 sayılı TTK'nun 18/3. maddesinde “Tacirler arasında diğer tarafı temerrüde düşürmeye, sözleşmeyi feshe, sözleşmeden düşmeye ilişkin ihbarlar veya ihtarlar noter aracılığı ile taaahhütlü mektupla, telgrafla veya güvenli elektronik imza kullanılarak kayıtlı elektronik posta sistemi ile yapılır.” denildiği, Yargıtay 19.Hukuk Dairesinin istikrarlı uygulamasında, ayıp ihbarlarının da (fesih sonucunu doğurabileceğini düşünülerek) belirtilen yasa hükmündeki usullerle yapılması gerektiğini kabul ettiği, başka bir anlatımla tacirler arasındaki ayıplı mal satışından kaynaklanan uyuşmazlıklarda ayıp ihbarının tanıkla ispatının kabul edilmediği, bu yasal çerçevede, uyuşmazlık konusu ... seri numaralı faturaya konu ... m² ürüne ilişkin ayıp iddiasının değerlendirilmesinde; davalının bu ürün için süresinde ve usulüne uygun şekilde ayıp ihbarında bulunduğuna dair delili bulunmadığı; davacının bu ürüne ilişkin ayıp ihbarının yapıldığı tarih olarak bildirdiği 21/11/2017 tarihinin ise söz konusu faturanın davalı defterlerine kayıt tarihinden ve sevk irsaliyesi tarihinden 3 aydan fazla sonrası olduğu, yukarıda
 açıklandığı üzere ayıp açıkça belli ise 2 gün içinde, açıkça belli değilse teslimden itibaren 8 gün içinde incelettirip bildirilmesi gerekir iken, somut durumda, bu sürelere riayet edilmediği, 6098 sayılı Yasanın 223/2.maddesinin uygulanması halinde dahi, davalının hemen ihbar yükümlülüğü bulunmasına rağmen, bu maddedeki yükümlülüğün yerine getirildiğinin davalı tarafından ispat edilemediği, öte yandan, alacak iddiasında bulunan davacı, dava dilekçesinde alacağın dayanağı olarak 5 faturayı sunmuş, sonradan yaptığı açıklamada ise davalı defterlerinde kayıtlı olan ve davalının ayıp iddiasına konu olmayan 4 adet faturayı bildirdiği, bu hali ile davacının, takipteki alacağına dayanak faturaları sınırlandırdığı, bir diğer ifade ile davacı, bu davaya ve bu davanın dayanağı olan takipteki alacağının nedenini 4 adet fatura olarak açıklamış olmakla, mahkemece davacının iddiasına ve uyuşmazlığa konu kılmadığı fatura yönünden eldeki davada değerlendirme yapılamayacağı, davacının, bilirkişi raporundaki cari hesap dökümüne göre, son 4 faturayı dava konusu yaptığı, yapılan ödemeler, cari hesapta önceden işleyen borçtan mahsup edildiğinde, esasen davalının ayıp iddiasına konu kıldığı fatura

@@ -35,11 +35,13 @@ Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesinin 16/01/2024 tarih 
 
 ## Adana BAM 9. HD 2025/2668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187097100)
+
 Davalı vekili cevap dilekçesinde özetle; "... Davacıların mahkemenizde ileri sürmüş oldukları itirazlar; borca itiraz niteliğinde itirazlardır.
 
 …
 
-İlk Derece Mahkemesi kararında özetle; "...,Yapılan incelemede davacıların murisi ...'nun hayatta iken davalı ... Adıyaman'a bono verdiği, borcun ödenmemesi üzerine davalı tarafından Mersin 8.
+İlk Derece Mahkemesi kararında özetle; "...,Yapılan incelemede davacıların murisi ...'nun hayatta iken davalı ...'a bono verdiği, borcun ödenmemesi üzerine davalı tarafından Mersin 8.
 
 …
 
@@ -52,6 +54,8 @@ Karar sayılı kararıyla mirasın hükmen reddi davasının kabulüne karar ver
 verilmesi usul ve esas bakımından hukuka uygun bulunmuş, davalı vekili ile davacılar vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## Sakarya BAM 7. HD 2025/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187754800)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı taraf her ne kadar davalı şirket ile hiçbir ticari münasebetinin olmadığını ileri sürmüş ise de davalı şirket, davacı şirkete Ege Birlik Grup B.V. ile yapacağı ticarette aracı ihracatçı konumunda avans ödemesi gönderdiğini, davacı şirket ile Ege Birlik Gurup B.V.'nin proforma faturaya ilişkin ihracat işlemini aracı-ihracatçı şirket olmaksızın kendi aralarında ticari münasebet gerçekleştireceklerini ve davalı şirketin bu ticari münasebette olmayacağını beyan etmeleri üzerine davalı şirket, gönderdiği avans ödemesinin davacı şirketten iadesini talep ettiğini, davacı şirket, söz konusu ihracat yapacağı firmadan ödemeyi alamadığını, buna karşılık Ege Birlik Gurup B.V. firmasına hukuki yollara başvurduklarını belirttiğini, davalı şirket yetkilisi, bu ticari münasebette taraf sıfatının olmadığını gönderilen avansa ilişkin herhangi bir mal veya hizmet almadığını yahut herhangi bir ihracat-ithalat vb. ticari münasebetin olmadığını davacı şirkete beyan ettiğini, davalı şirket işbu alacağına karşılık Gebze İcra Müdürlüğü 2022/18720 esas numaralı icra takibi başlattığını, davalı vekili borca itirazda bulunduğunu, İcra
 müdürlüğünün 19.08.2022 tarihli tensip zaptından da anlaşılacağı üzere takip talebinde icra takibine esas değerinin belirtilmemesi, bu hususun kamu düzeninden kaynaklanması sebebiyle takibin durdurulması gerektiği konusunda hüküm tesis edildiğini, davalı şirket işbu sebeple icra dosyasının vazgeçme nedeniyle kapatılmasını talep ettiğini akabinde tensiple icra dosyası vazgeçme sebebiyle kapandığını, davacı şirket, kötü niyetli olarak istirdat davasına konu tutara ilişkin hukuki bir dayanağı olmaksızın davalı şirkete öncelikle icra takibi açtığını, takibe itiraz edilmesi sonucunda takip durduğunu akabinde istirdat davası açtığını, bu nedenlerle ve mahkemenin resen göz önüne alacağı sebeplerle yargılama sonucunda haklılığı anlaşılacağından davacı tarafın açmış olduğu haksız ve hukuki dayanaktan yoksun işbu davanın reddine, karar verilmesini talep etmiştir.
@@ -72,6 +76,8 @@ a-Davanın KABULÜ ile, Gebze İcra Dairesi'nin 2022/24844 Esas sayılı dosyas�
 
 ## Sakarya BAM 7. HD 2025/2075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186753100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'in 09.06.2018 tarihinde aracını tamirci ...'e tamir etmesi için bıraktığını, ancak 10.06.2018 tarihi saat 05.00 sıralarında müvekkilin henüz aracını teslim almadan müvekkile ait aracın trafik kazasına karıştığını, müvekkiline ait 54 ... 027 plakalı araç ile 16 ... 79 plakalı araç ve 34 ...4613 Plakalı araç arasında yaralamalı ve maddi hasarlı trafik kazası meydana geldiğini, Sakarya 7.Asliye Ceza Mahkemesi’nin 2018/1104 esas sayılı dosyasında dava açıldığını ve müvekkiline herhangi bir kusur yüklenmediğini, müvekkilinin bu kazanın oluşumunda herhangi bir kusuru bulunmadığını, müvekkilinin kazaya karışan araçlarda oluşan zararlara ve bedensel zararlara ilişkin tazmin yükümlülüğünün bulunmadığını, trafik kazasında herhangi bir kusuru olmadığı halde Ak Sigorta Anonim Şirketi tarafından müvekkiline İstanbul Anadolu 24.
 
 …
@@ -87,6 +93,8 @@ Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin Asliye Hukuk Mah
 Somut olayda; davacı tarafından, icra dosyasına 17.08.2021, 17.09.2021 ve 18.10.2021 tarihlerinde icra tehdidi altında ödeme yapılmış olduğu uyuşmazlık konusu olmayıp bu durumun İİK'nın 72/5-6 maddeleri kapsamında kalarak davacının, iş bu davada ki talebinin " istirdat davası niteliğinde" olduğunun kabulünün gerekmesi, hal böyle olunca icra baskısı altında yapılan ödemenin ödeme tarihinden itibaren 1 (bir) yıllık süre içerisinde iadesi (istirdadı) için dava açılmasının gerekmesi, bu sürenin hak düşürücü süre niteliğinde olması ve Mahkemece re'sen değerlendirilmesi gerektiği yönündeki mahkeme kabulünde bir isabetsizlik bulunmaması dikkate alındığında; elde ki davanın bir yıllık hak düşürücü süre geçtikten sonra 27/12/2023 tarihinde açıldığı tespit edilerek Mahkemece, davanın hak düşürücü süre yönünden reddine ilişkin karar verilmesinde usul ve yasaya aykırılık bulunmamaktadır.
 
 ## İzmir BAM 11. HD 2025/1766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183159400)
 
 Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; kefaletin geçerli olabilmesi için yazılı şekilde yapılmasının, kefilin sorumlu olacağı azami miktar ile kefalet tarihinin ve müteselsil kefil olması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğinin kefalet sözleşmesinde kendi el yazısıyla belirtmesinin ve davacı kefilin eşinin kefalete rıza göstermesinin şart olmasına, dava dosyası kapsamında uzman bilirkişilerce düzenlenen raporda davacının eşinin eli ürünü olduğuna ilişkin optik aletler ve incelemenin gerektirdiği diğer cihazlar kullanılarak, grafolojik ve grafometrik yöntemlerle gerek incelemeye konu ve gerekse karşılaştırmaya esas belgelerdeki imza veya yazının tersim, seyir, baskı derecesi, eğim, doğrultu gibi yönlerden taşıdığı özelliklerin tam ve kuşkuya yer vermeyecek şekilde belirlenip karşılaştırılması suretiyle yapılan inceleme neticesinde; takibe dayan olan genel kredi sözleşmesinin eş rızasına ilişkin kısmında bulunandan imzanın davacının eşi ...'in eli ürünü olmadığının tespit edilmesine, bilirkişi raporunun hüküm kurmaya ve denetime elverişli olmasına, eş rızasının geçersiz olması nedeniyle söz konusu kefaletin
 de geçerli olmamasına, geçerli bir kefalet sözleşmesine dayanmayan takip nedeniyle davacının takibe konu kredi sözleşmesinden kaynaklı borçtan sorumlu olmadığının anlaşılmasına, istirdat davası için ön görülen bir yıllık hak düşürücü sürenin başlayabilmesi için borcun tamamının ödenmiş olmasının gerekmesine, dava tarihi itibariyle takip konusu borcun tamamının ödenmediğinden hak düşürücü sürenin uygulanmayacak olmasına, davacı tarafından borçlu olmadığı halde cebri icra tehdidi altında takip dosyası kapsamında ödeme yapılmış olması nedeniyle ödenen miktarın istirdat edilebilecek olmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde değildir.
@@ -113,7 +121,7 @@ Davacı vekili, davalı tarafından Bursa .... İcra Müdürlüğünün .... E. 
 
 …
 
-Davalı vekili, müvekkilinin dava konusu senedi icra dosyasında borçlu olan Turgay Özbay'dan olan alacağı karşılığında Turgay Özbay'ın keşide etmesi sonucu aldığını, dolayısıyla hem davacı hem de ...'ın müvekkiline karşı sorumlu olup borçlu konumda olduklarını, istirdat talebinin zamanaşımına uğradığını, müvekkilinin iyi niyetli 3. kişi durumunda olmasından ötürü kötüniyet tazminatından sorumlu olmadığını savunarak davanın reddini talep etmiştir.
+Davalı vekili, müvekkilinin dava konusu senedi icra dosyasında borçlu olan ...'dan olan alacağı karşılığında ...'ın keşide etmesi sonucu aldığını, dolayısıyla hem davacı hem de ...'ın müvekkiline karşı sorumlu olup borçlu konumda olduklarını, istirdat talebinin zamanaşımına uğradığını, müvekkilinin iyi niyetli 3. kişi durumunda olmasından ötürü kötüniyet tazminatından sorumlu olmadığını savunarak davanın reddini talep etmiştir.
 
 …
 
@@ -129,6 +137,8 @@ Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde
 talebinin kabulünde isabetsizlik bulunmadığı, mahkemece sehven fazla hesaplanan yargılama giderine ilişkin tavzih kararı verildiği anlaşıldığından, davalının istinaf başvurusunun HMK’nın 353/1-b-1 maddesine göre esastan reddine karar verilerek, aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2025/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187446500)
 
 Davacı vekili ıslah dilekçesi kapsamında 138.769,59-TL'nin davalıdan yasal faiziyle tahsilini talep etmiştir.
 
@@ -164,6 +174,8 @@ Davalının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 45. HD 2025/1176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182510300)
+
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; taraflar arsında düzenlenen yapı denetim hizmet sözleşmesine konu binanın yapımı tamamlanmış olduğunu, davaya konu sözleşme kullanılarak yapı ruhsatı alındığını, davalı firma yapı denetim görevini eksiksiz olarak yerine getirdiğini, söz konusu binaya ilişkin yapı ruhsatı ve tüm belgelerin buna ilişkin imar işlem dosyasında mevcut olduğunu, dosyanın ...
 
 …
@@ -177,6 +189,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 14. Asliye Ticaret
 
 ## İstanbul BAM 14. HD 2025/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159410300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; dosyanın incelenmesinde; davacının ödemeyi 11.08.2022 tarihinde yaptığı, davayı ise 31.08.2023 tarihinde açmış olduğu, davanın kanunda belirtilen hak düşürücü sürede açılmadığı gerekçesiyle, davanın reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
 …
@@ -188,6 +202,8 @@ Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 hükmü uyarınca dosya üzerin
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2025/1015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173716700)
 
 Davalı vekili cevap dilekçesinde; davacı tarafından yapılan tüm ödemelerin 2017-2018 yıllarında yapıldığını, bir yıllık hak düşürücü süre sona erdiğinden davanın reddinin gerektiğini, davacının ödemeleri icra takibine karşı itiraz süresi sona ermeden önce ödeme yapmaya başlayarak rizai olarak yapmış olmakla istirdat davasının şartları oluşmadığını, davacı ödeme emrine süresi içinde itiraz ederek takibi durdurabilecekken cebri icra tehdidi altında dahi değilken ödemeler yapmış olduğundan menfi tespit davası açmasında da hukuki yarar bulunmadığını, ödeme emrine itiraz etmemiş olan borçlu, takip konusu alacağın takip talebinden önce zamanaşımına uğramış olduğunu bildirerek bir menfi tespit ve istirdat davası açamayacağını, aidat bedelleri davacı yanın iddia ettiği gibi kira aidatı alacağına ilişkin olmayıp Kooperatif üyeliğinden kaynaklanan ve üyelere sağlanan hizmetlere ilişkin işletme aidat bedelleri olduğunu, Yargıtayın yerleşik içtihatlarında da kabul edildiği üzere üye ile kooperatif arasındaki ortaklık ilişkisi devam ettiği sürece aidat borcu açısından zamanaşımı işlemeyeceğini, mükerrer tahsilat yapılmaya çalışıldığı iddiasının gerçeği yansıtmadığının, ödemelerin dava
 dilekçesinde beyan edilen şekilde yapılmadığını savunarak davanın reddini ve kötüniyet tazminatına hükmedilmesini istemiştir.

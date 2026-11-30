@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163282700)
+
 6\. 5510 sayılı Kanunu'un yürürlüğe girmesiyle SSK, Bağ-Kur, Emekli Sandığı gibi kurumların hepsi Sosyal Güvenlik Kurumu çatısı altında toplanmıştır. 17.04.2008 tarihli ve 5754 sayılı Kanun'la değişik 5510 sayılı Kanun'un 93. maddesi ile bu kanuna göre bağlanan gelir, aylık ve ödeneklerin haczedilemeyeceği hükme bağlanmıştır. Bu hükme rağmen icra memurlarının alacaklının talebi üzerine SGK tarafından bağlanan emekli maaşlarını haczetmek zorunda olması nedeniyle borçlunun şikâyet yoluyla icra mahkemesine başvurarak haczin kaldırması gerekmekteydi. Bu durum icra mahkemelerinin gereksiz yere meşgul edilmesine yol açmaktaydı. Alacaklının talebiyle icra memurunun SGK tarafından bağlanan maaşa haciz konulmasını ve haczi kaldırmak için borçlunun şikâyet yoluyla icra mahkemesine başvurmak zorunda olmasını önlemek amacıyla borçlu lehine 18.02.2009 tarihli ve 5838 sayılı Kanun’un 32. maddesiyle yukarıda belirtilen cümle eklenmiştir.
 
 …
@@ -29,11 +31,15 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163363000)
+
 O halde, Bölge Adliye Mahkemesince, şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
 
 Kabule göre de, 7343 sayılı Kanunla değişik İİK'nın 134/5-3 maddesine göre ihalenin feshi şikayetinin reddi halinde, ihalenin feshini talep edenin feshi istenen ihale bedelinin % 10'una kadar para cezasına mahkum edileceği düzenlemesine yer verildiği halde, Bölge Adliye Mahkemesince ihale bedeli yerine muhammen bedel üzerinden para cezasına hükmedilmesi yerinde olmadığı gibi 11.478.180,00 TL'nin %1'i 114.781,8 TL'ye tekabül etmesine rağmen 1.147.818,00 TL'ye hükmedilmesi de doğru görülmemiştir..." gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2025/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131817700)
 
 İhalenin feshini isteyebilecek kişiler 2004 sayılı Kanun'un 134/2. maddesinde sınırlı (tahdidî) olarak sayılmıştır. Ancak her hukukî yararı olan değil, hukuki yararı olanlar içerisinde "ilgili" konumda bulunan kişilerin şikâyet yolu ile ihalenin feshi hakkı olduğu düzenlenmiştir.
 
@@ -45,9 +51,13 @@ Kabule göre de, 7343 sayılı Kanunla değişik İİK'nın 134/5-3 maddesine g�
 
 ## Yargıtay HGK 2025/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121508900)
+
 İhalenin feshi istemi 6100 sayılı Kanun'un 308/2. maddesinde belirtilen tarafların üzerinde serbestçe tasarruf edemeyecekleri bir dava (şikâyet) olmadığına göre, ihalenin feshi isteminde davayı (şikâyeti) kabul mümkün olup, kabulün hukuki sonuç doğurması için borçlular tarafından yapılan şikâyette hem alacaklı hem de ihale alıcısının davayı (şikâyeti) kabul etmesi gerekir.
 
 ## Yargıtay HGK 2024/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044915500)
 
 Hukuk Muhakemeleri Kanunu'nun 322 nci maddesinin ikinci fıkrasına göre paylaştırma ve ortaklığın giderilmesi için satış yapılması gereken hâllerde, hâkim satış için bir memur görevlendirir. Taşınır ve taşınmaz malların satışı 2004 sayılı Kanun hükümlerine göre yapılır. Bu satış memurunun ortaklığın satış suretiyle giderilmesine ilişkin işlemlere karşı yöneltilecek şikâyetler, ortaklığın giderilmesine karar vermiş olan sulh hukuk mahkemesi tarafından incelenir. Bu nedenle ortaklığın satış suretiyle giderilmesi satışlarında ihalenin feshi şikâyeti için ortaklığın giderilmesine karar vermiş olan sulh hukuk mahkemesi görevlidir.
 
@@ -56,6 +66,8 @@ Hukuk Muhakemeleri Kanunu'nun 322 nci maddesinin ikinci fıkrasına göre payla�
 İhalenin feshi şikâyeti talepte bulunanın kim olduğuna bakılmaksızın maktu harca tabi iken 2004 sayılı Kanun'un 134 üncü maddesine 7343 sayılı Kanun'un 30.11.2021 tarihinde yürürlüğe giren 27 nci maddesiyle eklenen üçüncü fıkrasıyla "...Satış isteyen alacaklı, borçlu, resmî sicilde kayıtlı ilgililer ile sınırlı ayni hak sahipleri dışında kalan kişilerce..." yapılan ihalenin feshi talebi ihale bedeli üzerinden nispi harca tabi kılınmıştır. Düzenlemeye göre bu harcın yarısı talepte bulunulurken yatırılmak zorundadır. Talebin kabulü hâlinde bu harç başka bir kimseye yüklenmez ve istem hâlinde iade edilir. Talebin reddi hâlinde ise alınan bu harç iade edilmez ve harcın kalan kısmı ihalenin feshini isteyenden tahsil edilir.
 
 ## Yargıtay HGK 2024/15 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007509800)
 
 1\. 2004 sayılı Kanun'un 134 üncü maddesinin ikinci fıkrası uyarınca ihalenin feshini isteme süresi yedi gündür. Bu hükümde açıkça belirtildiği gibi 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 281 inci maddesinde yazılı sebepler de dahil olmak üzere ihalenin feshini isteme süresi yedi gündür. Bu yedi günlük ihalenin feshi (şikâyet) süresi, hak düşürücü niteliktedir. Bu nedenle, icra mahkemesi tarafından resen (kendiliğinden) nazara alınır. Kural olarak yedi günlük ihalenin feshi (şikâyet) süresi, ihale tarihinden itibaren işlemeye başlar. Ancak bu kuralın bazı istisnaları vardır. Bu hâllerde yedi günlük ihalenin feshi (şikâyet) süresi, ihale tarihinden itibaren değil öğrenme (ıttıla) tarihinden itibaren başlar (2004 sayılı Knun md. 134/7) (Baki Kuru, İcra ve İflas Hukuku El Kitabı, Ankara, 2013, s.709-710).
 
@@ -67,6 +79,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kar
 
 ## Yargıtay HGK 2023/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985729500)
+
 İcra mahkemesi ihalenin feshi talebini basit yargılama usulüne göre \[2004 sayılı Kanun md. 18, 6100 sayılı Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun) md. 316-322.] ve mutlaka duruşmalı olarak incelemesi gerekir. İcra mahkemesinin, ihalenin feshi talebini incelemedeki yetkisi (itirazın kaldırılmasındaki gibi) sınırlı değildir, ihalenin feshi sebepleri tanık dahil her türlü delil ile ispat edilebilir (İlhan E. Postacıoğlu, İcra Hukuku Esasları, İstanbul 2010, s.612; Kuru, s.720).
 
 …
@@ -75,9 +89,13 @@ Asıl dosyada şikâyetçi borçlu vekili ile birleşen dosyada şikâyetçi ala
 
 ## Yargıtay HGK 2023/1151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998827400)
+
 30\. 2004 sayılı Kanun'un 134 üncü maddesinin ikinci fıkrası uyarınca ihalenin feshi talebi üzerine icra mahkemesi talep tarihinden itibaren yirmi gün içinde duruşma yapar ve taraflar gelmeseler bile icap eden kararı verir. Somut olayda icra mahkemesince 24.03.2022 tarihinde tefhim edilen kısa karar 6100 sayılı Kanun'un 297 nci maddesinin ikinci fıkrasına göre usulüne uygun olup tefhim ile istinaf süresi başlamıştır. Borçlu vekili on günlük istinaf süresi içinde icra mahkemesi kararını istinaf ettiğini ve gerekçeli kararı gördükten sonra ayrıntılı bir istinaf dilekçesi vereceğini belirten kısa bir istinaf dilekçesi sunmamıştır. O hâlde Bölge Adliye Mahkemesince borçlu vekilinin istinaf isteminin süre aşımından reddine karar verilmesi gerekir.
 
 ## Yargıtay HGK 2023/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959030300)
 
 Tebliğ çıkaran merci, tebliğ işlemini PTT veya memur vasıtasıyla ya da istisnai hâllerde doğrudan doğruya (vasıtasız) gerçekleştirir. Tebliğ PTT vasıtası ile yapılmış olsa bile tebliğ işlemi PTT’nin değil tebliği çıkaran merciin işlemidir. Zira PTT (veya memur) tebliğ işlemini tebliği çıkaran merci adına yapar. İcra tebliğleri, PTT veya memur vasıtasıyla icra dairesi adına yapıldığından icra dairesinin işlemlerindendir. İcra tebliğine ilişkin şikâyet hakkı borçluya ait olup, icra müdürünce doğrudan doğruya göz önünde tutularak geçersiz sayılamaz. Hukuk Genel Kurulunun 27.11.2015 tarihli ve 2015/12-1881 Esas, 2015/2705 Karar ile 16.03.2021 tarihli ve 2017/12-360 Esas, 2021/264 Karar sayılı kararlarında 2004 sayılı Kanun'un 16 ncı maddesi ile icra dairesinin işlem ve kararlarının değiştirilmesi ya da iptali şikâyet yoluyla başvuru hâlinde icra mahkemesi kararı ile olanaklı kılındığı, dolayısı ile icra müdürlüğünün verdiği karardan kendiliğinden dönerek karar vermesinin mümkün olmadığı benimsenmiştir.
 
@@ -88,6 +106,8 @@ Tebliğ çıkaran merci, tebliğ işlemini PTT veya memur vasıtasıyla ya da is
 Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2023/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919397300)
 
 Davalı alacaklı vekili cevap dilekçesinde; davacı vekili tarafından ... 4.
 
@@ -111,6 +131,8 @@ Davalı alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararın�
 
 ## Yargıtay HGK 2023/173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893608800)
+
 Borçlunun; ihale bedelinin, muhammen bedelin %50’sine satış masraflarının ilave edilmesi ile oluşan miktarı karşılamadığı ve sair şikayetler ile 09.06.2017 tarihli ihalenin feshi istemi ile icra mahkemesine başvurduğu, ... İcra Hukuk Mahkemesi'nin 25.10.2017 tarih ve 2017/565 E.-1115 K. sayılı kararı ile; şikayetin kabulü ile anılan ihalenin feshine karar verildiği, ilk derece mahkemesi kararına karşı istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi'nin 10.05.2018 tarih ve 2018/241 E.-1150 K. sayılı kararı ile; istinafın kısmen kabulüne, davalının satış masrafından feragate ilişkin istinafı yönünden, ... İcra Hukuk Mahkemesinin 2017/565 Esas- 2017/1115 Karar sayılı kararında mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, istinaf başvurusunun 6100 sayılı HMK 353/1-b.1 maddesi gereğince esastan reddine, davalının satış masraf kalem ve miktarlarının yanlış hesaplandığına ilişkin istinafı yönünden ise istinaf talebinin kabulü ile, ...
 İcra Hukuk Mahkemesinin 2017/565 Esas-2017/1115 Karar sayılı kararının HMK 353/1-a.6 maddesi gereğince ortadan kaldırılmasına ve ayrıca satış masrafının ne kadar olduğunun icra müdürlüğünden sorularak mevcut duruma göre vs. itirazların incelenmek üzere dosyanın ait olduğu mahkemeye iadesine hükmolunduğu görülmektedir.
 
@@ -120,9 +142,13 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2023/106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919408000)
+
 (Değişik: 9/11/1988-3494/22 md.) İhalenin feshini, Borçlar Kanununun 226 ncı maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde isteyebilirler. İlgililerin ihale yapıldığı ana kadar cereyan eden muamelelerdeki yolsuzluklara en geç ihale günü ıttıla peyda ettiği kabul edilir. İhalenin feshi talebi üzerine tetkik icra mahkemesi talep tarihinden itibaren yirmi gün içinde duruşma yapar ve taraflar gelmeseler bile icap eden kararı verir. Talebin reddine karar verilmesi halinde icra mahkemesi davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahküm eder. (Ek cümle: 17/7/2003-4949/38 md.) Ancak işin esasına girilmemesi nedeniyle talebin reddi hâlinde para cezasına hükmolunamaz." şeklinde düzenlenmiştir.
 
 ## Yargıtay HGK 2022/1582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870268900)
 
 Uyuşmazlığın çözümünden önce belirtmek gerekir ki icra mahkemesi kararları kural olarak maddi anlamda kesin hüküm teşkil etmemekle birlikte, aynı takip dosyası nedeniyle, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmek koşuluyla sonraki şikâyet yönünden birbirlerine karşı kesin hüküm teşkil ederler.
 
@@ -134,11 +160,15 @@ Borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yuka
 
 ## Yargıtay HGK 2022/873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794711900)
+
 İcra ve İflas Kanunu’nun 125. maddesi ve İcra ve İflas Kanunu Yönetmeliği'nin 49. maddesine göre düzenlenen arttırma şartnamesine taşınmazın üzerindeki irtifak hakları, taşınmaz mükellefiyetleri, ipotekler, ipotekli borç senetleri, irat senetleriyle birlikte satıldığı ve borçlunun bu taşınmaz ile temin edilmiş şahsi borçlarının da alıcıya intikal edeceği, taşınmazın tapu kaydı ve niteliği, tapu sicilindeki diğer bilgiler yazılır. İİK'nın 124. maddesine göre arttırma şartnamesi arttırmadan önce en az on gün süreyle icra dairesinde herkesin görmesi için açık bulundurulur. İİK'nın 128. maddesine göre düzenlenen mükellefiyetler listesi de şartnamenin ekidir. Taşınmazı açık arttırmada satın alan kişi (alıcı), onu artırma şartnamesine göre iktisap eder. Artırma şartnamesinde (ve onun bir bölümü olan mükellefiyetler listesinde) yazılı olmayan mükellefiyetler alıcıya geçmez. Yani arttırma şartnamesi alıcı için tapu sicili hükmündedir. Burada TMK’nın 1020. maddesinin son fıkrasında yazılı "kimse tapu sicilinde bir kaydı bilmediğini ileri süremez" hükmü uygulanmaz (Kuru, s. 653).
 
 İhalenin feshi istemi bir çeşit şikâyet olduğu hâlde İİK'nın 134. maddesi ihalenin sonucunu, kimlerin ihalenin feshini isteyebileceğini, ihalenin feshi sebeplerini ayrıntılı olarak düzenlemiştir. Aynı maddenin 7. fıkrasına göre cebri icra yolu ile yapılan satışların feshi şikâyet yolu ile icra mahkemelerinden istenebilir. Anılan fıkra hükmüne göre ihalenin feshinin istenebilmesi için ilgili olması ve bu ilgilinin yolsuzluk neticesinde kendi menfaatlerinin ihlâl edildiğini ispat etmesi gerekir. Ancak her hukukî yararı olan değil, hukukî yararı olanlar içerisinde "ilgili" konumda bulunan kişilerin şikâyet yolu ile ihalenin feshi hakkı olduğu düzenlenmiştir. İİK'nın 134. maddesinin 2. fıkrası hükmünde ihalenin feshini isteyebilecek olanlar sınırlı (tahdidî) olarak sayılmıştır. Bu hükme göre “İhalenin feshini, Borçlar Kanunu’nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler, yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren 7 gün içinde isteyebilirler”.
 
 ## Yargıtay HGK 2022/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759685500)
 
 Davacı alacaklı vekili sözlü kira ilişkisine dayanarak yeni malik sıfatıyla davalı hakkında 28.11.2014 tarihinde başlattığı haciz ve tahliye istekli icra takibinde 2014 Ekim- Kasım aylarının aylık 750-TL den kiraların ödenmediğini ileri sürerek tahsilini istemiştir. Davalı borçlu icra takibine itiraz etmemiş ve yargılamaya gelmemiştir. Mahkemece kira borcunun ödenmediği icra dosyası içeriği ile sabit olmakla davanın kabulü ile davalının taşınmazdan tahliyesine karar verilmiştir.
 
@@ -152,6 +182,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2021/1672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744312600)
+
 Borçluların ileri sürdüğü takip dayanağı kredi sözleşmesinin asıl borçlusu reşit olmadığından geçersiz olduğu, bu nedenle kefillerin de sorumluluğunun olmadığı iddiası, borcun doğmadığına ilişkin olup borca itiraz niteliğindedir. Bu husus takip talebi üzerine icra müdürlüğünce kendiliğinden inceleme konusu yapılamaz. Şayet borçlunun velisi veya vasisi tarafından takipte taraf olma ehliyetinin bulunmadığı ileri sürülür ise bu durumda borçlunun ehliyetsizliği iddiası şikâyet niteliğinde ve kamu düzenine ilişkin olduğundan icra mahkemesinden takibin iptali istenebilir.
 
 O hâlde borçluların ileri sürdüğü itirazın İİK’nın 62. maddesinin 1. fıkrası uyarınca ödeme emrinin tebliğinden itibaren yedi gün içinde icra müdürlüğüne bildirilmesi gerekir. Borca itirazın icra müdürlüğü yerine icra mahkemesine yapılması sonuç doğurmayacağından icra mahkemesince istemin reddi gerekir.
@@ -161,6 +193,8 @@ O hâlde borçluların ileri sürdüğü itirazın İİK’nın 62. maddesinin 1
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/1610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737147300)
 
 Borçlunun icra mahkemesine başvurusu bu hâli ile İİK’nın 170/a maddesi kapsamında takibe konu senedin kambiyo senedi niteliğinde olmadığına yönelik şikâyet niteliğindedir. Takibe dayanak senette teminat kaydı var ise de neyin teminatı olduğu belirtilmediğinden bu kayıt senedin kambiyo vasfını etkilemez. Takibe dayanak senet TTK’nın 776. maddesinin 1. fıkrasının (b) bendine göre kayıtsız ve şartsız belirli bir bedeli ödemek vaadini içermekte olup, kambiyo senetlerine özgü haciz yolu ile takip yapılmasında usulsüzlük bulunmamaktadır.
 
@@ -172,6 +206,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukar
 
 ## Yargıtay HGK 2021/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726564100)
+
 Hukuka veya ahlaka aykırı yollara başvurularak ihalenin sağlıksız bir şekilde yapılmasına neden olunmuş ise İİK'nın 134. maddesinin 2. fıkrası ile TBK’nın 281. maddesi uyarınca her ilgili ihalenin feshini isteyebileceğinden, şikâyetçi ihalenin feshini istemekte kişisel yararı olduğunu ispat edemese dahi ihalenin feshine karar verilmesi gerekir.
 
 …
@@ -180,10 +216,14 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2021/1321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720125700)
+
 İcra ve İflas Kanunu’nun 134. maddesinin 2. fıkrasına göre ihalenin feshini isteyebilecek kişilerin, somut bir olayda ihalenin feshini isteyebilmesi için, ihalenin feshedilmesinde hukukî yararı (menfaati) bulunması şarttır (dava şartı). Yani, ihalenin feshini isteyen kişinin somut bir ihalenin feshi sebebine (yolsuzluğa) dayanması ve bu yolsuzluk nedeniyle menfaatinin ihlâl edilmiş (zarar görmüş) olması gerekir. Kanun bu hukukî yarar şartını şu şekilde düzenlemektedir: "İhalenin feshini şikâyet yolu ile talep eden ilgili, vâki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" (İİK m. 134/8). Meselâ satışa daha çok isteklinin katılması için konulmuş bir kanun hükmü yanlış uygulanmış veya hiç uygulanmamış olması hâlinde, borçlunun ihalenin feshini istemekte hukukî yararı vardır.
 Satılan mal muhammen bedelin üstünde bir bedelle satılmış olmakla beraber, yapılan usulsüzlük (yolsuzluk) malın daha yüksek bedelle satılmasını önlemiş ise (yani ihalenin feshi sebebi olarak dayanılan yolsuzluk yapılmamış olsa idi, mal daha yüksek bir bedelle satılabilecek idi ise), malın daha yüksek bir bedelle satılamamış olmasından zarar görmüş olan ilgilinin (meselâ borçlunun), ihalenin feshini istemekte hukukî yararı vardır (Kuru, s. 714-715).
 
 ## Yargıtay HGK 2020/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615793600)
 
 Rehin hakkına dayanan istihkak davasının amacı, haczedilen mal üzerinde davacının rehin hakkının varlığını tespit ettirmek ve böylece haczin rehin hakkını etkilememek koşulu ile yapılması olanağını sağlamaktır (Güneren, A.: İcra ve İflas Hukukunda İstihkak Davaları ile Tasarruf İptal Davaları, Ankara 2014, s. 150). İİK'nın 115. maddesinde belirtildiği üzere artırma bedelinin satış isteyen haciz alacaklısının alacağına rüçhanı (önceliği) olan muaccel ipotek alacaklarının toplamının üzerinde olması hâlinde ihale yapılabilir. Böylece rehin hakkı sahibi mahcuz malın satışında rehinli alacağını tam olarak tahsil edebilir.
 
@@ -198,9 +238,13 @@ Rehin hakkına dayanan istihkak davasının amacı, haczedilen mal üzerinde dav
 
 ## Yargıtay HGK 2020/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602106700)
+
 İİK’nın 96 ve bunu izleyen maddelerinde düzenlenen istihkak davaları menkul mallar için uygulanmaktadır. Takip borçlusunun borcundan dolayı tapu sicilinde üçüncü kişi adına kayıtlı bulunan taşınmaz haczedilir ise taşınmaz üzerine konulan haczin kaldırılması istemi icra memurun işlemine yönelik şikâyet niteliğinde olduğundan üçüncü kişi süresiz şikâyet yoluna başvurarak haczin kaldırılmasını isteyebilir. (HGK’nın 24.09.1997 tarihli ve 1997/15-461 E., 1997/729 K.; 13.06.2001 tarihli ve 2001/12-461 E., 2001/1516 K.; 31.03.2004 tarihli ve 2004/12-198 E., 2004/183 K. sayılı kararları)
 
 ## Yargıtay HGK 2019/1332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579518800)
 
 Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK)'nun 111. maddesine göre şikâyet ve istihkak davasının terditli açılıp açılamayacağı, burada varılacak sonuca göre mahkemenin 26.03.2013 tarihli kesin süreye ilişkin ara kararının HMK'nın 94. maddesine uygun olup olmadığı, mahkemece istihkak iddiasının reddi talebi yönünden harcın tamamlatılarak istihkak davası prosedürü çerçevesinde inceleme yapılıp yapılamayacağı noktasında toplanmaktadır.
 
@@ -213,6 +257,8 @@ Diğer yandan, icra müdürü tarafından kendisine süre verilen alacaklı bu 7
 HMK’nın 111/2 fıkrası hükmüne göre mahkemece, davacının asli talebinin esastan reddine karar vermedikçe fer’i talebini inceleyemez ve hükmü bağlayamaz.
 
 ## Yargıtay HGK 2019/838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520463600)
 
 Yerel Mahkemece; ihale tutanağında ihalenin başlama ve bitiş saatlerinin gösterildiği, tutanakta tellal tarafından üç kere bağırıldığının belirtildiği yine ihale tutanağının altının tellal, ihale alıcısı ve icra memuru tarafından imza edildiği, ihaleye ilişkin ilanın tirajı yüksek gazetelerin birinde ilan edildiği, yapılan ihalede herhangi bir usul ve yasaya aykırılık bulunmadığı, borçlunun şikâyet dilekçesinde ihalenin feshi nedeni olarak ileri sürdüğü konuların yerinde olmadığı, yapılan ihalede ihalenin feshini gerektiren bir nedenin bulunmadığı gerekçesiyle ihalenin feshine ilişkin şikâyetin reddi ile ihale bedelinin %10 u oranına para cezasının borçludan tahsiline karar verilmiştir.
 

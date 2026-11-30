@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870240800)
+
 Dolayısıyla mahkemece davacının 40.000.- TL'ye yönelik kabul beyanı dikkate alınmaksızın ve ikrar edilen bu hususun ıslah ile de düzeltilmesinin mümkün olmadığı gözetilerek, 40.000.- TL asıl alacak ve bu asıl alacak miktarına ilişkin işlemiş faiz alacağına yönelik davanın kısmen reddi gerekirken yazılı gerekçeyle davanın kabulüne karar verilmesi doğru görülmemiş kararın bu nedenle bozulması gerekmiştir. ..." gerekçesi ile davalı vekilinin sair temyiz istemlerinin reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının davalı yararına bozulmasına karar verilmiştir. Bozma ilamı üzerine dava dosyası Dairemiz yukarıdaki esas sırasına kaydolmuş, usule uygun yargılama yapılarak bozma ilamına uyulmasına karar verilmiştir. Yargıtay 11. Hukuk Dairesi'nin 13/09/2022 tarihli 2021/1792 Esas- 2022/5799 Karar sayılı bozma ilamına uyma kararı doğrultusunda inceleme ve yargılama yapılmıştır. Dava; 57.000-TL bedelli iki adet bonoya dayanılarak davacı aleyhine başlatılan icra takibinden dolayı, davacının davalıya 74.000-TL borçlu olmadığının tespiti istemine ilişkindir.
 Davaya konusu bonolar altındaki imzanın, davalının murisine ait olmadığı belirlenmiş ise de, dava dilekçesinde davacı vekili 40.000-TL'yi kabule yönelik olarak davalı alacaklının mahkeme zabıtlarına giren resmi beyanlarına istinaden takibe mesnet tutulan iki adet 57.000-TL meblağlı senetten kaynaklanan gerçek bir borç bulunmadığını ve takibe mesnet senetlerden bir tanesinin teminat senedi olarak alındığının beyan edilmesi ve yine daha sonra verdiği resmi ifade de davacı borçludan 40.000-TL alacağı bulunduğu beyanı da dikkate alındığında, davacının 74.000-TL borcunun bulunmadığına dair menfi tespit talebi bulunduğu belirlenmiştir. Dolayısıyla mahkemece, davacının 40.000-TL'ye yönelik kabul beyanı dikkate alınmalı ve ikrar edilen bu hususun ıslah ile de düzeltilmesinin mümkün olmadığı gözetilmelidir.
 
@@ -32,6 +34,8 @@ Esas sayılı dosyası kapsamında davacıların davalıya 34.000-TL asıl alaca
 Esas sayılı takipte davacıların davalıya 40.000-TL asıl alacak ve 31.518-TL işlemiş faiz ile buna tekabül eden takip fer'ileri yönünden menfi tespit isteminin reddine, takibin bu miktarlar üzerinden kaldığı yerden devamına, ihtiyati tedbire hükmedilmesi ve uygulanmasının icra takibine etkisi dikkate alınarak davanın kısmen reddedilen miktarı gözetilerek davalının tazminat isteminin kısmen reddedilen hüküm yönünden kısmen kabulüne, kısmen reddine hükmolunan alacağın %20'si oranında 14.303,60-TL tazminatın davacıdan tahsiliyle davalıya verilmesine hükmolunmuş, neticeten Yargıtay bozma ilamı gereğince karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Gaziantep BAM 11. HD 2023/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881859500)
 
 Davalı vekili, yetki itirazlarının olduğunu, yetkili mahkemenin .......
 
@@ -49,6 +53,8 @@ Mahkemece, davanın kabulü ile; davacının ...... şubesine ait ....... keşid
 
 ## İstanbul BAM 43. HD 2023/13 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865589700)
+
 Dava, faturaya dayalı alacaktan dolayı borçlu olunmadığının tespiti davasıdır.
 
 …
@@ -64,6 +70,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 16. HD 2022/2083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842948100)
+
 İLK DERECE MAHKEMESİNİN KARARI: "....Davanın kabulü ile davacıların İstanbul Anadolu ... İcra Müdürlüğünün ...
 
 …
@@ -74,6 +82,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2022/1750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854545400)
 
 Davacı vekili, Ankara 12. İcra Müdürlüğü'nün 2013/248E sayılı icra dosyası ile müvekkili aleyhine icra takibi yapıldığını, takibe dayanak bononun müvekkilinden hile ile alınan senetlerden olduğunu, sonradan boş kısımlarının doldurularak davalı tarafından icra takibine konu edildiğini, müvekkilinin şikayeti üzerine Ankara 2. Ağır Ceza Mahkemesi'nin 2014/7 E. sayılı dosyası ile dava dışı kişiler hakkında dolandırıcılık iddiası ile açılan davanın halen derdest olduğunu, davalının da bu kişilerle bağlantılı olarak dava konusu senedi icra takibine konu ettiğinden bahisle savcılığa suç duyurusunda bulunduğunu belirterek HMK 290/1 maddesi gereğince teminatsız olarak ihtiyati tedbir kararı verilmesini talep etmiştir.
 
@@ -89,6 +99,8 @@ Yine her nekadar menfi tespit davası İİK da özel olarak düzenlenmiş ise de
 
 ## Trabzon BAM 4. HD 2022/1272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847067200)
+
 Davacılar vekili dava dilekçesinde özetle; davalı alacaklı tarafından müvekkili ... aleyhine (Davacının ölümü sonrasında mirasçıları davaya devam etmiş olmakla) Trabzon 2.
 
 …
@@ -101,6 +113,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacılar vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun HMK'nun 353/(1)-b-1. maddesi gereğince esastan reddine dair aşağıda belirtilen şekilde karar verilmiştir.
 
 ## İzmir BAM 13. HD 2022/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771828000)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ: İlk derece mahkemesince; davacının davalıya karşı açtığı menfi tespit davasının kesin hüküm bulunması nedeniyle HMK 114/1-i maddesi gereği dava şartı yokluğundan usulden reddine karar verilmiştir.
 
@@ -133,6 +147,8 @@ Davacı Bursa 19. İcra Müdürlüğünün................esas sayılı dosyası
 Her ne kadar davalı tarafça icra hukuk mahkemesinde takipsiz bırakılan ............... esas sayılı dosya nedeniyle derdestlik itirazında bulunulmuş ise de; İcra Hukuk Mahkemesi kararları maddi anlamda kesin hüküm teşkil etmeyeceği için İcra Hukuk Mahkemesinde açılan davanın işbu dosyada genel mahkeme sıfatıyla bakılan menfi tespit davası yönünden derdest sayılmayacağı nazara alınarak davalı vekilinin bu yöndeki itirazı yerinde değildir.
 
 ## İstanbul BAM 16. HD 2020/583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575691400)
 
 GEREKÇE: Dava, İİK'nun 72.maddesi uyarınca açılan menfi tespit davasıdır. Dosya içeriğinden, davacı tarafın aynı zamanda icra hukuk mahkemesinde de takibin iptali için dava açtığı ve yargılama sonunda bonoların finansal kiralama sözleşmesinin teminatı olduğu ve davalı tarafın fazladan talepte bulunduğu gerekçesiyle takibin iptaline karar verildiği, kararın Yargıtay 12.Hukuk Dairesi'nce onanarak kesinleştiği anlaşılmıştır. Her ne kadar icra mahkemesince takibin iptaline karar verilmiş ve bu karar kesinleşmiş ise de, icra mahkemeleri dar yetkili mahkemeler olup kural olarak verdikleri kararlar maddi anlamda kesin hüküm teşkil etmezler. Ayrıca huzurdaki davanın dayanağı ise İİK'nun 72.maddesi uyarınca açılan menfi tespit davasıdır. Eldeki davada davacı tarafın bonolar nedeniyle borçlu olup olmadığının tespiti için yargılamaya devam edilmesi gerekir. Takibin iptal edilmesi huzurdaki davayı konusuz bırakmaz. Zira bu davada değerlendirmesi yapılacak husus, davacı tarafın bonolar nedeniyle borçlu bulunup bulunmadığına ilişkindir.
 Öte yandan icra mahkemesince bonoların teminat bonosu olduğu ve fazladan bedel talep edildiğine ilişkin kararı ise az önce de belirtildiği üzere maddi anlamda kesin hüküm teşkil etmeyeceği için huzurdaki davada ayrıca değerlendirilmesi gerekir. Dolayısıyla huzurdaki davada mahkemece taraf delillerinin usulüne uygun bir şekilde toplanıp ispat külfetinin hangi yana düştüğünün tespitinden sonra tüm deliller birlikte değerlendirildikten sonra varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır. Hal böyle olunca davalı vekilinin bu yönlere ilişkin istinaf talebinin kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.

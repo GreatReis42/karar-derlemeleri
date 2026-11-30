@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2023/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885750900)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -38,6 +40,8 @@ Dava konusu kambiyo senetlerine mahsus haciz yolu ile icra takibine konu edilen 
 
 ## İstanbul BAM 16. HD 2023/437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872809000)
+
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesinin 14.10.2022 tarihli ara kararında; "...İİK 72/3 mad. uyarınca takipten sonra açılan menfi tespit davalarında tedbir yolu ile takibin durdurulmasına karar verilemeyeceği gibi İİK 72/3 mad. uyarınca teminatsız olarak da tedbir kararı verilemeyeceği ayrıca Mahkememizin 30/09/2022 tarihli tensip tutanağının 9/A başlıklı ara kararı uyarınca harç eksikliğinin de tamamlanmadığı anlaşılmakla bu aşamada davacı vekilinin ihtiyati tedbir talebinin reddine..."karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekil
 
 ## Ankara BAM 22. HD 2023/389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882502000)
+
 Mahkemece toplanan delillere ve tüm dosya kapsamına göre, davacıların bonoların vade ve tanzim tarihlerinin boş olarak keşide edildiği ve sonrasında anlaşmaya aykırı olarak doldurduğunu iddia ettiği, iddianın ileri sürülüş şekli itibariyle iddianın tahrifat iddiası değil bonoların anlaşmaya aykırı doldurduğu iddiası olduğu, davacıların iddiasını yazılı delille ispat edemediği, yine ödeme iddiası yönünden yapılan değerlendirmede bedel ve vade tarihleri örtüşmediğinden bonoların 20/02/2002 tarihli protokol kapsamında kalmadığı, ödeme iddiasının da yazılı delille ispat edilemediği, davacıların yemin teklif etme hakkını kullandığı, davalı ...'in usulüne uygun yemini eda ettiği gerekçesiyle asıl ve birleşen davanın reddine karar verilmiştir.
 
 …
@@ -61,6 +67,8 @@ Somut olayda, davacıların senette boş olan keşide tarihi ve vade tarihinin d
 verilmiştir.
 
 ## İstanbul BAM 16. HD 2023/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866505300)
 
 İLK DERECE MAHKEMESİNİN KARARI: ".... davacının sübut bulmayan davasının tümden reddine, davacı lehine verilen tüm tedbir kararlarının 17/12/2020 tarihi itibari ile tümden kaldırılmasına, davalı aleyhine infaz edilen ve duran bir icra takibi olmadığından davalı lehine tazminat kararı verilmesine yer olmadığına..." karar verilmiştir.
 
@@ -97,6 +105,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 16. HD 2022/1745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816187800)
+
 İNCELEME \*Dava konusu 90.000TL bedelli 20.04.2014 tanzim 20.07.2014 vade tarihli nakden kaydı olan bonoda davacı ... keşideci, ... lehtar olarak yer almaktadır. Davalı tarafça 90.000TL bedelli senede dayalı olarak davalı aleyhine 90.000TL asıl alacak 14.728,29TL işlemiş faiz ki toplam 104.748,29TL alacağın ticari faizi ile tahsili istemi ile takip başlatılmıştır. \*Davacının şikayeti üzerine davalı hakkında Bakırköy Cumhuriyet Başsavcılığı'nın 11/05/2016 tarihli iddianamesiyle "Açığa İmzanın Kötüye Kullanılması" suçundan kamu davası açıldığı, Bakırköy 11. Asliye Ceza Mahkemesi'nin 2016/338 E.- 2017/642 K.sayılı ilamı ile davalı hakkında atılı suçtan neticeten hükmün açıklanmasının geri bırakılmasına karar verildiği, karara yapılan itirazın Bakırköy 7. Ağır Ceza Mahkemesi tarafından reddi üzerine hükmün 23/11/2017 tarihinde kesinleşmiş olduğu anlaşılmıştır. \*Davacının "Senedin bedelsizliği, teminat senedi oluşu" iddiası ile açtığı davada İstanbul Anadolu 5. İcra Hukuk Mahkemesi'nin 2016/387 E 2017/533 K.sayılı ilamı ile davanın reddine karar verildiği, bu hükmün istinaf başvurusunun esastan reddine karar verildiği görülmüştür.
 
 …
@@ -104,6 +114,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İzmir BAM 21. HD 2022/1370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775049900)
 
 Davacı vekili, davacının ev arkadaşı olan dava dışı ...'in arkadaşı olan davalı ..., davacıdan, arkadaşı olan ve son zamanlarda arası bozulan dava dışı ... ile aralarını düzeltmesini istediğini, davacının kabul etmemesi üzerine, davalının davcıyı silahla tehdit ederek, daha önce vermiş olduğu 1.500,00 TL borca karşılık boş senet imzalattığını, bilahare onun bilgisi ve rızası dışında gerçek borç miktarının çok üzerinde miktar (50.000 TL) yazmak suretiyle senedi doldurarak davacı hakkında İzmir 25. İcra Dairesi'nde 2016/15166 esas sayılı dosya numarasıyla icra takibi yaptığını, bu eylem neticesinde davacının, davalıdan şikayetçi olduğunu, yapılan yargılama sonunda İzmir 9.
 
@@ -117,6 +129,8 @@ Dosyadaki kayıt ve belgelerden; davalı tarafından, davacı aleyhine İzmir 25
 Asliye Ceza Mahkemesinin 2019/471 esas - 2019/860 karar sayılı ilamı ile, "... sanık ...'ın olay öncesi arkadaşlık yaptığı ...'in arkadaşı olan katılan ...'a borç olarak 1500 TL paraya karşılık, ...'in kendisinden ayrılması üzerine buna sinirlenerek geldiği katılanın ikametgahında ona ... ile aralarını düzeltmesini söylediği, katılanın kabul etmemesi üzerine üzerinde bulundurduğu senedi çıkararak alacak miktarını boş bırakmak suretiyle katılana imzalattıktan sonra bilahare senedi katılanın bilgisi ve rızası dışında 50.000 TL olarak düzenleyip hakkında icra takibi başlattığı, ..." gerekçesiyle, 5237 sayılı TCK’nın 209/1. maddesinde belirtilen açığa imzanın kötüye kullanılması suçundan cezalandırılmasına dair verilen hükmün açıklanmasının geri bırakılması kararının 31.10.2019 tarihinde kesinleştiği anlaşılmaktadır.
 
 ## İzmir BAM 17. HD 2022/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765529000)
 
 Davalı vekili 18/01/2018 tarihli cevap dilekçesinde özetle; Davaya konu senetler üzerinde nakden ibaresinin bulunduğunu, teminata(güvence) ilişkin bir ibarenin bulunmadığını, kambiyo senedi olan bononun illetten mücerret olduğunu, davacının takibe konu bononun güvence amaçlı verildiğini ispat etmesi gerektiğini, ancak bu hususun davacı tarafça hiçbir delille ispat edilememiş olduğunu , Yargıtay’ın yerleşmiş içtihatlarında da davacı tarafın bu iddiasını ispat etmesi gerektiğinin kabul edildiğini, dilekçeleri ekinde dosyaya ibraz etmiş oldukları Yargıtay 19. Hukuk Dairesi 2015/13764 E.
 
@@ -135,6 +149,8 @@ Bu sebeple mahkemece, davalının senedin veriliş nedenini talil ettiği gerek�
 
 ## Adana BAM 9. HD 2022/663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763376800)
+
 Davalı vekili cevap dilekçesi ile; davacının dosyaya konu borcu ödememek adına, tamemen asılsız ve gerçek dışı beyanlarla önce davalıya tehdit ve zorla senet imzalatma ve yağma suçlarından şikayette bulunduğunu, fakat bunlar hakkında Mersin 2. Ağır Ceza Mahkemesi'nde yapılan yargılama sonucunda davalının masum olduğunun ortaya çıktığını ve beraat kararı verildiğini, davacı tarafın tamamen borcu ödememek için borcun nedenini başka yere çekip sürekli olarak zorla imzalatılan senet borcu olduğu iddiasında bulunduğunu, davalının mevcut alacağını uzun süre alamayınca icra takibine geçtiğini, davacı tarafın haksız itirazlar, şikayetler ve davalar yoluna geçtiğini, davacı hakkında Mersin 4.
 
 …
@@ -142,6 +158,8 @@ Davalı vekili cevap dilekçesi ile; davacının dosyaya konu borcu ödememek ad
 Mersin 2. Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ... Karar sayılı kararı ile; her ne kadar davacı tarafından davaya konu icra dosyasında takip konusu edilen senetteki imzanın zorla attırıldığı ve açığa imza atılmış senedin sonradan doldurulduğu iddiasıyla menfi tespit davası açılmış ise de; davaya konu senedin zorla doldurulduğuna dair delil mevcut olmadığı, bu hususta açılan ceza davasının da beraatla sonuçlanarak kesinleştiği, açığa imza atanın, senedin sonradan doldurulmasına rıza göstermiş sayılacağı, aksinin ancak yazılı delil ile ispat edilebileceği, senedin sonradan doldurulduğu hususunda da delil mevcut olmadığı kanaatine varılmakla davanın reddine, davanın alacaklı lehine sonuçlanması ve alacaklının ihtiyati tedbir nedeni ile alacağını geç almasından kaynaklı zararı göz önüne alınarak, İİK'nun 72/4 maddesi gereğince takip konusu asıl alacağın %20'si oranında tazminatın davacıdan alınarak davalıya verilmesine karar verildiği anlaşılmıştır.
 
 ## İzmir BAM 11. HD 2022/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739038700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece duruşma açılarak yapılan inceleme neticesinde, 07.07.2021 tarih ve 608 sayılı HSK kararı uyarınca Muğla Asliye Ticaret Mahkemelerinin faaliyete geçip Muğla İl sınırlarının yetki alanı olarak belirlendiğini, yetki itirazının yerinde olmadığı, alacağın %15 oranında teminatın sunulduğu takdirde ihtiyati haciz verildiği, itiraz edenin diğer itiraz sebeplerinin 2004 sayılı İİK 265 maddesinde sayılan sebeplerden olmayıp yargılamayı gerektirdiği sonuç ve kanaatine varılarak itirazın reddine karar verilmiştir.
 
@@ -187,6 +205,8 @@ Takibe dayanak emlak hizmeti verilmesi sırasında teminat olarak imzatılan sen
 Ankara 1.Asliye Ticaret Mahkemesi'nin 2017/511 Esas 2019/198 Karar sayılı 06/03/2019 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/1822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690353100)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 3.
 
@@ -237,6 +257,8 @@ Hal böyle olunca, mahkemece bankacı bilirkişiden banka kayıtları üzerinde 
 Ankara 11. Asliye Ticaret Mahkemesi'nin 22/10/2019 tarih ve 2018/686 Esas 2019/824 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/1416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668875500)
 
 DAİREMİZİN KARARI; Dairemizin 26/11/2020 tarihli 2020/1959 Esas-2020/2031 Karar sayılı kararıyla; "İhtiyati tedbire konu olan takip konusu bonoda davacının imza inkarı olmayıp, dava dışı kişi ile olan anlaşmasına aykırı doldurulduğu iddiasına dayandığı, dava dışı kişinin yazılı beyanının, kanunun aradığı anlamda yazılı delil olmadığı, senedin kurucu unsuru olan keşideci imzasının ikrar edildiği, açığa atılan imzanın anlaşmaya aykırı doldurulduğu yönündeki iddianın kesin delille ispatının gerektiği, geçici hukuki koruma yargılaması açısından ispat vasıtalarına bakıldığında ;dava dışı kişinin yazalı beyanı dışında henüz bu yönde bir delil bulunmadığı, ihtiyati tedbire vaki itirazın kabul edilmesi gerektiği" gerekçesiyle; davalı istinaf başvurusunun kabulüne, mahkemenin itirazın reddi kararının kaldırılmasına, davalının tedbire itirazının kabulü ile, İstanbul 21. Asliye Ticaret Mahkemesi'nin 2019/316 D.iş sayılı tedbir kararının kaldırılmasına , karar verilmiştir. Davacı vekili 02/12/2020 tarihli dilekçesi ile; İstanbul C.Başsavcılığı'nın 2019/201833 sayılı soruşturmasında verilen yetkisizlik gerekçesi ve alınan uzman mütalaasına dayanarak tedbir talebinde bulunmuştur.
 

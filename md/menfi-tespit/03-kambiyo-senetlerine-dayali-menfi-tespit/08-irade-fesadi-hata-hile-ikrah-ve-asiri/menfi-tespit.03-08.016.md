@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 11. HD 2022/850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759225800)
+
 Davacı vekili;....tarihinde müvekkili ile müvekkili ile davalı şirket arasında akdedilen sözleşme gereğince sözleşmede kalem kalem yazılan mahiyeti belirli ...TL ve şifahen üzerinde anlaşılan ...TL karışık mal olmak üzere ...TL değerindeki malların ... tarihinde teslimi karşılığında, sözleşmenin imzalandığı ..tarihinde davacı şirkete 9 adet çek teslim edildiğini, malların sözleşmede belirtilen tarihte teslim edilmediğini, .... tarihinde davalı şirket tarafından.. TL fatura tutarında bir kısım mal teslim edildiğini ancak... TL tutarındaki malların teslim edilmediğini, malların gönderilmesi için davalı şirkete ....
 
 …
@@ -35,6 +37,8 @@ Mahkemece; ... tarihli bilirkişi raporunda davalı ile davacı arasında akdedi
 Dava dilekçesinde menfi tespit istenen çeklerden üçünün tarihi ... - ... ve ... olarak belirtilmişse de çek fotokopilerinin incelenmesinde .... numaralı çekin tarihinin..., ... numaralı çekin tarihinin ..., ... numaralı çekin tarihinin ...olduğu görülmektedir. Mahkemece dava dilekçesinde maddi hata yapıldığı, dava konusu çeklerin tarihinin ...-...-... olduğu gözetilerek hükümde çeklerin tarihinin ...-....-....olarak belirtilmesi gerekirken hatalı çek tarihleri belirtilmek suretiyle hüküm kurulması doğru olmamıştır.
 
 ## İzmir BAM 17. HD 2022/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765529000)
 
 Davalı vekili 18/01/2018 tarihli cevap dilekçesinde özetle; Davaya konu senetler üzerinde nakden ibaresinin bulunduğunu, teminata(güvence) ilişkin bir ibarenin bulunmadığını, kambiyo senedi olan bononun illetten mücerret olduğunu, davacının takibe konu bononun güvence amaçlı verildiğini ispat etmesi gerektiğini, ancak bu hususun davacı tarafça hiçbir delille ispat edilememiş olduğunu , Yargıtay’ın yerleşmiş içtihatlarında da davacı tarafın bu iddiasını ispat etmesi gerektiğinin kabul edildiğini, dilekçeleri ekinde dosyaya ibraz etmiş oldukları Yargıtay 19. Hukuk Dairesi 2015/13764 E.
 
@@ -53,6 +57,8 @@ Bu sebeple mahkemece, davalının senedin veriliş nedenini talil ettiği gerek�
 
 ## Kayseri BAM 6. HD 2022/786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744146100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Dava menfi tespitten kaynaklanan istirdat davası niteliğindedir. Senedin lehtarı ... olup, davalı bankaya ciro etmiştir.
 
 …
@@ -66,6 +72,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 23/11/2021 tari
 
 ## Bursa BAM 1. HD 2022/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764429200)
+
 Davalı Seç İnşaat Ltd. Şti.
 
 …
@@ -75,6 +83,8 @@ Mahkemece; ipoteğin haksız olarak paraya çevrilmesi nedeniyle uğranılan zar
 Kararın istinaf edilmesi üzerine, dairemizce; İİK. 72. maddede düzenlenen bir yıllık sürede istirdat davası açmayan borçlu hata sonucu ödeme yaptığını kanıtlayarak sebepsiz zenginleşme davası açabileceği gibi sözleşmeden kaynaklı tazminat davası açmasına engel bir durum bulunmadığı gözetildiğinde işin esasına girilerek taraf iddia ve delilleri değerlendirilmek suretiyle hüküm kurulması gerekirken davanın istirdat olarak nitelendirilip hak düşürücü sürenin geçirildiğinden bahisle davanın reddi yerinde görülmediğinden davacı vekilinin istinaf başvurusunun kabulü ile kararın HMK/353/1-a-6 maddesi gereğince kaldırılarak davanın yeniden görülmesi için mahkemesine gönderilmesine karar verilmiştir.
 
 ## Erzurum BAM 3. HD 2022/737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756454900)
 
 Davalı vekili, Eski Genel Müdürlüğü ekipleri tarafından yapılan rutin kontroller sırasında ... blokta abonesiz sayaçlı su kullanımı tespit edildiğini, davacının babasına ait iş yerinde kiracıların abonesiz su kullanımı yaptığını ikrar ettiğini düzenlenen faturanın Eski Tarifeler ve Abone Hizmetleri Yönetmeliğine uygun olduğunu savunarak davanın reddini istemiştir.
 
@@ -88,6 +98,8 @@ Davalı vekilinin istinaf itirazlarının 6100 sayılı HMK'nın 353/1-b.1 madde
 
 ## Sakarya BAM 4. HD 2022/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739989200)
+
 Davalı vekili cevap dilekçesinde özetle; Gebze 4.
 
 …
@@ -95,6 +107,8 @@ Davalı vekili cevap dilekçesinde özetle; Gebze 4.
 Gebze Asliye Ticaret Mahkemesince yapılan yargılama sonucunda; "her ne kadar bono nedeniyle yapılan bir icra takibi söz konusu olsa da; temel ilişkinin taşınmazın satımından kaynaklı aldatmaya dayanması nedeniyle genel hükümlerin uygulanması gerektiği ve görevli mahkemenin Asliye Hukuk Mahkemesi olduğu anlaşıldığından, HMK' nun 115/2. maddesi gereğince dava şartı yokluğu sebebiyle davanın görev yönünden usulden reddine" dair karar verilmiştir.
 
 ## Adana BAM 9. HD 2022/346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741160300)
 
 Davalı tarafından cevap dilekçesi sunulmadığı anlaşılmıştır.
 
@@ -122,6 +136,8 @@ Aldatma ve aşırı yararlanma nedenleriyle sözleşmeyle bağlı olmadığına 
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729699700)
 
 Davalı tarafça, davacı vekilinin istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 
@@ -188,11 +204,15 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2021/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679507500)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE HMK'nın 355. maddesi uyarınca kamu düzeni ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan inceleme neticesinde; Dava, İİK 177/4. Maddesi gereğince doğrudan doğruya iflas istemine ilişkindir. Dosya kapsamından, İstanbul 6. Asliye Ticaret Mahkemesi'nin 2017/87 Esas, 2018/1368 Karar sayılı kararında davanın kısmen kabulü ile 481.820,00 TL'nin 30/01/2017 tarihinden işleyecek avans faizi ile birlikte davalıdan tahsiline karar verildiği, ilamın infazı için İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile ilamlı icra takibine başlandığı, icra emrinin borçlu şirkete tebliğine rağmen borcun ödenmediği, dosyaya sunulan icranın geri bırakılması kararı da bulunmadığı görülmektedir. Mahkemece, İİK'nın 177/son fıkrasında belirtilen şartların gerçekleştiği gerekçesiyle davalı şirketin iflasına karar verilmiş, davalı taraf süresinde karara karşı istinaf yoluna başvurmuştur. Uyuşmazlık, davanın dayanağı ilam gereğince davalının iflasının istenip istenemeyeceği noktasında toplanmıştır.
 Dava tarihinde yürürlükte bulunan 2004 sayılı İİK‘nun 177. maddesinde, “Doğrudan Doğruya İflas Halleri“ üst başlığı altında, “Evvelce takibe hacet kalmaksızın İflas”, “Alacaklının talebi” düzenlenmiştir. 177/1.fıkrada, aşağıdaki hallerde alacaklının evvelce takibe hacet kalmaksızın iflasa tabi borçlunun iflasını isteyebileceği ifade edilmiştir.Yasada belirtilen “4” bent ise sırasıyla,”1- Borçlunun malum yerleşim yeri olmaz, taahhütlerinden kurtulmak maksadıyla kaçar, alacaklıların haklarını ihlal eden hileli muamelelerde bulunur veya bunlara teşebbüs eder yahut haciz yoluyla yapılan takip sırasında mallarını saklarsa; 2-Borçlu ödemelerini tatil eylemiş bulunursa; 3-308. maddede ki hal varsa; 4-İlama müstenit alacak icra emriyle istenildiği halde ödenmemişse,..” şeklinde sayılmıştır. Bu maddedeki ilam kavramından her türlü ilamı değil, para ve teminat alacaklarına ilişkin ilamları anlamak gerekir. İİK'nın 177/4 maddesi gereğince doğrudan doğruya iflas davası açmak için kural olarak ilamın kesinleşmesine gerek yoktur.
 Ancak, takibin dayanağı ilam için istinaf mahkemesinden ya da Yargıtay'dan "icranın geri bırakılması" kararı alınması halinde ticaret mahkemesi, ilamın kesinleşmesini "bekletici mesele" yapmalıdır (Mahmut Coşkun, Konkordato ve İflas, 2. Baskı, sh 726) Somut olayda icra emrinin davalı şirkete tebliğine rağmen borcun ödenmediği, İİK'nın 177/4. maddesi gereğince doğrudan doğruya iflas davası açmak için kural olarak kararın kesinleşmiş olmasının gerek olmadığı, ilam için alınmış icranın geri bırakılması kararı bulunduğunun da ileri sürülmediği, davacının iflas avansını yatırdığı, ilanların yapıldığı, şirket temsilcilerinin dinlenmek üzere çağrıldıkları, ancak duruşmaya katılmayıp yazılı beyanda bulundukları anlaşıldığından mahkemece davalının İİK'nın 177. maddesi gereği iflasına karar verilmesi yerindedir. Açıklanan nedenler ile ilk derece mahkeme kararında hukuka aykırılık görülmediğinden davalı vekilinin istinaf talebinin HMK'nın 353/1.b.1 bendi gereğince esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2021/740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647565500)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava ; protokolden kaynaklı menfi tespit davasıdır. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacı yan haciz baskısı altında düzenlenen protokolün ikrah sebebine dayalı olarak iptali ile borçlu bulunmadığının tespitini ve ödenen paranın istirdadını talep etmektedir. İstinaf gerekçeleri kapsamında yapılan inceleme ve değerlendirmede ; mahkemenin davadaki uyuşmazlığı hatalı ve eksik tespit ettiği iddia edilmekte ise de ; davacının haciz baskısı altında imzalanan protokolden dolayı borçlu bulunmadığının tespitini istediği dilekçesinde net olup, ilk derece mahkemesinin de bundan farklı bir nitelendirme yapmadığı görülmektedir. Bu nitelendirmeye davacı yanın zapta yansımış bir itirazı olmadığı gibi, dilekçesinden varılan/ varılması gereken nitelendirme de bu şekildedir. Davacının davasını ispat bakımından toplanmasını istediği delil bilirkişi incelemesidir. Mahkemece hukuki nitelendirme ve değerlendirme mahkemeye ait olmakla, bilirkişi raporu alınmasına gerek görülmemiştir.
 Bu nedenle HMK uyarınca davacının sunmak isteyip de sunamadığı ve dilekçesinde bildirdiği ancak dosyada olmayan bir delili bulunmamaktadır. İncelenen protokol bir borcun üstlenilmesi protokolü olup, her iki taraf da tacir olmakla protokol içeriği ile bağlı oldukları, haciz esnasında davalı yan işyerinde kaydi/ fiili haciz yapılmadığı bu hususun haciz tutanağına geçtiği de sabittir. Ancak mahkemece gerekçeli kararda ; davacının icra kefili olduğu hususu kabul edilmiş olup bu husus doğru değildir. İcra kefilliği değil, protokol ile borcun üstlenilmesi söz konusudur. Bu nedenle gerekçe yönünden kararın kaldırılarak yeniden hüküm kurulmasına karar vermek gerekmiştir.
@@ -201,9 +221,13 @@ H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1- Davacı yanın istinaf başvur
 
 ## İstanbul BAM 14. HD 2021/617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654283200)
+
 Her ne kadar istinaf incelemesi için dosya Dairemize gönderilmiş ise de, inceleme konusu ilk derece mahkemesi kararına konu uyuşmazlık, takip konusu çekin tahrif edildiği ve hileli işlemle davalılara devri sağlanarak takibe konulduğu iddiasından kaynaklanmaktadır. Davacının menfi tespit talebi, davalılarla olan herhangi bir ticari ilişkiye dayanmamaktadır. Dava bu haliyle, ticari dava niteliğinde menfi tespit davası olduğundan, Hakimler ve Savcılar Kurulunun 25.06.2020 gün ve 564-586 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 16-44. Hukuk Dairesine ait olduğundan, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2021/486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643244100)
 
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; taraflar arasında ticari ilişki bulunmaksızın icra takibine konu bonodan ikrah nedeniyle İİK 72.maddesi uyarınca borçlu olmadığının tespiti talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümü kararlarından İstanbul Bölge Adliye Mahkemesi için düzenlenen iş bölümünün 16. ve 44. Hukuk Daireleri iş bölümü 2/c bendine göre; İİK' nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 16 ve 44. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 16. veya 44. Hukuk Dairesi' ne gönderilmesine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -233,6 +257,8 @@ Davalı vekili cevap dilekçesinde, davacı ...'ın ihalesini aldığı, bir ço
 Somut olayda, alınan bilirkişi raporu ve ek raporuna göre tarafların her ikisinin de lehine delil niteliği taşıyan defterlerinden, davacı defterlerine göre davacının 265.059,81.-TL, davalı defterlerine göre ile, 79.250,21.-TL alacaklı olduğu, ihtilaf konusu fatura ve nakit ödemeler esas alındığında, seçenekli olarak davalının takip dosyalarından 35.824,46.-TL borçlu ya da, 45.525,33.-TL fazla ödeme yaptığı belirlenmiş ancak mahkemenin raporları tahlil ve değerlendirmesinde hata yaptığı, alacak ve borç miktarlarının farklı olduğu bizatihi gerekçeli kararda zikredilerek bu miktarlar ayrıca belirtilmiş, kısa karar hüküm fıkrasına geçirilmiştir. Bu şekilde verilen bir kararda, gerekçe ile hüküm ve kısa karar arasında çelişki olup bu durum açıkça usul ve yasay aykırıdır.
 
 ## İstanbul BAM 16. HD 2021/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626314500)
 
 C-)İlk Derece Mahkemesi Kararı: İlk derece mahkemesince;"...her ne kadar davacı ...'in ... Şirketi'nin temsilcisi olduğu sicil kayıtlarından anlaşılsa da dava konusu çekte lehdar olan ... Şirketi'nin kaşesi ve şirket adına atılan imzanın bulunmadığı, ciro silsilesinin kopuk olduğu, öte yandan dosya kapsamında bulunan dava konusu çekin ...
 Bankası Marmara Şubesine ibraz edildiğini gösterir yazı içeriğine göre çekin keşide tarihinin 30/09/2007 tarihi olduğu, takas için 01/10/2007 tarihinde ibraz edildiği yine kayıtta çekin ''Hatalı çek muamelesiz iade'' şeklinde iadesinin yapıldığının yazıldığı, mahkememizce çek üzerinde grafolog bilirkişi incelemesi sonrası alınan raporda da çekin keşide tarihinde yıl hanesindeki 2009 bölümünde tahrifat olduğunun tespitinin yapıldığı, 30/09/2007 tarihinin 30/09/2009 olarak düzeltildiği yönünde tespit yapıldığı, bu haliyle çekin keşide tarihinde tahrifat yapıldığının mahkememizce kabul edildiği, dava dışı ... ile davalı ... arasındaki kambiyo taahhüt ve temel ilişkinin davamız konusu olmadığı, bu kişiler arasında çekin verildiği tarih itibariyle keşide tarihinin düzeltilmiş haliyle (tahrifat) geçerli olup olmayacağının bu kişileri bağlayacağı, davacı ...'in çekin gerçek keşide tarihi olan 30/09/2007 tarihi ile çekten sorumlu olduğu, bu tarih itibariyle çekin bankaya ibrazı sonrası ...

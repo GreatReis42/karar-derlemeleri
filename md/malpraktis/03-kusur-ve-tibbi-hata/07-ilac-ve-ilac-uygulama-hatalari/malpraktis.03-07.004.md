@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/4081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989747900)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının 20/04/2016 tarihinde popo bölgesine hacim kazandırmak, popo dolgunlaştırmak amacıyla müvekkili hekimin kliniğine başvurduğunu, davacı ile karşılıklı yapılan görüşmeler neticesinde her iki popoya toplam 500 gr Aquafilling uygulanması yapılmasına karar verildiğini, uygulama ile davacının iddialarının aksine bir gamzenin yok edilmesi değil poponun büyütülmesi ile dolgun hale getirilmesinin amaçlandığını, davacının iddia ettiği şekilde bir gamzesinin bulunmadığını, davacıya yapılan uygulamanın genel anestezi altında değil lokal anestezi ile yapılan ameliyatsız bir dolgu işlemi olduğunu, davacıya yapılacak işlem ile ilgili gerekli tüm tedbirlerin alındığını, uygulama sonrası yapılan kontrolde hiçbir problem görülmediğini, uygulama sonrası gerçekleştirilen ikinci kontrolde muayenesinde, davacının poposunun şeklini beğenmediğini, yeterli dolgunlukta olmadığını, tam olarak istediği alanların dolmadığını belirttiğini ve bunun için Dora Hospital' de muayene olup tekrar aynı dolgu olan Aquafilling dolgusunu yaptıracağını belirttiğini, müvekkili tarafından davacıya dolgu işlemi sonrası üç ay süreyle beklenmesi gerektiğinin, yeni bir
 dolgunun yapılması için dokuların yumuşamasının gerektiğinin, aşırı miktarlarda yapılacak dolgunun uygun görülmeyeceğinin izah edildiğini, davacının kendi isteği ile müvekkili hekim ile arasındaki tedavi ilişkisine son verdiğini ve müvekkilinin müdahale imkanının ortadan kaldırıldığını, ancak davacının tedavi ilişkisine son vermeden önceki dönemde yeterli hacim kaygısı haricinde hiçbir şikayeti bulunmadığını beyanla davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -34,6 +36,8 @@ ATK raporunda; "Dora Hastanesinin 17/05/2016 tarihli ve Op. Dr. ... adına kayı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014018400)
 
 Davacı vekili; müvekkilinin, davalı şirket tarafından işletilen hastaneye karın bölgesindeki şiddetli ... şikayeti sebebiyle başvurduğunu, muayeneyi yapan doktor eşliğinde hemşire tarafından davacıya her iki kalçasından iki adet ... kesici ilaç enjekte edildiğini, enjeksiyonun hatalı yapılması neticesinde davacıda siyatik sinir lezyonu oluştuğunu ve ... gücü kaybına uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla tedavi giderlerine karşılık 3.000,00 TL, kazanç kaybına karşılık 15.000,00 TL, ... gücü kaybına karşılık 6.000,00 TL, ekonomik geleceğinin sarsılmasından dolayı şimdilik 6.000,00 TL maddi tazminat ile 20.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -50,6 +54,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986112800)
 
 Davacı vekili; müvekkilinin göğsünde ağrı hissetmesi nedeniyle davalı hastanenin acil servisine gittiğini, muayene neticesinde iğne uygulanmasına karar verildiğini, diğer davalı hemşire tarafından kendisine iğne yapıldığını, iğne uygulamasının akabinde sol ayağında uyuşma hissettiğini ve hareket edemediğini, yapılan tedavinin hatalı olduğu düşünerek tüm kayıtlarını alarak ... Hastanesine başvuru yaptığını, yapılan muayene neticesinde kendisine yapılan iğne nedeniyle sinir ve doku kaybının oluştuğunun tespit edildiğini, ayrıca "düşük ayak" olarak tabir edilen durumun oluştuğunun tespit edildiğini, savcılığa şikayette bulunduğunu, yapılan iğne nedeniyle olay anından itibaren süregelen ağrılarının zaman zaman arttığını ve dayanılmaz boyuta ulaştığını, ...
 
@@ -69,6 +75,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/2620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960843400)
+
 Davacılar; davacı ...’ın davalı şirketin işletmekte olduğu hastanede fıtık ameliyatı olduğunu, ancak yapılan hatalı tıbbi uygulama sonucunda sol ayağında düşük ayak durumu oluştuğunu, tedaviden önce bilgi verilmediğini ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ...’ın ... gücü kaybı için 1.000,00 TL maddi tazminat ve 50.000,00 TL manevi tazminat, davacılar ... ve ... için 25.000,00'er TL manevi tazminat olmak üzere toplam 100.000,00 TL manevi tazminat ile HMK’nın 107 nci maddesine göre belirlenecek maddi tazminatın dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemişlerdir.
 
 …
@@ -85,6 +93,8 @@ Davacı, rapora karşı, hastanın rızası hususuna değinilmediği gerekçesi 
 Davacıların diğer temyiz itirazının kabulü ile; temyiz olunan Mahkeme kararının hüküm fıkrasının 3/b nolu maddesinin hükümden çıkartılmasına, yerine “ Davacılar kendilerine bir vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT hükümleri uyarınca hesaplanan davacı ... için 9.200,00 TL., davacı ... için 9.200,00 TL., davacı ... için 9.200,00 TL., vekalet ücretinin davalıdan alınarak ayrı ayrı davacılara verilmesine," rakam ve ifadelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963526600)
 
 Davacılar vekili dava dilekçesinde özetle; davacılardan ... ...’in davacılar ... ve ...'nın müşterek çocuğu olduğunu, davacı ...'ın davalı ... Gazi Hastanesi'nde diğer davalı Dr. ... ...'ın kontrolünde 10.01.2010 tarihinde doğduğunu, hamilelik döneminde tüm kontrol, muayene ve takibinin davalı Dr. ... ... tarafından davalı hastanede yapıldığını, davalı doktorun bebeğin anne karnında yanlış pozisyonda durduğunu tespit edemediğini, anne karnında gerekli müdahaleyi yapmaması sonucu ...'in sağ kolu eksik doğduğunu, bu durumun davalı doktorun mesleğin gerektirdiği gerekli ... ve ihtimamı göstermemesinden kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 2.000 TL, davacı ... için 2.000 TL maddi tazminata ve davacı ... için 40.000 TL, davacı ... için 15.000 TL ve davacı ... için 15.000 TL manevi tazminata karar verilmesini talep etmiştir.
 
@@ -104,6 +114,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2023/1017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935603000)
+
 Davacılar vekili; murisleri ...'un 22.03.2018 tarihinde Türk Ekonomi Bankası A.Ş.'den ipotek teminatlı 48 ay vadeli 80.000 TL bedelli kredi kullandığını, krediyi teminen müteveffanın maliki olduğu taşınmazlar üzerine ipotek tesis edildiğini, murisin okuma yazma bilmediğini, bankanın boşluk doldurma şeklinde sözleşme imzalattığını, murisin 19.11.2018 tarihinde vefatı üzerine davalılardan sigorta kapsamında vefat tazminatı talep edildiğini, bankaların sigorta yapmış olması koşuluyla tüketiciye kredi kullandırdığını ileri sürerek; krediye bağlı hayat sigortası sözleşmesi kapsamında borçlu olmadığının tespiti, vefat teminatının davalılardan tazmin edilmesini, taşınmazlar üzerinde ipoteğin fekkini ve dava neticeleninceye kadar kredi ödemelerinin durdurulmasını, tüm alacaklar için fazlaya dair hakları saklı kalmak kaydıyla sigortalının ölüm tarihi olan 19.11.2018 tarihinden itibaren işleyecek avans faizi ile birlikte vefat tazminatının davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -112,14 +124,16 @@ Davalı ...
 
 …
 
-"...Dairemiz bozma ilamına uyularak tüm dosya kapsamına göre, Halk Hayat ve Emeklilik A.Ş ile davacıların murisi Mehmet Cemil Dinçer arasında düzenlenen Kredi Hayat Sigortası Soru Formu ile sağlık bildiriminde bulunduğu, hastalığının bulunmadığı ve sıhhatli olduğu şeklinde cevaplar verildiği, Hayat Sigortaları Bilgilendirme Formu'nun Genel Bilgiler başlıklı 8. maddesi gereğince sözleşme kurulmadan önce teklifnamede yer alan sorulara doğru cevap verilmesi gerekli olduğu, bu yükümlülüğün ihlali halinde sigortacının sözleşmeden cayma veya ek prim almak suretiyle sözleşmeye devam etme hakları olduğu, poliçenin başlangıç tarihinin 18.12.2012 bitiş tarihinin 18.12.2014 olduğu, SGK reçete listesinde 2009 yılından itibaren Diyabetus Mellitus hastalığı olduğu, bu tanı gereğince tedavi gördüğü ve reçete düzenlendiği, 18.12.2009 tarihli reçete ile DM, kalp yetmezliği tanısı ile ilaç yazıldığı, 13.11.2012 tarihinde DM, Koroner Arter hastalığı teşhisi ile reçete düzenlendiği, 28.11.2013 tarihinde Memorial Diyarbakır Hastanesi Koroner Yoğun Bakım Ünitesine yatırıldığı ve Akut Miyokardiyal Enfarktüs teşhisinin konulduğu, böylece sigortalı müteveffanın hayat sigortasının düzenlendiği tarihten
-öncesine ait kalp ve şeker hastalığının bulunduğunun sabit olduğu, Adli Tıp Kurumu 1. Adli Tıp İhtisas Kurulu'nun 27.11.2017 tarihli raporu ile "murise ait ölümün kalp damar hastalığı sonucu meydana geldiği, kişinin sigorta sözleşmesi imza tarihi öncesi tanı aldığı Kalp yetmezliği ve koroner arter hastalığı ile ölümü arasında illiyet bağı bulunduğu" mütalaa edildiği, murisin Dicle Üniversitesi Kardiyo Vasküler Cerrahi (KVC) servisinde 13.12.2013 tarihinde Kalp yetmezliği teşhisi ile vefat ettiği, hayat sigortası sözleşmesinin düzenlendiği tarihte sigortalı (davacıların murisi) tarafından hastalığın sigortacıya bildirilmediği, sigortalının TTK 1290 maddesine göre bildirim yükümlülüğünü yerine getirmediği, bu nedenle sigorta şirketinin cayma hakkının bulunduğu ve ölümden müracaat dilekçesi ile haberdar olduğu ve 29.01.2014 tarihli yazı ile talebin reddedildiği ve sözleşmeden caydığı, bu caymanın sigortalı tarafından beyan yükümlülüğü yerine getirilmemesi nedeniyle kanuna uygun olduğu gerekçesiyle davanın reddine karar verilmiştir.
+"...Dairemiz bozma ilamına uyularak tüm dosya kapsamına göre, Halk Hayat ve Emeklilik A.Ş ile davacıların murisi ... arasında düzenlenen Kredi Hayat Sigortası Soru Formu ile sağlık bildiriminde bulunduğu, hastalığının bulunmadığı ve sıhhatli olduğu şeklinde cevaplar verildiği, Hayat Sigortaları Bilgilendirme Formu'nun Genel Bilgiler başlıklı 8. maddesi gereğince sözleşme kurulmadan önce teklifnamede yer alan sorulara doğru cevap verilmesi gerekli olduğu, bu yükümlülüğün ihlali halinde sigortacının sözleşmeden cayma veya ek prim almak suretiyle sözleşmeye devam etme hakları olduğu, poliçenin başlangıç tarihinin 18.12.2012 bitiş tarihinin 18.12.2014 olduğu, SGK reçete listesinde 2009 yılından itibaren Diyabetus Mellitus hastalığı olduğu, bu tanı gereğince tedavi gördüğü ve reçete düzenlendiği, 18.12.2009 tarihli reçete ile DM, kalp yetmezliği tanısı ile ilaç yazıldığı, 13.11.2012 tarihinde DM, Koroner Arter hastalığı teşhisi ile reçete düzenlendiği, 28.11.2013 tarihinde Memorial Diyarbakır Hastanesi Koroner Yoğun Bakım Ünitesine yatırıldığı ve Akut Miyokardiyal Enfarktüs teşhisinin konulduğu, böylece sigortalı müteveffanın hayat sigortasının düzenlendiği tarihten öncesine ait kalp ve
+şeker hastalığının bulunduğunun sabit olduğu, Adli Tıp Kurumu 1. Adli Tıp İhtisas Kurulu'nun 27.11.2017 tarihli raporu ile "murise ait ölümün kalp damar hastalığı sonucu meydana geldiği, kişinin sigorta sözleşmesi imza tarihi öncesi tanı aldığı Kalp yetmezliği ve koroner arter hastalığı ile ölümü arasında illiyet bağı bulunduğu" mütalaa edildiği, murisin Dicle Üniversitesi Kardiyo Vasküler Cerrahi (KVC) servisinde 13.12.2013 tarihinde Kalp yetmezliği teşhisi ile vefat ettiği, hayat sigortası sözleşmesinin düzenlendiği tarihte sigortalı (davacıların murisi) tarafından hastalığın sigortacıya bildirilmediği, sigortalının TTK 1290 maddesine göre bildirim yükümlülüğünü yerine getirmediği, bu nedenle sigorta şirketinin cayma hakkının bulunduğu ve ölümden müracaat dilekçesi ile haberdar olduğu ve 29.01.2014 tarihli yazı ile talebin reddedildiği ve sözleşmeden caydığı, bu caymanın sigortalı tarafından beyan yükümlülüğü yerine getirilmemesi nedeniyle kanuna uygun olduğu gerekçesiyle davanın reddine karar verilmiştir.
 
 …
 
 Davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980625800)
 
 Davacı vekili; davalı hastanede 19.10.2009 tarihinde ameliyat olduğunu, ameliyattan çıktıktan sonra istirahat odasında hemşirenin kendisine ... kesici iğne yaptığını, iğnenin o anda bacakta kasılma yapmaya başlayarak fonksiyon kaybına neden olduğunu, davalı hastanenin gerekli cihaz bulunmaması nedeniyle kendisini ... Hastanesine yönlendirdiğini, burada sağ bacakta enjeksiyon sonucu güç kaybının teşhis edildiğini, 09.12.2009 tarihinde ...ve 21.12.2009 tarihinde...
 
@@ -142,6 +156,8 @@ Temyiz olunan mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarı
 
 ## Yargıtay 3. HD 2022/9263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854464000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 İlk derece mahkemesince; davacının eşi olan ...'nin 09/09/2016 tarihinde jinekoloğu olan davalı ...'in gözetiminde normal doğum yapmak üzere diğer davalı ...'ne başvurmuş olduğu, doğumda kendisine epidural enjeksiyon yapılması için onam formu imzalatıldığı, imza formundaki imzaların ...'ye ait olduğu, daha sonra gelişen komplikasyonlar nedeniyle ...'nin vefat ettiği, davacının da bu nedenle huzurdaki malpraktis (tıbbi kusur nedeniyle tazminat) davasını ikamet ettiğinin anlaşıldığı, mahkemece aldırılan tüm ATK raporlarında davalılara atfedilebilecek bir tıbbi kusurun olmaması, müteveffanın onam formunu imzaladığı, bu şekilde aydınlatıldığı anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -149,14 +165,16 @@ Davalılar, davanın reddini dilemişlerdir.
 …
 
 Bu genel açıklamalardan sonra somut olaya bakılacak olursa; yargılama sırasında Adli Tıp Kurumu Başkanlığı 1. İhtisas Kurulu tarafından düzenlenen 18/12/2017 tarihli raporda; "Kişinin 09/09/2016 tarihinde sancı şikayeti ile Özel ...
-Kadın Hastalıkları ve Doğum Hastanesine getirildiği, kadın hastalıkları ve doğum uzmanı Dr. ... tarafından muayenesinin yapıldığı, tanısının konulduğu, doğum için yatışının yapılarak takibe alındığı, takipleri sırasında ağrısız doğum için epidural anestezi yönünden anestezi ve reanimasyon uzmanı Dr. ... tarafından bilgilendirilip onamının alındığı, epidural anestezi ve doğum için gerekli preanestezik muayenesinin yapıldığı, yapılan epidural anestezinin tıp kurallarına uygun olduğu, işlem sırasında kişinin solunum değerlerinin düşmesi ve konuşmasının bozulması üzerine oksijen verilerek genel durumunun düzeltilerek gerekli müdahalelerin yapıldığı, doğum eyleminin tıp kurallarına uygun şekilde yapıldığı, doğum sonrası gerekli takiplerin yapıldığı, 10/09/2016 tarihinde saat 00.00-00.30 sıralarında ağrılarının artması nedeni ile nöbetçi hemşire İlkay Şimşek tarafından, anestezi ve reanimasyon uzmanının direktifleri doğrultusunda epidural kateterden epidural anestezi dozunu uyguladığı, uygulanan epidural ilacın doğru endikasyon ile uygun dozda tatbik edilmiş olduğu, işlem yapıldıktan kısa bir süre sonra kişinin genel durumunun bozulması nedeni ile mavi kod verildiği, ortaya çıkan klinik
-tablonun bir komplikasyon olduğu, ilk müdahalenin yapılarak nöbetçi doktora, anestezi ve reanimasyon uzmanına ve kadın hastalıkları ve doğum uzmanına zamanında haber verilerek yeniden canlandırma işlemi yapıldığı, işleme yanıt alınarak uygun endikasyon ile ... Devlet Hastanesine sevk edildiği, yapılan işlemlerin tıp kurallarına uygun olduğu cihetle; ölümde kadın hastalıkları ve doğum uzmanı Dr. ..., anestezi ve reanimasyon uzmanı Dr. ... ve Hemşire İlkay Şimşek’e kusur atfedilemeyeceği, olayda Özel ... Kadın Hastalıkları ve Doğum Hastanesi İdaresi'ne kusur atfedilemeyeceği" bildirilmiştir.
+Kadın Hastalıkları ve Doğum Hastanesine getirildiği, kadın hastalıkları ve doğum uzmanı Dr. ... tarafından muayenesinin yapıldığı, tanısının konulduğu, doğum için yatışının yapılarak takibe alındığı, takipleri sırasında ağrısız doğum için epidural anestezi yönünden anestezi ve reanimasyon uzmanı Dr. ... tarafından bilgilendirilip onamının alındığı, epidural anestezi ve doğum için gerekli preanestezik muayenesinin yapıldığı, yapılan epidural anestezinin tıp kurallarına uygun olduğu, işlem sırasında kişinin solunum değerlerinin düşmesi ve konuşmasının bozulması üzerine oksijen verilerek genel durumunun düzeltilerek gerekli müdahalelerin yapıldığı, doğum eyleminin tıp kurallarına uygun şekilde yapıldığı, doğum sonrası gerekli takiplerin yapıldığı, 10/09/2016 tarihinde saat 00.00-00.30 sıralarında ağrılarının artması nedeni ile nöbetçi hemşire ... tarafından, anestezi ve reanimasyon uzmanının direktifleri doğrultusunda epidural kateterden epidural anestezi dozunu uyguladığı, uygulanan epidural ilacın doğru endikasyon ile uygun dozda tatbik edilmiş olduğu, işlem yapıldıktan kısa bir süre sonra kişinin genel durumunun bozulması nedeni ile mavi kod verildiği, ortaya çıkan klinik tablonun
+bir komplikasyon olduğu, ilk müdahalenin yapılarak nöbetçi doktora, anestezi ve reanimasyon uzmanına ve kadın hastalıkları ve doğum uzmanına zamanında haber verilerek yeniden canlandırma işlemi yapıldığı, işleme yanıt alınarak uygun endikasyon ile ... Devlet Hastanesine sevk edildiği, yapılan işlemlerin tıp kurallarına uygun olduğu cihetle; ölümde kadın hastalıkları ve doğum uzmanı Dr. ..., anestezi ve reanimasyon uzmanı Dr. ... ve Hemşire ...’e kusur atfedilemeyeceği, olayda Özel ... Kadın Hastalıkları ve Doğum Hastanesi İdaresi'ne kusur atfedilemeyeceği" bildirilmiştir.
 
 …
 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının HMK'nin 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/1654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743792700)
 
 Davacı, rahatsızlığı dolayısıyla davalı ...Cerrahi ve Acil Tıp Servisine 01.04.2010 tarihinde başvurduğunu, Dr. ...,'in muayenesi sonrası kalçadan Voltaren ağrı kesici iğne yapıldığını ve serum takılarak Buscopan ağrı kesici verildiğini, ağrıları hafifleyince hastaneden ayrıldığını, aynı gün öğle saatlerinde ağrıların artması üzerine tekrar hastanenin acil servisine başvurduğunu, bu kez davalılardan genel cerrahi uzmanı olan Dr. ...'ün muayene edip böbrek taşı olduğunun bildirildiğini ve bu hekimin direktifi doğrultusunda tekrar Voltaren ve serum içine Buscopan verildiğini, bu iğneler sonrasında bacağında uyuşukluk meydana geldiğini, olaydan sonra 6 gün boyunca sağ bacağının uyuşuk kaldığını ve 07.04.2010 gecesinden itibaren şiddetli ağrılar oluştuğunu, Şişli Etfal Hastanesi'ne başvurduğunu, çekilen MR'da ödem olduğu ve iğne ucunun sinir kılıfına geldiğinin söylendiğini, uzun süre ağrılar ile yaşadığını, kilo kaybına uğradığını, 30 gün kadar sürdükten sonra ağrının yavaş yavaş azaldığını, ancak sinir tahribatı bıraktığını, fizik tedaviye başlandığını ve tedavinin devam ettiğini, son EMG filmlerinde sorunun geçmediğinin tespit edildiğini ileri sürerek; fazlaya ilişkin hakları saklı
 kalmak kaydıyla 5.000,00 TL maddi, 75.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
@@ -175,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nin 373. maddesinin b
 
 ## Yargıtay 3. HD 2022/1613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761016200)
+
 Davalı, kusur bulunmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -187,6 +207,8 @@ kültür alınması ve intravitreal enjeksiyon (ön planda antibakteriel) yapıl
 SONUÇ: Yukarıda birinci bentte açıklanan nedenle hükmün HUMK'nın 428. maddesi gereğince taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/11587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723336700)
 
 Davacılar; 1990 doğumlu davacı ...'i 09/03/2007 tarihinde boğaz ağrısı şikayeti nedeniyle davalı şirkete ait hastaneye götürdüklerini, davalı doktor ...'un talimatı ile davalı sağlık memuru ...'ın sağ kalçadan yaptığı enjeksiyon nedeniyle davacının sağ bacağının diz altı kısmında felç meydana geldiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 1.000 TL maddi ve 75.000 TL manevi tazminatın davalılardan tahsilini talep etmişlerdir.
 
@@ -204,13 +226,15 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacıların temyiz iti
 
 ## Yargıtay 3. HD 2021/8490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697645200)
+
 Davacılar; davacı küçük İsmail'in yapılan sünneti sonrası sağ ayağında uyuşma tespit edilmesi üzerine işlemi gerçekleştirilen davalı hastaneye başvurduklarını, sonrasında çocuğu Hacettepe Üniversitesi hastanesine götürdüklerini, bu hastanenin yönlendirmesi ile davalı hastane yetkililerine hastaya yapılan işlemi sorduklarında ağrı kesici iğne uygulandığının söylendiğini, hatalı iğne uygulaması sonucu hastanın sakat kaldığını ileri sürerek; fazlaya ilişkin haklarını saklı tutarak, 1.000TL maluliyet sebebiyle ortaya çıkan iş göremezlik tazminatı ve 1.000TL tedavi masrafına ilişkin maddi tazminat ile 100.000TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
 Davalılar; davacı çocuğa uygulanan tıbbi tedaviye ilişkin bir kusurlarının bulunmadığını savunarak, davanın reddini dilemişlerdir.
 
 …
 
-Mahkemece, bozmaya uyularak yapılan yargılama sonucunda; davalı ... yönünden davanın reddine; manevi tazminat talebinin kısmen kabul kısmen reddi ile davacı asil İsmail Burak Atay yönünden 10.000TL, davacı ... yönünden 5.000TL, davacı ... yönünden 5.000TL olmak üzere toplam 20.000TL manevi tazminatın 26/08/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan Mega Uzmanlar Tıp Ltd. Şti.'den tahsili ile davacılara verilmesine, maddi tazminat taleplerinin reddine karar verilmiş; hüküm, davacılar vekili ve davalı ...
+Mahkemece, bozmaya uyularak yapılan yargılama sonucunda; davalı ... yönünden davanın reddine; manevi tazminat talebinin kısmen kabul kısmen reddi ile davacı asil ... yönünden 10.000TL, davacı ... yönünden 5.000TL, davacı ... yönünden 5.000TL olmak üzere toplam 20.000TL manevi tazminatın 26/08/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan Mega Uzmanlar Tıp Ltd. Şti.'den tahsili ile davacılara verilmesine, maddi tazminat taleplerinin reddine karar verilmiş; hüküm, davacılar vekili ve davalı ...
 
 …
 

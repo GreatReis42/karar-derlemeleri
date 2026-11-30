@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2016/2145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183400300)
+
 Davacı vekili, davalıya ait ve yine onun sevk ve idaresindeki araçla müvekkilinin kullanımındaki motorsikletin çarpışması sonucu müvekkilinin yaralanarak daimi maluliyete uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000 TL tedavi gideri, 15.000 TL sürekli iş göremezlik zararı ile 5.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, 09.03.2013 tarihli ıslah dilekçesi ile sürekli iş göremezlik talebini 156.083,81 TL'ye yükselttiklerini bildirmiştir.
 
 Davalı vekili, müvekkilinin tamamen kusursuz olduğunu ileri sürerek davanın reddini savunmuş, ihbar olunanlar .......... ve ......... vekilleri ise, müvekkilleri hakkında usulüne uygun açılmış bir dava bulunmadığını ve aleyhlerine hüküm kurulamayacağını beyan etmişlerdir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle ihbar olunan......
 
 ## Yargıtay 6. HD 2016/1149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209004100)
+
 Ayrıca davalının kefaleti, TBK.nun 600.maddesi uyarınca sınırlı süreli bir kefalet olup anılan yasa hükmünde belirtildiği üzere, kefalet süresinin sonunda kefil borcundan kurtulur. Olayımızda sözleşme süresi 01.01.2013 tarihinde bitmiş olmasına ve kefil borçtan kurtulmasına rağmen, icra takibi 5.2.2014 tarihinde başlatılmıştır. Sözü edilen süre hak düşürücü süre olmasına nazaran mahkemece davalı kefil hakkındaki kira alacağı yönünden itirazın iptali isteminin bu nedenle reddine karar verilmesi gerekirken yazılı şekilde itirazın kaldırılmasına karar verilmesi doğru değildir.
 
 …
@@ -45,6 +49,8 @@ Ayrıca davalının kefaleti, TBK.nun 600.maddesi uyarınca sınırlı süreli b
 SONUÇ Yukarıda bir nolu bentte açıklanan nedenle kiracı hakkında verilen kararın ONANMASINA …
 
 ## Yargıtay 15. HD 2016/875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196478000)
 
 Davacı davada, sözleşmeye aykırı olarak imalât yapıldığı ve eksikler bulunduğunu ileri sürerek davalının yaptığı noksan işlerin tespiti, noksan yapılan işlerin davalıya olan borcundan düşülmesi, davalı tarafından icra takibi yapılması halinde takibin durdurulması ve noksan işlerin bedelinin fazla çıkması halinde fazla ödedikleri miktarın davalıdan faiziyle birlikte tahsiline karar verilmesi talep ve dava etmiştir.
 
@@ -58,18 +64,22 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz itir
 
 ## Yargıtay 13. HD 2015/37490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179762800)
+
 Davacı, 2012 yılında davalı şirkete 27.540 kg çeltik ürününü toplam 24.450,61 TL karşılığında teslim ettiğini, davalının 8.000 TL ödeme yapmasına rağmen bakiye bedeli ödemediğini, davalının ürünü teslim aldıktan sonra müstahsil makbuzu düzenlediğini, dava dışı üçüncü kişiye yapılan ödemenin geçerli olmayacağını, bakiye bedelin tahsili amacı ile başlatılan takibe davalının haksız itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı davanın reddini dilemiştir.
 
 Mahkemece, davanın kısmen kabulü ile, davalının ... İcra Müdürlüğü'nün 2012/3999 esas sayılı takip dosyasına yapmış olduğu itirazın iptaline, itirazın 16.440.00 TL asıl alacak için iptaline, takibin 16.440,00 TL üzerinden devamına, fazlaya ilişkin istemin ve icra inkar tazminatı talebinin reddine karar verilmiş, davalı tarafından temyiz edilen hüküm Dairemizce düzeltilerek onanmış, davalı bu kez karar düzeltme talebinde bulunmuştur.
 
-Dava, taraflar arasındaki satımdan kaynaklanan ücretin tahsiline yönelik yapılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, her ne kadar, Süleyman Kurt’un ... tarafından yetkilendirildiğine dair belge ibraz edilmediği, davalının ...’e verilmek üzere ...’a yaptığı ödeme ile borçtan kurtulmasının mümkün olmadığı gerekçesi ile davanın kısmen kabulüne karar verilmiş ise de davacının davasında delil olarak dayandığı dosyaya ibraz edilmiş olan 12.10.2012 tarihli iki adet müstahsil makbuzundan davaya konu ürünün davacı adına dava dışı ... tarafından teslim edildiği belli olup davalı da savunmasında ürünün dava dışı ...tarafından teslim edilmiş olması nedeniyle ürün bedelinin de...t’a ödendiğini belirtmiştir. Davacı, dava dışı ...’a ürünü teslim ederek ürünü davalıya satmasını veya vermesini kabul etmiş ve bu şekilde yetkilendirmiş olduğuna göre ...’a ürün bedelini alma yetkisi de vermiş olduğunun kabulü zorunludur. Malı teslim eden bedeli de almaya yetkilidir.
+Dava, taraflar arasındaki satımdan kaynaklanan ücretin tahsiline yönelik yapılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, her ne kadar, ...’un ... tarafından yetkilendirildiğine dair belge ibraz edilmediği, davalının ...’e verilmek üzere ...’a yaptığı ödeme ile borçtan kurtulmasının mümkün olmadığı gerekçesi ile davanın kısmen kabulüne karar verilmiş ise de davacının davasında delil olarak dayandığı dosyaya ibraz edilmiş olan 12.10.2012 tarihli iki adet müstahsil makbuzundan davaya konu ürünün davacı adına dava dışı ... tarafından teslim edildiği belli olup davalı da savunmasında ürünün dava dışı ...tarafından teslim edilmiş olması nedeniyle ürün bedelinin de...t’a ödendiğini belirtmiştir. Davacı, dava dışı ...’a ürünü teslim ederek ürünü davalıya satmasını veya vermesini kabul etmiş ve bu şekilde yetkilendirmiş olduğuna göre ...’a ürün bedelini alma yetkisi de vermiş olduğunun kabulü zorunludur. Malı teslim eden bedeli de almaya yetkilidir.
 Hal böyle olunca mahkemece davanın reddi gerekirken, kabulüne karar verilmesi usul ve yasaya aykırı olup, kararın bu nedenle bozulması gerekirken, Dairemizce 27.05.2015 Tarihli ... sayılı ilamda sehven, kararın düzeltilerek onandığı bu kez yapılan inceleme ile anlaşılmış olduğundan, davalının karar düzeltme talebinin kabulüne, Dairemize ait.... sayılı ilamın kaldırılmasına, hükmün yukarda açıklanan nedenlerle bozulmasına karar vermek gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme talebinin kabulü ile Dairemize ait 27.05.2015 Tarihli...sayılı ilamın kaldırılmasına …
 
 ## Yargıtay 13. HD 2015/21622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396412100)
 
 Taraflar arasındaki borçtan kurtulma ve istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
 
@@ -78,6 +88,8 @@ Taraflar arasındaki borçtan kurtulma ve istirdat davasının yapılan yargıla
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 21. HD 2015/17966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198983900)
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -95,6 +107,8 @@ SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/16366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173037400)
+
 Alacaklı tarafından genel haciz yoluyla ilamsız icra takibine başlandığı, ödeme emrinin tebliği üzerine borçluların yasal sürede icra dairesine verdikleri dilekçe ile takip dayanağı belgelerdeki imzanın kendilerine ait olmadığı ve borcun bulunmadığını ileri sürerek itiraz ettikleri, alacaklının İİK'nun 68/a maddesi uyarınca itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece itirazın geçici olarak kaldırılmasına karar verildiği ve talep üzerine borçluların mallarına haciz konulduğu, borçluların Borçtan Kurtulma davası açması üzerine icra müdürlüğünce 08.11.2013 tarihinde, borçtan kurtulma davası nedeniyle takibin durdurulmasına , takip durdurulduğundan hacizlerin fekkine, sonra hacizlerin fek talebinin reddine, daha sonra durduruma kararının sadece tazminat yönünden olduğuna dair kararın tavzihine, şeklinde aynı gün içinde üç ayrı karar alındığı ,icra memurunun bu kararlarına karşı borçlular, müdürlüğün fek istemini yeniden değerlendirerek reddine dair kararın iptalini, alacaklı ise 08.11.2013 tarihinde verilen üç ayrı kararın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece, dosyalar birleştirilerek haczin fekki talebinin reddine dair 08.11.2013
 tarihli kararın kaldırılmasına, alacaklının şikayetinin (birleşen dosya) reddine karar verildiği anlaşılmıştır.
 
@@ -103,6 +117,8 @@ tarihli kararın kaldırılmasına, alacaklının şikayetinin (birleşen dosya)
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 10. HD 2015/6347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100834300)
 
 Mahkemece, ilamında belirtildiği şekilde, davanın kısmen kabulüne karar verilmiştir.
 
@@ -115,6 +131,8 @@ Müteselsil borcun doğumuyla birlikte borçlular arasında meydana geldiği kab
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2015/5309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131557300)
 
 Davacı yüklenici vekili, müvekkili şirketin işverenin İller Bankası olan Yeşilhisar atıksu arıtma tesisi işini üstlendiğini, taahhüdünde bulunan işin beton temininin davalılardan M.. Y.. tarafından yapıldığını, ancak M..
 
@@ -134,7 +152,9 @@ SONUÇ, Yukarıda açıklanan nedenlerle davacı vekili tarafından temyiz oluna
 
 ## Yargıtay 3. HD 2015/4437 K.
 
-Davacılar ortak verdikleri dava dilekçelerinde; muris Mustafa Işıksal'ın 05.12.2013 tarihinde öldüğünü, murisin noterde düzenlediği 30.11.2000 tarihli vasiyetnameyle kendilerine mal vasiyet ettiğini, vasiyetnamenin Kırklareli Sulh Hukuk Mahkemesi'nin 19.02.2014 tarihli ilamıyla açılıp okunduğunu, kararın tüm mirasçılara tebliğ edilip, temyiz edilmeksizin kesinleştiğini, davaya konu vasiyetnameye ilişkin olarak her hangi bir iptal ya da tenkis davası açılmadığını, kaldı ki, vasiyetnamenin iptali ya da tenkis davası açılsa bile, açılan iptal ya da tenkis davasının bekletici mesele yapılması gerektiğini belirterek; vasiyetnamenin tenfizine karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144775300)
+
+Davacılar ortak verdikleri dava dilekçelerinde; muris ...'ın 05.12.2013 tarihinde öldüğünü, murisin noterde düzenlediği 30.11.2000 tarihli vasiyetnameyle kendilerine mal vasiyet ettiğini, vasiyetnamenin Kırklareli Sulh Hukuk Mahkemesi'nin 19.02.2014 tarihli ilamıyla açılıp okunduğunu, kararın tüm mirasçılara tebliğ edilip, temyiz edilmeksizin kesinleştiğini, davaya konu vasiyetnameye ilişkin olarak her hangi bir iptal ya da tenkis davası açılmadığını, kaldı ki, vasiyetnamenin iptali ya da tenkis davası açılsa bile, açılan iptal ya da tenkis davasının bekletici mesele yapılması gerektiğini belirterek; vasiyetnamenin tenfizine karar verilmesini talep etmiştir.
 
 Mahkemece; dosya üzerinde inceleme yapılmış, vasiyetnamenin tenfizi davasının anacak vasiyetnamenin iptali davası açılabilmesi için yasada öngörülen bir yıllık süre geçtikten sonra açılması halinde dinlenebileceği, eldeki davada vasiyetnamenin iptali davasının açılabilmesi için gereken sürenin dolmadığı, bu nedenle vasiyetnamenin tenfizi davası bakımından dava açma şartının henüz gerçekleşmediği gerekçesiyle, davanın, dava şartı yokluğundan reddine karar verilmiş, hüküm, davacılar tarafından temyiz edilmiştir.
 
@@ -149,6 +169,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 11. HD 2015/4381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172564400)
+
 Davacı vekili, davacının, davalıların yöneticisi olduğu dava dışı anonim şirkete portakal sattığını, ancak bir kısım bedelini tahsil edemediğini, alacağın tahsili için başlattıkları icra takibine itiraz ediliğini ve itirazın iptali davasında takip miktarı kadar dava dışı şirketten alacaklı olduklarının tespit edildiğini, davalıların şirket adına aldıkları portakalı şahısları için kullandıklarını ve satış bedellerini şirkete intikal ettirmediklerini, davalıların şirketi kötü yöneterek faaliyetine son vermesine sebep olduklarını, bu nedenle müvekkilinin alacağını şirketten tahsil edemediğini ileri sürerek şimdilik 12.000 TL'nin faiziyle tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, zaman aşımı def'inde bulunmuş, esasa yönelik olarak da, müvekkillerinin davacının alacağından sorumlu bulunmadığını savunarak davanın reddini istemiştir.
@@ -158,6 +180,8 @@ Davalılar vekili, zaman aşımı def'inde bulunmuş, esasa yönelik olarak da, 
 Sorun tüzel kişilik haklarının kullanılmasına "nereye kadar izin verilmesi gerektiği" noktasında toplanmaktadır. Doktrindeki hakim kanaat, tüzel kişilik kalkanının kullanılmasına, açıkça hakkın kötüye kullanıldığının (MK. 2. maddesi anlamında) ve adalet duygusunun zedelendiğinin tesbit edildiği anlarda artık, tüzel kişilik kalkanına izin verilmemesi ve kalkanın kaldırılması gerektiği yönündedir. Diğer bir ifadeyle, yükümlülük ve borçtan kurtulmak için tüzel kişilik bir araç olarak kullanılıyorsa, artık perde kaldırılmalıdır. (.... Anonim Şirketlerde Tüzel Kişilik Perdesinin Kaldırılması Meselesi Hakkında İsviçre Federal Mahkemesi Kararları Işığında Düşünceler 1. Uluslararası Ticaret Hukuku Sempozyumu, "Tüzel Kişilik Perdesinin Aralanması," 2 Şubat 2008 S.256)
 
 ## Yargıtay 19. HD 2015/3891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196848000)
 
 Davalı ... vekili, takip konusu çekte yer alan imzanın müvekkiline ait olmadığını bildirerek davanın reddini istemiştir.
 
@@ -175,6 +199,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı-birleşen davacı
 
 ## Yargıtay 4. HD 2015/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142988400)
+
 Davacı, haksız şikayet nedeniyle açtığı davada lehine tazminat hükmedildiğini, davalı tarafından ödeme yapıldıktan sonra kararın bozulduğunu, bu nedenle ödenen parayı iade etmek istediğini belirterek, tevdi mahalli tayini talep etmiştir.
 
 Mahkemece, bozma sonrası verilen kararın henüz kesinleşmediği, bu aşamada davacının hukuken korunması gerekli bir menfaatinin bulunmadığı gerekçesiyle, talebin reddine karar verilmiştir.
@@ -182,6 +208,8 @@ Mahkemece, bozma sonrası verilen kararın henüz kesinleşmediği, bu aşamada 
 Alacaklının temerrüdü, alacaklının borçlu tarafından gereği gibi sunulan edimi kabulden veya edimin ifası için kendisine düşen hazırlık fiillerini yapmaktan haklı bir sebep olmaksızın kaçınması demektir. Alacaklının temerrüde düşmesi halinde borçlunun, borcun konusu olan şeyi bir yere tevdi ederek borçtan kurtulmak için mahkemeden talepte bulunması anlamına gelen tevdi mahalli tayini istemi ve bu husustaki mahkeme kararı uyuşmazlığın esasını çözen bir nitelik taşımaz. Uyuşmazlığın esasını çözen, nihai nitelikte bir karar olmadığından, tevdi mahalli tayini kararlarının temyizi kabil değildir.
 
 ## Yargıtay 21. HD 2015/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149739200)
 
 Mahkemece davacının maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne karar verilmiş ve bu karar süresinde davalı vekilince temyiz edilmiştir.
 
@@ -194,6 +222,8 @@ Maddi tazminata karşılık kabul edilen 7.500,00-TL’lık ödemenin borcu sonl
 SONUÇ: Hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 21. HD 2014/17289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107801400)
 
 Davacı, ödeme ihtarında gösterilen kadar borçlu olmadığının tespitine %40 kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -211,9 +241,13 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/13981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474446800)
+
 "İçtihat Metni"Davacı ... ile davalı .... aralarındaki borçtan kurtulma davasına dair ... Asliye Hukuk Mahkemesinden verilen 25.06.2013 günlü ve 2011/345 E.- 2013/162 K. sayılı hükmün Bozulması hakkında dairece verilen 26.02.2014 günlü ve 2013/18727 E.- 2014/2946 K. sayılı ilama karşı davacı vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
 
 ## Yargıtay 17. HD 2014/11765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106490400)
 
 Davacı vekili, müvekkilinin kullandığı araç ile davalıya ait hayvanlara çarparak telef olmalarına sebebiyet verdiği iddiasıyla müvekkili aleyhine başlatılan icra takibine konu alacak nedeniyle borçlu olmadığının tespiti ile icra takibin durdurulmasına ve davalı hakkında kötü niyet tazminatına hükmolunmasına karar verilmesini istemiştir.
 
@@ -231,6 +265,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2014/3345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105794300)
+
 Davacı vekili, davalı iş sahibinin düzenlediği 05.03.2008 tarihli ve 1.366.532,02 TL tutarlı kesin hakediş raporunun, davalının, kendisinden ibra belgesi alınmaması halinde iş bedelinin ödenmeyeceğini bildirmesi sebebiyle davacının kesin hakedişi ve düzenlediği ibranameyi tehdit altında ve mali müzayaka içinde imzalamak zorunda kaldığını; bu koşullarla kesin hakediş raporunu ve ibranameyi imzalamak zorunda kaldığını gösterir 20.06.2008 tarihli ve “İkrah Zabtı” başlıklı belgenin düzenlenerek İstanbul 10.
 
 …
@@ -246,6 +282,8 @@ Diğer yandan, yüklenici şirketi temsile yetkili kimselerce imzalanan 23.06.20
 SONUÇ:Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulüne ve kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/3291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105485800)
 
 Davacı vekili, davalıya ait petrol boru hattında meydana gelen patlama nedeniyle müvekkiline ait 80 dönüm pamuk ekili arazinin zarar gördüğünü, Diyarbakır Tarım İl Müdürlüğü tarafından zararın 20.940,00 TL olarak hesaplandığını, davalının müvekkiline 7.485,00 TL ödeme yaptığını ancak bu ödeme ile müvekkilinin tüm zararının karşılanmadığını ileri sürerek bakiye zararının ve ileride meydana gelecek ürün kaybından doğacak zararın tahsilini istemiştir.
 
@@ -263,6 +301,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle bir kısım davacılar vekilinin temyiz
 
 ## Yargıtay 21. HD 2014/21 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107467300)
+
 Davacı, kurumca yapılan takibin iptaliyle borçlu bulunmadığının tespitine, inkar tazminatına karar verilmesini istemiştir.
 
 …
@@ -276,6 +316,8 @@ Genel Mahkemelerde görülmesi halinde, haksız fiile dayalı bu tip davaların 
 
 ## Yargıtay 19. HD 2013/18147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485340900)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; asıl dava yönünden davalının takas isteminin kabulüne; ... 1.
 
 …
@@ -287,6 +329,8 @@ Birleştirilen davalar borçtan kurtulma davası olup İİK.'nın 69/2 maddesind
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/17701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262050800)
 
 Davalı vekili, dava konusu eşyaların zaman içinde yıpranıp değer kaybına uğradığını, yıpranma payının düşülmesi gerektiğini, ziynetlerden bir kısmının ortak ihtiyaçlar için bozdurulduğunu, kalanın da davacı tarafından götürüldüğünü belirterek, davanın reddini savunmuştur.
 
@@ -302,6 +346,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 17. HD 2013/8927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615209200)
+
 Davacılar vekili davalının trafik sigortacısı olduğu aracın neden olduğu kaza sonucunda müvekkillerinin desteğinin hayatını kaybettiğini ileri sürerek toplam 11.488,30 TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili ölenin eş ve çocuğuna ödeme yaparak sorumluluğunun sona erdiğini savunmuştur.
@@ -315,5 +361,7 @@ Somut olayda kaza 02.07.2007 tarihinde meydana gelmiş davalı ... desteğin eş
 SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/7144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810626600)
 
 Alacaklının itirazın geçici kaldırılması talebinin kabulü halinde borçlu genel mahkemede borçtan kurtulma davası açabilir. (İİK.m.69).Bu davanın süresinde açılması halinde itirazın geçici kaldırılması kesin kaldırmaya dönüşmez. Borçtan kurtulma davası bir tür menfi tespit davası niteliğinde olduğundan ayrıca menfi tespit davası açmakta borçlunun hukuki yararı yoktur. Ancak borçlu borçtan kurtulma davasının şartı olan %15 teminatı yatırmamışsa veya süresinde borçtan kurtulma davası açmamışsa sahtelik nedenine dayanarak menfi tespit davası açabilir.

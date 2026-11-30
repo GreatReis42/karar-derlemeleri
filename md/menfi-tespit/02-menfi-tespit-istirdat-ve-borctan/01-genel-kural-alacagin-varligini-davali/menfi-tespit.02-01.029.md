@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783937100)
+
 İLK DERECE MAHKEMESİ KARARI: İhtiyati tedbir talep eden vekili tarafından, kefalet ve ipoteğin geçerli olmadığından bahisle, ihtiyati tedbir kararı verilmesi talep edilmiş, Mahkemece talep kabul edilerek İstanbul ... İcra Müdürlüğü ...
 
 …
@@ -38,6 +40,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; İhtiyati tedbire itir
 
 ## İstanbul BAM 43. HD 2022/833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785030800)
+
 İLK DERECE MAHKEMESİ KARARI: İhtiyati tedbir talep eden vekili tarafından, karşılığında mal teslim edilmemesi nedeniyle çekin bedelsiz kaldığı ve davalıların çeki kötüniyetli olarak iktisap ettiklerinden bahisle, açılan menfi tespit davasında icra takibinin durdurulması yönünde ihtiyati tedbir kararı verilmesi talep edilmiş, Mahkemece talep kabul edilerek icra takibinin durdurulması yönünde ihtiyati tedbir konulmasına kararı verilmesinin ardından aleyhine ihtiyati tedbir talep edilen vekilince karara itiraz edilmesi üzerine, istinaf incelemesine konu ara kararı veren ilk derece Mahkemesi tarafından ihtiyati tedbire itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "somut olayda talep eden haklılığını yaklaşık olarak ispatlamış olmakla Mahkememiz tarafından birleşen İstanbul 3.
 
 …
@@ -50,6 +54,8 @@ Bu nedenle mahkemece ihtiyati tedbire yapılan itirazın reddine karar verilmesi
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; İhtiyati tedbire itiraz eden davalı/birleşen dosya davalısı vekilinin istinaf talebinin KABULÜ İLE; İstanbul 13. Asliye Ticaret Mahkemesi'nin 2021/810 Esas sayılı dosyasında 05/04/2022 tarihinde verilen ihtiyati tedbire vaki itirazın reddine ilişkin ara kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2022/815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805807300)
 
 Davalı vekili cevap dilekçesinde; davacının kötü niyetli olarak ödemede bulunmama amaçlı gerçek dışı beyanlarla dava açtığını, dava konusu alacağı teşkil eden evrakın kıymetli evrak olduğunu, davacının senet altındaki imzayı inkar etmediğini, ancak senedin teminat senedi olarak verildiğini iddia ettiğini, iddiasını ispat külfetinin davacı tarafta bulunduğunu belirterek davanın reddine, karar verilmesini talep etmiştir.
 
@@ -67,6 +73,8 @@ Kambiyo senedine dayalı olarak açılan menfi tespit davalarında ispat yükü 
 
 ## İstanbul BAM 44. HD 2022/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762574700)
+
 TTK 790. maddede anıldığı gibi davalı ... şirketinin meşru hamil sayılmasının kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde mümkün olmasına rağmen ciranta ...’nun imzaya itirazı, ticari defterlerin sunulmaması, yasal mevzuata göre davalı ... şirketinin alacağını usulüne uygun tevsik etmediği bu denli ortadayken verilen red kararının usule ve yasaya aykırı olduğunu beyan ederek Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, çek bedelinin istirdadına yöneliktir. Davacı, dava ve takip konusu çekin çalındığını, son hamil davalı ...'nin çeki iktisabında kötüniyetli olduğunu iddia etmiştir. Dava konusu çekin ciro silsilesi yoluyla davalı ...'nin eline geçtiği ve bu şirket tarafından icra takibine konulduğu görülmektedir.
 6102 sayılı TTK'nın 792. maddesinde "Çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790'ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür." şeklinde bir düzenlemeye yer verilmiştir. Bu düzenlemelere göre, rıza hilafına elden çıktığı ileri sürülen çekin istirdatına yahut menfi tespite karar verilebilmesi için davacının, dava konusu yaptığı çekin yetkili hamili olduğunu kanıtlaması yanında, çeki elinde bulunduran yeni hamilin çeki kötü niyetle iktisap ettiğini ya da iktisapta ağır kusuru bulunduğunu ispat etmesi gereklidir. Bu durum karşısında davada ispat yükü çek bedelinin istirdatına karar verilmesini talep eden davacıya ait olup aksinin kabulü kıymetli evrakın mücerretlik ilkesini ortadan kaldıracaktır.
 
@@ -75,6 +83,8 @@ Somut olayda davacı taraf, çekin iradesi ile elinden çıktığını ikrar etm
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 10. Asliye Ticaret Mahkemesi'nin 06/04/2017 tarih ve 2014/922 E., 2017/500 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776608800)
 
 Davacı vekili, Adana 1. İcra Müdürlüğü'nün ... esas sayılı dosyasının dayanağı olan keşide yeri Adana, keşide tarihi 28/12/2018 olan ... çek seri nolu 115.000,00.TL bedelli çek hakkında davalı tarafından Adana 2. Asliye Ticaret Mahkemesi'nin ...
 
@@ -95,6 +105,8 @@ Esas sayılı dosyasında, dava konusu çekle ilgili olarak açılan zayii neden
 
 ## İstanbul BAM 16. HD 2022/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747412500)
+
 …
 
 : Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit - istirdat davasıdır. İlk derece mahkemesi tarafından, "... 'İcra memuru tarafından yapılan işlemlerin yasaya aykırı olduğu, takibin zaman aşımına uğramış olduğu' yönündeki iddialarının icra hukukuna ilişkin talepler olduğu, kaldı ki davacının bu talepleri yönünden İstanbul Anadolu 13. İcra Hukuk Mahkemesi ve İstanbul Anadolu 7. İcra Hukuk Mahkemesinde açmış olduğu davaların reddine karar verildiği ve kararların kesinleştiği, huzurdaki davanın ise menfi tespit ve istirdat davası olduğu ve davacının davalıya borçlu olmadığı yönündeki ispat külfetinin kesinleşmiş bir takip dosyası olmakla davacıda olduğu, davacı her ne kadar icra takibinde borçlu olmadığını ve davalı tarafından uygulanan % 120 oranındaki faiz oranının kamu düzenine aykırı olduğunu iddia etmiş ise de İstanbul BAM 19.
@@ -110,6 +122,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 44. HD 2022/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750081200)
+
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Çeklerin devrinin nasıl yapılacağı 6102 Sayılı TTK’nın 788. maddesinde poliçeden ayrı ve özel olarak düzenlenmiştir. Bu maddeye göre açıkça “... yazılı” kaydıyla veya bu kayıt olmadan belirli bir kişi lehine ödenmesi şart kılınan bir çek, ciro ve zilyetliğin geçirilmesiyle devredilebilir. Keza 6102 Sayılı TTK’nın 818. maddesinin göndermesi ile aynı Kanun’un 684. maddesine göre, ciro ve zilyetliğin geçirilmesi ile çekten doğan bütün haklar devrolunur. Çekin bir başka anlatımla çek üzerindeki hakkın bir başkasına devri için ciro ve kişiye çekin zilyetliğinin geçirilmesi gerekir. Ciro ise 6102 sayılı TTK’nın 683. maddesine göre, çek arka yüzüne veya çeke bağlı olan ve “alonj” denilen bir kâğıt üzerine yazılması ve ciranta tarafından imzalanması ile mümkündür. Bu sebeple cirantanın imzasını taşımayan ciro geçerli ciro sayılmaz. Böyle bir ciro ise çek üzerinde bulunan hakkın devrini sağlamaz. Çekte hak sahibi olabilmek için yetkili hamil olmak gerekir.
 6102 Sayılı TTK’nın 790. maddesine göre, cirosu kabil bir çeki elinde bulunduran kişi, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılır. Bu maddeden de anlaşıldığı üzere bir çeki elinde bulunduran kişi yetkili hamil olduğunu yani çek üzerindeki hakkın kendisine ait olduğunu çek üzerinde bulunan birbirini takip eden geçerli ciro zinciri ile ispat edebilir. Çek üzerindeki cirolar birbirini takip etmiyor veya ciro zincirinde bulunan cirolardan biri geçersiz veya sahte olması dolayısı ile ciro zincirinde kopukluk olması durumunda çekteki hak, kopukluktan sonraki kişilere geçmeyeceği için ciro zincirinde kopukluk olan çeki elinde bulunduran hamil yetkili hamil sayılamaz. Yetkili hamil olmadığı için de ciro zincirinin koptuğu kişiden itibaren ciranta ve keşideciden talepte bulunamaz.
 
@@ -119,6 +133,8 @@ Bu durumda çeki elinde bulunduran davalının, çeklerdeki hakkın geçerli ve 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun Bakırköy 2. Asliye Ticaret Mahkemesi'nin 23/05/2018 tarih ve 2017/682 E., 2018/533 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746755400)
 
 Davalı cevap dilekçesinde özetle; dava dilekçesinde iddia olunan ... ile tanışıklığının olduğunu ancak davacı ile aralarında olan alışveriş ve iş ilişkisi ile bir bilgisinin bulunmadığını, bu nedenle iddia edildiği gibi danışıklı olarak işlem yapılmasının söz konusu olmadığını, senet arkasında ilk ciranta olan davacının adı ve imzasının kim tarafından yazılıp imzalandığını da bilmediğini, böyle bir sorumluluğunun bulunmadığını, davacı tarafın bu konuda Gölcük CBS'na suç duyurusunda bulunduğunu, dosyanın derdest olduğunu, yapılan incelemeler sonrasında yazının kime ait olduğunun tespit edileceğini, bundan dolayı iddiaları kabul etmesinin söz konusu olmadığını, tüm bu nedenlerle; davacının zaman kazanmaya yönelik iş bu davasının haksız ve yersiz olduğunu, bu nedenle davacının davaya konu talep ve beyanlarını kabul etmediğini, haksız ve yersiz davanın reddine karar verilmesini talep etmiştir.
 
@@ -142,6 +158,8 @@ Hukuk Dairesi 28/02/2017 tarihli 2016/6617 E,2017/1574 K sayılı ilamı), İİK
 hususunda kesin kanaat bildiren rapor temin edilemediğinden, davalı tarafça imzanın davacıya ait olduğu ispatlanamadığından, davacının dava konusu senet nedeni ile sorumlu olmayacağı gerekçeleriyle,davacı ...’ın Gölcük İcra Müdürlüğü‘nün 2018/1228 Esas sayılı dosyasında takibe konu olan 28.02.2016 ödeme tarihli, 16.000,00-TL bedelli keşidecisi ... olan bonodan dolayı borçlu olmadığının tespitine,davanın kabulüne şeklinde karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, dosya kapsamı delillere göre mahkeme gerekçesinin ve ulaşılan sonucun da yerinde olduğu, davalı istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## İstanbul BAM 44. HD 2022/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788033600)
 
 Ancak delilin sonradan ileri sürülmesi yargılamayı geciktirme amacı taşımıyorsa veya süresinde ileri sürülememesi ilgili tarafın kusurundan kaynaklamıyorsa, mahkeme o delilin sonradan gösterilmesine izin verebilir." hükmünü taşımaktadır. Yasal düzenlemeden açıkça anlaşılacağı üzere bu madde uyarınca delil ileri sürülebilmesi için; dava, cevap, cevaba cevap ve ikinci cevap dilekçesi ile ileri sürülmeyen delilin bulunması, yargılamayı geciktirme amacı taşımaması, ileri sürelememesinde, ileri süren tarafın kusuru bulunmaması gerekir. Davacı taraf ticari defterlerine dava dilekçesinde dayanmamış olmakla birlikte, 01/11/2016 tarihli ön inceleme oturumunda ve 11/07/2017 tarihli oturumda ihtaratlı kesin süre verilmesine rağmen, ibraz etmediğinden, bu delile dayanmaktan vazgeçmiş sayılacağından, mahkemece de aynı yönde karar verildiğinden, dayanılmaktan vazgeçilen delile tekrar dayanılamayacağından, mahkemece HMK 187/2. maddesi uyarınca sözlü yargılama oturumunda taraflara son sözleri sorularak hüküm verileceğinden, talep HMK 145 kapsamında kalmadığından istinaf talebinin reddine karar verilmiştir.
 4- HMK 190.(1) maddesi uyarınca ispat yükü, kanunda özel düzenleme bulunmadığı sürece, iddia edilen vakıaya bağlanan hukuki sonuçtan lehine hak çıkaran tarafa aittir. (2) Kanuni karineye dayanan taraf, sadece karinenin temelini oluşturan vakıaya ilişkin ispat yükü altındadır. Menfi tespit davalarında özel düzenleme olmadığından ispat yükü iddia eden tarafa aittir. Davalı taraf iddiasını çeke dayandırmaktadır. Çek TTK 780. maddesindeki düzenleme şekline göre; kayıtsız şartsız belirli bir bedelin ödenmesi için havaleyi içerdiğinden, ödeme vasıtasıdır. Yargıtay 19. H.D.'nin 26.01.2015 tarih 2014/15700 E.- 2015/950 K. Sayılı kararında, "Kural olarak, çek bir ödeme vasıtası olup, mevcut bir borcun tasfiyesi amacıyla verildiğinin kabulü gerekir. Bu karinenin aksini iddia eden taraf iddiasını yazılı delille kanıtlamak zorundadır." tespiti yapılmış olup, Yargıtay 19. H.D.'sinin 07.03.2016 tarih 2015/12635 E.-2016/4059 K. sayılı ilamı da aynı yönde hüküm içermektedir.

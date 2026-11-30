@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760143800)
+
 İLK DERECE MAHKEMESİ KARARI VE SÜREÇ: Mahkemece 14/06/2021 tarihli ara karar ile; İ.İ.K 72/3 uyarınca icra takibinden sonra açılan menfi tespit davasında takibin durdurulması şeklinde tedbir kararı verilemez ise de, çoğun içinde az da vardır ilkesi gereğince ve İİK'nun 72/3 maddesi uyarınca icra veznesine giren paranın alacaklıya ödenmemesi şeklinde tedbir kararı verilebileceği gerekçesiyle; Mahkeme dosyası ile birleşen Bakırköy 3. Ticaret Mahkemesinin 2021/500 Esas sayılı menfi tespit dosyasındaki ihtiyati tedbir talebinin İİK.72/3 uyarınca kısmen kabulü ile, Uşak ...
 
 …
@@ -47,6 +49,8 @@ Yapılan bu açıklamalar doğrultusunda somut olay değerlendirildiğinde, mahk
 
 ## İstanbul BAM 44. HD 2022/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742961600)
+
 Dosyadaki mevcut 5 adet bilirkişi raporunda ayrıntılı olarak belirtildiği üzere, dava konusu yapılan evraklardaki imzaların müvekkiline ait olmadığının anlaşıldığını, tüm bu raporlara rağmen vicdani kanaat olarak davanın reddine karar verilmesinin doğru olmadığını, hukuk mahkemelerinde vicdani kanaate göre hüküm kurulamayacağını, dosyadaki mevcut delillere göre hüküm oluşturulması gerektiğini, 2- Menfi tespit davalarında ispat külfeti davalıda olmasına rağmen yerel mahkemenin ispat külfetini davacı olarak kendilerinde kabul ederek hüküm kurmasının doğru olmadığını, 3- Dosyada eksik inceleme ile karar oluşturulduğunu, davalı firmanın şirket olup, şirket kayıt ve defterlerinde açılan menfi tespit davası yönünde bir inceleme, değerlendirme yapılmadan hüküm kurulduğunu, ticaret davalarında tarafların ticari defter ve kayıtları üzerinden inceleme yapılmaksızın hüküm kurulması eksik ve yetersiz inceleme olup hükmün bu sebeple de bozulması gerektiğini, bu sebeplerle yerel mahkeme hükmünün istinafen incelenerek hükmün bozulmasına, davanın kabulüne karar verilmesini talep etmiştir.
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, İİK'nın 72. maddesi gereğince açılan menfi tespit davasıdır. Asıl davada davacı; davalı tarafından Gaziosmanpaşa ... İcra Müdürlüğünde ... Esas sayılı dosyada kambiyo senetlerine özgü haciz yoluyla takip başlatıldığını, senetteki imzanın kendisine ait olmadığını beyanla borçlu olmadığının tespitini talep etmiş, davalı ise davanın reddini savunmuş, Birleşen davada davacı; davalının hamili olduğu çekteki imzanın kendisine ait olmadığını, çekten dolayı borçlu olmadığının tespitini talep etmiş, davalı ise davanın reddini savunmuş, mahkemece davanın reddine karar verilmiş, iş bu karar davacı vekilince istinaf edilmiştir. Taraflar arasındaki ihtilafın, asıl dava ve birleşen davada icra takibine konulan senetlerdeki imzaların davacıya ait olup olmadığına ilişkindir. Davalı tarafça Gaziosmanpaşa ... İcra Müdürlüğünde ...
 
@@ -58,6 +62,8 @@ Asliye Ceza Mahkemesi'nin 2012/1387 E.2014/55 K. Sayılı dosyasında davacı al
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 11. Asliye Ticaret Mahkemesi'nin 16/11/2020 tarih ve 2014/1283 E., 2020/721 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2022/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741857300)
 
 Davacı vekili: keşidecisi ....Alüminyum Dekorasyon Ltd. Şti., lehtarı ... Tente Dek.
 
@@ -74,6 +80,8 @@ Dava, menfi tespit talebine ilişkindir.
 İsteyebilir" düzenlemesi bulunmaktadır. Bu madde hükmüne göre dava konusu senedin son hamilinin davacıdan senet bedelini talep etmesi mümkün olduğu gibi, senedin son hamiline çek bedelini ödemesi halinde davalı lehtarın da davacıdan senet bedelini talep etme hakkı doğacaktır. Bu nedenle davacının davalıya borçlu olmadığının tespitini talep etme hakkının bulunduğu tartışmasızdır. Nitekim davalı vekili karar tarihinden sonra verdiği 05.03.2020 tarihli dilekçesi ile çek aslının kendilerinde bulunduğunu ve muhabere yolu ile mahkemeye gönderildiğini beyan etmiştir. Bu nedenle mahkemenin davalının pasif husumetinin bulunmadığı, davacının davalıya karşı menfi tespit davası açmakta hukuki yararının da bulunmadığı yönündeki gerekçeleri, maddi vakıaya ve yukarıda belirtilen TTK 726. Maddesinde aykırılık teşkil etmektedir.
 
 ## Ankara BAM 21. HD 2022/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758331500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ...
 
@@ -93,6 +101,8 @@ Davacı tarafından takibe müvekkilinin imzasının bulunmadığı kredi sözle
 
 ## İstanbul BAM 44. HD 2022/297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732118800)
+
 E sayılı dosyasında takibe konu edilen 19.07.2016 düzenleme tarihli, 19.09.2016 vade tarihli, 60.000TL bedelli bono nedeniyle davacının davalılara borçlu olmadığının tespitine yönelik menfi tespit davasıdır.Mahkemece, davacının davalı ...'e ait aracı kiraladığı, dava konusu senedin üst tarafının forma kesim olmayıp, tırtıklı olması sebebiyle başka bir belgenin eki iken o belgeden koparıldığı, dolayısıyla senedin teminat olarak oto kiralama sözleşmesinin eki iken sözleşmeden kopartılarak ayrı bir senet haline getirildiği kabul edilerek, senet sebebiyle davacının davalılara borçlu olmadığının tespitine karar verilmiş, karara karşı davalı ... tarafından istinaf yoluna başvurulmamış, diğer davalı ... yukarıda açıklanan sebeplerle istinaf yoluna başvurmuş olup, hüküm yalnızca davalı ...'nin ileri sürdüğü istinaf sebeplerine bağlı kalınarak incelenmiştir.
 Davacının davalı ...'e ait aracı kiraladığı, dava konusu senedin üst tarafının forma kesim olmayıp, tırtıklı olması sebebiyle başka bir belgenin eki iken o belgeden koparıldığı, dolayısıyla senedin teminat olarak oto kiralama sözleşmesinin eki iken sözleşmeden kopartılarak ayrı bir senet haline getirildiği kabulüne göre, taraflar arasındaki uyuşmazlığın işbu def'inin davalı ...'ye karşı ileri sürülüp sürülemeyeceği noktasında toplanmaktadır. Senet incelendiğinde, davalı ...'in senette lehdar ve birinci ciranta, diğer davalı ...'nin ise senedin hamili olduğu görülmektedir. Davalı ... bu senedi diğer davalıya verdiği borç para karşılığında aldığını iddia etmiş olup, senedin ihdas sebebinin boş bırakıldığı, Yargıtay'ın yerleşik içtihatlarına göre, senedin ihdas kısmı boş bırakıldığında nakden düzenlendiğinin kabulü gerektiği, davalının savunması dikkate alındığında senedin veriliş sebebinin talil edilmediği, ispat yükünün davacıda olduğu anlaşılmaktadır.
 
@@ -102,6 +112,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... vekilinin is
 
 ## İstanbul BAM 44. HD 2022/91 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723006800)
+
 Mahkeme içi ikrar, mahkeme önünde sözlü olarak yapılabileceği gibi; bir dilekçe veya layiha (dava evrakı) ile de vakıa ikrar edilebilir. Hukuk Usuli Muhakemeleri Kanunun 236/1 (Yeni 6100 Sayılı HMK md 188) maddesinde "dava evrakı" olarak belirtilen belgeler, tarafların dilekçe ve layiha gibi, davayı hakim önüne götüren ve dava ilişkisi nedeniyle birbirlerine usulen tebliğ ettirdikleri belgelerdir. Mahkeme içi ikrar, bir kesin delildir." hükmüne yer verildiğini, 17-Öte yandan yine dosya içinde mevcut rapor, kayıt ve belgelerden dava konusu çekin davacının elinden rızası hilafına çıktığına dair tek bir somut delil dahi bulunmadığını, Buna göre; çek ister hamiline, ister emre yazılı olsun, çek hamili onu kötü niyetle ya da ağır bir kusuru bulunarak iktisap etmiş olmadıkça, önceki hamilin elinden ne suretle çıkmış olursa olsun, onu geri vermeye mecbur değildir. (Turgut Kalpsüz, Çek Hukukuna İlişkin Bazı Meseleler Hakkında Yargıtay Kararlarının Tahlili, Batider, C: XI, s.
 37 vd.) Öte yandan Yargıtay Hukuk Genel Kurulu'nun 13.06.2012 tarih, 2012/19-185 Esas ve 2012/386 Karar (Ek-9) sayılı kararının da bu yönde olmadığını, 18- Bu noktada, bir kıymetli evrak olan çekin "illetten mücerret olduğu ilkesi" , Eski Türk Ticaret Kanunu madde 589 ve Yeni Türk Ticaret Kanunu madde 677 düzenlenen "imzaların istiklali(bağımsızlığı) İlkesi" ve emsal Yargıtay kararları birlikte gözetildiğinde, ticaret gereği çeki keşideci dava dışı ... Limited Şirketi’nden iktisap ettiğini beyan edip, daha sonra da cirosunu iptal etmeden iade ettiğini iddia eden davacı lehtarın borçlu olmadığının tespitine yönelik menfi tespit davası açmasında hukuki yararı bulunmadığını, 19- Davacı yanın, müvekkil hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından ötürü suç duyurusunda bulunmuş olup İstanbul Cumhuriyet Başsavcılığı 24/02/2014 tarih, 2014/20484 soruşturma - 2014/11877 karar sayılı kararı ile müvekkili hakkında kovuşturmaya yer olmadığına kararı verdiğini, davacı yan anılan bu KYOK kararına karşı Bakırköy 13. Ağır Ceza Mahkemesi'ne 2014/206 D.
 
@@ -110,6 +122,8 @@ Mahkeme içi ikrar, mahkeme önünde sözlü olarak yapılabileceği gibi; bir d
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2022/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726372800)
 
 Asliye Ticaret Mahkemesinin 2019/836 Esas sayılı dosyası ile sözleşme konusu işin gereği gibi yapılmamasından oluşan zararların tahsili ve sözleşmenin feshi istemli olarak dava açıldığı belirtilmiş olup, mahkeme dosyası ile tespiti istenilen hususların anılan dosyada yapılacak yargılamada da tespit edileceği; HMK'nun 106/2 maddesinde tespit davası açanın kanunlarda belirtilen istisnai durumlar dışında bu davayı açmakta hukuken korunmaya değer güncel bir yararı bulunması gerektiğinin belirlendiği ve hukuki yarar HMK'nun 114/h maddesinde dava şartlarından olduğu düzenlenmiş olup davacının tahsil talebi de bulunmadığından HMK 106/2 ve HMK 114/h maddesi gereğince eda davası açılabilecek hallerde tespit davası açılmasında hukuki yararının bulunmadığı, ayrıca İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile davacı aleyhine takip başlatıldığı, davacının itirazı üzerine İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2020/670 Esas sayılı dosyası ile itirazın iptali davasının açıldığı ve itirazın iptali yargılaması yargılaması devam ederken menfi tespit davası açıldığı, davacının diğer tespit istemlerinin ise İstanbul Anadolu 11.
 Asliye Ticaret Mahkemesinin 2019/836 Esas sayılı dosyası ile görülmekte olan dosya ile tespit edileceği gerekçesi ile davanın hukuki yarar dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir. Davacı vekili istinaf dilekçesi ile; taraflar arasında derdest olan İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2020/670 E ve yine İstanbul Anadolu 11.
@@ -121,6 +135,8 @@ Asliye Ticaret Mahkemesi'nin 2019/836 E. sayılı davaların talep sonuçları v
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 15/09/2021 tarih, 2021/65 Esas, 2021/906 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727258300)
 
 Asıl dava, taraflar arasında yapılan müşteri temsilciliği sözleşmesinde yer alan rekabet yasağına ilişkin hükmün ihlal edildiği iddiasına dayalı haksız rekabetin tespiti, tazminat, haksız portföy transferine dayalı cezai şart alacağı ve manevi tazminat istemine; birleşen dava ise menfi tespit istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda asıl davadaki rekabet yasağının ihlali nedeniyle tazminat, haksız portföy transferine dayalı cezai şart ve manevi tazminat talebinin reddine, birleşen davanın ise kabulüne karar verilmiş; bu karara karşı, asıl davada davacı- birleşen davada davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.
 Taraflar arasında imzalanan sözleşmenin 4.9 maddesinde, davalının sözleşmenin geçerli olduğu süre ile, sözleşmenin sona erdirilmesinden itibaren iki yıl içerisinde sözleşme çerçevesinde yürüttüğü işe benzer ya da rekabet halinde Remax franchise alanının işi ile bir başka şekilde bağlı işi sözleşmenin geçerli olduğu ilçe sınırları dahilinde yapmayacağını taahhüt ettiği düzenlenmiş olup, davacı tarafından dava dilekçesinde davalının anılan maddede yasaklanan işi yaptığı ileri sürülerek işbu dava açılmış olup, mahkemece yazılı gerekçelerle davadaki taleplerin reddine karar verilmiştir. Asıl davada verilen hükme karşı asıl davada davacı vekilince istinaf başvurusunda bulunulmuştur. İş bu asıl dava ile konuları aynı yalnızca davalılardan gerçek kişi davalının farklı olduğu İstanbul 14. ATM'nin 2014/307 E sayılı dosyasında görülen dava sonucu verilen kararın istinaf edilmesi üzerine, İstanbul BAM 12. HD'nin 2017/825 E- 2018/685 K sayılı kararı ile istinaf başvurusunun esastan reddine ilişkin verdiği kararının temyiz edilmesi üzerine Yargıtay 11. HD'nin 2018/5108 E- 2020/2422 K sayılı, 05.03.2020 tarihli verdiği bozma karar içeriğinde işaret edildiği üzere;
@@ -137,6 +153,8 @@ Davacı tarafından düzenlenen dava konusu senetlerin metninde senet bedellerin
 HÜKÜM: Yukarıda açıklanan gerekçelerle; A) Asıl davada davacı vekilinin istinaf başvurusu yönünden: 1-Asıl davada davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 13. HD 2022/66 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721194100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 25/10/2019 tarih ve 2018/419 Esas - 2019/1069 Karar sayılı kararında; "...Dava, sicilden terkin edilen şirketin ihyasına ilişkindir. Somut olayda ...
 

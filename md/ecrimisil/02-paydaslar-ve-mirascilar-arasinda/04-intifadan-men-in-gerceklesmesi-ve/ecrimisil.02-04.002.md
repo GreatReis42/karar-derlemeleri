@@ -81,7 +81,7 @@ Dava, ecrimisil isteğine ilişkindir.
 
 …
 
-Hal böyle olunca, ortaklığın giderilmesi dava dosyasının getirtilip dava dilekçesinin hangi tarihte davalıya tebliğ edildiğinin saptanması, ihtarname tarihinden önce ise dilekçenin tebliği tarihinden itibaren ecrimisile karar verilmesi ve ayrıca 34 BC 0698 plaka sayılı araç için de belirlenecek ecrimisilin hüküm altına alınması gerekirken anılan hususlar gözardı edilerek yazılı şekilde karar verilmiş olması doğru değildir.
+Hal böyle olunca, ortaklığın giderilmesi dava dosyasının getirtilip dava dilekçesinin hangi tarihte davalıya tebliğ edildiğinin saptanması, ihtarname tarihinden önce ise dilekçenin tebliği tarihinden itibaren ecrimisile karar verilmesi ve ayrıca ... plaka sayılı araç için de belirlenecek ecrimisilin hüküm altına alınması gerekirken anılan hususlar gözardı edilerek yazılı şekilde karar verilmiş olması doğru değildir.
 
 ## Yargıtay 3. HD 2017/17695 K.
 

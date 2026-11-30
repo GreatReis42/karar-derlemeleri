@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/1300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061021900)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 10. HD 2024/499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023120500)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -51,7 +55,7 @@ ederek davanın reddi ile takip konusu alacağın % 10 fazlasıyla tahsiline kar
 
 …
 
-... Hava Yolları A.Ş.’nin 2004/9-2008/11. aylarına ilişkin prim, işsizlik sigortası primi ve damga vergisi borçları nedeniyle 6183 sayılı Kanun uyarınca yapılan takip nedeniyle, yönetim kurulu üyesi olan davacıya 2124 takip kart nolu ödeme emri gönderildiği, dava konusu olayda, 15.06.2004 tarihli Yönetim Kurulu Kararı ile davacı ...’in borçlu şirkete genel müdür olarak atandığı, şirket Genel Müdürü ..., Ticari Genel Müdür Yardımcısı ... Nomaler veya Mali Genel Müdür Yardımcısı ...’ın şirket ünvanı altına atacakları müşterek imzaları ile şirketi temsil ve ilzama yetkili kılındıkları, davacının 01.09.2005 tarihi itibari ile genel müdürlük görevinin sona erdiği anlaşılmış olup, Hukuk Genel Kurulunun 18.02.2009 gün ve 2009/10-36 E., 2009/82K. sayılı kararında da belirtildiği üzere, primlerin ödenmesi gereken son gün itibariyle de olsa, üst düzey yönetici olduğu dönemlerde, ödenmesi gereken ve tahakkuk eden primlerden sorumlu tutulması gerektiği, açıklanan maddi ve hukuki ilkeler gözetildiğinde, 506 sayılı Kanun'un 80 inci maddesi uyarınca 2005 yılı 7. ayına ait borçların 8. ay; 8. ayına ait borçların 9. ay içinde ödenmesi gerektiği hususu da gözönünde tutularak, davacının;
+... Hava Yolları A.Ş.’nin 2004/9-2008/11. aylarına ilişkin prim, işsizlik sigortası primi ve damga vergisi borçları nedeniyle 6183 sayılı Kanun uyarınca yapılan takip nedeniyle, yönetim kurulu üyesi olan davacıya 2124 takip kart nolu ödeme emri gönderildiği, dava konusu olayda, 15.06.2004 tarihli Yönetim Kurulu Kararı ile davacı ...’in borçlu şirkete genel müdür olarak atandığı, şirket Genel Müdürü ..., Ticari Genel Müdür Yardımcısı ... veya Mali Genel Müdür Yardımcısı ...’ın şirket ünvanı altına atacakları müşterek imzaları ile şirketi temsil ve ilzama yetkili kılındıkları, davacının 01.09.2005 tarihi itibari ile genel müdürlük görevinin sona erdiği anlaşılmış olup, Hukuk Genel Kurulunun 18.02.2009 gün ve 2009/10-36 E., 2009/82K. sayılı kararında da belirtildiği üzere, primlerin ödenmesi gereken son gün itibariyle de olsa, üst düzey yönetici olduğu dönemlerde, ödenmesi gereken ve tahakkuk eden primlerden sorumlu tutulması gerektiği, açıklanan maddi ve hukuki ilkeler gözetildiğinde, 506 sayılı Kanun'un 80 inci maddesi uyarınca 2005 yılı 7. ayına ait borçların 8. ay; 8. ayına ait borçların 9. ay içinde ödenmesi gerektiği hususu da gözönünde tutularak, davacının;
 2004/9. ay ile 2005/7. ayları arasındaki borçlardan sorumlu olduğunun kabulü gerekirken, yanılgılı değerlendirme sonucu 2005 yılı 8. ay borçlarından da davacının sorumlu olduğuna karar verilmiş olmasının, usul ve yasaya aykırı olduğu belirtilerek karar bozulmuştur.
 
 …
@@ -59,6 +63,8 @@ ederek davanın reddi ile takip konusu alacağın % 10 fazlasıyla tahsiline kar
 Dair; davacı ve davalı SGK vekilinin yüzüne karşı, gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içerisinde Yargıtay yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.' ibarelerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/12976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028329900)
 
 Davacı vekili dava dilekçesinde; davacının TOKİ konutlarında ikamet ettiğini, davalı Kurumca davacıya prim borcu olduğundan bahisle ödeme emri tebliğ edildiğini, ancak davacının borcun muhatabı olmadığını, zira söz konusu konutların Toplu Konut idaresince yapılmış konutlar olduğunu ve TOKİ tarafından emlak konutları site yönetimi tarafından yönetildiğini, yakın zamana kadar bu şekilde yönetildiğini, davacının apartmanında herhangi bir yönetim kurulu ve yönetici olmadığı gibi başka apartmanlarda da yönetimin olmadığını, yöneticinin tespit edilmediğini belirterek ödeme emrinin iptalini talep etmiştir.
 
@@ -76,6 +82,8 @@ Davalı Kurum vekili cevap dilekçesinde; Kurum kayıtlarının tetkikinde 10780
 
 ## Yargıtay 10. HD 2023/12975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009169000)
+
 Davacı vekili dava dilekçesinde; dava dışı ... Elek. İnş.
 
 …
@@ -92,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 10. HD 2023/12867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005766900)
+
 Davalı SGK vekili cevap dilekçesinde özetle; davacı şirketin dava dilekçesinde belirttiği kurum işlemleri yasal düzenlemeye uygun olarak yapıldığından iptalini gerektirir bir husus bulunmadığı ile davanın reddine, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -103,6 +113,8 @@ Açıklanan sebeplerle, davacının talebi doğrultusunda, davacıya ait işyeri
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/11567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039443700)
 
 Davacılar vekili özetle, müvekkillerinin murisi ...'nın 05.05.2012 tarihinde davalı şirketin Kuzey Irak’ta bulunan şantiyesinde çalışmaya başladığını, aylık ücretinin 1.200,00 USD (Amerikan Doları) olduğunu, işyeri şantiyesinde 26.09.2012 tarihinde meydana gelen kaza neticesinde vefat ettiğinden bahisle dava dilekçesinde her bir davacı için 1.000,00’er TL maddi, eş ... için 130.000,00 TL manevi, diğer davacı çocuklar ... ve ... için 100.000,00’er TL manevi tazminat talep etmiş, aşamalarda ıslah dilekçesi olarak adlandırdığı 26.10.2018 tarihli dilekçede davacı eşe yapılan ödeme 40.000,00 ABD doları olduğu halde 50.000,00 ABD dolarının hesaplanan zarardan tenzil edilmesinin kabul edilemez olduğu belirtildikten sonra davacılar vekili bu itirazları saklı kalmak kaydıyla, yargılama sürecinin gereksiz şekilde 5 yılın üzerine çıkması ve davacıların mağduriyeti dikkate alınarak bir an önce karar verilebilmesi için; maddi tazminat istemlerini fazlaya ilişkin hakları saklı kalmak üzere 17.09.2018 tarihli ek hesap raporu doğrultusunda eş için 72.262,00 TL’ye, çocuk ... için 18.004,00 TL’ye, çocuk ... için 28.378,00 TL’ye arttırmıştır.
 
@@ -120,6 +132,8 @@ Somut olayda Kurum tarafından davalı şirketin işveren olduğu tespitinin yap
 
 ## Yargıtay 10. HD 2023/11362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998141700)
+
 Davacı vekili, ... sicil numaralı işyerinin 2009-2013 yıllarına ilişkin prim, işsizlik sigorta primi, idari para cezası ve damga vergisi borcu, gecikme cezası ve gecikme zamları için ödeme emirlerinin 31.12.2021 tarihinde elden tebliğ edildiğini, süresinde itiraz ederek ödeme emirlerinin iptali ve müvekkilin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -132,6 +146,8 @@ lehine %10 zamla tahsile karar verilmesine yer olmadığına, karar verilmesi ge
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/11261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998123800)
 
 Davacı vekili dava dilekçesinde; davacının yaşlılık aylığının kesildiği tarih itibariyle yeniden bağlanması gerektiğinin tespitine, davacıya bugüne kadar ödenen yaşlılık aylıklarının iadesine ilişkin işlemin iptaline, iptal edilen sigortalılık süresinin geçerli kabul edilmesine karar verilmesini talep etmiştir.
 
@@ -150,6 +166,8 @@ Açıklanan sebeplerle temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sa
 
 ## Yargıtay 10. HD 2023/10939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995206600)
+
 Davacı vekili, davacının Sosyal Güvenlik Merkezi müfettiş raporuna istinaden adına tahakkuk ettirilen prim borcu ve işsizlik prim borcunun iptalini talep etmiştir.
 
 …
@@ -163,6 +181,8 @@ Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/10242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012736700)
+
 Davalı Kurum vekili cevap dilekçesinde özetle; davacı yana ait arsaya ilişkin olarak, davacılarla Kurum borçlusu ... arasında kat karşılığı inşaat sözleşmesi akdedildiğini, irtifak hakkının tapuya şerh verilmekle irtifak hakkı sahibine taşınmaz üzerinde bina yapıp, kat mülkiyetine çevrilinceye kadar devam eden, mülkiyet hakkına benzer mahiyeti haklar sağladığını, kanunun açık hükmü gereği arsa sahipleri ile yüklenici müteahhit arasında akdedilen kat karşılığı inşaat sözleşmesi gereği yüklenici kişi adına düşen bağımsız bölümlerin sözleşme hükümlerine göre yapıların belirli seviyeye gelmesi halinde müteahhit adına tapu hakkı verdiği ve yüklenicinin o bağımsız bölüm mülkiyetini kazandığını, bunun sonucunda doğaldır ki hak üzerinde kurum tarafından haciz konulmasında hiçbir hukuki engel bulunmadığını, ...'ın Kurum'a olan borcundan dolayı kat karşılığı inşaat sözleşmesi'nin mahiyeti gereği borçluya düşen bağımsız bölümleri haciz konulabildiğini, bu bakımdan, ...
 
 …
@@ -174,6 +194,8 @@ Davacılar vekili istinaf dilekçesinde özetle; müteahhit ...’ın sözleşme
 Kararın temyiz edilmesi üzerine çoğunluk görüşü ile “6183 sayılı Kanun’un 79/4 üncü maddesinde haciz bildirisi tebliğ edilen üçüncü şahsın herhangi bir nedenle yedi günlük itiraz süresini geçirmesi halinde haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açabileceğinin belirtildiği, dava konusu uyuşmazlığın da haciz bildirisi tebliğ edilen üçüncü şahsın borçlu olmadığının tespitine ilişkin olup uyuşmazlığın çözümünde 5510 sayılı Kanun’un uygulama alanı bulunmadığı, bu nedenle eldeki davayı çözümlemekle görevli mahkemenin genel mahkeme olduğu ve görev konusu kamu düzenine ilişkin olup yargılamanın her aşamasında resen gözetileceği, HMK’nın 331/2 nci maddesi de uygulanarak, görevsizlik kararı verilmesi gerektiği” gerekçesiyle yerel mahkemenin kararı bozulmuştur.
 
 ## Yargıtay 10. HD 2023/10177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028322800)
 
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne dair karar verilmiştir.
 
@@ -195,6 +217,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile Bakırköy 26. İ�
 
 ## Yargıtay 10. HD 2023/10085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983681100)
+
 Davacı vekili, Kurumun 16.04.2019 tarihli ve E.5884042 sayılı ödemeye çağrı mektubunun 26.04.2019 tarihinde tebliğ edildiğini, işbu ödemeye çağrı mektubuna itiraz edilerek yeniden hesaplama talep edildiğini, davalı Kurum tarafından itirazın reddedildiğini, ret kararının 14.05.2019 tarihinde tebliğ alındığını beyan ederek, davacı şirkete gönderilen 16.04.2019 tarihli, E.5884042 sayılı ve ''prim borcunun ödenmesi'' konulu ''Ödemeye Çağrı Mektubu'' konulu işlemin iptaline, zamanaşımına uğramış borçlara itirazın kabulü ile söz konusu borcun bilirkişi marifeti ile tespitine, zamanaşımına uğramış borçların mahsup edilerek davacı şirketin prim ve gecikme zammı borcunun tespiti ile tespit edilen meblağ üzerinden tahakkuk işlemi yapılmasına karar verilmesini talep etmiştir.
 
 …
@@ -203,6 +227,8 @@ Kanun yolu ile Bölge Adliye Mahkemesi, temyiz yolu ile de çoğunluk tarafında
 Şahinbey Sosyal Güvenlik Merkezi'nin 16.04.2019 tarihli ve E.5884042 sayılı işlemi ile tahakkuk ettirilen borçların zamanaşımına uğradığı, davalı Kurum işleminin iptalinin gerektiği ve davacının, davalı Kuruma söz konusu işlem uyarınca tahakkuk ettirilen borç nedeni ile borçlu olmadığı” gerekçesi davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 10. HD 2023/10040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011379700)
 
 Davacı vekili, davacı Kurum tarafından dava dışı ... Geri Dönüşüm San, Tic. Ltd.
 
@@ -221,6 +247,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 10. HD 2023/9834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983400100)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı (eski unvanı Promete Gümrük Müşavirliği A.Ş.) Promote İç ve Dış Tic. Paz. Ltd.
 
 …
@@ -236,6 +264,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile so
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/9805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985989800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -253,6 +283,8 @@ Davacı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 10. HD 2023/8452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981539200)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -265,13 +297,15 @@ Davalı SGK Başkanlığı vekili cevap dilekçesinde özetle; iş bu davanın 5
 
 …
 
-Dairenin 10.11.2020 günlü 2019/3216 Esas, 2020/6387 Karar sayılı ilamında kararında özetle; “Eldeki davada, her ne kadar mahkemece zamanaşımı hukuksal nedenine bağlı olarak davanın kabulüne karar verilmiş ise de, takip dosyasının tamamı getirtilmek suretiyle, mahkemece davacı hakkında 6183 sayılı Kanun'un 103 üncü maddesi kapsamında, zamanaşımını kesen sebeplerin bulunup bulunmadığı etraflıca araştırılarak, dava konusu ödeme emrinin Ökkeş Uncu varisi olarak davacı adına gönderilmesi karşısında, dava dışı Anonim Şirketin ticaret sicil gazete örnekleri getirtilerek, davacının dava dışı Anonim Şirket ile ilişkisi saptandıktan sonra, toplanan deliller ışığında varılacak sonuca göre karar verilmesi gerekirken, eksik inceleme sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Dairenin 10.11.2020 günlü 2019/3216 Esas, 2020/6387 Karar sayılı ilamında kararında özetle; “Eldeki davada, her ne kadar mahkemece zamanaşımı hukuksal nedenine bağlı olarak davanın kabulüne karar verilmiş ise de, takip dosyasının tamamı getirtilmek suretiyle, mahkemece davacı hakkında 6183 sayılı Kanun'un 103 üncü maddesi kapsamında, zamanaşımını kesen sebeplerin bulunup bulunmadığı etraflıca araştırılarak, dava konusu ödeme emrinin ... varisi olarak davacı adına gönderilmesi karşısında, dava dışı Anonim Şirketin ticaret sicil gazete örnekleri getirtilerek, davacının dava dışı Anonim Şirket ile ilişkisi saptandıktan sonra, toplanan deliller ışığında varılacak sonuca göre karar verilmesi gerekirken, eksik inceleme sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
 
 …
 
 Davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/8353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998891300)
 
 Davacı vekili dava dilekçesinde özetle; Ora ... Gayrimenkul Yatırım ve Geliştirme A.Ş.'ye ait prim, işsizlik sigorta primleri ve damga vergisi ödemesine ilişkin ödeme emirlerinin müvekkiline tebliğ edildiğini,hukuka aykırı ödeme emirlerinin iptalini ve varsa bu kapsamda tesis edilen hacizlerin fekkini talep etme zorunluluğu doğduğunu,. Bununla birlikte ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198928000)
+
 Davacı vekili dava dilekçesinde özetle; davalı banka ile 27/12/2011 ve 02/07/2012 tarihli genel kredi sözleşmeleri akdedildiğini ve bu tarihten itibaren teminat mektubu dahil tüm bankacılık işlemlerinin davalı banka vasıtasıyla yapıldığını, müvekkilinin son almış olduğu ihalede kullanılmak üzere geçici teminat mektubunu davalı bankadan aldığını, ancak kesin teminat mektubu müvekkiline verilmediğinden geçici teminatın da ihaleyi yapan kurum tarafından irat kaydedildiğini, müvekkilinin gerek maddi gerekse idari yönden yaptırımlara maruz kalmasına sebebiyet verildiğini, davalı bankanın genel kredi sözleşmesini feshettiğini ve Ankara 6. İcra Müd.
 
 …
@@ -37,6 +39,8 @@ Somut olayda, davacı şirket tarafından davalı bankaya verilmiş 19.02.2013 t
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196092800)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; senede karşı senetle ispat zorunluluğu olduğunu, davacının iddia ettiği hususun tahrifat değil açığa imza olduğunu, davalı hakkında açılan soruşturmanın takipsizlik ile kapatıldığını, ispat yükünün davacıda olduğunu beyan ederek davanın reddine ve tazminata hükmedilmesine, karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Menfi tespit davası devam ederken, borcun cebri icra tehdidi altında ödenmesi
 
 ## İstanbul BAM 16. HD 2026/107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193375100)
+
 Davalı vekili cevap dilekçesinde özetle;
 Davacıların istirdat isteminin husumet yokluğundan reddi gerektiğini, davacıların söz konusu davayı açmakla hukuki yararının bulunmadığını, istirdat açma hakkının yalnızca dosya borçlusuna ait olduğunu, borcu ödeyen davacı 3. şahısların borçluya karşı genel mahkemede sebepsiz zenginleşme davası veya menfi tespit davası açabileceğini, davacıların bunun yerine kötüniyetli olarak bu davayı açtıklarını, davacıların her ne kadar 21.05.2021 tarihli protokolleri haciz ve muhafaza baskısı altından imzaladıklarından söz etmişseler de öncelikle mahalde kendilerince herhangi bir baskı yapılmadığını ve fiili haciz yapılmadığını, borçlu aleyhine açılan icra takiplerinde borçlunun ...olduğuhu, haciz ve muhafaza baskısı sonuçlarının borçlu üzerinde olduğunu, davacıların borçlu olmadıkları dosyada haciz ve muhafaza baskısı gördüklerinden bahsetmelerinin hayatın olağan akışına aykırı olduğunu, davacıların kötüniyetli olduğu savunarak davanın husumet yoluğundan reddine, esasa ilişkin olarak haksız ve hukuki dayanaktan yoksun işbu davanın reddine karar verilmesini talep etmiştir.İlk derece Mahkemesi'nin 2021/371 Esas 2023/107 Karar 14/02/2023 Tarihli karar aleyhinde yapılan istinaf kanun yoluna
 başvuru neticesinde Dairemizin 2023/968 Esas 2023/1044 Karar 17/07/2023 Tarihli ilamıyla ilk derece mahkeme kararının kaldırılmasına karar verilmiştir.Dairemiz kaldırma kararından sonra yapılan yargılamada;
@@ -69,6 +75,8 @@ Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESAST
 
 ## İstanbul BAM 3. HD 2026/101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189423700)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında herhangi bir ticari ilişki bulunmadığını, davalının dava dışı 3. kişi ... isimli şahsa bir ilamsız icra takibi başlattığını, takibinin kesinleşmesi sonrasında davalı şirket vekilince Küçükçekmece İcra Dairesi'nin ...
 
 …
@@ -77,6 +85,8 @@ Borçlu ödeme emrine itiraz etmemiş veya itiraz etmiş olup da itirazının ic
 Borçlunun, borcu bulunmadığı bir parayı icra takibinin kesinleşmesi nedeniyle cebri icra tehdidi altında ödemek zorunda kalmış olması (Arslan, Ramazan/Yılmaz, Ejder/Taşpınar Ayvaz, Sema/ Hanağası, Emel: İcra İflas Hukuku, Ankara 2018, 4. Baskı, s. 228). İcra ve İflas Kanunu’nda yerini bulan istirdat davasından sonra sebepsiz zenginleşme kavramına ilişkin açıklama yapmak yerinde olacaktır.Borcun kaynaklarından biri olarak öngörülen sebepsiz zenginleşme, mülga 818 sayılı Borçlar Kanunu’nun (BK) 61 ve devamı maddelerinde düzenlenmiştir. Benzer hükümler 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 77 ve devamı maddelerinde de yer almaktadır. BK’nın 61. maddesi; “Haklı bir sebep olmaksızın aharın zararına mal iktisabeden kimse, onu iadeye mecburdur. Hususiyle muteber olmayan veya tahakkuk etmemiş bulunan bir sebebe yahut vücudu nihayet bulmuş olan bir sebebe müsteniden ahzolunan şeyin, iadesi lazımdır” hükmünü haizdir.
 
 ## İstanbul BAM 15. HD 2026/44 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192630000)
 
 Davalı, işin eksik ve kusurlu yapıldığını, senedin teminat senedi olmadığını, sözleşme kapsamında verilmediğini ileri sürerek talebin reddini istemiştir.
 
@@ -99,10 +109,14 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 37. HD 2025/2968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179102100)
+
 İstanbul Anadolu25. Asliye Hukuk Mahkemesince, "... kazaya karışan her iki aracın da ticari vasıf ile tescilli olduğu, davacının işleteni olduğu aracın da tacir adına kayıtlı olduğu anlaşılmakla, zararın davacının ticari iş ve işletmesiyle ilgili olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 9. Asliye Ticaret Mahkemesi ise, "...davacının sürücü olduğu aracın sebebiyet verdiği trafik kazası sonucunda, davalıya ait araçta hasar meydana geldiği belirtilerek kazanç kaybının tahsili talebiyle takip başlatıldığı ve davacı tarafından ihtirazi kayıt ile ödenen bedelin istirdatının talep edildiği, taraflar arasındaki uyuşmazlığın haksız fiilden kaynaklandığı, davalının ve davacının tacir olduğuna dair dosyada delil bulunmadığı,..." gerekçesiyle görevsizlik yönünde karar vermiştir.6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir. 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır.
 Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Dava kesinleşen icra takibine konu olup da ödenen araç mahrumiyet zarar bedelinin istirdatı isteminden kaynaklanmakta olup bu haliyle uyuşmazlığın sebebi trafik kazasıdır. Her ne kadar kazaya karışan araçlar ticari nitelikte ise de dava açan araç sürücüsü, araç malikinin çalışanı olup tacir konumunda değildir. Bu durumda, tacirler arasında görülecek nisbi nitelikte ticari bir dava bulunmadığı gibi, TTK hükümlerinin uygulanmasını gerektirir şekilde sigorta hukuku vs. sebepten kaynaklı mutlak ticari davanın da mevzuahis olmadığı nazara alındığında, HM"nın 2. Maddesi uyarınca davaya bakmak görevi asliye hukuk mahkemesine ait olmaktadır. SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul Anadolu25. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 18/11/2025 gününde oy birliğiyle karar verildi.
 
 ## İstanbul BAM 3. HD 2025/2685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174964800)
 
 Davacı vekili dava dilekçesinde özetle; 1170615000 tesisat numaralı kullanım yerinde elektrik enerjisi kullanmakta olduğunu, davalı davalı şirket görevlilerince 23.06.2022 tarihinde yapılan incelemelerde kaçak elektrik kullandığının tespit edildiğini ve H/537947 seri numaralı kaçak elektrik tespit tutanağının düzenlendiğini, tutanağa istinaden 81.961,15-TL bedelli kaçak elektrik faturası ve 24.622,62-TL bedelli kaçak elektrik ek faturası tahakkuk ettirildiğini, söz konusu faturaların davacı tarafından tümüyle ödendiğini belirterek; 500,00 TL'nın, 04.07.2022 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan istirdaden tahsili ile davacıya verilmesine karar verilmesini talep ve dava etmiş, bilahare talep artırım dilekçesiyle istirdat alacağı olan 75.856,81-TL'nın, ödeme günü olan 04.07.2022 tarihinden itibaren işleyecek avans faiziyle birlikte davalılar tahsiline karar verilmesini istemiştir.
 
@@ -112,6 +126,8 @@ Her ne kadar davalı şirket tarafından kaçak elektrik tüketim ve ek tüketim
 davacıya tahakkuk ettirdiği toplam miktar ve davacıdan tahsil ettiği toplam miktar üzerinden hesaplama yapılarak istirdatı gereken miktar hesaplanmış ise de davalının fatura düzenleyerek davacıdan talep ve tahsil ettiği ettiği ek tüketim bedeli üzerinde hesaplama yapıldığından bahisle bu bedel üzerinden davacının sorumluluğuna gidilemeyeceğinden, davacının sorumluluğu bilirkişi kök ve ek raporlarında yapılan hesaplama doğrultusunda 6.104,57 TL kaçak tüketim ve davalının davacıdan talep ettiği 24.622,62 TL ek tüketim bedeli olmak üzere toplam 30.727,19 TL miktar üzerinden davacının sorumluluğunun bulunduğu buna karşın 106.584,00 TL tahsil edildiği anlaşılmakla fazladan tahsil edilen 75.856,81 TL'nin iadesinin talep edilebileceği mahkememizce kabul edilmiş olup her ne kadar davalı tarafça davacının yapmış olduğu ödemeyi ihtirazi kayıt olmaksızın yapıldığından istenemeyeceği savunulmuş ise de, tahakkuk yapılması gereken tarihteki mevzuat hükümlerine uymayan bir ödeme yapılmış olması halinde, ödeme sırasında ihtirazi kayıt ileri sürmese dahi ödeyen taraf zamanaşımı süresi içinde bu bedelin istirdadını talep edebileceğinden (Bkz.
 
 ## İzmir BAM 4. HD 2025/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183001100)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafın İzmir 22. İcra Müdürlüğü'nün 2019/1759 E.
 
@@ -135,10 +151,14 @@ Kaldı ki, zamanaşımına uğramış bir borcun ödenmesi için verilen şey ge
 
 ## İstanbul BAM 37. HD 2025/2299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167179300)
+
 K A R A R İstanbul Anadolu 7. Asliye Hukuk Mahkemesince, "...İşbu davanın davalısının sigorta şirketi olduğu, davacı ile davalı sigorta şirketi arasındaki tahkim kararına istinaden hükmedilen vekalet ücretinin ödemesinin bir kısmının istirdatına ilişkin bu davanın açıldığı, vekalet ücretinin hükmedildiği tahkim yargılamasının tarafı sigorta şirketi olan ticari yargılamadan ileri geldiği ve dolayısıyla işbu dava konusunun da Asliye Ticaret Mahkemelerinin görev alanına girdiği..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 10. Asliye Ticaret Mahkemesi ise, "...davacının talebinin poliçe kapsamında bir alacağın değil genel hükümler kapsamında fazla ödemenin iadesini talep edildiği..." gerekçesiyle karşı görevsizlik yönünde karar vermiştir.
 Somut olayda, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararı gereği davalıya ödenmesine karar verilen vekalet ücretinin ilgilinin hesabına gönderilmesine rağmen, icra yoluyla yeniden tahsil edildiği, icra tehdidi altında ihtirazi kayıtla ödeme yapıldığı, mükerrer ödeme nedeni ile davalının sebepsiz zenginleştiği belirtilerek istirdat talebinde bulunulmuş olup, poliçe kapsamında bir alacağın değil genel hükümler kapsamında fazla ödemenin iadesini talep edildiğinden uyuşmazlığın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülmesi gerekmektedir.
 
 ## İzmir BAM 4. HD 2025/2238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181157800)
 
 DAVACI İSTEMİNİN ÖZETİ: Davacı vekili dava dilekçesinde özetle; müvekkili şirketin 2017 yılından bu yana faaliyet gösteren bir şirket olduğunu, ticari faaliyetleri kapsamında borçlarına ilişkin hukuki bir sürece dahi girmeyen şirketin ... Mahallesi ... Cad. ...
 
@@ -156,6 +176,8 @@ Mahallesi ....Caddesi ....No .../ ..../... adresine hacze gelindiği, takip bor�
 İlk Derece Mahkemesi olan İzmir 6.Asliye Ticaret Mahkemesi'nin 2021/351 Esas 2022/496 Karar sayılı 06/06/2022 tarihli kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187754800)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı taraf her ne kadar davalı şirket ile hiçbir ticari münasebetinin olmadığını ileri sürmüş ise de davalı şirket, davacı şirkete Ege Birlik Grup B.V. ile yapacağı ticarette aracı ihracatçı konumunda avans ödemesi gönderdiğini, davacı şirket ile Ege Birlik Gurup B.V.'nin proforma faturaya ilişkin ihracat işlemini aracı-ihracatçı şirket olmaksızın kendi aralarında ticari münasebet gerçekleştireceklerini ve davalı şirketin bu ticari münasebette olmayacağını beyan etmeleri üzerine davalı şirket, gönderdiği avans ödemesinin davacı şirketten iadesini talep ettiğini, davacı şirket, söz konusu ihracat yapacağı firmadan ödemeyi alamadığını, buna karşılık Ege Birlik Gurup B.V. firmasına hukuki yollara başvurduklarını belirttiğini, davalı şirket yetkilisi, bu ticari münasebette taraf sıfatının olmadığını gönderilen avansa ilişkin herhangi bir mal veya hizmet almadığını yahut herhangi bir ihracat-ithalat vb. ticari münasebetin olmadığını davacı şirkete beyan ettiğini, davalı şirket işbu alacağına karşılık Gebze İcra Müdürlüğü 2022/18720 esas numaralı icra takibi başlattığını, davalı vekili borca itirazda bulunduğunu, İcra
 müdürlüğünün 19.08.2022 tarihli tensip zaptından da anlaşılacağı üzere takip talebinde icra takibine esas değerinin belirtilmemesi, bu hususun kamu düzeninden kaynaklanması sebebiyle takibin durdurulması gerektiği konusunda hüküm tesis edildiğini, davalı şirket işbu sebeple icra dosyasının vazgeçme nedeniyle kapatılmasını talep ettiğini akabinde tensiple icra dosyası vazgeçme sebebiyle kapandığını, davacı şirket, kötü niyetli olarak istirdat davasına konu tutara ilişkin hukuki bir dayanağı olmaksızın davalı şirkete öncelikle icra takibi açtığını, takibe itiraz edilmesi sonucunda takip durduğunu akabinde istirdat davası açtığını, bu nedenlerle ve mahkemenin resen göz önüne alacağı sebeplerle yargılama sonucunda haklılığı anlaşılacağından davacı tarafın açmış olduğu haksız ve hukuki dayanaktan yoksun işbu davanın reddine, karar verilmesini talep etmiştir.
@@ -175,6 +197,8 @@ Eldeki davada, ilk derece mahkemesince; "...davacının davalı ile ticari iliş
 
 ## Sakarya BAM 7. HD 2025/2141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186754800)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirket ile davalı arasındaki ticari ilişkide, davalı şirketin taşımacılığını üstlendiği sözleşmede belirtilen müşterilere personel taşımacılığı hizmeti verdiğini, davalı tarafça Gebze İcra Müdürlüğü'nün 2023/17662 E. sayılı dosyasından 29.11.2022 tarihli ve ... nolu toplam 23.630,11 TL bedelli faturanın takibe konu edildiğini, tal yasal süresi içinde itiraz edilemediğinden takibin kesinleştiğini, davacı şirketin borcu olmadığı halde icra dosyasına ferileri ile beraber toplam 30.132,75 TL ödeme yapıldığını, cebri icra tehdidi altında ödenen bedelin istirdadı için işbu davanın ikame edildiğini, faturanın kendilerine tebliğ edilmediğini, davalı ile 31.12.2022 tarihi itibari ile cari hesap mutabakatı sağlanmış olup, söz konusu borcun bir kısmının davalıya, bir kısmının da Gebze İcra Dairesi 2023/5178 E. sayılı dosyasına ödenerek kapatıldığını, davalıya yapılan ödemelerin dekontların dilekçe ekinde yer aldığını, davalıdan faturaya konu hizmet alınmadığını, davalının söz konusu faturayı hangi müşteri, hangi güzergah ve taşımacılık faaliyetine ilişkin düzenlediği de anlaşılmadığını, faiz taleplerine de itiraz ettiklerini, huzurdaki dava
 açılmadan davalı ile zorunlu arabuluculuk süreci de tamamlanmış olup anlaşma sağlanamadığını, icra dosyasına toplamda 30.132,75 -TL ödeme yapıldığından, izah edilen nedenler ile davacı şirketin icra tehdidi altında ödediği 30.132,75 -TL ödemelerinin, ödeme tarihinden itibaren işleyecek ticari faizi ile istirdadını talep ettiklerini beyan ile yargılama gideri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -189,6 +213,8 @@ Davalı vekili cevap dilekçesinde özetle; davacı şirket, dava dışı DYO Bo
 Borçlu, menfi tespit davası açmamış ve borcu cebri icra tehdidi altında ödemiş ise, ödemiş olduğu paranın kendisine geri verilmesi için alacaklıya karşı İİK’nın 72. maddesinin 7. fıkrasına göre istirdat davası açabilir. Borçlu, istirdat davası sonucunda (lehine) almış olduğu ilamı hemen icraya koyabilir (m. 32). Bunun için, ilamın kesinleşmesi şart değildir; çünkü, ilamın konusu bir para alacağıdır (HUMK m. 443/1; İİK m. 36). Fakat, İİK’nın 72/6. maddesi gereğince istirdat davasına dönüşen menfî tespit davasının (yeni hâli ile istirdat davasının) kabulüne ilişkin ilamda yer alan alacak, ilam kesinleşmeden takip konusu yapılamaz (Kuru, s. 399). Hukuk Genel Kurulunun 11.02.2020 tarihli ve 2018/8-55 E., 2020/130 K. sayılı kararında da bu ilkeler vurgulanmıştır.
 
 ## Sakarya BAM 7. HD 2025/2075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186753100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'in 09.06.2018 tarihinde aracını tamirci ...'e tamir etmesi için bıraktığını, ancak 10.06.2018 tarihi saat 05.00 sıralarında müvekkilin henüz aracını teslim almadan müvekkile ait aracın trafik kazasına karıştığını, müvekkiline ait 54 ... 027 plakalı araç ile 16 ... 79 plakalı araç ve 34 ...4613 Plakalı araç arasında yaralamalı ve maddi hasarlı trafik kazası meydana geldiğini, Sakarya 7.Asliye Ceza Mahkemesi’nin 2018/1104 esas sayılı dosyasında dava açıldığını ve müvekkiline herhangi bir kusur yüklenmediğini, müvekkilinin bu kazanın oluşumunda herhangi bir kusuru bulunmadığını, müvekkilinin kazaya karışan araçlarda oluşan zararlara ve bedensel zararlara ilişkin tazmin yükümlülüğünün bulunmadığını, trafik kazasında herhangi bir kusuru olmadığı halde Ak Sigorta Anonim Şirketi tarafından müvekkiline İstanbul Anadolu 24.
 

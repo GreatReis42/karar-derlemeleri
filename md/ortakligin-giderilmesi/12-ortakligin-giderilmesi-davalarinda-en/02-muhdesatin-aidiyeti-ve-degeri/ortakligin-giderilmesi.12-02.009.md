@@ -122,7 +122,7 @@ Dava, beş adet taşınmazda paydaşlığın giderilmesine ilişkindir.
 
 …
 
-Olayımıza gelince; Dava konusu edilen ve satışına karar verilen 581 parsel sayılı taşınmaz üzerinde bulunan muhdesatın (elektrikli derin kuyu) mülkiyeti taraflar arasında ihtilaflı olmakla keşifte belirlenen değerine göre uyuşmazlığın mahkemece çözümlenmesi yukarıda belirtilen ilkeye uygundur.Nevar ki davalı ... muhtesad ile ilgili iddiasını Tanık Mehmet Köroğlu ve davalı ...'in beyanları ile kanıtladığı halde muhtesad iddiasının reddine karar verilmesi doğru değildir.Muhtesadın davalı ...'ye ait olduğu kabul edilerek oranlama suretiyle satış bedelinin paylaştırılmasına karar verilmesi gerekir.
+Olayımıza gelince; Dava konusu edilen ve satışına karar verilen 581 parsel sayılı taşınmaz üzerinde bulunan muhdesatın (elektrikli derin kuyu) mülkiyeti taraflar arasında ihtilaflı olmakla keşifte belirlenen değerine göre uyuşmazlığın mahkemece çözümlenmesi yukarıda belirtilen ilkeye uygundur.Nevar ki davalı ... muhtesad ile ilgili iddiasını Tanık ... ve davalı ...'in beyanları ile kanıtladığı halde muhtesad iddiasının reddine karar verilmesi doğru değildir.Muhtesadın davalı ...'ye ait olduğu kabul edilerek oranlama suretiyle satış bedelinin paylaştırılmasına karar verilmesi gerekir.
 
 ## Yargıtay 1. HD 2011/12150 K.
 

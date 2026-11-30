@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/4923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512099600)
+
 Davacı, 17/10/2013 tarihinde kavanoz kapağı açmaya çalışırken kavanozun patladığını ve parmaklarının kesildiğini, ......giderek müdahale edilmesini istemiş ise de kesiğin derin olması nedeni ile müdahale edilemediğini, oradan ...
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacının adli yardım talep
 
 ## Yargıtay 4. HD 2019/3987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546460300)
+
 Davacı ..., davalı doktorun tedavi hatası nedeniyle dava dışı... ve ...'e ... 2. İdare Mahkemesi'nin 2006/1709 Esas ve 2008/460 Karar sayılı ilamı nedeni ile ödenen maddi ve manevi tazminatın davalıdan rücuen tahsilini istemiştir.
 
 Davalı ise, davanın reddi gerektiğini savunmuştur.
@@ -53,6 +57,8 @@ Dosya içeriğinden; Adli Tıp Kurumu 2. İhtisas Kurulu'ndan alınan 27/12/2017
 SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/2138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512486400)
 
 Davacı, dava dışı ... isimli şahsın 10.4.2004 tarihinde mide bulantısı, kusma ve ateş belirtileri ile anne ve babası ile birlikte en yakın hastaneye götürüldükten sonra tam teşekküllü bir hastaneye sevkinin sağlanması gerektiğinden hastanelerine getirildiğini, davalı doktorun ise acil serviste görevli olduğunu, hastanın yatışını yapmayarak hastayı gönderdiğini, bunun üzerine hastanın önce Memorial Hastanesine sonrasında ... SSK Hastanesine götürüldüğünü ve 11.4.2004 tarihinde vefat ettiğini, hasta yakınlarınca kurum aleyhine açılan tazminat davası sonucunda ödemiş oldukları 100.095,84TL'nin 19.03.2009 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini istemiştir.
 
@@ -68,6 +74,8 @@ Dava, rücuen tazminat istemine ilişkindir. Davalı doktor tarafından dava dı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz eden davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle, temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/1568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512460800)
 
 Davacılar vekili, müvekkili ...'nin 01/02/2006 tarihinde özel ... Anadolu Hastanesi'nde bir kız bebek dünyaya getirdiği, hastanede bebeğin topuğundan kan alındığını ve bu kan örneğinin hastanenin anlaşmalı olduğu Umut Tıbbi Tahlil Laboratuarı'nda teste gönderildiğini, 10/02/2006 tarihli test sonucu normal çıktığını ancak bir veya 1,5 ay sonra sağlık ocağına gidildiğinde çocukta anormallik tespit edildiğini bu konu ile ilgili ... Tıp Fakültesi'ne gönderildiğini ve kan değerleri yüksek bulunarak çocukta gecikmiş tanı hiperfenilalaninemi olduğu tespit edilerek bebek İlayda'nın testlerin ve izlemelerin yapılabilmesi için ...
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacılar yarar
 
 ## Yargıtay 13. HD 2018/8140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451341400)
+
 Davacı, sol arka uyluk kemiği üzerinde biriken yağ bezesini muayene ettirmek için davalı ...
 
 …
@@ -103,15 +113,19 @@ SONUÇ:Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/4642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424923900)
+
 Davalılar ayrı ayrı, uygun tedaviyi uyguladıklarını, olayın meydana gelmesinde herhangi bir kusurları bulunmadığını belirterek, davanın reddine karar verilmesi gerektiğini savunmuşlardır.
 
-Mahkemece; Genel Kurul Raporunda Dr. ...'ın gerekli sevk işlemini yapmadığı için 2/8 oranında kusurlu olduğunun belirtildiği, diğer doktorların kusur oranlarına ilişkin herhangi bir değerlendirme yapılmasa da ölüm tarihine daha yakın muayeneleri yapan davalı doktorlar ... ve Abdulkadir Yıldızın sorumlu olmamasının düşünülmeyeceğini, ancak önceki süreçlerde yer alan Dr. ...'ın sorumluluğunun bulunmadığını, Genel Kurul Raporunun son bölümünde yer alan "kişinin klinik bulguları, kusurlu eylem ile ölüm arasında geçen süre dikkate alındığında sevk işlemi gerçekleştirilmesi ve zamanında tanı konularak uygun tedavisinin yapılması durumunda dahi kurtulmanın kesin olmadığı cihetle kusurlu eylemle ölüm arasında kesin bir illiyet bağı kurulamayacağı" yönündeki tespitin, davalı doktorların vekillik sözleşmesinden kaynaklanan özen borcuna dayalı sorumluluk ilkeleri gözönüne alındığında, doktorların özen yükümlüğünden kaynaklanan sorumluluğunu ortadan kaldırmayacağı gerekçesiyle açılan davanın kısmen kabulüne karar verilmiştir.
+Mahkemece; Genel Kurul Raporunda Dr. ...'ın gerekli sevk işlemini yapmadığı için 2/8 oranında kusurlu olduğunun belirtildiği, diğer doktorların kusur oranlarına ilişkin herhangi bir değerlendirme yapılmasa da ölüm tarihine daha yakın muayeneleri yapan davalı doktorlar ... ve ... sorumlu olmamasının düşünülmeyeceğini, ancak önceki süreçlerde yer alan Dr. ...'ın sorumluluğunun bulunmadığını, Genel Kurul Raporunun son bölümünde yer alan "kişinin klinik bulguları, kusurlu eylem ile ölüm arasında geçen süre dikkate alındığında sevk işlemi gerçekleştirilmesi ve zamanında tanı konularak uygun tedavisinin yapılması durumunda dahi kurtulmanın kesin olmadığı cihetle kusurlu eylemle ölüm arasında kesin bir illiyet bağı kurulamayacağı" yönündeki tespitin, davalı doktorların vekillik sözleşmesinden kaynaklanan özen borcuna dayalı sorumluluk ilkeleri gözönüne alındığında, doktorların özen yükümlüğünden kaynaklanan sorumluluğunu ortadan kaldırmayacağı gerekçesiyle açılan davanın kısmen kabulüne karar verilmiştir.
 
 Davaya konu olayla ilgili olarak; mahkemece Adli Tıp Kurumu Genel Kurulundan alınan 28.05.2015 tarih ve 1164 sayılı raporda sonuç itibariyle; "kişinin klinik bulguları, kusurlu eylem ile ölüm arasında geçen süre dikkate alındığında sevk işlemi gerçekleştirilmesi ve zamanında tanı konularak uygun tedavisinin yapılması durumunda dahi kurtulmanın kesin olmadığı cihetle kusurlu eylemle ölüm arasında kesin bir illiyet bağı kurulamayacağı" tespit edilmiş olduğu anlaşılmakla, nedensellik bağı yokluğu nedeniyle davanın tümden reddine karar verilmesi gerekirken, yanılgılı gerekçe ile kısmen kabulüne karar verilmesi doğru görülmemiş ve hükmün bu nedenle bozulması gerekmiştir.
 
-SONUÇ : Temyiz olunan kararın, yukarıda (2) numaralı bentte açıklanan nedenlerle davalılardan ..., ... ve Abdulkadir Yılmaz yararına BOZULMASINA …
+SONUÇ : Temyiz olunan kararın, yukarıda (2) numaralı bentte açıklanan nedenlerle davalılardan ..., ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/12914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388129000)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -128,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2017/8069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352841900)
+
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
 
 …
@@ -137,6 +153,8 @@ Oysa, hükme esas alınan ... Genel Kurulu raporunun önceki ... raporunun tekra
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2017/4783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386316000)
 
 Davacı, davalının kullandığı araçla dava dışı polis memurunun kullandığı motorsiklete çarpması sonucunda, polis memurunun yaralandığını ve 17/12/2013 tarihli Nakdi Tazminat Komisyon Kararı ile yaralanma derecesine göre hesaplanan tazminatın polis memuruna ödendiğini belirterek, ödenen tazminatın davalıdan rücuen tazminine karar verilmesini istemiştir.
 
@@ -155,8 +173,10 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA 20/0
 
 ## Yargıtay 13. HD 2017/3509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321682100)
+
 Davacılar vekili, hamile olan davacı ...’in 2.4.2007 tarihinde devlet hastanesine gittiğini, akabinde 19.7.2007 tarihinde de davalı şirkete ait hastaneye giderek diğer davalı doktora muayene olduğunu, hamileliğin sonuna kadar da davalı doktorun kontrolünde kaldığını, ultrasonografi aracılığıyla muayenesinin rutin şeklinde yapıldığını, 17.12.2007 tarihinde sezeryanla doğum yaptığını, ancak bebeğin 2 bacak ve sol kolunun tamamen noksan olarak %90 fiziksel engelli olarak doğduğunu, davalı doktorun doğumdan sonra da ilgisiz davrandığını, bebekte var olan sakatlığın ve fiziksel noksanlığın ultrasonda gözükmesine rağmen kürtajla alınmasını engellemek için bu sakatlıktan bahsetmediğini, davalı doktorun bu davranışı ile kürtajı engelleyerek bebeğin sakat olarak doğumuna neden olduğunu, davalı hastanenin de bu durumdan sorumlu bulunduğunu ileri sürerek bebeğin yaşam boyu sürecek tedavi ve ilaç masrafları, özel bakım ve özel ulaşım giderleri, bebeğin ömür boyu çalışamayacak olması nedeniyle doğmuş ve doğacak gelir kaybı anne ve babanın ilerde destekten yoksun kalacak olmaları nedeniyle destekten yoksun kalma tazminatı, annenin hayatı süresince bebeğe bakacak olması nedeniyle doğmuş ve
-doğacak gelir kaybı olarak fazlası saklı kalmak üzere toplam 10.000 TL maddi tazminat ile anne ve babanın her biri için 25.000 TL, bebek için de 50.000 TL manevi tazminatın davalılardan tahsilini istemiş; 14.3.2011 tarihli ıslah dilekçesi ile, Muhammet Emin Yeniçeri’nin sürekli surette muhtaç olacağı özel bakım masraflarından ileride doğacak bakıcı masrafları için 117.613,43TL’nin, anne ...’nin Muhammet Emin Yeniçeri’nin tedavisi, muhtaç olduğu özel bakımı ve sürekli gözetimini sağlayabilmesi için hayatı boyunca çalışamayacak olması sebebiyle doğmuş ve doğacak gelir kaybı için 24.463,39TL’nin, Muhammet Emin Yeniçeri’nin ömür boyu çalışamayacak olması (%90 oranında engelli olarak doğmasaydı çalışarak elde edeceği maddi varlıktan mahrumiyet) sebebiyle gerçekleşecek gelir kaybı için 399.412,92TL’nin, Muhammet Emin Yeniçeri’nin çalışamayacak olmasından dolayı ileride destekten yoksun kalacak anne ... için 24.463,39TL destek kaybının ve baba ... için 22.099,51TL destek kaybının toplamından oluşan 588.052,64TL tutarındaki maddi tazminatın, anne ... için 25.000TL, baba ... için 25.000TL, bebek Muhammet Emin Yeniçeri için 50.000TL manevi tazminatın faizi ile tahsilini istemişlerdir.
+doğacak gelir kaybı olarak fazlası saklı kalmak üzere toplam 10.000 TL maddi tazminat ile anne ve babanın her biri için 25.000 TL, bebek için de 50.000 TL manevi tazminatın davalılardan tahsilini istemiş; 14.3.2011 tarihli ıslah dilekçesi ile, ...’nin sürekli surette muhtaç olacağı özel bakım masraflarından ileride doğacak bakıcı masrafları için 117.613,43TL’nin, anne ...’nin ...’nin tedavisi, muhtaç olduğu özel bakımı ve sürekli gözetimini sağlayabilmesi için hayatı boyunca çalışamayacak olması sebebiyle doğmuş ve doğacak gelir kaybı için 24.463,39TL’nin, ...’nin ömür boyu çalışamayacak olması (%90 oranında engelli olarak doğmasaydı çalışarak elde edeceği maddi varlıktan mahrumiyet) sebebiyle gerçekleşecek gelir kaybı için 399.412,92TL’nin, ...’nin çalışamayacak olmasından dolayı ileride destekten yoksun kalacak anne ... için 24.463,39TL destek kaybının ve baba ... için 22.099,51TL destek kaybının toplamından oluşan 588.052,64TL tutarındaki maddi tazminatın, anne ... için 25.000TL, baba ... için 25.000TL, bebek ... için 50.000TL manevi tazminatın faizi ile tahsilini istemişlerdir.
 
 Davalı şirket, doğumla ilgili olarak kendilerine kusur izafe edilemeyeceğini, maddi ve manevi tazminat koşullarının oluşmadığını savunmuş, diğer davalı doktor da çocuktaki sakatlık ile ilgisinin bulunmadığını kendilerine müracaat edilinceye kadar bebeğin ve annenin kontrolsüz kaldığını, davacıların dava dışı doktor tarafından önerilen tarama testlerini yaptırmadığını gebeliğin 107. gününden sonra kürtajın mümkün olmadığını, kusurunun olmadığını savunarak davanın reddini dilemişlerdir.
 
@@ -173,6 +193,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalılardan ... Sağlık Hizme
 
 ## Yargıtay 13. HD 2016/14872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240612500)
+
 Davacılar, murislerinin plastik fabrikasında çalıştığı sırada zehirlenerek kalp krizi geçirmesi üzerine 06.04.2007 tarihinde davalı hastaneye kaldırıldığını, kalbinin çalıştırılarak yoğun bakıma alındığını,yoğun bakım sırasında yapılan tetkikleri ve kardiyoloji uzmanının konsültasyonu sonucu bir kalp rahatsızlığının bulunmadığının tespit edildiğini, murisin arkadaşları tarafından dumandan rahatsızlandığının doktorlara iletildiği ve davalı hastane doktorları tarafından zehirlenmeden şüphelenilmesine rağmen bunun gereklerinin yapılmadığını, sekiz gün süren yoğun bakım tedavisi sonucu vefat ettiğini, her ne kadar ölüm sebebi olarak kalp krizi olduğu belirtilmiş ise de, zehirlenme nedeniyle yapılması gereken tedavinin uygulanmamasına bağlı olarak ölümün gerçekleştiğini ileri sürerek; fazlaya ilişkin haklarını saklı tutarak 10.000 TL maddi tazminatın davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
 Davalı ... savunmasında, hastaya gerekli tıbbi müdahalenin yapıldığını kusurlarının bulunmadığını savunarak davanın reddini dilemiştir.
@@ -188,6 +210,8 @@ Dava konusu olay itibariyle, davacıların murisi ...ın 06.04.2007 tarihinde ç
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/12987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226635600)
 
 Davacılar, ...'nin 13/10/2008 tarihinde hamileliği nedeni ile rahatsızlanarak davalı hastaneye yatışının sağlandığını, 20/10/2008 tarihinde hamileliğinin 26. haftasında erken doğum yaptığını, bebeğin 1052 gr olarak dünyaya geldiğini ve bir hafta süre ile yeni doğan bakım servisinde solunum cihazına bağlı olarak küvezde kaldığını, 08/01/2009 tarihinde de taburcu olduklarını, yeni doğan bebeğin göz kontrolünün yapılmadığını, daha sonra ise, çocuğun gerekli muayenesinin yapılmaması nedeni ile promatüre çocuklarda ve çoğunlukla 1.500 gr ın altında ve 32 haftadan evvel doğan bebeklerde damarlanması tamamlanmamış promatürelerin retinalarında görülen ve .. diye adlandırılan ve erken dönemde önlem alınması gereken hastalığın oluştuğunu öğrendiklerini, erken teşhis ile tedavisi mümkün iken, geç kalınması nedeni ile her iki gözde körlüğe neden olduğunu ileri sürerek, gerekli özen ve dikkati göstermeyen ve yükümlülüğünü yerine getirmeyen doktor ve adam çalıştıran sıfatı ile davalı hastaneden, fazlaya ilişkin hakları saklı kalmak kaydı ile, küçük ... için 5.000TL maddi, 100.000TL manevi, baba ... için 1.000TL maddi 50.000TL manevi, ... için 1.000TL maddi 50.000TL manevi olmak üzere toplam
 207.000TL'nin olay tarihi olan 20/10/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte, müştereken ve müteselsilen tahsilini istemişler; birleşen 4.
@@ -209,6 +233,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle hükmün temyiz eden davalılar 
 
 ## Yargıtay 4. HD 2016/11936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/284822900)
+
 Davalılar ise, davanın reddedilmesi gerektiğini savunmuştur.
 
 Mahkemece, alınan rapor ve dosya kapsamı ile davalıların eyleminin tıp kurallarına uygun olduğu gerekçesiyle istemin reddine karar verilmiştir.
@@ -221,7 +247,9 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve d
 
 ## Yargıtay 3. HD 2016/11525 K.
 
-Davalı Diş Estetizm Hastanesi Özel Eğitim ve Sağlık Hizmetleri Tur.İnş.Gıda Tic.San.Ltd.Şti vekili cevap dilekçesinde; Şimal Hazal Sarısözen'in babası Erdinç Sarısözen eşliğinde dişlerinin çapraşıklığı olduğu şikayeti ile müvekkiline ait klinikte çalışan Dr....'a başvurmuş bulunduklarını, Diş hekimi ... tarafından yapılan muayene ve incelemeleri sonununda tedaviye başlandığını, davacının ailevi sorunları sebebi ile müvekkiline ödeme yapamadıklarını bildirmiş bulunduklarını, müvekkilinin bu sebeple tedaviyi yarıda bırakma hakkı var iken yine de tedavinin devam ettirildiğini, davacının aldığı hizmetin karşılığını ödemediğini, randevularına gelmediğini, tedavide kendisine önerilen tüm önlemler konusunda hassas davranma yükümlüğünü ihlal ettiğini, hastaya tedavinin yılbaşında biteceğine ilişkin bir bilgi verilmediğini belirterek davanın reddini savunmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246277400)
+
+Davalı Diş Estetizm Hastanesi Özel Eğitim ve Sağlık Hizmetleri Tur.İnş.Gıda Tic.San.Ltd.Şti vekili cevap dilekçesinde; Şimal ...'in babası ... eşliğinde dişlerinin çapraşıklığı olduğu şikayeti ile müvekkiline ait klinikte çalışan Dr....'a başvurmuş bulunduklarını, Diş hekimi ... tarafından yapılan muayene ve incelemeleri sonununda tedaviye başlandığını, davacının ailevi sorunları sebebi ile müvekkiline ödeme yapamadıklarını bildirmiş bulunduklarını, müvekkilinin bu sebeple tedaviyi yarıda bırakma hakkı var iken yine de tedavinin devam ettirildiğini, davacının aldığı hizmetin karşılığını ödemediğini, randevularına gelmediğini, tedavide kendisine önerilen tüm önlemler konusunda hassas davranma yükümlüğünü ihlal ettiğini, hastaya tedavinin yılbaşında biteceğine ilişkin bir bilgi verilmediğini belirterek davanın reddini savunmuştur.
 
 …
 

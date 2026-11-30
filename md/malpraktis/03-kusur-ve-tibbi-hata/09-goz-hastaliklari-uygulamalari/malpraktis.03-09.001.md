@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
+
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
 
@@ -42,6 +44,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2022/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845505600)
+
 5\.
 
 …
@@ -57,6 +61,8 @@ Adli Tıp 3 İhtisas kurulunun 30 Ocak 2002 tarihli raporunda davacının 9 Aral
 Davacının temyiz itirazlarının reddi ile Yargıtay 3. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın ONANMASINA …
 
 ## Yargıtay HGK 2022/867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790825800)
 
 Davacı dava dilekçesinde; 23.03.2009 tarihinde aniden rahatsızlandığını, damarlarında tıkanıklık tespit edildiğini, doktor tarafından yağlı stent takılması gerektiğinin söylendiğini, bunun üzerine 31.03.2009 tarihinde tıkalı damarlarına iki adet yağlı stent takıldığını, sağlık kuruluşuna stent bedeli olarak ödediği 5.840TL'nin kendisine ödenmesi için 24.04.2009 tarihinde Sosyal Güvenlik Kurumuna (SGK/Kurum) yaptığı başvurunun kabul edilmediğini, idare mahkemesinde açtığı davada adli yargının görevli olduğundan bahisle red kararı verildiğini ileri sürerek 5.840TL stent bedeli ile idare mahkemesindeki dava nedeniyle yaptığı giderler dahil toplam 6.587TL’nin faizi ile birlikte davalıdan tahsiline ve 10.06.2009 tarihli Kurum işleminin iptaline karar verilmesini talep etmiştir.
 
@@ -76,6 +82,8 @@ Rayiç fiyatın belirlenmesi noktasında 5510 sayılı Kanun’un 63. maddesinin
 
 ## Yargıtay HGK 2022/612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772253000)
+
 Davacı vekili; müvekkiline davalı hastanede 11.10.2014 tarihinde kilo kontrolü amacıyla davalı doktor tarafından mideye balon koyma operasyonu yapıldığını, ameliyat sonrasında ağrılarının devam ettiğini, çekilen röntgende mide içine balon bırakan aparatın yarısının kırılarak balon teliyle birlikte mide içinde kaldığını tespit eden davalı doktorun yeni bir operasyonla söz konusu parçaları çıkarttığını ancak midesindeki tel ve parçalar çıkarılırken yemek borusunun iki santim yırtıldığını, hatalı müdahale sebebiyle uğradığı zarardan davalıların müştereken ve müteselsilen sorumlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 500TL maddi ve 70.000TL manevi tazminatın faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -88,6 +96,8 @@ Doktorlar, hastalarının zarar görmemesi için yalnız mesleki değil, genel h
 
 ## Yargıtay HGK 2021/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724731300)
+
 Davacı vekili; müvekkilinin makatta ağrı ve kanama şikayeti ile geldiği davalı hastanede, 14.10.2009 tarihinde ameliyat edildiğini, ertesi gün hemşire tarafından ağrı kesici iğne yapılarak taburcu edildiğini, taburcu olmasından sonra bacağında ağrı, hareketsizlik, güçsüzlük ve uyuşma başladığını, bunun üzerine gittiği görüntüleme merkezinde 30.10.2009 tarihli rapor ile siyatik sinir lezyonu teşhis edildiğini, adam çalıştıran sıfatıyla sorumlu olan davalı hastanenin kusuru nedeniyle sakat kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -99,6 +109,8 @@ Davalı vekili; davacının öncelikle zarara uğradığını ispatla yükümlü
 Ankara 2. Asliye Hukuk Mahkemesinin 27.02.2014 tarihli ve 2010/160 E., 2014/102 K. sayılı kararı ile; davacının ameliyatından sonra yapılan ağrı kesici iğne sonucu sol bacağında sakatlığın oluştuğu, bilirkişi raporlarından ağrı kesici iğne yapılmasının olağan dışı bir uygulama olmadığı, enjekte edilen ilacın davacının yaşına ve kilosuna uygun olduğu, tedavi amaçlı müdahaleden vahim sonuç ortaya çıktığı, ancak mutat olanın dışına çıkılmadığından beklenmeyen ve istenmeyen sonuç meydana geldiğinden, davalıya kusur izafe edilemeyeceği, hak ve nesafet gözetildiğinde, çalışma gücünü büyük oranda kaybeden ve acı çeken davacının kendisine yüklenebilecek bir kusuru olmadığı hâlde zararının bir nebze de olsa giderilmemesi hakkaniyete uygun olmayacak ise de titizlikle kusur incelemesi yapıldığı ve davalı tarafın ihmali veya mesleki ve donanım yetersizliğinin yahut kusurunun tespit edilemediği gerekçesiyle davanın reddine karar verilmiştir.
 
 ## Yargıtay HGK 2021/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720124200)
 
 Mahkemece 07.04.2004 tarihli duruşmada SSK ile davalı doktorlar hakkındaki davanın mahkemenin görevsizliği nedeniyle reddine, davalı şirket hakkındaki davanın ise tefrikine karar verilmiş olup eldeki davaya davalı şirkete karşı devam edilmiştir.
 
@@ -118,10 +130,14 @@ Davalı .... İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi vekil
 
 ## Yargıtay HGK 2020/346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602823300)
+
 Yargıtay 13. Hukuk Dairesince 20.11.2014 tarihli ve 2014/10969 E., 2014/36597 K. sayılı karar ile; davacılar vekilinin sair temyiz itirazları reddedilmiş ve “Tüm dosya kapsamından davacıların murisleri olan ...'ın öncesinde akut Hepatit B olmadığı halde davalı hastanede kalp ameliyatı sırasında verilen kan ile Hepatit B kan hastalığına yakalanarak vefat ettiği sabit olup bu husus gözetilerek davacılar lehine uygun bir manevi tazminata hükmedilmesi gerekir. Şahsi menfaatleri ihlal edilen kimseye duyduğu ağır manevi sıkıntıyı belli bir oranda gidermek, bozulan ruhi dengeyi onarmak ve olanak dahilinde bu dengenin yeniden elde edilmesini sağlamak amacına yönelik olarak manevi tazminata hükmedilir.Manevi tazminatın ve kapsamının taktiri hakime ait bir hak ve görevdir.Ancak hakim bu hak ve görevini yerine getirirken Medeni Kanun'un 4.maddesi hükmünü de gözetmek suretiyle hak ve nesafet ilkeleriyle bağlı kalarak tarafların sosyal ve ekonomik durumlarını, kusurlu eylemin mağdurda uyandırdığı elem ve ızdırabm derecesini, istek sahibinin toplumdaki yerini, kişiliğini, hassasiyet derecesini gözetmek suretiyle makul bir tazminata hükmetmelidir.
 Mahkemece, yukarıda açıklanan ilkeler çerçevesinde uygun bir manevi tazminata hükmedilmesi gerekirken aksine düşüncelerle davanın reddine karar verilmiş olması olması,usul ve yasaya aykırı olup bozmayı gerektirir” şeklindeki gerekçeyle hüküm bozulmuştur.
 
 ## Yargıtay HGK 2019/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510865200)
 
 Davalılar, zamanaşımı olduğunu savunarak davanın reddini dilemişlerdir.
 
@@ -136,6 +152,8 @@ Hukuksal niteliği konusunda doktrinde değişik görüşler (eser, hizmet, vek�
 S O N U Ç: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2026/6226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230086000)
 
 Davacı vekili dava dilekçesinde; davacının 17.12.2016 tarihinde babası ...'un sevk ve idaresindeki araçta yolcu olarak bulunduğu esnada davalı ... yönetimindeki araç ile çarpışması sonucu davacının ağır yaralandığını, savcılık kusur raporuna göre araç sürücüsü ...'un asli kusurlu, araç sürücüsü davalı ...'ın tali kusurlu bulunduğunu, davacının kaza sonucu önce ... Devlet Hastanesi, daha sonra ... Eğitim Araştırma Hastanesine sevk olunduğunu, burada yapılan ameliyat sonucu yatalak ve %100 malûl kaldığını, vesayet altına alındığını, kaza tarihinde davacının 28 yaşında evli ve çocuksuz olup ...
 
@@ -156,6 +174,8 @@ Davalı ... vekilinin tüm temyiz itirazlarının reddi ile usul ve kanuna uygun
 
 ## Yargıtay 11. HD 2026/4869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235775800)
+
 Davacılar vekili dava dilekçesinde; müvekkili ...'nın diğer müvekkilleri ... ve ...'nın müşterek çocuğu olduğunu, davalı ...
 
 …
@@ -172,6 +192,8 @@ değişikliğine izin verilmesi talebinin kabul edilerek davalı ... Sigorta A.�
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı .... vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -192,6 +214,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231585600)
+
 Davacılar vekili; müvekkillerinin bebeği ....'in 08.09.2015 tarihinde dava dışı devlet hastanesinde dünyaya geldiğini, 17.09.2015 tarihinde bir kısım şikayetlerle aynı hastaneye başvurmaları üzerine davalı şirket hastanesinin yeni doğan çocuk yoğun bakım bölümüne sevk edildiğini, 18.09.2015 tarihinde aort damarlarında darlık olduğu belirtilerek, davalı ... tarafından ameliyat edildiğini, ardından yoğun bakım sorumlusu diğer davalı ... gözetiminde yoğun bakıma alındığını, ameliyatı yapan davalı ...'in ameliyatın sonuçları hakkında müvekkillerine herhangi bir açıklama yapmadığını, ameliyatın ertesi günü böbreklere kan gitmediği belirtilerek, diyalize takıldığı ve damarlar için ikinci kez ameliyat yapıldığını, 19.10.2015 tarihinde davalı hastaneden hava ambulansı ile...
 
 …
@@ -209,6 +233,8 @@ Davacılar vekili tarafından temyiz olunan Bölge Adliye Mahkemesi kararının 
 
 ## Yargıtay 3. HD 2026/3296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219008400)
+
 Davacılar vekili; müvekkillerinden ...'ın hamileliği sırasında kontrollerinin davalı kadın doğum uzmanı ... tarafından yapıldığını, 08.03.2009 tarihinde davalı ... Ltd.
 
 …
@@ -224,6 +250,8 @@ Dosyanın incelenmesinde, yargılama sırasında alınan bilirkişi raporlarınd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218625400)
 
 Davacı vekili; müvekkilinin burnundan nefes almada zorluk yaşadığı için davalı doktora Aralık 2022 tarihinde muayene olduğunu, davalı doktorun "burun kemiğinde eğrilik olduğu için nefes alamadığını ve ameliyat olması gerektiğini" söylemesi üzerine müvekkilinin ameliyat olduğunu, ancak ameliyattan sonra müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, bunun üzerine 13.08.2023 tarihinde ikinci ameliyatı olduğunu, bu ameliyattan sonra da müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, nefes alamadığı gibi bu defa kulağından alınan kıkırdak dokunun burnunda bir çıkıntı oluşturarak kalın bir iz bıraktığını, müvekkilinin genel görünümünün bozulduğunu ileri sürerek; belirsiz alacak olarak, maluliyet için 100,00 TL, geçici iş göremezliği için 100,00 TL, 16.000,00 TL tedavi ücreti, 2.000,00 TL yol gideri ve 500.000,00 TL manevi tazminatın Aralık 2022 tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 

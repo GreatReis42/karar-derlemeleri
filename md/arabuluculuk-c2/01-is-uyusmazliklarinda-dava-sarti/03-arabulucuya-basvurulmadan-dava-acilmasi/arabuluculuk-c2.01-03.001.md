@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044980200)
+
 ... Taraflar arasındaki uyuşmazlık bireysel iş sözleşmesinde yer alan asgari ücretle bağlantılı ücretten doğan fark alacaklara ilişkin olup ilave tediye alacağına ilişkin uyuşmazlık da bu farktan kaynaklanan alacakla ilgilidir. Dolayısıyla arabulucu önünde yapılan müzakerenin ilave tediyeyi kapsamadığı söylenemez. Kaldı ki, davacı tarafça “Arabuluculuk Başvuru Formu” ile dava konusu alacaklardan ilave tediye alacağına da yer verildiği açıktır. Bu doğrultuda ilave tediye alacağı yönünden, arabuluculuğa başvuru şartının gerçekleştiği kabul edilerek esasa dair inceleme yapılması gerekirken davanın bu talep yönünden dava şartı yokluğundan usulden reddine karar verilmesi hatalıdır...." gerekçesiyle karar bozulmuştur.
 
 Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; arabuluculuk başvuru formunda yer verilen ancak 03.03.2021 tarihli arabuluculuk son tutanağında açıkça belirtilmeyen ilave tediye alacağının arabulucu önünde yapılan müzakerenin kapsamında kalıp kalmadığı; buradan varılacak sonuca göre ilave tediye alacağı yönünden arabuluculuğa başvuru şartının gerçekleştiği kabul edilerek esasa dair inceleme yapılmasının gerekip gerekmediği noktasında toplanmaktadır.
@@ -30,6 +32,8 @@ Somut olayda, Bölge Adliye Mahkemesince verilen davanın kısmen kabulüne ili�
 ## Yargıtay HGK 2024/287 K.
 
 ## Yargıtay HGK 2023/1251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984235400)
 
 Öncelikle alternatif uyuşmazlık çözüm yöntemlerinden olan arabuluculuk kavramına değinmekte yarar bulunmaktadır.
 
@@ -74,6 +78,8 @@ Sonuç itibarıyla arabuluculuk son tutanak tarihi olan 25.11.2020 tarihinde hen
 ## Yargıtay HGK 2023/1243 K.
 
 ## Yargıtay HGK 2020/587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607569800)
 
 Kuruma başvurmadan doğrudan açılan davaların usulden reddi dava sayısının azaltılması amacının tersine dava sayısının artmasına neden olacaktır. Kuruma başvuru şartının sonradan tamamlanabileceğinin kabulü, 7036 sayılı Kanun'un 4. maddesinin düzenleniş amacına da hizmet edecektir. Aynı Kanunun 3. maddesinde düzenlenen arabuluculuk dava şartının tamamlanabilir nitelikte olmadığı konusunda soru işareti bulunmamaktadır. Çünkü kanun koyucu 3. maddede "Arabulucuya başvurmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." şeklinde açık düzenleme yaparak bireysel iş uyuşmazlıklarında arabuluculuk dava şartının tamamlanabilir nitelikte olmadığı konusunda iradesini net olarak ortaya koymuştur.
 
@@ -158,6 +164,8 @@ Dosya içeriği, genelge iptali nedeniyle dava dışı sendika tarafından daval
 
 ## Yargıtay 9. HD 2026/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197336300)
+
 Uyuşmazlık, arabuluculuk dava şartı, dava konusu işçilik alacaklarından davalı ...'ın sorumluluğunun bulunup bulunmadığı, hizmet süresi, davalı ... Şirketinin sorumlu olduğu dönemin belirlenmesi, ücretin tespiti ile kıdem tazminatı, ihbar tazminatı, yıllık ücretli izin, fazla çalışma ve hafta tatili ücreti alacaklarının hesaplanması ile fazie ilişkindir.
 
 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 3/1 hükmünde "Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır." şeklinde düzenlemeye yer verilmiştir.
@@ -171,6 +179,8 @@ Ayrıca belirtmek gerekir ki 6325 sayılı Kanun'un "Beyan ve belgelerin kullan�
 Somut uyuşmazlıkta; taraflar arasında düzenlenen 24.02.2021 tarihli "Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağı"nda tarafların anlaşmaya varamadıkları alacak kalemleri kıdem tazminatı, ihbar tazminatı ve yıllık ücretli izin alacağı olarak belirtilmiştir. Buna göre dava dilekçesinde talep edilen alacak kalemleri olan asgari geçim indirimi, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacakları arabuluculuk görüşmelerine konu edilmemiştir. Arabuluculuk dava şartı yerine getirilmeyen sözü edilen alacak kalemleri yönünden davanın usulden reddine karar verilmesi gerekirken esastan incelenerek karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2025/8512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189587300)
 
 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 3/1 hükmünde "Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır." şeklinde düzenlemeye yer verilmiştir.
 

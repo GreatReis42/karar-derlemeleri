@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156623200)
+
 Davalı vekili cevap dilekçesinde özetle; Davanın öncelikle görevsiz mahkemede açılmış olması, görevli mahkemenin Gebze Asliye Hukuk Mahkemesi olması nedeniyle reddini, davacının taleplerinin tamamının hukuka aykırı, dayanaksız ve kötüniyetli olması sebebiyle ve hukukun da kötüniyeti korumayacağı prensibinden de hareketle huzurdaki davanın ve ihalenin feshi talebinin reddini, haksız ve kötü niyetli davacı borçlu aleyhinde takipteki asıl alacağın %20'sinden az olmamak kaydıyla kötü niyet tazminatına hükmedilmesini, karar tarihinde yürürlükte olan Asgari Avukatlık Ücret Tarifesinde yer alan ve Avukatlık Kanunundan kaynaklanan arabuluculuk maktu vekalet ücretine hükmedilmesini talep etmiştir.
 
 …
@@ -33,6 +35,8 @@ Davalı vekili cevap dilekçesinde özetle; Davanın öncelikle görevsiz mahkem
 Dosyanın incelemesinde; davalı tarafından, davacı aleyhine Gebze İcra Dairesi'nin 2024/12510 esas sayılı dosyası ile müşterek ipoteklerin paraya çevrilmesi için takip başlatılması üzerine, davacı tarafından eldeki davanın açıldığı ve açılan davada takip nedeniyle borçlu olmadığına karar verilmesinin talep edildiği, davalı tarafından davanın reddinin talep edildiği, ilk derece mahkemesince davanın usulden reddine dosyanın görevli Gebze Nöbetçi Asliye Hukuk Mahkemesi'ne gönderilmesine karar verildiği, verilen karara karşı davacı vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 ## Ankara BAM 31. HD 2025/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178745800)
 
 Davacı ipotekli taşınmaz maliki şirket, tesis edilen ipoteğin asıl borçlu ... İnş. Nakliyat Turz.
 
@@ -65,6 +69,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 21. HD 2025/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159313200)
+
 Davalı banka vekili cevap dilekçesinde özetle; davalı banka ile dava dışı ... İnş.
 
 …
@@ -78,6 +84,8 @@ Taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince
 
 ## İstanbul BAM 7. HD 2025/744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130113400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Yerel mahkemece "...Somut olayda; Toplanan bilgi ve belgelere göre davacının tacir olmadığı, taraflar arasındaki uyuşmazlığın TTK 4. ve 5. maddelerine göre ticari iş ve mutlak ticari dava sayılamayacağı, davanın genel mahkemeler olan Asliye Hukuk Mahkemelerinde görülmesi gerektiği anlaşıldığından HMK'nın 114/1-c, 115/2. maddesi uyarınca davanın dava şartı yokluğundan usulden reddine karar vermek gerektiği"gerekçesiyle; 1-Açılan davanın MAHKEMEMİZİN GÖREVSİZLİĞİ NEDENİYLE dava şartı yokluğundan USULDEN REDDİNE, Görevli mahkemenin İSTANBUL ANADOLU NÖBETÇİ ASLİYE HUKUK MAHKEMELERİ olduğuna, dosyanın İSTANBUL ANADOLU NÖBETÇİ ASLİYE HUKUK MAHKEMESİNE GÖNDERİLMESİNE karar verilmiştir.
 
 …
@@ -88,6 +96,8 @@ Açıklanan nedenlerle davalı vekilinin istinaf başvurusunun HMK.'nun 353/1-b/
 HÜKÜM :Gerekçesi yukarıda izah edildiği üzere; 1-İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 28/11/2024 tarih ve 2023/641 esas 2024/937 karar sayılı kararı usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159417800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin ... plakalı aracın sahibi olduğunu, davalı banka ile kredi ilişkisi bulunduğunu fakat müvekkili şirketin davalı banka ile rehin sözleşmesi yapmadığı halde araç üzerinde davalı bankanın rehni bulunduğunun tespit edildiğini, hangi hukuki gerekçe ile müvekkili şirkete ait araç üzerine rehin konulduğunun taraflarınca bilinmediğini iddia ederek davanın kabulüne, müvekkili şirkete ait ... plakalı araç üzerindeki rehnin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -109,6 +119,8 @@ Ankara 6. Asliye Ticaret Mahkemesi'nin 18/09/2024 tarih ve 2024/285 Esas 2024/49
 
 ## İzmir BAM 11. HD 2025/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137366900)
+
 İİK'nun 72/5 maddesi uyarınca borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olması durumunda talep üzerine alacak miktarının %20'sinden az olmamak üzere borçlunun dava nedeniyle uğradığı zararın alacaklıdan tahsil edileceğinin belirtildiği, yerel mahkemece davalı bankanın kredi işlemlerinde gerekli dikkat ve özeni göstermediği, usulsüz yapılan kredi kullandırma işlemi neticesinde davacının daha önce vermiş olduğu ve iş bu kredinin teminatı olarak verilmediği bilinen ipoteklere müracaat edilmiş olması nedeniyle davalı bankanın takibe girişmekte haksız ve kötü niyetli olduğu sonucuna varıldıktan sonra davanın kısmen istirdat davasına dönüştüğü de nazara alınarak, menfi tespit istemine ilişkin kısım yönünden takip çıkış miktarından istirdada karar verilen miktar mahsup edilerek bu miktar üzerinden davacı lehine takdiren %20 oranında kötü niyet tazminatına hükmedilmesinde isabetsizlik bulunmadığı, taraf vekillerinin bu yöndeki istinaf itirazlarının yerinde olmadığı değerlendirilmiştir.
 
 …
@@ -116,6 +128,8 @@ Ankara 6. Asliye Ticaret Mahkemesi'nin 18/09/2024 tarih ve 2024/285 Esas 2024/49
 Taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136967900)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatif üyeleri ... ve ...'in 30/10/2014 tarihinden itibaren kullanacakları kredilerin teminatına mesken vasıflı taşınmazı 150.000,00.TL limitle sınırlı olarak ipotek ettirildiğini, kooperatif yönetiminin kredileri iptal ettirerek kullandırmadığını, müvekkiline ait taşınmazın ipoteğin geçmiş borçları kapsadığı iddiasıyla kredi borçluları ve ipotek borçlusu müvekkili aleyhine Adana 4. İcra Müdürlüğü'nün 2015/... ve 2015/... esas sayılı dosyalarında ipoteğin paraya çevrilmesi yoluyla ilamsız takip başlatıldığını, ipoteğin 30/10/2014 tarihinden sonra kullandırılacak kredilere teminat oluşturduğundan bahisle takibe itiraz edildiğini, itirazın Adana 3.
 
@@ -143,6 +157,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İzmir BAM 11. HD 2025/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132554400)
+
 Davalı vekili istinafa cevap dilekçesi ile davacının istinaf başvurusunun reddine karar verilmesini talep etmiştir.
 
 GEREKÇE : Dava, dava dışı banka nezdinde kullandırılan genel kredi sözleşmesi kapsamında verilen ipotek nedeniyle ipoteğin paraya çevrilmesi yoluyla yapılan takipten sonra fiil ehliyeti yokluğu hukuki nedenine dayalı açılan menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
@@ -160,6 +176,8 @@ Davalı ... ... Tic.
 Somut olayda, davalı ... şirketinin defter ibrazından kaçınmış olması ve davalılar arasında temlik tarihinde ... şirketinin ... şirketine borçlu olmadığı aksine alacaklı olduğu ve rehinli alacağın devrinde devralanın iyi niyetinin korunmayacağı kuralı gereği davanın kabulüne karar verildi." şeklindeki gerekçe ile davanın kabulüne karar verilmiştir.
 
 ## Ankara BAM 21. HD 2025/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127364600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili aleyhinde 24/06/2013 tarihli kredi sözleşmesine istinaden 1.612.575,35 TL'nin tahsili amacıyla Ankara 9. İcra Müdürlüğünün 2014/14567 sayılı dosyası ile takip başlatıldığını, takibe dayanak kredi sözleşmesinde eş muvafakati bulunmadığından geçersiz olduğunu ve müvekkilinin sorumlu tutulamayacağını, davalının takipte kötü niyetli olduğunu iddia ederek müvekkilinin Ankara 9. İcra Müdürlüğünün 2014/14567 sayılı dosyasında borçlu olmadığının tespitine, %20'den az olmamak üzere tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -181,6 +199,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 13. HD 2025/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118794800)
+
 Her ne kadar davacı tarafça yapılan ıslah ile kendi ticari defter ve belgelerine göre davalıdan alacaklı olduğu, davalı sigorta şirketinin birleşen dosyada yapmış olduğu takipte 958.004,66 TL borçlu olduğu iddiasında ise de ticari defterlerine göre 15.664,15 TL tutarında alacaklı olduğu iddia edilerek dava dilekçesi ıslah edilmiş ise de, davacı tarafın davalıya vermiş olduğu bonolar sebebi ile söz konusu bonoları defterlerine kaydetmiş olması sebebi ile alacaklı gözüktüğü, ancak bonoların henüz davalı sigorta şirketine ödenmediği, tek başına bono düzenlenip verilmesinin mevcut borcu bitirmeyeceği, söz konusu borcun bitebilmesi için bu bonoların ödenmesi gerektiği, oysa ki gerek icra dosyalarının incelenmesinde, gerekse birleşen İstanbul 15.Asliye Ticaret Mahkemesi'nin 2015/175 Esas sayılı dosya kapsamı dikkate alındığında bu bonoların ödenmediği, mahkememiz dosyasında davalı konumunda, birleşen dosyada ise davacı konumunda olan sigorta şirketinin tahsilde mükerrer olmamak şartıyla cari hesap alacağına dayalı olarak yada kambiyo evrakına dayalı olarak talepte bulunma hakkının devam ettiği, bu itibarla yukarıda açıklanan ve kabul edilen dayanaksız prim borçları dışında asıl dosya
 davacısı...Ltd.Şti'nin önceki dönemlerdeki davalı sigorta şirketi ile aralarında bulunan acentelik ilişkisi sebebi ile oluşan prim borçlarının halen devam ettiği, bu kapsamda davacının kabul edilen menfi tespit istemi yönünden kalan kısımlar için açmış olduğu menfi tespit davasının reddi gerektiği, aynı şekilde davacı tarafça asıl davada ipoteğin konusuz kaldığı ileri sürülerek ipoteklerin kaldırılması da talep edilmiş ise de, belirtildiği üzere davacının poliçe borçlarının devam ettiği (yukarıda iptal edilen poliçeler dışındaki poliçelerden kaynaklanan), bu bakımdan ipoteğin fekki şartları oluşmadığı anlaşıldığından ipotek terkinine yönelik açılan davanın reddine karar vermek gerekmiş, birleşen dava yönünden ise, taraflar arasında bulunan acente ilişkisi sonrası davalı acente ...Şti tarafından sigorta şirketine ... sayılı dosyasında takibe konu olan 320.000 TL bedelli bonolar, ... sayılı dosyasında takibe konu olan 260.000 TL bedelli bonolar, ... sayılı dosyasında takibe konu olan 170.000 TL bedelli bonolar ve ... sayılı dosyasında takibe konu olan 178.004,00 TL'lik bonolar ve yine mahkememizce yaptırılan bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu dikkate alındığında
 davacı sigorta şirketinin söz konusu bonolar sebebi ile birleşen dosya davalısı ....Şti'den toplam 928.004,00 TL alacaklı olduğu, davacı tarafça İİK 150/h hükmü uyarınca alacağın ilama bağlanarak ilan hükmündeki belge ile ilamlı takip yapma talebinin kabulü gerektiği, bu kapsamda davacı sigorta şirketinin ...Şti'ne 928.004,00 TL alacaklı olduğunun tespiti gerektiği, ancak ipoteğin üst sınır ipoteği olmak üzere 175.000,00 TL'nin tespite esas alınmasına karar vermek gerekmiş ve aşağıdaki hüküm tesis edilmiştir. ..."gerekçesi ile,'' 1-Asıl davada davacının davasının KISMEN KABUL KISMEN REDDİ ile,Başlangıç tarihi Ay/Yıl Sigortalı Poliçe No Toplam Min.
@@ -190,6 +210,8 @@ davacı sigorta şirketinin söz konusu bonolar sebebi ile birleşen dosya daval
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1- Asıl davada davacı-birleşen davada davalı vekilinin istinaf başvurusunun KABULÜ ile; İstanbul 10. Asliye Ticaret Mahkemesi'nin 26/12/2018 Tarih ve 2014/461 Esas - 2018/1387 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/67 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107175900)
 
 Somut olayda, ihtiyati haciz kararının dayanağının vadesi gelmiş bono olduğu ve alacağın rehin ile temin edilmediği, bu haliyle ihtiyati haciz şartlarının bulunduğu, ihtiyati haciz talep eden tarafından, vadesi gelmiş bono nedeniyle muaccel bir alacağı olduğu yaklaşık olarak ispat edilmiş olup, bononun teminat bonosu olduğu hususun menfi tespit davasının konusu olduğu, bu yöndeki savunmanın İİK'nun 265. maddesinde yer alan itiraz sebepleri arasında olmadığı gibi teminat bonusu bakımından ihtiyati haciz kararı verilmesine engel bir durum bulunmadığı, ilk derece mahkemesince ihtiyati haciz kararı verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, mahkemece verilen ihtiyati haciz kararına karşı, yapılan itirazın reddine dair kararın usul ve yasaya uygun olduğu anlaşılmıştır.
 
@@ -203,6 +225,8 @@ Davacının ve davalının İlk Derece Mahkemesi kararına ilişkin istinaf baş
 
 ## Adana BAM 9. HD 2024/2014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095754400)
+
 Davalı vekili cevap dilekçesinde özetle; Dava'nın yetkisiz mahkemede açıldığını, müvekkil banka ile dava dışı ... İnş.San.T.C A.Ş arasında 11/02/2015 tarihinde 10.000.000,00.TL tutarında Genel Kredi Sözleşmesi imzaladıklarını, sözleşmede kefil sıfatı ile ... ve ... borçlu olduğunu, her ne kadar davacı taraf dilekçesinde kendisinin kefil olduğunu iddia etse de yalnızca ipotek veren sıfatıyla ...
 
 …
@@ -214,6 +238,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 Bu durumda ilk derece mahkemesince alanında uzman bankacı bilirkişiye davalı banka kayıtları üzerinde yerinde inceleme yetkisi verilerek taraflar arasında bulunan tüm kredi sözleşmeleri incelenerek davacının iddia ettiği gibi davacının kefaleti bulunan 1.500.000,00 TL bedelli bir kredi sözleşmesinin veya başkaca bir kredi sözleşmesi bulunup bulunmadığı, davacının bu sözleşmelerde kefaletinin olup olmadığı varsa miktarı, yine davacının hangi kredi veya krediler için ipotek verdiği, birden fazla kredi sözleşmesi var ise krediler arasında bağlantı bulunup bulunmadığı ve davacının sorumluluğu hususları incelenerek davacının sorumlu olduğu miktar ve faiz oranları hususunda denetime elverişli bilirkişi raporu aldırılarak menfi tespit ve ipoteğin fekki talebi yönünden sonucuna göre bir karar verilmesi gerekmektedir.
 
 ## Ankara BAM 21. HD 2024/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102571000)
 
 Davacı dava dilekçesinde özetle; üzerine kayıtlı ve sahibi olduğu ... plakalı araçlar için davalı bankadan değişik zamanlarda üç farklı ticari taşıt kredisi kullandığını, kullandığı krediler nedeniyle davalı bankaca bu üç aracın kaydına rehin konulduğunu, ... ve ... plakalı araçlar için kullandığı taşıt kredilerinin borcunun sona erdiğini, ... plakalı araç için kullandığı taşıt kredisinin 15.346,48 TL daha borcunun bulunduğunu, buna rağmen kredi borcu biten ... ve ... plakalı araçlar üzerindeki rehnin bankaca hukuka aykırı olarak kaldırılmadığını iddia ederek ... ve ... plakalı araçlar açısından davalı bankaya borcu olmadığının tespitine, rehine konu taşıt kredisi borçları sona erdiğinden söz konusu taşıt kredileri nedeniyle davalı bankanın araçlar üzerine koyduğu rehinlerin kaldırılmasına, ... plakalı araç açısından ödemiş olduğu 28 adet taksit karşılığı (28 x 1.918.31 TL) 53.712.68 TL borçlu olmadığının tespitine, bu taşıt kredisine ilişkin henüz 5 adet taksitin dava tarihi itibarıyla henüz vadesi gelmediğinden dava süresince ... plakalı araca ilişkin taşıt kredisinin tüm borcu ödendiği takdirde bu ticari taşıt kredisi nedeniyle de borçlu olmadığının tespitine ve bahse konu taşıt
 kredisi borcu sona erdiğinden söz konusu taşıt kredisi nedeniyle davalı bankanın araç üzerine koyduğu rehnin kaldırılmasına karar verilmesini talep ve dava etmiştir.
@@ -228,6 +254,8 @@ Yargıtay bozma ilamı içeriği ve Dairemizin 27/08/2014 tarihli 144.000,00 TL'
 Asliye Ticaret Mahkemesinin 2013/138 E. sayılı dosyası üzerinden itirazın iptali davası açıldığı, yapılan yargılama sonucunda anılan Mahkemenin 18.12.2020 tarihli ve 2020/661 K. sayılı kararıyla davanın kabulüne ve itirazın iptaline karar verildiği, söz konusu kararın, 28.06.2021 tarihinde, Bölge Adliye Mahkemesince işbu davada karar verilmeden önce kesinleştiği, dolayısıyla söz konusu üç araca ilişkin rehinlerin teminat altına aldığı borcun kapsamına sadece taraflar arasında imzalanan ticari taşıt kredilerinin değil anılan Mahkeme kararında belirtilen kredilerin de dahil olduğu anlaşılmakla davacının 04.12.2015 tarihli ve 27.08.2014 tarihli ticari taşıt kredisi nedeniyle davalı bankaya borçlu olmadığı tespit edilmekle davacının bu yöne ilişkin talebi yerinde görülmüş, davacının kullandığı diğer krediler nedeniyle borcun devam ettiği anlaşılmakla ve araçların bu borçların da teminatını oluşturduğundan üç araç yönünden rehinlerin kaldırılmasına dair talebin reddine karar verilmesi gerekmiştir.
 
 ## Ankara BAM 22. HD 2024/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087250000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalıdan 01/03/2021 tarihinde ... plakalı çekiciyi satın aldığını, davalının araç bedeli olarak 310.000,00 TL talep ettiğini, müvekkilinin 110.000,00 TL ödeme yapabildiğini, geriye kalan 200.000,00 TL için davalının müvekkiline senetle ödeme yapabileceğini ancak kalan tutara faiz işleteceğini söylediğini, müvekkilinin bu teklifi kabul ederek toplam 300.000,00 TL tutarında her biri 7.500,00 TL bedelli 40 adet senedi davalıya verdiğini ve satışı gerçekleşen araç üzerine 10.000,00 TL tutarında rehin koydurduğunu, müvekkilinin aracı teslim alıp kullanmaya başladıktan sonra Adana Cumhuriyet Başsavcılığının kararıyla araca el konulduğunu ve aracın kimliğinin değiştirildiğini öğrendiğini, davalının müvekkilini dolandırarak aracın rayiç değerinin çok üstünde sattığını, konu ile ilgili Ankara Cumhuriyet Başsavcılığına başvurulduğunu, davalı hakkındaki soruşturmanın devam ettiğini, müvekkili tarafından vadesi gelmiş olan davaya konu 15.000,00 TL’lik iki adet senedin ödenmek zorunda kalındığını belirterek senetlerin ve rehin sözleşmesinin karşılıksız kaldığının tespiti ile iptaline, ödenen 125.000,00 TL'nin faiziyle tahsiline ve kötüniyet
 tazminatına karar verilmesini talep ve dava etmiştir.

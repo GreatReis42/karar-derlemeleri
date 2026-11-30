@@ -29,6 +29,8 @@ Yazılı olarak yapılan iş sözleşmelerinde çoğunlukla işçinin yerine get
 
 ## Yargıtay HGK 2024/183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038853800)
+
 Fark ücret alacağının hesaplanma yöntemine ilişkin uyuşmazlığa gelince; ihalelerde işçilere ödenecek ücret belirlenmiş ise ihale kapsamında çalışan işçinin ihalede yazılı ücretin kendisine ödenmesini talep etmesi mümkündür. Bazı ihalelerde ise işçilere ödenecek ücret asgari ücretle irtibatlandırılarak asgari ücretin belli bir oran fazlası olarak kararlaştırılmaktadır. Bu tür ihalelerde ihalenin bitimi ile ücretin asgari ücretle bağlantısının kesileceği açıktır. Ancak yeni ihalede asgari ücretle bağlantıda daha düşük bir oran belirlendiği takdirde ise 4857 sayılı Kanun’un 22 nci maddesi uyarınca bu ücretin altına düşmemek kaydıyla asgari ücretle bağlantısı kesilen önceki ücretin altına inilemeyecek sabit bir ücret olarak uygulanmasına devam edilmesi gerekmektedir.
 
 ## Yargıtay 10. HD 2026/4150 K.

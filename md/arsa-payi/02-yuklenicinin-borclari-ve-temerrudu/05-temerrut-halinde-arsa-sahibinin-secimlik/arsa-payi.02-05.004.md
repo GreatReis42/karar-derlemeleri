@@ -129,7 +129,7 @@ Davalı ..., davacının davalı yüklenici şirket ile arasındaki sözleşmeye
 
 …
 
-Yerel mahkemece davalı ... adına 30.000,00 TL, davalı ... Şahin Dokuyucu adına 38.305,105 TL rayiç kira bedeli depo edildiğinde birlikte ifa kuralı gereğince davalılar adına kayıtlı olan Antalya İli Arapsuyu Mah.
+Yerel mahkemece davalı ... adına 30.000,00 TL, davalı ... ... adına 38.305,105 TL rayiç kira bedeli depo edildiğinde birlikte ifa kuralı gereğince davalılar adına kayıtlı olan Antalya İli Arapsuyu Mah.
 
 …
 

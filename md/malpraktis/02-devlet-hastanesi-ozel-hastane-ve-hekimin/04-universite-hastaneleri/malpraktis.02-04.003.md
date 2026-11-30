@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2022/1355 E., 2025/3109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182824500)
+
 Dosyanın incelenmesinden; 2011 yılından bu yana değişik tarihlerde benzer şikayetlerle hastaneye başvuran davacının adet düzensizliği şikayetiyle son olarak 05/03/2013 tarihinde başvurduğu ... Üniversitesi Hastanesince yapılan muayenesi sonucu myoma uteri+sağ over kisti tanısı konularak cerrahi tedavi önerildiği, 15/03/2013 tarihinde ameliyata alınan davacının 19/03/2013 tarihinde taburcu edildiği, davacının 22/04/2014 tarihinde karında şişlik, kasık ağrısı, idrar kaçırma, kabızlık, kanama şikayetleri ile dahiliye ve kadın doğum kliniklerine başvurduğu, karın bölgesinde ağrı, hassasiyet ve sertlik şikayetleriyle ...
 Hastanesi'nde 09/10/2015 tarihinde ameliyat olduğu, bu ameliyatta peritoneal ve ince barsak yapışıklıklarının ayrıştırıldığı, ameliyat esnasında görülen klipsin çıkarıldığı, davacının yaklaşık 9 ay sonra aynı hastaneye karın bölgesinde ağrı ve hassasiyet, çok fazla ve ağrılı adet şikayetleri ile yeniden başvurduğu, adı geçen hastane tarafından 11/07/2016 tarihinde gerçekleştirilen ikinci ameliyatta rahim ve iki yumurtalığının çıkarıldığı, davacı tarafından tüm bu ameliyat süreçleri sona erdikten sonra ameliyat esnasında vücudunda bir adet klips unutulduğu, klipsin çıkarılması için ikinci kez ameliyat olmak zorunda kaldığı, sonrasında bağırsaklarının ve idrar kesesinin kaydığı ve rahme yapıştığının tespit edilmesi üzerine 17/07/2016 tarihinde üçüncü kez ameliyat olduğu ve rahminin alınmasında davalı idarenin hizmet kusurunun bulunduğundan bahisle uğranıldığı iddia edilen zararlara karşılık 20.000,00 TL maddi ve 200.000,00 TL manevi tazminatın 15/03/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -30,6 +32,8 @@ Hastanesi'nde 09/10/2015 tarihinde ameliyat olduğu, bu ameliyatta peritoneal ve
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/557 E., 2025/3090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181963600)
 
 Dosyanın incelenmesinden, davacı ...'in, iki senedir yaşamakta olduğu bel ağrısı şikayetlerinin artması üzerine 03/10/2016 tarihinde ...
 Eğitim ve Araştırma Hastanesine başvurduğu, beyin ve sinir cerahisi kliniğine 03/10/2016 tarihinde iki sene önce bel ağrısı şikayeti ile çekilen tetkikte saptanan kitlenin boyutlarında artış görülmesi üzerine operasyon amaçlı yatışının yapıldığı, 04/10/2016 tarihinde spinal lipom ameliyatının (kitle çıkarılması operasyonu) gerçekleştirildiği, ameliyat sonrasında anormal bir durum saptanmadığı, 10/10/2016 tarihinde yara yerinin normal olduğu, duyu ve hareket eksikliği bulunmadığı belirlenerek yürür halde taburcu edildiği, 23/10/2016 tarihinde bel ağrısı ve ateş şikayetiyle acil tıp polikliniğine başvurması üzerine enfeksiyon hastalıkları ile beyin ve sinir cerrahisi konsültasyonlarının istendiği, muayenesinde, nörolojik eksiklik tespit edilmediği, yara yerinin temiz olduğu, akıntı ve şişlik bulunmadığı hususlarına yer verildiği, sonrasında 25/10/2016 tarihinde bir kez daha bel ağrısı, ateş ve genel durumda bozulma şikayetleri ile acil tıp polikliniğine başvurduğu, muayenesinde uykuya meyillilik, ateş ve ense sertliği tespit edildiği, beyin MR tetkikinde, iskemik enfarktla (beyin dolaşımında bir tıkanıklık ya da daralma) uyumlu bölgeler saptandığı, cerrahi alan enfeksiyonu ve
@@ -41,6 +45,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2024/2750 E., 2025/2964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220172700)
+
 DAVANIN KONUSU : Davacı tarafından, bacaklarında güçsüzlük ve idrar yapma problemleri ile başvurduğu Zonguldak Devrek Devlet Hastanesi ve Zonguldak Atatürk Devlet Hastanesinde uzunca bir süre teşhis konulamamış olması, Bülent Ecevit Üniversitesi Sağlık Uygulama ve Araştırma Merkezinde teşhis konulmasına rağmen tedavi uygulanmayıp Hacettepe Üniversitesi Hastanesine sevk edilmesi ve Hacettepe Üniversitesi Hastanesinde uygulanan tedavi ve ameliyatın hatalı olması nedenleriyle durumunun daha da kötü hale gelerek yürüyemez ve idrar tutamaz şekilde engelli olmasına sebebiyet verildiği iddiasıyla, davalı idarelerin hizmet kusurundan kaynaklandığını ileri sürdüğü zararlarına karşılık 1.000,00 TL maddi ve 500.000,00 TL manevi tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -48,6 +54,8 @@ DAVANIN KONUSU : Davacı tarafından, bacaklarında güçsüzlük ve idrar yapma
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2022/443 E., 2025/2882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181955600)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -63,6 +71,8 @@ Temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih v
 
 ## Danıştay 10. D. 2022/1727 E., 2025/2880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183016700)
+
 Dosyanın incelenmesinden, davacı ...'ın sağ dizde ağrı ve yürüme zorluğu şikayeti ile Söke Fehime Faik Kocagöz Devlet Hastanesine yatırılarak 07/07/2017 tarihinde ameliyata alındığı, deneme protezleri ile deneme yapıldığı, popliteal arterde (diz altından bacağa giden baskın kan kaynağı) yaralanma tespit edilmesi üzerine kalp damar cerrahı uzmanının ameliyata davet edildiği, ilgili hekim tarafından sağ popliteal arter ve venin (toplar damar) ucuca dikildiği, ameliyatın sonlandırıldığı, ameliyat sonrasında yapılan tetkikte yaralanan damarda akım olmadığının izlendiği, o sırada kalp ve damar cerrahisi uzmanı olmadığı için aynı gün Pamukkale Üniversitesi Hastanesi kalp ve damar cerrahisi kliniğine ambulansla sevk edildiği, 08/07/2017 tarihinde saat 01.00’de ameliyata alındığı, diz kapağı altı hizasından kesi yapıldığı ve popliteal arterde defekt ve popliteal vende trombüs (kan pıhtısı) gözlendiği, arterin yaralanan yaklaşık 3 cm’lik kısmının çıkarıldığı, atar damarın uç uca eklendiği ve ameliyatın sonlandırıldığı, yoğun bakım servisinde takibinde nabızlarının alınamaması ve ayağında soğukluk olması üzerine tekrar saat 04.32’de ameliyata alındığı, popliteal arterin gergin olduğunun
 görüldüğü, hazırlanan 3-4 cm’lik damarın eklendiği, kanama kontrolüne geçildiği ancak derin femoral vende (bacaktaki ana toplar damar) tromboze görünüm mevcut olduğunun görüldüğü, ameliyat sahasının genişletildiği, femoral venin yaralandığı ve dikildiğinin görüldüğü, yaralanan damarın çıkarılarak kalan kısmın uç uca eklendiği, nabızlarının pozitif olduğu, ayak sıcaklığının normale döndüğü, genel durumu iyi olması üzerine 15/07/2017 tarihinde taburcu edildiği, aynı gün Aydın Devlet Hastanesine başvurduğu, ortopedi ve travmatoloji servisine yatışı yapılarak takip ve tedavisine başlandığı, 25/07/2017 tarihinde Dokuz Eylül Üniversitesine sevk edildiği, 31/07/2017 tarihinde Dokuz Eylül Üniversitesi Hastanesi ortopedi kliniğince yapılan ameliyatta eksternal fiksatörün çıkarıldığı ve debridman yapıldığı, sağ dizde yara yerinde akıntı şikayeti ile 01/09/2017 tarihinde Dokuz Eylül Üniversitesi Hastanesine başvurduğu, ortopedi servisine yatışı yapılarak antibiyotik tedavisine devam edildiği, 20/10/2017 tarihinde taburcu edildiği, 08/03/2018 tarihinde Dokuz Eylül Üniversitesi Hastanesinde sağ revizyon total diz protezi uygulandığı, 10 gün sonra akıntı şikayeti başladığı, 27/03/2018 tarihinde
 tekrar yatışı yapılarak debridman yapılması için 29/03/2018 tarihinde ameliyata alındığı, operasyon sonrası yara yeri ve genel durumu iyi olması üzerine 05/04/2018 tarihinde taburcu edildiği, akabinde davacılar tarafından 16/07/2018 tarihinde davalı idareye olay nedeniyle uğranılan maddi ve manevi zararın ödenmesi istemiyle başvuru yapıldığı, başvurunun zımnen reddi üzerine bakılan davanın açıldığı anlaşılmaktadır.
@@ -72,6 +82,8 @@ tekrar yatışı yapılarak debridman yapılması için 29/03/2018 tarihinde ame
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:..., K... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/1789 E., 2025/2860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175243100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -87,6 +99,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2021/7377 E., 2025/2858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182820400)
+
 Dava dosyasının incelenmesinden, davacının 08/08/2013 tarihinde Mersin Üniversitesi Tıp Fakültesi Hastanesinde sezaryen ameliyatı ile bir erkek bebek doğurduğu, ameliyat sonrasında karnında geçmeyen ağrı olması üzerine tekrar anılan hastaneye müracaat ettiği, yapılan tetkikler sonucunda karnında apse oluşumu saptandığı, bunun üzerine 01/11/2013 tarihinde ameliyata alınarak izlenen bağırsak perforasyonu nedeniyle yaklaşık kırk santimetrelik bağırsağın çıkarıldığı ve kalan kısımlarının uç uca eklendiği, akabinde davacı tarafından sezaryen ameliyatında karnında sargı bezi unutulması sonucu bağırsağının bir bölümünü kaybettiği ileri sürülerek oluşan zararın karşılanması için 21/02/2014 tarihinde davalı idareye başvuru yapıldığı, başvurunun zımnen reddi üzerine de bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
 …
@@ -94,6 +108,8 @@ Dava dosyasının incelenmesinden, davacının 08/08/2013 tarihinde Mersin Üniv
 Temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/536 E., 2025/2857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175082100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -106,6 +122,8 @@ Uyuşmazlıkta, bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurul
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/127 E., 2025/2856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182820700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:...
 
@@ -120,9 +138,13 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2021/6482 E., 2025/2664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170129200)
+
 DAVACILARIN_İDDİALARI : Davacılar tarafından, Anayasa’nın 17. maddesi ve 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun ile herhangi bir biçimde tedavi yetkisinin tıp fakültesi mezunu hekimlere ait olduğu, uzmanlık gerektiren işler için ise yöntemine uygun alınmış bir uzmanlık belgesine sahip olmanın zorunlu olduğu, buna göre tıbbi müdahale niteliğindeki işlemlerin hekimler tarafından yapılması gerektiği, dava konusu düzenlemelerde bilimsel gereklere ve yargı kararlarına aykırı biçimde güzellik uzmanlarının foto epilasyon (IPL) konusunda kişiye uygulama yapılıp yapılamayacağının sağlık açısından uygunluğunu değerlendirmelerine ve uygulanacak doz, girişim sıklığı gibi kararları tek başlarına alarak bu işlemleri uygulamalarına olanak sağlandığı, yine deri altına iğne ile girilen işlem olan dermapen işleminin kişi yönünden değerlendirilmesi ve uygulanmasına ilişkin de bütünüyle güzellik uzmanlarına yetki verildiği, bu yetkinin tıbbi gereklilikler göz ardı edilerek kullanılmasının birey ve toplum sağlığına yönelik ciddi sorunlara neden olabileceği, anılan düzenlemelerin iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 ## Danıştay 10. D. 2021/7509 E., 2025/2535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174047800)
 
 Adli Tıp Kurumu Başkanlığı İstanbul 1. İhtisas Kurulu tarafından, Van Yüzüncü Yıl Üniversitesi Hastanesinin olayda kusurunun bulunmadığı belirtilmişse de; davacılar yakınının rektum yaralanması sebebiyle ameliyat olduğu, hemen akabinde cezaevine girdiği, defalarca rahatsızlanarak hastaneye gittiği, her defasında kontrol önerilerek ayaktan tedavi yapıldığı, 20/05/2014 tarihinde kan alındığı, 20/05/2014 tarihli Van ... Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğünün Hastanenin Genel Cerrahi Polikliniğine hitaben yazdığı yazısının altındaki "Dr. ..." kaşeli imzalı notta "hastadan kan istendi, sol bacak şikayeti için ortopedi poliklinik kontrolü önerildi. Sonucuyla değerlendirilecek. Hastaya medikal tedavi düzenlendi. 1 hafta sonra kontrolü uygundur." denilerek reçete düzenlendiğinin anlaşıldığı, buna göre kan sonucu beklenmeksizin hastaya reçete yazıldığı ve kontrolünün bir hafta sonra uygun olduğu belirtilerek hastaneden çıkışının yapılmasına izin verildiği anlaşılmaktadır.
 
@@ -131,6 +153,8 @@ Adli Tıp Kurumu Başkanlığı İstanbul 1. İhtisas Kurulu tarafından, Van Y�
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/4305 E., 2025/2513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221928700)
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; Ankara Üniversitesi Tıp Fakültesi ...
 Ana Bilim Dalı Başkanlığı'ndan alınan tıbbi görüşte, akut böbrek yetmezliğinin böbrek fonksiyonlarının günler, saatler içerisinde aniden bozulması sonucunda gelişen ve kanda başta azotlu maddelerin yıkım ürünleri olmak üzere, çeşitli maddelerin birikmesi ve buna bağlı olarak tüm organ sistemlerinde bozukluklara yol açan ve bazen de ölüme sebep olabilen bir sendrom olduğu, akut böbrek yetmezliğinin, geçmişinde kronik böbrek hastalığı, diyabet, hipertansiyon, kalp-damar sistemi ve sair hastalıkları olan bireylerde gelişebileceği, böbreğin kanlanmasında ani azalma (sıvı kayıpları, kanamalar vs) idrar yollarında tıkanma veya doğrudan böbreğin yapılarında hasara yol açan durumlarda gelişebileceği, akut böbrek yetmezliğinin, aniden bir anda ortaya çıkabilen, genellikle saatler, günler içinde klinik olarak aşikâr hale gelen bir durum olduğu, Akut böbrek yetmezliği olan hastalarda hayatı tehdit eden durumların varlığında diyaliz yapılması gerektiği, bu durumların serum potasyum yüksekliği, kan PH düşüklüğü, damar içi sıvı hacmi artışı ve hipertansiyon, üremik belirti ve bulgular olarak sıralanıp, bu durumlarda akut böbrek yetmezliği olan hastanın vefatıyla sonuçlanabileceğinden diyaliz
@@ -141,6 +165,8 @@ tedavilerinin bir an önce uygulanması gerektiğinin belirtildiğinden taraflar
 Davanın kısmen kabul, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile idare mahkemesi kararının kaldırılmasına …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/2480 E., 2025/2339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194835200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun incelenmesinden davacıların müşterek çocuklarının ölümünde davalı idarenin hizmet kusurunun bulunduğu, olay nedeniyle uğranılan maddi ve manevi zararın davalı idare tarafından tazmini gerektiği sonucuna varıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -164,6 +190,8 @@ Davanın kabulüne ilişkin İdare Mahkemesi kararına yönelik yapılan istinaf
 
 ## Danıştay 10. D. 2022/819 E., 2025/2290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222405700)
+
 DAVANIN_KONUSU : Davacılar tarafından; yakınları ...'in İstanbul Üniversitesi İstanbul Tıp Fakültesi Hastanesinde 27/08/2017 tarihinde acil tıbbi müdahalesinin tıbbi gereklere uygun yapılmaması sonucu vefat etmesinde davalı idarenin hizmet kusurunun bulunduğundan bahisle uğranıldığı iddia edilen zararlara karşılık 300.000,00 TL manevi tazminatın faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -171,6 +199,8 @@ DAVANIN_KONUSU : Davacılar tarafından; yakınları ...'in İstanbul Üniversit
 2\. ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E:..., K:...sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2021/5379 E., 2025/2140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170041800)
 
 Uyuşmazlıkta, bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulunun ... tarih ve ... sayılı raporunun "Sonuç" kısmında özetle; "... kişinin 21/12/2016 tarihinde sağ gözünde görme azlığı şikayetiyle başvurduğu ...
 Eğitim ve Araştırma Hastanesinde yapılan muayenesinde elde edilen bulgular, konulan tanı, yapılan ameliyata ait doktor notlarının dava dosyasında bulunmadığı, tıbbi kayıt tutulmamasının eksiklik olduğu, taraf ifadelerinde, kişinin yaklaşık 20 yıldır Tip1 diabetes mellitus hastası olduğu ve davalı hekim tarafından yapılan muayenesinde; proliferatif diyabetik retinopatiye bağlı retina dekolmanı tespit edildiği bildirildiğinden bu hususun mahkemenizce kabulü halinde; bu tanıyla davalı hekim tarafından uygulanan vitroretinal cerrahinin endikasyonunun bulunduğu, ayrıntılı ameliyat notunun dava dosyasında bulunmaması nedeniyle tekniği hususunda değerlendirme yapılamamakla birlikte davalı hekimin ifadesinin tarafınızca kabulü halinde 21/12/2016 tarihinde yapılan pars plana vitrektomi+traksiyonel bantların eksizyonu+panretinal fotokoagüsyon+silikon yağı ameliyatı ve silikon yağının ... tarihinde çıkarılmasının tıbben doğru olduğu, dava dosyasında mevcut tıbbi belgelerde bulunmamakla birlikte, taraf ifadelerine göre kişinin 26/04/2017 tarihinde görme kaybı şikayetiyle aynı sağlık kuruluşuna tekrar başvurduğu, davalı hekimin yurtdışında olması nedeniyle başka bir Göz Hastalıkları Uzmanı
@@ -183,6 +213,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2022/323 E., 2025/2136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169028300)
+
 Dosyadaki bilgi ve belgelerin incelenmesinden, davacının 07/07/2008 tarihinde geçirdiği trafik kazası sonrası sağ bacağındaki açık yaralanması sebebiyle Samandağ Devlet Hastanesinde ameliyata alındığı, ameliyat sonrası taburcu edildiği, 01/08/2008 ve 30/06/2009 tarihlerinde anılan hastaneye, 01/07/2009, 21/07/2009, 05/08/2009 ve 11/11/2011 tarihlerinde Mustafa Kemal Üniversitesi Hastanesine başvurduğu, bu muayenelerde bacağındaki cismin tespit edilmediği, sağ ayak bileğindeki hareket kısıtlılığı için fizik tedavi uygulandığı ancak netice alınamadığı, ağrılarının devam etmesi üzerine 02/08/2017 tarihinde Samandağ Devlet Hastanesine tekrar başvurduğu, uzun süre önce geçirilmiş travma sonrası sağ bacakta ağrı ve şişlik olduğu tespiti ile ameliyata alındığı, sağ tibia anterior cilt altı bölgeden 10x15 cm ebadında plastik yabancı cisim çıkarıldığı, akabinde davacı tarafından 07/07/2008 tarihinde geçirdiği trafik kazası sonucu sağ bacağında açık yaralanma olması nedeniyle götürüldüğü Samandağ Devlet Hastanesinde geçirdiği operasyonda bacağında yabancı cisim unutulması nedeniyle oluşan zararının karşılanması istemiyle 19/09/2017 tarihinde davalı idareye başvuru yapıldığı, başvurunun
 zımnen reddi üzerine de bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
@@ -191,6 +223,8 @@ zımnen reddi üzerine de bakılmakta olan davanın açıldığı anlaşılmakta
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 2. D. 2023/3239 E., 2025/2081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171743700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararıyla; Mahkemenin 05/07/2022 günlü ara kararıyla davacının sağlık şartları yönünden POMEM öğrencisi olup olamayacağının tespiti amacıyla hakem hastaneye sevkine karar verildiği, sevk edildiği Hacettepe Üniversitesi Tıp Fakültesi Hastanesince düzenlenen ... günlü, ... sayılı sağlık kurulu raporunda; "Hasta tam yük vererek mobilize olabiliyor.
 

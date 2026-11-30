@@ -245,7 +245,7 @@ Dava, orman kadastrosu sonucu Hazine adına tesbit ve tescil edilen orman parsel
 
 Davalı dava konusu bölümü işlemediğini, davanın reddini savunmuştur.
 
-Mahkemece, müdahalenin önlenmesine yönelik davanın kabulüne, 3631 parsel ... taşınmazın kadastro bilirkişisi Murat Binnaz Tuna'nın 10.01.2011 günlü krokili raporunda A harfi ile gösterdiği 465 metrekarelik bölüme davalının yaptığı müdahalenin önlenmesine, haksız elatma tazminatına ilişkin talebin kısmen kabulü ile, 2009 yılına ait 33.48 TL tazminatın 31.12.2009 tarihinden, 2010 yılına ait 50 TL tazminatın 31.12.2010 tarihinden, 2011 yılına ait 50 TL tazminatın dava tarihinden itibaren yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, 2008 ve 2009 yılına ait fazlaya ilişkin taleplerin sabit olmadığından reddine, 2010 ve 2011 yılına ait fazlaya ilişkin hakların ise saklı tutulmasına, karar verilmiştir.
+Mahkemece, müdahalenin önlenmesine yönelik davanın kabulüne, 3631 parsel ... taşınmazın kadastro bilirkişisi ...'nın 10.01.2011 günlü krokili raporunda A harfi ile gösterdiği 465 metrekarelik bölüme davalının yaptığı müdahalenin önlenmesine, haksız elatma tazminatına ilişkin talebin kısmen kabulü ile, 2009 yılına ait 33.48 TL tazminatın 31.12.2009 tarihinden, 2010 yılına ait 50 TL tazminatın 31.12.2010 tarihinden, 2011 yılına ait 50 TL tazminatın dava tarihinden itibaren yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, 2008 ve 2009 yılına ait fazlaya ilişkin taleplerin sabit olmadığından reddine, 2010 ve 2011 yılına ait fazlaya ilişkin hakların ise saklı tutulmasına, karar verilmiştir.
 
 …
 

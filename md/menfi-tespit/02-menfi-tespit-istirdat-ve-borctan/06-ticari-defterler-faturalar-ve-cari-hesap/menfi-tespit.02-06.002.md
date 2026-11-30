@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/6579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071318100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Çağrı Eczanesi isimli iş yerinin işletmecisi olduğunu, müvekkili aleyhine davalı tarafından Bingöl İş Bankası Şubesine ait 3147101 numaralı çeke dayalı olarak icra takibi başlatıldığını, dava konusu çekte alacaklı olarak görünen ... isimli şahsın bu eczane bünyesinde çalışan sigortalı işçi olduğunu, bu kişiye eczanenin resmi ve özel işlerinin takibi için müvekkili tarafından vekâletname verildiğini, müvekkilinin de bahse konu çekin bulunduğu koçanı eczanenin ödemelerini yapmak üzere karşılıklı ... ilişkisine dayalı olarak ...'ya verdiğini, eczanenin Selçuk Ecza Deposuna olan ödemesi nedeniyle müvekkilinin çek koçanında bulunan ilk sıradaki çeke boş olarak imza atıp ...'ya verdiğini, ...'nın bu çeki uhdesinde sakladığını, ayrıca çekin alıkonulduğunun anlaşılmaması için ...'nın çekin dip koçanını da imha ettiğini, daha sonra geçen süre zarfında ...'nın iş yerinden ayrıldığını, müvekkilinin de davalıyı bunun üzerine vekâletten azlettiğini, daha sonra davalının bu boş çeki doldurarak İş Bankasına ibraz ettiğini, İş Bankası tarafından çek üzerine "karşılığı yoktur" şerhi düşüldüğünü, bunun üzerine davalının bu çeke dayalı olarak müvekkili
 aleyhine icra takibi başlattığını, davalının dava konusu çekin içeriğini kötü niyetli olarak doldurup icraya verdiğini, Mahkemece müvekkili ve davalı arasındaki sosyal ve hukuki durumunun araştırıldığı vakit bu durumun ortaya çıkacağını iddia ederek müvekkilinin dava konusu çekten dolayı davalıya borcunun olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -44,6 +46,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi il
 
 ## Yargıtay 11. HD 2024/6480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089273900)
+
 Davacı vekili dava dilekçesinde; davalı tarafça müvekkili aleyhine 01.02.2016 tarihli 477.940,08 TL'lik faturaya dayalı olarak icra takibi başlatıldığını, müvekkilinin dava konusu fatura nedeniyle davalıya borcunun bulunmadığını, faturada belirtilen malların müvekkiline teslim edilmediğini, davalı ile yapılan sözlü ön anlaşmaya istinaden fiyatı sabitlemek adına irsaliyeli faturanın düzenlendiğini, fatura içeriği ürünlerin davalıdan sözlü olarak istenilmesine rağmen davalının yaşadığı nakit sıkıntısı nedeniyle ürünlerin teslimi için süre talep ettiğini, davalının muhasebe kayıtları incelendiğinde bu kadar yüklü bir malın şirketin muhasebesinde olmadığının anlaşılacağını, müvekkilinin sipariş ettiği malların bir yılı aşkın süre teslim edilmemesi nedeniyle müvekkilinin sözlü anlaşmayı feshettiğini ileri sürerek icra dosyasına konu olan 01.02.2016 tarihli 477.940,08 TL'lik fatura nedeniyle müvekkilinin borçlu olmadığının tespitine, takibin iptaline, davalının %20'den aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -63,6 +67,8 @@ Bölge Adliye Mahkemesince, tarafların ticarî defterlerinde yaptırılan bilir
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088977500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin keşidecisi olduğu 250.000,00 TL bedelli senede dayanarak aleyhine icra takibine girişildiğini, senedin nakden düzenlendiğini taraflar arasında nakdi ilişki bulunmadığını, davalının müvekkiline ödünç vermediğini, çelik çatı demiri ve çatı paneli satışı sözleşmesinden başka bir ilişki bulunmadığını, senede konu alacağın ödendiğini, mükerrer tahsile çalışıldığını belirterek müvekkilinin senede dayalı girişilen icra takibi nedeniyle borçlu olmadığının tespitine ve takibin iptaline karar verilmesini talep etmiştir.
 
@@ -84,6 +90,8 @@ V. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin re
 
 ## Yargıtay 11. HD 2024/6177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083825200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin ticari ilişki kapsamında davalıya 25.000,00 USD bedelli 4 adet çeki verdiğini, ancak karşılığında davalının mal teslimini gerçekleştirmediğini, hayatın olağan akışı gereği 2013 yılında keşide edilen çekler için 2016 yılına kadar işlem yapılmadan beklenemeyeceğini ileri sürerek Bakırköy 5. İcra Müdürlüğünün 2016/2787 sayılı dosyasına konu çekler nedeniyle müvekkilinin davalıya borçlu olmadığının tespitini, tazminatın tahsilini talep etmiştir.
 
 …
@@ -100,6 +108,8 @@ başvurusunun esastan reddine, davalının esasa ilişkin istinaf başvurusunun 
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058317000)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında hurda satış sözleşmeleri bulunmakta ise de başlıktan farklı olarak sözleşmenin esasen defolu ürün satımı içermesine rağmen verilen ürünlerin yaklaşık %40'ına tekabül edecek önemli bir kısmının kullanılamaz olduğunu, bir kısmının müvekkiline teslim edilmediği halde davalı tarafından fatura edildiğini, bir miktar ürünün ise başka firmalara teslim edilmesine rağmen müvekkiline teslim edilmiş gibi fatura düzenlendiğini, sözleşmeye göre eksik teslim edilen ürünlerde yedek parçanın kendilerine fatura edilmemesi gerekirken fatura edildiğini, davalının sözleşmeye aykırı davranışları nedeniyle müvekkilinin maddi zarara uğradığını belirterek, şimdilik 1.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -118,6 +128,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/3780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111494700)
+
 Davacı vekili; müvekkili aleyhine davalı tarafından haksız yere ilamsız icra takibi başlatıldığını, müvekkilinin davalıya herhangi bir borcu bulunmadığını, müvekkiline gönderilen ödemelerin geçmişten kaynaklanan davalının borcuna ilişkin olduğunu, ödemelerin farklı zamanlarda yapıldığını, davalının neden ve hangi sebeple bu ödemeleri yaptığını ispat etmesi gerektiğini, ispat yükünün alacaklı tarafta olduğunu ileri sürerek; aleyhine başlatılan icra takibinden dolayı borçlu olmadığının tespiti ile müvekkili lehine kötü niyet tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -134,6 +146,8 @@ yapıldığı, bu miktar yönünden istirdat hükmü kurulması gerekirken fazla
 Sayın çoğunluk tarafından, "... taraflar arasında ticari ilişkinin bulunduğu, söz konusu ticari ilişki nedeniyle davalı şirket tarafından davacıya banka havalesi yoluyla değişik tarihlerde ve miktarlarda para gönderildiği, davaya konu icra takibinde borcun sebebinin cari hesap alacağı olarak belirtildiği ve davalı tarafından davacıya gönderilen havalelere ilişkin banka dekontlarının delil olarak dosyaya sunulduğu görülmüştür. Bu durumda Bölge Adliye Mahkemesince; taraflar arasındaki ilişkinin ticari olup davalının tacir ve defter tutmakla yükümlü olduğu, delil listesinde şirket defterlerine dayandığı gözetildiğinde ispat yükü üzerinde olan davalının ticari defterleri incelenmeksizin karar verilmesi yerinde görülmemiş" denilerek, kararın bozulmasına karar verilmiş ise de; bu sonuca iştirak edilmemiştir.
 
 ## Yargıtay 11. HD 2024/3152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029528400)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında LPG gaz alımı konusunda bayilik anlaşması olduğunu, davalıdan müvekkilinin gaz alımı yaptığını, anlaşma süresince müvekkilinin aldığı gaz bedelini ödediğini ve borcu bulunmadığını, müvekkilinin Yapı Kredi Bankası'na ait boş çeki davalı şirkete yaklaşık beş yıl önce teminat olarak verdiğini, sözleşme süresi 20 gün önce bittiğinden müvekkilinin başka bir firma ile anlaşma imzaladığını, bu anlaşma akabinde herhangi bir zarar olmamasına rağmen, sırf müvekkilini yeni anlaşmadan caydırmak için davalının çeki anlaşmaya aykırı doldurarak bankaya ibraz ettiğini ileri sürerek davalı şirkete borçlu olmadığının tespiti ile çekin iptaline kararı verilmesini talep etmiştir.
 
@@ -157,6 +171,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2024/3089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117696300)
+
 Davacı vekili; davalı ... tarafından Kavlaklı Belediyesi aleyhine 200.000,00 YTL bedelli akaryakıt ve madeni yağ veresiye fişlerine dayalı olarak 10.03.2008 tarihinde Kahramanmaraş 4.
 
 …
@@ -171,6 +187,8 @@ Kollektif Şirketine ait herhangi bir irsaliye bulunmamaktadır.” şeklinde be
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051087800)
 
 Davacı vekili asıl ve birleşen dava dilekçelerinde; müvekkilinin dava dışı Tanrıkulu İnşaat ve Tic. Ltd şirketi ile imzaladığı genel faktoring sözleşmesinde davalıların kefil sıfatı ile yer aldıklarını, dava dışı asıl borçlu şirketin edimlerini yerine getirmediğini ve hakkında Ankara 8. Asliye Ticaret Mahkemesinin 2015/575 E. ve 2016/317 K. sayılı ilamı ile iflas kararı verildiğini, borcun asıl borçlu veya kefillerce ödenmediğini ileri sürerek, asıl davada fazlaya ilişkin haklarını saklı tutarak şimdilik 10.000,00 TL'nin, birleşen davada ise 1.089.232,00 TL'nin hakkın doğum tarihinden itibaren işleyecek yasal faizi ile birlikte alacağın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini dava etmiştir.
 
@@ -191,6 +209,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 11. HD 2024/596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017008000)
+
 Davacı vekili dava dilekçesinde; davalının 2002 yılında davacıdan fatura karşılığı akaryakıt satın aldığını, borcuna karşılık çek keşide ... verdiğini, çek bedelinin tahsili için Trabzon 2.
 
 …
@@ -207,6 +227,8 @@ başvurusunun esastan reddine karar verilmiştir.
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 5. HD 2023/8418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972323300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
 
@@ -227,6 +249,8 @@ Yargıtay (Kapatılan) 20. Hukuk Dairesince yapılan inceleme sonucunda, Mahkeme
 Davalı vekilinin temyiz itirazlarının yerinde olmadığından usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994553700)
 
 Davacı vekili dava dilekçesinde; müvekkili ... ve oğlu ... 'ın davalı ... San. ve Tic.
 

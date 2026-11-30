@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/1503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940345500)
+
 GEREKÇE: Taraflar arasındaki hizmet sözleşmesinin rekabet etmeme başlıklı 5.4. maddesinde; "Çalışan, hizmet akdinin sona ermesini izleyen 2 yıl boyunca İstanbul ve Marmara Bölgesinde işverenin faaliyet alanında olan işlerden elektronik güvenlik ve kamera sistemleri ile IT bilgisayar sektörüne giren bir veya birkaçını yürüten bir başka kuruluşun herhangi bir kademesinde başkaca şirketlerde ücretli veya ücretsiz aynı işi kendi nam veya hesabına yapmamayı taahhüt ettiği, aksi halde 100.000-TL cezai şartı tazminatı olarak ödemeyi kabul ve tahakkuk etmiştir." şeklindedir.
 Rekabet yasağı sözleşmesinin geçerli olabilmesi için, işveren tarafından sözleşmenin haklı nedenle fesih edilmiş olması veya ayrılan işçi tarafından haksız olarak feshedilmemiş olması, davalı işçinin iş akdinin devamı sırasında iş yerinin önemli müşteri çevresi veya üretim yönünden ticari sırlarına vakıf olabilecek bir pozisyonda çalışmış ve ayrıldıktan sonra yasaklanan süre içerisinde rakip bir iş yerinde çalışmaya başlaması veya kendisinin bu tür bir faaliyeti icra etmesi, önceki iş yerinde edindiği bilgileri yeni iş yerinde kullanmasının önceki işverene önemli zarar verebilme ihtimalinin varlığı yeterli sayılmalıdır. İstanbul 26.
 İş Mahkemesinin 2017/139 Esas sayılı dosyasında; davalı işçi tarafından dosya davacısı aleyhine açılan davada 2019/4 Karar sayılı kararı ile "davacının fazla mesai çalışma ücretinin ödenmediği, bu durumun davacı işçiye 4857 Sayılı İş Kanunu madde 24/II kapsamında haklı nedenle fesih hakkı vereceği, davalı işverenin ve müdürün hakareti üzerine davacının 6 günlük yasal süre içerisinde iş yerini terk ederek iş yerine gelmemek şeklinde eylemli olarak iş akdini feshettiği, ayrıca davacının fazla mesai çalışma ücretinin ödenmediği anlaşılmakla davacının feshinin haklı olduğu, 5.353,35-TL kıdem tazminatının, 4.071,62-TL fazla mesai alacağının kabulüne, ihbar tazminatı isteminin reddine karar verildiği kararın istinaf edilmesi sonucu İstanbul BAM 51. HDnin 2021/1109 esas, 2023/521 karar sayılı 05/04/2023 tarihli kararı ile "davacı işçinin feshinin haklı olduğu" tespit edilerek davalının istinaf başvurusunun esastan reddine kesin olarak karar verilmiştir. Açıklanan nedenlerle İstanbul 26.
@@ -29,6 +31,8 @@ Rekabet yasağı sözleşmesinin geçerli olabilmesi için, işveren tarafından
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/1466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984779500)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin alacağının sağlanması maksadıyla .... İcra Müdürlüğünün ... esas sayılı icra dosyası ile borçlu hakkında ilamsız icra yoluyla icra takibinin yapıldığını, borçlu süresi içerisinde borçlu olmadığını iddia ederek borca itiraz edip takibi durdurduğunu, borçlunun itirazının haksız ve mesnetsiz olduğunu belirterek borçlunun itirazının iptali ile idare alacağının takip tarihinden itibaren reeskont faizi, %20'den aşağı olmamak üzere icra inkar tazminatı ödemesine yargılama giderleriyle vekalet ücretinin davalıya yüklenmesine karar verilmesine talep ve dava etmiştir.
 
@@ -40,11 +44,15 @@ Somut olayda ; taraflar arasındaki sözleşmede işçilik alacaklarından davac
 
 ## İzmir BAM 17. HD 2023/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921689100)
+
 Bilirkişi raporu; Mahkememizce alınan 25.05.2016 tarihli bilirkişi raporunda özetle; "Davaya cevap veren davalı işverenler tarafından cevap dilekçesi ekinde davacı idare ile imzalanan hizmet alım sözleşmelerinin sunulduğu, sözleşmelerin ilgili maddesinde; “Yüklenicinin sözleşme konusu iş ile ilgili çalıştıracağı personele ilişkin sorumluluklarının, ilgili mevzuatın bu konuyu düzenleyen emredici hükümleri ve Genel Şartnamede belirlendiği, yüklenicinin bunları aynen uygulamakla yükümlü olduğunun belirtildiği” görüldüğü, davalı ... Şirketinin son alt işveren olmadığı, bu nedenle işçilik alacaklarından kendi dönemi ile sınırlı olmak üzere davacı ...
 Şirketi ile yarı (1/2) oranda sorumlu olduklarının kabulünün gerektiği sonucuna varıldığı, davacı tarafça icra dosyasına yapılan ödemelerden, davalının kendi dönemi ile sınırlı olarak (½ oranında) ve ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilebileceği sonucuna varıldığı, alt işverenin kıdem tazminatından kendinden öncesi diğer davalı alt işverenler ile kendi dönemi ile sınırlı sorumlu olduğu kabul edildiğinde; ... için hüküm altına alınan kıdem tazminatı tutarlarının 15.125,87-TL/net, ödenen kıdem tazminatı faizinin 856,66-TL olduğu buna göre davalı alt işverenin işçinin çalıştığı dönem ve ücreti üzerinden sorumlu olduğu Kıdem Tazminatı tutarının 6.480,08 TL, faizinin 367,00 TL olmak üzere toplam 6.487,08 TL olduğu, ... için hüküm altına alınan kıdem tazminatı tutarlarının 9.929,60-TL/Net, ödenen kıdem tazminatı faizinin 623,55-TL olduğu buna göre davalı alt işverenin işçinin çalıştığı dönem ve ücreti üzerinden sorumlu olduğu Kıdem Tazminatı tutarının 3.211,31-TL, faizinin 201,66 TL olmak üzere toplam 3.412,97-TL olduğu, ... için hüküm altına alınan kıdem tazminatı tutarlarının 12.055,39-TL/brüt, ödenen kıdem tazminatı faizinin
 1.145,47-TL olduğu buna göre davalı alt işverenin işçinin çalıştığı dönem ve ücreti üzerinden sorumlu olduğu Kıdem Tazminatı tutarının 2.679,12-TL faizinin 254,57 TL olmak üzere toplam 2.933,69 TL olduğu, davalı alt işveren ... Şirketinin kıdem tazminatından dava dışı işçileri çalıştırdığı süre ile sınırlı olarak sorumlu olduğunun kabulü halinde; 6.184,34 TL’nin 22.06.2015 tarihinden, 1.697,98 TL’nin ise 18.06.2015 tarihinden itibaren işlemiş yasal faizi ile davalı alt işverenden tahsiline karar verilmesinin uygun olacağı kanaatine varıldığı" yönünde görüş bildirilmiştir.
 
 ## Adana BAM 9. HD 2023/1164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975253800)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin alacağının sağlanması maksadıyla ... 4. İcra Müdürlüğü'nün 2015/...
 
@@ -61,6 +69,8 @@ Esas sayılı dosyası ile rücu talebine ilişkin başlatılan takibe yapılan 
 
 ## Sakarya BAM 7. HD 2023/1064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912645100)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirket ile davalı arasında mevcut güvenlik hizmet alımı sözleşmesinin akdedildiğini, bu sözleşme gereğince davacı şirketin güvenlik hizmetini düzenli bir şekilde yerine getirdiğini, ancak 30.06.2019 tarih 008397 nolu fatura olan 15.002,93-TL'lik faturadan kaynaklı cari hesap alacağının ödenmemesinden dolayı Gebze İcra Dairesi'nin 2020/38502 Esas sayılı dosyası ile davalı aleyhine icra takibi başlatıldığını, itiraz üzerine takibin durduğunu, her ne kadar itiraz dilekçesinde işçilik alacağından dolayı rücu hakkı olduğunu beyan etmişlerse de bu rücu hakkının yasal bir dayanağı olmadığını, kanunla belirtilen rehin haklarının sınırlı olduğunu ve sayılanlar dışında hiçbir sebeple alacağı ödemekten imtina edilemeyeceğini, kaldı ki işçilik alacağının bambaşka bir dava niteliği olduğundan iş bu davada bekletici mesele yapılamayacağını, davacı şirketin iyi niyetli olarak yasal düzenlemelerden kaynaklanan alacağını talep ettiğini, bu nedenlerle;
 Gebze İcra Dairesi'nin 2020/38502 Esas sayılı dosyasındaki itirazın iptali ile takibin devamına, davalının alacağın %20'si oranında icra-inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmişlerdir.
 
@@ -74,6 +84,8 @@ tespit edildiği rapor edilmiş ve alınan rapor denetime elverişli bulunarak h
 
 ## İstanbul BAM 17. HD 2023/1053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960419300)
+
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi kararında; yapılan yargılama neticesinde toplanan deliller, icra dosyası, bilirkişi raporu ile; davacının davalı şirkete verdiği güvenlik hizmeti nedeniyle takip tarihi itibariyle 79.549,56 TL alacaklı olduğunun tespit edildiği, davalının her ne kadar işçilerin SGK prim borçları nedeniyle davalarla karşı karşıya kaldığını, davalar nedeniyle teminat yatırmak zorunda kaldığını iddia etmiş ve takas mahsup talebinde bulunmuş ise de; davalının SGK prim borçları nedeniyle davacıdan olabilecek alacağının henüz muaccel olmadığı, ödenen bedellerin teminat olarak yatırılmış olduğu, itirazın iptali davasına konu takip konusu borca mahsuben yatırılmamış olduğu, ayrı rücu davasına konu olabileceği anlaşıldığından takas mahsup talebinin kabul edilmediği gerekçesi ile 79.549,56 TL alacak yönünden davanın kısmen kabulüne, alacak likit olduğundan icra inkar tazminatı talebinin kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -84,6 +96,8 @@ Mahkemece,"davalı, takas mahsup talebinde bulunmuş ise de; davalının SGK pri
 
 ## Ankara BAM 23. HD 2023/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910225100)
+
 Davalı vekili cevap dilekçesinde özetle; davanın husumet nedeni ile davanın reddi gerektiğini, dava dışı işçi ile müvekkili arasında imzalanmış bir hizmet sözleşmesinin bulunmadığını, müvekkilinin işçi statüsünde personel çalıştırmamakta olduğunu, konuya ilişkin yasal düzenlemeler uyarınca müvekkili idarenin işveren statüsünde bulunmayıp asıl işveren olarak kabul edilemeyeceğini, ayrıca müvekkili idarenin asıl işinin havaalanı işletmeciliği olup temizlik işlerinin asli işi mahiyetinde olmadığını, müvekkili idarenin ihale makamı olduğunu, bu nedenle işçilerin hak ve alacaklarından müvekkili idarenin sorumlu tutulmasının mümkün olmadığını, davacı yüklenici firma ile akdedilen sözleşme eki ihale dökümanında işçilerin İş Kanunu ve diğer mevzuat ile belirlenen tüm hak ve alacaklarından yüklenicinin sorumlu olacağı yönünde düzenleme bulunduğunu, davacı şirketin muhatabının işçiyi çalıştıran diğer şirketler olduğunu belirterek, haksız davanın reddini istemiştir.
 
 …
@@ -91,6 +105,8 @@ Davalı vekili cevap dilekçesinde özetle; davanın husumet nedeni ile davanın
 Ankara 2. İş Mahkemesi'nin 05/11/2014 Tarih, 2012/1112 Esas, 2014/1209 Karar sayılı dava dosyasının yapılan incelemesine göre, asıl davanın davacı ... tarafından davalılar ..., .... Şti. İle .... Şti. aleyhine iş akdinin emeklilik nedeniyle sona ermesi nedeniyle kıdem tazminatı alacağının tahsili için başlatılan icra takibine karşı itirazın iptali istemli olarak açıldığı, birleşen davanın yıllık izin ücretinin tahsili istemli olduğu, yapılan yargılama sonucunda asıl davanın kısmen kabulüne, birleşen davanın kabulüne karar verildiği, kararın temyiz edilmesi üzerine Yargıtay 22. Hukuk Dairesi'nin 14/03/2016 Tarih, 2015/2326 Esas, 2016/7790 Sayılı ilamı ile hükmün onanmasına karar verildiği görülmüştür.
 
 ## Kayseri BAM 6. HD 2023/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898897800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında;
 "...Toplanan deliller, alınan bilirkişi raporu, mahkememizce toplanmış usulüne uygun deliller olarak değerlendirilmiş buna göre, taraflar arasındaki teknik şartnamede "kıdem tazminatı hariç olmak üzere" hizmet personelinin maaşları, yol, yemek, ödül, ceza, maaş artışı ve buna benzer tüm sosyal hakları ile iş hukuku mevzuatında belirtilen her türlü sorumluluk, vergi, harcama işlemlerinin yüklenici sıfatı taşıyan davalılar tarafından sözleşme kapsamında yapılacağı hükmünü içerdiği; dolayısıyla kıdem tazminatına ilişkin sorumluluğun, davalı yüklenicilere bırakılmadığı, diğer bir deyimle kıdem tazminatına ilişkin hususların hizmet alımı yapan davacıya ait olduğu ve fakat dava konusu rücuen tazminat isteminin dava dışı özel güvenlik görevlisi olarak çalışan kişiye ödenen kıdem tazminatı alacağı olduğu, teknik şartnamenin taraflar arasındaki hizmet alımı sözleşmesinin ayrılmaz bir parçası olduğu gözetildiğinde, davacının dava konusu ettiği kıdem tazminatı alacağının davalı yüklenicilerden rücuen tahsili isteminde bulunmasının uygun düşmediği anlaşılmakla davanın reddine karar verilmiş ve aşağıdaki gibi hüküm tesis edilmiştir.
@@ -105,6 +121,8 @@ Yükleniciler aleyhine açılan rücu davalarında ayrı sözleşmelerle hizmet 
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/01/2023 tarih ve 2021/785 E - 2023/15 K sayılı kararın KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872223700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, tüm dosya kapsamına göre, görevli mahkemenin iş mahkemeleri olduğu belirtilerek; davanın usulden reddine, dava dosyasının görevli izmir iş mahkemesine gönderilmesine, karar verilmiştir.
 
@@ -126,6 +144,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Ankara BAM 23. HD 2023/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871156200)
+
 Davacı vekili; müvekkil firma ile davalı ... arasında 10/12/2013 tarihli, 2013/146520 ihale kayıt numaralı, ... 136 kişi ile hizmet alım sözleşmesi imzalandığını, müvekkili firmanın 2015 yılı Haziran ve Ekim aylarına ait hak edişlerinden toplam 35.903,99 TL eksik ödeme yapıldığını, eksik ödemelerin talep edildiğini ancak sonuç alınamadığını, Ankara 11. İcra Müdürlüğünün 2015/26822 E. sayılı dosyası ile alacağın tahsili için icra takibi başlatıldığını, davalı tarafın itirazı üzerine takibin durdurulduğunu ileri sürerek, davanın kabulü ile itirazın iptaline, takibin devamına, davalı tarafın %20 icra inkar tazminatı ödemesine hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; müvekkili idare ile davacı arasında muhtelif hizmet alımı işi için 17/01/2014 tarihinde sözleşme imzalandığını, sözleşme devam ederken davacı tarafın işçilerinden dava dışı ... ve ...’ın kıdem tazminatlarının hesaplanarak ödenmesini talep ettiklerini, ...’e 16.191,19-TL ve ...’a 17.687,39-TL kıdem tazminatı ödemesi yapıldığını, toplam 33.801,23-TL'nin davacı taraftan rücu edildiğini, işlemin hukuka ve taraflar arasındaki sözleşmeye uygun olduğunu, davacı tarafın tacir olduğunu, işçilere ödenecek tazminat miktarlarının tamamından sorumlu tutulmasına ilişkin hizmet alım sözleşmesi ile ekleri idari ve teknik şartnamedeki hükümleri bilerek ihaleye girdiğini ve en uygun teklifi vererek sözleşme imzaladığını savunarak, davanın reddini istemiştir.
@@ -146,6 +166,8 @@ Esas sayılı dosyasına 23/02/2017 tarihinde verdiği dilekçe ile diğer borç
 
 ## Adana BAM 9. HD 2022/1706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854230300)
+
 İlk Derece Mahkemesi kararında özetle; ana dosya açısından her ne kadar davacı, davalı ... ile arasında imzalanan sözleşme gereğince davalılardan cezai şart talep etmiş, birleşen dosyada ise alacak talep edilmiş ise de, davacının davalılardan veyahut davalının davacıdan ne kadar alacak talep edebileceğinin tespit edilebilinmesi için davalıların davacı firma ile çalıştıkları dönemde, davacı şirketin cirosunun ve kârının ne olduğu, davacı şirketin ne tutarda bir işlem hacmi olduğu, davacının hangi firmalar ile çalıştığı ve bu firmalardan ne kadar kazanç elde ettiği, davalı şirketin kurulduğu tarihten sonra davacı şirketin hangi müşterilerinin davalı firma ile çalıştığı, davacı firmanın ne tutarda kazanç kaybına uğradığı, davalı şirketin davacı şirketin hangi müşterileri ile çalıştığı ve bu müşterilerden ne kadar kazanç sağladığı vb hususlarının incelenmesine olanak verecek çekilde usulüne uygun ve açıklayıcı bilgileri ihtiva eden hem davalı ve hem de davacı defterlerinin ikisine birden ihtiyaç duyulduğu, ibraz edilen kayıtların ise usulüne uygun yeterli açıklama ihtiva eden defterler olmadığı gerekçesi ile ispatlanamayan ana ve birleşen davanın reddine karar verilmiştir.
 
 …
@@ -154,6 +176,8 @@ Asıl dava, sözleşmede kararlaştırılan cezai şartın tahsili için başlat
 
 ## İstanbul BAM 17. HD 2022/1462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837962000)
+
 İLK DERECE MAHKEME KARARI:İlk derece mahkemesince; davacının, kayıt kabule dönen Antalya 4. İş Mahkemesinin 2017/282 Esas sayılı itirazın iptali davasında lehine 17.285,59 TL işçilik alacağına karar verildikten sonra iflas masasına 17.016,14 TL alacak yönünden kayıt talebinde bulunduğu, kayıt kabule dönen Antalya 4. İş Mahkemesinin 2017/282 Esas sayılı dava dosyasında kıdem ve ihbar tazminatına ilişkin verilen kararın kesinleştiği, buna göre ortada tarafları ve konusu aynı olan kesin hüküm mevcut olduğu gibi, kayıt kabule dönen itirazın iptali davasında davacının işbu davaya konu işçilik alacakları karara bağlandığından davacının dava açmakta hukuki yararı olmadığından bahisle kesin hüküm ve hukuki yarar dava şartı yokluğundan davanın usulden reddine dair karar verilmiştir.
 
 …
@@ -161,6 +185,8 @@ Asıl dava, sözleşmede kararlaştırılan cezai şartın tahsili için başlat
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin yapmış olduğu istinaf başvurusunun yukarıda belirtilen nedenler ile KABULÜ ile, İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2018/1462 Esas, 2022/347 Karar ve 21/04/2022 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/1396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846910300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " Taraflar arasındaki sözleşmede bu husus belirlenmiş olup, yüklenicinin alt işveren olarak hizmet sözleşmesinin sona ermesiyle birlikte asıl işverenlikte geçen süreye tekabül eden işçilik alacaklarının rücuen tahsilini davacının talep etme hakkı varsa da henüz kıdem tazminatı alacağı oluşmadan davacının herhangi bir ödeme de bulunmadığı anlaşıldığından sözleşmeye dayalı olarak işçilik alacaklarının talep etme hakkı bulunmadığı " gerekçesiyle davanın reddine karar verilmiştir
 

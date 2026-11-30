@@ -97,7 +97,7 @@ Dava, ortaklığın giderilmesi istemine ilişkindir.
 
 4721 Sayılı TMK.'nın 640/2. maddesinde “Mirasçılar terekeye elbirliğiyle sahip olurlar ve sözleşme veya kanundan doğan temsil ya da yönetim yetkisi saklı kalmak üzere, terekeye ait bütün haklar üzerinde birlikte tasarruf ederler” hükmü yer almaktadır.
 
-Somut olayda uyuşmazlık, ortak muris Yorgi Simota'nın 10.10.1958 tarihinde vefat etmesi nedeniyle, adına kayıtlı ... adresinde bulunan, 145 ada 6 parsel sayılı taşınmazın ½ hissesinin, mirasçılar arasında aynen taksimi mümkün olmadığından, ortaklığın satış suretiyle giderilmesi talebinden ibarettir. Dava tarihi dikkate alındığında, 1086 Sayılı HUMK.'nun 8/II-2. maddesine göre ortaklığın giderilmesi davasında görevli mahkeme değerine bakılmaksızın Sulh Hukuk Mahkemesidir. Bu durumda ahkâm-ı şahsiye hükümleri ile ilgisi bulunmayan uyuşmazlığın, genel görevli Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Somut olayda uyuşmazlık, ortak muris ...'nın 10.10.1958 tarihinde vefat etmesi nedeniyle, adına kayıtlı ... adresinde bulunan, 145 ada 6 parsel sayılı taşınmazın ½ hissesinin, mirasçılar arasında aynen taksimi mümkün olmadığından, ortaklığın satış suretiyle giderilmesi talebinden ibarettir. Dava tarihi dikkate alındığında, 1086 Sayılı HUMK.'nun 8/II-2. maddesine göre ortaklığın giderilmesi davasında görevli mahkeme değerine bakılmaksızın Sulh Hukuk Mahkemesidir. Bu durumda ahkâm-ı şahsiye hükümleri ile ilgisi bulunmayan uyuşmazlığın, genel görevli Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2011/11599 K.
 

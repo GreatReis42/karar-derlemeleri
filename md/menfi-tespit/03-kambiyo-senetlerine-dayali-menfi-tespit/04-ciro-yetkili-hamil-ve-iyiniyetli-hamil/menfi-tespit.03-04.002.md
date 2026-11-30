@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488692600)
+
 Birleşen davada kurulan hükümle ilgili davacısı yüklenicinin temyiz itirazlarına gelince; yüklenici tarafından dosyaya sunulan banka dekontlarına göre yüklenicinin dava dışı ... Isı ve Tesisat San. Tic. Ltd. Şti.'ne toplam 7.000,00 TL ödemede bulunduğu anlaşılmakla birlikte menfi tespit davasına konu olan takip dayanağı 15.07.2010 vadeli 15.000,00 TL bedelli bononun lehtarı davalı taşeron, borçlusu birleşen dava davacısı yüklenici olup dava dışı ... Isı ve Tesisat San. Tic. Ltd. Şti'ye yapılan ödemeler vade tarihinden sonra olduğu ve bono arkasında en son dava dışı ... Isı ... Ltd. Şti.'nin cirosu olup ciro tarihleri bulunmadığı ve en son hamilin cirosu ile bono takip alacaklısı taşeron eline geçmiş olup yetkili hamil olduğu, ...'ya gönderilen havale tarihleri itibariyle ... Isı ve Tesisat San. Tic. Ltd. Şti. yetkili hamil olduğu belirlenemediğinden söz konusu ödemelerin yetkili hamile yapılan ödeme kabul edilip talep alacağından düşülmesi mümkün değil ise de; birleşen dosya davacısı asıl davada takibe konu edilen sözleşme kapsamında hakedilen imalât bedeli dışında o dosya davacısının kabul ettiği dışında 02.12.2010 tarihli makbuzla da 5.000,00 TL ödeme yaptığını savunmuştur.
 Asıl dosya davacısı-birleşen dosya davalısı taşeron vekili de 16.01.2014 havale tarihli dilekçesinde, 02.12.2010 tarihinde 5.000,00 TL'lik ödemenin yüklenici tarafından müvekkilline yapıldığını kabul etmiştir. Bu ödemeyle ilgili 02.12.2016 tarih 12 nolu makbuzda, 5.000,00 TL ödemenin 15.000,00 TL'lik senede istinaden yapıldığı şerhi de bulunmaktadır. Taşeron vekili bu şerhin sonradan ilave edildiğini ileri sürmüş ise de altındaki imza ve ödenen miktara bir itirazı olmayıp kabul ettiği ve söz konusu bu makbuzdaki ödeme asıl davadaki taşeron alacağından düşülmediği ve taşeron not olarak yazılan şerhin anlaşmaya aykırı olarak konulduğunu yasal delillerle kanıtlayamadığından 02.12.2010 tarihli makbuzdaki 5.000,00 TL ödemenin, menfi tespit davasına konu olan bonoya mahsuben yapıldığının kabulü gerekir.
 
@@ -30,6 +32,8 @@ Asıl dosya davacısı-birleşen dosya davalısı taşeron vekili de 16.01.2014 
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle tarafların diğer temyiz itirazlarının reddine, diğer bentler uyarınca kabulüyle hükmün 2. bende göre davacı-birleşen dosya davalısı taşeron, 3. bent gereğince davalı-birleşen dosya davalısı yüklenici yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487436000)
 
 Davacı vekili, ... İcra Müdürlüğü’nün 2016/5800 esas sayılı takip dosyasında davacı hakkında takibe konulan iki adet çekteki ciro imzalarının davacı şirket yetkilisine ait olmadığını iddia ederek takipten dolayı borçlu olunmadığının tespitine ve kötü niyetli takip tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -43,6 +47,8 @@ Dosyadaki yazılara, kararın maddi hukuka ve muhakeme hukukuna uygun olmasına 
 
 ## Yargıtay 19. HD 2018/6405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468428100)
+
 Mahkemece, davacı ile davalı ... şirketi arasında imzalanan kablo satış sözleşmesinde asıl ve birleşen davaya konu çeklerin teminat olarak verildiğine ilişkin bir hüküm bulunmadığı, bununla birlikte davalı ... şirketinin yargılamada dava konusu çeklerin bedelsiz olduğunu kabul ettiği, ancak davacının, bedelsiz olduğu davalı ... şirketi tarafından kabul edilen çeklerin diğer davalı ... şirketi tarafından bedelsiz olduğu bilinerek devralındığını ispat edemediği gerekçesiyle asıl ve birleşen davaların davalı ... şirketi yönünden kabulüne, diğer davalı ... şirketi yönünden reddine ve asıl ve birleşen davada davalı ... şirketi lehine % 20 oranında inkar tazminatına karar verilmiş, hüküm asıl ve birleşen davacı vekilince temyiz edilmiştir.
 
 …
@@ -54,6 +60,8 @@ SONUÇ: Yukarıda (1) nolu bend uyarınca asıl ve birleşen davacı vekilinin s
 
 ## Yargıtay 19. HD 2018/2506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424939700)
+
 Davalı vekili, davalının ikinci el iskele alarak davacılara 30.000 TL karşılığında sattığını, 18.000 TL'nin davacılar tarafından ödendiğini, kalan 12.000 TL için davalıya konu senedin verildiğini belirterek davanın reddini talep etmiştir.
 
 Mahkemece, yapılan yargılama ve toplanan delillere göre; dava ve takibe konu edilen bononun, kambiyo senedi vasfında olduğu, ticari ilişkinin varlığının her iki tarafın da kabulünde olduğu ancak davacının dava ve takibe konu edilen bononun bedelinin ödendiği iddiasını senede karşı senet mukabilinde yazılı delil ve belgelerle ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -64,6 +72,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/3181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212350200)
+
 Davacı vekili, müvekkili hakkında icra takibine konu edilen çekte bulunan ciranta imzasının müvekkiline ait olmadığını, müvekkilinin davalılar ile herhangi bir borç-alacak ilişkisi bulunmadığını ileri sürerek müvekkilinin davalılara borçlu olmadığının tespiti ile %20 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, davanın reddini istemiştir.
@@ -72,11 +82,13 @@ Mahkemece, yapılan yargılama ve toplanan delillere göre, davaya konu çekte b
 
 …
 
-Çekte lehtar konumunda olan davacı ciro imzasının kendisine ait olmadığını idda ederek menfi tespit isteminde bulunmuştur. Mahkeme davanın kabulüne karar vermişse de davacıdan sonraki ciranta olan...in davacıya karşı icra takibi başlatmadığı, sonraki ciranta ... icra takibi başlatmışsa da ciro zincirinde davacı ile aralarında Ramazan Türker'in bulunması ve ciro imzasının davacıya ait olup olmadığını bilebilecek konumda bulunmadığından davalılar aleyhine İİK. 72/4 maddesi uyarınca tazminata karar verilmesi doğru olmamış, mahkeme kararının bozulması gerekmiştir.
+Çekte lehtar konumunda olan davacı ciro imzasının kendisine ait olmadığını idda ederek menfi tespit isteminde bulunmuştur. Mahkeme davanın kabulüne karar vermişse de davacıdan sonraki ciranta olan...in davacıya karşı icra takibi başlatmadığı, sonraki ciranta ... icra takibi başlatmışsa da ciro zincirinde davacı ile aralarında ...'in bulunması ve ciro imzasının davacıya ait olup olmadığını bilebilecek konumda bulunmadığından davalılar aleyhine İİK. 72/4 maddesi uyarınca tazminata karar verilmesi doğru olmamış, mahkeme kararının bozulması gerekmiştir.
 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/9229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113928900)
 
 Menfi tesbite konu icra takibine dayanak yapılan 25.8.2008 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi konusunda bir uyuşmazlık bulunmamaktadır. Sözleşmenin 7 maddesin de "kiracı, kira borcu ortak gider borcu yönetim borçları veya kiralanan yere ait zarar ziyan elektrik, su vb. teminat teşkil etmek üzere 100.000 $ tutarında teminat senedini süresiz kaydı ile hazırlatıp kiralayana verecektir” hükmü vardır. Davacı kiracı bu hükme göre keşidecisi Y. K. A.Ş. ve alacaklısı kiraya veren U. İ. T. S. L. Şti olan 12.6.1998 keşide 30.10.2005 vadeli 100.000 $ bedeli senedi düzenleyerek kiraya verene teslim etmiştir.Kiraya veren davalı bu senedin teminat senedi olarak bildiği halde diğer davalı T.. A..den aldığı kredi borcuna karşılık davalılar arasında yapılan protokol gereği T.. A..ye ciro etmiştir. Ciro alan davalı şirket bononun tahsili için İstanbul 12. İcra müdürlüğünün 2008/18979 esas sayılı takip dosyasında 20.8.2008 tarihinde takibe koymuştur.Davalı kiraya veren U. İ L..
 Ş. takibe konulan senedi kira sözleşmesinin teminatı olarak verildiğini bilerek diger davalıya ciro etmek süretiyle takibe koymasını sağladığı, bu nedenle davalı kiraya veren şirketin kötü niyetli olduğunun kabul edilmesi gerekir. İİK 72/4 maddesine göre borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın %40 ından aşağı olamaz.Hükmüne yer verilmiştir.Bu durumda kiraya veren hakkında davanın kabulü ile icra dosyasında borçlu olmadığının kabulüne karar verildiğine göre kötü niyetli olan davalı şirket aleyhine ve davacı lehine hüküm altına alınan miktar üzerinden %40 kötü niyet tazminatına karar verilmesi gerektiği bu defaki incelemeden anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulüne karar verilmesi gerekmiştir.
@@ -84,6 +96,8 @@ Menfi tesbite konu icra takibine dayanak yapılan 25.8.2008 başlangıç tarihli
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.01.2015 gün ve 2014/6681-2015/532 sayılı onama ilamının kaldırılarak mahalli mahkeme kararının davalı T.. A.. hakkında verilen davanın reddine ilişkin hüküm kısmının ONANMASINA …
 
 ## Yargıtay 19. HD 2015/3243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194821200)
 
 Davacı kooperatif temsilcileri, kooperatifin eski yönetim kurulu tarafından usulsüz çek keşide edilerek kooperatif zarara uğratıldığı için savcılığa şikayette bulunulduğunu, davalı ... lehine keşide edilen 10.09.2011 tarihli 24.000.00 TL.bedelli çekten temsilcisi bulundukları kooperatifin borçlu olmadığını, usulden red kararı verilen davada davalı ...’nın davayı kabul ettiğini ve çeki diğer davalı ...’a cirolamadığını belirttiğini, kooperatifin eski yönetim kurulu başkanı tarafından menfaat temini amacıyla söz konusu çekin keşide edildiğini ileri sürerek çek nedeniyle davacı kooperatifin borçlu olmadığının tespitini, çekin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -109,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekili ile davalı ...’n�
 
 ## Yargıtay 19. HD 2015/2870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190332600)
+
 Davalı vekili, taraflar arasında akdedilen genel kredi sözleşmesi uyarınca davacıya kredi kullandırıldığını, söz konusu kredi borcunun ödenmesi amacıyla da davacıdan dava konusu senedin alındığını, söz konusu kredi borcuyla ilgili olarak davacının daha önce menfi tespit davası açtığını ve davanın halen derdest olduğunu, bu nedenle öncelikle derdestlik itirazında bulunduklarını, davacının banka alacağının tahsilini geciktirmek amacıyla bu davayı açtığını savunarak, davanın reddini istemiştir.
 
 Mahkemece toplanan delillere göre; davalı tarafın sözünü ettiği diğer davanın konusunun davacının imzasını taşımadığı, rızası ve bilgisi hilafında açıldığı ve kullandırıldığı iddia edilen kredilerden dolayı borçlu olunmadığının tespiti istemine ilişkin olduğu, her iki davanın tarafları aynı olsa da dava konularının farklı olması nedeniyle davalının yerinde olmayan derdestlik itirazının reddine karar vermek gerektiği, dava konusu senedin arka yüzünde birinci ciranta davacı adına atılı bulunan imzanın mevcut mukayese imzalarına kıyasen davacı eli ürünü olmadığının tespit edildiği, bunun yanında davalının icra takibini haksız ve kötü niyetli olarak yapmış olduğu hususunun ispatlanamadığı gerekçesiyle davanın kabulüne, davacının icra takibi ve takibe konu senet nedeniyle davalıya borçlu olmadığının tespitine, davacının kötüniyet tazminatı talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -120,6 +136,8 @@ Dava İİK'nın 72. maddesi uyarınca açılmış menfi tespit davası olup, dav
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün davacı lehine BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/8077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107175800)
 
 Davalı C.. G..' a, usule uygun davetiye tebliğine rağmen davaya cevap vermediği ve duruşmalara da katılmadığı anlaşılmıştır.
 
@@ -134,6 +152,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı/birleşen davalar dava
 
 ## Yargıtay 19. HD 2014/5344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107165000)
+
 Davacı vekili, müvekkilinin dava dışı M.. D..'ın çalışanı olup, bankacılık işlemlerinin tamamını anılan dava dışı şahıs adına müvekkilinin yerine getirdiğini, icra takibine konu 15.04.2011 keşide tarihli 21.520,00 TL miktarlı çekin müvekkili tarafından bankaya ibraz edildiğini, bankaca çekin karşılığının bulunmadığından arkasının yazıldığını, müvekkilinin imzası alınmak suretiyle çekin teslim edildiğini, bu şekilde teslim alınan çekin müvekkilince dava dışı M.. D..'a verildiğini, daha sonradan bu çeke dayalı olarak davalı yanca müvekkili aleyhine icra takibine girişildiğini, müvekkili ile davalı arasında hukuki ilişkinin olmadığını ileri sürerek icra takibine konu çekten dolayı borçlu olmadığının tespitine ve %40 tazminata karar verilmesini talep ve dava etmiştir.
 
 …
@@ -145,6 +165,8 @@ Menfi tespit davasına ve takibe konu çekin keşidecisi dava dışı E.. Ç.. o
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/1698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107268400)
 
 Davalı H.. Y.. vekili, davanın reddini istemiştir.
 
@@ -160,6 +182,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 19. HD 2014/1250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107045600)
+
 Mahkemece, davacı ile davalı A.. İ.. arasında imzalanan 15.12.2011 tarihli sözleşme kapsamında dava konusu çeklerin teslim edilecek mal karşılığında davacı tarafından davalıya verildiği, davalının mal teslim etmemesi nedeniyle çeklerin karşılıksız kaldığı gerekçesiyle, davanın kabulüne , davaya konu çeklerden dolayı davacının davalı ile asli müdahil H..
 
 …
@@ -169,6 +193,8 @@ Mahkemece, davacı ile davalı A.. İ.. arasında imzalanan 15.12.2011 tarihli s
 SONUÇ: Yukarıda açkılanan nedenlerle asli müdahil H.. A.. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/23259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574351600)
 
 Davacı vekili, davalı yanın müvekkili aleyhine İstanbul 7.İcra Müdürlüğü'nün 2008/24851 sayılı dosyasından kambiyo senetlerine dayalı takip yaptığını, takibe konu 3 adet çekin keşidecisinin dava dışı ... Ayakkabı San. A.Ş. olduğunu, çeklerin arkasındaki ilk cironun davalıya ait olduğunu, müvekkilinin de takip alacaklısından sonra çeki ciro ettiğini, bundan sonra yine takip alacaklısının müvekkilinden sonra yine bir ciro ile çeki yazdırdığını ve bu şekli ile takip yaptığını, oysa iki ciranta arasına bulunan cironun o cirantaya karşı yazılmamış hükmünde olduğunu iddia ederek şimdilik 10.000 TL üzerinden davalıya borçlu olmadığının tespiti ile davalıdan %40 tazminat alınmasına karar verilmesini talep ve dava etmiştir.
 
@@ -185,6 +211,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme istem
 
 ## Yargıtay 19. HD 2013/11373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537449800)
+
 Mahkemece, toplanan delillere göre, dava konusu çekteki imzanın lehtar ...'e ait olmadığı, ciro silsilesinin bozulduğu, davacının çek bedelini ...'e ödediği, ...'ten sonra ciroları bulunan davalılara borçlu olmadığı gerekçesiyle davanın kabulüne, ödenen 13.120 TL'nin istirdatına karar verilmiş, hüküm davalı ... Faktoring vekili tarafından temyiz edilmiştir.
 
 Dava, keşideci tarafından çekteki lehtar cirosundaki imzanın sahte olduğu iddiası ile açılan menfi tespit davasıdır.
@@ -199,6 +227,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/6477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809686200)
+
 Davalı ...Ş vekili, müvekkiliyle diğer davalı ... Makine A.Ş arasında akdolunan faktoring sözleşmesi gereğince bu davalının davacı şirkette bulunan faturalara dayalı alacaklarını müvekkiline temlik ettiğini ve davaya konu çekin de bu kapsamda ciro edilerek müvekkiline teslim edildiğini müvekkilinin çekte iyiniyetli hamil olduğunu bildirerek davanın reddini savunmuştur.
 
 …
@@ -210,6 +240,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2013/3484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805922200)
+
 'a teslim edildiği, kredinin teminatı olarak ... Petrol Ürünleri Ltd.
 Şti. tarafından bankaya verilen bononun, borcun bitiminde senet lehdarı olan şirkete teslim edilmesi gerekirken, keşidecilerden birisi olan ...'a teslim edilmesinin hukuka uygun olmadığı, bankanın hata ile senedi keşidecilerden birisine teslim etmesinin, TTK'nın 598. maddesinde düzenlenen "poliçenin her hangi bir surette hamilin elinden çıkmış olması" hali olarak değerlendirilmesi gerektiği, bono arkasında sadece beyaz ciro bulunması nedeniyle senet metnine göre yetkili hamil olarak görünen davalının, ancak iyiniyetli olması halinde yetkili hamil olarak kabul edilebileceği, davalı-alacaklının bono keşidecilerinden ...'ın eşi olması ve kredinin ödenmesini müteakip teminat olarak verilen bononun banka tarafından hataen ...'a teslim edilmesi göz önüne alındığında, davalının bonoyu kötüniyetle iktisap ettiğinin sabit olduğu ve TTK'nın 598. maddesi gereğince davalı alacaklının dava ve takibe konu bononun yetkili hamili olmadığının anlaşıldığı gerekçesiyle davanın kabulü ile davacının davalıya borçlu olmadığının tespitine ve keşideci eşi ... tarafından ele geçirilen bono nedeniyle alacaklı olmadığını bildiği halde takip yapan davalı alacaklının kötüniyetli olması nedeniyle, %40
 tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -217,6 +249,8 @@ tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalı ...'ın keşidecilerden ...'ın eşi olduğu, senedin teminat amacıyla verildiğini bilebilecek konumda olduğunun anlaşılmasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2013/1773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254832200)
 
 Davacı vekili, müvekkili aleyhine davalı ... tarafından 15.03.2006 tanzim 30/09/2006 vade tarihli 13.000,00 TL bedelli ve aynı tanzim tarihli, 30.10.2006 vade tarihli 13.000,00 TL bedelli 2 adet bonodan dolayı icra takibine girişildiğini, her iki bononun lehdar kısımlarının " ..." olarak müvekkilinin elyazısı ile doldurularak davalı ...'a verildiğini, bonoların bedellerinin ödendiğini, ancak davalı lehtar ...'ın bonoları iade etmediğini, bu nedenle de lehtar ... tarafından imzalanan ibranamenin alındığını, davalı ...'ın diğer davalı ... 'nin ortağı ve yetkili temsilcisi olduğunu, bonoların ilk düzenlenmiş hali ile davalı ... 'ne verildiğini, ancak davalı ...'ın ibraları karşılıksız çıkarmak ve diğer davalı şirketin teminat açığını karşılamak amacıyla davalıların birlikte hareket ederek takibe konu olan bonoların lehtar kısmındaki " ...
 

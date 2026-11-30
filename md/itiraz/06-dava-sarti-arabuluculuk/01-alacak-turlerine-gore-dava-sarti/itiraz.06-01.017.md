@@ -39,6 +39,8 @@ Davacı vekilinin istinaf talebinin KABULÜ ile, Konya ... Asliye Ticaret Mahkem
 
 ## İstanbul BAM 43. HD 2023/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863740500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tüm dosya kapsamı değerlendirildiğinde; 6100 Sayılı Hukuk Muhakemeleri Kanununun 114 (2) ve 115. maddeleri gereğince, alacağa yönelik ticari dava niteliğindeki dava yönünden dava tarihine göre dava açılmadan önce zorunlu arabulucuya başvurulmadan işbu davanın açılmış olduğu ve zorunlu arabuluculuğa başvuruya ilişkin dava şartının tamamlanabilir dava şartı olmadığı anlaşıldığından, davanın dava şartı yokluğu sebebiyle usulden reddine," karar verilmiştir.
 
 …
@@ -51,6 +53,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 14. HD 2023/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044145500)
+
 Esas sayılı dosyasında ilamsız icra takibi başlatıldığı, 22.07.2020 tarihinde iş bu rücuen alacak davasının açılmış olduğu ve davadan önce 21.01.2020 tarihinde arabulucuğa başvurulduğu, sürecin 12.02.2020 tarihinde bitmiş olduğu anlaşılmıştır.Davacı vekili tarafından istinaf dilekçesinde, mahkemenin alacak davası açıldığını belirtmiş olmasına rağmen dava dilekçesinde takip dosyasına da dayanıldığını ve taraflarına davanın alacak ve/ veya İtirazın iptali davası olup olmadığı hususunda açıklama için süre verilmediğini iddia etmiştir. Dava dilekçesinin incelenmesinden, gerek dilekçenin konu kısmında alacağın tahsilinin talep edildiği, gerekse de sonuç ve istem kısmında, hasar bedelinin ödeme tarihinden itibaren avans faizi ile birlikte tahsilinin talep edildiği gibi, dilekçe içerisinde açıkça ve koyu puntolarla alacak davası açma zarureti hasıl olduğu ifadesine yer verildiği anlaşılmıştır. Dava dilekçesinde itirazın iptaline dair bir talebe yer verilmemiştir. Bu durumda davacı vekiline davanın ne olduğu konusunda açıklatma gereği duyulması düşünülemeyecektir. Çünkü talep açıktır. Dava, alacak davasıdır.
 İlamsız icra takibine itiraz halinde alacaklı İİK'nın 67. maddesi uyarınca itirazın iptali davası açabileceği gibi, bu yolu tercih etmeyip doğrudan alacak davası açmasına da engel bir düzenleme yoktur.Dava, alacak davası olup uyuşmazlık, dava tarihi itibariyle hak düşürücü sürenin geçip geçmediği, takip talebi ve arabulucuk başvurusun somut davada hak düşürücü süreye etkisinin ne olduğu ve sonuç itibariyle ilk derece mahkemesinin kararın usul ve yasaya uygun olup olmadığı hususlarına ilişkindir.Taşıyan aleyhine tazminat istemi TTK'nın 1188.maddesindeki hak düşürücü süreye tabidir. Anılan yasal düzenleme uyarınca;"(1) Eşyanın zıyaı veya hasarı ile geç tesliminden dolayı taşıyana karşı her türlü tazminat istem hakkı, bir yıl içinde yargı yoluna başvurulmadığı takdirde düşer. (2) Bu süre taşıyanın eşyayı veya bir kısmını teslim ettiği veya eşya hiç teslim edilmemişse, onun teslim edilmesinin gerektiği tarihten itibaren işlemeye başlar.(3) Sorumlu tutulan kişinin rücu davası, birinci fıkrada öngörülen hak düşürücü sürenin sona ermesinden sonra da açılabilir.
 
@@ -62,6 +66,8 @@ Ancak, rücu davası açma hakkı, bu hakka sahip olan kişinin, istenen tazmina
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2022/1700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840091800)
 
 …
 
@@ -77,6 +83,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... A.Ş.'nin istinaf başvuru
 
 ## İstanbul BAM 8. HD 2022/1578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828035300)
+
 İlk derece mahkemesince yapılan yargılama neticesinde; görülmekte olan davada arabuluculuk dava koşulunun sağlanmaması nedeniyle davanın usulden reddine karar verilmiş, verilen karara karşı davacı vekili tarafından; görülmekte olan davda görevli mahkemenin Asliye Hukuk Mahkemesi olması nedeniyle ilk derece mahkemesince görevsizlik kararı verilmesi gerekirken, arabuluculuk dava şartının gerçekleşmediğinden bahisle davanın usulden reddine karar verilmesinin usul ve yasaya aykırı olduğu belirtilerek, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur.İstinaf edenin sıfatı istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde;Görülmekte olan dava; trafik kazasında hasarlanan aracın kullanılamamasından kaynaklanan zararların tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.Kamu düzenine ilişkin olması nedeniyle, eldeki dava yönünden kararı veren ilk derece mahkemesinin davaya bakma hususunda görevli olup olmadığı hususu öncelikle irdelenmelidir.Dava tarihi itibariyle yürürlükte bulunan 6100 sayılı Türk Ticaret Kanunu'nun 5/1.maddesinde "Aksine hüküm bulunmadıkça, dava
 olunan şeyin değerine veya tutarına bakılmaksızın Asliye Ticaret Mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir" denilerek Asliye Ticaret Mahkemelerinin görev alanı sınırlandırılmıştır.Ticari davalar ise TTK'nın 4/1.maddesinde nispi ticari davalar ve mutlak ticari davalar olarak sayılmıştır.Bir davanın nispi ticari dava sayılması için TTK'nın 4/1.maddesinde belirtildiği gibi her iki tarafın tacir olması ve işin de her iki tarafın ticari işletmesi ile ilgili bulunması gerekir. Mutlak ticari davalar ise TTK'nın 4/1-a maddesinde her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ile yine TTK'nın 4/1.maddesi f fıkrasına kadar sayılan yasalarda belirtilen davalar olarak sayılmıştır.Somut olayda, davacı tarafa ait ... plaka sayılı araç ticari araçtır.
 
@@ -85,6 +93,8 @@ olunan şeyin değerine veya tutarına bakılmaksızın Asliye Ticaret Mahkemesi
 K A R A R/ Gerekçe uyarınca, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-a/3-4-6.madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 17. HD 2022/1441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837963100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; kesinleşen İstanbul 8.
 
@@ -99,6 +109,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 3. HD 2022/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755508600)
+
 Dava, İİK 67 md ne dayalı itirazın iptali talebine ilişkin olup takip ve dava konusu alacak sebepsiz zenginleşme hükümlerine dayalıdır.
 
 …
@@ -110,6 +122,8 @@ Borçlunun icra inkar tazminatı ile mahkumiyeti açısından itirazın kötü n
 TTK 5/A md gereğince ,dava konusu uyuşmazlıkta davadan önce arabuluculuğa baş vuru dava şartı olarak düzenlenmiş olup davacının arabuluculuk aşamasında kendisini vekil ile temsil ettirdiği ve arabuluculuk faaliyetinin anlaşmazlık ile sonuçlandığı anlaşılmakla davacı lehine 1.350,00 TL arabuluculuk vekalet ücreti takdiri gerekirken hükümde bu hususa yer verilmemiştir.
 
 ## İstanbul BAM 43. HD 2022/961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812548200)
 
 Öte yandan, CMR’nin 32/3. maddesi gereğince, zamanaşımının kesilmesi ve durması hususları ile ilgili olarak davanın açıldığı mahkemenin hukuku uygulanacak olup, bu durumda 6098 sayılı TBK’nun 153, 154 ve 157. maddeleri hükümlerinin de bu çerçevede gözetilmesi gerekecektir. Dosya kapsamı uyarınca emtia ihraç edilebilme özelliğini kaybetmiş ve nakliyecinin deposuna boşaltılmıştır. Yükün teslimine ilişkin bir zaman limiti belirlendiği iddia ve ispat edilmediğine göre zamanaşımı süresi yükün taşıyıcı tarafından teslim alındığı 16/10/2018 tarihinden sonraki 60 ıncı günde işlemeye başlayacaktır. Bu durumda, davacı tarafından 03.10.2019 tarihinde girişilen icra takibinin 1 yıllık zamanaşımı süresi içerisinde ikame edildiği ve zamanaşımının bu tarihte kesildiği anlaşılmakdır. TBK’nun 154/2. maddesi uyarınca icra takibiyle kesilen 1 yıllık zamanaşımı süresinin yeniden ne zaman başlayacağı hususu üzerinde durulmalıdır. BK’nun 157/2. maddesi, zamanaşımının icra takibiyle kesilmesi halinde takibe ilişkin her işlemden sonra yeni bir sürenin başlayacağı hükmünü haizdir. Başlayacak yeni sürenin, asıl zamanaşımı süresi kadar, bir diğer söyleyişle 1 yıldan ibaret olduğu izahtan varestedir.
 Dosyada mevcut icra takip dosyasının incelenmesinde, borçlunun takibe itirazından sonra İcra Memuru tarafından alınan 03/12/2021 tarihli karar ile takibin durdurulmasına karar verildiği anlaşılmıştır. Gerek borçlunun 20/11/2019 tarihinde borcun tamamına itirazı gerekse de icra memurunun takibi durdurma kararından sonra 1 yıllık süre içerisinde alacaklı tarafından zamanaşımını kesen bir takip işlemi yapılmamışdır. Bu anlamda zamanaşımını kesen işlemler doktrinde "uyuşmazlığı bir adım ileriye götüren işlemler" olarak tanımlanmıştır. O nedenlerle zamanaşımını kesen son takip işlemi 20/11/2019 tarihli borçluların itirazı olup, alacaklının takibin yürümesi için harekete geçmesi gerekmektedir. Bu nedenle zamanaşımını kesen borçlu itirazı olan 20/11/2019 tarihinden itirazın iptali davasının açıldığı 15/12/2020 tarihine kadar 1 yılı aşkın süre dolmuştur.
@@ -124,6 +138,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2022/921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808727600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda," Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 17/2 maddesinin "Arabuluculuk faaliyeti sonunda tarafların anlaştıkları, anlaşamadıkları veya arabuluculuk faaliyetinin nasıl sonuçlandığı bir tutanak ile belgelendirilir. Arabulucu tarafından düzenlenecek bu belge, arabulucu, taraflar, kanuni temsilcileri veya avukatlarınca imzalanır.", Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin 10.maddesinin "Arabulucu, tarafların her biri ile ayrı ayrı veya birlikte görüşebilir.
 
 …
@@ -137,6 +153,8 @@ Her ne kadar davalı vekili hat kesilmesi nedeniyle toplantı müzakerelerinin y
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-4 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2022/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739305800)
 
 Maddesi gereğince alacaklının ikametgahı mahkemesinin yetkisinin kabul edilemeyeceği, bu nedenle İstanbul Anadolu İcra Müdürlüğünün takipte yetkili olmadığı, davalı tarafından usulüne uygun şekilde icra dairesinin yetkisine itiraz edildiği, yetki itirazının yerinde olduğu, bu halde yetkili icra dairesinde usulüne uygun takip yapılmaması karşısında geçerli bir ilamsız icra takibi bulunmadığı gerekçesiyle davanın dava şartı yokluğundan usulden reddine karar verilmiştir. Davacı vekili istinaf dilekçesinde, davanın faturaya dayalı alacak davası olduğunu, davalının bu borcu kabul ettiğini, TBK'nın 89/1.maddesi gereğince para borçlarının alacaklının ödeme zamanındaki yerleşim yerinde ifa edileceğini, müvekkilinin ikametgahının Tuzla İstanbul olduğunu, aksinin kabulünün mülkiyet ve adil yargılanma hakkına, Anayasaya ve AİHS'ne aykırı olduğunu, HMK'nın 10/1.maddesi gereğince sözleşmeden doğan davaların sözleşmenin ifa edileceği yer mahkemesinde açılabilir kuralı gereği davayı İstanbul Anadolu Ticaret Mahkemelerinde açma yetkilerinin bulunduğunu, meselenin temelinin eser, kira, satış olmasının farketmeyeceğini, bu hususun arabuluculuk aşamasında da mesele yapıldığını ve İstanbul 2.
 Sulh Hukuk Mahkemesinin 2019/1116 esas, 2019/1295 karar sayılı ilamı ile alacağın dayanağının alacaktan kaynaklandığı, arabuluculuk işlemlerinin İstanbul Anadolu yargı çevresinde yapılmasının doğru olduğunun kabul edildiğini belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir. Somut olayda, taraflar arasında eser sözleşmesinden kaynaklanan itirazın iptali davası bulunmakta olup, eser sözleşmesinden kaynaklanan uyuşmazlıklarda, alacaklı icra takibini davalı borçlunun yasal yerleşim yerinde (HMK 6.m.) ya da akdin ifa edildiği yer (HMK.10.m.) veya yetki sözleşmesi yapılmışsa o yer (HMK.17.m.) icra müdürlüklerinde yapabilir. Dosya kapsamından davalının ikametgahının Seyhan/Adana ve sözleşmenin ifa yerinin Yumurtalık/Adana olduğunun anlaşılmakta olup, ayrıca uyuşmazlık eser sözleşmesinden kaynaklanmaktadır.

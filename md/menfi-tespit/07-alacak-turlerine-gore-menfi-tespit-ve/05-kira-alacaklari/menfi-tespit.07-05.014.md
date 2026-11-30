@@ -50,6 +50,8 @@ Takip borçlusu olan davalı ... Holding A.Ş'nin temlik sözleşmesi ile kira a
 
 ## Ankara BAM 23. HD 2023/271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869495000)
+
 Davacı vekili, davacının kooperatif ortağı olduğunu, 21/01/2001 tarihli genel kurula müvekkilinin katıldığını ancak daha sonraki hiçbir genel kurula çağırılmadığını, müvekkilinden sadece 2003 yılında alt yapı gideri olarak 1.500,00TL talep edildiğini ve bu paranın ödendiğini,2005 yılında fiilen oturulabilir şekilde teslimi yapılması gereken dairenin halen teslim edilmediğini ileri sürerek, dairenin fiilen teslimini, fazlaya ilişkin hakları saklı kalmak kaydıyla kira bedeli olarak 1.000,00TL'nin tahsilini, dairenin oturabilir hale gelmesi için gerekli olan bedelin tespitini,dairenin müvekkili tarafından davalı kooperatif adına yaptırılması halinde bedelinin davalı kooperatiften tahsilini talep ve dava etmiştir.
 
 Davalı vekili, taleplerin zamanaşımına uğradığını, aynı davanın daha önce de açıldığını, derdestlik nedeniyle davanın usulden reddi gerektiğini, davacının ortaklık belgesi uyarınca kooperatife aidat ödeme yükümlülüğünü kabul ettiğini, aidat borcunu ödemediğini, ortaklığını sattığını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -59,6 +61,8 @@ Davalı vekili, taleplerin zamanaşımına uğradığını, aynı davanın daha 
 Mahallinde icra edilen keşif ve HMK nın 266.maddesi gereğince alınan bilirkişi raporunda, ferdileşmenin yapıldığı 19/08/2005 tarihinden itibaren davacının dava konusu bağımsız bölümü teslim alamamış olmasından dolayı yoksun kaldığı kira bedelinin davacıya ödenmesi gerektiği, bağımsız bölümün eksik kalan işlerinin dosya kapsamında projenin yer almamasından dolayı hesaplama yapılamadığını, dava konusu bağımsız bölümün davalı adına davacı tarafından yaptırılması ve tazminat kararının mahkemenin takdirinde olduğu belirtilmiştir.
 
 ## İzmir BAM 6. HD 2022/3850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822469400)
 
 Davacı, kiracı sıfatı ile 1.1.2008 tarihinde ... Organize Sanayi Bölgesi'nde ... numaralı parselde kiralayan sıfatında bulunan ...
 
@@ -71,6 +75,8 @@ Somut olayda; Dava menfi tespit istemine ilişkindir. Taraflar arasında, 1.1.20
 Davalının istinaf kanun yolu başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 6. HD 2022/2955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778575600)
 
 Davacı, davalı hakkında icra takibi yaptığını, takibe konu harcın önceden ödenmesi olmasına rağmen mükerrer takip yapıldığını bildirerek borçlu olmadığının tesbitine karar verilmesini istemiştir.
 
@@ -86,6 +92,8 @@ Davacının istinaf kanun yolu başvurusunun 6100 sayılı Hukuk Muhakemeleri Ka
 
 ## Adana BAM 4. HD 2022/1660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762594600)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirketle davalı şirket ... Cadde No... Akdeniz MERSİN adresinde bulunan ve tapunun Mersin İli Akdeniz İlçesi ...Mahallesi ... ada ... parsel numarasında kayıtlı taşınmazda 1/2'şer oranında hissedar olduklarını, bu taşınmaz üzerinde bulunan ve muhtelif hollerden oluşan bir bina yer aldığını, davalı şirketin taşınmaz üzerinde bulunan binadaki 2.200 m2 yüzölçümlü bir holü, müvekkilimizin bilgi ve onayı dışında 01.12.2019 tarihli ve 5 yıl süreli kira kontratına istinaden aylık 13.000 TL + KDV bedelle dava dışı ...
 
 …
@@ -94,6 +102,8 @@ Mersin 2. Asliye Ticaret Mahkemesinin 23.03.2022 tarih ... Esas ... Karar sayıl
 Karar sayılı kararı ile görevsizlik kararı verilerek dosya mahkememize gönderilmiş ise de, mahkememizin iş bu davaya bakmakla görevli olmadığı, zira alacağın dayanağının tarafların paylı mülkiyetinde olan taşınmazın kiraya verilmesinden kaynaklı sebepsiz zenginleşme alacağı olduğu, bu neviden davalara genel görevli mahkeme olan Asliye Hukuk Mahkemesi tarafından bakılması gerektiği (bkz, Yargıtay 6 HD 'nin 2016/8353E-2016/5320 K sayılı kararı, Yargıtay 3 HD ' nin 2017/5156E-2019/1448 Karar sayılı kararı) her iki taraf arasında sözleşmeye dayalı bir ilişki bulunmadığı, davanın mutlak ticari dava da olmadığı anlaşılmakla mahkememizin görevsizliği sebebi ile davanın usulden reddine dair aşağıdaki şekilde karar verilmiştir." şeklinde karar ile kararın usulen kesinleşmesi üzerine merci tayini için dosyayı Dairemize göndermiştir.
 
 ## Gaziantep BAM 11. HD 2022/1617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823313500)
 
 Davacı vekili, davalı kooperatifin ....tarih ve ........ yevmiye nolu ihtarname ile müvekkilini üyelikten çıkardığını, davalı tarafça müvekkilinin kooperatife olan borçlarının ihtara rağmen ödenmediğinin iddia edildiğini, ancak usulüne uygun bir ihtarat yapılmadığını, davalının gönderdiği ilk ihtarnamede borç miktarının ....... TL olarak talep edildiği, ikinci olarak gönderilen ihtarnamede ise ......
 
@@ -108,6 +118,8 @@ Davacının davalı kooperatife üyeliğinin devam ettiğinin tespitine, davacı
 
 ## İstanbul BAM 43. HD 2022/1429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845071400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda davacı vekili, davalı tarafından İstanbul ... İcra Müdürlüğünün ...
 
 …
@@ -118,6 +130,8 @@ Davalı tarafça, bononun kira alacağına karşılık değil araca verilen zara
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803207300)
 
 Davacı vekili dava dilekçesi ile; davacı müvekkilinin kızı ...'ya ait olan ... Alüminyum Tar. Tur.
 
@@ -130,6 +144,8 @@ Davalı vekili cevap dilekçesi ile; müvekkilinin ...'in eşi olduğunu, ... fi
 Mersin 1. Asliye Ticaret Mahkemesi'nin 07/11/2019 tarih ve 2018/... Esas, 2019/... Karar sayılı kararı ile; davalının dava konusu bono nedeniyle alacak borç ilişkisi kapsamında davacıdan 2.100,00.TL bir aylık kira bedeli ve 450,00.TL işçilik ve nakliye bedeli alacağı olmak üzere toplam 2.550,00.TL alacağının bulunduğu anlaşılmıştır. Davalı tarafından fazladan 22.450,00.TL asıl alacak ve 1.250,00.TL faiz alacağı talebinde bulunulduğu, bu nedenle davanın kısmen kabulü ve kısmen reddine, davacının Mersin 8. İcra Müdürlüğü'nün 2016/... Esas sayılı icra takip dosyasında 22.450,00.TL asıl alacak ve 1.250,00.TL faiz borcunun bulunmadığının tespitine, davacının kötüniyet tazminatı talebinin reddine karar verildiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2022/1091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822090800)
 
 Davacı vekili dava dilekçesinde özetle; ihyası istenilen ...Tic. Ltd. Şti. ile İl Gıda Tarım ve Hayvancılık Müdürlüğü arasında imzalanan kira sözleşmesine istinaden ödenmeyen adi kira ve hasılat kirasının tahsili için İl Özel İdaresi'nce başlatılan Ankara 30.
 
@@ -154,6 +170,8 @@ Sulh Hukuk Mahkemesi 2016/1338 Esas sayılı dosyasında mevcut dosya davacısı
 
 ## İstanbul BAM 36. HD 2022/839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755982600)
+
 İlk derece mahkemesince; uyuşmazlığın temelinde taraflar arasındaki kira sözleşmesinin olduğu, bedellerinin ödendiği ve kira bedellerinin teminat amacıyla verilen çeklerden dolayı menfi tespit olduğu görülmekle öncelikle taraflar arasındaki kira sözleşmesi sonucu kira bedellerinin ödenip ödenmediğinin belirlenmesi gerektiğinden 6100 sayılı HMK'nun 4/1-a bendi uyarınca "kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaların" görüleceği mahkeme Sulh Hukuk Mahkemesi olduğundan mahkememizin görevsizliğine karar verilmiştir.
 Davalı ... vekili istinaf dilekçesinde; mahkeme kararının usul ve yasalara aykırı olduğunu, çek kambiyo evrakı vasfına haiz bir ödeme aracı olup niteliği gereği çekler sebepten bağımsız olduklarını, bu özelliğe çekte mücerretlik denildiğini, mahkemenin ise temel ilişkiye atıf yaparak görevsizliğine hükmetmesinin hatalı olduğunu, burada verilebilecek en doğru kararın , lehtar ile keşidecinin davası ile davalı şirketin davasının ayrılması , davalı bakımından davaya ticaret mahkemesinde devam edilmesi gerektiğini, tacir olan davalının, tamamen dışında olduğu bir ticari ilişki için, sulh hukuk mahkemesine sürüklenilmesinin hatalı bir karar olması nedeniyle kararın kaldırılmasını talep etmiştir. Davalı ... A.Ş.
 
@@ -163,6 +181,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İlk derece mahkemesinin kararı us
 
 ## İstanbul BAM 16. HD 2022/54 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726595400)
+
 GEREKÇE: Dava, İİK'nın 72. maddesi uyarınca açılan menfi tespit ve istirdat davasıdır. Taraflar arasında finansal kiralama sözleşmesi imzalandığı anlaşılmaktadır. Uyuşmazlık davacı tarafın davalıya borçlu olup olmadığı ve fazladan ödeme yapıp yapmadığı noktasında toplanmaktadır. Finansal kiralama sözleşmesi uyarınca, davacı tarafın yaptırması gereken sigorta poliçesini yaptırmadığı, bunun üzerine finansal kiralama konusu malla ilgili sigorta poliçesinin davalı tarafça yaptırıldığı anlaşılmaktadır. Daha sonradan davacı tarafın finansal kiralama konusu malı sigortalattığı ve davalı taraftan eski sigorta poliçesini iptal etmesini istediği anlaşılmaktadır.
 Davalı tarafça, sunulan sigorta poliçesinin Almanca olması ve bu nedenle anlaşılamaması nedeniyle mevcut poliçenin iptal ettirilmediği savunulmuş ise de, bu hususun davalının kendi hukuki ve finansal risklerini ve alacağının teminatını oluşturması kapsamında ve basiretli bir tacir gibi davranarak araştırması gerektiği ve bu doğrultuda eski sigorta poliçesini iptal etmesi gerekirken bu hususları ihmal ettiği anlaşılmakla davacının bu yönden haklı olduğu, dolayısıyla fazladan 3.682,06 Euro sigorta bedeli ödediği kanaatine varılmış olup, bu yöndeki davalı vekilinin istinaf talepleri yerinde değildir. Diğer bir husus ise davacı tarafın kira bedelini geç ödemesi nedeniyle 176,86 Euro'luk temerrüt faizinden sorumlu olup olmadığı noktasındadır.
 Taraflar arasında finansal kiralama sözleşmesi imzalanmış olup, sözleşme ekinde de ödeme planının belirlendiği, buna göre davacı kiracının kendisine yeni bir ödeme planı bildirilinceye kadar ödemelerini bu plana göre yapması gerektiği, ancak somut olayda davacı tarafın 03/06/2013 tarihine kadar yeni ödeme planını beklediği, ilk kira ödemesini hesaben yapmış olmakla birlikte 22/05/2013 (ilk ödeme planındaki 14/06/2013) tarihli 16.605,53 Euro'luk ödemesini 21/06/2013 tarihinde yaptığı, ödeme tarih ve miktarı taraflarca belirlenmiş olmakla, davacının temerrüde düştüğü dolayısıyla davalının bu gecikmeden dolayı davacıya, sözleşmenin 12. Ve 1. Eki kapsamında 20/01/2016 tarihli 176,86 Euro temerrüt faizi tahakkuk ettirdiği, yapılan bu işlemin yerinde olduğu, bu hususun ilk derece mahkemesince alınan bilirkişi raporlarında da belirtildiği ancak mahkemece bu konuda yanılgılı değerlendirme yapılarak bu yönden de davanın kabulüne karar verildiği anlaşılmış olup bu miktar yönünden davalı vekilinin istinaf talebi yerindedir. Açıklanan bu hususlar gözetildiğinde davalı vekilinin istinaf talebinin kısmen kabulü kısmen reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -171,6 +191,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 3. HD 2021/3141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701056000)
+
 E. sayılı icra dosyasının konu kira alacağı olmadığından, başka bir anlatımla taraflar arasında düzenlenen alt kira sözleşmesinde herhangi bir kira alacağı belirlenmiş bulunmadığından, tefrik kararının usul ve yasaya aykırı olduğu, hükme esas alınan bilirkişi raporu ile hükümde tespit edildiği üzere; taraflar arasında yapılan ilk sözleşme sözlü olarak yapılmış daha sonra sırasıyla 08.08.2016 tarihli "Alt Kiralamaya Muvafakat Edilmesine İlişkin Protokol", 09.09.2016 tarihli "Kiralanan Yerin Değiştirilmesi, Genel Gider Bedelinin Tahsil Edilmesi ve Ciro Tahsilatının Uygulanması Konusunda Değişiklik Yapılması Amacıyla Akdedilen Protokol", 09.09.2016 tarihli "Protokol" ve 23.11.2016 tarihli "Alt Kira Sözleşmesi" başlıklı sözleşmeler yapıldığı, taraflar arasındaki ticari ilişki 01.08.2016 tarihinde başlamakla birlikte yazılı sözleşmenin daha sonra yapıldığı, her ne kadar davacı ile davalı ... arasında akdolunan sözleşmelerin başlığı “Alt Kira Sözleşmesi” olarak tanımlanmışsa da; sözleşmenin içeriği, İlk Derece Mahkeme kararı ile de tespit edildiği üzere, taraflar arasında ciro üzerinden hasılat kâr paylaşımına ilişkin bir tür adi ortaklık olduğu,davalı ..., gerek şahsi banka hesabından,
 gerekse hakim ortağı ve yetkili müdürü olduğu davalı ...’nin Şirket hesabından davacı ...’a, ciro oranı üzerinden hasılat kar paylaşım anlaşması kapsamında ödenmesi gereken kâr paylarını “borç olarak” ibaresiyle göndererek, sözleşmeye ve yasaya açıkça aykırı şekildedavacıyı borçlandırdığından ve sözkonusu işlemlere dayanarak davacı hakkında icra takiplerine giriştiğinden, davacı tarafından da, adı geçen davalılara karşı borçlu olmadığının tespiti amacıyla bu davanın açıldığını,her iki davalı yönünden davanın konusu, dayandığı hukukî ve maddi olaylar ile dayanılan vakıa ve sebepler aynı, birbiriyle benzer ve bağlantılı olduğunu, davalı tarafça, davacı ... ile davalı ...’nın hakim ortağı ve yetkili müdürü olduğu davalı ... Ltd.
 
@@ -178,6 +200,8 @@ gerekse hakim ortağı ve yetkili müdürü olduğu davalı ...’nin Şirket he
 Şti. ile davacı arasında vuku bulduğundan ve taraflar arasındaki sözleşme "ciro/hasılat üzerinden kar paylaşımı"na ilişkin olduğundan İlk Derece Mahkemesi davaya bakmakta görevli olduğunu, taraflar arasındaki “Alt Kira Sözleşmesi” başlıklı ciro/hasılat üzerinden kar paylaşımı sözleşmesinde tarafların karşılıklı hak ve yükümlülükleri tanımlanmış olup, hiçbir şekilde aylık alt kira bedeli kararlaştırılmadığını,sözleşmenin kapsamında elde edilen hasılatın ne şekilde ve hangi oranlar dahilinde taraflar arasında paylaşılacağı hükümleri açıklandığını beyanla kararın kaldırılmasını talep etmiştir.
 
 ## İstanbul BAM 44. HD 2021/1601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712129200)
 
 Yerel mahkemenin davaya konu icra takibi ile davacıdan talep edilen borcun finansal kiralama sözleşmesinden kaynaklanmadığına dair tespiti tamamen hatalı ve hukuka aykırı olduğu, T.C. İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı dosyasından talep edilen bedelin, davaya cevap dilekçesinde açıkça ortaya konulduğu üzere, taraflar arasında akdedilen ve davacının müteselsil kefil olarak imzaladığı finansal kiralama sözleşmesine konu aracın Motorlu Taşıt Vergi borcu ve yine sözleşmeye ilişkin noterlik masrafından oluştuğu, sözleşmeye aykırı olarak oluşturulmuş bir borcun söz onusu olmadığı, 2- Nitekim dosyada mübrez bilirkişi raporunda, dava dışı kiracı şirketin MTV borcu ve noterlik masrafı nedeniyle müvekkili şirkete takip tarihi itibariyle 1.328,31-TL borcunun bulunduğu ve finansal kiralama sözleşmesinin Kefalet Başlıklı 16.
 Maddesi uyarınca kiracının ödemekle yükümlü olduğu her türlü masraf için müşterek borçlu müteselsil kefilin sorumlu olacağının bilirkişi tarafından da tespit edildiği, 3- Kiracının devrini almaktan imtina ettiği finansal kiralama sözleşmesine konu araç için müvekkil tarafından ödenen MTV ve bu borcun kiracı ve kefillerine bildirilmesi adına yapılan noterlik masrafının, finansal kiralama sözleşmesinin 10.
@@ -193,6 +217,8 @@ Arasında Beyoğlu ... Noterliğinin 15/08/2005 tarih ve ... yevmiye numarası i
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046290900)
 
 Davacı, davalı tarafından aleyhine faturalara dayalı olarak icra takibine girişildiğini, icra takibinin usulsüz olarak kesinleştiğini, davacının bir kısım gemilerini dava dışı Kent Shipping'e kiraya verdiğini, ancak kiracının donatanın zararına hareket etmesi nedeniyle kira sözleşmesinin feshedildiğini, kiracının kendi gemileri için temin ettiği akaryakıt, ikmal, yedek parça ve tamirat işlemleri için yapmış olduğu harcamaları davacının kiraya verdiği Chalna gemisine fatura ettirdiğini, böyle bir hizmet ve/veya mal verilmediğini iddia ederek icra takibinden dolayı borçlu olmadığının tespitini istemiş, davalı ise, davacının maliki olduğu gemilere uydu haberleşme hizmeti verildiğini, davacının donatan olarak kiracısı ile birlikte borçtan sorumlu olduğunu belirterek davanın reddini savunmuştur.
 

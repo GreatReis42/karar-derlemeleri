@@ -54,6 +54,8 @@ Yapılan bu saptamalar karşısında, mahkemece ihtiyati haciz karar tarihi itib
 
 ## İstanbul BAM 17. HD 2026/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198435900)
+
 Davalılar tarafından cevap dilekçesi sunulmamıştır.
 
 …
@@ -76,6 +78,8 @@ Davacı tarafından davalılar aleyhine kambiyo senetlerine özgü iflas yoluyla
 Açıklanan nedenlerle; ilk derece mahkemesi ek kararı usul ve yasaya uygun olduğundan alacaklı ... A.Ş. vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2026/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194460900)
 
 Somut olayda, dava dışı .... ile temlik eden .... arasında 04/05/2004 tarihli Genel Kredi Sözleşmesinin imzalandığı ve kredi asıl muhatabında söz konusu sözleşme kapsamında bankadan taksitli ticari kredi kullanıldığı, davacı yanın söz konusu sözleşeme 5.000,00 TL bedel üzerinden müteselsil kefil olduğu, borcun ödenmemesi üzerine kredi hesabı kat edilerek kredi ve mevduat hesabı alacağı temelinde alınan ihtiyati haciz kararı kapsamında asıl borçlu ile davacının da içinde bulunduğu şekilde diğer müteselsil kefiller aleyhine İzmir 7. İcra Müdürlüğünün 2012/6168 esas sayılı dosyası üzeriden ilamsız takip başlatıldığı, takip dayanağının "15/05/2012 tarihli taksitli kredi ve mevduat hesabı olarak" belirtildiği, söz konusu icra dosyasının davalı yana temlik edildiği, davacı yanca icra dosyasına .... aracılığı ile 31/07/2015 tarihinde 18.100,00 TL para gönderildiği, davacı yanca İzmir 6.
 İcra Hukuk Mahkemesinin 2015/59 esas sayılı dosyası üzerinden ödeme emrine yapılan itirazın tebliğinden itibaren 7 günlük süre içinde iptal/kaldırma talep edilmediğinden haciz kaldırma ve ödenen tutarın iadesine yönelik talebin reddine ilişkin kararın şikayetinin yapıldığı, adı geçen mahkemece 2015/141 Karar sayılı ilam ile talebin reddine karar verilmiş ise de Yargıtayca hükmün incelenmesinde şikayetin kabulü gerekirken reddinin yerinde olmadığı belirtilerek hükmün bozulmasına karar verilmesi üzerine davacı yanca ödenen tutarın ödeme tarihinden itibaren iadesine yönelik iş bu istirdat davası açıldığı, kaldırma ilamı öncesi yukarıdaki şekilde davanın kısmen kabulü yönünde verilen kararın davalı yanca istinaf edilmesi üzerine İDM'ce istinaf ilamında belirtilen belgelerin dosyaya ibrazı için verilen süreler neticesi elde edilen delil durumu karşısında önceki verilen hüküm benimsenerek davanın reddine yönelik verilen kararın bu sefer davacı yanca istinaf edildiği anlaşılmıştır.
@@ -103,6 +107,8 @@ Mahkemece yapılan yargılama sonucunda davanın kabulü ile davalı şirketin i
 
 ## İstanbul BAM 16. HD 2025/1638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187185200)
+
 DELİLLER: İstanbul Anadolu 6. İcra Müdürlüğü'nün ...
 Esas sayılı dosyası UYAP üzerinden incelendiğinde; davalı (alacaklı) tarafından, davacılara (borçlulara) karşı bonoya dayalı olarak, 125.000,00-TL asıl alacak, 2.764,56-TL işlemiş faiz ve 375,90-TL komisyon olmak üzere toplam 128.139,56-TL üzerinden kambiyo senedine mahsus haciz yoluyla ilamsız icra takibi başlatıldığı, davalı alacaklının 16/04/2025 tarihinde icra dosyasına sunduğu dilekçesi ile tüm borçlular yönünden feragat ettiklerini beyan ederek, hacizlerin kaldırılmasını talep ettiği, yine 24/04/2025 tarihli dilekçesi ile takipten feragat ettiklerinden ve harç yatırdıklarından, dosyanın kapatılmasını ve tüm hacizlerin kaldırılmasını talep ettiği, ancak icra müdürlüğünün, dosya alacağı üzerine başka dosyalardan haciz konulduğu, bu nedenle alacaklının tasarruf yetkisinin sınırlandığı gerekçesi ile talebin reddine karar verildiği, dosya alacağı üzerine başka dosyalardan ilk uygulanan haczin 18.03.2025 tarihli olduğu, alacaklının ise bu tarihten sonra 16.04.2025 tarihinde dosyaya feragat dilekçesi sunduğu, yani dosya alacağı üzerine haciz uygulandığından haberdar olduğu, eldeki menfi tespit davasının ise 20.06.2025 tarihinde açıldığı anlaşılmıştır.
 
@@ -111,6 +117,8 @@ Esas sayılı dosyası UYAP üzerinden incelendiğinde; davalı (alacaklı) tara
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı ... vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167434600)
 
 Takip talebinde bulunan alacaklı yapmış olduğu takibin içeriğini ve alacağın kaynağını usulüne uygun olarak belirtmelidir. Başka bir deyişle alacaklı yapmış olduğu takip talebini kontrol yükümlülüğü altındadır. Genel haciz yoluyla yapılan ilamsız icra takibinde alacaklı alacağını bir belgeye bağlamak zorunda olmadığı ve icra dairesinin şeklî inceleme yapmak zorunda olduğu unutulmamalıdır. Kanun bu sıkı şekil şartları nedeniyle; icra ve iflas dairelerinin yaptığı işlemlerin Kanun’a ya da olaya uygun olmaması durumunda icra mahkemelerine yedi gün içinde şikâyet yoluna başvurulabileceğini düzenlemiş ve bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikâyet olunabilineceğini belirtmiştir. Zira İİK’nin 61. Maddesine göre gönderilen ödeme emrinin kendisinden beklenen sonuçları doğurması, ödeme emrinin borçluya tebliğ edilmesi ile mümkündür. Bu tebliğden sonra borçlu süresinde takibe itiraz ettiğinde itiraz ile kendiliğinden duran takibe devam edilebilmesi için alacaklının ya itirazın kaldırılması ya da itirazın iptali yoluna başvurması gerekir. (Yargıtay Hukuk Genel Kurulu 17.06.2021 tarih ve 2017/1299 E. 2021/779 K. )
 
@@ -121,6 +129,8 @@ Talep eden taraf her ne kadar icra takibinin İstanbul ilinde başlatılmasını
 Kayseri 1.Asliye Ticaret Mahkemesi'nin 2025/355 Esas sayılı, 26/05/2025 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle itiraz eden karşı taraf davalı ... LTD. ŞTİ vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158558400)
 
 Davalı vekili cevap dilekçesi ile; davacı ile yapılan canlı hayvan alım satımına ilişkin müvekkili şirketin davacı şirkete karşı herhangi bir borcunun bulunmadığını, davacı şirket tarafından gönderilen canlı hayvanlara ilişkin alım bedelinin şirkete ödenmiş olduğunu, ödemelerin müvekkili şirketin ... Bankası ...
 
@@ -137,6 +147,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 İcra ve İflas Kanunu'nun 16 ncı maddesinde icra ve iflâs dairelerinin yaptığı işlemlerin Kanun’a ya da olaya uygun olmaması durumunda icra mahkemelerine yedi gün içinde şikâyet yoluna başvurulabileceği düzenlenmiş; aynı maddenin ikinci fıkrasında ise bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikâyet olunabileceği belirtilmiştir. Zira 2004 sayılı Kanun'un 61 inci maddesine göre gönderilen ödeme emrinin kendisinden beklenen sonuçları doğurması, ödeme emrinin borçluya tebliğ edilmesiyle mümkündür. Bu tebliğden sonra borçlu yasal süresi içinde takibe itiraz ettiği takdirde itiraz üzerine duran takibe devam edilebilmesi için takip alacaklısının ya itirazın kaldırılması ya da itirazın iptali yoluna başvurması gerekir.
 
 ## İstanbul BAM 12. HD 2025/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170337000)
 
 İLK DERECE MAHKEME KARARI:
 Mahkemece; dava dilekçesi ekinde yer alan üç adet 3.500-TL.lik banka ödemesine ilişkin dekontlarda, borç paranın iadesine dair açıklama yer alıp, dava konusu çeke mahsuben yapıldığına dair bir ifade de bulunmadığından bu ödemelerin dava konusu çeke ilişkin olarak yapıldığı hususunun ispatlanamadığı, dava dilekçesi ekinde yer alan bir adet 13.008,05-USD'lik ve bir adet 13.800-TL'lik banka ödeme dekontlarının davalı tarafından da kabul edildiğinden bu ödeme miktarlarının çek için yapılan ödemeler olduğu, bu dekontlar haricinde takip talebinde davalı tarafından ödeme olarak kabul gören 251,71-USD'nin takip talebinde toplam çek bedelinden mahsup edildiğinden çeke mahsuben yapılan ödeme olduğu 73.000-USD ödeme iddiası bakımından ise çeke ilişkin olarak yapılacak ödemelerin elden yapılmasını yasaklayan bir düzenleme olmadığı, davalı tarafın davacı beyanının sonradan yazıldığı ve kendi beyanının da çekin teslim alınmasına ilişkin olduğu yönündeki iddiasını yazılı delil ile ispatlaması gerektiği, ancak davalının buna ilişkin yazılı delil ibraz etmediği, davacı vekilinin 73.000-USD'lik ödemenin elden yapıldığına ilişkin iddiasının yerinde olduğu, davalı tarafından ödendiği kabul edilen ve
@@ -160,6 +172,8 @@ Sonuç olarak davacı tarafın istinaf talebinin .... İcra Müdürlüğü .... 
 
 ## İzmir BAM 17. HD 2025/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145434300)
+
 Tüm dosya kapsamına göre taraflar arasındaki uyuşmazlığın, kambiyo senedi ve takipten dolayı borçlu olmadığının tespiti istemine ilişkindir. Çekişme; İzmir 17.
 İcra Müdürlüğü'nün 2023/20661 Esas ve 2023/20701 Esas sayılı takip dosyalarına dayanak bonoların, davalı tarafça, davacıdan baskı ve tehdit kullanılarak alınıp alınmadığı, davacının takiplerden ve takiplere konu iş bu senetlerden dolayı davalıya borçlu olup olmadığı, davanın hak düşürücü süre içerisinde açılıp açılmadığı noktasında toplandığı, 6100 sayılı HMK'nun 390/son maddesinde, ihtiyati tedbir talebinde bulunanın dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmesi gerektiği düzenlenmiş olup, somut uyuşmazlıkta ise, davacının 01/02/2024 tarihli dava dilekçesi ile takipten sonra, davaya ve takibe konu 09/08/2021 tarihli bonoların tehdit ve baskı altında düzenlendiği iddiasında bulunduğu, iş u iddiasını yaklaşık olarak ispat yönünde, yine takipten sonra yapılan şikayet üzerine başlatılan soruşturma dosyası ve bir kısım banka dekontu dışında belge sunulmadığı, sunulan belgelerin tedbir kararı verilmesini gerektirir nitelikte ve yeterlilikte olmadığı..." gerekçesi ile;
 Davacının takibin tedbiren durdurulmasına ilişkin talebin reddine dair ara karar verilmiş, verilen bu ara karara karşı ihtiyati tedbir talep eden davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
@@ -169,6 +183,8 @@ Davacının takibin tedbiren durdurulmasına ilişkin talebin reddine dair ara k
 İzmir 2. Asliye Ticaret Mahkemesi'nin 2024/97 Esas sayılı dosyasında takibin tedbiren durdurulmasına ilişkin talebin reddine ilişkin olarak verilen 17/10/2024 tarihli ARA KARAR, usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati tedbir talep eden davacı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145092500)
 
 G E R E K Ç E:Dava, İİK'nın 67.maddesine dayalı olarak açılan itirazın iptali davasıdır. İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş, karara karşı davalı vekili istinaf yargı yoluna başvurulmuştur.Dosya incelendiğinde; davalıya yetkili icra mahkemesince yeniden ödeme emri gönderilerek tebliğ edildiği, bu ödeme emrine de süresinde itiraz etmesi üzerine davacı tarafça işbu davanın açıldığı, usulüne uygun ödeme emri gönderilmediğine ilişkin bir şikayette bulunmadığı gibi davaya cevap dilekçesinde de bu konuda bir itirazının olmadığı tespit edilmiştir.Davalı tarafın, yetkili icra dairesine sunduğu dilekçe ile borçlu olmadığına dair borca itiraz ettikten ve ilk derece mahkemesince dava sonuçlandıktan sonra, usulüne uygun ödeme emri tebliğ edilmediğine dair istinaf talebinin yerinde olmadığı kanaatine varılmıştır.
 Ancak, Mahkemece taleple bağlı kalınarak, icra inkar tazminatının yabancı para alacağıyla ilgili icra takibine başlandığı tarihteki asıl alacağın TL karşılığına göre hesaplanması gerekirken, toplam alacağın dava tarihindeki TL karşılığına göre hesaplanması doğu olmamış, davalı vekilinin buna ilişkin istinaf talebi kabul edilmiştir.Bu nedenle, ilk derece mahkemesinin kararının kaldırılmasına, kazanılmış haklar saklı tutularak yeniden hüküm kurulmasına, davanın kısmen kabulüne, İstanbul ... İcra Dairesinin ... sayılı takip dosyasında davalının itirazının 15.244,36-USD alacak üzerinden iptaline, takip tarihinden itibaren 12.871,00-USD asıl alacağa 3095 sayılı yasanın 4/A maddesi uyarınca USD ile açılmış bir yıl vadeli mevduat hesabına kamu bankalarınca uygulanan en yüksek mevduat faizi işletilmek suretiyle takibin devamına, fazlaya dair talebin reddine,12.871,00-USD alacağın takip tarihindeki kur üzerinden TL karşılığının %20'si oranında 14.853,00-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -181,9 +197,13 @@ Hemen burada belirtilmelidir ki, icra müdürlükleri birer adli memur olup, yap
 
 ## Ankara BAM 13. HD 2024/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044411500)
+
 Somut olayda; davanın iflas tasfiyesini yönetimine ilişkin olarak iflas idare memurunun tasfiyeye konu markanın tescil yenileme işleminin yapılmamasına yönelik memur işlemini şikayeti olduğu, yani iflas idaresinin bir hakkın yerine getirilmemesi, olumlu ve olumsuz bir karar verilmemesi kapsamında İ.İ.K.16.maddesi kapsamında şikayet konusu edildiği ve davanın doğrudan marka yenileme davası olmaması nedeniyle davanın İcra Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Erzurum BAM 3. HD 2023/2053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974572200)
 
 Davalılar vekili cevap dilekçesinde özetle; davacı müvekkiller aleyhine Erzurum .... İcra Müdürlüğü'nün 2019/...
 
@@ -201,6 +221,8 @@ Gıda Mağazacılık Organizasyon Petrol İnşaat Taah. San. Ve Tic. A.Ş.'den a
 Davacı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemesi'nin 20/09/2021 tarih ve 2020/172 Esas, 2021/318 Karar sayılı kararının, HMK’nın 355, 353/(1)- a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/1646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966974800)
 
 İflas talebinin ilanından itibaren onbeş gün içinde diğer alacaklılar davaya müdahele veya itiraz ederek iflası gerektiren bir hal bulunmadığını ileri sürerek mahkemeden talebin reddini isteyebilirler. Mahkeme, icra dosyasını celbeder ve basit yargılama usulüne göre duruşma yaparak, gerek iflas talebini gerek itiraz ve defileri umumi hükümler dairesinde tetkik ve intac eder. Şu kadar ki, borçlu takibe karşı usulü dairesinde itiraz etmemiş veya itiraz ve defileri varit görülmemişse mahkeme yedi gün içinde faiz ve icra masrafları ile birlikte borcunu ifa veya o miktar meblağın mahkeme veznesine depo edilmesini borçluya veya iflas davasında kendisini temsil etmiş olan vekiline, dava vicahda devam ediyorsa duruşmada, aksi takdirde Tebligat Kanunu hükümleri dairesinde yapılacak tebliğ ile emreder. Borçlu imtina ederse ilk oturumda iflasına karar verilir." düzenlemesi ile iflas yoluyla takipte, iflas davasının yargılama usulü belirlenmiştir. İİK'nın 176. maddesinin göndermesi ile İİK'nın 158/1 ve 166/2 maddesinde belirtilen usule göre mahkemece gerekli ilanlar yapılmış, iflas davası 01/07/2020 tarihinde Türkiye Ticaret Sicili Gazetesi'nde, 21/06/2020 tarihinde ...
 Gazetesi'nde ilan edilmiştir. İİK 160. maddesi uyarınca davacı tarafından iflas avansı yatırılmıştır. İİK'nın 176.maddesinin göndermesi ile İİK'nın 156/son fıkrası uyarınca, iflas ödeme emrine itiraz edilsin edilmesin, ödeme emrinin tebliğ tarihinden itibaren bir senelik hak düşürücü süre içerisinde iflasın istenmesi gerekmektedir. Söz konusu süre hak düşürücü niteliktedir. Davacı vekili tarafından 3 ayrı icra dosyası (Keşan İcra Dairesi'nin ...

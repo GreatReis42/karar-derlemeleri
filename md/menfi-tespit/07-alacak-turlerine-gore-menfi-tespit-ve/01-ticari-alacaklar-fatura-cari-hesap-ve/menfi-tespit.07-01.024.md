@@ -21,12 +21,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2019/1140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527050600)
+
 Dava; İİK. 72 Maddesine göre açılan menfi tespit davasıdır.İstanbul ... İcra Müdürlüğü'nün ... E sayılı takip dosyası incelendiğinde; alacaklının davalı, borçlunun davacı, takip dayanağının ...BANK Alibeyköy Şubesi'ne ait keşidecisi... Ticaret Ltd. Şti. Olan 31/07/2016 keşide tarihli 45.500,00 TL. miktarlı çek olduğu görülmüştür.Taraflar arasındaki uyuşmazlık, taraflar arasındaki ticari ilişki nedeniyle davalının alacaklı olduğundan bahisle davacı hakkında İstanbul ..İcra Müdürlüğü'nün ... E sayılı dosyası ile başlattığı takip dayanağı...BANK Alibeyköy Şubesi'ne ait keşidecisi ... Ticaret Ltd. Şti.
 Olan 31/07/2016 keşide tarihli 45.500,00 TL. miktarlı çek sebebiyle davacının davalıya borçlu olup olmadığı hususundadır.Yerel mahkemece, davacının davasının subut bulmadığından reddine karar vermek gerektiği gerekçesi ile, davanın reddine, karar verilmiş, verilen karar davacı vekili tarafından istinaf edilmiştir.Davacı vekili istinaf dilekçesinde, bilirkişi raporu ile, ticari münasebet kapsamında mevcut cari hesap ilişkisinde 19/10/2016 icra takip tarihi itibariyle davacı/müvekkili şirketin davalıdan cari hesap yönünden 34.838,06TL alacaklı olduğunun sübut bulunduğunu, İlk derece mahkemesince gerekçeli kararında 10/11/2017 tarihli bilirkişi raporunun davacı/müvekkili şirket aleyhine yanlış yorumlandığını; davacı-davalı ibarelerini karıştırarak teşevvüş içerisine düşüldüğünü, tarafların ticari defterlerinin tetkik edilmesi akabinde davalı şirketin davacı/müvekkili şirkete takip tarihi itibariyle cari hesaptan kaynaklı 34.838,06TL borcu olduğu hususunun tespit edilmiş olmasına rağmen hatalı değerlendirme ile davanın reddine kararının verildiğini, İleri sürerek, istinaf başvurusunun kabulü ile, yapılacak istinaf incelemesi sonucunda ilk derece mahkemesi kararının kaldırılmasına,
 davanın kabulüne karar verilmesini talep etmiştir.Davacı dava dilekçesinde müvekkilinin davalıya olan borçlarını kısmen çek, kısmen banka havaleleri ve kısmende nakit olarak tümüyle ödediğini borçlu olmadığını iddia etmiştir.Taraflar arasındaki karşılıklı ticari ilişki her iki tarafında kabulünde olup uyuşmazlık davacı ödemelerinden kaynaklanmaktadır.Kural olarak çek bir ödeme vasıtası olup, mevcut bir borcun ödenmesine yönelik olarak verildiğinin kabulü gerekir. Her iki taraf davaya konu çekin cari (işleyen -açık ) hesap kapsamında verildiğini beyan etmiş ve çekin her iki tarafın ticari defterlerinde kayıtlı olduğu görülmüştür. Bu doğrultuda davaya ve takibe konu edilen çekten dolayı davacının davalıya borçlu olup olmadığının takip tarihindeki taraflar arasındaki cari hesabın bakiyesinin bitimi ile mümkündür.(TBK.
 101,102 Madde) Bilirkişi raporundaki tespitlere göre davacının icra takip tarihi itibariyle davalıya dava konusu çek yönünden bakiye 10.661,94TL tutarında borçlu olduğunun kabul edilmesi gerektiği, netice itibariyle davacının davalıya icra takip tarihi itibariyle borçlu olduğu tutarın 10.661,94TL. asıl alacak, 248,78TL işlemiş faiz, 1.066,20TL karşılıksız çek tazminatı (%10) olmak üzere toplam: 11.976,92TL. borçlu olduğu tespit edilmekle; davacının istinaf talebi yerinde görülmüştür. Sonuç olarak; davacının istinaf talebinin kabulü ile İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/12/2017 tarih ve 2016/1052 Esas - 2017/1559 Karar sayılı kararının HMK 353/1-b2 maddesi uyarınca kaldırılarak, Dairemizce yeniden hüküm kurulması gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2019/893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513784100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda, davalı tarafın bu çekten kaynaklı menfi tespit davası açtığı ve davaya konu çeklerin keşidecisi ...firması, lehtarı iş bu dava davacısı olup, davacı cirosundan iş bu dava davalısına ve sonra tekrar davacıya geriye ciro ile ciro edildiği ve çekin karşılıksız çıktığı, geriye cirodan sonra kendisinin sorumlu olduğu kişilere karşı müracaat borçlusu olarak başvurması mümkün olmadığı, zira alacaklılık ve borçluluk sıfatlarının birleştiği, nitekim menfi tespit davasının kabul edildiği ve kararın kesinleştiği, dolayısıyla icra dosyasında borçlu görünen davalının borçlu olmadığı mahkeme kararı ile kesinleştiğinden bu hususta başkaca bir yargılamaya gerek duyulmadığı, mesnedi beyanın ayrıca ve açıkça müstakil bir borç ikrarı içermediği ve ayrı bir dava konusu oluşturmayacağı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -49,6 +53,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2019/763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503771100)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; takibin dayanağı olan satış sözleşmesindeki iade bedelinin ... Ticaret A.Ş.'den talep edilebileceği, takip borçlusunun davacıya iade etmesi gereken satış bedeli bulunmadığı, ticari ilişkinin davalı ile kurulmadığı gerekçesiyle itirazın iptali talebinin reddine, davalı her ne kadar borçlu olmadığının tespitini karşı dava ile talep etmiş ise de itirazın iptali davasında borcun varlığı, miktarı yargılama konusu yapılacağından davalının menfi tespit davası açmakta hukuki menfaati bulunmadığından karşı davanın reddine karar verilmiştir.
 
 …
@@ -63,6 +69,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı-karşı davalı vekili ve kar
 
 ## İstanbul BAM 27. HD 2018/1531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450590500)
+
 Davacı vekilinin dava dilekçesi ile; davalı tarafça müvekkili aleyhin İstanbul Anadolu... İcra Dairesi 'nin ... Esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, müvekkiline gönderilen ödeme emrinin PTT 'nin sitesinden yaptıkları sorgulamada 11/02/2015 tarihinde muhtara tebliğ edildiğinin tespit edildiğini, bunun üzerine 18/02/2015 tarihinde borca ve icra dairesinin yetkisine itiraz ettiklerini, ancak ödeme emrinin icra dosyasına dönen parçası üzerine tebliğ gününün 10/02/2015 yazılmasından dolayı itirazlarının reddedildiğini, başlatılan icra takibinin haksız olduğunu, müvekkilinin davalıya bir borcu bulunmadığını, davalının icra takibine konu belgeyi icra takip dosyasına sunmadığını belirterek; davanın kabulüne, müvekkilinin davalıya borçlu olmadığının tespitine, davalının %20'den aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -70,6 +78,8 @@ Davacı vekilinin dava dilekçesi ile; davalı tarafça müvekkili aleyhin İsta
 Somut uyuşmazlıkta; davacı tarafça Asliye Ticaret Mahkemesine açılan davanın menfi tespit davası olduğu, Asliye Ticaret Mahkemesinin menfi tespit davası hakkında verdiği kararlarının Hâkimler ve Savcılar Kurulu Birinci Dairesinin 25/10/2018 tarihli ve 1666 sayılı karar ile isitinaf başvurusunu inceleme görevinin 14. dairesine ait olduğu anlaşılmakla dairemizin görevsizliğine, ancak 14.Hukuk Dairesi tarafından da görevsizlik kararı verilmiş olması nedeniyle görevli dairenin belirlenmesi amacıyla dosyanın İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kuruluna gönderilmesine karar verilmesi gerektiği kanaatine varılmış ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 3. HD 2018/1454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450557400)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacıya tahakkuk ettirilen faturanın sayaç arızası nedeniyle eksik yazılan tüketim bedeli olduğunu, davacının işyerinden sökülen sayacın muayene ve sonuç formunda sayacın klemens kapağının sürekli tuşlandığında ekranının kitlendiği ve bu nedenle kayıt yapılmadığının tespitinde bulunulduğunu, elektrik piyasası tüketici hizmetleri yönetmeliğinin 14. maddesi uyarınca hesaplama yapıldığını ve fatura tahakkuk ettirildiğini bildirmek suretiyle davanın reddini talep etmiştir.
 
@@ -87,6 +97,8 @@ Mahkemenin tevdi üzerine elektrik elektronik mühendisi ... tarafından düzenl
 olduğunu belirlediği 23.480,67 TL'nin, 44.769,58 TL'lik faturadan mahsubu ile, 21.288,91 TL'lik kısmından borçlu olmadığının tespitine, fazla istemin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 3. HD 2018/626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413063600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının alacak ve dava konusu yaptığı cayma bedeline ilişkin olarak İstanbul 6. Asliye Ticaret Mahkemesi 2011/565 E. numarası ile menfi tespit davası açıldığını, davanın reddedildiğini, yasal süresi içinde temyiz edildiğini, kararın henüz kesinleşmediğini, H.M.K.
 

@@ -222,7 +222,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202823700)
 
-Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre müşterek çocuk 29.09.2005 doğumlu Melek Suğdeniz'in ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanununun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre müşterek çocuk 29.09.2005 doğumlu ...'in ihtiyaçlarına nazaran takdir edilen iştirak nafakası azdır. Mahkemece Türk Medeni Kanununun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
 ## Yargıtay 2. HD 2016/8357 K.
 

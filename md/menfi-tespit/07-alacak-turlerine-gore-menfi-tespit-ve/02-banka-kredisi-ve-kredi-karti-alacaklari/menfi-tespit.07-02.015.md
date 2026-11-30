@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2024/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043565300)
+
 Davalı cevap dilekçesi ile; Görevli mahkemenin ticaret mahkemesi olduğunu, görevsizlik kararı verilerek, dosyanın görevli ve yetkili ... Asliye Ticaret Mahkemesi'ne gönderilmesini, T.C. ...
 
 …
@@ -43,6 +45,8 @@ ipotekli taşınmaz ve araç satışlarından kaynaklı tahsilatlar ile tahsilat
 
 ## İstanbul BAM 13. HD 2024/964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038767800)
+
 Zira davacı kefil ... anılan sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzalamış, dolayısıyla sözleşmeden doğan tüm borçlardan kefelat limiti kapsamında sorumlu olduğunu kabul ve taahhüt etmiştir.Çek karnesi veren banka ile muhatap arasındaki sözleşme, bankaca keşideci dışındaki hamile ödemekle yapmakla yükümlü olduğu tutarlar bakımından garanti sözleşmesi niteliğinde olup, bankanın sorumluluğu fer’i olmayıp asıl borçtan bağımsız ve asıldır. Çek yaprakları için belli bir riziko garanti edilmekte ve çek hesabında nakit bulunmadığı takdirde banka, çekin hamiline belli bir miktarı ödemeyi taahhüt etmektedir. Çekin hamiline ödeme yapma yükümlülüğü altına giren banka, çek hesabı sahibine bir kontrgaranti imzalatmaktadır. Uygulamadaki adı kontrgaranti olan bu belge bankanın açtığı gayri nakdi kredi nedeniyle müşterisinden aldığı bir taahhütnamedir. İşte somut olayda davacının kefil olarak imzaladığı Gayri Nakdi Çek Kredi Sözleşmesi bu nitelikte bir sözleşmedir.Davalı banka sözleşmenin 11. maddesine göre dava dışı müşterisi şirketten “banka çek sorumluluk bedelinin deposunu" talep etme hakkına sahip bulunduğundan ve müşteri, keşide edeceği her çek yaprağı için ...
 Çek Kanunu veya bunun yerine geçecek Kanun veya mevzuat gereğince bankanın karşılıksız çekin lehdarına çek başına yasal olarak ödemekle yükümlü olduğu miktarın çek yaprağı sayısı ile çarpımı sonucunda bulunacak tutarın hesabından alınarak bloke bir hesaba aktarılmasını kabul ettğinden davacı kefil banka sorumluluk bedelinin deposundan sorumludur.Kefalet sözleşmesi, kişisel bir teminat sözleşmesidir. Diğer sözleşmeler gibi kefil ile alacaklının karşılıklı ve birbirine uygun iradelerinin birleşmesi ile meydana gelir. Bu sözleşme ile kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir. Kefaletin asıl borçlunun çeşitli yükümlülüklerinden sadece birisi için verilmesi zorunlu değildir.
 
@@ -54,6 +58,8 @@ ile; davacının İstanbul .... İcra Müdürlüğü’nün ... Esas sayılı do
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 11. Asliye Ticaret Mahkemesi'nin 09/12/2020 tarih ve 2019/1 Esas - 2020/878 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045553200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 24/06/2021 tarih ve 2021/30 Esas - 2021/490 Karar sayılı kararında;"Asıl ve birleşen dava; genel kredi sözleşmesinden kaynaklanan alacağın tatahsili için girişilen icra takibine karşı İİK.m.72 uyarınca açılmış menfi tespit davasıdır.İstanbul 4. ATM'nin 2014/1428 -2015/630 E-K.
 
@@ -70,6 +76,8 @@ ve nihayet davacıların fazla ödeme yapmadıkları anlaşılmakla, asıl ve bi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl ve birleşen davada davacıların asıl ve birleşen davaya yönelik istinaf başvurularının KISMEN KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarih ve 2021/30 Esas - 2021/490 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031022000)
 
 Davalı vekili cevap dilekçesinde özetle; devam eden itirazın iptali davası bulunduğunu, davacının dava açmakta hukuki yararı olmadığını, maddi ve manevi tazminat talebinin açıklattırılması gerektiğini, davacının sözleşmelerden kaynaklanan kredi borcunu ödemediğini bildirerek davanın reddini istemiştir.
 
@@ -97,6 +105,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 12. HD 2024/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010645100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalı ile dava dışı şahıs ... arasında düzenlenen kredi sözleşmesinden kaynaklı olarak davacı aleyhine İstanbul ... İcra Dairesi'nin ... ve ...
 
 …
@@ -111,6 +121,8 @@ Her ne kadar davalı banka vekili tarafından davadan önce davacı hakkında ta
 HÜKÜM : Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/50 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985283200)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, temlik eden banka ... A.Ş. ile dava dışı/borçlu şirket ....
 
@@ -176,6 +188,8 @@ Hukuk Dairesi'nin 17/10/2012 tarih 2012/6650 Esas, 2012/15273 karar sayılı ila
 
 ## Ankara BAM 21. HD 2023/1281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947045500)
+
 Davacı vekili dava dilekçesinde özetle; davacı aleyhine borçlu olduğu iddiasıyla icra takibi başlatıldığını, icra takibinin davacının 18/03/2015 tarihinde davalı ... Bankası ile imzaladığı kefalet sözleşmesine dayandığını, dayanak kefalet sözleşmesinin kanunun emrettiği şekil şartlarına uygun olarak kurulmadığını, şekil şartına uygun kurulmayan sözleşmenin hüküm doğurmayacağını, icra takibine esas sözleşmenin kefalet tutarı, para cinsi, kefalet tarihi ve kefaletin daha önceki borçları karşılayıp karşılamadığını belirten hanelerin davacı tarafından kendi el yazısı ile doldurulmadığını, müvekkilinin bankaya oğlunun iş yapacağı ....
 
 …
@@ -186,6 +200,8 @@ temerrüt 14/05/2015 tarihinde oluşmuş ise de icra takibindeki talep de nazara
 borçlunun borcunun bulunduğu, davacının da ipotek senedi kapsamında ipotek limitince sorumlu olduğu, gayrinakit çek depo talebinden kaynaklı taleple ilgili olarak ipotek senedinin dayanağının asıl borçlunun kredi sözleşmesi kapsamında borcuna ilişkin olduğu, genel kredi sözleşmesinde çek deposuna ilişkin hüküm bulunmadığından asıl borçlunun çek deposundan sorumlu tutulamayacağı, bu haliyle davacı ipotek verenin de sorumlu olamayacağı, davacının tazminat talebinde bulunmuş ise de; davalı tarafça kötü niyetle takibe geçildiği hususu kanıtlanamadığı, nakit alacaklar yönünden nispi harç hesaplanmış ve nispi vekalet ücreti, gayrinakit alacak yönünden maktu harç hesaplanmış ve maktu vekalet ücretine takdir edilmesi gerektiği gerekçesiyle asıl davada davanın kabulüne, davacının Ankara 29.
 
 ## Kayseri BAM 6. HD 2023/1093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909988600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında; "...Mahkememizce dosya arasına getirtilen tüm kayıt ve belgeler, bilirkişi raporları, icra takip dosyaları ve Kayseri 3. Aile Mahkemesi'nin 2021/180 Esas sayılı dosyası bir bütün halinde değerlendirildiğinde; Kayseri 2.
 

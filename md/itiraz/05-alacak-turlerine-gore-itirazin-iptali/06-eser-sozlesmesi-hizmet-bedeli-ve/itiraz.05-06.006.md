@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2026/158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194686200)
+
 Mahkeme hükmün gerekçe kısmında, taraflar arasında teslim süresine ilişkin bir süre tespit edilmediği, davacı-karşı davalı tarafça eksik yapılan iş bedelinin 64.213,36 TL olarak tespit edildiği ve yine davalı karşı davacı tarafça 3.113,33 TL fazla ödeme yapıldığı göz önüne alınarak toplam 67.326,77 TL davacı-karşı davalıdan tahsiline, yoksun kalınan kira bedeli talebi itibariyle yapılın otel olduğu, otel olarak bir işletmenin faaliyete geçmesinin birçok kamu kurum ve kuruluşlardan izin gerektiği, iklimlendirme sisteminin geç yapılmasına bağlanamayacağından bu talebin reddine karar verildiği belirtilmiştir. Karşı dava taleplerinde açıkça eksik iş bedellerin tahsiline ilişkin açık bir talep bulunmamaktadır. Ancak Mahkemece eksik iş bedeli itibariyle bir talep bulunduğunu kabul ediyor ise, bunu gerekçesinde açıklaması gerekmektedir. Öncelikle mahkemenin karşı davacı tarafından eksik iş bedeli talebine ilişkin dava bulunup bulunmadığı hususu belirlenmesi, gerekçesi ile açıklanması gerekmektedir. Mahkeme talep ile bağlı olduğundan bu hususta inceleme yapmadan yazılı şekilde hüküm vermiş olması doğru değildir.
 Ayrıca, asıl davada davacı yüklenici iş bedel alacağına ilişkin icra takibinde bulunmuş, davalı borçlu itiraz etmesi üzerine yargılamaya konu itirazın iptali davası açılmıştır. İş bedeli, yüklenicinin yaptığı ve iş sahibinin yararına olan, ayıpsız ve eksiksiz imalatın bedeli yüklenicinin alacak hanesine yazılır. Mahkemece, asıl dava konusu itibariyle tespit edilmesi gereken bir hususta, ayrıca eksik iş bedeli belirlenemez. O halde, yüklenicinin asıl dava dosyasında yapılacak hesaplamada yapmış olduğu işin bedeli itibariyle ayıpsız ve eksiksiz imalat bedelini talep edebileceğinden, karşı dava ile talep edilmez. Mahkeme karşı dava ilişkin bu husustaki hükmü hatalı olmuştur. Karşı dava dilekçesi ile yüklenicinin işi süresinde bitirmemesi sebebiyle mahrum olduğu kazanç kaybının tahsilini talep etmiştir. Mahkeme, otelin faaliyete geçmesinde birçok kamu kurumundan izin gerekmesinden dolayı zararın oluşmadığını belirterek davanın reddini talep etmiştir.
 
@@ -34,6 +36,8 @@ Taraflar arasında sözleşme ilişkisi, sözlü, yazılı olarak kabul edilsin 
 
 ## İstanbul BAM 15. HD 2026/116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193002100)
+
 Davacı ... vekili dava dilekçesi ile ; davacı ... şirketi ile arsa sahibi dava dışı ......... Koop. İle kat karşılığı inşaat sözleşmesi yapıldığını ve davaya konu ... konut projesine başlandığını, bu kapsamda davalı ... şirketi ile B/1 ve B2 Blok mekanik tesisat işlerine ilişkin 23/03/2007 tarihli sözleşme imzalandıklarını, bu sözleşmeden sonra ek protokol ile de sözleşme konusu bloklarda arsa sahiplerine ait dairelerin mekanik tesisat işlerinin de davalı ... tarafından üstlenildiğini, davalının bu sözleşme hükümleri gereği alacak iddiası ile davacı aleyhine Üsküdar ....
 
 …
@@ -44,6 +48,8 @@ Birleşen 3 ATM 2011/612 E. Sayılı dosyada; davacı yüklenici yan, davalı y�
 Birleşen Kadıköy 1 ATM 2011/604 E. Sayılı dosyasında ise; davacı iş sahibi, yukarıda zikredilen diğer birleşen dava olan Kadıköy 3. ATM 2011/612 E sayılı dosyasına konu edilen Üsküdar 6. İcra Müdürlüğünün ... E sayılı dosyasından dolayı; borçlu olmadığının tespitini talep etmiş, dosya kapsamında alınan bilirkişi raporları ile ve yukarıda da izah edildiği gibi, yüklenicinin bu icra dosyası ile talep edebileceği alacağının 471.340,26 TL olarak tespit edilmiş olması karşısında yüklenici icra takibinde asıl alacak olarak 665.718,96 TL talep etmiş olduğundan bakiye 194.37870 TL sinden borçlu olunmadığının tespitime karar verilmesi gerekirken, mahkemece iş sahibinin ayıplı işler sebebi ile sigorta şirketinden tahsil ettiği 29.963,29 TL mahsup edilmeksizin; iş sahibinin icra takibinde 224.341,99 TL lik kısmı kadar borçlu olunmadığının tespitine karar verilmesi hatalı olmuştur.
 
 ## İstanbul BAM 16. HD 2026/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193147400)
 
 Davalı vekili cevap dilekçesinde özetle;
 Taraflar arasında, müvekkilinin dorselerini davacının garajına koyması konulu bir garaj kira sözleşmesi imzalandığını, sözleşmenin dorselerin davacının garajına koymasıyla başlayacağını kararlaştırıldığını, 18.01.2023 tarihinde 8 dorse ile garaja giriş yapıldığını ve sözleşme bu tarih itibariyle başladığını, ,işbu sözleşmede garaj kira bedeli olarak aylık 15.000 TL + KDV olarak belirlendiğini, taraflar bu bedelin 18.01.2024 tarihine kadar 1 yıl süreyle geçerli olacağı ve devam eden yıllarda kira bedeline %10 artış uygulanacağı konusunda anlaştıklarını, bu suretle 18.01.2023 tarihinden , 18.01.2024 tarihine kadar kira bedeli aylık 15.000 TL+KDV olmak üzere toplam 17.700 TL olduğunu, 18.01.2024 tarihinden itibaren 18.01.2025 tarihine kadar geçerli kira bedeli aylık KDV dahil 23.364 TL olduğunu, Davacının davaya konu ettiği faturalarının 17.02.2023 tarihinde .... nolu ve 15.000 TL bedelli faturanın dorselerin garaja konulmasından bir önceki aya ilişkin kesildiğini, yine 17.02.2023 tarihli ve .... nolu faturanın da müvekkilinin Ocak ayında garajı 18.01.2023 tarihinde kullanmaya başlamasına rağmen 30 gün üzerinden kesildiğini, davalı yine anlaşılamayan biçimde kira bedeline sözleşmeye
@@ -80,6 +86,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İstanbul BAM 53. HD 2026/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194708100)
+
 Davacı vekili, müvekkili şirketin bina cephe sistemleri yapım işiyle faaliyet gösterdiğini, bu kapsamda davalı şirkete ticari ilişkileri çerçevesinde çeşitli işler yaptığını ve karşılığında faturalar düzenlediğini, davalı aleyhine 20.03.2013 tarihli 82.634,98 TL, 24.05.2013 tarihli 186.560,77 TL, 23.07.2013 tarihli 49.060,66 TL ve 27.12.2013 tarihli 89.838,10 TL bedelli toplam dört adet faturadan doğan bakiye alacaklara dayanılarak İstanbul Anadolu 18. İcra Müdürlüğü’nün ...
 
 …
@@ -94,6 +102,8 @@ Aktif husumet yokluğu, davanın esasına girilmeksizin öncelikle değerlendiri
 
 ## İstanbul BAM 15. HD 2026/60 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190710300)
+
 Kaldırma kararı sonrasında, Mahkemece yeniden yapılan yargılama neticesinde istinafa konu kararla; Davacı ile davalı arasında 13.10.2017 tarihli eser sözleşmesi akdedildiği, düzenlenen sözleşme gereği davacı tarafından işin zamanında tamamlandığı, faturaların davalıya tebliğ edildiği, davalı tarafından sözleşmeye aykırı davranılması nedeniyle sözleşme gereği kararlaştırılan cezai şartın ödenmediği iddiası ile İstanbul 8 İcra Müdürlüğü'nün ......... Esas sayılı dosyasında icra takibi başlatıldığı ve davalı borçlunun itirazı üzerine takibin durduğu, itirazın iptali ile takibin devamına ilişkin talepte bulunulduğu, İstanbul 12.
 Asliye Ticaret Mahkemesinin 2019/67 Esas sayılı dosyası ile davacının bakiye 68.802,00 TL alacağının yıllık %8 gecikme faizi ile birlikte davalıdan tahsilini talep ettiği, mahkemece bakiye alacağın kabulüne, gecikme faizinin kısmen kabulüne karar verildiği, mahkemenin 2019/67 Esas 2022/414 Karar sayılı kararında "... davacı şirketin sözleşme ile kararlaştırılan işleri ve fazla işleri yapmış olduğu, eksik iş bulunmadığı, davalı tarafından yapılan işlerin ayıplı olduğu ve geç teslim edildiği ileri sürülmüş ise de, taraflar arasındaki yazışmalar ve ihtarnameler göz önüne alındığında, sözleşmenin 3.2. maddesinde belirlenen sürede iş sahibi davalının yüklenici davacıya göndermesi gereken grafikleri, görsel ürünlerin ebatlarını göndermediği, bu halde gecikmenin davacıdan kaynaklanmadığı, davacının edimini yerine getirebilmesi bakımından sözleşme ile davalıya yüklenen işbirliği yükümlülüklerini yerine getirmeyerek, alacaklı temerrüdünün oluştuğu, davalı kusuru ile gecikmenin meydana gelmesi nedeniyle davalının geç teslim iddiasının yerinde olmadığı, açık nitelikteki ayıpların ise giderildiği..." yönünde tespitte bulunulduğu, her ne kadar İstanbul 12.
 Asliye Ticaret Mahkemesinin 2019/67 Esas, 2022/414 Karar sayılı kararına karşı istinaf yasa yoluna başvurulmuş ve verilen karar kesinleşmemiş ise de; alınan bilirkişi heyet kök ve ek raporunda davacının bakiye 68.802,40 TL tutarında davalı taraftan alacaklı olduğu, taraflar arasında geçerli olan sözleşmeden kaynaklı davalı tarafın edinimini yerine getirmediğinden 13.10.2017 tarihli sözleşmenin 6.2. maddesine göre cezai şarta davacının hak kazanmış olacağının bildirildiği; taraflar arasında uyuşmazlığa konu sözleşmenin feshedilmediği, yani ayakta olduğu, davacı tarafın geçerli bir sözleşmenin hükmü gereğince anlaşmaya aykırı davranış nedeniyle cezai şart talep etmesi karşısında, somut olayda istenen cezanın TBK. m.
@@ -105,6 +115,8 @@ Hukuk Dairesinin 2024/1082 Esas, 2025/386 Karar sayılı ilamından hareketle ö
 İSTANBUL 3. ASLİYE TİCARET MAHKEMESİ'nin 21/02/2025 tarih ve 2023/465 Esas, 2025/130 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2026/49 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192082300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "... davacı şirket ile dava dışı ... arasında vekalet sözleşmesi bulunduğu, davacı şirketin vermiş olduğu vekaletname ile dava dışı ... tarafından dava konusu aracın davalı şirkete satışının yapıldığı, davacı iddiasına göre satış bedelinin davacı şirkete ödenmediği, bu durumda davalı yanın eldeki davada pasif husumet ehleyitenen bulunmadığı, davada husumetin vekâlet verenin haklı menfaatlerini gözetip, sadakat ve özen yükümlülüğü altında olan dava dışı ...'a yöneltilmesi gerektiği, bir an için davalı yana husumet yöneltilebileceği kabul edilse bile, gerek soruşturma dosyası kapsamı, gerekse yargılama dosyamızda toplanan delillere göre davacı iddialarının kanıtlanamadığı, araç satışının tehdit ve şantajın etkisi altında yapıldığına ilişkin, satış işleminin tarafı olan ve mahkememizce tanık olarak dinlenen ...'ın diğer taraf tanıklarının anlatımları ile çelişen anlatımları dışında delile ulaşılamadığı anlaşıldığından davanın dava şartı yokluğu nedeniyle usulden reddine" karar verilmiştir.
 
@@ -118,6 +130,8 @@ Davacı tarafça, davalı şirket yetkilisinin satış sözleşmesinde yer alan 
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2026/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191368500)
 
 Davacı vekili, müvekkil şirket ile davalı şirket arasında mevcut ticari ilişki ve taraflar arasındaki mutabakat uyarınca davalıya ürün satışı gerçekleştirildiğini, bu satış karşılığında düzenlenen faturalar kapsamında 10.841,25 TL tutarında bakiye alacağın kaldığını ve borcun bugüne kadar ödenmediğini, bu nedenle öncelikle Beyoğlu 34. Noterliği’nin 27/03/2019 tarih ve ... yevmiye numaralı ihtarnamesi ile davalıya ödeme ihtarında bulunulduğunu, ancak ihtarnameye rağmen herhangi bir ödeme yapılmaması üzerine İstanbul 24. İcra Müdürlüğü’nün ...
 
@@ -137,9 +151,13 @@ Taraflar arasındaki elektronik posta yazışmaları incelendiğinde ise, yazı�
 
 ## İzmir BAM 6. HD 2025/3111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183040100)
+
 Somut olayda; Dava, yazlık evin tamiratı (eser sözleşmesi) nedeniyle açılan itirazın iptali davasıdır. Gelen kayıtlardan davacının tacir değil esnaf olduğu, sözleşmenin yazlık evin tamiratına ilişkin olduğu, ticari işletmeyle ilgiliği olmadığı anlaşılmıştır. Buna göre; dava TTK'nun 3 ve 4.maddelerine göre ticari dava değildir. Bu durumda uyuşmazlığın HMK'nun 2.maddesi gereğince genel görevli asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 13. HD 2025/2206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186961500)
 
 Davalı tarafından ileri sürülen istinaf sebepleri; dava konusu takipte alacağın sebebinin, kaparo iadesi değil cari hesap alacağı olarak gösterildiği, davacının bu sebeple bağlı olduğu, dayanak belgelerin takip dosyası ekinde sunulmadığı, davacının sunduğu 80.000,00-TL'lik dekont üzerinde kaparo açıklaması değil, kredi kapaması açıklaması bulunduğu, davanın reddi gerektiği yönündedir.
 Dava konusu takip dosyası kapsamından, davacının davalı aleyhine 80.000,00-TL cari hesap alacağı açıklaması ile ilamsız takip başlattığı, takip dayanağı belgenin icra dosyası içerisinde bulunmadığı, öte yandan davacının incelenen ticari defter ve kayıtları kapsamından davalı ile olan ticari ilişkisini kendi defterlerinde açık hesap üzerinden yürütüğünün ve davalıya havale yolu ile yaptığı 80.000,00-TL ödemeyi de (havale açıklaması ile birlikte) bu açık hesaba davalı aleyhine borç kaydettiğinin anlaşıldığı, ticari ilişkinin açık hesap üzerinden yürütülmesi ve ifa edilmeyen araç satışından doğduğu iddia olunan iade borcunun defterde kayıtlı olması, takip tarihi itibariyle bakiye açık hesap alacağının da 80.000,00-TL görünmesi karşısında, davacının takip talebinde açık hesaba dayanmasının ve itirazın iptali davasında da bakiye açık hesabın dayanağını teşkil eden temel ilişkiye dayanmasında usulsüzlük bulunmadığı, davalının takipte talep edilen alacak ile davada talep edilen alacağın aynı olmadığına ve takibin usulsüz olduğuna yönelik istinaf sebebinin yerinde olmadığı anlaşılmıştır.

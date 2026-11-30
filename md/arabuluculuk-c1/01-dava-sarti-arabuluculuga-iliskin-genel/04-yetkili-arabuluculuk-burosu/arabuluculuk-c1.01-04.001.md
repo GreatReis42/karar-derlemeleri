@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2021/4337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680824600)
+
 Arabuluculukta yetki itirazına ilişkin olarak açılan davada Rize 1. Sulh Hukuk ve İstanbul Anadolu 2. Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
 
 Rize 1. Sulh Hukuk Mahkemesince, yetki itirazını sunan 6175 sicil numaralı Arabulucu ...'in İstanbul Arabuluculuk Bürosuna kayıtlı olduğu, Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği 25. maddesine göre dava şartı olarak arabulucukta, arabuluculuk faaliyetinde yetki itirazına ilişkin inceleme yapılırken mahkemece atamayı yapan büro değil görevlendirilen arabulucunun listesine kayıtlı bulunduğu komisyon dikkate alınır hükmü uyarınca Arabulucu ...'in bulunduğu komisyonun İstanbul olduğu gerekçesiyle yetkisizlik kararı verilmiştir.

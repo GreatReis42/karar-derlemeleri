@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/4983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58237900)
+
 Borçlu hakkında genel haciz yoluyla yapılan takip sonucunda Emekli Sandığı’ndan almakta olduğu emekli maaşına haciz konulmuş ise de Eskişehir 3.İcra Hukuk Mahkemesi’nin 20.11.2009 tarih ve 2009/970-952 sayılı kararı ile borçlunun emekli maaşının 1/4'nün haczine muvafakat etmesi nedeniyle bu miktar üzerinden haczin devamına karar verildiği görülmüştür. Bu bağlamda icra mahkemesi kararları kesin hüküm niteliğinde değil ise de birbirlerine karşı kesin hüküm ifade edeceğinden mahkemece anılan karar dikkate alınarak borçlunun haczedilmezlik şikayeti hakkında karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/4618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57928700)
 
 Hal böyle olunca; icra mahkemesi kararları kesin hüküm niteliğinde değil ise de, kesinleşen bir icra mahkemesi kararı, aynı konudaki diğer bir icra mahkemesi kararına karşı takip hukuku açısından kesin hükmün sonuçlarını doğurur. Mahkemece, takipte taraf olmayan V. C. yönünden pasif husumet yokluğu nedeniyle, D.S.yönünden ise, aynı konuda, Karşıyaka 2.İcra Mahkemesinin 17/11/2008 tarih ve 2008/688 E.-681 K.sayılı kesin hüküm niteliğindeki kararı gözetilerek şikayetin reddi gerekirken yazılı gerekçe ile kabulüne karar verilmesi isabetsizdir.
 
@@ -34,11 +38,15 @@ SONUÇ : İhale alıcısı D. S.vekili ve V. C.’in temyiz itirazlarının kıs
 
 ## Yargıtay 12. HD 2010/19440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67155600)
+
 Her ne kadar icra mahkemesi kararları kesin hüküm oluşturmaz ise de, alacaklının şikayeti nedeniyle aynı konuda verilen önceki kararın kesinleşmesi halinde, karardaki şartlar yerine getirilmediği sürece, daha sonra verilmiş olan bu karara karşı kesin hükmün sonuçları doğar. O halde mahkemece, "cebri icra vukuu" koşulunun gerçekleşip gerçekleşmediği araştırılarak bu husus yerine getirilmemiş ise, alacaklının şikayetinin kesin hüküm nedeniyle reddi gerekirken eksik inceleme ile kabulü isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/14669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63642000)
 
 Her ne kadar, icra mahkemesi kararları genel hükümlere göre yapılan yargılamalar yönünden kesin hüküm oluşturmaz ise de; aynı konuda icra mahkemesince verilen önceki kararın kesinleşmesi halinde bu karar, daha sonra verilmiş olan icra mahkemesi kararına karşı kesin hükmün sonuçlarını doğurur. Mahkemece Sincan İcra Hukuk Mahkemesinin 2009/287 Esas, 2009/312 karar sayılı ilamının kesinleşmesi beklenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçelerle şikayetin kabulü ile haczin kaldırılması yönünde hüküm tesisi isabetsizdir.
 
@@ -46,11 +54,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/9016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66025100)
+
 Her ne kadar icra mahkemesi kararları kesin hüküm oluşturmaz ise de; borçlunun şikayeti nedeniyle aynı konuda verilen önceki kararın kesinleşmesi halinde, daha sonra verilmiş olan bu karara karşı kesin hükmün sonuçları doğar. O halde mahkemece borçlunun şikayetinin kesin hüküm nedeniyle reddi yerine yazılı gerekçe ile reddi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2010/8483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65553400)
 
 Her ne kadar icra mahkemesi kararları kesin hüküm oluşturmaz ise de, aynı konuda verilen önceki kararın kesinleşmesi halinde daha sonra verilmiş olan karara karşı kesin hükmün sonuçlarını doğurur. Ancak somut olayda gözlendiği gibi her haciz yeni bir şikayet hakkı doğuracağından icra dosyasının incelenmesinde haczin yenilendiği, borçlu vasinin kıymet takdiri işleminin tebliği ile bu hacze muttali olduğu anlaşılmakla haczedilmezlik şikayeti süresindedir.
 
@@ -60,11 +72,15 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2010/5395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64081500)
+
 Bu durumda, mahkemece, öncelikle anılan kararın kesinleşip kesinleşmediği araştırılıp, kesin hüküm oluşturup oluşturmadığı değerlendirilmelidir. Kesin hüküm oluşmadığı sonucuna varılması halinde ise, 5393 Sayılı Yasanın 15/son maddesi uyarınca, hacze konu aracın fiilen kamu hizmetinde kullanıp kullanılmadığı konusunda tarafların delilleri toplanarak, gerektiğinde bilirkişi incelemesi de yaptırılmak suretiyle oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yazılı gerekçe ile şikayetin reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/2210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64806900)
 
 3.kişi şikayetçinin yapılan haciz sırasında yapmış olduğu istihkak iddiası üzerine icra müdürlüğünce 01.04.2009 tarihinde dosyanın İİK.nun 97.maddesi gereğince “takibin devamı” yada “takibin taliki” hususunda bir karar verilmek üzere icra mahkemesine gönderildiği, Konya 3.İcra Mahkemesi'nin 03.04.2009 tarih 2009/331 E. - 2009/370 K. sayılı kararı ile deliller değerlendirilerek 3.kişiye dava açması için süre verilerek "takibin devamına" şeklinde karar verildiği anlaşılmaktadır. BU durumda şikayetçi 3.kişinin karar doğrultusunda ve İİK.nun 97/6. maddesi uyarınca "istihkak davası" açması gerekirken, sözü edilen kararda değerlendirilen hususta yeniden doğrudan icra mahkemesine başvurması usulsüz olduğundan, mahkemece aynı konuda kesin hüküm nedeni ile şikayetin reddine karar vermek gerekirken yazılı gerekçe ile şikayetin kabulüne karar verilmesi doğru değildir.
 
@@ -72,11 +88,15 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2009/13794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69025200)
+
 Her ne kadar icra mahkemesi kararları kesin hüküm oluşturmaz ise de, aynı konuda verilen önceki kararın kesinleşmesi halinde daha sonra verilmiş olan karara karşı kesin hükmün sonuçlarını doğurur. O halde mahkemece borçlunun Alanya 2.İcra Müdürlüğü’nün 2004/1072 esas dosya yönünden haczedilmezlik şikayetinin kesin hüküm nedeniyle reddi yerine yazılı gerekçe ile kabulü isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin Temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/8195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68205500)
 
 Somut olayda ödeme emrinin 01.02.2008 tarihinde tebliğ edildiği, şikayetçinin yasal süreden sonra 07.02.2008 tarihinde icra mahkemesince başvurduğu görülmekle, şikayetin süre yönünden reddi yerine işin esasına girilerek kesin hüküm nedeniyle reddine karar verilmesi isabetsiz ise de istem sonuçta reddedildiğinden kararın onanması yoluna gidilmiştir.
 
@@ -84,17 +104,23 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkem
 
 ## Yargıtay 12. HD 2008/15258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70799300)
+
 Borçlu S. K. hakkında yürütülen icra takibi safhasında borçlunun malları üzerinde haciz uygulanırken üçüncü şahsın istihkak iddiası üzerine icra müdürlüğünce İİK.nun 97. maddesi gereğince takip dosyası icra mahkemesine sunularak "takibin devamına veya talikine" karar verilmesi istenmiştir. Mahkemece takibin devamına karar verildikten sonra üçüncü şahıs tarafından görülmekte olan istihkak davasının açıldığı anlaşılmıştır. Bu durumda mahkemece uyuşmazlığın istihkak prosedürüne göre genel hükümler çerçevesinde görülmesi gerekirken, istihkak iddiasının kesin hüküm nedeniyle reddine şeklinde karar verilmesi isabetsizdir.
 
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/7936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71695300)
+
 Bu nedenle borçlu vekilinin 17.12.2007 tarihli ve görülmekte olan bu davaya konu dilekçesi hakkında karar verilmeden önce yukarıda sözü edilen icra mahkemesi kararının önmesele olarak kabulü ve sonucunun beklenmesi zorunludur.Zira, icra mahkemesi kararları birbirine karşı kesin hüküm teşkil ederler. O halde, mahkemece sözü edilen karar kesinleşmeden şikayetin sonuçlandırılması ve yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/22018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74974200)
 
 Alacaklının takibine dayanak yaptığı Ankara 15. Asliye Hukuk Mahkemesi’nin 1997/475 E. 2000/345 K. Sayılı ilamı 21.02.2001 tarihinde kesinleşmiştir. Bu nedenle somut olayda İİK.nun 40. maddesinin uygulama yeri bulunmadığı gibi icra mahkemesinin karar gerekçesinde yer alan açıklamanın da somut olayla ilgisi yoktur. Borçlu tarafça ilamda yazılı vekile ödeme emri çıkarılmadığından icra mahkemesine yapılan başvuru sonucunda mahkemece icra emri de dahil olmak üzere borçluya yapılan tebliğ işlemlerinin iptaline 03.06.2004 tarihinde 2004/221 E. 490 K. Sayılı dosya ile karar verildiği görülmüştür. Borçlu vekiline ikinci kez usulüne uygun olarak icra emri çıkarılması ve tebliğ edilmesi için önceki kararın kesinleşmesi gerekmez ne var ki incelenen icra dosyasında icra mahkemesinin tebligatın iptaline ilişkin kararında 15.06.2004 tarihinde kesinleştiği görülmüştür.
 İkinci kez tebliğ olunan icra emrine karşı borçlunun yeniden ikinci defa itiraz ve şikayet hakkı doğduğundan icra mahkemesince yapılması gereken iş şikayet nedenleri incelenip daha önce kesinleşen aynı konudaki kararda hüküm altına alınan konularda vereceği karara kesin hüküm teşkil edebilecek hususlarda irdelenerek bir karar vermekten ibaretken, İİK.nun 40. maddesinden bahisle eksik inceleme ile takibin durdurulmasın karar verilmesi isabetsizdir.
@@ -103,17 +129,23 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/20167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72391200)
+
 Büyükçekmece icra mahkemesinin 21.2.2006 tarih ve 2006/144 E. 2006/152 K. sayılı dosyasında borçlunun şikayetlerinin incelenip reddedilmiş olması görülmekte olan bu davada (önceki kararda hükme bağlanan ve böylece kesin hüküm teşkil edenler dışındaki) şikayet ve itiraz nedenlerinin incelenmesine engel teşkil etmez. borçluya yeniden ödeme emri tebliğ edilmesi adı geçene itiraz hakkı tanıdığı için başvurunun yukarıdaki kurallar dairesinde incelenerek sonuçlandırılması gerekirken istemin süreden reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/5984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72768700)
+
 Şikayetçi R..'nin bir kısım borçlularla birlikte aynı iddialarla 02.10.2006 tarihinde icra mahkemesine başvurmuştur. Bu başvurusu, Mahkemenin 2006/778 E. 2006/990 K. sayılı kararı ile sonuçlandırılmıştır. Bu durum karşısında 03.10.2006 tarihinde aynı konudaki şikayetinin kesin hüküm nedeniyle reddi gerekirken yazılı gerekçeyle kabulü isabetsiz olduğu gibi kabule göre de; adı geçenin şikayet dilekçesinde 5.187,52 YTL asıl alacak ve faizini kabul ettiği halde HUMK'nun 74.maddesine aykırı olarak bu talebi aşılarak 2.075,11 YTL'den sorumlu olduğu yönünde hüküm kurulması da doğru görülmemiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/3790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75061500)
 
 Menfi tespit davasının davalısı çek arkasında alacaklıdan bir önceki ciranta konumunda bulunan ....'dur. Bu davada, taraf olmayan alacaklı yönünden takibe konu çekin iptali kararı kesin hüküm oluşturmayacağı için mahkemece şikayetin reddi yerine takibin iptaline karar verilmesi isabetsizdir.
 
@@ -132,6 +164,8 @@ Davalı tarafça cevap dilekçesi sunulmadığı görülmüştür.
 Bilindiği üzere, İcra ve iflas hukuku, alacaklının, Devlet kuvveti yardımı ile alacağına nasıl kavuşacağını düzenleyen bir hukuk dalıdır. Bu hukuk dalının amacı, bir yandan takip alacaklısının alacağına kavuşması için borçlu veya üçüncü kişilerin çıkarabilecekleri zorlukları ortadan kaldırmak, diğer yandan kötüniyetli takiplere karşı takip borçlusunun kendisini korumasını sağlayacak hukuki çareler bulmak, bu arada takipten etkilenen üçüncü kişilerin menfaatlerini korumak, takip işlemlerinin yapılması sırasında insan hak ve hürriyetlerinin ihlal edilmesini önlemektir. İcra iflas hukukunun en önemli kaynağı İcra ve İflas Kanunu olup, bu Kanun, icra ve iflas takibinin başlangıcından sonuçlanmasına kadar uygulanması gereken usul hükümlerini düzenlemektedir. İcra mahkemesi, önüne gelen itiraz ve şikayetleri, İcra ve İflas Kanunu'nda düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından kesin hükme bağladığından, anılan mahkemenin kararları kural olarak maddi anlamda kesin hüküm niteliği taşımaz. İcra mahkemeleri, uyuşmazlıkları İcra İflas Kanunu ve genel anlamda takip hukuku çerçevesinde değerlendirir ve sadece icra takibinin sonuçlanmasına odaklıdır.
 
 ## İstanbul BAM 13. HD 2026/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203628000)
 
 Davacı vekili dava dilekçesinde özetle; ...sermayesinde bulunan %40 hissenin ...'e satışına ilişkin 30/03/1998 tarihli sözleşmeye ek 21/04/1999 tarihli sözleşme uyarınca 30/03/2000 tarihinde ödenmesi gereken toplam 16.643.000,00-USD ana para+faiz tutarındaki ikinci taksit bedelinin alıcı tarafından 03/04/2000 tarihinde, 4 gün gecikmeli olarak ödendiğini, vadesinde ödenmeyen taksit borcu için tahakkuk ettirilen 226.950,00-EUR cezai şart ve 16.811,00-USD gecikme faizinin, müvekkili idarenin 18/04/2000 tarihli yazısı ile alıcı ...'den istenildiğini, ancak ...'in 24/04/2000 tarihli yazısında taksit bedeline ilişkin havalenin 30/03/2000 tarihinde yapıldığını, dolayısıyla herhangi bir gecikmenin olmadığını ileri sürerek bu tutarları ödemediğini, müvekkili idare tarafından ...'e gönderilen 03/05/2000 tarihli yazıda söz konusu tutarların ödenmemesi halinde yasal yollara başvurulacağının bildirildiğini, bu yazıda verilen sürenin sona erdiği 16/05/2000 tarihine kadar yine bir ödeme yapılmadığını, bunun üzerine müvekkili idarenin, toplam 243.761,00-USD alacağının banka tarafından düzenlenen teminat mektubundan tazmini için 02/06/2000 tarihinde bankaya bildirimde bulunulduğunu, ancak banka
 tarafından teminat mektubunun 30/03/2000 tarihinde ödendiği belirtilerek, herhangi bir ödeme yapılamayacağının bildirildiğini, müvekkili idare tarafından bankaya 09/06/2000 tarihinde tekrar yazı yazıldığını, ancak banka tarafından herhangi bir işlem tesis edilmediğini, bunun üzerine davalı banka aleyhine 250.273,00-USD'nin tahsili için ....
@@ -153,6 +187,8 @@ istinaf sebeplerinin gerekçeli kararda karşılandığı, aksi yöndeki istinaf
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144336600)
 
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; hükümde Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçelere, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kurallarına göre hukuki ilişkinin doğru nitelendirilmesine, İcra Mahkemelerinin önüne gelen itiraz ve şikayetleri, İcra ve İflas Kanunu'nda düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından kesin hükme bağladığından, anılan mahkemenin kararlarının kural olarak maddi anlamda kesin hüküm niteliği taşımamasına, dava konusu bono üzerindeki imzanın davalıya ait olduğunun tespit edilmiş olmasına göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde görülmemiştir.
 
@@ -177,6 +213,8 @@ Ayrıca; icra hakiminin inceleme ve araştırma yetkilerinin dar, taraflarca ile
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince DENİZLİ 1. ASLİYE TİCARET MAHKEMESİ'nin 17/11/2021 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129168800)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu bononun, davacı tarafından davalıya olan borcuna binaen verildiğini, davacının dava konusu bonodan dolayı taraflarına hiçbir ödeme yapmadığını, davacının dava dilekçesinde ileri sürdüğü üzere imzaya itirazların ödeme emrinin borçluya tebliğinden itibaren 5 gün içerisinde yetkili icra hukuk mahkemesine yapılması gerektiğini, davacı tarafından yapılan imzaya itirazın Gebze 2.
 
@@ -215,6 +253,8 @@ Davalı ... vekili ile davalı ... Şirketi vekilinin istinaf başvurularının 
 
 ## Gaziantep BAM 11. HD 2023/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881859500)
+
 Davalı vekili, yetki itirazlarının olduğunu, yetkili mahkemenin .......
 
 …
@@ -231,6 +271,8 @@ Mahkemece, davanın kabulü ile; davacının ...... şubesine ait ....... keşid
 
 ## İstanbul BAM 16. HD 2022/2083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842948100)
+
 İLK DERECE MAHKEMESİNİN KARARI: "....Davanın kabulü ile davacıların İstanbul Anadolu ... İcra Müdürlüğünün ...
 
 …
@@ -241,6 +283,8 @@ Mahkemece, davanın kabulü ile; davacının ...... şubesine ait ....... keşid
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2022/1272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847067200)
 
 Davacılar vekili dava dilekçesinde özetle; davalı alacaklı tarafından müvekkili ... aleyhine (Davacının ölümü sonrasında mirasçıları davaya devam etmiş olmakla) Trabzon 2.
 
@@ -254,6 +298,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacılar vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun HMK'nun 353/(1)-b-1. maddesi gereğince esastan reddine dair aşağıda belirtilen şekilde karar verilmiştir.
 
 ## Kayseri BAM 6. HD 2022/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762953800)
 
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ:Dava, davacılar adına tapuda kayıtlı taşınmazın tapu kaydına İflas Masası tarafından işlenen iflas şerhinin hukuka aykırı olduğunun tespiti ile bu iflas şerhinin kaldırılması istemine ilişkindir. İnceleme, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava konusu taşınmazın davacılar tarafından 22/01/2020 tarihinde dava dışı ... Yapı Kooperatifi'nden satın alındığı, taşınmazın satın alınmasından yaklaşık iki ay sonra İflas İdaresinin 11.10.2019 tarih 20 nolu kararı gereğince davalı ... Grup Yatırım A.Ş’nin iflası nedeniyle taşınmazın tapu kaydına iflas şerhi işlendiği, söz konusu işleminin hukuka aykırı olduğu gerekçesiyle söz konusu kararın kaldırılması amacıyla davacılar tarafından 15.10.2020 tarihinde Kayseri 3. İcra Hukuk Mahkemesi ... E.
 Sayılı dosyasıyla açılan davanın 31.03.20201 tarihinde “İflas idaresinin iflas masasının kanuni temsilcisi sıfatıyla iflas masasının menfaatlerini korumak ve masaya ait mal ve alacakların muhafazası için her türlü tedbiri almak zorunda olması sebebi ile tapu kaydına iflas şerhi işlenmesinde hukuka aykırı herhangi bir yön görülmediğinden şikayetin reddine” karar verildiği, söz konusu kararın Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesi 2021/851 E., 2021/826 K. sayılı kararıyla, mahkemenin kararının kesin kararlardan olduğundan istinaf başvurusunun usulden reddine karar verildiği, bunun üzerine davacılar tarafından eldeki davanın açıldığı, davalı Tasfiye Halinde ... Grup Yatırım A.Ş ile dava dışı ... Yapı Kooperatifi arasında kat karşılığı inşaat sözleşmesi düzenlendiği, ... Yapı Kooperatifi tarafından davalı şirket aleyhine Ankara 23. Asliye Hukuk Mahkemesi'nde açılan dava nedeniyle davalı İflas İdaresi tarafından tedbiren tüm taşınmazlar üzerine iflas şerhi konduğu, ancak işlem tarihi itibarıyla taşınmazın ...

@@ -122,7 +122,7 @@ Davacı vekili dava dilekçesinde; davacı ile davalılar arasında daire satı�
 
 …
 
-Davalılar vekili cevap dilekçesinde; dava konusu sözleşmenin tüzel kişi Şirket adına yetkilisi sıfatıyla imzalandığını, bu nedenle Yücel İnan'ın sorumluluğunun bulunmadığını, dava tarihi itibarıyla teslim süresinin dolmadığını, bu nedenle davalının temerrüdünün gerçekleşmediğini, davalının asıl talebi tapu iptalinin kabul edilmemesi halinde talep ettiği en yüksek banka faizi talebinin yersiz olduğunu, davacının taşınmazın 3. katın 24 numaralı bağımsız bölümü dava konusu olarak belirlediğini, ancak sözleşmede yer alan sol taraf en üstün altı olarak tanımlanan yer olmadığını, bu nedenle dava konusu edilen kat irtifakı ile tedbir konulan taşınmazın ilgisinin olmadığını belirterek davanın reddini savunmuştur.
+Davalılar vekili cevap dilekçesinde; dava konusu sözleşmenin tüzel kişi Şirket adına yetkilisi sıfatıyla imzalandığını, bu nedenle ...'ın sorumluluğunun bulunmadığını, dava tarihi itibarıyla teslim süresinin dolmadığını, bu nedenle davalının temerrüdünün gerçekleşmediğini, davalının asıl talebi tapu iptalinin kabul edilmemesi halinde talep ettiği en yüksek banka faizi talebinin yersiz olduğunu, davacının taşınmazın 3. katın 24 numaralı bağımsız bölümü dava konusu olarak belirlediğini, ancak sözleşmede yer alan sol taraf en üstün altı olarak tanımlanan yer olmadığını, bu nedenle dava konusu edilen kat irtifakı ile tedbir konulan taşınmazın ilgisinin olmadığını belirterek davanın reddini savunmuştur.
 
 …
 

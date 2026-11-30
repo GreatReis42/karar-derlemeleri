@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 19. HD 2021/2411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712075300)
+
 …
 
 : Taraflar arasında kripto para alım satımıyla ilgili akdi ilişki kurulduğu hususunda uyuşmazlık yoktur. Uyuşmazlık, davalı şirketin bu akdi ilişki kapsamında yaptığı işlemler sebebiyle davacının zararının oluşup oluşmadığı, davaya konu edilen bedelin çekilmesi nedeniyle davalı şirketin kusurunun bulunup bulunmadığı, çekilen bu miktar yönünden yapılan icra takibine itirazın iptalinin gerekip gerekmediği, taraflar arasındaki uyuşmazlığın çözümünde hangi mahkemenin görevli olacağı hususundadır. İlk derece mahkemesince, " ...27 Haziran 2013 tarih ve 28690 sayılı Resmî Gazetede 6493 sayılı “Ödeme ve Menkul Kıymet Mutabakat Sistemleri, Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkında Kanun” yürürlüğe girdiği, ödeme ve elektronik para hizmetlerine bir mevzuat alt yapısı oluşturulmaya çalışıldığı belirtilmiş olup, dava dilekçesi içeriğinden, davacının yatırım/ kazanç amaçlı söz konusu kripto parayı satın aldığı anlaşılmaktadır. Vergi müdürlüğünden celbedilen müzekkere cevabına göre davacı tacir değildir.
@@ -32,10 +34,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Dairemiz ilk derece mahkemesi kararı
 
 ## İstanbul BAM 15. HD 2021/2238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706959900)
+
 Blok önünde bulunan duvarın ayıplı ifa nedeniyle çatlaklar oluşan ve çökme tehlikesi bulunan duvarın onarılması gerektiği site imar ve inşasını yapan ... şirketine bildirilmesi üzerine ... A.Ş ve grup şirketi ... A.Ş yetkilileri tarafından mahallinde yapılan inceleme neticesi, müteahhit şirketin ayıba karşı hukuki sorumluluğunu da gözeterek malzemeleri kooperatif temin etsin duvarın onarımının işçiliğinin bila bedel yapılacağı hususunun müvekkil kooperatife beyan edildiğini, ... Sitesi ... Blok önünde bulunan duvarın onarılması işi için gerekli tüm malzemeler ve işçilerin yemek masrafları müvekkil kooperatifçe karşılandığını, tüm bu nedenlerle davacının, İstanbul ... İcra Müdürlüğü’nün ... esas sayılı dosyası ile müvekkili aleyhine başlattığı haksız ve kötü niyetli takip nedeniyle itirazın iptali davasının esastan reddini talep etmiştir. Mahkeme; " Yargıtay 15. Hukuk Dairesinin 2016/2300 E., 2017/1974 K., 09.05.2017 tarihli kararında "Somut uyuşmazlıkta davacı yüklenici ( sağlayıcı ) davalı ... yönetimi iş sahibi ise ( tüketici ), konumundadır. Bu durumda uyuşmazlığın eser sözleşmesinden kaynaklandığı gözetildiğinde tüketici mahkemesinde görülmesi zorunludur.
 Mahkemece görevsizlik sebebiyle dava şartı yokluğundan davanın reddine karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi doğru olmamış, kararın bozulması uygun bulunmuştur. " denilmiştir. Anılan Yargıtay krarı doğrultunda Mahkememiz dosyasında davalı ... yönetimi iş sahibi ise ( tüketici) konumunda olduğundan, 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 73. maddesine göre, tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğan uyuşmazlıklara ilişkin davalarda, Tüketici Mahkemesi görevli olduğundan 6100 Sayılı HMK.'nun 114(1) c maddesi gereğince dava dilekçesinin görev yönünden reddine, görevli Mahkemenin İstanbul Nöbetçi Tüketici Mahkemesi olduğunun tespitine karar verilmesi gerekmiştir." diyerek görevsizlik kararı vermiştir.
 
 ## İstanbul BAM 19. HD 2021/2031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700343800)
 
 …
 
@@ -46,6 +52,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Dairemiz ilk derece mahkemesi kararı
 
 ## İstanbul BAM 18. HD 2021/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680637000)
+
 A.Ş.'den temin ederek tüketiciye sattıklarını, bu durumda ... A.Ş. ithalatçı firma olarak garantör konumunda olduklarını, dolayısıyla ilgili telefonun ayıplı olmasından dolayı ... A.Ş.'nin sorumlu olduğunu, ithalatçı firma olan ... A.Ş. yetkili servis hizmetini kendisi sağlamakta, 13.06.2014 tarihli Satış Sonrası Hizmetler Yönetmeliği'nin 14. maddesi uyarınca "Üretici veya ithalatçılar, yetkili servis istasyonlarının ayrı bir tüzel kişiliği olsa dahi, satış sonrası hizmetlerin sağlanmasından ve yürütülmesinden yetkili servis istasyonları ile birlikte müteselsilen sorumludur." şeklinde de belirtildiği üzere ayıplı olan maldan uğranılan zararlardan yetkili servis ile ithalatçı konumunda olan firma müteselsilen sorumlu olduğunu, tüketicinin uğradığı zarardan dolayı sorumlu tutulan müvekkil şirketin, tüketicinin ayıplı maldan dolayı uğradığı zararı karşıladığını, Borçlar Kanunu'na göre müvekkil şirketin, ... A.Ş.'den temin ettiği malın ayıplı çıkmasından dolayı ödemek zorunda kaldığı bedelleri Borçlar Kanunu'na göre ithalatçı firma olan garantör şirket ...
 A.Ş.'ye rücu edebileceğini beyan etmiş, bu nedenlerle davanın kabulüne, davalının icra takibine yaptığı itirazın iptaline, yargılama gideri ve vekalet ücretinin davalı tarafa yükletilmesine, icra bedelinin yüzde 20'sinden az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir. Dosyada tensip zaptı hazırlanmadan ve dava dilekçesi davalı tarafa tebliğ edilmeden dosya karara çıkmıştır. İlk derece mahkemesince; Davacı ile dava dışı ... arasında yapılan cep telefonu satışı işleminin tüketici işlemi olduğu, davalı şirketin ithalatçı firma olduğundan tüketiciye karşı garantör konumunda olduğu, 13/06/2014 tarihli satış sonrası hizmetler yönetmeliği'nin 14. Maddesine göre ithalatçı firma olan davalının zarardan müteselsilen sorumlu olduğu, davacı tarafın dava dışı ...'e ayıplı ürün satışı sonrası ödediği bedelin iadesini talep ettiği, tarafların ticari olmalarının dayanak işlem olan cep telefonu satışına konu tüketici işlemini ticari dava mahiyetine dönüştürmeyeceği anlaşıldığından;
 
@@ -55,12 +63,16 @@ H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davacının istinaf
 
 ## İstanbul BAM 37. HD 2021/902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661061000)
+
 K A R A R Dava, bankacılık hizmetleri sözleşmesinden kaynaklanan alacağa dayalı takibe itirazın iptali talebine ilişkindir. İstanbul 3. Tüketici Mahkemesince, "... davacı ... Bankası A.Ş'nin 01.11.2005 tarihinde yürürlüğe giren 5411 sayılı Bankacılık Kanunu’mm 111. maddesi ile kurulan Tasarruf Mevduatı Sigorta Fonu kapsamında olduğu sabittir. Anılan maddede tasarruf mevduatı sigorta fonunun kuruluş gerekçesinin ve özelliğini tanımlamıştır. Aynı kanunun 142. maddesi ise “fon, fon bankaları ve faaliyet izni kaldıran bankaların iflas ve tasfiye idareleri tarafından açılacak hukuk davalarına Asliye Ticaret Mahkemelerince bakılır. O yerde birden fazla Asliye Ticaret Mahkemesi bulunması halinde bu davalar (1) ve (2) nolu Asliye Ticaret Mahkemelerince görülür hükmü getirilmiştir.” dolayısı ile bu kanun kapsamında açılan davalarda özel düzenleme ile görevli mahkemeler belirlenmiştir..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 1. Asliye Ticaret Mahkemesince ise, "... Açılan davanın itirazın iptali davası olduğu ve gerçek kişi davalının, kardeşi ...'ın üniversite taksitlerinin ödenmesi için ...
 Bankası AŞ ile Bankacılık Hizmetleri ve Kredi Kartı Sözleşmesi imzaladığı, davacı tarafın davasının dayanağının taraflar arasında kurulan Bankacılık işleminden kaynaklandığı, 6502 Sayılı Kanunun 3 maddesinin L. fıkrası uyarınca Tüketici işlemi olduğu davaya bakma görevinin Tüketici Mahkemesi'nin görev alanı kapsamında kaldığı, davanın 6502 Sayılı Kanunun yürürlüğe girdiği 28.05.2014 tarihinden sonra açıldığı ve de 6502 Sayılı Kanunun DİĞER HÜKÜMLER başlıklı 83.maddesinin 2.fıkrasında düzenlenen "Taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemez." hükmü karşısında müflis ... Bankası A.Ş' nin, Tasarruf Mevduatı Sigorta Fonu kapsamında olmasının da durumu değiştirmeyeceği değerlendirilmekle, 6100 sayılı HMK'nın 114/1-c ve 138. maddeleri gereği dosya üzerinden mahkememizin görevsiz olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir.
 5411 sayılı Bankacılık Kanununun 142. maddesinde "Fon, fon bankaları ve faaliyet izni kaldırılan bankaların iflas ve tasfiye idareleri tarafından açılacak hukuk davalarına asliye ticaret mahkemesince bakılır. O yerde birden fazla asliye ticaret mahkemesi bulunması halinde, bu davalar (1) ve (2) numaralı asliye ticaret mahkemelerinde görülür" düzenlemesi vardır. Ancak, 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3/1-(k) maddesinde, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiler "tüketici"; 3/1-(l) maddesinde ise, mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukukî işlemler "tüketici işlemi" olarak kabul edilmiş ve Tüketici Kanununun kapsamı esaslı şekilde genişletilmiştir.
 Aynı Kanunun 73/1. maddesinde “tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda” tüketici mahkemelerinin görevli olduğu belirtilirken; 83/2.maddesinde de “taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemez” hükmüne yer verilmiştir. 6502 sayılı Kanunun yürürlüğe girmesinden sonra açılan davalarda görevli mahkeme, tüketici mahkemeleri olacaktır. Somut olayda uyuşmazlık, okul taksitlerinin ödenmesine ilişkin davacı müflis banka ile yapılan taahhütname uyarınca taksitlerin ödenmemesinden kaynaklanmakta olup, dava, 6502 sayılı Tüketicinin Korunması Hakkında Kanunun yürürlüğe girmesinden sonra 18/05/2018 tarihinde açılmıştır. Davalı, tacir olmayıp 6502 sayılı Kanunun 3/1-k maddesi uyarınca tüketicidir. Bu haliyle uyuşmazlığın, anılan kanunun 73/1 ve 83/2.maddeleri uyarınca, tüketici mahkemesi tarafından çözüme kavuşturulması gerekmektedir.
 
 ## İstanbul BAM 17. HD 2021/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665384000)
 
 …
 
@@ -73,6 +85,8 @@ Aynı yasanın 5.maddesinde ise ticaret mahkemelerinin görevi düzenlenmiş ve 
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı vekilinin istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin KABULÜNE, 2-Kocaeli 2.Asliye Ticaret Mahkemesinin 2017/557 Esas, 2018/203 Karar ve 22/03/2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585377400)
 
 Dava, davalının imzaladığı beyan edilen simsarlık (tellallık) sözleşmesi gereğince davalı tarafın, davacıya ödemesi gereken hizmet bedelinin tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -88,6 +102,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun K�
 
 ## İstanbul BAM 43. HD 2020/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596268100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, Davacı gerçek kişi ... davalıdan ariyet/emanet yoluyla havale/aktarma hizmeti almıştır. TBK 299 da düzenlenen ariyet sözleşmesi hükümleri gereğince dava mutlak ticari dava değildir.
 
 …
@@ -102,6 +118,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 19. HD 2019/1951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527958600)
+
 …
 
 :6502 Sayılı Tüketicinin Korunması Hakkındaki Kanunun 3. Maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişidir. Tüketici işlemi ise; mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık vb. sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder. 6502 Sayılı Yasanın 73. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Bir hukuki işlemin sadece 6502 Sayılı Yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 Sayılı Yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. İstanbul Anadolu Asliye 5. Ticaret Mahkemesine açılan davada İstanbul Anadolu .. İcra Müdürlüğünün ...
@@ -115,6 +133,8 @@ hükmedilmemesi yönünden de istinaf yapılmış ise de; 6100 Sayılı HMK 331/
 
 ## İstanbul BAM 37. HD 2019/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487536200)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -124,6 +144,8 @@ Maddenin birinci fıkrası, "Tüketici olan kart hamili" tarafından açılacak 
 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 2. maddesi, malvarlığı haklarından kaynaklanan davalar yönünden, sulh ve asliye hukuk mahkemeleri arasında dava konusunun değerine bağlı görev ayrımı kaldırarak, bu tür davalarda, dava konusunun değer ve miktarına bakılmaksızın asliye hukuk mahkemelerinin görevli olduğu belirtilmiştir 07.11.2013 tarihinde kabul edilip, 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3/1-(k) maddesinde tüketici, "Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiler" olarak tarif edilmiş, 3/l maddesinde ise "Bankacılık" sözleşmeleri de "Tüketici işlemleri" arasında sayılmıştır.
 
 ## İstanbul BAM 15. HD 2018/966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414525300)
 
 Davaya konu takip tarihi 07.12.2016, itirazın iptali dava tarihi ise 06.09.2017 'dir. 28.05.2014 tarihinde yürürlüğe gire 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında tüketici işlemlerinden kaynaklanan eser sözleşmesine ilişkin uyuşmazlıklar bu kanun kapsamına alınmış ve aynı kanunun 73/1 maddesi gereğince tüketici işlemleriyle tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda Tüketici Mahkemeleri'nin görevli olduğu kabul edilmiştir.
 

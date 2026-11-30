@@ -232,7 +232,7 @@ Davalı idare vekili cevap dilekçesinde özetle; 2942 sayılı Kamulaştırma K
 
 …
 
-Dairemizce yapılan temyiz incelemesi sonunda; davalı ... 1978 yılında kök 147 parselin 4.640 m² lik bölümü için kamulaştırma kararı almış ise de kamulaştırma evrakı davacıların murisi ... Saçkan'a usulüne uygun tebliğ edilmemiştir.
+Dairemizce yapılan temyiz incelemesi sonunda; davalı ... 1978 yılında kök 147 parselin 4.640 m² lik bölümü için kamulaştırma kararı almış ise de kamulaştırma evrakı davacıların murisi ...'a usulüne uygun tebliğ edilmemiştir.
 Bu durumda tamamlanmış bir kamulaştırmadan söz edilemeyeceğinden ve dava konusu taşınmazların tamamına yol olarak el atıldığı belirtildiğinden taşınmazların tamamının bedeline hükmedilmesi gerekirken önceki kamulaştırma kapsamı dışında kalan kısımlarının bedeline hükmedilmesi, taşınmazın sulu tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 4 uygulanması gerekirken, bu oranın % 5 kabulü ile az bedel tespiti, ecrimisilin dava edilen ilk tarihten itibaren ileriye doğru talep de dikkate alınarak beş yıllık süre için, her yıl ekilebilen münavebe ürünlerinin net geliri esas alınarak veya ilk yıl için yapılan hesaplanmaya TUİK tarafından yayınlanan ÜFE oranında artış yapılarak hesaplanması gerekirken, taşınmazın herhangi bilgi ve belgeye dayanmayan yıllık kira gelirine göre değerlendirme yapan raporun hükme esas alınması, davalı idare harçtan muaf olduğu halde aleyhine harca hükmedilmesi doğru görülmediğinden hükmün bozulmasına karar verilmiştir.
 
 …

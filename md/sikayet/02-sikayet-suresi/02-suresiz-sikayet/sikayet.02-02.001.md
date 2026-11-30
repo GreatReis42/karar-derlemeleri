@@ -34,9 +34,13 @@ ve yasaya uygun olduğu, resen ihalenin feshini gerektirir kamu düzenine aykır
 
 ## Yargıtay HGK 2025/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175469700)
+
 İcra ve İflas Kanunu’nun 150/e maddesi gereğince alacaklının ödeme veya icra emrinin tebliğinden itibaren bir yıl içinde taşınmazın satışını istemesi gerekir. Yasanın bu hükmü emredici nitelikte olduğundan icra müdürlüğünce resen uygulanması gerekir. Bu konudaki şikâyet nedeni kanunun ağır ihlâli olup, kamu düzenine aykırılık nedeniyle süresiz şikâyete tabidir (Hakan Pekcanıtez, Cemil Simil, İcra- İflas Hukukunda Şikâyet, İstanbul, 2017, s.218).
 
 ## Yargıtay HGK 2025/571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179641200)
 
 Davacı vekili; müvekkili ile dava dışı ... İnşaat Maden Petrol Üretim Nakliyat Hizmetleri Ltd. Şti.
 
@@ -55,6 +59,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175083800)
+
 Davalı Türkiye...
 
 …
@@ -67,6 +73,8 @@ B) bendinde (&1-23) belirtilen nedenlerle davalı ... Türk Katılım Bankası A
 
 ## Yargıtay HGK 2025/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157255300)
+
 İcra takibinin başlaması için alacaklının icra dairesine yazılı veya sözlü olarak ya da elektronik ortamda bir takip talebinde bulunması gerekir. Takip talebinin geçerli olması ve buna dayanarak icra müdürünün borçluya ödeme emri gönderebilmesi için takip talebinde bulunması gereken kayıtlara, takip talebinin şartları denir. Takip talebinin İİK'nın 58. maddesinin öngördüğü hususları kapsaması zorunludur. İİK'nın 167. maddesi uyarınca kambiyo senetlerine özgü haciz yolu ile takip talebinde aynı Kanun'un 58. maddesindeki hususların bulunması zorunludur.
 
 İcra ve İflas Kanunu'nun 58/2. maddesinin üçüncü bendi uyarınca ilâmsız icra takibinin konusu olan alacak yabancı para alacağı ise bu alacağın Türk parası ile tutarının takip talebinde gösterilmesi gerekir. Takip talebinde yabancı para alacağı aynen istenmiş (Türk parası ile tutarı gösterilmemiş) ise, icra müdürünün kendiliğinden (resen) takip talebini reddetmesi gerekir, çünkü İİK'nın 58/2. maddesinin 3. bendi kamu düzenine ilişkindir ve buna ilişkin şikâyet, süresiz şikâyettir. Bu eksiklik kamu düzenine aykırılık oluşturduğundan icra mahkemesince resen gözetilerek takibin iptaline karar verilmesi gerekir (Baki Kuru, İcra ve İflas Hukuku, Ankara, 2013, s.208).
@@ -77,15 +85,21 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152398300)
+
 Bölge Adliye Mahkemesinin 07.04.2022 tarihli ve 2021/1716 Esas, 2022/1250 Karar sayılı kararı ile; birleşen dosyada borçlu ... İnş. San. ve Tic. Ltd. Şti. vekilinin istinaf başvurusunun değerlendirilmesinde, somut olayda borçlu şirketin sözleşmede yazılı olan adresine kat ihtarının tebliğ edildiği ve borçlunun usulsüz tebliğe ilişkin şikâyette bulunmadığı, borçlu aleyhine ipoteğin paraya çevrilmesi yoluyla ilâmlı icra takibi başlatılması ve icra emri gönderilmesi için gerekli yasal koşullar oluştuğu, borçlunun sekiz günlük yasal süresi içerisinde hesap kat ihtarına noter vasıtasıyla itiraz etmediği ve borçlu tarafından adres değişikliği konusunda bir bildirim yapıldığı da ileri sürülmediğine göre ihtarnamedeki asıl alacak miktarı kesinleşmiş olup hesap kat ihtarında yazılı olan borç tutarının da kesinleştiği, bu durumda şikâyetin reddine ilişkin İlk Derece Mahkemesinin kararının yerinde olduğu, asıl dosyada şikâyetçi ipotek veren taşınmaz maliki ... Dış Tic. İnş. Tur. İth. İhr. San. ve Tic. A.Ş'nin katılma yoluyla yapmış olduğu istinaf başvurusunun değerlendirilmesinde;
 İlk Derece Mahkemesi kararının tarafların yüzüne karşı 02.02.2021 tarihinde verildiği, şikâyetçi vekili tarafından 03.02.2021 tarihinde süre tutum dilekçesi verildiği, süre tutum dilekçesinde gerekçeli istinaf sebeplerinin belirtilmediği, gerekçeli kararın 20.02.2021 tarihinde tebliğ edildiği ancak süresi içerisinde gerekçeli istinaf dilekçesi sunulmadığı, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 347 ve 348. maddeleri uyarınca gerekçeli istinaf dilekçesi kendisine tebliğ edilen diğer tarafın iki hafta içinde katılma yoluyla istinaf hakkının bulunduğu, şikâyetçi vekili tarafından katılma yolu ile 03.02.2022 tarihinde istinaf başvurusunda bulunulmuş ise de İlk Derece Mahkemesi kararının diğer şikâyetçi tarafından istinaf edildiği, bu dilekçenin diğer şikâyetçiye tebliğinin gerekmediği, alacaklı vekili tarafından da yapılan bir istinaf başvurusu bulunmadığı, bu durumda şikâyetçi vekilinin katılma yoluyla istinaf başvurusunda bulunamayacağı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu, kamu düzenine aykırılık da bulunmadığından taraf vekillerinin yerinde bulunmayan istinaf başvurularının esastan reddi gerektiği gerekçesiyle taraf vekillerinin
 istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 ## Yargıtay HGK 2025/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131862500)
+
 Bölge Adliye Mahkemesinin 06.10.2022 tarihli ve 2022/851 Esas, 2022/1918 Karar sayılı kararı ile; haczedilmezlik şikâyetinin süresinde olduğu, taşınmaz üzerinde aile konutu şerhi bulunmasının hacze engel teşkil etmediği, İlk Derece Mahkemesince mahallinde yapılan keşif sonrasında alınan 03.12.2021 havale tarihli bilirkişi raporunun hükme ve denetime elverişli olup söz konusu bilirkişi raporu doğrultusunda sonuca gidilmesinde bir isabetsizlik olmadığı, hükümde kamu düzenine aykırılık da bulunmadığı gerekçesiyle borçlu ve alacaklı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## Yargıtay HGK 2025/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131817700)
 
 Somut olayda ise alacaklı vekili tarafından borçlu aleyhine başlatılan ipoteğin paraya çevrilmesi yoluyla ilâmlı takipte kıymet takdiri kesinleşen 350.000,00 TL muhammen bedelli taşınmaz 14.06.2022 tarihli birinci açık artırmada 782.000,00 TL'ye üçüncü kişiye ihale edilmiştir. Borçlu vekilinin ihalenin feshi istemi üzerine İlk Derece Mahkemesince ihalede zarar unsuru gerçekleşmediğinden borçlunun ihalenin feshini istemekte hukuki yararının olmadığı, kamu düzenine aykırılık yönünden yapılan incelemede ise feshi gerektiren bir durum bulunmadığı gerekçesiyle şikâyetin hukuki yarar yokluğundan usulden reddine karar verilmiş, borçlunun şikâyet dilekçesinde ileri sürülen fesih nedenleri incelenmemiştir.
 
@@ -94,6 +108,8 @@ Somut olayda ise alacaklı vekili tarafından borçlu aleyhine başlatılan ipot
 İzah edilen nedenlerle, direnme kararının onanması gerekirken bozulmasına dair Sayın Çoğunluğun kararına muhalifim.
 
 ## Yargıtay HGK 2024/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103910100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Hatay ili, Kırıkhan ilçesi, Halepli-Bayraktar-Zafer Toka Hudut Hattına acil fiziki güvenlik sistemi yapım inşaatı işi için davalı ile 05.10.2016 tarihli sözleşme imzaladığını, müvekkilinin yaptığı işler için düzenlediği faturalara karşılık davalıdan bir kısım ödemeler aldığını, ancak davalının faturalardan kaynaklanan bakiye tutarı ödemediğini, bunun üzerine davalı aleyhine Ankara 28. İcra Müdürlüğünün 2017/17632 Esas sayılı dosyasında 600.000,00 TL tutarındaki alacağın tahsili için icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -117,6 +133,8 @@ Netice itibarıyla mahkemece davanın dayanağı icra takip dosyasında yetkili 
 
 ## Yargıtay HGK 2024/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103357200)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; bozma kararında belirtildiği üzere emekli maaş haczi, haciz tarihinden itibaren borç bitinceye kadar süregelen bir işlem olmakla her haciz yeni bir şikâyet hakkı doğuracağından emekli maaşının haczedilmezliğine yönelik şikâyetin herhangi bir süreye tabi olmadığı, ancak şikâyetin süresiz olması şikâyet hakkının kullanılabilmesine yönelik olup şikâyetin niteliği gereği kamu düzeninden olduğu sonucunu doğurmayacağı gibi kamu düzeninden olan ve mahkemece resen gözetilmesi gereken kesin hükmün sonuçlarını bertaraf edecek bir kural da olmadığı, somut olayda borçlunun 2015 yılında emekli olduğu, Samsun 1.
 İcra (Hukuk) Mahkemesinin 06.10.2020 tarihli ve 2020/80 Esas, 2020/383 Karar sayılı kararının borçlunun emeklilik tarihinden sonra verildiği, belirtilen karar ile eldeki şikâyet tarihi arasında borçlunun hukuki statüsünde ve şikâyetine gerekçe yaptığı sebeplerinde bir değişiklik olmadığı, borçlunun emekli maaşından yapılan her kesinti yeni bir hukuki işlem olmakla birlikte yapılan tüm kesintilerin 22.01.2014 tarihli muvafakatnameye ve muvafakat gereğince yazılmış 08.01.2020 tarihli haciz müzekkeresine dayalı olarak yapıldığı, aynı takip dosyasından aynı taraflar arasında ve aynı taahhüde dayalı olarak aynı sebebe dayalı şikâyet hakkında daha önce icra mahkemesince verilen ve kesinleşen kararın artık takip hukuku yönünden kesin hüküm kuvvetini kazandığı, aksinin kabulünün hukuki güvenlik ilkesine uygun düşmeyeceği gerekçesiyle direnme kararı verilmiştir.
 
@@ -126,6 +144,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2023/858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948042400)
+
 Rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda hem rehnin paraya çevrilmesi yolu ile hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılması hâlinde borçlu şikâyet yolu ile icra mahkemesine başvurarak aleyhine başlatılan ikinci takibin iptalini isteyebilir. Bu husus kamu düzeni ile ilgili olup, süresiz şikâyete tâbidir.
 
 …
@@ -133,6 +153,8 @@ Rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış a
 B bendinde (§ 1-9) gösterilen gerekçeyle borçlular vekilinin ... yönünden temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943373400)
 
 Öğretide “önce rehne müracaat zorunluluğu” olarak ifade edilen kural, 2004 sayılı Kanun’un 45 inci maddesinin birinci fıkrasında normatif düzenlemeye kavuşturulmuştur. Alacağı rehinle temin edilmiş olan alacaklı (rehin alacaklısı), alacağını cebrî icra yolu ile almak isterse, (kural olarak) ilk önce rehnin paraya çevrilmesi yolu ile takip (2004 sayılı Kanun md. 145 vd.) yapmak zorundadır. Rehin alacaklısı (ilâmsız veya ilâmlı) haciz yoluna (ve borçlu iflâsa tâbi ise, genel İflâs yoluna) başvuramaz (2004 sayılı Kanun md. 145/1). 2004 sayılı Kanun’un 45 inci maddesi hükmü kamu düzenine ilişkindir. Bu nedenle, bu hükme rağmen rehin alacaklısının haciz (veya genel iflâs) yolu ile takip yapmış olması hâlinde haciz (veya genel iflâs) yolu ile takibin iptali için yapılacak şikâyet süreye tâbi değildir (süresiz şikâyet). Rehnedilen mal (merhun) üçüncü kişiye ait olsa bile alacaklı, (kural olarak) ilk önce rehnin paraya çevrilmesi yolu ile takip yapmak zorundadır. İlk önce rehnin paraya çevrilmesi yolu ile takip yapmak zorunda olan alacaklının yaptığı böyle bir takip yolunda (takibin kesinleşmesi üzerine) rehinli mal satılır ve bedeli ile rehin alacaklısının alacağı ödenir.
 Satış bedeli rehinli alacağı karşılamadığı takdirde rehin alacaklısı (eğer borçlu borçtan şahsen de sorumlu ise) karşılanamayan (açık kalan) alacak kesimi için (ilâmsız veya ilâmlı) haciz (veya borçlu iflâsa tâbi ise, genel iflâs) yolu ile takip yapabilir (2004 sayılı Kanun md. 45/1 c.2, 152/2) (Baki Kuru, İcra ve İflas Hukuku El Kitabı, Ankara, 2013, s.985-986).
@@ -146,6 +168,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2022/1317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857567800)
+
 Şikâyet icra ve iflas hukukunda düzenlenmiş, kendisine özgü hukukî bir çaredir. Şikâyet icra hukukuna özgü bir yol olup bir dava ve gerçek anlamda bir kanun yolu değildir. Şikâyet, icra takibinin taraflarına veya hukukî yararı bulunan diğer kişilere tanınmış ve bu yolla icra ve iflas dairelerinin (veya diğer icra organlarının) kanuna veya olaya uygun olmayan işlemlerinin iptalini veya düzeltilmesini ya da yapmadıkları veya geciktirdikleri işlemlerin yapılmasını sağlayan hukukî bir çaredir (Pekcanıtez, Hakan/ Atalay, Oğuz/ Özkan, Meral Sungurtekin/ Özekes, Muhammet: İcra ve İflas Hukuku, Ankara, 2013, s. 125 vd.).
 
 Şikâyet, icra mahkemesince incelenir ve karara bağlanır. İcra mahkemesinin şikâyeti inceleyebilmesi için kendisine talepte bulunulması gerekir. Ancak şikâyetin kamu düzenine aykırı olması hâlinde, başka bir sebeple kendisine dosya ulaşan icra mahkemesi, icra memurunun işlemindeki kamu düzenine aykırılığı kendiliğinden nazara alabilir ve işlemi iptal edebilir.
@@ -158,6 +182,8 @@ Alacaklılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Ö
 
 ## Yargıtay HGK 2022/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790220500)
+
 İcra memuru işleminin yasaya veya olaya uygun bulunmaması nedeniyle icra mahkemesine başvurularak şikâyet yolu ile kaldırılmasının istenmesi, İİK’nın 16. maddesinin 1. fıkrası gereğince şikâyete konu işlemin öğrenildiği günden itibaren kural olarak yedi günlük süreye tâbidir. Bu kuralın iki önemli istisnası vardır: 1- İİK'nın 16. maddesinin 2. fıkrası gereğince bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikâyet yoluna başvurulabilir. 2- Kamu düzenine aykırı olan işlemlere karşı da süresiz şikâyet yoluna gidilebilir. Anılan ilke doktrinde benimsenmiş ve Yargıtay uygulamalarında da kabul edilmiştir.
 
 …
@@ -165,6 +191,8 @@ Alacaklılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Ö
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen nedenler ve yukarıda açıklanan ilave gerekçe ile BOZULMASINA …
 
 ## Yargıtay HGK 2021/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730031900)
 
 Borçlunun haczedilen taşınmazın hâline münasip olduğu nedeniyle İİK’nın 82. maddesinin 1. fıkrasının 12. bendi uyarınca icra mahkemesinde yaptığı şikâyet, haczedilmezlik şikâyeti olup, şikâyet süresine ilişkin bir hüküm bulunmadığından İİK’nın 16. maddesinin 1. fıkrasındaki genel hüküm uygulanır. Şikâyet ve şartlarını düzenleyen İİK’nın 16. maddesinin 1. fıkrasına göre şikâyet muamelenin öğrenildiği tarihten itibaren yedi gün içinde yapılır. Şikâyet süresi hak düşürücü nitelikte olup, icra mahkemesi şikâyetin süresinde yapılıp yapılmadığını re’sen araştırmak zorundadır. İİK’da birçok işlemin tebliğ edilmesi zorunluluğu getirilmiştir (İİK’nın 61. maddesine göre ödeme emrinin borçluya, İİK’nın 127. maddesine göre artırma ilanının alacaklıya, borçluya, tapu sicilindeki ilgililere tebliği gibi). Tebliğ zorunluluğu öngörülmeyen hâllerde ise kural olarak İİK’nın 16. maddesinin 1. fıkrasına göre şikâyet süresi işlemin öğrenilmesi ile başlar.
 İİK’nın 82. maddesinin 1. fıkrasının 1. bendinde düzenlenen Devletin malları ile özel kanunlarında malları devlet malı sayılan kurumların ve diğer kamu tüzel kişilerinin mallarının haczedilemeyeceği kuralı kamu düzenine ilişkin olduğundan bu malların haczedilemeyeceği süresiz şikâyet yolu ile ileri sürülebilir. Bunun dışında haczedilmezlik şikâyetinin süresinin başlangıcının tespit edilebilmesi için her somut olayda işlemin öğrenildiği tarihin saptanması gerekir. Haciz işlemi tebliğ edilmiş ise tebliğ yapılan kişinin işlemden haberi olacağı kabul edildiğinden süre tebliğ ile işlemeye başlar. Şikâyet konusu taşınmazın haczi İİK’nın 79. maddesinin 2. fıkrasına göre tapuya haciz şerhi işlenmek suretiyle yapılarak, borçluya taşınmazın bilgilerini içeren 103 davetiyesi gönderilmiş ise bu davetiyenin tebliği ile borçlu haczi öğrenmiş olur. Bu nedenle şikâyet süresi bu tebliğ tarihinden başlar. Şikâyete konu taşınmazın haciz işlemi borçluya tebliğ edilmemiş ise şikâyet süresi borçlunun haczi öğrendiğini beyan ettiği tarihten itibaren başlar. Şikâyete konu işlemi öğrenme tarihinin kanıtlanması gerekmez.
@@ -176,6 +204,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2021/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660687100)
+
 İflasın açılması ile takiplerin durması, iflas kararının kesinleşmesi ile düşmesi ve iflas tasfiyesi sırasında müflise karşı yeni bir takip yapılamaması hakkındaki İİK’nın 193. maddesi hükmü, kamu düzenine ilişkindir. Bu nedenle alacaklıların, icra dairesinin veya icra mahkemesinin borçlunun iflas etmediğini bilip bilmediklerine bakılmaksızın, iflas açıldıktan sonra yapılan icra takip işlemleri geçersizdir. Şikâyet edilmese bile, bunu icra dairesi ve icra mahkemesinin kendiliğinden gözetmesi gerekir (Kuru, s. 1222,1223).
 
 O hâlde, icra mahkemesince İİK’nın İstanbul 4. Asliye Ticaret Mahkemesinin iflasın ertelenmesi kararı tarihinde yürürlükte bulunan 179/b hükmü ile borçlu şirketin iflas etmesi nedeniyle bu kararın kesinleşip kesinleşmediği de İİK’nın 193. maddesi gereğince değerlendirilerek oluşacak sonuca göre bir karar verilmek üzere direnme kararının bu değişik gerekçe ve nedenlerle bozulması gerekmiştir.
@@ -186,6 +216,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2020/896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638618000)
+
 İİK’nın 82. maddesinin 1. fıkrasının 1. bendindeki düzenlemeye göre “Devlet Malları ile mahsus kanunlarında haczi caiz olmadığı gösterilen mallar haczedilemez.” Hangi malların Devlet malı sayılacağı ve haczedilemeyeceği 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu esas alınarak belirlenir. Anılan Kanuna ekli (I) sayılı cetvelde yer alan genel bütçe kapsamındaki kamu idareleri ile (II) sayılı cetvelde yer alan özel bütçeli kamu idarelerinin malları Devlet malı olarak kabul edilir. Bu idareler dışında Kanuna ekli (III) sayılı cetvelde yer alan düzenleyici ve denetleyici Kurumlar ve (IV) sayılı cetvelde yer alan Sosyal Güvenlik Kurumları ile Mahalli İdarelerin malları özel Kanunlarında haczedilmezlik konusunda hüküm var ise haczedilemez. Bazı kamu tüzel kişilerinin kuruluş Kanunlarında kamu tüzel kişisine ait maların Devlet malı sayılacağı hükme bağlanmıştır (Örneğin 5411 sayılı Bankacılık Kanunu’nun 111. maddesinin son fıkrası, 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanun’un 17. maddesi).
 Özel hukuk hükümlerine tabi olan bazı kamu tüzel kişilerinin malları İİK’nın 82. maddesinin 1. fıkrasının 1. bendi anlamında Devlet malı olarak sayılmış ve haczedilemeyeceği kabul edilmiştir. Devletin ve kamu tüzel kişilerinin mallarının haczedilemeyeceği kuralı kamu düzenine ilişkin olduğundan bu malların haczedilmesi hâlinde bunların haczedilemeyeceği hususu süresiz şikâyet yolu ile ileri sürülebilir (Arslan/ Yılmaz/ Taşpınar/ Hanağası, s. 283).
 
@@ -194,6 +226,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2020/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615793600)
 
 İİK'nın 96. maddesinin 1. fıkrası uyarınca istihkak iddiası haciz sırasında ileri sürülmüş ise haciz tutanağına, hacizden sonra bildirilmiş ise icra tutanağına yazılır. Anılan maddenin 2. fıkrasına göre icra müdürü (dairesi), üçüncü kişinin istihkak iddiasını, alacaklıya ve borçluya bildirir ve bu bildiri ile istihkak iddiasına karşı itirazları olup olmadığını bildirmek üzere, alacaklıya ve borçluya üç günlük bir süre verir. İcra müdürü, istihkak iddiasının yerinde olup olmadığını araştırmadan, istihkak iddiasını, haciz veya icra tutanağına geçirmek ve itiraz edebilmeleri için alacaklıya ve borçluya (üç günlük süre vererek) bildirmekle yükümlüdür. İcra müdürünün bu yükümlülüğünü yerine getirmemesi hâlinde süresiz şikâyet yoluna başvurulabilir. Üçüncü kişi, icra müdürünün İİK'nın 96 ve 97. maddesinin 1. fıkrasındaki işlemlerin tamamlamasını beklemek veya bu işlemlerin yapılması için süresiz şikâyet yoluna başvurmak zorunda değildir.
 İcra dairesinin İİK'nın 96. maddesinin 2. fıkrasına göre alacaklıya ve borçluya üç günlük süre vermemiş ve bundan sonraki işlemleri yapmamış olması nedeniyle, aynı Kanunun 97. maddesinin 6. fıkrasına hükmüne göre yedi günlük istihkak davası açma süresi henüz işlemeye başlamamış olan üçüncü kişi, (İİK'nın 96. maddesinin 9. fıkrasındaki süre ile bağlı olmaksızın) doğrudan doğruya icra mahkemesinde istihkak davası açabilir (Kuru, s. 547, 548). Rehin alacaklısı tarafından açılan istihkak davasında haczedilen mal üzerinde rehin hakkının bulunduğunun tespiti başka bir deyişle bu iddianın kanıtlanması durumunda hacizli malın bu rehin hakkı ile yükümlü olarak haczedilmiş sayılması suretiyle istihkak davasının kabulüne karar verilmesi gerekir. İcra memuruna mahcuz üzerinde üçüncü kişinin ticari işletme rehin hakkını tanıma yetkisi veren yasal bir düzenleme bulunmamaktadır.
@@ -204,6 +238,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2015/890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112597300)
+
 Satış talebinin, yukarıdaki maddede öngörülen süreler içinde olup olmadığını icra müdürü re’sen gözetmelidir. Satış talebi, bu sürelerden sonra ise, istemi reddetmelidir. Satış isteme sürelerinin geçmesine rağmen, icra müdürünün satış talebini kabul etmesi, bu hususun kamu düzenine ilişkin bulunması nedeniyle süresiz şikayete tabidir. Satış isteme süresinin geçmesi nedeniyle haczin kalkmış olmasına rağmen yapılan ihalenin feshi gerekir (Baki Kuru, İcra El Kitabı, s. 520).
 
 …
@@ -211,6 +247,8 @@ Satış talebinin, yukarıdaki maddede öngörülen süreler içinde olup olmad�
 SONUÇ: Şikayetçi (alacaklı) vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77035300)
 
 İcra ve İflas Kanunu’nun 16.maddesinin birinci fıkrasına göre kural olarak şikayet yedi günlük süreye tabi olmakla birlikte, aynı maddenin ikinci fıkrasında, bir hakkın yerine getirilmemesinden veya sürüncemede bırakılmasından dolayı her zaman şikayet yoluna gidilebileceği hükmü öngörülmüş; ikinci fıkrada yazılı olmayan, icra dairesinin kamu düzenine aykırı işlemlerine karşı şikayetin de süreye tabi bulunmadığı ilkesi, uygulama ve doktrinde yerleşmiştir.
 

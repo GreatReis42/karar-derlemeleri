@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 4. HD 2023/1904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938288300)
+
 Davalı ... A.Ş. vekilinin cevap dilekçesinde; ... plaka sayılı aracın müvekkili şirket nezdinde 1833-K-1005329-000 nolu ZMMS poliçesi ile sigortalı olduğunu, poliçeye göre teminatın 100.000,00 TL ile sınırlı olduğunu müvekkili şirketin poliçeden kaynaklı sorumluluğunun gerçek zarar ve sigortalı araç sürücüsünün kusur oranı ile sınırlı olduğundan davanın reddini savunmuştur.
 
 …
@@ -38,6 +40,8 @@ Davalılardan ... vekilinin tüm istinaf nedenleri yerinde görülmediğinden 61
 
 ## Konya BAM 3. HD 2023/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937635600)
+
 Davacı taraf vekili dava dilekçesi ile özetle; davalılardan ...' un sevk ve idaresindeki ......... plakalı aracın motosiklet sürücüsü müvekkili ...' in gidiş yolunu kapatarak meydana gelen kazaya sebebiyet verdiğini, davalı tarafın yolun en sağından sola dönüş yapmak için manevra yaptığını, davalının arkadan gelen araçların yolunu kapatarak geçtiği sırada müvekkilinin aniden önüne geçen araca çarpmak zorunda kaldığını, müvekkilinin refleksle araca çarpmaktan kurtulmak istemiş ise de aracın manevrayı geniş almasından dolayı müvekkilinin başarılı olamadığını, davalının sinyalsiz yolun en sağından en soluna dönüş yapması sonucu oluşan kaza nedeniyle asli kusurlu olduğunu, kaza anının olduğu kamera kaydını dosyaya sunduklarını, kaza ile ilgili soruşturmanın Konya Cumhuriyet Başsavcılığının .........
 
 …
@@ -47,10 +51,14 @@ Hukuk Dairesinin güncel kararları doğrultusunda PMF 1931 yaşam tablosu ve pr
 
 ## Ankara BAM 22. HD 2023/1827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985233300)
+
 A.Ş.'nin işleten sıfatıyla zarardan sorumlu olduğu, kaza sırasında sürücü ...'ın kullandığı araçta 6 kişi bulunmakta ise de yolculardan biri 13 yaşında çocuk (...) olduğu gibi kazanın istinap haddinin aşılması nedeniyle meydana geldiğine yönelik herhangi bir tespitin bulunmadığı, bu nedenle tazminatlardan indirim yapılamayacağı, diğer yönlerden, kazanın meydana gelmesinde asıl davada davacı ...'ın yolcu olması nedeniyle kusurunun bulunmadığı, bu davacının emniyet kemeri takmadığına dair bir tespitin de bulunmadığı dikkate alındığında herhangi bir kusur indirimi yapılmaksızın talep edebileceği geçici iş göremezlik tazminatının 4.269,12 TL, kalıcı iş göremezlik tazminatının 100.457,61 TL olduğu, mahkemece 3.569,63 TL geçici iş göremezlik, 66.805,02 TL kalıcı iş göremezlik tazminatına hükmedildiği, istinaf aşamasında ıslah yapılamayacağından mahkemece hükmedilen miktarların bu aşamada artırılamayacağı, destekten yoksun kalma tazminatı yönünden davacının talep edebileceği miktarın 57.746,20 TL olup bu miktardan müteveffanın emniyet kemeri takmadığının tespit edilmiş olması %20 oranında müterafik kusur indirimi yapıldığında 46.196,96 TL tazminat talep edebileceği, mahkemece 40.437,27 TL
 destekten yoksun kalma tazminatına hükmedildiği, istinaf aşamasında ıslah yapılamayacağından mahkemece hükmedilen miktarların bu aşamada artırılamayacağı, yine bu davacının 1.957,20 TL bakım gideri tazminatı ile SGK tarafından karşılanmayan tedavi gideri olarak 1.838,49 TL olmak üzere tedavi ve bakım gideri olarak kusur indirimi yapılmaksızın 3.795,69 TL talep edebileceği, davadaki talebinin 500,00 TL olduğu, taleple bağlı kalınarak bu miktara hükmetmek gerektiği, asıl davada hasar gören araç için hükmedilen tazminat miktarının davacılar tarafından açıkça istinafa konu edilmediği, kabul edilen miktarın davalıların lehine olduğu, sigortalı aracın kamyon olması nedeniyle avans faizine hükmedilmesinin yerinde olduğu, asıl dava dosyasında kabul edilen manevi tazminatların az/fazla olduğu yönündeki asıl davada davacılar ile davalı ... Sanayi ve Tic.
 
 ## İzmir BAM 20. HD 2023/1726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960490500)
 
 Davacı ... vekili birleşen dava dilekçesinde özetle; davalı ...'ın, ...'a ait ... plakalı araç ile seyir halinde iken yol kenarında park halinde duran aracı dikkatsiz bir şekilde sollaması üzerine karşı taraf yolun sağından gelen müvekkili ...'nın kullandığı ve arkasında babası müvekkili ...'nın bulunduğu elektrikli bisiklete çarptığını, kaza sonucu müvekkili ...'nın duyulardan veya organlardan birinini işlevinin sürekli zayıflamasına neden olacak şekilde ve basit tıbbi müdahayle giderilemeyecek nitelikte, vücuttaki kemik kırığıyla yaralandığını, trafik kaza tespit tutanağında kamyonet sürücüsü davalı ...'ın tam kusurlu bulunduğunu, müvekkilinin ayağından yaralandığını, dizinde çıkık olduğunu, yürümesini zorlaştırdığını, halen daha ayağının sekmekte olduğunu, tam olarak kullanamadığını, günlük aktivitelerini dahi yaparken zorlandığını ve acı çektiğini, kaza sonrası bağlarının koptuğunu, tekerlekli sandalye ile derslerine gidemediğini ve ilk sene üniversite sınavını kazanamayıp tekrar hazırlanmak zorunda kaldığını, ikinci yılında Ege Üniversitesi Fen Edebiyat Fakültesi Matematik Bölümünü kazandığını, okula halen daha çoğu zaman babası tarafından götürüldüğünü, müvekkili ...'ın maddi
 zararları bilirkişi hesaplamasına muhtaç olduğundan şimdilik müvekkili için 5.000,00 TL maddi tazminatın davalılardan alınarak müvekkiline ödenmesini talep etme zorunluluklarının doğduğunu belirterek, fazlaya ilişkin tüm hakları saklı kalmak kaydıyla, öncelikle davanın Karşıyaka Asliye Ticaret Mahkemesinin 2018/287 Esas sayılı dosyası ile birleştirilmesine ve şimdilik 5.000,00 TL maddi tazminatın (bilirkişi incelemesi neticesi ıslah talep hakkı saklı olarak) davalılardan kaza tarihinden itibaren faiziyle birlikte müştereken ve müteselsilen tahsiline, sigorta şirketinin poliçe kapsamı ile sorumlu tutulmasına karar verilmesini talep ve dava etmiş, talep arttırım dilekçesi ile istemini 55.277,30-TL'ye çıkarttığı anlaşılmıştır.
@@ -73,6 +81,8 @@ Davacılar vekilinin ve davalı ... vekilinin istinaf itirazlarının KISMEN KAB
 
 ## İzmir BAM 11. HD 2023/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967646500)
+
 Davalı ... cevap dilekçesi sunmamıştır.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın meydana gelmesinde davacının %60, davalı sürücünün %40 oranında kusurlu olduğu, davacının kaza nedeniyle %74 oranında maluliyetinin oluştuğu, iyileşme süresinin olay tarihinden itibaren 3 ay olduğu, davacının sürekli iş göremezlik zararının 272.726,31 TL, bakım giderinden kaynaklı tazminat alacağının 1.481,85 TL olduğu, SGK sorumluluğunda olmayan tedavi giderinin 300,00 TL, tedaviye ilişkin muhtemel ulaşım giderinin 1.000,00 TL olduğu, toplam maddi zararın 278.355,37 TL olduğu, kusur oranına göre davacının alacak miktarının 111.342,14-TL olduğu gerekçesiyle, maddi tazminat davasının kabulüne, 111.342,14 TL'nin davalı ... yönünden kaza tarihinden itibaren yasal faizi ile birlikte, davalı ...
@@ -86,6 +96,8 @@ GEREKÇE : Dava, trafik kazası nedeniyle karşı aracın sürücüsü ve zorunl
 Davalı ... Sigorta A.Ş. vekili ve davalı ... vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/1483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969293100)
 
 Davacı vekili dava dilekçesinde; 02.01.2019 tarihinde davalı sigorta şirketine sigortalı, ...'un sevk ve idaresinde olan araçla davacının sevk ve idaresinde olan aracın çarpışması sonucu meydana gelen kazada davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 400,00 TL geçici iş göremezlik tazminatı,100,00 TL geçici bakıcı gideri ve 4.500,00 TL daimi iş göremezlik tazminatı olmak üzere toplam 5.000,00 TL tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini geçici iş görmezlik tazminatı talebi için 2.020,91 TL, bakıcı gideri tazminatı talebi için ilişkin 1.279,20 TL'ye artırmıştır.
 
@@ -107,6 +119,8 @@ Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi
 
 ## Konya BAM 3. HD 2023/1202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902573100)
+
 Davalı ... vekili cevap dilekçesinde özet olarak; davaya konu ... plaka sayılı araç müvekkili şirket nezdinde ... tanzim ve ... vade tarihli ...
 
 …
@@ -118,6 +132,8 @@ Somut olayda; tarafların sosyal ekonomik durumları, kusur oranları, davacın�
 Davalı vekilinin istinaf itirazının reddi ile davacı vekilinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Yerel Mahkeme kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/1037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980278500)
 
 Davacı vekili, 12.12.2016 tarihinde davalı ...
 
@@ -131,6 +147,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 kusurlu, davacı ile davacının yolcu olarak bulunduğu araç sürücünün kusursuz olduğu, davacının emniyet kemeri takılı olmaması nedeniyle müterafik kusurlu olduğunun belirlenmesine, anılan kusur raporlarının dosya kapsamı ve olayın oluş şekline uygun olması, davacının maluliyet oranının Yargıtay uygulamalarına uygun olarak Hacettepe Üniversitesi, Tıp Fakültesi, Adli Tıp Anabilim Dalı Başkanlığından kaza tarihindeki yasal mevzuata uygun olarak tüm tedavi evrakları değerlendirilerek ve davacı muayene edilerek alınan rapor ile belirlenmiş olması nedeniyle hükme esas alınmasında, davacının %4 maluliyet oranı, 3 ay geçici işgöremezlik süresi, bir aylık bakıcı gideri ve SGK tarafından karşılanmayan tedavi giderlerinden davacının müterafik kusuru nedeniyle %20 indirim yapılmak suretiyle tespit edilen maddi tazminatın davalı ...’dan tahsilinde bir isabetsizlik bulunmasına göre davalı ... vekilinin anılan yönlere ilişkin istinaf sebepleri yerinde görülmemiştir.
 
 ## İstanbul BAM 40. HD 2023/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913863200)
 
 Buna karşılık Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik ise, kişinin maruz kaldığı haksız fiil ve bunun sonucu olarak mesleğinde kazanma gücünü hangi oranda kaybettiğini belirlemekte yeterli olmayıp daha ziyade kişide bulunan sistematik hastalıkları ön plana çıkarmakta, malulen emeklilik, vergi indirimi, bakım ücreti, özel eğitim ve özel donanımlı araç kullanımına yönelik olup tazminat hesabında asıl önem arz eden yaş, sanat, meslek, meslek grubu gibi faktörlerin hesaplamada değerlendirilmemesinden dolayı tazminatın unsurlarını ve hak edilen tazminatın belirlenmesinde yeterli ve gerekli parametreleri içermediği için yeterli olmamaktadır.İşbu yapılan açıklamalara göre ilk derece mahkemesince hükme esas alınan maluliyet raporunda, davacı ...'ın 16/07/2016 tarihinde geçirmiş olduğu trafik kazasına bağlı maluliyetinin 11/10/2008 tarih ve 27021 sayılı Resmi Gazete'de yayımlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerinden yararlanılarak belirlenmiş olmasında usul ve yasaya aykırılık bulunmamaktadır. Davalı ... Sigorta AŞ vekilinin bu yöne ilişkin istinaf itirazı yerinde değildir.
 Mahkemece, davacıların maluliyet durumunun tespitine yönelik olarak ATK 3. İhtisas Kurulu'ndan alınan 21/03/2018 tarihli maluliyet raporlarının, tedavi sürecinde düzenlenen belgeler, raporlar değerlendirilerek belirlenmiş olmasına göre hükme esas alınmasında isabetsizlik bulunmamaktadır.Davalı ... Turizm Şirketi ve davalı ... AŞ vekillerinin bu yöne ilişkin istinaf itirazları yerinde görülmemiştir. 5-Davalı ... Sigorta AŞ vekilinin geçici işgöremezlik tazminatına yönelik istinaf itirazının incelenmesi;
@@ -147,6 +165,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacılar vekilinin re
 
 ## İstanbul BAM 43. HD 2023/922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952964500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ",Dosyaya sunulan uzman görüşleri ve davacı vekilinin 07/05/2019 tarihli, davalı vekilinin 16/05/2019 tarihli dilekçelerinde bilirkişilerden cevaplanmasını istediği sorularda değerlendirilmek suretiyle, dava konusu doğum olayında hekim tarafından mesleki yükümlülüklerin yerine getirilip getirilmediği, hamilelik döneminde yapılması gerekli olan tüm test, tanı ve tedavilerin uygulanıp uygulanmadığı, aynı zamanda aydınlatma ve bilgilendirme yükümlülüğün yerine getirilip getirilmediği, down sendorum olarak gerçekleşen doğumda veya doğumun önlenememesinde hekimin ihmal ya da özen eksikliği olup olmadığı ve davacıların uğradığı maddi zararın tespiti noktasında 1 sağlık hukuku uzmanı, 1 kadın doğum uzmanı, 1 tıbbi genetik uzmanı bilirkişisinden rapor aldırılmasına karar verilmiş olup, sunulan 16/07/2019 tarihli raporda özetle;
 DOWN Sendromunun genetik bir farklılık, bir kromozom anomalisi olduğunu, sıradan bir insan vücudunda bulunan kromozom sayısı 46 iken Down sendromlu bireylerde bu sayı üç adet 21. kromozom olması nedeniyle 47 olduğunu, Down sendromu tedavi edilmesi gereken bir hastalık değil, genetik bir farklılık olduğunu, tarama testleri 2 li test, 3 lü test, 4 lü test, NIFTY, üst düzey ultrasonografiden, tanı testleri amniyosentez ve kordosentez ile DOWN sendromunun teşhisi %99 olarak koymak mümkün olmakta olup, tarama testleri ile yaşa bağlı riskleri ile birlikte değerlendirilip yüksek risk görülürse hekim ileri tarama testleri amniyosentez ve kordosentez önerilebileceğini, gebeliğe ve bebeğe invazıf müdahale gerektiren (gebelik sıvısı ve kordon) aspirasyonun belli riskler (düşük yapma gibi) taşıyan operasyonlar olduğu için tarama testlerinde şüphe varsa yapılması gerektiğini, bu tanı testleri ile tanı konulursa gebelik sonlandırılması 24. haftaya kadar yapılabileceğini, (bu haftadan sonra tüzük ayarında bir düzenlemede süreye bakılmadan rahim tahliyesinin mümkün olması insan hayatına son verme kararı için dayanak olup olmayacağı, bu heyetin yetki alanında olmadığını), Eğitim ve Üniversite
 hastanelerinde ileri haftalarda rahim tahliyesi için sağlık heyet kararı aranması gerektiğini, hastanelerde gebelik takibine ait hazırlanmış standart bir onam formu olmadığını, bu yönde yeni yeni çalışmalar yapıldığını, davacının yapılan ikili tarama testi sonucu 1:8040 olarak tespit edilen test sonucunun cutf off değerinin (1/250) altında olması Down Sendromlu doğma ihtimalinin düşük olduğu, üçlü tarama testi sonucunun 1:1150 olarak tespit edilen sonucun test sonucunun cutf off değerinin down sendromlu bebek doğurma ihtimalinin düşük olduğu, annenin yaşının 25 olduğu, tarama testlerinin yapıldığı tarihten sonra başkaca hekimlere hastanın muayene olduğu, sigortalı hekime atfı kabil kusur olmadığı mütaala edilmiş olup, sigortalıya yüklenen kusur bulunmadığından davanın reddine" karar verilmiştir.
@@ -159,6 +179,8 @@ Bu nedenle hakimin davayı aydınlatma yükümlülüğü kapsamında, davacılar
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904996800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, ... aleyhine açılan dava tefrik edilerek mahkemenin 2017/1392 Esasına kaydedildiği ve bu esas üzerinden yapılan yargılamda hizmet kusuru sebebiyle yargı yolu idari yargı yolu olduğundan davanın usulden reddine karar verildiği, ... yönünden davadan feragat edildiği, kaza nedeniyle davacının oranı olay tarihindeki yaşına göre % 68 rapor tarihindeki yaşına göre % 69 oranında sürekli 6 ay süre ilegeçici iş gücü kaybına uğradığı, kazanın oluşumunda davacının % 60 oranında asli davalı sürücüsü ...'ın ile yolun yapımından ve bakımından sorumlu ...'nün % 20 oranında ayrı ayrı tali kusurlu olduğu, davacının yaralanması sebebiyle ve sigortalı araç sürücüsünün % 20 kusuruna göre 1.624,99-TL geçici iş gücü kaybı 87.589,38-TL kalıcı iş gücü kaybı 1.662,82-TL bakıcı gideri 4.100,00-TL sağlık gideri zararının oluştuğu, davacı lehine 35.000,00-TL manevi tazminatın takdir edilmesi gerektiği, belirtilerek; davanın davalı ... yönünden feragat nedeniyle reddine, diğer davalılar yönünden kısmen kabulüne fazlaya ilişkin talebin reddine, karar verilmiştir.
 

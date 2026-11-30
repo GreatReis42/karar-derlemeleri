@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159416100)
+
 İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ Davacı vekili, istinaf başvuru dilekçesinde özetle; Huzurdaki davayı açmadan önce tüketici uyuşmazlıklarında dava şartı arabuluculuğa taraflarınca başvuru yapıldığını, Arabuluculuk Daire Başkanlığı tarafından 2021/5237 Büro No, ...Arb. Numarası ile dosya anlaşmazlık şeklinde son bulduğunu, tutanağın da mahkemeye sunulduğunu, Açmış oldukları davanı İstanbul Anadolu 1. Asliye Hukuk Mahkemesi 2021/372 Esas dosya numarası ile kayıt edildiğini, 2021-2024 yılları arasında yapılan tüm araştırmalar, raporlar, Adli Tıp raporları, üniversite ve diğer tüm bilimsel raporların lehlerine geldiğini, müvekkilinin haklı olduğu sübut bulunmuşken dosya numarası değiştirilerek İstanbul Anadolu 33. Asliye Hukuk Mahkemesi 2024/20 Esas sayısını aldığını, bu mahkemenin de yapılan tüm bu emekleri hiçe sayarak 4 yılın sonunda görevsizlik kararı verdiğini, Neyse ki iş bu karar üzerine dosya İstanbul Anadolu 13.
 Asliye Ticaret Mahkemesine görevli olduğu gerekçesi ile gönderildiğini, dosya iş bu mahkemeye gelir gelmez hiç bir ihtara, ikaza başvurulmadan duruşma açılmadan dosya üzerinden arabuluculuk başvurusu olmadığı gerekçesi ile davamız usulden reddedildiğini, eksik olan hususların sonradan da tamamlanması mümkünken ara buluculuk sisteminin aleyhlerine bu kadar sert kullanılması adalet duygusuna zarar verdiğini, iş bu kararın tarafımıza tebliğ edilmeden önce taraflarınca Arabuluculuk Daire Başkanlığı 2025/11753 dosya numarası ile Ticari Dava Şartı Arabuluculuk Dosyası şartı olan ara buluculuğa başvuru yapıldığını, ancak yapmış oldukları bu başvuru olayın ticari olmaması nedeni ile ret edilerek dosya kapatılmış ve resen Arabuluculuk Daire Başkanlığı Tüketici Dava Şartı Arabuluculuk Dosyası olan 2025/8452 esas numarasını aldığını, zaten hali hazırda elimizde bir ara buluculuk anlaşmazlığı tutanağı varken ikinci bir dosyanın zorla açıldığını, mahkemenin zorlama yorumu ve hatalı kararı yüzünden, müvekkilinin yaklaşık 5 yıldır haklı olarak verdiği mücadeleden bir sonuç elde edemediğini, Bu nedenlerle ilk derece mahkemesinin istinafa konu kararının usul ve yasaya aykırı olduğunu belirterek,
 kararın kaldırılmasına ve davanın kabulüne, karar verilmesini istemiştir.
@@ -31,6 +33,8 @@ kararın kaldırılmasına ve davanın kabulüne, karar verilmesini istemiştir.
 Dava açılmadan önce arabulucuya hiç başvurulmamış olması dava şartı yokluğu sebebiyle davanın reddini gerektiren bir husus olup, arabulucuya başvurulmuş olmakla birlikte anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin mahkemece verilen kesin süre içerisinde sunulmamış olması ise davanın usulden reddi yaptırımına bağlanmıştır.
 
 ## Diyarbakır BAM 6. HD 2025/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179361400)
 
 7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı TTK'ya eklenen dava şartı olarak arabuluculuk başlıklı 5/A maddesinde; "(1) Bu kanunun 4'üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi getirilmiştir.
 
@@ -51,6 +55,8 @@ Nitekim, Yargıtay 11. HD tarafından, çek istirdadı davasının dava şartı 
 Dosya kapsamından, davanın 25/03/2025 tarihinde açıldığı, dava dilekçesinde davacı tarafça dava açılmadan önce arabulucuya başvurduğuna dair bir ibare bulunmadığı gibi, dava dilekçesine arabuluculuk tutanağının eklenmediği, beyanlardan arabulucuya başvurulmadığının anlaşıldığı, buna göre davacının zorunlu arabuluculuk süreci tamamlanmadan eldeki davayı açtığı anlaşılmaktadır. Hâl böyle olunca, İlk Derece Mahkemesince, re'sen gözetilmesi gereken ve sonradan tamamlanabilir nitelikte olmayan dava şartına ilişkin 7445 sayılı Kanun'un m. 31 hükmü ile değişik 6102 sayılı TTK'nun m. 5/A(1) ve 6325 sayılı HUAK m. 18/A(2) hükümleri gözetildiğinde, dava konusu olayda arabuluculuk dava şartı eksik olduğundan, davacı vekilinin aksi yöndeki istinaf itirazları yerinde görülmemiştir.
 
 ## Diyarbakır BAM 6. HD 2025/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185199700)
 
 1-) Arabuluculuk Dava Şartı Yönünden Dairemizce 6100 sayılı HMK m. 355(1) hükmünün 2. Cümlesi Uyarınca Re'sen Yapılan İstinaf İncelemesinde:
 
@@ -128,6 +134,8 @@ Bu durum karşısında, davanın 27/05/2025 tarihinde açıldığı, dava dilek�
 
 ## Samsun BAM 3. HD 2025/1037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181349300)
+
 Yerel mahkemece "davanın menfi tespit talepli ticari davalardan olduğu ve davalı .... hakkındaki davada zorunlu arabuluculuğa dair dava ön şartının yerine getirilmediği, arabuluculuk dava ön şartının tamamlanabilir dava şartlarından olmadığı kanaatine varılmakla HMK'nın 114/2 ve 115/2 maddesi gereğince davanın usulden reddine" dair karar verilmiştir.
 
 01/09/2023 tarihinde yürürlüğe giren 7445 sayılı Kanunun 31. maddesiyle ile değişik 6102 sayılı TTK'nın 5/A maddesi "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiştir.
@@ -138,10 +146,14 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## İstanbul BAM 44. HD 2025/786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146082000)
+
 GEREKÇE: İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Asıl davanın konusu; français sözleşmesindeki hükümlere aykırılık iddiası ile cezai şart talebi, karşı davanın konusu ise, sözleşmenin geçersizliğine dayalı tazminat talebidir.Mahkemece 2024/229 esas sayılı dava dosyası yönünden, karşı davaya ilişkin olarak tefrik kararı verilerek yeni esasa kayıt edildiği ve karşı dava yönünden davanın dava şartı yokluğundan usulden reddine karar verildiği anlaşılmıştır.6102 sayılı Türk Ticaret Kanunu'nun ''Dava Şartı olarak Arabuluculuk'' başlıklı md.5/A-f.1: ''Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.'' şeklindedir. 28/03/2023 tarihli ve 7445 sayılı Kanun'un 31.
 Maddesiyle bu fıkrada yer alan "paranın ödenmesi olan alacak ve tazminat talepleri hakkında" ibaresi "para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında" şeklinde değiştirilmiş ve yine 7445 sayılı Kanun'un Geçici 1.maddesi ile 6102 sayılı Türk Ticaret Kanunu'nun ''Dava Şartı olarak Arabuluculuk'' başlıklı 5/A maddesinin birinci fıkrası ile 7036 sayılı Kanunun 3.maddesinin 1.fıkrasına eklenen Menfi Tespit ve İstirdat davaları hakkındaki hükmün, 01/09/2023 tarihinde ve sonrasında açılacak davalar hakkında uygulanacağı hükme bağlanmıştır.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesi uyarınca, "(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir.
 
 ## Adana BAM 9. HD 2025/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134020300)
 
 Davacı tarafından, dava konusu çekin zayi nedeniyle iptali amacıyla Adana 3. Asliye Ticaret Mahkemesi'nin 2024/... Esas sayılı dosyasıyla açılan davadaki yargılama sırasında, çekin davalının elinde ortaya çıkması nedeniyle eldeki davanın açıldığını belirterek, dava konusu çekin davalıdan istirdadına karar verilmesi talep edilmiş, ilk derece mahkemesi tarafından, arabuluculuk dava şartı yerine getirilmediğinden davanın usulden reddine karar verilmiştir.
 

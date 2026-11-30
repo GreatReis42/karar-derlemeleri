@@ -21,13 +21,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175132600)
+
 İşverenin, çalıştırmış olduğu sigortalılara ait hangi belgeleri Kuruma vermesi gerektiği 506 sayılı Kanun'un 79. maddesinin 1. fıkrasında açıkça ifade edildiği üzere yönetmeliğe bırakılmıştır. Atıf yapılan Sosyal Sigorta İşlemleri Yönetmeliğinde işverence verilecek belgeler düzenlenmiştir. Bunlar, aylık sigorta primleri bildirgesi, dört aylık sigorta primleri bordrosu vs.dir. Yönetmelikte sayılan bu belgelerden birisinin dahi verilmiş olması hâlinde artık Kanun'un 79. maddesinin 10. fıkrasında düzenlenen hak düşürücü süreden söz edilemez.
 
 ## Yargıtay HGK 2024/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038868500)
+
 Sigortalı işe giriş bildirgesi veya Sosyal Sigorta İşlemleri Yönetmeliğinde belirtilen diğer belgelerin Kuruma verilmesi ya da sigorta müfettişi tarafından tespit yapılması hâlinde hak düşürücü sürenin işlememe gerekçesi Kurumun sigortalı çalıştırıldığından haberdar olmasıdır. Halbuki blok çalışmanın bildirim öncesi kısmı için bu gerekçe geçerli değildir. Bu nedenle blok çalışmada bildirim öncesi çalışma dönemi yönünden hak düşürücü sürenin işlemeyeceğini kabul etmek Kanun'daki açık düzenlemeye uygun olmayacağı gibi hak düşürücü sürenin işlevsiz hâle gelmesi sonucunu doğuracaktır. Kanun'un açık hükmü karşısında sigortalı lehine yorum ilkesinin uygulanması da mümkün olmayıp bu hâlde bildirim öncesi çalışma süresi bakımından sigortalının sigortalı hizmetlerinin sona ermesinden sonra hak düşürücü süre içinde dava açma hakkı devam etmektedir.
 
 ## Yargıtay HGK 2019/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571015800)
 
 Hizmet tespiti davası 506 sayılı Kanun'un 79/10. maddesinde ve 01.10.2008 tarihinden sonraki dönemler yönünden ise 5510 sayılı Kanun'un 86. maddesinde düzenlenmektedir. Bu tür davalar olumlu tespit davalarıdır. Sosyal Güvenlik Hukukunun hem kamu hukuku, hem de özel hukuk alanında kalan özellikleri dikkate alındığında, özellikle hizmet tespiti davalarında kendiliğinden araştırma ilkesinin ağır bastığı görülür. Gerçekten hizmet tespiti davaları, taraflarca hazırlama ilkesi kapsamı dışında olup, kendiliğinden araştırma ilkesi söz konusudur.
 

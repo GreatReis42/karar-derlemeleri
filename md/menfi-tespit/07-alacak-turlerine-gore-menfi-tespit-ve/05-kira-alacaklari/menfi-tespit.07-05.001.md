@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 9. D. 2021/3499 E., 2021/4148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707311000)
+
 Vergi Mahkemesinin …
 
 …
@@ -54,6 +56,8 @@ Açıklanan nedenlerle, … tarih ve E:…, K:… sayılı … Bölge İdare Mah
 
 ## Yargıtay HGK 2022/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790223500)
+
 Davacı vekili dava dilekçesinde; davalı (borçlu) ...'un alacaklılarından mal kaçırmak amacıyla adına kayıtlı villa ile dava dışı taşınmazını 19.08.2008 tarihinde davalı ...'e çok düşük bedelle sattığını, ancak villanın hâlen borçlu ve ailesi tarafından kullanıldığını, satış işleminin muvazaalı olduğunu ileri sürerek satış işleminin 818 sayılı Borçlar Kanunu'nun (BK) 18. maddesi gereğince iptaline, 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 283/1. maddesinin kıyasen uygulanarak 350.041,53TL alacak yönünden haciz ve satış yetkisi tanınmasına, takip konusu alacağın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -66,9 +70,11 @@ Mudanya 2. Asliye Hukuk Mahkemesinin 06.03.2019 tarihli ve 2018/473 E., 2019/118
 
 …
 
-borçlu ... yönünden borcun sabit olması diğer davalı ... yönünden kesin hüküm olmayıp, gerçekten borcun olup olmadığının mahkemece tespiti gerekir. Zira davalı ... bahsedilen icra dosyasının tarafı değildir. Ancak muvazaa nedeniyle açılan iptal davasında davacının hukukî yararı bulunup bulunmadığının tespiti bakımından tasarruf tarihinden önce alacağının bulunması ve işlemin de borcun doğumundan sonra mal kaçırmak amacıyla muvazaalı olarak yapıldığının ve üçüncü şahıs davalının da borçlunun bu amacını bilerek taşınmazı devraldığının kanıtlanması gerekmektedir. Mahkemece davalının ödemeye ilişkin savunması üzerinde durularak davacıların miras bırakanı Orhan Özatalay ile davalı ... ve dava dışı kiracı şirketin banka kayıtları ile ticarî defterleri üzerinde bilirkişi incelemesi yaptırılıp dava konusu satış işleminin yapıldığını 19.08.2008 tarihine kadar ödenmemiş kira borcu bulunup bulunmadığı hususunda rapor alınması tasarruf tarihine kadar ödenmemiş kira borcu yok ise davanın reddine karar verilmelidir. Yapılacak araştırma sonucunda tasarruf tarihine kadar ödenmemiş kira borcu var ise davalı borçlunun borcun doğumundan sonra tasarruf işleminde bulunduğu belirlendiğinden …
+borçlu ... yönünden borcun sabit olması diğer davalı ... yönünden kesin hüküm olmayıp, gerçekten borcun olup olmadığının mahkemece tespiti gerekir. Zira davalı ... bahsedilen icra dosyasının tarafı değildir. Ancak muvazaa nedeniyle açılan iptal davasında davacının hukukî yararı bulunup bulunmadığının tespiti bakımından tasarruf tarihinden önce alacağının bulunması ve işlemin de borcun doğumundan sonra mal kaçırmak amacıyla muvazaalı olarak yapıldığının ve üçüncü şahıs davalının da borçlunun bu amacını bilerek taşınmazı devraldığının kanıtlanması gerekmektedir. Mahkemece davalının ödemeye ilişkin savunması üzerinde durularak davacıların miras bırakanı ... ile davalı ... ve dava dışı kiracı şirketin banka kayıtları ile ticarî defterleri üzerinde bilirkişi incelemesi yaptırılıp dava konusu satış işleminin yapıldığını 19.08.2008 tarihine kadar ödenmemiş kira borcu bulunup bulunmadığı hususunda rapor alınması tasarruf tarihine kadar ödenmemiş kira borcu yok ise davanın reddine karar verilmelidir. Yapılacak araştırma sonucunda tasarruf tarihine kadar ödenmemiş kira borcu var ise davalı borçlunun borcun doğumundan sonra tasarruf işleminde bulunduğu belirlendiğinden …
 
 ## Yargıtay HGK 2022/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784786100)
 
 Davacılar vekili; müvekkillerinden ...’in 01.02.2011 tarihli sözleşme ile davalının taşınmazını işyeri olarak kiraladığını, diğer davacının ise kira sözleşmesine kefil olduğunu, Çankaya Belediyesince işyeri açma ve çalışma ruhsatı verilmesine rağmen 19.03.2012 tarihinde işyerinin imara aykırı olduğunun ve düzeltilmesi gerektiğinin bildirildiğini, bu durumun davalıya iletildiğini ancak herhangi bir girişimde bulunulmaması üzerine 06.08.2012 tarihinde işyerinin zabıta ekiplerince mühürlendiğini, davalının projede garaj olarak görünen yeri dükkâna çevirerek kiraya verdiğini, imara aykırılığı bildiğini ve kötüniyetli olduğunu, kira sözleşmesinin haklı nedenle feshedilerek anahtarın 12.12.2012 tarihinde notere teslim edildiğini, kefil olan diğer davacının sorumluluğunun ise bir yıllık sözleşme süresinin dolmasıyla sona erdiğini, buna rağmen davalının müvekkilleri aleyhine Ankara 25.
 
@@ -87,6 +93,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759685500)
+
 Davacı alacaklı vekili sözlü kira ilişkisine dayanarak yeni malik sıfatıyla davalı hakkında 28.11.2014 tarihinde başlattığı haciz ve tahliye istekli icra takibinde 2014 Ekim- Kasım aylarının aylık 750-TL den kiraların ödenmediğini ileri sürerek tahsilini istemiştir. Davalı borçlu icra takibine itiraz etmemiş ve yargılamaya gelmemiştir. Mahkemece kira borcunun ödenmediği icra dosyası içeriği ile sabit olmakla davanın kabulü ile davalının taşınmazdan tahliyesine karar verilmiştir.
 
 …
@@ -100,19 +108,25 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2021/1707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746178000)
+
 İcra ve İflas Kanunu’nun 269-269/d maddeleri arasında kira bedelinin ödenmemesi nedeniyle ilamsız tahliye takibi düzenlenmiştir. 818 sayılı Borçlar Kanunu’na (BK) göre kiraya verenin kira sözleşmesini feshedilebilmesi için öncelikle kiracıya fesih ihtarnamesi göndermesi gerekir. Kiraya veren ödenmemiş kiranın tahsili için yaptığı ilamsız takip talebinde, kiracıya ödeme emri ile BK’nın 260 veya 288. \[6098 sayılı Türk Borçlar Kanunu (TBK) m. 315 veya 362] maddelerinde yazılı ihtarın da yapılmasını isteyebilir. Böylece kiracının kira borcunu ödemede geciktiği hâlde kiraya veren aynı takipte hem ödenmeyen kira bedellerini, hem de borçlunun temerrüt nedeniyle tahliyesini talep edebilir. TBK’nın 314 ve 315. maddelerinde kira bedeli veya yan gideri ödeme borcunu ifa etmeyen kiracının temerrüdü düzenlenmiştir (Sadece kira borcunu değil yan gideri de ödemeyen kiracının temerrüdü sebebiyle kiralayan alacaklı akdin feshi istenebilir). Kiralayan alacaklı, sadece kira borcunu değil yan gideri ödemeyen kiracının temerrüdü sebebiyle akdin feshini isteyebilir.
 
 ## Yargıtay HGK 2021/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713218600)
 
 Ankara 10. İcra (Hukuk) Mahkemesinin 24.08.2011 tarihli ve 2011/357 E., 2011/720 K. sayılı kararı ile; kira sözleşmesine göre davalı ...’in kiracı ve kiralayan arasında akdedilen kiracılık ilişkisinin kefili olup, ancak sorumluluğunun 01.11.2009 ila 01.11.2010 tarihleri arasında olduğu, buna göre kefilin 01.11.2009 tarihinden 01.11.2010 tarihine kadar ödenmeyen kira bedellerinden sorumlu tutulacağı gerekçesi ile 30.06.2011 tarihli bilirkişi raporu hükme esas alınarak gerçekleşen temerrüt nedeni ile davalı kiracı ...’ın Menekşe Sk.5/5 Kızılay/Çankaya/Ankara adresindeki dava konusu mecurdan tahliyesine, kiracı ...’ın Ankara 1. İcra Dairesinin 2011/1678 E. sayılı takip dosyasına yapmış olduğu itirazın 19.036TL üzerinden kaldırılmasına, davacı lehine asıl alacak üzerinden %40 inkar tazminatına hükmedilmesine, davalı kefil ...’in 1. İcra Dairesinin 2011/1678 E. sayılı takip dosyasına itirazının 8.650TL üzerinden kaldırılmasına ve kefilin inkar tazminatı yönünden sorumluluğunun bu miktarla sınırlı sayılmasına karar verilmiştir.
 
 ## Yargıtay HGK 2021/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709860700)
+
 Davacı vekili; dava konusu taşınmazın İzmir 12. İcra Dairesinin 2005/7617 sayılı dosyası üzerinden müvekkiline ihale edildiğini ve ihalenin 06.04.2007 tarihinde kesinleşerek taşınmazın 12.03.2008 tarihinde davacı şirket adına tescil edildiğini, taşınmazda oturan davalının ise yapılan sözlü uyarılara rağmen müvekkili şirketin izin ve muvafakati olmaksızın taşınmazı kullanmaya devam ettiğini, İzmir 27.
 
 …
 
-Davalı; ecrimisile konu taşınmaz kendi adına kayıtlı iken taşınmazı kızı Yasemin Demir'e satış suretiyle devrettiğini, daha sonra icra takibi başlatıldığını ve taşınmazın davacı şirkete geçtiğini, tarafına herhangi bir sözlü uyarı yapılmadığını, ihtarname ile kendisinden ecrimisil istendiğini ancak taşınmazı tahliye ettikten sonra tebligat yapıldığını, bu nedenle ihtarnameye cevap verme gereği duymadığını, ekonomik gücünün de bulunmadığını, taşınmazı ihtarnameden önce tahliye ettiğini belirterek, davanın reddini savunmuştur.
+Davalı; ecrimisile konu taşınmaz kendi adına kayıtlı iken taşınmazı kızı ...'e satış suretiyle devrettiğini, daha sonra icra takibi başlatıldığını ve taşınmazın davacı şirkete geçtiğini, tarafına herhangi bir sözlü uyarı yapılmadığını, ihtarname ile kendisinden ecrimisil istendiğini ancak taşınmazı tahliye ettikten sonra tebligat yapıldığını, bu nedenle ihtarnameye cevap verme gereği duymadığını, ekonomik gücünün de bulunmadığını, taşınmazı ihtarnameden önce tahliye ettiğini belirterek, davanın reddini savunmuştur.
 
 …
 
@@ -128,7 +142,9 @@ Davacı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan
 
 ## Yargıtay HGK 2021/866 K.
 
-Davacı vekili dava dilekçesinde; davalı ... tarafından müvekkili aleyhine İzmir 13. İcra Dairesinin 2011/7914 E. sayılı dosyasıyla 6.400TL bedelli senede dayalı olarak icra takibi başlatıldığını, söz konusu takip müvekkilinin ATF Oto Kiralama-...’dan kiraladığı 35 HA 5647 plaka sayılı araç nedeniyle yapılmış ise aracın kiralama bedelinin ödendiğini, senedin oto kiralama sözleşmesinin eki niteliğinde olduğunu, oto kiralama sözleşmesinin son bölümünün boş olarak imzalatıldığını ve bu bölümün daha sonra doldurulmak suretiyle senede dönüştürüldüğünü, senedin haksız yere takibe konulduğunu ileri sürerek İzmir 13.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686772900)
+
+Davacı vekili dava dilekçesinde; davalı ... tarafından müvekkili aleyhine İzmir 13. İcra Dairesinin 2011/7914 E. sayılı dosyasıyla 6.400TL bedelli senede dayalı olarak icra takibi başlatıldığını, söz konusu takip müvekkilinin ATF Oto Kiralama-...’dan kiraladığı ... plaka sayılı araç nedeniyle yapılmış ise aracın kiralama bedelinin ödendiğini, senedin oto kiralama sözleşmesinin eki niteliğinde olduğunu, oto kiralama sözleşmesinin son bölümünün boş olarak imzalatıldığını ve bu bölümün daha sonra doldurulmak suretiyle senede dönüştürüldüğünü, senedin haksız yere takibe konulduğunu ileri sürerek İzmir 13.
 
 …
 
@@ -136,13 +152,15 @@ Davacı vekili dava dilekçesinde; davalı ... tarafından müvekkili aleyhine �
 
 …
 
-İzmir 10. Sulh Hukuk Mahkemesinin 05.09.2013 tarihli ve 2011/902 E., 2013/797 K. sayılı kararı ile; icra takibine konu senedin 35 HA 5647 plaka sayılı araca ilişkin araç kiralama sözleşmesine ekli olarak düzenlendiğinin ve kira bedeli için doldurulduğunun kabul edildiği, davacının (doğrusu davalının) senedin kira bedeli için değil aracın pert oluşu nedeniyle oluşan zararlar nedeniyle imzalandığını ileri sürdüğü, bu iddiasını da kanıtlayamadığı, bu nedenlerle, takibe konu senette her ne kadar davacının imzası bulunmakta ise de, bu senedin araç kira bedeline karşılık düzenlendiği, araçta oluşan zarar için düzenlenmediği kabul edildiğinden davacının bu takip nedeni ile davalıya borçlu olmadığına karar verilmesinin uygun bulunduğu, dosya kapsamına göre davacının, davalıya toplam 1.841.40TL tutarında ödeme yaptığı gerekçesiyle davacının İzmir 13. İcra Dairesinin 2011/7914 E. sayılı icra takibi nedeniyle davalı ...'a borçlu olmadığının tespitine, davalının asıl alacak 6.400TL üzerinden %40 oranında icra inkar tazminatı ödemesine, 1.841.40TL’nın davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+İzmir 10. Sulh Hukuk Mahkemesinin 05.09.2013 tarihli ve 2011/902 E., 2013/797 K. sayılı kararı ile; icra takibine konu senedin ... plaka sayılı araca ilişkin araç kiralama sözleşmesine ekli olarak düzenlendiğinin ve kira bedeli için doldurulduğunun kabul edildiği, davacının (doğrusu davalının) senedin kira bedeli için değil aracın pert oluşu nedeniyle oluşan zararlar nedeniyle imzalandığını ileri sürdüğü, bu iddiasını da kanıtlayamadığı, bu nedenlerle, takibe konu senette her ne kadar davacının imzası bulunmakta ise de, bu senedin araç kira bedeline karşılık düzenlendiği, araçta oluşan zarar için düzenlenmediği kabul edildiğinden davacının bu takip nedeni ile davalıya borçlu olmadığına karar verilmesinin uygun bulunduğu, dosya kapsamına göre davacının, davalıya toplam 1.841.40TL tutarında ödeme yaptığı gerekçesiyle davacının İzmir 13. İcra Dairesinin 2011/7914 E. sayılı icra takibi nedeniyle davalı ...'a borçlu olmadığının tespitine, davalının asıl alacak 6.400TL üzerinden %40 oranında icra inkar tazminatı ödemesine, 1.841.40TL’nın davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
 
 Davalı vekilinin temyiz itirazının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685746400)
 
 Davacı vekili dava dilekçesinde, davalı borçlu aleyhine ödenmeyen kira borçları nedeniyle İstanbul Anadolu 16. İcra Müdürlüğünde takip başlattıklarını, icra takibi ile 2014 Temmuz ayı kira bedeli 900 TL, 2014 Ağustos ayı kira bedeli 900 TL ve bakiye 1.456 TL kira alacağını talep ettiklerini, ödeme emrinin tebliğ edildiğini, davalının takibe itiraz etmediğini, davalının müvekkilinin hesabına 29.08.2014 tarihinde 900 TL, 05.09.2014 tarihinde 900 TL gönderdiğini, ancak bakiye kalan kira alacağını ödemeyerek temerrüde düştüğünü ileri sürerek, davalının kiralanandan tahliyesine karar verilmesini talep ve dava etmiştir. Davalı cevap dilekçesi vermemekle birlikte, duruşmadaki beyanında; sadece Ocak-Şubat ayları kira borcu bulunduğunu, davacı Avukatından açıklayıcı bilgi alamadığı için yatırdığı dekontlara Eylül ve Ekim ayı yazdığını bildirerek davanın reddini savunmuştur.
 
@@ -152,6 +170,8 @@ Davacı vekili dava dilekçesinde, davalı borçlu aleyhine ödenmeyen kira bor�
 
 ## Yargıtay HGK 2020/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602194400)
+
 İstanbul 6. İcra Hukuk Mahkemesinin 28.03.2014 tarihli ve 2014/246 E., 2014/316 K. sayılı kararı ile; icra takip dosyası incelendiğinde borçlular aleyhine 02.12.2012 (02.02.2012) tarihinde kira alacağının ve ferilerinin tahsilinin talep edildiği, örnek 7 nolu ödeme emrinin tanzim ve tebliğ edilerek takibin kesinleştiği, murisin takipten önce vefat ettiği, mirasın reddi işleminin takip öncesi bir işlem olduğu, mirasçıların şahsına yönelik bir takip başlatıldığından mirasın reddi nedeniyle borçlu olunmadığı iddiasının borca itiraz sebebi olduğu, takipten çok önce yapılmış mirasın reddi işleminin takibin kesinleşmesinden sonra şikâyet sebebi olarak bildirilmesi mümkün olmayıp, borcun murise ait olup olmadığı ve mirasın reddi kapsamında kalıp kalmadığının ancak menfi tespit davası ile ileri sürülebilecek hususlardan olduğu gerekçesiyle talebin reddine karar verilmiştir.
 
 …
@@ -159,6 +179,8 @@ Davacı vekili dava dilekçesinde, davalı borçlu aleyhine ödenmeyen kira bor�
 Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2017/1552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385961200)
 
 Mahkemece, yüklenici konsorsiyumun talebi üzerine 15 gün süre uzatımı verildiği, buna göre gecikmenin 188 gün olduğu, 120 günlük gecikmenin haklı olup, yüklenicinin 68 günlük gecikmeden sorumlu tutulması gerektiği, iş sahibince 90 günlük gecikme için 11.250.000,00 USD cezai şart uygulandığı, uygulanan bu cezai şartın 22 günlük kısmının haksız olduğu, bu kapsamda asıl davada davacı konsorsiyumun 22 gün karşılığı 3.300.000,00 USD cezai şart nedeniyle borçlu bulunulmadığının tespitine; yine sözleşmenin erken sonlandırılması nedeniyle 120 gün karşılığında 4.565.565,90 USD kira bedelinin iş sahibi şirketten tahsiline karar verilmişse de, gerek asıl gerekse birleşen davada verilen karar usul ve yasaya uygun olmamıştır.
 

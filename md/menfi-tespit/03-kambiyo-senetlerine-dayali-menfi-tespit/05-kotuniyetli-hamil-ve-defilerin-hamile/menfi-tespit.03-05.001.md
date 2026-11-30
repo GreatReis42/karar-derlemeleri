@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863646200)
+
 Davacı vekili dava dilekçesinde; davalı ... Tur.
 
 …
@@ -37,6 +39,8 @@ Mahkemece davacının ticarî ilişkisi bulunan ... şirketine karşı ileri sü
 
 ## Yargıtay HGK 2021/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729443400)
+
 Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; bedelsizlik iddiasına dayalı eldeki menfi tespit davasında, davalı hamil ...’ın 6102 sayılı Türk Ticaret Kanunu’nun (TTK) 687. maddesine göre kötü niyetli olduğunun, senedi iktisap ederken bile bile borçlunun zararına hareket etmiş olduğunun davacı tarafça kanıtlanıp kanıtlanmadığı, buradan varılacak sonuca göre mahkemece verilen direnme kararının isabetli olup olmadığı noktasında toplanmaktadır.
 
 …
@@ -44,6 +48,8 @@ Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; bedelsizlik iddia
 Bu açıklamalar kapsamında eldeki davaya gelince; mahkemece, davanın kabulüne dair verilen ilk kararda, tarafların incelenen ticari defter ve kayıtlarına göre aralarında bir ticarî ilişkinin bulunmadığı, aksine davacı tarafça iddia edildiği gibi davalı ... ile dava dışı... arasında et alım satımına dayalı bir ticarî ilişkinin bulunduğu, dava konusu edilen bononun ise tarafların ve dava dışı...'ın ticari defter ve kayıtlarında bulunmadığı, bononun dava dışı...'ın davalı ... ile olan ticarî ilişkisinde teminat maksadıyla davacı tarafından davalı tarafa verildiği, davalı ... ile dava dışı... arasındaki ticarî ilişkinin sona ermesine rağmen teminat bonosunun bedelsiz kaldığı bilinerek davalı ... tarafından icraya konulduğu, her ne kadar bonoda lehtar ... olarak görünse de ...'ın ticaretle iştigal etmediği, davalı ... vekili tarafından dava konusu senedin diğer davalı ...'a ciro sebebi olarak gösterilen araç satışına ilişkin kayıtların incelenmesinde böyle bir araç satışının taraflar arasında hiç gerçekleşmediği gerekçesiyle davanın reddine karar verildiği …
 
 ## Yargıtay HGK 2020/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602237100)
 
 4\.
 
@@ -56,6 +62,8 @@ Davalı ... vekili, müvekkili ile davalı ... arasındaki sözleşme gereği de
 İstanbul 4. Tüketici Mahkemesinin 06.11.2012 tarihli ve 2005/1646 E., 2012/981 K. sayılı kararı ile; davacının davalı şirket ile aralarındaki araç satış sözleşmesinden doğan taksit ödemelerini temlik alacaklısı ...’e yapmasına ve araç üzerindeki haczin de kaldırılmasına rağmen ...’in bedelsiz kaldığını bildiği senedi kötü niyetle davalı ...’a ciro ettiği, davacılar aleyhine icra takibi yapılmasının haksızlığının dosyaya sunulan deliller ve davalıların bedelsiz senedi kullanma suçundan yargılandıkları ceza davası dosyasındaki belgeler ile ispatlandığı, senedi ciro yoluyla teslim alan davalı ...’ın ise kötü niyetli hamil olduğu yönündeki iddianın kanıtlanamadığı gerekçesiyle davanın kısmen kabulüne, davacıların 20.10.2004 tarihli, 8.000TL bedelli senet yönünden davalılara borçlu olmadığının tespitine, davalı ...’ın bu senede dayalı olarak başlattığı icra takibinin iptaline, borçluyu menfi tespit davası açmaya zorlayan takipte kötü niyeti kanıtlanamadığından davacının 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 72/5. maddesi çerçevesinde tazminat isteminin yasal koşulları oluşmadığından reddine karar verilmiştir.
 
 ## Yargıtay HGK 2016/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233481000)
 
 Davacı vekili, müvekkilinin davalılardan ...'e olan borcuna karşılık vade kısmı boş 03.06.2006 tanzim tarihli, 250.000 USD bedelli bono verdiğini, davalıya olan borcunu dava dışı ... vasıtasıyla ödediği halde dava dışı ...'nun sahte imza ile senedi davalılardan ... adına ciro ettiğini, senedin arkasında diğer davalılar ... ve ...'ın ciranta olarak gözüktüğünü, son hamil durumundaki davalı ...'in bu senede dayalı olarak müvekkili aleyhine icra takibi yaptığını, adı geçenin yetkili hamil sayılamayacağını ileri sürerek senetten dolayı davalılara borçlu olunmadığının tespitine, icra takibinin iptaline, % 40 tazminatın davalı ...'den tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -72,6 +80,8 @@ Somut olayda, hamil ...’in senedi iktisap ederken bile bile borçlunun zararı
 Bu nedenlerle; yerel mahkemenin direnme kararı ve bunu onayan Yargıtay Hukuk Genel Kurulu kararı usul ve yasaya uygun bulunduğundan ve somut olayda HUMK'un 440. maddesinde sayılan karar düzeltme nedenleri bulunmadığından, davalının karar düzeltme talebinin reddine karar verilmesi gerekirken, kabulü ile direnme kararının davacı tarafından ibraz edilen ceza mahkumiyet ilamı nedeniyle bozulmasına dair sayın çoğunluğun değerli görüşüne katılmıyorum.
 
 ## Yargıtay HGK 2016/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233370900)
 
 Davalı vekili, müvekkilinin iyi niyetli ve yetkili hamil olduğunu, çek aslının herhangi bir şerh olmaksızın müvekkiline teslim edildiğini belirterek davanın reddini istemiştir.
 
@@ -106,6 +116,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz itiraz
 
 ## Yargıtay 11. HD 2024/4868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130735500)
+
 Davacı vekili dava dilekçesinde; davalının 30.05.2010 tanzim, 30.10.2012 vade tarihli ve 315.000,00 USD karşılığı teminat senedine istinaden Çanakkale 2.
 
 …
@@ -123,6 +135,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/4317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058169400)
+
 Davacı vekili dava dilekçesinde; davaya konu 150.698,38 TL bedelli çekin alışveriş işlemlerine istinaden düzenlendiğini ve ... Kargo ile gönderildiğini, kargo kayıtlarında da çekin "kargo çalıntı" olarak gözüktüğünü, çek hakkında İstanbul 19. Asliye Ticaret Mahkemesinin 2019/506 E. sayılı dosyası ile çek iptali davası açıldığını ileri sürerek, Bakırköy 17.
 
 …
@@ -139,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/2945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044640100)
+
 Davalı ...'a davaya cevap vermemiştir.
 
 …
@@ -151,6 +167,8 @@ A.Ş. imzası ile yapıldığı, davacı keşidecinin de kendi imzasını inkâr
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038773300)
 
 Davacı vekili dava dilekçesinde; müvekkilinin hamili olduğu çekin rızası hilafına elinden çıkarak takas yolu ile ibraz edildiğini ve davalı banka tarafından İstanbul Anadolu 24. İcra müdürlüğünün 2014/6796 E. sayılı takip dosyası ile takibe konulduğunu ileri sürerek, davalılara dava konusu çekten dolayı borçlu olunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -167,6 +185,8 @@ Mahkemenin 17.05.2016 tarih, 2014/128 E. ve 2016/479 K. sayılı ilamı ile; dav
 Davalı banka vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933171600)
 
 Davacı vekili asıl dava dilekçesinde, müvekkili şirketin bünyesinde bulunan kasada 01.11.2010 tarihinde yapılan sayım ve kontrolde ...isimli çalışanın şirket içerisinde yaptığı sahte ve usulsüz işler ile ilgili itirafı neticesinde müşterilerden alınan çekleri müvekkili şirketin sahte cirosu ile tedavüle çıkardığının anlaşıldığını, davaya konu çekin geçmişte ...isimli çalışanlarının da ortağı olduğu ve halen kayın biraderi ...'ın büyük ortağı olduğu davalı Yelteks Tekstil Akesuarları San ve Dış Tic. Ltd. Şti.'ye şirketin sahte cirosu ile verildiği, Yelteks Tekstil Ltd.
 
@@ -186,6 +206,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920599400)
+
 Davacılar vekili dava dilekçesinde; davacıların ortak olarak ekmek fabrikası işlettiklerini, davacı Üstün Ekmek ... Ltd. Şti'nin ticari ilişkilerde ...'a ait çekleri kullandığını, söz konusu çeklerin davacı şirket müdürü ... tarafından keşide edildiğini, davacıların davalı şirket Öztut-...
 
 …
@@ -201,6 +223,8 @@ Mahkemenin 27.10.2015 tarih ve 2014/540 E., 2015/523 K. sayılı kararı ile her
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936082500)
 
 Davacı vekili dava dilekçesinde; davacı aleyhine davalı tarafından icra takibi başlatıldığını, takibe dayanak çekin davacı tarafından dava dışı ...’ye keşide edildiğini, çekin kargo ile gönderilmesi sırasında çalındığını, ciro silsilesindeki ilk imza olan lehdar ...’nin imzasının sahte olduğunu, ciro zincirinde kopukluk bulunduğunu, davacı şirketin adresinde ihtiyati haciz kararına istinaden fiili haciz yapılması nedeniyle davalıya 79.257,00 TL ödendiğini ileri sürerek takibin iptalini, ödenen tutarın istirdadını ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -218,6 +242,8 @@ söz konusu olmadığı gerekçesiyle taraf vekillerinin istinaf isteminin esast
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740504400)
 
 Mahkemece yapılan inceleme sonucunda, davalılar hakkında açılan ve bekletici mesele yapılan Uşak 2. Ağır Ceza Mahkemesi’nde açılan ceza davası sonucunda, bir diğer sanık ile birlikte her iki davalının da resmi evrakta sahtecilik, kamu kurumunu aracı kılmak suretiyle dolandırıcılık eylemleri nedeniyle mahkumiyetlerine karar verildiği ve kararın kesinleştiği gerekçesiyle davanın kabulüne, davacının takip dosyasından ötürü borçlu bulunmadığının tespiti ile icra tehdidi altında ödenen tutarın davalılardan müştereken-müteselsilen tahsili ile davacıya iadesine kesin olarak verilmiş, davalı ... vekilinin istinaf başvurusu ise kararın kesinliğinden bahisle usulden reddedilmiştir.
 

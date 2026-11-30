@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159835600)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya kapsamı ve deliller birlikte değerlendirildiğinde; davacı ...'in davalının sigortalısı Dr. ...tarafından gebelik takibinin yapıldığı dava dışı sigortalı doktorun hamileliğin takibinde down sendromunun teşhisi için gerekli olan tarama testlerinin yapılmasını talep ettiğine ilişkin hasta dosyasında kayıt bulunmadığından, bunların yapılmasının, yapılmaması halinde oluşacak risklerin hastaya bildirildiğini, bu hususların takibinin yapıldığını ispatlayamadığından kusurlu olduğu, sigorta poliçesi kapsamında rizikonun gerçekleştiği, alınan bilirkişi raporlarında da davacı ...'in maluliyetinin karşılığında 648.617,344 TL sürekli iş göremezlik tazminatının hesaplandığı anlaşılmış, hesaplamanın usulüne uygun yapılması nedeniyle hükme esas alınmış, manevi tazminat yönünden ise; davacı ...'in down sendromlu olarak doğduğu ve maluliyet oranının %60 olduğu; davacının şahsın yaşı ve maluliyet oranı göz önüne alındığında manevi olarak zarara uğradığı, diğer davacı-anne ve babanın, down sendromlu davacı ... ile birlikte bir yaşayacakları ve ömür
 boyu bunun üzüntüsünü yaşayacakları, bu durumun davacı anne ve babada da manevi olarak zarara sebep olacağı kanaatine varıldığından ve manevi tazminatın da sigorta teminat kapsamında olduğunun belirlenmesi dikkatte alınarak davacıların maddi ve manevi tazminat davalarının kabulüne," karar verilmiştir.
 
@@ -40,6 +42,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı ve feri müdahiller vekilinin i
 
 ## İstanbul BAM 14. HD 2025/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131055300)
+
 Ayrıca sağlık hizmetlerinin sunulmasında önemli bir role sahip olan hekimler ister kamu hastanelerinde ister özel sağlık kuruluşlarında isterse kendi muayenehanelerinde mesleklerini icra etsinler, tıp kurallarına meslek etik kurallarına uygun davranmak zorundadırlar. Hekim bir vekil gibi özen borcu altında olup, iş görürken yöneldiği sonucun olmaması değil bu sonuca erişmek için yaptığı faaliyetleri özenle yürütmekle sorumludur. Hekimin bir diğer borcu ise aydınlatma yükümlülüğüdür. Aydınlatma yükümlülüğü, temelde sözleşme görüşmeleri sırasında taraflar arasındaki özen yükümlülüğünün bir gereğidir. Kendi geleceği hakkında karar verme hakkına sahip olarak vücudu üzerinde gerçekleştirilecek her türlü müdahaleye ilişkin olarak olumlu ya da olumsuz bir karar verecek olan hastanın, yapılacak tıbbi müdahale konusunda karar verebilmesi için neye rıza gösterdiğini bilmesi gerekmektedir. Hekimin aydınlatma yükümlülüğü aydınlatılmış rızayı kapsamına alan ancak ondan daha kapsamlı bir yükümlülüğü ifade eder.
 Bir başka ifadeyle, aydınlatma yükümlülüğünün kapsamına aydınlatılmış rıza girdiği gibi, hekimin hastasını uygulanan tedavi sırasında ve sonrasında yapılması gerekenler konusunda bilgilendirmesi de girer (Yargıtay HGK'nın 11.11.2021 tarih ve 2018/(13)3-849 Esas, 2021/1385 Karar, 22.03.2022 tarih ve 2020/11-592 Esas, 2022/356 Karar sayılı kararları). Öte yandan, 2827 sayılı Kanun'un 2. maddesinde, gebeliğin sona erdirilmesi ve sterilizasyonun, Devletin gözetim ve denetimi altında yapılacağı hüküm altına alınmıştır. Bu Kanuna dayalı olarak çıkarılan Rahim Tahliyesi Ve Sterilizasyon Hizmetlerinin Yürütülmesi Ve Denetlenmesine İlişkin Tüzük'ün 3. maddesinde rahim tahliyesinin, gebeliğin onuncu haftası doluncaya kadar kadının sağlığı açısından tıbbi bir sakınca olmadığı takdirde istek üzerine yapılabileceği, gebelik süresi on haftayı geçen kadınlarda ise kural olarak 5/1 maddesi uyarınca rahim tahliyesi yapılamayacağı belirtilmiştir.
 
@@ -53,12 +57,16 @@ HÜKÜM:Yukarda açıklanan gerekçelerle;Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2025/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129601300)
+
 Diğer taraftan mahkemece aydınlatma yükümlülüğünün yerine getirildiğinin ispat yükünün sigortalı hekimde olduğu ve bunun bir belge ile ispatlanamadığı kabul edilmiş ise de Yargıtay Hukuk Genel Kurulunun 2020/11-592 Esas, 2022/356 Karar ve 22.03.2022 tarihli ilamı ile aydınlatma yükümlülüğünün yerine getirildiği hususunun hekim ve zorunlu sorumluluk sigortacısı tarafından her türlü delille ispatlanabileceği kabul edilmiştir. Ancak, öncelikle aydınlatma yükümlülüğünün doğduğu hususunun bilimsel olarak ortaya konulması şarttır. Bu sebeple, ispat yükünün yerine getirilip getirilmediğinden önce, aydınlatma yükümlülüğünün somut olayda gerekli olup olmadığının değerlendirilmemesi, bu hususun gerekçesiz bırakılması usule aykırı olmuştur. Mahkemece, dosyada alınan raporlardaki tespitlere neden itibar edilmediği gerekçelendirilmemiş, davalı itirazları değerlendirilmemiştir.
 Davalının sigortalısı hekimin aydınlatma yükümlülüğü bulunup bulunmadığı bilimsel olarak ortaya konulmalı, eğer aydınlatma yükümlülüğünün mevcut olduğu bilimsel olarak ortaya konulursa bu yükümlülüğün yerine getirilip getirilmediği üzerinde durulmalı, tüm bu hususlar aşıldıktan sonra öncelikle davalı sigorta şirketinin poliçe kapsamında dava dışı sigortalı doktorun mesleki işlemlerinden dolayı sorumlu olup olmadığının ve davacı küçük ... iş güç kaybı ve bakıma muhtaç olup olmadığına dair önceden alınan raporlarında değerlendirileceği İstanbul Adli Tıp Kurumundan rapor alınarak ve gerekirse sigorta bilirkişisinde de alınacak rapor sonuçlarına göre bir karar verilmesi gerekir iken dosya kapsamı ile uygun düşmeyecek gerekçelerle verilen karar usul ve yasaya uygun görülmemiştir. Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi gereğince dosya üzerinden yapılan istinaf incelemesi sonucunda, işin esası incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
 
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İzmir BAM 20. HD 2025/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126908600)
 
 Mahkemece, ".....07/05/2020 tarihli, 28/04/2021 havale tarihli ve 27/10/2021 havale tarihli farklı bilirkişilerden alınan ve birbirleriyle uyumlu bilirkişi raporlarının oluşa, dosya içeriğine ve bilimsel verilere uygun bulunup benimsendiği ve hükme esas alınabilir kabul edildiği, tüm dosya kapsamı, yangın raporu, hasar dosyası, fotoğraflar, tüm bilgi ve belgeler ile benimsenen bilirkişi raporları hep birlikte değerlendirildiğinde;
 15/03/2019 tarihinde meydana gelen yangında, davacının hizmet alım sözleşmesi kapsamında finansal kiralama yöntemiyle edindiği ve İzmir Tepecik Eğitim ve Araştırma Hastanesinde bulunan MR cihazının hasara uğradığı, meydana gelen rizikonun taraflar arasında akdedilen Geniş Kapsamlı Yangın Paket Sigorta Poliçesi özel ve genel şartları çerçevesinde teminat kapsamı dışında bulunduğu, yangın nedeniyle doğduğu iddia edilen kâr kaybının teminat kapsamı dışında olduğu, davacının tüzel kişiliğe sahip tacir olduğu ve basiretli hareket etmek yükümlülüğü altında bulunduğu, söz konusu cihazın sigorta poliçesi örtüsü altına alınması konusunda poliçe kapsamında kendisine aydınlatma yükümlülüğü ihlal edilerek bilgi verilmemiş ise bu hususta basiretli bir tacir gibi hareket ederek TTK 1423/2. maddesi kapsamında ve yasal süresi içerisinde poliçeye itiraz etmesi gerektiği, ancak bu hususta herhangi bir itirazın dosya kapsamında bulunmadığı anlaşılmakla, DAVANIN REDDİNE...." şeklinde karar verilmiştir.
@@ -74,6 +82,8 @@ olmadığının karar yerinde tartışılarak, poliçede bahse konu MR dışınd
 Davacı vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 7. Asliye Ticaret Mahkemesi'nin 2019/189 Esas - 2021/1022 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2024/2225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104858600)
 
 Davalı vekili cevap dilekçesi ile; Mersin Asliye Ticaret Mahkemesinin yetkili olmadığını, yetki itirazlarının kabulü ile dosyanın yetkili İstanbul Asliye Ticaret Mahkemeleri'ne gönderilmesine, sigorta poliçesinde dava dışı ...
 
@@ -96,6 +106,8 @@ de üzerine düşen aydınlatma yükümlülüğünü yerine getirmediği, daval�
 
 ## Sakarya BAM 7. HD 2024/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104628800)
+
 Davacı vekili dava dilekçesinde özetle; muris ...'ın 26/12/2019 tarihinde vefat ettiğini, ölümünden önce Halk Bankası A.Ş. Uzunçarşı Şubesinden kooperatif kredisi çektiğini, çekmiş olduğu kredi ile kendisine davalı sigorta şirketi tarafından 10/01/2018 tarihinde Uzun Süreli Hayat Sigortası yapıldığını, poliçe başlangıç tarihi 10/01/2018 olup 5 yıl geçerlilik süresinin olduğunu, murisin söz konusu poliçenin primlerini ödediğini, sigorta kapsamında ölümü halinde poliçede belirtilen teminat miktarı kadar lehtar olan kanuni mirasçılarına ödeneceğini, murisin davalı bankanın Uzunçarşı Şubesi tarafından bakiye kredi borcunun ödenmesi talebi üzerine murisin mirasçıları olan davalılarca Sakarya 1.
 
 …
@@ -113,6 +125,8 @@ Eldeki davada; davacıların murisinin dava konusu poliçedeki başlıklı böl�
 
 ## İstanbul BAM 19. HD 2024/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012558300)
+
 …
 
 : Taraflar arasında dava kendisine ihbar edilen doktor ile davacılar arasında hasta doktor ilişkisinden kaynaklı vekalet akdinin kurulduğu ve davanın ihbar edilen doktorun meslek sigortası yaptırdığı sigorta şirketine karşı açıldığı hususunda uyuşmazlık yoktur. Uyuşmazlık, davacının, davalı sigorta şirketinin mesleki hatalara karşı poliçe kapsamında maddi ve manevi tazminat talep edip edemeyeceği, ihbar olunan doktorun uyguladığı işlem ve tanıların tıbbi kurallara uygun olup olmadığı, kusurunun bulunup bulunmadığı hususundadır. İlk derece mahkemesince, tarafların sunmuş oldukları deliller dosya arasına alınarak tarafların iddia ve savunmaları kapsamında bilirkişi incelemesi yaptırıldığı görülmüştür. İlk derece mahkemesince " ....Hasta, tıbbi müdahaleyi gerçekleştirecek sağlık meslek mensubu tarafından tıbbi müdahale konusunda sözlü olarak bilgilendirilir. Bilgilendirme ve tıbbi müdahaleyi yapacak sağlık meslek mensubunun farklı olmasını zorunlu kılan durumlarda, bu duruma ilişkin hastaya açıklama yapılmak suretiyle bilgilendirme yeterliliğine sahip başka bir sağlık meslek mensubu tarafından bilgilendirme yapılabilir.
@@ -127,6 +141,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle:Davalı ve ihbar olunanın istinaf tal
 
 ## İstanbul BAM 43. HD 2024/270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007365000)
+
 Türk hukukunda girişimsel bazı müdahalelerde hastanın yazılı rızasının alınması gerektiği öngörülmüş ise de aydınlatma yükümlülüğünün yazılı olarak yapılması gerektiğine ilişkin bir düzenleme yer almadığı, dolayısıyla hastanın aydınlatılmasının sözlü ya da yazılı şekilde gerçekleştirilebileceği, başka bir deyişle hekimin hastasını aydınlatma yükümlülüğü kapsamında yazılı aydınlatma belirli ölçüde ispat kolaylığı sağlasa da şekil serbestisinin söz konusu olduğu, o hâlde aydınlatma yükümlülüğünün yerine getirildiği hususunun hekim tarafından her türlü delille ispatlanabileceği belirtilmiş olup, somut olayda down sendromu kapsamında ikili tarama testi yüksek çıkmasına ve bu durumu teyit eden iki ultrason raporuna rağmen davacının gebelik sürecini takip eden hekim tarafından sözlü olarak bilgilendirildiğine ilişkin herhangi bir delil veya bir hastane kaydı da bulunmamaktadır.
 Bu durumda uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkiler, komplikasyonlar ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskler konusunda bilgilendirmenin, davalının sigortalısı hekim tarafından davacı annenin sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapıldığının, davacı anneyi bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğinin geçerli delillerle ispatlanamadığı, davalının sigortalısı bulunan hekimin aydınlatma yükümlülüğünü yerine getirmediği anlaşılmaktadır. Bu itibarla teşhis ve tedavi hizmetini üstlenen sigortalı hekim, davacı çocuğun down sendromlu olarak doğmasından dolayı değil, bu kapsamda aydınlatma yükümlülüğünü yerine getirmeyerek vekalet sözleşmesinden kaynaklanan özen borcuna aykırı davranışından dolayı sorumludur.
 
@@ -140,6 +156,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusun
 
 ## Ankara BAM 23. HD 2024/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983901600)
+
 Davacı vekili, müvekkilinin Suşehri Devlet Hastahanesi'nde ilki 12.02.2011 tarihinde ve ikincisi 22.03.2011 tarihinde olmak üzere göz doktoru ...'a iki kez ameliyat olduğunu, doktorun tıbbi kötü uygulaması sonunda sol gözünün görme duyusunu kaybettiğini ve kör olduğunu, doktor ...'ın ...
 
 …
@@ -152,6 +170,8 @@ Buna göre dava dışı doktorun tedbirsizlik, dikkatsizlik, meslekte acemilik v
 Ankara 10. Asliye Ticaret Mahkemesi'nin 2021/758 E., 2023/441 K. sayılı dava dosyasında verdiği 01.06.2023 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 12. HD 2023/1987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998367300)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; ATK raporunda belirtildiği üzere davacı anneye yapılan tarama testinin risk sınırının altında olduğundan güncel uygulamalarda davacı anneye amniosentez önerilmesinin beklenmediği, gebelik takip sürecinde yapılan USG’lerde fetal anomali saptanmadığı, bu nedenle hekimin ikili ve üçlü testlerde risk bulunmayan durumlarda artık daha ileri tetkik olan CVS veya amniosentez yaptırılmasının önerilmesi ve bunlar hakkında bilgi verilmesi gerekliliğinin bulunmadığı, dosyadaki delil ve belgeler ile alınan ATK raporu ile sigortalı Dr. ...'nun davacı ...'un durumuna uygun tetkikleri istediği, doğru hekimlik yaptığı, tıbbi kötü uygulamasının bulunmadığı, hastayı aydınlatma yükümlülüğünü yerine getirdiği, yapılan mevcut testlerde gebelikte riskli bir durum bulunmadığının anlaşılması ile daha ileri testler olan CVS veya amniosentez yaptırılmasını önerilmesi ve bunlar hakkında bilgi verilmesi gerekliliğinin bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

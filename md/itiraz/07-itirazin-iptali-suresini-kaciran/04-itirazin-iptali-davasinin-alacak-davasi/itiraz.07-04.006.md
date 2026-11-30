@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/76 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106010800)
+
 Davacı vekili, müvekkiline trafik sigortalı aracın davalıya ait araçla karışmış olduğu trafik kazası üzerine hasar gören davalıya ait araç için tazminat ödemesinde bulunduklarını ancak daha sonra Adli Tıp Kurulunca düzenlenmiş olan bilirkişi raporunda sigortalılarının kusursuz olduğunun anlaşıldığını belirtip fazlaya ilişkin hakları saklı kalmak üzere hasar tutarı için davalıya ödenen 17.116,00 TL’nin 09.09.2011 ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, aynı alacakla ilgili müvekkili aleyhine icra takibi yapıldığını ve süresinde itiraz edildiğini bildirip, zamanaşımı definde bulunarak davanın reddini savunmuştur.
@@ -42,6 +44,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2012/17270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811977600)
+
 Mahkemece, Dairemizin bozma ilamına uyulmayarak açılan davanın itirazın iptali davası olarak nitelendirilmesi gerektiği, Yargıtay 19.
 
 …
@@ -53,6 +57,8 @@ Mahkemece, Dairemizin bozma ilamına uyulmayarak açılan davanın itirazın ipt
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/15091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056958000)
 
 Dava, kira bedeli farkları ve muaccel olan kira bedellerinin tahsili istemine ilişkindir.
 
@@ -67,6 +73,8 @@ SONUÇ:Hükmün yukarıda iki nolu bentte yazılı nedenle vekalet ücretine has
 
 ## Yargıtay 3. HD 2012/6136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588684000)
+
 Davacı vekili dilekçesinde; davalı hakkında kaçak elektrik bedelinin tahsili için giriştikleri takibe davalının gerçek dışı iddialarla itiraz ettiğini, davalının kaçak elektrik kullandığı halde bu güne dek ödeme yapmadığını belirterek 5.964.47 TL alacağın yasal faiziyle birlikte davalıdan tahsilini istemiştir.Davalı cevabında, talep edilen dönemdeki borcun kendisinden önceki malike ait olduğunu savunarak davanın reddini dilemiştir.
 
 Mahkemece; davanın itirazın iptali davası açma süresi olan 1 yıllık süre geçtikten sonra açıldığı gerekçe gösterilerek davanın reddine karar verilmiştir.Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
@@ -77,11 +85,15 @@ Ancak her dava, açıldığı tarihte tesbit edilen durum ve koşullar esas alı
 
 ## Yargıtay 3. HD 2010/9439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970042800)
+
 Yargıtay'ın yerleşik içtihat ve uygulamalarına göre, itirazın iptali davasının ıslah yoluyla alacak davasına dönüştürülmesinde yasal bir engel bulunmamaktadır (Y. 19. HD. 17.03.1997 tarih, 1996/6045 E.- 1997/2742 K). Bu sebeple davacının dava dilekçesini ıslahı dikkate alınarak davanın alacak davası olarak görülmesi gerekirken, mahkemece bu tür davalarda ıslahın mümkün olmadığı gerekçe gösterilerek davanın itirazın iptali davası olarak görülüp sonuçlandırılması doğru görülmemiş, bozmayı gerektirmiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2006/9525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847114700)
 
 Davacı, avukat olduğunu, 3.9.1996 tarihli sözleşme ve vekaletname ile davalının vekilliğini üstlendiğini, davalının 140.000 dolarlık alacağını takip etmek için icra takibi yaptığını ve itiraz edilmesi üzerine itirazın kaldırılması için dava açtığını, merciideki davanın devamı sırasında davalının takip dosyası borçluları ile anlaşarak kendisini azlettiğini ve dosya borçlularını ibra ettiğini, merciideki davanın bu nedenle reddedildiğini, avukatlık ücretinin tahsili için davalı aleyhine takip yaptığını, ancak itiraz edildiğini ileri sürerek itirazın iptalini istemiştir.
 

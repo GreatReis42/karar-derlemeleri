@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/10861 E., 2022/4541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882292600)
+
 Uyuşmazlığa konu edilen Yönetmelikte 4/2/2014 tarihli ve 28903 sayılı Resmî Gazetede yayımlanan Sağlık Bakanlığı Sertifikalı Eğitim Yönetmeliği uyarınca terapötik aferez alanında verilen eğitim programının başarı ile tamamlanması sonucunda verilen sertifika, Terapötik Aferez Sertifikası olarak tanımlanmıştır. 9. maddesinin davaya konu edilen 1. fıkrasının b) bendinde: “Terapötik aferez merkez/ünitelerde aşağıda yer alan personeller arasından bir kişi teknik sorumlu olarak görevlendirilir. Aferez ünitelerinde teknik sorumlu olacak nefroloji veya yoğun bakım uzmanı hekimlerinde sertifika şartı aranmaz: 1) Hematoloji uzmanı veya terapötik aferez sertifikası almış hekimler. 2) Kadro unvanı ile ilgili lisans mezunu olan ve aferez alanında lisansüstü eğitimi veya terapötik aferez sertifikası almış lisans mezunu hemşireler. 3) Kadro unvanı ile ilgili lisans mezunu olan ve aferez alanında lisansüstü eğitimi veya terapötik aferez sertifikası almış hemşire yetkisine sahip lisans mezunu ebeler veya lisans mezunu sağlık memurları.” olarak gösterilmiş; ç) fıkrasında ise: “Sertifikalı sağlık personeli:
 Terapötik aferez sertifikası almış olmak şartıyla, lisans mezunu hemşireler, hemşire yetkisine sahip lisans mezunu ebeler veya lisans mezunu sağlık memurlarından en az biri görevlendirilir.” kurallarına yer verilmiştir.
 
@@ -32,10 +34,14 @@ hasta olduğu ve aferez cihazından geçen kanın tüm işlem süresince sürekl
 
 ## Danıştay 12. D. 2020/3527 E., 2022/3167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939038500)
+
 Anılan Yasa maddesi uyarınca Hazine ve Maliye Bakanlığının da uygun görüşü alınarak Sağlık Bakanlığına Bağlı Sağlık Tesislerinde Görevli Personele Ek Ödeme Yapılmasına Dair Yönetmelik hazırlanmış, 04/03/2020 tarih ve 31058 sayılı Resmi Gazetede yayımlanarak 01/04/2020 tarihinde yürürlüğe konulmuş, "Amaç" başlıklı 1. maddesinde; Yönetmeliğin amacının; "Sağlık Bakanlığınca belirlenen hizmet sunum şartları ve kriterleri dikkate alınmak suretiyle personelin unvanı, görevi, çalışma şartları ve süresi, hizmete katkısı, performansı, tetkik, eğitim, öğretim ve araştırma faaliyetleri, yapılan muayene, ameliyat, anestezi ve girişimsel işlemlerden oluşan genel tıbbi işlemler, özellikli tıbbi işlemler ile uluslararası sağlık hizmetlerinde çalışma gibi unsurlar esas alınarak, döner sermayeden yapılacak ek ödemenin oran, usul ve esaslarını belirlemek, sağlık hizmetlerini iyileştirmek, kaliteli ve verimli hizmet sunumunu teşvik etmektir." şeklinde belirtilmiş, "Tanımlar" başlıklı 4. maddesinin 1. fıkrasının (n) bendinde, "Hizmet verimlilik katsayısı:
 Sağlık tesisinde hizmet veren personelin maliyet kontrolü ve verimliliğe teşviki amacıyla, sarf malzeme kullanımı, ilaç tüketimi, laboratuvar ve görüntüleme gibi tetkikler ile hasta memnuniyeti gibi kriterler dikkate alınarak usul ve esasları Bakanlıkça belirlenen 0,9 ile 1,1 arasındaki katsayıyı, (Bakanlıkça konuya ilişkin esaslar yayımlanıncaya kadar …
 
 ## Danıştay 12. D. 2020/1855 E., 2022/3155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948364700)
 
 DAVALININ SAVUNMASI :
 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanun'un 5. maddesi ile verilen yetkiye istinaden Maliye Bakanlığının görüşü alınarak hazırlanan ve 04/03/2020 tarih ve 31058 sayılı Resmi Gazete'de yayımlanarak 01/04/2020 tarihinde yürürlüğe konulan Sağlık Bakanlığına Bağlı Sağlık Tesislerinde Görevli Personele Ek Ödeme Yapılmasına Dair Yönetmeliğin 4. maddesinin birinci fıkrasının (ıı) bendi uyarınca hazırlanan Tıbbi İşlemler Yönergesi'nin, ... tarih ve ... sayılı Bakan oluru ile 01/04/2020 tarihinden geçerli olmak üzere yeniden yürürlüğe girdiği, Yönerge'nin amacının, Sağlık Bakanlığına bağlı sağlık tesislerinde görev yapan personelin ek ödeme tutarlarını belirleyen net performans puanlarının tespiti amacıyla tabipler tarafından yapılan tıbbi işlemlerin tanımlanması ve bu işlemlere ilişkin puanların belirlenmesi olduğu, teknolojik gelişmeler, yeni işlem tanımlamaları, uzman görüşleri, uzmanlık derneklerinden gelen talep ve öneriler ile Bakanlığın sağlık politikaları doğrultusunda Tıbbi İşlemler Yönergesi eki listelerin ihtiyaca ve hizmet gereksinimlerine göre güncellendiği, Bakanlığa bağlı ikinci
@@ -44,6 +50,8 @@ ve üçüncü basamak sağlık tesislerinde ek ödeme yapılabilmesi için, sağ
 Bakanlıkça belirlenen hizmet sunum şartları ve kriterleri dikkate alınmak suretiyle bu ödemenin esas ve usullerinin belirlenmesinde, personelin unvanı, görevi, çalışma şartları ve süresi, hizmete katkısı, performansı, eğitim, öğretim ve araştırma faaliyetleri, yapılan muayene, ameliyat, anestezi ve girişimsel işlemlerden oluşan genel tıbbi işlemler, özellikli tıbbi işlemler ile uluslararası sağlık hizmetlerinde çalışma gibi kriterler esas alınarak belirlendiği, döner sermaye ek ödeme uygulaması anılan kriterler göz önünde bulundurulmak suretiyle gerçekleştirilen bir teşvik uygulaması niteliğinde olup, Kanun maddesinde belirtilen unsurlar çerçevesinde olmak koşuluyla ek ödemenin oranı ile esas ve usullerinin belirlenmesinde , aynı hizmet sınıfında yer almakla birlikte farklı görevler ifa eden, farklı çalışma şartlarına sahip olup daha yüksek mesleki sorumluluk ve risk altında bulunan, hizmete katkısı ve performansı farklı olan personele farklı oranlarda ek ödeme yapılması konusunda idarenin takdir yetkisi bulunduğundan, dava konusu düzenlemelerde hukuka aykırılık bulunmadığı savunulmuştur.
 
 ## Danıştay 12. D. 2020/2175 E., 2022/3152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939040400)
 
 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanun'un 5. (Değişik:11/10/2011-KHK-663/58 md.) maddesinin 1. fıkrasında," (...) döner sermaye gelirlerinden, döner sermayeli sağlık kurum ve kuruluşlarında görev yapan memurlar ve sözleşmeli personel ile açıktan vekil olarak atananlara mesai içi veya mesai dışı ayrımı yapılmaksızın ek ödeme yapılabileceği, sağlık kurum ve kuruluşlarında Bakanlıkça belirlenen hizmet sunum şartları ve kriterleri de dikkate alınmak suretiyle, bu esas ve usullerinin bu maddede belirtilen unsurlarla personelin unvanı, görevi, çalışma şartları ve süresi, hizmete katkısı, performansı, tetkik, eğitim-öğretim ve araştırma faaliyetleri ile muayene, ameliyat, anestezi, girişimsel işlemler ve özellik arz eden riskli bölümlerde çalışma gibi unsurlar esas alınarak Maliye Bakanlığının uygun görüşü üzerine Sağlık Bakanlığınca çıkarılacak yönetmelikle belirlenir", aynı maddenin 2. fıkrasında da; "Bakanlık merkez teşkilatı ile Türkiye Halk Sağlığı Kurumu (laboratuvarlar hariç) ve Türkiye Kamu Hastaneleri Kurumunun merkez teşkilatında görev yapanlar dışındaki personele, ( …
 
@@ -55,6 +63,8 @@ Döner sermayeden yapılan ek ödemeler, 657 sayılı Kanun kapsamında personel
 
 ## Danıştay 10. D. 2019/7065 E., 2022/3128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940649500)
+
 Anılan Kanun'un 9. maddesinin birinci fıkrasının (c) bendinde ise, bütün kamu ve özel sağlık kuruluşlarının tesis, hizmet, personel, kıstaslarının belirlenmesinin, sağlık kurum ve kuruluşlarının sınıflandırılmasının ve sınıflarının değiştirilmesinin, sağlık kuruluşlarının amaca uygun olarak teşkilatlanmalarının, sağlık hizmet zinciri oluşturulmasının, hizmet içi eğitim usul ve esasları ile sağlık kurum ve kuruluşlarının koordineli çalışma ve hizmet standartlarının tespiti ve denetimi ile bu Kanunla ilgili diğer hususların Sağlık ve Sosyal Yardım Bakanlığınca çıkarılacak yönetmelikle düzenleneceği hükme bağlanmıştır.
 
 663 sayılı -dava konusu düzenlemenin tesis edildiği tarihteki adıyla- Sağlık Bakanlığı ve Bağlı Kuruluşların Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin -yine dava konusu düzenlemenin tesis edildiği tarihte yürürlükte olan- 1. maddesinde, bu Kanun Hükmünde Kararnamenin amacının, Sağlık Bakanlığı ve bağlı kuruluşlarının teşkilat, görev, yetki ve sorumluluklarını düzenlemek olduğu; 2. maddesinin birinci fıkrasında, Bakanlığın görevinin, herkesin bedenî, zihnî ve sosyal bakımdan tam bir iyilik hâli içinde hayatını sürdürmesini sağlamak olduğu; ikinci fıkrasında, bu kapsamda Bakanlığın, insan gücünde ve maddî kaynaklarda tasarruf sağlamak ve verimi artırmak, sağlık insan gücünün ülke sathında dengeli dağılımını sağlamak ve bütün paydaşlar arasında işbirliğini gerçekleştirmek suretiyle yurt sathında eşit, kaliteli ve verimli hizmet sunumunun sağlanması, kamu ve özel hukuk tüzel kişileri ile gerçek kişiler tarafından açılacak sağlık kuruluşlarının ülke sathında planlanması ve yaygınlaştırılması ile ilgili olarak sağlık sistemini yöneteceği ve politikaları belirleyeceği; anılan maddenin üçüncü fıkrasında, bu amaçla, strateji ve hedefleri belirleyip, planlama, düzenleme ve
@@ -63,6 +73,8 @@ koordinasyonu yapmak Sağlık Bakanlığının görevleri arasında sayılmış;
 Öte yandan, 19/03/1927 tarih ve 992 sayılı Seriri Taharriyat ve Tahlilat Yapılan ve Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji ve Kimya Laboratuvarları Kanunu’nun 1. maddesinde, umuma mahsus bakteriyoloji ve kimya laboratuvarlarının, yapılacak tahlilat ve araştırmanın cinsine göre ihtisas vesikasına sahip ve Türkiye'de icrayı sanata mezun tabipler tarafından Sağlık Bakanlığının izniyle açılacağı düzenlenmiş; 7. maddesinde de, laboratuvarların fiziki yapısı, asgari alet ve teçhizatı ile tabi olacakları diğer genel işleyişin yönetmelik ile düzenleneceği öngörülmüştür.
 
 ## Danıştay 8. D. 2020/4911 E., 2022/2972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815314600)
 
 Pomem Öğrencisi Olamaz.” tanı kararının Sağlık Komisyonunda görevli doktor tarafından incelendiği, inceleme sonucu; davacıya ait İstanbul Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesinin …
 
@@ -82,6 +94,8 @@ B bendi 2 nolu madde 'Genel beden ve böbrek fonsiyonlarını bozmayan komplikas
 …Bölge İdare Mahkemesi …İdari Dava Dairesinin …tarih ve E:…, K:…sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2022/3044 E., 2022/2942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787749700)
 
 Üniversitesi Rektörlüğü ve …
 
@@ -128,6 +142,8 @@ sayılı kararıyla bağlantının tespiti amacıyla dosyanın Danıştay'a gön
 
 ## Danıştay 10. D. 2019/7093 E., 2022/2796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941934100)
+
 Anılan Kanun'un 63. maddesinde, Kurum tarafından finansmanı sağlanan sağlık hizmetleri ile bu hizmetlerin süresine dair usul ve esaslara yer verilmiş; ikinci fıkrasında da, Kurumun, finansmanı sağlanacak sağlık hizmetlerinin teşhis ve tedavi yöntemleri ile (f) bendinde belirtilen sağlık hizmetlerinin türlerini, miktarlarını ve kullanım sürelerini, ödeme usul ve esaslarını Aile ve Sosyal Politikalar Bakanlığı ile Sağlık Bakanlığının görüşünü alarak belirlemeye yetkili olduğu, ancak Aile ve Sosyal Politikalar Bakanlığının görüşünün alınmasının (f) bendinde belirtilen ortez, protez ve diğer iyileştirici nitelikteki araç ve gereçlerin miktarını, standartlarını, sağlanmasını, uygulanmasını, kullanma sürelerini ve garanti süresi sonrası bakım, onarım ve yenilenmesi hususlarını kapsayacağı; Kurumun, bu amaçla komisyonlar kurabileceği, ulusal ve uluslararası tüzel kişilerle işbirliği yapabileceği, komisyonların çalışma usul ve esaslarının Aile ve Sosyal Politikalar Bakanlığı, Maliye Bakanlığı ile Sağlık Bakanlığının görüşü alınarak Kurumca belirleneceği hükme bağlanmıştır.
 
 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun'un 28. maddesinin 1. fırkasında, "Beşeri ilaçlar, Sağlık Bakanlığından ruhsatlı geleneksel bitkisel tıbbi ürünler; Sağlık Bakanlığının iznine tabi olan homeopatik tıbbi ürünler, enteral beslenme ürünleri dâhil özel tıbbi amaçlı diyet gıdalar ve özel tıbbi amaçlı bebek mamaları münhasıran eczanede satılır." hükmüne yer verilerek münhasıran eczanede satılacak ürünler sayılmış; 2. fıkrasında, "İlgili bakanlıktan izin, ruhsat veya fiyat alınarak üretilen veya ithal edilen gıda takviyeleri, eczacılık ve ziraatta kullanılan ilaç, kimyevi madde ve diğer sağlık ürünleri, veteriner biyolojik ürünler hariç veteriner tıbbi ürünleri, kozmetik ürünler, kapsamı Sağlık Bakanlığınca belirlenen tıbbi malzemeler, anne sütü ve beslenme yetersizliğinde kullanılan çocuk mamaları ile erişkinlerin metabolizma bozukluklarında kullanılan tüm destekleyici ürünler ve Türk Eczacıları Birliği tarafından çıkarılan bilimsel yayınlar eczanelerde satılabilir." denilerek kapsamı Sağlık Bakanlığınca belirlenen tıbbi malzemelerin eczanelerde satılabileceği düzenlenmiştir.
@@ -135,6 +151,8 @@ Anılan Kanun'un 63. maddesinde, Kurum tarafından finansmanı sağlanan sağlı
 12/04/2014 tarih ve 28970 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Eczacılar ve Eczaneler Hakkında Yönetmeliğin 42. maddesinde de, eczaneden satışı yapılacak ürünler sayılmış; maddenin 2. fıkrasının (d) bendinde, kapsamı Kurumca (Türkiye İlaç ve Tıbbi Cihaz Kurumunca) belirlenen tıbbi malzemelerin eczanede satılabileceği; 4. fıkrasında, tıbbi malzemenin kapsamının ihtiyaç durumuna göre belirli aralıklarla Kurumca belirlenerek ilân edileceği düzenlenmiştir.
 
 ## Danıştay 8. D. 2020/4432 E., 2022/2622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789476500)
 
 İlk Derece Mahkemesi kararının özeti: ..... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Ankara Şehir Hastanesi'nce düzenlenen sağlık kurulu raporuna göre, Polis Meslek Eğitim Merkezi öğrencisi olmasını engelleyen herhangi bir durumu bulunmadığı anlaşılan davacının, Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinin Ek:3-9-A maddesi uyarınca ilişiğinin kesilmesine ilişkin dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -149,6 +167,8 @@ Anılan Kanun'un 63. maddesinde, Kurum tarafından finansmanı sağlanan sağlı
 
 ## Danıştay 10. D. 2019/8160 E., 2022/2302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856481600)
+
 06/03/2010 tarihli ve 27513 sayılı Resmî Gazete'de yayımlanan (mülga) Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkındaki Yönetmeliğin 14. maddesinde, veteriner ve biyologların, ÜYTE laboratuvar sorumlusu olabilmesi için lisansüstü eğitim görerek yüksek lisans ya da doktora tezini, üreme tıbbı, infertilite ve yardımla üreme teknikleri alanında yapmış olmaları, 3 ay süre ile Bakanlıkça belirlenen merkezlerde eğitim alıp Bakanlıkça sertifikalandırılmaları koşulu aranmış iken; 30/09/2014 tarih ve 29135 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkında Yönetmeliğin 17. maddesinin 4. fıkrasında, ÜYTE laboratuvarı sorumlusu olarak görevlendirilebilmek için, üremeye yardımcı tedavi konusunda Bakanlıkça onaylı sertifika sahibi olmak koşulu getirilmiştir. Aynı Yönetmeliğin 22. maddesinde ise, "Bu Yönetmelikte belirtilen üremeye yardımcı tedavi yöntemleri konusunda yapılacak sertifikalı eğitimler, Bakanlığın sertifikalı eğitim mevzuatı kapsamında Bakanlıkça eğitim vermek üzere yetkilendirilmiş merkezler tarafından verilir." yönünde düzenlemeye yer verilmiştir.
 
 Sağlık alanında, Sağlık Bakanlığınca tescil edilecek sertifikalara ilişkin usul ve esasları düzenlemek amacıyla 04/02/2014 tarih ve 28903 sayılı Resmî Gazete'de yayımlanan Sağlık Bakanlığı Sertifikalı Eğitim Yönetmeliği çıkarılmıştır. Bu Yönetmeliğin 5. maddesiyle sertifikalı eğitim alanları ile standartlarının belirlenmesine ilişkin hükümler getirilmiştir. Buna göre her bir eğitim alanı için kurulan bilimsel komisyona, sertifikalı eğitimin süresi, müfredatı, merkezin niteliği, program sorumlusu, eğitici ve programa katılacak katılımcıların nitelikleri, eğitim materyalleri, eğitim sonunda uygulanacak sınavların usul ve esasları, sertifikanın geçerlilik süresi ve yenilenmesi ile eğitim programının denetim usul ve esaslarına ilişkin standartları belirleme yetkisi verilmiştir. Maddenin devamında ise belirlenen standartların Bakanlığın internet sayfasında yayımlanacağı belirtilmiştir.
@@ -158,6 +178,8 @@ Sağlık alanında, Sağlık Bakanlığınca tescil edilecek sertifikalara iliş
 Açıklanan nedenlerle, dava konusu düzenlemede önceki düzenlemeler sebebiyle oluşan kazanılmış haklar ve haklı beklentilere ilişkin herhangi bir geçiş hükmüne yer verilmemesi şeklinde ortaya çıkan eksik düzenlemenin belirtilen gerekçe ile iptaline karar verilmesi gerektiği oyuyla Daire kararının iptale ilişkin kısmına gerekçe yönünden katılmıyorum.
 
 ## Danıştay 12. D. 2018/6102 E., 2022/2125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924736900)
 
 DAVALI...NIN SAVUNMASI : Vazife malullüğüne ilişkin kurumlarınca yapılacak bir işlem bulunmadığı, bu hususun Sosyal Güvenlik Kurumu Başkanlığının yetki ve sorumluluğunda olduğu, bu nedenle kurumlarının hasım mevkinden çıkarılması gerektiği, ilgililerin malul olup olmadığı hususunda nihai karar verme yetkisinin anılan Kuruma ait olduğu, 5510 sayılı Kanun’un 47. maddesi gereğince vazife malulü sayılmama işleminde herhangi bir yetkilerinin bulunmadığı, sehven “vazife malulü sayılma” şeklinde tesis edilen işlemin, emredici yasal düzenlemeler ve Sosyal Güvenlik Kurumu Başkanlığınca yapılan bildirimler üzerine “geri alınması işlemi”nin mevzuata uygun olduğu savunulmuştur.
 
@@ -172,6 +194,8 @@ Hükmünde Kararname gereği kendisine aylık bağlanmasını talep etmesi üzer
 Davacının vazife malulü sayılması talebinin reddine ilişkin işlemlerin iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 2. D. 2017/2735 E., 2022/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797086000)
 
 DAVALI İDARENİN SAVUNMASI :
 

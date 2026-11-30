@@ -128,6 +128,8 @@ Kabule göre de, davacı tacir olmasına rağmen avans faizi yerine yasal faize 
 
 ## İstanbul BAM 44. HD 2026/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199473600)
+
 İleri Sürülen İstinaf Sebepleri:Davalı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; Davacı tarafından İstanbul 19.
 İcra Dairesinin ... sayılı dosyası ile başlatılan takibe karşı açılan menfi tespit davasının, münhasıran davalının ticari defterlerine dayanılmasına rağmen defterlerin kesin süre içinde sunulmadığı gerekçesiyle yerel mahkemece kabul edildiğini belirterek; tarafların tacir ve uyuşmazlığın kambiyo senedine dayalı olması nedeniyle arabuluculuk dava şartının yerine getirilmediğini, çekin bir ödeme vasıtası ve sebepten mücerret olması hasebiyle ispat yükünün borçlu olmadığını iddia eden davacı üzerinde bulunduğunu, ticari defterlerin ibrazı için müvekkiline usulüne uygun bir tebligat yapılmadığı gibi HMK 94. maddesi uyarınca sonuçları hatırlatılmış kesin bir süre de verilmediğini, müvekkili şirketin merkezinin deprem bölgesi olan Osmaniye’de bulunması ve yaşanan mücbir sebep niteliğindeki felaket nedeniyle defterlerin ibrazının fiilen imkansızlaştığını, ayrıca mahkemece hükmedilen yargılama giderlerinin dosyada yapılan harcamalarla örtüşmeyerek fahiş şekilde hesaplandığını ileri sürerek istinaf başvurusunun kabulü ile yerel mahkeme kararının kaldırılmasını, davanın reddini ve davacının tazminata mahkum edilmesini talep etmiştir.Davacı vekili istinafa cevap dilekçesinde özetle; davalı
 tarafından ara buluculuk yönündeki istinaf talepleri yerinde olmadığını, açılan davanın menfi tespit davasında ara buluculuğun şart olmadığını, davalı taraflara delil bildirimi ve menfi tespit davası açıldığını ileri sürerek tüm dosya kapsamında davalının istinaf taleplerinin reddi ile müvekkilin davalıya borçlu olup olmadığını yönünündeki davanın kabulüne karar verilesinin talep etmiştir.
@@ -145,9 +147,13 @@ Arabuluculuk faaliyeti sonunda taraflara ulaşılamaması, taraflar katılmadı�
 
 ## İstanbul BAM 14. HD 2026/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195737500)
+
 Arabuluculuk Kanununun 18/A-(13).maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Yönetmeliği’nin 26/2. Maddeleri ile AÜT uyarınca Adalet Bakanlığı bütçesinden ödenen 1.320,00 TL arabuluculuk ücretinin davalıdan tahsili ile Hazineye gelir kaydına,…
 
 ## İstanbul BAM 9. HD 2026/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191828100)
 
 Arabuluculuk aşamasında yapılan ve Hazine tarafından karşılanan 1.320,00 TL arabuluculuk ücretinin Hazine tarafından ilgili arabulucuya ödenmesi halinde, bu ücretin davacıdan tahsili ile hazineye gelir kaydına, buna ilişkin harç tahsil müzekkeresi yazılmasına,…
 
@@ -171,6 +177,8 @@ Arabuluculuk görüşmelerinden dolayı Hazine tarafından (suçüstü ödeneği
 
 ## Sakarya BAM 3. HD 2025/2303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186753500)
+
 D)Hazine tarafından karşılanan 1.320,00 TL arabuluculuk ücretinin davacılardan tahsili ile hazineye irat kaydına,…
 
 ## Konya BAM 3. HD 2025/2253 K.
@@ -183,9 +191,13 @@ Arabuluculuk görüşmelerinden dolayı Hazine tarafından (suçüstü ödeneği
 
 ## İstanbul BAM 16. HD 2025/1740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187181900)
+
 MAHKEME KARARI:İstanbul 21.Asliye Ticaret Mahkemesi'nin 30/01/2024 tarihli 2023/374E. - 2024/59 K. sayılı kararıyla; "...Tarafların iddia ve savunmaları, sundukları deliller, mahkememizce celp edilen belge asılları ve dava konusu edilen çek üzerinde imza incelemesi yapılmak üzere alınan bilirkişi raporu ile tüm dosya kapsamı değerlendirildiğinde; İstanbul 11.İcra Müdürlüğü ... Esas sayılı dosyasında yürütülmekte olan takibe dayanak ... Seyrantepe Diyarbakır Şubesine ait ... çek numaralı, 30.03.2021 keşide tarihli 34.700,00-TL bedelli çek üzerindeki imzanın davacıya ait olmadığı, bu nedenle çek sebebiyle başlatılan dava konusu takip sebebiyle davalıya borçlu olmadığı anlaşılmakla davanın kabulüne karar verilmiş, davacının davalı yanın takibe geçmekte kötü niyetli olduğunu ispatlayamadığı değerlendirilerek kötü niyet tazminatı taleplerinin reddine karar verilmiş; dava tarihi itibariyle menfi tespit davaları bakımından arabuluculuğa başvurunun dava şartı olmadığı, davacının ihtiyari olarak arabulucuya başvurduğu görülerek arabuluculuk ücretinin davacı yanca karşılanmasına karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2025/1697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180954600)
 
 Somut olayın zorunlu arabuluculuk dava şartına tabi olduğu göz önüne alındığında dava feragatle sonuçlansa bile davalı yanın yargılama talebi olmadığı yönündeki beyanının suç üstü ödeneğinden karşılanan arabuluculuk ücretini kapsamayacağı, bunun aksini düşündürecek bir bilgi ya da belge de ibraz edilmediğinden Mahkemece arabuluculuk ücretinin davacıdan tahsiline karar verilmesinin somut dosya kapsamı nazara alındığında yerinde olduğundan bu yönden istinaf isteminin yerinde olmadığı kabil edilmiştir.
 
@@ -200,6 +212,8 @@ Sigorta şirketine karşı açılan tazminat davası yönünden, özel kanun nit
 6100 s. HMK'nin 323. maddesine ve 6325 s. Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu hükümlerine göre de, ihtiyari arabuluculuk giderleri yargılama giderleri içerisinde gösterilmediğinden, bu davadaki yargılama giderlerine dahil edilemeyeceği, bu giderlerin sadece davacı sorumluluğunda olduğu sonucuna varılması doğrudur.
 
 ## Sakarya BAM 7. HD 2025/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129168800)
 
 Dosyanın incelenmesinde; davacı tarafça Gebze İcra Müdürlüğünün 2021/22570 Esas sayılı icra dosyasında takibe dayanak senette yer alan imza ve yazıların müvekkiline ait olmadığını, takibe dayanak bononun sahte olarak düzenlendiğini, bu nedenle Gebze İcra Müdürlüğü'nün 2021/22570 Esas sayılı dosyasında müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiş, davalı davanın reddini talep etmiş, Mahkemece; davanın kabulüne, davaya konu bono nedeniyle davacının davalıya borçlu olmadığının tespitine, davalının senedi icraya koymakta kötü niyetli olduğu da davacı tarafça kanıtlanamadığından davacının kötüniyet tazminatı talebinin reddine, arabuluculuk ihtiyari olduğundan davacı tarafından ödenmesi gerektiğine karar verilmiş, işbu karara karşı taraf vekillerince istinaf yoluna başvurulmuştur.
 
@@ -225,9 +239,13 @@ Arabuluculuk faaliyeti sonunda taraflara ulaşılamaması, taraflar katılmadı�
 
 ## İzmir BAM 11. HD 2024/2124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108072200)
+
 Dava şartı arabuluculuk ücreti olan ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A-13 maddesi uyarınca tarafların anlaşamamaları nedeniyle Adalet Bakanlığı bütçesinden karşılanan 1.320,00-TL'nin davalıdan alınarak hazineye irad kaydına,…
 
 ## İstanbul BAM 14. HD 2024/1220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065342400)
 
 Davalı bu yöne ilişkin istinafta bulunmamış olup, hükmedilen harçların da paylaştırılmasını istemiştir. Oysa hükmedilen harçlar kabul edilen davaya ilişkin olup HMK'nın 326. maddesine göre haksız çıkan tarafın yargılama gideri olan harçtan sorumlu tutulması yerindedir. Davacının, dava tarihinde zorunlu olmadığı hâlde arabuluculuğa başvurmuş olması nedeniyle mahkemenin buna ilişkin kararı yerinde olduğundan, davalı vekilinin yerinde görülmeyen istinaf nedenlerinin HMK'nın 353/1.b.1.maddesi uyarınca esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
@@ -246,10 +264,14 @@ Arabuluculuk faaliyeti sonunda taraflara ulaşılamaması, taraflar katılmadı�
 
 ## Ankara BAM 26. HD 2023/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947879300)
+
 Somut olay yukarıda açıklanan kanun hükümleri ve ilkeler doğrultusunda değerlendirildiğinde, 27.07.2018 tarihinde davalı ... tarafından kullanılan, davalı ... adına kayıtlı ve davalı ... şirketine 28.12.2017 tanzim tarihli ihtiyati mali mesuliyet sigortası ile sigortalı olan ... plakalı aracın müteveffa sürücü ...'in idaresindeki ... plakalı araç ile çarpışması sonucunda meydana gelen trafik kazasında sürücü ...'in vefat ettiği, ... plakalı araçta yolcu olarak bulunan davacı ...'in yaralandığı, kazada vefat eden ...'in davacı ... ...'in kardeşi olduğu, davacı ...'in ise yaralanan ...'in eşi olduğu, davanın ...'in vefatı ve ...'in yaralanması nedeniyle manevi tazminat talepleriyle açıldığı, Hacettepe Üniversitesi Tıp Fakültesi Hastanesi Adli Tıp Anabilim Dalı Başkanlığınca davacı ... hakkında düzenlenen 29.05.2019 tarihli raporda Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik uyarınca maluliyet oranının %53 olduğu, 4 ay süreyle bakıcıya ihtiyacı olduğu ve iyileşme sürecinin 12 aya kadar uzayabileceğinin belirlendiği, dosyaya ibraz edilen Ankara Adli Tıp Grup Başkanlığının 12.08.2020 tarihli raporu uyarınca kazanın meydana
 gelmesinde davalı sürücü ...'ün şeride tecavüz nedeniyle %100 oranında kusurlu olduğunun belirlendiği, hükme esas alınan bilirkişi raporundaki kusur durumunun kaza tespit tutanağı, toplanan deliller ile Bodrum Ağır Ceza Mahkemesinin 2018/295 Esas ve 2019/99 Karar sayılı dosyasında ve Ankara 14. Asliye Ticaret Mahkemesinin 2018/741 Esas sayılı dosyasında alınan bilirkişi raporları ile uyumlu olup hükme esas alınmasında isabetsizlik bulunmadığı, davacılar tarafından davalı ... şirketine davadan önce başvuruda bulunulduğu, öte yandan toplanan deliller, dosya kapsamı, manevi tazminatın niteliği nazara alınarak ...'in vefatı nedeniyle kardeşi olan davacı ... için takdir edilen 25.000,00 TL manevi tazminatın uygun olduğu, 6325 sayılı Kanun'un 18/A maddesinin 13. ve devamı fıkraları uyarınca yargılama giderinden sayılan arabuluculuk ücretinden haklılık durumuna göre tarafların sorumlu tutulmasının doğru olduğu, davacılar vekili ve davalı ... şirketi vekilinin bu yönlere ilişkin istinaf gerekçelerinin yerinde olmadığı anlaşılmaktadır.
 
 ## Sakarya BAM 7. HD 2023/203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872080600)
 
 "B(1) Bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır."
 
@@ -262,6 +284,8 @@ Yukarıda ayrıntılı olarak izah edildiği üzere; dava öncesinde taraflarca 
 … c-6325 sayılı HUAK'ın 18-(A)-11) maddesi uyarınca, suçüstü ödeneğinden karşılanan 1.320,00 TL arabuluculuk giderinin davacıdan alınarak hazineye gelir kaydına,…
 
 ## Kayseri BAM 3. HD 2022/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831132000)
 
 Hastanesi'nde ve ... Hastanesi'nde tedavi altına alındığını, kazaya sebebiyet veren ... plakalı aracın davalı ... Sigorta A.Ş.'ne ... numaralı zorunlu mali sorumluluk (trafik) sigorta poliçesi ile kaza tarihinde sigortalı bulunduğunu, dava açmadan önce davalı sigorta şirketine başvuruda bulunduklarını ancak 15 gün içinde cevap verilmediğini, arabuluculuk görüşmelerinden de sonuç alamadıklarından bahisle davanın kabulü ile fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00-TL daimi maluliyet (sakatlık) tazminatının davalı şirkete başvuru tarihi olan 03/09/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 Davalı vekili dosyaya sunduğu cevap dilekçesinde; davacı tarafından müvekkili şirkete usulüne uygun bir başvuru yapılmadığını, bu sebeple davanın dava şartı eksikliğinden reddedilmesi gerektiğini, ayrıca yetki itirazlarının bulunduğunu, yetkili mahkemelerin İstanbul Anadolu Mahkemeleri olduğunu, kabul anlamına gelmemekle birlikte müvekkili şirketin, belirlenecek olan gerçek zarardan sigortalısının dava konusu olan trafik kazasındaki kusuru oranına isabet eden oranda ve poliçe limiti ile sınırlı olarak sorumlu olacağını, müvekkili şirketin poliçe dahilinde davacının geçici iş göremezlik ve bakıcı giderlerinden sorumlu olmayacağını, davacının, dava konusu kazada kask takıp takmadığının belirsiz olduğunu, kabul anlamına gelmemekle birlikte şayet bir hesaplama yapılacaksa bu hususun göz önünde bulundurulmasını ve müterafik kusur indirimi yapılması gerektiğini, davacının gelir durumunun kesin delillerle ispatlanması gerektiğini, müvekkili şirkete usulüne uygun başvuru yapılmadan açılan huzurdaki davanın reddine, yetkisiz mahkemede açılan iş bu davanın usulden reddine, esasa girilmesi durumunda da davanın esastan reddine karar verilmesini talep etmiştir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103910100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Hatay ili, Kırıkhan ilçesi, Halepli-Bayraktar-Zafer Toka Hudut Hattına acil fiziki güvenlik sistemi yapım inşaatı işi için davalı ile 05.10.2016 tarihli sözleşme imzaladığını, müvekkilinin yaptığı işler için düzenlediği faturalara karşılık davalıdan bir kısım ödemeler aldığını, ancak davalının faturalardan kaynaklanan bakiye tutarı ödemediğini, bunun üzerine davalı aleyhine Ankara 28. İcra Müdürlüğünün 2017/17632 Esas sayılı dosyasında 600.000,00 TL tutarındaki alacağın tahsili için icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ Takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan 
 İcra mahkemesi şikâyet başvurusu üzerine şikâyetin reddine, şikâyetin kabulü ile şikâyete konu işlemin iptaline ya da şikâyete konu işlemin düzeltilmesine karar verebilir.
 
 ## Yargıtay HGK 2018/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406701200)
 
 Davalı vekili; takibe konu edilen toplam 12.876,00 TL bedelli 2 adet fatura borcu için müvekkilinin çek ve havale yoluyla toplam 15.490,00 TL ödeme yaptığını savunarak davanın reddini istemiştir.
 
@@ -166,6 +170,8 @@ Davalı vekili ile katılma yoluyla davacı vekilinin yerinde görülmeyen tüm 
 
 ## Yargıtay 11. HD 2024/8920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105742300)
+
 Davacı karşı davalı vekili asıl ve birleşen davalarda dava dilekçesinde; davacının gemi dizaynı ve mühendisliği tasarımı alanında dünya çapında bir şirket olduğunu, müvekkilinin tasarımını yapmış olduğu “... 109” inşa nolu geminin dizayn ve endaze proje tasarımının davalı tarafından kopyalanmak suretiyle bir bedel ödenmeksizin 19 gemide daha kullanıldığını, bunun 554 sayılı Markaların Korunması Hakkında Kanun Hükmünde Karraname (554 sayılı KHK), 4721 sayılı Türk Medeni Kanunu'nun (4721 sayılı Kanun) 24 ve 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 56 ncı maddelerine aykırılık oluşturduğunu ileri sürerek kopyalama nedeniyle asıl davada İstanbul 9. İcra Müdürlüğü'nün 2011/9654 numaralı dosyası için ve birleşen 2013/120 Esas sayılı davasıyla ilgili olarak İstanbul 9.
 
 …
@@ -183,6 +189,8 @@ V.SONUÇ: Asıl ve birleşen davalarda davacı karşı davada davalı vekilinin 
 
 ## Yargıtay 2. HD 2024/7798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115371300)
+
 Davalı erkek vekili cevap dilekçesinde; müvekkilinin çocukların eğitim masrafları için kredi çekmek zorunda kaldığını, pandemi döneminde finansal sorunlar yaşadığını, iş yeri nedeniyle yüklü miktarlarda borcu olduğunu, süresinde haklı sebeplerle itirazını sunduğunu, müvekkile sınırsız ve oldukça yüksek meblağlarda sorumluluk yüklendiğini, söz konusu protokol hükmünde müvekkil yönünden Anayasaya aykırı olarak sınırsız bir sorumluluk bulunduğundan davanın reddine ile, boşanma protokolünün 7 nci maddesinin kesin hükümsüz olduğunun tespitine, aksi halde boşanma protokolünün 7 nci maddesinin uyarlanmasına, davacı aleyhine %20'den az olmamak üzere kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -196,6 +204,8 @@ Davalı erkek vekili cevap dilekçesinde; müvekkilinin çocukların eğitim mas
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947019800)
 
 Davalılar vekili cevap dilekçesinde özetle; davacı yanın davasına dayanak aldığı ve tarihini bildirmediği Gayrimenkul Satış Vaadi ve arsa payı karşılığı inşaat sözleşmesi yapılması konusunda anlaşmadan bahsetmekte ve fakat dosyaya yazılı bir anlaşma metni de sunmadığını, davacının anlaşma gereğince müvekkilinin 1.850,00,00 TL kredi borcunun 2/3'üne tekabül eden kısmın kendileri tarafından ödeneceğini bildirmekte en son 12.01.2012 tarihinde 16.312,00 TL ödeme yaparak sadece 147.501,00 TL ödemiş olduğunu kendilerinin ifade ettiğini, ancak 12.01.2012 tarihinden sonra neden anlaşmaya uygun ödeme yapmaktan vazgeçtiklerini açıklamadıklarını, davacı tarafın ...'a ödediğini iddia ettiği 50.000,00 USD'nin muhatabının müvekkili olmadığını, bu kişi hakkında icra takibi yapıp kesinleştiği bildirildiğine göre bu davada bu durumun yargılanmasının yapılarak müvekkilinin itirazının kaldırılmasının talep edilmesinin hukuksal dayanağı bulunmadığını belirterek, davanın usulden, zamanaşımı yönünden ve esastan reddine karar verilmesini talep etmiştir.
 
@@ -214,6 +224,8 @@ HSBC bankasınca mahkemeye gönderilen 03.04.2017 tarihli yazı cevabına ekli d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2020/2090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588311900)
 
 Davacı; davalı ile ortak murisleri olan anne ve babaları tarafından ayrı ayrı ...Noterliğine ait 31.07.1991 tarihli 12575 ve 12576 yevmiye no'lu vasiyetnameler düzenlendiğini, düzenlenen bu vasiyetnamelere göre murisler tarafından davalıya bir kısım taşınmazlar bırakıldığını ancak taşınmazlar karşılığında murislerin ölüm tarihini takip eden ilk hasat döneminde davalı tarafça kendisine toplam 5.000 kg. 50 randımanlı kuru değirmenlik fındık vermesinin şart koşulduğunu, şartın yerine getirilmesini talep etmesine rağmen davalının şartı yerine getirmemesi üzerine davalı aleyhine ...
 

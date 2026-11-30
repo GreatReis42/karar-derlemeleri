@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2019/1211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529895000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, İ.İ.K.nun 257. ve sonraki ilgili maddelerinde öngörülen koşulların gerçekleştiği gerekçesiyle; 393.160,81- TL alacak miktarı ile sınırlı olmak üzere borçluların; taşınır mallarının, taşınmaz mallarının, üçüncü şahıslardaki hak ve alacaklarının, ihtiyaten haczine, istemde bulunandan nakit ya da kesin ve süresiz banka teminat mektubu şeklinde olmak üzere %15 güvence alınmasına karar verilmiştir.
 
 …
@@ -52,6 +54,8 @@ Somut uyuşmazlıkta, davanın tarafların ticari işletmesiyle ilgili taşınma
 
 ## İstanbul BAM 7. HD 2018/1399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433191200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 24.07.2017 tarihinde Kocaeli ili, İzmit ilçesi, ...
 
 …
@@ -59,6 +63,8 @@ Davacı vekili dava dilekçesinde özetle; müvekkilinin 24.07.2017 tarihinde Ko
 Dairemizin görev alanı HSK'nın 13.02.2018 gün 208 sayılı kararı ile 01.03.2018 tarihinden itibaren uygulanacak kararında belirtilen işlerle sınırlıdır. Buna göre dairemizin görevi karz ipotekleri ile mülkiyet uyuşmazlığı bulunmayan şerh ve ipoteklerin terkinine ilişkin olup temel borç ilişkisinin devam edip etmediğini inceleme görevi bulunmamakta bu husus menfi tespit davası biçiminde irdelenmektedir. Somut dosyada uyuşmazlık ise kredi borcunun ödenip ödenmediği hususundadır, bu hususun tepiti ile ipoteğin terkini yada devamı gerekip gerekmediği karara bağlanacaktır.
 
 ## İstanbul BAM 12. HD 2018/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404598600)
 
 GEREKÇE: Uyuşmazlık, dava dışı Bordo .... şirketine davalı bankadan kullandırılan ticari kredi nedeniyle davacı ...'un taşınmazı üzerinde kredi borcuna teminat olmak üzere davalı banka lehine ipotek tesis ettirmesi nedeniyle davacılar tarafından ipoteğin geçersizliğine dayalı olarak açılan menfi tespit istemine ilişkindir.
 
@@ -68,6 +74,8 @@ Davacılar vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca 
 
 ## İstanbul BAM 13. HD 2018/144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391924400)
+
 "Muteriz borçlu tarafın itirazlarının İİK:265.maddesinde sayılan itirazlardan olmadığı, ihtiyati haciz kararı verilebilmesi için alacağın yaklaşık olarak ispatının yeterli olduğu, İİK. 257. Mad. Gereğince vadesi gelmiş, rehinle temin edilmemiş ve bir miktar para borcunun ihtiyati haciz kararı verilebilmesi şartlarından olduğu, muteriz borçlunun itirazlarının açılacak bir menfi tespit davasının konusunu teşkil ettiği veçhile itirazın reddine..."gerekçesi ile, …
 
 …
@@ -75,5 +83,7 @@ Davacılar vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca 
 İhtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2018/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424525800)
 
 Büyükçekmece 2. Asliye Hukuk Mahkemesince,"...davacı kooperatifin yargılama dışı yüklenici ... İnşaat .. A.Ş. ile arasında düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesinin geriye dönük olarak feshedildiği ve sözleşme kapsamında yükleniciye verilen bağımsız bölümlerin tapu kayıtlarının iptal edilerek davacı adına tescil edildiği, ancak yüklenici şirket ile davalı banka arasında kredi sözleşmesinden dolayı yükleniciye devir edilen bağımsız bölümler üzerine ipotek konulduğu nedeniyle menfi tespit davası açılmış olup söz konusu davada banka taraf olduğundan bankacılık işleminin davacı iddiaları kapsamında değerlendirilmesi gerektiğinden tarafların sıfatına göre dava ticari dava niteliğinde bulunduğundan davaya bakmada mahkememiz görevsizdir.

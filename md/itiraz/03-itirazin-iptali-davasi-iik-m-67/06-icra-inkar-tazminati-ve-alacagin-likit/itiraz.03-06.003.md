@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871568400)
+
 Davacı vekili; müvekkili ile davalı arasında arasındaki ticari ilişkide davalıya satılan malların bedelinin ödenmemesi üzerine 11.01.2017 tarihinde asıl alacağı 1.168.539,39.-TL olan ilamsız takip başlatıldığını, davalının takibe itiraz ettiğini ancak dava açılmadan önce 1.168.539,39.-TL tutarındaki asıl alacağın tamamını davacıya ödediğini, itiraz üzerine duran takipteki bakiye tutar için takibe devam edilebilmesi için mahkemece karar verilmesi gerektiğini ileri sürerek davalının itirazının iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili ile davacı arasındaki cari hesap ilişkisine istinaden davacının icra takibindeki alacak tutarına karşılık gelen 1.168.539.-TL'nin müvekkilince tanzim edilen 31.01.2017 ve 28.02.2017 vade tarihli iki adet çekin vadesinden önce 12.01.2017 tarihinde tahsil edilmek suretiyle ödendiğini, icra dosyasındaki ödeme emrinin davalı şirkete tebliği tarihinin ve itirazlarının 13.01.2017 olduğunu, asıl alacak ödeme emrinin tebliğinden önce tahsil edildiğinden yani icra kanalıyla yapılmış bir tahsilat olmadığından fer’i nitelikteki taleplerin haksız olduğunu, tahsil harcı ve icra vekalet harcı talep edilemeyeceğini savunarak davanın reddini istemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz istemlerinin r
 
 ## Yargıtay 3. HD 2022/7138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821436900)
+
 Davacı; davalıdan 15/08/2012 tarihinde 29.000 TL bedelle araç satın aldığını, araç için davalıya 5.000 TL ve 24.000 TL bedelli iki adet senet verdiğini, davalının senet bedelleri ödendiğinde aracı adına tescil ettirmeyi taahhüt ettiğini, senet bedellerini vadesinde ödediğini, ancak davalının aracı adına tescil ettirmediğini, bu sırada aracın pert olduğunu öğrendiğini, ayrıca araca 3.000 TL masraf yaptığını ve davalı aleyhine başlatılan bir icra takibi sonucu aracın kendisinden alındığını ileri sürerek, ödediği araç bedelinin iadesi için başlattığı takibe vaki itirazın iptalini ve lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -56,6 +60,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz i
 
 ## Yargıtay 11. HD 2022/6453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838404300)
+
 Davacı vekili, müvekkili şirkete olan borcundan dolayı davalı aleyhine icra takibi başlattıklarını, davalı tarafından takibe itiraz edilerek takibin durduğunu, davalının itirazının haksız ve hukuki mesnetten yoksun olduğunu, takibe yapılan itirazın kötü niyetli olduğunu ileri sürerek davalının %20 icra inkar tazminatına mahkum edilmesine, alacaklarının faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -69,6 +75,8 @@ Dava, taraflar arasındaki cari hesap ilişkisinden kaynaklanan alacağın tahsi
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz talebinin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/4569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793350800)
 
 Davalı vekili, senetler karşılığı olan borçların ödendiğini, 2007 - 2008 yılından bu yana senetlerin bekletilemeyeceğini, senetlerin vasfını yitirdiğini, 1990'lı yıllardan bu yana devam eden dostane ilişkiler nedeniyle yapmış olduğu ödemeler karşılığında senetleri ve ödemeye ilişkin makbuzları almadığını, ikinci kez bedellerin talep edildiğini savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -85,6 +93,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 4. HD 2021/6862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700106000)
 
 Davacı vekili; Türk ... Hizmet Sendikası tarafından Aydın 1. İdare Mahkemesinin 2013/469 esas sayılı dosyası ile sosyal denge tazminatının ödenmesi için dava açıldığı, açılan davanın personel lehine sonuçlandığı, böylelikle Aydın İl Özel İdaresince... üyelerinin sosyal denge tazminatından yararlandırılmasına karar verildiği, Türk ...
 
@@ -106,6 +116,8 @@ SONUÇ: Temyiz edilen kararın yukarıda (1) nolu bentte açıklanan nedenlerle 
 
 ## Yargıtay 11. HD 2020/4011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607512500)
+
 Davalı-karşı davacı vekili, davalının davacıya herhangi bir borcu olmadığını, davalının davacıya ait ürünlerin Doğu Karadenizde dağıtımını yaptığını, taraflar arasındaki anlaşmaya göre davacının belirlediği fiyat listesinden davalıya %15-10 indirim ile ürün faturalandırılacağını, davalının da aynı fiyat listesinden %5+10 indirim ile davacı temsilcilerinin aldığı siparişleri perakende noktalara faturalama yaparak teslimatını sağlayacağını, asıl davanın davacısının, davalı - karşı davacının payını korumayacak şekilde fiyatları düşürmesi nedeniyle fark faturalarının düzenlendiğini, davalının bölge sorumlusu ve sigortalı çalışanı ...tarafından bu faturaların imzalanarak kabul edildiğini, 30.10.2014 tarihli hesapta mutabakat sağlandığını, davacının çalışanı ve bölge sorumlusu ile önceden yapılan mutabakata binaen davalı tarafından kesilen fark faturalarının davacı tarafından kabul edilerek fark bedelinin sonraki ödemelerden mahsup edildiğini, bu şekilde farktan kaynaklı son kesilen faturalar taraflar arası ticari ilişki bittiğinden kötü niyetli olarak kabul edilmeyerek ödenmediğini ve iade edildiğini belirterek asıl davanın reddini, asıl davanın davacısının kötüniyet tazminatına mahkum
 edilmesini ve karşı davanın kabulüyle 40.817,70 TL’nin tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -119,6 +131,8 @@ iddialarını yazılı delil ile ispat edemediği gerekçesiyle mahkemenin karş
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586363700)
 
 Davacı, davalı ile aynı hastanede çalıştığını, davalının yüklü miktarda borç aldığını ve karşılığında da davalı ile birlikte dava dışı ... ...'ın imzaladığı takip konusu boş senedi verdiğini, dava konusu edilen senedin hiçbir kısmını doldurmadığını, davalının borca itirazında imzasını inkar etmediğini, ... 1.İcra Dairesinin 2014/9477 esas sayılı dosyasında başlatılan takibin şikayet üzerine senedin kambiyo vasfı taşımadığı gerekçesi ile iptal edildiğini, bunun üzerine ... 3.İcra Dairesinde ilamsız takip yolu ile takip başlatıldığını ileri sürerek söz konusu itirazın iptaline, %40'tan az olmamak üzere icra inkar tazminatına ve yargılama giderlerinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -134,6 +148,8 @@ Hal böyle olunca, dava konusu icra takip dosyası ile ilgili olarak davacının
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle Dairemizin 20/02/2018 tarih ve 2016/18213-2018/2160 sayılı “onama” ilamının kaldırılmasına …
 
 ## Yargıtay 3. HD 2020/109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568187300)
 
 Davacı, davalının kira sözleşmesi süresi sona ermeden kiralananı tahliye ettiğini, sözleşmede kararlaştırılan cezai şartın tahsili için takip başlatıldığını, davalının haksız itirazı üzerine takibin durduğunu belirterek itirazın iptaline, % 20'den az olamamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -153,6 +169,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının sair karar d�
 
 ## Yargıtay 13. HD 2020/54 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573182200)
+
 Davacı, davalının bir icra dosyasında vekilliğini yaptığını, fakat davalının akdi vekalet ücretini ödemediği gibi icra dosyası yasal vekalet ücretini de icra dosyasını kendisinden önce takip eden avukata ödediğini, akdi ve yasal vekalet ücretinden oluşan toplam 12.794,00 TL alacağı olduğunu, bununla ilgili olarak başlattığı icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek; davalının takibe vaki itirazının iptaline alacağın %20'sinden az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -171,6 +189,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının
 
 ## Yargıtay 13. HD 2019/11468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559063800)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -183,6 +203,8 @@ Aksi halde gönderilen havalenin bir borcun ödenmesi amacıyla gönderildiği k
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/4386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554258000)
 
 Davacı vekili, faturadan kaynaklanan alacağın tahsili için başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptalini ve %40'tan aşağı olmamak üzere davalı aleyhine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -201,6 +223,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 4. HD 2019/3732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520825000)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -212,6 +236,8 @@ Her iki tarafında ticari işletmesiyle ilgili olmadığı haksız fiilden kayna
 SONUÇ: Temyiz edilen kararın yukarıda (2), (3) ve (4) nolu bentlerde gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/2979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/502083400)
 
 Mahkemece davanın kısmen kabulüne, kısmen reddine, davacının açmış olduğu davasında, ... İcra Müdürlüğünün 2013/3375 Esas sayılı dosyası, davacı sitenin işletme ve karar defterleri, toplantı tutanakları, tapu kaydı, ekstre belgeleri, yönetim planı ve bilirkişi raporu sonucunda, davacının ...
 

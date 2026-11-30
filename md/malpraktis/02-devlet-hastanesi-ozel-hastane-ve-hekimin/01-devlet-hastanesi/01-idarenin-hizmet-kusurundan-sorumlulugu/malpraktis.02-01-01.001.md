@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/1984 E., 2026/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1225812000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, davanın reddine karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ Sami Ulus Kadın Doğum Çocuk Sağlığı ve Hastalıkları Eğitim ve Araştı
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:... K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/1686 E., 2026/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227887500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:...
 
@@ -53,6 +57,8 @@ Avrupa İnsan Hakları Sözleşmesi’nin 2. maddesinin devlete yüklediği pozi
 
 ## Danıştay 10. D. 2023/71 E., 2026/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233824000)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; olay hakkında başlatılan ceza soruşturması kapsamında alınan Adli Tıp Kurumu raporunda, hastanın dahiliye konsültasyonu yapılmış ise konsülte eden dahiliye uzmanının tıbbi uygulama hatası bulunduğunun, konsülte edilmemiş olması halinde acil serviste hastaya müdahale eden acil hekiminin tıbbi uygulama hatası bulunduğunun belirtildiği, daha sonra davalı yanında müdahil hakkında açılan ceza davasında alınan raporda ise, kişinin tedavisine katılan hekimlerin uygulamalarının tıp kurallarına uygun olduğunun belirtildiği, düzenlenen ilk raporda dahiliye uzmanının yer almadığı, ikinci raporda ise hem acil tıp uzmanının hem de dahiliye uzmanının yer aldığı, öte yandan düzenlenen ikinci raporun daha detaylı bir inceleme sonucunda düzenlendiği hususları göz önüne alındığında, konuya ilişkin olarak düzenlenen ikinci ve son/güncel Adli Tıp Kurumu raporuna itibar edilebileceği kanaatine varıldığı, Kepez Devlet Hastanesinde davacılar murisine tıbbi müdahalede bulunan hekimlerin tıbbi uygulama hatasının bulunmadığı, davacıların maddi tazminat isteminin reddine karar verilmesi gerektiği, olayda,
 manevi tazminat ödenmesinin şartlarının da oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -67,6 +73,8 @@ Epikrizde belirtildiği gibi hastanın Dahiliye konsültasyonu yapılmış ise k
 
 ## Danıştay 10. D. 2023/3529 E., 2026/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233571900)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin... tarih ve E:..., K:...sayılı kararıyla; davanın reddine karar verilmiştir.
 
 …
@@ -79,6 +87,8 @@ Bakılan davada, İdare Mahkemesince uyuşmazlığın çözümlenebilmesinin öz
 Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmediğinden Bölge İdare Mahkemesi kararının bozulmasına dair Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2023/3530 E., 2026/251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233572000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -95,6 +105,8 @@ Kişilerin maddi ve manevi varlığını koruma hakkının tıbbi ihmal nedeniyl
 Davanın reddine ilişkin...İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/1605 E., 2026/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233549300)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla; sağlık hizmetlerinin niteliği ve taşıdığı risk dikkate alındığında idarelerin yürüttükleri sağlık hizmetinden dolayı sorumlu tutulabilmeleri için ortada ağır bir hizmet kusuru bulunması gerektiği, Adli Tıp Kurumu 8.
 
@@ -116,6 +128,8 @@ Davanın reddine ilişkin... İdare Mahkemesi kararına yönelik istinaf başvur
 
 ## Danıştay 10. D. 2023/1987 E., 2026/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233486700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararla; Adlî Tıp Kurumu Başkanlığı 7.
 
 …
@@ -129,6 +143,8 @@ davanın açıldığı anlaşılmaktadır.
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/3984 E., 2026/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234064000)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumu 7.
 
@@ -145,6 +161,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 …
 
 ## Danıştay 10. D. 2023/3926 E., 2026/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233820700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -164,6 +182,8 @@ Davanın kabulüne ilişkin ... İdare Mahkemesi kararına yönelik olarak yapı
 
 ## Danıştay 10. D. 2023/2603 E., 2026/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1232867300)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; davacıya uygulanan hatalı ameliyat nedeniyle idarenin hizmet kusurunun bulunduğu gerekçesiyle davanın kabulüne, toplam 1.260.938,36 TL maddi ve 250.000,00 TL manevi tazminatın idareye başvuru tarihi olan 12/06/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idare tarafından davacıya ödenmesine karar verilmiştir.
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; dosyanın incelenmesinden, davacı vekili tarafından gönderilen 12/06/2019 günlü ihtarname ile Urla Devlet Hastanesi'nde 27/06/2018 tarihinde kendisine yapılan cerrahi müdahalede hizmet kusuru bulunduğu iddiasına dayanarak davalı Sağlık Bakanlığı'ndan maddi ve manevi tazminat isteminde bulunduğu, söz konusu başvurunun 12/06/2019 tarihinde davalı idareye elektronik ortamda tebliğ edildiği, bilahare bu başvurunun cevap verilmemek suretiyle reddi üzerine 15/10/2019 tarihinde bakılan davanın açıldığı, bu durumda, 12/06/2019 tarihinde davalı idarenin kayıtlarına giren başvurunun 60 günlük süre içinde cevap verilmemek suretiyle 11/08/2019 tarihinde reddedilmiş sayılması ile anılan tarihten itibaren 60 gün içinde en son 10/10/2019 tarihinde açılması gerekirken, bu süre geçirildikten sonra 15/10/2019 tarihinde süresinde açılmadığı anlaşılan davanın esasının incelenmesinin hukuken mümkün olmadığı gerekçesiyle davacının istinaf başvurusunun reddine, davalı idarenin ve müdahilin istinaf başvurusunun kabulüne, mahkeme kararının kaldırılmasına, davanın süre aşımı nedeniyle reddine karar verilmiştir.
@@ -173,6 +193,8 @@ Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İda
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2023/7033 E., 2025/7451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192631300)
 
 İlk Derece Mahkemesi kararının özeti:...
 
@@ -186,6 +208,8 @@ Bu durumda; hiçbir araştırma yapılmadan, yürütülen kamu hizmetinin kusurs
 
 ## Danıştay 10. D. 2022/6379 E., 2025/7165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222785000)
+
 Dosyanın incelenmesinden; davacılar yakını müteveffa ...'ın soluk borusuna fasulye kaçması sonucu 07/10/2016 tarihinde Tavşanlı Doç.Dr.Mustafa Kalemli Devlet Hastanesi acil servisine götürüldüğü, buradaki görevli doktor tarafından yapılan ilk müdahalesi sonrası herhangi bir sorun gözükmediği gerekçesi ile taburcu belgesine nefes almasında zorluk veya morarma olması halinde hemen acil servise gelinmesi belirtilerek taburcu edildiği, ertesi gün gece yarısı tekrar rahatsızlanması nedeniyle aynı hastaneye götürülmesi üzerine akciğerlerde sorun olduğu, ameliyat edilmesi gerektiği belirtilerek başka hastaneye sevkinin gerekmesi nedeniyle hastane arayışına girildiği ve gece saat 04.40'da sevkine başlandığı, tedavisi devam etmekte iken 11/10/2016 tarihinde vefat ettiği, bunun üzerine davacılar tarafından, yakınlarının ölümünde davalı idarenin hizmet kusuru bulunduğundan bahisle maddi ve manevi tazminat ödenmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
 …
@@ -193,6 +217,8 @@ Dosyanın incelenmesinden; davacılar yakını müteveffa ...'ın soluk borusuna
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının maddi tazminat istemine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/5858 E., 2025/7164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222721300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyada var olan bilgi ve belgeler ile Adli Tıp Kurumu 7.
 
@@ -207,6 +233,8 @@ evrakın bulunmadığının bildirildiği, doğuma ait tıbbi kayıtlar dosya i�
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının manevi tazminat istemine yönelik kısmının ONANMASINA …
 
 ## Danıştay 8. D. 2023/132 E., 2025/6882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183396500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; dosya içeriğindeki bilgi ve belgeler incelendiğinde, Şanlıurfa ili, Viranşehir ilçesi,
 
@@ -225,6 +253,8 @@ Dava dosyasının incelenmesinden; Şanlıurfa ili, Viranşehir ilçesi, ... Mah
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2025/1198 E., 2025/6343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216458500)
 
 POMEM sınavlarında başarılı olması üzerine ... ... Polis Meslek Eğitim Merkezine 29. Dönemde geçici kaydı yapılan davacı, sağlık kurulu raporu alması amacıyla ... Eğitim ve Araştırma Hastanesine gönderilmiş, anılan Hastanece davacı hakkında düzenlenen ... günlü, ... sayılı sağlık kurulu raporunda; "KARAR: Kalkaneal eğim açısı sağda 21, solda 24 derecedir. Sağ halluks valgus açısı: 35 derece, Sol halluks valgus açısı: 36 derece olup ETSŞY B Dilimi 9-c maddesine uymaktadır" ifadelerine yer verilmesi, akabinde de aynı Hastanece düzenlenen 06/11/2023 günlü, 8080 sayılı sağlık kurulu raporunda; "Her iki ayakta halluks ile uyumlu deformite mevcut, hasta mobilize olabiliyor. ETSŞYB Dilimi 9-c maddesine uymaktadır" şeklinde tıbbi kanaat belirtilmesi üzerine anılan raporlara istinaden davacının sağlık durumunun Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-9-A'ya (bilateral halluks valgus tanısı, EK-3-9-B-9-c) uymadığından bahisle okulla ilişiği kesilmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2010/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76930700)
+
 Yerel mahkemece açıklanan bu yön gözetilmeden, döner sermaye gelirinin geçici iş göremezlik zararı olarak davalıdan alınmasına karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
 
 …
@@ -36,6 +38,8 @@ Davalı vekili cevap dilekçesinde; 750.00 YTL döner sermaye zararının istene
 12.05.2006 gün 26166 sayılı Resmi Gazete’de yayımlanan Sağlık Bakanlığına Bağlı Sağlık Kurum Ve Kuruluşlarında Görevli Personele Döner Sermaye Gelirlerinden Ek Ödeme Yapılmasına Dair Yönetmeliğin amacını belirleyen 1. maddesinde; Yönetmeliğin amacı, Sağlık Bakanlığına bağlı sağlık kurum ve kuruluşlarında, Bakanlıkça belirlenen hizmet sunum şartları ve kriterleri dikkate alınmak suretiyle, personelin unvanı, görevi, çalışma şartları ve süresi, hizmete katkısı, performansı, (Değişik ibare: 30/07/2010-27657 S.R.G.Yön./1.mad.) eğitim, öğretim, inceleme ve araştırma faaliyetleri ile yapılan muayene, ameliyat, anestezi, girişimsel işlemler ve özellik arz eden riskli bölümlerde çalışma gibi unsurlar esas alınarak, döner sermayeden yapılacak ek ödemenin oran, usul ve esaslarını belirlemek, sağlık hizmetlerini iyileştirmek, kaliteli ve verimli hizmet sunumunu teşvik etmek olarak belirlenmiştir.
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -55,6 +59,8 @@ davalı hekimle operasyon öncesi görüşme yaptığı, operasyonun yapılacağ
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219008400)
 
 Davacılar vekili; müvekkillerinden ...'ın hamileliği sırasında kontrollerinin davalı kadın doğum uzmanı ... tarafından yapıldığını, 08.03.2009 tarihinde davalı ... Ltd.
 
@@ -76,6 +82,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 ma
 
 ## Yargıtay 3. HD 2026/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233929900)
+
 Davacı vekili; müvekkilinin 25.04.2010 tarihinde davalı şirketin işlettiği ...
 
 …
@@ -91,6 +99,8 @@ Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı
 Dairenin 14.10.2024 tarihli ilamıyla, 16 Temmuz 2010 tarihinde Fibula tespit plağının alt (distal) tarafta (ayak bileğinden diz eklemine doğru) 3. delikten Fiblila ile Tibia arasına uygulanan sindesmoz vidası lokal anestezi altında çıkartılmasından sonraki hangi sürelerle kontrole gelmesi ve bu süreçte neler yapması gerektiğine ilişkin gerekli bilgilendirmenin yapıldığının davalı tarafça ispat edilemediği gözetilerek, davalıların hafif kusurlarından da sorumlu olacağı değerlendirilip, davacının maddi ve manevi tazminat talepleri hakkında karar verilmesi gerektiğinden bahisle, kararın bozulmasına karar verilmiş …
 
 ## Yargıtay 3. HD 2025/6083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205868900)
 
 Davacılar vekili; müvekkili ... 'ın bel fıtığından kaynaklanan ağrısının tedavisi amacıyla davalı şirkete ait ... astanesinde davalı doktor ... tarafından 10.09.2009 tarihinde ameliyat edildiğini, ameliyatın sonrasında ağrılarında azalma olmadığı gibi dizlerinde hafif his kaybı meydana geldiğini,05.08.2010 tarihinde ikinci ameliyatı olduğunu fakat bundan sonra müvekkilinin bacak diz ve kasık bölgelerinde çok ciddi his kaybı yaşadığını, idrarını tutamaz hale geldiğini, cinsel hayatının bittiğini, mesleğini devam ettiremeyecek duruma geldiğini, göbeğine takılı olar idrar torbasının eşiyle arasını bozduğunu, davalının kusurlu olduğunu ayrıca aydınlatma yükümlülüğünü de yerine getirmediğini ileri sürerek müvekkili ... için fazlaya dair hakları saklı kalmak kaydıyla1.000,00 TL maddi, 200.000,00 TL manevi tazminatın, müvekkili .... için 100.000,00 TL manevi tazminatın davalılardan müteselsilen ve müştereken tahsiline karar verilmesini talep etmiş 06.08.2018 tarihli ıslah dilekçesiyle maddi tazminat talebini 1.500.000,00 TL'ye yükseltmiştir.
 
@@ -109,6 +119,8 @@ Omurga Ameliyatı Bilgilendirme ve Onam Formu"nda kendisi ile birlikte eşi....n
 
 ## Yargıtay 3. HD 2025/5222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183937300)
+
 Davacılar vekili; müvekkili .... doğum sancılarının başlaması üzerine, 16.09.2010 tarihinde gebeliği süresince muayene ve kontrollerinin yapıldığı davalı hastaneye gittiklerini, nöbetçi davalı doktorun müvekkili ile ilgilenmediğini, NST sonuçlarını görmeden normal doğum yapması gerekirken suni sancı verilmesi nedeniyle bebeğin kalp atışlarının düştüğünü, sezaryen kararı alındığını ancak davalı hastanede gerek ameliyathane gerekse tetkik ve teşhis için gerekli donanımın bulunmadığını, hastanede anestezi uzmanı bulunmadığından devlet hastanesinden anestezi uzmanının çağrıldığını böylece geç müdahalede bulunulduğunu ve müvekkillerinin bebeklerini kaybetmelerine neden olunduğunu ileri sürerek; her bir müvekkili için ayrı ayrı 50.000,00'er TL toplamda 100.000,00 TL manevi tazminat ile, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL cenaze ve defin giderinin davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -121,6 +133,8 @@ Anayasa Mahkemesi kararı gereğince yapılan yargılama sonucunda Mahkemenin il
 
 ## Yargıtay 3. HD 2025/3488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155829700)
+
 Davacı vekili; müvekkilinin 10.10.2008 tarihinde kist operasyonu için davalı ... Hastanesinde davalı doktor ... tarafından yapılacak ameliyat öncesi anestezi ilacının verilmesi sırasında yüzü ve vücudunun kızarmaya başladığını, nefesinin kesildiğini, solunumun suni aparatlarla yerine getirildiğini, olaydan hemen sonra çekilen MR ile beynin oksijensiz kaldığının ve boyun sapındaki 4 damardan üçünde damar diseksiyonu meydana geldiğinin tespit edildiğini, davalı doktor ...'in yönlendirmesiyle ambulansla diğer davalı ... Hastanesine gönderildiğini, bu hastanedeyken sağ kulağının hiç, sol kulağının çok zor duyduğunu fark ettiğini, davalı ...
 
 …
@@ -132,6 +146,8 @@ Davalılar ... Sağlık Hizmetleri A.Ş. ile ... vekili; zamanaşımı itirazın
 Karar düzeltme yoluyla incelenen kararda yer verilen gerekçeye, uyulan bozma kararında belirtilen ilkeler doğrultusunda, taraf itirazlarını da karşılar nitelikte alınan bilirkişi raporunun hüküm kurmaya elverişli olmasına, davalı ... Hastanesinde davalı doktor ... tarafından davacının hastalığının takip edildiği, 24.11.2006 yılında laporoskopik over kisti ameliyatı ve 06.09.2007 tarihinde yine aynı merkezde Leep ameliyatı geçirdiği, davacının aynı merkezde 3. kez ameliyat edilmek üzere kendisine anestezi ilacı verildiği, davacının hastalığı ile ilgili baştan beri aynı hekim tarafından takip edildiği dikkate alındığında davacının kendisine yapılacak olan operasyonun gerekli olup olmadığı ve bu konuda kendisinin bilgilendirilmediği hususuna yönelik itirazlarının reddi gerektiğinin anlaşılmasına ve Yargıtay ilamında benimsenen gerektirici sebeplere göre 1086 sayılı Hukuk Usul Muhakemeleri Kanunu’nun 440. maddesinde sayılan hâllerden hiçbirini ihtiva etmeyen davacı vekilinin karar düzeltme talebinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2025/3266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155823200)
 
 Davalı ... vekili; davacıya yapılacak ameliyatla tüm fıtıkların alınacağı, ayrıca omurlarına plak-vida ile destek yapılacağının kendisine ve refakatindeki kişilere tüm detaylarıyla anlatıldığını, davacı hasta ve refakatindeki kişilerin onay vermesi üzerine, hem davacı hastanın hem de yasal temsilci durumunda bulunan oğlunun onaylarının yazılı olarak alınarak ameliyatının yapıldığını, onay formlarının üzerinde yapılacak ameliyatın "Posterior Segmental" olarak belirtildiğini ve onam formunun bilgilendirilmesinde ameliyat detaylarının yazıldığını, başarılı geçen operasyon sonrasında müvekkili doktorun hasta odasında davacı hasta ve yakınlarına ameliyatın tüm detaylarını anlattığını, ameliyata bağlı herhangi bir komplikasyonun gelişmediğini, davacının daha sonra bacaklarındaki güç kaybı şikayetiyle geldiği muayenesinde transvers miyelit hastalığının saptandığını, bu hastalığın nörolojik bir hastalık olduğunu, tedavisinin nöroloji uzmanı tarafından yapıldığını ve daha önce geçirilen bel fıtığı ameliyatlarıyla ilgisinin olmadığını, omurgaya konan plak-vidaların transvers miyelit hastalığına neden olmayacağını, müvekkili tarafından başarılı bir operasyon gerçekleştirildiğini savunarak,
 davanın reddini istemiştir.
@@ -151,6 +167,8 @@ Eldeki davada 24.01.2025 tarihinde vefat ettiği anlaşılan müteveffa davacı 
 
 ## Yargıtay 3. HD 2025/3194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155209600)
+
 Davacılar vekili; müvekkili ...'nun 17.07.2013 tarihinde doğum yapmak için davalı hastaneye gittiğini, yaklaşık 1.5 saat ebe hemşireler tarafından doğum yaptırılmaya çalışıldığını, ancak doğum gerçekleşmeyince hekim ... tarafından sezeryanla doğumun gerçekleştiğini, doğum sırasında uzman doktorun bulunmamasının kusur olduğunu, normal doğuma elverişli olmayan kişinin normal doğuma alınmasının kusur olarak kabul edildiğini, hastanın 1 saat 30 dk boyunca normal doğuma zorlanmasının kusur olduğunu, aydınlatılmış onamın olmadığını, komplikasyonlar konusunda bilgilendirilmediğini belirterek müvekkili ... adına 3.000,00 TL maddi, 150.000,00 TL manevi tazminatın davalılardan müşterek ve müteselsilen tahsilini, ... ve ... adına ayrı ayrı 75.000,00 TL manevi tazminatın davalılardan müşterek ve müteselsilen tahsilini talep etmiş, yargılama sırasında küçük ... vefat ettiğinden mirasçısı olarak anne ve babası davaya devam etmiştir.
 
 …
@@ -166,6 +184,8 @@ Dava dosyasının incelenmesinde; taraf, Mahkeme, Yargıtay denetimine açık, t
 Temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının 7. bendinin 3. satırında yer alan "davacı ...'dan" ibaresinin hükümden çıkartılarak yerine "davacılardan" ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159220400)
 
 Mahkemece bozmaya uyularak verilen karar, davalılar vekilleri tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 20.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir …
 
@@ -184,6 +204,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2025/2429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147762600)
+
 Davacı vekili; müvekkilinin kulağındaki rahatsızlık nedeniyle davalı şirket nezdinde hekim olarak çalışan diğer davalı ... tarafından 14.01.2014 tarihinde kulak ameliyatı yapıldığını, müvekkilinin hastaneden taburcu olduktan sonra yapılan kontrolde ameliyat esnasında 8 haftalık hamile olduğunu ve ameliyat sırasında gebeliğinin sonlandırılmış olduğunu öğrendiğini, müvekkilinin ameliyat öncesinde gebe olduğu konusunda bilgisi olmadığını, ameliyat sonrasında müvekkilinin yüzünün sol tarafında ve sol kulağında problemler yaşadığını, yüz felci geçirdiğini ve gebelik testi yapılmadan yapılan ameliyat nedeniyle müvekkilinin gebeliğinin sonlandığını, müvekkilinin maddi ve manevi olarak zarara uğradığını, olay nedeniyle müvekkilinde kalıcı şikayetler meydana geldiğini, olayın meydana gelmesine davalı hekimin kusurlu tedavisinin ve özensiz muayenesinin sebep olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL maddi tazminatın ve 200.000,00 TL manevi tazminatın olay tarihi olan 14.01.2014 tarihinden itibaren davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 …
@@ -199,6 +221,8 @@ Bölge Adliye Mahkemesinin 01.04.2022 tarihli kararıyla ;Adli Tıp Kurumu 2.İh
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162467400)
 
 Davacı vekili; müvekkilinin, davalı doktor tarafından davalı hastanede yapılan sezaryen yöntemiyle doğumdan sonra ayaklarının altına konulan sıcak su torbalarının uzun süre ayaklarında kaldığı ve narkozun etkisiyle sıcaklığı hissetmemesi sebebiyle ayaklarında ikinci derece yanık oluşmasından dolayı zarara uğradığını ileri sürerek; 20.000,00 TL manevi, 1.000,00 TL maddi tazminatının davalılardan tahsilini talep etmiştir.
 
@@ -216,6 +240,8 @@ Hal böyle olunca, Mahkemece tam teşekküllü üniversite hastanelerinde görev
 
 ## Yargıtay 3. HD 2025/2065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143492600)
+
 Davacı vekili; müvekkilinin, 06.04.2011 tarihinde Özel ...
 
 …
@@ -232,6 +258,8 @@ tetkiklerde sinirdeki etkilenme olaydan en az üç hafta geçtikten sonra göste
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155316500)
 
 Davacı vekili; müvekkilinin prostat rahatsızlığı nedeniyle davalı ürolog Prof. Dr. ...'a muayene olduğunu, davalının müvekkilin rahatsızlığı için en uygun tedavi yönteminin "buharlaştırma yöntemi" adı verilen ameliyat olduğunu söylediğini, ancak ameliyatın olası risklerinden bahsetmediğini, müvekkilinin davalının ameliyatın yüzde yüz başarılı olacağı yönündeki sözüne güvenerek 01.10.2013 tarihinde ...
 

@@ -21,8 +21,12 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825466600)
+
 5953 sayılı Basın İş Kanunu’nun 29. maddesine göre; “Gazeteciye bu Kanun’un 21. maddesinde yazılı yıllık izni vermeyen veya izni vermiş olup da, izin müddetine ait ücreti ödemeyen işverene, yıllık izin vermediği veya izin süresine ait ücretleri ödemediği kimsenin izin müddetine tekabül eden ücretler yekununun üç katı kadar idarî para cezası verilir; ayrıca gazeteciye ödenmesi gereken ücret toplamı, iki kat olarak ödenir." Ancak bu düzenlemeye göre izin ücretinin iki kat olarak ödenmesi için, gazetecinin çalışırken talep etmesine rağmen izin kullandırılmadığını veya izin verilmediğini iddia etmesi gerekir. Çalışırken bu yönde talebi olmayan gazetecinin, fesih nedeni ile son ücret üzerinden hesaplanacak izin ücreti, 21. maddedeki sürelerle sınırlıdır. Başka bir anlatımla fesih nedeni ile son ücret üzerinden hesaplanacak izin ücreti 29. madde gereği 2 kat hesaplanamaz.
 
 ## Yargıtay 9. HD 2024/14681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096068900)
 
 5953 sayılı Kanun'un 29 uncu maddesine göre “Gazeteciye bu Kanunun 21 inci maddesinde yazılı yıllık izni vermeyen veya izni vermiş olup da izin müddetine ait ücreti ödemeyen işverene, yıllık izin vermediği veya izin süresine ait ücretleri ödemediği kimsenin izin müddetine tekabül eden ücretler yekununun üç katı kadar idarî para cezası verilir; ayrıca gazeteciye ödenmesi gereken ücret toplamı, iki kat olarak ödenir." Kanun'un 21 inci maddesinde işçinin meslekteki kıdemine göre kullanacağı izin süresi belirtilirken son fıkrasında izin hakkından feragat edilemeyeceği açıkça vurgulanmıştır. Buna göre 29 uncu maddede gazeteci çalışırken uygulanması gereken bir yaptırımın düzenlediği; maddenin çalışırken işçiye izin vermeyen veya izin verildiği hâlde izin ücreti ödemeyen işveren hakkında uygulanması gerektiği anlaşılmaktadır.

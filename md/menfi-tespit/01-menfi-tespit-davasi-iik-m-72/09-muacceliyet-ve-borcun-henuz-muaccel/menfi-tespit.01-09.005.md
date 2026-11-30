@@ -31,6 +31,8 @@ Açıklanan nedenlerle; takip tarihi itibariyle alacağın henüz muaccel olmad�
 
 ## İzmir BAM 11. HD 2026/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203755800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, bilirkişi raporunda belirlenen banka alacağı miktarına göre somut olayda borç ödenmesine rağmen eldeki dava borcun ödenmesinden sonra menfi tespit istemiyle açılmış, sonradan istirdat davası olarak ıslah da edilmediği, borcun ödenmesi dava tarihinden sonra olmadığından davanın kendiliğinden istirdat davasına dönüşmesi ve davaya istirdat davası olarak devam edilmesi mümkün olmadığı, borcun ödenmesinden sonra menfi tespit davası açılmasında hukuki yarar bulunmadığından ve hukuki yarar dava şartı olduğundan davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
 …
@@ -54,6 +56,8 @@ TBK'nın 101. Maddesine göre birden çok borcu bulunan borçlu, ödeme gününd
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince DENİZLİ 1. ASLİYE TİCARET MAHKEMESİ'nin 14/01/2026 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2026/611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203271800)
 
 Davacılar vekili dava dilekçesinde özetle; taraflar arasında, merkezi ...'da bulunan şirketteki davalı hisselerinin davacılara devri amacıyla hisse devir protokolü imzalandığını, porotokole ...
 
@@ -99,6 +103,8 @@ HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze iti
 
 ## İstanbul BAM 12. HD 2026/478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205041900)
+
 Mahkemece davacı ...'in davası bakımından tefrik kararı verilerek her iki davacı açısından ayrı ayrı yargılama yapılarak karar verilmiş, kararların istinafı üzerine İstanbul BAM 14. Hukuk Dairesinin 2021/1193 esas 2024/1351 karar sayılı ilamı ve Dairemizin 2022/38 esas 2024/1486 karar sayılı ilamları ile, her iki davanın birlikte görülmesi gerektiğinden bahisle ilk derece mahkemesi kararları kaldırılmış olup, mahkemece kaldırma kararları doğrultusunda davalar birleştirilerek işbu istinaf incelemesi konusu karar verilmiştir.
 
 …
@@ -111,6 +117,8 @@ tasfiyesini ve bankanın ipotek meblağını dilediği borçtan mahsup etmekte m
 
 ## Ankara BAM 31. HD 2026/451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206390300)
+
 Bir başka deyişle, taraflar arasında imzalanan sözleşme gereği davalı ...
 Yapı İnşaat (...) tarafından davacıya muhtelif hizmetler verilmiş olup, buna karşılık davacı şirket tarafından da İcra Müdürlüğü'ne sunulan itiraz dilekçesi ekindeki Muavin Defter Dökümünden de görüleceği üzere davacı tarafından muhtelif ödemeler yapılmış olup, davalı tarafından da 16.03.2020 tarihli 148.361,40 TL, 21.05.2020 tarihli 165.221,24 TL, 23.06.2020 tarihli 128.912,57 TL, 29.07.2020 tarihli 320.446,83 TL olmak üzere toplamda 762.942,04 TL tutarlı faturaların kesildiği, davacı şirketin, davalıya ödeceği hakedişlerden %5 oranında kesinti yapma hakkı olup davalı tarafından kesilen 762.942,04 TL faturalara göre bu tutarın 38.147,10 TL'ye (762.942,04 X %5) denk geldiği, davacı şirket tarafından ise icra takip tarihine kadar davalıya yapılan işlere ilişkin olarak 725.870,08 TL ödeme yapıldığı, davacı şirket tarafından 725.870,08 TL ödeme yapılmasına, davalının da 762.942,04 TL fatura düzenlemesine göre kesin hakedişe kadar bakiye 37.071,96 TL alacağı kaldığı, (762.942,04 - 725.870,08). bu durumda davacı şirketin kesin hakedişe göre yani Yapı İzin Kullanma Belgesi alma tarihi olan 26.10.2021'e kadar davalıya, %5 hakedişi olan 38.147,10 TL'yi ödememe hakkı olmasına rağmen
 davalıya 1.075,14 TL fazla ödeme (38.147,10 - 37.071,96) yapmakla beraber Yapı Kullanma İzin Belgesinin alındığı tarih olan 26.10.2021'e kadar kalan bakiyeyi ödemesi gerekmesine yani davalının bu tarihe kadar beklemesi gerekmesine, alacağının muaccel olmamasına rağmen beklemeyerek Nisan 2021'de icra takibi yapması usule ve mevzuata aykırı olduğu gibi TMK m.2'de belirtilen iyiniyet kurallarına da aykırı kabul edilmiştir. Her ne kadar bakiye alacak miktarı ödeme emrinde gösterildiği şekilde 54.666,99 TL değil 37.071,96 TL olup, söz konusu tutarın ödenmesi ise ancak davalının taraflar arasında akdedilen sözleşme gereği SGK'dan borcu yoktur yazısından sonra olacağı ve keza kesin hakedişten sonra yani yapı kullanım izin belgesinden sonra ödeneceği davalı tarafından bilinmesine rağmen TMK m.2'ye aykırı şekilde icra takibi yapılması nedeni ile davacının Ankara 13.
@@ -121,6 +129,8 @@ davalıya 1.075,14 TL fazla ödeme (38.147,10 - 37.071,96) yapmakla beraber Yap�
 Ankara 4. Asliye Ticaret Mahkemesi'nin 05/01/2024 gün ve 2021/476 Esas 2024/22 sayılı kararının HMK’nun 353/1-a.4-6 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201603400)
 
 Davacı vekili dava dilekçesinde özetle; davalı/alacaklı ... Tarafından müvekkili şirket aleyhine Ankara 27. İcra Müdürlüğü’nün 2017/4899 numaralı dosyası üzerinden borçlu sıfatı ile asıl alacağı 650.000,00 TL olan ilamsız icra takibi başlatıldığını, davalı ...'un müvekkili şirketin ortağı olup şirket adresini ...’un ikamet ettiği eski evi olduğunu, ödeme emrinin öncelikle bu adrese gönderildiği, TK 35. maddeye göre tebligat yapıldığı, müvekkili şirket takipten haberdar olamadığı için süresi içerisinde takibe itiraz edilemediğini, tapudaki haciz şerhinden davaya konu icra takibinin öğrenildiğini, müvekkili şirketin şirket ortağı olan davalı ...’a 650.000,00 TL borcu olmadığını, davalı tarafın iş bu takibi kötü niyetli olarak başlattığını iddia ederek müvekkili şirketin Ankara 27.
 
@@ -137,6 +147,8 @@ Mahkemece, davalı tarafından davacı şirket aleyhine Ankara 27.İcra Müdürl
 6098 sayılı Türk Borçlar Kanunu'nun 392. maddesine göre; ödüncün geri verilmesi konusunda belirli bir ödeme günü, ihbar süresi belirlenmemiş veya istenildiği zaman muaccel olacağı kararlaştırılmamış ise, ödünce konu paranın ilk istemden başlayarak altı hafta içinde geri verilmesi gerekir. 6098 sayılı Kanun'un 392. maddesinde yer alan; ''Ödünç alan, ilk istemden başlayarak altı hafta geçmedikçe ödüncü geri vermekle yükümlü değildir.'' ibaresinden, alacaklının ödünç verdiği şey için dava açması ya da takip başlatması için ilk istemden başlayarak altı hafta beklemesi gerektiğinin anlaşılması gerektiği, alacağın bu süre sonunda muaccel olacağı sabittir. Muaccel olmayan bir alacak için dava ve takip başlatılması mümkün değildir.
 
 ## İstanbul BAM 13. HD 2026/176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193357200)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143776100)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesin kararıyla; "Sonuç olarak; davalı bankanın davacıdan gelen mailleri telefon ile arayarak, mesaj atarak teyit etmemesi nedeniyle müterafik kusurlu olduğu, davacının ise davalı banka ile olan işlemlerini teamül oluşacak şekilde mail olarak talimat vermesinden kaynaklı müterafik kusurunun olduğu kabul edilmiş, tarafların eşit kusurlu olması nedeniyle EFT işlem tutarının yarısı üzerinden takibin devamına karar verilmiştir. (Bu hususta benzer karar: Yargıtay Hukuk Genel Kurulu 2017/11-129 E.
 
 …
@@ -34,6 +36,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Taraf vekillerinin istinaf isteminin KABULÜ ile;2- İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 24/03/2022 tarih, 2020/644 E. 2022/281 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135199900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/04/2022 tarih ve 2020/394 Esas - 2022/300 Karar sayılı kararında;"Mahkememizce... sayılı dosyası celp edilmiş, dosyanın incelenmesi sonucunda, davacının davalı aleyhine takip başlattığı, davalıların yasal süresi içerisinde ödeme emrine itiraz ederek takibin durduğu görülmüştür. Mahkememizce Ağrı Tapu Müdürlüğüne müzekkere yazılarak, Ağrı ili, Merkez ilçesi, ...
 
@@ -79,6 +83,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Tekirdağ BAM 4. HD 2025/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123777200)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 Davacı, davalı şirket ile, davalı şirkete ait fabrika personelinin taşınması konusunda anlaşma bulunduğunu, ancak davacının bu sözleşmeyi ...... tarihinde hiçbir geçerli neden olmaksızın tek taraflı olarak feshettiğini, davacının ihbarsız, ani ve haksız feshi nedeniyle uğradığı zarara karşılık 200.000 TL alacağın tahsili için .... 4. İcra Müdürlüğünün ......
@@ -112,6 +118,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 3. HD 2024/3546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101774500)
+
 2004 sayılı İİK’nun 72. maddesinde “Borçlu icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir.” denilmiştir.TTK’nın 5/A maddesi “Bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuğa başvurulmuş olması dava şartıdır.” hükümlerini içermektedir.05/04/2023 tarih 32154 sayılı Resmi Gazete'de yayınlanan Orman Kanunu ve bazı kanunlarda değişiklik yapılmasına dair 7442 sayılı Kanunun 31.maddesi ile 6102 sayılı kanunun 5/A maddesinin 1.fıkrasında yer alan "paranın ödenmesi, alacak ve tazminat talepleri hakkında " ibaresi "para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında " şeklinde değiştirilmiş, aynı yasa- nın geçici 1.maddesinde "bu maddeyi ihdas eden kanunla 6102 sayılı kanunun 5/A maddesinin 1. fıkrası ve 7036 sayılı kanunun 3.
 Maddesinin 1. fıkrasına eklenen menfi tespit ve istirdat davaları hakkındaki hüküm 01.09.2023 tarihinde ve sonrasında açılacak davalar hakkında uygulanır" denilmiştir.Eldeki dosyada menfi tespit davasının açıldığı 07/11/2022 tarihi itibariyle menfi tespit davalarının zorunlu arabuluculuğa tabi olduğuna dair yasal bir düzenleme de bulunmadığından TTK 5/A maddesi kapsamında yer alan arabuluculuğa ilişkin dava şartı aranmayacaktır.
 
@@ -119,6 +127,8 @@ Bu nedenle asıl davada davalının bu yöndeki istinaf itirazları yerinde gör
 Kaçak elektrik enerjisi tespit süreciMADDE 43 – (1) 42 nci maddenin birinci fıkrasının (a) ve (b) bentleri kapsamında doğrudan dağıtım sistemine yapılan müdahalelerde dağıtım sistemine olan bağlantılar ortadan kaldırılır. Kullanım yerinde EK-5’te yer alan kaçak elektrik tespit tutanağı düzenlenir ve kullanım yerinin elektriği kesilir. (2) 42 nci maddenin birinci fıkrasının (c) bendi kapsamında sayaca müdahale edildiğine ilişkin şüpheye sebep olacak bir bulguya rastlanılması halinde aşağıda belirtilen kaçak tespit süreci başlatılır;a) Sayaç sökülerek yerine uygun bir sayaç takılmak sureti ile mevcut sayaç incelemeye alınır.b) (Değişik:RG-20/2/2021-31401) Sökülen ve takılan sayaçlarla ilgili EK-6’ da yer alan bilgilerin tamamını içeren sayaç değiştirme tutanağı düzenlenir ve bu tutanağın bir örneği kullanım yerine bırakılır. İletişim bilgilerinin bulunması halinde tüketiciler kısa mesajla bilgilendirilir.
 
 ## İstanbul BAM 43. HD 2024/1487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086062700)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " Her iki tarafın ticari defter ve belgeleri ile tarafların ba-bs formları üzerinde yapılan inceleme neticesinde ;22/02/2021 Tarihli Bilirkişi Raporu; uyarınca davacının davalıdan 7.255,60 TL alacaklı olduğu rapor edilmekle, Taraf ba-bs bildirimlerinin mutabakat halinde olduğu ,her iki taraf defter kayıtlarının birbirini doğruladığı davalı tarafından yapılan ödemelerin de davacı defterinde kayıtlandığı görülmekle, Davacının takip dosyası uyarınca davalıdan 7.255,69 TL alacaklı olduğu anlaşılmakla davanın kabulüne ve de İİK 67/2 uyarınca alacağın likit oluşu ve borçlunun itirazında haksız çıkması sebebiyle alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilerek davanın kabulüne, ..." karar verilmiştir.
 
@@ -133,6 +143,8 @@ Bu durumda davalı tarafça herhangi bir itirazı kayıt ileri sürülmeden kend
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066511900)
 
 Dava, kasko poliçesi kapsamında sigortalıya ödenen hasar bedelinin rücuen tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
@@ -153,6 +165,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bul
 
 ## İstanbul BAM 43. HD 2024/1468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083087400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " Dava para alacağının ödenmesine ilişkin olduğundan dava şartı arabuluculuğa tabidir. O nedenle iş bu itirazın iptali davasında da dava şartı arabuluculuğa tabidir.
 
 …
@@ -163,6 +177,8 @@ Bu nedenle, ilk derece mahkemesince davanın arabuluculuk dava şartı nedeniyle
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2024/1336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025850500)
 
 Sayılı dosyası üzerinden takibine giriştiği borca ilişkin itirazların iptalini talep ettiği anlaşılmaktadır.1-Arabuluculuk süreci: 18.12.2018 tarihli Resmi Gazete'de yayımlanan 7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı Kanun'a eklenen 5/A maddesinde; "(1) Bu kanunun 4 .maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir mik- tar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması davası şartıdır. (2) Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlan- dırır. Bu süre zorunlu hallerde arabulucu tarafından en fazla iki hafta uzatılabilir." düzenlemesiyle,6102 sayılı Kanun'un geçici 12. maddesinde; "(1) Bu kanunun dava şartı olarak arabuluculuğa ilişkin hükümleri, bu hükümlerin yürürlüğe girdiği tarih itibari ile ilk derece mahkemeleri ve bölge adliye mahkemeleri ile Yargıtayda görülmekte olan davalar hakkında uygulanmaz." düzenlemesi getirilmiştir.6325 sayılı Kanun'un "Dava Şartı Olarak Arabuluculuk" kenar başlıklı 18/A maddesinin ikinci fıkrasında;
 "Davacı arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulma- ması halinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurul- madan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebe- biyle usulden reddine karar verilir." düzenlemesi bulunmaktadır.Eldeki davada taraflar 6102 sayılı TTK'nın 16/1 maddesi uyarınca tacirdir.

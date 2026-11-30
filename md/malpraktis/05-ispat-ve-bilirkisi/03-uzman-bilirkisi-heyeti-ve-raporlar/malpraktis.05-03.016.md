@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2015/18395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145286900)
+
 Davacı vekili, asıl davadaki dava dilekçesinde; diş hekimi olan müvekkilinin 02/08/2009 tarihinde, saat 19:00 sıralarında Haydut isimli Golden Retriever cinsi köpeğini oturduğu sitenin köpek gezdirme alanına götürdüğünü, davalının oğlunun da davalıya ait saldırganlığı daha önce bilinen aynı cins Alex isimli köpeği alana getirdiğini, davalının köpeğinin müvekkiline ait köpeğe hırlamaya başladığını, müvekkilinin Alex'in saldırgan olduğunu bildiği için köpek gezdirme alanından dışarı çıktığını, Alex'in müvekkilinin köpeğine saldırdığını, müvekkilinin köpekleri ayırmak için alana girdiğini, davalının köpeğinin bu kez müvekkilinin sağ kolunu ısırarak paramparça ettiğini, olaydan sonra müvekkilinin hastaneye kaldırıldığını, 6 saat süren bir ameliyat geçirdiğini, davalının köpeğinin dişlerinin müvekkilini kolundan kemik içerisinden çıkarılarak kol bileğinin yerine dikildiğini, davalının hayvan sahibi olması nedeniyle Borçlar Kanununun 41, 45, 49, 50 ve 56.maddeleri gereğince müvekkilinin zararından sorumlu olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi ve 40.000,00 TL manevi olmak üzere toplam 41.000,00 TL tazminatın olay tarihinden itibaren
 işletilecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, daha sonra ıslah dilekçesi ile maddi tazminat talebini 16.968,48 TL'ye yükseltmiştir.
 
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2011/10489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754747700)
+
 Davacı, 13.11.2000 tarihinde davalı ...’nde by pass ameliyatı olduğunu, ağrılarının devam etmesi üzerine ameliyatı gerçekleştiren davalı doktorlara başvurduğunda, operasyondan sonra doğal bir süreç olan kan pıhtılaşması oluştuğunu bildirdiklerini, başka bir doktora gittiğinde ise, ameliyat sırasında kalbinde sargı bezi unutulduğunun tespit edildiğini, Doktor ...Hastanesi’nde yapılan ameliyatla sargı bezinin çıkarıldığını, beş firmanın başkanlığını ve yöneticiliğini yapmakta olduğundan tedavi süresince maddi ve manevi zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik 50.000-TL maddi, 50.000-TL manevi tazminatın davalılardan müteselsilen ödetilmesine karar verilmesini istemiştir.
 
 Davalılar, ameliyatın gerektiği gibi yapıldığını, herhangi bir kusurları bulunmadığını savunarak, davanın reddini dilemişlerdir.
@@ -58,6 +62,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin ka
 
 ## Sakarya BAM 3. HD 2026/1936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230051300)
+
 Davacı vekili dava dilekçesinde; 04.05.2022 günü davalı ...'ın idaresindeki ... plakalı araç ile kırmızı ışıkta beklemekte olan içerisinde davacının bulunduğu sürücü ...'ın idaresindeki ... plakalı aracın sağ arka köşesine çarpması sonucu savrularak sağ tarafta bulunan refüje çaptığını, ... plakalı aracın yine ön tarafta sol şeritte kırmızı ışıkta beklemede olan sürücü ...'ın idaresindeki ... plakalı aracında sol arka köşesine çarpması sonucu, üç araçlı yaralanmalı ve maddi hasarlı trafik kazası meydana geldiğini, kaza neticesinde davacı ...'in basit tıbbi müdahale ile giderilemez nitelikte yaralandığını, eski sağılığına bir nebze olsun kavuşabilmek için maddi ve manevi olarak yıprandığını, davalı ... hakkında Kocaeli 12.
 
 …
@@ -71,6 +77,8 @@ emniyet kemeri takmadığına dair davalı taraf savunması dışında bir delil
 
 ## Adana BAM 3. HD 2026/1744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210493600)
+
 Davalı ... vekili cevap dilekçesinde özetle; dava konusu olayda alınan kesinleşmiş bir kesin ve kalıcı maluliyet hakkında sağlık raporunun olmadığını, maluliyetin kaza sonucunda oluştuğunun anlaşılmasının mümkün olmadığını, maluliyete sebebiyet veren başka bir olayın mevcut olması dava konusu olayda illiyet bağını keseceğini, dosyadan alınacak bilirkişi raporu ile trafik uzmanları ve uzman hukukçudan oluşacak bilirkişi kurulu tarafından, hem trafik kurallarına aykırı davranışlar incelenmeli hem de bu davranışların zararın doğumunda ne derece etken oldukları araştırılıp nedensellik bağının irdelenmesi gerektiğini, ..., kapsamına giren kazalarda zorunlu sigortaların sağladığı güvencelerden yoksun kalınması nedeniyle kişilerin uğrayacakları bedeni zararların karşılanması amacıyla kurulduğunu, ...'na başvuruda eğer sürekli sakatlık var ise dilekçede belirtilen belgeler istenmekte ve başvuru komisyonca değerlendirmeye alındığını, bu nedenle başvurucu/davacı tarafından başvuru evraklarının eksiklikleri giderilmesi talep edildiğini, ..., kapsamına giren kazalarda zorunlu sigortaların sağladığı güvencelerden yoksun kalınması nedeniyle kişilerin uğrayacakları bedeni zararların karşılanması
 amacıyla kurulduğunu, ayrıca kazaya karışan araç malikinin kusurlu bulunması halinde, herhangi bir ödeme sorumluluğu doğduğu taktirde rücu edileceğinden davanın sürücü ... ve malik ...' e ihbar edilmesi gerektiğini, mahkememizin, iddia edildiği üzere dava konusu trafik kazasına sebebiyet veren araçlar için kusur incelemesi yaptırması gerektiğini, davanın öncelikle usulden reddine mahkememiz aksi kanaatteyse esastan reddine, yargılama giderleri ve ücreti vekâletin davalıya tahmiline; karar verilmesini talep etmiştir.
 
@@ -81,6 +89,8 @@ Hukuk Dairesinin yerleşik içtihatlarına göre kişinin maluliyet oranı belir
 Yargılamanın devamındaki süreçte davacı Adli Tıp Kurumuna yeniden başvuru yapmış ve kurum tarafından fiziksel muayenesi yapılmak suretiyle davacının tüm güncel film ve grafileri, tüm tedavi evrakları incelenmiş ve buna göre davacının kaza tarihindeki geçerli olan yönetmelik hükümlerine göre kalıcı iş göremezlik oranı doğru bir şekilde belirlenmiştir. Bu nedenlerle ATK 2. İhtisas Kurulunun 27.05.2022 tarihli ve 13.01.2023 tarihli raporları arasında çelişki oluştuğundan söz edilemeyecek olup mahkemesince 13/01/2023 günlü rapora göre karar verilmiş olmasında bir yanlışlık bulunmadığı kanaatine varılmış, davalılar vekillerinin maluliyet raporları arasında çelişki bulunduğuna dair istinaf başvuruları yerinde görülmemiştir.
 
 ## Ankara BAM 26. HD 2026/1571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235790800)
 
 Davacı vekili dava dilekçesinde özetle; 30.08.2017 tarihinde davalıların zorunlu mali sorumluluk sigortacısı ve sürücüsü olduğu ... plakalı aracın aniden geri geri gelmek suretiyle yaya olan davacıya çarptığını, çarpma nedeniyle davacının sağ kolu üzerine düşerek yaralandığını, davacının sağ kolunda ve omzunda kalıcı hasar meydana geldiğini, davacının olay nedeniyle maddi manevi zarar gördüğünü, sigorta şirketine yapılan maddi tazminat başvurusundan bir netice alınamadığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.000,00-TL maddi tazminatın davalılardan, 30.000,00-TL manevi tazminatın ise davalı ...'dan tahsiline karar verilmesini talep etmiş, 24.10.2024 tarihli dilekçe ile dava değerini 61.723,14-TL olacak şekilde artırmıştır.
 
@@ -97,6 +107,8 @@ Davacı vekili, davalı ... Sigorta AŞ vekili ve davalı ... ... vekilinin isti
 
 ## İzmir BAM 11. HD 2026/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216839900)
+
 DAİREMİZİN (1.) KALDIRMA KARARI: Dairemizin 10.02.2020 tarihli 2017/1633 E. 2020/205 K.
 Sayılı kararı ile, kısa süreli zamanaşımının başlaması için zarar görenin, zarar ile birlikte zararın sorumlusunu öğrenmesi gerektiği, birinin öğrenilmemesi hâlinde zamanaşımı süresinin işlemeye başlamayacağı, zarar ve tazminat sorumlusundan hangisi daha sonra öğrenilirse, zamanaşımı süresinin son öğrenme gününden itibaren işlemeye başlayacağı, zararın öğrenilmesinden amacın, zarar verici olayı değil, zararın varlık ve niteliğini, unsurlarını, kapsamını öğrenmek olduğu, bedensel zararlarda, uğranılan zararın tespit edilebilmesi için, meydana gelen yaralanmanın niteliği de nazara alınarak, öncelikle zarar nedeniyle gerekli tedavi sürecinin bitmiş olması gerektiği, zira, tedavi devam ederken zarar gören kişinin sürekli ve geçici işgöremezlik durumunun tam olarak tespit edilemeyeceği, zararın niteliği ve kapsamının sonradan öğrenildiği hallerde zamanaşımının zararın kesin miktarının öğrenildiği tarihten başlayacağının Yargıtay Hukuk Genel Kurulunun bir çok kararında belirtildiği; somut olayda, 29.09.2006 tarihinde meydana gelen trafik kazası sonucunda davacının sol kalçasında oluşan kırık ve hareket kısıtlılığı nedeniyle tedavi gördüğü, protez ve bir süre sonra protez revizyonu
 uygulandığı, bu tedavi sürecinin bir süre devam ettiği, 11.12.2015 tarihli engelli raporunda sol alt extremite 4 cm kısalık belirtildiği, davacının maluliyet durumu ile ilgili olarak gelişen bir durum olup olmadığı hususunun, konusunda uzman bilirkişi heyetinin değerlendirmesi ile netlik kazanabilecek bir olgu olduğu, bu nedenle, kaza tarihinde yürürlükte bulunan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü hükümlerine göre Adli Tıp Kurumu İhtisas Dairesi'nden, trafik kazası nedeniyle davacının işgücü kaybı oranının kesin olarak belirlenmesi ve davacının işgücü kaybı ve maluliyetinde kaza tarihinden sonraki süreç içerisinde gelişen bir durum olup olmadığı, olmuş ise gelişen bu durumun ne zaman son bulduğu ve maluliyet oranının hangi tarihte netleşmiş olduğu hususlarının da irdelendiği bir rapor alınarak sonucuna göre zamanaşımı def'i hakkında değerlendirme yapılması ve karar verilmesi gerekirken eksik inceleme ile yazılı şekilde davanın zamanaşımı nedeniyle reddine karar verilmesinin hatalı olduğu sonucuna varılarak HMK'nın 353/1-a-6 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına karar verilmiştir.
@@ -106,6 +118,8 @@ uygulandığı, bu tedavi sürecinin bir süre devam ettiği, 11.12.2015 tarihli
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211363900)
 
 Mahkemece yapılan yargılama neticesinde; dizlik takılıp takılmadığının dosyadan anlaşılamadığı, ancak dizlik takmak gibi bir zorunluluk olmadığı için müterafik kusur uygulanmadığı, verilen karara karşı yalnız davalı sigorta şirketi vekilince istinaf yoluna başvurulmuş olunduğundan davalı sigorta şirketi yönünden usuli kazanılmış hak doğduğu, müşterek ve müteselsil sorumlu olan sigorta şirketi yönünden kesinleşen miktarın, müteselsil sorumlu davalı ... yönünden de artık güçlü bir delile dayandığı, ancak birleşen davada asıl dava ile hüküm altına alınan kısım talep edilmemekte bakiye alacak için dava açıldığından davalı ... yönünden de maddi tazminat davasının reddine karar verilerek; asıl davada 111.584,27-TL sürekli iş göremezlik tazminatının davalı sigorta şirketinden temerrüt tarihi olan 13/09/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte alınarak davacıya verilmesine, birleşen davada maddi tazminat talebinin reddi ile, birleşen davada manevi tazminat davasının kısmen kabulü ile;
 40.000,00-TL manevi tazminatının kaza tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan alınarak davacıya verilmesine, fazlaya yönelik talebin reddine, karar verilmiştir.
@@ -121,6 +135,8 @@ Trafik kazası neticesinde maluliyete uğrayan kişinin, maluliyet oranının de
 1-) Davacı ve davalı ... A.Ş. tarafından istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2026/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200918500)
 
 Davacılar vekili özetle: Davacı ...'nun doğum yapmak için Ankara Dr. Sami Ulus Hastanesine başvurduğunu, davacı ile ilgili tüm takip işlemlerinin bu hastanede görevli ve davalıya sigortalı hekim Dr. ... tarafından gerçekleştirildiğini, davacının uzun süre suni sancı verilerek normal doğuma zorlandığını, 13/08/2013 tarihinde doğumun gerçekleştiğini, kötü tıbbi uygulama nedeni ile oksijensiz kalan küçük ...'nun özürlü olarak hayatını sürdürmek zorunda kaldığını beyan ederek; her bir davacı için ayrı ayrı 75.000,00 TL manevi tazminat ile 1.000,00 TL maddi tazminatın davalıdan alınmasına karar verilmesini istemiştir.
 
@@ -144,6 +160,8 @@ Ankara 9. Asliye Ticaret Mahkemesi'nin 2017/888E., 2020/752K. sayılı 21/12/202
 
 ## Antalya BAM 14. HD 2026/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204368700)
+
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde özetle; kazaya karışan ... plakalı aracın davalı şirket nezdinde 06.10.2017/2018 tarihlerini kapsayan zorunlu mali mesuliyet sigortası ile sigortalı olduğunu, kazanın meydana gelmesinde ... plakalı araç sürücüsünün kusurunun bulunmadığını, Antalya ...
 
 …
@@ -162,6 +180,8 @@ Asliye Ticaret Mahkemesi'nin ... esas sayılı dosyasındaki yaralanmaya ilişki
 …
 
 ## Ankara BAM 26. HD 2025/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177662000)
 
 Davacı vekili dava dilekçesinde;
 31.12.2017 günü saat 18.20 sıralarında davalı ...’ın sürücüsü, davalı ...'ın maliki olduğu ve davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın davacı yaya olarak karşıdan karşıya geçerken çarptığını, davacının yaralandığını, hastane raporu ile ilk etapta %8 oranında kalıcı maluliyeti oluştuğunun tespit edildiğini, davalıların zararlarından sorumlu olduğunu, yapılacak yargılama neticesinde fazlaya ilişkin hakları saklı kalmak üzere; bedelli askerlik ücret farkı, maaş zammı ve pozisyon farkının maddi karşılığı, iş göremezlik raporu uyarınca boşta kalınan her gün için kazanç kaybı, 11 ay boyunca kaza sebebiyle işe gidemediğinden gelir kaybı, kalıcı engel durumu sebebiyle daha düşük bir pozisyonda işe başlaması ile kaza sebebiyle kalıcı engelli raporu da gözetilerek; her türlü hastane, yol, ilaç, bakım, tedavi masrafları, maddi zararı ve çalışamadığı günler için kazanç kaybı ile işyeri statüsünde kaza sebebiyle değişkenlik gösteren maddi zararı için şimdilik 1.000,00 TL maddi tazminatın davalılardan ... ve ... yönünden kaza tarihinden, sigorta şirketi yönünden ise temerrüt tarihinden itibaren işletilecek ticari faizi ile birlikte, müteselsilen ve

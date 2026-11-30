@@ -41,6 +41,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.
 
 ## İstanbul BAM 14. HD 2021/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680538800)
+
 Bu çekin lehdarı olan ... şirketinin keşide tarihinde tasfiye halinde olması, çekin şirketin tasfiye memuru yerine müdürü tarafından ciro edilmesi imzaların istiklali ilkesi gereği keşideci açısından bağlayıcı değildir. Bu tür bir aykırılık ancak lehdar tarafından sonraki hamillere karşı açılacak menfi tespit ve istirdat davalarında ileri sürülebilir. Ancak çekin temel borçlusu olan keşideci, imza sahteliğini ileri sürmediğine göre anılan çek borcundan sorumlu olmaya devam edecektir. Nitekim, anılan çekin ihtiyati hacze konu edilmesi aşamasında dava dilekçesinin 8. paragrafında yapılan açıklamaya göre dava konusu çek imzalanarak diğer unsurları boş olarak verilmiştir. Çekin keşidecinin imzası bulunarak, diğer unsurları boş olarak tedavüle sokulmasında hukuka aykırı bir yön bulunmamaktadır. Diğer unsurların gen geç ibraz aşamasına kadar tamamlanması yeterli olup, çekin anlaşmaya aykırı doldurulduğu ancak kesin delillerle kanıtlanmalıdır. Somut olayda, çekin anlaşmaya aykırı doldurulduğuna ilişkin bir kanıt sunulmamıştır. Davalı çekin yetkili hamili olup çeki lehdar cirosuyla iktisap etmişitr.
 Lehdarın cirosu beyaz ciro olup, TTK'nın 790. maddesi gereğince davacının çeki beyaz ciro ile iktisap ettiği kabul edilmelidir. Anılan çekin haciz baskısı veya tehdidi veya hile altında alındığına ilişkin bir kanıt bulunmamaktadır. Çekin imzalanarak ...'a (fiili ortak olduğu ileri sürülen) teslim edilmiş olması, son cironun beyaz ciro olması dikkate alındığında sonuca etkili değildir. Çekin haksız olarak elden çıkmadığı dava dilekçesindeki anlatımlardan anlaşılmaktadır. TTK'nın 790. maddesinde bu halde de hamilin iktisabında ağır kusur veya kötü niyetinin kanıtlanması gerekmektedir. Ancak somut olayda, gerek dosya kapsamındaki deliller gerekse ceza yargılamasındaki delillerden davalının iktisabında ağır kusurlu veya kötü niyetli olduğunu kanıtlayan delil bulunmamaktadır.
 
@@ -66,6 +68,8 @@ Uyuşmazlık; takibe konu senedin anlaşmaya aykırı doldurulduğu ve bedelsizl
 
 ## Erzurum BAM 3. HD 2021/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693108800)
+
 Davacılar vekili dava dilekçesinde özetle; davacı ... Koop. Başkanlığı tarafından 2010 yılında ...
 
 …
@@ -78,11 +82,15 @@ Yargıtay 11. Hukuk Dairesinin 2020/2517 Esas- 2020/4051 Karar sayılı kararı 
 
 ## İstanbul BAM 16. HD 2020/2031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613082900)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava ;menfi tespit davasıdır. İstinaf incelemesine tabi tutulan karar ilk derece mahkemesinin 18/06/2020 tarihli " ihtiyati tedbire itirazı reddine" dair ara karara ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İhtiyati tedbire konu olan takip konusu bonoda davacının imza inkarı olmayıp, dava dışı kişi ile olan anlaşmasına aykırı doldurulduğu iddiasına dayanmaktadır. Dava dışı kişinin yazılı beyanı; kanunun aradığı anlamda yazılı delil değildir. Senedin kurucu unsuru olan keşideci imzası ikrar edilmiş olup, açığa atılan imzanın anlaşmaya aykırı doldurulduğu yönündeki iddianın ispatı kesin delille olmalıdır. Geçici hukuki koruma yargılaması açısından ispat vasıtalarına bakıldığında ;dava dışı kişinin yazalı beyanı dışında henüz bu yönde bir delil bulunmamaktadır. Bu nedenle ihtiyati tedbire vaki itirazın kabul edilmesi gerekirken reddedilmiş olması nedeni ile ilk derece mahkemesi ara kararına yönelik istinaf başvurusunun kabulüne karar vermek gerekmiştir.
 
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başvurusunun HMK 353/1-b-1 -2 maddesi gereğince KABULÜNE ; İstanbul 4. Asliye Ticaret Mahkemesi'nin 18/06/2020 tarih ve 2019/ 700 Esas sayılı " ihtiyati tedbire vaki itirazın reddine " dair ara kararının KALDIRILMASINA 2- İtiraz hakkında ; davalı yanın tedbir kararına yönelik itirazının KABULÜNE İstanbul 21. Asliye Ticaret Mahkemesi'nin 2019/316 D.iş sayılı tedbir kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/1261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585915000)
 
 …
 
@@ -93,6 +101,8 @@ Düzenlemenin amacı ; alacaklının verilmiş ihtiyati tedbir kararı nedeni il
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE 2-Davalı yanın istinaf başvurusunun KABULÜ ile ilk derece mahkemesi kararanının HMK 353/1-b-2 maddesi gereğince KALDIRILMASINA 3-İlk derece mahkemesine açılan davada A-Davanın REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620911100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, menfi tespit davası açan davacının senetteki imzayı inkar etmeyip, bedel dışındaki diğer unsurların sonradan doldurulduğunu, taraflar arasında bir hukuki ilişki bulunmayıp, senedin dava dışı şirkete cari hesaptan olan borcunun teminatı olarak verildiğini ileri sürdüğü, senedin ihdas kısmının boş olduğu, ispat yükünün davacıda olduğu, senedin teminat senedi olduğu konusunda yazılı bir belge ibraz edemediği, cari hesap borcunun 6 ay vadeli olarak ödenmesine ilişkin belgenin imzasız olduğu gibi dava konusu senetle ilgili teminat olarak verildiği yönünde bir ibarenin de olmadığı davacının iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf yoluna başvurulmuştur.
 
@@ -108,6 +118,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 13. HD 2019/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514172000)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; taraflar arasında borç ilişkisi bulunmaksızın imzalı ve boş alınan senedin anlaşmaya aykırı doldurulduğu iddiasına dayalı olarak İİK 72 maddesi uyarınca borçlu olmadığının tespiti talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi'nin 25/10/2018 tarih ve 1666 sayılı kararı ile düzenlenen iş bölümünün 16. Hukuk Dairesi iş bölümü 2/c. bendine göre; Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; c) İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 16. Hukuk Dairesi' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi' ne gönderilmesine karar verilmiştir.
 
 ## Konya BAM 6. HD 2019/283 K.
@@ -120,6 +132,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, takip konusu bononun açı
 
 ## İstanbul BAM 14. HD 2018/1480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457091100)
+
 İlk derece mahkemesince 24/05/2018 tarihli kararla; ihtiyati haciz isteminin kabulü ile 1.402.874,56 TL alacağın temini bakımından teminatsız olarak İİK'nın 257 vd. maddeleri uyarınca borçluların menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının, İcra İflas Kanunu'ndaki tahditler dairesinde ihtiyaten haczine karar verilmiştir.
 
 …
@@ -127,6 +141,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, takip konusu bononun açı
 İş bu bononun anlaşmaya aykırı doldurulduğuna yönelik itiraz sebeplerine gelince; İtirazda bulunan borçlu vekilinin dilekçesindeki diğer itiraz nedenlerinin işin esasına yönelik olup, menfi tespit ya da istirdat davasının konusunu teşkil edebileceği ve dava aşamasında dinlenebilecek nitelikte olduğu, İİK'nın 265. maddesinde sayılan itiraz nedenlerinden olmadığı, ihtiyati hacze itiraz aşamasında değerlendirilemeyeceği istikrarlı Yargıtay kararlarında vurgulanmıştır ( Emsal nitelikteki Yargıtay 11. HD 19/09/2016 tarih, 2016/8376-7358 E.K sayılı ilamı).
 
 ## İstanbul BAM 16. HD 2018/1206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408383700)
 
 Davacı vekili, müvekkilinin kendisine ait aracı 23/07/2010 tarihinde davalının çalıştığı ve fiilen yönettiği oto servisine tamir ettirmek istediğini, davalının aracın hasar ihbarının yapılması ve bunu kendisinin yapacağını söyleyerek müvekkilinden imzalı kağıt aldığını, ancak davalının daha sonra bu belgeyi bono haline dönüştürerek müvekkili hakkında icra takibi başlattığını, konu ile ilgili suç duyurusunda bulunduklarını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

@@ -21,7 +21,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/56 K.
 
-Davacılar vekili dava dilekçesinde; müvekkili ...'nın eşi ve diğer müvekkillerinin babası olan Veli Bozaba'nın rahatsızlığı nedeniyle 08.09.2003 tarihinde Konya Numune Hastanesine kaldırıldığını, yapılan tetkikler sonucunda koledokta genişlemesi ve taş olduğu düşüncesi ile 10.09.2003 tarihinde ameliyat olduğunu, bir süre hastanede kaldıktan sonra 27.09.2003 tarihinde taburcu edildiğini, şikâyetlerinin devam etmesi üzerine Başkent Üniversitesi Konya Uygulama ve Araştırma Hastanesine sevk edildiğini, 14.11.2003 tarihine kadar bu hastanede yattıktan sonra Meram Tıp Fakültesi Hastanesine yatırıldığını, tedavisi devam ederken ameliyatlı bölgede apse oluşması nedeniyle 18.11.2003 tarihinde vefat ettiğini, olayla ilgili olarak davalılar hakkında Konya 5.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759568700)
+
+Davacılar vekili dava dilekçesinde; müvekkili ...'nın eşi ve diğer müvekkillerinin babası olan ...'nın rahatsızlığı nedeniyle 08.09.2003 tarihinde Konya Numune Hastanesine kaldırıldığını, yapılan tetkikler sonucunda koledokta genişlemesi ve taş olduğu düşüncesi ile 10.09.2003 tarihinde ameliyat olduğunu, bir süre hastanede kaldıktan sonra 27.09.2003 tarihinde taburcu edildiğini, şikâyetlerinin devam etmesi üzerine Başkent Üniversitesi Konya Uygulama ve Araştırma Hastanesine sevk edildiğini, 14.11.2003 tarihine kadar bu hastanede yattıktan sonra Meram Tıp Fakültesi Hastanesine yatırıldığını, tedavisi devam ederken ameliyatlı bölgede apse oluşması nedeniyle 18.11.2003 tarihinde vefat ettiğini, olayla ilgili olarak davalılar hakkında Konya 5.
 
 …
 
@@ -36,6 +38,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 …
 
 ## Yargıtay HGK 2021/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720124200)
 
 Mahkemece 07.04.2004 tarihli duruşmada SSK ile davalı doktorlar hakkındaki davanın mahkemenin görevsizliği nedeniyle reddine, davalı şirket hakkındaki davanın ise tefrikine karar verilmiş olup eldeki davaya davalı şirkete karşı devam edilmiştir.
 
@@ -53,6 +57,8 @@ Davalı .... İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi vekil
 
 ## Yargıtay HGK 2015/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94954800)
+
 Davacılar, 09/09/2003 tarihinde meydana gelen trafik kazası neticesinde destekleri H.. B..’ın vefat ettiğini belirterek maddi ve manevi tazminat istemişlerdir.
 
 Davalılar ise istemin reddi gerektiğini savunmuşlardır.
@@ -67,6 +73,8 @@ Yukarıda (I) numaralı bentte açıklanan nedenlerle, davalı İ.. B..’in tem
 
 ## Yargıtay HGK 2013/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77245900)
+
 Mahkemece, davacı murisinin ölümüyle sonuçlanan tedavi sürecinde davalı doktorun kusurlu eylemlerinin bulunduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -78,6 +86,8 @@ Hukuk Genel Kurulu önüne gelen uyuşmazlık; husumetin tespitine ilişkin olup
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2012/710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77407700)
 
 Davacı ile davalı Dr........kararın tashihini talep etmiştir.
 
@@ -95,7 +105,9 @@ S O N U Ç : Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme 
 
 ## Yargıtay HGK 2012/379 K.
 
-Davaya konu olayda Sağlık Bakanlığı'na 5283 sayılı yasa uyarınca devredilen SSK hastanesinde görevli doktor olan davalı Celal Turan'ın yaptığı ameliyatın hatalı olduğu iddiasıyla tazminat istendiğine göre davanın davalı Celal Turan yönünden husumetten reddi gerekir. Mahkemenin bu yönü gözetmemesi bozmayı gerektirirse de davalı Celal Turan'ın temyiz itirazları daha önce reddedildiğinden bu davalının karar düzeltme isteminin HUMK'nun 440-442.maddeleri uyarınca kabulü ile kararın onun yararına da bozulması gerekmiştir …)
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53267000)
+
+Davaya konu olayda Sağlık Bakanlığı'na 5283 sayılı yasa uyarınca devredilen SSK hastanesinde görevli doktor olan davalı ...'ın yaptığı ameliyatın hatalı olduğu iddiasıyla tazminat istendiğine göre davanın davalı ... yönünden husumetten reddi gerekir. Mahkemenin bu yönü gözetmemesi bozmayı gerektirirse de davalı ...'ın temyiz itirazları daha önce reddedildiğinden bu davalının karar düzeltme isteminin HUMK'nun 440-442.maddeleri uyarınca kabulü ile kararın onun yararına da bozulması gerekmiştir …)
 
 …
 
@@ -103,17 +115,21 @@ SONUÇ: Davalı Sağlık Bakanlığı vekilinin temyiz itirazlarının kabulü i
 
 ## Yargıtay HGK 2006/111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77205700)
+
 Davalılar ise; Anayasa 129/5,657 Sayılı Yasa'nın 13. maddesi gereği idari yargı yerinde idare aleyhine açılması gerektiğini, hastanın ilk müracaat ettiği tarihte ameliyatta kullanılan mikroskop camı arızalı olduğundan Ankara hastanesine sevk edildiğini, 3 gün süren her türlü tetkik ve tahliller yapıldıktan sonra ameliyata karar verildiğini, idari soruşturmada doktor ihmali olmadığını, hastane ve ameliyathane şartlarının bu vakalara uygun olduğu sonucuna varıldığını, kusurları olmayan gerçek kişilerin kusuru olmadığını belirleyen savcılığın takipsizlik kararı verdiğini, bu tür ameliyatlar için yoğun bakım ( ünitesi bulunmasının zorunlu olmadığını ileri sürerek istemin reddedilmesi gerektiğini savunmuşlardır.
 
 Yerel mahkemece; Anayasa'nın 129/5 maddesi gereğince kamu görevlilerinin yetki ve görevlerini yerine getirirken işledikleri kusurlardan doğan tazminat davalarının kendilerine rücu edilmek kaydıyla ancak idare aleyhine açılabileceği, davalı kuruma izafe edilen eylemin tamamen idari nitelikte olduğu, 2577 sayılı İdari Yargılama Usulü Yasasının 2. maddesi hükmünce tam yargı davası olan bu davaya bakma görevinin idari yargı alanına girdiği, Ankara Büyükşehir Belediyesine yönelik davanın nitelik itibariyle idari yargının görev alanına girdiği için açılan davaya ait dava dilekçesinin bu davalı yönünden yargı yolu itibariyle, diğer davalılar yönünden ise husumet yokluğuna binaen reddine karar verilmiştir.
 
 …
 
-Davacılar, davalı Büyükşehir Belediyesinde davacılardan Selahattin Özcan’ın işçi olarak çalıştığını, rahatsızlanan eşinin daha öncede davalı Belediyeye ait hastanede ameliyat edildiğini, olay tarihinde yine aynı hastanede yoğun bakım ünitesi olmadığı halde, bu hastanede görevli doktor olan diğer iki davalı tarafından yapılan ameliyat sırasında öldüğünü, olayda hastanenin ağır ihmali olduğu iddiası ile tazminat talebiyle bu davayı açmışlardır.
+Davacılar, davalı Büyükşehir Belediyesinde davacılardan ...’ın işçi olarak çalıştığını, rahatsızlanan eşinin daha öncede davalı Belediyeye ait hastanede ameliyat edildiğini, olay tarihinde yine aynı hastanede yoğun bakım ünitesi olmadığı halde, bu hastanede görevli doktor olan diğer iki davalı tarafından yapılan ameliyat sırasında öldüğünü, olayda hastanenin ağır ihmali olduğu iddiası ile tazminat talebiyle bu davayı açmışlardır.
 
 Mahalli mahkemece, Büyükşehir Belediyesi hakkında idari yargıda dava açılması gerektiğinden, davalı doktorlara husumet düşmeyeceği gerekçesi ile davanın reddine karar verilmiş; davacı tarafın temyizi üzerine Yüksek 4. Hukuk Dairesince davalı Belediye hakkındaki davacı tarafın temyiz itirazları red edilerek, karar doktor olan iki davalı açısından bozulmuş, mahalli mahkemece eski kararda ısrar edilmiştir.
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -134,6 +150,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2026/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231630800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin estetik ve sağlık açısından zorunlu olan ameliyatının, davalı üniversiteye ait hastanede, davalı doktorlar tarafından gerçekleştirildiğini, ameliyatın başarısız geçtiğini, ameliyat sonrası ciddi sağlık sorunları ile karşılaştığını, tekrar ameliyat olmak zorunda olduğunu, sağlık sorunları nedeniyle işsiz kaldığını, hem bedenen hem de ruhsal olarak büyük bir çöküş yaşadığını, depresyona girdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 250,00 TL geçici iş göremezlik, 250,00 TL kalıcı iş göremezlik, 250,00 TL tedavi ve hastane giderleri, 250,00 TL yeni operasyon, işsizlik, yol ücretlerinden kaynaklı giderler olmak üzere 1.000,00 TL maddi ve 70.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -150,6 +168,8 @@ Kanunu'nun 13/1. maddesindeki yasal güvenceden yararlanmayacakları, bu durumda
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2026/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202842600)
 
 Davacı vekili; müvekkilinin burnundaki rahatsızlık nedeniyle davalılardan ...
 
@@ -168,6 +188,8 @@ Davacı vekili tarafından temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2025/4256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198763400)
+
 Davalılar cevap dilekçelerinde; ayrı ayrı davacının belirttiği komplikasyonların ve olumsuzlukların meydana gelmesinde kendilerinin bir kusuru olmadığını, davacının oluşabilecek rahatsızlıklar konusunda uyarıldığı ve yeterince bilgilendirildiği halde, gerekli özen ve ihtimamı kendisinin göstermediğini, davanın reddini talep etmişlerdir.
 
 …
@@ -182,6 +204,8 @@ Temyiz olunan, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/2673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151798700)
+
 Davalı ... vekili cevap dilekçesinde; davacıda gelişen komplikasyonda davalı doktorun kusurlu işlemi ve özensizliğinin bulunmadığını, davacının operasyon sonrası tek başına ayağa kalkmasını engelleyecek nitelikte denge problemi olduğu iddiasının gerçeği yansıtmadığını, talep edilen tazminat miktarının fahiş olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -193,6 +217,8 @@ Davalı ... vekili cevap dilekçesinde; davacıda gelişen komplikasyonda daval�
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı ... vekili ile davalı ... ile feri müdahil vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının 1 numaralı bendinin üçüncü paragrafında yer alan "işleyecek" ibaresinden sonra gelmek üzere "yasal faizi ile birlikte" ibaresinin eklenmesine ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 3. HD 2024/4285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125320900)
 
 Davacı vekili; müvekkilinin 19.09.2010 tarihinde davalı hastaneye başvurarak iki yıldır sürmekte olan bel ve sol bacak ağrısı nedeniyle tedavi olmak istediğini, yapılan tetkikler sonucu acil ameliyat olmasının önerildiğini ve ertesi gün ameliyata alındığını, ameliyattan sonraki gün iyi olduğu söylenerek çelik korse ile taburcu edildiğini ancak ağrılarının artarak devam etmesi üzerine tekrar hastaneye başvurduğunu ve yapılan tetkikler sonucu ilk ameliyatın başarısız olduğu anlaşıldığından 13.10.2010 tarihinde tekrar ameliyata alındığını, ameliyattan sonraki ikinci gün daha da ağırlaşarak yürümekte zorluk çekmeye başladığını, yapılan tetkikler sonucu ilk ameliyattan önce yarım santim olan omur açıklığının ikinci ameliyattan sonra iki santime çıktığının anlaşılması üzerine 15.10.2010 tarihinde üçüncü kez ameliyata alındığını, iyileşmemesine rağmen 29.10.2010 tarihinde hastaneden taburcu edildiğini, şiddetli ağrılarının devam etmesi üzerine davalıları aradığını ve kendisine 6 ay sonra düzeleceğinin ve günde iki kez ağrı kesici ve B12 vitamini içmesinin söylendiğini, bunlara rağmen iyileşmeyen müvekkilinin Irak'ta gitmiş olduğu hastanelerde yapılan tetkikler sonucu ameliyatının
 başarısız olduğunun anlaşıldığı, Maslak ...
@@ -212,6 +238,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/2258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098706000)
+
 Davacılar vekili, 27.08.2007 tarihli iş kazasında ağır derecede yanarak yaralanan murisleri ...'nin aynı gün sırasıyla Gebze Fatih Devlet hastanesine, Dr. Lütfi Kırdar Kartal Eğitim ve Araştırma Hastanesine, Cerrahpaşa Tıp Fakültesi Hastanesine ve ... Hastanesine sevk edildiğini burada 4 gün kaldıktan sonra da Gata Haydarpaşa Hastanesine sevk edildiğini ve 03.09.2007 tarihinde vefat ettiğini, bu süreçte tüm hastanelerdeki sorumluların gerekli özen ve dikkati göstermediğini hastane hastane dolaştırılırken tedavinin gecikmesi nedeniyle murislerinin vefat ettiğini, yanık oranı Cerrahpaşa Tıp Fakültesinde %50 olarak belirlenmişken Gata Haydarpaşa Hastanesinde %74 olarak tespit edildiğini, Cerrahpaşa Hastanesinde tedaviye hemen başlamayarak serviste yer olmadığı gerekçesiyle yanık tedavi ünitesi bulunmayan ...
 
 …
@@ -227,6 +255,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla, davalıl
 Mahkeme kararının hüküm fıkrasındaki 6 ncı bendin karardan tamamen çıkartılmasına, 7 nci bendinin de karardan tamamen çıkartılarak yerine “7- Karar tarihinde yürürlükte bulunan ...Ü.T. gereğince hesaplanan 9.200,00 TL vekalet ücretinin davacılardan alınarak davanın yargı yolu sebebiyle reddolunan davalı ... Üniversitesi Cerrahpaşa Rektörlüğü’ne verilmesine” söz ve rakamlarının yazılmasına, hükmün DÜZELTİLMİŞ BU ŞEKLİYLE ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088856500)
 
 Davacı vekili; müvekkilinin 2013 yılının Ocak ayının ilk haftasında kulağındaki rahatsızlık nedeniyle davalı hastaneye başvurduğunu, diğer davalı doktorun ameliyat olması gerektiğini bildirmesi üzerine ameliyat olmayı kabul ettiğini, 07.01.2013 tarihinde davalı doktor tarafından kulak ameliyatının gerçekleştirildiğini, ameliyat nedeniyle müvekkilinin yüz felci geçirdiğini, yüzündeki kaslarda ciddi bir hasar oluştuğunu, ameliyat sonrası davalı doktorun çözüm üretememesi üzerine müvekkilinin başka bir hastaneye başvurduğunu, ameliyatı sırasında sinirinin kesildiğini ve yüz felcinin oluştuğunu öğrendiğini, davalı doktorun vekalet ilişkisi gereği özenli davranmadığını ve kusurlu olduğunu, bunun sonucunda maddi ve manevi zarara uğradığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00 TL maddi ve 150.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini, 6098 sayılı Türk Borçlar Kanununun 76 ncı maddesi gereğince 50.000,00 TL geçici ödemeye karar verilmesini talep etmiş, 15.02.2021 tarihli ıslah dilekçesi ile maddi tazminat talebini artırarak toplam 336.211,49 TL'nin olay
 tarihinden yasal faizi ile tahsilini talep etmiştir.
@@ -245,6 +275,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/2204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095550600)
+
 Davalı ...
 
 …
@@ -257,6 +289,8 @@ somut ve anlaşılır izahının bulunmadığı, mahkememizce benimsenen ve yete
 Davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/11009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114359800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 30.09.2009 tarihinde Tatvan Devlet Hastanesinde göz doktoru olarak görev yapan davalı tarafından katarakt ameliyatının yapıldığını, ameliyat esnasında retinaya zarar verilmesi nedeniyle görme işlevini tamamen kaybettiğini, kornea nakli yapılması gerektiğini, davalının kusurlu davranışı nedeniyle zarar gördüğünü beyan ederek fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL maddi tazminat, 100.000,00 TL manevi tazminatın davalıdan tahsilini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2022/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768412500)
+
 Davalı vekili cevap dilekçesi ile; davacı ...'ın müvekkili bankanın Kanalköprü/Adana Şubesi müşterilerinden ... ...'ın borçlarına 01.04.2013 tarihinde 20.000,00.TL limitle müteselsil kefil olduğunu, söz konusu kefaletinden kaynaklı borcunu ödemek istediğinin 10.07.2015 tarihli dilekçesi ile bankaya ileterek kendi özgür iradesi ile gerekli ödemeyi yaptığını, öncelikle zamanaşımı itirazları bulunduğunu, davalı kendi iradesi ile söz konusu krediye müteselsil kefil olduğunu ancak evli olduğunu müvekkili bankaya kredi tahsis aşamasında iletmemiş olduğunu, ödeme tarihinden uzun bir süre sonra işbu davanın açılması davalının tamamen kötü niyetli olarak işbu davayı açtığının açık göstergesi olduğunu, bu nedenlerle bankanın aleyhine açılan usul ve yasaya aykırı davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Somut olayda, kredi asıl borçlusunun temerrüde düşmesi üzerine davalı ban
 
 ## İstanbul BAM 12. HD 2022/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760075000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafça açılan menfi tespit davasında, satışın durdurulması talebine konu taşınmazların dava konusu olmadığı, İİK.nın 72/3 gereği takipten sonra açılan menfi tespit davasında takibin durdurulmasına karar verilemeyeceği ve satışın durdurulması talebinin takibin durdurulması talebi mahiyetinde olduğu gerekçesiyle ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -49,7 +53,9 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbir talep eden davacı ve
 
 ## Bursa BAM 5. HD 2022/552 K.
 
-Davacı vekili dava dilekçesi ile, Ahmet Şimşek'in borçlu Murat Çınar ile T.Vakıflar Bankası T.A.O. Bilecik Şubesi arasında akdolunan kredi genel sözleşmesini müteselsil kefil olarak imzaladığını ve müvekkilinin maliki bulunduğu Bilecik İli, Osmaneli İlçesi, Haceloğlu Mah. 371 ada, 11 parsel sayılı taşınmaz üzerindeki mesken niteliğinde 1 ve 4 nolu bağımsız bölümler üzerine borçlu Murat Çınar'ın borçlarına teminat olarak T.Vakıflar Bankası T.A.O. lehine ipotek tesis edildiğini ve alacaklı banka tarafından müvekkili davacı hakkında Bursa 6.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771592700)
+
+Davacı vekili dava dilekçesi ile, ...'in borçlu ... ile T.Vakıflar Bankası T.A.O. Bilecik Şubesi arasında akdolunan kredi genel sözleşmesini müteselsil kefil olarak imzaladığını ve müvekkilinin maliki bulunduğu Bilecik İli, Osmaneli İlçesi, Haceloğlu Mah. 371 ada, 11 parsel sayılı taşınmaz üzerindeki mesken niteliğinde 1 ve 4 nolu bağımsız bölümler üzerine borçlu ...'ın borçlarına teminat olarak T.Vakıflar Bankası T.A.O. lehine ipotek tesis edildiğini ve alacaklı banka tarafından müvekkili davacı hakkında Bursa 6.
 
 …
 
@@ -77,6 +83,8 @@ Dilekçede 55.615,08 TL'nin gelecek celseye kadar ödeneceği belirtilmiştir. I
 
 ## İstanbul BAM 43. HD 2022/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762579300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Asıl dava, dava dışı ...'ın asıl borçlu olduğu ... Kredisi Sözleşmesi'ne davalının kefil olduğundan bahisle kredi alacağının tahsili için başlatılan icra takibine davalı yanın itirazının iptali isteminden ibaret olup, birleşen dava ise söz konusu takip dosyası nedeniyle asıl dava davalısının menfi tespit isteminden ibarettir.
 
 …
@@ -89,6 +97,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı/temlik alan birleşen dosya davalısı ... vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758331500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ...
 
@@ -105,6 +115,8 @@ Dava konusu Eskişehir 6.İcra Müdürlüğü'nün 2017/7573 esas sayılı dosya
 İstinafa başvuran davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735044500)
 
 CEVAP : Davalı vekili, kefalet sözleşmesinin TBK 583 şartlarına uygun olduğunu, istirdat davasında kötü niyet tazminatına hükmedilemeyeceğini ileri sürerek davanın reddine karar verilmesini istemiştir.
 
@@ -139,6 +151,8 @@ Esas sayılı icra takip dosyalarına ilişkin açılan itirazın iptali davalar
 
 ## İzmir BAM 17. HD 2022/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733568000)
+
 Davalı vekili cevap dilekçesi ile özetle;
 4721 sayılı TMK'nın 194. maddesinde “eşlerden biri diğer eşin açık rızası bulunmadıkça aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz” düzenlemesinin bulunduğunu, aile konutu iddiasıyla ipoteğin fekkine ilişkin davalarda Aile Mahkemelerinin görevli olduğunu, kabul anlamına gelmemek üzere kefalette ve ipoteğin tesisinde eş rızası bulunmaması nedeniyle geçersizlik iddiasının malik olmayan eş veya kefil olduğu öne sürülen kişinin eşi tarafında ileri sürülebileceğini, oysa bu iddiaların ipotek veren ve kefil olduğu ileri sürülen ... tarafından ileri sürüldüğünü, davacının aktif husumet ehliyetinin bulunmadığını, müvekkili bankanın Hatay/İzmir şubesiyle dava dışı kredi müşterisi ... arasında genel nakdi ve gayri nakdi kredi sözleşmesinin, ticari kredi kartı/business card kredi sözleşmesinin imzalandığını ve kredilerin kullandırıldığını, kredilerin teminatları arasında davacıya ait “pide salonu” niteliğindeki taşınmazın da bulunduğunu, bu taşınmaz üzerine ...'ın bankaya karşı doğmuş ve doğacak tüm borçlarını karşılamak üzere 1. dereceden 170.000,00.TL tutarlı ipotek kurulduğunu, kredi müşterisi ...'ın kredi
 borcunu ödememesi üzerine borçlu ve kefillere İzmir 17.
@@ -170,6 +184,8 @@ Ankara 2. İcra Müdürlüğünün 2016/5512 sayılı icra takip dayanağı gene
 
 ## İstanbul BAM 16. HD 2021/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704840100)
+
 MAHKEME KARARI; İstanbul 4. Asliye Ticaret Mahkemesi'nin 16/06/2021 tarihli 2020/12 Esas, 2021/401 Karar sayılı kararıyla; "TBK madde 581 ve devamı maddelerine göre eşin rızasının kefil olabilme ehliyetinin özel koşulu olduğunu, somut olayda, dava konusu icra kefaletine eş rızası bulunmadığından geçersiz olmakla birlikte icra kefaletinin geçersizliğinin davalı alacaklıya karşı ileri sürülemeyeceğini, kefalet ilişkisinin davacı üçüncü kişi ... ile borçlular ... ve ... Ltd. Şti arasında kurulmuş olduğundan icra kefaletinin iptali talebi ancak borçlulara karşı ileri sürülebilir. Bu nedenle davacı tarafın kefaletin iptali talebinin ve buna bağlı olarak yöneltilen istirdat ve tazminat taleplerinin pasif husumet yokluğundan reddi gerektiği" gerekçesiyle; Davanın reddine, davalının tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -177,6 +193,8 @@ MAHKEME KARARI; İstanbul 4. Asliye Ticaret Mahkemesi'nin 16/06/2021 tarihli 202
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-4 maddesi gereğince, İSTANBUL 4. ASLİYE TİCARET MAHKEMESİ'nin 16/06/2021 tarihli 2020/12 E. - 2021/401 K. sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2021/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695332900)
 
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ:Dava genel kredi sözleşmesinden kaynaklanan takipten dolayı borçlu olunmadığına ilişkin açılan menfi tespit davasıdır.Mahkemece davacının çek tazmin kredisi yönünden borçlu olmadığı kredi kartı borcu yönünden borçlu olduğuna karar verilmiş olunup bahse konu karara karşı yalnızca davalı tarafından istinaf yasa yoluna baş vurulduğu görülmüştür.Davacı, Kayseri Genel İcra Dairesi'nin ...Esas sayılı dosyasına dayanak olan GKS'de kefil konumundadır.
 Davacının kefaletini düzenleyen 15.maddenin incelenmesinde, davacının kefil olduğu meblağın, kefalet tarihinin ve müteselsil kefalet türünün ve kefalet tarihinin el yazısı ile yazılıp imalandığı, uyaptan temin edilen nüfus kaydına göre davacının kefalet tarihinde bekar olduğu, dolayısı ile TBK'nun 583.maddesinde düzenlenen kefaletin geçerlilik şartlarının yerine geldiği yani davacının usulüne uygun bir şekilde kefil olduğu görülmüştür ve davacı imzasını inkar etmemektedir.Davalı banka Kayseri Genel İcra Dairesinin ...Esas sayılı takip dosyasında ...-...-...--...-...-...-...-...-...-...-... numaralı çek yaprakları için her bir çekin ödeme tarihinden başlamak üzer her bir çek için asıl alacak, işlemiş faiz ve BSMV talep edildiği görülmüştür.
@@ -203,6 +221,8 @@ Genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan i
 Ankara 11. Asliye Ticaret Mahkemesi'nin 22/10/2019 tarih ve 2018/686 Esas 2019/824 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2021/1640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718086700)
 
 Davacı vekili, müvekkilinin dava dışı 3.şahıs ... ...'e, davalı bankanın Adana/Yavuzlar şubesinden kullanacağı tarımsal kredi için kefil olduğunu, tarımsal kredi olduğu için şartların daha iyi olduğunu düşünen müvekkilinin, davalı banka tarafından gerekli açıklamalar yapılmadan ve sonuçlarının ne olacağı hatırlatılmadan, iradesi sakatlanarak ve yanıltılarak müteselsil kefil yaptırıldığını, Adana İli, Seyhan İlçesi, ...Mah., ...Parselde adına kayıtlı olan taşınmazı üzerine ipotek konulduğunu, 03/07/2015 tarihinde yapılan bu işlemlerden sonra aynı gün dava dışı ... ...'e banka tarafından 81.000,00.TL tutarında kredi kullandırıldığını, en son Mayıs ayında başka bir sözleşme nedeniyle yapılmış olan fazla ödemelerin bu krediye aktarıldığını, ve 81.000,00.TL'lik kredinin geri ödemesinin tamamlandığını, müvekkilinin banka şubesine gittiği ve ipoteğin kaldırılmasını talep ettiğini, 126.900,00.TL'lık kredi borcunun ödenmesi halinde ipoteğin kaldırılacağının söylendiğini, kefillik nedeniyle müvekkilinin bakiye borcunun 101.730,00.TL'lik olduğunu yazılı olarak bildirildiğini, asıl borcun sona erdiğinde kefaletin de sona erdiğini, 25/05/2015 tarihli Genel Kredi Sözleşmesi'nde imzasının
 olmaması nedeniyle ipotek dayanağının bulunmadığı, dava dışı 3.kişinin ipotek edilmiş taşınmazları bulunduğundan öncelikle bu taşınmazların paraya çevrilmesinin gerektiğini, müvekkilinin borçlu olmadığının tespitine, müvekkili adına kayıtlı Adana İli, Seyhan İlçesi, ...

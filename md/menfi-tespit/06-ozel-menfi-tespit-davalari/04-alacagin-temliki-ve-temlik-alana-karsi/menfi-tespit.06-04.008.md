@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2026/297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202405900)
+
 Davacı vekili; davalılar ... ile ...'in davacı müvekkilinin öz çocukları olduğunu, müvekkilinin eşinin vefatından sonra mal varlığını yöneterek çocukları ile paylaştığını, davalı ...'ın iflas ettiğini, davalı ...'ın okuma yazma bilmeyen müvekkilinin el ürünü olduğunu iddia ettiği bono karşılığında müvekkilinden para istediğini, müvekkilinin vermemesi üzerine bonoyu kız kardeşi olan diğer davalı ...'e ciro ile icra takibine konu edildiğini, müvekkilinin davalı ...'a herhangi bir borcunun olmadığını, okuma yazma bilmediğini ve böyle bir senet imzalamadığını, davalı ... hakkında yağma ve evrakta sahtecilik suçlamasından dolayı ağır ceza mahkemesinde dava açıldığını, belirterek müvekkilinin borçlu olarak göründüğü 300.000.000.000 TL (300.000,00 YTL) bedelli 10/01/2004 tarihli 25/02/2004 vadeli Ankara 11.İcra Müdürlüğünün 2004/8096 esas sayılı takip dosyasına konu bono nedeniyle davalılara borçlu olmadığının tespitine, tahsil olunan paraların avans faizi ile birlikte tahsiline, müvekkilinin uğradığı maddi zarardan dolayı 1.000,00 YTL, manevi zarardan dolayı 20.000,00 YTL'nin davalılardan yasal faizi ile birlikte müştereken ve müteselsilen tahsiline, haksız ve kötü niyetli takip
 alacaklısı davalı ...'in alacağın %40'dan az olmamak üzere icra inkar tazminatına mahkum edilmesini, talep ve dava etmiştir.
 
@@ -34,6 +36,8 @@ alana ödenmesine, fazlaya ilişkin talebin reddine karar verilmiş, davalı ...
 
 ## İstanbul BAM 44. HD 2026/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196136400)
+
 Davalı ... ... A.Ş.vekili cevap dilekçesinde özetle; Davalı şirketin işbu davaya konu, 21/07/2012 keşide tarihli, davacılardan ...... .Ltd.Şti. keşideli ve 16.800,00.-TL bedelli çeki , diğer davalı, ... ...
 
 …
@@ -45,6 +49,8 @@ Davacı vekili dava dilekçesinde özetle; Davaların davalı ... ... Ltd.Şti n
 Açıklanan gerekçeler ile davacı ve davalılar vekillerinin istinaf istemlerinin ayrı ayrı Kısmen Kabulüne, İstanbul 10. Asliye Ticaret Mahkemesinin 02/07/2025 tarih, 2014/393 E., 2025/587 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince kaldırılmasına, ancak belirtilen hususlar yeniden yargılamayı gerektirmediğinden yeniden esas hakkında hüküm kurulmasına karar vermek gerekmiş, ayrıca Dairemizce HMK 355. Madde gereğince resen yapılan incelemede; İstanbul 6. İcra Müdürlüğü'nün ... Esas sayılı icra dosyasında, davacı ... Ltd. Şti. Tarafından, 04/09/2012 tarihinde 22.438,55 TL yatırıldığı, mahkemece 3 numaralı hüküm 2. Paragrafta icra dosyasında davacıdan tahsil edilen tüm paraların davacıya istirdadı şeklinde infazı mümkün olmayan şekilde karar verildiğinden, hükmün düzeltilerek, kazanılmış haklar da korunarak; " İstanbul 6. İcra Müdürlüğü'nün ... Esas sayılı icra dosyasında, davacı ... Ltd. Şti. Tarafından yatırılan 22.438,55 TL'nın temlik alan ... A.Ş.'den istirdadı ile davacıya ödenmesine" karar vermek gerekmiştir.
 
 ## İzmir BAM 11. HD 2026/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194460900)
 
 Somut olayda, dava dışı .... ile temlik eden .... arasında 04/05/2004 tarihli Genel Kredi Sözleşmesinin imzalandığı ve kredi asıl muhatabında söz konusu sözleşme kapsamında bankadan taksitli ticari kredi kullanıldığı, davacı yanın söz konusu sözleşeme 5.000,00 TL bedel üzerinden müteselsil kefil olduğu, borcun ödenmemesi üzerine kredi hesabı kat edilerek kredi ve mevduat hesabı alacağı temelinde alınan ihtiyati haciz kararı kapsamında asıl borçlu ile davacının da içinde bulunduğu şekilde diğer müteselsil kefiller aleyhine İzmir 7. İcra Müdürlüğünün 2012/6168 esas sayılı dosyası üzeriden ilamsız takip başlatıldığı, takip dayanağının "15/05/2012 tarihli taksitli kredi ve mevduat hesabı olarak" belirtildiği, söz konusu icra dosyasının davalı yana temlik edildiği, davacı yanca icra dosyasına .... aracılığı ile 31/07/2015 tarihinde 18.100,00 TL para gönderildiği, davacı yanca İzmir 6.
 İcra Hukuk Mahkemesinin 2015/59 esas sayılı dosyası üzerinden ödeme emrine yapılan itirazın tebliğinden itibaren 7 günlük süre içinde iptal/kaldırma talep edilmediğinden haciz kaldırma ve ödenen tutarın iadesine yönelik talebin reddine ilişkin kararın şikayetinin yapıldığı, adı geçen mahkemece 2015/141 Karar sayılı ilam ile talebin reddine karar verilmiş ise de Yargıtayca hükmün incelenmesinde şikayetin kabulü gerekirken reddinin yerinde olmadığı belirtilerek hükmün bozulmasına karar verilmesi üzerine davacı yanca ödenen tutarın ödeme tarihinden itibaren iadesine yönelik iş bu istirdat davası açıldığı, kaldırma ilamı öncesi yukarıdaki şekilde davanın kısmen kabulü yönünde verilen kararın davalı yanca istinaf edilmesi üzerine İDM'ce istinaf ilamında belirtilen belgelerin dosyaya ibrazı için verilen süreler neticesi elde edilen delil durumu karşısında önceki verilen hüküm benimsenerek davanın reddine yönelik verilen kararın bu sefer davacı yanca istinaf edildiği anlaşılmıştır.
@@ -69,6 +75,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İzmir BAM 11. HD 2026/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191465700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalının kredi borcunu temlik aldığı ....A.Ş'nin Mahkeme'ye hitaben 07.01.2023 tarih ve 2022-74550911 sayılı yazısıyla dava dışı ... Şti'nin ....
 
 …
@@ -80,6 +88,8 @@ Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; kredi sözle
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1931 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184370900)
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava; temlik eden banka ile dava dışı asıl borçlu ... Giyim San.ve Tic. Ltd. Şti.arasında akdedilen, davalının müteselsil kefil olduğu genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptaline ve davacı lehine icra inkar tazminatına hükmedilmesine karar verilmesi talebine ilişkindir. Mahkemece yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş, karara karşı davacı vekili tarafından gayri nakdi alacağın depo edilmesi talebinin de kabul edilmesi gerekçesiyle istinaf başvurusunda bulunulmuştur.Yargıtay Hukuk Genel Kurulunun 2018/19-689 Esas, 2018/1624 Karar ve 06.11.2018 tarihli kararında da belirtildiği üzere kefillerin gayri nakdi kredinin deposundan sorumlu tutulabilmeleri için kefalet sözleşmesinde açık hüküm bulunması gerekmekte olup aksi takdirde kefillerden, gayri nakdi kredi alacağının depo edilmesi talep edilemeyecektir.
 Dava konusu genel kredi sözleşmesinde kefillerin gayri nakdi kredi alacağının deposundan sorumlu olduğuna dair açık bir hüküm bulunmadığından ve davalının söz konusu alacaktan sorumlu olmadığı bekletici mesele yapılan ve taraflar arasında görülen menfi tespit davasında da hüküm altına alınarak kesinleştiğinden davacı vekilinin aksi istinaf sebebi yerinde görülmemiştir. Sonuç itibariyle; ilk derece mahkemesi hüküm ve gerekçesinde usul ve yasaya aykırılık bulunmadığı gibi kamu düzenine aykırılık da saptanmadığından, davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
@@ -99,6 +109,8 @@ Tarafların istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 12. HD 2025/1855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183917900)
+
 İLK DERECE MAHKEME KARARI : İstanbul 21. Asliye Hukuk Mahkemesi'nin 16/06/2016 Tarih ve 2014/378 E. 2016/231 K. sayılı görevsizlik kararı üzerinemahkemece; davanın niteliği ve talebin ileri sürülüş şekli bakımından icra takip dosyası kapsamında alacaklı olduğunu ispat yükünün davalıda olduğu, bu kapsamda ispat yükü kendisinde olan davalıya davacı ile akdedilen sözleşmeleri sunmak üzere kesin süreler verildiği ve dava dışı temlik eden...i Bankası'na da sözleşmeleri göndermek üzere müzekkereler yazıldığı, davalı-temlik alan yanca sözleşmeler sunulmadığı gibi, dava dışı temlik eden-bankaya yazılan müzekkerelere de olumsuz cevap verildiği, bilirkişi raporuna göre İstanbul 6. İcra Dairesi'nin... Esas sayılı (Eski Esas no: ... Esas) dosyasından takip tarihi olan 06.08.2007 tarihi itibarıyla 1.012,31-TL alacak talep edebileceği, ancak davalının icra takibinde 60.481,28 TL'lik talepte bulunduğu, bu haliyle yapılan değerlendirmede davacının (60.481,28-TL - 1.012,31-TL=) 59..468,97 TL yönünden dava açmakta haklı ve hukuki yararının bulunduğu gerekçesiyle davanın kısmen kabulü ile davacının davalıya İstanbul 6.
 İcra Dairesi'nin... sayılı dosyasından 59.468,97 TL yönünden borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine, kötü niyet tazminatı isteminin reddine karar verilmiştir.
 
@@ -107,6 +119,8 @@ Tarafların istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184214400)
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır.Dava, İstanbul 8 İcra Müdürlüğünün ... Esas (eski esas:...) esas sayılı icra takibine konu borcun kefil olarak imzasının bulunmadığı genel kredi sözleşmesinden kaynaklandığını ileri sürerek borçlu olmadığının tespiti ile yapılan ödemelerin istirdadı istemine ilişkindir.Mahkemece, davanın reddine, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur. Davaya konu İstanbul 8 İcra Müdürlüğünün ... Esas (eski esas:...) esas sayılı icra takibine konu borcun takip dayanağının 13/12/2009 tarihli kredi sözleşmesinden kaynaklandığı belirtilmiştir.Davacının kefil olarak imzaladığı sözleşmelerden sonra düzenlenen ve davacının kefaletinin bulunmadığı sözleşmeler kapsamında kullandırılan kredilerden dolayı davacının sorumlu olduğundan söz edilemez. (Yargıtay 11 HD. 'nin 03/03/2022 tarih ve 2020/5240 Esas - 2022/1469 karar sayılı kararı ve Yargıtay 19.
 HD. 'nin 2016/771 Esas - 2016/5205 Karar sayılı kararı benzer mahiyettedir.) İtirazın iptali davası takip hukukuna sıkı sıkıya bağlı olduğu, davaya konu icra takibinde takip dayanağının 13/12/2009 tarihli kredi sözleşmesi olduğunun belirtildiği, bu durumda mahkemece, davalı tarafa temlik eden dava dışı ... Bankası A.Ş. ile dava dışı ... Yapı Malz. Gıda Nak. Maden San. Tic. Ve Ltd. Şti. Arasında imzalanan 13/12/2009 tarihli .... Aslı veya onaylı suretinin tamamının getirtilerek bu sözleşmede davacının kefil olarak imzasının olup olmadığı ve icra takibine konu borcun hangi ....
@@ -117,6 +131,8 @@ Ne istinaden kullandırılan krediden kaynaklandığı, icra takibine konu borcu
 Davacının istinaf başvurusunun KABULÜ ile; -İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 13/05/2022 Tarih ve 2019/13 Esas - 2022/310 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189955400)
 
 GEREKÇE: Dava; mülkiyetin saklı tutulması kaydıyla araç satış sözleşmesi kapsamında davalı tarafından davacıya satılan aracın bedelinin ödenmesine rağmen mülkiyeti muhafaza kaydının kaldırılmadığı iddiası ile davacının davalıya borçlu olmadığının tespitine, söz konusu mülkiyeti muhafaza kaydının kaldırılmasına karar verilmesi davasıdır. İlk derece mahkemesince davanın kabulüne karar verilmiş, davalı vekili tarafından yukarda yazılı sebepler ile istinaf başvurusunda bulunulmuştur.İstinafa gelen uyuşmazlık temelde, taraflar arasındaki Mülkiyetin Saklı Tutulması Kaydıyla Satış Sözleşmesine göre davacının davalıya borcu olup olmadığı, sözleşme konusu borcun ödenip ödenmediği noktasındadır.Davacı ile davalı arasında, ... plaka sayılı araca ilişkin Büyükçekmece Noterliği 13.02.2018 tarihli ... yevmiye numaralı Düzenleme Şeklinde Mülkiyetin Saklı Tutulması Kaydıyla Satış Sözleşmesi imzalanmış olup, Büyükçekmece 7. Noterliği Mülkiyeti Muhafaza Sicil Defterine 15.02.2018 tarihinde tescil edilmiştir.
 Sözleşmeye göre aracın satış değerinin 160.000,00 TL olduğu, 70.000,00 TL peşin ödendiği, kalan 90.000,00 TL borcun, sözleşmede belirtilen vade tarihli, 13.02.2018 tanzim tarihli her biri 3.750,00 TL tutarlı 24 adet senetle ödeneceği hususlarında ihtilaf bulunmamaktadır. Davacı tarafından dosyaya sunulan dekontlarda, 30.03.2018 vade tarihli senet dışındaki senetlere ilişkin ödemelerin yapılmış olduğu, 30.03.2018 vade tarihli senedin ise iptal edilmiş olduğu görülmüştür. Her ne kadar davalı taraf, davacı tarafın, grup firmaları olan dava dışı .... A.Ş. ile yapmış olduğu taşıma sözleşmesi kapsamında, sözleşmeyi haksız feshederek, sözleşmeye göre ödemesi gereken cezai şartı ödemediğinden, ibra edilmediği iddia etmişse de, taraflar arasındaki Mülkiyetin Saklı Tutulması Kaydıyla Satış Sözleşmesinde böyle bir düzenlemenin bulunmadığı, sözleşmede yazılı şartlarda yazılı bedel karşılığında mülkiyeti saklı tutmak şartı ile karşı tarafa satıp teslim edilmesi, Sözleşmenin 6. Maddesinde, borcun tamamı ödendiğinde, alıcının ibra edileceğinin düzenlenmesi karşında artık davalının ayrıca dava dışı ... firmasına ait borcu ödemesi gerektiğine ilişkin aksi yöndeki savunmalarına itibar edilmemiştir.
@@ -144,6 +160,8 @@ Bu itibarla, davanın açılmasından sonra ilk derece mahkemence yapılan yarg�
 
 ## İstanbul BAM 13. HD 2025/1617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179830700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili aleyhine davalı tarafça 05.07.2018 tarihinde, İstanbul 30.İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlatıldığını, davalı tarafça, ilamsız takibe konu borcun sebebi olarak 29.05.2017 tarihli ... No'lu Fatura, 31.05.2017 tarihli ...
 
 …
@@ -160,6 +178,8 @@ Esas sayılı dosyasına ödemek zorunda kaldığı, 52.611,18 TL'nin davalı ya
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184651100)
 
 Davacı vekili dava dilekçesinde; müvekkili hakkında davalı tarafça İstanbul 9. İcra Müdürlüğü'nün..., İstanbul 37. İcra...E.
 
@@ -180,6 +200,8 @@ Davalı vekilinin istinaf isteminin KISMEN KABULÜNE, 2-İstanbul 9. Asliye Tica
 
 ## İstanbul BAM 16. HD 2025/1347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182379400)
+
 Davalı (Temlik eden) ... AŞ vekili cevap dilekçesinde özetle; müvekkili olduğu banka aleyhine ikame olunan haksız davada öncelikle husumet itirazlarının olduğunu, dava dilekçesinde söz konusu çeklerden kaynaklı takip dosyasının ...
 
 …
@@ -192,6 +214,8 @@ Varlık Yönetim AŞ vekili, yargılama giderleri ve vekalet ücreti yönünden 
 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, temlik alan davalı ... Varlık Yönetim AŞ vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167643000)
 
 GEREKÇE: Dava, bedelsiz kaldığı halde temlik eden davalı bankaya devredildiği ileri sürülen çekler nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.Davacı tarafça mal satışı karşılığı avans olarak verildiği ileri sürülen dava konusu 4 adet çek karşılığında davalı ... ... şirketi tarafından mal teslimi yapılmaması nedeniyle çeklerin bedelsiz kaldığı ileri sürülerek menfi tespit istemiyle işbu dava açılmıştır. Mahkemece yapılan yargılama sonucunda yukarıda özetlenen gerekçeyle davanın kabulüne karar verilmiş olup, hüküm temlik alan ...Yönetim tarafından istinaf edilmiştir.Somut olayda; davacı şirket ile davalı ... şirketi arasındaki ticari ilişkide ... şirketinin teslim edeceği mallara karşılık olmak üzere dava konusu çeklerin de aralarında bulunduğu çeklerin davacı tarafından avans olarak davalı ... şirketine verildiği, ... şirketince davacıya taahhüt edilen mal tesliminin yapılmadığı ve bu nedenle çeklerin bedelsiz kaldığı ileri sürülmüştür.
 Uyuşmazlık, bedelsizlik iddiasının çekleri ... şirketine kredi kullandıran ve çekleri de kredi borcuna mahsuben ciro ile devralan davalı bankaya ve dolayısıyla kredi alacağını bankadan temlik alan davalıya karşı ileri sürülüp sürülemeyeceği hususuna ilişkindir. HMK'nın 125. maddesinde; davanın açılmasından sonra, davalı tarafın dava konusunu üçüncü bir kişiye devretmesi halinde davacının seçimlik hak kapsamında devreden tarafla olan davasından vazgeçerek, dava konusunu devralmış olan kişiye karşı davaya devam edebileceği ya da davasını devreden taraf hakkında tazminat davasına dönüştürebileceği hüküm altına alınmıştır.

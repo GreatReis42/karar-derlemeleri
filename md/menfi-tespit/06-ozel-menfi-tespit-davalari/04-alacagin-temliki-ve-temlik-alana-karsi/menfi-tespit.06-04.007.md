@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207593900)
+
 Davalı vekili cevap dilekçesinde özetle, müvekkilinin "Alacağın Devri Sözleşmesi" ile .... İcra Müdürlüğü'nün ...
 
 …
@@ -118,6 +120,8 @@ Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESAST
 
 ## İstanbul BAM 16. HD 2026/626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203613400)
+
 Davacı vekili dava dilekçesinde; Müvekkili tarafından keşide-ciro edilen dava konusu çeklerin yapılan anlaşma gereği satın alınacak mallara karşılık davalı ...ye verilmiş olduğunu, sözleşmeye göre satın alınan malların tesliminin gerçekleşmediğini, herhangi bir fatura kesilmediğini, davalı firmanın İstanbul 1.
 
 …
@@ -147,6 +151,8 @@ Dairemizce yapılan istinaf incelemesi neticesinde 07/02/2025 tarihli ... Esas v
 
 ## Sakarya BAM 7. HD 2026/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202297900)
+
 Davalı vekili cevap dilekçesinde özetle; davacı vekili tarafından açılan dava hukuki mahiyeti açısından menfi tespit davası olduğunu, İİK m.72 hükmüne göre icra takibinden sonra açılan bir menfi tespit davası söz konusu olduğundan borcun tamamen kapanması ve bundan sonra %15 teminatla tedbir kararının alınması gerektiğini, dava dosyasına dayanak gösterilen Kocaeli İcra Dairesi 2022/52830 dosyasına herhangi bir borç ödemesi gerçekleştirilmediği bu yüzden davacı tarafın takibin durdurulması talebinin reddi gerektiğini, davacı vekili Özgürmak Makina İnş. Taah.
 
 …
@@ -160,6 +166,8 @@ Noterliğinin 08.09.2014 tarih ve 20802 yevmiye sayılı ihtarıyla kat edildiğ
 isabetlidir.
 
 ## İstanbul BAM 16. HD 2026/524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201899200)
 
 Davacı vekili dava dilekçesinde özetle; Davalı faktoring şirketi tarafından müvekkili aleyhine İstanbul 18. İcra Dairesi’nin ... Esas sayılı dosyası ile kambiyo takibi yapıldığını, müvekkili tarafından cebri icra tehdidi altında 27/01/2023 tarihinde 177.970,52-TL ödeme yapıldığı, ancak müvekkilinin böyle bir borcu bulunmadığını, müvekkilinin keşidecisi olduğu takibe konu çek avans olarak verdiği ... firmasına, Afyonkarahisar 3.
 
@@ -218,6 +226,8 @@ Somut olayda; dava konusu çek üzerinde yukarıda anlatıldığı gibi bir kay�
 
 ## İstanbul BAM 44. HD 2026/389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197778100)
+
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; İİK'nın 72. maddesi kapsamında, icra takibine konu bono yönünden bedelsizlik iddiasına dayalı olarak menfi tespit ve ödemenin istirdatı istemine ilişkindir.İlk derece mahkemesi tarafından davanın reddine karar verildiği, davacı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür. Dosyanın tetkikinde; İstanbul Anadolu 21. İcra Müdürlüğünün ... numaralı icra takibine konu 31/12/2019 düzenlenme tarihli, 15/01/2020 ödeme tarihli 550.000-TL bedelli bononun "nakden" kaydını içerdiği, davacının lehtar, keşidecinin dava dışı ... olduğu, arka yüzünde davacı isim ve imzasının yer aldığı, devam eden cirantaların dava dışı ..., ... A.Ş., .... Şti. olduğu ve en son hamil davalı şirkete ait kaşe ve imzanın yer aldığı, icra dosyasının tetkikinde, davalı/alacaklı şirket tarafından senette yer alan tüm cirantalara ve keşideciye yönelik olarak kambiyo takibinin başlatıldığı görülmüştür.
 6102 sayılı TTK'nın 778. maddesinin atfıyla bonolar yönünden uygulanması gereken TTK'nın 687. maddesinin; ''(1) Poliçeden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def’ileri başvuran hamile karşı ileri süremez; meğerki, hamil, poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.(2) Alacağın temliki yoluyla yapılan devirlere ilişkin hükümler saklıdır.'' şeklindeki düzenlemesi ışığında somut olaya bakıldığında, şahsi defilerin ciro yolu ile hamil olan davalıya karşı ileri sürülebilmesinin bononun iktisabında bile bile borçlunun zararına hareket etmiş olma şartına bağlı olduğu anlaşılmaktadır. Ancak dosya kapsamında davalının, bononun iktisabında bile bile borçlunun zararına hareket ettiği yönünde ispata elverişli delil bulunmadığı gibi dava dışı ...
 A.Ş. ve yetkilisi ...'nın davacı ile aralarındaki arabuluculuk görüşmelerinde, davacının borçsuzluğuna yönelik beyanlarının, davaya cevap vermemekle tüm iddiaları inkar etmiş sayılan davalı şirket yönünden delil vasfı taşımayacağından dolayı ilk derece mahkemesi tarafından davanın reddine karar verilmesinde isabetsizlik görülmemiştir. Ayrıca her ne kadar davacı vekili tarafından istinaf dilekçesi içeriğinde, ceza soruşturma ve dava dosyalarının tetkik edilmediği ileri sürülmüş ise de tahkikat aşamasında herhangi bir soruşturma yahut dava dosyasına delil olarak dayanılmadığı, HMK'nın 357. maddesi gereğince denetim makamı olan Dairemiz nezdinde resen göz önünde tutulacaklar dışında, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmaların dinlenmesi ve yeni delillere dayanılması mümkün olmadığından nazara alınması mümkün olmamıştır.
@@ -228,6 +238,8 @@ Tüm bu nedenlerle, HMK'nın 355. maddesi gereğince istinaf sebepleriyle sını
 Usûl ve yasaya uygun İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 19/07/2023 tarih ve 2021/744 E., 2023/548 K. sayılı kararına karşı, davacı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201607800)
 
 Davacı vekili dava dilekçesinde özetle; Ankara 2. Genel İcra Dairesi 2023/155230 Esas sayılı dosyanın talimatıyla Kahramankazan İcra Dairesi’nin 2025/60 Talimat sayılı dosyasında, müvekkil şirkete ait adreste haciz yapıldığını, bu haczin hukuka aykırı olduğunu, müvekkilinin davalıya herhangi bir borcunun bulunmadığını iddia ederek müvekkilinin Ankara 2. Genel İcra Müdürlüğünün 2023/155230 Esas sayılı dosyasında borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

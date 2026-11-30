@@ -29,7 +29,7 @@ Mahkemece, Anayasa Mahkemesinin iptal kararından sonra TMK’nun 713/2. maddesi
 
 …
 
-Davacı vekili; çekişme konusu Aşağıkirezce köyü köyiçi mevkii 527 parsel sayılı taşınmazın ½ hissesinin davalılar murisi... adına kayıtlı olduğunu, Şevki Abakoç'un 13.10.1968 tarihinde vefat ettiğini ve mirasçıları tarafından tapuda intikal işlemlerinin yapılmadığını, müvekkili lehine TMK'nın 713/2. maddesindeki koşulların gerçekleştiğini ileri sürerek taşınmazın... adına kayıtlı ½ hisseli tapu kaydının iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
+Davacı vekili; çekişme konusu Aşağıkirezce köyü köyiçi mevkii 527 parsel sayılı taşınmazın ½ hissesinin davalılar murisi... adına kayıtlı olduğunu, ...'un 13.10.1968 tarihinde vefat ettiğini ve mirasçıları tarafından tapuda intikal işlemlerinin yapılmadığını, müvekkili lehine TMK'nın 713/2. maddesindeki koşulların gerçekleştiğini ileri sürerek taşınmazın... adına kayıtlı ½ hisseli tapu kaydının iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
 
 …
 

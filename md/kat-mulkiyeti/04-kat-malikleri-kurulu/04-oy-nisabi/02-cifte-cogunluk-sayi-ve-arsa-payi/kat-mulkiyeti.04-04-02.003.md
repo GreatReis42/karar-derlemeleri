@@ -9,8 +9,8 @@ konu:
   - "B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU)"
 bolum: "04-04-02"
 parca: "3/4"
-sira: "3322-3358"
-karar_sayisi: 37
+sira: "3322-3359"
+karar_sayisi: 38
 onceki: "kat-mulkiyeti.04-04-02.002.md"
 sonraki: "kat-mulkiyeti.04-04-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1O-Gz70yLzErSGhzH2SV-ESziW1Z6zR1l/view"
@@ -19,13 +19,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU)
 
-> Av. Hakan Dimdik, "Kat Mülkiyeti Hukukuna İlişkin Emsal Kararlar" › §4. KAT MALİKLERİ KURULU › IV. OY NİSABI › B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU) · parça 3/4 · sıra 3322-3358. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kat Mülkiyeti Hukukuna İlişkin Emsal Kararlar" › §4. KAT MALİKLERİ KURULU › IV. OY NİSABI › B. ÇİFTE ÇOĞUNLUK (SAYI VE ARSA PAYI ÇOĞUNLUĞU) · parça 3/4 · sıra 3322-3359. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 18. HD 2014/3007 K.
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106666900)
 
-Dosya içindeki bilgi ve belgelerin incelenmesinden, iptali istenen kat malikleri kurulu toplantısının olağanüstü ve 2. toplantı olduğu, toplantıya 2 nolu bağımsız bölüm maliki olan davacının katıldığı, alınan kararlara muhalefet şerhi koyduğu, dava konusu C Blokta 19 adet bağımsız bölüm ve 19 kat malikinin bulunduğu, toplam arsa payının 180 olduğu, toplantıya 1, 2, 8, 9, 11 ve 17 nolu bağımsız bölümlerin maliklerinin kendilerinin, 3 nolu bağımsız bölümün maliki A.. H..'in vekili Arkın Korur ile 10 nolu bağımsız bölümün maliki Ayşe Şirin Wood'un vekili B. E..'in vekaleten katıldıkları, vekaletnamelerin dosya içerisinde bulunduğu, yine 4, 16, 18 ve 19 nolu bağımsız bölümleri temsilen de kat maliklerinin eşlerinin katıldıkları, 16 nolu bağımsız bölümün maliki S.. K.., 18 nolu bağımsız bölümün maliki S.. T.. ile 19 nolu bağımsız bölümün maliki S..
+Dosya içindeki bilgi ve belgelerin incelenmesinden, iptali istenen kat malikleri kurulu toplantısının olağanüstü ve 2. toplantı olduğu, toplantıya 2 nolu bağımsız bölüm maliki olan davacının katıldığı, alınan kararlara muhalefet şerhi koyduğu, dava konusu C Blokta 19 adet bağımsız bölüm ve 19 kat malikinin bulunduğu, toplam arsa payının 180 olduğu, toplantıya 1, 2, 8, 9, 11 ve 17 nolu bağımsız bölümlerin maliklerinin kendilerinin, 3 nolu bağımsız bölümün maliki A.. H..'in vekili ... ile 10 nolu bağımsız bölümün maliki ...'un vekili B. E..'in vekaleten katıldıkları, vekaletnamelerin dosya içerisinde bulunduğu, yine 4, 16, 18 ve 19 nolu bağımsız bölümleri temsilen de kat maliklerinin eşlerinin katıldıkları, 16 nolu bağımsız bölümün maliki S.. K.., 18 nolu bağımsız bölümün maliki S.. T.. ile 19 nolu bağımsız bölümün maliki S..
 T..'in mahkemeye ibraz edilen yazılı beyanlarında toplantıda temsil edildiklerini kabul ettikleri sonuç olarak toplantıya 6 kat malikini asaleten, 6 kat malikinin de vekaleten olmak üzere 12 kat malikinin katıldığı ve davacı hariç 11 kat maliki ve toplam 105 arsa payıyla kararlar alındığı, buna göre toplantıda pay ve paydaş çoğunluğunun sağlanmış olduğu anlaşılmıştır. 06.10.2001 günlü kat malikleri kurulu toplantısında alınan kararlardan; yöneticinin ibrazı, aidatlarını zamanında ödemeyenlerden %10 gecikme tazminatının tahsili, su saatlerinin ayrılmasına ilişkin kararlar katılanların çoğunluğuyla alınabilecek nitelikte kararlardan olup, yönetici seçimi, posta kutularının değiştirilmesi, apartman iç boyasının yaptırılması, dış cephe boya ve izolasyonun yapılmasına ilişkin kararların ise Yasanın aradığı nitelikli çoğunlukla alınması gereken kararlardan olup sözkonusu toplantıda sayı ve arsa payı çoğunluğunun da sağlanmış olması nedeniyle bu kararların da iptaline karar verilmiş olması doğru görülmemiştir.
 
 ## Yargıtay 18. HD 2014/2980 K.
@@ -87,7 +87,7 @@ Dosya içerisindeki bilgi ve belgeler ile 14.01.2012 günlü kat malikleri kurul
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797023800)
 
 Kat Mülkiyeti Yasası'nın 69. maddesine göre; anataşınmazda bulunan blok yapılar yalnız o bloka ait ortak yerlere ve o bloka ait yapılara ilişkin olmak üzere kendi sorunlarının çözümü için o blokta bulunan bağımsız bölüm maliklerinden oluşan blok kat maliklerince yönetilir. Buna göre, (C) ve (D) blokların bitişik nizam inşa edilmiş oldukları da dikkate alındığında, sadece bu iki bloku ilgilendiren işlerin yapılması konusunda bu bloklardaki bağımsız bölümlerin kat maliklerince yasalara uygun şekilde karar alınması yeterlidir. Ayrıca, Kat Mülkiyeti Yasasının 34. ve 41. maddelerinde yönetici ve denetçinin kat maliklerinin sayı ve arsa payı çoğunluğu ile seçilmesi ve denetçinin malikler arasından seçilmesini öngörmüştür. Dava konusu 09.01.2010 günlü kat malikleri kurulu toplantısında sayı ve arsa payı çoğunluğunun sağlandığı anlaşılmakla yönetici seçimine ilişkin kararda bir isabetsizlik bulunmamaktadır. Ancak, Yasası’nın 41. maddesinde; kat maliklerinin denetim işini, kendi aralarından seçecekleri bir denetçiye veya denetim kuruluna verebilecekleri öngörülmüştür.
-Buna göre denetçilerin kat malikleri arasından seçileceğine ilişkin yasanın bu hükmü de nazara alınarak iptali istenen 09.01.2010 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan ... Bayoğlu'nun denetçi seçilmesine dair kararın iptaline hükmedilmesi, diğer kararlar yönünden ise davanın reddine karar verilmesi gerekirken, yerinde olmayan gerekçelerle 09.01.2010 tarihli toplantıda alınan tüm kararların iptaline karar verilmesi doğru görülmemiştir.
+Buna göre denetçilerin kat malikleri arasından seçileceğine ilişkin yasanın bu hükmü de nazara alınarak iptali istenen 09.01.2010 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan ...'nun denetçi seçilmesine dair kararın iptaline hükmedilmesi, diğer kararlar yönünden ise davanın reddine karar verilmesi gerekirken, yerinde olmayan gerekçelerle 09.01.2010 tarihli toplantıda alınan tüm kararların iptaline karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 18. HD 2013/13388 K.
 
@@ -234,7 +234,7 @@ Dosya içerisindeki bilgi ve belgelerin incelenmesinde, mahkemenin de kabulünde
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802846200)
 
-2- 35 nolu 24.01.2010 tarihli kat malikleri kurulu toplantısı yönünden ise öncelikle anataşınmazın tapu müdürlüğünden yönetim planı getirtilerek 634 sayılı Kat Mülkiyeti Yasası'nın 29. maddesi hükmünde belirtilen koşullara uygun olarak toplantının yapılıp yapılmadığının araştırılması, toplantı tarihinde 8 nolu bağımsız bölümün maliki olan Yunus Gözüm tarafından Yeter Şık'a vekaletname verilip verilmediği, gerekirse malikin ifadesine de başvurulmak suretiyle tespit edilip hasıl olacak sonuca göre karar verilmesi gerekirken yetersiz araştırma, eksik inceleme sonucu salt sayı ve arsa payı çoğunluğu bulunmadığı gerekçesiyle bu kararın da iptaline karar verilmesi,…
+2- 35 nolu 24.01.2010 tarihli kat malikleri kurulu toplantısı yönünden ise öncelikle anataşınmazın tapu müdürlüğünden yönetim planı getirtilerek 634 sayılı Kat Mülkiyeti Yasası'nın 29. maddesi hükmünde belirtilen koşullara uygun olarak toplantının yapılıp yapılmadığının araştırılması, toplantı tarihinde 8 nolu bağımsız bölümün maliki olan ... tarafından ...'a vekaletname verilip verilmediği, gerekirse malikin ifadesine de başvurulmak suretiyle tespit edilip hasıl olacak sonuca göre karar verilmesi gerekirken yetersiz araştırma, eksik inceleme sonucu salt sayı ve arsa payı çoğunluğu bulunmadığı gerekçesiyle bu kararın da iptaline karar verilmesi,…
 
 ## Yargıtay 18. HD 2011/8471 K.
 
@@ -262,3 +262,9 @@ Buna göre yasal koşulları taşımayan kat malikleri kurulu kararına dayalı 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801024100)
 
 Dava konusu anataşınmazın kat malikleri kurulunca 03.05.2009 günü yapılan toplantı olağan toplantı olup Kat Mülkiyeti Kanunu'nun 29. Maddesinin birinci bendine uygun olarak yapıldığı, yasa ve yönetim planına aykırı bir yönünün bulunmadığı, kararların Kat Mülkiyeti Yasası’nda öngörülen sayı ve arsa payı çoğunluğuyla alınması gereken kararlar olup, alınan kararlarda bu hususun da sağlandığı anlaşıldığından, davanın tümden reddine karar vermek gerekirken yerinde olmayan gerekçelerle kısmen kabulü yolunda hüküm kurulması doğru görülmemiştir.
+
+## Yargıtay 18. HD 2011/5980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800013400)
+
+Karşılık davada 16.03.2008 günlü toplantının ve alınan kararların iptalinin istenmediği, dosyadaki bilgi ve belgelerin incelenmesinden; kat maliklerinin üçte birinin kat maliklerini olağanüstü toplantıya çağırdıkları, kat irtifaklı anataşınmazda 56 bağımsız bölüm, 41 kat maliki bulunduğu ve 16.03.2008 günlü toplantıya katılan 30 kat malikinin oybirliği ile aldığı kararla yönetim kurulu ve denetçinin seçildiği, sitenin yönetimi ile ilgili kararların alındığı, bu toplantıda seçilen yöneticilerin sayı ve arsa payı çoğunluğu ile seçilmiş olduğu anlaşıldığına göre toplantının usulüne uygun yapılmadığı gerekçesiyle bu toplantıda seçilen yöneticilerin siteyi temsile yetkili olmadıklarına ve siteye dışardan yönetici atanmasına karar verilmesi,…

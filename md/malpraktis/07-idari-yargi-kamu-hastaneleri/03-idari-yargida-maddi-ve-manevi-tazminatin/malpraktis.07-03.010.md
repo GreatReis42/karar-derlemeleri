@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/1859 E., 2023/8463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064161500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -37,6 +39,8 @@ Anılan Kanuna dayanılarak çıkarılan Terör ve Terörle Mücadeleden Doğan 
 2\. ...Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı temyize konu kararının zımni ret işlemi bakımından davanın incelenmeksizin reddi yönünden ONANMASINA …
 
 ## Danıştay 10. D. 2019/11650 E., 2023/7362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062915600)
 
 Davalı Türkiye Sigorta Reasürans ve Emeklilik Şirketler Birliği Başkanlığı, usûle ilişkin olarak, Kurumlarının 5684 sayılı Kanun uyarınca faaliyet gösteren kamu kurumu niteliğinde bir meslek kuruluşu olduğu, Sigorta Tahkim Komisyonunun ise aynı Kanun uyarınca faaliyet gösteren bir kurum olduğu, bu nedenle, huzurda görülmekte olan davada idarelerinin taraf sıfatını haiz olmadığı; esasa ilişkin olarak, Sigorta Tahkim Komisyonunun adli yargıya alternatif bir yargılama mekanizması oluşturduğu, bu kapsamda tahkime özgü bilirkişilik usûl ve esaslarının dava konusu Yönetmelik ile belirlendiği, mevzuatın verdiği yetki uyarınca davacının başvurusunun değerlendirilmesinin hukuka uygun olduğu, davanın reddi gerektiği savunulmaktadır.
 
@@ -55,6 +59,8 @@ Sigorta Tahkim Komisyonunun … tarih ve … sayılı işlemi yönünden DAVANIN
 …
 
 ## Danıştay 10. D. 2023/2397 E., 2023/7023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064161700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla olay kapsamında bilirkişiliğine başvurulan Adli Tıp Kurumu Başkanlığı 7.
 
@@ -76,6 +82,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davacı
 
 ## Danıştay 10. D. 2019/12301 E., 2023/6830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060053200)
+
 Söz konusu Yönerge'nin -davanın açıldığı tarihteki haliyle- 34. maddesinin birinci fıkrasında, özel sağlık hizmet sunucularının tedavi ettiği hastaların, istirahat/iş göremezlik raporlarını, tedavilerinde kullanılan ilaç, tıbbi cihaz ve malzeme kullanımına yönelik sağlık raporları ile sürücü/sürücü adayı sağlık raporlarını düzenleyebilecekleri kurala bağlanmıştır.
 
 …
@@ -84,6 +92,8 @@ Bu durumda, aynı yetki ve yetkinliğe sahip hekimler arasında yer bakımından
 
 ## Danıştay 10. D. 2021/6282 E., 2023/6181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058892200)
+
 Bu doğrultuda, olay nedeniyle oluşan zararın miktarına ilişkin değerlendirmeye geçilmesi gerekmektedir. Terör eylemi sonucu yaralanan kişilerce açılan maddi tazminat davalarında, davacıda çalışma gücü kaybı da meydana gelmiş ise 5233 sayılı Kanun uyarınca davacıya ödenmesi gereken maddi tazminat miktarının, olay sonucu hastanede kalınan süre ve istirahat raporu süresinin dikkate alındığı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmeliğin 21. maddesinin (a) bendi uyarınca hesaplanacak tazminat tutarının yanında çalışma gücü kaybının dikkate alındığı 21. maddesinin (b) bendi uyarınca hesaplanacak tazminat tutarının toplanması suretiyle belirlenmesi gerekmektedir.
 
 …
@@ -91,6 +101,8 @@ Bu doğrultuda, olay nedeniyle oluşan zararın miktarına ilişkin değerlendir
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının maddi tazminat isteminin kabulüne yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/7873 E., 2023/5660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060401500)
 
 DAVACININ İDDİALARI :
 Davacı tarafından, önceki Yönetmelikte “nefroloji yan dal eğitimi verilen tıp fakülteleri” ibaresi yer alırken dava konusu değişiklikle “nefroloji yan dal eğitimi verilen devlet üniversite hastaneleri” olarak sınırlandırma yapıldığı, oysa nefroloji yan dal eğitiminin yalnızca devlet üniversiteleri veya eğitim araştırma hastanelerinde verilmediği, oysa dava konusu Yönetmeliğin 4. maddesinin (e) bendinde sınırlandırma olmadan “üniversiteler” ibaresinin yer aldığı, vakıf üniversiteleri bünyesindeki nefroloji yan dal eğitiminin yok sayıldığı, eşitlik ilkesine aykırı davranıldığı, öte yandan, merkezlerde verilen tedavi hizmetlerinin tıbbi sorumluluğunu diyalizle ilgili eğitimi bulunması zorunlu olmayan mesul müdüre bırakan maddelerin hukuka aykırı olduğu, diyaliz hastalarının tedavisini düzenleme yetkisine sahip olmayan sertifikalı ya da sertifikasız hekimlerin, iç hastalıkları uzmanlığı üzerine hemodiyaliz ile ilgili kapsamlı eğitimi gerektiren bir alanda tıbbi hizmet sorumluluğunu üstlenemeyeceği, yapılan bir çok çalışmada nefroloji uzmanı tarafından izlenen hastalarda maluliyet ve ölüm oranlarının anlamlı olarak azaldığının gösterildiği, hastaların yaşam kalitesinin artırılması,
@@ -102,6 +114,8 @@ hastaların yan dal uzmanlık bilgisi gerektiren bütün tanı ve tedavi planlam
 Dava konusu Yönetmeliğin 4. maddesinin birinci fıkrasının (m) bendinde ve 9. maddesinin altıncı fıkrasının (b) bendinde yer alan "nefroloji yan dal eğitimi verilen devlet üniversite hastaneleri" ibareleri ile 9. maddesinin üçüncü fıkrasında ve 15. maddesinin birinci fıkrasının (a) bendinde yer alan "nefroloji yan dal eğitimi olan devlet üniversiteleri" ibarelerinin İPTALİNE …
 
 ## Danıştay 10. D. 2019/8791 E., 2023/2945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015392800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın kısmen kabulü ile toplam 50.000,00 TL manevi tazminatın idareye başvuru tarihi olan 15/07/2015 tarihinden itibaren işleyecek yasal faiz ile birlikte davalı idareden alınarak davacılara verilmesine, maddi tazminat istemi ile fazlaya ilişkin manevi tazminat isteminin ve tazminata olay tarihi olan 17/05/2008 tarihinden itibaren faiz işletilmesi talebinin reddine karar verilmiştir.
 
@@ -118,6 +132,8 @@ itirazların yerinde görülmediği, davacılardan ... için 30.000,00 TL, ... v
 
 ## Danıştay 10. D. 2022/1653 E., 2023/658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985495100)
+
 Davacı tarafından, kararın manevi tazminatın reddine ilişkin kısmının hukuka aykırı olduğu ileri sürülerek Mahkeme kararının bozulması istenilmektedir.
 
 …
@@ -132,6 +148,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin temyize konu ... İdare Mahke
 
 ## Danıştay 10. D. 2021/7109 E., 2023/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912807200)
+
 Davacı tarafından, dava konusu olay nedeniyle sanık … hakkında … Ağır Ceza Mahkemesi'nin E: … sayılı dosyasında açılan ceza davasında mahkumiyet kararı verildiği ve verilen kararın kesinleştiği, dava konusu olay neticesinde %37 malul hale gelmesinin askerlik hizmeti sırasında maruz kaldığı kötü muamele neticesinde gerçekleştiğinin sabit olduğu, eksik inceleme neticesinde verilen Mahkeme kararının bozulması gerektiği ileri sürülmektedir.
 
 Davalı idare tarafından, dava konusu olayda yer alan Kasımpaşa Asker Hastanesi Baştabipliğinin Sağlık Bakanlığı'na devredildiği, idarelerinin hasım mevkiinden çıkarılarak Sağlık Bakanlığı'nın hasım mevkiine alınması gerektiği, dava konusu olayın şaka mahiyetinde gerçekleştiği, davacı beraberindeki diğer askerlere de aynı şakanın yapıldığı, olay nedeniyle manevi tazminata hükmedilmesinin yersiz olduğu, hükmedilen manevi tazminat tutarının yüksek olduğu, idarelerinin harçtan muaf olduğu, Mahkeme kararının manevi tazminatın kabulüne ilişkin kısımının bozulması gerektiği ileri sürülmektedir.
@@ -142,6 +160,8 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 10. D. 2021/3744 E., 2023/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977333800)
+
 Buna göre; İdare Mahkemesince ve temyize konu Bölge İdare Mahkemesince 12/01/2020 tarihli zarar hesabına yönelik bilirkişi raporu hükme esas alınmış ise de, Kağıthane Belediye Başkanlığı bünyesinde zabıta memuru olarak görev yapan davacının güç (efor) kaybı zararı hesabında yukarıda yer verilen açıklamalar doğrultusunda asgari ücretin esas alınması gerekirken, görev maaşının esas alınmış olması; ayrıca da, Adli Tıp Kurumu raporunda davacının ameliyat sonrası ilk 1 aylık zaman diliminde bakıcı ihtiyacı bulunacağının belirtilmiş olması ve bu dönemde efor kaybı %100 olacağı için de bakıcı giderine hükmedilmiş olması nedeniyle bakıcı ihtiyacının sona erdiği tarihten itibaren %13,1 oranında efor kaybı bulunduğu dikkate alınarak hesaplama yapılması gerekirken, ameliyat sonrasındaki 6 ay için de bakıcı ihtiyacı varmışcasına %100 oranında efor kaybı bulunduğunun kabulüyle hesap yapılmış olması nedenleriyle hesaba ilişkin bilirkişi raporunun hükme esas alınabilecek nitelikte bulunmadığı sonucuna ulaşılmıştır.
 
 …
@@ -149,6 +169,8 @@ Buna göre; İdare Mahkemesince ve temyize konu Bölge İdare Mahkemesince 12/01
 Temyize konu ...Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının manevi tazminat isteminin kabulüne, ... TL bakıcı gideri isteminin kabulüne ve bu kısımlar yönünden hükmedilen tazminata işletilecek faiz başlangıç tarihine yönelik kısımlarının ONANMASINA …
 
 ## Danıştay 10. D. 2018/3199 E., 2022/5934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896215600)
 
 Davacılar tarafından, bu olay nedeniyle meydana geldiği ileri sürülen maddi ve manevi zararlarına karşılık tazminat ödenmesi istemiyle yapılan başvurunun reddi üzerine bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -161,6 +183,8 @@ Dairemizin 29/12/2016 tarihli ve E:2016/3093, K:2016/5025 sayılı bozma kararı
 Maddi tazminat isteminin reddine, manevi tazminat istemlerinin kısmen kabulüne, kısmen reddine ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/7223 E., 2022/5340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912801000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince Adli Tıp Kurumu raporu hükme esas alınmak suretiyle verilen davanın reddi yolundaki kararın kanun yolu aşamasından geçerek kesinleşmesi neticesinde, davacılar tarafından yapılan bireysel başvuru sonucunda ...
 
@@ -178,6 +202,8 @@ Davanın kabulüne ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sa
 
 ## Danıştay 2. D. 2022/3175 E., 2022/5130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931222400)
+
 2577 sayılı Kanun'un 36. maddesinin 1/a fıkrasında, "İdari sözleşmelerden doğanlar dışında kalan tam yargı davalarında yetkili mahkeme, sırasıyla: a) Zararı doğuran idari uyuşmazlığı çözümlemeye yetkili, ... İdare mahkemesidir." hükmü yer almaktadır.
 
 Dava dosyasının incelenmesinden; İstanbul ... İlçe Emniyet Müdürlüğü Trafik Denetleme Büro Amirliğinde polis memuru olarak görev yapan davacı hakkında yürütülen disiplin soruşturması sonucu ''yetkisini veya nüfusunu kendisine veya başkalarına çıkar sağlamak amacıyla veya kin veya dostluk nedeniyle kötüye kullanmak'' disiplin suçunu işlediğinden bahisle Emniyet Örgütü Disiplin Tüzüğü'nün 8. maddesinin 7. fıkrası gereğince meslekten çıkarma cezası ile tecziyesi gerekmekte ise de suçun zamanaşımına uğradığından bahisle İstanbul Valiliği İl Polis Disiplin Kurulunun ... günlü, ... sayılı kararı ile dosyanın ilgili bölümünün işlemden kaldırılmasına karar verildiği, davacının anılan karara istinaden 3201 sayılı Emniyet Teşkilat Kanunu'nun Geçici 28. maddesi hükmü uyarınca polis memurluğundan alınarak Türkiye Kamu Hastaneleri Kurumu İstanbul …
@@ -191,6 +217,8 @@ Kamu Hastaneleri Birliği kadrosuna memur olarak atandığı, İstanbul 7. İdar
 sayılı işleminin, yetki yönünden iptaline karar verilmesi üzerine davacının tekrar polis memuru olarak atandığı, parasal kaybının ödenmesi başvurusunun reddi üzerine polis memurluğu görevinden alındığı tarih ile tekrar polis memurluğu görevine iade edildiği tarih arasındaki dönemde mahrum kaldığı mali haklarına karşılık olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00-TL maddi tazminat ile 35.000,00-TL manevi tazminatın 15/07/2015 tarihinden itibaren hesaplanacak yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
 
 ## Danıştay 10. D. 2019/5527 E., 2022/4886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918036600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Adli Tıp Kurumu Başkanlığı ...
 
@@ -209,6 +237,8 @@ Bu durumda, bozma üzerine ihbara ilişkin usuli eksiklikler giderilerek yeniden
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/12225 E., 2022/4655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881613400)
 
 Davalı Ankara Valiliği tarafından, usul yönünden, davanın süresinde açılıp açılmadığının resen tetkiki ile süresinde açılmadığının tespiti halinde davanın süre aşımı nedeniyle reddine karar verilmesi gerektiği, sağlık kurulu raporu tek başına yeni bir hukuki durum yaratmadığından, dava konusu bireysel işlemde kesin ve yürütülebilir bir işlem niteliğinde olmadığından, davanın usulden reddi gerektiği, esas yönünden ise, dava konusu bireysel işlemde sağlık kurulu raporu için izlenecek usul belirtildiğinden davacının reddedilen bir talebinin bulunmadığı, ayrıca Sağlık Bakanlığı Keçiören Eğitim ve Araştırma Hastanesinin sağlık kurulu kayıtlarında davacının başvurusuna rastlanılmadığı, dava konusu Yönetmeliğin hukuka uygun olduğu, iptalini gerektirir bir durumun söz konusu olmadığı, kanuna uygun olarak işlem tesis edildiği savunulmaktadır.
 

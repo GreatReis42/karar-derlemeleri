@@ -34,6 +34,8 @@ Dosya kapsamına sunulan bilirkişi raporunda, tarafların 2019-2020 yılı tica
 
 ## Tekirdağ BAM 4. HD 2026/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206308100)
+
 Davacı vekili ............. tarihinde sunduğu dava dilekçesinde; , Müvekkil şirket ile davalı şirketin aralarında imzaladıkları .......... tarihli Personel Hizmet ve ......... tarihli Danışma Hizmet Sözleşmeleri ile personel temini ve çalıştırılması hususunda anlaşıltıklarını, iş bu sözleşmeler uyarınca müvekkil şirketin davalı şirkete personel temin etttiğini ve temin ettiği personelin de maaşlarını kendisi ödediğini, bu hizmetin bedeli olarak .......... tarihinde .......... TL tutarında fatura düzenlendiğini ve faturanın ...... tarihinde davalıya gönderildiğini, iğini, bu faturanın karşılığının davalı şirket tarafından ödenmemesi üzerine ....... İcra Dairesinin ......./........
 
 …
@@ -41,6 +43,8 @@ Davacı vekili ............. tarihinde sunduğu dava dilekçesinde; , Müvekkil 
 Dosya kapsamına göre davanın 1 yıllık hak düşürücü süre geçtikten sonra açıldığı sabit olduğundan, Yargıtay 11.Hukuk Dairesi'nin 2024/3074 Esas, 2024/6421 Karar sayılı ilamında " 2004 sayılı Kanun'un 67 nci maddesi uyarınca açılan itirazın iptali davasında, icra takip dosyasında borçlu tarafından yapılan itirazın davacı-alacaklıya tebliğ edilmediği bir durumda, zorunlu arabuluculuğa başvurulmuş ise dava açmak için Kanunda öngörülen bir yıllık hak düşürücü sürenin arabuluculuk anlaşamama tutanağının imza tarihinden itibaren başlamayacağına, itirazın davacı-alacaklıya tebliğ edildiği tarihte başlayacağına, " şeklinde belirtildiğinden, hak düşürücü süre niteliğinde olan bu bir yıllık sürenin başlangıcını, genişletici yoruma tabi tutarak alacaklı aleyhine, anlaşamama tutanağının imzalandığı tarih olarak tespit etmek isabetli olmayacağından davanın hak düşürücü süre yönünden usulden reddine dair aşağıda belirtilen şekilde karar verilmiştir." gerekçesi ile; "Davanın usulden reddine" karar verilmiştir.
 
 ## Diyarbakır BAM 6. HD 2026/517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202689300)
 
 Davacı vekili; müvekkili Banka ile dava dışı asıl borçlu ... arasında imzalanan Temel Bankacılık Hizmet Sözleşmesi (TBHS) ve Genel Kredi Sözleşmesine (GKS) istinaden, müvekkili bankaca kredi açılarak kullandırıldığını, davalı ...'nun ise kredi sözleşmesine istinaden müşterek borçlu müteselsil kefil sıfatıyla kefalet sözleşmesi imzaladığını, borçlular tarafından kredi borcunun ödenmemesi sebebi ile 08/04/2022 tarihinde Diyarbakır İcra Müdürlüğü'nün ...E. sayılı dosyasında esas takibe geçildiğini, ilgili takip dosyasından gönderilen ödeme emrine konu alacağa, faize, faiz oranına ve diğer tüm fer'ilerine davalı tarafından haksız olarak itiraz edildiğini, işbu itiraz taraflarına 11/06/2023 tarihinde tebliğ edilmiş olup, Diyarbakır Arabuluculuk Bürosunun ... arabuluculuk dosya numarası üzerinden yapılan görüşmelerin 17/07/2023 tarihinde anlaşamama ile sonuçlandığını, davalı borçlunun takipteki borca, faize, faiz oranına ve diğer tüm fer'ilerine yönelik itirazlarını hukuki dayanaktan yoksun olduğunu, borçlu davalının kefalet limiti 50.000,00 TL olup icra takip dosyasında, takip talebinde ve ödeme emrinde ...'nun kefaletinin 50.000,00 TL olduğu ve ...'nun açılan takipten 50.000,00 TL ile
 sorumlu olduğunun açıkça belirtildiğini, Diyarbakır İcra Müdürlüğü'nün ...E. sayılı takip dosyasının dava dışı iki borçlusu daha olup birinin asıl borçlu ... diğerinin ise ... olduğunu, ...'ın borca itirazı olmayıp icra takibinin ... yönünden derdest olduğunu, diğer kefil dava dışı borçlu ...'ın ise Diyarbakır İcra Müdürlüğü'nün ...E. sayılı dosya ile tahsilde tekerrür olmamak kaydı ile 25/05/2022 tarihinde başlatmış oldukları Diyarbakır İcra Müdürlüğünün 2022/57531 E. sayılı icra takip dosyasına ödeme yaptığını, dolayısı ile ...'ın borçtan sorumluluğunun sona erdiğini, ancak işbu davaya konu davalı ...'nun kefaleti gereği müvekkili bankaya herhangi bir ödeme yapmadığını, davalının ödeme yapmadığı gibi açılmış olan takibe de itiraz etttiğini, Kefalet Sözleşmesinin 3.7. maddesi gereğince her kefilin borçtan ayrı ayrı sorumlu olduğunu, bu sebeple ...'nun takibe itirazı haksız olup 50.000,00 TL yönünden itirazın iptaline karar verilmesi gerektiğini beyan ederek; itirazın iptali ile, takip tarihi itibariyle 50.000,00 TL alacak üzerinden takibin devamına, davalının %20’den aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
@@ -61,6 +65,8 @@ UYAP üzerinden erişilen Diyarbakır İcra Müdürlüğünün ...E. sayılı ic
 
 ## İstanbul BAM 44. HD 2026/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202433200)
+
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; finansal kiralama sözleşmesine konu malların aynen iadesi istemine ilişkindir.İlk derece mahkemesi tarafından; davanın kabulüne karar verildiği, davalı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür. Davalı vekilinin istinaf başvurusundaki usule ilişkin itirazında arabuluculuk başvurusunun dava şartı olduğu ve bu şart yerine getirilmeden dava açıldığı savunulmuş ise de 6102 sayılı TTK'nın 5/A maddesi uyarınca; bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar (Değişik ibare:
 7445 - 28.3.2023 / m.31 / m.43/1-a) “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında” dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olarak belirtildiği, somut uyuşmazlık malın iadesi istemine ilişkin olup arabuluculuk dava şartına tâbi olmadığından aksi yöndeki istinaf sebeplerine itibar edilmesi mümkün olmamıştır.Davalı vekilinin esasa ilişkin istinaf sebepleri tetkik edildiğinde; davalı tarafın sözleşme uyarınca ödemesi gereken bedelleri tam ve zamanında ödemediği, davacı tarafın kira bedelinin ödenmemesi üzerine 6361 sayılı Kanun'un 31.md uyarınca Beşiktaş ...Noterliğinin 24/10/2018 tarih ve ..., ..., ..., ..., ..., ...,..., ... ve ... yevmiye numaralı ihtarnameleri ile 3.505.067,81- Euro ve 8.995.802,35- USD ile masraf ve faiz toplamı olan 7.227,91-TL'nin 60 günlük süre içinde ödenmesinin ihtar edildiği, ihtarnamelerin 30/10/2018 tarihinde tebliğ edildiği, ancak borcun süresinde ve eksiksiz şekilde ödenmediği hususunun davacı tarafın usulüne uygun tutulmuş ticari defterleri ile tespit edilmiş olduğu, böylece davacı tarafın sözleşmeyi 6361 sayılı Kanun hükümleri uyarınca feshetmesinin haklı sebebe dayandığı ve 6361 sayılı
 Kanun'un 32.md ve 33.md uyarınca davalı kiracının malı iade etme yükümlülüğünün bulunduğu, fesih tarihinden sonra yapılan bir tadil sözleşmesinin mevcut olmadığı da anlaşılmakla; ilk derece mahkemesince davanın kabulüne, infaz aşamasında gerekirse İİK'nın 24. maddesinin uygulanmasına karar verilmesinde usul ve esas yönünden hukuka aykırılık görülmemiştir. Tüm bu nedenlerle; davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -70,6 +76,8 @@ Kanun'un 32.md ve 33.md uyarınca davalı kiracının malı iade etme yükümlü
 Usûl ve yasaya uygun İstanbul 4. Asliye Ticaret Mahkemesinin 30/01/2020 tarih ve 2019/83 E., 2020/34 K. sayılı kararına karşı, davalı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197792600)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı şirketten kredi çektiğini ve karşılığında senet verdiğini, senedin davalı tarafından ..... İcra Dairesinin ... Esas sayılı dosyası ile takibe konulduğunu ve takibin kesinleştiğini, aynı alacakla ilgili ......
 
@@ -84,6 +92,8 @@ A.Ş'ye karşı eldeki itirazın iptali davasını ikame ettiği, davacı istina
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203069400)
 
 Davacı vekili dava dilekçesinde; dava dışı ... İş Makineleri İnşaat Madencilik Sanayi ve Ticaret A.Ş. adına kayıtlı, davalı ... Sigorta A.Ş. tarafından 565089151 no.lu poliçe ile sigortalanmış ... plakalı aracın, 22.03.2024 tarihli kazada, davacıya ait aydınlatma direğine çarpması ile telafisi maliyetli hasar meydana geldiğini, hasar davalıya ihbar edildiği halde hasarın giderilmediğini, davalı adına 34.557,92-TL miktarlı e-arşiv faturası düzenlendiğini fatura, hasar tutanağı ve diğer belgeler davalıya bildirildiği halde davalı tarafça herhangi bir ödeme yapılmadığını, ödeme yapılmaması üzerine davalı hakkında Ankara 3.
 
@@ -103,6 +113,8 @@ Somut olayda; davacı ... tarafından 22/03/2024 tarihinde meydana gelen kazadan
 
 ## İstanbul BAM 45. HD 2026/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201608800)
+
 Başvuruyu alan icra müdürü, önceki takip talebi ve ödeme emrine uygun olarak bir ödeme emri düzenleyip borçlu veya borçlulara göndermelidir.Somut olayda, davacı, İİK 43/2 maddesi uyarınca haciz veya iflas yollarından birini seçen alacaklının bir defaya mahsus haciz yolunu değiştirmesi mümkün olup davacı tarafından açılan ilam niteliğindeki alacağa istinaden ilamlı icra takip başlatıldıktan sonra, takip yolu değiştirilerek iflas yolu ile adi takibe geçilmiştir. Dosya kapsamına göre; davacı tarafça işçilik alacaklarına ilişkin Arabulucu Av. ...- ... Arabuluculuk Merkezi'nin ... (Dosya) esas ve ... karar sayılı 07/11/2019 karar tarihli kararına istinaden 20/10/2022 tarihinde davalı aleyhine Bakırköy 6. İcra Müdürlüğü'nün ....
 Sayılı dosyası ile toplam 127.635,56 TL alacağın alacağın tahsili amacıyla ilamı icra takibi başlatıldığı, alacaklı vekili İİK 43/2 maddesi uyarınca sunmuş olduğu 10/05/2023 tarihli dilekçe ile takip yolunun değiştirilerek, takip yoluna ''iflas'' olarak devam etmek istediğini bildirirek, borçluya iflas ödeme emri gönderilmesini talep etmesi üzerine, bu talebe ilişkin olarak iflas yolu ile adi takibe ilişkin ödeme emrinin 17/05/2023 tarihinde davalı borçlu vekiline tebliğ edildiği, davalı borçlu vekilince yasal süresi içinde 22/05/2023 tarihinde takibe, tüm fer'ileriyle birlikte borca, işlemiş ve işleyecek faize itiraz edilmesi üzerine eldeki davanın hak düşürücü süresi içinde, davalı borçlunun sicil adresinin yetki çevresinde bulunan Asliye Ticaret Mahkemesinde açıldığı, İİK'nın 160. maddesi uyarınca davacı tarafından iflas avansı yatırıldığı anlaşılmıştır.İİK'nın 158.maddesinde "Alacaklının iflas takibi kesinleştiğinde l66. maddenin ikinci fıkrasındaki usulle ilan edilir. İflas talebinin ilanından itibaren onbeş gün içinde diğer alacaklılar davaya müdahele veya itiraz ederek iflası gerektiren bir hal bulunmadığını ileri sürerek mahkemeden talebin reddini isteyebilirler.
 Mahkeme, icra dosyasını celbeder ve basit yargılama usulüne göre duruşma yaparak, gerek iflas talebini gerek itiraz ve defileri umumi hükümler dairesinde tetkik ve intac eder.
@@ -115,6 +127,8 @@ Basit yargılama usulünün uygulanacağı iflas davasında borçlu evvelce öde
 Davalının istinaf başvurusunun KABULÜ ile, BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ'nin 11/09/2025 tarihli ve 2023/789 Esas 2025/944 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201729100)
 
 Davacı vekili, 01.01.2022 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, davalı ... adına kayıtlı, davalı ... sevk ve idaresindeki ... plakalı aracın, davacı kurum adına kayıtlı ... plakalı otobüse çarpması sonucu meydana gelen trafik kazası neticesinde, davacının aracında 78.447,66TL hasar meydana geldiğinin Ankara Elektrik Havagazı ve Otobüs İşletmesi Müessesesi Hasar Saptama Komisyonu tarafından tespit edildiğini, kusur oranına göre bahse konu zararın 39.223,83TL'sinden sorumlu olan davalılar aleyhlerine Ankara 26.İcra Müdürlüğünün 2022/14641E.sayılı dosyası ile başlattıkları icra takibine itiraz edilmesi üzerine takibin durduğunu belirterek itirazın iptali ile takibin devamına ve davalıların %20'den aşağı olmamak üzere icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
@@ -131,6 +145,8 @@ Ancak davacı tarafından davalılar hakkında başlatılan icra takip dosyasın
 
 ## Ankara BAM 22. HD 2026/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203626400)
+
 Davalı vekili, taraflar arasındaki sözlü sözleşmeye dayalı ticari bir ilişki bulunduğunu, davacının bu sözleşmeden dolayı müvekkilinin hakkedişlerine karşılık olmak üzere müteaddit defalar müvekkiline banka üzerinden ödemelerde bulunduğunu, ancak davacının kötüniyetli olarak gönderdiği bu ödemelerin bir kısmına borç ibaresi düşerek gönderdiğini bildirerek davanın reddini istemiştir.
 
 …
@@ -143,6 +159,8 @@ Somut olayda, davanın borç para verme iddiasına dayalı itirazın iptali dava
 
 ## İzmir BAM 14. HD 2026/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200821100)
+
 Yukarıda arz ve izah olunan ve resen nazara alınacak sair sebeplerle; istinaf taleplerinin kabulü ile, icranın geri bırakılmasına, öncelikle, usulsüz tebligatlar sebebiyle eksikliğin giderilerek davaya cevap verebilmelerinin, delil sunabilmelerinin sağlanabilmesi bakımınndan yeniden yargılama yapılmak üzere kararın kaldırılarak, dosyanın geri çevrilmesine ve mahkemesine iadesine, arabuluculuk yönünden, eksikliğin giderilerek yeniden yargılama yapılmak üzere kararın kaldırılmasına dosyanın geri çevrilmesine ve mahkemesine iadesine yada dava şartı yokluğundan davanın reddine karar verilmesine, yetkili mahkemeler Bodrum Mahkemeleri (Asliye Ticaret Sıfatıyla) olması sebebiyle, yetkinin değerlendirilerek ve kararın kaldırılmasına ve eksikliğin giderilerek yeniden yargılama yapılmak üzere dosyanın geri çevrilmesine ve mahkemesine iadesine, aksi hallerde, usulsüz tebligatlar ile savunma hakları kısıtlanmış olduğundan ve esasa ilişkin itirazları sebebi ile kararın kaldırılarak öncelikle eksikliklerin giderilmesi için dosyasının mahkemesine iadesine veya kararın kaldırılarak davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesi istemiyle
 istinaf kanun yoluna başvurmuştur.
 
@@ -151,6 +169,8 @@ istinaf kanun yoluna başvurmuştur.
 Muğla Asliye Ticaret Mahkemesi'nin 28.02.2023 tarih ve 2022/838 Esas, 2023/129 Karar sayılı kararının, 6100 Sayılı HMK'nın 353/(1)-a-4 ve 6. maddeleri gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2026/382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193001300)
 
 Bu halde, haricen öğrenme veya arabuluculuğa başvurma, itirazın iptali davası için kanunda düzenlenen bir yıllık dava açma süresini başlatmayacağından mahkemece işin esasına girilmesi gerekirken, davanın hak düşürücü süre nedeniyle reddine karar verilmesi doğru olmamıştır.Açıklanan nedenlerle, davacının istinaf başvurusunun kabulüne, HMK 353/1-a-6 md g ilk derece mahkemesi kararının kaldırılmasına, işin esası incelenerek hasıl olacak sonuca göre karar verilmek üzere dosyanın ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
 
@@ -164,6 +184,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 15. Asliye Ticaret 
 
 ## Kayseri BAM 6. HD 2026/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194518400)
+
 Davalı vekilinin cevap dilekçesinden özetle; mezkur davada davacı taleplerinde bir an için haklı olduğu düşünülse bile taleplerin zamanaşımına uğradığını, davacı tarafından alacaklarına dayanak olarak beyan ettikleri Kayseri 1.Asliye Ticaret Mahkemesi 2018/699 E- 2021/705 K.
 
 …
@@ -175,6 +197,8 @@ Yukarıda açıklanan yasal mevzuat ve açıklamalara göre davacı tarafından 
 KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/12/2025 tarih ve 2025/1098 E - 2025/1048 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199758700)
 
 Davalı .... Genel Müdürlüğü vekili cevap dilekçesinde özetle; yetkili mahkemenin Asliye Ticaret Mahkemeleri olduğunu, davanın dava şartı olan arabuluculuk başvurusu yapılmadan açıldığını, davaya konu edilen alacağın miktarının belli olmasından dolayı belirsiz alacak davası olarak açılamayacağını, Gölbaşı 1.
 

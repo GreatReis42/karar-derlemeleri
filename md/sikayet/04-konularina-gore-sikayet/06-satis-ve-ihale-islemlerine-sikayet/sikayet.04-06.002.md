@@ -166,6 +166,8 @@ talebinin reddine dair son kararının 5311 sayılı Kanun ile değişik İİK'n
 
 ## Yargıtay 12. HD 2026/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209173700)
+
 Bu haliyle, toplu(paylı rehin) ipotek kapsamında yer alan taşınmazların tamamı yönünden birlikte satış koşulu sağlanmaksızın şikayete konu taşınmazın satışına gidilmesi, 4721 sayılı Türk Medeni Kanunu’nun 873/3. maddesine açık aykırılık teşkil ettiğinden, şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirtiğinden, aksi yöndeki Dairemizin sayın çoğunluğunun onama kararına katılamıyorum.09.03.2026 …
 
 ## Yargıtay 12. HD 2026/1526 K.
@@ -178,6 +180,8 @@ Somut olayda, İlk Derece Mahkemesince, ihalesi yapılan taşınmaz 9. katta old
 
 ## Yargıtay 12. HD 2026/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208396100)
+
 Somut uyuşmazlıkta, şikayetçi borçlu aleyhine ihale bedelinin %10'u oranında para cezasına hükmedilmiş ise de, 7343 sayılı Kanun'la değişik İİK'nın 134/5-3 maddesi gereğince fesih gerekçeleri ve fesih isteyenin sıfatı göz önünde bulundurulduğunda şikayetin ihale sürecini uzatmaya matuf olmadığı görülmekle, Anayasa'nın 13. maddesinde düzenlenen ölçülülük ilkesi de nazara alınarak ihale bedelinin %10'u olarak belirlenen para cezasının %5 oranında belirlenmesinin hak, nesafet ve ölçülülük ilkelerine uygun olacağı anlaşıldığından, Bölge Adliye Mahkemesi kararının kaldırılmasına, İlk Derece Mahkemesi kararının para cezası hakkında düzeltilerek onanmasına karar vermek gerekmiştir.
 
 …
@@ -186,6 +190,8 @@ Kütahya 2. Sulh Hukuk Mahkemesinin 24.09.2024 tarih ve 2024/910 E.-2024/1340 K.
 
 ## Yargıtay 12. HD 2026/1466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208394100)
+
 Şikayetçi borçlunun icra mahkemesine başvurusunda, İİK'nın 133. maddesine göre yapılan 26.04.2022 tarihli ihalenin feshini talep ettiği, ilk derece mahkemesince, istemin reddine ve şikayetçi aleyhine ihale bedelinin %5’i oranında para cezasına hükmedildiği, şikayetçinin istinaf yoluna başvurması üzerine, Bölge Adliye Mahkemesince, istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddine karar verildiği, iş bu karara karşı temyiz yoluna başvurulduğu anlaşılmaktadır.
 
 …
@@ -193,6 +199,8 @@ Kütahya 2. Sulh Hukuk Mahkemesinin 24.09.2024 tarih ve 2024/910 E.-2024/1340 K.
 Borçlunun temyiz itirazlarının kısmen kabulü ile; Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 26.11.2025 tarih ve 2024/2344 E.-2025/2226 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddeleri uyarınca (KALDIRILMASINA)
 
 ## Yargıtay 12. HD 2026/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208339400)
 
 İİK’nın 133. maddesinin 30.11.2021 tarihinde yürürlüğe giren 7343 sayılı Kanun’un 32. maddesi ile ilga edilmiş olması sonuca etkili değildir. İcra mahkemesi ihale bedelinin süresinde yatırılmadığından konusu kalmayan ihalenin feshine karar verdiği bu kararın istinaf isteminin Bölge Adliye Mahkemesince esastan reddedildiği görülmektedir. Bölge Adliye Mahkemesinin esastan red kararının kaldırılıp işin esası ile ilgili temyiz incelemesi yapılarak sonucuna göre bir karar verilmesi görüşünde olduğumdan 56 nolu taşınmaz ihalesinin ihale bedeli ödenmediği için iptal edilmesi gerekçe gösterilerek bu taşınmaz yönünden konusu kalmayan şikayet hakkında karar verilmesine yer olmadığı ve şikayetçi aleyhine para cezasına hükmedilmesi kararının onanması yönündeki çoğunluk görüşüne katılamıyorum.02.03.2026 …
 
@@ -214,6 +222,8 @@ Gaziantep 3. Asliye Hukuk Mahkemesinin 2014/57 D. İş sayılı dosyasında şik
 
 ## Yargıtay 12. HD 2026/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209536900)
+
 Her ne kadar Bölge Adliye Mahkemesince, Samsun 1. İcra Hukuk Mahkemesinin 2024/3 64... /494 Karar sayılı dosyasında, icra emrinin iptali talepli şikayet sonuçlanmadan ihalenin yapılması İİK’nın 363/4 maddesi hükmüne aykırı olduğundan ihalenin feshine karar verilmişse de; İİK ‘nın 363/4 ve İİK’nın 364/3 madde hükümleri uyarınca, takibe yönelik itiraz ve şikayetler hakkında verilen İcra mahkemesi kararları kesinleşmeden satış yapılamayacağı, ipoteğin paraya çevrilmesi yoluyla başlatılan takipte ipoteğe konu taşınmaz limitini aşar şekilde alacak talep edildiği iddiası ile şikayetçi borçlu tarafından devam eden takipte icra emrinin iptali talep edilmiş ise de şikayetin kabulü halinde dahi ipotek limiti kadar olan alacakla ilgili olarak takibin devam edeceği gözönüne alındığında bu şikayetin İİK'nun 364/son hükmüne göre satışa engel olmadığı öte yandan takip talebi ve icra emrinde ipotek limiti dahilinde alacak talep edildiği kesinleşmiş mahkeme kararı ile de tespit edildiğinden Bölge Adliye Mahkemesince ihalenin feshi yönünde karar verilmesi isabetli olmamıştır.
 
 …
@@ -221,6 +231,8 @@ Her ne kadar Bölge Adliye Mahkemesince, Samsun 1. İcra Hukuk Mahkemesinin 2024
 Davalı alacaklı vekilinin temyiz itirazlarının kabulü ile Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 06.11.2025 tarih ve 2025/1183 E. – 2025/1164 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2026/1209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208398800)
 
 Şikayetçi tarafından, İİK'nın 133. maddesi gereğince yapılan 07.08.2019 tarihli tamamlayıcı ihalenin feshi istemi ile Sulh Hukuk Mahkemesine başvurulduğu, İlk Derece Mahkemesince şikayetin reddi ile ihale bedeli olan 1.302.100,00 TL üzerinden %5 olarak hesaplanan 65.105,00 TL para cezasının tahsili ile Hazineye irat kaydına karar verildiği, şikayetçinin istinaf yoluna başvurması üzerine, Bölge Adliye Mahkemesince, istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi uyarınca esastan reddine karar verildiği, iş bu karara karşı temyiz yoluna başvurulduğu anlaşılmaktadır.
 
@@ -230,6 +242,8 @@ Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 10.11.2025 tarih ve 2025/938 E
 
 ## Yargıtay 12. HD 2026/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205703800)
+
 Şikayetçi icra mahkemesine başvurusunda, sair iddialarının yanında, tapudaki "özel güvenlik bölgesidir..." şerhi ihale tarihinde bulunmamasına rağmen satış ilanında belirtilmesinin ihaleye katılımı etkilediğini ileri sürerek 05.09.2022 tarihinde yapılan ihalenin feshini talep ettiği, İlk Derece Mahkemesince; şikayetin reddi ile şikayetçi borçlu aleyhine ihale bedelinin %10'u oranında para cezasına hükmedildiği, borçlunun istinaf başvurusu üzerine Bölge Adliye Mahkemesince; re'sen İlk Derece Mahkemesi kararı kaldırılarak şikayetin reddi ile şikayetçi borçlu aleyhine ihale bedelinin %5'i oranında para cezasına hükmedildiği anlaşılmıştır.
 
 …
@@ -237,6 +251,8 @@ Konya Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 10.11.2025 tarih ve 2025/938 E
 Şikayetçinin temyiz itirazlarının kısmen kabulü ile Sakarya Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 07.11.2025 T. ve 2025/936 E.,2025/1079 K. sayılı kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2026/920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205641800)
 
 Somut olayda, davacının; ihalenin feshi istemiyle icra mahkemesine başvurduğu, Marmaris İcra Hukuk Mahkemesinin 16.06.2022 tarih ve 2021/1334 E.-2022/242 K. sayılı kararı ile şikayetin kabulü ile ihalenin feshine karar verildiği, davacılar tarafından, şikayetin reddine dair İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurulduğu, İzmir Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 08.12.2022 tarih ve 2022/3174 E.-2022/2822 K. sayılı kararı ile davacılar vekilinin istinaf başvurusunun usulden reddine karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de süre yönünden reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
@@ -246,6 +262,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 
 ## Yargıtay 12. HD 2026/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204653100)
+
 Borçlunun icra mahkemesine başvurusunda, sair fesih iddialarının yanı sıra, satış ilanı tebliğ işleminin usulsüz olduğunu ileri sürerek ihalenin feshini istediği, İlk Derece Mahkemesince; borçluya satış ilanı tebliğ işlemlerinin usulsüz olduğu ancak borçlu tarafından 03.10.2023 tarihli satış ilanının 04.10.2023 tarihinde öğrenildiği ve satıştan haberdar olduğu gerekçesi ile şikayetin reddine ve para cezasına hükmedildiği, borçlunun istinaf başvurusunun da Bölge Adliye Mahkemesince aynı gerekçe ile esastan reddedildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 …
@@ -253,6 +271,8 @@ Borçlunun icra mahkemesine başvurusunda, sair fesih iddialarının yanı sıra
 İzmir 3. İcra Hukuk Mahkemesinin 19.06.2025 tarih ve 2024/408 Esas-2025/546 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2026/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203447600)
 
 Borçlular icra mahkemesine başvurusunda, sair iddialarının yanında, tapu sicil müdürlüğünce cins tashihi ve yola terk işlemi için alacaklının muvafakatinin sorulduğu ve muvafakat vermemesi nedeniyle taşınmazın tapuda tarla iken arsa vasfına dönüşmediğinden taşınmazın gerçek değerinin altında satılmasına sebebiyet verdiğini ileri sürerek 15.02.2025 tarihinde yapılan ihalenin feshini talep ettiği, İlk Derece Mahkemesince; şikayetin reddi ile şikayetçi borçlular aleyhine ihale bedelinin %5'i oranında para cezasına hükmedildiği, şikayetçi borçlular tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği anlaşılmıştır.
 
@@ -262,6 +282,8 @@ Borçlular icra mahkemesine başvurusunda, sair iddialarının yanında, tapu si
 
 ## Yargıtay 12. HD 2026/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202543700)
+
 İhale alıcısı vekili Rize Sulh Hukuk Mahkemesi Satış Memurluğunun 21.12.2023 gün ve 2021/38 satış dosyasında 21.12.2023 tarihli talebin reddine ilişkin memur muamelesinin iptali istemi ile icra mahkemesine başvurduğu, İlk Derece Mahkemesince şikayetin kabulü ile 2021/38 Esas sayılı satış dosyasındaki süresi dolan ve esaslı değişiklik sebebiyle hükümsüz kalan kıymet takdirinin iptaline ve ihale işlemlerinin usulüne uygun yenilenmesinin emrolunmasına karar verildiği, karara karşı şikayetçi ihale alacaklısı vekili tarafından istinaf başvurusunda bulunulduğu, Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine kesin olarak karar verildiği, şikayetçi ihale alıcısı vekilinin temyiz talebinde bulunması üzerine Bölge Adliye Mahkemesince, ek kararla kararın kesin nitelikte olması sebebiyle temyiz talebinin reddine karar verildiği, ek kararın şikayetçi ihale alıcısı vekili tarafından temyiz edildiği anlaşılmaktadır.
 
 …
@@ -269,6 +291,8 @@ Borçlular icra mahkemesine başvurusunda, sair iddialarının yanında, tapu si
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2026/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201815400)
 
 Yukarıda belirtilen yasal düzenleme gereğince taşınmazın satış ilanının yerel gazetede mi yoksa yurt genelinde dağıtılan bir gazetede mi yapılacağı hususu taşınmazların toplam muhammen bedeline göre belirlenmelidir. Şikayete konu 5 84... Parselde kayıtlı 1 Numaralı Bağımsız Bölümün muhammen bedeli 940.000,00 TL, 3 numaralı bağımsız bölümün muhammen bedeli 1.035.000,00 TL, 5 numaralı bağımsız bölümün muhammen bedelinin 1.035.000,00 TL, 7 numaralı bağımsız bölümün muhammen bedelinin 990.000,00 TL olup, taşınmazların toplam muhammen bedeli 4.000.000,00 TL olduğundan ilanın, yurt genelinde satışa sunulan ve ilan talebi tarihinde günlük fiilî satışı elli bin adedin üzerinde olan resmî ilan yayınlama hakkını haiz bir gazetede yayınlatılması gerekirken kanuni şartları taşımayan icra müdürlüğünün yerel gazetede satış ilanının yapılmasına yönelik kararının yerinde olmadığı anlaşılmıştır.
 

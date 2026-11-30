@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2016/1669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/206014700)
+
 Davacı vekili dilekçesinde; müvekkilinin göğüs küçültme, karın ve basen bölgelerindeki yağlarının aldırmak üzere davalı hastanede görev yapan diğer davalı doktor ile anlaştığını, 13.12.2011 tarihinde göğüs küçültme ve karın germe ameliyatı yapıldığını, davalı doktorun sağ göğüs ucu su toplayınca müdahale edip suyu boşalttığını, ancak bölgenin kabuklanıp göğüs ucuna yapıştığını, göbek deliğinin içeri kaçtığını, yaklaşık 3 ay sonra ücret karşılığı yeniden ameliyata alındığını, bu ameliyatla gerekli düzeltmelerin ve karın ile bacak bölgesinde liposuction(yağ alma) işlemi yapıldığını, ancak işlemlerin başarısızlıkla sonuçlanması üzerine 2 ay sonra 3.kez ücretsiz olarak ameliyata alınan müvekkiline yapılan müdahale sonrası da olumsuzlukların devam ettiği (göğsünde akıntı v.s) sözkonusu ameliyatlar nedeniyle davacının bedeninin eskisinden daha kötü hale geldiğini, davacının yükümlülüğünü yerine getirdiği, ilk ameliyat için 7.000 TL, 2.ameliyat için 3.000 TL ödediğini, davalıların taahhüdünü yerine getirmediği, davacıyı uyarmadığını, müvekkilinin hayata küstüğü ve depresyon ilaçları kullandığını ileri sürerek, 10.000 TL maddi, 50.000 TL manevi tazminatın davalılardan tahsilini talep
 etmiştir.
 
@@ -45,6 +47,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2014/37066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103434700)
+
 Davacı, davalı hastenede 18.12.2009 tarihinde MR çekilmesi sırasında damar yolu açılırken problem yaşandığını, kolunda ödem oluştuğunu, bir hafta sonra 02.01.2010 tarihinde davalı hastaneye başvurduğunu bir hafta tedavi uygulandığını,bu aşamada gerilediğini ancak tam iyileşmediğini, sonrasında tekrar nüksetmesi üzerine bir başka hastanede ameliyat olduğunu,davalıların ihmali sonucu oluşan ödem nedeniyle sol kolunu kullanamadığını ileri sürerek; 10.000 TL maddi ve 60.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalılar savunmalarında, dava konusu hastaya uygulanan MR işleminin bir başka hastane tarafından yapıldığını, kendilerine husumet yöneltilemeyeceğini, ayrıca kendilerine tedavi için davacı tarafından yapılan başvurusu sonrası davacıya uygulanan tedaviye ilişkin bir kusurları olmadığını savunmuşlardır.
@@ -64,6 +68,8 @@ SONUÇ:Açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASI
 
 ## Yargıtay 13. HD 2013/28228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504701500)
+
 Davacılar, çocukları davacı ...'in ateşlenmesi nedeni ile 8.5.2008 tarihinde davalılara müracaat ettiklerini, orada kendisine yapılan IM enjeksiyon uygulamasından sonra yürüme güçlüğü ile bacağında şiddetli ağrı oluştuğunu, başka bir sağlık kuruluşunda 1,5 ay süre ile tedavi gördüğünü, ancak sağ ayağı üzerine basamadığından tıp fakültesine sevk edildiğini, fizik tedavi uygulamasından da sonuç alınmadığını, bu nedenle kısmi işgöremezliğinin bulunduğu gibi, çektiği ağrı ve acılar nedeni ile, yıprandıklarını ileri sürerek , tedavi giderleri ile işgöremezlik kaybından doğan maddi ve manevi tazminatın faizi ile birlikte ödetilmesini istemişlerdir.
 
 Davalı, davanın haksız ve yersiz açıldığını, yapılan tedavilerin tıp kurallarına uygun olduğunu, kalıcı işgücü kaybının bulunmadığını, talebin de fahiş olduğunu ileri sürerek davanın reddini dilemiştir.
@@ -80,6 +86,8 @@ Aydınlatılmış onamda ispat külfetinin hekim yada hastanede olduğu gözetil
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/18421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602236600)
 
 Davacı, 16.9.2007 tarihinde düşüp kolu kırılınca davalı şirketin işlettiği hastaneye müracaat ettiğini, hastanede görevli ortepedi doktoru tarafından iğne yaptırıldığını ve o anda sağ ayak bileğinin düştüğünü ve topallamaya başladığını, bacağında oluşan güç kaybı nedeni ile davalıların sorumlu olduğunu ileri sürerek, maddi ve manevi olmak üzere şimdilik toplam 30.000.00 TL tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -99,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2013/11915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568423000)
+
 Davalı Hastane, operasyonun başarıyla gerçekleştiğini, ameliyat hakkında davacılara bilgi verildiğini, Bakanlıkça zorunlu tutulan ''sterilizasyon izin belgesi" denilen ve yapılacak uygulamanın öncesi ve sonrası hakkında bilgi veren ve operasyonu yaptıracak kişi tarafından bu operasyona izin verildiğini gösteren belgenin davacılar tarafından imzalandığını, sadece tüplerin bağlatılması değil hiçbir doğum yönteminin %100 gebeliği önleyemeyeceğini, nitekim tüplerin bağlatılması yönteminde de ortalama 150-200 kadından birinin gebe kalma durumunun ortaya çıkacağını savunarak davanın reddini dilemiştir.
 
 Mahkemece, Adli Tıp Kurumu raporu esas alınarak davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -114,6 +124,8 @@ Aydınlatılmış onamda ispat külfetinin hekim yada hastanede olduğu gözetil
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/10489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754747700)
 
 Davacı, 13.11.2000 tarihinde davalı ...’nde by pass ameliyatı olduğunu, ağrılarının devam etmesi üzerine ameliyatı gerçekleştiren davalı doktorlara başvurduğunda, operasyondan sonra doğal bir süreç olan kan pıhtılaşması oluştuğunu bildirdiklerini, başka bir doktora gittiğinde ise, ameliyat sırasında kalbinde sargı bezi unutulduğunun tespit edildiğini, Doktor ...Hastanesi’nde yapılan ameliyatla sargı bezinin çıkarıldığını, beş firmanın başkanlığını ve yöneticiliğini yapmakta olduğundan tedavi süresince maddi ve manevi zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik 50.000-TL maddi, 50.000-TL manevi tazminatın davalılardan müteselsilen ödetilmesine karar verilmesini istemiştir.
 
@@ -131,6 +143,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin ka
 
 ## İstanbul BAM 13. HD 2026/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
+
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
 tarafından düzenlenen belgenin sahte olduğunu gösterdiği, Mahkemece, Yargıtay ve BAM kararları dikkate alınmadan karar verildiği ve verilen kararın hatalı olduğuna ilişkindir.
@@ -145,6 +159,8 @@ Hekim hastanın bilgi alma hakkı kapsamında onu aydınlatmalıdır.
 Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/1223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1229082400)
 
 Davacı vekili dava dilekçesinde; 21.10.2012 tarihinde sürücü ...’ın sevk ve idaresindeki aracı ile seyri sırasında yaya olan davacıya çarpmasıyla meydana gelen kazada davacının ağır derecede yaralandığını, zararların karşılanması için davalı ... şirketine 20.06.2017 tarihinde başvuru yapıldığını, davalı ... şirketinin cevabi yazısında Ankara 5.
 
@@ -164,6 +180,8 @@ duyabileceğinin belirlendiğinin anlaşılması karşısında davacının artan
 
 ## Antalya BAM 4. HD 2026/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216793100)
+
 Davalı ... Sigorta vekilinin cevap dilekçesinde özetle; ... plakalı aracın ... poliçe numaralı mali mesuliyet sigorta poliçesi ile sigortalandığını, davaya konu kazanın meydana gelmesinde davacının ağır kusuru bulunduğunu, davacının kask ve kolluk gibi koruyucu teçhizatları kullanmadan seyahat ettiğini belirterek davacının müterafik kusurunun hesaplanması ile davanın reddi ile yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesini talep etmiştir.
 
 …
@@ -177,6 +195,8 @@ Davalı ..., davalı ... Sigorta vekili, davalı ... Sigorta vekilinin istinaf b
 
 ## Ankara BAM 35. HD 2026/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204429300)
+
 Davalı vekili cevap dilekçesinde; müvekkili şirketin poliçe kapsamında sorumluğunun poliçe üzerinde yazılı azami teminat limitleri ile sınırlı olmak üzere poliçede yazılı özel şartlar ve trafik sigortası genel şartları kapsamı ile sınırlı olduğunu, müvekkili şirket sigortalısının kusuru oranında tazminat ödemesi yapmakla yükümlü olduğunu, öncelikle müvekkili şirket sigortalısı 10... plakalı araç sürücüsünün dava konusu kazanın meydana gelmesinde kusuru bulunduğunun ispat edilmesi gerektiğini, kusur ve maluliyet oranlarının tespiti için gerekli raporların alınması gerektiğini bildirerek, davanın reddini talep etmiştir.
 
 …
@@ -188,6 +208,8 @@ Mahkemece yapılan yargılama sonunda; dava dışı sürücü ...'un %50 oranın
 Tüm dosya kapsamından; sigortalı araç sürücüsü dava dışı ... ...’nun olay günü saat 16:20 sıralarında sevk ve idaresindeki 10... plakalı otomobil ile Atatürk Caddesi - Basma Köprü istikametine seyrettiği, Basın Şehitleri Caddesinin Şehit Raif Özgür Sokak ile birleştiği sağ şeridi takiben girdiği olay yeri kavşakta, seyrine göre sol taraf orta ayırıcıdan ölü davacı ...’nin koşarak girdiği yolda sol şeritte seyreden sigortalı araç sürücüsünün aracının sol yan ve ön köşe kısımları ile müteveffaya çarptığı, müteveffanın yaralanarak hastaneye kaldırıldığı ve 21/06/2022 tarihinde hayatını kaybettiği, ceza dosyası kapsamında yer alan ölü muayene ve otopsi tutanağında, müteveffanın ölüm sebebinin olay günü geçirmiş olduğu trafik kazası ile illiyetli olarak kafa travması, beyin kanaması başta olmak üzere genel beden travması ve buna bağlı gelişen komplikasyonlar olduğunun belirlendiği, davacı ... vekili tarafından eldeki maddi tazminat istemli davanın açılmasından sonra vefat etmesi sebebiyle davaya mirasçıları tarafından devam edildiği anlaşılmıştır.
 
 ## Ankara BAM 23. HD 2026/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200918500)
 
 Davacılar vekili özetle: Davacı ...'nun doğum yapmak için Ankara Dr. Sami Ulus Hastanesine başvurduğunu, davacı ile ilgili tüm takip işlemlerinin bu hastanede görevli ve davalıya sigortalı hekim Dr. ... tarafından gerçekleştirildiğini, davacının uzun süre suni sancı verilerek normal doğuma zorlandığını, 13/08/2013 tarihinde doğumun gerçekleştiğini, kötü tıbbi uygulama nedeni ile oksijensiz kalan küçük ...'nun özürlü olarak hayatını sürdürmek zorunda kaldığını beyan ederek; her bir davacı için ayrı ayrı 75.000,00 TL manevi tazminat ile 1.000,00 TL maddi tazminatın davalıdan alınmasına karar verilmesini istemiştir.
 

@@ -28,7 +28,7 @@ Davacı, dava konusu edilen 3 parça taşınmazda hissedar olduğunu davalı kar
 
 Davalı; babalarının ölümünden sonra taşınmazların rızaen bölüşüldüğünü, 2011 yılına kadar tarlaları ekmediğini, daha sonrasında kendisine düşen tarlaları ekmeye başladığını, 2000 yılında yapılan toplulaştırma sonrası davacının aldığı tarlanın davacı adına yazıldığını ancak davalı ve diğer kardeşe rızaen yapılan bölüşmedeki taşınmazların ortak yazıldığını , bu yerlerin de kendisi ve diğer dava dışı kardeşleri tarafından ekildiğini, davanın reddini savunmuştur.
 
-Mahkemece; dava konusu 657 parsel yönünden davanın kabulüne davalının davacının payı oranında elatmasının önlenmesine 4.180,69 TL ecrimisilin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline, fazlaya ilişkin 615 ve 195 ada 5 parseller yönünden ise 615 parsel taşınmazın bir kısmının boş olması, diğer kısımlarının ... ve ... tarafından kullanılması 195 ada 5 parselin ise dava dışı Faik Koçak tarafından ekilmiş olması gerekçesiyle davanın reddine karar verilmiştir. Hüküm davacı vekili tarafından süresinde temyiz edilmiştir.
+Mahkemece; dava konusu 657 parsel yönünden davanın kabulüne davalının davacının payı oranında elatmasının önlenmesine 4.180,69 TL ecrimisilin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline, fazlaya ilişkin 615 ve 195 ada 5 parseller yönünden ise 615 parsel taşınmazın bir kısmının boş olması, diğer kısımlarının ... ve ... tarafından kullanılması 195 ada 5 parselin ise dava dışı ... tarafından ekilmiş olması gerekçesiyle davanın reddine karar verilmiştir. Hüküm davacı vekili tarafından süresinde temyiz edilmiştir.
 
 Dava; paydaşlar arası elatmanın önlenmesi ve ecrimisile ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012694100)
+
 Davacı vekili; davalılar aleyhine Ankara 10. İcra Müdürlüğünün 2012/5493 Esas sayılı dosyası ile icra takibi başlatıldığını, icra takip dayanağının müvekkilinin ciro yoluyla hamili olduğu zamanaşımına uğramış olan 22.05.2008 keşide ve vade tarihli, 750.000,00 TL bedelli bono olduğunu, anılan icra takibinin davalıların itirazıyla durdurulduğunu, yapılan itirazın haksız ve dayanaksız olduğunu, zamanaşımına uğramış bonoya dayalı olarak sebepsiz zenginleşme hükümlerine göre alacak talebinde bulunulabileceğini, bonoya ilişkin müracaat haklarının zamanaşımına uğramadığını ileri sürerek icra takibine vaki itirazın iptaliyle takibin devamına, davalılar aleyhine alacağın %40’ndan aşağı olmamak üzere icra inkâr tazimatına karar verilmesini talep etmiştir.
 
 Davalı vekili; takip konusu senedin zamanaşımına uğradığını, kıymetli evrak niteliğini kaybettiğini, devrin alacağın temliki hükümlerine göre yapılması gerektiğini, temel ilişkiye dayanılmadığını, bononun adi senet mahiyetinde olduğunu, ciro yoluyla devredilemeyeceğini, davacının aktif husumet ehliyetinin bulunmadığını, müvekkillerinin hamil ile akdi ilişkilerinin mevcut olmadığını, ciro eden...
@@ -126,6 +128,8 @@ Yukarıda (2) no.lu bentte açıklanan nedenlerle temyiz olunan Mahkeme kararın
 
 ## Yargıtay 11. HD 2025/7385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198651400)
+
 Davacı vekili dava dilekçesinde; tarafların 23.07.2018 tarihinde bir okulun öğrenci servis taşımacılığı hizmetini yürütmek adına okul servis taşıması alt işveren sözleşmesi akdettiklerini, sözleşme uyarınca müvekkilinin (tedarikçi) bir eğitim yılı için bu işi yüklendiğini, tarafların ayrıca 07.08.2018 tarihinde imzaladıkları bir protokol ile taşıma işi sonrası elde edilecek gelirin nasıl bölüşüleceğini düzenlediklerini, bu protokolde gelirin %20'sinin davalıya, kalanın ise tedarikçiye ödeneceğinin kararlaştırıldığını, ayrıca tedarikçiye ödenecek bedellerden hangi kalemlerde indirim yapılacağının düzenlendiğini, kesilen fatura toplamı ile ödenen tutar arasındaki farktan dolayı müvekkilinin davalıdan 100.379,36 TL bakiye fatura alacağı bulunduğunu, ödenmeyen fatura bedeli alacaklarının yanı sıra gerçek tahsilat üzerinden de 26.565,28 TL'lik bir bakiye alacaklarının kaldığını, bu sözleşmesel ilişkiden dolayı müvekkili tarafından verilen teminat senedinin de müvekkiline iade edilmediğini ileri sürerek 100.379,00 TL alacağın fatura tarihlerinden itibaren, 26.560,00 TL alacağın ise son kesinti tarihi olan 20.06.2019 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan
 tahsiline, 500.000,00 TL bedelli teminat senedinin iptaline karar verilmesini talep etmiştir.
 
@@ -143,6 +147,8 @@ alacağının teminatı olarak verildiğinin kabulü gerektiği, ancak davalın�
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201116400)
 
 Davacı vekili dava dilekçesinde; Manisa Valiliği Defterdarlık Kanun Hükmünde Kararname İşlemleri İl Bürosu'nun talebi üzerine Manisa Valiliği Defterdarlık Muhakemat Müdürlüğü'nün 16.03.2017 tarihli yazısıyla Turgutlu Mal Müdürlüğünden; Kanun Hükmünde Kararname (KHK) ile kapatılan kurumlar arasında bulunan ... Eğitim Yayıncılık İnşaat Ticaret A.Ş.'de (Özel ... Okulları) bulunan ve kapatılan kurum malvarlığına dahil edilmesi gereken 102 adet kambiyo senedinin ve 11 adet çekin tahsil edilmesi gerektiğini, bu evraklar arasındaki 16 adet senedi davacının düzenlediğini, bu senetlerin vade tarihlerinin 2018, 20 19... yıllarının değişik ayları olduğunu, bu senetlerin vade tarihlerine kadar Turgutlu Malmüdürlüğü tarafından muhafazası ile vade tarihi geldiğinde alacağın tahsili için gerekli işlemlerin yapılmasının talep edildiğini, davacının, işbu senetler yönünden KHK ile kapatılan ...
 
@@ -162,6 +168,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/6790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200781600)
+
 Davacı vekili dava dilekçesinde; müvekkili ...'in 90 yaşında ve bakıma muhtaç olduğunu, zihni melekelerinin zayıf olduğunu, yaşı itibariyle gözlerinin iyi görmediğini ve yazıları okuyamadığını, kulaklarının az duyduğunu, yaşı, sosyal yaşamı, geliri itibariyle başkasından borç isteyip, borç alacak durumu ve ihtiyacı olmadığını, daha önce başkaları tarafından kandırılıp elinden senet alındığını, bu hususla ilgili yargılamaların devam ettiğini, müvekkili tek başına yaşadığı için eş bulma vaadiyle defalarca kandırıldığını, müvekkilinin davalıyı tanımadığını, herhangi bir ad altında borç para almadığını, davalı hakkında dolandırıcılıktan dolayı şikâyette bulunulduğunu, davalının 90 yaşındaki müvekkiline parça parça 3.000.000,00 TL nakit parayı senet tanzim tarihine kadar vermesinin, herhangi bir yazılı belge almamasının, senet tarihinde ise yanında iki kişi ile gidip 3.000.000,00 TL gibi bir parayı verdiğine dair senet aldığını iddia etmesinin hayatın olağan akışına aykırı olduğunu, müvekkilinin hile ve desise ile kandırıldığını, davalının savcılık aşamasındaki beyanlarının çelişkili olduğunu ileri sürerek müvekkili aleyhine başlatılan icra takibine dayanak bonodan dolayı müvekkilinin
 borçlu olmadığının tespitine ve davalı aleyhine kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -178,6 +186,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205363400)
 
 Davacı vekili; davalı tarafından müvekkili aleyhine ortak arsa alımları nedeniyle verilen ve iade edilmeyen para alacağı gerekçesiyle Bakırköy 4.
 
@@ -196,6 +206,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184435700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; dava konusu teknenin davacıya tesliminden sonra su alması nedeniyle onarım için karaya çekildiği marina tutanağı ve tamir faturaları ile sabit olduğu, satın alınan teknenin bu kadar kısa sürede su çekmesinin hayatın olağan akışına aykırı olması nedeniyle davalıya iadesinin ve teknenin davalıya iade edilmiş olması nedeniyle ödenen bedelin iadesi için başlatılan takibe vaki itirazın iptali ile istirdat taleplerinin haklı olduğu, davalının yemin deliline dayanmadığı ve dekontta açıklama bulunmadığından kısmi bedel iadesi savunmasının da ispatlanamadığı gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -203,6 +215,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184948200)
 
 Davacı vekili; müvekkili ile dava dışı ..'in müvekkiline ait 34... plakalı aracın 500.000,00 TL bedelle satışı için anlaştıklarını, müvekkilinin .'ın talebi üzerine araç satışı için davalıya vekaletname verdiğini, davalının da müvekkiline vekaleten ... Noterliğinin 26.07.2021 tarihli ve 0 ... yevmiye nolu araç satış sözleşmesi ile aracı dava dışı ..'a sattığını, ancak satış parasını müvekkiline ödemediğini, satış sonrası telefon hatlarını kapatmaları sebebiyle davalı ve dava dışı alıcıya ulaşılamadığını, aracın bedeli resmi satış senedinde 241.290,00 TL olarak gösterilmesine rağmen piyasa değerinin 500.000,00 TL olduğunu, alacağın tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, alacağın %20'sinden az olmamak üzere inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -219,6 +233,8 @@ Mahkeme kararında belirtilen gerekçeye, gerekli ihtarı içeren ön inceleme d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164364600)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri aleyhinde Akçaabat İcra Dairesinin 2020/3709 E. sayılı dosyasında 42.000,00 USD miktarlı bonoya dayalı takip başlatıldığını, müvekkillerinin bonodan doğan borcunun 40.000,00 USD'lik kısmını elden davalının oğlu ve temsilcisine ödediğini ancak akrabalık ilişkisi ve kalan bakiye nedeniyle bononun teslim edilmediğini, daha sonra anılan takibin haksız şekilde açıldığını, müvekkillerinin aleyhlerinde başlatılan takip miktarı kadar borçları bulunmadığını ileri sürerek müvekkillerinin davalıya 40.000,00 USD borçlu olmadıklarının tespiti ile takibin bu miktar kadar iptaline ve bu miktar üzerinden kötüniyet tazminatına hükmedilmesini talep etmiştir.
 

@@ -59,6 +59,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 
 ## Adana BAM 9. HD 2026/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207535100)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının dayandığı hukuki sebepler dilekçede belirtilmediğinden davanın usul yönünden reddini talep ettiğini, davacının borçtan kurtulmak adına hayal ürünü gerçek dışı iddialarda bulunduğunu, ...
 
 …
@@ -108,6 +110,8 @@ Diğer yandan ... yönünden yapılan değerlendirmede de davacı tarafça senet
 Yine, davalı ... ile davalı şirket yetkilisinin ceza dosyasındaki beyanlarının da birbiriyle uyumlu olduğu gözetildiğinde, muvazaa iddiasının da kanıtlanamadığı anlaşılmaktadır.
 
 ## Adana BAM 9. HD 2026/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207538000)
 
 DAVACILAR İDDİA VE SAVUNMALARININ ÖZETİ :
 

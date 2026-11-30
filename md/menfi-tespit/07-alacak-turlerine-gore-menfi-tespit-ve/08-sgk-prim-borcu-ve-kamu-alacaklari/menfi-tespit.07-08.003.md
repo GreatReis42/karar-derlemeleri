@@ -140,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 10. HD 2026/1471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206236100)
+
 Davalı Kurum vekili cevap dilekçesinde özetle; dava konusu Kurum alacağının zamanaşımına uğramadığı, Kurum işlemlerinin yerinde olduğu savunmasıyla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -176,6 +178,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/76 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195760900)
+
 Davacı vekili; 6446 sayılı Elektrik Piyasası Kanunu'nun (6446 sayılı Kanun) Geçici 6. maddesi kapsamında çıkarılan Genel Aydınlatma Yönetmeliği (Yönetmelik) ile Genel Aydınlatma Tebliği (Tebliğ) uyarınca, davalı tarafça müvekkili şirketin görev bölgesinde yapılan genel aydınlatma denetimi sonrasında hazırlanan nihai rapor ile Temmuz 2013 ile Ağustos 2014 dönemleri arasında fazla ödeme yapıldığı tespit edilerek, 48.754.057,42 kWh tüketim karşılığı olarak 24.794.029,97 TL'nin iadesinin talep edildiğini, ancak talep edilen tutarın yasal dayanağı bulunmadığını, rapora yapılan itirazlarının ise değerlendirilmediğini ileri sürerek, müvekkilin davalıya borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -192,6 +196,8 @@ TEDAŞ’ın bu fıkra kapsamındaki denetim işlemleri için yapacağı her tü
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca usulden BOZULMASINA …
 
 ## Yargıtay 10. HD 2025/16946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195623200)
 
 Davacı vekili dava dilekçesinde özetle; davacının 18.07.2008 tarihinde BağKur kapsamında emekli olduğu, davacı emekli olduktan sonra intibak yapıldığı gerekçesiyle 7.017,85 TL borç çıkarıldığı, davacının 12.10.2016 tarihli dilekçesi ile borcun yersiz olduğu, kanuni dayanaktan yoksun olduğu gerekçesiyle Kuruma başvurduğu, ancak olumsuz cevap verildiği, oysa 6385 sayılı Kanun'un 11. maddesi gereğince basamak intibakı yapılmayacağı, Kurum işlemlerinin usul ve yasaya aykırı olduğu iddiasıyla davacıya Kurum nezdinde çıkarılan borcun iptali ve borçlu olmadığının tespiti ile şimdilik yapılan haksız 691,80 TL'nin yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -211,6 +217,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 10. HD 2025/16881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195435100)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı şirketin borçları nedeniyle Kurum tarafından 2007/22393-22392, 2008/11980-11981, 2010/11938-119 39... takip no.lu ödeme emirlerinin 24.06.2015 tarihinde davacının babası ...'a tebliğ edildiğini, takibin kesinleştiğinden bahisle davacının yurt dışında çalıştığı üniversitenin Ankara’da bulunan merkezine 18.08.2015 tarihinde 55.000 TL’lik maaş haczi gönderildiğini, oysa ki davacının ikametgahının yurt dışı olduğunu, ayrıca 12.09.2008-24.11.2009 tarihleri arasında %10’luk hisse ile ortak olduğu şirketteki tüm hisselerini 12.09.2008 tarihinde şirketteki ... ve ...'ye eşit şekilde devrederek ortaklıktan ayrıldığını, anılan dönemde şirket müdürü olmadığını ileri sürerek, usulsüz olarak yapılan tebligat ve usulsüz yapılan haciz ile davacının maaşına konulan haczin kaldırılmasına, haksız yere yapılan takip nedeniyle %10 tazminatın davalıdan tahsiline ve borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -228,6 +236,8 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 10. HD 2025/15313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195767900)
+
 Davalı Kurum vekili, Kurum işlemlerinde usul ve yasaya aykırı bir hususun bulunmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -239,6 +249,8 @@ Dosya içinde bulunan bilgi ve belgelere göre, davacının davalı Kurum taraf�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2025/14495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192501000)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı (eski unvanı ... A.Ş.) .... Paz.
 
@@ -256,6 +268,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun’un 370. ma
 
 ## Yargıtay 10. HD 2025/13972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196588000)
+
 Davalı Kurum vekili cevap dilekçesinde özetle; davacının davayı açmasında hukuki yarar bulunmadığını, 2015/18672 takip sayılı ödeme emrinin müvekkili Kurumda ... sicil sayılı dosyada işlem gören ve davacının ortağı olduğu belirlenen ... Pazar Elektronik İletişim Ticaret Limited Şirketi unvanlı iş yerine ilişkin 5510 sayılı Kanun'dan kaynaklanan 2014/8, 2015/1-7 dönemlerine ait prim borçlarına ilişkin olduğunu ve 6183 sayılı Kanun'a göre icra takibi başlatıldığının anlaşıldığını, şirketin tescil edilmiş yetkili temsilcisi olan davacının sorumluluğuna gidilmesinde herhangi bir hukuka aykırılık bulunmadığını beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -267,6 +281,8 @@ Bu itibarla davalı Kurum vekilinin istinaf taleplerinin yerinde olduğu anlaş�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2025/13274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194978500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... Çağ. Tur.
 
@@ -280,5 +296,7 @@ kalmadığı kabul edilerek karar verilmesi usul ve kanuna aykırı olup, bozma 
 Davacı ve davalı Kurum vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2025/12359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173739400)
 
 Bu kapsamda, yeniden geri çevirmeye mahal bırakmaksızın; dava dosyasının seri dava olup olmadığının tetkiki açısından, İlk Derece Mahkemesi tarafından 29.01.2025 tarihinde dava dosyası ile birlikte seri dava olarak kaç adet karar verildiği (aynı vekil tarafından Sosyal Güvenlik Kurumu Başkanlığına karşı açılmış, Kurum işleminin iptali ve menfi tespit istemli) tespit edilerek, tespit edilen dosyaların karar örneklerinin UYAP sistemi üzerinden eklenerek gönderilmesi gerektiği anlaşılmıştır.

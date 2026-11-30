@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/5690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187397600)
+
 Davacı vekili dava dilekçesinde; davalının leasing yolu ile kiraladığı iş makinesini müvekkiline adi yazılı sözleşme ile sattığını, sözleşme gereği müvekkilinin edimini eksiksiz olarak yerine getirdiğini, edimini yerine getirmeyen davalının borcundan dolayı iş makinesinin haczedilerek muhafaza altına alındığını, böylece sözleşmenin ifasının davalının kusuru ile imkansız hale geldiğini, müvekkilinin ödediği parayı davalıdan isteme hakkının doğduğunu, davalının ödeme yapmaması nedeniyle başlatılan icra takibine haksız itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ V.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının tüm
 
 ## Yargıtay 3. HD 2025/5155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195920400)
+
 Davalı vekili; rücu talebinin 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 591. maddesine aykırı olduğunu davacının yersiz olarak İtalyan makamlarına ödediği miktarı müvekkilinden isteyemeyeceğini, müvekkilinin her türlü yasal yükümlülüğünü yerine getirdiğini, geçici ithal edilen eşyayı eksiksiz ve aynen .. gümrüğünün onayıyla yurda soktuğunu, davacının .. gümrüğünün haksız tahakkukuna karşı herhangi bir itirazda bulunmadan veya yasal yollara başvurmadan sadece kefil kuruluş olması nedeniyle ödeme yaptığını, oysa kefilin bütün def'ileri alacaklıya karşı ileri sürmek zorunda olduğunu, kefilin bu def'ileri bildiğini veya bilmesi gerektiğini ispat eden asıl borçlunun bu defiler ileri sürülmüş olsaydı ödemeden kurtulacağı ölçüde rücu hakkını kaybedeceğini, davacının da malın süresi içinde yurda sokulduğunu bildiği halde itiraz etmediğini, dolayısıyla rücu talep edemeyeceğini savunarak, davanın reddini istemiştir …
 
 …
@@ -49,6 +53,8 @@ Davalı vekili; rücu talebinin 6098 sayılı Türk Borçlar Kanunu'nun (6098 sa
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162849000)
 
 Davacı vekili; davalının, davacıdan satın aldığı narenciyeleri ihraç ettiğini ve davalının, müvekkili adına 2012 Ocak döneminde 98.000,00 TL beyanda bulunup %2 tutarında 1.968,00 TL kesinti yaparak stopaj ödemesi yaptığını, kalan bedeli ise müvekkiline ödemesi gerektiğini, davalının tacir olduğunu ve basiretli tacir gibi davranma zorunluluğunun bulunduğunu, Vergi Usul Kanununa göre belirli bir miktar üzerindeki her türlü, tahsilat ve ödemelerin banka, benzeri finans kurumları veya posta idareleri aracılığıyla yapılmasının zorunlu hale geldiğini, bu bakımdan elden ödemenin borç miktarı bakımından mümkün olmadığını, borçlu davalının borcunu ödememek ve zaman kazanmak için haksız ve kötü niyetli olarak borca ve takibe itiraz ettiğini ileri sürerek, davalının haksız ve kötü niyetli itirazının iptaline, takibin devamına, asıl alacağın %40'dan az olmamak üzere tazminat ödenmesine karar verilmesini talep etmiştir.
 
@@ -63,7 +69,9 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2281 K.
 
-Davacı vekili,müvekkilinin davalının banka hesabına 25/01/2017 tarihinde 55.000,00 Euro borç para gönderdiğini, dekontun açıklama kısmına ''Bora Kosif Borç Olarak Verdim'' yazdığını, davalı ile bu borcun 30.01.2020 tarihine kadar ödeneceği kararlaştırılmasına rağmen borcunu ödememesi üzerine 28.02.2020 tarihli ihtarname ile tebliğ tarihinden itibaren 6 hafta içinde borcunu ödemesini, aksi halde yasal yollara başvuracağını ihtar ettiğini, davalının aynı zamanda avukatlığını da yaptığını, davalının cevabi ihtarname ile borcunu inkar ederek kendisini vekillikten azlettiğini, alacağının tahsili amacıyla davalı hakkında icra takibi başlattığını, davalının takibe itiraz ettiğini ileri sürerek itirazın iptali ile 55.000,00 Euro alacağın fiili ödeme tarihindeki kur üzerinden TL’ye çevrilerek temerrüt faizi ile birlikte davalıdan tahsilini, davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162795600)
+
+Davacı vekili,müvekkilinin davalının banka hesabına 25/01/2017 tarihinde 55.000,00 Euro borç para gönderdiğini, dekontun açıklama kısmına ''... Borç Olarak Verdim'' yazdığını, davalı ile bu borcun 30.01.2020 tarihine kadar ödeneceği kararlaştırılmasına rağmen borcunu ödememesi üzerine 28.02.2020 tarihli ihtarname ile tebliğ tarihinden itibaren 6 hafta içinde borcunu ödemesini, aksi halde yasal yollara başvuracağını ihtar ettiğini, davalının aynı zamanda avukatlığını da yaptığını, davalının cevabi ihtarname ile borcunu inkar ederek kendisini vekillikten azlettiğini, alacağının tahsili amacıyla davalı hakkında icra takibi başlattığını, davalının takibe itiraz ettiğini ileri sürerek itirazın iptali ile 55.000,00 Euro alacağın fiili ödeme tarihindeki kur üzerinden TL’ye çevrilerek temerrüt faizi ile birlikte davalıdan tahsilini, davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
 
@@ -76,6 +84,8 @@ Somut olayda, davacı tarafın icra takibinde Euro cinsinden işleyecek faizi ve
 Temyiz olunan, Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136397600)
 
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı ... Matbaacılık Ltd. Şti. arasında imzalanan genel kredi sözleşmesinde davalıların müteselsil kefil olduğunu, kredi borcunun ödenmemesi üzerine alacağın tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek davalıların icra takibine itirazının iptaline, %20 oranında icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -90,6 +100,8 @@ Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması ger
 VI. SONUÇ: Yukarda açıklanan nedenlerle davalıların temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2024/13175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090550600)
 
 Davacı vekili dava dilekçesinde; 22.12.1999 tarihinde Tasarruf Mevduatı Sigorta Fonuna (TMSF) devredilen ... AŞ Mersin şubesi müşterisi narenciye şirketi ortaklarından D.A. adına gelen 116.500,00 DM havalenin, Şirketin diğer ortağı .... tarafından Şirket antetli kâğıt ve Şirket mührü kullanılmak suretiyle sahte imza ile para çektikleri şubedeki müşterek hesaplarına alacak olarak kaydedildiğini ve aynı gün çekildiğini, söz konusu teminat mektubuna dayalı olarak yapılan işlemlerin usulsüz olarak yapıldığı ve imzanın da kendisine ait olmadığı iddiası ile D.A. tarafından 1992 tarihinde asliye ticaret mahkemesi nezdinde Banka aleyhine açılan dava neticesinde paranın D.A'ya ödenmesine karar verildiğini ve Banka tarafından paranın D.A'ya 26.05.1993 tarihinde ödendiğini, daha sonra Bankanın zararına yol açan işlemlerde imzası bulunan davalılar hakkında Mersin 3.
 
@@ -108,10 +120,14 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2024/7738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092660000)
+
 Öte yandan; İlk Derece Mahkemesince, davanın kısmen kabulü ile davaya konu ‘Mehmet Nesih Özmen Mahallesi, .... Caddesi Selvi Sokak No: 10/B/C 1. Kat, 2.Kat,3. Kat ..../İstanbul’ adresindeki mecurdan davalı/kiracının İİK.269/a maddesi gereğince tahliyesine, ‘..... Mahallesi .... Caddesi .... Sokak No:10/A 1. Kat, 2. Kat, 3. Kat .../İstanbul’ adresi için tahliye isteminin reddine karar verilmiştir. Taraflarca anılan karara yönelik olarak yapılan istinaf başvuruları üzerine ise davacı/kiralayanın başvurusunun esastan reddine ve davalının istinaf başvurusunun ise usulden reddine hükmedilmiştir. İş bu karar nedeniyle taraflarca yapılan temyiz başvurusu üzerine ise Dairemizce; temyiz konusu miktar yönünden kesinlik sınırını geçmediği anlaşılmakla tarafların temyiz başvurusunun reddine karar verilmiştir.
 Sonrasında, davalı/kiracı tarafından yapılan maddi hatanın giderilmesi talebi incelendiğinde, öncelikle itiraza konu takip talebi ve ödeme emrinde takip konusu olarak 15.07.2019 başlangıç tarihli ve 12 Ay süreli olmak üzere ‘…10/B ve 10/C..’ adresine ait kira sözleşmesinin gösterildiği ve takip dosyasına sunulmuş olduğu anlaşılmakla, gerek İlk Derece Mahkemesince verilen kısmi kabul ve kısmi ret kararına, gerekse davalı/kiracının temyiz dilekçesindeki itirazlara göre taşınmazın sadece ‘….10/B ve 10/C..’ adresindeki bölümler olduğu anlaşılmıştır. Dolayısı ile takip konusu edilen ve taraflarca da kabul edilen 15.07.2019 tarihli kira sözleşmesinde yıllık kira bedeli, Bölge Adliye Mahkemesinin karar tarihine göre temyiz kesinlik sınırının altındadır.
 
 ## Yargıtay 11. HD 2024/6761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089297900)
 
 Davalı Platform...Ltd.Şti. vekili cevap dilekçesinde; araç sürücüsünün kasten veya ağır kusuru sonucu gerçekleşen bir emtia hasarı da bulunmadığını, hava koşullarının ve yol durumunun kötü olması ve yol zemininin kaygan olması nedeniyle kaza meydana geldiğini, müvekkilinin araç sürücüsünün tüm tedbirleri almasına rağmen gerçekleşen kazada ağır kusurlu olduğuna dair bir tespit bulunmadığını, sigortalı tarafından süresinde ihtar/ihbar da gönderilmediğini, tek taraflı olarak yapılan hasar tespitine dayalı hasarı bedelini kabul etmediklerini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -131,6 +147,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davalı Galata Taşımacılık ve Tic
 
 ## Yargıtay 3. HD 2024/2717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095179100)
+
 Davacı vekili; müvekkilinin davalı bankanın 2007 yılından beri vekilliğini üstlendiğini, Ankara ili ve ilçelerindeki kendisine tevdi dosyalarda ''kredi borcundan kaynaklanan alacakları''nı ve buna bağlı olarak çıkan işleri takip ettiğini, davalı banka tarafından icra dosyalarında yapılan tahsilatlarda yasal vekalet ücretlerinin müvekkiline serbest meslek makbuzu ile ödendiğini, bunun dışında ise müvekkiline akdi vekalet ücretlerinin ödenmediğini, davalı tarafa ihtarname gönderilse de sonuç alınamadığını, toplamda 237 adet dosya ile takibe konulan 859.127,96 TL alacak için 2017 yılı sonunda semeresizlik belgeleri alındığını, taraflar arasındaki sözleşmede semeresezlik belgelerine ilişkin hüküm bulunmasına rağmen AAÜT altında kararlaştırılan ücretlerin geçersiz olduğunun aşikar olduğunu, bundan dolayı fazlaya ilişkin hakları saklı kalmak üzere;
 237 dosya için 15.935,00 TL'nin, davalı tarafın temerrüde düşürüldüğü 13.02.2018 tarihinde geriye dönük 5 senelik ''hitam edilmiş bulunan'' 721 dosya için 50.000,00 TL'nin, takip çıkışı toplamı 1.647.388 TL olan 131 adet dosyadan yapılan 648.500 TL tahsilat için 30.000,00 TL'nin, bunun haricinde şu an derdest olan ancak tahsilat yapılmayan 240 dosya için en az iki yıllık bir emek ve mesai harcandığı için 20.000,00 TL'nin ve itirazın iptali nedeniyle açılmış davalar nedeniyle 5.000,00 TL vekalet ücretinin hakkın doğum tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -147,6 +165,8 @@ Takip konusu alacağın avukat tarafından usulüne ve yasalara uygun olarak aci
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021716900)
 
 Davacı vekili dava dilekçesinde; davalıların birlikte ...-Otoyol İnş. Nak. Ltd.
 
@@ -165,6 +185,8 @@ hukuki yararının bulunmadığı gerekçesiyle, davanın davalı şirket yönü
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086435700)
 
 Davacı vekili; borçlu abone Albayrakyapı Mühendislik İnş. San. ve Tic. Ltd. aleyhine kullanılan suyun bedelinin ödenmemesine dayanılarak icra takibi başlattıklarını, yapılan araştırma sonucunda abonesi olan şirketin ...
 
@@ -186,6 +208,8 @@ Açıklanan sebeple;Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayı
 
 ## Yargıtay 11. HD 2024/1353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030850400)
+
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan sözleşme uyarınca korkuluk demirlerinin imalatı ve teslimi konusunda davalı ile anlaştığını, imalatları teslim ettiğini, iki adet fatura tanzim ettiğini, bu faturaları davalıya gönderdiğini, davalının ödeme yapmaması üzerine bakiye alacağın tahsili için davalı aleyhine ilamsız icra takibi başlattığını, davalının itirazı ile takibin durduğunu ileri sürerek itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -206,6 +230,8 @@ mahsup edilesiyle bakiye alacağın KDV dahil 43.414,63 TL olduğu hesaplandığ
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981940000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Coca Cola'nın Aybastı bayisi olduğunu, ticareti terk etmeye karar vermesi üzerine deposunda bulunan malı davalıya beş adet fatura ile defaten sattığını ve teslim ettiğini, faturaların davalı kayıtlarına işlendiğini ancak fatura karşılığı bedelin ödenmemesi üzerine davalı aleyhine Gölköy İcra Müdürlüğünğn 2016/57 sayılı dosyasına başlatılan icra takibine davalının itirazının haksız olduğunu ileri sürerek itirazın iptali ile icra inkâr tazminatına karar verilmesini talep etmiştir.
 

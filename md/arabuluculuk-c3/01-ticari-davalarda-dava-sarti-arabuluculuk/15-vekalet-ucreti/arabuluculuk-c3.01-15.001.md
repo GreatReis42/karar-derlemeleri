@@ -21,13 +21,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/10205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169209200)
+
 Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesinin 30.03.2021 tarihli ve 2021/422 Esas 2021/470 Karar sayılı kararı ile dosyada yeniden maluliyet raporu alınmasının gerekmediği, düzenlenen raporun dosya kapsamı ile uyumlu olduğu belirtilmiş ancak davalının manevi tazminat miktarına yönelik itirazları yerinde bulunmuş, davacının kaza nedeniyle % 9,2 oranında malul kalıp, 4 ay iyileşme süresi olması ve davalının % 85 kusuru dikkate alındığında manevi tazminatın 15.000,00 TL üzerinden kısmen kabulü gerektiği değerlendirilmiş, yine arabuluculuk görüşmeleri nedeniyle davacı lehine maktu arabuluculuk faaliyeti için vekalet ücreti takdir edilmesinin ve arabuluculuk ücretinin kabul ret oranında davalıdan tahsiline karar verilmesinin hatalı olduğunu belirterek taraf vekillerinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılması ve düzeltilerek yeniden esas hakkında hüküm kurularak davanın kısmen kabulüne, 15.000,00 TL manevi tazminatın 14.02.2019 tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin taleplerin reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2025/4215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165335600)
+
 Vekâlet ücreti, HMK'nın 323. maddesi kapsamında yargılama giderlerindendir. Yargı organlarınca vekâlet ücretine hükmedilebilmesi için bir tarafın kendisini avukat ile temsil ettirmesi ve davanın da kısmen ya da tamamen bu taraf lehine sonuçlanması gerekir. İlk Derece Mahkemesince asıl ve birleşen dosyaların zorunlu arabuluculuk şartını gerçekleştirmediğinden davaların usulden reddine karar verilirken birleşen 2023/678 E. sayılı dosyada davalı BDDK lehine maktu vekâlet ücretinin davacıdan tahsili ile davalı Kuruma ödenmesine karar verilmemesi bozmayı gerektirir.
 
 ## Yargıtay 3. HD 2025/2164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162710500)
 
 Taraflar arasında düzenlenen 01.03.2022 tarihli sözleşmede "taraflar arasında akdedilen bu avukatlık sözleşmesinden ve vekalet ücretinden kaynaklanan uyuşmazlıklar öncelikle, arabuluculuk girişimiyle çözümlenecektir. ... Arabuluculuk girişiminden sonuç alınamazsa, uyuşmazlık Baro Hakem…
 
@@ -43,9 +49,13 @@ Yukarıda belirtilen kanuni düzenlemeler hep birlikte değerlendirildiğinde; a
 
 ## Yargıtay 5. HD 2024/9669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121636100)
+
 6102 sayılı Türk Ticaret Kanunu'nun 4 üncü maddesine göre, "Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın ayrıca maddede sayılan hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılır." 4721 sayılı Kanun'un 1007 nci maddesinden kaynaklanan tazminat istemine dayalı davaların bu kapsamda değerlendirilmesi mümkün olmadığından 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-11 maddesi gereği davalı tarafın zorunlu arabuluculuk görüşmesine geçerli mazeret göstermeksizin katılmadığı gerekçesiyle lehine vekâlet ücretine hükmedilmemesi ve aleyhine yargılama giderine hükmedilmesi de doğru olmamıştır.
 
 ## Yargıtay 11. HD 2024/4650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130523200)
 
 Uyuşmazlık, arabuluculuk dava şartı yokluğundan red edilen davada davalı lehine nispi vekalet ücreti takdir edilip edilmeyeceği noktalarında toplanmaktadır.
 
@@ -53,9 +63,13 @@ Uyuşmazlık, arabuluculuk dava şartı yokluğundan red edilen davada davalı l
 
 ## Yargıtay 11. HD 2022/6885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840069000)
+
 … ve yargılama giderlerinden sayılan arabuluculuk ücretine ilişkin hüküm kurulmamasının da yerinde görülmediği, davalılar lehine hükmedilen nispi vekalet ücretinin eksik hesaplandığı gerekçesiyle, davacı vekilinin istinaf başvurusunun esastan reddine, davalılar vekilinin istinaf başvurusunun ise kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, esas hakkında yeniden hüküm tesis edilmek suretiyle, davanın reddine karar verilmiştir.
 
 ## Yargıtay 6. HD 2022/1617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752749700)
 
 7155 sayılı Yasanın 20’nci maddesi ile 6102 sayılı Türk Ticaret Kanunu'na eklenen 5/A-1. maddesi, "Bu Kanunun 4'üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır" hükmünü içermektedir. Anılan madde zorunlu arabuluculuk dava şartını, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri ile sınırlı tutmuştur. Bilindiği gibi kayıt kabul davası bir para alacağının tahsili amacını gütmeyip bu dava ile o alacağın o iflas tasfiyesinden pay alıp almayacağı hususu belirlenir. Bu nedenle alacak davalarından farklı olarak, alacak tutarı üzerinden nispi harç ve vekalet ücretine değil maktu harç ve vekalet ücretine hükmedileceği ilkesi benimsenmiştir.
 
@@ -64,6 +78,8 @@ Uyuşmazlık, arabuluculuk dava şartı yokluğundan red edilen davada davalı l
 Bu durumda yukarıda açıklanan nedenlerle, kayıt kabul davası açılmadan önce zorunlu arabuluculuğa başvurulmasının bir dava şartı olmadığı göz önünde bulundurularak, sonucuna göre karar verilmesi gerekirken dava şartı yokluğu sebebiyle usulden reddedilmesi doğru olmamıştır.
 
 ## Yargıtay 4. HD 2022/937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801296000)
 
 Konya Bölge Adliye Mahkemesince; davacı tarafça devirlerin muvazaalı olduğu iddia edildiğine ve bu sebeple dava açıldığına göre ipotek tesis tarihi ile (25/03/2014) arabuluculuğa başvuru tarihi arasında (19/03/2019) İİK 278 maddesinde öngörülen 2 yıllık ve 1 yıllık hak düşürücü süre geçmiş olmakla beraber İİK 280. maddesindeki genel süre olan 5 yıllık hak düşürücü süre geçmemiş olduğundan ve Arabuluculuk Kanunu 17/2. maddesine göre arabuluculuk sürecinin başlamasından (19/03/2019 ile 03/04/2019 tarihleri arası) sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmayacağından ve davacının da 05/04/2019'da işbu davanın süresinde açıldığı, her ne kadar işbu dava ticari dava olmadığından arabulucuğa tabi olmasa bile, davacı tarafın…
 

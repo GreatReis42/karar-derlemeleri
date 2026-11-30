@@ -88,14 +88,20 @@ Nihayet 6098 sayılı Borçlar Kanunu’nun 19’uncu maddesinde, “Bir sözle�
 
 ## İstanbul BAM 13. HD 2026/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219838600)
+
 TBK'nun 19/1 fıkrası uyarınca; bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında, tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın, gerçek ve ortak iradeleri esas alınır. Gerçek irade ile kastedilen, şu veya bu şekilde dışa yansımış iç irade olup, sözleşmenin yorumunda esas olan tarafların gerçekte ne istemiş olduğudur. Sözleşme yorumuna ilişkin olarak, öğretide subjektif ve objektif yorum şeklinde ikili bir ayrım yapılmaktadır ve subjektif yorumun, ... prensibine göre yorum yani objektif yorum karşısında öncelikli olduğu kabul edilmektedir. Subjektif yorumun amacı, sözleşme taraflarının birbirine uygun gerçek iradelerini tespit etmek olup, objektif yorum ise, sözleşme taraflarının davranış ve açıklamalarının ... ilkesine göre yorumlanması anlamına gelmektedir. Burada ... ilkesine göre, ilgili muhatabın TMK md.2/I ışığında bütün şartları göz önünde bulundurarak ne anladığı veya anlaması gerektiği araştırılır.
 Sözleşme taraflarının dürüstlük ilkesine göre, somut olayın bütün hal ve şartları dikkate alınarak, dürüst ve makul sözleşme tarafı olarak o sözleşme kapsamında neyi istemiş sayılabilecekleri araştırılarak bir sonuca ulaşılmaya çalışılır. ... prensibine göre yorum, subjektif yorum yolu ile sözleşme taraflarının birbirine uygun gerçek iradelerinin tespit edilememesi halinde devreye girer.
 
 ## İzmir BAM 14. HD 2026/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1229496600)
+
 Dosya içerisine sunulan 25.07.2017 tarihli "Fide Sipariş Sözleşmesi"nin "Sipariş Bilgileri" kısmında adet sütununda "2.6 KG" yazmakta olduğu görülmektedir. Ancak yukarıda da belirtildiği üzere davalı taraf sözleşmenin 64.000 fide üretimi için yapıldığını, davacının bundan en başından haberdar olduğunu, her ne kadar sözleşmede 2.6 kg. yazılmışsa da, bunun maddi hata sonucu yazıldığını ileri sürmektedir. Dava konusu sözleşmede 2.6 kg. tohumun hepsinin üretilip üretilmeyeceği konusunda herhangi bir ifade yer almamaktadır. Bu sebeple tarafların gerçek ve ortak iradelerinin ve ayrıca davacının davalının hatasından haberdar olup olmadığının tespiti gerekmektedir.
 
 ## Ankara BAM 31. HD 2026/791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230672900)
 
 TBK.19.maddeye göre "bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında, tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın, gerçek ve ortak iradeleri esas alınır." TBK.13.maddede "kanunda yazılı şekilde yapılması öngörülen bir sözleşmenin değiştirilmesinde de yazılı şekle uyulması zorunludur. Ancak, sözleşme metni ile çelişmeyen tamamlayıcı yan hükümler bu kuralın dışındadır." düzenlemeleri mevcuttur. Söz konusu hükümler gözetildiğinde öncelikle tarafların gerçek iradelerinin tespiti ve yazılı yapılan sözleşmeye rağmen tarafların yan hükümler yönünden (sözleşme öncesi ihale damga vergisinin kim tarafından ödeneceği) yönünden sözlü anlaşmaya varıp varmadıklarının belirlenmesi gerekmektedir.
 
@@ -116,8 +122,6 @@ Bir sözleşmenin niteliğini, yazılışı ve taşıdığı hükümler tayin ed
 Sözleşmelerin yorumunu düzenleyen TBK md.19 hükmüne göre, “Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında, tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın, gerçek ve ortak iradeleri esas alınır”. Bu doğrultuda sözleşmenin yorumunda amaç, ilk aşamada sözleşme taraflarının birbirine uygun gerçek iradelerini tespit edebilmektir.
 
 ## Konya BAM 6. HD 2024/1935 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105478000)
 
 Çekte açık veya gizli (örtülü) rehin cirosu geçersizdir. Buna karşılık diğer kambiyo senetlerinde olduğu gibi çekte de teminat amacıyla inançlı temlik cirosu yapılabilir. Bu itibarla her ikisi de görünüşte temlik cirosu olarak yapıldığından bu cironun teminat amacıyla inançlı temlik cirosu mu yoksa gizli (örtülü) rehin cirosu mu olarak nitelendirileceği önemli bir husustur. Başka bir deyişle görünüşte temlik cirosu şeklinde olan bir cironun gizli (örtülü) rehin cirosu mu yoksa teminat amacıyla inançlı temlik cirosu mu olduğunu tespit etmek, ekonomik işlevleri aynı olmakla birlikte özellikle çeklerde bu ciroların hukuki sonuçlarının çok farklı olması göz önüne alındığında büyük önem taşıdığı ortadadır. Gerçekten de çeklerde yapılan cironun gizli (örtülü) rehin cirosu kabul edilmesi hâlinde ciro geçersiz olurken; teminat amacıyla inançlı temlik cirosu olarak kabul edilmesi hâlinde ise geçerli bir cironun varlığından söz edilecektir. Her ikisi de teminat vermek amacıyla yapılan ve birbiriyle karıştırılma ihtimali yüksek olan bu iki tür ciroyu birbirinden ayırmak için tarafların iradesine bakılmalıdır.
 Tarafların kullandığı "rehin" ve "teminat" sözcüklerinde gizli (örtülü) rehin cirosunun, "temlik" sözcüğünden ise teminat amaçlı inançlı temlik cirosunun varlığı sonucu çıkarılmamalıdır. Bu kapsamda bankaların kredi müşterileri ile düzenledikleri çek tevdi bordroları da tek başına çekin rehin cirosu olduğunu göstermemektedir. Zira 6098 sayılı Türk Borçlar Kanunu'nun 19 uncu maddesinin birinci fıkrası gereğince; bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında, tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın, gerçek ve ortak iradeleri esas alınır. Gerçekten de uygulamada çoğu zaman yapılan ciroya ilişkin terimlerin seçiminde özen gösterilmemekte ve bu terimler yanlışlıkla birbirlerinin yerine kullanılabilmektedir.

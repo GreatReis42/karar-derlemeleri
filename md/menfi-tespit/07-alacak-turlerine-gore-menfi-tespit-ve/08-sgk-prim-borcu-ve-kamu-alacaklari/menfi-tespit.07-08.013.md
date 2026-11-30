@@ -53,6 +53,8 @@ Tesbit edilen bu husus yeniden yargılama gerektirdiğinden, açıklanan nedenle
 
 ## Adana BAM 17. HD 2026/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206080300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece"....
 
 …
@@ -64,6 +66,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: Kurum isimler
 TTK 503. ve 532. maddelerinde yazılı düzenlemeye göre, limited şirket sermaye ortaklığı olup, ortakların sorumluluğu, koymayı taahhüt ettikleri sermaye ile sınırlıdır. Sermaye borçlarını ödeyen ortakların, şirkete ve şirketin alacaklılarına karşı herhangi bir sorumlulukları bulunmadığından, kişisel yönden dava ve takip olunamazlar. Kural, bu olmakla birlikte, bu kuralın üç istisnası bulunmaktadır. Birincisi, TTK 532/3. maddesindeki açığı kapama yükümü, ikincisi selef sıfatıyla sorumluluk (TTK.’nun 529, 530 ve 531. maddeleri) ve üçüncüsü ise kamu borçlarından ortakların sorumluluğudur. (6183 sayılı Kanun’un 4369 sayılı yasa ile değişik 35. maddesi). TMK'nın 50/2 maddesinde ise tüzel kişilerin organlarının kusurlarından dolayı kişisel olarak sorumlu oldukları, 55. maddeye göre ise ticaret şirketleri hakkındaki kanun hükümlerinin saklı bulunduğu düzenlenmiştir.
 
 ## İstanbul BAM 3. HD 2026/871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203045300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalı şirketin ... sözleşme hesap nolu müşterisi olduğunu, davalı tarafından müvekkili aboneliğine ait usule aykırı/kaçak elektrik kullanımı yapıldığından bahisle 338.616,94 TL ve 338.981,33 TL bedelli iki ayrı ceza faturası tanzim edilmek suretiyle toplam 677.598,27-TL fatura düzenlendiğini , bu durumun açıkça hukuka aykırı olduğunu, ilgili aboneliğin bilgileri dahilinde herhangi bir kaçak elektrik kullanımı ve usule aykırı tasarrufu bulunmadığını, taraflarına tebliğ edilmiş bir kaçak kullanım tutanağı/ceza tutanağı da mevcut olmadığını, davalı kurumun kaçak elektrik nedeniyle ancak 83.475-TL ceza tahakkuku yapabileceğini, , kabul anlamına gelmemekle birlikte müvekkilinin kaçak elektrik kullandığı iddiasının doğru olması ihtimalinde dahi ,uygulanan ceza miktarının yönetmeliğe ve diğer mevzuat hükümlerine aykırı olduğunu, işletmenin kaçak elektrik tutanağı tutulduktan önceki ve sonraki dönem elektrik kullanımında hayatın olağan akışına aykırı bir değişiklik meydana gelmediğini, müvekkilinin işletmede kullandığı elektrikli cihazların oldukça az sayıda ve elektrik kullanımının da oldukça sınırlı olduğunu, aboneliğe ait taşınmazda
 müvekkilinin kiracı olarak bulunmakta ve çorap imalatı faaliyeti yürütmekte olduğunu ,kabul anlamına gelmemekle birlikte, kaçak elektrik kullanımının bulunması halinde, ne zamandan itibaren kaçak elektrik kullanıldığı ve bu dönemden sonra tahakkuk eden faturalarda neden elektrik kullanım miktarının artmadığı hususunun cevaplandırılması gerektiğini, müvekkilinin sayaca herhangi bir müdahalesi olmadığını, bir kaçak söz konusu ise bunun sebebinin müvekkil değil davalıya ait saatin bozuk olması olabileceğini, müvekkilinin dava konusu faturalar ve ceza miktarları yönünden davalı kuruma herhangi bir borcu olmadığının tespitine, bu taleplerinin kabul edilmemesi halinde tahakkuk ettirilen cezanın gerçekte ne miktar bir kaçak söz konusu ise bununla uyumlu hale getirilmesi için yeniden değerlendirmeye tabi tutularak belirlenmesini talep etmiştir.
@@ -93,6 +97,8 @@ Taraf vekillerinin İzmir 2. Asliye Ticaret Mahkemesi'nin 2018/717 Esas - 2023/5
 
 ## Sakarya BAM 7. HD 2026/817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206853900)
+
 İlk derece mahkemesince davanın kabulüne karar verilmiş karara karşı taraf vekilleri tarafından istinaf yoluna başvurulmuştur.
 
 …
@@ -101,6 +107,8 @@ Somut olayda; Yargıtay 11. Hukuk Dairesinin “Bölge Adliye Mahkemeleri Hukuk 
 Buna göre davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığı anlaşıldığından, ilk derece mahkemesince 6100 sayılı yasanın 114-(1)-c) ve 115-(2) maddeleri gereği mahkemenin görevsizliği nedeniyle davanın usulden reddine karar verilmesi gerekirken aksine olacak şekilde esasa girilip yazılı şekilde karar verilmesinin hatalı olduğu değerlendirilmiştir.
 
 ## İstanbul BAM 3. HD 2026/764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202828400)
 
 Davacı vekili dava dilekçesinde; davalının iş yerinde kaçak elektrik tüketimi nedeniyle ... ve ... nolu tutanakların düzenlendiğini, bu tutanaklara dayalı olarak tahakkuk olu- nan 196.913,04 TL, 73.609,75 TL ve ve 217.555,50 TL tutarlı toplam 488.078,29 TL bedelli kaçak elektrik tüketim borcu ödenmediğinden İstanbul 4.İcra Dairesi'nin ... Esas ve ... Esas sayılı dosyaları üzerinden icra takibi başlatıldığını, davalının itirazı nedeniyle takiplerin durduğunu beyanla; itirazın iptali ile takibin devamına, davalının %20 den az olmamak üzere icra inkâr tazminatı ile mahkumiyetine, yargılama masrafları ve vekalet ücretinin davalıya yükletilmesine karar veril- mesini dava ve talep etmiştir.
 
@@ -113,14 +121,20 @@ Dosya kapsamına göre borçlunun söz konusu faturalar nedeniyle sorumlu olduğ
 
 ## İstanbul BAM 3. HD 2026/713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203115000)
+
 Birleşen İstanbul 18. Asliye Ticaret Mahkemesi'nin 2024/6 Esas Sayılı Dosyası yönünden; işbu davaya konu icra takibinin konusunu teşkil eden faturaların İstanbul 16. Asliye Ticaret Mahkemesi'nin 2023/373 Esas sayılı dosyasının konusunu oluşturan faturalar ile aynı olduğu, bu nedenle mezkur davaya ilişkin açıklamaların bu dava yönünden de geçerli olduğu dikkate alınarak, benimsenen bilirkişi raporu doğrultusunda davalının borçlu olduğu miktar bakımından itirazın iptaline karar vermek gerekmiş; 6183 sayılı yasaya dayanan faiz talebinin kaçak tüketimde uygulanamayacağı, davalının tacir olduğu, bu nedenle avans faiz uygulanması gerektiği, temerrütün ise faturanın son ödeme tarihinin ertesi günü gerçekleşeceği ve icra takibinin 07/04/2023 tarihinde başlatıldığı göz önüne alınarak, re'sen yapılan faiz hesabı doğrultusunda istemin kısmen kabulüne karar vermek gerekmiştir. Bununla beraber; alacağın varlığı ve miktarı yargılamayı gerektirdiğinden davacının icra inkar tazminatı isteminin; davacının icra takibini kötüniyetli olarak başlattığına ilişkin kanıt bulunmadığından da davalının kötüniyet tazminatı isteminin reddine dair aşağıdaki şekilde hüküm tesis edilmiştir." gerekçeleriyle …
 
 ## İstanbul BAM 3. HD 2026/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200266600)
 
 Ayrıca birleşen davada hükme esas kök ve ek bilirkişi raporunda takipte gecikme zammının 6183 sayılı Amme Alacaklarının Tahsiline yönelik faiz hükümleri baz alınarak hesaplandığı belirlenmiştir.Asıl alacak tutarına esas belirlenen tutara ilişkin söz konusu faturanın son ödeme tarihinden takip tarihine kadar belirlenecek sürede işlemiş faizin avans faizi olarak hesaplanması,sonrasında belirlenecek işlemiş faizin KDV si de hesaplanarak hüküm kurulması gerekirken ,olayda uygulama yeri bulunmayan 6183 sayılı yasa hükmüne göre hesaplanan gecikme zammı ve faizin KDVsine göre yapılan hesaplamanın hatalı olduğu anlaşılmıştır.Bu doğrultuda birleşen davada faiz oranı ve işlemiş faiz ile faizin KDVsi açısından verilen karar usul ve hukuka uygun bulunmamış, birleşen davada davalının istinaf talebi yerinde görülmüştür.Bununla birlikte birleşen davada davacı ... istnafı yönünden ise ;kaçak elektrik kullanımı haksız fiil olduğundan icra inkar tazimnatı koşullarının oluşmadığı,ancak ;şirket yönetici ve ortağı diğer davalının da tüzel kişinin organı niteliğindeki yöneticilerin, tüzel kişi adına ve yararına işledikleri haksız fillerden dolayı zarar gören üçüncü kişilere karşı TBK madde 41 ve TMK
 madde 50/3 uyarınca haksız fiil faili olarak sorumlu tutulması gerektiği, tüzel kişinin ve organlarının sorumluluğun türünün Borçlar Kanununun 51. maddesi hükmünde düzenlenen zincirleme (müteselsil) sorumlu olmasına rağmen,birleşen davada diğer davalı ... hakkında davanın kabulü yerine pasif husumetten reddi usul ve hukuka uygun bulunmadığından ,birleşen davada davacı ...'ın buna yönelik istinafı da kabul edilmelidir. Buna göre, asıl davada istinaf talebi incelenmeksizin,sadece birleşen davada tarafların istinaf talebinin kabulü ile birleşen davadaki tüm davalılar hakkındaki kararın HMK 353/1-a-6 maddesi gereği kaldırılmasına, yeniden yargılama yapılmak üzere dosyanın ilk derece mahkemesine geri gönderilmesine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2026/680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202824800)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın davasını açmadan önce arabuluculuk yoluna başvurması gerektiği halde bunu yapmadığından davanın dava şartı yokluğundan reddine karar verilmesi gerektiği, dava konusu adreste kurulu bulunan ... hizmet no'lu tüketim noktasına ait tesisat mahallinde müvekkili şirketin saha ekipleri tarafından 07.07.2022 tarihinde yapılan kontrollerde ... ... no'lu sayaçlar geçirilmeksizin 2 faz harici hat çekilerek enerji kullanıldığının tespit edildiği, kaçak hat nedeniyle davacı adına 07.07.2022 tarihli ve ... seri no'lu kaçak elektrik tespit tutanağının düzenlendiği, tutanağın düzenlendiğini, tutanağın düzenlendiği tarihte geçerli olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin ilgili maddeleri uyarınca kaçak hat üzerindeki cihazların kurulu gücü alınarak 08.01.2022 - 07.07.2022 tarihleri arası 180 günlük süre için 180 gün x 7.108 KW x 21 h/gün=26875 KWH tüketim için 25.07.2022 son ödeme tarihli 184.077,34 -TL, kaçak elektrik ve 07.07.2021 - 08.02.2022 tarihleri arası 180 günlük süre için 185 gün x 7,108 kW x 21 h/gün - 27622 kWh tüketim için de 25.07.2022 son ödeme tari 4.729,35 TL. ek tahakkuk faturalarının düzenlendiğini, davacı
 hakkında daha önceden tutanak düzenlendiğinin müvekkil şirket kayıtlarından anlaşıldığını, davacının işyerinde yapılan video çekiminden de davacının kaçak elektrik kullandığının kesinlik kazandığını, neticede müvekkili şirket görevlilerinin yaptığı işlemlerin doğru ve faturaların yönetmeliğe uygun düzenlenmesi nedeniyle davanın reddini talep etmiştir.
@@ -130,6 +144,8 @@ hakkında daha önceden tutanak düzenlendiğinin müvekkil şirket kayıtların
 Yargıtay Hukuk Genel Kurulunun ve Dairenin istikrar kazanmış uygulamaları; kaçak elektrik, kaçak su, kaçak atıksu ve kaçak doğalgaz kullanımlarında kaçak bedeline KDV ilave edileceği ve kaçak kullanımlarda 6183 Sayılı Yasanın 51/1. maddesinde belirtilen gecikme zammı uygulanmayıp yasal yada avans faizi uygulanacağı yönündedir. Bu bağlamda son alınan bilirkişi raporu doğrultusunda avans faizi işletilerek ,faizin KDV si de ilave edilerek birleşen dosya davacısı ...'ın takipte 25.823,37 TL alacaklı olduğu ve takibin birleşen davada bu tutar üzerinden devamı gerektiği belirlenmiştir.Buna dair ... istinafı yerinde ise de, asıl davada davacının faizin KDV si yönünden açık bir istinaf sebebi bulunmadığından asıl davada davacı-birleşen davada davalının istinaf talebinin ise reddi gerekmiştir.
 
 ## İstanbul BAM 40. HD 2026/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206560500)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu alacağın kesinlikle amme alacağı niteliğinde olmadığını, davacının yalnızca yönetim kurulu üyesi olduğundan dolayı ödenmeyen ve yasa gereği ...'ye aktarılamayan prim borçlarından sorumlu tutulamayacağını, yönetim kurulu üyesi olarak görev yaptığı döneme denk gelen taksit ödemelerinin şirket tarafından yapıldığını, davacının ödeme emrine ve takibe konu herhangi bir borcunun bulunmadığını, borcun ... AŞ'den alınabileceğini, ... Hesabının sigorta şirketi mahiyetinde olduğunu, aynı borç ile ilgili olarak davalı kurum ile ...
 
@@ -161,6 +177,8 @@ HMK'nin 353/1-a-3 maddesi uyarınca istinaf başvurusunun kabulü ile başvurunu
 
 ## Adana BAM 9. HD 2025/2778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188660400)
+
 Davalı ... ve ... Petrol Ltd.
 
 …
@@ -183,6 +201,8 @@ Ayrıca protokolün imzalanmasından sonra ...'ye ait ... Mah. ... parselde kay�
 
 ## Adana BAM 17. HD 2025/1698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178850800)
+
 Davacı taraf, davaya konu taşınmazı 2019 yılında icra kanalı ile satın aldığını, bu tarihten öncesine ilişkin kendilerinin herhangi bir sorumluluğunun bulunmadığını iddia etmiş, beyanları ile birbirlerini doğrulayan ve destekleyen davalı tanıklarından ..., taşınmazın 2019 yılında davacı tarafından alındığını bildiğini, yine diğer davalı tanığı da 2016-2019 yılları arasında taşınmazın boş olduğunu, 2016 tarihinden öncesine ilişkin ise de bilgisinin bulunmadığını ifade etmiştir.
 
 …
@@ -191,6 +211,8 @@ Dosyanın incelenmesinde; su borcu tahakkuk ettirilen adresin "... Mah. ... soka
 Dönem arasında elektrik tüketiminin bulunmadığı, dosyaya sunulan 12/04/2023 tarihli bilirkişi kök raporu ve 25/05/2023 tarihli ek rapor ile de kaçak tutanağına konu tüketim miktarının davacının kullanımında olan dönemde gerçekleşmediğine dair kanaat bildirildiği, ispat yükü üzerinde olan davalı/alacaklı tarafça davacının tutanağa konu tüketim yönünden fiili kullanıcı olduğunun ispatlanamadığı, tüm bu nedenlerle ilk derece mahkemesince verilen davanın kabulüne yönelik kararın usul ve esas bakımından hukuka uygun olduğu anlaşıldığından davalı vekilinin istinaf itirazlarına itibar edilmemiştir.
 
 ## İstanbul BAM 40. HD 2025/1170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160666300)
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:
 Yargıtay 11'inci Hukuk Dairesinin 14/1/2025 gün ve 2024/2053 (E) - 2025/94 (K) sayılı ilamına karşı, Dairemizin 26/12/2022 gün ve 2021/1733 (E) - 2022/2284 (K) sayılı kararında direnilmesine, Buna göre:1-Davanın kabulüne, davacının, davalı SGK tarafından gönderilen 23/2/2017 gün ve 2017/01-E icra takip kart numaralı, ... takip kart numaralı 93153019-206-E.1022152 sayılı 83.395.293,89 TL bedelli ödeme emri nedeniyle davalı Kuruma borçlu olmadığının tespitine, 2-5502 sayılı Sosyal Güvenlik Kurumu Kanununun 36'ncı maddesinin 1'inci fıkrası uyarınca harçtan muaf olan davalı...'den harç alınmasına yer olmadığına, davacı tarafından peşin ödenen 31,40 TL karar ve ilam harcının talep edilmesi durumunda geri verilmesine,3-İlk derece mahkemesinin hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi (AAÜT) uyarınca 4.080 TL maktu vekâlet ücretinin davalı ...'den tahsil edilerek, vekille temsil edilen davacıya verilmesine,4-Davacı tarafından sarf edilen 31,40 TL başvurma harcı, 4,60 TL vekâlet harcı ile 441,45 TL tebligat ve posta gideri olmak üzere toplam 477,45 TL yargılama giderinin davalı kurumdan tahsil edilerek davacıya verilmesine,5-Davalı ... tarafından harcanan yargılama

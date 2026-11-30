@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520424400)
+
 İlk haciz sahibi alacaklının koydurmuş olduğu ilk hacze ondan sonra aynı malı haczettiren alacaklılar, kanunun aradığı şartlar var ise iştirak edebilirler. Hacze iştirak iki çeşit olup, hacze adi iştirak İİK’nın 100. maddesinde, hacze imtiyazlı iştirak ise İİK’nın 101. maddesinde düzenlenmiştir. Hacze adi iştirak talebi hakkında ilk haczin konulduğu takibin yapıldığı icra müdürü, İİK’nın 100. maddesindeki hacze iştirak şartlarının mevcut olup olmadığını inceleyerek bir karar verir. İcra müdürünün kararı olumsuz ise iştirak talebinde bulunan alacaklı, icra müdürünün kararı olumlu ise ilk haciz sahibi alacaklı buna karşı şikâyet yoluna başvurabilir. Hacze iştirake rağmen diğer alacaklılar alacaklarını tamamen alabiliyorlar ise şikâyet yoluna başvurmakta hukuki yararları yoktur. Bu alacaklılar ancak pay cetveli düzenlendikten sonra alacaklarına kavuşamamış iseler hacze iştirak talebinin kabul kararını şikâyet etme hakkına sahiptirler (İİK m.142/son). Bu nedenle haciz koyduran alacaklıların sıra cetveli düzenlenmesinde hukuki yararları vardır.
 
 Somut olayda takipte taraf olmayan üçüncü kişi, kendisine ait olduğunu iddia ettiği menkul mal üzerine borçluya aitmiş gibi haciz konulduğunu, aynı alacaklı tarafından aynı borçluya karşı yaptığı başka bir icra dosyasından da bu hacze iştirak ettiğini, İİK’nın 100. maddesi uyarınca hacze iştirak koşulları gerçekleşmediğinden hacze iştirak kararının iptalini istemiştir.
@@ -31,6 +33,8 @@ Somut olayda takipte taraf olmayan üçüncü kişi, kendisine ait olduğunu idd
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2019/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499007300)
 
 Mahkemece; istemin 89/1 haciz ihbarnamesi ile talep edilen doğacak olan tüm alacakların haczine yönelik işlemin iptaline ilişkin olduğu, somut olayda icra dairesinin yasaya ve yerleşmiş uygulamalara aykırı olarak tahakkuk etmiş alacaklar yerine doğacak alacakların haczini konu alan tezkere göndermesinin yasa ile uyumlu olmadığı gerekçesiyle şikâyetin kabulüne ve 05.01.2012 tarihli haciz ihbarnamesinin iptaline karar verilmiştir.
 
@@ -46,6 +50,8 @@ SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararın�
 
 ## Yargıtay HGK 2018/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395365700)
+
 Mahkemece; dava açılmadan önce şikayete konu haczedilen paranın alacaklıya ödendiği, paranın iadesi icra hukuk mahkemesinden istenemeyeceğinden şikayetin reddine karar verilmiş, hüküm borçlu vekilince temyiz edilmiştir.
 
 …
@@ -57,6 +63,8 @@ Mahkemece; dava açılmadan önce şikayete konu haczedilen paranın alacaklıya
 SONUÇ: Şikâyetçi borçlu ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2011/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77250600)
 
 Mahkemece, şikayete konu takipte İcra Müdürlüğünce İzmir İl Sağlık Müdürlüğüne haciz ihbarnamesi değil haciz müzekkeresi gönderildiği, haciz müzekkeresi gönderilen kurumun tüzel kişiliği haiz olması gerekmediği, dolayısıyla İcra Müdürlüğünce yapılan işlemde usul ve yasaya aykırı bir yön bulunmadığı, gerekçesi ile şikayetin reddine karar verilmiştir.
 
@@ -204,11 +212,15 @@ Genel olarak hukuki yarar, şikayetçinin sübjektif hakkına hukuki koruma sağ
 
 ## Yargıtay 12. HD 2026/1527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208877800)
+
 Şikayetçi üçüncü kişi tarafından haczin kaldırılması istemiyle icra mahkemesine başvurulduğu, İlk Derece Mahkemesince şikayetin kabulü ile haczin kaldırılmasına karar verildiği, bu karara karşı yalnızca alacaklı tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince, alacaklının istinaf başvurusunun kabulü ile mahkeme kararının kaldırılmasına, şikayetin aktif husumet yokluğundan reddine karar verildiği, kararın borçlu tarafından şikayetinin esasının incelenmesi ve reddedilmesi gerektiğinden bahisle temyiz edildiği görülmektedir.
 
 Hal böyle olunca; şikayetin kabulü ile haczin kaldırılmasına ilişkin kararı istinaf etmeyen borçlunun şikayetin aktif husumet yokluğundan reddine ilişkin kararı …
 
 ## Yargıtay 12. HD 2026/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208339400)
 
 İİK’nın 133. maddesinin 30.11.2021 tarihinde yürürlüğe giren 7343 sayılı Kanun’un 32. maddesi ile ilga edilmiş olması sonuca etkili değildir. İcra mahkemesi ihale bedelinin süresinde yatırılmadığından konusu kalmayan ihalenin feshine karar verdiği bu kararın istinaf isteminin Bölge Adliye Mahkemesince esastan reddedildiği görülmektedir. Bölge Adliye Mahkemesinin esastan red kararının kaldırılıp işin esası ile ilgili temyiz incelemesi yapılarak sonucuna göre bir karar verilmesi görüşünde olduğumdan 56 nolu taşınmaz ihalesinin ihale bedeli ödenmediği için iptal edilmesi gerekçe gösterilerek bu taşınmaz yönünden konusu kalmayan şikayet hakkında karar verilmesine yer olmadığı ve şikayetçi aleyhine para cezasına hükmedilmesi kararının onanması yönündeki çoğunluk görüşüne katılamıyorum.02.03.2026 …
 
@@ -221,6 +233,8 @@ Gaziantep 3. Asliye Hukuk Mahkemesinin 2014/57 D. İş sayılı dosyasında şik
 Şikayetçi/alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 29.09.2025 tarih ve 2025/980 E.-2025/1258 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2026/1303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209329100)
 
 Somut olayda; tazminat davasının yargılaması sırasında şikayetçi aleyhine verilen ihtiyati haciz kararının infazına ilişkin şikayet hakkında, İlk Derece Mahkemesince; şikayetin ihtiyati haciz kararını veren ve taraflar arasında devam eden davanın görüldüğü Adana 1. Asliye Hukuk Mahkemesi tarafından incelenmesi gerektiği gerekçesi ile mahkemenin görevsizliği nedeniyle istemin usulden reddine karar verildiği, şikayetçinin istinaf başvurusunun Bölge Adliye Mahkemesince esastan reddine karar verildiği anlaşılmaktadır.
 
@@ -236,10 +250,14 @@ Kural olarak borçlunun sıra cetveline yönelik şikayette bulunmakta hukuki ya
 
 ## Yargıtay 12. HD 2026/1199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208360200)
+
 Somut olayda kamulaştırma bedelinin tespiti ve tescili davasında verilen kamulaştırma bedellerine işleyen faiz ve vekalet ücretinin tahsili için alacaklılar tarafından borçlu idareye karşı başlatılan ilamlı icra takibinde alacaklılar tarafından takip talebi düzenlenmesi üzerine İcra müdürlüğünce 7.11.2024 tarihinde 2942 sayılı kanuna eklenen ek 4.madde uyarınca borçlu idareye 30 gün içinde bildirilecek hesap numarasına ödenmesine ilişkin muhtıra dosyada mevcut olmadığından muhtıra tebliğine ilişkin evrakların sunulması halinde icra emrinin borçluya tebliğine karar verildiği bu kararın alacaklı vekilince şikayet konusu yapıldığı görülmektedir.
 Takip öncesinde söz konusu borçlu idareye bildirim yapılarak belirtilen hesap numarasına 30 gün içinde ödenmesi hususu takip şartı olup icra müdürünün bu yöndeki kararı ve bu karara karşı takip borçlusu kişilerin şikayetinin icra mahkemesince reddi isabetli olup bu kararın istinaf istemi üzerine Bölge adliye mahkemesince esastan red kararı verilmesi gerekirken Bölge adliye mahkemesince İlk derece mahkemesi kararının kaldırılarak şikayetin kabulüne ve İcra müdürlüğünün 7.11.2024 tarihli kararının davacılar yönünden iptaline karar verilmesi isabetsizdir. Bölge adliye mahkemesi karar gerekçesinde kamulaştırma kanununun ek 4. madde düzenlemesinin uygulanması gereken hallerde alacaklının borçluya başvuruda bulunmadığı hususunun icra müdürünün re’sen denetleme yetkisi bulunmadığından bu konudaki şikayet hakkının borçluya ait olduğundan söz edilmekte ise de bu husus takip şartı olduğundan İcra müdürlüğünce de re’sen dikkate alınması gereklidir.
 
 ## Yargıtay 12. HD 2026/745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203747900)
 
 İlk derece mahkemesince şikayetin kısmen kabulüne, 1 ve 9 numaralı mahcuzlar yönünden haciz işleminin İİK 97. maddesine göre yapılmış sayılmasına, fazlaya ilişkin istemin reddine karar verilmiştir.
 
@@ -253,6 +271,8 @@ SONUÇ : Yukarıda yazılı nedenlerle, re'sen; Bölge Adliye Mahkemesi kararın
 
 ## Yargıtay 12. HD 2026/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201021200)
+
 İhalenin feshini isteyen ..., ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibinde ipotek veren üçüncü kişi konumunda olup icra takibinin borçlu tarafında yer almaktadır. Bu nedenle takip borçlusu sıfatı ile İİK 134. maddesinin ikinci fıkrasında düzenlenen ihalenin feshini istemeye hakkı bulunan ilgili konumundadır. Bu nedenle ihalenin feshi istemine konu taşınmazın takip borçlusu şirkete ait olsa dahi ihalenin feshini isteyebilir. İpotek veren diğer üçüncü kişinin taşınmazı ne kadar fazla değerle satılır ise o kadar miktar borç sona ereceğinden kendi taşınmazının hiç satılmaması veya satılsa bile takip borcundan arta kalan ihale bedelinin kendisine verilmesi söz konusu olacağından ihalenin feshini istemişse de hukuki yararı vardır. Şikayetçi, ihalenin feshini isteyebilecek ilgililer arasında bulunduğundan İİK’nın 134/3. fıkrasında düzenlenen nisbi harç ödemekle yükümlü değildir. Aynı şekilde İİK’nun 134/4 maddesinde yazılı ihalenin feshi isteyebilmesi için ihale bedelinin yüzde beşi oranında teminat ödemesi zorunluluğu yoktur.
 
 …
@@ -261,17 +281,25 @@ sayılanlar dışındaki kişilerin nispi harcı eksik yatırması halinde Daire
 
 ## Yargıtay 5. HD 2025/15772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197843600)
+
 Yetkisizlik kararı veren Mahkeme tarafından haciz işleminin iptaline ilişkin şikayet olduğu belirtilmiş ise de haczin iptali mümkün bulunmamakla birlikte şikayetin 2004 sayılı İcra ve İflas Kanunu (2004 sayılı Kanun) 97-99. maddeleri uyarınca haciz yoluna ilişkin şikayet olduğu ya da üçüncü kişi tarafından açılan istihkak davası olarak değerlendirileceği; ancak anılan maddelere ilişkin haciz yolu hakkında, talimat icra dairesince bir karar verilmediği esas icra dairesine bırakıldığı görülmekle haciz yoluna ilişkin şikayetin esas icra dairesinin bağlı olduğu icra mahkemesince değerlendirilmesi gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 12. HD 2025/8382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201393500)
 
 Şikayet tarihi itibariyle alacaklının yukarıda bahsedilen 11.11.2024 tarihli müdürlük kararını şikayette hukuki yararı vardır. 12.11.2024 tarihli mehil vesikası, Bodrum 2. İcra Hukuk Mahkemesince 13.11.2024 tarih, 2024/1007 D. İş Esas-2024/1005 D. İş K. sayılı ilamıyla borçlular hakkında icranın geri bırakılmasına karar verilmesiyle şikayetçi/alacaklının şikayeti konusuz kalmaz. Mahkemece, şikayetle ilgili olumlu yada olumsuz bir karar verilmesi gerekir. Dairemiz sayın çoğunluğunun bu yönden bozma gerekçesine katılıyoruz.
 
 ## Yargıtay 12. HD 2025/8140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201337200)
+
 Örneğin kıymet takdirinin düşük olması nedeniyle ihalenin feshi şikayetinde muhammen bedelin daha fazla olduğu tespit edilir ise yeniden yapılacak ihalede bu bedelin esas olunması gerekecektir. Benzer şekilde son imar durumu sorulmadan ihale ilan edilmiş ise yeniden yapılacak ihale ilamlarında son imar durumu satış ilanında yer alacaktır. Bu nedenle borçlunun ihalenin feshi şikayetinin esasının incelenmesinde hukuki yararı bulunmaktadır.
 
 ## Yargıtay 12. HD 2025/8022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201206500)
 
 İİK 283. maddesinin birinci fıkrasına göre tasarrufun iptaline, alacaklının icra dosyasındaki alacak ve ferileri ile sınırlı olmak üzere cebri icra yetkisini tanınmasına ilişkin bu ilam dolayısı ile alacaklı tasarrufun iptaline konu menkuller üzerine haciz koyup cebri icra yolu ile ilgili icra dosyası üzerinde satışın yapılması ile elde edilecek ihale bedeli üzerinden alacağını tahsil eder. Tasarrufun iptali davası, İİK'nın 283/2. fıkrası uyarınca üçüncü kişinin elinden çıkarmış olduğu mallar yerine geçen değere ilişkin olsa idi, bu değerler nispetinde üçüncü şahıs aleyhinde davacının alacağından fazla olmamak üzere nakten tazmine hükmedilirdi. Ancak bu durumda üçüncü kişiye icra emri gönderilerek ilamda hükmedilen miktarın tazmin edilmesi söz konusu olur. Oysa tasarrufun iptali kararında İİK'nın 283/2. fıkrası uyarınca üçüncü kişi aleyhine hükmedilen bir tazminat yoktur. Hükümde "şikayetçi üçüncü kişiler ... ile ...'ın İstanbul 27.
 İcra Müdürlüğünün 2012/14294 Esas sayılı dosyasında borçlu ... ile birlikte müteselsilen sorumlu tutulmalarına" ibaresinin bulunması; tasarrufun iptaline konu hükmedilen cebri icra ile satış suretiyle dosya borcunun ödenmesi halinde, takip borçlusunun borcundan kurtulacağı veya takip borçlusunca dosya borcunun ödenmesi halinde üçüncü kişilerin borcundan kurtulacağı anlamına gelmekte olup, üçüncü kişilerden tazminatın tahsiline ilişkin bir hüküm içermediğinden bu takip dosya borcunun tahsili için üçüncü kişilere icra emri çıkartılması sonucuna ulaşılamaz. Tasarruf iptali kararında tasarrufa konu menkullerin bedeli üzerinden üçüncü kişi aleyhine tazminata hükmedilmesi de söz konusu değildir.

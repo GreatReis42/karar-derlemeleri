@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/5961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702567700)
+
 Mahkemece, tüm dosya kapsamına göre; Çarşamba Ağır Ceza Mahkemesi'nin 2011/65 Esas, 2018/2 Karar sayılı ilamıyla 07.03.2008 tarihli genel kredi sözleşmesinde tahribat yapılmasından dolayı asıl borçlu ... yönünden banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan cezalandırılmasına karar verildiği, mahkeme kararının istinaf incelemesinden geçerek kesinleştiği, Adli Tıp Kurumu tarafından düzenlenen 12.11.2013 tarihli raporda 07.03.2008 tarihli genel kredi sözleşmesinde tahrifat yapıldığının bildirildiği, Terme İcra Müdürlüğü'nün 2009/597 Esas sayılı takip dosyasınında, alacaklı vekili tarafından sunulan 11.12.2009 tarihli dilekçe ile takip tarihi itibariyle borçluların kefil ve sorumlu oldukları miktarın 19.110,82 TL olduğunun bildirildiği gerekçesiyle asıl dosya ve birleşen dosya yönünden davacıların Terme İcra Müdürlüğü'nün 2009/597 esas sayılı dosyasında yapılan takip nedeniyle borçlu olmadıklarının tespitine, dosya kapsamından davalı tarafın kötü niyetli olmadığı anlaşılmakla davacıların kötüniyet tazminatı taleplerinin reddine karar verilmiş, karara karşı asıl ve birleşen davada taraf vekilleri istinaf kanun yoluna başvurmuştur.
 
 Bölge Adliye Mahkemesince yapılan istinaf incelemesinde; mahkemece sözleşmede yer alan kefalet limitinin tahrif edilmesi nedeni ile davacıların kefaletinin geçerliliğinin kalmadığı gerekçesi ile davanın kabulüne karar verilmiş ise de, dosya kapsamından davacıların dava dışı asıl borçlunun kredi borcuna 20.000.- TL kefalet limiti ile kefil olmayı kabul ettikleri ve sözleşmeyi de bu limit üzerinden özgür iradeleri ile imzaladıkları, sonradan sözleşmenin tahrif edilerek kredi limitinin yükseltilmesinin kefaleti tümden geçersiz kılmayacağı, davacıların tahrifattan önceki limit ile sorumluluklarının devam edeceği, davacılar vekilinin icra takibinin yürütüldüğü Terme İcra Müdürlüğü’nün 2009/597 Esas sayılı takip dosyasına sunduğu 11.12.2009 tarihli dilekçesi ile davacıların sorumlu oldukları miktarın takip tarihi itibari ile 19.110,82 olduğu, bu miktara takip tarihinden itibaren %72 temerrüt faizi uygulanmasını istediklerini bildirdiği, talep edilen temerrüt faizinin taraflar arasındaki sözleşmeye uygun olduğu ve asıl alacak miktarının da kefalet limitinden düşük olduğunun anlaşıldığı gerekçesiyle davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının
@@ -32,6 +34,8 @@ kaldırılmasına, asıl davanın kısmen kabulü ile, davacı ...’ın, 07.03.
 SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen dosyadaki davacılar vekilinin sair temyiz istemlerinin REDDİNE, (2) numaralı bentte açıklanan nedenlerle, asıl ve birleşen dosyadaki davacılar vekilinin temyiz istemlerinin kabulü ile Bölge Adliye Mahkemesi kararının asıl ve birleşen dosyada temyiz eden davacılar ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/4869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629910500)
 
 Davacı vekili, davacının davalı bankadan kredi kullanan dava dışı Utimtaş Ula Turizm Tic. ve San. A.Ş.'nin yönetim kurulu üyesi olduğunu, dava dışı şirketin davalı bankadan kredi ve teminat mektubu kullandığını, bu kredilere karşılık asıl borçlu şirket tarafından toplam değeri 823.675,65 TL tutan çeklerin davalı bankaya verildiğini, buna rağmen davalı bankanın davacının yönetim kurulu üyesi olarak görev yaptığı Utimtaş Ula Turizm İnşaat Madencilik Ticaret ve Sanayi A.
 
@@ -49,6 +53,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2020/727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587904900)
+
 Davalı vekili, davalı banka ile dava dışı ... Takı ve Mücevherat San. ve Tic.
 
 …
@@ -62,6 +68,8 @@ ispat edemediği,senedin davalı banka tarafından kredi alacağının teminatı
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2020/81 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581317400)
 
 Davacılar vekili, davacı ...'nin davalı ile dava dışı ... ... Ltd. Şti. arasındaki ticari ilişki nedeniyle 1.000.000 TL limitli kefaletinin bulunduğunu, kefaletin teminatı olarak da taşınmazı üzerinde ipotek tesis edildiğini, davacı ...'nin eşi olan diğer davacının da kefalete muvafakatının bulunmadığını, kefaletin geçerlilik koşulları oluşmadığından yok hükmünde olduğunu, buna bağlı verilen ipoteğin de geçersiz olduğunu ileri sürerek, kefaletin iptaline ve ipoteğin fekkine karar verilmesini talep ve dava etmiştir.
 
@@ -79,6 +87,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin t
 
 ## Yargıtay 19. HD 2019/5039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555155200)
+
 Davalı vekili,davacıların banka ile aralarlarında akdedilen kredi sözleşmesine kefil olduklarını ve sözleşmeye garantör ve kefil olarak imza attığını, borç ödenmediğinden banka tarafından, kefil olan davalı kooperatiften alacağın tahsil edildiğini, davalının da alacağını tahsil etmek için 08/08/2012 tarih ve 180058 sayılı 50.000,00 TL miktarlı yasal koşulları haiz olan taahhütnameye istinaden icra takibi başlattığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama ve toplanan delillere göre, davacıların Eskişehir 7.
@@ -93,6 +103,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASI
 
 ## Yargıtay 19. HD 2017/4212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395844700)
+
 Davacı vekili, müvekkilinin ... İcra Müdürlüğü'nce 2010/499 numaralı dosya kapsamının tahrif edilen senede dayanılarak yapılan ilamsız takibe kefil olduğunu haciz tutanağındaki ifadenin kabul edilmesi halinde dahi kefalet akdinin şartlarının 6098 sayılı Türk Borçlar Kanunu'nun 583. maddesindeki düzenlemelere aykırılık nedeniyle geçerli olmadığını ileri sürerek, müvekkili tarafından ödenen bedelin iadesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ... İcra Müdürlüğünün 2010/499 E sayılı takibi çerçevesinde yapılan en son tahsilatın 23/10/2012 tarihinde olduğunu, davanın ise 19.09.2014 tarihinde açıldığını, hak düşürücü sürenin dolduğunu savunarak, davanın reddini istemiştir.
@@ -104,6 +116,8 @@ Dava haciz sırasında verilen kefaletin geçersizliği iddiasıyla açılmış 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/1242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/300976700)
 
 Davacı vekili, davalılardan ... ... A.Ş. 'nin alacaklı, diğer davalı ...'ın alacaklı vekili olarak yer aldığı ... 37.
 
@@ -121,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davalı yararına BOZULMASINA
 
 ## Yargıtay 8. HD 2016/4196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211155000)
+
 Mahkemece, dayanak ilamın icra kefilliğinin geçersiz olduğunun ve kefalet nedeniyle borçlu bulunmadığının tespitine ilişkin olduğu, menfi tespit davası niteliğinde olmadığı gerekçesi ile şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -131,7 +147,9 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının
 
 ## Yargıtay 6. HD 2016/2793 K.
 
-Davacı vekili, dava dilekçesinde; Davacının , davalı ... ile dava dışı kiracı Nuran Kırık arasında düzenlenen 01.09.2013 başlangıç tarihli kira sözleşmesinde kefil olduğunu, davalı alacaklı vekili tarafından, kiracı Nuran Kırık ve davacı aleyhine ödenmeyen bir kısım kira alacaklarının tahsili için Ankara 26. İcra Müdürlüğünün 2013/18985 esas sayılı dosyası üzerinden icra takibi yapıldığını, davacının belirtilen sözleşmeye vermiş olduğu kefaletin, 6098 sayılı TBK.'nun 583 ve 584.maddelerine aykırı olduğunu, belirterek takibin iptaline ve davacı hakkında kötü niyetle icra takibi başlatan davalı tarafın %20 oranından aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini talep etmiştir. Davalı vekili davacının, davacının 01/09/2013 tarihli kira sözleşmesine müşterek ve müteselsil kefil sıfatı ile isteyerek ve bilerek kefil olduğunu belirterek davanın reddini savunmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208923500)
+
+Davacı vekili, dava dilekçesinde; Davacının , davalı ... ile dava dışı kiracı ... arasında düzenlenen 01.09.2013 başlangıç tarihli kira sözleşmesinde kefil olduğunu, davalı alacaklı vekili tarafından, kiracı ... ve davacı aleyhine ödenmeyen bir kısım kira alacaklarının tahsili için Ankara 26. İcra Müdürlüğünün 2013/18985 esas sayılı dosyası üzerinden icra takibi yapıldığını, davacının belirtilen sözleşmeye vermiş olduğu kefaletin, 6098 sayılı TBK.'nun 583 ve 584.maddelerine aykırı olduğunu, belirterek takibin iptaline ve davacı hakkında kötü niyetle icra takibi başlatan davalı tarafın %20 oranından aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini talep etmiştir. Davalı vekili davacının, davacının 01/09/2013 tarihli kira sözleşmesine müşterek ve müteselsil kefil sıfatı ile isteyerek ve bilerek kefil olduğunu belirterek davanın reddini savunmuştur.
 
 Davada dayanılan ve hükme esas alınan 01.09.2013 başlangıç tarihli ve 1 yıl süreli kira sözleşmesini davacı müteselsil kefil olarak imzalamış olup, sözleşme 6098 Sayılı Türk Borçlar Kanun'unun yürürlüğe girmesinden sonra 01/09/2013 tarihinde imzalandığına göre kefaletin şartlarının 6098 Sayılı Yasa Hükümlerine göre belirlenmesi gerekir. TBK.nun kefalet sözleşmesinde şekil şartını düzenleyen 583.maddesi “Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.” hükmünü içermektedir. Taraflar arasındaki kira sözleşmesinde kefilin sorumlu olduğu azami miktar ve kefalet tarihine ilişkin el yazısı ile yazılmış bir ibare bulunmamaktadır.
 Bu durumda TBK.nun 583.maddesinde belirtilen şekil şartlarına uyulmadan yapılan kefalet sözleşmesi geçersiz olduğundan, mahkemece menfi tespit talebi ile ilgili davanın kabulüne karar verilmesi gerekirken, yazılı gerekçe ile davanın tümden reddine karar verilmesi doğru değildir.
@@ -142,6 +160,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2015/14455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139282700)
+
 Davalı vekili, müvekkilinin dava dışı şirketten 126.000 TL bedelle taşınmaz satın aldığını, 100.000 TL nakit ve araç verdiğini ve karşılığında teminat senedi aldığını, davacının sözleşmeyi kefil olarak imzaladığını, dava dışı şirketin taşınmazı teslim etmemesi üzerine icra takibi yaptığını savunarak davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre, davacının sözleşmeyi kefil sıfatıyla imzaladığı, sözleşmenin dava dışı şirket yönünden ticari iş niteliğinde olup davacının ticari nitelikte bir borca kefil olduğu, bu nedenle kefaletin müteselsil kefalet olduğu ve davalının davacıya başvurabileceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -151,6 +171,8 @@ Dava, taşınmaz satışına ilişkin olarak yapılan adi yazılı sözleşmeye 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/7193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126802100)
 
 Davacı vekili, dava dilekçesinde, davacı şirketin davalıya ait kiralananda 15.02.2007 başlangıç, 31/01/2008 bitim tarihli kira sözleşmesi ile kiracı olduğunu, davacılardan ...'ın sözleşmeyi kefil sıfatıyla imzaladığını, taşınmazın 08.06.2008 tarihinde tahliye edilmesine rağmen davalı-kiraya verenin başlattığı iki ayrı icra takibi ile tahliye sonrasına ilişkin kira bedellerinin tahsilini istediğini, davalının tahliye sonrasına ilişkin kira bedellerini istemesinin haksız olduğunu, davacı kefilin ise sadece ilk yıl için sorumlu olduğunu belirterek .İcra Müdürlüğünün 2008/ 2971 esas sayılı takibinde tahliye sonrasına denk gelen kira bedelleri olan 2008 Temmuz ayından itibaren 2009 Ocak ayı dahil, aylık 1875 TL'den, 13125 TL ile, 1.
 
@@ -164,6 +186,8 @@ SONUÇ: Davacı vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 08.1
 
 ## Yargıtay 6. HD 2014/4010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97401900)
+
 Davacı vekili dilekçesinde, davacının kefalet süresinin 31.12.2007 tarihinde bittiğini, takipte ise 2009 yılı birinci ay ile aynı yıl beşinci ay arası kira bedellerinin istendiğini, davacının haciz baskısı altında 10.05.2012 tarihinde 5.910.41 TL ödediğini ayrıca aracının da bağlandığından otoparka 1.890 TL ödemek zorunda kaldığını belirterek davacı tarafından ödenen paranın istirdatını talep etmiş, davalı vekili davacının sözleşmeyi serbest iradesiyle imzaladığını belirterek davanın reddini savunmuştur. Mahkemece davanın reddine karar verilmesi üzerine hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -176,6 +200,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2012/11293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056923500)
+
 Davacı, 26.04.2010 günlü icra takibi ile ödenmediği iddia olunan kira bedellerinin tahsili amacıyla kefil sıfatıyla aleyhine yapılan icra takibine itiraz edememesi sebebiyle icra takibinin kesinleştiğini, takibe dayanak sözleşmenin kendisince imzalanmadığını, ayrıca sözleşmeyi imzalasa bile takibe konu borcun sözleşme süresi olan bir yılın bitiminden sonraki borç olması sebebiyle bu borçtan sorumlu tutulmasının doğru olmadığından bahisle, borçlu olmadığının tespitini, icra dosyasına yatırılan paraların iadesini talep etmiştir. Davalı, davanın reddini savunmuş, mahkemece davalının sözleşmeyi kefil sıfatıyla imzaladığı kabul edilerek takibe itiraz edilmemesi sebebiyle davacının borca itirazında haklı olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 Menfi tespit davası İİK.nun 72.maddesinde düzenlenmiştir. Borçlu icra takibinden önce veya icra takibinden sonra menfi tespit davası açabileceği gibi, takibe itiraz etmeyen borçlu da menfi tespit davası açabilir. Davacı, takibe dayanak 15.10.2008 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesini ortak zincirleme (müteselsil borçlu) sıfatıyla imzalamış ve imza inkarında bulunmamıştır. Sözleşmenin hususi şartlarının 16.maddesinde "kiracı kiralananda kaldığı sürece kefilin kefaleti devam eder." şartı yer almakta ise de, kefilin sorumlu olacağı süre ve sorumlu tutulacağı azami miktar gösterilmediğinden taraflarca kararlaştırılan bu şart geçersizdir. Bu durumda kefilin sorumluluğu sözleşme süresince geçerlidir. İcra takibinde 2.050,00 TL miktarındaki kira borcunun vade tarihi 01.12.2009 olarak gösterildiğine göre borç, sözleşmenin bitiş tarihi olan 15.10.2009 tarihinden sonraki dönem içindeki borcu kapsamaktadır. Bu durumda takibe konu borçtan kefilin sorumlu olacağı kabul edilemeyeceğinden mahkemece, kefilin borçlu olmadığının tespiti ile diğer taleplerle ilgili olumlu olumsuz bir karar verilmesi için hükmün bozulması gerekmiştir.
@@ -183,6 +209,8 @@ Menfi tespit davası İİK.nun 72.maddesinde düzenlenmiştir. Borçlu icra taki
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/8917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779367400)
 
 Davacı, Davalı ile dava dışı Okan arasında imzalanan 11/03/2002 tarihli Bireysel Ürün ve Hizmet Paketi Sözleşmesine kefil olduğunu, bu nedenle aleyhine icra takibi yapıldığını ancak takibe konu sözleşmede kendisinin sorumlu olacağı miktarın sözleşme imzalandığında yazılı olmadığı halde sonradan davalı tarafça yazıldığını ileri sürerek, kefalet sözleşmesi geçerli olmadığından, takip konusu borçtan dolayı davalıya borçlu olmadığının tespitiyle, %40 kötü niyet tazminatına mahkum edilmesine karar verilmesini istemiştir.
 

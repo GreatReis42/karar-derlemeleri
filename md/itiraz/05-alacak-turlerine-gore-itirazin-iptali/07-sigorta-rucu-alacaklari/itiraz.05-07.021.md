@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2020/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601087700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, bilirkişi raporu doğrultusunda, söz konusu iş yerinde meydana gelen hasarın sigorta teminat kapsamında bulunduğu ancak binanın yapımı işini yüklenici sıfatıyla üstlenen davalının projenin eksik veya ayıplı olarak tamamlanması ve bir kısım eksikliklerin zarara sebebiyet vermesi halinde hukuken dava dışı iş sahibine karşı sorumlu olduğu gözetildiğinde sigortalının haklarına halef olan sigortacı davacının tazmin isteminin yerinde olduğu anlaşılmakla başlatmış olduğu icra takibinde haklı olduğu, 1.449,99Euro hasar tutarının dava dışı sigortalıya TL karşılığı olarak yapılmış olan ödeme üzerinden başlatılan icra takibinin yerinde olduğu anlaşılmakla davanın kabulü ile itirazın iptaline takibin devamına, her ne kadar davacı taraf icra inkar tazminatı talebinde bulunmuş ise de zarar ve tazminat alacağının takip konusu yapılmış olması ve bu maddi tazminat alacağının likit nitelikte olmaması nedeniyle icra inkar tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ kaynaklandığı, meydana getirilen eserin, teslim alındığı sırada usulüne
 
 ## İstanbul BAM 17. HD 2019/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529875100)
+
 …
 
 :Dava; işyeri sigortası poliçesi kapsamında, dava dışı sigortalıya ödenen sigorta bedelinin davalıdan rücuen tahsili için yapılan takibe itirazın iptaline ilişkindir.Tüm dosya kapsamından; davacı ... şirketi ile dava dışı ...A.Ş arasında 25/05/2012 başlangıç, 25/05/2013 bitiş tarihli işyeri sigorta poliçesi düzenlendiği, 08/09/2012 tarihinde voltajdaki dalgalanma sebebiyle sigortalıya ait binadaki elektronik ekipmanların zarar gördüğü, davacı şirketin 19/11/2012 tarihinde hasar bedeli olarak sigortalıya 4.113,00 TL ödediği ve ödediği bedel ile işlemiş faizinin rücuen tahsili için davalı aleyhine takip başlattığı, davalının takibe süresi içinde, 06/09/2013 tarihinde itirazı üzerine, 08/04/2014 tarihinde eldeki davanın açıldığı anlaşılmaktadır.Davacı, elektrik kesintisi sonrasında, aniden yükselen voltaj sebebiyle hasarın oluştuğunu ileri sürürken, davalı, hasarın, bakım ve onarımı davacının mülkiyetinde olan trafodan kaynaklandığını, aynı hatta benzer şikayet bulunmadığını savunmuştur.BK'nın 49/1. maddesi uyarınca kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür.
@@ -46,6 +50,8 @@ Aynı yasanın 50. maddesine göre de zarar gören, zararını ve zarar verenin 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Dosya kapsamı ve delil durumuna göre İlk Derece Mahkemesi kararı usul ve yasaya uygun olduğundan HMK' nın 353/1.b.1 Maddesi gereğince davacı tarafın istinaf başvurusunun esastan REDDİNE,2-Davalı vekilinin istinaf başvurusunun KABULÜ ile,İstanbul 3. Asliye Ticaret Mahkemesinin 2015/580 Esas, 2017/67 Karar, 07/02/2017 tarihli kararının 353 / 1-b/2 bendi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2019/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562428200)
 
 Dava, zorunlu mali sorumluluk sigorta sözleşmesine dayalı rücuen tazminat istemine ilişkin yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -58,6 +64,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile;A) 1-Davalı tarafın istinaf ba
 
 ## İstanbul BAM 12. HD 2019/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493379000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davalının icra dosyasına verdiği itiraz dilekçesinde icra dairesinin yetkisine itiraz etmeyip, cevap dilekçesinde mahkemenin yetkisine itiraz ettiğini, 6100 sayılı HMK 16. madde gereğince haksız fiilin işlendiği veya zararın meydana geldiği, yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesinin yetkili olacağı, ayrıca HMK 6. maddeye göre davalının yerleşim yeri mahkemesininde yetkili olduğu ; zarar görenin yerleşim yerinin ve zararın meydana geldiği yerin de Mersin olup, yetkili mahkemenin Mersin Asliye Ticaret Mahkemeleri olduğu gerekçesi ile dava dilekçesinin usulden reddine karar verilmiştir.
 
 …
@@ -69,6 +77,8 @@ Yukarıda yazıldığı üzere ;genel ve özel yetkili mahkemenin Mersin mahkeme
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2018/1138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480114700)
 
 …
 

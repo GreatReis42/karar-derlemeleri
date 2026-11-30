@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027132900)
+
 …
 
 : Davanın çeke dayalı menfi tespit davası olduğu, icra takibinden sonra açıldığı, mahkemece davanın reddine karar verildiği anlaşılmıştır. Mahkemenin 14/04/2023 tarihli ara kararıyla İİK 72/3 maddesi gereğince %15 teminat karşılığında, icra veznesindeki paranın alacaklıya ödenmemesi yönünde tedbir kararı verilmiştir. Mahkemece mali müşavir bilirkişiden tarafların ticari defterleri incelenerek rapor alındığı anlaşılmıştır. Dosya kapsamında bulunan çek örneğinden; ...bank Beyazıt Şubesi'ne ait İstanbul 15/02/2023 keşide tarihli, 183.500 TL bedelli keşidecisi ... Tic. A.Ş., lektarı ... San. Tic. A.Ş. Olan nama yazılı (emrine ibaresinin çizilerek namına yazıldığı ve paraflandığı) çekin arkasında sırayla ...A.Ş., ...Ltd. Şti., .... Ltd. Şti., ... A.Ş. Ve davalı ... Ltd. Şti. Kaşe ve cirolarının bulunduğu, 15/02/2024 tarihli banka şerhinde "İşbu çek nama düzenlenmiş olup, alacağın temliki yoluyla devri gerektiği ve usulüne uygun ciro yapılmadığından hamil yönünden işleme alınmamıştır." şerhinin bulunduğu görülmüştür.
@@ -73,6 +75,8 @@ Ayakkabı (Samsun) tarafından ciro edilen ve davacının ciro ederek teslim ett
 
 ## İstanbul BAM 44. HD 2024/705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027207000)
+
 Şti. yönünden kötüniyet tazminatına hükmedildiğini, devamında ... yönünden keşideci olması ve imzaların bağımsızlığı prensibi gerekçe gösterilerek hukuka aykırı olarak husumet yokluğu yönünden davanın reddine karar verildiğini, ... yönünden davanın reddi kararının yerinde olmadığını, çek keşideci tarafından düzenlendikten sonra ilk imzanın yani ilk cironun lehtar tarafından yapılması gerektiğini, aksi halde lehtardan sonraki cirantalar yetkili hamil sayılmayacağını, söz konusu olayda da dava konusu çekin çalıntı olması, senetteki imzanın lehtara ait olmayıp imzası taklit edilmek suretiyle atıldığı, imzanın sahteliğinin sabit olması sebebiyle lehtardan sonraki cirantalar yetkili hamil olamazlar ve senetteki hakkı elde edemeyeceklerini, emre muharrer senedin yasal ( meşru ) hamili olmak için senedi elinde bulunduran kimsenin hakkı, son ciro beyaz ciro olsa dahi senetteki ciroların müteselsil ve birbirine bağlı olmaları zorunlu olduğunu, ciro dizisinin herhangi bir kesintiye uğramamış olması gerektiğini, tüm bu nedenlerle İstanbul ...İcra Müdürlüğü ...E. sayılı dosyasında İcranın Geri Bırakılması kararı verilmesini, istinaf isteminin kabulü ile mahkemece verilen kararın
 kaldırılmasını, ... San. ve Tic. Ltd. Şti. yönünden kabul edilen davanın ... - Karataş Tekstil yönünden de kabulünü, ... yönünden yukarıda bilgileri yazılı çek ile alakalı davalılara borcunun olmadığının tespiti kararı verilmesini, çekin ve takibin iptali kararı verilmesini, davalıların müştereken ve müteselsilen takip konusu alacağın % 20 sinden az olmamak üzere kötüniyet tazminatına mahkum edilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davanın konusu, İstanbul .... İcra Müdürlüğünün ... E,sayılı icra takibine konu çek nedeni ile davalılara borçlu olmadığının menfi tespit davasıdır. İstanbul .... İcra Müdürlüğünün ... E,sayılı dosyasında alacaklı ... bank Aş tarafından borçlular aleyhine çeke istinaden kambiyo senedine dayalı icra takibi başlatılmıştır.Takibe konu çekte keşidecinin ... lehtarın ...San. Tic. Ltd.
 
@@ -85,16 +89,20 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacılar vekilinin i
 
 ## İstanbul BAM 44. HD 2024/649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018541700)
+
 Dava icra takibinden sonra açılan menfi tespit istemine ilişkindir.
 
 …
 
 E sayılı icra takip dosyası incelendiğinde takip dayanağının dava konusu çek olduğu, takip türünün genel haciz yoluyla ilamsız icra takibi olduğu, alacaklının ..., borçlularının davalı ile dava dışı ... ve ... olduğu, icra dosyasındaki alacağın ... tarafından davalı ...'a noterde düzenlenen alacağın devri sözleşmesi ile devredilmiş olduğu anlaşılmıştır. İtirazın iptali davasında borçlu vekili tarafından icra müdürlüğüne itiraz dilekçesi verilmesi, itirazın iptali davasında borçlu vekilinin davaya katılacağı anlamına gelmediğinden, davalı asil adına duruşma gününün tebliğ edilmesi geçerli olup, bu konudaki istinaf isteminin yerinde olmadığı anlaşılmıştır. Davaya konu çekin bankaya ibraz edilmediği konusunda taraflar arasında ihtilaf bulunmadığı anlaşılıyorsa da; kambiyo senetleri ve çek TTK'da düzenlendiğinden, çeke dayalı olarak açılan davalar TTK 4. Madde gereğince mutlak ticari dava olduğundan, zamanaşımına uğramış dahi olsa çekten dolayı açılacak menfi tespit davalarının Asliye Ticaret Mahkemesi'nde görülmesi gerektiği anlaşılmıştır.
-Çek üzerindeki ciro silsilesinde yer alan kişiler arasında kanunun aradığı şekilde zorunlu dava arkadaşlığı da bulunmadığından, davalı yanın ciro silsilesinde mevcut olan tüm şahıslar arasında zorunlu dava arkadaşlığının mevcut olduğu ve alacaklı Burhan Uluç'un dosyaya eklenmesi gerektiğine ilişkin istinaf isteminin yerinde olmadığı anlaşılmıştır.Davaya konu çek bankaya ibraz edilmediğinden kambiyo vasfının bulunmadığı, taraflar arasında temel ilişki bulunmadığı, kambiyo vasfında bulunmayan çekten dolayı alacaklının, çekin keşidecisine karşı sebepsiz zenginleşme hükümlerine göre ve temel ilişkisinin bulunduğu ciro edene karşı temel ilişki hükümlerine göre başvuru hakkı bulunuyorsa da, çekin lehtarı olan davacıya başvuru hakkının bulunmadığı anlaşılmakla, mahkemece davanın kabulüne karar verilmesinin usul ve yasaya uygun olduğu kanaatine varılmakla, davalı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
+Çek üzerindeki ciro silsilesinde yer alan kişiler arasında kanunun aradığı şekilde zorunlu dava arkadaşlığı da bulunmadığından, davalı yanın ciro silsilesinde mevcut olan tüm şahıslar arasında zorunlu dava arkadaşlığının mevcut olduğu ve alacaklı ...'un dosyaya eklenmesi gerektiğine ilişkin istinaf isteminin yerinde olmadığı anlaşılmıştır.Davaya konu çek bankaya ibraz edilmediğinden kambiyo vasfının bulunmadığı, taraflar arasında temel ilişki bulunmadığı, kambiyo vasfında bulunmayan çekten dolayı alacaklının, çekin keşidecisine karşı sebepsiz zenginleşme hükümlerine göre ve temel ilişkisinin bulunduğu ciro edene karşı temel ilişki hükümlerine göre başvuru hakkı bulunuyorsa da, çekin lehtarı olan davacıya başvuru hakkının bulunmadığı anlaşılmakla, mahkemece davanın kabulüne karar verilmesinin usul ve yasaya uygun olduğu kanaatine varılmakla, davalı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun Bakırköy 6. Asliye Ticaret Mahkemesi'nin 15/01/2021 tarih ve 2020/566 E. 2021/31 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023233000)
 
 …
 
@@ -108,6 +116,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden borçlu v
 
 ## İzmir BAM 11. HD 2024/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009889200)
+
 Dava, asıl ve birleşen dava menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle asıl dava ile birleşen 2016/1492 E.
 
 …
@@ -115,6 +125,8 @@ Dava, asıl ve birleşen dava menfi tespit istemine ilişkin olup, ilk derece ma
 Kambiyo senetleri ile ilgili hak sahipliğini ispat külfeti hakkındaki TTK'nun 686 ve 790. ( 6762 sayılı 598 ve 702.) maddeleri gereğince cirosu kabil bir çeki elinde bulunduran kimse son ciro beyaz ciro olsa bile kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde salahiyetli hamil sayılır. Çizilmiş cirolar bu hususta yazılmamış hükmündedir. Somut olayda davaya konu çekte davacı borçlu keşideci olup alacaklı hamil ...'ün çek arkasında ciranta imzası bulunan isim ve imzasının karalanmak suretiyle çizildiği, cirosunun iptal edilmiş olduğu anlaşılmaktadır. ...'ün cirosu iptal edildiğinden davacının bu davalıya da borçlu olmadığının tespitine karar verilmesi gerekirken aksi şekilde verilen kararda hukuki isabet bulunmamaktadır. Bu itibarla, belirtilen hususlar yönünden istinaf başvurusu yerindedir.
 
 ## İstanbul BAM 44. HD 2024/559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011249700)
 
 Dava, istirdat talebine ilişkin olup, uyuşmazlık dava konusu çeklerin çalınmış olması sebebiyle çekler üzerindeki imzanın davacı şirket yetkilisine ait olup olmadığı ve davalının meşru hamil olup olmadığı hususlarındadır.
 
@@ -127,6 +139,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istina
 
 ## İstanbul BAM 13. HD 2024/489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024009800)
+
 Davacı tarafından, bu süreçte ... isimli İsviçre'de bulunan bir şirketten 1.739.035,00-USD tutarlı kredi kullanıldığı beyan edilmektedir. Davacı tarafından davalıya karşı ileri sürülen tazminat talepleri üç ayrı kalemde incelenmek gerekir. Bunlardan ilki, 07/02/2001 tarihli protokol kapsamında davalı ... alınan bonolardan 1.290.000,00-USD bedelli 11 adedinin dava dışı ... şirketinden kullanılan kredinin geri ödenmesi amacıyla ciro edildiği; ancak bonoların vadesinde ödenmediği iddiasına dayanmaktadır. ... Şirketi tarafından 11 adet bononun tahsil cirosu ile ... isimli kişiye verildiği, ... tarafından bu bonolara dayalı olarak İstanbul .... İcra Müdürlüğü'nün ... esas sayılı takibinin başlatıldığı, ... tarafından bu takibe karşı menfi tespit davası açıldığı, yargılamanın mahkememizin 2004/92 esas sayılı dosyasında görüldüğü anlaşılmıştır. Anılan menfi tespit davasında 06/02/2004 tarihinde ihtiyati tedbir kararı verilmiş, yapılan yargılama sonucunda verilen kararın bozulması üzerine dosya yeniden esasa alınmış ve 2010/151 esas, 2014/53 karar sayılı 20/03/2014 tarihli karar ile davacının ...'in menfi tespit talebi reddedilmiştir.
 Öncelikle bu bonoların dayanağını teşkil eden hukuki ilişkinin irdelenmesi gerekmektedir. Mahkememizin 2004/92 esas sayılı dosyası kapsamından; dava dışı ... Bankası A.Ş.'nin, ...'in kredi lehdarı, ..., ..., ..., ... Paz. Şirketi ve Saray Halı A.Ş.'nin müteselsil kefil sıfatıyla imzaladıkları 6.110.669-USD limitli genel kredi sözleşmesi nedeniyle kredi lehdarı ve müteselsil kefillerden 1.098.762,17-USD alacağının bulunduğu, dava dışı Banka'nın bu alacağını iş bu dosyanın davacısı ... A.Ş.'ye ivazlı olarak temlik ettiği anlaşılmaktadır. Davacı temellük ettiği kredi alacağının tahsili amacıyla İstanbul ... İcra Müdürlüğü'nün ... esas sayılı takibi ile ..., ... Pazarlama Şirketi ve ... A.Ş. aleyhine takip başlatmış, takibe yapılan itiraz akabinde davalı ile davalı arasında 07/02/2001 tarihli protokol imzalanmıştır.
 
@@ -138,6 +152,8 @@ Eren, Fikret, Borçlar Hukuku Genel Hükümler, 8. Bası, Beta Yayınevi, İstan
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı ve davalının istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013700000)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın REDDİNE, " karar verilmiştir.
 

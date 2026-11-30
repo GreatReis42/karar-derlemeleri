@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163424200)
+
 Davacı vekili; müvekkilinin 10.02.2015 tarihinde davalı şirket lehine keşide ettiği senetleri kurulacak ticari ilişki nedeniyle avans olarak davalıya verdiğini ancak taraflar arasında herhangi bir ticari ilişkinin gerçekleşmediğini, bu nedenle senetlerin konusuz kaldığını, buna rağmen davalının söz konusu senetleri takibe koyduğunu, müvekkilinin İstanbul 36.
 
 …
@@ -41,6 +43,8 @@ Davacı vekilinin temyiz itirazının kabulü ile direnme kararının Özel Dair
 
 ## Yargıtay HGK 2023/1062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976674200)
+
 5\.
 
 …
@@ -55,10 +59,12 @@ Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. 
 
 ## Yargıtay HGK 2019/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520326500)
+
 Davalı vekili, kira sözleşmelerine ilişkin iddia ve taleplerin muhatabının otelin kiracısı Mathan Turizm Ltd. Şti. olduğunu, husumetin anılan şirkete yöneltilmesi gerektiğini davacının nakdi borcu nedeniyle toplam beş adet bono verdiğini bildirerek davanın reddini istemiştir.
 
-Mahkemece, çekler yönünden davacının lehtar olduğu, davalının keşidecisi olduğu çeklere dayalı davacının dava açmasının mümkün olmadığı hukuki yarar yokluğundan reddine, karar verilmiş, bedelsizlik iddiası yönünden ise, kanıt yükünün davacıda olduğu ancak ispat yükünün yer değiştirip değiştirmediğinin incelenmesi gerektiği, davalının 24.05.2010 tarihli oturumda; çek bedellerinin davacıya ödendiğini, bono bedeli olarak verdiği paranın bu şekilde ödendiği ve paranın dava dışı Yusuf Elçevik'e verildiği beyanı karşısında davalı ile Yusuf Elçevik aleyhine “Bankacılık Kanuna” aykırılıktan dava açıldığı, üç adet çekle ilgili fiktif işlem yapıldığı, çeklerin banka hesabına yatırılarak ödenmediği davacı çek bedellerini Yusuf Elçevik'e anılan kişinin de davacıya verildiği savunması karşısında bankada ise bir ödeme yapılmayıp işlemin fiktif olduğu, davalının duruşmadaki beyanı ile davacının lehtarı olduğu çekleri verdiği sırada 3.290,000 TL ödediğini kabul ettiği, davalının bu beyanı karışsında ispat külfetinin yer değiştirdiği, davacıya ödeme yapıldığına dair belge bulunmadığı, dava konusu taahhütnamenin ise düzenleniş şeklinin giriş kısmı ile de başka bir amaçla düzenlenmek istendiği
-şüphesini doğurduğu, bankadan tahsilat yapılmadığına göre taahhütname ile borçlu olunduğunun kabul edilemeyeceği, bedelsizlik iddiasının kanıtlandığı, bonolar yönünden bedelsizlik iddiasının kabulüne, sahtecilik iddiasının ve tazminat isteminin reddine karar verilmiş hüküm taraf vekillerince temyiz edilmiştir.
+Mahkemece, çekler yönünden davacının lehtar olduğu, davalının keşidecisi olduğu çeklere dayalı davacının dava açmasının mümkün olmadığı hukuki yarar yokluğundan reddine, karar verilmiş, bedelsizlik iddiası yönünden ise, kanıt yükünün davacıda olduğu ancak ispat yükünün yer değiştirip değiştirmediğinin incelenmesi gerektiği, davalının 24.05.2010 tarihli oturumda; çek bedellerinin davacıya ödendiğini, bono bedeli olarak verdiği paranın bu şekilde ödendiği ve paranın dava dışı ...'e verildiği beyanı karşısında davalı ile ... aleyhine “Bankacılık Kanuna” aykırılıktan dava açıldığı, üç adet çekle ilgili fiktif işlem yapıldığı, çeklerin banka hesabına yatırılarak ödenmediği davacı çek bedellerini ...'e anılan kişinin de davacıya verildiği savunması karşısında bankada ise bir ödeme yapılmayıp işlemin fiktif olduğu, davalının duruşmadaki beyanı ile davacının lehtarı olduğu çekleri verdiği sırada 3.290,000 TL ödediğini kabul ettiği, davalının bu beyanı karışsında ispat külfetinin yer değiştirdiği, davacıya ödeme yapıldığına dair belge bulunmadığı, dava konusu taahhütnamenin ise düzenleniş şeklinin giriş kısmı ile de başka bir amaçla düzenlenmek istendiği şüphesini doğurduğu, bankadan
+tahsilat yapılmadığına göre taahhütname ile borçlu olunduğunun kabul edilemeyeceği, bedelsizlik iddiasının kanıtlandığı, bonolar yönünden bedelsizlik iddiasının kabulüne, sahtecilik iddiasının ve tazminat isteminin reddine karar verilmiş hüküm taraf vekillerince temyiz edilmiştir.
 
 Davacı yan iş bu menfi tespit davasında Antalya 5. İcra Müdürlüğünün 2005/15223 – 2005/15224 Esas sayılı dosyalarında takibe konu edilen bonolardaki imzanın müvekkiline ait olmadığını bir başka deyişle sahtecilik iddiasına dayandığı gibi davalının anılan bonolardaki bedel kadar borç verme olanağı bulunmadığını bildirerek bedelsizlik iddiasına da dayanmıştır.
 
@@ -75,6 +81,8 @@ Davaya konu bonolar nakden kaydını içermekte olup; bu kayıt karşısında be
 S O N U Ç: Taraf vekillerinin temyiz itirazlarının kabulü ile Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403431900)
 
 Davalı vekili cevabında, davanın reddi gerektiğini savunmuştur.
 
@@ -112,6 +120,8 @@ Menfi tespit davalarında ispat yükü kural olarak alacaklı olduğunu iddia ed
 
 ## Yargıtay 3. HD 2025/6011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205363400)
+
 Davacı vekili; davalı tarafından müvekkili aleyhine ortak arsa alımları nedeniyle verilen ve iade edilmeyen para alacağı gerekçesiyle Bakırköy 4.
 
 …
@@ -127,6 +137,8 @@ Mahkeme kararında belirtilen gerekçeye, davacının 07.09.2016 tarihli dilekç
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095029100)
 
 Davacılar vekili dava dilekçesinde; davacı ... ile davalı arasında ticari ilişki kurulmasının öngörüldüğünü, davalının müvekkiline 200.000,00 TL tutarında mal vermesi, müvekkilinin de teminat göstermesi hususunda anlaştıklarını, bu şifahi anlaşma gereği davacı ...’in taşınmazı üzerine 200.000,00 TL bedelli üst limit ipoteği tesis ettiğini, ancak ticaretin gerçekleşmediğini, ipoteğin teminat/ üst sınır ipoteği niteliği taşıdığını, bağlı bulunan şartın/ ticari münasebetin gerçekleşmemesi sebebiyle alacağın doğmadığını, davalının alacağı ispatlaması gerektiğini, sebebe bağlılık ilkesi gereği ipoteğin geçerli bir hukuki ilişkinin varlığında hüküm ifade edeceğini ileri sürerek davacı ...’in davalıya 200.000,00 TL borçlu olmadığının tespitini, davacı ... yönünden dava konusu taşınmaz üzerindeki ipoteği kaldırılmasını talep etmiştir.
 
@@ -147,6 +159,8 @@ V.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilini
 …
 
 ## Yargıtay 11. HD 2024/7094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085203400)
 
 Davacı vekili dava dilekçesinde; davalı alacaklı ... İnşaat Turizm San. Tic.
 
@@ -170,6 +184,8 @@ V.SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların
 
 ## Yargıtay 1. HD 2024/6322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114682200)
+
 Davacı vekili; dava konusu 2716 ada 3 parsel taşınmazın davacı ...'e veraseten intikal ettiğini, bu taşınmazda davalı ...'in de ½ oranında paydaş ve taşınmazın kiracısı olduğunu, davalı ...'in davacının ehliyetsiz olduğunu ve davacıyı kolayca kandırıp aldatabileceğini bildiğini, taşınmazda araç yıkama işletmeciliği sebebiyle kiracı durumunda olduğunu, anılan davalının davacı aleyhine 200.000,00 TL borçlu olduğundan bahisle Tokat 1.
 
 …
@@ -189,6 +205,8 @@ Hemen belirtmek gerekir ki, İcra İflas Kanunu’nun 72. maddesi çerçevesinde
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/5306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062650400)
 
 Davalı vekili cevap dilekçesinde; öncelikle davacının eksik harcı tamamlamaması nedeniyle, davanın reddine karar verilmesi gerektiğini, iddiaların hukuki mahiyet taşımayan ve kurgudan ibaret iddialar olduğunu, esasen davacı ve eşinin, müvekkilinin alacaklarının tahsilini engellemek amacıyla, başkaca hukuki yollara da başvurduğunu ve her seferinde farklı farklı kurgular ve asılsız iddialarla yargı makamlarını meşgul ettiklerini, bu sefer ise, davacı tarafın savunma sınırlarını aşarak ve cezai açıdan müvekkiline hakaret ve iftira niteliğinde asılsız iddialarda bulunduğunu, iddiaları kesinlikle kabul etmediklerini, müvekkilinin vasiyetnameden haberdar olmadığını, kambiyo senetleri illetten soyut olup senede karşı senetle ispat zorunluluğu uyarınca davanın reddini savunmuştur.
 
@@ -210,6 +228,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/4868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130735500)
+
 Davacı vekili dava dilekçesinde; davalının 30.05.2010 tanzim, 30.10.2012 vade tarihli ve 315.000,00 USD karşılığı teminat senedine istinaden Çanakkale 2.
 
 …
@@ -230,6 +250,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/3138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095191700)
+
 Davacı vekili; davalı tarafından müvekkili davacı aleyhinde icra takibi başlatıldığını, davalının icra takibini keşidecisi ..., lehtarı ..., tediye tarihi 30.11.2011 olan 12.500,00 TL bedelli iki adet zamanaşımına uğramış bonoya dayandırdığını ancak davalının senetlerin yetkili hamili, müvekkilinin de senetlerin borçlusu olmadığını, zamanaşımına uğramış bir bononun hamilinin senet bedelinin ödenmesini ancak keşidecisinden talep edebileceğini, müvekkili tarafından bankada ciro yapıldıktan sonra davalı lehine yapılmış herhangi bir ciro bulunmaksızın davalının senetleri ele geçirdiğini, kambiyo senedi vasfını yitirmiş olan senetlerde yazılı hakkın ancak alacağın temliki yoluyla devredilebileceğini ancak alacağın temliki sonucunu doğuran bir cironun senette yer almadığını ileri sürerek; icra takibi tutarında borçlu olmadığının tespitine ve davalının tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -245,6 +267,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 20.11.2017 tarihli ve 2016/13074 E.,
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092283000)
 
 Davacı vekili; davalı icra dosya alacaklısı talebiyle müvekkiline 89 uncu madde kapsamında haciz ihbarnameleri gönderildiğini, 65 yaşındaki müvekkilinin şehir dışında olduğundan ihbarnameleri tebliğ almadığını, alsa dahi herhangi bir borcu olmadığından endişe gütmediğini, nihayetinde tüm ihbarnameler muhtarlığa tebliğ olunarak yasal sürenin geçtiğini ve müvekkilinin malvarlığına haciz konulması ile dosyadan haberdar olduğunu, müvekkilinin emekli işçi olduğunu, hiçbir alacak-borç ilişkisi içerisinde yer almadığını, borçlulardan dava dışı Murat'ın müvekkilinin uzun süredir görüşmediği oğlu olduğunu, kendisine hiçbir borcu olmadığını, alacaklı davalının haksız menfaat temin gayretiyle ve oğlu için arada alacak-borç içerir bilgi ve belge olmamasına rağmen huzursuzluk vermek ve bu şekilde tahsilat yapabilmek gayesiyle haciz ihbarnamesiyle müvekkilini borçlandırdığını belirterek fazlaya dair hakları saklı kalmak kaydıyla müvekkilinin icra dosyasından borçlu olmadığının tespitine, müvekkilinin hacizleri sebebiyle dosyaya ödenen bedelin iadesine, kötü niyetli icra işlemlerinin iptaline, davalı/alacaklının %20 kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -266,6 +290,8 @@ Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 11. HD 2024/1590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020404500)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine İstanbul 30. İcra Müdürlüğünün 2015/788 sayılı dosyasında icra takibi başlatıldığını; icra takibinin bir kambiyo senedine dayalı olarak yapıldığını, müvekkilinin bu senette keşideci, davalının ise lehtar olarak yer aldığını; ancak müvekkilinin böyle bir senedi imzaladığını hatırlamadığını, davalının ... A.Ş.
 
 …
@@ -283,6 +309,8 @@ lehtar alacaklının senetteki ihdas nedenini değiştirir şekilde talilde bulu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010748900)
 
 Davacılar vekili; davalı tarafından müvekkilleri aleyhine ilamsız icra takibi başlatıldığını, yasal süre içerisinde takibe ve borca itiraz etmedikleri için takibin kesinleştiğini, müvekkillerinin davalıya borçları bulunmadığını, aksine müvekkil ...'ün davalıdan alacağının bulunduğunu, müvekkil ...'in annesi diğer davacı ... ile birlikte yaşamakta iken sosyal medya üzerinden davalı ile tanıştığını, davalı kendisini İstanbul İlinde görev yapmakta olan hakim ...olarak tanıtarak müvekkilini kandırdığını, aralarında duygusal ilişkinin başladığını, davalının acilen paraya ihtiyacı olduğunu söyleyip müvekkilinden borç istediğini, müvekkilinin de evlenme vaadi ile kendisini aldatan davalıya 16.06.2020 tarihinde Vakıfbank Bursa Şubesindeki hesabından 200.000,00 TL çekerek bankanın içinde davalıya elden verdiğini, davalının müvekkilinden 200.000,00 TL alabilmek amacıyla ailesinin Kayseri'de bulunan şirketine ait olduğunu iddia ettiği Yapı Kredi Bankasına ait çeki verdiğini, davalının bu çeke lehdar olarak kendi adını ...şeklinde yazdığını ve çekin arka yüzünü yine bu sahte isimle ciro ettiğini, bu çekin rakam kısmında 995.000,00 TL yazılı iken yazı kısmında "dokuzdoksanbeşbin" yazılı olup,
 bu haliyle çekin geçersiz olduğunu, müvekkilinin bu çekle ilgili olarak hiçbir işlem yapmadığını, bir süre sonra ise davalının, müvekkilin elindeki çeki ciro yaparak ... adına göndermesini istediğini, çekin arka yüzüne ciro yaparak kargo ile davalıya gönderdiğini, çekin davalının bizzat kendisine teslim edildiğini fakat davalı kargo paketinin içinin boş çıktığını ve içinde çekin bulunmadığını iddia ederek müvekkilden aldığı 200.000,00 TL'nin kendisinden istememesini sağladığını, yani müvekkilinin bu şahıstan 200.000,00 TL alacaklı iken sanki çek ile borçluymuş gibi bir durum yaratıldığını, bir süre sonra müvekkillerine eline bu davaya konu ödeme emri ulaştığını, davalıyı arayıp bunun ne anlama geldiğini sorduğunda davalı bunun bir formalite olduğunu, icra takibine itiraz etmelerine gerek olmadığını, aile şirketinin bir işi için göstermelik olarak bu icra takibini başlattığını söylediğini, takibin kesinleştiğini, ödeme emrinin borcun sebebi kısmında "kendisine kullanması için verilen 995,00 TL lik çek karşılığı şirketimin çekini ödememesi nedeniyle çekin karşılığını tarafımı vermemesi sebebiyle" şeklinde bir ibarenin yer aldığını, müvekkillerinin borçlarının olmadığını, bahsi geçen

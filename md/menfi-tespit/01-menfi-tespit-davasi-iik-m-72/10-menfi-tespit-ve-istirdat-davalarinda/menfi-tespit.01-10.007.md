@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2015/15191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159361800)
+
 Davacı, 367 parsel sayılı, 34300 m2 miktarlı tarla niteliğiyle tapuya kayıtlı taşınmazın, 21.750 m2'sini hububat ekerek, 1000 m2'sini de zeytinlerini toplayarak, toplam 22.750 m2'lik kısmına 30 yıldır zilyedi olduğunu, taşınmaz maliki paydaşlara ... . Sulh Hukuk Mahkemesinin 2011/390 Esas, 2012/491 Karar sayılı, 17/04/2012 günlü karar ile atanan kayyım tarafından, yapılan işlemler sonucu ihbarname ile 01.01.2002-31.12.2011 tarihleri arasındaki 10 yıllık dönem için hububat ekilerek kullanılan 21750 m2'lik bölüm yönünden 36.500.-TL, 1000 m2'lik zeytinlik için 4.030 .-TL olmak üzere, toplam 40.530.-TL tazminat talep edildiğini, kayyımın 17/04/2012 tarihinde görevlendirildiğini, 2012 yılından önceki dönem için ecrimisil istenemeyeceği gibi ecrimisilin fahiş olduğunu belirterek, davacı tarafça talep edilen tazminat nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı; 367 parsel sayılı taşınmazın (1/3) paydaşları ölü ... çocukları, ..., ..., ... ... mirasçılarına ... Defterdarlığının yönetim kayyımı olarak atandığını, kayyımın atandığı tarihten önceki 10 yıl için de tazminat istenebileceğini, yönetmelik gereğince belirlenen ecrimisilin 5 yıllık zamanaşımına tabi olmayıp 10 yıllık zamanaşımına tabi olduğunu belirterek davanın reddini savunmuştur.
@@ -35,6 +37,8 @@ Hâl böyle olunca; dava, 06/08/2012 tarihli tazminat ihbarnamesinde istenen hak
 Davalının temyiz itirazı yerindedir. Kabulüyle, hükmün belirtilen nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 21. HD 2015/14126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201131900)
 
 Davacı, zamaşımına uğrayan borçtan dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -52,6 +56,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/4744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202687500)
+
 Davacı koperatif temsilcileri; davalı ...'in davacı kooperatife gönderdiği 15.09.2008 tarihli ihtarname ile 9 yıl önce üyelikten çıkartıldığı, ancak 2.300,00 TL çıkma payı alacağının ödenmediği iddiasıyla işlemiş faiziyle birlikte toplam 7.550,00 TL'nin ödenmesini talep ettiğini, davalıya gönderilen cevabi ihtarname ile kooperatifin 1996 yılında kurulduğu, ancak üye kayıtlarında davalının ismine rastlanmadığı, 1163 sayılı Kooperatifler Kanunu'nun 17/2. maddesinin son cümlesi uyarınca kooperatiflikten çıkan veya çıkarılan üyenin alacaklarının 5 yıl içerisinde zamanaşımına uğrayacağı belirtilerek davalının talebinin reddedildiğini, davalı yanca ihtara konu alacağın tahsili için ...İcra Müdürlüğü'nün 2009/4283 Esas sayılı dosyası ile icra takibi başlatıldığını ileri sürerek, kooperatifin borçlu olmadığının tespiti ile %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın İİK'nın 72/Vll maddesinde belirtilen 1 yıllık hak düşürücü süre geçtikten sonra açıldığını, icra takibinin itirazsız kesinleştiğini, bu aşamadan sonra zamanaşımı ve benzeri itirazların ileri sürülemeyeceğini, müvekkilinin alacağının sabit olduğunun takip talebine ekli dekont ve kooperatif defterlerinden anlaşıldığını savunarak, davanın reddini istemiştir.
@@ -67,6 +73,8 @@ SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalının diğe
 
 ## Yargıtay 19. HD 2015/2403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398190300)
+
 Davacı vekili, icra takibine konu 9.100 USD meblağlı senedin takip tarihi itibariyle zamanaşımına uğradığını ve kambiyo senedi vasfını yitirdiğini, davalı hamil ile müvekkili arasında temel ilişki bulunmadığını, davalı hamilin kambiyo hukukuna dayanarak senet borçlusu müvekkiline müracaat edemeyeceğini ileri sürerek müvekkilinin davalıya 19.971,40 TL. borçlu olmadığının tespitine ve %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -80,6 +88,8 @@ Dava zamanaşımına uğramış senetlerden dolayı borçlu olunmadığının te
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396564200)
 
 Davalı .... Faktoring A.Ş. vekili, davanın 1 yıllık zamanaşımı süresinden sonra açıldığını bildirerek davanın reddini istemiştir.
 
@@ -95,6 +105,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2014/35255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103229500)
+
 Davacı, davalı bankaya ait kredi kartını ele geçiren dava dışı Mustafa'nın harcama yaptığını, davalı bankanın bildirimde bulunmadığını, ağır kusurlu olduğunu, kredi kartı borcunun kendisine ait olmadığını, haciz yapılacağının ihbarı edilmesi üzerine ihtirazı kayıtla 8.500.00 TL'sını 25.09.2012 tarihinde ödemek zorunda kaldığını, yapılan tahsilatın haksız olduğunu ileri sürerek 8.500.00 TL'nin istirdadına ve bu harcamaların ferilerinden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, ödemenin 25.09.2012 tarihinde yapıldığını ve istirdat davasının hak düşürücü süre içerisinde açılmadığını savunarak davanın reddini dilemiştir.
@@ -109,6 +121,8 @@ Hal böyle olunca; mahkemece, davacının kredi kartı sözleşmesinden doğan b
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/31452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103141700)
 
 Davacı, dava dışı müteahhit Y. A.. ile noterden düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi düzenlediklerini davalıyı da Y. A.. adına bu inşaatın maliye ve muhasebe işlerini takip etmesinden dolayı tanıdığını, davalının kendisini Y.
 
@@ -127,6 +141,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün, davacı mirasç�
 
 ## Yargıtay 4. HD 2014/8386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94900400)
+
 Davalılar, davanın reddi gerektiğini savunmuşlardır.
 
 Mahkemece, davacının menfi tespit davası açtığı, alacağın %40'ı oranında kötü niyet tazminatı ödetilmesini istediği, fazlaya ilişkin haklarını saklı tutmadığı, söz konusu davayı kazandığı, gelişen bir durum da bulunmadığı gerekçesi ile maddi tazminat isteminin reddine, 1.000,00 TL manevi tazminatın davalılardan yasal faizi ile birlikte ödetilmesine karar verilmiştir.
@@ -138,6 +154,8 @@ Dosya arasındaki bilgi ve belgelerden, davalıların bedelsiz kalan senedi icra
 SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte gösterilen nedenle BOZULMASINA; öteki temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 22/05/2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2014/7766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88649900)
 
 Davalı vekili, 05/10/2010 tarihli cevap dilekçesinde; taleplerin zaman aşımına uğradığını, davanın sebepsiz zenginleşmeye dayalı istirdat davası olup BK 66.madde gereğince 1 yıllık zaman aşımı süresine tabi olduğunu dava tarihi itibariyle zaman aşımı süresinin dolduğunu, süreç içerisinde Turizm Teşvik Ödemeleri'ne ilişkin olarak değişik yasal düzenlemeler yapıldığını, 16/07/2009 tarihine kadar ödemelerin Hazine tarafından yapıldığını fakat 2006/10921 sayılı Bakanlar Kurulu Kararının 16/07/2009 tarih ve 2009/15199 sayılı Bakanlar Kurulu Kararı ile kaldırılması üzerine 16/07/2009 tarihinden …
 
@@ -153,6 +171,8 @@ kadar davalı tarafça sonradan geçmişe etkili şekilde yürürlüğe giren 20
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 23. HD 2014/7499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119124200)
 
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortakları olduğunu, İ.Y. 150 m², B.. Y..'un 300 m² alanlı işyerini tercih ettiğini, arsa bedeli olarak, müvekkili İ..
 
@@ -172,6 +192,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2014/3917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88087300)
+
 Davacı vekili dava dilekçesinde; davalı tarafından davacı aleyhine başlatılan Sakarya 2.İcra Müdürlüğünün 2011/8391 Esas sayılı takip dosyasında takip konusu alacağın zamanaşımına uğradığını, davacı aleyhine ilk olarak 25.03.2002 tarihinde takibe geçildiğini, dosyanın müracaata kaldığını uzun yıllar sonra yenilendiğini, asıl alacak için 10 yıllık zamanaşımı süresinin dolduğunu ileri sürerek, Sakarya 2.İcra Müdürlüğünün 2011/8391 E.sayılı takip dosyası nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -186,6 +208,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2014/3060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107037000)
+
 Davacı vekili, davalı bankadan kullanılan krediler sonucu hesabın kat edildiğini, davalı tarafa banka yoluyla ödemeler yaptığını ve ipotekli iki taşınmazının satıldığını, toplam ödemenin 320.000 TL olduğunu ileri sürerek, davalıya icra takibinde yazılı miktar kadar borçlu olmadıklarının tespiti ile icra takibindeki borç sebebiyle fazla ödenen miktarın icraya ödendiği tarihten itibaren ticari faizi ile istirdadına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının borcundan dolayı son ödemenin 01.06.2010 tarihinde yapıldığını, dava tarihi itibariyle davanın zamanaşmınına uğradığını, krediye ilişkin ödemelerin 01.06.2010 tarihinde kapandığını, davacının kendi serbest iradesi ile ödeme yaptığını, yapılan son ödeme ile, bankanın aldığı idari karar çerçevesinde takip dosyasında işlem yapılmadığını belirterek, davanın reddini istemiştir.
@@ -199,6 +223,8 @@ Mahkemece davalı tarafından yapılan hak düşürücü süre itirazı yönünd
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2014/1245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107676000)
 
 Davacı, Kuruma borçlu olmadığının tespitiyle, yapılan icra takibinin iptaline karar verilmesini istemiştir.
 
@@ -215,11 +241,15 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/35916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55158900)
+
 Menfi tespit davası sonuçlanıp kesinleşinceye kadar alacaklının takip dosyasında işlem yapma zorunluluğu bulunmadığından 6 aylık zamanaşımı süresi, menfi tespite ilişkin kararın kesinleştiği tarihten itibaren yeniden işlemeye başlar. Bu durumda icra dosyasında şikayet tarihinde 6 aylık zamanaşımı süresi dolmadığından mahkemece icranın geri bırakılması isteminin reddi yerine yazılı gerekçelerle kabulü isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 21. HD 2013/18199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819289300)
 
 Davacı, Kurum'ca düzenlenen ödeme emrinin iptaline, borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -237,6 +267,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/17017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533319200)
+
 Mahkemece, ilamında belirtildiği şekilde davanın kabulüne, dava konusu takiplerde davacıya gönderilen ödeme emirlerinin zaman aşımı nedeniyle iptaline karar verilmiştir.
 
 …
@@ -249,6 +281,8 @@ S O N U Ç : 1-Hüküm fıkrasının 1. bendinin silinerek, yerine, " Davanın K
 
 ## Yargıtay 12. HD 2013/13953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56524600)
+
 Ancak borçlu tarafından açılacak davada alacaklı durumundaki davalının itirazını defi yoluyla ileri sürdüğü takdirde borçlu tarafından alacaklı aleyhine açılan davanın bu nedenle zamanaşımını kesmesi gerekir. (HGK.nun 20.01.1996 tarih 1996/12-654 E 1996/805 K. sayılı ve HGK.nun 22.02.1984 tarih 1981/10-716 E. 1984/141 K. sayılı kararı ile aynı ilke kabul edilmiştir.) HGK.nda da belirtildiği üzere borçlunun açacağı menfi tespit davasını alacaklının yargılamaya katılarak defi yoluyla alacaklı olduğunu ileri sürmesi zorunludur.
 
 …
@@ -257,6 +291,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 10. HD 2013/13728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531160600)
+
 Somut olay incelendiğinde; davacının, ..... ünvanlı iş yerini 2000 yılı sonunda faaliyetine son verdiğini, Kurum tarafından 2012/022805 ile 2012/022806 takip nolu ödeme emirleri 29.396,04 TL tutarında prim ve işsizlik prim borcu ile gecikme zammı tahakkuk ettirildiği, Kuruma borçlu olmadığı ve zamanaşımı def'i ileri sürülerek ödeme emrinin iptaline ve borçlu bulunmadığının tespitini istediği, mahkemece,davanın kabulü ile zamanaşımı nedeniyle, ödeme emrinin iptaline karar verildiği görülmüştür.
 
 …
@@ -264,6 +300,8 @@ Somut olay incelendiğinde; davacının, ..... ünvanlı iş yerini 2000 yılı 
 SONUÇ: Hüküm fıkrasınıı birinci bendinin silinmesine yerine "Menfi tespit davasının kabulü ile, 2012/22806 ve 2012/22805 sayılı takip dosyaları ile tahakkuk ettirilen prim borcu, işsizlik prim borcu ve gecikme zammından oluşan borcun zaman aşımına uğramış olması nedeniyle, davacının davalı Kuruma borçlu olmadığının tespitine;" cümlesinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2013/12570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260390300)
 
 Davacı, kendilerine ait.... abone numaralı ... Salonunun sayaç modelinin eski olması nedeniyle sayacın davalı tarafça değiştirildiğini, davalı tarafından 20 çarpanlı olarak işlenmesi gereken akım trafo oranının müşteri kusuru dışında sehven 1 olarak işlenmesi nedeniyle yapılan tahakkukların 20 kat eksik olduğu belirtilerek ilk abone tarihinden mekanik sayacın söküldüğü 10.03.2009 tarihine kadar .... kwh eksik tahakkuk karşılığı 26.175,90 TL eksik tahakkuk faturası çıkarıldığını, kusurları olmadan eksik tahakkuk istenmesinin hukuka aykırı olduğunu, zamanaşımının dolduğunu, miktarı da kabul etmediklerini ileri sürerek, davalıya 26.175,90 TL borçlu olmadığının tespiti ile faturanın iptalini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/2233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160336900)
+
 İlk Derece Mahkemesince bozmaya uyularak verilen karar davalı vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 27.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ Davalı vekilinin yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kan
 
 ## Yargıtay 11. HD 2024/4317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058169400)
+
 Davacı vekili dava dilekçesinde; davaya konu 150.698,38 TL bedelli çekin alışveriş işlemlerine istinaden düzenlendiğini ve ... Kargo ile gönderildiğini, kargo kayıtlarında da çekin "kargo çalıntı" olarak gözüktüğünü, çek hakkında İstanbul 19. Asliye Ticaret Mahkemesinin 2019/506 E. sayılı dosyası ile çek iptali davası açıldığını ileri sürerek, Bakırköy 17.
 
 …
@@ -55,6 +59,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; �
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029528400)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında LPG gaz alımı konusunda bayilik anlaşması olduğunu, davalıdan müvekkilinin gaz alımı yaptığını, anlaşma süresince müvekkilinin aldığı gaz bedelini ödediğini ve borcu bulunmadığını, müvekkilinin Yapı Kredi Bankası'na ait boş çeki davalı şirkete yaklaşık beş yıl önce teminat olarak verdiğini, sözleşme süresi 20 gün önce bittiğinden müvekkilinin başka bir firma ile anlaşma imzaladığını, bu anlaşma akabinde herhangi bir zarar olmamasına rağmen, sırf müvekkilini yeni anlaşmadan caydırmak için davalının çeki anlaşmaya aykırı doldurarak bankaya ibraz ettiğini ileri sürerek davalı şirkete borçlu olmadığının tespiti ile çekin iptaline kararı verilmesini talep etmiştir.
 
@@ -77,6 +83,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2024/420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007890800)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleşen 2014/600 esas sayılı davaların reddine, birleşen 2014/1283 esas sayılı davanın kabulüne, karar verilmiştir.
 
 …
@@ -97,6 +105,8 @@ Temyiz olunan Mahkeme kararının Birleşen aynı mahkemenin 2014/1283 E. Sayıl
 
 ## Yargıtay 11. HD 2023/6579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993528600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin meşru hamili olduğu çeklerin bedelini tahsil için yasal süresi içinde muhatap bankaya ibraz etttiğini, çekler hakkında ödeme yasağı konulduğundan bahisle ödeme yapılmadığını, bunun üzerine icra takibi başlatıldığını ancak davalının Kadirli 2. İcra Hukuk Mahkemesi'nin 2018/7 E. sayılı dosyasında çeklerin Kadirli 2.
 
 …
@@ -112,6 +122,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956120400)
 
 Davacı vekili dava dilekçesinde; taraflar arasında ham mermer malzemesi satışı konusunda 26.09.2017 tarihli sözleşmenin aktedildiğini, sözleme gereğince davalının 30.01.2018 tarihine kadar malzemeleri teslim edeceğini, müvekkilinin sözleşme kapsamında davalıya toplam 241.800,00 TL bedelli 12 adet çek verdiğini, ancak davalının sadece 44.800,00 TL tutarında malzeme teslim ettiğini, geriye kalan malzemeleri teslim etmediğini, müvekkilinin teslim almış olduğu malzemelerin bedelini 2 adet çek şeklinde 36.800,00 TL ödediğini, davalının yükümlülüklerini yerine getirmemesi nedeniyle müvekkilinin sözleşmeyi feshettiğini ve 10 adet çekin iadesini talep ettiğini, davalının 4 adet çeki iade ettiğini ancak geriye kalan 6 adet çeki iade etmediğini ve çekleri bankaya ibraz ettiğini, davalının müvekkilinin zor durumundan istifa ederek çeklere karşılık 6 adet senet düzenleyerek davacıya verdiğini, müvekkilinin çekler nedeniyle davalıya herhangi bir borcunun olmadığını ileri sürerek müvekkilinin ...çek seri nolu, 28.02.2018 keşide tarihli 25.000,00 TL, ... çek seri nolu, 30.03.2018 keşide tarihli 20.000,00 TL bedelli, ... çek seri nolu, 30.04.2018 keşide tarihli 20.000,00 TL bedelli,... çek seri
 nolu, 30.05.2018 keşide tarihli 20.000,00 TL bedelli, ... çek seri nolu, 30.06.2018 keşide tarihli 13.000,00 TL bedelli ve 30.07.2018 keşide tarihli 20.000,00 TL çekler nedeniyle davalıya borçlu olmadığının tespitine ve çeklerin iptaline karar verilmesini talep etmiştir.
@@ -132,6 +144,8 @@ dinlenilerek ve davalı tarafça dava konusu çekler karşılığında senet ver
 
 ## Yargıtay 11. HD 2023/3619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933649900)
+
 Davacı vekili dava dilekçesinde; davacı şirket ile ticari ilişki içerisinde bulunan davalılardan Hasyalçın ... Ltd. Şti.'ye davacı şirketin mal siparişi vermesi nedeniyle avans olarak 85.000,00 TL'lik iki adet çekin sipariş avansı olarak verildiğini, söz konusu ticari malların teslim edilmemesi üzerine davacının avans olarak vermiş olduğu çeklerin iadesini talep ettiğini, ancak davalı şirketin uhdesinde bulunan çekleri Akbank'a kredi tahsilatı veya teminatı olarak verdiğini, çeklerin üzerindeki keşide tarihinde tahrifat yapılması nedeniyle çeklerin yazılamadığını, söz konusu çeklerde davalı bankanın cirosunun bulunmadığını ileri sürerek bahse konu çeklerin bedelsizlik ve tahrifat nedeniyle iptali ile davacının çekler nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -149,8 +163,10 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/3588 K.
 
-Davacı vekili dava dilekçesinde; davalı ile dava dışı Veysi Demirtaş’ın White Palace Gayrimenkul unvanlı iş yerinin ortakları olduklarını, müvekkilinin ağabeyi Kadri Yüksel adına kayıtlı taşınmazın dava dışı Veli Coşgun’a satılması hususunda White Palace Gayrimenkul’un aracılığında sözleşme imzalandığını, bu sözleşme uyarınca sözleşmeden cayılması halinde zararın teminatı için müvekkilinin 20.000,00 TL bedelli teminat senedini düzenlediğini, bu senetteki 20.000,00 TL rakamı ile müvekkili adının Veysi Demirtaş tarafından yazıldığını, imzanın ise müvekkilince atıldığını, diğer kısımların boş olduğunu, müvekkilinin de kaparo maksadıyla 20.000,00 TL bedelli başka bir senedi alacaklı sıfatıyla aldığını, sözleşmeye uygun olarak dairenin mülkiyetinin Veli Coşgun’un eşi üzerine devredildiğini, %2 oranındaki komisyonun White Palace Gayrimenkul’e ödendiğini, böylece tamamen hükümsüz kalan senedin iadesi istendiği halde iade edilmediği gibi Akbank T.A.Ş. tarafından gönderilen ihtarname ile senedin tahsil cirosu ile bu bankaya verildiğinin ve senet bedeline 1 rakamının ilavesi ile bedelin 120.000,00 TL haline getirildiğinin anlaşıldığını, “yüzyirmibin” yazısının, ödeme gününü sonradan ilave
-edildiğini, taraflar arasında başka hiçbir hukuki ilişki bulunmadığını ileri sürerek anılan senedin teminat senedi olduğunun, hükümsüz kaldığının, sahteliğinin tespitini, iptalini, müvekkilinin 120.000,00 TL borçlu olmadığının tespitini, kötü niyet tazminatının tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954426100)
+
+Davacı vekili dava dilekçesinde; davalı ile dava dışı ...’ın White Palace Gayrimenkul unvanlı iş yerinin ortakları olduklarını, müvekkilinin ağabeyi ... adına kayıtlı taşınmazın dava dışı ...’a satılması hususunda White Palace Gayrimenkul’un aracılığında sözleşme imzalandığını, bu sözleşme uyarınca sözleşmeden cayılması halinde zararın teminatı için müvekkilinin 20.000,00 TL bedelli teminat senedini düzenlediğini, bu senetteki 20.000,00 TL rakamı ile müvekkili adının ... tarafından yazıldığını, imzanın ise müvekkilince atıldığını, diğer kısımların boş olduğunu, müvekkilinin de kaparo maksadıyla 20.000,00 TL bedelli başka bir senedi alacaklı sıfatıyla aldığını, sözleşmeye uygun olarak dairenin mülkiyetinin ...’un eşi üzerine devredildiğini, %2 oranındaki komisyonun White Palace Gayrimenkul’e ödendiğini, böylece tamamen hükümsüz kalan senedin iadesi istendiği halde iade edilmediği gibi Akbank T.A.Ş. tarafından gönderilen ihtarname ile senedin tahsil cirosu ile bu bankaya verildiğinin ve senet bedeline 1 rakamının ilavesi ile bedelin 120.000,00 TL haline getirildiğinin anlaşıldığını, “yüzyirmibin” yazısının, ödeme gününü sonradan ilave edildiğini, taraflar arasında başka hiçbir hukuki
+ilişki bulunmadığını ileri sürerek anılan senedin teminat senedi olduğunun, hükümsüz kaldığının, sahteliğinin tespitini, iptalini, müvekkilinin 120.000,00 TL borçlu olmadığının tespitini, kötü niyet tazminatının tahsilini talep etmiştir.
 
 …
 
@@ -165,6 +181,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ka
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933432400)
 
 Davacılar vekili dava dilekçesinde, müvekkillerinden İma Mühendislik Makinenin kullanacağı krediye teminat olması için, diğer davacı İma İnşaatın banka hesabından tanzim edilmiş davaya konu iki adet hatır çekinin de içinde bulunduğu bir kısım çeklerin lehtar İma Makine nezdinde iken kaybolduğunu, Bakırköy 3. Asliye Ticaret Mahkemesinin 2015/249 esasına kayden çek iptal davası açıldığını, dava konusu iki çekle ilgili olarak davalı tarafından alınan ihtiyati haciz kararına istinaden haklarında icra takibi başlatıldığını, çeklerdeki lehtar ve ilk ciranta konumundaki davacı İma Makineye izafe edilen imzaların şirketin yetkilisi ...tarafından atılmadığını, İma Makinenin kendinden sonraki ciranta olan dava dışı 5.
 
@@ -183,6 +201,8 @@ Ltd. Şti. adına kambiyo senetleri düzenleme, kambiyo taahhüdünde bulunma, k
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931051800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirket arasında inşaat malzemesi satışı konusunda anlaşma yapıldığını, müvekkilinin mal bedeline karşılık davalıya çek vermesine rağmen davalının müvekkiline teslim etmesi gereken malları teslim etmediğini, davalı tarafın çeki bila bedel iade edeceğini yazılı olarak bildirmesine rağmen çekin iade edilmediğini ileri sürerek bedelsiz kalan çekin ödemesinin durdurularak iptaline karar verilmesini talep etmiştir.
 
@@ -204,6 +224,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884720900)
+
 Davacı vekili dava dilekçesinde; davalının alacaklı gözüktüğü Kırşehir İcra Dairesinin 2016/4530 E. sayılı icra dosyasında, takibe dayanak gösterilen bononun sahte imza ile düzenlendiğini belirterek takibin iptaline, müvekkilinin böyle bir borcun olmadığının tespitine, mahkemece aksi yönde kanaat oluşması halinde ise takibe dayanak bononun 250,00 TL(ikiyüzelli) olduğunun tespitine karar verilmesini talep etmiştir.
 
 …
@@ -220,6 +242,8 @@ reddedilmiş olmasının davalı yanın lehine olduğu, bu nedenlerle davalını
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/6036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708342200)
 
 Davalı ... Kömür Mob İnş.
 

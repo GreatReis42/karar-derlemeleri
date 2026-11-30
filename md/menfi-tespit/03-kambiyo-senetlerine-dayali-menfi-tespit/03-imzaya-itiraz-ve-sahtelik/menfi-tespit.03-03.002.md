@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2020/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581280600)
+
 Davacı vekili, dava ve takip konusu 12.750,000,00 TL bedelli bonodaki imzanın davacıya ait olmadığını, ayrıca bonodaki yazıların da davacının eli ürünü olmadığını, bonoya göre davacının işbu bonoyu ...'a verdiğinin gözüktüğünü, davacının davalılar ile hiçbir ticari veya ticari olmayan ilişkisi bulunmadığını iddia ederek ... 5. İcra Müdürlüğü’nün 2016/1100 esas sayılı takip dosyasına konu olan bono nedeniyle borçlu olmadığının tespiti ile davalılar aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, davalılardan ...'ın tekstil işi ile iştigal ettiğini ve yurt dışına tekstil ürünleri sattığını, ... ile davacının sahibi olduğu YŞG İnş. San.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ... BAM 16. Hukuk Dairesi’nin 2018/34
 
 ## Yargıtay 19. HD 2018/3170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429065900)
+
 Davalı vekili, davacının iddialarının gerçeği yansıtmadığını belirterek, davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılamaya göre, davanın takip konusu çekteki imzaya itiraz olduğu, imzaya itiraz davalarına bakmakla görevli mahkemenin İcra Hukuk Mahkemesi olduğu gerekçesiyle davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -47,6 +51,8 @@ Dava İİK'nun 72. maddesine dayalı olarak açılan menfi tespit davası olup d
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/6439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377361900)
 
 Davacı vekili, davalı tarafından takibe konulan 6 adet bonodaki imzanın müvekkiline ait olmadığını ileri sürerek, ... 13.İcra Müdürlüğü'nün 2012/7578 Esas sayılı dosyasında borçlu olunmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz eden davalı şirket vekilinin 
 
 ## Yargıtay 19. HD 2017/3162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392965700)
+
 Davacı vekili, üç farklı senede dayalı olarak takip başlatıldığını, bonolardaki imzaların müvekkiline ait olmadığını, alacaklı ve diğer borçluyu tanımadığını ileri sürerek borçlu olmadığının tespitini talep ve dava etmiştir.
 
 Davalı vekili, davacı tarafça açılan davanın mesnetsiz olduğunu, kambiyo senetlerinde soyutluk ilkesinin geçerli olduğunu belirterek davanın reddini talep etmiştir.
@@ -75,6 +83,8 @@ Dava icra takibine konu edilen bonolardaki imzanın sahte olduğu iddiası ile a
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/4275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220211000)
 
 Davacı vekili, müvekkilinin sattığı madeni yağlara karşılık dava dışı ... 'nden 24.08.2013 tarihli ve 40.000 TL bedelli çeki aldığını, çek kaybedilince iptal davası açıldığını, davalının çeki tahsile koyduğunu, ancak cirodaki imzanın müvekkiline ait olmadığını ileri sürerek anılan çekin müvekkiline iadesini talep ve dava etmiştir.
 
@@ -92,6 +102,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle mümeyyiz davalı vekil
 
 ## Yargıtay 19. HD 2015/6995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191560400)
+
 Mahkemece yapılan yargılama sonucunda, alınan ... Kurumu Başkanlığı raporu ve tüm dosya kapsamına göre, davaya konu senetlerde davacıya atfen atılmış kefil imzalarının davacının eli ürünü olmadığının belirlendiği gerekçeleriyle, davanın kabulü ile, .. .
 
 …
@@ -101,6 +113,8 @@ Dava, takibe konu 3 adet bonodaki imza inkarına dayalı menfi tespit davasıdı
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2014/12604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84213200)
 
 Dava, yolsuz tescil hukuksal nedenine dayalı tapu iptali ve tescil, borçlu olmadığının tespiti isteklerine ilişkindir.
 
@@ -114,6 +128,8 @@ Anılan bu düzenleme ile, duruşma tutanağına geçirilen hüküm sonucu ile g
 Davalı vekilinin temyiz itirazları belirtilen nedenle yerindedir. Kabulüyle hükmün (6100 sayılı Yasanın geçici 3. maddesi yollaması ile) 1086 sayılı HUMK'nin 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/8014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107159800)
 
 Davalı banka vekili asıl ve birleşen davalarda; müvekkili bankanın davacıya kredi kullandırdığını, davacının kredi borcuna mahsup edilmek üzere dava konusu senetleri müvekkiline verdiğini, müvekkili bankanın iyiniyetli yetkili hamil olduğunu belirterek, davanın reddini savunmuştur.
 
@@ -129,6 +145,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı banka vekilinin temyiz itirazla
 
 ## Yargıtay 19. HD 2014/3059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107034700)
+
 Davacı vekili, davalı tarafından takibe konulan bono altındaki imzanın müvekkiline ait olmadığını, senette lehdar olan dava dışı M. B.. ile 10.05.2006 tarihinde adi ortaklık sözleşmesi yaptıklarını, bu sözleşme kapsamında dava dışı M. B..'a 25.000 TL'lik teminat senedi verildiğini, arkasına da teminat senedi olduğunun yazıldığını, takibe konu senette böyle bir ibare olmadığını, senet üzerindeki imzanın müvekkili imzasına benzetilerek atılmış olabileceğini ileri sürerek takibe konu senetteki imza müvekkiline ait olmadığı gibi senet arkasına teminat olduğu ve takibe konulamayacağı yazılı bulunduğu gerekçesiyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -140,6 +158,8 @@ Davaya dayanak oluşturan ve davacının keşideci sıfatıyla yer aldığı 25.
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/1144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107125500)
 
 Davacı vekili, müvekkili A. H... Ltd.
 
@@ -159,6 +179,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin diğer 
 
 ## Yargıtay 19. HD 2013/19757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482032700)
+
 Davalı vekili; davacı iddialarının doğru olmadığı gibi takip konusu bonoyla ilgili olarak davacı keşidecinin yargılandığı ceza davası bulunduğunu ve bu nedenle ceza yargılamasının sonucunun beklenmesi gerektiğini bildirerek, davanın reddin savunmuştur.
 
 Mahkemece; davaya konu bonoyla ilgili olarak keşidecisi bulunan davacının resmi evrakta sahtecilik ve dolandırıcılık suçlarından ... 6 Asliye Ceza Mahkemesi'nin 2010/304 Esas sayılı dosyasında yargılamanın sürdüğü ve bu davanın sonucunun 818 S.
@@ -171,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2011/14317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810931700)
+
 Dava takip konusu çekle ilgili olarak çekteki imzanın davacıya ait olmadığı iddiası ile açılmış menfi tespit davasıdır.
 
 …
@@ -181,6 +205,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına B
 
 ## Yargıtay 19. HD 2011/9409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809203700)
+
 Davalı vekili, davacının imzanın kendisine ait olmadığı iddiasıyla İcra Hukuk mahkemesinde açtığı davada imzanın davacıya ait olduğunun bilirkişi raporuyla ortaya çıktığını, yapılan haciz işlemi sırasında davacının borcu kabul ederek ödeme taahhüdünde bulunduğunu bildirerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davayı konu bonodaki keşideci imzasının davacının elinden çıktığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -190,6 +216,8 @@ Dava imza inkarına dayalı menfi tespit davasıdır. Yargılama sırasında gra
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/3124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889202400)
 
 Davacı vekili, müvekkilinin nakit paraya ihtiyaç duyduğunu, durumu dava dışı davalı bankanın borçlusu olan ...’a bildirdiğini, ... çek istediğini, bir adet imzasız çekin ...’a verildiğini, ...’ın çeki iade etmeyip, davalıya ciro ettiğini, müvekkilinin bu çekten dolayı borcu bulunmadığını ileri sürerek, 31.03.2005 tarihli 100.000.-USD.lık çekten dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

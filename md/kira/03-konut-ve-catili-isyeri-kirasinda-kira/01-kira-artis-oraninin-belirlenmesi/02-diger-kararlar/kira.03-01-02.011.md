@@ -179,7 +179,7 @@ Yukarda sözü edilen iptal ve tescil kararlarının geriye dönük (geçmişe �
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574862200)
 
-Tapu sahipleri tarafından davalı ... aleyhine, ... Yeri mevkiinde 15.306 m2, Kesikli mevkiinde 8 dönüm, Ev Önü mevkiinde 6500 m2, Mezarlık Yanı mevkiinde 4500 m2 tarlaya ilişkin olarak, yine ... Balcı aleyhine, 16.09.1963 tarihinde 1963/154 sayılı dosyada Karahüseyin mevkiinde 6997 m2, ... Tarla mevkiinde 13.445 m2, Yanık Tarla mevkiinde 10.862 m2, ... mevkiinde 10.552 m2 taşınmazlar hakkında açtığı "Sözlü kira akdinin feshi ve bu yerlerden davalıların tahliyesi ile % 25 hasılat kirasının tahsili" davalarının kabulüne, kira akdinin feshine, davalıların bu yerlerden tahliyesine, beş yıllık % 25 hasılat icarı tutarının davalılardan…
+Tapu sahipleri tarafından davalı ... aleyhine, ... Yeri mevkiinde 15.306 m2, Kesikli mevkiinde 8 dönüm, Ev Önü mevkiinde 6500 m2, Mezarlık Yanı mevkiinde 4500 m2 tarlaya ilişkin olarak, yine ... aleyhine, 16.09.1963 tarihinde 1963/154 sayılı dosyada Karahüseyin mevkiinde 6997 m2, ... Tarla mevkiinde 13.445 m2, Yanık Tarla mevkiinde 10.862 m2, ... mevkiinde 10.552 m2 taşınmazlar hakkında açtığı "Sözlü kira akdinin feshi ve bu yerlerden davalıların tahliyesi ile % 25 hasılat kirasının tahsili" davalarının kabulüne, kira akdinin feshine, davalıların bu yerlerden tahliyesine, beş yıllık % 25 hasılat icarı tutarının davalılardan…
 
 ## Yargıtay 20. HD 2012/2635 K.
 
@@ -191,7 +191,7 @@ Tapu sahipleri tarafından davalı ... ... aleyhine, ... mevkiinde 15.306 m2, Ke
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574030000)
 
-Tapu sahipleri tarafından davalı ... aleyhine, ... Yeri mevkiinde 15.306 m2, Kesikli mevkiinde 8 dönüm, Ev Önü mevkiinde 6500 m2, Mezarlık Yanı mevkiinde 4500 m2 tarlaya ilişkin olarak, yine ... ... aleyhine, 16.09.1963 tarihinde 1963/154 sayılı dosyada Karahüseyin mevkiinde 6997 m2, Köklü Tarla mevkiinde 13.445 m2, Yanık Tarla mevkiinde 10.862 m2, Kocaharman mevkiinde 10.552 m2 taşınmazlar hakkında açtığı "Sözlü kira akdinin feshi ve bu yerlerden davalıların tahliyesi ile % 25 hasılat kirasının tahsili" davalarının kabulüne, kira akdinin feshine, davalıların bu yerlerden tahliyesine, beş yıllık % 25 hasılat icarı tutarının davalılardan tahsiline ilişkin asliye hukuk mahkemesinin Salih Balcı…
+Tapu sahipleri tarafından davalı ... aleyhine, ... Yeri mevkiinde 15.306 m2, Kesikli mevkiinde 8 dönüm, Ev Önü mevkiinde 6500 m2, Mezarlık Yanı mevkiinde 4500 m2 tarlaya ilişkin olarak, yine ... ... aleyhine, 16.09.1963 tarihinde 1963/154 sayılı dosyada Karahüseyin mevkiinde 6997 m2, Köklü Tarla mevkiinde 13.445 m2, Yanık Tarla mevkiinde 10.862 m2, Kocaharman mevkiinde 10.552 m2 taşınmazlar hakkında açtığı "Sözlü kira akdinin feshi ve bu yerlerden davalıların tahliyesi ile % 25 hasılat kirasının tahsili" davalarının kabulüne, kira akdinin feshine, davalıların bu yerlerden tahliyesine, beş yıllık % 25 hasılat icarı tutarının davalılardan tahsiline ilişkin asliye hukuk mahkemesinin ...…
 
 ## Yargıtay 6. HD 2012/2552 K.
 

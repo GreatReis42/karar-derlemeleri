@@ -46,7 +46,7 @@ Davalı vekili, tarafların 26 yıl önce aralarında rızai ve harici taksim ya
 
 …
 
-Fındık bahçesi niteliğindeki taşınmazların davalı tarafından kullanıldığı tespit edilenler yönünden talepte belirtilen süreler ve paylar da gözetilerek ziraat bilirkişisi Ahmet Biltekin'in 07.11.2014 tarihli raporda belirtilen, asıl dava için 3.225 TL ve birleştirilen dava için ise 11.118 TL ecrimisilin davacıların payları gözetilerek davalıdan tahsiline karar verilmesi gerekirken yanılgılı değerlendirmeyle davanın reddine karar verilmiş olması doğru görülmemiştir ...' gerekçesi ile bozulmasına karar verilmesi üzerine, ilama karşı davalı vekili karar düzeltme isteminde bulunmuştur.
+Fındık bahçesi niteliğindeki taşınmazların davalı tarafından kullanıldığı tespit edilenler yönünden talepte belirtilen süreler ve paylar da gözetilerek ziraat bilirkişisi ...'in 07.11.2014 tarihli raporda belirtilen, asıl dava için 3.225 TL ve birleştirilen dava için ise 11.118 TL ecrimisilin davacıların payları gözetilerek davalıdan tahsiline karar verilmesi gerekirken yanılgılı değerlendirmeyle davanın reddine karar verilmiş olması doğru görülmemiştir ...' gerekçesi ile bozulmasına karar verilmesi üzerine, ilama karşı davalı vekili karar düzeltme isteminde bulunmuştur.
 
 …
 

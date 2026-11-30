@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2026/30 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192571100)
+
 Davacı vekili dava dilekçesinde; davalıya ait aracın ZMM Sigortası sözleşmesi ile davacı şirket nezdinde sigortalı olduğunu, sigortalı aracın dava dışı ... plakalı araç ile maddi hasarlı trafik kazasına karıştığını, kaza tespit tutanağından davalıya ait araç sürücüsünün salt kusurlu olduğunun anlaşıldığını, davalının aracının mahiyeti taksi olmasına rağmen taşıma ruhsatı bulunmaksızın kullanıldığının tespit edilmiş olduğunu, ZMM Genel Şartlar b.4-Ç bendi uyarınca yolcu taşımaya ruhsatlı olmayan araçlarda yolcu taşınması maddesi uyarınca rücu imkanı bulunduğunu, davacı tarafından dava dışı sürücü hesabına ödenen bedellerin rücuen tazmini istemiyle davalı aleyhinde icra takibi başlatıldığını, davalının itirazı üzerine takibin durduğunu belirterek, Ankara 5.Genel İcra Müdürlüğü'nün 2023/22144 sayılı takip dosyasına yapılan itirazın iptali ile takibin devamına, alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; davanın reddine, %20’den aşağı olmamak üzere tazminata karar verilmesini talep etmiştir.
@@ -41,6 +43,8 @@ zeyilnamede kullanım şeklinin taksi olarak belirtildiği ve yolcu taşıma kul
 Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2026/24 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194774400)
 
 Davacı vekili dava dilekçesinde özetle; gerçekleşen trafik kazası nedeniyle,%75 kusur oranında 73.875 TL hasar tazminatının olduğunu, ödeme nedeniyle bakiye 44.460 TL hasar tazminatının icra dosyasında talep edildiğini, kaza sonucu aracın çekim, otopark, garaj işletme bedellerinin %75 kusur oranından icra takibine konu kısmının 873 TL olduğunu belirterek itirazın iptalini talep etmiştir.
 
@@ -83,6 +87,8 @@ Epikriz Raporu, Genel adli muayene raporu, Tüm tetkik ve tedavilere ilişkin ra
 
 ## İstanbul BAM 9. HD 2025/2345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187385600)
+
 Davalı vekili cevap dilekçesinde özetle; Davaya konu... plakalı araç kaza tarihini kapsar şekilde kiralanmış olup müvekkil şirket araç işleteni olmadığını, davanın müvekkil şirket yönünden pasif husumet yokluğu nedeniyle reddine karar verilmesi gerektiğini belirterek davanın usulden ve reddi ile davacı aleyhine alacağın %20'sinden az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 Mahkemece yapılan yargılama sonucunda, "Davacının davasının husumet yokluğu nedeniyle reddine" karar verilmiştir.
@@ -101,6 +107,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numa
 
 ## İzmir BAM 11. HD 2025/1949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190012200)
+
 GEREKÇE : Dava, 31/07/2021 tarihinde davacı yana ZMMS .... plaka sayılı araç ile .... plaka sayılı araçlar arasında meydana gelen maddi hasarlı trafik kazasından kaynaklı davacı tarafça karşı araç malikine doğrudan ve tahkim komisyonu kararı neticesi olmak üzere yapılan ödemelerin olay yeri terk sebebine dayalı davalıdan tahsiline yönelik Aliağa İcra Müdürlüğünün 2022/6415 E sayılı dosyası üzerinden başlatılan takibe yapılan itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -109,6 +117,8 @@ Karşıyaka Asliye Ticaret Mahkemesince verilen 16.03.2023 gün ve 2022/770 E. 2
 
 ## Adana BAM 4. HD 2025/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185331600)
+
 …
 
 .... Asliye Ticaret Mahkemesi; "Somut olayda 18/02/2019 tarihinde ... sevk ve idaresindeki ... plakalı araç ile ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiği, ... plakalı aracın davacı şirkete .../0/310 poliçe numarası ve 18/08/2018-2019 tarihleri arasında ZMMS ile sigortalı olduğu, kazanın oluşumunda davalı ...'a ait aracın sürücüsünün alkollü olması nedeniyle Trafik Sigortası Poliçesi ve Genel Şartları gereğince rücu şartlarının oluştuğundan bahisle ödemenin rücuen tazmini için icra takibi başlatıldığı, alacaklının ...
@@ -116,6 +126,8 @@ Sigorta A.Ş, Borçluların ... ve ..., asıl alacak miktarının 19.500,00 TL, 
 2023/465 E. ve 2024/1050 K sayılı ilam.) taraflar arasındaki sigorta sözleşmesinin davacının tacir olmasından ve ticari işletmesinden kaynaklanmadığı, bu itibarla uyuşmazlığın 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 2.maddesi kapsamında tüketici işlemi niteliğinde olduğu, dolayısıyla aynı kanunun 73.maddesine göre uyuşmazlığın çözüm yeri tüketici mahkemesi olduğu" gerekçesi ile karşı görevsizlik kararı vererek dosyayı merci tayin talebi ile Dairemize göndermiştir.
 
 ## Ankara BAM 21. HD 2025/1895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193489000)
 
 Davalı cevap dilekçesinde özetle; Karayolları Genel Müdürlüğü ile imzalanan uygulama sözleşmesi ve eklerine uygun olarak 2918 sayılı K.T.K.ile sair mevzuat tahtında eksiksiz bir şekilde yerine getirdiğini, uygulama sözleşmesine uygun olarak her 4 (dört) saatte bir otoyolda devriye faaliyeti yürüttüğünü, devriye ekiplerinin, devriye turları sırasında tespit ettikleri ya da otoyol çağrı merkezine bildirilen kazalara ve sair olaylara müdahale ederek olay yerinin güvenliğini sağlayıp yol yüzeyinin temizliğini gerçekleştirdiğini, kazanın meydana geldiği bölgede 14/06/2021 tarih ve öncesinde şirket tarafından görevlendirilen rutin bakım personelleri tarafından otoyolda temizlik faaliyetlerinin gerçekleştiğini savunarak davanın reddi ile alacağın %20'sinden az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -134,6 +146,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## Ankara BAM 21. HD 2025/1876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195786100)
+
 Davalı ... Sigorta A.Ş. cevap dilekçesinde özetle: taleplerin zamanaşımına uğradığını, davacının sigorta örtüsü altına aldığı ...
 
 …
@@ -147,6 +161,8 @@ Dava konusu trafik kazası 06/01/2022 tarihinde meydana gelmiş, işbu dava ise 
 
 ## Ankara BAM 21. HD 2025/1854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193993100)
+
 Mahkemece; bilirkişi raporu kapsamına göre kazanın oluşumunda davalı kurumun tamamen kusurlu olduğu, davacıya sigortalı aracın onarımı için gerekli tutarın 102.257,42-TL olarak hesaplandığı, davacının talebinin 74.382,87-TL olması nedeniyle istemin yerinde olduğu, istenebilecek işlemiş faiz tutarının ise 1.906,69-TL olarak hesaplandığı, bilirkişi raporunun dosya kapsamına uygun bulunanak hüküm kurmaya ve denetime elverişli kabul edildiği, toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; davalının sorumlu olduğu kapağın yerinden oynaması sonucu davacıya sigortalı aracın hasar gördüğü, davacının yaptığı ödeme ile sigortalısının haklarına halef olduğu, kazanın oluş şekli itibariyle dava dışı sürücünün kusurunun bulunmadığı gerekçesiyle;
 " davanın kısmen kabulü ile davalının Ankara 24.İcra Dairesinin 2023/2907 Esas sayılı dosyasına yapmış olduğu itirazın 74.382,87-TL asıl alacak, 1.906,69-TL işlemiş faiz olmak üzere toplam 76.289,56-TL üzerinden iptali ile takibin anılan tutarlar üzerinden devamına ve asıl alacağa icra takibinde gösterildiği şekilde yıllık 10,75 oranını aşmamak üzere takip tarihinden itibaren avans faizi uygulanmasına, fazlaya ilişkin istemin reddine, uyuşmazlık haksız eylemden kaynaklandığından şartları oluşmayan icra inkar tazminatı isteminin reddine" ilişkin karar verildiği, karara karşı davalı tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
 
@@ -159,6 +175,8 @@ Maddi Hasarlı Trafik Kazası Tespit Tutanağı'nda özetle; kazanın 30/10/2022
 Davalı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194295600)
 
 Davalı vekili cevap dilekçesinde özetle; davanın süresinde açılmadığını, davacıların iddialarının yerinde olmadığını savunarak davanın usul ve esastan reddini istemiştir.
 
@@ -177,6 +195,8 @@ Davalı şirketler pay defteri tutarak pay defterinde isim geçen tüm şirket o
 
 ## Erzurum BAM 3. HD 2025/1766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195575600)
+
 Davalı...Sigorta Anonim Şirket vekili cevap dilekçesinde özetle; davanın zamanaşımı nedeniyle reddini, dava şartı eksikliği nedeniyle reddini, davacının haksız ve hukuki dayanaktan yoksun itirazın iptalini, haksız takip ve dava nedeniyle %20'den az olmamak üzere davacı aleyhine kötüniyet tazminatına hükmedilmesini, icra inkar tazminatı talebinin reddine karar …
 
 …
@@ -190,6 +210,8 @@ Davacı vekili ve davalı vekilinin istinaf kanun yolu başvurusunun KISMEN KABU
 …
 
 ## İstanbul BAM 3. HD 2025/1652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152107500)
 
 Emsal Yargıtay kararları kapsamında (Yargıtay 4.HD 2018/1089 E.2018/5527 K.sayılı vs kararlarda haksız fiil sebebiyle dışarıdan işçi tutulup zararın giderildiği kanıtlanmadığı taktirde maddi hasar montaj bedeli,araç eleman bedeli,etüt koordinasyon bedeline dair bu giderlerin istenemeyeceği,dağıtılamayan enerji ve eşik kesinti süresine ilişkin ise Yargıtay 4 HD 2015/10383 E.2015/12692 K. Kararlarında dağıtılamayan enerji bedelinin istenemeyeceğinin belirtildiği,eşik kesinti bedeli yönünden ise arızanın ilgili yönetmelik kapsamında hangi sürede tamamlandığı ve bu belirlenen saatte giderilmesi nedeniyle eşik süresinin aşılıp aşılmadığının belirlenmesi gerektiği belirtilmiştir.
 Mahkeme istinaf sonrası yargılamada davanın açılma tarihini hatalı tespit ederek istinaf kaldırma kararı sonrası tarihi dava tarihi olaak dikkate alıp karar verdiğini gerekçeli kararda belirtere,k arabuluculuk başvurusu suretiyle alacaklının takipten haberdar olduğu ve itirazın iptali davasının süresinde açılmadığını belirterek süre nedeni ile davanın reddine karar vermiş isede,dosyanın incelenmesinde takip tarihinin 21/11/2019 ,dava tarihinin ise 08/05/2020 tarihi olduğu,borçlunun itirazının alacaklıya tebliğ edilmediği,davacının zorunlu arabuluculuğa başvurması sonrası son anlaşamama tutanağının ise 12/02/2020 olduğu gözetildiğinde dahi itirazın iptali davasının itirazın tebliği olmadan da yasal sürede açıldığı açıklığa kavuşmuştur. Mahkeme zuhulen BAM iade kararı sonrasını dava tarihi aldığını gerekli kararında belirtmiştir. Bunun yanısıra emsal Yargıtay kararlarında zorunlu arabuluculuğa başvurunun itirazın tebliğ edilmese de itirazdan haberdar olunduğu anlamında kabul edilemeyeceği yönünden olduğundan, mahkemenin esasa girerek esas hakkında karar vermesi gerekirken ,davanın hak düşürücü süre nedeniyle reddine karar verilmesi usul ve hukuka uygun bulunmamıştır.

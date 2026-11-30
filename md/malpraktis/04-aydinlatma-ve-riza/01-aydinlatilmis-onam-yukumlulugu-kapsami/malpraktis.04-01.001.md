@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920335800)
+
 4\.
 
 …
@@ -42,6 +44,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858588800)
+
 4\.
 
 …
@@ -57,6 +61,8 @@ Diğer taraftan yüklenicinin borçlarının düzenlendiği mülga BK’nın 356
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
 
 4\.
 
@@ -78,6 +84,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay HGK 2021/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724731300)
+
 Davacı vekili; müvekkilinin makatta ağrı ve kanama şikayeti ile geldiği davalı hastanede, 14.10.2009 tarihinde ameliyat edildiğini, ertesi gün hemşire tarafından ağrı kesici iğne yapılarak taburcu edildiğini, taburcu olmasından sonra bacağında ağrı, hareketsizlik, güçsüzlük ve uyuşma başladığını, bunun üzerine gittiği görüntüleme merkezinde 30.10.2009 tarihli rapor ile siyatik sinir lezyonu teşhis edildiğini, adam çalıştıran sıfatıyla sorumlu olan davalı hastanenin kusuru nedeniyle sakat kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -92,6 +100,8 @@ Avrupa Biyotıp Sözleşmesinin 5. maddesinde “Rıza” konusu düzenlenmiş v
 
 ## Yargıtay HGK 2020/509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615849000)
+
 Davacı vekili 26.03.2012 tarihli dava dilekçesinde; müvekkilinin davalı işyerinde 01.10.2004-17.10.2011 tarihleri arasında nöroloji uzmanı olarak çalıştığını, aylık 5.000,00TL ücretle işe başladığını, son ücretinin ise 13.500,00TL olduğunu, haftanın altı günü ulusal bayram ve genel tatil günleri dâhil olmak üzere 08.30-19.00 saatleri arasında çalıştığını, baktığı hastaların durumunun acil olması nedeniyle günlük mesaisi bittikten sonra da hemen hemen her gün hastaneye geldiğini ve bu şekilde fazla çalışma yaptığını, müvekkilinin günlük en az 3 saat fazla çalışmasının bulunduğunu, ödenmeyen ücret alacağının olması nedeniyle iş sözleşmesini haklı nedenle feshettiğini ileri sürerek kıdem tazminatı, yıllık izin, ücret, asgari geçim indirimi, fazla çalışma ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsilini talep etmiştir.
 
 …
@@ -100,6 +110,8 @@ Somut olayda davacı fazla mesai, ulusal bayram ve genel tatillerde çalışma i
 haklı olup olmadığı kıdem tazminatına hak kazanıp kazanmadığı da tartışılarak sonuca varılması gerekirken eksik inceleme ile yazılı şekilde karar verilmiş olması hatalı olup bozma nedenidir.
 
 ## Yargıtay 11. HD 2026/4869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1235775800)
 
 Davacılar vekili dava dilekçesinde; müvekkili ...'nın diğer müvekkilleri ... ve ...'nın müşterek çocuğu olduğunu, davalı ...
 
@@ -117,6 +129,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı .... vekilinin temyiz itira
 
 ## Yargıtay 3. HD 2026/4419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227833800)
+
 Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle davacının yanlış böbreğinin ameliyat edilmesi nedeniyle kusurun bulunduğu sabit ise de, davacının doğru taraftaki böbreğe ilişkin olarak yapılan ikinci ameliyattan sonra meydana gelen ve komplikasyon olduğu belirlenen inmenin davalının yanlış böbreğe yönelik tıbbi girişimle illiyetinin olmadığının bilirkişi raporuyla belirlenmiş olmasına, davacının sağ böbrekteki taşın alınması amacıyla yapılacak ameliyata ilişkin olarak aydınlatılmış onamının alınmış olmasına, Adli Tıp Kurumunun kusura ilişkin olarak verdiği rapora davacı tarafça itiraz edilmemiş olmasına, davacının yanlış yapılan tıbbi girişim nedeniyle daimi iş göremezliğinin olmadığının tespit edilmiş olması nedeniyle iyileşme süresi için geçici iş göremezlik tazminatına hükmedilmiş olmasının yerinde bulunmasına, olay tarihi ve ameliyatın kapalı yapılması dikkate alındığında hükmedilen manevi tazminat tutarının uygun olduğunun anlaşılmasına göre davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 …
@@ -124,6 +138,8 @@ Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle davac�
 Davacı vekilinin temyiz itirazlarının reddiyle temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/4415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227825200)
 
 Davacılar vekili; davacılar ... ve ...'un kızı, diğer davacıların kardeşi olan ...'un ayrı yumurta ikizi olan kardeşine göre gelişme geriliği ve kafasında şekil bozukluğu oluşması nedeniyle davalı doktor ... tarafından muayene edilerek ameliyat edilmesine karar verildiğini, ameliyatın basit bir operasyon olduğunun belirtildiğini, ancak ameliyatın yaklaşık 15 saat sürerek ...'ın 40 gün yoğun bakımda kaldığını, bu sürede hastane yetkililere tarafından hiçbir bilgi verilmediğini, 10.04.2008 tarihinde taburcu edildiğini, müvekkillerinin, çocukta göz takibinin olmadığını ve duymadığını anladıklarını, bunun üzerine çocuğu tekrar doktora götürdüklerini, doktorun “bu konuda bilgimiz vardı ancak düzelme ümidiyle size bilgi vermedik” şeklinde müvekkillerine söylediğini, doktorun müvekkillerine bilgi vermemesi ve aydınlatma yükümlülüğünü yerine getirmemesi nedeniyle kusurlu olduğunu, davalıların özen yükümlülüğüne aykırı davrandığını ileri sürerek; davacı ... için fazlaya ilişkin hakları saklı kalmak şartıyla günde üç bakıcı olmak üzere 300.000,00 TL bakıcı masrafı, 200.000,00 TL manevi tazminat; baba ... için 150.000,00 TL, anne ... için 150.000,00 TL, diğer davacı kardeşler için ayrı ayrı
 5.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL manevi tazminat, %100 iş gücünü kaybeden ... için 150.000,00 TL maddi tazminatın olay tarihi olan 10/04/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; davacılar vekili 26.06.2013 tarihli dilekçesiyle, davacı ... için %100 iş gücü kaybına ilişkin 150.000,00 TL'lik maddi tazminatı 250.000,00 TL'ye; 300.000,00 TL'lik bakıcı masrafını 1.200.000,00 TL'ye; manevi tazminat talebini 200.000,00 TL'den 220.000,00 TL'ye; manevi tazminatı baba ... için 150.000,00 TL'den 170.000,00 TL'ye, anne ... için 150.000,00 TL'den 170.000,00 TL'ye, diğer davacı kardeşler için ayrı ayrı 5.000,00'er TL'den ayrı ayrı 20.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL'den 680.000,00 TL olarak ıslah etmiştir.
@@ -141,6 +157,8 @@ Somut uyuşmazlıkta; dosya kapsamında yer alan onam formunun yeterli olmadığ
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -161,6 +179,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/4076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231803800)
+
 Davacı vekili; müvekkilinin 31.03.20davalı doktor... arasında yapılan mail yazışmalarında ameliyat esnasında müvekkilinin toplardamarının yanlışlıkla kesildiğinin belirtildiğini, müvekkilinin davalı doktorun yanlış müdahalesi sonucu böbrek fonksiyonlarını ciddi oranda yitirdiğini, haftanın 3 günü diyalize girmek zorunda kaldığını, tansiyon hastalığının ortaya çıktığını ileri sürerek, fazlaya dair hakları sakla kalmak kaydıyla, şimdilik 10.000,00 TL maddi ve 100.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -176,6 +196,8 @@ Bölge Adliye Mahkemesinin 10.10.2024 tarihli kararıyla; hükme esas alınan bi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231585600)
 
 Davacılar vekili; müvekkillerinin bebeği ....'in 08.09.2015 tarihinde dava dışı devlet hastanesinde dünyaya geldiğini, 17.09.2015 tarihinde bir kısım şikayetlerle aynı hastaneye başvurmaları üzerine davalı şirket hastanesinin yeni doğan çocuk yoğun bakım bölümüne sevk edildiğini, 18.09.2015 tarihinde aort damarlarında darlık olduğu belirtilerek, davalı ... tarafından ameliyat edildiğini, ardından yoğun bakım sorumlusu diğer davalı ... gözetiminde yoğun bakıma alındığını, ameliyatı yapan davalı ...'in ameliyatın sonuçları hakkında müvekkillerine herhangi bir açıklama yapmadığını, ameliyatın ertesi günü böbreklere kan gitmediği belirtilerek, diyalize takıldığı ve damarlar için ikinci kez ameliyat yapıldığını, 19.10.2015 tarihinde davalı hastaneden hava ambulansı ile...
 
@@ -194,6 +216,8 @@ Davacılar vekili tarafından temyiz olunan Bölge Adliye Mahkemesi kararının 
 
 ## Yargıtay 3. HD 2026/3601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230535600)
+
 Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere ve özellikle lomber disk henrisi teşhisiyle yapılan operasyonda diskektomi sırasında bistüri ucunun kırılarak disk içinde kalmasının söz konusu tıbbi işlemin komplikasyonlarından biri olduğunun alınan tüm bilirkişi raporlarında bildirilmiş olmasına, ameliyat öncesinde alınmış aydınlatılmış hasta onam formunun bulunmasına, formda ameliyatın başarısız olabileceği, omurilik yaralanması felç gibi risklerin bulunduğunun bildirilmiş olmasına, yine birbirini teyit eden bilirkişi raporlarında kırılan parçanın alınmaya çalışılması halinde meydana gelebilecek olumsuz durumlara işaret edilerek bulunduğu yere sabitlenmiş olmasının tıbben yerinde bir komplikasyon yönetimi olduğunun belirlenmiş olmasına göre, davacı tarafın temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 …
@@ -201,6 +225,8 @@ Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere ve özellikle lomb
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219364900)
 
 Davacı vekili; müvekkilinin boynundaki fıtık nedeniyle davalı doktor tarafından ameliyat edildiğini, ameliyattan sonra şiddetli ağrısı olması nedeniyle ikinci kez ameliyata alındığını, ikinci ameliyat sonrası ağrılarının geçtiğini ancak sinirlerinin zedelendiğini, vücudunun sağ tarafında uyuşukluk oluştuğunu ileri sürerek; fazlaya dair hakları saklı kalmak üzere, 80.000,00 TL maddi ve 60.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -218,6 +244,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219075200)
+
 Davalılar vekilleri; yapılan tedavi ve uygulamaların doğru olduğunu, müvekkillerine atfedilecek bir kusur bulunmadığını savunarak davanın reddini istemişlerdir.
 
 …
@@ -234,6 +262,8 @@ Karar düzeltme yoluyla incelenen karar, tarafların karşılıklı iddia ve sav
 
 ## Yargıtay 3. HD 2026/3293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218625400)
+
 Davacı vekili; müvekkilinin burnundan nefes almada zorluk yaşadığı için davalı doktora Aralık 2022 tarihinde muayene olduğunu, davalı doktorun "burun kemiğinde eğrilik olduğu için nefes alamadığını ve ameliyat olması gerektiğini" söylemesi üzerine müvekkilinin ameliyat olduğunu, ancak ameliyattan sonra müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, bunun üzerine 13.08.2023 tarihinde ikinci ameliyatı olduğunu, bu ameliyattan sonra da müvekkilinin nefes almakta zorluk yaşamaya devam ettiğini, nefes alamadığı gibi bu defa kulağından alınan kıkırdak dokunun burnunda bir çıkıntı oluşturarak kalın bir iz bıraktığını, müvekkilinin genel görünümünün bozulduğunu ileri sürerek; belirsiz alacak olarak, maluliyet için 100,00 TL, geçici iş göremezliği için 100,00 TL, 16.000,00 TL tedavi ücreti, 2.000,00 TL yol gideri ve 500.000,00 TL manevi tazminatın Aralık 2022 tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -249,6 +279,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; al
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218569400)
 
 Davacı vekili; müvekkiline, davalı şirket nezdindeki ortopedi polikliniğinde diğer davalı hekim tarafından sol el orta parmakta "tetik parmak" teşhisi konduğu, ufak ve risksiz cerrahi müdahale ile sağlığına kavuşacağının söylendiği, gerekli tetkikler yapılmadan, MR çekilmeden 04.05.20 13... .05.2013 tarihlerinde gerçekleşen ameliyatların ardından davacının ağrılarının arttığını ve sol kolunu kullanamaz hale geldiğini, 16.12.2013 tarihinde ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009547200)
+
 Davacı vekili; müvekkili şirketin ilgisi ve alakasının olmadığı 17.10.2019 tarihli 3 üncü haciz ihbarnamesinin 21.10.2019 tarihinde tebliğ edildiğini, müvekkilinin davalı ve dava dışı borçlular ile arasında hiçbir bir hukuki ilişki bulunmadığını, dava dışı borçlu şirketin müvekkil şirketten hiçbir alacağının bulunmadığını, bu hususun delil listesinde dayanılan ve mahkemece istenecek tüm geçmiş dönemlere dair ilgili defterlerin ibraz edilerek ve dava dışı borçlu şirket ile varsa dava dışı borçlu şahsın ve davalının da ilgili tüm ticari defterlerinin sunulması sonucu yapılacak bilirkişi incelenmesinde ortaya çıkacağını belirterek haklı davalarının kabulü ile müvekkiline gönderilen 17.10.2019 tarihli 3 üncü haciz ihbarnamesinde soyut ve mesnetsiz bir şekilde ferileri dahil talep edilen 415.851,64 TL'den davalıya borçlu olmadığının tespitine, kötü niyetli davalının %20'den aşağı olmamak üzere kötü niyet tazminata mahkum edilmesine dair karar verilmesini ve davanın HMK'nın 61 ve devamı maddeleri uyarınca dosya borçluları ...
 
 …
@@ -33,6 +35,8 @@ Dava konusu uyuşmazlık İİK'nın 89/3 üncü maddesinden kaynaklı menfi tesp
 Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005882200)
 
 Davacı vekili; davacı aleyhine ... 13. İcra Müdürlüğü 2018/10897 E. sayılı dosyasına istinaden 06.05.2019 tarihinde 3. haciz ihbarnamesi gönderildiğini, borçlu ... ...
 
@@ -50,6 +54,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005881100)
+
 Davacı vekili; müvekkili ile dava dışı ... arasında 21.03.2007 tarihli adi ortaklık kurulduğunu, dava dışı ...'un adi ortaklık sözleşmesi gereğince üzerine düşen yükümlülükleri ve sorumlulukları yerine getirmemesi nedeniyle müvekkilinin adi ortaklığın tasfiyesi için dava açtığını, ... 3.
 
 …
@@ -66,6 +72,8 @@ Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 11. HD 2023/3249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933179700)
+
 Davacı vekili dava dilekçesinde; dava dışı ... tarafından Şişli 1.
 
 …
@@ -81,6 +89,8 @@ Bölge Adliye Mahkemesinin 13.07.2018 tarihli ve 2017/925 E. ve 2018/757 K. say�
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 7. HD 2023/1569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910028800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -102,6 +112,8 @@ Temyiz olunan mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/10082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825746400)
+
 Davacı vekili; davalı takip alacaklısının dava dışı takip borçlusu ...’tan olan 100.779,99 TL alacağı için İİK'nin 89/1'inci maddesi uyarınca davacıya haciz ihbarnamesi gönderdiğini, süresinde itiraz edilmemesi üzerine 2'nci haciz ihbarnamesi gönderildiğini, bu ihbarnameye de itiraz edilmediğinden 3'üncü haciz ihbarnamesi gönderildiğini ancak müvekkili davacının takip borçlusuna herhangi bir borcu bulunmadığını ileri sürerek müvekkilinin dava dışı takip borçlusu ...’a borcu olmadığının tespit edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -115,6 +127,8 @@ Bölge Adliye Mahkemesince, ispat yükünün olumsuzu kanıtlama olanağı bulun
 Dosyadaki yazılara, kanuna uygun gerektirici nedenlere göre davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan kararın HMK 370/1. maddesi gereğince ONANMASINA …
 
 ## Yargıtay 11. HD 2022/7634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848392300)
 
 Davacı vekili, Bafra İcra Müdürlüğü’nün 2010/5415 esas sayılı dosyasında davalılardan ...’ın dosya borçlusu, davalı ...’ın ise alacaklı sıfatına sahip olduğunu, bu icra dosyasından davacıya İİK’nın 89. maddesi kapsamında haciz ihbarnameleri gönderildiğini, ilgili tebligatlara davacı tarafından itirazlarda bulunulduğunu, bu nedenle Bafra İcra Hukuk Mahkemesi’nin 2013/60-144 sayılı dosyasından ve Bafra 2.
 
@@ -136,6 +150,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 4. HD 2021/3006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684470100)
+
 Davacı vekili, müvekkili ile davalılardan ...’ın yetkilisi olduğu şirket arasında kat karşılığı inşaat sözleşmesi yapıldığını, davalılardan ...’nun ise kat karşılığı inşaat sözleşmesi gereğince yükleniciye isabet edecek bağımsız bölümlerden birini satın aldığını, davalılardan ...’nun tapuyu almadan önce satış bedeline mahsuben ödediği bedele karşılık şirket temsilcisi ...’tan teminat senedi aldığını, daha sonra davalılardan ...’nun bağımsız bölümün tapusunu almasına rağmen teminat senedini icraya koyduğunu ve müvekkiline de İİK’nın 89. maddesi kapsamında haciz ihbarnameleri gönderdiğini, postada yaşanan gecikme nedeniyle süresinde itiraz edemediğinden müvekkilinin banka hesaplarına haciz konulduğunu, icra baskısı altında dosya borcunu ödemek zorunda kaldığını, müvekkilinin davalılardan ...’a herhangi bir borcu olmadığını, davalılardan ...’nun ise teminat senedi olduğunu bildiği senedi bilerek icraya koyması nedeniyle kötüniyetli olduğunu belirterek İİK’nın 89/5. maddesi gereğince 80.157,28 TL’nin icra dosyasına ödendiği tarihten itibaren işleyecek yasal faizi ile birlikte davalılardan istirdaden tahsilini, alacağın %20’sinden aşağı olmamak üzere tazminata hükmedilmesini talep
 etmiştir.
 
@@ -150,6 +166,8 @@ Bölge adliye mahkemesince, davalılardan ...’nun istinaf başvurusu yönünde
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA …
 
 ## Yargıtay 11. HD 2021/1697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657197700)
 
 Davacı vekili, davalının dava dışı borçlu Sun Otomotiv Ltd. Şti. hakkında başlattığı takipte davacıya 1.,2. ve 3. haciz ihbarnamelerini gönderdiğini, davacının süresi içinde haciz ihbarnamelerine itiraz edemediğini, bu sebeple eldeki menfi tespit davasının açıldığını, davacı ile takip borçlusu arasında herhangi bir ticari ilişki bulunmadığını iddia ederek davacının Alanya 1. İcra Müdürlüğü’nün 2015/8462 esas sayılı takip dosyasından borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -166,6 +184,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 …
 
 ## Yargıtay 4. HD 2020/4399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652770600)
 
 Dava, İİK'nun 89/3 maddesi uyarınca menfi tespit istemine ilişkindir.
 
@@ -185,6 +205,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve p
 
 ## Yargıtay 4. HD 2020/2984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606751300)
+
 Davalı vekili; davanın İcra İflas Kanunu’nun 89/3. maddesindeki 15 günlük yasal süre içerisinde açılmadığını, esasa girmeden öncelikle hak düşürücü süre yönünden aksi durumda da esastan davanın reddi gerektiğini savunmuştur.
 
 Mahkemece; davacının haciz ihbarnamelerine süresi içerisinde itiraz etmediği, icra dosyasına ödeme yapmadığı, ancak menfi tespit davasının Borçlar Kanununun genel hükümleri çerçevesinde açılmış olduğu gerekçesiyle uyuşmazlığın esası incelenerek, davanın kabulü ile davacının ... 4.
@@ -199,6 +221,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; temyiz edilen Bölge Adliye Mahkemesi 
 
 ## Yargıtay 4. HD 2019/2670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509238900)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece, 23/10/2010 tarihli ilk kararında, davanın, hak düşürücü sürede açılmamış olması sebebiyle reddine karar verilmiş, anılan karara karşı davacının vaki temyizi üzerine Dairemizin 24/03/2011 tarihli ve 2011/2073 esas ve 2011/3143 karar sayılı ilamı ile, davacının talebinin İİK 89/5 kapsamında olması sebebiyle ödeme tarihi dikkate alındığında davanın süresinde açılmış olduğundan esasına girilmek suretiyle inceleme yapılması gerekçesiyle bozulmasına karar verilmiştir. Mahkemece, bozma ilamına uyulmuş, alınan bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
@@ -211,6 +235,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan sebeplerle BOZULMASINA ve p
 
 ## Yargıtay 12. HD 2018/3709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419607500)
+
 İİK'nun 89. maddesi uyarınca gönderilen haciz ihbarnamesine karşı üçüncü kişi bankanın, borçluya ait mevduat hesabı üzerinde rehin hakkının olduğunu ileri sürmesi, itiraz niteliğinde olup, alacaklı İİK'nun 89/4. maddesi uyarınca üçüncü kişinin cevabının aksini icra mahkemesinde ispat ederek üçüncü kişinin İİK'nun 338/1. maddesi hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir (HGK'nun 28.3.2012 tarih ve 2011/12-849-242 sayılı kararı).
 
 …
@@ -218,6 +244,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan sebeplerle BOZULMASINA ve p
 SONUÇ : Davalı 3. kişi ... Bankası A.Ş’nin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2018/3686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421948400)
 
 Mahkemece, iddia, savunma, toplanan delillere göre; davanın kısmen kabulü ile davacı tarafın 30.11.2011 tarihi itibari ile davalı ...'a 78.603,50-TL borçlu olmadığının tespitine, karar verilmiş; hüküm, davalı idare vekili tarafından temyiz edilmiştir.
 
@@ -228,6 +256,8 @@ ihbarnamesine 7 günlük yasal sürede cevap verilmemiş olması nedeniyle 6183 
 SONUÇ:Yukarıda açıklanan nedenlerle davalı idare vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 02/04/2018 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2018/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448029400)
 
 Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davacının davasının kabulü ile davacının ödenen bedelden borçlu olmadığının tespiti ile davacı tarafça ödenen 3.kişinin borcu olan 29.465,00 TL'nin 09/12/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan tahsili ile davacı tarafa verilmesine karar verilmiş; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
 
@@ -241,6 +271,8 @@ Buna göre mahkemece yapılması gereken iş;öncelikle tebligatın yapıldığ�
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; (2) nolu bentte açıklanan nedenlerle …
 
 ## Yargıtay 19. HD 2017/7710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391207300)
 
 Davacı kendisine İİK'nun 89. maddesi gereğince gönderilen 3. haciz ihbarnamesinden dolayı borçlu olmadığının tespitini istemiştir.
 
@@ -259,6 +291,8 @@ SONUÇ: Yerel mahkeme kararının gerekçesi düzeltilerek ve hüküm fıkrasın
 
 ## Yargıtay 10. HD 2016/8807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333879600)
+
 Davacı, ödeme emrinin iptali ile borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -272,6 +306,8 @@ Ancak, kendisine haciz ihbarnamesi tebliğ edilen dava dışı şirket adına d�
 Kurumun süresi içinde ödenmeyen prim ve diğer alacaklarının tahsilinde 6183 sayılı yasanın 51, 102, 106. maddeleri hariç diğer maddelerinin uygulanacağının, 19. fıkrada ise Kurumun prim ve diğer alacaklarının tahsilinde 6183 sayılı yasanın uygulanmasından doğacak uyuşmazlıkların çözümlenmesinde Kurumun alacaklı biriminin bulunduğu yer iş mahkemesinin yetkili olduğunun öngörülmesi karşısında, davanın iş mahkemesinde görülmesi ve sorumluluğun da 6183 sayılı yasanın 35. maddesi kapsamında irdelenmesi gerektiği kanaatinde olduğumdan aksi yöndeki çoğunluk görüşüne katılamıyorum.
 
 ## Yargıtay 4. HD 2016/2330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208776600)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -290,6 +326,8 @@ Davaya konu olayda; İcra Müdürlüğünün 2008/5180 esas sayılı icra takip 
 SONUÇ: Yukarıda gösterilen nedenlerle HUMK’un 440-442 maddeleri gereğince karar düzeltme isteminin kabulüne, Dairemizin 25/12/2014 gün, 2014/3113 esas ve 2014/17864 karar sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 4. HD 2015/15216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398918900)
 
 Davacılar tarafından, dava dışı borçlunun birinci derecede yakını oldukları ve borçluya herhangi bir borçları bulunmadığı iddia edilerek eldeki dava açılmış, davalı alacaklı tarafından ise; davacılar ile dava dışı borçlunun..... ve .... Şti.'nin ortak ve yöneticileri oldukları, bu şirketlerden dolayı davacıların icra dosyası borçlusuna borçlu bulundukları savunulmuştur.
 

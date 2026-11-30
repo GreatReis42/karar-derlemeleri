@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2019/3164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506642600)
+
 Davacı vekili, asıl ve birleşen davalarda müvekkilinin davalı ...'dan muhtelif çekler sebebiyle alacaklı olduğunu, çeklerin icra takiplerine konu edildiği halde icra mahkemelerinin verdiği hatalı ve hukuka aykırı kararlar nedeniyle takiplerin iptal edildiğini ileri sürerek, çek bedellerinin davalıdan tahsilini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ olduğu, keza davaya konu çeklerle ilgili icra takip talebinde bulunulduğu en 
 Şu halde, temyiz incelemesi sırasında, HMK'nın 371/1-ç maddesi uyarınca, bizatihi Bölge Adliye Mahkemesince yapılan inceleme sırasında ortaya çıkan bu eksiklik yahut hatanın temyiz konusu karara etkisinin incelenmesine geçilmelidir. Bölge Adliye Mahkemesince, sonuç itibariyle, kanunda öngörüldüğü üzere yeniden esas hakkında hüküm kurulması yerine istinaf başvurusunun esastan reddine karar verilmiştir. Yargılama hatası …
 
 ## Yargıtay 21. HD 2019/35 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477362100)
 
 Davacı vekili; 09/08/2000-03/04/2007 tarihleri arasında ... Madencilik İnş. Taah.
 
@@ -59,6 +63,8 @@ G)Sonuç :Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı 
 
 ## Yargıtay 10. HD 2018/10823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471162900)
+
 Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
 
 …
@@ -70,6 +76,8 @@ Dosya kapsamı incelendiğinde, dava dışı limited şirketin 2008/4-2011/6 dö
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/5991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377949100)
 
 Davacı vekili, davalı tarafın müvekkili aleyhine takip başlattığını, müvekkilinden haksız olarak dosya borcununu tahsil edildiğini, takibe konu senetteki keşideci imzasının müvekkiline ait olmadığını ileri sürerek, müvekkilinin davalıya borçlu olmadığının tespitine davalıya ödemiş olduğu 12.300 TL’nin istirdadına karar verilmesini talep ve dava etmiştir.
 
@@ -85,6 +93,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/13424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278943700)
+
 Davacı vekili, müvekkiline tebliğ edilen 1. ve 2. haciz ihbarnamelerinin usulsüz olmaları nedeniyle bu tebligatlara karşı süresinde ve usulüne uygun itiraz edilemediğini, müvekkilinin takip dosyasında borçlulara borçlu olmadığını ileri sürerek İİK'nın 89. maddesi uyarınca müvekkilinin takip borçlularına borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -98,6 +108,8 @@ Dava, İİK'nın 89/3 maddesi uyarınca menfi tespit istemine ilişkindir. 11/05
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/17131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193592200)
 
 Davalı ... Hizmetleri A.Ş. vekili davanın reddini istemiştir.
 
@@ -115,6 +127,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı ... Fakt.
 
 ## Yargıtay 19. HD 2015/14542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192384500)
+
 Hükmüne uyulan Dairemiz Bozma ilamında; davalılar vekilinin diğer temyiz itirazlarının reddine, taraflar arasında vade farkı uygulanmasına ilişkin teamül bulunup bulunmadığının saptanması amacıyla tarafların ticari defterlerinin konusunda uzman bilirkişi aracılığıyla araştırılıp, tüm deliller birlikte değerlendirilerek varılacak uygun sonuç çerçevesinde belirlenmesi gerektiği, ayrıca, menfi tespit davası sırasında borcun ödenmesi nedeniyle istirdat davasına dönüşen alacak için karar kesinleşmeden ihtiyati haciz talep edilemeyeceği belirtilmiştir.
 
 …
@@ -123,16 +137,20 @@ SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenlerle davalılar vekilinin 
 
 ## Yargıtay 11. HD 2015/9707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130957900)
+
 Mahkemece iddia ve dosya üzerinden yapılan inceleme neticesinde borçlu H.İ. A.'ın Kale Asliye Hukuk Mahkemesi'nin 2014/122.
 
 …
 
 Talep, genel kredi sözleşmesine dayalı ihtiyati haciz istemine ilişkin olup, mahkemece yukarıda özetlenen gerekçe ile talebin reddine karar verilmiştir. Ancak, İİK'nın 257/1. madde ve fıkrasında “Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.” Aynı Yasa'nın 257/2. madde ve fıkrasında ise, “Vadesi gelmemiş borçtan dolayı yalnız, borçlunun muayyen yerleşim yeri yoksa, borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa ihtiyati haciz istenebilir.” hükmü düzenlenmiştir.
-Bu itibarla, anılan yasal düzenleme karşısında menfi tespit davası açılması İİK'nın 257/1. maddesi uyarınca ihtiyati haciz kararı verilmesine engel olmadığı gibi, 257/2. maddeki koşulların muaccel değil, müeccel alacaklar için aranması gerektiği, karşı taraf borçluların talep dışı Halil İbrahim Ak'ın alacaklı Banka'dan çekmiş olduğu kredinin müşterek borçlu ve müteselsil kefili oldukları göz önünde bulundurularak talep hakkında 6098 sayılı TBK'nın 586. madde koşullarının oluşup oluşmadığı değerlendirilmek suretiyle bir karar vermek gerekirken yazılı şekilde hüküm tesisi doğru olmamış, bozmayı gerektirmiştir.
+Bu itibarla, anılan yasal düzenleme karşısında menfi tespit davası açılması İİK'nın 257/1. maddesi uyarınca ihtiyati haciz kararı verilmesine engel olmadığı gibi, 257/2. maddeki koşulların muaccel değil, müeccel alacaklar için aranması gerektiği, karşı taraf borçluların talep dışı ...'ın alacaklı Banka'dan çekmiş olduğu kredinin müşterek borçlu ve müteselsil kefili oldukları göz önünde bulundurularak talep hakkında 6098 sayılı TBK'nın 586. madde koşullarının oluşup oluşmadığı değerlendirilmek suretiyle bir karar vermek gerekirken yazılı şekilde hüküm tesisi doğru olmamış, bozmayı gerektirmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz talep eden (alacaklı) vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati haciz talep eden yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/4050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197739500)
 
 İhtiyati haciz kararı veren İstanbul 4. Asliye Ticaret Mahkemesi'nce somut olay bakımından menfi tespit davası açıldığından mahkemenin görevli olmadığı gerekçesiyle menfi tespit davası açılan mahkemeye gönderme kararı verilmiş, menfi tespit davası açılan mahkemece, iddia ve savunmaların esastan yargılamayı gerektirdiğinden bahisle, ihtiyati hacze itirazın kabulü ile kaldırılmasına karar verilmiş, karar ihtiyati haciz isteyen vekili tarafından temyiz edilmiştir.
 
@@ -141,6 +159,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz talep eden (alacaklı) 
 SONUÇ: Yukarıda açıklanan nedenle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/4008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171596300)
 
 Mahkemece, tüm dosya kapsamına göre, ihtiyati haciz talebine konu çekle ilgili İstanbul Anadolu 2. Asliye Ticaret Mahkemesince çekin keşidecisi ...
 
@@ -152,6 +172,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyatiz haciz talep eden vekilinin te
 
 ## Yargıtay 19. HD 2015/1075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191508200)
+
 Mahkemece, dava konusu 305.711 TL'nin davacı tarafından ihtirazı kayıtlı olarak 21.06.2013 tarihinde ödendiği gerekçesiyle % 15 teminat karşılığında, alacak ve eklentilerini karşılayacak miktarda tedbir niteliğinde yakalama ve cebri satış yetkisi olmaksızın kayden ihtiyati haciz konulmasına karar verilmiştir.
 
 …
@@ -161,6 +183,8 @@ Menfi tespit davası sırasında borcun ödenmesi nedeniyle istirdat davasına d
 SONUÇ : Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/15425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107274700)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; davacının davalıya borçlu olmadığının tespitine, yargılama sırasında takip borcu davalıya ödenmiş olduğundan yapılan ödemenin istirdatına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
@@ -174,6 +198,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2014/11701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107395500)
+
 Davalılar vekili, davacının ödemeleri gecikmeli yaptığını, faturaların altında %12 vade farkı uygulanacağının yazılı olduğunu, vade farkı uygulandığında ödenmeyen 126.704 TL bakiye ile birlikte müvekkilinin 959.031 TL alacağı bulunduğunu belirterek davanın reddini savunmuştur.
 
 Mahkemece, Dairemizin bozma ilamına uyulmasına karar verilerek yapılan yargılama sonucunda taraflar arasında vade farkı uygulanacağına dair teamül veya sözleşme bulunmadığı, dolayısıyla faturalarda yazılı olan %12 vade farkı uygulanacağına dair ibareye göre vade farkı talep edilemeyeceği, davacının icra takip dosyasından dolayı borçlu olmamasına rağmen icra tehdidi altında kalarak takip konusu parayı ödemesi nedeniyle davanın kanundan dolayı istirdat davasına dönüştüğü, davalının kötüniyetli takip yapması nedeniyle %40 oranında tazminatın davalıdan tahsili gerektiği gerekçeleriyle davanın kabulüne, 973.084 TL alacak miktarı için Edirne 1.
@@ -186,6 +212,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalılar vekilinin 
 
 ## Yargıtay 19. HD 2014/11364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107308300)
+
 Mahkemece, ihtiyati haciz konusu bonodan dolayı Kayseri 1. Asliye Ticaret Mahkemesinin 2014/15 E. sayılı dosyasında menfi tespit davası açılmış olduğundan, ihtiyati hacze itirazın işin esasını inceleyen mahkeme tarafından karara bağlanmasının gerektiği belirtilerek mahkemenin görevsizliğine, dosyanın Kayseri 1.
 
 …
@@ -196,6 +224,8 @@ SONUÇ : Yukarıda açıklanan nedenle ihtiyati hacze itiraz eden vekilinin temy
 
 ## Yargıtay 19. HD 2014/1593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107115200)
+
 Mahkemece, toplanan delillere göre, davacının sözleşmedeki imzayı inkar etmesi nedeniyle davalıya verilen kesin süre içinde sözleşme aslının ibraz edilmediği, fotokopi üzerinde imza incelemesi yapılamayacağı, davalının imzanın davacıya ait olduğunu ispat edemediği, haciz baskısı altında verilen davacı beyanının borcun ikrarı olarak kabul edilemeyeceği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Dava, genel nakdi ve gayri nakdi kredi sözleşmesi nedeniyle kefil olan davacının borçlu bulunmadığının tespiti istemine ilişkindir. Davacı hakkındaki haczin ihtiyati haciz olmaması, kesin haciz olması ve davacının da haciz tutanağında " Borca bir diyeceğim yok, ancak şimdilik bir ödeme yapmam imkansız, maaşımdan her ay 300 TL kesilmesine muvafakat ederim" şeklindeki açık borcu kabul beyanı gözönüne alınmaksızın, kesin haciz sırasında verilen beyanın borcun ikrarı olarak kabul edilemeyeceği şeklindeki yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bozulması gerekmiştir.
@@ -203,6 +233,8 @@ Dava, genel nakdi ve gayri nakdi kredi sözleşmesi nedeniyle kefil olan davacı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/1336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102022000)
 
 Mahkemece, dosya kapsamına göre; ihtiyati haciz kararına itirazının kabulüne, çekle ilgili verilen 19/06/2013 tarihli ihtiyati tedbirin K. K.
 
@@ -214,6 +246,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentte açıklanan nedenlerle, ihtiyati h
 
 ## Yargıtay 19. HD 2013/17795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484282200)
+
 Mahkemece ... 3.
 
 …
@@ -223,6 +257,8 @@ Mahkemece ... 3.
 SONUÇ: Yukarıda açıklanan nedenle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/13227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042292700)
 
 Mahkemece, yapılan incelemede, ihtiyati hacze konu çek nedeniyle menfi tespit davasının açıldığı, menfi tespit davasında mahkemece çekin alacaklıya ödenmesinin tedbiren durdurulduğu gerekçesiyle itirazın kabulüne, ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
@@ -234,6 +270,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen alacaklı vekilin
 
 ## Yargıtay 19. HD 2013/3585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806426400)
+
 Mahkemece, hakkında ihtiyati haciz talep edilen ... Faktoring şirketine yönelik davanın reddine karar verildiği, bu kararın henüz kesinleşmediği, menfi tespite ilişkin ilamların yerine getirilmesi için kesinleşmesi gerektiği gibi aleyhine ihtiyati haciz istenen hakkında ihtiyati haciz talebine konu olabilecek bir hüküm kurulmadığı gerekçesiyle ihtiyati haciz isteminin reddine karar verilmiş, kararı ihtiyati haciz isteyen vekili temyiz etmiştir.
 
 İhtiyati haciz isteyenin talebine dayanak yaptığı ilam, Antalya 6. Asliye Ticaret Mahkemesinin 5.10.2012 tarih, 2012/195 E, 2012/37 K sayılı kararıdır. Bu kararda; cebri icra tehdidi altında 12.1.2009 tarihinde ödenen paranın 13.1.2009 tarihinde açılan istirdat davası ile talep edildiği, kararın 2’nci bendinde davalı ...Ş.’nin 12.1.2009 tarihinde cebri icra yoluyla tahsil ettiği 41.990 TL’nin avans faizi ile davacıya (ihtiyati haciz isteyene) ödemesine ilişkin hüküm verildiği yazılıdır. Ayrıca bu bentte takip konusu çeklerden dolayı borçlu olunmadığına yönelik bir tespite de yer verilmişse de her eda hükmünün zorunlu olarak bir tespit hükmü içerdiği, istirdata karar verilebilmesi için de mahkemenin öncelikle davacının borçlu olmadığını tespit etmesinin zorunlu olduğu açıktır.
@@ -243,6 +281,8 @@ Mahkemece, hakkında ihtiyati haciz talep edilen ... Faktoring şirketine yönel
 Sonuç: Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/1676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810080700)
 
 Davalı ... Ltd.
 
@@ -260,6 +300,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davacı vekili ile da
 
 ## Yargıtay 19. HD 2011/8731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810320300)
+
 Mahkemece, Ankara 3. Asliye Ticaret Mahkemesinin 2008/444 E, 2010/656 K.
 
 …
@@ -272,6 +314,8 @@ Sonuç: Yukarıda açıklanan nedenle hükmün BOZULMASINA peşin harcın istek 
 
 ## Yargıtay 11. HD 2011/3818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018956400)
+
 Mahkemece, Dairemizce verilen bozma ilamına uyularak, aleyhine ihtiyati haciz istenen şirketin ihtiyati hacze konu senette imzasının bulunmadığı ve ihtiyati haciz isteyen ...'ın ihtiyati haciz istemini dayandırdığı mahkeme kararında ...'a açılan menfi tespit davasının tarafı olmadığı, ihtiyati hacze dayanak teşkil eden menfi tespit davasında verilen verilen red kararının bozularak ortadan kalktığı gerekçesiyle ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
 …
@@ -281,6 +325,8 @@ Dava, ihtiyati haciz kararına itiraz ile kararın kaldırılması istemine ili�
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ihtiyati haciz talep eden vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle ihtiyati haciz talep eden vekilinin temyiz itirazlarının kabulü ile hükmün ihtiyati haciz talep eden yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/11166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813364100)
 
 Davacı vekili müvekkilinin 8 adet çekini boş olarak kaybettiğini, bu çeklerden 1139953 nolu çekin boş bölümleri doldurularak ibraz edildiğini ileri sürerek bu çekten dolayı borçlu olmadığının tespitine ve davalıların %40 tazminata mahkum edilmelerine karar verilmesini talep ve dava etmiştir.
 
@@ -298,11 +344,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyize eden davacı yararına
 
 ## Yargıtay 19. HD 2010/10913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17164900)
+
 Menfi tespit davası sırasında borcun ödenmesi nedeniyle istirdat davasına dönüşen alacak kalemleri için karar kesinleşmeden ihtiyati haciz talep edilemez. Somut olayda ise yargılama sırasında istirdada dönüşüp dönüşmediği şeklinde bir ayrım yapılmaksızın ilamın istirdada ilişkin bölümünün tamamı açısından ihtiyati hacze yapılan itiraz reddedilmiştir. Bu nedenle mahkemece, yargılama sırasında istirdada dönüşen alacak bölümleri de araştırılıp, tespit edilmek suretiyle varılacak uygun sonuç çerçevesinde bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
 S o n u ç: Yukarıda (1) numaralı bentte açıklanan nedenle ihtiyati hacze itiraz eden vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte gösterilen sebeple temyiz itirazlarının kabulü ile kararın (BOZULMASINA)
 
 ## Yargıtay 11. HD 2010/2778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013731900)
 
 Mahkemece, duruşmalı inceleme neticesinde itirazın kabulüne,ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
@@ -315,6 +365,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz kararı alan a
 …
 
 ## Yargıtay 19. HD 2008/3788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887320600)
 
 Borçlunun ihtiyati hacze konu bono için açmış olduğu menfi tespit davasının reddine dair verilen karar nedeniyle mahkemece alacağın ilama dayalı olduğunun kabul edildiği anlaşılmaktadır. Ancak menfi tespit davasının reddine ilişkin karar bir eda hükmü olmayıp, tespit hükmüdür. Bu nedenle alacağın dayanağı bono olup, bedelsizlik iddiası ile açılan menfi tespit davasının reddine ilişkin mahkeme kararı değildir. Alacaklı da ihtiyati haciz istemini menfi tespit davası sonucunda verilen ilama değil, bonoya dayandırmıştır. Bu nedenle teminatsız ihtiyati haciz kararı verilmesine imkân veren İcra ve İflâs Kanunu'nun 259,II hükmünün somut olayda uygulanma olanağı bulunmadığı gözetilmeden, teminatsız ihtiyati haciz kararı verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 

@@ -20,9 +20,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/4087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163783600)
+
 Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içinde davalı vekilince itiraz edilmesi üzerine; İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; davacının ihtiyari arabuluculuk sürecinde aldığı maluliyet raporunun düzenlendiği dönemde psikiyatr tedavisi gördüğü ancak raporda bu durumla ilgili herhangi bir maluliyet tespiti olmadığı gibi davacının da rapora itirazı olmadığı, eldeki başvuru sırasında sunulan raporda eski tedavilerin değerlendirildiği, artan maluliyet tespiti yapılmadığı gerekçesiyle itirazın kabulü ile davanın usulden reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/7656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111523200)
 
 Somut olayda; kazanın 04.05.2012 tarihinde meydana geldiği, dava tarihinin 22.02.2021 olduğu, davadan önce davacılardan ... tarafından 16.10.2020 tarihinde arabuluculuğa başvurularak davalı ... şirketine arabuluculuğa davet mektubu gönderildiği, davalı ... şirketi ile davacı ... arasında 02.12.2020 tarihinde arabuluculuk nihai anlaşmama belgesi düzenlendiği, bununla birlikte İlk Derece Mahkemesince, davacı ... tarafından dava tarihinden önce davalı ... kuruluşuna usule uygun şekilde bir başvurunun yapılmadığı gerekçesiyle davanın, dava şartı eksikliği nedeniyle usulden reddine karar verildiği, davacı ...'ın istinaf isteminin ise Bölge Adliye Mahkemesince reddedildiği anlaşılmaktadır.
 
@@ -30,9 +34,13 @@ Bu durumda Bölge Adliye Mahkemesince; davacı ... tarafından dava öncesi dava
 
 ## Yargıtay 4. HD 2023/8708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015649700)
+
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; taraflar arasında ihtiyari arabuluculuk görüşmelerinin anlaşma ile sonuçlanması, ihtiyari arabuluculuk faaliyeti sonunda anlaşılan konularda dava açılamayacağından dava şartı yokluğundan davanın usulden reddine gerektiği gerekçesi ile davalı vekilinin itirazlarının kabulüne, kararın kaldırılmasına, talebin usulden reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2022/13790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974466600)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin birinci fıkrasında; "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine ilişkin aşağıdaki hükümler uygulanır." hükmü yer almaktadır. Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 18. fıkrasında ise özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hâllerde, dava şartı olarak arabuluculuğa ilişkin hükümlerin uygulanmayacağı düzenlemesi yer almaktadır. Kanunun bu özel düzenlemesi karşısında dava şartı olarak zorunlu arabuluculuğa ilişkin hükümler uygulanma yeri bulamaz.
 
@@ -40,9 +48,13 @@ Bu durumda Bölge Adliye Mahkemesince; davacı ... tarafından dava öncesi dava
 
 ## Yargıtay 4. HD 2022/13269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920479800)
+
 Açıklanan nedenle, davanın hukuksal dayanağının haksız fiil olup uyuşmazlığın çözümünde 6098 sayılı TBK'nın 49. Madde hükümlerinin göz önünde bulundurulması gerekirken, Bölge Adliye Mahkemesince dava tarihi itibariyle arabulucuya başvuru dava şartına tabi olduğu, davacının ise dava açmadan evvel arabulucuya başvurmadığı gerekçesiyle davanın dava şartı yokluğu nedeni ile usulden reddine karar verilmesi doğru görülmemiş ve bozmayı gerektirmiştir.
 
 ## Yargıtay 4. HD 2022/1358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744667300)
 
 İtiraz Hakem Heyeti tarafından; dava şartı olarak zorunlu arabuluculuk başvurusu yapılmamış olduğundan bu eksikliğin tahkim yargılamasının sınırlı süresi içinde yerine getirilmesinin mümkün olmaması nedeniyle itiraz eden davalı sigorta vekilinin itirazının kabulüne,tahkime başvurulmadan önce usulüne uygun yapılmış başvuru bulunmasının dava şartı olduğu gerekçesiyle, davanın dava şartı yokluğundan reddine karar verilmiştir.
 
@@ -52,11 +64,15 @@ Açıklanan nedenle, davanın hukuksal dayanağının haksız fiil olup uyuşmaz
 
 ## Yargıtay 4. HD 2022/901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794795400)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin birinci fıkrasında; "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine ilişkin aşağıdaki hükümler uygulanır." hükmü yer almaktadır. Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 18. fıkrasında ise özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hâllerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmayacağı düzenlemesi yer almaktadır. Kanunun bu özel düzenlemesi karşısında dava şartı olarak zorunlu arabuluculuğa ilişkin hükümler uygulanma yeri bulamaz.
 
 Somut olayda, davacı vekilinin 04/08/2020 tarihli dilekçesi ile davalı ... şirketine araç hasarı ve değer kaybına ilişkin tazminat talebi için başvuruda bulunduğu, ancak davalının ödeme talebine cevap vermediği anlaşılmaktadır. Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvuru bulunduğu hallerde dava şartı olarak arabuluculuğa başvurulamayacağının düzenlemesine göre davacı vekilinin özel dava şartı olarak düzenlenen Karayolları Trafik Kanunu'nun 97. maddesi kapsamında zorunlu başvuru şartını yerine getirdiği gözetilerek işin esasına girilerek karar verilmesi gerekirken davanın usulden reddine karar verilmesi doğru olmamış, hükmün bozulmasına karar vermek gerekmiştir.
 
 ## Yargıtay 4. HD 2021/5729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740766100)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin birinci fıkrasında; "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine ilişkin aşağıdaki hükümler uygulanır." hükmü yer almaktadır. Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 18. Fıkrasında ise, özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hâllerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmayacağı düzenlemesi yer almaktadır. Kanunun bu özel düzenlemesi karşısında dava şartı olarak zorunlu arabuluculuğa ilişkin hükümler uygulanma yeri bulamaz.
 

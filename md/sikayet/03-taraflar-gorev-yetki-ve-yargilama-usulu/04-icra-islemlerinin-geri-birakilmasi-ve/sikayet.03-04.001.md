@@ -54,6 +54,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2026/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033600)
+
 Alacaklı tarafından borçlu aleyhine dekonta dayalı olarak genel haciz yoluyla ilamsız takip başlatıldığı, örnek 7 ödeme emrinin tebliği üzerine, borçlunun itirazı sonucu takibin durdurulduğu, alacaklının itirazın kaldırılması istemiyle icra mahkemesine başvurduğu ve mahkemece, itirazın kaldırılmasına karar verildiği, kararın borçlu tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği, karara karşı borçlu tarafından temyiz yoluna başvurulduğu anlaşılmaktadır.
 
 …
@@ -62,6 +64,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2026/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033000)
+
 Borçlunun icra mahkemesine başvurusu İİK’nın 170/b maddesinin göndermesiyle uygulanması gereken aynı Kanun’un 71/2 ve 33/a maddelerine dayalı olarak takibin kesinleşmesinden sonraki dönemde zamanaşımının gerçekleşmesi nedeniyle icranın geri bırakılması talebine ilişkin olduğundan ilgili yasal düzenlemelerin irdelenmesi gerekmektedir.
 
 …
@@ -69,6 +73,8 @@ Borçlunun icra mahkemesine başvurusu İİK’nın 170/b maddesinin göndermesi
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174679400)
 
 Bölge Adliye Mahkemesinin 29.03.2023 tarihli ve 2022/658 Esas, 2023/1286 Karar sayılı kararı ile; bonoda tanzim edenin imzasının bulunması zorunlu unsur olup bu imzanın senedin neresine atılacağı konusunda TTK’da açık bir düzenleme bulunmadığı, imzanın senedin altına ve senet metnini kapsar şekilde atılmasının zorunlu ve yeterli olduğu, takibe konu senette ... Plastik Kimya Tarım San. ve Tic. Ltd. Şti’nin kaşesi üzerinde yer alan imzanın alt kısımdaki üçte birlik kısmının hemen altında yer alan ... Kimya Sanayi ve İnş. Tic. Ltd.
 Şti’nin kaşesi üzerine taştığı, kaşenin dışında tamamen diğer kaşenin üzerine veya açığa atılmış bir imza bulunmadığı için bu imzanın keşideci dava dışı şirkete ait olduğu, takip dayanağı bonoda düzenleme tarihi ve yerinin yazıldığı bölümün alt kısmında bir adet dava dışı şirket kaşesinin üstüne atılan imzanın bono metnini kapsadığı, itiraz eden şirketin avalist sıfatıyla da sorumluluğunun bulunmadığı, borçlunun bu senetten dolayı alacaklıya borçlu olmadığı gerekçesiyle İlk Derece Mahkemesi kararının kaldırılarak yeniden hüküm kurulmak suretiyle şikâyetin kabulüne ve ödeme emri tebliğ tarihinin öğrenme tarihi olan 05.05.2021 olarak düzeltilmesine, borca itirazının kabulüne, İİK'nın 169/a-5. maddesi gereğince borçlu aleyhine başlatılan takibin durdurulmasına, yasal şartları oluşmadığından tazminat isteminin reddine gerekçe yönünden oy çokluğuyla karar verilmiştir.
@@ -79,6 +85,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2025/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157255300)
+
 "... Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde şikayetçi borçlunun icra mahkemesine başvurusunda imzaya ve borca itirazlarını ileri sürerek takibin durdurulmasını talep ettiği, İlk Derece Mahkemesince davanın reddine ve borçlu aleyhine tazminata karar verildiği, borçlu tarafından karara karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince; borçlunun istinaf nedenleri yerinde görülmemekle birlikte, icra inkâr tazminatının, asıl alacağın icra takip tarihindeki TL karşılığı üzerinden hükmedilmesi gerektiğinden bahisle İlk Derece Mahkemesinin kararının kaldırılmasına, davanın reddine, alacağın takip tarihindeki kur üzerinde hesaplanan TL karşılığının yüzde yirmisi oranında tazminatın davacı borçludan alınarak davalı alacaklıya verilmesine karar verildiği anlaşılmıştır …
 
 …
@@ -86,6 +94,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı İİK'nın 5311 sayılı Kanun ile değişik 364/2. maddesinin göndermesiyle uygulanması gereken HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103910100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Hatay ili, Kırıkhan ilçesi, Halepli-Bayraktar-Zafer Toka Hudut Hattına acil fiziki güvenlik sistemi yapım inşaatı işi için davalı ile 05.10.2016 tarihli sözleşme imzaladığını, müvekkilinin yaptığı işler için düzenlediği faturalara karşılık davalıdan bir kısım ödemeler aldığını, ancak davalının faturalardan kaynaklanan bakiye tutarı ödemediğini, bunun üzerine davalı aleyhine Ankara 28. İcra Müdürlüğünün 2017/17632 Esas sayılı dosyasında 600.000,00 TL tutarındaki alacağın tahsili için icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -104,21 +114,29 @@ Asliye Ticaret Mahkemesince; itirazın iptal davasının ön koşulunun usulüne
 
 ## Yargıtay HGK 2024/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044915500)
+
 Bölge Adliye Mahkemesinin 12.12.2022 tarihli ve 2022/2705 Esas, 2022/3072 Karar sayılı kararı ile; şikâyet tarihi itibariyle yürürlükte bulunan 2004 sayılı Kanun’un 134 üncü maddesinin ikinci fıkrasına göre ihalenin feshini yalnız satış isteyen alacaklı, borçlu, mahcuzun resmî sicilinde kayıtlı ilgililer ve sınırlı ayni hak sahipleri ile pey sürmek suretiyle ihaleye iştirak edenlerin isteyebileceği, somut olayda şikâyetçinin satış isteyen alacaklı, borçlu ve pey sürmek suretiyle ihaleye iştirak eden sıfatlarının bulunmadığı, şikâyetçi sınırlı ayni hak sahibi olduğunu iddia etmiş ise de ihale tarihi itibariyle tapu kaydında şikâyetçi lehine tescil edilmiş bir sınırlı ayni hak bulunmadığı gibi şikâyet dilekçesinde bahsi geçen tapu iptali ve tescil dava dosyalarının incelenmesinde de davanın harici satış sözleşmesine dayalı tapu iptali ve tescil davası olduğu, şikâyetçinin davaya dayanak yaptığı hakkın sınırlı ayni hak niteliğinde olmadığı, bu hâliyle şikâyetçinin sınırlı ayni hak sahibi sıfatının bulunmadığı, şikâyetçi tarafından taşınmaz üzerine ihtiyati tedbir konulduğu ileri sürülmüş ise de UYAP sistemi üzerinden taşınmazın eski ve yeni tüm takyidatların incelenmesinde şikâyetçi
 lehine ihale tarihinden sonra ihtiyati tedbirin 06.05.2022 tarihinde şerh edildiği, ihale tarihi itibariyle şikâyetçi lehine tescil edilmiş bir ihtiyati tedbirin bulunmadığı, şikâyetçinin tapu sicilindeki ilgili sıfatının da olmadığı, İlk Derece Mahkemesince şikâyetin aktif husumet yokluğu nedeniyle reddine ve şikâyet tarihi itibariyle yürürlükte bulunan 2004 sayılı Kanun’un 134 üncü maddesi uyarınca şikâyetçi aleyhine para cezasına hükmedilmesi isabetli olduğundan istinaf başvurusunun yerinde olmadığı, ancak para cezasının oranının istinaf aşamasında resen değerlendirilebileceği, fesih gerekçeleri ve fesih isteyenin sıfatı göz önünde bulundurulduğunda şikâyetin ihale sürecini uzatmaya matuf olmadığı, ihale bedelinin %10'u olarak belirlenen para cezasının %5 oranında belirlenmesinin hak, nesafet ve ölçülülük ilkelerine uygun olacağı gerekçesiyle İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle şikâyetin reddine ve feshi istenilen ihale bedelinin% 5'i oranında para cezasının şikâyetçiden tahsili ile hazineye irat kaydına karar verilmiştir.
 
 ## Yargıtay HGK 2024/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991913600)
 
 Bölge Adliye Mahkemesinin 29.12.2021 tarihli ve 2021/1470 Esas, 2021/2775 Karar sayılı kararı ile; ödeme emrinin tebliği üzerine borçlu tarafından borca itiraz ederek takibin durdurulduğu, takibin durdurulduğu aşamada hiçbir takip işlemi yapılmadığı gibi ödenen ve haczedilen menkul ve gayrimenkulün bulunmadığı, alacaklı tarafından açılan itirazın iptali davası safahatında ihtiyati haciz kararına istinaden borçlu tarafından ihtiyati haczin tatbiki sırasında ihtirazi kayıtla dosya borcunun tamamına ilişkin haciz yapılmasını önlemek amacıyla icra dosyasına dava konusu bedelin yatırıldığı ve haciz işlemleri yapılmadığı gibi ihtiyati haciz ile başlatılan sair takip işlemlerinin de fekkine ve yapılmamasına karar verildiği, dosyaya ödenen ihtiyati haciz bedelinin dayanağı ihtiyati haciz kararının 24.11.2020 tarihinde kaldırıldığı, icra takibinin kesinleşmediği gibi ihtiyati hacizlerin de kesin hacze dönüşmediği nazara alındığında borçlu tarafından ihtiyati hacizlerin önlenmesi amacıyla yatırılan paranın da icra takip dosyasında tutulmasını gerektiren hukuki sebebin kalmadığı, kaldı ki 2004 sayılı Kanun’un 12 nci maddesinin mülga olduğu, 2004 sayılı Kanun’un 266 ncı maddesinin ise icra
 takip dosyasının safahatı gereği tatbikinin hukuken mümkün olmadığı, bu durumda icra müdürlüğünce ihtiyati haciz kararında paranın iadesine yönelik hüküm bulunmadığı gerekçesiyle paranın iadesi talebinin reddi kararı ve İlk Derece Mahkemesinin şikâyetin reddi kararının hukuka uygun olmadığı gerekçesiyle istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden hüküm kurulmak suretiyle şikâyetin kabulüyle icra müdürlüğünün 26.11.2020 tarihli işleminin iptaline ve talep gereği işlem yapılmasına karar verilmiştir.
 
 ## Yargıtay HGK 2023/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003377600)
+
 İcra mahkemesinin alacaklı vekilinin yüzüne karşı verilen 13.01.2021 tarihli kısa kararında şikâyetin kabulü ile ödeme emrinin tebliğ tarihinin 08.10.2020 öğrenme tarihi olarak düzeltilmesine, borçlunun takip dosyasında 14.10.2020 tarihinde borca itiraz etmiş olduğu dikkate alınarak takibin durdurulmasına karar verilerek, kanun yolu "Dair, taraf vekillerinin yüzlerine karşı, gerekçeli kararın tebliğinden itibaren 10 gün içerisinde..." şeklinde gösterilmiştir.
 
 ## Yargıtay HGK 2022/384 K.
 
-Tüm bu açıklamalar ışığında somut olaya gelince; alacaklı tarafından borçlular Pinetta Turizm Tic. Ltd. Şti., Milenyum 2000 Turizm İnş. San. ve Dış Tic. A.Ş., ... ve İbrahim Durmaz aleyhine (iki adet) çeke dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı, ödeme emrinin borçlu Milenyum 2000 Turizm İnş. San. ve Dış Tic. A.Ş.’ye 06.11.2007 tarihinde, borçlu Pinetta Turizm Tic. Ltd. Şti.’ne 06.11.2007 tarihinde, borçlu ...’a 06.11.2007 tarihinde tebliğ edildiği ve borçluların 02.09.2013 tarihinde icra mahkemesine başvurarak İİK’nın 33/a ve 71. maddelerine göre icranın geri bırakılmasına karar verilmesini talep ettikleri, mahkemece şikâyetin reddine karar verildiği, borçlular vekilinin temyizi üzerine Özel Dairenin 13.01.2015 tarihli bozma kararı ile, borçlu Milenyum 2000 Turizm İnş. San. ve Dış Tic.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791395100)
+
+Tüm bu açıklamalar ışığında somut olaya gelince; alacaklı tarafından borçlular Pinetta Turizm Tic. Ltd. Şti., Milenyum 2000 Turizm İnş. San. ve Dış Tic. A.Ş., ... ve ... aleyhine (iki adet) çeke dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı, ödeme emrinin borçlu Milenyum 2000 Turizm İnş. San. ve Dış Tic. A.Ş.’ye 06.11.2007 tarihinde, borçlu Pinetta Turizm Tic. Ltd. Şti.’ne 06.11.2007 tarihinde, borçlu ...’a 06.11.2007 tarihinde tebliğ edildiği ve borçluların 02.09.2013 tarihinde icra mahkemesine başvurarak İİK’nın 33/a ve 71. maddelerine göre icranın geri bırakılmasına karar verilmesini talep ettikleri, mahkemece şikâyetin reddine karar verildiği, borçlular vekilinin temyizi üzerine Özel Dairenin 13.01.2015 tarihli bozma kararı ile, borçlu Milenyum 2000 Turizm İnş. San. ve Dış Tic.
 A.Ş. yönünden, alacaklı vekilinin 04.03.2011 tarihinde borçlu şirket adına kayıtlı 3835 parsel sayılı taşınmaza haciz konulması için tapu sicil müdürlüğüne müzekkere yazılmasını talep ettiği, 11.11.2011 tarihinde de muhabere yoluyla borçlu şirketin araçlarına haciz konulması talebinde bulunduğu, anılan tarihler arasında zamanaşımını kesen başka bir takip işlemi bulunmadığından takip dayanağı çeklere ilişkin 6 aylık zamanaşımı süresi dolduğundan icranın geri bırakılmasına karar verilmesi gerektiği gerekçesi ile kararın bozulduğu anlaşılmaktadır.
 
 …
@@ -126,6 +144,8 @@ A.Ş. yönünden, alacaklı vekilinin 04.03.2011 tarihinde borçlu şirket adın
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685832500)
 
 Bu açıklamalar ışığında somut olay incelendiğinde; alacaklı tarafından borçlular aleyhine 08.04.2014 tarihinde bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı, şikâyetçi borçlu şirkete ödeme emrinin 10.04.2014 tarihinde tebliğ edildiği, borçlu şirketin takibe itiraz etmediği ve takibin kesinleştiği, borçlu şirket vekilinin 16.04.2014 tarihinde icra dairesine başvurarak takibe dayanak bononun sahte olarak düzenlendiğini ve sahteciliğe ilişkin Manavgat Cumhuriyet Başsavcılığının 2014/3594 Haz. sayılı dosyası ile soruşturma başlatıldığını ileri sürerek HMK’nın 209. maddesi gereğince icra dosyasının durdurulmasına karar verilmesini talep ettiği, icra dairesince 18.04.2014 tarihinde Manavgat Cumhuriyet Başsavcılığına sahtelik hakkında bilgi sorulması için müzekkere yazılmasına, gelen cevaba göre sair hususların değerlendirilmesine karar verildiği, alacaklı vekilinin 06.05.2014 tarihinde icra dairesine başvurarak borçlu şirket hakkında haciz talep ettiği, icra dairesince 08.05.2014 tarihli işlemle borçlu şirket hakkında haciz uygulanmasına karar verildiği, icra dosyasında Manavgat Cumhuriyet Başsavcılığının 2014/3594 soruşturma sayılı dosyası ile menfi
 tespit davasına ilişkin Manavgat 1. Asliye Hukuk Mahkemesinin 2014/162 E. sayılı dosyasından verilmiş takibin durdurulmasına ilişkin bir tedbir kararı bulunmadığı görülmektedir.
@@ -135,6 +155,8 @@ tespit davasına ilişkin Manavgat 1. Asliye Hukuk Mahkemesinin 2014/162 E. say�
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685744300)
 
 Bu açıklamalar ışığında somut olay incelendiğinde; şikâyetçi borçlu şirket tarafından İstanbul Anadolu 20. Asliye Ticaret Mahkemesinin 2014/249 E. sayılı dosyasında açılan iflasın ertelenmesi davasında mahkemece 02.07.2014 tarihli ihtiyatî tedbir kararı ile “1- İhtiyati tedbir ve kayyum atanması talebinin İİK 179/a maddesi uyarınca kabulü ile İİK. 179/b maddesindeki sınırlamalar dikkate alınmak suretiyle, davacı şirket aleyhindeki 6183 sayılı Kanuna göre yapılan takipler de dahil olmak üzere, açılmış ve açılacak tüm icra takiplerinin ihtiyati tedbir yoluyla durdurulmasına; İİK 206. maddesine göre 1. sırada yer alan alacaklar için ihtiyati tedbirin uygulanmamasına; taşınır-taşınmaz veya ticari işletme rehni ile temin edilmiş alacaklılar tarafından açılan icra takipleri yönünden ise sadece muhafaza tedbirlerinin uygulanmasının ve rehinli malların satışının ihtiyati tedbir yoluyla durdurulmasına …
 
@@ -162,6 +184,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660687100)
+
 Somut olayda İstanbul 4.
 Asliye Ticaret Mahkemesinin 2012/3 E. sayılı iflasın ertelenmesi davasında 16.01.2012 tarihinde verilen tedbir kararında Servus Bilgisayar A.Ş. ve bir kısım şirketler yönünden “…tedbir talebinin kabulü ile İİK’nın 206. maddesinin 1. sırasında yazılı alacaklara ilişkin olanları hariç olmak üzere 6183 sayılı yasa ile ilişkin ve hangi sebebe dayanırsa dayansın davacı şirket hakkında yapılan icra takipleri ile şirketin menkul ve gayrimenkul malları ile bankalardaki hesapları ve paraları üzerinde 3. kişilerce yapılacak icra takipleri, ihtiyati haciz ve tedbir uygulamalarının ve temlik uygulamalarının durdurulmasına…” karar verildiği, lehine tedbir kararı verilen borçlu şirket hakkında belirtilen tedbir kararından sonra kira bedelinin ödenmemesi nedeniyle ilamsız tahliye takibi yapıldığı, borçlunun talebi üzerine icra dairesince 16.07.2012 tarihinde ihtiyati tedbir kararı gereğince icra takibinin durdurulmasına karar verildiği, alacaklılar vekilinin icra dairesine başvurarak takibin devamını talep etmeleri üzerine icra dairesince 29.08.2012 tarihinde alacaklılar vekilinin talebinin reddine karar verildiği, alacaklılar vekilinin memurluk işlemlerinin iptali ile takibin devamına karar
 verilmesi talebiyle icra mahkemesine şikâyet yolu ile başvurduğu görülmektedir.
@@ -173,6 +197,8 @@ verilmesi talebiyle icra mahkemesine şikâyet yolu ile başvurduğu görülmekt
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2017/1705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386619400)
 
 İİK.’nun 71. maddesine göre süresiz olarak ileri sürülebilecek olan zamanaşımı şikayeti, takibin kesinleşmesinden sonraki dönemde zamanaşımının gerçekleşmesi hali içindir.
 

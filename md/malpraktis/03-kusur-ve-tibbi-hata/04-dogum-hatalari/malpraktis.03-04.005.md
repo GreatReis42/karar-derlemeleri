@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/6289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220116800)
+
 Davacılar vekili, müvekkillerinden ...’ün 14.01.2013 tarihinde, davalı kadın doğum uzmanı ...’ın müdahalesiyle, davalı ...’nde sezaryenle doğum yaptığını, davalı doktorun doğumun çok iyi geçtiğini belirtmesine rağmen doğumdan hemen sonra, bebeğin aşırı derecede inlemeye başladığını, bu durumun yedi saat boyunca devam ettiğini, bebeğin yeni dünyaya gelmesi nedeniyle durumun normal olduğunun söylendiğini, hiçbir doktorun ilgilenmediğini, sadece ebe hemşirenin geldiğini, onun da ne yapacağını bilemediğini, akabinde bebeğin hızlı ve inlemeli solunum teşhisiyle ...’ne sevk edildiğini, yapılan kontroller sonucunda bebeğin sağ ayağında kemik kırığı meydana geldiğinin tespit edildiğini, bebeğin 9 gün boyunca yenidoğan ünitesinde yattığını, bu durumun müvekkilleri davacıları çok üzdüğünü, derin bir acı yaşadıklarını, davalıların gerekli özen ve titizliği göstermediklerini ileri sürerek her bir müvekkili için 20.000,00’er TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar davanın reddini dilemişlerdir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2015/15386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175362500)
+
 Davacı, eşinin gebelik takiplerinin ve doğumunun davalı Hastanede davalı doktor tarafından yaptırıldığını, doğum sırasında kordonun boyna dolanması nedeniyle bebekte nörolojik sekeller kaldığını, eşinin doğum esnasında hemen sezeryana alınması gerekirken normal doğumda ısrar edildiğini, davalı doktorlar ve hastanenin özen yükümlülüğüne aykırı davrandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 1.000-TL maddi ve 50.000-TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, sezeryan yapılmasını gerektirir bir bulgunun bulunmadığını savunarak davanın reddini dilemişlerdir.
@@ -59,9 +63,13 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 17. HD 2015/13887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182952900)
+
 Dosya içeriğine göre dava, doğum sırasında gerekli tıbbi müdahalelerin yapılmaması ve yanlış tetkikler uygulanması nedeniyel çocuğun yaşam boyu bakıma muhtaç hale gelmesinden kaynaklanan tazminat istemine ilişkindir.
 
 ## Yargıtay 13. HD 2014/41618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103513700)
 
 Davacılar, davacılardan Ç.. B..'ın gebelik sürecini davalı Özel G.Hastanesinde, davalı doktor A.. G..'nün kontrolünde geçirdiğini ve müşterek çocukları küçük Beren'in 19.08.2009 tarihinde davalı doktor tarafından dünyaya getirildiğini, doktor tarafından normal doğuma karar verildiğini, davacı Ç.'in normal doğum yapması için doğumhanede uzun süre bekletildiğini, en son sezeryan ile küçük Beren'in anne karnından alınarak derhal T.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına
 
 ## Yargıtay 13. HD 2014/41137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103463300)
+
 Davacılar, davacı E.. D..'ın hamileliğini takip eden davalı doktor T..
 
 …
@@ -98,6 +108,8 @@ Dava, vaktinden evvel yapılan normal doğum işlemi sırasında gereken özenin
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/35065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103221000)
 
 Davacı vekili, müvekkilinin eşi olan A... Ç..'nun davalı klinikte doğum yaptığını ve kızı Rumeysa'nın dünyaya geldiğini, doğumu davalı doktor A.. Ö.. ile ebe H..
 
@@ -115,6 +127,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yarar
 
 ## Yargıtay 13. HD 2014/34506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103198500)
+
 Davalı E.. B.. davaya cevap vermemiş, diğer davalılar kusurlarının bulunmadığını savunarak davanın reddini dilemişlerdir.
 
 Mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
@@ -126,6 +140,8 @@ Somut olayda davacı F.. U..'ın sezaryen ameliyatı sırasında bağırsağın�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/16446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94818200)
 
 Davacılar, Terme Devlet Hastanesi'nde bir çocuklarının dünyaya geldiğini, 3 ay boyunca yoğun bakım ünitesinde kaldıktan sonra yaşamını yitirdiğini, doğumun davalı doktor tarafından sezaryenle yaptırıldığını, ancak ameliyata geç alındığı için bebeğin oksijensiz kaldığını ve bu nedenle yaşamını yitirdiğini, davalı doktorun ihmalinden dolayı uğradıkları manevi zararın davalılardan müştereken ve müteselsilen ödetilmesine karar verilmesini istemişlerdir.
 
@@ -142,6 +158,8 @@ Mahkemece açıklanan yasal düzenleme gözetilerek, davalı doktor hakkındaki 
 SONUÇ: Temyiz olunan kararın yukarıda ( 2/a-b ) sayılı bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/7544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101355900)
 
 Davacılar vekili davacı Seval’in, 20.01.2007 günü davalı İ.. H..İstanbul A.Ş ye ait hastanede doğum yaptığını, Seval’in hamilelik süresi boyunca diğer davalı doktor K..
 
@@ -161,6 +179,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına
 
 ## Yargıtay 13. HD 2013/1944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255081200)
+
 Davacılar, davacı ...'nın hamileliği boyunca davalı hastahanede davalı doktorun kontrolünde bulunduğunu, 9.6.2005 tarihinde doğum sıvısı gelince davalılara müracaat ettiğini, nöbetçi doktor tarafından muayene edildiğini davalı doktorun talimatları doğrultusunda, sabaha kadar yatar pozisyonda bekletildiğini, ancak sabahında bebeğin kalp atışları alınamayınca acilen sezaryana alındığını bu aşamada bebeğin kakasını yutması nedeni ile aspire edildiğini, ancak oksijensiz kaldığından yoğun bakıma alındığını ve 11 gün süre ile yoğun bakımda kaldığını, çekilen MR'sinde beyin felci teşhisi konulduğunu ileri sürerek, davalıların zamanında doğum yaptırmayarak kusurlu olduklarını ileri sürerek, maddi ve manevi tazminata karar verilmesini istemişlerdir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -177,6 +197,8 @@ SONUÇ; Yukarıda bir numaralı bentte açıklanan nedenlerle temyiz edilen kara
 
 ## Yargıtay 13. HD 2012/17203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753975700)
+
 Davacılar, anne ...'nin doğum için 17.03.2007 tarihinde davalı hastaneye başvurduğunu, normal doğum için yönlendirilen ...'nin doğumunu, davalılardan nöbetçi doktorun refakati olmaksızın, davalılardan ebe Sevgi'nin yaptırdığını, onun da kusurlu hareketleriyle doğum sırasında büyük acı ve sıkıntılar çektiğini ve yine ebenin kusurlu hareketleriyle bebeğinin zorlanan omuzunda sinir ve his kaybı oluştuğunu belirterek, bebekleri için 1.000,00 TL maddi, 30.000,00TL manevi tazminat, ... için 7.500,00TL manevi tazminat, ... için 7.500,00TL manevi tazminat olmak üzere toplam 46.000,00TL'nin olay tarihi olan 17.03.2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -191,6 +213,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yarar�
 
 ## Yargıtay 13. HD 2011/2465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761100800)
+
 Davacı, hamileliği boyunca davalı hastahanede davalı doktorun kontrolünde bulunduğunu kendisine normal doğum yapılacağının söylendiğini, daha sonra NTS sonucuna bakılarak bebeğin dışkı yeme Ya da kordon dolanma sorunu olabileceğini belirterek sezeryanla doğum yaptırdığını, ağrılarının geçmediğini, taburcu edildiğini, ağrılarının devam etmesi nedeniyle apandist ameliyatı edileceğinin söylendiğini, davalı hastahanenin düzenlediği epikriz raporu ile Marmara Üniversitesi hastahanesine gidildiğini, burada ameliyata alındığını, ameliyat yapan doktorun bağırsağının kesildiğini kendisine söylediğini, davalı doktorun sezeryanla doğum esnasında yaralanmasına sebep olduğunu ileri sürerek 13.200,00 TL maddi ve 20.000,00 TL manevi tazminatın davalılardan tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemiştir. Davalı Doktor ... açtığı karşılık dava ile 10.000,00 Tl manevi tazminat istemiştir.
@@ -204,6 +228,8 @@ Tıp Kurumu 3. İhtisas Kurulu 16.9.2009 tarihli raporunda, 7.7.2005 tarihinde s
 
 ## Yargıtay 13. HD 2009/15515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835966200)
+
 Davalılar, olayda kusurlarının bulunmadığını belirterek davanın reddini dilemişlerdir.
 
 Mahkemece, Adli Tıp Raporuna itibar edilerek davanın reddine karar verilmiştir. Ne var ki, itibar edilen bilirkişi raporunun hükme dayanak yapmaya yeterli ve açıklıkta olduğundan söz edilemeyeceği gibi, mahkemece yapılan araştırmanın da yeterli olduğundan sözetmeye olanak yoktur.
@@ -216,6 +242,8 @@ Hastanenin kayıtların düzenli tutulmasından dolayı sorumluluğu söz konusu
 
 ## Yargıtay 13. HD 2009/8830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834574500)
+
 Davacı, davalı hastanede 3.7.2005 tarihinde doğum sırasında küçük Efecan’ın sağ kolunun sakatlandığını, yanlış müdahale sonucu bu sakatlığın meydana geldiğini ileri sürerek eldeki davayı açmıştır.
 
 Davalı, davanın reddini dilemiştir.
@@ -226,6 +254,8 @@ Somut olay incelendiğinde; Davacı ...’in ikinci çocuğunun doğumu için 3.
 Adli Tıp Kurulu’nun yetersiz raporuna dayanılarak hüküm tesisi usul ve yasaya aykırı olup mahkeme kararının bu nedenle bozulması düşüncesinde olduğumuzdan kararın onanması yönündeki sayın çoğunluğun görüşüne katılamıyoruz.
 
 ## Ankara BAM 23. HD 2026/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200918500)
 
 Davacılar vekili özetle: Davacı ...'nun doğum yapmak için Ankara Dr. Sami Ulus Hastanesine başvurduğunu, davacı ile ilgili tüm takip işlemlerinin bu hastanede görevli ve davalıya sigortalı hekim Dr. ... tarafından gerçekleştirildiğini, davacının uzun süre suni sancı verilerek normal doğuma zorlandığını, 13/08/2013 tarihinde doğumun gerçekleştiğini, kötü tıbbi uygulama nedeni ile oksijensiz kalan küçük ...'nun özürlü olarak hayatını sürdürmek zorunda kaldığını beyan ederek; her bir davacı için ayrı ayrı 75.000,00 TL manevi tazminat ile 1.000,00 TL maddi tazminatın davalıdan alınmasına karar verilmesini istemiştir.
 

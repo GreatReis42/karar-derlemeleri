@@ -53,7 +53,9 @@ Asıl davada davalı-birleşen davada davacı banka vekilinin temyiz itirazları
 
 ## Yargıtay HGK 2021/1145 K.
 
-Davacı vekili; davalı ...’ın kiracı, davalı ... Ateşin ise müteselsil kefil olduğunu, davalıların takip talepnamesinde belirtilen kira paralarını ödemediğini, bu nedenle davalılar hakkında Ankara 1. İcra Müdürlüğünün 2011/1678 sayılı dosyası ile icra takibi yaptıklarını, davalıların takibe itiraz ettiğini ve takibin durduğunu belirterek itirazın kaldırılması, %40 icra tazminatı ve kiralananın tahliyesine karar verilmesini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713218600)
+
+Davacı vekili; davalı ...’ın kiracı, davalı ... ise müteselsil kefil olduğunu, davalıların takip talepnamesinde belirtilen kira paralarını ödemediğini, bu nedenle davalılar hakkında Ankara 1. İcra Müdürlüğünün 2011/1678 sayılı dosyası ile icra takibi yaptıklarını, davalıların takibe itiraz ettiğini ve takibin durduğunu belirterek itirazın kaldırılması, %40 icra tazminatı ve kiralananın tahliyesine karar verilmesini istemiştir.
 
 …
 
@@ -67,6 +69,8 @@ Kira bedelinin ödenmemesi nedeniyle ilamsız tahliye takibi İİK’nın 269-26
 
 ## Yargıtay HGK 2011/45 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17074000)
+
 Dava, icra takibinin iptali istemine ilişkindir.
 
 Davacı borçlu vekili, davalının Şişli 4. İcra Hukuk Mahkemesinin 03.07.2008 tarih ve 2008/362 E., 2008/657 K. sayılı ilamına dayanarak İstanbul 9. İcra Müdürlüğü'nün 2008/17938 E sayılı dosyasından davacı hakkında icra takibi başlattığını ve müvekkiline icra emri gönderdiğini, müvekkilinin borcu bulunmadığını belirterek, takibin iptaline; İİK 169/a-6. fıkra gereğince davalı aleyhine tazminata karar verilmesini istemiştir.
@@ -78,6 +82,8 @@ Davalı alacaklı vekili, davacı tarafından müvekkili aleyhine Şişli 2. İc
 Öteki deyişle, eğer aleyhine kötüniyet tazminatı hükmedilen asıl takibin alacaklısı, borçlunun kötü niyet tazminatını tahsil amacıyla kendisi hakkında başlattığı icra takibini durdurmak istiyorsa, genel mahkemelerde borçlu aleyhine alacak davası açması gerekmektedir. Yoksa yine borçlunun açtığı menfi tespit davasına dayanarak, borçlu aleyhine, kendi lehine sonuç elde edemez.
 
 ## Yargıtay HGK 2005/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76706500)
 
 Mahkemece,usulüne uygun delillerle kanıtlanamayan davanın reddine ve %40 tazminatın davacıdan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 

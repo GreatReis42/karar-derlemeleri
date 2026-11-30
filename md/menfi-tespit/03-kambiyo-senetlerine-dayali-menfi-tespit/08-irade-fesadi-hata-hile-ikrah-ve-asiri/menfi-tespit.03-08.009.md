@@ -212,6 +212,8 @@ Davaya dayanak alınan sözleşmenin kapsamı, amaca göre yorum kuralına ve yu
 
 ## İstanbul BAM 3. HD 2026/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202877500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin tekstil işiyle uğraştığını, kabul anlamına gelmemek şartıyla müvekkili şirketin elektrik faturası ödememek için profesyonel şekilde sayaca ve ekipmanlarına müdahale edildiği iddiası ile kaçak elektrik kullandığı gerekçesiyle davalı tarafından kaçak elektrik kullanım tespit tutanağının düzenlendiğini, bunun üzerine toplam 778.707,67-TL'lik 2 adet borç tahakkuk ettirildiğini, bu borcu müvekkilinin icra takibi başlatıldığında öğrendiğini, takibe itiraz edildiğini, davalı tarafından herhangi bir itirazın iptali davasının ikame edilmediğini, davalı tarafça herhangi bir ihtarname gönderilmeden söz konusu borcun tahakkuk ettirildiğini, müvekkilinin kaçak elektrik kullanımının tespit edildiğine dair herhangi bir bilgisinin dahi olmadığını, tespit tutanağının alt kısmında da belirtildiği üzere 3 nüsha olarak düzenleneceği ve bir nüshasında ilgiliye teslim edileceği belirtilmesine rağmen sadece davalı şirket personellerince düzenlenen tutanağın mevcut olduğunu, müvekkilinin yüksek miktarda elektrik faturalarını düzenli olarak ödediğini, Büyükçekmece 2.İcra Müdürlüğü'nün ...
 
 …
@@ -223,6 +225,8 @@ Davalı vekili cevap dilekçesinde özetle; müvekkili şirket tarafından tahak
 İtiraz sonrası alınan 03/02/2025 tarihli bilirkişi raporunda; "Dosya kapsamında kaçak elektrik kullanımına ilişkin video kaydına rastlanılmadığı, davacı tarafından davalı şirkete verildiği beyan edilen 4 adet bononun icra dosyası kapsamında borcun ödenmesi için verildiğine dair yeterli kanıta rastlanılmadığı, tutanak döneminde davacıya ait sayacın eksik tüketim kaydettiği hususunun sabit olduğu, bu durumun sayacın ilk bağlantı esnasında kaçak olduğu iddia edilen bağlantının hatalı şekilde yapılmış olabileceği ihtimalini gündeme getirdiği, sonuç olarak kasıtlı olarak kaçak elektrik kullanma fiilinin gerçekleştirildiğine dair kesin veri bulunmadığı, daha ziyade sayacın davacının kusuru dışında eksik tüketim kaydettiği dönem için davacının eksik tüketim bedelinden sorumlu tutulabileceği,davacının 383.392,32 TL menfi tespit talebinde bulunabileceği " belirlenmiştir.
 
 ## Adana BAM 17. HD 2026/900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204766200)
 
 DAVALI ... ...
 

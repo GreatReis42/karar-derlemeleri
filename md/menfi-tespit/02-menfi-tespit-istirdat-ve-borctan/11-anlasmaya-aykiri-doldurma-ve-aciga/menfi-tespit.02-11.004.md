@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916727000)
+
 İLK DERECE MAHKEMESİNİN KARARI: "...Yapılan yargılama sonucu dosya Mahkememizce kül olarak değerlendirildiğinde; dava hukuki niteliği itibariyle İİK 72 maddesinde düzenlenen menfi tespit davası olup, Bakırköy Cumhuriyet Başsavcılığının 2019/53442 karar sayılı KYOK kararında müşteki ( davacı ) tarafından davalılar aleyhine açılan resmi belgede sahtecilik ....soruşturmasında davaya konu senet asılları üzerinde yapılan bilirkişi incelemesinde alınan 08/11/2019 tarihli bilirkişi raporunda senetlerdeki borçlu imzalarının ... nin eli ürünü olduğu, senetler üzerinde herhangi bir ekleme yada değiştirme bulgusunun saptanamadığı açıklandığından şüpheliler ( davalılar ) hakkında kovuşturmaya yer olmadığına dair karar verildiği ve bu kararın Bakırköy 6.Sulh Ceza Hakimliğinin 2020/578 D.iş sayılı kararı ile müştekinin yapmış olduğu itirazının reddine karar verilerek kesinleştiği, dolayasıyla davacının takibe konu senetlerde tahrifat olduğuna ilişki iddiasının subut bulmadığı.." gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Bu durumda netice itibarı ile davanın reddi kararı yerinde olmakla davacılar
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882502000)
 
 Mahkemece toplanan delillere ve tüm dosya kapsamına göre, davacıların bonoların vade ve tanzim tarihlerinin boş olarak keşide edildiği ve sonrasında anlaşmaya aykırı olarak doldurduğunu iddia ettiği, iddianın ileri sürülüş şekli itibariyle iddianın tahrifat iddiası değil bonoların anlaşmaya aykırı doldurduğu iddiası olduğu, davacıların iddiasını yazılı delille ispat edemediği, yine ödeme iddiası yönünden yapılan değerlendirmede bedel ve vade tarihleri örtüşmediğinden bonoların 20/02/2002 tarihli protokol kapsamında kalmadığı, ödeme iddiasının da yazılı delille ispat edilemediği, davacıların yemin teklif etme hakkını kullandığı, davalı ...'in usulüne uygun yemini eda ettiği gerekçesiyle asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -64,6 +68,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 17. HD 2022/841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765529000)
+
 Davalı vekili 18/01/2018 tarihli cevap dilekçesinde özetle; Davaya konu senetler üzerinde nakden ibaresinin bulunduğunu, teminata(güvence) ilişkin bir ibarenin bulunmadığını, kambiyo senedi olan bononun illetten mücerret olduğunu, davacının takibe konu bononun güvence amaçlı verildiğini ispat etmesi gerektiğini, ancak bu hususun davacı tarafça hiçbir delille ispat edilememiş olduğunu , Yargıtay’ın yerleşmiş içtihatlarında da davacı tarafın bu iddiasını ispat etmesi gerektiğinin kabul edildiğini, dilekçeleri ekinde dosyaya ibraz etmiş oldukları Yargıtay 19. Hukuk Dairesi 2015/13764 E.
 
 …
@@ -81,6 +87,8 @@ Bu sebeple mahkemece, davalının senedin veriliş nedenini talil ettiği gerek�
 
 ## Adana BAM 9. HD 2022/663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763376800)
+
 Davalı vekili cevap dilekçesi ile; davacının dosyaya konu borcu ödememek adına, tamemen asılsız ve gerçek dışı beyanlarla önce davalıya tehdit ve zorla senet imzalatma ve yağma suçlarından şikayette bulunduğunu, fakat bunlar hakkında Mersin 2. Ağır Ceza Mahkemesi'nde yapılan yargılama sonucunda davalının masum olduğunun ortaya çıktığını ve beraat kararı verildiğini, davacı tarafın tamamen borcu ödememek için borcun nedenini başka yere çekip sürekli olarak zorla imzalatılan senet borcu olduğu iddiasında bulunduğunu, davalının mevcut alacağını uzun süre alamayınca icra takibine geçtiğini, davacı tarafın haksız itirazlar, şikayetler ve davalar yoluna geçtiğini, davacı hakkında Mersin 4.
 
 …
@@ -89,6 +97,8 @@ Mersin 2. Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ... Karar sayılı
 
 ## İstanbul BAM 16. HD 2021/1416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668875500)
+
 DAİREMİZİN KARARI; Dairemizin 26/11/2020 tarihli 2020/1959 Esas-2020/2031 Karar sayılı kararıyla; "İhtiyati tedbire konu olan takip konusu bonoda davacının imza inkarı olmayıp, dava dışı kişi ile olan anlaşmasına aykırı doldurulduğu iddiasına dayandığı, dava dışı kişinin yazılı beyanının, kanunun aradığı anlamda yazılı delil olmadığı, senedin kurucu unsuru olan keşideci imzasının ikrar edildiği, açığa atılan imzanın anlaşmaya aykırı doldurulduğu yönündeki iddianın kesin delille ispatının gerektiği, geçici hukuki koruma yargılaması açısından ispat vasıtalarına bakıldığında ;dava dışı kişinin yazalı beyanı dışında henüz bu yönde bir delil bulunmadığı, ihtiyati tedbire vaki itirazın kabul edilmesi gerektiği" gerekçesiyle; davalı istinaf başvurusunun kabulüne, mahkemenin itirazın reddi kararının kaldırılmasına, davalının tedbire itirazının kabulü ile, İstanbul 21. Asliye Ticaret Mahkemesi'nin 2019/316 D.iş sayılı tedbir kararının kaldırılmasına , karar verilmiştir. Davacı vekili 02/12/2020 tarihli dilekçesi ile; İstanbul C.Başsavcılığı'nın 2019/201833 sayılı soruşturmasında verilen yetkisizlik gerekçesi ve alınan uzman mütalaasına dayanarak tedbir talebinde bulunmuştur.
 
 …
@@ -96,6 +106,8 @@ DAİREMİZİN KARARI; Dairemizin 26/11/2020 tarihli 2020/1959 Esas-2020/2031 Kar
 G E R E K Ç E: Bonoya dayalı menfi tespit davasında, İstanbul 21. Asliye Ticaret Mahkemesi'nin 29/11/2019 tarihli 2019/316 D.İş, 2019/303 D.İş Karar sayılı kararıyla tedbir kararı verilmiş, asıl davanın açıldığı mahkeme tedbire itirazın reddine karar vermiştir. Davalı vekilinin istinaf başvurusu üzerine, Dairemizin 26/11/2020 tarihli 2020/1959 Esas-2020/2031 Karar sayılı kararıyla, tedbire itirazın reddi kararının kaldırılmasına …
 
 ## İstanbul BAM 16. HD 2020/2031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613082900)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava ;menfi tespit davasıdır. İstinaf incelemesine tabi tutulan karar ilk derece mahkemesinin 18/06/2020 tarihli " ihtiyati tedbire itirazı reddine" dair ara karara ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İhtiyati tedbire konu olan takip konusu bonoda davacının imza inkarı olmayıp, dava dışı kişi ile olan anlaşmasına aykırı doldurulduğu iddiasına dayanmaktadır. Dava dışı kişinin yazılı beyanı; kanunun aradığı anlamda yazılı delil değildir. Senedin kurucu unsuru olan keşideci imzası ikrar edilmiş olup, açığa atılan imzanın anlaşmaya aykırı doldurulduğu yönündeki iddianın ispatı kesin delille olmalıdır. Geçici hukuki koruma yargılaması açısından ispat vasıtalarına bakıldığında ;dava dışı kişinin yazalı beyanı dışında henüz bu yönde bir delil bulunmamaktadır. Bu nedenle ihtiyati tedbire vaki itirazın kabul edilmesi gerekirken reddedilmiş olması nedeni ile ilk derece mahkemesi ara kararına yönelik istinaf başvurusunun kabulüne karar vermek gerekmiştir.
 

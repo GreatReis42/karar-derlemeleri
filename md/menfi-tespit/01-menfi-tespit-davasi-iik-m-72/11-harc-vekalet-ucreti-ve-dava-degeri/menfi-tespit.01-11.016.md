@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/1281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947045500)
+
 Davacı vekili dava dilekçesinde özetle; davacı aleyhine borçlu olduğu iddiasıyla icra takibi başlatıldığını, icra takibinin davacının 18/03/2015 tarihinde davalı ... Bankası ile imzaladığı kefalet sözleşmesine dayandığını, dayanak kefalet sözleşmesinin kanunun emrettiği şekil şartlarına uygun olarak kurulmadığını, şekil şartına uygun kurulmayan sözleşmenin hüküm doğurmayacağını, icra takibine esas sözleşmenin kefalet tutarı, para cinsi, kefalet tarihi ve kefaletin daha önceki borçları karşılayıp karşılamadığını belirten hanelerin davacı tarafından kendi el yazısı ile doldurulmadığını, müvekkilinin bankaya oğlunun iş yapacağı ....
 
 …
@@ -32,6 +34,8 @@ temerrüt 14/05/2015 tarihinde oluşmuş ise de icra takibindeki talep de nazara
 borçlunun borcunun bulunduğu, davacının da ipotek senedi kapsamında ipotek limitince sorumlu olduğu, gayrinakit çek depo talebinden kaynaklı taleple ilgili olarak ipotek senedinin dayanağının asıl borçlunun kredi sözleşmesi kapsamında borcuna ilişkin olduğu, genel kredi sözleşmesinde çek deposuna ilişkin hüküm bulunmadığından asıl borçlunun çek deposundan sorumlu tutulamayacağı, bu haliyle davacı ipotek verenin de sorumlu olamayacağı, davacının tazminat talebinde bulunmuş ise de; davalı tarafça kötü niyetle takibe geçildiği hususu kanıtlanamadığı, nakit alacaklar yönünden nispi harç hesaplanmış ve nispi vekalet ücreti, gayrinakit alacak yönünden maktu harç hesaplanmış ve maktu vekalet ücretine takdir edilmesi gerektiği gerekçesiyle asıl davada davanın kabulüne, davacının Ankara 29.
 
 ## Ankara BAM 27. HD 2023/1083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960573100)
 
 Davalı vekili; davalılarca aynı konuda, aynı hukuki sebep ile aynı iddia ve olgulara dayalı olarak daha önce de menfi tespit davası açıldığını, açılan davada Ankara 4.
 
@@ -45,6 +49,8 @@ Mahkeme karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesin
 
 ## İstanbul BAM 16. HD 2023/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914588400)
+
 G E R E K Ç E: Ödeme iddiasına dayalı olarak açılan menfi tespit davasında, ilk derece mahkemesince davanın konusuz kaldığından bahisle karar verilmesine yer olmadığına, yargılama gideri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verildiği, davalı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır. Davalı vekilinin usule yönelik istinaf başvurusunda; davacı tarafça 100.000 TL ödeme iddiasında bulunulmasına rağmen 10.000 TL üzerinden, menfi tespit davasının kısmi dava olarak açılmasının usul ve yasaya aykırı olduğunu, davacının dava açmakta hukuki yararının bulunmadığını ve davanın reddi gerekirken karar verilmesine yer olmadığına karar verilmesinin yerinde olmadığını ileri sürmüştür. Davacı vekilinin dava dilekçesinde, müvekkili ... İnşaat ...Ltd.
 Şti. tarafından, 19/07/2019 tarihinde davalı alacaklıya 100.000 TL ödeme yapıldığını, davalı alacaklı tarafça icra dosyasına bildirilmeyerek takibe devam edildiğini ileri sürdüğü, dava dilekçesi ekinde sunulan 17/12/2021 tarihli talep evrakından, borçlu vekili sıfatıyla 100.000 TL ödemeye ilişkin tahsilat makbuzunun da dilekçe ekinde sunularak, borçtan mahsubunun talep edildiği, İcra Müdürlüğü'nün borçlu vekilinin talebini 22 Aralık 2021 tarihli yazısı ile reddine karar verdiği anlaşılmıştır. Dosyaya sunulan Tapu ve Kadastro Genel Müdürlüğü'ne yazılan 03/11/2020 tarihli haciz müzekkeresinde ve haciz tutanağında borç miktarının davacı ödemesi düşülmeden yazıldığı anlaşılmıştır. Davalı alacaklı tarafça ....k tarafından yapılan 100.000 TL ödeme icra dosyasına davadan sonra 25/04/2022 tarihinde bildirilmiştir. Alacaklı tarafça icra takibinin ödeme mahsup edilmeksizin devam ettirildiği anlaşıldığından, davacının dava açmakta hukuki yararı bulunmaktadır.
 Davalı tarafça icra takibinden sonra davadan önce yapılan ödemenin, icra dosyasına bildirilmemesi nedeniyle dava açıldığı, dava değerinin aslında 100.000 TL olduğu, davacı tarafça 10.000 TL üzerinden kısmi dava olarak açıldığı, davalı alacaklının davacı tarafın ödeme iddiasını davadan sonra doğrulayarak icra müdürlüğüne bildirdiği anlaşılmıştır. Kural olarak menfi tespit davasının kısmi dava şeklinde açılması usule uygun olmayıp, mahkemece davacı vekiline dava değeri olan 100.000 TL üzerinden harcın tamamlatılması, bu miktar üzerinden yargılamaya devam edilmesi, daha sonrada davanın kabulüne karar verilerek, yargılama giderleri ve vekalet ücretinin davalı üzerinde bırakılması gerekirken, mahkemece kısmi dava üzerinden" karar verilmesine yer olmadığına karar verilmesi" yerinde değilse de; istinaf edenin davalı olması göz önüne alındığında, istinaf başvurusunun aleyhine sonuç doğurması mümkün bulunmadığından, davalının ileri sürdüğü istinaf sebeplerinde hukuki yararı bulunmadığından, yerinde görülmeyen istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -52,6 +58,8 @@ Davalı tarafça icra takibinden sonra davadan önce yapılan ödemenin, icra do
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2023/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931454600)
 
 Davacı vekili, dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San. ve Tic. Ltd.
 
@@ -61,13 +69,15 @@ Davalı, ipoteğin paraya çevrilmesi yoluyla başlatılan takipte taraf olmadı
 
 …
 
-Mahkemece yapılan yargılama neticesinde, davacının miras bırakanı İlhan Ulusoy, davalı ve dava dışı Mehmet Ulusoy'un dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San.
+Mahkemece yapılan yargılama neticesinde, davacının miras bırakanı ..., davalı ve dava dışı ...'un dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San.
 
 …
 
 O halde dava konusu olayda, nispi harca tabi davada, davacı tarafça açılan menfi tespit davasının istirdat davasına dönüştüğü de nazara alınarak eksik harcın tamamlatılması, tamamlanmaması durumunda 6100 sayılı HMK’nın 150. maddesi hükmüne göre işlem yapılması gereklidir. Bu husus kamu düzeninden olup mahkemece resen gözetilmesi zorunludur. Zira dava değerinin belirlenmesi ve harçlandırılan dava değeri, verilecek kararın kesin ya kanun yoluna tabi (istinaf ve temyiz) olup olmadığının tespiti açısından önemli olduğu gibi, alınacak karar ve ilâm harcının miktarı bakımından da önemlidir. Mahkemece, açıklanan hususlar ve Harçlar Kanunu’ndaki açık hükümler göz ardı edilerek yazılı şekilde hüküm kurulması isabetli değildir.
 
 ## İstanbul BAM 45. HD 2023/552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883621500)
 
 Dava, kooperatif üyelik aidatında talep edilen gecikme faiz oranının yasal faiz oranı olarak düzeltilmesi istemine ilişkindir.
 
@@ -87,6 +97,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Ankara BAM 27. HD 2023/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882273800)
+
 Davacı ... ... vekili özetle; taraflar arasında müvekkiline ait tesislerin 154 kV Dilovası TM'ye bağlanmasına ilişkin 27.01.2009 tarihli bağlantı anlaşması ile 05.12.2011 tarihli ek protokolün ve 19.02.2009 tarihinde ise sistem kullanım anlaşmasının düzenlendiğini, 11.05.2012 tarihinde sistem kullanım anlaşmasının revize edildiğini, müvekkilinin 9.105.197,91 TL tutarlı tesis bedeline ilişkin fatura kestiğini, ancak davalının yatırım tutarının 4.734.662,20 TL olduğundan bahisle aradaki fark ile KDV'si için 5.157.232,14 TL tutarlı iade faturası düzenleyerek gönderdiğini, iade faturası ödenmediği taktirde teminat mektubunun nakde çevrileceğinin bildirildiğini öne sürerek müvekkilinin 5.157.232,14 TL tutarlı iade faturası nedeniyle borçlu olmadığının tespitini dava etmiş; 557.267,28 TL tutarlı teminat mektubunun nakde çevrilmesinin önlenmesi hususunda ihtiyati tedbir kararı verilmesini talep etmiştir.
 
 Davalı ... vekili özetle; uyuşmazlığın yatırım tutarının mevzuata uygun belirlenip belirlenmediğine ilişkin olduğunu, Geri Ödemeye Esas Gerçekleşen Yatırım Tutarı Tespit Metodolojisinin (Metodoloji) EPDK tarafından düzenlendiğini, EPDK'nin tebliği değiştirdiğini, 05.01.2012 tarihli Resmi Gazetede yayınlandığını, yatırım tutarının Metodolojiye göre hesaplanması gerektiğini savunarak davanın reddine karar verilmesini talep etmiş; karşı davasında ise, davacı tarafça düzenlenen 9.105.197,91 TL tutarlı faturadan müvekkili birimleri tarafından hesaplanan 4.734.662,20 TL yatırım tutarının indirilmesi sonucu oluşan 786.696,43 TL KDV farkının ödenmesi gerektiğini öne sürerek bu tutarın tahsiline karar verilmesini talep etmiştir.
@@ -101,6 +113,8 @@ Somut olayda asıl dava davalı tarafından düzenlenen iade faturası nedeniyle
 Asıl davada davacı tarafa dava değeri üzerinden Harçlar Kanunu gereğince hesaplanacak peşin karar ve ilam harcının yatırılması için süre verilip yatırılması halinde işin esasını inceleyip karar vermek, aksi halde asıl dava için Harçlar Kanunu'nun 30. maddesi gözetilerek karar verilmesi gerekirken açıklanan bu husus gözetilmeksizin yazılı şekilde hüküm kurulması, kabule göre de; asıl dava dilekçesinde teminat mektubunun paraya çevrilmemesi hususunda ihtiyati tedbir kararı verilmesi talep edildiği, teminat mektubuna ilişkin talep ve harcı yatırılarak açılmış bir dava bulunmadığı halde teminat mektubu hakkında hüküm kurulması doğru olmadığından, istinaf nedenleri incelenmeksizin taraf vekillerinin istinaf başvurularının kabulüne, mahkeme kararının HMK 353/1.a.4 madde uyarınca kaldırılmasına, dosyanın Dairemiz kararına uygun şekilde yeniden görülmesi için ilk derece mahkemesine gönderilmesine karar verilmiştir.
 
 ## Ankara BAM 27. HD 2023/245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873994100)
 
 Davalı vekili; davalılarca aynı konuda, aynı hukuki sebep ile aynı iddia ve olgulara dayalı olarak daha önce de menfi tespit davası açıldığını, açılan davada Ankara 4.
 
@@ -143,6 +157,8 @@ E.sayılı dosyasında ... nolu, ... nolu ve ... nolu krediler yönünden feraga
 
 ## İstanbul BAM 16. HD 2022/1590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812630100)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 1. Asliye Ticaret Mahkemesi'nin 04.03.2020 tarih ve 2017/559 Esas - 2020/147 Karar sayılı kararıyla; "Dosya kapsamı hep birlikte değerlendirildiğinde, taraflar arasında yapılan taşıt rehin sözleşmesinin geçerli olduğu, tarafların sözleşme serbestisi kapsamında doğmuş ve doğacak borçlar için rehin verebileceği ve ancak rehin veren davacının rehin verilen araçların kasko bedeli ile sınırlı olmak şartıyla bu sınır içinde kalan borçtan sorumlu olacağı, nitekim davacı borçlunun rehinlerin paraya çevrilmesi amacı ile Konya ...
 
 …
@@ -154,6 +170,8 @@ Ayrıca, mahkemece aldırılan iki rapor arasında çelişki oluştuğu gerekçe
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-Davalı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 3-İstanbul 1.Asliye Ticaret Mahkemesi'nin 04/03/2020 tarih, 2017/559 E. - 2020/147 K. sayılı kararının KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2022/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846857400)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında davalı ...in yetkilisi, diğer davalı .....in tek hissedarı olduğu ......Tic. A.Ş. hisselerinin müvekkiline devrine ilişkin 13.10.2020 tarihli hisse devir sözleşmesi imzalandığını, devir bedelinin 20.000.000,00-TL olarak belirlendiğini, sözleşme uyarınca davalılardan Telat'a 2.000.000,00-TL ödendiğini, devir bedeline karşılık çekler verildiğini, davalıların sözleşme uyarınca üzerine düşen yükümlülükleri yerine getirmediklerini, taraflar arasındaki sözleşmenin şekli şartlara haiz olmaması nedeniyle geçersiz olduğunu, devir bedelinin olması gereken miktarın çok üzerinde belirlendiğini ileri sürerek sözleşme kapsamında davalı ......'e verilen T.
 
@@ -176,6 +194,8 @@ Bu durum karşısında; davacının menfi tespit istemi yönünden davanın ve i
 Menfi tespit davası kısmi dava şeklinde açılamaz. Öte yandan yukarıda belirtilen Dairemiz kararında ayrıntılı şekilde açıklandığı üzere dava değeri gözetildiğinde davaya heyet halinde bakılması zorunludur. Bu doğrultuda mahkemece öncelikle yapılması gereken iş Dairemiz kararında belirtildiği gibi dava değeri gözetilerek dosyanın heyete devredilmesinden ibarettir. Bu aşama sonrasında harcın ikmali için davacıya süre verilmesi, davacının 23.11.2021 tarihli dilekçesinde beyan ettiği adli yardım talebinin değerlendirilmesi ve dosyanın esasına ilişkin işlem yapılıp nihai kararın verilmesi heyet tarafından yerine getirilmesi gereken hususlardır.
 
 ## İzmir BAM 14. HD 2022/409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746153200)
 
 Davacı avukatı tarafından verilen 25.10.2019 havale tarihli istinaf başvuru dilekçesinde özetle; Çek bedelinin tahsil edilmesi nedeniyle cevaba cevap dilekçeleri ile davalarını istirdat davasına dönüştürdüklerini, istirdat ve kötüniyet tazminat taleplerinin kabul edilmesi gerektiğini, ilk derece mahkemesi kararının bu yönlerden ortadan kaldırılması gerektiğini, davalı tarafın istinaf taleplerinin reddine karar verilmesi isteğinde bulunmuştur.
 

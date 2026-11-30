@@ -120,7 +120,7 @@ Tasfiyeye konu edilen ......... plakalı araç eşler arasında edinilmiş malla
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462288800)
 
-Dava konusu 34 BM 5195 plakalı araç, taraflar arasında edinilmiş mallara katılma rejiminin geçerli olduğu 20.02.2007 tarihinde davalı adına satış yolu ile edinilmiştir. Maddi olayları ileri sürmek taraflara, hukuki nitelendirme yapmak ve uygulanacak kanun maddelerini belirlemek hakime aittir (6100 sayılı HMK mad. 33). Edinme tarihi itibarıyla davacının talebi katılma alacağı niteliğindedir. Davalı taraf cevap dilekçesinde diğer açıklamalar yanında, dava konusu aracın davacı adına yarı oranda tescilini talep ettiklerini beyan etmiştir. Mahkeme gerekçesinde, bu talebin yasal dayanağı bulunmadığı yazılı ise de bu görüşe katılma imkanı yoktur.
+Dava konusu ... plakalı araç, taraflar arasında edinilmiş mallara katılma rejiminin geçerli olduğu 20.02.2007 tarihinde davalı adına satış yolu ile edinilmiştir. Maddi olayları ileri sürmek taraflara, hukuki nitelendirme yapmak ve uygulanacak kanun maddelerini belirlemek hakime aittir (6100 sayılı HMK mad. 33). Edinme tarihi itibarıyla davacının talebi katılma alacağı niteliğindedir. Davalı taraf cevap dilekçesinde diğer açıklamalar yanında, dava konusu aracın davacı adına yarı oranda tescilini talep ettiklerini beyan etmiştir. Mahkeme gerekçesinde, bu talebin yasal dayanağı bulunmadığı yazılı ise de bu görüşe katılma imkanı yoktur.
 
 ## Yargıtay 8. HD 2018/17919 K.
 

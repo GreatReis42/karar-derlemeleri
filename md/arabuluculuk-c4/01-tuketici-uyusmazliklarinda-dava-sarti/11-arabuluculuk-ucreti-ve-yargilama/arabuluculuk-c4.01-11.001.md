@@ -30,6 +30,8 @@ Kabule göre de, davanın kısmen kabul kısmen reddine karar verilmiş olmasın
 
 ## Ankara BAM 35. HD 2023/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972976900)
+
 Davacı vekilinin arabuluculuk ücretine yönelik istinaf sebeplerinin incelenmesinde; Sigorta Şirketine yönelik davanın ticari dava olması sebebiyle, davanın dava şartı arabuluculuğa tabi olması nedeniyle davacı arabulucuya müracaat etmiş, arabuluculuk yolu ile tarafların anlaşamaması nedeniyle eldeki davanın açıldığı anlaşılmıştır.
 
 Yargılama sırasında, maddi tazminata ilişkin olarak, sigorta şirketi ile davacının anlaşılması nedeniyle davacı sulhe dayalı olarak davasından feragat etmiştir. Taraflar arasından imzalanan ibranamede davacı yapmış olduğu yargılama giderleri dahil olarak anlaşarak, karşı taraftan eldeki davada yargılama gideri olmadığını kabul ve beyan etmiştir. Taraflar arasında feragate esas ibranamede, davacı tarafından yapılan yargılama giderleri hüküm altına alınmış iken, 6325 Sayılı Yasanın 18A maddesi gereğince dava şartı arabuluculukta kamu tarafından karşılanan 2 saate kadar olan arabuluculuk ücretinin kimin tarafından ödeneceğine yönelik bir anlaşma bulunmamaktadır.

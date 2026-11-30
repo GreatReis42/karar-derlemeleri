@@ -46,6 +46,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 9. HD 2025/10078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192735600)
+
 7036 sayılı Kanun ile 01.01.2018 tarihinden itibaren işçi-işveren uyuşmazlıklarında dava açılmadan önce “arabuluculuğa” başvuru ön şartı getirilmiştir. Arabuluculuğa başvuru dava şartı olup taraflar dava açılmadan önce ihtiyari arabulucuya ya da zorunlu arabulucuya başvurmak zorundadır. 7036 sayılı Kanun'un 3. maddesinde “Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır. Bu alacak ve tazminatla ilgili itirazın iptali, menfi tespit ve istirdat davaları hakkında birinci cümle hükmü uygulanır.” denilmiştir. Görüldüğü üzere iş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat davaları açısından dava şartı arabuluculuk hükümleri uygulanmayacaktır. Belirtilen düzenleme salt 4857 sayılı İş Kanunu kapsamında bulunan işçi ve işverenler arasındaki uyuşmazlıkları değil 6098 sayılı Kanun, 5953 sayılı Basın Mesleğinde Çalışanlar ile Çalıştıranlar Arasındaki Münasebetlerin Tanzimi Hakkında Kanun ve 854 sayılı Deniz İş Kanunu kapsamında bulunan işçi ve işverenler arasındaki uyuşmazlıkları da içermektedir.
 
 …
@@ -53,6 +55,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 Tüm bu değerlendirmeler karşısında 6325 sayılı Kanun'un 18/5 açık hükmü ve 7036 sayılı Kanun'un 3. maddesi birlikte değerlendirildiğinde; arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kişilerin arabuluculuk tutanağının iptalini talep edebilecekleri, arabuluculuk anlaşma tutanağının iptali ile buna bağlı olarak işe iade veya alacak talepli iki davanın usul ekonomisi gözetilerek birlikte açılabileceği ancak her iki talebin ayrı ayrı dava niteliğinde görülmesi gerektiği iptal istemli davanın diğer davanın ön sorunu olarak nitelendirilemeyeceği ve bu tür davalarda arabuluculuk tutanağının iptaline ilişkin istemin kanun yolu açık olarak değerlendirilip bu konuda alacak davasındaki miktar nedeniyle kesinlik hususunun değerlendirilemeyeceği gözetildiğinde …
 
 ## Yargıtay 11. HD 2025/7367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198571300)
 
 Davacı vekili dava dilekçesinde; dava dışı ...'ın müvekkilinin eşi olduğunu, davalı banka lehine kredi borçlusu dava dışı ...'in kredi borcunun teminatı olarak ...'ın maliki olduğu ... ili, ... ilçesi, ... Mah. 2 22...
 
@@ -69,6 +73,8 @@ Davalı vekili cevap dilekçesinde; davaya konu bağımsız bölüm üzerine mü
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/6889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204375500)
 
 Davacı vekili dava dilekçesinde; taraflar arasında 08.01.2016 tarihinde inanç sözleşmesi adı altında imzalanan sözleşme gereğince müvekkilinin kendisine ait olan taşınmazı 1.250.000,00 USD karşılığında davalıya satmayı kabul ve taahhüt ettiğini, söz konusu arsaya konulacak haciz için 2.000.000,00 USD'lik bir bono düzenlendiğini ve davalıya inanç sözleşmesine ilişkin olarak işbu bonoyu teslim ettiğini, davalının ise müvekkiline işbu senetten dolayı herhangi bir hak ve alacağının olmadığını kabul ve taahhüt ettiğini, davalının sözleşme edimlerini yerine getirmeyerek müvekkili aleyhine işbu bonoya dayalı icra takibi başlattığını, müvekkilinin icra takibinden dolayı davalıya herhangi bir borcu bulunmadığını ileri sürerek Gaziantep İcra Müdürlüğü'nün 2016/167883 E. sayılı dosyasında başlatılan icra takibinin tedbiren durdurulması ile birlikte müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -88,6 +94,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 …
 
 ## Yargıtay 11. HD 2024/6803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084511500)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki İstanbul 12. Asliye Ticaret Mahkemesinin 2021/669 E. sayılı menfi tespit dava dosyasında gerçekleştirilen İstanbul Anadolu Arabuluculuk Bürosu'nun 2021/15155 Başvuru nolu arabuluculuk sürecinde arabulucu tarafından ne müvekkili ile ne de kendisi ile görüşülmediğini, toplantı gününden de haberdar edilmediklerini, davacı hakkında açılan dava ile tutanaktan haberdar olduklarını, arabuluculuk tutanağının usul ve yasaya uygun düzenlenmediğini belirterek arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -109,6 +117,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin
 
 ## Yargıtay 11. HD 2024/5947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080810200)
+
 İcra Müdürlüğünün 2016/9152 E. sayılı takip dosyasında birleşen davacı ... tarafından 5.400,00 TL ödeme yapıldığı, bu ödemelerden 3.900,00 TL'nin 27.07.2013, 1.500,00 TL'sinin 05.09.2013 tarihinde işleyecek faizle iadesinin gerektiğinin belirtildiği; alınan ve hükme elverişli görülen rapora göre dava ve takibe konu kredilerin tamamının davalı ...'in imzası bulunmayan 10.02.2011 tarihli 750.000,00 TL limitli genel kredi sözleşmesi kapsamında kullandırıldığı anlaşılmakla davalı ...'in kendi kefaleti bulunmayan sözleşme kapsamında kullandırılan krediden ötürü sorumlu tutulamayacağı, öte yandan birleşen davada asıl davanın davalısı birleşen dosyanın davacısı ...'in dava ve takibe konu kredilerin kullandırıldığı genel kredi sözleşmesinde kefalet imzası bulunmadığı halde takip dosyasında 5.400,00 TL ödeme yaptığı, ödemenin asıl dava dosyasının davacısına iadesi gerektiği, her ne kadar davalı bankaca açılan davada menfi tespite yönelik arabuluculuk başvurusu yapılmasına rağmen istirdat istemine ilişkin olarak arabuluculuk başvurusu bulunmadığı iddia edilmiş ise de, dosya kapsamına göre davacı yanın takip dosyasından ötürü borçlu bulunmadığının tespiti ile bu dosyaya ödemiş olduğu miktarın
 tahsiline yönelik olarak birleşen davanın açıldığı, bilindiği üzere menfi tespit davasında borçlunun borçlu olmadığının anlaşılması halinde borçlu olunmayan kısım belirtilmek suretiyle olumsuz tespit hükmü kurulacağı, menfi tespit davasının istirdat davasına dönüştüğü hâllerde dahi olumsuz tespit hükmü kurulması gerektiği, bu nedenle talebin zorunlu arabulucuğa tabi olmadığı, bununla birlikte kötü niyet tazminatına hükmedilebilmesi için borçlu aleyhine başlatılan icra takibinin haksız olmasının yanı sıra kötü niyetli olarak başlatılması gerektiği, somut olayda ise davacı banka ile dava dışı şirket arasında birden fazla genel kredi sözleşmesi imzalandığı, dava dışı şirketin kullanmış olduğu krediyi ödememesi üzerine alacağın tahsiline yönelik olarak icra takibinin yapıldığı gibi davacının davalı aleyhine icra takibi başlatmakta haksız ise de, kötü niyetli olduğuna ilişkin davalı tarafça herhangi bir iddia ve delil sunulmadığından davalı yanın kötü niyet tazminatı talebinin reddine karar verilmesi gerekirken yazılı şeklide hüküm kurulmuş olmasının hatalı olduğu ve hükmün bu yönden kaldırılmasına karar verilmesi gerektiği gerekçesiyle, asıl davada davacı birleşen davada davalı
 vekilinin istinaf başvurusunun kısmen kabulü ile, İlk Derece Mahkemesi kararının kaldırılmasına, asıl davanın reddine, kötü niyet tazminat isteminin reddine; birleşen davanın kısmen kabulü ile Ankara 14.
@@ -118,6 +128,8 @@ vekilinin istinaf başvurusunun kısmen kabulü ile, İlk Derece Mahkemesi karar
 Asıl davaya yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061602800)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine senede dayalı icra takibi başlattığını, senette müvekkili şirkete atfen tek imzanın bulunduğunu, müvekkili şirketin şirket yetkilerinin aynı anda atacağı çift imza ile temsil ve ilzam edilebileceğinden takip konusu senet nedeniyle davalı şirkete herhangi bir borcun bulunmadığını belirterek, müvekkilinin senet ve takip nedeniyle borçlu olmadığının tespitine ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -137,12 +149,14 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/1197 K.
 
-Davacı vekili dava dilekçesinde özetle; müvekkili hakkında davalı tarafından Diyarbakır İcra Müdürlüğünün 2021/97506 E. sayılı dosyası ile kambiyo senetlerine özgü icra takibine girişildiğini, müvekkilinin 11.06.2021 tarihinde 06 CAP 614 plaka sayılı aracı davacıya ait olan Bulut Oto isimli galeriden 240.000 TL karşılığında satın aldığını, aracın kredi borcunun olması nedeniyle tescil işleminin yapılamadığını, ancak aracın müvekkiline teslim edildiğini, oto satış mukavelesine ek olarak içeriği boş bırakılmış kambiyo senedinin müvekkiline imzalattırıldığını, aracın devir işleminin yapılamaması nedeniyle müvekkilinin aracı, davalının talebi üzerine Şerafettin Arpa isimli kişiye teslim ettiğini, buna rağmen davalı tarafın müvekkilinin imzaladığı boş senedi doldurmak suretiyle müvekkili aleyhine icra takibine başladığını, davalı hakkında bedelsiz senedin icraya konulması nedeniyle suç duyurusunda bulunulduğunu belirterek müvekkilinin davalı tarafa borçlu olmadığının tespitine, Diyarbakır İcra Müdürlüğünün 2021/97506 E. sayılı dosyasında ihtiyati tedbir kararı verilerek icra veznesine girecek paranın davalıya ödenmemesine ve haksız icra takibinin durdurulmasına, alacağın %20'sinden
-aşağı olmamak kaydıyla kötü niyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911991700)
+
+Davacı vekili dava dilekçesinde özetle; müvekkili hakkında davalı tarafından Diyarbakır İcra Müdürlüğünün 2021/97506 E. sayılı dosyası ile kambiyo senetlerine özgü icra takibine girişildiğini, müvekkilinin 11.06.2021 tarihinde ... plaka sayılı aracı davacıya ait olan Bulut Oto isimli galeriden 240.000 TL karşılığında satın aldığını, aracın kredi borcunun olması nedeniyle tescil işleminin yapılamadığını, ancak aracın müvekkiline teslim edildiğini, oto satış mukavelesine ek olarak içeriği boş bırakılmış kambiyo senedinin müvekkiline imzalattırıldığını, aracın devir işleminin yapılamaması nedeniyle müvekkilinin aracı, davalının talebi üzerine ... isimli kişiye teslim ettiğini, buna rağmen davalı tarafın müvekkilinin imzaladığı boş senedi doldurmak suretiyle müvekkili aleyhine icra takibine başladığını, davalı hakkında bedelsiz senedin icraya konulması nedeniyle suç duyurusunda bulunulduğunu belirterek müvekkilinin davalı tarafa borçlu olmadığının tespitine, Diyarbakır İcra Müdürlüğünün 2021/97506 E. sayılı dosyasında ihtiyati tedbir kararı verilerek icra veznesine girecek paranın davalıya ödenmemesine ve haksız icra takibinin durdurulmasına, alacağın %20'sinden aşağı olmamak kaydıyla
+kötü niyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
 
-Davalı vekili cevap dilekçesinde özetle; davanın konusunun bonodan kaynaklı menfi tespit davası olması nedeniyle görevli mahkemenin asliye ticaret mahkemesi olduğunu, yetkili mahkemenin ise icra takibinin yapıldığı yer mahkemesi ve davalının yerleşim yeri mahkemesi olduğunu, müvekkilinin davacı ile araç satış sözleşme protokolü ve bono imzaladığını, sözleşme imza altına alındıktan 3 gün sonra Şerafeddin Arpa tarafından sözleşmenin kefil sıfatıyla imzalandığını ve davacının araç satış bedelini ödedikten sonra devrin yapılması için 14.06.2021 tarihinde vekaletname ile satış yetkisinin Şerafeddin Arpa'ya verildiğini, vade geldiğinde davacının sözleşmede belirtilen 240.000 TL tutarındaki araç bedelini ödemediğini, araç bedelinin ödenmesini ya da aracın kendilerine teslim edilmesini istediklerini, müvekkilinin ne arabasına ne de alacağına kavuşamadığı için Diyarbakır İcra Dairesinin 2021/97506 Esas sayılı dosyasıyla kambiyo senetlerine özgü icra takibi başlatıldığını, davanın konusunun icra takibine konu mezkur bono olduğunu savunarak davanın reddini ve davacı borçlu aleyhine % 40 oranında kötü niyet tazminatına hükmedilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; davanın konusunun bonodan kaynaklı menfi tespit davası olması nedeniyle görevli mahkemenin asliye ticaret mahkemesi olduğunu, yetkili mahkemenin ise icra takibinin yapıldığı yer mahkemesi ve davalının yerleşim yeri mahkemesi olduğunu, müvekkilinin davacı ile araç satış sözleşme protokolü ve bono imzaladığını, sözleşme imza altına alındıktan 3 gün sonra ... tarafından sözleşmenin kefil sıfatıyla imzalandığını ve davacının araç satış bedelini ödedikten sonra devrin yapılması için 14.06.2021 tarihinde vekaletname ile satış yetkisinin ...'ya verildiğini, vade geldiğinde davacının sözleşmede belirtilen 240.000 TL tutarındaki araç bedelini ödemediğini, araç bedelinin ödenmesini ya da aracın kendilerine teslim edilmesini istediklerini, müvekkilinin ne arabasına ne de alacağına kavuşamadığı için Diyarbakır İcra Dairesinin 2021/97506 Esas sayılı dosyasıyla kambiyo senetlerine özgü icra takibi başlatıldığını, davanın konusunun icra takibine konu mezkur bono olduğunu savunarak davanın reddini ve davacı borçlu aleyhine % 40 oranında kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
 
@@ -153,6 +167,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868142800)
 
 Davacı vekili, müvekkili aleyhine yapılan takibin hukuki dayanaktan yoksun bulunduğunu, davalıya bir borcun bulunmadığını, ödemelerin tamamının yapılmasına rağmen ağır kusurlu biçimde senedin takibe konu edildiğini belirterek menfi tespit isteminin kabulü ile davalı aleyhine kötüniyet tazminatına karar verilmesini ve ayrıca takibin durdurulması yönünde tedbir kararı verilmesini talep etmiştir.
 
@@ -171,6 +187,8 @@ Bu dava sonucunda, borçlunun borçlu olmadığının anlaşılması halinde bor
 Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf kanun yolu başvurusunun HMK 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun bulunmasına …
 
 ## Yargıtay 11. HD 2022/3737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793314900)
 
 Davacı vekili; davalı tarafın müvekkili hakkında Ankara 2.
 

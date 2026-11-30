@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144052700)
+
 Davacı vekili dava dilekçesinde özetle; 10.05.2023 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacının idaresindeki ... plakalı araca tamamen kusurlu olarak çarpması sonucunda meydana gelen kazada davacının yaralandığını, yüzüne aldığı darbe nedeniyle tüm dişlerinin kırıldığını, diş tedavisi nedeniyle pek çok masraf yaptığını, davacının bir kısım tedavi giderleri Devlet hastanesince karşılanmış ise de kaza geçirdiği tarihten tamamen iyileşinceye kadar geçen sürede pek çok masraf yaptığını, iyileşme giderleri çok kapsamlı olduğundan belgelenmesinin mümkün olmadığını, davalı tarafça davacıya herhangi bir ödeme yapılmadığını, sigorta şirketine başvurudan ve arabuluculuk görüşmesinin sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10,00 TL tedavi giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davacının tedavi gideri talebinin trafik poliçesi teminatı kapsamında olmadığından davanın reddinin gerektiğini, tedavi giderinin sağlık gideri teminatı kapsamında olduğunu ve sağlık gideri teminatının ise SGK'nın sorumluluğunda bulunduğunu, sigorta şirketinin sorumluluğunun sigortalısının kusuru oranında olduğunu, sorumluluğa ilişkin kusur oranlarının tespit edilmesi için konusunda uzman bilirkişi aracılığıyla inceleme yapılması gerektiğini belirterek davanın reddini savunmuştur.
@@ -40,6 +42,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 
 
 ## Antalya BAM 4. HD 2024/1512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111437800)
+
 Davalı ... vekilinin cevap dilekçesinde özetle; davacının tazminat talebinin zamanaşımına uğradığını, .... plakalı aracın müvekkili şirket nezdinde karayolları zorunlu mali mesuliyet sigortası kapmasında sigortalı olduğunu, manevi tazminat hususunda müvekkili şirketinin herhangi bir sorumluluğunun bulunmadığını, sigorta şirketinin sigortalasının kusurlu oranında tazminat ödemesi yapmakla yükümlü olduğunu, müvekkili şirket sigortalısı bulunan ... plakalı aracın dava konusu kazanın meydana gelmesinde kusuru bulunduğunun ispat edilmesi gerektiğini, davacının maluliyet oranının hesaplanması gerektiğini, müvekkili şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -53,6 +57,8 @@ Maluliyet raporu yönüyle; sürekli ve kalıcı işgöremezlik tespiti noktası
 
 ## İstanbul BAM 8. HD 2023/2152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982370800)
+
 Ayrıca kural olarak ileride yapılması zorunlu tedavi giderlerinin önceden istenmesi de mümkündür.“Estetik zarar” olarak nitelendirilebilecek tedavi gideri niteliğindeki yapılması zorunlu estetik ameliyat giderlerinin de bu kapsamda değerlendirilmesi gerekmektedir.Davacı vekilinin, maddi tazminata ilişkin talebini de açıkladığı 30/03/2018 tarihli celsede; manevi tazminat taleplerinin 250.000,00 TL olduğunu, bilirkişi raporu doğrultusunda davacının yüzündeki sabit iz ile ilgili olarak yaklaşık iki ameliyat olması gerekeceğinden toplamda 5.000,00 TL ameliyat gideri talebinde bulunduğunu, motosikletin pert olmasından kaynaklı maddi tazminat taleplerinin davalılardan .... A.Ş ve ... Sİgortadan tahsilini talep ettiklerini, ameliyat gideri masrafını ise SGK'nın da dahil edilmesiyle birlikte diğer üç davalıdan da tahsili talebinde bulunmuştur.Tedavi yalnızca tam sıhhate kavuşma için değil kısmen de olsa yapılacak tıbbi müdahale ile iyileşme sağlanmasının mümkün olduğu hallerde zorunlu ise insanın bedensel ve ruhsal sağlığı için gereklidir.
 
 Görüldüğü üzere bilirkişi raporunda davacının yüzündeki sabit izlerin kısmen de olsa yapılacak tıbbi uygalamalar ile giderilebileceğinin değerlendirildiği göz önüne alınarak davacının yüzündeki izlerin kısmen de olsa giderilmesi bedensel ve ruhsal sağlığı bakımından zorunlu olduğundan hükmedilen 4.000,00-TL tedavi gideri davacının ileride yapacağı estetik ameliyat giderine ilişkin olup dava tarihinden önce yürürlüğe giren ve 2918 sayılı Karayolları Trafik Kanunu'un 98. maddesinde değişiklik yapan 6111 sayılı Kanun'un 59. maddesi ve geçici 1. maddesi gereği, trafik kazasından kaynaklanan tedavi giderlerinden Sosyal Güvenlik Kurumu sorumlu ise de Sosyal Güvenlik Kurumu, tüm tedavi giderlerinden değil, sözkonusu madde kapsamında kalan belgeli tedavi giderlerinden sorumlu olduğundan ve belgeli olmayan tedavi giderlerinden ve Kanun kapsamında olmayan tedavi giderlerinden SGK sorumlu olmayıp, sigorta şirketi ile araç işleteni ve sürücüsünün sorumluluğu devam ettiğinden bilirkişi incelemesi yapılmasına gerek görülmemiş, estetik amaçlı ameliyat gideri yönünden SGK aleyhine açılan davanın; istinaf ve temyiz yasa yoluna başvuranların sıfatlarına göre kazanılmış haklar gözetilmek suretiyle,
@@ -61,6 +67,8 @@ reddine karar vermek gerekmiştir.Dairemizce daha önce verilen 2018/2304 Esas, 
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca 1/Dairemizin 2018/2304 esas - 2020/3813 karar sayılı ve 26/11/2020 günlü kararının Yargıtay 4. Hukuk Dairesi'nin 2021/14169 esas - 2023/4963 karar sayılı ve 05/04/2023 günlü ilamında bozma sebebi sayılan hususlar hariç olmak üzere diğer yönlerden kesinleştiğinden, kesinleşen hususlarda yeniden karar verilmesine yer olmadığına, 2/4.000,00-TL ameliyat giderinden oluşacak maddi tazminatın davalılardan ... A.Ş dışındaki diğer davalılar olan ... , ... Tic A.Ş'den 13/09/2012 tarihinden itibaren işleyecek yasal faizi ile müştereken ve müteselsilen tahsili ile davacıya verilmesine, bu hususta SGK'ya yöneltilen davanın reddine …
 
 ## İzmir BAM 20. HD 2022/1907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851120200)
 
 Davacı vekili dava dilekçesinde özetle; davalı ...
 
@@ -84,6 +92,8 @@ Davalı .... Şti. vekili ve ... Sigorta A.Ş. vekilinin istinaf itirazlarının
 
 ## İstanbul BAM 44. HD 2022/1669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841300000)
+
 Davacının program kapsamında davalı doktor tarafından yapılan estetik operasyon sonucunda vücudunda istemediği/ beklemediği sonuçların çıkması sebebiyle psikolojisinin bozulduğu, resim ve görüntülerinin de yayımlanması ile kişilik haklarına saldırıda bulunduğu iddiasında olduğu, bu durumdan dolayı elem ve ızdırap duymuş olduğu, bu hususların 6098 Sayılı Türk Borçlar Kanununun 49 vd maddelerinde düzenlenen haksız fiillerden doğan borç ilişkisi kapsamında olduğu, 5846 Sayılı FSEK kapsamında bir dava olmadığı, davacı tarafın dava dilekçesine 5846 Sayılı FSEK 84. maddesini yazmasının bizatihi görevli mahkemenin Fikir ve Sanat Eserler Hukuk Mahkemesi görev alanına girmesine sebep oluşturamayacağı, kaldı taraflar arasındaki 05/11/2018 günlü sözleşmenin irdelenmesi gerektiği, bu sözleşmenin de 5846 Sayılı FSEK kapsamında bir sözleşme olmadığı, taraflar arasındaki davada 5846 Sayılı FSEK kapsamından kaynaklanan bir hakkın varlığı, yokluğu veya tecavüze ilişkin bir uyuşmazlık olmayıp, davacının kişisel hesabındaki fotoğrafın izinsiz yayını sebebiyle kişilik hakları kapsamında manevi tazminat talebinde bulunulduğu, davacının kişisel hesabındaki fotoğrafının eser niteliğinde olmadığı
 anlaşılmakla uyuşmazlığın genel hükümler çerçevesinde asliye hukuk mahkemesinde görülüp sonuçlandırılması gerektiğinden ilk derece mahkemesinin görevsizlik kararının hukuka uygun olduğu anlaşıldığından davacı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir. Dava dosyasındaki tarafların beyan ve anlatımları, davacı ile davalılar arasında düzenlenen belgeler ile hukuki ilişki, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki şekilde hüküm kurulmuştur.
 
@@ -91,11 +101,13 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## Bursa BAM 13. HD 2022/1102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809973500)
+
 Davalı ...Ş. vekili cevap dilekçesinde, 26/04/2016 tarihinde Karayolları Trafik Kanununda değişiklik yapıldığını, müvekkili kuruma dava açılmadan önce gerekli belgelerle başvuru yapılması şartı getirildiğini, gerekli evraklarla başvuru yapılmadığını, müvekkilinin Zorunlu Mali Mesuliyet Sigortası kapsamında sorumlu olduğunu, tedavi giderlerinin Sosyal Güvenlik Kurumu tarafından karşılanması gerektiğini, kazanç kayıpları ile manevi tazminat taleplerinin poliçe teminatı kapsamı dışında /olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
 
-Mahkemece, davacıların maddi tazminat talebinin kabulü ile, 40.160,00-TL'nin davalı ... yönünden dava tarihi olan 10/01/2017 tarihinden, diğer davalılar yönünden kaza tarihi olan 25/05/2015 tarihinden işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine, davacıların manevi tazminat talebinin kısmen kabulü ile, davacı Ece Su Poyraz için 20.000,00-TL, davacı ... için 2.500,00-TL, davacı ... için 2.500,00-TL olmak üzere toplam 25.000,00-TL manevi tazminatın kaza tarihi olan 25/05/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ...'dan alınarak davacılara verilmesine, davacıların manevi tazminat taleplerinin davalı ... yönünden reddine, karar verilmiştir.
+Mahkemece, davacıların maddi tazminat talebinin kabulü ile, 40.160,00-TL'nin davalı ... yönünden dava tarihi olan 10/01/2017 tarihinden, diğer davalılar yönünden kaza tarihi olan 25/05/2015 tarihinden işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine, davacıların manevi tazminat talebinin kısmen kabulü ile, davacı ... için 20.000,00-TL, davacı ... için 2.500,00-TL, davacı ... için 2.500,00-TL olmak üzere toplam 25.000,00-TL manevi tazminatın kaza tarihi olan 25/05/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ...'dan alınarak davacılara verilmesine, davacıların manevi tazminat taleplerinin davalı ... yönünden reddine, karar verilmiştir.
 
 …
 
@@ -106,6 +118,8 @@ Davacılar vekili istinafa cevap dilekçesinde, gerek Bursa 2. Asliye Ceza Mahke
 Dava konusu kazadan ötürü, davacı küçüğün estetik tedavi görmesinin gerekliliğinin Adli Tıp Uzmanı Dr. bilirkişinin denetime elverişli ve bilimsel olarak hazırlanmış raporu ile sabit olması ve tedavi bedelinin de doğru olarak hesaplandığı anlaşılmakla bu hususlara yönelik davalı vekilinin istinaf istemi yerinde bulunmamıştır.
 
 ## Ankara BAM 35. HD 2022/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833776200)
 
 Davacılar vekili dava dilekçesinde;
 05/11/2016 tarihinde ...’un yönetimindeki otobüs ile ...’nin sevk ve idaresinde olan aracın çarpışması sonucu otobüsün savrularak davacı ...’in sevk ve idaresinde olan araca çarptığını,diğer davacıların da davacı ...’ın eş ve çocukları olup kaza sırasında araçta bulunduklarını, davacı ...’ın aracının olayda ağır hasarlandığını,ekspertiz raporunda 3.824,11 TL hasar bedeli belirlendiğini belirterek araç hasarı,araç değer kaybı ve araç mahrumiyet bedeline ilişkin fazlaya dair hakları saklı kalmak kaydı ile şimdilik 4.000,00 TL maddi tazminatın kaza tarihi olan 05/11/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek müteselsilen tahsiline, ayrıca araç içerisinde bulunan davacıların kazada ruhsal sarsıntı geçirmeleri,manevi huzurlarının bozulması,davacı eş...’in alın ve ense bölgesinde yara izi oluşması davacı çocukların kaza nedeniyle manevi olarak zarara uğraması nedeniyle davacı anne baba için 5.000,00’er TL, davacı çocuklar için 3.000,00’er TL manevi tazminatın davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiş, 05/03/2018 tarihli açıklama dilekçesinde; davacı ...’ın aracında oluşan maddi zararlar için 1.750,00 TL, değer

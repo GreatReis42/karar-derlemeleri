@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041592200)
+
 Dava; hizmet sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 13. HD 2024/856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030819200)
+
 Dava, kur farkı alacağının tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ve takibin devamı taleplerine ilişkindir.
 
 …
@@ -47,6 +51,8 @@ bulunmadığından HMK'nın 353/1-a4 maddesi uyarınca ilk derece mahkemesi kara
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun USULEN KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesi'nin 15/10/2021 tarih ve 2019/618 Esas 2021/726 Karar sayılı kararının HMK'nın 353/1-a4 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019443400)
 
 Davalı vekilinin cevap dilekçesi ile; davacının bedelini talep ettiği hizmeti usulüne uygun olarak yerine getirdiğini ispat etmekle yükümlü olduğunu, faturanın kesilmiş olmasının hizmetin usulüne uygun olarak yerine getirildiğini kanıtlamayacağını, davacının taraflar arasındaki cari hesabı sona erdirmeden icra takibi başlattığını, TTK 97 maddesi uyarınca davacının takip tarihi itibariyle alacaklı olmadığını, alacağın varlığı ve vadesinin gelip gelmediğinin yargılamada ortaya çıkacağını, likit bir alacak olmadığı için icra inkar tazminatına hükmedilmesinin şartlarının oluşmadığını, müvekkilinin konkordato talep ettiğini, buna ilişkin davanın İzmir 2.
 
@@ -72,6 +78,8 @@ Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile İzmir 6. Asliye 
 
 ## Sakarya BAM 5. HD 2024/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026486000)
+
 Davalı vekili cevap dilekçesinde;
 Davacı şirket ile davalı müvekkili şirket arasında ticari emtianın imal ve satımdan kaynaklanan cari hesap ilişkisi olduğunu, cari hesap ilişkisine binaen taraflar arasında ihtilaf söz konusu olmuş ve davacı şirket davalı müvekkili şirket aleyhine haksız ve hukuka aykırı bir şekilde ilamsız icra takibi başlatmış olduğunu, söz konusu icra takibine ve borca itiraz etme zorunluluğu hâsıl olduğunu, davacı şirket vekili tarafından 12.10.2022 tarihinde mail vasıtasıyla davalı müvekkili şirkete ihtarname konulu yazılı bildirimin gönderilmiş olduğunu, işbu ihtarnamede davacı müvekkil şirketten sevk irsaliyesi ile teslim alınan ürünlerin bedelinin 45.579,10-Euro olduğunu ve söz konusu bedel muaccel olduğu için ihtarnamenin tebliğinden itibaren 7 gün içinde ödenmesini ihtaren bildirdiğini, mail vasıtasıyla davalı müvekkili şirkete gönderilen söz konusu ihtarnameye karşı iadeli taahhütlü posta yoluyla 28.10.2022 tarihinde ihtarnamenin keşide edildiğini, işbu ihtarname davacı şirkete 02.11.2022 tarihinde tebliğ edildiğini, borcun muaccel olmadığını, davacının edimlerini tam olarak yerine getirmediğini, davacının eksikleri nedeniyle müvekkili şirketin taahhütlerini da tam olarak yerine
 getiremediğini, müvekkili şirketi zarara uğrattığını, daha sonra davacı taraf usul ve yasaya aykırı bir şekilde iade faturası tanzim etmesine karşın söz konusu fatura tutarı kadar borç bakiyesi kaldığı iddiasıyla huzurdaki davayı ikame etmiş olması ve basiretli bir tacir gibi hareket etmemiş olması ve açıkça icra takibine itirazımıza rağmen aleyhe itirazın iptali davası açılması haksız ve hukuka aykırı olduğunu belirtilerek, davanın reddini, davacının kötü niyetle hareket ederek aleyhe icra takibi başlatması ve işbu davayı açması nedeniyle dava değerinin %20’sinden az olmamak kaydıyla kötü niyet tazminatı ödemeye mahkûm edilmesini, yargılama gideri ile vekâlet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
@@ -88,6 +96,8 @@ Tüm dosya kapsamı birlikte değerlendirildiğinde; davacı yüklenici, davalı
 ortadan kaldıran bir sonuç doğurmayacağı, belirtilen nedenlerle davacının davasında haklı olduğu, taraflar arasındaki kararlaştırmada teslimde gecikme halinde cezai şart uygulanacağına, cezai şart miktar ve oranına dair bir hüküm olmadığı gibi dava dışı iş sahibinin davalıya uyguladığı gecikme cezalarının davacıya yansıtılacağına dair bir düzenleme de bulunmadığından davalının gecikme cezası istemekte de haklı olmadığı, fatura kesinleşmiş olduğundan alacağın da likit olup icra inkar tazminatına hükmedilmesinde de isabetsizlik bulunmadığından mahkemece verilen kararda herhangi bir isabetsizlik bulunmamıştır.
 
 ## Ankara BAM 22. HD 2024/806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043839000)
 
 Davalı taraf cevap dilekçesi sunmamış, yargılamaya katılmamıştır.
 
@@ -109,6 +119,8 @@ Ankara 18.İcra Müdürlüğünün 2019/7085 Esas sayılı takip dosyasının ya
 
 ## İstanbul BAM 17. HD 2024/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051508000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; icra takip tarihinin 25/10/2018 tarihi olduğu, dava tarihinin 13/11/2018 olduğu, 25/10/2018 tarihinde vadeli 2 adet çekin davacıya teslim edildiği ancak 17.604,46 TL bedelli çekin vadesinde (20/11/2018) bankaya ibrazıyla ödemenin alındığı, yine 62.500,00 TL bedelli çekin de vade tarihinde (05/12/2018) ödeme yapıldığı, bloke tutarı olan 30.248,37 TL'nin 05/12/2018 tarihinde bloke edildiği anlaşılmakla harici ödemelerin hepsinin takip tarihinden ve dava tarihinden sonra yapıldığı, davalı taraf her ne kadar çeklerin takip tarihi itibariyle davacıya teslim edildiği konusunda savunma yapmış olsa da, çek ödeme aracıdır ancak davaya konu olaydaki çekte vade düzenlendiği ve vade günü bankaya ibraz edilip ödendiği, bu nedenle çeklerin fiili ödeme tarihinin dava tarihinden sonra olduğu, davanın açılmasından sonra yapılan ödemeler itirazın iptali davasında gözetilemeyeceği, İcra Müdürlüğünce infaz aşamasında dikkate alınması gerektiğini, davacının faturalardan dolayı takip tarihi itibariyle alacaklı olduğu, davalının hizmetin verilmediğine yönelik itirazının bulunmadığı ve faturalara TTK 21/2.
 
 …
@@ -119,6 +131,8 @@ tarihi olduğu belirtilmiştir. Somut davada, davalı tarafından davacıya veri
 Davacı tarafından düzenlenen vade farkı faturasının icra takibine konu edilmediğinden dava konusu olmadığı, yine davalı tarafın iskonto faturasının, iş bu davada takas, mahsup veya karşı dava olarak ileri sürülmediğinden, dava konusu olmadığı anlaşılmış, Mahkemece bu yönde herhangi bir değerlendirme yapılmamış olmasında bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 43. HD 2024/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036257200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren mahkemece talep hakkında yapılan inceleme ve değerlendirme sonunda 21.03.2024 tarihli ara karar ile "...Davacı vekili tarafından mahkememizce verilen 20/01/2023 tarih ve 2023/5 D. İş 2023/4 K sayılı ihtiyati haciz kararının UYAP üzerinden temini sağlanarak, kararın icrası için İstanbul ...
 
@@ -132,6 +146,8 @@ Maddesinde yer alan ilk derece mahkemelerinden verilen nihai kararlar ile ihtiya
 
 ## İstanbul BAM 13. HD 2024/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026606000)
+
 E. sayılı dosyasındaki alacak tutarından ( 66.680.00 Euro) tahsil edilmiş gibi hesaplamaya katılmış olsa da incelenen ticari defter kayıtlarında işbu icra dosyasından müvekkiline tahsilat yapıldığına ilişkin kayıt bulunmadığını, müvekkilinin dava konusu çekler üzerine davalı aleyhine önceden başlattığı bir icra takibi olmadığı için müvekkili şirketin davalıdan alacağı çek tutarlarıyla sabit olup bilirkişi raporunda sadece "davacının davalıdan 174.708,66 TL Euro alacağı olduğu ...." tespitine katıldıklarını ve bu tespit dışında müvekkilinin başkaca dosyalardan tahsilat yaptığına ilişkin tespitine kesinlikle katılmadıklarını, dolayısıyla yalnızca "davacının davalıdan 174.708,66 TL Euro alacağı olduğu ...." tespitinin esas alınması gerektiğini ancak taleple bağlılık ilkesi gereğince talepten fazlaya ilişkin karar verilemeyeceğinden talep doğrultusunda karar verilerek müvekkili şirketin tahsilde tekerrür olmamak kaydı ile davalıdan 149.970 Euro asıl alacağının bulunduğunun kabulü ile karar verilmesi gerekirken bu yöndeki talebin reddinin usul ve yasaya aykırı olduğunu, İleri sürerek istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının istinaf incelemesi sonucunda
 kaldırılmasına, vekalet ücretinin düzeltilmesine, yargılama giderleri ve vekâlet ücretinin karşı tarafa yüklenmesine karar verilmesini talep etmiştir. DAVALILARDAN ... TİC. LTD. ŞTİ VE ... VEKİLİ İSTİNAF DİLEKÇESİ İLE, davacı şirketçe kambiyo senetleri dayanak yapılarak ilamsız takip başlatılması ve itiraz üzerine itirazın iptali davası açılması tamamıyla kötü niyetli olup iflas eden s... ile müvekkillerinin zor durumundan yararlanmayı amaç edinildiğini, dosyanın diğer davalısı olan ...isimli şirket Bakırköy 4.Asliye Ticaret Mahkemesi 2010/132E ve Bakırköy ... İcra Dairesi ... numaralı iflas dosyası ile iflas etmiş olup davacı tarafça başlatılan hukuki sürecin takip etme yetisini yitirdiğini, oluşturulan İflas Masasınca da yargılamaya konu dava ve takipler takip edilmemiş olup hukuki olarak mağduriyet yaşatıldığını, senet tarihinden 7 yıl geçmesine rağmen ilamsız takip başlatıldığını, zaman aşımı itirazların yaptırdıklarını, Davacı şirket ile müvekkili davalılar arasında Beşiktaş ...
 
@@ -140,6 +156,8 @@ kaldırılmasına, vekalet ücretinin düzeltilmesine, yargılama giderleri ve v
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1- Davacı ... A.Ş. ve Davalılardan .... Ltd. Şti ile ...'in istinaf başvurusunun KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesinin 18/03/2021 tarih ve 2018/371 Esas - 2021/235 Karar sayılı kararının HMK'nın 353/1-a4 ve 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029365500)
 
 Raporda ayrıca 13.10.2016 ve öncesi döneme ilişkin tespit yapıldığı ve bu tarih sonrası taraflar arasındaki ilişkinin devam ettiği ve 29.12.2018 tarihi itibariyle davalı defterlerinde borç bulunmadığı belirlenmiştir. İtiraz üzerine alınan ek raporda, vade farkı faturasıyla ilgili aynı görüşler tekrar edilmiş ve tarafların mutabakatı ile borç miktarı USD olarak belirlenip bu miktarın TCDD''ye davalı tarafından bildirilmesinden ve alacağın tahsil edilmesinden sonra vade farkı faturası düzenlenmesini doğru olmadığı, kaldı ki düzenlenen faturanın 25.10.2016 tarihli ihtarla iade edildiği belirlenmiştir.
 Ancak 13.06.2016 tarihli temlik ödemesinden sonra davalı tarafından düzenlenen 13.10.2016 tarihli 20.071,92 USD ( 61.943,95 TL), 17.10.2016 tarihli 18.074,14 USD ( 55.800,00 TL), 17.10.2016 tarihli 7.746,70 USD ( 23.954,35 TL) ve 25.10.2016 tarihli 2.938,00 USD ( 10.021,61 TL) olmak üzere toplam 48.830,96 USD karşılığı dört adet faturanın her iki taraf defterlerinde kayıtlı olması nedeniyle bu faturalar temlik sebebiyle fazladan tahsil edilen tutarlarda mahsup edilebileceği belirtilerek, temlikle fazladan tahsil edilen 63.634,10 USD'den temlik sonrası davalının dört adet fatura alacağı olan 48.830,96 USD'nin mahsubu ile fazladan 14.803,14 USD'nin tahsil edildiği belirlenmiştir. Mahkemece bu rapor esas alınarak bu miktarın TL karşılığı olan 39.678,89 TL yönünden itirazın iptaline karar verilmiştir.

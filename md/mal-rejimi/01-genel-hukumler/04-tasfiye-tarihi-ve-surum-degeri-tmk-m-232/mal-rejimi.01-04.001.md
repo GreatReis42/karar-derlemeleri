@@ -209,7 +209,7 @@ Somut olayda 4 nolu meskenin bozmadan önce verilen karara en yakın tarihteki s
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648196500)
 
-Ayrıca mahkemece, 34 U 3023 plakalı araç için 2002 yılı değeri üzerinden katılma alacağına hükmedilmiş ise de, aracın edinilmiş mal olduğu, mal rejiminin sona erdiği tarihte mevcut bulunduğu, dolayısıyla aracın tasfiye tarihindeki sürüm değerinin belirlenerek katılma alacağına hükmedilmesi, hüküm verirken temyiz edenin sıfatı ve usuli kazanılmış haklarının gözetilmesi gerekirken, yazılı şekilde karar verilmesi de doğru olmamıştır.
+Ayrıca mahkemece, ... plakalı araç için 2002 yılı değeri üzerinden katılma alacağına hükmedilmiş ise de, aracın edinilmiş mal olduğu, mal rejiminin sona erdiği tarihte mevcut bulunduğu, dolayısıyla aracın tasfiye tarihindeki sürüm değerinin belirlenerek katılma alacağına hükmedilmesi, hüküm verirken temyiz edenin sıfatı ve usuli kazanılmış haklarının gözetilmesi gerekirken, yazılı şekilde karar verilmesi de doğru olmamıştır.
 
 ## Yargıtay 8. HD 2019/11377 K.
 

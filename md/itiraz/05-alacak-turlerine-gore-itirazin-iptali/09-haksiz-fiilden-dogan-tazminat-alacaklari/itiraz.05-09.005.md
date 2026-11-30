@@ -176,6 +176,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 4. HD 2026/1167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197640800)
+
 Dava; Haksız fiil hukuksal sebebine dayalı alacak talebine ilişkin açılmış olan icra takibine vaki itirazın iptali ile icra inkar tazminatı talebine ilişkindir.29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2 madde hükmü gereğince miktar ve değeri 3.000,00 TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, dava açılış tarihi itibariyle kesinlik sınırı 40.000,00 TL'ye çıkartılmıştır.Bu durumda, davacının istinaf talebine konu olan 21.896,63 TL miktar itibariyle kesin olup, verilen karara karşı yasa yolu kapalı bulunmaktadır.Buna göre, talebin reddine ilişkin hükmün, ilk derece mahkemesindeki davanın açıldığı tarih itibarı ile öngörülen kesinlik sınırının altında kaldığı, ilk derece mahkemesince verilen kararın kesin nitelikte olduğu, dolayısıyla istinaf edilmesinin mümkün olmadığı anlaşıldığından, davacı vekilinin istinaf dilekçesinin 6100 Sayılı HMK'nın 341/2., 346/1. ve 352/1-b. maddeleri gereğince reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Konya BAM 3. HD 2026/1164 K.

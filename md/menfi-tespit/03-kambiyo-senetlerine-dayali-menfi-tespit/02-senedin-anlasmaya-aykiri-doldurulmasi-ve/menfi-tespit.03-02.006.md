@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2026/308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201463600)
+
 Davalı vekili cevap dilekçesinde özetle; davacı-borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, (2022/3878 - Manisa 1. İcra Dairesi - İcra Dosyası) öncelikle dava dilekçesinde belirtilen iddialarının tümünün geçersiz olduğunu, kambiyo senetleri illetten mücerret senetler olduğunu asıl borç ilişkisinden bağımsız bir borcu ifade ettiğini, davaya konu somut olayda imzaların Borçlu-Davacıya ait olduğunu, gerçek bir kambiyo borç ilişkisini içerdiğini, dava dilekçesinde bahsedilen İzmir 17.
 
 …
@@ -61,6 +63,8 @@ Taraflar arasında, 2004-2008 yılları arasında ticari ilişki bulunduğu ve t
 
 ## İstanbul BAM 16. HD 2026/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192337200)
+
 MAHKEME KARARI: İstanbul ... Asliye Ticaret Mahkemesi.../06/2024 tarihli 2022/... E. - 2024/... K. sayılı kararıyla; "...Menfi tespit davasında davacı borçlunun senetteki ihdas nedenini değiştirmesi (taliletmesi) durumunda ispat yükü davacı borçlu üzerindedir. İnkar edilmeyen ve fakat başka bir nedenle hukuki ilişkinin geçersizliğine yahut son bulduğuna dair iddialarla açılan menfi tespit davasında ispat yükü davacı borçluya aittir. Hata, hile, tehdit, bedelsizlik, ödeme, ibra, takas, avans, teminat iddiasının davacı borçlu tarafından ispat edilmesi gerekir. Kambiyo senedi hamiline karşı kötü niyetli iktisabın ispatından evvel, lehtar yönünden bedelsiz olduğunun senede karşı senetle ispat kuralı çerçevesinde davacı borçlu tarafından ispatı gerekir. Kısaca senedin anlaşmaya aykırı doldurulduğunu iddia eden davacı borçlunun iddiasını ispat etmesi gerekir. Dosyada bulunan taraf beyanları, soruşturma ve kovuşturma dosyalarındaki taraf ve tanık beyanları göz önüne alındığında davacının aksine iddialarını ispat edecek dosya içerisinde başkaca bir delil ve belge mevcut değildir. Bu nedenlerle, davacı tarafın ispat edilmeyen davasının reddine..." karar verildiği görülmüştür.
 
 …
@@ -68,6 +72,8 @@ MAHKEME KARARI: İstanbul ... Asliye Ticaret Mahkemesi.../06/2024 tarihli 2022/.
 Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 355/1 ve 353/1-a-3 maddesi gereğince, İSTANBUL ... ASLİYE TİCARET MAHKEMESİ'nin .../06/2024 tarihli 2022/... E. - 2024/... K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2026/115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196812700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin davalıdan 4.000,00 TL borç para aldığını ve karşılığında davalıya boş senet verdiğini, ilerleyen süreçte davacının borcunu ödediğini, ancak davalının senedi iade etmediğini ve boş senede 98.000,00 TL yazmak suretiyle Elmadağ İcra Müdürlüğü’nün 2018/3079 Esas sayılı dosyası ile icra takibi başlattığını, davacının davalıya herhangi bir borcunun olmadığını belirterek, icra takibi nedeniyle borçlu olunmadığının tespiti ve takibin iptali ile icra dosyasına yatırılan 27.139,07 TL'nin ödeme tarihlerinden itibaren işleyecek avans faiziyle birlikte istirdadına karar verilmesini talep etmiştir.
 
@@ -86,6 +92,8 @@ Dava, açığa imzalı olup, eksik unsurları anlaşmaya aykırı doldurulmak su
 
 ## İstanbul BAM 16. HD 2026/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188660000)
+
 MAHKEME KARARI: İstanbul 12.Asliye Ticaret Mahkemesi 14/05/2024 tarihli 2022/783E. - 2024/379K. sayılı kararıyla; "...Toplanan delillere göre dosyanın bir bütün olarak incelenmesi neticesinde: Davacı yanın da kabulün olduğu üzere, dava ve takip konusu senet, davacı yanca tanzim edilerek davalı yana verilmiştir.
 Tüm dosya kapsamında tarafların yazılı ve sözlü beyanları ve senet üzerinden yapılan incelemede, davacının beyaza imza niteliğinde senet düzenleyerek davalı yana verdiği, senedin metninden takip konusu senedin teminat için verildiğine dair bir kaydın mevcut olmadığının anlaşıldığı ve yine senet metninden teminat kaydının mevcut olduğu anlaşılmasa da taraflar arasında akdedilmiş bir sözleşme ve bu sözleşme gereğince verilmiş bir teminat mektubunun mevcudiyetinin ispat yükü üzerinde olan davacı yanca ispatlanamadığı, bu noktada senede karşı senetle ispat kuralı gereğince yazılı bir belge sunulamadığı gibi, tarafların boşanmalarının kesinleşmesinden sonra dava konusu senetlerin düzenlendiğinin anlaşıldığı bu sebeple davacının tanık dinletme talebinin reddi gerektiği, davacının verilen sürede yemin metni sunmayarak bu delile dayanmaktan vazgeçmiş sayıldığı, dolayısı ile ispat yükü üzerinde bulunan davacının iddialarını ispat edemediği sübut bulduğundan davacının sübut bulmayan davasının reddine..." karar verildiği görülmüştür.
 
@@ -99,6 +107,8 @@ KARAR: Mahkemece, davacılar vekili her ne kadar .. tarihli protokol metnine day
 
 ## Ankara BAM 22. HD 2025/1701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188786200)
+
 Mahkemece; bononun teminat olarak verildiğine dair yazılı bir delil sunulmadığı gibi, senet metninde de, teminat senedi olduğuna ilişkin herhangi bir ibare bulunmaması karşısında kambiyo senetleri ile bunların düzenlenmesine temel teşkil eden asıl borç ilişkisinden soyut bir borç oluşturmakla senedi elinde bulunduran kişinin ayrıca alt ilişkiyi ispatlamak zorunluluğu bulunmadığı, davacı tarafça da asıl borç ilişkisi iddiası ispatlanamadığı gerekçesiyle davanın reddine karar verilmiş, hükme karşı davacı vekilince istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -110,6 +120,8 @@ Davacı vekili; dava dosyasına sunulan, ... Altyapı ve ... Gayrimenkul ortakl�
 Dava, taşeronluk sözleşmesi kapsamında dava dışı şirkete teslim edilen teminat senedinin anlaşmaya aykırı doldurulduğu ve teminat fonksiyonunun kalmadığı bedelsiz kaldığı iddiasına dayalı menfi tespit istemine ilişkindir.
 
 ## İstanbul BAM 44. HD 2025/1665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185781500)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin 75 yaşında eşi ölmüş, yalnız yaşayan bir kadın olduğunu, muris eşi ...'tan müvekkiline ve iki kızı ve oğluna çok sayıda değerli hisseli taşınmaz ile iki adet villa olduğunu, oğlu... miras hukuku kapsamında bu villaların kendisine ait olduğu iddiası ile Büyükçekmece 2. Asliye Hukuk Mahkemesi'nin 2019/522 esas sayılı dosyası ile dava açtığını, müvekkilinin uzun zamandır Antalya'da kızı ...ile birlikte yaşadığını, davalının müvekkili aleyhine Büyükçekmece 1.
 
@@ -126,6 +138,8 @@ Usûl ve yasaya uygun Bakırköy 1. Asliye Ticaret Mahkemesi'nin 13/04/2023 tari
 
 ## İstanbul BAM 16. HD 2025/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187214900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili, davalılardan Ülkü'ye miras olarak kalan Alibey Mah. Fevzi Çakmak Cad. ... Silivri İstanbul adresinde kain dükkanının 15.04.2013 tarihinde, yine davalı ... ile birlikte hissedarı olduğu ...
 
 …
@@ -141,6 +155,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## Ankara BAM 22. HD 2025/1640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185243800)
+
 Mahkemece; tarafların dava konusu bononun keşidecisi ve lehdarı olmaları hasebiyle tarafların temel ilişkiye ilişkin şahsi defileri ileri sürebilecekleri, davacı tarafından aracın rent a car olarak kiralandığının dosyaya sunulan sözleşme, ödeme faturası, tamir faturası, PTS kayıtları ile ispatlandığı, dava konusu aracın kiralandığının sabit olduğu, davacının dava konusu aracın arızalandığının sabit olduğu, fakat davacının dava konusu aracı tamir ettiğinin de dosyaya sunulan faturadan anlaşıldığı, davalının araç arızasına ilişkin ne kadar masraf yaptığına dair dosyaya delil ibraz edilmediği, bu haliyle davalının alacağının bulunup bulunmadığının irdelenemediği, araç için 15.000,00TL peşinatın ödendiği, kalan tutarın ödenip ödenmediğinin irdelenemediği, aracın davacı tarafından tamir ettirilip, çalışır vaziyette teslim edildiği gerekçesiyle davanın kabulüne davacının senet nedeniyle borçlu olmadığının tespitine karar verilmiş, hükme karşı davalı vekilince istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -152,6 +168,8 @@ Davacı eldeki davada, dava dışı şirket ile araç kiralama sözleşmesi imza
 Dava konusu senedin üzerinde teminat kaydı bulunmamaktadır. Bu itibarla eldeki davanın bedelsizliğe dayalı ve senedin anlaşmaya aykırı doldurulduğu iddiasına dayalı menfi tespit davası olduğu dosya kapsamı ile sabittir.
 
 ## İstanbul BAM 16. HD 2025/1586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187259700)
 
 Davacılar vekili dava dilekçesinde özetle; İstanbul 14. İcra Müdürlüğü ... E. dosyasında alacaklı olan şirketin borçlu gözüken dava dışı ...
 
@@ -213,6 +231,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 22. HD 2025/1225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178912600)
+
 Mahkemece; davaya konu icra takibinin dava dışı 3. kişi tarafından ödenmesine bağlı olarak haricen tahsil suretiyle infaz edilmesi ve davacının iddiasına konu banka teminat mektubunun bankaya iade edilmesi karşısında davanın konusuz davanın açıldığı tarih gözetildiğinde davalı banka haklı olduğu harç ve diğer yargılama giderlerinin davacı üzerinde bırakılmasına ve davalı lehine vekalet ücretine hükmedilmesine karar verilmiş, hükme karşı davacı vekilince istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -224,6 +244,8 @@ Davacı vekili; müvekkilinin davalı bankaya borcu bulunmadığını senette bo
 Uyuşmazlık, icra takibine dayanak senedin davalı banka tarafından anlaşmaya aykırı doldurulup doldurulmadığı, senedin davacının aldığı teminat mektubunun teminatı olup olmadığı, senet teminat senedi ise davacının dava tarihi itibarıyla alacağının bulunup bulunmadığı, davacının dava konusu icra takibi ile talep edilen alacaktan sorumlu olup olmadığı hususundan kaynaklanmaktadır.
 
 ## İstanbul BAM 13. HD 2025/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160337300)
 
 NOT: -Şubede yapılan incelemelerde teslim alınan ‘’Banka içi kredi tebliğ belgeleri’’ve ‘’Kredilerin Ekstreleri’’ dosyamız içeriğine klase edilmiştir.- Önceki bilirkişi heyet raporunda krediler ile ilgili olarak alternatifli hesaplamalar yapıldığı üzere, işbu raporda hesaplamaya yer verilmemiştir." yönünde mütalaada bulunulduğu görülmüştür.Bilirkişi raporunda bahsi geçen kredi tebliğ formu celbedilmiş, incelenmesinde ...'ye müteselsil kefil alınacağının yer aldığı, ancak kefillere ilişkin bir bilginin ve yine teminat senedi alınacağına dair bir ibarenin olmadığı görülmüştür.Yargılama kapsamında toplanan tüm delillerin değerlendirilmesi sonucunda; Davacı tarafın iddiaları takibe konu senedin sonradan doldurulduğu, senedin teminat senedi olduğu ve borcun ödenmesi nedeniyle konusuz kaldığı hususlarında toplanmaktadır.
 Senedin vade tarihinin anlaşmaya aykırı doldurulduğu iddiası ancak yazılı delille ispatlanabilir olup, dosya kapsamında bu hususu ispatlar yazılı delil mevcut olmadığı, yukarıda anılan CBS dosyasında verilen takipsizlik kararı ile senedin sonradan doldurulmadığı hususunda artık kesinleşmiş bir karar bulunduğu, yine banka kayıtlarında senedin alınma tarihinin belirli olmadığı, bu haliyle davacının iddiasını ispatlayamadığı görülmekle senet vade tarihinin sonradan doldurulmadığı kabul edilmiştir.

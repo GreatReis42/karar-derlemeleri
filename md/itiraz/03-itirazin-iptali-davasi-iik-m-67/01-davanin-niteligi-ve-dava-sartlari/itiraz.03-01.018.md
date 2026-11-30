@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2022/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735942400)
+
 2018/1001 K. sayılı dosyasında yangının çıkmasına sebep olan davacıya karşı dava açtığını, belirtilen dosyada yapılan yargılamada yangının davacının kusuru ile çıktığının tespit edildiğini, huzurdaki davada ise kusur araştırması yapılmadan hatalı karar verildiğini, müvekkil ile davalı arasında eser sözleşmesi bulunduğundan müvekkiline fatura tebliğ edilmesinin eser sözleşmesinin gereğinin ifa edildiği anlamına gelmediğini, davacının ücrete hak kazanabilmesi için eseri tamamlandığını ispat etmesi gerektiğini, ayrıca eser sözleşmelerine ilişkin itirazın iptali davalarında icra inkar tazminatına hükmedilmesinin de mümkün olmadığını, mahkemece olay yerinde keşif yapılmadan, gerekçeli ve denetime elverişli bilirkişi raporu alınmadan sadece davacı tarafın soyut iddialarına itibar edilerek karar verilmesinin hatalı olduğunu belirterek istinaf başvurusunda bulunmuştur. Dava, taraflar arasında eser sözleşmesinden kaynaklı bakiye iş bedelinin tahsili için yapılan takibe itirazın iptali davasıdır. Davacı yüklenici, davalı ise iş sahibidir. Davalı takipte yetkiye ve borca itiraz etmiş, takip durmuştur.
 Mahkemece davalının icra müdürlüğünün ve mahkemenin yetkisine yaptığı itiraz taraflar arasındaki sözleşme ilişkisinin reddedilmediği, para alacağının alacaklının ikametinde talep edilebileceği gerekçesi ile reddedilmiştir. Somut olayda davalının ikametgahı Güngören/İSTANBUL ( Bakırköy Adliyesi Yetki sınırları içinde), işin ifa edildiği yer Lüleburgaz olup, takip yetkisiz İstanbul (Çağlayan Adliyesi) Adliyesinde yapılmıştır. Eser sözleşmesinden kaynaklanan uyuşmazlıklarda dava davalının ikametgahı, sözleşmenin ifa yeri veya varsa sözleşme ile yetkili kılınan mahkeme (icra daire) de açılması gerekir.Para borçları götürülecek borçlar olması nedeniyle alacaklının ikametgahında da dava açılabileceğine ilişkin kabul sadece ödünç (karz) akdine dayalı para borçlarında geçerli olup, Yargıtay 15.Hukuk Dairesi bunun eser sözleşmesinden kaynaklanan taleplerde uygulanmayacağını içtihat etmiştir.
 
@@ -32,6 +34,8 @@ Yargıtay 15 HD'nin yerleşik kararları gözetildiğinde eser sözleşmelerinde
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 8. Asliye Ticaret Mahkemesi'nin 12/11/2018 tarih ve 2015/668 Esas, 2018/1079 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2022/156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815610800)
 
 Dava, taraflar arasındaki ""mutfak tezgahı ve paneli" yapımına ilişkin eser sözleşmesi kapsamında düzenlenen fatura alacağının tahsili için başlatılan icra takibine yapılan itirazın iptali talebine ilişkindir.
 
@@ -45,6 +49,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davalı vekilinin ist
 
 ## İstanbul BAM 15. HD 2022/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726372800)
+
 Asliye Ticaret Mahkemesinin 2019/836 Esas sayılı dosyası ile sözleşme konusu işin gereği gibi yapılmamasından oluşan zararların tahsili ve sözleşmenin feshi istemli olarak dava açıldığı belirtilmiş olup, mahkeme dosyası ile tespiti istenilen hususların anılan dosyada yapılacak yargılamada da tespit edileceği; HMK'nun 106/2 maddesinde tespit davası açanın kanunlarda belirtilen istisnai durumlar dışında bu davayı açmakta hukuken korunmaya değer güncel bir yararı bulunması gerektiğinin belirlendiği ve hukuki yarar HMK'nun 114/h maddesinde dava şartlarından olduğu düzenlenmiş olup davacının tahsil talebi de bulunmadığından HMK 106/2 ve HMK 114/h maddesi gereğince eda davası açılabilecek hallerde tespit davası açılmasında hukuki yararının bulunmadığı, ayrıca İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile davacı aleyhine takip başlatıldığı, davacının itirazı üzerine İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2020/670 Esas sayılı dosyası ile itirazın iptali davasının açıldığı ve itirazın iptali yargılaması yargılaması devam ederken menfi tespit davası açıldığı, davacının diğer tespit istemlerinin ise İstanbul Anadolu 11.
 Asliye Ticaret Mahkemesinin 2019/836 Esas sayılı dosyası ile görülmekte olan dosya ile tespit edileceği gerekçesi ile davanın hukuki yarar dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir. Davacı vekili istinaf dilekçesi ile; taraflar arasında derdest olan İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2020/670 E ve yine İstanbul Anadolu 11.
 
@@ -55,6 +61,8 @@ Asliye Ticaret Mahkemesi'nin 2019/836 E. sayılı davaların talep sonuçları v
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 15/09/2021 tarih, 2021/65 Esas, 2021/906 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/83 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734550900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının, gayrimenkul alımı için davalı şirket hesabına gönderdiği 162.500- TL tutarlı bedelin taşınmazın satış işleminin gerçekleşmediği kanaatine varıldığını, davacının dava konusu edilen tutarları davalıya gayrimenkul satışına istinaden yatırdığını, taraflar arasında nakit gönderilmesi gereken başkaca bir ticari ilişkinin bulunmadığını, taraflar tacir olduklarından ilişkilerinde faiz esas olup, davalıya paranın gönderildiği tarih belli olduğunu, buna göre temerrüt faizi tutarı 39.527,26-TL olduğunu, tüm bu nedenlerle davanın kabulü ile davalının itirazının iptali ile takibin 202.027,26.-Tl üzerinden devamına, takipten sonra asıl alacağa yasal faiz uygulanmasına, % 20 si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -68,6 +76,8 @@ Somut olayda ;davacı tarafından davalıya iki adet EFT ile 162.500-TL bedel ha
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 14. Asliye Ticaret Mahkemesi'nin 2019/556 Esas - 2021/837 Karar sayılı 05/10/2021 tarihli kararının, HMK.'nun 353(1)a-3 gereği KALDIRILMASINA; "Davanın …
 
 ## İstanbul BAM 3. HD 2021/2701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696327700)
 
 Maddesi “…(6) Duran takip hakkında, 2004 sayılı Kanunun ilgili hükümleri uygulanır. Sadece yetkiye itiraz hâlinde, alacaklı avukatı MTS üzerinden yetki itirazının kabulü seçeneğini seçerek, UYAP üzerinden entegre bilişim sistemleri vasıtasıyla borçlunun mal, hak veya alacağı olup olmadığını sorgulayabilir veya yetki itirazında gösterilen icra dairesinde haciz işlemlerini başlatabilir. Yetki itirazını kabul eden avukatın, icra dairesinde takibe devam edebilmesi için; MTS üzerinden “Yetki İtirazının Kabulü” seçeneğini seçerek işlem yapması ve varsa harçları ikmal etmesi zorunludur. Bu işlemleri tamamlaması durumunda MTS dosyası kapatılır. Takip talebinde belirtilen icra dairesinde haciz işlemlerinin başlatılabilmesi için bu dairenin bağlı bulunduğu mahkemede yetki itirazının kaldırılması şarttır. Mahkeme, yetki itirazını dosya üzerinden inceleyip kesin olarak karara bağlar. Mahkemenin yetkili gördüğü icra dairesinde haciz işlemlerinin başlatılabilmesi için yeniden ödeme emri tebliği gerekmez. Yetki itirazı kaldırıldıktan sonra avukatın, icra dairesinde takibe devam edebilmesi için;
 MTS üzerinden “Yetki İtirazının Kaldırılması” seçeneğini seçerek işlem yapması ve varsa harçları ikmal etmesi zorunludur. …” şeklinde düzenlendiği, görüleceği üzere yönetmelikte borca itiraz durumunda 2004 sayılı Kanun hükümlerinin uygulanacağı; yetkiye itiraz durumunda sistem üzerinden yetki itirazının kabulü seçeneğinin seçileceğinin belirtildiği, yani hem borca hem de yetkiye itiraz durumunda izlenecek yolun düzenlenmemiş olduğu, hem yetki hem de borca itiraz durumunda takibin yetkili icra dairesine gönderilmesi gibi bir buton veya seçenek bulunmadığı, davalı tarafından yetkili icra müdürlüğü İstanbul olarak gösterildiği göz önünde bulundurularak İstanbul mahkemelerinde işbu davayı açma zaruretinin hasıl olduğu, İtirazın iptali davalarının 2004 Sayılı İcra İflas Kanununun 67.
@@ -105,6 +115,8 @@ Somut uyuşmazlıkta, davacı \*\*\*\*\*\*\*\*\* Tarafından davalı aleyhine Ad
 
 ## İstanbul BAM 16. HD 2021/1614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682598400)
+
 G E R E K Ç E: İtirazın iptali talepli davada, mahkemece icra takibinde alacaklı olarak adi ortaklığın gösterildiği, iş ortaklığını oluşturan şirketler yerine iş ortaklığı adına takip başlatılmasının usulsüz olduğu ve takibe konu çeklerin zamanaşımına uğraması nedeniyle kambiyo vasfı yitirildiğinden, avalistin sorumluluğuna gidilemeyeceği, davalının pasif husumetinin de bulunmadığı gerekçesiyle, davanın dava şartı yokluğundan reddine karar verilmiştir. Adi ortaklığın, tüzel kişiliği bulunmadığı için fiil ehliyeti ve taraf ehliyeti bulunmamaktadır. Adi ortaklık tarafından açılacak davalar ve icra takipleri bakımından, adi ortaklığı oluşturan kişilerin TBK’nun 638. maddesi uyarınca taraf olarak birlikte hareket etmeleri yani, adi ortaklığa ilişkin davaların ve takiplerin ortakların hepsi tarafından birlikte ikame edilmesi veya ortakların tamamının taraf olarak yer alması gerekir. Kısaca adi ortaklığın taraf olduğu hukuki işlem ve eylemlerde dava açma ehliyeti elbirliği mülkiyeti kuralları gereğince (6098 Sayılı TBK'nun 638., TMK'nun 702. maddeleri) mecburi dava arkadaşı olarak bütün ortaklar tarafından birlikte kullanılması gerekir.
 Taraf ehliyeti 6100 sayılı HMK 'nun 114/ 1-d maddesi uyarınca dava şartlarından olup yine aynı yasanın 115/1 maddesi gereğincede kamu düzenine ilişkin olduğundan taraflarca ileri sürülmese dahi kendiliğinden gözönüne alınması gerekir. Davacılar vekilinin dava dilekçesinde; adi ortaklık ve adi ortaklığı oluşturan şirketlerin ticaret unvanlarını gösterdiği ve vekaletnamelerini ibraz ettiği anlaşılıyorsa da, icra takibinde sadece adi ortaklığın alacaklı olarak gösterildiği 6098 Sayılı TBK 630/1 maddesi gereğince Kanunda ve ortaklık sözleşmesinde aksine hüküm bulunmadıkça, yönetici ortaklar ile diğer ortaklar arasındaki ilişkiler vekalet sözleşmesine tabi olduğundan ve vekilin idare hakkı olağan işlerle sınırlı olduğundan, icra takibi başlatma hakkının ise olağan işlerden olmadığı, (TBK 504/3 maddesinde vekilin özel olarak yetkili kılınmadıkça dava açamayacağına ilişkin hüküm) icra takibindeki alacaklı tarafa ilişkin eksikliğin, HMK 124. Madde kıyasen uygulanarak düzeltilemeyeceği kanaatiyle, usulüne uygun olarak başlatılmış icra takibi bulunmadığından mahkemece davanın usulden reddi kararı yerindedir.
 Davacılar vekili istinaf dilekçesinde; davalı tarafça zamanaşımı itirazının itirazın iptali davasında ileri sürülemeyeceğini, TBK 161. Madde gereğince borçlu tarafça zamanaşımı definde bulunulmadıkça mahkemece borcun zamanaşımına uğradığının doğrudan gözetilemeyeceğini ileri sürmüştür. Davalı vekilinin süresinde ibraz ettiği cevap dilekçesinde takibe konu çekin zamanaşımına uğradığını ileri sürdüğü, zamanaşımına uğramış ve kambiyo vasfını yitirmiş çekte davalının avalist olduğu ve borçlu sıfatının bulunmadığı anlaşıldığından, mahkemece bu husus gözetilerek sonuç olarak, davalı borçlu hakkında usulüne uygun olarak başlatılmış takip bulunmadığından, HMK 114/2, 115/2 maddeleri uyarınca dava şartı yokluğundan davanın usulden reddi kararının yerinde olduğu kanaatiyle, davacılar vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
@@ -114,6 +126,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 …
 
 ## İstanbul BAM 16. HD 2021/1592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680581600)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince Dairemizin kaldırma kararı neticesinde yapılan yargılama sonucunda; "Mahkemece davacıya HMK 84/1-b maddesi uyarınca teminat yatırması noktasında kesin süre verilmiş, verilen süre içerisinde teminatı yatırmadığı, bu hususun da dava şartı olduğu" gerekçesiyle davanın usulden reddine karar verildiği anlaşılmıştır.
 
@@ -141,6 +155,8 @@ HMK'nun 353/1.a-4 maddesi uyarınca Antalya 3. Asliye Ticaret Mahkemesi'nin 26/0
 
 ## İstanbul BAM 12. HD 2021/1441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685729700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece alınan bilirkişi raporunda taraflar arasındaki 5 yıllık ticari ilişki irdelenerek taraflar arasında mal siparişine ilişkin yazılı kayıt usulü bulunmadığı, önceki yıllar fatura ve sevk irsaliyelerinden davalının açık talimatı olmadan üçüncü kişilere mal teslimi yaptığı ve davalının bu teslimlerin bedellerini ödediği ve bu şekilde bir teamül oluştuğu değerlendirilerek 67.561,68-TL üzerinden itirazın iptaline ve takibin devamına takip tarihinden itibaren asıl alacağa %10 yasal faiz uygulanmasına, alacağın %20' si oranında inkar tazminatının davalılardan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -155,6 +171,8 @@ AVM imzasına teslim edildiği anlaşılmaktadır. Davalı şirket , icra takibi
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun KABULÜNE, İstanbul 13. Asliye Ticaret MAhkemesil'nin 2017/308 Esas-2018/1054 Karar, 23/11/2018 tarihli kararının HMK.'nın 353(1)b-2 maddesi gereği KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/1293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701110200)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davaya esas icra dosyasında gönderilen ilk ödeme emrinin İstanbul 25. İcra Hukuk Mahkemesinin 2019/195-788 E-K sayılı kararı ile iptal edildiği, kararın istinaf edilmesi sonucu İstanbul BAM 23.
 

@@ -130,7 +130,7 @@ Alacaklılar temyiz başvurularında; Bölge Adliye Mahkemesi kararının kira s
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873462900)
 
-Davalı borçlu ... ve Eyüp Derundere'nin takibe dayanak kira sözleşmesinde garantör olduğunun anlaşıldığı, garantörün hukuki statü olarak kefalet hükümlerine tabi olmadığı, davalıların kefaletinde TBK 583. maddede öngörülen şekil şartlarının bulunmadığı, davalı müteselsil kefillerin bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini sözleşmede kendi el yazılarıyla belirtmedikleri bu haliyle kefaletin geçerli olmaması nedeniyle bu davalılar açısından itirazın kaldırılması talebinin reddine karar verilmesi gerektiği,…
+Davalı borçlu ... ve ...'nin takibe dayanak kira sözleşmesinde garantör olduğunun anlaşıldığı, garantörün hukuki statü olarak kefalet hükümlerine tabi olmadığı, davalıların kefaletinde TBK 583. maddede öngörülen şekil şartlarının bulunmadığı, davalı müteselsil kefillerin bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini sözleşmede kendi el yazılarıyla belirtmedikleri bu haliyle kefaletin geçerli olmaması nedeniyle bu davalılar açısından itirazın kaldırılması talebinin reddine karar verilmesi gerektiği,…
 
 ## Yargıtay 3. HD 2022/3726 K.
 

@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2013/36273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55234000)
+
 Takip dayanağı bono TTK'nun 688. maddesindeki unsurları taşıyan kambiyo senedi niteliğindedir. Bu senetteki vade tarihi nazara alındığında TTK. 661. maddesinde öngörülen üç yıllık zamanaşımı süresi dolduktan sonra takip başlatıldığı görülmüştür. Alacaklının kambiyo senedi vasfındaki bu bonolar ile ilgili genel haciz yolu ile takip yapması TTK 690. maddesi göndermesiyle bonolarda da uygulanması gereken aynı kanunun 661. maddesini bertaraf edemez. Bir başka anlatımla zamanaşımı gerçekleşen bono için genel haciz yolu ile takip yapılması halinde dahi uygulanacak zamanaşımı süresi üç yıl olduğundan ve borçluda zamanaşımı itirazında bulunduğundan mahkemece bono yönünden itirazın kaldırılması isteminin reddine karar vermek gerekirken bu husus gözetilmeksizin itirazın kaldırılması yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/30780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53935900)
 
 Somut olayda, alacaklının çeke dayalı olarak genel haciz yoluyla takibe başladığı, borçlunun yasal sürede borca itiraz ettiği görülmektedir. Her ne kadar borçlu itirazında alacağın zamanaşımına uğradığını iddia etmemiş ise de, itirazın kaldırılmasına ilişkin yargılama sırasında zamanaşımı itirazını da ileri sürmüştür. Yukarıda açıklandığı üzere, zamanaşımı itirazı, senet metninden anlaşılan itiraz sebeplerinden olduğundan, takibe itiraz dilekçesinde yer almasa da, İİK.nun 63.maddesi gereğince, itirazın kaldırılması aşamasında ileri sürülmesi halinde incelenmesi zorunludur.
 
@@ -35,6 +39,8 @@ Takip dayanağı çekin 16.01.2012 takip tarihi itibariyle TTK'nun 726. maddesi 
 SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2013/30435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54152100)
 
 Alacaklı tarafından çeke dayalı olarak genel haciz yoluyla ilamsız icra takibine başlanıldığı, örnek 7 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede icra dairesine verdiği dilekçe ile borca itiraz ettiği, alacaklının itirazın kaldırılması istemi ile yaptığı başvurunun ise icra mahkemesince borçlunun itirazını İİK’nun 68.maddesinde yazılı nitelikte belge ile ispatlayamadığı gerekçesiyle kabulüne karar verildiği anlaşılmıştır.
 
@@ -45,6 +51,8 @@ Alacaklı tarafından çeke dayalı olarak genel haciz yoluyla ilamsız icra tak
 SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile 30.04.2013 tarih, 2013/11053 E-16478 Karar sayılı bozma kararının kaldırılmasına …
 
 ## Yargıtay 12. HD 2013/22945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52481000)
 
 Alacaklının takip talebine eklediği belgenin para borcuna veya teminat verilmesine dair ilam olması halinde icra memurunun borçluya örnek 4-5 nolu icra emri tebliğ etmesi yasal zorunluluktur. Alacaklının talebi üzerine ya da kendiliğinden ilamsız icra takiplerine ilişkin ödeme emri göndermesi açıkça yasanın emredici hükmüne aykırı olacaktır.
 
@@ -57,6 +65,8 @@ O zaman elinde ilam olan bir alacaklı bu kadar avantajlar var iken neden ilams�
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2013/13033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536563000)
 
 Dava, itirazın kaldırılması ve %20 icra tazminatı istemine ilişkindir.
 
@@ -74,6 +84,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/5833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404519500)
+
 Dava, kira alacağının tahsiline yönelik icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -89,6 +101,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 6. HD 2013/2358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655112000)
+
 Karara ve takibe esas alınan 24/11/2005 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesi hususunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacılar 19/01/2011 tarihinde başlattıkları haciz ve tahliye istemli icra takibi ile 2007,2008,2009 yılları ile 2010 yılına ait kira paralarının tahsilini talep etmişlerdir. Davalı ödeme emrinin tebliği üzerine süresinde borcu bulunmadığını belirterek itiraz etmiş, yargılamada takibe konu dönemlerin kira bedellerinin ve hatta müteakip yılların kira bedellerinin ödendiğini davacıların 2015 yılına kadar olan kira paralarını ödemesi karşılığında makbuz verdiğini savunarak 11/06/2009 tarihli ve 16/06/2009 tarihli ödeme belgelerini ibraz etmiştir. Davacılardan ... tarafından imzalanmış ödeme belgesindeki imza davacı tarafından inkar edilmemiş, ancak ödeme belgelerindeki rakamlarda tahrifat yapıldığı iddiası üzerine bilirkişi incelemesi sonucu belgelerdeki rakamlarda tahrifat yapıldığı tespit edilmiştir.
 Mahkemece "16/09/2009 tarihli belge başlıklı belgelerdeki imzalara davacı tarafça itiraz edilmediği sadece 1.000 TL ve 500 TL alındığına dair belgenin davacıdan alınarak davalıya verildiği ve belgelerin davalı tarafından mevcut hale getirildiğinin iddia edildiği imzalı belgenin anlaşmaya aykırı doldurulduğunun yazılı belgeyle ispatlanması gerektiği her iki belgedeki toplam alınan miktar ile hangi dönem için ne miktar alındığını belirten miktarların uyumlu olduğu bu nedenle kira bedellerinin ödendiğinin kabulü gerektiğinden itirazın kaldırılması talebinin reddine ve temerrüt oluşmadığı gerekçesiyle davanın reddine” karar verilmiştir.
 Dar yetki ile yargılama yapan İcra Mahkemesi ödeme belgesindeki tahrifata ilişkin iddiaları inceleyemeyeceğinden bu nedenle uyuşmazlık yargılamayı gerektirdiğinden davanın reddine karar verilmesi gerekirken mahkemece yazılı gerekçe ile davanın reddine ve davalı lehine icra tazminatına karar verilmesi doğru değil ise de, bu yanlışlığın giderilmesi için kararın bozulup yeniden yargılama yapılmasında yarar görülmediğinden mahkeme kararındaki icra inkar tazminatına ilişkin 1.bent 2.cümlesinin kaldırılması suretiyle sonucu itibariyle doğru olan red kararın 6100 sayılı HMUK.ya 6217 sayılı …
@@ -96,6 +110,8 @@ Dar yetki ile yargılama yapan İcra Mahkemesi ödeme belgesindeki tahrifata ili
 Kanunla eklenen geçici 3.maddesi uyarınca değiştirilmiş bu gerekçe ile DÜZELTİLEREK ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenlerden alınmasına …
 
 ## Yargıtay 6. HD 2012/7875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559659900)
 
 Davacı vekili dava dilekçesinde, davalı şirketin taşınmazda 24.08.1984 tarihli kira sözleşmesi ile kiracı olduğunu, sözleşmeden doğan alacakları için ... 1.İcra Müdürlüğünün 2009/8680 sayılı dosyasında icra takibi yaptıklarını, ödeme emrinin davalıya tebliğ edilmesi üzerine borcun tamamına itiraz ettiklerini belirterek, haksız itirazın kaldırılmasına, takibin devamına, kiralananın tahliyesine ve %40 icra inkar tazminatına karar verilmesini istemiştir. Davalı şirket vekili ise takibe yapılan itirazı tekrar ettiklerini, taraflar arasındaki sözleşmenin salt bir kira sözleşmesi olmadığını, yap-işlet ve devret modeli karma bir akit olduğunu, ortada 6570 Sayılı Kanun gereğince yapılmış bir sözleşme bulunmadığından örnek 13 gönderilemeyeceğini belirterek davanın reddini savunmuştur.
 
@@ -107,6 +123,8 @@ Takibe dayanak yapılan ve karara esas alınan 24.08.1984 başlangıç tarihli v
 SONUÇ: Davalı vekilinin karar düzeltme isteminin kabulü ile yukarıda açıklanan nedenlerle Dairemizin 16.02.2012 gün ve 2011/13921 - 2012/2229 sayılı onama ilamının kaldırılarak, mahalli mahkemece verilen 2009/1406 Esas - 2011/940 Karar sayılı ilamının BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/2662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054441600)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine itirazın kaldırılması istemine ilişkindir.
 
@@ -120,6 +138,8 @@ SONUÇ: Yukarıda 2 nolu bentte yazılı nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/15356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060603100)
+
 Takibe dayanak yapılan ve karara esas alınan 1.11.2007 başlangıç tarihli 1 yıl süreli yazılı kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı tarafından bu sözleşmeye dayanılarak 23.2.2011 tarihinde başlatılan icra takibinde 2010 yılı Şubat ayı ile 2011 yılı Şubat ayları arasına ait 5.788 TL kira farkı alacağının tahsili istenilmiştir. Ödeme emrinin 1.3.2011 tarihinde tebliği üzerine davalı borçlu 7.3.2011 tarihinde borcu bulunmadığından bahisle itiraz etmiş, yargılama sırasında da 21.5.2011 tarihli ödeme belgesi ibraz etmiştir. Davalı tarafından sunulan 21.5.2011 tarihli davacı ...’in imzasını taşıyan ödeme belgesinde “21.5.2011 tarihine kadar kiracıdan herhangi bir fark yada kira alacağının olmadığı” beyan edilmekte olup, davacı tarafından da söz konusu belgeye karşı çıkılmamıştır.
 Mahkemece her ne kadar icra takibinin 23.2.2011 tarihinde başlatıldığı, sunulan ödeme belgesinin ise 21.5.2011 tarihli olduğu, 30 günlük süre içerisinde ödeme olmadığından bahisle itirazın kaldırılmasına, takibin devamına ve tahliyeye karar verilmiş ise de, esasen davalı tarafından sunulan ödeme belgesine davacı tarafından da karşı çıkılmamış olmakla borcun bulunmadığının kabulü gerekir. Ayrıca, borçluya ör:13 ödeme emri 1.3.2011 tarihinde tebliğ edilmiştir. İhtarlı ödeme emrinde otuz günlük yasal ödeme süresi verilmiş olup, İ.İ.K. 269/1 maddesinin göndermesi ile uygulanması gereken B.K.’nun 260. maddesindeki otuz günlük süre beklenilmeden 21.3.2011 tarihinde icra mahkemesinde açılan dava ile tahliye isteminde bulunulmuştur. Bu durumda mahkemece, itirazın kaldırılması ve tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde davanın kabulüne karar verilmesi doğru değildir.
 
@@ -128,6 +148,8 @@ Mahkemece her ne kadar icra takibinin 23.2.2011 tarihinde başlatıldığı, sun
 SONUÇ: Yukarıda yazılı nedenlerle temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/14501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059981600)
 
 Dava, davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla başlatılan tahliye istekli icra takibine davalı borçlunun itirazı üzerine itirazına kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
@@ -143,6 +165,8 @@ SONUÇ:Kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/2380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058328200)
+
 Davacı tarafından 23.1.2010 tarihinde tahliye istekli olarak başlatılan icra takibinde 15.10.2009 tarihli kira bakiyesi olarak 210,00 TL nın tahsili istenilmiştir. Ödeme emrinin 26.1.2010 tarihinde tebliğ edilmiş olmasına rağmen yasal süresi içerisinde itiraz edilmemiş olması nedeniyle icra mahkemesinden tahliye isteminde bulunulmuştur. Davalı ise yasal süre geçtikten sonra 3.2.2010 tarihli itiraz dilekçesinde ve yargılama sırasındaki savunmasında takip konusu ayın kira parasının 1.400 TL olduğunu, aynı ayın kira parası için daha önce de ...
 
 …
@@ -154,6 +178,8 @@ Davacı tarafından 23.1.2010 tarihinde tahliye istekli olarak başlatılan icra
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/30728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57050900)
 
 İhtiyati haciz kararını alan alacaklı bu kararı İİK.un 261. maddesi uyarınca 10 günlük süre içerisinde icra ettirir ve İİK.un 264/1. maddesi uyarınca yasal 7 günlük süre içerisinde genel haciz yolu ile takibini başlatması gerekir.Bu yasal süre içerisinde takibe geçilmez ise alınan ihtiyati haciz kararı kendiliğinden kalkar.Borçlu bu takibe karşı süresiiçerisinde icra müdürlüğüne itirazda bulunur ise bu itiraz ile takip duracağı için alacaklı yasal süre içerisinde duran takibin devamını sağlayabilmek için icra mahkemesinde itirazın kaldırılmasını ister, şayet bu istem icra mahkemesince rededilir ise reddin tebliği tarihi itibarı ile 7 günlük süre içerisinde alacak davası açar ise ihtiyati haciz devam eder aksi halde ihtiyati haciz düşer.Yukarıda belirttiğimiz gibi yasa koyucu bunu genel haciz yolu ile yapılan takibe ilişkin olarak bu yasal düzenlemeyi yapmıştır.Somut olayımızda yapılan takip kambiyo senetlerine mahsus haciz yolu ile başlatılmış olup alınan ihtiyati haczin devamlılığını sağlıyan bu takip icra mahkemesince iptal edilmiş olup ihtiyati haczin dayanağı kalmadığından ihtiyati haciz düşer.Zira,kambiyo senetlerine özgü yol ile yapılan takipte itiraz İİK.un 169. maddesi
 uyarınca takibi durdurmayacağı için İİK.un 264/2. maddesinde belirtilen prosedürün bu takipte uygulanması düşünülemez …
@@ -167,6 +193,8 @@ durdurmayacaktır. Bu nedenle 18 kez değiştirilmiş olan İİK.unda 168. 169.1
 
 ## Yargıtay 12. HD 2010/19635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67322100)
+
 Takip konusu çek, takip tarihinde zamanaşımına uğramış olmakla birlikte, borçlu tarafından zamanaşımı def'i ileri sürülmemiştir. Kaldı ki, takip öncesi zamanaşımı itirazı da yasal 7 günlük süreye tabidir. Bilindiği üzere zamanaşımı itirazını mahkeme re'sen gözönüne alamaz. Bu nedenle borçlu ................. takip konusu çekten kaynaklanan borcu, diğer borçlu ........................ ödediği anlaşılmakta ise de, bu durum, çek elinde bulunduran son hamil ......................... karşı olan sorumluluğunu ortadan kaldırmaz. Zira kambiyo senetlerinde ödeme, en son hamile yapılır. Bu durumda itirazın kaldırılması isteminin mahkemece kabulü yerine reddi doğru değildir.
 
 Ayrıca kabule göre de, itirazın kaldırılması isteminin reddi yerine takibin iptaline karar verilmesi de (İİK'nun md.68-3) doğru görülmemiştir.
@@ -174,6 +202,8 @@ Ayrıca kabule göre de, itirazın kaldırılması isteminin reddi yerine takibi
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2010/10224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061326400)
 
 11.2007 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira parasının 750.-TL olduğu ve her ayın ilk beş gününde her ay peşin olarak ödeneceği kararlaştırılmıştır.Sözleşmenin 19 maddesinde "bir kira ödenmediği takdirde gelecek kiralar muacceliyet kespeder.Gelecek kiraların tahsiline gidilir" şartı vardır.Bu şart geçerli olup tarafları bağlar.Davacı vekili 15.12.2008 tarihinde başlattığı icra takibi ile ödenmeyen 2008 yılı Kasım ve Aralık ayları ile sözleşmenin 19.maddesi gereğince muaccel olan dönem sonuna kadar kira paralarının tahsilini istemiştir.Ödeme emri davalıya 19.2.2009 tarihinde tebliğ edilmiş, ve davalı süresinde takibe itiraz etmiştir.
 Takibe konu 2008 Kasım ay kira parası 5.11.2008 tarihinde Kasım ay kirası olarak belirtilmek suretiyle 750.- TL, 18.12.2008 tarihinde de ay belirtmeden 750.- TL davacının YKB.Etiler şubesindeki hesaba yatırılmıştır.Her ne kadar davacı ay belirtilmeden 18.12.2008 tarihinde yatırılan kiranın 2008 Ağustos ay kirasına sayıldığını belirtmiş ise de dava dilekçesi içeriği ve banka ekstrasının incelenmesinde ve ödemelerin birbirini takip etmesi nedeniyle 18.12.2008 tarihinde ödenen 750.00 TL'nin 2008 Aralık ayı kira parası olduğunun kabulü gerekir.Mahkemenin kabulüde bu yöndedir.Sözleşmede aylık kira parasının en geç ait olduğu ayın ilk beş gününde ödeneceği kararlaştırılmıştır.Takibe konu 2008 Kasım ay kira parası 5.11.2008 tarihinde süresinde ödenmesine rağmen 2008 yılı Aralık ay kira parası ayın 5’in de süresinde ödenmeyip 18.12.2008 tarihinde geç ödendiğinden sözleşmenin 19.maddesine göre dönem sonuna kadar kira paraları muaccel hale gelmiştir.O nedenle muaccel olan aylar kira paraları için takip yapılmasında bir usulsüzlük bulunmamaktadır.Ödeme emrinin tebliğine rağmen yasal ödeme süresi içerisinde muaccel olan aylar kira paralarının ödendiğine dair yazılı belge sunulmadığından
@@ -183,6 +213,8 @@ SONUÇ:Hükmün yukarıda açıklanan nedenle BOZULMASINA ve istek halinde peşi
 
 ## Yargıtay 12. HD 2009/9851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68997300)
+
 İİK.nun 63. maddesi gereğince borçlu itirazın kaldırılması duruşmasında alacaklının dayandığı senet metninden anlaşılan itiraz sebeplerini ileri sürebilir.Zamanaşımı defi senet metninden anlaşılan itiraz sebepleri arasındadır.Somut olayda borçlu vekili ilk celsede sunduğu cevap dilekçesinde dayanak çekin 6 ay içerisinde takibe konulmadığını zamanaşımına uğradığını ileri sürmüştür.Yukarıda açıklanan yasa hükmünde herhangi bir süre öngörülmediğinden senet metninden anlaşılan itiraz sebeplerinin senedin ibraz edildiği celseye kadar ileri sürebileceğinin kabulü gerekir.
 
 O halde Mahkemece Borçlunun zamanaşımı definin incelenerek oluşacak sonuca göre bir karar vermek gerekir iken bu husus irdelenmeksizin alacaklı isteminin kabulü ile itirazın kaldırılmasına karar verilmesi isabetsizdir.
@@ -190,6 +222,8 @@ O halde Mahkemece Borçlunun zamanaşımı definin incelenerek oluşacak sonuca 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/19047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76025800)
 
 Borçluya dava ile ilgili olarak duruşma günü tebliğ edilmiş, borçlu duruşmaya gelmediği gibi başkaca senet metninden kaynaklanan zamanaşımı ve bunun gibi şikayet ve itirazlarını da ileri sürmemiştir. Mahkemece yaptırılan bilirkişi incelemesi sonucunda düzenlenen raporda takip konusu yapılan çekin takipten öncesi için zamanaşımına uğradığının belirtilmesi üzerine bu husus mahkemece de re'sen kabul edilerek çek yönünden itirazın kaldırılması isteminin reddine karar verildiği görülmüştür. Takipten önceki zamanaşımı itirazı yasal 7 günlük süreye tabi olup, borçlu bu itirazını icra mahkemesine bildirebileceği gibi senet metninden kaynaklandığından itirazın kaldırılması davasında ilk celsede bu itirazını ileri sürmesi de gerekir. Bu husus mahkemece re'sen incelenip karar verilecek şikayetlerden değildir. Somut olayda borçlunun yukarıda belirtildiği gibi herhangi bir zamanaşımı olmadığı anlaşıldığından bu çeke ilişkin olarak da itirazın kaldırılmasına karar vermek gerekirken reddine karar verilmesi isabetsizdir.
 

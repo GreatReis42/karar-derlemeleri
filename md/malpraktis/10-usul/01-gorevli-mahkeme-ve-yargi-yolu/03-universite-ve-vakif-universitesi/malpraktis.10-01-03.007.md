@@ -23,7 +23,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2014/155 K.
 
-Davacılar, sezaryen yöntemi ile doğum yaptırılan davacılardan Fatma Kolsuz'un karın kısmında gazlı bez unutulması nedeniyle ikinci kez ameliyat edildiğini belirterek, davalıların maddi ve manevi tazminat ile sorumlu tutulmalarını istemişlerdir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84077400)
+
+Davacılar, sezaryen yöntemi ile doğum yaptırılan davacılardan ...'un karın kısmında gazlı bez unutulması nedeniyle ikinci kez ameliyat edildiğini belirterek, davalıların maddi ve manevi tazminat ile sorumlu tutulmalarını istemişlerdir.
 
 Yerel mahkemece, Adli Tıp Kurumu'ndan alınan rapor sonuçlarına göre davalılardan A.. Y..’nın 4/8 oranda kusurlu olduğu benimsenerek, adı geçen davalının sorumlu tutulmasına karar verilmiştir.
 
@@ -36,6 +38,8 @@ Yerel mahkemece, Adli Tıp Kurumu'ndan alınan rapor sonuçlarına göre davalı
 S O N U Ç : Davalılardan A.. Y.. vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77245900)
 
 Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları tazminat davasıdır.
 
@@ -53,6 +57,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2000/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16117400)
+
 Yukarıda açıklandığı gibi,tedavide doktor kusuru bulunduğu iddiası ile üniversite idaresi ve gerçek kişi olan doktor birlikte dava edilmişlerdir. 2577 sayılı İdari Yargılama Usulü Kanunu hükümlerine göre idare mahkemelerinde ancak ilgili idare kurumu dava edilebilir.Bu yasal düzenlemeye göre gerçek kişiler aleyhine idare mahkemelerinde dava açılamaz. Bu durumda gerçek kişi doktor aleyhine açılmış olan davalı içinde görevsizlik kararı verilmiş olması doğru değildir. Mahkemece bu yön üzerinde durulmadan yazılı şekilde her iki davalı içinde görevsizlik kararı verilmiş olması bozmayı gerektirmiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
 
 …
@@ -60,6 +66,8 @@ Yukarıda açıklandığı gibi,tedavide doktor kusuru bulunduğu iddiası ile �
 SONUÇ : Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/3315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219075200)
 
 Davalılar vekilleri; yapılan tedavi ve uygulamaların doğru olduğunu, müvekkillerine atfedilecek bir kusur bulunmadığını savunarak davanın reddini istemişlerdir.
 
@@ -77,6 +85,8 @@ Karar düzeltme yoluyla incelenen karar, tarafların karşılıklı iddia ve sav
 
 ## Yargıtay 3. HD 2026/2829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216316300)
+
 Davacılar vekili; müvekkillerinden Mina'nın kısırlık tedavisi amacıyla tüplerinin açılması için davalı hastanede diğer davalı doktora muayene olduğunu, davalı doktorun tüplerin tıkalı olduğunu ve çocuk sahibi olabilmesi için tüplerinin ameliyatla açılması gerektiğini söylemesi üzerine, müvekkilinin 09.03.2017 tarihinde operasyona girdiğini ancak, davalı doktorun tüpleri hatalı olarak bağladığını ve bunu yaparken de müvekkilinin ince bağırsağını 0,5 cm kesmesi sonucu akut batın ve karın içi iltihabı zehirlenmesi oluşturarak hayati tehlike geçirmesine neden olduğunu, ayrıca müvekkilinin apandisinin de alındığını, operasyon ve buna bağlı gelişen tıbbi sorunların dosya özetine yazılmayarak suç delillerinin gizlenildiğini ve değiştirildiğini, ayrıca müvekkilinin hatalı ameliyat ve tedavilerinin bir sonucu olarak akciğerine pıhtı attığını, olay ile ilgili olarak davalı doktor hakkında ...
 
 …
@@ -89,6 +99,8 @@ tazminata hükmedilebilmesi için zarar görenin ağır bedensel zarara uğramas
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/1911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218926200)
 
 Davacı vekili; müvekkilinin göğsünde sertlik hissetmesi üzerine 22.06.2011 tarihinde davalı şirkete ait hastaneye başvurduğunu ve diğer davalı tarafından tetkiklerinin yapıldığını, mamografik incelemede sağ memede malin kriterler taşıyan kitlesel lejyon ve her iki aksiller bölgede benign görünümünde lenf nodları izlendiği belirtilerek histopatolojik tetkik önerildiğini, belirtilen histopatolojik tetkikler yapılmadan ve biyopsi alınmadan veya meme ultrasonu çekilmeden 23.06.2011 tarihinde sağ meme segmental mastektomi yapıldığını, operasyon sırasında cerrahi sınırları negatif geldiği ve aksiller ganglionları palpaple olduğu gerekçesiyle; level 1-2 aksiller diseksiyon yapıldığını, sol memedeki kistlerin eksize edildiğini, erken teşhis yerine acele teşhis ve tedavinin kanserin önlenmesi açısından gerekli olduğunu, müvekkiline alternatif tedavi yolları sunulmadan aceleyle cerrahi müdahale yapıldığını, bilgilendirildiğine dair onam formunun bulunmadığını, ameliyat sırasında frozen seksiyon yapıldığına ve bu safhada patolojik rapor alındığına dair herhangi bir bilgi ve belge olmadığını, gerekli dikkat ve özenin gösterilmemesi nedeniyle müvekkilinin beden ve ruh sağlığının bozulduğunu
 ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkilinden faturasız olarak elden alınan 12.000,00 TL'nin iadesini, sözleşmeye aykırılık nedeniyle 3.000,00 TL, beden zararı ve iş gücü kaybı nedeniyle 5.000,00 TL olmak üzere toplam 20.000,00 TL maddi ve 180.00,00 TL manevi tazminatın faizi ile birlikte davalılardan müştereken tahsilini talep etmiştir.
@@ -111,6 +123,8 @@ Mahkeme ve Yargıtay denetimine açık rapor alınarak sonucuna göre karar veri
 
 ## Yargıtay 3. HD 2026/1910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218925800)
+
 Davalı ...
 
 …
@@ -129,6 +143,8 @@ O halde, İlk Derece Mahkemesince; dosyada mevcut raporlar arasındaki çelişki
 
 ## Yargıtay 6. HD 2026/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231630800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin estetik ve sağlık açısından zorunlu olan ameliyatının, davalı üniversiteye ait hastanede, davalı doktorlar tarafından gerçekleştirildiğini, ameliyatın başarısız geçtiğini, ameliyat sonrası ciddi sağlık sorunları ile karşılaştığını, tekrar ameliyat olmak zorunda olduğunu, sağlık sorunları nedeniyle işsiz kaldığını, hem bedenen hem de ruhsal olarak büyük bir çöküş yaşadığını, depresyona girdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 250,00 TL geçici iş göremezlik, 250,00 TL kalıcı iş göremezlik, 250,00 TL tedavi ve hastane giderleri, 250,00 TL yeni operasyon, işsizlik, yol ücretlerinden kaynaklı giderler olmak üzere 1.000,00 TL maddi ve 70.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -146,6 +162,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 4. HD 2026/870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230859600)
+
 Davacı vekili dava dilekçesinde; davalı ...'in olay tarihinde ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalında görevli doktor, davalı ...'ın ise ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalı Başkanı olarak görevli olduğunu, 01.12.2005 tarihinde dava dışı ... isimli kişinin ...
 
 …
@@ -162,6 +180,8 @@ kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220277700)
+
 Bu açıklamalardan sonra somut olaya dönüldüğünde; taraflar arasında imzalanan 29.12.20 17... .12.2018 tarihli protokollerle burs alma kriterlerine uyan, davacı Üniversitenin Sağlık Bilimleri Üniversite ile Tıp Fakültesine kayıt yaptıran ve belirlenen not ortalamasının üzerinde başarısını sürdüren öğrencilere, yılda 9 ay süreyle ve fakültenin öğrenim süresi boyunca, belirli miktarda bursun davalı tarafından ödeneceği kararlaştırılmıştır. Protokollerde üniversite öğretim görevlilerinin davalıya ait hastanede çalışma şartı ile burs ödemelerinin öğrenciler tarafından da davalıdan talep edilebileceğine dair hüküm bulunmamaktadır. Protokollerde burs ödemelerinin ne şekilde yapılacağı belirtilmemiş ise de; dosyada mevcut evraklardan burs ödemelerinin öğrencilerin banka hesabına yapıldığı anlaşılmaktadır. Bu düzenlemeler karşısında protokollerin eksik üçüncü kişi yararına sözleşme niteliğinde olduğu anlaşılmaktadır.
 
 …
@@ -169,6 +189,8 @@ Bu açıklamalardan sonra somut olaya dönüldüğünde; taraflar arasında imza
 Temyiz olunan, Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 373/1 maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/16538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203197800)
 
 Davacı vekili dava dilekçesinde; davalının ... Üniversitesi Tıp Fakültesi Hastanesinde uzman hekim olarak çalışmakta iken dava dışı ...’e 19.11.1997 tarihinde bel fıtığı ameliyatı yaptığını, ameliyat esnasında yanlış müdahalede bulunduğundan hastanın sakatlanmasına neden olduğunu, adı geçen hastanın İzmir İdare Mahkemesinde hizmet kusuruna dayalı olarak açtığı maddi ve manevi tazminat davasında müvekkili kurum aleyhine tazminata hükmedildiğini, Niğde 1. İcra Müdürlüğünün 2009/1182 esas sayılı takip dosyası ile ilgililere ödeme yapıldığını belirterek 118.077,34 TL'nin her bir ödemenin yapıldığı tarihten itibaren işletilecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -190,6 +212,8 @@ Açıklanan sebeple davacı vekilinin yerinde görülmeyen tüm temyiz itirazlar
 
 ## Yargıtay 3. HD 2025/6487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207719100)
+
 Davacı vekili, müvekkilinin sol kasıkta şişlik ve ağrı şikayetiyle başvurduğu davalı .... Üniversitesi Hastanesinde yapılan tetkikler sonucunda kendisine "bilateral inguinal herni (kasık fıtığı) obstrüksiyonsuz veya gangrensiz" tanısı konulduğunu, 06.07.2020 tarihinde kasık fıtığı (inguinal herni) ameliyatı olmak üzere yatışının yapıldığını, ancak müvekkiline kendisinin veya yakınının onamı alınmaksızın ayrıca göbek fıtığı ameliyatı yapıldığını, bunu göbeğindeki ağrı nedeniyle hastaneye başvurduğunda öğrendiğini, ayrıca ameliyatın özensiz yapılmış olması nedeniyle tekrar ameliyat olmak zorunda kaldığını, bu süreçte çalışamadığını iş yerinde sıkıntı yaşadığını, ileri sürerek 1.000,00 TL maddi, 20.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -206,6 +230,8 @@ Davalı vekili, davanın idari yargıda açılması gerektiğini, sunulan belgel
 
 ## Yargıtay 3. HD 2025/5808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204797200)
+
 Davacı vekili; müvekkilinin ilk olarak 15.01.2008 tarihinde sağ dizindeki ağrı nedeniyle davalı hastaneye başvurduğunu, ancak bir dizi tahlil yapılarak eve gönderildiğini, şikayetlerinin devam etmesi üzerine tekrar davalı hastaneye başvurduğunu ve 28.02.2008 tarihinde davalı doktor ... tarafından ameliyat edildiğini, ameliyata rağmen iyileşme olmadığını ve sağ dizinin daha da kötü bir hal aldığını, bunun üzerine .... Devlet Hastanesine yatırıldığını ve tedavisinin bir süre devam ettiğini, ancak olumlu yönde bir değişiklik olmadığını, en son Başkent Üniversitesi ....
 
 …
@@ -221,6 +247,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 19.01.2017 tarihli ilamıyla; Mahkem
 Dairenin 04.11.2024 tarihli ilamıyla; taraf, Mahkeme, Yargıtay denetimine açık, tarafların itirazlarını karşılar nitelikte, bozmaya uygun olarak alınan bilirkişi raporunun hükme esas alındığı, dosya kapsamında davalılar tarafından sunulan ameliyat öncesi alınan aydınlatılmış onama davacı tarafından itiraz edilmediği, ileri sürülen temyiz sebepleri ile sınırlı inceleme yapılacağı gerekçesiyle kararın onanmasına karar verilmiş; karara karşı …
 
 ## Yargıtay 3. HD 2025/5585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206163700)
 
 Davalı vekili; davacının ... ... ... hastanesinde ameliyat olduğunu iddia ettiği ancak davalıyı ...
 
@@ -239,6 +267,8 @@ Açıklanan nedenlerle İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184950400)
+
 Davalı ... vekili; yapılan ameliyat sonrasında davacının herhangi bir mağduriyetinin olmadığını, yapılan tıbbi operasyonda herhangi bir hekim kusurunun da olmadığını, bir an için mağduriyet olsa bile bu olayın tamemen genel ameliyat riski olduğunu, bu sebeple müvekkiline yine kusur izafesinin mümkün olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -254,6 +284,8 @@ Bu kapsamda, Mahkemece her ne kadar kusur durumuna ilişkin birden çok rapor al
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177019800)
 
 Davacılar vekili; müvekkili ...'nin, 12.04.2016 tarihinde, davalı özel sağlık kurumuna bağlı hastanede doğum yaptığını, doğumun diğer davalı doktor tarafından gerçekleştirildiğini, doğumdan sonra 13.04.2016 tarihinde davalı hastanede yatmakta iken ağrısı olup olmadığı sorulmadan dikloron isimli ilacın kas içine enjekte edildiğini, iğne uygulamasından sonra müvekkilinde siyatik sinir yaralanması nedeniyle düşük ayak oluştuğunu, bu nedenle fizik tedavi gördüğünü, yeni doğan bebeği ile gereği gibi ilgilenemediğini, diğer müvekkili ...'nin bebekle ve eşiyle ilgilenmek için sık sık o tarihte çalışmakta olduğu işinden izin aldığını ve bu nedenle işten çıkarıldığını, müvekkilinde yanlış iğne uygulaması nedeniyle maluliyet oluştuğunu, bu sorunun giderilmesi için tedavi gideri yapıldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla; müvekkili ... için 50.000,00 TL maddi, 150.000,00 TL manevi, ... için 16.350,00 TL maddi ile 50.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiş, yargılama sırasında müvekkili Melike yönünden maddi tazminat talebini 2.787.077,77 TL'ye yükseltmiştir.
 

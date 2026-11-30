@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787063500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dolayısıyla davacı banka tarafından aynı alacaktan dolayı hem alacak hem itirazın iptali davası açılamayacağı, alacağın 13/07/2015 tarihli kredi sözleşmesinden kaynaklı olduğunun tüm tarafların kabulünde ve delil ve belgelerle doğrulandığı, alacaklı banka tarafından itirazın iptali davası alacak davasına dönüştürülmekle, alacak olarak davalılardan tahsiline karar verildiği, ancak takibin derdestliğini devam ettirdiği, işbu dosya ile mahkememizin 2018/692 Esas sayılı dava dosyası ile birleşen İstanbul 2 Asliye Ticaret Mahkemesinin 30127/973 esas sayılı dosyasında, borçlu- davacılar tarafından menfi tespit davası açılmasında hukuki yararları bulunduğu anlaşılmakla, birleşen davanın kabulüne, davacı ...
 
 …
@@ -32,6 +34,8 @@ A.Ş.'den müştereken ve müteselsilen tahsili ile davacıya verilmesine, 6-Tar
 
 ## İstanbul BAM 16. HD 2022/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770595800)
+
 MAHKEME KARARI; İstanbul 18. Asliye Ticaret Mahkemesi'nin 01/07/2019 tarihli 2018/427 Esas-2019/638 Karar sayılı kararıyla; "...Mahkeme dosyasına davacı tarafından dava dilekçesi ekinde sunulan ve davalı ... imzasını havi belgeden davalının İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyasına konu 30.000TL çek miktarı değerinde paranın davacı ... tarafından davalı ...'e 30.11.2016 tarihinde ödendiği ve çekin de bir hafta sonra 07.12.2016 tarihinde davacıya teslim edileceğinin davalının imzasını havi belgede yazılı olduğu, davalının bu imzayı inkar etmediği (saklı tuttuğu), icra takip tarihi ve 26.05.2017 alacağın temliki sözleşmesi tarihinin çekin teslim edileceğinin kararlaştırıldığı 07.12.2016 tarihinden sonra olduğu, TTK. nun 780.
 Maddesine göre çekin kayıtsız ve şartsız bir ödeme aracı olması ve aynı zamanda davalının imzasını taşıyan ve imza inkarında bulunulmayan dava dilekçesi ekinde mahkememize sunulan ödemeye ilişkin yazılı belgeden çek borçlusunun çek alacaklısına borcunu ödediğinin anlaşıldığı ve böylece davacının söz konusu çek nedeniyle borçlu olmadığını ispat yükümlüğünü yerine getirdiği, alacağı temlik alan ...'ın taraflar arasındaki ödeme belgesinden bilgi sahibi olamayabileceğinden davanın kısmen kabulü İİK.nun 72/5 madde şartları gerçekleşmediği" gerekçesiyle; Davanın kısmen kabulü ile İstanbul ... İcra Müdürlüğü 'nün ... esas sayılı dosyasından davacının borçlu olmadığının tespitine, -Davacının kötü niyet tazminatı talebinin şartlar oluşmadığından reddine" karar verilmiştir.
 
@@ -40,6 +44,8 @@ Maddesine göre çekin kayıtsız ve şartsız bir ödeme aracı olması ve ayn�
 H Ü K Ü M: Yukarıda açıklanan nedenlerle:1-Davacı vekilinin katılmalı istinaf başvurusunun esasa yönelik sebepler incelenmeksizin KABULÜNE, 2-Davalılar vekilinin istinaf başvurusunun KABULÜNE, 3-İstanbul 18. Asliye Ticaret Mahkemesi'nin 01/07/2019 tarihli 2018/427 Esas-2019/638 Karar sayılı kararının 6100 Sayılı HMK 353/1-b-2, HMK 355. madde gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754484000)
 
 İLK DERECE MAHKEMESİ KARARI (2013/242 Esas): İstanbul 6. Asliye Ticaret Mahkemesi'nin 16/02/2017 tarih ve 2013/242 Esas - 2017/91 Karar sayılı kararıyla; "... davacının halen taşınmaz üzerinde ticari faaliyetini yürütmesi, işçi çalıştırması dikkate alındığında Organize Sanayi Bölgesine başvurarak izin belgesi alabileceği, 25/10/2016 tarihli yazıda belirtilen eksiklerin de davacı tarafından tamamlanması gerektiği, davalıya düşen bir yükümlülüğün bulunmadığı, dava dışı ...
 
@@ -52,6 +58,8 @@ DAİREMİZ KARARI: Dairemizin 13/03/2020 tarih ve 2017/4276 Esas - 2020/653 Kara
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2022/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765946600)
 
 Davalı ... vekili; davacının ödeme gücünün bulunduğunu, davacının dava konusu yapmış olduğu senede ilişkin olarak yazılı bir delil ibraz etmediğini, asılsız iddialarda bulunduğunu, davacının senetteki imzanın kendisine ait olmadığını iddia ettiğini, ancak ceza dosyasında alınmış olan bilirkişi raporunda imzanın davacıya ait olduğunun ortaya çıktığını, söz konusu senedin doldurularak, imzalanarak, müvekkiline teslim edildiğini, senetteki imzanın davacıya ait olduğunu, davalı ...'in 04/08/2017 tarihli temlikname ile alacağı temlik aldığını belirterek, davanın reddi gerektiğini savunmuştur.
 
@@ -69,6 +77,8 @@ Yargılama sırasında, davalılardan ...'nun alacağını diğer davalı olan .
 
 ## İstanbul BAM 16. HD 2022/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746887700)
+
 İLK DERECE MAHKEMESİ KARARI (2014/1069 Esas): İstanbul 9. Asliye Ticaret Mahkemesi'nin 19.10.2016 tarih ve 2014/1069 Esas - 2016/590 Karar sayılı kararıyla; "Davacının davasının kısmen kabulüyle 11.120,59 TL'nin davalıdan alınıp davacıya verilmesine, fazlaya ilişkin talebin reddine." karar verilmiştir.
 
 …
@@ -82,11 +92,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 14. HD 2022/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779290700)
+
 B- BİRLEŞEN İSTANBUL 2. ASLİYE TİCARET MAHKEMESİNİN 2017/973 E SAYILI DAVASINDA: HMK'nın 353/1.b.2 maddesi uyarınca, birleşen dava davacısı vekilinin birleşen davada verilen hükme yönelik istinaf başvurusunun kısmen kabulü ile birleşen davaya ilişkin verilen ilk derece mahkemesi hükmünün kaldırılarak, birleşen davanın esası hakkında Dairemizce yeniden hüküm verilmesine, bu doğrultuda; 1-Birleşen davanın kabulü ile davacı ... 'in İstanbul ... İcra Müdürlüğünün ... E sayılı icra takip dosyasında davalıya borçlu olmadığının tespitine,2-Yasal koşulları oluşmadığından, davacı vekilinin kötüniyet tazminatı talebinin reddine, 3- Harçlar Kanunu uyarınca alınması gerekli 29.190,11 TL harçtan peşin alınmış olan 7.513,53 TL harcın mahsubu ile bakiye 21.676,58 TL harcın davalı ...'den tahsili ile Hazineye gelir kaydına, 4-Davacı tarafından yapılan 31,40 TL başvuru harcı gideri, 7.297,53 TL nispi harç gideri, 4,60 TL vekalet harcı gideri, 28,00 TL davetiye gideri olmak üzere toplam 7.361,53 TL yargılama giderinin davalı temlik eden ...
 Bank A.Ş. ve temlik alan davalı ...'den müştereken ve müteselsilen tahsili ile davacıya verilmesine, 5-Davacı yanın vekil edeni ile yaptığı anlaşma gereği kararlaştırılan vekalet ücretinden davalının sorumlu tutulması taleplerinin reddine; Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 31.042,73 TL vekalet ücretinin temlik eden ... Bank A.Ş. ve temlik alan ...
 Yönetim A.Ş.'den müştereken ve müteselsilen tahsili ile davacıya verilmesine, 6-Taraflarca yatırılan gider avanslarından artan bakiyelerin, karar kesinleştiğinde yatıran tarafa iadesine, 7-İstinaf aşamasındaki harç ve yargılama giderleri yönünden; a) Davada davacı vekili tarafından yatırılan 121,30 TL istinaf başvuru harcının Hazineye gelir kaydına; davacı tarafından yatırılan 44,40 TL istinaf karar harcının talep halinde kendisine iadesine, b) Davacı tarafından harcanan 121,30 TL başvuru harcı gideri ile 55,00 TL posta gideri olmak üzere 176,30 TL kanun yolu giderinin davalı ...'den alınıp davacıya verilmesine, c)Artan gider avanslarının karar kesinleştiğinde yatıran tarafa iadesine, 8-Gerekçeli kararın Dairemiz Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine, 9-Dosyanın, karar kesinleştikten sonra, kararı veren ilk derece mahkemesine gönderilmesine dair; HMK'nın 353/1.b.2. maddesi uyarınca dosya üzerinde yapılan istinaf incelemesi sonucunda, 18.05.2022 tarihinde, oybirliğiyle ve temyiz yolu açık olmak üzere karar verildi.
 
 ## İstanbul BAM 43. HD 2022/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762579300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Asıl dava, dava dışı ...'ın asıl borçlu olduğu ... Kredisi Sözleşmesi'ne davalının kefil olduğundan bahisle kredi alacağının tahsili için başlatılan icra takibine davalı yanın itirazının iptali isteminden ibaret olup, birleşen dava ise söz konusu takip dosyası nedeniyle asıl dava davalısının menfi tespit isteminden ibarettir.
 
@@ -100,6 +114,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı/temlik alan birleşen dosya davalısı ... vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746747400)
 
 Davalı vekili cevap dilekçesinde özetle; davacının davalı şirketin sahibi ...'nın dayısı, Eka Endüstriyel Kağıt Üretim Sanayi Tic. Ltd.
 
@@ -115,6 +131,8 @@ Tic. Ltd.
 senede karşı senetle ispat zorunluluğu bulunduğu, bu nedenle senet dışındaki bir delille ispatın mümkün olmadığı, davacının davasını ispatlayamadığı gerekçeleriyle davanın reddine karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, gerekçe ve ulaşılan sonucun dosya kapsamındaki delillere uygun olduğu, davacı vekilinin istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## İzmir BAM 17. HD 2022/364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737366800)
 
 Davacı taraf, aracın 81 500 TL bedelle satın alındığını iddia ettiği, davalı tarafın ise, aracın 116.500 TL bedelle satıldığını savunduğu, mahkemece resmi satış senedinin aksinin yazılı delil ve belgelerle ispat edilmesi gerektiği, satış sözleşmesinde aracın değerinin 81.500 TL olduğunun tespiti ile, bu miktara itibar edilerek hüküm kurulmuşsa da, davacı taraf ödeme iddiasında bulunmuş olup, davalı tarafın açıkça yemin deliline dayandığından; mahkemece davalı tarafa yemin delili hatırlatılmadan hüküm tesis edilmesinin doğru olmadığı, yemin delilinin kesin delillerden olduğu, davalı tarafa yemin delili hatırlatılarak, sonucuna göre karar verilmesi gerektiği gerekçesiyle karar kaldırılmıştır.
 
@@ -139,6 +157,8 @@ nakit, 25.000,00 TL bedelli çek, 17.500 TL çek ve 34.500,00 TL bedelli bir ade
 
 ## Ankara BAM 31. HD 2022/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746585800)
+
 Davacılar vekili; davalılardan ... Ltd. Şti.'nin davalılardan ... ile konut yapım işlerine ait sözleşmeler imzaladığını, müvekkili şirket ile davalılardan ...
 
 …
@@ -155,6 +175,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 2014/1170 Esas, 2017/831 nolu kararının
 
 ## Bursa BAM 5. HD 2022/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761197300)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili banka ile davacı sırasında Bursa 15.Noterliğinde 22/11/2006 tarihinde 39609 yevmiyeli temlik sözleşmesi akdettiği, sözleşmenin üzerinden üç yıldan fazla bir zaman geçtikten sonra böyle bir davanın açılmasının yasal açıdan mümkün olmadığı, davanın zamanaşımı yönünden reddine karar verilmesinin talep edildiğini, 22/11/2006 tarihli temlik sözleşmesinin 5.maddesinde, "Temlik eden alacağın mevcudiyetini sorumlu olmadığını beyan ve temlik alan da bu beyanı kabul eder.Ayrıca temlik alan, temlik konusu alacağı borçludan kısmen vaye tamamen tahil edemediği takdirde temlik edenden her ne nam altında olursa olsun herhangi bir alacak veya tazmint talep etmeyecektir"
 
 …
@@ -167,6 +189,8 @@ kabulune, temerrüdün gerçekleştiği dava tarihi ve ıslah tarihi itibariyle 
 Bu açıklamalar ışığında somut olay değerlendirildiğinde; Bursa 15. Noterliğinin 22/11/2006 tarih ve 39609 yevmiye numaralı temlik sözleşmesi ile davalı bankanın, dava dışı borçlu Özlü Un Sanayi ve Ticaret Limited Şti.nin Bursa 2.İcra Müd.'nün 2006/1262, 2006/2321, 2006/2333 ve 2006/2350 esas sayılı dosyalarındaki alacağını, 210.000. TL. karşılığı davacıya devrettiği, edimler karşılığında yapılan temlikin ivazlı olduğu, dava tarihinde yürürlükte bulunan 818 sayılı BK. Hükümleri uyarınca alacaklı, alacağını üçüncü kişiye olan borcunu ifa amacıyla temlik edebileceği gibi, borçludan olan alacağını tahsil amacıyla da temlik edebileceği, alacağın bir ivaz karşılığında temlik edilmesi halinde dava tarihinde yürürlükte bulunan mülga BK. 169/I. Md. gereğince temlik edene bir garanti (sağlama, tekeffül) borcu yüklediği, temlik eden, her şeyden önce alacağın temlik zamanındaki varlığından sorumlu bulunduğu, bu itibarla davalı bankanın haricen tahsilatlar nedeni ile garanti borcu altında bulunduğu tüm dosya kapsamından anlaşılmakla; taleple bağlı kalınarak yerel mahkemenin kabul kararında hukuki yönden isabetsizlik bulunmamaktadır.
 
 ## Erzurum BAM 3. HD 2022/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728494400)
 
 Davalı ... cevap dilekçesinde özetle; davalı ...'ın müvekkiline olan kredi borçlarına karşılık dava konusu çeki verdiğini, dava konusu çekin bankaya temlik cirosu ile verildiğini, hamilin kötü niyeti olduğu kanıtlanmadıkça keşideci ile lehdar arasındaki şahsi defilerin iyi niyetli hamile karşı ileri sürülmesinin mümkün olmadığını beyanla, davacı tarafça açılan davanın reddine ve % 20 den aşağı olmamak üzere inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 

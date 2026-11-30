@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/4489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954499200)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile ...'nun selefi olan ...'nun şirket adına toplamda 469.599,94 TL ödeme yaptığı, ...'nun %50 ... 'ın %50 hissedar olduğu şirketin tasfiyesine karar verildiği, ...'nun alacak haklarını ...'na devrettiği, ...'nun öncelikle bu alacağını tasfiye edilen bu şirketten talep etmesi gerekiyor ise de aynı tarafların aynı konuda İstanbul 2. Asliye Ticaret Mahkemesi 2017/146 E. ve 2018/1118 K. sayılı kararı ile dava açıldığı mahkemenin öncelikle şirketten tahsilat yapılması gerekçesiyle davayı reddettiği yapılan temyiz başvurusu üzerine Yargıtay 11. Hukuk Dairesi'nin 2019/1636 E. ve 2020/4738 K. numaralı kararı ile taraflar arasında şirketin diğer vergi borçları için açılan davada şirketin bir kısım vergi borçlarından ötürü temlik eden ortağın takibe maruz kaldığı kamu idaresinin alacağının 6183 sayılı Yasa'nın 35 inci maddesi çerçevesinde kamu borçlusu şirketten tahsil edemeyeceğini değerlendirerek ortağa yöneldiği bu durumda davaya konu alacağın da şirketten tahsil edilemeyeceği kabul edilerek işin esası ile ilgili karar verilmesi gerektiği gerekçesi ile kararın bozulduğu, Yargıtay 11.
 Hukuk Dairesi'nin bu kararı gereği tasfiye edilen şirketin bu borcu ödeyemeyeceği anlaşılmış olup davacı ...'nun şirkete başvuru yapmaksızın doğrudan ... 'a başvuru yapmasınun hukuka uygun olduğu, alacak miktarı sabit olup ...'nun yaptığı 469.599,94 TL'nin yarısı olan 234.799,97 TL olduğu, İstanbul Anadolu 22. İcra Dairesinin 2014/6775 E. sayılı icra takibi incelendiğinde 234.800,00 TL asıl alacak için ve işlemiş faizler için takip yapıldığı, bu durumda 234.799,97 TL'lik asıl alacak yönünden itirazın iptali davasının kabulü gerektiği, takip tarihinden önce borçlu ... temerrüte düşürülmediğinden işlemiş temerrüt faizinin istenemeyeceği, İtirazın iptali davasının 27.03.2015 tarihinde açıldığı, menfi tespit davasının açılış tarihi 17.02.2015 tarihi olup henüz itirazın iptali davası açılmadan bu dava açılmış ise de icra dosyası incelendiğinde icra takibine yapılan itirazın tarihinin ise bu tarihlerden önce 31.03.2014 tarihinde yapıldığı ve icra müdürlüğünün takibi durdurma kararı verdiği bu aşamada artık davacısı ... yönünden icra takibi durduğundan ayrıca menfi tespit davası açmasında hukuki yararı bulunmadığı, gerekçesiyle, birleşen İstanbul Anadolu 17.
 Asliye Hukuk Mahkemesi ile açılan davacısı ...'nun davalısı ... 'a yönelik itirazın iptali davasının kısmen kabulüne, asıl davada davacısı ... davalısı ... olan menfi tespit davasından önce icra takibi itiraz üzerine durdurulmuş olduğundan davacının bu davayı açmakta hukuki yararı olmadığından dava şartı yokluğundan menfi tespit davasının reddine karar verilmiştir.
@@ -31,6 +33,8 @@ Asliye Hukuk Mahkemesi ile açılan davacısı ...'nun davalısı ... 'a yöneli
 Asıl davada davacı birleşen davada davalı vekili vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/3886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925748900)
 
 Davalı Kurum vekili cevap dilekçesi ile davacı her ne kadar mirası reddetmiş olsa da şirket ortağı ve müdürü olması sebebiyle belirtilen dönemlere ilişkin sorumlu olduğunu, kendisine bu hususta gönderilen tebligatların yapılamamasından dolayı 213 sayılı Vergi Usul Kanununa göre ilanen tebliğ işleminin yapıldığını, borcun zamanaşımına uğramadığını, icra takibine yönelik işlemlerde mevzuata aykırı bir yön bulunmadığını beyan ederek davanın reddine karar verilmesini talep etmiştir.
 
@@ -49,9 +53,13 @@ Sulh Hukuk Mahkemesinin 03.08.2011 tarihli kararı ile davacının dava dışı 
 
 ## Yargıtay 5. HD 2023/3872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893583900)
+
 Mirasın hükmen reddi davasının, alacaklılara husumet yöneltilerek görüleceği, menfi tespit davası niteliğinde olup yetkili mahkeme davalı-alacaklıların davanın açıldığı zamandaki ikametgâhı mahkemesi olduğu, birden fazla davalının bulunduğu eldeki davada, davalıların çoğunluğunun ikametgâhının İstanbul olduğu, merkezi Sakarya’da olabilecek davalı ...'nin dahi dava tarihindeki şirket merkezi adresinin Kocaeli olduğu ve cevap dilekçesi ile yetki itirazının bulunmadığı, davalılardan hiç birinin yerleşim yerinin de Sakarya olmadığı, yetkili mahkemenin Sakarya Mahkemeleri olduğunu beyan eden Sosyal Güvenlik Kurumu'nun cevap dilekçesinde itirazının dayanağı yer almadığı gibi, yerleşim yerinin de Sakarya olmadığı gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 3. HD 2023/3686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014048300)
 
 Davacı vekili; davalı ... tarafından diğer davalı kamu borçlusu şirketin müvekkili nezdindeki hak ve alacaklarına 18.12.2012 tarihli yazı ile haciz konulduğunun bildirildiğini, söz konusu haciz ihbarnamesine süresinde itiraz edildiği halde haciz ihbarnamesinin kesinleştirilerek ödeme emri gönderildiğini, haciz ihbarnamesinin tebliğ tarihi itibariyle davalı şirkete müvekkili şirketin borcunun bulunmadığını, davacı defterlerinin usulüne uygun olduğunu ve ödemelerin bankadan yapıldığını ileri sürerek; haciz bildirisinin tebliği tarihinde davalı kamu borçlusu şirkete borçlu olmadığının tespitine ve davalı ... tarafından düzenlenen ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
@@ -65,6 +73,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 emrinin iptali isteminin yargı yolu nedeniyle usulden reddine, davacının davalıya borçlu olmadığının tespitine karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/3685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000750600)
 
 Davacı vekili; davalı ile ölen eşi arasındaki kira sözleşmesi nedeniyle 6183 sayılı Kanun kapsamında 14 adet icra takibi yapılarak müvekkilinin maaşına haciz konulduğunu, haczin 19.03.2013 tarihinde tebliğ edildiğini, özel hukuktan kaynaklanan kira alacağının söz konusu Kanun kapsamında tahsilinin mümkün olmadığını, müvekkiline ödeme emri tebliğ edilmediğini, borcun 1995 ve 1996 yıllarına ilişkin ve 25.760,00 TL olduğu belirtilerek maaştan aylık 153,00 TL kesinti yapıldığını, muvafakat olmadan emekli maaşına haciz konulamayacağını ileri sürerek, icra takipleri nedeniyle maaş haciz işleminin iptaline karar verilmesini talep etmiş; davacı ...'ın yargılama sırasında vefat etmesi üzerine mirasçıları davaya dahil edilerek yargılamaya devam edilmiştir.
 
@@ -81,6 +91,8 @@ Davanın açıldığı ... 3. İcra Hukuk Mahkemesinin 18.06.2013 tarihli ve 201
 Temyiz olunan Bölge Adliye Mahkemesi kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987846600)
 
 Davacı vekili; ... ...- ... ... TM (...-...) Enerji İletim Hattı olarak kullanılmak üzere 02.05.2017 tarihli Olur ile 484.724,45 m²'lik orman alanında 28.04.2066 tarihine kadar 49 yıl süreli orman izni verildiğini, kesin izin taahhüt senedinde düzenlenmeyen ilave ağaçlandırma bedelinin davalı tarafından talep ve tahsil edildiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, davalıya ilave ağaçlandırma bedeli borçlarının bulunmadığının tespiti ile ihtirazi kayıtla ödenen 4.208.117,49 TL asıl alacak ve 757.461,15 TL KDV toplamı olan 4.965.578,64 TL ilave ağaçlandırma bedelinin 25.05.2017 tarihinden itibaren 6183 sayılı Kanun kapsamında işleyecek kamu alacaklarına uygulanan en yüksek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -99,6 +111,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/3608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986686800)
+
 Davacı vekili; Teşekküllerine ait 154 kv ...
 
 …
@@ -116,6 +130,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/3587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986625100)
+
 Davacı vekili; davalı Kurum tarafından müvekkiline tebliğ edilen 01.06.2012 ve 04.06.2012 tarihli haciz yazılarına verilen cevabi yazının sehven 7 günlük yasal süre geçirildikten sonra davalı idareye teslim edilebildiğini, haciz yazılarında isimleri belirtilmiş bulunan borçluların müvekkil banka nezdinde bulunan hesaplarındaki tutarlar üzerinde banka riskleri bulunduğunu ve hesapların rehinli olup üzerlerinde hacizler olduğunu, bu sebeple haciz tatbik edilemediğini ve Banka nezdinde hiçbir hak ve alacağının da bulunmadığını ileri sürerek; haciz yazılarına süresinde cevap verilemediğinden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +147,8 @@ Sonuç itibariyle, uyuşmazlığın temeli 6183 sayılı Kanun’un 79. maddesi 
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005394800)
 
 Davacı vekili; dava dışı ... Plastik Ambalaj Ürün. Gıda San. ve Tic.
 
@@ -148,6 +166,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/3470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003589300)
+
 Davacı vekili; davalı İdare tarafından dava dışı şirkete borcundan dolayı müvekkili şirkete 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79 uncu maddesine göre alacaklarına ilişkin haciz bildirimi ve ödeme emri gönderildiğini, müvekkilinin dava dışı şirkete ticari ilişkiden kaynaklı borcunun bulunmadığını, borçların ödenerek ifa edildiğini ileri sürerek; müvekkilinin davalı İdareye borçlu olmadığının tespitine ve ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -164,6 +184,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 10. HD 2023/3432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942587500)
+
 Davacı vekili, davalı Kurumca davacıya gönderilen 28.10.2015 tarihli 15.208.150 sayılı yazının 04.11.2015 tarihinde tebliğ alındığını, davacı şirketin 1997-1998 yıllarına ait tasarrufu teşvik kesintisi ve prim borcu nedeniyle Kuruma toplam 176.316,38 TL borcunun zamanaşımına uğradığını belirterek borcun zamanaşımına uğramış olduğunun tespiti ile iptalini talep etmiştir.
 
 …
@@ -176,6 +198,8 @@ Davalı tarafından yapılan 151,00 TL istinaf yargılama giderinin davacıdan a
 
 ## Yargıtay 3. HD 2023/3407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982185300)
+
 Mahkemenin 2017/76 E., 2019/58 K. sayılı ilamıyla, asıl dava dosyası ve birleşen dava dosyası bakımından; davaya konu idari yaptırımın taraflar arasındaki sözleşme hükümlerine uygun olmadığı, sadece müfettiş raporlarına dayalı olarak davaya konu idari yaptırım kararının uygulanmasının yerinde olmadığının bilirkişi raporuyla bildirildiği, davacı hakkındaki soruşturma dosyası birlikte değerlendirildiğinde; davacının idari yaptırım kararına konu hususta ve soruşturmaya konu sahte reçete ve raporlar kapsamında bir sorumluluğunun bulunmadığı, sahte reçete ve raporların davacının işlettiği eczane kapsamında sunulması ve işlem yapılması nedeniyle davacının hukuki sorumluluğunun doğmayacağı, kasten kurumu zarara uğratmak amacıyla sahte reçete fatura ettiğinden söz edilemeyeceği, uygulanan cezai şart işleminin yerinde olmadığı, davacının sahte rapor ve bağlı reçeteler üzerinden 3. kişilerin suç teşkil eden eylem ve fiillerinden sorumlu tutularak, suçların şahsiliği prensibi ihlal edilerek, davada taraf olan salt müfettiş raporuna istinaden reçete bedelleri üzerinden cezai şart uygulamasına tabi tutulmasının usul, yasa ve sözleşme hükümlerine aykırı olduğu, davacının ya da çalışanlarının
 dava dışı sahte reçete düzenleyen kişilerle de el ve ... birliği içinde hareket ettiğine dair dosya arasında somut herhangi bir bilgi ve belge bulunmadığı, 2009 Yılı İlaç Temin Protokolünün 6.3.19 uncu maddesi hükmü gereği davacıya uygulanan 2 yıl sözleşme feshi cezasının yerinde olmadığı, 5.3.10 uncu maddesi hükmü gereği davacıya uygulanan 479.974,20 TL cezai şart bedelinin davacıdan tahsili işleminin yerinde olmadığı, 5.3.2 nci maddesi hükmü gereği cezai şarta neden olan 5.142,50 TL reçete bedelinin davacıdan tahsili işleminin yerinde olmadığı, davacıya kurum tarafından 2009 ve 2016 yılı İlaç Temin Protokolünün yukarıda detaylı olarak açıklanan hükümleri gereği yeniden değerlendirilmesi neticesinde uygulamaya koyulan tüm işlemlerin yerinde olmadığı, bozma sonrası alınan bilirkişi raporu ve SGK cevabi yazısı doğrultusunda asıl dosya itibarıyla; sözleşmenin feshine ilişkin davanın konusuz kaldığı anlaşılmakla esas hakkında karar verilmesine yer olmadığına, asıl dava dosyasında diğer talepler yönünden davanın kabulüne davalı ...
 Sosyal Güvenlik Kurumu İl Müdürlüğünün 10.03.2011 tarihli ve B.13.2.SGK.4.23.20.01/4.290.720 sayılı yazılarıyla düzenlenen ve Nisan 2016 Protokolüne göre uygulanan idari yaptırım kararının iptaline, sözleşmenin geçerli olduğunun tespitine, söz konusu işlem kapsamında davacının borçlu olmadığının tespitine; birleşen dava dosyası yönünden davanın reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
@@ -185,6 +209,8 @@ Sosyal Güvenlik Kurumu İl Müdürlüğünün 10.03.2011 tarihli ve B.13.2.SGK.
 Asıl ve birleşen dava yönünden İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/3208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942576600)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı şirketin borçlarından dolayı davacıya gönderilen 2017/11237 Esas sayılı takip dosyasındaki ödeme emrine konu Kurum alacaklarının öncelikle şirketten talep edilmesi gerektiğini, konkordato başvurusu üzerine geçici ve kesin mühlet verildiğini, bu hususun davacı bakımından haklı neden oluşturduğunu ileri sürerek, davacı adına gönderilen 2017/11237 takip sayılı ödeme emrinin iptali ile borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -203,6 +229,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/3183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995875600)
+
 Davacı vekili; davalının tarımsal sulama abonesi olup kaçak elektrik kullandığı gerekçesi ile toplam 107.956 TL üzerinden davalı aleyhine icra takibi başlattıklarını, davalının takibe itiraz ettiğini ileri sürerek; itirazın iptaline takibin devamına ve lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -215,6 +243,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; davacı 
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/2845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952775700)
 
 Davalı vekili cevap dilekçesinde özetle; işvereni ... Şekerleme San.
 
@@ -229,6 +259,8 @@ Maddesindeki “6183 sayılı Kanun’un 79/4 üncü maddesinde haciz bildirisi 
 
 ## Yargıtay 6. HD 2023/2539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925851500)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin mermer ve doğal taş işlemesi faaliyeti yürüttüğünü, borçlarını ödeme güçlüğü içine düştüğünü, sunulan konkordato projesi kapsamında borçlarını ödeyebileceğini ileri sürerek, konkordato projesinin tasdikini talep etmiştir.
 
 …
@@ -242,5 +274,7 @@ Halk Bankası A.Ş. nin rehinli alacaklı oldukları mahkemece rehinli alacaklar
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926191600)
 
 2797 sayılı Yargıtay Kanununun (2797 sayılı Kanun) 40 ncı ve Yargıtay İç Yönetmeliğinin 18 nci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, taraflar arasında imzalanan Sosyal Güvenlik Kurumu özel sağlık hizmeti sunucularından sağlık hizmeti satın alım sözleşmesi ile Sağlık Uygulama Tebliği (SUT) hükümlerine aykırı davrandığı gerekçesi ile uygulanan cezai şarta ilişkin menfi tespit istemi olduğu anlaşılmıştır.

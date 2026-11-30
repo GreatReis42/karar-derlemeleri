@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/20 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195795400)
+
 Mahkemece; dava dışı üçüncü kişiler tarafından davacı yanın hesabından, dava konusu işlemlerin kimliği belirsiz şahıslar tarafından gece saat 02:06 -06:45 saatleri arasında bilgisi ve onayı dışında internet bankacılığı kullanılarak ile gerçekleştiği, davacının oluşan bu zararından gerekli güvenlik tedbirlerini almayan ve uyarılarda bulunmayan davalı bankanın tam kusurlu olduğunun anlaşıldığını, davacının zararının son ödeme tarihi olan 07/06/2024 tarihi itibariyle, 95.504,00 TL asıl alacak, 3.738,45-TL işlemiş faiz olmak üzere toplam 99.242,45-TL olduğu, bilirkişi raporunun dosya ve delil durumuna uygun bulunarak hükme esas alındığı gerekçesiyle;" Davanın kısmen kabulü ile davacının dava konusu krediden dolayı 99.242,45 TL'lik kısmından son ödeme tarihi olan 07/06/2024 tarihi itibariyle borçlu olmadığının tespitine, fazlaya ilişkin istemlerin reddine" dair karar verilmiş, karara karşı taraflarca istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -50,11 +52,15 @@ Bu bağlamda asıl dava yönünden; Elektrik Piyasası Tüketici Hizmetleri Yön
 
 ## İstanbul BAM 3. HD 2025/3152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185030800)
+
 2.) ... tarafından düzenlenen 21.05.2024 tarihli raporda;Davacı şirketin 08.03.2021-03.03.2023 tarihleri arasında 360 gün elektrik enerjisi tükettiği, tesisattaki son okuma işleminin 28.02.2022 tarihinde yapıldığı, kaçak tespitinin 03.03.2022 tarihinde yapıldığı gözetildiğinde kaçak kullanım süresinin 28.02.2022- 03.03.2022 tarihleri arasında 3 gün , ek tüketim süresinin 08.03.2021-28.02.2022 tarinine kadar 357gün olduğu,Günlük çalışma saatinin 8 saat olduğundan hareketle kaçak tüketim bedeli 7.644,14 TL ,ek tüketim bedelinin 104.673,45 Tl olarak hesaplandığı Davalı tarafça talep edilen alacağın toplam 398.102,24 TL olduğu,398.102,24 TL-112.317,59 T = 285.784,65 TL 'nin menfi tespite konu olabileceği belirtilmiştir.3.) İlk iki rapor arasındaki çelişki giderilmek üzere ...'dan alınan 3. raporda;
 21.05.2024 tarihli rapor incelendiğinde;Davacının şönt bağlantı yoluyla sayacın eksik tüketim kaydetmesine yol açtığı hususunun davalı şirket görevlilerince düzenlenen 10.03.2022 tarih ve H/517639 sayılı kaçak elektrik tutanağıyla tespit edildiği, elektrik Piyasası Tüketici Hizmetleri Yönetmeliği Madde-42'de " Perakende satış sözleşmesi mevcut iken sayaca müdahale ederek, tüketimin doğru tespit edilmesini engellemek" kaçak elektrik tüketimi sayıldı- ğından dava konusu olayın kaçak elektrik tüketimi olduğu,Kaçak kullanım süresinin-08.03.2021-03.03.2023 arasında toplam 360 gün(mevzuat kapsa- mında son endeks okuma tarihi (28.02.2022) ile kaçak tespitinin yapıldığı tarihe (03.03.2022) kadar olan 3 günlük süre kaçak tüketim süresi ve ç) bendine göre; başlangıç tarihinden (08.03.2021) kaçak başlangıç tarihine (28.02.2022) kadar olan 357 gün ek tüketim süresi olarak hesaplandığı,Ortalama günlük çalışma süresinin 8 saat ,Kurulu gücün tespit esnasındaki cihazların toplam gücü 130,5 kW alındığı,Kaçak Tüketim bedelinin:130,5 kWh x 0,6 x 8saat x 3gün=1879,2 kWh üzerinden 7.644,14 TL olarak hesaplandığı (hesaplamanın BTV Kaçaksız aktif bedel üzerinden yapıldığı)Kaçak Ek Tüketim miktarını:
 130,5 kWh x 0,6 x 8saat x 357gün 223624,8 kWh hesaplandığı, …
 
 ## İstanbul BAM 3. HD 2025/3075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185021700)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin "Güven Mahallesi Yücel Sokak ...
 
@@ -88,11 +94,15 @@ Bilindiği üzere .. ne göre bahsedilen durum madde .. dağıtım lisans sahibi
 
 ## İstanbul BAM 3. HD 2025/2623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178611500)
+
 Yapılan tüketim kıyaslamaları doğrultusunda; tutanak öncesi (harici hat çekilerek kullanıldığı iddia edilen dönem) günlük tüketim ortalamaları (45,09 ; 57,81 kwh/gün) ile tutanak sonrası bağlantılar düzel- tildikten sonraki dönem günlük tüketim ortalaması (87,68 kwh/gün) arasında bariz fark bulunmaktadır. Tutanak içeriğinde yer alan kaçak kullanım eylem iddiasının video görseli ile örtüşmekte olması da dikkate alındığında, tutanak tarihi itibariyle harici hat çekilerek kaçak elektrik kullanıldığı sabittir. Tutanak tarihi itibariyle ki davacı tüketimi Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği madde 42-b hükmü doğrul- tusunda kaçak elektrik tüketimidir....'ın talebi ile kanaatim arasındaki tek fark ... tarafından hesaplamalarda dikkate alınan güç değerine ilişkindir. Yukarıda kaçak tahakkuk hesaplamalarında harici hat üzerinde tespit edilen güce ilişkin dikkate alınabilecek değer hususunda ayrı başlık açılarak gerekçeli ve sağlamalı değerlendirme yapıl- mıştır.... elemanlarınca tutanak eki ile tespiti yapılan 25700 watt güç değerli elektrikli cihaz- ların, izlenen CD kaydındaki videoda “işletmede kullanılan tüm cihazlar olduğu” tarafımca tespit edilmiştir.
 Bu duruma rağmen tutanakta sayaç tarafından kayıt edilen 2900 watt gücün varlığı gözetilmeksizin (toplam güçten düşülmeksizin), 25700 watt gücün tamamının harici hat ile kullanılıyormuş gibi hesaplama yapılması yukarıda detayı verilen yönetmeliğin 44/3 md. hükmüne aykırıdır. Yukarıda yapılan sağlama işlemi (ihtilaflı ve ihtilafsız dönemler güç ve tüketim oran kıyaslamaları) doğrultusunda, ... kurumca hesaplamalarda 13680 watt değerin dikkate alınabileceğine kanaat getirilmiştir.Yukarıda tutanak tarihi itibariyle yürürlükte bulunan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin ilgili hükümleri huzurdaki dava konusu tutanak için tek tek uyarlanmış olup davacının 104.538,86 TL. kaçak + 42.771,61 TL. kaçak ek tahakkuku olmak üzere toplam 147.310,47 TL.
 Kaçak tahak- kukundan sorumlu tutulabileceği, borçlunun 129.410,45 TL. menfi tespit talebi olabileceği yönünde görüş ve kanaat belirtilmiştir.Kök rapora itirazlar ve birleşen dava yönünden düzenlenen ek raporda;Birleşen İstanbul 19 ATM 2023/495 E. sayılı dosya incelendiğinde,H/... seri nolu 18.10.2022 tarihli tutanağa dayalı olarak kaçak tahakkuk bedelinin öden- memesi nedeniyle ... tarafından ... adına Bakırköy 13.İcra Müdürlüğü'nün ...E. sayılı dosya ile başlatılan itirazın iptali davası olduğu anlaşılmaktadır. Harca esas değer, işlemiş faiz + KDV si dahil 281.618,88 TL. olarak belirlenmiştir.Asıl ve birleşen dosyalara konu tutanaklar aynı olduğundan taraf vekillerinin itirazlarını değerlendirme gereği duyulmuştur.
 
 ## İzmir BAM 13. HD 2025/2368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186371200)
 
 Davalı taraf cevap dilekçesi sunmadığı gibi duruşmalara da katılmamış, davalı vekili olarak dosyaya birden çok mazeret dilekçesi sunulmasına rağmen usulüne uygun düzenlenmiş bir vekaletnamenin sunulmamış olması nedeniyle mazeret taleplerinin reddine karar verilerek yargılama aşamasındaki tebligatlar davalı şirkete yapılmış, davalı vekili olduğunu bildiren Av. .... tarafından dosyaya uyap sistemi üzerinden 10/10/2023 tarihinde bilirkişi raporuna itirazlarını bildirir dilekçe sunulmuş ise de usulüne uygun sunulmuş bir vekaletname bulunmaması nedeniyle itiraz dilekçesi dikkate alınmamış, bunun dışında davalı tarafça dosyaya herhangi bir yazılı bildirimde de bulunulmamıştır.
 
@@ -110,6 +120,8 @@ Tüm dosya kapsamı, toplanan deliller, usul yasa ve dosya kapsamına uygun, ayr
 
 ## Sakarya BAM 7. HD 2025/2186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187778300)
+
 Davalı vekili cevap dilekçesinde özetle; davacı ile müvekkili banka arasında imzalanan protokol gereği işbu davanın yargı çevresinin İstanbul Adliyesi olduğunu, davacı tarafından ikame olunan davanın yetkisiz mahkemede açıldığınından davanın öncelikle usulden reddine karar verilmesini, davacı her ne kadar dava değerini 50.000,00-TL olarak belirtmiş olsa da ipoteğin fekki davalarında dava değerinin hiç şüphesiz taşınmazlara konulmuş olan ipotek bedelleri toplamı olmak zorunda olduğunu ve bunu görede harcın yatırılması gerektiğini, bu nedenle de davanın usulden reddi gerektiğini, müvekkili banka ile dava dışı 3. kişi ... arasında konut finansmanı kredi sözleşmeleri kapsamında taşınmazlara yönelik olarak tesis edilen ipoteklerin 5582 sayılı yasa kapsamında açılan sabit faizli konut finansman kredisi ve teminat sözleşmesi uyarınca hukuka uygun şekilde konduğunu, bu kapsamda ipoteğin fekkini gerektirir bir hukuka aykırılık bulunmadığını, tapu kayıtları ve ipoteğin konulduğu şartlar göz önünde bulundurulduğunda açıkça ipoteğin hukuka uygun şekilde koyulduğunun görüldüğünü, müvekkili banka ile davacı arasında imzalanan protokol içeriğinden de açıkça görüldüğü üzere davacının bağlı
 sözleşmelerde sorumluluklarını ve rücu hakkını açıkça kabul ettiğini, davacının sözleşmeye aykırılıkları neticesinde müvekkili banka hem davacıya yapmış olduğu ödemelerden mahrum kaldığını hem de dava dışı ... tarafından 5582 Sayılı Yasa Kapsamında Açılan Sabit Faizli Konut Finansman Kredisi ve Teminat Sözleşmesi kapsamında tarafına yapılan ödemeleri iade etmek zorunda kaldığını, sözleşmeden kaynaklanan tüm yükümlülüklerini ifa eden müvekkili bankanın yapmak zorunda kaldığı ödemeler sonucunda davacı ile imzalanan protokol, mevzuat hükümleri ve yerleşik Yargıtay kararları kapsamında bağlı sözleşmelere aykırı davranan davacıya karşı rücu hakkı olduğunun sabit olduğunu, müvekkili Banka henüz alacaklarını tahsil edememişken davcacı yanca işbu davanın açılmasında kötü niyetli olduğunu, işbu sebeple haksız ve kötü niyetli davanın müvekkili banka yönününden reddi gerektiğini, davacının işbu usul ve yasaya aykırı davanın esas incelemesine geçilmeden davanın husumet ve görev itirazlar nedeniyle usulden reddini, davacının işbu usul ve yasaya aykırı haksız ve hukuki dayanaktan yoksun açtığı esastan reddini, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar
 verilmesini talep etmiştir.
@@ -126,10 +138,14 @@ konumunda olan iş bu dosyanın davacısı Sudeks İnşaat Ltd Şti adına kayı
 
 ## İstanbul BAM 37. HD 2025/1891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153964500)
+
 K A R A R Çorlu 4. Asliye Hukuk Mahkemesince, "...uyuşmazlığın kambiyo hukukundan kaynaklandığı, davaya konu senedin vekalet ilişkisine dayalı olduğu veya teminat senedi olduğuna dair herhangi bir ibare bulunmadığı hususları da gözetilmek suretiyle iş bu davada Asliye Ticaret Mahkemesi görevli olduğu.." gerekçesiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...taraflar arasındaki uyuşmazlığın, kambiyo senedinden değil taraflar arasındaki temel ilişki olan avukatlık hizmet sözleşmesi kapsamında avukatlık hizmet ilişkisi gereğince vekalet ücreti borcuna karşılık olarak verildiği iddia olunan senedin bedelsiz kalıp kalmadığı hususundan kaynaklandığı..." gerekçesiyle görevsizlik yönünde karar vermiştir.6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir.Kambiyo senedinden kaynaklanan davalarda göreve ilişkin değerlendirme yapılırken senedin düzenlenmesine esas temel hukuki ilişki ve tarafların sıfatına da bakılması gerekmektedir.
 Somut olayda, taraflar arasındaki uyuşmazlık, avukatlık sözleşmesi uyarınca verildiği iddia olunan kambiyo senedinin, avukatın haklı nedenle azli nedeniyle, bedelsiz kaldığından bahisle menfi tespit istemine ilişkindir. Uyuşmazlık konusunun ticari dava niteliğinde bulunmadığı, takip edilen muhtelif dava sayısı nazara alındığında bu ilişkinin davacı bakımından tüketici işlemi niteliğinin de bulunmadığı, davanın, TTK uyarınca değil, senedin veriliş sebebinin kanıtlanması kaydıyla, vekalet sözleşmesi ve genel hükümlere göre çözümlenecek olduğu nazara alındığında, mutlak veyahut nisbi nitelikte ticari dava niteliğinde olmayan davaya bakmak görevi asliye hukuk mahkemesine ait bulunmaktadır.
 
 ## Adana BAM 17. HD 2025/1882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181720300)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
@@ -138,6 +154,8 @@ DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 (7) Bu madde kapsamında yapılan tespit ve işlemler kullanım yerini de içerecek şekilde fotoğraflanır ve iletişim bilgilerinin bulunması halinde kalıcı veri saklayıcısıyla da tüketiciler bilgilendirilir." şeklinde olup menfi tespit davalarındaki genel kural birlikte değerlendirildiğinde; ispat yükü, abonesi olan davacının sözleşme hükümlerine aykırı olarak kaçak elektrik kullandığı yönündeki tespite dayanarak davaya konu bedeli talep eden davalı şirkete aittir. (Yargıtay 3. Hukuk Dairesi'nin 21/10/2021 Tarih, 2021/4894 Esas ve 2021/10580 Karar sayılı ilamı)
 
 ## Adana BAM 17. HD 2025/1716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179382600)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
@@ -152,9 +170,11 @@ kullanımına yönelik Cumhuriyet Başsavcılığı tarafından yürütülen her
 
 ## Adana BAM 17. HD 2025/1613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175564500)
+
 DAVALILAR VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
 …
 
 Somut olaya bakıldığında, Davaya konu kaçak elektrik tüketimi tespit tutanağının "Yeni Mah. 17. Sok. No:2 İşyeri Merkez/..." adresine ilişkin olarak "kesilen elektriği yükümlülükler yerine getirmeden açarak kullanma" gerekçesi ile düzenlendiği, kaçak elektrik tespit tutanağında kullanıcı olarak davalı ... Tekstil Mobilya İnşaat Gıda Tic. Ltd.
-Şti. ismine yer verildiği ve ayrıca muhatap olarak ...'ın isminin tutanağa yazıldığı, bu kişinin şirketin yetkili temsilcisi olduğu, kaçak elektrik tespit tutanağının düzenlendiği tarihte kaçak kullanıma konu adrese ilişkin olarak davalı şirket ile dava dışı Elektrik Perakende Satış A.Ş. arasında abonelik sözleşmesinin bulunduğunun tespit edildiği, Elektrik Mühendisi Suat Sarı tarafından tanzim edilen 04/03/2024 tarihli bilirkişi raporunda davacının takip talebinde yer verilenin üstünde alacağının bulunduğu kanaatine varıldığı, bilirkişi raporundaki hesaplamanın 30.05.2018 tarihinde yürürlüğe giren Elektrik Piyasası Tüketici Yönetmeliği'nin 42/1-ç, 44/4, 45/2 ve 46/3 hükümlerine uygun olarak yapıldığı, mahkemece usul ve yasaya uygun bilirkişi raporu hükme esas alınarak davanın kabulüne yönelik verilen kararın usul ve esas bakımından hukuka uygun olduğu anlaşılmıştır.
+Şti. ismine yer verildiği ve ayrıca muhatap olarak ...'ın isminin tutanağa yazıldığı, bu kişinin şirketin yetkili temsilcisi olduğu, kaçak elektrik tespit tutanağının düzenlendiği tarihte kaçak kullanıma konu adrese ilişkin olarak davalı şirket ile dava dışı Elektrik Perakende Satış A.Ş. arasında abonelik sözleşmesinin bulunduğunun tespit edildiği, Elektrik Mühendisi ... tarafından tanzim edilen 04/03/2024 tarihli bilirkişi raporunda davacının takip talebinde yer verilenin üstünde alacağının bulunduğu kanaatine varıldığı, bilirkişi raporundaki hesaplamanın 30.05.2018 tarihinde yürürlüğe giren Elektrik Piyasası Tüketici Yönetmeliği'nin 42/1-ç, 44/4, 45/2 ve 46/3 hükümlerine uygun olarak yapıldığı, mahkemece usul ve yasaya uygun bilirkişi raporu hükme esas alınarak davanın kabulüne yönelik verilen kararın usul ve esas bakımından hukuka uygun olduğu anlaşılmıştır.

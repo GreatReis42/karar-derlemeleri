@@ -20,17 +20,25 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/8356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129782600)
+
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile tahkim şartının bulunduğu durumlarda arabulucuya ilişkin dava şartı hükümlerinin uygulanmayacağını, başvuranın Genel Şartlarda sayılan belgeler ile başvuru yaptığını, aracın gösterilmemiş olması nedeniyle doğan bir zararın da somut delillerle kanıtlanmamış olduğunu, dolandırıcılık bulunduğuna dair dosyada herhangi bir delil bulunmadığını, Anayasa Mahkemesinin tazminatın usul ve esaslarının Genel Şartlara göre belirleneceğine ilişkin hükmü iptal ettiğini, bu nedenle Genel Şartların mevcut uyuşmazlığa uygulanamayacağını, ayrıca istikrar kazanmış Yargıtay içtihatlarına göre tedarik iskontosunun uygulanamayacağını, bilirkişi raporunun denetime ve hüküm kurmaya elverişli olduğunu, KDV' den sigorta şirketinin sorumlu bulunduğunu, vekalet ücretinde hata bulunmadığını belirterek davalının itirazlarının reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/7856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112711400)
 
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu hükümleri uyarınca taraflar arasında arabuluculuk sözleşmesi kapsamında anlaşma sağlanmış olması ve bu durumun uyuşmazlığın mahkemeye taşınmasına engel olmasına, davalı lehine maktu vekalet ücretine hükmedilmiş olmasına göre davacı vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2024/4826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066612200)
+
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile; arabuluculuğa başvurunun Sigorta tahkim dosyalarında zorunlu olmadığı, alınan rapor ile aracın özellikleri, piyasa şartları değerlendirilerek usul ve denetime elverişli bir biçimde kasko bedelinin belirlendiği, araç zaten pert total kabul edildiğinden bu yöne ilişkin itirazın reddi gerektiği, aracın sovtajının davalı ... şirketine bırakılmamış olması nedeniyle çekme belgesine ihtiyaç olmadığı, Yargıtay içtihatlarına uygun şekilde maktu vekalet ücretine hükmedilmesinde isabetsizlik bulunmadığı gerekçesiyle, davalı vekilinin itirazının reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2023/9660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015569400)
 
 İtiraz Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile kısmi dava açılmasında hukuki yarar bulunduğu, Sigorta Tahkim Komisyonuna başvuru yapılabilmesi için arabulucuya gidilmesinin zorunlu olmadığı, hesap raporunda KDV dahil olarak belirlenen hasar bedelinin poliçe limiti nazara alınarak ödenmesine karar verilmesinde isabetsizlik görülmediği, kararda baro pulu, vekaletname gideri ve vekalet harcına ilişkin tahsile yönelik bir hükmü kurulmadığı gibi davacı yararına 1/5 oranında vekalet ücretine hükmedildiği gerekçesiyle davalı vekilinin itirazının reddine karar verilmiştir.
 

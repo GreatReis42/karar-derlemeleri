@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2019/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493815700)
+
 İlk derece mahkemesince, davacı ile dava dışı asıl borçlu şirket arasındaki ticari ilişkinin 27.08.2002-01.05.2003 tarihleri arasında mevcut olduğu, 21.04.2004 tarihi itibariyle davacı ... şirketinin bakiye alacağının 1.099.232,50 TL, asıl ve birleşen davaya konu miktarın da bu miktar olduğu, dava dışı şirketçe 01.05.2003 tarihinde cari hesap alacağına karşılık dört adet toplam 1.549.180,00 TL’lik çek verildiği, bu şekilde cari hesap bakiyesinin kapatıldığı, bu dört adet çekle ilgili ...1.
 
 …
@@ -33,6 +35,8 @@ Menfi tespit davasının kabul gerekçesi bu dört adet çekin faktoring müşte
 SONUÇ: Yukarıda açıklanan nedenlerle ...Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nin 2017/991 E.-2017/1889 K. sayılı hükmünün BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/7930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477685100)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -52,6 +56,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA 13/
 
 ## Yargıtay 19. HD 2018/3742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431404300)
+
 Davacı vekili asıl davada, davalı ile aralarındaki üye işyeri sözleşmesinden doğan alacaklarının tahsiline yönelik icra takibinin itiraz üzerine durduğunu ileri sürerek, itirazın iptaline ve davalı hakkında icra inkar tazminatına kara verilmesini talep ve dava etmiştir.
 
 Davalı vekili asıl davada, davacı bankanın kredi kartı müşterinden tahsil edemediği tutarları davalıdan talep edemeyeceğini belirterek davanın reddini istemiştir.
@@ -67,6 +73,8 @@ Birleşen menfi tespit davası asıl itirazın iptali davasından sonra açılm�
 SONUÇ: Yukarıda (1) no'lu bentte belirtildiği üzere menfi tespit davası yönünden davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/3694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430709200)
 
 Davacı vekili, taraflar arasındaki 04.05.2011 tarihli tarihli arsa payı karşılığı inşaat sözleşmesi uyarınca davalıların davacıya ait daireleri devretmemeleri nedeniyle iskân ruhsatını alamadığını, davacının bunun dışındaki tüm edimlerini yerine getirdiğini, ancak davalıların davacı aleyhine gecikme tazminatı alacağı nedeniyle ile ilamsız ... takibi başlattığını, takibin kesinleştiğini, davacının herhangi bir borcu bulunmadığını ileri sürerek, davacının ... ....... Müdürlüğünün 2014/12506 E. sayılı dosyasında borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -84,6 +92,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalılar veki
 
 ## Yargıtay 19. HD 2018/3554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430141700)
+
 Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporlarına göre, davalı-karşı davacının imzaladığı iddia edilen bireysel bankacılık hizmet sözleşmesi ve kredili mevduat hesabı sözleşmesi ile temlik veren banka ile dava dışı üniversite arasında imzalandığı iddia edilen 2008-2009 eğitim-öğretim dönemine ilişkin sözleşmenin dosyaya sunulmadığı, diğer taraftan temlik veren banka ile dava dışı üniversite arasında imzalandığı iddia edilen sözleşmenin davalı-karşı davacıyı bağlamayacağı, davalı-karşı davacının 2008-2009 eğitim-öğretim dönemine ilişkin herhangi bir ödeme planı imzalamadığı ve talimatı da olmadığı halde temlik eden banka tarafından 16/01/2009 ile 23/03/2009 tarihleri arasında toplam 2.429,00 TL'nin dava dışı üniversite hesabına aktarıldığı anlaşıldığından davalı-karşı davacının davalı bankaya takip konusu borç ile ilgili herhangi bir sorumluluğunun bulunmadığı gerekçesiyle asıl davanın reddine, davalı-karşı davacının davasının kısmen kabulü ile ...
 
 …
@@ -93,6 +103,8 @@ Karşı dava tazminat davası olup, açılmış bir menfi tespit davası bulunma
 SONUÇ: Yukarıda (1) numaralı bentte gösterilen nedenlerle asıl davacı-karşı davalının asıl davaya, davalı-karşı davacının karşı davaya yönelik tüm temyiz itirazlarının reddine, (2) numaralı bentte gösterilen nedenlerle hükmün asıl davacı-karşı davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/17426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393999800)
 
 Davacı; davalı ile boşandıklarını boşanma davasında; davalı lehine yoksulluk ve müşterek çocuk.... lehine iştirak nafakasına hükmedildiğini, nafakaların davalının bilgisi dahilinde davalıya ait banka hesabına yatırıldığını ileri sürerek, nafakanın tahsili amacıyla aleyhine başlatılan icra takibinin tedbiren durdurulması ve alacağın %20si oranında kötüniyet tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 19. HD 2017/5054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350983400)
+
 Davalı vekili, davaya konu yapılan işlemlerin kartın kopyalanması suretiyle üçüncü şahıslar tarafından gerçekleştirilen işlemler olduğu, davacının bilgisi dışında gerçekleştiğini bildirdiği harcamaların kart hesabına alacak kaydedilmiş olduğu, dava tarihi itibari ile davacının, müvekkil banka nezdinde menfi tespit talebinde bulunabileceği bir borcu bulunmadığını ileri sürerek, davanın reddini istemiştir.
 
 Mahkemece, davacının kredi kartından yapılan alışverişin şifresiz olarak yapılmış olduğu, üye iş yerinin kimlik kontrolü yapmaksızın şifresiz işlemle imza karşılığı yaptırdığı alışveriş nedeniyle kusurlu olduğu, davalı bankanın ise yapılan harcamaları kontrol etmeksizin ödeme onayı vererek harcamaları davacının kredi kartı hesabına yansıtmakla kusurlu olduğu, her ne kadar davalı banka kayıtları düzeltmişse de kusuruyla davanın açılmasına sebebiyet verdiği ve tekrar dava konusu tutarı takip konusu yapmaması için davacının davalıya dava tarihi itibari ile borcunun bulunmadığının tespitine ve davalının kusuru sonucu meydana gelen zararı davacıya yansıtmakla davacının huzursuzluk yaşadığı, dava açarak emek ve mesai harcadığı tarafına yansıtılan borç nedeniyle ruhsal açıdan zarara uğradığı ve ticari olarak itibar kaybı yaşadığı gerekçesiyle manevi tazminat talebinin kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -121,6 +135,8 @@ Dava tarihinden önce bankanın davacı hesabına işlediği borç kaydını kap
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/2938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366599100)
 
 Dava, eser sözleşmesi ilişkisi nedeni ile verilen ve davalının edimini ifa etmemesi nedeni ile davalıda kalan çeklerin iadesi ve iptâli istemine ilişkindir.
 
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 23. HD 2017/2145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373457700)
+
 Davacı vekili, müvekkilinin davalı kooperatif ortağı olduğunu, ilerde kullanılması muhtemel gübreler için davalı tarafından kredi verildiğini, buna ilişkin sözleşme imzalandığını, ancak söz konusu gübreleri davalıdan almadığını dolayısıyla borcunun bulunmadığını, buna rağmen davalı tarafından söz konusu kredi borcundan dolayı hakkında icra takibi başlatıldığını, takibi durduramayıp kesinleştiğini, bunun üzerine menfi tespit davası açıldığını, bu arada icra dosyası borcunun tamamının ödendiğini, söz konusu davanın müvekkili hakkında olumlu sonuçlanıp, borçsuzluğunun kesinleştiğini ileri sürerek, takip dosyası borcunun, menfi tespit davası kesinleşinceye kadarki işlemiş faizinin davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı, davanın reddini savunmuştur.
@@ -152,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. HD 2017/1678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318282400)
+
 Davacı, davalının kullandığı elektrik bedeline ilişkin olarak ... İcra Müdürlüğü'nün 2012/422 esas sayılı dosyası ile icra takibi başlatıldığını, takibin dayanağı faturalardan bir tanesinin olağan tüketime, diğerinin ise kaçak elektrik tüketimine dayandığını, davalının kaçak elektrik borcuna yönelik itirazı üzerine takibin bu miktar bakımından durduğunu, davalının itirazının haksız olduğunu belirterek, ... İcra Müdürlüğü'nün 2012/422 esas sayılı dosyası na vaki itirazın iptaline ve %20 icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalı, kaçak elektrik kullanma iddiasının gerçeği yansıtmadığını, kullandığı enerjinin sayaçtan geçtiğini, bu durumda kaçak elektrik kullanımından bahsedilmeyeceğini belirterek davanın reddini dilemiştir.
@@ -165,6 +185,8 @@ Buna göre, mahkemece, anılan menfi tespit davasında verilecek kararın eldeki
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün taraflar yararına HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2017/1043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393049500)
 
 Davacı vekili, müvekkili aleyhine icra takibine konulan çekin ödendiğini ileri sürerek, çekten dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -182,6 +204,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2017/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317970100)
+
 Alacaklı tarafından borçlu aleyhine başlatılan genel haciz yoluyla takipte, alacaklının menfi tespit davası sonucu verilen kararı icra dosyasına ibraz ederek icra emri tanzim edilmesini talep ettiği ve icra müdürlüğünce örnek 4-5 icra emri düzenlendiği, borçlunun icra emrinin tebliği üzerine icra mahkemesine başvururarak, yeni bir icra emri çıkartılmasının, yeni bir alacağın ihdası niteliğinde olduğunu belirterek icra emrinin iptalini talep ettiği mahkemece icra emrinin iptali talebinin reddine toplam alacağın 29.335,22 TL olduğunun tespitine karar verildiği görülmektedir.
 
 …
@@ -189,6 +213,8 @@ Alacaklı tarafından borçlu aleyhine başlatılan genel haciz yoluyla takipte,
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2016/18318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274700300)
 
 Davacı, davalının eski eşi olduğunu, dava dışı ... İnşaat şirketinden bir yazlık satın aldığını, satış bedelini kendisinin ödediğini, ancak davalının sanki satış bedelinin bir kısmını ödemişçesine kendisine karşı icra takibi başlattığını, bu icra takibinden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -207,11 +233,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı yararına BO
 
 ## Yargıtay 19. HD 2016/15093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330958800)
+
 İtirazın iptali davası açıldıktan sonra borçlunun aynı alacak sebebiyle menfi tespit davası açmakta hukuki yararı bulunmamaktadır. Mahkemece birleşen dava yönünden hukuki yarar yokluğundan red kararı verilmesi gerekirken davanın kabulü ile esası hakkında karar verilmesi doğru olmamış mahkeme kararının bozulması gerekmiştir.
 
 SONUÇ: Yukarıda (1) nolu benttea çıklanan nedenlerden asıl davada davacı – birleşen davada davalı vekilinin sair temyiz itirazlarının reddine (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/9805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244407400)
 
 Dava, davalı tarafından başlatılan takip nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -226,6 +256,8 @@ Bu durumda mahkemece, HMK'nın 26. maddesi de gözetilerek, taleple bağlılık 
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/8237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328165000)
 
 Davacı-karşı davalı vekili, davalı borçlu ...'nın alacaklılarından mal kaçırmak amacıyla dava dışı ...’ten olan alacağını diğer davalı ...’e temlik ettiğini belirterek davalılar arasındaki tasarrufun iptaline talep etmiştir.
 
@@ -243,6 +275,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı-karşı davalı ... vekilinin te
 
 ## Yargıtay 17. HD 2016/7944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328268200)
+
 Davacı vekili, davalının davacının park halindeki iki aracına çarpıp zarar verdiğini, zarara karşılık olarak davalının davacıya 6.000,00 TL. bedelli bono verdiğini, davacının araçlarındaki hasarı kendisi karşıladığından davalıdan bononun tahsili için yaptığı icra takibine davalının itiraz ettiğini, davada İcra Mahkemesi'nin takibin durdurulmasına ve davacı aleyhine 2.400,00 TL. tazminat ile masrafa hükmettiğini, İcra Mahkemesi kararının yerinde olmadığını ve davacının davalıdan alacaklı olduğunu belirterek 6.000,00 TL. alacağın kaza tarihi olan 15.05.2009 tarihinden işleyecek faiziyle davalıdan tahsilini, davalının 2.400,00 TL. kötüniyet tazminatı için başlattığı icra takibinin kaldırılmasını talep etmiştir.
 
 Davalı vekili, davacının iddia ettiği trafik kazasının doğru olduğunu; ancak araçlardaki hasarın davalı tarafından giderildiğini, davacının davalıdan alacağı bulunmadığını belirterek davanın reddini savunmuştur.
@@ -259,6 +293,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. HD 2016/5652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207316500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin tarımsal sulama amaçlı su kuyusu açtığını, yaşadığı köyde su sıkıntısı yaşanması ve müvekkiline ait su kuyusu ile köye ait içme su kuyusunun aynı kaynaktan su çekmesi nedeniyle, 2005 ile 2010 yılları arasında tarımsal sulama kuyusunu kullanmadığını, buna rağmen davalı şirketin, sayacın yanık olduğundan bahisle kıyaslama yoluyla 2005 ile 2010 yılları arasında kalan dönem için müvekkili aleyhine 37.500,00 TL borç tahakkuk ettirdiğini, hesaplama yapılırken elektrik kesintilerinin de göz önünde bulundurulmadığını belirterek; müvekkilin davalıya 37.500,00 TL borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; düzenlenen faturaların yasaya uygun olduğunu savunarak; davanın reddine karar verilmesini dilemiştir.
@@ -274,6 +310,8 @@ Diğer taraftan, her ne kadar mahkemece, davanın, 2004 sayılı İİK'nın 72. 
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2016/5334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230822700)
 
 Davalı vekili; kredi kartı başvuru formu ve bankacılık işlemleri sözleşmesi uyarınca davacı adına düzenlenen \[KART] nolu kredi kartının davacıya teslim edildiğini, davacının oğlu olan, dava dışı ...in davacıya ait kredi kartının borcunun yapılandırılması amacıyla müvekkili bankaya müracaatı üzerinde protokol/taahhütname imzalandığını ve borç transferi yapılarak, 2133 numarası ile biten kredi kartına bağlı olarak, dava konusu olan \[KART] nolu sanal kartın oluşturulduğunu, borcun yine ödenmemesi üzerine icra takibi başlatıldığını belirterek, davanın reddini savunmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2012/17020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531820200)
+
 Mahkemece; davacıya uygulanan tedavi şeklinin, bu durumdaki her hasta için uygulanabilir bir tedavi olduğu, uygulanacak her tedavinin avantaj ve dezavantajları ile tedavi sırasında oluşabilecek komplikasyonlarının bulunduğu, bu tedavi şeklinde de olası bir komplikasyonun geliştiği, 8 numaralı dişin fazla sorunu olan bir diş olmasına rağmen, son diş olması, hastanın sabit restorasyon ihtiyacının olması ve hastanın daha hızlı, daha ekonomik ve konforlu protezlere kavuşması için destek olarak kullanılması yönündeki davalı hekimin tercihinin doğru olduğu, bu nedenle diş tedavisi ile ilgili gelişen komplikasyonlarda davalı hekime atfı kabil bir kusur bulunmadığını bildiren bilirkişi raporu esas alınarak davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Bilindiği üzere bir davada maddi olguları ileri sürüp kanıtlamak taraflara, buna uygun olarak da uygulanacak yasa maddelerini bulmak, olayın hukuki nitelendirmesini yapmak ve uygulamak görevi hâkime aittir (HUMK 76.md.). Davaya dayanak yapılan maddi olgu, gerekli tedavi yapılmak suretiyle dişlerin gerçek işlevine kavuşturulmasıdır. Varılmak istenilen sonucun ve buna dayalı olguların hukuki nitelendirilmesi yapıldığında ise, yanlar arasında BK.nun 355 ve devamı maddelerinde düzenlenen eser sözleşmesi ilişkisinin bulunduğu açıklıkla ortadadır. Eser sözleşmelerini diğer iş görme sözleşmelerinden ayıran önemli hususlardan birisi de sonuç sorumluluğu, yani tarafların iradeleri doğrultusunda yüklenici tarafından bir sonucun meydana getirilmesi taahhüdüdür. Burada vekâlet akdindeki gibi sonuç taahhüt edilmeksizin sadece bir işin görülmesi taahhüdü bulunmamakta, bir eserin-sonucun yaratılıp teslim edilmesi borcu altına girilmektedir. Bu borcun altına giren taraf yani yüklenici, BK.nun 356/1 maddesi ve işin mahiyeti gereği işi sadakat ve özenle yerine getirmek zorundadır.
@@ -33,6 +35,8 @@ Diş Hekimleri Odası 02.06.2010 gün ve 2010/14 sayılı Disiplin Kurulu karar�
 Açıklanan duruma göre, mahkemece; eserin kısmen kabul edilmiş olduğu gözetilerek bilirkişi marifetiyle tenzili gereken bedelin saptanması, davacının talep edebileceği maddi tazminat tutarı bu şekilde belirlendikten sonra davacının çektiği ızdırap durumu da gözetilerek manevi tazminatın takdir edilmesi gerekirken, dosya kapsamına uygun düşmeyen bilirkişi raporu ile bağlı kalınarak istemin tümüyle reddine karar verilmesi usul ve yasaya aykırıdır.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2012/2596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750166400)
 
 Davacı dava dilekçesi ile, davalı ... kuruluşunda diğer davalı doktor ...r tarafından yapılan tıbbi müdahalede anestezi sonrası ön dişlerindeki sabit porselen dişlerinin kırıldığından bahisle, dişlerinin tedavisi için ödenen 4.050,00 TL ile 1.000,00 TL maddi ve 10.000,00 TL manevi zararın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararı
 
 ## Yargıtay 15. HD 2008/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856510400)
+
 Davalı reddini savunmuştur.
 
 …
@@ -60,6 +66,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## İzmir BAM 11. HD 2026/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216839900)
+
 DAİREMİZİN (1.) KALDIRMA KARARI: Dairemizin 10.02.2020 tarihli 2017/1633 E. 2020/205 K.
 Sayılı kararı ile, kısa süreli zamanaşımının başlaması için zarar görenin, zarar ile birlikte zararın sorumlusunu öğrenmesi gerektiği, birinin öğrenilmemesi hâlinde zamanaşımı süresinin işlemeye başlamayacağı, zarar ve tazminat sorumlusundan hangisi daha sonra öğrenilirse, zamanaşımı süresinin son öğrenme gününden itibaren işlemeye başlayacağı, zararın öğrenilmesinden amacın, zarar verici olayı değil, zararın varlık ve niteliğini, unsurlarını, kapsamını öğrenmek olduğu, bedensel zararlarda, uğranılan zararın tespit edilebilmesi için, meydana gelen yaralanmanın niteliği de nazara alınarak, öncelikle zarar nedeniyle gerekli tedavi sürecinin bitmiş olması gerektiği, zira, tedavi devam ederken zarar gören kişinin sürekli ve geçici işgöremezlik durumunun tam olarak tespit edilemeyeceği, zararın niteliği ve kapsamının sonradan öğrenildiği hallerde zamanaşımının zararın kesin miktarının öğrenildiği tarihten başlayacağının Yargıtay Hukuk Genel Kurulunun bir çok kararında belirtildiği; somut olayda, 29.09.2006 tarihinde meydana gelen trafik kazası sonucunda davacının sol kalçasında oluşan kırık ve hareket kısıtlılığı nedeniyle tedavi gördüğü, protez ve bir süre sonra protez revizyonu
 uygulandığı, bu tedavi sürecinin bir süre devam ettiği, 11.12.2015 tarihli engelli raporunda sol alt extremite 4 cm kısalık belirtildiği, davacının maluliyet durumu ile ilgili olarak gelişen bir durum olup olmadığı hususunun, konusunda uzman bilirkişi heyetinin değerlendirmesi ile netlik kazanabilecek bir olgu olduğu, bu nedenle, kaza tarihinde yürürlükte bulunan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü hükümlerine göre Adli Tıp Kurumu İhtisas Dairesi'nden, trafik kazası nedeniyle davacının işgücü kaybı oranının kesin olarak belirlenmesi ve davacının işgücü kaybı ve maluliyetinde kaza tarihinden sonraki süreç içerisinde gelişen bir durum olup olmadığı, olmuş ise gelişen bu durumun ne zaman son bulduğu ve maluliyet oranının hangi tarihte netleşmiş olduğu hususlarının da irdelendiği bir rapor alınarak sonucuna göre zamanaşımı def'i hakkında değerlendirme yapılması ve karar verilmesi gerekirken eksik inceleme ile yazılı şekilde davanın zamanaşımı nedeniyle reddine karar verilmesinin hatalı olduğu sonucuna varılarak HMK'nın 353/1-a-6 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına karar verilmiştir.
@@ -69,6 +77,8 @@ uygulandığı, bu tedavi sürecinin bir süre devam ettiği, 11.12.2015 tarihli
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2026/1142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220197500)
 
 Davacı vekili 01/10/2024 tarihli dava dilekçesinde özetle; müvekkil kazazede bebek .... ve annesi müvekkil ....'ın 31/05/2022 tarihinde yolcu olarak bulunduğu .... plakalı araç, sürücü ....'nin sevk ve idaresinde seyir halinde iken direksiyon hakimiyetini kaybederek yoldan çıkması ve sürücü ....'ün sevk ve idaresindeki .... plakalı araçla çarpışması neticesinde yaralamalı trafik kazası meydana geldiğini, her iki müvekkilde de kalıcı maluliyet oluştuğunu, kazazede bebek ....'ın hayati tehlikesinin olduğunu ve tıbbi müdahale ile giderilemeyecek şekilde yaralandığını, dava konusu trafik kazası nedeniyle müvekkil bebek sakat kaldığından ve halen tedavisi devam ettiğinden ve ailesinin maddi durumunun kötü olmasından dolayı adli yardım talebinin kabulünü talep ettiğini, trafik kazası nedeniyle bebek .... bakımından 1.000,00 TL maddi tazminat (800,00 TL iş göremezlik tazminatı + 100,00 TL tedavi gideri + 100,00 TL bakıcı gideri) ile 5.000.000,00 TL manevi tazminat, annesi .... bakımından 1.000.000,00 TL manevi tazminat, babası .... bakımından 1.000.000,00 TL manevi tazminat olmak üzere toplam 7.001.000,00 TL kaza tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan
 tahsiline karar verilmesini talep ve dava ettiği anlaşılmıştır.
@@ -81,6 +91,8 @@ Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şarları A.2 maddesin
 
 ## İzmir BAM 11. HD 2026/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214037500)
+
 3359 sayılı Sağlık Hizmetleri Temel Kanunu 18/2 maddesinde "Kamu kurum ve kuruluşları ve Devlet üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle idare tarafından ödenen tazminattan dolayı ilgilisine rücu edilip edilmeyeceğine ve rücu miktarına, ilgilinin görevinin gereklerine aykırı hareket etmek suretiyle görevini kötüye kullanıp kullanmadığı ve kusur durumu gözetilerek Mesleki Sorumluluk Kurulu tarafından bir yıl içinde karar verilir." şeklinde düzenleme olmakla birlikte 3. fıkrasında ise "İdare, kesinleşen mahkeme kararında hüküm altına alınan tazminatı ödedikten sonra hukuken sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle tazminatın ödenmesine sebep olan ve zorunlu meslekî malî sorumluluk sigortası bulunan kamu kurum ve kuruluşları ile devlet üniversitelerinde görev yapan sağlık meslek mensuplarının yerine geçer.
 Bu sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle her türlü kusuru ve görevinin gereklerini yapmakta ihmal veya gecikme göstererek verdikleri zararlardan dolayı idare tarafından ödenen avukatlık vekâlet ücreti ve yargılama masrafları dâhil tazminat sağlık meslek mensubunun kusuru oranında ve sigorta teminatı dâhilinde tıbbi kötü uygulamaya ilişkin zorunlu malî sorumluluk sigortası yaptırdığı sigorta şirketinden talep edilir." şeklinde düzenleme bulunmaktadır.
 
@@ -89,6 +101,8 @@ Bu sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yapt
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2026/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199701600)
 
 Davacı vekili özetle: Müvekkilinin 23/07/2016 tarihinde davalının iş yerinde çalıştığı sırada elektrik akımına kapılarak elektrik direğinden düşmesi sonucunda yaralandığını, davalı sigorta şirketi tarafından müvekkil işçi için Ferdi Kaza Sigorta poliçesi yapıldığını ileri sürerek geçici ve sürekli iş gücü kaybı zararı için 1.000,00 TL, bakıcı ihtiyacı için 1.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -102,6 +116,8 @@ Tedavi giderleri, hastane, klinik, sağlık yurdu dispanser gibi hasta bakım ye
 
 ## İstanbul BAM 17. HD 2026/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198473200)
+
 Davalı ... ... .... Ltd.
 
 …
@@ -111,6 +127,8 @@ Davalı ... ... .... Ltd.
 Söz konusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın %20’sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülükleri sona erer." şeklinde hüküm içermektedir. Öte yandan, Danıştay 15. Dairesi 2013/773 Esas ve 14/11/2013 tarihli kararı ile önce Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 4. maddesinin 1. bendinde yer alan "Kurum tarafından Sağlık Uygulama Tebliğinde (SUT) yer alan hükümler doğrultusunda" ibaresinin yürütmesinin durdurulmasına karar vermiş olup akabinde 2013/773 Esas 2016/1779 Karar ve 16/03/2016 tarihli karar ile ise, dava konusu Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 4. maddesinin 1. bendinde yer alan "... Sağlık Uygulama Tebliğinde (SUT) yer alan hükümler doğrultusunda" ibaresinin iptaline karar verilmiştir.
 
 ## Sakarya BAM 5. HD 2026/144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190342900)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -123,6 +141,8 @@ Mahkemece davanın kabulüne karar verilmiş ise de; yapılan inceleme ve araşt
 Dosyanın incelemesinde; taraflar arasında Symbol Otel ve Hastane projesi alüminyum çatı ve cephe kaplama sözleşmesi imzalandığı, sözleşmenin 10.3.6 maddesine göre Kartal'da .. Mah. ... Batmaz Sok. No:.../C adresinde bulunan taşınmazın barter yöntemi ile bedeli hak ediş ödemelerinden kesilmek suretiyle davacı yükleniciye bırakılacağının sözleşme ile kararlaştırıldığı, tapu kayıtlarına göre 12/03/2019 tarihinde tapu devrinin yapıldığı, tarafların taşınmazdaki eksik ve ayıplar için 12.02.2019 tarihli tutanağını düzenlediği, davacı taşınmazın geç teslimi sebebiyle gecikme tazminatı ve taşınmazdaki eksik ve ayıplı işlerin onarım ve giderim bedeli tazminatı için eldeki davayı açtığı anlaşılmaktadır.
 
 ## Antalya BAM 13. HD 2026/143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226630400)
 
 Davacı vekili dava dilekçesinde özetle; 16/06/2017 tarihinde davalı ...'ın sevk ve idaresindeki, davalı ...'ya ait ... plakalı tarım makinesi (biçer döver) ile davacı ...'ın idaresindeki aracın kaza yaptığını, araç içerisinde bulunan ve ...'ın eşi olan davacı ...'ın ağır şekilde yaralandığını, kaza nedeniyle Antalya 11. Asliye Ceza Mahkemesinin ... esas sayılı dosyasında yargılamanın devam ettiğini, kaza tespit tutanağında davalı sürücünün asli kusurlu olduğunun tespit edildiğini, davalının kullandığı aracın davalı ...
 
@@ -139,6 +159,8 @@ Davalı ... Sigorta A.Ş. vekili davaya cevap dilekçesinde özetle; müvekkili 
 Antalya 1. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 18/09/2023 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144052700)
 
 Davacı vekili dava dilekçesinde özetle; 10.05.2023 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacının idaresindeki ... plakalı araca tamamen kusurlu olarak çarpması sonucunda meydana gelen kazada davacının yaralandığını, yüzüne aldığı darbe nedeniyle tüm dişlerinin kırıldığını, diş tedavisi nedeniyle pek çok masraf yaptığını, davacının bir kısım tedavi giderleri Devlet hastanesince karşılanmış ise de kaza geçirdiği tarihten tamamen iyileşinceye kadar geçen sürede pek çok masraf yaptığını, iyileşme giderleri çok kapsamlı olduğundan belgelenmesinin mümkün olmadığını, davalı tarafça davacıya herhangi bir ödeme yapılmadığını, sigorta şirketine başvurudan ve arabuluculuk görüşmesinin sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10,00 TL tedavi giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -158,6 +180,8 @@ Yargılama sırasında nöroloji uzmanı doktor bilirkişi tarafından ibraz edi
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076000200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının diş hekimi olup meslek erbabı olduğu, taraflarca imzalanmış bir rekabet yasağı hükmü bulunmakta ise de kanuna mugayir sözleşme hükmü geçersiz olacağından diş hekimliği mesleğinin iki yıl gibi bir süre ile yapılamayacağı yönündeki hüküm uygulama yeri bulamayacağı, çalışanın ekonomik geleceğinin sınırlanması niteliğinde olup geçerli olamayacağı, davalının davacı şirkette idari görevinin bulunması şirketin ticari sırlarına vakıf olabileceği anlamına gelebilir ise de davalının daha sonra çalışmış olduğu iş yerinde aynı minvalde bir görevinin bulunmadığı, davacı şirketin ticari sırlarının buraya taşındığı ve davacının da davalının ticari sırlarını kullanması neticesinde zarara uğramış olduğu yönünde herhangi bir delil, ispat ve iddia bulunmadığı, davalının davacı iş yerinden ayrılarak başka bir iş yerinde diş hekimliği mesleğini devam ettirdiği, iddia edilenin aksine davalı kendi bilgi birikimi ve deneyimini davacı şirkette ortaya koyduğu, davalının hastalarının hekimi takip ederek yeni çalışmakta olduğu iş yerine gitmesinin ise hayatın olağan akışı içerisinde olup davalının hastaları bu yönde
@@ -182,6 +206,8 @@ sayılı TBK'nun 445/2. maddesi taratışılarak oluşacak sonuca göre usuli ka
 Aydın Asliye Ticaret Mahkemesinin 26.11.2021 tarih 2021/288 Esas 2021/154 Karar sayılı kararının KALDIRILMASINA …
 
 ## Antalya BAM 4. HD 2024/1512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111437800)
 
 Davalı ... vekilinin cevap dilekçesinde özetle; davacının tazminat talebinin zamanaşımına uğradığını, .... plakalı aracın müvekkili şirket nezdinde karayolları zorunlu mali mesuliyet sigortası kapmasında sigortalı olduğunu, manevi tazminat hususunda müvekkili şirketinin herhangi bir sorumluluğunun bulunmadığını, sigorta şirketinin sigortalasının kusurlu oranında tazminat ödemesi yapmakla yükümlü olduğunu, müvekkili şirket sigortalısı bulunan ... plakalı aracın dava konusu kazanın meydana gelmesinde kusuru bulunduğunun ispat edilmesi gerektiğini, davacının maluliyet oranının hesaplanması gerektiğini, müvekkili şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 

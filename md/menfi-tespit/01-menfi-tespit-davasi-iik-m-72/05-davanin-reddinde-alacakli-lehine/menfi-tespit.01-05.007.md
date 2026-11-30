@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2026/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194892800)
+
 Davacı vekili dava dilekçesinde; Müvekkilinin '' Katip Kasım Mah. ... Sokak ...
 
 …
@@ -50,6 +52,8 @@ ise davalının aynı teminata ilişkin iki ayrı senedi kötüniyetli olarak ic
 
 ## İstanbul BAM 14. HD 2026/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208938400)
+
 Davalı vekili, istinaf başvuru dilekçesinde özetle; davanın bir yıllık hak düşürücü süre içinde açılmadığını, davacının istinaf sebeplerinin yerinde olmadığını, istinaf talebinin her hâlükârda reddine karar verilmesi gerektiğini, ancak ikinci cevap dilekçesinde davacının gerçeğe aykırı beyanları ve kötü niyetli eylemleri gözetilerek icra inkar tazminatına mahkum edilmesi talepleri konusunda mahkemece karar verilmediğini, kararı bu yönden istinaf ettiklerini, davacı borçlunun takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesi gerektiğini, bu nedenlerle ilk derece mahkemesinin istinafa konu kararının usul ve yasaya aykırı olduğunu belirterek, davacının istinaf başvurusunun reddine, kararın icra inkâr tazminatı bakımından düzeltilmesine karar verilmesini istemiştir.
 
 …
@@ -66,6 +70,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı ve davalı vekillerinin istinaf b
 
 ## İstanbul BAM 13. HD 2026/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200281500)
+
 Davacılar vekili asıl davaya ilişkin dava dilekçesinde özetle; dava konusu icra dosyasında ....- ...ve ortağı da borçlu sıfatıyla takip talebinde belirtilmişse de, adi ortaklığın tüzel kişiliği olmadığından aktif ve pasif dava ehliyeti bulunmadığını, bu nedenle, iş bu davada ".... –...ve ortağı"nın davacı olarak gösterilmediğini, tüzel kişiliği bulunmayan adi ortaklık hakkında başlatılan takibin iptaline karar verilmesi gerektiğini, menfi tespit davalarının arabuluculuğa tabi olmaması nedeniyle 2 iş bu dava arabulucuya başvurulmaksızın dava açıldığını, davalı alacaklı ile müvekkilleri arasında 04.10.2018 tarihinde satım sözleşmesi tanzim edildiğini, iş bu sözleşme ile, davalı alacaklı ...- .... ......... Makinası ile, ...-......
 
 …
@@ -73,6 +79,8 @@ Davacılar vekili asıl davaya ilişkin dava dilekçesinde özetle; dava konusu 
 1-b)Davalının takip başlatmakta haksız ve kötü niyetli olduğu anlaşıldığından kabul edilen asıl alacak olan 40.000 TL üzerinden % 20 oranında olmak üzere kötü niyet tazminatının davalıdan tahsiliyle davacılara VERİLMESİNE, …
 
 ## İzmir BAM 21. HD 2026/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201522700)
 
 Davacı vekili, yukarıda "istem" kısmında yer verilen iddilarına ek olarak, hükme dayanak alınan bilirkişi raporunda; geriye dönük 1 yıllık süre üzerinden ortalama günlük 14 saat çalışıldığının kabulü ile fazladan enerji bedeli hesaplanmış olduğunu, Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin 45/1.c maddesi uyarınca son endeks okuması olan 18.06.2020 tarihi ile kaçak elektrik tespit tarihi olan 23.06.2020 tarihleri arası dönem için günlük 8 saat enerji tüketimine göre kaçak enerji bedeli hesaplanması gerektiğini, davacıya ait işletmenin, akşamları faaliyet gösteren alkollü bir eğlence mekanı olup saat 18:00'den gece 01:30 saatleri arasında faaliyet gösterdiğini, ayrıca kabul edilen 8.828,83 TL'ye takip tarihinden ödeme tarihine kadar olan dönmede avans faizi hesaplanarak tahsil edilmiş olduğundan, hükmedilen miktardan tahsil edilen avans faizi ile birlikte istirdadına, davanın kabulüne karar verilmesi gerektiğini, istinaf başvuru sebep ve gerekçeleri olarak ileri sürmüştür.
 
@@ -87,6 +95,8 @@ Uyuşmazlık ''menfi tespit'/istirdat' istemine ilişkin olup, 2004 sayılı İc
 Kötüniyet tazminatı istemi istemi yönünden verilen hükme yönelik davalı vekilinin istinaf başvurusunun ise HMK'nin 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193699300)
 
 MAHKEME KARARI:İstanbul .....Asliye Ticaret Mahkemesi 27/06/2024 tarihli 2023/339 E. - 2024/446 K.sayılı kararıyla; "...Yasal dayanakları ortaya konularak yapılan bu açıklamalardan sonra somut olaya gelindiğinde, davacıların dava konusu senedin keşidecisi muris ...'ın mirasçıları oldukları, davalı tarafından icra takibi başlatıldığı ve İstanbul .... İcra Hukuk Mahkemesi'nin 2023/... Esas sayılı ilamı doğrultusunda asıl alacağın %10'u oranında teminat mukabilinde dava sonuna kadar davacı-borçlular yönünden takibin durdurulmasına karar verildiği, dava konusu bonoda keşideci muris ... imzası bulunduğu ancak bu imzanın inkarı nedeniyle mirasçıları tarafından açılan iş bu menfi tespit davasında, davacıların imza inkarı nedeniyle grafolog bilirkişiden imza incelemesine ilişkin rapor alındığı ve bonodaki imzanın davacıların murisi ...'a ait olmadığının tespit olunduğu, keza aynı davacılar tarafından açılan imza incelemesine ilişkin İstanbul ..... İcra Hukuk Mahkemesi'nin 2023/.... Esas sayılı dosyasında alınan bilirkişi heyeti raporu ile de dava konusu aynı bonodaki imzanın muris ...'a ait olmadığına ilişkin bilirkişi raporu alındığı görülmüştür.
 Davalı tarafça bilirkişi raporuna mukayese görüntülerinin eklenmediği yönünde itirazda bulunularak Adli Tıp Kurumu'ndan rapor alınması yönünde rapora itiraz edilmiş ise de; bilirkişi raporu içeriğinde senet aslı, imza görüntüleri, örnek belge imza görüntüleri ve imza karşılaştırma tablosunun rapor içeriğinde belirtildiği, raporun açıkça farklılıkları tespit etmiş olması hususları dikkate alındığında raporun hüküm kurmaya elverişli olup, bonodaki imzanın murise ait olmadığının tespit olunduğu, imza itirazının mutlak defilerden olup iyiniyet-kötüniyet ayrımı yapılmaksızın herkese karşı ileri sürülebileceği, bu halde davacıların murisinin imzası nedeniyle davaya konu bono ve icra takibi nedeniyle borçlu olmadıkları kanaatiyle davanın kabulüne karar vermek gerekmiştir. Kötü Niyet Tazminatı Yönünden; İcra ve İflas Kanunun 72. maddesinin 5.fıkrasına göre; “Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırşa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir.
@@ -106,6 +116,8 @@ Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde
 
 ## İstanbul BAM 12. HD 2026/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190625300)
+
 Faturayı teslim aldıktan sonra süresi içinde itiraz ve iade etmeyerek ticari defterlerine kaydeden kimse, bu faturanın mal veya hizmet aldığı için geçerli bir sözleşme ilişkisine göre düzenlendiğini kabul etmiş sayılır ve mal veya hizmet almadığını, bu faturadan dolayı borçlu olmadığını yazılı veya kesin delillerle ispatlaması gerekir.Fatura içeriği malları teslim alan...'un davacı şirket çalışanı olduğu hususunda uyuşmazlık yoktur.Daha evvel satın alınan malzemeler nedeniyle düzenlenen fatura davacı tarafça ödenmiştir. Davacı davalıya sipariş vermediğini ve malları teslim almadığını,yetkili kişi tarafından teslim alınmayan mallar nedeniyle faturanın borç doğurmadığını savunmuştur.Ne var ki , e-faturaya süresinde itiraz etmediği gibi faturanın karşılıklı analiz içeren BA/BS formunda iki ayrı belge ile 2024 yılında alım yapıldığı vergi Dairesinden getirtilen kayıtlarda her iki yanın kayıtlarının uyumlu olduğu anlaşılmaktadır. Esasen davacı da e-fatura olması nedeniyle süresinde itiraz edemediğini kabul etmektedir.
 Yazılı sipariş verildiği kanıtlanamasa da fatura içeriği mallar davacı şirketin daha evvel mal teslim alan çalışanına teslim edildiği anlaşıldığından teslimin geçerli şekilde yapıldığının kabulü gerekir. Çalışan ile davalının işbirliği içinde olduğu ileri sürülmediği gibi bu yolda bir delil gösterilmemiştir.Bu nedenle davacı şirketin mal teslim almaya yetkili çalışanına yapılan teslim nedeniyle davacı şirket fatura bedelinden sorumludur.TBK'nın 551'inci maddesinde "Ticari vekil, bir ticari işletme sahibinin, kendisine ticari temsilcilik yetkisi vermeksizin, işletmesini yönetmek veya işletmesinin bazı işlerini yürütmek için yetkilendirdiği kişidir." olarak tanımlanmıştır. Bu yetki işletmenin alışılmış bütün işlemlerini kapsar.Sigortalı şirket çalışanları da bu kapsamda olup fatura muhteviyatı ürünleri teslim alma yetkileri bulunmaktadır.Şirket adına görülen her işin şirket yetkilisi tarafından yapılması mümkün olmayıp, olağan işler ticari vekiller aracılığıyla yürütülür.
 
@@ -117,6 +129,8 @@ Dava dosyasında davalı lehine icra veznesindeki paranın ödenmemesi için iht
 Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 21. Asliye Ticaret Mahkemesi'nin 10/11/2025 Tarih 2025/9 Esas - 2025/762 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 13. HD 2026/108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193387200)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilleri ... ve ...'ın, diğer müvekkili olan ... A.Ş.'nin ortağı ve müşterek imza ile temsil-ilzama yetkili yönetim kurulu üyesi olduğunu, hiçbir zaman ... A.Ş.
 
@@ -147,6 +161,8 @@ Somut olayda senet üzerinde davacının keşideci, davalının ise lehtar oldu�
 Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188123200)
 
 Davalı vekili cevap dilekçesinden özetle; Davalı vekili cevap dilekçesinde özetle davacı iddia ve taleplerinin usul ve yasaya aykırı olduğunu, icra takibine konu senedin sebepsiz borç ikrarı niteliği taşıdığını ve davacının borçlu olduğunu, davacının iddia ettiği hususların gerçeği yansıtmadığını, emsal niteliğindeki Yargıtay kararlarını dosyaya sunduklarını, emsal niteliğindeki kararlardan da görüleceği üzere icra takibine konu senedin borçlusunun davacı olduğunu, ödeme yapmaması sebebiyle gerekli işlemler yapıldığını belirterek davanın reddine karar verilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 

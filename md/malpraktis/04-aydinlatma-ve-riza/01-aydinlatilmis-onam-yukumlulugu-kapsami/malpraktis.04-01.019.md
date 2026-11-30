@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974071800)
+
 Doktor hastasının zarar görmemesi için, mesleki tüm şartları yerine getirmek, hastanın durumunu tıbbi açıdan zamanında ve gecikmeksizin saptayıp, somut durumun gerektirdiği önlemleri eksiksiz biçimde almak, uygun tedaviyi de yine gecikmeden belirleyip uygulamak zorundadır. Asgari düzeyde dahi olsa, bir tereddüt doğuran durumlarda bu tereddüdünü ortadan kaldıracak araştırmalar yapmak ve bu arada da koruyucu tedbirleri almakla yükümlüdür. Gerçekten de müvekkil (hasta) mesleki bir iş gören doktor olan vekilden tedavinin bütün aşamalarında titiz bir ihtimam ve dikkat göstermesini beklemek hakkına sahiptir. Gereken özeni göstermeyen vekil, TBK'nın 510/1. maddesi hükmü uyarınca vekaleti gereği gibi ifa etmemiş sayılmalıdır.
 Öte yandan 04.04.1997 tarihinde imzalanan ve 09.12.2003 tarih ve 25311 sayılı Resmi Gazete de yayımlanıp yürürlüğe giren Avrupa Biyotıp Sözleşmesi'nin 1, 4 ve 5. maddeleri, 6023 sayılı Türk Tabipleri Birliği Kanunu’nun 59/g maddesi uyarınca çıkartılan Hekim Etiği Yönetmeliği’nin ''Aydınlatılmış Onam'' başlıklı 26. maddesi, Hasta Hakları Yönetmeliği'nin 11, 15 ve 18. maddeleri bağlamında; sağlık hizmetinin verilmesinde tıbbı gereklere uygun teşhis, tedavi ve bakımı özenle yapma görevinin hekime ait olduğu, hastanın uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskleri konusunda bilgi edinme hakkının bulunduğu, bu bilgilendirmenin hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerektiği, hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini ispatlamak zorunda olduğu, ispat yükünün hekimde bulunduğu belirgindir.Gebelik sürecini takip eden hekim, görevini özenle yerine getirmeli ve hastanın bilgi
 alma hakkı kapsamında onu aydınlatmalıdır. Somut olayda, hekimin down sendromunu teşhise yönelik bir hatasının veya bu anomaliyi teşhise yönelik imkanlar konusunda hastayı yeterli ve anlayabileceği şekilde aydınlatmamasının sorumluluğunu doğuracağı açıktır.
@@ -37,6 +39,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 12. HD 2023/1369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940098500)
+
 Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -52,6 +56,8 @@ Ancak genel şartların B.3.3 maddesinde, sigortacının temerrüt faizi ödeme 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalılar vekillerinin istinaf başvurularının ayrı ayrı HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835660200)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, bilirkişi ek raporunda da belirtildiği üzere dava dışı sigortalı doktorun davacıya tarama testlerini yaptığı açık olup, gebelik takibi ya da tarama testlerinin cerrahi müdahale olmadığı da dikkate alındığında, yazılı onam alınmamasının eksiklik olmadığı, bu nedenle dava dışı doktorun yazılı onam almaması sebebiyle kusurundan söz edilmesinin de mümkün görünmediği, yine hastane bünyesinde amniyosentez yapılamaması, dava dışı doktorun bünyesinde bulunduğu hastanede yapılması gereken tüm tetkikleri de yaptığı dikkate alındığında, davacının down sendromlu doğmasından dolayı doktorun kusurlu olmadığının bilirkişi raporları ile tespit edildiği, hükme esas alınan bilirkişi raporuna göre, dava dışı sigortalı doktora atfedilebilecek kusur bulunmadığı, hastane bünyesinde yaptırılabilecek tarama testlerinin yaptırıldığı ve amniyosentez gibi ileri tetkikler için davacı annenin eğitim ve araştırma hastanesine yönlendirildiğinin tespit edildiği, 1219 sayılı kanun uyarınca cerrahi müdahale dışında yazılı onam şartının bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -72,6 +78,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 13. HD 2022/1195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799098800)
+
 Dava, Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -88,6 +96,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## Trabzon BAM 4. HD 2022/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761582300)
+
 Davacı vekili dava dilekçesinde özetle; davacının 28/08/2012 tarihinde 14 yaşındayken Karadeniz Teknik Üniversitesi Farabi Hastanesinde geçirmiş olduğu kalça ameliyatı sonucunda sağ ayağı ile sağ ayak bileği sağa doğru eğilmesi suretiyle en az %73 oranında sakat kaldığını, ihbar olunan doktorun davalı sigorta şirketinin Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk sigortalısı olduğunu, davacının zararın doğduğunu 27/09/2016 tarihinde öğrendiğini, davalı sigorta şirketinin ise davacının sakatlık halinden dava tarihi itibariyle öğrendiğini, tüm bu nedenlerle davalarının kabulü ile davacı için 5.000,00 TL sürekli sakatlık tazminatının ve 200.000,00 TL manevi tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden tazminine karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -103,6 +113,8 @@ Mahkemece iddia, savunma ve dosya kapsamına göre; "davalı sigorta şirketi b�
 Eldeki dosyada tedavinin yapıldığı hastaneden gönderilen evraklardan anestezi uygulaması ile ilgili aydınlatılmış onamın alındığı ancak zarara yol açan operasyon ile ilgili hastanın aydınlatılıp aydınlatılmadığı anlaşılamamaktadır. Mahkemece bu hususun ilgili hastaneden sorulup, aydınlatmanın usulüne uygun yapılıp yapılmadığının değerlendirilmemesi doğru görülmemiştir.
 
 ## İstanbul BAM 12. HD 2022/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749200500)
 
 Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -121,6 +133,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2022/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748613600)
+
 Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -136,6 +150,8 @@ Bu nedenle hekimin sigortacısı davalı ... şirketinin, poliçe kapsamında me
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702241200)
 
 6102 sayılı TTK'nın 1423/2 maddesinde, aydınlatma açıklamasının yapılmaması halinde, sigortalının 14 gün içinde poliçeye itiraz etmesi gerektiği, anılan sürede itiraz edilmemesi halinde poliçenin yazılı şartlarla geçerli olacağının benimsendiği, davacının "tehlikeli hastalıklar" klozunun kapsam ve şartlarına poliçe tanziminden sonraki 14 gün içinde itiraz ettiğine dair iddia ve delil getirmediği anlaşılmaktadır. Poliçenin Genel İşlem Koşullarına aykırı düzenlendiği iddia edilmiştir. Sigortacılık Kanunun, Sigorta sözleşmeleri başlıklı 11. Maddesi; "Sigorta sözleşmelerinin ana muhtevası, Müsteşarlıkça onaylanan ve sigorta şirketlerince aynı şekilde uygulanacak olan genel şartlara uygun olarak düzenlenir. Ancak, sigorta sözleşmelerinde işin özelliğine uygun olarak özel şartlar tesis edilebilir. Bu hususlar, sigorta sözleşmesi üzerinde ve özel şartlar başlığı altında herhangi bir yanılgıya neden olmayacak şekilde açık olarak belirtilir." hükmünü düzenlemiştir.
 Somut uyuşmazlıkta, Yaşam Destek Standart Sigorta Poliçesinde vefat halinde ferdi vefat ve kritik (tehlikeli) hastalıklara karşı, Üreten Çiftçim Paket Sigorta Poliçesinde ferdi kaza sigortası teminatı, tedavi içinde acil vaka sigortası teminatı verildiği, murisin kaza neticesinde vefat etmediği, Yaşam Destek Standart Sigorta Poliçesinde teminat altına alınan kalp krizi tehlikeli hastalık ile vefat ettiği, acil vaka sigorta teminatının ise poliçede de yazdığı gibi sigortalının sağlık problemi konusunda kara ve hava ambulansı ile tıbbi nakil, acil cerrahi yatış tedavi masraflarının karşılanmasına yönelik olduğu, sigorta bilgilendirme formunun taraf imzalarını taşıdığı, davalının aydınlatma yükümlülüğünü yerine getirdiği, "tehlikeli hastalıklar" özel klozunda öngörülen şartın işin özelliğine uygun ve açık olduğu, davacının klozun kapsam ve şartlarına itiraz etmediği, ...'in kalp krizinden itibaren 50 dakika sonra vefat ettiği, rizikonun teminat kapsamında bulunmadığı, mahkemece tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla istinaf başvurunun reddine dair karar vermek gerektiği sonuç ve kanaatine varılmış aşağıdaki hüküm kurulmuştur.

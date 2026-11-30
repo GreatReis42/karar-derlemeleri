@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2017/1238 E., 2017/6239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383963500)
+
 …
 
 ....İdare Mahkemesi'nce, davacılar tarafından şikayette bulunulması üzerine hakkında görevini kötüye kullandığı iddiasıyla ceza davası açılan Uz. Dr. ..'un, ... Asliye Ceza Mahkemesi'nde yargılandığı, Mahkemece ..'a ait tüm teşhis ve tedavi evrakları celp edilerek doktorun kusurunun bulunup bulunmadığının tespiti hususunda Yüksek Sağlık Şurası'na gönderildiği, Yüksek Sağlık Şurası'nın 24-25 Şubat 2011 tarihlerinde yapılan toplantısında konunun incelenerek 12751 sayılı raporun düzenlendiği, düzenlenen raporda kusma ve ishal şikayetiyle gelen hastanın gerektiği gibi muayene edildiği ve kayıtların düzgün olarak tutulduğu, hastanın ilk başvurduğu tarihte menenjiti düşündürecek bir bulgunun olmadığı, kusma ve ishal şikayeti ile gelen her hastaya LP yapılamayacağı, hastaya yapılan uygulamaların tıbbi kurallara uygun olduğu cihetle Uz. Dr. ..'a kusur atfedilemeyeceğinin bildirilmesi karşısında Mahkemenin ... tarih ve ... sayılı kararı ile adıgeçen doktorun beraatine hükmedildiği, ...
@@ -35,6 +37,8 @@ Açıklanan nedenlerle; davalı tarafın kararın düzeltilmesi isteminin kısme
 
 ## Danıştay 15. D. 2016/3365 E., 2017/4565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386441900)
+
 İstemin Özeti : Davacıların yakını N.....nin Morbid obezite tanısı nedeniyle operasyon amaçlı 16/09/2013 tarihinde .....Üniversitesi Tıp Fakültesi Hastanesine yatışı yapılıp takip ve tedavisi devam ederken 19/09/2013 tarihinde vefat etmesinde davalı idarenin kusurlu bulunduğundan bahisle eşi için 136.214,00.-TL ( başta 75.00,00-TL istenilen miktar ıslah edilmiş ) maddi, 75.000,00.-TL manevi, kızı için 30.000,00.-TL maddi, 50.000,00.-TL manevi, diğer kızları E..... ve için ayrı ayrı 50.000,00.-TL manevi zarar olmak üzere toplam 391.214,00.-TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle tazmini istemiyle açılan dava sonucunda, ... İdare Mahkemesi'nce; kişinin, ......
 Üniversitesi Sağlık Uygulama ve Araştırma Merkezi'ne morbid obezite tanısı nedeniyle 16.09.2013 tarihinde operasyon amaçlı yatışının yapıldığı, astım hastalığı öyküsü bulunduğu, iğneye karşı alerjisi olduğu ama adını bilmediğini belirten anmenezi alındığı,17.09.2013 tarihinde genel cerrahi tarafından obezite cerrahisine alındığı, aletlerin giriş yerlerinin cerrahi tarafından açıldığı, cerrahinin önerisiyle Eq......t IV uygulanmaya başlandığı, ilaca alerjisi sonucu solunum sıkıntısı yaşaması üzerine yoğun bakıma alındığı, 19.09.2013 tarihinde vefat ettiği, kişinin ölümünün cerrahi işlem enfeksiyonu önlemek için profilaktik olarak kullanılan Eqı.....t isimli antibiyotiğe bağlı gelişen anafilaksi ve komplikasyonları sonucu meydana gelmiş olduğu, hastadan alınan anemnezde alerjisi olan ilacı bilemediği, cerrahi işlem enfeksiyonunu önlemek için profilaktik olarak kullanılan Eq......t isimli antibiyotiğe karşı gelişen reaksiyona karşı uygun tıbbi işlemlerin yapılmış olması nedeniyle kişinin muayenesinde tedavisinde ve ameliyatında görev alan hekimlere ve yardımcı sağlık personeline kusur atfedilemeyeceği, hastanın geçirdiği operasyonun riskleri ve komplikasyonları hususunda davacıların
 bilgilendirildiğine dair herhangi bir bilgi ve belgenin sunulmadığı, idare eyleminde bu yönüyle hizmet kusuru bulunduğu sonucuna varılarak, yaptırılan hesap bilirkişisi raporuyla davacı eş 'nin destekten yoksun kalma ve maddi kazanç kaybının 136.214,00.-TL ve kızı 'nin destekten yoksun kalma zararının 18.689,00.-TL olduğunun tespit edilmesi üzerine, için 136.214,00.-TL maddi, 40.00,00.-TL manevi bekar olan kızı için18.689,00.-TL maddi, 30.000,00.-TL manevi ve diğer kızları E.....ve için 20.000,00' er TL, olmak üzere toplam 110.000,00.-TL manevi olmak üzere toplamda 154.903,00.-TL maddi ve 110.000,00.-TL manevi tazminatın idareye başvuru tarihi olan 05/06/2014 tarihinden itibaren işletilecek yasal faiziyle davacılara ödenmesi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek taraflarca aleyhlerine olan kısımların temyizen incelenerek bozulması istenilmektedir.
@@ -44,6 +48,8 @@ bilgilendirildiğine dair herhangi bir bilgi ve belgenin sunulmadığı, idare e
 Açıklanan nedenlerle; temyiz istemlerinin reddine, ... İdare Mahkemesi'nin ... tarih ve ... sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2016/4661 E., 2017/4147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501372500)
 
 Devlet Hastanesi'ne getirildiği, sol femur kırığı tanısı konulduğu ve ayağının atele alınarak Ortopedi Servisine yatışının yapıldığı, 05.05.2011 tarihinde hastanın ayakta his kusuru tariflediği, bu nedenle Nöroşirurji konsültasyonu istendiği ve Nöroşirurji tarafından görüldüğü, Nöroşirurjik müdahale gerektiren bir durum olmadığına karar verildiği ve üç hafta sonra EMG kontrolü önerildiği, olaydan 2 gün sonra 06.05.2011 tarihinde ise .....
 Üniversitesi Tıp Fakültesi'ne sevk edildiği, .....Üniversitesi Tıp Fakültesi'nde çekilen alt ektremite dopplar USG'de sol arterde trombus saptandığı, acil Kalp Damar Cerrahisi konsültasyonu istendiği ve sonrasında ameliyata alındığı, Kalp Damar Cerrahisi tarafından arter yaralanması tespit edildiği ve bu yaralanmanın tamir edildiği, aynı ameliyatta Ortopedi tarafından da kırığın tedavi edildiği, 22.06.2011 tarihinde hastanın akıntılı yarası için Plastik Cerrahiye devredildiği, Plastik Cerrahi tarafından yara tedavisi uygulandığı, takiplerinde kırık bölgesinde bulunan sinirlerde hasar oluştuğunun tıbbi belgelerde kayıtlı olduğu, kemik kırıklarının oluşumu esnasında kırık bölgesinde bulunan damar ve sinirlerde kırığa bağlı kısmi hasar oluşabildiğinin ve buna bağlı semptomların zaman içinde gelişebildiğinin tıbben bilindiği, kişide bulunan kırık hattında damar ve sinirlerin bulunduğu, kişide oluşan sinir ve damar hasarının kırık oluşumu esnasında kırığa bağlı oluştuğu, kişinin tedavisinde görev alan sağlık çalışanlarına atfı kabil kusur tespit edilmediği" şeklinde görüş bildirildiği, diğer yandan;
@@ -63,6 +69,8 @@ Açıklanan nedenlerle, ….. İdare Mahkemesi'nin … tarih ve E:….. sayılı
 
 ## Danıştay 15. D. 2015/9988 E., 2017/4146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363442900)
+
 Davacı tarafından, adı geçen İdare Mahkemesi kararının hukuka aykırı olduğu ileri sürülerek, temyizen incelenerek bozulması istenilmektedir.
 
 Dosyanın incelenmesinden; somut olayda hekim uygulamalarında tıbbi eksiklik bulunup bulunmadığı Adli Tıp Kuruluna sorulmuş olup, Kurul tarafından düzenlenen rapora, davacı hakkında düzenlenmiş adli ve tıbbi belgelerin incelenmesi sonucunda; yerleştirilen vidadaki kaymanın yapılan bel fıtığı ameliyatı sonrası ortaya çıkan tabloların bu tür ameliyatlardan sonra her türlü özene rağmen oluşabilen herhangi bir tıbbi kusur ya da ihmal izafe edilemeyen "komplikasyon" olarak nitelendirildiği, kişinin ....Üniversitesi Hastanesi'nde ameliyatını gerçekleştiren sağlık çalışanlarına atfı kabil kusur tespit edilemediğinin belirtildiği görülmüş ise de dosyanın tetkikinden kişinin ameliyatı yapan hekim hakkında.... Tabip Odasına yapılan şikayeti neticesinde tabip odasınca hazırlanan raporda, hastanın ilk ameliyat sonrası yapılan kontrol muayenesi ve tomografisinde yerleştirilen vidadaki kaymanın ameliyatı yapan hekim K...
@@ -75,10 +83,14 @@ Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:....; K:... say�
 
 ## Danıştay 15. D. 2013/4253 E., 2016/3225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219880000)
+
 İstemin Özeti : Davacıların murisi ....... adlı şahsın geçirdiği trafik kazası sonucu kaldırıldığı ...... Devlet Hastanesi ve .... Devlet Hastanesinde kaldığı süre içerisinde, yeterli tıbbi müdahele yapılmadığı, adıgeçen hastanelerde olay tarihinde görevli göğüs cerrahının bulunmaması nedeniyle sevk edildiği ......Üniversitesi Hastanesinde genel cerrah tarafından acilen ameliyata alındığı, ilk olarak başvurduğu ... Devlet Hastanesinde göğüs cerrahı tarafından ameliyata alınmamasının hizmet kusuru olduğu ve tüm bu hizmet kusurları nedeniyle uğranıldığı ileri sürülen anne ve baba için 20.000'er TL'den 40.000-TL maddi (destekten yoksun kalma), anne ve baba için 15.000'er ve diğer davacılar için 10.000'er TL'den 80.000-TL manevi olmak üzere toplam 120.000-TL tazminata olay tarihinden itibaren hesaplanacak yasal faiziyle birlikte hükmedilmesi istemiyle açılan dava sonucunda, ....
 İdare Mahkemesi'nce; bilirkişi raporlarında da belirtildiği gibi davacıların murisi olan......'a, geçirdiği trafik kazası akabinde kaldırıldığı ......Devlet Hastanesi'nde yapılan uygulamaların tıp kurallarına uygun olduğu, multipl travmatik bir kişiye uygulanması gereken konsültasyonlar açısından genel cerrahi konsültasyonu yapılmamasının bir eksiklik olduğu fakat genel cerrahi konsültasyonu yapılarak ölüme neden olan patoloji zamanında tespit edilmiş olsa dahi kişide saptanan patolojinin ağırlığı da gözönüne alındığında kurtulmasının kesin olmadığı, davalı idareye yüklenebilecek herhangi bir kusurun bulunmadığı kanaatiyle davanın reddi yolunda verilen kararın, davacılar tarafından esas yönünden; davalı idarece vekalet ücreti yönünden hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
 ## Danıştay 15. D. 2015/9336 E., 2016/2014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/187711600)
 
 Davacılar tarafından, anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenip bozulması istenilmektedir.
 
@@ -93,6 +105,8 @@ Açıklanan nedenlerle; davacı tarafın karar düzeltme isteminin kabulüyle ..
 
 ## Danıştay 15. D. 2015/9907 E., 2016/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191224700)
+
 İstemin Özeti: ....... Bakanlığı-........ Üniversitesi Eğitim ve Araştırma Hastanesinde 2012 yılında uygulanan böbrek taşı kırma tedavisi sırasında yanlış teşhis ve tedavi nedeniyle belinin kırılması sonucu uğranıldığı ileri sürülen zararın karşılığı olarak şimdilik 238,20-TL maddî ve 100.000,00-TL de manevî olmak üzere toplam 100.238,20-TL tazminatın; olayda davalı idarenin ağır hizmet kusurunun bulunduğu iddiasıyla tedavi tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda, ... İdare Mahkemesi'nce;
 Adli yargıda Sağlık Bakanlığı'na karşı açılan tazminat davasında, idarenin hizmet kusurundan kaynaklanan tazminat davalarının idare aleyhine idari yargıda açılması gerektiği gerekçesiyle verilen görevsizlik kararının temyiz edilmeksizin 19.03.2015 kesinleştiği bu tarihten itibaren itibaren İdari Yargılama Usulü Kanununun 9. maddesi 1. fıkra gereği 30 gün içinde dava açılması gerekirken bu süre geçirildikten sonra 17.09.2015 'de açılan davanın süresinde olmadığı, Öte yandan Adli yargıda Sağlık Bakanlığı'na davanın açıldığı 21.05.2014 tarihi itibariyle idari eylemden ve zarardan haberdar olduğu aşikar olan davacının anılan tarihten itibaren (2577 sayılı Kanunun 13/1. maddesinde öngörülen) 1 yıllık süreyi geçirdikten sonra dava açtığı hususu da dikkate alınınca davanın esasını inceleme olanağı bulunmadığı, gerekçesiyle davanın süreaşımı yönünden reddi yolunda verilen kararın, davacı tarafından hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -101,6 +115,8 @@ Adli yargıda Sağlık Bakanlığı'na karşı açılan tazminat davasında, ida
 Açıklanan nedenlerle; temyiz isteminin reddine,… İdare Mahkemesi'nin … tarih ve … sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2013/6225 E., 2015/5128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/153198300)
 
 Düşüncesi : Dava, ... Üniversitesi Tıp Fakültesi İç Hastalıkları Ana Bilim Dalı ...Bilim Dalında öğretim üyeliği görevini yürüten ve aynı zamanda ... Hastanesinde kısmi zamanlı olarak çalışmakta olan davacının , kamu kurum ve kuruluşlarında çalıştığından bahisle anılan özel sağlık kuruluşunda çalışmasına ilişkin personel çalışma belgesinin iptaline ilişkin İl Sağlık Müdürlüğü'nün 18.4.2011 tarih ve 59085 sayılı işleminin ve anılan işlemde dayanak olarak gösterilen 7.4.2011 tarih ve 27898 sayılı Resmi Gazetede yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 6. maddesiyle ana Yönetmeliğin geçici 14. maddesine eklenen ek fıkranın iptali istemiyle açılmıştır.
 
@@ -117,6 +133,8 @@ Açıklanan nedenlerle, 07.04.2011 tarih ve 27898 sayılı Resmi Gazete'de yayı
 
 ## Danıştay 15. D. 2013/4101 E., 2014/4341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94443700)
+
 Davacı tarafından, hukuka aykırı olduğu ileri sürülerek, anılan İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -130,6 +148,8 @@ Uyuşmazlıkta, … Asliye Hukuk Mahkemesinin E:… esas sayılı dava dosyası 
 Açıklanan nedenlerle, 2577 sayılı Kanun'un 49. maddesine uygun bulunan davacı temyiz isteminin kabulü ile … İdare Mahkemesi'nin … tarih ve E:…; K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 1995/4473 E., 1997/1167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18275700)
 
 Üniversitesi, Tıp Fakültesinde uzmanlık eğitimi gören ve kadrosu Sağlık Bakanlığında bulunan davacının, üniversite kadrosunda olanlarla aynı miktarda döner sermaye payı verilmesi istemiyle yaptığı başvurunun reddine ilişkin işleni iptali ve atandığı tarihten itibaren birikmiş farkların yasal faiziyle birlikte ödenmesi istemiyle açılan davada, davacının Tıpta Uzmanlık Sınavını kazanarak kadrosu Sağlık Bakanlığına bağlı hastanede olmak üzere …
 
@@ -147,6 +167,8 @@ sayılı kararının; davalı idare tarafından, davacının Sağlık Bakanlığ
 Açıklanan nedenlerle, davacının temyiz isteminin reddine, davalı idarenin temyiz işleminin kabulüyle ... İdare Mahkemesi kararının bozulmasına ve dosyanın yeniden bir karar verilmek üzere anılan mahkemeye gönderilmesine 14.4.1997 gününde oybirliği ile karar verildi.
 
 ## Danıştay 8. D. 1994/3716 E., 1995/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17717800)
 
 Üniversitesi Tıp Fakültesi Hastanesinde asistan olarak görev yapan davacının, 1992 Mali Yılı Bütçe Yasasının 46.maddesinin d bendi uyarınca nöbet tazminatı ödenmesi istemiyle yaptığı başvurunun reddine ilişkin işlemin iptali ve hakettiği nöbet tazminatlarının yasal faiziyle birlikte ödenmesi istemiyle açılan davada; ... Üniversitesi Tıp Fakültesi Hastanesinde asistan olarak çalışmakla yataklı tedavi kurumunda görev yaptğı açık olan davacının, 1992 yılı Bütçe Yasasının 46. maddesinin d bendi uyarınca 1.4.1992 gününden itibaren nöbet hizmetleri tazminatından yararlandırılması gerekirken, aksine tesis edilen işlemde hukuka uygunluk görülmediği gerekçesiyle dava konusu işlemi iptal iden ve 1.4.1992 tarihinden itibaren nöbet tazminatı ödenmesine ve dava tarihinden itibaren yasal faiz uygulanmasına ilişkin ... idare Mahkemesinin …
 
@@ -176,6 +198,8 @@ Bu düzenlemelere göre, 5434 sayılı Yasa kapsamında olup, devlet hastanesi y
 Ankara 17.İş Mahkemesi’nin 28.09.2011 gün ve 2010/449 Esas, 2011/571 Karar sayılı kararı ile Ankara Bölge İdare Mahkemesi’nin 04.12.2008 gün ve 2008/1984 Esas, 2008/7517 Karar sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay HGK 2015/1715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114811200)
 
 Söz konusu dava dosyası incelendiğinde, E... bacağında meydana gelen eğrilik ve kısalıktan ötürü uğradığı zararda, tedavisini gerçekleştiren doktorun ve doktorun görev yaptığı davalı M... ait özel hastanenin kusuruna dair hiçbir tespit bulunmadığı, tersine, Adli Tıp Kurumu 3. İhtisas Kurulunca verilen 25.2.2005 tarihli raporda grafiler görülemediği için hekim kusuru olduğuna ilişkin bir görüş bildirilemeyeceği mütalaa edilmiş, 17.5.2005 tarihli bilirkişi raporunda davalı hekim ve hastane dışındaki kişilerin kusur sorumlulukları bulunduğu belirtilmiş, Kocaeli Üniversitesi Tıp Fakültesi'nce düzenlenen 6.12.2006 tarihli bilimsel mütalaada ise meydana gelen zararlı sonuçtan ötürü davalı hekim ve hastaneye bir sorumluluk yüklenemeyeceği bildirilmiş, mahkemece hükme esas alınan İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi'nin 26.9.2006 tarihli raporunda ise, davalı hastaneye hastaya ait film ve grafileri saklama-ması nedeniyle kusur yüklenebileceği, aynı nedenle davalı hekim ve hastaneye yönelik bir tedavi kusuru konusunda görüş bildirilemeyeceği ifade edilmiştir.
 Hükme esas alınan raporda, davalı hastaneye yüklenen kusurun, adeta absürd bir durum olarak ortaya çıkmış olsa da, bilirkişi kurulunca görüş bildirilememesine ilişkin bir kusur olarak kabul edilmesi gerektiği açıktır. Bu durumda, Şişli 4. Asliye Hukuk Mahkemesi'nin 26.5.2009 tarihli kararında, ortaya çıkan zararlı sonuç bakımından, davalı hekim ve hastanenin haksız fiil sorumluluğuna dayanılmış olması maddeten olanaklı olmadığı gibi, mezkur kararda söz konusu fiilin sözleşmesel bir sorumluluk olduğu açıkça belirtilmektedir.

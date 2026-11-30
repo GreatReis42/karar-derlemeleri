@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 23. HD 2024/2589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108882300)
+
 Davanın açıldığı, İzmir 9. Asliye Hukuk Mahkemesince; haciz ihbarnamesinin gönderildiği takipte, davalı alacaklı tarafından dava dışı borçluya karşı kambiyo senedine istinaden takip yapıldığı, ticari iş niteliğindeki takip dosyasından gönderilen haciz ihbarnamesine karşı açılan menfi tespit davasının da mutlak ticari dava olduğu, görevli mahkemenin asliye ticaret mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 Dosyanın gönderildiği İzmir 4. Asliye Ticaret Mahkemesince ise, davanın, İİK.’nun 89/III maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davası olduğu, ihbarnamenin gönderildiği takip dosyasında, davalı-takip alacaklısı ...'nın (temlik ile ...'ın) dava dışı takip borçlusu ... ve ... aleyhinde kambiyo senetlerine özgü icra takibi başlattığı, bu talebe istinaden davacıya 1, 2 ve 3. haciz ihbarnamelerinin tebliğ edildiği, davacının bu ihbarnameler üzerine iş bu davayı ikame ettiği ve takip borçluları ile davalı takip alacaklısına borçlu olmadığını ileri sürdüğü, eldeki davada icra takip dosyasına dayanak kambiyo senetleri ve tüm dosya kapsamına göre tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının ve yahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığı gözetilerek karşı görevsizlik kararı verilmiştir.
 
 ## Kayseri BAM 6. HD 2024/2484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096968700)
 
 Davacı vekili dava dilekçesinde özetle; Kayseri Genel İcra Müdürlüğü’nün ... E. Sayılı dosyasının alacaklısı olan davalı ... vekilinin talebi ile dosya borcu olan 740.624,71 TL için müvekkili olan bankaya 89/1.
 
@@ -74,10 +78,14 @@ Maddesi'nde Mahkemelerin görevinin kanunla düzenlendiği ve göreve ilişkin h
 
 ## İstanbul BAM 40. HD 2024/1651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114853600)
+
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davalı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına, Buna göre: 1-Davanın kabulü ile davacı ... Dış Tic. Ltd. Şti.'nin Manavgat ... İcra Müdürlüğünün ... Esas sayılı dosyasından İİK'nin 89/3 maddesine göre gönderilen haciz ihbarnamesi nedeniyle borçlu olmadığının tespitine, 2-Harçlar Kanununa gereğince alınması gereken 54,40 TL karar ve ilam harcından, peşin alınan 35,90 TL'nin mahsubu ile bakiye 18,50 TL karar ve ilam harcının davalıdan alınarak Hazineye gelir kaydına, 3-Taraflarca yapılan yargılama giderlerinin üzerlerinde bırakılmasına, 4-Davacı taraf lehine vekalet ücreti takdirine yer olmadığına, 5-Artan gider avansının karar kesinleştiğinde ve talep halinde taraflara iadesine, B-İstinaf İncelemesi Bakımından:
 1-Davalı tarafından peşin olarak yatırılan istinaf karar harcının, istem halinde ilk derece mahkemesi tarafından iadesine, 2-İstinaf aşamasında davalı tarafından yapılan 48,50 TL posta ve tebligat gideri ile 162,10 TL istinaf başvuru harcının davacıdan tahsili ile davalıya verilmesine, 3-İstinaf incelemesi duruşmalı yapılmadığından vekalet ücretine hükmedilmesine yer olmadığına, 4-İstinaf için yatırılan gider avansından artan kısmın yatıran tarafa iadesine, Dair dosya üzerinde yapılan inceleme sonucunda, HMK'nin 362/1-a maddesi uyarınca kesin olmak üzere oy birliğiyle karar verildi.25/11/2024 …
 
 ## İstanbul BAM 44. HD 2024/1625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074072200)
 
 İlk Derece Mahkemesi Kararı: Mahkemece 17/10/2023 tarihli Değişik İş kararı ile; "-İhtiyati tedbir talebinin KABULÜNE, Bakırköy ...İcra Müdürlüğü'nün ... Es.sayılı Takip Dosyasına ...
 
@@ -90,6 +98,8 @@ Sayılı dosyası ile 10.10.2023 tarihinde menfi tespit davası açtığı, tedb
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 6. Asliye Ticaret Mahkemesi'nin 13.11.2023 tarih ve 2023/285 D.iş 2023/290 K. sayılı kararına karşı tedbir talep eden vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074263100)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; alınan bilirkişi raporuna göre, davacı şirket yasal defterlerinde dava dışı .... Şti. ile çalışmakta olduğu, dava dışı şirketin dava tarihi olan 21/02/2022 tarihinde davacı şirkete 6.198,73-TL borçlu olduğu, davacı ile dava dışı ...
 
@@ -104,13 +114,19 @@ HÜKÜM:Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davalı vekili
 
 ## Kayseri BAM 1. HD 2024/1384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068853100)
+
 Tüm dosya kapsamı birlikte değerlendirildiğinde; Davacılar tarafından İzmir 8. İcra Müdürlüğünün... E. Sayılı icra takip dosyasından gönderilen haciz ihbarnameleri nedeniyle borçlu olmadığının tespiti istemiyle iş bu dava açılmış olup, davacılara haciz ihbarnamelerinin gönderildiği icra dosyasının incelenmesinde takibin kambiyo senedine dayalı yapılmış kambiyo takibi olduğu yukarıda belirtilen ilamlarda belirtildiği üzere davaya bakmakta görevli mahkemenin Asliye Ticaret Mahkemesi olduğu anlaşılmakla, görevin kamu düzeninden olması, yargılamanın her aşamasında resen gözetilmesi gerektiği hususu dikkate alınarak mahkememizce görevsizlik kararı vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur. " gerekçesiyle Ticaret Mahkemesinin görevli olduğuna ilişkin karar verilmiştir.
 
 ## Ankara BAM 23. HD 2024/1334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072679600)
+
 İİK 89/5. maddesi kapsamında davacının ancak zimmetinde sayılan borcu ödedikten sonra ödediği tutarın kötü niyeti kanıtlanan alacaklıdan ve sebepsiz zenginleşme hükümleri uyarınca borçludan tahsilini istemesi mümkündür. İşbu davanın açıldığı tarih itibariyle davacı zimmetinde sayılan tutarı takip alacaklısına henüz ödemediği, davanın İİK 89/5 maddesine dayalı olarak menfi tespit istemiyle açıldığı, davacının zimmetinde sayılan borcu ödemeden ve İİK'nun 89/3 maddesinde öngörülen 15 günlük hak düşürücü süre geçtikten sonra dava açtığı gözetilerek davanın süresinde açılmaması ve davalı alacaklının kötü niyetinin kanıtlanamamış olması nedeniyle reddine" karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2024/1306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049496400)
 
 MAHKEME KARARI: Bakırköy 7. Asliye Ticaret Mahkemesi'nin 14/02/2024 tarihli 2023/729E. - 2024/192K. sayılı kararıyla; "...İncelenen tüm dosya kapsamı, tarafların iddia ve savunmaları, bilirkişi raporu içeriğine göre; davacı bankanın haciz ihbar tarihi itibariyle hesapta bulunan miktarı icra müdürlüğüne gönderemeyeceğinin bilirkişi marifetiyle belirlendiği, hesap üzerinde bakiye miktarı aşacak nitelikte takyidatların olduğu" gerekçesiyle; Davanın kabulüne, Davacının Küçükçekmece ... İcra Müdürlüğü'nün ... Esas sayılı dosyasından İİK 89. maddesi uyarınca gönderilen haciz ihbarnameleri nedeniyle davalı takip alacaklısına ve dava dışı takip borçlusuna borçlu olmadığının tespitine," karar verildiği görülmüştür.
 
@@ -120,9 +136,13 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 
 ## Sakarya BAM 5. HD 2024/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064562800)
+
 Gebze Asliye Ticaret Mahkemesinin 10/04/2020 tarih 2022/972 E 2023/348 K sayılı kararı ile; Gebze 4. İcra Müdürlüğü'nün 2019/33387 Esas sayılı dosyası incelendiğinde, davacı adına olan üçüncü haciz ihbarnamesi, usulüne uygun olarak düzenlenmiş ve ihtarnamenin tebliğinden itibaren 15 gün içinde takibin yapıldığı veya yerleşim yerinin bulunduğu yer mahkemesinde menfi tespit davası açılabileceği, bu davanın açıldığına yönelik belgenin 20 gün içinde ilgili icra dairesine verilmesi gerektiği ihtarı yapılmış olup, ihbarname davacıya e-tebligat ile 19/03/2020 tarihinde yapılmış olup, 24/03/2020 tarihinde okunmuş sayılmıştır. Davacı eldeki menfi tespit davasını 30/06/2020 tarihinde açmış olup, üçüncü haciz ihbarnamesinin tebliği tarihinden itibaren 15 günlük süre içerisinde dava açılmadığından, Açılan davanın HMK'nın 114/2 ve 115/2 maddeleri gereğince usulden reddine, açılan davanın HMK'nın 114/2 ve 115/2 maddeleri gereğince usulden reddine kesin olarak karar verilmiş, bu karar davacı vekilince istinaf edilmiştir.
 
 ## İstanbul BAM 8. HD 2024/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048202100)
 
 K A R A R Görülmekte olan dava; İİK'nın 89/3.maddesi kapsamında borçlu olmadığının tespiti istemine ilişkin menfi tespit davası olup, ilk derece mahkemesince; 1/Mahkememizin görevli olmaması nedeniyle, HMK'nun 114/.1.(c).b,115. maddeleri gereğince davanın dava şartı yokluğundan reddine, mahkememizin görevsizliğine, 2/01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli Bakırköy Asliye Hukuk Mahkemesi'ne gönderilmesini talep etmelerinin gerektiğine, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğine karar verilmiş, davalı ... vekili tarafından; davaya bakma hususunda görevli mahkemenin Asliye Ticaret Mahkemesi olduğu, ilk derece mahkemesinin Asliye Hukuk mahkemesi'nin görevli olduğu yönündeki belirlemesinde isabet bulunmadığı, kararın kaldırılması gerektiği belirtilerek, yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur.
 Dava, İİK'nın 89. maddesi kapsamında menfi tespit davasıdır. Dava dilekçesi içeriğine göre icra takibinde, davacıya İİK'nın 89. maddesine dayalı ihbarnameler gönderilmiş, 3.haciz ihbarnamesini müteakip davacı tarafından; borcunun bulunmadığı iddiasıyla eldeki dava açılmış olup, davacı ile takip alacaklısı ve takip borçlusu arasında doğrudan bir ticari ilişki bulunmamaktadır. Bu anlamda uyuşmazlık ticari bir uyuşmazlık değil takip hukukundan kaynaklanmakta olup, İİK'nın 89.maddesindeki haciz ihbarnamesi üzerine açılan menfi tespit davalarında görevli mahkeme genel mahkeme olan Asliye Hukuk Mahkemesidir. Ayrıca temel ilişkinin ticari nitelikte bulunmasının veya borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının görevin belirlenmesinde, bir etkisi bulunmamaktadır (-bkz..Yargıtay 19. Hukuk Dairesi'nin 12.04.2016 gün 2016/3568 E., 2016/6425 K. sayılı 26/02/2016 tarih ve 2015/15365 E., 2016/3253 K. Sayılı kararı-) Hal böyle olunca da, ilk derece mahkemesinin görevsizlik kararı isabetli olup, karara karşı davalı vekilinin istinaf başvurusu yerinde değildir.
@@ -130,6 +150,8 @@ Dava, İİK'nın 89. maddesi kapsamında menfi tespit davasıdır. Dava dilekçe
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca; 1/Usul ve yasaya uygun olan ve bilgileri karar başlığında yazılı bulunan ilk derece mahkemesi'nin kararına yönelik davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048256500)
 
 İstanbul Anadolu ... İcra Dairesinin ... Esas sayılı icra takip dosyası kapsamında çıkarılan 3.haciz ihbarnamesinin davacıya 30/05/2023 tarihinde tebliğ edildiği, görülmekte olan İİK'nın 89/3. maddesine dayanan menfi tespit istemli davanın ise 10/07/2023 tarihinde açıldığı anlaşılmıştır. Toplanan delillerin ilk derece mahkemesinin kararı ve gerekçesi ile birlikte istinaf başvuru nedenleri göz önüne alınarak incelenmesi ve değerlendirilmesi neticesinde; dosyadaki bilgi ve belgelere göre ilk derece mahkemesince delillerin tartışılıp değerlendirilmesi ile çıkarılan sonuç ve oluşturulan hükümde usul ve yasaya aykırılık olmamasına, davanın 15 günlük hak düşürücü süre içerisinde açılmaması nedeniyle ilk derece mahkemesince davanın; hak düşürücü süre yönünden reddine karar verilmesinde bir isabetsizlik bulunmamasına, davacılar vekilinin dava açan dilekçesindeki ve aşamalardaki beyan ve iddiaları gereğince görülmekte olan davanın;
 İİK'nın 72.maddesi kapsamında genel hükümlere göre açılmış menfi tespit davası olmadığının, davanın İİK'nın 89.maddesi kapsamında menfi tespit istemine ilişkin olduğunun belirgin olmasına, aksi düşüncenin kabulünün İİK'nın 89.maddesini işlevsiz bırakacak bir uygulama mahiyetinde olacak olmasına göre, usul ve yasaya uygun bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
@@ -139,6 +161,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca; 1/Usul ve yasaya uygun olan ve bilgi
 -MUHALEFET ŞERHİ- İlk derece mahkemesince davanın; İİK'nın 89.maddesinde düzenlenen menfi tespit istemine ilişkin olduğu ve bu nevi davalar için öngörülen hak düşürücü süre içerisinde davanın açılmadığı gerekçesiyle davanın reddine karar verilmiştir. Ne var ki dava açan dilekçedeki iddianın ileri sürülüş biçimine …
 
 ## İzmir BAM 22. HD 2024/1091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031876900)
 
 Davacı vekili, Şırnak İcra Müdürlüğü'nün 2015/543 Esas sayılı takip dosyasında borçlu ... A.Ş.'nin davacı nezdinde doğmuş ve doğması muhtemel hak ve alacaklarının haczi amacıyla tanzim edilmiş üçüncü haciz ihtarnamesinin davacıya 23.02.2016 tarihinde tebliğ edildiğini, borçlu ... A.Ş.'nin 06.06.2009 tarihinde yaptığı olağan genel kurulda aldığı bir kararla ...
 
@@ -164,6 +188,8 @@ Davaya Antalya 6. Asliye Hukuk Mahkemesi'nce bakılması gerektiği halde davan�
 
 ## İstanbul BAM 16. HD 2024/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030002400)
+
 G E R E K Ç E:Dava, İİK’nun 89/3. maddesi uyarınca davacıya gönderilen üçüncü haciz ihbarnamesiyle ilgili menfi tespit istemine ilişkindir. İlk derece mahkemesince görevsizlik nedeni ile davanın usulden reddine karar verilmiştir. Karara karşı her iki taraf vekili de istinaf kanun yoluna başvurmuştur. İstinaf incelemesi HMK 355 maddesi gereğince kamu düzeni ve istinaf sebepleri bağlı kalınarak yapılmıştır.Asıl olan bir davanın genel mahkemelerde görülmesidir. İhtisas mahkemesinde bakılacağına dair özel bir kanun hükmü bulunmayan her davanın genel mahkemelerde görülmesi gerekir. Dava konusu takip dosyasında, davalı takip alacaklısı ... Sanayi ve Ticaret Limited Şirketi tarafından takip borçlusu ihbar olunan ...
 Sanayi ve Ticaret Limited Şirketi’nin borcundan dolayı, davacıya İİK'nun 89/1,2,3. maddeleri uyarınca haciz ihbarnamelerinin gönderildiği, davacının borçlu olmadığı iddiasıyla menfi tespit davası açtığı, davanın tarafları arasında doğrudan bir ticari ilişki bulunmadığı, TTK'nın 4.maddesinde belirtilen mutlak ya da nispi ticari davadan söz edilemeyeceği, davacının icra takibine konu olan davalı ve ihbar olunan şirketler arasındaki ticari ilişkinin tarafı olmadığı gibi, davanın konusunun da alacaklı ve borçlu arasındaki ticari ilişkiden kaynaklanmadığı, davanın HMK'nın 2.maddesi gereğince genel görevli asliye hukuk mahkemesinde görülmesi gerektiği, Mahkemece ilk önce dava şartlarından olan görev hususunu değerlendirmesinin hukuka uygun olduğu kanaatine varılmakla, mahkemenin bu yöndeki kararı usul ve yasaya uygun olduğundan davacı vekilinin ve davalı vekilinin istinaf taleplerinin reddine karar verilmiştir.
 
@@ -186,6 +212,8 @@ HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere,
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Bursa BAM 4. HD 2024/863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216347600)
 
 Davacı dava dilekçesinde; davalı takip alacaklısının Bursa 11. İcra Müdürlüğünün ... Esas sayılı dosyası üzerinden 89/3 haciz ihbarnamesi gönderimi sağlayarak tarafını borçlu saydığını, alacaklı yana borcunun bulunmadığını, borcu kabul etmediğini, söz konusu borçla bir ilgilisinin bulunmadığını, borçlu sayılmasının ve aleyhe işlem yapılmasının haksız ve hukuka aykırı olduğunu, izah edilen nedenlerle, davasının kabulü ile 89/3'e dayalı olarak aleyhine kesinleştirilen icra takibinde borcu olmadığının tespit edilmesini, davalının haksız ve kötü niyetli icra takibinin durdurulmasını, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

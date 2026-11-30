@@ -292,7 +292,7 @@ Kişisel ilişkiden amaç, çocuğun fikri ve bedeni gelişiminin sağlanması y
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82443000)
 
-Kişisel ilişkinin düzenlenmesinde çocuğun özellikle eğitim, sağlık ve ahlak bakımından yararları esas tutulur (TMK md. 182/2). Küçük Ahu Yağmur 18.07.2006 doğumlu olup, babası 31.05.2010 tarihinde ölmüştür. Davacıların torunlarını görmek ve onunla uygun kişisel ilişki kurmak, torun sevgisini tatmak ve çocuğa da bu sevgiyi vermek haklarıdır. Bu haklarını amacına aykırı kullanacakları yönünde dosyada bir delil ve olgu yoktur. O halde davacılar ile torunları arasında uygun kişisel ilişki tesisi gerekirken isteğin reddi doğru görülmemiştir.
+Kişisel ilişkinin düzenlenmesinde çocuğun özellikle eğitim, sağlık ve ahlak bakımından yararları esas tutulur (TMK md. 182/2). Küçük ... ... doğumlu olup, babası 31.05.2010 tarihinde ölmüştür. Davacıların torunlarını görmek ve onunla uygun kişisel ilişki kurmak, torun sevgisini tatmak ve çocuğa da bu sevgiyi vermek haklarıdır. Bu haklarını amacına aykırı kullanacakları yönünde dosyada bir delil ve olgu yoktur. O halde davacılar ile torunları arasında uygun kişisel ilişki tesisi gerekirken isteğin reddi doğru görülmemiştir.
 
 ## Yargıtay 2. HD 2013/1345 K.
 

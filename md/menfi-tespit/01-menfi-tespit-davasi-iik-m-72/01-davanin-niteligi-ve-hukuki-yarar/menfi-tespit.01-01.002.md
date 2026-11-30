@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/4728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177062400)
+
 Dava ve Hukuki Nitelendirme Asıl dava, bankacılık hizmet sözleşmeleri kapsamında genel kredi sözleşmesi ve teminat mektup bedellerinden kaynaklı alacakların tahsili için başlatılan icra takibine vaki itirazın iptali istemine, birleşen dava ise teminat mektup bedellerinden sorumlu olunmadığı iddiasına dayalı menfi tespit istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Birleşen davaya konu kesin teminat mektupları 27.05.2014 tarihinde nakde çevr
 VI.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davalılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince asıl davaya yönelik verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193665800)
 
 Davacı vekili dava dilekçesinde; davacının davalı yüklenici ... İnşaat Şirketi'nden alacaklı olduğunu ve takip başlattığını, ancak borçlunun yeterli malı olmadığını, davalı yüklenici ile diğer davalı arsa sahipleri arasında arsa payı karşılığı inşaat sözleşmesi olduğunu, davalı yüklenicinin edimlerini yerine getirmesine rağmen mal kaçırmak amacı ile kendisine düşen bağımsız bölümleri tapuda tescil ettirmediğini ileri sürerek yükleniciye isabet eden 20... numaralı parsellerdeki, 2-4-6-8 ve 10 numaralı bağımsız bölümlerin tapu iptali ve tesciline mümkün olmadığı takdirde iş bedelinin arsa sahibi davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ Somut olayda, davacı, davalı yükleniciden alacağını tahsil için icra taki
 
 ## Yargıtay 6. HD 2025/3569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182347100)
+
 Davacı vekili dava dilekçesinde; davalının takibe koymuş olduğu takip dosyasına borcunun bulunmadığını belirterek menfi tespit talep etmiştir.
 
 …
@@ -63,6 +69,8 @@ Davanın tarafları arasında görülen itirazın iptali davasının karara bağ
 Davacı vekilinin Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik temyiz itirazlarının kabulü ile sonucu itibarıyla doğru olan Bölge Adliye Mahkemesi kararının gerekçesinin değiştirilerek ve düzeltilerek ONANMASINA …
 
 ## Yargıtay 11. HD 2025/2564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148239700)
 
 Davacı vekili dava dilekçesinde; müvekkili hakkında Alanya İcra Müdürlüğünün 2021/10752 E. sayılı dosyası ile takip yapıldığını, takibin kesinleştiğini, ancak müvekkilinin herhangi bir borcunun bulunmadığını, müvekkilinin dava dışı ... Kargo şirketi ile yaptığı anlaşma doğrultusunda kurye hizmeti vermekte iken bu hizmete ilişkin haklarını karşılıklı anlaşmaya dayanarak 20.000,00 TL'ye davalıya devrettiğini, ödemeleri farklı tarihlerde tahsil ettiğini, devir sürecinin ardından davalının ... Kargo ile sözleşme yaparak kurye hizmeti vermeye başladığını, aradan bir süre geçtiğini, davalının yapmış olduğu ödemelere dayanarak müvekkili hakkında takip yaptığını, müvekkilinin herhangi bir borcunun bulunmadığını ileri sürerek borçlu olmadığının tespitine, kötüniyetli takip tazminatına karar verilmesini talep etmiştir.
 
@@ -80,6 +88,8 @@ Adalet Bakanlığının 6100 sayılı Kanun’un 363. maddesinin birinci fıkras
 
 ## Yargıtay 3. HD 2025/1184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145509400)
+
 Davalı vekili; davaya konu borç ilişkisinin 2019/18248 Esas sayılı icra dosyasından kaynaklandığını, bu icra dosyasında davacı borçluya ödeme emrinin 07.11.2019 tarihinde tebliğ edildiğini, borçlu davacı tarafından 10.11.2019 tarihinde borca itiraz edildiğini, icra dosyasında görüleceği üzere 13.01.2022 tarihinde icra müdürü tarafından icranın durdurulmasına karar verildiğini, vaki itiraz ve icranın durdurulmasına ilişkin icra müdürlüğü kararının borçluya 21.01.2022 tarihinde e-tebliğ edildiğini ve 23.01.2022 tarihinde mevzuat gereği belirlenen süre sonunda otomatik olarak okundu sayıldığını, bu durumda borçlunun itirazının iptalini isteyebilecekleri bir yıllık sürenin 26.01.2022 tarihinde başlamış olup 26.01.2023 tarihinde bu sürenin sona erdiğini, bu tarihten sonra davaya konu takip için itirazın iptali istenemeyeceğinden davacının eldeki davayı açmakta hukuki yararı bulunmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -91,6 +101,8 @@ Davacı vekili; müvekkilinin icra dosyasında iddia edilmiş olan borç ilişki
 1.01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 114. maddesinde hukuki yarar dava şartı olarak kabul edilmiştir. Hakkı ihlal edilen bir kişi davacı olarak mahkemeye başvurup hukuki korunma talep edebilir. Ancak davacının hukuki korunma talep edebilmesi için, korunmaya değer bir yararının bulunması gerekir. Davacının dava hakkına sahip bulunması, mahkemeden hukuki koruma isteyebilmesi için yeterli değildir. Dava açan kişinin ayrıca dava açmakta hukuki bir yararı bulunmalıdır. Kural olarak inşai davalarda ve eda davalarında hukuki yararın bulunduğu varsayılır. Davacı bu tür davalarda hukuki yararının bulunduğunu bildirmek ve ispat etmekle yükümlü değildir.Ancak şüphe halinde hukuki yararın mevcut olup olmadığı inceleme konusu yapılır. Tespit davalarında bu arada menfi tespit davasında davacının davanın açılmasında hukuki yararı bulunmalıdır. Davacı menfi tespit davası açmakta hukuki yararı bulunduğunu bildirmeli, açıklamalı ve gerekirse ispat etmelidir.
 
 ## Yargıtay 11. HD 2024/8109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103171100)
 
 Davalı vekili cevap dilekçesinde; davalının söz konusu genel kredi sözleşmesini ... Şirketi'nin ortağı olduğu dönemde imzaladığını, ortaklıktan 01.11.2013 tarihinde ayrıldığını ve bankaya bu durumun bildirildiğini, müteselsil kefaletin sona erdirilmesi ve bu krediden kaynaklanan risklere karşı teminat olarak verilen ipoteğin kaldırılması amacıyla şirket ile banka arasındaki ilişkilerin yeniden düzenlenmesinin istendiğini, bu doğrultuda ...
 
@@ -113,6 +125,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz itirazları
 
 ## Yargıtay 11. HD 2024/6521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078127400)
+
 Davalı vekili cevap dilekçesinde; davacının eksik harç yatırarak bu davayı açtığını, davacının, dava dışı şirket ile banka arasında imzalanan genel nakdi ve gayri nakdi kredi sözleşmesine 120.000,00 TL limitle müşterek borçlu ve müteselsil kefil olduğunu, asıl borçlu şirketin banka tarafından kullandırılan kredilerde henüz bir temerrüt hali bulunmadığından yasal takip işlemlerinin henüz başlatılmadığını, ancak firma yetkililerinin kaybolması nedeniyle halen meri de olsa kredilerin tahsilinin tehlikeye girdiğini, davacı tarafından tesis edilen ipoteğin ipotek akit tablosunun içeriğinden de anlaşılacağı üzere kefaletten bağımsız olup doğrudan asıl borçlu şirketin kredilerinin teminatını teşkil ettiğini, ipotek resmi senedindeki kefaletin ve kredi sözleşmesindeki kefaletin birbirinden bağımsız olduğunu, davacı tarafından kredinin teminatı olarak tesis edilen ipoteğin de davacının kefaletinin teminatı olmadığını, davacının bankaya temlik cirosu ile devrettiği senetler üzerinde genel kredi sözleşmesinin 70 inci maddesi gereği müvekkilinin tahsil için verilen bu senetler bakımından da rehin takas ve mahsup hakkına sahip olduğunu, kaldı ki davacının vermiş olduğu senet tevdi bordrosunda
 söz konusu senet bedellerinin borçlarına mahsubu hususunda müvekkili bankayı açıkça talimatlandırdığını, nitekim müvekkili banka tarafından tahsil olunan davacıya ait 3 adet senet bedeli 300.000,00 TL'nin davacının müvekkili banka nezdindeki hesabına yatırıldığını, bu tutarın 240.000,00 TL'si üzerine davacının kredi sözleşmesindeki ve ipotek resmi senedindeki kefalet akitleri çerçevesinde müvekkili bankanın rehin takas ve mahsup blokesinin işlendiğini, bakiye kısmından davacının müvekkili bankaya ait kredi kartı borçlarının tahsil edildiğini, kalan tutarın davacı tarafından çekildiğini davacının iddiasının aksine asıl borçlu şirketin borçlarından dolayı sorumluluğunun 120.000,00 TL olmayıp genel kredi sözleşmesi ve ipotek resmi senedinin 5 inci maddesi gereği 240.000,00 TL olduğunu, kaldı ki davacı müvekkili bankadan kullanmış olduğu tüketici kredisinden doğan borcu da sona ermediğinden ipoteğin fekkinin söz konusu olamayacağını savunarak davanın reddine karar verilmesin istemiştir.
 
@@ -127,6 +141,8 @@ yetkisinin bulunduğu, ancak davalı vekilinin 05.12.2018 tarihli dilekçesinden
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davalının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062660400)
 
 Davalı, davaya cevap dilekçesi sunmamıştır.
 
@@ -143,6 +159,8 @@ Asliye Ticaret Mahkemesinin 2014/880 E. sayılı dosyasında itirazın iptali da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076787700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı tarafın TR 2012/11146 T4 numaralı patentine tecavüz etmeyen bir formülasyon geliştirdiğini, davalı patentinin Avrupa Patent Sözleşmesi'ne EPC göre tescil edildiğini, EP1485094B1 numaralı (03743368.7 başvuru nolu) Avrupa Patenti'nin Türkiye'deki validasyonu olup inceleme sürecinin Avrupa Patent Ofisi (EPO) nezdinde yürütüldüğünü, müvekkili şirketin formülasyonu ile dava konusu patentin birbirinden farklı yapılarda olduğunu ileri sürerek müvekkili şirketin geliştirmiş olduğu formülasyonun davalı tarafın TR 2015/11146 T4 nolu patentine tecavüz etmediğinin tespitini talep etmiştir.
 
@@ -165,6 +183,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının resen BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/4615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112818700)
+
 İlk Derece Mahkemesince; eser sözleşmesinden kaynaklanan alacak davasında, eldeki davaya konu alacağa ilişkin olarak davalı ...'in açtığı menfi tespit davasının derdest olduğu, davacının alacak miktarını anılan menfi tespit davasında ispat etme imkanı varken eldeki alacak davasını açmasında herhangi bir hukuki yararının bulunmadığı, davalı ... yönünden aynı alacağa ilişkin başlatılan takip dosyasında takibin durdurulmasına ya da iptaline karar verildiği yönünde herhangi bir iddianın bulunmaması karşısında davacının ...'a yönelik dava yönünden de hukuki yararının bulunmadığı gerekçesiyle davanın hukuki yarar dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -174,6 +194,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Konya Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075718100)
 
 Davalı ... vekili cevap dilekçesinde; davacı adına girişilen icra takibinde çıkarılan ödeme emrini bizzat davacının aldığını, borca itiraz etmediğini, davacının Cumhuriyet Savcılığında hazırlık soruşturması aşamasında verdiği ifadesinde davalı olan eşi ...’ya genel vekâletname verdiğini açıkça beyan ederek davalı ... aleyhine yaptığı şikayetten vazgeçtiğini, davacının icra takibine konu borcu kabul ettiğini savunarak davanın reddini istemiştir.
 
@@ -199,6 +221,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının hüküm
 
 ## Yargıtay 11. HD 2024/3968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054290300)
+
 Davalı vekili cevap dilekçesinde; İzmir 19. İcra Müdürlüğü’nün 2018/6101 sayılı dosyasında ipotek takibi başlatıldığını, davacıların bu takibin devam etmemesi için kötü niyetle takibe ve kıymet takdirine itiraz ettiklerini ve ihalenin feshi taleplerinde bulunduklarını, fakat davacıların tüm bu girişimlerinin olumsuz sonuçlanarak takibe devam edildiğini, bu takip sonucu davalı şirketin alacağının tamamını tahsil edememesi sebebiyle icra müdürlüğü tarafından 163.604,38 TL bedelli rehin açığı belgesi düzenlendiğini, bu belgenin İzmir 21.
 
 …
@@ -219,6 +243,8 @@ Dava konusu İzmir 21. İcra Müdürlüğü’nün 2021/7350 sayılı takip dosy
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2024/3714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061456800)
 
 Şikayetçi ihale alıcısının icra müdürlüğüne müracaat ederek takip dosyasından yapılan ve kesinleşen ihale sonucunda alacağa mahsuben satın aldığı taşınmazın adına tescili için gerekli işlemlerin yapılmasını talep etmesi üzerine, icra müdürlüğünce, borçlular tarafından açılmış olan menfi tespit davasının kesinleşme tarihinin,ihalenin feshi davasının reddi kararının kesinleşme tarihinden önce olduğu,taşınmaz alacağa mahsuben ihale edildiğinden ihale bedelinin takip dosyasında bulunmadığı, alıcı adına tescil halinde dönülmesi imkansız hak kaybına neden olunabileceği gerekçesi ile tescil talebinin reddine karar verildiği, şikayetçinin icra mahkemesine başvurusunda, ihalenin kesinleştiğini,ihale tarihi itibariyle mülkiyetin kendisine geçtiğini, alacağı temlik alan alacaklı olduğundan borçluların temlik eden alacaklı aleyhine açmış oldukları menfi tespit davasının tarafı olmadığını ileri sürerek icra müdürlüğünün, tescil talebinin reddi kararının iptaline karar verilmesini talep ettiği, ilk derece mahkemesince ihalenin feshi davasının reddi kararından önce kesinleşen menfi tespit davası ile borçlu olunmadığı tespit edildiğinden ve hacizler de kaldırıldığından bahisle icra müdürlüğünün
 ret kararında usul ve yasaya aykırılık bulunmadığı gerekçesi ile şikayetin reddine karar verildiği, şikayetçinin istinaf başvurusu üzerine Bölge Adliye Mahkemesince;istinaf başvurusunun kabulü ile ihale bedelinin tamamen yatırılması halinde ihale konusu taşınmazın tescil işlemlerinin sağlanması yönünde talimat verilmesi gerekirken, icra müdürlüğünce tescil talebinin reddine karar verilmesinin yerinde olmadığı gerekçesi ile ilk derece mahkemesi kararının kaldırılmasına,şikayetin kabulü ile icra müdürlüğünün 15/03/2022 tarihli kararının kaldırılmasına karar verildiği, kararın borçlular tarafından temyiz edildiği görülmektedir.

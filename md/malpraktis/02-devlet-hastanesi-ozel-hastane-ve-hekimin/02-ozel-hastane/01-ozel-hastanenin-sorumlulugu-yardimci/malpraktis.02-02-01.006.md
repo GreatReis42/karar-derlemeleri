@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/34504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103197300)
+
 Davacı, geçirdiği kaza sonrası davalı hastanede film çekildikten sonra doku zedelenmesi teşhisi konulduğunu, istirahat etmesine rağmen ağrıları dinmeyince başka sağlık kuruluşuna başvurduğunu ve burada ilk teşhisin hatalı olduğunun, femur kırığı nedeniyle acil ameliyat olması gerektiğinin anlaşıldığını total kalça protezi ameliyatı olduğunu, yanlış teşhis nedeniyle zaman ve işgücü kaybettiğini, tedavisinin güçleştiğini, hayati riske maruz kaldığını ileri sürerek 13.000,00TL maddi, 30.000,00TL manevi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı kusurunun bulunmadığını savunarak davanın reddini dilemiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/32687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370249400)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 …
@@ -54,9 +58,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 23.12.2013 gün, 2013/3706 E
 
 ## Yargıtay 17. HD 2014/6820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369555200)
+
 Asliye Ticaret Mahkemesi ise, maddi ve manevi tazminat isteminde, uyuşmazlığın davalı hekim yönünden vekalet davalı Özel Sağlık tesisi yönünden ise adam çalıştıranın sorumlu yönünde olduğu ve bu durumunda Türk Borçlar Kanun'unda düzenlenmiş bulunduğu gerekçesiyle, görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 13. HD 2013/26131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554028900)
 
 Davalılar, davanın zaman aşımına uğradığını, sağ testiste şişme nedeniyle gelen hastaya yapılan dopler USG sonucu testis tümörü tanısı konulup orşiektomi yapıldığı, seminom saptanan hastada yara iyileşmesinin ardından gerekli kan testleri ve BT istenip sonuçları gelir gelmez onkolojiye sevk yapıldığını, savunarak davanın reddini savunmuştur.
 
@@ -72,6 +80,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenle dahili davalıların tüm,da
 
 ## Yargıtay 15. HD 2010/5692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778192400)
+
 Davacı, burnuna davalılardan Plastik ve Rekonstrüktif Cerrahi Uzmanı Op.Dr. .. tarafından estetik ameliyat yapıldığını, ancak adı geçen doktorun kusuru ve mesleki yetersizliği sonucu burnunun çöktüğünü ve eskisinden de çirkin bir hal aldığını, diğer davalı ...–Mesa Mesken San. A.Ş.’nin ise B.K.’nın 55. maddesi uyarınca istihdam eden sıfatıyla ortaya çıkan zarardan sorumlu olduğunu ileri sürerek 5.000,00 TL maddi, 155.000,00 TL manevi tazminatın davalılardan müştereken ve mütesessilen tahsilini istemiş, davalılar ise; davacıya yapılan ameliyatta herhangi bir kusurları olmadığını, meydana gelen olumsuz sonucun bir komplikasyon olarak değerlendirilebileceğini, gereken özen yükümlülüğünün gösterildiğini belirterek davanın reddini savunmuşlar, mahkemece, alınan Adli Tıp Kurulu raporu doğrultusunda verilen red kararı davacı vekilince temyiz edilmiştir.
 
 …
@@ -85,6 +95,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin diğer temy
 …
 
 ## Yargıtay 13. HD 2007/14132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840943200)
 
 Davacılar, murisleri ...’nın davalı ... şirketinin sahibi olduğu Keçiören polikliniğinde davalı KBB uzmanı doktor ... tarafından 17.10.1997 tarihinde saat 10.15’de bademcik ameliyatı edildiğini, ameliyattan sonra iki kez yapılan kontrolden sonra hastanın ağzından ve burnundan şiddetli kan gelmesi nedeni ile davalı doktor ...’ın isteği ile saat 15.00 gibi ambulansla davalı ... Hastanesi’ne ulaştırıldığını, bu hastanede de gereksiz şekilde bekletildikten sonra ameliyata alındığını ve saat 16.00 da ameliyata katılan ...
 
@@ -106,6 +118,8 @@ SONUÇ: Yukarıda açıklanan 1. bent gereğince davalı ...’ın tüm, 2.bent 
 
 ## Yargıtay 13. HD 2006/12109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841112400)
+
 Davalılar olayda kusurlarının bulunmadığını belirterek davanın reddini dilemişlerdir.
 
 …
@@ -113,6 +127,8 @@ Davalılar olayda kusurlarının bulunmadığını belirterek davanın reddini d
 O halde, mahkemece, davalı doktorlar ve hemşirenin olaydaki sorumlulukları ve kusur dereceleri üzerinde durulması, gerektiğinde bu konuda yeniden bilirkişi incelemesi yaptırılarak elde edilecek sonuca uygun bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olduğu gibi, öte yandan, Avukatlık Asgari Ücret Tarifesinin 3/son maddesi hükmü gereğince müteselsilen sorumlu olanlar aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili yararına ... avukatlık ücretine hükmetmek gerekirken, her bir davacı aleyhine ayrı ayrı vekalet ücreti yükletilmesi usul ve yasaya aykırı olup, bozma nedenidir. Bu nedenlerle ... çoğunluk kararına katılamıyorum.
 
 ## İstanbul BAM 46. HD 2026/286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196640500)
 
 Davacılar dava dilekçesinde özetle; ...davalılardan ... AŞ’de çalışmakta olan Dr. ... tarafından bel fıtığı ameliyatı olduğunu, ancak ameliyat sonrası iyileşme olmadığından Dora Hastanesinde yeniden ameliyat olduğunu ve ameliyat esnasında iki adet spanç ( gazlı bez ) unutulduğunun tespit edilerek tutanak tutulduğu ve fotoğraf çekildiğini, bu sebeple ameliyatı gerçekleştiren davalı ...’ın mesleki hatası olduğundan kendisinin, davalı ... A.Ş’nin istihdam edenin sorumluluğunun, diğer davalılardan ... ...
 
@@ -124,6 +140,8 @@ A.Ş. yönünden açılan davanın reddine, davacı tarafın ... A.Ş. hakkında
 
 ## Adana BAM 17. HD 2026/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189111800)
+
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: ... Sigorta şirketi de maddi tazminat bakımından müşterek müteselsil sorumlu olup, maddi tazminat talebinin bu sigorta yönünden tümden reddi yerinde olmadığını, her ne kadar tazminat miktarının mali mesulüyet poliçesi kapsamında kaldığı ve ihtiyarı mali mesulİyet poliçesi kapsamına girmediği gerekçesiyle reddedilmişse de delillerin değerlendirilmesinde yanılgıya düşüldüğünü, maddi tazminat hesabında 2385,65-TL tedavi gideri için yapılan yakıt giderinin dikkate alınmaması delillerin değerlendirilmesinde hukuka aykırı olduğunu, zarar görenin kurtarılmasının, sağlığının ve çalışma gücünün geri gelmesi v.b. için yapılan, yapılması gerekli olan bütün giderler zarar tutarının belirlenmesinde gözönünde bulundurulması gerektiğini, tedavi için yapılan ulaşım giderlerinin, kusurlu olan tarafa yüklenmesi gerektiğini, ...
 
 …
@@ -131,6 +149,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: ... Sigorta �
 Dava konusu uyuşmazlığın çözümünde, davacı taraf ile davalı doktor ve hastane arasındaki ilişki vekalet ilişkisi olduğu ve tüketici mahkemesinin görevli olduğu, tıbbi malpraktis nedeniyle doktorun sigorta şirketine karşı açılacak davalarda ise Asliye Ticaret Mahkemesinin görevli olduğu , ancak davanın doktor ve hastane ile birlikte arada sözleşme ilişkisi bulunmayan sigorta şirketi / şirketlerine karşı birlikte açıldığında, temel ilişki olan vekalet sözleşmesinin TKHK kapsamında kaldığı, davalılar arasında ihtiyari dava arkadaşlığı bulunduğu, usul ekonomisi, müteselsil sorumluluk ilkesi, uyuşmazlığın nitelik itibarıyla nispeten işin uzmanı olan mahkemece karara bağlanması, davaların makul süre içinde bitirilmesi yükümlülüğü hususları değerlendirildiğinde, davaların birlikte tüketici mahkemelerinde görülmesi gerekmektedir.
 
 ## İzmir BAM 4. HD 2025/2334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181868800)
 
 Davacılar vekili 25/06/2019 tarihli dilekçesi ile; davalı ....'in, İzmir 22. Asliye Ceza Mahkemesinde devam eden 2018/116 E. sayılı dosyaya ... plaka sayılı araca ilişkin .... Sigorta A.Ş. tarafından tanzim edilmiş poliçe örneğini sunmuş olması nedeniyle ...Sigorta A.Ş.'ye karşı dava açılmış olup,... plaka sayılı aracın sigorta poliçesini tanzim eden sigorta şirketinde hataya düşüldüğünü belirterek, HMK'nun 124/3. maddesi uyarınca düzenlemiş bulundukları ekte sunulu dava dilekçesinin ...
 
@@ -147,6 +167,8 @@ Maddi tazminat yönünden; davacı ... yönünden açılan maddi tazminat davas�
 Davalılar araç sürücüsü ve araç işleteni vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkrası (b-1) bendi uyarınca istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/2007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili davacı Derya'nın 17/12/2016 tarihinde babası Ferhat'ın kullandığı ... plakalı araçta yolcu olarak bulunduğu esnada Ankara'dan dönüş esnasında Bolu Gerede yolunda aracın Çamlıdere istikametine girdiği sırada davalı... yönetimindeki... plakalı araç ile çarpışması sonucu yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, kazanın meydana gelmesinde savcılık kusur raporuna göre ... plakalı araç sürücüsü ...'un asli kusurlu, ... plakalı araç sürücüsü davalı...'ın tali kusurlu bulunduğunu, davacının kaza sonucu önce Kızılcahamam Devlet Hastanesi, daha sonra Ankara Eğitim Araştırma Hastanesine sevk olunduğunu, burada yapılan ameliyat sonucu yatalak ve %100 maluliyetli kaldığını, vesayet altına alındığını, kaza tarihinde müvekkilinin 28 yaşında evli ve çocuksuz olup Gebze adliyesinde zabıt katibi olarak görev yaptığını, devlet memuru olduğunu, kaza sebebiyle kesin ve geçici maluliyetten kaynaklı tazminat talepleri, SGK tarafından karşılanmayan tedavi giderleri taleplerinin olduğunu, kaza sebebiyle tarif edilemez nitelikte acılar ve ameliyatlar geçirdiğinden davalı...'dan 100.000 TL manevi tazminat talepleri olduğunu, ömür boyu
 bakıcı ihtiyacı bulunduğunu, konuşamadığını, tek başına yürüyemediğini ve bilincinin kapalı olduğunu, davalı ...
@@ -169,6 +191,8 @@ A-Davacı vekili, davalı ... Sigorta A.Ş. vekili ile davalı... vekilinin isti
 
 ## İzmir BAM 4. HD 2025/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154419200)
+
 Davacı vekili dava dilekçesinde özetle; 24.11.2016 tarihinde davacının yolcu olduğu taksinin karıştığı trafik kazasında ağır şekilde yaralandığını, kaza tespit tutanağına göre... plakalı araç sürücüsü davalı ...'in kazanın oluşumunda tam kusurlu olduğunu, davacının kaza sonrasında uzun ve zor tedaviler geçirdiğini ve müvekkilinin ameliyat olmak zorunda kaldığını, davacının haftalarca yatalak kaldığını, bu sürede bakıcı tutmak zorunda kaldığını, vücudunda oluşan yara ve kırıklar nedeniyle şiddetli ağrılar çektiğini, tuvalet ihtiyacını bile tek başına karşılayamadığını, maddi ve manevi zarara uğradığını, ömür boyu iş gücü kaybına uğradığını beyan ederek öncelikle kazaya karışan... plakalı aracın devrinin önlenmesi için trafik kaydına ihtiyaten teminatsız tedbir konulmasına, davalı araç maliki ....
 
 …
@@ -185,6 +209,8 @@ Tüm bu nedenlerle davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun
 
 ## İstanbul BAM 12. HD 2025/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158516300)
+
 Dava, davacı şirket çalışanı tarafından şirket yetkililerinin bilgisi ve izni dışında davalı banka nezdinde yapılan işlemler sonucunda uğranıldığı iddia olunan maddi zararın davalı bankadan tahsili istemine ilişkindir.
 
 …
@@ -200,6 +226,8 @@ Bu nedenle davalının hesabın açıldığı tarihten itibaren tüm talimatlar�
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 16. Asliye Ticaret Mahkemesi'nin 2015/162 Esas - 2022/65 Karar sayılı 03/02/2022 tarihli kararının, HMK'nın 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın kısmen kabulü ile 222.547 …
 
 ## İstanbul BAM 12. HD 2025/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155618500)
 
 İLK DERECE MAHKEME KARARI:Mahkemece davaya konu tıbbi müdahale sonrası meydana gelen anafilaktif reaksiyon sonrası hatalı tıbbi uygulama neticesinde davacıların murisinin kurtarılamayarak vefat ettiği, davalı hastanede davalı hekim tarafından yapılan tıbbi müdahalenin hatalı olması nedeniyle davalı hekimin kusurlu ve sorumlu olduğu, davalı hastanenin de gerekli donanımı bulundurmaması nedeniyle kusurlu olmasının yanı sıra davalı hekimi istihdam edenin sorumluluğu kapsamında sorumlu olduğu, davalı sigorta şirketinin davalı hekimin gerçekleştirdiği tıbbi müdahale ve eylemleri olay tarihi (08/08/2016) itibariyle kapsayan tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigortası poliçesinin bulunması ve manevi tazminatın poliçe kapsamında olması nedeniyle poliçe limiti dahilinde sorumlu olduğu bu haliyle davalıların davacıların murisinin vefatı nedeniyle davacıların uğradığı manevi zarardan dolayı müteselsilen sorumlu oldukları; bu haliyle tedavinin vefat ile sonuçlanması,tarafların kusur oranı ve sorumlulukları,sosyal ve ekonomik durumu, müteveffa ve davacıların yaşı, ülkenin ekonomik koşulları, paranın alım gücü birlikte değerlendirilerek olay ve vefatın davacılarda yarattığı
 elem ve ızdırabın ağırlığı ve manevi tazminatın belirlenmesine ilişkin tüm ilke ve kuralların dikkate alındığı gerekçesiyle, davanın kısmen kabulü ile 252.433,60-TL maddi tazminatın 08/08/2016 tarihinden işleyecek yasal faiziyle birlikte (davalı ...Sigorta için poliçe limiti dahilinde ve 07/05/2019 tarihinden işleyecek yasal faizinden sorumlu olmak kaydıyla) davalılardan tahsilde tekerrür olmamak kaydıyla müteselsilen alınarak davacı eş ...'a verilmesine; davacı eş ... için 50.000-TL, davacı çocuk ... için 20.000-TL, davacı çocuk ... için 20.000-TL ve davacı torun ... için 8.000-TL manevi tazminatın 08/08/2016 tarihinden işleyecek yasal faiziyle birlikte (davalı ...Sigorta için poliçe limiti dahilinde ve 07/05/2019 tarihinden işleyecek yasal faizinden sorumlu olmak kaydıyla) davalılardan tahsilde tekerrür olmamak kaydıyla müteselsilen tahsiline, fazla istemlerin reddine karar verilmiştir.

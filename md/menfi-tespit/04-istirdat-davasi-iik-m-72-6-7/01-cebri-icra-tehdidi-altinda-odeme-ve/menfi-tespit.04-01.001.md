@@ -29,11 +29,15 @@ Menfi tespit davası borçlunun borcu henüz ödemeden önce borçlu bulunmadı�
 
 ## Yargıtay HGK 2025/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178809400)
+
 Dosya içeriğine göre davacı vekili tarafından icra tehdidi altında ödenen çeklere ilişkin bedelin istirdatı talep edilmiş ve dava dilekçesinde harca esas bedel olarak 212.215,00 TL gösterilmiştir. Ayrıca istirdat talebine konu icra takip dosyasında davacı tarafça ödenen tutarın 212.215,00 TL olduğu anlaşılmaktadır.
 
 Bölge Adliye Mahkemesince davalı banka yönünden yeniden hüküm kurularak davanın esastan reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edildiği anlaşılmakla …
 
 ## Yargıtay HGK 2025/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131810300)
 
 Davacı vekili; müvekkili aleyhine davalı ... tarafından iki adet bonoya dayalı olarak icra takibi başlatıldığını, icra takibine konu bonoların müvekkili ile davalılardan ...'in birlikte dava dışı ...'in kullanmış olduğu üretici kredi sözleşmesine kefalet nedeniyle düzenlendiğini, dava dışı asıl borçlunun borcunu ödemediğini, bunun üzerine davalı ...'in borcu ödeyerek bonoları bir tutanakla dava dışı bankadan teslim aldığını, babası olan davalı takip alacaklısı ...’e ciro ettiğini, bonolarda müvekkili ile davalı ...'in hukuken aval veren durumunda olduklarını, bu nedenle müvekkilinin borcun 1/3 ünden sorumlu olduğunu ileri sürerek müvekkilinin icra takibine konu borcun 2/3 oranına isabet eden 3.455.000.000,00 TL’lik (3.455,00 TL) kısmından borçlu olmadığının tespitine ve davalılar aleyhine kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Davalı ... vekili; davacının hakkında yapılan icra takibine itiraz ettiğin
 
 ## Yargıtay HGK 2021/1508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726587900)
+
 Davacı vekili dava dilekçesinde; davalı şirketin 13.09.2006 tarihli sözleşme kapsamında 7011 kodlu hizmet bedelini dayanak göstererek Beyoğlu 1. İcra Müdürlüğünün 2008/15886 sayılı dosyasında müvekkili aleyhine icra takibi başlattığını, müvekkilinin genel müdürlükten aldığı onay ile toplam 14.516,98TL’yi menfi tespit ve istirdat davası açılması şartıyla davalıya ödenmek üzere icra dosyasına yatırdığını, oysa davalı ile imzalanan sözleşme ve sözleşmenin eki teknik şartname hükümleri gereğince davalıya ödeme yapılmasını gerektiren bir durum olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 7.500TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -66,6 +72,8 @@ Somut olayda davacı taraf, aleyhine girişilen icra takibi üzerine ihtirazi ka
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660667500)
 
 Menfi tespit davasının istirdat davasına dönüşmesi üzerine, mahkemenin davanın kabulüne karar vermesi hâlinde, bu kararın icra takibinde ödenmiş olan paranın borçluya geri verilmesine ilişkin bölümü için, borçlunun ayrı bir ilamlı takip yapmasına olanak ve gerek yoktur. Borçlunun, m. 72/5, c.2 hükmüne göre icranın eski hâle getirilmesini istemesi gerekli ve yeterlidir. Bu hâlde de icranın eski hâle getirilebilmesi için istirdat davasının kabulü kararının kesinleşmesi gerekir (m. 72/5, c.2). Borçlu, İİK'nın 72. maddesinin 6. fıkrasına göre menfi tespit davasından dönüşen istirdat davasının kabulü kararının faiz, tazminat ve yargılama giderlerine ilişkin bölümü için ilâmlı icra yoluna başvurabilir; fakat, bunun için de, istirdat davasının kabulü kararının kesinleşmesi gerekir (Kuru, s. 390-391). Nitekim bu hususlar Hukuk Genel Kurulunun 11.02.2020 tarihli ve 2018/8-55 E., 2020/130 K. sayılı kararında da benimsenmiştir.
 
@@ -129,6 +137,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 10. HD 2025/13276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195087000)
+
 Davalı Kurum vekili, müvekkili Kurum tarafından yapılan işlemin usulüne uygun ve doğru bir işlem olduğunu bu sebeple iptal edilmesinin yasaya uygun olmayacağını dava, dilekçesini ve davacının taleplerini kabul etmediklerini, davanın reddi gerektiğini talep ve savunmuştur.
 
 …
@@ -141,6 +151,8 @@ Hukuk Dairesinin 2023/11448 Esas, 2024/585 Karar sayılı son bozma ilamında da
 Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200048400)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin davalı şirketin hissedarı olduklarını, davalı şirketin 29.08.2023 tarihinde olağan genel kurul toplantısında sermaye artırım kararı ve değişen esas sözleşmenin sermaye başlıklı maddesi gereğince; sermaye artırımına, artılan sermayenin nakden taahhüt edilen kısmının 1/4'ünü, sermayeyi artıran genel kurulun tescili öncesinde davalı şirkete ödeyerek iştirak etmiş olan müvekkillerin, artılan sermayenin nakden taahhüt edilen kısmının 3/4'ü yönünden esas sözleşmede yazılı olan 24 aylık vadenin hitamı öncesinde, davalı şirkete muaccel bir borçlarının bulunmadığı hususunun tespitine karar verilmesini talep etmiştir.
 
@@ -156,6 +168,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itiraz
 
 ## Yargıtay 10. HD 2025/6201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157828700)
+
 Davalı ... vekilinin cevap dilekçesinde özetle; davaya konu borcun ... ...
 
 …
@@ -167,6 +181,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile tüm dosya kapsam�
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/9059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106077900)
 
 Davacı vekili dava dilekçesinde; müvekkili şirkete ait işyerlerine İstanbul 23. İcra Müdürlüğü'nün 2021/6192 E sayılı dosyası üzerinden hacze gelindiğini ancak, takip dosyasındaki borçlu şirketin ... Teknik Dış Tic.
 
@@ -182,13 +198,15 @@ dayanağı olmayan bu yöndeki istemin reddine karar verilmiş, hüküm davalı 
 …
 
 Bölge Adliye Mahkemesince, davacının asıl dosyada borçlu sıfatının bulunmadığı, davacının iki ayrı adresine 24.02.2021 tarihinde haciz işlemi için gidildiği, davacı şirket yetkilisinin borçlu şirket ile ilgisi olmadığını beyan ettiği, mahalde ilişkili evrak bulunamadığından, alacaklı vekilinin başkaca talepte bulunmadığı ve haciz işlemine son verildiği anlaşıldığı, aynı tarihli protokol ile;
-İstanbul 23 İcra Müdürlüğü'nün 2021/6192 E. sayılı dosyasına binaen 450.000,00 TL bedelli bir adet bono alındığı, protokolle borcun davacı tarafından kayıtsız şartsız kabul edildiği, davacı yanca 02.03.2021'de 390.000,00 TL ve 100.000,00 TL ödendiği, dava dışı asıl borçlu şirket yetkilisi Yunus Korucu tarafından da 24.02.2021'de 50.000,00 TL ödendiği, protokolde yahut ödeme belgelerinde herhangi bir ihtirazi kayıt yer almadığı, havale makbuz açıklamalarında senet ve icra dosyaları belirtilerek borç ödemesi yapıldığı anlaşılmakla davacının tacir olup haciz tutanağı dışında düzenlenen protokol ile borcu açıkça kabul ettiği, protokolde ve ödeme belgelerinde ihtirazi kayıt bulunmadığı, bu durumda borcun üstlenilmesi söz konusu olmakla davanın reddi gerekirken kabulü yerinde görülmemiş, açıklanan gerekçelerle; davalının istinaf isteminin kısmen kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına davanın reddine karar verilmiş, karar davacı vekilince temyiz edilmiştir.
+İstanbul 23 İcra Müdürlüğü'nün 2021/6192 E. sayılı dosyasına binaen 450.000,00 TL bedelli bir adet bono alındığı, protokolle borcun davacı tarafından kayıtsız şartsız kabul edildiği, davacı yanca 02.03.2021'de 390.000,00 TL ve 100.000,00 TL ödendiği, dava dışı asıl borçlu şirket yetkilisi ... tarafından da 24.02.2021'de 50.000,00 TL ödendiği, protokolde yahut ödeme belgelerinde herhangi bir ihtirazi kayıt yer almadığı, havale makbuz açıklamalarında senet ve icra dosyaları belirtilerek borç ödemesi yapıldığı anlaşılmakla davacının tacir olup haciz tutanağı dışında düzenlenen protokol ile borcu açıkça kabul ettiği, protokolde ve ödeme belgelerinde ihtirazi kayıt bulunmadığı, bu durumda borcun üstlenilmesi söz konusu olmakla davanın reddi gerekirken kabulü yerinde görülmemiş, açıklanan gerekçelerle; davalının istinaf isteminin kısmen kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına davanın reddine karar verilmiş, karar davacı vekilince temyiz edilmiştir.
 
 …
 
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092928000)
 
 Davalı vekili cevap dilekçesinde; taraflar arasında 04.01.2018 tarihinde 10.000.000,00 TL limitli genel kredi sözleşmesi imzalandığını, davacı şirkete geri ödeme planlarına bağlı olarak iki ayrı taksitli ticari kredi kullandırıldığını, bu kredilerin, (00074-LO-l8010942019) numaralı 09.01.2018 kullandırım tarihli 1.250.000,00 TL tutarlı, TL Libor + %5,65 (taban %19,50 olmak üzere) oranında değişen faizli 11.01.2021 vadeli taksitli ticari kredi, (00074-LO-18011544617) kredi numaralı 15.01.2018 kullandırım tarihli 1.250.000,00 TL tutarlı, TL Libor + %5,65 (taban %19,50 olmak üzere) oranında değişen faizli 18.01.2021 vadeli taksitli ticari kredi şeklinde belirlendiğini, davacıların bu kredilere ilişkin borçlarının devam ettiğini, kredilere dair ödeme ve diğer ayrıntıların göründüğü kredi ekstrelerini sunduklarını savunarak mesnetsiz davanın reddine karar verilmesini istemiştir.
 
@@ -202,6 +220,8 @@ vekalet ücretine hükmedilmesinin de yerinde olmadığı gerekçesiyle davalı 
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108388800)
 
 Davacı vekili dava dilekçesinde; davalı borçlu ... hakkında başlatılan takibin sonuçsuz kaldığını, borçlunun alacaklılarından mal kaçırmak amacıyla dava konusu taşınmazını 10.10.2013 tarihinde akrabası ve yakın arkadaşı ...'a devrettiğini belirterek, bu tasarrufun iptaline karar verilmesini talep etmiştir.
 
@@ -219,6 +239,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 
 ## Yargıtay 3. HD 2024/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087012100)
+
 Davacı vekili; müvekkilinin, davalı ile 09.05.2018 tarihli satış protokolü ile taşınmaz satışı hususunda anlaştığını, sonrasında bu anlaşmadan vazgeçilmesi nedeniyle taşınmazın müvekkiline devredilmediğini, davalının müvekkilinin eski eşi ile anlaşma yaparak taşınmazı devrettiğini, müvekkilinin ev hanımı olması nedeniyle sürecin dışında kaldığını, davalı tarafından başlatılan icra takibinde ödeme emrinin müvekkiline usulsüz tebliğ edilmesi nedeniyle takibin kesinleştiğini, usulsüz tebliğin tespiti için dava açılan davanın reddedildiğini, karara karşı istinaf başvurusu yapıldığını, icra mahkemesi kararının kesin hüküm oluşturmadığını, tebligatın usulsüz yapılması suretiyle takibe itiraz imkanının ortadan kaldırıldığını, taşınmaz müvekkiline devredilmediğinden ve protokol geçersiz olduğundan borçlu olunmadığının sabit olduğunu, borcunun bulunmadığını ileri sürerek; aleyhine başlatılan takip nedeniyle müvekkilinin borçlu olmadığının tespitine, takibin iptaline, kötü niyetli davalı aleyhine tazminata hükmedilmesini talep etmiştir.
 
 …
@@ -234,6 +256,8 @@ O halde imzası inkar edilmeyen ve tarafların kabulünde olan satış sözleşm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/10010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115306100)
 
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın usulden reddine dair verilen kararın Dairece bozulmasına karar verilmiş; bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 

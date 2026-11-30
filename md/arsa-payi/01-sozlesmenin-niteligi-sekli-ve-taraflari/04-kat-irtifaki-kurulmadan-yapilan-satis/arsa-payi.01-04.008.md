@@ -8,7 +8,7 @@ konu:
   - "IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)"
 bolum: "01-04"
 parca: "8/11"
-sira: "355-370"
+sira: "356-371"
 karar_sayisi: 16
 onceki: "arsa-payi.01-04.007.md"
 sonraki: "arsa-payi.01-04.009.md"
@@ -18,17 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)
 
-> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 8/11 · sıra 355-370. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 23. HD 2014/1449 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110971000)
-
-634 sayılı Kat Mülkiyeti Kanunu'nun 14/1. maddesi uyarınca, henüz yapısı yapılmamış veya yapısı tamamlanmamış bir arsa üzerinde kat irtifakı kurulması ve tapu siciline tescil edilebilmesi için o arsanın malikinin veya bütün paydaşlarının 12. maddenin (a) bendine uygun olarak düzenlenen proje ile (b) bendindeki yönetim planını tapu idaresine vererek bu konuda istemde bulunmaları gerekir. Kat irtifakı, mutlaka arsa malikinin veya birden çok maliki varsa tüm paydaşların ortak rızası ve Tapu İdaresi'ne başvurusu ile konulur. Bu konuda mahkemece tarafların iradesi yerine geçilerek karar verilemeyeceği hususu gözden kaçırılarak davalı arsa sahibinin kat irtifakı kurmaya icbar edilmesi mümkün değildir. Ancak bu hususta asıl davada davalı tarafça gerek gerekçe, gerek hüküm yönünden temyiz itirazında bulunulmadığından bozma nedeni yapılmamıştır.
-
-…
-
-SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen davada davalı vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle asıl davada davacı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
+> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 8/11 · sıra 356-371. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 23. HD 2014/1183 K.
 
@@ -296,3 +286,14 @@ Diğer taraftan, 787 parsel tapuda arsa niteliğiyle maliki olan arsa sahiplerin
 …
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
+
+## Yargıtay 15. HD 2012/3892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765450200)
+
+Yanlar arasındaki sözleşmenin 9. maddesinde yasal işlemlerin yürütülebilmesi için arsa sahipleri tarafından yüklenici kooperatif'e vekaletname verileceği kararlaştırılmış, ferağın hangi tarihte ve aşamada yapılacağına dair bir düzenlemeye ise yer verilmemiştir. Bu durumda davalı arsa sahiplerinin ferağ borcu, tapuda kat irtifakının kurulması ve inşaatın anahtar teslimi tamamlanıp davalı arsa sahiplerine ait bağımsız bölümlerin teslim edilmesiyle muaccel hale gelir. Dosya kapsamından inşaatın plan projesine uygun olarak tamamlanıp davalı arsa sahiplerine ait bölümlerin fiilen teslim edildiği, ancak tapuda kat irtifakının kurulmadığı, ... kullanma izin belgesinin de alınmadığı anlaşılmaktadır. Dosya kapsamına göre kat irtifakının kurulamaması ve ... kullanma izin belgesinin alınamaması, davalı arsa sahiplerinin vekâlet verilmesine ilişkin sözleşme hükmünü ihlal ederek yeterli yetkileri içerir vekaletname vermemelerinden kaynaklanmaktadır. Davacı kooperatif, vekaletname verilmesi ya da tapu devri yapılması konularında 17.09.2004, 12.10.2006, 06.09.2007 ve 29.05.2008 tarihli ihtarlarla davalı arsa sahiplerini temerrüde düşürmüştür.
+Tapuda kat irtifakının kurulamaması ve Belediye'den ... kullanma izin belgesinin alınamaması davalı arsa sahiplerinin kusur ve temerrütlerinden kaynaklandığından davacı kooperatif sözleşme gereği payına düşen bağımsız bölümlere isabet eden arsa paylarının iptal ve tescilini istemekte haklıdır.
+
+…
+
+SONUÇ:Yukarıda 1.bentte yazılı nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2. ve 3. bentlerde yazılı nedenlerle kararın taraflar yararına BOZULMASINA …

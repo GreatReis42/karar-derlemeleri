@@ -21,17 +21,25 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196650100)
+
 Bununla birlikte hâkim, taraflar arasında uyuşmazlık konusu olan vakıaların gerçekleşip gerçekleşmediğini kural olarak kendiliğinden araştıramaz. Bir olayın gerçekleşip gerçekleşmediğini taraflar ispat etmelidir. Bir davada ispat yükünün hangi tarafa ait olacağı konusu 4721 sayılı Kanun'un “İspat yükü” başlıklı 6. maddesinde “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür" şeklinde düzenlenmiştir. 6100 sayılı Kanun'un 190. maddesine göre de “İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Kanuni bir karineye dayanan taraf, sadece karinenin temelini oluşturan vakıaya ilişkin ispat yükü altındadır. Kanunda öngörülen istisnalar dışında, karşı taraf, kanuni karinenin aksini ispat edebilir”. Açıklanan bu genel hükümler uyarınca vekâlet görevinin kötüye kullanıldığını ispat yükünün bu iddiayı ileri süren davacı tarafa ait olacağı açıktır.
 
 ## Yargıtay HGK 2025/26 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131557500)
 
 Diğer taraftan hâkim, taraflar arasında uyuşmazlık konusu olan vakıaların gerçekleşip gerçekleşmediğini kural olarak kendiliğinden araştıramaz. Bir olayın gerçekleşip gerçekleşmediğini taraflar ispat etmelidir. Bir davada ispat yükünün hangi tarafa ait olacağı konusu TMK'nın “İspat yükü” başlıklı 6. maddesinde “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür" şeklinde düzenlenmiştir. 6100 sayılı Kanun'un 190. maddesine göre de “İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Kanuni bir karineye dayanan taraf, sadece karinenin temelini oluşturan vakıaya ilişkin ispat yükü altındadır. Kanunda öngörülen istisnalar dışında, karşı taraf, kanuni karinenin aksini ispat edebilir”. Açıklanan bu genel hükümler uyarınca vekâlet görevinin kötüye kullanıldığını ispat yükünün bu iddiayı ileri süren davacı tarafa ait olacağı açıktır.
 
 ## Yargıtay HGK 2023/838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947325300)
+
 Fiili bir olgu söz konusu olduğundan kural olarak işçi, fazla çalışma yaptığını her türlü delille ispat edebilir. Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak fazla çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
 
 ## Yargıtay HGK 2022/1376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858965400)
 
 Dolayısıyla fazla çalışma yaptığını iddia eden işçi, kural olarak, bu iddiasını ispat etmek zorundadır. Fiili bir olgu söz konusu olduğundan kural olarak işçi, fazla çalışma yaptığını her türlü delille ispat edebilir. Bu konuda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın bu tür belgelerle kanıtlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
 

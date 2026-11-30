@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/1483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969293100)
+
 Davacı vekili dava dilekçesinde; 02.01.2019 tarihinde davalı sigorta şirketine sigortalı, ...'un sevk ve idaresinde olan araçla davacının sevk ve idaresinde olan aracın çarpışması sonucu meydana gelen kazada davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 400,00 TL geçici iş göremezlik tazminatı,100,00 TL geçici bakıcı gideri ve 4.500,00 TL daimi iş göremezlik tazminatı olmak üzere toplam 5.000,00 TL tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini geçici iş görmezlik tazminatı talebi için 2.020,91 TL, bakıcı gideri tazminatı talebi için ilişkin 1.279,20 TL'ye artırmıştır.
 
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etmiştir.
@@ -41,6 +43,8 @@ Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi
 
 ## Adana BAM 5. HD 2023/740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896586700)
+
 Davalı ...
 
 …
@@ -53,6 +57,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 belirtilmiş olmasına göre 1 ve 2 nolu raporlarda belirtilen geç tedaviye başlama ve erken taburcu etme eylemlerinin, davacıdaki hastalığı esas etki eden ana etken hususlardan olmadığı incelenen dosya kapsamına, davanın esasıyla ilgili hükme etki edecek tüm delillerin dava dosyası içinde bulunmasına, kanunun olaya uygulanmasında ve gerekçede hata edilmemesine, hükme esas alınan bilirkişi raporunun hüküm vermeye yeterli ve denetime elverişli olmasına göre mahkemece davanın reddi kararında hukuka aykırı bir yön bulunmamaktadır.
 
 ## Adana BAM 5. HD 2023/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880839100)
 
 İlk derece mahkemesince; davanın reddine karar verildiği görülmüştür.
 
@@ -69,6 +75,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a-3 maddes
 
 ## İzmir BAM 11. HD 2023/15 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847127500)
+
 Davalı ... vekili, davacının KTK'nın m.98'e göre öncelikle sigorta şirketine başvurarak dava açması gerektiğini, davanın dava şartı yokluğu nedeniyle usulden reddi gerektiğini, kazanın meydana gelmesinde müvekkilinin kusursuz olduğunu, beton pompa aracının müvekkilinin sevk ve idaresinde bulunmasına rağmen eski model olması nedeniyle kullanmak istemediğini ancak kullanmak zorunda bırakıldığını, dik rampadan aşağıya doğru kontrollü bir şekilde inmekte iken fren şişmesi nedeniyle aracın freninin tutmadığını ve kazanın meydana geldiğini, ceza dosyasında alınan raporu kabul etmediklerini, SGK tarafından ödenecek tedavi giderlerinin müvekkilinden istenemeyeceğini, zararı görenin zararının ve zarar verenin kusurunun ispatlanması gerektiğini, talep edilen manevi tazminatın fahiş olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -76,6 +84,8 @@ Davalı ... vekili, davacının KTK'nın m.98'e göre öncelikle sigorta şirket
 Adli Tıp Kurumu Trafik İhtisas Dairesi'nce düzenlenen 29.05.2018 tarihli raporda davalı sürücü ...'in sevk ve idaresindeki kamyon ile meskun mahalde gündüz vakti seyri sırasında gerekli dikkat ve özeni yola verip, bahse konu kaza mahalli dik eğimli yol bölümüne geldiği sırada, idaresindeki aracın manevra kabiliyeti ve mahal şartlarını da dikkate alarak hızını yeterince azaltması ve mahal şartlarına uydurması gerekirken, bu hususlara riayet etmeyip kontrolsüzce seyri sırasında sevk ve idare hatası sebebiyle direksiyon hakimiyetini kaybetmesi sonucu aynı yönde seyreden otobüsün sol arka yan kısımlarına çarpması sonucu gerçekleşen kazada %100 oranında asli kusurlu olduğu, dava dışı otobüs sürücüsü ...'nin ve otobüste yolcu olarak bulunan davacının kusurlarının bulunmadığı tespit edilmiştir. Belirlenen kusur oranlarının kaza tespit tutanağı ve ceza dosyası kapsamında alınan kusur raporu ile uyumlu olduğu, dosya kapsamında kusur oranlarının tespit edilenden farklı olduğuna dair bir delilin bulunmadığı anlaşılmakla, davalı ... vekilinin kusur oranlarına ilişkin istinaf sebebi yerinde görülmemiştir.
 
 ## Sakarya BAM 7. HD 2022/1613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806008000)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ile davacılar murisi arasında lehdarı kanuni varisleri sigorta ettireni Türkiye Halk Bankası Gölcük Şubesi ve daimi müşteri borcu kadar Halkbank Gölcük Şubesi lan ... numaralı poliçe ile 22.03.2013 başlangıç ve 22.03.2018 bitiş tarihli 5 yıl süreli ve vefat teminatı ilk yıl için 30.000,00-TL olan hayat sigortası yapıldığını, sigortalının vefat ettiğinin Halk Bank Gölcük Şubesi tarafından davalı şirkete bildirildiğini, ölüme sebep olan durumun mesane malign neoplazmı olarak tespit edildiğini, müteveffa sigortalının sigorta poliçesi tanzim edilmeden önce hastalığının teşhis edilerek tedavisine başlanıldığını, beyan yükümlülüğünün kasten ihlal edildiğinin tespit edildiğini, davacıların aktif husumet ehliyetlerinin bulunmadığını, banka şubesinin iş bu davanın açılmasına muvafakat vermesi gerektiğini, davacıların poliçe gereği bildirim yükümlülüğünü süresi içinde yerine getirmediğini, ...'ın beyan yükümlülüğüne aykırı davrandığını, sigortalının 2 yıldır kanser hastalığını bildiği halde davalı sigorta şirketine bu durumu beyan etmeyerek poliçe tanzim edilmesini sağlamasının kusurdan da öte kötüniyet niteliğinde olduğunu beyanla davanın
 reddine karar verilmesini talep etmiş olduğunu, Banka'nın Gölcük Şubesi ile borçlu, muris ... arasında imzalanan kredi sözleşmesine istinaden borçluya kredi kullandırıldığı, borçlu ...'ın vefat etmesi üzerine davacı Gölcük 2.
@@ -93,6 +103,8 @@ bir sakatlığı var mı?, kalp, kanser veya AİDS tedavisi gördü mü? sorular
 düzenlemeler (TTK'nın 1435 ve devamı md. - eski TTK.1290 md.) gereği, sigorta yaptıranın önemli tüm hususları poliçenin tanzimi sırasında sigortacıya bildirmekle yükümlü olduğu; davacılar murisi sigortalının poliçe tanziminden önce ölüme sebep olan hastalığını sigortacıya bildirmediği, önemli bir hastalık geçirdi mi?, ameliyat veya şua tedavisi oldu mu?, herhangi bir sakatlığı var mı?, kalp, kanser veya AİDS tedavisi gördü mü? sorularına ''hayır'' cevabı verdiği, şimdi tamamen sıhhatte mi? sorusuna ''evet'' cevabı verdiği, halbuki murisin sigorta sözleşmesi imzalanmadan önce ameliyat geçirdiği, kanser tanısının konduğu ve birden fazla kez hastaneye giderek tedaviler uygulandığı, ancak bu hususlara ilişkin olarak kendisine sorulan sorulara hayır cevabını vererek murisin beyan yükümlülüğüne aykırı davrandığı anlaşılmakla davanın reddine karar verilmiş, aşağıdaki şekilde hüküm kurulmuştur..." şeklindeki gerekçeyle davanın reddine karar verilmiş, karara karşı, davacı taraf istinaf yoluna başvurmuştur.
 
 ## İzmir BAM 20. HD 2022/1169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784470900)
 
 Davalı ... vekili cevap dilekçesinde özetle, kaza tespit tutanağına göre araçların 18 metre sürüklendiğini, fakat ...'ın sevk ve idaresindeki aracın hızı ile ilgili herhangi bir araştırma yapılmadığını, davacılar ... ve ...'nın kazadan zarar görmeden çıktıkları gibi manevi tazminat talep etmelerini gerektirecek herhangi bir olumsuzluk da yaşamadıklarını, dayanaksız bir şekilde tazminat talebinde bulunduklarını, davacı ...'ın elindeki kırığın basit tıbbi müdahale ile giderilebilecek nitelikte olduğunun muayene raporlarından açıkça görüldüğünü, dava dilekçesinde kaza sebebi ile ...'ın sol el bileği ile sağ elinde kırık meydana geldiği iddia edilmişse de kaza sonrası düzenlenen 17/03/2013 tarihli adli olgu bildirim formunda yalnızca sağ elindeki kırıktan bahsedildiğini, kazadan neredeyse 1 ay sonra 11/04/2013 tarihinde özel bir hastane olan ...
 
@@ -115,6 +127,8 @@ Davacı ... vekilinin istinaf itirazlarının KABULÜNE; Karşıyaka Asliye Tica
 
 ## Ankara BAM 26. HD 2021/1543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686231500)
+
 Davacılar vekili dava dilekçesinde; 25/03/2013 günü davalı ...’ün sevk ve idaresindeki minibüsün çarpması sonucunda davacı yaya ...’ın ağır şekilde yaralandığını belirterek 2.070,91 TL maddi tazminatın tüm davalılardan, 25.000,00 TL manevi tazminatın davalılar ... ve ...... 25/03/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş, yargılama sırasında davacının vefatı nedeniyle veraset ilamında belirtilen mirasçılarından alınan vekaletnameler gereğince mirasçılar huzurunda yargılamaya devam edilmiş; davacılar vekili 18/12/2018 tarihli duruşmada alınan imzalı beyanı ile 29/11/2018 tarihli dilekçe ekinde sunduğu ibraname ve feragatnameye istinaden maddi tazminat taleplerinden feragat ettiklerini belirtmiştir.
 
 Davalı ... ... A.Ş. vekili cevap dilekçesinde; Davaya sebebiyet veren aracın ZMMS poliçesinin davalı ... tarafından yapıldığını, zararın ispatı gerektiğini belirterek davanın reddini savunmuştur.
@@ -126,6 +140,8 @@ Davacı 1932 doğumlu olup,... düzenlenen 20.09.2018 tarihli raporda, davacıda
 Davacı ...’nın yargılama sırasında vefat etmesi nedeniyle, veraset ilamı ibraz edilmiş, mirasçıları tarafından murisin vekiline vekaletnameler verildiği, taraf teşkilinin sağlandığı, davaya mirasçılar huzurunda devam edildiği görülmüştür. Kazanın gerçekleşmesinde müteveffanın herhangi bir kusuru bulunmadığı, davalı sürücünün tamamen kusurlu bulunduğu, kusur durumunun kazanın oluş şekline ve dosya kapsamına uygun olduğu, manevi tazminatın şartlarının bulunduğu anlaşılmıştır.
 
 ## İstanbul BAM 17. HD 2021/419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643125400)
 
 Dava, " Sağlık Hizmeti Satın Alma Sözleşmesi " nin haksız feshi iddiasına dayanan cezai şart alacağının tahsili istemine ilişkindir.
 
@@ -147,6 +163,8 @@ elverişli bulunmadığı, davalının fesih beyanının haksız olduğu için d
 
 ## Konya BAM 6. HD 2019/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704117000)
+
 Davalı ... İnş. ve Özel Sağlık Hiz.
 
 …
@@ -160,6 +178,8 @@ Esas .......Karar sayılı dosyasının incelenmesinde, dava konusu olay sebebiy
 hekimleri kusur atfedilemeyeceğinin mütalaa edildiği, 26/02/2013 tarihli sanığın beraatine ilişkin istinaf başvurusunun 21/11/2017 tarihli karar ile reddedildiği, ilk derece mahkemesi kararının 21/11/2017 tarihinde kesinleştiği görülmüştür.
 
 ## İstanbul BAM 17. HD 2018/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394869000)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinin murisi ...'ın kendisi ve eşinin kapsamda olduğu sağlık sigorta poliçesini ilk olarak 1997 yılında aldığını ve her yıl yenilendiğini, ....'ın 2010 yılında geçirdiği rahatsızlık sonrasında 2011 yılı yenileme döneminde poliçesine " kalp damar hastalıkları için " sürprim uygulandığını, 2012 yılı yenileme döneminde ise kalp damar sistemi hastalıkları, kontrol, komplikasyon ve tedavi hariç olarak poliçenin yenilendiğini, davalı ... şirketinin müvekkillerinin murisi ....'ın sağlık harcamalarını bu usulsüz işleme dayanarak ödemekten imtina ettiğini, herhangi bir teşhis ve tedavisi yapılmış kalp damar hastalığı bulunmamasına rağmen keyfi şekilde muafiyetle düzenlendiğini, murisin poliçelerinin sürprim tahakkuk ettirilmeksizin ve tedavi giderlerinin muafiyetsiz olan poliçe teminat limitleri dahilinde ödenmesi gerektiğinin tespitine, müteveffanın mirasçıları tarafından ödenmek zorunda kalınan sağlık harcamalarının 405.240,00 TL'sinin 02.05.2013 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

@@ -20,9 +20,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660686200)
+
 Uyuşmazlık; ilk başvuru merciinde çözümlenebilecek iken, süreyi kaçıran mirasçı arabulucuya başvurma, menfi tespit davası açma gibi kanun yollarına mecbur bırakılacak; uyuşmazlık uzatılıp mahkemelerin iş yükü de arttırılacaktır.
 
 ## Yargıtay 3. HD 2024/1698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086823800)
 
 Yapılan bu açıklamalar ışığında somut olay değerlendirildiğinde; davalılar tarafından yapılması gereken yatırımın, elektrik ihtiyacını karşılamak amacıyla davacı tarafından gerçek vekâletsiz iş görme hükümleri çerçevesinde yapılmış olmasına, temyiz olunan kararda davalıların pasif husumet ehliyetinin bulunduğuna ve ek dava yönünden arabuluculuk dava şartının yerine getirilmiş olduğuna dair gerekçenin yerinde bulunmasına, dava konusu tesisin devredildiği tarih ile asıl ve birleşen davanın açıldığı tarih arasında 818 sayılı Kanun'un 125 inci maddesinde hüküm altına alınan zamanaşımı süresinin dolmamış olmasına ve devrin yapıldığı yıl esas alınarak yapılan hesaplamanın yerinde olduğunun anlaşılmasına göre, taraf vekillerinin temyiz itirazlarının reddi ile kararın onanmasına karar vermek gerekmiştir.
 

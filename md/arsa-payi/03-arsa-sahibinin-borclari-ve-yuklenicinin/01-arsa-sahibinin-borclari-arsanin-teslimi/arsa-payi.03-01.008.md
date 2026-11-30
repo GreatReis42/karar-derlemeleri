@@ -218,7 +218,7 @@ Mahkemece, davalı yüklenicinin edimlerini yerine getirmediği, davacıların f
 
 …
 
-Dava, dava dışı yüklenici şirket ile davacılar arasında imzalanan 08.03.2012 günlü arsa payı karşılığı inşaat sözleşmesi gereğince, şirket yetkilisi davalı ... Nayır'a verilen vekaletname gereğince, anılan davalının, diğer davalı ...'ya yaptğı devrin muvazaalı olduğu iddiasına dayanmaktadır. Kural olarak, arsa payı karşılığı inşaat sözleşmelerine dayalı tapu iptal ve tescil isteminin, sözleşmenin feshi talebini de içerdiği Yargıtay'ın yerleşik kararlarında kabul edilmiştir.
+Dava, dava dışı yüklenici şirket ile davacılar arasında imzalanan 08.03.2012 günlü arsa payı karşılığı inşaat sözleşmesi gereğince, şirket yetkilisi davalı ...'a verilen vekaletname gereğince, anılan davalının, diğer davalı ...'ya yaptğı devrin muvazaalı olduğu iddiasına dayanmaktadır. Kural olarak, arsa payı karşılığı inşaat sözleşmelerine dayalı tapu iptal ve tescil isteminin, sözleşmenin feshi talebini de içerdiği Yargıtay'ın yerleşik kararlarında kabul edilmiştir.
 
 Eser sözleşmelerinin kendine özgü bir türü olan arsa payı karşılığı inşaat sözleşmelerinin geçerli olabilmesi için ise, TMK'nun 692. maddesi gereğince, sözleşmenin konusu olan taşınmazın tüm paydaşlarıyla sözleşme yapılması veya diğer paydaşların yapılmış sözleşmeye muvafakat etmiş olması gerekmektedir. Dava ve sözleşme konusu olan taşınmazda, davacılar dışında, başka hissedarlar bulunduğu görülmekte ise de, bu paydaşlarla veya murisleri ile sözleşme yapılıp yapılmadığı veya sözleşmeye muvafakat edip etmedikleri dosya kapsamından anlaşılamamaktadır.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2015/4370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143790800)
+
 Davacı vekili dilekçesi ile; müvekkilinin diş hekimi olduğunu davalılara diş protezi yaptığını, tedaviden evvel davalılardan K.. C.. için 6.806 TL, S.. C.. için 2.164,05 TL tedavi ücreti belirlendiğini, müvekkili tarafından proforma raporunda belirtilen tüm işlerin yapılmasına rağmen davalılar tarafından yalnızca 3.000 TL bedel ödendiğini iddia ederek bakiye 5.970,05 TL ücretin tahsili amacıyla başlatılan takibe vaki itirazın iptali ile inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalılar vekili cevap dilekçesi ile; taraflar arasında toplam 8.970 TL ücret konusunda bir anlaşma olmadığını, Kerry için 4.000 TL, Sibel için 1.800 TL konusunda mutabık kalındığını, ancak davalıların yapılan protezlerden memnun kalmadıklarından dolayı, Kerry için 3.000TL, Sibel için ise 1.600TL ödeme yaptıklarını, bu nedenle müvekkillerinin davacıya herhangi bir borçları olmadığını savunarak davanın reddini dilemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2014/12973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88249100)
+
 Davalı cevap dilekçesinde; Tıp biliminin bütün kurallarına uygun bir müdahale yapılmış olduğundan müvekkiline kusur izafe edilemeyeceğini belirterek, davanın reddini talep etmiştir.
 
 …
@@ -51,9 +55,13 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2014/4412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295163100)
+
 14.02.2011 gün ve 27846 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 09.02.2011 gün ve 6110 sayılı bazı kanunlarda değişiklik yapılmasına dair Kanunun 8.maddesiyle Yargıtay Yasasının 14.maddesinde yapılan değişiklik uyarınca 01.03.2014 tarihinden itibaren uygulanmaya başlanan iş bölümü kararının Yüksek 13.Hukuk Dairesi için Borçlar Kanunun ikinci kısmında yer alan sözleşmelerden (istisna akdi hariç akdin muhtelif nevilerinden) kaynaklanan davalar bakımından Sulh ve Asliye ayrımının yapılmadığı ve incelemenin bu nedenlerle Yüksek 13.Hukuk Dairesince yapılacağından uyuşmazlık konusu dosyanın temyiz incelemesi Dairemizin görevi dışındadır. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 13.Hukuk Dairesine gönderilmesine, 19.03.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2013/14646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/261349800)
 
 Davacı vekili dilekçesinde; davacının 1996 yılında meme kanseri teşhisi ile sol memesinin alınarak yerine silikon takıldığını, 2007 yılında silikon takılan memede sertleşme ve ağrı problemlerinin başlaması üzerine gerekli tedavinin yapılması, kapsüllerin temizlenmesi, yeni silikon takılması ve batın bölgesinden yağ alınması konusunda tarafların anlaştıklarını, ameliyat sonrası davacının göğüslerinde ve karnındaki ameliyat yaralarının kaybolmadığını ayrıca yapılan kontrollerde kapsüllerin yeniden oluştuğunun, küçülme ve sertleşme olduğunun farkedildiğini, davacının mevcut durumunun eskisinden daha kötü olduğunu belirterek, davalı tarafa ameliyat için ödenen bedel ve sonrası tetkikler için ödenen ücretler olmak üzere toplam 5.250,00 TL maddi ve davacının çektiği üzüntü ve ızdıraba karşılık 50.000 TL manevi tazminatın davalıdan tahsilini talep etmiştir.
 
@@ -70,6 +78,8 @@ Davaya konu eser sözleşmesinin ifa edildiği sırada yürürlükte bulunan Has
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2013/10207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259546300)
 
 Davacı vekili dilekçesinde; müvekkilinin, göğüs küçültme ameliyatı ve karın yağlarının alınması konusunda davalı doktor ile anlaştığını, 23.03.2005 tarihinde yapılan ameliyat sonrası davacının göğüslerinde asimetrik değişiklik, ayrıca meme uçlarının yukarıya kalkık olduğunu, karında ve göğüslerdeki ameliyat yaralarının kaybolmadığını, bu nedenle görüşmeye gittiğinde davalının müvekkilinin yeniden ameliyat olması gerektiğini ve özel ücret almayacağını bildirdiğini, davalının özen borcunu gereği gibi yerine getirmediğini ileri sürerek; fazlaya ilişkin hakkı saklı olmak üzere, müvekkilinin ameliyat için yaptığı giderler ve vücudunun eski hale getirilmesi için gerekli tedavi giderleri karşılığı 10.000 TL maddi, davacının çektiği üzüntü ve ızdıraba karşılık 50.000 TL manevi tazminatın faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -89,6 +99,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2012/22507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487549200)
+
 Davacı vekili; müvekkilinin burnundaki kırılma nedeniyle Almanya’da ameliyat olduğunu, aradan geçen sürede burun ucundaki kıkırdakta eksilme olması nedeniyle meydana gelen düşüklüğün giderilmesi için anlaştığı davalı doktor tarafından diğer davalı hastanede estetik ameliyat yapıldığını, ancak davalı doktorun kusuru ve mesleki yetersizliği sonucu burnu eğrilen, kırılan ve incelen kemik nedeniyle yüz ifadesi değişerek çirkinleşen müvekkilinin halen nefes almakta da zorlandığını, bu nedenle sağlığına ve eski görünüşüne sahip olmak isteyen müvekkilinin yeniden ameliyat olması gerektiğini ileri sürerek; yeniden yapılacak ameliyat için 8.000 TL maddi, müvekkilinin duyduğu acı ve ıstırap içinse 30.000 TL manevi olmak üzere toplam 38.000 TL tazminatın ameliyat tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.Davalılar vekili; davacıya yapılan ameliyatın başarı ile gerçekleştiğini ve amaçlanan sonucun elde edildiğini, davalıların ise gereken özen yükümlülüğünü gösterdiklerini savunarak; davanın reddini dilemiştir.Mahkemece, Adli Tıp Kurulu 3.
 
 …
@@ -104,12 +116,16 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2012/20496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492132900)
+
 Eser sözleşmesinde, işinin uzmanı sayılan davalı yüklenici, yapımını yüklendiği işi, özen borcu gereği olarak fen ve sanat kurallarına, sözleşme hükümlerine, kendisine duyulan güvene ve beklenen amaca uygun şekilde yapmakla ödevlidir.İş-eser, ayıplı yapılmış ise, açık ayıplarda BK.nun 359.maddesi, gizli ayıplarda 362.maddesine uygun olarak "ihbarda" bulunulması koşulu ile iş sahibi 360.maddede düzenlenen üç seçimlik haklarından birini kullanabilir. Ayıp, bir eserde bulunması gereken vasıfları taşımaması ya da bulunmaması gereken vasıfların eserde bulunmasıdır. Eserin vasıfları önceden kararlaştırılmamış olsa bile, işin uzmanı yüklenicinin eseri, iş sahibinin beklediği amacına uygun meydana getirmesi gerekir.
 Burada "amaca uygunluktan" maksat, eserin benzeri imalatlarda bulunan değer ve kaliteyi taşımasıdır.Dosyanın incelenmesinden, hükme dayanak yapılan bilirkişi raporunun özel bir sağlık kuruluşundan alındığı ve Yargıtay denetimine elverişli ve yeterli olmadığı anlaşılmıştır.Bu durumda mahkemece yapılacak iş, üniversite hastanelerinde görevli konusunda uzman bilirkişi kurulu aracılığı ile tüm belgeler incelenerek ve gerekirse tanık ifadelerine başvurmak suretiyle davalının yaptığı impilant diş tedavisinin ayıplı yapılıp yapılmadığı, ayıplı ise derecesi ile zararın ayıplı imalat (tedavi) sonucu oluşup oluşmadığı, yapılan implantların kullanılacak halde bulunup bulunmadığı kullanılacak halde değil ise, ne yapılması gerektiği ve bu tedaviler nedeni ile davacının uğradığı zarar bedelinin belirlenmesinden sonra oluşacak sonuca göre karar vermek olmalıdır.Eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince, sair temyiz itirazları incelenmeksizin BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 15. HD 2011/263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489257200)
 
 Davalı vekili, davacının doğuştan dudak-damak yarığı rahatsızlığını taşıdığını; önceden dudak, damak ve burun ameliyatlarını geçirdiğini, davacıya estetik amaçlı yapılan ameliyatın başarılı olduğunu, ameliyat ve diğer müdahaleler için düzenlenen 24.09.2001 tarihli belgeyi imzalayan davacıya ameliyatın nasıl yapılacağının, daha sonra ortaya çıkabilecek komplikasyonların neler olduğunun; gerekli görüldüğünde ilave ve farklı şekilde müdahalelerin yapılabileceğinin davalı doktor tarafından anlatıldığını; kontrol muayenelerinin yapıldığını, tekrar ameliyat yapılmasının gerekli olduğunun bildirilmiş olmasına karşın 29.12.2003 tarihinden itibaren kontrol muayenesine gelmediğini ve davalıların sorumluluğunu gerektirecek kusurlarının bulunmadığını savunarak davanın reddini istemiştir.
 
@@ -120,6 +136,8 @@ Eser sözleşmesi, Borçlar Kanunu’nun 355. maddesinde, “eser sözleşmesi �
 SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bentte açıklanan sebeplerle diğer temyiz itirazlarının kabulüne ve kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856510400)
 
 Dava, eser sözleşmesine dayalı bedelin istirdadı ile manevi tazminat istemine ilişkindir.
 
@@ -137,6 +155,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## İstanbul BAM 15. HD 2026/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208333700)
+
 Dairemizin 04/12/2020 tarihli 2018/1224 E ve 2020/1450 K sayılı kararı ile, eser sözleşmesinden kaynaklanan uyuşmazlıklar ve rücu davalarında kusurun ve buna dayalı olarak yapılan tazminat hesabının 6098 sayılı Türk Borçlar Kanunu'nun 470 ve devamı maddelerinde düzenlenen eser sözleşmesi hükümlerine göre araştırılıp değerlendirilmesi gerektiği, tarafların kusurunun SGK ve işçi sağlığı ile iş güvenliği mevzuatına göre incelenip değerlendirilmesi mümkün olmadığı, davalı vekilinin işçinin düşerek yaralandığı şaft boşluğunun yüklenilen dış cephe ile ilgisi olmadığını savunduğu, buna göre eser sözleşmesinden kaynaklanan uyuşmazlıklar konusunda uzman teknik bilirkişiler ile bir muhasebeci bilirkişiden oluşturulacak bilirkişi kurulundan, meydana gelen kazada işçinin yaralandığı işin davalının üstlendiği iş kapsamında olup olmadığı, yaralanmanın yüklenilen iş yapılırken meydana gelip gelmediği tespit edilip, sözleşme hükümleri de dikkate alınarak, eser sözleşmesi ilişkisi çerçevesinde tarafların sorumluluğunun tespit edilip davacının rücu talebinin değerlendirilmesi gerektiği, davacı tarafça iş kazası sonucu ödemek zorunda kaldıkları tazminatı, rücu koşullarının varlığı halinde icra
 takibine konulmuş ise icra takip masrafları, harçları, icra vekâlet ücreti ve bu miktar tazminatın mahkeme vekâlet ücreti, masrafları ve kararın kesinleştiği kabul edilen tarihe kadar işlemiş faizi ile toplamı kadarını talep edebileceği, hükmedilen tazminatın kesinleştiği tarihten sonra yapılan icra masraf ve faizlerin geç ödeme yapılmak suretiyle zararın artmasına neden olması halinde bu miktarların rücu borçlusuna yükletilemeyeceği, bu nedenle icra dosya asılları getirtilerek takip tarihi itibarı ile davalıdan istenebilecek rücuen alacak miktarı konusunda teknik bilirkişilerce belirlenecek hususlar da değerlendirilerek, rücu edilecek alacak varsa tespiti için muhasebeci bilirkişiye hesaplama yaptırılması ile bilirkişi kurulundan ayrıntılı, denetime elverişli ve gerekçeli rapor alınıp, sonucuna uygun bir karar verilmesi gerektiği gerekçeleriyle kaldırma kararı verilmiştir.
 
@@ -146,6 +166,8 @@ takibine konulmuş ise icra takip masrafları, harçları, icra vekâlet ücreti
 
 ## Bursa BAM 14. HD 2025/1879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1224215700)
+
 Davacı ...
 
 …
@@ -154,6 +176,8 @@ AŞ. tarafından sahada herhangi bir çalışma yapılmaksızın bu defa sözle�
 470 kapsamında eser sözleşmesine ivazlılık kazandıran asli bir unsur olduğu, taraflar arasındaki sözleşmede de iş sahibinin yüklenici davalıya bedel ödeyeceğinin yazılı olduğu, ancak hak ediş ödemelerinin yapılabilmesine ilişkin sözleşme maddesinde öncelikle davacının dava dışı Dost İnşaat firmasından hak ediş ödemesi alması ve sonrasında sözleşmede yazılı prosedürün takip edilerek ödenmesi gerekmekte olduğu, gibi davalı birleşen dosya davalısı ...
 
 ## Ankara BAM 27. HD 2025/1053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173933300)
 
 İlk derece mahkemesince; eser sözleşmesinin; yüklenicinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşme (TBK m. 470) olduğu, eser sözleşmesinde yüklenicinin, üstlendiği edimleri iş sahibinin haklı menfaatlerini gözeterek sadakat ve özenle ifa etmek zorunda olduğu, yüklenicinin özen borcundan doğan sorumluluğun belirlenmesinde de benzer alandaki işleri yüklenen basiretli bir yüklenicinin göstermesi gereken mesleki ve teknik kurallara uygun davranışının esas alınacağı, yüklenicinin kararlaştırılan eseri aksine bir düzenleme yoksa kendisi veya kendi yönetimi altında başka bir kişiye yaptırabileceği (TBK m.
 473), yüklenicinin, sözleşmede kararlaştırılan sürede işe başlamak ve bitirmek zorunda olduğu, taraflar arasında belirtilen sözleşmelerin 6098 sayılı Türk Borçlar Kanununun 470. ve devamı maddelerinde düzenlenen eser sözleşmesi niteliğinde bulunduğu, sözleşme kapsamında davacının iş veren, davalının ise yüklenici olduğu, eser sözleşmelerinde işin tamamlanarak teslim edildiğinin ispatının yüklenicide, iş bedelinin ödendiğinin ispatının ise iş sahibinde olduğu, bu nedenle faturanın tek başına işin yapıldığını yahut teslim olgusunun gerçekleştiğinin kanıtlamaya yeterli olmadığı, yüklenicinin iş bedeline hak kazanabilmesi için eser sözleşme ve ekleri ile fen ve tekniğine uygun olarak tamamlayıp iş sahibine teslim ettiğini ayrıca kanıtlaması gerektiği, dava konusu uyuşmazlığın, taraflar arasında yapılan 21/11/2007, 20/08/2009 ve 02/12/2009 tarihli ve yazılı üç adet eser sözleşmesine dayalı elektrik tesisat işlerinin yapımı işine ilişkin olarak davalı tarafından davacı aleyhine cari hesaba dayanarak başlatılan icra takibi nedeniyle takip edilen miktarda borçlu olmadığının tespiti, bahse konu sözleşmeler nedeniyle tarafların edimlerini sözleşmeye uygun yerine getirip getirmedikleri,
@@ -166,6 +190,8 @@ tarafların sözleşme koşullarına göre birbirlerinden alacaklı olup olmadı
 Taraf vekillerinin istinaf başvurularının 6100 Sayılı HMK.'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Antalya BAM 7. HD 2025/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133386900)
 
 Yapının alacağını mahsup ederek alacağı ödenmiş gösterdiğinin tespit edildiği, hükme esas alınan bilirkişi raporlarında da belirtildiği gibi, davalının borcunu ödediğine delil gösterdiği mahsup işlemi muhasebe tekniğine uygun olmayan şekilde ve hatalı kayıt oluşturmak suretiyle yapıldığından geçerli olmadığı, davalı tarafça davacının edimini yerine getirdiği kabul edilmekle ve davacının alacağı davalının defterlerinde de kayıtlı olmakla dava konusu alacağın 80.080,00 TL yönünden ispat edildiği, davacının alacağının ödenmediği buna göre davacı davasını bu miktar yönünden ispat ettiğinden davanın kısmen kabulü ile itirazın iptaline, takibin 80.080,00 TL asıl alacak olmak üzere devamına, fazlaya dair istemin reddine, alacak miktarı tarafların ticari defterlerinde de kayıtlı olmakla likit ve belirlenebilir olduğundan icra inkar tazminatı talebinin de koşulları oluştuğu gözetilerek bu talebin de kabulüne karar vermiştir.
 Birleşen Denizli Asliye Ticaret Mahkemesinin ... esas sayılı dava dosyasında; davacının ödenmeyen iş bedelini talep ederken, davalı iş ortaklığının, dava konusu sözleşmenin gereği olan edimlerin davacı tarafça tam olarak yerine getirilmediğini, işin yarım bırakıldığını, yarım kalan işlerin dava dışı ... isimli başka bir firmaya tamamlattırıldığını, davacının alacağı olmadığını savunduğu, asıl dosyaya ilişkin gerekçe ayrıntılı açıklandığı üzere her ne kadar asıl yüklenici iş ortaklığı 10/11/2014 tarihli ikinci ihtarname ile yine davalıya 10 gün içinde işi tamamlaması aksi halde cezai şart ödemek durumunda kalacağı ihtar edilmiş ise de; 09/09/2014-14/11/2014 tarihlerini kapsayan ... nolu hakedişte, hem ana yüklenici iş ortaklığının hem de alt yüklenicinin tüm işi bitirdiği, 12/09/2014 tarihinde asıl işveren idareye geçici kabul teklif belgesi sunulduğu ve idarenin geçici kabul ile dava konusu yeri teslim aldığı, asıl işveren idarenin, ... sayılı ...
@@ -180,6 +206,8 @@ Asıl ve birleşen dosyaya yönelik istinaf başvurularının AYRI AYRI ESASTAN 
 …
 
 ## İzmir BAM 14. HD 2024/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999523600)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Açılmış olan davanın haksız ve yersiz olup reddi gerektiğini, davacı ...
 
@@ -200,6 +228,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 04.06.2021 tarih ve 2018/525 Esas, 2021
 
 ## İstanbul BAM 53. HD 2023/885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953032500)
+
 6 hükmüne göre Alt yüklenici personlinin ofis, telefon ve diğer masraflarının karşılanması işi ve masraflarının, 11.7 hükmü uyarınca yemekhane, WC-Banyo, işyeri hekimi maliyetlerinin Alt Yüklenici/Karşı tarafa ait olduğunu, bunun dışında sözleşmenin 11.9 maddesi uyarınca Ana Müteahhitin sadece şantiyedeki lojmanda konaklama sağlamakla ve günlük üç öğün yemekhaneden Alt Yüklenici personelini faydalandırmakla yükümlü olup, bunun dışındaki otel konaklamaları, yiyecek, restorant v.b. karşı taraf haksız taleplerine konu masrafların sözleşme kapsamında müvekkilinden talep edilemeyeceğini, yine sözleşmenin 11.9 maddesi uyarınca proje müdürü tarafından onaylanan şantiye ziyaretleri ile ilgili geliş-gidiş ve konaklama masraflarının Ana Müteahhit tarafından karşılanacağını, bunun dışındaki masrafların ise Alt Yüklenici/karşı tarafa ait olduğunu, ayrıca sözleşmenin 20 inci, 19 uncu ve 19.3 üncü maddeleri gereğince davacı/ b. davalının geçici ve kesin hak edişlerini ancak geçici ve kesin kabuller neticesinde talep edebileceğini, yaptığı işin ayıplı ve eksik olduğunu, işi tamamlamayarak terk ettiğini ve ilgili sözleşme hükümleri uyarınca alacak iddiaları için muacceliyet şartının da
 oluşmadığını, bu hususlardaki itirazlarının ilk derece mahkemesince hiçbir suretle değerlendirilmediğini, taraflarınca lahiyalarında ileri sürdükleri savunmalarının hiçbirinin değerlendirilmediğini, davacı/birleşen davalının kendi edimini yerine getirmeden taraflarından talepte bulunamayacağına dair ödemezlik def'i itirazlarının, davacı/birleşen davalının kabul komisyonuna başvuruda bulunmadığına, taraflar arasındaki sözleşmenin 20 inci, 19 uncu ve 19.3 üncü maddeleri gereğince geçici ve kesin hak edişlerini yapmadığına, alacaklarını ancak geçici ve kesin kabuller neticesinde talep edebileceğine yönelik itirazlarının, davalı/birleşen davacının işi teslime yanaşmayarak kötü niyetli davrandığı, kendi imzaladığı eser sözleşmesi hükümlerindeki şartlara aykırı davrandığı, sözleşme hükümleri uyarınca ödemelerin hak ediş usulü ile yapılması gerektiğine yönelik itirazlarının, tarafların arasındaki ilişkinin cari hesap ilişkisi kapsamında değil işbu eser sözleşmesi hükümleri nazara alınarak inşaat muhasebesi esaslarına göre incelenmesi gerektiğine yönelik itirazlarının, taraflar arasındaki sözleşme şartları gereği davacı/ b.Davalı tarafa ait olup da müvekkili şirket tarafından yapılan
 masraflar ile davacı/ b.
@@ -209,6 +239,8 @@ masraflar ile davacı/ b.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurularının KABULÜNE, 2-İstanbul 18. Asliye Ticaret Mahkemesi'nin 27/03/2023 tarih, 2014/877 Esas, 2023/217 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831792900)
 
 Davalı tarafa usulüne uygun davetiye tebliğ edilmesine rağmen cevap dilekçesi sunulmamıştır.
 

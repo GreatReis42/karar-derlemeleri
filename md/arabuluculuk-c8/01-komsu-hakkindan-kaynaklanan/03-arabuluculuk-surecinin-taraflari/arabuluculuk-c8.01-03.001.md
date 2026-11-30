@@ -20,4 +20,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2025/2510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168536800)
+
 İlk Derece Mahkemesinin yukarıda tarih ve numarası belirtilen kararı ile dava açılmadan önce, dava tarihinde mevcut malikler açısından arabuluculuğa başvurulmasına ilişkin dava şartının yerine getirilmediği gerekçesiyle, davanın dava şartı yokluğundan usulden reddine karar verilmiştir.

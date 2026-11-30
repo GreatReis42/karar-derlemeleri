@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/4953 K.
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Bergama İcra Müdürlüğünün 2015/4293 Esas (2005/943 Eski Esas) sayılı dosyasında alacaklı lehtar tarafından keşideci borçlu Cüneyt Karadağ'ın mirasçıları olan itiraz eden borçlular aleyhine iki adet bonoya dayalı olarak 28.03.2005 tarihinde kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığı, örnek 10 ödeme emrinin borçlulara 29.03.2005 tarihinde tebliğ edildiği ve takibin kesinleştiği, alacaklı tarafından 21.04.2008 tarihine kadar çeşitli haciz ve muhafaza altına alma talebinde bulunulduğu, daha sonra alacaklı tarafından 18.02.2013 tarihinde yenileme talebinde bulunulduğu, takip dayanağı belge kambiyo senedi niteliğinde bono olduğundan davaya konu olayda takip dayanağı senedin tanzim ve takip tarihi itibarı ile yürürlükte bulunan 6762 sayılı TTK’nın 661, 662. ve 663. maddelerinin uygulanması gerektiği, takip dayanığı bonoların üç yıllık zamanaşımı süresine tabi olduğu, Bergama 2.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983710700)
+
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Bergama İcra Müdürlüğünün 2015/4293 Esas (2005/943 Eski Esas) sayılı dosyasında alacaklı lehtar tarafından keşideci borçlu ...'ın mirasçıları olan itiraz eden borçlular aleyhine iki adet bonoya dayalı olarak 28.03.2005 tarihinde kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığı, örnek 10 ödeme emrinin borçlulara 29.03.2005 tarihinde tebliğ edildiği ve takibin kesinleştiği, alacaklı tarafından 21.04.2008 tarihine kadar çeşitli haciz ve muhafaza altına alma talebinde bulunulduğu, daha sonra alacaklı tarafından 18.02.2013 tarihinde yenileme talebinde bulunulduğu, takip dayanağı belge kambiyo senedi niteliğinde bono olduğundan davaya konu olayda takip dayanağı senedin tanzim ve takip tarihi itibarı ile yürürlükte bulunan 6762 sayılı TTK’nın 661, 662. ve 663. maddelerinin uygulanması gerektiği, takip dayanığı bonoların üç yıllık zamanaşımı süresine tabi olduğu, Bergama 2.
 Asliye Hukuk Mahkemesinin 27.12.2010 tarihli, 2009/505 E 2010/842 K sayılı dosyasında borçlular tarafından takip dayanağı bonolardan kaynaklı borcun bulunmadığının tespiti için menfi tespit davası açıldığı, mahkemece menfi tespit davasının kabulüne karar verildiği, alacaklının kararı temyiz etmesi üzerine Yargıtay 19. Hukuk Dairesi'nin 09.04.2009 tarihli, 2008/6472 E. - 2009/2971 K. sayılı ilamı ile bozulduğu, bozma üzerine Bergama 2.
 Asliye Hukuk Mahkemesi'nin 27.12.2010 tarihli, 2009/505 E. - 2010/842 K. sayılı kararıyla davanın reddine karar verildiği, karara karşı temyiz yoluna başvurulması üzerine kararın Yargıtay'ca onandığı ve anılan kararın 08.09.2012 tarihinde kesinleştiği, menfi tespit davasının reddine karar verilmesi halinde bu mahkeme kararının davaya karşı itiraz ve def'ilerini vekil tayin ederek ileri süren alacaklı yönünden de bağlayıcı olduğu ve adı geçen alacaklı hakkında zamanaşımını keserek, kararın kesinleşme tarihine kadar zamanaşımının işlemeyeceği, menfi tespit davasının kesinleşme tarihinden sonra davalı alacaklının 18.02.2013 tarihinde yenileme talebinde bulunduğu, dosyanın yenilenmesinden sonra sırasıyla 03.12.2014, 28.12.2015, 11.12.2017 ve 11.01.2019 tarihlerinde haciz talebinde bulunduğu, menfi tespit davasının kesinleşmesi tarihinden itibaren de 3 yıllık zamanaşımı süresinin dolmadığı gerekçesiyle Bergama İcra Hukuk Mahkemesi'nin 08.07.2021 tarihli, 2021/56 Esas - 2021/101 Karar sayılı kararına yönelik istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1- b. 1 maddesi gereğince esastan reddine karar verilmiştir.
 
@@ -31,6 +33,8 @@ Asliye Hukuk Mahkemesi'nin 27.12.2010 tarihli, 2009/505 E. - 2010/842 K. sayıl�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/4121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919020100)
 
 Davalı alacaklı cevap dilekçesinde; takibe dayanak bononun vadesinin 03.08.2001 olduğunu, takibin 20.08.2001 tarihinde başlatıldığını, şikayetçi borçlu tarafından Bayramiç İcra Tetkik Merciinin 2001/36 E. sayılı dosyasında 03.09.2001 tarihinde dava açıldığını, yapılan yargılama sonucunda verilen kararın 14.02.2005 tarihinde kesinleştiğini, yine şikayetçi borçlu tarafından Bayramiç Asliye Hukuk Mahkemesi'nin 2003/169 E. sayılı dosyasında 04.08.2003 tarihinde menfi tespit davası açıldığını, yapılan yargılama sonucunda verilen kararın 2007 yılında kesinleştiğini, anılan dava tarihleri ile kararların kesinleşme tarihleri arasında zaman aşımı süresinin işlemediğini, yine şikayetçi borçlu tarafından Bayramiç İcra Hukuk Mahkemesi'nin 2018/13 E. sayılı dosyasında 02.08.2018 tarihinde dava açıldığını, yapılan yargılama sonucunda verilen kararın 08.09.2020 tarihinde kesinleştiğini, bu süre zarfında da dosyanın 2 kez yenilendiğini ve sair işlemler yapıldığını, şikayetçi borçlu tarafından 10.09.2019 tarihinde vekilinin hesabına 53.000 TL yatırdığını, bu suretle borç kabul edildiğinden zaman aşımı definde bulunulamayacağını savunarak davanın reddini talep etmiştir.
 
@@ -45,6 +49,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/3102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927901200)
+
 Takip dayanağı belge kambiyo senedi niteliğinde bono olduğundan davaya konu olayda takip dayanağı senedin tanzim ve takip tarihi itibarı ile yürürlükte bulunan 6762 sayılı TTK’nun 661, 662. ve 663. maddelerinin uygulanması gerekir. TTK'nun 661. maddesi uyarınca bonolar için 3 yıllık zamanaşımı öngörülmüştür. Diğer yandan 818 sayılı Borçlar Kanunu'nun 133. maddesine nazaran daha özel nitelikte bulunan TTK’nun 662. maddesinde “müruruzaman; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleriyle kesilir” hükmüne yer verilmiştir.
 
 …
@@ -52,6 +58,8 @@ Takip dayanağı belge kambiyo senedi niteliğinde bono olduğundan davaya konu 
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nin istinaf talebinin esastan reddine ilişkin 08/06/2022 tarih …
 
 ## Yargıtay 12. HD 2023/2870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926667100)
 
 Somut uyuşmazlıkta; takip konusunun, yedi adet çek olup, 22.8.2011 tarihinde borçlu tarafından açılan ve ... 2. Asliye Ticaret Mahkemesinin 2011/471 E. sayılı dosyasında görülen menfi tespit davasında, alacaklının da davada davalı olarak yer aldığı ve mahkemece verilen ilk kararın Yargıtayca bozulmasından sonra aynı mahkeme tarafından 2015/294 E. sayılı dosyada verilen son kararla, davanın kısmen kabul kısmen reddi ile takip dayanağı çeklerden iki adet çek yönünden davanın kabulüne ve borçlunun alacaklıya borçlu olmadığının tespitine, fazlaya ilişkin talebin ise reddine hükmedildiği, alacaklı tarafından icra takibinin yenilenmesinden sonra yeniden düzenlenen ödeme emrinde, menfi tespit davasında kabul yönünde karar verilen iki adet çekin takip dışında bırakılması ile beş adet çek yönünden takibe devam edildiği görülmekle, menfi tespit davasının kesinleşmesine kadar zamanaşımının işlemeyeceği tabi olup, İlk Derece ve Bölge Adliye Mahkemelerinin, menfi tespit davasının, yenileme emri ile birlikte düzenlenen ödeme emrindeki beş adet çeke ilişkin olmadığından bahisle zamanaşımını kesmeyeceği yönündeki gerekçesinin yerinde olmadığının kabulü gerekir.
 Zira, menfi tespit davasının açılma tarihinde, yenilemeden sonra takipten çıkarılan çekler henüz takip konusu olup, kararın kesinleşmesine kadar zamanaşımının işlemeyeceğinin kabulü gerekir.
@@ -61,6 +69,8 @@ Zira, menfi tespit davasının açılma tarihinde, yenilemeden sonra takipten ç
 Temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre alacaklının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve Kanun'a uygun sonucu doğru olan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923633000)
 
 İlk Derece Mahkemesi kararı davalı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 30.05.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -84,6 +94,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/2095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110022000)
+
 Davacı dava dilekçesinde; davalıya ticari ilişki kapsamında iki adet çek verdiğini, davalının malı teslim etmemesi nedeniyle çek bedellerini ödemediğini, davalının haksız olarak zamanaşımına da uğrayan çekleri takibe koyduğunu ileri sürerek borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -100,6 +112,8 @@ Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci f
 
 ## Yargıtay 12. HD 2023/2040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887116100)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; menfi tespit davasında kararın kesinleşme tarihine kadar davalı ... ....Ltd. Şti. yönünden zaman aşımının işlemeyeceği gözetildiğinde takip dayanağı senet yönünden 3 yıllık zaman aşımı süresinin dolmadığı, takip dayanağı bonoda lehdar durumunda olan ... ... İnş...Ltd. Şti. hakkında davacının borçlu olmadığının tespitine dair verilen kararın yetkili hamil olan ve senedi ciro ile eline geçiren takip alacaklısına karşı ileri sürülemeyeceği, bu alacaklı yönünden senedin kambiyo vasfını ortadan kaldırmayacağı, borçlu tarafından borca itirazına ilişkin İİK'nın 169. maddesinde sayılan nitelikte belge de sunulmadığı, davacının zamanaşımı itirazı, borca itiraz ve şikayetlerinin yerinde olmadığı belirtilerek istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -107,6 +121,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; m
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2020/3297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596698000)
 
 Davacılar, miras bırakanları ...'in maliki olduğu ... ada ..., ... ada ..., ... ada ... ve ... ada ... parsel sayılı taşınmazların sahte bono düzenlenerek başlatılan takip sonucunda davalı ...'e ihale edildiğini, sahte senetleri düzenleyenlerden ...'in davalı ...'in amcası, davalı ...'in babasının arkadaşı olduğunu, davalıların el ve işbirliği içerisinde hareket ettiklerini ileri sürerek mirasbırakanın davalılar ... ve ...'e borçlu olmadığının tespiti ile dava konusu taşınmazların tapu kaydının iptali ile adlarına tesciline karar verilmesini istemişlerdir.
 
@@ -124,6 +140,8 @@ Davacıların değinilen yön itibariyle yerine görülen temyiz itirazlarının
 
 ## Yargıtay 19. HD 2019/4784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567152600)
+
 Davalı vekili, davanın haksız ve hukuki dayanaktan yoksun talepler içerdiğini, dava konusu istirdat talebinin İİK 72 maddesinden kaynaklanmakta olup İİK 72/7 maddesinde göre 1 yıllık zamanaşımı süresine tabi olduğunu, davanın dayanağı olan ibraname ve icra takip dosyasının kapatılması talep tarihinin 05/03/2009 tarihi olup yaklaşık 8 yıl geçtikten sonra davacı tarafından önce ihtarnamenin keşide edildiğini ardından işbu davanın açılmasının kötü niyetli olduğunu savunarak davanın reddine karar verilmesini talep istemiştir.
 
 İlk derece mahkemesince yapılan yargılama neticesinde, dava konusu keşidecisi ... lehtarı ... olan 26.03.2008 tanzim, 26.04.2008 ödeme tarihli 400.000.TL tutarlı bononun sadece iki imza atılarak boş olarak davacı tarafından davalıya verildiği, senedin diğer kısımlarının davalı tarafından doldurulduğu ve bedelsiz olduğunun iddia edildiği, senet karşılığının icra takibi üzerine 05.03.2009 tarihi itibariyle tahsil edildiği hususunun taraflar arasında ihtilafsız olduğu , dava dilekçesinde dava ‘alacak davası’ olarak nitelendirilmiş olmakla birlikte bu dava İİK 72. maddesinde düzenlenen istirdat davası niteliğinde olup maddenin 7. fıkrası uyarınca ödeme tarihinden itibaren 1 yıllık süre içerisinde açılması gerektiği, davacı taraf davacının eyleminin ‘açığa atılmış imzanın kötüye kullanılması’ suç tipine uygun düştüğünü ileri sürerek TCK’nundaki uzatılmış zamanaşımı hükümlerine tabi olduğunu ileri sürmekle birlikte İİK 72/7. maddesindeki süre bir zamanaşımı süresi değil hak düşürücü süre olduğu, İcra takibine konu alacağın 05.03.2009 tarihinde tahsil edildiği, istirdat davasının, alacağın tahsil tarihine göre en geç 04.03.2010 tarihine kadar açılması gerekirken hak düşürücü süre
@@ -136,6 +154,8 @@ Bölge Adliye Mahkemesince yapılan yargılama neticesinde, TTK'nın 778. maddes
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2019/3261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508041000)
 
 Davalı ... vekili, davaya konu senetlerde borçlunun davacı ... olduğundan davacı şirketin taraf sıfatının olmadığını, davaya konu icra takip dosyasını diğer davalı şirkete temlik edildiğinden bu davalının taraf sıfatının kalmadığını, davacının irade bozukluğu nedeniyle imzaladığını iddia ettiği sözleşme ve senetler nedeniyle bir yıllık hak düsürücü sürede davayı açmadığını, davacının imzaladığı sözleşme ve senetler altındaki imzayı inkar etmediğini, sözleşme gereği üzerine düşen edimi yerine getirmediğini, davalı ile vekalet ilişkisi devam ederken başka avukata vekalet çıkarması ile davalının vekillik görevini sürdürme olanağı olamadığını ve ücretlerini alamadığını haklı takip yaptığını savunarak davanın reddini istemiştir.
 
@@ -151,6 +171,8 @@ Bölge Adliye Mahkemesince, davacının, davalı hakkında 16/05/2012 tarihinde 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/3164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506642600)
 
 Davacı vekili, asıl ve birleşen davalarda müvekkilinin davalı ...'dan muhtelif çekler sebebiyle alacaklı olduğunu, çeklerin icra takiplerine konu edildiği halde icra mahkemelerinin verdiği hatalı ve hukuka aykırı kararlar nedeniyle takiplerin iptal edildiğini ileri sürerek, çek bedellerinin davalıdan tahsilini talep etmiştir.
 
@@ -169,6 +191,8 @@ olduğu, keza davaya konu çeklerle ilgili icra takip talebinde bulunulduğu en 
 
 ## Yargıtay 11. HD 2019/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480343300)
+
 Davacı vekili, taraflar arasında 20/09/2001 tarihli sözleşme ile davalının dava dışı limited şirket hisselerinin devri için hisse devri ve devri kabul taahhütnamesinin imzalandığını, sözleşme hükümlerine göre 37.500,00 USD'nin 16 taksitte ödenmesinin ardından 05/.../2003 tarihinde davalının hisselerini müvekkiline devretmeyi taahhüt ettiğini, vadenin son tarihinin 30/09/2003 olduğunu, daha sonra tarafların hisse devrinden sözlü olarak vazgeçtiklerini, ancak davalının hisse devir bedellerinin tahsili için takip başlattığını, sözleşmenin ayakta olmadığını, alacağın zamanaşımına uğradığını, davalının aradan bu kadar uzun süre geçtikten sonra pay devri taahhüt sözleşmesine göre devir bedelini talep etmesinin hukuka ve hakkaniyete aykırı olduğunu ileri sürerek, takibin iptaline, müvekkilinin icra dosyası ve 20/09/2001 tarihli sözleşme gereğince borçlu olmadığının tespitine, davalı aleyhine kötüniyet tazminatına hükmedilmesine karar verimlesini talep ve dava etmiştir.
 
 Davalı vekili, davacının iddia ettiği gibi sözleşmeden vazgeçilmesininin söz konusu olmadığını, tüm ödemeler yapılmadan müvekkilince hisse devrinin yapılamayacağını, davacının zamanaşımı iddiasının da yersiz olduğunu, davacının müvekkilini zarara uğrattığını savunarak, davanın reddini istemiştir.
@@ -184,6 +208,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 19. HD 2019/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500618300)
 
 Mahkemece yapılan yargılama ve toplanan delillere göre, davanın kambiyo senetlerine mahsus haciz yolu ile başlatılan takibe dayanak 98.500.-TL bedelli, borçlusu ..., lehtar ... olan 31/04/1992 tanzim ve 15/02/2010 vade tarihli senet nedeniyle borçlu olmadığının tespiti ile bononun iptaline ilişkin olduğu, davacı tarafça senedin zamanaşımına uğradığı, bono üzerindeki miktarın düzenlenme tarihine göre değerlendirilerek alacağın 98,50 TL olduğu, davacının davalıya herhangi bir borcu bulunmadığı iddia edilmiş ise de T.T.K. hükümleri uyarınca açık senet düzenlenmesinin mümkün olduğu, senedin geçerli olduğu ve mevcut hali ile takibe konulmasında hukuka aykırılık bulunmadığı, alacağın zamanaşımına uğramadığı, senedin ödendiğinin ispat edilemediği ve davacı tarafça ileri sürülen hususların yazılı delille ispatlanamadığı gerekçesiyle davanın reddi ile davacı aleyhine tazminata hükmedilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 

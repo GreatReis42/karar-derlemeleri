@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2009/11803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835203200)
+
 Davacı, davalı apartmanın artezyen suyu kullandığını ve kanalizasyon şebekesine aktardığını, bu nedenle atık su bedelinden sorumlu olduğunu, buna rağmen bedeli ve faizini ödemediğini, icra takibine de haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemiştir.
 
 Davalı, atıksuyun 1.1.1994 tarihinden 2.1.2004 tarihine kadar ÇTU kapsamında kaldığını, atıksu bedeli istenemeyeceğini savunarak davanın reddini dilemiştir.
@@ -124,6 +126,8 @@ Kaçak elektrik tespit tutanaklarının, bir özel hukuk tüzel kişisi olduğu 
 
 ## Adana BAM 17. HD 2026/924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206719100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece".... Somut olayda, davacı
 
 ...
@@ -152,6 +156,8 @@ GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:Dava; taraflar arasındaki eser sözleşm
 
 ## İstanbul BAM 3. HD 2026/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203170600)
+
 Davacı vekili dava dilekçesinde özetle;Müvekkil şirket tarafından davalı aleyhine İstanbul 29. İcra Dairesi ...
 
 …
@@ -165,6 +171,8 @@ Davalı vekili cevap dilekçesinde özetle;davacı şirket görevlileri 19/03/20
 Esas sayılı dosyasında 109.901,52 TL kaçak elektrik bedeli; 4.362,93 TL gecikmiş gün faizi ve 872,58 TL faizin KDV'si olmak üzere itirazın iptaline, takibin işbu alacak miktarı üzerinden takip talepnamesindeki şartlarla devamına, fazlaya ilişkin talebin reddine karar vermek gerekmiştir. Alacak likit olmadığından ve yargılamayı gerektirdiğinden icra inkar tazminatının reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçeleriyle …
 
 ## Sakarya BAM 5. HD 2026/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203467400)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -183,6 +191,8 @@ Somut olayda; davacı perakende şirketi, son ödeme tarihinde ödenmeyen elektr
 Buna rağmen takip başlatılmış olması halinde ise, yönetmelik hükmü uyarınca işlemin (takibin) sonlandırılması gerektiğinden, yerel mahkemenin ortada geçerli, hukuka uygun bir takip bulunmadığı ve itirazın iptali davaları için itiraza uğramış geçerli bir takibin bulunmasının dava şartı olduğu ve olayda anılan dava şartının gerçekleşmediği yönündeki değerlendirmesine bağlı olarak davanın usulden reddine karar vermiş olmasında bir isabetsizlik görülmediğinden, davacı vekilinin vaki istinaf sebepleri yerinde bulunmamış ve istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 3. HD 2026/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197043100)
 
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Dava,kaçak tahakkuk bedelinin tahsiline yönelik yapılan takibe karşı itirazın iptali ve icra inkar tazminatı talebine ilişkindir.İstanbul ..... İcra Müdürlüğünün ...... Esas sayılı icra dosyasında ,davacı alacaklı tarafından davalı borçlular .......Şti , ...... , .... hakkında 411.387,58 TL asıl alacak , 19.746,60 TL gecikmiş gün faizi , 3.949,32 TL faizin KDV si olmak üzere toplam 435.083,50 TL.nın tahsiline ilişkin yapılan ilamsız takibin itiraz üzerine durdurulduğu anlaşılmıştır. Elektrik mühendisi bilirkişiden alınan raporda özetle; "Dosyaya sunulan sayaç değiştirme formu ile laboratuvar tespitine ve davalılardan ... Şti adına düzenlenen dava konusu kaçak tespit tutanağına göre davalının sayaca müdahale ederek eksik tüketim kaydedilerek kaçak elektrik kullandığı belirtilmişse de ,söz konusu sayacın kayıtsız olduğu ve dava konusu adreste elektrik abonelik sözleşmesinin olmadığı anlaşılmıştır.
 Yani davalıların kaçak kullanım şekli sözleşmesiz ve bozuk bir zati sayaçtan elektrik kullanımıdır.30 Mayıs 2018 tarihli Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğine göre MADDE 42 — (1) Gerçek veya tüzel kişinin kullanım yerine ilişkin olarak,a) Perakende satış sözleşmesi veya ikili anlaşma olmaksızın dağıtım sistemine müdahale ederek elektrik enerjisi tüketilmesi kaçak elektrik tüketimidir denildiği,EPTHY nin 42-1-a maddesinde tarif edildiği üzere, dava konusu adrese ait herhangi bir ikili sözleşme olmaksızın , elektrik tesisatına müdahale edilerek , kayıtsız sayaç ile elektrik tüketildiği anlaşıldığından bu şekilde elektrik kullanımının kaçak elektrik tüketimi olduğu değerlendirilmiştir.Kaçak tespit tarihi , sayacının kontrol amacı ile davacı kurum elemanlarınca söküldüğü tarihi olan 25.07.2024 dür.

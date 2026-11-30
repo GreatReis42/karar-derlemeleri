@@ -94,7 +94,7 @@ SONUÇ : Yukarıda (1) numaralı bendde açıklanan nedenlerle, davalı karşı 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202686800)
 
-Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; dava dışı arsa sahibi Mustafa Manav ile 21.12.2010 tarihinde sözleşme imzalanabildiği, ortaklığın giderilmesi davasında verilen kararın infazı ve kiracıların tahliyesi için gereken sürelerin teslimi gereken tarihe eklenmesi gerektiğinden, arsa sahibine ait bağımsız bölümlerin 05.10.2010 tarihine 36 ay eklenmesi ile 05.10.2013 tarihinde teslimi gerektiğinden asıl dava tarihinde yüklenicinin temerrüde düşmediği, yükleniciye ait dairelerin teslimi konusunda sözleşmede kısıtlama öngörülmediği gerekçesiyle asıl davanın reddine, birleşen davanın kabulüne karar verilmiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; dava dışı arsa sahibi ... ile 21.12.2010 tarihinde sözleşme imzalanabildiği, ortaklığın giderilmesi davasında verilen kararın infazı ve kiracıların tahliyesi için gereken sürelerin teslimi gereken tarihe eklenmesi gerektiğinden, arsa sahibine ait bağımsız bölümlerin 05.10.2010 tarihine 36 ay eklenmesi ile 05.10.2013 tarihinde teslimi gerektiğinden asıl dava tarihinde yüklenicinin temerrüde düşmediği, yükleniciye ait dairelerin teslimi konusunda sözleşmede kısıtlama öngörülmediği gerekçesiyle asıl davanın reddine, birleşen davanın kabulüne karar verilmiştir.
 
 …
 

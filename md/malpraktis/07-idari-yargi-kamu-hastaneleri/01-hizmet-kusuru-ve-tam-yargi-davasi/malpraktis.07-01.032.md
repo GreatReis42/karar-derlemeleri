@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6685 E., 2021/5532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743281000)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; olaya yönelik olarak hazırlanan Adli Tıp 1. İhtisas Kurulunun …tarih ve …(B) (Mahkeme kararında sehven …
 
 olarak belirtilmiştir) sayılı raporunda, olayda yanlış uygulama olduğu yolunda bir tespit yapılmadığından ve tıbbi kurallara aykırılık bulunmadığından, davalı idareye yüklenebilecek bir kusurun olmadığının ortaya konulması karşısında, davacıların tazminat taleplerinin idarece tazminine olanak bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -45,6 +47,8 @@ Davanın reddine ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…,
 
 ## Danıştay 10. D. 2019/9899 E., 2021/5478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797565900)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; Mahkemelerince davanın reddi yolunda verilen kararın Danıştay (Kapatılan) Onbeşinci Dairesinin 30/05/2016 tarih ve E:2015/2607, K:2016/3893 sayılı kararı ile organizasyon eksikliğine bağlı olarak olayda idarenin sorumluluğunun bulunduğu gerekçesiyle bozulması üzerine bozma kararına uyularak, çocukların iş göremezlik oranının belirlenmesine ve zarar miktarının hesaplanmasına yönelik yaptırılan bilirkişi incelemeleri üzerine düzenlenen raporlar hükme esas alınmak ve taleple bağlı kalınmak suretiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -57,6 +61,8 @@ Raporda, 11/10/2008 tarihli ve 27021 sayılı Resmi Gazete'de yayımlanan Çalı
 Temyize konu …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının, davacıların manevi tazminat isteminin kabulüne ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6795 E., 2021/5434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731960000)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince; sezaryen ameliyatı akabinde davacılar yakını ...'in hayatını kaybetmesinin tıbbi işlemler ve tedaviden kaynaklanmadığının Adli Tıp Kurumu raporu ile ortaya konulması karşısında, idarenin sağlık hizmetini kusurlu yürüttüğünden söz edilemeyeceği ve tazminat talebinin hukuki dayanağının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -77,6 +83,8 @@ Davanın reddine ilişkin .... İdare Mahkemesinin ...tarih ve E:...K:...sayıl�
 
 ## Danıştay 10. D. 2019/6657 E., 2021/5316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727426200)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen raporda, davalı idare tarafından uygulanan tıbbi müdahalenin, tıp kurallarına uygun olduğu görüşüne yer verildiğinden, olayda idarenin hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -93,6 +101,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 8. D. 2020/5551 E., 2021/5236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728680800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E: ..., K: ... kararda; davacının hakem hastane olarak belirlenen Ankara Numune Eğitim ve Araştırma Hastanesine sevk edilmesi üzerine anılan Hastane tarafından muayene edilmesi sonucu düzenlenen ... tarihli ve ... sayılı sağlık kurulu raporunda, "Sol böbrek taşları Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-V-B-II'ye uymaktadır.
 
 …
@@ -105,6 +115,8 @@ POMEM öğrencisi olamaz" kararı verildiği, sağlık kurulu raporlarının Sa�
 Olayda; Arnavutköy Polis Meslek Eğitim Merkezi'ne geçici kaydı yapılan davacı hakkında aldırılan sağlık kurulu raporunda " böbrek taşı" teşhisi konularak "POMEM öğrenci adayı olamaz" şeklinde karar verildiği, bu raporlar üzerinde Sağlık İşleri Dairesi Başkanlığı Sağlık Komisyonunca yapılan inceleme sonucunda davacının Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-V-A maddesine uymadığından "Polis Meslek Eğitim Merkezi Öğrencisi olamaz" kararı verilerek Polis Akademisi Başkanlığına bildirilmesi üzerine 09/05/2016 tarihli Başkanlık onayı ile dosyasının işlemden kaldırılmasına ve okuldan ilişiğinin kesilmesine karar verildiği …
 
 ## Danıştay 10. D. 2019/6645 E., 2021/5213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730501500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olaya yönelik olarak Adli Tıp Kurumu 2.
 
@@ -120,6 +132,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2016/3699 E., 2021/5171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793768700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -134,6 +148,8 @@ Davalı idarenin temyiz isteminin kabulü ile davanın kısmen kabulü, kısmen 
 
 ## Danıştay 10. D. 2019/6820 E., 2021/4998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721854500)
+
 TEMYİZ_EDENİN_İDDİALARI : Davacı tarafından, rahimde plasenta eklerinin unutulmasının ve doğumdan sonra davalı idareye bağlı sağlık kuruluşuna başvurmasına rağmen uzunca bir süre bu durumun fark edilememesinin davalı idarenin hizmet kusurundan kaynaklandığı, eksik ve hatalı bilirkişi raporunun hükme esas alınarak karar verildiği, hukuka aykırı olan kararın bozulması gerektiği ileri sürülmektedir.
 
 KARŞI_TARAFIN_SAVUNMASI : Davalı idare tarafından, rahimde plasenta ekleri kalmasının ihmal ve kusur izafe edilemeyen komplikasyon olduğunun Adli Tıp Kurumu raporuyla tespit edildiği, davacının 15/04/2014 tarihinde Hastanelerine başvurduğu ve bu tarihte yapılan patolojik inceleme sonucunda 20/04/2014 tarihinde yatışı yapılarak 21/04/2014 tarihinde küretaj ameliyatına alındığı görüldüğünden tedavide ihmal ve gecikme olduğu iddiasının da yerinde olmadığı belirtilerek davacının temyiz isteminin reddi gerektiği savunulmuştur.
@@ -143,6 +159,8 @@ KARŞI_TARAFIN_SAVUNMASI : Davalı idare tarafından, rahimde plasenta ekleri ka
 Davacı tarafından, rahimde plasenta eklerinin unutulmasının ve bu durumun uzunca bir süre fark edilememesinin davalı idarenin hizmet kusurundan kaynaklandığı iddiasıyla açılan davada, İdare Mahkemesince, olaya ilişkin olarak alınan Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulunun 12/02/2016 tarih ve 821 karar numaralı raporunda, "Sezaryen operasyon endikasyonunun bulunduğu, doğum sonrası plasenta eklerinin kalmasının (rest plasenta) her türlü özene rağmen oluşabilen, herhangi bir tıbbi ihmal ve kusura izafe edilemeyen komplikasyon olarak nitelendirildiği, hekim hatasından kaynaklanmadığı, plasentanın kendiliğinden atılmasının da rest plasentanın tedavileri arasında yer aldığı, uygulanan cerrahi girişimin tıbben doğru olduğu cihetle, ilgili sağlık personellerine atfı kabil bir kusur tespit edilmediği" yönünde görüş belirtildiğinden, davalı idarenin hizmet kusuru bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 ## Danıştay 10. D. 2019/6810 E., 2021/4995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794011700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; davacıya uygulanan tedavinin ve meydana gelen kılavuz teli kırılmasının hatalı olduğuna ilişkin somut ve kesin delil bulunmadığı, operasyonda meydana gelen kılavuz tel kırılmasının komplikasyon olduğu ve komlikasyon sonrası takip edilen yöntemin de uygun olduğu hususlarının Adli Tıp Kurumu raporuyla belirlenmiş olması karşısında, olayda davalı idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -156,6 +174,8 @@ Belirtilen nedenlerle, sağlık hizmetinin asli unsuru olan tanı, teşhis ve te
 
 ## Danıştay 10. D. 2019/6738 E., 2021/4893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729064900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olaya yönelik olarak Adli Tıp 3.
 
 …
@@ -167,6 +187,8 @@ DÜŞÜNCESİ : İdare Mahkemesince, dava konusu olaya yönelik olarak hazırlan
 Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6618 E., 2021/4890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725340200)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince; dava dosyasında yer alan bilgi ve belgeler ile olaya yönelik olarak Adli Tıp Kurumu 2.
 
@@ -180,6 +202,8 @@ iddialarının açık, anlaşılır şekilde cevaplandığı bir rapor alınarak
 Davanın reddine ilişkin temyize konu .... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6854 E., 2021/4887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791685200)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesince; dosyadaki bilgi belgelere göre, Avcılar Sağlık İstasyonunun, İstanbul Mehmet Akif Ersoy Göğüs Kalp ve Damar Cerrahisi Eğitim ve Araştırma Hastanesine bağlandığı 2009 yılından sonraki görev süreci içerisinde davacının lisanslı yerlerde çalıştırıldığı, kişisel olarak gerekli ölçüm ve takiplerinin yapıldığı, davacının bu tarihten sonra mevzuata uygun olmayan bir şekilde ve ortamda çalıştığına dair dosyada herhangi bir bilgi belge bulunmadığı; ancak davacının 2001 yılının başlarından 2010 yılının sonlarına kadar görev yaptığı Avcılar Sağlık İstasyonunun, 2009 yılının ortalarında Mehmet Akif Ersoy Göğüs Kalp ve Damar Cerrahisi Eğitim ve Araştırma Hastanesine bağlanana kadar radyasyon mevzuatına uygun bir lisansının bulunmadığı, davalı idarece 2007 yılında alınmış bir lisans örneği sunulmuş ise de, 2007 yılı öncesine ilişkin herhangi bir lisans sunulamadığı, 2007 yılında lisans verilen cihazdan başka lisanssız bir başka cihazın da 2007 yılından sonra kullanılmaya devam edildiğinin kuvvetle muhtemel olduğu, diğer yandan, davacının Avcılar Sağlık İstasyonunda çalıştığı bir dönemde günlük 5 saatten fazla çalıştırılmaya başlanması üzerine İdare Mahkemesinde açtığı davada
@@ -196,6 +220,8 @@ Olaya yönelik olarak Adli Tıp ... İhtisas Kurulunca hazırlanan raporda, dava
 
 ## Danıştay 10. D. 2019/6789 E., 2021/4885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724104300)
+
 Öte yandan; davacılar tarafından, yakınlarının 10/08/2014 pazar günü hastaneye başvurmasına rağmen, Cumhurbaşkanlığı seçimi gerekçe gösterilerek hasta kaydının dahi alınmaksızın pazartesi günü gelmesinin istenildiği ileri sürüldüğünden ve bu husus uyuşmazlığın çözümünde etkili olabileceğinden, anılan iddianın, 10/08/2014 tarihindeki hastane kayıtlarında kan tetkik / tahlillerinin yapılıp yapılmadığının araştırılarak açıklığa kavuşturulması gerekmektedir.
 
 Buna göre, dosyadaki tüm belgelerin Adli Tıp Kurumuna gönderilerek, ilgili (enfeksiyon hastalıkları ve klinik mikrobiyoloji uzmanı gibi) uzmanların oluşturduğu Adli Tıp İhtisas Kurulundan, kan değerleri ile ilgili olan hastalığının ne olduğunu tam olarak bilmediği halde, eşlik eden hematolojik bir hastalığı bulunduğunu, ayrıca vücudunda kenenin dolaştığını hastaneye başvuru sırasında beyan eden müteveffanın, hastaneye ilk başvurusunda (cuma günü) kan tahlilindeki PLT değerinin (91) yaklaşık üç yıl önceki PLT değeri (97) ile kıyaslanarak geçen 3 yıllık sürede hematolojik rahatsızlığının devam edip etmediğine dair ileri tetkikler de yapılmaksızın kontrol kanı vermek üzere evine gönderilmesinin tıp kurallarına uygun olup olmadığı, hastane kayıtlarının incelenmesi sonucu 10/08/2014 tarihinde davacılar yakınının hastaneye kabul edilmediği kanaatine varıldığı takdirde söz konusu gecikmenin zararlı sonuca etkili olup olmadığı ve etkili olduysa hangi oranda etki ettiği, bir sonraki başvurusunda (pazartesi günü) PLT değerinin 63'e düştüğü dikkate alındığında, laboratuvar değerleri hızla bozulan müteveffanın destek tedavisine derhal başlanmasının, bir üst merkeze sevkinin de ambulans ile
@@ -207,6 +233,8 @@ Davanın kısmen kabulü, kısmen reddi yolundaki temyize konu … İdare Mahkem
 
 ## Danıştay 10. D. 2019/6625 E., 2021/4883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724546000)
+
 DÜŞÜNCESİ : Davacının talebi üzerine İstanbul Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalı tarafından hazırlanan uzman görüşünde ameliyatı gerçekleştiren hekimin kusurlu olduğunun ifade edildiği de göz önünde bulundurulduğunda; hükme esas alınan raporda düşük ayak tablosunun sebebi olduğu belirtilen cauda equina sendromunun cerrahi müdahale gerektirip gerektirmediği, fizik tedavi uygulamasının söz konusu sendrom bakımından tıbben yeterli olup olmadığı hususlarının açıklığa kavuşturulması gerekmektedir. Bu durumda; konu ile ilgili uzman akademisyenlerin yer aldığı Adli Tıp Üst Kurulundan veya başka bir üniversitenin öğretim üyelerinden teşkil edilecek yeni bir bilirkişi heyetinden tarafların tüm iddia ve itirazlarının karşılandığı, komplikasyon yönetiminin uygun olup olmadığının açıklığa kavuşturulduğu, tutarlı ve anlaşılır bir rapor alınarak uyuşmazlığın çözülmesi gerektiği sonucuna varılmış olup Mahkeme kararının bozulması gerektiği düşünülmektedir.
 
 …
@@ -214,6 +242,8 @@ DÜŞÜNCESİ : Davacının talebi üzerine İstanbul Üniversitesi Tıp Fakült
 3\. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 (on beş) gün içinde karar düzeltme yolu açık olmak üzere, 19/10/2021 tarihinde temyize konu Mahkeme kararının davanın reddine ilişkin kısmı yönünden oy birliğiyle …
 
 ## Danıştay 10. D. 2019/6892 E., 2021/4881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797563500)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesi'nce; Adli Tıp Kurumu raporunda belirtilen hususlar ve dosyada bulunan tüm bilgi ve belgeler bir bütün olarak değerlendirildiğinde, iddia olunan zarar ile davalı idare tarafından verilen sağlık hizmeti arasında illiyet bağının kurulamadığı, idarenin eylemlerinin kusurlu olduğuna ilişkin bir tespitin de yapılamadığı anlaşıldığından tazmini gereken bir husus bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

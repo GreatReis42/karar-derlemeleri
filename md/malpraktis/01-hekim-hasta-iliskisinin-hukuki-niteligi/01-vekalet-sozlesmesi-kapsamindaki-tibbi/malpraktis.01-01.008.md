@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/6121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515034000)
+
 Davalı doktor ve hastane vekili, meydana gelen zarar ile hastane arasında hiçbir illiyet bağının bulunmadığını, davalı doktorun olayda tamamen kusursuz bulunduğunu, ameliyat öncesi meydana gelebilecek sorunların davacıya açıkça anlatılıp kendisinden yazılı ve imzalı ... Onam Belgesi alındığını, ameliyat sonrası meydana gelen ... çaplı bazı sorunların giderilmesi için uygun görülen tedavilerin yapıldığını, ameliyat sonrası meydana gelen görme kaybının yapılan ameliyatın risklerinden birisi olduğunu belirterek davanın reddini dilemişlerdir.Birleşen dosyanın davalısı konumunda olan ...
 
 …
@@ -39,6 +41,8 @@ Bu bağlamda salt yapılan işlemin ne olduğunu açıklamak yeterli kabul edile
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/7411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433996800)
 
 Davacı, 18.5.2007 tarihinde davalı muayenehanesine müracaat ederek dişlerine protez takılması ve tedavisi işlemlerini yaptırırken ağız içindeki sol taraftaki tükürük bezlerinin davalı dikkatsizliği ile kesilmesi ile kanama meydana geldiğini, davalının acil serviste KBB uzmanına götürdüğünü ancak müdahale edilmek istenmediğini, bunun üzerine kendi imkanları ile ... Üniversitesine müracaat ettiğini, çok zahmetli ve ağrılı süreçlerin halen devam ettiğini ileri sürerek, fazla hakları saklı kalarak 10.000 TL. maddi ve 90.000,00 TL. manevi tazminatın olay tarihinden itibaren yasal faiz ile ödetilmesine karar verilmesini istemişlerdir.
 
@@ -59,6 +63,8 @@ Sonuç: Temyiz olunan kararın yukarıda açıklanan nedenle davacı yararına B
 
 ## Yargıtay 13. HD 2018/5670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424293600)
+
 Davacılar, çocukları ...'nin mide bulantısı ve kusma şikayeti ile 4.6.2013 tarihinde davalı şirketin işlettiği hastaneye müracaat ettiklerini, diğer davalı çocuk doktoru tarafından muayene edilip tahlil alındıktan sonra yatışının yapılarak antibiyotik tedavisine başlandığını ve 5.6.2013 tarihinde taburcu edildiğini, ancak şikayetlerin devam etmesi üzerine, 8.6.2013 ve 13.6.2013 tarihlerinde yeniden müracaat ettiklerinde ilaçların yan etkisinin olduğunun bildirildiğini, şikayetlerin devamı üzerine, 15.6.2013 tarihinde başka bir merkeze müracaat ettiklerinde akut apandisit teşhisi konularak ameliyat edildiğini, davalıların kusuru nedeni ile apandisitin patladığını ve karın içinde yoğun ve yaygın iltihap oluşmasına neden olunduğunu ileri sürerek, 13.453 TL. maddi ve 50.000,00 TL. manevi tazminatın ödetilmesine karar verilmesini istemişlerdir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -75,6 +81,8 @@ Sonuç: Temyiz olunan kararın yukarıda açıklanan nedenle davacılar yararın
 
 ## Yargıtay 15. HD 2018/1564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421307700)
+
 Bir davada dayanılan maddi olguları hukuksal açıdan nitelendirmek ve uygulanacak Yasa hükümlerini bulmak ve uygulamak HMK'nın 33. maddesi (HUMK'nın 76. maddesi) gereği doğrudan hakimin görevidir. Davada, davacının tedavisini üstlenen davalı hastane işleticisi ve hekimler ve klinik şefi hakkında dava açılmış olup, bu kapsamda bir değerlendirme yapılması zorunludur.Davacı eldeki bu davada; davalı doktorlar tarafından gereksiz ve başarısız diş tedavisi uygulaması nedeniyle maddi ve manevi zararlara uğradığını ileri sürerek tazminat isteminde bulunmuştur. Taraflar arasındaki ilişki bir vekâlet ilişkisidir. Dava özen borcuna aykırılık iddiası ile açılmıştır. Sözleşmenin kurulduğu tarih itibariyle yürürlükte bulunan mülga 818 sayılı BK'nın 386. maddesinde düzenlenen vekâlet sözleşmesi uyarınca vekil (doktor) işini yaparken bir işçi gibi özen göstermek zorundadır (BK madde 386-390, 321). Bu nedenle en hafif kusurundan dahi sorumludur. Doktor tıbbi açıdan önlemleri eksiksiz biçimde ve gecikmeksizin almalı, olayın gerektirdiği uygun tedaviyi gecikmeden belirleyip uygulamalıdır.
 Tıbbi gerçek ve kurallarına uygun davranılmakla birlikte sonuç değişmemiş ise doktor sorumlu tutulamaz.Diğer taraftan 09.12.2003 tarihli Resmi Gazete'de yayımlanıp yürürlüğe giren ve iç hukukumuzun bir parçası haline gelen Avrupa Biyotıp Sözleşmesi'nin 4. maddesinde, “Meslek Kurallarına Uyma” başlığı altında “Araştırma dahil sağlık alanında herhangi bir müdahalenin ilgili mesleki yükümlülükler ve standartlara uygun olarak yapılması gerekir.” denilmektedir. Uyuşmazlığın bu çerçevede sonuçlandırılması zorunludur.
 
@@ -83,6 +91,8 @@ Tıbbi gerçek ve kurallarına uygun davranılmakla birlikte sonuç değişmemi�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/11211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/381130500)
 
 Davalı, davacının davasını iyi bir şekilde takip etmeyerek gecikmeye sebebiyet verdiğini, davanın henüz sonuçlanmaması nedeni ile davacı avukatın vekalet ücretine hak kazanmadığını savunarak davanın reddini dilemiştir.
 
@@ -100,12 +110,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararın
 
 ## Yargıtay 17. HD 2017/7459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359745400)
+
 Dosya içeriğine göre dava, tıbbi müdahale ve uygulamaya yönelik vekalet sözleşmesinden kaynaklanan özen borcuna aykırılık nedeniyle tazminat istemine ilişkindir.
 
 ## Yargıtay 13. HD 2017/3509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321682100)
+
 Davacılar vekili, hamile olan davacı ...’in 2.4.2007 tarihinde devlet hastanesine gittiğini, akabinde 19.7.2007 tarihinde de davalı şirkete ait hastaneye giderek diğer davalı doktora muayene olduğunu, hamileliğin sonuna kadar da davalı doktorun kontrolünde kaldığını, ultrasonografi aracılığıyla muayenesinin rutin şeklinde yapıldığını, 17.12.2007 tarihinde sezeryanla doğum yaptığını, ancak bebeğin 2 bacak ve sol kolunun tamamen noksan olarak %90 fiziksel engelli olarak doğduğunu, davalı doktorun doğumdan sonra da ilgisiz davrandığını, bebekte var olan sakatlığın ve fiziksel noksanlığın ultrasonda gözükmesine rağmen kürtajla alınmasını engellemek için bu sakatlıktan bahsetmediğini, davalı doktorun bu davranışı ile kürtajı engelleyerek bebeğin sakat olarak doğumuna neden olduğunu, davalı hastanenin de bu durumdan sorumlu bulunduğunu ileri sürerek bebeğin yaşam boyu sürecek tedavi ve ilaç masrafları, özel bakım ve özel ulaşım giderleri, bebeğin ömür boyu çalışamayacak olması nedeniyle doğmuş ve doğacak gelir kaybı anne ve babanın ilerde destekten yoksun kalacak olmaları nedeniyle destekten yoksun kalma tazminatı, annenin hayatı süresince bebeğe bakacak olması nedeniyle doğmuş ve
-doğacak gelir kaybı olarak fazlası saklı kalmak üzere toplam 10.000 TL maddi tazminat ile anne ve babanın her biri için 25.000 TL, bebek için de 50.000 TL manevi tazminatın davalılardan tahsilini istemiş; 14.3.2011 tarihli ıslah dilekçesi ile, Muhammet Emin Yeniçeri’nin sürekli surette muhtaç olacağı özel bakım masraflarından ileride doğacak bakıcı masrafları için 117.613,43TL’nin, anne ...’nin Muhammet Emin Yeniçeri’nin tedavisi, muhtaç olduğu özel bakımı ve sürekli gözetimini sağlayabilmesi için hayatı boyunca çalışamayacak olması sebebiyle doğmuş ve doğacak gelir kaybı için 24.463,39TL’nin, Muhammet Emin Yeniçeri’nin ömür boyu çalışamayacak olması (%90 oranında engelli olarak doğmasaydı çalışarak elde edeceği maddi varlıktan mahrumiyet) sebebiyle gerçekleşecek gelir kaybı için 399.412,92TL’nin, Muhammet Emin Yeniçeri’nin çalışamayacak olmasından dolayı ileride destekten yoksun kalacak anne ... için 24.463,39TL destek kaybının ve baba ... için 22.099,51TL destek kaybının toplamından oluşan 588.052,64TL tutarındaki maddi tazminatın, anne ... için 25.000TL, baba ... için 25.000TL, bebek Muhammet Emin Yeniçeri için 50.000TL manevi tazminatın faizi ile tahsilini istemişlerdir.
+doğacak gelir kaybı olarak fazlası saklı kalmak üzere toplam 10.000 TL maddi tazminat ile anne ve babanın her biri için 25.000 TL, bebek için de 50.000 TL manevi tazminatın davalılardan tahsilini istemiş; 14.3.2011 tarihli ıslah dilekçesi ile, ...’nin sürekli surette muhtaç olacağı özel bakım masraflarından ileride doğacak bakıcı masrafları için 117.613,43TL’nin, anne ...’nin ...’nin tedavisi, muhtaç olduğu özel bakımı ve sürekli gözetimini sağlayabilmesi için hayatı boyunca çalışamayacak olması sebebiyle doğmuş ve doğacak gelir kaybı için 24.463,39TL’nin, ...’nin ömür boyu çalışamayacak olması (%90 oranında engelli olarak doğmasaydı çalışarak elde edeceği maddi varlıktan mahrumiyet) sebebiyle gerçekleşecek gelir kaybı için 399.412,92TL’nin, ...’nin çalışamayacak olmasından dolayı ileride destekten yoksun kalacak anne ... için 24.463,39TL destek kaybının ve baba ... için 22.099,51TL destek kaybının toplamından oluşan 588.052,64TL tutarındaki maddi tazminatın, anne ... için 25.000TL, baba ... için 25.000TL, bebek ... için 50.000TL manevi tazminatın faizi ile tahsilini istemişlerdir.
 
 Davalı şirket, doğumla ilgili olarak kendilerine kusur izafe edilemeyeceğini, maddi ve manevi tazminat koşullarının oluşmadığını savunmuş, diğer davalı doktor da çocuktaki sakatlık ile ilgisinin bulunmadığını kendilerine müracaat edilinceye kadar bebeğin ve annenin kontrolsüz kaldığını, davacıların dava dışı doktor tarafından önerilen tarama testlerini yaptırmadığını gebeliğin 107. gününden sonra kürtajın mümkün olmadığını, kusurunun olmadığını savunarak davanın reddini dilemişlerdir.
 
@@ -121,6 +135,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalılardan ... Sağlık Hizme
 
 ## Yargıtay 15. HD 2017/3417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367596400)
+
 Uyuşmazlık tedavi amaçlı tıbbi müdahaleden kaynaklanmış olup, taraflar arasında vekâlet ilişkisinin mevcut olduğu ve TBK'nın 502 ve devamı maddeleri uyarınca; vekil olan doktorun sadakat ve özen borcunun bulunduğu, hükme esas alınan bilirkişi raporuna göre, tedavinin tıbbi usüllere ve kurallara aykırı yapıldığı anlaşıldığından, doktorun tedavi ücreti ve iş bedeline hak kazanmadığı gibi, yaptığı müdahale sonucu ortaya çıkan zararın giderilmesi için, davacı yeniden tedavi masrafı yapmış olduğundan, davalılara ödediği tedavi bedelinin tamamı ile vekâlet görevinin tam olarak yerine getirilmemiş olması nedeniyle. zararının giderilmesi için yapılması gereken tedavi masraflarını; yapıldığı yıl mahalli piyasa rayiçleri ile talep edebilir.
 
 …
@@ -128,6 +144,8 @@ Uyuşmazlık tedavi amaçlı tıbbi müdahaleden kaynaklanmış olup, taraflar a
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların tüm, davacının 2. bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/10356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227139500)
 
 Davacılar, Gökçen ve ..., çocukları olan ... davalı hastanede, diğer davalı doktor tarafından bademcik ameliyatı yapıldığını, ameliyat sırasında çocuğun boğazında gazlı bez unutulduğunun sonradan anlaşıldığını, davalıların kusurlu olduklarını ileri sürerek, toplam 100.000,00 TL manevi tazminatın tahsiline karar verilmesini istemişlerdir.
 
@@ -143,9 +161,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan hük
 
 ## Yargıtay 3. HD 2016/9521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221438900)
+
 Uyuşmazlık; davalı doktorun vekalet sözleşmesinden kaynaklanan özen borcuna aykırı davrandığı iddiasıyla tazminat istemine ilişkin olup, mahkemece Yargıtay 13. Hukuk Dairesinin 19.03.2015 günlü ve ... sayılı bozma ilamına uyularak hüküm tesis edilmiştir.
 
 ## Yargıtay 13. HD 2016/7357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221964100)
 
 Davacılar, davalı ...'in davalı Hastanede kadın doğum uzmanı olduğunu, eşinin doğumunun hastanede doktor tarafından gerçekleştirildiğini, doğumda küçük ...'in omuz takılması sonucunda sol kolunun sakat kaldığını, davalıların gerekli dikkat ve ihtimamı göstermeyerek, kusurlu davrandığını, diğer davalı Hastanenin de, istihdam eden sıfatıyla sorumlu olduğunu, manevi yönden çöküntüye uğrayıp, ruhsal bütünlüklerinin ağır şekilde ihlale uğradığını ileri sürerek, 10.000 Tl. maddi, 55.000 manevi tazminatın 15.5.2003 tarihinden, itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişlerdir.
 
@@ -163,6 +185,8 @@ SONUÇ : Yukarıda açıklanan nedenle temyiz olunan kararın davacılar yararı
 
 ## Yargıtay 11. HD 2016/5303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216270900)
+
 Davacılar vekili; müvekkili N.... G....'in hamileliği sürecine ilişkin olarak davalı ........ Sigorta A,Ş.
 
 …
@@ -178,6 +202,8 @@ Mahkemece tüm dosya kapsamına göre; 6502 sayılı Tüketicinin Korunması Hak
 Yerel Mahkeme kararı açıklanan ilkelere uygun bulunduğundan kararın onanması yerine yazılı gerekçe ile bozulmasına ilişkin sayın çoğunluk görüşüne karşıyım.
 
 ## Yargıtay 13. HD 2016/4678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219412200)
 
 Davacı, davalı hastanede diğer davalı doktor eliyle bel fıtığı ameliyatı olduğunu, ameliyat sonrasında bacaklarının felç kaldığını, doktor hatası nedeniyle uğradığı bu zarardan davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi, 70.000,00TL manevi tazminatın davalılardan faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -197,9 +223,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 12.10.2015 tarih, 2015/28051
 
 ## Yargıtay 17. HD 2016/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170887700)
+
 Dosya içeriğine göre dava, tıbbi müdahaleye yönelik vekalet sözleşmesinden kaynaklanan özen borcuna aykırılık nedeniyle tazminat istemine ilişkin olup mahkemece Yargıtay ...... Hukuk Dairesinin bozma ilamına uyularak hüküm kurulmuştur.
 
 ## Yargıtay 13. HD 2015/29888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148953700)
 
 Davacılar.... ve...'in kızları, diğerlerinin kardeşi olan ...'in bademcik rahatsızlığı nedeniyle 09.05.2002 tarihinde davalı hastaneye gittiğini, diğer davalı doktor..... tarafından ameliyata alındığını, ameliyat sonrasında ayılamadığını, 24.09.2002 tarihinde de vefat ettiğini belirterek toplam 75.000,00 TL maddi ve manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişlerdir.
 
@@ -214,6 +244,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici n
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacıların daval....'a yönelik tüm itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle mahkeme kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/21059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474952000)
 
 Davacı, davalı doktor ... tarafından yapılan muayene sonucu fıtık ameliyatı yaptığını, ameliyat sonrasında sağ testisi ve baldırında oluşan şiddetli ağrı nedeniyle davalıya başvurduğunu, kullanılan ilaçlara rağmen bu durumun geçmediğini, sonrasında üroloji doktoru olan diğer davalıya yönlendirildiğini, bu doktor tarafından yumurtalıkta biriken suyun alınması amacıyla ameliyat olduğunu,bu ameliyata rağmen ağrısının devam ettiğini, sonrasında testiste biriken kan nedeniyle çürüme olduğu ve alınacağının söylenmesi üzerine davalılara güvenmeyerek bir başka hastanede ameliyat olduğunu ve testisinin alındığını, iş gücü ve cinsel yaşamının sekteye uğradığını ileri sürerek; şimdilik 5.000 TL maddi ve 50.000 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -235,6 +267,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının tüm, davacı
 
 ## Yargıtay 3. HD 2015/19759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162779600)
+
 Davacı vekili 11.11.2013 havale tarihli dilekçesi ile; talep ettiği maddi tazminatın 4.000 TL'nin ameliyat ücreti, 500,00 TL'nin ulaşım masrafları, kalan miktarın da ilaç masrafları ve zorunlu giderler kaleminden olduğunu açıklamıştır.
 
 …
@@ -253,6 +287,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2015/13637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185189600)
+
 Davacı, kalp rahatsızlığı nedeniyle davalı hastaneye başvurduğunu, diğer davalı Doç.Dr.... 'ın koymuş olduğu “ aterosklerotik kardiyovasküler” teşhisi nedeniyle bay pas ameliyatına alındığını, ameliyat sırasında şah damarında kesi yapıldığını, akabinde kısmi felç geçirerek felç kaldığını, iş yapamaz hale gelerek maddi ve manevi anlamda zarara uğratıldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak suretiyle 20.000 TL maddi, 20.000 TL manevi olmak üzere toplam 40.000 TL tazminatın yasal faizi ile birlikte davalılardan tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -267,5 +303,7 @@ Tüketici yasası ile güdülen amaç tüketicinin tüketime yönelik satışlar
 SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/10477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126843000)
 
 Dosya içeriğine göre dava, vekalet sözleşmesinden kaynaklanan özen borcuna aykırılık ve tıbbi kötü uygulamaya yönelik zorunlu mali sorumluluk sigortasından kaynaklanan tazminat istemine ilişkindir.

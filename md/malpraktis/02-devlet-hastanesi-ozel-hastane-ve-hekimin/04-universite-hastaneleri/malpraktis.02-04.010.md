@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/11779 E., 2020/3813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660791800)
+
 3359 sayılı Sağlık Hizmetleri Temel Kanunu'nun 9. maddesinin 1. fıkrasının (c) bendinde; bütün kamu ve özel sağlık kuruluşlarının tesis, hizmet, personel, kıstaslarının belirlenmesinin, sağlık kurum ve kuruluşlarının sınıflandırılmasının ve sınıflarının değiştirilmesinin, sağlık kuruluşlarının amaca uygun olarak teşkilatlanmalarının, sağlık hizmet zinciri oluşturulmasının, hizmet içi eğitim usul ve esasları ile sağlık kurum ve kuruluşlarının koordineli çalışma ve hizmet standartlarının tespiti ve denetimi ile bu Kanunla ilgili diğer hususların Sağlık ve Sosyal Yardım Bakanlığınca çıkarılacak yönetmelikle düzenleneceği, hükme bağlanmıştır.
 
 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'un 1. maddesinde; Türkiye Cumhuriyeti dâhilinde tababet icra ve her hangi surette olursa olsun hasta tedavi edebilmek için tıp fakültesinden diploma sahibi olmanın zorunlu olduğu, 8. maddesinde;
@@ -32,6 +34,8 @@ Türkiye'de icrayı tababet için bu kanunda gösterilen vasıfları haiz olanla
 Dava konusu 15/02/2008 tarih ve 26788 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin 16. maddesinin 3. fıkrası ve Ankara Valiliğinin … tarih ve … sayılı işleminin "davacının mesul müdürü olduğu merkezde yapabildiği cerrahi müdahaleler dışında kalan, ancak plastik cerrahi dalı uzmanlarının yapması gereken ameliyat ve operasyonları, mesul müdür olarak çalıştığı merkezin 08.00-17.00 arasındaki mesai saatleri dışında kalan zamanda davalı idarece uygun görülecek bir hastanede yapmak üzere çalışma belgesi düzenlenmesi" istemiyle yaptığı başvurunun reddine ilişkin kısmı yönünden davanın reddine …
 
 ## Danıştay 15. D. 2013/13113 E., 2018/3857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416296700)
 
 İstemlerin Özeti :Davacılar tarafından, çocukları .........'ın............. Üniversitesi ........ Tıp Fakültesi Hastenesi'nde gördüğü tedavi esnasında davalı idarenin hizmet kusuru nedeniyle yaşamını yitirdiğinden bahisle uğranıldığı ileri sürülen davacılardan için (07/05/2013 tarihli ıslah dilekçesi ile artırılan miktar olan) 21.911,44.-TL maddi ve 30.000,00.-TL manevi, için (07/05/2013 tarihli ıslah dilekçesi ile artırılan miktar olan) 17.883,82.-TL maddi ve 25.000,00.-TL manevi ......,..... ve ........ için ayrı ayrı 5.000,00.-TL maddi ve 10.000,00.-TL manevi olmak üzere toplam 54.795,26.-TL maddi ve 85.000,00.-TL manevi zararın olay tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istemiyle açılan dava sonucunda, Konya 1.
 İdare Mahkemesi'nce; davacıların çocukları .......'ın 07.09.2006 tarihinde kalp anamolisi nedeniyle .......Tıp Fakültesi Hastanesi'ne yatırıldığı, 11.09.2006 tarihinde ameliyat edildiği, ameliyattan sonra yoğun bakımda tutulduğu ve 13.09.2006 tarihinde servis bölümüne alındığı, servis bölümünde iken ... isimli ilaç tedavisi uygulandığı, söz konusu ilacın ağız yoluyla hastaya verilmesi gerektiği, 14.09.2006 tarihinde ........ isimli personelin aynı ilacı hastaya damar yolundan ilacı uygulaması sonucu davacıların cocuğu ......'ın vefat ettiği, anılan ölüm olayı ile ilgili Adli Tıp Kurumu'nca yapılan inceleme sonucu düzenlenen 25.02.2009 günlü ve 617 karar sayılı raporda; davacıların cocuğu .......'a damar yolundan uygulanan Sildenafil etkin maddesi içeren ... isimli ilacın ağızdan kullanım için hazırlanmış olduğu, çocuğa damar yoluyla verilmesinden kısa süre sonra fenalaşarak yoğun bakımda öldüğü belirtilerek çocuğun damar için sildenafil uygulamasına bağlı gelişen komplikasyonlardan olduğunun kabulü gerektiğinin belirtildiği, veriliş yolu yazılı olmayan ilacın mutlak suretle sorularak öğrenilmesi ve uygulama dozunun kontrol edilerek verilmesi gerektiğinden oral yoldan verilmesi
@@ -44,6 +48,8 @@ Açıklanan nedenlerle; temyiz istemlerinin reddine,…. İdare Mahkemesi'nin �
 …, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2015/3765 E., 2018/2148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415299100)
 
 Davacı tarafından; 03.08.2010 tarihinden önce açılan muayenehanelerin zaten çalışma belgelerinin bulunduğu, yeniden çalışma belgesi istenmesinin hizmet gereklerine uygun olmadığı, uygulamada bu düzenlemenin önceden açılmış muayenehanelerin de yeni şartları sağlaması gerektiği şeklinde değerlendirilerek hak kaybına neden olunacağı ileri sürülerek anılan düzenlemenin iptali istenilmekte; davalı idare ise; bu hükmün uygulanması için il müdürlüklerine gönderilen genel yazıda, 03.08.2010'dan önce açılan muayenehanelerin Yönetmeliğin 12/D maddesinde belirlenen fiziki şartlar aranmaksızın uygunluk belgelerinin yeniden düzenleneceğinin bildirildiğini savunulmakta olup; dava konusu düzenlemeyle, 03.08.2010 tarihinden önce açılan muayenehaneler yönünden, sadece uygunluk belgesi alabilmeleri için en son tarihin belirlendiği görülmekle, sağlık kuruluşlarının bu nedenle her hangi bir hak kaybına uğramayacakları ve uygulamanın zaten bu yönde olduğu anlaşılmakla anılan madde hükmünde hukuka aykırılık görülmemiştir.
 
@@ -59,6 +65,8 @@ Açıklanan nedenlerle; dava konusu Yönetmeliğin 9. maddesi ile değiştirilen
 
 ## Danıştay 15. D. 2017/61 E., 2017/7694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397900500)
+
 Davacılar tarafından, anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenip bozulması istenilmektedir.
 
 …
@@ -70,6 +78,8 @@ Bu nedenle, bir üniversitesi hastanesi bünyesinde; genel cerrahi ve iç hastal
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2013/4485 E., 2016/3892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216917900)
 
 İstemin Özeti : Davacılar murisi …
 
@@ -91,13 +101,15 @@ Kadın Hastalıkları ve Doğum Hastanesi'nde yaptığı doğum sonrasında yoğ
 
 …
 
-Üniversitesi Tıp Fakültesi Hastanesi telefon ile aranarak bilgi verildiği, sevk sırasında sıvı replasmanının devam ettirildiği, kişinin solunumun ve kalp atımının bozulması üzerine resusitasyon işlemi ve destek tedavisinin uygulandığı dikkate alındığında, sevk sırasında yapılan uygulamaların da tıp kurallarına uygun olduğu " görüş ve kanaatine yer verildiği, anılan rapor uyarınca davacılar murisi Fatma Cin'in ölümü nedeniyle davalı idareye yüklenebilecek herhangi bir kusurun bulunmadığı gerekçesiyle davanın reddi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
+Üniversitesi Tıp Fakültesi Hastanesi telefon ile aranarak bilgi verildiği, sevk sırasında sıvı replasmanının devam ettirildiği, kişinin solunumun ve kalp atımının bozulması üzerine resusitasyon işlemi ve destek tedavisinin uygulandığı dikkate alındığında, sevk sırasında yapılan uygulamaların da tıp kurallarına uygun olduğu " görüş ve kanaatine yer verildiği, anılan rapor uyarınca davacılar murisi ...'in ölümü nedeniyle davalı idareye yüklenebilecek herhangi bir kusurun bulunmadığı gerekçesiyle davanın reddi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
 …
 
 Açıklanan nedenlerle, temyiz isteminin reddine, … İdare Mahkemesi'nin … tarih ve … sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2013/4469 E., 2016/3889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222255700)
 
 Davacılar tarafından, hukuka aykırı olduğu ileri sürülerek, anılan İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -112,6 +124,8 @@ Açıklanan nedenlerle, 2577 sayılı Kanun'un 49. maddesine uygun bulunan davac
 
 ## Danıştay 15. D. 2014/2232 E., 2016/2474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193108500)
+
 İstemin Özeti : Davacı tarafından, annesinin 17/12/2003 tarihinde ... Üniversitesi Tıp Fakültesi Hastanesi'nde kalp krizi sonucu vefat etmesine Vioxx isimli ilacın sebep olduğu, bu ilacın nca kullandırılmasına izin verilmesi nedeniyle ölüm olayının gerçekleştiği ve davalı idarenin hizmet kusuru bulunduğu ileri sürülerek manevi zararının tazmini istemiyle açılan dava sonucunda, ... 15. İdare Mahkemesi'nce; Danıştay Onuncu Dairesi'nin bozma kararına uyularak, Adli Tıp Kurumu Birinci İhtisas Kurulu'nun 15/11/2006 tarih ve 2642 sayılı raporunda özetle;
 "...... hakkında düzenlenmiş adli ve tıbbi belgelerde bulunan veriler değerlendirildiğinde zamanında otopsi yapılarak iç organ değişimleri araştırılmamış olmakla birlikte dosyada mevcut tıbbi belgelere göre kişinin ölümünün myokard infarktüsü ve gelişen komplikasyonlardan kaynaklandığı, sildenafil etken maddesi ihtiva eden Vioxx marka ilacın kardiyovasküler morbidite ve mortaliteyi arttırdığı tıbben bilinmekle birlikte dosyada kişinin adı geçen ilacı en son ne zaman, ne miktarda aldığına dair tıbbi belge bulunmadığı, ayrıca zamanında otopsi yapılarak kişinin kanında ve organ parçalarında ilaç etken maddesi bulunup bulunmadığı araştırılmamış olduğundan, Vioxx marka ilacın kullanılması ile ölüm arasında illiyet bağı bulunup bulunmadığı hususunda mevcut verilerle kanaat bildirilemeyeceği oybirliği ile mütalaa olunur." görüşüne yer verildiği, davacının annesinin ölümü ile Vioxx adlı ilacın kullanılması arasında illiyet bağının tartışmaya yer vermeyecek biçimde ortaya konulamadığı, bünyesinde risk taşıyan hizmetlerden olan sağlık hizmetinden yararlanan konumunda olan davacının annesinin ölümü nedeniyle oluşan manevi zarar ile nedensellik bağı kurulabilen bir idari eylem ortaya
 konulamadığından manevi zararın tazmini için gerekli koşulların oluşmadığı açık olduğundan, davacının uğradığını ileri sürdüğü zararının idare hukuku ilkeleri çerçevesinde idarece tazminine olanak bulunmadığı gerekçesiyle davanın reddi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
@@ -122,11 +136,13 @@ Açıklanan nedenlerle; temyiz isteminin reddine, ... 15. İdare Mahkemesi'nin .
 
 ## Danıştay 15. D. 2016/93 E., 2016/2088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209571000)
+
 Dosyanın incelenmesinden; davacılardan 'ın 31.10.2002 tarihinde Hatay ........................Devlet Hastanesinde normal doğum yoluyla gerçekleşen doğumu neticesinde sol kolunda hareketsizlik gözlemlenmesi üzerine, doğumun gerçekleştirilmesinde sağlık hizmetinin kusurlu sunulduğu gerekçesiyle ailesi tarafından ilgililer hakkında şikayetçi olunarak, doğumda yapılan eksik ve yanlış müdahaleler nedeniyle sakat kaldığı ve hizmet kusuru işlendiği iddiasıyla davacılardan için 40.000 TL maddi, 40.000 TL manevi, davacılardan için 30.000 TL maddi, 30.000 TL manevi, davacılardan için 30.000 TL maddi, 30.000 TL manevi olmak üzere toplam 200.000 TL tazminatın 31.10.2002 tarihinden itibaren işleyecek yasal faiziyle birlikte tazmini istemiyle dava açılmış, 13.3.2013 tarihinde Mahkeme kaydına giren hesap bilirkişisinin raporu doğrultusunda davacılar vekili tarafından verilen ve 30.04.2013 tarihinde Mahkeme kaydına giren Islah Dilekçesi ile tazminat istemi ıslah edilerek, için 99.140,58 TL maddi, 200.000,00 TL manevi, 'ın annesi için 75.000 TL manevi, 'ın babası için 75.000,00 TL manevi olmak üzere toplam 449.140,58 TL tazminatın ıslahı talebinde bulunulduğu, sonuç olarak için 99.140,58 TL maddi,
 200.000 TL manevi, 'ın annesi için 30.000,00 TL maddi, 75.000,00 TL manevi, 'ın babası için 30.000,00 TL maddi, 75.000,00TL manevi olmak üzere toplam 509.140,58 TL tazminatın, olay tarihi olan 31.10.2002 tarihinden itibaren işleyecek yasal faiziyle birlikte tazmini istemiyle davanın açıldığı, dosya kapsamındaki bilirkişi incelemeleri neticesinde Adalet Bakanlığı Adli Tıp Kurumu 3. Adli Tıp İhtisas Kurulunun 22.11.2006 tarih ve 4365 sayılı kararı ile davacılardan 'ın devamlı uzuv tatili niteliğinde işlev kaybının olduğunun tespit edildiği, doğumu yapan doktorun adli yargıda yargılandığı, söz konusu yargılamada doktorun kusurunun bulunup bulunmadığı kusuru varsa oranının tespitine ilişkin Yüksek Sağlık Şurası'nın 09-10.10.2010 tarih ve 11876 sayılı kararında davacılardan 'ın doğumunda B.
 
 Pleksus zedelenmesinin meydana gelmiş olduğu, 4600 gr doğum ağırlığı olan bir bebeğin sezaryen ameliyatına alınması gerektiği, bu nedenle doğumu gerçekleştiren doktorun 2/8 (sekizde iki) oranında kusurlu olduğuna karar verildiği, Mahkemece 19.09.2012 tarihli ara kararı ile davacılardan 'ın iş gücü kayıp oranının gösterir bir üniversite hastanesinden rapor alınmasının istenildiği, bu ara karar uyarınca ..............Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından 25.01.2013 tarih ve 2013-6 sayılı raporda davacılardan ' da sürekli iş görmezlik halinin bulunduğu ve sürekli iş görmezlik oranının % 49 (yüzde kırkdokuz) olduğu sonucuna varıldığı, hesap bilirkişisince % 49 olan iş görmezlik oranına tekamül eden 99.140,58 TL maddi zararın idarenin kusur oranı (2/8) tutarında olan 24.785,15 TL'nin davalı idareye başvuru tarihi olan 26.04.2007 tarihinden itibaren işletilecek yasal faiziyle birlikte davacılardan 'a ödenmesine, davacılardan, anne ve babanın her biri için 30.000,00 TL olmak üzere toplam 60.000,00 TL maddi zarar istemiyle ilgili olarak ise; ortada ölüm olayının söz konusu olmaması nedeniyle davacılar tarafından ancak dava konusu uyuşmazlığa ilişkin olarak
-ortaya konulan (tedavi gideri, yol gideri, Sosyal Güvenlik Kurumunun karşılamadığı giderler gibi) ve belgelere dayalı masraflar istenebileceği, 10.02.2012 tarihli ara kararı ile, davacıların Sosyal Güvenlik durumları sorularak, tedavi için gerekli masrafın ne olduğu Sosyal Güvenlik Kurumu Başkanlığı'na sorulduğu, 14.03.2012 tarihinde kayda giren cevabi yazıda davacıların Sosyal Güvenlik Kurumu hak sahipliklerinin bulunmadığı, ancak Gizemnur Agar'ın 18 yaş altı kapsamında tescil edilmiş kişi olarak Sosyal Güvenlik Kurumu kapsamında tedaviye hak sahibi olduğu ve söz konusu tedavi masraflarının kurumlarınca karşılanmakta olduğu belirtildiğinden söz konusu maddi tazminat istemlerinin karşılanmasına hukuki imkan bulunmadığı, davacıların manevi tazminat istemlerine gelince; sonuç itibariyle yukarıdaki değerlendirmeler çerçevesinde; ...............
+ortaya konulan (tedavi gideri, yol gideri, Sosyal Güvenlik Kurumunun karşılamadığı giderler gibi) ve belgelere dayalı masraflar istenebileceği, 10.02.2012 tarihli ara kararı ile, davacıların Sosyal Güvenlik durumları sorularak, tedavi için gerekli masrafın ne olduğu Sosyal Güvenlik Kurumu Başkanlığı'na sorulduğu, 14.03.2012 tarihinde kayda giren cevabi yazıda davacıların Sosyal Güvenlik Kurumu hak sahipliklerinin bulunmadığı, ancak ...'ın 18 yaş altı kapsamında tescil edilmiş kişi olarak Sosyal Güvenlik Kurumu kapsamında tedaviye hak sahibi olduğu ve söz konusu tedavi masraflarının kurumlarınca karşılanmakta olduğu belirtildiğinden söz konusu maddi tazminat istemlerinin karşılanmasına hukuki imkan bulunmadığı, davacıların manevi tazminat istemlerine gelince; sonuç itibariyle yukarıdaki değerlendirmeler çerçevesinde; ...............
 
 Devlet Hastanesinin hizmet kusuru nedeniyle uğradığı manevi zararın tazmini amacıyla yaşadığı acı ve üzüntünün kısmen de olsa giderilmesi amacıyla davacılardan için takdiren 25.000 TL, 'ın annesi için 15.000 TL, 'ın babası için 15.000 TL manevi tazminat tutarının davalı 'nca tazmini ve bu manevi zararın davalı idareye başvuru tarihi olan 26.04.2007 tarihinden itibaren yasal faiz yürütülmesi gerektiği, fazlaya ilişkin maddi ve manevi tazminat istemi ile faize ilişkin istemlerin ise reddi gerektiği yönündeki kararın Dairemizin 29.05.2014 tarih E: 2013/13094, K:
 2014/4409 sayılı kararıyla için hükmedilen maddi tazminata yönelik kısım yönünden bozulması üzerine bozmaya uyularak; davalı idareye bağlı sağlık kuruluşunda görev yapan ve bebeğin doğumunu gerçekleştiren doktorun 2/8 oranında kusurlu olduğu Yüksek Sağlık Şurası kararıyda ortaya konulmuş ise de; söz konusu kusur oranı idari davalarda ve hukuk davalarında görülen ve başka kusurlu kişi ve kurumlarla mukayeseyi belirten anlamda bir kusur olmayıp, fiilin gerçekleştiği tarihte yürürlükte olan 765 sayılı mülga Türk Ceza Kanununun 459. maddesinin son fıkrasında düzenlenen şekliyle taksirle yaralama suçunun cezasının indirim halini belirleyen bir kusur tespiti mahiyetinde olduğu, şu halde doktorun ceza derecesine esas alınan 2/8 şeklindeki kusur tespitinin işbu davadaki davalı idarenin mukayeseli kusur oranı olarak kabul edilemeyeceği, aksi takdirde, geri kalan 6/8 oranındaki kusurun kimde olduğunun belirlenemeyeceği, başka bir deyişle davacıların zararının 6/8'ini kimin karşılayacağı soruları hukuken yanıtsız kalacağı; 6/8 kusur oranına tekabül eden maddi zarara davacıların katlanması gerektiği yönündeki bir düşüncenin de hakkaniyet icabı kabul edilemeyeceği;
@@ -137,6 +153,8 @@ Devlet Hastanesinin hizmet kusuru nedeniyle uğradığı manevi zararın tazmini
 Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca davalı idarenin temyiz isteminin kısmen kabulüyle … İdare Mahkemesi'nin …. günlü, E:… sayılı kararının, miktar artırım dilekçesiyle artırılan tazminat miktarına idareye başvuru tarihinden itibaren faiz işletilmesine ilişkin bölümünün BOZULMASINA …
 
 ## Danıştay 15. D. 2015/8936 E., 2016/1604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210667600)
 
 Davacı, İdare Mahkemesi kararının hukuka aykırı olduğunu ileri sürmekte ve anılan kararın temyizen incelenerek bozulmasını istemektedir.
 
@@ -150,6 +168,8 @@ Dr. ...tarafından bilateral pitoz düzeltme cerrahisi uygulanan davacı adına 
 Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. Maddesi uyarınca davacının temyiz isteminin kabulüyle ...2. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının, BOZULMASINA …
 
 ## Danıştay 15. D. 2015/1411 E., 2016/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171394200)
 
 İstemin Özeti : Davacının, 18/11/2011 tarihinde Celal Bayar Üniversitesi Tıp Fakültesi Hastanesi'nde sezaryenle doğum yapmasından sonra karın bölgesinde sancı ve şiddetli ağrılar oluşmasına bağlı olarak gidilen …
 
@@ -171,6 +191,8 @@ Açıklanan nedenlerle; temyiz istemlerinin reddine,… İdare Mahkemesi'nin …
 
 ## Danıştay 15. D. 2015/1115 E., 2015/5043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106850200)
+
 İstemin Özeti : .... Üniversitesi Tıp Fakültesi Hastanesi Genel Cerrahi Anabilim Dalı Acil Cerrahi Servisi tarafından ameliyata alınarak ince bağırsağının tamamı ve kalın bağırsağının yarısı alınan davacı yakını ....’nun, bağırsaklarının yetersiz kalması ve yeni bir tedaviye ihtiyaç duyması nedeniyle yurtdışında tedavisi için davalı idare ile hastane arasında gerekli yazışmalar yapılırken 24.09.2011 tarihinde vefat etmesi sebebiyle, davalı idarenin yazışmaları takip etmekte geciktiği ve bu sebeple tedavinin aksadığı iddiasıyla hizmet kusuru işlediğinden bahisle 40.000 TL maddi ve 500.000 TL manevi olmak üzere toplam 540.000 TL tazminatın olay tarihinden itibaren hesaplanacak yasal faiziyle birlikte tazminine karar verilmesi istemiyle açılan dava sonucunda;
 İdare Mahkemesi'nce, ölüm olayının 24.09.2011 tarihinde öğrenilmiş olduğu, bu durumda bir yıllık başvuru süresinin başlangıcının ölüm olayının gerçekleştiği tarih olacağı ve ölüm tarihinden itibaren en geç bir yıl içerisinde yani 24.09.2012 tarihine kadar davanın açılması veya bu süre içerisinde tazminat talebiyle idareye başvurulması gerekirken bu süre geçirildikten sonra 24.01.2014 tarihinde idareye başvurup 18.04.2014 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenmesinin mümkün olmadığı gerekçesiyle davanın süre aşımı nedeniyle reddi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek temyizen incelenip bozulması istenilmektedir.
 
@@ -180,9 +202,13 @@ Açıklanan nedenlerle, temyiz isteminin reddine,.... İdare Mahkemesi'nin ... g
 
 ## Danıştay 15. D. 2015/6165 E., 2015/4880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212122500)
+
 Bu durumda, davacının önce Tıp Fakültesi, sonra Tıp Fakültesinde yapılan yanlış tedaviler sonucunda %96 oranında özürlü kaldığından idarelerin hizmet kusuru bulunduğu iddiasıyla maddi ve manevi tazminat istemiyla açılan davada; hizmetin yoğun olarak gerçekleştiği ve sonlandığı yerin Tıp Fakültesi olduğundan davanın görüm ve çözümünde yetkili yer mahkemesinin 2577 sayılı Kanun'un 36 (b) maddesi uyarınca ... İdare Mahkemesi olduğu sonucuna varılmıştır.
 
 ## Danıştay 10. D. 2009/12471 E., 2009/9318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18433500)
 
 Bu durumda, davacılar tarafından, …
 
@@ -199,6 +225,8 @@ Devlet Hastanesinde başlayan hizmet kusurunun, …
 Üniversitesi Tıp Fakültesinin bulunduğu yer idare mahkemesince, bir başka ifade ile Samsun İdare Mahkemesince çözümlenmesi gerekmektedir.
 
 ## Yargıtay HGK 2024/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
 
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
@@ -222,6 +250,8 @@ Dr. ...'ın tıbben kusurlu olduğu, çocuğun 2 yaşında iken gittiği İstanb
 Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değiştirilmiş ve genişletilmiş gerekçe ile 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081293900)
 
 Davacılar vekili; müvekkillerinin murisi ...'ın 15.04.1996-20.08.2006 tarihleri arasında davalı şirkette çalıştığını, 18.02.2007 tarihinde vefat ettiğini, davalı işyerinde 2002 yılına kadar ham madde olarak asbest kullanıldığını, 2002 yılında asbestin kanserojen madde ihtiva etmesi nedeniyle yasaklanmasından sonra başka plastik maddelerle çalışılmaya devam edildiğini, müteveffanın kanserojen maddelerle temas hâlinde olması nedeniyle mezotelyoma (akciğer zarı kanseri) hastalığına yakalandığını, 2006 yılında dört kez ameliyat olduğunu, murisin yakalandığı hastalığın nedeninin asbest olduğunu, davalı işverenin koruyucu önlem almayarak davacılar murisinin meslek hastalığına yakalanmasına ve 18.02.2007 tarihinde ölümüne sebep olduğunu, Çalışma ve Sosyal Güvenlik Bakanlığı İş Teftiş Kurulu Başkanlığınca düzenlenen raporda müteveffa ...'ın hastalığının işyerindeki çalışma şartlarından kaynaklanan meslek hastalığı olabileceğinin tespit edildiğini, bu nedenlerle davacıların murisinin maluliyetine ve vefatına meslek hastalığının neden olduğunun tespitine verilmesini talep etmiştir.
 

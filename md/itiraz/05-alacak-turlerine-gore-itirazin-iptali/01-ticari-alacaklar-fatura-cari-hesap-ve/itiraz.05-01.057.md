@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013590000)
+
 Davacı vekilinin dava dilekçesinde özetle; davalı yan ile davacının bir süredir ticaret yaptığını, davalı yanın davacıdan mal alımı yaptığını ancak bir kısım borcunu ödemediğini, davalı yanın kendi ticari defterlerine işlediği ve teslim aldığı fatura bedellerini davacıya ödemediğini, davacının bir süre işçisi olarak çalışan ve müşterilere mal alım - satım - teslimi ile ilgilenen ...'nın 2019 yılında davacı şirketi dolandırarak kaçtığını, davacının bu konuda savcılığa suç duyurusunda bulunduğunu, davalı tarafın da işbu dosyada şüpheli sıfatı ile ifade verdiğini, davalı yanın ifadesinde özetle mal teslim almadığını iddia etmişse de, davalı tarafın ticari defterlerinin incelenmesi sonucunda faturaları ve malları teslim alıp defterlerine işlediğinin ortaya çıkacağını, ayrıca davalı taraf ile 20.05.2019 tarihinde yazılı hesap mutabakatı yapıldığını ve davalı tarafın davacıya 43.960,01 TL borçlu olduğunu kabul ettiğini, açıklanan nedenlerle fazlaya ilişkin talep ve dava hakları saklı kalmak kaydı ile Gebze İcra Müdürlüğünün 2019/41677 Esas sayılı dosyasına yapılan itirazın iptaline ve takibin devamına, takip konusu borcun takip dosyasında belirtilen faiz oranı üzerinden davalıdan
 tahsiline, davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, karar verilmesini talep ve dava etmiştir.
 
@@ -36,6 +38,8 @@ edilecek sebeplerle davanın reddine, karar verilmesini talep etmiştir.
 
 ## İstanbul BAM 13. HD 2024/485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011664000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 14/09/2021 tarih 2021/134 Esas 2021/625 Karar sayılı kararında;"....Dosyanın bir bütün olarak değerlendirilmesi neticesinde; Tarafların TTK hükümlerine uygun olarak tutulan ve sahibi lehine delil niteliği taşıyan ticari defterler kayıtlarına göre taraflar arasında mal alım satımdan kaynaklı 2013 yılından itibaren cari hesap şeklinde işleyen bir ticari ilişki olduğu, takibe konu faturalar ve davalı tarafından yapılan ödemelerin tarafların ticari defterlerine kayıtlı olduğu Her ne kadar mahkememizce yaptırılan Mali Müşavir bilirkişi incelemesinde davacının takip tarihi itibari ile 82.
 
 …
@@ -49,6 +53,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 43. HD 2024/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027225800)
+
 Dava, ticari satım sözleşmesinden kaynaklı olarak geç teslim nedeniyle uğranılan zararın tazmini davasıdır.
 
 …
@@ -60,6 +66,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 3. HD 2024/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996716900)
+
 Asliye Ticaret Mahkemesi'nin 2022/211 E. Sayılı dosyasında; davacı tarafça açılan davanın KABULÜ İLE, davalının İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı icra takip dosyasına yaptığı itirazın İPTALİNE, takibin takip talebindeki şartlarla DEVAMINA, 2/1-2004 Sayılı İİK'nun 67/2. maddesi gereğince kabul edilen alacak miktarı üzerinden % 20 oranında belirlenen 263.175,39-TL icra inkâr tazminatının davalıdan alınarak davacıya verilmesine" karar vermiştir. Karara karşı davalı- birleşen dosya davacı vekili ... tarafından mahkemeden hükme ihtiyati tedbir kararının kaldırılması konusunda madde eklenmesine dair talebinin mahkemece 31/07/2023 tarihli ek kararla reddine karar verildiği anlaşılmıştır. Karara karşı asıl dosya davacısı ile asıl dosya davalısı ... tarafından ise (ihtiyati tedbirin kaldırılması hükmünün eklenmesi talebinin reddine dair) ek karara karşı istinaf talebinde bulunulmuştur.
 Asıl dosya davacısı vekili istinaf dilekçesinde; bilirkişi raporunun asıl dosya davacı vekiline usulüne uygun tebliğ edilmediğini,çünkü işyerinde daimi çalışan olmadığını,delil olarak sunulan ödenen elektrik faturalarını değerlendirilmediği,kurum tutanak ve kayıtlarının ve gizli çekilen video kaydının değerlendirildiğini, kw ölçümü yapılmadığını,olayla bağlantı sağlanmadan hüküm verildiğini, davacı tarafça kaçak kulalanım yapılmadığını,davalı tanıklarının kaçak tutanağının olay yerinde değil dışarıda tutulduğunu beyan ettiklerini,davalı şirketçe sunulan kaçak tespit görüntülerinde davacı şirket çalışanlarının görülmediğini,davacının olay öncesi ve sorası ödediği faturalarda fark olmadığını,davalı tarafça kaçak tüketimin ispat edilemediğini,kaçak tutanağında imzası olan ve sonradan davalı işyerinden ayrılan ... isimli kişinin çağrılmasına rağmen tanıklıktan geri durduğunu,kaçak tüketim iddiasının kurgu olduğunu belirterek ,asıl davanın kabulüne ,birleşen davanın ise reddine karar verilmesini talep etmiştir. Asıl dosya davalısı ... vekili karşı tarafın istinaf dilekçesine cevap ve ek karara karşı istinaf dilekçesinde;
 
@@ -67,6 +75,8 @@ Asıl dosya davacısı -birleşen dosya davalısının istinaf talebinin reddi i
 İcra Müdürlüğü'nün ... esas sayılı - takip dosyasında birleşen dosya davacısı ... tarafından birleşen dosya davalısı,asıl dosya davacısı şirket hakkında 1.313.397,27-TL kaçak elektrik bedeli, 2.101,43-TL gecikmiş gün faizi ve 378,26-TL faizin KDV'si olmak üzere toplam 1.315.876,96-TLnın yıllık %19,2 oranındaki gecikme faizi ve işleyecek gecikme faizine ilişkin %18 KDV ile tahsiline yönelik yapılan ilamsız takibin itiraz üzerine durdurulduğu anlaşılmıştır.
 
 ## İstanbul BAM 3. HD 2024/477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996054900)
 
 İstanbul Anadolu ...İcra Müdürlüğü'nün ... (Eski esas: ...) Esas sayılı dosyasında davacı alacaklı tarafından davalı aleyhine 14.830,57 TL asıl alacak, 3.539,23 TL gecikme faizi, 637,07 TL KDV olmak üzere toplam 19.006,87 TL nın tahsiline yönelik yapılan ilamsız takibin itiraz üzerine durdurulduğu anlaşılmıştır.
 Mahkeme, davanın elektrik aboneliğinden kaynaklı alacağın tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali talebine ilişkin olduğu, dava konusu alacağın 2013-05 ve 2013-06 dönemlerine ait endeks esaslı elektrik faturalarına ilişkin olduğu, her ne kadar davacı tarafından abonelik sözleşmesi ibraz edilmemiş olsa da davalı tarafın taraflar arasında abonelik sözleşmesi olmadığına yönelik veya hizmet alınmadığına yönelik bir itirazının olmadığı, davalının itirazının hak düşürücü süreye ve faturaların fahiş miktarda düzenlendiğine yönelik olduğu, davanın süresinde açıldığı, taraf defterlerinin incelenmesi amacıyla inceleme günü verilmişse de tarafların defterlerini ibraz etmemesi nedeniyle defterlerin incelenemediği, davalı tarafın faturalara konu hizmeti almadıklarına yönelik bir itirazlarının bulunmadığı, bu nedenle fatura alacaklarının mevcut olduğunun mahkemece kabul edildiği, bilirkişi tarafından gecikme zammının hesaplandığı, sonuç itibariyle davacının takip tarihi itibariyle 14.830,57 TL asıl alacağı, 2.948,08 TL gecikme zammı, 530,65 TL gecikme zammı KDV'si olmak üzere toplam 18.309,30 TL alacağının olduğu, asıl alacağa takip tarihinden itibaren yıllık % 16,80
@@ -79,6 +89,8 @@ oranında gecikme zammı ve gecikme zammı üzerinden % 18 oranında KDV uygulan
 sürdüğü bir olaydan kendi yararına haklar çıkarmak isteyen kimse iddia ettiği olayı kanıtlamakla yükümlüdür. Davalının takibe itiraz dilekçesinde,dava konusu işyerini 2022 yılı ocak ayında tahliye ettiklerini,tahliye tarihinden 3-4 ay sonraki tüketim ile ilgilerinin olmadığını belirterek borca ,faize ve faiz oranına itiraz edildiği görülmüştür. Davacı tarafça dava ve takip konusu yapıldığı bildirilen ... nolu abonelik sözleşmesinin yapılan araştırmalara rağmen sunulamadığı,onun yerine ... nolu sözleşmenin sunulduğu,ancak müzekkere cevabında dosyada abonelik adresinin görülemediği ,davalı taraf ise 8834397 nolu sözleşmenin başka bir yere ait abonelik sözleşmesi olduğunu bildirmiştir. Davacı tarafça dava konusu yere ait abonelik sözleşmesinin sunulmaması nedeniyle söz konusu 2 adet faturanın dava konusu abonelik sözleşmesine konu yere ait olduğu ispatlanamamıştır. Bu nedenle davacı davasını ispatlayamadığından,davanın reddine karar verilmesi gerekirken davanın kabulüne karar verilmesi usul ve hukuka uygun bulunmamıştır. Bu itibarla davalının istinaf talebinin kabulü ile karar HMK 353/1b-2.madde gereği kaldırılarak aşağıdaki şekilde yeniden esas hakkında karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 43. HD 2024/464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036277100)
 
 Dava, deniz taşıması sırasında oluştuğu iddia olunan hasar bedelini sigortalısına ödeyen sigorta şirketinin, ödediği bu bedeli taşıyan taraftan rücuen tahsiline ilişkin icra takibine itirazın iptali istemine ilişkindir.
 
@@ -111,6 +123,8 @@ yaptığı toplam ödemenin tespiti ve bu miktarın faturada yazılı alacak mik
 
 ## İstanbul BAM 14. HD 2024/441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014356700)
+
 AŞ ile anlaştığı, 14.02.2019 tarihli navlun faturasının düzenlendiği, ... tarafından taşınacak emtia için 12.02.2019 tarihli konşimentonun düzenlendiği, 14.02.2019 tarihli gümrük çıkış beyannamesinin düzenlendiği, 28.02.2019 tarihinde alıcı şirkete ulaşan cihaz üzerinde yapılan kontrol ve tespitlerde dış ambalajında herhangi bir darbe görülmeyen nem alma kabini emtiasının kabin tavanında oluşan ezilme ve darbe nedeniyle kabinin iç tavan kısmında yer alan sensör ve kartların kırılmak suretiyle hasar gördüğü, tek parçadan imal edilmiş bulunan kabinin metal kapaklarını ezilme neticesi tam olarak kapanmadığı ve kapı sensör ile selenoit kilit bağlantı noktalarının yerinden ayrılmış, gövdenin metal gövde ve ünitelerini tutan kısımların zarar gördüğü, düzenlenen tutanakta kayıt altına alındığı, sigortalı şirket beyanında yer alan bilgilerde kabinin yekpare gövdeye sahip olması nedeniyle meydana gelen hasar sonucu kullanılmaz durumda olduğu, testler sonucunda kabin içindeki fonksiyonel sensör ve kartların çalışamaz durumda bulunmaları nedeniyle kabinin tamamının onarım ve kullanımının mümkün olmadığının belirtildiği, sovtaj değerlendirilmesi neticesinde toplam hasar bedelinin 13.014,60
 EURO olarak tespit edildiği, taşıyıcı şirkete 01.03.2019 tarihinde ihtarname gönderildiği hususlarına yer verildiği, davacı şirket tarafından hasar bedelinin sigortalı şirkete ödenmesi üzerine davalı şirket hakkında İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında 02.05.2019 tarihinde 13.014,00 EURO asıl alacak, 78,44 EURO işlemiş faiz olmak üzere 13.092,44 EURO'nun tahsili amacıyla ilamsız icra takibi başlattığı, davalı şirketin takibe itirazı üzerine davacının İİK 67 maddesi gereğince iş bu itirazın iptali davasını açmış olduğu anlaşılmıştır.
 
@@ -130,6 +144,8 @@ Dava itirazın iptali davası olup itirazın iptali davası icra takibine sıkı
 Görüldüğü üzere davacı tarafın alacağı icra takibinde dayanak olarak gösterilmeyen kur farkı alacağından kaynaklanmakta olup davacı taraf takip dayanağı olarak gösterdiği fatura nedeniyle alacaklı olduğunu ispatlayamamıştır. Yukarıda belirtildiği üzere takibe konu edilmeyen alacaklar yönünden itirazın iptali talep edilemeyeceğinden davacının icra takibinde talep etmediği kur farkı alacağını itirazın iptali davasında talep etmesi mümkün değildir. Mahkemece davacının takip dayanağı olarak gösterdiği fatura nedeniyle alacaklı olduğunu ispatlayamadığı, takibe konu edilmeyen alacaklar yönünden itirazın iptalinin talep edilemeyeceği gözetilerek davanın reddine karar verilmesi gerekirken yanılgılı gerekçe ile davanın kabulüne karar verilmesi doğru olmamıştır.
 
 ## İstanbul BAM 36. HD 2024/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012569700)
 
 Dava; rödovans sözleşmesi olduğu iddiasına dayalı olarak açılan Maraş İli Afşin ilçesindeki sözleşmesinin feshi nedeniyle menfi zarar, Kayseri İli Pınarbaşı ilçesi Olukkaya ve Beyçayır mevkinde bulunan maden sahaları ile ilgili olarak müspet zarar ve manevi tazminat istemine ilişkindir.Dava öncelikle 17/06/2011 tarihinde faturaya dayalı alacağın tahsili için başlatılan ilamsız icra takibinin itirazın iptali olarak açılmış ise de; davacı vekili davasını 22/11/2011 tarihinde davayı tamamen ıslah ederek rödovans sözleşmesinin haksız feshi iddiasına dayalı menfi ve müspet zarar ile manevi tazminat davasına dönüştürmüştür.Davacı, davalı hakkında icra takibi başlattığını, icra takibine konu edilen fatura içeriğini oluşturan malların davalı şirkete ait maden sahasında kulanılmak üzere kendisi tarafından davalı şirkete satıldığını ve teslim edildiğini, ancak borcun ödenmediğini belirterek itirazın iptaline karar verilmesini istemiştir.Davacı vekili, 15/11/2011 tarihli duruşmada, davayı tamamen ıslah ettiklerini bildirmiş, 22/11/2011 tarihli ıslah dilekçesinde de, taraflar arasında Afşin'de bulunan maden sahası ile ilgili 29/07/2010 tarihli rödövans sözleşmesi düzenlendiğini, yine davalıya
 ait Pınarbaşında bulunan iki adet maden sahası içinde 27/09/2010 tarihli rödövans sözleşmesi düzenlendiğini ancak davalının bu sözleşme altındaki imzayı kabul etmediğini bu durumda taraflar arasında sözlü kira sözleşmesi düzenlendiğinin kabulü gerektiğini ileri sürerek Afşin maden sahası ile ilgili sözleşmenin feshedilmesi nedeniyle menfi zararına karşılık şimdilik 15.000 TL, Pınarbaşı Olukkaya ve Beşçayır mevkiinde bulanan maden sahalarına ilişkin müspet zarar olarakta şimdilik 100.000 TL tazminatın ve 30.000 TL manevi tazminatın tahsiline karar verilmesini istemiştir.Davacı taraf Pınarbaşı'ndaki 27/09/2010 tarihli rödovans sözleşmesinin var olduğu iddiasına karşı, davalı şirketin yetkililerinin ıslak imzasının yer aldığı bir sözleşme dosyaya sunulmadığı ayrıca dosyaya sunulan faks çıktısı şeklindeki sözleşmenin sahte olduğuna dair İstanbul 50.Asliye Ceza Mahkemesinin 2017/510 Esas sayılı dosyasından, davacı şirket yetkilisinin özel belgede sahtecilik suçunu işlediğinden bahisle hakkında hapis cezası verildiği, Kayseri, Pınarbaşı maden sahasına ilişkin taraflar arasında ihtilaf bulunduğu göz önünde bulundurularak, TMK 6 ve HMK 190.maddeleri kapsamında ispat yükünün davacı taraf

@@ -67,21 +67,21 @@ Mevcut olaylara göre evlilik birliğinin, devamı eşlerden beklenmeyecek derec
 
 ## Ankara BAM 20. HD 2026/1685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1232326000)
+
 Bu durumda öncelikle borçlunun borcunu ödeyeceği konusunda alacaklısında haklı bir güven yaratmış ve onu, alacağını talep etmesi için hukuki çarelere başvurmaktan alıkoymuşsa, borçlunun zamanaşımı def'ini ileri sürmesinin, dürüstlük kuralına aykırı bir davranış olarak değerlendirileceğinin ve hakkın kötüye kullanılması sayılacağının nazara alınması gereklidir. Zira bu hal çelişkili davranış yasağının tipik bir örneğidir. O halde mahkemece, öncelikle davacının bu konuda sunduğu mail yazışmaları, taraflar arasındaki ödeme görüşmeleri ve varsa borcun varlığına ilişkin beyanlar incelenerek, davalının zamanaşımı def'inde bulunmasının, kötüniyetli bir davranış olup olmadığının değerlendirilmesi ve sonucuna göre karar verilmesi gerekirken, bu konuda hiçbir inceleme ve değerlendirmenin yapılmaması doğru görülmemiştir.
 
 ## Ankara BAM 21. HD 2026/1123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231941600)
 
 Somut olayda, davalı şirketin davacının şirketin ortağı bulunduğunu belirtmesine rağmen davacının yatırmış olduğu paranın istendiği an kendisine geri ödeneceğini inandırıp davacı üzerinde güven telkin ettiği, davalı şirketin yöneticileri hakkında ceza mahkemelerinde davalar açıldığı, açılan davaların sonucunun uzun bir süreç aldığı da gözetildiğinde davalının, davada zamanaşımı süresinin dolduğu yönündeki itirazının TMK'nun 2. maddesindeki dürüstlük kurallarına aykırı olduğu gibi yukarıda açıklandığı üzere Yargıtay 11.
 Hukuk Dairesi'nin önceki tüm uygulamalarında davalı yanın zamanaşımı savunmasını, TMK'nın 2. maddesi kapsamında reddederek istikrar haline getirdiği içtihatlarından aksine gerekçe yazılarak yukarıda sözü edilen Anayasa Mahkemesinin hukuki güvenlik ve hukuki belirlilik ilkeleri dikkate alındığında geri dönülemeyeceği gözetilerek ve davacının açmış olduğu davada, davalı tarafça zamanaşımı def’inin ileri sürülmesi TMK'nun 2. maddesindeki dürüstlük kuralına aykırı olduğu olduğundan ve bundan başka, davacı yan kandırıldığını ileri sürmekte olup davalı ise davacının şirket ortağı olduğunu ileri sürüp TTK hükümlerine göre hak talep edemeyeceğini savunmakla birlikte zamanaşımı savunması da yapılması, çelişkili davranış yasağının tipik bir örneğini oluşturmakta olup anılan savunma kendi içerisinde tutarlılık içermediğinden kötüniyetli olarak davacının hak talebinin ortak sıfatı ile perdelenmesi gerçeğini ortaya çıkardığından Dairemizin, 27/12/2024 tarihli 2024/1199-1623 E., K. sayılı ilamında direnilmesine ilişkin karar vermek gerekmiştir.
 
 ## Gaziantep BAM 11. HD 2025/727 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139086100)
-
 Kaldı ki diğer yandan, her ne kadar davalı yan . .. adlı kişiye tebligat yapılmışsa da şirkette böyle bir çalışan olmadığı, dolayısıyla da kat ihtarının usulüne uygun olmadığını savunmuşsa da, şirketin . beyan edilen ... . adresine çıkartılan .. tarihli 17167 yevmiye sayılı kat ihtarı tebliğ şerhinde tebliğ alan şahıs olarak görünen . . isimli şahsa, eldeki davanın özünü oluşturan ...Esas sayılı takipteki ödeme emrinin de aynı şekilde ve aynı adreste.. tarihinde tebliğ edildiği, ancak borçlu vekilince..tarihinde işbu tebligat mazbatası kabul edilerek borca itiraz edildiği anlaşılmakla, bu noktadan sonra usulsüz tebligat iddiasında bulunmak TMK'nın 2. maddesi çerçevesinde çelişkili davranış yasağı kapsamında değerlendirilerek, bu yöne dair istinaf sebepleri yerinde görülmemiştir.
 
 ## Gaziantep BAM 11. HD 2024/1173 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073378700)
 
 Davalı şirketin .......sayılı dosyasındaki beyanları ise senedin hükümsüzlüğüne yönelik ikrar mahiyetinde beyanlar olmadığı gibi senedin talili de söz konusu değildir. Öte yandan bono üzerinde davalı şirketin antetinin olması da senedi hükümsüz kılmayacağı gibi muvazaa ve bedelsizlik iddiasına da delalet teşkil etmez. Yerel mahkemece de benzer şekilde belirtildiği üzere, imza inkarında bulunmayan davacı keşidecinin işbu antetli kağıda kendi hür iradesiyle imza attığı açık olup, hiç kimse kişinin kendi fiiline dayanarak muvazaa iddiasında bulunamayacaktır. Aksinin kabulü TMK m. 2 uyarınca çelişkili davranış yasağına aykırı düşecektir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720115900)
+
 Davacı vekili dava dilekçesinde; davalı borçlu aleyhine ödenmeyen 23.067TL bedelli fatura alacağı ile 6.475,04TL işleyen faiz için toplam 29.542,04TL üzerinden ilamsız icra takibi yapıldığını, ödeme emrinin bizzat borçluya tebliğ edildiğini, satılan malzemelere ait faturalar icra takibine dayanak yapıldığı hâlde, kira alacağının dayanağı olan kira kontratının aslı icra kasasında bulunmadığından bahisle davalının icra takibine itiraz ederek takibin durmasına sebebiyet verdiğini ileri sürerek itirazın iptali ile asıl alacağın %40’ı oranında icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Davacı temsilcisinin temyiz itirazlarının reddi ile direnme kararının ONANM
 
 ## Yargıtay HGK 2021/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685819100)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirket arasındaki ticari ilişki nedeniyle icra takibine konu edilen faturaların tanzim edilerek davalıya tebliğ edildiğini ancak borcun ödenmediğini, davalının gönderilen cari hesap ekstresine de cevap vermediğini, borcun ödenmemesi üzerine icra takibi başlatıldığını ancak takibe davalı tarafından haksız olarak itiraz edildiğini, söz konusu malların faturalarının ve sevk irsaliyelerinin de olduğunu ileri sürerek itirazın iptali ile icra takibinin devamına, asıl alacağın %40’ı oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -54,6 +58,8 @@ Davalı davaya cevap vermemiştir.
 Bu açıklamalar ışığında somut olaya gelince, davacı alacaklı takip takibinde, takip dayanağı olarak “ekli faturalar, cari hesap özeti, ticari kayıtlar” göstermiş ve icra dairesine dava konusu faturalar ve faturalara ilişkin sevk irsaliyeleri ile muavin defter kayıtlarını sunmuştur. Mahkemece fatura ve sevk irsaliyeleri davalıya isticvap davetiyesi ile gönderilmiş ve tebligat sonucuna göre fatura ve sevk irsaliyesindeki alacak miktarı belirlenmiş, bilirkişi raporunda da bu husus incelenmiştir. Bilirkişi raporunda, takibe dayanak defter kayıtları da belirlenmiş ve defter kayıtlarında yer alan 2008 yılından 2009 yılına devreden alacak kaydı ve borç kayıtları ile davacının davalıdan mal alış kaydı ve tahsilat kaydı, defterde yer alan fiyat farkı faturası (6181,90TL, 4149 nolu fatura) incelenip sonuca varılmış, mahkemece davacının takibe esas defter kaydının kapanış tasdiki bulunmaması nedeniyle lehine olan kayıtlar nazara alınmayarak, aleyhine olan kayıtlar ve fiyat farkı faturası, takip ve dava konusu fatura ve sevk irsaliyeleri tek tek değerlendirilip incelenerek sonuç olarak davanın reddine karar verilmiştir.
 
 ## Yargıtay HGK 2017/854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342522700)
 
 Yerel Mahkemece, İİK'nın 66/1 maddesine göre itirazın yapılan takibi durduracağı, icra memurunun itiraz usulünce iptal edilmedikçe veya itirazın kaldırılması kararı verilmedikçe icra dosyasında hiçbir işlem yapamayacağı, bu nedenle icra memurluğunun 20.09.2013 tarihli kararının usul ve yasaya uygun olduğu ve karara ilişkin şikayetin reddi gerektiği, ancak davacının aynı zamanda iptal edilen ihtiyati haciz miktarı olan teminatın iadesini de talep ettiği, ihtiyati haciz kararı mahkemesince iptal edildiğinden dayanaksız kalan teminatın İİK'nın 266. maddesi gereğince iadesi gerektiği gerekçesi ile hüküm fıkrasının birinci maddesinde şikayetin reddine, ikinci fıkrasında ise talebin kabulü ile mahkemesince kaldırılan ihtiyati haciz miktarı kadar icra dosyasına yatırılan 425.000,00 TL'nin yatırana iadesine karar verilmiştir.
 
@@ -72,6 +78,8 @@ S O N U Ç: Karşı taraf- alacaklı vekilinin temyiz itirazlarının kabulü il
 
 ## Yargıtay HGK 2016/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233439900)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davaya konu icra takibinde davacının 2008 yılına ait faturaya dayandığı, ancak 23/06/2011 tarihli celsede dava dilekçesinde her ne kadar 94957 nolu faturanın tarihi 2010 olarak belirtmişlerse de, bunu sehven yazdıklarını, esasen fatura tarihi 2008 olduğunu belirttiği, davalının dava konusu 23/07/2010 tarih ve 94957 no'lu faturaya ilişkin davacıya borcunun bulunmadığının taraf beyanlarından anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -89,6 +97,8 @@ Hukuk Genel Kurulu'ndaki görüşmeler sırasında bir kısım üyelerce; davan�
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden BOZULMASINA …
 
 ## Yargıtay HGK 2016/98 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213033400)
 
 İtirazın iptali davaları, icra takibine bağlı davalardandır. İtirazın iptâli davasının konusu; davacı tarafından takibe konu edilip, davalı tarafından itiraz edilen alacak kaleminden ibarettir. Eldeki davada; davacı, 31.03.2009 tarih ve 610584 seri numaralı ve 71.020,23 TL bedelli faturada gösterilen işlerin taraflarınca yapılıp teslim edildiğini, söz konusu fatura bedelinden bakiye 65.000,00 TL'nin ödenmediğini ifade ederek, sadece bu faturaya dayanmak suretiyle icra takibine girişmiş; davalı ise, davacı tarafa borçlarının bulunmadığını savunarak takibe itiraz etmiştir. Buna göre, davanın konusunun davacı tarafından takibe dayanak yapılan 31.03.2009 tarih ve 610584 seri numaralı fatura ile sınırlı olduğu kabul edilmelidir. Bu yönüyle, mahkemece, tarafların ticari defterlerinde yer alan tüm ödemelerin bu fatura için yapıldığının kabulü gerekirken, takibe ve dolayısıyla davaya konu edilmeyen faturaların davacı alacağına ilave edilmesi suretiyle sonuca varılmış olması doğru değildir.
 Bu nedenle, takibe dayanak fatura bedeli olan 71.020,23 TL'den kanıtlanan ödemeler toplamı 27.973,73 TL'nin mahsup edilmesi neticesinde ortaya çıkan 43.070,50 TL bakımından itirazın iptâli ve takibin devamına karar verilmesi gerekirken, takibin bir cari hesap alacağına dayandığı düşüncesiyle takibe ve dolayısıyla davaya konu edilmeyen fatura bedellerinin de alacağa eklenmesi suretiyle sonuca varılması doğru olmamış, kararın bozulması gerekmiştir...)
@@ -119,6 +129,8 @@ Bu madde uyarınca bono vadesinde ödenmediğinde protokolün geçersiz hale gel
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2026/903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203836200)
 
 Davalı vekili cevap dilekçesinde; davacı hakkındaki takipsizlik kararının kaldırıldığını, EFT talimatına teyit kaşesi basılması işlemini servis yetkilisinin gerçekleştirdiğini, davacının hesabından ...'un hesabına EFT yapıldığını, ancak daha sonra ...'un davacının hesabına havale gönderdiğini, bu tutarın davacı tarafından nakit olarak çekildiğini, davacının dava dışı ... ve ... ile birlikte hareket ettiğini, bu şahıslar ile birlikte organize bir şekilde davrandığını, davacının davalı bankayı dolandırmak kastı ile hareket ettiğini savunarak davanın reddini istemiştir.
 
@@ -156,6 +168,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 11. HD 2025/2074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150227800)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki ticari ilişki çerçevesinde müvekilinin davalıdan 289.079,64 euro cari hesap alacağının tahsili için başlatılan icra takibine davalının itirazının haksız olduğunu ileri sürerek itirazın iptali ile icra inkâr tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -173,6 +187,8 @@ Dava ve Hukuki Nitelendirme Dava, icra takibine vaki itirazın iptali talebine i
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/8974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105816600)
 
 Davacı vekili asıl dava dilekçesinde; taraflar arasındaki ticari ilişki sebebiyle davacının davalıdan fatura alacağı bulunduğunu, faturalarda vadenin 120 gün olarak yazılı olmasına rağmen ödeme yapılmadığını, buna göre faiz hesabı yapılarak davalı hakkında başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve davalı aleyhine icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -192,6 +208,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı vekili ve birl
 
 ## Yargıtay 11. HD 2024/7901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099668600)
+
 Davacı vekili asıl dava dilekçesinde; davacının davalıya kimyasal ürünler sattığını, ticari ilişkiden doğan cari hesap alacağı toplamının 564.360,14 euro olduğunu, alacağın ödenmemesi üzerine davalıya ihtarname gönderildiğini, davalının borcunu ödememesi üzerine başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptalini ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -208,6 +226,8 @@ Bölge Adliye Mahkemesince bozma ilamına uyularak yapılan yargılama neticesin
 V. SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı-birleşen davada davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116962800)
 
 Davacı vekili; taraflar arasında Paristanbul Evleri doğal granit döşeme işinin davacı tarafından yapılması hususunda anlaşma sağlandığını, davacının iki ayrı fatura ile hak ettiği iş bedellerinin ödenmemesi nedeniyle başlattıkları icra takibinin haksız itiraz neticesinde durduğunu ileri sürerek, takibe vaki itirazın iptali ile %20 icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 

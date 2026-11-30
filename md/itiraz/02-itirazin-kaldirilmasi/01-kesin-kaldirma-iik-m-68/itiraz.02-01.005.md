@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/1903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921948700)
+
 Davalı borçlu istinaf başvurusunda; cevap dilekçesini tekrarla alacaklıya TBK'nın 136. maddesi uyarınca herhangi bir borçlarının bulunmadığı ve İlk Derece mahkemesince itirazlarının incelenmediği iddiasıyla kararın kaldırılarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -34,6 +36,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887355900)
+
 Davacı vekili dava dilekçesinde; davalı borçlu aleyhine örnek 7 ödeme emrine uygun takip başlatıldığını, borçlu vekili tarafından yasal süre içinde borcu olmadığını belirterek asıl alacağa, faize ve ferilerine itiraz edilmesi üzerine takibin durdurulmasına karar verildiğini, davalı borçlu tarafından dayanak belgedeki imzaya itiraz edilmediğini, borca itirazında haksız olduğunu, herhangi bir ödemenin yapılmadığını belirterek borca itirazın kaldırılmasına, borçlu aleyhine %20 tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -45,6 +49,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile bo
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888607200)
 
 Davalı borçlu cevap dilekçesinde; takibe konu kira sözleşmesinin, alacaklı ile aralarında 18.04.2018 tarihinde yapılan anlaşma ile 14.06.2018 tarihinden geçerli olmak üzere karşılıklı olarak feshedildiğini, feshin geçerli olduğu tarihten sonraki döneme ilişkin kira bedellerinin talep edilemeyeceğini, öncesine ilişkin ödemelerin de eksiksiz olarak yapıldığını, buna ilişkin belgelerin bankadan celbedilmesi gerektiğini, fesihle birlikte aralarında tahliye, fesih ve ibra belgeleri imzalandığını, alacağın varlık ve miktarının yargılamayı gerektirdiğini, faiz ve KDV nin hatalı olduğunu ileri sürerek davanın reddini talep etmiştir.
 
@@ -59,6 +65,8 @@ ilişkin İİK'nın 68. maddesinde yazılı belgelerden ibraz edilmediği, daval
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894282000)
 
 Davacı alacaklı vekili dava dilekçesinde; borçlunun takibe itirazının haksız olduğunu, takibin ... 1. İcra Hukuk Mahkemesinin 2019/1030 E - 2020/490 K sayılı kararı uyarınca başlatıldığını, bu karar ile müvekkilinin borçlu olduğu ...
 
@@ -76,6 +84,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921860400)
+
 Davacı vekili dava dilekçesinde;davalı tarafın asıl alacağı kabul ettiğini, ancak işlemiş faiz ve faiz oranına itiraz ettiğini, itiraz neticesinde icra müdürlüğünce takibin durdurulmasına karar verildiğini bu nedenle davalının icra dosyasında yapmış olduğu faiz oranına itirazın kaldırılarak ... kısa vadeli kredilere uygulanan yıllık %16,75 faiz oranından az olmamak üzere değişen oranlarda avans faizi işletilerek takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -89,6 +99,8 @@ HGK 4.12.1985 tarih 12/27-984 sayılı kararında da yer verilen " genel haciz y
 Borçlunun kabulünün veya kısmi kabulünün belgeyi İİK 68 deki belge haline getireceği yönünde bir hüküm bulunmadığı halde dayanak belgeye değer atfederek bu belgeye göre nitelenen hukuki ilişki de uygulanacak faiz, cins ve miktarının belirlenmesi hem dar yetkili icra mahkemesinin yetkisini aşar hemde genel mahkemelerde tartışılarak ilama bağlanması gereken faizin cins ve miktarının belgesiz ve ilamsız yolla tahsili sonucu doğurur ki bu ilamsız takiple ilgili düzenlemelere ve düzenlemelerin maksadına aykırıdır. İcrada kural alacağın ilama bağlanması olup, istisna olan ilamsız takip kurallarını genişletip dışına çıkılarak 68. maddedeki belgeye dayanılmadığı halde belgenin tartışmasına girilerek faizin cinsini miktarı kabul edilmeyen alacak kısmını belirleyerek takibe devam imkanı vermek mahkemelerin yargılama alanına girerek onları atlayarak tahsilat sağlama yolunu açmak demektir.
 
 ## Yargıtay 12. HD 2023/1459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887292400)
 
 Davacı alacaklı vekili dava dilekçesinde; müvekkilinin taşınmazda birinci kiracı olduğunu, davalının müvekkilinin alt kiracısı olduğunu, takibin konusu 06.03.2020 tarihli sözleşmenin borçlu ile müvekkili arasında imzalandığını, borçlunun sözleşmenin 7. maddesinde belirtilen 100.000 TL’den 40.000 TL’sini sözleşme anında ödediğini, 01.09.2020 tarihinde ödemesi gereken 60.000 TL'yi ise ödemediğini, sözleşmenin 1. maddesine göre kiralayana, ödenmesi gerekli 131.698.00 TL’den ödenen 32.000 TL ve kiralayan tarafından yapılan 22.411,50 TL indirimden sonra kalan bakiye 77.300 TL'yi de ödemediğini, borçlunun ilamsız takibe itirazının yerinde olmadığını, takip dayanağı sözleşmenin müvekkiline ait dondurma işletmesinin tüm demirbaşları ile birlikte davalıya kiralanmasına yönelik olduğunu, borçlu tarafından her ne kadar alt kiraya verme yetkisi olmadan sözleşme imzalandığı iddia edilerek itiraz edilmiş ise de alacaklı müvekkilinin birinci kiracı, borçlunun ise kiracının kiracısı durumunda olduğu, sözleşmenin geçerli olduğu gibi alt kiralama yetkisinin olup olmamasının sonucu değiştirmeyeceğini iddia ederek itirazın kaldırılmasını, borçlu aleyhine %20 icra inkar tazminatına hükmedilmesini talep
 etmiştir.
@@ -106,6 +118,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ic
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887246100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin karşı tarafa satıp devrettiği taşınmazlar üzerine 1. derece karz ipoteği tesis edildiğini, ilk sözleşmeden sonra ilk sözleşmeyi doğrular nitelikte 05.01.2017 tarihli sözleşmenin imzalandığını, müvekkilinin 05.01.2017 tarihli sözleşme uyarınca üzerine düşen yükümlülükleri ifa ettiğini, taşınmazları sözleşmede kararlaştırıldığı şekilde karşı tarafa devrettiğini, müvekkilinin bakiye alacağı için de taşınmazlar üzerine ipotek tesis edildiğini, ancak davalı şirketin bakiye kalan 316.712,00 TL'lik borcunu ödemediğini, bakiye borcun ödenmemesi üzerine müvekkili tarafından ipoteğin paraya çevrilmesi yolu ile ilamsız takip başlatıldığını, davalı borçlunun borçlu olmadığı gerekçesiyle takibe itiraz ettiğini ve takibin durduğunu, takibe konu taşınmazlar üzerine borç için ipotek tesis edildiğinin resmi ipotek belgesi ile sabit olduğunu, borçlunun haksız ve kötü niyetli olarak borcunu inkar ettiğini, tapu dairesi tarafından düzenlenen ipotek belgesi incelendiğinde gayrimenkul satışından kaynaklanan bakiye alacağı güvence altına almak için ipotek tesis edildiğinin görüleceğini, bu nedenle borçlunun takip dosyasına yaptığı itirazının kaldırılmasına ve
 takibin devamına, alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine karar verilmesini istemiştir.
@@ -126,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/1325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888602700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; borçlu tarafından icra müdürlüğüne yapılan itirazda kira sözleşmesinin varlığına ve sözleşmedeki imzaya itiraz edilmediğinden sözleşmenin İİK'nın 68. maddesi anlamında belge olduğu, itirazın kaldırılması talebi dava olmadığından arabuluculuk kurumunun uygulanmayacağı ve İİK'nın 269/c maddesi gereğince borçlu tarafından borcun ödendiğinin ispatlanamadığı gerekçeleri ile İlk Derece Mahkemesi kararının yerinde olduğu belirtilerek borçlunun istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -134,6 +150,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; b
 
 ## Yargıtay 12. HD 2023/1127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888837300)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; borçlu tarafından icra müdürlüğüne yapılan borca itirazda borçlu tarafından kira sözleşmesindeki imzaya itiraz edilmediği, sadece borca ve fer'ilere itiraz edildiği, buna göre İİK'nın 63. maddesi gereğince borçlunun itirazın kaldırılması aşamasında itiraz sebeplerini genişletemeyeceği gerekçesiyle kiracılık ilişkisine dair itiraza itibar edilmediği, borcun ödendiği hususunun da İİK'nın 68. maddesi kapsamında ispatlanamadığı belirtilerek, alacaklının itirazın kaldırılması talebinin kabulü ile borçlunun itirazının kaldırılmasına ve takibin devamına, borçlunun alacaklıya ait itiraza konu taşınmazdan tahliyesine karar verilmiştir.
 
 …
@@ -141,6 +159,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; borçlu tarafınd
 Temyiz olunan İcra Mahkemesi kararının İİK'nın 366. ve HUMK'nın 438. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897714900)
 
 Davacı alacaklı vekili dava dilekçesinde; ... BAM 4. Hukuk Dairesinin 12.04.2021 tarih 2021/820 Esas ve 2021/1025 Karar sayılı ilamı müvekkili lehine avans ödemesine avans ödemesine karar verilmesi üzerine davalı aleyhine ...
 
@@ -159,6 +179,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893465600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; takip dosyasında alacaklının takibine dayanak teşkil eden belgenin İİK'nın 68. maddesinde sayılı belgelerden olmadığı, mahkemece davacının itirazın kaldırılması talebinin reddine yönelik olarak vermiş olduğu kararın usul ve yasaya uygun olduğu gerekçesi ile alacaklının istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -166,6 +188,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; t
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873462900)
 
 Davalı ... ve Lokal ... Sağlık Hizmetleri Şirketi vekili cevap dilekçesinde; davacının ilk aşamada tüm kiraya verenler adına icra takibi yapması gerektiğini, çünkü aralarında zorunlu dava arkadaşlığı olduğunu, bu nedenle davanın usulden reddine karar verilmesini, garantör sözleşmesinin İİK 68-1 anlamında belge olmadığını, ayrıca ...
 
@@ -184,9 +208,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887289000)
+
 İcra mahkemesi itirazın kaldırılmasında takibe konu belgenin İİK'nın 68/1 maddesinde yazılı belgelerden olup olmadığını inceler. Ancak borçlu, icra dairesinde borca itiraz ettiği halde, icra mahkemesinde borcu kabul edip borcu ödediğini ileri sürer ise yani bu halde itirazını ödeme olgusuna dayandırır ise bu halde icra mahkemesinin artık İİK'nın 68/1 maddesinde belirtilen belge olup olmadığının üzerinde durmasına gerek yoktur. Borçlu hukuki ilişki ve borcu kabul edip ödediğini ileri sürer ise kabul edilen bu hususun ayrıca İİK'nın 68/1 maddesinde yazılı belgelerle ispatına yer olmadığı kabul edilmelidir. Yargıtay Hukuk Genel Kurulunun 04.12.1985 tarih 12/27-984 sayılı kararı bu yöndedir. (..., İcra İflas Hukuku El Kitabı, ... 2013, s. 279)
 
 ## Yargıtay 6. HD 2023/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885858900)
 
 Davacı vekili dava dilekçesinde; davalı hakkında ilamsız icra takibi başlatıldığını, davalı tarafça takibe itiraz edilmesi üzerine itirazın kaldırılması için dava açıldığını, mahkemece davanın kısmen kabulü ile davalının itirazının iptaline takibin devamına karar verildiğini, davalının temyiz kanun yoluna başvurması ve dosya borcunu ödememesi üzerine ilamsız icra takibini iflas yoluyla takibe çevirdiklerini, davalı borçlunun iflas ödeme emrine itiraz ettiğini ileri sürerek itirazının kaldırılmasını ve davalı borçlu şirketin iflasına karar verilmesini talep etmiştir.
 
@@ -204,6 +232,8 @@ Davacı vekilinin Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik 
 
 ## Yargıtay 12. HD 2023/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868592300)
+
 Davacı alacaklı vekili dava dilekçesinde; davalı yanın taraflar arasında düzenlenen taahhütnameye rağmen ilgili borcunu ödemediğini, takibe dayanak belgenin İİK. 68. madde niteliğinde olduğunu, borcun ödendiğine dair bir belge sunulmadığını belirterek itirazının kaldırılması ile davalı aleyhine tazminata karar verilmesini talep etmiştir.
 
 …
@@ -219,6 +249,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ö
 Davalı borçlu asilin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 12. HD 2023/83 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854010300)
 
 Davacı alacaklı vekili dava dilekçesinde; borçlu tarafından faize yönelik itirazların yersiz olduğu, borçluların murisi ile alacaklı arasında imzalanan sözleşmenin 3. maddesinde takip konusu borcun 23.05.2016 tarihinden itibaren 2 yıl içerisinde ödeneceği kararlaştırıldığı, 23.05.2018 tarihi itibari ile temerrüde düşüldüğü, takip dayanağı ipotek belgesinin İİK'nın 68. maddesi kapsamında belge sayıldığı ileri sürülerek itirazın kaldırılması ve alacağın %20'sinden aşağı olmamak üzere inkar tazminatına hükmedilmesi talep etmiştir.
 
@@ -239,17 +271,23 @@ Davacı alacaklı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz it
 
 ## Yargıtay 12. HD 2022/14279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875678700)
+
 O halde Bölge Adliye Mahkemesince, İİK'nın 269/d maddesi yollamasıyla İİK'nın 68. maddesi nazara alınarak itirazın kaldırılması talebinin reddine karar verilen kısım için borçlu lehine icra inkar tazminatına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının bu nedenle bozulması gerekmiştir.
 
 SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile, İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesinin 14.09.2022 tarih, 2022/1910 Esas ve 2022/2116 Karar sayılı kararının yukarıda (2) nolu bentte yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2022/13885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854064100)
+
 Somut olayda; mahkemece celp edilen takibe dayanak senedin arka yüzünde teminat amaçlı verildiği açıkça belirtilmiş olup belgenin bu haliyle kayıtsız şartsız borç ikrarını içermediği anlaşılmaktadır. Takibe dayanak belge İİK.nun 68.maddesinde yazılı mücerret borç ikrarını gösterir belge niteliğinde olmadığından senedin ne miktarının ödendiği ne miktarının tahsile konacağı yargılama sonucu ortaya çıkacağından Bölge Adliye Mahkemesince itirazın kaldırılması talebinin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile, Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 31.03.2022 tarih ve 2022/608 E.-2022/726 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2022/12661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843840700)
 
 Alacaklı ...’nce ... 1. Asliye Ticaret Mahkemesi’nin 06/11/2019 tarihli 2019/250 Esas sayılı ara kararına dayalı ilamsız icra takibi başlatıldığı, ödeme emrinin tebliği üzerine borçlu ...’ nce borca ve yetkiye itiraz edildiği, itirazın kaldırılması istemiyle alacaklının süresinde mahkemeye yaptığı başvurusunda, İlk Derece Mahkemesi’nce borçlunun adresinin Beşiktaş/İstanbul olmasından ötürü yetki itirazının kaldırılması talebinin reddedildiği, alacaklının verilen karara karşı istinaf yoluna başvurusu üzerine Bölge Adliye Mahkemesi’nce HMK’ nun 14. maddesi uyarınca şubenin işleminden kaynaklanan davalarda şubenin bulunduğu yer mahkemesinin yetkili olduğu borçlu Banka’nın alacaklı ile ...
 Şubesi arasında imzalanan genel kredi sözleşmesi gereğince dosyaya müdahale talebinde bulunulduğundan bahisle İlk Derece Mahkemesi kararı kaldırılarak sair itirazların incelenmesi için dosyanın mahalline gönderilmesine karar verildiği, yeniden yapılan yargılamada İlk Derece Mahkemesi’nce itirazın kaldırılması ve asıl alacak üzerinden %20 icra inkar tazminatına karar verildiği, borçlunun 15/10/2021 tarihinde, ara kararın İİK’nun 68. maddesinde sayılı belgelerden olmadığı, herhangi bir borcu bulunmadığı ve sair iddialarla istinaf yoluna başvurduğu, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği, karara karşı borçlunun icra takibinin dayanağı olan ihtiyati tedbir kararının ... Asliye Ticaret Mahkemesi’nin 2021/57 Esas sayılı dosyasında 04/01/2022 tarihinde kaldırıldığı, Bölge Adliye Mahkemesince bu konuda değerlendirme yapılmadığı (23/02/2022 tarihli beyan dilekçesi) ve sair iddialarını tekrar ederek temyiz yoluna başvurduğu anlaşılmaktadır.

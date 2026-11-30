@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/1814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815930300)
+
 Bonoya isteğe bağlı olarak, faiz, bedelin nakden yada malen alındığı veya yetkili mahkeme kayıtları da konabilir (Poroy,R.: Kıymetli Evrak Hukuku Esasları 11. Bası, İstanbul 1989, s. 237 vd.). Yerleşik Yargıtay içtihatları ve öğretide kabul edildiği üzere, bonolara özgü seçimlik unsurlardan biri de temel borç ilişkisinden kaynaklanan borcun dayandığı nedenin gösterilmesine yönelik “bedel kaydı”dır. Yinelemek gerekirse “bedel kaydı” kambiyo senedinin ihtiyari kayıtlarındandır. Bu kayıt keşidecinin (borçlunun), senedin lehdarından (alacaklıdan) karşı edayı aldığını ispata yarar. Aslında kambiyo senetleri hukuku yönünden bu kayıtların bir anlamı ve önemi yoktur. Çünkü kambiyo senedinin düzenlenmesiyle, mücerret bir borç ilişkisi yaratılmaktadır. Bu nedenle de karşı edimin elde edilip edilmediğinin önemi de bulunmamaktadır. Temel borç ilişkisinin bir sözcükle senede yansıtılması şeklinde ortaya çıkan bedel kaydının varlığı ya da yokluğu senedin bono niteliğini etkilemez. Bedel kayıtları daha çok keşideci ile lehdar arasındaki iç ilişki yönünden ve ispat konusunda önem taşır. Kişisel defi nedenlerinin varlığının kanıtlanmasını kolaylaştırır.
 Sözü edilen kayıtlar özellikle ispat hukuku açısından ilgilileri bağlayıcı niteliktedir. Bedel kaydı içeren bononun lehdarı, artık senedin “kayıtsız ve koşulsuz bir borç ikrarı olduğu” yolundaki soyutluk kuralına dayanamayacaktır. Borç ikrarını içeren bir belge aleyhine kanıt sunulabilir. Ancak; ikrar borcun nedenini içeriyorsa, sadece bu nedenin gerçekleşmediğinin kanıtlanması gerekir (12/4/1933 gün ve 1933/30-6 sayılı YİBK ). Bono, bağımsız borç ikrarını içeren bir senettir. Bu nedenle bir illete bağlı olması gerekmez ve kural olarak ispat yükü senedin bedelsiz olduğunu ileri süren tarafa aittir. Ancak senette borcun nedeni “mal” ya da “nakit” olarak belirtilmişse, davacının yazılı borç sebebine dayanmaya hakkı olacağından, ispat yükü bunun aksini ileri süren tarafa ait olacaktır (HMK’nın m. 191/1, TMK m. 6). Eğer yanlardan biri senet metninde yazılı kaydın doğru olmadığını söylüyorsa, buna senedin talili denmektedir.
 
@@ -33,6 +35,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/04/2022 tari
 
 ## İstanbul BAM 44. HD 2022/1766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842269000)
+
 Ancak; ikrar borcun sebebini içeriyorsa, sadece bu sebebin gerçekleşmediğinin kanıtlanması gerekir (YİBK'nın 12.4.1933 tarihli ve 1933/30-6 sayılı ilamı). Bonoda kural olarak ispat yükü senedin bedelsiz olduğunu iddia eden tarafa aittir. Ancak, bir defa bir mal alışverişine dayandığı "malen" kaydıyla ya da bir alacak borç ilişkisine dayandığı "nakten" kaydı ile senede yazılmışsa, artık buna uyulmak gerekir. Bu kayıtların aksinin savunulması senedin ta'lili (sebebe, illete bağlanması) anlamına gelir ki, böyle bir durumda ispat yükü yer değiştirir. Senedi ta'lil eden, savını kanıtlamak yükümlülüğü altına girer. Senette borcun sebebi "mal" ya da "nakit" olarak belirtilmişse, tarafların yazılı borç sebebine dayanmaya hakkı olacağından, ispat yükü bunun aksini ileri süren tarafa ait olacaktır. Eğer yanlardan biri senet metninde yazılı kaydın doğru olmadığını söylüyorsa, lehine olan senet karinesi çürümüş sayılacak, bunun sonucu olarak da iddiası paralelinde ispat yükünü de üstlenecektir. Buna senedin ta'lili denmektedir. Bu anlamda ta'lil senet metninde açıklanan düzenleme (ihdas) sebebine aykırı beyanda bulunma anlamına gelmektedir.
 Nihayet, “malen” ibaresi bulunan bir bonoda malın teslim alındığı, borçlu tarafından ikrar edilmiştir. Alacaklının teslim ettiğini kanıtlamak yükümlülüğü yoktur. Yazılı ikrarın aksini diğer bir deyişle, malın teslim edilmediğini borçlu kanıtlamak yükümlülüğündedir (YHGK 2019/(19)11-122 Esas- 2022/400 Karar- 29.03.2022 tarihli karar). Davalı tarafından varlığı iddia edilen bir hukukî ilişkinin mevcut olmadığının (yok olduğunun) tespiti için açılan davaya ise menfi (olumsuz) tespit davası denir (Kuru, Baki: İcra ve İflâs Hukuku El Kitabı (Kuru-El Kitabı), Ankara 2013, s. 346). Menfi tespit davası, 2004 sayılı İcra ve İflâs Kanunu’nun (İİK) 72. maddesinde düzenlenmiştir. Bu maddeye göre, borçlu, icra takibinden önce veya takip sırasında ya da icra takibinden sonra borçlu bulunmadığını ispat için menfi tespit davası açabilir. Bu dava maddi hukuk ve usul hukuku bakımından genel hükümlere dayalıdır ve normal bir hukuk davası olarak açılır.
 
@@ -44,6 +48,8 @@ Dava neticesinde borçlu olunmadığının tespiti hâlinde ise davacı (borçlu
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 12/11/2018 tarih ve 2017/248 E., 2018/1116 K. sayılı kararına karşı davalılar tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2022/1410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778280400)
 
 Davacı vekili; müvekkilinin sınava hazırlık sürecinde öğrencilere destek veren bir eğitim kurumu olduğunu, bu hazırlık sürecinde öğrencilere kitap ve deneme seti gibi kaynaklarının temini için davalı ile müvekkili arasında ... tarihli sözleşme imzalandığını, bu sözleşmeye istinaden ... tarihinden ... tarihine kadar vadelerle düzenlenmiş ... keşide tarihli, bedelleri toplamı ... TL olan sıralı ... adet senedin müvekkili tarafından keşide edilerek davalı tarafa tevdi edildiğini, kurulan sözleşmeye göre davalının, kararlaştırılan takvime göre deneme setlerini müvekkiline göndermekle yükümlü olduğunu, davalının göndermesi gereken deneme setlerini geciktirdiğini ve müvekkilinin hukuki süreci başlatması üzerine de sonraki teslimatları yapmadığını, müvekkilinin ....
 
@@ -61,6 +67,8 @@ TL bedelli ve ... tarih, ... sıra nolu, ...TL bedelli toplam dört adet bono ne
 1-)Davacı (ihtiyati tedbir isteyen) vekilinin İlk Derece Mahkemesinin yukarıda anılan ara kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın m. 353(1)-b-1 hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806395400)
 
 Hükme esas alınan bilirkişi raporunda yapılan incelemelerin sadece benzerlik yönünden yapılmış olmasının hatalı olduğunu, ek rapor veya yeniden rapor aldırılması yönündeki taleplerinin kabul edilmemesinin hukuka aykırı olduğunu, Ayrıca alacaklı firmanın kusurlu olmasının fiilen mümkün olmadığını, alacaklı tarafın, Elektrik Kurumunun özelleştirilmesi neticesinde kurulmuş olan ve lisanslı bir şekilde perakende elektrik satışı yaparak kamu hizmeti sunan bir firma olduğunu, bu kapsamda borcunu senet ile yapılandırmak isteyen borçluların, kurum nezdinde ilgili birime gelerek senet imzaladığını ve borcunu yapılandırdığını, imza esnasında borçlunun "karalama veya uydurma" bir şekilde imza atıp atmadığını kurumun o aşamada tespit etmesinin hukuken mümkün olmadığını, bu sebeplerle davanın reddine karar verilmesi gerektiğini beyan ederek, Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 Dava, İİK'nun 72.maddesi kapsamında, icra takibine konu edilen kambiyo senedi sebebiyle davacının davalıya borçlu olmadığının tespitine yönelik menfi tespit davası olup, senet üzerindeki imza, davacı yanca inkâr edilmiştir. Davalı vekilinin istinaf sebepleri incelendiğinde;
@@ -92,6 +100,8 @@ Menfi tespit davalarında kural olarak ispat yükü alacaklıya ait ise de alaca
 Davacının istinaf talebinin KABULÜ ile; Konya ... Asliye Ticaret Mahkemesi'nin 16/07/2019 tarih ... Esas ... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774702700)
 
 Dava; Avans olarak verilen çekin mal tesliminin gerçekleşmemesi sebebiyle bedelsizlik iddiasına dayalı borçlu olmadığının tespiti, çek iptali ve ödenen meblağın iadesi istemine ilişkindir.
 
@@ -133,6 +143,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Gaziantep BAM 11. HD 2021/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693463500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile ....Petrol arasında 04/11/2014 tarihinde yapılan sözleşme gereğince müvekkili şirketin davalıya toplamda ....TL değerindeki çekleri teslim ettiğini, karşılığında taraflarına bu miktar değerinde mazot teslim edilmesi gerektiğini, ... TL değerinde mazotun taraflarına teslim edilmediğini, karşı tarafa verilen çeklerden ...bank ... Şubesine ait ... tarih ve ...numaralı ...
 
 …
@@ -150,6 +162,8 @@ Dava menfi tespit davası olarak açılmış, bedelin ödendiği anlaşılınca 
 
 ## İstanbul BAM 44. HD 2021/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703146500)
+
 İcra Dairesi'nin ... takip sayılı dosyasına konu senedin, 22/01/2015 tanzim, 02/02/2015 vade tarihli, 600,00 USD bedelli, keşidecisi ..., lehdarı ... olan malen kaydı ile düzenlenmiş bono vasfında olduğu, şirket kaşesinin bulunmadığı, bonoda sadece keşideci olarak ...'un imzasının olduğu, davacı - borçlu tarafından imzanın inkar edilmediği, bononun ön ve arka yüzünde davacı ve davalının temsilcisi olduğu şirketler arasındaki sözleşme sebebiyle verildiğine, yada teminat senedi olduğuna ilişkin açıklama bulunmadığı tespit edilmiştir. Davacı taraf dava dilekçesinde "Müvekkilin ticari bir kişiliği bulunmadığı gibi davalı/ alacaklıdan herhangi bir mal alış verişi de olmamıştır." sözleri ile davalı - alacaklı ile arasında hukuki ilişki olmadığını iddia etmiştir. Davalı vekili cevap dilekçesinde; Davacı / borçlu ..., Etiyopya kökenli ... şirketinin yetkili kişisidir, adı geçen şirketin sahibi ve yöneticisidir. Müvekkil ... ise, ... Ltd. Şti.’nin sahibi ve yetkili kişisidir. ... Ltd. Şti. Davacı borçlunun sahibi olduğu Etiyopya kökenli ... şirketi ile Etiyopya Bayilik Sözleşmesi imzalamıştır. Sözleşme ektedir.
 Sözleşme kapsamında davacının temsilcisi bulunduğu Etiyopya kökenli ... şirketine sözleşme çerçevesinde mal gönderilmiştir. Davacı borçlu mal gönderildiğinde ödemelerin bir kısmını peşin ödemiş kalan kısım için ise, mal tesliminde ödenmek kaydıyla bono düzenleyerek müvekkile vermiştir. Ekte yer alan sözleşmeler, faturalar, navlun bedeli, gümrük belgeleri dikkate alındığında müvekkilin sahibi ve temsilcisi olduğu firmanın davacının sahibi ve temsilcisi olan firmaya emtia gönderdiği belgeler ile sabittir. Davacı ile müvekkil arasında ticari ilişki mevcuttur. Davacının borcuna karşılık bono alınmış ve bedeli davacı borçlu tarafından kısmen ödenmemiştir. Belgelerden de anlaşılacağı üzere taraflar arasında davacı tarafın dilekçesindeki iddiaların aksine karşılıklı mal alış verişi olmuştur şeklinde beyanda bulunmuştur. Dosyada mevcut 22/01/2015 tarihli Etiyopya Bayilik Sözleşmesinin ... Ltd. Şti ile bayi olarak, ... arasında, ... Ltd. Şti ile ... arasında ...
 
@@ -164,6 +178,8 @@ TBK 195. maddesi uyarınca; borçlu ile iç üstlenme sözleşmesi yapan kişi, 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 28/11/2017 tarih ve 2016/737 E- 2017/1234 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631038300)
 
 …
 

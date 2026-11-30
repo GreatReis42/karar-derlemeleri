@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033488300)
+
 1\.
 
 …
@@ -42,6 +44,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018727300)
+
 Davalı vekili; müvekkili hastaneye ve doktorlarına yükletilecek bir kusurun mevcut olmadığını, yapılan tüm müdahalelerin tıp literatürüne uygun olup her hangi bir ihmalin veya sorumsuzluğun mevcut olmadığını, bebeklerin oksijen tedavisi görerek tedavi süreçlerinin geçtiğini, bebeklerin hayati tehlikeyi atlatmaları sonrasında bebeklere hidrosefali, kalça çıkıklığı kontrolü yapıldığını, her iki bebeğin de gözlerinde gözle görünür bir bulguya rastlanmadığını, ancak oksijen tedavileri bittikten sonra ROP kontrolü için göz doktoruna gönderildiklerini, doğar doğmaz ağır hastalıklar geçiren ve oksijen tedavisi görmeye başlayan bebeklerin oksijen maskelerinin çıkarılarak göz muayenelerinin yapılmasının mümkün olmadığını, bebeklere yapılan muayenede gözlerinde alerjik konjonktivitin dışında bir bulguya rastlanmadığını, bahsedilen rahatsızlığın ilk kontrolden sonra oluşmuş olma ihtimalinin yüksek olduğunu, ayrıca iddia edildiği gibi bahsi geçen rahatsızlığın %100 tedavi şansı olduğu beyanının tıp literatürüyle bağdaşmadığını, davacı tarafından imzalanan aydınlatılmış rıza formunda önlenemeyen, istenmeyen durumlar nedeniyle ekip elemanları ve Gelişim hastanesinden hak talep etmeyeceğinin
 beyan edildiğini savunarak, davanın reddine karar verilmesini istemiştir.
 
@@ -59,6 +63,8 @@ olduğu, mahkemesince tarafların kusur durumu ve maluliyet oranı belirlendikte
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011083300)
 
 Davalılar vekili; davacı ...’e yapılan tıbbi müdahalelerin tıbba ve fenne uygun olduğunu, erken doğumdan kaynaklanan komplikasyonlardan müvekkillerinin sorumlu olmadığını, müvekkil doktorların olayın başından beri bebeğin her durumunu bebeğin ailesi ile paylaştığını, vekâlet akdinin gereği olarak hasta yakınlarına tüm bilgilerin eksiksiz verildiğini, hastanın göz muayenesinin daha ilk yatışında planlandığını ancak ne yazık ki bu tip riskli bebeklerde görülebilecek en ağır durumlardan biri olan intrakranial kanamanın gerçekleşmesi, hastanın ikinci kez yoğun bakıma yatırılmasının göz muayenesinin gerçekleşmesini engellediğini, zira müvekkillerinin öncelikli amacının bebeğin hayatta kalmasını sağlamak olduğunu, yoğun bakımda kaldığı süre zarfında göz muayenesinin elde olmayan tıbbi sebepler nedeniyle yapılamadığını, müvekkillerinin sonuç sorumluluğu olmadığını, istenen manevi tazminatın fahiş olduğunu, tıbbi teşhis ve tedavilerinin yürütülmesinde müvekkil hekimlerin ve müvekkil hastaneye hiçbir kusurun yüklenemeyeceğini savunarak davanın reddini talep etmiştir.
 
@@ -78,6 +84,8 @@ dair verilen kararın yerinde olduğu, meydana gelen olayın niteliği, taraflar
 
 ## Yargıtay 3. HD 2024/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016493100)
+
 Davalılar vekili; davacının iddia ettiği şikayetlerin hem dejeneratif miyop olması hem de geçmişte lasik ameliyatı yaptırması sonucu gözünde oluşan değişikliklerle alakalı olduğunu, davacıya konulan tanı ve uygulanan tedavilerin hatalı olmadığını, davacının tedavisinde ve sonrasındaki uygulamalarda hastanenin ve doktorun herhangi bir hatası veya kusuru bulunmadığını, davanın haksız ve hukuki dayanaktan yoksun olduğunu savunarak reddini istmeiştir.
 
 …
@@ -93,6 +101,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 İlk Derece Mahkemesi kararının yukarıda yazılı gerekçeyle BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998734800)
 
 Davacı vekili dava dilekçesinde özetle; davacının saç ekimi için 1 no.lu ... Hastanesi güvencesi ile 2 nolu davalının işlettiği ... saç ekimi- saç analizi ile görüşerek saç ekimi yaptırmaya karar verdiğini, davacıya saç ekiminin ... Hastanesi garantisinde/ bünyesinde yapılacağının taahhüt edildiğini, davacının görüşmeler de ekimin ...Hastanesinde yapılmasını istediğini, tüm bu görüşmelerden sonra saç ekimi gerçekten 1 no.lu davacı ...'in ...
 
@@ -112,6 +122,8 @@ Estetik Plastik ve Rekonstrüktif cerrahisi konusunda uzman 3 kişilik bilirkiş
 
 ## Yargıtay 4. HD 2023/7607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940832100)
+
 Dosyaya alınan rapor uyarınca davacıya ait araç sürücüsünün ... başına kazaya sebebiyet vermediği, dava dışı sürücünün %25 oranında kusurlu davranışı ile olaya katılımının bulunduğu, dolayısıyla kazanın münhasıran alkolün etkisiyle meydana gelmediği anlaşılmaktadır. Buna göre İtiraz hakem Heyetince kasko poliçesi nedeniyle davalının hasarın tamamından sorumlu olduğu hususu göz ardı edilerek davalı şirketin kusur oranında sorumlu olduğu gerekçesi ile verilen kararın bozulması gerekmiştir.
 
 …
@@ -119,6 +131,8 @@ Dosyaya alınan rapor uyarınca davacıya ait araç sürücüsünün ... başın
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/7098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986024500)
 
 Davacı vekili dava dilekçesinde; 10.06.2020 tarihinde davalıya Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası (...) Poliçesi ile sigortalı ve davacının yolcu konumunda olduğu ticari taksinin karıştığı çift taraflı trafik kazası sonucu davacı yolcunun yaralanarak en az %2 oranında malul kaldığını, 2 ay geçici iş göremezlik ve 1 ay bakıcı ihtiyacı doğduğunu, maluliyetin artış hallerine ilişkin her türlü haklarının saklı tuttuklarını, davalıya trafik sigortalı araç sürücüsünün kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.800,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL geçici bakıcı gideri olmak üzere toplam 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 31.08.2021 tarihli ıslah dilekçesi ile sürekli iş göremezlik talebini 46.320,40 TL'ye, geçici iş göremezlik talebini 4.207,94 TL'ye ve geçici bakıcı gideri talebini 2.324,70 TL'ye olmak üzere toplam talebini 52.853,04 TL'ye yükseltmiştir.
 
@@ -136,16 +150,18 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenlerle daval
 
 ## Yargıtay 6. HD 2023/4310 K.
 
-Davacı vekili dava dilekçesinde; müvekkilinin burnunda bulunan şekil bozukluğunun giderilmesi talebi ile başvurduğu davalı hekim Selahattin Tolunay tarafından 10/03/2007 tarihinde Batı Bahat Hastanesinde estetik operasyon gerçekleştirildiğini, operasyon sonrası davalı hekimin burnun 6 ay içerisinde oturacağını söylediğini ancak burnundaki sorunların 1 yıl geçmesine rağmen giderilemediğini ve davalı hekim tarafından ikinci operasyonun yapıldığını ancak burnundaki şekil bozukluğunun daha kötü hale geldiğini, başka hekimlerin üçüncü bir operasyon geçirmesi gerektiğini söylediğini, fazlaya ilişkin hakları saklı kalmak kaydı ile 3500,00 TL ilk operasyon bedeli, 800,00 TL ikinci operasyon bedeli, 20.700,00TL yapılması gereken düzeltme operasyonu bedeli olmak üzere toplamda 25.000,00 TL maddi tazminat ve 100.000,00 TL manevi tazminat alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990800800)
+
+Davacı vekili dava dilekçesinde; müvekkilinin burnunda bulunan şekil bozukluğunun giderilmesi talebi ile başvurduğu davalı hekim ... tarafından 10/03/2007 tarihinde Batı Bahat Hastanesinde estetik operasyon gerçekleştirildiğini, operasyon sonrası davalı hekimin burnun 6 ay içerisinde oturacağını söylediğini ancak burnundaki sorunların 1 yıl geçmesine rağmen giderilemediğini ve davalı hekim tarafından ikinci operasyonun yapıldığını ancak burnundaki şekil bozukluğunun daha kötü hale geldiğini, başka hekimlerin üçüncü bir operasyon geçirmesi gerektiğini söylediğini, fazlaya ilişkin hakları saklı kalmak kaydı ile 3500,00 TL ilk operasyon bedeli, 800,00 TL ikinci operasyon bedeli, 20.700,00TL yapılması gereken düzeltme operasyonu bedeli olmak üzere toplamda 25.000,00 TL maddi tazminat ve 100.000,00 TL manevi tazminat alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
 
-Davalı ... Tolunay vekili cevap dilekçesinde; 10/03/2007 tarihli ilk operasyonun başaralı bir şekilde yapıldığını, ancak hastanın talepleri üzerinde 16/07/2008 tarihinde ikinci bir kez revizyon operasyonunun yapıldığını, söz konusu operasyonların tıbbi ilkerele uygun olarak yapıldığını, davacının kıkırdak yapısı nedeni ile hekimin kusuru olmaksızın bazı sonuçların ortaya çıkabileceğini, davacının revizyon operasyonu sonrası davalı hekime başvurusu olmadığını savunarak davanın reddine karar verilmesini istemiştir.
+Davalı ... vekili cevap dilekçesinde; 10/03/2007 tarihli ilk operasyonun başaralı bir şekilde yapıldığını, ancak hastanın talepleri üzerinde 16/07/2008 tarihinde ikinci bir kez revizyon operasyonunun yapıldığını, söz konusu operasyonların tıbbi ilkerele uygun olarak yapıldığını, davacının kıkırdak yapısı nedeni ile hekimin kusuru olmaksızın bazı sonuçların ortaya çıkabileceğini, davacının revizyon operasyonu sonrası davalı hekime başvurusu olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Küçükçekmece Cumhuriyet Başsavcılığı hazırlık Bürosu tarafından adli tıptan alınan raporu ve dosya kapsamındaki bilirkişi raporları birlikte değerlendirildiğinde; davalı hekim tarafından yapılan ameliyatta hekimin özen yükümlülüğünü yerine getirmediği ve istenen sonuca ulaşılamadığı hususlarının sübuta erdiği, dava tarihi itibariyle onarım niteliğindeki ameliyat giderleri belirlenmiş olmakla tarafların bu yöndeki istinaf itirazlarının yerinde olmadığı, davacının davalının kusurlu davranışıyla istediği sonuca ulaşamaması nedeniyle davacının çektiği üzüntü durumu da gözetilerek manevi tazminat takdir edilmesi ve olayın oluşu, kusur durumu, olay tarihi de nazara alındığında hükmedilen tazminatın yeterli olduğu, davacının ilk olarak Batı Bahat Hastanesi'nde 2007 yılında davalı doktor tarafından ameliyat edildiği, yine aynı hastanede aynı doktor tarafından 16/07/2008 tarihinde ameliyat edildiği, davalı ...'nin ticaret sicil kayıtları incelendiğinde 22/05/2008 tarihinde odaya kaydının yapıldığı ve şirketin yönetim kurulu başkanının Reşat Bahat, Başkan yardımcısının Vedat Aydın, yönetim kurulu üyesinin Süleyman Bahat
-olduğu, yine diğer davalı olan ...'nin (önceki ünvanı Batı Bahat Sağlık Ve Eğitim Hizmetleri Ticaret Anonim Şirketi)'nin 19/10/1990 tarihinde odaya kaydının yapıldığı ve bu şirketin şirketin yönetim kurulu başkanının Reşat Bahat, Başkan yardımcısının Vedat Aydın olduğu tespit edilmiş olduğu tespitiyle organik bağın kurulmuş olduğu anlaşıldığından taraf vekillerinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Küçükçekmece Cumhuriyet Başsavcılığı hazırlık Bürosu tarafından adli tıptan alınan raporu ve dosya kapsamındaki bilirkişi raporları birlikte değerlendirildiğinde; davalı hekim tarafından yapılan ameliyatta hekimin özen yükümlülüğünü yerine getirmediği ve istenen sonuca ulaşılamadığı hususlarının sübuta erdiği, dava tarihi itibariyle onarım niteliğindeki ameliyat giderleri belirlenmiş olmakla tarafların bu yöndeki istinaf itirazlarının yerinde olmadığı, davacının davalının kusurlu davranışıyla istediği sonuca ulaşamaması nedeniyle davacının çektiği üzüntü durumu da gözetilerek manevi tazminat takdir edilmesi ve olayın oluşu, kusur durumu, olay tarihi de nazara alındığında hükmedilen tazminatın yeterli olduğu, davacının ilk olarak Batı Bahat Hastanesi'nde 2007 yılında davalı doktor tarafından ameliyat edildiği, yine aynı hastanede aynı doktor tarafından 16/07/2008 tarihinde ameliyat edildiği, davalı ...'nin ticaret sicil kayıtları incelendiğinde 22/05/2008 tarihinde odaya kaydının yapıldığı ve şirketin yönetim kurulu başkanının ..., Başkan yardımcısının ..., yönetim kurulu üyesinin ... olduğu, yine diğer davalı
+olan ...'nin (önceki ünvanı Batı Bahat Sağlık Ve Eğitim Hizmetleri Ticaret Anonim Şirketi)'nin 19/10/1990 tarihinde odaya kaydının yapıldığı ve bu şirketin şirketin yönetim kurulu başkanının ..., Başkan yardımcısının ... olduğu tespit edilmiş olduğu tespitiyle organik bağın kurulmuş olduğu anlaşıldığından taraf vekillerinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
 
@@ -153,7 +169,9 @@ olduğu, yine diğer davalı olan ...'nin (önceki ünvanı Batı Bahat Sağlık
 
 ## Yargıtay 11. HD 2023/4180 K.
 
-Davacılar vekili; müvekkili Nimet Güler'in hamileliği sürecine ilişkin olarak davalı ...Ş.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003605900)
+
+Davacılar vekili; müvekkili ...'in hamileliği sürecine ilişkin olarak davalı ...Ş.
 
 …
 
@@ -164,6 +182,8 @@ Davalı vekili; müvekkil sigorta şirketi tarafından doktor ...'nın mesleki f
 Dairenin 05.10.2022 tarihli ve 2021/4624 E., 2022/6669 K. sayılı kararıyla, dosya kapsamında ele alınan sistem kayıtlarından 10. hafta tedavi kaydına göre, davacı annenin ihmale konu edilen testi yaptırması konusunda uyarıldığı, 25. hafta kayıtlarından da organ taraması konusunda bilgilendirildiği, davalının sigortalısının aydınlatma yükümlülüğünü yerine getirdiği gözönüne alınarak sigortalı doktorun sorumluluğunun bulunmadığı gerekçesiyle davanın reddine karar verilmesi gerekirken davanın kabulüne karar verilmesi doğru görülmemiş ve kararın davalı yararına bozulmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009542400)
 
 Davalı ... ... vekili, davacı annenin genelik takibinde bebeğin cinsiyetinin kız olarak kayıtlarda mevcut olduğunu, doğum sonrası ambigus genitalesi olan bebeğin cinsiyeti, fizik muayene ve tanı araçlarına göre erkek olarak tanımlandığını, fakat bebeğin ambigus genitalesi nedeniyle ileri tetkik gerektiğinin kayıtlardan anlaşıldığını, gebelik takibi sırasında bebeğin cinsiyetini aileye kız olarak bildirdiğini, yapılan kromozom analizinde de xx raporunun kendisinin doğum öncesi cinsiyet tespitini teyit ettiğini, ambigus genitalenin doğum sonrası konulmuş bir tanı olduğunu, bebeğin kesin cinsiyet tayini için kromozom analizinin şart olduğunu, neticede bebeğin hastalığının ancak doğum sonrası teşhis edilebilen bir rahatsızlık olduğunu, çocuk hekimi tarafından ileri tetkik için 3.basamak sağlık kuruluşuna gitmelerinin gerektiğinin bildirildiğini savunrak davanın reddini dilemiştir.
 
@@ -184,6 +204,8 @@ O halde, üniversitelerin konusunda uzman Kadın Hastalıkları ve Doğum, Ürol
 
 ## Yargıtay 3. HD 2023/3222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976917800)
+
 Davacı vekili; davalılardan Özel ... Kadın Doğum Cerrahisi Ltd. Şti.nin işlettiği özel hastanede 30.08.2012 tarihinde diğer davalı tarafından müvekkilinin sol gözüne katarakt ameliyatı yapıldığını, aynı gün taburcu edildiğini, ameliyattan sonraki gün müvekkilinin gözündeki sıkıntıların devam ettiğini, ağrı ve sızıların oluştuğunu, müvekkilinin ameliyat eden davalı doktor ...'e başvurduğunu, ancak davalı doktor ...'in yaşadığı sağlık sorununa çözüm bulamadığını, bu nedenle müvekkilinin ...
 
 …
@@ -196,6 +218,8 @@ Mahkemenin 26.11.2015 tarih ve 2013/118 E., 2015/790 K. sayılı kararıyla; dav
 
 ## Yargıtay 3. HD 2023/2146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963538200)
+
 Davacılar asıl davada; çocukları ... ... ...'u davalı şirkete ait Dünya Göz Hastanesi Feneryolu Şubesine ... 2005 tarihinde yakından tv seyretme şikayeti ile muayene için götürdüklerini, muayene neticesinde küçüğün davalı şirketin ...
 
 …
@@ -206,13 +230,15 @@ Davalılar Dr. ... ve Dünya Göz Hastanesi San. ve Tic.
 
 Bölge Adliye Mahkemesinin 23.01.2020 tarihli ve 2019/404 E., 2020/186 K. sayılı kararıyla; somut olayın oluş şekli ve ortaya çıkan zararlı sonucun ağırlığı gözetilerek davacılara atfedilebilecek müterafik kusur sebebiyle aktüerya bilirkişisince usulünce hesaplanan 280.313,69 TL maddi zararın kusur oranında indirim uygulanarak 140.106 TL'sinden 02.01.2006 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı doktor ... ve davalı hastanenin sorumlu tutulmasında bir isabetsizlik olmadığı, manevi tazminatın bir tazmin aracı olmamakla beraber, olayın oluş şekli, davacı küçüğün 4 yaşında bir gözünü kaybedip %32.2 malül hale geldiği, ... zararın manevi etkilerini önündeki muhtemel ... yaşam boyunca kendisi ve diğer davacılar anne, ... ve kardeşi tarafından yaşanıp hissedileceği gözetildiğinde takdir edilen tazminat miktarının düşük olup bir miktar arttırılması gerektiği, davacı ... için 50.000 TL, davacı anne için 10.000 TL, davacı ... için 7.500'...
 TL ve davacı kardeş için taleple bağlı kalınarak 5.000 TL manevi tazminatın, 02.01.2006 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı doktor ... ve davalı hastanenin sorumlu tutulması gerektiği gerekçesiyle davalıların istinaf başvurusunun esastan reddine, davacıların istinaf başvurusunun kısmen kabulü ile esas hakkında yeniden hüküm kurulmasına, 140.106 TL maddi tazminatın 02.01.2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ... ve Dünya Göz Hastanesi San. ve Tic. A.Ş. den müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, davacıların manevi tazminat taleplerinin kısmen kabulü ile ... ... ... yönünden 50.000 TL manevi tazminatın, davacı ... yönünden 10.000 TL manevi tazminatın, davacı ... yönünden 7.500 TL manevi tazminatın, davacı ... ... yönünden 5.000 TL manevi tazminatın 02.01.2006 tarihinden itibaren işleyecek yasal faiz ile birlikte davalılardan ... ve Dünya Göz Hastanesi San. ve Tic. A.Ş.den müştereken ve müteselsilen alınarak davacıya verilmesine, davacılar ..., ... ve ... ...'un maddi tazminat taleplerinin reddine, birleşen İstanbul 16.
-Asliye Hukuk Mahkemesinin 2012/677 E. dosyasının davalısı ... Yanyalı hakkında açılan davanın reddine karar verilmiştir.
+Asliye Hukuk Mahkemesinin 2012/677 E. dosyasının davalısı ... hakkında açılan davanın reddine karar verilmiştir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968044500)
 
 Davacılar; 2003 doğumlu ...'nin 2011 yılı Haziran ayında davalı şirkete ait hastanede, diğer davalı doktor tarafından sünnet edilmesine bağlı gelişen olaylar sonucunda, sünnet işleminin hatalı uygulanması nedeniyle birçok operasyona maruz kaldığını ve bu bağlamda çalışma gücünü kaybettiğini ileri sürerek; davacılardan anne ve baba için iş ve güçten kalma ve tedavi giderleri kapsamında ayrı ayrı 10.000 TL maddi ve çekilen acı ve ızdıraplar nedeniyle ayrı ayrı 125.000 TL manevi; küçük ...'nin en az 3 yıl hayata geç atılacak olması sebebiyle ugradığı maddi kayıplar kapsamında 30.000 TL maddi ve küçük yaşta çekilen acı, ızdıraplar ve hayat boyunca iktidarsız kalması nedeniyle küçük için 400.000 TL manevi tazminatın hatalı sünnet tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsilini talep etmişler, yargılama sırasında maddi tazminatın, sadece anne-baba için refakatçilik nedeniyle oluşan zarar kapsamında talep edildiğini açıklamışlardır.
 

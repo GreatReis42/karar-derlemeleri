@@ -40,6 +40,8 @@ Davalı vekilinin istinaf başvurusunun sair istinaf sebepler incelenmeksizin KA
 
 ## İstanbul BAM 14. HD 2025/2078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188090400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Gerek dosya kapsamından gerekse aldırılan bilirkişi raporlarından olay günü hareketli olan aracın ... yetkilileri tarafından kullanılan araç olduğu, hasarın forkliftin altındaki...'nin kırılması sonucu oluştuğu, çöküntünün davalı tarafların iddia ettiği üzere yağmur ile gerçekleşmesinin imkansız olduğu, şantiyenin güvenliğinin ana müteahidin sorumluluğunda olduğu, çalışma emniyetinin ve ortam güvenliğinin 6331 Sayılı Yasanın 4-b maddesi gereği davalı... ortaklığında olduğu, ancak ... çalışanının da çalışacağı yerin güvenli olduğunu önceden tespit etmesi gerektiği böylece kusurlu davrandığı, neticeten...'nın %95 oranında ...'nin ise %5 oranında kusurlu oldukları kanaatine varılmıştır.Her ne kadar davalı taraflarca bilirkişi raporuna kusur yönünden itiraz edilmiş ise de yapılan itirazların; sigortalıya izafe edilecek bir kusurdan bahsetmediği, genel geçer ibarelerden oluştuğu, somut herhangi bir vakıadan bahsedilmediği, soyut beyanlardan ibaret olduğu anlaşılmakla itirazların reddine karar verilmiştir.
 
 …
@@ -57,6 +59,8 @@ B- BİRLEŞEN İSTANBUL 12. ASLİYE TİCARET MAHKEMESİNİN 2021/11 ESAS SAYILI 
 
 ## İstanbul BAM 8. HD 2025/2044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187303800)
+
 Davalı cevap dilekçesinde özetle; müvekkili şirketin yaşanan hırsızlık olayında ihmal veya kusurunun bulunmadığını, müvekkili şirket yetkilileri tarafından site yönetimine ... zafiyeti oluşturacak eksiklerin yazılı olarak bildirildiğini, buna karşılık site yönetimi tarafından gerekli tedbirin alınmadığını belirterek, davanın reddine karar verilmesini talep etmiştir. İlk derece mahkemesince yapılan yargılama neticesinde; "15.05.2017 tarihinde ... plaka sayılı aracın dava dışı sigortalı ...
 
 …
@@ -73,6 +77,8 @@ yönetiminin; güvenliğin sağlanması için gerekli personel istihdamı için 
 
 ## İstanbul BAM 13. HD 2025/1990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184384400)
+
 Davalı... Endüstriyel Ambalaj Malzemeleri Sanayi ve Ticaret Limited Şirketi vekili cevap dilekçesinde özetle; hem üretim aşamasında flexitankta yapılan testlerin sonuçları ve hem de flexitankın hasarlanan kısmı üzerinde yapılan testlerin sonucu dikkate alınarak düzenlenmiş olan ...
 
 …
@@ -87,6 +93,8 @@ Bu tür bir satışta, satıcının eşya üzerindeki menfaati teslime kadar dev
 tacirler arasında TTK hükümlerinin uygulanması gerektiği, konişmentodaki yetki şartında TBK'nın 21/2. maddesi anlamında taşıma ilişkisinin niteliğine aykırı bir kayıt bulunmadığı, uluslararası yetki şartının aynı Kanun'un 25. maddesi anlamında dürüstlük kuralına aykırı genel işlem şartı niteliğinin olmadığı, buna göre yetki sözleşmesinin geçerlilik koşullarını taşıdığı ve taşıma akdine davalının Türkiye acentesinin aracılık ettiğine ilişkin iddia ve dosyada delil bulunmadığına göre, acentenin aracılık ettiği sözleşmelerden doğacak uyuşmazlıklardan dolayı açılacak davalara ilişkin bir düzenleme olan TTK'nın 105. maddesinin eldeki davada uygulama olanağının olmadığı, sigortalı açısından geçerli ve bağlayıcı olan yetki kaydının, onun halefi olan davacı sigortacıyı da bağlayacağı gerekçesiyle 2 numaralı davalı ... ... A.Ş.'ye izafeten ... Denizcilik A.Ş aleyhine açılan davanın usulden reddine karar verilmesi gerekirken milletlerarası yetki itirazının reddine karar verilmesi usul ve yasaya aykırı olup, 2 numaralı davalı vekilinin bu yöndeki istinaf sebebi yerinde görülmüştür.Sonuç itibariyle; davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187650500)
 
 Davalı ... Kara Ve Deniz Nakliyat Tic.
 
@@ -118,10 +126,14 @@ Bu limitin tespitinde, ZMSS 'nin hiç yapılmaması veya teminat miktarlarının
 
 ## İstanbul BAM 37. HD 2025/1838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151105900)
+
 TTK'nın 1472. maddesi uyarınca sigortacı, sigorta bedelini ödedikten sonra hukuken sigorta ettiren yerine geçer ve dava, tazmin ettiği bedel nisbetinde sigortacıya intikal eder. Bu şekilde sigortalısının haklarına halef olan sigorta şirketinin, ödediği tazminat miktarınca hukuken sigortalı yerine geçerek açtığı rücû davası, aslında bir tazminat davası olup, bu niteliği itibariyle aynı zamanda şahsî nitelikte bir eda davasıdır.
 Burada sigortacı, sigorta ettiren yerine geçtiği için sigortalı hangi mahkemede dava açabilecek ise sigortacının da aynı mahkemede dava açması gerekir.Somut olayda; davacı kasko sigortacısı tarafından dava dışı sigortalıya ödenen hasar bedelinin sigortalının haklarına halef olarak davalı araç sürücüsü ile işleteninden rücuan tazminat talebiyle başlatılan takibe itirazın iptali talebinde bulunmuş olup, dava dışı sigortalının gerçek kişi olduğu, sigortalı aracın hususi araç olduğu, sigortalının tacir olduğuna dair dosyaya yansıyan herhangi bir belgenin bulunmadığı, davacı sigorta şirketinin halefiyet ilkesine dayalı olarak haksız fiil hükümleri uyarınca davalılara dava açtığı, uyuşmazlığın ticari nitelikte bulunmadığı ve zmm sigortasına karşı yöneltilen bir dava bulunmadığı anlaşıldığından uyuşmazlığın genel hükümler uyarınca İstanbul Anadolu 9.Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 8. HD 2025/1796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179794900)
 
 Davacı vekili dava dilekçesinde özetle; vekil edeni sigorta şirketi nezdinde ...Sigorta Poliçesi ile 28/11/2015-23/11/2016 tarihleri arasını kapsar biçimde sigortalı bulunan ... plaka sayılı aracın, davalı şirkete ait ... kodlu iş makinesinin sebebiyet verdiği 23/12/2015 günlü kazada hasarlandığını, bu nedenle müvekkili sigorta şirketi tarafından kendi sigortalısına 01/02/2016 tarihinde 14.800,82-TL sigorta tazminatı ödemesi yapmak zorunda kaldığını müteakip, halefiyet ilkeleri gereğince dava dışı sigortalıya yapılan ödemenin rücuen tahsili amacıyla davalı sigorta şirketi aleyhine Büyükçekmece 1.
 

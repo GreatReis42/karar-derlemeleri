@@ -59,7 +59,7 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE, İstinaf incelemesine konu An
 
 …
 
-Somut olayda davalı alacaklı tarafından dava dışı borçlular ...... ve Nermin Yıldız aleyhine Konya ....İcra Müdürlüğü'nün ...
+Somut olayda davalı alacaklı tarafından dava dışı borçlular ...... ve ... aleyhine Konya ....İcra Müdürlüğü'nün ...
 Esas sayılı dosyası ile başlatılan kambiyo senetlerine mahsus yolla icra takibinde davacı üçüncü kişiye İİK'nın 89/3.maddesi gereğince gönderilen haciz ihbarnamesine karşı üçüncü kişi olan davacı tarafından Asliye Ticaret Mahkemesi'nde menfi tespit davası açıldığı, yukarıda belirtilen Yargıtay kararında belirtildiği üzere görevli mahkemenin davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle Asliye Hukuk Mahkemesi olduğu, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisinin bulunmadığı bu sebeple mahkemece davada Asliye Hukuk Mahkemesinin görevli olması nedeniyle davanın görev yönünden dava şartı yokluğu nedeniyle usulden reddine karar verilmesi gerekirken işin esasına girilerek karar verilmesi yerinde olmadığından kamu düzenine aykırılık nedeniyle davalının istinaf başvuru talebinin kabulü ile HMK'nın 353/1.a.3 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, dosyanın mahkemesine gönderilmesine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 …
@@ -67,6 +67,8 @@ Esas sayılı dosyası ile başlatılan kambiyo senetlerine mahsus yolla icra ta
 Davalının istinaf başvuru talebinin KABULÜ ile; Konya .... Asliye Ticaret Mahkemesi'nin 17/07/2025 tarih, ... Esas - ... Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2026/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204129900)
 
 Davacı vekili dava dilekçesinde özetle; Türkiye İş Bankası Maltepe Şubesi ile Amasyalı Yapı İnşaat San. ve Tic. Ltd Şti. arasında 15.12.2009 tarihinde ... referans numarası ile 830.980,00.-TL için Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalanarak Krediler kullandırıldığını; davacı, eşi ... ve oğlu ...'nın söz konusu sözleşmeye kefil olarak imza attığını, faiz oranlarının tek haneli yıllık rakamlara düşmesi nedeniyle alacaklı bankanın borç muaccel olmadan kredilerin ivedi geri ödenmesini talep ettiğini, devamında müvekkiline ve diğer borçlulara Kartal 11.nci noterliğinin 27.08.2010 gün ... yevmiyeli numaralı ihtarnamesi ile Türkiye İş Bankasına olan borçların ödenmesini istediğini, alacaklı İş Bankasının kötü niyetli olduğunu, Kadıköy 2.
 
@@ -85,6 +87,8 @@ Hukuk Dairesi tarafından yargı yeri olarak Gebze Asliye Ticaret Mahkemesinin b
 
 ## Ankara BAM 22. HD 2026/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207846600)
+
 Davacı vekili Asliye Hukuk Mahkemesine hitaben düzenlediği dava dilekçesinde özetle; davalının müvekkilinin babası ... aleyhine icra takibi başlattığını, müvekkilinin babasının vefat etmesi üzerine müvekkilinin dosyaya mirasçı olarak eklenerek 29/03/2023 tarihli ödeme emrinin tebliğ edildiğini, ancak müvekkilinin bu tarihten önce 24/10/2022 tarihli mahkeme kararı ile süresinde mirası reddettiğini, borçtan sorumlu olmadığını ileri sürerek müvekkilinin takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -99,6 +103,8 @@ tarihli dilekçe ile görevsizlik kararı nedeniyle lehine vekalet ücreti veril
 
 ## Ankara BAM 22. HD 2026/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207845500)
+
 Davacılar vekili Asliye Hukuk Mahkemesine hitaben düzenlediği dava dilekçesinde özetle; davalının müvekkillerinin murisi ... aleyhine senede dayalı icra takibi başlattığını, takibin kesinleştiğini, haciz işlemlerinin uygulandığını, murisin hayatını kaybetmesi üzerine takibin mirasçı olan müvekkillerine yöneltildiğini, senede daha sonradan senedi geçerli kılmak için daktilo ile idari birimin eklendiğini, bedel kısmında rakamla "2.000" yazmasına rağmen metin kısmına haksız kazanç sağlamak amacıyla daktilo ile "ikiyüzbin" yazıldığını belirterek senet bedeli 2.000,00 TL, 0,37 TL işlemiş faiz, 0,60 TL komisyon olmak üzere 2.000,97 TL dışında kalan 198.969,03 TL takip borcundan dolayı müvekkillerinin borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiş, yargılama sırasında sunulan ıslah dilekçesi ile senedin düzenlenme tarihinin 15/01/2018 olduğu, murisin hükümlü olması nedeniyle 22/03/2016 tarihinden 24/07/2023 tahliye tarihine kadar kısıtlanmasına karar verilerek kendisine vasi atandığını öğrendiklerini, senedin keşide tarihi itibariyle murisin kısıtlı olması nedeniyle senedin geçerli olmadığını ileri sürerek müvekkillerinin takip nedeniyle borçlu
 olmadıklarının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -112,6 +118,8 @@ Ankara 45.Asliye Hukuk Mahkemesi'nin 21/10/2022 Tarih, 202/408 Esas, 2022/427 Ka
 Sulh Hukuk Mahkemesi'nin 22/03/2016 Tarih, 2015/1230 Esas, 2016/358 Karar sayılı dosyasında uzun süreli hükümlülük nedeniyle kısıtlanmasına karar verilerek kendisine vasi olarak ...'ün atandığı, murisin bihakkın tahliye tarihi 24/07/2023 olup 29/02/2020 tarihinde tahliye edilerek hapis halinin sona erdiği, murisin senet tanzim tarihi itibariyle kısıtlı olduğu ve vasi tarafından bonoya onay verildiğine dair delil ve savunma bulunmadığı gerekçesiyle davanın kabulüne, şartları oluşmadığından davacıların kötüniyet tazminatı isteminin reddine karar verilmiştir.
 
 ## İstanbul BAM 37. HD 2026/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202637200)
 
 Bakırköy 35.İş Mahkemesi Mahkemesince,"...davalı ile davacı arasında arlarında iş ilişkisi olup senet tarihi iş ilişkisi içerisinde düzenlense de, senedin iş ilişkisi ile alakalı olarak verilmediği, davacının kayınpederi ile davalının arkadaş olması sebebi ile davacının çalıştığı iş haricinde davalı ile araç alım satım ve borç para alışverişi bulunduğu ve senedin bunlara dair verildiği hususunda mahkememizce kanaat uyandığı, protokol altındaki imzanın davacıya ait olup olmadığının bu aşamada sonuca etki etmeyeceği, bu hali ile görev bakımından mahkememizin görevli olmadığı kambiyo senetlerine dayalı menfi tespit davalarında görevli mahkeme asliye ticaret mahkemesi olduğu anlaşıldığından görevsizlik kararı vermek gerekmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.
 
@@ -133,11 +141,15 @@ Davaya Antalya 3. Asliye Ticaret Mahkemesince bakılması gerektiği halde davan
 
 ## İstanbul BAM 37. HD 2026/364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197233600)
+
 İstanbul 3.Asliye Ticaret Mahkemesince,"...Hakim ve Savcılar Kurulu'nun 25/11/2021 tarihli ve 1232 sayılı kararı gereğince İstanbul 6. 7. 8. ve 9. Asliye Ticaret Mahkemeleri finans alanında ihtisas mahkemesi olarak görevlendirilmiştir. Huzurdaki davanın davacı ...tarafından diğer davacı...'ya iletilmek üzere takibe konu çekin... çalışanı ...'a teslim edildiği, ... tarafından söz konusu çekin kargoya verilmesinden sonra çekin kargodan çalınarak davalılar tarafından davacı şirketin imzası taklit edilerek cirolandığı ve davalı faktoring şirketi tarafından takibe konulduğundan bahisle menfi tespit davası olması ve Asliye Ticaret Mahkemelerine 29/08/2024 tarihinde tevzi edildiği, tevzi tarihi itibarıyla finans mahkemelerinin münhasıran görevli olduğu anlaşıldığından esasın kapatılarak dosyanın tevzi bürosuna gönderilmesine karar verilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.
 İstanbul 8.Asliye Ticaret Mahkemesince,"...Her ne kadar işbu davada davalılardan biri faktoring şirketi olsa da HSK'nın ilgili kararı gereği bu durum mahkememizi otomatikman görevli kılmayacağı, kaldı ki dava konusu uyuşmazlığın dava dilekçesine dikkat edildiğinde faktoring sözleşmesinden kaynaklı olmadığı, dosya kapsamına göre faktoring sözleşmemesinin davalı ... ile davalı ... ... şirketi arasında akdedildiği, davacıların faktoring sözleşmesinin tarafı olmadığı, davacılar iddiasının dava konusu çekin çalınarak 3. kişiler tarafından imza ve ciro edilmek suretiyle davalı ... ... şirketi tarafından davalı Faktoring şirketine ciro edilmek suretiyle faktoring ilişkisine konu edildiği, kendilerinin bu ilişkiye taraf olmadığı, davacıların iddiasının menfi tespite yönelik olduğu anlaşılmakla mahkememizin görevsizliğine, davanın görev nedeniyle usulden reddine karar vermek gerekmiştir. Diğer yandan aynı konuda İstanbul 3.
 Asliye Ticaret Mahkemesince verilen ve kanun yolu incelemesinden geçmeden kesinleşen görevsizlik kararı bulunduğundan oluşan olumsuz görev uyuşmazlığı karşısında aşağıdaki şekilde hüküm kurularak yargılama sonuçlandırılmıştır..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2026/359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197236400)
 
 Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkında Kanun'dan, kaynaklanan ve Asliye ticaret Mahkemesinin görev alanına giren ticari davalara ve ticari nitelikteki çekişmesiz yargı kapsamında gelecek işlere; İstanbul Adliyesi için 6,7,8 ve 9 numaralı Asliye Ticaret Mahkemelerinin bakmasına, bu kapsamda görülmekte olan dava ve işlerin iş bölümüne dayanılarak mezkur mahkemelere gönderilmemesine, 15/12/2021 tarihinden itibaren gelecek yeni dava ve işlerin ise anılan ihtisas mahkemelerine tevzi edilmesine karar verildiği anlaşıldığından HSK'nın anılan ilke kararı uyarınca dosyanın Finans Mahkemeleri sıfatıyla bakılmak üzere 6,7,8 ve 9 numaralı Asliye Ticaret Mahkemelerinden birine tevzi olunması için İstanbul Hukuk Mahkemeleri Tevzi Bürosu’na gönderilmesine..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul 6.Asliye Ticaret Mahkemesince,"...gönderme kararında belirtilen gerekçenin dava dilekçesi içeriği ile bağdaşmadığı, zira davacının faktoring sözleşmesine taraf olmadığı,faktoring sözleşmesinin dava dışı ...LTD.ŞTİ'nin .... LTD.ŞTİ. ile dava dışı ...
 Anonim Şirketi arasında kurulduğu ve nispilik ilkesi mucibince ancak taraflar arasında hüküm ve sonuç doğurabileceği, yalnızca taraflardan birinin Faktoring Şirketi olmasının anılan HSK kararı gereği Finans Mahkemelerini görevli kılmayacağı, İstanbul 5. Asliye Ticaret Mahkemesinin 2025/600 Esas 2025/788 Karar sayılı dosyasında verilen ihtiyati tedbir kararı hakkında yapılan istinaf incelemesi neticesinde İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesinin 12/11/2025 tarihli, 2025/1296 Esas ve 2025/1417 Karar numaralı ilamında huzurdaki davaya finans mahkemesi sıfatıyla bakılması gerektiğine dair bir değerlendirme yapılmadığı bu hususun taraflarca ileri süsülmese dahi kamu düzeninden olması sebebiyle istinaf merci tarafından resen değerlendirildiği, bu durumun da huzurdaki davanın finans mahkemesi sıfatıyla bakılması gereken davalardan olmadığı hususunu sabit hale getirdiği, dava konusu uyuşmazlığın davaya konu icra takibine dayanak çek üzerinde davacı firmanın yetkilisine atfen atılı bulunan imzanın ve yazıların davacının eli ürünü olup olmadığı, davacının takip dayanağı çek sebebiyle davalıya borcu bulunup bulunmadığı ve bulunuyor ise miktarı noktalarında toplanmaktadır.
@@ -161,6 +173,8 @@ Karşı tarafın istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195225600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili tarafından İstanbul .. İcra Müdürlüğü'nün ... E.(Eski İstanbul .......
 
 …
@@ -178,6 +192,8 @@ Yine, farklı bir şirket tarafından davalı iflas idaresi aleyhine açılan be
 
 ## İstanbul BAM 44. HD 2026/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194020800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili aleyhine İstanbul 35. İcra Dairesinin... Esas sayılı dosyasından kambiyo senetlerine özgü icra takibi başlatıldığını, müvekkilinin icra ödeme emrinden 09/08/2022 tarihinde TK.
 
 …
@@ -191,6 +207,8 @@ Maddeye göre, davalı aleyhine 1/2 (vekalet ücretine) 22.500 TL, vekalet ücre
 İstanbul 2. Asliye Ticaret Mahkemesi'nin 03/05/2023 tarih, 2022/668 E., 2023/394 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 12. HD 2026/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191042900)
 
 Didim (Yenihisar) Asliye Hukuk Mahkemesi’nin 20/12/2024 tarihli, 2024/110 Esas ve 2024/80 Karar sayılı kararı ile, davacı ve davalının tacir sıfatına haiz oldukları, her iki tarafın da ticari işletmesiyle ilgili bir husustan kaynaklanan bu davanın Türk Ticaret Kanunu’nun 4. maddesi uyarınca nispi ticari dava niteliğinde bulunduğu, açıklanan gerekçelerle bonoya dayalı alacağın menfi tespitine ilişkin davanın (hem mutlak hem nispi) ticari nitelikte olduğuna karar verilerek görevsizlik kararı verildiği ve bu kararın istinaf edilmeksizin kesinleştiği anlaşılmıştır.
 

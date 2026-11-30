@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184648600)
+
 POS hesaplarındaki hak ve alacakların temlikine ilişkin sözleşmelerin ve Beyoğlu 43. Noterliğinin 02.05.2018 tarihli ...
 Y sayılı işlemi ile onaylanan temliknamenin hükümsüzlüğünün tespiti taleplerinin reddine, 2-Dava dışı ...'ın şahsi kefaletinden kaynaklı bir sorumluluğunun kalmadığının tespiti talebinin aktif husumet ehliyeti bulunmadığından reddine, 3-Konusu kalmayan ipoteğin fekki talebi hakkında karar verilmesine yer olmadığına, 4-Menfi tespit davasından istirdat davasına dönüşen davada, istirdat talebinin kabulü ile 2.856.143,97 Euro asıl alacak, 20.04.2020 tarihine kadar işlemiş 282.966,00 Euro temerrüt faizi olmak üzere toplam 3.139.107,97 Euro alacağın, asıl alacak bölümüne 20.04.2020 tarihinden itibaren işletilecek ve 3095 sayılı kanunun 4/a maddesi uyarınca hesaplanacak temerrüt faizi ile birlikte davalıdan alınıp davacıya verilmesine, 5-Davacının yasal koşulları oluşmayan kötü niyet tazminatı talebinin reddine,6-Hüküm altına alınan istirdat miktarının dava tarihindeki kur karşılığı üzerinden Harçlar Kanunu I Sayılı Tarife uyarınca hesaplanan 1.162.696,45 TL nispi karar ve ilam harcından, peşin ve tamamlama harcı olarak alınan toplam 539.530,79 TL harcın mahsubu ile bakiye 623.165,66 TL nispi karar ve ilam harcının davalıdan tahsiline, Hazineye gelir kaydına,7-Davacı tarafından yatırılan
 toplam 573.721,69 TL harç giderinin davalıdan alınarak davacıya verilmesine, 8-Davacı, kendisini avukatla temsil ettirdiğinden, hüküm altına alınan istirdat tutarı üzerinden karar tarihinde yürürlükte bulunan A.A.Ü.T.'ne göre hesaplanan 1.210.417,64 TL nispi vekalet ücretinin davalıdan alınıp davacıya verilmesine,9-Davacı kendisini avukatla temsil ettirdiğinden, HMK'nın 331/1 ve karar tarihinde yürürlükte bulunan A.A.Ü.T.'ne göre ve harçlandırılan ipotek bedeli üzerinden hesaplanan 1.256.000,00 TL nispi vekalet ücretinin davalıdan alınıp davacıya verilmesine,10-Davalı kendisini avukatla temsil ettirdiğinden, reddedilen temliknamelerin iptali talebi bakımından A.A.Ü.T.'ne göre hesaplanan 102.037,31 TL nispi avukatlık ücretinin davacıdan alınıp davalıya verilmesine, 11-Davacı tarafından harç dışında yapılan 97.098,51 TL yargılama giderinin, davadaki haklılık oranlarına göre takdiren belirlenen 85.000,00 TL'lik bölümünün davalıdan alınıp davacıya verilmesine; bakiye kısmın davacı üzerinde bırakılmasına, 12-Davalı tarafından yapılan 1.970,00 TL yargılama giderinin, davadaki haklılık oranlarına göre takdiren belirlenen 470,00 TL'lik bölümünün davacıdan alınıp davalıya verilmesine;
@@ -29,7 +31,9 @@ bakiye kısmın davalı üzerinde bırakılmasına,13-Taraflarca yatırılan ve 
 
 ## Sakarya BAM 7. HD 2025/1730 K.
 
-Davalı vekili cevap dilekçesinde özetle; senedin teminat senedi olmadığını, davacının iddialarının soyut olduğunu, 09/03/2021 tarihli 8.000,00 TL bedelli ödemenin dekontunda "Nadir Bilmez ile olan senet bedeli" açıklaması bulunduğunu, ayrıca teminat senedi için ödeme yapmış olmanın teminat senedinin mantığına aykırı olup davacının bu iddiayı kendi kendine çürüttüğünü, müvekkilinin davalıya verdiği bütün veresiye akaryakıtlar için senet alabilmiş olmadığını, yapılan ödemenin Temmuz 2020 öncesinde verilen akaryakıt bedellerine ilişkin olduğunu beyan ederek, davanın reddine ve kötü niyet tazminatına hükmedilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177574200)
+
+Davalı vekili cevap dilekçesinde özetle; senedin teminat senedi olmadığını, davacının iddialarının soyut olduğunu, 09/03/2021 tarihli 8.000,00 TL bedelli ödemenin dekontunda "... ile olan senet bedeli" açıklaması bulunduğunu, ayrıca teminat senedi için ödeme yapmış olmanın teminat senedinin mantığına aykırı olup davacının bu iddiayı kendi kendine çürüttüğünü, müvekkilinin davalıya verdiği bütün veresiye akaryakıtlar için senet alabilmiş olmadığını, yapılan ödemenin Temmuz 2020 öncesinde verilen akaryakıt bedellerine ilişkin olduğunu beyan ederek, davanın reddine ve kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
 
@@ -45,6 +49,8 @@ borcunu haciz tehdidi altında ödemiş; davalı, davacı müvekkilden sözde al
 Dosyanın incelenmesinde; Davacı Kocaeli İcra Müdürlüğünün 2021/94506 esas sayılı dosyasına konu edilen 07/07/2020 keşide tarihli 30/04/2021 vade tarihli bonoya ilişkin borçlu olmadığının tespiti, söz konusu senedin davalıdan alınacak akaryakıt bedellerinin teminatı olarak düzenlendiği, davalı tarafından bunun bilinmesine rağmen eldeki davanın açıldığı, icra takibinden sonra borcun ödenmesinden kaynaklı davanın istirdat davasına dönüştüğü, Mahkemece 8.000,00 TL yönünden davanın kabulüne karar verildiği, kararın davacı tarafından istinaf edildiği görülmektedir.
 
 ## Ankara BAM 22. HD 2025/1694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189490600)
 
 Davalı vekili, takibe konu çekin, çekte cirosu bulunan ... Enerji Taah.
 
@@ -86,6 +92,8 @@ c)Ereğli İcra Müdürlüğünün ... esas sayılı takip dosyası yönünden a
 
 ## İstanbul BAM 14. HD 2025/1514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178181800)
+
 Davacı vekili, dava dilekçesinde özetle; 18.05.2019 tarihinde davalı ile bir adet ... model forklift aracın satışı konusunda anlaşmaya varıldığını, anlaşma gereğinca keşidecisi ... olan ...
 
 …
@@ -102,6 +110,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 hükmü uyarınca 
 
 ## İstanbul BAM 16. HD 2025/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183579600)
+
 Davalı ... Vekili cevap dilekçesinde özetle; Davanın, davacı ... ... yönünden husumetten reddi gerektiğini, davacı ... ...'ın çeki keşide ederek diğer davacıya verdiğini yani ciro ettiğini çek üzerinde tüm tasarrufunu kaybettiğini, söz konusu çeklerin müvekkili şirket tarafından çalındığı iddiasının gerçeği yansıtmadığını, müvekkilinin çekleri fatura, irsaliye ve cari ilişki kapsamında ...'ndan aldığını, müvekkilinin çeklerinin kayıp yada çalıntı olduğunu bilmesinin mümkün olmadığını, müvekkilinin çeklerin yasal hamili olduğunu beyanla haksız davanın reddini talep etmiştir.
 
 İLK DERECE MAHKEMESİNİN KARARI:"...Kambiyo senetleri illetten mücerret olup çeki elinde bulunduran son hamil olan davalının çeki ne şekilde iktisap ettiği,çeki önceki cirantadan hangi ticari ilişkiye istinaden iktisap ettiği konusunda herhangi bir ispat yükümlülüğü bulunmamaktadır.Aksine ,borcun lehdara karşı ifa edildiğini ileri süren keşidecinin iş bu iddiası şahsi defi olup yalnızca doğrudan ilişkide bulunanlara karşı ileri sürülebilirler.Eldeki dosyaya konu çekte araya birden çok cirantanın girmesi akabinde çeki elinde bulunduran sonraki ciranta olan davalıya karşı şahsi defilerin ileri sürülebilmesi TTK 659/2 ve 825/2.maddeleri uyarınca bilerek borçlunun zararına hareket etme şartına bağlıdır.İŞ bu hususta ispat külfeti davacı üzerinde olup bu yönde de herhangi bir ispat faaliyetinin gerçekleşmediği görülmüştür.Davacılardan lehdar olarak yer alan şirketin cirosu olan çek arkasındaki ilk ciroda yer alan imzanın şirket yetkilisine ait olduğu ve şahsi defi ileri süren keşideci olan davacı ... ...'ın ise bilerek aleyhine hareket edildiği ve çekin bedelsiz olduğu iddiasını ispat edememesi üzerine davanın reddine karar verilmiştir.
@@ -113,6 +123,8 @@ Her ne kadar davanın reddine karar verilmiş ise de dava sırasında yapılan �
 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacılar vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2025/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180628400)
 
 Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı iş sahibi, davalı yüklenicidir.Davacı; davalı ile konvayör bant alımı, kurulumu ve devreye alma işlerine ilişkin dava dışı üçüncü şirkete teslim edilmek üzere ortak imalat için şifaen sözleşme yapmıştır.Davacının, İstanbul Anadolu 8. Asliye Ticaret Mahkemesi 2025/555 Esas sayılı dosyasında İstanbul Anadolu 19. İcra Müdürlüğünün ... Esas sayılı dosyasına konu takip dayanağı faturalara ilişkin menfi tespit davası açtığı ve davanın derdest olduğu, derdest olan işbu dosyada dairemizin 16.10.2025 tarihli 2025/1498 Esas, 2025/1132 Karar sayılı ilamı ile ilk derece mahkemesince verilen 12.09.2025 tarihli ara kararın İİK 72/3 uyarınca kaldırılarak icra veznesindeki paranın alacaklıya ödenmemesi yönünde karar verildiği, fakat dava devam ederken İstanbul Anadolu 19. İcra Müdürlüğünden gelen müzekkere cevabına göre icra veznesindeki paranın 17.09.2025 ve 22.09.2025 tarihlerinde alacaklıya icra dosyasından ödeme yapıldığı, bu sebeple eldeki davanın istirdat davasına dönüştüğü, istinafa konu İstanbul Anadolu 13.
 Asliye Ticaret Mahkemesinin 27.06.2025 tarihli 2025/792 Esas, 2025/791 Karar sayılı değişik iş dosyasındaki icra takibine konu faturaların yukarıda zikredilen ilamdaki faturalar ile aynı olduğu, icra veznesindeki paranın halihazırda alacaklıya ödendiği görülmekle davacı istinafının konusuz kaldığı anlaşılmıştır.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamında, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
@@ -141,6 +153,8 @@ Davacılar vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusu
 
 ## İstanbul BAM 53. HD 2025/1064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188490600)
+
 Davalı vekili cevap dilekçesinde özetle, taraflar arasındaki ilişkinin kaynağının 01/02/2015 tarihli sözleşme olmayıp iş ilişkisinin asıl başlangıç noktasının 04/06/2014 tarihli sözleşme olduğunu, davacının bu sözleşmeden bahsetmemesinin sebebinin söz konusu ilk sözleşmedeki edimlerini yerine getirmemesi olduğunu, 04/06/2014 tarihinde Malkara İçme Suyu Hattı projesi kapsamında gerçekleşecek işler için iş bedelinin 270.000,00 TL artı KDV olarak kararlaştırıldığını ve davacının müvekkiline 240.000,00 TL tutarında çekler verdiğini, müvekkilinin de işe başladığını ancak davacı hakkında iflas ertelenmesi kararı alındığından vadesi gelen çeklerin hiçbirinin ödenmediğini, taraflar arasında yapılan görüşmeler sonrasında bu defa aynı iş için 01/02/2015 tarihinde yeni bir sözleşme yapıldığını müvekkiline de 40.000,00 TL nakit ile birlikte keşidecisi ... olan İş bankasına ait 30/05/2015 ve 30/06/2015 vade tarihli her biri 60.000,00 TL bedelli çekler verildiğini müvekkilinin üstelendiği işe devam etmesine rağmen çeklerin vadesi geldiğinde ödenemeyeceğinin belirtilmesi üzerine çeklerin bankaya ibraz edilmeyip davacıya iade edilip bu defa keşidecisi ...
 
 …
@@ -163,7 +177,7 @@ Davalı vekili cevap dilekçesi ile; davacı iddialarını kabul etmediklerini, 
 
 …
 
-Mahkemece, iddia, savunma, toplanan deliller uyarınca; alınan grafolog bilirkişi raporunda "bankacılık hizmetleri sözleşmesi” başlıklı belge aslı üzerinde bulunan "müşteri/yetkili imzası" bölümünde “sedat kaya" adına atfen atılı bulunan imzaların, Sedat Kaya'nın eli ürünü olduğu, bankacı bilirkişi tarafından tanzim edilen 26/10/2021 tarihli ek raporda özetle; davacı ...'nın; 27/07/2018 dava tarihi itibariyle toplam borç tutarının 573.947,64 TL, 14/01/2019 taşınmazların satış tarihi itibariyle borcunun, 603.573,39 TL olduğunun bildirildiği, bilirkişiler tarafından tanzim edilen kök ve ek raporlarda davaya konu hususlar gerekçeli, ayrıntılı olarak açıklanmış, raporların mahkemece hükme esas alınmaya yeterli olduğu kanaatine varılarak, davacının, ilgili icra dosyasına dayalı olarak davalı tarafa borcunun devam ettiği/borçlu olduğu tespit edilmekle birlikte davanın reddine, yasal şartları oluşmadığından davalı tarafın kötüniyet tazminatı talebinin reddine karar verilmiştir.
+Mahkemece, iddia, savunma, toplanan deliller uyarınca; alınan grafolog bilirkişi raporunda "bankacılık hizmetleri sözleşmesi” başlıklı belge aslı üzerinde bulunan "müşteri/yetkili imzası" bölümünde “sedat kaya" adına atfen atılı bulunan imzaların, ...'nın eli ürünü olduğu, bankacı bilirkişi tarafından tanzim edilen 26/10/2021 tarihli ek raporda özetle; davacı ...'nın; 27/07/2018 dava tarihi itibariyle toplam borç tutarının 573.947,64 TL, 14/01/2019 taşınmazların satış tarihi itibariyle borcunun, 603.573,39 TL olduğunun bildirildiği, bilirkişiler tarafından tanzim edilen kök ve ek raporlarda davaya konu hususlar gerekçeli, ayrıntılı olarak açıklanmış, raporların mahkemece hükme esas alınmaya yeterli olduğu kanaatine varılarak, davacının, ilgili icra dosyasına dayalı olarak davalı tarafa borcunun devam ettiği/borçlu olduğu tespit edilmekle birlikte davanın reddine, yasal şartları oluşmadığından davalı tarafın kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
 

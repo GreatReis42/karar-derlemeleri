@@ -57,6 +57,8 @@ Davacı alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının
 
 ## Yargıtay HGK 2025/712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200892500)
+
 Alacaklı tarafından başlatılan kambiyo senedine özgü ilamsız takipte, borçlunun meskeniyet şikayetinde bulunarak, haczin kaldırılmasına karar verilmesini talep ettiği, İlk Derece Mahkemesince, şikayetin kısmen kabulü ile dava konusu mesken niteliğindeki taşınmazın 106.419,00 TL'den aşağı olmamak üzere satılmasına, bu bedelin şikayetçi borçluya haline münasip bir ev alması için verilmesine, satıştan arta kalan miktarının alacaklıya ödenmesine karar verildiği, taraflarca istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince alacaklının istinaf başvurusunun esastan reddine, borçlunun istinaf başvurusunun kabulü ile taşınmazın karar tarihine yakın tarih itibariyle belirlenen 1.000.000,00 TL 'den aşağı olmamak üzere satılmasına, bu bedelin şikayetçi borçluya haline münasip bir ev alması için verilmesine, satıştan arta kalan miktarının hak sahiplerine ödenmesine karar verildiği, kararın taraflarca temyiz edildiği anlaşılmıştır.
 
 …
@@ -65,9 +67,13 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2025/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200915000)
+
 Kambiyo senetlerine mahsus haciz yoluyla icra takibine karşı borçlunun icra mahkemesine başvurusunda, sair itirazlarının yanı sıra takibe konu üç adet çekteki imzaya itiraz ettiği, İlk Derece Mahkemesince imzaya ve borca itirazın reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun kısmen kabulü ile mahkeme kararının kaldırılmasına, sair itirazlarının reddine, toplam 257,05 TL işlemiş faiz bakımından takibin kısmen iptaline karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 ## Yargıtay HGK 2025/387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163282300)
 
 Başka bir anlatımla bir davada (itiraz veya şikâyette) tarafların temyiz yoluna başvurabilmeleri için öncelikle o davanın (itiraz veya şikâyetin) usul hukuku kuralları çerçevesinde temyizi olanaklı bulunan bir kararla sonuçlandırılmış olması gerekeceği çok açıktır. Eş söyleyişle henüz temyizi olanaklı bir nihai karara bağlanmamış olan bir davada (itiraz veya şikâyette), tarafların temyiz hakkının varlığından söz edilemez. Temyiz hakkı, gerekçesi veya sonucu itibarıyla o hakka sahip tarafın/tarafların aleyhine sonuçlar doğuran ve usul hukuku kurallarının temyizine olanak tanıdığı bir kararın verildiği tarihte doğar. Davanın (itiraz veya şikâyetin) daha önceki aşamalarında böyle bir hak doğmuş olamayacağına göre, bir mahkeme kararının temyiz edilip edilemeyeceği belirlenirken temyiz hakkının doğduğu (kararın verildiği) tarihteki hukuksal durum esas alınmalı, karar tarihinde yürürlükte bulunan kanun hükmü temyiz sınırı yönünden hangi düzenlemeyi içeriyor ise ona bağlı kalınmalıdır.
 Buradaki "karar" teriminin, mahkemenin Özel Daire bozmasına karşı verdiği direnme kararını da kapsayacağında duraksamaya yer yoktur (Hukuk Genel Kurulunun 23.02.2005 tarihli ve 2005/13-32 Esas, 2005/85 Karar ile 16.03.2005 tarihli ve 2005/21-131 Esas, 2005/140 Karar sayılı kararları).
@@ -78,9 +84,13 @@ Alacaklı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesine v
 
 ## Yargıtay HGK 2025/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157382400)
+
 İcra mahkemesi kararları aleyhine işlemleri uzatmak gibi kötüniyetle istinaf yoluna başvurulduğu anlaşılır ise İİK'nın 363/2. maddesinin göndermesi ile HMK'nın 351. maddesi uygulanır. Bu hüküm İİK'nın 363/3. maddesi uyarınca kesin bir (istinaf yolu kapalı olan) karara karşı istinaf yoluna başvuranlar içinde uygulanır.
 
 ## Yargıtay HGK 2025/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157255300)
 
 "... Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde şikayetçi borçlunun icra mahkemesine başvurusunda imzaya ve borca itirazlarını ileri sürerek takibin durdurulmasını talep ettiği, İlk Derece Mahkemesince davanın reddine ve borçlu aleyhine tazminata karar verildiği, borçlu tarafından karara karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince; borçlunun istinaf nedenleri yerinde görülmemekle birlikte, icra inkâr tazminatının, asıl alacağın icra takip tarihindeki TL karşılığı üzerinden hükmedilmesi gerektiğinden bahisle İlk Derece Mahkemesinin kararının kaldırılmasına, davanın reddine, alacağın takip tarihindeki kur üzerinde hesaplanan TL karşılığının yüzde yirmisi oranında tazminatın davacı borçludan alınarak davalı alacaklıya verilmesine karar verildiği anlaşılmıştır …
 
@@ -89,6 +99,8 @@ Alacaklı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesine v
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı İİK'nın 5311 sayılı Kanun ile değişik 364/2. maddesinin göndermesiyle uygulanması gereken HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131862500)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; meskeniyet şikâyetinde bulunulabilmesi için şikâyet tarihi itibarıyla hukuken geçerli bir haczin varlığı şart olduğu gibi haczin yargılama süresince de ayakta kalması gerektiği, bu nedenle borçlunun haczedilmezlik şikâyetinde bulunması üzerine öncelikle ve mahkemece resen 2004 sayılı Kanun’un 106 ve 110. maddeleri uyarınca haczin düşüp düşmediğinin belirlenmesi gerektiği, 2004 sayılı Kanun’un 363/son maddesi uyarınca istinaf yoluna başvurulmasının satıştan başka icra işlemlerini durdurmayacağı, buna göre takibe yönelik itiraz ve şikâyetler hakkında verilen icra mahkemesi kararları kesinleşmeden satışa gidilemeyeceği, bu hususun mahkemece de resen dikkate alınması gerektiği, şikâyet konusu taşınmaz üzerine 06.08.2021 tarihinde haciz konulduğu, haciz tarihi itibarıyla 2004 sayılı Kanun’un 106. maddesinin yürürlükte olan hükmü uyarınca satış isteme süresinin bir yıl olduğu, şikâyet tarihi olan 06.08.2021 itibarıyla haczin ayakta ve geçerli olduğu, İlk Derece Mahkemesinin karar tarihi olan 03.02.2022 tarihi ve kararın istinaf tarihi olan 11.02.2022 tarihi itibarıyla da bir yıllık sürenin dolmadığı, borçlunun
 talep konusunun şikâyet olması sebebiyle ilgili dosyaya ilişkin istinaf incelemesinin 2004 sayılı Kanun’un 363/son maddesi uyarınca satış işlemlerini kendiliğinden durduracağı, satış işlemlerinin yasa gereği veya mahkeme kararı gereği durduğu durumlarda alacaklının satış talebinde bulunmasının da beklenemeyeceği, buna göre istinaf tarihi olan 11.02.2022 tarihi itibarıyla haczin ayakta olduğu gerekçesiyle direnme kararı verilmiştir.

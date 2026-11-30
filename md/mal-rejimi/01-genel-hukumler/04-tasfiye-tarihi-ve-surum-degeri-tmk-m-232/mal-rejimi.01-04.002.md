@@ -24,7 +24,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481275100)
 
-Diğer yandan, 06 R 9938 plakalı aracın sürüm değeri belirlenmeden, internet araştırması ile yetinilerek, buna değer verilerek karar verilmiş olması doğru görülmemiştir. Mahkemece makine mühendisi bilirkişi marifetiyle söz konusu aracın mal rejiminin sona erdiği andaki durum ve nitelik tespiti yapılarak, tasfiye tarihindeki değeri belirlendikten sonra tarafların kazanılmış hakları ve talep miktarı da gözetilerek hasıl olacak sonuca göre karar verilmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi doğru değildir.
+Diğer yandan, ... plakalı aracın sürüm değeri belirlenmeden, internet araştırması ile yetinilerek, buna değer verilerek karar verilmiş olması doğru görülmemiştir. Mahkemece makine mühendisi bilirkişi marifetiyle söz konusu aracın mal rejiminin sona erdiği andaki durum ve nitelik tespiti yapılarak, tasfiye tarihindeki değeri belirlendikten sonra tarafların kazanılmış hakları ve talep miktarı da gözetilerek hasıl olacak sonuca göre karar verilmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 8. HD 2018/20342 K.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2023/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867789400)
+
 Davalı vekilinin cevap dilekçesinde özetle; davalının yerleşim yerinin Gebze olması sebebiyle yetki itirazında bulunduklarını, davacı şirketin vadeli çekleri ile birlikte sipariş verdiği, davalı şirketin ürünleri teslim ettiğini, 2019 yılında davacı şirketin ekonomik krize girerek siparişleri iptali yoluna gittiğini, davacı şirketin en son 19.12.2018 tarihinde yazılı sipariş verdiğini ve bu siparişine konu ürünlerin teslim edildiğini, davacı şirketin bu tarihten sonra ileri vadeli çeklerini vermesine rağmen siparişini göndermediğini, taraflar arasındaki ihtilafın ise bu sebepten kaynaklandığını, davacı şirketin Beşiktaş 17.Noterliğinin 21.03.2019 tarih ve .... yevmiye nolu ihtarnamesi ile 5 adet çekten kaynaklı ürün siparişlerinin gönderilmediği gerekçesiyle ihtarname gönderildiğini, bu ihtarnameye karşı Kartal 15.Noterliğinin 27.03.2019 tarih ve .... yevmiye nolu ihtarnamesi ile siparişlerin davalı şirkete ulaşmadığı, sipariş verilmişse buna ilişkin belge gönderilmesinin istendiğini, dava konusu 01.12.2018 tarihli ve 31.500 TL bedelli çekin davacı şirkete 21.12.2018 tarihinde iade edildiği, 23.03.2019 ve 26.04.2019 vadeli 30.000'er bedelli çeklerin davalıya ödendiğini, 11.05.2019
 ve 15.06.2019 vadeli ve 17.500 TL bedelli çekler yönünden ise feragat edilmiş olması nedeniyle hükümsüz olduğunu, davacı taraf çek ile ödemesini yapmış olduğu ürünlerin siparişini vermediği ve teslim almak istememiş olması sebebi ile davalı tarafın ticari kar kaybının mevcut olduğunu beyanla haksız davanın reddi ile davacı tarafın %20 kötü niyet tazminatına mahkum edilmesini savunduğu anlaşılmıştır.
 
@@ -36,6 +38,8 @@ her ne kadar davalı tarafça davacının ürün siparişinde bulunmaması sebeb
 
 ## İstanbul BAM 43. HD 2023/155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871726900)
+
 …
 
 : Asıl dava, ticari satım sözleşmesi nedeniyle faturadan kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali; birleşen dava ise teslim edilmeyen mallara ilişkin faturalar nedeniyle borçlu olunmadığının tespiti(menfi tespit) davasıdır.İstinafa gelen uyuşmazlık temelde, faturalara konu malların teslim edilip edilmediği ve davacının alacaklı olup olmadığı noktasındadır.Davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında, ".fatura alacağı" sebebine dayalı olarak 39.697,44 TL asıl alacak ve 9,79 TL işlemiş faizinin tahsili istemiyle 05/10/2020 tarihli takip talebi ile ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki asıl dava; İİK'nın 72/1. Maddesi uyarınca borçlu olunmadığının tespiti istemiyle birleşen dava açılmıştır.Mahkemece uyuşmazlığın çözümü için tarafların ticari defterlerinin incelenmesine karar verilmiştir.6100 sayılı Hukuk Muhakemeleri Kanunu(HMK)'nun 222.
@@ -46,6 +50,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davalı/birleşen dosya davacısı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca asıl ve birleşen dosya yönünden ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877005400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin iddia edildiği gibi protokole konu teminat niteliğindeki taşınmazı satıp paraya çevirmediğini, protokole konu 40 adet taşınmazdan ... ilçesi, ... mevki ... ada, ... parsel ...,..., ..., ... nolu 4 adet villa niteliğindeki taşınmazın 31/05/2011 tarihinde ... ilçesi ... mevkinde bulunan 18 adet taşınmazın ise 27/06/2011 tarihinde ...'ın gösterdiği kişilere tapu devrinin gerçekleştirildiğini, davacıların kararlaştırılan ödeme planına uymadığını taşınmazların bedelini ödemediğini, 20/07/2011 tarihli 550.000-TL bedelli, 20/08/2011 tarihli 550.000-TL bedelli çeklerin ödenmemesi üzerine davacıya ihtar gönderildiğini ve bu çeklerin icra takibine konulduğunu, ancak çek bedellerinin ödendiği iddiasının gerçek dışı olduğunu, bu çeklerle ilgili yapılan bir ödeme bulunmadığını, çeklerin tahsili amacıyla İzmir barosu avukatlarından Av...., Av.... ve Av. ...'a vekaletname verilmiş olduğunu, söz konusu takiplerin başlatıldığını, ancak daha sonra icra dairesinde tesadüfen müvekkili şirkete hiçbir ödeme yapılmamasına rağmen vekillerince takiplerden feragat edildiğini öğrendiklerini, bu durum karşısında avukatların azledildiğini, avukatlar
 hakkında İzmir CBS'ye şikayette bulunulduğunu, paraya çevrildiği iddia edilen ve sözleşmede teminat olarak verilen taşınmazın devredilmediğini, ... tarafından daha sonra taşınmazın teminat vasfıyla adına kaydedildiği şirket müdürü ... aleyhine Çeşme ASHM'nin 2011/412 esas sayılı tapu iptali ve tescil davası açıldığını ileri sürerek davanın reddine %40'dan aşağı olmamak üzere inkar tazminatına karar verilmesini talep ve dava etmiştir.
@@ -69,6 +75,8 @@ Belirtilen nedenlerle, davacılar vekilinin istinaf itirazının kabulü ile, il
 
 ## İstanbul BAM 43. HD 2023/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867072800)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...davacı ile davalı arasında 11/02/2017 tarihli 29.865,37 TL borç bakiyesinde mutabık olduklarını teyit eden mutabakat mektubu olduğu, 173 nolu Vergi Usul Kanunu Genel Tebliğine göre toptancı davalının faturalı irsaliyede her iki firma bilgilerine yer vererek müşterisi davacının talep ettiği malları davacının dava dışı müşterisine (...) gönderilmesini talep edebileceği, somut olayda davalının davacıya kesmiş olduğu faturaların bu usule göre (her iki alıcı bildirilerek) düzenlenmiş olduğu davacı ile dava dışı ... Ticaret ve İş makineleri LTD.
 
 …
@@ -89,6 +97,8 @@ Bu açıklamalardan sonra dosya kapsamı, mevcut delil durumu ve ileri sürülen
 
 ## Gaziantep BAM 11. HD 2022/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817181300)
+
 Diyarbakır 9. Asliye Hukuk Mahkemesince 2017/902 E. 2019/8 K.
 Sayılı ilamıyla; fatura konusu malların davacıya teslimine ilişkin dosyaya delil sunulmadığı, tarafların ticari defterleri üzerinde yapılan incelemede de dava konusu edilen faturalardan 3 tanesinin davacının ticari defterlerinde kayıtlı olmadığı, kaldı ki bahsi geçen 3 adet faturanın (......) davacının ticari defterlerinde kayıtlı olduğu kabul edilse dahi faturaların kapalı fatura olarak düzenlenmesi nedeni ile bedellerinin ödendiğinin karine olarak kabulü gerektiği, dava konusu olan 1 adet faturanın (.....) davacının ticari defterlerinde kayıtlı olduğu bilirkişi incelemesinden anlaşılmış ise de bu faturanın da kapalı fatura olarak düzenlendiği, bu durumda bu fatura yönünden de ispat yükünün yine davalı alacaklı üzerinde olduğu, fatura düzenlenmesi ve dayanağı kanıtlanamayan faturaların davalının ticari defterlerinde kayıtlı olması ve faturaya itiraz edilmemiş olmasının tek başına akdi ilişkinin kanıtı olamayacağı, davalının yemin deliline dayandığı hususu da nazara alınarak kendisine 25/01/2019 tarihli celsede karşı tarafa yemin teklif etme hakkı olduğunun hatırlatılmakla yemin teklif etmeyeceklerini beyan ettikleri anlaşılmış olup, davanın kabulü ile .....
 İcra Müdürlüğünün .... esas sayılı dosyasında takibe konu borcun 5.433,56 TL'lik kısmı yönünden davalıya borçlu olmadığının tespitine, .......İcra Müdürlüğünün .... esas sayılı dosyasında icra tehditi altında davalı tarafa ödenen 76.993,26 TL'nin davalıdan alınarak davacıya verilmesine karar verilmiş, kapalı faturalara dayalı olarak takip başlatılmasının davalının kötü niyetli olduğunu göstermeyeceğinden kötü niyet tazminatına hükmedilmesine yer olmadığına karar verilmiştir. Hüküm davalı tarafından istinaf edilmiştir.
@@ -98,6 +108,8 @@ Sayılı ilamıyla; fatura konusu malların davacıya teslimine ilişkin dosyaya
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/1475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870236600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Söz konusu icra takip dosyaları ve tüm dosya kapsamındaki delillerden; davacıların iddia ettiği gibi taraflar arasında sözleşme ilişkisi olduğu, davacıların davalıya 12 adet bono teslim ettiği, davalının sözleşmeden kaynaklanan yükümlüğünü eksik ifa ettiği, teslim ettiği ve fatura düzenlediği ipliklerin bedelinin icra takibine konulan 4 adet bono ile karşılandığı ve davalının edimini ifa etmemesi sebebi ile bedelsiz kalmış olan 6 adet bono olduğu, davalının edimini tam olarak ifa ettiğini kanıtlayamadığı anlaşılmakla; davacının davasında haklı olduğu kanaatine varılarak davalı tarafından karşılığında mal teslimi yapılmayan bonolardan dolayı davacının borçlu olmadığının tespiti ile senetlerin iptaline karar vermek gerekmiş, şartları oluşmayan kötü niyet tazminatının reddine ve davanın kabulüne" karar verilmiştir.
 
@@ -111,6 +123,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2022/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824883600)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin adresi itibariyle Ankara Batı Asliye Ticaret Mahkemesinin yetkili olduğunu, davacı tarafından dosyaya sunulan 3.000,00TL ve 800,00TL ödemeye ilişkin banka dekontlarında ödemenin senede ilişkin yapıldığına ilişkin açıklama bulunmadığını, bu ödemelerin davacı tarafından müvekkiline verilen başka senetlere ilişkin olduğunu, davaya konu 15/01/2018 tarihli senede ilişkin olmadığını, elden ödeme iddiası ile ayıplı mal teslim edildiği iddiasını kabul etmediklerini, davacının iddialarını yazılı delille ispat etmesi gerektiğini, senedin illiyetten mücerret olduğunu ileri sürerek davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -129,6 +143,8 @@ Yukarıda açıklanan bilgi ve belgelere göre tüm dosya kapsamı değerlendiri
 hususlarda inceleme ve değerlendirme yapılması bakımından ilk derece mahkemesi kararının kaldırılarak HMK 353/1-a-6 maddesi uyarınca aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2022/1344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839407500)
 
 Davacı vekili, davalının kötü niyetli olarak müvekkilleri şirkete faturaya dayalı icra takibi yapıldığını, icra takibine müvekkilinin itiraz ettiğini, bunun akabinde yine aynı taleplerle 2018-... sayılı icra takibinin başlatıldığını ve ödeme emrinin imzasız mühürsüz ve takip ekine fatura konulmamış bir şekilde müvekkiline tebliğ edildiğini, bu dosyada itiraz edilmediğinden takibin kesinleşerek haciz işlemi uygulandığını, müvekkillerinin davalıya borçlarının bulunmadığını bu hususun aralarındaki mutabakat formundan da anlaşılacağını, takibin durdurulması için Adana 3. Tic. Mah.
 
@@ -152,6 +168,8 @@ Somut olayda, taraflar arasında süregelen alım satım işlemleri ve bundan ka
 Davalı tarafından, ticari defterlerin mahkemece incelenmediği istinaf sebebi olarak ileri sürülmüşse de, karşı taraf defterlerine münhasıran dayanılması durumu haricinde, tek başına taraf defterlerindeki kayıtların sahibi lehine delil teşkil etmeyeceği, davalı defterlerindeki kayıtların tek başına malların teslimini ve alacağın varlığını ispata yeterli olmadığı, kaldı ki ... formaları ile yapılan satış miktarının tespitinin yapıldığı, bu nedenle, ilk derece mahkemesince, davalı defterleri üzerinde bilirkişi incelemesi yaptırılmamasında usule aykırı bir yön görülmediği gibi, dava dilekçesinin asile tebliğ edilmiş olmasının da usul ve yasaya uygun olduğu, tüm bu nedenlerle, mahkemece davanın kısmen kabulüne karar verilmiş olmasınında hatalı bir yön bulunmadığı, davalı vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## Erzurum BAM 3. HD 2022/1262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784284100)
 
 Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini savunmuştur.
 

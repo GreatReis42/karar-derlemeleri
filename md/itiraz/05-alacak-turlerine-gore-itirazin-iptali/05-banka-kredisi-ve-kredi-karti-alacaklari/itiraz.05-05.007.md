@@ -60,6 +60,8 @@ Usûl ve yasaya uygun ... .... Asliye Ticaret Mahkemesi'nin ...../03/2024 tarih 
 
 ## Adana BAM 9. HD 2026/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198463600)
+
 Davacı tarafından, davalı asıl borçlu şirket ile 27/07/2018 tarihinde 1.500.000,00.TL limitli Genel Kredi ve Teminat Sözleşmesi imzalandığı ve diğer davalı ...'ın bu sözleşmeyi müteselsil kefil sıfatıyla imzaladığı, bu sözleşme kapsamında davalı şirkete taksitli kredi, çek kredisi, ticari kredi kartı, DBS ve KMH şeklinde krediler kullandırıldığı, kredilerin geri ödenmemesi üzerine hesabın kat edilerek, buna ilişkin ihtarnamenin davalılara tebliğine rağmen borcun ödenmediği, bu hususta başlatılan icra takibine yapılan itirazın haksız olduğu, kredinin teminatı olan 740.000,00.TL ipotek limitli ...'a ait taşınmaz için ....İcra Müdürlüğü'nün 2019/13867 E.
 
 …
@@ -68,6 +70,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 hükümlerine uygun olduğu, bilirkişi tarafından yapılan hesaplamada ve esas alınan temerrüt tarihlerinde ve faiz oranında her hangi bir hukuka aykırılık bulunmadığı, davalı şirketin borcunun, diğer davalı ... tarafından verilen 740.000,00.TL'lik ipotekle teminat altına alındığı, bu nedenle davalı ... yönünden toplam 1.035.864,55.TL ve davalı ...... Ltd. Şti. yönünden ise ipotekle teminat altına alınan 740.000,00.TL'nin üzerinde kalan ve taleple bağlı kalınarak 292.137,55.TL yönünden itirazın iptaline karar verilmiş olmasının usul ve yasaya uygun olduğu, ayrıca alacağın likit olup, davalılar aleyhine icra inkar tazminatına hükmedilmesinde de bir isabetsizlik bulunmadığı, davacı banka hesap kat ihtarına rağmen ödenmeyen alacağı için takibe başlamakta haklı olduğundan, davacı banka aleyhine kötüniyet tazminatına hükmedilemeyeceği, davalılar vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2026/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205081100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı asıl borçlu ... Gıda San. ve Tic. A.Ş. arasında genel nakdi ve gayrinakdi kredi sözleşmeleri ile bankacılık hizmetleri sözleşmeleri imzalandığını, borçluların sözleşmeden kaynaklanan borçlarını ödememeleri üzerine asıl borçlu ve kefillere ihtarname keşide edildiğini, ihtarnameye rağmen borcun ödenmemesi üzerine davalılar aleyhine Ankara 17.
 
@@ -88,6 +92,8 @@ Ankara 17. İcra Müdürlüğünün 2016/2731 Esas sayılı dosyasının incelen
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199079800)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlu .... Ltd. Şti ile müvekkili banka arasında akdedilen Genel Kredi Sözleşmesini, davalı borçlular ..., ... ve ...'nın müşterek borçlu müteselsil kefil sıfatı ile imzaladıklarını, müvekkili banka tarafından kullandırılan kredinin geri ödenmemesi üzerine, Üsküdar 6.
 
@@ -113,6 +119,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 43. HD 2026/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194733800)
+
 Esas sayılı dosyası) "15.000.000 eski TL tutarlı 1 adet genel kredi sözleşmesi, Samsun 1.Noterliği vasıtasıyla gönderilen 16.10.2000 tarih ve ... yevmiye no.lu ihtamame ve ekleri, 28.12.2001 tarihli alacak temlik sözleşmesi" sebebine dayalı olarak 64.479,74 TL asıl alacak, 1.615.432,42 TL işlemiş temerrüt faizi olmak üzere toplam 1.679.912,16 TL alacağın tahsili , diğer davalı kefillerden ise 15.000 TL asıl alacak, 375.800 TL işlemiş temerrüt faizi olmak üzere 390.800 TL alacağın tahsili istemiyle 23.03.2016 tarihinde ilamsız takip başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu (İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Dosya kapsamına göre ...'ın 09.07.2001 tarihinde TMSF'ye devrine karar verildiği, dava konusu alacağın da 28.12.2001 tarihli alacağın temliki sözleşmesiyle fona temlik edildiği, sonrasında bankanın fona devrine ilişkin kararın Danıştay 10.
 Dairesinin 21.06.2004 tarih 2004/7935 esas 2004/5575 karar sayılı kararıyla iptal edildiği, alacağı temlik alan TMSF tarafından 6183 sayılı kanuna göre 2004 yılında takip başlatıldığı ancak bu kanuna göre düzenlenen ödeme emirlerinin borçlu ve kefillerin açtıkları davalar sonucunda verilen idari yargı kararlarıyla iptal edildiği, bu nedenle bu kez TMSF tarafından dava konusu icra takibinin başlatıldığı anlaşılmaktadır. Davacı, davalı kefiller yönünden fon alacaklarının zamanaşımının 20 yıl olduğunu, alacağın zamanaşımına uğramadığını ileri sürmüştür. 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 598. maddesi, "Bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak on yılın geçmesiyle kendiliğinden ortadan kalkar. Kefalet, on yıldan fazla bir süre için verilmiş olsa bile, uzatılmış veya yeni bir kefalet verilmiş olmadıkça kefil, ancak on yıllık süre doluncaya kadar takip edilebilir. Kefalet süresi, en erken kefaletin sona ermesinden bir yıl önce yapılmak kaydıyla, kefilin kefalet sözleşmesinin şekline uygun yazılı açıklamasıyla, azamî on yıllık yeni bir dönem için uzatılabilir." hükmünü içermektedir.
 
@@ -120,6 +128,8 @@ Dairesinin 21.06.2004 tarih 2004/7935 esas 2004/5575 karar sayılı kararıyla i
 Somut olayda TBK'nın yürürlük tarihi olan 01.07.2012 tarihi itibariyle 10 yıllık süre dolmuş olduğundan, davacının söz konusu kefaletnameye dayalı olarak 1 yıllık ek süre içinde takipte bulunma hakkı olup, 01.07.2013 tarihinden sonra bu kefalete dayalı olarak kefillere başvurulması mümkün değildir. Davacı tarafından 6183 sayılı kanuna dayalı olarak 2004 yılında düzenlenen ödeme emirleri idari yargı kararlarıyla iptal edilmiş olup, bu davaya dayanak icra takibi ise 1 yıllık ek süreden de sonra 23.03.2016 tarihinde başlatılmıştır. Buna göre davalı ..., ..., ... ve ...'nun kefaleti işbu takip tarihi öncesinde ortadan kalkmıştır. Davalıların sorumluluğunun kaynağı olan kefalete ilişkin hak düşürücü sürenin geçtiği gözetildiğinde fon alacakları için uygulanan 20 yıllık zamanaşımı süresinin sona erip ermemesinin ,davalı gerçek kişi kefillerin sorumluluğuna bir etkisi yoktur. Buna göre mahkemece hak düşürücü sürenin geçmesi nedeniyle davalı gerçek kişi kefiller aleyhine açılan davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 43. HD 2026/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195952200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "davacı tarafından davalılar aleyhine yapılan ilamsız icra takibine yönelik itirazın iptali davasında, icra takibinden sonra ancak dava tarihinden önce borca mahsuben 1.081.737,96TL tahsilat yapıldığı, iş bu tahsilat dikkate alındığında bilirkişi tarafından düzenlenen 25/07/2021 tarihli raporda da belirtildiği üzere davacı bankanın dava tarihi itibariyle 2.317.392,90TL asıl alacak, 411.252,52TL işlemiş faiz, 350,94TL ihtarname masrafı olmak üzere toplam 2.728.996,36TL olduğu, takibin dava tarihi itibariyle bu miktar üzerinden devamına, asıl alacağa dava tarihinden itibaren %49,50 oranında faiz uygulanmasına, davadan önce yapılan ödemenin mahsubundan sonra itiraza konu bakiye olan 1.521.899,00TL'nin %20'si üzerinden hesaplanan 304.379,00TL icra inkar tazminatının davalılardan tahsiline, ..." karar verilmiştir.
 
@@ -136,6 +146,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## İstanbul BAM 13. HD 2026/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192618100)
+
 Hükme esas alınan bilirkişiler ..., Prof. Dr. ...ve Dr. ... tarafından sunulan 04/09/2021 tarihli raporda yapılan hesaplamalar sonucu davacı tarafın takip tarihindeki alacağının 287.121,58 USD asıl alacak ve 52.912,08 USD faiz olmak üzere toplam 340.033,66 USD olduğunun hesaplandığı görülmüştür. Davalı kefiller sözleşme kapsamında kullanılan kredileri geri ödemediğinden hesabın kat edildiği ve temerrüte düşürüldükleri, kefaletin usulüne uygun olduğu ve borcun ödenmediği, borca karşılık verilen ... isimli geminin satışından elde edilen net satış gelirinin borçtan düşülmesi gerektiği anlaşıldığından bilirkişi tarafından tespit edilen değerler üzerinden davanın kısmen kabulüne, davalı tarafça likit ve bilinebilir borca ödeme yapılmadığı halde haksız olarak itiraz edildiğinden icra inkar tazminatı ödenmesine karar verilmiştir. Birleşen dava, Genel Kredi Sözleşmesi'nden kaynaklanan alacağın tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir.
 Davacı banka ile dava dışı ... arasında 07.11.2007 tarihinde 5.000.000,00 USD bedelli Genel Kredi Sözleşmesi imzalandığı, kredi geri ödemesinin aksaması üzerine davacı tarafça ihtar gönderildiği ancak ihtara cevap verilmediği gibi borcunda ödenmediği, bakiye borç miktarının ödenmesi için borçlular hakkında İstanbul Anadolu 11. İcra Dairesi'nin ... sayılı dosyasından icra takibi başlatıldığı, davalıların borca itiraz ettikleri ve davacı tarafça da işbu itirazın iptali davası açılmıştır.Hükme esas alınan bilirkişiler ..., Prof. Dr. ... ve Dr. ... tarafından sunulan 04/09/2021 tarihli raporda yapılan hesaplamalar sonucu davacı tarafın takip tarihindeki alacağının 1.427.952,64 USD asıl alacak ve 269.575,50 USD faiz olmak üzere toplam 1.697.528,14 USD olduğunun hesaplandığı görülmüştür.
 Davalı kefiller sözleşme kapsamında kullanılan kredileri geri ödemediğinden hesabın kat edildiği ve temerrüte düşürüldükleri, kefaletin usulüne uygun olduğu ve borcun ödenmediği, borca karşılık verilen ..., ... ve... isimli gemilerin satışından elde edilen net satış gelirinin borçtan düşülmesi gerektiği anlaşıldığından bilirkişi tarafından tespit edilen değerler üzerinden taleple bağlı kalınarak davanın kabulüne, davalı tarafça likit ve bilinebilir borca ödeme yapılmadığı halde haksız olarak itiraz edildiğinden icra inkar tazminatı ödenmesine karar verilmiştir.Yargılama devam ederken davalı tarafça davacı taraf aleyhine İstanbul 17. Aslİye Ticaret Mahkemesi'nde kredi borcuna karşılık verilen gemilerin düşük bedelle satılarak zarara uğratıldıklarından bahisle tazminat talep edilmiş ise de, bu davada verilecek bir kararın mahkememizde kurulacak hükmü değiştirmeyeceği anlaşıldığından bekletici mesele yapılmamıştır." gerekçesi ile, ''Asıl Davada, …
@@ -145,6 +157,8 @@ Davalı kefiller sözleşme kapsamında kullanılan kredileri geri ödemediğind
 Davalıların asıl ve birleşen davada verilen karara yönelik istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193099500)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili banka ile kredi ilişkisine giren dava dışı asıl borçlu müflis .... A.Ş. ile imzalanan, davalı ...'nın da müteselsil kefil sıfatı ile imzaladığı genel kredi sözleşmeleri uyarınca asıl borçlu firmaya krediler kullandırıldığı, kullandırılan kredilerden kaynaklanan banka alacağının zamanında ödenmemesi üzerine davalılara ihtarnameler gönderildiği, ihtarnamelerin davalılara tebliğ edilmesine rağmen, verilen süre içerisinde herhangi bir ödeme yapılmamış olduğu, ihtarnameye rağmen yükümlülüklerini yerine getirmeyen davalı/borçlu aleyhine İstanbul Anadolu .... İcra Dairesi'nin ...
 
@@ -164,6 +178,8 @@ Davacı vekili tarafından her ne kadar muhtelif tarihli yazılar üzerinde ince
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2026/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191892800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tüm dosya kapsamına göre, taraflar arasında kredi sözleşmesinin mevcut olduğu, davalılardan kredi asıl borçlusu ... AŞ'ne kredi kullandırıldığı, diğer davalıların müşterek müteselsil kefil oldukları, hesabın kat edildiği, ancak davalılar tarafından davacı tarafa ödemede bulunulmadığı, bunun üzerine İstanbul 21.
 

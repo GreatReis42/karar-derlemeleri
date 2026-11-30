@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/1695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170242500)
+
 Davacı vekili; müvekkilinin 06.08.2009 tarihinde sağ ayağındaki ağrı nedeni ile davalı şirketin işlettiği ...Özel Cerrahi Hastanesine gittiğini, davalı doktora muayene olduğunu, 13.08.2009 tarihinde beline platin vidalar takıldığını, 18.08.2009 tarihinde ve daha sonraki tarihlerde ağrıları dinmediğinden davalı doktorlara başvurduklarını, davalının her şeyin normal olduğunu söyleyerek sürekli ağrı kesici ilaçlar verdiğini, ağrıları geçmediğinde davalının bu durumun psikolojik olduğunu söylediğini, daha sonra 01.04.2011 tarihinde müvekkilinin omirilik kanallarında daralma nedeni ile ikinci ameliyatı olduğunu, ağrıların kısa bir süre geçtiğini ancak daha sonra artarak yeniden başladığını, daha sonra dava dışı Prof.
 
 …
@@ -39,6 +41,8 @@ oluşmadığı, literatür kaynaklarıda dikkate alındığında belirtildiği g
 
 ## Yargıtay 3. HD 2025/1593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163709300)
+
 Davacılar vekili; çocukları ...'ın doğumunun, 27.11.2009 tarihinde ... ...
 
 …
@@ -54,6 +58,8 @@ Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi gereğince davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134983200)
 
 Davacılar vekili; 11.06.2018 tarihinde davacı ...'ın doğum yaptığını, doğum sonrasında ilk muayene ve 12.07.2018 tarihinde davacıların bebekleri ...'ı kontrole getirdiklerini, pediatri doktoru olan davalı ... ve radyoloji doktoru davalı ...'in bebeğin kontrol sürecini yürüttüğünü, bebeğin yapılan muayene ve kontrollerinde kalça çıkığı teşhisinin gereken süre içerisinde davalı doktorlar tarafından konulamadığını, bebeğe kalça çıkığı teşhisinin başka bir hastane tarafından konulması sonrasında hemen ameliyata alınması gerektiğinin bildirildiğini, 28.12.2018 tarihinde ortopedi ve travmatoloji doktoru olan dava dışı doktor tarafından bebeğin ameliyatının yapıldığını, bebeğin kalça çıkığı teşhisinin davalı doktorlar tarafından zamanında konulmaması nedeniyle bir bacağının kısa kalma riskinin bulunduğunu, davalıların gerekli özen ve aydınlatma yükümlülüklerini yerine getirmediklerini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere şimdilik 18.000,00 TL maddi tazminat ve 50.000,00'er TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -71,6 +77,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2025/980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142268200)
+
 Davalı vekili; ameliyatta matkap ucunun kırılması dolayısıyla müvekkiline kusur izafe edilemeyeceğini, matkap ucunun unutulmadığını, matkap ucunun kırılarak kaldığı yerden çıkartılmasının davacıya daha fazla zarar vereceği düşüncesiyle çıkartılmamasının tıbben doğru bir karar olduğunu, davacıda meydana gelen zararın iş kazası sonucu meydana gelmesi sebebiyle işvereni ve Sosyal Güvenlik Kurulu tarafından karşılanması gerektiğini savunarak, davanın reddini istemiştir.
 
 …
@@ -86,6 +94,8 @@ Dosyanın incelenmesi sonucunda, yargılama sırasında alınan bilirkişi rapor
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145479100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin eğlence sektöründe oryantal olarak çalıştığını, fiziki görünümündeki hoşnutsuzluk ve kaygıları nedeniyle kalçalarına davalı hastanede diğer davalı doktor ...’ın gerçekleştirdiği operasyonla silikon taktırdığını, ancak yapılan operasyondan sonra müvekkilinin kalçalarındaki şişme, morarma ve şiddetli ağrılardan dolayı hastanede tedavi görerek sağlığına kavuşmak için yeniden ameliyat olmak zorunda kaldığını, davalıların edimlerini gereği gibi ifa etmediklerini, ameliyattan önce müvekkiline ameliyat ve riskleri konusunda gerekli aydınlatma ve bilgilendirmeyi yapmadıklarını, davalı doktorun hiçbir teknik inceleme ve araştırma yapmaksızın müvekkilini ameliyat ederek yüksek özen yükümlülüğüne, meslek etik ve kurallarına aykırı davrandığını, her iki davalının kusurlu eylemleri nedeniyle müvekkilinin maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat, ilaç, hastane masrafları, yol vs. giderler için şimdilik 15.000,00 TL, müvekkilinin çalışamamasından kaynaklanan kazanç kaybı ve olumsuz sonuçlanan operasyon nedeniyle ekonomik geleceği sarsıldığından ileride uğraması muhtemel kazanç kaybı için
 şimdilik 8.000,00 TL, müvekkilinin eski hâline dönebilmesi için yapılacak tedavi ve her türlü tıbbî müdahale, ilaç vs. giderler için şimdilik 7.000,00 TL olmak üzere neticede 30.000,00 TL maddi tazminat ile davalıların kusurlu eylemlerinden dolayı başarısızlıkla sonuçlanan estetik operasyon nedeniyle müvekkilinin yaşadığı ciddi ruhsal sıkıntı ve bozulan psikolojisine karşılık 50.000,00 TL manevi tazminat olmak üzere toplam 80.000,00 TL’nin davalılardan müştereken ve müteselsilen tahsiline; tüm alacak kalemleri için ilk ameliyat tarihi 20.11.2010 tarihinden itibaren yasal faiz uygulanmasına karar verilmesini talep etmiştir.
@@ -104,6 +114,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2025/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127202100)
+
 Davacı vekili, müvekkilinin 31/08/2012 tarihinde davalıya ait Özel ... Hastanesine tedavi olmak için gittiğini ancak tedavi kapsamında aynı tarihte yapılan iğne sonucunda sağ ayağının felç olduğunu, yanlış müdahale nedeniyle ömrünün sonuna kadar sakat kaldığını ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatı, 2.000,00 TL geçici iş göremezlik tazminatı, 100,00 TL tedavi masrafı 2.900,00 TL bakıcı gideri olmak üzere toplam 10.000,00 TL maddi tazminat ile 60.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -120,6 +132,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/4224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109147100)
+
 Davacı vekili; davacının bel fıtığı şikayetiyle davalı hastaneye başvurduğunu ve diğer davalı doktor tarafından 04.03.2009 tarihinde ameliyatının gerçekleştirildiğini, ameliyat sonrasında bir iyileşme olmadığı gibi vücudunda kasılmalar ve belden aşağısında kısmi felçlik yaşadığını ve hiçbir iyileşme belirtisi bulunmamasına rağmen davalı hastaneden 17.03.2009 tarihinde taburcu edildiğini, fizik tedaviye başlatmadığını, durumunda bir değişiklik olmaması nedeniyle bir başka doktora muayene olması neticesinde ameliyatın yanlış yapıldığı bilgisinin verildiğini ve fizik tedaviye başlatıldığını, ancak davacının eski sağlığına kavuşamadığını, davalıların kusuru nedeniyle maddi ve manevi zarar oluştuğunu ileri sürerek fazlaya ilişkin hakkları saklı kalmak kaydıyla; 10.000,00 TL maddi ve 30.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +145,8 @@ Davalı ... vekili; yapılan operasyonda herhangi bir kusur, eksiklik ve hata bu
 Dairenin 30.10.2023 tarihli ve 2023/1045 E., 2023/2944 K. sayılı ilamıyla; " davacının davalı hastanede davalı doktor tarafından bel fıtığı nedeniyle sağ tarafından 04.03.2009 tarihinde ameliyat edildiği, ancak davacının bel fıtığı nedeniyle daha önce sol tarafından 1995 yılında da ameliyat olduğu, bozma sonrası hükme alınan bilirkişi raporlarında hastanın sol bacakta güçsüzlüğünün 1995 yılında aynı mesafede sol taraftan gerçekleştirilen ameliyat sonrasında oluşan yapışıklıklara sekonder kordun gerilemesi sonucunda oluştuğunun düşündürdüğü hususunun açıklandığı, yine bilirkişi raporunda fizik tedavinin ise ameliyat sonrası 4-6 haftada başlandığı ve hastanın fizik tedavi birimine başvuru yaptığı zamanın uygun olduğu, hekime atfedilecek kusur bulunmadığı, %10 oranında görülebilecek komplikasyon olduğu belirtildiği, hükme esas alınan bilirkişi raporunun davacının itirazlarını karşılar nitelikte, bozmaya uygun, taraf, Mahkeme ve Yargıtay denetimine açık olduğu anlaşılmakla davacının tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın onanmasına " şeklinde karar verilmiştir.
 
 ## Yargıtay 3. HD 2024/3019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107417100)
 
 Davacı vekili; müvekkilinin 25.04.2010 tarihinde davalı şirketin işlettiği ...
 
@@ -154,6 +170,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/2862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098358400)
+
 Davalı Antalya Deva Sağlık Hizmetleri A.Ş vekili; davacının ilk etapta müvekkili hastaneye ya da davalı doktora başvurmadığını, önce Antalya Eğitim ve Araştırma Hastanesine başvurduğunu ve ilk müdahale ve tanının bu hastanede yapıldığını, Antalya Eğitim ve Araştırma Hastanesinde tespit edilen kırığın alçıya alınması nedeniyle stabilizasyonun korunması için alçı çıkarılmadan kontrol grafisi çekildiğini, 28.07.2017 tarihinde müvekkili hastaneye ilk gelişinde 4. parmağındaki ağrıdan hekime bahsetmediğini, muayene formunda duvara vurdum beyanında bulunduğunu, Antalya Eğitim ve Araştırma Hastanesinde çekilmiş ve raporlanmış olan sol iki yönlü el grafisi raporunda da belirtildiği üzere davacının şikayete konu olan 4. parmakta bir patolojiye rastlanmadığını, davacının sol el 4. parmağındaki mevcut durum ile müvekkili hastanede yapılan işlemler arasında illiyet bağı kurulamayacağını savunarak davanın reddini istemiştir.
 
 …
@@ -170,6 +188,8 @@ kavuşturulduğu anlaşılmakla davacı vekilinin temyiz itirazlarının reddi i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033890800)
 
 Davacı; 5 yıl önce...Hastanesinde diz kapağından ameliyat olduğunu, kendisini ameliyat eden doktorun "..." isminde bir doktor olduğunu, savcılık kanalıyla şikayetçi olduğunu, yanlış müdahaleden dolayı çalışamadığını ve rahatsızlığının ileri düzeyde olduğunu, ameliyattan sonra doktorun durumu fark ettiğini, buna rağmen herhangi bir tedavi yapmadığını, bu nedenlerle 500.000 TL maddi 500.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -188,11 +208,13 @@ aykırı olup kararın bu nedenle bozulmasına karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104858100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda, davanın reddine karar verilmiştir.
 
 …
 
-Davacı vekili dava dilekçesinde; 24.06.2009 tarihinde meydana gelen trafik kazasında davalı ... tarafından Zorunlu Mali Sorumluluk Sigorta poliçesi düzenlenen aracın yaya konumundaki ...a çarpması neticesinde davacının eşi olan ...ın vefat ettiğini, bu kazanın meydana gelmesinde araç sürücüsü Rıfat Özdemir'in kusurlu olduğunun kaza yeri terk bildirim tutanağı, ilgili ceza dosyası ve tanık beyanları ile sabit olduğunu, müteveffanın bu kazanın meydana gelmesinde hiçbir kusurunun olmadığını, davacıların müteveffanın desteğinden mahrum kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL destekten yoksun kalma tazminatının 24.06.2009 kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesini talep etmiş; 13.03.2015 tarihli ıslah dilekçesiyle talebini 52.709,80 TL'ye artırmıştır.
+Davacı vekili dava dilekçesinde; 24.06.2009 tarihinde meydana gelen trafik kazasında davalı ... tarafından Zorunlu Mali Sorumluluk Sigorta poliçesi düzenlenen aracın yaya konumundaki ...a çarpması neticesinde davacının eşi olan ...ın vefat ettiğini, bu kazanın meydana gelmesinde araç sürücüsü ...'in kusurlu olduğunun kaza yeri terk bildirim tutanağı, ilgili ceza dosyası ve tanık beyanları ile sabit olduğunu, müteveffanın bu kazanın meydana gelmesinde hiçbir kusurunun olmadığını, davacıların müteveffanın desteğinden mahrum kaldıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL destekten yoksun kalma tazminatının 24.06.2009 kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesini talep etmiş; 13.03.2015 tarihli ıslah dilekçesiyle talebini 52.709,80 TL'ye artırmıştır.
 
 …
 
@@ -209,6 +231,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 4. HD 2023/8951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024787900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -218,7 +242,7 @@ Davacı vekili dava dilekçesinde; dava dışı ...'in 19.05.1997 tarihinde meyd
 …
 
 Davalı vekili cevap dilekçesinde; hastanın 19.05.1997 tarihinde acil servise müracaat ettiğini, ilk muayenesinin acil serviste yapıldığını, ardından davalıdan konsültasyon istendiğini, davalının hastayı muayene ettiğini, hiçbir felç durumu söz konusu olmadığını, şuurunun açık olduğunu ve hastanın kafasındaki yaranın kendisi gelmeden önce dikildiğini, kafa travması olduğu için bilgisayarlı beyin tomografi istediğini, aynı zamanda yan boyun filmi istediğini ve sonuçlarını incelediğini, acil serviste boyunluk olmadığı için hasta yakınlarına boyunluk reçetesi yazdığını, 19 mayıs tatil günü olduğu için temin edileceği yerlerin bile tarif edildiğini, acil serviste boyunluk olmamasının hastanenin hizmet kusuru olduğunu, hastanın servis dosyasında boyunluk reçetesinin yazıldığı ve hasta yakınlarına verildiği notunun mevcut olduğunu, hasta yakınlarının kendilerinin tercih ettiği özel bir ambulans ile hastayı Ankara’ya götürdüklerini, ceza dosyasında yakınlarının hasta götürülürken boyunluk takılmadığını söylediklerini, özel bir ambulansta boyunluğun bulunması gerektiğini, travmalı bir hastanın yanlış nakil edilmesi suçunun kendisine yüklenemeyeceğini, hastanın 19.05.1997 tarihinde beyin
-cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum Tolga Demiralp‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
+cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum ...‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
 
 …
 

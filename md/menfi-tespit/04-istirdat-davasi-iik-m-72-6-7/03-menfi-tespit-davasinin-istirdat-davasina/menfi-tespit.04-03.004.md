@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/7570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990190900)
+
 Davalı vekili cevap dilekçesinde, takibin kendi parasından şirkete yaptığı harcamalara ve ödemelere ilişkin olduğunu, şirketin malvarlığına tedbir konulması nedeniyle şahsı tarafından ödemelerin yapıldığını, şirket kayıtlarında bu durumun mevcut olduğunu, bu paranın yalnızca tutanakla değil şirket kayıtlarıyla da ispatlanabileceğini, ... bir alacağın takibinin yapıldığını belirterek davanın reddini istemiştir.
 
 …
@@ -34,7 +36,9 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/6600 K.
 
-Davacı vekili dava dilekçesinde; davacı şirket vekili olan ... tarafından teminat ve hatır çeki olarak dava dışı Talip Eminoğlu'na verilen davaya konu 30.09.2014 tarihli ve 50.000,00 TL bedelli ve 20.10.2014 tarihli ve 50.000,00 TL bedelli çeklerin muvazaalı olarak cirolanarak tahsile konulduğunu, dava konusu çeklerde davacı şirket temsilcisinin imzası bulunmadığını, davacının davalılara hiç bir borcu olmadığını ileri sürerek davacının davalılara borçlu olmadığının tespiti ile %20 kötü niyet tazminatına karar verilmesini talep talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990756600)
+
+Davacı vekili dava dilekçesinde; davacı şirket vekili olan ... tarafından teminat ve hatır çeki olarak dava dışı ...'na verilen davaya konu 30.09.2014 tarihli ve 50.000,00 TL bedelli ve 20.10.2014 tarihli ve 50.000,00 TL bedelli çeklerin muvazaalı olarak cirolanarak tahsile konulduğunu, dava konusu çeklerde davacı şirket temsilcisinin imzası bulunmadığını, davacının davalılara hiç bir borcu olmadığını ileri sürerek davacının davalılara borçlu olmadığının tespiti ile %20 kötü niyet tazminatına karar verilmesini talep talep etmiştir.
 
 …
 
@@ -51,6 +55,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977943100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sahibi bulunduğu firmanın reklamının yapılabilmesi için dava dışı ... Basım Yay. İnş.
 
@@ -72,6 +78,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/5834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967459500)
+
 Davacı vekili; toplam 100.000,00 TL bedelli iki adet senet dolayısıyla davalı aleyhine icra takibi başlattıklarını, davalının kötü niyetli olarak imzaya itiraz ettiğini, senetlerin kambiyo senedi olmamasını gerekçe göstererek icra hukuk mahkemesinde açtığı şikayet davası devam ederken bakiye alacaktan feragat edip 55.000,00 TL karşılığında dosya borcunu kapattıklarını, bu sırada icra hukuk mahkemesince takibe konu senetlerin kambiyo vasfı taşımadıkları, bu nedenle kambiyo takibi yapılamayacağından takibin iptaline karar verildiğini, bunun üzerine davalının müvekkiline ödediği 55.000,00 TL yönünden icranın iadesi işlemlerine geçtiğini, sonuçta müvekkiline ait aracın satılmasına karar verildiğini, oysa takibin iptal edilmesinin alacağı ortadan kaldırmadığını, takibe konu senetlerdeki imzaların davalıya ait olduğunu ileri sürerek müvekkilinin Ankara 4.İcra Müdürlüğünün 2007/8082 E. sayılı dosyası üzerinden aleyhine yürütülen icranın iadesi işlemi nedeniyle icra işlemlerinin ve 19.11.2009 tarihli satış işleminin durması için tedbir karar verilmesini ve davalı tarafa borçlu olmadığının tespitini, %40 oranında tazminatın tahsilini talep etmiştir.
 
 …
@@ -85,6 +93,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile Ankara 4. İcra M�
 
 ## Yargıtay 12. HD 2023/5545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946147100)
+
 Davacı alacaklı vekili müvekkili hakkında verilen karar kesinleşmeden fer'ilerinin takibe konulabileceği halde icra müdürünün dayanak ilamı menfi tespit olarak değerlendirip taleplerinin reddine karar verdiğini yalnız dayanak ilamın her ne kadar menfi tespit davası olarak açılmış ise de yargılama sırasında istirdat davasına dönüştüğünü eda hükmünün içeriği itibariyle kesinleşmeden infazın mümkün olduğunun beyanla icra müdürlüğünün davalıya icra emri gönderilmesine ilişkin taleplerinin reddine dair kararın kaldırılmasını talep etmiştir.
 
 …
@@ -96,6 +106,8 @@ Uyuşmazlık, dava sırasında istirdata dönüşen menfi tespit davasının icr
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966250900)
 
 Davacılar vekili dava dilekçesinde; davacı şirket ile davalı ... şirketi arasında üç adet makinenin kiralanması konusunda finansal kiralama sözleşmesi imzalandığını, davacı gerçek kişinin sözleşmeye kefil olduğunu ve bu sözleşmeden kaynaklanan doğmuş ve doğacak alacakların teminatı olmak üzere davalı şirket lehine davacı şahsın pay sahibi olduğu parsel üzerinde ipotek tesis edildiğini, ancak sözleşme konusu makinelerin vaat edilen sürede teslim edilmediğini, teslim edildikten sonra da çalışmadığını, davalı şirketin hiçbir suretle destek hizmeti vermediğini, bu nedenle sözleşmeye dayalı alınan bonolardan dolayı başlatılan kambiyo senedine özgü takip ve ipoteğin paraya çevrilmesi yoluyla takipten dolayı borçlu olmadıklarının tespitini, ipoteğin fekkini, davalının ipotek bedelinin %20’sinden aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -115,6 +127,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 2. HD 2023/5202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984247300)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkilleri ... tarafından dava konusu taşınmazın davalı şirketin borçları için davalı Banka lehine ipotek tesis edildiğini ancak diğer müvekkili...'nin muvafakatinin gerektiğinin söylenmesi üzerine, bunu kabul etmediğini daha sonradan sahte belge düzenlenerek muvafakat verildiğini öğrendiklerini, suç duyurusunda bulunduklarını ileri sürerek Banka lehine kurulan ipotek nedeniyle bankaya borçlu olmadığının tespitine ve ipoteğe bağlı işlemlerin iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -131,6 +145,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/4577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979204800)
+
 Davacı vekili, müvekkili ve müvekkilinin ortağı olduğu Demir Teks. San. ve Tic. Ltd.
 
 …
@@ -142,6 +158,8 @@ Davalı vekili, protokolde davacının imzası bulunmadığı gibi çeklerin dav
 Dairemizin 09.11.2022 tarihli ve 2021/2759 E., 2022/7946 K. sayılı kararıyla davadan sonra yapılan ödemeler nedeniyle talebin kendiliğinden istirdat istemine dönüşmüş olmasına göre Mahkemece, cebri icra yoluyla dosyaya giren her bir para tutarı için o tarihten başlamak üzere avans faiziyle birlikte tahsiline karar verilmesi gerekirken, dava tarihine kadar işlemiş faizin de müddeabihe dahil edilerek yazılı şekilde karar verilmesinin doğru olmadığı gerekçesiyle Mahkeme kararı bozulmuştur.
 
 ## Yargıtay 6. HD 2023/4077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989734100)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirketin hiçbir zaman inşaat yapmadığını ve personel istihdam etmediğini, müvekkili şirketin hayata geçirdiği projelerde inşaat işlerini bölerek anahtar teslim şekilde ihale ettiğini, bu kapsamda davacıya dava konusu işlerin verildiğini ve kendilerine teslim edildiğini, teslim edilen işlerde olumsuz hava şartları neticesinde cephe mantolama sıvalarının döküldüğünü, çatı bakır kaplamasının uçtuğunu, balkon parepetlerinde bulunan mermerlerin kırıldığını, çatı asansörü makina dairesi pvc doğrama önündeki aliminyum menfezin parçalandığını, blok giriş saçaklarında bakır çatı birleşimlerinin açılarak koptuğunu, saçak alt kaplamasının açıldığını, arduvazlı membran çatı duvar ile birleşimlerinin ayrıldığını, yalıbaskı kaplamalı cephelerde parçaların düştüğünü, yalı bloklarında kat hollerinde olan şaft kapak profillerinin kırıldığını, meydana gelen hasarlardan davacının sorumlu olduğunu, hasarın imalat hatasından meydana geldiğinin bilirkişi raporlan ile sabit olduğunu, davacı tarafından açılan tespit davasındaki raporun kabulünün mümkün olmadığını, davacının meydana gelen hasardan hukuken sorumlu olduğunu ifade ederek davanın reddini talep
 etmiştir.
@@ -160,6 +178,8 @@ Bu durumda, davacı tarafça açılan menfi tespit davasının 90.547,16 TL'si y
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942554100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -181,6 +201,8 @@ Davalı alacaklı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının
 
 ## Yargıtay 6. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917286200)
+
 İlk Derece Mahkemesi kararı birleşen davada davalı ... vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 06.06.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir..
 
 …
@@ -200,6 +222,8 @@ Birleşen dosya davalısı vekilinin yerinde görülmeyen tüm temyiz itirazlar�
 
 ## Yargıtay 11. HD 2023/2191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932096900)
+
 Taraflar arasındaki menfi tespit davasından istirdat davasına dönüşen davanın bozma ilamına uyularak yapılan yargılaması sonucunda Mahkemece kısmen kabulüne karar verilmiştir.
 
 …
@@ -207,6 +231,8 @@ Taraflar arasındaki menfi tespit davasından istirdat davasına dönüşen dava
 2\. 6100 sayılı Kanun'un 373 üncü maddesi altıncı fıkrası "Davanın esastan reddi veya kabulünü içeren bozmaya uyularak tesis olunan kararın önceki bozmayı ortadan kaldıracak şekilde yeniden bozulması üzerine alt mahkemece verilen kararın temyiz incelemesi, her hâlde Yargıtay Hukuk Genel Kurulunca yapılır." hükmüne haiz olup, yukarıda yapılan özetten de anlaşılacağı üzere davanın kabulüne yönelik Dairemiz kararına uyularak verilen kararın bu kez bozulmasına karar verilmiştir. Hal böyle olunca …
 
 ## Yargıtay 10. HD 2023/2084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931011200)
 
 Davacı vekili dava dilekçesinde özetle; davacı şirket hakkında 2012/12 nci ay ile 2013/09-12 aylarına ilişkin olarak prim tahakkuku işlemi tesis edildiğini, resen prim tahakkukuna ilişkin kurum işleminin yasal olmadığını, ayrıca yine davacı şirkete ait işyerinden Kuruma verilen eksik gün belgelerinin geçersiz sayılması sebebiyle Kurumca resen düzenlenen ek aylık prim ve hizmet belgelerinden dolayı 13.11.2014 tarihli 5.615.447 sayılı ve 16.01.2015 tarihli 277.196 sayılı idari para cezalarının tahakkuk ettirildiğini, davacı şirkete yapılan idari para cezası tebliğinin bulunmadığını, para cezalarının yasal süresi içerisinde hiçbir itiraza uğramaksızın kesinleştiğini ve bunların tahsili amacıyla 6183 sayılı Kanun'a göre Kurum tarafından icra takibi yapıldığını, yerleşik Yargıtay içtihatlarında, idari para cezalarına itiraz edilmeksizin kesinleşmiş olması durumunda dahi icra takibinin mevcut olduğu durumda menfi tespit davası açılabileceğinin yer aldığını, idari para cezalarının tahakkukuna dayanak olan kurum işlemlerinin istinaf ve temyiz incelemesi sonucunda kesinleşen mahkeme kararları ile iptal edildiğini, bu bağlamda asıl işleme "bağlı-tabi" olan idari para cezalarının da yerinde
 olmadığını ileri sürerek, idari para cezası işlemleri ile 2012/12 nci ay ve 2013/09-12 nci aylarına ilişkin 4.350,03-TL prim borcu tahakkukuna ilişkin kurum işleminin iptaline, davacı şirketin idari para cezaları ile prim borcu sebebiyle Kuruma borçlu olmadığının tespitine karar verilmesini istemiş, 15.06.2021 tarihli celsede; 2012/12 nci aya yönelik prim borcu açısından davadan feragat ettiklerini beyan etmiştir.
@@ -228,7 +254,9 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 11. HD 2023/1931 K.
 
-Davacı vekili asıl dava dilekçesinde; davalılardan ...’in 22.200,00 TL tutarındaki bonoya dayalı olarak müvekkili aleyhine 37.983,26 TL üzerinden icra takibi başlattıktan sonra alacağı diğer davalı ...’a temlik ettiğini, senede bakıldığında baştaki 2 rakamının sonradan ilave edildiğinin anlaşılacağını, aslında bu senedin müvekkilince 2.200,00 TL bedelle düzenlenip dava dışı Mevlüt Kutlak’a verildiğini, takip sonucunda müvekkillerinin taşınmazlarının haczedildiğini, satış aşamasına geldiğini ileri sürerek Nevşehir 1. İcra Müdürlüğünün 2007/1735 E. sayılı takibine konu borcun aslında 22.200,00 TL olmayıp 2.200,00 TL olduğunun tespitini, %40 oranındaki tazminatın tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934619900)
+
+Davacı vekili asıl dava dilekçesinde; davalılardan ...’in 22.200,00 TL tutarındaki bonoya dayalı olarak müvekkili aleyhine 37.983,26 TL üzerinden icra takibi başlattıktan sonra alacağı diğer davalı ...’a temlik ettiğini, senede bakıldığında baştaki 2 rakamının sonradan ilave edildiğinin anlaşılacağını, aslında bu senedin müvekkilince 2.200,00 TL bedelle düzenlenip dava dışı ...’a verildiğini, takip sonucunda müvekkillerinin taşınmazlarının haczedildiğini, satış aşamasına geldiğini ileri sürerek Nevşehir 1. İcra Müdürlüğünün 2007/1735 E. sayılı takibine konu borcun aslında 22.200,00 TL olmayıp 2.200,00 TL olduğunun tespitini, %40 oranındaki tazminatın tahsilini talep etmiştir.
 
 …
 

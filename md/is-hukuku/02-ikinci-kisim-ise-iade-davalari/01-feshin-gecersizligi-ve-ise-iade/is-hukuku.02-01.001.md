@@ -28,18 +28,26 @@ Yukarıda anlatılanlar ışığında yapılan değerlendirme sonucunda; feshin 
 
 ## Yargıtay HGK 2018/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411384000)
+
 İşçinin işe iade yönündeki başvurusu samimi olmalıdır. İşçinin gerçekte işe başlamak niyeti olmadığı halde, işe iade davasının sonuçlarından yararlanmak için yapmış olduğu başvuru geçerli bir işe iade başvurusu olarak değerlendirilemez. İşçinin süresi içinde işe iade yönünde başvurusunun ardından, işverenin daveti üzerine işe başlamamış olması halinde, işçinin gerçek amacının işe başlamak olmadığı kabul edilmelidir. Başka bir anlatımla, işçi işverene hiç başvurmamış gibi sonuca gidilmelidir. Bu durumda işverence yapılan fesih, 4857 sayılı Yasanın 21 inci maddesinin beşinci fıkrasına göre geçerli bir feshin sonuçlarını doğurur. Bunun sonucu olarak da, işe iade davasında karara bağlanan işe başlatmama tazminatı ile boşta geçen s-üreye ait ücret ve diğer hakların talebi mümkün olmaz. Ancak, geçerli sayılan feshe bağlı olarak işçiye ihbar ve koşulları oluşmuşsa kıdem tazminatı ödenmelidir.
 
 ## Yargıtay HGK 2017/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331834500)
 
 İş sözleşmesinin değiştirilmesini gerektiren bir geçerli nedenin varlığının tespiti halinde, ikinci aşamada fiilen teklif edilen sözleşme değişikliğinin kanuna, toplu iş sözleşmesine ve ölçülülük ilkesine uygun olup olmadığı ve işçiden bu teklifi kabul etmesinin haklı olarak beklenip beklenemeyeceğinin, bir başka anlatımla, kendisine yapılan değişiklik teklifini kabullenmek zorunda olup olmadığı denetiminin yapılması gerekir. Diğer bir anlatımla ikinci aşamada değişiklik teklifinin denetimi söz konusudur. Bu bağlamda esas itibarıyla somut olayın özelliklerine göre ölçülülük denetimi yapılmalıdır. Değişiklik feshi, ancak çalışma şartlarının değiştirilmesi için uygun ve daha hafif çare olarak gerekli ve takip edilen amaca göre orantılı ise (ultima-ratio) gündeme gelebilir. Çalışma şartlarının değiştirilmesini gerektirmeyecek veya daha hafif çalışma şartlarının önerilmesini gerektirecek ve aynı amaca ulaşılmasını mümkün kılacak organizasyona yönelik veya teknik ya da ekonomik alana ilişkin başka bir tedbirin mevcut olmaması gerekir. İşveren ayrıca, mümkünse, sözleşmenin değiştirilmesine ilişkin daha makul bir teklifte bulunmalıdır.
 Değişiklik teklifi, iş hukukuna ilişkin eşit davranma ilkesini ihlal ediyorsa, işçi bu teklife katlanmak zorunda olmadığından, değişiklik feshi geçersiz sayılır.
 
 ## Yargıtay HGK 2017/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332568200)
+
 Öte yandan işveren ise, 4857 sayılı Kanun'un 21 inci maddesine göre süresi içinde işe iade için başvuran işçiyi, bir ay içinde işe başlatmak zorundadır. Aksi halde feshin geçersizliği davasında belirlenen iş güvencesi tazminatı ile işçinin çalıştırılmadığı en çok dört aylık süre ücret ve diğer haklarını ödemek zorundadır. İşverenin işe davete dair beyanının da ciddi ve samimi olması gerekir. İşverenin işe başlatma amacı olmadığı halde işe başlatmama tazminatı ödememek için yapmış olduğu çağrı, gerçek bir işe başlatma daveti olarak değerlendirilemez.
 
 ## Yargıtay HGK 2014/936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84114200)
 
 İş sözleşmesinin değiştirilmesini gerektiren bir geçerli nedenin varlığının tespiti halinde, ikinci aşamada fiilen teklifi edilen sözleşme değişikliğinin kanuna, toplu iş sözleşmesine ve ölçülülük ilkesine uygun olup olmadığı ve işçiden bu teklifi kabul etmesinin haklı olarak beklenebilip beklenemeyeceğinin, bir başka anlatımla, kendisine yapılan değişiklik teklifini kabullenmek zorunda olup olmadığı denetiminin yapılması gerekir. Diğer bir anlatımla ikinci aşamada değişiklik teklifinin denetimi söz konusudur. Bu bağlamda esas itibarıyla somut olayın özelliklerine göre ölçülülük denetimi yapılmalıdır (Yargıtay 9.HD. 07.07.2008 gün 2007/24548 E, 2008/19209 K.). Değişiklik feshi, ancak çalışma şartlarının değiştirilmesi için uygun ve daha hafif çare olarak gerekli ve takip edilen amaca göre orantılı ise (ultima-ratio) olarak gündeme gelebilir. Çalışma şartlarının değiştirilmesini gerektirmeyecek veya daha hafif çalışma şartlarının önerilmesinin gerektirecek ve aynı amaca ulaşılmasını mümkün kılacak organizasyona yönelik veya teknik ya da ekonomik alana ilişkin başka bir tedbirin mevcut olmaması gerekir.
 İşveren ayrıca, mümkünse, sözleşmenin değiştirilmesine ilişkin daha makul bir teklifte bulunmalıdır. Değişiklik teklifi, iş hukukuna ilişkin eşit davranma ilkesini ihlal ediyorsa, işçi bu teklife katlanmak zorunda olmadığından, değişiklik feshi geçersiz sayılır.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 22. HD 2024/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988638400)
+
 Mahkemece 23.11.2023 tarihli ara karar ile; İstanbul Gayrimenkul İcra Satış Müdürlüğünün 2023/815 Esas sayılı dosyası ile başlatılan icra takibinin ipoteğin paraya çevrilmesi yolu ile başlatılmış ilamlı takip olduğu, talebe konu icra takibinin niteliği göz önüne alındığında, İİK 33 ve 149. maddesi hükümleri kapsamında yasal koşullarının oluşmadığı, bu nedenle davacı tarafın İstanbul Gayrimenkul Satış İcra Dairesinin 2023/815 Esas sayılı dosyasındaki 39 nolu bağımsız bölümün satış işlemlerinin durdurulması ve takibe yönelik tüm işlemlerin durdurulmasına yönelik ihtiyati tedbir talebinin yerinde olmadığı gerekçesiyle, ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Talep, ipotek nedeniyle menfi tespit ve ipoteğin kaldırılması davasında iht
 Davacı vekilinin istinaf başvurusunun KABULÜ ile İzmir 6. Asliye Ticaret Mahkemesinin 23.11.2023 tarihli ve 2023/658 Esas sayılı ara kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Diyarbakır BAM 6. HD 2023/1939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951118100)
 
 Davacı vekili; ... ve .... yıllarında dava dışı .......'nin davalı bankadan bireysel kredi (konut kredisi, kredi kartı, kredili mevduat) ile şirket işleri için teminat mektubu kullandığını, davalı bankanın, ....'ne kullandıracağı krediler ve teminat mektupları için müvekkili ... ile ....'dan kefalet, ....'dan kefalet ve ipotek aldığını, müvekkili .....'ın, ... ve .... (...... yetkilisi) kardeş olup, müvekkili ....'ın kardeşlerinin ticari ilişkilerinde kredi işlemlerine kefil olarak yardım ettiğini, müvekkil ......'ın davalı banka ile ticari ilişkisi bulunmadığını, müvekkili ....'ın, ...'ın (.... yetkilisi) bankadaki kredilerini kapatmada nakdi yardımda bulunduğundan, müvekkilinin yapmış olduğu nakdi yardımlar ve bankadaki kefaletinde doğan ödemelere karşılık .....'ın malik olduğu ve ......'nin kredileri için davalı bankanın ipotek koyduğu .... ili, ... İlçesi, ...
 
@@ -57,6 +61,8 @@ Somut olayda, davacı tarafça, ipoteğin paraya çevrilmesi yoluyla başlatıla
 1-) Davacı vekilinin İlk Derece Mahkemesinin .... tarihli ara kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Samsun BAM 1. HD 2023/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897933100)
 
 Davalı ....vekili cevap dilekçesi ile özetle: Takip konusu alacağın ve alacağa bağlı ipotek haklarının işbu davadan evvel müvekkili davalıya temlik edildiğini ve davacıların muhatabının artık davalı .....olduğunu, borcun ödenmemesi üzerine ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını beyanla, davanın reddini dilemiştir.
 
@@ -90,6 +96,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğ
 
 ## Ankara BAM 21. HD 2023/1067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915568800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, 30/04/2013 tarihinde dava dışı..... Esas sayılı icra takip borçlusu ....davalı ... ... ile imzalamış olduğu genel kredi sözleşmesinin temini amacıyla ..... ... bulunan taşınmazı üzerine 1.250.000,00 TL bedel ile davalı/alacaklı lehine üçüncü kişi olarak üst limit ipoteği tesis ettirdiğini, davalı/alacaklı ...... firması kredi ödemelerini yerine getirmeyince, müvekkiline ait taşınmazın satışı için şikayete konu Ankara Batı ....
 
 …
@@ -120,9 +128,13 @@ Türk Medeni Kanunu’nun 881/1 maddesinde ise, "Halen mevcut olan veya henüz d
 
 ## İzmir BAM 6. HD 2023/810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892782700)
+
 İzmir 2. Asliye Ticaret Mahkemesince, somut olayda dava konusu uyuşmazlığın karz ipoteğinden kaynaklandığı, dosyada yer alan tapu kayıtlarında davalı şirket tarafından davacıya ticari kredi kullandırıldığından bahisle ipotek tesis edildiğinin belirtildiği, davacının menfi tespite yönelik talebinin tapu kayıtlarında yer alan ticari kredi alımı hususunda olduğu ve uyuşmazlığın ödünç para verme işleminden kaynaklandığı gerekçesiyle dava konusu uyuşmazlık ödünç para verme işinden kaynaklandığından Hakimler Ve Savcılar Kurulu Genel Kurulu' nun 25.11.2021 tarih ve 1232 sayılı kararı gereğince 15.12.2021 tarihinden itibaren gelecek yeni dava ve işlerin ihtisas mahkemelerine tevzi edilmesine karar verildiği gerekçesiyle dosyanın ihtisas mahkemesi olarak belirlenen İzmir 6. Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiştir.
 
 ## Bursa BAM 5. HD 2023/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931454600)
 
 Davacı vekili, dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San. ve Tic. Ltd.
 
@@ -132,13 +144,15 @@ Davalı, ipoteğin paraya çevrilmesi yoluyla başlatılan takipte taraf olmadı
 
 …
 
-Mahkemece yapılan yargılama neticesinde, davacının miras bırakanı İlhan Ulusoy, davalı ve dava dışı Mehmet Ulusoy'un dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San.
+Mahkemece yapılan yargılama neticesinde, davacının miras bırakanı ..., davalı ve dava dışı ...'un dava dışı ... Ambalaj Oluklu Mukavva Matbaacılık San.
 
 …
 
 Dava dilekçesinde, davacının Bursa 11. İcra Müdürlüğünün 2011/1913 E. Sayılı dosyasında borçlu olmadığının tespiti talep edildiği halde dava değeri gösterilmemiş olup 20.000 TL üzerinden peşin hacın yatırılarak menfi tespit talebinde bulunulduğu, dava açıldıktan sonra ise menfi tespit talep edilen icra dosyasında ipotekli takibe konu taşınmazın 76.100 TL alacağa mahsuben dosya alacaklısına satışının yapılması nedeniyle menfi tespit talepli olarak açılan davanın İİK'nın 72/VI. maddesi gereğince kendiliğinden istirdat davasına dönüştüğü anlaşılmaktadır.
 
 ## İzmir BAM 17. HD 2023/483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875398600)
 
 Davanın kısmen kabul, kısmen reddi ile davalı alacaklı ... Bankası A.Ş.'nin 21/04/2016 tarihi itibariyle davacı borçludan talep ettiği 3.749,29 TL kalan temerrüt faizi ve faizin %5 gider vergisi alacağının 132,68 TL'lik kısmından ve talep edilen 525,00 TL ipotek fek bedeli alacağından dolayı davacının, davalı tarafa borçlu olmadığının tespitine, …
 
@@ -147,6 +161,8 @@ Davanın kısmen kabul, kısmen reddi ile davalı alacaklı ... Bankası A.Ş.'n
 İzmir 5. Asliye Ticaret Mahkemesi'nin 28/02/2019 tarih ve 2016/946 Esas 2019/230 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877264400)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, müvekkili ... A.Ş.
 
@@ -164,6 +180,8 @@ Davacı vekili istinaf başvuru dilekçesine karşı vermiş olduğu cevap dilek
 Asliye Hukuk Mahkemesi'nin 2016/631 Esas 2017/11 Karar sayılı kesinleşen kararı gereğince ipotek resmi senedi içeriğinde ipotek sorumluluğu dışında, davacının ayrıca müteselsil kefil olarak sorumlu bulunduğuna ilişkin bir hüküm bulunmadığından, genel kredi sözleşmesinden dolayı borçlu olmadığının tespitine karar verildiğinden davacı ...'nın müteselsil kefaletten dolayı da sorumlu olmadığı hususunun kesin hüküm ile sabit olduğu, Ankara 31. İcra Müdürlüğü'nün 2016/4585 Esas sayılı takip dosyasının dayanağının da açıkça Kırıkkale 1. İcra Müdürlüğü'nün 2012/1318 Esas sayılı takip dosyasında yapılan ipoteğin paraya çevrilmesi yoluyla takip sonucu satılan taşınmaz bedellerinin alacağı karşılamadığından bakiye alacak üzerinden düzenlenen kesin rehin açığı belgesine dayandığı anlaşıldığından ilk derece mahkemesince davanın kabulüne yönelik kararı usul ve yasaya uygundur.
 
 ## İzmir BAM 17. HD 2023/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864300000)
 
 Davalı vekili İzmir 1.ATM' nin 2010/272 E.sayılı dosyasına sunmuş olduğu 16.07.2010 havale tarihli cevap dilekçesinde özetle; dava dışı borçlu ...'a Genel Kredi Sözleşmesi-Gayrinakdi Kredi Sözleşmesi ve Bankacılık Hizmetleri Sözleşmesine dayanılarak verilen krediler nedeni ile mülkiyeti ...'a ait olan iki parça taşınmazın 250.000,00-TL bedelle ipotek edildiğini ve daha sonra bu taşınmazların davacı ...'a satıldığını, satılan bu taşınmazlar için İzmir 11.
 
@@ -187,6 +205,8 @@ Mahkeme istinafa konu kararında özetle; İhtiyati haciz kararı verilebilmesi 
 
 ## İstanbul BAM 12. HD 2022/1791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847342000)
+
 GEREKÇE: Açılan dava, taşınır rehni sözleşmesinden kaynaklı alacağın tahsili için başlatılan icra takibine vaki itirazların iptali istemine ilişkindir. Alacakların güvence altına alınması özel hukukun temel amaçları arasında yer alır. Bu amaç doğrultusunda ortaya çıkan güvence araçları özel hukukta şahsi ve ayni güvence olmak üzere ikiye ayrılır. Ayni güvencede şahsi güvenceden farklı olarak güvencenin içeriğini kişiler değil malvarlığı oluşturmaktadır. Hukukumuzda alacağa bu tür bir güvenceyi sağlayan ayni güvence rehin hakkıdır. Rehin hakkı, taşınır ve taşınmaz rehni şeklinde gerçekleşebilir. (Şener, Y.S.: Türk Hukukunda İpotek ve Uygulaması, Ankara 2010, Genişletilmiş 3. Baskı, Önsöz). İcra ve İflâs Kanunu'nun "Rehnin paraya çevrilmesi yoluyla takip" başlıklı beşinci babı, taşınır rehninin paraya çevrilmesi (m. 145-147) ile ipoteğin paraya çevrilmesini (m. 148- 150/d) ayrı ayrı düzenlemekte, ipoteğin paraya çevrilmesi bölümünde ise "ilamlı" takip (m. 149- 149/a- m. 150/h) ile "ilamsız" takibi (149/b- 150/a) ayrı ayrı hükümlere tabi tutmaktadır.
 Taşınır rehninin paraya çevrilmesinde ödeme emrine itiraz İİK 147.madde de" Ödeme emrine itiraz hakkında 62 den 72 nci maddeye kadar olan hükümler uygulanır. Ancak; 1. Rehin hakkına açıkça itiraz edilmemişse, alacaklının rehin hakkı takip safhası içinde artık tartışma konusu olamaz. 2. Sırf rehin hakkına itiraz olunduğu takdirde, alacaklı, rehnin paraya çevrilmesi yoliyle takipten vazgeçerek, takibin haciz yolu ile devamını istiyebilir. Bu takdirde, borçluya mal beyanında bulunması için yedi gün mühlet verilir." şeklinde düzenleme alanı bulmuştur. Takip borçlusunun rehin hakkına itiraz hakkı bulunduğu açıkça düzenlenmiştir.İİK 150.madde de düzenlenen ve rehin hakkına itiraz hakkını ortadan kaldıran hüküm ise gayrımenkuller hakkında ipoteğin paraya çevrilmesi yolu ile icra takiplerinde söz konusu olmaktadır. Somut olayda İstanbul Anadolu ... İcra Dairesinin ... E.
 Sayılı dosyası ile taşınır rehnin paraya çevrilmesi yolu ile ilamsız icra takibi olduğu, davalıların icra takibine ayrı ayrı itiraz ederek hem alacak ve ferilerine hem de İİK 147.maddesine göre rehin hakkına itirazda bulundukları, davalıların rehin hakkına itiraz hakları olup İİK 150.maddenin uygulanma alanı bulunmadığı, bunun doğal sonucu olarak İİK 72.madde uyarınca menfi tespit davası açılmasının veya rehin sözleşmesinin iptaline yönelik bir karar alınmasının gerekli olmadığı, davalıların icra takibine yaptıkları itiraz çerçevesinde mahkemece rehin hakkına itirazın incelendiği sonrucuna varılmakla kararda hukuka aykırılık bulunmamıştır. Açıklanan nedenlerle, rehin hakkına itirazın incelenemeyeceğine yönelik davacı vekilinin istinaf sebebi yerinde olmadığından istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -194,6 +214,8 @@ Sayılı dosyası ile taşınır rehnin paraya çevrilmesi yolu ile ilamsız icr
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/1692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813174600)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; arabuluculuk dava şartı yerine getirilmediğini; davanın yetkisiz mahkemede açıldığını; davaya konu kambiyo senedi bir çek olup, türk ticaret kanunu hükümlerine göre çekte rehin cirosunun yapılmasının mümkün olmadığını; davacı tarafından aynı iddialarla dava açılmış ve derdest olduğunu beyan ile; davanın reddine, karar verilmesini talep etmiştir.
 
@@ -203,6 +225,8 @@ Eldeki uyuşmazlıkta; davalı alacaklı Türk Ekonomi Bankası Anonim Şirketi 
 
 ## Ankara BAM 22. HD 2022/1669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842691300)
+
 Mahkemece, davaya konu ipotek dava dışı ...'in borcunun teminatlandırılması için verilmediğinden, dava dışı ...'in borcu nedeniyle ipoteğin paraya çevrilmesi yolu ile satışı talep edilemeyeceğinden davacının bu nedenle borçlu olmadığının tespiti ile ipoteğin fekki talebi yönünden, davalının ipotek kaspamında davacıdan alacağının bulunduğu iddia edilmediği, bu konuda alacağın varlığına ilişkin delil de sunulmadığından taşınmazlara konulan ipoteğin fekkine karar verilmiş; davalı vekilinin istinafı üzerine Dairece 30.06.2021 T, 2018/2734 E, 2021/1184 K sayılı karar ile; eldeki davada ipoteğin kaldırılması ve menfi tespit davası istenilmiş olup, HMK'nin 12/1.maddesi uyarınca taşınmaz üzerindeki ayni haklara ilişkin davalarda taşınmazın bulunduğu yer mahkemesi kesin yetkili olup, ipoteğe konu taşınmazın Samsun ili Bafra ilçesinde bulunduğu anlaşıldığından, somut olayda ipoteğin fekki istemi yönünden Bafra Mahkemeleri kesin yetkili olduğu (Y19HD., 09/10/2017, 2016/12427 Esas, 2017/6756 Karar ile Y19HD., 29/04/2019 tarih, 2018/2081 Esas, 2019/2778 Karar); bu bakımdan davacının ipoteğin fekki istemine yönelik olarak, davanın tefriki ile sözkonusu istem yönünden taşınmazın bulunduğu yer
 mahkemesinin yetkili olduğu gerekçesi ile davanın usulden reddine karar verilmesi gerektiği, HMK'nun 353/1. fıkra (a-4) maddesinde yer alan "diğer dava şartlarına aykırılık bulunması" şeklindeki düzenleme gereğince ilk derece mahkemesi kararının esası ve istinaf itirazları incelenmeden kaldırılmasına karar verilmesi gerektiği bildirilmiştir.
 
@@ -211,6 +235,8 @@ mahkemesinin yetkili olduğu gerekçesi ile davanın usulden reddine karar veril
 -Davanın KABULÜ ile dava konusu taşınmazlar üzerine konulan ipoteğe istinaden davalıya borçlu olmadığının tespiti ile söz konusu ipoteklere istinaden Ankara 27. İcra Müdürlüğünün 2016/20510 esas sayılı dosyası üzerinden yürütülmekte olan ipoteğin paraya çevrilmesi suretiyle yapılan takibin bu nedenle iptaline; davalı takip yapmakta kötü niyetli olduğundan İİK'nun 72 maddesi gereğince 100.000,00 TL'nin %20'si oranında olmak üzere 20.000,00 TL kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2022/1590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812630100)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 1. Asliye Ticaret Mahkemesi'nin 04.03.2020 tarih ve 2017/559 Esas - 2020/147 Karar sayılı kararıyla; "Dosya kapsamı hep birlikte değerlendirildiğinde, taraflar arasında yapılan taşıt rehin sözleşmesinin geçerli olduğu, tarafların sözleşme serbestisi kapsamında doğmuş ve doğacak borçlar için rehin verebileceği ve ancak rehin veren davacının rehin verilen araçların kasko bedeli ile sınırlı olmak şartıyla bu sınır içinde kalan borçtan sorumlu olacağı, nitekim davacı borçlunun rehinlerin paraya çevrilmesi amacı ile Konya ...
 
@@ -223,6 +249,8 @@ Ayrıca, mahkemece aldırılan iki rapor arasında çelişki oluştuğu gerekçe
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-Davalı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 3-İstanbul 1.Asliye Ticaret Mahkemesi'nin 04/03/2020 tarih, 2017/559 E. - 2020/147 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847731100)
 
 Davacı vekili dava dilekçesinde özetle; davalı banka tarafından 05.04.2019 tarihinde müvekkili aleyhine aynı gün hem ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibi yapıldığını hem de toplam 348.105,36.-TL alacağın tahsili talebiyle ilamsız icra takibi başlatıldığını, bu takibin kamu düzenine ilişkin emredici kanun maddesi olan İİK md 45'e aykırı olduğunu, bu takip sebebiyle davalıya herhangi bir borçlarının bulunmadığını, müvekkili şirketin hem asaleten hem de kefaleten davalıya olan borçlarının tamamının grup şirketlerinden ....Şti tarafından verilen ipotek ile teminat altında olduğunu, Eskişehir 7.İcra Müdürlüğünün 2019/4409 esas sayılı dosyasında mevcut takip talebi ve ödeme emri ve ekleri incelendiğinde bu dosyanın Eskişehir 1.
 

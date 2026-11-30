@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/2617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185625200)
+
 Davacı vekili dava dilekçesinde özetle; davalı alacaklı tarafından Adana 4. İcra Müdürlüğünün 2020/... esas sayalı dosyası ile 21/01/2011 tarihli sözleşme başlıklı belge dayanarak gösterilerek ilamsız icra başlatıldığını, sözleşmenin ... ile .... Muh.
 
 …
@@ -39,6 +41,8 @@ Adına Libya?...Bankası projesinin alınma safhasında yapmış olduğu işler 
 eldeki davada davalı alacaklının kötü niyetli olarak takip başlattığının ispatlanamadığı, sonuç olarak ilk derece mahkemesince davanın kabulü ile davacının kötü niyet tazminatı isteminin reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İstanbul BAM 37. HD 2025/2285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167022000)
 
 K A R A R İstanbul 33. Asliye Hukuk Mahkemesince, "...Dava, menfi tespit talebine yöneliktir. Kambiyo senetleri ve çek TTK'da düzenlendiğinden, çeke dayalı olarak açılan davalar TTK 4. Madde gereğince mutlak ticari dava olduğundan, zamanaşımına uğramış dahi olsa çekten dolayı açılacak menfi tespit davalarının Asliye Ticaret Mahkemesi'nde görülmesi gerektiği..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 20. Asliye Ticaret Mahkemesi ise, "... her ne kadar Asliye Hukuk Mahkemesince davanın ticari dava olduğu belirtilerek görevsizlik kararı verilmişse de; davanın ilamsız icra yoluyla davacı aleyhine ... Bankası A.Ş.'nin 31.12.2015 tarih ...
 Seri numaralı 32.000,00 TL bedelli çekten kaynaklı icra takibine dayalı olarak menfi tespit istemine ilişkin olduğu, icra takibinin ilamsız icra takibi olduğu, davacının ve davalının tacir olduğuna dair dosya kapsamında evrak bulunmadığı, çekin keşide edildiği tarih itibariyle zamanaşımı süresinin dolmuş olduğu ve delil başlangıcı niteliğinde olan senedin kambiyo senedi vasfını kaybetmiş bulunduğu, bu durumda davanın mutlak ticari dava sayılamayacağı, somut olayda 6102 sayılı TTK hükümlerinin uygulanamayacağı ve uyuşmazlığın çözümünde Asliye Ticaret Mahkemelerinin görevli olmadığı..." gerekçesiyle görevsizlik yönünde karar vermiştir. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
@@ -92,7 +96,7 @@ Davacı vekili, davalı tarafından Bursa .... İcra Müdürlüğünün .... E. 
 
 …
 
-Davalı vekili, müvekkilinin dava konusu senedi icra dosyasında borçlu olan Turgay Özbay'dan olan alacağı karşılığında Turgay Özbay'ın keşide etmesi sonucu aldığını, dolayısıyla hem davacı hem de ...'ın müvekkiline karşı sorumlu olup borçlu konumda olduklarını, istirdat talebinin zamanaşımına uğradığını, müvekkilinin iyi niyetli 3. kişi durumunda olmasından ötürü kötüniyet tazminatından sorumlu olmadığını savunarak davanın reddini talep etmiştir.
+Davalı vekili, müvekkilinin dava konusu senedi icra dosyasında borçlu olan ...'dan olan alacağı karşılığında ...'ın keşide etmesi sonucu aldığını, dolayısıyla hem davacı hem de ...'ın müvekkiline karşı sorumlu olup borçlu konumda olduklarını, istirdat talebinin zamanaşımına uğradığını, müvekkilinin iyi niyetli 3. kişi durumunda olmasından ötürü kötüniyet tazminatından sorumlu olmadığını savunarak davanın reddini talep etmiştir.
 
 …
 
@@ -104,6 +108,8 @@ Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde
 talebinin kabulünde isabetsizlik bulunmadığı, mahkemece sehven fazla hesaplanan yargılama giderine ilişkin tavzih kararı verildiği anlaşıldığından, davalının istinaf başvurusunun HMK’nın 353/1-b-1 maddesine göre esastan reddine karar verilerek, aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2025/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184814100)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı yanın İstanbul 3. İcra Müdürlüğü'nün ...Esas sayılı dosyası ile başlattıkları takipte, müvekkiline karşı borçlu olmadığının tespiti ile çekin zaman aşımına uğramış olması ve dosyanın takipsiz bırakılmış olması nedenleri ile takibin iptaline karar verilmesini talep ettiklerini, menfi tespit davalarında “hukuki yarar” şartının çok önemli bir husus olduğunu bu davalarda hukuki yararın tespit edilmesi ve neticelendirilmesinin son derece teknik ve geniş çaplı bir hukuki değerlendirme yapmayı gerektirdiğini, davacının iş bu davayı açmakta hukuki menfaatinin bulunmadığını, davacı yanın keşide etmiş olduğu; ...
 
@@ -117,6 +123,8 @@ Davada harca esas değer takip çıkış miktarı olduğu görülen 88.377,88 TL
 Davalı vekilinin istinaf isteminin KISMEN KABULÜNE,2-İstanbul 5. Asliye Ticaret Mahkemesi'nin 17/10/2023 tarih, 2023/416 Esas, 2023/737 Karar. sayılı kararının KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2025/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186321300)
 
 Davacı vekili, dava dışı ... İnş. Taah.
 
@@ -134,6 +142,8 @@ Davalı vekilinin istinaf itirazlarının 6100 sayılı HMK'nın 353/(1)-b.1 mad
 
 ## İstanbul BAM 16. HD 2025/1353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182359300)
+
 Davalı vekili cevap dilekçesinde; zorunlu arabuluculuk yoluna başvurulması gerekirken davacı şirket tarafından dosyaya herhangi bir tutanak sunulmadığını, davacı şirket aleyhinde başlatılan icra takibi incelendiğinde takip başlatılırken yabancı para cinsi TL olarak çevrilmiş ve ödeme Türk Lirası olarak talep edildiğini, bu nedenle de takip öncesi faiz usule uygun olarak avans faizi seçildiğini, Davacı taraf her ne kadar tüm takibin tedbiren durdurulmasını talep etmiş olsa da asıl alacağı ve diğer ferilere itirazı olmadığından bu talebinin reddini ve davanın reddini talep etmiştir.
 
 …
@@ -147,6 +157,8 @@ Yargıtay (Kapatılan) 19 HD, 2014/612, 2014/2835K, 12.02.2014 Tarihli kararı)D
 
 ## Samsun BAM 3. HD 2025/1167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181402100)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafın davacı hakkında düzenleme tarihi 08.02.2008, ödeme günü 15.02.2008 olan 30.000 TL bedelli senede istinaden Çarşamba İcra Müdürlüğünün .... (.... E.) sayılı dosyasıyla kambiyo senetlerine özgü haksız icra takibi başlatıldığını, taraflarınca Çarşamba 2.İcra Hukuk Mahkemesinin ....
 
 …
@@ -158,6 +170,8 @@ Davalı tarafından davaya cevap verilmediği anlaşılmıştır.
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle, Çarşamba 2.İcra Hukuk Mahkemesi'nin ....E. .... K. Sayılı dosyası ile davaya ve Çarşamba İcra Dairesi'nin .... E. (.... eski esas) takip dosyasına konu edilen senetlerin zamanaşımına uğradığından bahisle icranın geri bırakılmasına karar verilip, bu karar kesinleştiğinden ve davacının iddiasına konu takip zaten geri bırakılmış olduğundan, bu takip nedeniyle menfi tespit iddiasında bulunmasında bu aşamada hukuki yararı bulunmadığının anlaşılmasına göre; kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2025/1164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159410300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; dosyanın incelenmesinde; davacının ödemeyi 11.08.2022 tarihinde yaptığı, davayı ise 31.08.2023 tarihinde açmış olduğu, davanın kanunda belirtilen hak düşürücü sürede açılmadığı gerekçesiyle, davanın reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -187,6 +201,8 @@ Kambiyo senetlerine mahsus haciz yolu ile takipte takibin kesinleşmesinden önc
 
 ## Erzurum BAM 3. HD 2025/946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162197300)
+
 Davacı vekili istinaf başvuru dilekçesinde; bahse konu çekin banka kredileri açısından garanti olması amacıyla hatır çeki olarak davalıya verildiğini, müvekkilinin davalıya böyle bir borcunun bulunmadığını, mahkemece bu konuda hiçbir araştırma yapılmadığını, dava dilekçesinde açıkça neden dayanıldığını izahı edilen müvekkilinin delilinin toplamayan mahkemece, verilen kararın fahiş hatalı olduğunu, davalının kullanmış olduğu kredilere dair özellikle dava konusu yapılan çekin kredilerde teminat ya da kredi notunun yükseltici bir kriter olarak kullanıp kullanılmadığının sorulması için bankalara müzekkere yazılmasını talep ettiklerini, somut olayda davalının savunmasının müvekkiline ödünç para verildiği ve para karşılığında davaya konu çekin verildiğine yönelik olduğundan TBK 389. maddesi gereği borcun zamanaşımına uğradığını, tacir olan şirket yakıtlarına işlenmeyen bu çek ile alacaklı olarak ticari defter yerine şaibeli ve yanlı tanık beyanlarına itibarla hüküm tesis edilmesinin hatalı olduğunu, iddianın borcun olmadığına yönelik olduğunu, yokun ispatı söz konusu olamayacağından ve ilamsız takip yapan davalının temel ilişkiyi ispat etmesi gerektiğinden alacağın ispat yükünün
 davalının kedisinde olduğunu, tacir olan iki şirket arasında ticari defterlerin incelenmesinde böyle bir alacak borç ilişkisinin olmaması ve çekin bedelsiz olduğunun sübut bulacağını, bilirkişi tarafından yapılan değerlendirmede müvekkilinin davalı tarafa gerçek ve somut bir borcu olmadığının sübut bulduğunu, davalı tarafından ileri sürülen borç iddiasının haksız, kötü niyetli ve sebepsiz zenginleşme amaçlı olduğunu, dava konusu çekin zamanaşımna uğramış olması nedeniyle davalı tarafça ilamsız icra takibine konu edildiğini, icra takibinin ilamsız olarak yapılması halinde çekin illetten mücerret olması durumunun uygulanamayacağını ve davalının taraflar arasındaki ticari ilişkiyi ispat ederek alacağını ispat etmesi gerektiğini, davalı alacaklıya borçlu olunmadığının tespitine karar verilmesi gerekirken ve yine davalının tüketim ödüncü iddiasında dahi istem hakkının zamanaşımına uğradığı açıkken aksi yönde verilen kararın hatalı olduğunu savunarak mahkemece verilen kararın kaldırılması talebi ile istinafa başvurmuştur.
 
@@ -200,6 +216,8 @@ Borçlunun zamanaşımı definde bulunması üzerine bononun hamili, kambiyo huk
 Davacı vekilinin istinaf itirazlarının 6100 sayılı HMK'nın 353/(1)-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159574500)
 
 GEREKÇE: Asıl dava, faktoring sözleşmesinin haksız olarak feshedildiği iddiasıyla, davacı tarafından davalıya verilen çeklerin istirdatı, çekler tahsil edilmişse çek bedellerinin davalıdan tahsili, davacının davalıya borçlu bulunmadığının tespiti, haksız feshe dayalı fazladan ödenen faizin tahsili, haksız fesih nedeniyle maddi ve manevi tazminat; birleşen dava ise davaya konu çekten dolayı davacının davalıya borçlu bulunmadığının tespiti,, çek bedelinin davalıdan tahsili, aksi halde çekin istirdatı talebine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde asıl ve birleşen davanın kısmen kabulüne karar verilmiştir. Karar taraf vekilleri tarafından istinaf edilmiştir. 1-Birleşen dava yönünden;
 12/03/2020 tarihinde açılan birleşen davanın dava değerinin 4.900-TL olduğu, dava sonunda 4.900-TL'nin davalıdan alınarak davacıya verilmesine karar verildiği, dava tarihinde istinaf kesinlik sınırın 5.390-TL olduğu, bu nedenle ilk derece mahkemesinin kararı miktar yönünden kesin nitelikte olduğu anlaşılmakla, davacı vekili ve davalı vekilinin istinaf talebinin usulden reddine karar vermek gerekmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 14. HD 2026/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196623500)
+
 Davacı vekili dilekçesinde özetle; müvekkilinin meyve ve sebze üreticisi olduğunu, davalının da komisyoncu olduğunu, müvekkili tarafından üretilen meyve ve sebzelerin satılmak üzere davalı komisyoncuya teslim edildiğini, davalının bu ürünleri satmasına rağmen müvekkilinin payını ödemediğini, bunun tahsili amacıyla icra takibi başlatıldığını ancak davalının takibe haksız olarak itiraz ettiğini beyan etmiş, itirazın iptaline ve inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -48,6 +50,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda her iki tara
 
 ## İstanbul BAM 14. HD 2026/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199331600)
+
 Davacı vekili, dava dilekçesinde özetle; taraflar arasında düzenlenen konsinye satım sözleşmesi ile ticari ilişki kurulduğunu, davalının bu sözleşme kapsamında müvekkiline ait konsiye malların satışını gerçekleştirmesine rağmen fatura düzenlemediğini, satışlardan müvekkilini haberdar etmediğini, istenmesine rağmen davalının bilgi de vermediğini, sözleşmede fiyat farkı faturası, ciro pirimi ve destek faturası kesilmesine ilişkin hükümler bulunduğunu, müvekkiline ait malların satılmasına rağmen bu durumun bildirilmediğini, buna rağmen müvekkiline vade farkı ve ciro primi faturası tebliğ edildiğini, davalının cari hesap bakiyesini ödememesi üzerine 196.432,53 TL alacağın tahsili için icra takibi yapıldığını, icra takibinden sonra tarafların 206.599,12 TL fiyat farkı faturası düzenlemesine rağmen müvekkilinin konsinye ürünlerinin satıldığına ilişkin bilgi verilmediğini, bu nedenle davalı tarafından düzenlenen faturanın kabul edilmediğini, takip tarihinden sonra alacak tutarlarının arttığını ileri sürerek, Bakırköy 10.İcra Müdürlüğünün ...
 
 …
@@ -68,6 +72,8 @@ Mahkemece yapılan 27.04.2021 tarihli duruşmada, davacı tarafça sunulan çer�
 HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2026/244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194521400)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı ... A.Ş. arasında 17.08.2022 tarihinde "Muhtelif Elektrik İşleri Hizmet Alım Sözleşmesi" imzalandığını, bu sözleşme çerçevesinde davalı-borçluya ...Bankası A.Ş. Sultanbeyli Şubesi tarafından düzenlenen 12.08.2022 tarihli... referans numaralı 102.000,00 TL tutarlı teminat mektubunun teslim edildiğini, teminat mektubunu sözleşme fesih edilene kadar muhafaza ile sorumlu olan davalının bu sorumluluğunu ihlal ederek teminat mektubunun bağlandığı sözleşme yürürlükte iken 19.06.2023 tarihinde teminatı mektubunu irad kaydettiğini, haksız ve hukuka aykırı biçimde irad kaydı üzerine Beşiktaş 28.
 
@@ -91,6 +97,8 @@ Yasal düzenleme kapsamında Hakimler ve Savcılar Kurulu Birinci Dairesinin 03.
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 2024/53 E. 2025/417 K. sayılı 08/05/2025 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
 
 Davalı ... gemisi donatanı taşıyan ...Ltd. savunmasında özetle; yük hasarının yerinde tespit edilmemiş olduğunu, yapılan incelemenin de davalı taraflara bildirim yapılmadan tek taraflı olarak yapıldığını, gemi kaptanına veya davalılara hasara ilişkin hiçbir hasar ihbarı yapılmadığını, yüke ilişkin hasar tespitinin, yükün kara yolu taşıması sonunda alıcısının tesislerinde yapıldığını ve tutanak altına alındığını, tutanakların gönderen ile alıcı arasındaki mahsuptaşma evrakları olduğunu, davacı tarafından tek taraflı olarak sunulan hasar tespit tutanaklarının kanıt sayılamayacağını, gemide oluşmuş hasarların tespitinin, gemi ve yük tarafının birlikte yapacakları bir ekspertiz ile tespit edileceğini ve ortak rapor ile tespit edilmiş hasarların kanıt teşkil edebileceğini, gönderilenin yüklerde hasar bulunduğunu taşıyana veya boşaltma limanındaki temsilcisine yazılı olarak ve yüklerin teslim edildiği zamanda ihbar etmediklerini, yazılı ihbarın yapılmadığını, yüklerin yüklenmesi, tahliyesi, istifi ve bağlanması-sökülmesi sırasındaki işlemlerden geminin kusurlu olmadığını, sefer sırasında gemi kaptanının herhangi bir operasyonel hatasından söz etmenin, gemi ambarlarının kapalı ve bir
 işleme tabi olmamasından dolayı söz edilemeyeceğini, tahliye limanında ortaya çıktığı belirlenmiş hasarların gemi kaptanının hatalarından dolayı olduğunun davacı tarafından ortaya konulamadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -124,6 +132,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İstanbul BAM 13. HD 2026/81 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196457200)
+
 6102 Sayılı Türk Ticaret Kanununun 573'üncü maddesinin ikinci fıkrasında düzenlenmiş olan: "Ortaklar, şirket borçlarından sorumlu olmayıp, sadece taahhüt ettikleri esas sermaye paylarını ödemekle ve şirket sözleşmesinde öngörülen ek ödeme ve yan edim yükümlülüklerini yerine getirmekle yükümlüdürler. " kuralının istisnası olduğunu, görüldüğü üzere; şirketten tahsil edilemeyen veya şirketten tahsil edilemeyeceği anlaşılan amme alacakları söz konusu ise, ortakların, sermaye hisseleri oranında doğrudan doğruya borçtan sorumlu olduklarını,Amme Alacağı kavramının tanımının 6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 1'inci maddesinde;
 "Devlete, vilayet hususi idarelerine ve belediyelere ait vergi, resim, harç, ceza tahkik ve takiplerine ait muhakeme masrafı, vergi cezası, para cezası gibi asli, gecikme zammı, faiz gibi fer'i amme alacakları ve aynı idarelerin akitten, haksız fiil ve haksız iktisaptan doğanlar dışında kalan ve amme hizmetleri tatbikatından mütevellit olan diğer alacakları ile; bunların takip masrafları hakkında bu kanun hükümleri tatbik olunur." şeklinde yapıldığını, görüldüğü üzere; devlete, il özel idarelerine ve belediyelere ait, vergi, resim, harç, ceza tahkik ve takiplerine ait muhakeme masrafı, vergi cezası, para cezası gibi asli, gecikme zammı, faiz gibi fer'i amme alacakları ile akitten, haksız fiilden, haksız iktisaptan doğanlar hariç olmak üzere, amme hizmetlerinden doğan her türlü alacaklar ve bunların takip masraflarının amme alacağı olduğunu,Dava konusu şirkete karşı iki farklı icra dosyasından ... A.Ş tarafından elektrik borcundan dolayı icra takibi başlatıldığını; bir amme hizmeti olan elektrik dağıtımının amme alacağı olduğu konusunda bir şüphe bulunmadığını, Küçükçekmece 1. İcra Dairesi ... sayılı dosyasına müvekkilince ödenen miktarın 5.169,00 TL (ek-1 ödeme makbuzu);
 Küçükçekmece 3.
@@ -133,6 +143,8 @@ Küçükçekmece 3.
 İstanbul 1. Asliye Ticaret Mahkemesi'nin 14/03/2023 tarih ve 2022/333 Esas ve 2023/162 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/61 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193741600)
 
 Öte yandan; Yargıtay 17. Hukuk Dairesi, İstanbul Bölge Adliye Mahkemesinin 9. Hukuk Dairesi kararını yok hükmünde sayarak, Sigorta Tahkim Komisyonun 22.03.2017- 2017/İHK-954 E. Sayılı kararına yönelik, davalı ... istinaf başvurusunu temyiz başvurusu kabul edilerek incelemiş, temyiz incelemesi neticesinde İtiraz Hakem Heyeti tarafından, ... ve ... hakkında verilen kararlar miktar itibariyle temyize tabi olmadığından, bu davacılar yönünden temyiz isteminin reddine, davacılar ... ve ... yönünden ise temyiz taleplerinin esastan reddine karar verildiği anlaşılmaktadır. Söz konusu İtiraz Hakem Heyeti kararı kesinleşmeden önce Ankara 15. İcra Müdürlüğü'nün 2019/6097 E. dosyasında tüm destek alacaklıları tarafından başlatılan ilamlı icra takibine konu edildiği, dosya içerisinde bulunan takip talebi suretinden anlaşılmaktadır. Söz konusu kararın İstanbul Bölge Adliye Mahkemesi 9.
 Hukuk Dairesi tarafından ... ve ... yönünden kaldırılarak, bu davacılar yönünden tazminat taleplerinin reddine, diğer davacılar ... ve ... hakkında ise İtiraz Hakem Heyeti tarafından verilen kararın kesin olması nedeniyle kesinleşen hakem kararı çerçevesinde yeninden esas hakkında verilen karar sonrasında, borçlu ..., söz konusu icra dosyasında karar gereğince ödeme yaptığını belirtmiştir. Söz konusu ödeme sonrasında İstanbul Bölge Adliye Mahkemesi tarafından verilen kararın yok hükümünde sayılması ve İtiraz Hakem Heyeti kararının Yargıtay incelemesinden geçerek kesinleşmesi sonrasında daha önce icra takibine konu edilen itiraz hakem heyeti kararı, İİK'nın 40. Maddesi gereğince uygulama yapılması yerine, bu defada Ankara 27. İcra Müdürlüğünün 2021/4522 E. Sayılı dosyasında bir kısım davalılar yönünden yeniden takibe konu edildiği anlaşılmaktadır.
@@ -164,6 +176,8 @@ Yasal düzenlemeler kapsamında somut olay değerlendirildiğinde; Sigorta Tahki
 
 ## İstanbul BAM 13. HD 2025/2217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
+
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -180,6 +194,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 13. HD 2025/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186813000)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirketin 27/04/2023 tarihinde Kazakistan merkezli "... ... Service LLC" firması ile forwarding sözleşmesi akdedildiğini, bu sözleşme kapsamında 14.408,20 USD taşıma bedeli karşılığında malların Almanya'dan Kazakistan'ın Uralsk şehrine taşınması hususunda anlaşıldığını, taşınacak ürün kodları ...olduğunu, anlaşmada malların Türkiye'den transit olarak geçeceğini, sözleşme gereğince malların taşınması için davalı ... firması ile 24/11/2022 tarihinde sözleşme akdedildiğini, malların tırlara yüklenerek İstanbul'daki depoya sağlam bir şekilde teslim edildiğini, ...
 
 …
@@ -194,6 +210,8 @@ Mahkemece yapılacak iş, tahkim itirazının tüm davalılar yönünden geçerl
 İstanbul 4. Asliye Ticaret Mahkemesi'nin 25/03/2025 tarih ve 2024/768 Esas ve 2025/251 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190012200)
 
 GEREKÇE : Dava, 31/07/2021 tarihinde davacı yana ZMMS .... plaka sayılı araç ile .... plaka sayılı araçlar arasında meydana gelen maddi hasarlı trafik kazasından kaynaklı davacı tarafça karşı araç malikine doğrudan ve tahkim komisyonu kararı neticesi olmak üzere yapılan ödemelerin olay yeri terk sebebine dayalı davalıdan tahsiline yönelik Aliağa İcra Müdürlüğünün 2022/6415 E sayılı dosyası üzerinden başlatılan takibe yapılan itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 

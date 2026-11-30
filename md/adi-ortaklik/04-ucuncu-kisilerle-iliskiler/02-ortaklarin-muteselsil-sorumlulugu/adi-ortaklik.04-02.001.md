@@ -107,7 +107,7 @@ Bu durumda davalı ile dava dışı ... arasında dershane işletmeciliği konus
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72220000)
 
-B.K.nun 534/3. maddesinde ise; yetkili mümessil tarafından şirket nam ve hesabına borçlanılan borçtan şeriklerin, yalnız şirketteki hisseleriyle değil bütün malları ile müteselsilen sorumlu oldukları açıklanmıştır.Müştekiler vekilinin yargılama aşamasında açıkladığı gibi, Sadri Şener'in borçlu şirketlerinin ve adi ortaklığın, yetkilisi ve temsilcisi olduğunun kabul edilmiş bulunmasına, imzaların inkar edilmemiş olmasına, …
+B.K.nun 534/3. maddesinde ise; yetkili mümessil tarafından şirket nam ve hesabına borçlanılan borçtan şeriklerin, yalnız şirketteki hisseleriyle değil bütün malları ile müteselsilen sorumlu oldukları açıklanmıştır.Müştekiler vekilinin yargılama aşamasında açıkladığı gibi, ...'in borçlu şirketlerinin ve adi ortaklığın, yetkilisi ve temsilcisi olduğunun kabul edilmiş bulunmasına, imzaların inkar edilmemiş olmasına, …
 
 ## Yargıtay 12. HD 2007/6537 K.
 

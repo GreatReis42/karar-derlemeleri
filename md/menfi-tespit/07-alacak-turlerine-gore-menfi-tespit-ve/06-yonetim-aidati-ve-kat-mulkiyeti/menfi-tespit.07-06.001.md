@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163495700)
+
 İlk Derece Mahkemesince verilen kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -30,6 +32,8 @@ Somut olayda;
 edeceği, alınan bilirkişi raporuna göre ihtarnamelerin gerçek borç durumunu yansıtmadığı ve usulüne uygun olmadığı, bu nedenle ihraç kararına dayanak teşkil etmeyeceği, davacının ihracının da usulsüz olduğu gerekçesiyle davanın kısmen kabulü ile davalı kooperatifin, davacının ihracına ilişkin 26.09.2016 tarihli ve 74 sayılı yönetim kurulu kararının davacı yönünden iptaline, davalı tarafından davacıya gönderilen birinci ve ikinci ihtarnamelerde yazılı 39.595,00 TL eşitleme borcundan dolayı, davacının davalıya borçlu olmadığının tespitine, davalı kooperatif tarafından davacıya gönderilen birinci ve ikinci ihtarnamelerde yazılı 21.166,00 TL aidat borcunun 18.202,10 TL’sinden dolayı davacının davalıya borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 ## Yargıtay HGK 2025/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131829600)
 
 1\.
 
@@ -52,6 +56,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784809800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, birikmiş aidat ve gecikme faizi borcunu ödemeyen kooperatif üyesi davalı aleyhine Ankara 5. İcra Müdürlüğünün 2010/10588 sayılı dosyasında icra takibi başlattığını, davalının haksız olarak takibe itiraz ettiğini, icra dosyasına sunulan itiraz dilekçesinde borcunu zımnen kabul eden davalının Ankara 5.
 
 …
@@ -69,6 +75,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734267600)
+
 Davacı vekili dava dilekçesinde; ...
 
 …
@@ -83,6 +91,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678501500)
+
 Davalılar vekili savunmalarında, müvekkili davalıların iddia edildiği kadar borçlarının bulunmadığını savunarak elindeki belgeleri ibraz etmiş ve davacı kooperatifin noterden tasdikli olan ticari defterlerinin incelenmesini talep etmiştir. İlk alınan bilirkişi raporunda ticari defterlerin Sanayi Ticaret Bakanlığı kontrolörü Ahmet Arıkan’da olması nedeniyle incelenemediği belirtilmiş, davacı vekilince kooperatifin ticari defterlerinin noter onaylı olmadığı ileri sürülmüş, bilirkişi tarafından ibraz edilen kayıtlara göre inceleme yapılmıştır.
 
 …
@@ -92,6 +102,8 @@ Asliye Ticaret Mahkemesinin 09.07.2015 tarihli ve 2015/232 E., 2015/459 K. sayı
 verilmiştir.
 
 ## Yargıtay HGK 2018/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402701900)
 
 Davalı vekili, müvekkilinin kooperatif üyeliğinden istifa ettiğini noter ihtarnamesi ile davacıya tebliğ ettirdiğini, zaten müvekkilinin aidat borçlarına karşılık birçok ödemelerde de bulunduğunu, borcunun kalmadığını savunarak, davanın reddi ile davacının %20 oranında haksız takip tazminatına karar verilmesini talep etmiştir.
 
@@ -109,6 +121,8 @@ Hal böyle olunca, noter kanalıyla gönderilen istifa ile ortaklıktan çıkma 
 
 ## Yargıtay HGK 2013/1653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77403600)
+
 Davalı vekili, davacının kooperatife karşı mali yükümlüklerini yerine getirmediğini, ihraç işleminin usule uygun olduğunu, davacının borçlu olmadığının tespitine ilişkin davasının ise ayrı bir dava halinde açılması gerektiğini savunarak, davanın reddine karar verilmesini istemiştir …
 
 Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacıya gönderilen birinci ve ikinci ihtarnamelerde belirtilen meblağların gerçek borç miktarına uygun olmadığı, ayrıca ihtarnamelerde anapara ve faiz miktarının dayanaklarının açıklanmadığı gerekçesiyle, ihraç kararının iptaline karar verilmiştir.
@@ -122,6 +136,8 @@ Yukarıda yapılan açıklamalar göstermektedir ki, ihraç kararının iptali i
 S O N U Ç : Davalı S.S....Konut Yapı Kooperatifi vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma ilamında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77348400)
 
 Davalı vekili, davacının borçlu olmadığının tespitine yönelik talebinin harçlandırılmadığını, 1994 ile 2006 yılları arasında aidat ödemesinin bulunmadığını, ihtarnamelerin usulüne uygun olduğunu belirterek davanın reddini savunmuştur.
 
@@ -165,6 +181,8 @@ Davalı vekili cevap dilekçesinde; aynı davaya yönelik başka davalarda açı
 
 ## Yargıtay 10. HD 2025/7656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150640600)
+
 Davacı vekili dava dilekçesinde; davacının TOKİ konutlarında ikamet ettiğini, davalı Kurumca davacıya prim borcu olduğundan bahisle ödeme emri tebliğ edildiğini, ancak davacının borcun muhatabı olmadığını, zira söz konusu konutların Toplu Konut idaresince yapılmış konutlar olduğunu ve TOKİ tarafından emlak konutları site yönetimi tarafından yönetildiğini, yakın zamana kadar bu şekilde yönetildiğini, davacının apartmanında herhangi bir yönetim kurulu ve yönetici olmadığı gibi başka apartmanlarda da yönetimin olmadığını, yöneticinin tespit edilmediğini belirterek ödeme emrinin iptalini talep etmiştir.
 
 …
@@ -180,6 +198,8 @@ Bölge Adliye Mahkemesinin 07.07.2023 tarihli kararının süresi içinde davac�
 Davalı Kurum vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesinin karar başlığında yer alan, davalı kısmında yazılı “ ...” sözcükleri silinerek yerine, davalı “Sosyal Güvenlik Kurumu Başkanlığı” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156803000)
 
 Davacı vekili; müvekkili ile davalı kooperatif arasında daha önce görülen davada kooperatif üyeliğinden ihraç kararının iptali davasının kabul edildiğini, bu karar üzerine müvekkilinin kooperatife yaptığı başvuru üzerine kendisine ihtarnamesi ile 128.640,00 TL aidat borcunu 30 gün içinde ödemesi hususunun tebliğ edildiğini; bu borç nedeniyle müvekkilinin bir araç satın almasının da mümkün olmadığını, müvekkili için hesaplanan aidat borcunun dayanağı olarak 16.05.2015 tarihli genel kurul kararının gösterildiğini, bu karara göre kooperatife üye olup da fiilen taşımacılık yapmayanlardan aylık 750,00 TL ücretin 168 aylık karşılığı ile genel kurul toplantılarında güncellenen 3 komisyon tutarı olan 2.640,00 TL aidat alacağının ödenmesinin gerektiğinin bildirildiğini, geriye doğru aylık 750,00 TL ücretin istenilmesinin Kooperatifler Kanunu'na aykırı olduğunu, ayrıca bu alacağın zamanaşımına uğradığını, müvekkilinin bu tutarı ödeyememesi üzerine davalı kooperatifçe Kastamonu 2.
 
@@ -197,6 +217,8 @@ Bölge Adliye Mahkemesi kararının, hüküm fıkrasının 1 numaralı bendinde 
 
 ## Yargıtay 5. HD 2025/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124173900)
+
 Kararın davacı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince, uyuşmazlığın 634 sayılı Kat Mülkiyeti Kanunu'ndan (634 sayılı Kanun) kaynaklanan aidat ve ortak giderlerin ödenmemesine dayalı başlatılan icra takibine konu borcun menfi tespiti istemine ilişkin olduğu, 634 sayılı Kanun'dan kaynaklanan bu uyuşmazlıkta, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/B maddesi uyarınca zorunlu arabuluculuğa başvurunun dava şartı olduğu, dava öncesi icra takibi başlatılmasının sonuca etkisinin olmadığı gerekçesiyle istinaf başvurusunun esastan reddine kesin olarak karar verilmiştir.
 
 …
@@ -204,6 +226,8 @@ Kararın davacı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesin
 Bölge Adliye Mahkemesince verilen 10.12.2024 tarihli ek kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139952700)
 
 Davacı asil dava dilekçesinde özetle; davalı kooperatifin yönetim kurulu kararı ile ihraç edildiğinin kendisine noter aracılığı ile bildirildiğini, kooperatife borcunun bulunmadığını, ihracına konu borçların 1980-1997 yıllarına ilişkin olduğunu, 10 yıllık zamanaşımı süresinin de dolduğunu ileri sürerek ihraç kararının iptaline karar verilmesini talep etmiştir.
 
@@ -221,9 +245,13 @@ Davalı vekilinin yerinde görülmeyen temyiz sebeplerinin reddi ile usul ve kan
 
 ## Yargıtay 6. HD 2025/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122631200)
+
 Dosya içeriğine göre temyize konu edilen, davalı kooperatif tarafından İstanbul Anadolu 15. İcra Müdürlüğü'nün 2014/11614 esas sayılı dosyası ile davacı aleyhine bir kısım aidat borçlarının tahsili amacıyla yapılan icra takibinde takip toplam tutarın; 7.050,00 TL asıl alacak ve 3.234,16 TL işlemiş faiz olmak üzere toplam 10.284,16 TL olduğu görülmüştür. Bölge Adliye Mahkemesi karar tarihi olan 2024 yılı itibari ile kesinlik sınırı olan 378.290,00 Türk Lirası'nın altında kalması dikkate alındığında, temyiz isteminin miktar itibarıyla reddine karar vermek gerekmiştir.
 
 ## Yargıtay 10. HD 2024/9997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107806200)
 
 Davalı SGK vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini istemiştir.
 
@@ -238,6 +266,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 5. HD 2024/9348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120937700)
+
 Taraflar arasındaki kat malikleri kurul kararının ve işletme projesinin iptali ile site yönetimine borçlu olmadığının tespiti davasında yapılan yargılama sonunda İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.
 
 …
@@ -246,6 +276,8 @@ Davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle u
 
 ## Yargıtay 5. HD 2024/3934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027704800)
+
 Davacı dava dilekçesinde, davalılar ile arasındaki devremülk sözleşmesinin cayma hakkını kullanarak sözleşmenin iptalini ve tahsis edilen tapunun iptalini ve imzalamış olduğu değerli evrakların istenmesini ve iadesini ve ödemiş olduğu 120.000 TL'nin ticari faizi ile birlikte iadesini talep ettiği, 13.09.2022 tarihinde dava ve sözleşme konusu Bolu ili, Mudurnu ilçesi, Karacasumandıra köyü, 147 ada, 23 parselde kayıtlı 4/1042 arsa paylı, B-11 blok, Çatı Kat 12 nolu bağımsız bölümün 1/52 arsa payı davacı adına tapuya kaydedildiği,taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilliyetine yada alıkoyma hakkına ilişkin davalarda taşınmazın bulunduğu yer kesin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 …
@@ -253,6 +285,8 @@ Davacı dava dilekçesinde, davalılar ile arasındaki devremülk sözleşmesini
 Dosya kapsamından, uyuşmazlığın taraflar arasındaki devremülk sözleşmenin geçersizliğinin tespiti ile iptali, bedelin iadesi ve aidat için borçlu olmadığının tespiti istemine ilişkin olup, dava dilekçesi ve dosya kapsamından taşınmazın aynına ilişkin bir dava olmadığı anlaşılmaktadır.
 
 ## Yargıtay 6. HD 2024/2794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086122500)
 
 Yerel mahkemece kooperatif aidat alacağının tahsili amacıyla başlatılan icra takibine dayalı menfi tespit davasında, ortada kesinleşmiş bir icra takibi bulunmadığı ve davacının genel kurul kararları uyarınca davalı kooperatife borçlu olduğu gerekçesiyle, davanın reddine karar verilmiştir.
 

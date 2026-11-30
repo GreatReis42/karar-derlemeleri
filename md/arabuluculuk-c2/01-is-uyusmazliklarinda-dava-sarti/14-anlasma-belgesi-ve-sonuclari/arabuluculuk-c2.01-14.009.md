@@ -24,6 +24,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2024/13332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096739800)
+
 Ülkemizde hukuk uyuşmazlıklarında alternatif bir uyuşmazlık çözüm yöntemi olarak arabuluculuk, ilk defa 07.06.2012 tarihli ve 6325 sayılı Kanun ile kabul edilmiştir. Daha sonra başta 12.10.2017 tarihli ve 7036 sayılı İş Mahkemeleri Kanunu (7036 sayılı Kanun) olmak üzere bazı kanunlarla arabuluculuk, dava şartı hâline getirilmiştir.
 
 Arabuluculuk, 6325 sayılı Kanun'un 2 nci maddesinin birinci fıkrasının (b) bendinde, "Sistematik teknikler uygulayarak, görüşmek ve müzakerelerde bulunmak amacıyla tarafları bir araya getiren, onların birbirlerini anlamalarını ve bu suretle çözümlerini kendilerinin üretmesini sağlamak için aralarında iletişim sürecinin kurulmasını gerçekleştiren, tarafların çözüm üretemediklerinin ortaya çıkması hâlinde çözüm önerisi de getirebilen, uzmanlık eğitimi almış olan tarafsız ve bağımsız bir üçüncü kişinin katılımıyla ve ihtiyarî olarak yürütülen uyuşmazlık çözüm yöntemini ..." olarak tanımlanmıştır. Uyuşmazlık ise tarafların üzerinde serbestçe tasarruf edebilecekleri çıkar aykırılığından doğan ve özel hukuktan kaynaklanan her türlü anlaşmazlıktır.
@@ -73,11 +75,15 @@ Açıklanan sebeplerle; 10.10.2020 ve 30.04.2021 tarihli anlaşma belgelerinin g
 
 ## Yargıtay 9. HD 2024/13207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088216500)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı ve buna göre davacının dava konusu işçilik alacaklarına hak kazanıp kazanmadığı noktasında toplanmaktadır.
 
 02.06.2018 tarihli ve 30439 sayılı Resmî Gazete'de yayımlanan Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin 5, 10, 11, 13, 17, 20 ve 21 nci maddeleri.
 
 ## Yargıtay 9. HD 2024/13160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084490900)
 
 Dairemiz uygulamasına göre arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelenebileceğinden kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 
@@ -85,11 +91,15 @@ Somut uyuşmazlıkta İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 30.01.2
 
 ## Yargıtay 9. HD 2024/12649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079976800)
+
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelenir. Mahkemece işe iade davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin bir hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden işe iade davası mahiyeti itibarıyla kesin kabul edilir.
 
 Somut uyuşmazlıkta, davacı işçi ihtiyari arabuluculuk tutanağının geçersizliğini de ileri sürerek feshin geçersizliğini ve işe iadesini talep etmiş; Mahkemece de davanın reddine karar verilmiştir.
 
 ## Yargıtay 9. HD 2024/12437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079565700)
 
 Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki uyuşmazlık; dava konusu ihtiyari arabuluculuk anlaşma tutanağının iptali talebine ilişkindir.
 
@@ -97,21 +107,29 @@ Dosya içeriğine, bozmanın mahiyeti ve kapsamına göre taraflar arasındaki u
 
 ## Yargıtay 9. HD 2024/11528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101664300)
+
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelenir. Mahkemece işe iade davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin bir hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden işe iade davası mahiyeti itibarıyla kesin kabul edilir.
 
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 14.12.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; İlk Derece Mahkemece davacının iptalini istediği 14.12.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın reddine karar verilmiştir. Davacı vekilinin istinaf başvurusu ise Bölge Adliye Mahkemesi tarafından esastan reddedilmiştir.
 
 ## Yargıtay 9. HD 2024/11526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089303900)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 06.10.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği 06.10.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 9. HD 2024/11306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089274000)
 
 Her ne kadar davalı ... temyiz aşamasında ihtiyari arabuluculuk anlaşma belgesi sunarak borcun sona erdiğini savunmuş ise de sunulan anlaşma belgesinde açıkça dava konusu edilen toplu iş sözleşmesinden kaynaklanan fark ücret, ... harçlığı, yemek yardımı, yakacak yardımı ve ikramiye alacaklarına yer verilmediği görülmektedir. Bu durumda anlaşma belgesinin kapsamında yer almayan söz konusu alacaklar bakımından, davalı ... Müdürlüğünün söz konusu savunmasına değer verilmesi mümkün değildir.
 
 ## Yargıtay 9. HD 2024/11305 K.
 
 ## Yargıtay 9. HD 2024/11164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075194500)
 
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelenir. Mahkemece işe iade davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin bir hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden işe iade davası mahiyeti itibarıyla kesin kabul edilir.
 

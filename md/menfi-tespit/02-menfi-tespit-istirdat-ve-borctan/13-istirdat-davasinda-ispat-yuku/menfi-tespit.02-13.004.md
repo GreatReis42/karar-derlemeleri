@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2026/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206967400)
+
 İstinafa gelen uyuşmazlık temelde; davalının çekin iktisabında kötü niyetli ya da ağır kusurlu olup olmadığı noktasındadır.Dava konusu 8 adet çekin davacının evinden çalındığı iddia edilmiş, çeklerin davacının ortağı ve yetkilisi bulunduğu ...Şti. nin yaptığı satışlar kaşılığı müşterilerinden aldığı çekler olduğu, çeklerin davalı bankaya temlik cirosu ile ...Şti. Tarafından ciro edildiği, dava konusu çekler hakkında İstanbul 8. Asliye Ticaret Mahkemesi'nin 2019/115 Esas sayılı dosyası ile açılan zayi nedeniyle iptal davasında ödemenin engellenmesine yönelik tedbir kararı verildiği, mahkemece istirdat davasını açmak üzere süre verildiği ve eldeki davanın açıldığı anlaşılmaktadır.TTK'nın 792. Maddesine göre, çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790. maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde o çeki geri vermekle yükümlüdür.
 TTK'nın 788/1. maddesinde, açıkça “emre yazılı” kaydıyla veya bu kayıt olmadan belirli bir kişi lehine ödenmesi şart kılınan bir çekin, ciro ve zilyetliğin geçirilmesiyle devredilebileceği, TTK'nın 790. maddesinde ise, cirosu kabil bir çeki elinde bulunduran kişinin, son ciro beyaz ciro olsa bile, kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde yetkili hamil sayılacağı düzenlenmiştir. Ayrıca çizilmiş cirolar yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro izlerse, bu son ciroyu imzalayan kişi çeki beyaz ciro ile iktisap etmiş sayılır.Dava konusu çekteki ciro silsilesi görünürde düzgün olup, şeklen çeki elinde bulunduran kişinin hamil sıfatını ispat eder niteliktedir.Ciro silsilesinde bir kopukluk söz konusu olmadığından hamil senedin illetten mücerret olması ilkesinden yararlanır.Kanunda aksine özel bir düzenleme olmadıkça; taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlü (TMK 6), diğer bir ifadeyle, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran taraf ispat yükü altında (HMK 190) olup, bu temel kuralların da sonucu olarak herkes iddiasını ispat etmekle yükümlüdür.
 İspat yükü kendisinde olmayan diğer taraf da ispat yükünü taşıyan tarafın iddiasının doğru olmadığı hakkında delil sunabilir. Karşı ispat faaliyeti için delil sunan taraf, ispat yükünü üzerine almış sayılmaz (HMK 191).Eldeki davada, davacı öncelikle çekin yetkili hamili olduğunu, ardından davalı tarafın çeki kötüniyetli veya ağır kusurlu olarak iktisap ettiğini ispat etmesi gerekir. Bununla birlikte davalının çeki edinme nedenini açıklama mecburiyeti bulunmamaktadır, zira aksi düşüncenin kabulü çekin “mücerretlik” vasfını ortadan kaldırır niteliktedir.TTK’nın 792. maddesi içeriği itibariyle önceki hamilin elinden herhangi bir şekilde çıkan çeki iktisap eden yeni hamilin, TMK’nın 3. maddesi anlamında iyi niyetli olduğunu kabul etmiştir. Burada ispat yükü üzerinde olan davacının, kötüniyete veya ağır kusura dair iddialarını her türlü delille ispat etmesi mümkündür. Bunun yanında kötüniyeti yahut ağır kusuru ispatlanması gereken kişi çeki hamil olarak elinde bulunduran ve davada taraf olan davalıdır.Davaya konu çekler üzerinde düzgün bir ciro silsilesi bulunmaktadır.
@@ -32,6 +34,8 @@ Davacı taraf, dosyada bulunan bilgi ve belgelere göre, davalının dava konusu
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197772000)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2025/137 esas, 2025/544 karar sayılı, 08/07/2025 tarihli kararı ile; "Somut uyuşmazlıkta, davacının icra dosya borcu için yaptığı ödemenin İİK 72/7 maddesi gereğince ödeme tarihinden itibaren 1 yıllık hak düşürücü süre içerisinde iadesinin talep edilmesi gerektiği, borcun zamanaşımına uğradığı ve zamanaşımına uğramış borcun ödendiğinin, İstanbul Anadolu 16. İcra Hukuk Mahkemesi 2022/36 Esas, 2022/128 Karar sayılı kararının İstanbul Bölge Adliye Mahkemesi 20.
 
@@ -46,6 +50,8 @@ Bu durumda mahkemece, ispat yükünün davalı alacaklıda olduğu gözetilerek,
 İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 08/07/2025 tarih, 2025/137 E. 2025/544 K. sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199344000)
 
 Davalı vekili savunmasında özetle; Dava konusu icra takibine konu ... BARTIN Şubesine ait ... seri nolu 86.816,73-TL miktarlı 24.11.2017 keşide tarihli Çek'in tahsili amacıyla İstanbul Anadou 12.
 
@@ -66,6 +72,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı ....AŞ vekilinin istinaf başvur
 
 ## İzmir BAM 17. HD 2026/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204599700)
+
 Davalı vekili cevap dilekçesinde özetle; davacının kötü niyetli olduğu, çekin geçerli olduğu, ciro silsilesinin düzgün olduğu, davalının satıma konu malı davacıya teslim ettiği ve karşılığında takibe konu çeki aldığı, fatura bedeli ile çek bedelinin uyumlu olduğu, aksini davacının ispatlaması gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -82,6 +90,8 @@ Durum ve koşullara göre belirlenmesi mümkün olan bedel, kararlaştırılmı�
 
 ## İstanbul BAM 16. HD 2026/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193703500)
+
 Davalı vekili cevap dilekçesinde; davacı borçlunun davaya konu çekin teminat olarak verildiği gerekçesi ile İstanbul .... İcra Hukuk Mahkemesinin 2016/668 Esas sayılı dosyası ile dava açtığını ve davanın reddedildiğini, tüm safahattan geçerek de kesinleştiğini, davacı borçlunun dilekçesinde bahsettiği diğer çeki ile ilgili ise aynı gerekçelerle ile itiraz da bulunduğunu, İstanbul ...
 
 …
@@ -94,6 +104,8 @@ Davacının delil olarak dayandığı ....10.2015 Tarihli belgedeki imzanın ...
 Davacı vekilinin asıl ve birleşen davaya ilişkin istinaf istemlerinin HMK'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2026/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204618400)
 
 Davacı şirketin davalı şirkete 23.07.2020 takip tarihinde, asıl alacak bakiyesi olan 170.850,51 TL asıl alacak için İzmir 21.İcra Dairesi Müd. 2020/5311 E sayı ile ödeme emri gönderdiği, 7 gün içinde ödeme talep ettiği, takip dayanağının 20.02.2020 tarihli GDA20200000000036 no.lu 84.545,57 TL ile 20.02.2020 tarihli GDA20200000000037 no.lu 86.304,94 fatura olarak gösterildiği, iki tarafında tacir sayıldığı ve aralarında fiili bir cari hesap ilişkisi bulunduğu;
 
@@ -131,6 +143,8 @@ Davacıların İlk Derece Mahkemesi kararına ilişkin istinaf başvurularının
 
 ## İstanbul BAM 44. HD 2026/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192717900)
+
 Davacı vekili dava dilekçesinde özetle; İstanbul 1.İcra Müdürlüğünün ...
 
 …
@@ -149,6 +163,8 @@ Dolayısıyla davalı tarafın dayandığı deliller kapsamında, delil başlang
 
 ## Ankara BAM 26. HD 2026/121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194564300)
+
 Davacı vekili dava dilekçesinde özetle; 28.03.2020 tarihinde davacıya ait davalı sigorta şirketi tarafından zorunlu mali mesuliyet sigorta poliçesi ile sigortalı bulunan ... plaka sayılı aracın damperi kaldırılarak tekerler arasındaki taşın çıkartıldığını, devamında yoluna devam etmek için hareket ettiğinde aracın damperi yol üzerinde bulunan Şırnak Emniyet Müdürlüğüne ait Plaka Tanıma Sistemi (PTS) direğine çarparak devirdiğini, bunun üzerine direk üzerinde bulunan bir kısım kamera ve teçhizatların zarar gördüğünü, aracı kullanan ...'nin bölgenin terör bölgesi olması ve can güvenliğinden endişe etmiş olması sebebiyle panikleyerek korkuyla olay yerinden ayrıldığını, aynı gün, polis merkezine giderek olaya ilişkin ifadesini verdiğini, olay sonrası, zorunlu mali mesuliyet sigorta poliçesi kapsamında davalı tarafından zarara ilişkin yapılan 82.000,00-TL tazminat ödemesinin olay yeri terk nedenine dayalı olarak davacıdan tahsili için Ankara 22.
 
 …
@@ -164,6 +180,8 @@ Bu çerçevede somut olayda; dosyaya kazandırılan bilirkişi raporu ile olaya 
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2025/3281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185024600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin İnönü Mahallesi, 355 Sk. .... Esenyurt/ İSTANBUL adresinde ... sözleşme hesap no ile ...
 

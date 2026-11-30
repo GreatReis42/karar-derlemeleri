@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153900000)
+
 Davacılar vekili; davalı ... ve Depoculuk A.Ş'nin (... A.Ş.) %95 oranındaki A Grubu hisselerinin 2006 yılı Aralık ayında Lüksemburg’da kurulmuş müvekkili ... ...’a (...) devredildiğini, ...’un ortaklarının ise %50 hisseye sahip dava dışı ... ...
 
 …
@@ -37,6 +39,8 @@ Hukuk Genel Kurulunda yapılan görüşmeler sırasında; ihalenin feshi kararla
 Ağır Ceza Mahkemesi tarafından olayın hukuki ihtilaf olduğu ve değerlendirmenin hukuk mahkemeleri tarafından yapılması gerektiğinin ifade edildiği gözden kaçırılarak, iyiniyetin sonuca etkisi tartışılmaksızın, genel mahkemeler açısından bağlayıcılığı olmayan icra hukuk mahkemesi kararına dayanarak davalı şirketlerin hisse senetlerini iktisapta iyiniyetli sonraki müktesip oldukları kabul edilerek davanın reddine karar verilmesinin yerinde görülmediği gerekçesiyle direnme kararının bozulması gerektiği görüşü ileri sürülmüş ise de, bu görüş yukarıda açıklanan nedenlerle Kurul çoğunluğunca benimsenmemiştir.
 
 ## Yargıtay HGK 2020/745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638235600)
 
 Davalı ...
 
@@ -63,6 +67,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itira
 
 ## Yargıtay 3. HD 2025/6220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207407400)
+
 Davacı vekili; müvekkilinin Adana İli, ... İlçesi, ...
 
 …
@@ -77,6 +83,8 @@ gerekçesiyle; istinaf başvurusunun kabulüne, İlk Derece Mahkemesi tarafında
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178300600)
 
 Davacılar vekili dava dilekçesinde; müvekkili şirketlerin davalı bankaya borçlu bulunduklarını, bu kredinin “...” şirketleri tarafından kullanıldığını, büyük bir kısmının ödendiğini, bankanın hukuki işlemleri sonucunda müvekkillerinin davalı bankaya ödeme planı ve tutarı hakkında teklifler sunduklarını, davalı bankaya borçlu olan dava dışı gerçek kişi tarafından borcun ödenmesine rağmen bu şahıs tarafından şirkete ait ve diğer müteselsil kefillere ait taşınmazların ele geçirilmesini görmezden gelen davalı bankanın, İstanbul 10. İcra Dairesinin 2003/185 E. sayılı dosyasından 08.11.2007 tarihinde müvekkili davacı ...
 
@@ -97,6 +105,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazl
 
 ## Yargıtay 4. HD 2024/9574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143851300)
+
 Davalı ... vekili cevap dilekçesinde; davanın 2009 yılında zamanaşımına uğradığını, dava şartının gerçekleşmediğini, haksız fiil unsurlarının gerçekleşmediğini, haksız fiilden kaynaklı açılan bu davanın reddi gerektiğini savunmuştur.
 
 …
@@ -108,6 +118,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla, ... ile ...arasın
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle, davacılar vekilinin temyiz itirazının kabulü ile mahkeme kararının hüküm fıkrası 5. bendinde yer alan "13.450,00 TL" ibaresi çıkartılarak yerine "4.080,00 TL" ibaresi yazılması suretiyle kararın bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102537700)
 
 Davacı vekili dava dilekçesinde; takibe konu senedin müvekkili şirket yetkilisi ... tarafından davalılardan ...'e muvazaalı olarak düzenlenip verildiğini, dosya alacaklısı ...'in de daha sonra dosyayı 03.02.2016 tarihinde diğer davalı ... Şirketi'ne yine muvazalı olarak temlik ettiğini, savcılık dosyasında ...'nin bonoyu ...'e bankalardan kredi çekebilmesi için teminat olarak verdiğini söylediğini, ...'in de 500.000,00 TL verdiği borca karşılık 700.000,00 TL'lik bono aldığı beyanında bulunduğunu iddia ederek borçlu olunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -131,6 +143,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2024/4033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054572900)
+
 Davacı vekili dava dilekçesinde; davalı taraf ile müvekkilinin 18.01.2016 tarihinde karşılıklı olarak imzalamış oldukları protokol ile davalının dava dışı ... Mühendislik Hizmetleri Sağlık ve Medikal Tekstil San. Tic. ve Ltd.
 
 …
@@ -148,6 +162,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/4010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054533100)
+
 Davacı vekili dava dilekçesinde; davalının, müvekkili şirket aleyhine icra takibi başlattığını, müvekkilinin davalıya borcu bulunmadığını, müvekkili şirketin iki ortağı olduğunu, ortaklardan ...'nın firmanın mal varlığını hukukun arkasından dolanarak kendi üstüne geçirebilmek için alacaklı olduğunu iddia eden ... ile anlaşarak şirket aleyhine takip başlattığını ve şirkete tebliği engelleyebilmek için tebligatı bizzat icra dairesinden tebliğ aldığını, aynı anda borcu kabul ettiğini, tüm itiraz ve şikayet haklarından feragat ettiğini beyan ederek icra dosyasını kesinleştirdiğini, müvekkilinin davalıya borcu bulunmadığını, hiçbir belgeye dayanmadan yapılmış bulunan icra takibinde ispat külfetinin alacaklı olduğunu iddia eden tarafa ait olduğunu ileri sürerek müvekkili şirket aleyhine yapılan icra takibinin iptaline ve borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +177,8 @@ Ağır Ceza Mahkemesinin dosyasının beklenildiği, ne var ki sanıkların bera
 davalı ile dava dışı ortağın ilişkisine dair beyanları hususları bir bütün olarak gözetildiğinde anılan işlemlerin muvazaalı olduğu, davacı şirketi ilzam etmeyeceği, ispat yükünün tekrar davalı tarafa geçtiği kanaatinin hasıl olduğu, davalı vekiline yemin teklif edip etmeyecekleri hususunda beyanlarını sunmaları için süre verilmesine karar verildiği, davalı vekilince yemin delilinin hatırlatılmasının söz konusu olmadığının beyan edildiği, yemin teklif edileceği bildirilmemiş olmakla, davalı tarafa düşen ispat yükünün yerine getirilmediği gerekçesiyle davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/2696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978845800)
 
 Davacı; 17.05.2019 tarihinde davalı şirket ile abonelik sözleşmesi imzaladığını, sözleşmeden doğan borçlarını vadesinde ödediğini, 06.08.2019 tarihinde hiçbir bilgi verilmeden davalı şirket görevlilerince elektriğin kesildiğini, kesintiye yönelik itirazlarının dikkate alınmadığını, ciddi şekilde zarara uğramaları ve elektriğin açılmasının sağlanması için menfi tespit davası açıp ihtiyati tedbir kararı aldıklarını, taraflarına tahakkuk ettirilen borcun dava dışı şirkete ait olduğunu, dava dışı şirketin yetkilisinin kendi şirket yetkililerine olan borcu nedeni ile kiraladıkları yerdeki makineleri kendilerine verdiğini, borç karşılığı alınan mallar nedeniyle davalı ... şirketinin kendileri ile önceki şirket arasında bağlantı kurduğunu, ancak dava dışı şirket ile aralarında bir ortaklık ya da bağ bulunmadığını, söz konusu borcun kendilerine ait olmadığını ileri sürerek; davalıya borçlu olmadığının tespitine, davalının kötü niyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -178,6 +196,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/1117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924241000)
+
 Davacı asıl ve birleşen davada; akaryakıt ve lpg istasyonu niteliğindeki taşınmazı cebri icra vasıtasıyla satın aldığını, davalıya elektrik aboneliği başvurusunda bulunduğunu, dava dışı önceki elektrik abonesine ait geçmiş dönem borçları bulunduğundan bahisle başvurusunun reddedildiğini, dava dışı önceki abonenin borçlarından sorumlu olmadığını, önceki şirket ile organik herhangi bir bağı, ortaklık ve akrabalık ilişkilerinin bulunmadığını, taşınmazın önceki maliki olan dava dışı aboneye ait 49.519,95 TL geçmiş dönem elektrik borcundan dolayı borçlu olmadığının tespitine, davalı şirketler tarafından abonelik sözleşmesi yapmamak suretiyle yaratılan muarazanın giderilmesi ve abonelik sözleşmesi yapılmasını talep etmiştir.
 
 …
@@ -194,9 +214,11 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2022/4559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793341800)
+
 Davacılar vekili, davalının müvekkiline karşı İstanbul 36. İcra Müdürlüğü'nün 2012/25059 E. sayılı dosyasıyla kambiyo senetlerine özgü takip yoluyla icra takibi başlattığını, müvekkilinin bu senetten dolayı borçlu olmadığını, zira takip konusu senetlerin davalı şirkete hatır için verildiğini, bu hususun ticari defterlerle kanıtlanacağını, davalının müvekkiline verdiği herhangi bir paranın söz konusu olmadığını, 8.000,00 TL'yi geçen her türlü ödeme ve tahsilatların banka aracılığı ile yapılmasının zorunlu olduğunu, davalı şirket kayıtları incelendiğinde herhangi bir para çıkışının olmadığının görüleceğini belirterek anılan icra dosyası ve dayanak senetlerden davalıya borçlu olmadığının tespiti ve kötüniyet tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
-Davalı vekili, takip konusu alacağın her biri 200.000,00 USD bedelli bonodan kaynaklandığını, icra takibine geçildikten sonra takip borçlusu davacı şirketin yetkilisi ve diğer davacının kızı Sacide Nihan Sipahi'nin dosya konusu borcu 31.12.2012 tarihine kadar geri ödeyeceklerini kabul ve taahhüt ettiklerini, icra dosyasında borcun kabul edilmesinden sonra böyle bir davanın dinlenemeyeceğini, davacı tarafından müvekkiline karşı Yalova 2. Asliye Hukuk Mahkemesi'nin 2014/647 E. sayılı dosyasında dava açıldığını ve anılan dosyada huzurdaki davaya dayanak icra dosyası olan İstanbul 36.
+Davalı vekili, takip konusu alacağın her biri 200.000,00 USD bedelli bonodan kaynaklandığını, icra takibine geçildikten sonra takip borçlusu davacı şirketin yetkilisi ve diğer davacının kızı ...'nin dosya konusu borcu 31.12.2012 tarihine kadar geri ödeyeceklerini kabul ve taahhüt ettiklerini, icra dosyasında borcun kabul edilmesinden sonra böyle bir davanın dinlenemeyeceğini, davacı tarafından müvekkiline karşı Yalova 2. Asliye Hukuk Mahkemesi'nin 2014/647 E. sayılı dosyasında dava açıldığını ve anılan dosyada huzurdaki davaya dayanak icra dosyası olan İstanbul 36.
 
 …
 
@@ -209,6 +231,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 …
 
 ## Yargıtay 17. HD 2021/189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654969700)
 
 Davacı vekili, borçlu ... hakkında takip yaptıklarını, takibin semeresiz kaldığını, davalı üçüncü kişi ... 'nin Bakırköy 13.İcra Müdürlüğünün 2005/4250 sayılı takip dosyasından borçlu aleyhine takip yaptığını, bu takibin muvazaalı olduğunu belirterek, takibin iptalini talep etmiştir.
 
@@ -229,6 +253,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 17. HD 2018/11650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472106200)
 
 …
 

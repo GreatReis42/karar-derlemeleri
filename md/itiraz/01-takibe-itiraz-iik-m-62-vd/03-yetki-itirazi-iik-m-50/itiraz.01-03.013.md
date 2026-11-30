@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2007/5419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16547900)
+
 İcra dairelerinin yetkisini düzenleyen İİK'nın 50/1. maddesine göre ilamsız icra takiplerinde HUMK'nın yetkiye dayalı hükümleri kıyas yolu ile uygulanacaktır. Bu hüküm uyarınca eser sözleşmesinden kaynaklanan ilamsız icra takiplerinde yetki sözleşmesi yoksa HUMK'nın 9. maddesindeki genel yetki kuralına göre borçlunun yerleşim yeri icra dairesi yetkili olduğu gibi, 10. maddesi uyarınca akdin ifa edildiği yer icra dairesi de yetkilidir.
 
 …
@@ -30,6 +32,8 @@ Sonuç: Yukarıda yazılı nedenlerle temyiz itirazlarının kabulü ile kararı
 
 ## Yargıtay 15. HD 2007/5264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16645700)
+
 Ancak; davacı ilk icra takibini Düzce İcra Müdürlüğü'nün 2005/730 sayılı dosyası ile yapmış, borçlunun yetki itirazında bulunması üzerine dosya Akçakoca İcra Memurluğu'nun 2005/697 sayısına kaydedilmiştir. Yetki itirazından sonra dosya kendisine gönderilen İcra Memurluğu borçluya yeniden bir ödeme emri tebliğ ettirmelidir. Hal böyle iken ödeme emri çıkartılmamış ve borçlunun Akçakoca İcra Memurluğu'na gelen dosyaya itiraz edip etmeyeceği belirlenmeden bu dava açılmıştır. İİK'nın 67.maddesi uyarınca itirazın iptâli davası açılabilmesi için geçerli bir takip ve ödeme emrine itiraz edilmiş olması gerekir. Bu husus bir yıl içinde davanın açılıp açılmadığının denetlenebilmesi için de gereklidir.
 
 …
@@ -37,6 +41,8 @@ Ancak; davacı ilk icra takibini Düzce İcra Müdürlüğü'nün 2005/730 sayı
 SONUÇ:Yukarıda 2.nolu bentte açıklanan sebeplerle kararın temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/3952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889266200)
 
 Davacı vekili, müvekkilinin davalıya kumaş sattığını davalının kur farkı faturasını ödememesi üzerine alacağın tahsili için yapılan icra takibinin haksız itiraz nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -50,6 +56,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz iitrazlarının
 
 ## Yargıtay 17. HD 2007/1758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871630500)
+
 Davacı vekili müvekkili şirkete kasko sigortalı araçta meydana gelen 2.347.00YTL hasar bedelinin sigortalıya ödendiğini, davalılar aleyhine başlatılan icra takibine haksız şekilde itiraz edilerek takibin durdurulduğunu belirterek davalıların itirazlarının iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 Davalı ...n olayın ...-Konya yolunda meydana geldiğini, yetkili mahkemenin ... Sulh Hukuk Mahkemesi olduğunu, yetkisizlik kararı verilmesini, kusuru ve inkar tazminatını kabul etmediğini, ceza kararnamesine itirazı sonucu beraatine karar verildiğini, davacı tarafın inkar tazminatına mahkum edilmesini davanın reddini istemiştir.
@@ -59,6 +67,8 @@ Davalı ...n olayın ...-Konya yolunda meydana geldiğini, yetkili mahkemenin ..
 Yetkisiz icra dairesinde takip yapılması o yer mahkemelerini itirazın iptali davası için yetkili kılmaz. Davalılar süresinde yetki itirazında bulunarak haksız fiilin gerçekleştiği yer mahkemesini yetkili olarak göstermişlerdir. Bu durumda mahkemece yetki itirazı dikkate alınarak mahkemenin yetkisizliğine, dosyanın yetkili ... Sulh Hukuk Mahkemesine gönderilmesine karar verilmesi gerekirken aksi düşünce ile yetki itirazının reddi ile işin esasına girilerek hüküm kurulması doğru değildir.
 
 ## Yargıtay 13. HD 2006/16353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843237700)
 
 Davacı, ... komisyonculuğu yaptığını, davalı ile ... ili ... ilçesindeki dairenin satışı için 3.10.2005 tarihinde yazılı komisyon sözleşmesi düzenlediklerini, sözleşmedeki bedel ve şartlarla alıcıya ferağ işlemini yapması için davalıyı haberdar ettiğini, ancak davalının ... taraflı sözleşmeden cayarak taşınmazını sattığını, sözleşme şartları gereği %6 komisyon ücreti ve cezai tazminat almaya hak kazandığını,bu nedenle alacağın tahsili amacı ile ... 3. İcra Müdürlüğünün 2005/5907 esas sayılı dosyası ile icra takibi yapıldığını, davalının borca ve yetkiye itirazı üzerine duran icra takibinin devamı için itirazın iptaline, icra takibinin devamına ve %40 icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -74,6 +84,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına
 
 ## Yargıtay 19. HD 2006/8973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891326600)
+
 Mahkemece, davalı borçlunun icra dairesine yaptığı yetkiye ve borca itiraz üzerine takibin icra dairesinin yetkisi yönünden de durduğu yetki itirazı icra mahkemesinde kaldırılmadan itirazın iptali davası açılamayacağı ve geçerli bir icra takibi bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
 …
@@ -83,6 +95,8 @@ Bu durumda mahkemece, İİK.nun 50.maddesi uyarınca öncelikle icra dairesinin 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/8474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16536200)
 
 Davacı yan, davalı şirketin 15.07.2004 tarihli protokolden doğan edimini yerine getirmediğini iddia ederek, alacağın tahsili için yapılan icra takibine vaki itirazın iptalini talep ve dava etmiştir.
 
@@ -98,6 +112,8 @@ Sonuç: Yukarıda açıklanan nedenle hükmün davalı yararına (BOZULMASINA)
 
 ## Yargıtay 19. HD 2006/6084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889590300)
+
 Davalı vekili, davacıya borçlu olmadıklarını bildirerek davanın reddini istemiştir.
 
 Mahkemece, icra takibinin mahkemenin yargı çevresi içinde yapılmadığı ve davanın görülemeyeceği gerekçesiyle, davanın usul yönünden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -109,6 +125,8 @@ HUMK’nun l87.maddesi hükmüne göre ilk itiraz niteliğindeki yetki itirazın
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/3185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860885400)
 
 Dava, eser sözleşmesine dayalı alacağın tahsili için yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -124,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2004/3082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16366700)
+
 Borçlu hakkındaki takip İzmir İcra Dairelerinde yapılmıştır. Takibe itiraz eden borçlu, icra dairesinin yetkisine de itiraz etmiş, Söke icra Dairelerinin yetkili olduğunu bildirmiştir, itirazın iptali nitelendirmesiyle dava, İzmir Mahkemelerinde açılmış, bu defa da hem icra dairesinin ve hem de mahkemenin yetkisine itiraz edilmiş, yetki itirazının kabulü üzerine dosya yetkili Söke Mahkemelerine gönderilmiştir. Tarafların Söke Mahkemelerinin yetkisine bir itirazı olmadığından Söke Mahkemelerinin yetkisi kesinleşmiştir. Ortada uygulanması zorunlu kamu düzenine ilişkin bir yetki kuralı da yoktur.
 
 O halde artık davanın Söke Mahkemelerinde görülüp sonuçlandırılması gerekir. Kaldı ki davacı alacaklı itirazın iptali biçimindeki davasını ıslah ederek davayı genel hükümlere dayalı alacak davasına dönüştürmüştür. Mahkemece bu yönler gözden kaçırılarak somut olaya uygun düşmeyen bazı düşünceyle davanın reddedilmiş olması doğru olmadığından karar bozulmalıdır.
@@ -131,6 +151,8 @@ O halde artık davanın Söke Mahkemelerinde görülüp sonuçlandırılması ge
 Sonuç : Temyiz olunan kararın yukarıda açıklanan nedenlerle davacı yararına (BOZULMASINA)
 
 ## İstanbul BAM 3. HD 2026/1907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217145500)
 
 Davacı vekili dava dilekçesinde özetle; davalı ile davacı şirket arasında imzalanan ... nolu abonelik sözleşmesinden kaynaklanan 1 adet tüketim, 1 adet reaktif bedel ve cayma bedellerine ilişkin toplam 3 adet fatura bedelinin ödenmemesi sebebiyle davalı aleyhine İstanbul Abonelik Sözleşmeleri İcra Dairesinin ... Esas sayılı dosyası ile icra takibine geçildiğini, davalının takibe itiraz ettiğini, takibe konu edilen 25.494,88 TL'lik fatura bedelinin, elektrik enerji kullanımına, 43.422,55 TL'lik fatura bedelinin, cayma bedeline ilişkin olduğunu, cayma bedelinin hesaplanmasının sözleşme koşullarına uygun olduğunu, faturaların davalıya SMS ve E-Posta yoluyla tebliğ edilmesine rağmen ödenmediğini, sözleşmenin 5-6. maddesi kapsamında süresinde itiraz edilmediğini belirterek, davalının icra takibinde borca itirazının itirazının iptaline,icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -171,6 +193,8 @@ Davacı vekilinin istinaf talebinin KABULÜ İLE; ... Asliye Ticaret Mahkemesi'n
 
 ## Ankara BAM 35. HD 2026/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234888300)
+
 Davalı vekili cevap dilekçesinde; davalı şirketin rent a car şirketi olup, dava konusu kazaya karışan ... plakalı aracın ekte sunulan araç kiralama sözleşmesi ile 20.09.2021 tarihinde yani kaza tarihinden 2 ay önce ...’a uzun süreli olarak kiraya verildiğini, dolayısıyla davalı şirketin herhangi bir kusur ve sorumluluğunun olmadığını bildirerek, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -182,6 +206,8 @@ Davalı vekili cevap dilekçesinde; davalı şirketin rent a car şirketi olup, 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219828700)
 
 Davalı/karşı davacı vekili cevap dilekçesinde özetle; konşimento gereğince Hong Kong mahkemelerinin görevli olduğunu, milletlerarası yetki itirazında bulunduklarını, davacının alacaklarının hak düşürücü süreye uğradığını, somut olayda davacı tarafça zamanaşımını kesen ilk işlemin dava konusu icra takibinin başlatıldığı 20/11/2020 tarihli takip talebi olduğunu, işbu takibe taraflarınca 07/12/2020 tarihinde itiraz edildiğini, itiraz üzerine icra dosyasında zamanaşımını kesen başka hiçbir işlem yapılmadığını, davacının arabuluculuk başvurusunu 20/12/2021 tarihinde yaptığını, davacının icra takibine itirazdan 1 yıl 13 gün sonra arabuluculuk başvurusunda bulunduğunu, bu sebeple davacının navlun alacağı taleplerinin hak düşürücü süreye uğradığını, taşıma eyleminin ayıplı ifa edildiğini, davacının ayıplı ifa sebebiyle navlun ücreti talep hakkı olmadığını, davacının müvekkilinden bir hak ve alacağı olmadığını, davacının sözleşme şartlarına uygun bir taşımacılık yapmadığını, davacı şirket yetkilisi tarafından gönderilen 04/08/2020 tarihli mailde taşıma süresinin 23 gün olarak vaad edildiğini, davacı şirketin bir başka yetkilisi tarafından gönderilen mailde kavunların +6 derecede %85 nem ve
 15 cbm ortamda taşınacağının garantisinin verildiğini, müvekkilince teklifin kabul edilerek konşimento düzenlendiğini, davacının bu edimini yerine getirmediğini, dava konusu ürünlerin bulunduğu konteynerin 21/08/2020 günü İzmir Aliağa'dan davacı ve davalı şirket yetkililerine teslim edildiğini, ürünün gemiye 23/08/2020 günü yüklendiğini, müvekkilince kavunların arasına yerleştirdiği casus termometre aracılığıyla ürünlerin sıcaklık değişiminin kontrol edildiğini ve zaman zaman 9-11 santigrat dereceleri bulan sıcaklıklar görüldüğünü, müvekkili şirket yetkilisi tarafından davacı şirket yetkilisine mail atılarak derecenin istenilen sıcaklıkta olmadığının bildirildiğini, davacı şirket yetkililerinin derecenin istenildiği gibi olduğuna dair müvekkiline dönüş yaptıklarını, müvekkilinin termometresi yüksek sıcaklığı doğrulamakta iken davacının bu durumu inkar ettiğini, taraflarınca davacıya Antalya 10.
@@ -202,6 +228,8 @@ Bu durumda bizzat akdi taşıyıcı olan davacı/karşı davalı tarafından dav
 
 ## Sakarya BAM 7. HD 2026/1327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217900800)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davayı kabul etmediklerini, zaman aşımı ve hak düşürücü süre itirazlarının olduğunu, davalının yerleşim yerinin Derince Kocaeli olduğunu bu sebeple yetki itirazlarının da bulunduğu davalının ihlalli geçiş yapmadığını bu sebeple davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -220,6 +248,8 @@ Eldeki davada, davaya konu alacağın davacının işlettiği Gebze-Orhangazi-İ
 
 ## İstanbul BAM 12. HD 2026/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219534200)
+
 Dava ;itirazın iptali davasıdır.
 
 İlk derece mahkemesince bilirkişi incelemesi yaptırıldıktan sonra icra müdürlüğüne müzekkere yazarak yetkili icra dairesince ödeme emri düzenlenmediği,tebliğ edilmediği gerekçesiyle itirazın iptali isteminin reddine karar verilmiştir.
@@ -232,6 +262,8 @@ Dava ;itirazın iptali davasıdır.
 Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 4.Asliye Ticaret Mahkemesi'nin 08/07/2025 Tarihli 2023/978 Esas - 2025/733 Karar sayılı kararın HMK 353(1)a-6 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 13. HD 2026/1321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219840100)
 
 Davacı vekili dava dilekçesinde özetle; davacının İstanbul Anadolu 19. İcra Müdürlüğü ... Esas sayılı dosyasında davalı şirket aleyhinde başlatılan fatura alacağına yapılan itirazın iptali için huzurdaki davayı ikame ettiğini, icra dosyasına yapılan itirazda borcun ödendiğinin beyan edildiği ancak bu beyanı destekleyici evrakların itiraz dilekçesi ekine ibraz edilmediği, davanın kabulü ile itirazın iptaline karar verilmesini talep ettiği görülmüştür.
 

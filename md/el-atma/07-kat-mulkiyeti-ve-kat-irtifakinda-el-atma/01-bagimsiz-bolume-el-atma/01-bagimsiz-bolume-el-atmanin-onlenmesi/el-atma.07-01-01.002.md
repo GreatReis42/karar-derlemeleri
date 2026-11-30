@@ -241,7 +241,7 @@ Dava; bağımsız bölüme elatmanın önlenmesi isteğine ilişkindir.
 
 Davacılar; murisleri Seyit 'e ait elbirliği mülkiyetine tâbi 317 ada, 2504 parsel sayılı taşınmazda, yer alan 7 nolu bağımsız bölümü, davalının haklı ve geçerli bir neden olmaksızın mesken olarak kullandığını ileri sürerek elatmanın önlenmesine karar verilmesini istemiştir.
 
-Davalı; çekişmeli taşınmazın elbirliği mülkiyetine tâbi olduğunu, iştirakçiler arasında zorunlu dava arkadaşlığı olup davacıların tek başlarına dava açamayacaklarını, taşınmazı iştirakçilerden Metin Darıcalı'dan 28/10/2012 tarihli, harici satış sözleşmesi ile edindiğini, diğer ortakların muvafakatinin alındığını, 8.000,00 TL kapora verdiğini ve bakiye borç için kredi kullandığını, taşınmazın vergi borcu bulunduğundan tapuda devir yapamadıklarını, öteyandan bağımsız bölüm için zorunlu masraflar yaptığını, tapuda devretmeleri halinde bakiye borcu ödemeye hazır olduğunu belirterek davanın reddini savunmuştur.
+Davalı; çekişmeli taşınmazın elbirliği mülkiyetine tâbi olduğunu, iştirakçiler arasında zorunlu dava arkadaşlığı olup davacıların tek başlarına dava açamayacaklarını, taşınmazı iştirakçilerden ...'dan 28/10/2012 tarihli, harici satış sözleşmesi ile edindiğini, diğer ortakların muvafakatinin alındığını, 8.000,00 TL kapora verdiğini ve bakiye borç için kredi kullandığını, taşınmazın vergi borcu bulunduğundan tapuda devir yapamadıklarını, öteyandan bağımsız bölüm için zorunlu masraflar yaptığını, tapuda devretmeleri halinde bakiye borcu ödemeye hazır olduğunu belirterek davanın reddini savunmuştur.
 
 Mahkemece; paya vaki elatmanın önlenmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
 

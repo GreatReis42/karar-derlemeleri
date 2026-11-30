@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/5631 E., 2022/5230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891504400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla davacıya yapılan enjeksiyonda özen eksikliği bulunduğunun Adli Tıp Kurumu ...
 
 …
@@ -35,6 +37,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 
 ## Danıştay 13. D. 2020/2699 E., 2022/4810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943881300)
+
 İdari yargı düzeni, kamu idaresinin hukuka uygunluğunun yargısal yoldan denetimi için kurulan yargı yerlerinin oluşturduğu yargı düzenidir. Birden fazla yargı düzenine sahip olan ülkemizde, idarî yargı düzeni idarî işlemler nedeniyle menfaatleri ve idarî eylemler nedeniyle hakları ihlâl edilenler tarafından açılan davaları sonuçlandırmakla görevlidir. Kamu gücü ayrıcalıklarından yararlanmayan irade beyanları nedeniyle doğacak olan uyuşmazlıklar idarî yargının görev alanı dışındadır. İdarenin irade beyanının kamu gücü ayrıcalıklarından yararlanabilmesi için kamu hizmetinin yürütülmesine ilişkin olması gerekmektedir. Zira kamu gücü ayrıcalığı, kamu hizmetinin ve kamusal yararın özel yarara üstünlüğünden kaynaklanmaktadır.
 
 …
@@ -42,6 +46,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile Mahkeme kararının kaldırılmasına ve dava konusu işlemin iptali yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…
 
 ## Danıştay 10. D. 2019/5590 E., 2022/4229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889391000)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; kan ve kan ürünlerinin alınması, test edilmesi, işlenmesi, depolanması ve transfüzyonunda sorumluluğun ilgili hizmet birimi, transfüzyon merkezi ve hekimde olduğu, Sağlık Bakanlığının denetim yetkisinin transfüzyonda kullanılan kanın içeriğinin (hastalık taşıyıp taşımadığı) kontrolünü kapsamadığı, söz konusu denetim yetkisinin hizmet biriminin fiziki yapısı, teknik donanımı, personel durumu, kanın temini, depolanması, dağıtımı, immunohematolojik ve mikrobiyolojik testlerde kullanılan yöntemler ile kayıtları Yönetmeliğe, Sağlık Bakanlığı tebliğlerine ve diğer mevzuata uygunluğunun kontrol edilmesini kapsadığı, transfüzyonda kullanılan kanın test edilip edilmediğinden veya eksik test yapılmasından Sağlık Bakanlığını sorumlu tutmanın mümkün olmadığı, mevzuatta belirtilen planlama ve denetimde eksiklik olursa Sağlık Bakanlığının müterafik kusurundan söz edilebileceği, bu nedenle Türkiye Kızılay Derneğinden (Kızılay) alınan virüslü kanın davacıya nakli olayında Sağlık Bakanlığı'nın denetim görevini yerine getirmediğinden bahsedilemeyeceği, dolayısıyla hukuken de sorumluluğunun
 bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -51,6 +57,8 @@ bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 Bu durumda, bağışçıdan alınan kana özgü kontrolleri ve gerekli testleri yapmakla yükümlü olan Kızılay hakkında adli yargıda açılmış olan tazminat davasının devam ettiği, yasal olarak yapılması gereken testlerin de yapıldığı göz önünde bulundurulduğunda ortaya çıkan zarardan davalı idarenin Kızılay ile birlikte sorumlu tutulmasının Sağlık Bakanlığının kan nakliyle ilgili denetim yükümlülüğü kapsamında değerlendirilmesi hukuken mümkün değildir.
 
 ## Danıştay 13. D. 2019/2334 E., 2022/3584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850469800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; ihaleyi gerçekleştiren idarenin, dava konusu olaydaki süreçler göz önüne alındığında sağlıklı bir yaklaşık maliyet hesaplamasında bulunmadığı, ihale sürecinde yapılacak aşırı düşük teklif açıklamalarında yaklaşık maliyetin önem arz ettiği, davacı şirket tarafından yapılan aşırı düşük teklif açıklamasının mevzuata uygun olmadığı, bu durumun ...
 
@@ -66,6 +74,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih v
 
 ## Danıştay 10. D. 2017/2931 E., 2022/3448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834847000)
+
 İlk Derece Mahkemesi kararının özeti: (Kapatılan) Askeri Yüksek İdare Mahkemesi … Dairesi'nce; davacının 2008 yılı ve öncesine ait dönemde terör örgütü mensuplarına karşı düzenlenen operasyon ve daha birçok terörle mücadele operasyonuna katıldığı ve diğer asayiş görevleriyle, katıldığı operasyonların (stresörlerin) kendisinde yarattığı ruhsal depresyonlar nedeniyle sağlık sorunları yaşamaya başladığı, bu itibarla davacının olayın ve zararın öğrenildiği 2008 yılından itibaren 1 yıl ve her halükarda 5 yıl içerisinde davalı idareye müracaatla haklarının yerine getirilmesini istemesi gerekirken, bu süreler geçtikten sonra 09/11/2015 tarihinde davalı idareye yapılan başvurunun ardından 19/01/2016 tarihinde açılan davanın süresinde bulunmadığı, ayrıca 2010-2015 yılları arasında kesintili olarak alınan raporların da eylemin ve zararın öğrenilme tarihine bir etkisinin bulunmadığı, bu raporların vazife malulü sayılıp sayılmamasına etki edebileceği gerekçeleriyle davanın süre aşımı yönünden reddine karar verilmiştir.
 
 …
@@ -78,6 +88,8 @@ Davanın süre aşımı yönünden reddine ilişkin temyize konu (Kapatılan) As
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1632 E., 2022/2784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943361800)
+
 Aktarılan mevzuattan, Danıştay'ın ilk derece mahkemesi olarak göreceği davaların tahdidi olarak sayıldığı idari yargı kolunda idare ve vergi mahkemelerinin genel görevli mahkemeler olduğu, idare mahkemelerinin, vergi mahkemeleriyle Danıştay'ın görevine giren davalar dışındaki davaları çözümleyeceği, kural olarak her bir idari işleme karşı ayrı davaların açılacağı ancak aralarında sebep sonuç ilişkisi bulunan idari işlemlere karşı bir dilekçe ile dava açılabileceği idari yargının görevli olduğu konularda ise görevli ve yetkili olmayan mahkemede açılan davanın görev ve yetki yönünden reddedilerek, re'sen görevli ve yetkili mahkemeye gönderileceği tam yargı davalarında yetkili mahkemenin kural olarak zararı doğuran idari uyuşmazlığı çözmeye yetkili idare mahkemesinin olduğu anlaşılmaktadır.
 
 …
@@ -85,6 +97,8 @@ Aktarılan mevzuattan, Danıştay'ın ilk derece mahkemesi olarak göreceği dav
 Öte yandan, bireysel idari işlem niteliğinde bulunan dava konusu Sağlık Bakanlığı işleminin iptaline yönelik uyuşmazlığın ise idari yargı yerince çözümlenmesi gerektiği açıktır.
 
 ## Danıştay 10. D. 2017/2465 E., 2022/2253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821307300)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesi İkinci Dairesince; kazanın davacının koşu parkurundan geçişi esnasında meyil duvarından atlaması sonucu meydana geldiği, bu itibarla davacının askerlik hizmetinin ifası sırasında söz konusu zarar gerçekleştiğinden hizmetle zararlı sonuç arasında uygun illiyet bağının olduğu ve davacının zararlarının kusursuz sorumluluk ilkesi gereğince karşılanması gerektiği, Sosyal Güvenlik Kurumu Başkanlığı Emeklilik Hizmetleri Genel Müdürlüğü Primsiz Aylıklar Daire Başkanlığı'nın 23/02/2016 tarihli yazısı ile davacının ''askerliğe elverişlidir'' kararlı sağlık raporu ile normal süresi içinde terhis olması nedeniyle 5434 sayılı Kanun gereğince hakkında vazife malüllüğü hükümlerinin uygulanmadığının bildirildiği, Milli Savunma Bakanlığı Nakdi Tazminat Komisyonunca da davacıya herhangi bir nakdi tazminat ödemesi yapılmadığı anlaşıldığından, GATA Adli Tıp Ana Bilim Dalı Başkanlığının 26/06/2014 tarihli raporuna göre gerçekleşen olay nedeniyle %15,2 oranında meslekte kazanma gücünü yitiren davacının hesap bilirkişisi raporu doğrultusunda maddi tazminat isteminin kabulüne, manevi tazminat isteminin kısmen kabulüne, kısmen reddine, 113.190,00 TL maddi tazminatın davacının yeniden gelir
@@ -102,6 +116,8 @@ Asliye Hukuk Mahkemesinde açılan davanın yargı yolunun caiz olmadığı gere
 
 ## Danıştay 10. D. 2019/7923 E., 2022/678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752869100)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; olayda, doktor ...'ün kusurlu sayıldığı hasta tedavileri uygulamaları ve bu uygulamalara ilişkin olarak yazılan reçetelerin, ilgililer hakkında açılan ceza davası kapsamında ....
 
 …
@@ -113,6 +129,8 @@ TARAFLARIN_SAVUNMALARI : Davacı Kurum tarafından, bakılan davanın idari yarg
 Temyize konu ...Bölge İdare Mahkemesi .... İdare Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2018/437 E., 2021/6077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735242300)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… , K:
 
@@ -130,6 +148,8 @@ Asliye Ceza Mahkemesi'nin … tarih ve E:… , K:… sayılı kararında, bir k�
 
 ## Danıştay 10. D. 2019/6920 E., 2021/5893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777644800)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce; Adli Tıp Kurumundan alınan rapor ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; davacıya yönelik teşhis ve tedavilerde hizmet kusuru bulunduğuna yönelik bir saptama bulunmadığından, manevi tazminat koşullarının gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -141,6 +161,8 @@ Karar veren Danıştay Onuncu Dairesince, 5018 sayılı Kamu Mali Yönetimi ve K
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6685 E., 2021/5532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743281000)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince; olaya yönelik olarak hazırlanan Adli Tıp 1. İhtisas Kurulunun …tarih ve …(B) (Mahkeme kararında sehven …
 
@@ -155,6 +177,8 @@ olarak belirtilmiştir) sayılı raporunda, olayda yanlış uygulama olduğu yol
 Davanın reddine ilişkin temyize konu …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6909 E., 2021/4863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760521300)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nce; dosyada dosyadaki mevcut bilgi ve belgelere göre dava konusu olayda, davacılar yakınının hastaneye başvurduğu 27/12/2013 tarihi saat 13.51'den özel sağlık kuruluşuna sevk edildiği saat 17.15'e kadar gerekli bütün muayene, tetkik ve müdahalelerin yapıldığı, bu nedenle davalı idare personelinin herhangi bir kusurunun bulunmadığı, tedavi sürecine katılan özel sağlık kuruluşları, serbest meslek icra eden hekimler aleyhine adli yargıda açılan davanın devam ettiği ve sorumluluk tespiti halinde burada tazminata hükmedilebileceği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -172,6 +196,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2019/6609 E., 2021/4219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793181600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olaya yönelik olarak Adli Tıp 3.
 
 …
@@ -185,6 +211,8 @@ Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:
 
 ## Danıştay 10. D. 2019/6577 E., 2021/1979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788966400)
+
 1960 doğumlu, olay anında 51 yaşındaki davacı ...'ın baş ağrısı nedeniyle 14/03/2011 tarihinde saat 20.30 civarında ...Bölge Eğitim ve Araştırma Hastanesi acil servise gittiği, burada görevli Dr. ...ve acil servis hemşiresi ...tarafından sol kalçasından ağrı kesici (diclomec) enjeksiyon yapıldığı, enjeksiyon sonucu oluşan sinir hasarının tedavisine yönelik olarak beyin cerrahi servisinde ameliyata alındığı, 2010 yılı ve 2014 yılı arası muhtelif tarihlerde oluşan sinir hasarının tedavisinin yapıldığı, zaman içerisinde düzeleceğinin söylenmesine rağmen hiçbir düzelmenin olmaması akabinde aynı hastaneden 18/04/2011 tarihinde %47 oranında vücut fonksiyon kaybı oluştuğuna yönelik sağlık kurulu raporu alınması üzerine 25/01/2012 taihinde Sağlık Bakanlığı'na başvuru yapıldığı, reddi üzerine 30/04/2012 tarihinde adli yargıda tazminat davası açıldığı, 30/05/2013 tarihinde verilen görevsizlik kararının 23/12/2013 tarihinde kesinleşmesi üzerine 07/01/2014 tarihinde bakılan davanın açıldığı anlaşılmıştır.
 
 …
@@ -192,6 +220,8 @@ Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:
 Yukarıda özetlenen gerekçeyle davanın reddi yolundaki temyize konu .... İdare Mahkemesi'nin ...tarih ve E:..., K:...sayılı kararının, manevi tazminat isteminin reddine ilişkin kısmı ile reddedilen maddi tazminat yönünden nispi vekâlet ücretine hükmedilmesine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6794 E., 2021/1973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686999000)
 
 1983 doğumlu olay anında 25 yaşında olan davacılardan … 03/09/2008 tarihinde sağ bileğindeki şişlik şikayeti ile Van Eğitim ve Araştırma Hastanesinde görev yapan genel cerrahı uzmanı …’e başvurduğu ve doktor tarafından sağ el bileğindeki kitlenin lokal anestezi yapılmak suretiyle çıkartıldığı, yapılan patolojik incelemede ganglion kisti tespitine yer verildiği, yaklaşık iki ay sonra sağ elinde ağrı, his kaybı ve hassasiyet şikayetleri ile tekrar doktora başvurması üzerine, kişinin sağ el bileğinin ikinci kez ameliyet edildiği ancak şikayetlerinin devam ettiği ağrıları geçmeyince 13/11/2008 tarihinde genel cerrahi ve ortopedi uzmanı tarafından aynı bölgeye bakılması akabinde sıkıntılı bir durum görülmediği, 17/12/2008 tarihli … Hastanesi'nde düzenlenen MR'da 5 mm nodül oluşum, mayi rüptür?, ganglion? tespitlerine yer verildiği, akabinde elde tendon yırtığı oluştuğu, 15/09/2010 tarihinde cerrahi müdahalede bulunulduğu, 20/01/2011 tarihli … Devlet Hastanesi'nce düzenlenen raporda sağ elin sol elden 10 derece hareketinin kısıtlı olduğunun belirtildiği, kistten bahsedilmediği, 22/02/2012 tarihli …
 Hastanesi'nce düzenlenen MR'da el bileği dorsumunda 15 mm çapında ganglion kisti olduğunun belirtildiği, bu rapor akabinde 15/05/2012 tarihinde adli yargıda açılan tazminat davasında verilen görevsizlik kararının 09/01/2014 tarihinde tebliğ üzerine 03/02/2014 tarihinde bakılan davanın açıldığı anlaşılmıştır.
@@ -201,6 +231,8 @@ Hastanesi'nce düzenlenen MR'da el bileği dorsumunda 15 mm çapında ganglion k
 Davanın reddine ilişkin temyize konu …İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2016/15637 E., 2021/1922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682802400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararıyla; Geçici Köy Korucusu olan müteveffa ...'nın, 12/10/2011 tarihinde Siirt İli, Baykan İlçesi, ...
 
@@ -214,6 +246,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin, ... İdare Mahkemesinin ..
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/794 E., 2021/1910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705488200)
+
 Dosya içeriğinde yer alan bilgi ve belgelerden; davacıların ortak çocuğu için hazırlanan sağlık kurulu raporu ile tıbbi tetkik belgelerinin ilkinin 2004 yılına ait olduğu, bu belgelerden Sosyal Sigortalar Kurumu Gaziantep Bölge Hastanesinin … tarih ve … sayılı Sağlık Kurulu Raporunda özür durumunun %100 olduğunun belirtildiği, fakat ilerleyen dönemde değişik sebepler ile yeniden raporlar alındığı ve kişinin sağlık durumunun süreç içinde gözlemlendiği, bu bağlamda adli yargı yerinde dava açılmadan evvel düzenlenen en son tarihli sağlık raporunun Gaziantep 25 Aralık Devlet Hastanesince düzenlenmiş bulunan … tarih ve ... sayılı rapor olduğu ve bu raporda özür durumuna göre çalışma gücü kaybının %80 olarak gösterildiği, bu tarihten sonra yanık tedavisine ilişkin ameliyata bağlı olarak kişinin sağlık durumunda menfi yönde bir gelişme ile bu sebepten alınmış başkaca rapor bulunmadığı anlaşılmakla, idarece kişinin tedavisi sırasında gerçekleştirilen eylemin bütün sonuçlarının son rapor tarihi olan 27/10/2009 tarihinde ortaya çıktığının kabulü gerektiği, bu kabule göre de, davacı tarafından eylemin bütün sonuçlarının öğrenildiği tarihten itibaren bir yıl içinde, yani en son 27/10/2010
 tarihine kadar, sorumlu olduğu düşünülen idareye tazminat istemli olarak başvurulması, ya da yanlış yargı yerinde de olsa, yine bu süre zarfında dava açılması gerekirken, kişinin sağlık durumunda 27/10/2009 tarihli raporda belirtilenden daha olumsuz bir gelişmenin varlığı ortaya konulmaksızın, Kanun'da belirtilen bir yıllık süre geçirildikten çok sonra 16/05/2011 tarihinde (adli yargıda) açılan davanın süresinde olmadığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
@@ -223,12 +257,16 @@ Davanın yukarıda özetlenen gerekçeyle süreaşımı nedeniyle reddine ilişk
 
 ## Danıştay 10. D. 2019/7066 E., 2020/7145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667165300)
+
 DAVALININ SAVUNMASI :
 Davalı tarafından usul yönünden, davacının 06/11/2017 tarihli talebinin, 2577 sayılı İdari Yargılama Usulü Kanunu’nun 10. maddesi kapsamında ihtilaf çıkarma amaçlı olduğu, verilen cevabın da bireysel işlem olarak kabul edilerek işlemin ve Genelge'nin iptali istemiyle bu davanın açıldığı, dava konusu Genelge’nin yayımlandığı ve yürürlüğe konulduğu tarih itibarıyla davacı tarafından yapılmış bir başvuru bulunmadığı, Kanun değişikliğinin ve Genelge’nin doğrudan uygulanması üzerine ise davacı tarafından yargı yoluna gidildiği, ancak bu davada Genelgeye dayanılarak tesis edilen bireysel işlemin dava konusu edildiği, ayrıca veya birlikte Genelgenin dava konusu edilmediği, bireysel işlem yönünden davanın ret ile sonuçlandığı, davacı hakkında idarece zaten resen bir işlem tesis edildiğinden ve idarenin eylemsizliğinden söz edilemeyeceği, davaya mesnet yapılan başvurunun 2577 sayılı Kanun’un 10. maddesi kapsamında değerlendirilemeyeceği, buna verilen bilgilendirme içerikli cevabın da Genelge hükümleriyle birlikte idari davaya konu edilebilecek mahiyette bireysel işlem olmadığı, aksi kabulün, düzenleyici işlemler için, idari istikrar bakımından getirilen koruyucu dava açma süresinin
 uygulanabilirliğini ortadan kaldıracağı; esas yönünden, 6514 sayılı Kanun ile 1219 sayılı Kanun’da yapılan değişikliklerden önce davacının sünnet yapma yetkisinin bulunduğu, ancak, aynı Kanun ile 1219 sayılı Kanun’un 3. maddesinde değişiklik yapılması ve 58. ve 59. maddelerin yürürlükten kaldırılması sebebiyle sağlık memuru unvanına sahip olan davacının sünnet uygulaması yapma yetkisinin kaldırıldığı, 6514 sayılı Kanun ile 1219 sayılı Kanun’a eklenen geçici 10. madde ile, hekim dışı sünnet yapma yetkisi bulunan personelin 31/12/2014 tarihine kadar sünnet yapmalarına izin verildiği, 1219 sayılı Kanun’un 3. maddesinde yapılan değişiklik ile, küçük cerrahi işlemler ile sünnet işlemlerinin genel tababet icrası kapsamında sadece tabipler tarafından gerçekleştirileceği, bazı olağanüstü ve istisnai durumlarda ise Bakanlıkça düzenlenecek eğitimi alan kimseler tarafından hekim gözetiminde sünnet ameliyesi yapılmasına izin verileceği, sünnet uygulamalarında standartın sağlanması amacıyla dava konusu Genelge’nin yayımlandığı, Kanun maddesi ile getirilen düzenlemelerin açıklandığı, Genelgenin üst hukuk normlarına aykırı olmadığı, 1219 sayılı Kanun’un 11/04/1928 tarihinde kabul edildiği, o
 dönemde hekim sayısının yetersizliği sebebiyle istisnai olarak hekim dışı personele de sünnet uygulamasını yapma yetkisi verildiği, günümüzde sünnet uygulamasını yapmak bakımından hekim sayısının da yeterli hale geldiği dikkate alınarak cerrahi bir girişim olan sünnet uygulamasını yapma yetkisinin sadece hekimlere verilmesinde kamu yararının amaçlandığı, kamu sağlığının korunmasının amaçlandığı durumlarda kazanılmış haktan söz edilemeyeceği ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 10. D. 2019/6503 E., 2020/5269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661915000)
 
 Davacı tarafından, doğuştan meningomyelosel hastası olan oğlu ...'in davalı idarelere ait hastanelerdeki teşhis, tedavi ve takiplerinde tıp kurallarına uygun davranılmayarak ölümüne sebebiyet verilmesinde davalı idarelerin hizmet kusurunun bulunduğu ileri sürülerek 100.000,00 TL manevi tazminatın 22/08/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan dava açılmıştır.
 

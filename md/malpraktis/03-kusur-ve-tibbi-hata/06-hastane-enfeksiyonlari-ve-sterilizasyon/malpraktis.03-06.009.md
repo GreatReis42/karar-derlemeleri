@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831606300)
+
 Sigortacı tarafından yazılı veya sözlü olarak sorulan hususlar, aksi ispat edilinceye kadar önemli sayılır.Sağlık sigortası genel şartları 6. maddesinde sigortacının bu sigortayı sigorta ettirenin teklifname, teklifname yoksa poliçe ve eklerinde yazılı beyanına dayanarak kabul ettiği, sigorta ettirenin sigorta teklifname ve bunu tamamlayıcı belgelerde kendisine sorulan sorulara doğru cevap vermek ve rizikonun konusunu teşkil eden rizikonun takdirinde etkili olacak hususlardan kendisince bilinenleri beyan etmekle yükümlü olduğu belirtilmiştir. Aynı Yasa’nın 1439. maddesi uyarınca, sigortacı için önemli olan bir hususun bildirilmemiş veya yanlış bildirilmiş olması halinde, sigortacı 1440. maddede belirtilen süre içinde sözleşmeden cayabilir veya prim farkı isteyebilir. Önemli olan bir hususun sigorta ettirenin kusuru sonucu öğrenilememiş olması veya sigorta ettiren tarafından önemli sayılmaması durumu değiştirmez. Rizikonun gerçekleşmesinden sonra, sigorta ettirenin ihmali ile beyan yükümlülüğü ihlal edildiği takdirde, bu ihlal tazminatın veya bedelin miktarına yahut rizikonun gerçekleşmesine etki edebilecek nitelikte ise, ihmalin derecesine göre tazminattan indirim yapmalıdır.
 Tüm dosya kapsamı bir bütün olarak birlikte değerlendirildiğinde davacılara poliçenin 3. döneminden 4. dönemine geçilirken fazladan bir süprim uygulanmadığı ve iadesi talep edilebilecek bir primin söz konusu olmadığı dosyadaki bilgi ve belgeler ve bilirkişi raporuyla tespit edildiğinden davacılar vekilinin prim iadesi yönündeki talebinin reddine dair karar verilmesinin dosya kapsamına uygun olduğu anlaşılmaktadır. Manevi tazminat miktarı yönünden yapılan incelemede; TBK'nin 58. maddesi uyarınca; "Kişilik hakkının zedelenmesinden zarar gören, uğradığı manevi zarara karşılık manevi tazminat adı altında bir miktar para ödenmesini isteyebilir. Hâkim, bu tazminatın ödenmesi yerine, diğer bir giderim biçimi kararlaştırabilir veya bu tazminata ekleyebilir; özellikle saldırıyı kınayan bir karar verebilir ve bu kararın yayımlanmasına hükmedebilir." hükmüne yer verilmiştir.
 
@@ -33,6 +35,8 @@ Davacıların ömür boyu yenileme hakkının iadesi talebinin incelenmesi; mahk
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılarının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747587100)
 
 Davacılar vekili dava dilekçesi ile: davacıların mirasbırakanı ... ...' in ... Bank Metropol Şubesinden ihtiyaç kredisi kullandığını, ihtiyaç kredisi alacağının teminatı olarak 25.02.2011 tarih ve ... poliçe nolu ... Bank AŞ Kredi Grup ...
 
@@ -47,6 +51,8 @@ Tüm bu nedenlerle davacılar murisinin ölümü ile. kronik böbrek yetmezliği
 
 ## İstanbul BAM 16. HD 2022/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736371100)
+
 129/c bendi uyarınca hükümsüzlük koşullarını karşıladığı, Kısmi hükümsüzlük (KHK-551, Md. 129) görüşüne bağlı olarak istem 1-19 bakımından değerlendirme yapıldığında, ... ...l Sprey adlı ürünün söz konusu istem 1-19'u ihlal etmediği,TTK-Md, 54 anlamında bir haksız rekabet unsuruna da rastlanmadığını bildirdikleri anlaşılmıştır.
 İlk derece mahkemesince Farmasotik Teknoloji ABD Öğretim Üyesi ..., KBB uzmanı Prof Dr ..., patent vekili ...'ten oluşan yeni bir heyetten alınan 17.5.2018 tarihli raporda; istem 1'in ürün patenti olduğunu, Patent KHK 6/2 maddesine göre tedavide kullanılan terkip ve maddelerin patentlenebileceğinin düzenlendiği, bu istem için tedavi yöntemi istisnasının söz konusu olmadığı, istem 1 de, kisilitol/kisiloz çözeltisi içermesi, nazal kan toplanması, tekrarlayan sinüs enfeksiyonları, bakterilere bağlı enfeksiyon veya enflamasyon veya üst solunum yolu enflamasyonu kaynaklı astımın tedavisi veya önlenmesi amacıyla kullanılması ve nazal yolla kullanılmasının açıklandığını, kisilitol/kisiloz çözeltisinin D1 ila D 6 dökümanlarından bilindiğini, yeni olanın ürünün daha önce yapılmamış şekilde nazal yolla uygulanmış olması olduğunu, 1 numaralı istemin ürün istemi olduğunu, ancak uygulama tarzının ürüne yenilik katmayacağını, her ne kadar 17.06.2016 tarihli bilirkişi raporunda istemin ikinci tıbbi kullanım formatında yazılmış bir istem olduğu, normalde gerek Türkiye'de, gerekse EPO”'da teşhis ve tedavi usullerinin patentlenemeyeceği, ancak yeni bir tedavi metodunda kullanılmak üzere sunulan
 madde ve bileşimlerin bir istisna olarak patentlenebileceği belirtilmiş; bu istemlerin yazım formatının “X hastalığının tedavisinde kullanılmak üzere Y maddesi/bileşimi” şeklinde olabileceği, Y maddesi biliniyor olsa bile endikasyon, hasta grubu veya tedavi metodunun diğer unsurları (kullanım yolu, dozaj formu dozaj rejimi vs.) bilinmiyorsa yeniliğin kabul edildiği vurgulanmış olsa da, bu değerlendirmenin EPC hükümleri çerçevesinde doğruluk taşıdığını, oysa davada uygulanacak olan kanunun PatKHK'sı olduğunu, EPC'de düzenleme yapılarak sorun çözülmüşse de PatKHK 7.
@@ -56,6 +62,8 @@ madde ve bileşimlerin bir istisna olarak patentlenebileceği belirtilmiş; bu i
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1- Davacı-birleşen davada davalı vekilinin istinaf başvurusunun KISMEN KABULÜNE, KISMEN REDDİNE, 2- İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi 28.11.2011 tarihli 2014/120 E. - 2018/458 K.sayılı kararının 6100 Sayılı HMK 353/1 -b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Konya BAM 3. HD 2022/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740832500)
 
 Davacı vekilinin mahkemize sunmuş olduğu dava dilekçesinde özetle; 31.08.2017 Perşembe günü 08:30 sıralarında müvekkilinin oğlu ..., müvekkiline ait ... plakalı araç ile seyir halindeyken, ... sevk ve idaresindeki ... plakalı araç ile ... Caddesi ... Sokak kavşağında çarpışması neticesinde iki taraflı yaralanmalı ve maddi hasarlı trafik kazası meydana geldiğini, Konya Cumhuriyet Başsavcılığının yürüttüğü soruşturmada her iki tarafın kusurlu bulunduğunu, Konya ..
 

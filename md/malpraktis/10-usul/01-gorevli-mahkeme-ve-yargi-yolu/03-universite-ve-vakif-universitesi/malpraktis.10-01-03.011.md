@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2014/5472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94692900)
+
 Davalı, istemin zamanaşımına uğradığını, köşe yazılarını basın özgürlüğü çerçevesinde kaleme aldığını belirterek, usul ve yasaya aykırı olarak açılan davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, köşe yazılarındaki bir kısım ifadelerin kişilik haklarına saldırı teşkil ettiği benimsenerek, tazminat isteminin kısmen kabulüne karar verilmiştir.
@@ -36,6 +38,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (1 ve 2) no'lu bentlerde gösterilen ne
 
 ## Yargıtay 4. HD 2013/3856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/263175400)
+
 Davacı, davalı doktor tarafından... Üniversitesi hastanesinde bel fıtığı nedeniyle ameliyat edildiğini ancak davalının mesleğindeki yetersizliği nedeni ile ameliyatın başarısız olup ağrıları son bulmadığı gibi arttığı ve bacağında da kısalık oluştuğunu iddia ederek uğradığı maddi ve manevi zararın ödetilmesini istemiştir. Davalı, davanın usul ve esas yönden reddi gerektiğini savunmuştur.
 
 …
@@ -48,12 +52,16 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/20496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492132900)
+
 Eser sözleşmesinde, işinin uzmanı sayılan davalı yüklenici, yapımını yüklendiği işi, özen borcu gereği olarak fen ve sanat kurallarına, sözleşme hükümlerine, kendisine duyulan güvene ve beklenen amaca uygun şekilde yapmakla ödevlidir.İş-eser, ayıplı yapılmış ise, açık ayıplarda BK.nun 359.maddesi, gizli ayıplarda 362.maddesine uygun olarak "ihbarda" bulunulması koşulu ile iş sahibi 360.maddede düzenlenen üç seçimlik haklarından birini kullanabilir. Ayıp, bir eserde bulunması gereken vasıfları taşımaması ya da bulunmaması gereken vasıfların eserde bulunmasıdır. Eserin vasıfları önceden kararlaştırılmamış olsa bile, işin uzmanı yüklenicinin eseri, iş sahibinin beklediği amacına uygun meydana getirmesi gerekir.
 Burada "amaca uygunluktan" maksat, eserin benzeri imalatlarda bulunan değer ve kaliteyi taşımasıdır.Dosyanın incelenmesinden, hükme dayanak yapılan bilirkişi raporunun özel bir sağlık kuruluşundan alındığı ve Yargıtay denetimine elverişli ve yeterli olmadığı anlaşılmıştır.Bu durumda mahkemece yapılacak iş, üniversite hastanelerinde görevli konusunda uzman bilirkişi kurulu aracılığı ile tüm belgeler incelenerek ve gerekirse tanık ifadelerine başvurmak suretiyle davalının yaptığı impilant diş tedavisinin ayıplı yapılıp yapılmadığı, ayıplı ise derecesi ile zararın ayıplı imalat (tedavi) sonucu oluşup oluşmadığı, yapılan implantların kullanılacak halde bulunup bulunmadığı kullanılacak halde değil ise, ne yapılması gerektiği ve bu tedaviler nedeni ile davacının uğradığı zarar bedelinin belirlenmesinden sonra oluşacak sonuca göre karar vermek olmalıdır.Eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince, sair temyiz itirazları incelenmeksizin BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 4. HD 2012/4612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490059500)
 
 Dava, tedavi hatası nedeni ile uğranılan manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -73,6 +81,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/3625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474255000)
+
 …
 
 avacı ... vekili Avukat ... tarafından, davalı ... Üniversitesi Rektörlüğü aleyhine 10/02/2006 gününde verilen dilekçe ile üniversite hastanesinde yapılan tedavi hatası nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; idari yargı yerinin görevli olduğuna dair verilen 07/10/2011 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
@@ -81,9 +91,13 @@ Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici 
 
 ## Yargıtay 4. HD 2011/10853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006055700)
+
 Dava, yanlış tedavi nedeniyle tazminat istemine ilişkindir. Davacının doktor ve Yeditepe Üniversitesi aleyhine açtığı Kadıköy 3. Asliye Hukuk Mahkemesinin 2009/174 esas 2009/477 karar sayılı dosyasında davalı üniversite yönünden idari yargının görevli olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine, doktor yönünden ise Anayasa 129/5 maddesi uyarınca husumetten reddine karar verilmiştir. Bu karar davacının temyizi üzerine dairemizce davalı üniversiteye yönelik temyiz itirazları reddedilerek karar Yeditepe Üniversitesi yönünden onanmış, davalı doktora yönelik temyiz itirazları kabul edilerek işin esasının incelenmesi gerektiğinden bahisle bozulmuştur. Bunun üzerine mahkemece dosya 2010/545 esasa kaydedilmiş; ancak davalı üniversite yönünden tefrik edilerek eldeki 2011/203 esasa kaydedilerek aslında üniversite yönünden daha önce verilen görevsizlik kararı kesinleştiği halde bu yeni esas üzerinden duruşma açılarak yargılama yapılmış; mahkemece bu defa daha önce verilen görevsizlik kararının kesinleştiği gerekçesiyle davanın esası hakkında karar verilmesine yer olmadığına karar verilmiştir. Bu kararı davacılar temyiz etmişlerdir.
 
 ## Yargıtay 4. HD 2011/7625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003636300)
 
 Davaya konu edilen olayda kararı temyiz eden davacı, birer kamu görevlisi olan davalıların kendisi ile ilgilenmedikleri, azarladıkları ve gerekli tıbbi müdahaleleri yapmadıkları iddiasıyla, bebeğinin öldüğünü iddia etmiştir. Mahkemece, Adli Tıp Kurumu ile Ankara Üniversitesi Tıp Fakültesi hocalarından oluşan heyetten alınan raporlara göre, davalı kamu görevlilerine atfı kabil bir kusur olmadığı gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -92,6 +106,8 @@ Davaya konu edilen olayda kararı temyiz eden davacı, birer kamu görevlisi ola
 SONUÇ, Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 29.06.2011 gününde oyçokluğuyla karar verildi.
 
 ## Yargıtay 4. HD 2011/6100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003004800)
 
 Dava, maddi ve manevi tazminat istemlerine ilişkindir.
 
@@ -102,6 +118,8 @@ Davaya konu edilen olayda Selçuk Üniversitesi Tıp Fakültesi Hastanesi'nde ö
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 30/05/2011 gününde oyçokluğuyla karar verildi.
 
 ## İstanbul BAM 57. HD 2026/1747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219336700)
 
 Davalı ... Anonim Şirketi ve ...vekilinin cevap dilekçesi özetle; davacıya yapılan tıbbi müdahaleler vakıf üniversitesi hastanesinde gerçekleştirildiğinden huzurdaki davanın çözümünde idari yargının görevli olduğunu, ...
 
@@ -114,6 +132,8 @@ Hal böyle olunca davalı şirketin işlettiği Medipol Bahçelievler Hastanesin
 Davacının istinaf başvurusunun KABULÜ ile, BAKIRKÖY ... ASLİYE TİCARET MAHKEMESİ'nin .../03/2026 tarih ve 2026/.... Esas, 2026/... Karar sayılı kararının 6100 Sayılı HMK m. 353/1-a-4-6 uyarınca KALDIRILMASINA …
 
 ## Antalya BAM 4. HD 2022/1939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839337300)
 
 Davacı vekili dava dilekçesinde özetle; ... Hastanesi acil servisinde görevli davalı doktorun eksik ve kusurlu tedavisi nedeniyle Antalya 1. İdare Mahkemesinin 23/03/2016 gün ve .... esas, .... sayılı kararı üzerine hasta .... ile anne ve babasına 17/05/2016 tarihinde 58.348,02 TL tazminat ve yargılama giderleri ödendiği, davalı ....
 
@@ -134,6 +154,8 @@ Davalı .... Sigorta A.Ş. vekili davaya cevap dilekçesinde özetle; tıbbi kö
 Antalya 2. Asliye Ticaret Mahkemesi'nin .... Esas - ...Karar sayılı, 01/04/2021 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-4) bendi gereğince kararın davalı .... Sigorta A.Ş. yararına ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738868500)
 
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 13/03/2020 tarih, 2018/1283 Esas ve 2019/508 Karar sayılı kararı ile " ... uyuşmazlığın çözümünün adli yargının görevinde bulunduğu, davacı, motosiklette yolcu konumunda bulunduğuna göre kusur tespitinin yolcu olan davacı için sonuca etkili olmadığı, davalı idare harçtan muaf olup harçtan sorumlu tutulmaması gerektiği, ... meydana gelen trafik kazası sonucu yaralandığı iddia edilen davacının yaralanmasının mahiyeti, maluliyet oluşmuş ise geçici ya da kalıcı mı olduğu, kalıcı maluliyet oluşmuş ise maluliyet oranı ve iyileşme süresi konusunda davacının Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşlara muayenesi için sevki sağlanarak 29/10/2015 kaza tarihinde yürürlükte bulunan "Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik" hükümlerine göre bilirkişi rapor alınması ile tarafların mali ve sosyal durumları ile yukarıda
 açıklanan ilkeler birlikte değerlendirilerek somut olaya uygun miktarda manevi tazminata hükmedilmesi gerektiği ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda, Adli Tıp Kurumu Başkanlığından alınan 01/02/2021 tarihli, "Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik" hükümlerine göre bilirkişi raporu alınarak karar verilmiş olmasında isabetsizlik bulunmadığından davalı vekilinin bu hususa değinen istinaf itirazı yerinde görülmemiştir. Davalı vekilinin yargı yoluna, kusura ilişkin istinaf itirazı, Dairemizin önceki kararında değerlendirildiğinden yeniden inceleme konusu yapılmamıştır.

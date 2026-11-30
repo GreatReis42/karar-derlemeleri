@@ -8,8 +8,8 @@ konu:
   - "II. KREDİ VE BORÇLARIN HESABA KATILMASI"
 bolum: "03-02"
 parca: "2/5"
-sira: "2232-2255"
-karar_sayisi: 24
+sira: "2233-2257"
+karar_sayisi: 25
 onceki: "mal-rejimi.03-02.001.md"
 sonraki: "mal-rejimi.03-02.003.md"
 kaynak_pdf: "https://drive.google.com/file/d/1dH645N1EIDHusmCfsWvNWn2kyTim3a8q/view"
@@ -18,14 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # II. KREDİ VE BORÇLARIN HESABA KATILMASI
 
-> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §3. KATILMA ALACAĞI › II. KREDİ VE BORÇLARIN HESABA KATILMASI · parça 2/5 · sıra 2232-2255. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 2. HD 2023/3546 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916669900)
-
-Yukarıda açıklanan yasal düzenleme ve ilkeler uyarınca yapılan incelemede somut olayda; Mahkemece, yazılı şekilde şekilde karar verilmiş ise de, yapılan hukuki nitelendirme ve inceleme hatalıdır. Şöyle ki, öncelikle tasfiye konusu taşınmaz her ne kadar evlenmeden önce davalı kadın adına satın alınmış ise de taşınmazın edinilmesi için kullanılan kredinin bir kısmının evlilik birliği içinde ödendiği, kadının kredi ile karşıladığı taşınmaz bedelini davacı erkeğe ödediği, davalı kadının davacı erkeğe ödediği bedelin bir kısmının boşanma dava tarihinde erkeğin banka hesabında bulunduğu, banka hesabındaki paranın, erkeğin mal rejiminin başlangıcında mevcut ve kişisel malının ikamesi niteliğinde olduğu anlaşılmaktadır. O halde, davalı kadın, erkeğe taşınmaz bedelini ödemiş ise de taşınmazın evlilikten önce erkeğin aldığı kişisel malı olması, evlilik birliği içinde ödenen kredi taksit ödemelerinin ise aksi iddia ve ispat edilmediğinden edinilmiş maldan karşılandığının kabulü gerekeceğinden davacının evlilik birliği içinde ödenen kredi taksitleri yönünden sebepsiz zenginleşeceğinden söz edilemez.
-Tüm bu açıklamalara göre, Mahkemece, taşınmazın edinilmesi için kullanılan kredinin evlilik birliği içinde ödenen taksitleri yönünden davacı erkeğin katılma alacağı hakkı olduğu kabul edilerek, evlilik birliği içinde yapılan kredi ödemelerinin yapılan ödemelere oranı bularak artık değere katılma alacağının hesaplanması gerekirken, hatalı değerlendirmeyle yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §3. KATILMA ALACAĞI › II. KREDİ VE BORÇLARIN HESABA KATILMASI · parça 2/5 · sıra 2233-2257. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 2. HD 2023/2704 K.
 
@@ -93,7 +86,7 @@ Tasfiyeye konu taşınmazın bedelinin tamamının ya da bir kısmının kredi i
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645904300)
 
-Tüm dosya kapsamı birlikte incelendiğinde; asıl ve birleşen dosyada davacı-karşı davalı ...'un ...'tan çektiği krediyi, arabasının satışından elde edilen parayı ve akrabalarından alınan borç parayı, taşınmazın kooperatif borcunun ödenmesi için çekilen kredinin kapatılması amacıyla o dönemde ayrı yaşadıkları eşine elden teslim ettiğini iddia ettiği, asıl ve birleşen dosyada davalı-karşı davacı ...'nin de kredi borcunun taşınmazı devralanın çektiği kredi ile kapatıldığını savunduğu, bozma ilamları gereğince asıl ve birleşen dosyada davacı-karşı davalı ...'un yemin deliline dayandığının hatırlatılması üzerine 23.11.2020 tarihli celsede taraf vekilinin yemin deliline başvurmaktan vazgeçtiklerini beyan etttiği, asıl ve birleşen dosyada davacı-karşı davalı ...'un tanık beyanlarının soyut ve görgüye dayalı olmadığı, taşınmazı devralan ... tarafından 28.04.2010 tarihinde "Şerife Bulut'un Konut kredi kapama Bak" açıklamasıyla yatırılan 39.490,00 TL ile kredi borcunun kapatıldığı anlaşılmaktadır.
+Tüm dosya kapsamı birlikte incelendiğinde; asıl ve birleşen dosyada davacı-karşı davalı ...'un ...'tan çektiği krediyi, arabasının satışından elde edilen parayı ve akrabalarından alınan borç parayı, taşınmazın kooperatif borcunun ödenmesi için çekilen kredinin kapatılması amacıyla o dönemde ayrı yaşadıkları eşine elden teslim ettiğini iddia ettiği, asıl ve birleşen dosyada davalı-karşı davacı ...'nin de kredi borcunun taşınmazı devralanın çektiği kredi ile kapatıldığını savunduğu, bozma ilamları gereğince asıl ve birleşen dosyada davacı-karşı davalı ...'un yemin deliline dayandığının hatırlatılması üzerine 23.11.2020 tarihli celsede taraf vekilinin yemin deliline başvurmaktan vazgeçtiklerini beyan etttiği, asıl ve birleşen dosyada davacı-karşı davalı ...'un tanık beyanlarının soyut ve görgüye dayalı olmadığı, taşınmazı devralan ... tarafından 28.04.2010 tarihinde "...'un Konut kredi kapama Bak" açıklamasıyla yatırılan 39.490,00 TL ile kredi borcunun kapatıldığı anlaşılmaktadır.
 Dosya kapsamındaki tanık beyanları, banka kayıtları ve diğer mevcut tüm delillere göre, kredi borcunun taşınmazı devralan ... tarafından yatırılan para ile kapatıldığı sabit olup, diğer yandan asıl ve birleşen dosyada davacı-karşı davalı ...'un öncelikle eşine elden para verdiğini ispatlandığından da söz edilemez. O halde, Mahkemece, tasfiyeye konu taşınmazın borcu için çekilen kredinin evlilik birliği içinde yapılan ödemelerinin, taşınmazın edinilmesi için yapılan tüm (evlilik öncesi ve evlilik birliği içinde ve kapatılan kredi de dikkate alınarak) ödemelere oranı belirlenerek sonucuna göre artık değere katılma alacağının belirlenmesi gerekirken, ispat külfeti ve delillerin hatalı şekilde değerlendirilmesi sonucu yazılı şekilde karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
 
 ## Yargıtay 8. HD 2021/983 K.
@@ -179,3 +172,15 @@ O halde, Mahkemece, davalı adına edinilen dava dışı ...... plakalı araç i
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492804100)
 
 Tasfiyeye konu edilen taşınmaz için davalı adına 240.000,00 TL miktarlı 120 ay vadeli konut kredisi çekildiği, 7 taksitin taraflar evlenmeden evvel, 32 taksitin evlilik birliği içinde, geri kalan taksit ödemelerinin ise mal rejiminin sona ermesinden sonra gerçekleştiği dosya kapsamından anlaşılmaktadır. Dava dilekçesinde davacı taraf, taşınmaz alımında kullanılan kredinin evlilik birliği içinde ödenen taksitleri de kapsayacak şekilde değer artış payı alacağı talebinde bulunmuş olup, aksi ispat edilemediğine göre evlilik içi kredi ödemelerinin edinilmiş mallardan karşılandığının kabulü gerekir. Az yukarıda açıklandığı üzere değer artış payı alacağı isteminde bulunurken katkı; somut olayda olduğu gibi edinilmiş maldan kişisel mala katkı şeklinde gerçekleşebilmektedir. Mahkemece, Daire'nin kredi ile mal alımına dair yerleşik ilke ve esasları çerçevesinde davacının toplam talep miktarı gözetilerek evlilik içi konut kredisi ödemeleri yönünden taşınmazdaki değer artış payı alacağı talebinin esası hakkında bir karar verilmesi gerekirken yazılı şekildede hüküm tesisi usul ve yasaya aykırı olup bozma nedeni yapılmıştır.
+
+## Yargıtay 8. HD 2019/1585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645427000)
+
+01.01.2002 tarihinden önce 743 Sayılı Türk Kanunu Medenisi'nin (TKM) yürürlükte olduğu dönemde, eşler arasında yasal mal ayrılığı rejimi geçerliydi (TKM mad.170). TKM'de, mal rejiminin tasfiyesine ilişkin düzenleme mevcut olmadığından, eşlerin bu dönemde edindikleri mal varlığının tasfiyesine ilişkin uyuşmazlık, aynı Kanun'un 5.maddesi yollamasıyla Borçlar Kanunu'nun genel hükümleri göz önünde bulundurularak "katkı payı alacağı" hesaplama yöntemi kurallarına göre çözüme kavuşturulmalıdır. Zira Borçlar Kanun'u, Medeni Kanun'un tamamlayıcısı olarak kabul edilmiştir (eBK mad. 544, TBK mad. 646).
+
+## Yargıtay 8. HD 2019/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490002000)
+
+Kiptaş'a ödenen bedelin 44.000,00 TL'si bankadan 13.05.2006 tarihinde davalı adına çekilen konut kredisi ile karşılanmış, 120 ay vadeli kredinin bir kısım taksitleri mal rejiminin sona erdiği boşanma dava tarihinden sonraya isabet etmektedir. Bu şekilde iki döneme yayılan kredi borcu ödeme tablosu mevcut olduğunda; öncelikle, mal rejiminin sona erdiği tarihte henüz vadesi gelmediği için ödenmemiş kredi borç miktarının, toplam kredi borcuna oranı bulunur. Sonra bulunan bu kredi borç oranının, taşınmazın toplam satın alım bedeli karşısındaki oranına dönüşümü gerçekleştirilir. Tespit edilen bu oranın, taşınmazın tasfiye tarihindeki (karara en yakın) sürüm (rayiç) değeri ile çarpılmasıyla borç miktarı belirlenir. Bu ilke ve esaslara göre saptanan taşınmazın borç miktarı, tasfiye tarihindeki sürüm değerinden düşüldükten sonra kalan miktar, değer artış payı ve/veya artık değere katılma alacağı hesaplamasında göz önünde bulundurulur. Somut olayda ise davalı lehine denkleştirme yapılırken izah edilen şekilde oranlama yapılmadığı, sadece mal rejimi sona erdikten sonra kalan kredi borcunun, meskenin tasfiye tarihi itbariyle sürüm değerinden düşümü ile yetinildiği anlaşılmaktadır.

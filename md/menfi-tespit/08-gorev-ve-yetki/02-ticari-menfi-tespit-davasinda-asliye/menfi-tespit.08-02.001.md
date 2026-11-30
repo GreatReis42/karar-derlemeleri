@@ -52,6 +52,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınc
 
 ## Yargıtay 11. HD 2025/5427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173473900)
+
 Davacılar vekili dava dilekçesinde; davalının, müvekkilleri aleyhine icra takiplerine giriştiğini, takip konusu senetlerin borçlu kısmında yer alan ... Yapı San. ve Tic. A.Ş. kaşesi üzerindeki imzaların müvekkili şirket yetkililerine ait olmadığı gibi kefil kısmındaki imzanın da müvekkili ...'e ait olmadığını ileri sürerek borçlu olmadıklarının tespitini talep etmiştir.
 
 …
@@ -68,9 +70,13 @@ V. SONUÇ: Dava dışı ... vekilinin yerinde görülmeyen tüm temyiz itirazlar
 
 ## Yargıtay 5. HD 2025/4420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135546100)
+
 Taraflar arasında açılan davada İstanbul Anadolu 2. Asliye Hukuk Mahkemesince, taraflar arasındaki ihtilafın kambiyo senetlerine dayalı icra takibi nedeniyle davacının davalıya borçlu olmadığının tespiti istemine ilişkin olduğu, bu nedenle davaya bakma görevinin ticaret mahkemelerine ait olduğu ve görev hususunun yargılamanın her aşamasında gerekirse resen dikkate alınması gerektiği, ayrıca yetki yönünden yapılan değerlendirmede yetkili mahkemenin icra takibinin yürütüldüğü yer olan ve davalının adresi olan Antalya Asliye Ticaret Mahkemeleri olduğu gerekçesiyle görevsizlik ve yetkisizlik kararı verildiği; Antalya 4. Asliye Ticaret Mahkemesince ise bir mahkemenin görevsiz ve yetkisiz olduğunu düşünmesi halinde öncelikle görevsizlik kararı verilip, dosyanın o yerdeki görevli mahkemeye gönderilmesine karar vermesi, o yerdeki görevli mahkemenin de yetkisizlik kararı verip, dosyayı yetkili mahkemeye göndermesi gerektiği gerekçesiyle karşı görevsizlik kararı verilerek ortaya çıkan olumsuz yetki uyuşmazlığının çözümü için dosyanın Yargıtaya gönderilmesine karar verildiği anlaşılmaktadır.
 
 ## Yargıtay 9. HD 2024/9901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054733600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -85,6 +91,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 5. HD 2024/9728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121698200)
+
 Dosyada görevli mahkemelerin Asliye Ticaret Mahkemeleri olduğuna ilişkin Yargıtay kararı bulunduğu, açık kanuni düzenleme gereği davaya sonradan bakan mahkemeleri bağlayacağı, nitekim İzmir 6. Asliye Ticaret Mahkemesi'nin 2019/382 Esas ve 2022/211 Karar sayılı 07.03.2022 tarihli dosyanın görevli ve yetkili Uşak Asliye Ticaret Mahkemelerine gönderilmesine ilişkin yetkisizlik kararının temyiz incelemesinin yapıldığı Yargıtay 11. Hukuk Dairesi'nin 2022/6925 Esas ve 2022/9242 Karar sayılı kararında temyiz itirazlarının reddi ile kararın onanmasına karar verildiği, bonodan kaynaklı menfi tespit talebinin mutlak ticari dava niteliğinde bulunduğu ve davaya bakma görevinin asliye ticaret mahkemesine ait olduğu, Uşak ilinde müstakil Asliye Ticaret Mahkemesi bulunmadığı ancak Hakimler ve Savcılar Kurulu'nun 25.11.2021 gün ve 1235 sayılı ilke kararı ile 15.12.2021 tarihinden sonra Asliye ticaret mahkemesinin kurulmadığı veya yargı çevresinin bu mahkemelerin bulunduğu mahallere bağlanmadığı yerlerde asliye ticaret mahkemesinin görev alanına giren dava ve işlere Uşak 4. Asliye Hukuk Mahkemesi'nin görevlendirildiği gerekçesiyle görevsizlik kararı verilmiştir.
 
 …
@@ -92,6 +100,8 @@ Dosyada görevli mahkemelerin Asliye Ticaret Mahkemeleri olduğuna ilişkin Yarg
 Dosya kapsamından, İzmir 5. Asliye Hukuk Mahkemesince verilen görevsizlik kararının Yargıtay 19. Hukuk Dairesince 22.11.2018 tarihli ve 2018/3695 Esas, 2018/6008 Karar sayılı kararıyla onanmasına karar verildiği …
 
 ## Yargıtay 11. HD 2024/8363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102434700)
 
 Davacı vekili dava dilekçesinde; müvekkilleri aleyhine davalı tarafından icra takibi başlatıldığını, takibine konu alacağın hukuki dayanağı olmadığını, müvekkilin böyle bir borcu bulunmadığını, takip müvekkillerinin murisi ...'nın ölümünden sonra mirasçısı sıfatıyla davacı müvekkillerine yöneltilmiş olsa da müvekkili ...'ın 01.04.2020 tarihinde babasının mirasının reddi için başvurduğunu ve Van 1. Sulh Hukuk Mahkemesinin 2020/471 E., 2020/508 K. sayılı kararıyla mirasın hükmen reddine karar verildiğini, müvekkili ...'in de 31.03.2020 tarihinde mirasın reddi için başvurduğunu ve Van 2.
 
@@ -107,6 +117,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2024/3842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075362400)
+
 İstanbul 3.
 Asliye Hukuk Mahkemesinin 16.04.2015 tarihli kararı ile davaya konu bononun kıymetli evrakın tüm zorunlu unsurlarını ihtiva ettiği, bononun keşideci tarafından teminat olarak verildiğini ve başkalarına ciro yolu ile devredilemeyeceğini yazılı delillerle ispat yükünün davacıya ait olduğu, taraflar arasında yapılan protokolün düzenleme tarihinin takibe konu bononun düzenlenme tarihinden önce olduğu, takibe konu bononun verileceğine ilişkin protokolde herhangi bir ibarenin yer almadığı, senet üzerinde de teminat olarak verildiğine ilişkin kayıt olmadığı, kambiyo senedinin teminat senedi olduğu ve bedelsiz kaldığı yönündeki iddiaların ancak yazılı delillerle ispatlanabileceği, davacının bu yönde yazılı delili mevcut olmadığı gibi davalı senet lehtarı ile alacaklı arasındaki baba-oğul ilişkisi nedeniyle davacıya yemin teklifi hakkı hatırlatıldığı, davacının yemin teklifinde bulunulmayacağını bildirdiği, asıl davanın davalısının alacaklı sıfatı bulunmadığı, birleşen davanın ise kanıtlanamadığı gerekçesiyle asıl ve birleşen davanın reddine, alacaklının başlattığı takip nedeniyle ihtiyati tedbir kararı verilip infaz edilerek davalının alacağına kavuşması engellendiğinden davalı lehine
 tazminat verilmesine karar verilmiş,hükmün asıl ve birleşen davada davacı vekilince vekilince temyiz edilmesine üzerine Dairemizin 17.03.2021 tarih ve 2020/2846 E., 2021/2581 K. sayılı kararı ile ''...Dava, kambiyo senedi olan bonodan dolayı borçlu olmadığının tespitine ilişkindir. Bono, 6102 sayılı Türk Ticaret Kanununda unsurları ile birlikte düzenlendiğinden, aynı Kanun’un 4/1-a maddesi hükmü uyarınca uyuşmazlığın çözümünde görevli mahkeme asliye ticaret mahkemesidir. TTK’nın 26.06.2012 tarih ve 6335 sayılı Kanunun 2. maddesi ile değişik 5. maddesinde; asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu ve bu durumda göreve ilişkin usul hükümlerinin uygulanacağı düzenlenmiştir. Görev hususu kamu düzenine ilişkin olup, yargılamanın her aşamasında taraflarca ileri sürülebileceği gibi, hâkim tarafından re’sen de dikkate alınmalıdır.
@@ -117,6 +129,8 @@ Asıl ve birleşen davada davacı vekilinin yerinde görülmeyen tüm temyiz iti
 
 ## Yargıtay 1. HD 2024/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019410700)
+
 İlk derece mahkemesince özetle; "Açılan davanın Niğde Asliye Ticaret Mahkemesinin görev alanına dahil olması sebebiyle mahkememizin görevsizliğine, görevli ve yetkili mahkemenin Niğde Asliye Ticaret Mahkemesinin görev alanı olduğunun tespitine..." karar verildiği görülmüştür.
 
 …
@@ -125,10 +139,14 @@ Dava, inançlı işleme dayanan tapu iptal ve tescil talebine ilişkin olup, mah
 
 ## Yargıtay 5. HD 2024/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024273300)
+
 Ankara 9. İcra Müdürlüğünün 2015/2576 sayılı icra dosyasında yürütülen icra takip dayanağı bonodan dolayı davalılara borçlu olmadığının tespiti ile lehine %20 icra inkar tazminatına hükmedilmesi istemine ilişkin açılan davada Ankara 1. Tüketici Mahkemesince, davada davalının satıcı sağlayıcı olmadığı, bu durumda davaya 6502 sayılı Tüketicinin Korunması Hakkında Kanun (6502 sayılı Kanun) hükümlerinin uygulanamayacağı, davanın Asliye Hukuk Mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik kararı verildiği; Ankara 20. Asliye Hukuk Mahkemesince, bonodan kaynaklanan uyuşmazlıkların mutlak ticari dava niteliğinde olduğu ve 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı Kanun) 5 inci maddesi gereğince bu uyuşmazlıklara bakma görevinin Asliye Ticaret Mahkemesinde olduğu, dava konusu yapılan bononun bütün zorunlu unsurları içerdiği ve icra takibine konu edildiği, davacının iddialarının ve davalı taraf itirazlarının taktir ve değerlendirilmesinin de Asliye Ticaret Mahkemesinde yapılması gerektiği gerekçesiyle görevsizlik kararı verildiği, Ankara 3.
 Asliye Ticaret Mahkemesince ise tarafların tacir olmadığı, bononun 6102 sayılı kanunda düzenlendiği ancak bonoya dayalı menfi tespit davalarında senedin ihdas sebebine göre bir görev ayırımı yapmak gerektiği, davaya konu bononun satım sözleşmesinden değil, simsarlık sözleşmesi sebebiyle simsar ... tarafından (emlakçının) müşterisinden simsarlık ücreti için aldığı bir bono olduğu ve davanın mutlak ticari dava olarak kabul edilemeyeceği, 6502 sayılı Kanun 3 ünü maddesinin l inci fıkrasında sözleşmelerinin tüketici işlemi olduğunun belirtildiği, anılan Kanuna göre dava açan kişinin tüketici vasfına haiz olması da aranmadığı, her türlü tüketici işlemi ile ilgili açılan davada Tüketici Mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı verildiği anlaşılmaktadır.
 
 ## Yargıtay 6. HD 2023/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894437400)
 
 Davacı vekili dava dilekçesinde; davalı şirket ile 07/06/2014 tarihinde müvekkiline ait 1909 ada 14-15 no.lu parselde bulunan 24 adet dairenin alüminyum malzeme yapım işi konusunda anlaşmaya vardıklarını, anlaşma karşılığında davalı şirkete 3 adet senet verdiklerini, davalının işi tamamen bitirip teslim etmediğinde senetlerin geçersiz olacağına davalı tarafından davacıya teslim edileceğini, 3. kişilere devredilemeyeceği konusunda karşılıklı anlaşma yaptıklarını, yüklenilen işin tamamlandıktan sonra ancak yazılı olarak müvekkiline teslimi halinde tamamlanmış sayılacağının açıkça belirtildiğini, davalı şirketin işini yapmadığını, verilen süre içerisinde tamamlamadığını, bu sebeple müvekkilinin başka firma ile anlaştığını, davalının iade etmesi gereken senetleri iade etmediğini, 07/06/2014 tanzim tarihli senetlerdeh 20/01/2015 vade tarihli 31.000 TL bedelli senedin takibe konu edildiği, 20/02/2015 vade tarihli 31.000,00 TL bedelli senet ile 20/03/2015 tarihli 32.000,00 TL bedelli diğer iki adet senedin de önce şirket yetkilisi olan ... ...'a daha sonra diğer davalı ... isimli kişiye muvazaalı bir şekilde devrettiğini, senetleri devir alan davalının müvekkil aleyhinde takip
 başlattığını, bu sebeple borçlu olmadıklarının tespitini, kötü niyet ve icra inkar tazminatına hükmedilmesini talep etmiştir.
@@ -149,6 +167,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 5. HD 2021/2915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644979300)
+
 Dava, elektrik abonelik sözleşmesinden kaynaklanan menfi tespit istemine ilişkindir.
 
 ... 1. Asliye Hukuk (Asliye Ticaret Mahkemesi sıfatıyla) Mahkemesince, davalı şirketin merkezinin ... ili olduğu,davalı şirketin ... ilindeki işlemlerinin takip edildiği birim il müdürlüğü statüsünde olup hukuken şube niteliği bulunmadığı, menfi tespit ve istirdat davaları İİK 72. maddede düzenlendiği, takibi yapan İcra Dairesinin bulunduğu yer Mahkemesinde açılabileceği gibi, davalının yerleşim yeri Mahkemesinde de açılabileceği ancak davalı tarafından başlatılan bir icra takibinin bulunmadığı, ayrıca taraflar arasındaki ihtilafın kaçak elektrik kullanımına dayalı elektrik borç tahakkuku olduğu ve haksız fiil niteliğindeki eylemin gerçekleştiği yer mahkemesinin de yetkili olduğu anlaşılmakla davalı tarafın cevap dilekçesinde ve süresi içerisinde yetki itirazında bulunduğu yetkili mahkeme olarak ... Mahkemelerini gösterdiği ve davalı şirketin ikamet adresinin ... olduğu gerekçesiyle yetki itirazının kabulü ile mahkemenin yetkisizliğine dava dosyasının yetkili ... Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiştir.
@@ -158,6 +178,8 @@ Dava, elektrik abonelik sözleşmesinden kaynaklanan menfi tespit istemine iliş
 Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiştir.HMK’nun 22/II. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
 
 ## Yargıtay 19. HD 2019/2772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519081500)
 
 Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, dava konusu senette malen kaydı bulunduğu halde, davacı senedin teminat amacıyla düzenlendiğini, davalı ise verdiği borç para karşılığında düzenlendiğini belirttiği, her iki taraf da senedin mal karşılığı düzenlenmediği hususunda birleştiği olayda çift taraflı talil söz konusu olduğu, çift taraflı talilde ispat külfeti yer değiştirmeyeceğinden ispat külfeti, senedin teminat senedi olduğunu iddia eden davacıda olduğu ve takibe konu bononun teminat bonosu olduğuna dair bono üzerinde bir ibare bulunmadığından ispat edilemeyen davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 

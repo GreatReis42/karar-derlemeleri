@@ -1,11 +1,11 @@
 # Karar Derlemeleri: derleme ve konu dizini
-Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 35 derleme · 66.332 sayfa · 133.954 karar alıntısı · 6.671 dosya.
+Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 41 derleme · 93.605 sayfa · 173.163 karar alıntısı · 9.174 dosya.
 Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce resmî kaynaktan doğrulayın. Kılavuz: [AGENTS.md](../AGENTS.md).
 
 ## Borçlar ve sözleşmeler
 
 ### Borçlar Genel Hukukuna İlişkin Emsal Kararlar — [md/borclar-genel/](../md/borclar-genel/00-icindekiler.md)
-1.112 s. · 3.752 karar · 127 dosya · 3,6 MB · sürüm: –
+1.112 s. · 3.752 karar · 127 dosya · 3,9 MB · sürüm: –
 - 01 §1. SÖZLEŞMENİN KURULMASI VE GEÇERLİLİĞİ — 438 karar
 - 02 §2. İRADE BOZUKLUKLARI — 262 karar
 - 03 §3. TEMSİL — 96 karar
@@ -27,7 +27,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 06 §6. YARGILAMA İLKELERİ — 105 karar
 
 ### Kira Hukuku Emsal Kararlar — [md/kira/](../md/kira/00-icindekiler.md)
-5.668 s. · 14.949 karar · 691 dosya · 20,5 MB · sürüm: V7
+5.668 s. · 14.949 karar · 691 dosya · 21,6 MB · sürüm: V7
 - 01 §1. GENEL (ADÎ) KİRA HÜKÜMLERİ — 4.839 karar
 - 02 §2. KONUT VE ÇATILI İŞYERİ KİRASI: GENEL HÜKÜMLER VE GÜVENCE BEDELİ — 1.191 karar
 - 03 §3. KONUT VE ÇATILI İŞYERİ KİRASINDA KİRA BEDELİNİN BELİRLENMESİ — 1.228 karar
@@ -41,7 +41,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 11 §11. USUL — 2.574 karar
 
 ### Adi Ortaklığa İlişkin Emsal Kararlar — [md/adi-ortaklik/](../md/adi-ortaklik/00-icindekiler.md)
-1.490 s. · 2.421 karar · 165 dosya · 5,8 MB · sürüm: –
+1.490 s. · 2.421 karar · 165 dosya · 6,0 MB · sürüm: –
 - 01 §1. ADİ ORTAKLIĞIN NİTELİĞİ VE KURULMASI — 398 karar
 - 02 §2. KATILMA PAYI VE ORTAKLIK MALLARI — 132 karar
 - 03 §3. ORTAKLAR ARASINDAKİ İLİŞKİLER — 481 karar
@@ -53,7 +53,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 09 §9. ADİ ORTAKLIK DAVALARINDA EN SIK BOZMA SEBEPLERİ — 339 karar
 
 ### Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar — [md/arsa-payi/](../md/arsa-payi/00-icindekiler.md)
-6.051 s. · 7.955 karar · 572 dosya · 21,4 MB · sürüm: –
+6.051 s. · 7.955 karar · 572 dosya · 22,0 MB · sürüm: –
 - 01 §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI — 891 karar
 - 02 §2. YÜKLENİCİNİN BORÇLARI VE TEMERRÜDÜ — 1.625 karar
 - 03 §3. ARSA SAHİBİNİN BORÇLARI VE YÜKLENİCİNİN TAPU İPTALİ VE TESCİL DAVASI — 471 karar
@@ -143,7 +143,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 08 §8. ANAYASA MAHKEMESİ KARARLARI — 11 karar
 
 ### Kat Mülkiyeti Hukukuna İlişkin Emsal Kararlar — [md/kat-mulkiyeti/](../md/kat-mulkiyeti/00-icindekiler.md)
-1.813 s. · 5.711 karar · 175 dosya · 6,3 MB · sürüm: –
+1.813 s. · 5.711 karar · 175 dosya · 6,7 MB · sürüm: –
 - 01 §1. KAT MÜLKİYETİNİN VE KAT İRTİFAKININ KURULMASI, TEMEL KAVRAMLAR — 779 karar
 - 02 §2. KAT MALİKLERİNİN HAK VE BORÇLARI — 1.145 karar
 - 03 §3. YÖNETİM PLANI — 174 karar
@@ -155,7 +155,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 09 §9. USUL — 744 karar
 
 ### El Atmanın Önlenmesine İlişkin Emsal Kararlar — [md/el-atma/](../md/el-atma/00-icindekiler.md)
-4.140 s. · 6.290 karar · 364 dosya · 13,5 MB · sürüm: –
+4.140 s. · 6.290 karar · 364 dosya · 14,0 MB · sürüm: –
 - 01 §1. EL ATMANIN ÖNLENMESİ DAVASINA İLİŞKİN GENEL ESASLAR — 273 karar
 - 02 §2. TAPULU TAŞINMAZLARDA MÜLKİYETE DAYALI EL ATMA — 412 karar
 - 03 §3. MÜLKİYETE DAYANMAYAN EL ATMANIN ÖNLENMESİ DAVALARI — 271 karar
@@ -168,7 +168,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 10 §10. USUL — 809 karar
 
 ### Ecrimisile İlişkin Emsal Kararlar — [md/ecrimisil/](../md/ecrimisil/00-icindekiler.md)
-1.433 s. · 3.396 karar · 140 dosya · 4,8 MB · sürüm: –
+1.433 s. · 3.396 karar · 140 dosya · 5,1 MB · sürüm: –
 - 01 §1. ECRİMİSİLİN NİTELİĞİ VE KOŞULLARI — 182 karar
 - 02 §2. PAYDAŞLAR VE MİRASÇILAR ARASINDA ECRİMİSİL — 569 karar
 - 03 §3. SÖZLEŞME VE AİLE İLİŞKİLERİNDE ECRİMİSİL — 249 karar
@@ -180,7 +180,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 09 §9. ECRİMİSİL DAVALARINDA EN SIK BOZMA SEBEPLERİ — 497 karar
 
 ### Ortaklığın Giderilmesi Davasına İlişkin Emsal Kararlar — [md/ortakligin-giderilmesi/](../md/ortakligin-giderilmesi/00-icindekiler.md)
-1.341 s. · 3.166 karar · 127 dosya · 4,4 MB · sürüm: –
+1.341 s. · 3.166 karar · 127 dosya · 4,7 MB · sürüm: –
 - 01 §1. ORTAKLIĞIN GİDERİLMESİ DAVASININ NİTELİĞİ VE GENEL ESASLAR — 36 karar
 - 02 §2. ELBİRLİĞİ MÜLKİYETİNİN PAYLI MÜLKİYETE DÖNÜŞTÜRÜLMESİ — 92 karar
 - 03 §3. MİRAS ORTAKLIĞININ GİDERİLMESİ — 89 karar
@@ -194,10 +194,34 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 11 §11. USUL — 618 karar
 - 12 §12. ORTAKLIĞIN GİDERİLMESİ DAVALARINDA EN SIK BOZMA SEBEPLERİ — 890 karar
 
+### Sınırlı Ayni Haklara İlişkin Emsal Kararlar — [md/sinirli-ayni-haklar/](../md/sinirli-ayni-haklar/00-icindekiler.md)
+3.746 s. · 5.661 karar · 360 dosya · 12,4 MB · sürüm: –
+- 01 §1. SINIRLI AYNİ HAKLARIN GENEL ÖZELLİKLERİ — 138 karar
+- 02 §2. SINIRLI AYNİ HAKLARIN SONA ERME SEBEPLERİ — 222 karar
+- 03 §3. SÖZLEŞMELER, TASARRUFLAR VE CEBRİ İCRA — 909 karar
+- 04 §4. PAYLI MÜLKİYETTE PAY ÜZERİNDE SINIRLI AYNİ HAKLAR — 277 karar
+- 05 §5. TAŞINMAZ LEHİNE İRTİFAKLAR: GENEL HÜKÜMLER — 187 karar
+- 06 §6. GEÇİT HAKKI — 402 karar
+- 07 §7. MECRA İRTİFAKI — 350 karar
+- 08 §8. KAYNAK VE SU HAKLARI — 33 karar
+- 09 §9. DİĞER TAŞINMAZ LEHİNE İRTİFAKLAR — 17 karar
+- 10 §10. İNTİFA HAKKI — 477 karar
+- 11 §11. OTURMA (SÜKNA) HAKKI — 128 karar
+- 12 §12. ÜST HAKKI — 152 karar
+- 13 §13. DİĞER KİŞİSEL İRTİFAKLAR — 23 karar
+- 14 §14. TAŞINMAZ YÜKÜ — 47 karar
+- 15 §15. TAŞINMAZ REHNİ: GENEL HÜKÜMLER — 381 karar
+- 16 §16. İPOTEK — 1.215 karar
+- 17 §17. İPOTEKLİ BORÇ SENEDİ VE İRAT SENEDİ — 15 karar
+- 18 §18. TAŞINIR REHNİ — 260 karar
+- 19 §19. HAPİS HAKKI — 131 karar
+- 20 §20. USUL — 238 karar
+- 21 §21. ANAYASA MAHKEMESİ VE İDARİ YARGI — 59 karar
+
 ## Aile ve miras hukuku
 
 ### Boşanma Davalarına İlişkin Emsal Kararlar — [md/bosanma/](../md/bosanma/00-icindekiler.md)
-7.566 s. · 27.137 karar · 642 dosya · 25,2 MB · sürüm: –
+7.566 s. · 27.137 karar · 642 dosya · 27,3 MB · sürüm: –
 - 01 §1. GENEL HÜKÜMLER VE YARGILAMA USULÜ — 396 karar
 - 02 §2. ÖZEL BOŞANMA SEBEPLERİ — 273 karar
 - 03 §3. GENEL BOŞANMA SEBEPLERİ — 1.335 karar
@@ -208,7 +232,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 08 §8. YABANCI MAHKEME BOŞANMA KARARLARININ TANINMASI VE TENFİZİ — 71 karar
 
 ### Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar — [md/mal-rejimi/](../md/mal-rejimi/00-icindekiler.md)
-1.345 s. · 3.757 karar · 132 dosya · 4,8 MB · sürüm: –
+1.345 s. · 3.757 karar · 132 dosya · 5,1 MB · sürüm: –
 - 01 §1. GENEL HÜKÜMLER — 1.113 karar
 - 02 §2. EDİNİLMİŞ MALLAR VE KİŞİSEL MALLAR — 626 karar
 - 03 §3. KATILMA ALACAĞI — 639 karar
@@ -221,7 +245,7 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 10 §10. TANIMA VE TENFİZ — 22 karar
 
 ### Miras Hukukuna İlişkin Emsal Kararlar — [md/miras/](../md/miras/00-icindekiler.md)
-3.253 s. · 7.713 karar · 321 dosya · 11,2 MB · sürüm: V2
+3.253 s. · 7.713 karar · 320 dosya · 11,8 MB · sürüm: V2
 - 01 §1. MİRASÇILIK VE MİRASIN GEÇİŞİ — 504 karar
 - 02 §2. MİRASÇILIK BELGESİ — 326 karar
 - 03 §3. MİRASÇILIKTAN ÇIKARMA, MİRASTAN FERAGAT VE MİRASTAN YOKSUNLUK — 172 karar
@@ -235,10 +259,27 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 11 §11. MİRAS SEBEBİYLE İSTİHKAK DAVASI — 14 karar
 - 12 §12. MİRAS UYUŞMAZLIKLARINDA USUL — 1.427 karar
 
+### Nafakaya İlişkin Emsal Kararlar — [md/nafaka/](../md/nafaka/00-icindekiler.md)
+2.505 s. · 4.008 karar · 236 dosya · 8,4 MB · sürüm: –
+- 01 §1. GENEL HÜKÜMLER — 371 karar
+- 02 §2. TEDBİR NAFAKASI (TMK m. 169, 197) — 1.077 karar
+- 03 §3. YOKSULLUK NAFAKASI (TMK m. 175-176) — 619 karar
+- 04 §4. İŞTİRAK NAFAKASI (TMK m. 182, 327-330) — 241 karar
+- 05 §5. EĞİTİM NAFAKASI (TMK m. 328/2) — 31 karar
+- 06 §6. YARDIM NAFAKASI (TMK m. 364-365) — 219 karar
+- 07 §7. NAFAKANIN ARTIRILMASI, AZALTILMASI VE KALDIRILMASI — 284 karar
+- 08 §8. USUL — 284 karar
+- 09 §9. NAFAKANIN İCRASI — 55 karar
+- 10 §10. ZAMANAŞIMI — 42 karar
+- 11 §11. NAFAKAYA İLİŞKİN DİĞER MESELELER — 447 karar
+- 12 §12. CEZA HUKUKU BOYUTU — 215 karar
+- 13 §13. YABANCI NAFAKA KARARLARI — 112 karar
+- 14 §14. ANAYASA MAHKEMESİ — 11 karar
+
 ## İcra ve iflas hukuku
 
 ### Takibe İtiraz, İtirazın Kaldırılması ve İtirazın İptaline İlişkin Emsal Kararlar — [md/itiraz/](../md/itiraz/00-icindekiler.md)
-8.475 s. · 11.158 karar · 806 dosya · 31,0 MB · sürüm: –
+8.475 s. · 11.158 karar · 806 dosya · 31,1 MB · sürüm: –
 - 01 §1. TAKİBE İTİRAZ (İİK m. 62 vd.) — 1.879 karar
 - 02 §2. İTİRAZIN KALDIRILMASI — 1.867 karar
 - 03 §3. İTİRAZIN İPTALİ DAVASI (İİK m. 67) — 2.476 karar
@@ -270,6 +311,31 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 08 §8. GÖREV VE YETKİ — 971 karar
 - 09 §9. DAVA ŞARTI ARABULUCULUK VE TAHKİM — 326 karar
 - 10 §10. KANUN YOLLARI VE KESİNLİK — 246 karar
+
+### İstihkak Davalarına İlişkin Emsal Kararlar — [md/istihkak/](../md/istihkak/00-icindekiler.md)
+1.861 s. · 3.194 karar · 162 dosya · 6,0 MB · sürüm: –
+- 01 §1. GENEL HÜKÜMLER — 67 karar
+- 02 §2. MÜLKİYETE DAYALI İSTİHKAK (TMK m. 683) — 398 karar
+- 03 §3. ZİLYETLİĞE DAYALI İSTİHKAK (TMK m. 988-991) — 43 karar
+- 04 §4. MİRAS SEBEBİYLE İSTİHKAK (TMK m. 637-639) — 118 karar
+- 05 §5. İCRA HUKUKUNDA İSTİHKAK (İİK m. 96-99) — 2.302 karar
+- 06 §6. KAMU ALACAKLARININ TAKİBİNDE İSTİHKAK (6183 SAYILI KANUN) — 77 karar
+- 07 §7. USUL — 176 karar
+- 08 §8. ANAYASA MAHKEMESİ — 13 karar
+
+### Tasarrufun İptali Davasına İlişkin Emsal Kararlar — [md/tasarrufun-iptali/](../md/tasarrufun-iptali/00-icindekiler.md)
+6.103 s. · 9.071 karar · 527 dosya · 19,9 MB · sürüm: –
+- 01 §1. DAVANIN NİTELİĞİ VE DAVA ŞARTLARI — 1.410 karar
+- 02 §2. İPTAL SEBEPLERİ — 2.115 karar
+- 03 §3. TARAFLAR — 967 karar
+- 04 §4. İSPAT — 726 karar
+- 05 §5. SÜRE — 247 karar
+- 06 §6. HÜKÜM VE SONUÇLARI — 1.305 karar
+- 07 §7. HÜKÜMDEN SONRAKİ AŞAMA: KESİNLEŞME, TEHİR-İ İCRA VE TEMİNAT — 188 karar
+- 08 §8. MUVAZAA NEDENİYLE İPTAL: TBK m. 19 (818 SAYILI BK m. 18) — 821 karar
+- 09 §9. ÖZEL DURUMLAR — 815 karar
+- 10 §10. GÖREV VE YETKİ — 382 karar
+- 11 §11. ARABULUCULUK VE KANUN YOLLARI — 95 karar
 
 ## Tazminat ve sorumluluk
 
@@ -307,6 +373,39 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - 05 BEŞİNCİ KISIM: DENİZ İŞ KANUNUNA TABİ DAVALAR — 18 karar
 - 06 ALTINCI KISIM: BASIN İŞ KANUNUNA TABİ DAVALAR — 20 karar
 
+## Usul hukuku
+
+### Medenî Usul Hukukunda İspata İlişkin Emsal Kararlar — [md/ispat/](../md/ispat/00-icindekiler.md)
+6.354 s. · 8.090 karar · 592 dosya · 21,9 MB · sürüm: –
+- 01 §1. İSPAT İLKELERİ — 1.270 karar
+- 02 §2. İSPAT YÜKÜ VE YER DEĞİŞTİRMESİ — 427 karar
+- 03 §3. YAKLAŞIK İSPAT — 553 karar
+- 04 §4. KESİN DELİLLER — 1.740 karar
+- 05 §5. TAKDİRİ DELİLLER — 968 karar
+- 06 §6. TİCARİ DEFTERLER (HMK m. 222, TTK) — 411 karar
+- 07 §7. İSTİCVAP (HMK m. 169-176) — 67 karar
+- 08 §8. KARİNELER — 281 karar
+- 09 §9. DİJİTAL DELİLLER — 234 karar
+- 10 §10. DELİLLERE İLİŞKİN DİĞER USUL KONULARI — 323 karar
+- 11 §11. SÖZLEŞMELERE GÖRE İSPAT — 604 karar
+- 12 §12. TAŞINMAZ DAVALARINDA İSPAT — 200 karar
+- 13 §13. İŞ HUKUKUNDA İSPAT — 633 karar
+- 14 §14. HMK DIŞINDAKİ KANUNLARDA İSPAT — 316 karar
+- 15 §15. ANAYASA MAHKEMESİ — 63 karar
+
+### Tanıma ve Tenfize İlişkin Emsal Kararlar — [md/tanima-tenfiz/](../md/tanima-tenfiz/00-icindekiler.md)
+1.863 s. · 2.734 karar · 172 dosya · 6,3 MB · sürüm: –
+- 01 §1. GENEL HÜKÜMLER — 377 karar
+- 02 §2. TENFİZ ŞARTLARI (MÖHUK m. 54) — 677 karar
+- 03 §3. ZAMANAŞIMI VE HAK DÜŞÜRÜCÜ SÜRE — 69 karar
+- 04 §4. YARGILAMA USULÜ — 514 karar
+- 05 §5. TANIMA — 84 karar
+- 06 §6. AİLE HUKUKUNA İLİŞKİN KARARLAR — 449 karar
+- 07 §7. TİCARİ VE DİĞER KARARLAR — 276 karar
+- 08 §8. YABANCI HAKEM KARARLARININ TANINMASI VE TENFİZİ — 180 karar
+- 09 §9. ULUSLARARASI SÖZLEŞMELER — 101 karar
+- 10 §10. ANAYASA MAHKEMESİ VE İDARİ YARGI — 7 karar
+
 ## Arabuluculuk ve tahkim
 
 ### Dava Şartı Arabuluculuk (8 cilt)
@@ -320,9 +419,16 @@ Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; küny
 - [Cilt 8](../md/arabuluculuk-c8/00-icindekiler.md) KOMŞU HAKKINDAN KAYNAKLANAN UYUŞMAZLIKLARDA DAVA ŞARTI ARABULUCULUK — 6 s. · 7 karar · 3 dosya · <0,1 MB · 3 alt başlık
 
 ### Tahkime İlişkin Emsal Kararlar — [md/tahkim/](../md/tahkim/00-icindekiler.md)
-41 s. · 85 karar · 21 dosya · 0,1 MB · sürüm: V2
-- 01 §1. TAHKİM SÖZLEŞMESİ — 30 karar
-- 02 §2. TAHKİM İTİRAZI VE DEVLET MAHKEMESİNİN TAHKİME YARDIMI — 12 karar
-- 03 §3. İÇ TAHKİMDE HAKEM KARARINA KARŞI İPTAL DAVASI (HMK m. 439) — 15 karar
-- 04 §4. MİLLETLERARASI TAHKİM (4686 SAYILI KANUN) — 11 karar
-- 05 §5. YABANCI HAKEM KARARLARININ TANINMASI VE TENFİZİ — 17 karar
+4.882 s. · 6.536 karar · 476 dosya · 16,9 MB · sürüm: V3
+- 01 §1. TAHKİM SÖZLEŞMESİ — 1.037 karar
+- 02 §2. TAHKİME ELVERİŞLİLİK — 398 karar
+- 03 §3. UYUŞMAZLIK TÜRLERİNE GÖRE TAHKİM — 321 karar
+- 04 §4. TAHKİM İLK İTİRAZI VE MAHKEMENİN ROLÜ — 607 karar
+- 05 §5. HAKEMLER — 193 karar
+- 06 §6. TAHKİM YARGILAMASI — 1.089 karar
+- 07 §7. HAKEM KARARI — 593 karar
+- 08 §8. İÇ TAHKİMDE İPTAL DAVASI (HMK m. 439) — 1.012 karar
+- 09 §9. MİLLETLERARASI TAHKİM (4686 SAYILI MTK) — 414 karar
+- 10 §10. YABANCI HAKEM KARARLARININ TANINMASI VE TENFİZİ — 509 karar
+- 11 §11. ARABULUCULUK İLE İLİŞKİ, YARGILAMA GİDERLERİ VE VEKÂLET ÜCRETİ — 315 karar
+- 12 §12. ANAYASA MAHKEMESİ: HAK ARAMA ÖZGÜRLÜĞÜ VE MAHKEMEYE ERİŞİM — 48 karar

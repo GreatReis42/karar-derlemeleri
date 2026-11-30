@@ -45,7 +45,7 @@ Mahkemece, davalılar ... ve ... yönünden açılan davanın reddine, davalı .
 
 Dava, elatmanın önlenmesi ve ecrimisil talebine ilişkindir.
 
-Dosya içeriği ve toplanan delillerden, dava konusu 23 ada 89 parsel sayılı taşınmazın dava dışı Musa Saruhan ile davalıların miras bırakanı Ömer Kızı ... adına paylı mülkiyet şeklinde kayıtlı olduğu, davacının 13.04.1983 tarihinde iktisap ettiği hisseyi 06.05.2011 tarihinde (oğlu) Musa Saruhan’a satış yolu ile devrettiği, dava tarihi itibariyle (davacının) çaplı taşınmaz üzerinde kayıttan ve mülkiyetten kaynaklanan bir hakkı bulunmadığı anlaşılmaktadır. Ayrıca, davalıların miras bırakanı (paydaş) Ömer Kızı ...’ın 07.02.2008 tarihinde vefat etmiş olup davalı ...’ın kullanımının (ölüm tarihi öncesi) annesine tabean olduğu ve taşınmazdaki payın irsen intikal yoluyla davalılara geçtiğinden TMK’nin 599. maddesi uyarınca murisin ölümüyle mirasçıların hak kazanacağı ilkesi gözetilerek, 07.02.2008 tarihinden 06.05.2011 tarihine kadar davacı ile davalıların paydaş oldukları görülmektedir. Bu şekilde, davacının, şartların varlığı halinde 06.05.2011 tarihine kadar ecrimisil talep etme hakkı olmasına rağmen elatmanın önlenmesi davası yönünden aktif husumet ehliyeti bulunmamaktadır.
+Dosya içeriği ve toplanan delillerden, dava konusu 23 ada 89 parsel sayılı taşınmazın dava dışı ... ile davalıların miras bırakanı Ömer Kızı ... adına paylı mülkiyet şeklinde kayıtlı olduğu, davacının 13.04.1983 tarihinde iktisap ettiği hisseyi 06.05.2011 tarihinde (oğlu) ...’a satış yolu ile devrettiği, dava tarihi itibariyle (davacının) çaplı taşınmaz üzerinde kayıttan ve mülkiyetten kaynaklanan bir hakkı bulunmadığı anlaşılmaktadır. Ayrıca, davalıların miras bırakanı (paydaş) Ömer Kızı ...’ın 07.02.2008 tarihinde vefat etmiş olup davalı ...’ın kullanımının (ölüm tarihi öncesi) annesine tabean olduğu ve taşınmazdaki payın irsen intikal yoluyla davalılara geçtiğinden TMK’nin 599. maddesi uyarınca murisin ölümüyle mirasçıların hak kazanacağı ilkesi gözetilerek, 07.02.2008 tarihinden 06.05.2011 tarihine kadar davacı ile davalıların paydaş oldukları görülmektedir. Bu şekilde, davacının, şartların varlığı halinde 06.05.2011 tarihine kadar ecrimisil talep etme hakkı olmasına rağmen elatmanın önlenmesi davası yönünden aktif husumet ehliyeti bulunmamaktadır.
 
 …
 
@@ -117,7 +117,7 @@ SONUÇ: Davalıların temyiz itirazları yukarıda açıklanan nedenle yerinde o
 
 Davacılar vekili, vekil edenlerinin dava konusu 12 parsel sayılı taşınmazda davalı ile birlikte paydaş olduklarını, taşınmazın 2007 yılından bu yana davalı tarafından kullanıldığını, dava konusu taşınmazın giriş katını kuyumcu ve ayakkabıcı olarak iki ayrı kişiye kiraya verdiğini, üst katında davalının oğlunun ikamet ettiğini, diğer katları da oğlu ile birlikte işlettiğini açıklayarak, 1.7.2007 tarihinden itibaren tahakkuk edecek 50.000,00 TL ecrimisilin davalıdan alınmasına karar verilmesini istemiştir.
 
-Davalı vekili; dava konusu taşınmazın tamamı aslında vekil edenine ait iken davacıların murisi Yavuz Saraylıoğlu’nun bir kredi işi nedeniyle bedelsiz olarak 1/2 hissesinin adı geçene verildiğini, talebin zamanaşımına uğradığını ve fahiş olduğunu beyanla davanın reddini savunmuştur.
+Davalı vekili; dava konusu taşınmazın tamamı aslında vekil edenine ait iken davacıların murisi ...’nun bir kredi işi nedeniyle bedelsiz olarak 1/2 hissesinin adı geçene verildiğini, talebin zamanaşımına uğradığını ve fahiş olduğunu beyanla davanın reddini savunmuştur.
 
 …
 
@@ -141,7 +141,7 @@ Dava, paylı mülkiyette paydaşlar arasındaki ecrimisil isteğine ilişkindir.
 
 …
 
-Somut olayda, mirasbırakan Emine Kavraz'ın 02.03.2009 tarihinde ölümüyle taşınmazlardaki payı irsen intikal yoluyla davacılara geçtiğinden TMK'nin 599. maddesi uyarınca murisin ölümüyle mirasçıların hak kazanacağı ilkesi gözetilerek, ecrimisilin 02.03.2009 (ölüm) tarihinden dava tarihine kadar hesaplanması gerekirken hükme esas alınan bilirkişi raporunda ( dava dilekçesinde talep edilen) 2007, 2008, 2009, 2010 ve 2011 yıllarına ilişkin hesaplama yapıldığı anlaşılmaktadır.
+Somut olayda, mirasbırakan ...'ın 02.03.2009 tarihinde ölümüyle taşınmazlardaki payı irsen intikal yoluyla davacılara geçtiğinden TMK'nin 599. maddesi uyarınca murisin ölümüyle mirasçıların hak kazanacağı ilkesi gözetilerek, ecrimisilin 02.03.2009 (ölüm) tarihinden dava tarihine kadar hesaplanması gerekirken hükme esas alınan bilirkişi raporunda ( dava dilekçesinde talep edilen) 2007, 2008, 2009, 2010 ve 2011 yıllarına ilişkin hesaplama yapıldığı anlaşılmaktadır.
 
 …
 
@@ -205,9 +205,9 @@ Dava, paydaşlar arasında ecrimisil isteğine ilişkindir.
 
 …
 
-Dosya içeriği ve toplanan delillerden; çekişmeli 1, 2, 9 ve 10 numaralı mesken niteliğindeki bağımsız bölümlerde mirasbırakan ...... Tellal'ın, kardeşi ...... Tellal ile birlikte 1/2'şer hisse ile paydaş oldukları, taşınmazın mirasbırakan ve kardeşi tarafından inşa edildiği, 1 ve 10 numaralı bağımsız bölümlerin ...... Tellal adına, 2 ve 9 numaralı bağımsız bölümlerin mirasbırakan ...... Tellal'a özgülendiği, davacıların ...... Tellal mirasçısı olduğu anlaşılmaktadır.
+Dosya içeriği ve toplanan delillerden; çekişmeli 1, 2, 9 ve 10 numaralı mesken niteliğindeki bağımsız bölümlerde mirasbırakan ......'ın, kardeşi ...... ile birlikte 1/2'şer hisse ile paydaş oldukları, taşınmazın mirasbırakan ve kardeşi tarafından inşa edildiği, 1 ve 10 numaralı bağımsız bölümlerin ...... adına, 2 ve 9 numaralı bağımsız bölümlerin mirasbırakan ......'a özgülendiği, davacıların ...... mirasçısı olduğu anlaşılmaktadır.
 
-Ne var ki; Mahkemece, çekişmeli bağımsız bölümlerin mirasbırakan ...... ile kardeşi ...... arasında özgülendiği kabul edildiğine göre, mirasbırakan ......'e özgülenen 2 ve 9 numaralı bağımsız bölümlerin tümü üzerinden ecrimisil hesaplanması gerekirken, anılan taşınmazlarda ...... Tellal'ın 1/2 payı düşülmek suretiyle ecrimisil hesaplanması isabetsizdir.
+Ne var ki; Mahkemece, çekişmeli bağımsız bölümlerin mirasbırakan ...... ile kardeşi ...... arasında özgülendiği kabul edildiğine göre, mirasbırakan ......'e özgülenen 2 ve 9 numaralı bağımsız bölümlerin tümü üzerinden ecrimisil hesaplanması gerekirken, anılan taşınmazlarda ......'ın 1/2 payı düşülmek suretiyle ecrimisil hesaplanması isabetsizdir.
 
 …
 

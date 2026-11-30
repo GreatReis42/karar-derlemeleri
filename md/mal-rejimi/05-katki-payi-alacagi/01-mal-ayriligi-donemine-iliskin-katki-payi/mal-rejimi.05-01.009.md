@@ -158,7 +158,7 @@ Saptanan bu olgular karşısında, her iki tarafta ...'da çalıştıklarına ve
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988179900)
 
-Yüksek Yargıtay 2. Hukuk Dairesi'nin 07.12.2009 tarih 2009/17833 Esas ve 2009/20981 Karar ... kararı kapsamında, eldeki davada sadece ...'ün katkı payı alcağına ilişkin isteğin yargılama konusu olduğu; bu şekilde işbu davanın davacısı ..., davalısı Nurten İyigün olduğu halde, tarafların davacı ile davalı sıfatlarının gerekçeli karar başlığında yanlış olarak davacı-karşı davalı ... İyigün, davalı-karşı davacı ... olarak yazıldığı, hükümde tespit edilen katkı payı alacağının davalıdan alınarak davacıya verilmesine karar verildiği görülmüştür.
+Yüksek Yargıtay 2. Hukuk Dairesi'nin 07.12.2009 tarih 2009/17833 Esas ve 2009/20981 Karar ... kararı kapsamında, eldeki davada sadece ...'ün katkı payı alcağına ilişkin isteğin yargılama konusu olduğu; bu şekilde işbu davanın davacısı ..., davalısı ... olduğu halde, tarafların davacı ile davalı sıfatlarının gerekçeli karar başlığında yanlış olarak davacı-karşı davalı ..., davalı-karşı davacı ... olarak yazıldığı, hükümde tespit edilen katkı payı alacağının davalıdan alınarak davacıya verilmesine karar verildiği görülmüştür.
 
 ## Yargıtay 8. HD 2013/1714 K.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119832600)
+
 Asliye Ticaret Mahkemesinin 2022/57 E. 2022/867 K. Sayılı 23.12.2022 tarihli ilamının bozularak kaldırılmasına, davanın reddine, lehlerine tazminata hükmedilmesine, vekalet ücreti ve yargılama giderlerinin karşı taraf üzerine bırakılmasına karar verilmesini talep etmiştir.Davacı vekili katılma yoluyla sunduğu istinaf dilekçesinde; 26/04/2022 tarihli duruşmada davalıya tebliğ edilen tam ıslah dilekçelerinde; yapılan yargılama neticesinde müvekkilinin dava konusu keşideci ... Turizm Ticaret Ltd. Şti. tarafından müvekkili şirket emrine keşide edilen ...
 T.A.Ş./Manavgat Şubesi ... seri no.lu 31/12/2021 vade tarihli 13.900,00-TL’lik çalıntı çekten dolayı İİK 72. maddesi uyarınca borçlu olmadığının tespiti ile 6102 Sayılı TTK 792. maddesi uyarınca çekin istirdadına karar verilmesi talep edilmiş ise de, ilk derece Mahkemesinin bu husus göz ardı ederek davayı menfi tespit davası olarak sonuçlandırdığını, Mahkeme kararında tam ıslah dilekçelerine hiç değinilmediğini, 6100 Sayılı HMK 180. maddesine aykırı olarak ıslah dilekçelerindeki 6102 Sayılı TTK 792. maddesi uyarınca çekin istirdadı taleplerinin değerlendirilmediğini, bu nedenle kararın eksik, hatalı ve hukuka aykırı olduğunu, Zayi olan çekin istirdadı talebiyle açılan işbu davada, ispat yükü davacı olarak taraflarında olup, yukarıda açıklandığı üzere, dava konusu çeki elinde bulunduran ... A.Ş.’nin hem kötüniyetli, hem de iktisabında ağır kusurlu olduğunu, Detaylı şekilde izah edildiği üzere, davalı şirketin dava konusu çeki iktisabında ağır kusurlu olduğunu, somut olayda davalı ...
 
@@ -34,6 +36,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalı vekilinin yerinde gö
 
 ## İstanbul BAM 13. HD 2025/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119847200)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: Dava, İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyası bakımından borçlu olmadığının tespiti istemi ile İİK. 72 Maddesi uyarınca açılan menfi tespit davasıdır. Dava dilekçesinde, dava değeri 2.500,00 TL. Olarak gösterilmiştir. Davaya konu İstanbul ... İcra Müdürlüğünün ...Esas sayılı dosyası incelendiğinde; dava dışı temlik eden ... bank A.Ş. Tarafından davalı ... ile birlikte dava dışı ...e karşı toplam: 9.935,38 TL. Alacağın tahsili talebiyle ilamsız icra takibi başlatıldığı, anlaşılmıştır. Mahkemece 08/06/2023 tarihli duruşmanın 2 nolu ara kararı gereğince; Davacının dava dilekçesi netice bölümünde İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyasında borçlu olmadığının tespitini talep ettiği ancak harca esas değeri 2.500,00-TL olarak belirttiği, davaya konu icra dosyanın takip tutarının toplam 9.935,38-TL olduğu, davacının hiç harç yatırmadığı anlaşılmakla; davacı vekiline menfi tespit davalarının nispi harca tabi olduğu dikkate alınarak talebini açıklamak ve menfi tespit talep ettiği tutarı yani dava değerini bildirmek ve bildirilen değer üzerinden nispi harcı yatırmak üzere 1 haftalık kesin süre verilmesine, kesin süre içerisinde harcın tamamlanmaması halinde harçlandırılmayan tutar yönünden Harçlar Kanun'u 30. ve 32. maddesi uyarınca dosyanın takipsiz kalmış sayılacağı ve HMK 150. maddesi uyarınca işlemden kaldırılacağı ve harç eksikliği giderilmediği sürece yeniden işleme alınmayacağı ve bir sonraki aşamaya geçilmeyeceği HMK 150. maddesi uyarınca bu maddede belirtilen 3 aylık süre içerisinde harç ikmali tamamlanmadığı takdirde davanın açılmamış sayılmasına karar verileceğinin ihtarına karar verilmiştir. Davacı vekili ara karar uyarınca uyap sisteminden 12/06/2023 tarihinde gönderdiği dilekçe ile beyanda bulunduğu, beyan dilekçesinde;
 08/06/2023 tarihli duruşma tutanağının 2. nolu ara kararı gereği dava değeriyle ilgili beyanda bulunmak üzere süre verildiğini, bu doğrultuda dava değerinin 2.500,00 TL (fazlaya dair haklar saklı kalmak kaydıyla) olduğunu bildirmiştir. Davacı vekili, dava değerine ilişkin beyan dilekçesi ile fazlaya ilişkin hakları saklı kalmak kaydıyla menfi tespit davasına konu dava değerinin 2.500,00 TL. Olduğunu belirtmiş ise de, davacı taraf dava dilekçesi ile, İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyası bakımından borçlu olmadığının tespitini talep ettiği ve davaya konu İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyası ile davalı tarafça toplam: 9.935,38 TL. Alacağın tahsili talebiyle ilamsız icra takibi başlatıldığı gözetildiğinde dava değerinin 9.935,38 -TL olduğu anlaşılmıştır. İlk derece mahkemesince yapılan yargılama sonucunda 24/10/2024 Tarih ve 2023/103Esas - 2024/735 Karar Sayılı kararı ile; ''1-1-Davanın KISMEN KABUL KISMEN REDDİ ile İstanbul ... İcra Müdürlüğü'nün ...
@@ -42,6 +46,8 @@ Miktar olarak kesin nitelikteki karar ile ilgili olarak yerel mahkemece karara k
 
 ## İstanbul BAM 12. HD 2025/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114182600)
+
 Bu nedenle davacının tespit isteminde hukuki yararı bulunmamakta olup, mahkemece istemin bu gerekçeyle reddi gerekirken esastan reddine karar verilmesi hatalıdır. Ayrıca mahkemece davacının menfi tespit ve istirdat istemi ile alacak tespit istemi bakımından davalı lehine ayrı ayrı vekalet ücretine hükmedilmesi gerekirken, sadece alacak tespit istemi üzerinden vekalet ücretine hükmedilip menfi tespit ve istirdat istemi bakımından ayrıca vekalet ücretine hükmedilmemesi hatalıdır …
 
 …
@@ -49,6 +55,8 @@ Bu nedenle davacının tespit isteminde hukuki yararı bulunmamakta olup, mahkem
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 7. Asliye Ticaret Mahkemesi'nin 18/11/2021 Tarih 2019/414 Esas - 2021/924 Karar sayılı kararının HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davacının bonolara dayalı menfi tespit ve istirdat isteminin reddine …
 
 ## Ankara BAM 27. HD 2025/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116974700)
 
 Davacı vekili; davalı ile müvekkili arasında ev yapımı konusunda bila tarihli sözleşme akdedildiğini, sözleşme kapsamında davalıya sözleşmenin imzalanması ile birlikte 290.000 TL ödeme yapıldığını ve 30/09/2023 - 15/10/2023 keşide tarihli toplam 700.000,00 TL'lik iki adet çek verildiğini, davalı tarafın sözleşmede kararlaştırıldığı üzere Haziran 2023 ayında işe başlaması gerekirken, imalata başlamadığını, yapılan görüşmelerin neticesiz kalması sebebiyle keşide edilen ihtara rağmen davalının aldığı nakit ödemeyi ve çekleri iade etmediğini, tüm bu nedenlerle davalıya verilen 290.000,00 TL peşinatın davalının temerrüde düştüğü 23/09/2023 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini, sözleşme kapsamında davalıya verilen ve karşılıksız kalan, müvekkili şirketin kesidecisi bulunduğu ...
 
@@ -63,6 +71,8 @@ Maddesi gereğince davaya heyet halinde bakılacağından mahkemece bu hususlar 
 
 ## İstanbul BAM 3. HD 2024/3558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101599400)
+
 E. sayılı dosyası ile davacı hakkında icra takibi yaptığı, Bakırköy 2.ATM'nin 2020/993 E. sayılı dosyası ile görülen menfi tespit davasında davacının 42.433,52 TL'lik faturanın 40.225,66TL'lik kısmından borçlu olmadığının tespitine, 74.520,41 TL'lik fatura ilgili talebinin de reddine karar verildiği,bu şekilde davalının kaçak elektrik faturalarından ötürü davacıdan 74.520,41+2.207,86(42.433,52-40.225,66 TL)=76.728,27 TL alacaklı olduğunun anlaşıldığı, bu tutardan davacının icra takibinden önce ödediği 30.000 TLnin mahsubu sonrası davalının 46.728,27 TL ve ferileri üzerinden davacı hakkında icra takibi yapması gerektiği, bu tutarın icradaki harç, masraf ve vekalet ücreti ile birlikte toplamının 68.030,39 TL olduğu, davacının icra takibinden sonra yaptığı 121.688,08 TL ödemeden 68.030,69 TL'nin mahsubu ile davacının davalıya fazladan ödediği tutarın 53.657,69 TL olduğu" gerekçesi ile; "Davanın kısmen kabulü ile 53.657,69 TL’nin 08/12/2021 ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesi, fazlaya ilişkin talebin reddine" karar vermiştir.
 Kararı davalı vekili istinaf etmiştir.İstinaf dilekçesinde; dava konusu ile aynı konuda olan menfi tespit davası olduğundan ve menfi tespit davasının henüz kesinleşmemiş olmasından kaynaklı derdestlik ve hukuki yarar yokluğu sebebi ile davanın reddine karar verilmesi gerektiği,bu itirazın hükümde değerlendirilmediği, eksik değerlendirme ile hüküm tesis edildiğini,hükme esas alınan bilirkişi raporunda yapılan faiz, faizin türü, faizin işlemeye başlayacağı tarih bakımından yapılan hesaplamanın reddi gerektiği,ayrıca davacının avans faizi talep etmediği halde, bilirkişinin taleple bağlılık ilkesini aşarak yaptığı hesaplamanın reddi gerektiği,hükümde de avans faize hükmedilmiş olup taleple bağlılık ilkesine aykırı hükmün istinafen kaldırılmasını talep etmiştir. 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava, fazla ödendiği ileri sürülen bedelin iadesi talebine ilişkindir. Davacının Bakırköy 2. ATM. nezdinde açmış bulunduğu menfi tespit davasında mahkemenin 28.12.2020 tarih 2020/993 E. ve 2021/1075 K.
 
@@ -70,6 +80,8 @@ Sayılı ilamı ile davacı adına düzenlenen 23.12.2020 tarihli ... nolu 42.43
 Tarafların tacir olduğu ve davacının dava dilekçesinde avans faizi talep ettiği açıktır.Hükme esas alınan bilirkişi son ek raporu kapsamında davalının davacıdan söz konusu takipte kesinleşen dava yönünden tahsili gereken 46.728,27 TL nın faiz,masraf ve vekalet ücreti ile 68.030,39 TL alacağı bulunmasına rağmen, davalının davacıdan bu takipte 121.688,08 TL tahsilat yaptığı,bu haliyle davalının davacıdan işbu takip sebebiyle kesinleşen mahkeme kararına istinaden 53.657,69 TL fazla tahsilat yaptığı belirlendiğinden,son ek raporun taraf,mahkeme ve Yargıtay denetimine elverişli olduğu anlaşılmıştır. Mahkemenin kararı usul ve hukuka uygun bulunmuştur. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2024/3364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095149200)
 
 Asliye Ticaret Mahke- mesi'nin 2021/400 Esas numaralı menfi tespit davası ile birleştirilmesini, yargılama sonunda borçlu- nun ... sayılı takip dosyasına yapılan itirazın iptali ile takibin devamına, davalının %20'den az olmamak üzere icra inkar tazminatı ile mahku- miyetine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini dava ve talep etmiştir.Davalı vekili cevap dilekçesinde; müvekkilinin, güç artımı için gerekli olan onaylı projeyi hazırlatarak davacıya sunulduğunu, Dağıtım Bağlantı Görüşü raporlarını hazırlayarak projenin uygun olduğunu onayladığını, güç artırımı için gerekli olan bağlantı bedel parasının da ödendiğini, taraflar arasında Dağıtım Bağlantı Sözleşmesi imzalandığını, müvekkilinin güç artışı için kullanıcı olarak üzerine düşen tüm yükümlülüklerini sözleşmenin imzalanması ile tamamladığını, bu aşamadan sonrası elektrik sağlayıcısı olan davalı ...'ın tamamlanması gereken işlemlerden ibaret olduğunu, trafonun inşasının tamamlanmasından sonra davalının ...'a başvurarak onay olması gerektiğini, davalı/ birleşen dosya davacının iddia ettiği şekilde elektriği kesilen sayacın kullanıma açılması duru- mu kesinlikle söz konusu olmadığını,
 dosyada mübrez bilirkişi raporunda da müvekkilin kaçak elek- trik kullanmadığının açıkça görüldüğünü, müvekkilin güç artırımı için başvurusunu yapmış olmasına ve dağıtım bağlantı anlaşmasının taraflarınca imzalanmış olmasına rağmen davacı firmanın kendi yükümlülüğünde olan işlemleri tamamlamayarak müvekkiline güç aşımı yaptığından bahisle kaçak elektrik cezası kesmesi hukuka aykırı olduğunu beyanla davanın reddini, yargılama gideri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
@@ -79,6 +91,8 @@ Hüküm davalı/birleşen davanın davacı vekili tarafından istinaf edilmişti
 davalısının sorumlu olmayacağı sonucuna varıldığını, ancak bu tespitin hatalı olduğunu,"..." adresine ait ...
 
 ## İstanbul BAM 13. HD 2024/2035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099591600)
 
 Dava, borçlu olmadığının tespiti talebine ilişkindir.
 
@@ -96,11 +110,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## İstanbul BAM 44. HD 2024/2031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098636100)
+
 Davalı taraf her ne kadar menfi tespit davasının belirsiz alacak olarak açılamayacağının ileri sürmüş ise de, davanın belirsiz alacak değil kısmi dava olduğu, kısmi davaya ilişkin olarak HMK 109/1 maddesinde; talep konusunun niteliği itibariyle bilinebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir hükmü düzenlendiği, ayrıca vekalet ücreti hesaplanırken harçlandırılmış değerin esas alınması gerektiği, bu aşamada harcın tamamlattırılmasının sonuca etkisinin bulunmadığı, vekalet ücretinin mevcut değer üzerinden hesaplanmasında, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşılmakla yapılan inceleme neticesinde bu aşamada davalı vekilinin istinaf başvurularının 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 7. Asliye Ticaret Mahkemesi'nin 25/06/2024 tarih ve 2024/81 E., 2024/389 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089437400)
 
 Maddesinde Davalı taraf kendini vekil ile temsil ettiğinden AAÜT uyarınca davalı yararına taktir olunan 17.900,00 TL vekalet ücretinin davacıdan alınarak davalıya ödenmesine şeklinde karar verilmiş olup, işbu dosyada davalı vekili lehine vekalet ücretine hükmedilmesinin usul ve yasaya aykırı olduğunu, yine diğer harçlar ve yargılama giderleri yönünden de aleyhe kısımlara itiraz ettiklerini, -dava dilekçesinde açıkça konu kısmında ... sayılı icra dosyası nedeniyle davalıya borçlu olmadığının tespitinin istendiğini, dava dilekçesinin netice talebinde '... sayılı icra dosyası nedeniyle müvekkilin davalıya borçlu olmadığının tespit edilmesi'nin talep edildiğini, menfi tespit davasının amacının, icra dosyası açıkça gösterilerek talep edilen netice talebine rağmen yerel mahkeme hakiminin hüküm kısmında 1. Maddede bu icra takibinden dolayı borçlu olmadığının tespitine ilişkin talep yönünden karar verilmesine yer olmadığına karar verilerek bu karara rağmen hükümde 2.
 Maddede 'Davacının davalıya borçlu olmadığına dair talebinin reddine, ' şeklindeki kararının tümüyle usul ve yasaya aykırı olup, netice talep ve dava konusu dikkate alınmadan karar verildiğini,-Alacaklı yanca başlatılan ... sayılı dosyasında başlatılan takibe karşı İstanbul Anadolu 5. İcra Hukuk Mahkemesi 2018/1082 Esas sayılı dosyasında ,İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi 2020/1252 E. 2020/2945 sayılı kararıyla istinaf taleplerinin kabul edilerek, yerel mahkemenin 18/02/2020 tarihli ve 2018/1082 E. 2020/242 sayılı kararının kaldırıldığını ve takibin yetkili icra dairesine süresi içerisinde gönderilmediği için hiç açılmamış sayılmasına karar verdiğini, işbu davanın açılış tarihinde henüz ... sayılı dosyası sebebiyle ikame edilen İstanbul Anadolu 5. İcra Hukuk Mahkemesi 2018/1082 Esas sayılı dosyasında verilen davanın reddine dair verilen karar taraflarınca istinaf edildiğini,İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesi 2020/1252 E.
@@ -110,6 +128,8 @@ Maddede 'Davacının davalıya borçlu olmadığına dair talebinin reddine, ' �
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1 Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 04/10/2023 tarih, 2021/683 E., 2023/627 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085202400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/06/2024 tarih ve 2020/68 Esas - 2024/480 Karar sayılı kararında; "...Davacı banka vekilince 13/12/2022 tarihli beyan dilekçesinde İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 
@@ -147,10 +167,14 @@ Davacı vekilinin istinaf talebinin KABULÜ ile; Konya.... Asliye Ticaret Mahkem
 
 ## İstanbul BAM 3. HD 2024/1649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037675700)
+
 DAVACININ DAVASININ KISMEN KABULÜ ile, davacının ... abone numarası ile elektrik kullanımı nedeniyle ek tahakkuk ettirilen 17/03/2015 tarih ... seri nolu 41.869,10TL'lik elektrik faturası nedeniyle 22.737,44 TL tutarında davalıya borçlu olmadığının tespitine, fazla istemin reddine" kesin olarak karar verilmiştir.3 - Dairemizin 2018/1586 E., 2021/1219 K. Nolu 21.04.2021 tarihli kararı sonrasında, davalı tarafça 4.080,00 TL ilam vekalet ücreti + 35,23 TL geçmiş gün faizi + 1,87 TL tebligat giderinden ibaret toplam 4.117,10 TL alacağın tahsili talebiyle davacı aleyhine Bakırköy ... İcra Müdürlüğü'nün ... E. sayılı dosyası üzerinden takibe girişildiği anlaşılmış olup bu alacak kalemleri ile ilgili bir uyuşmazlık bulunmamaktadır.4 - Davalı taraf bilahare dairemizin kesinleşen kararı doğrultusunda, davalı adına (borçlu olduğu tespit edilen kısım ile ilgili olarak) 19.131,66 TL bedelli ... nolu 26.07. 2021 düzenleme, 26.03.2015 son ödeme tarihli faturayı düzenlemiş, bu fatura için 26.03.2015 tari- hinden itibaren faiz ve faizin KDV, masraf, vekalet ücreti vs ilave ederek davacıdan toplam 55.090,72 TL 'nin tahsilini talep etmiştir.Davacı 55.090,72 TL tutarındaki bu ödemeyi ...
 Bankası vasıtasıyla 18.08.2021 tarihinde "faiz ile ilgili dava ve itiraz hakkı saklı kalmak kaydıyla" gerçekleştirmiştir.5 - Eldeki davada ise, davacı dairemizin menfi tespite ilişkin ilamına istinaden düzen- lenen 19.131,66 TL tutarındaki fatura için de, ilam vekalet ücreti vs gibi kararın kesinleşme tarihinden itibaren faiz işletilmesi gerekirken 26.03.2015 son ödeme tarihinden faiz talebinin usul ve yasaya aykırı olduğunu iddia etmektedir.Ancak; Dairemizin 2018/1586 E., 2021/1219 K. Nolu 21.04.2021 tarihli kararı sadece davacının elektrik kullanımı nedeniyle ek olarak tahakkuk ettirilen 17/03/2015 tarih M-816446 seri nolu 41.869,10TL'lik elektrik faturası nedeniyle borçlu olmadığı kısmın tespitine yönelik olup borcun talep edilebileceği tarih yönünden bir değişiklik yapılmamıştır. Taraflar arasındaki sözleşmenin "FATURALAMA VE ÖDEME" başlıklı 9.
 
 ## İstanbul BAM 16. HD 2024/1481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066475800)
 
 …
 
@@ -158,6 +182,8 @@ Bankası vasıtasıyla 18.08.2021 tarihinde "faiz ile ilgili dava ve itiraz hakk
 Asliye Hukuk Mahkemesinin 2019/15 Esas ve 2019/229 Karar sayılı ilamı ile mirası hükmen reddettiği ve kararın 24/10/2019 tarihinde kesinleştiği Bu sebeple mirası reddeden mirasçılar ... ve ... yönünden işbu davada husumetlerinin bulunmadığı belirtilerek davalılar yönünden davanın pasif husumetten reddine karar verilmesi yerindedir.Mirasın reddi davasının 28/11/2018 tarihinde açıldığı, 12/09/2019 tarihinde karar verildiği kararın 224/10/2019 tarihinde kesinleştiği, davacı tarafın davalıların mirası reddettiğinin bilinemeyeceği anlaşılmakla, dava edilmelerinde kusurlu ve haksız olduğu ileri sürülemeyeceğinden, husumetten ret kararı nedeniyle davalı taraf lehine vekalet ücreti taktir edilmesine yer olmadığına karar verilmesi gerekirken davalı lehine vekalet ücretine hükmedilmesi doğru görülmemiş (bkz. Yargıtay 11. Hukuk Dairesi'nin 22/06/2021 tarihli 2020/3216 Esas-2021/5288 Karar), davacı vekilinin istinaf başvurusunun kabulüne karar verilerek mahkeme kararının kaldırılmasına kazanılmış haklar göz önünde tutularak hükmün diğer kısımlarının aynen tekrarına karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2024/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065104300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı vekili Bakırköy ... İcra Müdürlüğü’nün ...
 

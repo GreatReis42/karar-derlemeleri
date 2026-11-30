@@ -39,6 +39,8 @@ Davacıların istinaf başvuru taleplerinin KABULÜ ile; Konya.... Asliye Ticare
 
 ## Ankara BAM 21. HD 2025/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146158200)
+
 Davacılar istinaf dilekçesinde özetle; asılda yönünden, davanın tam kabulü gerektiğini, protokolden kaynaklanan tüm borçlar ödendiği halde davalının kötüniyetle senetleri elinde tutarak iade etmediğini, birleşen dava yönünden ise, taleplerinin mahkemece TTK'nın 553. maddesi kapsamında değerlendirilmesinin hatalı olduğunu, davalının, haksız rekabete konu şirketin resmi ortağı olarak görünmemekle birlikte gerçekte şirketin fiilen sahibi olduğunu, Ankara 10.İcra Müdürlüğü'nün 2023/7502 Esas sayılı takibinin talimat yoluyla yaptırılan haciz işlemlerinde, davalının, söz konusu ... Endüstri isimli şirkette makam odası bulunduğunun görüldüğünü, şirket yetkilisi nerede diye sorulduğunda " ... beş dışarıda " cevabı verildiğini, protokol hükümleri gereği davacının hisselerini bedelsiz devrettiğinin kabulü gerektiğini, davanın reddine karar verilmesinin hatalı olduğunu ileri sürmüştür.
 
 …
@@ -52,6 +54,8 @@ Ankara Batı Asliye Ticaret Mahkemesi'nin 24/05/2023 tarih ve 2022/71 Esas 2023/
 
 ## İstanbul BAM 16. HD 2025/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124717800)
+
 DELİLLER: İstanbul ... İcra Müdürlüğünün ... Esas sayılı icra dosyası incelendiğinde; alacaklının ..., borçluların ..., ... Ürünleri Tic. Ltd. Şirketi, ... ve ... olduğu, 5.500,00 TL asıl alacak olmak üzere toplam 6.307,60 TL alacak için 20/12/2018 tarihinde kambiyo senetlerine mahsus icra takibi başlatıldığı, takip dayanağının 31/10/2018 tanzim ve 31/10/2018 vade tarihli, 5.500,00 TL bedelli çek olduğu tespit edilmiştir. Dava konusu çek örneğinin incelenmesinde; 31/10/2018 keşide tarihli, 5.500,00.TL bedelli, ... Polatlı/Ankara Şubesi muhataplı ... seri numaralı keşidecisi ... olan hamiline yazılı çek olduğu, arkasında sırasıyla ... Ürünleri Tic. Ltd. Şirketi, ..., ..., ... ve ...'nin cirolarının bulunduğu, 01/11/2018 tarihinde bankaya ibraz edildiği, ödeme yasağı nedeniyle işlem yapılmadığının yazıldığı, ciro silsilesinde kopukluk olmadığı anlaşılmıştır.Gaziosmanpaşa C.
 Başsavcılığının 2018/19760 soruşturma sayılı soruşturma evrakı incelendiğinde; şikayetinin davacı şirketin ortaklarından ... olduğu, dava konusu çekin ...Kargo Hadımköy Şubesi'nden çalınmasıyla ilgili hırsızlık suçundan soruşturma yapıldığı, failin meçhul olduğu ve daimi arama kararı verildiği, soruşturmanın devam ettiği tespit edilmiştir. İstanbul 20. İcra Hukuk 2019/3 Esas sayılı dava dosyası incelendiğinde; davacının ..., davalıların ..., ... Sanç ve tic. Ltd. Şirketi ve ... olduğu, İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı dosyasına ilişkin çek üzerindeki imzanın kendisine ait olmadığı iddiasıyla takibin iptaline karar verilmesi için dava açtığı, yapılan yargılama sonucunda 09/07/2020 tarihli, 2020/461 Karar sayılı kararı ile "…Dosya içerisindeki bilgi ve belgeler birlikte değerlendirildiğinde; davacı tarafın takibe konu senetteki imzaya itirazı olduğu görülmekle, davacının imza örnekleri celp edilmiş, Mahkememizin 20/06/2019 tarihli duruşmasında verilen ara kararı uyarınca; davalı vekiline imzaya itirazda ispat yükünün davalı alacaklıda olduğu göz önünde bulundurularak bilirkişi ücretini 2 haftalık kesin süre içinde mahkeme veznesine yatırmak üzere yüzüne karşı yapılan ihtarat ile kesin süre verilmiş, iş bu ara kararın verilen kesin süre içinde yerinde getirilmemesi halinde davanın ispat edilemediği kanaatiyle mevcut hali ile karara bağlanacağı hususunun ihtar edildiği, verilen kesin süre içerisinde bilirkişi ücretinin yatırılmamış olduğu anlaşılmakla, davacının imzaya itirazının kabulüne karar verilerek aşağıdaki şekilde hüküm kurulmuş, taraflar arasında doğrudan bir ilişki olmayıp davalının davacının imzasının sıhhatini kontrol edebilme şansı bulunmadığından davacının tazminat
@@ -62,6 +66,8 @@ talebinin reddine karar verilmiştir.
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123883000)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucunda, davacı tarafından aslı sunulan senet fotokopisinin incelenmesinde her iki senedin fotokopisinin yanına "ödendi" ibaresi yazılarak altının imzalandığı, davalı asilin isticvabında taraf "ödendi" yazısının ve imzanın kendisine ait olduğunu ancak "ödendi" yazısının senet bedelinin ödendiğine ilişkin olmadığını, senedin temelini oluşturan borcun alacaklısı olan ...'e ödeme yapıldığına ilişkin olarak yazıldığını beyan ettiği, "ödendi" yazısının senet borcunun ödendiğine karine olarak yazıldığı yönünde kanaat oluştuğundan, ispat yükü üzerinde olan davalı tarafa "ödendi" ibaresinin dosya borcu ile ilgili olup olmadığı hususunda yemin delili hatırlatıldığı, davacı tarafın "ödendi" ibaresinin senet borcunun ödendiğine dair davalı tarafından yazıldığı hususunda yemin ettiği, davacının davalının icra takibinde kötüniyetli olduğunu ispatlayamadığı gerekçesiyle, davanın kabulü ile davaya konu senetlerden dolayı davacının davalıya borçlu olmadığının tespitine, davacının kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
@@ -98,6 +104,8 @@ Bu nedenle davacı vekilinin istinaf talebi yerinde görülmemiştir.
 
 ## İstanbul BAM 43. HD 2025/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132490300)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...davalı tarafından, taraflar arasındaki protokole göre davacının edimlerini yerine getirmesi için davacıya İstanbul ... Noterliği'nden 25.08.2017 tarihinde ihtarname çekilmiş, söz konusu ihtarnamede davalı kendi adına kayıtlı olan hisseleri devre hazır olduğunu beyan etmiş davacının üzerine düşen yükümlülüğünü yerine getirmesini istemiş ve bu haliyle protokolden kaynaklı davacıyı alacaklı temerrüdüne düşürdüğü anlaşılmıştır.
 
 …
@@ -110,6 +118,8 @@ Bir borç ilişkisi gereği taraflardan biri lehine bir para alacağı doğacağ
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116181700)
 
 Yerel mahkemece verilen karar ile; " davanın kabulü ile, Adana 1.İcra Müdürlüğü'nün 2017/10640 sesa sayılı dosyası ile icra takibine konu edilen 12/12/2014 tarihli 250.000,00.TL tutarlı Genel Kredi Sözleşmesinden ve ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinden dolayı davacının davalıya borçlu olmadığının tespitine, İcra İflas Kanunu'nun 72/5. maddesi hükmüne göre, menfi tespit davasının davacı (borçlu) lehine sonuçlanması üzerine, alacak likit olsun veya olmasın, böyle bir alacağa dayalı takibin, haksız ve kötü niyetli olması halinde, istem varsa, davacı (borçlu) lehine kötü niyet tazminatına hükmedilmesi gereklidir.
 
@@ -144,6 +154,8 @@ Gerçekte var olmayan bir borç ya da geçersiz bir hukuki ilişki nedeniyle icr
 
 ## İstanbul BAM 46. HD 2025/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107231200)
+
 Davanın kambiyo senetlerinden kaynaklı İİK.
 72 maddesi kapsamında açılmış menfi tespit davası olduğu, senedin icraya konmasını müteakip, dosya ve kararın içeriğinden de anlaşılacağı üzere daireleri teslimle senetler konusuz kaldığından senetlere konu dairenin satımına aracılık eden Komisyoncu...'a ulaşılmaya çalışıldığı ancak ulaşılamadığını, dolayısıyla savcılığa şikayette bulunulduğunu ve icra hukuk mahkemelerine davalar açıldığını, daha sonra icra dosyasına bedelin yatırılmak zorunda kalındığını, davalı beyanlarında da görüleceği gibi kendisinin de yeğeni olan komisyoncu...'a ulaşamadığını, ceza yargılaması sırasında...'ın ikinci dairenin satışını müteakip işten ayrılarak uzaklaştığını kabul ettiğini, ilk alım satımdan sonra...'ın ortadan kaybolduğunu, mahkeme kararında da yer alan ve açılan ceza dava dosyasına gelen; davalının şikayeti üzerine sanık yeğen ...aleyhine “...” davası açıldığını, davacının ikinci alım-satımıdan sonra daire bedelini komisyoncu olan davalının yeğenine teslim ettiğini ancak yeğeninin davalıya ulaştırmadığını, bu aşamada davalının davacı ile defalarca görüştüğünü ve en sonunda yeğeninden şikayetçi olduğunu, davalı ve parayı alan yeğen aralarında anlaşmak suretiyle araya aile büyüklerinin de
 girmesi ile ara bulmaya çalışarak müvekkiline iade edilmeyen senedin bir şekilde davalıya teslim edildiğini, fakat; davalı ve yeğeni işbirliği içinde görevini yerine getiren, daireleri yapıp teslim eden ve onların talebi ile 3. kişilere tapuda devreden müvekkilinin yerel mahkeme kararıyla zarara uğratıldığını, ayrıca tanık olan bildirilen kişilerin mahkeme tarafından da dinlenilmediğini, deliller arasında sunulan her iki daire ile ilgili daire satış sözleşme tarihleri arasında 15 gün fark bulunmasına rağmen, iade edilen senet ve icraya konulan senedin tanzim tarihleri arasında 1 günlük farkın bulunduğunu, basiretli bir iş adamının bir gün arayla bu kadar yüklü miktarda iki senet tanzim etmesinin mümkün olmadığını, tüm bu sebeplerle; ilk derece mahkemesi kararının istinaf incelemesi neticesinde kaldırılarak davanın kabulüne karar verilmesini talep etmiştir. İstinaf sebeplerinin değerlendirilmesi ve gerekçe;
@@ -164,6 +176,8 @@ Mahkemece yapılan yargılama sonucunda yazılı gerekçe ile davanın reddine k
 Somut olayda, davacı tarafça, keşidecisi ..., lehtarı ... olan, 26.07.2020 keşide, 26.8.2020 vade tarihli, 36.250,00 TL bedelli, nakten kaydı bulunan bononun traktör alımı sırasında dava dışı traktör firmasına keşideci ismi ve imzası ile senet bedeli dışındaki kısımları boş bırakılarak teminat senedi olarak verildiği, senet bedeli ödendikten sonra dava dışı traktör firmasının senedi iade etmek üzere davalı kardeşine verdikleri, davalının da senedin lehtar hanesine kendi ismini ayrıca senette tanzim, vade tarihleri ile yetki yerini doldurarak haksız ve kötüniyetli bir şekilde aleyhine takip başlattığından takipten dolayı borçlu olmadığının tespitini istemiş, davalı tarafça ise, senedin sebepten mücerret olduğu, davacının iddiasını yazılı delille ispat etmesi gerektiği, dava ve takip konusu senedin davacının iddia ettiği gibi traktör alımı ile bir bağlantısının bulunmadığı savunularak, davanın reddi istenmiştir.
 
 ## İzmir BAM 11. HD 2024/1955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088710800)
 
 Davalı ...
 

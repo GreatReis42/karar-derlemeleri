@@ -140,7 +140,7 @@ Bir davada, hukuki yarar ilkesinin dava şartı olarak gözetilmesinin, yargıla
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023477200)
 
-Tic. A.Ş. 'ne kiralandığına dair sözleşme örneği de dosya arasına girdiği, ilgili sözleşme incelendiğinde, kiralananın bedelinin dahi davacı eşe ve İnci Özdilek isimli dava dışı kişiye ödeneceğinin kararlaştırıldığı sözleşmenin tarihi 05.09.2018 tarihi olduğu ve ipotek hakkı tesisinden sonra olduğu, dosya kapsamı kül halinde değerlendirildiğinde; dava konusu taşınmazın aile konutu niteliğinin ispatlanamadığı, zira ticari faaliyetin gereği olarak birçok
+Tic. A.Ş. 'ne kiralandığına dair sözleşme örneği de dosya arasına girdiği, ilgili sözleşme incelendiğinde, kiralananın bedelinin dahi davacı eşe ve ... isimli dava dışı kişiye ödeneceğinin kararlaştırıldığı sözleşmenin tarihi 05.09.2018 tarihi olduğu ve ipotek hakkı tesisinden sonra olduğu, dosya kapsamı kül halinde değerlendirildiğinde; dava konusu taşınmazın aile konutu niteliğinin ispatlanamadığı, zira ticari faaliyetin gereği olarak birçok
 
 sınırlamaya tabi tutulduğu (ipotek hakkı, kira sözleşmesi) görüldüğü, her ne kadar kanuni düzenlemede ipotek tesisi için eşin açık muvafakati alınması gerektiği ihdas edilmiş ise de, açıklanan şekilde birçok sınırlamaya tabi tutulan taşınmaz üzerindeki ipoteğin aile konutu iddiasıyla kaldırılması talebi, 4721 sayılı Türk Medeni Kanun'un (4721 sayılı Kanun) 2 ncı maddesindeki dürüstlük ilkesiyle bağdaşmadığı, zira davacı eş, ipoteğin tesisinden sonraki bir zaman diliminde, taşınmazın kiralanmasından haberdar olduğu ve dahi kira bedelinin kendisine ödeneceğini bildiği ve yahut bilebilecek durumda olduğu gerekçesi ile davanın reddine karar verilmiştir.
 

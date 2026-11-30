@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/4983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693039200)
+
 İlk derece mahkemesince yapılan yargılamada, asıl davanın tarafları arasında yapılan sözleşmeye göre, dava konusu çekin avans olarak verildiğinin ve davacının çek bedeli ile sorumlu olmadığının, birleşen davanın davalıları şirketler tarafından bu hususun bilindiğinin kabulü gerektiği, dava konusu çekin gizli rehin cirosu ile davalı bankanın yedinde bulunduğu, davalı bankanın dava konusu çekin yetkili hamili olmadığı gerekçesiyle asıl ve birleşen davanın kabulüne, davacının davalılara borçlu olmadığının tespitine karar verilmiş, hüküm birleşen dava yönünden, davalı Halk Bankası A.Ş. vekili tarafından istinaf edilmiştir.
 
 Bölge Adliye Mahkemesince yapılan yargılama neticesinde, birleşen dava yönünden yapılan istinaf isteminin incelenmesi ile, davalı ... Tur.... A.Ş. ile davalı banka arasında imzalanan kredi sözleşmesi yönünden davaya konu çekin rehin cirosu olduğu ve teminat amaçlı verildiğine ilişkin bir madde bulunmadığı, davalı bankanın dava konusu çeki teslim alırken bedelsizlik iddiasını bildiğinin ve çeki kötüniyetli iktisap ettiğinin ispatlanamadığı, İlk Derece Mahkemesince davacının açtığı menfi tespit davasının birleşen dosyada davalı banka yönünden reddine, asıl davada davalı şirket ile birleşen davada diğer davalılar yönünden kabulüne karar verilmesi gerekirken yanılgılı gerekçeyle birleşen davada davalı banka yönünden davanın kabulüne karar verilmesinin doğru olmadığı gerekçesiyle istinaf isteminin esastan kabulüne, ilk derece mahkemesi kararının kaldırılmasına, asıl davanın kabulüne, davacının davalı şirkete borçlu olmadığının tespitine, birleşen dava yönünden yapılan incelemede davalı banka aleyhine açıla davanın reddine, diğer davalılar aleyhine açılan davanın kabulüne karar verilmiş, hüküm birleşen dava yönünden davacı vekili tarafından temyiz edilmiştir.
@@ -31,6 +33,8 @@ Bölge Adliye Mahkemesince yapılan yargılama neticesinde, birleşen dava yön�
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin birleşen davaya yönelik temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/4425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670743600)
 
 Davalı vekili, icra takibine konu çeki boş olarak verdiğini ileri süren davacının, davalı hakkında başlattığı soruşturma dosyasında taraflar arasındaki temel ilişkinin farklı olduğunu beyan ettiğini, bedelsizlik ve çekin sonradan kötüniyetle doldurulduğuna dair ispat külfetinin davacıda olduğunu savunarak davanın reddini istemiştir.
 
@@ -45,6 +49,8 @@ Dava, takibe konu çek bedelsiz olması nedeniyle menfi tespit istemine ilişkin
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/3916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670742800)
 
 Davacı vekili; müvekkilinin oğlunun davalı taraftan almış olduğu 355.500,00-TL borcu ödeyemediğini, bu sebeple davalı taraf ile hiçbir ticari iş ilişkisi olmayan müvekkilinin, oğlunun borcunu taksitli olarak ödemek için davalı taraf ile anlaşması üzerine davalının alacaklı, müvekkilinin ise borçlu olduğu, 08.02.2016 tanzim, 10.05.2016 ödeme tarihli 543.000,00 TL bedelli bononun düzenlendiğini, bu bononun taksitler halinde ödenmek üzere teminat amacıyla imzalanarak oğlunun borcuna karşılık davalıya verildiğini, asıl borç ödendiğinde teminat olarak verilen yüksek bedelli bononun hükümsüz kalacağının sözlü olarak dile getirildiğini, yine taksitler şeklinde ödenmesi kararlaştırılan bonolar karşılığında toplam 220.000,00 TL ödendiğini, yapılan bu ödemeler dışında davalının ...
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair te
 
 ## Yargıtay 11. HD 2021/3889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663269800)
+
 Davalı vekili, dava konusu bonoların teminat amaçlı olmadığını, kayıtsız şartsız muayyen bir bedeli ödeme vaadini içeren bu bonoların, üzerindeki nakten kaydından da anlaşılacağı üzere, taraflar arasındaki mal alış verişlerinden bağımsız davacıya nakit olarak verilen paranın karşılığı olduğunu, kıymetli evrak niteliğindeki bononun doğumuna sebep olan ilişkiden bağımsız ve soyut olduğundan davacının iddiasını ispat etmesi gerektiğini savunarak davanın reddi ile davacı aleyhine kötüniyet tazminatı istemiştir.
 
 İlk derece mahkemesince yapılan yargılama sonunda, davacının, dava konusu senetlerin teminat senedi olduğu iddiasını usulüne uygun yazılı delille kanıtlayamadığı gerekçesiyle davanın reddine ayrıca İcra İflas Kanunu'nun 72/4. maddesi uyarınca dava konusu miktarın %20'si oranında tazminatın davacıdan tahsiline karar verilmiştir.
@@ -77,6 +85,8 @@ Bölge adliye mahkemesince, davacı tarafından imzalanan bonoların teminat iç
 SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/3450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655523900)
 
 Davacı vekili, davacı şirket ve dava dışı ... tarafından tanzim edilen 9 adet bononun davalıya teminat amacıyla verildiğini, davalı şirketin dava dışı ...'a teslim etmesi gereken malları teslim etmediğini, bu nedenle bonoların bedelsiz kaldığını ileri sürerek, bonolardan dolayı davacının borçlu olmadığının tespitini ve karşılığı ödenen bonoların bedelinin istirdadını talep ve dava etmiştir.
 
@@ -92,6 +102,8 @@ Hukuk Dairesince bu hüküm gözetilerek bir karar verilmesi gerekirken, usul hu
 SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/11785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541697600)
 
 Davalı ... Tahmil Nak.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/13761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730721300)
+
 Davalılar; kusurlarının bulunmadığını savunarak, davanın reddini istemişlerdir.
 
 İlk derece mahkemesince;
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uy
 
 ## Yargıtay 3. HD 2021/12888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715953700)
+
 Davalı, kusur bulunmadığını savunarak davanın reddini dilemiştir.
 
 Mahkemece, davacıların maddi tazminat taleplerinin ayrı ayrı reddine, manevi tazminat taleplerinin ayrı ayrı kabulü ile 10.000,00'er TL'nin olay tarihi olan 10.08.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline dair verilen karar davalı tarafından temyiz edilmesi üzerine Yargıtay (kapatılan) 13. Hukuk Dairesi’nin 14.11.2019 tarih ve 2016/23410 Esas ve 2019/11332 Karar sayılı ilamıyla “...sözlü yargılama ile ilgili HMK.'nun 186. maddesinde gösterilen usule riayet edilmek suretiyle bir karar verilmesi gerekirken, bu yön gözardı edilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırı olduğundan..” gerekçesiyle usulden bozulmuştur.
@@ -52,6 +56,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına
 
 ## Yargıtay 3. HD 2021/12091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723431200)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 İlk derece mahkemesince; 19/09/2017 tarih 2017/328 -2017/1705 sayılı kararı ile davanın reddine karar verilmiş ;davacıların istinaf başvurusu üzerine, istinaf talebini inceleyen Ankara Bölge Adliye Mahkemesi 3. Hukuk Dairesi 08/03/2018 tarih 2018/121-2018/346 sayılı ilamı ile "...Mahkemece, ceza mahkemesinde açılan ve beraatle sonuçlanıp henüz kesinleşmeyen söz konusu kamu davasının sonucunun, eldeki davayı etkileyecek nitelikte olduğu, davalıların kusurlu olup olmadıklarının tespiti için, söz konusu ceza davasının sonucunun beklenmesi gerektiği anlaşılmaktadır.
@@ -65,6 +71,8 @@ Bölge adliye mahkemesince;mahkemece yargılama sırasında dava konusu olayın 
 SONUÇ : Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nin 373. maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/11587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723336700)
 
 Davacılar; 1990 doğumlu davacı ...'i 09/03/2007 tarihinde boğaz ağrısı şikayeti nedeniyle davalı şirkete ait hastaneye götürdüklerini, davalı doktor ...'un talimatı ile davalı sağlık memuru ...'ın sağ kalçadan yaptığı enjeksiyon nedeniyle davacının sağ bacağının diz altı kısmında felç meydana geldiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 1.000 TL maddi ve 75.000 TL manevi tazminatın davalılardan tahsilini talep etmişlerdir.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacıların temyiz iti
 
 ## Yargıtay 3. HD 2021/11321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719596400)
+
 Davacı, bel fıtığı rahatsızlığı nedeniyle 22/10/2015 tarihinde davalı doktor tarafından ameliyata alındığını, kendine gelir gelmez yatağında çırpınmaya başladığını, tomografisinin çekilmesi sonucunda yanlışlıkla ana damarının kesildiğini öğrendiğini, daha sonra Adana Başkent Hastanesi'ne sevk edilerek ameliyata alındığını belirterek fazlaya ilişkin hakları saklı kalarak kalıcı maluliyet kaynaklı maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi nedeniyle bakıcı yardımcı gideri maddi zararının tespit ve tazmininin hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -98,6 +108,8 @@ Her ne kadar hükme esas alınan Adli Tıp Kurumu ve bilirkişi heyeti raporlar�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/9301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706643600)
 
 Davacı, 2011 yılında hamile kaldığını, gebelik takibinin davalılardan kadın doğum uzmanı Dr. ... tarafından yapıldığını, 5. ayda "Preeklampsi" tanısı konulduğunu, davalı doktor ... ın kendisini ...’ya sevk ettiğini; ancak, zor durumda kaldığını ve ...'ye geri dönmek istediğini; bunun üzerine, diğer davalı kadın doğum uzmanı Dr. ... ile görüştüğünü, Dr. ...'ın kendisine "...kalabalıkta sana bakmazlar, seninle ilgilenmezler, gerekli olan neyse biz sana yaparız, çocuğu yaşatacağım.
 
@@ -117,6 +129,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 
 
 ## Yargıtay 3. HD 2021/8955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693903600)
+
 Davacılar; davalı doktorların aşırı ağır kusurlu hareketleri ile yaptırılan doğum sırasında çocukları ...’in hipoksik kalması sonucunda beden tamlığının ciddi şekilde ihlal edildiğini, yaşamının ciddi tehlikeye atıldığını ileri sürerek; toplam 2.077 TL maddi, 90.000 TL manevi tazminatın 11/08/2005 tarihinden işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmişlerdir.
 
 Davalılar; hastaneye yattığı andan itibaren hem anne hem de bebek için gerekli tüm tetkiklerin özenli bir şekilde yapıldığını, davalı doktorların üzerlerine düşen tüm sorumlulukları yerine getirdiklerini savunarak davanın reddini dilemişlerdir.
@@ -131,13 +145,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün HUMK'nın 428. maddesi gereğ
 
 ## Yargıtay 3. HD 2021/8490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697645200)
+
 Davacılar; davacı küçük İsmail'in yapılan sünneti sonrası sağ ayağında uyuşma tespit edilmesi üzerine işlemi gerçekleştirilen davalı hastaneye başvurduklarını, sonrasında çocuğu Hacettepe Üniversitesi hastanesine götürdüklerini, bu hastanenin yönlendirmesi ile davalı hastane yetkililerine hastaya yapılan işlemi sorduklarında ağrı kesici iğne uygulandığının söylendiğini, hatalı iğne uygulaması sonucu hastanın sakat kaldığını ileri sürerek; fazlaya ilişkin haklarını saklı tutarak, 1.000TL maluliyet sebebiyle ortaya çıkan iş göremezlik tazminatı ve 1.000TL tedavi masrafına ilişkin maddi tazminat ile 100.000TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
 Davalılar; davacı çocuğa uygulanan tıbbi tedaviye ilişkin bir kusurlarının bulunmadığını savunarak, davanın reddini dilemişlerdir.
 
 …
 
-Mahkemece, bozmaya uyularak yapılan yargılama sonucunda; davalı ... yönünden davanın reddine; manevi tazminat talebinin kısmen kabul kısmen reddi ile davacı asil İsmail Burak Atay yönünden 10.000TL, davacı ... yönünden 5.000TL, davacı ... yönünden 5.000TL olmak üzere toplam 20.000TL manevi tazminatın 26/08/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan Mega Uzmanlar Tıp Ltd. Şti.'den tahsili ile davacılara verilmesine, maddi tazminat taleplerinin reddine karar verilmiş; hüküm, davacılar vekili ve davalı ...
+Mahkemece, bozmaya uyularak yapılan yargılama sonucunda; davalı ... yönünden davanın reddine; manevi tazminat talebinin kısmen kabul kısmen reddi ile davacı asil ... yönünden 10.000TL, davacı ... yönünden 5.000TL, davacı ... yönünden 5.000TL olmak üzere toplam 20.000TL manevi tazminatın 26/08/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan Mega Uzmanlar Tıp Ltd. Şti.'den tahsili ile davacılara verilmesine, maddi tazminat taleplerinin reddine karar verilmiş; hüküm, davacılar vekili ve davalı ...
 
 …
 
@@ -149,6 +165,8 @@ Dosyaya kazandırılan bilirkişi heyeti raporlarında, intramüsküler enjeksiy
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586360300)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -165,6 +183,8 @@ O halde, mahkemece; üniversiteden, davacının itirazları karşılayan, konusu
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/8140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451341400)
 
 Davacı, sol arka uyluk kemiği üzerinde biriken yağ bezesini muayene ettirmek için davalı ...
 
@@ -185,6 +205,8 @@ SONUÇ:Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/5701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424077500)
+
 Davacı, 2000 yılında geçirdiği trafik kazası sonucu sol kolunu kaybettiğinden yaklaşık 12 yıldır yaşamını sağ eli ile sürdürdüğünü, 05.11.2011 tarihinde davalının sahibi olduğu kuaför dükkanına saçını yaptırmak üzere gittiğini, dükkanda kırık ayna parçaları ile yapılmış olan dekora ayağa kalkarken elini sürtmesi sonucu sağ el işaret parmağından yaralandığını, Anakent hastanesinde yanlış tedavi edildiğini ve parmağında kalıcı hasar meydana geldiğini, davalının dekor olarak kullanılan kırık ayna parçalarının köşelerinin keskinliğini ortadan kaldıracak işlemi yapmadığından kusurlu olduğunu ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000,00 TL maddi, 20,000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini dilemiş; birleşen davada ise davalı hastanede davalı doktorlar tarafından uygulanan yanlış tedavi nedeni ile parmağını hareket ettiremediğini ileri sürerek ve fazlaya ilişkin hakları haklı kalmak kaydı ile 2.000,00 TL maddi ve 100.000,00 TL manevi tazminatın davalılardan ortaklaşa ve zincirleme olarak tahsilini istemiştir.
 
 …
@@ -201,7 +223,9 @@ SONUÇ: Yukarıda 1. ve 2. bentte açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/7134 K.
 
-Davacı, burun ve göğüs estetiği olmak üzere davalıya başvurduğunu ve bu başvuru neticesinde davalı tarafından ... bünyesinde 22.03.2011 tarihinde 10342050 protokol numarası ile cerrahi operasyon gerçekleştirildiğini, burun ameliyatında herhangi bir sorun olmamasına rağmen yapılan göğüs estetiği ameliyatının son derece başarısız olduğunu, davalı tarafça gereken özen ve dikkat gösterilmediğini, göğüslerinin ameliyat öncesine göre çok daha kötü bir duruma geldiğini, bunun üzerine yeniden davalı hekime başvurarak ikinci bir operasyon geçirdiğini, ancak bu operasyonun da başarısız olduğunu, bu süreçte gerek maddi gerek manevi olarak çok yıprandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, yapılan masraflar nedeniyle 3.500.-TL maddi tazminat ile 50.000.-TL manevi tazminatın işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363847300)
+
+Davacı, burun ve göğüs estetiği olmak üzere davalıya başvurduğunu ve bu başvuru neticesinde davalı tarafından ... bünyesinde 22.03.2011 tarihinde ... protokol numarası ile cerrahi operasyon gerçekleştirildiğini, burun ameliyatında herhangi bir sorun olmamasına rağmen yapılan göğüs estetiği ameliyatının son derece başarısız olduğunu, davalı tarafça gereken özen ve dikkat gösterilmediğini, göğüslerinin ameliyat öncesine göre çok daha kötü bir duruma geldiğini, bunun üzerine yeniden davalı hekime başvurarak ikinci bir operasyon geçirdiğini, ancak bu operasyonun da başarısız olduğunu, bu süreçte gerek maddi gerek manevi olarak çok yıprandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, yapılan masraflar nedeniyle 3.500.-TL maddi tazminat ile 50.000.-TL manevi tazminatın işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, iddiaları kabul etmediğini, davacıya burun güzeltme ve göğüs büyültme olmak üzere iki ayrı ameliyat yaptığını, ameliyat öncesinde, her iki ameliyatın taşıdığı riskler konusunda davacıyı detaylı olarak bilgilendirdiğini, gerekli onam formlarının hastaya imzalatıldığını, gerçekleştirilen operasyonların tümüyle tıbbi kurallara uygun olarak yapıldığını, ameliyatlardan sonra davacının sınavlarının olması nedeniyle düzenli olarak muayenelere gelmediğini, davacının göğüslerinde ameliyat sonrası oluşan durumun her tüelü önleme rağmen bu tür operasyonlarda görülme riski olan bir komplikasyon olduğunu ileri sürerek, davanın reddini talep etmiştir.
 
@@ -216,6 +240,8 @@ Hal böyle olunca mahkemece, TBK.nun 475. maddesine göre değerlendirme yapıla
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2017/3965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354095500)
 
 Davacılar vekili, davacılardan ...
 
@@ -235,6 +261,8 @@ O halde mahkemece, bu konuda rapor düzenlemeye ehil ve donanımlı bir Ünivers
 SONUÇ: Yukarıda 1. bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2016/11936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/284822900)
 
 Dava, tedavi hatası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 

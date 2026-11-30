@@ -64,7 +64,7 @@ Kadastro yasasının amacı; memleketin kadastral topoğrafik haritasına dayal�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16635500)
 
-(...Kadastro sırasında 1063 ada 60 parsel sayılı 54.000 metrekare yüzölçümündeki taşınmaz vergi kaydı ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı Ömer Şumnu adına tesbit edilmiştir.Askı ilan süresi içinde davacılar taşınmazın dava dışı 43 sayılı parselle bütün halinde Haziran 1965 tarih 30 sıra nolu tapu kaydı kapsamında kaldığı iddiasıyla dava açmışlardır.
+(...Kadastro sırasında 1063 ada 60 parsel sayılı 54.000 metrekare yüzölçümündeki taşınmaz vergi kaydı ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir.Askı ilan süresi içinde davacılar taşınmazın dava dışı 43 sayılı parselle bütün halinde Haziran 1965 tarih 30 sıra nolu tapu kaydı kapsamında kaldığı iddiasıyla dava açmışlardır.
 
 ## Yargıtay HGK 2000/1787 K.
 

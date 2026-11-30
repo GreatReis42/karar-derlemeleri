@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2022/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769508800)
+
 Dava, ticari ilişkiden kaynaklı bakiye fatura alacağının tahsili için başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkindir.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KIS
 
 ## İstanbul BAM 45. HD 2022/599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786952400)
+
 Dava, tacirler arası cari hesap alacağından kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -51,6 +55,8 @@ binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235
 
 ## İstanbul BAM 9. HD 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750089700)
+
 İİK madde 277 de belirtildiği gibi aciz vesikası bulunmadan açılan tasarrufun iptali davaları, davanın açılma şartları taşınmadığından reddedilmesi gerektiğini, dava kapsamında da alacaklı Sağlam Denizcilik tarafından borçlu/borçlular aleyhine alınmış herhangi bir aciz vesikası bulunmadığını, davacı taraf, borçlu aleyhine başlattıkları icra takibinde yer alan haciz tutanağının, bu dava kapsamında aciz vesikası niteliğinde olduğunu belirtmişse de bu haciz tutanağının aciz vesikası olarak sayılabilmesi için bazı özellikleri taşıması gerektiğini, haciz tutanağında, borçlunun haczedilebilir hiçbir malının bulunmadığının açıkça yazılı değilse veya borçlunun haczedilen mallarının takdir edilen kıymetine göre takip konusu alacağı karşılayacağı anlaşılmakta ise, böyle bir haciz tutanağı aciz belgesi niteliğinde olmayacağını alacaklı böyle bir haciz tutanağı ile iptal davası açamayacağını, davacının iddialarını destekler nitelikteki hususların tutanakta mevcut olmadığından aciz vesikası olarak kabul edilemeyeceğini, İİK’nin madde 282 gereğince dava 3.kişilere karşı kötü niyetin varlığı ispat edildiği taktirde açılabileceğini, müvekkilinin devraldığı sırada iyiniyetli 3.kişi konumunda olup
 ne davacı ile borçlusu arasındaki durumu ne de borçlunun malvarlığı kaçırmak gibi bir kastı olduğunu bilecek durumda olmadığını, müvekkil şirketin dava konusu dubayı devir aldığı sırada duba üzerinde herhangi bir haciz veyahut tedbirin bulunmadığını, devir işlemlerinin yapılan ödemeler karşılığında usulüne uygun olarak yapıldığını, müvekkilinin herhangi zarar verme kastının olmadığını iyi niyetli 3. kişi olarak verilen kararın büyük hak kaybı yaşatacağını belirterek istinaf yasa yoluna başvurmuştur. Dava, tasarrufun iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 
@@ -62,6 +68,8 @@ Asliye Ticaret Mahkemesinin 2008/995 esas ve 2010/824 karar sayılı dosyasını
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1- Davalı ... A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2022/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748693300)
 
 Esas sayılı dosyasına yapılan haksız itirazın iptali ile takibin devamına karar verilmesine ilişkin esas dava ile birlikte, kesin hak ediş hesabının yapılması halinde davacı ortaklık tarafından yapılması gereken kesintilerin tespit edilerek davalıdan tahsili ve ayrıca davalı şirketin eksik ve hatalı işlerinin bedelinin davacı ortaklığa ödenmesi taleplerini içeren birleşen davadan ibaret olup; davalı borçlunun defterlerinin incelenmesi ile davacı şirkete 203.923,89_TL borçlu olduğu, davalı borçlu tarafın icra takibinden sonraki aşamada 180.000,00 TL bedelli fiktif bir fatura düzenlenerek defterlerine işlendiği, ancak bu faturanın itiraza uğradığı ve bu fatura içeriğinin davalı borçlu tarafından ispatlanamadığı, fazla hak ediş ödemeleri nedeniyle düzenlenen ve davacıya 19/11/2014 tarihinde tebliğ edilen bila tarihli İzmir 1.
 Asliye Ticaret Mahkemesi’nin 2013/34 Talimat sayılı dosyasından düzenlenmiş bilirkişi raporuna göre; akaryakıt hak edişlerinden yapılması gereken kesintilerin 145.059,66_TL+KDV, kesici uç hak edişlerinden yapılması gereken kesinti miktarının ise 264.998,72_TL+KDV olduğu, 22/06/2017 tarihli bilirkişi raporuna göre eksik ve kusurlu işler bedelinin 93.870,64 TL olduğu hususları davanın temelini oluşturmaktadır. Asıl ve birleşen davada uyuşmazlık; öncelikle 05/04/2011 tarihli 3.sözleşmenin ibrayı düzenleyen hükmünden kaynaklanmaktadır. Bu kapsamda Ek-3 sayılı sözleşmenin incelenmesinde, 05/04/2011 tarihinden önceki durumlara ilişkin olarak tarafların birbirlerini tüm hususlarla ilgili olarak ibra ettikleri anlaşılmaktadır. Sözleşmedeki ibra hükmü geçerli olduğundan, bu tarihten önce hakedişlerden yapılması gerekip de yapılmayan veya unutulan kesintilerin göz önüne alınmaması gerekir.
@@ -75,6 +83,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Asıl ve birleşen da
 
 ## İstanbul BAM 43. HD 2022/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762579300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Asıl dava, dava dışı ...'ın asıl borçlu olduğu ... Kredisi Sözleşmesi'ne davalının kefil olduğundan bahisle kredi alacağının tahsili için başlatılan icra takibine davalı yanın itirazının iptali isteminden ibaret olup, birleşen dava ise söz konusu takip dosyası nedeniyle asıl dava davalısının menfi tespit isteminden ibarettir.
 
 …
@@ -87,6 +97,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı/temlik alan birleşen dosya davalısı ... vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744602400)
 
 Davacı vekili dava dilekçesi ile, müvekkilinin sebze ve meyve Toptancısı Halin de faaliyet gösterdiğini, davalı tarafa çeşitli tarihlerde mal satarak fatura düzenlediğini, 72 adet fatura bedeli olan 29.294.89 TL ödemediğinden İstanbul 22. İcra Müdürlüğü'nün ...
 
@@ -110,6 +122,8 @@ olmadığı, müşterek yetkili ...'ın başka alıcılardan tahsilat yapıp bu 
 
 ## İstanbul BAM 12. HD 2022/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756868000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, takibe konu faturaların kapalı fatura olmasından dolayı borçlu tarafından ödendiğine karine teşkil ettiği, ödeme belgesi bulunmasa dahi yasal karinenin bertaraf edilemeyeceği, davacı ticari defter ve kayıtlarının usule uygun tutulmaması nedeniyle lehine delil olamayacağı, davalı kayıtlarının lehine delil sayılacağı, davalı defter kayıtlarına göre davalının davacıya borçlu olmadığı, davacının bizzat ibraz ettiği fatura 2. suretleri üzerinde dahi kendi kaşe ve imzasının mevut olduğu ve davalının fatura bedelini ödediğini ayrıca ispatla yükümlü olmadığı, davacı tarafından ödeme karinesinin aksi ispatlanamadığı gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -123,6 +137,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 12. HD 2022/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755258300)
+
 …
 
 : Dava; İİK m. 67 hükmüne dayalı olarak açılmış olup; davacı- alacaklının davalı- borçluya çay- kahve- su otomatı ile içecek ürün satışı bedelinden kaynaklanan faturalara dayalı toplam 12.254,14TL asıl alacak ile işlemiş yasal faiz 422,99-TL olmak üzere neticeten toplam 12.677,13-TL alacağın tahsili için başlatılan itirazın iptali istemine ilişkindir. HMK'nın 222.maddesi uyarınca mahkemece tarafların ticari defter ve kayıtları bilirkişi marifetiyle incelenmiş, takibe davaya konu faturaların tarafların ticari kayıtları kapsamına alındığı, tarafların ticari defter ve kayıtlarının birbiri ile örtüştüğü, buna göre davacının takip tarihi itibariyle takibe ve davaya konu dört adet faturadan kaynaklandığı üzere 12.254,14-TL alacaklı olduğu tespit edilmiştir. Öte yandan davalı tarafın savunmasında belirttiği ve davacı tarafa düzenlediği toplam 4.813,99-TL bedelli iki adet damacana iade faturalarının davacı tarafından Üsküdar ...
@@ -134,6 +150,8 @@ Somut olayda ;mal ve hizmet satışı sözkonusu olup;TTK m.1530'un davada uygul
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 2.Asliye Ticaret Mahkemesi'nin 22/11/2018 Tarih 2016/924 Esas 2018/1200 Karar sayılı hükmünün HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulü ile; İstanbul Anadolu ... İcra Dairesi'nin... Esas sayılı dosyasında vaki itirazın kısmen iptaline; takibin 12.254 …
 
 ## İstanbul BAM 43. HD 2022/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758850600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; bir hukuki işlemin sadece 6502 sayılı kanunda düzenlenmiş olmasının tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmeyeceği, uyuşmazlığın 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerektiği, davalı ile dava dışı ... arasında yapılan temlik sözleşmesi geçerli olup dava konusu itibariyle Türk Borçlar Kanunundaki alacağın temliki, borcun nakli hükümleri birlikte değerlendirilmesi gerektiği, davacının talebinin kar ve zarara katılma ortaklığına ilişkin dava dışı şirket ile yapılan işlemlere dayandığı, bu nedenle ortada bir tüketici işlemi olmadığı, benzer mahiyette İstanbul BAM 37.
 

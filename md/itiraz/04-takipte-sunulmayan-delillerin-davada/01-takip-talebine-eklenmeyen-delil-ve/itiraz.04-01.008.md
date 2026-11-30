@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181994200)
+
 Davacı vekili istinaf dilekçesinde özetle;
 Mahkeme, ödeme emrinin takip talebine uygun düzenlenmediği ve ödeme emrinin yabancı para alacağına göre gönderilmiş olmasından hareketle harca esas değerin hesaplanmadığını, dolayısıyla dava şartının bulunmamasından kaynaklı davanın usulden reddine karar verildiğini, bu kararın usule ve hakkaniyete aykırılık teşkil ettiğini, Konu dosyada mübrez 05/04/2024 tarihli Bilirkişi Raporu'nda özetle;"Emtia üzerinde oluşan fiziki hasarların yükleme limanında kiracının (...) risk ve sorumluluğunda gerçekleştirilen uygunsuz istifleme ve yetersiz lashing neticesinde meydana gelmiş..." olduğunun uzman Bilirkişilerce de tespit edildiğini, davada haklılıklarının mevcut delillerin değerlendirilmesi ile ispatı açıkça mümkün olabilecekken, tam 8 celse geçtikten sonra (tahkikat aşaması bitmeye yakın) sırf icra memurunun yüksek olasılıkla da sehven yapmış olduğu hatası ile ödeme emrinin yeniden düzenlenmesine karar verilmesi gerekirken, İlk Derece Mahkemesi'nin dava şartı yokluğundan davayı reddetmesinin kanuna aykırı olduğunu ve bozmayı gerektirdiğini, Yargılamada belirli sürenin geçirildiğini, detaylı bir tahkikat aşamasından sonra usule ilişkin böyle bir hüküm kurulduğunu, bu hükmün aynı zamanda
 usul ekonomisi ilkesine de aykırılık teşkil ettiğini, Diğer yandan taraflarınca İstanbul Anadolu 25.
@@ -37,6 +39,8 @@ Sayılı kararı benzer mahiyettedir.)Açıklanan nedenlerle, davacı vekilinin 
 Davacının istinaf başvurusunun KABULÜ ile; -İstanbul 17. Asliye Ticaret Mahkemesi'nin 03/07/2025 Tarih ve 2023/318 Esas - 2025/552 Karar sayılı kararının HMK'nın 353/1-a4 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2025/1595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187701600)
 
 Mahkemece; davacı taraf, taraflar arasındaki anlaşma gereğince davalıya 03/03/2022 tarihinde "100 Takım Ebs Fren Sistemi Peşinatı" açıklaması ile 50.000,00 Euro gönderdiği davacı taraf, bu ödemeye rağmen 100 takım fren sisteminin gönderilmediğini iddia ederken, davalı taraf, 28/02/2022 tarihli belgeye dayanarak anlaşmanın 350 takım üzerinden yapıldığı, 50.000 Euro peşinattan haricinde bakiye mal bedeli olan 190.000 Euro’nun da ödenmesi gerektiğini, ancak ödemeler tamamlandıktan sonra teslimatın yapılacağının kararlaştırıldığını savunduğu ancak, davalı tarafın dayanak olarak gösterdiği 28/02/2022 tarihli belgenin davacı yanca imzalanmadığı, yargılama sırasında belgenin aslının istendiği ancak sunulamadığı, dolayısıyla davalı savunmasını kanıtlayamadığı, davacı tarafın ihtarname ile işin üç gün içerisinde yapılmasını, aksi takdirde bedelin iadesine karar verilmesini talep ettiği, işin yapılmadığı, davacı tarafın talebinde haklı olduğu, faiz hesabının ihtarname tarihine göre yeniden yapıldığı gerekçesiyle davanın kısmen kabulüne, Ankara Batı İcra Müdürlüğünün 2022/61427 esas sayılı icra dosyasına davalının yaptığı itirazın iptaline, takibin 50.000EURO asıl, 159,38EURO işlemiş faiz
 üzerinden devamına, asıl alacak olan 50.000EURO'nun %20'si olan 10.000EURO'nun davanın açıldığı tarihteki kur üzerinden karşılığı olan 200.638,00TL'nin davalıdan alınarak davacıya ödenmesine karar verilmiş, hükme karşı davalı vekilince istinaf yasa yoluna başvurulmuştur.
@@ -70,6 +74,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İzmir BAM 17. HD 2025/1184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163271200)
+
 Davalı .... Ltd.
 
 …
@@ -86,6 +92,8 @@ Davaya konu İzmir 19.İcra Müdürlüğü'nün 2020/5675 esas sayılı icra tak
 
 ## İstanbul BAM 13. HD 2025/959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160685600)
+
 İcra ve İflas Kanunu'nun ilgili maddeleri gereğince eğer alacak belgeye dayanıyor ise borçlu sayısından bir fazla öğreniğinin icra dairesine verilmesi ve takip talebine eklenmesi zorunlu tutulmuştur. Söz konusu icra dosyasında fiziken ve UYAP ortamında müstenit belgeler mevcut değildir. Takibin kabulü şartlarına uyulmaması sebebi ile müvekkillerimiz, borçlu tutuldukları 28.05.2018 tarihli Genel Kredi Sözleşmesi'ni, kendilerine ait olduğu iddia edilen imzaları, İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 2018/3467 D.İş sayılı ihtiyati haciz kararını ve Kadıköy 26. Noterliği'nin 27.02.2018 tarihli ihtarnamesini görememiş; söz konusu icra takibi şikayete tabi hale gelmiştir. Bu kapsamda yapmış olduğumuz itirazların İlk derece mahkemesince değerlendirmeksizin itirazın iptaline karar verilmesi haksız ve hukuka aykırıdır.Neticeten, hiçbir itirazımız değerlendirilmeksizin tanzim edilen bilirkişi raporları esas alınmak sureti ile verilen İstanbul Anadolu 3.
 Asliye Ticaret Mahkemesi 2020/417 E., 2022/422 Sayılı kararının istinaf incelemesi neticesinde KALDIRILARAK davanın tüm davalılar yönünden tümden reddine, istinaf incelemesi sonuçlanıncaya kadar İCRANIN GERİ BIRAKILMASINA karar verilmesi talep edilmektedir.İleri sürerek, İşbu gerekçeli istinaf dilekçemizde izah edilen ve Başkanlığınız tarafından RE'SEN dikkate alınacak sebeplerle; Dosya kapsamındaki beyan ve itirazlarımız değerlendirilmeksizin, eksik ve hatalı değerlendirmeler sonucu tanzim edilen bilirkişi raporları esas alınmak sureti ile verilen usul ve yasaya aykırı İstanbul Anadolu 3. Asliye Ticaret Mahkemesi 2020/417 E., 2022/422 Sayılı kararının istinaf incelemesi neticesinde KALDIRILARAK davanın tüm davalılar yönünden tümden Reddine; İstinaf incelemesi sonuçlanıncaya kadar İCRANIN GERİ BIRAKILMASINA; Yargılama giderlerinin ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini vekaleten talep ederiz.
 
@@ -94,6 +102,8 @@ Asliye Ticaret Mahkemesi 2020/417 E., 2022/422 Sayılı kararının istinaf ince
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2025/916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154105900)
 
 Davalı vekili cevap dilekçesinde özetle; Davada hak düşürücü süresinin geçildiğini, bu sebeple davanın reddinin gerektiğini, esasa ilişkin olarak müvekkilinin herhangi bir hizmet almadığını, faturadan kaynaklanan borcun bulunmadığını, alacağın ispatının davacı tarafından yerine getirilmesi gerektiğinden bahisle davanın usulden ve esasdan reddine karar verilmesini talep etmiştir.
 
@@ -125,6 +135,8 @@ Tüm dosya muhtevası birlikte değerlendirildiğinde; Konya Bölge Adliye Mahke
 
 ## İstanbul BAM 43. HD 2025/706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159870400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya kapsamı, taraf iddia, toplanan deliller, alınan bilirkişi raporu hep birlikte değerlendirildiğinde; davacı şirket ile davalı taraf arasında 21.11.2017 tarihinde Hizmet Protokolü isimli bir sözleşmenin imzalandığı, davanın ticari ilişkiden kaynaklı alacak ilişkisinden doğması ile birlikte taraflar tacir olup ticari defterlere dayanıldığından mahkememizin 03/11/2020 tarihli celse 1 nolu ara kararı gereğince tarafların ticari defter ve dayanakları üzerinde bilirkişi incelemesine karar verildiği, davalı şirkete ihtaratlı davetiyeye rağmen ticari defterlerin sunulmadığı, davacı tarafın defterleri üzerinde yapılan incelemede 2017-2018-2019 yıllarına ait incelenen resmi defter ve belgelerin sahibi lehine delil vasfında olduğu, taraflar arasındaki ticari ilişkinin 15/12/2017 tarihinde başladığı, davacı yan tarafından davalı yana 6 adet toplam 59.000,00 TL tutarında fatura düzenlendiği, dava konusu dayanak faturaların davacının usulüne uygun tutulan ve kesin delil sıfatına haiz ticari defterlerinde kayıtlı olduğu, yine davacı tarafa ait
 ticari defterlerden davalı tarafından davacı tarafa 4 parça halinde toplam 38.524,00 TL tutarında ödeme yapıldığı, davacının takip tarihi itibariyle davalıdan 20.476,00-TL alacaklı olduğunun tespit edildiği, yargılama süresince davalı tarafından ödeme emrine itiraz dilekçesindeki borcun bulunmadığına ilişkin soyut itiraz dışında yargılama sırasında cevap dilekçesinde de davacının sözleşmeden doğan hizmeti gereği gibi ifa etmediği, eksik ve ayıplı olduğu iddialarında bulunulduğu ancak cevap dilekçesindeki soyut iddia ve bilirkişi raporuna itiraz dilekçesi ekinde sunduğu whats up yazışmaları dışında delil sunmadığı, whatsup yazışmalarının kimler arasında yapıldığı anlaşılamadığı gibi ayıbın davacı tarafa iletildiğine dair dosyada delil bulunmadığı bu anlamda davalının ayıp ve eksik ifaya dayalı iddialarını ve davacı tarafa ayıp ihbarında bulunduğunu ispatlayamadığı, yine davalı tarafa gerekli ihtaratları içerir tebligata rağmen inceleme gün ve saatin de ticari defterlerin hazır edilmediği, toplanan tüm deliller ışığında davacının davalıdan takip tutarı kadar alacaklı olduğu, varsa bir ödemenin davalı tarafça ispatlanması gerektiği, ayrıca Yargıtay 15.
 
@@ -146,6 +158,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 45. HD 2025/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159628500)
+
 Davacı kooperatifin üyesinin vefatından sonra mirasçıları aleyhine başlatılan icra takibinde mirasçıların tespitinin ardından takip dosyasına eklenmesinde usul ve yasaya aykırılık bulunmadığı, HMK'nın 114/1-d. maddesi uyarınca davalıların taraf ehliyetine sahip oldukları anlaşılmakla davalılar vekilinin bu yöndeki istinaf sebebine itibar edilmemiştir.İlk Derece Mahkemesince kooperatif uzmanı ve mali müşavirden oluşan üç kişilik bilirkişi heyetinden aldırılan 14.04.2021 tarihli raporda:"...Davacı kooperatif tarafından incelemeye sunulan 2015-2016-2017-2018 yılı ticari defterlerinin 6102 sayılı TTK. ilgili hükümleri yönünden açılış ve kapanış tasdiklerinin yapıldığı, davacı kooperatif lehine delil vasfının bulunduğu sonucuna varılmaktadır... Aidat Ödemeleri İle İlgili Genel Kurul Toplantıları Kararları : 08.09.2013 tarihli genel kurul toplantısının 12. gündem maddesi metni aşağıda yazılı olduğu gibidir: «Kooperatif bütçesi okundu.
 
 Yapılan oylamada 12 ret oya karşılık Eylül ve Ekim 2013 aylarında 500.00'er TL takip eden aylarda 150.00'şer TL toplam pay başına 2.500.00 TL'nin toplanmasına, ödemeyenler ve geciktirenler hakkında yasal işlem yapılarak, aylık %3 faizleri ile beraber tahsil edilmesine oy çokluğu ile karar verildi.» 10.11.2013 tarihi itibariyle davacı kooperatifin muris ortağının yaptığı ödemelerden sonra 1.500.00 TL. borcunun kaldığı anlaşılmaktadır.-18.01.2015 tarihli genel kurul toplantısının 13 gündem maddesi metni aşağıda yazılı olduğu gibidir;« Pay başına, 01.03.2015 tarihine kadar 14.506.16 TL peşin olarak veya 15.02.2015 tarihinden itibaren 12 x 1426.00 TL. olmak üzere toplam 17.117.00 TL. ödeme yapılmasına 4 ret oyuna karşın 40 kabul oyu ile oy çokluğu ile kabul edildi.»-14.05.2017 tarihli genel kurul toplantısının 10.gündem maddesi metni aşağıda yazılı olduğu gibidir;«...tahmini bütçede gösterilen gelir-gider farkının giderilmesi için ek olarak üye başına 1.200.00 TL 'nin 6 ay içerisinde ödenmesi oylamaya sunuldu., 16 ret oyuna karşılık,tahmini bütçe oy çokluğu ile kabul edildi.»-30.06.2018 tarihli genel kurul toplantısının 8. gündem maddesi metni aşağıda yazılı olduğu gibidir;« 8- ...15
@@ -156,6 +170,8 @@ Ağustos 2018 tarihine kadar üyelerden bir sefere mahsuben 5.000.00 TL alınmas
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere; 1-Davalılar vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149388900)
 
 Davacı; ... Şubesi tarafından 16/01/2017, 09/05/2017, 24/08/2017, 08/10/2018 ve 29/04/2020 tarihli Genel Kredi Sözleşmelerine istinaden ... Yazılım Danışmanlık A.Ş.'ye ticari kredi kullandırıldığını, anılan kredi sözleşmelerinde ..., ... ve ...'in müteselsil kefil olarak imzası bulunduğunu, kredi hesabının 04/09/2020 tarihinde kat edildiğini, borçlu şirket ve kefillerine kredi alacağının ödenmesini teminen Ankara 40.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167429300)
+
 …
 
 : Asıl dava, taşıma konusu emtianın çalınması nedeniyle davalı taşıyıcı sorumluluk sigortacısı tarafından sigortalı üst taşıyıcıya ödenen emtia bedelinin tahsili için başlatılan takip nedeniyle borçlu olunmadığının tespiti; birleşen dava ise aynı takibe vaki itirazın iptali istemine ilişkindir.Somut olayda; asıl davada davacı-birleşen davada davalı sigorta şirketince, taşıyıcı sorumluluk sigortası ile sigortalı... tarafından üstlenilen taşıma işinin fiili taşıyıcı olarak ... tarafından üstlenildiği, ...'ın da araç sürücüsü olduğu, araca yüklenen emtianın alıcısına teslim edilmeyerek çalınması nedeniyle sigortalı... tarafından taşıtana ödenen emtia bedelinin taşıyıcı sorumluluk sigortası kapsamında akdi taşıyıcı ... şirketine ödendiği, ödenen bedelin rücuen tahsili için ... ile ... aleyhine İstanbul Anadolu 9.
@@ -36,6 +38,8 @@ Asliye Hukuk Mahkemesinin 2018/172 esas sayılı dosyasında kesinleşen ilam il
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı-birleşen davada davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182361500)
 
 Davacı vekili dava dilekçesinde; takibe konu senedin müvekkillerinden ...'nin sahibi ve yetkilisi olduğu ... ...Şti'ye bir alt taşeron tarafından teminat olarak verildiğini, takip dosyasındaki keşidecinin de borca itirazının bu yönde olduğunu, teminat senedinin müvekkili şirketin o tarihte hukuk müşaviri olan avukata tahsil için teslim edildiğini, ancak ilgili avukatın senedi sahte imzalar ile ciro ederek müvekkilinin borçlandırdığını, bizzat kendi çalışanı ...'in alacaklı vekili sıfatı ile keşideci ve müvekkilleri aleyhine takip başlattığını, bu hususta davalı ve ilgili avukat hakkında soruşturma başlatıldığını, Müvekkillerinin davalıyla hiçbir alacak verecek ilişkisi olmadığını, bir an için böyle bir cironun gerçek olduğunun kabulü halinde dahi müvekkillerine protesto gönderilmediğinden cirantaya müracaat hakkının kaybedildiğini belirterek davanın kabulüne, İstanbul Anadolu 12.İM nezdindeki ...
 
@@ -52,6 +56,8 @@ Davalı vekili cevap dilekçesinde; öncelikle davanın harç noksanlığı nede
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182711700)
 
 Davalı vekili cevap dilekçesinde özetle; davacının imza itirazının süresinde olmayıp davanın usulden reddedilmesi gerektiğini, bahse konu imzaya itirazın Büyükçekmece 1.
 
@@ -78,6 +84,8 @@ Mahkemece .../... tarihli karar ile talebe konu .../... tanzim ve .../... vade t
 
 ## İstanbul BAM 44. HD 2025/1168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172001500)
+
 Davacılar vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; davaya konu çeke ilişkin farklı mercilerce alınan raporlar arasında çelişkiler giderilmeden karar verildiğini, savcılık raporunun senedin çek vasfını ortadan kaldıracak şekilde davalı tarafından sonradan doldurulduğunu ortaya koyduğunu, grafoloji uzmanından da alınan uzman görüşünde imzanın ...'in eli ürünü olmadığı, lehtar, miktar, vade ve cirodaki yazının el ürünü olduğu görüş ve kanaati bildirildiğini, senedin çek vasfına haiz olmaması nedeniyle 3. kişi konumundaki davalı ...'na çeke dayalı olarak borçlu olduklarının kabulünün hukuken mümkün olmadığını, davalı ...'nın elindeki belgeye dayanarak senedi kendisine cirolayan davalı ...'e başvurma hakkı bulunsa da müvekkiline karşı böyle bir hakkı bulunmadığını, tek bir imza benzerliğine dayanılarak zayıf bir kanaati barındıran icra ceza mahkemesinden alınan bilirkişi raporunu hükme esas kabul etmenin haksızlık olduğunu, mahkemenin ciddi vaki itirazları doğrultusunda ek rapor almadığını, sahtecilik şüphesiyle başlatılan soruşturma dosyasının akıbetinin beklenmediğini, davaya katılmayan ...'in savcılık ifadeleri nazara alınarak dava
 konusu olayın bir bütün olarak değerlendirilmediğini, hayatın olağan akışına uygun olmayan borç iddiasının göz ardı edildiğini, davalı ...'ın müvekkili ... ile dava dışı ...
 
@@ -92,6 +100,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 44. HD 2025/1036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161941900)
+
 Bu davalarda, kural olarak, davacının iddiası çoğu kez tüm senet ilgililerine karşı öne sürülebilen mutlak def'ilere dayanmaktadır.Gerek doktrinde ve gerekse uygulamada “imzanın sahte olması”, “senet metninde sahtekarlık (tahrifat) yapılmış olması”, “borçlunun borçlanma ehliyetinin bulunmaması”, “senette zorunlu şekil koşullarının bulunmaması”,“imza sahibinin temsil yetkisinin bulunmaması”,“senedin zamanaşımına uğramış bulunması” vb. defiler senedin hükümsüzlüğüne yönelik olup, her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def’i olarak kabul edilmektedir.Menfi tespit davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı alacaklıdadır.Menfi tespit davasında borçlu borçlanma iradesinin bulunmadığını, borcun varlığını inkar ediyorsa bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşmektedir.6098 sayılı TBK'nın 547-548.maddesine göre, Ticari temsilci, işletme sahibinin, ticari işletmeyi yönetmek ve işletmeye ilişkin işlemlerde ticaret unvanı altında, ticari temsil yetkisi ile kendisini temsil etmek üzere, açıkça ya da örtülü olarak yetki verdiği kişidir.İşletme sahibi, ticari temsilcilik yetkisi verildiğini ticaret siciline tescil
 ettirmek zorundadır; ancak ticari işletme sahibinin ticari temsilcinin fiillerinden sorumluluğu, tescilin yapılmış olmasına bağlı değildir.Ticari temsilci, iyiniyetli üçüncü kişilere karşı, işletme sahibi adına kambiyo taahhüdünde bulunmaya ve onun adına işletmenin amacına giren her türlü işlemleri yapmaya yetkili sayılır. Temsil yetkisi, bir şubenin işleriyle sınırlandırılabileceği gibi, birden çok kişinin birlikte imza atmaları koşuluyla da sınırlandırılabilir. Bu durumda, diğerlerinin katılımı olmaksızın temsilcilerden birinin imza atmış olması, işletme sahibini bağlamaz. ... sayılı dosyasında, davalı tarafından davacı şirket aleyhine 28.04.2021 tarihinde kambiyo senetlerine mahsus haciz yoluyla takibe geçildiği, 447.000 USD Asıl Alacak , 6.674,38USD İşlemiş Faiz alacağı olmak üzere toplam 453.674,38 USD alacağın tahsili talep olunan takip dayanağı senedin ;
 
@@ -101,14 +111,18 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin asıl 
 
 ## İstanbul BAM 44. HD 2025/1006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159114900)
+
 …
 
-: İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İmza inkarına dayalı menfi tespit davasında davacı vekilinin müvekkili hakkında yapılan icra takiplerinin durdurulması yönünde ihtiyati tedbir talep ettiği, mahkemece davanın icra takibinden sonra açılan menfi tespit davası olduğu, İİK 72/3 maddesi kapsamında takibin durdurulması yönünde ihtiyati tedbir kararı verilemeyeceği gerekçesiyle tedbir talebinin reddine karar verilmiştir.Davacı vekilinin dava dilekçesinde ve istinaf dilekçesinde; dosyaya grafoloji ve sahtecilik uzmanı Halil Mutlu'dan aldıkları raporu sunduklarını, raporda senet üzerindeki imzaların müvekkiline ait olmadığının tespit edildiğini, tedbir kararı verilmezse müvekkilinin taşınmazının satış tehdidi altında bulunduğunu, telafisi imkansız zararlar oluşacağını ileri sürdüğü anlaşılmıştır.
-Dosya kapsamına dava dilekçesi ekinde sunulan ve grafoloji ve sahtecilik uzmanı Halil Mutlu tarafından düzenlenen raporda, dava konusu senet asılları üzerinde inceleme yapılmadığı, senetlerin renkli görüntüsü üzerinde inceleme yapıldığı, yine karşılaştırma yapılan vekaletnamelerin ve huzurda atılmış imzaların da renkli görüntüsü ile karşılaştırıldığı anlaşılmıştır.Dosya kapsamında bulunan ve Savcılıkta alınan Adli Tıp Adli Belge İnceleme Uzmanı Uzm. Dr. ... tarafından, senet asılları incelenerek düzenlenen 26/02/2025 tarihli raporda iki adet senet aslında inceleme konusu yapılan imzaların davacı ...'nin eli ürünü olduğu açıklanmıştır. Davanın icra takibinden sonra açılan menfi tespit davası olduğu, İİK 72/3 maddesi gereğince icra takibinin durdurulması yönünde ihtiyati tedbir kararı verilemeyeceği, davacının İİK 72/3 maddesinde düzenlenen icra veznesine yatacak paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir talebi bulunmadığı, mahkemece verilen tedbir red kararının usul ve yasaya uygun olduğu kanaatiyle, davacı vekilinin istinaf başvurusu'nun esastan reddi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
+: İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İmza inkarına dayalı menfi tespit davasında davacı vekilinin müvekkili hakkında yapılan icra takiplerinin durdurulması yönünde ihtiyati tedbir talep ettiği, mahkemece davanın icra takibinden sonra açılan menfi tespit davası olduğu, İİK 72/3 maddesi kapsamında takibin durdurulması yönünde ihtiyati tedbir kararı verilemeyeceği gerekçesiyle tedbir talebinin reddine karar verilmiştir.Davacı vekilinin dava dilekçesinde ve istinaf dilekçesinde; dosyaya grafoloji ve sahtecilik uzmanı ...'dan aldıkları raporu sunduklarını, raporda senet üzerindeki imzaların müvekkiline ait olmadığının tespit edildiğini, tedbir kararı verilmezse müvekkilinin taşınmazının satış tehdidi altında bulunduğunu, telafisi imkansız zararlar oluşacağını ileri sürdüğü anlaşılmıştır.
+Dosya kapsamına dava dilekçesi ekinde sunulan ve grafoloji ve sahtecilik uzmanı ... tarafından düzenlenen raporda, dava konusu senet asılları üzerinde inceleme yapılmadığı, senetlerin renkli görüntüsü üzerinde inceleme yapıldığı, yine karşılaştırma yapılan vekaletnamelerin ve huzurda atılmış imzaların da renkli görüntüsü ile karşılaştırıldığı anlaşılmıştır.Dosya kapsamında bulunan ve Savcılıkta alınan Adli Tıp Adli Belge İnceleme Uzmanı Uzm. Dr. ... tarafından, senet asılları incelenerek düzenlenen 26/02/2025 tarihli raporda iki adet senet aslında inceleme konusu yapılan imzaların davacı ...'nin eli ürünü olduğu açıklanmıştır. Davanın icra takibinden sonra açılan menfi tespit davası olduğu, İİK 72/3 maddesi gereğince icra takibinin durdurulması yönünde ihtiyati tedbir kararı verilemeyeceği, davacının İİK 72/3 maddesinde düzenlenen icra veznesine yatacak paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir talebi bulunmadığı, mahkemece verilen tedbir red kararının usul ve yasaya uygun olduğu kanaatiyle, davacı vekilinin istinaf başvurusu'nun esastan reddi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun Bakırköy 3. Asliye Ticaret Mahkemesi'nin 22/04/2025 tarih ve 2025/333 E. Sayılı ara kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160228100)
 
 Davalı taraf cevap dilekçesi sunmamıştır.İlk Derece Mahkemesi kararı ile; Somut olaya bakıldığında; dava konusu olup, icra takibine dayanak yapılan beş adet senette davacıya atfen atılan imzaların davacıya ait olmadığı tespit edilmiş olmakla, imza inkarının mutlak def'ilerden olduğu ve herkese karşı ileri sürülebilir niteliği de gözetilerek davanın kabulü ile; davacının dava konusu senetler nedeniyle borçlu olmadığının tespitine, her ne kadar davacı tarafça kötü niyet tazminatı talebinde bulunulmuş ise de davalının açıkça kötü niyetli olarak olduğu hususu davacı tarafça ispatlanamadığından tazminat talebinin reddine karar vermek gerekmiş ve "Davanın KABULÜ ile Ankara 19.
 
@@ -130,6 +144,8 @@ Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 21/10/2022 tari
 
 ## Ankara BAM 22. HD 2025/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159555200)
+
 Mahkemece; Dosyamız davacısı şirketin şikayeti üzerine, davalılar aleyhine Ankara 1. Ağır Ceza Mahkemesinin 2022/47 Esas sayılı dosyasında açılan kamu davasında yapılan yargılama sonucu verilen kararda; davalı ...'in, davacı şirkete ait imzalı bir kâğıdı hukuka aykırı olarak ele geçirerek, söz konusu belgeyi davacının kendisine 11.500.000 USD borçluymuş gibi doldurup diğer sanık olan davalı ...'a ciro ederek onun tarafından Ankara 13.
 
 …
@@ -137,6 +153,8 @@ Mahkemece; Dosyamız davacısı şirketin şikayeti üzerine, davalılar aleyhin
 Dava; davacı borçlu şirketin yetkilisinin imzasını içeren antetli kağıdın hile ile ele geçirilerek, üzerinin bilgisayar aracılığı ile bonoya dönüştürülmesi yolu ile sahtecilik yapıldığı iddiası ile İİK'nun 72. maddesine göre borçlu olmadığının tespiti ve takibin iptali istemine ilişkindir.
 
 ## İstanbul BAM 13. HD 2025/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140405400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 10/11/2021 tarih ve 2012/222 Esas- 2021/741 Karar sayılı kararında;"Davacıların dava dilekçesindeki dayanmış olduğu hangi vakıaların hangi deliller ile ispatlayacağı noktasında açık bir somutlaştırma olmadığı, davacıların açmış olduğu dava ile talep ettiği hukuki korumanın ne olduğu sonuç itibariyle açıklanmış olduğu halde davacıların maddi ve hukuki açıdan taleplerine dayanak olan hususlar ile ilgili belirsizlik görüldüğünden bu noktada açıklama yapılması için davacılara 20/06/2019 tarihinden itibaren ve tekrarlanan şekilde açıklama yapmaları amacı ile yeniden süre ve imkan tanınmıştır.Bu çerçevede 08/04/2021 tarihli duruşmada açıklayıcı beyan dilekçesi sunulmamış olsa dahi davacılar vekili "dava ve takibe konu senedin kambiyo senedi olmadığına ilişkin bir dava açtıklarını, davayı açan vekilin dava dilekçesinin net olmasa bile ıslah dilekçesi ile taleplerini açık açık belirttiğini, bu davanın konusunun icra takibine konu emre muarrer senet olmadığına ilişkin bulunduğunu, bu senedin kötü niyetle takibe konulduğunu, kötü niyet meselesi mahkemeler tarafından resen dikkate alınmak ve araştırılmak zorunda olduğunu, kötü niyet
 ile ilgili 14.
@@ -150,6 +168,8 @@ buna ilişkin istinaf sebebi yerinde görülmemiştir.Dava, icra takibine konu b
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146129800)
 
 …
 

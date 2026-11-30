@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/2307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086447000)
+
 Davalılar vekili cevap dilekçesinde özetle; davacıya yapılan ameliyatın bir estetik operasyonu olduğunu, bu suretle taraflar arasındaki akdi ilişkinin, TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklı olduğunu, zaman aşımı defi ileri sürdüklerini, davacıya uygulanan tıbbi operasyonda, öncelikle kendisine sözlü bilgilendirme yapıldığını, ilaveten, yazılı bilgilendirme ve onam formu verilerek okuması sağlandığını ve bu onam formunun da kendisi tarafından imzalandığını, olası komplikasyonlar hakkında bilgi verildiğini, her jinekomasti hastasına açıkça söylendiği gibi görüntüye yönelik belirtilen tüm müdahalelere rağmen, operasyon sonrasında meme başı altında ya da yanlarında dokuların alındığı bölgelerde deri çöküntü oluşabileceği, bunun, bu tür operasyonların komplikasyonu olduğu, her şey planlandığı gibi olsa da ameliyat sonrası dokuların alınması yetersiz kalırsa tekrar revizyon gerekebileceği, hem muayene sırasında sözlü olarak hem de ameliyat bilgilendirme ve onam formunda yazılı olarak beyan edildiğini, davacının ameliyatının tamamen tıbbi koşullara uygun ve normal bir seyir içinde gerçekleştirildiğini, operasyon sonrasında, hastada beklenmeyen bir
 kanama veya başka bir tıbbi problem ile karşılaşılmadığını, davacının daha sonra en son 22 Ekim 2013 tarihinde kontrole geldiğini, bu dönemde davacının herhangi bir şikayeti bulunmadığını, bu tarihten sonra yaklaşık 4 yıl boyunca bir daha kontrole gelmediğini, herhangi bir kusurları olmadığını, bu tür operasyonlar sonrası meme başı altında ya da yanlarında dokuların alındığı bölgede deri çökmesi oluşmasının en sık karşılaşılan komplikasyon olduğu, kaldı ki bu komplikasyon hakkında davacıya önceden bilgi verildiğini ve onam formunda hastaya ayrıca aktarıldığını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -39,6 +41,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile hu
 
 ## Yargıtay 3. HD 2024/2304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089238000)
+
 Davalı ...
 
 …
@@ -55,6 +59,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428 inci maddesi gere�
 
 ## Yargıtay 6. HD 2024/2204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095550600)
+
 Davalı ...
 
 …
@@ -67,6 +73,8 @@ somut ve anlaşılır izahının bulunmadığı, mahkememizce benimsenen ve yete
 Davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088197500)
 
 Davacı vekili; müvekkilinin memede şişlik ve ağrı şikayetiyle davalı doktorun çalıştığı hastaneye başvurduğunu, davalı doktor tarafından yapılan değerlendirmede sadece basit bir yağ bezesi olduğu, endişelenecek bir durum olmadığı ifade edilerek antibiyotik tedavisi uygulandığını, rahatsızlığa yol açan kitlenin büyümesini sürdürmesi ve bunun devamlılık göstermesi nedeniyle tekrar davalıya ait aynı hastaneye başvurduğunu, bu sefer de ilaç tedavisiyle kitlenin geçmeyeceği, opere edilerek kitlenin alınması gerektiğinin önerildiğini, ameliyatla bu kitlenin alındığını, daha sonra yapılan patoloji sonucunda müvekkiline kanser teşhisi konulduğunu ve göğsünün alınması gerektiğinin ifade edildiğini, başka bir hastanede göğsünün ve lenf nodlarının alındığını, ilk muayenede biyopsi almayan doktorun kusurlu davranışı nedeniyle erken teşhis ve tedavi hakkının elinden alındığını, kanserli dokunun hızla yayıldığının tespit edildiğini, yapılan ikinci ameliyat sonrası kolunu kullanamaz hale geldiğini, davalı doktor tarafından yapılan yanlış kesi sonucu ise meme ucunun iyileşemediğini, kemoterapi ve radyoterapi aldığını, sonrasında tekrar ameliyat olarak bu sefer sağ göğsünün tamamıyla alındığını,
 müvekkiline yanlış teşhis ve tedavi uygulayan davalıların kusurlu olduklarını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 350.000,00 TL maddi ve 250.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama sırasında vefat ile mirasçıları davaya devam etmişlerdir.
@@ -84,6 +92,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ya
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095527500)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile göğüs protezi yapılması için görüştüğünü, tıbbi durumunun müsait olduğunun belirtilmesi üzerine, 20.01.2016 tarihinde yapılan operasyon sonucu takılan protezlerde sıvı birikmesi oluştuğunu, doktor tarafından protezlerin çıkarılıp temizlenip tekrar takılması gerektiğini söylemesi üzerine ikinci kere operasyon yapıldığını ve bu operasyon sonucunda da göğüslerinde sıvı biriktiğini, yaralar çıktığını ve dikişlerinin açıldığını, bunun üzerine protezlerin çıkarıldığını, davacının başına gelen olumsuzlukların davalı doktorun tıbbi hata ve ihmallerinin yanı sıra davalı hastanenin ameliyathanesinden mikrop kapılmasından ve hastanenin usulsüz işlemler yapmasından kaynaklandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin yapmış olduğu tedavi giderleri için 100,00 TL, müvekkilinin bedensel bütünlüğünün zarara uğraması sebebiyle çalışma gücünün kalıcı olarak azalmasından dolayı 100,00 TL ve müvekkilinin tedavi gördüğü süreçte tespit edilecek tedavi süresine göre tam malul sayılacağı süre için 100,00 TL olmak üzere toplam 300,00 TL tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline, müvekkilinin başarısız geçen operasyon için davalı doktora ödediği 3.000,00 TL bedelin ve 2.000,00 TL protez bedelinin 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, müvekkilinin 1. operasyon ve 2. operasyon için ödediği toplam 2.100,00 TL'nın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline, 125.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, 75.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline karar verilmesini talep ve dava etmiştir.
@@ -105,6 +115,8 @@ Aldırılan uzman heyet raporlarına göre davalıların yapılan operasyonda s�
 
 ## Yargıtay 3. HD 2024/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092553400)
+
 Davalı Hospitalpark Sağlık Hizmetleri A Ş. vekili; iddiaların tıbbi bilgi, belge ve dayanaktan yoksun olduğunu, yapılacak müdahalelerde davacının tüm müdahale hakkında detaylı olarak bilgilendirildiğini, aydınlatıldığını, ilgili onam formlarının okunduğu, kendisine izah edildiğini, müdahalenin komplikasyonları ile ilgili olarak da aydınlatılan davacı onam formunu "okuduğunu, anladığını, kabul ettiğini" kendi el yazısıyla beyan ederek imzaladığını, her türlü teşhis ve tedavi eksiksiz olarak yapıldığını, her türlü özenin gösterildiğini, test, tetkik ve tahlillerin tıbbi literatüre uygun olarak yapılmasına olanak sağlandığını savunarak davanın reddini istemiştir.
 
 …
@@ -120,6 +132,8 @@ Hal böyle olunca, Mahkemece bariatric cerrahi (obezite cerrahisi) ve gastroloji
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2024/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085234000)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile meme küçültme operasyonu, karın germe ve yağ aldırma operasyonu yapılması için görüştüğünü ve 04.12.2015 tarihinde meme küçültme ve karın germe operasyonunun gerçekleştiğini, ameliyat tarihinden 15 gün sonra da yağ aldırma ameliyatının gerçekleştirilmesinin kararlaştırıldığını, davalı tarafından meme küçültme operasyonu için davacıya boy ve elverişlilik konusunda garanti verilmesine rağmen ameliyat sonrası enfeksiyon durumu olduğunu ve giderek arttığını 8 ay boyunca davalı doktor tarafından oyalandığını, davacının memesinde doku kaybı meydana geldiğini, bu süreçte ruhsal çöküntü yaşadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi, 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir …
 
@@ -138,6 +152,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2024/1851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092164300)
+
 2\.
 
 …
@@ -152,6 +168,8 @@ Davacılar vekili; manevi tazminatın düşük olduğunu, kusur oranının hatal
 
 ## Yargıtay 3. HD 2024/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087058800)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; tarafların sunduğu yazılı beyan ve itirazlar, tüm bilgi ve belgeler değerlendirilmek suretiyle meydana gelen olay nedeniyle davalılara yüklenebilecek kusur olup olmadığı, tıbbi etik, tıbbi kurullara bağlı kalınıp kalınmadığı, olayla davalıların eylemleri arasında illiyet bağı olup olmadığı hususlarında denetime açık, hüküm kurmaya elverişli ve raporlar arasındaki çelişkinin de giderilerek dosyada farklı bilirkişi kurulundan 21/02/2023 tarihli bilirkişi kurulu raporu aldırıldığı, bilirkişi kurulu tarafından bebekte gelişmiş olan serebral palsi durumunun davalı hastane ve doktorun gebelik takip sürecindeki yetersizlikler nedeniyle gelişmiş olabileceğini söylemenin tıbben mümkün bulunmadığı sonucuna varıldığının bildirildiği, aldırılan bilirkişi kurulu raporlarının ve ATK rapor ve üst kurul raporunun denetime açık ve hüküm kurmaya elverişli olduğu, dosyada toplamda 9 adet rapor aldırıldığı, dolayısıyla davalı tarafın eyleminde tazminatın unsurlarından olan kusur ve dahi illiyet bağı ispatlanamadığından asıl ve birleşen davalar yönünden davacıların tümden davasının reddine karar verilmiştir.
 
 …
@@ -159,6 +177,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; tarafların sundu�
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince asıl ve birleşen davacılar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094687300)
 
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -183,6 +203,8 @@ Davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı y
 
 ## Yargıtay 3. HD 2024/1511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081091400)
+
 Davalılar vekili; hastanın tetkik ve tedavisinin modern tıbbın kuralları çerçevesinde ve günümüzde kabul gören tıbbi yöntemler uygulanmak suretiyle özenle yapılmış olduğunu, herhangi bir tıbbi kusur veya hatanın söz konusu olmadığını, hiçbir tıbbi tedavinin %100 garantisi olmadığını, komplikasyon olasılığının her zaman söz konusu olabileceğini, ayrıca tüm tıbbi gerekler yerine getirilse dahi bu tür kötü prognozlu hastalıklarda istenmeyen sonuçlarla karşılaşılabildiği de bir vakıa olduğunu, müvekkillerinin dış sağlık kurumunda yapılan bir tetkik ya da tahlilin geç çıkmasından sorumlu tutulamayacağını savunarak …
 
 …
@@ -198,6 +220,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; do
 Davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035459500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -219,6 +243,8 @@ O halde mahkemece, üniversitelerden, konusunda uzman, akademik kariyere sahip b
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033890800)
 
 Davacı; 5 yıl önce...Hastanesinde diz kapağından ameliyat olduğunu, kendisini ameliyat eden doktorun "..." isminde bir doktor olduğunu, savcılık kanalıyla şikayetçi olduğunu, yanlış müdahaleden dolayı çalışamadığını ve rahatsızlığının ileri düzeyde olduğunu, ameliyattan sonra doktorun durumu fark ettiğini, buna rağmen herhangi bir tedavi yapmadığını, bu nedenlerle 500.000 TL maddi 500.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 

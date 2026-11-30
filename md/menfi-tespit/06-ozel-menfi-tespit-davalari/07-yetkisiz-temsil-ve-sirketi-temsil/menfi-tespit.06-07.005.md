@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140134000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirkete karşı davalı tarafından Gebze İcra Müdürlüğü'nün 2022/28098 Esas sayılı icra dosyası ile kambiyo takibi başlatıldığını, bu takibin dayanağı olarak davalı, ... tarafından keşide edilen 11/02/2019 düzenleme tarihli; 31/12/2019 vadeli ;1.000.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 30/03/2020 vadeli ;1.000.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 30/06/2020 vadeli ;1.000.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 30/09/2019 vadeli ;1.000.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 31/10/2019 vadeli ;500.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 31/01/2020 vadeli ; 500.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 28/02/2020 vadeli ; 500.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 30/05/2020 vadeli ;500.000,00 TL bedelli, 11/09/2019 düzenleme tarihli; 30/04/2020 vadeli ;500.000,00 TL bedelli, 11/09/2019 düzenleme tarihli;
 30/11/2019 vadeli ;500.000,00 TL bedelli senetlerin gösterildiğini, söz konusu senetlerin tamamında müvekkili şirketin kefil bölümünde kaşe ve kaşe üzerine imza ile aval olarak yer aldığını, davalının bu kaşe ve imza ile müvekkili şirketten senet bedellerini talep ettiğini, ancak ortada davalının, senetleri keşide eden ...'in ve senetlerde ciranta olarak yer alan ...'nun eylem birliği içerisinde gerçek olmayan bir alacağı tahsil etmek ve haksız kazanç elde etmek çabası bulunduğunu, senetleri keşide eden ...'in, müvekkili şirketin eski ortağı ve yetkilisi olduğunu, bu kişinin 12/11/2010 tarih, 2010/1 nolu karar ile 10 yıllığına şirket müdürü olarak seçildiğini bu kararın 29/11/2010 tarihli sicil gazetesinde ilan edildiğini, bu kişinin şirketteki yetkilerinin istifası üzerine Bakırköy 39.
 
@@ -35,9 +37,11 @@ Davalı vekili cevap dilekçesinde özetle; davacının tedbir taleplerinin redd
 
 …
 
-Somut olayda, davaya konu toplam 7.000,000,00 TL bedelli bonoların alacaklısının davalı ..., borçlusunun ..., aval verenin ise davacı şirket olduğu ve dava dışı ...’in hem keşide eden asıl borçlu, hem de davacı şirketi temsilen aval veren sıfatıyla bonoyu imzalayarak dava dışı ...’ya, onun da ciro ile davalı ...’a verdiği, senedin tanzim tarihi itibariyle ...’in davacı şirketi münferiden temsil yetkisine sahip olduğu, davacının davalının lehtar ve düzenleyen ile birlikte hareket ettikleri iddiasında bulunarak menfi tespit talep ettiği, bu durumda, dava dışı temsilci ...’in dava konusu bonoyu, şirket yetkilisi olduğu dönemde keşide ettiği ve şirket adına attığı aval imzasının müdürün şirkete özen ve bağlılık yükümlülüğü ile bağdaşıp bağdaşmadığı, aval için kendisine verilmiş açık bir iznin veya icazetin bulunup bulunmadığı, davalının ... ve Aykut Uğurlu ile birlikte hareket edip etmediği hususları da araştırılmadan, aval işleminin şirket açısından bağlayıcı olup olmadığı da değerlendirilmeden eksik araştırma ile karar verilmesi hatalıdır.
+Somut olayda, davaya konu toplam 7.000,000,00 TL bedelli bonoların alacaklısının davalı ..., borçlusunun ..., aval verenin ise davacı şirket olduğu ve dava dışı ...’in hem keşide eden asıl borçlu, hem de davacı şirketi temsilen aval veren sıfatıyla bonoyu imzalayarak dava dışı ...’ya, onun da ciro ile davalı ...’a verdiği, senedin tanzim tarihi itibariyle ...’in davacı şirketi münferiden temsil yetkisine sahip olduğu, davacının davalının lehtar ve düzenleyen ile birlikte hareket ettikleri iddiasında bulunarak menfi tespit talep ettiği, bu durumda, dava dışı temsilci ...’in dava konusu bonoyu, şirket yetkilisi olduğu dönemde keşide ettiği ve şirket adına attığı aval imzasının müdürün şirkete özen ve bağlılık yükümlülüğü ile bağdaşıp bağdaşmadığı, aval için kendisine verilmiş açık bir iznin veya icazetin bulunup bulunmadığı, davalının ... ve ... ile birlikte hareket edip etmediği hususları da araştırılmadan, aval işleminin şirket açısından bağlayıcı olup olmadığı da değerlendirilmeden eksik araştırma ile karar verilmesi hatalıdır.
 
 ## Sakarya BAM 7. HD 2025/688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139754800)
 
 Davacı vekili dava dilekçesinde özetle; davalının Körfez İcra Müdürlüğü 2018/1386 ve 2018/1387 esas sayılı dosyaları ile müvekkili aleyhine takip yaptığını, takibe konu iki adet bono ve çekin davalıdan alınan ancak teslimi yapılmayan iki parçada kullanılmak üzere toplam 60.072 ton akaryakıt karşılığında verildiğini, kambiyo senetlerinin malın tesliminde alınmak üzere verildiğini, malın teslim edilmediğini, davada BK 234/1 uyarınca muacceliyet şartının gerçekleşmediğini, müvekkilinin TBK 212/2 maddesi gereğince bu satım sözleşmesinde satıcının temerrüdü söz konusu olduğu için geri döndüğünü ve bu mal alımı ile ilgili verdiği para yerine geçen evraklarını geri istediğini, evrakların geri iadesi ya da iptali yine TBK 229/1maddesinde de bildirilmiş olan satın alım bedeli para - kıymetli evrakın geri iadesi gerektiğini, 62.072 tonluk akaryakıtın teslimine dair bir kayıt bulunmadığını beyan ederek; menfi tespit davasının kabulü ile Körfez İcra Dairesinin 2018/1386 esas ve 2018/1387 esas sayılı takiplerine konu evrakın iptali ile davacı tarafın davalı tarafa borçsuzluğunun tespitine, davalı taraf kötü niyetli ve ağır kusurlu olduğundan İİK gereğince %20'den aşağı olmamak üzere icra kötü
 niyet tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -55,11 +59,15 @@ Ancak davacılar vekili tarafından davanın hem ..., hem de Çiçek Nakliyat ..
 
 ## İstanbul BAM 17. HD 2025/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136851000)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE Dava, istirdat istemine ilişkindir. Dosya kapsamından, davalı sigorta şirketinin sigortalısına ödediği sigorta tazminatının rücuen tahsili için davacı aleyhine Antalya İcra Dairesi'nin ... Esas, ve ... Esas sayılı dosyalarında icra takibi başlattığı, takiplerin kesinleştiği, davacının 22.01.2020 tarihinde icra dosyası borcunu ödediği ve ödemeden itibaren bir yıllık hak düşürücü süre içinde ödediği paranın iadesini talep ettiği anlaşılmaktadır.İlk derece mahkemesi, davacının AVM yöneticisi olarak davalının sigortalısında su sızmasından meydana gelen hasardan sorumlu olduğu gerekçesiyle davanın reddine karar verilmiş, davacı vekili hükmü istinaf etmiştir. İstinaf konusu edilen uyuşmazlık; AVM'de bulunan işyerinde meydana gelen hasarda davacı AVM yöneticisinin sorumlu olup olmayacağı, zararın salt yapı malikinden tazmini gerekip gerekmediği hususunda toplanmaktadır. Davacı ... A.Ş ile dava dışı mal sahibi arasındaki sözleşme incelendiğinde;
 AVM'nin tüm yönetimini üstlenmesi için davacının görevlendirildiği; yönetim sözleşmesinde kararlaştırılan tüm hususlarda davacının AVM malikini temsile yetkili olduğu; bu kapsamda davacının, AVM'deki işyerleriyle ilgili olarak kiralama da dahil her tür sözleşmeleri yapma, AVM'nin bakımı- tamiri ve ilgili diğer yapım sözleşmelerinden doğan hakları kullanma, bu sözleşmelerden kaynaklanan görevleri ifa konusunda AVM maliki şirketi temsile yetkili olduğu görülmektedir.Anılan yönetim sözleşmesi ile, davaya konu hasarın meydana geldiği AVM'nin tüm yönetimini üstlenmiş olan, AVM gibi çok sayıda işletmeyi bünyesinde barındıran yapıyla ilgili yönetim işlerini profesyonel olarak yerine getiren ve bu iş karşılığında ücret alan davacının, temsil yetkisinin kapsamı ve kiraya verenin sorumluluğuna ilişkin hükümler gereği, davalının sigortalısının işyerinde meydana gelen hasarda husumet ehliyeti bulunmaktadır.
 Buna göre davalı sigorta şirketine sigortalı işyerinde su taşkını sonucu meydana gelen hasarda, davacı AVM yöneticisinin sorumlu tutulmasında isabetsizlik bulunmadığından, mahkemece davacının istirdat isteminin reddine karar verilmesinde yerindedir.Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 16. HD 2025/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103765000)
 
 GEREKÇE: Asıl dava menfi tespit ve çek istirdatı, birleşen dava sebepsiz zenginleşme hükümlerine göre istirdat talebine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmış, istinaf süresi geçtikten sonra sunulan dilekçe dikkate alınmamıştır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazlı şekilde davanın kabulüne karar verilmiştir. Karar, asıl ve birleşen davada davalı vekili tarafından istinaf edilmiştir. Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davacı tarafın asıl ve birleşen davalara konu çeklerdeki davacı şirket adına atılan imzaların şirket yetkilisine ait olmadığını ileri sürdüğü, davalı tarafça söz konusu çeklerin davacı şirketin hisse devrinden önce yetkilisi olan ... tarafından ciro edilerek davalı şirkete verildiği ve ...'in yetkisinin Bakırköy ...
 Noterliği'nin 22/01/2016 tarihli ve ... yevmiye nolu ve Marmara Ereğlisi Noterliği'nin 08/02/2016 tarihli ve ... yevmiye nolu vekaletnamesine dayandığının savunulduğu, TBK'nın 504/3. maddesi uyarınca vekilin vekaletnamesinde özel yetki bulunmadıkça kambiyo taahhüdünde bulunamayacağı, söz konusu vekaletnamelerde ...'in çek düzenleme yetkisi bulunmadığı, çek düzenleme yetkisi bulunmaması karşısında, çeklerin hisse devrinden önce veya sonra yapılmasının sonuca bir etkisinin bulunmadığı, ...'in şirket ortaklar kurulu kararı ile ticari mümessil ya da ticari vekil olarak atanmadığı, vekaletnamelerdeki sınırlı yetkiler dikkate alındığında ...'in ticari mümessil olduğunun kabulüne de imkan bulunmadığı, tanık beyanlarıyla ticari mümessil veya vekil olduğunun ispatlanamayacağını, bu nedenlerle usulüne uygun ciro bulunmadan asıl ve birleşen davaya konu çeklerin davalı tarafından tahsil edilmesi nedeniyle, ilk derece mahkemesince asıl ve birleşen davanın kabulüne karar verilmesinin yerinde olduğu, çekleri ciro eden ...'in davacı şirketi borçlandırma yetkisinin bulunmaması karşısında, ayrıca ceza davasının sonucunun beklenilmesine gerek olmadığı, adı geçen kişinin şirkete gayri resmi ortak olup
@@ -68,6 +76,8 @@ olmamasının da sonuca bir etkisi bulunmadığı, zira şirketi temsil yetkisi 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davada davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE 2-Asıl ve birleşen davanın davalısından alınması gereken toplam 19.434 …
 
 ## Adana BAM 9. HD 2024/2293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106435300)
 
 Davacılar vekili dava dilekçesi ile; TTK 395 maddesi uyarınca senetlerin kamu düzenine aykırılık nedeniyle batıl olduğunu, Ticaret Sicil Kayıtlarına göre senetlerin düzenlendiği tarihte davacı şirketin iki şirket müdürünün (çift) imzası ile temsil edilmesi gerektiğini, dava konusu senetlerde keşideci şirket kaşesi üzerinde şirket adına atılmış imza bulunduğunu, senetler bono (kambiyo senedi) vasfını taşımadığını, senetler bono vasfını taşımadığı için davacı ... adına atılan aval imzasının da sorumluluk doğurmayacağını, senetlerde bedelin nakden alındığı şeklinde kayıt olmasına karşılık davalı tarafın, ...’ın babası ...’ın şirketteki %35 payının devir bedeli olduğunu belirterek senetlerin hükmünü talil ettiğini, ...’ın davacı şirketteki paylarının devrine ilişkin ....
 
@@ -104,6 +114,8 @@ Yargıtay 11.Hukuk Dairesi'nin 25/11/2021 tarih .... Esas .... Karar sayılı il
 
 ## Sakarya BAM 7. HD 2024/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104638600)
+
 İlk derece mahkemesince; "... Davacının davasının KABULÜ ile, Sakarya 3.
 
 …
@@ -120,6 +132,8 @@ sürülebileceği anlaşılıp kabul edilmekle davacı şirketin Sakarya 3. İcr
 
 ## İzmir BAM 17. HD 2024/1676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075569900)
+
 6102 Sayılı TTK'nun 372. maddesine göre, şirket kaşesiyle birlikte atılan imzanın şirketi sorumlu kılabilmesi için, imzanın şirketi borç altına sokmaya yetkili kişiler tarafından atılması zorunludur. Ayrıca, 6102 Sayılı TTK.nun 778/2-e maddesi uyarınca bono hakkında da uygulanması gereken aynı kanunun 678.maddesi gereğince, "temsile yetkili olmadığı halde" temsilci sıfatıyla imza eden kişinin bonodan şahsen sorumlu olduğunun kabulü gerekir. Bu nedenle alacaklı, borçlu şirketi temsile yetkisi olmadığı halde şirket adına bono imzalayan yetkisiz kişi hakkında takip yapabilir.
 
 …
@@ -128,12 +142,16 @@ sürülebileceği anlaşılıp kabul edilmekle davacı şirketin Sakarya 3. İcr
 
 ## İstanbul BAM 16. HD 2024/1539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074260000)
+
 GEREKÇE: İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davanın konusu, İİK'nın 72. maddesine göre açılan menfi tespit davasıdır.İlk derece mahkemesince davanın kabulüne karar verilmiştir. Verilen karar davalı vekilince istinaf edilmiştir.Uyuşmazlık; takibe konu edilen bonolarda bulunan davacı imzalarının her ikisinin de dava dışı borçlu....Şti. temsilcisi sıfatıyla ve şirketi bağlayacak şekilde mi atıldığı, yoksa imzalardan birinin davacıyı aval veren sıfatıyla bağlayıp bağlamayacağının tespitinden kaynaklanmıştır. ..., 6102 sayılı TTK'nın 700 ve devamı maddelerinde düzenlenmiş olup, anılan Yasanın 701/3. maddesi uyarınca muhatabın veya düzenleyenin imzaları hariç olmak üzere poliçenin yüzüne atılan her imza aval şerhi sayılır.
 Somut olayda keşideci tüzel kişi olup bonoda şirket kaşesi üzerine atılmış iki imza olduğu, açığa atılmış imza olmadığı dava konusu bonoları imzalayan kişi aynı zamanda bonolarda keşideci olarak görülen şirketin yetkili temsilcisi olup, senetleri şirket kaşesi üzerine keşideci sıfatıyla tek imza atmak suretiyle düzenlemesi mümkün iken şirketin unvanının üzerine iki imza atmak suretiyle imzalaması bonolardaki imzaların birini kendisi adına aval veren sıfatıyla imzaladığının, diğerinin ise yetkilisi olduğu şirketi keşideci sıfatıyla imzaladığını göstermez Bu durumda davacı hakkında icra takip dosyasında borçlu olmadığının tespitine yönelik ilk derece mahkemesince davanın kabulü kararının yerinde olduğu icra dosyasında 25/01/2021 tarihli tutanakta davacının ''taşınmaz satıldığında borcumu ödeyecektim '' beyanı açılan bu davada tartışılması gereken husus olmadığı kanaatiyle, davalı vekilinin istinaf başvurusunun reddine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/1189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061799800)
 
 Davalı vekili cevap dilekçesinde özetle; davacı şirket yetkilisi olan ... her ne kadar şirketi devraldığını iddia etmiş ise de ...'a ait olan ... San. ve Tic.
 
@@ -152,6 +170,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2020/42 Esas - 2021/222
 
 ## İstanbul BAM 44. HD 2024/941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031435200)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; davalı ... yönünden davanın reddine, Davalı ... Ürünleri...
 
 …
@@ -165,11 +185,15 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 44. HD 2024/855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048391500)
+
 MUHALEFET ŞERHİ; Müflisin tasarruf yetkisinin kısıtlanmış olması (İİK.'nın m.191), müflisin iflas masasına giren mal ve haklarına ilişkin davaları takip etme yetkisini de etkiler. Müflis, nasıl iflasın açılması ile hak ehliyetini kaybetmiyorsa, dava ehliyetini de kaybetmez. Ancak müflisin masa malları üzerindeki tasarruf yetkisi kısıtlandığından, masa ile ilgili davalar hakkındaki dava takip yetkisi (ve taraf sıfatı), artık müflise değil, iflas idaresine aittir. Adi tasfiyede İİK.'nın 226-229 maddeleri gereği iflas masasını temsil yetkisi iflas idare memurlarına, şayet basit tasfiye (İİK.'nın m. 218) usulü benimsenmişse, bu temsil yetkisi İflas Müdürlüğüne (İflas Dairesine) aittir.Bir vakıayı ispat yükü kendisine düşen taraf o vakıayı başka delillerle ispat edemediği takdirde diğer tarafa yemin teklif edebilir. Ancak ispat yükü kendisine düşen taraf bütün delillerle iddiasını veya savunmasını ispatlamaya çalışıp bunu başaramadığı takdirde son çare olarak yemin deliline başvurur (Prof. Dr. Baki Kuru, Hukuk Muhakemeleri Usulü, 2001, İstanbul, 6.baskı, cilt III, sh.2493).
 Öte yandan, HMK'nın 232/2. maddesi uyarınca tüzel kişiye teklif edilen yemin, tüzel kişinin yetkili organı tarafından eda edilir. Bu temsilci, yemin konusu işlemin yapıldığı tarihteki değil, yemin teklif edildiği zamandaki temsilcidir. Ayrıca, birlikte temsil söz konusu olduğu takdirde yeminin bağlayıcı olabilmesi için birlikte temsile yetkili kişilerin tamamının da yemin etmesi zorunludur. İflas masasının taraf olduğu davalarda ise yemin, müflis tarafından değil, iflas idaresi tarafından eda edilir. (Prof. Dr. Baki Kuru, Hukuk Muhakemeleri Usulü, 2001, İstanbul, 6. baskı, cilt III, sh.2546; İcra İflas Hukuku El Kitabı, 2013, Ankara 2. baskı, sh 1304).
 Açıklanan neden ile, davalıların yemin edilemeyeceğine dair istinaf isteminin yerinde olmadığı, eylemin suç teşkil ettiği ileri sürülmüş ise de, temeldeki ilişkinin alacak ilişkisi olduğu ve vergiyi doğuran olay değil ticari ilişkiden kaynaklı bir alacak olması nedeniyle yemin teklifinin mümkün olduğu, dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, ilk derece mahkemesi kararında davanın esasıyla ilgili tarafların gösterdiği hükme etki edecek tüm delillerin toplandığı, kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, kararın usul ve yasaya uygun olduğu anlaşıldığından davalı vekillerinin yerinde bulunmayan istinaf başvurusunun ayrı ayrı esastan reddine karar verilmesi görüşünde olduğumdan Sayın çoğunluğun görüşüne katılmıyorum.
 
 ## İzmir BAM 11. HD 2024/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003269700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacı ...
 

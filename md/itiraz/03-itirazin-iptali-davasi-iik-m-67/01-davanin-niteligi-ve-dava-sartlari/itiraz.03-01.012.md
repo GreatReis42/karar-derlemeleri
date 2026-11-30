@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039086700)
+
 Dava; davacı ile davalı şirket arasında akdedilen bayilik sözleşmesinden kaynaklanan alacağın asıl borçlu ile müteselsil kefil olan davalılardan tahsili, ipotek veren davalılar bakımından ise ipotek limiti tutarında alacağın tahsili için ipoteğin paraya çevrilmesi yolu ile ilamlı takip yapılmasına karar verilmesi istemine ilişkindir.
 
 …
@@ -64,6 +66,8 @@ Davacılar vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024138100)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; İİK.nun 67. maddesi hükmüne dayalı olarak açılmış olup, yapılan ilamsız icra takibine karşı davalının vaki itirazının iptali ve icra inkar tazminatı ile sorumlu tutulması istemine ilişkindir.Tarafların bildirdiği deliller toplanmıştır. İstanbul ...
 
 …
@@ -83,6 +87,8 @@ Uyulan Yargıtay bozma ilamı ve yukarıda açıklanan gerekçelerle ilk derece 
 HÜKÜM: Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2024/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033378600)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı tarafın dava dilekçesindeki iddialarını kabul etmediklerini, davacı tarafın dava dilekçesindeki beyanlarının tamamı gerçek dışı olup haksız ve hukuki dayanaktan yoksun olduğunu, öncelikle kaza yapan müvekkilinin olmadığını, kazayı yapan kişinin müvekkilimin aracı kiralayan üçüncü şahıs ... olduğunu, müvekkilim rent a car işi ile uğraştığını, bu kapsamda müvekkili tarafından kazaya karışan araç ekte sunmuş kira sözleşmesinden de anlaşılacağı üzere üçüncü şahıs ...'a kiraya verildiğini ve bu kapsamda söz konusu aracın kiralandığı Emniyet Genel müdürlüğüne bildirildiğini, Emniyet Genel Müdürlüğü tarafından bu kayıtlar istenildiğinde müvekkilimin kaza anında aracı kullanmadığı görüleceğini, bu nedenlerle davanın reddini istemiştir.
 
@@ -105,6 +111,8 @@ Hal böyle olunca, mahkemece davalı aracının kaza tarihinde ZMMS poliçesi il
 Eskişehir Asliye Ticaret Mahkemesi'nin 18/11/2021 tarih ve 2021/236 Esas 2021/1000 Karar sayılı kararının HMK'nın 353/(1).b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010088600)
 
 Davalı vekili cevap dilekçesi ile, davacı tarafın dava dilekçesinde belirttiği alacağı için İzmir 26.
 
@@ -144,6 +152,8 @@ Somut olayda da, icra takibine dayanak alacağın yukarıda bahsedilen sözleşm
 
 ## İstanbul BAM 13. HD 2024/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009878200)
+
 Davalı vekili cevap dilekçesinde özetle; Müvekkili ile davacı arasında sözleşme ve ek protokolün akdedildiği, sözleşmenin 4.1 nolu maddesinde, sunulacak hizmetlerin, şişe ve palet bazındaki birim fiyatlarının tespit edildiğini, müvekkilinin sözleşme şartlarına göre bedelleri muntazaman ödediğini, davacı şirketin 2013 Eylül ayında kapasite artırımına yönelik, müvekkiline yeni teklif sunduğunu, bu teklife göre ürün miktarının, 60 paletten 400 palete çıkarılacağını, davacı şirketin, sevk edilen mal miktarının artması sebebiyle elleçme bedelini depolama bedeline dahil edeceğini, söz konusu teklife göre en az 400 palet mal üzerinden sunulan teklife göre;
 Depolama(400 palet) ve sevkiyat elleçme 11.520,00-TL/aylık, Depolanacak ürün 400 paletten fazla ise 0,62-TL palet/günlük, Tek etiketleme 0,06-TL/şişe, şeklinde düzenlendiğini, Müvekkilinin bu teklifi imzaladığını fakat davacı şirket yetkilisinin yurt dışında olduğu görüşme sırasında belirtilerek, yurt dışından dönünce sözleşmeyi imzalayacağının belirtildiği, fakat sözleşmenin geçerli olduğunun belirtildiği, davacı şirketin anlaşılan fiyat teklifi sonrasında düzenlediği faturalarda depolama ücretinin, fiyat teklifinde ilettikleri üzere 400 palet üzerinden düzenlediği, bu durumun dava dilekçesi ekinde sunulan faturalara ilişkin hesaplamanın nasıl yapıldığını gösteren evraklardan da anlaşıldığı, davacı tarafın mal kabul palet üzerinden fiyatlandırma yapması gerekirken, mal kabul elleçme üzerinden faturalandırma yapmasının hukuka aykırı olduğu, faturaların usule uygun tebliğ edilmediği, bu nedenle icra inkar tazminatı ve faiz talep edilemeyeceği, davacı tarafın hapis hakkını kullanamayacağı, müvekkilinin fazla hesap edilen sevkiyat faturalarından takas mahsup talebinin olduğu, ayrıca 17.
 
@@ -164,6 +174,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların
 
 ## İstanbul BAM 43. HD 2024/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024843100)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla yapılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -179,6 +191,8 @@ Maddesine göre, para veya teminat borcu için takip hususunda Hukuk Usulü Muha
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2024/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005321900)
 
 Davalı tarafın cevap beyanında bulunmadığı görüldü.
 

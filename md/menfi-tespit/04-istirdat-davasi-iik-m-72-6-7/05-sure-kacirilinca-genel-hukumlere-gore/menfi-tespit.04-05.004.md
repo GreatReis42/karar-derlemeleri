@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2016/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158350300)
+
 Davacı vekili, %100 hissesi davalıya ait 20 ayrı dağıtım şirketinden biri olan müvekkilinin bilahare hisselerinin devri suretiyle özelleştirildiğini, davalının inceleme ve soruşturma raporuna dayanarak müvekkilinden 6.334.370,58 TL'nin ödenmesini istediğini, dava hakları saklı tutularak 4.564.166,67 TL tutarındaki ana paranın 25.03.2014 tarihinde davalı hesaplarına gönderildiğini, ancak şirketin aktifinde yer alan bir malın zaten şirketin değerini yükselttiğini, aktifte yer alan malların özelleştirilecek şirketle birlikte alıcıya verilmesinin özelleştirmeyi yapan idareye haksız kazanç sağlayacağını ileri sürerek 4.564.166,67 TL'nin 25.03.2014 tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili, ihale şartnameleri ve sözleşme taslaklarında EÜAŞ ve bağlı şirketleri ile T ve Ta olan borçların T'a aktarılacağının belirtildiğini, bu bakımdan devre esas bilanço tarihinde ve söz konusu bilançoya göre davacı banka hesaplarında mevcudiyeti anlaşılan 7.511.000 TL'nin aynı tarihlerde enerji KİT'lerine olan borcun ödenmesinde, böylelikle devredilecek borç miktarının azaltılmasında kullanılması imkânı varken bu yola gidilmeyerek söz konusu tutarların repo yapılmasının yükümlülüğün gereğine aykırı bir işlem mahiyeti taşıdığını savunarak davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2015/16660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147219200)
+
 Mahkemece; 22.775,33 TL açısından davacının davasının kabulü ile davalı yanın icra dosyasına itirazının iptaline, takibe konu kabul edilen miktardan likit olan 8.000 TL açısından talebin kabulü ile davalının %40 icra inkar tazminat ödemesine, kalan kısım likit olmadığından bu kısım açısından icra-inkar tazminatının reddine karar verilmiş, hüküm; davalı tarafından temyiz edilmiştir.
 
 …
@@ -48,6 +52,8 @@ Dava; adi yazılı gayrimenkul satış sözleşmesi gereğince ödenen kaporanı
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2015/15286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193181400)
 
 Davalı ..., davaya cevap vermemiştir.
 
@@ -62,6 +68,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 3. HD 2015/14698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149429900)
+
 Davacı Karşıyaka 2.Asliye Hukuk Mahkemesinin 2013/119 E.sayılı davada; davalı ile nişanlandıklarını ancak davalının haksız yere nişanı bozduğunu iddia ederek, davalıya verdiği nişan hediyeleri ile davalı ve ailesi için yaptığı masrafların iadesini ve manevi tazminatın tahsilini talep ve dava etmiş, mahkemece 30.01.2014 tarihli duruşmada ''Davacının toplam değeri 8.115 TL olan C.K. için kolye ve çeyiz seti, üst çene diş yapımı, alt çene diş yapımı, cep telefonu faturası, bisiklet, kontör, Y. Ç. adına Vakıfbank'a ödenen para, 6 aylık okul servis ücreti ve elden verilen nakit para için açtığı davanın bu davadan ayrılmasına, ayrı bir esasa kaydına'' karar verilmiştir.
 
 Tefrik edilerek Karşıyaka 4.Aile Mahkemesinin 2014/127 esasına kaydedilen davada mahkemece; davacının taleplerinin BK'dan kaynaklanan istirdat olmadığı taktirde alacak talebinden ibaret olup, talep edilen eşyaların TMK'nun 122.maddesinde belirtilen nişan hediyeleri kapsamında olmadığı, davanın sebepsiz zenginleşme hükümleri çerçevesinde çözümlenmesi gerektiği ve davaya bakma görevinin Asliye Hukuk Mahkemesinde olduğundan bahisle görevsizlik karar verilmiş, hüküm taraflarca temyiz edilmeyerek, 26.03.2014 tarihinde kesinleşmiştir.
@@ -72,6 +80,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 10. HD 2015/12584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170960900)
+
 Yapılan açıklamalar çerçevesinde eldeki davada; Dairemizin bozma kararı verdiği mahkeme kararı uyarınca Güvence Hesabının yaptığı poliçe limiti ve faiz ödemesi davacı Kurum yönünden sebepsiz zenginleşme yaratmış olup, ödeme yapanın istirdat imkanı vardır. Davacı Kuruma yaptığı ödeme nedeniyle Güvence Hesabının uğradığı zararı karşılayan davalı .... yönünden eldeki davaya konu Kurum zararı açısından poliçe limiti kapsamında sorumluluk sona ermez. Ancak davaya konu işkazası sonucu vefat eden haksahiplerine poliçe limiti kapsamında dava açılmadan önce yaptığı ödeme miktarı olan 44.785,84 TL. kadar sorumluluğu sona erer ve buna göre poliçe limiti olan 57.500,00 TL. - 44.785,84 TL.=12.714,16 TL. bakiye poliçe limiti üzerinden tazmin sorumluluğu devam eder. Davaya konu işkazasında murislerinin % 100 kusurlu olduğu belirlenen diğer davalılar ise Kurumun tüm zararından sorumludur.
 
 …
@@ -80,9 +90,13 @@ SONUÇ : Temyiz edilen hükmün yukarda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2015/8763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397048000)
+
 Somut olayda, davacının, alacaklısı ... olan 27.05.2011 tanzim, 20.06.2011 vade tarihli 38.100,00.-TL bedelli senedin borçlusu olmadığı halde davacının ödediği bu bedelin sebepsiz zenginleşme hükümlerine göre iadesi istemine ilişkindir. Taraflar arasında uyuşmazlık kambiyo senedinden kaynaklanmayıp sebepsiz zenginleşme nedeniyle istirdat talep edildiğinden ve temel ilişki sözleşme ilişkisi olup, uyuşmazlığın asliye hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 10. HD 2015/8072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404873400)
 
 Uyuşmazlık, murisin vefatından sonra çekilen yaşlılık aylığının yersiz olarak ödendiğinden bahisle istirdatı istemi için yapılan icra takibine vaki itirazın iptali istemine ilişkin olup, davanın, somut olayın özelliğine göre, sebepsiz zenginleşme ya da haksız fiilden kaynaklandığı kabul edilebilir. Bu hukuki sebeplerden herhangi birine dayanılması imkan dahilinde olup, bu durumda hakların yarışmasından (telahukundan) bahsedilir ( Andreas von Tuhr, Borçlar Hukukunun Umumi Kısmı, C.Edege Çevirisi 1983, Sahife 452 ve 453;, Dr. S.Reisoğlu Sebepsiz İktisap Davasının Genel Şartlan 1961 sahife 42 ve sonrası, Fikret Eren.; Borçlar Hukuku Genel Hükümler, C. III, 4. B., ...,1994, sayfa 14).
 
@@ -91,6 +105,8 @@ Uyuşmazlık, murisin vefatından sonra çekilen yaşlılık aylığının yersi
 SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığı'nın temyiz itirazlarının kabulü ile hüküm HMK'nın 363. maddesi gereğince sonuca etkili olmamak kaydıyla kanun yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/7544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192281700)
 
 Davacı vekili, dava dışı ...'nın müvekkili şirketin kurucusu olduğunu, şirketi temsil yetkisinin şirket müdürü olan ...'da bulunduğunu, ...'nın psikolojik sorunlar yaşaması nedeniyle bedelsiz birçok çek ve senet düzenleyerek muhataplara verdiğini, düzenlediği çeklerin bir kısmının hatır çeki olduğunu, dava konusu çekteki keşideci imzasının şirket yetkilisine ait olmadığını, söz konusu çekin davalıya hatır çeki olarak verildiği, çekin hatır çeki olarak alındığına,bedelini bizzat kendisinin ödeyeceğine ilişkin davalının yazılı beyanının bulunduğunu, bu beyana rağmen dava konusu çek bedelinin müvekkil şirketin hesabından 15/09/2009 tarihinde çekilmesi üzerine davalı hakkında başlatılan icra takibine itiraz edildiğini iddia ederek, itirazın iptali ile takibin kaldığı yerden devamı ile davalının %40 oranında icra inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
@@ -104,9 +120,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 6. HD 2015/5307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149637300)
+
 İnceleme konusu karar, sebepsiz zenginleşmeye dayalı istirdat istemine ilişkindir. Bu durumda Yargıtay Birinci Başkanlık Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 3. Hukuk Dairesi Başkanlığı'nın görevi içine girmektedir.
 
 ## Yargıtay 12. HD 2015/4772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105718000)
 
 Somut olayda ise icra dairesinden iade isteminde bulunan belediye icra takibinin borçlusu olmayıp takipte taraf olmayan 3. kişi olduğundan anılan maddeye dayalı olarak iade talebinde bulunamaz. Üçüncü kişi tarafından yanlışlıkla yapıldığı iddia edilen bu paranın iadesi yargılamayı gerektirdiğinden ancak adı geçen tarafından açılacak bir istirdat ya da sebepsiz zenginleşme davasında ileri sürülebilir.
 
@@ -115,6 +135,8 @@ Somut olayda ise icra dairesinden iade isteminde bulunan belediye icra takibinin
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2015/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203045000)
 
 Davacı vekili, müvekkilinin davalı ...'un tavsiyesi üzerine davalı kooperatiften iki ortaklık hissesi devraldığını ve bedeli olan 185.000,00 TL'yi davalı kooperatifin yöneticisi olan diğer davalılara ödediğini, yönetim kurulunun 20.04.2007 tarihli kararı ile ortaklığa kabul edildiğini, ortaklığa konu daireleri talep ettiğini, ancak kooperatifin bunu kabul etmemesi üzerine davalı ...'la görüşerek hisseleri devredip ödediği bedel için bono alıp bunları tahsil için takibe geçtiğini, ... tarafından açılan menfi tespit davasının kabul edildiğini, red kısmında müvekkilinin hisseleri devretmediğinin vurgulandığını ileri sürerek, müvekkilinin kooperatif üyesi olduğunun tespiti ile tesciline, tapuların davalı adına olması halinde tapu iptali ve tesciline, aksi halde rayiç değerin tahsilini talep ve dava etmiştir.
 
@@ -130,13 +152,19 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, davacı vekilinin di�
 
 ## Yargıtay 12. HD 2014/24439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86734800)
+
 İnceleme konusu karar, istirdat (sebepsiz zenginleşmeden kaynaklanan) talebine ilişkin olup, yukarıda sözü edilen Yargıtay Büyük Genel Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 3. Hukuk Dairesinin görevi içine girmektedir.
 
 ## Yargıtay 7. HD 2014/14179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/334090900)
+
 İnceleme konusu karar, sebepsiz zenginleşmeden kaynaklanan istirdat istemine ilişkin olup, belirgin şekilde Yargıtay Büyük Genel Kurulu kararı gereği Dairemizin inceleme kapsamı dışında bulunmakta ve niteliği bakımından Yargıtay (3). Hukuk Dairesinin işbölümü alanı içine girmektedir.
 
 ## Yargıtay 3. HD 2014/10039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88460800)
 
 Davacı vekili dava dilekçesinde; davalıya, Bakırköy Sağlık Grup Başkanlığına bağlı sağlık ocağında görevli olduğu sırada; hem çalıştığı kurumdan hem de kadrosunun bulunduğu hastahaneden döner sermaye ödenmek suretiyle fazla ödeme yapıldığının tespit edildiğini, ihtara rağmen davalının haksız iktisap ettiği bedeli iade etmekten imtina ettiğini belirterek; fazlaya ilişkin hakları saklı tutarak fazla ödenen 11.103,51 TL'nin temerrüt tarihinde itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, 29.01.2009 tarihli ıslah dilekçesiyle talebini 14.128,89 TL'ye yükseltmiştir.
 
@@ -152,6 +180,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 5. HD 2014/8406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/96613400)
+
 Mahkemece davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
 
 …
@@ -165,6 +195,8 @@ Bu haliyle eldeki dava, sebepsiz zenginleşme hukuksal nedenine dayalı olup İc
 Davacı idare vekilinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/7627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88567500)
 
 Davacı vekili dava dilekçesinde; müvekkillerinin murisi Emin ..i'nin davalıya ait Yıldızhan mah. .. ada. parsel sayılı taşınmaz üzerinde bulunan 2 dükkanı haricen satın aldığını, bu dükkanlardan bir tanesinin 1989 yılında 4.600.00,00 TL'ye ikincisini ise 1993 yılında 8.000.000,00 TL'ye davalı tarafından haricen müvekkillerinin murisi Emin ..i'ye satıldığını, parasını da aldığını, murisin hayatta iken tapuyu almak için uzun uğraşlar verdiğini, davalının her seferinde bahaneler uydurarak kat mülkiyeti tesis edip sattığı dükkanların tapusunu vermediğini, davalının ne taşınmazların tapusunu ne de bedelini ödemeye yanaşmadığını, şimdi ise Milli Eğitim Müdürlüğünce taşınmazın kamulaştırılarak okul bahçesine katılacağının öğrenildiğini, taşınmazların bu günkü değerinin 40.000,00 TL olduğunu ileri sürerek fazlaya ilişkin haklarını saklı tutarak 8.000 TL'nin (ıslahla 29.419 TL'nin) dava tarihinden itibaren işleyecek ticari faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
@@ -182,6 +214,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 23. HD 2014/7279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119449000)
+
 Davacı vekili, müvekkilinin kooperatifin kurucusu ve eski yöneticisi olduğunu, kooperatifin şikayeti üzerine ağır ceza mahkemesinde yargılandığını, bu sırada alınan bilirkişi raporunda müvekkilinin kooperatif hisselerinin karşılığı olarak davalıdan 4.781,64 TL alacaklı olduğunun tespit edildiğini ve buna göre kurulan hükmün de kesinleştiğini, bu miktarın tahsili için başlattıkları takibe davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile %40'dan az olmamak üzere inkâr tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, davaya cevap vermemiştir.
@@ -196,9 +230,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2014/5778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120187400)
+
 Yargıtay Büyük Genel Kurulu'nun 24.01.2014 tarih ve 2014/1 sayılı Kararı'nın dayanağı olan 2797 sayılı Yargıtay Yasası'nın 14. maddesini değiştiren 6110 sayılı Yasa'nın 8. maddesinde, daireler arası iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirmenin esas alınacağı öngörülmüştür. Mahkemenin nitelendirmesine göre, uyuşmazlık; sebepsiz zenginleşme nedenine dayalı olarak istirdat istemine ilişkin olup, taraflar arasında kooperatif hukuku hükümlerinin uygulanmasını gerektirir çekişme bulunmadığından, hükmün temyiz incelemesi Dairemizin görevi dışındadır.
 
 ## Yargıtay 8. HD 2014/5262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98636600)
 
 İİK'nun 40. maddesi gereğince bir ilamın nakzı icra muamelelerini olduğu yerde durdurur. Bu nedenle borçlunun maaşından haciz nedeniyle kesintilere devam edilmesi takibin devamı mahiyetinde olduğundan , haciz baki kalmak koşuluyla maaş kesintilerinin durdurulmasına karar verilmesi gerekir. Ancak, icra takibinin durmuş olması önceden yapılan kesintileri hükümsüz kılmaz. Zira takibin durdurulması karar tarihi itibariyle hüküm ifade eder. Önceden yapılan kesintiler ve ödemeler genel hukuk mahkemelerinde açılacak istirdat ya da sebepsiz zenginleşme davalarının konusu olabilecektir.
 
@@ -210,6 +248,8 @@ SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararın�
 
 ## Yargıtay 3. HD 2014/1793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87993900)
+
 Davada; davalının maaşından kesilmesi gereken iştirakçi payının sehven ödenmesi suretiyle davalıya toplam 13.610,24 TL yersiz ödeme yapıldığı belirtilerek, fazla ödenen paranın sebepsiz zenginleşme hükümleri gereğince istirdatına karar verilmesi talep edilmiştir.
 
 …
@@ -218,7 +258,9 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 11. HD 2013/23086 K.
 
-Davalı vekili, davacı şirket ile müvekkili banka arasında akdedilen kredi sözleşmesi gereği kullandırılan kredinin geri ödenmesinde borçluların temerrüde düşmesi üzerine, Reyhanlı İcra Müdürlüğü'nün 2007/147 Esas sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla başlatılan takip konusu borcu 36 taksitte yapılandırıldığını ve borcun 07/06/2010 tarihi itibariyle ana para faizleriyle birlikte tasfiye edildiğini, kredinin teminatı olan söz konusu taşınmazın ipotek borçlusu ve eski malik ... adına tescil edilmesinin sebebinin, davacı Beyazıt Bal'ın 07/06/2010 tarihli ibra ve muvafakatnamesi olduğunu savunarak davanın reddini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572872700)
+
+Davalı vekili, davacı şirket ile müvekkili banka arasında akdedilen kredi sözleşmesi gereği kullandırılan kredinin geri ödenmesinde borçluların temerrüde düşmesi üzerine, Reyhanlı İcra Müdürlüğü'nün 2007/147 Esas sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla başlatılan takip konusu borcu 36 taksitte yapılandırıldığını ve borcun 07/06/2010 tarihi itibariyle ana para faizleriyle birlikte tasfiye edildiğini, kredinin teminatı olan söz konusu taşınmazın ipotek borçlusu ve eski malik ... adına tescil edilmesinin sebebinin, davacı ...'ın 07/06/2010 tarihli ibra ve muvafakatnamesi olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; 1762 parsel 2 nolu bağımsız bölümde kayıtlı taşınmazın dava dışı ...'dan cebri satış ile davalı-alacaklı Türkiye Halkbankası A.Ş'ye intikal etmesi sonrasında malik bankanın mülkiyet hakkı bağlamında taşınmazı dava dışı ...'ya belirli bir bedel karşılığında satmasında hukuka aykırı bir durum bulunmadığı, davacı vekilinin müvekkilinin banka ile taşınmazın satışının kendi üzerine geçirileceği yönünde anlaşma yaptıkları iddialarını da ispat edemeyişi karşısında dava konusu taşınmaz üzerinde hak talep edemeyeceği, bu anlamda tarafların akdettikleri taşınmaz satış sözleşmesine istinaden satıcı banka tarafından alınan 15.000,00 TL bedelde davacı tarafın talep edebileceği herhangi bir hak bulunmadığı, sebepsiz zenginleşme koşullarının da dava konusu olay için gerçeklemediği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -232,6 +274,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2013/14639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/284924800)
+
 Dava, yargılamanın yenilenmesi ve istirdat istemine ilişkindir.
 
 …
@@ -243,6 +287,8 @@ Dava, yargılamanın yenilenmesi ve istirdat istemine ilişkindir.
 SONUÇ: HUMK’un 440-442 maddeleri gereğince karar düzeltme isteminin kabulüne, Dairemizin 01/04/2013 tarih ... karar sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2013/9089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569637100)
 
 Davalı ... Ltd.
 
@@ -257,6 +303,8 @@ Bu durumda mahkemece davacının talebinin İİK'nun 72. maddesinde düzenlenen 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/8967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53074000)
 
 İİK. nun 361. maddesi gereğince icra dairelerince borçludan fazla para tahsil olunarak alacaklıya verildiği yahut yanlışlıkla bir tarafa para tediye olunduğu hesap neticesinde anlaşılırsa verilen para ayrıca hükme hacet kalmaksızın o kimseden geri alınır. Ancak, İİK. nun 361.maddesi hükmünün uygulanabilmesi için icra dairesince borçludan fazla para tahsil edilmiş olması ya da yanlışlıkla ödeme yapılmış olması gerekmektedir. Somut olayda ise borçluya yapılan fazla bir ödeme bulunmadığı gibi yapılan kesintiler haciz kararına dayandığından yanlış bir ödeme de değildir. Haczin sonradan kaldırılmış olması önceden yapılan kesintileri hükümsüz kılmaz. Zira haczin kaldırılması karar tarihi itibariyle hüküm ifade eder. Önceden yapılan kesintiler ve ödemeler genel hukuk mahkemelerinde açılacak istirdat ya da sebepsiz zenginleşme davalarının konusu olabilecektir.
 

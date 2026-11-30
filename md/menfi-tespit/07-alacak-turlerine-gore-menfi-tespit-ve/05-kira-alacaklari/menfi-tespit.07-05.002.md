@@ -73,6 +73,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2025/12717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186065600)
+
 Davalılar ... ve ... vekilleri cevap dilekçelerinde; mahkemenin görevsiz olduğunu, dava konusu iddiaların ticari anlamda alacak iddiası olup davacı tarafın arabuluculuk müessesesine başvurmadan dava açmış olması nedeniyle dava şartı bulunmadığını, davacı kurumun dava açmakta hukuki yararı olmadığını, davacının % 20'den aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -86,9 +88,13 @@ Asıl ve birleşen davada davacı vekilinin tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 11. HD 2025/6760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179380500)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusunun kira alacağının tahsiline yönelik başlatılan icra takibinden dolayı İİK'nın 89/3 haciz ihbarnamesine dayalı menfi tespit davası olduğu anlaşılmıştır.
 
 ## Yargıtay 3. HD 2025/6207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207259500)
 
 Davacı vekili; taraflar arasında imzalanan 22.07.2014 tarihli Otoyol Hizmet Tesislerinin Projelendirilmesi, Yapımı, Bakımı, İşletilmesi ve Devri İşine Ait Sözleşme uyarınca, 130.327.291,00 TL yatırım bedeli ile sözleşme konusu proje tamamlanarak ".....” adlı (....) ile iki adet akaryakıt istasyonu inşa edildiğini, davacının sözleşmeden kaynaklanan tüm yükümlülüklerini 2020 yılının Mart ayına kadar eksiksiz yerine getirdiğini, 2020 yılı için 01.01.2020 tarihinde 3 aylık toplam kira bedeli olarak 2.935.450,00 TL ödendiğini, 01.04.2020 tarihinden itibaren 3 aylık kira bedelinin 2.935.450,00 TL olduğunu, 01.04.2020 tarihinden itibaren davalı Kuruma ödemesi gereken kira bedellerinin pandemi ve maddi imkansızlıklardan dolayı ödenemediğini, kira alınması durumunda davacının ticari hayatının sarsılacağını, şirketin aşırı ifa güçlüğü çektiğini ileri sürerek; pandeminin başladığı 16.03.2020 tarihinden dava tarihine kadar sözleşmenin yeni şartlara göre uyarlanarak birikmiş kira bedellerinden tamamen veya kısmen borçlu olunmadığının tespitine, 01.01.2020 tarihinden itibaren davalıya her 3 ayda bir ödenmesi gereken 2.935.450,00 TL kira bedelinin, pandemi nedeniyle 16.03.2020 tarihinden itibaren
 pandemi koşullarının sona erdiği tarihe kadar uygulanmak üzere tamamen kaldırılmasına, aksi takdirde şirketin hiçbir kusuru olmadığı ve uğramış olduğu zararın büyüklüğü hak ve nesafet kuralları kapsamında değerlendirilerek, kira bedelinden en az % 90 oranında indirim yapılması ve 3 ayda bir ödenmesi gereken kira bedelinin 16.03.2020 tarihinden itibaren en fazla 293.545,00 TL olarak belirlenmesine, kira bedelinin 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 138. maddesi gereğince yeniden uyarlanmasına, 16.03.2020 tarihinden dava tarihine karar birikmiş kira borcu yönünden sözleşmenin uyarlanması ile tamamen veya kısmen borçlu olunmadığının tespitine karar verilmesini talep etmiştir.
@@ -107,6 +113,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/5419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186926600)
+
 Davalı vekili cevap dilekçesinde; davacı gerçek kişilerin hem kefil hem de aval veren olduğunu, aynı zamanda ipotek verildiğini, davacıların süresinde kira borçlarını ödememesi nedeniyle sözleşmenin feshedildiğini, malların da iade alındığını, bu konuda davacıların beyan ve ibraname verdiğini, 6 adet kiranın geciktirildiğini, kiralanan makinelerin 13 tane olup sadece dördünün satıldığını ve borca mahsup edildiğini, takipten sonra diğerlerinin de satıldığını, tüm satış bedellerinin borca mahsup edildiğini, icra müdürlüğüne de bildirilip harçlarının ödendiğini, müvekkili şirket çalışanı ile davacıların konuşmasının müvekkilini bağlamadığını, ipoteğin paraya çevrilmesine ilişkin takibin iptali için dava açıldığını, kefil olan davacıların şirket ortağı sıfatını taşıdıklarını ve kefaletlerinin geçerli olduğunu savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -121,6 +129,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vek
 
 ## Yargıtay 11. HD 2025/4925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178011100)
+
 Davacı vekili dava dilekçesinde, H. ... ... ve ... ... adi ortaklığı ile davalı arasında 25.02.2013 tarihli sözleşme ile pamuk hasat makinasının finansal kiralama yoluyla kiralandığını, sözleşmeye teminat olarak ... ... ve müvekkilinin 117.160,92 USD için kefil olduğunu, ayrıca ... ... teminatıyla Hatay'daki bir meskenin ipotek edildiğini, bu hususların sözleşmenin özel şartlar bölümünde yer aldığını, ... ... ölümüne kadar sözleşmeye bağlı kalındığını, ölüm sonrası müvekkilinin ödemelere devam etmek zorunda kaldığını, bunun başlıca sebebinin murise hayat sigortası yapılmamış olması olduğunu, sigorta yapılmış olsaydı müvekkilinin borç yükümlülüğü olmayacağını, hayat sigortası yapılmamasının davalının kusurundan kaynaklandığını ve bu nedenle müvekkilinin zarara uğradığını ileri sürerek borcun kalan kısmının ödenmemesine, ödemelerin durdurulmasına yönelik ihtiyati tedbir kararı tesisine, ekipmanlar üzerindeki rehin ve diğer hakların kaldırılmasına, ipoteğin fek edilmesine ve murisin ölümünden itibaren yapılan ödemelerin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -133,13 +143,15 @@ Davalı vekili cevap dilekçesinde, dava dilekçesinin kendilerine tebliğ edilm
 
 …
 
-Davanın konusu, finansal kiralama sözleşmesine taraf olan davalı tarafın dava dışı Cemil Doğan'a hayat sigortası yapmakla yükümlü iken bunu yapmadığı ve hayat sigortasında kira bedellerinin tahsil edilemediği, davacıların bu nedenle zarara uğradığı iddiasına dayalı menfi tespit, ölümden sonra yapılan ödemelerin istirdadı ve ipoteğin fekki istemlerine ilişkindir.
+Davanın konusu, finansal kiralama sözleşmesine taraf olan davalı tarafın dava dışı ...'a hayat sigortası yapmakla yükümlü iken bunu yapmadığı ve hayat sigortasında kira bedellerinin tahsil edilemediği, davacıların bu nedenle zarara uğradığı iddiasına dayalı menfi tespit, ölümden sonra yapılan ödemelerin istirdadı ve ipoteğin fekki istemlerine ilişkindir.
 
 …
 
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182616900)
 
 Davacılar vekili; davacı şirket ile dava dışı ... Petrol Taşımacılık İnşaat Taahhüt Turizm San. ve Tic. A.Ş (...) arasında 17.09.2014 tarihli golf arabası kira sözleşmesinin düzenlendiği ve bu sözleşme kapsamında davalıya takip konusu çekin verildiğini, dava dışı ...’nin kiracısı olduğu ...
 
@@ -158,6 +170,8 @@ tespit davasının reddine karar verilmiş olmasında da bir isabetsizlik bulunm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172748800)
 
 Davacı vekili; davacının davalı ... Belediyesi ile imzaladığı 02.05.2011 tarihli ve 3 yıl süreli kira sözleşmesi ile ... Restoranı ve ...
 
@@ -179,6 +193,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159067900)
+
 Mahkemece verilen 10.03.2010 tarihli kararla; asıl davanın reddine, birleşen 2005/164 E. sayılı menfi tespit davasında davacıların 35.572,57 TL asıl alacak ile 31.244,77 TL işlemiş faizinden sorumlu olmadıklarının tesbitine, birleşen 2006/183 E. sayılı davada ise 31.468,00 TL kira alacağı ile 10.418,00 TL’nın davalılardan ...’in sorumluluğu 12.382,00 TL asıl alacak ile 5.843,00 TL işlemiş faizle sınırlı olmak üzere davacı-birleşen dava davalılarından tahsiline karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
 
 …
@@ -190,6 +206,8 @@ Dairece verilen 03.02.2020 tarihli ilamla; tarafların sair temyiz itirazları r
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi gereğince davalı birleşen davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158159800)
 
 Davacı vekili; müvekkilinin davalı ile 01.10.2002 başlangıç tarihli ve 01.01.2008 başlangıç tarihli kira sözleşmelerini düzenlediğini, 2008 yılının Eylül ayına kadar kira bedellerinin belirlenmesi ve ödenmesi konusunda taraflar arasında bir ihtilaf yaşanmadığını, davacı ile aynı gruba bağlı bir başka tüzel kişilik olan dava dışı ... Sağlık Kompleksi San. ve Tic. Ltd.
 
@@ -213,6 +231,8 @@ Dairenin 12.03.2024 tarihli ilamıyla, temyizen incelenen Mahkeme kararının; b
 
 ## Yargıtay 3. HD 2025/3205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158814600)
+
 Davacı vekili; davacının, davalıya ait taşınmazda 15.02.2019 tarihli kira sözleşmesi uyarınca kiracı olduğunu, davalının 14.02.2024 tarihinde İstanbul Tahkim Merkezine yaptığı başvuru ile 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı Kanun) 344. maddesi uyarınca 34.087,50 TL + KDV olarak ödenmekte olan aylık kira bedelinin, 15.02.2024 tarihi itibariyle aylık 150.000,00 TL + KDV olacak şekilde arttırılmasını talep ettiğini, tahkim dosyasında yargılama sonucunda 29.07.2024 tarihli karar ile kiralananın aylık kira bedelinin 15.02.2024 tarihi itibariyle 110.700,00 TL + KDV olarak tespitine karar verildiğini, hakem kararına konu uyuşmazlığın tahkime elverişli olmadığını, tarafların dava konusu üzerinde serbestçe tasarruf edemeyeceklerini, kira bedelinin hakkaniyete uygun belirlenmediğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediğini, kararın kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -228,6 +248,8 @@ Davalı vekili, davaya cevap vermemiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158250600)
 
 Davacı vekili; davacının, davalıya ait inşaat halindeki binasını hastane olarak kullanmak üzere 01.05.2013 tarihli kira sözleşmesi ile aylık 750.000,00 TL bedelle kiraladığını, 10 aylık kira bedelini indirimli olarak ödediğini, bu hususun sözleşmenin (22.) maddesinde belirtildiğini, sözleşmenin (19.) maddesi uyarıca yapının plan tadilatı, masraf ve harçlarının 100.000,00 TL'lik kısmı ile binaya yapılan ilave katların imalat masraflarını ödemesi gereken davalı kiraya veren aleyhine açılan alacak davasının derdest olduğunu, ... tarafından davacı şirkete gönderilen paranın sözleşmenin (19.) maddesi uyarınca avans ödemesi olduğunu, davacı tarafından peşin ödenen 630.000,00 TL kira bedeli için mükerrer olarak icra takibi başlatıldığını, icra tehdidi altında ihtirazı kayıtla ödeme yapıldığını ileri sürerek; talep edilen kira borcu bulunmadığının tespiti ile mükerrer olarak ödenen bedelin istirdadına, davalı aleyhine kötüniyet tazminatına hükmedilmesni talep etmiştir.
 

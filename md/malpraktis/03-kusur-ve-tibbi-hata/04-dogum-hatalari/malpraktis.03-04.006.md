@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187933700)
+
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.1.
 
 …
@@ -43,6 +45,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca 
 
 ## İzmir BAM 13. HD 2024/646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007307200)
+
 Davalı vekili cevap dilekçesinde özetle; davacıda meydana gelen durumun doğum öncesi anormallikten kaynaklanabileceğini, meydana gelen zararın doğumdan kaynaklandığının ispatlanması gerektiğini, serebral palsi hastalığının nedeninin tam olarak bilinmediğini, soruşturma neticesinde görevli doktor hakkında takipsizlik kararı verildiğini, yapılan işlemlerin tıp kurallarına uygun olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -63,6 +67,8 @@ Taraflar arasındaki uyuşmazlık, feri müdahil doktor tarafından gerçekleşt
 
 ## Ankara BAM 23. HD 2024/627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018359000)
+
 Davacı vekili Asliye Hukuk Mahkemesine sunduğu dava dilekçesinde; müvekkilinin 2008 yılında ikinci çocuğuna hamile kaldığını ve hamilelik süresince gerekli muayene ve takibin ... Hastanesinde kadın doğum uzmanı olan davalı ... tarafından yapıldığını, 30.11.2008 tarihinde ise sezaryenla doğumun gerçekleştiğini, davalı doktor tarafından doğum sırasında müvekkilinin sol yumurtalığında bulunan kistin temizlendiğinin söylendiğini, müvekkilinin taburcu edildikten sonra karnında şişlik ve ağrı şikayetlerinin başladığını, gitmiş olduğu muhtelif doktorlarca bu rahatsızlıkların sebebinin teşhis edilemediğini, ... Hastanesinde 03.11.2012 tarihinde yapılan ameliyatında vücudundan etrafı zarla çevrili havlu parçası çıkarıldığını, davalı aleyhine Kayseri 2.
 
 …
@@ -76,6 +82,8 @@ Hastanesinde ameliyata alındığı, ameliyatta davacının karın bölgesinde d
 Sigorta Şirketi aleyhine açılan manevi tazminat davasının poliçe teminatları kapsamında olmaması olmaması nedeniyle reddine, T.B.K.'nun 56. maddesi gereğince davacının manevi tazminat adı altında uygun bir paranın kendisine ödenmesini talep edebileceği, bu talep değerlendirilirken davacı ile davalının kusur oranları ve oluşan zarar ile zararı meydana getiren olayla kişiler arasında illiyet bağının kurulmasının gerekli olduğu ayrıca tarafların ekonomik ve sosyal durumlarının gözetilmesi gerektiği buna göre davacıların duyduğu manevi üzüntüyü giderecek ancak zenginleşmeye neden olmayacak düzeyde bir manevi tazminata karar verilmesi gerektiği, bu belirlemeyi yaparken zarar görenin gördüğü zararın ve olayın özelliklerinin göz önünde tutulması gerektiği" belirtilerek, davacının maddi tazminat talebinin reddine, davalı ... Sigorta Şirketi yönünden manevi tazminat talebinin reddine, manevi tazminat davasının kısmen kabulü ile 60.000,00 TL manevi tazminatın olay tarihi olan 30.11.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 ## Ankara BAM 23. HD 2023/2029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975062000)
 
 Davacılar vekili dava dilekçesinde özetle; küçük ...'ın diğer müvekkillerinin müşterek çocuğu olduğunu, davalı sigorta şirketi ile dava dışı doktor ...'in Tıbbi Kötü Uygulamaya ilişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi tanzim ettiklerini, müvekkili ...'ı hamilelik sürecinin en önemli ayı olan 12. haftasında takip ve muayene eden dava dışı doktorun özen ve aydınlatma yükümlülüğüne aykırı davrandığını, bu nedenle down sendromunun hamilelikte teşhis edilmediğini ve küçük ...'ın down sendromlu olarak doğduğunu ileri sürerek, doktorun mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 1.000,00-TL maddi tazminatın, fiilin gerçekleşmesinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, down sendromlu ... için 75.000,00-TL, anne ... için 75.000,00-TL, ve baba ... için 75.000,00-TL olmak üzere toplam 225.000,00-TL manevi tazminatın, dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -92,6 +100,8 @@ bildirilmiş, …
 HMK m. 353/1,b,1 gereğince; Ankara 5. Asliye Ticaret Mahkemesi'nin 2017/291E., 2019/1182K. sayılı dava dosyasında verdiği 16/12/2019 tarihli kararına yönelik davacılar vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## Adana BAM 5. HD 2023/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880839100)
 
 İlk derece mahkemesince; davanın reddine karar verildiği görülmüştür.
 

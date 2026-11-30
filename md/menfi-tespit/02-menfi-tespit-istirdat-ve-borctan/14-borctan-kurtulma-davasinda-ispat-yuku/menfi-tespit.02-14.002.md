@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2017/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317786400)
+
 Davacı alacaklı vekili, 30.04.2014 tarihinde haczedilen menkullerin, takip borçlusuna ait olduğunu, davalılardan ...'in işlettiği ...Lokantası'nın reklam faaliyetleri sebebiyle müvekkiline borçlandığını, bu borç nedeniyle takip başlatıldığını, borcun işletmenin borcu olması nedeniyle devreden ve devralanın TTK gereğince borçtan sorumlu olduğunu, devir işleminin muvazaalı ve borçtan kurtulmak amaçlı yapıldığını, söz konusu devre ilişkin bir belge bulunmadığını, sadece vergi kaydında davalı ...'nun isminin bulunduğunu, haciz işlemi sırasında borçlunun oğlunun haciz mahallinde olduğunu, bu nedenle devir işleminin muvazaalı olduğunu, iddia ederek davanın kabulü ile .... kişinin istihkak iddiasının kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı .... kişi vekili, işletmenin borçlu tarafından kapatıldıktan sonra müvekkili tarafından aynı ünvanla açıldığını, işyerinde bulunan demirbaşın müvekkili tarafından fatura karşılığı satın alındığını, yine müvekkili tarafından Lokantacılar ve Pastacılar Odası Başkanlığı'na müracaat edilerek işyeri uygun belgesi ve mesleki faaliyet belgesinin düzenlenmesinin sağlandığını savunarak davanın reddini istemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı alacaklı vekilinin temyiz itir
 
 ## Yargıtay 19. HD 2016/6913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214181400)
+
 Davalı vekili, davacının iddiasını yazılı delille ispat etmesi gerektiğini, senet altındaki imzanın davacıya ait olduğu hususunun icra hukuk mahkemesi kararıyla sabit olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama, toplanan delillere ve benimsenen bilirkişi raporuna göre, davacının şikayeti üzerine başlatılan soruşturma kapsamında davalı ifadesinde, kendisinin davacıyla ticari ilişkisinin olmadığını, davacının senedi babası ...'ye verdiğini, kendisinin de babasından olan alacağına karşılık senedi aldığını kabul etmiş olup, bu durumda senet lehdarının anlaşmaya aykırı olarak dava dışı ... yerine davalının gösterildiğini, senedin lehdar kısmına gerçek alacaklıdan alacaklı olan davalının isminin yazılmasının ciro veya alacağın temliki olarak kabul edilemeyeceği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -53,6 +57,8 @@ Davacı, senedi boş olarak imzalayıp dava dışı ...’ye verdiği halde, leh
 Ne var ki bu durumda dahi, senet borçlusunun, ( bu hususta kısıtlama getiren HMK 201 maddesinde yazılı kuralı gözetmek kaydıyla) sonradan yazılanların sözleşmeye aykırı doldurulduğunu ispatlayarak, borçtan kurtulması mümkündür. Nitekim mahkeme de bu kurala riayetle davacının tanık dinletme talebini geri çevirmiştir.
 
 ## Yargıtay 21. HD 2016/4131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170195900)
 
 Davacı, iş kazası sonucu maluliyetinden doğan maddi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -69,6 +75,8 @@ Yargıtay kararlarının bir çoğunda vurgulandığı üzere alacaklının alac
 SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/11765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106490400)
 
 Davacı vekili, müvekkilinin kullandığı araç ile davalıya ait hayvanlara çarparak telef olmalarına sebebiyet verdiği iddiasıyla müvekkili aleyhine başlatılan icra takibine konu alacak nedeniyle borçlu olmadığının tespiti ile icra takibin durdurulmasına ve davalı hakkında kötü niyet tazminatına hükmolunmasına karar verilmesini istemiştir.
 
@@ -88,6 +96,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2013/2426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550908700)
+
 Davacı 3.kişi vekili, Kırıkkale 2. İcra Müdürlüğünün 2009/2725 sayılı takip dosyasında haczedilen menkullerin müvekkiline ait olduğunu haczin müvekkilinin fabrikasında yapıldığını fabrika binası ve müştemilatının dava dışı ... Hayvansal Protein ve Tic. ...den 17.6.2009 tarihinde satın alınarak 25.6.2009 tarihinde faaliyet başlanıldığını alacaklı şirket ile 16.7.2009 tarihinde abonelik sözleşmesi imzalandığını haciz adresi ve menkullerle borçlunun ilgisinin bulunmadığını ileri sürerek haczin kaldırılmasını talep etmiştir.
 
 Davalı alacaklı vekili, işletme devrinin muvazaalı olduğunu ödeme emrinin haciz adresinde tebliğ edildiğini, borçlunun kapanan elektrik aboneliğini yeniden açtırmak ve borçtan kurtulmak için bu yola başvurduğunu savunarak davanın reddini istemiştir.
@@ -106,6 +116,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı alacaklı vekilinin temyiz itira
 
 ## Yargıtay 11. HD 2012/13347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062433900)
+
 Mahkemece dosya üzerinden yapılan incelemede, talep konusu bononun vade tarihinin, 31.12.2011 olup, talep tarihi itibariyle henüz vadenin gelmediği ve İİK'nun 257 ve devamı maddelerinde sayılan koşulların oluşmadığı gerekçesiyle talebin reddine karar verilmiştir.
 
 …
@@ -119,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen/alacaklı vekili
 
 ## Yargıtay 19. HD 2011/4269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809187500)
+
 Davalı ... vekili, dava konusu senedin zamanaşımına uğramadığını, müvekkilinin davacılara koyun satıp karşılığında senet verdiklerini, davacıların kötüniyetli olarak borçtan kurtulmaya çalıştıklarını, davacıların sunduğu yazılı belgenin müvekkilini bağlamayacağını, tanık dinletilmesine de muvafakat etmediklerini öne sürerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece yapılan yargılama sonunda, davacı ... yönünden ödeme nedeni ile davacı ... yönünden ise senedin zamanaşımına uğraması nedeniyle davanın kabulüne karar verilmiş, hükmün davalı ... vekilince temyizi üzerine Dairemizin 15.7.2009 günlü ilamıyla 20.06.1998 tarihli ödeme belgesinde ödemenin yapıldığı kişi olarak gösterilen şahsın dava konusu senedin tarafı olmamasına göre, bu belgenin senedin lehdarı durumundaki davalı ...'i bağlayıcılığından sözedilemeyeceği, öte yandan dava konusu senedin zamanaşımına uğramakla olaya akdi ilişkinin satım olması nedeniyle 10 yıllık zamanaşımı süresinin uygulanması gerektiğinden bahisle hükmün bozulmasına karar verilmiş, bozma sonrası yapılan yargılamada davalılardan ...aleyhine açılan davadan feragat edildiği gerekçesiyle bu davalı hakkındaki davanın reddine, 20.06.1998 tarihli ödeme belgesinde alacaklıların ... ile ...olduğu, davaya konu senette lehdarın ise davalı ... olup, anılan ödeme belgesinin adı geçen davalıyı bağlamayacağı gerekçeleriyle davalı ... hakkındaki davanın sübut bulmadığından reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
@@ -129,7 +143,9 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına
 
 ## Yargıtay 11. HD 2010/3193 K.
 
-Davacı vekili, davalı şirket tarafından keşide edilen 16.000.000.000 TL bedelli, cirantası Ercan Vuralhan olan çekin üçüncü kişi olan müvekkiline vekaleten İstanbul 10. İcra Müdürlüğünün 2000/20218 esas sayılı dosyası ile icra takibine konulduğunu, davalıya gönderilen ödeme emrine karşı itiraz olmadığından takibin kesinleştiğini, ancak icra dairesi tarafından dosyanın sehven işlemden kaldırıldığını ve dosyanın 2002/13748 esas numarasını aldığını, davalı şirket adına kayıtlı iki bağımsız bölüm üzerine haciz konulduğunu, gayrimenkullerin satışa çıkarılması üzerine davalının takip sonrası zamanaşımı itirazında bulunduğunu, itirazın İstanbul 7. İcra Tetkik Merci Hakimliğinin 2003/576-411 sayılı kararı ile reddedildiğini, bu kararın Yargıtay 12.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014105400)
+
+Davacı vekili, davalı şirket tarafından keşide edilen 16.000.000.000 TL bedelli, cirantası ... olan çekin üçüncü kişi olan müvekkiline vekaleten İstanbul 10. İcra Müdürlüğünün 2000/20218 esas sayılı dosyası ile icra takibine konulduğunu, davalıya gönderilen ödeme emrine karşı itiraz olmadığından takibin kesinleştiğini, ancak icra dairesi tarafından dosyanın sehven işlemden kaldırıldığını ve dosyanın 2002/13748 esas numarasını aldığını, davalı şirket adına kayıtlı iki bağımsız bölüm üzerine haciz konulduğunu, gayrimenkullerin satışa çıkarılması üzerine davalının takip sonrası zamanaşımı itirazında bulunduğunu, itirazın İstanbul 7. İcra Tetkik Merci Hakimliğinin 2003/576-411 sayılı kararı ile reddedildiğini, bu kararın Yargıtay 12.
 
 …
 
@@ -174,6 +190,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğ
 
 ## Adana BAM 9. HD 2026/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207535100)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının dayandığı hukuki sebepler dilekçede belirtilmediğinden davanın usul yönünden reddini talep ettiğini, davacının borçtan kurtulmak adına hayal ürünü gerçek dışı iddialarda bulunduğunu, ...
 
 …
@@ -203,6 +221,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## Sakarya BAM 7. HD 2026/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202311100)
+
 Davalı vekili cevap dilekçesinde özetle; davacının takibe dayanak olarak sunduğu faturalara konu hizmetin sadece müvekkili şirket tarafından alınmadığını, ancak taraflar arasında sağlanan anlaşma uyarınca faturaların müvekkili şirket adına düzenlendiğini, müvekkili şirket ile UzersGrup isimli ... ve ...'in yetkilisi olduğu firmanın birlikte hizmet aldıklarını ve taşımacılık ile ilgili ödemelerin UzersGrup isimli firma tarafından yapılacağının kararlaştırıldığını, davacı ile UzersGrup firması'nın iletişime geçtiğini ve hizmetin detayları, hizmet bedeli, ödeme tarihi ve benzeri tüm konuların davacı ile UzersGrup firması arasında görüşüldüğünü, ancak devam eden süreçte UzersGrup firmasının faaliyetlerine son vererek ortadan kaybolduğunu, davacının da esasen hizmet bedelini ödemesi gereken tarafın UzersGrup firması olduğunu bilmesine rağmen, firmaya ulaşamadığından fatura borcunu müvekkili şirketten tahsil etmek istediğini, bu sebeple de öncelikle müvekkili şirkete icra takibi başlattığını, takibe taraflarınca itiraz edildiğini, davacının dilekçesinde sanki borcun muhatabının müvekkili gibi anlatıldığını, davacıdan alınan taşımacılık hizmetleri ile ilgili tüm sorumluluğun UzersGrup
 firmasına ait olacağının taraflarca kararlaştırıldığını, bu sebeple davacının sırf UzersGrup firmasından borcu tahsil edemediği için borcu müvekkili şirketten tahsil etmeye çalışmasının kötü niyetli ve haksız olup davanın reddine karar verilmesi gerektiğini, davacı tarafın verdiği hizmetin takibi ile ilgili sorumluluğun da UzersGrup firmasına ait olduğu için müvekkili şirketin hizmetin gereği gibi tamamlanıp tamamlanmadığının takip etmesinin dahi mümkün olmadığını, bu bakımdan da tamamen müvekkilinin kontrolü dışında verilen hizmetle ilgili, sırf UzersGrup firması borcunu ödemediğinden tüm sorumluluğun müvekkiline yüklenmesinin hakkaniyete aykırı olduğunu, davanın reddini talep etmiştir.
 
@@ -219,6 +239,8 @@ Davacı vekili cevap dilekçesinde özetle; faturalandırmanın ürünlerin ebat
 Bu davada, ispat yükü kural olarak davayı açan alacaklıda olup, alacaklı alacağını ispatla yükümlüdür. Genel hükümler dairesinde her türlü delille ispat edilecek alacak da yine takip talebine konu olan ve borçlu tarafça itiraza uğrayan alacaktır. Zira aynı maddede itirazın haksızlığı borçlu açısından, takibin haksız ve kötü niyetli yapılması da alacaklı açısından tazminat müeyyidesine bağlanmıştır.
 
 ## Sakarya BAM 7. HD 2025/1755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178018200)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından arabuluculuk başvurusu yapılmadan huzurdaki dava ikame ettiğini, dava şartı yokluğundan davanın reddine karar verilmesini, davacının beyanları gerçeği yansıtmadığını, borçtan kurtulma gayesinde olduğunu, davacı her ne kadar müvekkilince alıkonulduğunu ve senetlerin kendisine zorla imzalatıldığını iddia ediyor ise de tüm bu iddialar çürütüldüğünü, bu hususta kesinleşmiş savcılık ve mahkeme kararları olduğunu, İcra takibine konu edilen senetler davacının iddia ettiği gibi 21.03.2021 tarihinde değil daha evvel imzalandığını, senetlerin vade tarihi 01.03.2021' olduğunu, tarafların 21.03.2021 tarihinde görüşmelerinin sebebi senetlerin vade tarihinde ödenmemesi, bunun üzerine tekrar bir araya gelinerek ödeme ile ilgili görüşmenin yapılması olduğunu, davacı o tarihte senetlerin vade tarihinde ödenmemesinden dolayı yaşadığı mahcubiyet ile tamamen kendi hür iradesi ile müvekkilinin yanına geldiğini taraflar görüşmek üzere davacının eşi ...'ın yanlarına gelmesini beklemiş ancak ... tarafların yanına gelmediğini, tüm bu hususlar ceza yargılamasında ayrıntılı olarak ele alındığını, ... günü şikayet üzerine müvekkilin bulunduğu ev,
 müvekkil ve evde bulunan herkesin üzeri aranmış ancak herhangi bir senet bulunmadığını, davacının iddia ettiği gibi dava konusu senetler 21.03.2021 tarihinde imzalanmış olsa idi ... yerinde senetlerin de bulunması gerektiğini, bu durumun mahkeme takdirinde olduğunu, bu nedenlerle açılan haksız, usule ve yasaya aykırı davanın easastan reddini, davacının alacağın %20'sinden az olmamak kaydı ile tazminat ödemeye mahkum edilmesini, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
@@ -244,6 +266,8 @@ Davacı vekili istinaf başvuru dilekçesinde, davalının ticari defter kayıtl
 İtirazın iptâli davası müddeabihi, takip konusu yapılmış ve borçlunun itiraz etmiş olduğu alacak olan bir eda davasıdır. Bu davanın takip hukuku içinde ve takip talebiyle sıkı sıkıya bağlantılı olarak ele alınması gerekir ve sonucu itibarıyla takibin devamına etkili bir davadır. Bu nedenle takip talepnamesinde dayanılan borç ve borcun sebebi ile bağlılık asıldır. Davada her türlü delille ispat edilecek alacak da yine takip talepnamesine konu olan ve borçlu yanca itiraza uğrayan alacaktır. Bunun sonucu olarak takip ve dava konusu olmayan taleplerin bu davada dikkate alınamayacağı hakimin iddia ve savunmayla bağlı olduğu kuralının bir gereğidir. (HGK Esas 2011/19-617 Karar 2011/749 tarih 14.12.2011 ve Esas 2006/19-260 Karar 2006/251 tarih 03.05.2006) Buna bağlı olarak, dosya kapsamındaki inceleme de takip dayanağı faturayla sınırlı olarak yapılacaktır (Yargıtay 6 HD 02.10.2023 T. 2022/2606-2023/3073 ile 09.05.2023 T., 2022/1780-2023/1714 sy. k.).
 
 ## İstanbul BAM 45. HD 2025/1302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183254200)
 
 Dava, davacının dava dışı eşi ile birlikte müşterek çocukları yararına hazineye ait taşınmazın kiralama/satın alma işlemleri için davalı ile yaptığı 15/04/2025 tarihinde üç sözleşmede üstlenilen edimlerin yerine getirilmesi için yapılacak masraflara karşılık davalıya teslim edilen çeklerin sözleşmenin gereği gibi ifa edilmemesi nedeniyle bedelsiz kaldığı iddiasıyla borçlu olmadığının tespiti, çeklerin iptali ve iadesi; çekler üzerine tedbiren ödeme yasağı konulması, icra takibine konulmasını önlemek amacıyla teminatlı veya teminatsız olarak icra takibine konulmaması ve muhatap banka tarafından çek bedelinin lehtara ödenmesinin önlenmesi hususunda ihtiyati tedbir kararı verilmesi istemine ilişkindir.Davalı vekili tarafından sunulan cevap dilekçesinde , taraflar arasında 15.04.2025 tarihinde sözleşme düzenlendiği, davalının sözleşmeden kaynaklı edimini ifa ettiği, 2023 tarihli yine taraflar arasında sözleşme yapıldığı ve anılan bu sözleşmeden kaynaklı davacıdan , davalının alacağı bulunmasına rağmen güvene dayalı olarak yeni tarihli (15.04.2025) sözleşmede işlemlere başlanıldığı , uyuşmazlığa konu edilen çeklerin de davacının nakitinin olmadığının belirtilmesi nedeniyle davacı
 tarafça verildiği, ancak davacının borçtan kurtulmak adına kötü niyetli olarak iş bu davayı açtığı belirtilmiştir. Mahkeme tarafından 08.10.2025 tarihinde verilen ara karar ile '' .... Çatalca Tapu Müdürlüğü'nden gelen tapu kayıtları incelendiğinde, sözleşmelere konu taşınmazların bir kısmı Hazine adına kayıtlı değil ise de bir kısmının Hazine adına kayıtlı olduğu, İstanbul Avrupa Yakası Milli Emlak Dairesi Başkanlığından gelen müzekkere cevabında sözleşmelere konu taşınmazlar yönünden davalı tarafından yapılan başvurulara ilişkin dilekçelerin sunulduğu bu hususlar birlikte değerlendirildiğinde, çeklerin avans olarak verildiğine, davalının sözleşme yükümlülüklerini yerine getirmediğine ve çeklerin bedelsiz kaldığına ilişkin davacı iddialarının ve taleplerinin yargılamayı gerektirdiği, yaklaşık ispatın bu aşamada sağlanamadığı, ihtiyati tedbirin şartlarının oluşmadığı '' gerekçesiyle talebin reddine karar verilmiştir.

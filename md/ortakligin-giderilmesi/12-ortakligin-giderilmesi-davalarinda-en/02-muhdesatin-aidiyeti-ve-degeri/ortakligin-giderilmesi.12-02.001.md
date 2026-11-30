@@ -191,7 +191,7 @@ Yargıtay 8. Hukuk Dairesince;
 
 …
 
-banka kredisine esas ekspertiz raporları ile dosya kapsamına göre, taşınmaz üzerindeki muhdesatın öncesinin dava dışı borçlu Abdullah Arıkan'a ait olduğu, kredi borçlarının takibi neticesinde icra yoluyla davacı bankaya satıldığı, davacı aleyhine olacak şekilde eksik pay esas alınarak aidiyet kararı verilmesinin doğru olmadığı, kural olarak muhdesatın arz malikinden başkasına aidiyetinin tespiti istenemeyeceği ancak çoğun içinde az da vardır kuralı gereğince, muhdesat mülkiyetinin aidiyetine ilişkin tespit isteğinin, muhdesatı meydana getirenin tespitini de kapsadığı kabul edilerek karar verilmesi gerekirken, muhdesatın aidiyetine karar verilmesinin doğru olmadığı …
+banka kredisine esas ekspertiz raporları ile dosya kapsamına göre, taşınmaz üzerindeki muhdesatın öncesinin dava dışı borçlu ...'a ait olduğu, kredi borçlarının takibi neticesinde icra yoluyla davacı bankaya satıldığı, davacı aleyhine olacak şekilde eksik pay esas alınarak aidiyet kararı verilmesinin doğru olmadığı, kural olarak muhdesatın arz malikinden başkasına aidiyetinin tespiti istenemeyeceği ancak çoğun içinde az da vardır kuralı gereğince, muhdesat mülkiyetinin aidiyetine ilişkin tespit isteğinin, muhdesatı meydana getirenin tespitini de kapsadığı kabul edilerek karar verilmesi gerekirken, muhdesatın aidiyetine karar verilmesinin doğru olmadığı …
 
 …
 
@@ -261,7 +261,7 @@ Bağımsız bölümleri kullanan davalıların kullandıkları bağımsız böl�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896519600)
 
-Nursel Fil tarafından açılan davada, haksız işgal tazminatına dair bir karar verilebilmesi davalıların kullanımının haksız olması sonucuna bağlı olduğundan, HMK’nın 165 inci maddesi gereği muhdesatın aidiyetinin tespiti davasının bekletici mesele yapılarak, dosyanın kesinleşmesinden sonra oluşan yeni duruma göre bir karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile karar verilmesi doğru görülmemiştir.
+... tarafından açılan davada, haksız işgal tazminatına dair bir karar verilebilmesi davalıların kullanımının haksız olması sonucuna bağlı olduğundan, HMK’nın 165 inci maddesi gereği muhdesatın aidiyetinin tespiti davasının bekletici mesele yapılarak, dosyanın kesinleşmesinden sonra oluşan yeni duruma göre bir karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 3. HD 2022/8749 K.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996780700)
+
 Kıymetli evraktan kaynaklanan sebepsiz zenginleşme davalarında ispat yükü çeki düzenleyen keşidecide olup, davalı keşidecinin sebepsiz zenginleşmediğini ispat etmesi gerekmektedir. Davacı-birleşen davada davalı ... şirketi tarafından asıl davada, dava konusu çekin müvekkilinin ... şirketinden aldığı siparişler nedeniyle aldığı avans çeklerine karşılık, henüz mal teslimi yapılmadığı dönemde ... şirketine verildiği, müvekkilince malların teslimi ile çekin karşılıksız hale geldiği ileri sürülmüştür. Bu haliyle davacı çeki davalı ... şirketine mal tesliminin teminatı olarak verdiğini iddia etmekte olup, bu iddiasını yazılı delillerle kanıtlamalıdır. Ancak asıl davada davalı olarak yer alan İlkerler şirketi dava konusu çekte ciranta olup, davacı ile arasında herhangi bir ticari ilişki bulunmamaktadır. İlkerler şirketi tarafından açılan birleşen davada, çek bedelinin tahsili talep edilmiş olmakla, her iki davanın birlikte değerlendirilmesi gerekmektedir.
 Bu kapsamda dava konusu çekin keşide tarihinde tahrifat yapıldığı ve tahrifat öncesi keşide tarihine göre çekin yasal süresinde bankaya ibraz edilmediği de anlaşılmasına göre, çek kambiyo senedi vasfını kaybettiğinden davalı-birleşen davada davacı ... kambiyo hukukundan kaynaklanan haklarını yitirmiştir. Birleşen davada davacı ... ile birleşen davada davalı keşideci ... arasında temel ilişki bulunmadığından, birleşen davada davacı ... şirketinin keşideci olan davalıdan 6102 sayılı TTK'nın 732. maddesi uyarınca sebepsiz zenginleşme hukuksal nedenine dayalı olarak alacak talebinde bulunması mümkündür. Burada ispat yükü üzerinde bulunan davalı keşideci ..., çek nedeniyle sebepsiz zenginleşmediğini ispatlamalıdır. ... şirketinin ciranta olan İlkerler şirketine karşı ileri sürdüğü menfi tespit istemi bakımından da, alacak kambiyo senedine dayalı olduğundan, ispat yükü yine borçlu olmadığını iddia eden davacı ... üzerindedir.
 
@@ -54,6 +56,8 @@ Taraf vekillerinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2024/73 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987168000)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; dava ve takip konusu senet üzerindeki imzanın miras bırakan ...'e ait olduğu, senet unsurlarının tam olduğu, davacı yanın imza inkârına yönelik iddiasının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +70,8 @@ Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeri�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2017/228 E., 2020/419 K. sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990316000)
 
 …
 
@@ -88,10 +94,12 @@ Dava; Kambiyo senedinden kaynaklı istirdat talebine ilişkindir.
 Menfi tespit ve istirdat davalarında ispat yükü kural olarak alacaklıdadır. Ancak davalının alacağı senede dayanıyorsa ispat yükü yer değiştirerek senetten dolayı borçlu olmadığı bedeli ödediğini iddia eden davacı tarafa düşer. Kambiyo senetleri sebepten mücerret olduğundan borçlu olunmadığının ispat yükü davacı borçluya aittir. Karine olarak bir kambiyo senedinin mevcut bir borcun ifası veya itfası amacıyla verildiği kabul edilir.Kambiyo senetleri birer ödeme aracıdır. Borçlu, bononun ödendiği, teminat bonosu olduğu, senedin ticari satış nedeniyle avans olarak verildiği vs... yönündeki iddialarını yazılı delillerle ispatlamalıdır. Bu konuda tanık dinletilmesi de mümkün değildir. (Yargıtay 19.Hukuk Dairesi'nin 2018/2939 Esas, 2019/4786 Karar sayılı 2017/3521 Esas, 2019/1844 Karar sayılı kararları). Ayrıca senedin geçerliliği için tarafların ticari defterlerinde kayıtlı olması zorunluluğu da bulunmamaktadır.
 
 Somut olayda davacı, davalı tarafından icra takibine konu edilen senedin mal siparişi için avans olarak davalıya verildiğini ancak teslimi gereken malların davalı yanca teslim edilmediğini iddia etmekte olup, davacı bu iddiasını yazılı ve kesin delillerle ispatlayamamıştır.
-Davacı, dosyaya fotokopisini sunduğu "SÖZLEŞMEDİR" başlıklı belgede bir kısım senetlerden dolayı davacının davalı şirkete borçlu olmadığını iddia etmekte ise de, dava ve icra takibine konu senedin bahsi geçen belgede yer almadığı, tarafların ticari defterleri üzerinde inceleme yapan bilirkişilerin dosyaya sundukları raporlarında davaya konu senedin tarafların ticari defterlerinde kayıtlı olmadığının bildirildiği, bedelsiz senedi kullanma ve dolandırıcılık suçlarından davalı şirket ile davalı şirketin temsilcisi hakkında yapılan savcılık soruşturmasında kovuşturmaya yer olmadığına dair karar verildiği ve kararın kesinleştiği, davacı, davalının senedin düzenlenme sebebini talil ettiğini iddia etmekte ise de, icra takibine konu senette davacının lehtar, davalının hamil, senedin keşidecisinin ise dava dışı İsmail Beyoğlu olduğu, davalının senedin keşidecisi veya lehtarı olmayıp keşideci ile lehtar arasında ileri sürülebilecek şahsi def'ilerin hamile karşı ileri sürülemeyeceği, senedin düzenlenme nedenine ilişkin def'inin de şahsi def'i olması nedeniyle davalı hamile karşı ileri sürülmesinin mümkün olmadığı, 26/10/2022 tarihli duruşmada davacının yemin teklifinde bulunmayacağını
-bildirmesine rağmen davalıya re'sen yemin teklifi yoluna gidilmesi hatalı ise de netice olarak davacının yemin teklifinde bulunmayacağını bildirdiği, mahkemece senette çifte talil olduğu ve ispat yükünün değişmeyeceğine ilişkin gerekçenin hatalı olduğu, ancak sonuç olarak davanın reddine karar verilmesinin yerinde olduğu anlaşılmakla, davacının istinaf talebinin kabulü ile HMK 353/1.b.2 maddesi gereğince ilk derece mahkemesi kararının gerekçesi kaldırılarak dairemizce yukarıda açıklanan gerekçelerle davanın reddine dair yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
+Davacı, dosyaya fotokopisini sunduğu "SÖZLEŞMEDİR" başlıklı belgede bir kısım senetlerden dolayı davacının davalı şirkete borçlu olmadığını iddia etmekte ise de, dava ve icra takibine konu senedin bahsi geçen belgede yer almadığı, tarafların ticari defterleri üzerinde inceleme yapan bilirkişilerin dosyaya sundukları raporlarında davaya konu senedin tarafların ticari defterlerinde kayıtlı olmadığının bildirildiği, bedelsiz senedi kullanma ve dolandırıcılık suçlarından davalı şirket ile davalı şirketin temsilcisi hakkında yapılan savcılık soruşturmasında kovuşturmaya yer olmadığına dair karar verildiği ve kararın kesinleştiği, davacı, davalının senedin düzenlenme sebebini talil ettiğini iddia etmekte ise de, icra takibine konu senette davacının lehtar, davalının hamil, senedin keşidecisinin ise dava dışı ... olduğu, davalının senedin keşidecisi veya lehtarı olmayıp keşideci ile lehtar arasında ileri sürülebilecek şahsi def'ilerin hamile karşı ileri sürülemeyeceği, senedin düzenlenme nedenine ilişkin def'inin de şahsi def'i olması nedeniyle davalı hamile karşı ileri sürülmesinin mümkün olmadığı, 26/10/2022 tarihli duruşmada davacının yemin teklifinde bulunmayacağını bildirmesine
+rağmen davalıya re'sen yemin teklifi yoluna gidilmesi hatalı ise de netice olarak davacının yemin teklifinde bulunmayacağını bildirdiği, mahkemece senette çifte talil olduğu ve ispat yükünün değişmeyeceğine ilişkin gerekçenin hatalı olduğu, ancak sonuç olarak davanın reddine karar verilmesinin yerinde olduğu anlaşılmakla, davacının istinaf talebinin kabulü ile HMK 353/1.b.2 maddesi gereğince ilk derece mahkemesi kararının gerekçesi kaldırılarak dairemizce yukarıda açıklanan gerekçelerle davanın reddine dair yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Diyarbakır BAM 6. HD 2023/2023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958168700)
 
 Mahkemece, .... tarihli ara kararı ile özete; somut olayda, eldeki davanın icra takibinden sonra açılan menfi tespit davası niteliğinde olduğu, bu suretle 2004 sayılı İİK m. 72/3 hükmünün değerlendirilmesi gerektiği, icra takibinin durdurulmasına karar verilemeyeceğinden davacı vekilinin takibin durudurulması ve hacizlerin kaldırılmasına yönelik tedbir talebinin reddinin gerektiği, icra veznesine girecek paranın davalıya ödenmemesi talebi yönünden ise Mahkemenin ....
 
@@ -105,6 +113,8 @@ Geçici hukuki korumalar hakkında genel nitelikteki 6100 sayılı HMK m. 390(3)
 1-)Davacı vekilinin İlk Derece Mahkemesinin yukarıda anılan ....arihli ara kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/1987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966075100)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLUDĞU CEVAP DİLEKÇESİNDEN ÖZETLE:Dava konusu senedin mehir senedi olduğunu, yerel örf ve adetlere uygun olarak verildiğini, senedin verilmesine hukuka ve ahlaka aykırı amaç söz konusu olmadığını, davacı tarafın iddialarını yazılı ile ispatlayamadığını, icra inkar tazminatı talep edilmesi için gereken şartların olmadığını ileri sürerek; davanın reddine, %20'den az olmamak üzere kötü niyet tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -120,6 +130,8 @@ Davalılar vekilinin Kayseri 1.Asliye Ticaret Mahkemesi'nin 22/06/2023 tarih ve 
 
 ## Ankara BAM 21. HD 2023/1878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985533800)
+
 Davacı tarafından sunulan Prof. Dr. ... tarafından hazırlanan bila tarihli hukuki mütalaa ile, davalının davacı şirkette %10 oranında iştiraki bulunduğu, taraflar arasında temelde bir vekalet akdi bulunduğunun kabul edilebileceği, tedvir yetkisini kullanan davalının titiz bir özen göstermemişse vekaleti usulü dairesinde ifa etmemiş sayılacağı, tedvir veya vekalet sözleşmesinin genel kurulda alınan ibra kapsamında yer almayacağı, taraflar arasında cari hesap sözleşmesi bulunmadığı, karşılıklı borç alacak taleplerinde cari hesaba bağlı bileşik faiz yürütülemeyeceği, tek taraflı alacak borç tespiti sonucu oluşan bakiyeye itiraz olunamayacağı ve bu işlemlerin ibra edildiği iddiasının hukuki dayanaktan yoksun olduğu tespit edilmiştir.
 
 …
@@ -128,10 +140,12 @@ Mahkemece asıl ve birleşen davalarda yapılan yargılama sonunda yukarıda öz
 
 …
 
-Hal böyle olunca, mahkemece asıl davada menfi tespit talebi yönünden ispat külfetinin davalı üzerinde bulunduğu, davalının davacıdan cari hesaptan kaynaklanan alacağı bulunduğunu usulüne uygun delillerle ispatlaması gerektiği, davalıya verilen tedvir yetkisi kapsamında davacının davalının vesayeti altında yönetildiği, davacı şirket yönetim kurulunun davalının verdiği tavsiye niteliğindeki kararları denetleme hak ve yetkisi bulunmadığı, verilen tavsiye kararlarının sorgulanmadan yönetim kurulunda karar haline dönüştürüldüğü, davacı şirket genel kurulundaki hakim çoğunluğun davalı şirkete ait olduğu, davacı şirket ticari kayıt ve defterlerinin davalı şirketin kontrolü altında tutulduğu, salt davalı defterlerinde kayıtlı bulunan alacağın davacı defterlerinde de kayıtlı bulunmasının davalının davacıdan alacaklı olduğunu göstermeyeceği, hesap mutabakatlarının da davacının davalının vesayeti altında bulunması nedeniyle davalının alacaklı olduğunu gösteren belge niteliğinde kabul edilemeyeceği, alacağın varlığının davalı... tarafından kayıtlara esas müstenidatla ispatlanabileceği, bu anlamda da herhangi bir dayanak sunulmadığından davalı...'in davacı...
-Şeker'den alacaklı olduğunu usulüne uygun delillerle ispatlayamadığı gözetilerek menfi tespit davasının kabulüne karar verilmesi gerekirken, yanılgılı gerekçe ile yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
+Hal böyle olunca, mahkemece asıl davada menfi tespit talebi yönünden ispat külfetinin davalı üzerinde bulunduğu, davalının davacıdan cari hesaptan kaynaklanan alacağı bulunduğunu usulüne uygun delillerle ispatlaması gerektiği, davalıya verilen tedvir yetkisi kapsamında davacının davalının vesayeti altında yönetildiği, davacı şirket yönetim kurulunun davalının verdiği tavsiye niteliğindeki kararları denetleme hak ve yetkisi bulunmadığı, verilen tavsiye kararlarının sorgulanmadan yönetim kurulunda karar haline dönüştürüldüğü, davacı şirket genel kurulundaki hakim çoğunluğun davalı şirkete ait olduğu, davacı şirket ticari kayıt ve defterlerinin davalı şirketin kontrolü altında tutulduğu, salt davalı defterlerinde kayıtlı bulunan alacağın davacı defterlerinde de kayıtlı bulunmasının davalının davacıdan alacaklı olduğunu göstermeyeceği, hesap mutabakatlarının da davacının davalının vesayeti altında bulunması nedeniyle davalının alacaklı olduğunu gösteren belge niteliğinde kabul edilemeyeceği, alacağın varlığının davalı... tarafından kayıtlara esas müstenidatla ispatlanabileceği, bu anlamda da herhangi bir dayanak sunulmadığından davalı...'in davacı...'den alacaklı olduğunu usulüne uygun
+delillerle ispatlayamadığı gözetilerek menfi tespit davasının kabulüne karar verilmesi gerekirken, yanılgılı gerekçe ile yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
 
 ## İstanbul BAM 13. HD 2023/1781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973317100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 19/10/2021 tarih ve 2019/990 Esas - 2021/946 Karar sayılı kararında;"...Dava, takibe konu çekler nedeni ile borçlu olunmadığının tespiti istemine ilişkindir. İstanbul Bölge Adliye Mahkemesi 13.
 
@@ -142,6 +156,8 @@ Toplanan deliller ve tüm dosya içeriğine göre, sübut bulmayan davanın redd
 Hukuk Dairesi'nin 2022/2251 Esas 2023/4410 Karar sayılı 12/07/2023 tarihli ilamı ile bozulup Dairemizce bozmaya uyularak yeniden karar verildiğinden, tarafların istinaf talebine ilişkin olarak ayrıca karar verilmeksizin, uyma kararı verilen Yargıtay bozma ilamı uyarınca davanın esası hakkında yeniden hüküm kurulmak suretiyle; davanın reddine yönelik karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 3. HD 2023/1645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897398900)
 
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre, Dava, kaçak elektrik fatura bedellerinin istirdat-alacak talebine yöneliktir. Menfi tespit davasında ispat yükü kural olarak davalıya düşer. Her iki taraf da, ispat yükünün kime düştüğünü gözetmeden, delil göstermişler ise, bu halde hakim öncelikle ispat yükünün hangi tarafa düştüğünü araştırmadan, ilk önce tarafların gösterdikleri delilleri incelemekle yükümlüdür. Tarafların gösterdikleri delillerin hakime dava hakkında bir kanaat vermemesi halinde, ispat yükünün hangi tarafa düştüğünün tespiti ile, uyuşmazlık konusu vakıanın ispatını istemesi gerekir. Somut olayda, davacı davalı borcu olmadığını ileri sürdüğünden, alacağın varlığını ispat yükünün davalıya ait olduğu açıktır. Alınan kök ve ek raporda;davacının mevzuata uygun kesilen enerjiyi sözleşmesiz ve kaçak olarak mükerrer şekilde kaçak elektrik kullandığı, buna dair tutanak ve tahakkukların incelendiği, davacının kaçak elektrik kullandığı ve ilgili yönetmelik hükümleri gereği hesaplama yapıldığı belirtilmiştir.
 Bu kapsamda alınan kök bilirkişi raporunda , davalının dava konusu kuruma kayıtlı sayaç üzerinden sözleşmesiz enerji kullanmak ve dağıtım lisansı sahibi tüzel kişinin ilgili mevzuata uygun olarak kestiği elektrik enerjisini, davacının mücbir sebep halleri dışında açmak suretiyle ‘’Kaçak Elektrik Tüketimi” yaptığı,buna göre yönetmelik hükümleri açısından ,06.02.2020 tarih ve ... seri No.lu Kaçak/Usulsüz Elektrik Kullanım Tespit tutanağı için davacıya tahakkuk ettirilen 8.274,25 TL tutarlı fatura ve 11.03.2020 tarih ve ... seri No.lu No.lu Kaçak/Usulsüz Elektrik Kullanım Tespit tutanağı için davacıya tahakkuk ettirilen 10.606,56 TL tutarlı faturaların EPDK’nın kurul kararları ile belirlenen tarifelere uygun olduğu,11.09.2020 tarih ve ... seri nolu Kaçak/Usulsüz Elektrik Kullanım Tespit Tutanağına için davacıya tahakkuk ettirilen faturada Enerji fonu, TRT Fonu ve BTV vergilerinin mükerrer olarak hesaplandığı davacının 22.09.2020 tarihinde ödemiş olduğu faturadan 73.02 TL alacaklı olduğu belirlenmiştir.

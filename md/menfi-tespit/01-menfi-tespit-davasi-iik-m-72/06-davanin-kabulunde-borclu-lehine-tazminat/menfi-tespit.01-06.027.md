@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2020/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575460700)
+
 …
 
 : Dava takibe konu çekten dolayı borçlu bulunmadığının tespiti ile çek bedelinin istirdadı ve kötüniyet tazminatı istemlerine ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Somut uyuşmazlıkta; ispat yükü davacı tarafta olup davanın niteliği gereği mahkeme, tarafların delilleri ile bağlıdır. Mahkemece birleşen dosya davalısı ... aleyhindeki dosyaların UYAP sorgusu re'sen dosyaya eklenerek davalıların kötüniyetli olduğu kabulü ile karar verilmesi yerinde değildir. İstinaf aşamasında Dairemizce yapılan incelemede davacılar tarafından davalılar aleyhine yapılan şikayet yönünden Büyükçekmece CBS 2014/39017 Esas sayılı soruşturma dosyasının halen derdest olduğu anlaşılmaktadır. İlk derece mahkemesince TBK 74 maddesi gereğince ceza soruşturma dosyasının bekletici mesele yapılması gerekmektedir.Zira soruşturma eldeki davayı etkiler mahiyettedir.
@@ -30,6 +32,8 @@ Bu nedenle mahkemece ilgili icra dosyası getirtilerek tahsilatlar incelenerek s
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başvurusunun HMK 353/1-a-6 maddesi gereğince KABULÜ ile ilk derece mahkemesi kararının KALDIRILMASINA ve Yargılamaya devam olunması için dosyanın ilk derece mahkemesine GÖNDERİLMESİNE 2- İstinaf peşin harcı olan 31 …
 
 ## İstanbul BAM 12. HD 2020/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577514600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davalı bankanın ön inceleme aşamasında 12.02.2012 tarihli cevap dilekçesiyle davayı kabul ettiğini beyan ettiği, vekaletnamesinde davayı kabule dair yetkisinin bulunduğu, icra dosyası kapsamında da davacıların mal varlığına herhangi bir fiili veya kaydi herhangi bir haciz işlemi bulunmadığı gözetilerek davalının kötüniyeti ispatlanamadığından yasal şartlar oluşmadığından tazminata hükmedilmeyerek davanın kabulüne karar verilmiştir.
 
@@ -45,6 +49,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvuru
 
 ## İstanbul BAM 44. HD 2020/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600286500)
+
 17/12/2012 tarihli genel kredi sözleşmesi incelendiğinde, davacının imzasının bulunmadığı anlaşılmıştır. TBK 'nun 583. maddesinde, kefalet sözleşmesi yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe, kefaletin geçerli olmayacağına ilişkin amir hükmü dikkate alındığında, kefilin, sorumlu olduğu azami miktarı ve kefalet tarihini, kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır ve TBK'nun 583.maddesindeki bu koşullar, geçerliliğe ilişkin şekil şartı kabul edildiğinden, bu unsurlarda eksiklik bulunması halinde, herhangi bir yoruma ihtiyaç kalmadan kefalet sorumluluğu da geçersiz sayılır. Bu haliyle, yasa koyucu tarafından geçerlilik koşulu olarak kabul edilen şekli unsurlar yerine getirilmeliğinden davalının kefaleti geçersizdir. (Yargıtay 19.HD 2016/6371 E. 2016/9497 K.; Yargıtay 19.HD 2015/1415 E-2020/720 K.; Yargıtay 11.HD. 2015/2504 E. 2015/3630 K.). Dolayısıyla davalı, söz konusu 17/12/2012 tarihli genel kredi sözleşmesine dayalı olarak kefil sıfatıyla sorumlu tutulamaz , zira davacının bu kredi sözleşmesinde kefaletleri bulunmamaktadır.
 Söz konusu bu yeni kredi sözleşmesinde taraflar arasında imzalanan ilk kredi sözleşmesinin devamı niteliğinde olduğuna veya ilk kredi sözleşmesi ile bağlantı olduğuna dair bir ibare de bulunmamaktadır. Her ne kadar sözleşmenin bağlantılı limit artışı ek sayfasında 30/01/2008 tarihli sözleşmeye atıf yapılmış ise de, bu sözleşmenin eki niteliğinde olup, sözleşme içiriğinde yer almayıp, davacının imzasını da taşımadığı anlaşılmıştır. İ.İ.K' nun 72/5 maddesi uyarınca, menfi tespit davası açan borçlu lehine kötü niyet tazminatına hükmedilebilmesi için icra takibinin haksız olmasının yanı sıra takibin kötü niyetle yapılması da zorunludur. Bir başka deyişle, takibin kötü niyetle yapıldığının iddia ve ispat edilememesi halinde, sadece takibin haksız olması nedeniyle borçlu lehine kötü niyet tazminatına hükmedilebilmesi olanaklı değildir. İcra takibinde bulunan alacaklının da kötü niyetli olup olmadığının somut olaya özgü olarak değerlendirilmesi gerekir.
 
@@ -56,6 +62,8 @@ Nitekim, Yargıtay Hukuk Genel Kurulunun 20.06.1980 tarihli ve 1979/9-82 E., 198
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1.b.1. maddesi uyarınca ESASTAN REDDİNE; Davacı vekilinin istinaf başvurusunun ise 6100 Sayılı HMK'nın 353/1.b.2. Maddesi gereğince KISMEN KABULÜ ile; ilk derece mahkemesinin istinafa konu kararın kaldırılarak işin esası hakkında Dairemizce yeniden hüküm verilmesine …
 
 ## İstanbul BAM 44. HD 2020/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599711200)
 
 İcra Müdürlüğü'nün ... sayılı dosyasında dayanak yapılan senedin teminat senedi olması ve sözleşme gereği takip tarihinde davalının talep edebileceği herhangi bir alacağı bulunmaması nedeniyle davacının davalıya borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiş, yapılan yargılama sırasında dava dilekçesini tekrarla taraflar arasındaki sözleşmenin 12.maddesi uyarınca sözleşmenin leasing sözleşmesine bağlı olarak şarta bağlı düzenlendiğini, şartın gerçekleşmemesi nedeniyle de ödenen bedelin iadesinin gerektiğini beyanla davanın kabulüne karar verilmesini talep etmiştir.
 Davalı vekili; davaya konu senetin teminat senedi olmadığını, teminat senedi içerir hiçbir unsuru da içermediğini, sözleşmede kaparonun 45.000 Euro olduğu ve cayma parası olan bu tutarın iade edilmeyeceğinin açıkça ifade edildiğini, davacının sözleşmenin 12. maddesine dayanarak iade talep etmesinin mümkün olmadığını, davacının ödediği bir peşinatın bulunmadığını, müvekkilince satılan makinelerin siparişle hazırlanan özel nitelikli ürünler olduğunu, müvekkilinin bu hali ile zarara uğratılmış olduğunu, davacının huzurdaki davada ikame ettiği kötü niyetli iş bu davanın müvekkilinin zararının daha da artmasına sebep olduğunu, davacının tedbir talebininde reddini talep ettiklerini, dava açma hakkı bulunmayan davacının haksız ve kötü niyetli olarak huzurdaki davanın reddi ile takip miktarının %20'si oranında tazminata mahkum edilmesine karar verilmesini talep etmiştir.
@@ -69,6 +77,8 @@ Somut davada davacı; dava konusu senedin, taraflar arasındaki sözleşme kapsa
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı tarafın istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-2 maddesi gereğince KABULÜ ile ilk derece mahkemesi kararının gerekçe ve hüküm olarak KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2020/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598556200)
 
 Sayılı icra takibine konu 15/10/2014 vade tarihli 10.000 TL bedelli senet sebebiyle davacının borçlu olmadığının tespitine, 2-İİK 72/5. fıkrası uyarınca takibin haksız ve kötü niyetli olduğundan anlaşıldığından takip konusu alacak miktarı olan 10.000 TL üzerinden %20 oranında hesaplanan kötü niyet tazminatının davalıdan alınarak davacıya verilmesine," karar verilmiş, karara karşı davalı vekili tarafından istinaf yoluna başvurulmuştur. Davalı vekilinin istinaf sebepleri; kira sözleşmesi ile ilgili olarak imza incelemesi yapılırken taraflarınca dosyaya sunulan Silivri ... Noterliği'nin ... yevmiye numaralı vekâletnamesinin dikkate alınmadan rapor düzenlendiği, tek bir "..." harfinden oluşan imzanın davalıya ait olduğunun tespitinin hatalı olduğu, icra takibinin bonoya dayalı olması nedeniyle buna karşı ileri sürülecek iddiaların da yazılı delille ispatlanması gerektiği, senedin teminat senedi olduğunun davacı tarafça ispat edilemediği, davanın reddine karar verilmesi gerektiği hususlarına ilişkin bulunmaktadır. Dava, takibe konu senet nedeniyle borçlu olunmadığının tespiti talebine ilişkindir.
 
@@ -91,6 +101,8 @@ Menfi tespit davasının kabulü halinde borçluyu menfi tespit davası açmaya 
 
 ## İstanbul BAM 13. HD 2019/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508086900)
+
 Şti. arasında imzalandığı, iş bu genel kredi sözleşmesinde davalı ... asıl veya müşterek borçlu ya da müteselsil kefil olarak imzasının bulunmadığı, Anadolu ... icra dairelerinin davaya konu takiplerinin dayanağı kredi hesaplarının bu kredi sözleşmesine istinaden açıldığı ve kredilerin kullandırıldığı, takip dayanağı borçların bu kredilerden kaynaklandığı anlaşılmıştır.Buna göre, asıl dava konusu takiplerin dayanağı borçların davalının imzasının bulunmadığı ... nolu 19/08/2013 tarihli genel kredi sözleşmesi kapsamında asıl borçluya kullandırılan krediden kaynaklandığı, 19/08/2013 tarihli iş bu yeni genel kredi sözleşmesi imzalanmadan önce asıl borçlu şirket ile temlik eden banka arasında imzalanmış olan ve davalının da müteselsil kefil olarak imzasının bulunduğu ... nolu 18/03/2010 tarihli genel kredi sözleşmesi ile kullandırılan kredi borcunun ödeme ile kapatıldığı, bankanın asıl borçluya ibraname verdiği, davalının asıl borçlu şirket ortaklığından ayrılmasından sonra temlik eden bankanın Pendik E5 şubesi ile asıl borçlu şirket arasında 19/08/2013 tarihli yeni bir Genel Kredi Sözleşmesi imzalandığı, bu genel kredi sözleşmesinde önceki sözleşmelerin devamı niteliğinde olduğuna
 ilişkin bir kaydın belirtilmediği, bu sözleşmede davalının imzasının bulunmadığı, yeni imzalanan kredi sözleşmesi gereğince kullandırılan kredi borcundan dolayı davalının sorumlu tutulamayacağı (Yargıtay 19 HD'nin 2018/2231-6498 E.K.; 2016/20198 E., 2018/5840 K.; 2016/20187 E., 2018/5839 K.; Yargıtay 11. HD'nin 2017/785 E., 2018/6287 K. sayılı kararları da bu yöndedir), birleşen davanın konusunu oluşturan İstanbul Anadolu .... İcra müdürlüğünün ... E. sayılı takip dosyasının dayanağı olan bononun asıl borçlu şirkete 18/03/2010 tarihli genel kredi sözleşmesi ile kullandırılan kredinin teminatı olarak verildiği, bu bonoda kefil olarak birleşen dava davacısının imzasının bulunduğu, söz konusu bononun teminat olarak verildiğinin gerek bononun tanzim tarihi, gerekse takipte İstanbul Anadolu.... İcra Müdürlüğünün ... E. sayılı ve İstanbul Anadolu .... İcra Müdürlüğünün ...
 
@@ -100,6 +112,8 @@ Her ne kadar asıl davada alacaklının itirazın iptali talebi reddedilmiş, bi
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı / birleşen davada davalının ve davalı / birleşen davada davacının her iki dava yönünden istinaf başvurularının 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2018/1087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425952700)
 
 Davalı vekili cevap dilekçesinde özetle; icra dosyası borçlusu şirketin ticaret ünvanı ile davacının ticaret ünvanının birbirinin tamamen aynısı olduğunu, davanın ikamesinde müvekkili şirkete kusur yükletilmeyeceği izahtan vareste olduğnu, söz konusu benzerlikten doğan karışıklıktan müvekkili şirkete hiçbir şekilde bilgi vermeksizin ve müvekkili şirketin söz konusu hatayı düzeltmesi için şans vermeyerek huzurdaki davayı açtığını, söz konusu sehven yapılmış olan maddi hatanın taraflarınca tespit edilmesi akabinde İstanbul .... İcra Müdürlüğü'nün ...
 
@@ -116,6 +130,8 @@ Sözkonusu kararı davacı taraf istinaf etmiştir. İstinaf sebepleri; davalı 
 Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir hükmünde, takibin haksız olması tek başına yetmemekte, ayrıca kötüniyetli olması da gerekmektedir. Davacı şirket ile takipteki borçlu şirketin ticaret ünvanın çok benzer olması sebebiyle, takibin açılması sırasında davalının birebir ünvan benzerliği sebebiyle hataya düşerek vergi kaydındaki numara farklılığından bilahare hatayı fark ederek gerçek borçluya yönelmiş olması sebebiyle yasanın 72/5 maddesinde öngörülen takibin açıldığı andaki, diğer deyişle takibin başlangıcında aranan kötüniyet şartı gerçekleşmemiştir. Davayı kabulden sonraki haciz işlemleri İİK'nun 72/5 maddesinin öngördüğü kötüniyet tazminatını gerektirmez.
 
 ## İstanbul BAM 3. HD 2018/624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409203100)
 
 Davacı vekili dava dilekçesinde özetle; davalı bankanın üçüncü kişilerce imzaladığı genel kredi sözleşmesine müteselsil kefil olduğu iddiası ile davacı aleyhine İstanbul ... İcra Müdürlüğünün ... E. sayılı dosyasından başlattığı ilamsız icra takibine itiraz edilmesi ve takibin durması üzerine banka adına davacı aleyhine açılan itirazın iptali davasının İstanbul 13.
 

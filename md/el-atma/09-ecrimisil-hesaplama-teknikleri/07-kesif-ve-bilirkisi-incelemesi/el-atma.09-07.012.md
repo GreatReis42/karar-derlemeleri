@@ -23,7 +23,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540828800)
 
-Davacı ..., 12.05.2009 ile 20.05.2009 havale tarihli dilekçeleri ve 14.07.2009 tarihli yargılama oturumunda tutanağa geçen beyanı ile teknik bilirkişi Muzaffer Yiğitoğlu’nun rapor ve krokisine göre babasına ait ancak imar paftasına göre yol ve park alanında kalan gecekonduya davalı tarafından girilmesinin engellendiğini belirterek yapılan müdahalenin önlenmesine ve 2004 yılından itibaren işgal ettiği yerin ücretinin tarafına ödenmesini ve yerin teslimine karar verilmesini istemiştir. Dava dilekçesinde yerin değeri 250 YTL olarak gösterilmiş, 24.04.2008 tarihli yargılama oturumunda ise dava konusu gecekondunun değerinin yaklaşık 15.000 YTL olduğu açıklanmıştır. Ecrimisil bedeli konusunda herhangi bir rakam bildirilmemiştir.
+Davacı ..., 12.05.2009 ile 20.05.2009 havale tarihli dilekçeleri ve 14.07.2009 tarihli yargılama oturumunda tutanağa geçen beyanı ile teknik bilirkişi ...’nun rapor ve krokisine göre babasına ait ancak imar paftasına göre yol ve park alanında kalan gecekonduya davalı tarafından girilmesinin engellendiğini belirterek yapılan müdahalenin önlenmesine ve 2004 yılından itibaren işgal ettiği yerin ücretinin tarafına ödenmesini ve yerin teslimine karar verilmesini istemiştir. Dava dilekçesinde yerin değeri 250 YTL olarak gösterilmiş, 24.04.2008 tarihli yargılama oturumunda ise dava konusu gecekondunun değerinin yaklaşık 15.000 YTL olduğu açıklanmıştır. Ecrimisil bedeli konusunda herhangi bir rakam bildirilmemiştir.
 
 …
 

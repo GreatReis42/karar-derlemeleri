@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/12469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560998900)
+
 Davacılar, davacı ...’ın davalı şirketin işletmekte olduğu hastanede fıtık ameliyatı olduğunu, ancak yapılan hatalı tıbbi uygulama sonucunda sol ayağında düşük ayak durumu oluştuğunu, tedaviden önce aydınlatılmadıklarını ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ...’ın iş gücü kaybı neden ile 1.000,00 TL maddi tazminat ve 50.000,00 TL manevi tazminat, davacılar ... ve ... için ayrı ayrı 25.000,00'er TL manevi tazminat olmak üzere toplam 100.000,00 TL manevi tazminat ile HMK’nun 107. maddesine göre belirlenecek maddi tazminatın dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemişlerdir.
 
 Davalı, davanın reddini dilemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün 
 
 ## Yargıtay 13. HD 2019/12282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645971500)
+
 Davalılar davanın reddini dilemişlerdir.
 
 Mahkemece, davacıların maddi tazminat taleplerinin reddine, davacıların davalı ... ... Hiz.
@@ -53,6 +57,8 @@ Dosya kapsamında hükme esas alınan bilirkişi raporunda davalı doktora atfı
 SONUÇ: Yukarıda açıklanan birinci bent gereğince, davacıların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/10465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549314100)
 
 Davacı, 2009 yılı Mart ayı başında geçirdiği kalp rahatsızlığı nedeniyle dava dışı özel hastaneye müracaat ettiğini ve kalp damarlarındaki tıkanıklık nedeniyle 3 adet stent takıldığını ve fakat bu işlemle istenilen sonucun elde edilemediğini, tek seçenek olarak kalp ameliyatının kaldığını, bunun üzerine davalı ... ...
 
@@ -70,6 +76,8 @@ SONUÇ: yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 13. HD 2019/6410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515042900)
+
 Davacılar vekili, davacı ...'in başağrısı şikayeti ile davalılara başvurduğunu, davalı doktorlar ... ve ... tarafından sinüzit tedavisine yönelik olarak 10.11.2006 tarihinde ameliyat edildiğini, ameliyatın kusurlu olması sebebiyle 16.11.2006 tarihinde yeniden ameliyat edildiğini, ikinci ameliyat sonucunda da devam eden şiddetli kanamalarının tedavi edilmesi için 21.11.2006 tarihinde doktor ... ve ... tarafından üçüncü kez ameliyat edildiğini, davalılarca uygulanan özensiz, hatalı ve tamamen kusurlu teşhis tedavi uygulamalar sonucunda sol gözünün görme fonksiyonunu %100 oranında kaybettiğini, davacının genç yaşta malül duruma gelmesi sebebiyle tedavi gideri ve kazanç kaybı ile olay sonrası yaşadığı acı sebebiyle uğradığı zararların tazmini bakımından davacı ... için 25.000,00TL maddi 400.000,00TL manevi tazminatın annesi ..., babası ... için 50.000,00'er TL manevi tazminatın, kardeşleri ... ve ... için 25.000,00'er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -84,6 +92,8 @@ Her ne kadar mahkemece, davacının 2006 yılı Hasta Hakları Yönetmeliğine u
 SONUÇ: Yukarıdaki 1.bentte açıklanan nedenlerle davacıların sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514147600)
 
 Davacılar, davacı ... ile ...'nın oğlu ve davacı ...'nın kardeşi olan ...'nın 20.01.2012 tarihinde davalı hastaneye hemoroid sorunun tedavisi için gittiğini, davalı doktor tarafından muayene edildiğini ve davalı doktorun ameliyat edeceğini belirterek mütevefa ...'nın karşı odaya geçmesini söylediğini, kısa bir süre sonra odaya girip çıkanlar olduğunu, davacı ...'nın odaya girdiğinde doktorların kalp masajı yaptıklarını gördüğünü ve akabinde ...'nın vefat ettiğini, ameliyat için hazırlık yapılmadığını, anestezi uygulanırken damar yolu açılmadığını, hastanın monitöre bağlanmadığını, kalp masaj aletinin ameliyat yerinde bulunmadığını ve sonradan getirildiğini, narkoz ve anestezi uzmanın ameliyat sırasında hazır bulunmadığını, ayrıca aydınlatma ve onam alınması yükümlülüğünün yerine getirilmediğini ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydı ile olay tarihinden itibaren işleyecek yasal faiziyle birlikte davacı baba ... için 7.000,00 TL destekten yoksun kalma tazminatı ile 50.000,00 TL manevi tazminatın, davacı anne ... için 7.000,00 TL destekten yoksun kalma tazminatı ile 50.000,00 TL manevi tazminatın, davacı kardeş ... için 30.000,00 TL manevi tazminatın davalılardan
 müştereken ve müteselsilen tahsiline, davacı ... tarafından davalı hastaneye ödenen 650,00 TL hastane masrafının davalı ... ...
@@ -105,6 +115,8 @@ SONUÇ: Yukarıda açıklanan birinci bent gereğince, davalının temyiz itiraz
 
 ## Yargıtay 15. HD 2018/2644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429631000)
+
 Davalı ... vekili cevap dilekçesinde, davacının ameliyat öncesi ve sonrası yapacaklarını söylendiği ve aydınlatma görevinin yerine getirildiğini, davacıya ameliyat sonrasında kullanması gereken sporcu sütyenini yanında getirmesi gerektiğinin bildirildiği ve sigara içme öyküsü bulunması nedeniye sigara içmemesi ve içilen ortamlardan uzak durması gerektiğinin bildirilmesine rağmen hastanın ameliyat sonrası kontrole geç geldiği gibi, 6 ay boyunca kullanması gereken sporcu sütyeninin yerine sentetik kumaştan oluşan bir sütyenle geldiğini, anılan balenli dar sütyeni sekiz saat boyunca kullandığını, bu nedenle iki memesinde de komprese olduğunu, hastanın iskemi repervüzyon hasarının kalıcı olması olasılığı için gerekli olan 6 saatlik iskemi süresinin aşıldığını, yapılan muayene sonucunda davacının sol meme başında kapilatire azlığı gözlendiğini, dar sütyenin çıkartılarak takibe alındığını, tedaviye uymadığı verilen ilaçları almadığı anlaşıldığından tedavisine hastane koşullarında damar yolu açılarak sabah akşam antibiyotik ve ... kesici tedavisi uygulandığını, davacının isteği üzerine 2008 yılının ocak ayında tedaviye başlandığını ve meme başı bölgesindeki deri kazınarak greft ile tekrar
 oranımına karar verildiğini, greft seçeneği için hastanın sezeryan yara izlerinden faydalanıldığını, ancak davacının verilen talimatlara uymaması kontrollere düzensiz gelmesi ve sigara kullanması nedeniyle iki kez greft konulmak zorunda kaldığını, yere düşen greftin hastaya kullanılmayıp yeni dönor alındığını, greft tuttuktan sonra meme ucunun oluştulmasının planlandığını, ilk olarak kalıcı dolgu yöntemini denendiğini, dolgunun yetersiz kalması üzerine iki kez flep cerrahi yönteminin de denendiğini, ancak istenilen yükseltinin yakalanamaması üzerine delay flep ile onarımının altı ay sonra yapılmasına karar verildiğini, davacının bu süre dolmadan davayı açtığını, kendi kusurlu davranışları sonucu komplikasyon olarak çıkan sonuçtan sorumlu olmadıklarını savunarak davanın reddini istemiştir.
 
@@ -117,6 +129,8 @@ Bu nedenlerle mahkemece yapılacak iş, aralarında plastik ve estetik cerrahi, 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404390600)
 
 Davacı vekili, müvekkilinin iki adet hayvanı sigorta teminatı ile koruma altına aldığını, kulak numarası ... olan hayvanın alındıktan sonra yavruladığı ancak daha sonra üç kez tohumlama yapılmasına rağmen gebe kalamadığını ve damızlık vasfını kaybetmesi nedeniyle veteriner hekim tarafından mecburi kesime gönderildiğini, sigorta poliçesinde damızlık vasfının yitirilmesi halinin sigorta kapsamına alındığını ileri sürerek şimdilik 500,00 TL miktarın davalıdan tahsilini talep ve dava etmiştir.
 
@@ -136,6 +150,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin adli 
 
 ## Yargıtay 3. HD 2017/17849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388010400)
+
 Davacılar; davacı ...'a 05.04.2008 tarihinde davalı doktor tarafından meme küçültme, yağ alma ve karın gerdirme ameliyatlarının yapıldığını, ancak ameliyat sonrasında davacı ...'ın karnında kalın bir ameliyat izinin kaldığını, karnının bir yanının içeri çöktüğünü, diğer yanında ise bir çıkıntının mevcut olduğunu, yine davacının göğüsleri arasındaki simetri bozulduğu gibi göğüslerinde düzensiz izler kaldığını, davalı doktorun ikinci bir ameliyatla sorunların giderilebileceğini bildirerek hatasını kabul ettiğini, ayrıca davalı doktorun gerek ameliyat öncesi, gerekse ameliyat sonrasında gerekli bilgilendirmeleri yapmadığını, bu nedenlerle davacıların evlilik ve cinsel hayatlarının bozulduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, davacı ... için 1.000 TL maddi ve 125.000 TL manevi, davacı ... için 25.000 TL manevi tazminatın 05.04.2008 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmişlerdir.
 
 …
@@ -152,6 +168,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğin
 
 ## Yargıtay 13. HD 2017/12914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388129000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, asıl ve birleşen davaların reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -167,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2017/8617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369137700)
+
 Davacılar vekili, davacılardan ...'in davalıya ait hastanede epidural anestezi yöntemi ile doğum yaptırılırken felç olduğunu, belden aşağı bölümünün uyuştuğunu ve işlevini yitirdiğini, davalının özenli bir organizasyon gerçekleştiremediğini, meydana gelen “kauda equina” sendromu ile ilgili bilgi verilmediğini ileri sürerek, davacılar lehine maddi manevi tazminat isteminde bulunmuştur.
 
 Davalı, davanın reddini dilemiştir.
@@ -181,6 +201,8 @@ Hal böyle olmasına rağmen, mahkeme gerekçesinde, 1980 doğumlu olan bir anne
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/7762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363986300)
 
 Davacı vekili; müvekkili ...'in kulaklarındaki şekil görünümünün düzeltilmesi için davalılardan ....d.
 
@@ -200,6 +222,8 @@ SON UÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şe
 
 ## Yargıtay 13. HD 2017/2686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319920700)
+
 Davacı, sol gözündeki rahatsızlığından dolayı davalı hastanede davalı doktor tarafından ameliyat edildiğini, kontrol için gittiğinde, hastane yönetiminin, davalı doktorun kalp krizi geçirdiğini ve hastanede başka göz doktorunun da olmaması nedeniyle tedavisine devam edilemeyeceğini belirterek kendisini başka bir kuruma yönlendirdiğini, burada görme yetisinin % 90'ını kaybettiğini öğrendiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, tedavi gideri için 500 TL. maluliyetine bağlı iş ve güç kaybına ilişkin olarak 5.000 TL olmak üzere toplam 5.500 TL maddi tazminat ile 100.000 TL manevi tazminat olmak üzere toplam 105.500 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -213,6 +237,8 @@ Ancak, dosya kapsamı incelendiğinde, alınan ve dosyaya kazandırılan raporla
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/1911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/346564400)
 
 Davacılar, anneleri ...'ın vücudundan yağ aldırmak amacıyla davalı şirkete ait hastanede görev yapan davalı doktora başvurduğunu ve 21.04.2005 tarihinde davalı doktor tarafından karın, basen ve bel bölgesinde bulunan fazla yağların alınması için ameliyat edildiğini, ancak annelerinin ameliyat sonrasında çok ağrı çektiğini, taburcu olabilecek durumda olmadığı halde davalılar tarafından yanında bir refakatçi bulunmadığı halde tek başına taburcu edildiğini, son derece bitkin ve perişan bir halde eve ulaştıktan 10-15 dakika sonra ise vefat ettiğini, davalı doktorun ameliyatın riskinin bulunmadığını bildirmesi nedeniyle annelerinin bu ameliyatı yaptırdığını, davalıların hatalı tıbbi müdahaleleri sonucu annelerini kaybetmiş olmaları sebebiyle maddi ve manevi zarara uğradıklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile her bir davacı için ayrı ayrı 10.000 TL maddi ve 40.000 TL manevi olmak üzere toplam 100.000 TL tazminatın ölüm tarihinden itibaren avans faizi, reeskont faizi, mevduat faizi ve yasal faizlerden en yüksek olanı üzerinden hesaplanarak faizi ile birlikte davalılardan tahsilini istemiştir.
 
@@ -229,6 +255,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar yarar
 
 ## Yargıtay 11. HD 2017/749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/298069100)
+
 Davacı vekili, müvekkilinin 11.06.2014 tarihinde kendisine uygulanan kolonoskopi işlemi sonrasında rahatsızlandığını ve bir süre yatılı tedavi gördüğünü ileri sürerek davalının 30738591 sayılı poliçeyle sigortalı doktorun hatalı tıbbi uygulamaları nedeniyle Tıbbi Kötü Uygulama Zorunlu Mesleki Sorumluluk Sigortası kapsamında 50.000,00 TL maddi, 200.000,00 TL manevi tazminat ödemesini talep etmiştir.
 
 Davalı vekili, talebin reddini savunmuştur.
@@ -240,6 +268,8 @@ Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce, bilirkişi raporunda ola
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 13. HD 2017/344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318244200)
 
 Davacı, 15/01/2008 tarihinde sağ dizindeki ağrı nedeniyle davalı ... Hastanesi'ne başvurduğunu ve bir dizi tahlil sonucunda geri gönderildiğini, daha sonra sağ dizindeki şişlik ve ağrılar sonucunda tekrar davalı ... Hastanesine başvurduğunu ve 28/02/2008 tarihinde davalı doktor ... tarafından ameliyat edildiğini, iyileşme olmadığını ve sağ dizinin daha da kötü bir hal aldığını, bunun üzerine ...
 

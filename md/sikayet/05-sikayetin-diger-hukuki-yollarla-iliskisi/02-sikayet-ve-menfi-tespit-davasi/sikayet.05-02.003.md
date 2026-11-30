@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010265000)
+
 Davacı vekili; davalı tarafından müvekkili aleyhinde ilamsız icra takibi başlatıldığını, ödeme emrinin usulüne uygun tebliğ edilmediğini, İktisadi İşletme adresine tebliğ edildiğini, İktisadi İşletme tarafından takibe itiraz edildiğini ve icra müdürlüğünce takibin durdurulduğunu, takibin durdurulmasına binaen davalı tarafça İktisadi İşletme tarafından takibe itiraz edilmeyeceği gerekçesiyle memur muamelesini şikayet yoluna başvurulduğunu, Bakırköy 5.
 
 …
@@ -39,6 +41,8 @@ Hukuk Dairesinin 2019/100 Esas, 2019/1120 Karar sayılı kararıyla;
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005556300)
 
 Davacı vekili; davalının, borçlu ... hakkında Antalya 1. İcra Müdürlüğünün 2009/23250 E. sayılı dosyasıyla icra takibi yaptığını, takip dosyasından müvekkiline haciz ihbarnameleri gönderildiğini, gönderilen ikinci haciz ihbarnamesinin usulsüz olduğuna ilişkin şikayetlerinin Antalya 3.
 
@@ -60,6 +64,8 @@ Tebligat Kanunu'nun 21 inci maddesi gereği Reşatbey Mahalle Muhtarına tebliğ
 
 ## Yargıtay 12. HD 2023/8373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984921700)
+
 Somut olayda alacaklı ... tarafından borçlular ...Petrol ... Ltd. Şti., ..., ... ve diğerleri aleyhine 30.06.2017 tanzim 25.04.2018 vade tarihli bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatıldığı, itiraz eden borçlular vekilince borca itiraz ve sair iddialarla icra mahkemesine başvuruda bulunulduğu, Bölge Adliye Mahkemesince borçlular tarafından İstanbul 4. Asliye Ticaret Mahkemesinin 2020/143 E. 2022/127 K. sayılı dosyasında açılan menfi tespit davasının kabulüne karar verildiği ve kararın kesinleştiğinden bahisle takibin borçlular yönünden durdurulmasına karar verilmişse de, Dairemizce İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesine yazılan müzekkere sonucu, 23.11.2023 tarihinde mahkemece verilen cevabi yazıya göre, İstanbul 4. Asliye Ticaret Mahkemesinin 2020/143 E. sayılı dosyasının istinaf incelemesi için İstanbul Bölge Adliye Mahkemesi 12.
 Hukuk Dairesinde bulunduğu ve 2022/1588 E. sırasına kaydının yapıldığı, kararın kesinleşmediği anlaşılmakla, Bölge Adliye Mahkemesince menfi tespit davasının kesinleştiğinden bahisle verilen kararın hatalı olduğu bu sebeple istinaf dilekçesinde ileri sürülen sebepler incelenerek oluşacak sonuca göre karar verilmesi için Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
 
@@ -68,6 +74,8 @@ Hukuk Dairesinde bulunduğu ve 2022/1588 E. sırasına kaydının yapıldığı,
 Ancak yukarıda belirtilen rapor içerikleri değerlendirildiğinde, borçlunun borçlanma iradesi olmaksızın başka bir amaçla bir protokole atılan imzalar kullanılarak elde edilen belgenin arka yüzüne senet formatının aktarılarak doldurulmak suretiyle senet haline dönüştürüldüğü, bu haliyle takibe konu bononun kayıtsız şartsız borç ikrarı içermediğinden bononun kayıtsız şartsız borç ikrarı içermesi unsurunun eksik olduğu anlaşılmaktadır. Şu hale göre alacağın varlığı ve miktarı yargılamaya muhtaç hale geldiğinden ve genel hükümlere göre dava açmak sureti ile alacağı ispat ederek hüküm almak yükümlülüğü de alacaklıya ait olduğundan, takibin İİK nun 170/a maddesi uyarınca iptaline karar verilmesi gerekmekte olup bu gerekçe ile kararın bozulması görüşünde olduğumdan çoğunluğun işin esasının incelenmesi gerekçesi ile kararın bozulması yönündeki gerekçesine katılamıyorum.06.12.2023 …
 
 ## Yargıtay 11. HD 2023/5834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967459500)
 
 Davacı vekili; toplam 100.000,00 TL bedelli iki adet senet dolayısıyla davalı aleyhine icra takibi başlattıklarını, davalının kötü niyetli olarak imzaya itiraz ettiğini, senetlerin kambiyo senedi olmamasını gerekçe göstererek icra hukuk mahkemesinde açtığı şikayet davası devam ederken bakiye alacaktan feragat edip 55.000,00 TL karşılığında dosya borcunu kapattıklarını, bu sırada icra hukuk mahkemesince takibe konu senetlerin kambiyo vasfı taşımadıkları, bu nedenle kambiyo takibi yapılamayacağından takibin iptaline karar verildiğini, bunun üzerine davalının müvekkiline ödediği 55.000,00 TL yönünden icranın iadesi işlemlerine geçtiğini, sonuçta müvekkiline ait aracın satılmasına karar verildiğini, oysa takibin iptal edilmesinin alacağı ortadan kaldırmadığını, takibe konu senetlerdeki imzaların davalıya ait olduğunu ileri sürerek müvekkilinin Ankara 4.İcra Müdürlüğünün 2007/8082 E. sayılı dosyası üzerinden aleyhine yürütülen icranın iadesi işlemi nedeniyle icra işlemlerinin ve 19.11.2009 tarihli satış işleminin durması için tedbir karar verilmesini ve davalı tarafa borçlu olmadığının tespitini, %40 oranında tazminatın tahsilini talep etmiştir.
 
@@ -82,6 +90,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile Ankara 4. İcra M�
 
 ## Yargıtay 12. HD 2023/5545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946147100)
+
 Davacı alacaklı vekili müvekkili hakkında verilen karar kesinleşmeden fer'ilerinin takibe konulabileceği halde icra müdürünün dayanak ilamı menfi tespit olarak değerlendirip taleplerinin reddine karar verdiğini yalnız dayanak ilamın her ne kadar menfi tespit davası olarak açılmış ise de yargılama sırasında istirdat davasına dönüştüğünü eda hükmünün içeriği itibariyle kesinleşmeden infazın mümkün olduğunun beyanla icra müdürlüğünün davalıya icra emri gönderilmesine ilişkin taleplerinin reddine dair kararın kaldırılmasını talep etmiştir.
 
 …
@@ -94,6 +104,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/5125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988761400)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile kesinleşmiş menfi tespit kararının borçlu tarafından icra dosyasına ibraz edildiği, icra müdürlüğünce 19.02.2021 tarihli davalı bankaya yazılan haciz fek yazısında banka nezdinde belirtilen hesaplar üzerine konulan hacizlerin kaldırılmasının talep edildiği, bu kapsamda haciz fek yazısının bankaya tebliğ edildiği, bundan sonra yeniden icra müdürlüğünce banka hesapları üzerine haciz konulması yönünde alınmış bir kararın dosyada olmadığı, haciz fek yazısının yazılması ve tebliğ edilmesi nedeniyle icra müdürlüğünce yapılacak başka bir işlemin olmadığı, istinaf dilekçesinde belirtilenin aksine dava dosyasının tarafların gelmemesi nedeniyle işlemden kaldırılmadığı ve davanın açılmamış sayılmasına da karar verilmediği, dosya kapsamı, ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vaka ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık olmadığı ve hükümde kamu düzenine aykırılık bulunmadığı gerekçesi ile istinaf başvurusunun HMK'nın 353/1-b.1. maddesi uyarınca esastan reddine karar verilmiştir.
 
 …
@@ -101,6 +113,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ke
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/4884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988366800)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile İİK 89. maddesinde üçüncü kişi, birinci haciz ihbarnamesinin kendisine tebliğ edildiği tarihten itibaren 7 gün içinde itiraz etmez ise, borç üçüncü kişinin zimmetinde sayılacağı, üçüncü kişiye ikinci haciz ihbarnamesi gönderilerek, 7 gün içinde itiraz edebileceği, aksi halde zimmetinde sayılan borcu icra dairesine ödemesinin isteneceği, üçüncü kişi, ikinci haciz ihbarnamesine de itiraz etmez ise, borcun zimmetinde sayılmasının kesinleşeceği, bu durumda kendisine, üçüncü haciz ihbarnamesi gönderilerek, zimmetinde sayılması kesinleşen borcu, 15 gün içinde banka hesabına ödemesi veya aynı onbeş gün içinde takip alacaklısı aleyhine menfi tespit davası açması, aksi halde, zimmetinde sayılan borcu ödemeye zorlanacağının bildirileceği, üçüncü kişi 15 gün içinde dava açmaz ve zimmetinde sayılan borcu ödemez ise, icra dairesinin üçüncü kişinin zimmetinde sayılan borca yetecek kadar mal veya parasını haczedip satarak elde edilen para ile takip alacaklısının alacağını ödeyeceğinin düzenlendiği, somut olayda İİK'nın 89. maddesinde düzenlenen bu usul tamamlanmadan muhtıra ile bahsi geçen miktarın dosyaya ödenmesinin mümkün
 olmadığı gerekçesiyle başvurunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle şikayetin kabulüne, 11.03.2021 tarihli muhtıranın iptaline karar verilmiştir.
@@ -110,6 +124,8 @@ olmadığı gerekçesiyle başvurunun kabulü ile İlk Derece Mahkemesi hükmü 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956321200)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine 30.09.1998 vadeli 8.000,00 DM miktarlı ve 30.11.1998 vadeli 8.000,00 DM miktarlı iki adet kambiyo senedine istinaden kambiyo senetlerine özgü haciz yoluyla icra takibi başlattığını, takibin itiraz edilmediğinden kesinleşerek maaş kesintileri yapıldığını, müvekkiline ait bir arsanın icra dosyasından satıldığını, müvekkili tarafından davalıya elden ödemeler yapıldığını, dosyaya sunulan ödeme tutanağından da anlaşılacağı üzere 09.07.1999 tarihinde davalıya yapılan ödemenin dosyaya bildirilmediğini, davalının avans faizi talep edebilecekken fahiş faiz talep ettiğini, takipten sonraki faizin değişken oranlarda avans faizi olarak icra müdürlüğünce resen hesaplanması gerektiğini, icra müdürlüğünden yapılan dosyanın bakiye borç hesabının avans faizi olarak hesaplanması talebi kabul edilerek kalan borcun yapılan hesap uyarınca icra dosyasına ödendiğini, davalının dosya hesabına itirazı üzerine icra hukuk mahkemesince faiz oranına süresi içinde itiraz edilmediği ve takibin kesinleştiği gerekçesiyle davanın kabulüne dair verilen kararın onandığını, icra hukuk mahkemesinin kararına göre dosya borcunun 07.11.2013 tarihinde 94.921,28
 TL olduğunu, akabinde icra dairesinin kapak hesabı üzerine 19.986,21 TL'nin davacı tarafından dosyaya yatırıldığını ileri sürerek davacının fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla 74.635,07 TL miktarda borçlu olmadığının tespitine, davalı kötü niyetli olduğundan haksızlığı anlaşılan takip konusu alacağın %20'sinden az olmamak üzere uğradıkları zararın davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -128,10 +144,14 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 
 ## Yargıtay 12. HD 2023/4282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918421900)
+
 Az yukarıda belirtildiği üzere HMK hükümleri genel mahkemelerin görev ve yetkilerini belirlemiş bu mahkemelerden verilen görevsizlik kararı üzerine yapılacak işlemleri 20. madde de açıkça düzenlemiştir. Özel mahkemelerin görevine girmeyen konularda bu mahkemelere yapılan başvuruların nasıl sonuçlandırılacağı HMK 20. maddesi kapsamında değildir. İcra İflas Kanununda düzenlenen şikayet niteliğindeki başvuruda icra mahkemesi hakimi ancak şikayeti görev yönünden reddedebilir. İcra mahkemesi istisnalar saklı kalmak koşulu ile "takip hukukuna ilişkin uyuşmazlık"lara bakar ve bununla görevlidir. Bu tür işlemler hakkında görevsizlik ve gönderme kararı veremez. İstem ya ret ya kabul edilir. Buna karşın, (örneğin boşanma veya menfi tespit gibi) dava niteliği taşıyan ve değerine göre Sulh veya Asliye Hukuk Mahkemelerinin (genel mahkemelerinin) görevine giren davaların İcra Mahkemesinde açılmış olması halinde açık maddi hata ile gelindiğinin kabulü ile o dava ile ilgili dilekçenin ilgili mahkemeye gönderilme kararını verebilecektir.
 Aksi düşünüldüğünde itirazın kaldırılması taleplerinde, yargılama gerektiğinin kabulü halinde de yargılamayı yapacak yeri belirleyip görevsizlikle birlikte gönderme kararı verilmesi gerektiği sonucu çıkar ki bu özel mahkeme olan icra mahkemelerinin kuruluş ve işleyiş amacına aykırıdır. Belirttiğim bu nedenlerle direnme gerekçesinin kabulü ile daire kararının düzeltilmesi gerektiği düşüncesinde olduğumdan çoğunluğun gönderme kararına katılamıyorum.15.06.2023 …
 
 ## Yargıtay 12. HD 2023/3942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941449400)
 
 Davalı borçlu ... cevap dilekçesinde; takibe konu sözleşmenin taraf olmadığını, davacı alacaklıya vekalet vermediğini ve borcunun bulunmadığını savunarak davanın reddini talep etmiştir.
 
@@ -150,6 +170,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 11. HD 2023/3940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933651300)
+
 Davacı vekili dava dilekçesinde; davalı şirket tarafından dava dışı Mardin Su ve Kanalizasyon Genel Müdürlüğü aleyhine Mardin İcra Müdürlüğünde başlatılan icra takip dosyasından müvekkili bankaya 1 inci ve 2 nci haciz ihbarnamelerinin gönderildiğini, müvekkili bankanın süresi içinde haciz ihbarnamelerine cevap verdiğini ve itiraz edildiğini, ancak itirazlara rağmen ilgili icra dosyasından 2004 sayılı İcra ve İflas Kanunu'nun (2004 sayılı kanun) 89 uncu madde hükmüne aykırı olarak 21.06.2019 tarihli üçüncü haciz ihbarnamesinin gönderildiğini, haciz ihbarnamelerine karşı Mardin İcra Hukuk Mahkemesinde şikayet yoluna gidildiğini, akabinde menfi tespit davası açılmadan önce zorunlu dava şartı olan arabuluculuk yoluna 08.07.2019 tarihinde başvuru yapıldığını ancak sonuç alınamadığını, davalı tarafından hukuka aykırı olarak gönderilen haciz ihbarnameleri nedeniyle iş bu menfi tespit davasını açma zorunluluğu doğduğunu ileri sürerek İcra Müdürlüğü dosyasından gönderilen haciz ihbarnamelerine konu olan borca ilişkin müvekkilinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -166,7 +188,9 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/3734 K.
 
-Davacı vekili; davalının davacı hakkında icra takibine konu ettiği bononun bedel hanesinde tahrifat yaparak 60.000,00 TL olan miktarı 160.000,00 TL yaptığını, bu nedenle davacının İcra Hukuk Mahkemesine şikayette bulunduğunu, tarafların bir araya gelerek dava dışı Şuayip Akkır'ın da borçlarını birleştirerek borç yenilemesi ve karşılıklı olarak icra takibi ile icra hukuk mahkemesi dosyalarından feragat edilmesine yönelik 28.01.2014 tarihli anlaşma düzenlendiğini, anlaşmanın yürürlükte olmasına rağmen davalının icra takibinden feragat etmeyerek takibe devam ettiğini ileri sürerek tahrif edilen bonoya dayalı takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946980100)
+
+Davacı vekili; davalının davacı hakkında icra takibine konu ettiği bononun bedel hanesinde tahrifat yaparak 60.000,00 TL olan miktarı 160.000,00 TL yaptığını, bu nedenle davacının İcra Hukuk Mahkemesine şikayette bulunduğunu, tarafların bir araya gelerek dava dışı ...'ın da borçlarını birleştirerek borç yenilemesi ve karşılıklı olarak icra takibi ile icra hukuk mahkemesi dosyalarından feragat edilmesine yönelik 28.01.2014 tarihli anlaşma düzenlendiğini, anlaşmanın yürürlükte olmasına rağmen davalının icra takibinden feragat etmeyerek takibe devam ettiğini ileri sürerek tahrif edilen bonoya dayalı takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
 
@@ -177,6 +201,8 @@ Davalı vekili; davacının tecdit iddiasının doğru olmadığını, taraflar 
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile borcun dayanağının bir kambiyo senedi olduğu, takip dayanağı 160.000,00 TL bedelli bononun gerçekte 60.000,00 TL bedelli iken davalı tarafından 160.000,00 TL'lik senet haline getirildiği, bu nedenle tahrifat öncesi şekline göre davacı bakımından 60.000,00 TL bedelli senet olduğu, hesap bilirkişi tarafından işlemiş faizin taleple bağlı kalınarak %9 yasal faiz olarak 1.740,00 TL olarak hesap edildiği, davalı tarafından icra takibinde talep edilen ihtiyati haciz masrafı ve vekalet ücreti bakımından ise Lüleburgaz 1. Asliye Hukuk Mahkemesinin 2013/343 Değişik İş sayılı dosyasında ihtiyati haciz isteyen ... tarafından yapılan yargılama giderinin 68,05 TL, vekâlet ücretinin ise 245,00 TL olduğu tespitleri yapılarak davanın kısmen kabul kısmen reddiyle Lüleburgaz 2. İcra Müdürlüğünün 2013/15201 E. sayılı takip dosyasında davacının davalıya 103.045,34 TL'lik kısımdan dolayı borçlu olmadığının tespitine ve 62.053,05 TL miktara yönelik menfi tespit talebiyle koşullar oluşmadığından tazminat talebinin reddine karar verilmiştir.
 
 ## Yargıtay 12. HD 2023/3039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932270600)
 
 Davalı alacaklı duruşma verdiği cevabında; takibe konu senedin hayvan alım satımı karşılığında muteriz borçlulardan alındığını, üçüncü kişiye yapıldığı iddia edilen ödemeyi kabul etmediğini, tarafına ödeme yapılmadığını, takipte doğru miktar talep edilmesine rağmen icra müdürlüğünce sehven takip talebindeki miktardan fazla olacak şekilde ödeme emri düzenlendiğini savunarak itirazın reddini talep etmiştir.
 
@@ -190,6 +216,8 @@ Hek. ...'dan 24.09.2013 tarihinde teslim aldım" cümlelerinin yazılı olduğu 
 Temyiz olunan Mahkeme kararının yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nın 366. ve HUMK'un 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2023/2946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910838100)
 
 Davacılar vekili dava dilekçesinde; takibe dayanak ilamın kesinleşmeden icraya konulduğunu, ilamda ''İstanbul 29. İcra Müdürlüğünün 2019/35433 Esas sayılı takip dosyası nedeni ile davacının borçlu olmadığının tespiti"ne karar verilmiş olduğunu, İcra ve İflas Kanunu'nun 72/4. maddesi gereğince menfi tespit konulu ilamın kesinleşmeden takibe konulmasının mümkün olmadığını ileri sürerek takibin iptaline karar verilmesini talep etmiştir.
 
@@ -207,6 +235,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/2040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887116100)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; menfi tespit davasında kararın kesinleşme tarihine kadar davalı ... ....Ltd. Şti. yönünden zaman aşımının işlemeyeceği gözetildiğinde takip dayanağı senet yönünden 3 yıllık zaman aşımı süresinin dolmadığı, takip dayanağı bonoda lehdar durumunda olan ... ... İnş...Ltd. Şti. hakkında davacının borçlu olmadığının tespitine dair verilen kararın yetkili hamil olan ve senedi ciro ile eline geçiren takip alacaklısına karşı ileri sürülemeyeceği, bu alacaklı yönünden senedin kambiyo vasfını ortadan kaldırmayacağı, borçlu tarafından borca itirazına ilişkin İİK'nın 169. maddesinde sayılan nitelikte belge de sunulmadığı, davacının zamanaşımı itirazı, borca itiraz ve şikayetlerinin yerinde olmadığı belirtilerek istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -214,6 +244,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; m
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887465800)
 
 Davalı alacaklı vekili cevap dilekçesi sunmadı. Duruşmada, menfi tespit davasının henüz kesinleşmediğini beyan ederek şikayetin reddini talep etti.
 

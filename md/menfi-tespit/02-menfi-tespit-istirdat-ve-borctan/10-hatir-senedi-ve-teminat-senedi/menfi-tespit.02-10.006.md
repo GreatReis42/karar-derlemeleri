@@ -50,6 +50,8 @@ Temlik eden davalı .... ile takip dayanağı bononun keşidecisi şirket arası
 
 ## Adana BAM 9. HD 2026/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207538000)
+
 DAVACILAR İDDİA VE SAVUNMALARININ ÖZETİ :
 
 …
@@ -100,6 +102,8 @@ Kambiyo senetlerine ilişkin menfi tespit davalarında dava konusu senedin temin
 
 ## Adana BAM 9. HD 2026/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201861800)
+
 Davalı ... ... vekili cevap dilekçesinde özetle; öncelikle davanın açılmasında davacının hukuki yararının bulunmadığını, ayrıca bedelsizlik iddiasının sebepsiz zenginleme hükümlerine tabi olduğu hususu dikkate alınarak zamanaşımı süresinin dolması nedeniyle davanın reddinin gerektiğini, mahkeme aksi kanaatte olması halinde müvekkilinin iyi niyetli 3.
 
 …
@@ -124,6 +128,8 @@ Bedelsizliğe dayalı menfi tespit davasının yasal dayanağı 6098 Sayılı T�
 
 ## Ankara BAM 21. HD 2026/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208460300)
+
 Mahkemece yapılan yargılama sonunda 2017/17 Esas 2019/508 Karar sayılı karar ile davanın reddine karar verildiği, davacılar iflas idaresi vekilinin istinaf kanun yoluna başvurması üzerine Dairemizin 2021/253 Esas 2023/170 Karar sayılı kararıyla dosyanın heyetçe bakılması gerektiği gerekçesiyle ilk derece mahkemesi kararının kaldırılmasına, dosyanın mahkemesine gönderilmesine karar verildiği görülmüş, anılan karar üzerine dosya 2023/261 Esas sırasına kaydı yapılmıştır.
 
 …
@@ -140,6 +146,8 @@ Eskişehir Asliye Ticaret Mahkemesi'nin 11/10/2023 tarih ve 2023/261 Esas 2023/8
 
 ## Kayseri BAM 6. HD 2026/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199327900)
+
 Davacı vekilinin istinaf başvuru dilekçesinden özetle; mahkemece somut olayda bonoda yer alan imzanın inkar edilmediğini, senedin illetten mücerret olduğunu, iddia olunan vakıaların varlığının yazılı delille ispat edilmediğini, dava dilekçelerinde belirttikleri üzere müvekkilleri ile davalı arasında 31/10/2017 tarihinde taş ocağı işletmesinde müvekkili ... ile dava dışı ... arasında ortaklık kurulmasına ilişkin sözleşme kurulduğunu, bu sözleşmeye istinaden tarafların sözleşmede belirtilen edimlerini yüklendiğini, buna istinaden de davaya konu bononun boş ve bedelsiz olarak davalıya teslim edildiğini, ekteki ifade evraklarında görüleceği üzere davalı ifadesinde söz konusu bononun sözleşmeye istinaden alındığını açıkça ifade ettiğini, hatta ifadesinde sözleşmeyi de sunduğunu, davalının babası olan sözlemeye e bizzat tanık olduğunu ifade eden ... ifadesinde senedin hisse satış bedeli ve yıllık kar payı karşılığında verildiğini açıkça ifade ettiğini, tüm bu beyanların ikrar niteliğinde olduğunu, en başta nakden kayıtlı senedin aslında sözleşme ortaklığına ilişkin düzenlendiği yönündeki beyanların senedin talili niteliğinde olduğunu, ispat yükünün davalıya geçtiğini, HMK md 202 hükmünde
 senetle ispat zorunluluğu bulunan hallerde delil başlangıcı bulunursa tanık dinlenebileceğinin düzenlendiğini, sözleşmede taahhüt edilen ortaklık payının 450.000 TL iken senedin 5.000.000 TL olarak doldurulmasının hayatın olağan akışına ters olduğunu, dava dilekçelerinde açıkça senedin boş olarak teslim edildiğinin belirtilmesine rağmen mahkemece senet üzerinde yazı incelemesi yapılmadığını, tahkikat aşamasında mahkemece tarafların ticari defterlerinin incelenmesine karar verildiğini, tüm bu nedenlerle resen gözetilecek hususlar neticesinde fazlaya ilişkin talep ve dava haklarının saklı kalmak kaydı ile istinaf başvurularının kabulü ile yerel mahkeme kararının kaldırılmasını, davalarının kabulü ile müvekkilinin Kayseri Genel İcra Dairesi'nin ...
 
@@ -152,6 +160,8 @@ HMK'nun 355. maddesi uyarınca istinaf itirazları ve kamu düzenine ilişkin hu
 Davacılar vekili ile davalı vekilinin istinaf başvurularının HMK'nın 353/1-a,6 maddesi uyarınca KABULÜ ile; Kayseri 1. Asliye Ticaret Mahkemesi'nin 16/09/2025 tarih ve 2023/658 Esas ve 2025/783 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 24. HD 2026/460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202393200)
 
 Davalı ... vekili cevap dilekçesinde; öncelikle görev itirazında bulunduklarını, esas bakımından ise davalı ...'ın, davaya konu edilen ve davacı ile diğer davalı ... arasındaki ortaklığın giderilmesi konulu olduğu söylenen tutanaktan habersiz olduğunu, davacı tarafından kendisine ihtarname gönderildiğinde haberdar olduğunu, davalının kendisine mesaj atarak ne olursa olsun senedi ...'a vereceğini söylediği ve ihtarı teslim alan davalı ...'ın davacıyı arayarak söz konusu senedi ...'a teslim ettiğini ve bildiği kadarıyla da ...'ın bu senedi avukatına vererek İngiltere'ye döndüğünü söylediğini iddia ettiğini, ancak bu iddiaların kesinlikle doğru olmadığını, davalı ile davacı arasında bu şekilde hiçbir konuşma geçmediğini belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -166,6 +176,8 @@ Davalı ... vekili cevap dilekçesinde; öncelikle görev itirazında bulundukla
 1-) Davacı ve davalı ... vekillerinin istinaf başvurularının HMK.'nun 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208352400)
 
 Davacı vekili; Müvekkili ile davalı arasında 10.07.2012 tarihli protokol imzalandığını, taraflar arasında daha önceden kurulan ... (... ile ... arasında) Adi ortaklığı tarafından ...'nin Rize ...'daki ...
 
@@ -199,6 +211,8 @@ Dosyadaki belgelere, kararın dayandığı delillere göre, tüm dosya kapsamı 
 
 ## İstanbul BAM 13. HD 2026/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196613200)
+
 Somut uyuşmazlığa konu 15/03/2017 düzenleme tarihli 15/08/2017 vade tarihli 200.000,00 TL bononun davacı tarafından davalı lehine düzenlendiği, senette nakden kaydının bulunduğu, davacı senedin teminat senedi olarak verildiğini iddia ettiği, davalı ise senedin davacıya teslim edilen mallara ilişkin borcuna karşılık verildiğini savunduğu, üzerinden nakden kaydı bulunan senet metninin her iki taraf tarafından talil edildiği, çift taraflı talil durumunda ispat yükünün yer değiştirmediği ve ispat yükünün senedin teminat senedi olarak verildiğini iddia eden davacı üzerinde olduğu açıktır.Davacı tarafından senedin teminat senedi olarak verildiği iddiasına ilişkin taraflar arasında akdedilen ve el yazısı ile düzenlenmemiş 15/03/2017 tarihli adi yazılı "İş Sözleşmesi"ndeki "işbu sözleşme karşılığında ...'e 200.000,00 TL'lik tarihi atılmamış teminat senedi verdim" şeklindeki kayda dayanılmış ise de, söz konusu kaydın davalı tarafından kabul edilmediği, davalının şikayeti üzerine davacı aleyhine dolandırıcılık ve özel belgede sahtecilik suçlarından başlatılan soruşturma sonrası düzenlenen iddianame üzerine Balıkesir 1.
 
 Ağır Ceza Mahkemesi'nin 2020/659 esas sayılı kovuşturma dosyasında davacının duruşmadaki beyanında taraflar arasında akdedilen sözleşmeye senedin teminat senedi olarak verildiğine ilişkin ibarenin kendisi tarafından sonradan yazıldığını kabul ettiği ve söz konusu ibarenin davalının bilgisi dahilinde yazıldığını ileri sürdüğü, ancak davalı tarafından bu hususun kabul edilmediği ve kendisinin bilgisinin bulunmadığının savunulduğu, davacı tarafından da iddiasının ispatına ilişkin yazılı bir delil dosyaya sunulmadığı, bunun yanında senedin teminat senedi olduğuna ilişkin ibarede senede açıkça düzenleme ve vade tarihlerini belirtir şekilde bir atıfta yapılmadığı, bu haliyle davacı tarafından senedin teminat senedi olduğuna ilişkin iddianın yazılı deliller ile ispat edilemediği anlaşıldığından Mahkemece senedin teminat senedi olmadığına ilişkin kabulü isabetli olmuş ve davacı vekilinin aksi istinaf sebebi yerinde görülmemiş ise de, bilirkişi heyet raporu ile davacının davalıya 55.342,10 TL borçlu olduğu, bakiye 124.657,90 TL'lik kısmından borçlu olmadığının tespit edildiği gözetilerek Mahkemece asıl davada davacının davalıya 124.657,90 TL bedel üzerinden borçlu olmadığının tespitine
@@ -221,6 +235,8 @@ Takip dayanağı senedin teminat senedi olduğu iddiasının, hangi ilişkinin t
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189649200)
 
 Somut olayda takip konusu senedin ön yüzünde yer alan kaşe üstünde iki imza olmakla birlikte davacı yanca imzanın şirket kaşesi üzerine atıldığı ve bu durumun davacı ....'i borçlu kılmayacağı iddiasına karşılık davalı yanca senet üzerinde atılan iki imzanın şirket temsilcisi ve ayrıca yine kendi adına Aval veren sıfatıyla ....’ü bağladığı iddiasında bulunulmakla birlikte Mahkemece bu hususta yapılan değerlendirme neticesinde her iki imzanın da kaşe üzerinde yer aldığı, bu nedenle ....’ün ayrıca aval veren sıfatı ile borçlandırma iradesinin bulunmadığı, dolayısıyla her iki imzanın şirketi temsilen atıldığı yönündeki tespit zımmında davacı yanın bonodan kaynaklı borçlu olmadığı yönünden açılın davanın kabulüne karar verilmiş ise de takip konusu bononun arka yüzünde az yukarıda da belirtildiği gibi "teminat senedidir" açık ibaresi olmakla birlikte bu hususta ayrıca bir inceleme ve değerlendirme yapılmadığı, zira senedin teminat senedi olduğunun anlaşılması halinde kambiyo vasfı yönünden bir değerlendirme yapılacağı gibi illeten mücerretlik olgusunun kalkması durumunda istem konusu edilen menfi tespit talebine yönelik genel hükümler dairesinde ve genel ispat kuralları çerçevesinde bir
 değerlendirme yapılarak sonuca gidileceğinden belirtilen yönde bir araştırma ve değerlendirme yapılmaksızın karar verilmiş olması eksiklik oluşturacaktır. Eksik inceleme ve araştırma ile hüküm kurulamaz.

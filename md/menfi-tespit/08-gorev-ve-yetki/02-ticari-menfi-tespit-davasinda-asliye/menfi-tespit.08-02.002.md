@@ -161,6 +161,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Adana BAM 14. HD 2026/1041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209048600)
+
 Davacı vekili dava dilekçesinde özetle; alacaklı ... Bankası'na ... firmasının borcu yüzünden müvekkiline İcra İflas Yasası 89/1-2-3 maddeleri uyarınca müzekkereler gönderildiğini ancak müvekkilinin her ne kadar bu yazıları kendisine gönderip itiraz talebinde bulunmasını istemiş ise de hukuk bürosunda yaşanan bir takım sağlık sorunları yüzünden bu haciz ihbarnamelerinde zamanında itiraz edilmediğini, müvekkili firmanın ne ... firmasına ne de ...'e herhangi bir borcunun bulunmadığını, davacı müvekkilinin şu an için teminat verecek maddi imkanının bulunmadığını, bunun yanı sıra müvekkilinin ticaret yaptığı nakil vasıtalarının haciz altında olduğunu, bu durum ... plakalı nakil vasıtasında yakalama ve haciz bulunduğunu, haksız hacizlerin kaldırılmasını, asıl borçlu ... firmasına herhangi bir borcu olmayan müvekkilinin ...
 
 …
@@ -188,15 +190,21 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 
 ## İstanbul BAM 37. HD 2026/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204383700)
+
 İstanbul 20. Asliye Hukuk Mahkemesince, "...dava dilekçesindeki açıklamalar, davaya dayanak oluşturan icra takip dosyası, ve tüm dosya kapsamına göre davaya dayanak oluşturan İstanbul 18. İcra Müdürlüğünün ... esas sayılı icra takibi kambiyo senetlerine mahsus haciz yolu ile takip olup, davaya konu ihbarnamelerin gönderildiği icra dosyalarındaki borcun sebebi kambiyo senedi olduğuna göre uyuşmazlığın asliye ticaret mahkemelerinde görülmesi gerekir. Nitekim benzer bir uyuşmazlık hakkında Yargıtay 19. Hukuk Dairesi'nin 2019/1500 Esas, 2019/4799 Karar sayılı ilamında da ihbarnamenin gönderildiği takibin kambiyo senedine istinaden yapılmış bir takip olduğu, ticari iş niteliğindeki takip dosyasından gönderilen ihbarnameye karşı açılan menfi tespit davasının ticaret mahkemesinde görülmesi gerektiği, asliye hukuk mahkemesi ile asliye ticaret mahkemesi arasındaki ilişki görev ilişkisi olduğundan mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Adana BAM 14. HD 2026/877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205868600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... plakala aracı kiraladığını, kira sözleşmesine ekli olarak takibe konu bononun müvekkili tarafından imzalandığını, amacın aracın kaza yapması, çalınması ya da ceza yemesine karşılık teminat vermek olduğunu, aracın kaza yaptığını, bu kaza nedeniyle tamirat ve kira bedellerinin ödendiğini ancak buna rağmen boş olarak imzalanan senedin doldurularak takibe konulduğunu beyan etmiş, müvekkilinin senede dayalı başlatılan takipte borçlu olmadığının tespitine ve senedin iptaline karar verilmesini talep etmiştir.
 
 ... Sulh Hukuk Mahkemesi Görevsizlik Kararında: davalının kira akdini kabul etmediğini, bu nedenle bonoya dayalı menfi tespit davasında görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2026/874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204381000)
 
 Küçükçekmece 2.Asliye Hukuk Mahkemesince,"...keşidecinin ..., lehtarın ..., düzenleme tarihinin 03/11/2024, vadenin 03/01/2025, senet bedelinin ise 1.500,000,00 TL olduğu görülmüştür.6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir.
 Diğer yandan, aynı Kanunun 778/I-ı. maddesi poliçenin iptale ilişkin 757 ilâ 763. madde hükümlerinin bono yönünden de uygulanacağı yönünde düzenleme sevk etmiş olup, 6102 sayılı TTK'nın 757/I. maddesi ve 30.06.2012 tarihinde yayınlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngörün 6335 sayılı Kanun gereğince açıkça bu tür işlerde ticaret mahkemesi yetkili kılınmıştır.Kambiyo senetleri Türk Ticaret Kanunu'nun da düzenlenmiş olup, Türk Ticaret Kanunundan kaynaklanan davalarda tarafların tacir olup olmadığının önemi bulunmamakta olup, tamamı Asliye Ticaret Mahkemesinin görev alanında kalmaktadır. Somut olayda davacı borçlunun Bakırköy 12. İcra Müdürlüğü'nün... esas sayılı dosyası ile takibe konulan bonodan dolayı borçlu olmadığının tespitine karar verilmesini talep ettiği, ihtilafın kaynağının kambiyo niteliğini haiz bono oluşturduğu, şu halde davanın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiği anlaşılmakla mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.

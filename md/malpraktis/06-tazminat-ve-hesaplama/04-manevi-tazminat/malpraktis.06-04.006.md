@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/9551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168779800)
+
 Davalı ... vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, davaya konu maddi tazminat istemine dayanak muayene ücretlerinin de 2011 tarihli olay zamanından bu yana istenmediğini, bu nedenle zamanaşımı bakımından reddinin gerektiğini, davacının davasını tek bir dava ile iki ayrı kişiye yönelttiğini, her iki davalıdan da aynı talepleri müştereken ve müteselsilen talep ettiğini, bir an meydana gelen kazada davalı müvekkillinin bir sorumluluğu olduğu kabul edilse bile bu sorumluluğun diğer davalı ile aynı nitelikte olmadığını, ceza dosyasından anlaşılacağı üzere davalı ...'in işbu davaya konu kazada asli kusurlu ve tek sorumlu, davalı müvekkilinin ise tali kusurlu ve kusursuz olduğunu, davacı tarafından davalılar için ayrı ayrı dava açılması gerekirken iki davalının birleştirilerek tek bir dava ile talepte bulunulmasının usul hükümlerine aykırı olduğunu, ayrıca davanın esastan reddinin gerektiğini, davacının birtakım sağlık durumlarından bahsetmek suretiyle işbu davayı açtığını, sağlık durumu sonuçlarını ise hayatın olağan akışına aykırı bir şekilde 2011 yılında meydana gelen olaya bağladığının görüldüğünü, 2011 yılında meydana gelen olayın davalı müvekkilinin şirket ortağı
 olduğu firma ile ...
 
@@ -35,6 +37,8 @@ Asliye Ceza Mahkemesinin 2012/245 Esas sayılı dosyası ile yapılan yargılama
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/7608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199841000)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinden ...'ın gebelik takibinin en az 12 farklı tarihte Dr. ... tarafından yapıldığını, davalı ... şirketinin Dr. ...'ın Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi'ni tanzim ettiğini, davalının sigortalısı doktorun genel olarak tıbbi kötü uygulaması sonucu down sendromunun hamilelikte teşhis edilemediğini ve müvekkillerinden ...'ın down sendromlu olarak doğduğunu, sigortalı doktorun müvekkilini gebelikte olabilecek hastalıklar, yaptığı tarama testleri, down sendromu ve benzeri hastalıkların teşhis ve tespitleriyle ilgili seçenekler konusunda bilgilendirmediğini, ileri testleri önermediğini, CVS/Amniyosentez yapmadığı gibi bilgilendirme de yapmadığını, aydınlatılmış rızasını almadığını, bir kaç basit test ile saptanabilecek down sendromunu gebelikte saptamayarak sakat bir çocuğun doğmasına neden olduğunu, vekalet sözleşmesi kapsamında doktorun hastanın müterafik kusuru bulunmadıkça en hafif kusurdan dolayı bile gerçekleşen zararın tamamından sorumlu olduğunu, müvekkili...'ın hayat boyu devam eden iş göremezlik hali olacağını ve maddi zarara uğradığını, müvekkilleri anne ve babanın ise hayat boyu çocuklarını
 down sendromlu olarak görerek acı çekmeye devam edeceğini, doktorun tıbbi kötü uygulaması sonucu bebeğin down sendromlu olduğunun saptanamadığını ve doğumdan sonra down sendromlu olduğunun anlaşıldığını ileri sürerek davacı ... için 15.000,00 TL iş göremezlik (bakıcı gideri dahil) ve 20.000,00 TL manevi tazminat, davacılar ... ve ... için 10.000,00'er TL manevi tazminat olmak üzere şimdilik toplam 55.000,00 TL tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -56,6 +60,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazl
 
 ## Yargıtay 3. HD 2025/6296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207454700)
+
 Davacı vekili; müvekkilinin müteveffa eşi ....'ın 21.12.2015 tarihinde davalı şirket hastanesinde davalı doktor tarafından mide küçültme ameliyatına alındığını, 24.12.2015 tarihinde taburcu edildiğini, 2 gün sonra ağrılarının artması nedeniyle davalı şirket hastanesine başvurduğunu, burada gerekli tetkikler yapılmadan serum verilip eve yollandığını, aynı ağrıların tekrar artması üzerine 28.12.2015 tarihinde davalı şirket hastanesine başvurduğunu, yoğun bakıma alındığını, 40-50 gün kadar davalı şirket hastanesinin yoğun bakımında kaldıktan sonra yoğun bakım ünitesinin yetersizliği nedeniyle dava dışı üniversite hastanesine sevk edildiğini ve burada 10 gün daha yoğun bakım tedavisi görüp 24.02.2016 tarihinde vefat ettiğini, davalı şirket ve davalı doktorun müteveffada gelişen komplikasyona müdahalede kusurlu olduklarını belirterek, fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL maddi tazminat ile 10.000,00 TL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep etmiş;
 17.05.2023 tarihli ıslah dilekçesiyle 1.280.041,11 TL destekten yoksun kalma tazminatı ile 10.000,00 TL manevi tazminatın 24.02.2016 olay tarihinden itibaren mevduata uygulanan en yüksek faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
 
@@ -74,6 +80,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 3. HD 2025/6282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207447300)
+
 Davacı vekili; müvekkili ...'ın, her iki ayak topuk kemiğinde oluşan kemik uzaması ve ağrıların tedavisi için davacı şirket tarafından işletilen.... Hastanesine başvurduğunu, davalı Hastanede ortopedi ve travmatoloji uzmanı olarak çalışan davalı hekim tarafından gerekli tetkiklerin yapıldığını, ilaç tedavisinden sonuç alınamaması üzerine ameliyata karar verildiğini, davalı hekim tarafından müvekkiline, ameliyatla kemiğin uzayan bölümünün alınacağının, bir hafta sonra yürüyebileceğinin, yaklaşık bir ay sonra ise eski sağlığına kavuşacağının beyan edildiğini ve 15.07.2016 tarihinde her iki topuk kemiğinden ameliyat edildiğini ancak ameliyattan iki ay sonra dahi yürüyemeyince davalı doktora yeniden gittiğini ancak şikayetlerinin azalmadığını, ameliyatın üzerinden bir yıl geçtikten sonra ....
 
 …
@@ -89,6 +97,8 @@ Uyuşmazlık, vekâlet sözleşmesinden kaynaklı davalı özel sağlık kurulu�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207728500)
 
 Davacılar vekili; 11.07.2012 tarihinde müvekkili ...'nin... Hastanesinde 30 haftalık erken doğumla ikiz bebek dünyaya getirdiğini, ikizlerinin isminin ... ve ...olduğunu, davalılardan doktor ... nezaretinde yeni doğan çocukların yoğun bakım servisine yatırıldıklarını, her gün durumlarının iyi olduğunun sağlıklarının iyiye gittiğinin bildirildiğini, 49 gün sonra 28.08.2012 tarihinde... Tıp Fakültesine sevkedildiklerini, muayenelerinde...'in gözlerinin durumunun ciddi olduğunun ve ... hastası olduğunun söylendiğini, ameliyat ve tedaviler yapılmasına rağmen İstanbul .....
 
@@ -108,6 +118,8 @@ Dairenin 07.04.2025 tarihli ilamıyla; Mahkemece bozma ilamında belirtilen huku
 
 ## Yargıtay 3. HD 2025/6208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207390800)
+
 Davacı ... vekili; müvekkiline 25.03.2015 tarihinde ileri meme kanseri teşhisi konması sonrası davalı doktora başvurduğunu, kemoterapi ile tedaviye karar verildiğini, mastektomi işlemi yapıldığını ve 30 seans radyoterapi uygulandığını, tedavilerden sonra 3 ayda bir kontrol önerildiğini, ilk kontrolün 04.01.2016 tarihinde, son kontrolün 20.01.2017 tarihinde yapıldığını ve davalı hekim tarafından hiç problemin olmadığının söylendiğini, müvekkilinin önlem amaçlı 23.01.2017 tarihinde sol göğsünden de ameliyat olduğunu, bundan 3 hafta sonra sağ koltuk altında kitle fark ederek cerrahına başvurduğunu, biyopsi ile kanser olduğunu öğrendiğini, vücudun birçok yerine kanserin yayıldığının tespit edildiğini, davalının tüm tetkiklere ve tetkiklerde yer alan bulgulara rağmen müvekkilini bilgilendirmediğini ve gerekli tedaviyi önermediğini hastanın hayatını açıkça tehlikeye attığını, mesleğinin gereği olan özen ve dikkati göstermesi bir yana tetkik ve tahlil sonuçlarını dahi inceleyip değerlendirmede bulunmadığını, tedavinin çok zor hale getirildiğini ileri sürerek şimdilik 10.000,00 TL maddi tazminatın davalılardan müteselsilen tahsilini talep etmiş, yargılama sırasında vefatı üzerine
 mirasçıları davaya devam etmiştir.
 
@@ -125,6 +137,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205009200)
+
 …
 
 yine anne ... için, doktorun gerekçeli bir şekilde sezaryene karar vermesine rağmen gerekçesiz bir şekilde kadının normal doğuma alınması ve normal doğumda yukarıda ifade edilen birçok sıkıntıların yaşanması, kadının ölümle burun buruna gelmesi nedeni ile yaşamış olduğu elem ve üzüntüden dolayı 50.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tazmin ve tahsiline, …
@@ -134,6 +148,8 @@ yine anne ... için, doktorun gerekçeli bir şekilde sezaryene karar vermesine 
 İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190097400)
 
 Davacılar vekili; müvekkili ...'in 15.11.2016 tarihinde davalı hastanede doğum yaptığını, bebeğin solunum yetmezliği nedeni ile yeni doğan ünitesine alındığını, müvekkillerinin bebeğin sağ ayağında morarma olduğunu gördüklerini, davalı hastanenin dava dışı personelinin bu durumun kan alma sırasında oluştuğunu söylediklerini, bebeğin 13 gün boyunca davalı çocuk doktoru ...'ın gözetiminde küvezde kaldığını, kendilerine taburcu olurken bebeğin tedavi esnasında lazer ışığı ile ayağının yandığından dolayı 13 gün boyunca tedavi görüp yanığın iyileşmesinin beklenildiğinin ve iz dışında bebekte kalıcı bir hasar olmadığının söylenildiğini, kontrol muayenesinde raporda değişiklik yapıldığını, bu olay nedeniyle müvekkillerinin bebeklerinin sağ ayağının gelişiminde gerileme meydana geldiğini, olayda davalıların ihmal ve kusurlarının bulunduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminat ve 50.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek en yüksek mevduat faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -147,6 +163,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189982500)
+
 1\.
 
 …
@@ -158,6 +176,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; İ
 Davacı vekili tarafından temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunu'nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189840600)
 
 Davacı vekili; müvekkillerinin küçük oğulları ...'in kalıcı olduğu değerlendirilen penis yokluğu ve travma sonrası stres bozukluğu arızası nedeniyle yaşına göre %32,30 oranında meslekte kazanma gücünden kaybetmiş olması sebebiyle uğradığı maddi zararlardan yasal asgari ücretteki artışlar, maluliyet oranında meydana gelebilecek artışlardan doğacak her türlü fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 402.582,58 TL sürekli iş göremezlik zararının hüküm altına alınmasını, hüküm altına alınacak maddi tazminatın olay tarihi olan 04.07.2011 tarihinden itibaren işleyecek yasal ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile taleplerini 2.202.582,58 TL'ye yükseltmiştir.
 
@@ -176,6 +196,8 @@ Mahkeme kararının hüküm fıkrasının 5. ve 7. bentlerinde yer alan "davacı
 
 ## Yargıtay 3. HD 2025/5585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206163700)
+
 Davalı vekili; davacının ... ... ... hastanesinde ameliyat olduğunu iddia ettiği ancak davalıyı ...
 
 …
@@ -188,6 +210,8 @@ gerekçesiyle davacı vekilinin manevi tazminatın kısmen reddine dair istinaf 
 Açıklanan nedenlerle İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205560600)
 
 1\.
 
@@ -206,6 +230,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; bi
 
 ## Yargıtay 3. HD 2025/5304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205187500)
+
 Davacılar vekili; murisleri............e sağlığında prostat rahatsızlığı nedeniyle davalı hastahanede davalı doktor tarafından 03.02.2009 tarihinde kapalı lazer operasyonu uygulandığı, ameliyat sırasında murisin mesanesinde ve rektumunda yırtılmalar meydana geldiğini ve bu nedenle hayati tehlike oluştuğunu, miras bırakanın operasyon sonrası gecikmeli olarak .... Hastanesine sevk edildiğini, bu hastanede 05.02.2009 tarihinde hayatını kaybettiğini, davalıların olayda kusurlu olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, davacı eş ... için 1.000,00 TL maddi tazminatın, davacıların her biri için 75.000,00 TL manevi tazminatın 03.02.2009 tarihinden itibaren işleyecek en yüksek faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -221,6 +247,8 @@ Mahkemenin 09.08.2012 tarihli kararıyla; mesane ve rektum yırtılması komplik
 Dairece kararın bozulmasına karar verilmiş; karara karşı …
 
 ## Yargıtay 3. HD 2025/5289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184236700)
 
 Davacılar vekili; 1984 doğumlu murisleri ... davalı şirkete ait Hastanede, davalı doktor tarafından 09.06.2004 tarihinde ameliyatla safra kesesinin alındığını, ameliyat sonrası iyileşemeyen ... rahatsızlığını dile getirmek üzere aynı Hastane ve doktora aralıklarla üç kez gitmesine karşın gerekli tıbbi müdahalenin yapılmadığını, ...
 
@@ -239,6 +267,8 @@ anlaşıldığından, bozmaya uyularak verilen kararda manevi tazminat talebinin
 Davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205062600)
 
 Davacı vekili, hükme esas alınan raporlarda bilirkişilerce davalı doktor tarafından müteveffanın ameliyat öncesi kullandığı ilacın değişimine ilişkin değerlendirme yapılmadığını, kapalı ameliyat ve açık ameliyat yapılması hususunun değerlendirilmediğini, müvekkili ve müteveffanın imzalamış olduğu rızaya ilişkin evrakların Anayasa'ya aykırı olduğundan geçersiz olduğunu, davalı tanıklarının beyanlarının kendi arasında çelişkili olduğu, davalı tanığı ... beyanları ve hastane epikriz raporunun dava dilekçesi ile örtüştüğünü, bilirkişi raporunda müteveffanın akşam 19:00-05:00 arasında neden ameliyata alınmadığı ve fenalaşması ile operasyon arasındaki geçen zamanınki komplikasyon oluşmasında etkisinin olup olmadığının tartışılmadığını ileri sürerek, kararın bozulmasını istemiştir.
 

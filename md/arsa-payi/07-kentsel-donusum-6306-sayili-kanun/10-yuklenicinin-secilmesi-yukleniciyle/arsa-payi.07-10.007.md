@@ -266,7 +266,7 @@ Davacı-karşı davalılar, davalı-karşı davacı müteahhit ...'in arsa malik
 
 …
 
-Mahkemece, bilirkişi raporu doğrultusunda, açık ayıp ve gizli ayıp ayrımı yapılarak davacılar-karşı davalıların davasının kısmen kabul, kısmen reddi ile, davacı-karşı davalılardan ... için 865,50 TL, ... için 865,50 TL, ... için 865,50 TL, ... için 751,25 TL, Şerafettin Kaya için 432,75 TL, ... için 865,50 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı- karşı davacı ...'den tahsili ile davacı-karşı davalılara verilmesine, davacı-karşı davalıların fazlaya ilişkin taleplerinin reddine, davacı-karşı davacı Tacettin Geçmen'in, davacılar-karşı davalılara açmış olduğu karşılık davasının reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Mahkemece, bilirkişi raporu doğrultusunda, açık ayıp ve gizli ayıp ayrımı yapılarak davacılar-karşı davalıların davasının kısmen kabul, kısmen reddi ile, davacı-karşı davalılardan ... için 865,50 TL, ... için 865,50 TL, ... için 865,50 TL, ... için 751,25 TL, ... için 432,75 TL, ... için 865,50 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı- karşı davacı ...'den tahsili ile davacı-karşı davalılara verilmesine, davacı-karşı davalıların fazlaya ilişkin taleplerinin reddine, davacı-karşı davacı ...'in, davacılar-karşı davalılara açmış olduğu karşılık davasının reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
 
 …
 

@@ -101,6 +101,8 @@ Tüm bu nedenlerle davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-2. m
 
 ## İstanbul BAM 12. HD 2026/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204995700)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece; davalının, sözleşmeyi fesih sürecinde davacıya ihtar ettiği hususların davacının bayi olarak işlettiği istasyonda yeterli sayıda kalifiye eleman bulundurmadığı, sigortasız işçi çalıştırdığı ve personelin firma logosunu taşımayan kıyafetler giymemelerine dayandırdığı, davacının istasyonda kafi sayıda ve yeterlilikte eleman çalıştırmadığı, işlerin aksadığına dair dosyada delil bulunmadığı, davacının sigortasız işçi çalıştırdığına ilişkin hakkında bir ihbar yada iş davası mevcut olmadığı, davacının kıyafet talebini ...portalından yapması kararlaştırılmış ise de, davacının kıyafet talebini telefon mesajı ile davalı şirket saha sorumlusuna ilettiği, Utku isimli sorumlunun da davacıyı portala yönlendirmediği ve ilgileneceği yönünde beyanda bulunduğu, davalının sözleşmeyi fesih için gösterdiği hususlarla ilgili davacı bayi hakkında tutulmuş bir tutanak ve somut belge bulunmadığı, taraflar arasında karşılıklı keşide edilmiş ihtarname kapsamları, taraflar arasındaki bayilik sözleşmesi hükümlerine göre sözleşmeye aykırılık tespit ve delillendirilmesi yapılmadığı, dosya kapsamı ve taraf kayıtlarındaki tespitler bir bütün olarak değerlendirildiğinde davalının Akaryakıt Bayilik
 Sözleşmesini tek taraflı feshinin haklı nedene dayanmadığı, davalının lehine delil vasfı taşıyan ticari defter ve kayıtlarına göre davacıdan bakiye alacağı bulunmadığı gerekçesiyle davanın kabulüne, taraflar arasındaki 01/06/2018 tarihli İstasyonlu Bayilik Sözleşmesinin davalı tarafından haksız feshedildiğinin tespitine, davacının bu sözleşme kapsamında davalıya borçlu olmadığının tespitine, ... Bankası ... Şubesi tarafından düzenlenmiş 70.000-TL bedelli, 01/08/2016 tarih ... mektup numaralı teminat mektubunun davalıdan istirdadına karar verilmiştir.
@@ -110,6 +112,8 @@ Sözleşmesini tek taraflı feshinin haklı nedene dayanmadığı, davalının l
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195946800)
 
 Davacı vekili dava dilekçesinde özetle; " Davalı tarafından müvekkili aleyhine icra takibi başlatıldığını, müvekkilinin sahibi olduğu ... şirketi, ...ve davalının ortak olduklarını, Kayseri 12. Noterliğinin ... yevmiye numaralı sözleşmesi ile müvekkili ile davalının davaya konu taşınmazda ve müvekkilinin maliki olduğu arsa üzerinde 5 konuttan iki konutu arsa sahibine verme ve parsel üzerinde varsa imar, tevhit vs işlemleri yapmak üzere KKİS yaptıklarını, akabinde Kayseri 17.
 
@@ -122,6 +126,8 @@ Davacı vekili dava dilekçesinde özetle; " Davalı tarafından müvekkili aley
 İİK 36/5. Md uyarınca dairemiz tehiri icra talebi/kararı yönünden yatırılan teminat hakkında karar vermeye yetkili ve görevli olup, istinaftan feragat eden davacı vekilinin işbu dilekçesindeki dosyada yer alan ve İİK 36/5 md vasfında/kapsamında olmadığı anlaşılan dosyadaki teminat mektubunun iadesine ilişkin talebi hakkında bir karar vermek görevi ilk derece mahkemesine ait olmakla işbu talep hakkında dairemizce bir karar verilmesine yer olmadığına, …
 
 ## İstanbul BAM 15. HD 2026/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208326400)
 
 Davalı vekili, davacının sözleşme kapsamında meydana getirdiğini ileri sürdüğü eseri ayıplı ayıplı meydana getirdiğini ve üstelik taahhüt etiği sürelere de uymadığını, davacının üstlendiği edimlerini sözleşmenin özel şartlar saşlıklı 14.2. Maddesi uyarınca 10/12/2012 tarihinde bitirmeyi taahhüt ettiğini, ancak bu tarihte edimlerini yerine getirmediğini savunarak davanın reddini talep etmiştir.
 
@@ -141,6 +147,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## Ankara BAM 21. HD 2026/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205515500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı ...'ın taşınmazı üzerinde diğer davacının borçlarının teminatını teşkil etmek üzere müvekkili lehine ipotek tesis edildiğini, müvekkilinin çek yaprağından kaynaklanan gayri nakdi alacağı bulunduğunu, bu alacağın depo edilmesini talep etmekte hukuka aykırılık olmadığını, ipotek veren davacıyla kredi borçlusu şirket arasında icra takibinde mecburi takip arkadaşlığı olduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -157,6 +165,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Kayseri BAM 6. HD 2026/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195454500)
+
 Davalı ..., basit bir savunma ile herkese borç para verdiğini, faiz almadığını, yardım ettiğini ifade etmekte ise de miktarların bu kadar çok olması, mağdurların sayısı, mağdur kişilerin beyanı, ele geçirilen boş/imzalı senetler, davacının alacaklı olduğu icra dosyalarının taraflarının Karayollarında işçi olarak çalışan kimseler olması, her ne tesadüftür ki bütün icra takiplerinin yolu Kambiyo Senetlerine Özgü yol olması gibi haller davalının tefecilik yaptığını, tefecilik nedeniyle bu senetlerin alındığını ortaya koymaktadır.
 
 …
@@ -169,6 +179,8 @@ Bu nedenle de Davacının tamamen teminatsız olarak ihtiyati tedbir verilmesine
 "1-Mahkemece verilmiş 03/12/2025 tarihli ihtiyati tedbir kararına ,davalı vekilince yapılan itirazın ve ihtiyati tedbirin kaldırılmasına ilişkin talebinin reddine …
 
 ## İstanbul BAM 17. HD 2026/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202462600)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirketin 1998 yılından bu yana davalıya ait ....
 
@@ -183,6 +195,8 @@ Hukuk Dairesinin 2022/149 Esas 2022/725 Karar sayılı kararı ile kaldırılmas
 Kararın temyiz edilmesi üzerine Yargıtay 11 HD'nin 2024/5532 Esas 2025/4728 Karar sayılı kararı ile, asıl dava onanmış olup birleşen dava bakımından yapılan incelemede ise; teminat mektuplarının nakde çevrilmesi işleminin usulsüz olduğunun iddia edilmesi sebebiyle davanın istirdat davası olarak açılması gerekirken menfi tespit davası şeklinde açmasında hukuki yarar bulunmadığından bahisle davanın reddine karar verilmesi gerekirken yazılı gerekçe ile reddinin doğru olmadığı, ancak kararın sonuç itibariyle doğru olması sebebiyle kararın gerekçesi değiştirilerek onanması ve davalı yararına hükmedilen vekalet ücretinin de aynı gerekçeyle maktu vekalet ücreti olarak takdir edilmesi gerektiğinden bahisle birleşen davanın vekalet ücreti yönünden düzeltilerek onanmasına karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2026/354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197692600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince ihtiyati tedbir talebi hakkında yapılan inceleme ve değerlendirme sonunda, "..Somut olayda davacı vekili; mahkememizce verilen tedbirin ihbar olunan ... A.Ş.yi yönünden de bağlayıcı olduğunun tespiti ve bu yönde genişletilmesini talep etmiş talep etmiş ise de; ihtiyati tedbir kararı verebilmek için hâkimin somut sebep göstermesi ve ihtiyati tedbir kararının haklılığını ortaya koyacak delil değerlendirmesi yapması ve yaklaşık ispat ölçüsüne yaklaşması gerekli olup, ihbar olunan ...
 

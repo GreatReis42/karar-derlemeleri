@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2024/1592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023557400)
+
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretlerinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en nihayet arabulucunun sorumluluğuna neden olabilecektir. Bu tür anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri tek tek belirtilmelidir.
 Dairemizce; dava şartı arabuluculuk uygulamalarında başlangıçta hem talepte bulunanlar ve hem de arabulucular tarafından yapılan bu tür hatalar tarafların mağduriyetlerine sebebiyet verdiği gibi arabuluculuk uygulamasının amaçlandığı gibi uygulanmasına engel olduğundan arabuluculuğa hangi konularda başvurulduğuna ilişkin başvuru formu uygulamasının başladığı 02.06.2018 tarihine kadar arabuluculuk anlaşamama tutanağında arabuluculuğa konu alacaklar tek tek belirtilmeden “işçilik alacakları” veya “işçi işveren uyuşmazlığı” gibi soyut ifadeler kullanılmış ise taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiğinin kabul edilmesi gerektiği görüşü benimsenerek arabuluculuk uygulamasının amaçlandığı şekilde uygulanmasına yönelik çözüm üretilmiştir.
 
@@ -32,6 +34,8 @@ Somut olayda; dava, 01.12.2022 tarihinde Sivas 1. Asliye Hukuk Mahkemesinde aç�
 Buna göre davacı tarafça asliye hukuk mahkemesine dava açılmadan önce arabuluculuğa başvurulmadığı; ancak dosyanın görevli olan iş mahkemesinin esasına kaydedilmesinden önce arabulucuya başvurulup sürecin sonuçlandırıldığı tartışmasızdır. Böylece 7036 sayılı Kanun'un 3 üncü maddesi ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) uygulanmasındaki amaç ve usul ekonomisi gözetildiğinde; dava şartının yerine getirildiği kabul edilip işin esasına girilerek oluşacak sonucu göre karar verilmesi gerekirken yazılı şekilde davanın dava şartı yokluğundan usulden reddine karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 9. HD 2024/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008916800)
 
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretlerinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en nihayet arabulucunun sorumluluğuna neden olabilecektir. Bu tür anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri ... ... belirtilmelidir.
 Dairemizce; dava şartı arabuluculuk uygulamalarında başlangıçta hem talepte bulunanlar ve hem de arabulucular tarafından yapılan bu tür hatalar tarafların mağduriyetlerine sebebiyet verdiği gibi arabuluculuk uygulamasının amaçlandığı gibi uygulanmasına engel olduğundan arabuluculuğa hangi konularda başvurulduğuna ilişkin başvuru formu uygulamasının başladığı 02.....2018 tarihine kadar arabuluculuk anlaşamama tutanağında arabuluculuğa konu alacaklar ... ... belirtilmeden “işçilik alacakları” veya “işçi işveren uyuşmazlığı” gibi soyut ifadeler kullanılmış ise taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiğinin kabul edilmesi gerektiği görüşü benimsenerek arabuluculuk uygulamasının amaçlandığı şekilde uygulanmasına yönelik ... üretilmiştir.
@@ -45,6 +49,8 @@ Bu husus gözetilmeden yazılı şekilde davanın dava şartı yokluğundan redd
 
 ## Yargıtay 9. HD 2024/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991401500)
+
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretlerinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en nihayet arabulucunun sorumluluğuna neden olabilecektir. Bu tür anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri ... ... belirtilmelidir.
 Dairemizce; dava şartı arabuluculuk uygulamalarında başlangıçta hem talepte bulunanlar ve hem de arabulucular tarafından yapılan bu tür hatalar tarafların mağduriyetlerine sebebiyet verdiği gibi arabuluculuk uygulamasının amaçlandığı gibi uygulanmasına engel olduğundan arabuluculuğa hangi konularda başvurulduğuna ilişkin başvuru formu uygulamasının başladığı 02.....2018 tarihine kadar arabuluculuk anlaşamama tutanağında arabuluculuğa konu alacaklar ... ... belirtilmeden “işçilik alacakları” veya “işçi işveren uyuşmazlığı” gibi soyut ifadeler kullanılmış ise taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiğinin kabul edilmesi gerektiği görüşü benimsenerek arabuluculuk uygulamasının amaçlandığı şekilde uygulanmasına yönelik ... üretilmiştir.
 
@@ -55,6 +61,8 @@ Somut olayda; dava, 19.04.2022 tarihinde ... 15. Asliye Hukuk Mahkemesinde açı
 Buna göre davacı tarafça asliye hukuk mahkemesine dava açılmadan önce arabuluculuğa başvurulmadığı; ancak dosyanın görevli olan ... mahkemesinin esasına kaydedilmesinden önce arabulucuya başvurulup sürecin sonuçlandırıldığı tartışmasızdır. Böylece 7036 ... Kanun'un 3 üncü maddesi ve 6325 ... Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun uygulanmasındaki amaç ve usul ekonomisi gözetildiğinde; dava şartının yerine getirildiği kabul edilip işin esasına girilerek oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde davanın dava şartı yokluğundan reddine karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 9. HD 2023/18101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049560500)
 
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en sonunda arabulucunun sorumluluğuna neden olabilmektedir.
 
@@ -80,6 +88,8 @@ Bu durumda 7036 sayılı Kanun'un 3 üncü maddesi ve 6325 sayılı Hukuk Uyuşm
 
 ## Yargıtay 9. HD 2023/16278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986096100)
+
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve çeşitli sebeplerle birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretlerinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en nihayet arabulucunun sorumluluğuna neden olabilecektir. Bu tür anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri ... ... belirtilmelidir.
 Dairemizce; dava şartı arabuluculuk uygulamalarında başlangıçta hem talepte bulunanlar ve hem de arabulucular tarafından yapılan bu tür hatalar tarafların mağduriyetlerine sebebiyet verdiği gibi arabuluculuk uygulamasının amaçlandığı gibi uygulanmasına engel olduğundan arabuluculuğa hangi konularda başvurulduğuna ilişkin başvuru formu uygulamasının başladığı 02.....2018 tarihine kadar arabuluculuk anlaşamama tutanağında arabuluculuğa konu alacaklar ... ... belirtilmeden “işçilik alacakları” veya “işçi işveren uyuşmazlığı” gibi soyut ifadeler kullanılmış ise taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiğinin kabul edilmesi gerektiği görüşü benimsenerek arabuluculuk uygulamasının amaçlandığı şekilde uygulanmasına yönelik ... üretilmiştir.
 
@@ -93,6 +103,8 @@ Buna göre davacı tarafça asliye hukuk mahkemesine dava açılmadan önce arab
 Diğer davalı ... Belediyesi ... ve Spor Kulübü yönünden, dava şartı arabuluculuk gerçekleştirilmediğinden, şimdiki gibi davanın usulden reddine karar verilmelidir.
 
 ## Yargıtay 9. HD 2023/6874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918216500)
 
 İşçinin, hak ve alacaklarını en kısa sürede ve en basit yoldan almasını sağlamaya yönelik getirildiği anlaşılan arabuluculuk kurumun, işçinin aleyhine yorumlanması doğru olmaz. Aksine 7036 sayılı Kanun’un gerekçesinde belirtildiği gibi zayıf konumda olan işçinin korunması esastır.
 
@@ -114,6 +126,8 @@ Davacı yargılama sırasında sunduğu ıslah dilekçesinde, 01.01.2019-31.12.2
 
 ## Yargıtay 9. HD 2023/6734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917980000)
+
 İşçinin, hak ve alacaklarını en kısa sürede ve en basit yoldan almasını sağlamaya yönelik getirildiği anlaşılan arabuluculuk kurumun, işçinin aleyhine yorumlanması doğru olmaz. Aksine 7036 sayılı Kanun’un gerekçesinde belirtildiği gibi zayıf konumda olan işçinin korunması esastır. Kaldı ki arabuluculuğa başvurma işçi açısından olduğu gibi işveren açısından da zorunluluktur.
 
 Anayasa Mahkemesi, dava şartı olarak arabuluculuğa dair yasal düzenlemenin iptali isteğiyle ilgili olarak verdiği kararında düzenlemenin hak arama hürriyeti ve bu kapsamda mahkemeye erişim hakkına getirilen bir sınırlama niteliğinde olduğunu kabul etmiş; ancak “Arabuluculuğa başvuru zorunluluğunun, kişilerin hak aramalarını imkânsız hâle getiren veya aşırı derecede zorlaştıran etkisiz ve sonuçsuz bir sürece neden olmadıkça hak arama hürriyetinin özüne dokunduğu söylenemez” şeklindeki gerekçeyle bir çeşit sınır tayin etmiştir (Anayasa Mahkemesi, 11.07.2018 tarihli ve 2017/178 Esas, 2018/82 Karar sayılı kararı).
@@ -129,6 +143,8 @@ Başka bir deyişle başvuru formu uygulamasının başladığı 02.06.2018 tari
 Somut uyuşmazlıkta Yönetmelik yürürlük tarihinden sonra davacı vekili tarafından yapılan arabuluculuk başvurusunda uyuşmazlık konularından sadece fazla çalışma ücreti alacağı belirtilmiş, dava konusu diğer uyuşmazlık konularına ilişkin herhangi bir işaretleme yapılmamıştır. 15.08.2018 tarihinde düzenlenmiş "Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağı"nda ise arabuluculuk konusu uyuşmazlıklar; "işçi işveren uyuşmazlığı" olarak belirtilmiş, arabuluculuk görüşmesi ise sadece fazla çalışma ücreti hususunda yapılmıştır. Görüldüğü gibi son tutanakta yer almayan ve arabuluculuk görüşmelerine dâhil edilmeyen kıdem tazminatı, yıllık izin ücreti, vardiya zammı, hafta tatili ücreti, ulusal ... ve genel tatil ücreti ile fazla çalışma ücreti ile birlikte hesaplanıp değerlendirilen gece zammı ücreti bakımından dava şartı olan arabuluculuk faaliyeti yerine getirilmediğinden bu talepler yönünden davanın usulden reddine karar verilmesi gerekirken esasa girilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2023/4884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898331400)
 
 İşçinin, hak ve alacaklarını en kısa sürede ve en basit yoldan almasını sağlamaya yönelik getirildiği anlaşılan arabuluculuk kurumun, işçinin aleyhine yorumlanması doğru olmaz. Aksine 7036 sayılı Kanun’un gerekçesinde belirtildiği gibi zayıf konumda olan işçinin korunması esastır.
 
@@ -147,6 +163,8 @@ Başka bir deyişle başvuru formu uygulamasının başladığı 02.....2018 tar
 Somut uyuşmazlıkta Yönetmelik yürürlük tarihinden sonra davacı vekili tarafından yapılan arabuluculuk başvurusunda uyuşmazlık konuları ... ... belirtilmemiştir.15.....2020 tarihinde düzenlenmiş "Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağı"nda ise arabuluculuk konusu uyuşmazlıklar; "ücret, fazla çalışma ücreti, hafta tatili ücreti, ... ... ve genel tatil ücreti, ilave tediye ve asgari geçim indirimi alacakları" olarak belirtilmiştir. Görüldüğü gibi son tutanakta yer almayan ve arabuluculuk görüşmelerine dâhil edilmeyen fark ikramiye alacağı bakımından dava şartı olan arabuluculuk faaliyeti yerine getirilmediğinden bu talep yönünden davanın usulden reddine karar verilmesi gerekirken esasa girilerek davanın kabulüne karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2023/3299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924568200)
 
 Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve birkaç defa bu yola başvurulmasının gerekliliğine dair uygulama, işe iade davalarında hak düşürücü süre sorunlarının yaşanmasına, tazminat ve alacaklar yönünden alacağın kısmen zamanaşımına uğramasına, birden fazla arabuluculuk ücretlerinin yargılama giderlerine eklenmesiyle bu yöndeki sorumluluğun taraflara paylaştırılmasında tereddütlere ve en nihayet arabulucunun sorumluluğuna neden olabilecektir. Bu tür anlaşmazlıklara ve tereddütlere meydan verilmemesi için arabuluculuk tutanağında tarafların anlaştıkları ya da anlaşamadıkları alacak kalemleri ... ... belirtilmelidir.
 

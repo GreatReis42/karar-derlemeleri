@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203714200)
+
 Davalı vekili, davacı, dilekçesinde müvekkil ile aralarında faize para alışverişinden dolayı müvekkilden birden fazla borç senedi aldığını beyan etmiş ise de bu durum gerçeği yansıtmadığını, müvekkilinin davalıdan almış olduğu borca karşılık alacağını tahsil edebilmek amacıyla icra takibinde bulunmuş ve akabinde icra dairesi tarafından ödeme emri düzenlendiğini, müvekkil hiç bir zaman vermiş olduğu borç para için faiz talep etmediğini, HMK madde 200 "Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin yapıldıkları zamanki, miktar veya değerleri ikibinbeş yüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 
 …
@@ -57,6 +59,8 @@ Usûl ve yasaya uygun Bakırköy .... Asliye Ticaret Mahkemesinin .../12/2023 ta
 Tüm dosya muhtevası birlikte değerlendirildiğinde; mahkememizce yargılamaya esas alınan bilirkişi raporu, taraf beyanları, davalının süresi içerisinde yemin deliline dayanmamış olması hususları nazara alınarak; Davalının yapılan ödemelerin başka ticarete ait olduğuna ilişkin iddialarının ispatlamayamaması nedeniyle davacının, davalıya 110.000,00 TL borçlu olmadığının tespitine karar verilerek aşağıdaki şekilde hüküm kurulmuştur...." gerekçesiyle davanın kabulüne; davacıların davalıya 110.000,00 TL borçlu olmadığının tespitine karar verilmiştir.
 
 ## Kayseri BAM 6. HD 2026/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201353700)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Davalının müvekkilinin yeğeni olduğunu, davalının ısrar ve tehditleri sonucunda müvekkilinin oğlunun olduğu iddia edilen borç nedeniyle 1 adet boş 1 adet de takibe konu edilen senet olan 900.000,00-TL'lik senet altına zorla imzasının alındığını, söz konusu senetlerden biri ile müvekkili aleyhine Kayseri Genel İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi başlattıklarını, ancak davalının, müvekkilinin oğlu ...'un borcu olduğunu iddia etmesine rağmen, ... hakkında parasının tahsiline ilişkin hiçbir işlem başlatmadığını, Müvekkilinin olay anından hemen sonra aynı gün ...
 
@@ -140,6 +144,8 @@ Davacı ... San. ve Tic. Ltd. Şti.'nin İlk Derece Mahkemesi kararına ilişkin
 
 ## Adana BAM 9. HD 2026/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201861800)
+
 Davalı ... ... vekili cevap dilekçesinde özetle; öncelikle davanın açılmasında davacının hukuki yararının bulunmadığını, ayrıca bedelsizlik iddiasının sebepsiz zenginleme hükümlerine tabi olduğu hususu dikkate alınarak zamanaşımı süresinin dolması nedeniyle davanın reddinin gerektiğini, mahkeme aksi kanaatte olması halinde müvekkilinin iyi niyetli 3.
 
 …
@@ -160,6 +166,8 @@ Somut olayda, davacı tarafça öncelikle bedelsizlik iddiasının ispat edilmes
 
 ## Sakarya BAM 7. HD 2026/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203720200)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, davalı ile aralarında kömür teslimi ve nakliyesi konusunda satım sözleşmesi ile anlaştıklarını iddia ettiğini, davada ispat yükünün ise borçlu olmadığını iddia eden borçluya ait olduğunu ancak dava dilekçesinde söz konusu sözleşme sunulmadığı gibi davacının soyut beyanlarından öteye geçmediğini, davalı ile davacı taraf arasında hiçbir şekilde kömür alım satımına ve nakliyesine ilişkin olarak sözleşme yapılmadığını, davalının, davacıya hiç bir şekilde ve hiç bir nedenden kaynaklanan borcu da bulunmadığını, davacı tarafın kötü niyetli ve hukuki dayanaktan yoksun haksız kazanç sağlamak amacıyla iş bu davayı açtığını, yine davacı tarafça kömür alım satımına ilişkin sözleşme sunulmamasının yanında, 15 ton kömürün kendilerine teslim edildiğine dair dosyaya ne bir irsaliye ne de bir fatura ibraz etmediğini, davalı ile aralarında iddia edildiği gibi bir ticari alış veriş ya da taahhüt bulunmadığını, davanın reddine karar verilmesi durumunda alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -172,6 +180,8 @@ Somut olayda; dosyaya gelen bilirkişi raporuna davalının defter ve kayıtlar�
 
 ## İzmir BAM 11. HD 2026/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203053100)
+
 Yapılan açıklamalar ile yukarıda belirtilen ve yerleşik uygulamada belirlenen ilke ve esaslar çerçevesinde yapılan incelemede; dava, senedin irade sakatlığı ile verildiği iddiasına dayanan menfi tespit istemine ilişkin olup, ileri sürülen iddia ve savunma karşısında ispat külfetinin davacı yanda olduğu, iddianın ileri sürülüş biçimine göre senede karşı senetle ispat yasağının istisnalarından olan hile iddiasına dayanılmakla bu yönden ileri sürülen iddianın KYOK karanının kesinleşmesi ile ispatlanamadığı gibi dinlenen tanık beyanlarından aksi durumun çıkarılmasının mümkün olmadığı göz önüne alındığında davacının ileri sürdüğü iddiaların sübuta ermediği yönündeki mahkeme görüşünün yerinde olduğu anlaşılmakla birlikte ispat yükü kendisine düşen davacı tarafça dava dilekçesinde açıkça "yemin" deliline dayanılmış ise de davacı tarafa yemin teklif hakkının hatırlatılması ve oluşacak sonuç çerçevesinde bir karar verilmesi gerekirken, yemin teklif etme hakkı hatırlatılmaksızın hüküm tesisi doğru olmamış, bununla birlikte her ne kadar İDM'ce ret gerekçeleri arasında davacının yemin deliline dayanmadığı belirtilmiş ise de davacının bu yönde bir iradesinin olmadığı gibi esasen davacı yanca
 davalı asilin isticvap ile dinletilmesine yönelik 15/11/2021 tarihli dilekçesi bulunmakla bu dilekçenin görmezden gelinmesi de doğru olmamış bu kapsamda eksik araştırma ve incelemeyle yazılı biçimde karar verilmesi mümkün olmayacağından davacı vekilinin istinaf sebebi yerinde görülmüştür.
 
@@ -180,6 +190,8 @@ davalı asilin isticvap ile dinletilmesine yönelik 15/11/2021 tarihli dilekçes
 İzmir 7. Asliye Ticaret Mahkemesince verilen 16/12/2021 tarih, 2020/493 esas ve 2021/1165 karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199090200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı şirketten alacağı nedeniyle .... İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi açıldığı, ödeme emrini içerir tebligatın borçlu şirketin kayıtlı çalışanına tebliğ edildiği, takibe süresi içinde itiraz edilmediği, icra takibinin kesinleştiği, bunu üzerine davacı tarafın davacının tebligatın iptali istemli dava açtığını, mahkeme ilamı ile reddedildiğini, tarafların ticari defterleri, BA/BS beyanları ile davalı alacağının sabit olduğu davanın reddine ve %20 tazminata karar verilmesi talep edilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/1925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253536600)
+
 Davacı vekili, davalı tarafça müvekkilleri aleyhine başlatılan icra takibine konu 30.04.2011 vade tarihli 360.000.TL bedelli bononun müvekkillerinden zor kullanarak alındığını, davalının tefecilik yaptığının emniyet güçleri tarafından tespit edildiği davalı aleyhine tefecilik yapmaktan ve yağma suçundan kamu davası açıldığını, bononun bedelsiz olduğunu belirterek müvekkilinin bu bonodan dolayı borçlu olmadığının tespitine, bu davanın daha önce açılan tarafları aynı olan ... Asliye Ticaret Mahkemesi'nin 2012/411 Esas sayılı dosyası ile birleştirilmesine ve teminat karşılığında davalı tarafça konulan hacizlerin kaldırılmasına yönelik ihtiyati tedbir kararı talep etmiştir.
 
 Mahkemece davacı tarafın tedbir kararına ilişkin olarak İİK'nun 72/3.maddesi gereğince takipten sonra açılan menfi tespit davalarında tedbir yoluyla takibin durdurulmasına karar verilemeyeceği, ancak borçlunun gecikmeden doğan zararları karşılaması ve alacağın
@@ -35,6 +37,8 @@ Mahkemece davacı tarafın tedbir kararına ilişkin olarak İİK'nun 72/3.madde
 SONUÇ; Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle 16.08.2012 günlü kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/17690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064574100)
 
 Davacılar vekili, davalının “Hisar Maden Suyu” işletme ruhsatının sahibi olup, müvekkili ile 26.09.2003 tarihinde yapmış olduğu anlaşma uyarınca davalının maden suyunun çıktığı taşınmazı, maden suyu tesislerini ve işletme ruhsatını müvekkiline 600.000 Amerikan doları karşılığında sattığını, anlaşma çerçevesinde müvekkilinin davalıya 150.000 Amerikan doları ve 122.000,00 TL ödeme yaptığını, ayrıca davalıya toplam 24 adet çek keşide ettiğini, taraflar arasında yapılan sözleşmede işletme ruhsatı devir aşamalarında bir problem olması halinde çeklerin ödenmesinin durdurulacağı hususunun hüküm altına alındığını, ancak müvekkili henüz üretime başlamadan Sağlık Bakanlığı Temel Sağlık Hizmetleri Genel Müdürlüğü tarafından işletme ruhsatının ruhsat başvurusu yapılırken davalı tarafından Bakanlığa sunulan bir belgenin sahte olması nedeniyle iptal edildiğini, davalının sahte belgelerle almış olduğu ruhsatı müvekkiline satarak müvekkilini dolandırdığını, işletme ruhsatının iptal edilmesinden dolayı müvekkilinin davalıya hiçbir borcunun bulunmadığını, müvekkili tarafından verilen çeklerin davalının elinde sebepsiz olarak kaldığını ileri sürerek, müvekkili tarafından verilen çeklerle ilgili
 olarak davalıya borçlu olunmadığının tespiti ile davalı aleyhine kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
@@ -52,6 +56,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilini
 
 ## Yargıtay 4. HD 2012/15833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006314700)
+
 Davacı dava dilekçesinde, dava dışı takip borçlusu ... ... (... Medikal Dış Ticaret ve Sanayi Limited Şirketi) aleyhine icra takibi başlattığını, takip devam ederken takip borçlusunun menfi tespit davası açarak İİK 72/3 maddesi uyarınca tedbir isteminde bulunduğunu, mahkemece “banka teminat mektubu” karşılığında icra takibinin durdurularak “paranın alacaklıya ödenmemesi” konusunda tedbir kararı verildiğini ancak menfi tespit davasının takip borçlusu aleyhine reddedilerek kesinleştiğini, menfi tespit davasındaki “banka teminat mektubunun” icra dosyasına gönderildiğini ve icra müdürü tarafından da usulsüz olarak takip borçlusuna iade edildiğini belirterek teminat mektubunun usulsüz olarak takip borçlusuna iade edilmesi nedeniyle teminat mektubunu paraya çevirerek alacağını tahsil edebilme imkanından yoksun bırakılması nedeniyle uğradığı zararın ödetilmesini istemiştir.
 
 Davalı, menfi tespit davasının açılması nedeniyle uğranılan zarara karşılık olarak teminat mektubunun verildiğini kaldı ki menfi tespit davasında icra inkar tazminatına da karar verilmediğini ve teminatın açığa çıktığını, tek tahsil biçiminin teminat mektubunun paraya çevrilmesi olmadığını, icra takibinin devam ettiğini burada yapılacak hacizlerle alacağın tahsil imkanının bulunduğunu belirterek haksız ve yersiz açılan davanın reddini savunmuştur.
@@ -66,6 +72,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle davalı yararın
 
 ## Yargıtay 19. HD 2012/7016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808429700)
+
 Davalı vekili, müvekkili tarafından davacı aleyhine Gazipaşa İcra Müdürlüğünün 2009/2 E. sayılı dosyası ile takip başlatıldığını, davacının takibe süresi içinde itiraz etmediği gibi borcu ödeyeceğine dair taahhüt verdiğini, dava konusu çekin müvekkiline çek arkası cirolanmaksızın teslim edildiğini ve çekin müvekkili tarafından bankaya ibraz edildiğini, davacının iyiniyetli olmadığını bildirerek davanın reddini ve %40 tazminata karar verilmesini talep etmiştir.
 
 Mahkemece, toplanan delillere göre davalı tarafça dosyaya sunulan davacı ... ile senette imzası bulunan ... arasında imzalanan davacı tarafça içeriğine ve altındaki imzaya herhangi itirazda bulunulmayan adi belgeden bononun davalıdan öne davacı ...'e geçtiği ve davacının ciro silsilesine davalıdan önce dahil olduğu gerekçesiyle davanın reddine, asıl alacağın %40'ı oranında kötüniyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -77,6 +85,8 @@ Dava İİK’nun 72. maddesi hükmü gereğince icra takibinden sonra açılan m
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin HUMK 438/son uyarınca sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/16346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776038500)
 
 Davacılar, davacılardan ...’ın eşi, diğer davacının da annesi olan dava dışı....adına olmak üzere, davalıdan ikinci el Opel Combo marka aracı satın aldıklarını, araç bedeli alınacak kredi ile ödeneceğinden, teminat amacıyla davalıya 6.6.2008 tarihli 2.500,00 TL, 25.7.2008 tarihli 5.000,00 TL ve 30.9.2008 tarihli 7.000,00 TL değerinde üç adet senet verdiklerini, aracın dava dışı...adına resmi satış işlemlerinin yapılmasının hemen ardından,...tarafından ...Oyakbank Şubesine, adına çıkarılan 12.750,00 TL miktarındaki kredinin, satıcı davalıya ödenmesi konusunda talimat verildiğini, satın alınan aracın satış bedelinin, bu şekilde ödenmiş olması nedeniyle, karşılıksız kalan teminat senetlerinin kendilerine iade edilmesi gerekirken iade edilmediğini, 6.6.2008 tarihli senedin ciro edilerek takip başlatıldığını, takibin iptali için, İcra Hukuk Mahkemesinde açmış oldukları davanın ise derdest olduğunu, davalının, henüz vadesi gelmeyen diğer iki senet nedeniyle de takip başlatma olasılığı bulunduğunu ileri sürerek, 25.7.2008 ve 30.9.2008 tarihli senetlerin bedelsiz kalması nedeniyle borçlu olmadıklarının tespitine karar verilmesini istemişlerdir.
 
@@ -90,6 +100,8 @@ Ve 72/III. maddeleri gereğince, “dava konusu senetlerin, takibe konulmaması 
 SONUÇ: 1.bent gereğince davacıların diğer temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle, sonucu itibariyle doğru olan (davanın reddine ve inkar tazminatının ödetilmesine ilişkin) hükmün …
 
 ## Yargıtay 6. HD 2008/12696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16757100)
 
 Davacı vekili dava dilekçesinde, davalının 01.06.2001 tarihli kira sözleşmesi ile kiralananda aylık net 5.000,00 YTL bedelle kiracı olduğunu, 2004 yılı Ocak ayından kalan 3.000,00 YTL ile Şubat ve Mart ayı kiralarını ödemediğini ileri sürerek itirazın kaldırılması, kiralananın tahliyesi ve icra inkar tazminatına karar verilmesini istemiştir. Davalı vekili, icra takibinde esas alınan kira sözleşmesinin Özel Şartlar 3. maddesinin geçerli olmadığını, iradelerine aykırı şekilde doldurulduğunu, bu konuda menfi tespit davası açtıklarını, Cumhuriyet Savcılığı'na şikayette bulunduklarını belirterek davanın reddi ile kötü niyet tazminatına hükmedilmesini savunmuştur.
 

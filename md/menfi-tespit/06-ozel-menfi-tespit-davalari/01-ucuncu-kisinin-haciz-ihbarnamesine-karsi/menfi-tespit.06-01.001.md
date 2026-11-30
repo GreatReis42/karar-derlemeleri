@@ -39,6 +39,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2021/1724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737004000)
+
 Karşıyaka 1.
 İcra (Hukuk) Mahkemesinin 26.02.2015 tarihli ve 2015/77 E., 2015/89 K. sayılı kararı ile; dosya üzerinden yapılan inceleme sonucunda, üçüncü kişiye gönderilen ikinci haciz ihbarnamesinin yedi günlük itiraz süresinin sonunda (itiraz edilmemesi hâlinde) borçlunun alacağına ilişkin malın yedinde veya borcun zimmetinde sayılması sonucunu doğurduğu, İİK’nın 89/3. maddesi uyarınca ikinci haciz ihbarnamesine süresinde itiraz etmeyen üçüncü kişiye on beş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi, yahut menfi tespit davası açması, aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağının üçüncü haciz ihbarnamesi ile bildirileceği, üçüncü kişiye gönderilen ikinci haciz ihbarnamesi tebliğ işleminin sonuçları itibari ile itirazda bulunmayan üçüncü kişiye yedinde sayılan malın teslimi ve takibe konu borcun ödenmesi yönünden işlem yapılmasını sağlayan üçüncü haciz ihbarnamesi gönderilmesine yol açtığı, İİK’nın 79 ve 85. maddelerinin daha önceden icra müdürüne haciz uygulaması konusunda bir takdir yetkisi tanımayıp kesin şekilde haciz yapılmasını öngörmesine rağmen, 02.07.2012 tarihli ve 6352 sayılı Kanun’un 16. maddesi
 ile değişik İİK'nın 82/son maddesinin bu kuralı değiştirmek suretiyle icra memurunun haczi talep edilen mal veya hakların haczinin caiz olup olmadığını değerlendirerek haciz talebinin kabulü veya reddine karar verebileceğini öngördüğü, ancak icra memurunun bu yetkisinin mutlak olmayıp, icra hâkiminin yerindelik ve yasaya uygunluk denetimine tabi olduğu, somut olayda İİK’nın 89/3. maddesi kapsamında üçüncü kişi bakımından yedinde sayılan malın teslimi veya borcun ödenmesine yönelik haciz uygulanmasına yol açan ikinci haciz ihbarnamesi tebliğ işlemi ele alındığında özellikle, tebliğ yapılacak kişinin araştırıldığı, komşusu olan kişinin kimlik bilgileri bildirilmeyerek imzadan çekinme hâlinden dolayı usule uygun ve geçerli bir tebliğ işlemi bulunmadığı, buna göre de borçlu konumunda bulunmayan üçüncü kişinin mülkiyet hakkının kullanımını kısıtlayan ve kamu düzenini ilgilendiren, borçtan sorumluluğu bağlamında haciz tehdidi altında bırakılacağı gözetildiğinde tebliğ işleminin geçerliliği açısından icra memurunun İİK'nın 82/son maddesinden kaynaklanan yetkisini kullanmasında bir isabetsizlik ve usulsüzlük bulunmadığı gerekçesi ile şikâyetin reddine karar verilmiştir.
@@ -48,6 +50,8 @@ ile değişik İİK'nın 82/son maddesinin bu kuralı değiştirmek suretiyle ic
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686681400)
 
 Davacı vekili dava dilekçesinde; davalı tarafça dava dışı şahıslar aleyhine başlatılan icra takibinde müvekkiline İcra ve İflâs Kanunu’nun (İİK) 89. maddesine göre birinci ve ikinci haciz ihbarnamesinin gönderildiğini, bu ihbarnamelere itiraz etmemesi üzerine üçüncü haciz ihbarnamesinin gönderildiğini, ancak müvekkilinin davalı kuruma herhangi bir borcunun olmadığını ileri sürerek menfi tespit kararı verilmesini talep ve dava etmiştir.
 
@@ -64,6 +68,8 @@ Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini istemişt
 Davalı vekilinin yargılama gideri ve vekâlet ücretine ilişkin temyiz itirazlarının ise kabulü ile; direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA (III-B)
 
 ## Yargıtay HGK 2019/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520454300)
 
 Üçüncü kişi, ikinci haciz ihbarnamesinin kendisine tebliğinden itibaren yedi gün içinde bu ihbarnameye itiraz edebilir (m.89/III c.2). Bu itirazın yapılması da, birinci haciz ihbarnamesine itirazdaki gibidir. Üçüncü kişi haciz ihbarnamesine süresi içinde itiraz ederse İİK'nın 89. maddesinin 4. fıkrasına göre alacaklı üçüncü kişinin verdiği cevabın aksini icra mahkemesinde ispat ederek üçüncü kişinin aynı Kanun'un 338. maddesinin 1. fıkrasına göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Üçüncü kişi, tebliğinden itibaren yedi gün içinde ikinci haciz ihbarnamesine de itiraz etmez ise borcun zimmetinde sayılması kesinleşir (Kuru, s. 465 vd.) ve üçüncü kişiye üçüncü haciz ihbarnamesi gönderilir. Üçüncü haciz ihbarnamesi, ikinci haciz ihbarnamesine süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü kişiye onbeş günlük süre içinde menfi tespit davası açması aksi takdirde zimmetinde sayılan borç ile yedinde sayılan malı zorla alınacağının bildirilmesidir.
 Haciz ihbarnamesi ile haczedilemeyecek hak ve alacakların haciz ihbarnamesine yazılması durumunda üçüncü kişi 1. ve 2. haciz ihbarnamelerine itiraz etmemiş olsa dahi borç zimmetinde sayılamaz ve üçüncü kişiye üçüncü haciz ihbarnamesi gönderilemez.
@@ -176,6 +182,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2026/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196650000)
+
 Davalı ... vekili cevap dilekçesinde; İİK'nın 89/1 hükmü kapsamında üçüncü şahıs tarafından açılacak menfi tespit davasının 15 günlük sürede açılması gerekirken, huzurdaki davanın bu süre geçtikten sonra açıldığını, hak düşürücü sürede açılmayan işbu davanın esasa dahi girmeden usulden reddi gerektiğini, davacıya yapılan tebligatların usulüne uygun olup, usulsuz tebligat konusunda yapılan şikayetin de ....
 
 …
@@ -190,6 +198,8 @@ A.Ş. vekilinin, istinaf başvuru sebeplerinin yerinde görülmediği gerekçesi
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/7130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201085100)
 
 Davacı vekili dava dilekçesinde; Büyükçekmece 1. İcra Müdürlüğü'nün 2021/29735 dosyasında dava dışı ... Sanayi A.Ş. aleyhine davalı tarafça icra takibi başlatıldığını, söz konusu icra takibi sebebiyle taraflarına 2004 sayılı İcra İflas Kanunu'nun (İİK) 89. maddesi uyarınca tebliğ edilen haciz ihbarnamelerini personel sıkıntısı ve karışıklıklar sebebi ile görmediklerini, haciz ihbarnamelerine itiraz edemediklerini, bu nedenle tebligatların otomatik olarak okundu sayılarak taraflarının icra dosyasına borçlu olarak eklendiğini, takibin asıl borçlusuna herhangi bir borçları olmadığını, haciz ihbarnamelerine itiraz edilemediğinden İİK'nın 72. maddesi gereğince dava açtıklarını ileri sürerek davacının borçlu olmadığının tespitini yapılan icra takibinin iptalini ve takibin davacı şirket açısından tedbiren durdurulmasını talep etmiştir.
 
@@ -207,9 +217,13 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/6760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179380500)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusunun kira alacağının tahsiline yönelik başlatılan icra takibinden dolayı İİK'nın 89/3 haciz ihbarnamesine dayalı menfi tespit davası olduğu anlaşılmıştır.
 
 ## Yargıtay 3. HD 2025/6086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205887400)
 
 Davacı vekili; müvekkiline Çorum İcra Dairesinin 2023/35820 sayılı dosyasında takip borçlusu.’ya borçlu olduğu belirtilerek 2004 sayılı İcra ve İflas Kanunu'nun (İİK) 89. maddesi uyarınca haciz ihbarnamesi gönderildiğini, birinci ve ikinci haciz ihbarnamesine süresi içinde itiraz etmeyen müvekkiline gönderilen borcun zimmetinde sayıldığını bildiren üçüncü haciz ihbarnamesinin tebliği üzerine Kanun'un 89/3 maddesi gereği süresi içinde işbu menfi tespit davasını açtıklarını, tarafların arabulucu ile anlaşamadıklarını, takip borçlusunun müvekkili nezdinde çalışmakta iken kendi isteğiyle 04.11.2023 tarihinde işten ayrıldığını, müvekkili ile arasında işçi–işveren ilişkisi dışında bir hukuki ilişkinin bulunmadığını, takip borçlusunun müvekkilinden alacağının olmadığı ve yanında çalışmadığı biliniyor olmasına rağmen haciz ihbarnamesi gönderildiğini, davalının sadece soyut olarak alacak iddiasında bulunduğunu, alacağın varlığına ilişkin hiçbir somut delil göstermediğini, öte yandan maaş ve ücret haczi için Kanun'un 83... . maddelerinde özel bir düzenleme bulunduğu için 89. maddedeki prosedürün uygulanmayacağını ileri sürerek; müvekkilinin Çorum İcra Dairesinin 2023/35820 esas sayılı
 dosyasında borçlu olmadığının tespitine karar verilmesini talep etmiştir.
@@ -227,6 +241,8 @@ Somut olayda; icra takibinde İİK'nın 89. maddesine göre gönderilen haciz ih
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/6053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205452500)
 
 Davacı vekili;
 Serik İcra Müdürlüğünün 2010/947 E. sayılı dosyası kapsamında davalı alacaklı ...'un diğer davalı borçlu ...'un müvekkilinden alacaklı olduğu düşüncesi ile müvekkiline 2004 sayılı İcra ve İflas Kanun'un (2004 sayılı Kanun) 89. maddesi uyarınca birinci, ikinci ve üçünücü haciz ihbarnamelerinin gönderildiğini 19.08.2021 tarihinde haricen haksız haciz tatbiki ile öğrendiklerini, ihbarnamelerin usul ve yasaya aykırı olduğunu ve müvekkiline tebliğ edilmediğini, müvekkilinin davalı ... ile kardeş olmak dışında hiçbir maddi ilişkisinin bulunmadığını, davalı alacaklının diğer davalı borçlunun ne kadar akrabası varsa taciz amaçlı haciz ihbarnamesi göndermeye çalıştığını, müvekkilinin emekli maaşı dışında hiçbir gelirinin bulunmadığını ileri sürerek; haciz ihbarnamelerine dair tebligatların usul ve yasaya aykırı olduğunun tespitini, haciz ihbarnamelerinden 19.08.2021 tarihinde haberdar olmaları nedeni ile bu tarihin tebliğ tarihi olarak kabul edilmesini, haciz ihbarnamelerinin usul ve yasaya aykırı olduğunun tespitini, müvekkilinin davalı takip borçlusuna herhangi bir borcunun olmadığının tespitini, davalı alacaklı aleyhine kötü niyet tazminatına karar verilmesini talep etmiştir.

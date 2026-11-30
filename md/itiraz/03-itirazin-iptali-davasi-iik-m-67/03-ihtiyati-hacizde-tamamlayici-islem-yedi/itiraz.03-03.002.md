@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2010/3719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813641400)
+
 Mahkemece, borçlunun yapmış olduğu itiraz üzerine takibin durdurulmasına karar verilerek bu kararın alacaklıya tebliğ edildiği tarihten itibaren 7 gün içerisinde itirazın kaldırılması veya itirazın iptalinin alacaklı tarafından talep edilmemesi nedeniyle ihtiyati haczin hükümsüz kaldığı belirtilerek ihtiyati haczin kaldırılmasına karar verilmiş, hüküm ihtiyati haciz isteyen vekili tarafından temyiz edilmiştir.
 
 İcra ve İflâs Kanunu'nun (İİK) 265’nci maddesinde ihtiyati haciz kararına itiraz sebepleri açıkça belirtilmiştir. Anılan maddede borçlunun, kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata itiraz edebileceği düzenlenmiş olup, bu itiraz sebepleri sınırlıdır. İİK’nın 264’üncü maddesinde öngörülen ihtiyati haczi tamamlayan merasime uyulmadığının tespiti durumunda, icra müdürlüğünce ya da şikayet üzerine icra hukuk mahkemesi tarafından ihtiyati haczin hükümsüzlüğüne karar verilmesi mümkün bulunduğundan, İİK’nın 265’inci maddesi kapsamında kalmayan bu durumun, ihtiyati haciz kararını veren mahkeme tarafından incelenmesi suretiyle ihtiyati haczin kaldırılmasına hükmedilmesi usul ve yasaya aykırıdır.
@@ -28,6 +30,8 @@ Mahkemece, borçlunun yapmış olduğu itiraz üzerine takibin durdurulmasına k
 SONUÇ: Yukarıda açıklanan nedenle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2009/12379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70676600)
 
 İİK.264/2. maddesinde ihtiyati haciz uygulamasından sonra borçlunun ödeme emrine itiraz etmesi halinde bu itirazın hemen alacaklıya tebliğ olunacağı yazılıdır. Alacaklı tebliğ tarihinden itibaren 7 gün içinde icra mahkemesinden itirazın kaldırılmasını istemek zorundadır. Aksi takdirde İİK.264/4. maddesi gereğince ihtiyati haciz hükümsüz kalır.
 
@@ -39,6 +43,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 19. HD 2008/7769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887475500)
+
 Bu denge mekanizmalarından biri de ihtiyati haczi tamamlayan merasim başlığı altında düzenlenen ve yukarıda anılan İİK.’nun 264. maddesi hükmüdür. Bu hükümle alacaklı, ihtiyati haczin uygulanmasından itibaren 7 gün içinde takip yapmak veya dava açmak zorundadır. Takip süreci ile ilgili olarak da borçlunun hukuki durumunun sürüncemede kalmaması, takip hukukuna ilişkin yasal yollara başvurmasına imkan sağlanması açısından, alacaklıya birtakım yükümlülükler getirilmiştir. Bu yükümlülüklerin ihlali halinde ise ihlali halinde ise ihtiyati haczin kendiliğinden (kanun gereği) hükümsüz kalacağı açıkça belirtilmiştir. İİK.’nun 264. maddesinin 1. fıkrasında 7 gün içinde takip talebinde bulunma zorunluluğunun belirtilmesinin hemen ardından, aynı maddenin 2. fıkrasında “ödeme emrinin” tebliğinden sonra izlenecek süreç ile ilgili düzenlemeye yer verilmiştir. Kanun koyucunun 7 gün içerisinde takip talebinde bulunma zorunluluğunu öngörmesinin amacı, ödeme emrinin de tebliği sonucunu doğuracak bir işlemin yapılması suretiyle, alacaklının takdirine göre takibin ve ihtiyati haczi tamamlayan merasimin sürüncemede kalmasını engel olmaktır.
 Zira, ihtiyati haciz kavramının temelinde yatan düşünce, alacaklının takdirine göre borçlunun ihtiyati haciz baskısı altında tutması değil, alacaklının alacağının teminat altına alınmasıdır. Bu nedenle alacaklı, kendisine tanınan etkin hukuki korumanın devam etmesini istiyorsa takibin devamı için kanunen kendisine yüklenen sorumlulukları, kanunun amacına uygun ve kanunda öngörülen sonuçları tam ve eksiksiz doğuracak şekilde yerine getirmek zorundadır. Bu yükümlülüklerine ihlali suretiyle borçlunun hukuki savunma olanaklarını sınırlandırması ihtiyati haczin, geçici hukuki himaye tedbiri olma niteliği ile bağdaşmaz. Öğretide de ödeme emrinin iptali halinde, yeni ödeme emrinin gönderilmesinin alacaklının yapacağı bir işleme bağlı olduğu durumlarda, ödeme emrinin iptaline ilişkin kararın tefhimi veya tebliği tarihinden itibaren 7 gün içerisinde bu işlemin yapılmamasının ihtiyati haczi hükümsüz kılacağı belirtilmiştir. (Kuru, B.: İcra ve İflas Hukuku El Kitabı, İstanbul 2006, s.910,911)
 
@@ -47,6 +53,8 @@ Somut olayda, çek aslı dosyaya ibraz edilmediği için ödeme emri iptal edilm
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/1951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888338600)
 
 Davalılar vekili, yapılan itirazın hukuka uygun olduğunu belirterek davanın reddi gerektiğini savunmuştur.
 
@@ -76,6 +84,8 @@ Davalıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi ger
 
 ## İstanbul BAM 14. HD 2026/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199029200)
+
 Mahkemece, borçlular ... ve ... ... AŞ vekilinin ihtiyati hacze itirazı üzerine, ihtiyati haciz kararının dayanak yapıldığı icra takibine ihtiyati hacze itiraz edenler vekilince 09/09/2025 tarihinde itiraz edildiği, itiraz üzerine takibin durduğu, itiraz dilekçesinin alacaklıya 17/09/2025 tarihinde tebliğ edildiği, İİK'nın 264/2 maddesi gereğince takibin durduğunu tebligatla öğrenen alacaklı vekilinin tebliğ tarihinden itibaren yedi günlük dava açma süresi içinde dava açmadığı, bu şekilde İİK'nın 264/2 maddesi gereğince ihtiyati haciz kararının hükümsüz kaldığı belirtilerek itirazın kabulü ile ihtiyati haczin kaldırılmasına karar verilmiştir.
 
 …
@@ -90,6 +100,8 @@ Hukuk Dairesinin 02.07.2015 tarihli ve 2015/2724 Esas, 2015/8815 Karar sayılı 
 HMK'nın 353/1.b.2 ve İİK'nın 265/son maddeleri uyarınca alacaklı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesinin ihtiyati hacze itirazın kabulüne dair verdiği 09.10.2025 tarihli ek kararın kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2025/1038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163334600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 16 ncı fıkrasına göre, dava açılmadan önce ihtiyati tedbir kararı verilmesi hâlinde 6100 sayılı Kanunun 397 nci maddesinin birinci fıkrasında, ihtiyati haciz kararı verilmesi hâlinde ise 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununun 264 üncü maddesinin birinci fıkrasında düzenlenen dava açma süresi, arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar işlemez.Başvuru, 7 günlük süreyi durduracağından, burada arabuluculuk sonucunun beklenmesi ve anlaşamama tutanağı tanzim edilince kaldığı yerden devam eden dava açma süresi içinde dava açılması gerekirdi.
 
@@ -108,6 +120,8 @@ KARAR:Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 14. HD 2023/1791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044905700)
+
 K. sayılı dosya ile Muğla Asliye Ticaret Mahkemesinin 2023/155-152 D.İş sayılı dosyasındaki ihtiyati hacize yönelik 08.05.2023 tarihli itirazın reddine ilişkin ek karar, ihtiyati haczin teminat üzerine kaydırılmasına ilişkin ek karar ve 14.06.2023 tarihli ihtiyati haczin hükümsüz olduğuna dair ek kararına yönelik istinaf başvurusunun incelendiği görülmüştür.
 İncelenen istinaf kararında, ihtiyati haciz talep eden davacının ihtiyati haczin hükümsüzlüğünün tespiti ile ilgili istinaf nedeninin incelenerek bu konuda İİK'nın 264/2. maddesindeki genel hükmün değil TTK'nın 1376. maddesindeki özel hükmün uygulanması gerektiği ve davacının ihtiyati haczi tamamlayan merasimi yerine getirerek 02.05.2023 tarihinde verilen ihtiyati haciz kararından sonra 7 günlük yasal sürede 09.05.2023 tarihinde icra takibini başlattığını, itirazın 28.05.2023 tarihinde tebliğinden itibaren bir aylık süre içerisinde 14.06.2023 tarihinde dava koşulu olan arabuluculağa başvurduğu, arabuluculuk toplantı gününün 10.07.2023 tarihi olarak belirlenerek taraflara bildirildiği, bu tarihten önce 14.06.2023 tarihinde mahkemece ihtiyati haczin hükümsüzlüğüne karar verilmesinin hatalı olması nedeniyle, ilk derece mahkemesi kararının kaldırılarak teminat hesabı üzerine kaydırılan ihtiyati haczin yürürlükte olduğunun tespitine kesin olarak karar verilmiştir. Yargıtay 3. Hukuk Dairesinin, hukuk daireleri arasında çıkan uyuşmazlıkların çözülmesine ilişkin 04.06.2021 tarih ve 2021/3452-6001 E.K.
 Sayılı ilamında belirtildiği üzere, uyuşmazlıkların kısa sürede çözülememesinin sakıncalarının giderilmesi için henüz uyuşmazlığın sona ermesini beklemeden ve uyuşmazlık sona erinceye kadar kişilerin hukukî menfaatlerini geçici olarak güvence altına alma ihtiyacından kaynaklanan geçici hukuki koruma yollarının kabul edildiği, bu yollardan en önemlisinin de ihtiyati tedbir olduğu anlaşılmaktadır. İhtiyati tedbir öğretide "...kesin hükme kadar devam eden yargılama boyunca, davacı veya davalının (dava konusu ile ilgili olarak) hukuki durumunda meydana gelebilecek zararlara karşı öngörülmüş geçici nitelikte, geniş veya sınırlı olabilen hukuki korumadır." şeklinde tarif edilmiştir (Medeni Usul Hukuku 12. Baskı Sh.714-Prof.
@@ -117,6 +131,8 @@ Sayılı ilamında belirtildiği üzere, uyuşmazlıkların kısa sürede çöz�
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1, 391/3. maddesi uyarınca, ihtiyati tedbir talep eden vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2023/1551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965803600)
 
 İlk derece mahkemesince duruşma açılarak yapılan inceleme sonunda; İİK'nın 265. Maddesi gereği ihtiyati hacze itiraz isteminde; aleyhine ihtiyati haciz kararı verilen borçlu ...'nin ihtiyati haciz kararına dayanak olan kredi sözleşmesinde, müteselsil kefil olduğu, bu sebeple kefaletinden dolayı borçtan sorumlu olduğu, alacağın varlığı yönünden yaklaşık ispat için yeterli delil bulunduğundan onun yönünden itirazın reddine, borçlu ... yönünden ise, borçlu vekilinin de kabulünde olduğu üzere ihtiyati haciz kararı uygulanmadığından, İİK.'nun 261/1. uyarınca karar kendiliğinden kalktığından, bu borçlu yönünden karar verilmesine yer olmadığına, borçlu ... yönünden ise, borçlunun murisi ...
 
@@ -130,6 +146,8 @@ Ayrıca, İİK'nın 264. Maddesinde; "Dava açılmadan veya icra takibine başla
 İstinafa başvuran ihtiyati hacze itiraz eden ... vekilinin istinaf başvuru sebeplerinin Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2023/1537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946579100)
 
 Davacı vekili dava dilekçesinde özetle; "Taraflar arasındaki 'davalıya ait yat gemisinin davacı tarafından bakım-onarım ve muhafazası' işi ile ilgili eser sözleşmesi gereğince; davacının tüm edimlerini yerine getirdiği, ancak davalının ödemelerini yapmadığı" iddiası ile, geminin ihtiyati haczine ve seferden men kararı verilmesini istemiştir.
 
@@ -158,6 +176,8 @@ Hakkında ihtiyati haciz kararı verilmesi talep edilen ... yönünden yapılan 
 
 ## İstanbul BAM 13. HD 2022/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734617500)
+
 Aksi takdirde yetki itirazı dikkate alınmaz. (3) Mahkeme, yetkisizlik kararında yetkili mahkemeyi de gösterir.
 (4) Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir” denilmekte olduğunu, Yetki itirazında bulunan taraf, yetkili mahkemeyi; birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildireceğini, aksi takdirde yetki itirazının dikkate alınmayacağını, tarafın, yetki itirazında bulunurken, doğru bir biçimde yetkili mahkemeyi de göstermesi gerektiğini, yetkili mahkemenin gösterilmemesi veya yanlış gösterilmesinin yaptırımı, yetki itirazının geçersizliği sonucunu doğurmakta olduğunu, itiraz eden borçluların yetki itirazları incelendiğinde ; yerleşim adreslerinin Beykoz olduğu bu nedenle yetkili mahkemelerin İstanbul Anadolu Mahkemeleri olduğu beyan edildiği ni, borçluların yerleşim adreslerini Beykoz olarak beyan edip ; yetkili mahkemelerin İstanbul Anadolu Mahkemeleri olarak göstermesi, yetkili mahkemenin yanlış gösterildiği anlamına gelmekle usule uygun bir yetki itirazı yapılmadığını gösterdiğini, bu nedenle öncelikle borçluların usul ve yasaya aykırı yetki itirazının usulden reddi gerektiğini, Her ne kadar borçlular tarafından usul ve yasaya aykırı bir şekilde yetki itirazında
 bulunulmuşsa da ; zaten yetkili mahkemeler HMK md 17 gereği İstanbul Asliye Tİcaret Mahkemeleri olduğunu, zira mahkemeye ihtiyati haciz talepleri ekinde ibraz ettikleri Genel Kredi Sözleşmesi incelendiğinde; 60. maddesinde İstanbul Mahkemelerinin selahiyetinin kabul edildiği yetki sözleşmesine ilişkin hüküm olduğu ve Genel Kredi Sözleşmesinin her iki borçlu tarafından da imza altına alındığının anlaşıldığını, itiraz eden borçlulardan ...
@@ -170,6 +190,8 @@ LİMİTED ŞİRKETİ 'nin tüzel kişi olduğu ve ...'in de bu şirketin tek ort
 HÜKÜM: Yukarıda açıklanan nedenlerle; İhtiyati haciz talep edenin istinaf talebinin KABULÜ ile; İstanbul 12. Asliye Ticaret Mahkemesi'nin 06/01/2022 tarih ve 2021/729 D.İş Esas 2021/716 D.İş Karar sayılı ek kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723215600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, ihtiyati haczin dayanağının taraflar arasındaki genel kredi sözleşmesi ve kefalet sözleşmeleri olduğu, talep eden banka tarafından kat ihtarının usulüne uygun tebliğ edildiği ve bu haliyle alacağın aleyhinde ihtiyati haciz kararı verilen davalı ... yönünden muaccel olduğu, ihtiyati haciz kararı verilmesine engel bir neden olmadığı ve ihtiyati haciz kararının yasada belirtilen koşullara uygun olduğu gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
 

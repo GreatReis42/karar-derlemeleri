@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868368300)
+
 Mahkemece; aleyhine açılan dava tefrik edilen davalı ... Üniversiesi ile davalı banka arasında akdedilen genel kredi sözleşmesinde davacıya atfen atılan imzanın mevcut olduğu, davacının kefaletinin TBK'nun 586. maddesinde yer alan geçerlilik koşullarına uygun bulunduğu, imza itirazının maddi ve hukuki dayanaktan yoksun olduğu, yargılama aşamasında bankacı bilirkişiden alınan ek rapor dikkate alındığında davacının dava konusu davalı bankanın keşide ve tebliğ ettiği ihtarnameye konu 5.153,90 TL POS ücreti haricinde kalan dava konusu diğer alacak kalemleri yönünden borçlu olmadığının anlaşıldığı gerekçesiyle davanın kısmen kabulüne, davacının davalıya Üsküdar 21.
 
 …
@@ -34,6 +36,8 @@ Dava konusu hesap kat ihtarnamesinde 52,50 TL teminat mektubu komisyon bedelinin
 Mahkemece ise davacının teminat mektubu ve çekler nedeniyle borçlu olmadığına karar verdiği miktar anılan miktarı aşacak şekilde 953.290,80 TL olup, bu miktara 52,50 TL teminat mektubu komisyon bedeli ilave edilmek suretiyle 953.343,30 TL yönünden menfi tespit hükmü kurulmuştur. Bu durum ise HMK'nun 26. maddesi uyarınca talep aşımı niteliğinde olup, davalı vekilinin istinaf başvurusu nedeniyle kamu düzenine aykırılık teşkil eden bu husus re'sen gözetilmiştir.
 
 ## Adana BAM 9. HD 2023/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895049900)
 
 Davacı vekili, müvekkili ile davalı banka arasında Genel Kredi ve Teminat Sözleşmesi imzalandığını, sözleşmeye dayanak gösterilmek sureti ile müvekkili aleyhine Adana 1.İcra Müdürlüğü'nün 2017/... esas sayılı dosyası ile icra takibi başlatıldığını ve müvekkili aleyhine icra emri mernis adresine tebliğ edilmiş olup söz konusu meskene 05/10/2017 tarihinde haciz işlemi için gidilmesi nedeniyle müvekkilinin icra takibinden dosyadan haberdar olduğunu, icra takip dosyası ile müvekkilinden 12.146,93.TL asıl alacak, işlemiş faiz gider vergisi ve masraf olmak üzere toplam 12.728,76.TL nakit alacak ve aynı takip kapsamında dayanak belgeleri açıklanmaksızın 8.150,00.TL gayrinakit toplamı( teminat mektup bedeli) talep edildiğini, söz konusu 8.150,00.TL bedel icra takip talebinde mer'i bulunan teminat mektubu bedeli olarak açıklanmış ise de müvekkilin böyle bir borcunun olmadığını beyanla, icra takibinin iptaline, 8.150,00.TL yönünden müvekkilinin borçlu olmadığının tespitine, dava sonuçlanıncaya kadar Adana 1.
 
@@ -52,18 +56,26 @@ konusuz kaldığı, mahkemece, açılan davanın konusuz kalması nedeniyle esas
 
 ## İstanbul BAM 3. HD 2022/2957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828417400)
+
 K A R A R: Yukarıda açıklanan nedenlerle; 1-Davalıların elektriğin kesilmemesine dair istinaf talebinin HMK 353/1b-1.madde gereği reddine, 2-Faturaların icraya konulmamasına dair tedbir kararına karşı davalıların istinaf talebinin teminat yönünden kabulü ile buna dair karar HMK 353/1b-2.madde gereği kaldırılarak, "1-Talebin kabulü ile davacının davaya konu abonelik sözleşmesi kapsamındaki elektrik enerjisi talep edenin " ... Mah. ... Cad. No:...
 Bayrampaşa/İSTANBUL" adresinde bulunan dava konusu yer ve faturalarla ( 22.06.2022 tanzim ve 04.07.2022 son ödeme tarihli ... fatura numaralı 93.549,30-TL ve ... fatura numaralı 22.140,78-TL bedelli iki adet fatura) sınırlı olacak şekilde taraflar arasında hüküm doğurmak üzere icraya konu edilmesi halinde İİK'nın 72/2. maddesi uyarınca takibin tedbiren durdurulmasına, 2- Davaya konu edilen 93.549,30 TLlık ve 22.140,78 TLlık iki adet fatura toplamı olan 115.690,08 TLnın %15 i oranında nakti yada kesin ve süresiz banka teminat mektubu davacı tarafça süresinde yatırıldığında yada sunulduğunda işbu faturaların takibe konulmaması yönünden ihtiyati tedbir kararı verilmesine 3-Peşin alınan istinaf karar harcının, istinaf edenlere isteği halinde ilk derece mahkemesince iadesine,4-İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edenlere ilk derece mahkemesince iadesine, Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 16/11/2022 …
 
 ## İstanbul BAM 3. HD 2022/2760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818945600)
+
 B.) 6100 sayılı HMK 389. md. gereğince, toplam fatura bedeli 109.174,06-TL'nin %15'i olan 16.376,11-TL nakit veya kesin ve süresiz teminat mektubunun Mahkememiz veznesine teminat olarak DEPO EDİLMESİ halinde; İİK'nun 72/2 maddesi gereğince, dava konusu işyerine ait 07/07/2022 son ödeme tarihli ... seri numaralı 20.086,10 TL bedelli ve ... seri numaralı 89.087,96 TL bedelli elektrik faturalar nedeniyle icra takibi yapılmasının iş bu dava sonuna kadar tedbiren önlenmesine, İstinaf incelemesiyle ilgili olarak;3-Davalı tarafça yatırılması gereken harç peşin alındığından yeniden harç alınmasına yer olmadığına, 4-Davacı taraftan peşin alınan istinaf karar harcının, istinaf eden davacıya isteği halinde ilk derece mahkemesince iadesine,5-Davalı tarafça yapılan yargılama giderlerinin üzerinde bırakılmasına,6-Davacı tarafça yapılan 156,00-TL istinaf yargılama giderinin davalı taraftan alınarak davacı tarafa verilmesine,7-İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine, Dair, dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 24/10/2022 …
 
 ## İstanbul BAM 3. HD 2022/2370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800329000)
+
 K A R A R: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun kabulü ile mahkemenin 30/06/2022 tarihli ara kararı HMK 353/1-b-2 maddesi uyarınca kaldırılarak yeniden esas hakkında; Davacının ihtiyati tedbir talebinin İİK 72/2 maddesi uyarınca kabulüne, dava konusu alacağın % 15'i oranında teminatın ilk derece mahkemesine ( nakit veya kesin-süresiz banka teminat mektubu şeklinde davacı tarafça yatırılması halinde davalı ... tarafından düzenlenen 27/06/2022 ödeme tarihli ... fatura seri nolu 731.116,26 TL'lik ve yine 27/06/2022 ödeme tarihli ... fatura seri nolu 131.296,25 TL'lik faturalar sebebiyle yapılacak icra takibinin dava sonuna kadar tedbiren durdurulmasına, teminatın ilk derece mahkemesince alınmasına Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine, İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine, Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 21/09/2022 …
 
 ## İstanbul BAM 16. HD 2022/1864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822797100)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince 30/06/2022 tarihli ara kararında; "İİK'nun 72/3 maddesine göre icra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yoluyla takibin durdurulmasına karar verilemeyeceği düzenlenmiş olup, işbu dava icra takibinden sonra açılan menfi tespit davası niteliğinde olduğundan davacının yerinde görülmeyen takibin durdurulması talebinin reddine" karar verilmiştir.
 
@@ -75,6 +87,8 @@ Somut uyuşmazlıkta; sahtecilik iddiası yönünden delil olarak dayanılan İz
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İzmir BAM 21. HD 2022/1834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805935300)
 
 Davalı vekili cevap dilekçesinde özetle; davanın kötü niyetle açıldığı, kiracının kullanımına tahsis edilen tüm malların faturasının mevcut olduğunu ve bu malların hiç kullanılmamış şekilde davacıya teslim edildiğini, davacı kiracının kullananı ne durumda teslim almış ise sözleşme bitiminde o durumda vermekle yükümlü olduğunu, davacının aktin feshi tarihi itibariyle kiraya konu taşınmaz ve taşınmaz ile birlikte tahsis edilen eşyaları sözleşmeye aykırı şekilde kullandığını, bir kısım eşyaların yıpranmış bir kısım makinelerin bozuk olarak teslim edildiğini, Menderes Sulh Hukuk Mahkemesinin 2020/43 değişik iş sayılı dosyası kapsamında yapılan tespit ile toplam zararın 16.365,29 TL olarak belirlendiğini, bu zararın tazmini amacıyla İzmir 26 İcra Müdürlüğünün 2020/9803 esas sayılı dosyası kapsamında takip başlatıldığını, davacı tarafından iddia edilen şekilde teminat mektuplarının haksız yere işgal edildiği iddiasının kabul edilmediğini, kira ilişkisinden kaynaklı olarak doğal gaz ve elektirik teminatı kapsamında sorumlu tutulduğu teminat mektuplarının iadesinin borç devam etmekte iken hukuken mümkün olmadığını, kira sözleşmesinin bağlayıcı hükümlerine uygun davranmayan ve kiralananı
 sözleşmeye aykırı şekilde teslim edilen davacının iddialarının asılsız ve hukuki dayanağı olmadığını, açıklanan nedenlerle davanın reddine karar verilmesini savunmuştur.
@@ -90,6 +104,8 @@ Davalı vekilinin İzmir 5.Asliye Ticaret Mahkemesi'nin 23/03/2021 tarih ve 2020
 
 ## İstanbul BAM 16. HD 2022/1721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815956800)
+
 GEREKÇE: Dava, menfi tespit istemine ilişkindir. İlk derece mahkemesi tarafından 12/05/2022 tarihli ara karar ile; "... Davacı vekilinin talebinin kısmen kabulü ile; İİK.72/3.maddesi uyarınca dava değeri olan 3.000.000,00-TL'nin %15'i oranında hesap edilen 450.000,00-TL teminatın Mahkeme veznesine depo edilmesi ya da kesin ve süresiz teminat mektubunun Mahkememiz dosyasına sunulması koşuluyla İstanbul ... İcra Müdürlüğünün ... Esas sayılı takip dosyası yönünden icra veznesine yatırılacak olan paranın dava sonuna kadar alacaklıya ödenmemesine yönünde ihtiyati tedbir uygulanmasına, - Davacı vekilinin taşınmaz satış işlemlerinin durdurulması yönünde tedbir kararı verilmesi talebinin reddine" karar verilmiştir. İhtiyati tedbir kararına davalı vekili tarafından itiraz edilmiş, mahkemece 14/06/2022 tarihli ara karar ile; "... İİK 72/3 maddesinin düzenleniş biçimine göre, borçluya alacaklının gecikmeden doğan zararlarını karşılamak üzere teminat yatırarak icra veznesindeki paranın alacaklıya ödememesini isteme hakkı verilmiştir.
 Bu durumda mahkemenin tedbir hususunda takdir hakkı olmayıp, sadece teminat tutarını belirlemede takdir hakkı bulunmakta olup, verilen tedbirin alınan teminat miktarı ile uyumlu olduğu anlaşılarak netice itibari ile itirazın reddine " karar verilmiştir. Karar davalı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İİK 72/3. maddesinde; "İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." hükmü düzenlenmiştir. İİK 72/3 maddesi düzenlemesi dikkate alındığında, icra takibinden sonra açılan menfi tespit davasında, teminat karşılığında icra veznesindeki paranın alacaklıya ödenmemesi yönünde tedbir kararı verilebilmesi için teminat miktarı alacağın yüzde onbeşinden aşağı olamayacaktır.
 Mahkemece dosya kapsamına sunulan deliller değerlendirilerek tedbir talebi yönünden yaklaşık ispat kurallarının gerçekleştiği kanaatiyle tedbir kararı vermesinde usule aykırılık bulunmamaktadır. Ancak davacı İstanbul ... İcra Müdürlüğünün ... Esas sayılı takip dosyasından dolayı borçlu olmadığının tespiti amacıyla dava açmış ve harca esas değeri 3.000.000,00 TL olarak göstermiştir. Ancak dava konusu takip dosyası incelendiğinde takibin bonoya dayalı olarak 3.000.000,00 TL asıl alacak, 1.387.643,84-TL işlemiş faiz ve 9.000-TL bono komisyonu olmak üzere toplam 4.396.643,84-TL üzerinden açıldığı ve dava değerinin 4.396.643,84-TL olması gerektiği anlaşılmaktadır. Mahkemece ihtiyati tedbir için talep edilen teminatın gerçek dava değeri olan 4.396.643,84-TL üzerinden hesaplanması gerektiğinden, mahkemece bono bedeli olan 3.000.000,00 TL'nin % 15'i üzerinden teminat takdiri hatalı olduğundan davalı vekilinin istinaf isteminin kısmen kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar verilmiştir.
@@ -97,6 +113,8 @@ Mahkemece dosya kapsamına sunulan deliller değerlendirilerek tedbir talebi yö
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-İstanbul 12. Asliye Ticaret Mahkemesi'nin 2022/227 sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855414300)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili Bankanın Merkez Şubesi ile.... Şti.
 
@@ -112,9 +130,13 @@ Ayrıca, yine bilirkişi raporlarında belirlendiği üzere, temlik eden bankan�
 
 ## İstanbul BAM 40. HD 2022/1321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785986600)
+
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun kabulü ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nin 353/1-a/3. maddesi gereğince kaldırılmasına,2-Davanın yeniden görülmesi için dosyanın Mahkemesine gönderilmesine,3-İstinaf başvurusu için yatırılan karar ve ilam harcının istek halinde İlk Derece Mahkemesince yatırana iadesine,4-İstinaf incelemesi duruşmalı yapılmadığından, vekâlet ücreti hükmedilmesine yer olmadığına,5-Davacı tarafından sarfedilen istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda dikkate alınmasına,6-İstinaf talep eden tarafından istinaf aşaması için yatırılan gider avansının yatıran tarafa iadesine,7-İİK'nin 36/5. maddesi gereğince, istinaf sonucuna göre ... Sigorta AŞ tarafından tehiri icra talebi kapsamında icra dosyasına sunulan, teminat mektubunun davalı ... Sigorta AŞ'ye iadesine,Dosya üzerinde yapılan inceleme sonucunda HMK'nin 353/1-a maddesi gereğince kesin olmak üzere oy birliği ile karar verildi.06/07/2022 …
 
 ## Ankara BAM 21. HD 2022/1269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824096000)
 
 Davalı temlik eden banka vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı şahıs ve davacı firmanın müvekkili bankanın ...şubesinden ...
 
@@ -156,14 +178,20 @@ Asliye Ticaret Mahkemesinin 2012/543 Esas sırasına kaydının yapıldığı, 2
 
 ## İstanbul BAM 3. HD 2022/1212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749288500)
+
 K A R A R: Yukarıda açıklanan nedenlerle; Davacının istinaf talebinin kabulü ile ihtiyati tedbir talebinin reddine dair 22/03/2022 tarihli karar HMK 353/1b-2.madde gereği kaldırılarak;
 1-Davacı vekilinin ihtiyati tedbir talebinin kabulü ile dava değeri olan 998.459,88 TLnın %20'si tutarında nakit veya kesin ve süresiz muteber banka teminat mektubunun ibrazı halinde dava konusu tesisat ve dava konusu adres ve dava konusu fatura ile sınırlı kalmak üzere davalı tarafından davacı şirketin ilgili dava konusu yerdeki tesisat numaralı elektrik enerjisinin kesilmemesine,ayrıca davaya konu tahakkukla sınırlı olmak üzere İİK 72.madde uyarınca dava sonuna kadar bu tahakkukun icra takibine konu edilmemesi/ yapılacak icra takibinin durdurulması yönünden ihtiyati tedbir kararı verilmesine, 2-Teminatın ilk derece mahkemesince alınmasına, 3- Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine, 4-Davacının istinaf aşamasında yapımş olduğu 65,00 TL 'nin davalıdan alınarak davacıya verilmesine, 5-İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine, Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 21/04/2022 …
 
 ## Adana BAM 9. HD 2022/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819595700)
+
 Mersin 2. Asliye Ticaret Mahkemesi'nin 2022/... Esas ve 07/03/2022 tarihli tensip zaptının 10 nolu ara kararı uyarınca, icra takibinin açılışından sonra açılan menfi tespit davasının icrai işlemleri durduramayacağından takibin durdurulması talebinin reddine, icra veznesindeki paranın alacaklıya ödenmemesi husundaki ihtiyati tedbir talebinin gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağı endişesi bulunduğu gerekçesi ile kabulü ile İİK 72/3 maddesi uyarınca % 25 nakit veya süresiz kesin banka teminat mektubunun ibrazı halinde İİK 72/3 maddesi uyarınca Mersin 4. İcra Müdürlüğü'nün 2021/... Esas sayılı takip dosyasında icra veznesine girecek paranın ihtiyati tedbir yoluyla alacaklıya ödenmemesine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2022/1065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859768900)
 
 GEREKÇE :Dava; asıl dava yönünden davalıya verilen bononun teminat bonosu olduğu ve davacının borcu bulunmadığı gerekçesiyle davacılar hakkında başlatılan icra takibine yönelik menfi tespit istemi, birleşen dava yönünden ise davacıya davalı ... tarafından verilen teminat mektubunun borç bulunmadığı halde paraya çevrildiği gerekçesi ile bedelin iadesine ilişkin başlatılan icra takibi nedeniyle borçlu olmadığının tespiti istemine ilişkindir.İlk derece mahkemesince dosyaya toplanan deliller çerçevesinde asıl davanın kabulüne, birleşen davada ... yönünden pasif husumet yokluğu nedeniyle davanın reddine, davalı ...yönünden davanın reddine karar verilmiştir.Karara karşı asıl davanın davalısı birleşen davanın davacısı ... Turizm Gayrimenkul A.Ş vekili tarafından yukarda yazılı sebepler ile istinaf başvurusunda bulunulmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/4287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669815400)
+
 Davacılar vekili, davalı TMSF'nin ülkenin tüm bankalarına, tapu sicil müdürlüklerine ve davacıların varlıklarının bulunabileceği yerlere 27.11.2015 günü, 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkındaki Kanun'un 13., 62. ve 79. maddeleri uyarınca ihtiyati haciz uygulandığını belirten yazılar gönderdiğini, davacıların tamamının Fona devredilmiş herhangi bir bankanın hissedarı ya da hakim ortağı olmadığı gibi yine yönetimi Fona devredilmiş herhangi bir bankadan kredi de kullanmadıklarını, davacı gerçek kişilerin kurmuş oldukları Kablonet A.Ş. hisselerinin %44'ünün Avrupa Amerika Holding A.Ş. tarafından satın alınması karşılığında davacıların para edindiğini, davacı şirketin Kablonet A.Ş.'ne sözleşme karşılığında verdiği hizmet ve işler için Kablonet A.Ş.'nden bedeller tahsil ettiğini, bankadan kredi kullanan ticari şirketlerin yaptırdığı iş ve hizmetin karşılığını ödemesinin hileli bir davranış olmadığı gibi kredi müşterisi olan ticari şirketle iş yapan gerçek ve tüzel kişilerin Fon alacağı borçlusu sayılamayacağını, borcun kaynağı ve doğumu açısından da davacılardan dava konusu tutarın talep edilmesinin hukuka uygun olmadığını ileri sürerek; davalı tarafından 6183 sayılı
 Kanun’un 13., 62. ve 79. maddeleri gereğince uygulanan ihtiyati haciz nedeniyle davacı gerçek kişilerin her birinin 17.255.567,00 TL, davacı tüzel kişinin 51.977.462,00 TL davalıya borçlu olmadığının ve davalının, davacılardan mülga 4389 sayılı kanunun 15/7-b maddesi ile 5411 sayılı kanunun 134. maddesi kapsamında talep edebileceği fon alacağının bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -39,6 +41,8 @@ Ek 6. maddedeki şartların oluşup oluşmadığı ve Kurum işleminin hukuka uy
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün resen BOZULMASINA …
 
 ## Yargıtay 10. HD 2020/1999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585283800)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın yargı yolu caiz olması nedeniyle dava şartı yokluğundan usulden reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, Erzurum Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -60,6 +64,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, Erzurum Bölge Adliye Mahkemesi 6. Hu
 
 ## Yargıtay 10. HD 2019/2221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503548100)
+
 Mahkemece, ilamında belirtilen gerekçelerle, davanın kabulüne karar verilmiştir.
 
 …
@@ -71,6 +77,8 @@ Somut olayda dava, idari para cezası nedeniyle borçlu bulunmadığının tespi
 SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/1204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488878500)
 
 Davacı vekili, davalı ... dairesinin, davacının eski ortağı olduğu dava dışı İ... Ltd.Şti.'ne ait vergi borcu nedeni ile 6183 sayılı Yasa uyarınca yaptığı takip sırasında, davacıya gönderilen ödeme emrinin 14.03.2014 tarihinde tebliğ edildiğini, ödeme emrine karşı Vergi Mahkemesinde açılan davanın süre aşımı nedeniyle reddedildiğini, ödeme emrinin dayanağını teşkil eden borcun 2005, 2006 ve 2007 yıllarını kapsadığı ve zamanaşımına uğradığını, davacının 15.10.2001 tarihinde hissesini devrederek ortaklıktan ayrıldığını belirterek, davalı idareye borçlu olmadığının tesbitini talep etmiştir.
 
@@ -87,6 +95,8 @@ Yukarıda açıklanan maddi ve hukuki olgular dikkate alındığında; vergi bor
 SONUÇ: Yukarıda açıklanan nedenlerle davalı idare vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/6390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431764500)
 
 Davacı vekili, davalı ... idaresinin dava dışı ... Ltd.Şti aleyhine vergi borcu nedeni ile 6183 sayılı Yasa uyarınca yaptığı takip sırasında davacıya haciz ihbarnamesi gönderdiğini, ancak süresinde itiraz edilmediğini, ancak borçlunun davacı nezdinde herhangi bir hak ve alacağı olmadığından, davalı idareye borçlu olmadığının tesbitini talep etmiştir.
 
@@ -105,6 +115,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin, (2) n
 
 ## Yargıtay 10. HD 2018/2271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428501100)
+
 Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -117,6 +129,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2018/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427477400)
+
 Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -128,6 +142,8 @@ Dosya kapsamında incelendiğinde, davacının dava dilekçesi ekinde sunduğu 2
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2017/8877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386304000)
 
 Mahkemece, ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 
@@ -142,8 +158,10 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/4071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361074400)
+
 Davacı vekili;
-Davalı tarafından müvekkiline, dava dışı takip borçlusu...'in müvekkille yaptığı ticari ilişkiden doğduğu iddia edilen 123.508,79 TL amme alacağı için 6183 sayılı kanuna göre haciz bildirisi gönderdiğini 28/03/2013 tarihinde müvekkiline tebliğ edildiğini, müvekkilinin bu haciz bildirisine süresinde itiraz edemediğini, müvekkilinin takip borçlusu ...'e söz edildiği gibi borcunun olmadığını, müvekkilinin herne kadar takip borçlusu dava dışı Kemal Şin'den mal almış olsa da, ... 'e olan borcunun tamamını amme alacağına ilişkin haciz bildirisinin tebliğinden önce ödendiğini, bu ödemelere ilişkin dava dışı takip borçlusu tarafından tanzim ve imza edilmiş 33 adet toplam 101.272,86 TL bedelli tahsilat makbuzlarının davacı müvekkiline teslim edildiğini, ayrıca dava dışı takip borçlusu ...'in davacı müvekkilden hiçbir alacağı olmadığını gösterir 04/03/2013 tarihli ibraname de bulunduğunu, davacı müvekkilinin hakkında borcun zimmetinde bulunması sebebiyle haciz yapılmasını ve telafisi mümkün olmayacak zararların oluşmasını önlemek amacı ile amme alacağına ilişkin takibin ve diğer yasal işlemlerin yürütmesinin durdurulmasını, müvekkilinin dava dışı takip borçlusu...'e borcu olmadığının tespit
+Davalı tarafından müvekkiline, dava dışı takip borçlusu...'in müvekkille yaptığı ticari ilişkiden doğduğu iddia edilen 123.508,79 TL amme alacağı için 6183 sayılı kanuna göre haciz bildirisi gönderdiğini 28/03/2013 tarihinde müvekkiline tebliğ edildiğini, müvekkilinin bu haciz bildirisine süresinde itiraz edemediğini, müvekkilinin takip borçlusu ...'e söz edildiği gibi borcunun olmadığını, müvekkilinin herne kadar takip borçlusu dava dışı ...'den mal almış olsa da, ... 'e olan borcunun tamamını amme alacağına ilişkin haciz bildirisinin tebliğinden önce ödendiğini, bu ödemelere ilişkin dava dışı takip borçlusu tarafından tanzim ve imza edilmiş 33 adet toplam 101.272,86 TL bedelli tahsilat makbuzlarının davacı müvekkiline teslim edildiğini, ayrıca dava dışı takip borçlusu ...'in davacı müvekkilden hiçbir alacağı olmadığını gösterir 04/03/2013 tarihli ibraname de bulunduğunu, davacı müvekkilinin hakkında borcun zimmetinde bulunması sebebiyle haciz yapılmasını ve telafisi mümkün olmayacak zararların oluşmasını önlemek amacı ile amme alacağına ilişkin takibin ve diğer yasal işlemlerin yürütmesinin durdurulmasını, müvekkilinin dava dışı takip borçlusu...'e borcu olmadığının tespit
 edilmesini talep ettiği anlaşılmıştır.
 
 Davalı vekili davanın reddini talep etmiştir.
@@ -158,6 +176,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 10. HD 2016/13775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/272525400)
+
 Mahkemece, bozma ilâmına uyularak hükümde belirtilen gerekçelerle davanın reddine karar verilmiştir.
 
 …
@@ -170,6 +190,8 @@ Mahkemece, 2014/18251 sayılı takibe konu idari para cezasına yönelik düzenl
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2016/10432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236326700)
 
 Davacı, davalı Kurum tarafından gönderilen ödeme emrinin iptaliyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -186,6 +208,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2016/4310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/235547700)
+
 Mahkemece, bozmaya uyularak yapılan yargılama sonunda, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
 
 …
@@ -197,6 +221,8 @@ Eldeki davada ise bozma gereklerinin yerine getirildiğinden bahsedilmesi olanak
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2016/1148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/234986500)
 
 Davacı, davalı kurum tarafından gönderilen ödeme emirlerinin iptaliyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -211,6 +237,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/19891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146050100)
+
 Mahkemece; 06.04.2012 tarih, 2011/517 E.; 2012/115 K. sayılı ilamla, davaya bakmaya idare mahkemelerinin görevli olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm, davacı vekili tarafından temyiz edilmiştir.
 
 Asıl davanın temyiz incelemesi Dairemizce yapılmış, 10.12.2012 tarih, 2012/20155 E; 2012/25344 K. sayılı ilamla menfi tespit davalarının adli yargının görev alanına girdiği, yasanın açıkça adli yargıyı görevli kıldığı hallerin idari yargının görev alanı dışında kaldığı, bu gibi durumlarda dava konusu işlemin niteliğine bakılmaksızın davanın adli yargıda görüleceği gerekçesiyle hükmün bozulmasına karar verilmiştir.
@@ -220,6 +248,8 @@ Asıl davanın temyiz incelemesi Dairemizce yapılmış, 10.12.2012 tarih, 2012/
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 21. HD 2015/3531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198457800)
 
 Davacı, yapmış olduğu inşaatın miktar ve tamamlanma oranına göre ödenmesi gereken primlerin hesaplanarak tespitine, fazla tahakkuk ettirilen primler ve emirlerinin iptaline karar verilmesini istemiştir.
 
@@ -237,6 +267,8 @@ SONUÇ: Yukarıdaki nedenlerle davalı Kurumun 2012/15400-15401-15403-15404 say�
 
 ## Yargıtay 10. HD 2014/13724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100986800)
+
 Mahkemece, ilâmında belirtilen gerekçelerle, davanın kabulüne dair karar verilmiştir.
 
 …
@@ -252,6 +284,8 @@ S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA
 
 ## Yargıtay 11. HD 2013/22610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570343300)
+
 Davacı vekili, müvekkilinin davalı şirkette genel müdür olarak çalıştığı dönemde, kendisine bir kısım prim ödemesi yapıldığını, ancak daha sonra bu primlerin haksız ödendiği, davalı şirketin, müvekkilinden ödenen prim kadar alacaklı olduğunu iddia ederek bu alacağı diğer davalıya temlik ettiğini, davalı TMSF'nin de müvekkili hakkında 6183 Sayılı Yasa'ya dayanarak takipte bulunduğunu, oysa müvekkilinin davalı şirkete borcu bulunmadığını, olmayan bir borcun da temlik edilmeyeceğini ileri sürerek davalı Şirkete borçlu olmadığının tespiti ile davalılar arasında imzalanan temlik sözleşmesinin iptalini talep ve dava etmiştir.
 
 Davalılar vekilleri, idari yargının görevli olduğunu davanın reddini savunmuştur.
@@ -265,6 +299,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 10. HD 2013/16804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533452200)
+
 Buna göre, mahkemece, davaya konu 2011/10986,10988 takip nolu idari para cezalarına ilişkin ödeme emirleri yönünden, Kurum işleminin iptali amacıyla idari yargıda açılan dava sonucu bekletici mesele yapılmalı, prim ve işsizlik sigorta primine ilişkin 2011/10982, 10984 nolu ödeme emirleri yönünden 6183 sayılı yasanın 58. maddesi koşullarının varlığı yönünden inceleme yapılarak sonucuna göre karar verilmelidir.
 
 …
@@ -272,6 +308,8 @@ Buna göre, mahkemece, davaya konu 2011/10986,10988 takip nolu idari para cezala
 SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/14091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530619000)
 
 Mahkemece, ilamında belirtildiği şekilde davanın usulden reddine karar verilmiştir.
 
@@ -285,6 +323,8 @@ Bu nedenle; iptali istenen ödeme emrine konu borcun niteliği ve davanın 6183 
 S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/13579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/439716800)
 
 6352 sayılı Yasa'nın 58. maddesi ile Değişik 2577 sayılı İdari Yargılama Usulü Kanunu'nun 28/2. maddesinin "... Konusu belli bir miktar paranın ödenmesini gerektiren davalarda hükmedilen miktar ile her türlü davalarda hükmedilen vekalet ücreti ve yargılama giderleri, davacının veya vekilinin davalı idareye yazılı şekilde bildireceği banka hesap numarasına, bu bildirim tarihinden itibaren, birinci fıkrada belirtilen usul ve esaslar çerçevesinde yatırılır. Birinci fıkrada belirtilen süreler içinde ödeme yapılmaması halinde, genel hükümler dairesinde infaz ve icra olunur..." hükmünü içermektedir. Ancak, 2577 sayılı Yasa'nın 1. maddesi uyarınca; Danıştay, Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemeleri'nin görevine giren uyuşmazlıkların çözümü, bu Kanunda gösterilen usullere tabi olup, Yasa'nın 28/2. maddesine ilişkin anılan değişikliğin, adli yargı mahkemeleri tarafından verilen ilamların infazında uygulanma olanağı bulunmamaktadır.
 

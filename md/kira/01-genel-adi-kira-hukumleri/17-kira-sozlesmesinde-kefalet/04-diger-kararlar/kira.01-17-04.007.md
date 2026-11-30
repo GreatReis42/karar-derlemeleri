@@ -117,7 +117,7 @@ Takipte dayanılan ve karara esas alınan 15.02.2002 başlangıç tarihli 10 ay 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404709700)
 
-Somut olayda, dava konusu edilen alacak, kiralananın hor kullanılması sonucu oluşan zarara ilişkindir. Hor kullanma sonucu oluşan zararın kefalet sözleşmesinin tanzimi sırasında önceden bilinebilir ve belirlenebilir mahiyette olmadığı açıktır. Bu nedenle zarardan davalı kefil Niyazı Dağlıkan'ın sorumlu olduğundan sözedilemez. Öte yandan, adı geçen davalı adi kefil olup, BK. 486. (TBK 585)maddesine göre de hakkında takip yapılmaz "kefalet akdinden sonra borçlunun iflas etmesi veya hakkında takibat icra olunup da alacaklının
+Somut olayda, dava konusu edilen alacak, kiralananın hor kullanılması sonucu oluşan zarara ilişkindir. Hor kullanma sonucu oluşan zararın kefalet sözleşmesinin tanzimi sırasında önceden bilinebilir ve belirlenebilir mahiyette olmadığı açıktır. Bu nedenle zarardan davalı kefil ...'ın sorumlu olduğundan sözedilemez. Öte yandan, adı geçen davalı adi kefil olup, BK. 486. (TBK 585)maddesine göre de hakkında takip yapılmaz "kefalet akdinden sonra borçlunun iflas etmesi veya hakkında takibat icra olunup da alacaklının
 
 hatası olmaksızın semeresiz kalması yahut borçlu aleyhinde Türkiye'de takibat icrasının imkansız hale gelmesi" koşuluna bağlanmıştır. Davada bu koşullar gerçekleşmediğine göre sözü edilen madde hükmü uyarınca da adi kefil olan davalı ... hakkında doğrudan dava açılması olanaksızdır. Mahkemece, davalı adi kefil ... hakkında açılan davanın reddine karar verilmesi gerekirken yazılı gerekçe ile kısmen kabulüne karar verilmesi doğru olmadığından hükmün adı geçen davalı yönünden bozulması gerekmiştir.
 

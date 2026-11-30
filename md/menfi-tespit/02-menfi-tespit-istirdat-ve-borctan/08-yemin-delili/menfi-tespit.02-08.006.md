@@ -43,6 +43,8 @@ Manisa Asliye Ticaret Mahkemesinin 14/06/2022 tarih ve 2021/1333 Esas 2022/1117 
 
 ## Adana BAM 9. HD 2026/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207535100)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının dayandığı hukuki sebepler dilekçede belirtilmediğinden davanın usul yönünden reddini talep ettiğini, davacının borçtan kurtulmak adına hayal ürünü gerçek dışı iddialarda bulunduğunu, ...
 
 …
@@ -127,6 +129,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207438200)
+
 Davacı şirket vekili ve diğer davacı vasisinin dava dilekçesinde özetle; müvekkili ... işletmeciliği yapmakta olduğunu, ... ili ... ilçesinde faaliyet gösterdiğini, şirketin münferit 2 yetkilisi olduğunu, birinin ... ve diğerinin ise ... olduğunu, ...'nun kısıtlı olduğunu ve hukuki ehliyetinin olmadığını, davalı şirket ... ile ... ve ... arasında hiçbir ticari ilişki söz konusu olmadığını, davalı şirket yetkilisi müvekkilinin şirket yetkilisi olan ve kısıtlı bulunan ...'yu kandırdığını, başka bir firmaya verilmek için dava konusu çeki teminat olarak istediğini ve ...nun kendisini lehtar olarak göstermek suretiyle dava konusu çeki davalı şirket yetkilisine verdiğini, her iki şirket kayıtlarının incelendiğinde görüleceği üzere müvekkili ...'nun ... şirketinden şahsi alacağının olmadığını, davalı şirket defterleri incelendiğinde ise ... ile davalı ...
 
 …
@@ -202,6 +206,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688900)
+
 Davacı vekili dava dilekçesi ile; Davalının davacıdan herhangi bir alacağı olmadığı halde 77.000,00.TL alacağı olduğu iddiasıyla .... İcra Müdürlüğü’nün ... Esas sayılı dosyasından haksız ve dayanaksız icra takibi başlatıldığını, ....
 
 …
@@ -219,6 +225,8 @@ Karar sayılı ilamı ile esastan ret kararı verildiği ve kararın kesinleşti
 1)-.... Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas ... Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206597600)
 
 Dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile dayandıkları delilere göre, hükme esas alınan bilirkişi raporundaki tespit ve değerlendirmelerin dosya kapsamına uygun olmasına, raporun denetime ve hüküm kurmaya elverişli olmasına, davacı tarafından yemin deliline dayanılmamış olmasına, icra takibine konu 05.04.2018 düzenleme tarihli, 15.07.2018 ödeme tarihli 75.000,00 TL bedelli, 05.04.2018 düzenleme tarihli, 15.11.2018 ödeme tarihli 70.000,00 TL bedelli bonoların TTK'nın 776.
 Maddesindeki bononun yasal unsurlarını taşıdığının anlaşılmasına, davacının her üç bonodaki imzalara itirazının bulunmamasına, ilk derece mahkemesince İstanbul ATK Fizik İhtisas Dairesinden alınan 14.11.2022 tarihli raporda tespit edildiği üzere icra takibine konu 11.09.2019 düzenleme tarihli, 05.07.2019 ödeme tarihli, 150.000,00 TL bedelli bononun ise düzenleme tarihinin aslında 11.09.2019 olduğu, ancak tahrifat yapılarak 11.03.2019 olarak değiştirildiği, senet metninde yazı ile belirtilen vade tarihi göz önüne alındığında senedin düzenleme tarihinin vade tarihinden sonra olduğu, bu durumda senetteki tanzim tarihinin yazılmamış sayılması gerektiğine dair ilk derece mahkemesi kabulünün yerinde görülmesine, mahkemece uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, taraf vekillerinin istinaf itirazlarının yerinde olmadığı değerlendirilerek, yerinde görülmeyen tarafların istinaf itirazlarının

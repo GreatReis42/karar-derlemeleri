@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163424200)
+
 Davacı vekili; müvekkilinin 10.02.2015 tarihinde davalı şirket lehine keşide ettiği senetleri kurulacak ticari ilişki nedeniyle avans olarak davalıya verdiğini ancak taraflar arasında herhangi bir ticari ilişkinin gerçekleşmediğini, bu nedenle senetlerin konusuz kaldığını, buna rağmen davalının söz konusu senetleri takibe koyduğunu, müvekkilinin İstanbul 36.
 
 …

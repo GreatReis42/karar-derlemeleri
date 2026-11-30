@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/13341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103397000)
+
 Davacılar, murisleri E.. G..in sağlığında prostat rahatsızlığı nedeniyle davalı hastahanede davalı doktor tarafından 03.02.2009 tarihinde kapalı lazer operasyonu uygulandığı, ameliyat sırasında murisin mesanesinde ve rektumunda yırtılmalar meydana geldiği ve bu nedenle hayati tehlike oluştuğu, miras bırakanın operasyon sonrası gecikmeli olarak Okmeydanı Hastanesine sevk edildiği, bu hastanede 05.02.2009 tarihinde hayatını kaybettiği, davalıların olayda kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, davacı eş A.. G.. için 1.000,00 TL maddi tazminatın, davacıların her biri için 75.000,00 TL manevi tazminatın 03.02.2009 tarihinden itibaren işleyecek en yüksek faizi ile birlikte tahsiline karar verilmesini istemişlerdir.
 
 …
@@ -38,13 +40,17 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına 
 
 ## Yargıtay 4. HD 2014/10133 K.
 
-Dosya kapsamından, dava dışı Nevin Yaman'ın sırt ağrısı şikayetiyle Tavşanlı Mustafa Kalemli Devlet Hastanesi'ne müracaat ettiği ve hastanede safra kesesinde taş teşhisi konulması üzerine hastanın davalı doktor tarafından 28/04/2006 tarihinde ilk ameliyatının yapıldığı, ancak sağlık durumunun iyiye gitmemesi nedeniyle 01/05/2006 tarihinde ikinci ameliyatının da davalı doktor tarafından yapıldığı, N.Y..'ın durumunun yapılan her iki ameliyattan sonra düzelmemesi üzerine Bursa iline sevk edildiği ve burada Bursa Yüksek İhtisas Eğitim ve Araştırma Hastanesi'nde üçüncü kez ameliyata alınan Nevin Yaman'ın vefat ettiği anlaşılmaktadır.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94848200)
+
+Dosya kapsamından, dava dışı ...'ın sırt ağrısı şikayetiyle Tavşanlı Mustafa Kalemli Devlet Hastanesi'ne müracaat ettiği ve hastanede safra kesesinde taş teşhisi konulması üzerine hastanın davalı doktor tarafından 28/04/2006 tarihinde ilk ameliyatının yapıldığı, ancak sağlık durumunun iyiye gitmemesi nedeniyle 01/05/2006 tarihinde ikinci ameliyatının da davalı doktor tarafından yapıldığı, N.Y..'ın durumunun yapılan her iki ameliyattan sonra düzelmemesi üzerine Bursa iline sevk edildiği ve burada Bursa Yüksek İhtisas Eğitim ve Araştırma Hastanesi'nde üçüncü kez ameliyata alınan ...'ın vefat ettiği anlaşılmaktadır.
 
 …
 
 SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/4769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103050700)
 
 Davacılar, 1940 doğumlu H.. A..'ın B.. Ö..Y..Hastanesinde 05/07/2010 tarihinde davalı doktorların gerçekleştirdiği, yağ aldırma amaliyatı sırasında dolaşım yetmezliği ve kardiyal arrest nedeniyle vefat ettiğini,davalıların, H..
 
@@ -70,6 +76,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BOZ
 
 ## Yargıtay 13. HD 2013/31321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491608800)
+
 Davacı, 25.6.2005 tarihinde yüksekten düşme sonucu, ayağında kırık olması nedeniyle tedavi amacıyla ... Devlet Hastanesine başvurduğunu ve acil servisinde çekilen röntgenlerle birlikte daha iyi bir tedavi göreceği umuduyla, Davalı ... hastaneye yatırıldığını, Davalı Dr. ... tarafından ameliyat edildiğini, ameliyattan bir süre sonra yürümek istetildiğinde yürüyemediğini, tekrar çekilen filminde femur boyun kırığının tespit edildiğini, baka doktorlara danışıldığında, sakat kalma tehlikesinin bulunduğunu, bunun üzerine Özel ...
 
 …
@@ -80,13 +88,15 @@ Davalı ..., Davacıya ameliyatın kendi tarafından yapılmadığını, aynı h
 
 Numarası ile saat 16.50 yazılı grafi resiminde kalça ve femurun görüldüğü, femur diafizde kırığın mevcut olduğu,kollum femoriste kırık hattının tesbit edilemediği, yine 25.6.2005tarih ve 10399 numara ve saat 17.34 yazılı grafi resminde femur boynunda kırık hattının görülemediği, tarihsiz intramedüler çivinin üzerinde olduğu grafi resminde kollum femoriste kırık hattının görülemediği, femur diz dahil grafi resminde intramedüler çivinin alt ucunun görüldüğü,dosyada, bulunan intramedüler çivi üzerinde ..kod numarasının okunduğu, bu çivinin femur, humerus daifiz kırıklarında kullandığı, tarihsiz ayak bilek AP-Lat grafide ayak bileğin alçı atel ile tesbitli olduğu, lat frafide talus kırığının görüldüğü, AP grafide alçı ile üperpaze olduğundan talus kırığının seçilemediği, 29.9.2005 tarihli ayak bilek BT’sinde talus kırığı kaynamasının yeterli olmadığının görüldüğü, dosyadaki bila tarih iki adet kalça dahil femur grafilerinde her ikisinde de intramedüler çivinin görüldüğü, grafilerden bir tanesinde femur boynuda kırık hattının görülemediği, diğerinde femur boynunda kırık hattının görüldüğü, …” belirtilmiş, sonuçta ise; ameliyattan 45 sonrası çekildiği ifadelerde belirtilen, tarihsiz ve
 numarasız üzerinde şişirilen çivi olan kalça dahil femur grafisinde kırık kenarlarının küntleştiği ve minimal kaynamanın başladığı ve aynı filmde kollum femoriste ayrılmış kırık hattının görüldüğü, kollum femoriste oluşan kırığın, ameliyattan 45 gün sonrası çekildiği ifadelerde belirtilen grafide görülmesi, kırığın ameliyat sonrası maruz kalınabilecek herhangi bir travma ile oluşabileceğinin kabulü gerektiği, üzerinde…kod numarası bulunan çivinin femur ve humeris kırıklarında kullanıldığı sahte olup olmadığının imalatçı veya ithalatçı firmadan araştırılabileceği, davalı doktora ve hastaneye kusur izafe edilemeyeceği…” mütalaa olunmuş ve mahkemece de bu rapora itibar edilerek hüküm tesis edilmiştir.
-Oysa, az yukarıda da açıklandığı üzere, hastane yönetimi kayıtların tutulmasından sorumlu olup, ibraz olunan ve tarihsiz çekilen filmlerin hangi hastanede çekildiğinin araştırılmak suretiyle, Davalı hastanede çekildiğinin anlaşılması durumunda üzerinde tarih bulunmamasının hastanenin kusurundan kaynaklandığının kabul edilmesi, gerektiği gibi, Adli Tıp Raporunda, ameliyattan 45 gün sonra çekildiği ifadelerde belirtildiğinden, bu ifadelerin Davalı tanıklarının beyanlarına göre bu saptamanın yapıldığı, oysa, Davalı tanığı olarak dinlenen ...’nin davada Davalı konumda bulunduğu gibi, diğer tank Mehmet Akif Altay’ın da, esasında tedaviyi gerçekleştirilen hekim olduğu, bu haliyle tanıkların ifadelerine itibar edilemeyeceği, öte yandan davacı tanığı Adile Avcı ise, beyanında, taburcu edildikten sonra tekrar şanmed hastanesine gittiklerinde tekrar filmini …
+Oysa, az yukarıda da açıklandığı üzere, hastane yönetimi kayıtların tutulmasından sorumlu olup, ibraz olunan ve tarihsiz çekilen filmlerin hangi hastanede çekildiğinin araştırılmak suretiyle, Davalı hastanede çekildiğinin anlaşılması durumunda üzerinde tarih bulunmamasının hastanenin kusurundan kaynaklandığının kabul edilmesi, gerektiği gibi, Adli Tıp Raporunda, ameliyattan 45 gün sonra çekildiği ifadelerde belirtildiğinden, bu ifadelerin Davalı tanıklarının beyanlarına göre bu saptamanın yapıldığı, oysa, Davalı tanığı olarak dinlenen ...’nin davada Davalı konumda bulunduğu gibi, diğer tank ...’ın da, esasında tedaviyi gerçekleştirilen hekim olduğu, bu haliyle tanıkların ifadelerine itibar edilemeyeceği, öte yandan davacı tanığı ... ise, beyanında, taburcu edildikten sonra tekrar şanmed hastanesine gittiklerinde tekrar filmini …
 
 …
 
 SONUÇ:Yukarıda açıklanan nedenlerle,Davacı’nın karar düzeltme isteminin kabulü ile, Dairemizin 11.6.2013 gün ve 2013/5590 esas ve 2013/15759 karar sayılı kararının kaldırılmasına ve açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/28332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509217900)
 
 Davacılar, davalılardan ...'ın cerrah, ...'ın narkozcu olduğunu, davalıların ... hastası olan murisleri ... gerekli tetkik ve araştırma yapmadan ve gerekli önlemleri almadan gereğinden fazla narkoz vererek ölümüne sebep olduklarını ileri sürerek fazlaya dair haklar saklı kalmak üzere davacı .... için 5.000,00 TL, davacı ... için 3.000,00 TL tazminatın davalılardan müştereken ve müteselsilen alınmasına karar verilmesini istemişlerdir.
 
@@ -103,6 +113,8 @@ SONUÇ:Açıklanan nedenlerle davacı tarafından temyiz olunan mahkeme kararın
 
 ## Yargıtay 13. HD 2013/27584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513895600)
+
 Davacılar, murisleri ...'nın 11.7.2003 tarihinde trafik kazası sonucu yaralanınca, davalı hastaneye müracaat ettiklerini, davalı doktor ... ve ekibi tarafından yapılan ameliyat ve tedaviden sonra kanama durmadığı halde, 30.7.2003 tarihinde taburcu edildiğini, 3 gün sonra fenalaşınca yeniden müracaat ettiklerini, davalı tarafın hiç bir işlem yapmadan gönderdiğini, 12.10.2003 tarihinde de vefat ettiğini ileri sürerek, davalıların kusuru nedeni ile destekten yoksun kalma tazminatı ile manevi tazminatın ödetilmesini istemiştir.
 
 Davalılar, başarılı geçen ameliyattan sonra tüm tedavisi yapılıp taburcu edildiğini, herhangi bir kusur ve ihmalin bulunmadığını, ameliyat sonrası dönemde meydana gelen komplikasyonlar nedeni ile vefat etmiş olabileceğini savunarak davanın reddini dilemişlerdir.
@@ -118,6 +130,8 @@ Yukarıda izah edilen açıklamalar ışığında somut olaya bakılacak olursa;
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/26130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554011000)
 
 Davacı, ...'ün eşi diğer davacıların babaları müteveffa ...'ün davalı ... Hastanesinde davalı doktor ... tarafından safra kesesi ameliyatı yapıldığını, bir gün sonra da taburcu edilerek evine gönderildiğini, gerekli tedavi yapılmadan taburcu edilmesi nedeniyle 28/08/2008 tarihinde rahatsızlanarak, şeker komasına girdiği belirtilerek ... ... Hastanesine sevk edildiğini ve burada vefat ettiğini ileri sürerek, murislerinin ölümü nedeniyle uğradıkları zarar nediniyle ... için 1.000, 00TL maddi tazminat ile ... için 50.000,00TL, davacı ... için 50.000,00TL davacı ... için 50.000, 00TL davacı . için 50.000,00TL olmak üzere toplam 200.000,00TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini istemişlerdir.
 
@@ -136,6 +150,8 @@ SONUÇ: (1) nolu bentte gösterilen nedenle temyiz olunan hükmün BOZULMASINA �
 
 ## Yargıtay 13. HD 2013/22079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562478200)
+
 Davacı, burnunda çıkan sivilcenin büyümesi nedeni ile davalılara müracaat ettiğini, sonrasında gelişen tümör nedeni ile ameliyat edildiğini, ancak tümörün tam olarak temizlenmemesi nedeni ile tümörün yeniden oluştuğunu ve burnunun tamamına yakınının alınmak zorunda kalındığını ileri sürerek, davalıların kusur ve ihmalleri nedeni ile, maddi ve manevi tazminatın yasal faizi ile davalılardan müteselsilen ödetilmesine karar verilmesini istemişlerdir.
 
 Davalılar, davacıya teşhis ve tanı amaçlı müdahalenin uygulandığını ve tümör tekrarlayınca tıp fakültesi hastanesine yönlendirildiğini savunarak, davanın reddini dilemiştir.
@@ -151,6 +167,8 @@ Mahkemece, davanın reddine karar verilmiş, hüküm, davacı tarafından temyiz
 Sonuç: Temyiz olunan kararın yukarıda açıklanan nedenle davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/13976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761637000)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -168,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden dav
 
 ## Yargıtay 13. HD 2013/9515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560899700)
+
 Davacı, oğlu ...'ın gözüne tel batması nedeniyle davalı Halkalı Polikliniğinde genel cerrahi uzmanı davalı ... tarafından muaeyene ve tedavi edildiğini, reçete yazıp bunları kullan geçer dediğini ilaçları kullandığı halde sol gözünün tam görme kaybına neden olduğunu, davalılar aleyhine ceza yargılamasının devam ettiğini, yanlış tedavi nedeni ile maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin talep ve dava haklarını saklı tutarak 6.685.00 Tl maddi, 100.000,00 Tl manevi olmak üzere toplam 106.685,00 Tl tazminatın bu davalılardan müşterek ve müteselsilen 15.06.2001 tarihinden itibaren faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -184,6 +204,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacı yararı
 
 ## Yargıtay 13. HD 2013/9491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563389400)
+
 Davacılar, kızları ...un aynı yumurta ikizi olan kardeşine göre, gelişme geriliği ve kafasınndaki şekil bozukluğu dolayısıyla 1.3.2008 tarihinde ... Hastanesine götürüldüğünü, davalı doktor ... tarafından muayene edilerek ameliyat edilmesine karar verildiğini, ameliyatın basit bir operasyon denmesine karşın uzun sürdüğünü ve yaklaşık 30 gün yoğun bakımda kaldığını ve 1.4.2008 tarihinde taburcu edildiğini, küçüğün ameliyat sebebiyle felç kaldığını, sağır ve kör olduğunu ileri sürerek, fazlası saklı kalmak kaydıyla 150.000 TL maddi ve 535.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini dilemiştir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -199,6 +221,8 @@ belirlenemeyeceği, tıbbi belgelere göre ameliyat kararı verilmesi ve yapıla
 SONUÇ:Yukarıda açıklanan nedenlerle Dairemizin 19.11.2012 gün ve 2012-1068-25942 sayılı kararının kaldırılmasına …
 
 ## Yargıtay 22. HD 2013/5122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771484200)
 
 Davacı işveren vekili, davalının müvekkiline ait hastanede başhekim olarak görev yaptığını, Sağlık Bakanlığı Teftiş Kurulu Başkanlığınca yapılan inceleme sonucunda düzenlenen 26.07.2001 tarihli rapor ile davalının hastanede tam zamanlı çalışan bir hekim olmasına rağmen, göz ünitesinde yatan hastalardan kendisi için geriye dönük iki yıllık konsiltasyon ücreti tahakkuk ettirdiği ve 2219 sayılı Hususi Hastaneler Kanunu'nun 26. maddesine aykırı bu uygulama sebebi ile 34.561,80 TL fazla ücret aldığının belirlendiğini, davalının iş sözleşmesinin feshi sebebiyle hak kazandığı kıdem ve ihbar tazminatının mahsup edilmesinden sonra bakiye 21.992,97 TL alacağını tahsili için Mersin 3.
 
@@ -218,6 +242,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA 
 
 ## Yargıtay 4. HD 2012/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483060700)
+
 Dava, kamu görevlilerinin yetkilerini kullanırken, kusurları sonucu kişilere zarar vermelerinden kaynaklanan ve zarar görenlerin kamu görevlileri aleyhine açtıkları tazminat davasıdır.
 
 …
@@ -227,6 +253,8 @@ Davaya konu edilen olayda, desteğin şiddetli baş ağrısı nedeniyle davalı 
 SONUÇ; Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/2465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761100800)
 
 Davacı, hamileliği boyunca davalı hastahanede davalı doktorun kontrolünde bulunduğunu kendisine normal doğum yapılacağının söylendiğini, daha sonra NTS sonucuna bakılarak bebeğin dışkı yeme Ya da kordon dolanma sorunu olabileceğini belirterek sezeryanla doğum yaptırdığını, ağrılarının geçmediğini, taburcu edildiğini, ağrılarının devam etmesi nedeniyle apandist ameliyatı edileceğinin söylendiğini, davalı hastahanenin düzenlediği epikriz raporu ile Marmara Üniversitesi hastahanesine gidildiğini, burada ameliyata alındığını, ameliyat yapan doktorun bağırsağının kesildiğini kendisine söylediğini, davalı doktorun sezeryanla doğum esnasında yaralanmasına sebep olduğunu ileri sürerek 13.200,00 TL maddi ve 20.000,00 TL manevi tazminatın davalılardan tahsilini istemiştir.
 
@@ -240,6 +268,8 @@ Tıp Kurumu 3. İhtisas Kurulu 16.9.2009 tarihli raporunda, 7.7.2005 tarihinde s
 Öyle olunca, Mahkemece bu hususlar üzerinde durulmalı ve Üniversitelerin ilgili bilim dalından seçilecek akademik kariyere sahip (3) kişilik kurul vasıtasıyla davacıya yapılan sezeryan ameliyatı sonrasında, ağrıların devam etmesi sonucu apandist teşhisi konularak gönderilen Marmara Hastahanesinde batının açılması sonrasında, bahsedilen bağırsak deformasyonunun kesiden mi yoksa sebebi bilinmeyen bir husustan mı olduğu açıklığa kavuşturulacak şekilde, Davacıya uygulanan teşhis ve tedavide davalı doktor ve hastaneye izafe edilecek bir kusur bulunup bulunmadığı üzerinde durulmalıdır. Açıklanan nedenlerle kararın bozulması gerekir.
 
 ## Yargıtay 13. HD 2010/9829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779957900)
 
 Davacılar, ...'ün 2012.2004 tarihinde alt karın duvarı,penis,her iki kasık ve perianal bölgesine yerleşmiş bir takım bezlerden şikayetçi olduğundan, Davalı Doktor N.. K..na müracaat ettiğini, doktorun 3 saat içerisinde bölgeyi temizleyeceğini söylediğinden ameliyatı kabul ettiklerini,Epidral anestezi yoluyla ameliyatın öngörülmesine rağmen genel anestezi yapıldığını, davacı hastanın uyanmadığını, bir gün sonra anormallik olduğunun farkına varıldığını, Leventin bitkisel hayata girdiğini ve halen iyileşmediğini, iyileşme imkanınında kalmadığını,ileri sürerek maddi ve manevi tazminat talebinde bulunmuşlardır.
 

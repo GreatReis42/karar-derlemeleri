@@ -34,6 +34,8 @@ Açıklanan sebeplerle; 6098 sayılı Kanunun 319/2 maddesi uyarınca kiralanan�
 
 ## Yargıtay 3. HD 2025/780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129711800)
+
 7155 sayılı Kanun ile değişik 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) "Dava Şartı Olarak Arabuluculuk" kenar başlıklı 18/A maddesinin ikinci fıkrasında; "Davacı arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması halinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi bulunmaktadır.
 
 Yukarıda yer verilen kanun hükmü ışığında somut olay değerlendirildiğinde; davacı tarafın 29.12.2023 tarihli dilekçesinde, dava dosyası ile ilgili olarak arabuluculuk son tutanağının bulunmadığının, davanın sehven açıldığının belirtildiği, bu nedenle davalının temyizinde hukuki yarar bulunmadığının anlaşılmasına göre, davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar vermek gerekmiştir.

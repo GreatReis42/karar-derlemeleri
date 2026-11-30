@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/5961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702567700)
+
 Mahkemece, tüm dosya kapsamına göre; Çarşamba Ağır Ceza Mahkemesi'nin 2011/65 Esas, 2018/2 Karar sayılı ilamıyla 07.03.2008 tarihli genel kredi sözleşmesinde tahribat yapılmasından dolayı asıl borçlu ... yönünden banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan cezalandırılmasına karar verildiği, mahkeme kararının istinaf incelemesinden geçerek kesinleştiği, Adli Tıp Kurumu tarafından düzenlenen 12.11.2013 tarihli raporda 07.03.2008 tarihli genel kredi sözleşmesinde tahrifat yapıldığının bildirildiği, Terme İcra Müdürlüğü'nün 2009/597 Esas sayılı takip dosyasınında, alacaklı vekili tarafından sunulan 11.12.2009 tarihli dilekçe ile takip tarihi itibariyle borçluların kefil ve sorumlu oldukları miktarın 19.110,82 TL olduğunun bildirildiği gerekçesiyle asıl dosya ve birleşen dosya yönünden davacıların Terme İcra Müdürlüğü'nün 2009/597 esas sayılı dosyasında yapılan takip nedeniyle borçlu olmadıklarının tespitine, dosya kapsamından davalı tarafın kötü niyetli olmadığı anlaşılmakla davacıların kötüniyet tazminatı taleplerinin reddine karar verilmiş, karara karşı asıl ve birleşen davada taraf vekilleri istinaf kanun yoluna başvurmuştur.
 
 …
@@ -34,6 +36,8 @@ davalarında haklı çıktığı anlaşılmıştır. Bu durumda, asıl ve birle�
 SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen dosyadaki davacılar vekilinin sair temyiz istemlerinin REDDİNE, (2) numaralı bentte açıklanan nedenlerle, asıl ve birleşen dosyadaki davacılar vekilinin temyiz istemlerinin kabulü ile Bölge Adliye Mahkemesi kararının asıl ve birleşen dosyada temyiz eden davacılar ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/3106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680564700)
 
 Davalı; davanın reddini dilemiştir.
 
@@ -49,6 +53,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 11. HD 2021/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656134400)
+
 Davacı vekili, davalı banka ile dava dışı Trakya Gübre Pazarlama San. ve Tic. Ltd.
 
 …
@@ -60,8 +66,8 @@ gerekçesiyle davacının tazminat isteğinin reddine karar verilmiştir.
 
 …
 
-Dosyanın incelenmesinden Bölge Adliye Mahkemesi kararının tebliğ edildiği Av. ...'in dosyaya münhasıran Güven İnş Ltd. Şti. Genel Kurul Toplantısına davacı adına katılma yetkisi verilmesine yönelik düzenlenmiş Tekirdağ 2. Noterliği 20.09.2002 tarihli ve 8022 yevmiye no.lu vekaletnameyi sunduğu, bu vekaletnamede açıkça dava takip yetkisi verilmediği gibi bu avukatın davacı vekili olarak yargılama aşamasında hiç bir duruşmaya katılmadığı ve bu avukata Bölge Adliye Mahkemesi kararı dışında çıkarılmış ve tebliğ edilmiş bir tebligat bulunmadığı, davanın davacı tarafından Av. ... Işık adına düzenlenmiş Tekirdağ 1. Noterliği 21.04.2014 tarihli ve 3413 yevmiye numaralı vekaletnameye dayalı olarak bu avukat tarafından takip edildiği gözetildiğinde Av. ...'e yapılan tebligatın geçerli bir tebligat olmadığı, bu itibarla Av. ...'in verdiği istifa dilekçesinin dava takibi hususunda bir yetkisi olmadığından bir anlamı da bulunmadığı, Bölge Adliye Mahkemesi kararının davacının davayı takip eden vekillerinden birine usulüne uygun olarak tebliğ edildiğine yönelik bir evrakta bulunmamasına göre davacı vekili Av. ...
-Işık tarafından verilen temyiz dilekçesinin süre yönünden reddine dair 27.05.2019 tarihli Bölge Adliye Mahkemesi kararının bozularak kaldırılması gerekmiştir.
+Dosyanın incelenmesinden Bölge Adliye Mahkemesi kararının tebliğ edildiği Av. ...'in dosyaya münhasıran Güven İnş Ltd. Şti. Genel Kurul Toplantısına davacı adına katılma yetkisi verilmesine yönelik düzenlenmiş Tekirdağ 2. Noterliği 20.09.2002 tarihli ve 8022 yevmiye no.lu vekaletnameyi sunduğu, bu vekaletnamede açıkça dava takip yetkisi verilmediği gibi bu avukatın davacı vekili olarak yargılama aşamasında hiç bir duruşmaya katılmadığı ve bu avukata Bölge Adliye Mahkemesi kararı dışında çıkarılmış ve tebliğ edilmiş bir tebligat bulunmadığı, davanın davacı tarafından Av. ... adına düzenlenmiş Tekirdağ 1.
+Noterliği 21.04.2014 tarihli ve 3413 yevmiye numaralı vekaletnameye dayalı olarak bu avukat tarafından takip edildiği gözetildiğinde Av. ...'e yapılan tebligatın geçerli bir tebligat olmadığı, bu itibarla Av. ...'in verdiği istifa dilekçesinin dava takibi hususunda bir yetkisi olmadığından bir anlamı da bulunmadığı, Bölge Adliye Mahkemesi kararının davacının davayı takip eden vekillerinden birine usulüne uygun olarak tebliğ edildiğine yönelik bir evrakta bulunmamasına göre davacı vekili Av. ... tarafından verilen temyiz dilekçesinin süre yönünden reddine dair 27.05.2019 tarihli Bölge Adliye Mahkemesi kararının bozularak kaldırılması gerekmiştir.
 
 Dava, genel kredi sözleşmesini müteselsil kefil sıfatı ile imzalayan davacı hakkında başlatılan icra takibi nedeniyle borçlu olunmadığının tespiti talebine yönelik menfi tespit davasıdır. Menfi tespit davalarında alacak dava tarihindeki duruma göre belirlenir. Davalı banka tarafından davacı hakkında 04.11.2013 tarihinde 37.676,62 TL asıl alacak, 51.027,86 TL işlemiş faiz ve 2.551,39 TL BSMV olmak üzere toplam 91.255,87 TL'nin tahsili talebiyle icra takibi başlatıldığı dosya kapsamından anlaşılmaktadır. Davacı vekili dava dilekçesinde dava ve icra takibine konu kredi sözleşmesi borcundan kaynaklanan alacağın 21.05.2009 tarihli hesap kat ihtarına göre 12.772,48 TL olarak bildirildiği ve yıllık %27,30 temerrüt faiziyle ödenmesinin ihtar edildiği, bahsedilen borcun ödenmesi için davalı banka ile asıl borçlu ve davacı tarafından 2009-2013 tarihleri arasında yeniden yapılandırma taksit ödemeleri yapıldığı ve bu ödemeler nedeniyle davacı banka alacağının fazlası ile karşılanmış olduğu iddiasına dayanmaktadır.
 Bu itibarla davacı ile davalı banka arasında icra takibine konu edilen alacak miktarında uyuşmazlık bulunduğu anlaşıldığından davacının dava tarihi itibariyle bu davayı açmasında hukuki yararı bulunduğu gözetilerek davanın esası hakkında bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş bozmayı gerektirmiştir.
@@ -69,6 +75,8 @@ Bu itibarla davacı ile davalı banka arasında icra takibine konu edilen alacak
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin ek karara yönelik temyiz isteğinin kabulü ile ek kararın BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 19. HD 2020/756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584723800)
 
 Davacı vekili, davacı aleyhine davalı tarafından kredi sözleşmesinden kaynaklı alacağın tahsili için icra takibine girişildiğini, icra takibine konu sözleşmelerdeki imzanın davacıya ait olmadığını ileri sürerek icra takibinden dolayı borçlu olmadığının tespitine, takibin iptaline ve %40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -82,6 +90,8 @@ O halde mahkemece bu durum gözetilerek görevsizlik kararı verilmesi gerekirke
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına …
 
 ## Yargıtay 19. HD 2019/2437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519559100)
 
 Davalı vekili; asıl ve birleşen davaya cevap dilekçesinde davacıların 1999 yılında davalı bankadan tarımsal kredi kullandıklarını, sözleşmedeki imzaların davacılara ait olmadığı yönündeki iddiaların araştırılması gerektiğini belirterek davanın reddini talep etmiştir.
 
@@ -98,13 +108,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/6215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462872100)
+
 Davacı, davalı banka tarafından ... İcra Müdürlüğü’nün 2009/537 E.(eski esas no 2006/1267) sayılı takip dosyası ile ipoteğin paraya çevrilmesi yolu ile aleyhine takip başlatıldığını,kendisinin davalı bankayla kredi ilişkisi olduğunu ancak bu borcunu ödediğini,başkaca borcu olmadığını belirterek icra takibinden dolayı borçlu olmadığının tespitini istemiştir.
 
 …
 
 Öte yandan iş bu davanın konusu olan takip dosyasında davacı borçlu ...’ın 18.09.2007 tarihli beyanı ile takip dosyasındaki itirazın vazgeçtiği anlaşılmış isede bu vazgeçmede borcu kabul beyanı bulunmamaktadır. Bu itibarla davacı borçlunun bu beyanı da iş bu menfi tespit davasının açılmasını engelleyecek bir beyan olarak kabul edilmesi mümkün değildir.
 
-Bu tespitlerden sonra yerel mahkeme kararının esastan incelenmesine gelince; her kadar mahkemece genel kredi sözleşmelerinde davacı borçluya atfen atılan imzanın ona ait olduğuna ilişkin ... Kurumu raporu bulunduğu belirtilmiş ise de; dosyada bulunan ... Kurumu raporu, davacının kabul ettiği ve iş bu menfi tespit davasının konusu olan takibe dayanak yapılmayan 24.02.2004 tarihli kredi sözleşmesine ait olup,takibin dayanağı olan diğer 3 sözleşmeyi etkileyici bir yönü bulunmamaktadır. Esasen takibe dayanak yapılan sözleşmelerdeki davacı borçlunun imzasının bu sözleşmelere alonj şeklinde sonradan bağlanan kağıtlarda yer aldığı bilirkişi Ahmet Recai Aldemir’in ön raporunda belirtilmiştir.
+Bu tespitlerden sonra yerel mahkeme kararının esastan incelenmesine gelince; her kadar mahkemece genel kredi sözleşmelerinde davacı borçluya atfen atılan imzanın ona ait olduğuna ilişkin ... Kurumu raporu bulunduğu belirtilmiş ise de; dosyada bulunan ... Kurumu raporu, davacının kabul ettiği ve iş bu menfi tespit davasının konusu olan takibe dayanak yapılmayan 24.02.2004 tarihli kredi sözleşmesine ait olup,takibin dayanağı olan diğer 3 sözleşmeyi etkileyici bir yönü bulunmamaktadır. Esasen takibe dayanak yapılan sözleşmelerdeki davacı borçlunun imzasının bu sözleşmelere alonj şeklinde sonradan bağlanan kağıtlarda yer aldığı bilirkişi ...’in ön raporunda belirtilmiştir.
 Bu durumda mahkemece öncelikle takip dayanağı 3 adet sözleşme asılları getirtilip, davacı borçlunun imzasının bu sözleşmelerin orjinal bütünlüğü içinde yer alıp almadığı incelenip, davacının imzasını içeren sayfa orjinal bütünlük içinde olmayıp sonradan eklenmiş sayfa ise bu sözleşmelerin davacı borçluyu bağlayıcı olmayacağı üzerinde durulması gerekirken bu şekilde bir değerlendirme yapılmaması doğru olmamıştır.Mahkemece yapılacak incelemede davacı borçlunun imzasını taşıyan sayfanın sözleşmenin orjinal bütünlüğü içinde olduğunun anlaşılması halinde ise davacının imza yönünden isticvabı üzerinde durulmaması da tahkikatın diğer eksik yanı olmuştur.
 
 …
@@ -112,6 +124,8 @@ Bu durumda mahkemece öncelikle takip dayanağı 3 adet sözleşme asılları ge
 SONUÇ:Yukarıda açıklanan nedenlerle, davacının karar düzeltme isteminin kabulü ile Dairemizin 4.4.2016 gün ve 2015/14998 E. ve 2016/ 5704 K.sayılı onama ilamının kaldırılarak, mahkeme hükmünün yukarıdaki gerekçelerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/12267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388627000)
 
 Davacı, dava dışı ...'ın davalı bankadan kullandığı konut kredi sözleşmesine kefil olduğunu, aynı zamanda davalı bankanın ipoteğin paraya çevrilmesi yolu ile asıl borçlu hakkında da icra takibi yaptığını, konutun satışından para tahsil ettiğini, geriye kalan tutar için rehin açığı belgesi aldığını, aynı zamanda da kendisinin maaşından kesintiler yaptığını, böylelikle borcun kapanmasına rağmen bankanın tahsil ettiği tutarları mahsup etmeyip takibe devam ettiğini, fazlaya ilişkin hakları saklı kalmak kaydıyla takip çıkış miktarı üzerinden şimdilik 20.000 TL borçlu olmadığının tespiti ile davalının %40'dan aşağı olmamak üzere kötü niyet tazminatına mahkum edilemsini istemiş, 22.4.2013 tarihinde ıslah ile müddeabihi 74.877,33 TL'ye çıkarmıştır.
 
@@ -127,6 +141,8 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davacı yararına B
 
 ## Yargıtay 19. HD 2016/15895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277180500)
+
 Davalı banka vekili, müvekkili ile davacının hissedarı olduğu diğer davalı şirket arasında imzalanan kredi sözleşmelerini davacının kefil sıfatıyla imzaladığını, açılıp kullandırılan kredilerin teminatı olarak da teminat senetleri alındığını, bankanın alacağının tahsili için icra takibi yapıldığını, davacının davayı açmakta hukuki yararının bulunmadığını savunarak davanın reddini istemiştir.
 
 Mahkemece, davacının esasen bono ve sözleşmedeki imzasını kabul etmekle birlikte kredilerin kullandırılmasından sonraki iş ve işlemlerdeki imzaların kendisine ait olmadığından bahisle davalı bankaya borçlu olmadığını iddia ettiği, davacının tacir olarak altına imza attığı sözleşme ve bonolardan dolayı borçlu olmadığına ilişkin iddialarının kabule imkan olmadığı, davacının bizzat imzasını taşıyan genel kredi sözleşmesi ve bonoların takibe konulmasından dolayı herhangi bir manevi zarara uğramasının da mümkün olmadığı, zira davalının banka kredi alacağı ödenmediğinden bu kredinin teminatı olarak verilen bonoları tahsilde tekerrür olmamak üzere takibe koymasına engel bir yasa hükmünün olmadığı gerekçesiyle davanın kısmen kabulüne kısmen reddine karar verilmiş, hüküm davacı ve davalı vekillerince ayrı ayrı temyiz edilmiştir.
@@ -141,6 +157,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/14810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280942800)
+
 Mahkemece, toplanan delillere ve alınan bilirkişi raporuna göre, TBK 88 ve 120 maddeleri uyarınca bankanın tüketici işlemlerinden dolayı yasal faizin ancak % 100'ünü aşacak kadar temerrüt faizi isteyebileceği, takip tarihinden önce istenebilecek temerrüt faizi miktarının 1558,78 TL olduğu,davacı bankanın fazladan 2.681,78 TL istediği gerekçesiyle davacının bu miktarda borçlu olmadığının tespitine, takip dosyasında asıl alacağa takip tarihinden itibaren yıllık % 18 temerrüt faizi ve % 5 gider vergisi uygulanmasına, fazlaya ilişkin istemlerin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 Dava kredi kartından dolayı alacağın tahsiline yönelik icra takibi nedeniyle işlemiş faiz miktarı yönünden borçlu bulunmadığının tespitine ilişkindir.5464 Sayılı Banka Kartları ve Kredi Kartları Kanununun 26.maddesinde kredi kartı borçları ile ilgili özel bir faiz düzenlemesi bulunmaktadır.Bu nedenle somut olayda 5464 Sayılı Yasanın 26. maddesi uyarınca faize hükmedilmesi gerekirken, 6098 Sayılı TBK.nun 88-120. maddesi hükümlerinin uygulanması suretiyle yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
@@ -148,6 +166,8 @@ Dava kredi kartından dolayı alacağın tahsiline yönelik icra takibi nedeniyl
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/13302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/283236100)
 
 Davalı vekili, internet üzerinden yapılan bütün harcamaların davacıya iade edildiğini, davacının şahsi harcamalarından doğan bakiye borcu ödememesi nedeniyle ihtilaf çıktığını, ayrıca, manevi tazminat koşulları oluşmadığını belirterek davanın reddini istemiştir.
 
@@ -158,6 +178,8 @@ Davada hukuki tavsif ve yorum mahkemeye aittir. Davacı taraf aleyhine başlatı
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2016/10997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/267322300)
 
 Dava, rücuen alacak istemine ilişkindir.
 
@@ -179,6 +201,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA ve peş
 
 ## Yargıtay 13. HD 2016/9864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225985200)
+
 Davacı, davalı inşaat şirketinden gayrimenkul satış vaadi sözleşmesiyle daire aldığını, sözleşmeye göre taşınmazın satış bedelinden 13.000TL'lik kısmı peşin olarak davalı şirkete ödediğini, kalan kısma ilişkin davalı bankadan bağlı kredi kullandığını, taşınmazların 31.10.2011 tarihine kadar teslim edilmesi gerekirken tesliminin gerçekleşmediğini belirterek, davalı inşaat şirketi ile yapılan taşınmaz satış sözleşmesi ile davalı banka ile yapılan kredi sözleşmesinin feshine, davalı bankaya borçlu olmadığının tespitine, kredi sözleşmesi nedeniyle davalı bankaya ödenen kredi taksit toplamı 12.153,36 TL, alınan kredi nedeniyle ödenen ipotek tescil ve fek ücreti 200,00 TL, dask bedeli 146,29 TL, sigorta bedeli 120,72 TL, tapu harcı 1.380,00 TL, emlak vergisi 13,00TL, gecikme tazminatı zararı 2.000 TL, tespit masrafları 438,00TL olmak üzere toplam 29.731,37 TL'nin faizi ile davalılardan müşterek ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -192,6 +216,8 @@ Mahkeme hükmünün gerekçesi ile birlikte değerlendirilmesiyle, 29.357,79 TL'
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, davalının tüm temyiz itirazlarının reddine, ikinci bent gereğince, hükmün 5. bendindeki “3.522,93 TL vekalet ücretinin” söz ve rakamlarının karardan çıkartılmasına, yerine “10.427,09 TL vekalet ücretinin” söz ve rakamların yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2015/33528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176153400)
 
 Davacı, davalı tarafından araç (tüketici) kredi sözleşmesine istinaden rehnin paraya çevrilmesi yolu ile .... İcra Müdürlüğü' nün 2013/2052 Esas sayılı takip dosyası üzerinden aleyhine icra takibinde bulunulduğunu, takibe dayanak yapılan araç kredi sözleşmesi ile bir bağlantısının olmadığını, bu borcun ve sözleşmedeki imzanın kendisine ait olmamasına rağmen kendisine ait araç üzerine rehin konularak icra takibine geçildiğini öğrendiğini ileri sürerek tüketici kredi sözleşmesi ve icra takibi nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -210,6 +236,8 @@ SONUÇ: Yukarıda 1. bette açıklanan nedenlerle hükmün davalı yararına BOZ
 …
 
 ## Yargıtay 19. HD 2015/14954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193035400)
 
 Mahkemece bozmaya uyularak yapılan yargılama sırasında alınan bilirkişi raporu doğrultusunda davacının, davalı bankaya takip tarihi itibariyle 30.000-TL (kefalet limiti) asıl borç, 6.375-TL temerrüt faizi, faizin %5'i olan 318,75-TL... olmak üzere toplam 36.693,75-TL borçlu bulunduğu, bankanın 70.194,70-TL'lik talebinin yerinde olmadığı ve 33.500,95-TL için davacının borcunun bulunmadığı, dava kapsamında ihtiyati tedbir kararı verilmediğinden ve alacağın tahsilinde yalnızca bu davadan kaynaklı bir gecikme yaşanmadığından davalının İİK’nun 72.maddesine dayalı tazminat isteminin yasal koşullarının oluşmadığı gerekçeleriyle, davanın kısmen kabulü ile, davacının, davalı bankaya 36.693,75-TL borçlu bulunduğunun, 33.500,95-TL borçlu bulunmadığının tespitine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 

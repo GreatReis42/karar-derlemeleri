@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941898300)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın zamanaşımı nedeniyle reddine karar vermek gerekmiştir. Davanın usulden reddedildiği anlaşılmakla ve davacının kötü niyetli olarak takip başlattığı ispat edilemediğinden, davalı vekilinin kötü niyet tazminatının reddedilmesine" karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin İsti
 
 ## İstanbul BAM 12. HD 2023/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896491100)
+
 …
 
 : Eldeki dava İİK 67 madde uyarınca açılmış itirazın iptali davasıdır. Takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan takip borçlusuna karşı açılan itirazın iptali davasının konusu, icra takibine konu edilen alacaklar olup, davanın amacı itirazla duran takibin devamını sağlamaktır. Dava yargılama usulü bakımından genel hükümlere tâbidir ve yapılacak yargılama sonunda mahkemece verilecek karar ya davanın kabulü ya da reddine yönelik olacak; ancak takibin iptali ya da devamı hükmünü de içerecektir.İtirazın iptali davası, icra takibine sıkı sıkıya bağlı; itiraz üzerine duran icra takibinin devam etmesini sağlayan ve takip hukuku içinde olmakla birlikte, maddi hukuk ilişkisinin incelenerek uyuşmazlığı HMK’nın 303. maddesi anlamında kesin hükümle sonuçlandıran bir davadır. Takip dayanağı alacağın genel hükümler dairesinde tartışılarak mevcudiyeti sonucuna varan mahkeme itirazın iptali talebini kabul ettiğinde aynı dava konusu ile ilgili olarak borçlu menfi tespit isteyemeyeceği gibi, davanın reddi hâlinde de alacaklı aynı alacak için aynı dava sebebine dayanarak yeni bir alacak davası açamayacaktır. Somut olayda; alacak nedeniyle ilk olarak İstanbul ...
@@ -54,12 +58,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 37. HD 2023/829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876338400)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul Anadolu 30. Asliye Hukuk Mahkemesince, "... Dosya kapsamındaki belgelerden davaya konu trafik kazasına karışan araçların bir tanesinin davacıya bir tanesinin de davalı şirket adına kayıtlı olduğu görülmüştür. Somut davada davalı şirketin ticari şirket vasfına haiz olduğu tartışmasızdır. Yargılama esnasında İTO'ya yazılan müzekkereye gelen cevapta, davacı ... adına kayıtlı bulunan ticari işletmenin ticaret sicil bilgilerinin mahkememize bildirilmesi üzerine davacının da tacir olduğu anlaşılmıştır. Bu durumda somut olayda, davacının ve davalı şirketin tacir sıfatına haiz olduğu, davacı adına kayıtlı aracın karıştığı trafik kazası sonucunda davacının uğranılan kazanç kaybının tahsili için icra takibi başlatmış olduğu, davalı şirket adına kayıtlı aracın kazaya sebebiyet verdiği, davanın tarafların ticari işletmeleri bünyesindeki araçların kazaya karışması nedeniyle haksız fiile dayalı ticari dava niteliğinde olduğu anlaşılmakla; işbu ticari davalara bakmakla görevli mahkeme Asliye Ticaret Mahkemeleridir. (Aynı yönde İstanbul Bölge Adliye Mahkemesi 37.
 Hukuk Dairesi'nin 2019/1988 Esas ve 2020/244 Karar ile 2020/357 Esas ve 2020/1031 Karar sayılı ilamları). Tüm dosya kapsamı birlikte değerlendirildiğinde; işbu itirazın iptali davasında Asliye Ticaret Mahkemelerinin görevli olduğu anlaşıldığından; görev hususu dava şartı olup, dava şartlarının hakim tarafından yargılamanın her aşamasında resen incelenmesi gerektiğinden, 6100 sayılı HMK'nun 115/2 maddesi gereğince dava şartı noksanlığı nedeniyle davanın görev yönünden usulden reddine dair görevsizlik kararı verilmesi gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 12. Asliye Ticaret Mahkemesi ise, "... taraflar arasındaki uyuşmazlığın, ticari ilişkiden kaynaklanmadığı, davacı adına kayıtlı araç ile davalı şirket adına kayıtlı, diğer davalının sürücüsü olduğu aracın karıştığı maddi hasarlı trafik kazasından kaynaklandığı, bu haliyle uyuşmazlığın haksız fiile dayalı tazminat davası olduğu anlaşıldığından, davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir. Zira İstanbul Bölge Adliye Mahkemesi 37.
 Hukuk Dairesinin 2017/458 Esas, 2017/449 Karar sayılı yargı yeri belirlenmesine ilişkin kararı doğrultusunda uyuşmazlığın Asliye Hukuk Mahkemelerinin görev alanına girdiği anlaşılmakla, Yargıtay Hukuk Genel Kurulu'nun 2017/15-2141 Esas, 2019/442 Karar sayılı ilamı doğrultusunda doya üzerinden yapılan inceleme neticesinde 6100 sayılı HMK'nın 114/1-c ve 115/2 maddesine göre mahkememizin anlaşıldığından davanın görev yönünden reddine ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.Somut olayda uyuşmazlık trafik kazası nedeniyle davacının kazanç kaybı ve hasar bedelinden doğan zararın tahsilini talep etmektedir. 6102 sayılı Türk Ticaret Kanununun 4/I-a maddesinde, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir.
 MAhkemece yapılan araştırma ve ilgili kurumlardan gönderilen müzekkere cevaplarına göre, davacıya ait aracın ticari nitelikte kamyonet olduğu, ticaret sicil kayıtlarına göre nakliye işi ile iştigal eden bir şirketin yönetici ve sahibi olduğu toplanan delillere göre davacının gerçek kişi tacir olduğu anlaşılmıştır. Dosya kapsamına göre uyuşmazlık tacirler arası haksız fiilden kaynaklanmakta olup, uyuşmazlığın her iki tarafın ticari işletmesini ilgilendirmesine göre davanın İstanbul Anadolu 12. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir. ( T.C.YARGITAY 17. Hukuk Dairesi ESAS NO:2021/2391-KARAR NO:2021/2537; T.C. YARGITAY 4. Hukuk Dairesi ESAS NO: 2017/1454 -KARAR NO :2019/5777; T.C. YARGITAY 20. Hukuk Dairesi ESAS NO: 2016/4999 -KARAR NO: 2018/1637)
 
 ## Ankara BAM 24. HD 2023/756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884099600)
 
 Mahkemece; davanın kısmen kabul kısmen reddi ile Ankara Batı İcra Dairesinin 2019/23319 E. sayılı takip dosyasına davalı borçlu tarafından yapılan itirazın 5.688,20 TL asıl alacak, 144,15 TL işlemiş faiz, 25,95 TL KDV olmak üzere toplam 5.858,30 TL yönünden iptaline, takibin 5.858,30 TL yönünden devamına, fazlaya ilişkin istemin reddine, alacak miktarı likit olduğundan ve davalı yan takibe haksız itiraz ettiğinden alacak miktarının % 20'si olan 1.137,64 TL icra inkâr tazminatının davalıdan tahsili ile davacıya ödenmesine karar verilmiş, hükme karşı davalı vekili tarafından istinaf talebinde bulunulmuştur.
 
@@ -68,6 +76,8 @@ Mahkemece; davanın kısmen kabul kısmen reddi ile Ankara Batı İcra Dairesini
 Bu durumda, dava değerinin 5.835,30 TL olduğu, davanın niteliği (itirazın iptali davası olması nedeniyle) ve hükmün verildiği tarih itibariyle bu miktarın davalı yönünden HMK'nın 341/2. maddesinde açıklanan 8.000,00 TL istinaf başvuru sınırının altında kaldığı anlaşıldığından, HMK'nın 352.maddesi gereğince davalı vekilinin istinaf dilekçesinin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2023/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044285900)
 
 Dava, deniz yoluyla yapılan taşıma sırasında meydana gelen hasar nedeniyle davacının sigortalısına taptığı ödemenin davalıdan tahsili amacıyla başlattığı icra takibine itirazın iptali istemine ilişkindir.
 
@@ -82,6 +92,8 @@ Olduğu, sonradan sisteme eklenen fiziki olarak oluşturulmuş ıslak imza da i�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910945700)
 
 Dava konusu taraflar arasında düzenlenen alacağın temliki sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine baki itirazın iptali talebidir.
 
@@ -99,6 +111,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## Ankara BAM 22. HD 2023/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885992900)
+
 Davalı cevap vermemiştir.
 
 …
@@ -114,6 +128,8 @@ Dava, satım sözleşmesini konu alan faturalardan kaynaklanan alacağın tahsil
 Bu açıklamalara göre; dava dayanağı takip dosyasında davalı- borçluya takip talebine uygun şekilde düzenlenmiş bir ödeme emri tebliğ edilmediği göz önüne alınarak itirazın iptali davasının dava şartı olan “usulüne uygun düzenlenen ve borçluya tebliğ edilen ödeme emrine karşı yapılmış bir itirazın bulunması” hususu gerçekleşmediğinden davanın dava şartı yokluğu nedeniyle reddine karar verilmesi gerekirken yazılı olduğu şekilde kısmen kabulüne karar verilmesi doğru değildir.
 
 ## Ankara BAM 21. HD 2023/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889560900)
 
 Davalı şirket cevap dilekçesinde özetle; davacıya olan borç miktarının karara bağlandığını, davacı vekiliyle borç tasfiye sözleşmesi imzalanarak taksitleri düzenli olarak ödediğini, davacıya 22.000,00 TL ödeme yaptığını, borç tasfiye sözleşmesinden sonra dava açılmasının davacının kötüniyetli olduğunu gösterdiğini bildirerek davanın reddini istemiştir.
 
@@ -136,6 +152,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Takip tarihinden sonra, dava tarihinden önce ödenen 14.000,00 TL yönünden alacaklı bankanın itirazın iptali davası açmakta hukuki yararı bulunmamaktadır. Hukuki yarar ise dava şartı olup, yargılamanın her aşamasında re'sen gözetilmesi gerektiği gibi, bu husus aleyhe hüküm kurma yasağının istisnalarından biridir.
 
 ## İstanbul BAM 43. HD 2023/425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894789000)
 
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacı tarafça takibin yetkili icra dairesinde başlatılmış iken davalının yetki itirazı kabul edilerek yetkisiz icra dairesinde takibin devam ettiği, itirazın iptali davasında yetkili icra dairesinde takip yapılmış olmasının HMK' nın 115/2. maddesi anlamında özel dava şartı olduğu, davalı tarafça yetkiye itiraz edilmemiş olsa dahi mahkemece bu hususun re'sen nazara alınacağı, somut olaydaki gibi davacı tarafça davalının yetki itirazının kabul edilerek yetkisiz icra dairesinde takibin devamının da yetkinin kesin olması nedeniyle mümkün olmadığı, kesin yetki kuralı mevcut iken yetki itirazının kabulünün icra dairesini yetkili hale getirmeyeceği, davadaki uyuşmazlığın şirket ile ortağı arasındaki ilişkiden kaynaklanmasına göre, bu ihtilafın HMK' nın 14/2 maddesi uyarınca şirketin ikametgahı sayılan yer mahkemesinde görülmesi gerektiği, dosyada mevcut Türkiye Ticaret Sicili Gazetesi örneğine göre davacı şirket merkezinin Başakşehir olduğu, İİK’ nın 50. maddesi ile HMK' nın 14/2 cümlesi uyarınca şirket merkezinin bulunduğu yerdeki icra daireleri ve mahkemeleri yetkili olup, bu

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2009/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884642400)
+
 Davacı vekili, müvekkilinin davalıdan 28/04/2004 ve 20/03/2004 vadeli bonolardan dolayı toplam 50.000 Dolar alacağı bulunduğunu, alacağın tahsili amacıyla başlatılan kambiyo senetlerine özgü iflas yoluyla takibe itiraz edildiğini, itirazın yasal dayanaktan yoksun olduğunu ileri sürerek davalının itirazının kaldırılmasına ve iflasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevabında, davacının bonolardaki tanzim sebebini talil ettiğini, ispat yükünün davacıda olduğunu belirterek davanın reddini istemiştir.
@@ -34,6 +36,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2009/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882849700)
+
 Davalı vekili, davacıların dayandığı belgeyi düzenleyen ...’nun müvekkili şirketi temsil ve ilzama yetkili olmadığını, belgenin sahteliği konusunda suç duyurusunda bulunduklarını, taraflar arasındaki ticari ilişkinin 09/01/1998 tarihinde başladığını, 29/08/1998 tarihinde cari hesap ilişkisinin başladığı iddiasının gerçeği yansıtmadığını bildirerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre davalı tarafın alacağının 1.094.04 YTL olduğunun kabulü ile takibe konu miktarın bakiye bölümü için davacının borçlu olmadığının tespitine, takibin 1.094.04 YTL asıl alacağa takipten itibaren yıllık % 72 oranını geçmemek üzere avans faiziyle birlikte tahsili suretiyle takibin sürdürülmesine, kabul edilen alacak miktarı 1.094.04 YTL üzerinden % 40 icra inkar tazminatının davacıdan, davacı lehine kabul edilen miktarın takip tarihindeki karşılığı 763.68 YTL üzerinden % 40 oranında tazminatın davalıdan alınmasına karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -43,6 +47,8 @@ HUMK.’nun 388/son ve 389. maddeleri uyarınca hükümde taraflara yüklenen bo
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/11758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887616400)
 
 Davacı vekili, davalının müvekkili aleyhine 2001/16326 esas sayılı icra takibi yaptığını, takip dayanağı bonodaki imzanın kendilerine ait olmadığı gibi, asıl borçlunun ... olması nedeniyle eski MK 168.maddesine göre kefaletin geçersiz olduğunu iddia ederek borçlu olmadıklarının tespiti ile icra takip dosyasında satışı yapılan taşınmazın tapu kaydının iptali ve taşınmazın adlarına tescilini talep ve dava etmiştir.
 
@@ -60,6 +66,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 19. HD 2008/3581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886878500)
+
 Karşı davacı bankanın aleyhine açılan itirazın iptali davasında alacağa yönelik itirazlarını ileri sürme olanağı mevcut iken, aynı alacakla ilgili olarak, itirazın iptali davası açıldıktan sonra menfi tespit davası açmakta hukuki yararı bulunmadığından, karşı dava olarak açılan menfi tespit davasının hukuki yarar yokluğu nedeniyle reddiyle, karşı davalı yararına vekalet ücretine hükmedilmek gerekirken, mahkemece yazılı şekilde karar verilmesi doğru görülmemiştir.
 
 …
@@ -67,6 +75,8 @@ Karşı davacı bankanın aleyhine açılan itirazın iptali davasında alacağa
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davacıların sair, karşı davacının tüm, temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hüküm fıkrasının 2 ve 3 nolu paragraflarının tamanının karardan çıkartılarak yerine "2-karşı davacı banka tarafından açılan menfi tespit davasının hukuki yarar yokluğu nedeniyle reddine, karşı davalılar yararına takdir olunan yürürlükteki avukatlık ücret tarifesi uyarınca 400 YTL vekalet ücretinin karşı davacıdan alınarak, karşı davalılara verilmesine," " 3- red olunan asıl dava yönünden 1.185.32" YTL vekalet ücretinin davacılardan alınıp, davalı bankaya verilmesine" paragraflarının yazılmasına ve hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 19. HD 2008/2162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887778000)
 
 Mahkemece, muteriz vekilinin çekin çalıntı olduğunu ileri sürmesi, muhatap bankaya ödemeden men talimatı verilmesi karşısında alacağın likit hâle gelmemesi ve yargılamayı gerektirmesi nedeniyle ihtiyati haciz kararının muteriz açısından ortadan kaldırılmasına karar verilmiştir.
 
@@ -77,6 +87,8 @@ Mahkemece, muteriz vekilinin çekin çalıntı olduğunu ileri sürmesi, muhatap
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16707600)
 
 Davacı vekili, davalı şirkete kasko sigortalı aracın, müvekkilinin gözetimindeki ineğe çarpması sonucu hasara uğradığını, davalının,sigortalısına ödediği 8.382.00 YTL’nin faiziyle birlikte ödenmesi için müvekkiline rücu yazısı gönderdiğini bildirerek,davalı sigorta şirketine borçlu olmadıklarının tespitini talep etmiştir.
 
@@ -92,11 +104,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 12. HD 2007/9000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72197500)
+
 Borçlar Kanunu'nun 132/son maddesine göre menfi tespit davasının sonuçlanıp kesinleşmesinden sonra yeni bir zamanaşımı süresi işlemeye başlayacaktır. Bu nedenle yukarıda belirtildiği üzere borçlu tarafından açılan menfi tespit davası zamanaşımını keseceğinden, menfi tespit davasının kesinleşmesine kadar zamanaşımı işlemeyeceğinden 02.01.2002 menfi tespit davasının açılma tarihinden kesinleşme tarihi olan 13.09.2005 tarihine kadar zamanaşımı süresi işlemeyeceğinden yapılan takip ile ilgili olarak zamanaşımı süresi gerçekleşmiştir. Mahkeme kararının bu nedenle bozulmasına karar vermek gerekirken, onandığı anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 03.10.2006 tarih 2006/15183 Esas 2006/18053 Karar sayılı onama kararının kaldırılarak mahkeme kararının yukarıda açıklanan nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/8734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888832000)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -109,6 +125,8 @@ Bu durumda mahkemece davacının isteminin İİK.nun 72. maddesinde düzenlenen 
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/5628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839814000)
 
 Davacı, dersaneye gönderdiği iki çocuğu için senet imzalayıp, sonrada bedellerini de ödediğini, ancak davalının borcun ödenmediğinden bahisle aleyhinde icra takibine giriştiğini ileri sürerek borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -126,6 +144,8 @@ SONUÇ: Yukarıda açıklanan 1.bent gereğince davacının diğer temyiz itiraz
 
 ## Yargıtay 13. HD 2007/3623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839776400)
+
 Davacı, eski eşinin ... annesi olan davalının boşanma döneminde hiçbir borcu olmamasına rağmen aleyhine icra takibi yaptığını, süresinde itiraz edemediği için takibin kesinleştiğini, böyle bir borcu olmadığını ... sürerek takibin iptali ile borçlu olmadığının tespitini istemiştir.
 
 Davalı, yetkili mahkemenin ikametgahı olan Üsküdar Mahkemesi olduğunu savunarak yetki itirazında bulunmuştur.
@@ -137,6 +157,8 @@ HUMK.nun 9. maddesi gereğince bir davada genel yetkili mahkeme, davalının ika
 SONUÇ: Yukarda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/1288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839764900)
 
 Davacı, davalı ile aralarında 1.10.2002 başlangıç tarihli bir yıl süreli kira sözleşmesinin yapıldığını, kiranın yıldan yıla uzadığını, önce şifahi olarak daha sonrada 9.7.2004 tarihli iadeli taahhütlü mektupla yazılı olarak taşınmazı tahliye edeceğini davalıya bildirdiğini, elektrik aboneliğinide 9.9.2004 tarihinde kapattırdığını, davalının mecurun anahtarını teslim almaması üzerine 22.10.2004 tarihinde Beyoğlu 35 noterliğine anahtarı teslim ederek davalıya da durumun tebliğ edildiğini bildirip, 1.10.2002 tarihli kira sözleşmesi nedeniyle borçlu olmadığının tespitiyle %40 kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -152,6 +174,8 @@ SONUÇ: 1.bent gereği tarafların diğer temyiz itirazlarının reddine, 2.bent
 
 ## Yargıtay 19. HD 2007/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890376200)
+
 Menfi tespit davasının açılmasında davacının dava tarihi itibariyle hukuki yararının bulunması gerekir. İİK.nun 67. maddesinde düzenlenen itirazın iptali ve İİK.nun 158 ve 173. maddelerinde düzenlenen itirazın kaldırılması ve iflas davasından sonra menfi tespit davası açılmasında hukuki yarar bulunmamaktadır.
 
 …
@@ -159,6 +183,8 @@ Menfi tespit davasının açılmasında davacının dava tarihi itibariyle hukuk
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/14655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842150600)
 
 Davacı,davalı ... ...’in ürettiği malları müstahsil makbuzları karşılığı satın aldığını ve tediye makbuzları ile de 35.000.000.000 TL mal bedelinin tamamını ödediğini,diğer davalı ... ile ticari ilişkisi olmadığı halde bu davalının aleyhine icra takibi başlattığını ileri sürerek borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -173,6 +199,8 @@ Mahkemece davanın reddine karar verilmiş; hüküm davacı tarafından temyiz e
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/11977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890228000)
 
 Davalı vekili davanın reddi gerektiğini savunmuştur.
 

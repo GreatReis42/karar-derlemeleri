@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181026200)
+
 Davacılar vekili, müvekkili ...’nin davalı şirkete ait hastanede 24.07.2017 tarihinde normal yolla doğum yaptığını, doğumun davalı doktor tarafından gerçekleştirildiğini, doktorun hatalı müdahalesiyle müvekkili bebek ...’in sağ kolunun zarar görerek %20 oranında işlev kaybına uğradığını, davalı doktorun ve diğer personelin doğum sonrasında doğumda bir sıkıntı meydana gelmemiş gibi müvekkillerine bilgi vermeden ve sakat çocuğa müdahale etmeyip tedavisi için bir girişimde bulunmadan müvekkillerini taburcu ederek eve gönderdiğini, doktorun özen borcuna aykırı davranarak müvekkillerinin maddi ve manevi zararlarına sebep olduğunu, davalı şirketin de istihdam eden olması nedeniyle doktorla birlikte sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik müvekkili ... için 300.000,00 TL manevi 1.000,00 TL maddi, müvekkil ... için 150.000,00 TL manevi 1.000,00 TL maddi, müvekkili ... için 100.000,00 TL manevi 1.000,00 TL maddi tazminatın 24.07.2017 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180398300)
+
 Davacılar vekili; 12.02.2016 tarihinde davalı hastanede bebeklerinin doğumun gerçekleştiği sırada bebeğin saçlı başının görünmesine rağmen davalı hastane çalışanı ...'in ilgili doktorun gelmediği gerekçesi ile doğumu başlamış olan bebeği davacı anne ...’in uyarısına rağmen önce eli ile itekleyerek bebeğin rahim içinde kalmasına neden olduğunu, tampon yaparak bebeğin ana rahminden çıkışını engellediğini, bebeğin uzunca bir süre bu şekilde kaldığını ve doktorun gelmesinin beklendiğini, bilahare doktorun gelmesi ile bebeğin başının serbest bırakıldığını ve doğumun gerçekleştiğini, bebeğin yaklaşık onbeş dakika kadar ana rahmine geri itilmesi ile havasız kaldığını, bu durumdan dolayı bebeğin yoğun bakım ünitesine alınması gerektiği davalı hastanede de yoğun bakım ünitesi bulunmadığından ...
 
 …
@@ -54,6 +58,8 @@ Dairece verilen 20.10.2021 tarihli ilamla; Mahkemece, Üniversite Öğretim Üye
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158427200)
 
 Davalılar vekili; hamilelik sürecinde davacı hastanın normal olarak kontrollerinin yapıldığını, davacının durumunun titizlikle takip edildiğini, doğum sonrası da davacının kontrolleri ve takibinin sıkı bir şekilde yapıldığını, yaşanan olayda kusurlarının bulunmadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
 
@@ -72,6 +78,8 @@ Bu durumda Mahkemece davacıya ait doğum öncesi tüm tıbbi belgeler de getirt
 
 ## Yargıtay 3. HD 2025/3194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155209600)
+
 Davacılar vekili; müvekkili ...'nun 17.07.2013 tarihinde doğum yapmak için davalı hastaneye gittiğini, yaklaşık 1.5 saat ebe hemşireler tarafından doğum yaptırılmaya çalışıldığını, ancak doğum gerçekleşmeyince hekim ... tarafından sezeryanla doğumun gerçekleştiğini, doğum sırasında uzman doktorun bulunmamasının kusur olduğunu, normal doğuma elverişli olmayan kişinin normal doğuma alınmasının kusur olarak kabul edildiğini, hastanın 1 saat 30 dk boyunca normal doğuma zorlanmasının kusur olduğunu, aydınlatılmış onamın olmadığını, komplikasyonlar konusunda bilgilendirilmediğini belirterek müvekkili ... adına 3.000,00 TL maddi, 150.000,00 TL manevi tazminatın davalılardan müşterek ve müteselsilen tahsilini, ... ve ... adına ayrı ayrı 75.000,00 TL manevi tazminatın davalılardan müşterek ve müteselsilen tahsilini talep etmiş, yargılama sırasında küçük ... vefat ettiğinden mirasçısı olarak anne ve babası davaya devam etmiştir.
 
 …
@@ -88,6 +96,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının 7. bendi
 
 ## Yargıtay 3. HD 2025/3058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157233000)
+
 Davalı ...; davaya cevap vermemiştir.
 
 …
@@ -99,6 +109,8 @@ Davacılar vekili; bozmaya uygun yargılama yapılmadığını, bebeğin doğum 
 Karar düzeltme yoluyla incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere, özellikle bozma sonrası aldırılan ve hükme esas alınan 30.03.2022 tarihli bilirkişi raporunun davacılar vekilinin itirazlarını karşılamasına, vakanın komplikasyon olmasına, bebekteki morarma ve çıkığın rapor edilmemesine, buna göre kolun çekilerek zarar görme ihtimalinin devredışı bırakılmasına, pediatri açısından önemli olanın doğum sürecinde bebeğin doğum travması göstergesi ek bulguları taşımaması olduğunun anlaşılmasına göre, davacılar vekilinin karar düzeltme isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2025/2769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157218500)
 
 Davacılar vekili, müvekkili ...'in davalı şirketi işlettiği, hastanede davalı doktor ... tarafından gebelik takibinin yapıldığını, ilk 4 ay sonrasında müvekkili ...'in el ve ayaklarının şişmeye başladığını, davalı doktorun bu durumun normal olduğunu diyet yapması gerektiğini önerdiğini, gebeliğinin 26. haftasında yapılan idrar tahlilinde yüksek miktarda protein kaçağı tespit edilmesine rağmen davalı doktorca bir önlem alınmadığını, erken doğum yapması ihtimaline karşın müvekkiline iğne yapıldığını, iğneden sonra müvekkilinin rahatsızlandığını, körlük ve karın ağrısı şikayeti ile 29.11.2015 tarihinde gece sıralarında davalı hastaneye götürüldüğünü, burada acil sezeryana alındığını, sonrasında idrar çıkışının olmadığını, bu durumun diğer davalı doktor ... tarafından takip edildiğini, hastaneye gelen yakınlarının tavsiyesi üzerine Çapa Tıp Fakültesine sevk edildiğini, yapılan muayenesinde çoklu organ yetmezliği tanısı konulduğunu, halen 2 böbrek kaybı nedeniyle diyalize girmek zorunda olduğunu, bebeğin ise erken doğması nedeniyle bir takım tedaviler gördüğünü ileri sürerek; fazlaya dair hakları saklı kalmak kaydı ile müvekkili ... için 500,00 TL ve küçük için 500,00 TL olmak üzere
 toplam 1.000,00 TL maddi tazminat ile müvekkili ... için 300.000,00 TL ve küçük için 200.000,00 TL olmak üzere toplam 500.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek en yüksek mevduat faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -116,6 +128,8 @@ tıbbın güncel yaklaşımına uygun olduğu bildirildiği anlaşılmakta ise d
 
 ## Yargıtay 3. HD 2025/1592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163709100)
+
 Davacı vekili; davalılardan Tahsin'in kadın hastalıkları ve doğum uzmanı olarak davalı hastanede çalıştığını, 1977 doğumlu müvekkilinin gebelik takibinin ve sezaryeninin davalı doktor tarafından yapıldığını, sezaryenda kalın bağırsağının delindiğini, ölüm tehlikesi geçirdiğini, delinen kısım nedeniyle ameliyat edildiğini, 15 gün hastanede tedavi olduğunu, ileride apandist ile ilgili sıkıntı çıkarsa ameliyatı kaldıramayacağı gerekçesiyle şikayeti olmamasına rağmen apandistinin alındığını, bir daha çocuk sahibi olmak istediğinde tehlikeli olabileceğini, davalı doktorun sezaryen sırasında gereken özeni göstermediğini, kalın bağırsağının delinmesine sonrasında da hastasını gereği gibi takip etmediğinden tablonun ağırlaşmasına ve yapılacak cerrahi müdahalenin geciktirilmesine neden olduğunu, 3.5 ay bağırsağı dışarıda kolostomi torbası ile dolaşmak zorunda kaldığını, sosyal yaşantısının bittiğini, acılar çektiğini, psikolojisinin bozulduğunu ileri sürerek; 500.000,00 TL manevi tazminatın 25.09.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +145,8 @@ Dosyada mevcut 16.05.2018 havale tarihli bilirkişi raporunda, 24 saatlik süre�
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152848900)
 
 Davalı ...
 
@@ -151,6 +167,8 @@ Serebral palsinin prenatal, natal ve postnatal kaynaklı olabileceği, etyolojis
 
 ## Yargıtay 3. HD 2025/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142248600)
+
 Davacılar vekili, müvekkili ...'in eşi ve diğer müvekkillerinin annesi müteveffa Remziye'nin hamileliğinin son haftalarında yüksek ateş ve öksürük şikayeti ile Kızıltepe Devlet Hastanesine gittiğini ve 17 ila 20 Ocak 2013 tarihleri arasında yatarak tedavi gördüğünü ve kendi rızası ile taburcu olarak ayrıldığını, aynı gün şikayetleri hakkında bilgi sahibi olan davalı doktora göründüğünü, doğum için daha zaman olmasına ve ateş ile öksürüğünün olduğunu bildirmesine rağmen doktorun 21.01.2013 günü sezeryan ile doğumu gerçekleştirdiğini, Remziye’nin doğumdan sonraki gün solunum sıkıntısının arttığını ve nefes alamaz hale geldiğini, bunun üzerine ambulans uçakla Adana Çukurova Üniversitesi Tıp Fakültesi Balcalı Hastanesi Sağlık, Eğitim ve Araştırma Hastanesine kaldırıldığını, 17 gün yoğun bakımda kaldıktan sonra 16.02.2013 tarihinde vefat ettiğini, ölüm sebebinin kayıtlara ARDS, H1N1 enfeksiyonu ve sezaryen sonrası solunum sıkıntısı olarak geçtiğini, davalının müteveffanın ateş ve öksürük şikayetini ve yatarak tedavisinde çok miktarda ilaç ve serum aldığını bildiğini, davalı Hastanede yapılan tetkiklerde hastalığının tanısının konamadığını, hastane tetkiklerinin yanlış olduğunu, davalı
 doktorun bu şikayetleri basite aldığını, gerekli tetkikleri yaptırmadan riskli doğum yaptırdığını ve ölüme sebebiyet verdiğini, müvekkili Ayşenur’un annesini hiç göremediğini, diğer çocuklarının da en büyüğünün 8 yaşında olup anne şefkatinden mahrum kaldıklarını ileri sürerek müvekkillerinin her biri için 25.000,00 TL manevi tazminat ile 100,00 TL maddi tazminatın davalılardan müteselsilen ve müştereken tahsiline karar verilmesini talep etmiştir.
 
@@ -170,6 +188,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2025/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151321200)
+
 Davalı ...
 
 …
@@ -183,6 +203,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Mahkemeleri Kanunu'nun Ge�
 
 ## Yargıtay 3. HD 2025/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121796900)
+
 İlk Derece Mahkemesinin kararına karşı süresi içinde davacı vekili tarafından istinaf başvurusunda bulunulması üzerine, Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla istinaf başvurusunun esastan reddine karar verilmiş; karara karşı, süresi içinde davacı vekili temyiz isteminde bulunmuştur.
 
 …
@@ -194,6 +216,8 @@ O halde Mahkemece; davalı doktorun izne ayrılmasından önce yakın zamanda ü
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129106400)
 
 Davacı vekili, müvekkilinin 04.08.2010 tarihinde davalı şirkete ait Gaziantep ...
 
@@ -211,6 +235,8 @@ Dosyanın incelenmesiyle, davacıya ait 04.09.2010 tarihli Hasta Epikrizinde 402
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109147300)
 
 Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; 21.02.2023 tarihli bilirkişi kurulu raporunda, bebekte gelişmiş olan serebral palsi durumunun davalı hastane ve doktorun gebelik takip sürecindeki yetersizlikler nedeniyle gelişmiş olabileceğini söylemenin tıbben mümkün bulunmadığı sonucuna varıldığının bildirildiği, dosyada yer alan bilirkişi kurulu raporlarının ve ATK rapor ve üst kurul raporunun denetime açık ve hüküm kurmaya elverişli olduğu, dolayısıyla davalı tarafın eyleminde tazminatın unsurlarından olan kusur ve illiyet bağı ispatlanamadığından asıl ve birleşen davalar yönünden davacıların davasının reddine karar verilmiştir.
 

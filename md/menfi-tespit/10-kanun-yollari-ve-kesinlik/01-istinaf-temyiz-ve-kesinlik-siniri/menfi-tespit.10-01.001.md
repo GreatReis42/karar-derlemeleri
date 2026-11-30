@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196650700)
+
 Dosya içeriğine göre somut olayda; icra takiplerinden dolayı toplam 205.010,67 TL borçlu olunmadığının tespitine karar verilmesi talep edilmiş ve davanın kabulüne dair İlk Derece Mahkemesi kararına karşı davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir. Hüküm altına alınan bu tutar, Bölge Adliye Mahkemesinin direnme kararını verdiği 04.06.2024 tarihi itibariyle temyiz kesinlik sınırı olan 378.290,00 TL'nin altında kalmaktadır.
 
 …
@@ -29,9 +31,13 @@ Davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesine ver
 
 ## Yargıtay HGK 2024/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007494900)
+
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında, işin esasına geçilmeden önce; direnme kararı asıl ve birleşen davaların davalı ...Ş. yönünden reddine ilişkin olup, asıl ve birleşen davalarda 170.000,00 TL meblağlı çekler nedeniyle menfi tespit istemine ilişkin direnme kararının verildiği 01.03.2023 tarihinde geçerli olan ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 362/1-(a) maddesinde öngörülen temyiz edilebilirlik sınırı olan 238.730,00 TL’nin altında olup olmadığı, temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca davacı vekilinin temyiz isteminin asıl ve birleşen davalar bakımından miktar itibariyle ayrı ayrı reddine karar verilmesinin gerekip gerekmediği hususu ön sorun olarak tartışılıp değerlendirilmiştir.
 
 ## Yargıtay HGK 2022/1618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858917500)
 
 Davacı vekili 14.12.2016 tarihli dava dilekçesinde; tarafların 28.06.1997 tarihinde evlendiklerini, Ankara 8. Aile Mahkemesinin 23.11.2015 tarihli ve 2015/1958 E., 2015/1705 K. sayılı kararı ile boşanmalarına karar verildiğini, adı anılan karar ile boşanmanın yanında aynen “Davalı ve davacı adına 1/2 oranında kayıtlı bulunan Ankara ili, Çankaya ilçesi, Cevizlidere mahallesi, 1219 sokak, Aydan Apt.
 
@@ -121,6 +127,8 @@ Dosya içeriğine göre, davacıların murisinin kullandığı konut kredisiyle 
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -140,6 +148,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 2. HD 2025/8332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200262100)
+
 Kesinlik sınırı kamu düzeni ile ilgili olup temyiz kesinlik sınırı belirlenirken dava konusu edilen alacağın değeri dikkate alınır. Alacağın bir kısmının dava edilmesi halinde kesinlik sınırı dava edilen miktara göre değil, alacağın tamamına göre belirlenir. Dosya içeriğine göre, somut olayda, davacı kadın tarafından 390.000,00 EURO nafaka alacağının tahsili amacıyla Konya 10. İcra Müdürlüğü'nün 2018/7484 Esas (yeni esas 2022/1137) sayılı dosyasına kayden takip başlatıldığı, taraf vekilleri arasında imzalanan protokol nedeniyle davacı vekili tarafından fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL borçlu olmadığının tespiti ile icra takibinin iptali ve hacizlerin kaldırılmasını talep ettiği, takibe konu nafaka alacağının dava tarihindeki Merkez Bankasının efektif satış kurunun Türk lirasına çevrilmesi ile hesaplanan toplam miktar dikkate alındığında, kararın kesinlik sınırının altında kaldığından söz edilemeyeceğinden kararın kesin olduğu gerekçesiyle temyiz isteminin reddine ilişkin Bölge Adliye Mahkemesince verilen ek kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesine aykırı olduğu anlaşılmaktadır.
 Bu durumda temyiz dilekçesinin kesinlik sebebiyle reddine ilişkin ek kararın hatalı olduğu anlaşılmakla; 31.01.2025 tarihli ek kararın bozularak ortadan kaldırılması gerekmiştir.
 
@@ -148,6 +158,8 @@ Bu durumda temyiz dilekçesinin kesinlik sebebiyle reddine ilişkin ek kararın 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/7254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198712500)
 
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili hakkında bir adet bonoya dayalı olarak icra takibine girişildiğini, davaya konu senet altındaki imzanın müvekkiline ait olmadığını ileri sürerek davaya ve takibe konu bonodan dolayı müvekkilinin borçlu olmadığının tespitine, takip nedeni ile müvekkilinden tahsil edilen 748.750,00 TL bedelin ödeme tarihi olan 07.12.2009 tarihinden itibaren işleyecek en yüksek ticari faizi ile birlikte davalıdan tahsiline, davalının kötüniyet tazminatına mahkumiyetine karar verilmesini talep etmiştir.
 
@@ -167,6 +179,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinn temyiz itirazları
 
 ## Yargıtay 11. HD 2025/6868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200230500)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri hakkında her biri 200.000,00 TL olmak üzere toplam 800.000,00 TL bedelli 4 adet çeke dayalı olarak icra takibi başlatıldığını, ancak davacıların bu çeklerden dolayı herhangi bir borcunun bulunmadığını, takibe konu 30.04.2012 tarihli çekte davalının yetkili hamil olmadığını, müvekkillerinin inşaat sektöründe faaliyet gösterdiğini ve dönem dönem yaşadığı nakit sıkıntısı nedeniyle davalıdan faizle borç para alındığını, müvekkilinin davalıdan taşınmaz da satın alarak parasını ödediğini, dava konusu diğer 3 adet çekin de mal ve hizmet karşılığı olmayıp faizle alınacak paranın karşılığı olarak verildiğini, fakat davalının çeklerde belirtilen meblağı müvekkiline vermediğini, dolayısıyla çeklerin bedelsiz kaldığını, davalının ticari defter ve kayıtlarında dava konusu çeklerin kayıtlı olmadığını ileri sürerek davacıların icra takibine konu çekler nedeniyle davalıya borcu olmadığının tespitine ve kötüniyet tazminata karar verilmesini talep etmiştir.
 
 …
@@ -182,6 +196,8 @@ Dosya içeriğine göre, davacının talebi toplam 800.000,00 TL olup Bölge Adl
 VI.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin miktardan REDDİNE, (2) numaralı bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191041000)
 
 Davacı vekili dava dilekçesinde, müvekkilinin ... Bankası ... Şubesi'nin müşterisi olduğunu, .....
 
@@ -201,13 +217,19 @@ VI. SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle Bölge Adliye Mahke
 
 ## Yargıtay 3. HD 2025/5906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187639800)
+
 Davanın menfi tespit davası olduğu, davacı tarafça dava dilekçesi ile fazlaya ilişkin hakları saklı tutulmaksızın 11.685,06 TL borçlu olunmadığının tespitini talep ettiği, Mahkemece davanın reddine karar verildiği anlaşılmakla temyize konu reddedilen miktarın karar tarihi itibari ile kesinlik sınırı olan 29.000,00 TL’nin altında kaldığı anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2025/5459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184365400)
+
 Dosya içeriğine göre; davacı tarafından menfi tespit talep edilen icra takip dosyası borcunun 136.395,71 TL olması nedeniyle kabul edilen ve temyize konu edilen toplam miktar Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 544.000,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 3. HD 2025/5191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204884500)
 
 Davacı vekili; müvekkili şirket tarafından işletilen .......... ve ........ Hastanelerinde davalı Kurum sigortalılarına sağlık hizmeti sunulduğunu, davalı Kurumun 21.04.2016 tarihli yazılaryla; müvekkili şirkete ait Hastane hekimleri tarafından “ovülasyon indüksiyonu, polikistik over sendromu veya intrauterine inseminasyon” tedavisi yapılıyormuş gibi rapor ve reçete düzenlenerek tüp bebek tedavisinde kullanılan ilaç bedellerinin Kuruma karşılatıldığı gerekçesiyle, Sağlık Hizmeti Satın Alma Sözleşmesinin (Sözleşme) (11.1.16.) maddesi uyarınca; ....... Hastanesi için 478.000,00 TL cezai şart ve 26.511,08 TL reçete bedelinin, .......
 

@@ -229,7 +229,7 @@ Taraflar arasında imzalanan kat karşılığı inşaat sözleşmesi uyarınca y
 
 Birleşen davadaki temyiz istemlerine gelince; arsa sahiplerinden 1 nolu daireyi satın alan ... tarafından arsa sahipleri ve yüklenici aleyhine açılan davada, gizli ayıplı imalâtların tutarı 10.358,18 TL’nin arsa sahiplerinden tahsiline karar verilmiş, yükleniciyle akdî ilişkisi bulunmadığından aleyhindeki dava reddedilmiştir. Bu durumda inşaat sözleşmesi uyarınca arsa sahiplerinin daire satın alana ödedikleri bu zararı sonuçta yükleniciye rücu edebilecekleri, o davada bulunan yüklenici tarafından da bilinebileceğinden ve arsa sahiplerinin yükleniciye rücu istemleri de yerinde olduğundan, birleşen davada istemin tümüyle kabulü gerekirken, bu husus gözetilmeksizin sadece ana paranın tahsili yönünde hüküm kurulması usul ve yasaya aykırı olmuştur. Karar bu nedenle de bozulmalıdır.
 
-SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca davacı ile davalılar Yüksek Gökçay ve ...’ın temyiz itirazlarının kabulü ile hükmün adı geçenler yararına BOZULMASINA …
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca davacı ile davalılar ... ve ...’ın temyiz itirazlarının kabulü ile hükmün adı geçenler yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/2703 K.
 

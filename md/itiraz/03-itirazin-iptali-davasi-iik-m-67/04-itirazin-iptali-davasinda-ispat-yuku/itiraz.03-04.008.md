@@ -36,6 +36,8 @@ Asıl davada davalı-Birleşen davada davacı vekilinin ilk derece mahkemesi kar
 
 ## İstanbul BAM 12. HD 2026/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204453100)
+
 Dava, cari (açık)hesap alacağının tahsili istemine ilişkin başlatılan icra takibine vaki itirazın iptaline ilişkindir.
 
 Kural olarak fatura konusu mal veya hizmetin teslimini ispat külfeti davacı satıcıya ait olup, yasal delillerle desteklenmediği sürece fatura ve davacı defter kayıtları tek başına alacağın varlığını kanıtlamaz. Dolayısıyla davacı, fatura konusu mal veya hizmetin davalıya teslim edildiğini kanıtlamak zorundadır. Davacı bu iddiasını, uyuşmazlığın miktarına göre yazılı delille kanıtlamalıdır.
@@ -48,6 +50,8 @@ Davalı vekilinin,mahkeme kararının gerekçesiz olduğu, alacağın kanıtlana
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204772400)
 
 Dava, cari (açık) hesap alacağının tahsili istemine ilişkin başlatılan icra takibine vaki itirazın iptaline ilişkindir.
 
@@ -113,6 +117,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 10/12/2025 tarihli ve 2025/876 Esas 2025/
 
 ## İstanbul BAM 45. HD 2026/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200638100)
+
 Bu durumda davalı tarafça BA formu ile bildirilen faturalara konu hizmetin verildiğine dair karine oluşacağı dikkate alındığında bu karinenin aksini ispat külfetinin ise davalı tarafa ait olması ile davalı tarafın hizmetin verilmediğine ilişkin ispata elverişli delil sunamamış olması dikkate alındığında davanın kısmen kabulüne dair karar verilmesinde isabetsizlik görülmediğinden aksi yöndeki davalı vekilinin istinaf başvurusundaki sebebe itibar edilmemiştir.İİK'nın 67/2. maddesinde "...borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir." düzenlemesi yer almaktadır.İtirazın iptali davalarında İİK'nın 67/2. maddesi çerçevesinde alacaklı yararına icra inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması yasal koşullardandır. Bunlardan başka takibe konu alacağın likit ve belli olması zorunludur.
 Her uyuşmazlığın kendine özgü somut özelliklerine göre değişmekle birlikte, bir uyuşmazlıkta alacağın likit olup olmadığı belirlenirken, alacak ve onun borçlusu birlikte değerlendirilmelidir. Buna göre, likit bir alacaktan söz edilebilmesi için ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi gerekmektedir. Böylece, borçlunun borç tutarını tahkik ve tayin etmesinin mümkün bulunması; başka bir ifadeyle, borçlunun yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda olması gerekir. Gerek borç ve gerekse borçlu bakımından bu koşullar mevcut ise, ortada likid bir alacak bulunduğu kabul edilmelidir. (HGK'nın 07/06/2006 tarihli, 2006/19-295 E. 2006/341 K. sayılı ilamı) Yargıtay Hukuk Genel Kurulu'nun 29/03/2023 tarihli 2022/6-1019 E.
 
@@ -124,6 +130,8 @@ Her uyuşmazlığın kendine özgü somut özelliklerine göre değişmekle birl
 binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir.Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sayılı ilamında da ''... Bölge Adliye Mahkemesi'nce verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nin 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İstanbul BAM 57. HD 2026/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195414900)
 
 Davalı vekili cevap dilekçesinde özetle;
 Davacı yanın dava dilekçesi incelendiğinde; müvekkili şirkete parfüm alım satım ticareti neticesinde yapmış oldukları anlaşma üzerine parfüm alım satımı işlemlerinde kullanmak üzere ticari borç verdiğini iddia ettiğini, ancak taraflar arasında davacı yanın iddia ettiği gibi herhangi yazılı / sözlü bir anlaşma bulunmadığını, nitekim böyle bir ticari borç verildiğine ilişkin bir anlaşma olduğu varsayımına dayanıldığında, davacı yanca dosyaya herhangi bir anlaşma da sunulmadığını, davacının kötü niyetle davranarak hem aralarında ticari ilişkiden kaynaklı davalı müvekkili firmaya borç verdiğini söylediği hem de gerçeği yansıtmadığı halde müvekkil şirkete yaptığı ödemede açıklama kısmına borç ibaresini eklediğini, davacı yan ile müvekkili şirket yetkilisi tarafların ortak arkadaşları vesilesi ile tanışıklıkları bulunduğunu, davacı yan, müvekkili şirket yetkilisi ile arasındaki arkadaşlarına ve tanışıklığa güvenerek müvekkil, şirket yetkilisini arayıp “... gayrimenkul satın alacağını fakat ilk aşamada elinde yeterli miktarda para olmadığını bu sebeple kendisine geri ödemek şartıyla borç verip veremeyeceğini...” sorduğunu, müvekkili şirket yetkilisi de aralarındaki tanışıklığa güvenerek

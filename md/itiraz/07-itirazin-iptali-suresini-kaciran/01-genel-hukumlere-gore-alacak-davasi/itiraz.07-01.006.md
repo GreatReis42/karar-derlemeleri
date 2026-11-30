@@ -48,10 +48,14 @@ tarafından sahte belge/fatura düzenlediği tespit edildiği için hakkında re
 
 ## İstanbul BAM 12. HD 2026/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204854800)
+
 Kaldırma kararı üzerine; tensiben davacı vekiline eksik harcı yatırmak üzere süre verilmiş, verilen süre içerisinde eksik harç tamamlandığı, taraflar arasında imzalanan 14/05/2013 tarihli pay devri ön sözleşmesinin 4. maddesinde açıkça ... hesabıyla mutabakat belgesinde hesaplanacak satıcıların müştereken ve müteselsilen üstlenmesi koşuluyla 12 ay içinde kendisine veya ...'nın banka hesabına ödenmesine muvafakat verdiği, davalıların mutabakat belgesinde hesaplanan tutarı müştereken ve müteselsilen üstlenmiş olarak ödemeyi kabul ettikleri, gerek sözleşmede gerek mutabakat belgesinde imzalarının bulunduğu, imzaya yapılmış bir itiraz olmayıp sözleşme hükümleri ile bağlı oldukları, yine 4.maddede faiz oranına ilişkin olarak bedelin geri ödenmesine kadar geçen sürede ... şirketinin ...'tan kullandığı kredinin faiz oranı kadar bir faiz ilave edileceği, mutabakat belgesinin bu sözleşmenin ayrılmaz bir parçası olduğu hususlarının da hükme bağlandığı ,dava dilekçesinde alacak talebi için faiz oranı olarak %13,75 üzerinden talepte bulunulmuş ve mahkemece bilirkişi raporu doğrultusunda %15,25'e göre hesaplama yapılmış ise de; bu husus istinaf edilmediğinden kazanılmış haklar dikkate alınarak
 tekrardan bir hesaplama yapılmadığı,14/05/2013 tarihli pay alım sözleşmesinin 4. maddesi, 22/06/2013 tarihli mutakabat belgesine göre davalıların söz konusu borçtan müştereken ve müteselsilen sorumlu oldukları, buna göre davacının toplamda talebiyle bağlı kalınarak 691.000- TL asıl alacağa bildirilen kredi faiz oranının %15,25 olması nedeniyle takip tarihine kadar hesaplanan alacağın 103.645,27- TL olduğu, icra takibinde 93.621,03- TL talep edilip bakiye faiz oranına göre 61.513,20- TL üzerinden de alacak talebinde bulunulduğu, davacının itirazın iptali davası yönünden davasında haklı olup itirazın iptali talebinin kabulüne, alacak talebi yönünden hesaplanan 103.645,27- TL faiz alacağından icra takibinde talep edilen 93.621,03 TL mahsup edildiğinde bakiye 10.024,24 TL yönünden haklı olduğu anlaşılmakla alacak davasının kısmen kabulüne karar verilmiş ayrıca itirazın iptali talebi yönünden dava konusu likit yani belirlenebilir olup davalılar itirazında haksız bulunduğundan kabul edilen asıl alacağın %20 oranında icra inkar tazminatına hükmedilmiştir.
 
 ## Ankara BAM 22. HD 2026/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208105800)
 
 Davacı vekili 19/11/2018 tarihli ıslah dilekçesinde ise özetle; itirazın iptali istemli eldeki davayı tam ıslah yolu ile alacak davasına dönüştürdüklerini beyanla, fazlaya ilişkin hakları saklı kalmak kaydıyla, 112.251,23 TL'nin temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -86,6 +90,8 @@ Bu durumda mahkemece, tam ıslah sonrasında davanın hukuki niteliğinin artık
 
 ## Ankara BAM 22. HD 2026/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206871200)
+
 Davalı vekili, Ankara 3. Asliye Ticaret Mahkemesi’nde açılan davanın fatura alacağına dayalı kısmi dava olduğunu, dolayısıyla belirsiz alacak olarak nitelendirilemeyeceğini, bu nedenle zamanaşımı ve hak düşürücü süre itirazında bulunduklarını, dava şartı arabuluculuktan 1 yıldan fazla süre sonra davanın açıldığını, bu nedenle itirazın iptali dava açma süresinin aşıldığını, davacının düzenlediği faturaların sahte olduğunu, şirketin ortada olmadığını, fatura gereği teslim etmesi gereken malları da teslim etmediğini bildirerek davanın reddini istemiştir.
 
 …
@@ -97,6 +103,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, davacı tarafında
 Somut olayda, davacı tarafından icra takibine itiraz üzerine 512.222,87 TL dava değeri üzerinden itirazın iptali davası açıldığı, yargılama sırasında dava dilekçesinin tamamının ıslahı yönünde 08/05/2023 tarihli ıslah dilekçesi sunularak 304.953,80 TL'nin 11.10.2018 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline dair alacak talebinde bulunulduğu anlaşılmıştır. Davacı yanın 08/05/2023 tarihli ıslah dilekçesi ile itirazın iptali davası alacak davasına çevrilmiştir. Bundan böyle alacak davasına ilişkin şartlar değerlendirilecek olup, takibin mükerrer nitelikte olup olmadığı denetlenemeyecektir.
 
 ## Ankara BAM 27. HD 2026/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206837000)
 
 Davacı vekili özetle; taraflar arasında 13.08.2014 tarihli inşaat yapım sözleşmesi imzalandığını, müvekkilinin tarih ve numaraları yazılı 8 adet fatura düzenlediğini, fatura bedellerinin ödenmediğini, tahsili için başlatılan takibin davalının haksız itirazı sonucu durduğunu öne sürerek itirazın iptaline ile takibin devamına, inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 
@@ -140,6 +148,8 @@ Yapılan açıklamalar kapsamında; istinaf kanun yoluna başvuranın dilekçesi
 
 ## Ankara BAM 21. HD 2025/1852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194295100)
+
 Davacı asil dava dilekçesinde özetle; davalı borçlu ile davacının ortak olduklarını, dava dışı ... Sağlık Ürünleri San. İç ve Dış Tic.
 
 …
@@ -158,6 +168,8 @@ Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde, itirazın
 
 ## İstanbul BAM 43. HD 2025/1589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185358100)
+
 Davalı ... Lojistik Taşımacılık Ticaret Limited Şirketi'ne usulüne uygun olarak 16/04/2024 tarihinde tebligat yapıldığı ancak cevap sunulmadığı anlaşılmıştır.
 
 …
@@ -171,6 +183,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## İstanbul BAM 15. HD 2025/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187413400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı şirket arasında ticari ilişki olduğunu davalı tarafın düzenlediği 12.10.2020 tarihli 33.156,23 TL lik faturayı kayıtlarına almadıklarını noter kanalı ile faturayı iade ettiklerini çünkü davalı tarafın fatura içeri ürünleri teslim etmediğini, buna rağmen davalı tarafın cari hesap alacağına istinaden 39.627,55 TL lik İstanbul Anadolu 12. İcra Dairesi ... E. sayılı icra takibi başlattığını yasal süresi içinde takibe itiraz ettiklerini, davalı tarafla aralarında derdest olan bir dava ( İstanbul Anadolu 11.
 
 …
@@ -180,11 +194,15 @@ Dairemizdeki davacı ...Müh.Mim.Dan.Ltd.Şti.tarafından açılan istinaf incel
 
 ## Sakarya BAM 7. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158301900)
+
 …
 
 nedenlerle, davacının davalılardan olan 278.600,00-TL alacağına ilişkin Gebze İcra Dairesi'nin 2021/24585 E. sayılı dosyasına vaki itirazın iptali ile takibin devamına, işbu talepleri kabul edilmediği takdirde davanın alacak davası olarak devamına, dava dışı sigortalıya ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline, alacak likit ve belirlenebilir olduğundan %20'den az olmayan oranda icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 ## İstanbul BAM 9. HD 2025/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164321600)
 
 Müvekkilinin uğradığı zararın, uzman eksper bilirkişi tarafından yapılacak bilirkişi incelemesi sonucu tam ve kesin olarak belirlenebileceğini, huzurdaki davanın açılmış olan icra takibine ilişikli olarak açılmamış, müvekkilinin zararlarının mahkeme huzurunda objektif olarak tespit edilmesi gerektiğinden belirsiz alacak davası olarak açıldığını, müvekkilinin alacağının belirli olsa idi itirazın iptali davasının açılmasının müvekkile %20 icra inkar tazminatı kazandıracağından bahisle yargılama neticesinde müvekkilin daha yüksek bir meblağa ulaşacağının da açık olduğunu ancak müvekkilinin alacağının belirli olmadığından huzurdaki davanın belirsiz alacak davası olarak açıldığını, kusur oranına göre; hasar gören aracın bilirkişi tarafınca araçtaki hasarın durumu, resim, fatura ve dosyada mevcut diğer belgelerin birlikte değerlendirilmesi neticesinde hesaplanan aracın hasar miktarı belirlenerek hesaplanması gerektiğini, müvekkilin uğradığı zararın, uzman eksper bilirkişi tarafından yapılacak bilirkişi incelemesi sonucu tam ve kesin olarak belirlenebileceğini, işbu davanın belirsiz alacak davası olarak usul yönünden bir hukuki engel taşımadığının açıkça ortada olduğunu, Yerel mahkemenin
 verdiği kararın gerçekle ilgisi olmadığı ve hukuk kurallarıyla bağdaşmadığının açık olduğunu, verilen kararın hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda:Açılan davada; HMK'nın 107.maddesine göre belirsiz alacak davası olduğu açıklanarak, fazlaya ilişkin hakları saklı kalmak üzere davacının hasarlı olan aracını kullanamaması nedeniyle kazanç kaybı talep edilmiştir. Yargıtay Hukuk Genel Kurulu'nun 16.04.2019 tarih, 2017/17-1099 E. ve 2019/460 K. sayılı kararında "Somut olay bakımından davacının belirsiz tazminat alacağı davasına konu ettiği, aracında oluşan değer kaybının varlığının ve miktarının belirlenebilmesi ancak yargılama sırasında delilerin toplanıp değerlendirilmesinden yani HMK 107/2 maddesinde belirtildiği gibi tahkikatten sonra mümkün olabilecektir. Bir başka anlatımla değer kaybının miktarının tespiti bilirkişi incelemesini gerektirmektedir.

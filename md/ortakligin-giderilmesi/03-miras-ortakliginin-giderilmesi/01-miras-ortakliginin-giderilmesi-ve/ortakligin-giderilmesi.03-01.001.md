@@ -205,7 +205,7 @@ Tekirdağ 2. Sulh Hukuk Mahkemesi'nce, her ne kadar yetkisizlik kararı veren ma
 
 Dava, taşınır mal üzerindeki ortaklığın giderilmesi istemine ilişkindir.
 
-Mersin 1. Sulh Hukuk Mahkemesince, murisin mernis adresinin; Bayındır Mah. 326 Sk. No:4 İç Kapı No:10 Muratpaşa/ANTALYA olduğu, T.M.K.nun 19. maddesinde tereke ile ilgili taşınır ve taşınmaz mallar ile ilgili olarak açılacak olan paydaşlığın giderilmesi davalarında yetkili mahkemenin, ölen kimsenin son yerleşim yeri mahkemesinin kesin yetki kuralı olduğu, bu yetkinin kamu düzenine ilişkin bulunduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Mersin 1. Sulh Hukuk Mahkemesince, murisin mernis adresinin; ... Muratpaşa/ANTALYA olduğu, T.M.K.nun 19. maddesinde tereke ile ilgili taşınır ve taşınmaz mallar ile ilgili olarak açılacak olan paydaşlığın giderilmesi davalarında yetkili mahkemenin, ölen kimsenin son yerleşim yeri mahkemesinin kesin yetki kuralı olduğu, bu yetkinin kamu düzenine ilişkin bulunduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 8. HD 2021/5478 K.
 

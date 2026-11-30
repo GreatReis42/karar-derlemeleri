@@ -28,17 +28,25 @@ Geçici iş göremezlik zararı Türk Borçlar Kanununda bedensel zararlar başl
 
 ## Yargıtay HGK 2025/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141219500)
+
 Sürekli iş göremezlik oranının tespit edilirken uygulamada yeksenaklığın oluşturulabilmesi amacıyla Yargıtay Özel Dairesinin istikrar kazanmış kararlarında; 11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 ilâ 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ilâ 01.06.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 ilâ 20.02.2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik ve 20.02.2019 tarihinden sonra ise Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik yürürlükte olduğundan kaza tarihinde geçerli mevzuat uyarınca sağlık kurulu raporu düzenlenmesi gerektiği vurgulanmaktadır.
 
 ## Yargıtay HGK 2022/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847085700)
 
 “Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen TBK'nın 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmektedir. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.
 
 ## Yargıtay HGK 2019/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520386400)
+
 Zorunlu mali sorumluluk sigortasının dışında kalan hususların düzenlendiği 92. maddesinde; geçici işgöremezlik ödeneği sigorta kapsamı dışına çıkarılmamış olup, Yargıtay Hukuk Genel Kurulunun 13.10.2010 gün ve 2010/10-500-490 sayılı Kararında da açıkca belirtildiği üzere, zararlandırıcı sigorta olayı sonucu sigortalıya yapılan geçici işgöremezlik ödemelerinin de sorumluluk kapsamı içerisinde değerlendirilmesi gerekmektedir.
 
 ## Yargıtay HGK 2015/1661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114703000)
 
 Daimi maluliyete ilişkin alınacak raporun, Sosyal Sigortalar Sağlık İşlemleri Tüzüğüne uygun olarak düzenlenmesi gerekir. Her ne kadar Adana Adli Tıp Şube Müdürlüğünün 27.01.2011 tarihli raporunda Sosyal Sigortalar Sağlık İşlemleri Tüzüğü hükümlerinin esas alındığı belirtilmiş ise de; tek hekim tarafından hazırlanan bu raporla Osmaniye Devlet Hastanesi raporu arasında açıkça çelişki bulunması karşısında mahkemece yapılacak iş, Adli Tıp Kurumu 3. İhtisas Kurulundan, davacının maluliyet durumuna ilişkin tüzüğe uygun yeni bir rapor alınarak, çelişki giderildikten sonra sonucuna göre karar verilmesi iken, çelişki giderilmeksizin 27.01.2011 tarihli rapora itibar edilerek hüküm kurulması doğru görülmemiştir...)…
 

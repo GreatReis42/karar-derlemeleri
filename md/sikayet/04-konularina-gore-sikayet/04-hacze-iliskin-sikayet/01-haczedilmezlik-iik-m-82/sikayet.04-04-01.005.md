@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2016/7719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193121700)
+
 Mahkemece, ... 18.
 
 …
@@ -32,6 +34,8 @@ Borçlunun meskeniyet iddiası üzerine haczedilen evin borçlunun haline münas
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2016/6622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211280000)
 
 Mahkemece, asıl davada şikayetin kabulü ile hacizlerin fekkine, birleşen davada, konusuz kalan şikayetin esası hakkında hüküm kurulmasına yer olmadığına dair verilen kararın, Yargıtay 8. Hukuk Dairesi'nin 23/01/2014 tarih, 2013/13466 Esas ve 2014/1053 Karar sayılı kararı ile asıl dava yönünden 6487 sayılı Yasa gereği şikayetin reddine, birleşen dava yönünden ise; borçlu vekilinin ileri sürdüğü şikayet nedenleri kapsamında değerlendirme yapılarak sonuca gidilmesi gerektiği gerekçesi ile bozulmasına karar verilmiştir.
 
@@ -45,6 +49,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının
 
 ## Yargıtay 8. HD 2016/5285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181811800)
+
 Somut olayda, takip dayanağı ... Aile Mahkemesi'nin ... tarih ve ... sayılı ilamı ile; TMK'nun 227. maddesi gereğince, ... ... Mahallesi ... ada ... parselde kayıtlı taşınmazın alımı sırasında davacının yaptığı 10.000,00 TL'lik katkı payı alacağının tahsiline karar verildiği, anılan ilamın takibe konu edildiği ve bu taşınmaz kaydı üzerine haciz konulduğu, borçlunun haline münasip evi olduğundan bahisle haczedilmezlik iddiasında bulunması üzerine de, Mahkemece, şikayetin kabulüne karar verildiği anlaşılmaktadır.
 
 Bu durumda, Mahkemece, takip konusu alacağın şikayete konu taşınmazın alımından kaynakladığı, bu nedenle İİK'nun 82/1-12 maddesinin yazılı istisnanın, yani haczedilmezlik iddiasında bulunma hakkının doğmadığı nazara alınarak, şikayetin reddine karar verilmesi yerine, yazılı gerekçe ile şikayetin kabulü yönünde hüküm tesisi isabetsizdir.
@@ -52,6 +58,8 @@ Bu durumda, Mahkemece, takip konusu alacağın şikayete konu taşınmazın alı
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2016/5166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213107400)
 
 İİK'nun 82/1-12. maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı, adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. İİK'nun 82/1-12. maddesi gereği meskeniyet şikayetinde bulunulabilmesi için, borçlunun adına kayıtlı meskende bizzat oturması şart olmadığı gibi, burayı kiraya vermesi dahi bu talepte bulunmasına engel değildir. Ayrıca borçlunun birden çok taşınmazı olması halinde de bunlardan biri hakkında meskeniyet şikâyetinde bulunulabilir.
 
@@ -61,6 +69,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının
 
 ## Yargıtay 12. HD 2016/3963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162630100)
+
 Borçlunun icra mahkemesine başvurusu haczedilmezlik şikayeti olup, şikayet HMK'nun 118. maddesi anlamında bir dava değildir. Bu nedenle şikayet dilekçesinin HMK’nun 119. maddesinde yazılı şartları taşıması zorunlu değildir. Bu itibarla şikayet konusu icra dosyasının yanlış gösterilmesi veya hiç bildirilmemiş olmasının sonuca etkisi yoktur. Mahkemece şikayetçiye, doğru dosya numarasını bildirmek üzere süre verilip, asıl şikayet konusu dosya incelenerek sonucuna göre karar verilmesi gerekir.
 
 O halde mahkemece, şikayet konusu icra dosyası getirtilip, işin esasının incelenmesi gerekirken, taraflarla ilgisi olmayan yanlış icra dosyası incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
@@ -69,6 +79,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 8. HD 2016/3555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172358300)
+
 Mahkemece; somut herhangi bir şikayetin bulunmadığı, icra dosyasındaki tüm hacizlerin fekkine karar verildiği, taleplerin konusunun kalmadığı gerekçesiyle, şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 İcra Mahkemesi'nce bozma ilamına uyulmasına rağmen, İSKİ mallarının 2560 sayılı Yasa'nın 27. maddesi, 1580 sayılı Yasa'nın 19/7. maddesi ve İİK'nun 82. maddesi kapsamında haczedilmezlik şikayetinin esasının incelenmesi, bu hususta bankalardaki hesapların niteliği denetlenmeden, eksik inceleme ile karar verilmesi doğru değildir. Mahkeme gerekçesinde yer verilen dosyadaki hacizlerin kalkmış olması da haczedilmezlik şikayetinin esasının incelemesine engel değildir. Banka hesapları üzerinde inceleme yapılarak sonucuna göre karar verilmesi için mahkeme kararının yeniden bozulması yoluna gidilmiştir.
@@ -76,6 +88,8 @@ Mahkemece; somut herhangi bir şikayetin bulunmadığı, icra dosyasındaki tüm
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine …
 
 ## Yargıtay 12. HD 2016/3496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217322500)
 
 Borçlunun başvurusu, İİK'nun 82/1-4. maddesine dayalı haczedilmezlik şikayetidir. İİK'nun bu maddesinde yer alan haczedilmezlik şikayeti, İİK'nun 16/1. maddesi kapsamında yedi günlük süreye tabidir. Bu süre öğrenme tarihinden başlar. İİK'nun 19/2. maddesine göre bir müddetin sonuncu günü resmi bir tatil gününe rastlarsa, müddet tatili takibeden günde biter. Aynı maddenin 3. fıkrası uyarınca müddet, son günün tatil saatinde bitmiş sayılır.
 
@@ -87,6 +101,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2016/2980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217275800)
+
 İİK'nun 82/son maddesi, “İcra memuru, haczi talep edilen mal veya hakların haczinin caiz olup olmadığını değerlendirir ve talebin kabulüne veya reddine karar verir” şeklinde düzenlenmiş olup bu maddeye göre icra müdürünün konulmuş bir haczin kaldırılmasına karar verme yetkisi olmayıp bu yetki haczi yapan icra müdürlüğünün bağlı olduğu icra mahkemesindedir.
 
 …
@@ -95,6 +111,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2016/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159882800)
+
 Somut olayda; borçlunun icra mahkemesine başvurusundan, 50,00 TL gider avansını yatırdığı, mahkemece keşif ve bilirkişi incelemesi için 750,00 TL eksik gider avansının iki haftalık kesin sürede yatırması için borçluya muhtıra tebliğ edildiği görülmüştür. Mahkemece istenen bu miktar HMK'nun 324. maddesi kapsamında delil ikame avansı niteliğinde olup, bu avansın sürede yatırılmamasının hukuki sonucu, delile dayanan tarafın delilden vazgeçmiş sayılmasıdır. Mahkemece istenen masrafın gider avansı olarak adlandırılması, onun delil avansı olduğu gerçeğini değiştirmez.
 
 Buna göre borçlu, verilen kesin sürede istenen delil avansını yatırmadığından keşif ve bilirkişi incelemesi delilinden vazgeçmiş sayılır. İİK'nun 82/1-12. maddesine dayalı haczedilmezlik şikayetinin keşif ve bilirkişi incelemesi yapılmaksızın sonuçlandırılması mümkün olmadığından mahkemece ispat edilemeyen şikayetin esastan reddine karar verilmesi gerekirken delil ikamesi avansının gider avansı olarak nitelendirilip usulden ret kararı verilmesi doğru değil ise de sonuçta istem reddedildiğinden sonucu doğru kararın onanması gerekmiştir.
@@ -102,6 +120,8 @@ Buna göre borçlu, verilen kesin sürede istenen delil avansını yatırmadığ
 SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2016/91 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159670400)
 
 İİK.nun 82/1-12 maddesinde yer alan meskeniyet iddiasına dayalı haczedilmezlik şikayeti, İİK.nun 16/1.maddesi uyarınca 7 günlük süreye tabidir. Bu süre haczin öğrenilmesi tarihinden itibaren başlar.
 
@@ -113,11 +133,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/32840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176259300)
+
 Bu durumda mahkemece, yukarıda açıklanan yasa maddeleri ve ilkeler ışığında, dokuma taraklarının haczinin gerçekleştirildiği fabrikada keşif ve bilirkişi incelemesi yapılmak suretiyle, haczedilmezlik şikayetine konu dokuma taraklarının teferruat niteliğinde olup olmadığının tespiti ile sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/30715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181128800)
 
 İcra mahkemesi kararlarının icrası için kesinleşmesi gerekmez. Haczin kaldırılmasından sonra, şartların değişmiş olduğu iddiası ile aynı mal hakkında yeniden haciz talebinde bulunulması durumunda, İİK'nun 82/son maddesi uyarınca icra müdürlüğünün bu iddiayı değerlendirerek haciz talebi hakkında bir karar vermesi gerekir. İcra müdürlüğünün bu konuda vereceği kararın tarafların şikayeti halinde denetleneceği tabiidir.
 
@@ -127,6 +151,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/29834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404704900)
+
 Borçlunun şikayet yoluyla icra mahkemesine başvurarak, ... ili ... ilçesi ... mahallesi 1226 ada 1 parsel D Blok 4 nolu bağımsız bölümün haline münasip meskeni olduğunu ileri sürerek taşınmaz üzerine konulan haczin kaldırılmasını talep ettiği, mahkemece, şikayetin kısmen kabulüne ve satış bedelinden 110.000 TL'nin haline münasip ev alabilmesi için borçluya verilmesine karar verildiği anlaşılmaktadır.İİK'nun 82. maddesinin 1.fıkrasının 12.bendinde yer alan haczedilmezlik şikayeti, İİK'nun 16/1.maddesi uyarınca 7 günlük süreye tabidir. Bu süre 103 tebliğiyle veya haczi öğrenme tarihinden başlar.Somut olayda, haczedilmezlik şikayetine konu olan taşınmaz üzerine 19.09.2013 tarihinde haciz konulduğu, 06.12.2013 tarihinde 103 davetiyesinin düzenlenerek borçluya tebliğe çıkartıldığı, takip dosyası içerisinde 103 davetiyesinin tebliğine dair tebligat mazbatası bulunmasa da, ... PTT ... Müdürlüğü'nün 10.04.2014 tarih ve 78383032-010-679 sayılı yazısına göre, borçlu adına çıkartılan 103 davetiyesinin 24.12.2013 tarihinde Tebligat Kanunu'nun 21. maddesine göre tebliğ edildiği ve tebliğ mazbatasının 25.12.2013 tarihli liste ile gönderildiği belirtilmektedir.
 
 …
@@ -135,11 +161,15 @@ O halde mahkemece şikayetin süre aşımından reddine karar verilmesi gerekirk
 
 ## Yargıtay 12. HD 2015/29523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403890500)
+
 Alacaklı tarafından başlatılan genel haciz yolu ile ilamsız takipte borçlu adına kayıtlı taşınmaza haciz konulduğu, borçlunun icra mahkemesine başvurusunda kıymet takdir raporunun usulsüz tebliğ edildiğini, öğrenme tarihinin 31/12/2014 tarihi olduğunu belirterek haczedilen taşınmaza yönelik meskeniyet şikayetinde bulunduğu, mahkemece tebligatların usulüne uygun olduğu gerekçesi ile şikayetin süre aşımı nedeni ile reddine karar verildiği görülmektedir.İİK.nun 82. maddesinin 1. fıkrasının 12. bendinde yer alan, haline münasip evin haczedilmezliği şikayeti, İİK.nun 16/1. maddesi uyarınca 7 günlük süreye tabidir.
 Bu süre öğrenme tarihinden başlar.Haciz tarihinden sonra borçluya çıkartılan kıymet takdiri raporunun tebliğine ilişkin 03.09.2014 tarihli tebligat mazbatasında; adreste kimse bulunmaması üzerine komşudan sorulduğu, verilen sözlü beyanda muhatabın işe gittiğinin belirtilmesi üzerine mahalle muhtarı ...'a teslim edilerek 2 nolu haber kağıdının kapıya yağıştırıldığı, en yakın komşusu ...'e haber verildiği şerhi yer almaktadır.Söz konusu tebligatta, muhatabın adreste bulunmadığını işte olduğunu beyan eden komşunun ismi belirtilmeden, imzası alınmadığı gibi imzadan imtina durumu da saptanmamıştır. Bu hali ile tebliğ işlemi 7201 Sayılı Tebligat Kanunu'nun 21/1 ve 23/7. maddeleri ile Tebligat Yönetmeliğinin 30 ve 35. maddeleri hükümlerine uygun yapılmamış olmakla usulsüzdür.O halde mahkemece Tebligat Kanunu'nun 32. maddesi uyarınca borçlunun usulsüz tebliği öğrendiği tarihin tebliğ tarihi olduğuna karar verildikten sonra, bu durumda da şikayetin İİK'nun 16/1. maddesinde öngörülen (7) günlük yasal sürede olduğunun kabulü ile işin esasının incelenmesi gerekirken, tebligat usulüne uygun kabul edilerek istemin süresinde olmadığından reddi isabetsizdir.SONUÇ :
 Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/29447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404077500)
 
 İİK'nun 82. maddesinin 1. fıkrasının 12. bendinde yer alan haczedilmezlik şikayeti, İİK'nun 16/1. maddesi uyarınca 7 günlük süreye tabidir. Bu süre öğrenme tarihinden başlar. Somut olayda, borçlunun meskeniyet şikayetine konu ettiği taşınmaza 20.01.2014 tarihinde haciz konulduğu, borçlunun 22.01.2014 tarihinde... 9. İcra Hukuk Mahkemesi'nin 2014/104 Esas sayılı dosyasında borca itirazını ileri sürerek takibin iptalini talep ettiği görülmektedir. Takibin iptali talebi ile borçlunun icra takibinden, icra takip dosyası içindeki belgelerden ve şikayet konusu hacizden en geç bu tarihte haberdar olup, 14.04.2014 tarihinde icra mahkemesine başvurusunun 7 günlük süreden sonra olduğunun kabulü gerekir.
 
@@ -148,6 +178,8 @@ O halde mahkemece, şikayetin süre aşımından reddi gerekirken, esasının in
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/29202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405077900)
 
 Borçlu belediyenin icra mahkemesine başvurusunda haczedilen hesabın maaş ve ödemeler hesabı olup, hesapta bulunan paraların kamu hizmetine tahsisli olduğu nedeniyle Ziraat Bankası ... Şubesinde bulunan hesaplarına konulan haczin kaldırılmasını istediği, mahkemece 5393 Sayılı Yasa’nın 15. maddesine 6552 Sayılı Yasanın 121. maddesi ile eklenen son fıkra ve geçici 8.maddeye dayalı olarak şikayetin kabulüne karar verildiği anlaşılmıştır.29116 sayılı Resmi Gazete'de yayımlanarak 11.09.2014 tarihinde yürürlüğe giren 6552 sayılı Yasanın 121. maddesi ile 5393 sayılı Belediye Kanunu'nun 15. maddesine eklenen son fıkra uyarınca icra dairesince önce belediyeden borca yeter miktarda haczedilebilecek mal göstermesinin istenmesi, on gün içinde yeterli mal beyan edilmemesi halinde, alacak miktarını aşmayacak veya kamu hizmetlerini aksatmayacak şekilde haciz işlemlerinin yapılması gerekir.
 
@@ -164,10 +196,14 @@ belediyenin, iddiasını ispat imkanını kendisinin kaldırdığının kabulü 
 
 ## Yargıtay 12. HD 2015/28204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402489200)
+
 Alacaklı tarafından başlatılan ilamsız takipte, borçluya ait taşınmazın alacağa mahsuben alacaklıya ihale olunarak ihalenin kesinleştiği, ... 8. İcra Hukuk Mahkemesinde görülen meskeniyet şikayetinde ise mahkemenin “...haczedilmezlik şikayetinin reddine evin değerinin 150.000 TL olduğu anlaşıldığından mecurun satışından elde edilecek paradan bu miktarın davacıya verilmesine” karar verildiği, borçlu vekilinin ihale alıcısına 150.000,00 TL bedelin dosyaya yatırılması için muhtıra gönderilmesini talep ettiği, müdürlükçe meskeniyet iddiasına ilişkin kararın ise kesinleşmediği belirtilerek, talebin reddine karar verildiği, borçlunun şikayeti üzerine mahkemece, şikayetin kabulü ile icra müdürlüğü işleminin iptaline karar verildiği anlaşılmaktadır. ...8. İcra Hukuk Mahkemesinin 2012/932 Esas 2014/1018 Karar sayılı ilamında “Davacının haczedilmezlik şikayetinin reddine, dava konusu mahcuzun değerinin borçlunun ihtiyacına cevap verecek bir evin değerinden fazla olduğu ihtiyacını ihtiyacını karşılayacak evin değerinin 150.000,00 TL olduğu anlaşılmakla mecurun satışından elde edilecek paradan bu miktarın davacıya verilmesine” karar verildiği kararın henüz kesinleşmediği görülmektedir.
 Meskeniyet şikayetine konu taşınmazın ihalesi ise kesinleşmiştir. Alacaklıya 150.000,00 TL'nin dosyaya yatırılması hususunda muhtıra gönderilmesi için mahkeme kararının kesinleşmesi gerekir. ...8. İcra Hukuk Mahkemesinin meskeniyet şikayeti üzerine verdiği karar kesinleşmeden muhtıra çıkartılamaz.O halde icra müdürlüğünün talebin reddine ilişkin kararı usul ve yasaya uygun olup mahkemece şikayetin reddine karar verilmesi gerekirken kabulüne karar verilmesi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/26441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400805100)
 
 Sair temyiz itirazları yerinde değil ise de;Şikayetçi icra mahkemesine süresinde yaptığı başvuruda; kuaför-güzellik salonu işlettiğini, mesleğini icra ettiği işyerinde mesleki faaliyetini etkileyecek şekilde 5 adet bayan tarama koltuğu olarak tabir edilen siyah renkli döner koltuk, 1 adet pedikür spa olarak adlandırılan beyaz renkte koltuk ile split klimanın haczedildiğini ileri sürerek haczedilmezlik şikayetinde bulunduğu, mahkemece, şikayetin reddine karar verildiği anlaşılmıştır. İİK'nun 82/4. maddesi gereğince, borçlunun sanat ve mesleği için lüzumlu olan alet ve edevatı haczedilemez. Borçlunun mesleğini icra etme kabiliyetinin korunmaya değer olduğu, bu koruma kapsamında, aile bireylerinin meslek icra etme kabiliyetlerinin de himaye edilmesi gerektiği benimsenmektedir. Bununla birlikte en çok duraksama meydana getiren husus da, mesleki eşya ve araçlardan ne anlaşılması gerektiğidir. Bunun için haciz sırasında borçlunun o meslek ve sanatını icra etmesi ve kendisinin ve ailesinin geçimini, icra ettiği bu meslek ve sanatından temin etmesi gereklidir.
 
@@ -178,6 +214,8 @@ Buna göre, borçlunun yaptığı işte onun kişisel çalışması ve faaliyeti
 
 ## Yargıtay 12. HD 2015/22346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175726700)
+
 Öte yandan, borçlunun daha önce ipotek koydurduğu taşınmazı hakkında, sonradan haczedilmezlik şikayetinde bulunabilmesi için ipoteğin mesken kredisi, esnaf kredisi, zirai kredi gibi zorunlu olarak kurulmuş ipoteklerden olması gerekir. Bunun dışında, borçlunun serbest iradesi ile kurduğu ipotekler, daha sonra bu yerle ilgili olarak haczedilmezlik iddiasında bulunulmasını engeller.
 
 …
@@ -185,6 +223,8 @@ Buna göre, borçlunun yaptığı işte onun kişisel çalışması ve faaliyeti
 SONUÇ : Alacaklı ve borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2015/21025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140396000)
 
 Mahkemece dosya bilirkişiye tevdi edilmiş, hükme esas alınan bilirkişi raporuna göre, borçlu idarenin Vakıflar Bankası Tunalı Hilmi Şubesi'ndeki TR... 557049 nolu hesabın yapı denetim fonu hesabı, TR ...
 
@@ -196,6 +236,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme kar
 
 ## Yargıtay 12. HD 2015/20862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172520700)
+
 İİK'nun 82. maddesinin birinci fıkrasının 12. bendine dayalı meskeniyet şikayeti, İİK.'nun 16/1.maddesi uyarınca yedi günlük süreye tâbidir. Bu süre, öğrenme tarihinden itibaren işlemeye başlar. Öte yandan, önceki haciz üzerine meskeniyet şikayetinde bulunulmamış olması, yapılan yeni haciz nedeniyle haczedilmezlik şikayetinde bulunulmasına ve bu şikayetin incelenmesine engel değildir. Zira, borçlunun şikayet hakkı her haciz nedeniyle yeniden doğar.
 
 …
@@ -203,6 +245,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme kar
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2015/19145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130795400)
 
 Bu ilke ışığında dava dilekçesi içeriğindeki anlatımdan ve talep sonucundan uyuşmazlığın, 3. kişinin İİK'nun 96. vd. maddelerine dayalı olarak açtığı istihkak davası ile, İİK'nun 82. maddesine dayalı şikayet talebi olduğunun kabulü gerekir.
 
@@ -214,6 +258,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı üçüncü kişi vekilinin temy
 …
 
 ## Yargıtay 12. HD 2015/18953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170808300)
 
 Buna göre haczedilen banka hesapları, araçlar ve taşınmazların fiilen kamu hizmetinde kullanıldığı nedeniyle, 5393 sayılı yasanın değişiklikten önceki 15/son maddesine dayalı olarak yapılan haczedilmezlik şikayetinin yargılaması sırasında, borçlu, 6552 sayılı Yasa'nın 123.maddesi ile 5393 sayılı Yasaya eklenen Geçici 8. maddesine dayalı olarak doğrudan icra mahkemesinden haczin kaldırılmasını isteyemeyeceği gibi, mahkemece de anılan hüküm re’sen nazara alınarak doğrudan uygulama yapılamaz. Zira 6552 sayılı Kanun ile getirilen bu hükümlerin birinci derece muhatabı ve uygulayıcısı, icra müdürlüğüdür.
 

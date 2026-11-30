@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/1568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946055100)
+
 Meydana gelen kazada bedeni bir hasar meydana gelmediği, davalı sigortalı tarafından tedavi ve yardım amaçlı sağlık kuruluşuna yapılan bir başvuru bulunmadığı, poliçe genel şartları gereğince sigortalıya rücu etme hakları doğmasına rağmen davanın reddine karar verilmesinin hatalı olduğu, yeni dönem sigorta poliçe şartları gereğince, olay yeri terk dışında sürücünün ehliyetsiz olduğu veya alkollü olduğuna ilişkin ispat yükümlülüklerinin bulunmadığının mahkemece gözardı edildiği, aksine olay yerinin terkine ilişkin haklı sebep gösterme ve bunu ispat yükünün davalı sigortalıya ait olduğu, olay yerini haklı bir sebep olmaksızın terk etmiş olan sürücünün bu eyleminin açıkça ehliyetsizliği veya alkollü bulunma gibi tespitleri imkansızlaştırma çabası olduğu halde ispat yükünün sigorta şirketine yükletilmesinin hatalı olduğu, hususlarına ilişkindir. Dava, dava dışı üçüncü kişilere ödeme yapan davacı ZMMS poliçesini düzenleyen sigorta şirketi tarafından, ödediği tazminatın rücuen tahsili için sigortalısı davalı hakkında başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 Öncelikle belirtilmelidir ki, görülmekte olan davada taraflar arasındaki uyuşmazlık, ZMM sigortalı araç sürücüsünün kazadan sonra olay yerini terk etmesinin haklı sebebe dayanıp dayanmadığı ve kaza yerinin terki nedeniyle kazada oluşan hasarın poliçe teminatı kapsamında olup olmadığı noktasında toplanmaktadır. Bilindiği üzere sigortacı, 2918 sayılı Karayolları Trafik Kanunu'nun 95/2.maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın B-4.maddesi uyarınca; tazminat yükümlüğünün azaltılmasına ve kaldırılmasına ilişkin halleri 3.kişilere karşı ileri süremeyeceğinden, zarar görene ödeme yaptıktan sonra sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre tazminatın kaldırılmasını ve indirilmesini sağlayabileceği oranda kendi sigorta ettirenine rücu edebilecektir.
 
@@ -30,6 +32,8 @@ Meydana gelen kazada bedeni bir hasar meydana gelmediği, davalı sigortalı tar
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına yönelik olarak davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 43. HD 2023/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967727500)
 
 Bilirkişi şirket kayıtları üzeride yaptığı incelemede, şirketin ortaklarının şirketten değişik miktarlarda para çektiklerini, bilahare bunların çıkarılan vergi affından faydalanılarak kanunen kabul edilmeyen gider olarak kaydedilerek şirket zararının artırıldığı, davacının şirketten çektiği bir kısım paraları davalıya gönderdiği anlaşılmaktadır. İtirazın iptali davası takiple sıkı sıkıya bağlı olup davacı tarafın cari hesap alacağına istinaden 600.345.00 TL para gönderildiği ve geri ödenmesi talebiyle icra takibi başlatılmıştır. Türk Medeni Kanunu’nun 6. Maddesi; “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür” hükmünü içermektedir. Yine HMK’nın 190/1. maddesine göre ise, ispat yükü, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Öte yandan ispat yüküyle ilgili kanunda açık bir hüküm bulunması halinde öncelikle ona bakılmalıdır.
 Dosyada toplanan deliller ve bilirkişi raporu ile davacı ...'a ait banka hareketlerinin incelemesinde davacının 17.01.2011 ile 02.12.2014 tarihleri arasında davalının banka hesabı ve kredi kartlarına 1.595.270,08 TL'nin gönderdiği, bu tutarın 1.360.143,18 TL'sinin aynı tarihlerde tarafların ortağı olduğu ... A.Ş. hesaplarından davacı ...'ın banka hesaplarına gönderildiği, kalan 235.126,90 TL'nin ise tarafların ortağı olduğu şirket kayıtlarında herhangi bir eşleştirmesinin yapılmadığı, davacının gerçekleştirdiği banka işlem açıklamalarının dikkate alınması neticesinde, "Hesaba Havale" açıklaması ile 576.994,60 TL, "İş avansı" açıklaması ile 537.330,00 TL, "... Kredi Kartları" açıklaması ile 378.917,60 TL, "..." açıklaması ile 89.707,88 TL ve diğer işlem açıklamaları ile 12.320,00 TL olmak üzere davacının şahsi banka hesabından davalı banka hesabına toplamda 1.595.270,08 TL gönderildiği' belirlenmiştir. Kural olarak havale bir ödeme aracıdır. Havale belgesinde paranın ne için gönderildiğinin belirtilmesi gerekir. Eğer böyle bir belirleme yok ise havalenin bir borcun ödenmesi amacıyla gönderildiğinin karine olarak kabul edilir.
@@ -42,6 +46,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Taraf vekillerinin is
 
 ## İstanbul BAM 44. HD 2023/1045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946393500)
+
 Davanın konusu İİK 67. maddeye göre açılan itirazın iptali davasıdır. İstanbul ... İcra Müdürlüğünün ...
 E. sayılı dosyasında alacaklı tarafından borçlu aleyhine faturalar ve cari hesap bakiye alacağına istinaden ilamsız icra takibi başlatıldığı, ödeme emrinin borçluya tebliğ edildiği, yasal süresi içinde cari hesap bakiyeleri 2.296,53 TL'nin 18.08.2016 tarihinde ödendiği, bugün itibariyle alacaklı tarafa herhangi bir borçlarının bulunmadığı belirterek borca, faize ve faiz oranına itiraz etmiştir.Mahkemece bilirkişi incelemesi yaptırıldığı, bilirkişiye ait raporda davacının defterlerinin 6102 sayılı TTK hükümlerine göre usulüne uygun olarak tutulduğu, komisyon geliri ile ilgili 2014 yılında davacı tarafından davalı tarafa daha önceden de başka bir faturanın düzenlenmiş olduğu, taraflar arasında komisyon geliri yönünden teamülün oluştuğunu, Ek raporda ise, davalı tarafından davacıya gönderilen e-mail ile bakiyede mutabık olmadıkları takibe konu iki adet faturayı kabul etmediklerinin belirtildiği davacının takip konusu faturaların içeriği hizmeti davalı tarafa verdiğinin ispat için yeterli delil bulunmadığını belirtmiştir.Mahkeme 23.10.2018 tarihli ara kararı ile, Davacı vekiline takibe dayanak ettikleri 8.373,58-TL mikarlı yani aynı miktarlı 2 adet fırın komisyon geliri tahakkuku ve
 tedarikçilere fatura edilecek harcamalar olarak düzenlenmiş faturaların açıklanması, satışın kime ve nasıl ve kim tarafından yapıldığı hususlarında beyan ve belgelerini ibraz için 2 hafta kesin süre verilmesine, kesin sürede sunulacak beyan ve belgelerin davalı vekiline de tebliğine, karar verildiği davacı vekili tarafından ara kararın yerine getirilemediği ve gerekçe olarak, Davacı müvekkil tarafından taraflar arasındaki faturalara konu malların spesifik olarak ne zaman ve kime satıldığının tespiti mümkün olmadığından ara karar gereği detaylı açıklama yapılamadığı, fakat alacağın ve varlığının bilirkişice tespit edildiğini belirtmiştir.Davalı tarafça faturalara itiraz edildiği gibi, bakiye borç miktarı konusunda da mutabık olmadıkları, 2.296,53 TL üzeri borç miktarını kabul etmediklerini bildirdiği, bu durumda ispat yükü davacıda olup, davacının yapmış olduğu faturaya konu hizmeti ispatla yükümlü olduğu, mahkemece alınan ek raporda; fatura içeriğinin ispatlanamadığı belirtilmiş mahkemece davacı vekiline verilen kesin süre içinde de faturalara ilişkin açıklama ve belgelerin ibraz edilmediği davacı tarafından da beyanında taraflar arasındaki faturalara konu malların spesifik olarak
@@ -51,6 +57,8 @@ ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 13. Asliye Ticaret Mahkemesi'nin 14/05/2019 tarih ve 2017/690 E., 2019/437 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958223000)
 
 Davalı vekili cevap dilekçesi ile, usule ilişkin olarak HMK 114/1-h,ı maddeleri uyarınca dava şartları arasında derdestlik itirazı yer aldığını, aynı icra dosyası ile ilgili mahkememizin ... Esas ...
 
@@ -68,6 +76,8 @@ Dava hukuki niteliği itibarıyla "Menfi Tespit " talebine ilişkindir.
 
 ## İstanbul BAM 4. HD 2023/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878490700)
+
 Dava; davacı şirketin, davalının yapmış olduğu kazı çalışmasında tesislerine hasar verdiği iddasıyla hasar onarım bedelini icra takibine koyması nedeniyle davalı şirketin icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -81,6 +91,8 @@ Esas sayılı dosyalar yönünden 6100 Sayılı HMK'nın 341/2., 346/1. ve 352/1
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 2021/39 Esas ve 2022/269 Karar sayılı kararına yönelik taraf vekilleri tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2023/966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923026200)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalıdan 15.949,10 TL alacağının tahsili için Erzurum ... İcra Müdürlüğünün 2013/....esas sayılı dosyasında icra takibi başlattığını, davalının borcu olmadığını beyan ederek , icra takibine itirazda bulunduğunu ve takibin durdurulmasına karar verildiğini , davalı tarafından ödendiği iddia edilen borca ilişkin belge ibraz edilmediğini belirterek davalının Erzurum .... İcra Müdürlüğünün 2013/....esas sayılı dosyasında icra takibine yapmış olduğu itirazın iptltain , borçlu aleyhine %20 oranında icra inkar tazminatına hükmedilmesine, yargılama giderlerinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -102,6 +114,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gere�
 
 ## İstanbul BAM 17. HD 2023/962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944294200)
+
 …
 
 :Mahkeme kararının davacıya 20/11/2019, davalıya 22/11/2019 tarihinde tebliğ edildiği, istinafın yasal 2 haftalık süre içerisinde yapıldığı, harcın tamamlandığı anlaşılmıştır.Dava, Finansal Danışmanlık ve Yetkilendirme sözleşmesine dayalı başarı primi alacağının tahsili istemi ile başlatılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, davalı hükmü istinaf etmiştir. 2004 sayılı İİK’nın 67/1. fıkrası gereğince takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. İstanbul Anadolu ...İcra Müdürlüğü'nün ... dosyası ile başlatılan 07/07/2014 harç tarihli icra takibinde, alacaklısının ... Şti, borçlusunun ... Şti olduğu, borcun sebebinin " 36.751,00-USD (2.094.00USD ... Bankası gayri nakit kredi ve 36 ay vadeli 263.766,00 Euro ...
@@ -117,6 +131,8 @@ olması gerektiği, tarafların ticari defter ve kayıtlarını inceleyen bilirk
 
 ## İstanbul BAM 15. HD 2023/928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935698300)
+
 Kesin hesabı " nın da dava dosyasına 16/10/2017 tarihinde sunulduğunu,davacı tarafın dosyaya sunduğu faturalar toplamının 116.000 + KDV, kesin hesap hakedişi sonucu kesilmesi gereken fatura toplamının 47.735,28 + KDV, böylece taraflarının davacıya keseceği iade faturasının = 68.264,72 + KDV olacağını belirterek yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur. Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı taşeron, davalı ise yüklenicidir. Davalı yüklenici ile dava dışı asıl iş sahibi ... Adi Ortaklığı arasında 3.
 Boğaz Köprüsü ve Kuzey Marmara Otoyolu Projesi kapsamında atık su ve içme suyu hattının yapımı için hafriyat, boru döşeme ve bağlantı işlerinin yapımı işine ilişkin sözleşme imzalandığı, yanlar arasında da alt yapı işlerinin davalı yanca yapılması konusunda anlaşma yapıldığı anlaşılmaktadır.Davacı iş bedelinin 136.880,00 TL olduğunu, 59.880,00 TL dışındaki iş bedelinin ödendiğini, ödenmeyen 59.880,00 TL'nin tahsili için icra takibi yapıldığını, davalının itirazında haksız olduğunu ileri sürmüş, davalı ise davacı yana mazot verdiğini, asıl iş sahibi tarafından kesilen cezaların ve personel yemekleri gibi giderlerin davacı yanca ödenmesi gerektiğini savunmuştur. Davacı taşeron tarafından davalı yüklenici hakkında 30/09/2015 tarihli 26.500,00 TL bedelli, 25/10/2015 tarihli 23.600,00 TL bedelli, 24/11/2015 tarihli 47.200,00 TL bedelli, 01/01/2016 tarihli 28.320,00 TL bedelli, 28/08/2015 tarihli 14.160,00 TL bedelli 5 adet faturaya istinaden Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyasından 59.880,00 TL alacağın tahsili için 20/06/2015 tarihinde ilamsız takip yapıldığı, davalının yetki itirazında bulunması üzerine dosyanın İstanbul Anadolu .... İcra Müdürlüğü’nün ...
 Esas sayılı dosyasından devam edildiği, davalının borca ve takibe itirazı üzerine takibin durdurulduğu anlaşılmaktadır.
@@ -129,6 +145,8 @@ Karşılıklı edimleri içeren eser sözleşmelerinde yüklenicinin görevi ese
 
 ## İstanbul BAM 18. HD 2023/925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892541400)
+
 Otel'inde yapılacak organizasyon için hizmet sözleşmesi gereğince düzenlenen faturaya ilişkin İstanbul ... İcra Müdürlüğü’nün ... Esas sayılı dosyasına yapılan takibe ilişkin itirazın iptali davasıdır. Taraflar arasındaki hizmet sözleşmesine göre, davalıya ait toplantı ve 50 oda dört gecelik konaklama yani 200 geceleme üzerinden toplam 259.358,80 TL bedel karşılığında organizasyon düzenlenmesi konusunda anlaştıkları, davalı tarafından sözleşme bedeli ve ek hizmet bedeli olarak 25.279,14 TL ödeme yapıldıktan sonra, davacı tarafından 31/01/2014 tarihinde gönderilen ek hizmet bedeli talebine ilişkin faturaya davalı tarafından Beyoğlu ... Noterliği'nin ... yevmiye no'lu ihtarnamesi ile itiraz edildiği, fatura bedelinin tahsiline ilişkin İstanbul ... icra Müdürlüğü’nün ... esas sayılı dosyasının vaki itirazın iptali davasıdır. Taraflar arasında ihtilaf konusu, hizmet alım sözleşmesi kapsamı dışında davacının düzenlediği faturanın ödenip ödenmeyeceğine ilişkindir.
 6102 sayılı kanunun 21. maddesinde "1) Ticari işletmesi bağlamında bir mal satmış, üretmiş, bir iş görmüş veya bir menfaat sağlamış olan tacirden, diğer taraf, kendisine bir fatura verilmesini ve bedeli ödenmiş ise bunun da faturada gösterilmesini isteyebilir. (2) Bir fatura alan kişi aldığı tarihten itibaren sekiz gün içinde, faturanın içeriği hakkında bir itirazda bulunmamışsa bu içeriği kabul etmiş sayılır." hükmü düzenlenmiştir. Faturayı alan kişi 8 gün içerisinde faturanın kendisine ya da fatura içeriğine itiraz etme hakkına sahiptir. Faturayı alan kişi bu itirazı gerçekleştirmişse bu takdirde ispat yükü fatura düzenleyen tacire geçerek, düzenleyenin faturanın sözleşme koşullarına göre düzenlediğini ispat etmesi gerekecektir. Faturayı alan kişi 8 günlük süre içerisinde faturaya itiraz etmemişse kanun hükmünde faturayı alan kişinin fatura içeriğini kabul etmiş sayılacağı belirtildiğinden bu durum düzenleyen lehine karine teşkil edecektir. Ancak bu karine aksi ispat edilebilir bir nitelikte olup, fatura içeriğinin mutlak kabul edildiği olarak adlandırılmamalıdır.
 
@@ -136,6 +154,8 @@ Faturayı alan kişi süresi içerisinde faturaya itiraz etmemişse mahkemede fa
 Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler doğrultusunda davacının istinaf başvurusunun HMK m.353/1-b-1 uyarınca oybirliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2023/881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937113700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; dosya içinde bulunan gümrük kayıtları gümrük beyannamesi, gümrük evrakları, hamule senetleri, imha kararı, Gıda Tarım ve Hayvancılık İl Müdürlüğü'nün uygunsuzluk yazısı, ithalat faturası ve diğer belgeler de incelenmek sureti ile düzenlenen 17/10/2018 tarihli bilirkişi ek raporunda taşınan malın, satıcısı dava dışı ...
 

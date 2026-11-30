@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/2323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805369100)
+
 Davacı ... vekili İzmir 8. Asliye Ticaret Mahkemesinin 2012/450 Esas sayılı dosyasında müvekkilinin davalı banka ile dava dışı ... arasında yapılan Genel Kredi Sözleşmesinin teminatı olarak taşınmazı üzerinde davalı banka lehine ipotek tesis edildiğini, davalı bankanın müvekkili aleyhine İzmir 1. İcra Müdürlüğü'nün 2009/18938 sayılı dosyasında ipoteğin paraya çevrilmesi yoluyla icra takibi yaptığını ileri sürerek icra takibinden dolayı davalıya borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenlerle davacı-birleştiri
 
 ## Yargıtay 12. HD 2012/23296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55655800)
+
 İpotek veren N....A... mirasçıları A.....A.......ve R.....A.......vekili icra mahkemesine başvurusunda; ipotek akit tablosunun kayıtsız şartsız bir para borcu ikrarını içermediği için ilamlı takip yapılamayacağını, borçlu olmadıklarına ilişkin menfi tespit davası açacaklarını, takibin ilamsız takip olması gerektiğini ileri sürerek ödeme emrinin iptalini ve takibin durdurulmasını istemiş, mahkemece, borçlu şirket lehine verilmiş bir ipotek söz konusu olmadığından mirasçılar aleyhine takip yapılamayacağı gerekçesiyle takibin iptaline karar verilmiştir.
 
 …
@@ -43,6 +47,8 @@ SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenlerle davacı-birleştiri
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2012/18037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820551700)
 
 Davalı ... vekili ile davalı banka vekili ayrı ayrı davanın reddini istemişlerdir.
 
@@ -53,6 +59,8 @@ Dava ipotekli takip nedeniyle menfi tespit talebine ilişkindir. Menfi tespit da
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/13239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062426900)
 
 Davacı-karşı davalı vekili, müvekkili şirket ile davalı şirket arasında akdedilen 28.11.2002 tarihli bayilik sözleşmesinin davalı şirketçe haksız olarak 20.01.2004 tarihinde feshedildiğini, müvekkilinin davalı şirkete borcu kalmadığı halde önce Alpsan Ltd.Şti. adına sonradan da Alpsan A.Ş. adına verilen 6 araç üzerindeki rehnin ihtarlarına rağmen kaldırılmadığını, davalı şirkete boş ve güvence olarak verilen çekin iade edilmediğini ileri sürerek, davacının davalı şirkete borçlu olmadığının tespiti ile altı adet davacı şirkete ait araç üzerindeki rehnin kaldırılmasına, davalı şirkete miktar kısmı boş ve güvence olarak verilen Finansbank Konya Şubesi'ne ait çekin iadesine karar verilmesini talep ve dava etmiştir.
 
@@ -68,6 +76,8 @@ Buna rağmen mahkemece, sözleşmenin feshinin haklı nedene dayanmadığı gere
 SONUÇ: Yukarıda açıklanan nedenlerle davalı karşı davacı vekilinin temyiz itirazlarının kabulü ile kararın davalı karşı davacı Kongaz A.Ş yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/11593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760939400)
 
 Davacı, davalıların sahibi olduğu ... ili ... ilçesi ... mahallesi ... mevkiinde kain 30 pafta, 82 ada, 24 parseldeki taşınmazın 32/105'ini davalılardan 02/03/2000 tarihinde satın aldığını, satış bedeli olarak anlaştıkları 68.700 TL.nin 35.050 TL.sini peşin ödediğini,bakiye bedel için taşınmaz üzerine 33.650 TL. ipotek tesis edildiğini, bu bedel içinde ... 1.Noterliği tarafından tanzim edilen 03/03/2000 tarih ve 2465 yevmiye numaralı temlikname ile 27.115 TL. ödendiğini, geriye kalan bedelide ödediğini, dolayısı ile ipoteğe konu olan borcun tamamını ödediğini, herhangi bir borcu kalmadığından ipoteğin fekki gerektiğini beyanla, davalılara 33.650,00 TL. Borçlu olmadığının tespiti ile bu borç için tesis edilen ipoteğin fekkine karar verilmesini talep ve dava konusu yapmıştır.
 
@@ -85,9 +95,13 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalıların tüm
 
 ## Yargıtay 19. HD 2011/15868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815131000)
+
 Uyuşmazlığın ehliyetsizlik hukuksal nedenine dayalı sözleşmenin ve ipotek akdinin iptali istemine ilişkin bulunmasına, davacının sıfatına ve davanın itirazın iptali ya da menfi tespit davası niteliğinde olmamasına göre dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
 
 ## Yargıtay 19. HD 2011/12870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811687100)
 
 Davalılar vekili;davacının ipotek veren 3. kişi sıfatı ile borcun ipotek limiti olan 2.500.000 TL. kısmından ve temerrüt tarihinden itibaren %30 faizinden ipotekli taşınmaz ile sınırlı olarak sorumlu olduğunu, davacının yaptığı şikayet nedeniyle icra mahkemesinde alacağı karar ile hedeflediği menfaate ulaşacağını, dava açmakta hukuki yararın bulunmadığını savunarak davanın reddini istemiştir.
 
@@ -102,6 +116,8 @@ Hal böyle olunca mahkemece yapılan takip ile davacıdan talep edilen miktar, i
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17200700)
 
 Davacı vekili, müvekkilinin maliki olduğu taşınmaz üzerinde dava dışı E....
 
@@ -121,6 +137,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 11. HD 2010/4742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018375200)
+
 Davacı vekili, davalı kooperatifin ortağı ve eski yöneticisi olan müvekkiline, yeni seçilen yönetim kurulu üyeleri tarafından "kooperatifi zarara uğratmışsın, ya şikayet edip seni hapse attıracağız ya da tapuyla ve diğer konularla ilgili sorunları çözeceğine dair taahhütname vereceksin" denerek hata, hile ve ikrah yoluyla 16.02.2000 tarihli protokolün imzalatıldığını, bu protokolle müvekkilinin kooperatif yararına bir kısım işlemleri yapmayı üstlenip karşılığında da teminat olarak kooperatifin arsasına komşu olan taşınmazın da davalı kooperatif ortaklarından diğer davalı ... adına (20.000.000.000.-) TL değerinde ipotek tesis ettiğini ve sahibi bulunduğu 32 ve 45 no'lu hisseleri ...'e devrettiğini, müvekkilinin protokole aykırı bir fiili olmamasına rağmen bu ipoteğin paraya çevrilmesi yoluyla icra takibine girişildiğini ileri sürerek, 16.02.2000 tarihli protokolün iptalini, ipotekler dolayısıyla müvekkilinin borçlu olmadığının tespiti ile ipoteklerin kaldırılmasını, icra takibinin iptalini, 32 ve 45 no'lu hisselerin müvekkili adına tescilini, % 40 kötüniyet tazminatının davalılardan tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, davacının kooperatife verdiği zararların bir kısmına karşılık olarak dava konusu işlemleri yaptığını, hata, hile veya tehdidin sözkonusu olmadığını savunarak, davanın reddini istemiştir.
@@ -137,9 +155,13 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle asıl davanın davac
 
 ## Yargıtay 19. HD 2010/1983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812438500)
+
 Uyumazlığın menfi tespit ve ipoteğin terkini istemine ilişkin bulunmasına, davacının ipotekli taşınmazı önceki malik ...'den ipotekle yükümlü olarak satın almış bulunmasına, önceki malik tarafından aynı ipotekle ilgili olarak daha önceden açılmış olan davada verilen kararın temyiz incelemesinin Yüksek 14.Hukuk Dairesinin dosyada örneği bulunan 03.07.2006 tarih, 2006/6377 Esas, 2006/7836 Karar sayılı kararı ile incelenmiş olmasına ve anılan bozma kararında taşınmazın ipotekle yükümlü olarak dava dışı (bu davanın davacısı ...) ...'ya geçtiği gerekçesiyle hukuki yararı kalmadığından bahisle yerel mahkeme kararının bozulmuş olmasına ve eldeki davanın belirtilen bozma kararında adı geçen ... tarafından açılmış bulunmasına göre kararın temyiz incelemesi Dairemizin görevi dışında olup, Yüksek 14.Hukuk Dairesinin görevi dahilindedir. Ancak belirtilen Yüksek Dairece de görevsizlik kararı verildiğinden olumsuz görev uyuşmazlığı Hukuk Daireleri Başkanlar Kurulunca çözümlenmelidir.
 
 ## Yargıtay 19. HD 2008/4996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888418100)
 
 Davacılar vekili, müvekkillerinin davalı bankadan 265.818.512.500 TL kredi aldığını, teminat olarak 14 adet ipotek tesis edildiğini, krediye karşılık 60.000.000.000 TL ödeme yapıldığını, davalı bankanın 2003/9 ve 2003/10 sayılı dosyalardan takibe geçildiğini, takiplerin mükerrer olduğunu, ihtarla 1 günlük ödeme süresi verilmesinin objektif iyiniyet kurallarına aykırı olduğunu, faiz ve fer’ilerine ilişkin talebin haksız bulunduğunu ileri sürerek 2003/10 sayılı takibin iptali ile borçlu olmadığının tespitine, 2003/9 sayılı takip dosyasından ödemelerin mahsup edilerek borcun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -157,9 +179,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2007/15689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76279600)
+
 İnceleme konusu asliye ticaret mahkemisence verilen rehin sözleşmesinden dolayı borçlu olmadığının tespiti istemi olup belirgin biçimde Dairemizin inceleme görevi dışında kalmakla ve niteliği bakımından Yargıtay 19. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
 
 ## Yargıtay 19. HD 2007/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892157400)
 
 Uyuşmazlığın banka kredi sözleşmesi uyarınca ipotek verilen gayrimenkulün teferruatı olarak muhtelif tarihlerde tapuya şerh edilmiş bulunan ipotek kapsamındaki makine ve teçhizatın iadesi, bu mümkün olmadığı takdirde saptanacak gerçek değerinin depo edilmesi talebine ilişkin bulunmasına davanın menfi tespit yada itirazın iptali biçiminde açılmamış olmasına göre temyiz incelemesi Dairemizin görevi dışındadır.
 

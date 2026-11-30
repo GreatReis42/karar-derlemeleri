@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/1926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976692100)
+
 GEREKÇE: Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit ve istirdat davasıdır. İlk derece mahkemesi tarafından; "-Davacının menfi tespit talebinin kabulü ile İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile bu takip dosyasına konu 10/09/2019 vade tarihli, 1.000.000 TL bedelli, keşidecisi davacı ... ve lehtarı davalı ... A.Ş. olan senet nedeniyle, davalıya borçlu olmadığının tespitine, senedin davalı tarafından davacıya iadesine, -Davacının ... Bankası Yenişehir/Ankara Girişimci Şubesi'ne ait keşidecisi ... olan 30/12/2019 keşide tarihli, 90.000 TL bedelli çekin istirdadı ve sair taleplerinin reddine, -Takip konusu bedel üzerinden %20 oranında hesaplanan 18.195,94 TL kötü niyet tazminatının davalıdan alınarak davacıya verilmesine." karar verilmiştir.Hüküm davalı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 Davacı ile davalı arasında 10/09/2019 tarihli faktoring sözleşmesi bulunduğu, sözleşme kapsamında davacı tarafından davalıya temlik edilen 90.000 TL'lik faturadan kaynaklı alacağına karşılık, ... Bankası Ankara/Yenişehir şubesine ait keşidecisi ..., lehtarı davacı olan, 90.000 TL bedelli, 30/12/2019 tarihli çekin ciro edilerek devredildiği, davalı tarafından davacıdan ayrıca İstanbul ...
 İcra Müdürlüğü'nün ... esas sayılı dosyasına konu edilen bononun alındığı, Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu'nun 9/2 maddesi gereğince faktoring şirketlerinin fatura ile desteklenmeyen kambiyo senetlerinden doğan alacağı temlik alamayacakları, dava ve takip konusu edilen senedin bu anlamda alınmadığı ve ek teminat olarak alındığı, Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkındaki Yönetmeliğin 8/2. maddesi uyarınca ek teminat olarak alınan kambiyo senetlerinin tahsil edilebilmesi için faktoring şirketinin temlik aldığı alacağın vadesinde ödenmeyerek sorunlu hale gelmiş olması gerektiği, davalı tarafından ise çekin vadesinden önce, henüz alacağın tahsil edilmesinin sorunlu hale gelip gelmediği belirlenmeden sözleşme feshedilmek suretiyle bonoya dayalı icra takibinin başlatıldığı, takip tarihinde temlik alınan çekin henüz bankaya ibraz edilmediği, bu nedenlerle ek teminat niteliğinde alınan bononun tahsil için takibe konu edilemeyeceği, davacının vade tarihinde çek bedelini ödediği, takip ve takibe konu bono nedeniyle davacının borçlu olmadığı anlaşıldığından davacının menfi tespit talebinin kabulüne, çek usulüne uygun faktoring işlemleri ile
@@ -30,6 +32,8 @@ davalıya devredilmiş olduğundan davacının çekin istirdadı ve sair taleple
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964603300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, alacaklı ... hakkında İst. ... İcra Dairesinin ...
 
@@ -44,12 +48,16 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı/temlik alan ... AŞ (... AŞ) 
 
 ## İstanbul BAM 12. HD 2023/1852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963243700)
+
 GEREKÇE: Davacı tarafından; açılan dava temlik edilen icra takip dosyasındaki alacağın harici ödemeler, protokol ve temlik sözleşmesi gereğince 5.400.000-TL olduğunun tesbiti talep edilmiştir. İİK'nin 72/2 maddesi "..İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde on beşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir." İİK 72/3.maddesi "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez.
 Ancak,... göstereceği teminat karşılığında, mahkemeden icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." İcra takibi hükümden düşmediği müddetçe davacı borçlu icra takip tutarı kadar sorumlu tutulacak olup,bu sebeble davada talebin 5.400.000-TL'den fazla kalan miktar için açılan menfi tesbit davası olarak nitelendirilmesinde hukuka aykırılık bulunmamaktadır.Borcun 5.400.000-TL olduğunun tesbit edilmesi halinde,bu miktar dışında kalan borçtan sorumlu tutulamayacağı anlamına geldiğinden davacı vekilinin davanın ve ihtiyati tedbir talebinin İİK 72.madde kapsamında değerlendirilemeyeceğine ilişkin istinaf nedeni yerinde görülmemiştir. Açıklanan nedenlerle, İİK 72/3 maddesi uyarınca yasal engel nedeniyle ihtiyati tedbir kararı verilemeyeceğinden ihtiyati tedbir talebinin reddi yönündeki ara kararda isabetsizlik bulunmamış,ihtiyati tedbir talep eden davacılar vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968634700)
 
 GEREKÇE:Davacılar murisin mirasını red ettikleri halde murisin borcu nedeniyle aleyhlerine yapılan icra takibi nedeniyle borçlu olmadığının tesbiti,ödeme yapılması halinde istirdadı istemine ilişkindir.Davacıların mirası red ettikleri anlaşılmakla murise ait borçdan sorumlu tutulmaları mümkün olmadığından menfi tesbit isteleri bakımından davanın kabulüne karar verilmesinde isabetsizlik bulunmamamaktadır.Ayrıca hükmedilen tutar dava değeri içinde bulunduğundan menfi tesbit davası yapılan ödeme nedeniyle istirdada kendiliğinden dönüştüğünden davalı vekilinin talebin aşıldığı yönündeki istinaf nedeni yerinde değildir.İcra dosyası incelendiğinde; davacılar murisi aleyhine kredi alacağına istinaden temlik eden ...
 TAŞ tarafından 03/07/2014 tarihinde ilamsız takip başlatılmış, müteveffa tarafından borca itiraz edilmediği gibi, ölümünden sonrada mirasçılar hakkında bir işlem yapılmadığı, mirasçılar tarafından da icra dosyasına mirasın reddi hususunda bir bildirimde bulunulmamıştır.HMK'nın 327/2. maddesine göre; bir kişi davada sıfatı olmadığı hâlde, davacıyı, davalı sıfatı kendisine aitmiş gibi yanıltıp, kendisine karşı dava açılmasına sebebiyet verirse, davanın sıfat yokluğu nedeniyle reddi hâlinde, davalı yararına yargılama giderlerine hükmedilemez.Bu halde ;davacılar aleyhlerine icra takibi yapılmasına sebebiyet verdiğinden açılan menfi tesbit davasının kabulüne rağmen davacıların yargı giderlerinden sorumlu tutulmaları ve davacılar lehine vekalet ücreti takdir edilmemesi gerekir.
@@ -58,6 +66,8 @@ Davacıların mirası reddettikleri, ancak mirasın reddine ilişkin ilamın icr
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 6. Asliye Ticaret Mahkemesi'nin 06/07/2023 Tarih, 2021/660 Esas - 2023/524 Karar sayılı kararının HMK'nın 353(1)b-2 gereği KALDIRILMASINA; Davanın kabulüne; davacıların Gaziosmanpaşa ... İcra Müdürlüğü’nün ... Esas sayılı icra takibi nedeniyle davalıya borçlu olmadıklarının TESPİTİNE …
 
 ## İzmir BAM 14. HD 2023/1834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977553700)
 
 Davalı vekili asıl davaya ilişkin cevap dilekçesinde özetle; Müvekkili birlik ile dava dışı 3.kişi ... Limited Şirketi arasında 16.11.2011 tarihinde İzmir 3.
 
@@ -68,6 +78,8 @@ A.Ş uhdesinde bulunan 14.000.000,00 TL nin ...bank'a açılacak vadeli bir hesa
 
 ## İstanbul BAM 12. HD 2023/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952820300)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, yaptırılan grafoloji bilirkişi incelemesi ile senetlerdeki imzanın davacı eli ürünü olmadığı, alacağı temlik eden dava dışı bankanın diğer davalıya kullandırdığı kredi karşılığı tahsil cirosu ile senetleri teslim aldığı, kötü niyetinin söz konusu olmadığı, ancak davalı ... İnş. AŞ'nin sahte imzalı senetleri kullandığı kredinin teminatı olarak verdiği, başka bir cirantanın olmaması nedeniyle kötüniyetli olduğunun kabulü ile dava konusu alacağı devralanın ... inşaat aleyhine senede bağlı haklarını kullanması açısından senedin zilyetliğinde kalması gerektiğinden senedin istirdatına karar verilemeyeceğine dayanılarak davanın kabulü ile İstanbul Anadolu ... İcra Müdürlüğü ... Esas sayılı icra dosyası ile takibe dayanak 01.09.2018 ödeme tarihli 25.000-TL ile 02.10.2012 vade tarihli 20.000-TL bedelli senetlerden dolayı davalılara borçlu olmadığının tespitine, senetlerin istirdatı talebinin reddine, 9.000-TL kötüniyet tazminatının davalı ... İnş. AŞ'den alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -75,6 +87,8 @@ A.Ş uhdesinde bulunan 14.000.000,00 TL nin ...bank'a açılacak vadeli bir hesa
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... AŞ vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/1642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947051100)
 
 Davalı tarafa usulüne uygun yapılan tebligata rağmen davaya cevap vermemiştir.
 
@@ -89,6 +103,8 @@ Bilirkişi Raporu : Bilirkişi 09.07.2019 tarihli raporunda özetle; dosya üzer
 
 ## İstanbul BAM 16. HD 2023/1630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954362700)
+
 İLK DERECE MAHKEMESİNİN KARARI: -İlk derece mahkemesinin davanın reddine ilişkin kararı Dairemizin 2018/2693, 2021/893 Karar sayılı ilamı ile incelenmiş olup; "... ilk derece mahkemesince, yukarıda açıklanan mevzuat hükümleri çerçevesinde somut olayın ele alınması, bu doğrultuda, davalı faktoring şirketinin dava konusu çeki alırken gerekli istihbarat çalışmasını yapıp yapmadığı, şirketin mali durumlarına ilişkin değerlendirme yapıp yapmadığı ve diğer yükümlülükleri yerine getirip getirmediği hususlarında araştırma yapılarak, faktöring şirketinin çeki iktisabında ağır kusurlu veya kötüniyetli olup olmadığının belirlenmesi ve sonucuna göre bir karar verilmesi gerekirken, anılan mevzuat hükümlerine dayalı olarak hiçbir araştırma yapılmaksızın salt TTK’nın kambiyo senetlerine ilişkin genel hükümlerine dayalı olarak karar verilmesi eksik inceleme ile oluşturulmuş bir karar hükmündedir.
 
 …
@@ -100,6 +116,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayıl�
 
 ## İstanbul BAM 16. HD 2023/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957793100)
+
 İNCELEME Dava konusu 31.12.2020 tarihli 1.000.000Tl bedelli nama yazılı bonoda keşideci dava dışı .......LTD ŞTİ, lehtar davacı ... AŞ olduğu, bononun arkasında ... Y.O. AŞ, ... LTD ŞTİ, ... ciroları bulunduğu, bononun Gaziantep İcra Mdnün 2021/3471 esas sayılı dosyada davalı ... tarafından davacı, keşideci ve 2.ciranta aleyhine takibe konulduğu görülmüştür. Davacı dava dışı keşideci ile aralarındaki gayrimenkul satış vaadi sözleşme örneği sunulmuş olup ilgili sözleşmede 1.000.000TL bedelli 31.12.2020 tarihli bono da yer almaktadır. ... bank yazı cevapları incelendiğinde dava konusu bononun tahsil amacı ile bankaya verildiği, ilgili bononun da bulunduğu çok sayıda kıymetli evrakın kargoda çalındığının belirtildiği görülmüştür. Davanın tarafları yönünden Gaziantep CBS 2021/7888 esas sayılı derdest soruşturma dosyası olduğu belirtilmiştir. Mahkemece SMM bilirkişiden davacı defterleri üzerinde inceleme yaptırılarak rapor alınmış, davacı ile davalı arasında borç ilişkisi olmadığı tespit edilmiştir. GEREKÇE Dava, menfi tespit ve çek istirdadı istemlerine ilişkindir. İlk derece mahkemesince davanın kabulüne karar verilmiştir.
 Karara karşı davalılardan ... vekili istinaf kanun yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Somut uyuşmazlıkta dava konusu bono; nama yazılı olarak düzenlenmiştir. Buna rağmen senette lehtar tarafından kaşe basılıp imzalanmak suretiyle yapılan ciro beyaz ciro niteliğinde ve alacağın temliki olarak kabul edileceği gibi dosyaya yansıyan ... bank AŞ'nın yazı cevaplarına göre bononun davacı tarafça tahsil amacı ile cirolanarak bankaya verildiği, bankaya teslim edildikten sonra kargoda çalındığı anlaşılmaktadır. Nama yazılı senetler alacağın temliki yolu ile devredilebilir. Alacağın temlikinin geçerli olabilmesi için ise yazılı şekilde yapılması gerekmektedir. Davalılar davaya cevap vermemişler, süresinde delil ibraz etmemişlerdir.
 Bu durumda, takibe konu bononun nama yazılı olduğu, alacağın temlikinin ispatlanamadığı, takip alacaklısı davalı ...'nun yetkili hamil kabul edilemeyeceği dikkate alınarak mahkemece bu gerekçe ile davanın kabulü gerekirken UYAP'ta yapılan araştırmaya göre davalı hakkında muhtelif ceza dosyaları olduğu dikkate alınarak "senedin haksız şekilde iktisap edildiği" gerekçesi ile karar verilmesi yerinde görülmemiştir. Açıklanan nedenle davalı ...'nun istinaf isteminin gerekçe yönünden kısmen kabulüne, ilk derece mahkemesinin kararının davalı ... yönünden gerekçe nedeni ile kaldırılmasına, hükmün gerekçesi düzeltilmek sureti ile HMK 353.1.b.2 maddesi gereğince Dairemizce yeniden hüküm kurulmasına karar vermek gerekmiştir.
@@ -107,6 +125,8 @@ Bu durumda, takibe konu bononun nama yazılı olduğu, alacağın temlikinin isp
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı ... vekilinin istinaf başvurusunun KISMEN KABULÜNE,2- 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 20. Asliye Ticaret Mahkemesi'nin 2021/71 Esas, 2021/719 Karar sayılı, 07.10.2021 tarihli kararının davalı ... yönünden gerekçe nedeni ile KALDIRILMASINA …
 
 ## Samsun BAM 1. HD 2023/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897933100)
 
 Davalı ....vekili cevap dilekçesi ile özetle: Takip konusu alacağın ve alacağa bağlı ipotek haklarının işbu davadan evvel müvekkili davalıya temlik edildiğini ve davacıların muhatabının artık davalı .....olduğunu, borcun ödenmemesi üzerine ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını beyanla, davanın reddini dilemiştir.
 
@@ -120,9 +140,13 @@ Davacılar vekili ve davalı ....'nın istinaf başvurusunun Hukuk Muhakemeleri 
 
 ## Adana BAM 9. HD 2023/1316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978881600)
+
 Menfi Tespit davası nispi istinaf karar harcına tabi olup, istinaf eden davalı temlik alan vekilince (90.000,00.TLx0.06831=6.147,90/4)=1.536,97.TL nispi istinaf karar harcı ile 738,00.TL istinaf kanun yoluna başvurma harcının yatırılmak zorunda olduğu, ancak davalı (temlik alan ) vekilince istinaf harçlarının yatırılmadığı, İlk Derece Mahkemesi'nce davalı (temlik alan) vekilince yatırması gereken 1.536,97.TL nispi istinaf karar harcı ve 738,00.TL istinaf kanun yoluna başvurma harcını yatırmak üzere muhtıra çıkarılması gerekirken, muhtıra çıkarılmadan dosyanın istinaf incelemesi yapılmak üzere Dairemize gönderilmesinin usulüne uygun olmadığı anlaşılmıştır.
 
 ## Adana BAM 9. HD 2023/1296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974622100)
 
 Davacılar vekili dava dilekçesi ile; müvekkilinin 12 şubesi ile ... Marketleri çalıştırdığını, davalı şirket ile 10 yıldır ticaret yaptığını, tüm borçlanmalarına yalnızca vadeli banka çeki vererek ödeme yaptığını, 2013 yılının ilk aylarında müvekkilinin davalı tedarikçi firma ... Paz.
 
@@ -140,6 +164,8 @@ Dosya kapsamında bulunan ... 14. Noterliği'nin ... .05.2014 tarih ... yevmiye 
 
 ## Ankara BAM 21. HD 2023/1256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953669300)
+
 Davalı vekili cevap dilekçesinde özetle; dava dışı....Ltd Şti'nin dava dışı ... ile çeşitli tarihlerde karşılıklı imzalamış bulundukları Genel Kredi Sözleşmelerine istinaden kullandırılan ticari kredi hesaplarının 04.10.2010 tarihi itibariyle kat edildiğini ve 08.10.2010 tarihinde asıl borçlu şirket ile davacılardan müşterek ve müteselsil kefil ... ve dava dışı diğer kefiller muhatap alınarak 5.387.766,91 TL nakdi, 4.739.288,23 TL meri teminat mektubu bedeli ve 11.500,00 TL çek karnesi bedelini ödemek üzere 3 gün süre verildiğini, son alarak 04.11.2010 tarihinde davacıların yanı sıra diğer tüm kefillere de çekilen ihtarname ile 5.387.766,91 TL nakdi, 4.739.288,23 TL meri teminat mektubu bedeli ve 11.500,00 TL çek karne bedelini ödemek üzere 3 gün süre verildiğini, yasaya ve usule uygun ihtarnamelere karşı verilen sürede ödemenin gerçekleşmemesi üzerine dava dışı ... tarafından borçlu....Ltd Şti ile davacı kefiller hakkında Ankara 23.
 
 …
@@ -153,6 +179,8 @@ borçları ile yıllık %18 temerrüt faizi ödemekten borçlu bulunduğu, TOKİ
 Ankara 14. Asliye Ticaret Mahkemesi'nin 27/01/2022 tarihli ve 2016/797 Esas 2022/50 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946786300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalının, dava dışı ... ile birlikte dava dışı asıl borçlu ...'nın ... Şubesi'nde kullanmış oldukları krediye birlikte kefil olduklarını, asıl kredi borçlusu ...'nın kredi ödemelerini yapmaması üzerine ...'nın Kayseri 5.
 
@@ -170,6 +198,8 @@ Kayseri 1. Asliye Ticaret Mahkemesi'nin 29/03/2021 tarih ve 2020/250 Esas 2021/3
 
 ## Ankara BAM 22. HD 2023/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914908900)
+
 Davalı ... ... vekili, müvekkiline husumet yöneltilmesinin hatalı olduğunu, davanın esası ile davalının ilgisinin olmadığını bildirerek davanın husumetten reddini istemiştir.
 
 …
@@ -182,6 +212,8 @@ Ankara 1. İcra Hukuk Mahkemesi’nin 27/02/2016 tarih 2015/589 E. 2016/79 K. sa
 
 ## Bursa BAM 5. HD 2023/1036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933960500)
+
 Davalı ... vekili, takibe konu çek üzerindeki ciro silsilesinden anlaşıldığı kadarıyla çek lehtarı Cnr Group.. Limited Şirketince ciro edilen çekin davacı yanca yetkili hamil olarak Fibabanka ibraz edildiği, karşılıksız çıktığı, çekin ciro silsilesinde geriye dönük olarak kullanıldığı ve çekin yeniden CNR Group...
 
 …
@@ -189,6 +221,8 @@ Davalı ... vekili, takibe konu çek üzerindeki ciro silsilesinden anlaşıldı
 Bu itibarla, çekin bankaya ibrazından önce ciro silsilesinde davacının, lehtar Cnr Group AŞ'den sonra yer alması nedeniyle Cnr Group AŞ'nin davacıya müracaat edemeyeceği ve lehtardan çeki alacağın temliki hükümleri uyarınca devralan ...'ın da davacıdan talepte bulunamayacağı nazara alınmakla, davalı ...'a yönelik açılan menfi tespit davasının kabulüne karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi yerinde görülmemiştir.
 
 ## İstanbul BAM 16. HD 2023/1014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916729900)
 
 İLK DERECE MAHKEMESİNİN KARARI: "...Asıl davanın KABULÜ ile; 1-İstanbul ... İcra Müdürlüğü'nün ... esas ve 2017/28794 esas sayılı icra takip dosyalarına dayanak teşkil eden çekler nedeniyle davacının davalılara borçlu olmadığının tespitine, 2-Davalılardan (temlik eden) ... takipte ağır kusurlu olduğundan %20 kötü niyet tazminatı 27.094,28-TL'nin davalıdan alınarak davacıya ödenmesine, Birleşen davanın reddine karar verilmiştir."
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2008/2008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72262500)
+
 Para ve teminat verilmesi hakkındaki ilamların icrası İİK.nun 32 ve takip eden maddelerinde düzenlenmiştir. Anılan maddede “para borcuna veya teminat verilmesine dair ilam icra dairesine verilince icra müdürü borçluya bir icra emri tebliğ eder.” Hükmüne yer verilmiştir. Bu maddede belirtilen ilamlar edayı içeren ilamlardır. Buna karşılık tespite ilişkin ilamlar ilamlı icra yolu ile takibe konamaz. İlamların infaz edilecek kısmı hüküm bölümüdür. Başka bir anlatımla hükmün içeriğinin aynen infazı zorunludur. O nedenle sınırlı yekili icra mahkemesi hakimi ilamın infaz edilecek kısmını yorum yolu ile belirleme yetkisine sahip değildir.
 
 …
@@ -28,6 +30,8 @@ Para ve teminat verilmesi hakkındaki ilamların icrası İİK.nun 32 ve takip e
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/17207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76450200)
 
 Bolu 2.Asliye Hukuk Mahkemesi'nde açılan el atmanın önlenmesi davası sırasında verilen 04.04.2007 tarih, 2007/94 sayılı tedbir kararı gereğince "Trafo inşaatının tedbiren durdurulmasına dair" borçlu hakkında ilamlı icralara mahsus 45 sayılı icra emri gönderilmek suretiyle ilamlı takip yapılmaktadır. İhtiyat tedbir kararının uygulanmasına ilişkin itiraz ve şikayetleri tedbir kararını veren mahkeme incelemeye yetkili ise de; takip dayanağı tedbir kararı İİK'nun 38.maddesi kapsamında ilam veya ilam mahiyetini haiz belgelerden bulunmamakla ilamsız takibe konu edilemez. Borçlunun bu konuya hasren yaptığı şikayeti incelemek İİK'nun 4.maddesi uyarınca icra mahkemesinin görevi dahilindedir.
 
@@ -37,17 +41,23 @@ SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararı
 
 ## Yargıtay 12. HD 2007/6145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72909900)
+
 Borçlunun icra mahkemesine başvurusu icra emrinde, borçluların sorumlu olduğu miktarın belirtilmediği, ilamda hükmedilen karar harcını yatırdığını, ilgili kararda faize hükmedilmediği halde faiz talep edildiğinden icra emrinin iptaline yöneliktir. Mahkemece dayanak ilamın kesinleşmediği gerekçesi ile takibin iptaline karar verildiği görülmektedir. Mahkemenin bu yöndeki kabulü HUMK'nun 74.maddesine aykırılık teşkil etmektedir. Diğer bir anlatımla borçlunun bu yönde mahkemeden bir istemi bulunmamaktadır. Ayrıca, mahkemenin kabul ettiği hususla ilgili şikayet de 7 günlük yasal süreye tabidir. İlgili dilekçede ileri sürülen iddialar ise ilama aykırılık teşkil ettiğinden herhangi bir süreye tabii değildirler. O halde, şikayet dilekçesinde öne sürülen şikayet nedenleri incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı gerekçe ile takibin iptali yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/1417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73296500)
+
 Daha sonra 24.07.2006 tarihinde kendisine icra emri tebliğ edilmiş, 19.09.2006 tarihinde de maaşının tamamına haciz konulmuştur. İcra takibinin asıl borçlusunun borcundan dolayı evlerindeki haciz sırasında maaşının tamamına haciz konulmasını kabul eden icra kefilinin bu beyanı kendisine gönderilen icra emrinden önceye ait olup yukarıda açıklanan yasa maddesi uyarınca geçerli bir feragat bulunmamaktadır. O halde Mahkemece İİK. nun 83.maddesi uyarınca şikayetin kısmen kabulü yerine reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Ankara BAM 21. HD 2026/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199617200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... A.Ş.'nin davalı borçlulardan olan 445.621,00 TL alacağını takibe dayanak Beyoğlu 48. Noterliğinin 117762 yevmiye numaralı temlik sözleşmesiyle temlik aldığını, temlik sözleşmesi gereğimce önce ipoteğin para çevrilmesi için takip başlatıldığını, Ankara 4.
 
@@ -69,6 +79,8 @@ Parsel, 3.kat, 9 nolu bağımsız bölüm olduğu, ipotek bedelinin 1.dereceden 
 
 ## Kayseri BAM 6. HD 2025/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148344800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İlk derece Mahkemesi kararı ile; İİK'nun 265. maddesi gereğince ihtiyati hacze itiraz nedenleri sınırlı olup, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edilebileceği düzenlenmiştir. İtiraz eden vekili itiraz dilekçesinde, ihtiyati haczin şartları oluşmadığından bahisle itiraz etmiştir.
 
 …
@@ -82,6 +94,8 @@ Haczin kaldırılıp mahcuzun istihkak davacısına teslimi takip hukuku yönün
 "1-Aleyhine ihtiyati haciz kararı verilen ... Ltd. Şti. vekilince ihtiyati haciz kararına karşı yapılmış itirazın kabulü ile, 06/12/2024 tarihli ihtiyati haciz kararının mahkemenin görevsizliği yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100638100)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesince ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda 04.09.2024 tarihli ek karar ile "....alacaklının ihtiyati hacze dayanak mahkeme kararı kesinleşmediğine göre ihtiyati haczin infazından itibaren 7 günlük sürede esas takibe geçmek mecburiyetinde olmadığı, kararın kesinleşmesin kendisine tebliğinden itibaren bir ay içinde takip talebinde bulunmasının yeterli olduğu, dolayısıyla İstanbul 3.
 
@@ -99,6 +113,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden vekilinin i
 
 ## İstanbul BAM 13. HD 2024/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007567200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/02/2024 (Ek Karar Tarihi) tarih ve 2024/10 D.İş - 2024/13 Karar sayılı kararı ile: "İİK 265. maddesi uyarınca 06/02/2024 tarihinde duruşmalı olarak itirazın incelenmesine karar verilerek taraf vekillerine usulünce tebligat yapılmıştır. Davalı vekilinin duruşma tarihinde mazeret dilekçesi sunduğu görülmüştür.
 
 …
@@ -115,6 +131,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenin istin
 
 ## İstanbul BAM 13. HD 2023/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958804500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 25/02/2021 tarih 2018/962 Esas - 2021/203 Karar sayılı kararında;"Dava, kıymetli evraktan kaynaklı alacak davasıdır.Dosyamız arasına getirtilen İstanbul Anadolu .... İcra Müdürlüğünün ... esas sayılı dosyasına konu 24.705,00 TL bedelli çek alacağı iddiası ile davacı ... tarafından takip başlatıldığı, başlatılan icra takibine karşı takibe dayanak çekteki imzanın borçlu ... eli ürünü olmadığından bahisle İstanbul Anadolu 5.
 
 …
@@ -124,6 +142,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenin istin
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043864300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Davacının alacağının varlığı ve miktarının tespiti amacıyla alınan 08/01/2014 tarihli bilirkişi raporunda; davacının ticari defter kayıtlarına göre, takip tarihi olan 16/12/2008 tarihi itibariyle davacının ... Denizcilikten 1.380.044,03 TL alacağının olduğu tespit edilmiştir.
 
@@ -139,6 +159,8 @@ Davalı yediemin ... yönünden yapılan değerlendirmede İcra İflas Kanununun
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı - birleşen davada davacı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735532300)
 
 Dava, İİK'nun 154 vd maddelerinde düzenlenmiş olan, iflas yoluyla takibe, borçlunun itirazı nedeniyle açılan itirazın kaldırılması ve iflas davasıdır.
 

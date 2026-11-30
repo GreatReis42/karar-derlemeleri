@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/6521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078127400)
+
 Davalı vekili cevap dilekçesinde; davacının eksik harç yatırarak bu davayı açtığını, davacının, dava dışı şirket ile banka arasında imzalanan genel nakdi ve gayri nakdi kredi sözleşmesine 120.000,00 TL limitle müşterek borçlu ve müteselsil kefil olduğunu, asıl borçlu şirketin banka tarafından kullandırılan kredilerde henüz bir temerrüt hali bulunmadığından yasal takip işlemlerinin henüz başlatılmadığını, ancak firma yetkililerinin kaybolması nedeniyle halen meri de olsa kredilerin tahsilinin tehlikeye girdiğini, davacı tarafından tesis edilen ipoteğin ipotek akit tablosunun içeriğinden de anlaşılacağı üzere kefaletten bağımsız olup doğrudan asıl borçlu şirketin kredilerinin teminatını teşkil ettiğini, ipotek resmi senedindeki kefaletin ve kredi sözleşmesindeki kefaletin birbirinden bağımsız olduğunu, davacı tarafından kredinin teminatı olarak tesis edilen ipoteğin de davacının kefaletinin teminatı olmadığını, davacının bankaya temlik cirosu ile devrettiği senetler üzerinde genel kredi sözleşmesinin 70 inci maddesi gereği müvekkilinin tahsil için verilen bu senetler bakımından da rehin takas ve mahsup hakkına sahip olduğunu, kaldı ki davacının vermiş olduğu senet tevdi bordrosunda
 söz konusu senet bedellerinin borçlarına mahsubu hususunda müvekkili bankayı açıkça talimatlandırdığını, nitekim müvekkili banka tarafından tahsil olunan davacıya ait 3 adet senet bedeli 300.000,00 TL'nin davacının müvekkili banka nezdindeki hesabına yatırıldığını, bu tutarın 240.000,00 TL'si üzerine davacının kredi sözleşmesindeki ve ipotek resmi senedindeki kefalet akitleri çerçevesinde müvekkili bankanın rehin takas ve mahsup blokesinin işlendiğini, bakiye kısmından davacının müvekkili bankaya ait kredi kartı borçlarının tahsil edildiğini, kalan tutarın davacı tarafından çekildiğini davacının iddiasının aksine asıl borçlu şirketin borçlarından dolayı sorumluluğunun 120.000,00 TL olmayıp genel kredi sözleşmesi ve ipotek resmi senedinin 5 inci maddesi gereği 240.000,00 TL olduğunu, kaldı ki davacı müvekkili bankadan kullanmış olduğu tüketici kredisinden doğan borcu da sona ermediğinden ipoteğin fekkinin söz konusu olamayacağını savunarak davanın reddine karar verilmesin istemiştir.
 
@@ -37,6 +39,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalının temyiz isteminin reddi i
 
 ## Yargıtay 11. HD 2024/5193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064438700)
+
 Asliye Ticaret Mahkemesinin 2011/854 E. sayılı dosyasında her ne kadar davacı olarak ... da dava açmış ise de bu davacının kredi sözleşmesinde ve geri ödeme planında imzasının bulunmadığı, bu nedenle davalı bankaya karşı açılan davada aktif husumet ehliyeti olmadığı, dosyada mevcut ayrıntılı ve denetime elverişli olan son bilirkişi raporu ile taraflar arasında yapılan kredi sözleşmesine istinaden davacı şirkete pek çok kredi kullandırıldığı, davacıya kullandırılan kredilerden tahsil edilen masrafın 1.600,00 TL olduğu, taraflar arasında geri ödeme planının düzenlendiği 13.05.2009 tarihi itibariyle her bir kredi nedeniyle ödenmemiş taksit tutarları ile bu tutarların gecikme faizlerinin bakiyeleri ilave edilmesi suretiyle davacı şirketin 13.05.2009 tarihindeki kredi borçlarının hesaplanması gerektiği, 13.05.2009 tarihi itibariyle davacı şirketin ödemesi gerekli borç miktarının 414.389,97 TL ana para, 1.440,68 TL gecikme faizi ve BSMV olmak üzere 475,191,36 TL olduğu, davacının vadesinde ödemediği taksitler için vade tarihinden borcun yapılandırıldığı 13.05.2009 tarihine kadar temerrüt faizi uygulanması gerektiği, taraflarca imzalanan geri ödeme planında krediler için uygulanan gecikme
 faiz oranının aylık % 7 olarak belirtildiği, yine taraflar arasındaki sözleşmenin 34.6 maddesi gereğince temerrüt faizinin ticari kredilere uygulanan en yüksek faiz oranının %100 fazlası olarak belirlendiği, davalı banka tarafından 07.07.2011 tarihinde Merkez Bankasına bildirilen faiz oranının %35 olduğu, bu oranın %100 fazlasının %70 faize tekabül ettiği, bu sebeple davalı bankaca uygulanan faiz oranının sözleşme hükmüne ve diğer bankaların uyguladığı faiz oranlarına yakın olduğu, ayrıca geri ödeme planında değişken faiz değil sabit faiz oranı uygulandığı, değişken olanın sadece taksit miktarı olduğu, davalı banka tarafından 13.05.2009 tarihinde davacı tarafa yeni bir kredi kullandırıldığı iddia edilmesine rağmen bu tarihte kullanıldığı belirtilen 500.751,00 TL tutarındaki kredinin davacı şirketçe daha önce kullanılan kredilerin tasfiyesi amacıyla kullandırılmış kredi olduğu, davalı bankanın bu işlemde aç-kapat yöntemi ile davacıya ait kredileri yeniden finanse ettiği, davacıya yeniden kredi ödemeyip mevduat hesabına alacak kaydedilmesine müteakip diğer kredi borçlarına mahsup edilmiş olması nedeniyle bu kredinin yeni bir kredi olmayıp önceki kredilerin yapılandırılması ve
 tasfiyesi amacıyla yapılmış bir işlem olduğu, davacı şirketin daha önce kullandığı kredileri ödemekte geciktiği, bu nedenle taraflar arasında bu kredilerin kapatılıp tek bir kredi altında toplanması hususunda anlaşmaya varıldığı ve bu tek kredinin geri ödeme planının 13.05.2009 tarihinde düzenlendiği, davalı bankanın bu krediden erken ödeme ücreti tahsil etmesinin mümkün olmadığı, çünkü bu ücretin tahsil edilebilmesi için kredi borçlusunun bankaya fiilen geri ödeme planında belirtilen vadelerden daha erken tarihte bir ödeme yapması gerektiği, oysa taraflar arasında düzenlenen 13.05.2009 tarihli geri ödeme planı ile davacı şirket tarafından davalı bankaya herhangi bir kredi ödemesi yapılmadığı, bankanın kasasına fiili para girişi olmadığı, bu sebeple kredinin erken kapatılmasının söz konusu olmadığı, davacı taraftan fazladan tahsil edilen miktarın erken kapama ücreti olarak tahsil edilmesinin mümkün olmadığı, davacı şirketten fazladan tahsil edilen tutarın 21.918,93 TL olduğu, bu miktarın erken ödeme ücreti olarak tahsil edildiği, bu miktar tahsil edilmemiş olsaydı davacıya kullandırılacak kredinin 500.751,00-21.918,93 = 478.832,07 TL olacağı, bu miktar üzerinden geri ödeme planının
@@ -47,6 +51,8 @@ düzenlenmesi halinde asıl dava tarihi itibariyle davacı şirketin davalı ban
 Temyiz olunan birleşen 2011/854 E. ve 2012/111 E. sayılı davalara yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2024/3871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099468400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -68,6 +74,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/2800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070905800)
+
 Davacı asıl dava dilekçesinde; eşi olan dava dışı ...'ın, ortağı olduğu ...
 
 …
@@ -85,6 +93,8 @@ bulunulduğundan ve banka hesap özetinde gösterilen borç miktarı daha yükse
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051315800)
 
 Davacı vekili dava dilekçesinde; davalı bankaya tahsil cirosu ile verilen 4 adet müşteri çekinin tahsil edilmesi üzerine cari hesapta bulunan 128.198,82 TL'nin davacıya ödenmemesi nedeniyle başlattığı icra takibinin itiraz üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına ve % 20'den az olmamak üzere davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -104,6 +114,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/1780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051022200)
+
 Davacı vekili birleşen dava dilekçesinde özetle; asıl dava dilekçesindeki iddialarını tekrar ederek davalı bankanın müvekkilinin tarafı olmadığı sözleşmeden kaynaklanan borç nedeniyle ilk sözleşme için tesis edilen ipoteğin paraya çevrilmesi yoluyla müvekkili aleyhine icra takibi başlattığını belirterek müvekkilinin ipoteğin paraya çevrilmesi yoluyla yapılan icra takibi nedeniyle 436.692,28 TL borçlu olmadığının tespitine, ipoteğin fekkine, %20 oranında kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -119,6 +131,8 @@ Uyuşmazlık, davacının kefalet imzasının bulunduğu genel kredi sözleşmes
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998955900)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında 15.06.2015 tarihinde imzalanan ön sözleşme ile davalının malik olduğu tarla vasıflı taşınmaz üzerinde imar durumunun arsa olarak değişmesiyle birlikte inşaat yapılmak üzere kat karşılığı inşaat yapılması hususunda anlaşıldığını, ne var ki davalı tarafın imar süreçleri tamamlanmak üzere iken 07.10.2020 tarihinde ilgili taşınmazı eşi ...'na muvazaalı olarak bağış işlemleriyle devrettiğini, müvekkilinin 2021 yılı Haziran ayı içerisinde tapu kayıtlarını yerine inceleme esnasında söz konusu bağış ve devir işleminden tesadüfen haberdar olduğunu, söz konusu bağış işlemiyle birlikte sözleşmenin haksız olarak feshedilmiş olduğu ve sözleşme konusu inşaatın fiilen imkansız hale geldiği sabit olduğunu, ilgili sözleşmeye duyulan ... nedeniyle 2015-2021 yılları arasında doğmuş bulunan müvekkilinin doğrudan ve dolaylı zararları ile faiz kayıpları kar mahrumiyetleri bulunduğunu, ayrıca ön sözleşme imzalanması ile birlikte davalının ilerde mahsuplaşmak üzere davacı yükleniciden borç para almaya başladığını ileri sürerek haksız fesihten doğan doğrudan ve dolaylı zararları, faiz kaybı ve kâr mahrumiyetinin tespiti ile 5.000,00 TL alacağın
 tahsilini talep etmiştir.
@@ -137,6 +151,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 11. HD 2024/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016730400)
+
 Davacılar vekili dava dilekçesinde; 12.01.2013 tarihinde vefat eden müvekkillerinin murisi ... ...'nun sağ olduğu sırada kendisine sağlanacak para yardımı karşılığında vekaletnameli vekili ... vasıtasıyla davalı şirket lehine ipotek tesis ettiğini, ancak davalı şirketin taahhüdünü yerine getirmediğini, aksine Kütahya 4.
 
 …
@@ -153,6 +169,8 @@ Yargıtay Hukuk Genel Kurulunun 16.09.2021.tarihli ve 2017(19)11-1644 E., 2021/1
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990229100)
 
 Davacılar vekili dava dilekçesinde; davalının haklarında 39.000,00 TL bedelli bonoya dayalı icra takibi başlattığını, takibe konu edilen bononun davacılardan ...’ın bankadan çekeceği kredi için davalının taşınmazı üzerine ipotek tesis edilmesi nedeniyle teminat olarak boş bir şekilde imzalanarak verildiğini, davalının bu bonoyu doldurarak icra takibi başlattığını, davacıların davalı hakkında yaptığı şikayete ilişkin ceza yargılamasının safhalarında davalının çelişkili ifadeler verdiğini, icra takibi nedeniyle davacıların taşınmazlarının haczedilerek satıldığını, davalı ile davacılar arasında bono düzenlenmesini gerektirecek mal alışverişi olmadığını ileri sürerek, davacıların takibe konu edilen bonodan dolayı borçlu olmadıklarının tespitine, takibin iptaline, icra takibi neticesinde satışı yapılan taşınmazların satışının ve tapu kaydının iptaline ve kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

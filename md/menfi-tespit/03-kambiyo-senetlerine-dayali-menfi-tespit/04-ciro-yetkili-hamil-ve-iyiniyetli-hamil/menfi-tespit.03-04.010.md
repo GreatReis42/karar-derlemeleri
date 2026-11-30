@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153930000)
+
 İlk Derece Mahkemesi kararı ile; "Davacının menfi tespit talebinin kabulü ile ... bank A.Ş. Üçgen Şubesi TR...
 
 …
@@ -36,6 +38,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 43. HD 2025/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153903100)
+
 Anılan protokole konu edilen 67.000 TL bedelli çek örneğine göre çekin keşidecisinin davacı, lehtarının davalı olduğu, davalının cirosu ve teselsül eden cirolar sonrasında hamilin ... Gıda San. ve Dış Tic. A.Ş. olduğu, çekin ibrazı üzerine karşılıksız çıktığına dair çek arkasında şerh bulunduğu görülmüştür. Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. Davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukukî ilişkiyi (meselâ borcu) sadece inkâr etmekle yetinmekte ise, başka bir deyişle bu hukukî ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise ispat yükü davalıya düşer. Çünkü hukukî ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıya düşer (6100 sayılı Hukuk Muhakemeleri Kanunu m. 190; 4721 sayılı Türk Medeni Kanunu m. 6). Fakat, menfi tespit davasını açan davacı (borçlu), davalının (alacaklı) varlığını iddia ettiği hukukî ilişkinin hiç doğmadığını iddia etmeyip, bilakis bu ilişkinin doğduğunu bildirerek başka bir nedenle hukukî ilişkinin geçersiz olduğunu veya son bulduğunu ileri sürmekte ise bu iddiayı ispat yükü TMK’nın 6. maddesi gereğince davacıya düşer.
 Örneğin davacı (borçlu), davalının (alacaklının) iddia ettiği alacağın ödeme, ibra ve takas gibi bir nedenle son bulduğunu ileri sürerse, bu iddiayı ispat yükü de davacı borçluya düşer (Kuru, Baki: İcra ve İflâs Hukuku El Kitabı, Ankara 2013, s. 370 ilâ 372). Senede dayalı borç ilişkilerinde ise menfi tespit davalarındaki genel kuralın aksine ispat yükü senet borçlusundadır. Kambiyo senetleri ve dolayısıyla çek illetten mücerret olup, davalı hamilin çekleri edinme sebebini açıklama yükümlülüğü yoktur. Kural olarak çek ödeme aracı olup, çeklerin mevcut bir borcun ödenmesi amacıyla verildiği yolunda yasal karine mevcuttur. Bu durumda ödeme vakıasından kendi lehine sonuç çıkaran davacı, ispat yükü altındadır.
 
@@ -44,6 +48,8 @@ Somut olayda davalı tarafça içeriği ve imzası inkar edilmeyen 23.11.2019 ta
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140355300)
 
 Dava, davacının aval verdiği bonoya dayalı olarak başlatılan ve kesinleşen kambiyo senedine dayalı takipte yapılan ödemenin istirdatı istemine ilişkindir.
 
@@ -64,6 +70,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2025/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135364000)
+
 …
 
 : Dava; davalı tarafa avans olarak verildiği ileri sürülen çek karşılığı mal teslimi yapılmadığı halde bedelsiz kalan çekin diğer davalı bankaya ciro edildiği ileri sürülerek bedelsiz kalan çek nedeniyle davalılara borçlu olmadığının tespitine ilişkindir. Bedelsizlik iddiası, 6102 sayılı TTK nın 687. maddesi anlamında bir kişisel def’îdir. Bedelsizlik bir kişisel def’î olduğundan düzenleyen tarafından kural olarak ancak senet lehtarına karşı ileri sürülebilir. Ancak borçlu, hamilin senedi bilerek kendi zararına devraldığını kanıtlamak şartıyla hamile karşı da bedelsizlik def’îni ileri sürebilir. Bedelsizliğe dayalı menfi tespit davasının yasal dayanağı 6098 sayılı TBK nın 77 vd. maddelerinde düzenlenen sebepsiz zenginleşmedir. Zira kambiyo senetlerinde geçerli olan mücerretlik (soyutluk) ilkesi gereğince, temel alacağın mevcut olmaması veya geçersiz olması, kambiyo senedinin hükümsüzlüğü sonucunu doğurmamakta; buna karşılık temel ilişkideki sakatlık, kambiyo borçlusuna, borçlu olmadığının tespitiyle birlikte, alacaklıya karşı sebepsiz zenginleşme def’îni dermeyan etme hakkını vermektedir.
@@ -75,6 +83,8 @@ Davacının davalı ...'a verdiği çeklerin karşılıksız çıkması nedeniyl
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135006300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...Her iki tarafın ticari defter ve kayıtları bir bütün olarak incelendiğinde, davacının iddiasının kabulü için basiretli bir tacir olarak davranmadığı; kendi iddiasına göre, davalı şirketin talimatıyla diğer bayilere traktör verseydi onlardan alacağı çekleri davalı şirkete ciro etmeyip, kendi traktörleri olduğu için kendisinin tahsile çalışmasının gerekeceği; ancak başka traktör alım satımlarından dolayı davalı dağıtıcıdan aldığı traktörler karşılığında söz konusu çekleri ciro ederek davalıya vermesi gerektiği; hayatın olağan akışının bunu gerektirdiği, bu nedenle çek bedelleri toplamı olan 202.600,99 TL borçlu olduğu, bunun ödenen 166.208,20 TL'lik kısmının istirdadına ilişkin talebi bu nedenle, kalan kısmından dolayı borçlu olmadığı tespiti talebinin de aynı nedenle reddi gerektiği; halen ödenmeyip menfi tespite konu edilen borcundan dolayı da teminat ipoteğinin kaldırılmasını talep edemeyeceği; zira, sonlanan ilişkide ancak tüm borcu ödemesi koşuluyla teminat ipoteğinin kaldırılmasını isteyebileceği nazara alınarak, davacıya yemin delili hatırlatılmış, kullanmayacağını bildirdiği..." gerekçesiyle davanın reddine, karar verilmiştir.
@@ -96,6 +106,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;Davacı vekilinin ileri sürdüğü 
 
 ## İstanbul BAM 44. HD 2025/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137508100)
+
 …
 
 :HMK'nın 355.
@@ -108,6 +120,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İs
 
 ## İstanbul BAM 44. HD 2025/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131873700)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın kısmen kabulüne, Davacının İstanbul ... İcra Dairesinin ... esas sayılı takip dosyasında takibe konu ...
 
 …
@@ -119,6 +133,8 @@ Dava konusu çek nedeniyle takip yapıldığı, ancak çekin lehtarı ve birinci
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 13. Asliye Ticaret Mahkemesi'nin 23/02/2022 tarih ve 2018/125 E. 2022/140 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146129800)
 
 …
 

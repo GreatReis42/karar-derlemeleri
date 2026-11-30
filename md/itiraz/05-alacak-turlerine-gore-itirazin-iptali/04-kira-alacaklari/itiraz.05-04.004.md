@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159214100)
+
 Mahkemece bozmaya uyularak verilen karar, davacı vekili tarafından duruşma istemli, davalı vekili tarafından katılma yoluyla temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 20.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ Uyuşmazlık, kiralananın erken tahliyesi nedeniyle peşin ödenen kira bedelin
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157473600)
 
 Davacı vekili; davacı ile davalı arasında ilk olarak 1994 tarihinde yazılı olarak 312/A kapı numaralı dükkan için kira sözleşmesi yapıldığını, daha sonra sözlü olarak üç dükkan ve bir konutun daha kiralanması hususunda anlaştıklarını, davalı kiracı tarafından ödenmeyen kira bedellerinin 1 nolu binanın 1. katında yer alan batı dairesi için aylık 220 TL'den 2008 Nisan ayından 2013 yılı Nisan ayına kadar 13.200,00 TL, aynı binanın zemin katında bulunan 312 nolu doğu köşesi dükkân için aylık 250,00 TL'den 2008 yılı Aralık ayından 2013 yılı Nisan ayına kadar 12.750,00,00 TL, aynı binanın 312/B nolu dükkanın aylık 120,00 TL'den 2008 Nisan ayından 2013 yılı Nisan ayına kadar 7.200,00 TL, aynı binanın 312/C nolu dükkanın aylık 300,00 TL'den 2008 Nisan ayından 2013 yılı Nisan ayına kadar 18.000,00 TL, aynı binanın 312/D nolu dükkanın aylık 100,00 TL'den 2008 Nisan ayından 2013 yılı Nisan ayına kadar 6.000,00 TL kira bedelinin ödenmediğini, davacının davalıdan toplamda 57.150,00 TL kira alacağı olduğunu ileri sürerek; ödenmeyen kira bedellerinin tahsili için başlatılan takibe vaki itirazın iptaline ve davalı aleyhe icra inkar tazminatına hükmedilmemesine karar verilmesini talep etmiştir.
 
@@ -63,6 +67,8 @@ Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155290400)
+
 Davacı vekili; müvekkili ile davalı arasında 15.08.2008 başlangıç tarihli ... AVM’nin 2B-47 nolu bağımsız bölümüne ilişkin kira sözleşmesi bulunduğunu, ödenmeyen 01 Ağustos 2009- 31.12.2010 arası döneme ilişkin kiralar ile 2010 yılı Ekim, Kasım ve Aralık aylarına ait aidat bedellerinin tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -78,6 +84,8 @@ Taraflar arasındaki 15.08.2008 başlangıç tarihli ve 2B- 68 nolu bağımsız 
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159173000)
 
 Davacı vekili; davalının 21.07.2014 tarihli kira sözleşmesi ile kiracı olduğu taşınmazın müvekkili tarafından 23.08.2017 tarihinde satın alındığını, müvekkilinin kira sözleşmesine külli halef sıfatıyla taraf olduğunu, davalının kira bedellerini eksik ödediğini, bakiye kira alacağının tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek; itirazının iptaline, davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -95,6 +103,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152218200)
+
 Davacılar vekili; müvekkillerinin ... Alışveriş Merkezinde bulunan ... sayılı bağımsız bölümü 24.07.2007 tarihli kira sözleşmesi ile davalıya kiraya verdiklerini, kira sözleşmesi devam ederken taraflar arasında imzalanan 14.05.2018 tarihli ek protokol ile kira sözleşmesinin süresinin 31.12.2022 tarihine kadar uzatıldığını, ek protokolün ikinci maddesinde yer alan; "On beşinci kira döneminin hitamından en az 6 (altı) ay önce yazılı olarak Kiralayan tarafından Kiracıya bildirilmesi halinde, Kiracı kiralananı on beşinci kira döneminin hitamında tahliye ederek boş bir şekilde anahtarlarıyla birlikte Kiralayana teslim edecektir.
 
 …
@@ -111,6 +121,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2025/2592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155246000)
+
 Davacı vekili; müvekkili ile davalı şirketin, işyeri niteliğindeki taşınmazın 01.01.2015 başlangıç tarihli kira sözleşmesi ile 10 yıl süre ile kiralanması ve kiralanan yapıda tadilat hususunda anlaştıklarını, ancak kiracı tarafından yapılan işlemlerin ana yapı statiğine zarar vermesi sonucu yapı hakkında belediye tarafından yıkım kararı verildiğini, verilen zararların tespit edildiğini ve giderilmesi için açılan davanın görüldüğü Eskişehir 3. Sulh Hukuk Mahkemesinin 12.12.2019 tarihli ve 2018-3084-2019/2657 nolu kararı ile kira sözleşmesinin ayakta olduğu, akde aykırılık nedeniyle tazminat ve kira tazminatı isteyemeyeceği gerekçesiyle, davanın reddine karar verildiğini, bunun üzerine kira sözleşmesinin ayakta olması nedeniyle 07.07.2015-07.12.2019 arasında tahakkuk eden 54 aylık kira bedeli için Eskişehir 5.
 
 …
@@ -123,6 +135,8 @@ temyiz edilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053245300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında akdedilen satış sözleşmesiyle; davalının 34.... 2539 plakalı aracı müvekkiline devretmeyi ve aracı bir süre daha işletmeye devam ederek her ay 1.800,00 TL kira ödemeyi taahhüt ettiğini, müvekkilinin satış bedeli olan 28.000,00 TL'yi davalıya ödediğini ancak davalının aracın mülkiyetini müvekkiline devretmediği gibi vaat ettiği kira bedelini de ödemediğini, müvekkilin söz konusu alacaklarının tahsili için davalı aleyhine ilamsız icra takibi başlattığını, takibin, davalının itirazı üzerine durduğunu ileri sürerek itirazın iptaline ve icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -141,6 +155,8 @@ Bu itibarla, Mahkemece, davacının, davalıdan sadece geçersiz harici araç sa
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089668100)
 
 Davacı vekili; davalının, ...
 
@@ -162,6 +178,8 @@ Mahkeme kararının hüküm fıkrasının (2) numaralı bendinde yer alan “As�
 
 ## Yargıtay 5. HD 2021/2926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645160400)
+
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -170,6 +188,8 @@ Dava, kira alacağının tahsili amacıyla başlatılan icra takibine itirazın 
 (6098 sayılı Türk Borçlar Kanunu 89.) maddesi uyarınca para alacağına ilişkin davalarda aksi kararlaştırılmadıkça para borcu alacaklının yerleşim yerinde ödenmesi gerektiğinden alacaklının bulunduğu yer mahkemesi de yetkilidir. Dolayısıyla dava, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir.Somut olayda, davacı tarafından davalıya karşı itirazın iptali istemine ilişkin davasının ...Sulh Hukuk Mahkemesinde dava açıldığı, davacının ikametgahının ".../..." olduğu anlaşılmaktadır.Bu durumda, davacının ikametgahının ".../..." olduğundan ve davacı tercih hakkını bu yönde kullandığından, uyuşmazlığın ... Sulh Hukuk Mahkemesince görülüp, sonuçlandırılması gerekmektedirYukarıda açıklanan nedenlerle; 6100 sayılı HMK’nun 21 ve 22. maddeleri gereğince ... Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 08/03/2021 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2020/4460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609451700)
 
 Davalı, cevap dilekçesinde özetle; taraflar arasında 2010 yılında kira sözleşmesi düzenlendiğini, anılan tarihte kiralananın henüz kullanılamaz bir durumda olduğunu, kullanımın söz konusu olmadığını, ilk yıl kira bedelinin 2010 yılında 5000, 2011 yılında ise 5500 tl olduğunu, 30.04.2011 de kira süresinin dolması ile taşınmazın tahliye edildiğini, başka bir dükkan kiralandığını, 2012 yılında dava konusu dükkanı kullanmadığını ve 2012 yılına ait taraflar arasında imzalanmış yazılı bir sözleşme bulunmadığını belirterek davanın reddini istemiştir.
 
@@ -183,6 +203,8 @@ Taraflar arasında 01.05.2010 başlangıç tarihli yıllık 5000 TL kira bedelli
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/9789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566296500)
 
 Davacı 22/08/2011 tarihinde açtığı işbu davada; Taraflar arasında 30.04.2008 tarihli ve 5 yıl süreli plastik kasa kiralama sözleşmesi imzalandığını, sözleşme ile davalıya özel olarak üretilen 243.976 adet katlanabilir plastik meyve kasasının 0,31 TL/ay + KDV kira bedeli üzerinden davalıya kiraya verildiğini, davalının keşide ettiği 22.07.2011 ve 01.08.2011 tarihli ihtarnameler ile sözleşmeye konu kasaları kaybettiğinden bahisle sözleşmeyi haksız ve tek tarafları olarak feshettiğini, sözleşmenin 4. maddesinde kayıp kasa bedelinin 4 Euro+Kdv olarak belirlendiğini, ancak bu bedelin 5 yıl süre ile kira alınacağından hareketle belirlenmiş bir bedel olduğunu, bu nedenle kayıp kasa bedellerinin sözleşme sonunda ödeneceğinin kararlaştırıldığını, kasa bedelleri ve sözleşme süresi sonuna kadar olan kira bedellerinin tahsili için davalı hakkında İstanbul 6.
 
@@ -199,6 +221,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının tüm, davacı
 
 ## Yargıtay 3. HD 2019/5285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514656800)
+
 Davacı, davalının 15.01.2012 başlangıç tarihli kira sözleşmesi ile kiralananda kiracı olduğunu, ödenmemiş kira bedellerine ilişkin olarak girişilen 4 ayrı icra takibine itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına, %20 oranında icra inkar tazminatına ve kiralananın tahliyesine karar verilmesini talep etmiştir.
 
 Davalı, işyeri niteliğinde taşınmazın ruhsat alınabilmesi için masraflar yaptığını, davacının önce ihtar göndermesi gerekirken doğrudan icra takibi yaptığını, kira bedellerinin bir kısmını ödediğini, bu nedenlerle davacıya herhangi bir borcunun bulunmadığını savunarak davanın reddini dilemiştir.
@@ -212,6 +236,8 @@ Davada dayanılan ve hükme esas alınan 15.01.2012 başlangıç tarihli ve bir 
 SONUÇ: Davacı vekilinin kararın(maddi hatanın) düzeltilmesi talebinin kabulü ile, İstanbul 7. Sulh Hukuk Mahkemesinden verilen 29/12/2015 tarihli ve 2014/90 – 2015/933 esas-karar sayılı hükmün onanması hakkında dairece verilen 25.02.2019 tarihli ve 2017/5644 esas 2019/1467 karar sayılı ilamda sehven maddi hata yapıldığı anlaşıldığından, Dairemizin onama ilamının kaldırılmasına …
 
 ## Yargıtay 3. HD 2019/2156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500108600)
 
 Davacı; mülkiyeti kendisine ait olan taşınmazı, davalılardan ...'a 15.02.2014 başlangıç tarihli kira sözleşmesi ile kiraya verdiğini, diğer davalıların kira sözleşmesini kefil sıfatıyla imzaladıklarını, davalı kiracının iş yeri açma ve çalıştırma ruhsatı almadan faaliyette bulunması nedeniyle, kiralananın belediye tarafından 25/11/2014 tarihinde mühürlendiğini, ödenmeyen kira alacağının tahsili ve kiralanandan tahliyesi istemiyle davalılar aleyhine icra takibi başlatıldığını, hem borca hem de kira sözleşmesindeki imzaya itiraz ettiklerini, davalıların haksız ve kötüniyetli itirazları nedeniyle takibin durduğunu ileri sürerek; itirazın iptali ile takibin devamına, davalılar aleyhine icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -235,6 +261,8 @@ O halde; itirazın iptali isteminin davalı ... yönünden hukuki yarar yokluğu
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı ...'un sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasından," Davalı ...'un icra takibindeki ödeme emrine tebliğden itibaren 7 günlük yasal süresi içinde itiraz etmediği gerekçesi ile itirazının reddine ve onunla ilgili icra takibinin devamına ... Batı 7. İcra Müdürlüğü'nün 2014/37646 Esas sayılı dosyası ile karar verildiğinden, bu davalı yönünden iptal edilebilecek yasal bir itiraz bulunmadığından bu davalı hakkında açılan davanın husumet yokluğundan HMK'nun 114/1-d ve 115 maddesi gereğince dava şartı noksanlığından usulden reddine," bendinin hükümden çıkartılmasına ve yerine " Davacının, davalı ... yönünden itirazın iptali davası açmakta hukuki yararı bulunmadığından HMK'nın 114/1-h ve 115/2. maddesi gereğince dava şartı yokluğundan davanın usulden reddine," ifadesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 3. HD 2019/1307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508698800)
 
 Davacı; taraflar arasındaki kira sözleşmesine istinaden peşin olarak ödenmiş olan kira bedelinin tahliye tarihine kadar olan kısmının mahsubu sonucu bakiye fazla ödenen kira bedelinin iadesi amacıyla başlatılan takibe yapılan itirazın iptaline karar verilmesini istemiştir.
 

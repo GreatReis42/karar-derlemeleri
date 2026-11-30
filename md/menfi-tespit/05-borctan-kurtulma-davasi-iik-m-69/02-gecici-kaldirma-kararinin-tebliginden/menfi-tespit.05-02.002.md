@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2017/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295839100)
+
 Davacı vekili, borca batık durumda olan müvekkili şirketin dilekçe ekinde sunulan iyileştirme projesi ile erteleme süresi içinde borca batıklıktan kurtulacağını ileri sürerek, şirketin iflasının ... yıl süreyle ertelenmesini talep ve dava etmiştir.
 
 …
@@ -33,6 +35,8 @@ olduğu, verimli çalışma imkanına sahip olduğu, projenin bölge, pazar ve �
 SONUÇ: Yukarıda açıklanan nedenlerle, müdahiller T.C. ... A.Ş., ... ve ..., T. ... ... A.Ş., ... A.Ş., Aslantaş Tarım Ürn. Nak. San. ve Tic. Ltd. Şti. vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2016/16185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/287086000)
 
 Davacı alacaklı vekili, borçlu şirket aleyhine başlatılan takip nedeniyle yapılan haciz sırasında davalı 3. kişi lehine istihkak iddiasında bulunulduğunu, bu iddianın kötü niyetli olarak borçtan kurtulmak ve mal kaçırmak amacıyla ileri sürüldüğünü belirterek istihkak iddiasının reddine, karar verilmesini talep ve dava etmiştir.
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı 3. kişi vekilinin temyiz itira
 
 ## Yargıtay 23. HD 2016/3319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246967100)
+
 Davacı vekili, 1989 yılında kurulan müvekkil şirketin PVC pencere ve kapı üretimi sektöründe faaliyet gösterdiğini, ayrıca tesislerinde imal ettiği ürünlerin, montaj ve bakım işlerini de yüklenici firma vasfı ile üstlenerek yerine getirdiğini, şirketin 2013 yılına kadar 15 yıl boyunca sektörün en büyük ihracatçılarından birisi olduğunu, mevcut durumda borca batık olduğunu, bu olumsuzluklara rağmen müvekkili şirketin 2015 yılında asgari 5.300.000,00-EURO ihracat gerçekleştirmeyi hedeflediğini, yurtiçi satışlarla birlikte 2015 yılında 6.000.000,00-EURO ciro yapmayı hedeflediklerini ileri sürerek müvekkili şirketin borca batıklık halinin tespiti ile iyileştirme projesindeki çalışmalar dahilinde iflasının 1 yıl süre ile ertelenmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, müdahil .... A.Ş. vekili ile .... ve
 
 ## Yargıtay 12. HD 2015/16366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173037400)
+
 Alacaklı tarafından genel haciz yoluyla ilamsız icra takibine başlandığı, ödeme emrinin tebliği üzerine borçluların yasal sürede icra dairesine verdikleri dilekçe ile takip dayanağı belgelerdeki imzanın kendilerine ait olmadığı ve borcun bulunmadığını ileri sürerek itiraz ettikleri, alacaklının İİK'nun 68/a maddesi uyarınca itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece itirazın geçici olarak kaldırılmasına karar verildiği ve talep üzerine borçluların mallarına haciz konulduğu, borçluların Borçtan Kurtulma davası açması üzerine icra müdürlüğünce 08.11.2013 tarihinde, borçtan kurtulma davası nedeniyle takibin durdurulmasına , takip durdurulduğundan hacizlerin fekkine, sonra hacizlerin fek talebinin reddine, daha sonra durduruma kararının sadece tazminat yönünden olduğuna dair kararın tavzihine, şeklinde aynı gün içinde üç ayrı karar alındığı ,icra memurunun bu kararlarına karşı borçlular, müdürlüğün fek istemini yeniden değerlendirerek reddine dair kararın iptalini, alacaklı ise 08.11.2013 tarihinde verilen üç ayrı kararın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece, dosyalar birleştirilerek haczin fekki talebinin reddine dair 08.11.2013
 tarihli kararın kaldırılmasına, alacaklının şikayetinin (birleşen dosya) reddine karar verildiği anlaşılmıştır.
 
@@ -74,6 +82,8 @@ tarihli kararın kaldırılmasına, alacaklının şikayetinin (birleşen dosya)
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2013/18147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485340900)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; asıl dava yönünden davalının takas isteminin kabulüne; ... 1.
 
@@ -86,6 +96,8 @@ Birleştirilen davalar borçtan kurtulma davası olup İİK.'nın 69/2 maddesind
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/8678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888162100)
 
 Davacı vekili, müvekkilinin davalıdan 3800 TL borç para alıp 2.500 Dolarlık senet verdiğini, senede bağlı borcu ödemesine rağmen davalının 15.01.2004 tarihinde ... 1.İcra Müdürlüğünün 2004/201 esas sayılı dosyadan takibe geçtiğini, takip konusu senetteki imzanın müvekkiline ait bulunmadığını, müvekkilinin davalıya senetli veya senetsiz borcu olmadığını ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -189,6 +201,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## Diyarbakır BAM 4. HD 2026/176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195627600)
+
 Davacı vekili dava dilekçesinde: Müvekkili ile davalı arasındaki ticari ilişki nedeniyle fatura düzenlendiğini ve bedelinin fatura kesim tarihinde ödenmesi gerekirken ödenmediğini, 42.434,00 TL asıl alacak ve 920,00 TL işlemiş faiz olmak üzere toplamda 43.354,00 TL'nin tahsili amacıyla Diyarbakır İcra Müdürlüğünün 2021/118214 Esas sayılı dosyası üzerinden başlatılan icra takibinin davalının haksız itirazı üzerine durduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak ve dava değerini 1.000,00 TL göstererek itirazın iptali ve takibin devamı ile davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına hükmedilmesini istemiş, UYAP üzerinden gönderdiği 26.05.2022 havale tarihli dilekçe ile talep sonucunu ıslah ettiğini ileri sürerek 43.354,00 TL'nın davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
 …
@@ -204,6 +218,8 @@ Bir fatura alan kişi aldığı tarihten itibaren sekiz gün içinde, faturanın
 Davalı vekilinin istinaf başvurusunun kabulü ile istinaf incelemesine konu ilk derece mahkemesi kararının 6100 sayılı Kanunun 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2026/113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190573400)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafça iddia edildiği biçimde taraflar arasındaki sözleşmenin 2018 tarihli olmadığını, davalı şirket yetkilisi ...'ın öncesinde şahıs şirketi olup, sonrasında davalı şirket olarak bir tüzelkişiliğe sahip olduğunu, Halka arz ve Danışmanlık sözleşmesinin taraflarca ilk olarak 04.02.2014 tarihinde davalı şirket yetkilisi ... ile imzalandığını, sonrasında şahıs şirketi yerine ticaret şirketi olan davalı şirket ile tarafların ayrıca bir halka arz sözleşmesi imzaladığını, davacının iddialarının aksine taraflar arasında halka arz ve danışmanlık işlemlerinin 04.02.2014 tarihinde anılan sözleşmenin imzalandığı tarihte başladığını, sözleşmenin imzalandığı günden itibaren bilfiil 4 sene boyunca davacı şirketin halka arzının tamamlanması için işlemleri tamamlayan davalı şirket yetkilisinin nihayetinde şirket hisselerinin tam halka arz edileceği safhada davacıların halka arz işlemlerinden haksız olarak vazgeçtiklerini, davacıların halka arz işlemlerinin davalı şirket ve yetkilisi tarafından eksiksiz ve tam olarak yerine getirildiğini bildikleri halde borçtan kurtulmak için iş bu davayı açtıklarını, halka arz işlemlerini eksiksiz tamamlayan ancak
 hiç bir sebep yokken kendi istekleri ile işlemi geri çeken davacıların halka arz işleminin tamamlanması halinde ödeyecekleri bedel karşılığında davalı müvekkiline ihtilaf konusu senedin verildiğini, senedi vadesinde ödemeyen bir borçlunun anılan faturaya da itiraz edeceğinin tartışmasız olduğunu, 19.09.2017 tarihinde davacı şirketin .... ... ....A.Ş ile Halka Arza Aracılık ve Yüklenim Sözleşmesi imzalandığını, bu kurum tarafından yapılan hisse birim fiyatının tespitine ilişkin çalışma neticesinde çıkan rakamın iskonto edilmiş hali ile 1.84 TL olduğunu, SPK tarafından da bu birim fiyatın uygun görüldüğünü, şirketin 17.000.000 lot hissesinin 1.84 fiyattan satılması ile oluşan tutarın 31 milydn 280 bin TL olduğunu, davacı ile daalı arasında imzalanan sözleşmenin ücrete ilişkin maddesi gereğince de bu rakam üzerinden % 11 + KDV anlaşma sağlandığını, müvekkili şirketin alması gereken bedelin 4.060.144 TL olduğunu, senetteki imzalar incelendiğinde ortada sahte bir belge olmadığı gibi senet üzerindeki imzaların da senedi bizatihi müvekkiline veren davacı taraflara ait olacağının görüleceğini beyan ederek davanın reddine karar verilmesini talep etmiştir.
@@ -227,6 +243,8 @@ belge ve bilgiye ulaşılamadığı, imzalalan sözleşme şartları gereği, da
 Bakırköy 7. Asliye Ticaret Mahkemesinin 2018/555 Esas, 2022/53 Karar sayılı ve 20/01/2022 tarihli kararının 6100 sayılı HMK'nun 353/1-a.6 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2026/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187745700)
 
 Davacı Sermak Metal San. Tic. Ltd.
 

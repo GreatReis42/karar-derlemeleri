@@ -60,7 +60,7 @@ Velayet düzenlemesinde asıl olan çocuğun üstün yararıdır. Müşterek ço
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86415800)
 
-Velayeti annede bulunan Yakup 17.11.2013 doğumlu olup, idrak çağındadır. Çocuk Haklarının Kullanılmasına İlişkin Avrupa Sözleşmesinin 3. ve 6. maddeleri ve Birleşmiş Milletler Çocuk Hakları Sözleşmesinin 12. maddesi gereğince idrak çağında olan çocuk mahkemece dinlenilmiş ve velayetinin babaya verilmesi yönünde irade beyanında bulunmuştur. Davacı tanık beyanlarından, davalı annenin velayet görevini gereği gibi yerine getirmediği de anlaşılmaktadır. Babanın velayeti ifa edemeyeceği yönünden bir delil de yoktur. Davanın kabulüne karar verilmesi gerekirken yazılı şekilde reddine karar verilmesi doğru görülmemiştir.
+Velayeti annede bulunan ... ... doğumlu olup, idrak çağındadır. Çocuk Haklarının Kullanılmasına İlişkin Avrupa Sözleşmesinin 3. ve 6. maddeleri ve Birleşmiş Milletler Çocuk Hakları Sözleşmesinin 12. maddesi gereğince idrak çağında olan çocuk mahkemece dinlenilmiş ve velayetinin babaya verilmesi yönünde irade beyanında bulunmuştur. Davacı tanık beyanlarından, davalı annenin velayet görevini gereği gibi yerine getirmediği de anlaşılmaktadır. Babanın velayeti ifa edemeyeceği yönünden bir delil de yoktur. Davanın kabulüne karar verilmesi gerekirken yazılı şekilde reddine karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 2. HD 2013/30008 K.
 

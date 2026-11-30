@@ -315,13 +315,13 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847161600)
 
-Davalı, kendisinin de zilyetliğin devri sözleşmesinde imzası bulunan Sebahat Malgüç’ün mirasçısı olduğunu, açılan davanın reddini savunmuştur.
+Davalı, kendisinin de zilyetliğin devri sözleşmesinde imzası bulunan ...’ün mirasçısı olduğunu, açılan davanın reddini savunmuştur.
 
 Mahkemece, taleple bağlı kalınarak toplam olarak 3.900,00 TL ecrimisilin davalıdan alınarak davacılara verilmesine karar verilmiş, elatmanın önlenmesi talebi olduğu halde bu konuda olumlu ya da olumsuz bir hüküm kurulmamıştır.
 
 …
 
-Türk Medeni Kanununun 683.maddesi hükmü gereğince bir şeye malik olan kimse, o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir. Bir başkası tarafından malına haksız elatılmışsa, bunun giderilmesini dava edebilir. Türk Medeni Kanununun 684.maddesi hükmüne göre de bir şeye malik olan kimse o şeyin bütünleyici parçalarına da malik olur. Anılan yasanın 718.maddesinde ise arazi üzerindeki mülkiyetin yapıları da kapsayacağı hükme bağlanmıştır. Kısaca, arsa üzerindeki binanın veya bağımsız bölümlerin malikleri ayrı, burada yer alan ve tapu kaydı kapsamında bulunan “kaçak” bağımsız bölümü ayrı olarak düşünmek mümkün değildir. Hal böyle olunca, 253 ada 11 parsel sayılı taşınmazda kat mülkiyeti maliklerinin tamamı çekişme konusu yer üzerinde mülkiyet hakkı sahipleridir. Bu durumda, 6 ve 7 numaralı bağımsız bölümler tarafların ortak mirasbırakanı Murat Malgüç adına kayıtlı olduğundan, diğer kat mülkiyeti sahipleri gibi hem davacıların hem de davalının dava konusu yer üzerinde tapuya dayalı hakları bulunmaktadır.
+Türk Medeni Kanununun 683.maddesi hükmü gereğince bir şeye malik olan kimse, o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir. Bir başkası tarafından malına haksız elatılmışsa, bunun giderilmesini dava edebilir. Türk Medeni Kanununun 684.maddesi hükmüne göre de bir şeye malik olan kimse o şeyin bütünleyici parçalarına da malik olur. Anılan yasanın 718.maddesinde ise arazi üzerindeki mülkiyetin yapıları da kapsayacağı hükme bağlanmıştır. Kısaca, arsa üzerindeki binanın veya bağımsız bölümlerin malikleri ayrı, burada yer alan ve tapu kaydı kapsamında bulunan “kaçak” bağımsız bölümü ayrı olarak düşünmek mümkün değildir. Hal böyle olunca, 253 ada 11 parsel sayılı taşınmazda kat mülkiyeti maliklerinin tamamı çekişme konusu yer üzerinde mülkiyet hakkı sahipleridir. Bu durumda, 6 ve 7 numaralı bağımsız bölümler tarafların ortak mirasbırakanı ... adına kayıtlı olduğundan, diğer kat mülkiyeti sahipleri gibi hem davacıların hem de davalının dava konusu yer üzerinde tapuya dayalı hakları bulunmaktadır.
 Bu yerden intifaları engellendiğinden davacılar ecrimisil adı altında en az kira kaybı zararı isteyebilirlerse de kuşkusuz bu hakları miras yoluyla kendilerine intikal edecek payları ile sınırlıdır.
 
 …

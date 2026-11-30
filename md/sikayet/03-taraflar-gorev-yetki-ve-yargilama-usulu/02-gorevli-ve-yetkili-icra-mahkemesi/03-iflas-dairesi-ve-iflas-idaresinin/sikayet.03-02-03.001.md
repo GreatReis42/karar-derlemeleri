@@ -42,6 +42,8 @@ Davacı üçüncü kişi vekili temyiz itirazlarının kabulü ile direnme karar
 
 ## Yargıtay HGK 2023/272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895418800)
+
 İşlem kavramından ilk olarak icra ve iflas memuru olarak ve icra ve iflas dairesi adına yaptığı işlemlerin anlaşılması gerekir. İşlemin bizzat icra veya iflas memuru tarafından yapılmış olması gerekmez. Örneğin icra veya iflas dairesinin (müdürlüğünün) tebliğleri ... idaresi tarafından yapıldığı hâlde, posta memurunun icra dairesini (müdürlüğünü) temsilen yaptığı kanuna veya usulüne aykırı tebliğ işlemi dahi icra dairesinin (müdürlüğünün) işlemi olarak kabul edilmektedir. İşlemi yapan memurun şikâyet sırasında o dairede hâlen çalışıyor olup olmamasının da bir önemi yoktur (Hakan Pekcanıtez, Cemil Simil, İcra-İflas Hukukunda Şikâyet, ..., 2017, s.60-61).
 
 …
@@ -49,6 +51,8 @@ Davacı üçüncü kişi vekili temyiz itirazlarının kabulü ile direnme karar
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen nedenler ve yukarıda açıklanan genişletilmiş gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863756700)
 
 Şikâyeti medeni usul hukukunda yer alan hiçbir dava çeşidi içine sokmak mümkün değildir. İİK’nın 16. maddesine göre icra ve iflas dairesi işlemlerine karşı şikâyet yoluna ancak kanunun çözümünü mahkemeye bırakmadığı konularda (örneğin İİK'nın 142. maddesi uyarınca sıra cetveline itiraz davası) gidilebilir. Kanun koyucunun bazı hâllerde şikâyet yolunu kapalı tutmasının nedeni, takibe bağlı maddi hukuka ilişkin sorunların mahkemelere bırakılması düşüncesidir (Pekcanıtez, Hakan/ Simil, Cemil: İcra ve İflas Hukukunda Şikâyet, ... 2017, s. 31, 49).
 
@@ -60,6 +64,8 @@ Borçlular ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile direnme 
 
 ## Yargıtay HGK 2022/384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791395100)
+
 Yargıtay Hukuk Genel Kurulunun 09.04.2019 tarihli ve 2017/12-331 E., 2019/425 K. sayılı kararında da benimsendiği üzere takip dayanağı belgeler kambiyo senedi niteliğinde çek olduğundan, çeklerin ibraz sürelerinin dolduğu tarih dikkate alındığında, somut olaya 6762 sayılı Türk Ticaret Kanunu’nun (6762 sayılı TTK) 726 ve 730. maddesinin göndermesi ile 662 ve 663. maddelerinin uygulanması gerekir. TTK’nın 726. maddesi uyarınca hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları, ibraz müddetinin bitiminden itibaren altı ay geçmekle müruruzamana uğrar. 818 sayılı Borçlar Kanunu’nun (BK) 133. maddesine nazaran daha özel nitelikte bulunan ve 6762 sayılı TTK’nın 730/18. maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanun’un 662. maddesinde zamanaşımını kesen sebepler dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi şeklinde sınırlı olarak sayılmıştır.
 6762 sayılı TTK’nın 663. maddesi gereğince zamanaşımı kesilince son işlem tarihinden itibaren müddeti aynı olan yeni bir zamanaşımı işlemeye başlar ve zamanaşımını kesen işlem hangi borçlu hakkında gerçekleşmiş ise ona karşı hüküm ifade eder. Ayrıca alacaklının yaptığı takibin devamını sağlayıcı nitelikte her takip işlemi ile de zamanaşımı kesilir ve yeni bir süre işlemeye başlar. Yargıtay Hukuk Genel Kurulunun 09.02.2021 tarihli ve 2017/12-351 E., 2021/57 K. sayılı kararında da benimsendiği üzere alacaklı tarafından icra işlemi (örneğin borçlu veya icra kefilinin mallarının haczedilmesi talebi) yapıldığı anda zamanaşımının kesilmesi gerekmekte olup, ayrıca icra memurunca icra takip işlemi yapılmasına ihtiyaç yoktur. Çünkü alacaklı taraf icra işlemi ile kendi üzerine düşeni yapmaktadır.
 
@@ -69,6 +75,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2021/1147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720101000)
+
 Şikayet icra (ve iflas) dairelerinin kanuna aykırı olan veya hadiseye uygun bulunmayan işlemlerinin iptali veya düzeltilmesi veya yerine getirilmeyen veya sebepsiz sürüncemede bırakılan bir hakkın yerine getirilmesi için başvurulan kendine özgü bir kanun yoludur. Şikayet, icra iflas dairesinin icra-iflas hukuku ile ilgili hükümleri uygulamaması veya yanlış uygulaması nedenine dayanır. Başka bir deyimle, şikayet icra müdürü tarafından takip hukukuna ilişkin hükümlerin yanlış uygulanması hâlinde söz konusudur. Şikayet ile icra (ve iflas) dairesinin takip hukukuna ilişkin görevlerini hiç yapmadığı veya yanlış yaptığı ileri sürülür. Şikayet sebepleri arasında yer alan “icra müdürü işleminin kanuna aykırı olması; bir kanun hükmünün hiç uygulanmaması veya yanlış uygulanmasıdır (Prof. Dr. Baki Kuru, İcra İflas Hukuk El Kitabı, sayfa 104-109). Buradaki kanun deyimine başta İİK olmak üzere diğer kanun tüzük ve yönetmelik dahildir.
 
 …
@@ -76,6 +84,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 Her somut olayın özelliğine göre kullanılması gereken takdir hakkı yerel mahkeme tarafından doğru yönde kullanılmış olup mahkemenin icra dosyasının safahatına göre borçluluğu belirlenmemiş şikayetçi hakkında takibin durdurulması ve malların üzerindeki hacizlerin kaldırılmasına duruşma açılmaksızın karar vermesinde bir isabetsizlik bulunmadığı ve kararın onanması görüşünde olduğumuzdan sayın çoğunluğun aksi yönde oluşan bozma kararına katılamıyoruz.
 
 ## Yargıtay HGK 2021/738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685291600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 29.09.2009 tarihinden iş sözleşmesini haklı nedenlerle feshettiği 03.05.2011 tarihine kadar davalıya ait taş ocağında vagon direkçi ve dinamit ateşçisi olarak üç öğün yemek ve işçi koğuşundan yararlanmak suretiyle aylık net 1.970TL ücretle hafta tatili ve yıllık izin kullandırılmaksızın haftanın 7 günü 08.00-19.00 saatleri arasında çalıştığını ileri sürerek kıdem tazminatı, yıllık izin, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsilini talep etmiştir.
 
@@ -89,6 +99,8 @@ Nitekim Yargıtay Hukuk Genel Kurulunun 16.02.2021 tarihi 2020/126 E, 2021/83 K.
 
 ## Yargıtay HGK 2021/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660687100)
+
 Birinci ön sorun; borçlu şirket hakkında İstanbul 4. Asliye Ticaret Mahkemesinin 02.03.2017 tarihli ve 2016/193 E., 2017/195 K. sayılı kararı ile; davanın kabulü ile borçlu şirketin iflasına, iflasın 02.03.2017 tarihi itibariyle açılmasına karar verilmiştir. Hukuk Genel Kurulunun 06.12.2017 tarihli geri çevirme kararı ile diğer hususlarla birlikte “Direnme kararının borçlu (müflis) şirketin iflas idaresine tebliğ edilip, temyiz süresinin de beklenmesi”ne karar verilmiş ancak yerel mahkemece tebliğ işlemi yapılmamıştır. İcra mahkemesince direnme kararı 06.05.2014 tarihinde verilmiş, direnme kararı borçlu şirket vekili tarafından 07.05.2014 tarihinde süre tutum dilekçesi ile temyiz edilmiş, mahkemenin direnme kararı borçlu şirket vekiline 15.05.2014 tarihinde tebliğ edilmiştir. Borçlu şirket hakkında 02.03.2017 tarihinde iflas kararı verilmesi, ancak (henüz) kesinleşmemesi karşısında direnme kararının ve borçlu şirket vekilinin temyiz dilekçesinin iflas idaresine tebliğinin gerekip gerekmediği hususudur.
 
 …
@@ -97,6 +109,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2020/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615711000)
+
 Somut olayda müflis şirket iflas idaresince 17.07.2001 tarihinde üçüncü kişiye ihale edilen taşınmaz ihalesinin, ihaleye fesat karıştırıldığı, satış tarihinde tahrifat yapılarak satış tarihi öncesinde ihale yapıldığı, taşınmazın son imar durumunun getirilmediği, sit alanı içinde gösterildiği, düşük bedelle satıldığı gibi ihalenin feshi konusu olabilecek sebeplerle 07.06.2005 tarihinde asliye hukuk mahkemesince tapu iptali ile adına tescili için dava açmıştır. Mahkemece, husumette ret kararının 1.
 Hukuk Dairesince bozulması üzerine verdiği ikinci kararda davacının icra mahkemesine yaptığı ihalenin feshi isteklerinin reddedilip kararın kesinleştiği, yolsuz tescile ilişkin bir nedenin bulunmadığı gerekçesi ile davanın yine reddine karar verildiği, davacının temyizi üzerine Özel Dairece bu kez ihalenin feshi isteklerinin icra mahkemesince reddedilmiş olması temelde yolsuz olan tescil nedenini ortadan kaldırmayacağı, iflas zabıt defterinde yapılan tahrifatın hileli davranış olarak değerlendirilip değerlendirilmeyeceği ve sıra cetveline itiraz davasının devam ederken satış kararı alınmasının ihaleye katılımı azaltıp azaltmadığı değerlendirilerek sonucuna göre karar verilmesi gerekçesi ile mahkeme kararını bozduğu, mahkemenin karara uyup verdiği üçüncü kararda yolsuz tescil nedeni ile davanın kabulüne karar verildiği, kararın davalı vekilince temyizi üzerine bu kez Özel Daire iflas zabıt defterindeki tahrifatın hileli davranış olarak değerlendirilemeyeceğinden davanın reddine karar verilmesi gerekçesi ile kararı bozduğu, mahkemenin kararında direndiği anlaşılmaktadır.
 
@@ -104,9 +118,13 @@ Yukarıda belirtilen ilke ve kurallar göz önüne alındığında, icra dairesi
 
 ## Yargıtay HGK 2019/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579508400)
+
 Somut olayda; İİK'nın 186. maddesinin 1. fıkrası uyarınca ihtiyaten haczedilen mallar kesinleşen iflas kararı ile iflas masasına intikal ettiği için ihtiyati hacizlerin fekkine ilişkin olarak icra mahkemesine yapılan şikâyetin konusu kalmadığından alacaklı vekilinin direnme kararını temyizde hukuki yararı bulunmadığından temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay HGK 2016/1046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269459200)
 
 Mahkemece, borçlulardan ... ve ...’nin istemleri süre yönünden reddedilmiş, diğer borçlular yönünden ise, öne sürülen hususların dar yetki ile donatılan icra mahkemesinde tartışma imkan ve kabiliyeti bulunmadığından bahisle istemlerinin reddine karar verildiği anlaşılmıştır.
 
@@ -122,6 +140,8 @@ SONUÇ: Şikâyet olunan banka vekilinin temyiz itirazlarının kabulü ile dire
 
 ## Yargıtay HGK 2016/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213050100)
+
 Mahkemece, borçlulardan ... ve ...’nin istemleri süre yönünden reddedilmiş, diğer borçlular yönünden ise, öne sürülen hususların dar yetki ile donatılan icra mahkemesinde tartışma imkan ve kabiliyeti bulunmadığından bahisle istemlerinin reddine karar verildiği anlaşılmıştır.
 
 …
@@ -133,6 +153,8 @@ Davalı alacaklı ...vekili;gerçek kişi davacıların müşterek borçlu oldu�
 Dosyada mevcut ticaret sicil gazetesi örneğinden davacı borçlulardan ...AŞ’nin 25.12.2012 tarihinde iflasına karar verildiği, bozma ilamı ve bozmadan sonra yapılan yargılama nedeniyle tensip ve duruşma gününün Bakırköy 1. İcra ve İflas Müdürlüğü’ne -Basit Tasfiye- tebliğ edildiği, bozmadan sonraki oturumda iflas idaresinin hazır bulunmadığı gibi vekille de temsil edilmediği, açıklanan durum karşısında şikayetçi şirketin taraf ehliyetinin ancak iflas idaresince kullanılabileceği ve anılan şirket bakımından vekalet ilişkisinin ortadan kalkmış olduğu anlaşılmaktadır.
 
 ## Yargıtay HGK 2015/1035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112869900)
 
 Mahkemece “...davalı alacaklı tarafça borçlu aleyhine takip yapıldığı evinin haczedilip davacıya 103 davetiyesi tebliğ edildiği, davacının haciz işlemini bu tarihlerde öğrenmiş sayıldığı, haczedilmezlik şikayetinin süresiz şikayete konu olmayıp İİK 16/1 maddesi gereğince yedi gün içinde yapmak gerektiği davanın genel şikayet süresi geçtikten sonra yapıldığı …’’ gerekçesiyle talebin reddine karar verilmiş; şikayet eden-borçlu vekilinin temyiz istemi üzerine hüküm, Özel Dairece yukarıya metni aynen alınan ilamı ile bozulmuştur.
 
@@ -148,6 +170,8 @@ SONUÇ :Şikayet eden-borçlu vekili temyiz itirazlarının kabulü ile, direnme
 
 ## Yargıtay HGK 2014/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84136400)
+
 Davacı S.. D.. vekili 23/06/2009 harç tarihli dava dilekçesinde özetle; “Konya 3.İcra Müdürlüğü’nün 2007/6137 Esas sayılı dosyasında müvekkili aleyhine yapılan takibine ilişkin olarak müvekkilinin, maliki olduğu gayrimenkulde yapılan kıymet takdiri tutanağından ancak 19.06.2009 tarihinde muttali olduğunu, yapılan kıymet takdiri tebliğinin usulsüzlüğüne ilişkin olarak Konya 1. İcra Hukuk Mahkemesi’nin 2009/944 Esas sayılı dosyasında dava açtığını, bu nedenle süresi içinde meskeniyet iddiasında bulunduğunu iddia ederek meskeniyet iddiasının kabulüne” karar verilmesini istemiştir.
 
 Davalı SHÇEK vekili 13.07.2009 havale tarihli cevap dilekçesinde özetle; “… haczedilen gayrimenkule ilişkin 103 davetiyesi çıkarıldığını, yasal süresi içinde itiraz edilmediğini, 2004 sayılı İİK’na tabi süresi içinde yapılmayan tüm itirazların ve meskeniyet iddiasının reddine” karar verilmesini talep etmiştir.
@@ -162,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı-alacaklı vekilinin, temyiz it
 
 ## Yargıtay HGK 2006/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76744900)
+
 İcra Mahkemesi'nce davacı banka alacağına imtiyaz tanıyan bir yasa hükmü bulunmadığı, şikayetin reddine ilişkin karar sonucuna göre iflas idaresince işlem yapılabileceği gerekçesiyle davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -169,6 +195,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı-alacaklı vekilinin, temyiz it
 Dava dilekçesinde, sıra cetvelinin iptaline ve davacı banka alacağının birinci sıraya yazılmasına karar verilmesi istenilmiştir.
 
 ## Yargıtay HGK 2006/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76666200)
 
 Taraflar arasındaki “şikayet” davasından dolayı yapılan yargılama sonunda; Adana 1.İcra Mahkemesi’nce davanın reddine dair verilen 14.12.2004 gün ve 2004/518 E,- 818 K. sayılı kararın incelenmesi davacılar vekili tarafından istenilmesi üzerine, Yargıtay 12.Hukuk Dairesi’nin 22.07.2005 gün ve 2005/11890-16347 sayılı ilamiyle; (...Müştekiler vekilinin icra mahkemesine başvuru nedeni icra mahkemesince (HUMK.nun 101 ve müteakip maddeleri kapsamında olmayan) İİK hükümlerine göre şikayetin sonucuna kadar takibin durdurulmasına ilişkin verilen karar icra mahkemesince kaldırılmadığı halde iflas masası memurlarının 11.06.2004 tarihli müracaatı üzerine, mahkemece HUMK.nun 112.maddesi gerekçe gösterilerek tedbirin devamına karar verilmediği için kendiliğinden kalktığından söz edilerek verilen karar üzerine icra müdürlüğünce yapılan işlemlerin iptalini içermektedir. Öncelikle belirtelim ki, İİK hükümlerine göre icra mahkemesince takibin geçici olarak durdurulmasına karar verilmesi HUMK.nun 101 ve müteakip maddeler kapsamında kalmadığından duran takibin devamı ancak icra mahkemesince yeniden takibin devamına ilişkin kararın verilmesine bağlıdır.
 Bu nedenle mahkemece şikayet konusu dosya içerikleri incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken somut olayla örtüşmeyen gerekçelerle şikayetin reddine ve tedbirin kaldırılması şeklinde sonuca gidilmesi doğru olmadığından mahkeme kararının bozulması gerekirken onandığı anlaşılmakla müştekiler vekillerinin karar düzeltme isteminin kabulüne karar vermek gerekmiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
@@ -243,6 +271,8 @@ Bir alacağın rüçhanlı olmadığına yönelik şikayet, alacağın özüne i
 
 ## Yargıtay 12. HD 2026/606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202749800)
+
 Somut olayda, davacının; iflas idaresinin 01.11.2024 tarihli işleminin iptali istemiyle icra mahkemesine başvurduğu, Bakırköy 9. İcra Hukuk Mahkemesinin 13.03.2025 tarih ve 2024/547 E.-2025/156 K. sayılı kararı ile şikayetin kabulüne karar verildiği, davalılar tarafından, şikayetin kabulüne dair İlk Derece Mahkemesi kararına karşı istinaf yoluna başvurulduğu, İsatnbul Bölge Adliye Mahkemesi 20. Hukuk Dairesinin 17.07.2025 tarih ve 2025/1859 E.-2025/2151 K. sayılı kararı ile istinaf başvurusunun İİK’nın 365/3. maddesi gereği reddedildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
 …
@@ -250,6 +280,8 @@ Somut olayda, davacının; iflas idaresinin 01.11.2024 tarihli işleminin iptali
 SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi’nin temyiz talebinin reddine dair son kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2025/5959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186366200)
 
 İflasına karar verilen şirket, medeni haklardan istifade ve medeni hakları kullanma ehliyetini kaybetmiş olmaz. Sadece, İİK.nın 191. maddesi gereğince, iflas masasına giren hak ve mallar üzerinde tasarruf hakkını kaybeder. Bir başka deyişle, anılan mallar üzerindeki tasarruf yetkisi, iflas masasına geçer. İflas masasına dahil olmayan hususlarda tasarruf hakkını haiz olduğu gibi, şahsa bağlı hakları da kullanabilir.
 

@@ -87,7 +87,7 @@ Anataşınmazın mimari projesine göre ön bahçe sınırına yapılan bahçe d
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124185800)
 
-Somut olayda davacı kat malikini temsilen toplantıya, annesi Sevil Gündoğdu'nun katıldığı ve bağımsız bölümü annesinin kullandığı, böylece alınan kararda da oybirliğinin sağlandığı kabul edilerek mahkemece dava reddedilmişse de, yasanın yukarıda açıklanan hükmü gereğince karara kat malikinin katılması ya da yerine katılan kişinin vekaleten oy kullanması halinde vekaletnamesinin mahkemeye ibraz edilmesi gerekir. Davacının adına toplantıya katılan annesi Sevil Gündoğdu'nun vekaletnamesi ibraz edilemediğine göre, yasanın yukarıda açıklanan şartları doğrultusunda bir araştırma yapılıp sonucuna göre bir karar verilmesi gerekirken yerinde olmayan gerekçe ile davanın reddine karar verilmesi doğru görülmemiştir.
+Somut olayda davacı kat malikini temsilen toplantıya, annesi ...'nun katıldığı ve bağımsız bölümü annesinin kullandığı, böylece alınan kararda da oybirliğinin sağlandığı kabul edilerek mahkemece dava reddedilmişse de, yasanın yukarıda açıklanan hükmü gereğince karara kat malikinin katılması ya da yerine katılan kişinin vekaleten oy kullanması halinde vekaletnamesinin mahkemeye ibraz edilmesi gerekir. Davacının adına toplantıya katılan annesi ...'nun vekaletnamesi ibraz edilemediğine göre, yasanın yukarıda açıklanan şartları doğrultusunda bir araştırma yapılıp sonucuna göre bir karar verilmesi gerekirken yerinde olmayan gerekçe ile davanın reddine karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 18. HD 2015/15351 K.
 

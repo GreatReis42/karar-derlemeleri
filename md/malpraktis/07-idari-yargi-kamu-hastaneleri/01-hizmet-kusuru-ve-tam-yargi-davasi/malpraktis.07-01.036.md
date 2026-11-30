@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6746 E., 2021/1751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697155300)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; dosya kapsamında …
 Üniversitesi Dahili Tıp Bilimleri Bölümü Adli Tıp Anabilim Dalı Başkanlığı'nca hazırlanan 27/04/2015 tarihli raporda; davalı idare tarafından olaya zamanında müdahale edildiği, Tuzluca Devlet Hastanesi'nde, Iğdır Devlet Hastanesi'nde ve Dicle Üniversitesi'nde yapılan tıbbi müdahalelerde eksiklik, geç müdahale ya da yanlış teşhisin söz konusu olmadığı, hastaneler arası sevk gerçekleştirilirken gecikme olup olmadığı konusunda mevcut belgelerden bir kanaate varılamadığı sağ dirsek amputasyon nedeniyle vücut genel çalışma gücünden %76 oranında kaybettiği, bu durumun yapılan tedavi ve operasyondan kaynaklanmadığı, kopan uzvun yerine dikilmesinin ardından dolaşım sağlanamadığından tekrar çıkarılmasının tıbbi müdahale hatası olmadığı, geçirilen iş kazası ve replantasyon ameliyatının bir komplikasyonu olduğu, iş kazası ile davacının Dicle Üniversitesi Tıp Fakültesine giriş yapması arasında 7-8 saatlik bir sürenin geçtiği,bu sürenin başarılı replantasyon ameliyatı için yeterli olduğu, davacıya erken müdahale edilmesi durumunda benzer sonuçla karşılaşıp karşılaşılmayacağının kesin olarak bilinmesinin tıbben mümkün olmadığı, daha erken müdahele edilmesi durumunda da yapılan replantasyon
 ameliyatının başarı şansının artabileceği gibi yine benzer sorun ve komplikasyonlarla karşılaşılabilineceği belirtildiğinden, davanın reddine karar verilmiştir.
@@ -37,6 +39,8 @@ ile doğru orantılıdır olduğu, raporda da belirtildiği üzere erken müdaha
 3\. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 (on beş) gün içinde karar düzeltme yolu açık olmak üzere, 12/04/2021 tarihinde temyize konu Mahkeme kararının davanın reddine ve reddedilen manevi tazminat miktarı üzerinden davalı idare lehine maktu vekâlet ücretine hükmedilmesine ilişkin kısımları yönünden oy birliğiyle …
 
 ## Danıştay 10. D. 2019/6859 E., 2021/1748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692599100)
 
 Dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden;
 Adli Tıp Kurumu raporunda, şiş saplanması sonucu yaralanarak Aralık Devlet Hastanesi'ne kaldırılan ve burdan da Iğdır Devlet Hastanesi'ne sevk edilen müteveffa ...'a uygulanan tedavilerde, pratisyen hekim Dr. … tarafından delici alet yaralanması öyküsü ile getirilen hastanın genel cerrahi uzmanı ile zamanında konsülte edilmemiş olduğu, vital bulguların (tansiyon, nabız) takibinin uygun ve sık aralıklarla yapılmamış olduğu, tıbbi takip ve tedavi kayıtlarının yapılmamış olduğu, pratisyen hekimin uygulamalarının tıp kurallarına uygun olmadığı ve kusurlu olduğu, kişinin ölümüne neden olan yaralanmanın niteliği ve ağırlığı dikkate alındığında zamanında tanı konularak tedavisine başlanılmış olması halinde de kurtulması kesin olmadığından, hekimin kusurlu eylemi ile ölüm arasında kesin bir illiyet bağı kurulamayacağı, sağlık personeline atfı kabil kusur bulunmadığı yönünde verilen görüşe istinaden, İdare Mahkemesi'nce yapılan yargılamada, bilirkişi raporundaki açıklamanın davalı idarenin olayda kusursuz olduğu sonucunu doğurmayacağı, zamanında tanı konularak kişinin tedavisine başlanılması halinde kişinin kurtarılma olasılığının %50 olarak kabulü gerektiğinden idarenin hizmet kusuru
@@ -55,6 +59,8 @@ Davanın sağlık personeline ihbarına ilişkin tebligat mazbataları adreste b
 Davanın kısmen kabulüne kısmen reddine ilişkin temyize konu ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6944 E., 2021/1739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674667000)
 
 Davacılar murisi …'nun, doğuştan kalça çıkığı tanısı ile Polatlı Duatepe Devlet Hastanesi ortopedi ve travmatoloji kliniğine yatışının yapıldığı, 04/01/2012 tarihinde ameliyat edildiği, ameliyat sonrası hasta başı vizitinde sol bacakta ödem ve solukluk tespit edilmesi üzerine ameliyatı gerçekleştiren … tarafından grafi çektirilerek kalp ve damar cerrahisi konsültasyonun istendiği, kalp ve damar cerrahisi tarafından değerlendirilen hastaya doppler USG çektirildiği, iliak vende trombüs ve iliak arterde dolum defekti tespit edilerek, mevcut hastane şartlarının yetersiz olması sebebi ile hastanın acil olarak Ankara Üniversitesi Tıp Fakültesi Hastanesi kalp ve damar cerrahisi bölümüne sevk edildiği, hastanın burada takip ve tedavi altında iken 13/01/2012 tarihinde vefat ettiği, sonrasında davacılar tarafından, söz konusu ölüm olayında hastanede yapılan tıbbi ameliyatlarda hata ve ihmal olduğu ve yanlış tedavi uygulandığı iddiasıyla zararlarının tazmini istemiyle yapılan başvurunun zımnen reddi üzerine bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -85,6 +91,8 @@ sayılı rapordaki değerlendirmelere yer verilerek, adı geçen doktorun yaptı
 Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:..., K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/11260 E., 2021/1597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686998600)
 
 TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, olay tarihinde 5 yaşında olan, öksürük ve kusma şikayetiyle basit bir rahatsızlık nedeniyle olay günü müracaat etmek dışında hiçbir kusuru olmayan küçüğün …
 
@@ -119,6 +127,8 @@ Davanın kısmen kabulüne kısmen reddine ilişkin … İdare Mahkemesi kararı
 
 ## Danıştay 10. D. 2019/6592 E., 2021/1593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686881300)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla;
 Savcılık ve Ceza Mahkemesi tarafından alınan Adli Tıp Kurumu raporu ve Yüksek Sağlık Şurası kararı birlikte değerlendirildiğinde, her ne kadar raporlarda doktorun eylemi ile meydana gelen ölüm olayı arasında illiyet bağı tespit edilememiş ise de, ölüm olayı öncesinde davacıların murisi …'un davalı idareye bağlı hastanenin acil servisinde yerinde ve zamanında tam ve yeterli müdahalelerin yapılmadığı ve evine gönderildiği, yine tekrar hastaneye gelen hastanın gerekli müdahaleler yapılmadan başka bir hastaneye sevkedildiği, bu haliyle temel kamu hizmetlerinden olan sağlık hizmetinin yerine getirilmesinde ehil elemanlar eliyle yürütmek yükümlülüğünün tam olarak yerine getirilmediği ve davacıların murisinin sağlık hizmetlerinden yararlandırılması, teşhis ve tedavisinin sağlanması için gerekli tıbbi müdahalelerin yapılmadığı anlaşıldığından davalı idarenin manevî zararı doğuran eylemin işlenmesindeki etkisi ve niteliği, hizmet kusurunun ağırlığı ve hukuka aykırılığın derecesi, ölen kişinin yaşı ve davacılara yakınlığı nedeniyle duyulan elem ve ızdırabın şiddeti dikkate alındığında takdiren her bir davacı için 20.000,00 TL olmak üzere toplam 40.000,00 TL manevi tazminatın Mahkemece
 verilen merciine tevdi kararının davalı idareye tebliğ edildiği 01/07/2014 tarihinden itibaren yasal faiziyle birlikte davacılara ödenmesi, fazlaya ilişkin tazminat ve faiz talebinin ise reddine karar verilmiştir.
@@ -151,6 +161,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin temyize konu …İdare Mahkem
 
 ## Danıştay 10. D. 2019/6797 E., 2021/1543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674692400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -162,6 +174,8 @@ TARAFLARIN_SAVUNMALARI : Davalı idare tarafından, Mahkemece alınan Adli Tıp 
 Davanın kısmen kabulü ile kısmen reddi yolunda verilen ... İdare Mahkemesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5498 E., 2021/1481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675580300)
 
 TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, akciğer çevresindeki ifrazatın iltihaba neden olduğu, akciğerinde kalıcı iz bıraktığı, maddi tazminata hükmedilmesi gerektiği, nisbi harca ilişkin hükmün yanlış kurulduğu, önce davacılara tamamlatılıp sonra idareden alınmasının yanlış olduğu, tazminat isteminin tamamının kabul edilmesi gerektiği ileri sürülmektedir. Davalı idare tarafından, idarenin tazmin sorumluluğunun şartlarının oluşmadığı, uygulanan tedavi sürecinin tıp kurallarına uygun olduğu, tüm sürecin …
 
@@ -176,6 +190,8 @@ sonra atanacağı yerde yalnız olarak bu ameliyatları yapmak zorunda kalacak h
 Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak taraflarca yapılan istinaf istemlerinin reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2020/2067 E., 2021/1479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686879300)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -192,6 +208,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin … İdare Mahkemesi kararın
 
 ## Danıştay 10. D. 2019/8546 E., 2021/1475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675111500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin davanın reddi yolundaki kararının Danıştay (Kapatılan) Onbeşinci Dairesi'nin 29/05/2017 tarih ve E:2013/6535,K:2017/3097 sayılı kararı ile manevi tazminat isteminin reddine ilişkin kısmının bozulması, maddi tazminat isteminin reddine ilişkin kısmının onanmasına karar verildiği, karar düzeltme aşamasında ise karar düzeltme istemi kısmen kabul edilerek maddi tazminat isteminin reddine ilişkin kısım açısından da bozma kararı verilmesi üzerine bozma kararına uyularak verilen ... tarih ve E:..., K:... sayılı kararıyla; tıbbi müdahaleyi yapan hekim hakkında açılan adli yargıdaki davada alınan Adli Tıp Kurumu 2.
 
 …
@@ -204,6 +222,8 @@ Davanın kısmen kabulü, kısmen reddi yolundaki ... İdare Mahkemesi'nin ... t
 
 ## Danıştay 10. D. 2019/6531 E., 2021/1444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675083100)
+
 TEMYİZ_EDENİN_İDDİALARI : Davacı tarafından, dosyadaki Adli Tıp Raporunun çelişkili olduğu, cerrahi müdahale sırasında doktor hatası sonucu sinir kesisi yaşandığının kabul edildiği, ancak bunun bir komplikasyon olarak kabul edildiği, yaşanan rahatsızlığın hekimin teşhis ve tedavideki hatasından kaynaklandığı, anılan raporda lenf bezlerinde rahatsızlık olduğu şüphesiyle biyopsi yapma gerekliliğinin tartışılmadığı, BT ve MR incelemelerinde rahatsızlığa rastlanmadığı belirtilmiş ise de EMG incelemesinin yapılması gerektiği, fizik tedavi sürecine ilişkin hiç değerlendirme yapılmadığı, eksik incelemeyle rapor düzenlendiği ileri sürülmektedir.
 
 KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, davacının daha önce başka hastanelerdeki tetkiklerinden sonra lenfoma şüphesiyle davalı idareye bağlı hastaneye gönderildiği, burada yapılan operasyon sırasında sinir yapısının kesilmesinin söz konusu olmadığı, erken dönemde herhangi bir sinir hasarı tablosunun izlenmediği, davacının sinir iletim testlerinde herhangi iletim bozukluğu saptanmadığı, dolayısıyla tamamen iyileştiği, boyun bölgesine yönelik girişimlerden sonra bu tip yaralanmaların görülebildiği ve bilinen komplikasyonlardan olduğu, dosyadaki bilirkişi raporlarının da bu yönde olduğu, temyiz isteminin reddi gerektiği savunulmaktadır.
@@ -214,6 +234,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, davacının daha önce ba�
 
 ## Danıştay 10. D. 2019/6377 E., 2021/1442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675097300)
+
 KARŞI TARAFIN SAVUNMASI : Davalı idare yanında müdahil ... tarafından, hastaya gerekli tüm işlemlerin tıp kurallarına uygun şekilde yerine getirildiği, ileri sürülen iddiaların acil servis hekimi olan müdahili ilgilendirmediği, sorumluluğun doğması için gerekli şartların gerçekleşmediği, davalı idareye atfı kabil kusur bulunmadığı, temyiz isteminin reddi gerektiği savunulmuş, davalı idare ve davalı yanında diğer müdahil ... tarafından savunma verilmemiştir.
 
 …
@@ -221,6 +243,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare yanında müdahil ... tarafından, hast
 3\. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren 15 (on beş) gün içinde karar düzeltme yolu açık olmak üzere, 29/03/2021 tarihinde temyize konu Mahkeme kararının davanın reddine ilişkin kısmı yönünden oy birliğiyle …
 
 ## Danıştay 10. D. 2019/6686 E., 2021/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680230800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; ... Sulh Ceza Mahkemesi tarafından Adli Tıp Kurumu 1.
 
@@ -240,6 +264,8 @@ Davanın kısmen reddi ile kısmen kabulüne ilişkin temyize konu ... İdare Ma
 
 ## Danıştay 10. D. 2020/4596 E., 2021/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680752200)
+
 Öte yandan, bakılan davanın, davacıda oluşan enjeksiyon nöropatisinden ve LDH vertebra ameliyatından sonra gelişen enfeksiyonla ilgili gerekli ve etkin tedavinin yapılmamış olmasından kaynaklı olarak açıldığı, enjeksiyon nöropatisi yönünden davalı idareye atfedilebilir bir hizmet kusuru bulunmadığı, enfeksiyon tedavisi yönünden davalı idarenin hizmet kusuru bulunduğunun tespit edildiği, Danıştay (Kapatılan) Onbeşinci Dairesinin bozma kararında, davacı için hükmedilecek maddi tazminat noktasında LDH vertebra ameliyatına bağlı olarak gelişen maluliyet oranının belirlenerek dikkate alınması gerektiği hususuna yer verildiği, Mahkemece bozmaya uyularak alınan Adli Tıp ... İhtisas Kurulunun
 
 …
@@ -253,6 +279,8 @@ sayılı raporunda, davacının LDH vertebra ameliyatı yönünden sürekli bir 
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6400 E., 2021/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675135600)
 
 KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, davacı annenin muayene, tetkik ve tedavisinde gerekli özen ve dikkatin gösterildiği, gerekli izahatın yapılıp risklerin anlatıldığı, normal doğum için zorlanmadığı, gecikmeden, doğum konusunda daha yetkin olan hastaneye sevk edildiği, temyiz isteminin reddi gerektiği savunulmaktadır.
 

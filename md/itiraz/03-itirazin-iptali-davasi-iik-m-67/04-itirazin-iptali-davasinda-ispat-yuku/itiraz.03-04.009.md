@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2026/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197241900)
+
 …
 
 :Dava, ticari satım sözleşmesine dayalı faturadan kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İlk derece mahkemesince dosyaya toplanan deliller ile davanın kısmen kabulüne karar verilmiş, karara karşı davalı vekili tarafından yukarıda yazılı sebepler ile istinaf başvurusunda bulunulmuştur.İstinafa gelen uyuşmazlık temelde, davanın ispat edilip edilmediği, davacının davalıdan alacaklı olup olmadığı, alacaklı ise ne kadar alacaklı olduğu noktasındadır.Davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul 14.
@@ -69,6 +71,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## İstanbul BAM 43. HD 2026/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195497700)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davanın haksız ve mesnetsiz olduğunu, davacının müvekkili şirketten herhangi bir alacağı bulunmadığını, icra takibine ek olarak gönderilen hesap ekstresinin hukuki hiçbir değeri bulunmadığını, ekstrenin ne şekilde oluşturulduğu, kim tarafından oluşturulduğunun belli olmadığı gibi hesap ekstresinde imza dahi bulunmadığını, müvekkil şirketin, davacı şirketle birçok kez hesap mutabakatı yapılması için görüşme talep etmesine rağmen hiçbir olumlu cevap alamadığını, davacı şirketin, müvekkili aleyhine haksız ve hukuka aykırı şekilde icra takibi başlattığını, bu bakımdan davacının asıl alacağın %20'si oranında icra inkar tazminatına ve kötüniyetle iş bu dava açılmakla kötüniyet tazminatına mahkum edilmesini talep ettiklerini, bu nedenle; davanın reddine, davacının asıl alacağın %20'si oranında icra inkar tazminatına ve kötüniyetle iş bu dava açılmakla kötüniyet tazminatına mahkum edilmesine, tüm yargılama giderleri ve ücreti vekaletin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -84,6 +88,8 @@ Mahkemece tarafların ticari defterleri üzerinde birden çok inceleme yaptırı
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 53. HD 2026/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191368500)
 
 Davacı vekili, müvekkil şirket ile davalı şirket arasında mevcut ticari ilişki ve taraflar arasındaki mutabakat uyarınca davalıya ürün satışı gerçekleştirildiğini, bu satış karşılığında düzenlenen faturalar kapsamında 10.841,25 TL tutarında bakiye alacağın kaldığını ve borcun bugüne kadar ödenmediğini, bu nedenle öncelikle Beyoğlu 34. Noterliği’nin 27/03/2019 tarih ve ... yevmiye numaralı ihtarnamesi ile davalıya ödeme ihtarında bulunulduğunu, ancak ihtarnameye rağmen herhangi bir ödeme yapılmaması üzerine İstanbul 24. İcra Müdürlüğü’nün ...
 
@@ -103,6 +109,8 @@ Taraflar arasındaki elektronik posta yazışmaları incelendiğinde ise, yazı�
 
 ## İstanbul BAM 4. HD 2025/4325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179410700)
+
 Dava; Haksız eylemden kaynaklanan maddi tazminata yönelik itirazın iptali davasıdır. İstanbul Anadolu 8. İcra müdürlüğünün ...
 Esas sayılı dosyası yönünden yapılan istinaf incelemesinde;29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41. maddesi ile değişik HMK'nın 341/2 madde hükmü gereğince miktar ve değeri 3.000,00 TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, dava tarihi itibariyle kesinlik sınırı 8.000,00 TL'ye çıkartılmıştır.Bu durumda, davacı vekilinin istinaf talebine konu red edilen miktar 3.541,93 TL olup, miktar itibariyle kesin karar olduğundan, verilen karara karşı yasa yolu kapalı bulunmaktadır.Yukarıda açıklanan hususlar gereğince istinafa konu edilen maddi tazminatın kabulüne dair dava değerinin ilk derece mahkemesi kararının verildiği tarih itibarı ile öngörülen kesinlik sınırının altında kaldığı, maddi tazminat yönünden ilk derece mahkemesince verilen kararın kesin nitelikte olduğu, dolayısıyla istinaf edilmesinin mümkün olmadığı 6100 Sayılı HMK'nın 346/1. maddesi gereğince miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de temyiz (istinaf) merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davacı vekilinin istinaf dilekçesinin 6100
 Sayılı HMK'nın 341/2., 346/1. ve 352/1-b. maddeleri gereğince reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.İstanbul Anadolu 24. İcra müdürlüğünün ... esas sayılı dosya yönünden yapılan istinaf incelemesinde;Dava; Haksız eylemden kaynaklanan maddi tazminat davasıdır. 6098 sayılı Türk Borçlar Kanunu’nun 49. maddesi geregince, “Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür”. Bu hüküm dikkate alındığında kusur sorumluluğu olarak tanımlanan haksız fiil sorumluluğunun kurucu unsurları; Fiil, zarar, illiyet bağı, kusur ve hukuka aykırılıktır. Haksız bir eylemin tazminat sorumluluğu doğurabilmesi için kusurlu ve hukuka aykırı bir fiil sonucunda zarar doğması, zarar ile fiil arasında da illiyet bağı bulunması gereklidir. Madde 50 gereğince zarar gören, zararını ve zarar verenin kusurunu ispat yükü altındadır. Yine 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 190. maddesi gereğince herkes iddiasını ispatla mükelleftir. Dosyada mevcut delil durumuna göre;
@@ -115,6 +123,8 @@ Davacı vekilinin İstanbul Anadolu 8. İcra müdürlüğünün ... Esas sayıl�
 …
 
 ## İstanbul BAM 3. HD 2025/3302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185024500)
 
 Davacı vekili dava dilekçesinde özetle ;Taraflar arasındaki borç ilişkisinin faturaya dayandığı, müvekkili şirketin forklift tamiri işini yaptığı, ilgili icra dosyasının borçlusu olan şirket için hem tamir işi yapılmış hem de borçlu şirkete yedek parça sağlanmış olduğu, sonrasında da yapılan işe ilişkin olarak fatura düzenlenerek ödeme yapılmasının talep edildiği, fakat davalı borçlu tarafından ödeme yapılmadığı, müvekkili şirketin üzerine düşen sorumluluğu yerine getirmişse de, davalı borçlu tarafından süresinde ödeme yapılmaması sebebiyle davaya konu icra takibinin başlatıldığı, davalıya sunulan hizmete ve sağlanan ürünlere dair faturaların bahse konu icra dosyasında mevcut olduğu, müvekkilinin alacağı için davalı ... ... San. ve Tic. A.Ş. aleyhine İstanbul Anadolu 22.
 
@@ -131,6 +141,8 @@ Bilirkişi raporu müvekkil şirket cari hesap ve ticari defter incelemesi olmad
 Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir. ( İİK 67 ) Dava dayanağı takip dosyasında; davacı tarafça davalı aleyhine faturalara dayalı olarak ilamsız icra takibi yapıldığı, usulüne uygun tebliğ edilen ödeme emrine davalı tarafça itiraz edildiği,ilamsız takibin durduğu görülmüştür.6102 sayılı TTK m.4/f.2' deki düzenlemeye göre ticari davalarda deliller ve bunların sunulması Hukuk Usulü Kanunu' na tabidir. İtirazın iptaline konu icra takibine dayanak alacağın sebebi herhangi bir hukuki ilişki olmakla beraber bu hukuki ilişki ve alacağın dayanağının ispatı kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir ( HMK 190 ). Davacı tarafın ,dava dilekçesi ve delil listesinde ,delil olarak "ticari deftar ve kayıtlar" bildirilmemiştir.Davalı taraf ,cevap dilekçesinde delil olarak "ticari defterler"e dayanmıştır.
 
 ## İstanbul BAM 12. HD 2025/1863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183948500)
 
 …
 

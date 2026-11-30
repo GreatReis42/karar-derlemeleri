@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186010500)
+
 Davalı vekili tarafından sunulan 03/01/2020 tarihli cevap dilekçesinde özetle; iş bu davanın İstanbul 10. İcra müdürlüğü ... esas sayılı dosya üzerinden yürütülen satış aşamasındaki dosyada, müvekkilinin alacağına kavuşmasını daha da geciktirmek üzere zamana oynanmak üzere açıldığını, davacının hukuken korunmaya değer bir menfaati bulunmadığından HMK 106/2. uyarınca davanın dava şartı bulunmadığından bahisle reddinine karar verilmesi gerektiğini, davacının İstanbul 10.
 
 …
@@ -43,6 +45,8 @@ Maddesinde suç olarak düzenlendiği bu konuda yemin ettirilmesinin HMK 226/1c 
 …
 
 ## İstanbul BAM 16. HD 2025/1662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187214900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili, davalılardan Ülkü'ye miras olarak kalan Alibey Mah. Fevzi Çakmak Cad. ... Silivri İstanbul adresinde kain dükkanının 15.04.2013 tarihinde, yine davalı ... ile birlikte hissedarı olduğu ...
 
@@ -71,6 +75,8 @@ Yukarıda anılan yasa hükmü de dikkate alınarak, Cumhuriyet savcılığını
 Davalının istinaf başvurusunun KABULÜNE, istinaf incelemesine konu Denizli 1. Asliye Ticaret Mahkemesi'nin 11/11/2022 tarih ve ... Esas ve ... Karar sayılı kararının HMK'nın 353(1)a-3. maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183658000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının söz konusu davayı açmakta hukuki yararı bulunmadığını, menfi tespit davasının genel hükümler uyarınca açılan bir tespit davası olması dolayısıyla davanın açılması için gerekli şartların haiz olmadığını, davacının dava dilekçesinde yalnızca imzanın sahte olduğunu ileri sürdüğünü, borç ilişkisine dair bir itiraz ileri sürmediğini, müvekkili tarafından söz konusu takibin 14/09/2022 tarihinde başlatıldığını, davacı tarafından da süresi içerisinde icra hukuk mahkemesinde 16/09/2022 tarihli itirazı ile imzaya itiraz edildiğini, İstanbul 37.
 
@@ -121,6 +127,8 @@ Dosyadaki belgelere, ilk derece mahkemesi kararının gerekçesine, kararın day
 
 ## İstanbul BAM 44. HD 2025/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182857700)
+
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın, dava şartı olan mecburi arabuluculuk sürecine başvurup sonuçlandırmadan bu davayı açmış olduğunu, her ne kadar menfi tespit davası için arabuluculuk sürecine başvurulmasının dava şartı olmadığı düzenlenmişse de burada davacı tarafın, davalı müvekkilinden 401.413,70-TL nin %20 si oranında tazminat talep ettiğinden artık arabuluculuğa başvurmanın zorunlu hale geldiğini, bu sebeple davacı tarafın dava şartı olarak arabuluculuk sürecine başvurmadığı için davasının dava şartı yokluğundan reddi gerektiğini, davalı müvekkilinin davacıdan olan kambiyo alacağına ilişkin olarak Bakırköy 9.
 
 …
@@ -143,6 +151,8 @@ Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- Bakırköy 2. Asliye T
 
 ## İstanbul BAM 16. HD 2025/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175729900)
+
 MAHKEME KARARI: İstanbul 15.Asliye Ticaret Mahkemesi 23/05/2023 tarihli 2022/724E. -2023/501 K. sayılı kararıyla; "...Somut olayda; senet protesto edilmemiş olup hamile yapılan ciroda tarih bulunmadığı gibi cironun vadeden sonra yapıldığı hususunda delil bulunmamaktadır. Bu durumda TTK'nın 690/2. maddesi uyarınca aksi sabit oluncaya kadar tarihsiz bir ciro protestonun düzenlenmesi için öngörülen sürenin geçmesinden önce yapılmış sayılacağından ve aksi yönde delil de sunulmadığından cironun vadeden sonra yapıldığı ve alacağın temliki hükümlerinin uygulanması gerektiği ve takip alacaklısı hamile karşı davacı/keşideci borçlunun lehdara ilişkin şahsi def'ilerini ileri sürebileceği iddiasına itibar edilmemiştir.Senet üzerinde teminat senedi ibaresi yer almadığından, hamilin taraf olarak yer almadığı ve hamil açısından bağlayıcılığı bulunmayan protokole dayanılarak senedin teminat senedi olduğu iddiasının kabulüne de olanak bulunmamaktadır.Davaya konu bono nakden kaydını içermekte olup; bu kayıt karşısında bedelsizlik bakımından açılan menfi tespit davasında da ispat yükü davacı borçludadır.
 Hamil olan davalı bu bonoyu davacının zararına, kötüniyetle iktisap ettiğinin (TTK 687, 778/1-a) ispatının davacı tarafta olduğu, yemin deliline dayanılmamış olduğu, alacaklının kötü niyetli olduğunun da dosya kapsamında yeterli düzeyde delil sunulmak suretiyle ispat edilemediği, bedelsizlik iddiası düzenleyen/keşideci davacı ve lehtar davalı arasındaki temel ilişkide şahsi def'i olup, davanın tarafları dışındaki iyiniyetli 3. kişilere karşı ileri sürülemeyeceğinden ve davalının kötüniyetli olduğu kanıtlanamadığından menfi tespit isteminin yerinde olmadığı" gerekçesiyle davanın reddi ile koşulları oluşmadığından kötüniyet tazminatı talebinin reddine karar verildiği görülmüştür …
 
@@ -151,6 +161,8 @@ Hamil olan davalı bu bonoyu davacının zararına, kötüniyetle iktisap ettiğ
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157430400)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Kayseri Genel İcra Müdürlüğü'nün E:... sayılı dosyasına konu senetten dolayı davacılar ... ve ... Ltd, Şti'nin ...'na karşı iddia edilen borcun varlığını inkar ettiklerini, böyle bir borcun asla doğmadığnıı, bu yüzden ispat yükünün davalı/alacaklıya ait olduğunu, menfi tespit davalarında borçlu borcun varlığını inkar ediyorsa, bu durumda ispat yükü davalı durumunda olmasına karşılık alacaklıya düşeceğini, ...'na karşı borcun varlığını inkar ettikleri için davada ispat külfetinin alacaklı- davalıda olduğunu, bu kapsamda Yargıtay 20. HD. , 2019/2494 E., 2019/3652 K. , T.
 
@@ -168,6 +180,8 @@ Kambiyo senedinin sebepten mücerret olması da dikkate alınarak borçlu olmad�
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 14/05/2025 tarih ve 2023/312 E - 2025/450 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı tarafın istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175723300)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili ile davacı-borçlu arasında imzalanan dava konusu senetlerin davacının müvekkiline olan borcu sebebiyle aralarında düzenlendiğini, davacının işbu davayı tamamen borçtan kaçma maksadıyla açtığını, davaya konu icra dosyalarının usul ve yasaya uygun olarak açıldığını, davacı-borçlu tarafça sunulan herhangi bir dekont ya da ödeme belgesi bulunmadığını savunarak açılan davanın reddine, davacının %20' den az olmamak üzere kötü niyet tazminatı ödemeye mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davacıya yükletilmesine karar verilmesini beyan etmiştir.
 

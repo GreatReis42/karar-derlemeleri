@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/50 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191505400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ve dava dışı ... aleyhine davalı tarafça İstanbul 11. İcra Müdürlüğü'nün ... E sayılı dosyasından kambiyo senetlerine özgü icra yoluyla takip başlatıldığını, takibe dayanak bononun sahte olarak düzenlendiğini, bono üzerindeki imza ve yazıların müvekkiline ait olmadığını, yaptırılacak bilirkişi incelemesi ile bu durumun tespit edileceğini; taraflar arasında talep konusu herhangi bir ilişkinin bulunmadığını, müvekkilinin davalıya borçlu olmadığını ileri sürerek dilekçesinde bildirdiği diğer nedenlerle müvekkilinin davalıya borçlu olmadığının tespitine, davalının kötüniyet tazminatına mahkumiyetine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde bildirdiği nedenlerle davanın reddini savunmuştur. İlk Derece Mahkemesin kararıyla; "Davacı taraf dava dilekçesinde dava değerini 33.500 USD' nin TL karşılığı 630.470 TL olarak göstermiş ise de; takip alacaklısı davalı taraf takipteki yabancı para alacak talebini, takip tarihindeki kurun TL karşılığı olarak talep ettiğinden, harç ve vekalet ücretleri, talep konusu döviz cinsi alacağın takip tarihindeki TL karşılığı üzerinden hesaplandığı gerekçesi ile, Davanın KABULÜ ile,1-İstanbul 11.İcra Müdürlüğü'nün ...
@@ -37,6 +39,8 @@ kararının eksik inceleme neticesinde verilmiş hatalı bir karar olduğunu, da
 İstanbul 11. Asliye Ticaret Mahkemesi'nin 13/07/2023 tarih, 2023/38 E. 2023/583 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2025/1691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189648200)
 
 Davalı yanca süresi içerisinde cevap verilmemiştir. Davalı vekili sonraki dilekçesinde, davacı yanca, davaya konu yapılan icra dosyasına alacak dayanağı olan 31.03.2015 tarihli 195981 no.lu fatura için herhangi bir irsaliye ve irsaliyeli fatura düzenlenmediğini, malın teslim edildiğinin ispatının davacı yana ait olduğunu, davacının müvekkiline olan borcundan dolayı böyle bir yola başvurup borçtan kurtulma çabası olan davacı yanın 901.357,98 TL borcunun bulunduğunu bildirerek davanın reddini istemiştir.
 
@@ -77,6 +81,8 @@ Dairemizin 19/07/2023 tarih ve ... Esas,...Karar, ...Harç sayılı harç tahsil
 
 ## Bursa BAM 5. HD 2024/1616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217694400)
+
 Mahkemece; "taraf defterleri üzerinde yapılan inceleme sonucunda düzenlenen 09.05.2021 tarihli bilirkişi raporunda, taraf defterlerinin tasdiklerinin zamanında yapıldığı, sahibi lehine delil vasfında oldukları, davacı ile davalı arasında mal alım satımına dair ticari ilişkinin mevcut olduğu, davacının ticari defter ve kayıtlarına göre, davalı şirketten ... TL alacaklı olduğunun görüldüğü, davalının ticari defter ve kayıtlarında davacı şirketin, davalı şirketten ...
 
 …
@@ -98,6 +104,8 @@ Dosya incelendiğinde; davacının alacağına yönelik Konya ..İcra Müdürlü
 
 ## Sakarya BAM 3. HD 2024/414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150800)
+
 Davacı vekili dava dilekçesinde, davalı tarafından Kocaeli 8. İcra Müdürlüğünün 2019/15797 esas sayılı dosyası ile takibe konu edilen 200.000,00 TL bedelli çekteki imzanın davacıya ait olmamasına rağmen taşımacılık işi yapan davacıya ait 4 adet tırın yediemine çekildiğini, Kocaeli 2.
 
 …
@@ -112,6 +120,8 @@ Haciz haksız ve bundan maddi zarar doğmuşsa, alacaklı kusurlu olmasa dahi, z
 
 ## Bursa BAM 14. HD 2023/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210181100)
+
 Davacı-Karşı Davalı vekili, müvekkili firmanın Türkiye’nin her yerine lojistik hizmeti veren bir firma olduğunu, hizmeti verebilmesi için sahip olduğu tırlara lastik alımı için davalı taraf ile anlaştığını yaklaşık 200.000 adet lastik satın alındığını ancak lastiklerin kalitesinde sorunlar yaşandığını, bu hususun defatle davalı tarafa iletilmesine rağmen çözüm getirilmediğini müvekkilinin sık sık lastikleri değiştirmek zorunda kalması ve aksayan işlerinden dolayı maddi zararının meydana geldiğini, müvekkilinin yaşadığı zarar nedeniyle davalıya ........ seri numaralı 37.712,80 TL tutarlı fiyat farkı faturasının düzenlendiğini ancak davalı tarafça söz konusu faturanın kabul edilmeyerek faturanın iade edildiğini, garanti kapsamında bulunan lastiklerin hasarı nedeniyle uğranılan zararın giderilmesi için ... ...İcra Müdürlüğü’nün .../... esas sayılı icra dosyası ile faturaya dayalı icra takibi başlattıklarını, davalının söz konusu icra takibine itiraz ile takibi durdurduğunu, yapılan itirazın haksız ve yerinde olmadığı ileri sürerek itirazın iptali ve alacağın % 20’sinden aşağı olmayacak şekilde icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -120,6 +130,8 @@ kabul edilemeyeceği, davacı-karşı davalı tarafça borçtan kurtulma amaçl�
 oluşturacağı, düzenlenen fiyat farkı faturası ve ayıp ihtarnamesine de bu sebeple itibar olunmadığı, yapılan teknik bilirkişi incelemesinde hatalı üretim yapıldığı belirtilen lastikler üzerinde yapılan incelemede de üretim kaynaklı bir ayıbın bulunmadığı, teknik bilirkişi tarafından bildirilmiş olmakla davacı karşı davalının ayıp nedeniyle fiyat farkı faturası kesmesinin yerinde olmadığı, borcu ödemekten kaçınmaya ve ödediği bedelleri geri almaya yönelik kötüniyetli bir davranış içerisinde olduğu asıl davasını da ispat edemediği kabul edilmekle açmış olduğu davasının reddi ile kötüniyetli icra takibi nedeniyle %20 kötüniyet tazminatı ödemesine yine karşı dava haklı kabul edilerek davanın kabulü ile icra takibine itirazın iptaline, alacak likit ve yasal şartlar oluşmakla takip konusu alacağın %20’si tutarında icra inkar tazminatının karşı davalıdan alınarak karşı davacıya verilmesine karar verilmiştir.
 
 ## Adana BAM 9. HD 2023/1550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982109800)
 
 Davalı vekilinin cevap dilekçesi ile; davalı müvekkili tarafından icra takibine 17.07.2018 tarihinde itiraz edildiğini, davanın 1 yıllık zamanaşımı süresi içerisinde açılmadığını, müvekkilinin davacı şirketten çok kez mal satın aldığını, bu malların alımına ilişkin davacı şirket ile aralarında bulunan güven ilişkisi nedeniyle sözleşme yapılmadığını, şifai olarak düzenlenen faturalara ilişkin ödeme tarihi ve ödeme şekilleri belirlendiğini, ancak davacı tarafça aralarında belirlenen iş bu sürelerin beklenilmeden ve müvekkil tarafından yapılan ödemeler dikkate alınmadan icra takibi başlatıldığını, müvekkili şirketin davacı şirketten almış olduğu ancak kullanmadığı 3 adet mala ilişkin davacı yanla görüşmeler yaptıklarını ve bu malların davacının kabulü doğrultusunda ve süresi içerisinde 20.04.2018 tarihinde iade edildiğini, bu malların iade bedelleri olan 11.210,00.TL ve 5.605,01.TL'ye ilişkin faturaların davalı tarafından kesilip davacı şirkete gönderildiğini, davacı şirket tarafından iade edilen malların teslim alındığını, ayrıca müvekkili şirket tarafından 22/05/2018 tarihinde 10.000,00.TL havale yolu ile 05.06.2018 tarihinde ise ... kredi kartı ile 10.000,00.TL ödeme yapıldığını,
 iade edilen mallara ilişkin müvekkili tarafından 08.03.2018 tarihinde kesilen ve davacı şirkete gönderilmiş olan 6.067,95.TL'lik fiyat farkı düşümünün de davacı tarafından yapılmadığını ve borç bakiyesine eklendiğini belirterek, açılan davanın reddine, aksi halde davalı şirket tarafından yapılan ödemeler dikkate alınarak davanın kısmen kabulüne, alacağın likit olmaması, hesaba muhtaç olması ile davalı müvekkilin icra takibine itirazında kötüniyetli olmadığı açık ve net olduğundan % 20 icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
@@ -136,6 +148,8 @@ bulunmadığından ve davada reddedilen kısım yönünden davacının haksız v
 
 ## İstanbul BAM 45. HD 2023/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959146700)
+
 6098 sayılı TBK'nin 179/2 hükmüne göre; "Ceza, borcun belirlenen zaman veya yerde ifa edilmemesi durumu için kararlaştırılmışsa alacaklı, hakkından açıkça feragat etmiş veya ifayı çekincesiz olarak kabul etmiş olmadıkça, asıl borçla birlikte cezanın ifasını da isteyebilir." Bu hükme göre, borçlunun borca aykırı davranışı halinde, alacaklı hem aynen ifayı, hem de kararlaştırılan cezanın ödenmesini talep edebilecektir.6098 sayılı TBK'nin 179/3 hükmüne göre; "Borçlunun, kararlaştırılan cezayı ifa ederek sözleşmeyi, dönme veya fesih suretiyle sona erdirmeye yetkili olduğunu ispat etme hakkı saklıdır." Burada borçlu, borcu ifa yerine bizzat ceza koşulu ödemek suretiyle borçtan kurtulma olanağına sahiptir. Yani ceza koşulu ifanın yerini aldığı için borçlu borca aykırı davranmamakta, borcu ifa yerine ceza koşulunu ödeyerek sözleşmeden dönebilmektedir. Cezai şart ile borçlunun kusuru ve alacaklının zararı arasındaki ilişki ise TBK'nin 180.maddesinde düzenlenmiştir. Bu hükme göre cezai şartın ödenmesi alacaklının zarar görüp görmediğine ve zararının miktarına bağlı değildir.
 Ayrıca borçlunun kusurlu olduğunun alacaklı tarafından ispat edilmesine de gerek bulunmamaktadır.Taraflar arasında imzalanan sözleşmede yer alan cezai şart, TBK 179/2 maddesinde düzenlenen seçimlik cezai şarttır. Davaya konu somut olayda; taraflar arasında düzenlenen sözleşmede cezai şart koşulu olarak işin belirlenen teslim süresi içinde mücbir sebep dışında ve tamamen ...'dan kaynaklanan sebeplerle yerine getirilmediği takdirde cezai şart ödeneceği belirtildiğinden, sözleşme ile belirlenen seçimlik ceza şart koşulunun oluşmadığı anlaşılmaktadır. Bu nedenle, bu alacak kalemi yönünden davanın reddine dair karar verilmesi yerindedir. Manevi tazminat miktarı yönünden yapılan incelemede; TBK'nin 58. maddesi uyarınca; "Kişilik hakkının zedelenmesinden zarar gören, uğradığı manevi zarara karşılık manevi tazminat adı altında bir miktar para ödenmesini isteyebilir. Hâkim, bu tazminatın ödenmesi yerine, diğer bir giderim biçimi kararlaştırabilir veya bu tazminata ekleyebilir; özellikle saldırıyı kınayan bir karar verebilir ve bu kararın yayımlanmasına hükmedebilir." hükmüne yer verilmiştir.
 
@@ -146,6 +160,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı-karşı daval
 
 ## İstanbul BAM 17. HD 2022/1514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843622500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; taraflar arasındaki sözleşmede içeriğin davacıya teslimi konusunda hüküm bulunduğu, ancak kaynak kodlarının da teslimine ilişkin herhangi bir hükme yer verilmediği, bilirkişi kurulu raporu ile de tespit edildiği üzere içeriğin davalı tarafça kabul edildiği şekilde SWF formatında verilmesi halinde dosyaların herhangi bir harici kaynak veya ayara gerek olmaksızın birçok programda görüntülenebileceği, DVD, harici bellek gibi aygıtlara yüklenmesinin mümkün olduğu, ayrıca ses dosyalarını da içinde barındırdığı, bu haliyle çalıştırılabilir nitelikte bulunduğu, ayrı bir sözleşme hükmü bulunmadığından dosya üzerinde düzenleme ve değişiklik yapma imkanlarını sağlayan kaynak kodlarının münhasıran davalıya ait olması nedeniyle, davacının kaynak kodlarını davalıdan talep etme hakkının bulunmadığı ve davalının tüm edimlerini yerine getirdiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -154,6 +170,8 @@ MUHALEFET ŞERHİ Davaya konu eğitim içeriklerinin tamamının DVD, harici bel
 Baskı, sh 358).Somut davada, davacı işveren, haklı nedene dayanmaksızın eğitim içeriklerini teslim almaktan kaçınmasına rağmen anılan içeriklerin bedelini talep etmektedir. Davacının ifayı kabul etmekten kaçınması, davalının sözkonusu eğitim içeriklerini teslim etme borcunu sona erdirmemekle birlikte, ifayı kabul etmekte temerrüde düşen davacının kendi temerrüdüne dayanarak ürünlerin bedelini talep etmesi doğru değildir. Bu nedenlerle mahkemece davanın reddine karar verilmesi sonucu itibarıyla doğrudur. Ancak davalının sözkonusu eğitim içeriklerini teslim etme borcu devam etmesine rağmen mahkemenin davalının tüm edimlerini yerine getirdiğinin kabul edilmesi doğru olmamıştır. Ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden ve kararın gerekçesinde hata edildiğinden, davacı vekilinin istinaf başvurusunun kabulü ile yeniden esas hakkında davanın reddine karar verilmesi görüşünde olduğumdan karara muhalif kaldığımı bildiririm.
 
 ## Adana BAM 9. HD 2022/730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770856500)
 
 Davalı vekili, görev itirazında bulunduklarını, dava dışı ... ile banka arasında imzalanan 01/07/2016 tarihli kredi sözleşmesini davacının kefil olarak imzalandığını, davacının borçtan kurtulmaya çalıştığını ve kötü niyetli olduğunu, kısıtlama kararının akıl hastalığı ve akıl zayıflığı, savurganlık sebepleriyle verilmediğini, davacının kendi isteğiyle kısıtlandığını, akıl sağlığının yerinde olduğunu, davacının başka kişilere karşı da borçlandığını, her defasında bankaya gelerek işlem yapan ödeme sırası geldiğinde de kısıtlama kararını ileri süren davacının kötü niyetinin korunmaması gerektiğini belirterek davanın reddine karar verilmesini talep ve beyan etmiştir.
 

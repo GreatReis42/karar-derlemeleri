@@ -158,7 +158,7 @@ Davanın açıldığı 8.6.2006 tarihi itibariyle yürürlükte olan 634 Sayıl�
 
 Dava konusu taşınmaz üzerinde arsa payı karşılığı inşaat yapımı ve taşınmaz satış vaadine ilişkin 10.12.2001 tarihli sözleşme ile davalı yüklenici ...’in taraf olduğu 06.03.2002 tarihli devir sözleşmesinde apartman yöneticiliği taraf olmadığı ve uyuşmazlık 634 Sayılı Kat
 
-Mülkiyeti Yasasına göre yöneticiye verilen görevden kaynaklanmadığından apartman yöneticiliğinin tüm eksik ve kusurlu işlerle ilgili aktif dava ehliyeti bulunmamakta ise de; davacı yönetici Baki Haydaroğlu sözleşmenin tarafı ve arsa sahibi olduğundan kendisine düşen bağımsız bölümler ve ortak alanlar yönünden aktif husumet ehliyeti bulunmaktadır. Bu durumda Baki Haydaroğlu sözleşme gereği kendisine isabet eden bağımsız bölümlerdeki eksik ve kusurlu işler bedeli ile ortak alanlardaki eksik ve kusurlu işlerin arsa payına düşen kısmını istemekte haklı olduğundan mahkemece bu konularda bilirkişi kurulundan ek rapor alınıp davanın sonuçlandırılması gerekirken yanlış değerlendirme ve eksik inceleme sonucu eksik ve kusurlu işlerin tamamının giderilme bedelinin hüküm altına alınması doğru olmamıştır.
+Mülkiyeti Yasasına göre yöneticiye verilen görevden kaynaklanmadığından apartman yöneticiliğinin tüm eksik ve kusurlu işlerle ilgili aktif dava ehliyeti bulunmamakta ise de; davacı yönetici ... sözleşmenin tarafı ve arsa sahibi olduğundan kendisine düşen bağımsız bölümler ve ortak alanlar yönünden aktif husumet ehliyeti bulunmaktadır. Bu durumda ... sözleşme gereği kendisine isabet eden bağımsız bölümlerdeki eksik ve kusurlu işler bedeli ile ortak alanlardaki eksik ve kusurlu işlerin arsa payına düşen kısmını istemekte haklı olduğundan mahkemece bu konularda bilirkişi kurulundan ek rapor alınıp davanın sonuçlandırılması gerekirken yanlış değerlendirme ve eksik inceleme sonucu eksik ve kusurlu işlerin tamamının giderilme bedelinin hüküm altına alınması doğru olmamıştır.
 
 ## Yargıtay 18. HD 2007/5113 K.
 
@@ -176,7 +176,7 @@ Kat Mülkiyeti Yasasının 20. maddasine göre kat maliklerinden herbiri aralar�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877666400)
 
-Davanın bu niteliği gereğince, husumetin iptali istenen karara olumlu oylarıyla katılan kat maliklerinin tümüne yöneltilmesi gerekirken, 8 nolu bağımsız bölümde paydaş olan Z.... ..., 10 nolu bağımsız bölümde ... olan Beya Levi, 14 nolu bağımsız bölümün paydaşları ... ve ..., 6 nolu bağımsız bölümün paydaşları... ve..., 16 nolu bağımsız bölümün maliki ... ... ile 7
+Davanın bu niteliği gereğince, husumetin iptali istenen karara olumlu oylarıyla katılan kat maliklerinin tümüne yöneltilmesi gerekirken, 8 nolu bağımsız bölümde paydaş olan Z.... ..., 10 nolu bağımsız bölümde ... olan ..., 14 nolu bağımsız bölümün paydaşları ... ve ..., 6 nolu bağımsız bölümün paydaşları... ve..., 16 nolu bağımsız bölümün maliki ... ... ile 7
 
 nolu bağımsız bölümün yeni maliki ......'ye husumet yöneltilmeden yargılama yapılıp işin esasıyla ilgili karar verilmiş olması doğru görülmemiştir.
 
@@ -228,8 +228,6 @@ Hukuk Dairesinin 2013/10267 Esas, 2014/14365 Karar ve 27/10/2014 tarihli kararı
 iş ortaklığını oluşturan her üç şirket tarafından tayin edilen vekilin vekaletnamesini verip icra dosyasına itirazda bulunulduğundan icra takibinde taraf teşkili sağlanmıştır. Yargıtay Hukuk Genel Kurulunun 08.10.2003 tarih 2003/574 E-564 K sayılı ve Yargıtay 3 Hukuk Dairesi 2012/11789 E-2012/16355 K sayılı 28.06.2012 tarihli kararları da bu yöndedir.
 
 ## Bursa BAM 14. HD 2025/1077 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156921600)
 
 Somut olayda, davacı tarafça dava konusu kat karşılığı inşaat sözleşmesinde taraf olan tüm arsa maliklerinin davanın niteliği gereği davada taraf olarak gösterilmemesi yerinde görülmemekle birlikte, inşaatın projesindeki eksiklik oranı ve yüklenici ile arsa malikleri arasındaki kat karşılığı inşaat sözleşmesinin geriye etkili feshine karar verilmesi ve söz konusu kararın kesinleşmesi dikkate alındığında davacının temlik hükümlerine göre arsa maliklerinden tapu tescil talep edemeyeceği açıktır. Dosya içerisinde mevcut tapu kaydına göre de dava konusu bağımsız bölümün davalı arsa maliki adına kayıtlı olmadığı, dava dışı ... adına kayıtlı olduğu da anlaşılmıştır.
 Bu durumda tapu iptali talep edilen bağımsız bölümün davalılar adına kayıtlı olmaması, dava dışı üçüncü kişi adına kayıtlı olması, davacı tarafça sözleşme kapsamında davalıya ödenen bedelin davalılardan iadesinin istenemeyecek olması nedeni ile davalılara husumet yöneltilemeyeceğinden; tapu iptal tescil isteminin reddine ve davacı tarafın bedel talebine ilişkin terditli talebinin davalı yüklenici yönünden kabulü ile davalı arsa maliki mirasçıları yönünden pasif husumet yokluğundan davanın reddine karar verilmesi gerektiğinden mahkemenin gerekçesi belirtilen nedenlerle yerinde görülmemiştir (Yargıtay 6.H.D.'nin 2021/3243 E.2022/505 K.,).

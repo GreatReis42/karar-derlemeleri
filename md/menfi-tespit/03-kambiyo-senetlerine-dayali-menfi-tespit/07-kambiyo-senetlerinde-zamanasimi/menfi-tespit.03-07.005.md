@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/6865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807948200)
+
 Davacı vekili, davalının haksız olarak Ankara 18.İcra Müdürlüğünün 2005/518 ve 519 sayılı dosyaları ile müvekkili aleyhine icra takibine giriştiğini, müvekkilinin haberi olmadan takibin kesinleştiğini, icra tehdidi altında iki dosyaya mecburen toplam 42.369,53 TL ödeme yapmak zorunda kaldığını, müvekkilinin davalıya borcunun bulunmadığını, takibin dayanağı 20.06.1998 ve 20.05.1998 vade tarihli bonoların kambiyo hükmünü kaybettiğini, müvekkilinin 1997 yılında kısa bir süre davalının işyerinde araba alım-satımı yaptığını, hem davalının işyerine yardım edip hem de kendi adına oto alım satım işlemi yaptığını, o dönemden kalan bu iki senedin 8 yıl sonra icra takibine konu edildiğini ileri sürerek müvekkilinin borçlu olmadığının tespiti ile ödediği 42.369,53 TL’nin ödeme tarihinden itibaren işleyecek %42 faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, bu senetlerin tarafların birlikte iş yaptığı döneme ait borçlarına mukabil müvekkiline verilen senetler olduğunu, iddianın yerinde bulunmadığını belirterek davanın reddini istemiştir.
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının tüm, davac
 
 ## Yargıtay 12. HD 2011/29747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68400300)
+
 Borçlar Kanunu'nun 133. maddesine nazaran daha özel nitelikte bulunan ve TTK'nun 730/18. maddesinin göndermesi ile çekler hakkında da uygulanması gereken aynı kanunun 662. maddesinde, zamanaşımının hangi sebeplerle kesileceği sınırlı bir şekilde açıklanmıştır. Bu sebeplerden biri de dava açılmasıdır. Anılan madde de mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacak bir dava olduğu hususunda açıklık bulunmamaktadır. Ancak, borçlu tarafından açılan menfi tespit davasında, alacaklı durumundaki davalı asıl, iddiasını def'i yoluyla ileri sürdüğü için borçlunun açtığı dava bu nedenle zamanaşımını keser (HGK. 2.2.1984 tarih ve 1981/11-716 E, 1984/141 K, HGK. 10.11.1996 tarih ve 1996/12-654 E, 1996/805 K).
 
 …
@@ -44,11 +48,15 @@ SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme ka
 
 ## Yargıtay 12. HD 2011/20085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63565400)
+
 Somut olayda borçlu vekili Kadıköy 2. Asliye Hukuk Mahkemesinde 2009/338 Esas ile alacaklı banka aleyhine menfi tespit ve istirdat davasını 14.09.2009 tarihinde açtığı, davalı alacaklı bankanın bu davaya cevap verdiği, davanın 26.10.2010 tarihinde HUMK’nun 409. maddesi uyarınca işlemden kaldırıldığı görülmüştür. Açılan bu davada tedbir kararı verilmemiş olsa da, davanın kesinleşmesine kadar zamanaşımı gerçekleşmeyeceğinden, itirazın reddi yerine takibin kesinleşmesi sonrası çek zamanaşımının dolduğundan bahisle icranın geri bırakılmasına karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/9321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58412700)
 
 Borçlar Kanunu'nun 133.maddesine nazaran daha özel nitelikte bulunan ve T.T.K.'nun 730/18.maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanunun 662.maddesi zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır. Anılan maddede zamanaşımını kesen sebepler sayılırken dava açılmasının da zamanaşımını keseceği belirtilmiştir. Maddede yalnızca mücerret dava açılmasından söz edilmesine, bu davanın kimin tarafından açılması gerektiğine ilişkin madde metninde bir açıklık bulunmamasına, esasen borçlu tarafından açılan davada alacaklı durumunda bulunan davalının iddiasını def’i yolu ile de ileri sürmesinin mümkün bulunmasına göre, borçlu tarafından alacaklı aleyhine açılan menfi tespit davasında alacaklının iddiasını def’i yoluyla ileri sürmesi halinde zamanaşımını kestiğinin kabulü gerekir. Nitekim Yargıtay hukuk Genel Kurulunun 22.4.1994 tarih, 1981/10-11-716 Esas, 1994/141 karar ve yine 20.11.1996 gün ve 1996/12-654 Esas, 1996/805 karar sayılı kararlarında da aynı ilke kabul edilmiştir.
 
@@ -58,6 +66,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2011/8221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57151900)
+
 Takip dayanağı belge kambiyo senedi niteliğinde çek olduğundan davaya konu olayda TTK'nun 726 ve 730.maddeleri göndermesi ile aynı kanunun 662 ve 663.maddelerinin uygulanması gerekir. Borçlar Kanunu'nun 133.maddesine nazaran daha özel nitelikte bulunan ve TTK'nun 730/18.maddesi gereğince çekler hakkında da uygulanması gereken TTK'nun 662.maddesinde "müruruzaman; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleriyle kesilir." hükmüne yer verilmiştir. Dolayısıyla TTK'nun 662.maddesinde zamanaşımını keseceği belirtilen dava, alacaklı tarafından açılan dava olup, HGK'nun 1996/654-803 sayılı 21.11.1996 tarihli kararında da belirlendiği üzere bunun dışında sadece borçlunun açtığı menfi tespit davası zamanaşımını keser. Borçlu tarafından icra takibine yönelik olarak icra mahkemesine yapılan itiraz ve şikayetler ise takibi durduramayacağından zamanaşımını kesmez.
 
 …
@@ -65,6 +75,8 @@ Takip dayanağı belge kambiyo senedi niteliğinde çek olduğundan davaya konu 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/4269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809187500)
 
 Davalı ... vekili, dava konusu senedin zamanaşımına uğramadığını, müvekkilinin davacılara koyun satıp karşılığında senet verdiklerini, davacıların kötüniyetli olarak borçtan kurtulmaya çalıştıklarını, davacıların sunduğu yazılı belgenin müvekkilini bağlamayacağını, tanık dinletilmesine de muvafakat etmediklerini öne sürerek davanın reddi gerektiğini savunmuştur.
 
@@ -76,6 +88,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına
 
 ## Yargıtay 12. HD 2010/29029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65503800)
+
 Borçlar Kanununun 133.maddesine nazaran daha özel nitelikte bulunan ve Türk Ticaret Kanununun 730/18.maddesi gereğince çekler hakkında da uygulanması gereken aynı kanunun 662.maddesi zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır. Bu sebeplerden biri de, dava açılmasıdır. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacağı hususunda bir açıklık bulunmamaktadır. Borçlunun açacağı menfi tespit davasında, alacaklı durumundaki davalı, iddiasını def'i yolu ile ileri sürer ise, borçlunun açtığı dava bu nedenle zamanaşımını keser. (HGK.nun 22.02.1984 T. 198/11-716 E. - 1984/141 K.) (HGK.nun 20.11.1996 tarih ve 1996/12-654 E - 1996/805 K.)
 
 …
@@ -83,6 +97,8 @@ Borçlar Kanununun 133.maddesine nazaran daha özel nitelikte bulunan ve Türk T
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/25195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62913100)
 
 Takip dayanağı belge kambiyo senedi niteliğinde çek olduğundan davaya konu olayda TTK.’nun 726 ve 730. maddesi göndermesi ile aynı Kanunun 662. ve 663. maddelerinin uygulanması gerekir. Borçlar Kanununun 133. maddesine nazaran daha özel nitelikte bulunan ve TTK.’nun 730/18. maddesi gereğince çekler hakkında da uygulanması gereken TTK.’nun 662. maddesinde “müruruzaman; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleriyle kesilir.” hükmüne yer verilmiştir. Dolayısıyla maddede bahsi geçen zamanaşımını kesen sebeplerden biri de dava açılmasıdır. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacağı hususunda bir açıklık bulunmamaktadır. Ancak borçlu tarafından açılacak davada, alacaklı durumundaki davalının, itirazını def’i yolu ile ileri sürmesi halinde borçlu tarafından alacaklı aleyhine açılan menfi tespit davasının da bu nedenle zamanaşımını kesmesi gerekir. Nitekim, Yargıtay HGK.’nun 20.1.1996 tarih 1996/12–654 esas 1996/805 sayılı kararı ile de aynı ilke kabul edilmiştir.
 
@@ -92,6 +108,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/15576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64766700)
+
 Somut olayda kambiyo takibine konu olan bononun vade tarihinin 21.2.2006 takip tarihinin ise 4.5.2009 olduğu, borçlu tarafından İstanbul 4. İş Mahkemesine menfi tespit davasının 8.12.2006 tarihinde açılıp 29.1.2009 tarihinde karara çıktığı ve davanın kısmen kabulü ile 20.1.2006 tanzim ve 21.2.2006 vade tarihli 30,000 USD bedelli senetten dolayı davacının 23.693.60 USD ödenmemiş borcu olduğunun tespitine karar verildiği ve bu davada davalının alacaklı olduğu ve bono bedelinin ödenmediğini defi olarak ileri sürdüğünün anlaşılmasına göre, açılan bu menfi tespit davası zamanaşımını keser. Menfi tesbit davası sonuçlanıp kesinleşinceye kadar alacaklının senetle ilgili olarak veya takip dosyasında herhangi bir işlem yapma zorunluluğu bulunmadığından, kesilen 6 aylık zamanaşımı süresi menfi tespite ilişkin kararın kesinleştiği tarihten itibaren işlemeye başlar.
 
 …
@@ -100,12 +118,16 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme 
 
 ## Yargıtay 12. HD 2010/15366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64450000)
+
 Somut olayda, icra mahkemesince, Kadıköy 3.Asliye Ticaret Mahkemesi'nin 2008/744 Esas sayılı dosyasında menfi tespit davası açıldığı, derdest olduğu ve bu davanın zamanaşımını keseceğinden bahsedilerek itirazın reddine karar verilmiştir. İncelenen takip dosyasında, itiraz eden borçluya 29.03.2007 tarihinde ödeme emri tebligatının yapıldığı, bu işlemden sonra 05.11.2008 tarihine kadar herhangi bir takip işlemin yapılmadığı ve 6 aylık zamanaşımı süresinin bu suretle dolduğu görülmektedir. Takip dayanağı çek hakkında Kadıköy 4.Asliye Ticaret Mahkemesi'nin 2009/1097 Esas sayılı dosyası ile 01.10.2009 tarihinde menfi tespit davası açıldığı ve bu davanın Kadıköy 3.Asliye Ticaret Mahkemesi'nin 2008/744 Esas sayılı dosyası ile birleştirildiği anlaşılmaktadır. Yukarıda da belirtildiği üzere mahkemece menfi tespit davasının zamanaşımını kestiğinden bahisle itiraz reddedilmişse de, esasen dayanak çek yönünden açılan menfi tespite ilişkin dava tarihine kadar 6 aylık zamanaşımı süresinin geçtiği görülmektedir.
 İtiraz eden tarafından takibin kesinleşmesinden önceki dönem için uygulanması gerekli İİK'nun 168/5. maddesi uyarınca zamanaşımı nedeniyle takibin iptaline karar verilmesi talep edilmişse de, HUMK'nun 76. maddesi gereğince hukuki tavsif hakime ait olduğundan mahkemece istemin, İİK.nun 71/son - 33a maddeleri uyarınca kabul edilerek icranın geri bırakılmasına karar verilmesi gerekirken yazılı şekilde itirazın reddine karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2010/11504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043696200)
 
 Davacı vekili, müvekkili iflas idaresinin yaptığı araştırma sonucunda, davalıların müflis bankaya anapara, faiz ve BSMV olarak toplam 567.680,21 USD tutarında borçlarının olduğunun anlaşıldığını, zira müflis bankanın borçlusu dava dışı İltaş A.Ş.’nin bankaya olan kredi borcunu, davalıların İstanbul İcra Müdürlüğü’nün 1991/19863 Esas sayılı dosyasında İcra Müdürlüğü huzurunda banka ile yaptıkları 30.06.1994 tarihli borç ödeme protokolü ile toplam 1.800.000 USD olarak üstlendiklerini, 30.06.1994 tarihinden itibaren her ayın 30 ncu günü 45.000 USD olarak ödemeyi beyan, kabul ve taahhüt ettiklerini, taşınmazlarını da davalıların davacıya ipotek ettiklerini, taksitlerin tamamının ödenmediğini ileri sürerek, bakiye anapara, faiz ve BSMV olarak toplam 567.680,21 USD’ın faizi ve BSMV’si ile birlikte tahsilini talep ve dava etmiştir.
 
@@ -126,6 +148,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar vekilinin d
 
 ## Yargıtay 12. HD 2009/15706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68795100)
+
 Borçlunun açmış olduğu menfi tespit davası zamanaşımını keser ise de bu davanın takip alacaklısına karşı açılması zorunludur. Somut olayda ise borçlu şirket 03.05.2007 tarihinde Antalya 1. Ticaret Mahkemesi’nin 2007/254 esas sayılı dosya üzerinde açtığı menfi tespit davasında takibe konu çekte lehtar konumunda bulunan M.. A..j San. ve Tic. AŞ.ni taraf olarak göstermiş olup, çekte ciranta konumunda bulunan alacaklı, davaya dahil edilmemiştir. Bu menfi tespit davası 15.02.2008 tarihinde borçlu şirket lehine sonuçlanmış olup, davada taraf olmayan alacaklı lehine zamanaşımını kesen bir sonuç doğurması söz konusu değildir.
 
 …
@@ -133,6 +157,8 @@ Borçlunun açmış olduğu menfi tespit davası zamanaşımını keser ise de b
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2009/6232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885218600)
 
 Mahkemece yapılan yargılama sonucunda 15.09.2004 tarihli çekin dava tarihi itibariyle zamanaşımana uğradığını, çek vasfını kaybettiğini, davacı keşidecinin menfi tespit davasında ispat külfetini üstlendiğini, davacının iddiasını kanıtlayamadığı bu nedenle menfi tespit davasının reddine, birleşen alacak davasının kabulüne, alacağa dava tarihinden itibaren yasal faiz uygulanmasına karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
 
@@ -144,6 +170,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün asıl davanın davacısı birle
 
 ## Yargıtay 12. HD 2009/5693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68512700)
+
 Çekler hakkında uygulanması gereken TTK.nun 726. maddesine göre zamanaşımı süresi 6 ay olduğundan yukarıda belirtilen işlem tarihleri arasında alacaklı tarafından zamanaşımını kesen takip hukukuna ilişkin bir işlem yapılmadığından zamanaşımı gerçekleşmiştir.
 
 …
@@ -151,6 +179,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün asıl davanın davacısı birle
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/3609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67622500)
 
 Takibe dayanak yapılan ilam; şikayetçi tarafından kendisine karşı kambiyo takibi yapılan B. Ü.’ın takibe konu senette vade tarihine ilişkin düzeltme yapıldığı ve senedin zamanaşımına uğradığı nedenleri ile bu senetten dolayı borçlu olmadığının tespitine ilişkin olarak açılan menfi tespit davası sonucu verilmiştir. İlamda, “davanın kabulüne, davacı B.Ü.’ın bonolardan dolayı borçlu olmadığının tespiti ile davacı tarafça davalıya ödenen 3.850 YTL' nin, 1.350 YTL' sinin 7.11.2007, 1000 YTL' sinin 10.1.2008, 1.500 YTL' sinin 21.02.2008 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine” hükmedilmiştir. İİK.nun 72/5. maddesi gereğince “menfi tespit davası borçlu lehine hükme bağlanırsa takip durur. İlamın “kesinleşmesi üzerine” içeriği esas alınarak yeni bir hükme gerek kalmadan icra kısmen veya tamamen eski hale iade edilir.” Somut olayda menfi tespit davasının İİK.nun 72/6. maddesi uyarınca istirdat davasına dönüşmüş olması, bu ilamın infazı için kesinleşmesi koşulunu ortadan kaldırmaz.
 
@@ -160,11 +190,15 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2008/7761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71570400)
+
 Somut olayda borçlu tarafından Kadıköy 4.Asliye Ticaret Mahkemesine menfi tespit davası açıldığı ve bu davada davalı alacaklı tarafından alacaklı olduğu ve çek bedellerinin ödendiğine ilişkin belgeleri kabul etmediğini defi olarak ileri sürüldüğünden açılan bu dava zamanaşımını keser. Menfi tespit davası sonuçlanıp kesinleşinceye kadar alacaklı takip dosyasında herhangi bir işlem yapamayacağından 6 aylık zamanaşımı süresi menfi tespite ilişkin kararın kesinleştiği tarihten itibaren işlemeye başlar. Mahkemece şikayetin reddi yerine yazılı gerekçelerle kabulü isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2008/3514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16142500)
 
 Davacı vekili dava dilekçesinde, davalı (alacaklı) şirket tarafından davalı (borçlu) aleyhine dava konusu "çeke" dayanılarak daha evvel kambiyo senetlerine mahsus icra takibi yapıldığını ve bu takibe yapılan itiraz sonucu Ankara Onüçüncü İcra Mahkemesi'nin 12.09.2005 tarih ve 2005/786-619 sayılı ilamı gereğince takip dayanağı çekin keşide tarihine göre müracaat tarihi de dikkate alınarak 6 aylık zamanaşımı süresinin geçmesinden sonra takibe konulduğu için usulsüz yapılan takibin İİK'nın 170/a maddesi gereğince iptaline karar verildikten sonra, davalı (alacaklı) tarafından aynı çeke dayanılarak davacı aleyhine başlatılan ilamsız icra takibi nedeniyle borçlu olmadığının tespitini talep etmiştir.
 
@@ -182,11 +216,15 @@ Bu itibarla, yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı
 
 ## Yargıtay 12. HD 2007/2457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70727200)
+
 Borçlar Kanunu’nun 133.maddesine nazaran daha özel nitelikte bulunan ve T.T.K.’nun 730/18.maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanunun 662.maddesi zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır. Bu sebeplerden biri de dava açılmasıdır. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacak bir dava olduğu hususunda bir açıklık bulunmamaktadır.Ancak borçlu tarafından açılacak davada alacaklı durumundaki davalının itirazını defi yolu ile ileri sürdüğü cihetle borçlu tarafından alacaklı aleyhine açılan davanında bu nedenle zamanaşımını kesmesi gerekir. Nitekim Yargıtay HGK.nun 20.1.1996 tarih 1996/12-654 esas 1996/805 karar sayılı kararı ile de aynı ilke kabul edilmiştir. Somut olayda gözlendiği gibi 28.03.2005 tarihinde borçlu tarafından alacaklı aleyhine açılan menfi tespit davası zamanaşımını keseceğinden ve bu dava süreci içerisinde, menfi tespit kararının kesinleşme tarihine kadar zamanaşımı işlemeyeceğinden Mahkemece menfi tespit davasının açıldığı tarihe kadar geçen sürede zamanaşımı gerçekleşmediğinden borçlu isteminin reddine karar vermek gerekirken kabulü isabetsizdir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/21248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73997700)
 
 Borçlar Kanunu’nun 133.maddesine nazaran daha özel nitelikte bulunan ve T.T.K.’nun 730/18.maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanunun 662.maddesi zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamıştır.Üçüncü kişinin 1.haciz ihbarına itirazının alacaklı vekiline tebliği ve tebliğ işleminin icra zaptına, icra müdürünce işlenmesi alacaklı tarafından yapılmış icra işlemleri ve yukarıdaki maddelerde sayılan zamanaşımını kesen nedenlerden değildir.Bu nedenle Mahkemenin açıklanan tebliğ işlemleri nedeni ile zamanaşımının kesildiği nedeniyle itirazın reddi isabetsizdir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995868400)
+
 Davacı vekili; müvekkilinin eşi merhum ...’ın 03.04.2010 tarihinde göğüs ve sırt ağrısı sebebiyle dava dışı ... ... Hastanesine kaldırıldığını, doktorların hastaya anjiyo yapılması gerektiğini, ancak hastanede anjiyo aletinin bulunmadığını belirterek davalı sağlık kuruluşuna sevk ettiklerini, merhumenin davalı hastaneye saat 13:00 sıralarında getirildiğini, davalı doktor ...’in ise hasta yakınlarına saat 17:00 sıralarında hastanedeki anjiyo aletinin bozuk olduğunu, bu nedenle müdahale edemediklerini söyleyerek hastayı ...
 
 …
@@ -33,6 +35,8 @@ Davalılar vekilleri; olay günü acilde görevli hemşirenin durumu bildirmesi 
 Mahkemenin 09.02.2016 tarihli ve 2014/374 E. 2016/49 K. sayılı kararıyla; tüm dosya kapsamına göre somut olayın, uygulayıcı hekim davalı ...'in ihmali davranışı sonucu zamanında hasta sevkini sağlamaması nedeniyle meydana geldiği, diğer davalılar hastane yönetimi ve hastane tüzel kişiliğinin (ceza davalarındaki beraat kararları ve kusur incelemesi sonucu da dikkate alındığında) manevi tazminat davasının muhatabı olmadıkları; ancak aletin bozuk olduğu anlaşıldıktan sonra hastanın derhal ilgili yere sevkini sağlamakta ihmali olan davalı ...'ın ... bu ihmali eyleminin, davacı tarafın büyük elem ve ızdırabına sebep olacak şekilde sonuçlandığı anlaşıldığından, hak ve nesafet kuralları da gözetilerek, davalı ... yönünden davanın kabulü ile 50.000,00 TL manevi tazminatın adı geçen davalıdan alınarak davacı tarafa ödenmesine; diğer davalılar ...ve ...Sağlık ve Eğitim Hizmetleri A.Ş. yönünden ise davanın reddine karar verilmiştir.
 
 ## Yargıtay 2. HD 2023/1705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923627100)
 
 Davacı erkek vekili dava ve cevaba cevap dilekçesinde; kadının hakaret ve aşağılamaları olduğunu, sadakatsiz olduğunu, erkeğin ailesine saygısız davrandığını, yalanlar söylediğini, birlik görevlerini yapmadığını, ortak çocukla ilgilenmediğini, ailesinin müdahalelerine sessiz kaldığını, cinsel yakınlık göstermediğini, erkeğin en son olayda gece uyandığında kadını evin kilerinde bir erkekle yakaladığını ileri sürerek tarafların 4721 sayılı Türk Medeni Kanunu'nun (4721 sayılı Kanun) 166 ncı maddesinin birinci fıkrası uyarınca boşanmalarına, ortak çocuğun velâyetinin babaya verilmesine, erkek lehine 250.000,00 TL maddî ve 250.000,00 TL manevî tazminata hükmedilmesini talep ve dava etmiştir.
 
@@ -51,6 +55,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının kadının boşanma talepleri h
 
 ## Yargıtay 3. HD 2023/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979773500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 18.5.2007 tarihinde davalı muayenehanesine müracaat ederek dişlerine protez takılması ve tedavisi işlemlerini yaptırırken ağız içindeki sol taraftaki tükürük bezlerinin davalının dikkatsizliği ile kesilmesi ile kanama meydana geldiğini, davalının acil serviste KBB uzmanına götürdüğünü ancak müdahale edilmek istenmediğini, bunun üzerine kendi imkanları ile Uludağ Üniversitesine müracaat ettiğini, çok zahmetli ve ağrılı süreçlerin halen devam ettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL maddi ve 90.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiz ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -66,6 +72,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; ''Yargıtay ilamı
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2022/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758273800)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı taraf vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 8.
 
@@ -83,6 +91,8 @@ SONUÇ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi kararının yukarıda aç�
 
 ## Yargıtay 3. HD 2021/12091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723431200)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 İlk derece mahkemesince; 19/09/2017 tarih 2017/328 -2017/1705 sayılı kararı ile davanın reddine karar verilmiş ;davacıların istinaf başvurusu üzerine, istinaf talebini inceleyen Ankara Bölge Adliye Mahkemesi 3. Hukuk Dairesi 08/03/2018 tarih 2018/121-2018/346 sayılı ilamı ile "...Mahkemece, ceza mahkemesinde açılan ve beraatle sonuçlanıp henüz kesinleşmeyen söz konusu kamu davasının sonucunun, eldeki davayı etkileyecek nitelikte olduğu, davalıların kusurlu olup olmadıklarının tespiti için, söz konusu ceza davasının sonucunun beklenmesi gerektiği anlaşılmaktadır.
@@ -97,6 +107,8 @@ SONUÇ : Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nin 3
 
 ## Yargıtay 4. HD 2021/4760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718401900)
+
 Dava, kasten yaralama nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 Mahkemece; dosya kapsamındaki raporlar incelendiğinde davacının yaralama eylemi nedeniyle yüzünde sabit iz oluşmadığı, duyularından veya organlarından birinin işlevinin sürekli zayıflamadığı ya da yitirilmediği, hastanelere yazılan müzekkere cevapları ile de sabit olduğu üzere davacının tedavi gördüğüne, iş gücü kaybı ve işgöremezliği olduğuna ilişkin dosyaya delil kazandırılamadığı, davacının haksız eylem nedeniyle maddi zarara uğradığını ispat edemediği gerekçesiyle maddi tazminat talebinin reddine karar verilmiş olup, ancak ceza dosyası kapsamından davalıların davacıyı basit tıbbi müdahale ile iyileşemeyecek şekilde darp ettiği sabit olduğu gerekçesiyle manevi tazminat davasının kısmen kabulü ile 2.500,00 TL manevi tazminatın haksız fiil tarihi olan 09/12/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiş ve karar taraf vekillerince temyiz edilmiştir.
@@ -108,6 +120,8 @@ Mahkemece; dosya kapsamındaki raporlar incelendiğinde davacının yaralama eyl
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/5072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588586800)
 
 Davacılar, murisleri ...'in 25/02/2005 günü davalı şirketin işlettiği ... Hastanesinde davalı hekim tarafından safra kesesi ameliyatına alındığını, durumunun bozulması üzerine acilen sevk edildiği ... Üniversitesi ...
 
@@ -136,12 +150,14 @@ Uyulmasına karar verilen bozma kararı doğrultusunda yargılama yapılarak kar
 
 ## Yargıtay 13. HD 2019/10401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549510300)
+
 Davacılar, dört yıllık evli olduklarını, çocuk sahibi olmak istediklerini, hamilelik şüphesi duyunca davalı Özel ...Hastanesine başvurduklarını, diğer davalı doktor tarafından da davacı annenin muayene edildiğini, doktorun sürekli rutin kontrole gittikleri ve güvendikleri doktor olduğunu, yaptığı muayene sonucunda dış gebelik teşhisi koyduğunu ve acil ameliyat önerdiğini, doktora güvendiklerinden başka bir doktora gitmediklerini, laporoskopik yöntemle dış gebelik ameliyatın yapıldığı, bu davranışın çok erken, alelacele ve yanlış tanıya dayandığını, ameliyat sonrası yapılan kontrolde beta hcg değerlerinin yükselmesi üzerine kanser ilacı olan metotreksat ilacı kullanması gerektiğinin söylendiğini, oysa ki bu sırada gebeliğinin devam ettiğini, doktorun bu ihtimali değerlendirmesi gerekirken ilacı kullandırdığını, bu ilaç sonrası yeniden yapılan kontrolde yine beta hcg değerlerinin yüksek çıkması üzerine doktorun daha yüksek görüntüleme cihazı olan başka bir görüntüleme merkezine yönlendirdiğini,burda yapılan ultrasonda halen gebe olduğunun açık bir şekilde anlaşıldığını ancak kanser ilacı kullanıldığı için gebeliğin sonlandırılmak zorunda kaldığı, hekimin ve onu çalıştıran hastanenin
-doğru teşhis ve tedavi yapılmamasında kusurlu olduğunu ileri sürerek duydukları elem ve ızdırabın bir karşılığı olarak davacı anne Dilek Kılıç için 300.000,00 TL, davacı baba ... için ise 100.000,00 TL olmak üzere toplam 400.000,00 TL’nin olay tarihinden işleyecek yasal faizi ile tahsilini istemişlerdir.
+doğru teşhis ve tedavi yapılmamasında kusurlu olduğunu ileri sürerek duydukları elem ve ızdırabın bir karşılığı olarak davacı anne ... için 300.000,00 TL, davacı baba ... için ise 100.000,00 TL olmak üzere toplam 400.000,00 TL’nin olay tarihinden işleyecek yasal faizi ile tahsilini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
 
-Mahkemece, davanın kısmen kabulü ile davacı anne Dilek Kılıç için 5.000,00 TL, davalı baba ... için ise 1.000,00 TL manevi tazminatın olay tarihi olan 13/4/2012 tarihinden işleyecek yasal faizi ile davalılardan müşterek ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Mahkemece, davanın kısmen kabulü ile davacı anne ... için 5.000,00 TL, davalı baba ... için ise 1.000,00 TL manevi tazminatın olay tarihi olan 13/4/2012 tarihinden işleyecek yasal faizi ile davalılardan müşterek ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
 
 …
 
@@ -154,6 +170,8 @@ Kabule göre de; Hakim manevi tazminat miktarını belirlerken Medeni Kanun'un 4
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/5753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547867700)
 
 Davacı vekili, Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile, davacının Giresun Prof. Dr. İlhan Özdemir Hastanesinde görevli Doktor ...'in ihmali tedavisi sonucu %17 oranında sakat kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 140.000,00 TL maluliyet tazminatının davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 02.02.2018 tarihli bedel artırım dilekçesi ile talebini 165.450,00 TL'ye yükseltmiştir.
 
@@ -168,6 +186,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge 
 
 ## Yargıtay 17. HD 2018/10880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471534300)
+
 Davacılar vekili, müvekkillerinin uğramış olduğu trafik kazası nedeniyle Halis için 15.000,00 TL, Döne için 60.000,00 TL, Cansu için 15.000,00 TL, Cihan için 5.000,00 TL, Caner için 5.000,00 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... vekili, müvekkilinin diğer davalı ... Nakliye şirketinin kira karşılığı kamyonunu çalıştırdığını, olay günü aracın kapağından mıcır döküldüğünü gördüğü anda durarak yola uyarıcı levhaları koyduğunu, çağırdığı yardım üzerine de iş makineleri gelerek temizlediğini, davacı sürücünün müterafik kusurlu olduğunu belirterek davanın reddini savunmuştur.
@@ -179,6 +199,8 @@ Somut olayda davacı ... ve davacı eş Halis’in yaralanması nedeniyle davac�
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... Nak. Mad. İnş. İml. İth. İhr. Tic. ve San. Ltd. yetkilisinin tüm ve davalı ... vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile davacılar Döne, Halis ve Cansu hakkındaki hükümlerin davalı ... yararına BOZULMASINA ve aşağıda dökümü yazılı 3.330 …
 
 ## Yargıtay 4. HD 2018/3884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422215700)
 
 Dava, rücuen tazminat istemine ilişkindir.
 
@@ -201,6 +223,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi 
 
 ## Yargıtay 13. HD 2017/10456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392148200)
+
 Davacı, ...
 
 …
@@ -218,6 +242,8 @@ Bozma nedenine göre, tarafların diğer temyiz itirazlarının bu aşamada ince
 
 ## Yargıtay 17. HD 2017/3975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325098300)
+
 Davalı ... şirketi ve davalı ... vekilleri, davanın reddini savunmuştur.
 
 …
@@ -227,6 +253,8 @@ zararın tazminini istediği, davacının kaza nedeniyle tüm dosya kapsamı ile
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 6 …
 
 ## Yargıtay 17. HD 2017/3860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360980400)
 
 Davacı vekili, davalının sevk ve idaresindeki aracın müvekkilinin kullandığı motosiklete çarpması sonucunda yaralandığını, bu nedenle zarar gördüğünü ileri sürerek, 5.000 TL maddi ve 25.000 TL manevi tazminat olmak üzere toplam 30.000 TL tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davacıdan tahsilini talep etmiştir.
 

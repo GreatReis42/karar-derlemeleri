@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101438800)
+
 Dava, icra tehdidi altında tahsil edilen alacağın istirdatı istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ Bu bedel de icra takibi öncesinde davacı tarafından ödenmiştir. Diğer yand
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075777200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, İİK'nın 72/7. maddesi gereğince istirdat davasının 1 yıllık hak düşürücü süre içerisinde açılması gerektiği, davacı tarafından ödemenin 09.11.2023 tarihinde yapıldığı, davanın ise 28.12.2023 tarihinde açıldığı gerekçesiyle, (gerekçeli kararın yazımı aşamasında sehven ödemenin 09.11.2022 tarihinde yapıldığı yönünde değerlendirme yapıldığı belirtilerek) davanın hak düşürücü süre nedeniyle usulden reddine karar verilmiştir.
 
@@ -63,6 +67,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2024/1621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074899100)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Açılan davanın KABULÜ ile, İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 
 …
@@ -80,6 +86,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin isti
 
 ## Sakarya BAM 7. HD 2024/1618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104590300)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı ... yeğeni ...’e yardım etmek için muvazaalı şirket aldığını, bankadan çek karnesi temin ettiğini, çek karnesini ve şirketi bilerek, isteyerek ...’e teslim ettiğini, ... de 4-5 koçan çeki imzalayarak piyasaya sürdüğünü, bu çeklerden bir tanesinin de davalıdaki çek olduğunu, davacı sadece bu çeki değil, çek koçanlarını dayısı ...’e eliyle teslim ettiğini, ... teslim aldığı çekleri piyasaya sürdüğünü, davalının edindiği bilgilere göre davacı ..., ...’in çalışanı ...’a vekâlet verdiğini, ... vekâlet ile çekleri imzaladığını, davacı ...’ın şirketi olan ...’den müvekkile yapılan havale ve çeklerin 01/11/2020 tarihinde 40.000.-TL Havale, 21/06/2012 Keşide tarihli ... … Ltd.
 
 …
@@ -91,6 +99,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı ... yeğe
 Her ne kadar, haciz baskısı altında yapılan ödemeler rızaen yapılmış kabul edilmediğinden borcun kabul edildiği anlamına gelmez ise de haciz baskısı olmadan ihtirazı kayıt konulmadan yapılan ödemeler borcun kabul edildiği anlamına gelir ("Davacı, hakkında yapılan icra takibinin kesinleşmesi sonucu kendi iradesi ile herhangi bir ihtirazi kayıt koymaksızın ödemede bulunmuştur. TBK'nun 78/1 maddesi uyarınca borçlanmadığı edimi kendi iradesiyle yerine getiren kimse bunu ancak kendisini borçlu sanarak ifa ettiğini ispat ederse geri isteyebilir." Yargıtay 19. HD., 05/10/2017 tarih, 2016/10688 E., 2017/6634 K.). Bu açıklamalar kapsamında, davacının ödemeleri haciz baskısı altında yapmış gibi görünse de, yukarıda da belirtildiği gibi, davacının uzun yıllar ödeme yaptığı, yaptığı ödemeler sırasında veya sonrasında yapılan ödemelerle ilgili herhangi bir ihtirazı kayıt koymadığı, ilk ödemeden sonra eldeki davanın açılma tarihine kadar uzun bir zaman olduğu gözetilerek, mahkemece davacının istirdat yönündeki isteminin de reddine karar verilmesi gerekirken, aksi düşünceyle yazılı olduğu şekilde istirdat isteminin kabulüne karar verilmiş olması da doğru olmamıştır.
 
 ## İstanbul BAM 16. HD 2024/1482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068798600)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 12/12/2023 tarih ve 2022/151 Esas - 2023/1013 Karar sayılı kararıyla; "Dosyanın incelenmesinde davalı ...
 
@@ -136,6 +146,8 @@ Davacı vekili istinaf dilekçesi ile; dava dilekçesindeki olguları tekrarla d
 
 ## Adana BAM 6. HD 2024/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075352400)
+
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE;
 Müvekkilinin, davacı ile yapmış olduğu anlaşma kapsamında İran'daki Üniversite Hastanesi'ne kurulacak olan laboratuvar için gerekli olan "teknik servis hizmeti, LIS hizmeti, su sistemleri hizmeti, yan ekipman kurulum hizmeti" ilişkin gerekli işleri yaparak davacıya teslim ettiğini, işlerin eksik yapıldığı iddiasına ilişkin hiçbir belge veya bilgi sunulmadığını ve işin görüldüğü esnada müvekkili şirketçe yerine getirilen hizmete ilişkin, davacı tarafından ihtarat veya bildirimde bulunulmadığını, ayrıca sunulan hizmetler ve işlerin İran Merkezli Şirket Yöneticileri tarafından onaylandığını, bu nedenle eksik iş yapılması iddialarının doğru olmadığını, müvekkili şirket tarafından icra takibi açılmadan önce davacı ile birçok kez görüşerek mail, ihtarname ve fatura gönderildiğini, bu nedenle borçtan davacının daha önceden haberinin bulunduğunu, davacı tarafından 112.000 EURO ödeme gerçekleşmiş ise de, bakiye bedelin ödenmediğini, bakiye bedelin sağlanan teknik servis hizmeti, LIS hizmeti, su sistemleri hizmeti ve yan ekipman kurulum hizmeti olduğunu, davacının bu hizmetlerin karşılığı olarak düzenlenen faturaların ihtirazi kayıt sunmaksızın kabul edildiğini, davacı hakkında başlatılan
 takibin bu hizmetlerin karşılığı olarak düzenlenen 749.248,17 TL tutarlı fatura ve davacı tarafından kabul edilen 112.000 EURO tutarlı ödenmiş faturanın KDV' sine ilişkin olduğunu, davacı ile mail ortamında gerçekleşen ve sözleşmenin detayları ile bakiye borcu gösterir yazışmalardan, ... tarafından şirkete yapılan ödemeleri gösteren banka kayıtlarından, davacıya gönderilmiş olan faturalardan, müvekkili şirketin işi yaptığına dair fotoğraf ve raporlardan, müvekkilinin yüklendiği hizmeti ifa ettiğini, ayrıca davacı hakkında
@@ -149,6 +161,8 @@ Esas sayılı dosyası üzerinden 21/03/2018 tarihinde ödeme emri tebliğ usuls
 
 ## İstanbul BAM 16. HD 2024/1297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049495500)
+
 G E R E K Ç E:
 Dava; üçüncü şahıslar tarafından açılan menfi tespit ve istirdat istemli davadır.Mahkemece davanın kabulüne karar verilmiş, karara karşı davalı vekili tarafından istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı vekilinin, davacıların icra takibinde taraf olmamaları nedeniyle işbu davayı açamayacakları ve davanın aktif husumet nedeniyle reddi gerektiğine dair istinaf talebi, Dairemizin 10/03/2023 tarihli 2021/1179 E. - 2023/458 K. sayılı kararıyla reddedildiğinden, bu konuda yeniden inceleme yapılmamıştır.Davalı vekilinin diğer istinaf talepleriyle ilgili yapılan incelemede ise; davacıların iş yerinde yapılan haciz sırasında imzalandığı her iki tarafın da kabulünde olan protokolde davacılar tarafından herhangi bir ihtirazi kayıt ileri sürülmediği, daha sonra banka aracılığıyla yapılan ödemelerde ihtirazi kaydın ileri sürülmesinin sonuca etkisinin bulunmadığı, bu nedenle davanın reddine karar verilmesi gerekirken kabulüne karar verilmesinin yerinde olmadığı anlaşılmakla, davalı vekilinin istinaf talebinin kısmen kabulüne, ilk derece mahkemesinin
 kararının kaldırılmasına, yeniden yargılama yapılması gerekmediğinden, kazanılmış haklar korunarak hüküm kurulmasına, davanın reddine, koşulları oluşmadığından davalının kötüniyet tazminatı talebinin reddine karar verilmiştir.
@@ -156,6 +170,8 @@ kararının kaldırılmasına, yeniden yargılama yapılması gerekmediğinden, 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-Davalı vekilinin istinaf isteminin esastan KABULÜNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İSTANBUL 10. ASLİYE TİCARET MAHKEMESİ'nin 09/01/2024 tarihli 2023/194 E. - 2024/12 K. sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2024/1091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043579600)
 
 Davalı vekili cevap dilekçesi ile; çekin davacı ile müvekkili arasındaki hukuki ve ticari münasebetten değil, çekin cirantası ... ... ile müvekkili arasındaki ticari ilişki nedeniyle çekin cirolanması suretiyle müvekkiline geçtiğini, çekin ödenmemesi üzerine de müvekkilinin ... 7.
 
@@ -169,6 +185,8 @@ Somut olayda; davacı taraf çekteki ciranta imzasının kendisine ait olmadığ
 
 ## İstanbul BAM 16. HD 2024/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034179400)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 8.Asliye Ticaret Mahkemesi'nin 27/09/2022 tarih ve 2021/264 Esas - 2022/650 Karar sayılı kararıyla; "... dava haciz baskısı nedeniyle yapılan ödemenin istirdatı istemine ilişkindir. Davacı tarafından icra dosyası borcuna mahsuben 31/12/2018 tarihinde ödeme yapıldığı, icra takibine konu alacağın belirtilen tarihte ödendiği, davacı tarafça 11/10/2018 tarihinde İstanbul Anadolu 5.
 
 …
@@ -180,6 +198,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 
 
 ## Ankara BAM 23. HD 2024/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040277400)
+
 İlk derece Mahkemesi kararında davanın dava yolu dava şartının bulunmaması nedeniyle usulden reddine karar verildiğinin açıkça belirtilmemiş olması ve kanuna aykırı bir şekilde kararın kesinleşmesinden itibaren yasal süre içinde başvuruda bulunulduğunda dosyanın görevli Danıştay’a gönderilmesine karar verilmesinin hatalı olduğunu, idari yargının görevli olduğunu kabul anlamına gelmemek üzere görevli mahkemenin Danıştay değil, İdare mahkemeleri olacağını, …
 
 …
@@ -187,6 +207,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 
 Somut uyuşmazlıkta davalı ... tarafından geriye dönük olarak düzenlenen faturanın, Mülga 4628 sayılı Elektrik Piyasası Kanununa 09.07.2008 tarihli ve 5784 sayılı Kanun ile eklenen Geçici 14. maddenin birinci fıkrasının (c) bendi ile 14.03.2013 tarihli 6446 sayılı Elektrik Piyasası Kanununun, Arz Güvenliğinin Sağlanmasına Yönelik Düzenlemeler başlıklı Geçici 4. maddesine aykırı olarak düzenlendiği iddiasıyla, ihtirazı kayıtla ödenen fatura bedelinin istirdatı istenmektedir. Dava konusu fatura, 6446 sayılı Elektrik Piyasası Kanununun "İletim faaliyeti" başlıklı 8. maddesinin ...'ın görev ve yükümlülüklerini düzenleyen 2. fıkrasına (ç) bendinden sonra gelmek üzere eklenen (d) bendi kapsamında düzenlenmiş bir ceza faturası değildir.
 
 ## İzmir BAM 20. HD 2024/913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041948900)
 
 Davacı vekili dava dilekçesinde özetle, dava konusu olayın; 22.02.2018 tarihinde ... Bankası ile davadışı ... Limited Şirketi arasında imzalanan ve kefil sıfatıyla ...’ın yer aldığı genel kredi sözleşmesinden kaynaklı borçtan, müvekkilinin kefil sıfatı olmamasına rağmen müvekkilinin de sorumlu tutulması ve akabinde borçlu olunmayan edimin cebri icra tehdidi altında ifa edilmiş olmasına ilişkin olduğunu, taleplerinin ise söz konusu borçtan müvekkilinin sorumlu olmadığının tespiti ile cebri icra tehdidi altında ödenen miktarın ödendiği tarihten itibaren yasal faiziyle birlikte geri iadesini içerdiğini, ...
 
@@ -210,6 +232,8 @@ Ancak burada, dava dilekçesi kapsamı ve hukuki nitelendirmenin mahkemeye ait o
 Davalı vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 2. Asliye Ticaret Mahkemesi'nin 2020/700 Esas - 2021/820 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 4. HD 2024/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216282000)
 
 Davanın açıldığı İnegöl 1.Asliye Hukuk Mahkemesince, davacı tarafından, İnegöl İcra Dairesinin ...Es. sayılı icra takip dosyasından gönderilen haciz ihbarnameleri nedeniyle borçlu olmadığının tespiti ile icra tehdidi altında ödenen miktarın tahsili istemiyle iş bu dava açılmış olup, davacıya haciz ihbarnamelerinin gönderildiği icra dosyasının incelenmesinde takibin kambiyo senedine dayalı yapılmış kambiyo takibi olduğu gerekçesiyle davaya Bursa Asliye Ticaret Mahkemesince bakılması gerektiğinden bahisle görevsizlik kararı verilmiş, Bursa 3. Asliye Ticaret Mahkemesince ise, 3.kişinin açmış olduğu istirdat davasında görevli mahkemenin asliye hukuk mahkemeleri olduğu gerekçesiyle karşı görevsizlik kararı vermiş, her iki karar da istinaf edilmeksizin kesinleşmiş olduğundan dosya merci tayini için dairemize gönderilmiştir.
 

@@ -45,6 +45,8 @@ Somut olayda, davacı hakkında başlatılan icra takibinin dayanağı davacın�
 
 ## Sakarya BAM 7. HD 2024/1068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050262500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından açılmış davaya dayanak tüm beyanlar ve delillerin haksız mesnetsiz olduğundan kötüniyetli açılan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -58,6 +60,8 @@ Eldeki davada, yerel mahkemece; 30/10/2020 tarihinden itibaren sıralı olarak 3
 mal ve hizmet gerçekleştirildiğine dair kayıt belge de bulunamadığı, aradaki ticari ilişki kabul edilse dahi mahsuptan sonra davacının halen davalıya 580.187,07-TL borçlu olduğu, taraflar arasındaki ticari ilişkinin davacı tarafından ispat edilememesi, arada bir ticari ilişki olduğu varsayılsa bile takibe konu olan çeklerin ödeme vasıtası olması itibariyle peşin ödeme yerine geçeceğinden TBK 207 maddesi uyarınca satıcı ve alıcı borçlarının aynı ayda ifa etmekle yükümlü olduğundan, kural olarak da peşin alışverişte çeki veren karşılığında mal verilmediği iddiasında bulunamayacağından, davacının davasını ispatlayamadığı gerekçesiyle davanın reddine şeklinde karar verilmişse de verilen kararın eksik inceleme ve araştırmaya dayalı yanılgılı kanaatle verildiği anlaşılmıştır.
 
 ## Adana BAM 9. HD 2024/1022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040942900)
 
 Yerel mahkemece verilen karar ile; " 06/02/2018 tarih ve ... yevmiye numaralı temlikname ile davacı ...'ın ... İcra Dairesinin ... sayılı icra takibine konu alacak tutarını 167.900,92.TL bedelle temlik aldığı, davacının temlik aldığı icra dosyası alacağının tespiti için yapılan inceleme ve değerlendirmeler sonucu hazırlanan 09/02/2021 tarihli bilirkişi raporunun ayrıntılı, denetime elverişli ve hükme esas alınabilir nitelikte olduğu anlaşılarak davacının takip tarihi itibari ile davalıdan 53.184,48.TL alacaklı olduğu alacağın kaynağı tespit edilemediğinden faize yönelik hesaplamanın yapılamadığı tespit edilmiştir. ...
 
@@ -73,6 +77,8 @@ Tahliye şirketine düzenlenen, 25/12/2017 tarihli ... nolu, 210.001,06.TL bedel
 
 ## Adana BAM 9. HD 2024/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036891800)
+
 Davacı vekili dava dilekçesi ile; Davacı ile davalı arasında yıllar öncesine dayanan karşılıklı bir ticaret ilişki olduğunu, bu ticari ilişki müvekkil şirketin başkaca şirketlerle de çalıştığı gibi mal tesliminden önce çek veya senetlerin davalı şirkete teslim edildiğini ve bunun üzerine davalı şirkette bu teslim edilen evraklar karşılığındaki tutar kadar malı davacı şirkete teslim etmekle yükümlüğü olduğunu, davalı şirketten alacağı olan malların iki şirket arasında yapılan protokolde uygun biçimde teslim edilmemesinden kaynaklı tüm bu sorunlar sonrası, davalı şirketi iki adet 31/05/2012 tarih ... seri nolu ve 01/05/2012 tarih ... seri nolu, gerçeği yansıtmayan fatura düzenleyerek, müvekkili şirket yetkilisi söz konusu faturaları .... Noterliğinden ... yevmiye no ile 04/07/2012 tarihinde ihbarname çekerek davalı şirkete iade ettiğini, davalı şirketin haksız bir şekilde ....
 
 …
@@ -84,6 +90,8 @@ Davalı vekili dava dilekçesi ile; Davalı şirket tarafından davacıya protok
 .... Asliye Ticaret Mahkemesi'nin 10/02/2021 tarih ve ..., Esas ... Karar sayılı kararı ile; uyuşmazlık konusunun dava konusu çek ve senetler karşılılığı davacıya mal teslimi yapılıp yapılmadığı noktasında toplandığı, her ne kadar çek ve bono sebepten mücerret kıymetli evraklar olsa da bunların mal sevkiyatı karşılığı verildiği her iki tarafın dava ve cevap dilekçelerinde ikrar edilmiş olup malların sevkiyatının yapıldığını belirten davalı tarafın ispat yükünü üzerine aldığı, hükme esas alınan bilirkişi raporu uyarınca incelenen ticari defter ve kayıtlara göre davanın kısmen kabulü ile; davacı tarafın davalıya .... İcra Müdürlüğünün ... Takip sayılı dosyasına konu 31/10/2012 tarihli 42.000,00-TL bedelli olarak takibe koyulan çekin tamamı, .... İcra Müdürlüğünün ... Takip sayılı dosyasına konu 30/09/2012 tarihli 41.480,00-TL olarak takibe konulan çek yönünden 31.692,05-TL olmak üzere toplam 73.692,05-TL borçlu olmadığının tespitine dair karar verildiği anlaşılmıştır.
 
 ## Ankara BAM 22. HD 2024/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041269500)
 
 Davacı yanca yargılama sırasında takip talebinde talep edilen miktar üzerinden harç tamamlanmıştır.
 
@@ -101,6 +109,8 @@ Yargılama sırasında alınan 26/02/2018 tarihli bilirkişi raporu ile takibe k
 Asıl borçlu ... yönünden ise takip konusu bononun unsurlarını taşımadığından kambiyo senedi vasfına haiz değil ise de imzası inkar edilmediğinden adi yazılı belge niteliğinde olduğu, davalının senet nedeniyle borçlu olmadığını yazılı delille ispatla yükümlü olduğu, dosya kapsamında davalı keşideci ... tarafından senet nedeniyle borçlu olunmadığının ispat edilemediği, ancak takibin adi yazılı belgeye istinaden başlatılmış olması nedeniyle takipte talep edilen işlemiş faiz talebinin yerinde olmadığı anlaşılmıştır.
 
 ## Sakarya BAM 7. HD 2024/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023870500)
 
 Davalı vekili cevap dilekçesinde özetle; davacının davalıya olan borcuna karşılık dava konusu çeki düzenleyerek davalıya verdiğini ve çekin ödenmemesi üzerine icra takibine başladıklarını, ödeme emrinin tebliğinden sonra davacı-borçlunun davalı ile irtibata geçerek bu borcun ödenmesi konusunda bir anlaşma yapmak istediğini söylediğini, bu anlaşmaya göre; davacının, davalıya olan borçlarını ödeyebilmesi için taşınmazlarının olduğunu fakat bunların üzerinde icra dairesi tarafınca haciz konduğunu, bu hacizleri kaldırmak için bir miktar para yatırılması gerektiğini, yine para verirse hacizleri kaldırdıktan sonra hem bahse konu olan borcu hem de hacizleri kaldırmak için aldığı borcun tamamını vereceğini söylediğini, bu anlaşma sonucunda işlemlere başlandığını, davalının davacıya başka hacizlerini kaldırmak için yine ödeme yaptığını, işlemler belli bir aşamaya geldikten sonra davacının Karamürsel Cumhuriyet Başsavcılığının 2018/2266 sayılı dosyası ile dolandırıldığı gerekçesiyle şikayette bulunduğunu beyan ederek; davanın reddine ve davacının kötü niyeti nedeniyle %20'den az olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -121,6 +131,8 @@ Ancak; 6100 sayılı yasanın 188/1.maddesi düzenlemesine göre; ikrar edilen v
 
 ## İstanbul BAM 12. HD 2024/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047502800)
+
 …
 
 : Dava, takibe konu bonodan dolayı borçlu olmadığının tespiti talebine ilişkindir. İstanbul ... İcra Müdürlüğü ... sayılı dosyası ile keşidecisi davacılar, lehtarı ... Tic. Ltd. Şti olup davalıya ciro edilen 28.3.2013 tanzim, 20.3.2018 vade 55.550-USD'lik bonoya dayanılarak 25.800-USD bono bedeli, 1.564,96-USD işlemiş faiz, 51.60-USD bono komisyonu toplamı 27.416,56-USD için davacılar aleyhine kambiyo takibi yapıldığı,bononun bedelsiz olduğunun ileri sürüldüğü, bilahare kendilerini dolandıran ...'in davalı şirketin gizli ortağı olup lehtar ... makinenin da tek sahibi olduğunu, ... Ltd. Şti.'nin de %50 ortağı olup hisse devri için 172.000 USD ve 13.7.2018 tarihinde 58.000-TL para ödenmesine rağmen şirket hissesini vermediğini, bunun dışında ticari ilişkinin olmadığını, suç duyurusunda bulunduklarını, İstanbul C. Savcılığı 2018/213024 sayılı soruşturma dosyası olduğunu, hisse satın alma vaadi ile dolandırıldıklarını, Akalite şirketinde %25 er ortaklıklarının olduğunu bildirmişlerdir. Davacı ...'nin 28.2.2020 tarihli dilekçesi ile bononun ... model ... seri nolu makine satışı için verildiğini, makinenin halen kullanılmakta olup Bakırköy ... İcra Dairesinin ... Tal.
@@ -132,6 +144,8 @@ Buna dair hükmün kesinleşmesi halinde alacaklı/davalı ihtiyati tedbir dolay
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ... vekilinin istinaf başvurusunun kabulüne, İstanbul 10. Asliye Ticaret Mahkemesi'nin 2018/1165 Esas - 2021/286 Karar sayılı 06/04/2021 tarihli kararının, HMK'nın 353(1)b-2 gereği KALDIRILMASINA; kararın kesinleşen kısımların tekrarı ile; "Davanın reddine …
 
 ## Sakarya BAM 7. HD 2024/459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007386000)
 
 Davacı vekili dava dilekçesinde özetle; davacı veya davacının şirketinin davalı şirket ile hiçbir ilişkisinin bulunmadığını, takip borçlusu olunmadığı halde müvekkilin resmi adresinde işlem yapılması üzerine gelindiğini, müvekkilin menkulleri nakliye arabasına yüklemeye başladığını, nakliyenin eşyaları yüklemesinin durdurulması için evrakları imzalaması ve gelen nakliye hammaliye masraflarına dair ödeme yapılmasını istediğini, müvekkilin de haciz ve muhafaza baskısı nedeniyle davalı vekilinin hazırladığı evrakları çok bir değerlendirme yapamadan ve hukuki bilgi yetersizliği ile imzaladığını, 10.000,00 TL'de ödemeyi yaptığını fakat kendisine imzalanan evrakların suretinin verilmediğini, müvekkilden 17/02/2021 tanzim, 18/06/2021 ödeme tarihli 130.000,00 TL tutarlı bono alındığını ancak bu bononun İstanbul 12.
 
@@ -155,6 +169,8 @@ Hukuk Dairesinin 2021/4218 esas 2023/334 karar sayılı ilamları)
 
 ## Kayseri BAM 6. HD 2024/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996378400)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkil ile davalı şirket temsilcileri arasında ... İli, ... İlçesi, ...
 
 …
@@ -174,6 +190,8 @@ Kural olarak menfi tespit davalarında ispat yükü davalı alacaklıdadır. Anc
 Kayseri 2.Asliye Ticaret Mahkemesi'nin 15/11/2023 tarihi 2022/443 Esas- 2023/1012 Karar sayılı kararının HMK'nın 353/1-a,6 maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2024/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007261700)
 
 Davalı ... vekili tarafından verilen cevap dilekçesinde özetle; Davacının hak düşürücü süreyi geçirdiğini, zamanaşımı itirazları bulunduğunu, dava konusu senedin alacaklısı ile davalı ...'nın, davacı ... ve diğer senet borçluları hakkında Eskişehir 5. İcra Müdürlüğü'nün 2019/29 esas sayılı dosyası ile takip başlattığını, keşideci tarafından yapılan icra işlemlerinin usul ve yasaya uygun olduğunu, takibin senet lehtarı tarafından yasal süresinde başlatıldığını, müvekkilinin temlik alacaklısı olarak iyi niyetli üçüncü şahıs konumunda olduğunu, davacının davayı açmakta hukuki yararı bulunmadığını, davacının takip başlangıcında Eskişehir 2.
 

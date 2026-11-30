@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826726100)
+
 …
 
 : Dava, genel kredi sözleşmesine dayalı alacağın tahsili için başlatılan icra takibine vaki itirazın iptaline ilişkindir. Davacı alacaklı banka tarafından, dava dışı asıl borçlu ...Ltd. Şti ile davacı banka arasında imzalanan, davalının müteselsil kefili olduğu 30/06/2011 tarihli, 100.000-TL limitli genel kredi sözleşmesinden kaynaklanan toplamda 41.139,69-TL nakit alacağın tahsili, 17.320-TL gayrinakit alacağın deposu için başlatılan İstanbul Anadolu ... İcra Dairesi'nin ... Esas sayılı ilamsız takibe davalının ödeme emrine vaki itirazının iptali talep edilmektedir. Mahkemece, dava tarihinden önce satılan araç bedeli de dikkate alınarak bilirkişi raporu doğrultusunda toplam 15.757,51-TL nakit, 6 adet çek ve 1 adet teminat mektubundan doğan toplam 14.740-TL gayrinakit alacak yönünden davalının itirazının kısmen iptaline, karar verilmiş; hükme karşı her iki tarafça da istinaf kanun yoluna müracaat edilmiştir.
@@ -35,6 +37,8 @@ Davalının bahsi geçen sözleşmede kefaleti bulunmadığından artık bu söz
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816365700)
 
 Dava, ticari satış ilişkisine dayalı tanzim edilen mal iade faturasından bakiye alacağın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın iptali iptali istemine ilişkin olup, mahkemece yukarıda açıklanan gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 
@@ -70,6 +74,8 @@ Dava, itirazın iptali istemine ilişkindir.
 
 ## İzmir BAM 17. HD 2022/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786942900)
+
 Davacı vekili; nakliye işi ile uğraşan müvekkili şirketin, davalı şirketin ithalat ve ihracat ürünlerinin taşımasını yaptığını, ancak takipte belirtilen faturalardaki taşıma bedellerinin davalı tarafından ödenmediğini, alacağa ilişkin olarak İzmir 12. İcra Müdürlüğü'nün 2016/13575 sayılı dosyası üzerinden takip başlatıldığını, davalının kötüniyetli olarak borca ve ferilerine itiraz ettiğini, açıklanan nedenlerle takibe ilişkin itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -89,6 +95,8 @@ Mahkemece açıklanan gerekçe ile, davanın reddine karar verilmiştir.
 İzmir 1. Asliye Ticaret Mahkemesinin 13/02/2019 tarih ve 2016/1353 Esas 2019/100 Karar sayılı kararına karşı davacı ve davalının istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786401900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Taraflarca delil listeleri ve ekleri dosyaya sunulmuş, bu bağlamda dava dayanağı olan Bakırköy ... İcra Müdürlüğünün ...
 
@@ -126,6 +134,8 @@ Dava, satım sözleşmesini konu alan faturalardan kaynaklanan alacağın tahsil
 
 ## İstanbul BAM 16. HD 2022/655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747434100)
+
 G E R E K Ç E: İtirazın iptali talepli davada, uyuşmazlık konusu takibe konu edilen 30/12/2011 tarihli fatura konusu "..." Tiyatro Oyununa ilişkin hazırlık, müzik, dekor, senaryo ve gösterim hizmetinin davacı tarafa verilip verilmediğinin tespitinden kaynaklanmıştır. Takibe ve davaya konu faturanın her iki taraf defterlerinde de kayıtlı olduğu, bilirkişi incelemesi neticesinde, davalının icra takip tarihinde davacıya bu faturadan dolayı borçlu olduğunun tespit edildiği ve davacı tarafça davalıya gönderilen 19/12/2012 tarihli " Firmamız nezdinde cari hesabınız 19/12/2012 tarihi itibarıyla 43.320,00 TL borç bakiyesi vermektedir. Mutabık olup olmadığınızı bildirmenizi rica ederiz." yazan mutabakat metnini davacının firma kaşesi ve imzası ile onayladığı görülmüştür. Davacı vekilinin ön inceleme duruşmasında 15.000 TL bedelli çek ile yapılan ödemenin sehven muhasebeci tarafından kayıtlara işlenmediğini ancak bu miktarın ödendiğini beyan ettiği borç bakiyesinin 28.320,00 TL kaldığı anlaşılmıştır.
 Davalı tarafça fatura konusu Tiyatro Oyunu hizmetinin alınmadığını, davalı ticari defter ve kayıtlarının usulsüz işlemlerle oluşturulduğunu, o tarihte yönetim kurulu üyesi olan ... ve davacı hakkında ceza yargılaması yapıldığının ileri sürüldüğü, ilk derece mahkemesince, Dairemizin davalı istinaf başvurusunun kabulü ve mahkeme kararının kaldırılmasından sonra ceza dosyasını bekletici mesele yaptığı, kesinleşen ceza mahkemesi kararı ile davacı ve dava dışı Yeşilay Cemiyeti Yönetim Kurulu Üyesi olan ... hakkında suçun unsurlarının oluşmadığından bahisle beraat kararı verildiği anlaşılmıştır. Mahkemece alınan bilirkişi raporunda, davalının uyuşmazlık konusu 30/12/2011 tarihli 28.320 TL bedelli faturayı ticari defterlerine kaydettiğinin tespit edildiği, bu hususun fatura konusu mal/hizmetin alındığına karine teşkil edeceği, davalı kayıtlarının usulsüz ve suç teşkil eden işlemlerle oluşturulduğuna dair davalı iddiasının ise kesinleşen ceza mahkemesi kararı karşısında ispatlanamadığı kanaatine varılmıştır.
 Mahkemece davanın kısmen kabulü kararı yerinde ise de, hükmün devamında "borçlunun yapmış olduğu itirazın iptaline" denilerek çelişki yaratılması, reddine karar verilen 15.000 TL'nın, 29/02/2012 tarihinde davacı tarafça tahsil edilmesine rağmen 25/06/2014 tarihinde yapılan icra takibinde tahsilinin talep edilmesinde davacı haksız ve kötüniyetli olduğundan bu miktar üzerinden davalı yararına %20 oranında kötüniyet tazminatına hükmedilmesi gerekirken, bu hususta olumlu olumsuz karar verilmemesi yerinde olmadığından, davalı vekilinin istinaf başvurusunun kısmen kabulüne, kısmen reddine, mahkeme kararının kaldırılmasına, hükmün diğer kısımlarının tarafların kazanılmış hakları korunarak aynen tekrarına, davalı lehine reddedilen 15.000 TL üzerinden %20 oranında kötüniyet tazminatına hükmedilerek davacıdan tahsili ile davalıya ödenmesine karar vermek gerekmiştir.
@@ -133,6 +143,8 @@ Mahkemece davanın kısmen kabulü kararı yerinde ise de, hükmün devamında "
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davalı vekilinin istinaf isteminin KISMEN KABUL, KISMEN REDDİ İLE; 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İSTANBUL 2. ASLİYE TİCARET MAHKEMESİ'nin 13/04/2021 tarihli 2020/241 E. - 2021/258 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764236500)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; İİK.nun 67. maddesi hükmüne dayalı olarak açılmış olup, yapılan ilamsız icra takibine karşı davalının vaki itirazının iptali ve icra inkar tazminatı ile sorumlu tutulması istemine ilişkindir. Tarafların bildirdiği deliller toplanmıştır.
 
@@ -149,6 +161,8 @@ Yine itirazın iptali davası görülürken davacı vekili icra takibinden çeş
 H Ü K Ü M: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kötü niyet tazminatı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## Adana BAM 9. HD 2022/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751794400)
 
 Yerel mahkemece verilen karar ile; " tarafların tacir olduğu, karşılıklı emtia (salça) alım-satımı yaptıkları, davacının, davalıya 3 adet toplam 72.023,04 USD'lik faturaya konu ... ve ... Domates Salçası satıp teslim ettiği, davalı ise bunun karşılığında 1 adet 36.207,58 USD'lik faturaya konu ABD menşeili domates salçasının Gümrük Transit Refakat Belgesine konu edilerek davacıya teslim ettiği, davacının herhangi bir itirazının bulunmadığı, ayrıca davalının davacıya 37.385,00 USD tutarında nakit havale yaptığı, cari hesapta davalı-borçlunun, davacıdan 1.569,54 USD alacaklı olduğu anlaşılmıştır.
 
@@ -168,6 +182,8 @@ edilebilmesi için, takibin haksız ve kötü niyetle yapılmış olmasının ge
 
 ## Ankara BAM 21. HD 2022/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746095600)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı ile davalı ... arasında imzalanan 06.07.2018 tarihli Ankara 15. Noterliğinin ... yevmiye numaralı "Senede Bağlanmamış Anonim Şirket Pay Devri" sözleşmesi ve 14.07.2018 tarihli "Protokol" uyarınca, ...
 
 …
@@ -176,6 +192,8 @@ Davalı ... yönünden açılan davada ise, söz konusu devir bedelinin 300.000,
 2019/859 esas sayılı dosyasından borlçu ... tarafından yapılan itirazın kısmen iptali ile takibin 30.000,00 TL üzerinden aynı şartlarla devamına, fazlaya ilişkin talebin reddine, İİK'nun 67.maddesi gereğince 6.000,00 TL inkar tazminatının davalı ...'dan alınarak davacıya verilmesine, kötüniyet tazminatı talebinin kabulü ile reddedilen miktar üzerinden hesaplanan 24.000,00 TL kötüniyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2022/135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734885300)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/1682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848214600)
+
 Esas sayılı dosyasında 05.02.2016 tarihinde toplam 73.112,08 TL tutarındaki dört adet faturanın ödenmeyen 62.112,08 TL kısmının ödenmesi amacıyla ilamsız icra takibi başlatıldığı, davalı borçlu şirket tarafından yasal süre içerisinde takibe itiraz edildiği davacının ise İİK 67.maddesi gereğince işbu itirazın iptali davasını açmış olduğu anlaşılmıştır. 01.03.2017 tarihli bilirkişi heyet raporunda; taraflar arasında 12.11.2015 tarihinde imzalanmış 5 sahifeden ibaret “Proje Teklifi” bulunduğunu, teklifin son sahifesinin altında ...
 Limited Şirket kaşesi ve Müdür ... adı soyadı yazılı olduğu, kaşenin üzerinde imzası bulunduğu, diğer taraftan ... adı ve soyadının yazılı olduğu firma kaşesi ve üzerinde imzasının bulunduğunun görüldüğü, hukukumuza göre bu metnin taraflar arasında mün'akit hale gelmiş bir sözleşme olarak kabul edilmesi gerekeceği, davacı şirketin incelenmesi için inceleme günü davacı ... ticari defterlerini ve dayanak belgelerini ibraz etmediği, davacı şirket vekilinin sadece 05.12.2016 tarihli dilekçesi ekinde iki sahife fotokopiden ibaret ve dosyada mübrez 30.11.2015 tarihli ve 31.12.2015 tarihli muhasebe kaydı sunulduğunun görüldüğü, davalı ...'ün 2015 yılına ait İşletme Defteti ibraz etmiş olduğu, işletme defterinin 7. sahifesinde davacının, davalıya düzenlemiş olduğu ... seri numaralı 10.100,00 TI \* 1.818,00 TI.
 
@@ -31,15 +33,21 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1.maddesi uyarı
 
 ## İstanbul BAM 37. HD 2022/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774685700)
+
 K A R A R Dava, itirazın iptaline ilişkindir. Büyükçekmece 1.Asliye Hukuk Mahkemesince, "... ticaretsicil.gov.tr üzerinden yapılan sorgulamada 17/08/2011 tarih 7882 sayılı gazete ... sayfalı ilan uyarınca davalının tacir kaydının bulunduğu, bu durumda taraflar arasındaki saklama sözleşmesinin davalının ticari işletmesini ilgilendirdiği...." bahsiyle görevsizlik kararı vermiştir. Bakırköy 3. Asliye Ticaret Mahkemesince ise, ".... taraflar arasında 26/12/2018 tarihli teslim zaptı ve yediemin ücret sözleşmesi imzalandığını, saklama bedelinin günlük 28-TL olarak kararlaştırıldığını, davacının yalnızca peşin olarak 1500-TL ödediğini, bunun üzerine Büyükçekmece ... İcra Müdürlüğü ... E. Sayılı takibin başlatıldığını, davalının takibe haksız şekilde itiraz ederek takibi durdurduğunu ileri sürerek itirazın iptali ve inkar tazminatına mahkum edilmesi talebi ile iş bu dava açılmış ve Büyükçekmece 1.
 Asliye Hukuk Mahkemesince görevsizlik kararı verilerek dosya mahkememize gönderilmiş ise de, 6102 sayılı Türk Ticaret Kanununun 4. maddesinde mutlak ticari davalar “1) Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın; .... 6098 sayılı Türk Borçlar Kanununun .... saklama sözleşmelerini düzenleyen 561 ilâ 580. maddelerinde öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır” şeklinde düzenlenmiş olup davacı ... ve davalı ...'nin gelen yazı cevaplarından da anlaşıldığı gibi tacir olmayıp, işletme hesabına göre defter tutmakta olup faaliyet miktarı itibari esnaf faaliyet sınırını aşmamakta olduğu ..." bahisle görevsizlik kararı vermiştir.6102 sayılı Türk Ticaret Kanununun 4. maddesinde mutlak ticari davalar “1) Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın; ....
 6098 sayılı Türk Borçlar Kanununun .... saklama sözleşmelerini düzenleyen 561 ilâ 580. maddelerinde öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır” şeklinde düzenlenmiştir. Somut olayda davacı, davalı tarafa vermiş olduğu yedieminlik hizmeti nedeniyle alacak talebinde bulunmuş, davacı tacir ise de gelen kayıtlara göre davalının faaliyetinin esnaf boyutunda olduğu, tacir sıfatının bulunmadığı anlaşılmakla uyuşmazlığın genel hükümlere göre Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 15. HD 2022/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818697400)
+
 Esas sayılı dosyasında toplam 16.815,00 TL ve işlemiş faiz alacağının tahsili için 16/07/2014 tarihinde ilamsız takip yapıldığı, davacı şirketin itirazı üzerine takibin durdurulduğu, davalı şirket tarafından itirazın iptali istemi ile İstanbul 21. Asliye Ticaret Mahkemesi'nde 2019/776 Esas sayılı dosya ile dava açıldığı, mahkemece 12/10/2021 tarih 2021/468 Karar sayılı karar ile aralarındaki irtibat nedeniyle anılan dosyanın eldeki dava ile birleştirilmesine karar verildiği, eldeki davada mahkemece asıl hüküm ile birlikte birleşen davanın da tefriki yönünde hüküm tesis edildiği anlaşılmaktadır. Dosyada mevcut davalı şirket tarafından davacı şirkete keşide edilen Kartal ... Noterliği'nin 15/07/2014 tarih, ... yevmiye numaralı ihtarnamesi ile, sözleşmenin tek taraflı olarak feshedildiği belirtilerek davaya konu 2 adet faturanın iade edildiği, bu ihtarnamenin davacı şirkete 18/07/2014 tarihinde tebliğ edildiği görülmektedir.Kural olarak, eser sözleşmelerinde işin yapıldığını ve teslim edildiğini kanıtlamak yükleniciye, eserin ayıplı olduğunu kanıtlama külfeti ise iş sahibine aittir. Eğer eser, iş sahibinin beklediği amacı karşılamıyorsa kural olarak ayıplı yapıldığı kabul edilir.
 
 ## İstanbul BAM 12. HD 2022/1590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837831700)
 
 …
 
@@ -50,6 +58,8 @@ Karar düzeltme kanun yoluna başvuru üzerine aynı Dairenin 2019/4151 Esas 202
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ... vekilinin istinaf başvurusunun kabulüne; İstanbul 11. Asliye Ticaret Mahkemesi'nin 10/03/2020 Tarih 2014/925 Esas - 2020/228 Karar sayılı hükmünün ... yönünden HMK.'nın 353(1)a-4-6 gereği KALDIRILMASINA;"Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı ... tarafından yatırılan 54 …
 
 ## İstanbul BAM 12. HD 2022/1577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844967800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının davalıya mal satışı yapıp 30/12/2011 tarihli 39.651,54-TL bedelli faturayı kestiği, karşılığında davalıdan çek aldığı, ancak her biri 20.000-TL bedelli 2 adet çekin karşılıksız çıkması üzerine alacağını tahsil edemediği, ipoteğin paraya çevrilmesi yolu ile takibe geçtiği, davalı ticari defterleri üzerinde yapılan inceleme neticesinde davacıya 39.651,54-TL borçlu gözüktüğü, 2 adet 20.000-TL bedelli çekin kayıtlarında yer almadığı, davacı faturasının ise kayıtlarında yer aldığı, davacının ticari defterlerinde davacının davalıdan 37.246,04-TL alacaklı olduğunun tespit edildiği, ipoteğin üst sınır ipoteği olup, davacının ipotek limiti olan 80.000-TL'nin tahsili bakımından takibe geçtiği, ancak ticari defterlerine göre davalıdan 37.246,04-TL alacaklı olduğu ve ayrıca davalının davacıya borçlu olduğunun davalının ticari kayıtları ile de sabit olduğu, davacının 37.246,04-TL'nin davalıdan tahsilini talep etmekte haklı olduğu gerekçesiyle, davalının İstanbul ...
 
@@ -66,6 +76,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 12. HD 2022/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829210800)
+
 …
 
 : Elde ki dava ; Davacı tarafça ,Büyükçekmece ... İcra Dairesinin ... Esas sayılı dosyasında cari hesap alacağı 459.620,07-TL'nin tahsili amacı ile başlatılan ilamsız icra takibine yapılan itirazın iptali davasıdır. Mahkemece itirazın kısmen iptaline takiben 306.912,24 TL üzerinden devamına karar verilmiş olup iş bu karar davalı tarafından istinaf kanun yoluna başvurulmadığı için bu miktar davalı yönünden kesinleşmiştir. Mahkemece taraf vekillerine tarafların ticari defterlerinin ibrazı için HMK 222.madde uyarınca ihtarat yapılarak inceleme ara kararı verilmiş,davalı taraf ticari defterlerini ibrazdan kaçınmış,incelenen davacı şirket ticari defterlerinde yapılan inceleme neticesi düzenlenen raporda ; davacının ticari defterlerine göre davalıdan toplam 456.620,07-TL alacaklı olduğu, alacağın 88.990,13-TL'sinin banka havalelerinden, 63.717,00-TL'sinin nakit ödemelerden, 306.912,24-TL'sinin satış faturalarından kaynaklandığı tespit edilmiştir.
@@ -77,6 +89,8 @@ Davacının defterlerinde kayıtlı bulunan 63.717- TL nakden ödemeye ilişkin 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2018/1083 Esas- 2019/1348 Karar sayılı 11/12/2019 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davalının zamanaşımı itirazının reddine …
 
 ## İstanbul BAM 44. HD 2022/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832865400)
 
 Aynı yasanın 5. maddesinde ise bir yerde asliye ticaret mahkemesinin bulunması halinde, asliye hukuk mahkemesinin görevi içinde bulunan ve 4. madde hükmünce ticari sayılan davalarla özel hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere asliye ticaret mahkemesinde bakılacağına değinilmiş, asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu, ihtilaf halinde göreve ilişkin usul hükümlerinin uygulanacağı belirtilmiştir. 6100 Sayılı HMK'nın 1. maddesi uyarınca mahkemelerin görevi, ancak kanunla düzenlenmekte olup göreve ilişkin kurallar kamu düzeniyle ilgili olduğundan yargılamanın her aşamasında mahkemece re'sen dikkate alınmalıdır. Somut olayda, davacı tarafından temlik sözleşmesi uyarınca davalının borcunu ödemediği iddia edilerek alacağın tahsili talebiyle başlatılan icra takibine itirazın iptali isteminde bulunulmuş olup davacının temlik sözleşmesine konu yaptığı alacağın borçlusu durumundaki tasfiye halindeki ... Kurumu A.Ş. bu davada taraf olmadığı gibi, uyuşmazlık konusu alacak da doğrudan doğruya davalının ticari işletmesiyle ilgili değildir.
 Davacının alacağının davalıya temlikinden doğan alacağın artık davacı ile ... Kurumu A.Ş. arasındaki sözleşmeden kaynaklandığı söylenemeyeceği gibi bir tüketici işlemi de sayılmaz. Uyuşmazlığın çözümünde 6098 Sayılı TBK'nın 183. vd. maddeleri uygulanacak olup, işbu dava zorunlu arabuluculuk dava şartına tabi değildir. Hal böyle olunca, mahkemece asliye hukuk mahkemesi sıfatıyla davaya bakılıp, işin esasına girilerek taraf delilleri toplanıp değerlendirilmek suretiyle sonucuna uygun bir karar verilmesi gerekirken mahkemece ticaret mahkemesinin görevli olduğu, davaya asliye ticaret mahkemesi sıfatıyla bakıldığı anlaşılmakla isabet görülmemiştir. Tüm bu sebeplerle davacı vekilinin istinaf başvurusunun re'sen gözetilen sebeplerle kabulü ile ilk derece mahkemesi kararının 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince kaldırılmasına, davanın görevsizlik kararı verilmek üzere yeniden görülmesi için dosyanın mahkemesine geri gönderilmesine karar verilmesi gerektiği kanaatine varılarak aşağıdaki şekilde hüküm kurulmuştur.
@@ -94,6 +108,8 @@ aldırılmasa da alacağın basit şekilde hesabının mümkün olduğu ve mahke
 
 ## İzmir BAM 17. HD 2022/1557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815192900)
+
 Dava, taraflar arasındaki taşınır kirası sözleşmesinden kaynaklanan fatura bedellerinin tahsili için başlatılan takibe davalının itirazın iptali davasıdır.
 
 …
@@ -110,6 +126,8 @@ Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile İzmir 4. Asliye 
 
 ## İstanbul BAM 8. HD 2022/1509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826666300)
+
 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava, ZMMS sigortacısı tarafından sigortalısı aleyhine açılan rücuen tazminat istemine ilişkin itirazın iptali davasıdır. Somut olayda, davanın ilk olarak açıldığı İstanbul Anadolu 2. Tüketici Mahkemesi'nin 2021/429 Esas, 2021/1580 Karar sayılı kararı ile davanın mutlak ticari dava olduğu gerekçesiyle HMK'nun 114/1-c ve 115/2 maddeleri uyarınca görevsizlik nedeniyle davanın usulden reddine, yargılama giderleri konusunda bu aşamada bir karar verilmesine yer olmadığına karar verildiği; tarafların kararı istinaf etmemesi üzerine kararın 19.01.2022 tarihinde kesinleştiği; akabinde dosyanın İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'ne gönderildiği, mahkemenin 2022/235 Esasını aldığı, bu kez de İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nce de davanın görevsizlik nedeniyle usulden reddine karar verildiği ve kararın davalı vekilince istinaf edildiği anlaşılmıştır.
 6100 Sayılı HMK'nun 331/2. maddesinde "Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderlerine o mahkemece hükmedileceği..." düzenlenmiş ise de; Dairemizin de görüşüne katıldığı Yargıtay Hukuk Genel Kurulu'nun 28/02/2019 gün 2017/2-3004 E,-2019/217 K sayılı emsal içtihadından da anlaşılacağı üzere, HMK'nun yargılama giderlerine ilişkin bulunan 323., 326.,ve 327. maddeleri de değerlendirildiğinde sadece HMK'nun 331/2 maddesi hükmüne dayanılarak davaya görevli veya yetkili mahkemede devam edilmesi halinde, yetkisizlik veya görevsizlik kararı veren dolayısı ile de nihai bir karar vermeyen mahkemedeki yargılama için ayrıca bir yargılama gideri ve vekalet ücreti takdir edilmesi gerekmemektedir.
 
@@ -118,6 +136,8 @@ Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile İzmir 4. Asliye 
 HÜKÜM: Gerekçe uyarınca; 1-Davalı vekilinin İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 30/06/2022 tarih ve 2022/235 Esas, 2022/573 Karar sayılı kararına yönelik istinaf kanun yolu başvurusunun HMK’nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828460100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasında 2017 yılı içinde gerçekleşen bir ticari ilişki bulunduğu, davacının davalının emtialarını yurtdışından Türkiye'ye taşıdığı hususunda ihtilaf olmadığı,davacının, ...
 
@@ -129,6 +149,8 @@ Bu durumda davacının iki adet fatura içeriği taşıma edimini yerine getirdi
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841143100)
 
 …
 
@@ -149,6 +171,8 @@ Davacı şirket ile dava dışı ... arasında 23/07/2015 tarihli Bayilik Sözle
 Sayılı dosyası ile "İpoteğin Paraya Çevrilmesi yolu ile Takip" başlatıldığı, davalı borçlunun, itirazı üzerine, eldeki itirazın iptali davası açıldığı, mahkemece davanın kabulüne karar verildiği, karara karşı davalı vekilince mahkemesin yetkisi, ipoteğe temel teşkil eden borç ilişkisine ilişkin davacı ve dava dışı şirketin ticari defter ve kayıtlarının incelenmediği, bilirkişi inceleme yaptırılmadığı, davacının bayilik sözleşmesinin imza tarihinde bayi şirketin yöneticisi olmadığı, ipotek senedinde ve bayilik sözleşmesinde kefalete ilişkin hüküm olmadığı, ipoteğin davacıya ihtar edilmediği, kefalet sözleşmesi bulunmadığı, sebeplerine dayalı olarak istinaf isteminde bulunduğu anlaşılmıştır.
 
 ## İstanbul BAM 12. HD 2022/1462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820706900)
 
 …
 

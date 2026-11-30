@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2026/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207818900)
+
 Davacı vekili dava dilekçesinde; müteveffa ...'e gerekli teşhis ve tedavinin uygulanmaması sebebiyle hayatını kaybettiğini, müteveffanın yakınları tarafından kurum aleyhine açılan Elazığ 2. İdare Mahkemesinin 2013/4 39... /1074 karar sayılı dosyası ile tazminata hükmedildiğini, ilamlı takip sonucu ödeme yapıldığını, ...'in hayatını kaybetmesi sebebi ile ...
 
 …
@@ -40,6 +42,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 3. HD 2026/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216768500)
+
 Davalı vekili; davanın zaman aşımı yönünden reddinin gerektiğini, müvekkilinin davacılara gebeliğinin her aşamasında gerekli bilgilendirmeyi yaptığını, down sendromlu bebeklerin tümünün anne karnında saptamanın mümkün olmadığını, müvekkilinin dava konusu olayda herhangi bir kusurunun olmadığını savunarak, davanın görev ve zaman aşımı yönünden reddini, aksi halde esastan reddini istemiştir.
 
 …
@@ -51,6 +55,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; al
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2026/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231630800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin estetik ve sağlık açısından zorunlu olan ameliyatının, davalı üniversiteye ait hastanede, davalı doktorlar tarafından gerçekleştirildiğini, ameliyatın başarısız geçtiğini, ameliyat sonrası ciddi sağlık sorunları ile karşılaştığını, tekrar ameliyat olmak zorunda olduğunu, sağlık sorunları nedeniyle işsiz kaldığını, hem bedenen hem de ruhsal olarak büyük bir çöküş yaşadığını, depresyona girdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 250,00 TL geçici iş göremezlik, 250,00 TL kalıcı iş göremezlik, 250,00 TL tedavi ve hastane giderleri, 250,00 TL yeni operasyon, işsizlik, yol ücretlerinden kaynaklı giderler olmak üzere 1.000,00 TL maddi ve 70.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -69,6 +75,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 4. HD 2026/870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230859600)
+
 Davacı vekili dava dilekçesinde; davalı ...'in olay tarihinde ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalında görevli doktor, davalı ...'ın ise ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalı Başkanı olarak görevli olduğunu, 01.12.2005 tarihinde dava dışı ... isimli kişinin ...
 
 …
@@ -86,6 +94,8 @@ kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196026900)
+
 Davacı vekili; müvekkilinin ...
 
 …
@@ -102,6 +112,8 @@ Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/14403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192278000)
 
 Davacı vekili asıl dava dilekçesinde; davalıların olay tarihinde ... Devlet Hastanesi'nde görevli doktorlar ve sağlık çalışanı olduğunu, davalılardan ... ve ...'ın acil serviste görevli pratisyen hekim, davalı ...'ın ortopedi ve travmatoloji uzmanı, davalı ...'in acil serviste görevli hekim ve davalı ...'ın ise sağlık çalışanı olduğunu, 02.07.2002 tarihinde dava dışı kişi ...'in sol kolunun kırılması nedeniyle ... Devlet Hastanesi acil servisine başvurduğunu, yapılan işlemler sonucu şikayetlerinin geçmemesi nedeniyle 04.07.2002 tarihinde gazlı kangren teşhisiyle ...
 
@@ -121,6 +133,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı ..., ... ve ...'in
 
 ## Yargıtay 4. HD 2025/13328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184002300)
+
 Davacı vekili dava dilekçesinde; dava dışı ...'in Şanlıurfa İdare Mahkemesine eşi ...'in ölümü nedeniyle idarenin hizmet kusuru bulunduğundan bahisle dava açtığını, Şanlıurfa İdare Mahkemesi tarafından 20.07.20 11... /9 70... /1221 sayılı karar ile davanın kısmen kabulüne karar verildiğini, Şanlıurfa İcra Müdürlüğünün 2011/3112 Esas sayılı dosyasında Şanlıurfa İdare Mahkemesinin ilamı icraya konulduğundan idare tarafından ödeme yapıldığını, davalının tıbbi müdahalede hizmet kusurunun bulunduğunu belirterek 241.294,92 TL'nin ödeme tarihi olan 02.12.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -133,6 +147,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle, temy
 
 ## Yargıtay 4. HD 2025/13212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182477800)
+
 Davalı cevap dilekçesi ile davanın reddini istemiştir.
 
 …
@@ -144,6 +160,8 @@ Uyuşmazlık, davacının tedavi için gittiği Devlet hastanesinde davalı heki
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/12259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181740000)
 
 Davacı vekili dava dilekçesinde; dava dışı ... ve ...'nun müşterek çocukları ...'nun ... Devlet Hastanesinde davalı doktor tarafından gerekli teşhis ve tedavisinin uygulanmaması sebebiyle hayatını kaybettiğini, müteveffanın yakınları tarafından Sağlık Bakanlığı aleyhine Adana 1. İdare Mahkemesi'nin 11.11.2014 tarihli, 2013/900 esas ve 2014/1909 karar sayılı dava dosyasında tazminata hükmedildiğini ve yakınlarına 206.445,76 TL ödeme yapıldığını, davalı doktorun görevini yerine getirirken kusurlu davranarak idareyi tazminat ödemek zorunda bıraktığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 206.445,76 TL'nin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan rücuen tahsiline karar verilmesini istemiştir.
 
@@ -161,6 +179,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin temyiz 
 
 ## Yargıtay 4. HD 2025/12152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177980500)
+
 Davacı vekili dava dilekçesinde; ...'nin Kastamonu ilindeki acemi birliğinde askerlik görevini ifa etmekte iken rahatsızlandığını, "aort anevrizması" ön tanısıyla tahliller yapılmak üzere hastaneye sevk edildiğini, ancak böyle bir teşhis konulan hastanın istirahat alması gerekirken idarenin önlem almadığını, nöbet sırasında askerin kalp krizi geçirerek öldüğü gerekçesiyle yakınlarının maddi ve manevi tazminat talep ettiğini, söz konusu dava neticesinde ... aleyhine hükmedilen 65.915,08 TL'nin ödendiğini, dava konusu ile ilgili olarak davalı hakkında ...
 
 …
@@ -176,6 +196,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla daha önce eksik ey
 Davacı vekili temyiz dilekçesinde; söz konusu karar 26.04.2021 tarihli Adli Tıp Kurumu Adli Tıp Üçüncü Üst Kurulu 18.03.2021 tarihli raporu esas alınarak verilmiş ise de rapora karşı yapılan itiraz ve beyanlarının dikkate alınmadığını, faiz, alacağın mütemmim cüzü olup, asıl alacağın doğduğu tarihten itibaren işlevlik kazanmakta olduğundan dava konusu Hazine zararının da ödeme tarihinde meydana geldiği dikkate alındığında faize de ödeme tarihi olan 16.12.2010’dan itibaren hükmedilmesi gerekirken, dava tarihinden itibaren işleyecek yasal faize hükmedilmesinin usul ve yasaya aykırı bulunduğunu ileri sürerek kararın bozulmasına karar verilmesini talep etmiştir.
 
 ## Yargıtay 10. HD 2025/12059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169356900)
 
 Davacı vekili dava dilekçesinde özetle; davacının eşi ...'ın 12.10.2011 tarihinde ... Beton San. Şirketinin sigortalı çalışanı olarak gösterilerek ...
 
@@ -199,6 +221,8 @@ Davacı ve davalılardan ... Beton San. ve Tic. AŞ. ile .... San. ve Tic. A.Ş.
 
 ## Yargıtay 4. HD 2025/9640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165223100)
+
 Davacı vekili; dava dışı hasta yakınları tarafından Kocaeli 1. İdare Mahkemesinde açılan dava sonucunda vefat eden hastanın yakınlarına 180.000,00 TL manevi tazminat ödenmesine karar verildiğini, hak sahiplerinin hüküm altına alınan miktarı tahsil için idareye başvurması üzerine ilamlı borç ve faizi toplam 298.387,15 TL tahakkuk ettirilerek 3.350,00 TL gelir vergisi kesintisi yapıldıktan sonra hak sahiplerine 295.037,15 TL'nin 30.05.2016 tarihinde ödendiğini, dava dışı hastanın 03.01.2009 tarihinde evinde bayılması üzerine götürüldüğü ...
 
 …
@@ -217,6 +241,8 @@ Dosya kapsamından, davalının ... Devlet Hastanesinde doktor olarak görev yap
 
 ## Yargıtay 3. HD 2025/5271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205061800)
+
 Davacılar vekili; müvekkili Nalin'in 16.05.2007 tarihinde davalı şirkete ait hastanede doğduğunu, doğumdan sonra kontrol muayenesine götürüldüğü halde fenilketonüri (FKU) taraması için kendisinden kan alınarak tarama için ilgili sağlık kuruluşuna teslim edilmediğini, konuyla ilgili yapılan soruşturmada davalının kanı ilgili merkeze teslim ettiğini kanıtlayamadığını, İl Sağlık Müdürlüğü tarafından 2008/397 sayılı dosya kapsamında yapılan incelemede kanın teslim edilmediğinin saptandığını, .... 26.07.2007 tarihinde kan örneği alınarak 31.10.2007 tarihinde ..... Üniversitesi ....
 
 …
@@ -233,6 +259,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; dosyaya kazandır�
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2021/6946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723242700)
 
 Davacılar vekili, ...'nın hamileliğinin kadın doğum uzmanı doktor ... tarafından takip edildiğini, doktorun genel olarak kötü uygulaması yapılması gereken testleri yapmaması ve sonuçları hakkında bilgi vermemesi sonucunda down sendromunun hamilelikte teşhis edilmediğini, küçük ...'un down sendromlu olarak doğduğunu, davalı ... şirketinin doğum uzmanını tıbbi kötü uygulamalarına ilişkin zorunlu mali sorumluluk sigorta poliçesi ile maddi ve manevi zarardan doğan sorumluluğunu üstlenmiş bulunduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL işgöremezlik ve bakıcı ücreti, 60.000,00 TL çocuk için manevi tazminat davacı anne ve baba için ayrı ayrı 30.000,00 TL manevi tazminat olmak üzere toplam:130.000,00 TL'nin avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile tazminat talebini arttırmıştır.
 

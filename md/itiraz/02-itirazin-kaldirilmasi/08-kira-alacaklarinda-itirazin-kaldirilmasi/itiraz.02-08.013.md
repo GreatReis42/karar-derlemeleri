@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2013/4976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405536900)
+
 Davacı vekili 11.09.2012 tarihli dava dilekçesinde, ödenmeyen ve muaccel hale gelen kira borcu nedeniyle icra takibi başlatılmış olup, davalı tarafından itiraz edildiğini, haksız itirazın kaldırılarak tahliye ve icra inkar tazminatına karar verilmesini talep etmiştir. Davalı taraf duruşmalara katılmamış, mahkemece davanın kabulüne karar verilmiştir.
 
 Takipte dayanılan ve karara esas alınan 01.01.2011 başlangıç tarihli ve 1 yıl süreli yazılı kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira miktarı 1.750,00 TL olup, her ayın 1 – 5.günleri arası ödeneceği ve özel koşullar 6.maddesinde kontrat bitiminde TEFE – ... ortalamasına göre artış yapılacağı, 18.maddesinde ise aynı dönem içerisinde kiranın iki ay arka arkaya ödenmemesi halinde kalan kiraların muaccel olacağı kararlaştırılmıştır. Bu koşullar geçerli olup tarafları bağlar. Davacı tarafından 13.08.2012 tarihinde başlatılan icra takibinde aylık 1.940,00 TL üzerinden 2012 yılı Mart ayı ile 2013 yılı Ocak ayları arası kirası olan toplam 21.340,00 TL nin tahsili istenilmiştir. Ödeme emrinin tebliği üzerine davalı kiracı tarafından süresinde verilen itiraz dilekçesinde, aylık kiranın 1.750,00 TL olduğu, bir kısım kiraların elden, bir kısmının ise banka yoluyla ödendiği belirtilerek borcu olmadığı beyan edilmiş, dosya kapsamına bir kısım ödeme belgeleri ibraz edilmiştir.
@@ -32,6 +34,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/4646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657413300)
+
 Dava, kira bedeli tahsili için icra takibine yapılan itirazın kaldırılması ve tahliye istemlerine ilişkindir.
 
 …
@@ -40,13 +44,15 @@ Davacılar vekili dava dilekçesinde, müvekkillerinin müştereken sahibi bulun
 
 …
 
-Davaya konu taşınmaz için önceki maliklerden Hasan Dinçer ile davalı ... arasında 2008 yılında 10 yıl süreli kira sözleşmesi düzenlenmesi konusunda uyuşmazlık bulunmamaktadır, Mahkemece, işin yargılamayı gerektirdiği gerekçesi ile tahliye ve itirazın kaldırılması talebi ret edilmiş ise de, yazılı kira sözleşmesinin varlığı karşısında kira alacağına ilişkin uyuşmazlığın yazılı kira sözleşmesi hükümlerine göre değerlendirilip, sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru değildir.
+Davaya konu taşınmaz için önceki maliklerden ... ile davalı ... arasında 2008 yılında 10 yıl süreli kira sözleşmesi düzenlenmesi konusunda uyuşmazlık bulunmamaktadır, Mahkemece, işin yargılamayı gerektirdiği gerekçesi ile tahliye ve itirazın kaldırılması talebi ret edilmiş ise de, yazılı kira sözleşmesinin varlığı karşısında kira alacağına ilişkin uyuşmazlığın yazılı kira sözleşmesi hükümlerine göre değerlendirilip, sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru değildir.
 
 …
 
 SONUÇ: Yukarıda ( 1 ) No'lu bentte yazılı nedenlerle tahliyeye ilişkin karar kısmının ONANMASINA …
 
 ## Yargıtay 6. HD 2013/4526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405554200)
 
 Dava, itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
@@ -64,6 +70,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/3403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550192500)
+
 Davacı alacaklı, 1.2.2011 başlangıç, 1.2.2012 bitim tarihli yazılı kira sözleşmesine dayanarak davalı hakkında 8.2.2012 tarihinde başlattığı tahliye istekli icra takibinde, ödenmeyen 2012 yılı şubat ayı kirası 660 TL ile muacceliyet şartı gereği muaccel olan kira bedeli olarak toplam 7900- TL kira bedelinin tahsilini istemiştir. Ödeme emrinin tebliği üzerine, davalı borçlu süresinde verdiği itiraz dilekçesinde; kira bedellerinin ayın onbeşinde ödeneceğinin kararlaştırıldığını, bu nedenle Şubat ayı bedelinin muaccel olmadığını, artış miktarını kabul etmediğini, muacceliyet şartının sadece ilk yıl için geçerli olduğunu bildirmiştir. İtirazın kaldırılması ve tahliye isteğiyle açılan işbu dava sonucunda mahkemece, muacceliyet şartı için ayrı bir sözleşme yapılmadığından ve takibe konu Şubat ayı bedelinin kirasının süresinde ödendiğinden bahisle davanın reddine karar verilmiştir.
 
 Dosya kapsamına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere, 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 346.maddesinde muacceliyete ilişkin şartın geçersiz olduğunun düzenlenmiş olmasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
@@ -75,6 +83,8 @@ Uyuşmazlık konusu olmayan taraflar arasındaki kira sözleşmesine göre aylı
 SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/3205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411477200)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -94,6 +104,8 @@ SONUÇ:Yukarıda açıklanan 2 ve 3 nolu bentlerde yazılı nedenlerle temyiz it
 
 ## Yargıtay 6. HD 2013/2840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410138000)
+
 Mahkemece her ne kadar miktar itibariyle kararın kesin olduğundan bahisle temyiz talebinin reddine karar verilmişse de, temyize konu olan karar sadece alacağa ilişkin olmayıp tahliyeye de karar verilmiş olması nedeniyle kesin olmadığından, davalının temyiz isteminin kabulü ile yerel mahkemenin 26.11.2012 gün ve 2012/ 228- 306 sayılı ek kararın kaldırılmasına karar verildi. Dosyadaki tüm kağıtlar ve davalı vekilinin temyiz dilekçesi okundu, işin esası incelendi.
 
 Davacı alacaklı, 1.4.2008 başlangıç tarihli kira sözleşmesine dayanarak davalı hakkında 4.6.2012 tarihinde başlattığı tahliye istekli icra takibinde, aylık 120 TL'den 2012 Mart ile aylık 240 TL'den 2012 Nisan, Mayıs ve Haziran ayları 840- TL kira parasının tahsilini istemiştir. Ödeme emrinin tebliği üzerine, davalı borçlu süresinde verdiği itiraz dilekçesinde, aylık miktarını ayrıntılı olarak belirttiği kira bedellerini banka hesabına ödediğini, borcunun bulunmadığını bildirmiştir. İtirazın kaldırılması ve tahliye isteğiyle açılan işbu dava sonucunda mahkemece, ödeme iddiası ispatlanamadığından itirazın kaldırılmasına, tahliyeye ve %20 tazminata karar verilmiştir.
@@ -110,6 +122,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle tahliyeye ilişkin kısm�
 
 ## Yargıtay 6. HD 2013/2089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410889500)
+
 Davacı vekili dava dilekçesinde, davalı hakkında kira bedellerinin tahsili amacıyla icra takibi yaptığını, davalının kötü niyetli olarak icra takibine itiraz ettiğini, davalının mülkiyeti müvekkiline ait taşınmazda kiracı olarak oturmasına rağmen ödeme yapmadığını, daha önce yapılan icra takibi sonunda ... 5 İcra Mahkemesinin 2011/824 Esas sayılı dosyasında davalının tahliyesine karar verildiğini, kararın henüz kesinleşmediğini, takibe konu kira bedellerinin tahliye tarihine kadar olan aylar kira bedeli olduğunu belirterek, itirazın kaldırılması ve %40 icra inkar tazminatına karar verilmesini istemiştir.
 
 …
@@ -121,12 +135,16 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/1648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410124800)
+
 Davada dayanılan karara esas alınan 15.12.2009 başlangıç tarihli ve beş yıl süreli kira sözleşmesi hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinde kiranın yıllık 1.100,00 TL olup, aylık ödeneceği düzenlenmiştir. Sözleşmenin hususi şartlar bölümünün 6. maddesinde; kira kontrat bitiminde kira rayiç bedelinin yıllık enflasyon artış oranında artışı kabul edilmiştir. Bu artış şartı belirgin ve likit olmadığından geçerli değildir. Davacı, 1.3.2012 tarihinde başlatmış olduğu icra takibinde aylık 1.100,00 TL ‘den 2009 Aralık ayı ve 2010 yılları eksik yatırılan kiraları ve kira bedelini artışlı olarak belirleyerek aylık 1.330,00 TL’den 2012 yılı eksik yatırılan Ocak ayı kira bedeli ile Şubat ayı kira bedelinin tamamının tahsilini istemiştir. Ödeme emri davalıya 28.03.2012 tarihinde tebliğ edilmiştir. Davalı süresi içerisinde yaptığı itirazında; belirtilen miktar kadar borcu olmadığını, faiz oranına ve borca itiraz ettiğini belirtmiştir. Her ne kadar davacı sözleşmedeki kira artışı belirgin ve muayyen olmadığından kendisine göre kira artışı yaparak takip yapmış ise de tek taraflı olarak yapılan kira artışı geçerli değildir.
 Sözleşmedeki artış şartı da geçerli ve muayyen olmadığından, sözleşmede belirtilen aylık kira bedeli üzerinden takibe konu aylar kirasının ödenip ödenmediği üzerinde durulması, ödeme varsa mahsup edilerek kalan bakiye üzerinden itirazın kaldırılmasına karar vermek gerekirken, mahkemece aylık 1.330,00 TL üzerinden hesaplama yapılarak itirazın kaldırılmasına karar verilmesi yerinde olmadığından alacak yönünden kararın bozulması gerekmiştir.
 
 SONUÇ;Yukarıda 1 nolu bentte açıklanan nedenlerle tahliyeye ilişkin kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2013/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/242813600)
 
 Dava, kira alacağının tahsili ve kiralananın tahliyesi amacıyla yapılan takibe vaki itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
@@ -140,6 +158,8 @@ SONUÇ: Yukarıda 1 No'lu bentte yazılı nedenlerle kararın tahliyeye ilişkin
 
 ## Yargıtay 6. HD 2013/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/242271200)
+
 Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine, davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılmasını ve % 40 icra inkar tazminatı verilmesini istemiştir. Mahkemece isteminin kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -152,6 +172,8 @@ Mahkemece, 2009 yılı Kasım ayından 2010 yılı Ekim ayları arası aylık 1.
 SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle davalı tarafın temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/16220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049706800)
 
 Dava, kira alacağının tahsili için tahliye istekli olarak başlatılan icra takibine itirazın kaldırılması ve tahliye istemine ilişkindir.
 
@@ -172,6 +194,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/15751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/268460000)
+
 Kiralananın davalı tarafından bırakılıp gidilmesi, tek taraflı bir işlemle kiralananın terk edilmesi kiralananın yasal teslimi şeklinde kabul edilemez. Kiralananın anahtarının usulüne uygun şekilde kiralayan davacıya teslim edildiğini kanıtlama yükümlülüğü davalı kiracıya aittir. Bu da tevdi mahalli tayini veya notere anahtarın teslimi ile olur. Kiralananı tahliye ettiğini ileri süren davalı, anahtarı kiralayana teslim ettiğini kanıtlayamamıştır. Kiralananın anahtarı teslim edilmediği müddetçe kiracının kira sözleşmesinden doğan yükümlülükleri devam eder. Davalı kiracının anahtarı usulüne uygun şekilde kiralayan davacıya teslim ettiği yazılı delille kanıtlayamadığı gözönüne alınarak davalının kiralanandan tahliyesine ve davalının kısmi itirazının tümden kaldırılmasına karar vermek gerekirken yazılı gerekçe ile tahliye konusunda karar verilmesine yer olmadığına ve Eylül,Ekim 2010 aylarına ilişkin 800 TL. üzerinden itirazın kaldırılmasına karar verilmesi isabetsizdir.
 
 …
@@ -179,6 +203,8 @@ Kiralananın davalı tarafından bırakılıp gidilmesi, tek taraflı bir işlem
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/15618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056281200)
 
 Dava, kira alacağının tahsili amacıyla tahliye istemli olarak başlatılan icra takibine itirazın kaldırılması ve tahliye istemine ilişkindir.
 
@@ -194,6 +220,8 @@ SONUÇ:Yukarıda açıklanan 1 ve 2 nolu bentlerde yazılı nedenlerle kararın 
 
 ## Yargıtay 6. HD 2012/14954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056864400)
+
 Dava, ödenmeyen kira alacağının tahsili için haciz ve tahliye istemli olarak başlatılan icra takibine itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -203,6 +231,8 @@ Takibe ve karara esas alınan 01.02.2009 başlangıç tarihli bir yıl süreli k
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/14784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056393700)
 
 Dava, kira alacağının tahsili amacıyla tahliye istekli yapılan takibe vaki itirazın kaldırılması ve tahliye istemine ilişkindir.
 
@@ -220,11 +250,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 6. HD 2012/13583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055097700)
+
 Takipte dayanılan ve karara esas alınan Eylül 2008 başlangıç tarihli ve 4 yıl 3 ay süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı 8.9.2011 tarihinde başlatmış olduğu icra takibi ile 8420,78.- TL Eylül 2011 ayı kira parası ile 55,37.- TL işlemiş faizi ile birlikte toplam 8476,15.- TL bedelin tahsilini istemiştir. Borçlu itirazında açıkça aylık kira miktarına ve istenen toplam borç miktarına itiraz etmediğinden aylık kira miktarı ile toplam borç miktarı kesinleşmiştir. Borçlu, yasal ödeme süresi içerisinde İİK.'nun 269/c maddesinde nitelikleri yazılı belgelerden biri ile borcun ödendiğini kanıtlayamadığından itirazın kaldırılmasına, takibin devamına ve tahliyeye karar verilmesi gerekirken yazılı şekilde uyuşmazlığın halli yargılamayı gerektirdiğinden bahisle istemin reddine karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda yazılı nedenlerle davacının temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/12986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055017000)
 
 Dava, kira alacağının tahsili için yapılan icra takibine vaki itirazın kaldırılması, icra tazminatı ve tahliye istemine ilişkindir.
 

@@ -95,6 +95,8 @@ Maddesi) 1.671,83 TL, Faizin KDV'si 300,93 TL olmak üzere toplam alacak bedelin
 
 ## İstanbul BAM 37. HD 2026/988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206909700)
+
 İstanbul 15. Asliye Ticaret Mahkemesi ise, "... davalı kurum tarafından düzenlenen elektrik faturaları nedeniyle menfi tespit talep edilmekte olup, dosya arasına alınan bilgi belge ve abonelik sözleşmesine göre davalının yasadaki tüketici tanımına uymadığı, kaçak elektrik tespit tutanağında belirtilen adreste davacının kullanıcı durumunda olduğu ve yapılan araştırmalar sonucu gelen yazı cevapları dikkate alınarak davacının tacir sıfatına haiz olmadığı, elektrik kullanılan yerin iş yeri olmasının davacıyı tacir olarak nitelendirmek için yeterli olamayacağı, davacının tacir ve tüketici sıfatı bulunmaması, davanın da mutlak ya da nispi ticari davalardan olmadığı..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 
 ## İzmir BAM 21. HD 2026/953 K.
@@ -124,6 +126,8 @@ Daha önce Yargıtay daireleri arasında farklı görüşlere yol açan emekli m
 
 ## İstanbul BAM 3. HD 2026/865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202829300)
+
 Davacı vekili dava dilekçesinde; davalı şirket çalışanları tarafından müvekkilinin işlet- mesini yaptığı ...isimli cafede yapılan denetimler sonucu "borcundan dolayı kesilmiş olan sayacın açılarak enerji kullanıldığı " gerekçesiyle 09.01.2020 tarih ve ... sayılı Kaçak/ Usulsüz Elektrik Kullanım Tespit Tutanağı düzenlendiğini, her ne kadar bu tutanakta "elektriğin kesik olduğu" belirtilmiş ise de , tutanağın düzenlendiği tarih itibariyle tesisattaki elektrik enerjisinin aktif durumda olduğunu, bu hususun davalı kuruma yazılacak müzekkere ile açıklığı kavuşacağını, tutanağın gerçeği yansıtmadığını, bu tutanak gereğince 09.01.2020 tarihli 16.074,63 TL bedelli fatura düzenlendiğini, söz konusu faturanın 17.12.2019-31.12.2019 dönemini kapsayan 6.751,20 TL bedelli fatura ile aynı dönemi içermesinden dolayı mükerrer olduğunu, bahsi geçen faturaların iptaline ilişkin olarak 17.01.2020 tarihinde davalıya başvurulduğunu, bu başvuruya istinaden 31.12.2019 tarih ve 6.751,20 TL bedelli faturanın iptal edildiğini ve 5.885,38 TL bedelli yeni bir fatura düzenlendiğini beyanla, 09.01.2020 tarihli 16.074,63 TL bedelli faturanın tamamından borçlu olmadığının tespitini, 09.01.2070 tarihli faturaya
 yapmış olduğu toplam 16.000,00 TL ödemenin 27.02.2020 tarihinden itibaren işleyecek ticari faizi ile birlikte istirdadını talep etmiştir.
 
@@ -140,6 +144,8 @@ Yapılan incelemede; davalı şirket ile davacıların murisi olan dava dışı 
 
 ## İstanbul BAM 3. HD 2026/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203242400)
+
 Davacı vekili dava dilekçesinde özetle ;müvekkilinin özel okul vasıflı işletmesini İstanbul 29.
 
 …
@@ -153,6 +159,8 @@ Davacının “sayaçtan geçirilmeden harici hattan enerji kullanımı” sebeb
 yüksek kademe tüketim miktarından hesaplanması gerektiği..."şeklinde görüş bildirilmiştir.
 
 ## İstanbul BAM 3. HD 2026/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203128200)
 
 Davacı vekili dava dilekçesinde özetle; davacının İstanbul Avrupa yakası bölgesinde görevli elektrik tedarik şirketi olan uyuşmazlık dışı ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 5. HD 2023/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857493900)
+
 Davacı vekili dava dilekçesinde özetle; vekil edenin izmir Aliağa'da devam eden, ana işvereni star rafineri A.Ş, ana yüklenicisi TSGI mühendislik olan Star rafinerisinin ana taşeronu olduğunu, uluslararası bir konsorsiyum tarafından yürütülen bu proje kapsamında taahhüt edilen işlerin tamamlanması için vekil eden şirketin birçok firma ile taşeronluk sözleşmesi akdettiğini, davalı yan ile 13/08/2015 tarihinde taşeron sözleşmesi imzaladıklarını, davalı tarafın iş devam ederken bekleme ücreti ve vinç kira bedeli gibi sözleşmede olmayan alacak kalemleri talep etmeye başladığını, bu taleplerin haksızlığı davalıya bildirilmesine rağmen davalının iş yavaşlatma tehdidinde bulunduğunu, sözleşme gereği yüklendiği edimleri henüz yerine getirmemişken davalı tarafın 15/03/2016 tarihinde haksız olarak ve önceden bildirimde bulunmaksızın sözleşmeyi feshettiğini, inşaat sahasını terkettiğini, davalının sahayı terkederek ve işim yarım bırakarak vekil edenin işini aksatmasının yanı sıra fesih sonrasında keşide ettiği haksız ihtarları ana işveren ve ana yüklenici firmalara tebliğ ederek vekil edenin zor duruma düşürmeyi hedeflediğini, vekil edenin ağır şartnameleri kabul ederek ve yüksek maddi
 taahhütlerin altına girerek yüklendiği işi yerine getirdiğinin açık olduğunu, davalının iddiasının aksine vekil edenin işveren davalının işi aksatması, gecikmesinden kaynaklanan ve sözleşmenin 9.maddesinde açıkça yazılı gecikme bedeli faturası ve diğer yansıtma faturalarına dayalı olarak davalıdan 130.886,70-TL alacaklı olduğunu, davalı taşeronun tüm hakedişlerinin zamanında, hatta bazılarının vadesinden önce ödendiğini, fesihten sonra keşide edilen ihtarlar yoluyla gönderilen hakediş faturalarında dahi vade 60 gün olarak belirtilmekteyken davalı tarafın ihtarında henüz vadesi gelmediğini ve alacaklarını talep ederek vekil edene temerrüde düşereceği zannı altında girdiğini, vekil edenin yüklendiği edimleri eksiksiz yerin getirdiğini, buna karşılık davalının haksız feshi ve sahayı terketmesi neticesinde zarara uğradığını, buna mukabil davalı taşeronun haksız ve asılsız taleplerle kötü niyetli olarak vekil eden aleyhine eylem ve davranışlara girdiği açık olduğunu beyan ederek vekil edenin davalıya borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -43,6 +45,8 @@ Noterliği'nin 13.04.2016 tarih ve 10151 yevmiye nolu ihtar ile cari hesap alaca
 
 ## Sakarya BAM 5. HD 2023/139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856881600)
+
 Dava ve birleşen davalar, elektrik aboneliği sözleşmesinden kaynaklı itirazın iptali talebine ilişkindir.
 
 …
@@ -54,6 +58,8 @@ kararın derecattan geçerek kesinleştiğinin anlaşılması karşısında dava
 
 ## İstanbul BAM 14. HD 2023/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861775000)
+
 Asıl dava, faturadan kaynaklanan cari hesap alacağının tahsili amacı ile başlatılan ilamsız icra takibine karşı itirazın iptali, birleşen davalar ise icra takibine karşı açılan menfi tespit davalarıdır. İlk derece mahkemesince yapılan yargılama sonucunda asıl davanın kabulüne birleştirilen İstanbul 4.Asliye Ticaret Mahkemesinin 2017/768 esas sayılı davanın reddine karar verilmiş; bu karara karşı, davacı- karşı davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Somut davada mahkeme başlığında da gösterilmiş olduğu üzere, asıl dava dosyası ile HMK'nın 166. maddesi uyarınca birleştirilmiş olan iki ayrı dava mevcuttur. Ancak ilk derece mahkemesince asıl dava ile birleştirilen İstanbul 4.Asliye Ticaret Mahkemesinin 2017/768 Esas sayılı davası hakkında hüküm kurulduğu halde, birleşen Mersin 2. Asliye Ticaret Mahkemesinin 2017/467 esas sayılı davası hakında olumlu veya olumsuz bir karar verilmemiştir.
 6100 sayılı HMK'nun 166. maddesine göre ayrı ayrı açılmış davaların aralarında bağlantı bulunmaları halinde birleştirilerek bakılabilmeleri mümkündür. Ancak, birleştirme kararı, taraflar arasındaki uyuşmazlığı esastan çözümleyen bir karar değildir. Bu karar, sadece birleştirilen davaların yargılama safhalarının müşterek cereyan etmesi sonucunu doğurup, her dava, ayrı ayrı hükme bağlanmalıdır. Davaların birbirlerinin içerisinde erimesi, tek bir davaya dönüşmesi gibi bir durum söz konusu değildir. Başka bir anlatımla, birleştirmeye konu davalar bağımsız kimliklerini korurlar. Yukarıda açıklanan ilkeler göz önünde bulundurularak her bir dava için ayrı ayrı hüküm tesis edilmesi gerekirken anılan ilkelere aykırı olarak birleşen Mersin 2.Asliye Ticaret Mahkemesinin 2017/467 Esas sayılı dava dosyası hakkında ayrı hüküm kurulmadan karar verilmesi usul ve yasaya aykırı olmuştur. HMK'nın 353/1.6.6 maddesi uyarınca davadaki taleplerden biri hakkında hiç karar verilmemesi hâlinde, işin esası incelenmeksizin ilk derece mahkemesinin kararının kaldırılmasına karar verilmelidir.
 Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, birleşen dava hakkında karar verilmemesi nedeniyle davalı birleşen dosya davacısının istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve asıl ve birleşen davaların yeniden görülmesi için dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
@@ -61,6 +67,8 @@ Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerin
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Sakarya BAM 7. HD 2023/52 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864723700)
 
 Davacı vekilinin dava dilekçesinde özetle; davalı tarafından 14.05.2019 tarihinde Gebze 4.
 
@@ -79,6 +87,8 @@ Davacı takip konusu çek bedellerini ödediğini ileri sürmektedir. Davalı, t
 
 ## İstanbul BAM 13. HD 2023/45 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852337200)
+
 Asliye Ticaret Mahkemesi'nin 2022/949 E. sayılı dosyası ile dava açılmasının, hukuka aykırı ihtiyati tedbir kararına, hukuka uygunluk kazandırmayacağını, müvekkil itiraz eden hakkında verilmesi gereken bir ihtiyati tedbir kararı varsa, yeni açılan davada ve yeni bir kararla ve yeni bir teminat karşılığında ihtiyati tedbir kararı verilebileceğini, önceki karara geçerlilik kazandırılamayacağını, bunun yanında çeklerin tedavül kabiliyeti olan kıymetli evraklar olduğunu, kambiyo evrakından anlaşılamayan hususların, iyi niyetli üçüncü kişilere karşı ileri sürülemeyeceğini, TTK 687 maddesinde hamilin, senedi ( çeki ) bile bile borçlunun zararına olarak devralması hali dışında, keşideci ile lehtar arasındaki kişisel def'ilerin hamile karşı ileri sürülemeyeceği hususunun açıkça öngörüldüğünü, müvekkili itiraz edenin, borçlunun yani davacı keşidecinin zararına bu çeki teslim aldığına dair tek bir delil de olmadığını, müvekkili itiraz eden ciranta hamil, iyi niyetli üçüncü kişi olduğu halde verilen tedbir kararının yasa maddesine de aykırı olduğunu beyanla davacı tarafından keşide olunan davaya konu, ... bank Pınarbaşı İzmir Şubesine ait ... çek nolu, 30.09.2022 keşide tarihli ve 150.000 TL
 bedelli, ... çek nolu, 08.10.2022 keşide tarihli ve 150.000 TL bedelli, ... çek nolu, 15.10.2022 keşide tarihli ve 150.000 TL bedelli, ... çek nolu, 22.10.2022 keşide tarihli ve 150.000 TL bedelli, ... çek nolu, 29.10.2022 keşide tarihli ve 150.000 TL bedelli, ... çek nolu, 05.11.2022 keşide tarihli ve 150.000 TL bedelli çekler yönünden de kaldırılmasına karar verilmesini talep etmiştir. Davacı vekili istinaf dilekçesi ile; istinafa konu ara kararın haksız, mesnetsiz ve hukuka aykırı olduğunu, öncelikle, kendileri tarafından davalı ... aleyhine İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2022/659 E. sayılı dosyasıyla birleştirilmesi talepli menfi tespit davası açıldığını, İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 26.12.2022 tarihinde vermiş olduğu kararla dosyanın İstanbul Anadolu 7.
 
@@ -90,6 +100,8 @@ Asliye Ticaret Mahkemesi'nin 22.12.2022 tarihinde vermiş olduğu iki çek yön�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının 27/10/2022 ve 22/12/2022 tarihli ara kararlara ilişkin istinaf başvurularının ayrı ayrı 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2022/2412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856056800)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkil şirket ile davacı arasında 01/10/2016 tarihinde sözleşme imzalandığını, müvekkilinin edimlerini eksiksiz yerine getirdiğini, davacının ise kendisine çek verdiğini, çekin karşılıksız kalması nedeniyle Erzurum ........... İcra Müdürlüğünün 2017/.............
 
@@ -108,10 +120,14 @@ Erzurum .......... İcra Müdürlüğü'nün 2017/................ Esas sayılı
 
 ## İstanbul BAM 37. HD 2022/2059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802074300)
+
 K A R A R Dava, kambiyo senedine dayalı menfi tespit talebine ilişkindir. İstanbul Anadolu 4. Asliye Hukuk Mahkemesince, "... Davacı tarafından davalı aleyhine mahkememize açılan iş bu menfi tespit davasında dava dilekçesinde iddianın ileri sürülüş şeklinden de anlaşılacağı üzere davacının talebinin davaya konu 144.250,00 TL bedelli bonodan kaynaklı olarak davalıya borçlu olmadığının tespitini içermekte olduğu anlaşılmakla, 6102 sayılı TTK'nda düzenlenen ve bir tür kambiyo senedi olan bononun şekil şartlarını taşımakta olduğu bu noktada TTK'nun 4.maddesi uyarınca uyuşmazlığın çözümünde görevli mahkemenin Asliye Ticaret Mahkemeleri olduğu ... " gerekçesiyle görevsizlik yönünde hüküm kurulmuştur. İstanbul Anadolu 11. Asliye Ticaret Mahkemesince ise; "... dava konusu icra takibine konu bonoların esnaf işletmesinin devri için düzenlenen sözleşme uyarınca verildiği tespit edilmiş olup dava taraflarının tacir olmadığı, uyuşmazlığın temel ilişkiye dayandığı ve senetlerinin sıralı senetler olduğu anlaşıldığından, işbu uyuşmazlıkta Asliye Hukuk Mahkemelerinin görevli olduğu ..." gerekçesi ile görevsizlik kararı verilmiştir.
 6102 sayılı Türk Ticaret Kanununun 776 ve devam maddelerinde bono düzenlenmiştir. Anılan Kanunun 3. maddesinde "Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir." hükmüne yer verilmiş, 4. maddesinde bu kanunda düzenlenen hususlardan doğan hukuk davalarının ticari dava sayıldığı belirtilmiştir. Yine aynı Kanunun 5. maddesinde tüm ticari davalara asliye ticaret mahkemesinde bakılacağı bildirilmiştir. Somut olayda; davacı, davalı ile arasındaki işletme devri nedeniyle düzenlenen kambiyo senetleri nedeniyle borçlu olmadığının tespitini talep etmiş olup uyuşmazlığın unsurları itibariyle tamam olan kambiyo senedinden kaynaklanmış olmasına, işletme devrinin ticari uyuşmazlıklardan bulunmasına göre mutlak ticari dava niteliğindeki uyuşmazlığın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Sakarya BAM 7. HD 2022/1704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810215600)
 
 İlk derece mahkemesince; "... Davacı vekilinin ihtiyati tedbir talebinin reddine ..." şeklinde hüküm kurulmuştur.
 
@@ -142,6 +158,8 @@ Taraflar arasında düzenlenen Genel Kredi Sözleşmesi ve limit arttırımları
 Davacılar icra dosyalarında taşınmaz satışı ve maaş haczi ve dava dışı kefil tarafından kredi kartı borcuna mahsuben yapılan ödemelerin tahsil edildiği tarihler itibari ile takip konusu alacaktan düşülmesi gerektiğini ileri sürmüşlerdir. Taraflar arasındaki sözleşmelerin imzalandığı tarih itibari ile 818 Sayılı BK hükümlerine tabi olmakla, BK'nın 84. maddesi uyarınca (6098 Sayılı TBK m. 100) davacı borçluların ödemelerinin öncelikle yasa hükmü gereği faiz ve giderlerden mahsubu gerektiğinden davacıların bu konudaki istinaf başvuru sebebi de yerinde görülmemiştir.
 
 ## İstanbul BAM 12. HD 2022/1535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822794000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalı satıcının 25.06.2018 tarihli satış protokolüne göre gayrimenkulü tüm yasal unsurlarına haiz olarak teslim etmediğini, taşınmazın içinde kullanılmayı imkansız kılan eksiklikler bulunduğu, bu eksikliklerin, Küçükçekmece 4.
 

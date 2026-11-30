@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2022/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729617300)
+
 (1) maddesine göre, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa ait olduğu, aynı kanunun (2) nolu bendinde, kanuni bir karineye dayanan tarafın, sadece karinenin temelini oluşturan vakıaya ilişkin ispat yükü altında olduğunun düzenlendiği, Kanunda öngörülen istisnalar dışında, karşı tarafın, kanuni karinenin aksini ispat edebileceği, davalı tarafından HMK 191. maddesine göre değerlendirme yapıldığında, ispat yükünü taşıyan tarafın iddiasının doğru olmadığı hakkında delil sunabileceği, karşı ispat faaliyeti için delil sunan tarafın, ispat yükünü üzerine almış sayılamayacağı, davacı şirketin iflası nedeniyle ticari defterlerin onaylatılmamış olduğunun tespitinin yapıldığı, bu durumun kendi kusurundan kaynaklanmadığı, davalı şirketin ticari defterlerinde ise ödenmeye ilişkin kabul mutabakatı ve fatura düzenlemediği, davaya konu 2 adet çek ile ilgili olarak 18.12.2015 tarihi itibarı ile 179.15.49 hesap kodu altında "Taşeronlara Verilen Avanslar Hesabı” adı altında düzenlenmiş olan kapanış fişinde 174.329,32 TL. ödemenin yapıldığı, davacı ... Ltd. Şti’ nin davaya konu iki adet çek ile ilgili olarak davalı ...San.
 Ltd. Şti.'ne borcunun bulunmadığı, davalının kötü niyetli olduğunun ıspatlanamadığından ve taraflar arasındaki uyuşmazlığın yargılamayı gerektirdiğinden kötü niyet tazminatı isteminin de görülmediği gerekçesi ile; Davanın kabulü ile 30/07/2015 keşide tarihli 60.000 TL bedelli ve ... seri nolu, 30/08/2015 keşide tarihli 60.000 TL bedelli ve ... seri nolu çekler bakımından davacının davalı şirkete çeklerden dolayı borçlu olmadığının tespitine, karar verilmiş, karara karşı taraf vekilleri istinaf başvurusunda bulunmuştur. Davacı vekili istinaf dilekçesi ile, mahkemenin; 13/11/2018 tarihli kararı ile davanın kabulüne karar verdiğini, ancak; dava konusu çeklerden biri olan ...
 
@@ -30,6 +32,8 @@ Ltd. Şti.'ne borcunun bulunmadığı, davalının kötü niyetli olduğunun ıs
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 7. Asliye Ticaret Mahkemesi'nin 13/11/2018 tarih, 2015/720 Esas, 2018/1023 Karar sayılı kararının KALDIRILMASINA …
 
 ## Erzurum BAM 1. HD 2022/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737894000)
 
 Davacı vekili dava dilekçesinde özetle, müvekkili firma ile ... arasında 23/09/2014 tarihinde KDV dahil 25.000,00 TL bedelli eser sözleşmesi akdedildiğini, takip konusu çek yönünden davacı şirket tarafından davalıya 1.000,00 TL ödediğini, davalı firmanın fatura kesmemesinden dolayı alacağının 3.813,00 TL düşüldüğünü ve bakiye 1.187,00 TL borç kaldığını, davalının muhatap bankadan yasal zorunluluk bedeli olan 1.200,00 TL tahsil ettiğini, müvekkilinin davalı firmaya borçlu olmadığını, bilakis 13,00 TL alacaklı olduğunu beyanla Erzurum ... İcra Müdürlüğünün 2015/... Esas sayılı dosyası kapsamında 31/01/2015 Keşide tarih ve ... nolu T.C.
 
@@ -51,6 +55,8 @@ Mali inceleme neticesinde dosyaya ibraz olunan rapora bakıldığında; davacın
 
 ## İstanbul BAM 43. HD 2022/120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735717700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, toplanan deliller ve tüm dosya kapsamına göre; taraflar arasında ticari satış ilişkisi bulunduğu, dava konusu ... Bankası A.Ş.
 
 …
@@ -62,6 +68,8 @@ Satım Sözleşmesine ilişkin 6098 sayılı TBK.'nın 207. maddesinin ikinci f�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722506500)
 
 Bu durumda mahkemece her ne kadar sebepsiz zenginleşme hükümleri çerçevesinde olayın değerlendirildiği, davacının sebepsiz zenginleşmediğini usulen ispat yükü kendisine ait olan davacının kanıtlayamadığı, belirtilmişse de, somut olay çerçevesinde yapılan değerlendirmenin dosya kapsamına uygun düşmediği ve gerekçenin hatalı olduğu, uyuşmazlığın İİK 72 mad. gereğince düzenlenen menfi tespit ile TTK hükümlerine göre çözümlenmesi gereken uyuşmazlık olduğu, buna göre çekte sahtecilik iddiasının mutlak defi olarak herkese karşı sürdürülebileceği burada ispat yükünün çekteki imzanın davacı şirket yetkilisine ait olduğunu iddia eden tarafa ait olacağı, somut olayda, dava konusu çekteki imzanın keşide tarihi itibariyle davacı şirket yetkililerine ait olmadığı ve çekin geçersiz olduğunun bilirkişi raporu ile ispatlandığı ve bu sebeplerle davanın kabulüne karar verilmesi gerektiği anlaşılmakla davacı vekilinin istinaf dilekçesinin kabulü ile 6100 Sayılı HMK'nın 356/1-b/2. maddesi gereğince ilk derece mahkeme- sinin kararının kaldırılmasına, fakat yapılan hata yeniden bir yargılamayı gerektirmediğinden, mahkemece re'sen davanın kısmen kabulüne ve davacının İstanbul ... İcra Müdürlüğü'nün ...
 E sayılı dosyasınında yapılan takipten dolayı davalılara borçlu olmadığının tespitine ve takibin iptaline, fakat davacı tarafından İİK 72. maddesine dayalı olarak kötü niyet tazminatı isteminde bulunulmuşsa da, dava konusu çek üzerinde son hamil olarak görülen davalı tarafından takibe konu edildiği, keşideci olan davacı ile son hamil arasında her hangi bir ticari ilişkinin bulunmadığı dolayısıyla çekteki imzanın davacıya ait olup olmadığının takip alacaklısı bu davalı tarafından bilinemeyeceği açık olduğundan bu davalının icra takibi yapmakta kötü niyetli olduğunun kabulünün mümkün bulunmadığı yapılan takibin kötü niyetli gerçekleştirildiğine dair dosyada bir delil bulunmadığından kötü niyet tazminat talebinin reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -92,6 +100,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Sakarya BAM 7. HD 2021/1577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711236800)
+
 Davalı vekili cevap dilekçesinde özetle; arabuluculuğun dava şartı olduğunu, davacının arabuluculuğa başvurmadığını, bu nedenle davanın usulden reddine karar verilmesi gerektiğini, davanın açılmasında hukuki yarar olmadığını, davacı tarafça yapılan ödemelerin söz konusu senetler için yapıldığının ispat külfetinin davacıya ait olduğunu, banka aracılığıyla yapılan ve herhangi bir açıklama olmayan ödemelerin borç ödemesi olarak sayılacağının açık olduğunu beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -114,6 +124,8 @@ verilmesinde usul ve yasaya aykırı bir yön bulunmadığı anlaşılmıştır.
 
 ## Gaziantep BAM 11. HD 2021/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693463500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile ....Petrol arasında 04/11/2014 tarihinde yapılan sözleşme gereğince müvekkili şirketin davalıya toplamda ....TL değerindeki çekleri teslim ettiğini, karşılığında taraflarına bu miktar değerinde mazot teslim edilmesi gerektiğini, ... TL değerinde mazotun taraflarına teslim edilmediğini, karşı tarafa verilen çeklerden ...bank ... Şubesine ait ... tarih ve ...numaralı ...
 
 …
@@ -131,6 +143,8 @@ Dava menfi tespit davası olarak açılmış, bedelin ödendiği anlaşılınca 
 
 ## İstanbul BAM 44. HD 2021/1526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717538800)
+
 Dava, kambiyo senetlerinden kaynaklı menfi tespit istemine ilişkindir.
 
 …
@@ -141,6 +155,8 @@ Davalının kötü niyeti ispat edildiğinden %20 kötü niyet tazminatına kara
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:1- Davacı tarafın istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KABULÜNE, 2- Bakırköy 6. Asliye Ticaret Mahkemesi'nin 15/01/2018 tarih, 2016/591 E., 2018/17 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/1458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692918900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, ispat yükü kendisine bulunan davacının verilen kesin sürede delil avansını yatırmaması nedeniyle tanık ve bilirkişi incelemesinden vazgeçtiği, yemin deliline de dayanmadığı, başkaca ispata yarar delil de sunmadığı gerekçesiyle ispatlanamayan davanın reddine karar verilmiştir.
 
@@ -153,6 +169,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2021/1449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717674600)
+
 İlk derece mahkemece, yukarıda yazılı gerekçe ile davanın kısmen kabulüne karar verilmiş; bu karara karşı, davalı vekilince, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Taraflar arasında satım sözleşmesi ilişkisi bulunduğu davacı tarafından iddia edilmiştir. Davacı, satım sözleşmesi kapsamında davalının teslim edeceği parfümler karşılığı peşin olarak avans çekleri verdiğini, ancak davalının parfümleri teslim etmediğini, avans olarak verilen çeklerin bedelsiz kaldığını ileri sürerek, çekler nedeniyle borçlu olmadığının tespitini talep etmiştir. Dosya kapsamındaki belgelerden, taraflar arasında yazılı şekilde düzenlenmiş bir satım sözleşmesinin bulunmadığı anlaşılmaktadır. Çek bir ödeme aracı olup, kural olarak çekin mevcut bir borcun tediyesi için verildiğinin kabulü gerekir. Somut olayda, davacı çeklerin avans olarak verildiğini iddia etmiş olmasına karşın davalı çekin davacının borcuna karşılık verildiğini savunduğuna göre, vasıflı ikrar (gerekçeli inkar) söz konusudur.
 Başka bir ifadeyle, davalı, dava konusu çeklerin kendisine verildiğini (maddi vakıayı) ikrar etmiş, ancak bunun davacı tarafından ileri sürülen nedenle ( gelecekte teslim alınacak mal karşılığı) değil, başka bir hukuki nedenle (borç ödemesi için) verildiğini savunmak suretiyle vakıanın hukuksal niteliğinin ileri sürülenden farklı olduğunu bildirmiştir. Davalının, ikrar ettiği maddi vakıanın hukuki vasfının ileri sürülünden farklı bulunduğunu bildirmesi karşısında, somut olayda, basit (adi) veya bileşik ikrarın söz konusu olamayacağı çok açıktır. O halde, somut olayda davalının savunması, vasıflı ikrar (gerekçeli inkar) niteliğindedir ve bu ikrar bölünemez. Bu durumda, vasıflı ikrarda ispat yükü ikrar eden davalı tarafta değil, çekin avans olarak verildiğini ileri süren davacı taraftadır. Çek kıymetli evrak olup sebepten mücerret bir ödeme aracıdır. Buna göre çeklerin, aradaki ticari ilişki (alım satım) nedeniyle avans olarak verildiğinin davacı yanca usule uygun delillerle kanıtlanması gerekir.
 Buna göre mahkemece ispat yükü doğru tayin edilerek sonuca gidilmesi gerekirken, ispat yükünde hata edildiği gibi, davacının açıkça yemin deliline dayandığı gözetilerek, yemin deliline dayanıp dayanmayacağı hatırlatılmadan sonuca gidilmiştir. Yukarıdaki açıklamalar karşısında, öncelikle ispat yükünün davacıda olduğu dikkate alınarak delillerin buna göre değerlendirilmesi, davacı tarafa yemin teklif hakkını kullanmak isteyip istemediğinin sorulması, delillerin ispat yüküne göre toplanıp sonuca gidilmesi gerekirken, tarafların ispat yüküyle uyuşmayan gerekçeyle davanın kabulüne karar verilmesi usul ve yasaya aykırı olmuştur. Açıklanan bu gerekçeyle, HMK'nın 353/1.a.6 maddesi uyadrınca dosya üzerinden yapılan istinaf incelemesi sonucunda, esasa dair istinaf nedenleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına dair aşağıdaki karar verilmiştir.
@@ -161,12 +179,16 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarı
 
 ## İstanbul BAM 44. HD 2021/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704080300)
+
 Bu düzenlemelere göre, rıza hilafına elden çıktığı ileri sürülen çekin istirdatına yahut menfi tespite karar verilebilmesi için davacının, dava konusu yaptığı çekin yetkili hamili olduğunu kanıtlaması yanında, çeki elinde bulunduran yeni hamilin çeki kötü niyetle iktisap ettiğini ya da iktisapta ağır kusuru bulunduğunu ispat etmesi gereklidir. Bu durum karşısında davada ispat yükü çekin istirdatına karar verilmesini talep eden davacıya ait olup aksinin kabulü kıymetli evrakın mücerretlik ilkesini ortadan kaldıracaktır. Somut olayda davacı taraf, çekin iradesi ile elinden çıktığını ikrar etmiş, davalıların ağır kusuru yada kötü niyetle çeki iktisap ettiklerine yada danışıklı olarak birlikte davrandıklarına dair dosyaya herhangi bir delil sunmamıştır.
 Birleşen dosya yönünden yukarıda da açıklandığı üzere, davacının birleşen dosya davalısının çeki kötü niyetle iktisap ettiğini ya da iktisapta ağır kusuru bulunduğunu ispat edemediği, davacının asıl dava davalısının imza sahteliğine ilişkin savunmasının ise 3. kişi durumundaki birleşen dosya davalısına karşı ileri süremeyeceği, çekin ciro silsilesinin düzgün ve şeklen geçerli olduğu, imza inkarının asıl dava davalısı tarafından ancak birleşen dosya davalısına karşı ileri sürülebileceği anlaşılmakla, davacı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 10. Asliye Ticaret Mahkemesi'nin 24/10/2017 tarih ve 2014/1017 E., 2017/1239 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706774000)
 
 Benim ...’tan alacağım kalmamıştır”. şeklindeki cümlelerini kağıda yazarak, TC no.su ile birlikte imzaladığını, senetlerle ilgili müvekkilinin borcunun kalmadığını kabul ettiğini, senet ödenmiş olmasına rağmen, ...'e ciro edildiğini ve ...'in 06.07.2020 tarihinde İstanbul ... İcra Müdürlüğü’nün ... E. sayılı dosyası ile icra takibine geçildiğini, senet bedelini takipten çok önce ödemiş olduğundan, İstanbul ... İcra Müdürlüğü’nün ... E. sayılı dosyasındaki feri'lerden de sorumlu olmadığını, Davaya konu “01.09.2020 vadeli, 22.500,00TL bedelli, 2 no.lu emre yazılı senedi” ciro edilen ... Şirketi'nin tek yetkilisi ve Yönetim Kurulu Başkanının, davalı ...’nın ablası olan ... olduğunu, davalı ...’nın, müvekkilinin haklarını bertaraf etmek için dava konusu senedi, ... A. Ş’ne ciro ettiğini, ...’nın ablası olan ...'nın, senet bedelinin ödendiğini bilecek konumda olup, kötüniyetli olduğunu, bu sebeple Yargıtay 12. HD. 15.2.2000 T. 11335/2344; 10.2.1998 T. 13535/14306; 22.6.1995 T. 9454/9700 kararları uyarınca davalı ...
 Şirketi'nin de, ... ile birlikte davada sorumlu olduğunu, Davalı ...; ödenmesine rağmen senetleri başkalarına ciro ettiğinden, hakkında İstanbul Cumhuriyet Başsavcılığı’nın 2020/179426 Soruşturma No.lu dosyasında, “Nitelikli Dolandırıcılık, Güveni Kötüye Kullanma, Bedelsiz Senedi Kullanma” suçlarına ilişkin suç duyurusunda bulunulduğunu, İzah ettikleri ve re’sen dikkate alınacak gerekçelerle, İstanbul 10. Asliye Ticaret Mahkemesi'nin 2020/709 E. sayılı dosyasında 25.12.2020 tarihli ara kararı ile verilen, ihtiyati tedbir talebinin reddine ilişkin kararın istinafen incelenerek kaldırılmasını, İstanbul ... İcra Müdürlüğü’nün ... E. sayılı dosyasındaki takip miktarının 15.500,00-TL'lik kısmına ilişkin olarak, dava sonuna kadar -teminat karşılığında- icra veznesine yatırılacak paranın davalılara ödenmemesine karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davalı ... A.Ş. tarafından, tacir olmayan davacı aleyhine, dava konusu senetlerden dolayı İstanbul ...

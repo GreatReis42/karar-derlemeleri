@@ -172,7 +172,7 @@ Ortaklık sözleşmesinde hüküm bulunduğu takdirde tasfiyenin sözleşmedeki 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60306900)
 
-Somut olayda, ... 35.Noterliği’nin 14.04.2008 tarih ve 10377 yevmiye no’su ile onaylanan ortaklık sözleşmesinin 8.maddesinde ortaklığın temsili düzenlenmiş olup, anılan maddede adi ortaklığın, ... Ltd. Şti. adına Muaz Biçici, ... İnş.ve Malz. Taah. Plan Proje Teks. Nak. Turz. Elek. ve Elek. Malz. Ürt. Paz. İth. İhr. Tic. ve San. Ltd. Şti. adına C.. Y.’in iş ortaklığı unvanı altına koyacakları müşterek imzalar ile temsil edileceğinin belirtildiği görülmüştür.
+Somut olayda, ... 35.Noterliği’nin 14.04.2008 tarih ve 10377 yevmiye no’su ile onaylanan ortaklık sözleşmesinin 8.maddesinde ortaklığın temsili düzenlenmiş olup, anılan maddede adi ortaklığın, ... Ltd. Şti. adına ..., ... İnş.ve Malz. Taah. Plan Proje Teks. Nak. Turz. Elek. ve Elek. Malz. Ürt. Paz. İth. İhr. Tic. ve San. Ltd. Şti. adına C.. Y.’in iş ortaklığı unvanı altına koyacakları müşterek imzalar ile temsil edileceğinin belirtildiği görülmüştür.
 
 Borçlar Kanununun 533. maddesinin son cümlesinde "ortaklığı idare yetkisi tanınan şerik, şirketi ve bütün şerikleri üçüncü şahıslara karşı temsil etmek hakkını haiz sayılır" hükmü yer almaktadır. Bu durumda yukarıda açıklandığı üzere adi ortaklık, anılan şirketlerin yetkililerinin müşterek imzaları ile temsil edileceğinden mahkemece, takibe konu bonodaki imzaların yukarıda adı geçen şirket yetkililerine ait olup olmadığı araştırılarak oluşacak sonuca göre karar verilmesi gerekirken eksik inceleme ve yazılı gerekçe ile hüküm tesisi isabetsizdir.
 

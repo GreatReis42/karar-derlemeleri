@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/1991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988186500)
+
 GEREKÇE: Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan takibe yönelik itirazın iptali istemine ilişkindir. Mahkemece yapılan yargılama sonucunda, bankaca kullandırılan kredilere fiilen uygulanan akdi faiz üzerinden sözleşmenin 2.7 maddesine göre temerrüt faizi oranını belirleyen bilirkişi raporu benimsenerek, takipten sonra ve davadan önce yapılan ödemelerin mahsubuyla davanın kısmen kabulü ile ödenen miktar nedeniyle davanın reddine karar verilmiş, yargı gideri ve arabuluculuk ücretinin davadaki haklılık durumuna göre taraflar arasında paylaştırılmasına ve ayrıca reddedilen kısım yönünden davalılar lehine nispi vekalet ücretine hükmedilmesine karar verilmiştir. Henüz alacaklı tarafından itirazın iptali davasının açılmadığı bir evrede borçlunun itiraza konu borcu kısmen veya tamamen ödemesi mümkündür ve bunu engelleyen herhangi bir yasa hükmü yoktur. Borçlu, itirazın iptali davası açılmamışken itirazına konu borcu tamamen öderse, alacaklının itirazın iptali davası açmasına gerek kalmayacak ve böyle bir davayı açmakta hukuki yararı bulunmayacaktır.
 Zira itirazın iptali davası açılmasında amaç, itiraz nedeniyle kanun gereğince kendiliğinden durmuş olan takibin devamını sağlamaktır.
 
@@ -32,14 +34,20 @@ davacıdan alınarak davalılara verilmesine, " Yatırılan 59,30-TL peşin isti
 
 ## İstanbul BAM 12. HD 2023/1629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950144000)
+
 GEREKÇE: 7155 sayılı Kanun ile TTK’ye eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile getirilen “Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. ....” hükmü uyarınca konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkındaki ticari davalarda dava açmadan önce arabuluculuğa başvurmak zorunlu hale getirilmiş, yani arabuluculuğa başvurmak dava şartı haline getirilmiş bulunmaktadır."Dava konusu bir miktar para alacağı" olan tüm talepler hakkında, alacaklı ve borçlu açısından bir ayırım yapılmadan ve bir sınırlama getirilmeden dava açılmadan önce arabulucuya başvurulmuş olması, dava şartı olarak düzenlenmiştir. Arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın ve dosya üzerinden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir. (HUAK m.18/A/2, c. 4; HUAK Yönetmeliği m.22/3).
 Burada dava şartı arabuluculuk sürecinin, 6100 sayılı HMK'nin 115/2 maddesi çerçevesinde, gider avansı yatırılmasında veya gerekli hallerde teminat gösterilmesinde olduğu gibi tamamlanabilen bir dava şartı eksikliği olarak düzenlenmediği görülmektedir.Somut olayda; uyuşmazlık davacının dava dışı şirketten tahsili gereken alacağının borçlu ile organik bağ bulunan davalılardan tahsili istemine ilişkindir. Organik bağın varlığı davacı tarafça ileri sürülen dava sebebi olup, davalılara yöneltilmiş birden fazla talep bulunmamaktadır.Talep sonucu alacağın tahsili olup davadan evvel arabulucuya başvuru zorunludur. Davacı vekilinin davanın arabuluculuğa tabi olmadığına yönelik istinaf sebebi yerinde görülmemiştir.O halde,dava öncesi arabulucuya başvuru şartı yerine getirilmediğinden, davanın dava şartı yokluğundan usulden reddine karar verilmesinde isabetsizlik görülmemiş, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2023/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947268000)
+
 Olduğunu, şirket birleşmesiyle anılan şirketin yeni ünvanının davacı ... A.Ş. olduğunun beyan edildiğini, teminat mektubunun müvekkili banka ile davacı arasındaki Genel Kredi Sözleşmesi’ne dayanılarak verildiğini, müvekkili bankanın teminat mektubunun kaybedilmesinde herhangi bir ilgi ya da kusuru olmadığını, zira müvekkili bankanın teminat mektubunu davacı tarafa teslim ettiğini, sonra ne olduğu konusunda bilgisi olmadığını, teminat mektubunu tanzim edenin müvekkili banka olduğunu, mektubun muhatabının ise Afyonkarahisar ... İcra Müdürlüğü olduğunu, bu nedenlerle; öncelikle, zorunlu arabuluculuğa başvurmadan açılan davanın dava şartı yokluğu nedeniyle reddine, mahkeme bunu kabul etmediği taktirde davanın müvekkili banka açısından husumet yönünden ve esastan reddine karar verilmesini talep etmiştir.Birleştirilen Afyonkarahisar 3. Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla) 2021/467 Esas, 2022/1 Karar ve 10.01.2022 tarihli dosyasında; Davacı vekili dava dilekçesinde özetle; müvekkilinin harçtan muaf olduğunu, Afyonkarahisar 1.
 
 ## Bursa BAM 13. HD 2023/1272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200625700)
 
 Davacı vekili ara buluculuk masraflarının tamamının davalılardan tahsiline karar verilmesi gerekirken yarısının müvekkilinden tahsil edilmesinin hatalı olduğunu beyanla istinaf isteminde bulunmuştur. Somut uyuşmazlıkta, tarafların dava şartı olan arabuluculuk kapsamında arabuluculuk faaliyetinde bulundukları, davalı tarafın sürece katıldığı ve sürecin sonunda anlaşamadıkları görülmektedir.
 İlk Derece Mahkemesince yapılan yargılama sonunda arabuluculuk giderinin talep edilen ve kabul edilen miktar yönünden yarısının davacıdan tahsiline karar verilmiş olup 6325 sayılı Kanun'un 18/A maddesinin on bir ila on dördüncü fıkraları uyarınca, arabuluculuk gideri yargılama gideri olup anlaşmaya varılamaması hâlinde ileride haksız çıkacak taraftan tahsil olunmak üzere Adalet Bakanlığı bütçesinden karşılanmakta hükmü ile 6100 sayılı Kanun’un "Yargılama giderlerinden sorumluluk" kenar başlıklı 326. maddesinin ikinci fıkrasına göre davada iki taraftan her biri kısmen haklı çıkarsa mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır hükmü dikkate alındığından ilk derece mahkemesince davacının talep ettiği manevi tazminat miktarının yarısının kabulüne karar verilmesi karşısında arabuluculuk giderinin tarafların haklılık durumuna göre paylaştırılmasında isabetsizlik bulunmadığından davacı vekilinin bu husustaki istinaf isteminin de reddi gerekmiştir.
@@ -49,6 +57,8 @@ Davacı vekili ara buluculuk masraflarının tamamının davalılardan tahsiline
 Bu sebeple kesinleşen karar dikkate alınarak eldeki davada da kesinleşen kararda belirtilen şekilde davacıların genel kurul kararlarının iptali taleplerinin reddi ile terditli taleplerinin kabulüne karar verilmesi gerekirken davacıların iptal taleplerinin kısmen kabulüne karar verilmesi yerinde olmamıştır. Davacılar arasında zorunlu dava arkadaşlığı bulunmadığı, her bir davacının ayrı harç yatırdığı gözetildiğinde davacılar lehine ayrı ayrı vekalet ücretine hükmedilmesi gerekmektedir. Arabuluculuk gideriyle ilgili ise ilk derece mahkemesince yapılan değerlendirmede bir isabetsizlik yoktur. Davacıların terditli talepleri kabul edildiği için davalı lehine vekalet ücretine hükmedilmemesi gerekir. Tüm bu nedenlerle tarafların istinaf başvuru taleplerinin kabulü ile; ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1.b.2.maddesi gereğince yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Adana BAM 3. HD 2023/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886139700)
 
 Davalı ... vekilinin arabulucuya başvurulması gerektiğine yönelik istinaf başvurusunun incelenmesinde;…
 

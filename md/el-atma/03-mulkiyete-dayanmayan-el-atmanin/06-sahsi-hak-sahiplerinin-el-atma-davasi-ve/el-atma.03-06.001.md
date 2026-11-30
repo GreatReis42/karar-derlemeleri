@@ -207,7 +207,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476182800)
 
-Davacı vekili, dava konusu 227 parselde davacı murisi olan ...... Selçuk’un hissesinin bulunduğunu ve taşınmazın 29 dekarının mirasçılarına düştüğünü, davalılardan ... ve ...... Demirin ise davacının kardeşleri olan ... ve ...’tan adi senet ve noter satış senedi ile yer kullandıklarını bu durum dışında hissedar olmadıklarını, bu nedenle müdahalenin men’ini talep etmiştir.
+Davacı vekili, dava konusu 227 parselde davacı murisi olan ......’un hissesinin bulunduğunu ve taşınmazın 29 dekarının mirasçılarına düştüğünü, davalılardan ... ve ...... ise davacının kardeşleri olan ... ve ...’tan adi senet ve noter satış senedi ile yer kullandıklarını bu durum dışında hissedar olmadıklarını, bu nedenle müdahalenin men’ini talep etmiştir.
 
 …
 
@@ -221,7 +221,7 @@ Dava; elatmanın önlenmesi isteğine ilişkindir.
 
 Hemen belirtmek gerekir ki, 4721 sayılı Türk Medeni Kanunu’nun 683. maddesinde; malikin hukuk düzeninin sınırları içerisinde o şey üzerinde dilediği gibi kullanma, tasarrufta bulunma, yararlanma yetkilerine sahip olduğu, malını haksız olarak elinde bulunduran kişiye karşı her türlü el atmanın önlenmesi davası açabileceği öngörülmüştür.
 
-Yine bilindiği üzere; TMK'nin 702/3. maddesinde “Sözleşmeden doğan topluluk devam ettiği sürece, paylaşma yapılamaz ve bir pay üzerinde tasarrufta bulunulamaz.” hükmüne yer verilmiştir. Bu hükme bozma ilamında da değinilerek “Elbirliği mülkiyetine tabi payda ortak olan ortaklardan Halil İbrahim ve ...'un yaptığı satışın geçerli olmadığı gibi davacıyı da bağlamayacağı, yine...... Selçuk'un yaptığı kira sözleşmesinin de aynı yasal düzenlemeler gereğince diğer ortakları bağlamayacağı” açıklanmıştır. Mahkemece bozma ilamına uyulduğu halde bozma ilamında açıklanan bu kısım dikkate alınmaksızın yeniden “davalıların sözleşmelerde belirtilen miktar kadarıyla yer kullandıkları, diğer hissedarların paylarına tecavüz etmedikleri iyiniyetli oldukları” gerekçesiyle şahsi hakkı mülkiyet hakkının önüne geçirecek şekilde davanın reddine karar verilmiştir.
+Yine bilindiği üzere; TMK'nin 702/3. maddesinde “Sözleşmeden doğan topluluk devam ettiği sürece, paylaşma yapılamaz ve bir pay üzerinde tasarrufta bulunulamaz.” hükmüne yer verilmiştir. Bu hükme bozma ilamında da değinilerek “Elbirliği mülkiyetine tabi payda ortak olan ortaklardan Halil İbrahim ve ...'un yaptığı satışın geçerli olmadığı gibi davacıyı da bağlamayacağı, yine......'un yaptığı kira sözleşmesinin de aynı yasal düzenlemeler gereğince diğer ortakları bağlamayacağı” açıklanmıştır. Mahkemece bozma ilamına uyulduğu halde bozma ilamında açıklanan bu kısım dikkate alınmaksızın yeniden “davalıların sözleşmelerde belirtilen miktar kadarıyla yer kullandıkları, diğer hissedarların paylarına tecavüz etmedikleri iyiniyetli oldukları” gerekçesiyle şahsi hakkı mülkiyet hakkının önüne geçirecek şekilde davanın reddine karar verilmiştir.
 O halde; yukarıda açıklanan bilgiler ışığında mahkemece davalıların haklı ve geçerli bir neden olmaksızın geçersiz olduğu açıklanan satış ve kira sözleşmelerine yani şahsi hakka dayanarak dava konusu taşınmazı tasarruf altında bulundurduğu dikkate alınarak ve davacının tapudan kaynaklanan mülkiyet hakkına değer verilmek suretiyle elatmanın önlenmesi davasının kabulüne karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmiş olması doğru görülmemiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca usul ve yasaya aykırı kararın BOZULMASINA …
@@ -327,7 +327,7 @@ Davacı vekilinin temyiz itirazları yerindedir. Kabulü ile, hükmün belirtile
 
 Davacı vekili, peşin ödemeli ortak olduğunu, yükümlülüklerini yerine getirmesine rağmen kendisine verilen C Blok 4 nolu dairenin tapusunun verilmediğini, yerin bir başkasına satışının yapıldığını, davalının müvekkilinden aidat istediğini, davacının ise peşin ödeme yaptığını ve kendisinden başkaca talepte bulunulamayacağını savunarak, satışa konu kooperatif dairesi üzerindeki taraflar arası muarazanın men'ine, taşınmazın arsa payına bağlı olarak davacı adına tesciline karar verilmesini talep ve dava etmiştir.
 
-Davalı vekili, davacıya yapılan satışın geçersiz olduğunu, belge altındaki imzanın muhtemelen kooperatif yönetim kurulu kararı ile görevini suistimal ettiği tespit edilince görevine son verilen Muhammet Yavuz'a ait olduğunu savunarak, davanın reddini istemiştir.
+Davalı vekili, davacıya yapılan satışın geçersiz olduğunu, belge altındaki imzanın muhtemelen kooperatif yönetim kurulu kararı ile görevini suistimal ettiği tespit edilince görevine son verilen ...'a ait olduğunu savunarak, davanın reddini istemiştir.
 
 …
 

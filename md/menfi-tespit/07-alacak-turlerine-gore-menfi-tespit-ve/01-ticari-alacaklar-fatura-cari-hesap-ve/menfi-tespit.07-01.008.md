@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2025/945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174821800)
+
 Dava, eser sözleşmesinden kaynaklanan menfi tespit talebine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karara karşı davacı yanca istinaf talebinde bulunulmuştur.
 
 …
@@ -30,6 +32,8 @@ Bankasına ait 20/12/2018 keşide tarihli, 6954158 nolu, 250.000,00 TL bedelli �
 Davacı vekili istinaf dilekçesiyle, henüz icra takibi başlatılmayan iki çeke ilişkin toplam 500.000,00 TL tutarıdaki alacağa ilişkin açılan menfi tespit davasında çek bedelinden 51.573,33 TL'lik kısma ilişkin kabul kararı verdiğini, davalı şirketin müvekkili şirketten hiçbir alacağı bulunmadığını, dosyada alınan mali müşavir bilirkişi raporunda da tarafların ticari defterlerinde alacak, borç ilişkisinin söz konusu olmadığının tespit edildiğini, ayrıca davalı vekilinin beyanında 288.000,00 TL tutarında müvekkilinden alacaklı olduğunu belirttiğini, bunun açık ikrar olduğunu, taraflar arasındaki ticari ilişkiye ilişkin kayıt fatura ve alacak bulunmadığını, İstanbul 6. Sulh Hukuk Mahkemesinin 2018/140 esas, Anadolu 9. Sulh Hukuk Mahkemesinin 2019/64 D.İş sayılı dosyasında alınan raporlarında değerlendirilmesi sureti ile ek rapor alınmasını, dosyada alınan bilirkişi raporlarına karşı itirazlarının değerlendirilmesini ayrıca davalı alacaklı lehine reddedilen kısım için verilen tazminatın hatalı olduğunu, kendi lehine tazminata hükmedilmesi gerektiğini belirterek, yerel mahkeme kararının kaldırılması talebi ile istinaf kanun yoluna başvurmuştur.
 
 ## İstanbul BAM 12. HD 2025/929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160180900)
 
 …
 
@@ -45,6 +49,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2025/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148946600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 21/04/2022 Tarih ve 2017/945 Esas - 2022/386 Karar sayılı kararında; "....Davacı tarafça çek istirdatı talebinde bulunulmuştur. Çek istirdatı talebinde bulunabilmek için de davalının çeki kötü niyetle iktisap ettiğinin veya iktisabında ağır kusuru olduğunun ispat edilmesi gerekmektedir.
 
 …
@@ -58,6 +64,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 44. HD 2025/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149319300)
+
 GIDA başlığı altında olduğu ve diğerlerinden farklı karakter ve görünümde olduğu, senetler ve faturalar üzerindeki kaşelerin karakter boyutlarının tamamen farklı olduğunun teyit edildiği, senetler üzerindeki yazı, rakam ve imzaların tümünün aynı çapta küre uçlu tükenmez kalem ile oluşturuldukları, yazı mürekkebinin yapısından senetlerin aynı zamanda aynı kalem ve aynı elle yazılı olduğu, mürekkepten kağıtta kalan organik çözücü miktarının sayısal değerleri dikkate alındığında senet üzerindeki mürekkebin 24 aydan daha eski bir tarihte yazılı veya atılı olduğu" tespit edildiği , mahkemece Sanık ...’ın, ...
 Gıda Şirketinin ortağı ve yetkili temsilcisiyken şirket hisselerini devrederek şirket temsilciliğinden 31.12.2009 tarihli protokol ve hisse devir sözleşmesiyle ayrıldığı ve şirketin bu tarih itibariyle kayıtlarında diğer sanık ...'e herhangi bir borcu gözükmediği halde, sanık ...'ın şirketi devralan kişilerle aralarındaki anlaşmazlıklar üzerine şirketi temsil yetkisi kalktıktan sonra sanık ... ile anlaşarak geçmişe yönelik olarak şirket yetkili temsilcisiymiş gibi şirket kaşesini kullanarak 01.10.2009 tanzim tarihli ve 01.10.2010, 01.11.2010, 01.12.2010, 01.01.2011 ödeme tarihli her biri 500.000 TL bedelli 4 adet senedi sahte olarak düzenleyerek sanık ...'e verdiği, sanık ...'in de suça konu 4 adet senedi 18.01.2013 tarihinde icra takibine koyarak kullandığı bu şekilde sanıkların fikir ve irade birliği içerisinde hareket ederek sahte senet düzenlemek suretiyle birlikte hareket ederek sahtecilik ve dolandırıcılık eylemlerini gerçekleştirdikleri, suçlarının sabit görüldüğü gerekçesiyle cezalandırılmalarına karar verildiği, kararın Yargıtay 11. Ceza Dairesi'nin 2022/9054 E., 2024/10941 K., sayılı 01.10.2024 tarihli kararı ile onanmak suretiyle kesinleştiği görülmüştür.
 Ceza yargılaması sonucu verilen kesinleşmiş mahkumiyet kararı gereğince dava konusu senetlerin sahte olduğu sabit olmuştur. Hükümsüzlük nedenine dayalı menfi tespit davalarında, uyuşmazlık doğrudan doğruya kambiyo senetleri hukukundan kaynaklanmaktadır. Bu davalarda, kural olarak, davacının iddiası çoğu kez tüm senet ilgililerine karşı öne sürülebilen mutlak def'ilere dayanmaktadır.
@@ -68,6 +76,8 @@ Gerek doktrinde ve gerekse uygulamada “imzanın sahte olması”, “senet met
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 14. Asliye Ticaret Mahkemesi'nin 16/01/2025 tarih ve 2014/366 E., 2025/21 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154342100)
 
 Dava , icra takibinden önce açılan menfi tespit istemine ilişkindir.
 
@@ -84,6 +94,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin isti
 
 ## İstanbul BAM 44. HD 2025/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160192000)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesin kararıyla; "Davacı her ne kadar aynı takip kapsamındaki haksız hacizler ve kendi tasarruflarının iptal edilmesi nedeniyle yapılan masraflar ve haksız haczin, kötüniyetli takibin kişilik haklarına saldırı boyutunda olması nedeniyle maddi ve manevi tazminat talebinde bulunsa da davalının yukarıda açıklanan gerekçeyle takipte haksızlığının, menfi tespitin davacı yanca ispatlanamadığı, tasarrufun iptalinin ayrı bir dava konusu oludğu, davacının yemin deliline de dava dilekçesinde dayanmadığı anlaşılmakla davanın tüm talepler yönünden reddine karar verilmiş, takip durdurulmadığından ve yasal şartları oluşmadığından davalının tazminat talebi reddedilmiş, aşağıdaki şekilde hüküm tesis edilmiştir" şeklindeki gerekçeleri ile, Davanın REDDİNE, Davalının yasal şartları oluşmayan tazminat talebinin reddine, şeklinde hüküm kurulmuştur.
 
 …
@@ -99,6 +111,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 37. HD 2025/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126678800)
+
 KARAR Dava,Menfi Tespit (Kambiyo Senetlerinden Kaynaklanan) talebine ilişkindir. İstanbul 4.Asliye Ticaret Mahkemesince,"...Uyuşmazlığa konu Menfi Tespit talebine bağlı borçların ise iflastan sonra olduğu, bu durumda Menfi Tespit davasına konu borç, iflastan önce doğmadığından, sırasına ve esasına itiraz edilebilecek, İİK'nın 235. maddesine dayalı kayıt kabul istemine konu olabilecek müflis borçlarından olmayıp, iflastan sonra doğan ve müflisin genel hükümlere göre sorumlu olduğu ve iflas masasının dağıttığı iflas (garame) hissesi oranında değil, tasfiyede bakiye kalırsa alacaklıya ödenecek olan genel nitelikli bir alacak niteliğindedir.
 Kamu düzenine aykırılık bulunup bulunmadığının ihtisas mahkemelerince değerlendirilmesinin daha uygun olacağı kanaati gerektiği ve dava konusu talebin iflas kararının tenfizi istemine ilişkin olması ve 5 Nisan 2018 tarih 30382 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren HSK Birinci Dairesinin 03/04/2018 tarih 538 sayılı kararı ile, iflas hukukuna ilişkin davalarda istanbul 1, 2 ve 3 numaralı Asliye Ticaret Mahkemeleri İhtisas Mahkemeleri olarak belirlendiğinden dosyanın uyuşmazlığın çözümünde görevli ihtisas mahkemeleri olan İstanbul 1, 2 ve 3 numaralı Asliye Ticaret mahkemeleri görevlidir ..." gerekçesiyle görevsizlik kararı verilmiştir.
 
@@ -109,6 +123,8 @@ olduğu yönünde İİK’da özel düzenleme yer almadığından, taraflar aras
 Asliye Ticaret Mahkemesinin 2014/167 Esas sayılı 02/09/2014 tarihli kararı ile iflasına karar verilmiş olup, davacı, davalı müflis ile hiçbir ticari ilişkisinin bulunmadığı, bu sebeple borçlu olmadığının tespiti talep etmektedir. Bu durumda talep alacağın masaya kaydedilmesine yönelik olmadığına göre, davanın kayıt kabul davası olarak kabulü mümkün değildir. Kayıt kabul niteliğinde olmayan talepler bakımından İİK'nın 235/1. maddesindeki kayıt kabul ve 154/3 maddesindeki iflas davaları gibi Ticaret Mahkemelerinin görevli olduğu yönünde İİK’da özel düzenleme yer almadığından, taraflar arasındaki işin niteliğine göre görevli mahkemenin belirlenmesi zorunludur. Davacının tacir sıfatını haiz olduğuna dair dosya kapsamında bir bilgi bulunmamaktadır.
 
 ## Adana BAM 9. HD 2025/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin, eşi ile adli bir olay yaşamış olup eşini öldürdüğü iddiasıyla yargılandığını, müvekkilinin, yaşadığı olay akabinde intihara teşebbüs ettiğini ve tüfekle kendisine ateş ettiğini, ölümcül yaralanma sebebi ile müvekkilin, aylarca polis nezaretinde yoğun bakımda ve önce ... Hastanesinde, oradan nakil ile ...
 
@@ -130,6 +146,8 @@ Adana 2.Asliye Ticaret Mahkemesi'nin 21/01/2022 Tarih ve 20120/799 E. ve 2022/80
 
 ## İzmir BAM 17. HD 2025/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133904400)
+
 Davacı tarafça; davaya konu İzmir 20.İcra Müdürlüğü'nün 2024/7312 Esas sayılı dosyasında 27/10/2021 - 19/06/2023 tarihleri arasını kapsayacak şekilde alacak kalemleri gösterilmek suretiyle ödeme emrinin düzenlendiği, oysa ki 27/10/2021 tarihinde davacı şirket hakkında Manisa Asliye Ticaret Mahkemesi'nin 2021/1055 Esasına kayıtlı dosya üzerinden konkordatonun tasdikine ilişkin dava açıldığı ve yapılan yargılama neticesinde 24/03/2023 tarih ve 2021/1055 Esas - 2023/184 Karar sayılı kararla davacı hakkında konkordatonun tasdikine karar verildiği, davacı şirkete kayyım olarak atanan yeminli mali müşavir ...'un mahkemeye ibraz ettiği 15/09/2023 tarihli raporunda konkordato davasının açıldığı 27/10/2021 tarihi ile raporun ibraz edildiği 15/09/2023 tarihleri arasında hastanenin tüm alacak ve borçlusunun çıkarıldığı, şirketin hem kayyum hem yasada yer alan yetkililer tarafından her ay denetlendiği, davaya konu icra takibinin konusunu oluşturan alacak kalemlerinin mahkeme ve kayyım raporlarında yer almadığı, bu şekilde davacı şirket ticari defterlerinde yer almayan asılsız ve dayanaksız alacak kalemleri oluşturulmak suretiyle davaya konu icra takibinin başlatıldığından iş bu menfi tespit
 davasının açılma gereğinin doğduğu belirtilerek İİK 72/3.maddesi gereğince, davacı borçlu tarafından icra takibine konu tüm borcun depo edilip ve bunun üzerine alacağın %15'inden az olmayacak bir teminatta yatırılmak kaydıyla icra takibi durdurulabileceğinden davaya konu icra takibinin bu şartlar altında ihtiyati tedbir yoluyla durdurulmasına karar verilmesini talep edilmiştir.
 
@@ -138,6 +156,8 @@ davasının açılma gereğinin doğduğu belirtilerek İİK 72/3.maddesi gereğ
 İzmir 2. Asliye Ticaret Mahkemesi'nin 2025/34 Esas sayılı 15/01/2025 tarihli ARA KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138279200)
 
 Şti.tarafından borçlu sıfatıyla, asıl davalı ... tarafından müşterek borçlu, müteselsil kefil sıfatıyla imzaladığı, davacıların murisinin alacaklı sıfatıyla imzaladığı, sözleşmenin konusunun ... sayılı ve ... sayılı dosyalarına konu 1.270.000 DM (648.000 EURO) borcun tasfiyesi olduğu, davalıların bu borç karşılığında açtıkları menfi tespit davasından feragat edecekleri, sözleşmede yazılı bir kısım taşınmazları ise borca karşılık davacıların murisi alacaklıya devretmeyi üstlendikleri görülmektedir.Asıl ve birleşen davacı tarafından daha önce 06.04.2011 tarihinde, 12.06.2003 tarihli sözleşme uyarınca 25.04.2001 tarihinde ödenmesi gereken 1.000.000 DM'lik miktar ile 01.06.2001 tarihinde ödenmesi gereken 270.000 DM'lik toplam 1.270.000 DM (648.000 EURO ) alacağın ödenmemesi üzerine bu alacağın tahsili için açtığı davada İstanbul Anadolu 3.Asliye Ticaret Mahkemesinin (Kadıköy 3.Asliye Ticaret Mahkemesi) 27.06.2012 tarih ve 2011/301 Esas, 2012/731 Karar sayılı kararı ile davanın kabulü ile 648.000 EURO'nun tahsiline karar verilmiş, karar Yargıtay incelemesinden geçerek, 03.05.2016 tarihinde kesinleşmiştir.Somut olayda ise asıl ve birleşen davada davacı vekili 06.09.2018 tarihli
 dilekçesinde; asıl dosyada 01.04.2001 tarihli sözleşmede ödenmesi kararlaştırılan 270.000 Alman markı bedelli yedinci taksit, birleşen dosyada ise 270.000 Alman markı bedelli onuncu taksit alacağının dava konusu edildiğini, bonoların Almanya'daki davacıda olması sebebiyle senetler üzerinden değil asıl borç ilişkisini düzenleyen sözleşme üzerinden dava açıldığını beyan etmiştir. Bu tespit ve bilgiler ışığında istinaf sebeplerinin incelenmesinde;Zamanaşımı borcu sona erdirmeyip borçluya bir def'i hakkı verir. TBK'nın 161. maddesi uyarınca zamanaşımı def'i ileri sürülmedikçe hakim tarafından kendiliğinden göz önüne alınmaz. Zamanaşımı def'inin davaya cevap süresi içinde ileri sürülmesi gerekli olup bu süreden sonra ileri sürülmesi savunmanın genişletilmesi yasağına aykırı olacaktır (M. Kemal Oğuzman, M.

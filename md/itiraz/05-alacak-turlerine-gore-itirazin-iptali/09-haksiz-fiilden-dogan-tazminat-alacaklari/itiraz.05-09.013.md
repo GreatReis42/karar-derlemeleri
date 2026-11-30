@@ -22,10 +22,12 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183740300)
+
 …
 
 :Dava; davacı tarafından emtia nakliyat sigorta poliçesi ile sigortalanan ve davalı tarafından taşınan emtianın, trafik kazasında hasarlanması sonucunda sigortalı satıcıya ödenen hasar bedelinin, davalıdan rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. İlk derece mahkemesince davanın reddine karar verilmiş, karara karşı davacı vekilince istinaf yasa yoluna başvurulmuşturDavacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul Anadolu 20. İcra Müdürlüğünün ... Esas sayılı takip dosyasında, "TTK 1472.maddesi uyarınca rücuen tazminat " sebebine dayalı olarak 17.880,63TL alacağın tahsili istemiyle 10.12.2019 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Somut olayda; dava dışı satıcı ... Boya San. ve Tic.
-A.Ş. adına 26.01.2019-30.12.2019 tarihlerini kapsayan 16.01.2019 tanzim tarihli Nakliyat Abonman Sözleşmesi tahtında 08.02.2019 tarihli Emtia Nakliyat Sigorta Poliçesi ile 08.02.2019 tarihinde 08 K 6590 / 08 K 7549 plakalı araç ile taşınan 26.000 kg brüt ağırlığındaki boya, vernik, polyester türü emtianın Eskişehir/Türkiye’den Azerbaycan’a taşınması sırasında meydana gelecek rizikolara karşı teminat sağlandığı, dava dışı sigortalı satıcı ... Boya San. ve Tic. A.Ş. tarafından Azerbaycan'da bulunan ... ... ...
+A.Ş. adına 26.01.2019-30.12.2019 tarihlerini kapsayan 16.01.2019 tanzim tarihli Nakliyat Abonman Sözleşmesi tahtında 08.02.2019 tarihli Emtia Nakliyat Sigorta Poliçesi ile 08.02.2019 tarihinde ... / ... plakalı araç ile taşınan 26.000 kg brüt ağırlığındaki boya, vernik, polyester türü emtianın Eskişehir/Türkiye’den Azerbaycan’a taşınması sırasında meydana gelecek rizikolara karşı teminat sağlandığı, dava dışı sigortalı satıcı ... Boya San. ve Tic. A.Ş. tarafından Azerbaycan'da bulunan ... ... ...
 Oğlu'na satışı yapılan emtianın, taşıyıcı olan davalı tarafından taşınması sırasında Azerbaycan'da yaşanılan 13.02.2019 tarihli trafik kazası sonucunda hasara uğradığının iddia edildiği, emtia nakliyat sigorta poliçesini tanzim eden davacı tarafından tespit edilen 17.880,63 TL hasar bedelinin, 08.05.2019 tarihinde sigortalıya ödendiği, davacının ödediği hasar bedelinin tahsili istemiyle davalı şirket aleyhine başlatılan ilamsız icra takibine itirazı nedeniyle 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67.maddesi uyarınca itirazın iptaline karar verilmesi istemiyle bu davanın açıldığı anlaşılmaktadır.Davaya konu taşıma, emtianın Eskişehir'den Azerbaycan'a taşınmasına ilişkin olup, Türkiye ile Azerbaycan ülkeleri arasındaki taşıma sözleşmesi ... hükümlerine tabidir. Uyuşmazlığın çözümünde taşıyıcının sorumluğu yönünden ...
 
 Konvansiyon hükümlerinin, sigorta hukukundan kaynaklanan halefiyet ve rücu konularında TTK hükümlerinin esas alınması gereklidir. ...'nin 31. maddesinde "Bu Sözleşmeye göre yapılan taşımalardan ortaya çıkan davalarda davacı, taraflar arasında anlaşma ile belirlenmiş, akit taraf mahkemelerinde dava açılabilir. Ayrıca şu ülke mahkemelerinde de dava açılabilir.a) Davalının mutaden ikamet ettiği veya taşıma mukavelesinin akdedildiği esas iş yerinin veya şubesinin veyahut da acentasının bulunduğu yerlerde, b) Taşımacının yükü aldığı veya teslim yeri olarak gösterilen yerlerde ve başka mahkemelerde dava açılamaz." hükmü mevcuttur.Türk Ticaret Kanunu'nun (TTK) 1472. maddesi uyarınca; sigortacının, sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için, sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir. Sigortacı; ancak, sigortalısının meydana gelen zarardan dolayı üçüncü kişilere karşı dava hakkı varsa bu hakka, ödediği bedel oranında halef olacaktır. Anılan maddede düzenlenen halefiyet yasal, sınırlı ve cüzi halefiyet niteliğindedir.
@@ -90,6 +92,8 @@ Davalı ... Emlak Tur. ve Tic. Ltd. Şti. vekilinin ilk derece mahkemesi kararı
 
 ## İstanbul BAM 8. HD 2025/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140243300)
+
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle davacıya ait aracın Alman plakalı bulunduğu, davacının Almanya'da ikamet ettiği, tatil amacıyla geldiği Türkiye'de meydana gelen kazada aracının hasarlandığının anlaşılmış olmasına, bu nedenle davacının ikametgahı olan ülkedeki koşullara ve bu ülkenin para birimi gözetilerek yapılan hasar tespitine dayanılarak uğradığı zararın karşılanmasını istemesinde bir isabetsizlik bulunmamasına, yani davacının yaşadığı ülke koşullarına göre oluşan zararının tazminini talep etmesinde herhangi bir yasal engel olmamasına, kaldı ki davacının yabancı para cinsinden ve yaşadığı ülke koşullarına göre uğradığı zarar miktarının (KDV dahil 2.704,29-euro) kadri maruf olduğunun dosyaya oluşa uygun, denetlenebilir gerekçeler içeren 06/01/2021 günlü bilirkişi raporuyla da doğrulanmış bulunmasına, tüm bunlardan ayrı, 2918 sayılı Karayolları Trafik Kanunu'nun 97.madde hükmü uyarınca dava şartı haline getirilen sigorta şirketine yazılı başvuru zorunluluğunun somut olayda gerçekleşmesi ve bu başvuru üzerine davalı sigorta şirketi tarafından davacıya bir miktar ödeme yapılmış
 bulunması karşısında mahkemece başvuru dava koşulunun yerine getirildiğinin kabul edilmesinde de bir yanılgı tespit edilememesine göre; davalı vekilinin açıklanan bu hususları amaçlayan istinaf başvurusunun reddine karar vermek gerekmiştir. 2-Davacı vekilinin ret vekalet ücretinin fazla hesaplandığına yönelik istinaf itirazı incelendiğinde; Dava, maddi hasarlı trafik kazası sonucu meydana gelen zararın tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkin olup; itirazın iptali davaları takibe sıkı sıkıya bağlı davalardandır. Takip konusu toplam tazminat alacağının, 18.054,25-TL bulunduğu ve davanın da bu miktar üzerinden açıldığı sabittir. Mahkemece yapılan yargılama neticesinde davanın kısmen kabulüne ve kısmen reddine karar verilerek, duran takibin 14.791,26-TL üzerinden yasal faiziyle devamına karar verilmiştir.
 
@@ -102,6 +106,8 @@ ve 2020/184 Esas 2021/90 Karar sayılı kararına karşı davacı vekili tarafı
 
 ## İstanbul BAM 12. HD 2024/1273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069832300)
+
 Bu dava durumuna göre, 6098 sayılı TBK'nın 49. madde hükmündeki haksız fiilden doğan genel hükümlere veya şirketler hukukundaki özel hükümlere (TTK 553-556 maddeler) dayanabilir. Buna göre şirket alacaklılarının özellikli olarak kendilerini doğrudan zarara uğratan organ şahıslara karşı sadece hukuka aykırılığa dayanarak dava açılabileceği kuralında hiçbir değişiklik sözkonusu değildir (...).TTK'nın 369. maddesine göre ise; yönetim kurulu üyeleri ve yönetimle görevli üçüncü kişiler, görevlerini tedbirli bir yöneticinin özeniyle yerine getirmek ve şirketin menfaatlerini dürüstlük kurallarına uyarak gözetmek yükümlülüğü altındadırlar.... şirketinin 08.11.2012 tarihli ticaret sicil gazetesinde yayımlanan genel kurul kararına göre davalı ... AŞ ile ... AŞ ve ...
 AŞ'nin 3 yıllığına yönetim kurulu üyesi olarak seçildikleri, 05.08.2015 tarihli genel kurul kararı ile yönetim kurulu üyesi şirketinin ... tarafından devralınması nedeniyle yerine ... şirketinin yönetim kurlu üyesi olarak seçildiği, 07.12.2016 tarihli genel kurul kararı ile yönetim kurulu üye sayısı bir olarak belirlenerek...şirketinin yönetim kurulu üyesi olarak seçildiği, 15.01.2018 tarihli genel kurul kararı ile de ...ulu üyesi olarak seçilmesine karar verildiği, 12.06.2015 tarihinde ...şirketinin birleşme yoluyla .. şirketi tarafından devralındığı, 02.02.2018 tarihinde ...ve ... şirketlerinin de birleşme yoluyla ... tarafından devralındığı, davacı ile dava dışı ...şirketi arasındaki sözleşme ilişkisi kapsamında davacı tarafından ..'a verilen teminat mektubunun, yükümlülüklerini yerine getirmediği gerekçesiyle ... tarafından 23.12.2012 tarihinde nakde çevrildiği, davacı tarafça mektup bedelinin tahsili için... aleyhine İstanbul Anadolu... İcra Dairesinin ... esas sayılı dosyası ile takip başlatıldığı, ...'un ödeme emrine itirazı üzerine davacı tarafından itirazın iptali istemiyle Anadolu 3.
 ATMnin 2014/579 esas sayılı dosyası ile dava açıldığı, mahkemece yapılan yargılama sonucunda ...'un teminat mektubunu nakde çevirmesinin haksız olduğu gerekçesiyle davanın kısmen kabulüne karar verildiği ve kararın kesinleştiği, ancak alacağın tahsil edilemediği anlaşılmaktadır.
@@ -111,6 +117,8 @@ ATMnin 2014/579 esas sayılı dosyası ile dava açıldığı, mahkemece yapıla
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar ...AŞ ile ... vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012906900)
 
 Davalı, davaya karşı cevap dilekçesi vermemiştir.
 
@@ -128,6 +136,8 @@ Somut olay yukarıda açıklanan Kanun hükümleri ve ilkeler doğrultusunda de�
 
 ## Ankara BAM 21. HD 2023/1507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972142800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketinin kasko sigortalısı ... plakalı araç park halinde iken davalı ...'nun maliki diğer davalının ise sürücüsü olduğu, ... plakalı aracın çarpması neticesinde hasara uğradığını, müvekkilinin bu hasarı tazmin ettiğini, akabinde davalılar aleyhine icra takibine geçildiğini, davalıların takibe haksız olarak itiraz ettiğini iddia ederek itirazın iptali ile %20'den az olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -143,6 +153,8 @@ Mahkemece, olay tarihinde davalı sürücü ...'ün 23/05/2019 günü saat 14.50
 Ankara 15. İcra Müdürlüğünün 2020/4845 esas sayılı dosyasının incelenmesinde; davacı tarafından davalılara karşı 23/05/2019 tarihli trafik kazası nedeniyle sigortalısına ödenen bedelin rücuen tahsili amacıyla toplam 10.348,69 TL üzerinden ilamsız icra takibi başlatıldığı, takibin davalıların süresinde itirazı üzerine durduğu, eldeki itirazın iptali davasının İİK.nun 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde açıldığı görülmüştür.
 
 ## Adana BAM 5. HD 2023/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853182300)
 
 İlk derece mahkemesince; "Davanın kısmen kabul, kısmen reddi ile; davalı borçlunun Mersin 6. İcra Müdürlüğünün 2016/...
 
@@ -162,6 +174,8 @@ Asıl alacak yönünden icra takip dosyasına herhangi bir itiraz yapılmadığ�
 açıklandığı üzere yine değişen oranlarda asıl alacağa avans faizi uygulanması gerektiği, alacağın niteliği gereği haksız fiilden kaynaklanıp varlığının belirlenmesi yargılamayı gerektirir nitelikte ve likit olmadığından icra inkar tazminat talebinin reddi gerektiği, davacı tarafından dava dilekçesinde gösterilen 15.745,17 TL'den itirazın iptali davasına konu yapılabilecek 1.409,34 TL'nin dışında kalan 14.335,83 TL yönünden itirazın iptali davası açmakta hukuki yararı bulunmadığından bu miktar için davanın hukuki yarar yokluğundan usulden reddine, 1.409,34 TL yönünden ise ispatlanamayan 281,06 TL'lik kısmı yönüyle ise davanın esastan reddine karar verilmesi gerektiği kanaatine varılmakla; her iki tarafın istinaf başvurularının kabulü ile ilk derece mahkemesi kararının kaldırılarak toplanan delillere göre yeniden yargılama yapılmasına da gerek görülmediğinden yeniden esas hakkında HMK. 353/1-b-2 maddesi uyarınca davanın kısmen kabulüne dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2023/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878391800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...İstanbul ... İcra Müdürlüğü'nün ...
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2023/1268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974480300)
+
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin müvekkili aleyhine kefaletten kaynaklı alacağın tahsili için ... 2. İcra müdürlüğünün 2015/...
 
 …
@@ -33,20 +35,28 @@ Davalı vekili cevap dilekçesinde özetle; ...'ın müvekkili kooperatiften 07/
 
 ## İstanbul BAM 44. HD 2023/1103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943744100)
+
 GEREKÇE; Menfi tespit davasında ilk derece mahkemesince davanın kabulüne karar verilmiş, davacı vekili mahkeme kararının, arabuluculuk ücretinin davacıdan tahsiline ilişkin kısmı yönünden istinaf başvurusunda bulunmuştur. İlk derece mahkemesince 17/07/2023 tarihli ek kararla mahkeme kararının kesin olduğu gerekçesiyle, istinaf başvurusunun reddine karar verilmiştir. 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 341/2 maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanun'un 41. Maddesiyle HMK'ya eklenen Ek-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında 2023 yılı için 17.830,00 TL olduğundan, dava değerinin kesinlik sınırının altında kaldığı anlaşılmıştır. İstinafa konu uyuşmazlıkta dava değerinin 960,00 TL olduğu, istinaf başvurusuna konu edilen arabuluculuk ücretine ilişkin kısım yönünden de kararın kesin nitelikte olduğu anlaşılmakla ilk derece mahkemesinin, istinaf başvurusunun reddine ilişkin, ek kararının usul ve yasaya uygun olduğu kanaatiyle, davacı vekilinin ek karara yönelik istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 2. Asliye Ticaret Mahkemesi'nin 17/07/2023 tarih ve 2022/157 E., 2023/438 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939602800)
+
 GEREKÇE; İtirazın iptali davasında ilk derece mahkemesince davanın reddine karar verildiği, davacı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır.İstanbul .... İcra Müdürlüğü’nün ... E. sayılı dosyasının incelenmesinde; davalı alacaklı tarafça, davacı borçlu aleyhine 05/06/2020 tarihli sanal pos kullanım sözleşmesinden kaynaklanan harcama itirazı alacağı açıklamasıyla, 15.564,97 TL alacağın tahsili talebiyle ilamsız takip başlattığı, menfi tespit davasının bu miktar üzerinden harç yatırılarak açıldığı anlaşılmıştır.6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 341/2 maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanun'un 41. Maddesiyle HMK'ya eklenen Ek-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında karar tarihi olan 2023 yılı için 17.830,00 TL olduğundan, dava değerinin kesinlik sınırının altında kaldığı anlaşılmıştır. İstinafa konu edilen miktarın 15.564,97 TL olması nedeniyle 30/05/2023 tarihli mahkeme kararı kesin niteliktedir.
 Kesin olan kararların istinaf istemleri haöççkkında mahkemece bir karar verilebileceği gibi HMK'nun 352.maddesi uyarınca Bölge Adliye Mahkemesi tarafından da istinaf isteminin reddine karar verilebileceğinden, davacı vekilinin istinaf başvurusunun usulden reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2023/928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933716500)
+
 GEREKÇE; İİK 89. Madde gereğince üçüncü şahıs tarafından açılan menfi tespit davasında, ilk derece mahkemesince davanın kabulüne karar verildiği, davalı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır. Davacı vekilinin haciz ihbarnamelerine konu 3.032,81 TL alacak yönünden menfi tespit talebinde bulunduğu ve bu miktar üzerinden nispi harcın yatırılarak dava açıldığı anlaşılmıştır. 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 341/2 maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanun'un 41. Maddesiyle HMK'ya eklenen Ek-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında 2023 yılı için 17.830,00 TL olduğundan, dava değerinin kesinlik sınırının altında kaldığı anlaşılmıştır. İstinafa konu edilen miktarın 3.032,81 TL olması nedeniyle 03/04/2023 tarihli mahkeme kararı ve ek kararı kesin niteliktedir. Kesin olan kararların istinaf istemleri hakkında mahkemece bir karar verilebileceği gibi HMK'nun 352.maddesi uyarınca Bölge Adliye Mahkemesi tarafından da istinaf isteminin reddine karar verilebileceğinden, davalı vekilinin istinaf başvurusunun usulden reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2023/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888627500)
 
 Ancak bu sürenin işleyebilmesi için davacı tarafın verdiğini geri istemeye hakkı olduğunu öğrenmiş olması gerekir. Bu durumda zamanaşımı, davacının dava açmaya hakkı olduğunu öğrendiği tarihten itibaren başlar. Somut olayda; davacı, davalı tarafından icra takibine konu edilen alacak istemine ilişkin olarak açmış olduğu menfi tespit davasında takip konusu borçtan sorumlu olmadığının tespitine karar verildiğini; bu hüküm ile davalıya yapılan ödemelerin yersiz ve haksız olduğunun belirlenmiş olduğunu ve bu ödemelerin iadesi gerektiğini belirterek iş bu davayı açmıştır. Buna göre davacının, dava açmaya hakkı olduğunu, imzanın şirket yetkilisine ait olmadığını kesin olarak öğrendiği tarihten itibaren işlemeye başlayacağı açıktır. Bahsi geçen imzanın davacıya ait olmadığı, açılan davada alınan bilirkişi raporu ile kesin olarak öğrenildiğinden dava konusu uyuşmazlık bakımından yasada öngörülen iki yıllık zamanaşımı süresi dolmamış, talep zamanaşımına uğramamıştır.
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -54,6 +64,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hu
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 29/12/2022 tarih ve 2015/450 E., 2022/1140 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781629400)
 
 Yerel Mahkeme, dosyaya sundukları delilleri celp etmeden ve bu kapsamda inceleme ve araştırmada bulunmadan hüküm tesis etmiş olup, bu haliyle yargılama eksik incelemeyle oluşturulduğunu, 2- Tüm bunların ötesinde, yerel mahkemenin yargılama giderleri ve de vekalet ücreti bakımından müvekkili aleyhine karar tesis etmesi ve müvekkilinin sorumluluğuna karar vermesinin de hukuken hatalı olduğunu, 3- Ayrıca iş bu dava her ne kadar icra takip dosyasının kambiyo senedinden kaynaklanması gerekçe gösterilerek, Asliye Ticaret Mahkemesinde açılmış ise de, davanın hukuki temeli mirasın reddine dayandığını, neticesinde bu davayı genel bir menfi tespit davası olarak görmenin ve değerlendirmenin mümkün olmadığını, davanın hukuki ana temeli mirasın reddine dayandığından bu türden davalarda ise yargılama giderlerine ve de vekalet ücretine hükmedilmeyeceği yerleşik Yargıtay kararlarında da belirtildiğinden, yerel mahkeme kararının bu yönüyle hatalı olduğunu,belirterek yukarıda arz ve izah edilen sebepler ve re'sen dikkate alınacak hususlar karşısında yerel mahkemenin anılan kararının istinaf incelemesi neticesinde kaldırılmasına, davanın reddine, bu talebinin kabul edilmemesi halinde ise, müvekkili
 aleyhine yargılama giderleri ve de vekalet ücreti hükmedilmemesine dair karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, İİK 72. maddesi gereğince açılan menfi tespit davasıdır.

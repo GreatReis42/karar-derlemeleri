@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2014/12418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520315100)
+
 Dava, itirazın iptali ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda (1) nolu bentte yazılı nedenlerle davalının tahliyeye yön
 
 ## Yargıtay 6. HD 2014/12159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97451900)
+
 Dava, davacı alacaklının kira alacağının tahsili için tahliye talepli olarak başlattığı icra takibine davalı borçlunun itirazı üzerine davacının icra mahkemesine başvurarak itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -46,6 +50,8 @@ Davalı kiraya verenin edimlerini yerine getirmediğinden dolayı sözleşmeyi f
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/10970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97379700)
 
 Dava, kira bedelinin tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -60,6 +66,8 @@ SONUÇ: Yukarıda 2 ve 3 nolu bentlerde yazılı nedenlerle temyiz itirazların�
 
 ## Yargıtay 6. HD 2014/9807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97200600)
+
 İcra takibinde ve davada dayanılan ve hükme esas alınan 01.01.2008 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme konusu kiralananda daha önce dava dışı Astaş Çelik Kapı San. ve Tic.Ltd.Şti. davacı E.. O.. ile akdettiği 22.07.2005 başlangıç, Ekim 2009 bitim tarihli kira sözleşmesi ile kiracı olarak bulunmaktadır. Bu nedenle taraflar arasında tanzim edilen kira sözleşmesinin özel şartlar bölümü 6. maddesinde, kiraya verenin 2007 yılında kiralanan yerde görev yapan lokal işleticisine yerin kısmen kiralanmasına işbu sözleşme ile birlikte yazılı izin vermiş sayılacağı düzenlenmiştir. Yine sözleşmenin özel şartlar bölümü 15. maddesinde, kiracının üç ay önceden bir takvim ayının sonuna gelecek şekilde yazılı olarak ihbar ederek, kira süresi ile bağlı olmaksızın ve kira döneminin sona ermesini beklemeksizin tek taraflı olarak kira sözleşmesini feshedebileceği kararlaştırılmıştır. Kiracı davalının taşınmazın tahliye edileceğini 28.01.2011 tarihli yazı ile bildirip kiralanan anahtarını 26.05.2011 tarihinde teslim etmesinden sonra, davacı tarafından davalı hakkında 23.01.2012 tarihinde İzmir 11.
 İcra Müdürlüğü'nün 2012 / 897 sayılı dosyasında başlatılan icra takibi ile aylık 3.800 TL'den Mayıs- Aralık 2011 arası aylar kirasının tahsili istenmiştir. Davalı kiracının takibe yasal süresi içinde itiraz etmesi üzerine de, 13.02.2012 tarihinde işbu itirazın iptali davası açılmıştır. Açıklandığı üzere taraflar arasında yazılı bir kira sözleşmesi var olup, yapılan icra takibinde de, sözleşmeye dayalı olarak ödenmediği iddia edilen aylar kirası istenmiştir. İtirazın iptali davasının temel dayanağını borçlu hakkında yapılan icra takibi oluşturur. Söz konusu icra takibinin konusu da kira alacaklarıdır. Davacının takipte haksız işgalden kaynaklanan bir tazminat talebi bulunmamaktadır. Bu durumda 6100 Sayılı HMK.'nun 4 / 1-a maddesi gereğince kira alacağına ilişkin itirazın iptali davasına bakma görevi sulh hukuk mahkemesinin görevine girmektedir. Diğer yandan icra takibi bir bütün olup, takipte başka bir tür alacak istenmemektedir. Bu durumda mahkemenin davayı kira alacağına yönelik icra takibine yapılan itirazın iptali davası olarak değerlendirip incelemesi gerekir.
 Uyuşmazlık kira alacağına ilişkin olduğundan, kiralananın tahliye edilmiş olması mahkemenin görevinin belirlenmesi yönünden sonuca etkili değildir. Bu durumda mahkemenin işbu davayı alacağın bir kısmının kira dönemi içinde kaldığı gerekçesi ile daha önce tefrik ederek başka bir esasa kaydettiği dava dosyası ile birleştirip, davayı bir bütün olarak inceleyerek sonucuna göre bir karar vermesi yönünden hükmün bozulması gerekmiştir.
@@ -67,6 +75,8 @@ Uyuşmazlık kira alacağına ilişkin olduğundan, kiralananın tahliye edilmi�
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/8458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97388400)
 
 Davacı alacaklı tarafından 13/01/2014 tarihinde tahliye istekli olarak başlatılan icra takibi ile aylık 20.02.2012-15.02.2013 dönemi kira bedeli 17.500 USD ve 15.02.2013-15.02.2014 dönemi kira bedeli 17.500 USD olmak üzere toplam toplam 35.000 USD karşılığı 75.950 TL 'nin tahsili istenmiştir. Davalı kiracı ödeme emrinin tebliği üzerine süresinde icra müdürlüğüne verdiği dilekçe ile borca itiraz etmiştir. Bu durumda davacının seçimlik hakkı bulunmaktadır. İsterse İİK.nun 269/3 maddesi gereğince altı ay içerisinde icra mahkemesinden itirazın kaldırılmasını, isterse İİK.nun 67.maddesi uyarınca 1 yıl içerisinde Sulh Hukuk Mahkemesinden itirazın iptalini isteyebilir. HMK.nun 4.maddesi ile Sulh Hukuk Mahkemesinin görev alanı tanımlanırken 4/a fıkrası ile İİK.na göre ilamsız icra yönünden tahliyeye ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davalara Sulh Hukuk Mahkemesi tarafından bakılacağı belirtilmektedir.
 Bu düzenlemeye göre de İİK.nun 269 ve devamı maddeleri gereğince icra mahkemesinde açılacak davalar istisna olarak gösterilmiş, bunun dışındaki kira sözleşmesinden kaynaklanan davalar yönünden Sulh Hukuk Mahkemesinin görevli olduğu düzenlenmiştir.
@@ -76,6 +86,8 @@ Bu düzenlemeye göre de İİK.nun 269 ve devamı maddeleri gereğince icra mahk
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/8382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97438100)
 
 Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
 
@@ -88,6 +100,8 @@ SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle davacının temyiz itiraz
 
 ## Yargıtay 6. HD 2014/7948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97603200)
+
 İcra takibinde ve davada dayanılan ve hükme esas alınan 30.08.2003 başlangıç tarihli ve dört yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile A... Han No: 279-281'de bulunan giriş kat dükkanın 1 / 2 payı taşınmazın paydaşlarından F.. R.. Adlığ tarafından aylık net 4.000 Dolar bedelle kiralanmıştır. Sözleşmenin özel şartlar bölümü 8. maddesinde, aylık kira bedelinin 4.000 Dolar olarak belirlendiği, kiraya veren bu bedelin 2.000 Dolarlık kısmını iktisap edeceği, çünkü kiraya verenin paylı mülkiyetin 1 / 2 nispetinde müşterek malik olduğu, özel 9. maddesinde de, kiralanan gayrimenkulün müşterek mülkiyet olup paydaşlarının F.. R.. A.. ve M.. G.. A.. olduğu, bu şahısların gayrimenkul üzerinde ayrı ayrı tasarruf etme hakkına sahip bulundukları gibi, kiracıya karşı hak ve borçlarının da münferit olduğu, ayrı ayrı tasarrufları ve hukuki işlemlerinin birbirlerini bağlamayacağı düzenlenmiştir. Bu şartlar geçerli olup tarafları bağlar. Davacı ise sözleşme konusu Şişli .. ada .. parsel No'lu taşınmazda bulunan zemin kat 1 bağımsız bölüm No'lu asma katlı mağazanın tamamını 10.04.2006 tarihinde F.. R.. A.. ve M.. G.. A..'dan satın almıştır.
 Peşi sıra da Şişli 4. İcra Müdürlüğü'nün 2006 / 24755 sayılı dosyasında 05.10.2006 tarihinde davalı aleyhine başlattığı icra takibi ile, ibraname gereği aylık 4.000 Dolar kira parasının 1 / 2'sinin önceki maliklerinden birine peşin ödenmesi nedeniyle aylık 2.000 Dolardan Mayıs- Ekim 2006 arası aylar kirasının tahsilini istemiştir. Bunun dışında davacı tarafından Şişli 4. İcra Müdürlüğü'nün 2008 / 5407 sayılı dosyası ile de, yine aylık 2.000 Dolardan Mayıs 2006- Ağustos 2007 arası aylar kirasının tahsilini talep etmiştir. Takiplere itiraz eden davalı takip konusu yapılan aylar kirasının önceki malik F.. R.. A.'a ödendiğini, bu aylara ilişkin kira borcunun bulunmadığını beyan etmiştir. İtiraz üzerine açılan davada ise, kiraya veren F.. R.. A..tarafından düzenlenen 09.04.2004 tarihli bir ibraname sunmuştur. Söz konusu ibraname ile adı geçen kiraya veren dört yıl süreli kira sözleşmesi gereğince aylık 4.000 Dolardan 1 / 2 payına düşen 96.000 Doların ödendiğini, 30.08.2007 tarihine kadar kira alacağının bulunmadığını kabul ve beyan etmiştir.
 Yargılama sırasında davacı vekili de, 31.01.2011 tarihli ıslah dilekçesi ile itirazın iptali olarak açılan davalarını Mayıs 2006- Ağustos 2007 arası aylar kirası 50.000 TL'nin tahsili olarak ıslah ettiklerini bildirmiştir. Usul kuralları gereği davada istek sonucunun değiştirilmesi mümkün olup, yapılan ıslah geçerlidir. Diğer yandan davalı yanın sunmuş olduğu önceki malik kiraya verenin imzasını ve takip ve dava konusu edilen kira döneminde kendi payına düşen kira paralarının ödendiği beyanını içeren ibraname de geçerlidir. Bununla birlikte davada dayanılan ve satın alma sonucu davacının halefi haline geldiği kira sözleşmesinde taşınmazın 1 / 2 payının kiralandığı, aylık kira parasının 4.000 Dolar olduğu ve kiraya veren F.. R.. A.. 'ın payına aylık 2.000 Dolar kira parası düştüğü, kiraya veren ile diğer 1 / 2 pay maliki M....'ın taşınmaz üzerinde ayrı ayrı tasarruf etme hakkına sahip olduğu, paydaşların kiracıya karşı hak ve borçlarının münferit olduğu düzenlenmiştir. Bu durumda sözleşme gereği aylık kira parası 4.000 Dolar olup, davacı da, taşınmazın tamamını her iki paydaştan satın almakla kira parasının tamamını talep etmek hakkına sahip olmuştur.
@@ -96,6 +110,8 @@ Nitekim yapmış olduğu yukarıda belirtilen ilk icra takibi ile de, ibraname i
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/7649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97392300)
 
 Dava, kiracı tarafından açılan , davalı tarafından yapılan takipler ve açılan davalar nedeniyle fazla tahsil edilen kira ve buna bağlı olarak icra inkar tazminatı, avukatlık ücreti, faiz, harç ve yargılama giderlerinin tahsili için yapılan takibe vaki itirazın iptali ve %40 icra inkar tazminatına hükmedilmesi istemine ilişkindir.
 
@@ -114,6 +130,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2014/7493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97324700)
+
 Dava, kira alacağının tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -130,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz itirazlarının kabulü ile hükmü
 
 ## Yargıtay 6. HD 2014/7329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97304100)
+
 Dava, kira parasının tahsiline yönelik icra takibine yapılan itirazın iptali, icra inkar tazminatının tahsili istemine ilişkindir.
 
 …
@@ -144,6 +164,8 @@ Kira ilişkisine ilişkin yazılı devir sözleşmesi yapılmadığı gibi devra
 SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/4164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97230400)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
@@ -162,6 +184,8 @@ SONUÇ:Yukarıda ( 2 ) No'lu bentte yazılı nedenlerle davacı vekilinin temyiz
 
 ## Yargıtay 6. HD 2014/3689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97350100)
+
 Dava, kira alacağının tahsiline yönelik icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -177,6 +201,8 @@ SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle temyiz itirazlarının 
 
 ## Yargıtay 6. HD 2014/3337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97315900)
+
 Dava, kira parasının tahsiline yönelik icra takibine yapılan itirazın iptali ve icra inkar tazminatına ilişkindir.
 
 …
@@ -189,6 +215,8 @@ Bu durumda davalı vekili duruşmadaki beyanında yemin teklif hakkını kullanm
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/2479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97207400)
 
 Dava, kira borcunun ve cezai şartın tahsili için yapılan icra takibine vaki itirazın iptali ve % 40 dan aşağı olmamak üzere inkar tazminatına hükmedilmesi istemine ilişkin olup, birleşen dava ise; kiracı tarafından açılan kiralayanın sözleşmeden kaynaklanan yükümlülüklerini yerine getirmemesi nedeniyle taşınmazı erken tahliyesi sebebiyle uğradığı zararın tazmini istemine ilişkindir.
 

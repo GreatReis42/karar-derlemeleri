@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/5530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063261400)
+
 Davalı tarafından davaya cevap verilmediği anlaşılmıştır.
 
 …
@@ -34,6 +36,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062650400)
 
 Davalı vekili cevap dilekçesinde; öncelikle davacının eksik harcı tamamlamaması nedeniyle, davanın reddine karar verilmesi gerektiğini, iddiaların hukuki mahiyet taşımayan ve kurgudan ibaret iddialar olduğunu, esasen davacı ve eşinin, müvekkilinin alacaklarının tahsilini engellemek amacıyla, başkaca hukuki yollara da başvurduğunu ve her seferinde farklı farklı kurgular ve asılsız iddialarla yargı makamlarını meşgul ettiklerini, bu sefer ise, davacı tarafın savunma sınırlarını aşarak ve cezai açıdan müvekkiline hakaret ve iftira niteliğinde asılsız iddialarda bulunduğunu, iddiaları kesinlikle kabul etmediklerini, müvekkilinin vasiyetnameden haberdar olmadığını, kambiyo senetleri illetten soyut olup senede karşı senetle ispat zorunluluğu uyarınca davanın reddini savunmuştur.
 
@@ -50,6 +54,8 @@ Menfi tespit davalarında kural olarak ispat yükü davalı alacaklıya ait ise 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063775200)
 
 Davalı vekili cevap dilekçesinde, davacı taraf hakkında tasarrufun iptali davası açıldığını ve karar aşamasına gelindiğini, tasarrufun iptali davasını geciktirmek için iş bu davayı açtığını, davacının imzasını taşıyan 29.06.2016 tarihli taslak halindeki sulh sözleşmesinde davacının borcu kabul ettiğini ileri sürerek davanın reddine karar verilmesini istemiştir.
 
@@ -69,6 +75,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/5121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062657500)
+
 Davalı vekili cevap dilekçesinde; 300.000,00 TL borcun davacıya verildiğini, davacı tarafına ödeme yapılmadığını, bu suretle davanın reddi ile icra inkâr tazminatına hükmedilmesini istemiştir.
 
 …
@@ -80,6 +88,8 @@ Bölge Adliye Mahkemesinin 27.12.2020 tarih, 2020/162 E. ve 2020/427 K. sayılı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130735500)
 
 Davacı vekili dava dilekçesinde; davalının 30.05.2010 tanzim, 30.10.2012 vade tarihli ve 315.000,00 USD karşılığı teminat senedine istinaden Çanakkale 2.
 
@@ -101,6 +111,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/4512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122727400)
+
 Davacı vekili; müvekkilinin tarımsal sulama abonesi olduğunu, davalı şirket tarafından ne şekilde kaçak elektrik enerjisi tüketildiğine dair herhangi bir bilgi verilmediğini, kaçak nedeniyle fatura ya da kaçak tutanağı tebliğ edilmediğini, davalı şirketin Enerji Piyasası Müşteri Hizmetleri Yönetmeliği'ne aykırı davrandığını, müvekkilinin aboneliklerine ilişkin toplam 15 adet icra takibi yapıldığını, müvekkilin hiçbir şekilde kaçak elektrik kullanmadığını ileri sürerek; aboneliklere ilişkin başlatılan Şanlıurfa 3. İcra Dairesi 2018/16811 numaralı icra dosyasında talep edilen 68.418,24 TL, Şanlıurfa 3.İcra Dairesinin 2019/14364 numaralı icra dosyasında talep edilen 30.625,25 TL, Şanlıurfa 3. İcra Dairesinin 2019/19308 numaralı icra dosyasında talep edilen 63.150,57 TL, Şanlıurfa 4.
 
 …
@@ -118,6 +130,8 @@ tarafın bu delillere dayanmaktan vazgeçmiş sayılmasına karar verildiği, s�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064287100)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -139,6 +153,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 11. HD 2024/4174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056081300)
+
 Davacı vekili dava dilekçesinde; davacı aleyhine davalı banka tarafından icra takibi yapıldığını, icra takibine konu çekteki keşideci imzasının müvekkiline ait olmadığını, aynı şekilde çekin tarihinde yapılan tahrifatta atılan parafın da müvekkilinin el ürünü olmadığını, dolasyısıyla davalıya takip konusu çek nedeniyle borcu bulunmadığını ileri sürerek 14.09.2015 tarihli 380.000,00 TL'lik çek nedeni ile davalıya borcunun olmadığının tespitine, icra takibinin iptaline ve çek bedelinin %20'sinden az olmamak kaydı ile kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -155,6 +171,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ma
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054873900)
 
 Davacı vekili dava dilekçesinde; davalı ... vekili tarafından müvekkili aleyhine Antalya 3. İcra Müdürlüğünün 2007/8417 E. sayılı dosyası ile icra takibi başlatıldığını, müvekkilinin taşınmazının haczedildiğini, kıymet takdiri yapıldığını ve satış işlemlerinin tamamlandığını, müvekkilinin aralarında ciro ilişkisi bulunan davalılara borcunun bulunmadığını, bonodaki imzaların müvekkiline ait olduğunu ancak hile yoluyla aldatılarak alındığını, müvekkilinin Antalya ili, ... .... Bulvarı'ndaki ....
 
@@ -173,6 +191,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/2867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097309700)
+
 Davacı vekili; davalı şirketçe müvekkilinin kaçak elektrik kullanıldığı gerekçesiyle, Şanlıurfa 1. İcra Dairesinin 2016/1219 E. nolu icra dosyasından 15.444,48 TL, Şanlıurfa 4. İcra Dairesinin 2019/19383 E. nolu icra dosyasından 95.191,42 TL, Şanlıurfa 3.
 
 …
@@ -188,6 +208,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092556800)
 
 Davacı; dava dışı amcası ...'in ehliyetine el konulduğundan kendi ehliyeti ile ''..
 
@@ -209,6 +231,8 @@ Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 ün
 
 ## Yargıtay 3. HD 2024/1925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092283000)
+
 Davacı vekili; davalı icra dosya alacaklısı talebiyle müvekkiline 89 uncu madde kapsamında haciz ihbarnameleri gönderildiğini, 65 yaşındaki müvekkilinin şehir dışında olduğundan ihbarnameleri tebliğ almadığını, alsa dahi herhangi bir borcu olmadığından endişe gütmediğini, nihayetinde tüm ihbarnameler muhtarlığa tebliğ olunarak yasal sürenin geçtiğini ve müvekkilinin malvarlığına haciz konulması ile dosyadan haberdar olduğunu, müvekkilinin emekli işçi olduğunu, hiçbir alacak-borç ilişkisi içerisinde yer almadığını, borçlulardan dava dışı Murat'ın müvekkilinin uzun süredir görüşmediği oğlu olduğunu, kendisine hiçbir borcu olmadığını, alacaklı davalının haksız menfaat temin gayretiyle ve oğlu için arada alacak-borç içerir bilgi ve belge olmamasına rağmen huzursuzluk vermek ve bu şekilde tahsilat yapabilmek gayesiyle haciz ihbarnamesiyle müvekkilini borçlandırdığını belirterek fazlaya dair hakları saklı kalmak kaydıyla müvekkilinin icra dosyasından borçlu olmadığının tespitine, müvekkilinin hacizleri sebebiyle dosyaya ödenen bedelin iadesine, kötü niyetli icra işlemlerinin iptaline, davalı/alacaklının %20 kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -229,6 +253,8 @@ Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 11. HD 2024/1590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020404500)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine İstanbul 30. İcra Müdürlüğünün 2015/788 sayılı dosyasında icra takibi başlatıldığını; icra takibinin bir kambiyo senedine dayalı olarak yapıldığını, müvekkilinin bu senette keşideci, davalının ise lehtar olarak yer aldığını; ancak müvekkilinin böyle bir senedi imzaladığını hatırlamadığını, davalının ... A.Ş.
 
 …
@@ -246,6 +272,8 @@ lehtar alacaklının senetteki ihdas nedenini değiştirir şekilde talilde bulu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 19. HD 2020/584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582313800)
 
 İlk Derece Mahkemesince, toplanan delillere ve bilirkişi raporuna göre davalı-birleşen dava davacısının takip ve dava konusu çeklerin avans olarak verildiğini yazılı ve kesin delil ile ispat edemediği, çek bordrosu ile ilgili itirazların süresinde sunulmadığından dikkate alınamayacağı gerekçesiyle asıl davanın kabulüne, davacının takip nedeni ile davalıya borçlu olmadığının tespitine, çekinceli olarak ödenen 50.000,00 TL'nin davalıdan alınarak davacıya verilmesine, birleşen davanın reddine karar verilmiş, hükme karşı davalı-birleşen dava davacısı vekilince istinaf kanun yoluna başvurulmuştur.
 

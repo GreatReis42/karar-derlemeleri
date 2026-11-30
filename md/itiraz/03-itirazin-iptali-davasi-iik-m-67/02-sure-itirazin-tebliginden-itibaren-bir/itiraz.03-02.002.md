@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2017/12915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390899900)
+
 Davacı; davalının, elektrik aboneliğinden kaynaklanan alacak için aleyhine başlatılan takibin bir bölümüne haksız olarak itiraz ettiğini ileri sürerek; takibe vaki kısmi itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı; itirazın iptali davasının bir yıllık hak düşürücü süre geçtikten sonra açıldığını, esas yönünden ise davacı tarafça 2005 yılında kaçak elektrik kullandığının ileri sürülmesi nedeniyle ... 2.
@@ -37,6 +39,8 @@ gerektirmiştir …
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/2161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892429000)
 
 Davacı vekili, davalının 01/10/2012 başlangıç tarihli sözleşme ile kiracı olduğunu, davalının müvekkiline haber vermeden kiralananı 2013 Mayıs ayında terkettiğini, müvekkilinin elektrik borcu, aidat bedeli ve hasar bedeli olarak 2.158 TL harcama yaptığını, davalının sözleşmeye aykırı olarak kiralananı terketmesi nedeniyle Mayıs, Haziran, Temmuz 2013 aylarına ilişkin aylık 2.000 TL'den 6.000 TL kira kaybı olduğunu, müvekkilinin davalıdan toplam alacağı 8.158 TL'den 2.000 TL depozitoyu mahsup ederek bakiye 6.158 TL'nin tahsili için takip başlatıldığını, davalının itirazının haksız olduğunu belirterek itirazın iptaline, %20 icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: 1,2,3 ve 4. bentte açıklanan nedenlerle temyiz olunan kararın HUMK.nu
 
 ## Yargıtay 13. HD 2016/18039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274329600)
+
 Davacı, dava dışı eczane hakkında yapılan soruşturmada, davalı doktorun reçeteye hastanın bilgisi dışında ilaç eklemesi nedeniyle kurum zararına sebeb olduğu, borçtan müştereken ve müteselsilen sorumlu olacağını, 16.171,9 TL alacak için başlatılan icra takibine itiraz edildiğini ileri sürerek, itirazın iptaline, %20 icra inkar tazminatı ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2016/10587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224725500)
+
 Davacı vekili, müvekkili banka ile dava dışı .... arasında imzalanan kredi sözleşmesine davalının kefil olduğunu, kredi taksitlerinin ödenmemesi üzerine başlatılan takibin davalının itirazı üzerine durduğunu ileri sürerek, itirazın iptaline ve %20 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, kefilin sorumlu olduğu miktarın kesin olarak belirtilmediğini, kefalet sözleşmesinin geçersiz olduğunu savunarak, davanın reddini istemiştir.
@@ -77,6 +85,8 @@ Mahkemece yapılan yargılama ve toplanan delillere göre, itiraz dilekçesi ala
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/5651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269254700)
 
 Davacı kefil dava dilekçesinde, davalının müvekkili hakkında ......... .... İcra Müdürlüğünün .... takip sayılı dosyası ile yapılan takibe davacı borçlunun itirazı üzerine takibin durduğunu, bu dosyada itirazın iptali veya kaldırılması talep edilmeden, davalı tarafından ......... .... İcra ...
 
@@ -92,6 +102,8 @@ SONUÇ: Yukarıda (...) No'lu bentte açıklanan nedenlerle temyiz itirazların�
 
 ## Yargıtay 19. HD 2016/4548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229140800)
+
 Davalı vekili, davanın süresinde açılmadığını, takip dosyasında sözleşmenin bulunmadığını ve müvekkilinin kefil olduğu miktarı bilmediğini savunarak, davanın reddini istemiştir.
 
 …
@@ -103,6 +115,8 @@ Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda, toplanan delil
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/4522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212644600)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ait araçların bakımlarının müvekkiline ait serviste yapıldığını, verilen hizmetin karşılığı kesilen 13.003,60 TL bedelli faturanın davalı tarafça ödenmediğini, alacağının tahsili için başlatılan icra takibine itiraz edildiğini belirterek; itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -126,11 +140,13 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 6. HD 2016/3110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209582900)
+
 Dava, kiraya veren tarafından açılmış eski hale getirme ve hor kullanma tazminatı ile onarım süresindeki kira kaybının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
 
-Davacı vekili dava dilekçesinde; Müvekkiline ait İstanbul, Üsküdar, Altunizade Mah. Tophanelioğlu Cad. No:13/15 adresinde bulunan taşınmazda davalının kiracı olduğunu, davalının 03/01/2011 tarihinde kiralananı tahliye ettiğini, davalının mecurlarda projeye aykırı birçok değişiklikler yaptığını, kira sözleşmesinde kiralanan binalardaki her türlü bakım, işletme, onarım ve hasar işlerinin kiracı tarafından karşılanacağının belirtildiği halde kiracının hasarları gidermediğini, bu nedenle mahkeme aracılığıyla zarar miktarı ve onarım süresinin tespit edildiğini, tespit edilen hasar bedeli ile 4 aylık onarım süresi kira bedelinin tahsili amacıyla takip başlatıldığını davalının haksız yere takibe itiraz ettiğini belirterek, itirazın iptaline karar verilmesini istemiştir.
+Davacı vekili dava dilekçesinde; Müvekkiline ait İstanbul, Üsküdar, Altunizade Mah. .../15 adresinde bulunan taşınmazda davalının kiracı olduğunu, davalının 03/01/2011 tarihinde kiralananı tahliye ettiğini, davalının mecurlarda projeye aykırı birçok değişiklikler yaptığını, kira sözleşmesinde kiralanan binalardaki her türlü bakım, işletme, onarım ve hasar işlerinin kiracı tarafından karşılanacağının belirtildiği halde kiracının hasarları gidermediğini, bu nedenle mahkeme aracılığıyla zarar miktarı ve onarım süresinin tespit edildiğini, tespit edilen hasar bedeli ile 4 aylık onarım süresi kira bedelinin tahsili amacıyla takip başlatıldığını davalının haksız yere takibe itiraz ettiğini belirterek, itirazın iptaline karar verilmesini istemiştir.
 
 …
 
@@ -144,6 +160,8 @@ Taşınmazda yapılan yıkım ve tadilatlar nedeniyle yeniden incelemenin mümk�
 SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle davacının katılma yolu ile temyiz itirazlarının REDDİNE, (3) no.lu bentte açıklanan nedenlerle davalının hor kullanma tazminatına yönelik temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/2125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209995000)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -165,6 +183,8 @@ SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kab
 
 ## Yargıtay 6. HD 2016/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209340100)
+
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -179,6 +199,8 @@ Talep 4.409,15 TL asıl alacak 6.238,99 TL işlemiş faizin tahsili için başla
 SONUÇ:Yukarıda 2. bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/1734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209265800)
 
 Dava, kira sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -200,6 +222,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2016/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208340700)
+
 Dava, kira alacağının tahsili için icra takibine yapılan itirazın iptaline ilişkindir.
 
 …
@@ -214,6 +238,8 @@ Bu nedenle alacağın tamamı üzerinden değerlendirme yapılarak sonucuna gör
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/27335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404056600)
 
 Şikayetçi borçlunun icra mahkemesine yaptığı başvuruda; gemilere ilişkin taşınır rehninin paraya çevrilmesi yolu ile yapılan ilamsız takipte, satış isteme süresinin ödeme emrinin tebliğinden itibaren 3 ay olduğunu, alacaklı tarafından 3 aylık sürede satış talep edilmediğinden takibin düştüğünü, alacaklı tarafın yaptığı işlemlerin yok hükmünde olduğunu ileri sürerek istemlerini reddeden icra müdürlüğü kararının kaldırılması ile takibin iptalini talep ettiği, mahkemece şikayetin reddine karar verildiği anlaşılmıştır.İİK'nun 150/e maddesinde; "Alacaklı, taşınır rehnin satışını ödeme veya icra emrinin tebliğinden itibaren 6 ay içinde, taşınmaz rehninin satışını da aynı tarihten itibaren 1 yıl içinde isteyebilir.
 Satış yukarıdaki fıkrada gösterilen müddetler içinde istenmez veya talep geri alınıp da bu müddetler içinde yenilenmezse takip düşer" hükmü yer almaktadır.Rehnin paraya çevrilmesi yolu ile ilamsız takipte, ödeme emrine itiraz halinde, itirazın kaldırılması için icra mahkemesine (m 68-68/a) veya itirazın iptali için genel mahkemeye (m.67) başvurulması tarihinden, icra mahkemesinin itirazın kaldırılması kararının veya genel mahkemenin itirazın iptali kararının kesinleşmesine kadar geçen zaman, bu altı ay veya bir yıllık satış isteme süresinin hesabına dahil edilmez (Kuru, Baki İcra ve İflas Hukuku El Kitabı , 2.Baskı, Ankara 2013, s.1021). Borçlu ile alacaklının borcun taksitlendirilmesi için icra dairesinde yapacakları sözleşme veya sözleşmelerin (taksitle ödeme sözleşmesi veya sözleşmelerinin) devamı süresince de (m.150/e,1'deki) 6 ay veya bir yıllık satış isteme süresi işlemez (Kuru, Baki İcra ve İflas Hukuku El Kitabı, 2.Baskı, Ankara 2013, s.1021).14.01.2011 tarihli 6103 sayılı yasanın 41/2-ı. maddesi uyarınca İİK'na eklenen ve aynı kanunun 43. maddesi gereğince 01.07.2012 tarihinde yürürlüğe giren İİK'nun 153/a maddesinde ise:

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/7820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093978500)
+
 Davacı vekili dava dilekçesinde; davalı tarafa, iplik alım avansı olarak ... Istoç Şubesinin 05.04.2019 tarih, 1024837 numaralı, 150.000,00 TL bedelli ve yine ... Istoç Şubesinin 05.04,2019 tarih, 1024838 numaralı, 150.000,00 TL bedelli çeklerinin verildiğini, ancak vadesinde davalı tarafça iplikler temin edilemediğini, davalı taraftan muhtelif zamanlarda talep etmelerine rağmen dava konusu çekler iade edilmediğini, söz konusu çekler bu suretle bedelsiz kaldığını, davalı tarafça iade olunmadığından bu çeklerin bedelsizliğinin ve davalı tarafa bu çeklerden dolayı bir borçları olmadığından çeklerin bedelsizliğine, çeklerden dolayı davalıya borçlu bulunmadığının tespitine, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi i
 
 ## Yargıtay 11. HD 2024/7401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089591200)
+
 Davacılar vekili dava dilekçesinde; davalı bankanın, Adana 5. İcra Müdürlüğünün 2019/11966 sayılı dosyası ile bonoya dayalı olarak icra takibi başlattığı, takibin dayanağı olan bononun, dava dışı ... Tar.
 
 …
@@ -62,6 +66,8 @@ Bölge Adliye Mahkemesince, davacıların banka ekran görüntüsüne delil olar
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071318100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Çağrı Eczanesi isimli iş yerinin işletmecisi olduğunu, müvekkili aleyhine davalı tarafından Bingöl İş Bankası Şubesine ait 3147101 numaralı çeke dayalı olarak icra takibi başlatıldığını, dava konusu çekte alacaklı olarak görünen ... isimli şahsın bu eczane bünyesinde çalışan sigortalı işçi olduğunu, bu kişiye eczanenin resmi ve özel işlerinin takibi için müvekkili tarafından vekâletname verildiğini, müvekkilinin de bahse konu çekin bulunduğu koçanı eczanenin ödemelerini yapmak üzere karşılıklı ... ilişkisine dayalı olarak ...'ya verdiğini, eczanenin Selçuk Ecza Deposuna olan ödemesi nedeniyle müvekkilinin çek koçanında bulunan ilk sıradaki çeke boş olarak imza atıp ...'ya verdiğini, ...'nın bu çeki uhdesinde sakladığını, ayrıca çekin alıkonulduğunun anlaşılmaması için ...'nın çekin dip koçanını da imha ettiğini, daha sonra geçen süre zarfında ...'nın iş yerinden ayrıldığını, müvekkilinin de davalıyı bunun üzerine vekâletten azlettiğini, daha sonra davalının bu boş çeki doldurarak İş Bankasına ibraz ettiğini, İş Bankası tarafından çek üzerine "karşılığı yoktur" şerhi düşüldüğünü, bunun üzerine davalının bu çeke dayalı olarak müvekkili
 aleyhine icra takibi başlattığını, davalının dava konusu çekin içeriğini kötü niyetli olarak doldurup icraya verdiğini, Mahkemece müvekkili ve davalı arasındaki sosyal ve hukuki durumunun araştırıldığı vakit bu durumun ortaya çıkacağını iddia ederek müvekkilinin dava konusu çekten dolayı davalıya borcunun olmadığının tespitine karar verilmesini talep etmiştir.
@@ -85,6 +91,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi il
 
 ## Yargıtay 11. HD 2024/5718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063347200)
+
 Davacılar vekili dava dilekçesinde; davacının, iplik üretim ve satışı yapan davalı şirketle 05.01.2015 tarihli faks mutabakatında çeşit, miktar ve renkleri belirtilen toplam 14,666 kg ipliğin 05.03.2015-15.05.2015 tarihleri arasında teslimi karşılığında, 4,5 USD birim fiyattan hesaplanan toplam 66.000,00 USD bedelli, sıralı 30.10.2015-30.09.2016 başlangıç/bitiş tarihli 12 adet bonoyu düzenleyerek davalıya verdiğini, davalı tarafından sadece 21.04.2015 tarihli ve 08.07.2015 tarihli faturalara konu toplam 5.452,74 kg ipliğin teslim edildiğini, geriye kalan 9.213,26 kg ipliğin teslim edilmediğini ileri sürerek davalı şirkete avans olarak verilen ancak karşılığı olan mallar teslim edilmemekle bedelsiz kalan toplam 41.462,67 USD tutarındaki 28.02.2016-30.09.2016 vade tarihli sıralı 8 adet senetten dolayı davacıların davalıya borçlu olmadığının tespitine, senetlerin iptali ile asıllarının davacıya iadesine, davalı aleyhine tazminata karar verilmesini talep etmiştir.
 
 …
@@ -101,6 +109,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072174900)
 
 Davacı vekili asıl dava ve birleşen dava dilekçesinde; davalıların müvekkiline karşı kambiyo senetlerine mahsus haciz yoluyla takibe giriştiklerini, ancak bu kambiyo senetlerinin müvekkilinden hile ve aldatma yoluyla alındığını, müvekkilinin eski çalışanlarının onu şikayet ile tehdit etmeleri üzerine başvurduğu arkadaşının kocası olan davalı asilin müvekkilinin mal varlığını olası haciz ve cezalardan korumak için kendi üzerine geçirttiğini, daha sonra ise müvekkilini kandırıp kendi üzerine geçirdiği mallara karşı bir teminat olduğunu söylediği, takibe konu senetleri imzalattığını, müvekkilinin bu senetleri ve yine protokolü alacaklı olduğunu düşünerek imzaladığını çünkü müvekkilinin Türkçe bilmediğini, davalı tarafından kandırıldığını, zira hesap hareketlerinden görüleceği üzere müvekkilin bankadaki parasının çektiği gün aynı şekilde davalı tarafından aynı miktarların kendi ve diğer davalı şirket hesabına yatırıldığını belirterek davaya konu takiplerden dolayı borçlu olmadığının tespitini talep etmiştir.
 
@@ -119,6 +129,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/4976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060364700)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 29.09.2021 tarihinde 200 ton saman, 25 ton arpa, 40 ton buğday, 25 ton arpa kırması, 10 ton da koyun ve dana yemi olmak üzere toplamda 436.500 TL'lik işin yapımı hususundaki sözlü anlaşmaya istinaden 4 adet çekin davalı tarafa teslim edildiğini, ancak anlaşma gereğince malların davacı tarafa teslim edilmediğini, buna rağmen Çorum İcra Müdürlüğü'nün 2021/23953 E. sayılı dosyası ile 28.09.2021 tarih E1-4964861 seri numaralı çekin tahsili için icra takibi başlatıldığını, davacı tarafından davalıya keşide edilen kambiyo senetlerinin bedelsiz kaldığı, avans olarak verilen çek bedellerinin ödenmediği, bu nedenle davalıya borcunun olmadığı ileri sürülerek davalıya vermiş olduğu çeklerden dolayı borcu olmadığının tespitini, dava sonuçlanıncaya kadar ihtiyati tedbir konularak ödenmesinin yasaklanmasına, Çorum İcra Müdürlüğü'nün 2021/23953 E. sayılı dosyasında takibin durdurulmasına karar verilmesini talep etmiştir.
 
 …
@@ -134,6 +146,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ç
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130735500)
 
 Davacı vekili dava dilekçesinde; davalının 30.05.2010 tanzim, 30.10.2012 vade tarihli ve 315.000,00 USD karşılığı teminat senedine istinaden Çanakkale 2.
 
@@ -151,6 +165,8 @@ tüm bu hususlar gözetildiğinde mahkemece ispatlanamayan davanın reddine kara
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061021400)
 
 Davacılar vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine 600.000,00 TL bedelli l adet sahte bono düzenlemek suretiyle Bigadiç İcra Müdürlüğünün 2010/732 E. sayılı dosyası ile icra takibine girişildiğini, müvekkilinin böyle bir borcu olmadığı gibi davalıya 600.000,00 TL'lik bono vermediğini, davalı hakkında şikayetçi olunduğunu, Balıkesir 2.Ağır Ceza Mahkemesinde 2013/74 E. sayısı ile kamu davası açıldığını, hazırlanan iddianamede 600.000,00 TL elden para aldığı iddia edilen şahsın mal varlığında artış olmadığını, bu paranın elden tesliminin hayatın olağan akışına aykırı olduğunu, 20.000,00 TL ödeme banka aracılığıyla yapılmasına rağmen 600.000,00 TL'nin elden ödeme iddiasının kabul edilemez olduğunu, yine davalının yıllardır ticaret yapan bir kimse olarak hiç bono almadan elden 70.000,00 TL ve 180.000,00 TL vermesinin hayatın olağan akışına aykırı olduğunu, yine davalının 180.000,00 TL ve 70.000,00 TL'yi elden verdiğini, 30.000,00 TL'ye traktör verip 20.000,00 TL'yi bankadan hesap açtırdığını belirterek 300.000,00 TL ödeme yaptığını belirtmesine rağmen 600.000,00 TL'lik icra takibi yaparak kötüniyetini ortaya koyduğunu, sahte bonoya dayalı takip yapılmasındaki
 amacın haciz ve satış baskısı oluşturarak müvekkilinin Tenekeli Restorandaki hissesini almak olduğunu, ceza dosyasında bonoya yönelik yapılan incelemede bonodaki imzanın müvekkiline ait olup olmadığının belirlenemediğini ileri sürerek müvekkilinin anılan bononun borçlusu olmadığının tespitine haksız ve kötü niyetli takip yapan davalının senet miktarı olan 600.000,00 TL üzerinden %20 kötü niyet tazminatına mahkum edilmesini talep etmiştir.
@@ -172,6 +188,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/4230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064287100)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -192,6 +210,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 11. HD 2024/4154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055933800)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine Elazığ 1. İcra Müdürlüğünün 2014/6231 E. sayılı dosyası ile icra takibi yapıldığını, müvekkilinin alacaklı olarak görünen şahsa herhangi bir borcu bulunmadığını, söz konusu takibe konu bonoda müvekkilinin imzası bulunduğundan bahisle müvekkili aleyhine icra takibi başlatıldığını, ancak müvekkilinin takip alacaklısı olarak gösterilen ...’dan borç almasının söz konusu olmadığını, doğalgaz yetkilisi olduğunu söyleyen şahıs tarafından kapısına gelinerek hile ile imzasının alındığını, alınan imzanın bu şekilde kullanılmış olabileceğini, zira her şeyden evvel müvekkili ile ... arasında 2012 yılından bu yana süren Elazığ 1.
 
 …
@@ -207,6 +227,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054572900)
 
 Davacı vekili dava dilekçesinde; davalı taraf ile müvekkilinin 18.01.2016 tarihinde karşılıklı olarak imzalamış oldukları protokol ile davalının dava dışı ... Mühendislik Hizmetleri Sağlık ve Medikal Tekstil San. Tic. ve Ltd.
 

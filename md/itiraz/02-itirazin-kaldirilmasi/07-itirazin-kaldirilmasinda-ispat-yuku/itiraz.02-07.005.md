@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764354600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davamızın konusunun itirazın iptali olduğu açıktır. Davalı ...
 
 …
@@ -33,6 +35,8 @@ Alacak iddiasının dayanağının oluşturan krediye ilişkin Banka tarafından
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2021/1644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676366700)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından dava dışı ... hakkında Bursa 10. İcra Müdürlüğünün 2013/6474 sayılı dosyası ile icra takibi başlatıldığını, 04/11/2013 tarihinde bu takibe binaen haciz için müvekkili şirketin adresine gelindiğini, müvekkilinin takip borçlusu olmadığından hacze itiraz edildiğini ve haczine karar verilen mallar hakkında müvekkili adına istihkak iddiasında bulunulduğunu, müvekkiline ait işyerinde adresin takip borçlusuna ait olduğunu gösterir herhangi bir delil bulunamadığını, icra memuru hakkında şikayet yoluna başvurulduğunu, aynı icra dosyası için 21/11/2013 tarihinde hacze devam edilmek üzere müvekkili şirketin işyerine 2. kez gelindiğini, bu haciz esnasında Bursa 5. İcra Hukuk Mahkemesinin 2013/1027 Esas, 2013/841 Karar sayılı kararı ile İİK'nın 97/1 maddesi uyarınca haczin ve takibin devamına karar verildiğinin öğrenildiğini, Bursa 10.
 

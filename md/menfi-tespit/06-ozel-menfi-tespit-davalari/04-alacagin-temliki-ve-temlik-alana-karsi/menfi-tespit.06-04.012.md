@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009889200)
+
 Toplanan tüm bu deliller ile hukuki ve maddi vakıalar karşısında; davaya konu 04.09.2015 tarihli 0064576 seri nolu 28.000,00-TL ve 23.09.2015 tarihli 0064577 seri nolu 22.000,00-TL bedelli çeklerin davacı keşideci ... Ltd.Şti. tarafından lehdar ... Ltd. Şti'ye keşide, lehtar tarafından ...'a, ( ...), ... tarafından da ...'e ciro edildiğinin anlaşılmasına, ... tarafından takibe konu çeklerin takas kanalıyla bankaya ibraz edilmesine, ibraz edilen çek suretlerinde .... Ltd. Şti'ye ait her hangi bir ciro bulunmamasına, asıl davada davalı lehtar ... Ltd. Şti tarafından keşideci ile lehtar arasında herhangi bir ticari veya alacak-borç ilişkisinin olmadığını beyan edilerek çeklerin bedelsiz kaldığının kabul edilmesine, birleşen 2016/1492 E. sayılı davada çekler üzerindeki ...'e ilişkin cironun silinip ...'ın cirosu ile karşılıksızdır kaşesi arasına gelecek şekilde davalı ... Ltd. Şti'nin kaşe ve cirosunun basılmak suretiyle dava konusu çeklerin ...
 Şti tarafından Besni İcra Müdürlüğünün 2016/96 sayılı dosyası kapsamında davacı şirket aleyhinde takip yapılmasına, çekin ibrazından ve karşılıksızdır kaşesinden sonra yapılan çek devirlerinin alacağın temliki hükmünde olmasına, bu nedenle çek lehtarına karşı ileri sürülebilen tüm defilerin temlik alan hamile karşı da ileri sürülebilecek olmasına, çekin ibrazdan sonra hak sahibi olunabilmesi için takip alacaklısı olan davalı ... Ltd. Şti lehine temlik hükmünde de olsa bir cironun varlığı elzem olup karşılıksızdır kaşesinden sonra davalı ... Ltd. Şti lehine yapılan herhangi bir ciro bulunmadığından ciro silsilesinin düzgün olmamasına, ciro silsilesinde kopukluk bulunması nedeniyle birleşen davda davalı .... Ltd. Şti yetkili hamil olmamadığından davacının bu davalıya borçlu olmadığının tespit edilmesine, birleşen İzmir 2. Asliye Ticaret Mahkemesinin 2015/1084 E. Sayılı davada ticaret sicil kayıtlarına göre ...'ın lehtar ....
 Şti'nin temsile yetkili kişilerinden olmamasına, bedelsizlik definin de şahsi defilerden olup keşideci ile lehtar arasındaki kişisel defilerin ciranta ...' karşı ileri sürülmesinin mümkün olmamasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, birleşen 2016/1492 E. sayılı dava dosyasında davalının tüm, birleşen İzmir 2. Asliye Ticaret Mahkemesinin 2015/1084 E. sayılı dava dosyasında davacının ise aşağıda belirtilen hususlar dışındaki sair istinaf itirazlarının reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2024/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023343600)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; dava dışı kredi alacaklısı bankanın İstanbul Anadolu ... İcra Dairesinin ... esas sayılı takip dosyası ile dava dışı borçlu şirketten alacağını tahsil etmek amacıyla asıl borçlu ve kefillere ipoteğin paraya çevrilmesi yolu ile takip başlattığı, 04/10/2017 tarihinde banka ile ... arasında imzalan alacağın temliki sözleşmesi ile dava dışı ... Ltd. Şti. tarafından kullanılan kredi bakiyesi olan 127.700-TL ... tarafından ödenerek ipotekleri ile birlikte temlik edildiği ve borçlu kefil (davalı) ... tarafından alacağın ve rehin hakkının temliki sözleşmesine dayanarak ipotekli taşınmazların satışı yoluna gidildiği, benzer konuya ilişkin Yargıtay 23. HDnin 2014/6520 esas ve 2015/8276 karar sayılı ilamında, kefilin borcu ödeyerek alacağın temliki sözleşmesi ile diğer kefillere karşı başlattığı takip sonucu taraflar arasında çıkan ihtilafta, diğer borçlu kefillerin açtığı menfi tespit davasında ret kararı veren bidayet mahkemesi kararının onandığı, alacaklıya ödeme yapan kefilin onun haklarına, bu arada alacakla birlikte alacağın fer’i olan rehin hakkına da sahip olacağı gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -35,6 +39,8 @@ Toplanan tüm bu deliller ile hukuki ve maddi vakıalar karşısında; davaya ko
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 28/01/2021 Tarih 2018/543 Esas 2021/87 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulüne …
 
 ## Ankara BAM 22. HD 2024/394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022405700)
 
 Davacı ... Şirketi tarafından noterde düzenlenen alacağın temlikine dair 02.11.2014 tarihli belge ile Ankara 6.ATM(Kapatılan 15. ATM) nin 2014/739 E(2011/129E) dosyadaki 332.000,00TL doğmuş ve doğacak alacağın ferileri ile ...'e temliki üzerine ... davaya temlik alan olarak katılmış; davacı ... vekili 05.03.2018 tarihli ıslah dilekçesi ile 28.01.2010 tarihli dava dilekçesini tamamen ıslah ederek menfi tespit isteminden vazgeçilerek 413.113,66TL'nin dava tarihinden itibaren reeskont faizi ile birlikte tahsilini talep etmiştir.
 
@@ -54,6 +60,8 @@ derece mahkemesince bu kısma ilişkin verilen karar dairemiz kararında da koru
 
 ## İstanbul BAM 14. HD 2024/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014302500)
+
 İNCELEME VE GEREKÇE Dava, İİK'nın 72. maddesi uyarınca, davacı aleyhine başlatılan İstanbul Anadolu .... İcra Müdürlüğü'nün ... E sayılı dosyalarından dolayı aleyhine başlatılan icra takipleri nedeniyle davacının davalıya borçlu olmadığının tespiti talebine ilişkindin. İlk derece mahkemesince yapılan yargılama sonucunda davanın kabulüne karar verilmiş; bu karara karşı davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı, daha sonra davalı banka tarafından varlık şirketine temlik edilen ve İstanbul Anadolu ... İcra Müdürlüğü'nün ... E sayılı dosyalarında takibe konu borçtan sorumlu olmadığını ileri sürerek, eldeki menfi tespit davasını açmıştır. Davacı aleyhine yapılan takiplerde, davacının dava dışı asıl kredi borçlusu ...' un kullandığı krediler nedeniyle müteselsil kefil olduğu, bu nedenle kredi borcundan sorumlu olduğu iddiasıyla aleyhine dava konusu icra takiplerinin başlatıldığı anlaşılmaktadır.
 İlk derce mahkemesince yargılama aşamasında deliller toplanmış, uyuşmazlığın çözümü uzmanlık gerektirdiğinden bilirkişi raporları alınmıştır.
 Alınan bilirkişi rapor içerikleri ile dosyaya sunulan kredi sözleşmeleri kapsamında, alacağı devreden banka ile dava dışı asıl borçlu ... arasında 31/08/2007 tarihli 26.206,65 TL ve 14/08/2009 tarihli 500.000,00 TL limitli GKS'lar imzalandığı, bu sözleşmelere davacının sözleşme limiti miktarınca müteselsil kefil olarak imza attığı, bu sözleşmelerden sonra 15/02/2013 tarihli 20.000,00 TL sözleşme limitli üçüncü bir GKS daha imzalandığı, ancak bu sözleşmede davacının kefil sıfatıyla imzasının bulunmadığı, dava konusu asıl borçluya kullandırılan ve takipler konusu edilen alacakların 25/07/2014 tarihli taksitli ticari kredi ile 10/01/2014 tarihli KMH kredilerinden kaynaklandığı, alınan bilirkişi raporunda takibe konu kredi borçlarının 15/02/2013 tarihinden sonra kullandırıldığı da gözetildiğinde, davacı kefilin imzasının bulunmadığı sözleşme kapsamında kullandırılan kredilere ilişkin olduğu, emsal yargıtay içtihatları da dikkate alındığında, davacının kefil olarak imzası bulunmayan sözleşme uyarınca kullandırılan krediler nedeniyle, takip konusu borçtan sorumlu olmayacağı sonucuyla kurulan hüküm isabetli olup, aksi yöndeki davalı vekili istinaf nedenleri yerinde görülmemiştir.İlk
@@ -63,12 +71,16 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarın
 
 ## İstanbul BAM 12. HD 2024/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999144000)
+
 GEREKÇE: Davada sıfat, tarafın, dava konusu maddi hukuk ilişkinin süjesi olup olmamasıyla ilgilidir. Taraf sıfatı (husumet) maddi hukuka göre belirlenen bir sübjektif hakkı dava etme yetkisini ya da bir sübjektif hakkın davalı olarak talep edebilme yetkisini gösteren bir kavramdır. Davacı tarafta yer alan taraf için aktif dava sıfatı, davalı tarafta yer alan taraf için pasif taraf sıfatından söz edilebilir. Uygulamada "sıfat" yerine "husumet" terimi de kullanılmaktadır. Sıfat bir itiraz olduğundan, hakim diğer itirazlar gibi taraf sıfatını da dava dosyasından anlayabildiği sürece kendiliğinden nazara alır. Sıfat, davada taraflardan birinin davaya konu sübjektif dava hakkının bulunup bulunmadığı ile ilgili bir husustur. Tarafların sıfatının yargılama sonuna kadar devam etmesi zorunludur. Bu husus, mahkemece resen gözününde bulundurulmalıdır, bir davada taraflardan birinin davacı ya da davalı sıfatının olmadığı belirlenirse, artık bu davanın esasının çözümüne girilmeden, davanın husumet yokluğundan reddi gerekir. Husumetin ileri sürülme zamanı yasa ile kabul edilen bir ilk itiraz olmadığı gibi, davalı tarafından ileri sürülmesi gerekli bir defi de değildir.
 Davanın her aşamasında ileri sürülmesi mümkün veya mahkemece vakıf olunduğu takdirde resen nazara alınması gerekli hukuki bir durumdur. (Yargıtay 3. HD. 03/07/2017 tarih 2016/21937 Esas, 2017/10891 Karar sayılı ilamı). Somut olayda,icra takip dosyalarındaki alacak hakkı dava karara bağlanmadan evvel davalı tarafından ... Yön.AŞ ne temlik edildiği ,ancak alacağın temlik edildiğinin temlik alan veya temlik eden tarafından dava dosyasına bildirilmediği, bu nedenle davanın davalı sıfatı kalmadığı halde temlik eden huzurunda bitirilip kararın adı geçene tebliğ edildiği ,temlik alan vekili tarafından istinaf edildiği anlaşılmaktadır.Temlik edenin davada taraf sıfatı kalmadığından davanın temlik alan huzurunda devamı gerekirken ,temlik eden huzurunda karara bağlanması nedeniyle davalı vekilinin istinaf nedenleri incelenmeksizin kararın kaldırılmasına ,davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir. Açıklanan nedenlerle, temlik alan davalı vekilinin istinaf nedeni yerinde olduğundan istinaf başvurusunun kabulüne, kararın kaldırılarak, davanın yeniden görülmek üzere dava dosyasının kararı veren mahkemeye gönderilmesine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Temlik alan davalı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 11/10/2023 Tarih 2022/842 Esas 2023/642 Karar sayılı kararının HMK 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Dosya üzerinde yapılan inceleme sonunda HMK 353(1)-a maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi. 22/02/2024 …
 
 ## Ankara BAM 31. HD 2024/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007261700)
 
 Davalı ... vekili tarafından verilen cevap dilekçesinde özetle; Davacının hak düşürücü süreyi geçirdiğini, zamanaşımı itirazları bulunduğunu, dava konusu senedin alacaklısı ile davalı ...'nın, davacı ... ve diğer senet borçluları hakkında Eskişehir 5. İcra Müdürlüğü'nün 2019/29 esas sayılı dosyası ile takip başlattığını, keşideci tarafından yapılan icra işlemlerinin usul ve yasaya uygun olduğunu, takibin senet lehtarı tarafından yasal süresinde başlatıldığını, müvekkilinin temlik alacaklısı olarak iyi niyetli üçüncü şahıs konumunda olduğunu, davacının davayı açmakta hukuki yararı bulunmadığını, davacının takip başlangıcında Eskişehir 2.
 
@@ -82,6 +94,8 @@ Yine mahkemenin gerekçeli kararında belirttiği gibi, senetteki alacağı diğ
 
 ## İstanbul BAM 43. HD 2024/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012687100)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Yapılan yargılama sonucu dosya Mahkememizce kül olarak değerlendirildiğinde; dava hukuki niteliği itibariyle İİK 72 maddesinde düzenlenen menfi tespit davası olup, temlik eden ... AŞ tarafından davacı aleyhine Büyükçekmece ...
 
 …
@@ -93,6 +107,8 @@ HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçes
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2024/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998694100)
 
 Sonuç olarak davacı ...ile dava dışı Ortak Girişim arasında imzalanan eser sözleşmesi kapsamında yüklenicinin 4 nolu hak edişten dolayı iş sahibi nezdinde alacağının doğmadığı, temlik eden yüklenicinin alacağının doğmamış olması nedeniyle temlik alan davalının temliknameye istinaden iş sahibi ... alacağını talep edemeyeceği, takip tarihi itibariyle temliknameden kaynaklanan alacağın muaccel olmadığı, bu nedenle davacı ...'nin Ankara 7. İcra Müdürlüğünün 2018/10344 Esas sayılı dosyasındaki takibe konu 500.000,00 TL asıl alacak ve 106.191,78 TL gecikme zammı toplamı olan 606.191,78 TL miktarla icra dosyasından ve ayrıca takibe konu Gemlik 2. Noterliğinin 27/09/2017 tarihli temlik sözleşmesinden dolayı davacının davalıya borçlu olmadığı kanaatine varılmakla davacının davasının kısmen kabulüne borçlu olmadığına karar verilen miktarın üzerinde kalan alacak yönünden davacının dava açmasından hukuki yarar bulunmadığından HMK 114 ve 115 maddeleri gereğince davanın usulden reddine karar verilmiştir.
 
@@ -110,6 +126,8 @@ Davacıların istinaf başvuru talebinin KABULÜ ile; Konya .. Asliye Ticaret Ma
 
 ## Adana BAM 9. HD 2024/60 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993964900)
+
 Davacı vekili dava dilekçesi ile; davalı görünen şirket adına davacının borçlu olduğundan bahisle Adana 8. İcra Müdürlüğü’nün ... Esas sayılı dosyasında icra takibine geçildiğini, takibe dayanak çekin süresi içinde ibraz edilmemesi nedeniyle çek vasfını yitirdiğini, davacı ... ...’ın takip konusu çekten kaynaklı borcunun olmadığını, davacı ile davalı şirket arasında asaleten ticari ilişki bulunmadığını, davacının keşideci şirketin yetkilisi olduğunu ve takip dayanağı çeki şirket yetkilisi olarak imzaladığını, bu nedenle borçlu olmadığının tespitine karar verilmesini talep ettiklerini, diğer davalı ...’in davalı şirketin vekili olduğunu, haksız icra takibine bilerek ve isteyerek imza atması nedeniyle manevi tazminat talebinde bulunduklarını ve Adana 8.
 
 …
@@ -122,6 +140,8 @@ Yukarıdaki açıklamalar doğrultusunda yapılan incelemede, dava konusunun ist
 Bu sebeple, kısmen temlik eden ve kısmen temlik alan davacılar vekili ile davalı şirket vekilinin istinaf başvurularının kabulüne karar verilmiş, dairemizce verilen kararın mahiyeti itibariyle istinaf edenlerin sair istinaf sebepleri bu aşamada incelenmemiştir.
 
 ## Ankara BAM 21. HD 2024/50 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985283200)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, temlik eden banka ... A.Ş. ile dava dışı/borçlu şirket ....
 
@@ -160,6 +180,8 @@ A.Ş'ye yöneltilmesinin kabul edilebilir bir yanılgıya dayandığı, temlik a
 
 ## Sakarya BAM 7. HD 2024/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985416400)
+
 Davalı Akbank A.Ş. vekili cevap dilekçesinde ve yargılamada özetle davalı bankanın tacir olması nedeniyle uyuşmazlığın asliye ticaret mahkemesine çözümlenmesi gerektiğinden görevsizlik kararı verilmesini talep ettiklerini, ayrıca müvekkili bankanın genel müdürlüğünün İstanbul’da olması nedeniyle İstanbul Asliye Ticaret Mahkemesinin görevli olduğu, esasen Kocaeli 1.
 
 …
@@ -167,6 +189,8 @@ Davalı Akbank A.Ş. vekili cevap dilekçesinde ve yargılamada özetle davalı 
 Dosyanın incelemesinde; davacıların murisi ... ile davalı banka arasında kredi sözleşmeleri yapıldığı, murisin 29/06/2009 tarihinde ölümü üzerine mirasçılar aleyhine Kocaeli 1. İcra Dairesi'nin 2010/5576 esas sayılı icra takibinin başlatıldığı, bu takip nedeniyle davalı bankaya 7.605,98-TL ve davalı temlik alan Girişim Varlık Yönetim A.Ş.'ye (Gelecek Varlık Yönetim A.Ş.) 33.692,21 TL ödeme yapıldığını, Kocaeli 5. AHM'nin 16/12/2015 tarih 2014/682 esas 2015/570 karar sayılı ilamı ile terekenin borca batık olması nedeniyle mirasın reddedildiğinin tespitine karar verildiği, davacıların bu nedenle alacaklılara yapılan ödemelerin istirdadını talep ettikleri, davalının davanın reddini istediği, ilk derece mahkemesince davanın davalı banka yönünden reddine, diğer davalı yönünden kabulüne karar verildiği, karara karşı davalı Gelecek Varlık Yönetim A.Ş. vekilinin istinaf kanun yoluna başvurduğu anlaşılmıştır.
 
 ## İzmir BAM 17. HD 2023/2332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987195000)
 
 Davaya konu icra takibine dayanak alacağın ... A.Ş'ne devredilmiş olması sebebiyle temlik alan davalı olarak davaya kabul edilmiştir. Yargılama gideri ve vekalet ücretinden temlik alanla temlik edenin birlikte sorumlu olacak olması nedeniyle yargılama giderlerinden her ikisinin sorumlu olduğuna karar verilmiştir.
 
@@ -194,6 +218,8 @@ Davalı ... vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/2003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988709400)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; Bilirkişi raporu ile asıl borçlu şirketin takip tarihi itibari ile borcunun 52.767-Euro asıl ve 41.537,92- Euro işlemiş faiz toplamı 94.304,92 Euro olarak hesaplandığı, davacının borcu olan dava dışı şirket için davalının kefil olduğu, ayrıca 27.5.2008 tarihli temlik sözleşmesi ile davalının 378.885- Tl borçlu olduğunu kabul ettiği, temlik sözleşmesinin ifa uğruna edim olarak kabulü ile temlik alacaklısı tarafından açılan dava sonucu katlanmak zorunda olduğu masraflar nedeniyle zararının meydana geldiği, bundan temlik eden davalının sorumlu olduğu, bilirkişi raporu ile davacının kefalet ve temlik sözleşmesinden kaynaklanan zararının 77.442,05- TL asıl alacak ve 6.530,59- TL faiz olduğunun kabulü ile davanın kısmen kabulüne, Ankara ... İcra Dairesinin ... esas sayılı dosyasında 77.442,05- TL asıl alacak ve 6.530,59- TL faiz bakımından itirazın iptaline, fazla talebin reddine , alacak likit olmadığından icra inkar tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -201,6 +227,8 @@ Davalı ... vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK.'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977798000)
 
 İLK DERECE MAHKEMESİNİN KARARI: "1-Davanın kabulü ile İstanbul ... İcra Dairesi
 

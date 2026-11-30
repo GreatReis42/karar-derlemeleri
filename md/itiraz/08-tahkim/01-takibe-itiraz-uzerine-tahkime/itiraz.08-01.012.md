@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2025/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120840100)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirket araç sürücüsünün olay mahallini terk etmediği, müvekkili şirkete ait ... plakalı aracın çekici olduğunu, trafik kazasının kontrolsüz kavşakta meydana geldiğini, müvekkili şirketin çekici-tir sürücüsü ...'nün kavşağa gelmeden önce hızını iyice yavaşlattığını, kavşak içinde başkaca bir araç olmaması sebebiyle kavşak içine girdiğini, geçişini tamamlamak üzere iken sağdan gelen ve hızla kavşak içine giren motosiklet sürücüsünün motosikletini kaydırarak devirdiğini, motosikletten ayrılarak kafasını çekicinin sağ arka lastik ve jant kısmına çarptığını, kaza esnasında çekicinin römorkunun moloz yüklü olduğunu, aracın hızının saatte 20 km civarında olduğunu, çekicinin motosikletle çarpışması ya da motosiklet sürücüsünün çekicinin altında kalması, ezilmesi gibi bir durumun da söz konusu olmadığını, motosiklet sürücüsünün kafasını çarptığı noktanın, müvekkiline ait çekicinin kör noktasında kaldığını, zira çarpma noktasının çekicinin sağ arka lastik ve jant kısmı olduğu, müvekkili şirket sürücüsü ...' nün motosiklet sürücüsünün kayarak kafasını çekicinin jantına çarptığını görmediğini, kazayı fark etmediğini, kavşaktaki geçişini
 tamamlayarak aynı hızla yoluna devam ettiğini, akabinde sürücü ...' nün taşıdığı moloz yükünü ...
 
@@ -41,6 +43,8 @@ Davalı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 08/04/2022 tarihli, 2
 
 ## Ankara BAM 23. HD 2025/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118425300)
+
 Davalılar ayrıca cevap dilekçesi ile zaman aşımı definde bulunmuşlardır. İcra ve iflas işlemlerinin devletin egemenlik hakkına ilişkin olması nedeniyle yabancılık unsuru taşısa dahi Türk mahkemelerinde açılan iflas davalarında doğrudan Türk Hukuku uygulanır.
 
 …
@@ -48,6 +52,8 @@ Davalılar ayrıca cevap dilekçesi ile zaman aşımı definde bulunmuşlardır.
 İİK'nun 154 ve devamı maddelerinde alacağın tespiti için öncelikle tahkime gidilebileceği yönünde bir düzenleme mevcut değildir. İİK'nun 155'inci maddesinde ise iflas yoluyla takipte borçlunun gerek borcu olmadığına ve gerekse kendisinin iflasa tabi kimselerden bulunmadığı yönünde itiraz edebileceği belirtilmiş olup anılan madde hükmünde tahkim şartının varlığı ayrıca itiraz nedeni olarak düzenlenmemiştir.
 
 ## Ankara BAM 21. HD 2025/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116899600)
 
 Davalı; usulüne uygun tebligat yapılmasına rağmen davaya cevap vermemiştir.
 
@@ -69,6 +75,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 8. HD 2024/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066511900)
+
 Dava, kasko poliçesi kapsamında sigortalıya ödenen hasar bedelinin rücuen tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -84,6 +92,8 @@ Bundan ayrı, 7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanunu'na ekle
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KISMEN KABULÜNE,a/İstinaf yasa yoluna başvuran davacı tarafından peşin olarak yatırıldığı anlaşılan 427,60-TL istinaf karar ve ilam harcının talep halinde kendisine iadesine,b/İstinaf yasa yoluna başvuran davacı tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına,c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,2/Başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2024/1445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087337200)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...hem takip talebinde hem de ödeme emrinde yabancı para alacağının TL karşılığının gösterilmediği anlaşılmaktadır. Takip talebindeki ve ödeme emrindeki bu noksanlık kamu düzeni ve devletin hükümranlık hakları ile ilgili olup, süresiz şikayet nedeni olduğu gibi, mahkemece de, takibin her safhasında doğrudan doğruya göz önünde tutulmalıdır (Hukuk Genel Kurulu’nun 12.05.1999 tarih ve 99/12-271 Esas, 99/301 Karar sayılı kararı).
 
@@ -130,6 +140,8 @@ Maddesi gereğince hal hakem heyetine zorunlu başvuru yapılmadan doğrudan tak
 
 ## İstanbul BAM 12. HD 2024/1221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078031300)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; yargılama aşamasında 23/05/2022 tarihli duruşmada davalılar ...'a izafeten ... Ltd. Şti. ve ... Ltd. Şti. yönünden davanın tefrikine karar verilmiş; aynı duruşmada davaya konu taşıma için düzenlenmiş ... numaralı konişmentoda bulunan kloz ile uyuşmazlığın Londra'da tahkim yoluyla çözümleneceğinin kararlaştırıldığı; konşimentoda yer alan tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı sigorta şirketini de bağlayacağı ve uyuşmazlığın tahkimde çözümlenmesi gerektiği gerekçesiyle, davalı ... IMO Numaralı ... Ltd.'ye izafeten ... Ltd. Şti. yönünden tahkim itirazının kabulüne karar verilmiştir.
 
 …
@@ -137,6 +149,8 @@ Maddesi gereğince hal hakem heyetine zorunlu başvuru yapılmadan doğrudan tak
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068818200)
 
 İLK DERECE MAHKEME KARARI:Mahkemece, 21/09/2022 tarihli ara karar ile davalılar ... ve ... bakımından davanın tefrikine; davaya konu taşıma için düzenlenen ... numaralı konişmentoda "..." yani ...kaydının bulunduğu, konişmentoda belirtilen taşıma ile ilgili uyuşmazlıkların ...'da tahkim yolu ile çözümleneceğinin kabul edildiği, konişmentoya göre davalı donatan, davacının sigortalısının gönderilen olduğu, gönderilen yükü teslim aldığından konişmentonun tahkim dahil tüm koşullarının sigortalıyı bağlayacağı; TTK nın 1237 maddesine göre taşıyan ile gönderilen arasındaki hukuki ilişkide konişmento, taşıyan ile taşıtan arasındaki hukuki ilişkide ise navlun sözleşmesi hükümlerinin bağlayıcı olduğu; uyuşmazlığın konişmentoda yer alan tahkim klozu uyarınca tahkim yolu ile Londra'da çözümlenmesi gerektiği gerekçesiyle, davalı .... Şti nin tahkim ilk itirazının kabulü ile davanın usulden reddine karar verilmiştir.
 
@@ -146,6 +160,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Ankara BAM 23. HD 2024/1038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050638700)
+
 Davalı vekili, davaya konu sözleşmenin tipik bir avukatlık sözleşmesi olduğunu, davalı adına dava dışı Ankara Barosu Avukatı ... aracılığıyla vergi davaları açılması, bunun karşılığında ücret alınması, davalar kazanılarak tahsilat yapılması halinde ise başarı primi alınmasına yönelik düzenleme yapıldığını, sözleşmenin fotokopi olduğunu, davalı tarafından kabul edilmediğini, sözleşme imzalayan şirketin ticaret sicilden terkin edildiğini, iddiaya konu sözleşmenin avukat açısından ceza yaptırımını gerektirdiğini ve geçersiz olduğunu, uyuşmazlığın Avukatlık Kanunu çerçevesinde çözümlenmesinin gerekeceğini, ayrıca bir bedele hükmedilecekse dahi ilgili avukatın kur farkına neden olması sonucu uğranılan zararın bedelden mahsubu gerektiğini, vekalet ücreli alacaklarında zamanaşımının 5 yıl olduğunu, zamanaşımı süresinin dolduğunu, sözleşmeyi kabul anlamına gelmemek üzere sözleşmede TAHKİM şartı bulunduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -153,6 +169,8 @@ Davalı vekili, davaya konu sözleşmenin tipik bir avukatlık sözleşmesi oldu
 Yargıtayın birçok kararında örn: Yargıtay 15. Hukuk dairesi E. 2010/4423, Karar 2010/4960, Tarih 04.10.2010, Yargıtay 15. Hukuk Dairesi E . 2009/5065, Karar 2009/6721, Tarih 11.12.2009) sözleşmede tahkim şartı bulunmasına rağmen sözleşme konusunu Türk mahkemeleri nezdinde davaya taşıyan tarafın aynı konuya ilişkin açılmış davalarda tahkim ilk itirazında bulunamayacağı açıkça düzenlenmektedir. Davacı tarafından dasyaya sunulmuş olan kayıt ve delillerden, davalı firmanın dava kapsamında itirazın iptaline konu edilen icra takibine ilişkin olarak davacı aleyhine İcra Hukuk Mahkerneleri nezdinde 19 Haziran 2020 ve 8 Temmuz 2020 tarihli dava dilekçeleri ile iki ayrı dava açıldığı ve bu açılan davalar ve itirazlarda tahkim itirazında bulunulmadığı görülmektedir.
 
 ## İstanbul BAM 43. HD 2024/807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031532200)
 
 Taraflardan birinin diğer deliller yanında karşı tarafın ticarî defterlerine dayanmasıyla karşı taraftan ticarî defterlerin ibrazının istenilmesi, ancak ticarî defterlerin ibrazından kaçınılması durumunda, HMK’nın belgelerin ibraz mecburiyetini içeren 219 ve devamındaki hükümler uygulama alanı bulacaktır. Bu çerçevede HMK’nın 220/3. maddesinde düzenlenen belgenin ibraz yükümlülüğüne aykırı davranışın sonucunda, hâkim, ibraz edilmeyen belgenin/ticarî defterin içeriği hakkında, somut durumun niteliğine uygun düştüğü ölçüde yapacağı değerlendirme sonrasında ibrazı isteyen diğer tarafın beyanının kabul edilip edilemeyeceğine karar verecektir (Pekcanıtez, Özekes, Akkan, Korkmaz, s.
 1834).(Yargıtay HGK'nın 27.01.2022 tarihi ve 2019/11-172 E. - 2022/69 K. sayılı kararı ) Dosya kapsamına alınan mali müşavir bilirkişi raporunda tarafların ticari defterlerinin usulüne uygun tutulduğu, davacı defterlerine göre davacı tarafın düzenlendiği ve üzerinde teslime ilişkin ibareye bulunmayan faturalar toplamının 124.510,72 TL, davalının yaptığı ödemeler toplamının 103.237,56 TL olduğu ve davacının davalıdan 21.273,16 TL alacaklı olduğu; davalı defterlerine göre davacı tarafça düzenlenen faturaların kayıtlı olduğu ancak bu kayıtlarda davalının sadece alacağı komisyon bedeli kadar davacı tarafı borçlandırdığı, yıl sonunda kasa hesabı ile tahsil göstererek kapattığı, davacı ile borç alacak bakiyesi görünmediği, faturalardaki komisyon bedeli haricindeki mal bedeli ile ilgili bir kayıt bulunmadığı, davacıya yapılan ödemelere ilişkin de bir belge olmadığı belirtilmiştir.
@@ -166,6 +184,8 @@ Somut olayda komisyoncu olan davalının davacı tarafça düzenlenen faturalar�
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006418500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, dava dışı ...'nın İzmir 1. Asliye Ticaret Mahkemesinde görülen davada feragat dilekçesi vermeden bir gün önce borcuna karşılık olmak 12.04.2017 tarihli alacağın devri sözleşmesiyle, 18.05.2015 tarihinde meydana gelen trafik kazası nedeniyle doğan tazminat alacağının 30.000,00-TL’lik kısmını davacıya devrettiği, dava dışı ...'nın tazminat alacağından feragat ettikten sonra zararın tazmini için Sigorta Tahkim Komisyonuna başvurduğu, komisyonca verilen karara itiraz edilmesi üzerine İtiraz Hakem Heyetinin kararı ile İzmir 1.
 
@@ -183,6 +203,8 @@ Davacının istinaf başvurusunun KABULÜ ile İzmir 6.Asliye Ticaret Mahkemesin
 
 ## Bursa BAM 14. HD 2024/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210660500)
+
 Davacı vekili, taraflar arasında akdedilen ... Konutlar Konut Blokları ...
 
 …
@@ -192,6 +214,8 @@ Davalı, tahkim ilk itirazında bulunduklarını, delil tespiti raporu ile davac
 Yukarıda da açıklandığı üzere davalı taraf tahkim ilk itirazında bulunmuş olup, mahkemece öncelikle söz konusu itirazın değerlendirilmesi gerekirken, bu hususta herhangi bir değerlendirmede bulunulmadan işin esasına girilerek karar verilmesi doğru görülmemiştir.
 
 ## İstanbul BAM 9. HD 2024/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023207300)
 
 Dava, kasko poliçesinden kaynaklanan ikame araç bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

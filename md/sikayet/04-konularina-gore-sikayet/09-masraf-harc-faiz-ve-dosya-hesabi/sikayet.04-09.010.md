@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/6888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57843700)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :Şikayetçi vekili tarafından, 19/04/2010 tarihinde temyiz harcı yatırılmak suretiyle, süre tutum dilekçesi sunulduğu mahkemece daha sonra gerekçeli kararın şikayetçi vekiline tebliğe çıkarıldığı, tebliğ zarfı üzerinde, temyiz için gerekli posta masrafının, tebliğden itibaren yedi gün içinde yatırılması, aksi takdirde temyizden vazgeçilmiş sayılacağına ilişkin ihtar şerhinin yazıldığı süresinde gerekli giderler verilmediğinden bahisle 19.07.2010 tarihinde temyiz talebinden vazgeçilmiş sayılmasına karar verildiği, HUMK.’un 434. maddesi gereğince verilen bu kararın, şikayetçi vekilince temyiz edildiği görülmüştür Konuya ilişkin 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434.maddesinin 2.cümlesinde;
 “temyiz dilekçesi verilirken, temyiz harç ve giderlerinin eksik ödendiğinin sonradan anlaşılması halinde, kararı vermiş olan hâkim tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir.” hükmü yer almaktadır.Bu açık ifadeden de anlaşılacağı üzere hakim tarafından “temyiz harç ve giderlerinin tamamlanması için yedi günlük kesin süre” verilmesi ve ayrıca yazılı olarak “aksi halde temyizden vazgeçmiş sayılacağı hususu” nun bildirilmesi gerekmektedir. Şayet, bu süre, yasada belirtilen usule uyulmadan ve yazılıp altı hakimce imzalanmadan verilmiş; eş söyleyişle, hakim tarafından usulünce verilmemişse, bu durumda geçerli bir bildirimin yapıldığından söz edilemez. Mahkeme yazı işleri müdürünün veya kaleminin, temyiz harcı veya giderini tamamlaması için temyiz edene süre vermesi usule aykırı olup, mahkeme yazı işleri müdürünün veya kaleminin vermiş olduğu süre üzerine temyiz harcını veya giderini ödememiş olan taraf, temyiz talebinden vazgeçmiş sayılamaz. Nitekim, Hukuk Genel Kurulu’nun 26/06/1968 gün ve 1968/9-483 esas 1968/476 karar sayılı kararında da bu husus açıkça ifade edilmiştir.
 Yargıtay’ın kararlılık kazanmış uygulamasına göre, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesi çerçevesinde hakim kararı ile eksik harç ve giderlerin tamamlanması istemiyle, ayrıca bir muhtıra düzenlenmeli ve bu muhtırada, yapılması gereken işlemin ne olduğu açıkça ve ilgili tarafın yanılmasına neden olmayacak biçimde gösterilmeli; buna yönelik olarak da ikmal edilecek harç ya da giderin miktarı ve yatırılma mercii ve süresi, bunun yapılmamasının sonuçları net biçimde açıklanmalıdır. Bu husus Yargıtay Hukuk Genel Kurulu’nun 01/10/1969 gün ve 1969/2-417-719 sayılı kararında açıkça vurgulanmış; daha sonra verilen kararlarda da bu uygulama kararlılıkla sürdürülmüştür (Hukuk Genel Kurulunun 19/02/1997 gün ve 1996/2-897 E.- 1997/86 K.; 13/04/2005 gün ve 2005/12-237 E.-248 K.; 30/11/2005 gün ve 2005/5-634 E. - 2005/680 K.; 09/05/2007 gün ve 2007/12-178 E.-249 K. sayılı Kararları). Nitekim doktrinde de aynı görüş benimsenmiştir(Prof. Dr. Baki Kuru, Hukuk Muhakemeleri Usulü, 6.Bası, Cilt 5, Sayfa 4587 vd.).
@@ -35,11 +37,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 23. HD 2011/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560381400)
+
 Şikayet olunan ...' in alacaklı olduğu dosyadan satış talep edilmiş ve kısmi de olsa, masraf avansı yatırılmıştır. Yatırılan avansın, gerekli giderleri karşılamakta yetersiz kalması haline, icra müdürünün, süre vererek, eksikliğin giderilmesini alacaklıdan istemesi mümkündür. Satış talebi ve buna bağlı olarak masrafın verilmesinden sonra, icra müdürünün satış istemini reddetmesi, hukuki sonuç doğurmaz. Bu durumda, şikayet olunan ...' in alacaklı olduğu dosyadan konulan haczin geçerli olduğunun kabulü ile, adı geçene yönelik şikayetin reddi gerekirken, yazılı şekilde hüküm kurulması doğru değildir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin temyiz itirazlarının kabulü ile, hükmün ... yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/9319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886066400)
 
 Yargı harçlarının ne şekilde ödeneceği 492 sayılı Harçlar Kanununun 26,27 ve 28 nci maddelerinde, ödenmeme halinde nasıl işlem yapılacağı aynı yasanın 32 nci maddesinde düzenlenmiştir.
 
@@ -87,6 +93,8 @@ Davalı vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ 
 
 ## İzmir BAM 14. HD 2026/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202798900)
+
 Davacı vekili tarafından verilen 19/12/2025 tarihli dilekçesi ile özetle; Karşı yan tarafından mahkemeye ihtiyati haczin kaldırılması için defalarca talepte bulunduğunu, 18/12/2025 tarihli ara karar ile ihtiyati haczin Kemalpaşa İcra Müdürlüğünün 2025/2161 Esas sayılı icra dosyasına sunulan 36.516.813,40-TL bedelli teminat mektubuna kaydırılmasına karar verildiğini, Kemalpaşa İcra Müdürlüğünce dosya üzerindeki bütün ihtiyati hacizlerin kaldırıldığını, mahkemece verilen ihtiyati haczin teminat mektubuna kaydırılması kararının kaydırılması kararının açıklamaya muhtaç olduğunu verilen karar ile dosyadaki bütün ihtiyati hacizlerin kaldırılmasına, ihtiyati haczin sadece teminat mektubuna uygulanmasına mı karar verildiği, yoksa dosyadaki bütün ihtiyati hacizler baki kalarak teminat mektubunun ihtiyati haczi yeter miktarda olduğunun tespitine mi karar verildiğini veya mahkemece başkaca bir karar mı verildiğini, bu hususun açıklanarak Kemalpaşa İcra Müdürlüğüne gönderilmesinin muhtemel yanlış uygulamaların önüne geçilmesi açısından elzem olduğunu talep etmiştir.
 
 …
@@ -99,6 +107,8 @@ Bankası 11.12.2025 tarihli TMDZ25-.... numaralı 36.516.813,40 TL bedelli temin
 "Teminat karşılığı tedbirin değiştirilmesi veya kaldırılması"na ilişkin düzenleme yapan İİK'nın 266. maddesinde, 258/son veya 265/son maddesindeki gibi istinaf kanun yolu ile ilgili bir düzenleme yapılmamıştır. Buna göre, teminat karşılığı ihtiyati haczin kaldırılmasına ilişkin mahkemece verilecek kararın istinafı olanaklı değildir. Zira ihtiyati haciz 266. maddeye göre (teminat karşılığında) mahkeme tarafından kaldırılınca …
 
 ## Ankara BAM 21. HD 2026/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200484900)
 
 Davacı dava dilekçesinde özetle; Davalı Banka tarafından Gaziantep 3. Noterliği'nin 26/11/2017 tarih ve 25154 yevmiye no'su ile ... Bankası A.Ş. tarafından gönderilen hesap kat ihtarnamesi ile kredi hesaplarının kat edildiğini, usulüne uygun eş muvafakati alınmadığını, bu nedenle kefaletin geçerli olmadığını, Davacı bankanın, aleyhine başlattığı Gaziantep 13.İcra Müdürlüğü'nün 2017/107358 Esas sayılı icra takibinin kefaletin geçerli olmaması nedeni ile iptali gerektiğini ileri sürerek borçlu olmadığının tespitine ve davalı tarafın kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -119,6 +129,8 @@ Dava dosyasına örneği sunuları ipotekli takibe ilişkin Gaziantep İcra Müd
 Ankara 5. Asliye Ticaret Mahkemesi'nin10/05/2023 tarih ve 2018/369 Esas 2023/327 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2026/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195363200)
 
 Davalı vekili cevap dilekçesinde; davanın hak düşürücü süre geçtikten sonra açıldığından süre yönünden reddinin gerektiğini, müflis şirketin İstanbul Anadolu ....... Asliye Ticaret Mahkemesinin 2013/..... esas sayılı dosyasından verilen ....11.2013 tarihli kararla 06.11.2013 tarihinden itibaren iflasına karar verildiğini, davacı tarafından müflis şirket aleyhine İstanbul Anadolu .....
 
@@ -151,6 +163,8 @@ Davalı tarafa usulüne uygun olarak dava dilekçesinin tebliğ edildiği ancak 
 
 ## İstanbul BAM 16. HD 2025/1638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187185200)
+
 DELİLLER: İstanbul Anadolu 6. İcra Müdürlüğü'nün ...
 Esas sayılı dosyası UYAP üzerinden incelendiğinde; davalı (alacaklı) tarafından, davacılara (borçlulara) karşı bonoya dayalı olarak, 125.000,00-TL asıl alacak, 2.764,56-TL işlemiş faiz ve 375,90-TL komisyon olmak üzere toplam 128.139,56-TL üzerinden kambiyo senedine mahsus haciz yoluyla ilamsız icra takibi başlatıldığı, davalı alacaklının 16/04/2025 tarihinde icra dosyasına sunduğu dilekçesi ile tüm borçlular yönünden feragat ettiklerini beyan ederek, hacizlerin kaldırılmasını talep ettiği, yine 24/04/2025 tarihli dilekçesi ile takipten feragat ettiklerinden ve harç yatırdıklarından, dosyanın kapatılmasını ve tüm hacizlerin kaldırılmasını talep ettiği, ancak icra müdürlüğünün, dosya alacağı üzerine başka dosyalardan haciz konulduğu, bu nedenle alacaklının tasarruf yetkisinin sınırlandığı gerekçesi ile talebin reddine karar verildiği, dosya alacağı üzerine başka dosyalardan ilk uygulanan haczin 18.03.2025 tarihli olduğu, alacaklının ise bu tarihten sonra 16.04.2025 tarihinde dosyaya feragat dilekçesi sunduğu, yani dosya alacağı üzerine haciz uygulandığından haberdar olduğu, eldeki menfi tespit davasının ise 20.06.2025 tarihinde açıldığı anlaşılmıştır.
 
@@ -160,9 +174,13 @@ Esas sayılı dosyası UYAP üzerinden incelendiğinde; davalı (alacaklı) tara
 
 ## İstanbul BAM 17. HD 2025/1608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181007200)
+
 İflas sıra cetveline şikayet süreye tabi olup, bu süre kural olarak sıra cetvelinin İİK'nın 166. maddesinde gösterilen usulde ilanından itibaren işlemeye başlar. Eğer şikayetçiye aynı Kanun'un 223. maddeye göre tebliğe elverişli adres gösterir ve gerekli masrafı avans olarak yatırırsa, süre kendisine yapılan tebliğden itibaren hesaplanır. Bu itibarla sıra cetvelinin hangi tarihte, hangi gazetede ilan edildiğinin tereddüte yer bırakmayacak şekilde açıklıkla belirtilmesi ve şikayetçinin tebliğe elverişli adres bildirip, gerekli avansı yatırıp yatırmadığının net olarak bilinmesi şarttır.
 
 ## İstanbul BAM 45. HD 2025/1329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183257700)
 
 Davalı şirkete tebligat yapılmış olup cevap dilekçesi sunulmamıştır.
 

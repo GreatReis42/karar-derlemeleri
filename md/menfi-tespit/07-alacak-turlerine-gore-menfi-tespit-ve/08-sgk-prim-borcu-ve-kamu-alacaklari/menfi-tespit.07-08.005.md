@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2025/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118486500)
+
 Davacı vekili dava dilekçesinde; 6360 sayılı Kanun gereği tüzel kişiliği sona eren ve belediyeye devredilen ... Köyü Muhtarlığının toplam 563.336,06 TL'lik borçları için Kurum tarafından 12.03.2015 tarihli yazı ile borç bildiriminde bulunulduğunu, borçların zamanaşımına uğradığından bahisle yaptıkları itirazın reddedildiğini, idari para cezaları aleyhine idare mahkemesinde dava açtıklarını, tüm borcun zamanaşımına uğradığını belirterek ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Ayrıca belirtilmelidir ki davanın yasal dayanaklarından olan, 6183 sayılı K
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133266600)
 
 Davacı vekili; davalı şirketin diğer davalı Vergi Dairesine olan borcundan dolayı müvekkili şirkete 6183 sayılı Amme Alacakları Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79. maddesine istinaden üçüncü şahsın birinci haciz ihbarnamesinin gönderildiğini, müvekkili şirketin tebligatı 19.11.2012 tarihinde tebellüğ etmesine rağmen 7 günlük sürede sehven cevap verilemediğini, müvekkili şirketin borçlu davalı şirketten 3.288.951,00 TL alacaklı olduğunu ileri sürerek; davalı şirkete borçlu olmadıklarının tespitine ve %40 tazminata hükmedilmesine karar verilmesini istemiştir.
 
@@ -54,6 +58,8 @@ açtığı davanın kabulü ile 20.10.2012 tarihli 680.813,28 TL bedelli haciz b
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127108400)
 
 Davacı vekili; müvekkili aleyhine Küçükçekmece 4. İcra Müdürlüğünün 2019/9424 E. sayılı dosyası ile takip başlatıldığını, davalı şirketçe yapılan takipte 223,50 TL asıl alacak için yıllık %72 oranında temerrüt faizi işletilmek üzere toplam 1.723,50 TL (06.05.2019 tarihli takip çıkışı üzerinden) icra takibi başlatıldığını ve takibin kesinleştiğini, uygulanan faiz oranlarının fahiş düzeyde olduğunu belirterek faizin fahiş olduğunun tespit edilmesini ve borcun yasal faiz oranlarına göre yeniden hesaplanmasını, davalının yüksek faiz oranı uygulayarak haksız ve kötüniyetli olarak takip yapmış olması nedeni ile %20 kötü niyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ Adalet Bakanlığının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 363/1 hükm�
 
 ## Yargıtay 11. HD 2025/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130057000)
+
 Davacı vekili dava dilekçesinde; 6111 sayılı Kanunla getirilen düzenleme ile özel sigortalara ait primlerin bir bölümünü sosyal sigortalara devredilerek, teminatların bir bölümünün de Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmasının öngörüldüğünü, ticari faaliyete dayanan özel sigorta alacağından farkı bulunmayan davaya konu alacağın, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun (6183 sayılı Kanun) uyarınca kamu alacağı niteliğini taşımadığını, 2012 yılında ...
 
 …
@@ -89,6 +97,8 @@ VI. SONUÇ: Yukarıdaki (1) ila (8) numaralı bentlerde açıklanan nedenlerle d
 
 ## Yargıtay 10. HD 2025/40 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125833800)
+
 Davalı vekili 15.02.2018 tarihli cevap dilekçesinde özetle; açılan davanın haksız ve hukuka aykırı olduğunu, davacının ...
 
 …
@@ -100,6 +110,8 @@ Uyuşmazlık, sigortalılığın iptali ve borçlu olmadığının tespiti taleb
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/13667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114078900)
 
 Davacı vekili dava dilekçesinde özetle; davalı Kurum tarafından ödeme emrinin 15 Şubat 2022 tarihinde tebliğ edildiği, dava konusu ödeme emrine konu SGK Prim borçlarının asıl borçlusunun dava dışı ... Güvenlik Eğitimi ve Güvenlik Sistemleri Anonim Şirketi olduğu, davacının miras bırakanı ... ...'in 16.12.2008 tarihinde dava dışı şirketle tüm bağını keserek yönetim kurulu üyeliğinden ayrıldığı, davacının dava dışı şirketin eski Yönetim Kurulu üyesi ...'in mirasçısı olduğundan, ... Ataşehir Sosyal Güvenlik Müdürlüğü tarafından ödeme emrine muhatap edildiği iddiasıyla takibin ve ödeme emrinin iptaline, borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -117,6 +129,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 10. HD 2024/12866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170918900)
+
 Davaya konu somut olayda; davacıya 29.09.2009 tarihli tahsis talebine istinaden %51 engellilik oranına göre vergi indirimi kapsamında yaşlılık aylığı bağlandığı, davacının rapor tarihi olan 21.07.2009 tarihinden itibaren 1 yıl sonra hastaneye sevkinin uygun görüldüğü, 21.07.2010 tarihinden sonra vergi indiriminden yararlanması için kontrol muayenesine girmesi gerektiği halde davacının bu tarihten itibaren kontrol muayenesine gitmeyerek yaşlılık aylığı almaya devam ettiği, Sosyal Güvenlik Kurumu Müfettişliğince yürütülen inceleme-soruşturma kapsamında yapılan sevk sonucu Gelir İdaresi Başkanlığının 05.08.2016 tarih 4327062 sayılı yazısında engel oranı'nın %40'ın altında (%35) kaldığı, buna istinaden engellilik indiriminden yararlanmasının mümkün olmadığı tespit edildiğinden, yaşlılık aylığı durdurularak, 31.08.2016 tarih ve 11751245 sayılı Müfettiş talimatına istinaden zaman aşımı süresi de dikkate alınarak 17.06.2011-17.06.2016 dönemleri arasında yersiz ödenen aylıkların borç çıkartıldığı ve davacı (karşı davalı) hakkında icra takibi yapıldığı, davalının (karşı davacının) takibe itirazı üzerine icra takibinin durduğu, SGK tarafından açılan itirazın iptali davasının açılarak eldeki
 davayla birleştirildiği, yargılama esnasında alınan Adli Tıp Kurumu 2.Üst Kurulunun raporundaki mütalaada, aylık kesilme tarihi olan 21.07.2010 tarihi ile ilgili ayrıntılı muayene bulgularının mevcut olmadığı, bu tarihteki maluliyeti ile ilgili yorumun yapılamadığı, 28.06.2016 tarihli raporunda hipertansiyon, hipotiroidi ve venöz yetmezlik tanıları ile verilen %35 oranının uygun olduğu belirtilmiş Mahkemece asıl davanın reddine, birleşen davanın kabulüne dair karar verildiği anlaşılmaktadır.
 
@@ -125,6 +139,8 @@ davayla birleştirildiği, yargılama esnasında alınan Adli Tıp Kurumu 2.Üst
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/12338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108142600)
 
 Davacı vekili dava dilekçesinde;müvekkilinin 10.05.2000-15.07.2015 tarihleri arasında davalılar ile davalıların murisi olan ...'a ait olan ... plaka sayılı dolmuşta şoför olarak aylık 1.500,00 TL'den aşağı olmamak üzere günlük hasılatın %20'si oranında ücretle çalıştırıldığını, bir gün öğlene doğru 11.00 - 24.00 arası, ertesi sabah 05.00 - 11.00 arası devamlı çalıştıktan sonra, 24 saat dinlenme yapıp, sonra yine öğlene doğru 11.00 - 20.00 arası, ertesi sabah saat 05.00 ile 11.00 saatleri arasında çalıştığını, müvekkilinin çalıştığı süreye ilişkin sigorta bildirimlerinin yapılmadığını,15.07.2015 tarihinde işine son verildiğini, yemek ücretlerinin günlük hasılattan karşılandığını, işe kullandığı dolmuş ile gidip geldiğini, dolmuşu kullandığı süre içinde bazı trafik cezaları aldığını, bu cezaların ücretlerinin işveren tarafından karşılandığını belirterek; müvekkilinin 10.05.2000 ile 15.07.2015 tarihleri arasındaki hizmetlerinin ve prime esas kazançlarının tespitine karar verilmesini talep etmiştir.
 
@@ -142,6 +158,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 
 ## Yargıtay 10. HD 2024/11890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171398400)
+
 Davalı vekili cevap dilekçesi ile, davacının itirazı üzerine verilen komisyon kararının 26.06.2013 tarihinde tebliğ edildiğini, 1 aylık hak düşürücü süre içerisinde davanın açılması gerektiğini, Kurum müfettişi tarafından düzenlenen 25.12.2012 tarihli 400445/AİR/11 sayılı asgari işçilik raporu ile davacının yasal bildirim yükümlülüklerine uymadığının tespit edildiğini, 5510 sayılı Kanun'un 85. maddesi gereğince hesaplama yapılarak fark alacağın bildirildiğini, yapılan işlemlerin Kanun'a uygun olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -155,6 +173,8 @@ hususlarına işaretle karar bozulmuştur.
 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/11622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132242200)
 
 Davacı vekili dava dilekçesinde özetle; Kurum tarafından davacıya gönderilen ödeme emirlerine konu alacakların zamanaşımına uğramış olması nedeniyle davacının borçlu olmadığının tespiti ile ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
@@ -172,6 +192,8 @@ Prim alacaklısı Sosyal Güvenlik Kurumu, prim alacağından ne zaman haberdar 
 Nitekim 5510 sayılı Kanun'un 93/2 maddesinde kanun koyucu tarafından aynı kamu hukuku ilkeleri gözetilerek “Kurumun prim ve diğer alacakları ödeme süresinin dolduğu tarihi takip eden takvim yılı başından başlayarak on yıllık zamanaşımına tabidir. Kurumun prim ve diğer alacakları; mahkeme kararı sonucunda doğmuş ise mahkeme kararının kesinleşme tarihinden, Kurumun denetim ve kontrolle görevli memurlarınca yapılan tespitlerden doğmuş ise rapor tarihinden, kamu idarelerinin denetim elamanlarınca kendi mevzuatı gereğince yapacakları soruşturma, denetim ve incelemelerden doğmuş ise bu soruşturma, denetim ve inceleme ve inceleme sonuçlarının Kuruma intikal ettiği tarihten veya bankalar döner sermayeli kuruluşlar, kamu idareleri ile kanunla kurulmuş kurum ve kuruluşlardan alınan bilgi ve belgelerden doğmuş ise bilgi ve belgenin Kuruma intikal ettiği tarihten itibaren zamanaşımı on yıl olarak uygulanır. Bu alacaklar için 89. madde gereğince hesaplanacak gecikme cezası ve gecikme zammı 88. maddede belirtilen ödeme süresinin son gününü takip eden günden itibaren uygulanır” düzenlemesini getirilmiştir.
 
 ## Yargıtay 10. HD 2024/11310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104139200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -194,6 +216,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 10. HD 2024/11211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171063900)
+
 Mahkemece davanın kabulüne karar verilmiş ise de yapılan inceleme ve araştırma hüküm kurmaya yeterli ve elverişli değildir.
 
 …
@@ -206,6 +230,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/10846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101898200)
+
 Davalı Kurum vekili cevap dilekçesinde özetle; davacı vekilinin 10.02.2020 tarihli dilekçesinde borçlar hukukunda borcun yenilenmesinin, borcu sona erdiren sebeplerden biri olduğunu, Kamu alacaklılarının yeniden yapılandırılması (borcun yenilenmesi), alacaklı kurum ile borçlu mükellef arasında yapılan yeni bir sözleşme şeklinde gerçekleştiği, başka bir ifadeyle yenileme sözleşmesi hükmünde olduğunu, bu sözleşme alacaklı ve borçlu tarafların 3. bir kişi (kefil) olmadan eski bir borcun yerine, yeni bir borcu kabullenme iradesinin beyanı olduğu belirttiğini, 7143 sayılı Kanun gerekçesinde ülke ekonomisinin büyüme hızının desteklenerek ve bu surette kalkınmasını devam ettirmek amacıyla dünyadaki ekonomik ve politik riskler ile yakın coğrafyamızda yaşanan bölgesel olayların vatandaşlarımız üzerinde oluşturulması muhtemel etkisini bertaraf etmek için, kamuya olan borçlarının yapılandırılarak ödenmesini amaçlamıştır.
 
 …
@@ -217,6 +243,8 @@ Yine birleşen dosya yönünden de birleşen dosyadaki 2016/26823 takip nolu dos
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/10658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129227700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne dair verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece, İlk Derece Mahkemesi kararının yeniden bozulmasına karar verilmiştir.
 
@@ -238,6 +266,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 2. fıkrasının (a) bendinde "2
 
 ## Yargıtay 10. HD 2024/10592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101192300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kabulüne dair verilen kararın temyizi neticesinde kararın bozulması üzerine davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -255,6 +285,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 10. HD 2024/10389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170240200)
+
 Davacı vekili dava dilekçesinde özetle; ödeme emrine konu borcun davacıdan talep edilmesinin usule yasaya ve hakkaniyete aykırı olduğu, 6183 sayılı Kanun'un mükerrer 35. maddesi uyarınca ödeme emrinin öncelikle asıl borçluya gönderilmesi gerektiği, asıl borçludan tahsil edilememesi veya tahsil edilemeyeceğinin anlaşılması halinde kanuni temsilciye gönderilmesi gerektiği, davacının asıl borçlu bulunan ...
 
 …
@@ -271,6 +303,8 @@ Türk sosyal sigortalar sistemi, ağırlıklı olarak primli rejime dayanmaktad�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/10291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116342700)
 
 Davalı Kurum vekili cevap dilekçesinde özetle; vergi müfettişi raporuna istinaden yapılan işlemlerin sonucunda davaya konu borcun tespit edildiğini, ilgili raporun geçerliliğini yitirmediğini belirterek, davanın reddini istemiştir.
 

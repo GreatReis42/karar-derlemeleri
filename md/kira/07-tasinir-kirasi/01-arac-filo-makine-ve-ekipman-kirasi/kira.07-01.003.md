@@ -64,7 +64,7 @@ Kira bedeline zorunlu trafik sigortası, kasko sigortası, periyodik onarım ve 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126027500)
 
-Bu durumda mahkemece yapılacak iş, davalı sigorta şirketinin savunmasına dayanak yaptığı 14/09/2010 tarih-2935 nolu araştırma raporunda bahsi geçen ve araştırma sırasında yazılı beyanı alınan Yonus Nadi Turanboy'un tanık sıfatıyla beyanının alınması, tanık beyanına göre varsa araç kiralama sözleşmesi örneğinin dosyaya sunulmasının sağlanması, davacının araç kiralama işiyle uğraşıp uğraşmadığının zabıta marifetiyle ve vergi dairesi nezdinde araştırılması ile hasıl olacak sonuca göre bir karar verilmesi olup yazılı olduğu biçimde eksik inceleme ile hüküm kurulması doğru görülmemiştir.
+Bu durumda mahkemece yapılacak iş, davalı sigorta şirketinin savunmasına dayanak yaptığı 14/09/2010 tarih-2935 nolu araştırma raporunda bahsi geçen ve araştırma sırasında yazılı beyanı alınan ...'un tanık sıfatıyla beyanının alınması, tanık beyanına göre varsa araç kiralama sözleşmesi örneğinin dosyaya sunulmasının sağlanması, davacının araç kiralama işiyle uğraşıp uğraşmadığının zabıta marifetiyle ve vergi dairesi nezdinde araştırılması ile hasıl olacak sonuca göre bir karar verilmesi olup yazılı olduğu biçimde eksik inceleme ile hüküm kurulması doğru görülmemiştir.
 
 ## Yargıtay 17. HD 2015/9990 K.
 

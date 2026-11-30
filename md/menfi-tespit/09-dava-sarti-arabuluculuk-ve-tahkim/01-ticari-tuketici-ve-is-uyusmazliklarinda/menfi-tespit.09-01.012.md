@@ -35,6 +35,8 @@ Ticari davalardan konusu bir miktar para olan alacak, tazminat, itirazın iptali
 
 ## İstanbul BAM 3. HD 2024/1634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036923900)
+
 Ayrıca sayaç test ve muayene işlemlerinde kullanılan tüm elektrikli teçhizat, yine Bilim Sanayi ve Teknoloji İl Müdürlüğü tarafından kontrol edilerek, her biri için ayrı ayrı “Elektrik Sayaçları Tamir ve Ayar İstasyonu Sicil ve Muayene Kartı” düzenlendiği, Davacının süresinde faturaya itiraz etmemesi de Yerel Mahkemece dikkate alınmadığı, bu nedenlerle de davacı adına düzenlenen faturaları kabul etmiş bulunduğu, kaçak tespit tutanağında tespiti yapılan maddi olgunun aksi ve bu nedenle kaçak kullanım bedelinden sorumlu olunmadığı iddia ediliyorsa buna dair somut argümanlarını sunarak davasını ispatlaması gerekirken dosya kapsamına böylesine somut bir delilin sunulmamış olması nedeniyle ispatlanamayan davanın reddi gerekirken kabulü de hatalı olduğu ileri sürülerek, kararın kaldırılması istenmiştir. HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , menfi tesbit talebine ilişkindir.Davalı vekilinin arabuluculuk dava şartı eksikliğine ilişkin istinaf sebeplerinin incelenmesiyle; Yargıtay 19.HD'nin 2020/85 Esas :
 2020/454 Karar sayılı kararında "7155 sayılı kanunun 20. maddesi ile 6102 sayılı TTK’na eklenen 5/A maddesi gereğince ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabuluculuğa gidilmesinin zorunlu olmadığına ve arabulucuya gidilmiş olmasının bir dava şartı olmadığına, uyuşmazlığın bu şekilde giderilmesine 13.02.2020 gününde oybirliğiyle karar verilmiş olup, Yargıtay 11. Hukuk Dairesinin 2020/5433 E. 2021/7131 K. Sayılı kararı da aynı içerikte olmakla ,bu yönlere ilişkin istinaf sebepleri yerinde görülmemiştir. Dosyadaki bilgi ve belgelere göre ; davacının davalı şirketin abonesi olduğu, davacının kullanımındaki ... hizmet numaralı tüketim noktasına ait tesisat mahallinde davalı şirket ekipleri tarafından 20.05.2022 tarihinde yapılan optik okuma kontrollerinde sayaca manyetik müdahalede bulunulduğu, optik okumada manyetik müdahale uyarısı verildiği tespit edilerek ... sayılı sayaç değiştirme tutanağı ile sayacın sevk edildiği Laboratuvarda yapılan muayene sonucunda ''sayaçta manyetik alan ikazı var.
 
@@ -43,6 +45,8 @@ Ayrıca sayaç test ve muayene işlemlerinde kullanılan tüm elektrikli teçhiz
 durumunda ise tespit edilen saatler esas alınır."denilmiştir. Yukarıda yer alan yönetmelik 42/1-c maddesine göre " Perakende satış sözleşmesi veya ikili anlaşması mevcutken sayaçlara veya ölçü sistemine müdahale ederek, tüketimin doğru tespit edilmesini engellemek suretiyle, eksik veya hatalı ölçüm yapılması veya hiç ölçülmeden veya yasal şekilde tesis edilmemiş sayaçtan geçirilerek, mevzuata aykırı bir şekilde elektrik enerjisi tüketmesi " kaçak elektrik kullanımı olarak kabul edilmesi gerekirken,bilirkişinin mevzuat hükümleri dışına çıkarak subjektif değerlendirme ile davacının kullanımının kaçak elektrik tüketimi olmadığına ilişkin görüşü mevzuata aykırıdır.Ayrıca bilirkişi kaçak tahakkunun denetimini de yukarıdaki yönetmelik hükümlerine göre yapmamıştır. Mahkemece , ek bilirkişi raporuna yönelik itirazlar değarlendirilmemiş,gerekçesiz olarak reddedilmiştir.Bu sebeple ,dosyaya tüketim endekslerinin ve mümkünse sayaç hafızasındaki müdehaleye ilişkin kayıtların sunulması sağlanarak , elektrik mühendislerinden oluşan bilirkişi heyeti oluşturularak yeniden rapor alınması gerektiğinden,davalı istinafının kabulü ile kararın bu sebeple kaldırılmasına karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 12. HD 2024/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075788600)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece; davaların tamamının ticari dava oluşu, ticari davalarda hem tazminat kaynaklı olup haksız fiil sebebiyle açılan dava olarak hem de akde dayalı alacak davalarında zorunlu arabuluculuğun dava şartı olduğu, anlaşamamazlık tutanağının dava dilekçesine eklenerek davanın açılmasının gerektiği, dava dilekçesi eklerinde arabuluculuk tutanağının yer almaması sebebiyle davacıya tebligat yapılıp dava açmadan önce arabuluculuğa gidip gitmediğinin sorulduğu, gitmişse arabuluculuk tutanağının ibraz etmesinin bildirildiğini, davacının beyanında fakir olduğunu, bu nedenle arabuluculuk tutanağının kendisinde bulunmadığını, ancak arabuluculuğa gittiğini belirterek tutanağın arabuluculuk bürosundan istenmesini talep ettiği, bunun üzerine Arabuluculuk Bürosu ile yazışma yapıldığı, davalıların isimleri de verilmek suretiyle arabuluculuğa başvurulmuş ise tarihleri sorulduğu, İstanbul Anadolu Cumhuriyet Başsavcılığı vasıtası ile yapılan yazışmada Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü Arabuluculuk Daire Başkanlığı tarafından verilen cevapta tüm dosyalar yönünden davalar açıldıktan sonra arabuluculuğa başvurduğu, zorunlu arabuluculuk bir dava şartı olup, dava açılmadan gerçekleştirilmesi
@@ -60,6 +64,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davalarda davacın�
 
 ## Ankara BAM 22. HD 2024/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083894100)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile davacılar ... ... ve ... arasında 18/12/2018 tarihli protokol başlıklı sözleşme imzalandığını, davacının fesih ihbarına müvekkili tarafından cevap verilmediğini, sözleşmenin feshi için fesih ihbarının yeterli olmadığını, tarafların fesih sözleşmesi imzalamaları ya da mahkeme kanalı ile sözleşmeyi feshetmeleri gerektiğini, sözleşme usulünce feshedilmediğinden halen yürürlükte olduğunu, senetten teminat ibaresinin yazmasının senedin teminat senedi olarak kabulü için yeterli olmadığını, protokol ile davacılardan teminat senedi alınmadığını, sözleşmede franchise alan sıfatının 3 kişiye ait olduğunu, bu kişilerden birinin de ...olup bu kişinin davacı olarak davada yer almadığını, 3 kişinin birlikte kullanabileceği hakkı sözleşmede imzası bulunan 2 kişinin kullanamayacağını, husumet eksikliği nedeniyle davanın reddi gerektiğini, davacı şirketin sözleşmede taraf olmadığını, senette avalist olarak yer aldığını, bu nedenle sözleşmeye dayanamayacağını, davacıların iddia ettiği kusurları kabul etmediklerini, davadan önce arabuluculuk dava şartının yerine getirilmediğini savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini
 istemiştir.
 
@@ -76,6 +82,8 @@ Dava, menfi tespit istemine ilişkindir.
 Öncelikle davalı taraf davanın arabuluculuk dava şartına tabi olduğundan usulden reddi gerektiğini ileri sürmüş ise de dava tarihi olan 17/09/2020 tarihi itibariyle menfi tespit davasının zorunlu arabuluculuk dava şartına tabi olmadığına dair Yargıtay kararları nedeniyle bu yöndeki itiraz yerinde görülmemiştir.
 
 ## Adana BAM 9. HD 2024/1230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048515400)
 
 Davacı vekili dava dilekçesi ile; Müvekkilinin çiftçilik işiyle uğraştığını, 2018 yılından önce tarım arazisinde kullanılmak üzere zirai ilaç ve gübreyi davalı kooperatiften karşıladığını, davalı kooperatiften alınan mal ve emtia bedellerini vadesinde ödememesi üzerine ... İcra Dairesi'ne ait ... Esas sayılı dosyasından müvekkili hakkında icra takibi başlatıldığını, davalı kooperatif borcun 155.725,46.TL olduğu yönünde borç bildiriminde bulunması üzerine davalı kooperatif yetkilileri ile görüşen müvekkilinin 2018 yılından sonra kooperatiften herhangi bir mal almadığını ve mevcut borcunun 7166 sayılı yasa uyarınca icra dosyasından yapılandırdığını ve yapılandırma taksitlerini vadesinde ödediğini beyan ettiğini bu sebeple müvekkilinin borçlu bulunmadığının tespitini talep etmiştir.
 
@@ -95,6 +103,8 @@ Somut olayda, davacının çiftçi, davalının kooperatif olduğu, uyuşmazlı�
 
 ## İstanbul BAM 44. HD 2024/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051976600)
+
 Sayılı dosyasından verilen ödeme yasağı kapsamında çekin işleme alınmadığını, bir diğer anlatımla çek bedeli, çeki ibraz edene ödenebilecek durumda (karşılığı müvekkil şirket tarafından hazır bulundurulmasına rağmen) iken banka tarafından işleme alınmadığını, davalı tarafça, çek bedelinin bankada bloke altına alındığının bildirilmesi gerektiği iddia edilmişse de, iddia edilen bu hususun hiçbir hukuki dayanağının bulunmadığını, Yargıtay kararlarından da açıkça görüleceği gibi, çek bedelini ibraz tarihinde banka hesabında bulunduran/depo eden müvekkilinin takip dosyasındaki asıl alacak (takibe dayanak çek bedeli) dışındaki hiçbir alacak kalemine ilişkin (çek tazminatı, çek komisyonu, ihtiyati haciz masrafı ve vekalet ücreti, işlemiş-işleyecek faizler, mahkeme vekil ücreti, karşı vekalet ücreti, harçlar, masraflar vs.
 Kalemler) sorumluluğunun bulunmadığını, ne mevzuatta ne uygulamada ne de içtihatlarda böyle bir yükümlülükten bahsedilmemişken bildirim yükümlülüğünün hangi hukuki gerekçeye dayandırıldığı davalı tarafça da açıklanamadığını, tüm bu hususlar göz önüne alındığı takdirde davalı tarafın beyanlarının afaki ve işbu davaya konu uyuşmazlık bakımından haksız olduğuna karar verilmesini ve istinaf başvurusunun reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davanın konusu İİK 72 maddeye göre açılan menfi tespit davasıdır.Davacı tarafından icra takibine konu çekin bankaya ibrazında karşılığının bulunduğunun, bu nedenle çek bedeli dışındaki tüm alacak kalemleri takibin tüm ferileri çek tazminatı, çek komisyonu, ihtiyati haciz masrafı ve vekalet ücreti faizler yönünden müvekkil şirketin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.Küçükçekmece ... İcra Müdürlüğünün ... Esas sayılı dosyasında alacaklı ...
 Ticaret Ltd Şti tarafından borçlular aleyhine çeke istinaden 27/10/2020 tarihinde kambiyo senedine dayalı icra takibi başlatılmıştır. Takibe konu çekte davacı ...
@@ -109,6 +119,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun B
 
 ## İstanbul BAM 8. HD 2024/1121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044772500)
+
 Dava, sigorta bilgi ve gözetim merkezine davalı sigorta şirketince mükerrer hasar bedeli bildirildiğinin tespiti istemine ilişkindir.
 
 …
@@ -121,6 +133,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekili tarafından yapıla
 …
 
 ## İzmir BAM 11. HD 2024/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035854700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, arabulucuya başvurulmadan dava açıldığı, arabuluculuğa müracaat edildiğine dair belge sunulmadığı, bu hali ile özel dava şartı niteliğindeki bu husus yerine getirilmeden açılmış olan davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 
@@ -143,6 +157,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 16. HD 2024/1067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036139400)
+
 …
 
 : Asıl dava, İstanbul ....İcra Müdürlüğü'nün ... Esas sayılı dosyası yönünden İİK 72.maddesine dayalı olarak açılan menfi tespit davasıdır.İstanbul 15 Asliye Ticaret Mahkemesi'nin 2020/358 Esas sayılı birleşen dosyası; İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası yönünden itirazın iptali istemine ilişkindir.Birleşen dosyada davalı-karşı davacı ... tarafından açılan karşı davada; 1058TL alacak ile 5000TL manevi tazminatın karşı davalı bankadan tahsili talep edilmiştir.İlk derece mahkemesince asıl davanın kabulüne, birleşen davanın reddine, birleşen davadaki karşı davanın kısmen kabulüne karar verilmiştir. Bu karara karşı davacı ... ve davalı banka vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı, birleşen dosyada davacı-karşı davalı olan Banka vekili dava şartı ve hukuki yarar yönünden usule ilişkin istinaf isteminde bulunmuş olmakla öncelikle usul yönünden inceleme yapılmıştır.
@@ -155,6 +171,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı
 
 ## İstanbul BAM 3. HD 2024/949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011363300)
+
 Dava, kaçak elektrik tahakkuku nedeniyle menfi tespit talebine ilişkindir.
 
 …
@@ -163,6 +181,8 @@ Maddesinin 1. fıkrasına eklenen menfi tespit ve istirdat davaları hakkındaki
 "Özel hukuk tüzel kişisi olan şirkette hizmet akdiyle çalışan görevliler tarafından düzenlenen kaçak tespit tutanaklarının, 6100 sayılı Kanun'un 204 üncü maddesinin ikinci fıkrasında sayılan belgelerden olmadığı tartışmasızdır. Eş söyleyişle, kaçak elektrik tutanağı, aksi sabit oluncaya kadar geçerli belgelerden değildir ( Y.3.HD 2021/4894 E., 2021/10580 K.; 2022/8164 E-2023/954 sayılı ilamları da aynı yöndedir.). Mahkemece taraf delilleri toplanarak bilirkişi incelemesi yaptırılmıştır. Bilirkişi raporunda "...Dava dilekçesi ekinde sunulan deliller, özellikle Esenler Vergi Dairesi Müdürlüğü'nün 08.03.2022 tarihli yazı içeriği ve ekleri ile örtüşmektedir. Yine sunulan kira kontrat bilgilerinde, Tutanağa konu ... Mah. ... Caddesi ... Sk. No.... adreslerindeki iş yerinin 13.08.2021 tarihinden itibaren davacı .. tarafından kullanılmaya başlandığı, daha öncesinde 01.07.2019 tarihinden itibaren ihbar olunan ... Baskı Sanayi ve Tic. Ltd.Şti. tarafından kullanılmaya başlandığı anlaşılmaktadır.
 
 ## Ankara BAM 21. HD 2024/928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066008800)
 
 Davacı dava dilekçesinde özetle; Eskişehir 4 İcra Müdürlüğü'nün 2018/2858 esas sayılı dosyası ile kredi kartı borcundan dolayı adına 3.000,00 TL'lik takip başlatıldığını, eskiden ... şubesinden verilen mazot kartı olduğu ancak iş bu karta ait borcunu ödeyerek kartını kapattığını, kendisinin talebi olmadan ... şubesinde yeniden kart geldiği ve bu kartı iade ettiğini, iki ay sonra bankadan öğrendiği kadarıyla kendi adına olan karttan ... adından birinin 3.000,00 TL çektiğini, ilgili yerlere başvurarak şikayette bulunduğunu, Eskişehir 4.İcra Müdürlüğü'nün 2018/2818 E sayılı dosyası ile açılan takip dosyasında 11/09/2020 tarihi itibariyle 13.600,00 TL borcu olduğunu öğrendiğini bildirerek, Eskişehir 4.İcra Müdürlüğü'nün 2018/2858 E sayılı dosyası nedeni ile davalıya borçlu olmadığının tespitine, dava ve yargılama giderlerinin davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 

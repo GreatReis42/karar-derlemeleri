@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/7872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099343300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında görülen Ankara 9. Asliye Ticaret Mahkemesinin 2016/324 E., 2017/303 K. sayılı kararı uyarınca davalının aleyhe başlattığı Ankara 3. İcra Müdürlüğünün 2009/12352 E. sayılı dosyası için borçlu olunmadığının tespit edildiğini, kararın Yargıtay 19.
 
 …
@@ -33,7 +35,7 @@ Davalı vekili cevap dilekçesinde; ... Elektronik Müh.
 
 …
 
-Bölge Adliye Mahkemesince, Ankara 9. Asliye Ticaret Mahkemesinin 2016/324 E., 2017/303 K. sayılı dosyasında ... Elektronik Ltd. Şti. tarafından davalılar ... Elektrik, ... Elektrik ve Mustafa Albayrak aleyhine Ankara 3. İcra Dairesinin 2009/12352 E. sayılı dosyasında yaptıkları itiraz nedeniyle itirazın iptali davası açıldığı, davanın kısmen kabulüne ilişkin olarak verilen kararın temyizi üzerine kararın bozulduğu, Ankara 9. Asliye Ticaret Mahkemesinin dosyayı 2016/324 E. kaydederek yargılamaya devam ettiği, 2017/303 K. sayılı ikinci kararında “davalılar ... Elektrik Ltd. Şti. ve Mustafa Albayrak hakkındaki davanın reddine, davalı ... Ltd. Şti. yönünden ise, davacı kayıtlarında davalı ... Ltd Şti.'nin 142.075,14 TL borçlu olduğunun belirlendiği, bu nedenle bu miktar yönünden davanın kabulü gerektiği, fakat dava ile ilgili temyiz aşamasında icra takibine konu borcun davalılardan ... Elektrik Ltd. Şti. tarafından ödenmesi nedeniyle davanın konusuz kaldığı, ödeme sonrası başka bir dava ile ödeme yapan davalı ...
+Bölge Adliye Mahkemesince, Ankara 9. Asliye Ticaret Mahkemesinin 2016/324 E., 2017/303 K. sayılı dosyasında ... Elektronik Ltd. Şti. tarafından davalılar ... Elektrik, ... Elektrik ve ... aleyhine Ankara 3. İcra Dairesinin 2009/12352 E. sayılı dosyasında yaptıkları itiraz nedeniyle itirazın iptali davası açıldığı, davanın kısmen kabulüne ilişkin olarak verilen kararın temyizi üzerine kararın bozulduğu, Ankara 9. Asliye Ticaret Mahkemesinin dosyayı 2016/324 E. kaydederek yargılamaya devam ettiği, 2017/303 K. sayılı ikinci kararında “davalılar ... Elektrik Ltd. Şti. ve ... hakkındaki davanın reddine, davalı ... Ltd. Şti. yönünden ise, davacı kayıtlarında davalı ... Ltd Şti.'nin 142.075,14 TL borçlu olduğunun belirlendiği, bu nedenle bu miktar yönünden davanın kabulü gerektiği, fakat dava ile ilgili temyiz aşamasında icra takibine konu borcun davalılardan ... Elektrik Ltd. Şti. tarafından ödenmesi nedeniyle davanın konusuz kaldığı, ödeme sonrası başka bir dava ile ödeme yapan davalı ...
 Elektrik'in asıl borçlu davalı ... şirketinden ödediği miktarı geri istemesinin mümkün olduğu” gerekçesi ile davanın konusu kalmadığı için esas hakkında yer olmadığına hükmedildiği, kararın onandığı, 10.09.2019 tarihinde kesinleştiğinin anlaşıldığı, davacının itirazın iptali davası sürerken, Ankara 3. İcra Dairesinin 2009/12352 E. sayılı dosyasına toplam 274.997,00 TL ödeme yaptığı, Mahkemece davalının icra dosyasına yaptığı ifanın kötü ifa niteliğinde olduğu, borçlu olmadığı parayı icra dosyasına yatıran davalının bu edimden fayda sağlayan ve bu ifa nedeniyle borcundan kurtulan dava dışı ... şirketinden istemesi gerektiği nedeniyle davanın reddine ilişkin kurulan hükmünde isabetsizlik görülmediği, kötü niyet tazminatı şartlarının oluşmadığı gerekçesiyle taraf vekillerinin istinaf başvurusunun esastan reddine karar verilmiş, karar davacı vekilince temyiz edilmiştir.
 
 …
@@ -41,6 +43,8 @@ Elektrik'in asıl borçlu davalı ... şirketinden ödediği miktarı geri istem
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2022/16762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949055400)
 
 Davalı vekili; davacının delilleri arasında yer alan tespit raporunun delil olarak kabul edilemeyeceği, hasarın teminat kapsamında olmadığı, aksi kabulde dahi tazminat miktarının ispatlanması gerektiği, alacağın likit olmadığını belirterek davanın reddini istemiştir.
 
@@ -55,6 +59,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici n
 
 ## Yargıtay 3. HD 2021/10586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701707500)
+
 Davacı; 13/04/2018 tarihinde yapılan denetim sırasında, davalının kullanıcı perakende satış sözleşmesi olmadan yasal olarak kesilen elektriği açarak tüketim yaptığının tespit edildiğini, aynı tarihli kaçak/usulsüz elektrik tüketimi tespit tutanağına istinaden tahakkuk ettirilen kaçak tüketim bedelinin tahsili amacıyla davalı hakkında icra takibi başlattığını, davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek; takibe vaki itirazın iptali ile davalının icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
 Mahkemece; 6102 sayılı TTK’nın 5/A maddesi uyarınca, aynı Kanun’un 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olduğu, tensip zaptının 5/c nolu ara kararı ile davacı vekiline arabuluculuk sonuç tutanağının sunulması için süre verildiği ancak ara kararının gereğinin yerine getirilmediği gerekçesiyle, davanın dava şartı yokluğu nedeniyle reddine karar verilmiştir.
@@ -66,6 +72,8 @@ Adalet Bakanlığının 25/06/2021 tarihli yazısında; kaçak elektrik kullanı
 SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının kanun yararına temyiz talebinin kabulü ile HMK'nın 363 üncü maddesinin ikinci fıkrası uyarınca kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651424900)
 
 Davacı; davalının 01/03/2009 başlangıç tarihli kira sözleşmesi ile kiraladığı taşınmazın sayaç numarası ... olup, bu sayaçtan kaynaklanan elektrik tüketim bedeli olan 11.746,04 TL'nin kendisi tarafından ödendiğini, takibe konu borcun davalının kiracı olduğu döneme ait olduğunu, davalının kullandığı elektrik bedelini malik sıfatı ile ödemek zorunda kaldığından davalıya rücu etmekte haklı olduğunu belirterek itirazın iptaline karar verilmesini istemiştir.
 
@@ -80,6 +88,8 @@ Bu çerçevede, davacının ... nolu elektrik tesisatı borcuna ait 11.746,04 TL
 SONUÇ: Yukarıda belirtilen nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK’ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK’nun 428. maddesi uyarınca hükmün BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2017/9176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377549800)
 
 Davacı, dava dışı ... Genel Müdürlüğü'nden aldığı vekaletle 2001 yılından itibaren dava ve icra dosyalarını takip ettiğini, 12.6.2007 tarihinde davalıya devir edilince, davalıyla 24.12.2007 tarihinde vekalet sözleşmesi imzalandığını, bu kapsamda özellikle ... Üniversitesi aleyhine 2001/8082 esas vs. icra takiplerini yapıp itirazın iptali davalarını sonuçlandırdığını, kısmi tahsilatların sağlandığı sırada davalının borçlu ile sulh protokolu yaptığını ve durumu öğrenip davalıya bildirdiğinde de sözleşmenin feshedildiğinin ihtar edildiğini ancak vekalet ücretinin ödenmediğini, tahsili için yapılan takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile % 20 inkar tazminatına karar verilmesini istemiştir.
 
@@ -98,6 +108,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz edilen kararın 
 
 ## Yargıtay 20. HD 2016/11468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285569900)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -105,6 +117,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Somut olayda, davacı.... Elektrik Perakende Satış A.Ş. ile ticarethane aboneliği bulunan davalı hakkında davacı şirket görevlileri tarafından davalının işyerinde kaçak elektrik kullandığının tespit edilmesi üzerine tutanak tutulduğu anlaşılmaktadır. Davacı şirket, davalının kaçak elektrik bedelini ödemesi için yaptıkları ilâmsız takibe itiraz ederek takibi durdurduğunu ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmektedir. Uyuşmazlık, işyerinde kaçak elektrik kullanıldığı iddiasına dayanmaktadır. Davacı elektrik dağıtım şirketi ve davalının da limited şirket olup, tarfları tacir olan, ticari dava niteliğinde bulunan uyuşmazlığın asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Yargıtay 6. HD 2016/2125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209995000)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -126,6 +140,8 @@ SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kab
 
 ## Yargıtay 6. HD 2015/5168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149487100)
+
 Takibe dayanak yapılan ve hükme esas alınan 01.04.2011 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira bedelinin 600,00 TL olduğu.her ayın onunda ödeneceği ve yıllık kira artışının Tüfe/Üfe oranının altında kalmamak üzere %10 oranında olacağı düzenlenmiştir.Davacı vekili tahliye talepli olarak 21.02.2013 tarihinde başlattığı icra takibi ile 2012 Nisan -Eylül ayları arası aylık 650 TL'den 3.900 TL kira alacağı ile 617.82 TL su bedeli ve 613.19 TL elektrik bedelinin tahsilini talep etmiştir. Ödeme emrinin tebliği üzerine davalı borçlular süresinde yaptıkları itirazlarında alacaklıya herhangi bir borçlarının olmadığını belirtmişlerdir. Davacı vekili dava dilekçesinde davalının önceki ödemelerini de sürekli geciktirerek kısım kısım ve düzensiz yaptığını belirterek takip konusu dönemlere isabet eden ödenmeyen aylar kiralarının tahsili için takip başlatıldığını yasal süresinde ödemede bulunmadıkları gibi haksız olarak takibe itiraz ettiklerini belirterek itirazın iptaline takibin devamına ve %20 icra inkar tazminatına hükmedilmesini istemiştir.
 Davalılar vekili ise talep konusu yapılan alacağın 30.03.2012 tarihinden sonraki döneme ait olması sebebiyle müşterek borçlu müteselsil kefil H.. P..'in sorumlu olmadığını, yapılan ödemelerin tamamı mahsup edilmeksizin alacak talebinde bulunulduğunu, su ve elektrik bedeli olarak istenilen dönemlerin tahliyeden sonraki aylara ilişkin olduğunu belirterek davanın reddini ve %20 kötü niyet tazminatına hükmedilmesi gerektiğini savunmuştur.
 
@@ -137,6 +153,8 @@ SONUÇ:Yukarıda açıklanan (2) ve (3) no.lu nedenlerle davacı ve davalılarda
 
 ## Yargıtay 17. HD 2015/702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184363300)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -145,6 +163,8 @@ Somut olayda dosya kapsamına göre, davacı ... AŞ görevlilerinin davalının
 
 ## Yargıtay 17. HD 2014/17500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376170200)
+
 Dava, İtirazın iptali istemine ilişkindir.
 
 …
@@ -152,6 +172,8 @@ Dava, İtirazın iptali istemine ilişkindir.
 Somut olayda, davalı şirketin işyeri abone sözleşmesi gereğince kuyu suyu abonesi olduğu, ...’nin davacı şirketin işyerinde kaçak su kullandığını tespit etmesi üzerine tutanak tuttuğu anlaşılmaktadır. Davacı ..., davalının açma –kapama, kaçak su bedeli ve gecikme cezası olarak toplam 26142,62 TL borçlu olduğunu ancak bu borcun tahili için yapılan takibe haksız yere itiraz ederek takibi durdurduğunu iddia ederek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir. Uyuşmazlık, işyerinde kaçak su kullanıldığı iddiasına dayanmaktadır. Davacı şirket ve davalı ... tacir olduğundan ticari dava niteliğinde bulunan uyuşmazlığın Asliye Ticaret mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Yargıtay 6. HD 2014/11013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97359700)
 
 Dava depozitonun iadesine yönelik icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -165,6 +187,8 @@ Oysa ki davalı tarafından davacı aleyhine hor kullanma iddiası ile açılan 
 SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/14328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532746800)
 
 Dava, kiracı tarafından ödenmeyen su bedellerinin kiralayan tarafından rücuan tahsili amacıyla yapılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -180,6 +204,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 3. HD 2012/20292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490503300)
+
 Davalı ...; babasından miras kalan dava konusu taşınmazı dava dışı kişilere kiraya verdiğini, takip konusu borcun kendisine ait olmadığını iddia ederek davanın reddini savunmuştur.
 
 …
@@ -190,11 +216,15 @@ Usule aykırı olarak raporlar arasındaki çelişki giderilmeden, hükme neden 
 
 ## Yargıtay 7. HD 2012/5297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101645700)
+
 3065 sayılı Katma Değer Vergisi Kanununa göre "ticari, sınai, zirai, faaliyet ve serbest meslek faaliyeti çerçevesinde yapılan teslim ve hizmetler" KDV'sine tabi olarak belirtilmiş, 2/3.maddesi uyarınca "elektrik dağıtımı da mal teslimi" olup kaçak elektrik kullanım bedelinin de KDV dahil hesaplanması gerekir. Mahkemece bilirkişi raporunda hesaplanan asıl alacak miktarından KDV çıkarılmış kısmı yönünden itirazın iptaline karar verilmesi yukarıda belirtilen yasal düzenlemeye aykırı olup kararın bozulmasını gerektirmiştir.
 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/3513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569765100)
 
 Dava, itirazın iptali ve kiralananın tahliyesi istemine ilişkindir.
 
@@ -206,6 +236,8 @@ Tahliye istemi bölünemeyeceğinden alacaklının itirazın iptali ve tahliye t
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/18656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474997000)
 
 Davacı, elektrik abonesi olan davalının kullanmış olduğu elektrik tüketimine ilişkin borcunu ödemediğini ileri sürerek, alacağın gecikme zammı ile birlikte tahsili için başlatılan icra takibine vaki itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -221,6 +253,8 @@ Ne var ki, “çoğun içinde az da vardır” kuralı gereğince, takip ve dava
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının tüm, davacının diğer temyiz itirazlarının reddine, 2.bent gereğince temyiz edilen kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/11440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794226000)
 
 Dava, itirazın iptali istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182521400)
+
 Davacı vekili, davalının müvekkilinin oğlu olduğunu, müvekkilinin davalının babasına karşı şiddet-hakaret ve kötü muameleleri nedeniyle hem savcılığa şikayette bulunduğunu hem de boşanma davası açarak ortak konuttan ayrıldığını ve kardeşi ...'ın yanına sığındığını, davalının babasının etkisinde kalarak olmayan bir borç türetip müvekkiline karşı ilamsız icra takibi başlattığını, müvekkilinin davalıdan hiçbir zaman borç para almadığını, takip konusu edilen 466.000,00 TL tutarında parayı bir arada dahi görmediğini, bunun dışında ödeme emrinin müvekkilinin ikamet etmediğini bildiği ortak konuta tebliğe çıkartılmasını sağlayarak takibi kötü niyetli olarak kesinleştirdiğini ve müvekkilinin maaşına haciz koydurduğunu ileri sürerek müvekkilinin Nevşehir İcra Dairesinin 2023/11946 sayılı dosyasında davalıya borçlu olmadığının tespitine, %20’den az olmamak üzere kötüniyet tazminatına karar verilmesini talep etmiştir …
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/4376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200152400)
+
 İstanbul Bölge Adliye Mahkemesinin 29.05.2025 tarihli kararı ile birleşen 2004/594 Esas sayılı dosyası yönünden davalı- karşı davacı kooperatif vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararı kaldırılarak yeniden hüküm kurulmak suretiyle birleşen 2004/594 Esas sayılı davanın reddine, karşı davanın kabulü ile itirazın iptali ile icra inkâr tazminatının tahsiline miktar itibariyle kesin olarak karar verilmiştir.
 
 …
@@ -47,21 +51,31 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2025/3572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160631600)
+
 Dosya içeriğine göre, dava değeri 64.498,56 TL olup, İlk Derece Mahkemesince 53.748,80 TL cezai şarta ilişkin işlemin iptaline karar verilerek, bu bedel yönünden davacının borçlu olmadığının tespitine karar verildiği, taraf vekillerince yapılan istinaf başvurularının ise Bölge Adliye Mahkemesince esastan reddedildiği, bu haliyle kabul edilen ve reddedilen miktarların Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 378.290,00 TL’nin altında kaldığı görülmüştür.
 
 ## Yargıtay 3. HD 2025/2382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143765500)
 
 Dosya içeriğine göre, asıl ve birleşen davanın menfi tespit davası olduğu, asıl davaya konu Bakırköy 15. İcra Müdürlüğünün 2017/5684 E. sayılı icra takibinde 317.000,00 TL asıl alacak üzerinden davacı borçlu şirket aleyhine icra takibi başlatıldığı, birleşen davaya konu Bakırköy 6. İcra Müdürlüğünün 2017/5261 E. sayılı takip dosyasında ise davacı borçlu şirket aleyhine 07.04.2017 tarihinde toplam 314.558,00 TL asıl alacak üzerinden takip başlatıldığı, asıl ve birleşen davanın kabulüne karar verildiği, asıl ve birleşen davada temyize konu edilen miktarların 317.000,00 TL ve 314.558,00 TL olup Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 378.290,00 TL’nin altında kaldığı görülmüştür.
 
 ## Yargıtay 6. HD 2025/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152611500)
+
 Somut olayda, 358.340,00 TL üzerinden dava harcının yatırılarak menfi tespit isteminde bulunulduğu, uyuşmazlığa konu değerin Bölge Adliye Mahkemesi'nin 2025 yılı karar tarihi itibari ile kesinlik sınırı olan 544.000,00 TL'yi geçmediği anlaşıldığından Bölge Adliye Mahkemesince verilen karar kesin niteliktedir.
 
 ## Yargıtay 3. HD 2025/1594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163709400)
+
 Davanın icra takibinden sonra açılan menfi tespit ve istirdat davası olduğu, davacı dava dilekçesi ile 19.242,60 TL borçlu olmadığının tespiti ile maaşından yapılan 4.100,00 TL'nin istirdatını talep ettiği, Mahkemece 5.231,75 TL borçlu olduğunun tespitine, 11.811,14 TL davalıdan tahsiline karar verilmekle, temyize konu reddedilen ve kabul edilen miktarların karar tarihi itibari ile kesinlik sınırı olan 20.520,00 TL’nin altında kaldığı anlaşılmaktadır.
 
 ## Yargıtay 5. HD 2025/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124173900)
 
 Kararın davacı tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince, uyuşmazlığın 634 sayılı Kat Mülkiyeti Kanunu'ndan (634 sayılı Kanun) kaynaklanan aidat ve ortak giderlerin ödenmemesine dayalı başlatılan icra takibine konu borcun menfi tespiti istemine ilişkin olduğu, 634 sayılı Kanun'dan kaynaklanan bu uyuşmazlıkta, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/B maddesi uyarınca zorunlu arabuluculuğa başvurunun dava şartı olduğu, dava öncesi icra takibi başlatılmasının sonuca etkisinin olmadığı gerekçesiyle istinaf başvurusunun esastan reddine kesin olarak karar verilmiştir.
 
@@ -71,13 +85,19 @@ Bölge Adliye Mahkemesince verilen 10.12.2024 tarihli ek kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122631200)
+
 Dosya içeriğine göre temyize konu edilen, davalı kooperatif tarafından İstanbul Anadolu 15. İcra Müdürlüğü'nün 2014/11614 esas sayılı dosyası ile davacı aleyhine bir kısım aidat borçlarının tahsili amacıyla yapılan icra takibinde takip toplam tutarın; 7.050,00 TL asıl alacak ve 3.234,16 TL işlemiş faiz olmak üzere toplam 10.284,16 TL olduğu görülmüştür. Bölge Adliye Mahkemesi karar tarihi olan 2024 yılı itibari ile kesinlik sınırı olan 378.290,00 Türk Lirası'nın altında kalması dikkate alındığında, temyiz isteminin miktar itibarıyla reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2024/8780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106266500)
+
 Dosya içeriğine göre davacı dava dilekçesinde hesabından bilgisi dışında çekilen üç adet kredi işlemi nedeniyle fazlaya dair haklar saklı tutulmak kaydı ile 10.000,00 TL olarak borçlu olmadığının tespitini talep ettiği, gerek dava dilekçesindeki beyanlar ve gerekse dosyada yaptırılan bilirkişi incelemesinde davacı adına 2.000,00 TL, 6.000,00 TL ve 10.000,00 TL olmak üzere toplam 18.000,00 TL 'lik çekilmiş kredi bulunduğu belirlenmiş olmakla mahkemece davanın 10.000,00 TL 'lik kredi yönünden 2.500,00 TL 'lik kısmından borçlu olunmadığının tespiti ile diğer istemler yönünden reddine karar verilmiş olmakla davacının temyize konu ettiği tutar 15.500,00 TL davalı aleyhine hükmedilen tutarda 2.500,00 TL olmakla bu durumda davacı için reddedilen ve temyize konu edilen tutar ile davalı aleyhine hükmedilen tutar Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 378.300,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 11. HD 2024/5439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063822200)
 
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine sahte bonoya dayalı olarak Bakırköy 7. İcra Müdürlüğünün 2016/17559 takip sayılı dosyası ile 600.000,00 TL alacak üzerinden icra takibi yaptığını, icra takibine konu bononun müvekkiline ait başka bir belgedeki imzanın taşınarak sahte olarak üretildiğini, sahte bonoyla ilgili davalı aleyhine Bakırköy 4. Ağır Ceza Mahkemesinin 2018/77 E. sayılı dosyası ile dava açıldığını, bu nedenlerle sahte bono nedeniyle müvekkilinin borçlu olmadığının tespitine ve %20 kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -94,6 +114,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054261300)
 
 Davacı vekili dava dilekçesinde; davalının müvekkilinin abisi olduğunu, müvekkilinin 5 adet taşınmazının ve abisi tarafından kullanılan bir otomobilinin olduğunu, 06.02.2014 tarihinde davalının kullandığı aracın sigorta işlemleri olduğu söylenerek kendisinden imza alındığını, hatta daha sonra bu işler ile uğraşmak istemeyen davacının aracı bedelsiz abisi olan davalıya devrettiğini, davalının müvekkilinin imzaladığı boş belgeyi kambiyo senedine dönüştürerek icra takibine konu ettiğini, bu belgenin davacının rızası hilafına doldurulduğunu, yapılan şikayet sonrası davalı hakkında soruşturma başlatıldığını, böyle bir kambiyo senedinin gerçek olmadığının bakılarak anlaşılabildiğini, taraflar arasında borç ilişkisinin de olmadığını ileri sürerek Kütahya 2.İcra Müdürlüğünün 2015/136 E. sayılı dosyasında takibe konu olan 400.000,00 TL'lik bono nedeniyle davacının borçlu olmadığının tespitine ve takibin durdurulmasına ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -112,11 +134,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/3930 K.
 
-Davacı vekili dava dilekçesinde; müvekkilinin annesinin adına kayıtlı daireyi davalı ...'a 330.000,00 TL bedelle başka bir yeri alma niyetiyle sattığını, sonrasında istedikleri yeri alamayınca tekrardan sattıkları evi davalı ...'dan geri almak istediklerini, davalı ...'un daireyi 450.000,00 TL bedel karşılığı devredeceğini beyan ettiğini, evin yeniden alınması için müvekkilinin vermiş olduğu 10.000,00 TL kapora dışında 410.000,00 TL bedelli senedin teminat olarak davalı ...'a verildiğini, İbrahim Ulusay'unda senedi anlaşma içinde olduğu diğer davalı ...'e ciro edip verdiğini, davalı ...'in teminat olarak verilmiş senedi kullanarak kötü niyetli olarak icra takibi başlattığını ileri sürerek takibe konu senedin senetten dolayı borçlu olmadığının tespitine, davalılar aleyhine %20 tazminata karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075383800)
+
+Davacı vekili dava dilekçesinde; müvekkilinin annesinin adına kayıtlı daireyi davalı ...'a 330.000,00 TL bedelle başka bir yeri alma niyetiyle sattığını, sonrasında istedikleri yeri alamayınca tekrardan sattıkları evi davalı ...'dan geri almak istediklerini, davalı ...'un daireyi 450.000,00 TL bedel karşılığı devredeceğini beyan ettiğini, evin yeniden alınması için müvekkilinin vermiş olduğu 10.000,00 TL kapora dışında 410.000,00 TL bedelli senedin teminat olarak davalı ...'a verildiğini, ...'unda senedi anlaşma içinde olduğu diğer davalı ...'e ciro edip verdiğini, davalı ...'in teminat olarak verilmiş senedi kullanarak kötü niyetli olarak icra takibi başlattığını ileri sürerek takibe konu senedin senetten dolayı borçlu olmadığının tespitine, davalılar aleyhine %20 tazminata karar verilmesini talep etmiştir.
 
 …
 
-Davalı ... vekili cevap dilekçesinde; senedin teminat senedi olduğunun yazılı delillerle ispatlanması gerektiğini, müvekkilinin iyi niyetli üçüncü kişi konumunda olması nedeniyle teminat senedi defi'isini müvekkiline karşı ileri sürülemeyeceğini, müvekkilinin davalı ... Ulusoyla olan ticari ilişkisinden dolayı nakdi alacağının olduğunu, dava konusu bononun da borcunun 81.300,00 TL'sine karşılık ödeme olarak müvekkiline verildiğini savunarak davanın reddi ile kötüniyet tazminatına hükmedilmesini talep etmiştir.
+Davalı ... vekili cevap dilekçesinde; senedin teminat senedi olduğunun yazılı delillerle ispatlanması gerektiğini, müvekkilinin iyi niyetli üçüncü kişi konumunda olması nedeniyle teminat senedi defi'isini müvekkiline karşı ileri sürülemeyeceğini, müvekkilinin davalı ... olan ticari ilişkisinden dolayı nakdi alacağının olduğunu, dava konusu bononun da borcunun 81.300,00 TL'sine karşılık ödeme olarak müvekkiline verildiğini savunarak davanın reddi ile kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
 …
 
@@ -130,6 +154,8 @@ Temyiz olunan Bölge Adliye Mahkemesinin 28.09.2022 tarihli kararının BOZULMAS
 
 ## Yargıtay 3. HD 2024/3684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104991400)
+
 Dosya içeriğine göre, davacının menfi tespit talebinde bulunduğu icra dosyalarından İstanbul 6. İcra Dairesi 2021/19386 esas sayılı icra dosyasının taraflarının davanın tarafları ile aynı olduğu, takip miktarının 26.510,69 TL olduğu, diğer dosyalar olan İstanbul 6. İcra Dairesi 2021/19386 ve İstanbul 31. İcra Dairesi 2021/171 esas sayılı icra takip dosyalarında alacaklının dava dışı Boğaziçi Elektrik Dağıtım Anonim Şirketi, borçlunun ise davacı olduğu anlaşılmakla, temyize konu edilen toplam miktar 26.510,69 TL olup Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
 
 …
@@ -138,9 +164,13 @@ Temyiz olunan Bölge Adliye Mahkemesinin 28.09.2023 tarihli ek kararın KALDIRIL
 
 ## Yargıtay 3. HD 2024/3301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095040700)
+
 Dosya içeriğine göre, temyiz talebinde bulunanın davalı taraf olup sadece menfi tespite ilişkin hükmün temyiz edildiği anlaşılmakla temyiz edenin sıfatına ve dilekçesinin içeriğine göre kabul edilen ve temyize konu olan toplam miktarın 26.315,83 TL olup Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 238.730,00 TL’nin altında kaldığı anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2024/2911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091640200)
 
 Davacı vekili; müvekkilinin 29.08.2017 tarihli mesken kira sözleşmesi gereğince kira yükümlülüğünü daima eksiksiz, tam ve zamanında yerine getirdiğini, davalı kiraya verenin müvekkili aleyhine Gaziosmanpaşa 1. İcra Müdürlüğünün 2022/178706 sayılı dosyası ile başlatılan icra takibi dayanak gösterilerek Gaziosmanpaşa 1.
 
@@ -159,6 +189,8 @@ Adalet Bakanlığının kanun yararına temyiz isteminin kabulü ile 6100 sayıl
 
 ## Yargıtay 6. HD 2024/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086481900)
+
 İlk derece mahkemesi kararına karşı taraflar vekillerince istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nce istinaf başvularının esastan reddine karar verilmiştir.
 
 …
@@ -166,6 +198,8 @@ Adalet Bakanlığının kanun yararına temyiz isteminin kabulü ile 6100 sayıl
 Yukarıdaki açıklamalarda da yer aldığı üzere yabancı paranın değeri serbest kur rejimi nedeniyle sürekli değiştiğinden yasal sınırların belirlenmesinde ve vekalet ücretinin takdirinde hüküm tarihinin esas alınması yasal düzenlemelerin bir gereği olduğu gibi hükmolunan şeyin gerçek ve güncel değerini yansıtması, taraflara yüklenen hak ve borçların yabancı paranın hüküm tarihindeki TL karşılığının olacağı, ilam icra dairesi aracılığıyla infaza verildiğinde; bu değerin esas alınacağı gözetildiğinde somut uyuşmazlıkta olduğu gibi gerek vekalet ücreti gerekse genel olarak parasal sınırların belirlenmesinde kullanılan ölçütlere göre temyiz sınırı ve harç bakımından yabancı paranın karar tarihindeki kur karşılığının esas alınması gerektiği, bu nedenle sayın çoğunluğun bozma gerekçesine vekalet ücreti açısından yapılan bu yanlışlığın da eklenmesi gerektiği düşüncesiyle eksik bozma yönündeki çoğunluk görüşüne katılmıyoruz.
 
 ## Yargıtay 3. HD 2024/2308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089243400)
 
 Davacı vekili; müvekkilinin davalı bankanın kendisi için tahsis ettiği kredi kartı ile küçük meblağlarla harcama yaptığını, bankanın müvekkiline gönderdiği hesap ekstresini incelediğinde 6.031,00 TL harcama yapıldığını gördüğünü, müvekkilinin bu miktar harcama yapmadığını, bunun üzerine hemen bankayı arayıp kredi kartını iptal ettirdiğini, bankaya ayrıca yazı yazarak kendi yaptığı harcama miktarlarını ödeyeceğini bildirdiğini, bankanın da cevaben aynı ekstreleri eklenmek suretiyle 7.705,00 TL ödemesi gerektiğini bildirdiğini, bu konuda Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğunu, müvekkilinin bankadan aldığı bilgiye göre Samsun ve İstanbul'dan internet üzerinden kredi kartından harcama yapıldığını öğrendiğini, harcama tarihlerinde İstanbul ve Samsun'da bulunmadığını, böyle harcamalar da yapmadığını, müvekkiline sorulmadan ilgili işyerlerine ödeme yapılmasının düşündürücü olduğunu, bu hususun bankanın güvenlik sorumluluğunu ortadan kaldırmadığını, müvekkili hakkında bankanın Gaziantep 8.
 
@@ -179,21 +213,31 @@ Borçlu, “itirazın iptali” davası için alacaklıya tanınan bir yıl gibi
 
 ## Yargıtay 3. HD 2024/2286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089080000)
+
 Direnme kararı davacı vekili tarafından temyiz edilmekle; 6100 sayılı Hukuk Mahkemeleri Kanunu’nun 373 üncü maddesinin beşinci fıkrası gereğince Dairemizce yapılan incelemede; menfi tespit talebine konu icra takibinde, takip konusu alacağın 121.803,00 TL olduğu anlaşılmakla, söz konusu miktarın Bölge Adliye Mahkemesi karar tarihi itibarıyla temyiz kesinlik sınırı olan 238.730,00 TL’nin altında kaldığı değerlendirilmiştir. Buna göre, direnme kararı konusunda değerlendirme yapılmak üzere dosyanın Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
 
 ## Yargıtay 6. HD 2024/1715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094907800)
 
 Dosya içeriğine göre; eldeki menfi tespit davasına konu husus 23.08.2021 tarihli ihtarnamede belirtilen 43.054,89-TL gecikme faizine ilişkin olup, Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 378.290,00 TL'nin altında kalması dikkate alındığında, temyiz isteminin miktar itibarıyla reddine karar vermek gerekmiştir.
 
 ## Yargıtay 7. HD 2024/1616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030547200)
+
 Dosya içeriğine göre 144.563,73 TL ecrimisil ve işlemiş yasal faiz toplamından 57.410,82 TL yönünden davalının icra takibinde haklı olduğuna, 87.152,91 TL yönünden davacının ecrimisil ve işlemiş faiz borcu bulunmadığının tespitine karar verilmiştir. Mahkemece kabul edilen ve davalı ... mirasçıları vekilince temyize konu edilen toplam miktar 87.152,91 TL olup Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 107.090,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 3. HD 2024/1399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061109100)
+
 Dosya içeriğine ve temyiz edenin sıfatına göre, davanın açıldığı tarih itibariyle davacının fazlaya ilişkin hakları saklı kalmak kaydıyla davaya konu alacağın 1.000 TL'sinden davalıya borçlu olmadığının tespiti ile 1.000 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ettiği, İlk Derece Mahkemesince verilen davanın kabulü kararına karşı davalının istinaf başvurusunun Bölge Adliye Mahkemesince reddine karar verildiği, hükme esas alınan bilirkişi raporunda menfi tespite ve istirdata esas tutarın 151.890,85 TL tespit edildiği nazara alındığında kabul edilen ve temyiz edilen miktarın Bölge Adliye Mahkemesinin karar tarihi itibari ile kesinlik sınırı olan 238.730,00 TL’nin altında kaldığı görülmüştür.
 
 ## Yargıtay 12. HD 2024/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032168200)
 
 Somut olayda, şikayetçi ...'a gönderilen 89/1-2-3 haciz ihbarnamelerinin sırasıyla 15.12.2021, 12.01.2022, 16.02.2022 tarihinde tebliğ edildiği, alacaklının haciz ihbarnamelerine itiraz edilmediğinden şikayetçinin dosyaya borçlu olarak eklenmesi ve haciz isteminin 09.03.2022 tarihinde kabul edildiği, şikayetçi borçlunun 89/1 haciz ihbarnamesi tebliğ işleminin usulsüz olduğuna ilişkin 12.03.2022 tarihli şikayetinin Konya 2. İcra Hukuk Mahkemesi'nin 4.07.2022 tarih ve 2022/133 Esas, 2022/320 Karar sayılı kararı ile süre aşımından kesin olarak reddedildiği, bunun üzerine şikayetçi borçlunun 29.07.2022 tarihinde açtığı menfi tespit davasının Konya 8.
 Asliye Hukuk Mahkemesinin 22.12.2022 tarih ve 2022/353 Esas, 2022/425 Karar sayılı kararı ile birinci haciz ihbarnamesinin usulsüz tebliğ edilmesi nedeniyle kesinleşmediği, dolayısıyla ikinci ve üçüncü haciz ihbarnamelerinin hüküm ifade etmeyeceği, davacının borçluluk sıfatının kesinleşmediğindan dava açmakta hukuki yararı bulunmadığı gerekçesi ile hukuki yarar yokluğundan usulden reddine karar verildiği, kararın 7.02.2023 tarihinde kesinleştiği, şikayetçinin icra müdürlüğünden borçlu sıfatının kaldırılarak hacizlerin iptaline karar verilmesini istediği, icra müdürlüğünce şikayetin konusu olan 24.02.2023 tarihli kararla menfi tespit davasının usulden reddedildiği, ...'ın borçlu olmadığı yönünde bir karar verilmediği gerekçesi ile talebin reddedildiği anlaşılmıştır. Borçlu tarafından açılan menfi tespit davası İİK'nın 89/3 maddesindeki 15 günlük süreden sonra açıldığından, İİK'nın 72. maddesi hükümlerine göre değerlendirilmesi gerekir. Buna göre, menfi tespit davasında verilen ret kararının, İİK'nın 72. maddesi hükmü uyarınca icra takibine etkisi bulunmadığından icra müdürlüğünün şikayete konu kararında usul ve yasaya uymayan bir yön yoktur.
@@ -203,6 +247,8 @@ Asliye Hukuk Mahkemesinin 22.12.2022 tarih ve 2022/353 Esas, 2022/425 Karar say�
 Konya 6. İcra Hukuk Mahkemesinin 3.03.2023 tarih ve 2023/104 E. 2023/113 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026826600)
 
 Mahkemece verilen karar ile dosyanın yetkili mahkemeye gönderilmesi için yasal süre içerisinde talepte bulunulmaması üzerine davanın açılmamış sayılmasına dair verilen ek kararın davacı asıl tarafından istinaf edilmesi üzerine, Kayseri Bölge Adliye Mahkemesince ek karara ilişkin istinaf başvurusunun reddine, asıl karara ilişkin istinaf incelemesi için dosyanın Ankara Bölge Adliye Mahkemesine gönderilmesine karar verilmiştir.
 
@@ -226,6 +272,8 @@ Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 01.03.2022 tarihli ve 2022/5
 
 ## Yargıtay 3. HD 2024/507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054486600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiş; davacı vekilinin, dosyaya sunulan teminat mektubunun iadesini talep etmesi üzerine Mahkemece, 01.02.2023 tarihli ek karar ile talebin reddine karar verilmiştir.
 
 …
@@ -233,6 +281,8 @@ Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 01.03.2022 tarihli ve 2022/5
 Somut uyuşmazlıkta, Mahkemece yapılan yargılama sonunda, davanın kısmen kabulüne ve davalı kurum tarafından davacı şirket aleyhine uygulanan 175.814,50 TL tutarındaki kesinti işleminin 96.272,36 TL’lik kısmından davacının borçlu olmadığının tespitine karar verilmiştir. Buna göre, davalı aleyhine hükmedilen ve temyize konu edilen miktar 96.272,36 TL; davacı aleyhine reddedilen ve temyize konu edilen miktar 79.542,14 TL olup, her iki miktarın da hüküm tarihi itibariyle temyiz kesinlik sınırı olan 238.730,00 TL’nin altında kaldığı anlaşılmakla, taraf vekillerinin temyiz dilekçelerinin miktar itibariyle reddine karar vermek gerekmiştir.
 
 ## Yargıtay 4. HD 2023/13421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115818800)
 
 Davalı ..., 'nin yaptığı icra takibi sonucu evin açık ihale ile satıldığını, satışın muvazaalı olmadığını belirterek davanın reddini istemiştir.
 
@@ -250,6 +300,8 @@ Değerlendirme bölümünün (3) nolu bendinde açıklanan nedenlerle davacı ve
 
 ## Yargıtay 3. HD 2023/3474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003595300)
+
 Dosya içeriğine göre; temyiz incelemesi sonucunda verilen Daire kararında, birleşen dava yönünden açık ve belirgin bir hatanın bulunmadığı, ancak asıl davada davacı tarafın 18.12.2012 tarihinde ıslah harcı yatırarak davanın 129.096,00 TL üzerinden istirdat davası olarak devamını talep ettiği, eş söyleyişle talebin kesinlik sınırının üzerinde olduğu anlaşılmakla, maddi hatanın düzeltilmesi talebinin kabulü ile Dairece 23.11.2022 tarihli ve 2022/494 E., 2022/820 K. sayılı kararının kaldırılmasına karar vermek gerekmiştir.
 
 …
@@ -257,6 +309,8 @@ Dosya içeriğine göre; temyiz incelemesi sonucunda verilen Daire kararında, b
 Temyiz olunan asıl dosyaya yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996155700)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabul kısmen redidne karar verilmiştir.
 

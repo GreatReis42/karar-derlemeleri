@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/1319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072232600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Taraflar arasındaki uyuşmazlığın çözümü amacıyla yapılan yargılama ve yargılama sırasında bilirkişiden alınan denetime elverişli rapor içerğine göre; davacı/takip alacaklısının davalı/takip borçlusu hakkında faturaya dayalı olarak takip başlattığı, davalı/takip borçlusunun tebliğ edilen ödeme emri üzerine takibe borca ve fer'ileri yönünden süresinde itiraz ettiği ve takibin durduğu, eldeki itirazın iptali davasının süresinde açıldığı, taraflar arasındaki ihtilafın takip dayanağı belgeye konu mal ve/veya hizmetin teslim edilip edilmediği ve/veya sunulup sunulmadığı hususundan kaynaklandığı, uyuşmazlığın halli ve taraflar arasındaki ticari ilişkinin tespiti için defter incelemesine karar verildiği, davacının ticari defterlerinde davalıdan takip tarihi itibariyle 78.551,20 TL alacaklı olduğu, davalının ticari defterlerinde davacıya takip tarihi itibariyle 78.551,20 TL borcu bulunduğu, dava konusu faturaların davalı ticari deftelerinde kayıtlı olduğu, HMK.
 
 …
@@ -34,6 +36,8 @@ de doğrulandığını belirterek alacağın ödenmesini aksi takdirde yasal yol
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2024/1318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072179600)
 
 …
 
@@ -51,6 +55,8 @@ davasının açılmış olduğu, davacı şirket tarafından 06.07.2017 tarihind
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Kayseri BAM 6. HD 2024/1232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034067900)
 
 Davacı vekili dava dilekçesinde özetle; Kayseri 1. ATM'nin 2019/980 esas sayılı dosyası ile itirazın iptali davası açtıklarını, yapılan yargılama sonunda davanın kısmen kabul kısmen reddine karar verildiğini, kararın istinaf edildiğini ve Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 2021/1134 esas 2021/1283 karar sayılı ilamı ile mahkeme kararının kaldırılmasına karar verildiğini, davalının bu dosyada sunduğu cevap dilekçesinde takibe konu faturanın şirket defterlerine kayıt edildiği ve bahse konu fatura borcunun ... ve ... tarafından üstlenildiğini, davacının da bu durumu kabul ettiğini ve dolayısıyla şirket borcunun sona erdiğini beyan ettiğini, takibe konu faturadaki malın teslim alındığını, borcun sona erdiğini ileri sürdüğüne göre ispat külfetinin davalıda olduğunu, Kayseri 2.
 
@@ -71,6 +77,8 @@ KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 20/03/2024 tarih
 
 ## İstanbul BAM 17. HD 2024/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081676400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacının lehe delil vasfındaki ticari defterlerinde davalıdan 20.650,00 TL alacaklı olduğu, davalının ticari defterlerini bilirkişi incelemesi için sunmadığı, bu nedenle davacı kayıtlarına itibar edildiği, davalının vergi dairesine BA formu ile faturayı bildirdiği, faturayı bildirmesine rağmen süresi içerisinde faturayı iade etmediği gibi faturaya itiraz da etmediği, davalının bu tespitlerin aksini ispatlayamadığı gerekçesiyle davanın kabulü ile alacak likid olduğundan davacı lehine icra tazminatına karar verilmiştir.
 
 …
@@ -82,6 +90,8 @@ Davalı taraf, ticari defterlerini inceleme gün ve saatinde sunmayarak davacın
 
 ## İstanbul BAM 3. HD 2024/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021494900)
+
 Asliye Ticaret Mahkemesinin 2021/526 esas sayılı İtirazın İptali davası kapsamında sunulan 25.01.2022 tanzim tarihli kök bilirkişi raporundan sonra '' muhtelif mahsup '' olarak ibraz edilmişse de delil olarak değerlendirmeye alınamayacak bir usulde ibraz edilmiş olduğu, bu hususu destekler nitelikte olan, Yargıtay Hukuk Genel Kurulu 11.02.2020 tarihli, 2017/2076E, 2020/117K sayılı ilamında açıkça yer aldığı üzere, '' İtirazın iptali davalarında alacaklı, takipte dayanmadığı belgeler dışındaki başka belgelere dayanamaz... İtirazın iptali davasında takip talebinde gösterilen borç ve borcun sebebi ile bağlılığın asıl olmasına göre kaynak belgeye (temel alacak-sözleşme) itibar edilmesi gerekmektedir.'' şeklinde olduğu, icra takibine konu edilmeyen faturanın, müvekkili tarafından tahsilinin beklenmesi ve işbu takibe itiraz edilmesi halinde akabinde itirazın iptali davası açılması ve itirazın iptali davasının temelinde hukuka uygun icra takibi ve fatura bulunmadığı gerekçesiyle karşı tarafça talep edilen ve gerekçeli karar hükmünde '' ...
 
 12.04.2021 son ödeme tarihli faturada, 99.568,74 TL mahsup bedeli dikkate alındığında15.03.2021 son ödeme tarihli fatura için asıl alacak 48.568,24 TL, Gecikme faizi 1.813,21 TL, Faizin KDV'si 326,38 TL olarak yapılan hesaplama dikkate alındığında...'' şeklinde yer verilen, asıl alacağın ve faizlerinin dayandırıldığı faturalandırma miktarının mevcut bir kullanım borcunu içerip içermediği ve müvekkili tarafça ödenen güvence bedelinden mahsup edilip edilmediği hususunda açık bir bilgi ve belge bulunmadığı, karşı tarafın bu hususu delillendiremediği, bu sebeplerle ilk derece mahkemesi tarafından verilen kararın kaldırılması gerektiği, istinaf gerekçelerinde incelenmesi gereken bir diğer hususun ise, borcu kabul anlamına gelmemek kaydıyla borca yürütülen ve hükmedilen faizlerin de hukuka aykırı olduğu, şöyle ki; itirazın iptali davasının dayanağı olan ve itirazların temelini oluşturan hukuka aykırı şekilde başlatılan icra takibinde, hukuka uygun bir fatura bulunmadığından hangi alacak için takip tarihine kadar işlemiş faiz ve işleyecek faiz oran ve miktarları ile istenen gecikme zammı ve gecikme zammı üzerinde % 16 KDV talep edilmesi de belirsiz olduğundan bu sebeplerle de kararın usul
@@ -89,9 +99,11 @@ ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. HMK.n
 
 …
 
-TL mahsup edildiği görülmüştür.Dosya kapsamındaki 15.03.2021 son ödeme tarihli fatura ödenecek tutarı 75.623,90 TL'dir. 12.04.2021 Son ödeme tarihli faturadaki, 99.568,74 TL mahsup bedeli dikkate alındığında, 15.03.2021 Son ödeme tarihli fatura için asıl alacak 48.568,24 TL üzerinden fatura son ödeme tarihi, takip tarihi dikkate alınarak hesap yapılmış, Gecikme faizi, 1.813,21 TL Faizin KDV'si, 326,38 TL olarak hesaplanmıştır. Mahkemece hükme esas alınan bilirkişi raporu ,uyuşmazlığı çözümlenmesine katkı sağlayacak nitelikte bulunmamaktadır.Zira; takibe konu faturadaki kullanım süresi ile kapanış faturasının kullanım süreleri ve miktarları karşılaştırılmamış, davacıdan tahsil edildiği tartışmasız olan güvence bedellerinin mahsup edilip edilmediği tesbit edilmemiş,kapanış faturasının hangi borç için düzenlendiği de açıklanmamıştır. Bu sebeplerle,mahkemece kapanış faturasına esas tahakkuk belgeleri celp edilerek, dosyada ilk rapor düzenleyen bilirkişi Adnan Urgancı'dan yukarıda yazılı hususlarda inceleme içeren,denetime elverişli bilirkişi raporu alınmak suretiyle sonuca gidilmesi gerektiğinden, davalı istinaf talebinin kabulü ile kararın kaldırılmasına karar verilmesi gerekmiştir.
+TL mahsup edildiği görülmüştür.Dosya kapsamındaki 15.03.2021 son ödeme tarihli fatura ödenecek tutarı 75.623,90 TL'dir. 12.04.2021 Son ödeme tarihli faturadaki, 99.568,74 TL mahsup bedeli dikkate alındığında, 15.03.2021 Son ödeme tarihli fatura için asıl alacak 48.568,24 TL üzerinden fatura son ödeme tarihi, takip tarihi dikkate alınarak hesap yapılmış, Gecikme faizi, 1.813,21 TL Faizin KDV'si, 326,38 TL olarak hesaplanmıştır. Mahkemece hükme esas alınan bilirkişi raporu ,uyuşmazlığı çözümlenmesine katkı sağlayacak nitelikte bulunmamaktadır.Zira; takibe konu faturadaki kullanım süresi ile kapanış faturasının kullanım süreleri ve miktarları karşılaştırılmamış, davacıdan tahsil edildiği tartışmasız olan güvence bedellerinin mahsup edilip edilmediği tesbit edilmemiş,kapanış faturasının hangi borç için düzenlendiği de açıklanmamıştır. Bu sebeplerle,mahkemece kapanış faturasına esas tahakkuk belgeleri celp edilerek, dosyada ilk rapor düzenleyen bilirkişi ...'dan yukarıda yazılı hususlarda inceleme içeren,denetime elverişli bilirkişi raporu alınmak suretiyle sonuca gidilmesi gerektiğinden, davalı istinaf talebinin kabulü ile kararın kaldırılmasına karar verilmesi gerekmiştir.
 
 ## Ankara BAM 22. HD 2024/1206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078187900)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacıya talebi üzerine muhtelif inşaat malzemesi temin ettiğini ve karşılığında 23/08/2019 tarihli 30.000,00 TL bedelli fatura düzenlediğini, davacının ödeme yapmadığını, fatura alacağına karşılık olarak müvekkili adına bir takım işler yaptığını ve takibe konu faturanın davacı tarafından buna istinaden düzenlendiğini, müvekkilinin fatura alacağının davacı yanca kesilen fatura miktarından fazla olduğunu savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -109,6 +121,8 @@ Dayanak Ankara 15.İcra Müdürlüğünün 2021/12533 Esas sayılı takip dosyas
 
 ## Ankara BAM 22. HD 2024/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085601000)
+
 Davalılar cevap vermemiştir.
 
 …
@@ -124,6 +138,8 @@ Dava, cari hesaptan kaynaklanan alacağın tahsili talebi ile başlatılan takib
 İtirazın iptali davaları, icra takibine sıkı sıkıya bağlı davalardandır. Davanın takibe bağlılığı alacağın miktarı bakımından söz konusu olduğu gibi alacağın kaynağı bakımından da geçerlidir. Davaya konu icra takibinde takip dayanağı olarak cari hesap alacağına dayanılmıştır. Bu sebeple davanın takip ve dava konusu yapılan cari hesap alacağı ile sınırlı olarak uyuşmazlığın çözümlenmesi gerekmektedir. Dosya kapsamında alınan bilirkişi raporunun incelenmesinden faturaların davacı ve davalı şirket arasında düzenlendiği bir başka ifade ile cari hesap ilişkisinin davacı ve davalı şirket arasında olduğu, davalı şahısların cari hesap kapsamında sorumluluklarının bulunmadığı, çeklerin ise iş bu davanın konusu olmadığı anlaşıldığından mahkemece bu gerekçelerle davalılar ... ve ... aleyhine açılan davanın reddine karar verilmesi gerekirken yazılı olduğu şekilde davanın kabulüne karar verilmesi doğru değildir.
 
 ## Ankara BAM 22. HD 2024/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078185200)
 
 Davalı cevap dilekçesi sunmamış, yargılamaya katılmamıştır.
 
@@ -141,6 +157,8 @@ Dayanak Ankara 30.İcra Müdürlüğünün 2021/2734 Esas sayılı takip dosyas�
 
 ## İstanbul BAM 13. HD 2024/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048234800)
+
 TBK'nın 99. maddesinde "Konusu para olan borç Ülke parasıyla ödenir. Ülke parası dışında başka bir para birimiyle ödeme yapılması kararlaştırılmışsa, sözleşmede aynen ödeme veya bu anlama gelen bir ifade bulunmadıkça borç, ödeme günündeki rayiç üzerinden Ülke parasıyla da ödenebilir. Ülke parası dışında başka bir para birimiyle belirlenmiş ve sözleşmede aynen ödeme ya da bu anlama gelen bir ifade de bulunmadıkça, borcun ödeme gününde ödenmemesi üzerine alacaklı, bu alacağının aynen veya vade ya da fiilî ödeme günündeki rayiç üzerinden Ülke parası ile ödenmesini isteyebilir." Düzenlemesi bulunmaktadır. Maddenin son fıkrasında Ülke parası dışında, başka bir para birimiyle belirlenmiş para alacaklarının aynen ödenmesine imkan tanınmıştır. Bu yönüyle anılan madde , 818 sayılı Borçlar Kanunu'nun 83. maddesinden farklı bir düzenleme içermektedir. Gerçekten de 818 sayılı BK'nın 83. maddesinin son fıkrasında, "Yabancı para borcunun vadesinin ödenmemesi halinde alacaklı, bu borcu vade veya fiili ödeme günündeki rayice göre Türk Parası ile ödenmesini isteyebilir. " düzenlemesi bulunmaktaydı.
 İlk derece mahkemesince gerekçeli kararda belirtilen Hukuk Genel Kurulu kararı 818. sayılı BK'nın yürürlükte bulunduğu dönemde verilmiştir. Yargıtay 19. Hukuk Dairesinin 20.06.2013 tarih ve 2013/7875 - 11547 E- K sayılı kararı da benzer niteliktedir. Bu kararlardan sonra TBK'nın 99. maddesi ile getirilen düzenleme dikkate alındığında, döviz alacağının aynen ödenmesinin talep edilebileceği anlaşılmaktadır. Bu durumda davacı, fatura ve sözleşmedeki kayıt nedeniyle aynen ödeme talep edebilir. İİK'nın 58. maddesindeki düzenleme, icra takip harcın belirlenmesine ilişkin olup UYAP ortamında başlatılan takiplerde harcın sistem tarafından otomatik olarak hesaplanıp tahsil edildiği anlaşılmaktadır. Takip bu nedenle geçerli olduğundan, Mahkemece işin esası incelenerek bir karar verilmesi gerekir. İlk derece mahkemesince dava şartı yanlış değerlendirilerek karar verildiğinden, istinafa konu kararın HMK'nın 353/1.a.4 maddesi uyarınca kaldırılmasına dair aşağıdaki karar verilmiştir." şeklindedir . İstanbul BAM 14.
 Hukuk Dairesi'nin gerekçesinde de belirttiği üzere, Mahkeme kararında yer verilen Hukuk Genel Kurul Kararı ve sonrasında bu doğrultuda verilen Yargıtay Daire kararlarından sonra TBK'nın 99. maddesi ile getirilen düzenleme dikkate alındığında, döviz alacağının aynen ödenmesinin talep edilebileceği anlaşılmaktadır. Bu durumda davacı, fatura ve sözleşmedeki kayıt nedeniyle aynen ödeme talep edebilir. İİK'nın 58. maddesindeki düzenleme, icra takip harcın belirlenmesine ilişkin olup UYAP ortamında başlatılan takiplerde harcın sistem tarafından otomatik olarak hesaplanıp tahsil edildiği anlaşılmaktadır. Takip bu nedenle geçerli olduğundan, Mahkemece işin esası incelenerek bir karar verilmesi gerekirken dava şartı yanlış değerlendirilerek yukarıdaki şekilde karar verilmesi yerinde görülmemiştir.Kaldı ki; davaya konu takip talebinde ve ödeme emrinde 30.532,60 USD yabancı para alacağının Türk Lirası karşılığı gösterilmemiş ise de takip talebi ve ödeme emrinde yabancı para ( 30.532,60 US) talebi yanında 516.264,79 TL. Alacak talebininde bulunduğu, TL.
@@ -149,6 +167,8 @@ Alacak talebine de borçlunun itirazı üzerine 516.264,79 TL. ile 30.532,60 USD
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 1. Asliye Ticaret Mahkemesi'nin 22/02/2024 tarih ve 2023/611 Esas - 2024/114 Karar sayılı kararının HMK'nın 355, 297 353/1-a4 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044631600)
 
 HD' nin 2015/12329 E., 2016/6138 K. ve 2014/11846-15110 E.K. sayılı kararları da bu yöndedir.)Somut olaya döndüğümüzde; davacı tarafın ticari defter ve kayıtları ile davacı tarafa ait BS formu ile davalı tarafa ait BA formlarının incelenmesi suretiyle mali müşavir bilirkişi tarafından düzenlenen rapor içeriğindeki tespitler de gözetildiğinde, davaya konu alacağın dayanağı olan faturaların davalı tarafça BA formu ile vergi dairesi müdürlüğüne bildirildiği, bu durumda takibe konu alacağa dayanak fatura içeriğindeki malların davalı tarafa teslim edildiğinin kabulü gerektiği, davalı tarafça cevap dilekçesinde, davacı tarafın sattığı ürünlerin ayıplı olduğu ileri sürülmüş ise de, davalı tarafça BA formu ile vergi dairesine bildirdiği cari hesaba konu faturalara (TTK 21/2) süresi içerisinde itiraz ettiğini, faturaları iade ettiğini, davacı tarafa süresi içerisinde ayıp ihbarında bulunup ayıplı malları iade ettiğini ispat edememiştir.
 Bu durumda fatura içeriğinin kesinleştiği, davalı tarafça bu faturalara konu ayıplı mallardan kaynaklı zararının olduğuna ilişkin davacı adına düzenlenmiş yansıtma faturasının olmadığının dosya kapsamı itibariyle tespit edildiği, bu durumda davalının BA formu ile vergi dairesine bildirdiği faturalara konu borcun ödendiğini kanıtlaması gerekmektedir. Davaya konu icra takibinden sonra dava tarihinden önce davalı tarafça davacıya 02.06.2020 tarihinde 2.293,92 TL tutarlı ödeme yaptığı, davacı tarafça bu ödeme düşülmeden istinafa konu itirazın iptali davasının açıldığı, ödeme yapılan miktar yönünden dava açılmasında davacının hukuki menfaatinin olmadığı, TBK. 100 madde gözetilerek dava tarihi itibariyle davacı alacağının tespiti gerekmekte ise de, bilirkişi raporunda belirtildiği üzere davacı tarafın ticari defterlerine göre davalı tarafından 02.06.2020 tarihinde yapılan 2.293,92 TL.

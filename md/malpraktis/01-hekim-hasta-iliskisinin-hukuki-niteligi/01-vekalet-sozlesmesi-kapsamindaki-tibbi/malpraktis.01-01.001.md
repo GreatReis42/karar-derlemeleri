@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
+
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
 
@@ -43,7 +45,9 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2024/356 K.
 
-Davacı vekili; davalı gerçek kişilerin müvekkiline ait Antalya İli Kepez İlçesi Muratpaşa Mahallesi 3446 ada 22 ve 23 parselde kayıtlı bulunan taşınmazda kiracı olduklarını, müvekkili ve eşinin yaşlı olmaları nedeniyle bu kişilerin müvekkiline bazı işlerde yardım ettiklerini, müvekkilinin davalı ...’tan yardım istediği bir gün bu kişinin müvekkilinin yaşlı ve hasta olmasından faydalanarak kiracısı oldukları 3446 ada 22 ve 23 parselin satışını kapsayan 27.08.2007 tarihli özel vekâletnamenin davalı ...’un kızı olan diğer davalı ... Aras adına düzenlendiğini, davalı ... Aras'ın da söz konusu taşınmazları abisi olan diğer davalı ... yardımıyla davalı Hal Birlik Petrolcülük Turizm Tarım Orman ve Su Ürünleri San. ve Tic.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055769700)
+
+Davacı vekili; davalı gerçek kişilerin müvekkiline ait ...de kayıtlı bulunan taşınmazda kiracı olduklarını, müvekkili ve eşinin yaşlı olmaları nedeniyle bu kişilerin müvekkiline bazı işlerde yardım ettiklerini, müvekkilinin davalı ...’tan yardım istediği bir gün bu kişinin müvekkilinin yaşlı ve hasta olmasından faydalanarak kiracısı oldukları 3446 ada 22 ve 23 parselin satışını kapsayan 27.08.2007 tarihli özel vekâletnamenin davalı ...’un kızı olan diğer davalı ... adına düzenlendiğini, davalı ...'ın da söz konusu taşınmazları abisi olan diğer davalı ... yardımıyla davalı Hal Birlik Petrolcülük Turizm Tarım Orman ve Su Ürünleri San. ve Tic.
 
 …
 
@@ -65,9 +69,13 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2023/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920486900)
+
 Vekâlet ilişkisine konu Ankara 19. Asliye Hukuk Mahkemesinin 2006/152 Esas sayılı dosyasından; davacının 20.05.2004 tarihinde geçirdiği trafik kazasında dava dışı diğer iki kişiyle birlikte yaralandığı, davalı avukat eliyle tazminat davasının 12.04.2006 tarihinde açıldığı, söz konusu yargılamada davacının malûliyet oranının 24.09.2007 tarihli Adli Tıp Kurumu raporu ile tespit edildiği, rapor taraflara tebliğ edilememiş ise de 19.02.2008 tarihli duruşmada okunarak taraf vekillerine celse arasında gelen rapora karşı beyanda bulunmak üzere süre verildiği ve bu suretle taraflarca öğrenildiği, hesap uzmanı bilirkişinin öncelikle dosyadaki bir kısım eksiklikler nedeniyle ön rapor verdiği, asıl raporun 04.11.2009 tarihinde tanzim edilerek iş göremezlik tazminatı miktarının hesaplandığı ve davalı avukatın 10.12.2009 tarihinde maddi tazminat talebini 17.689,15 TL yükselterek ıslah ettiği anlaşılmaktadır.
 
 ## Yargıtay HGK 2022/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
 
 4\.
 
@@ -90,6 +98,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay HGK 2021/1588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734282500)
+
 4\.
 
 …
@@ -106,6 +116,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724731300)
+
 Davacı vekili; müvekkilinin makatta ağrı ve kanama şikayeti ile geldiği davalı hastanede, 14.10.2009 tarihinde ameliyat edildiğini, ertesi gün hemşire tarafından ağrı kesici iğne yapılarak taburcu edildiğini, taburcu olmasından sonra bacağında ağrı, hareketsizlik, güçsüzlük ve uyuşma başladığını, bunun üzerine gittiği görüntüleme merkezinde 30.10.2009 tarihli rapor ile siyatik sinir lezyonu teşhis edildiğini, adam çalıştıran sıfatıyla sorumlu olan davalı hastanenin kusuru nedeniyle sakat kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -117,6 +129,8 @@ Davalı vekili; davacının öncelikle zarara uğradığını ispatla yükümlü
 Türk hukukunda ise, hastaneye kabul sözleşmesinin, asıl edimini oluşturan tıbbî tedavi ediminin ait olduğu tip, yani vekâlet sözleşmesi hükümlerine tabi tutulması, ancak diğer yükümlülüklere ilişkin tipik sözleşme hükümlerinin de niteliklerine uygun düştüğü oranda kıyasen uygulanmasının amaca elverişli olacağı belirtilmiştir (Er, s. 70,71).
 
 ## Yargıtay HGK 2021/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686500200)
 
 Davacı vekili 20.03.2009 tarihli dava dilekçesiyle; diş sağlığı problemi nedeniyle davalı diş hekimine başvuran müvekkiline 02.02.2009 tarihinde operasyon yapıldığını ancak davalının hatalı ve kötü müdahaleleri nedeniyle müvekilinin zarar gördüğünü, rahatsızlığının ise tedavi edilemediğini, davalının vekil sıfatıyla en hafif ihmal ve özensizliğinden dahi sorumlu olduğunu, iyileşme süresinin olağandışı uzaması ve çekilen ıstıraplar nedeniyle müvekkilinin maddi, manevi zarara uğradığını ileri sürerek 10.000TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslahla maddi tazminat talebini 1.965,39TL’ye yükseltmiştir.
 
@@ -134,6 +148,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sa
 
 ## Yargıtay HGK 2020/346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602823300)
+
 Mütevaffanın Hepatit-B virüsü yüzünden rahatsızlandığının anlaşılması üzerine, nakledilen kanların vericileri yeniden ve daha ileri seviyeli testlerden geçirilmiş, bu kez vericilerden birinde düşük değerde olmakla birlikte virüsün varlığı tespit edilmiştir. Mahkemece yapılan bilirkişi incelemesinde bilirkişi heyeti üyelerinden iç hastalıkları ana bilim dalı başkanınca verilen mütalaada, donörde bulunan değerin düşük bir titre olmakla birlikte verilen kanın bulaşıcılığı olduğunu gösteren bir bulguyu ifade ettiği, tek seferlik malzemelerin tercih edilmesi nedeniyle hastalığın hastanede kullanılan malzemelerden bulaşmasının mümkün görülmediği, virüsün cinsel ilişki, berber malzemeleri, uyuşturucu kullanımı gibi yollarla da bulaşabileceği ancak hastanın seksen dört yaşında bir kadın olduğu gözetildiğinde bu ihtimâllerin olası görülmediği, hastanın hepatit tablosuna, kuvvetle muhtemelen, verilen bulaşıcılık taşıyan kanın sebep olduğu ifade edilmiştir. Yine aynı raporda Sağlık Bakanlığının kan nakline ilişkin yönetmeliğinde zorunlu tutulmamakla beraber hepatit hastalığının daha ileri tetkiklerle tespitinin mümkün olduğu da açıklanmıştır.
 
 Yukarıda ayrıntıları ile açıklandığı üzere yaşam ve buna bağlı olarak sağlık hakkı en temel haklardan olup mevzuatımızda da koruma altına alınmıştır. Bireyin kendisini veya yakınlarını emanet ettiği kişilerden azami özen ve dikkati göstermesini beklemesi çok doğal olduğu gibi hasta ile doktor yahut hastane arasındaki ilişkide yerleşik içtihatlarla uygulanması gerektiği kabul edilen vekâlet sözleşmelerinin temeli de aynı özen borcuna dayanır. Vekâlet sözleşmelerinde kural, genel ispat kurallarına paralel olarak, vekilin işleminden zarar görüldüğünün iddia edilmesi hâlinde bu iddianın vekil eden tarafından ispatlanmasıdır. Ne var ki somut olayda davacılar murisine verilen kanda, tek başına hasta etmeye yeterli olup olmayacağı konusunda tıbben kesin yargıya varılamayacağı mütalaa edilmekle birlikte, Hepatit B virüsünün mevcut olduğu ve ölümün bu hastalık nedeniyle ortaya çıkan tablo sonucunda gerçekleştiği anlaşılmaktadır.
@@ -142,6 +158,8 @@ Davalı hastanenin kendi kan deposunu kullanırken donörlerin bağışladığı
 Yasal prosedüre uygun şekilde kurulup işletilen ve denetim mekanizması dâhilinde çalışarak veri bağışı ve nakli sağlayan kan merkezlerinden temin edebilecekken, hastaya daha hızlı müdahale edilebilmesi gayesiyle dahi olsa, kendisinin oluşturduğu sistemden kan temin eden davalı hastanenin azami seviye özen ve dikkati göstermesi gerekir. Verilen kanda ölüme sebep olan hastalığa ilişkin bulaşıklık bulunduğu ortadayken artık hastalığın bu kandan değil, başka bir suretle bulaştığını davalı hastane ispat etmelidir. Ne var ki dosya kapsamı itibariyle bu husus ispat edilememiştir. Hâl böyle olunca mahkemece illiyet bağının tam olarak tespitinin mümkün olmadığı gerekçesiyle davalı hastane yönünden asıl ve birleşen davanın reddine karar verilmesi usul ve yasaya aykırı olup hükmün bozulmasını gerektirir.
 
 ## Yargıtay HGK 2019/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510865200)
 
 Davalılar, zamanaşımı olduğunu savunarak davanın reddini dilemişlerdir.
 
@@ -161,6 +179,8 @@ S O N U Ç: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kar
 
 ## Yargıtay HGK 2015/1339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115867200)
+
 Davalı, yargı yolu noktasında davanın reddini dilemiştir.
 
 Mahkemece davalı Üniversitenin 2809 sayılı Yüksek Öğretim Kurumları Teşkilatı Kanunu hükümleri uyarınca kamu tüzel kişisi olup kamu hizmeti sunduğu, bu nedenle hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zarardan dolayı idari yargının görevli olduğu gerekçesi ile yargı yolu bakımından mahkemenin görevsizliğine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -173,6 +193,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararı
 
 ## Yargıtay HGK 2011/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77020500)
+
 Davalı, gerek asıl alacak için gerekse ıslah ile arttırılan kısım yönünden davanın zaman aşımına uğradığını, .. parselin davacının kendisine olan borcu için satıldığını, ... parseli kendisinin satmadığını savunarak davanın reddini dilemiştir.
 
 Mahkemece, ıslah talebi de değerlendirilerek 10.989.40 YTL.nin 19.04.2001 satış tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -182,6 +204,8 @@ Mahkemece, ıslah talebi de değerlendirilerek 10.989.40 YTL.nin 19.04.2001 sat�
 Kural olarak vekâlet sözleşmesinin kapsamı, Borçlar Hukukumuzun genel hükümlerine ve genel ilkelere bağlı olarak tarafların rızalarına göre belirlenir. Ancak, şahsa sıkı sıkıya bağlı hakların vekâlet sözleşmesinin konusunu oluşturması hukuken olanaklı değildir. Sözleşme özgürlüğü ilkesi gereği bu emredici kural dışında kalan her konuda vekâlet sözleşmesi yapılabilir. Eğer, tarafların iradeleri sözleşmenin kapsamının belirlenmesi konusunda yol gösterici değil ise veya sözleşmede bu hususa değinilmemiş ise BK.m.388/1’in düzenlemesine göre sözleşmenin kapsamı sözleşmenin ilişkin olduğu (taalluk eylediği) işin niteliğine göre belirlenecektir.
 
 ## Yargıtay HGK 2011/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17065500)
 
 Davalılar, kendilerine yüklenecek herhangi bir kusur bulunmadığını savunarak davanın reddine karar verilmesini dilemişlerdir.
 
@@ -201,6 +225,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2007/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76753000)
+
 Davacı, davalının yanlış tedavi uygulaması nedeniyle eşinin ölümüne neden olduğunu ileri sürmüş; mahkemece, davanın Sağlık Bakanlığı’na karşı açılması gerektiği; davalıya husumet yöneltilemeyeceği gerekçe gösterilerek yazılı şekilde karar verilmiştir.
 
 …
@@ -208,6 +234,8 @@ Davacı, davalının yanlış tedavi uygulaması nedeniyle eşinin ölümüne ne
 Hasta, tedavi olmak üzere doktora başvurmakla, bir “vekalet ilişkisi” kurulmuş olacağından normal şartlarda doktor ile hasta arasındaki uyuşmazlıklarda vekalet sözleşmesi hükümleri geçerlidir. Kamuya ait sağlık kuruluşlarındaki doktor ve diğer sağlık personeli kamu görevlisi olduğundan, hastaya zarar verilmesi halinde ise “hizmet kusuru” söz konusu olur.Kamu görevlisinin ancak zarar verme kastıyla kin, garez, husumet, kıskançlık, intikam vb. duyguların etkisiyle yaptığı işlem ve eylemlerinde kişisel kusuru olabilir.
 
 ## Yargıtay HGK 2003/113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16303600)
 
 Dava, maddi ve manevi tazminat istemine ilişkindir.
 
@@ -222,6 +250,8 @@ Ne var ki doğru bir sonuca varılabilmesi için bu tür uyuşmazlıklarda hangi
 Sonuç: Taraf vekillerinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle (ONANMASINA)
 
 ## Yargıtay 3. HD 2026/4415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227825200)
 
 Davacılar vekili; davacılar ... ve ...'un kızı, diğer davacıların kardeşi olan ...'un ayrı yumurta ikizi olan kardeşine göre gelişme geriliği ve kafasında şekil bozukluğu oluşması nedeniyle davalı doktor ... tarafından muayene edilerek ameliyat edilmesine karar verildiğini, ameliyatın basit bir operasyon olduğunun belirtildiğini, ancak ameliyatın yaklaşık 15 saat sürerek ...'ın 40 gün yoğun bakımda kaldığını, bu sürede hastane yetkililere tarafından hiçbir bilgi verilmediğini, 10.04.2008 tarihinde taburcu edildiğini, müvekkillerinin, çocukta göz takibinin olmadığını ve duymadığını anladıklarını, bunun üzerine çocuğu tekrar doktora götürdüklerini, doktorun “bu konuda bilgimiz vardı ancak düzelme ümidiyle size bilgi vermedik” şeklinde müvekkillerine söylediğini, doktorun müvekkillerine bilgi vermemesi ve aydınlatma yükümlülüğünü yerine getirmemesi nedeniyle kusurlu olduğunu, davalıların özen yükümlülüğüne aykırı davrandığını ileri sürerek; davacı ... için fazlaya ilişkin hakları saklı kalmak şartıyla günde üç bakıcı olmak üzere 300.000,00 TL bakıcı masrafı, 200.000,00 TL manevi tazminat; baba ... için 150.000,00 TL, anne ... için 150.000,00 TL, diğer davacı kardeşler için ayrı ayrı
 5.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL manevi tazminat, %100 iş gücünü kaybeden ... için 150.000,00 TL maddi tazminatın olay tarihi olan 10/04/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; davacılar vekili 26.06.2013 tarihli dilekçesiyle, davacı ... için %100 iş gücü kaybına ilişkin 150.000,00 TL'lik maddi tazminatı 250.000,00 TL'ye; 300.000,00 TL'lik bakıcı masrafını 1.200.000,00 TL'ye; manevi tazminat talebini 200.000,00 TL'den 220.000,00 TL'ye; manevi tazminatı baba ... için 150.000,00 TL'den 170.000,00 TL'ye, anne ... için 150.000,00 TL'den 170.000,00 TL'ye, diğer davacı kardeşler için ayrı ayrı 5.000,00'er TL'den ayrı ayrı 20.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL'den 680.000,00 TL olarak ıslah etmiştir.

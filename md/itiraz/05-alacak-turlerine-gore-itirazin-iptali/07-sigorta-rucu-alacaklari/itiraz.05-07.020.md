@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655205300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''.....
 
 …
@@ -32,9 +34,13 @@ Maddesi uyarınca kamu düzenine ilişkin aykırılıkların öncelikle incelenm
 
 ## İstanbul BAM 44. HD 2021/269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639689800)
+
 GEREĞİ DÜŞÜNÜLDÜ:Davanın, tacir olan sigorta şirketinin, dava dışı kendi sigortalısına nakliyeden kaynaklanan zararı ödeyerek, nakliye firması ve nakli sağlayan havayolu şirketine rücuu için başlattığı icra takibine yapılan itirazın iptali davası olduğu tespit edilmiştir. İstanbul Bölge Adliye Mahkemesinin görevini belirleyen HSK'nın 01/06/9/2020 tarihli iş bölümleri kararında 12-13-14-43 HD'nin görevini belirleyen 5. Maddesinde belirtilen ....ile taşıma (kara, hava, deniz ve uluslararası sözleşmeler dahil) ve sigorta hukukundan kaynaklanan alacak davaları yanında İİK 67.maddesine dayalı itirazın iptali davaları ve İİK 72.maddesinden kaynaklanan borçlu olmadığının tespiti davaları sonunda verilen hüküm ve kararlar kapsamında kaldığından, mahkememizin görevsizliğine, dosyanın 12-13-14-43 HD ye gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2021/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634620500)
 
 21 adet LCD Tv'nın çalındığı öğrenilmiş, hasarın Türkiye’den Macaristan’a kadar olan nakliye esnasında oluştuğunun ve organize kişi/kişilerce konteynıer mühürlerinin kırılarak emtianın çalınmış olabileceği, söz konusu emtianın, nakliyeci firma sorumluluğu ve denetimi altında bulunduğu sırada çalınmış olması sebebi ile meydana gelen eksiklikten/hırsızlıktan davalı taşımacının sorumlu olduğu tespit edildiğini ve hasar hesaplandığını, hesaplanan tazminatın dava dışı sigortalıya müvekkil tarafından ödendiğini, zararın tazmini amacıyla davalı tarafa 09.04.2014 tarihinde dava dışı sigortalı tarafından, 04.06.2014 tarihinde müvekkili tarafından rücu ihtarlan gönderilmişse de; olumlu bir netice alınamadığını, COTIF/CIM konvansiyonunun taşıma sorumluluğunu düzenleyen 23/1.
 Maddesinde yazılı "taşımacı, eşyanın teslim alımından teslim edilişine kadar meydana gelen, eşyanın kaybı veya kısmi kaybından ve hasarı ile kullanılan demiryolu alt yapısı ne olursa olsun, teslim süresinin aşılmasından doğan zarardan sorumludur” hükmü gereğince, taşımak üzere gönderenden tam ve sağlam aldığı emtianın kaybından ve meydana gelen zarardan müvekkile karşı sorumlu olduğunu, hasar nedeniyle dava dışı sigortalı şirkete 02.06.2014 tarihinde 24.107,62 EURO hasar tazminatı ödendiğini, müvekkilin sigortalısına yapmış olduğu hasar tazminatı ödemesi neticesinde TTK 1472 ve TBK alacağın temliki hükümleri gereği, sigortalının hasar sorumlusuna mevcut haklarına halef olduğunu, müvekkilin haklı alacağın tahsili amacıyla davalı taşımacı aleyhine B.çekmece ... İcra müdürlüğünün ... E. Sayılı dosya ile icra takibi başlatmış ise de; takibin davalı/borçlunun haksız itirazı nedeniyle durduğunu, davalı/borçlu taşımacının itirazı haksız olduğundan, takibe yapılan itirazın iptaline karar verilmesini talep ve dava etmiştir.
@@ -48,6 +54,8 @@ A.Ş.'nın Çerkezköy/Tekirdağ konteynır terminalinden, ara taşıyıcı Drag
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629570100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, İstanbul 3. Sulh Hukuk Mahkemesi'nin 2010/1355 Esas sayılı dosyasında alınan bilirkişi raporuna göre hasardan davalının sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -64,12 +72,16 @@ H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere, 1-Davacı vekilinin ist
 
 ## İstanbul BAM 40. HD 2020/4456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625464400)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, TTK'nın 1472. maddesi kapsamında davacı tarafından sigortalısına ödenen tazminatın halefiyet yoluyla tahsili amacıyla yapılan icra takibine vaki itirazın iptali istemine ilişkindir. Dosyadaki uzun süreli araç kiralama sözleşmesi, fatura, araç teslim formu ve bilirkşişi raporuna göre; kazaya karışan davalıya ait ... plakalı aracın, dava dışı ...AŞ.'ye uzun süreli kiralandığı ve kazanın bu kiralama dönemi içerisinde gerçekleştiği anlaşılmaktadır. Bu durumda Karayolları Trafik Kanunu'nun 85. maddesine göre davalının işleten sıfatı bulunmadığından, İlk Derece Mahkemesince husumet yokluğundan davanın reddine karar verilmesi isabetli olduğundan, davacı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde değildir. Ancak işbu davanın açılmadan önceki süreçte, davalı tarafça husumete yönelik hiçbir itiraz ve iddia dile getirilmemiştir. İcra dosyasına verilen itiraz dilekçesinde de bu hususa yönelik hiçbir itirazda bulunulmamıştır.
 HMK'nın 327. maddesinde, "Bir kişi davada sıfatı olmadığı halde, davacıyı, davalı sıfatı kendisine aitmiş gibi yanıltıp kendisine karşı dava açılmasına sebebiyet verirse, davanın sıfat yokluğu nedeniyle reddi halinde, davalı yararına yargılama giderlerine hükmedilemez." şeklinde düzenleme getirilmiştir. Somut uyuşmazlıkta, yukarıda da belirtildiği üzere, davalı taraf, dava öncesinde bu yönde hiçbir itirazda bulunmadığından, işbu davanın açılmasında davacıyı yanıltmıştır. Dolayısıyla, Mahkemece, davalı lehine vekalet ücreti ve yargılama giderlerine hükmedilmemesi gerekirken, davalı lehine vekalet ücreti ve yargılama giderine hükmedilmesi doğru olmadığından, davacı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde görülmüştür. Bu bağlamda; davacı vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-b/2. maddesi gereğince, İlk Derece Mahkemesi kararının düzeltilerek esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacı vekilinin istinaf başvurusunun KABULÜ ileYukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/1404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633910500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; dava konusu uyuşmazlığın yabancı unsur taşıması, mahkemenin yetkisinin münhasır yetki esasına göre düzenlenmemiş olması, uyuşmazlığın borç ilişkisinden doğması ve konişmentoya yetki ve uygulanacak hukuka ilişkin konulan şartın geçerli ve bağlayıcı olduğu gerekçesiyle davalı vekilinin milletlerarası yetki itirazının kabulü ile mahkemenin yetkisizliği nedeniyle davanın usulden reddine karar verilmiştir.
 
@@ -83,6 +95,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2020/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614778000)
+
 Sorumlulara karşı bir dava veya takip başlatılmışsa, sigortacı, mahkemenin veya diğer tarafın onayı gerekmeksizin, halefiyet kuralı uyarınca, sigortalısına yaptığı ödemeyi ispat ederek, dava veya takibi kaldığı yerden devam ettirebilir. Dosya kapsamındaki 17/11/2014 tarihli Garanti Bankasına ait ''hesaptan hesaba'' havale dekontunun dava dışı sigortalı ... SAN. VE TİC. A.Ş.'ye yapılan hasar ödemesine ilişkin olduğu anlaşılmaktadır. Bu haliyle davacının aktif dava ehliyeti mevcuttur.Davalılar vekillerinin esasa yönelik istinaf sebepleri incelendiğinde,Montreal Konvansiyonu 18. maddesi uyarınca, akdi taşıyıcı davalı, hasarın hava yolu taşıması sırasında meydana gelmesi halinde sorumlu olacaktır. Yine Konvansiyon'un 31. maddesindeki düzenleme uyarınca, hasarın, teslimden itibaren 14 günlük sürede taşıyıcıya ihbarı gerekmektedir. Aksi halde gönderilene, taşınan emtianın eksiksiz ve hasarsız teslim edildiği karine olarak kabul edilir. Montreal Sözleşmesi'nin 31. maddesinde ihbar yükümlülüğü eşyanın hasara uğraması haline özgü olarak düzenlenmiştir.
 Montreal Konv. m.31 ihtirazi kayıtsız veya bildirimsiz bir şekilde kargonun teslimi karine olarak malın sağlam taşındığı ve teslim edildiğinin kabul edileceğini belirtmektedir. Ancak kargo taşımasında teslimi takiben 14 gün içinde hasar bildirimi yapılmasına da olanak vermektedir. Somut olayda taşıma sonrası yer hizmetleri firması tarafından tutulan hasar tespit tutanağı ve yine 19.08.2014 tarihli noter ihtarı incelendiğinde davalılara süresinde gerekli bildirimin yapıldığı anlaşılmıştır.Emtianın gerçek zarar miktarına ilişkin aldırılan raporda; zararın sonuç itibariyle 3233,10 TL. olduğu ve dava konusu uyuşmazlık sigortacının TTK'mın 1472. maddesine göre, kanuni halefiyet hakkına dayanarak açtığı rücuen tazmin talepli itirazın iptali davası olduğuna göre, 6102 sayılı TTK'nın 1472. maddesi uyarınca sigortalısının zararını karşılayarak haklarına halef olan davacı sigorta şirketinin, sigorta tazminatını sigortalısına ödediği tarihten itibaren temerrüt faizi isteyebileceğinin kabulü gerekmektedir.
 
@@ -93,10 +107,14 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurular�
 
 ## İstanbul BAM 17. HD 2020/1087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579805500)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, “İnşaat Tüm Riskler ( C.A.R )Sigorta Poliçesi “ kapsamında ödenen sigorta hasar bedelinin rücuen tahsili amacı ile başlatılan icra takibine karşı itirazın iptali davasıdır. Dosya kapsamından, davacı ... şirketi ile dava dışı sigorta ettiren, ... Tic.A.Ş , sigortalı ... Tic.A.Ş arasında, başlama tarihi, 22.03.2011 bitiş tarihi,31.10.2012, bakım devresi olarak başlama tarihi 31.10.2012, bitiş tarihi 31.10.2013 olan İnşaat Tüm Riskler (C.A.R)Sigorta Poliçesi düzenlendiği, 30.06.2013 başlangıç tarihli, 30.06.2014 bitiş tarihli sigorta poliçesinin zeyiline dair poliçe düzenlendiği, dava dışı sigorta ettiren ... A.Ş ile davalı şirket arasında, 04.05.2012 tarihinde, ...Tic.A.Ş, yüklenicinin davalı şirket, konusu ve kapsamı, ...
 AVM Projesi Mekanik İşleri Malzemeli İşçilik yapılması işlerinin projesine, teknik şartnamelere ve tüm sözleşme eklerine uygun olarak işçilikli ve yapılması olduğu, sözleşmenin 16. maddesinde iş başında bulunma başlığı İle yüklenicinin, işin devamı süresince işin başında bulunmasının mecburu olduğu, ancak işverenin kabul edebileceği bir vekil bırakmak suretiyle işbaşından ayrılabileceğine yer verildiği, 31. maddede işyerinin muhafaza başlığı ile, işyerinin ve işyerinde bulunan her türlü malzeme ve levazım ile İhzarat ve tesisatın muhafazasının geçici kabul yapılıncaya kadar yükleniciye ait olduğunun düzenlendiği, sözleşmenin eki teknik şartnamenin 1. maddesinde, teklifin konusu olarak, ...
 
 ## İstanbul BAM 13. HD 2020/982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597382500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/04/2018 tarih 2015/654 Esas - 2018/164 Karar sayılı kararında;"Yapılan yargılama, toplanan deliller ve bilirkişi raporlarına göre, davacı ... tarafından blok emtia abonman sigorta poliçesi ile nakliye sırasında oluşabilecek rizikolara karşı sigortalanan yaş maya türü emtianın Mersin'den İsrail'e ... isimli gemi ile taşındığı, davalının taşıyan konumunda olduğu, taşımaya ilişkin konişmentoda yükün nakil sıcaklık derecesinin 0 derece olarak belirtilmesine rağmen yükün içinde bulunduğu konteyner sıcaklık kayıtlarından taşıma esnasında konteynerin soğutma tertibatının faal olduğu ancak arızalı yada zaman zaman açıldığı ve set edilen sıcaklığa ulaşılamadığının tespit edildiği, yükün İsrail'e taşınmasından sonra İsrail Sağlık Otoriteleri tarafından yapılan kontrol sonucu yaş mayanın yüksek sıcaklıkta taşınması nedeniyle halk sağlığına uygun bulunmayarak reddedilip, imhasına karar verildiği, gıda sektöründe kullanılamayacak olması nedeniyle sovtaj değerinin bulunmadığı, bu nedenle malın bütünüyle zayi olduğu, malın satım şeklinin CIF satım olması nedeniyle yükteki hasar ve yarar alıcıya ait olmakla birlikte sigortalı ...
 
@@ -111,10 +129,14 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 37. HD 2020/823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578755200)
+
 Esas sayılı icra dosyasına davalı tarafından yapılmış haksız ve hukuka aykırı borca itirazın iptali ile takibinin devamını, yargılama giderleri ve vekalet ücretinin davalı taraf üzerine yükletilmesini talep ve dava etmiştir. TTK m. 1301’de düzenlenen halefiyet, yasal, sınırlı ve cüz’î halefiyet niteliğindedir. Bu maddeden doğan halefiyet hakkına istinaden açılan veya açılacak olan dava, esas itibariyle sigortalının, kendisine zarar verene karşı açacağı tazminat davasının, onun halefi sıfatıyla sigortacı tarafından açılmasıdır. TTK'nın 1301. maddesi uyarınca sigortacı, sigorta bedelini ödedikten sonra hukuken sigorta ettiren yerine geçer ve dava, tazmin ettiği bedel nisbetinde sigortacıya intikal eder. Bu şekilde sigortalısının haklarına halef olan sigorta şirketinin, ödediği tazminat miktarınca hukuken sigortalı yerine geçerek açtığı rücû davası, aslında bir tazminat davası olup, bu niteliği itibariyle aynı zamanda şahsî nitelikte bir eda davasıdır. Burada sigortacı, sigorta ettiren yerine geçtiği için şahsî ve rücûu ödediği bedelle sınırlı olduğundan dolayı da cüz'î haleftir.
 Sigortacının, sigortalıya ödediği tazminat oranında sigortalının yerine geçeceği ve onun kanunî halefi olacağı, ilke olarak 31.03.1954 gün ve 1953/18 E. - 1954/11 K. sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtilmiştir. 17.01.1972 gün ve 1970/2 E. - 1972/1 K. sayılı Yargıtay İçtihadı Birleştirme Kararında da, sigortacının, zarara sebebiyet veren aleyhinde açtığı rücû davasının, kanundan doğan halefiyete dayandığı ve halef olanın, halefiyet yolu ile nasıl bir hak iktisap etmiş ise, o hakka sahip olacağı vurgulanmış; velhasıl sigorta ettirenin ne hakkı varsa bunların, şartları gerçekleşince sigortacıya geçeceği; sigortacının, sigorta ettirenin bütün def’ilerini üçüncü şahsa karşı ileri sürebileceği ve Borçlar Kanununun 44' üncü maddesine (TBK m.52) de dayanabileceği; tabiatıyla sigorta ettirenin olayda dava hakkı yoksa, sigortacıya da bu yönde bir hakkın intikal etmeyeceği açıklanmıştır. Yargıtay İçtihadı Birleştirme Genel Kurulunun 22.3.01944 tarih ve 37 E. - 9 K. R. G.
 
 ## İstanbul BAM 12. HD 2020/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578037400)
 
 İLK DERECE MAHKEMESİ KARARI :Mahkemece; taşıma sözleşmesine ilişkin davada CMR konvansiyon hükümleri gereğince taşıma esnasında şoför olan davalı ...' ın pasif husumet ehliyetinin yokluğu nedeniyle reddine ,diğer davalı taşıyıcının CMR hükümleri uyarınca sorumluluktan kurtulma hallerinin hiçbirisini ispat edemediği, bilirkişi kurulunca yapılan tespit neticesinde 261.436,21- TL olarak hesaplanan bedelden CMR hükümleri gereğince davalı ...'ın sorumlu olacağı, CMR 27/1.
 
@@ -131,6 +153,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 …
 
 ## İstanbul BAM 40. HD 2020/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571925200)
 
 Dava, taşıyıcı sorumluluk sigorta poliçesinden kaynaklanan rücuen tazminatın tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 

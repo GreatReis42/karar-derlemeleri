@@ -35,6 +35,8 @@ Asliye Ticaret Mahkemesi'nin 2016/745 sayılı dosyası yönünden davacı banka
 
 ## İstanbul BAM 40. HD 2023/625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892598400)
+
 Dava, davalı lehine düzenlenen sigorta poliçelerinden kaynaklanan prim alacağının tahsiline yönelik icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -46,6 +48,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Kiralama Şir
 
 ## İstanbul BAM 43. HD 2023/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903000300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " İstanbul Anadolu ... İcra Dairesinin ...
 
 …
@@ -56,6 +60,8 @@ Somut olayda, taraflar arasında vadeye ilişkin bir sözleşme bulunduğu iddia
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882479200)
 
 Mahkemece, davalıların takibe konu genel kredi sözleşmesini müteselsil kefil sıfatıyla imzaladıkları, yargılama aşamasında alınan bilirkişi raporunun denetime elverişli olduğu, alacağın likit bulunduğu gerekçesiyle davanın kısmen kabulüne, davalıların icra takibine vaki itirazının iptaline, takibin 120.693,61 TL asıl alacak üzerinden, takip tarihinden itibaren yıllık %180 temerrüt faizi ve %5 gider vergisi işletilmek suretiyle takibin devamına, İİK 67. madde gereğince 24.138,72 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -77,6 +83,8 @@ Bu durumda mahkemece bilirkişi raporunda ayrı kalem olarak tespit edilen işle
 
 ## Adana BAM 5. HD 2023/256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853182300)
+
 İlk derece mahkemesince; "Davanın kısmen kabul, kısmen reddi ile; davalı borçlunun Mersin 6. İcra Müdürlüğünün 2016/...
 
 …
@@ -96,6 +104,8 @@ açıklandığı üzere yine değişen oranlarda asıl alacağa avans faizi uygu
 
 ## İstanbul BAM 13. HD 2023/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869718700)
+
 Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141), toplanan/sunulan deliller, ticaret sicil kayıtları, fatura, BA formu, takip dosyası, bilirkişi raporu, iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı tarafından davalıya 106 adet dolu kapı, 216 adet cam kapı ve 450 mtül mutfak dolabı teslim edildiği bu ürünler nedeniyle 17/08/2018 tarihli ve ... numaralı 415.017,85 TL bedelli faturanın kesildiği, fatura bedelinin 248.000,00 TL'sinin ödenmediği iddiasıyla icra takibi başlatıldığı, davalının takibe itirazı üzerine takibin durduğu, dosya içerisine celp edilen BA formlarında takibe konu faturanın kayıtlı olduğu, dolayısıyla davacının faturaya konu 106 adet dolu kapı, 216 adet cam kapı ve 450 mtül mutfak dolabını davalıya teslim ettiğinin ispat edildiği, bu aşamadan sonra ispat yükünün davalıya geçtiği, davalı tarafından fatura bedelinin ödendiğine dair bir iddiada bulunulmadığı ve ödemeye ilişkin bir belge sunulmadığı anlaşıldığından bakiye fatura bedeli olan 248.000,00 TL yönünden itirazın iptaline, davacı tarafça takip tarihinden önce
 davalının temerrüte düşürüldüğüne ilişkin bir belge sunulmadığından takip tarihine kadar işlemiş faiz alacağı kalemi yönünden itirazın iptali isteminin reddine, aradaki hukuki ilişkinin her iki taraf içinde ticari iş olması nedeniyle alacağa takip tarihinden itibaren ticari faiz uygulanmasına ve alacağın likit olması nedeniyle alacağın yüzde 20'si oranında icra inkar tazminatına hükmedilmesi gerektiği sonuç ve vicdani kanaatine(Ay. m.138) varılarak davanın kısmen kabul kısmen reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir."gerekçesi ile, -Davanın KISMEN KABULÜNE, KISMEN REDDİNE, -Davalı/takip borçlusunun, İstanbul Anadolu ... İcra müdürlüğü'nün ...
 
@@ -105,9 +115,13 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 53. HD 2023/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877174900)
+
 Davanın kısmen kabulü ile 44.954,00 TL asıl alacak yönünden davalının Gaziosmanpaşa ... İcra Müdürlüğü'nün ... esas sayılı takibe vaki itirazın iptaline, takibin asıl alacak yönünden devamına; Asıl alacağa takip tarihinden itibaren 3095 Sayılı kanunun 2/2. Maddesi gereğince Merkez Bankasının kısa vadeli krediler için ön gördüğü değişen oranlarda avans faiz oranı uygulanmasına, İşlemiş faize ilişkin talebin reddine, Asıl alacağın %20'si üzerinden hesap edilen 8.990,80 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine, karar verilmiş, karara karşı davalı vekili istinafa başvurmuştur.
 
 ## İstanbul BAM 13. HD 2022/1881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841402100)
 
 Dava bir adet faturaya dayalı olarak başlatılan icra takibine itirazın iptali talebine ilişkindir.Davacı tarafça davalıya verilen tıbbi ürünün bedeli ödenmediğinden bahisle bedelinin tahsilinin talep edildiği, davalı tarafça fatura konusu malın teslim edilmediğinden bahisle davanın reddine karar verilmesinin talep edildiği görülmüştür. Eldeki davada ispat külfeti fatura nedeniyle alacaklı olduğunu iddia eden davacı üzerindedir.Davacının faturaya konu malı davalıya teslim ettiğini usulüne uygun delillerle ispatlaması gerekmektedir.Dosya içerisinde sureti bulunan dava konusu fatura irsaliyeli fatura olup söz konusu belgede imzası bulunan ...'ün davalı çalışanı olduğu SGK dan celp edilen kayıtlar ile sabittir. Davacı şirketin satıma konu mala ilişkin düzenlediği 23.04.2014 tarih ve 8.208,00 TL bedelli fatura, davalının çalışanı ...'e teslim edilmiş, davalı, faturaya yasal itiraz süresi olan 8 günlük süre geçtikten sonra itiraz ettiğinden TTK 21/2 gereği fatura içeriğini kabul etmiş sayılmıştır.
 Dosya kapsamına alınan bilirkişi raporunun hüküm kurmaya ve denetime elverişli olduğu,her iki tarafa ait 2014 dönemine ait yasal defterlerinin TTK ilgili maddeleri gereği açılış ve kapanış tasdiklerinin süresinde yaptırıldığı, davacı yan tarafından düzenlenen dava konusu 8.208,00 bedelli faturanın irsaliyeli fatura olduğu, davacı firma kaşesinin ilgili irsaliyeli faturanın üst tarafında olması sebebiyle faturanın açık fatura olarak düzenlendiği ve her iki taraf cari hesap kayıtlarının da bunu doğrular nitelikte olduğu, takip tarihi itibariyle davacının davalıdan 8.208,00 TL alacaklı olduğunun bilirkişi raporu ile tespit edildiği, sunulan raporun hüküm vermeye ve denetime elverişli olduğu, bu hali ile davanın kabulü ile itirazın iptaline ve alacağın likit olması nedeniyle icra inkar tazminatına hükmedilmesine karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur."gerekçesi ile, -Davanın KABULÜNE -Davalının İstanbul Anadolu ...
@@ -120,12 +134,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2022/1861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846682800)
+
 Bu nedenle davacının seçimlik hakkını Türk Lirası yönünde kullandığı ,yabancı para talebinde bulunamayacağına ilişkin istinaf nedeni yerinde görülmemiştir.Sözleşme ile yabancı para olarak kararlaştırılan ücrete karşılık olmak üzere yapılan TL ödemelerin yapıldığı gündeki euro karşılığı bulunarak kalan asıl alacağın 16.585,72-euro olarak hesaplanması doğru olduğu, ancak işlemiş faiz hesabı bakımından yapılan incelemede faturanın davalının ticari deftrelerine kayıt edilmesi muaccel olduğunu göstersede borçlunun temerrüdüne esas alınamayacağı, davacının ödeme ihtarının davalıya 04.02.2013 tarihinde tebliğ edildiği, ihtarda 10 günlük ödeme süresi verildiği anlaşılmakla temerrüdün 15.02.2013 tarihinde başladığı, temerrüt tarihinde kamu bankalarının euro mevduata fiilen verdiği en yüksek oranın 3,40 -oranda olduğu yıllar itibariyle takip tarihine kadar 3,15 - 3,25 - 3 oranına düştüğü, takip tarihi olan 18.4.2016 tarihine kadar 3 yıl 63 gün işlemiş faize (1.733,86-euro faiz hesaplama tablosu dosyaya konuldu) hak kazandığı halde takip talebinde 4.424,54-Euro işlemiş faiz talep edildiği gözetilmeden işlemiş faize itirazın iptaline karar verilmesi doğru görülmemiştir.Zamanaşımına yönelik
 istinaf nedeni ise Dairemizin 2017/395 Esas - 2017/378 Karar sayılı ilamında yazılı gerekçelerle yeniden incelenmesi mümkün görülmemiştir.Açıklanan nedenlerle; davalı vekilinin fahiş hatalı bilirkişi raporuna göre karar verildiğine yönelik istinaf nedeni yerinde görülmekle asıl alacak tutarı 16.585.72-Euro, 1.733,86-euro işlemiş faiz olmak üzere toplam 18.319,58-Euro üzerinden itirazın iptaline karar verilmesi gerekirken, toplam 21.010,26-Euro üzerinden itirazın iptaline karar verilmesi doğru değil ise de yapılan hata yeniden yargılamayı gerektirmediğinden davalı vekilinin istinaf başvurusunun kabulüne, kararın kaldırılmasına, yeniden karar verilerek davanın kısmen kabulü ile itirazın kısmen iptaline, takibin 18.282,08-Euro üzerinden devamına faiz oranı hususunda bir sözleşme hükmü bulunmadığından asıl alacağa takip tarihinden itibaren 3095 sayılı kanunun 4.a maddesi uyarınca temerrüt faizi işletilmesine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne; Bakırköy 6. Asliye Ticaret Mahkemesi'nin 05/11/2018 Tarih 2017/696 Esas 2018/1040 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulüne …
 
 ## İstanbul BAM 12. HD 2022/1819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845567700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; asıl borçlu şirket olan ... AŞ ile , sözleşmeye kefil olarak imza atan şirketlerin Bakırköy 7 ATM nin 2014/628 esas nolu dosyada 13/7/2015 tarihinde şirketlerin iflasına karar verildiği, iflas kararının yargılamanın devamı sırasında henüz kesinleşmediği , İİK nun 194.maddesi gereğince davanın ikinci alacaklılar toplantısından 10 gün sonrasına kadar durması gerektiğinden, bu davalılar hakkında devam eden davanın bu dosyadan tefrikine,davalı ... hakkındaki davanın kabul beyanı nedeniyle kabulü gerektiği,asıl borçlu ...
 
@@ -145,6 +163,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalılar ..., ..., ..., ... vekilin
 
 ## İstanbul BAM 17. HD 2022/1634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849825500)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; davalının ...
 
 …
@@ -159,6 +179,8 @@ Açıklanan sebeplerle davalı vekilinin istinaf başvurusunun reddine, davacı 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1b-1 bendi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854625100)
 
 Davacı vekili dava dilekçesinde özetle; borçlu ... A.Ş. İle müvekkili bankanın ...
 
@@ -175,6 +197,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla baş
 Ankara 4. İcra Müdürlüğünün 2018/14691 Esas sayılı dosyasının incelenmesinde davacı banka tarafından davalılar aleyhine ... no'lu taksitli ticari kredi ve ... nolu taksitli ticari krediden kaynaklanan toplam 1.230,542,34 TL alacağın tahsili amacıyla 07/12/2018 tarihinde ilamsız takip başlatıldığı, takip talebinde ... nolu kredi yönünden aylık %1,39 oranında akdi faiz ve %72 oranında temerrüt faizi talep edildiği;... nolu kredi yönünden aylık %1,41 oranında akdi faiz ve %72 oranında temerrüt faizi talep edildiği, takibin davalıların asıl alacak miktarı olan 1.216.323,71 TL'nin üstünde kalan 3.984,29 TL akdi ve 9.242,70 TL işlemiş temerrüt faizi ve işleyecek faiz istemi ile faiz oranına ve 991,64 TL BSMV ile işleyecek BSMV'ye yönelik süresinde itirazları üzerinde durduğu, eldeki itirazın iptali davasının İİK'nun 67. maddesinde öngörülen bir yıllık hak düşürücü süre içerisinde açıldığı görülmüştür.
 
 ## İstanbul BAM 13. HD 2022/1397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816365700)
 
 Dava, ticari satış ilişkisine dayalı tanzim edilen mal iade faturasından bakiye alacağın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın iptali iptali istemine ilişkin olup, mahkemece yukarıda açıklanan gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 

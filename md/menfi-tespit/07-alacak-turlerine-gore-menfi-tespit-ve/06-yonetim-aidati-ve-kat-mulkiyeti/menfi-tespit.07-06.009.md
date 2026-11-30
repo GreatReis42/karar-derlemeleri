@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 18. HD 2011/12777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802843600)
+
 Davacı vekili dava dilekçesinde, borcu olmadığının tespitini istemiş, mahkemece görevsizlik kararı verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -34,6 +36,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 18. HD 2011/10421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801669400)
+
 Asıl dava dilekçesinde, yönetime karşı 12.965 TL borçlu olmadığının tespiti, birleştirilen davada ise fazlaya ilişkin haklar saklı tutularak davacıdan 300 TL ortak gider borcunun tahsili istenilmiştir. Mahkemece asıl davanın kabulüne, birleştirilen davanın ise reddine karar verilmiş, hüküm davalı-birleştirilen davanın davacısı vekili tarafından temyiz edilmiştir.
 
 …
@@ -41,6 +45,8 @@ Asıl dava dilekçesinde, yönetime karşı 12.965 TL borçlu olmadığının te
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2011/6123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801052800)
 
 Davacılar vekili dava dilekçesinde, davacıların icra takibine konu borçtan borçlu olmadığının tespitini istemiştir. Mahkemece Dairenin bir önceki bozma ilamında değinildiği üzere davaya istirdat davası olarak ve davacılardan ...'ın 09.08.2007, davalı yönetici ... 'ın da 13.10.2006 tarihinde vefat etmeleri üzerine her iki tarafın da mirasçıları dahil edilmek suretiyle devam edilerek davanın davacılardan ... yönünden feragat nedeniyle reddine, diğer davacılar yönünden ise kısmen kabulüne karar verilmiştir.
 
@@ -53,6 +59,8 @@ Dava konusu edilen alacağın dayanağı icra takibi davalı ... tarafından yö
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685124000)
 
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatif tarafından müvekkiline aidat borcunun ödenmesi için iki ihtarname gönderildiğini, müvekkilinin aidat borcunun bulunmaması nedeni ile istenilen ödemeyi yapmadığını ve üyelikten ihracına karar verildiğini, müvekkilinin sabit ödemeli üye olduğundan kendisinden aidat istenemeyeceğini, bu nedenle ihtarnamelerdeki miktarların ödenmemesine dayanılarak verilmiş olan ihraç kararının haksız olduğunu ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -70,6 +78,8 @@ SONUÇ: Yukarıda ( 1 ) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 23. HD 2011/2704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687312900)
+
 Davacı vekili, asıl davasında müvekkilinin 14.07.1998 tarihinde davalıya ortak olduğunu, aidatlarını düzenli ödediğini, yönetimde de muhasip üye olarak görev aldığını, yönetimde usulsüzlükler tespit etmesi sonrasında 16.04.2007 tarihli ihtarla yönetim kurulu üyeliğinden, 18.04.2007 tarihli ihtarname ile de ortaklıktan istifa ettiğini, ortaklıktan kaynaklanan borcunun bulunmadığını, 11.10.2006 tarihli makbuzla ileri tarihli aidat borçlarına ilişkin olarak senetler verdiğini ileri sürerek, davalı kooperatife herhangi bir borcunun olmadığının tespitine ve niteliklerini dilekçesinde açıkladığı toplam 17.700,00 TL bedelli senetlerin iptaline, birleşen davasında da; anılan senetlerin müvekkilinin ortağı bulunduğu kooperatifin yüklenicisi davalı şirket ile onun temsilcisi diğer davalıya verildiğini, bu davalıların senetlerin durumunu bilerek aldıklarını, 30.04.2007 ve 30.05.2007 vadeli senetleri icraya koyduklarını, birlikte hareket ettiklerini, ciranta kooperatife takibi yöneltmediklerini, bazı senetlerde tanzim tarihinin olmadığını ileri sürerek, icra takibine konu senetlerin ve takibin iptaline, dökümü açıklanan senetlerin iptaline ve %40 tazminata hükmedilmesine karar verilmesini
 talep ve dava etmiştir.
 
@@ -83,6 +93,8 @@ senetlerde tanzim tarihlerinin olmadığı, kambiyo senedi vasıflarının bulun
 ödeme tarihlerinden itibaren değişen oranlarda yasal faiziyle davalı kooperatif iflas masasına alacak olarak kayıt ve kabulüne, birleşen davanın kabulüne, davacının nitelikleri açıklanan senetlerden dolayı davalı şirkete borçlu olmadığının tespitine, diğer davalı hakkındaki davanın kısmen kabulüne, takibe konu 30.12.2007 ve 30.05.2007 tarihli senetler uyarınca davacıdan tahsil edilen paranın bu davalıdan tahsiline, diğer senetler yönünden davanın husumet nedeniyle reddine dair verilen karar, birleşen dosya davalısı ... ve davalı şirket vekilinin temyiz istemin üzerine Yargıtay 11. Hukuk Dairesinin 15.03.2011 tarih 2009/5729 E. ve 2011/2725 K. sayılı ilamıyla onanmıştır.
 
 ## Yargıtay 23. HD 2011/928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561599200)
 
 Davacı vekili, kooperatif üyesi olan davalının, kendisine daire teslim edildikten sonra kötüniyetli olarak istifa ettiğini, dairelerine geçmeyen üyelerin aidat ödemeye devam ettiklerini, bu durumun eşitlik ilkesine aykırı olduğunu, davalı hakkında Akhisar 1. İcra Müdürlüğü'nün 2004/1256 sayılı dosyasında 17.891,00 TL üzerinden icra takibi başlatıldığını, davalının borca itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptaline, takibin devamına, en % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -99,6 +111,8 @@ Dava, kooperatif aidat alacağının tahsili için başlatılan icra takibine va
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle taraf vekillerinin diğer temyiz itirazlarının reddine, (2)nolu bentte açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564406900)
 
 Davacılar vekili, müvekili ...'ın, davalı kooperatiften iki adet daireyi 22.000,00'er TL'dan toplam 44.000,00 TL'sına, diğer müvekkil ...'in, bir adet daireyi 22.000,00 TL'sına peşin aldıklarını, üyelik sözleşmesi gereğince dairelerin teslim edilmesi gerekmesine rağmen davalı kooperatif yönetimince sözlü olarak her bir daire için 16.000,00'er TL verilmesi halinde dairelerin teslim edileceğinin bildirildiğini ileri sürerek, müvekkillerinin kooperatife ortak olduklarının tespiti ile bu üyelikten kaynaklı borçlarının bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -161,11 +175,15 @@ Dosyanın incelenmesinde; davalı alacaklının İstanbul 8. İcra Dairesi'nin .
 
 ## İstanbul BAM 37. HD 2025/1449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146636500)
+
 K A R A R:Tekirdağ 2. Sulh Hukuk Mahkemesince, "...icra takibine konu alacağın asıl ve büyük bir kısmını oluşturan protokole dayalı 30.600,00-TL'lik kısmının ve aidat alacaklarının kooperatif ile üyesi arasından kaynaklı olup olmadığının tartışma görevi Asliye Ticaret Mahkemesi'ne ait olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...Kat Mülkiyeti Kanunundan kaynaklanan ortak gider alacağına ilişkin davalarda sulh hukuk mahkemesi görevli olmakla birlikte iş bu dosyada davalı olarak site yönetimin gösterildiği..." gerekçesiyle görevsizlik yönünde karar vermiştir.Dava, davalı ... yönetimi tarafından davacı taraf aleyhine yapılan icra takibinden kaynaklı menfi tespit istemine ilişkindir.Davalı tarafından, icra takibine konu edilen alacağın, ödenmeyen aidat alacağı ile A ve D bloklar yönünden site yönetimince kararlaştırılan eksik işler bedeli olduğu açıklanmıştır.Dava tarafın, 10.01.2024 tarihli uyap kayıt tarihli beyan dilekçesinde bahsettiği 28.04.2021 tarihli Ortak Giderlerin Karşılanması Protokolünün birinci maddesinde, işbu protokolün kooperatiften dönüşen ... ve ... blokları kat malikleri ile ...
 Site yönetimi arasında yapıldığı yazılıdır.Takbisten incelenen dava konusu sitenin kurulu bulunduğu ... parselde ferdileşme suretiyle bağımsız bölümler oluşmuş ve kat irtifakına geçilmiştir. Davacı, sitede bulunan ... blok ... nolu bağımsız bölümün, ferdileşme yoluyla 1.12.2016 tarihinde maliki olmuştur.Kooperatifler Kanunu 81/2. Maddesinde "Yapı kooperatifleri, anasözleşmede gösterilen işlerin tamamlanması ve ferdi mülkiyete geçilip konutların ve/veya işyerlerinin ortaklar adına tescil edilmesiyle amacına ulaşmış sayılır ve dağılır. " hükmünü amirdir. 634 sayılı Kat mülkiyeti kanunun uygulanabilmesi için, ana taşınmazın üzerinde kurulu bulunduğu bir parselde kat mülkiyeti kurulmuş veya bir parselde kat irtifakı kurulup, yapı tamamlanıp, bağımsız bölümlerin üçte ikisi fiilen kullanılmaya başlanmış veyahut birden fazla parselde Kat mülkiyeti veya Kat irtifakı kurulup toplu yapı yönetimine geçilmiş olması gerekmektedir. 634 sayılı Kat Mülkiyeti Kanunu'nun Ek 1. maddesinde, bu Kanunun uygulanmasından doğacak her türlü anlaşmazlığın Sulh Hukuk Mahkemesinde çözümleneceği hükme bağlanmıştır.
 Bu durumda koopratif üyesi ile kooperatif arasında bir uyumazlık bulunmayıp,kat maliki olan davacı ile davalı ... yönetimi arasındaki kat mülkiyetinden kaynaklı uyumazlığa bakmak görevi sulh hukuk mahkemesine ait bulunmaktatır.
 
 ## İstanbul BAM 17. HD 2025/1324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174118100)
 
 Davalı vekili tarafından cevap dilekçesinde özetle; Davacı tarafından aidat ödeme yükümlülüğünün yerine getirilmediğini, bu sebeple davacı tarafa üç adet noter ihtarnamesi gönderdiklerini, gönderilen ihtarnamelere rağmen biriken aidat borcunun ödenmemesi üzerine Kooperatif yönetimi tarafından davacının 02.11.2018 tarihinde ihraç edildiğini ve ihtarnamenin davacıya gönderildiğini, ayrıca borç bildiriminin detayının da ihtarname ile davacıya gönderildiğini, ancak üç aylık yasal süre geçtikten sonra davanın açıldığını, süresinde açılmamış olması nedeniyle davanın reddine karar verilmesi gerektiğini, öte yandan gerek davacının gerekse merhum eşinin 15 yılı aşkın süredir kooperatif üyeliğinden kaynaklanan aidat borçlarını ödemediklerini, aidat borcunun ödenmemesinin Kooperatif Kanununa göre ihraç sebebi olduğunu, diğer üyelerin aidat borçlarını düzenli olarak ödediklerini, faiz oranının fahiş olmadığını zira faiz oranının kanuna uygun olarak 2007 yılında genel kurul kararı ile belirlendiğini, tüm bu sebeplerle davacı tarafından açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -208,6 +226,8 @@ bu kişiler ile davacının durumunun Kooperatifler Kanunu'nun 23. madde uyarın
 
 ## Sakarya BAM 7. HD 2025/1076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153935300)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının Kocaeli 1. Asliye Ticaret mahkemesi 2019/345 E 2020/523 K Sayılı dosyasında davacının dava dilekçesindeki talebi ve mahkemenin kararına bakıldığında görüleceği üzere davacının üyelik hakkını 2 yıllığına kiraladığını ancak sürenin sonunda kendisine teslim edilmediğinden üyeliğinin 2 yıllık sürenin sonundan itibaren adına tescilini talep ettiğini, davacının Kocaeli 3.
 
 …
@@ -224,6 +244,8 @@ Dosyanın incelemesinde; davacının, 06/05/2010 tarihli inançlı işlem sözle
 62.534,37-TL birikmiş aidat borcunun 7 gün içerisinde ödenmesi ödenmemesi halinde davacı hakkında yasal işlem başlatılacağı hususunun davacıya ihtar edildiği iddiasıyla ihtarda belirtilen miktar nispetinde davalıya borçlu olmadığının tespitine karar verilmesi amacıyla davacı tarafından eldeki davanın açıldığı, davalı tarafça davanın reddinin talep edildiği, ilk derece mahkemesince açılan davanın kısmen kabulüne karar verildiği, verilen karara karşı davacı vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 ## İstanbul BAM 17. HD 2025/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151704500)
 
 İLK DERECE MAHKEME KARARI:İlk derece mahkemesince; tüm dosya kapsamına göre, İstanbul 8. Asliye Ticaret Mahkemesinin 1997/1125 esas, 1999/136 karar sayılı kararı ile, davacı ...'ın kooperatif ortağı olduğunun tespiti talebinin kabul edildiği, kararın, karar düzeltme talebinin reddi ile 01/02/2001 tarihinde kesinleştiği, davacı mirasçılarının İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2015/602 esas, 2016/924 karar sayılı dosyasında, davalı kooperatif aleyhine açtığı tapu iptali ve tescil davasında, dava konusu Muğla ili Bodrum ilçesi ... mahallesi, ... ada ... parsel (eski parsel no: ...) sayılı taşınmazda kayıtlı bulunan kat irtifaklı 4 nolu bağımsız bölümün veraset ilamındaki payları oranında ... mirasçıları adına tapuda tesciline karar verildiği, kararın 06/04/2021 tarihinde kesinleştiği, kooperatifin üyelerine dağıttığı taşınmazlarla ilgili davacının payına isabet eden taşınmazı konu ederek İstanbul Anadolu 6.
 Asliye Ticaret Mahkemesinde açtığı davada, davacı mirasçılarının herhangi bir bedel ödemesine hükmedilmeksizin tapu iptali ve tescil kararı verildiği, bu davada davacının kooperatife karşı parasal yükümlülüğünün bulunmadığının tespit edildiği, bu kararın Yargıtayca onandığı ve karar düzeltme talebinin reddi ile 06/04/2021 tarihinde kesinleştiği, davacının aidat kaynaklı borcu olsaydı, tapu iptal ve tescil kararı verilemeyeceği gerekçelerine istinaden asıl davanın kabulü ile, davacının, davalı kooperatife 17.000,00 USD borçlu olmadığının tespitine; birleşen davada davacı karşı davalının davasının kabulü ile, davalı karşı davacı kooperatife 10.500 TL borçlu olmadığının tespitine, davalı karşı davacının davasının reddine dair karar verilmiştir.

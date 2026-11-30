@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 19. HD 2024/1852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062264500)
+
 Esas sayılı takip dosyasının incelenmesinde; davacı tarafından davalı aleyhine 480.379,62-TL'nin tahsiline yönelik icra takibi başlatıldığı, ödeme emrinin davalıya 26/08/2023 tarihinde tebliğ edildiği, davalı tarafından 22/08/2023 tarihinde icra takibine itiraz edildiği, davanın yasal 1 yıllık süresi içerisinde açıldığı, açılan davanın taraflar arasında akdedildiği iddia edilen simsarlık/komisyonculuk sözleşmesi sebebiyle davacının alacağını tahsil için yaptığı takibin itiraz üzerine durması neticesinde duran takibin devamının sağlanması amaçlı itirazın iptali davası olduğu, tekmil dosya kapsamı incelendiğinde taraflar arasında simsarlık/komisyonculuk sözleşmesinin bulunmadığı, zira dosyada mevcut olan ve davacının sunduğu gayrımenkul satış /kiralama simsarlık sözleşmesi başlıklı sözleşmenin de davacı ile mal sahiplerinden biri olan ... arasında akdedildiği, yine davacı tarafından dosyaya sunulan Emlak Gösterme belgesinin de kiracı sıfatıyla ... isimli bir kişinin adına düzenlendiği, ayrıca bu kişinin adı ve telefonu belgenin sağ alt köşesine yazılmış ise de metinde bu kişiye atfen atılmış herhangi bir imzanın da bulunmadığı, üstelik isim soyisim ve telefon numarası yazılı kısmın
 da üzerinin bariz şekilde çizilmiş olduğu, dava dışı ... isimli şahsın davalının yetkilisi yahut davalı adına hareket eden bir kişi olup olmadığının da dosya kapsamından anlaşılamadığı, ezcümle tüm bu tespitler özelinde davacı ile davalı arasında komisyon/simsarlık sözleşmesi tahtında bir sözleşme bulunmadığı, davalının bu taşınmazı kısa süreliğine kiracı sıfatıyla kullanıp akabinde kira sözleşmesini muhtelif sebepler ile feshetmesinin arada simsarlık sözleşmesi bulunmadığı gerçeğini değiştirmeyeceği, kaldı ki 6098 sayılı TBK'nın 520/3 maddesi gereğince simsarlık sözleşmesinin taşınmazlar söz konusu olduğunda yazılı olarak yapılmış olmasının geçerlilik şartı olduğu, oysa taraflar arasında yukarıda ayrıntılı olarak belirtildiği üzere yazılı bir simsarlık sözleşmesi bulunmadığı, itirazın iptali davasının ön koşulunun usulüne uygun bir takip başlatılmış olması ve bu takibe süresi içinde usulüne uygun itiraz edilerek takibin durdurulmuş olması olduğu, İİK 50 maddesi gereği eğer yetkisiz icra dairesinde yapılan takibe dayanılarak itirazın iptali davası açılmış ise davanın bu nedenle reddinin gerekeceği, yine HGK 2009/591 - HGK 2001/267-311 sayılı kararında da belirtildiği üzere itirazın
 iptali davasında mahkemenin icra dairesinin yetkisini inceleyerek kendi yetkisini de belirlemiş olacağı, eğer icra dairesi yetkisiz ise dava şartlarının oluşmayacağı, Yargıtay Hukuk Genel Kurulunun 06.10.2004 tarih 2004/19-410 E., 2004/471 K. sayılı kararında da belirtildiği üzere, mahkemece yapılan inceleme neticesinde icra dairesinin yetkili olmadığına kanaat getirir ise “Yetkili icra dairesinde yapılmış geçerli bir takip olmadığından davanın reddine” dair karar verilmesi gerekeceği, 19.
@@ -31,6 +33,8 @@ iptali davasında mahkemenin icra dairesinin yetkisini inceleyerek kendi yetkisi
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacının istinaf kanun yolu başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/1596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076329200)
 
 Davanın esası hakkında inceleme yapılabilmesi için varlığı gerekli hallere, olumlu dava şartları (mesela, görev, hukuki yarar gibi); yokluğu gerekli hallere ise olumsuz dava şartları denilmektedir (mesela, kesin hüküm gibi). Olumsuz dava şartlarından birisi mevcutsa veya olumlu dava şartlarından biri mevcut değilse, davanın esası incelenemez. Bunun amacı, bir davanın esası hakkında incelemeye geçilebilmesi için gerekli bütün şartları ve bunların incelenmesi usulünü tespit etmek, böylece davaların daha çabuk, basit ve ekonomik bir şekilde sonuçlanmasına yardımcı olmaktır. Dava şartlarından biri olmadan açılan dava da, nasıl bir usul işlemi yapılacağı, 6100 sayılı HMK’nın 115. maddesinde belirlenmiştir. Anılan maddenin ikinci fıkrasına göre “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir.
 (-bkz..Yargıtay 8.Hukuk Dairesi'nin 2019/3280 esas, 2021/5603 karar sayılı 29/06/2021 tarihli kararı-) Öncelikle belirtilmelidir ki; arabuluculuk dava koşulunun gerçekleşmiş olduğu ve tutanağın sunulduğu incelenen dosya kapsamından tespit edilmiş olmakla, ilk derece mahkemesinin; davanın arabuluculuk dava koşulu sağlanmadığından reddi yönündeki kararında isabet bulunmamaktadır. Bu nedenle davacı vekilinin bu hususa temas eden istinaf başvurusu yerindedir. Ne var ki; itirazın iptali davası bakımından özel dava koşullarının somut olay bakımından değerlendirilmesi için trafik kazasından kaynaklanan tazminat istemli davalarda yetkili mahkemenin (icra dairesinin) hangi mahkeme olduğu ve trafik kazasına bağlı tazminat istemli davalarda, itirazın iptali davasına özgü koşulların gerçekleşip gerçekleşmediğinin belirlenmesi gerekir. İstanbul ...
@@ -65,6 +69,8 @@ Ankara 9. Asliye Ticaret Mahkemesi'nin 10/05/2024 tarih ve 2024/269 Esas 2024/35
 
 ## Adana BAM 9. HD 2024/1391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050887300)
+
 Davalı vekili cevap dilekçesi ile; davacının iddialarının gerçek dışı olduğu gibi taleplerinin de hukuki olmadığını, öncelikle, ...
 
 …
@@ -87,6 +93,8 @@ Somut olayda, davacı şirketçe davalı ile aralarındaki cari ilişkiye dayan�
 
 ## Adana BAM 9. HD 2024/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048443900)
+
 Dava hukuki niteliği itibarıyla "İtirazın İptali (Simsarlık Sözleşmesine Dayanan)" talebine ilişkindir.
 
 Davacı vekili dava dilekçesinde; taraflar arasında emlak komisyon sözleşmesi imzalandığını, bu sözleşme uyarınca satış işleminin gerçekleştiğini, davacının hak ettiği komisyon bedelinin ödenmemesi üzerine başlatılan icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir.
@@ -100,6 +108,8 @@ gönderilmesine ilişkin talep dilekçesi gönderildiği, davacı talebinin geç
 
 ## İstanbul BAM 15. HD 2024/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086976800)
+
 İcra Müdürlüğünün ... esas sayılı dosya numarası aldığını bu takibe de itiraz edildiğini yetkili mahkemenin Bakırköy Asliye Ticaret Mahkemesi olduğunu , itirazın iptali davasının kısmi dava olarak açılamayacağını davacı ile davalı arasında fason işçilik sözleşmesi yapıldığını toplam 117 adet üründe boya lekesi bulunduğu, yine 2384 adet üründe davacı firmanın hatası sonucu ürünlerde aşırı yıpranmaların oluştuğu ürünlerin tamirinin ya da kullanılmasının mümkün olmadığı, bu nedenle davalı tarafından davacıya iki adet reklamasyon faturası düzenlendiğini bu nedenle davalının davacıya borçlu değil alacaklı olduğu savunarak öncelikle dosyaya yetkisizlik kararı verilerek dosyanın yetkili bulunan Bakırköy Adliyesine gönderilmesini ve davanın esastan reddi ile % 20 oranında kötüniyet tazminatı ile yargılama masrafları ve vekalet ücretininde davacı tarafa yükletilmesini istemiştir.
 
 …
@@ -107,6 +117,8 @@ gönderilmesine ilişkin talep dilekçesi gönderildiği, davacı talebinin geç
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 17/12/2020 tarih, 2018/786 Esas, 2020/893 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010768500)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "ASIL DAVADA:1- İstanbul ... İcra Müdürlüğünün ... sayılı icra takip dosyasında davalı borçlu tarafça yapılan itirazın iptaline, taleple bağlılık ilkesi gereği takibin 461.500 TL üzerinden devamına, davalının icra dosyasına icra takibinden sonra dava açılmadan önce yaptığı ödemelerin asıl alacak miktarından düşülmesine, takip tarihinden dava tarihine kadar kalan alacağa değişen oranlardaraki avans faizi işletilmesine, BİRLEŞEN DAVADA; 1-İstanbul ...
 
@@ -128,6 +140,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Asıl ve birleşen dava
 
 ## İstanbul BAM 18. HD 2023/2329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981036900)
+
 Dava, itirazın iptali ve %20'den aşağı olmamak üzere icra inkar tazminatı talebine ilişkindir.
 
 …
@@ -139,6 +153,8 @@ Gelen cevabi yazılara göre davalının avukatlık hizmeti yaptığı, tacir ol
 Kanunda tüketicinin tanımı yapılmış olup tarafların tüketici sıfatına girmediği, her iki tarafında mesleki amaçlarla hareket ettikleri, davalının tacir olmaması sebebiyle mahkemenin görevsizlik kararı verdiği, mahkeme kararının yerinde olduğu anlaşıldığından davalının istinaf talebinin reddi gereklidir.Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler doğrultusunda; davalının istinaf başvurusunun HMK m.353/1-b-1 uyarınca oybirliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2023/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961200100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 24/09/2020 tarih 2016/434 Esas - 2020/362 Karar sayılı kararında; "Dava ve birleşen dava, acentelik sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptali talebine ilişkindir.Mahkememizce, asıl davaya konu İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyası getirtilmiş olup incelenmesinde; alacaklı ....
 
@@ -153,6 +169,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Asıl ve birleşen davalarda davac
 
 ## İstanbul BAM 14. HD 2023/1488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940624900)
+
 Dava itirazın iptali istemine ilişkin olup, Yargıtayın kararlılık kazanmış uygulamasına göre, itirazın iptali davasını gören mahkemenin, icra takibinin yapıldığı icra dairesinin yetkisine yönelik itirazı öncelikle incelemesi gerekir.
 
 …
@@ -163,6 +181,8 @@ Bu açıklamalara göre, icra müdürlüğünün ve mahkemenin yetkili olduğu, 
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.3 maddesi uyarınca, ilk derece mahkemesinin istinafa konu yetkisizlik kararının kaldırılmasına, 2-Davanın yeniden görülmesi için dosyanın, kararı veren ilk derece mahkemesine gönderilmesine, 3-Davacı tarafından yatırılan istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince iadesine,4-Davacı tarafından yapılan kanun yolu giderlerinin, ilk derece mahkemesince, esas hükümle birlikte yargılama giderleri içinde değerlendirilmesine dair;HMK'nın 353/1.a. maddesi uyarınca dosya üzerinde yapılan inceleme sonunda, oy birliğiyle ve kesin olarak karar verildi.28.09.2023 …
 
 ## İstanbul BAM 17. HD 2023/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909643200)
 
 Bu yetki itirazının incelenmesi sonucunda mahkeme, kendisinin yetkili olup olmadığını da belirlemiş olacaktır (Saim Üstündağ, İcra Hukukunun Esasları, İstanbul 1995, 6. Bası, sayfa:101, 102; Aynı doğrultuda YHGK'nın 20.3.2002 gün 2002/13-241 E., 208 K. sayılı ilamı). İtirazın iptali davasının konusunu teşkil eden icra takibinde borçlu, icra dairesinin yetkisine yönelik bir itiraz ileri sürmediğinden, takibin başlatıldığı yer ile itirazın iptali davasına bakan mahkemenin bulunduğu yerin aynı olması gerekmemektedir." açıklamasına yer verilerek, bu uygulama benimsenmiştir. Diğer yandan, YHGK'nın 15.04.2015 tarih ve 2013/23-1758 E., 2015/1190 K. sayılı ilamında da belirtildiği üzere, dava tarihi itibariyle yürürlükte bulunan HMK'nın 14. maddesine göre, tüzelkişiler ile ortakları arasındaki davalarda, tüzelkişinin merkezinin bulunduğu yer mahkemelerinin kesin yetkili olduğu açıkça belirtilmiştir.
 İİK'nın 50. maddesinde ise, para veya teminat borcu için yapılan icra takibi hususunda (davanın açıldığı tarihte yürürlükte bulunan) Hukuk Usulü Muhakemeleri Kanunu'nun yetkiye dair hükümlerinin kıyas yolu ile uygulanacağı hüküm altına alınmış olup öğretide ve uygulamada icra dairelerinin yetkisinin kesin yetki olmadığı kabul edilmiştir. (KURU, B.: İcra ve İflas Hukuku, El Kitabı, 2.b., İstanbul 2013, s.179 ve YHGK., 24.04.2013 gün ve 2012/9-1435 E.,2013/569 K.) Bu açıklamalara ve anılan yasa maddelerine göre, kooperatif ile ortağı arasındaki alacağın tahsili için girişilen icra takipleri bakımından kesin yetki bulunmamakla birlikte kooperatif ile ortağı arasındaki davalarda kesin yetki kuralının geçerli olduğu anlaşılmaktadır. Yukarıda da açıklandığı üzere, dava tarihi itibariyle yürürlükte bulunan HMK'nın 14. maddesine göre, kooperatifin ortaklarına ya da ortakların bu sıfatla diğer ortaklar veya kooperatife açacağı davalarda kooperatif merkezinin bulunduğu yer mahkemesi yetkili olup, anılan yetki kuralı, kamu düzenine ilişkin ve kesin nitelikte olduğundan, davanın her aşamasında ileri sürülebileceği gibi, mahkemece re'sen dikkate alınması gerekir.

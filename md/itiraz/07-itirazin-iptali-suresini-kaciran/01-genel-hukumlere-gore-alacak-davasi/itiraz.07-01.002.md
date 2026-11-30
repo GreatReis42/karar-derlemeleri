@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046971400)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile Asya Akaryakıt Tic ve San A.Ş. arasında imzalanan 22.03.2012 tarihli 17.500.000,00 TL bedelli, 06.07.2012 tarihli 17.500.000,00 TL bedelli 2 adet genel kredi sözleşmesini davalıların müteselsil kefil olarak imzaladıklarını, bu sözleşmelere istinaden adı geçen şirkete nakdi ve gayri nakdi krediler kullandırıldığını, gayri nakdi kredi kapsamında asıl borçlu şirket lehine muhtelif tarihlerde 7 adet olmak üzere toplam 16.500.000,00 TL tutarında meri ve kesin teminat mektubu verildiğini, borcun ödenmemesi üzerine müvekkili tarafından 04.02.2013 tarihli kat ihtarnamesi ile hesabın kat edildiğini, davalıların borçlarını ödemeyerek temerrüte düştüğünü, borçlular hakkında icra takibi başlattıklarını, borçluların icra takibine itiraz ettiğini ileri sürerek, borçluların icra takibine yapmış oldukları itirazın iptaline ve asıl alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine, bu talebin kabul edilmemesi halinde 17.530.791,94 TL'nin temerrüt faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Davalılar ..., ..., ... ve ... vekilinin adli yardım taleplerinin kabulü ile 
 
 ## Yargıtay 3. HD 2023/3489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003709200)
+
 Davacı vekili; borçlu/davalı... ile dava dışı ... .... arasında kredi kartı sözleşmeleri imzalandığını, davalının kredi kartı kullanımından kaynaklanan borçlarını süresi içinde ödememesi sebebi ile temerrüte düştüğünü, davalının temerrütü sonrasında ... .... ile müvekkili arasında temlik sözleşmesi akdedildiğini ve ... .... davalıdan olan alacaklarını müvekkiline temlik ettiğini, ancak gelinen aşamada davalı tarafın müvekkiline de herhangi bir ödeme yapmadığını, davalı ile ... .... arasında akdedilen sözleşmelerin tarafların karşılıklı olarak anlaşması üzerine imza altına alındığını, dava dışı bankanın defter ve kayıtlarının bilirkişilerce incelenmesi neticesinde de bu hususun kolayca belirlenebilecek olduğunu, davalının temlik alan müvekkiline olan borcunu ödemekten imtina etmesinin haksız ve kötü niyetli olduğunu, her geçen gün müvekkilinin zararına sebebiyet verdiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 16.324,76 TL asıl alacağın icra takip tarihi olan 03.07.2014 tarihinden itibaren işleyecek yıllık % 30,24 oranından başlamak üzere değişen oranlarda temerrüt faizi ile birlikte davalı/borçludan tahsilini talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ Dava dosyasının incelenmesinde; dava konusu alacağa ilişkin dava dışı ban
 
 ## Yargıtay 12. HD 2023/3413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918798500)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; alacaklı tarafından davacılar aleyhine İstanbul 29. Asliye Ticaret Mahkemesinin 2013/84 D. İş. 2013/82 K. sayılı ihtiyati haciz kararı alınarak İstanbul 9. İcra Müdürlüğü’nün 2013/5344 Esas sayılı dosyasında 13.02.2013 tarihinde genel haciz yoluyla ilamsız icra takibi başlatıldığı, örnek 7 ödeme emrinin tebliği üzerine borçluların takibe ve borca itiraz ettikleri, alacaklı tarafça açılan itirazın kaldırılması isteminin merci tarafından reddedildiği, ardından alacaklının terditli olarak itirazın iptali ve alacak davası açtığı, bu davanın kısmen kabulüne karar verildiği, ilamın İstanbul 18. İcra Müdürlüğü’nün 2017/5496 E. sayılı dosyası ile takibe konulduğu, alacaklı tarafın talebi üzerine İcra Müdürlüğünce 14.03.2017 tarihinde işbu dosyanın İstanbul 9. İcra Müdürlüğü’nün 2013/5344 sayılı dosyası ile birleştirilerek takibe 2013/5344 sayılı dosyasında devam edildiği, İstanbul 18. Asliye Ticaret Mahkemesi 2014/121 E. 2017/35 K. sayılı 16.01.2017 tarihli ilamının temyizi üzerine Yargıtayca bozulması ve yeniden yapılan yargılama sonucunda 2019/601 E.
 2020/73 K sayılı 30.01.2020 tarihli karar ile itirazın iptali davasının hak düşürücü süre ile reddine, alacak davasının kısmen kabulüne karar verildiği, takiplerin birleştirilmesi hususunda İİK'nda açık bir düzenleme bulunmadığı, HMK'nun 166 ve devamı maddelerindeki hükümlerin burada da uygulanacağı, aralarında bağlantı olduğu için birleştirilen birden çok takibin HMK'nun 166. ve devamında ki maddeleri çerçevesinde birleştirildiği durumlarda; ortada, birleştirilen takip sayısı kadar, birbirinden bağımsız takipler bulunduğu, birleştirilmiş olsa da her takibin kendi içerisinde müstakil olma özelliğini korumakta olduğu, birleştirilen takipler için takip işlemlerinin ayrı ayrı değerlendirilmesi gerektiği, ilk derece mahkemesinin ilk açılan ilamsız takiple birleştirilen ilamlı takip dosyasını gözardı ederek ve alacaklının birleşen İstanbul 18. İcra Müdürlüğü’nün 2017/5496 E. sayılı takibi de durduracak şekilde takibin durdurulmasına karar verdiği, İstanbul 9. İcra Müdürlüğünün 2013/5344 Esas sayılı dosyasıyla birleşen İstanbul 18.
 İcra Müdürlüğü’nün 2017/5496 E. sayılı ilamlı takip dosyasının infazını ortadan kaldıracak şekilde hüküm tesisinin isabetsiz olduğu gerekçesiyle istinaf başvurusunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle şikayetin reddine karar verilmiştir.
@@ -61,6 +67,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 11. HD 2023/2878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968024500)
+
 Taraflar arasındaki asıl dava alacak davasından, birleşen dava itirazın iptali dolayı yapılan yargılama sonunda İlk Derece Mahkemesince asıl davanın kabulüne, birleşen davanın reddine karar verilmiştir.
 
 …
@@ -68,6 +76,8 @@ Taraflar arasındaki asıl dava alacak davasından, birleşen dava itirazın ipt
 Asıl davada davacı vekilinin asıl davaya yönelik temyiz itirazlarının kabulü ile mahkeme kararının hüküm fıkrasının (1) numaralı bendinde yer alan “dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine,” ibaresinin çıkartılarak yerine “17.07.2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine,” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965277400)
 
 Davacı; 06.07.2018 tarihinde 125.000 TL, 16.08.2018 tarihinde 50.000 TL ve 05.09.2018 tarihinde 70.000 TL olmak üzere davalıya toplam 245.000 TL tutarında borç para vermesine rağmen, davalının ödünç aldığı parayı kendisine geri ödemediğini, sürekli oyaladığını, alacağının tahsili amacıyla davalı aleyhine icra takibi başlattığını, davalının haksız itirazı nedeniyle takibin durduğunu ileri sürerek; itirazın iptali ile takibin devamını, davalının icra inkar tazminatına mahkum edilmesini talep etmiş; 15.10.2021 tarihli ıslah dilekçesi ile davayı tamamen ıslah ettiğini bildirip aynı vakıalara dayanarak, davalının kendisinden ödünç aldığı toplam 245.000 TL'yi ödemediğinden bahisle, 245.000 TL alacağının ıslah tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -84,6 +94,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın tüketi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920491900)
 
 Davacı vekili dava dilekçesinde; davalılar ile müvekkili arasında 04.09.2006 tarihinde taahütname ve borçlanma sözleşmeleri imzalandığını; ancak borçluların sözleşmede belirlenen tarihlerde üzerlerine düşen sorumlulukları yerine getirmediklerini, müvekkilince başlatılan icra takibinin borçluların itirazı üzerine durduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 72.875,10 TL toplam alacağın dava tarihinden itibaren işleyecek faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -102,6 +114,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/9198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854444800)
+
 Davacı; işlettiği yol kenarı otopark ücretinin tahsili için hakkında başlattığı takibe, davalının takibe haksız olarak itiraz ettiğini ileri sürerek; takibe vaki itirazın iptaline, lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı, davanın reddini istemiştir.
@@ -115,6 +129,8 @@ Adalet Bakanlığının 20/10/2022 tarihli yazısında; davacı vekilinin, 23/06
 SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının kanun yararına temyiz talebinin kabulü ile HMK'nın 363 üncü maddesinin ikinci fıkrası uyarınca kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/7152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862472000)
 
 Davacı-birleşen dosya davalısı ... asıl davada; davalının muhasebecisi olduğunu, davalıyı ... 3. Noterliğinin 23.02.2007 tarihli vekaletnamesi ile vekil tayin ettiğini, davalının bilgisi dışında ...
 
@@ -137,6 +153,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı-birleşen davan�
 
 ## Yargıtay 3. HD 2021/9901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710379900)
+
 Davacı asıl davasında; arsa sahibi davalılar tarafından verilen vekaletname ile sözleşme yapma yetkisi verilen ... Konut Yapı Kooperatifi ile 24/08/2005 tarihinde Yapı Denetimi ve Hizmet Sözleşmesi imzaladıklarını, sözleşmedeki yükümlülüklerini yerine getirdiklerini, ancak hizmet bedelinin ödenmediğini, ödenmeyen alacağın tahsili için başlattıkları icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek, davalıların icra takibine vaki itirazlarının iptali ile icra inkar tazminatına hükmedilmesini istemiş, birleşen davasında ise asıl davadaki davalı ...'ın davadan önce vefat etmesi nedeni ile mirasçıları olan davalılardan aynı sebeplerle 104.897,00 TL alacağın faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -151,6 +169,8 @@ Birleşen alacak davasında ise, yapı denetim hizmet bedelinden davalı arsa sa
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/5971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691603400)
 
 Davacılar; ... ada ....parsel sayılı taşınmazın anneleri adına kayıtlı iken davalı tarafından muvazaalı olarak satın alınıp davalı tarafından taşınmaz ipotek ettirilerek bankadan 18/06/2010 tarihinde kredi çekildiğini, annelerinin vefat etmesi üzerine muvazaa nedeni ile tapu iptal ve tescil davası açıldığını, davanın kabul edilerek taşınmazın payları oranında adlarına tescil edildiğini, ancak taşınmaz üzerinde bulunan ipoteğin de paylarına işlendiğini, açılan ortaklığın giderilmesi davasında, ortaklığın satış suretiyle giderilmesine karar verildiğini, taşımazın taraflarınca 4.860.000,00 TL'ye satın alındığını, davalının bankaya olan kredi borcu nedeniyle bankaya 18/04/2016 tarihinde 342.000,00 TL ödeme yapıldığını, yapılan ödeme nedeni ile davalının sebepsiz zenginleştiğini belirterek ödenen bedelin davalıdan tahsili için başlatılan icra takibine yapılan haksız itirazın iptali ile davalının %2'0' den az olmamak kaydıyla icra inkar tazminatına mahkum edilmesini istemişlerdir.
 
@@ -168,6 +188,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 3. HD 2021/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653137400)
+
 Taraflar arasında ilk derece mahkemesinde görülen asıl dava alacak davası ile birleşen itirazın iptali davalarında, asıl dava hakkında esas hakkında karar verilmesine yer olmadığına, birleşen İstanbul 3. Tüketici Mahkemesi'nin 2011/527 Esas sayılı dava ile İstanbul 3. Tüketici Mahkemesi'nin 2011/528 Esas sayılı davanın kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun reddine, ihbar olunanın taraf sıfatı bulunmadığından istinaf talebinin reddine, davalının istinaf başvurusunun kabulü ile kararın kaldırılarak yeniden esas hakkında hüküm kurulmasına yönelik olarak verilen kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
 
 …
@@ -175,6 +197,8 @@ Taraflar arasında ilk derece mahkemesinde görülen asıl dava alacak davası i
 SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/5861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630297800)
 
 Davacı vekili, davalının davacı bankadan kredi kartı talep ettiğini, davalıya kredi kartı tahsis edilip kullanımına sunulduğunu, davalının kredi kartını kullanıp kredi kartı borcunu ödemediğini, davalıya ihtarname çekildiğini, davalının temerrüde düştüğünü, davalı hakkında icra takibine geçildiğini belirterek alacağın tüm ferileri ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -187,6 +211,8 @@ Her ne kadar dava konusu alacakla ilgili 17.12.2013 tarihli icra takibi başlat�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/4364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607648700)
 
 Davacı vekili, davacının, davalıların murisi ...’a borç para verdiğini, ...’un aldığı borcun karşılığında davacıya bono verdiğini, bono bedelinin ödenmediğini, alacağın tahsili için sair zamanlarda takipler başlatıldığını ve icra hukuk mahkemesi kararlarıyla takiplerin iptal edildiğini, alacağın tahsili için başlatılan takibe davalıların haksız olarak itiraz ettiklerini, takip konusu senet zamanaşımına uğramış olsa bile davacının sebepsiz zenginleşmeye dayalı talep hakkının devam ettiğini ileri sürerek, öncelikle itirazın iptalini ve icra inkar tazminatının davalı yandan tahsilini, talebin sübut bulmaması halinde genel hükümler çerçevesinde takip konusu senet bedelinin avans faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -201,6 +227,8 @@ Bölge adliye mahkemesince yapılan yargılama neticesinde, davacının itirazı
 SONUÇ: Yukarıda açıklanan nedenlerle istinaf mahkemesi hükmünün BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/2090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588311900)
 
 Davacı; davalı ile ortak murisleri olan anne ve babaları tarafından ayrı ayrı ...Noterliğine ait 31.07.1991 tarihli 12575 ve 12576 yevmiye no'lu vasiyetnameler düzenlendiğini, düzenlenen bu vasiyetnamelere göre murisler tarafından davalıya bir kısım taşınmazlar bırakıldığını ancak taşınmazlar karşılığında murislerin ölüm tarihini takip eden ilk hasat döneminde davalı tarafça kendisine toplam 5.000 kg. 50 randımanlı kuru değirmenlik fındık vermesinin şart koşulduğunu, şartın yerine getirilmesini talep etmesine rağmen davalının şartı yerine getirmemesi üzerine davalı aleyhine ...
 
@@ -219,6 +247,8 @@ SONUÇ; Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 13. HD 2019/10318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586843600)
+
 Davacı, sahibi bulunduğu otomobilin davalıdan satın alınıp, dava dışı üçüncü şahısa satıldığını, daha sonra bu otomobilin çalıntı çıkması nedeniyle dava dışı üçüncü şahısa yapılmak zorunda kalınan araç bedelinin ve yargılama giderlerinin davalıdan talep edilmesine rağmen ödenmediğini ve tahsilin sağlanması için icra takibine girişildiğini, davalı tarafından bu takibe haksız yere itiraz edildiğini ileri sürerek, haksız itiraz nedeniyle durmuş olan takip miktarından bakiye kalan 29.290,66.-TL davalıdan alacaklı olduğuna karar verilmesini, alacak miktarına itiraz tarihinden itibaren yasal faiz işletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -230,6 +260,8 @@ H.M.K'nın, Hâkimin Davayı Aydınlatma Ödevi başlıklı 31/1. maddesinde: �
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/10087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566342800)
 
 Davacı 01.08.2012 tarihinde açtığı işbu davada; davalı hakkında Alanya 2. İcra Müdürlüğü'nün 2012/4851 esas sayılı dosyası ile kira alacağının tahsili için takip başlattığını ancak davalının takibe haksız olarak itiraz ettiğini belirterek davalının itirazının iptali ile takibin devamına, %40 icra inkar tazminatına hükmedilmesine ve tahliyeye karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 53. HD 2023/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904454000)
+
 E. sayılı dosyasında icra dosyalarının birleştirilmesine karar verildiğini, davalı/borçlunun yapmış olduğu bu itiraz nedeni ile itirazın iptali davası açılmadan önce Ticaret Kanunun 5/a maddesi gereği arabulucuya başvurulduğunu, arabuluculuk faaliyetinden sonra 27/01/2020 tarihli 2. Toplantı sonrasında anlaşmaya varılamadığına dair arabuluculuk son tutanağı düzenlendiğini, davalı-borçlunun icra dosyasından gönderilen ödeme emrine karşı borca, işlemiş ve işleyecek faiz ve oranı ile takibin tüm ferilerine dair itirazının haksız, usul ve yasaya aykırı, müvekkilin alacağını akim bırakmak için yapılan kötü niyetli bir itiraz olup itirazın iptali ile takibin devamını, ayrıca itirazda davalı-borçlu kötü niyetli olduğundan alacağın % 20’ sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesi gerektiğini, müvekkilinin temlik aldığı dava ve icra takibi konusu alacağın, davalı-borçlunun da BA-BS formları, hakkediş belgelerinde imzası ile onayladığını, vadesi geçtiği halde ödenmeyen e-faturaya dayalı bir ticari alacak olduğunu, temlik eden dava dışı ... San. ve Tic. Ltd.
 
 Şti. ile davalı-borçlu şirketin ticari defter ve belgeleri ile BA-BS formlarının bağlı bulundukları vergi dairelerinden celbi ile alacağın varlığı ve sabit olduğunun ortaya çıkacağını, dava-takip konusu alacak yaklaşık ispat edildiğini ve vadesi geçmiş olduğundan davalı-borçlunun gerek kendi uhdesindeki ve gerekse 3. kişilerdeki tüm malvarlığı üzerine ihtiyati haciz kararı verilmesini, davalı-borçlu vekilinin, dava konusu icra emrine itirazının taraflarına tebliğinden önce 20/12/2019 tarihinde zorunlu dava şartı olan arabuluculuğa başvurmalarına ve şirket yetkilisi ve vekili olarak kendisinin de bizatihi katıldığı 16/01/2020 tarihli ilk toplantıda kendi istemleri gereği 27/01/2020 tarihinde 2. toplantının yapılmasına karar verilmesine rağmen; arabuluculuk başvurusundan sonra ilk toplantıdan 6 gün sonra yani 22/01/2020 tarihinde 7 günlük sürede itirazın iptali davası açılıp açılmadığının tevzi müdürlüğünden sorulmasını davalı-borçlu vekili Av. ...'ün talep ettiğini, tevzi bürosundan aldığı cevabi yazıya göre 7 günlük sürede dava açılmadığından ihtiyati hacizlerin kendiliğinden kalktığını belirterek ihtiyati hacizlerin kaldırılmasını da adres itibari ile davalı-borçlu vekili Av. ...
@@ -31,6 +33,8 @@ Kişi yerine kendilerine yatırılmasını talep etmiş olup kendi katıldığı
 İcra Müdürlüğünün ... E. sayılı icra dosyasından), gönderilen ödeme emrine karşı yapmış olduğu itirazın iptali ile takibin devamını ve davalının takibe konu alacağın % 20’ sinden aşağı olmamak üzere icra inkar/kötü niyet tazminatına mahkum edilmesini, yargılama giderleri ile vekalet ücretinin de davalıya yükletilmesine karar verilmesini talep etmiştir.
 
 ## Ankara BAM 22. HD 2023/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885753900)
 
 Davalı vekili cevap dilekçesinde özetle; alacağın zamanaşımına uğradığını, boya satımına ilişkin taraflar arasında anlaşmaya yapıldığını, davacının ... firmasının bayisi olduğunu, malların ... marka olup uluslararası kalitede olduğunu beyan ettiğini, müvekkilinin malları satın aldığını, kısmi ödemede bulunduğunu, faturaların ihraç kayıtlı olduğunu, KDV iadesi için yeminli mali müşavirden rapor alınması gerektiğini, yeminli mali müşavir tarafından düzenlenen karşıt inceleme tutanağında davacının malları tedarik ettiği firma olarak ...A.Ş. firmasını bildirdiği, bu firmanın sahte belge düzenlemekten özel esasa alındığı, bunun üzerine davacının bu firmaya düzenlediği faturaları hesaplarından çıkardığı, vergi dairesine düzeltme beyannamesi verdiği hususlarının tespit edildiğini, satıştan sonra malların ... marka olmadığı, davacının bu firmanın bayisi olmadığı ve boyaların uluslararası kalitede ve sözleşmeye uygun olmadığının öğrenildiğini, davacının sözleşmesel edimlerini yerine getirmediğini, borcu gereği gibi ifa etmediğini, bu nedenle bakiye borcun ödenmediğini, ödemezlik def'inde bulunduklarını, markası belli olmayan malların rayiç bedeli üzerinden yapılan fazla ödemenin tespiti
 gerektiğini, davacının alacaklı olması halinde takas mahsup talebinde bulunduklarını, satılan boyaların yurt dışında da kullanıldığını, boyalardaki problemler nedeniyle işveren şirketin müvekkilinden 19.000 USD kesinti yaptığını, bu bedelin de takas mahsubu gerektiğini ileri sürerek davanın reddine karar verilmesini istemiştir.
@@ -49,6 +53,8 @@ Dayanak Ankara 26.İcra Müdürlüğünün 2019/6309 Esas sayılı icra takip do
 
 ## Ankara BAM 22. HD 2023/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885745700)
+
 Davalı vekili cevap dilekçesinde özetle; faturaların müvekkiline gönderilmediğini, kargo belgesinin içeriğinde açıklama bulunmadığını, davacının malların teslim edildiğini ispat etmesi gerektiğini ileri sürerek davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -64,6 +70,8 @@ Dava, faturaya dayalı alacağın tahsili için başlatılan icra takibine karş
 Dayanak Eskişehir 4.İcra Müdürlüğünün 2019/1209 Esas sayılı takip dosyasının yapılan incelemesine göre, 04/02/2019 tarihinde davacı alacaklı tarafından davalı borçlu aleyhine iki adet faturaya dayalı olarak 28.554,20 TL asıl alacak olmak üzere toplam 30.750,08 TL alacağın tahsili için ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde takibe ve borca itiraz ettiği, itirazın iptalin davasının İİK 67.maddesi uyarınca 1 yıllık hak düşürücü süre içinde açıldığı anlaşılmıştır.
 
 ## Ankara BAM 22. HD 2023/489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885744700)
 
 Davalı cevap dilekçesi sunmamıştır.
 
@@ -99,6 +107,8 @@ Yerel mahkeme kararının; "Asıl alacak miktarının %20 si oranındaki icra in
 
 ## İzmir BAM 17. HD 2023/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874643800)
+
 Davacı vekili istinaf dilekçesinde özetle; icra takibinin yetkili icra dairesinde yapıldığını, davaya konu icra takibinin sözleşmeden kaynaklı bir para borcu olduğundan hem genel yetki kuralının hem de özel yetki kuralının uygulanabileceğinin şüphesiz olduğunu, 05/05/2022 tarihinde davalı tarafça ''Ara karara ilişkin beyan'' konulu dilekçe sunulmuş olup işbu dilekçede yerel mahkemenin yetki itirazının reddine ilişkin verilen 1 nolu ara kararına karşı hiçbir itirazda ve beyanda bulunulmadığını, gerekçeli kararda dayanak gösterilen; HMK m.10 ve TBK m.
 
 …
@@ -115,6 +125,8 @@ Aydın Asliye Ticaret Mahkemesi'nin 15/09/2022 Tarih, 2022/275 Esas 2022/526 Kar
 
 ## İstanbul BAM 17. HD 2023/414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880338700)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, taraflar arasında imzalandığı iddia edilen sözleşmeye istinaden davalı aleyhine başlatılan icra takibine davalı borçlunun itirazı üzerine davacı tarafından açılan itirazın iptali davasıdır. Uyuşmazlık, 13/04/2017 tarihli duruşmanın 3 nolu ara kararı ile bilirkişi ücretinin yatırılması için davacıya verilen kesin sürenin usulüne uygun olup olmadığı, kesin süre ihtaratının usulüne uygun olup olmadığı noktasında toplanmaktadır.
 13/04/2017 tarihli duruşmanın 3 nolu ara kararı ile; tarafların ticari defter ve dayanakları üzerinde bilirkişi incelemesinin yapılmasına karar verildiği, bilirkişi için 600,00 TL ücret taktir edildiği, bilirkişi ücreti ile bilirkişi raporunun tebliğ giderinin avanstan karşılanmasına, avansın yetersiz olması halinde iki haftalık kesin süre içerisinde davacı vekilince tamamlanmasına, incelemenin 12/05/2017 tarihinde yapılmasına karar verildiği, 12/05/2017 tarihinde inceleme gününde bilirkişi ücreti yatırılmadığından ticari defterler üzerinde bilirkişi incelemesi yapılamadığına dair tutanak tutulduğu ve tutanak çerçevesinde verilen kesin süre içerisinde bilirkişi ücreti yatırılmadığından davanın reddine karar verildiği görülmüştür. 6100 sayılı Hukuk Muhakemeleri Kanunun 266.maddesinde, bilirkişiye başvurulmasını gerektiren haller düzenlenmiştir. Maddenin ilk fıkrasında, mahkemenin çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde taraflardan birinin talebi üzerine yahut kendiliğinden bilirkişinin oy ve görüşünün alınmasına karar vereceği düzenlenmiştir.
 Devamında ise ancak genel bilgi veya tecrübeyle yada hakimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı ifadelerine yer verilmiştir. Aynı yasanın 283. maddesinde, bilirkişinin sarf etmiş olduğu emek ve mesaiyle orantılı bir ücret ile inceleme, ulaşım, konaklama ve diğer giderlerinin ödeneceği, bu konuda Adalet Bakanlığınca çıkarılacak ve her yıl güncellenecek olan tarifenin esas alınacağı belirtilmiştir. Taraflarca getirilme ( hazırlama ) ilkesinin ( m.25) uygulandığı davalarda taraflardan her biri, gösterilmesini talep ettiği ( veya hakimin resen karar verdiği ) delil için mahkemece belirlenen avansı (delil avansını) verilen kesin süre ( m.94/2) içinde yatırmak zorundadır. Yasal süreler ( kanunun belirlediği ) kural olarak kesindir ( m.94/1). Kanun bazı hallerde kendisi bir süre öngörmemiş, sürenin tespitini hakime bırakmıştır. Bundan başka, hakim de bir işlemin belli bir süre içinde yapılması ( mesela delil gösterilmesi ) için bir tarafa veya taraflara süre verebilir. Hakim süre tespit ederken, tarafların özel durumlarını dikkate alması gerekir.
@@ -126,6 +138,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istin
 
 ## Ankara BAM 27. HD 2023/414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882264800)
+
 Davacı vekili özetle; taraflar arasındaki ticari ilişki nedeniyle müvekkilinin 24.04.2015 tarihli, 35.046 TL tutarlı faturayı düzenlediğini, faturanın ödenmediğini, müvekkilinin 05.02.2019 tarihinde icra takibi başlattığını, takibin haksız itiraz sonucu durduğunu, arabuluculuk görüşmesinde anlaşma sağlanamadığını öne sürerek itirazın iptaline, takibin 35.046 TL asıl alacak ile 24.05.2015 tarihinden takip tarihine değin 15.139,87 TL işlemiş faiz olmak üzere toplam 50.185,87 TL üzerinden, asıl alacağa takip tarihinden itibaren avans faizi yürütülmek suretiyle devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 Davalı vekili özetle; davacının davaya konu fatura alacağına yönelik müvekkili şirketten olan tüm alacaklarını tahsil ettiğini, şirketin %95 hissesinin ...'a ait olduğunu, bu kişinin dava dışı ... ile evliyken ticari hayatın sekteye uğraması nedeniyle kağıt üzerinde boşandıklarını, şirket yetkilisi ... gözükse de tüm işlemlerin ... tarafından yürütüldüğünü, müvekkili şirket yetkilisi ... ile dava dışı ... arasında adi ortaklık bulunduğunu, birçok müteahhitlik faaliyetini birlikte yürüttüklerini, dava dışı ... tarafından inşa edilen 4 parseldeki bina inşaatında asansör satış ve montaj hizmetine ilişkin olarak dava dışı ...'la 22.02.2014 tarihli sözleşmenin akdedildiğini, 36 numaralı bağımsız bölümün 230.000 TL bedelle devredilmesi ve iş bedelinin 120.000 TL olduğu hususunda anlaştıklarını, yine dilekçesinde belirttiği inşaatlarda asansör yapım ve montajına ilişkin dava dışı ... ile sözleşmelerin akdedildiğini, ...'ın 5 adet asansörün montajını sağladığını, ... numaralı bağımsız bölümün bedel alınmaksızın davacı şirketin yetkilisi olan ... adına tescil edildiğini ve dilekçe ekinde sundukları ibra niteliğindeki yazılı belgenin dava dışı ... ve ... arasında düzenlendiğini savunarak
@@ -135,6 +149,8 @@ davanın reddine karar verilmesini talep etmiştir.
 Alınan bilirkişi raporu ve ek raporu, tarafların ticari defter ve belgeleri ile Yenimahalle Tapu Müdürlüğünden alınan kayıt ve belgeler incelendiğinde, icra takibine konu olan fatura bedelinin davalı tarafın iddia ettiği şekilde taşınmaz devri suretiyle ödendiği yönünde herhangi bir delil bulunmadığı, davalı tarafın ödemeye ilişkin bu iddiasını ispatlayamadığı, bu nedenle icra takibine yönelik itirazının haksız olduğu sonuç ve kanaatine varılarak, davanın kabulü ile davacının iş bu davada ki talebi de davaya konu Ankara 14. İcra Müdürlüğünün 2019/1795 E. Sayılı dosyasına davalı tarafın vaki itirazının İPTALİ ile takibin asıl alacak ve ferileri bakımından toplam 50.185,87-TL üzerinden DEVAMINA, karar" vermek gerektiği gerekçesiyle "1-Davanın KABULÜ ile; Davaya konu Ankara 14. İcra Müdürlüğünün 2019/1795 E. Sayılı dosyasına davalı tarafın vaki itirazının İPTALİ ile takibin 50.185,87-TL üzerinden DEVAMINA, 2-Alacağın (50.185,87-TL) % 20'si oranında icra inkar tazminatının davalı taraftan alınarak davacı tarafa VERİLMESİNE," karar vermiştir.
 
 ## İstanbul BAM 12. HD 2023/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880796700)
 
 …
 
@@ -147,6 +163,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2023/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881314500)
+
 …
 
 : Asıl ve birleşen dava, davacı ile dava dışı ... arasında imzalanmış olan lojistik kart üye iş yeri sözleşmesi gereği davacı tarafından ...'a tahsis edilip ... tarafından da taşeronu olan davalıya teslim edilen lojistik kartın limitinin aşılması suretiyle alınan akaryakıt bedelinin tahsiline yönelik takibe vaki itirazın iptali istemine ilişkindir.Somut olayda; davacı ile dava dışı ... arasında 19/11/2009 tarihli lojistik kart üye iş yeri sözleşmesi imzalandığı, sözleşme uyarınca akaryakıt alımında kullanılacak kartların davacı tarafından bastırılarak dava dışı ...'a verildiği, ...'un da kartlara limit tanımlayarak bünyesinde faaliyet gösteren sürücüler ile taşeronlara (kamyon sürücülerine) teslim ettiği, davacı şirket bayileri aracılığı ile dava dışı ... ya da onun taşeronlarına akaryakıt ikmali esnasında nakit ödeme yapmadan karta tanımlı olarak akaryakıt verildiği, akaryakıt bedelinin de fatura karşılığında ...'dan tahsil edilmekte olduğu, ancak sözleşme kapsamında davalıya teslim edilen kartın, davalı tarafından limiti aşılarak fazla akaryakıt alımı sonucunda, davacının limiti aşan akaryakıt bedelinin tahsili istemiyle işbu davanın açıldığı anlaşılmaktadır.
@@ -158,6 +176,8 @@ Bu nedenle ilk derece mahkemesince asıl ve birleşen davanın pasif husumet ehl
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876708100)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında dava konusu vinçlerin ve teleskopajın satışı ve Irak'ta bulunan şantiyeye kurulumu ile 2 yıl teknik destek sağlanması konusunda sözleşme imzalandığını, sözleşmeye göre ifa yerinin Irak'taki şantiye olduğunu ve kule vincin montajı karşılığı toplam fiyatın 615.000 Euro olarak belirlendiğini, müvekkilinin üzerine düşen mali yükümlülükleri tam olarak yerine getirmesine rağmen davacının sözleşmeden kaynaklı yükümlülüklerini yerine getirmediğini, vinçleri sözleşmede belirtilen tarihlerde sorunsuz olarak, çalışır vaziyette teslim etmediğini, eksikliklerin talebe rağmen giderilmediğini, davacı şirkete toplam 494.520 Euro karşılığı 1.368.397,56 TL ödeme yapıldığını, davacının tüm yükümlülüklerini yerine getirmesi halinde ödenmesi gereken miktarın 120.480 Euro karşılığı 345.777,00 TL olacağını, talebin haksız olduğunu savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -179,6 +199,8 @@ Dava, faturaya dayalı alacağın tahsili için başlatılan icra takibine karş
 Dayanak Ankara 12.İcra Müdürlüğünün 2014/17975 Esas sayılı takip dosyasının yapılan incelemesine göre, 17/09/2014 tarihinde davacı alacaklı tarafından 11 adet faturaya dayalı olarak 580.923,70 TL asıl alacak ve 40.613,97 TL işlemiş faiz olmak üzere toplam 621.537,67 TL alacağın tahsili için ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde borca ve takibe itiraz ettiği, itirazın iptali davasının İİK 67.maddesi uyarınca hak düşürücü süre içinde açıldığı anlaşılmıştır.
 
 ## Bursa BAM 5. HD 2023/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911950700)
 
 Davacı vekili dava dilekçesinde özetle; davalı taraf aleyhine Bursa 3.İcra Müdürlüğünün 2017/3712 sayılı takip dosyası ile icra takibi başlattıklarını, takip konusu alacağın davacıya satılan ve teslim edilen mallara ilişkin olarak bedeller olduğu, davalı tarafın haksız olarak takibe itiraz ettiği, her ne kadar ödeme savunmasına dayanmışlarsa da takibe konu faturaların ödenen faturalar dışındaki faturalara ilişkin alacak olduğundan davanın kabulü ile %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesin karar verilmesini talep etmiştir.
 

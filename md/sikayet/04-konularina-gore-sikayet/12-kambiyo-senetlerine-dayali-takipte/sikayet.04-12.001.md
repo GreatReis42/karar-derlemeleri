@@ -29,11 +29,15 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2023/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919406000)
+
 3\. 2004 sayılı Kanun’un 168 inci maddesinin birinci fıkrasının beşinci bendi ile 169 uncu maddesine göre borçlu borca itirazını (ödeme emrinin tebliğinden itibaren) beş gün içinde bir dilekçe ile icra mahkemesine bildirebilir.
 
 4\. 2004 sayılı Kanun'un 170/a maddesi gereğince icra mahkemesi, müddetinde yapılan şikâyet ve itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını resen nazara alarak kambiyo senetlerine özgü haciz yolu ile yapılan takibi iptal edebilir. Ancak 2004 sayılı Kanun'un 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz. Başka bir anlatımla borçlu imzaya itirazını geri almış veya borcu kısmen veya tamamen kabul etmiş ise, takip dayanağı senet kambiyo senedi niteliğinde olmasa veya alacaklı kambiyo hukuku gereğince takip hakkına sahip olmasa bile icra mahkemesi 2004 sayılı Kanun'un 170/a maddesine göre şikâyet üzerine veya re'sen takibin iptaline karar veremez.
 
 ## Yargıtay HGK 2023/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416300)
 
 …
 
@@ -47,6 +51,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukar
 
 ## Yargıtay HGK 2021/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724742800)
+
 Görüldüğü üzere şikâyete konu icra dosyalarında adi ortaklığı oluşturan tüm borçlular hakkında takip başlatılmamıştır. Borçlu şirketin kambiyo senetlerine özgü haciz yolu ile takip sonucu kesinleşen borcunun tahsili için borçlu şirketin üçüncü kişilerde bulunan alacaklarının haczi talep edilmiştir. Haciz müzekkereleri ve haciz ihbarnameleri adi ortaklığı oluşturan tüm ortaklar hakkında olmayıp, haciz konusu olarak adi ortaklığın doğmuş ve doğacak hak ve alacakları gösterilmemiştir. TBK’nın 638. maddesinin 3. fıkrası uyarınca her bir ortak ortaklık ilişkisi çerçevesinde üstlendikleri borçtan şahsen, sınırsız ve müteselsilen sorumlu ise de, sadece borçlu ... İnş. Nak. Mad. San. ve Tic. Ltd. Şti. hakkında düzenlenen haciz müzekkereleri ve haciz ihbarnameleri ile aynı Kanun’un 638. maddesinin 1. fıkrasına göre elbirliği hâlinde bütün ortaklara ait olan hak ve alacaklar üzerine haciz konulamaz. Nitekim bu husus Hukuk Genel Kurulunun 25.05.2021 tarihli ve 2018/12-164 E., 2021/163 K. sayılı kararında da benimsenmiştir.
 
 Şu hâle göre alacaklıların vekillerinin talepleri üzerine Kurumlara gönderilen haciz müzekkereleri ve haciz ihbarnamelerine aykırı olarak adi ortaklığın hak ve alacakları üzerine Kurumlar tarafından haciz şerhi işlenmesi usulsüz olacaktır. Bu durumda usulsüz olan haciz işlemini kaldırma yetkisi icra müdürlüğüne değil icra mahkemesine ait olduğundan, adi ortaklığın hak ve alacakları üzerine haciz konulup konulmadığının icra mahkemesince Konya Valiliği ile Aksaray Valiliğine sorularak açıklığa kavuşturulması ve oluşacak sonucuna göre bir karar verilmesi gerekmektedir.
@@ -56,6 +62,8 @@ Görüldüğü üzere şikâyete konu icra dosyalarında adi ortaklığı oluşt
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/1101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709914500)
 
 Kambiyo senetlerine özgü haciz yolu ile takipte, dayanak belgenin kambiyo senedi niteliğinde olup olmadığını ve alacaklının kambiyo senetlerine özgü haciz yoluyla takip hakkı bulunup bulunmadığını icra müdürü kendiliğinden incelemekle yükümlüdür. Bu iki husus İİK'nın 168. maddesinin 3. fıkrası ve 170/a maddesinin 1. fıkrasında ödeme emrinin tebliğinden itibaren 5 günlük sürede ileri sürülmesi gereken özel şikâyet hâli olarak düzenlenmiştir. Borçlu ödeme emri tebliğinden itibaren 5 gün içinde icra mahkemesine başvurarak, takibe dayanak senedin kambiyo senedi niteliğinde olmadığı veya alacaklının kambiyo senetlerine özgü takip yapma hakkı olmadığı hâlde kendisine bu takibe özgü örnek (10) nolu ödeme emri gönderildiğini ileri sürerek takibin iptalini talep edebilir. İİK'nın 170/a maddesinin 2. fıkrasına göre süresinde yapılmak kaydıyla borçlu tarafından başka bir şikâyet veya itirazda bulunulması ile yukarıda anılan iki husus icra mahkemesince kendiliğinden ve öncelikle dikkate alınır.
 Bu inceleme sonucunda icra mahkemesi takip dayanağı senedin kambiyo senedi niteliğinde olmadığı veya alacaklının kambiyo hukuku gereğince takip hakkına sahip bulunmadığı kanısına varır ise icra takibinin iptaline karar verir. Ancak İİK'nın 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz. Borçlu, İİK'nın 170/a maddesinde yazılı ödeme emri tebliğinden itibaren 5 günlük süreye tabi özel şikâyet hâlleri dışındaki şikâyetleri, İİK'nın 16. maddesine göre icra mahkemesinde ileri sürebilir.
@@ -69,6 +77,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685832500)
+
 HMK’nın 209. maddesinin 1. fıkrası uyarınca, adi senetteki bir yazı veya imza inkâr edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme alınamaz. Kambiyo senetlerinin de içinde yer aldığı bütün adi senetlerdeki imzanın veya yazının inkârı hâlinde, bu konuda bir karar verilinceye kadar, o senedin herhangi bir işleme esas alınamayacağını öngören kuralın işlerlik kazanabilmesi için, imza veya yazı inkârına ilişkin iradenin ya “mahkemede bir dava açılması” ya da “açılan bir davaya bakan yargı yerinde ön sorun” şeklinde ileri sürülmesi gerekir (HMK m. 208/3). Kambiyo senetlerine özgü haciz yoluyla takip bağlamında, borçlunun kendisine gönderilen ödeme emrine, imzaya itiraz şeklinde itirazda bulunması, icra mahkemesinde, bir dava açılması ve derdest bir davada ön sorun şeklinde bir iradenin açıklanması, yani, bir hususun ileri sürülmesi anlamına asla gelmeyeceği için, İİK’nın 170. maddesinin 1. fıkrasının 2. cümlesi hükmü geçerliliğini aynen koruyacak; HMK’nın 209. maddesinin 1. fıkrasında yer alan kural, bu bağlamda hiçbir biçimde uygulama alanı bulamayacaktır.
 Çünkü HMK’nın 209. maddesinin 1. fıkrasında yer alan düzenlemenin uygulama alanı bulabilmesi için imza inkârına ilişkin iradenin, bir dava açılması suretiyle açıklanması yahut görülmekte olan bir davada ön sorun şeklinde ortaya konulması gerekir. İmzaya itiraz iradesinin açıklandığı merciin, özel görevli bir yargı organı konumunda bulunan icra mahkemesi olması da yapılmış bulunan bu tespitin değişmesi sonucunu doğurmaz. Öte yandan, imzaya itiraz iradesinin açıklandığı merciin bir mahkeme olması, bu iradenin açıklanma biçiminin bir dava olarak nitelendirilmesini de mümkün kılmaz. Aynı tespitler, adi senet bütünü içinde yer alan kambiyo senedinde tahrifat yapıldığı, yani yazının inkârının –yazı inkârı, yani tahrifat iddiası, sahtelik olgusunun ileri sürülme biçimlerinden birisidir- borca itiraz yoluyla, icra mahkemesinde ileri sürülmesi – takip hukuku bağlamında imzaya itiraz dışında kalan tüm itirazlar, borca itiraz sayılır- hâlinde de HMK’nın 209. maddesinin 1. fıkrasının işlerlik kazanamaması ve konuyu düzenleyen İİK’nın 169. maddesinin 2. cümlesindeki kuralın tatbik kabiliyetini koruması bakımından da geçerlilik taşır (Tanrıver, S.: Medeni Usul Hukuku, Ankara 2020, C. I, s. 856).
 
@@ -80,6 +90,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2020/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638355700)
+
 Yukarıda açıklanan yasal düzenlemeler ışığında somut olayın incelenmesinde; İstanbul 33. İcra Dairesinin 2013/23085 E. sayılı dosyasında alacaklı tarafından borçlu hakkında başlatılan kambiyo senetlerine özgü haciz yolu ile takipte borçlunun ticaret sicilinde kayıtlı “... Çankaya/Ankara” adresine çıkarılan ödeme emrinin “Hilal Mahallesinde 672. Sok. 2/17 (2) nolu bina bulunmadığından firma ismen tanınmadığından mahalle muhtarından da onay alınarak tebliğ yapılamadı” şerhiyle 08.10.2013 tarihinde iade edildiği, borçlu şirketin ticaret sicilinde kayıtlı anılan adresine Tebligat Kanunu’nun 35. maddesine göre çıkarılan tebligatın “Hilal Mahallesi 672. Sokağın 2 nolu binasının olmadığı mahallinde yapılan araştırmadan ve muhtar tasdikinden anlaşıldığından TK. 35. maddesi uygulanamamıştır” şerhiyle 05.12.2013 tarihinde iade edildiği, icra takibine dayanak senetlerde borçlu şirketin adresi olarak yazılan “Abdullah Cevdet Sok.
 No:37/6 Çankaya/Ankara” adresine çıkarılan tebligatın adres kapalı olduğundan 02.01.2014 tarihinde iade edildiği, borçlu şirketin ticaret sicilinde kayıtlı yukarıda belirtilen adresine Tebligat Kanunu’nun 35. maddesine göre çıkarılan tebligatın “Hilal Mah.’de 672. sokakta 2 nolu bina bulunmadığından mahalle muhtarının onay ve tasdiki alınarak 35. madde uygulanamadı. Evrak çıkış merciine iade” şerhiyle 18.02.2014 tarihinde iade edildiği, alacaklı vekilinin talebi ile 26.02.2014 tarihinde müzekkere yazılarak Hilal Mahallesinde 672. sokakta 2 numaralı binanın olup olmadığının sorulduğu, Hilal Mahallesi Muhtarlığı tarafından 28.02.2014 tarihli yazı ile “mahallemiz 672. sokak No:2/17 nolu bina yoktur (önceden de yoktur)” şeklinde cevap verildiği, alacaklı vekilinin borçlu şirkete ilânen tebligat yapılmasını talep ettiği, icra dairesince borçlu şirkete ilânen tebliğ yapılamayacağından talebin reddine karar verilmesi üzerine alacaklı vekilinin icra memurunun işlemine karşı şikâyet yoluna başvurduğu, İstanbul 6. İcra (Hukuk) Mahkemesinin 28.03.2014 tarihli ve 2014/282 E., 2014/314 K. sayılı kararı ile;
 Tebligat Kanunu’nun 28. maddesi gereğince mümkün olduğunca adres araştırması yapılması gerektiği, şirketin merkezinin bulunduğu yer vergi dairesinden işyeri adresi araştırması, ticaret sicilden ortaklarının adreslerinin araştırılarak kendilerinden sorulmak suretiyle şirketin faaliyette bulunduğu adresin tespit edilmeye çalışılması, tüm bu araştırmalar yeterli görüldüğünde borçlunun adresi meçhul olduğu takdir edilerek ilânen tebligata karar verilmesi gerektiği gerekçesiyle şikâyetin kabulü ile memurluk işleminin belirtilen hususlar doğrultusunda işlem yapılmak üzere iptaline evrak üzerinden karar verildiği, alacaklı vekilinin 03.04.2014 tarihli talebi ile borçlu şirketin adresinin vergi dairesinden ve borçlu şirket ortaklarından sorulduğu ve ticaret sicilinde kayıtlı adresi dışında başka bir adres tespit edilemediği, alacaklı vekilinin 16.07.2014 tarihli talebi ile borçlu şirkete ödeme emrinin ilânen tebliğ edildiği ve alacaklı vekilinin 29.09.2014 tarihli talebi ile de kıymet takdirinin ve İİK’nın 103. maddesine göre düzenlenen davet kağıdının borçlu şirkete ilânen tebliğ edildiği, alacaklı vekilinin haczedilen taşınırların satılması talebi üzerine 13.11.2014 tarihinde Ankara 10.
@@ -90,6 +102,8 @@ Tebligat Kanunu’nun 28. maddesi gereğince mümkün olduğunca adres araştır
 Yeteri kadar satış ilânının hazırlanarak ilgililere tebliğine,...” karar verildiği, borçlu şirkete satış ilânının 28.11.2014 tarihinde gazetede ilân edildiği, 09.01.2015 tarihli birinci açık artırmada 50.000TL muhammen bedelli taşınırın 45.000TL’ye 3. kişiye, 95.000TL muhammen bedelli taşınırın 74.000TL’ye alacaklı vekiline ihale edildiği, borçlu şirketin ihalenin feshi istemi ile icra mahkemesine başvurduğu, icra mahkemesince Hilal Mahallesi Muhtarlığına yazı yazılarak 672. sokakta 2/17 numaralı binanın bulunup bulunmadığının sorulduğu, Hilal Mahallesi Muhtarlığının 31.03.2016 tarihli cevabında “mahallemiz 672. sokakta No:2/17 nolu bina yoktur (önceden de yoktur)” şeklinde cevap verildiği anlaşılmaktadır.
 
 ## Yargıtay HGK 2019/382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510894700)
 
 Mahkemece; dosyaya sunulan franchising sözleşmesinde taraflarının PLN Şarküteri Gıda...
 
@@ -103,6 +117,8 @@ HMK 17. maddesine göre taraflarca aksi kararlaştırılmadıkça sadece sözle�
 
 ## Yargıtay HGK 2019/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510775600)
+
 İİK.nun 50/1.maddesine göre, para ve teminat borçlarına ilişkin icra takiplerinde yetkili icra dairesi, ...nun 447/2. maddesi atfıyla aynı Kanunun yetkiye dair hükümleri kıyas yoluyla uygulanmak suretiyle belirlenir. Ayrıca, takip dayanağı akdin yapıldığı yer icra dairesi de yetkilidir.
 
 Buna göre, bonoya dayalı takip, genel yetkili yer olan borçlunun yerleşim yerindeki icra dairesinde (HMK. 6.md.), bonoda öngörülen ödeme yerinde (6102 sayılı TTK.nun 777/3. maddesine göre ödeme yeri gösterilmeyen bonoda, ödeme yeri olarak tanzim yeri kabul edilir.) (HMK. 10.md.) ve ayrıca İİK.nun 50/1.maddesi uyarınca bononun tanzim edildiği yerdeki icra dairesinde yapılabilir.
@@ -111,7 +127,9 @@ Somut olayda, ödeme emrinin borçlu Kordon...Ltd. Şti.'ne Karşıyaka adresind
 
 ## Yargıtay HGK 2016/774 K.
 
-Davalı alacaklı vekili, bono lehtarı Ümit Balaban’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232839600)
+
+Davalı alacaklı vekili, bono lehtarı ...’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
 
 …
 
@@ -125,6 +143,8 @@ SONUÇ: Davacı-borçlu vekilinin temyiz itirazlarının kabulü ile, direnme ka
 
 ## Yargıtay HGK 2016/230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233363100)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte borçluya vesayeten ...'in, ödeme emrinin vasiye tebliği gerekirken kısıtlıya tebliğ edildiğini ve takip kesinleşmeden alacaklıya ödeme yapıldığını ileri sürerek bu işlemlerin iptali istemi ile icra mahkemesine başvurduğu, mahkemece şikâyetin kabulü ile alacağın tahsili ve alacaklıya ödenmesi ile ilgili tüm işlemlerin iptaline karar verildiği anlaşılmaktadır.
 
 ...nun 361. maddesine göre, icra dairesince borçludan fazla para tahsil olunarak alacaklıya verildiği yahut yanlışlıkla bir tarafa para tediye olunduğu hesap neticesinde anlaşılırsa, verilen para ayrıca hükme hacet kalmaksızın o kimseden geri alınır.
@@ -137,6 +157,8 @@ Sonuç olarak, bozma ilamında belirttiğimiz hususlar, takip hukukunun usul huk
 
 ## Yargıtay HGK 2016/65 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186119900)
+
 Bilindiği üzere; TTK’nın 661.maddesi gereğince kambiyo senetlerine mahsus haciz yolu ile takip konusu bonoya ilişkin alacak hakkı borçluya karşı vadeden başlayarak 3 yılın geçmesi ile zamanaşımına uğrar. Şikayete konu icra takibinde son işlem tarihi olan 11.11.2008 tarihinden yenileme tarihi olan 19.07.2012 tarihine kadar hiçbir takip işlemi yapılmamış olup TTK’nın 662 ve 663. maddeleri gereğince zamanaşımını kesen nedenlerin varlığı iddia ve ispat edilmemiştir. Borçlar Kanununun 133. maddesine nazaran daha özel nitelikte bulunan TTK.nun 662. maddesi poliçe ve bonolara uygulanan zamanaşımının hangi sebeplerle kesileceğini sınırlı bir şekilde açıklamış olup Borçlar Kanunundan kaynaklanan uyuşmazlıklar için geçerli olan BK’nun 133, 136 ve 139. maddelerinin somut olayda uygulama yeri bulunmamaktadır.
 
 …
@@ -144,6 +166,8 @@ Bilindiği üzere; TTK’nın 661.maddesi gereğince kambiyo senetlerine mahsus 
 S O N U Ç : Karşı taraf (alacaklı) vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda gösterilen nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2015/1141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/104248600)
 
 Dava; imzaya ve borca itiraz istemine ilişkindir.
 
@@ -163,6 +187,8 @@ SONUÇ: Davacı asilin temyiz itirazlarının kabulü ile, direnme kararının �
 
 ## Yargıtay HGK 2015/1049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112911500)
+
 Davalı (alacaklı) vekili, şikayetin reddini talep etmiştir.
 
 …
@@ -175,6 +201,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtl
 
 ## Yargıtay HGK 2013/838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77411400)
+
 Hukuk Genel Kurulu önüne gelen uyuşmazlık; şikâyetin, İİK 168/3 maddesi uyarınca (beş) günlük yasal süresinde ileri sürülüp sürülmediği noktasında toplanmaktadır.
 
 Bilindiği üzere; 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 168. maddesinin üçüncü fıkrası uyarınca; kambiyo senetlerine özgü icra takibinde takibin müstenidi olan senet, kambiyo senedi vasfını haiz değilse, beş gün içinde mercie şikâyet edilmesi gereklidir.
@@ -182,6 +210,8 @@ Bilindiği üzere; 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 168. madde
 Somut olayda; Ankara 8. İcra Müdürlüğü’nün 2011/13073 esas sayılı dosyasında başlatılan kambiyo senetlerine özgü haciz yolu ile takibe ilişkin ödeme emri, borçlulara 22.08.2011 tarihinde tebliğ edilmiştir. Bu ödeme emirlerine karşı borçlular tarafından şikayet yoluna başvurulması üzerine, Ankara 4. İcra Hukuk Mahkemesi’nin 16.09.2011 tarih ve 945/903 E.,K. sayılı ilamı ile takip dayanağı senet suretlerinin tebligat zarfı içerisine konulmaması nedeniyle tebligatların iptaline karar verilmiştir. Bu karar sonrasında ödeme emri tekrar tebliğe çıkartılmış olup …
 
 ## Yargıtay HGK 2013/286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85829400)
 
 Dava, takibin iptaline ilişkindir.
 
@@ -199,6 +229,8 @@ SONUÇ : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararın�
 
 ## Yargıtay HGK 2012/653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77371800)
+
 Hemen belirtilmelidir ki, iflas yoluyla adi takiplerde ödeme emri ve kapsamı İİK’nun 155.maddesinde düzenlenmiştir. Madde hükmünden de anlaşılacağı gibi, iflas ödeme emrinde, borcun yedi (7) gün içinde ödenmesi, ödenmemesi halinde alacaklının mahkemede iflas talebinde bulunabileceği, borçlunun iflasa tabi şahıslardan olmadığına ve borcu bulunmadığına ilişkin bir itirazı varsa yedi (7) gün içinde icra dairesine bildirmesi gerektiği ve konkordato teklif edebileceği yer almalıdır.
 
 Öte yandan, İİK’nun 172.maddesi uyarınca kambiyo senetleriyle iflas yolu ile yapılan takipte borçlunun, ödeme emrinin tebliğinden itibaren beş (5) gün içinde her türlü itiraz veya şikayetini sebepleriyle birlikte icra dairesine bildirmesi gerektiği hususu düzenlenmiştir.
@@ -206,6 +238,8 @@ Hemen belirtilmelidir ki, iflas yoluyla adi takiplerde ödeme emri ve kapsamı �
 Az yukarıda yapılan açıklamalar göstermektedir ki, adi iflas yoluyla takipte, icra dairesi, iflas ödeme emrinin düzenlenmesinde ve bunun borçluya tebliğe gönderilmesinde kanuna aykırı bir işlemde bulunmuşsa, bu halde, borçlunun başvuracağı yol (itiraz değil) ödeme emrine karşı (icra mahkemesinde) şikayet yoludur (İİK. m.16). Zira, İİK'nun 155. maddesinde sadece, itirazın icra dairesine yapılacağı belirtilmiş, aynı kanunun kambiyo senetlerine özgü iflas yolu ile takibi düzenleyen 172. maddesindekinin aksine, şikayet için de icra dairesine gidileceği yönünde bir hükme yer verilmemiştir.
 
 ## Yargıtay HGK 2005/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76950100)
 
 Dava, ödeme emrinin şikayet yolu ile iptali istemine ilişkindir.
 

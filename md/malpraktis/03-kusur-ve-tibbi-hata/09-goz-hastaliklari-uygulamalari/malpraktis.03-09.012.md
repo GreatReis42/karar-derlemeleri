@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/14669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102946500)
+
 Davacı, 16.08.2010 tarihinde davalı hastanede bel fıtığı ameliyatı olduğunu, ameliyat sırasında yüzüstü yatırıldığını ve yüzüne koruma amaçlı jel sürüldüğünü, sürülen jelin kayması nedeniyle gözünün baskı altında kaldığını ve oksijen yetersizliği sonucunda gözünde görme kaybı oluştuğunu, gözünde oluşan hasarın giderilmesi için tedavi görmesine rağmen sonuç alınamadığını, hatalı ve kusurlu tedavi yüzünden büyük acı ve üzüntü yaşadığını ileri sürerek 50.000 TL manevi tazminatın davalıdan tahsilini istemiştir.
 
 Davalı, uygulanan operasyonun başarı ile sonuçlandığını, davacının hastaneden şifa ile taburcu olduğunu, davacının gözünde gelişen hususların ameliyat pozisyonuna bağlı olarak görülebilen bir komplikasyon olduğunu, yüze sürülen koruyucu jelin kaymasının söz konusu olmadığını, ameliyat sırasında olumsuz bir gelişmenin olmadığını, davacının ameliyattan sonra gözünde oluşan komplikasyonun tedavi edilerek giderildiğini ve meydana gelmiş bir zararın olmadığını savunarak haksız davanın reddini dilemiştir.
@@ -36,6 +38,8 @@ Somut uyuşmazlıkta, davacı bel fıtığı ameliyatı sonrasında gözünde g�
 SONUÇ; Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/13272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103381400)
 
 Davalılar,davanın reddini dilemişlerdir.
 
@@ -52,6 +56,8 @@ SONUÇ:Yukarıdaki bentlerde açıklanan nedenlerle temyiz edilen kararın davac
 
 ## Yargıtay 3. HD 2014/12973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88249100)
+
 Davalı cevap dilekçesinde; Tıp biliminin bütün kurallarına uygun bir müdahale yapılmış olduğundan müvekkiline kusur izafe edilemeyeceğini belirterek, davanın reddini talep etmiştir.
 
 …
@@ -62,6 +68,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 4. HD 2014/10133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94848200)
+
 Dava, rücuen tazminat istemine ilişkindir.
 
 …
@@ -71,6 +79,8 @@ Tazminatı ödeyen davacı bakanlık, ancak kusuru oranında personeline rücu e
 SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/5985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106551200)
 
 Davacı A.. A.., oğlu Rıza’nın yolu yaya olarak geçmek istediği sırada plakası tespit edilemeyen bir aracın çarpması sonucu vefat ettiğini belirterek destekten yoksun kalma, tedavi gideri ve cenaze gideri için toplam 1.000,00.-TL maddi tazminatın tahsilini talep etmiş, talebini ıslah dilekçesi ile arttırmıştır.
 
@@ -88,6 +98,8 @@ SONUÇ: Yukarıda (1, 2 ve 3) numaralı bentlerde açıklanan nedenlerle davalı
 
 ## Yargıtay 13. HD 2014/1498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348714300)
+
 Davacı, gözlerindeki miyop rahatsızlığı nedeni ile davalı hastaneye müracaat ettiğini, yapılan tetkik ve muayene sonucunda ameliyatla gözlükten kurtulacağının söylendiğini ve 31.1.2009 tarihinde diğer davalı doktor tarafından lasik, lazek ameliyatı yapıldığını, ancak ameliyat sonrasında görme kusurunun giderilemediği gibi, miyobunun daha da arttığını, bu nedenle uzun süre ışın tedavisi uygulandığını ancak sonuç alınamadığını ve sol gözde %84 ve sağ gözde %60 görme kaybının oluştuğunu ileri sürerek, davalıların kusuru nedeni ile maddi ve manevi tazminatın olay tarihinden yasal faizi ile müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalılar, operasyonun başarı ile sonuçlandığını ancak lasik sonrası kornealektazi denilen hastalığın geliştiğini, bu hastalığın sağlıklı gözlerde de gelişebildiğini ve gerekli tedavinin uygulandığını savunarak, davanın reddini dilemişlerdir.
@@ -102,6 +114,8 @@ Hal böyle olunca, davacıya yapılan ameliyatın kusurlu ve hatalı olmadığı
 SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme talebinin kabulüne, Dairemizin 13.06.2013 gün, 2013/14354 esas, 2013/16113 karar sayılı Bozma ilamının kaldırılmasına …
 
 ## Yargıtay 13. HD 2014/794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102646000)
 
 Davacı, 14.7.2009 tarihinde düşme sonucu bilinci kapalı vaziyette davalı hastaneye müracaat edildiğini, yoğun bakım sonrası iki kez ameliyat edildikten sonra taburcu olduğunu, ancak ağrıları artınca başka bir hastaneye müracaat ettiğini ve Uludağ Tıp Fakültesine sevk edilerek takılan tüm platinlerin söküldüğünü ileri sürerek, davalının kusuru nedeni ile maddi ve manevi tazminata karar verilmesini istemiştir.
 
@@ -119,6 +133,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 13. HD 2013/29431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526321100)
+
 Davacı, davalı hastanenin reklam ve ilanları ile gözlük takmaktan kurtulmak amacıyla ameliyata ikna edildiğini, ameliyattan sonra tam bir iyileşme olmadığı gibi, gözlük takmaya da devam ettiğini, bir süre sonra göz kuruluğu başladığını, bu şikayete ilişkin de operasyon uygulandığını ancak gözde sürekli yaşarma, göz yaşı akması oluştuğu, bu şikayetlerine de bir çözüm bulunamadığı gibi şikayetlerinin daha da arttığını ileri sürerek, davalıların kusuru nedeni ile 25.000 TL. manevi tazminata karar verilmesini istemiştir.
 
 Davalı, davacının komplikasyon ve riskler konusunda uyarıldığını, ve lazer uygulamasının başarı ile gerçekleştirildiğini, göz kuruluğu şikayetine ilişkin de tedavi uygulandığını, gözyaşı kanalına tıkaç yerleştirildiğini, davacının yaşı ve gözündeki mevcut katarakt nedeni ile sözkonusu şikayetlerin gelişmiş olabileceğini savunarak davanın reddini dilemişlerdir.
@@ -135,6 +151,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına
 
 ## Yargıtay 13. HD 2013/27584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513895600)
+
 Davacılar, murisleri ...'nın 11.7.2003 tarihinde trafik kazası sonucu yaralanınca, davalı hastaneye müracaat ettiklerini, davalı doktor ... ve ekibi tarafından yapılan ameliyat ve tedaviden sonra kanama durmadığı halde, 30.7.2003 tarihinde taburcu edildiğini, 3 gün sonra fenalaşınca yeniden müracaat ettiklerini, davalı tarafın hiç bir işlem yapmadan gönderdiğini, 12.10.2003 tarihinde de vefat ettiğini ileri sürerek, davalıların kusuru nedeni ile destekten yoksun kalma tazminatı ile manevi tazminatın ödetilmesini istemiştir.
 
 Davalılar, başarılı geçen ameliyattan sonra tüm tedavisi yapılıp taburcu edildiğini, herhangi bir kusur ve ihmalin bulunmadığını, ameliyat sonrası dönemde meydana gelen komplikasyonlar nedeni ile vefat etmiş olabileceğini savunarak davanın reddini dilemişlerdir.
@@ -149,6 +167,8 @@ Mahkemece taraflardan bu yöndeki delilleri sorularak bir Üniversiteden, Öğre
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/26827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494607900)
 
 Davacı, göğüsünde mevcut olan bir rahatsızlık nedeniyle ... ... Hastanesine başvurduğunu, muayenesini yapan davalı doktor ...'ın tahlil yapılması için kendisini davalı ... Laboratuvar LTD.ŞTİ'ne sevk ettiğini, burada pataloji raporu düzenlendiğini, ve doktor ... tarafından göğüs kanseri teşhisi konulduğunu, aynı doktor tarafından yapılan ameliyat sonucunda göğsünün alındığını, radyoterapi tedavisi için ...
 
@@ -167,6 +187,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalı ... açısından 
 
 ## Yargıtay 4. HD 2013/12817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264343100)
+
 Davacılar, .... Devlet Hastanesinde kadın doğum uzmanı olarak görev yapan davalı doktor....'in hatası nedeniyle bebeklerinin hayatını kaybettiğini, bu nedenle büyük elem ve ızdırap çektiklerini belirterek uğranılan maddi ve manevi zararın davalılardan dayanışmalı olarak tazminini talep etmişlerdir.
 
 Davalılar davanın reddini savunmuşlardır.
@@ -180,6 +202,8 @@ Mahkemece yapılan yargılama sonucunda; bilirkişi raporlarına göre, bebeğin
 SONUÇ: Temyiz olunan kararın yukarıda (1 ve 2) nolu bentlerde gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/11334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568473000)
 
 Davacılar, çocuklarının boğazına demir para kaçması nedeniyle davalı hastaneye götürdüklerini, yapılan kusurlu müdahale sonrası çocuğun vefat ettiğini belirterek; fazlaya ilişkin hakları saklı kalmak üzere 1.000 TL destekten yoksun kalma tazminatı ve 100.000 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle davalılardan tahsilini talep etmiştir.
 
@@ -200,6 +224,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın temyiz eden dav
 
 ## Yargıtay 13. HD 2013/9515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560899700)
+
 Davacı, oğlu ...'ın gözüne tel batması nedeniyle davalı Halkalı Polikliniğinde genel cerrahi uzmanı davalı ... tarafından muaeyene ve tedavi edildiğini, reçete yazıp bunları kullan geçer dediğini ilaçları kullandığı halde sol gözünün tam görme kaybına neden olduğunu, davalılar aleyhine ceza yargılamasının devam ettiğini, yanlış tedavi nedeni ile maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin talep ve dava haklarını saklı tutarak 6.685.00 Tl maddi, 100.000,00 Tl manevi olmak üzere toplam 106.685,00 Tl tazminatın bu davalılardan müşterek ve müteselsilen 15.06.2001 tarihinden itibaren faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -216,11 +242,15 @@ SONUÇ; Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacı yararı
 
 ## Yargıtay 4. HD 2013/8904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264933800)
+
 Eldeki dava; ... Devlet Hastanesinde göz doktoru olan davalının hatalı tedavi sonucu davacıya verdiği zararın tahsili istemine ilişkindir. Adı geçen davalı, kamu görevinin icrası sırasında yürüttüğü görev kapsamında yaptığı eylem nedeniyle dava edildiğine göre, Anayasa'nın 129/5 maddesi uyarınca kamu görevlisi durumundaki davalıya husumet yöneltilemez. Açıklanan nedenlerle adı geçen davalı yönünden işin esasına girilerek karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/5984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548208200)
 
 Davacı ... 'nun hamile olduğunu, 24.8.2007 tarihinde Özel bir hastaneye doğum sancılarının artması üzerine başvurduğunu ve aynı gün ikiz bebek dünyaya getirdiğini, bebeklerin prematüre olması ve bu hastanede yoğun bakım ünitesinin bulunmaması nedeniyle aynı gün Davalılardan... Hizmetleri AŞ'ye ait özel hastaneye sevk edildiğini, akabinde küveze alındıklarını, hatalı tedavi nedeniyle ikizlerden ...a'da % 100 körlük oluştuğunu, ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla 2.000 TL maddi ve 220.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini dilemişlerdir.
 
@@ -238,6 +268,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle, Davacıların karar düzeltme istemini
 
 ## Yargıtay 4. HD 2013/1326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/241019600)
+
 Dava, haksız eyleme dayalı manevi tazminat istemine ilişkindir.
 
 …
@@ -247,6 +279,8 @@ Davaya konu edilen olayda; Ulucanlar Göz Hastanesinde Başhemşire olarak göre
 SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle davalı yönünden BOZULMASINA; bozma nedenine göre …
 
 ## Yargıtay 13. HD 2012/14143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757176800)
 
 Davacı, davalı doktorların, diğer davalıya ait hastanede miyop rahatsızlığı nedeniyle excimer lazer yöntemi ile ameliyat yaptıklarını, sağ gözünü davalı ...'in ameliyat ettiği sırada retinasının parçalanması sonucu ciddi düzeyde görme kaybı oluştuğu, her iki doktorunda müdahale sırasında birlikte olduklarını, sonradan yapılan düzeltme ameliyatları sonucu ancak sağ gözde % 10 oranda görme sağlandığını, her iki gözde bulanıklık olduğunu, bu sonucun davalıların ihmal ve kusurları ile oluştuğunu bildirerek maddi ve manevi tazminat talebinde bulunmuş, birleşen davayla ... Göz Hastahanesine de dava açmıştır.
 

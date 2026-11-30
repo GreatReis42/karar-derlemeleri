@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 6. HD 2026/634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198164900)
+
 Dosya kapsamından talep edenin 23/11/2025 tarihinde arabuluculuğa başvurduğu anlaşılmıştır.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18-A/15 maddesinde, "arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur, hak düşürücü süre işlemez" hükmünü içermektedir.
@@ -31,13 +33,19 @@ Yukarıda belirtilen yasa hükmü gereğince davacının, dava açma süresinin 
 
 ## İstanbul BAM 17. HD 2026/513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204334700)
+
 Davalı müflis şirket, kayıt kabul davasında arabulucuya başvurulmasının hak düşürücü sürenin durmasına neden olmayacağı ve buna göre davanın hak düşürücü sürede açılmadığını belirterek hükmü istinaf etmişse de, ilk derece mahkemesinin davanın süresinde açılmaması nedeniyle reddine dair kararının Dairemizin 2020/2202 Esas, 2020/2199 Karar sayılı kararı ile kesin olarak kaldırıldığı gözetildiğinde, davalının bu yöndeki istinaf nedeninin incelenmesi mümkün görülmemiştir.
 
 ## İstanbul BAM 40. HD 2026/446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203308900)
+
 Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendirildiğinde, 30/6/2018 günü meydana gelen trafik kazası nedeniyle davaya konu biçerdöverin uğradığı zararın giderilmesi için ekspertiz raporu içeriğine göre 30/6/2018 günü davalı sigorta şirketine ihbarda bulunulduğu; eldeki davanın ise, arabuluculuk sürecinin başladığı, 27/12/2019 gününden, son tutanağın düzenlendiği 7/1/2020 gününe kadar geçen sürede 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 15'inci fıkrası uyarınca zamanaşımının durduğu da gözetildiğinde, (sigorta tazminatının muaccel olduğu günden, arabuluculuk sürecinin başladığı güne kadar 1 yıl 4 ay 12 gün; arabuluculuk son tutanağının düzenlendiği günden, davanın açıldığı güne kadar 5 yıl 5 ay 4 gün; toplam 6 yıl 9 ay 16 gün) TTK'nin 1420'nci maddesinde öngörülen 6 yıllık zamanaşımı geçtikten sonra 11/6/2025 günü açıldığının anlaşılması karşısında davanın zamanaşımının dolması nedeniyle reddine karar verilmesinde isabetsizlik görülmemiştir.
 
 ## İzmir BAM 11. HD 2026/71 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188798200)
 
 Toplan tüm deliller ile hukuki ve maddi vakıalar karşısında;
 6102 Sayılı TTK 1420. maddesinde düzenşenen genel kural gereğince sigorta sözleşmelerinden doğan bütün taleplerin alacağın muaccel olduğu tarihten başlayarak iki yıl zamanaşımına tabi tutulmasına, rizikonun gerçekleşmesi halinde hak sahiplerinin yükümlülüklerini düzenleyen Hayat Sigortaları Genel Şartlarının A.6 maddesine göre hak sahiplerinin rizikonun gerçekleştiğini öğrendiği tarihten itibaren durumu beş gün içinde sigortacıya bildirmek zorunda olmasına, yine TTK'nın 1427/2 maddesi gereğince sigorta tazminatı veya bedelinin rizikonun gerçekleşmesini müteakip ve rizikoyla ilgili belgelerin sigortacıya verilmesinden sonra her halde can sigortaları için 15. gün sonunda muaccel olmasına, dava dilekçesinin tebliği üzerine davalı tarafından süresinde zamanaşımı definde bulunulmasına, müteveffanın 23.06.2019 tarihinde hayatını kaybetmiş olmasına, davacı bankanın 02.07.2019 tarihinde davalı sigorta şirketine başvuruda bulunmuş olmasına, temerrüt süresi göz önüne alındığında poliçeden kaynaklı vefat tazminatının 18.07.2019 tarih itibariyle muaccel hale gelecek olmasına, esasen tazminatın muaccel olduğu bu tarihten sonra işlemeye başlayan iki yıllık zamanaşımı süresinin 18.07.2021
@@ -45,13 +53,19 @@ tarihinde sona erecek olmasına, 7226 sayılı Kanun, 6325 sayılı Kanun ve 703
 
 ## Ankara BAM 27. HD 2026/23 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190372400)
+
 Davacı istinaf dilekçesinde özetle; dava konusu işin kesin kabul tarihinin 09.04.2020 olduğu, 09.04.2020 tarihinde kesin kabul tutanağının onaylandığı, dava şartı arabuluculuğun 08.03.2025'te başlayıp 28.03.2025 tarihinde sonlandığı, davanın 04.04.2025 tarihinde açıldığı, 5 yıllık zamanaşımı süresinin dolmadığı, mahkemenin Yargıtay kararlarına uygun olarak muacceliyet tarihini kesin kabulün onay tarihi olarak belirlediği fakat geçici kabul itibar tarihi olarak yer alan 31.12.2018 tarihini hata ile kesin kabul tarihi ile karıştırdığı, zamanaşımı dolmadığından işin esasına girilerek yargılama yapılması gerektiği, Yargıtay15. Hukuk Dairesi 2007/6181 Esas, 2007/7579 Karar sayılı kararında “Yanlar arasındaki uyuşmazlık, BK'nın 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmıştır. Anılan Yasa'nın 126/4. maddesinde, eser sözleşmelerinde 5 ve 10 yıllık zamanaşımı süreleri öngörülmüştür.
 
 ## İstanbul BAM 43. HD 2025/1941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187963700)
+
 Somut olayda, dava açılmadan önce denkleştirme istem hakkının davalıya karşı ileri sürüldüğü iddia ve ispat edilmemiştir. Bu halde davanın, sözleşmenin feshinden itibaren 1 yıl içinde açılması gerekir. Taraflar arasındaki acentelik sözleşmesi 22/10/2018 tarihli fesih ve ibra protokolü ile sona ermiş olup, 22/10/2019 tarihine kadar denkleştirme tazminatına ilişkin davanın açılması gerekir. Dava ise, 07/06/2021 tarihinde açılmış olup, bu durumda hak düşürücü süre geçmiştir. Arabuluculuk süreci ise 21/12/2020-14/01/2021 tarihleri arasında işlemiş olup, hak düşürücü sürenin dolduğu tarihten sonra olduğundan hak düşürücü süreye bir etkisi bulunmamaktadır. Bu nedenle, ilk derece mahkemesince verilen kararda bir isabetsizlik görülmemiştir.
 
 ## Ankara BAM 26. HD 2025/1715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189306500)
 
 Kaza, neticesinde vefat edenin davacı ...'ın eşi, davacı ...'in kızı, davacı ...'in kız kardeşi olduğu, davacıların davadan önce manevi zararlarının, davalı tarafından tazmini için dava şartı arabuluculuk yoluna müracaat ettiği, arabuluculuk yolu ile anlaşamamaları sonrasında eldeki davanın açıldığı, mahkemece yapılan yargılamada davanın kabulüne karar verildiği görülmüştür.
 
@@ -60,6 +74,8 @@ Kaza, neticesinde vefat edenin davacı ...'ın eşi, davacı ...'in kızı, dava
 Somut olayda; davacılar tarafından, sigorta şirketine müracaat edilmeksizin, 03.01.2023 tarihinde doğrudan dava şartı arabuluculuk yoluna müracaat edilerek, tarafların anlaşamaması nedeniyle eldeki davanın açıldığı anlaşılmaktadır. Bu durumda, davalının temerrütünün 03.01.2023 tarihinde gerçekleştiği kabul edilerek, bu tarihten itibaren temerrüt faizine hükmedilmesi gerekirken, kaza tarihinden itibaren faize hükmedilmiş olması doğru görülmemiştir.
 
 ## Tekirdağ BAM 4. HD 2025/1189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182160900)
 
 Zamanaşımı itirazı yönünden: arabuluculuk başvuru ve sonuçlanma tarihleri, arabuluculuk sürecinde zamanaşımının durması, davanın da duran zamanaşımı süresi kadar olan kalan gün içerisinde açıldığı gözetildiğinde, davalının zamanaşımı istinafının yersiz olduğunu,…
 
@@ -84,10 +100,14 @@ olmadığının davalı tarafça ispatlanamadığı gözetildiğinde, ilk derece
 
 ## İstanbul BAM 45. HD 2024/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035858200)
+
 Bu alacaklılar için sıra cetveline itiraz davası açma süresi, sıra cetvelinin ilanından itibaren değil, bu tebligatın yapıldığı tarihten itibaren işlemeye başlar. Somut olayda, dava son ilan tarihinden bir gün sonra açıldığından davanın hak düşürücü süre içerisinde açıldığının kabulü gerekmektedir. Arabuluculuk dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmesi gerektiği yönündeki itiraz: 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu, 07/06/2012 tarihinde kabul edilerek, 22/06/2012 tarihli Resmi Gazetede yayımlanmıştır. Kanunun amacı ve kapsamı 1. maddede, hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesinde uygulanacak usul ve esasları düzenlemek olarak ifade edilmiş, 2. fıkrada ise, bu kanunun yabancılık unsuru taşıyanlar da dahil olmak üzere ancak tarafların üzerinde serbestçe tasarruf edebilecekleri iş ve işlemlerden doğan özel hukuk uyuşmazlıklarının çözümlenmesinde uygulanacağı, aile içi şiddet iddiasını içeren uyuşmazlıkların arabuluculuğa elverişli olmadığı belirtilmiştir.
 Yasanın, ikinci bölümünde "Arabuluculuğa İlişkin Temel İlkeler" üst başlığı altında, 3. maddede "İradi olma ve eşitlik" başlığı ile; tarafların, arabuluculuğa başvurmak, süreci devam ettirmek, sonuçlandırmak veya bu süreçten vazgeçmek konusunda serbest oldukları, dava şartı olarak arabuluculuğa ilişkin 18/A madde hükmünün saklı olduğu ifade edilmiştir. Yasanın 18/A bendinde "Dava şartı olarak arabuluculuk" düzenlenmiştir.
 
 ## İstanbul BAM 45. HD 2023/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949111200)
 
 İSTİNAF SEBEPLERİ Davalı vekili yasal süresi içinde sunmuş olduğu istinaf dilekçesinde özetle; davanın süresi içerisinde açılmadığı, arabuluculuk dava şartının yerine getirilmediği, sadece davacı ticari defterlerinin incelenmesi ile hüküm tesisinin yerinde olmadığı belirtilmiştir.
 
@@ -96,11 +116,15 @@ Yasanın, ikinci bölümünde "Arabuluculuğa İlişkin Temel İlkeler" üst ba�
 
 ## İzmir BAM 17. HD 2023/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926877800)
+
 Davacı ... vekilinin İzmir 1. Asliye Ticaret Mahkemesine açtığı davada 12.11.2021 harç tarihli dava dilekçesiyle; müvekkilinin maliki olduğu ...
 Limanına bağlı ... isimli özel teknenin 20405456 numaralı yat poliçesi kapsamında 22.08.2019 tarihinde 1 yıl süre ile davalı şirket tarafından sigortalandığını, müvekkilinin yeğeni ... tarafından tekne ile 21.08.2020 tarihinde Didim İmbat sitesi koyu-Fener mevkiinde balık tutarken oluşan fırtına ile imbat koyuna giderken teknenin yönünün kontrol edilememesi nedeniyle açığa dönmek isterken manevra yaptığı anda teknenin su alarak battığını, tekneyi kullanan ... 'ın kendini suya atarak kurtulduğunu, yetkili servis tarafından teknenin sudan çıkarılarak tamir edildiğini, sigorta şirketi tarafından 670913 numaralı hasar dosyasının oluşturulduğunu ve hasarın poliçe şartlarına uygun bulunmadığından hasar ödemesinin yapılamayacağının bildirildiğini, müvekkili tarafından ekspertiz raporunun gönderilmesinin talep edildiğini, tazminatın ödenmemesi üzerine arabuluculuğa başvurduklarını, arabuluculuktan sonuç alınamadığını, sigortanın sorumlu olduğu hasar miktarının 17.374 Euro olarak belirlendiğini, davalı ... şirketinin denize elverişlilik belgesi / yat kayıt belgesi yürürlükte olduğu sürece poliçenin geçerli olacağının ve ödeme yapacaklarını bildirdiğini, teknenin ...
 Liman Başkanlığına bağlı ... - ... numara ile Bağlama Kütüğüne kayıtlı olduğunu, davalı ... tarafından teknenin tüm ruhsat bilgileri ve tekneye ait tüm hususlar bildirilerek sigorta yapıldığını ve sigortanın sonraki dönemlerde tekrarlanarak devam ettiğini belirterek poliçe kapsamında olan tekne hasarına ilişkin şimdilik 17.374 Euro tazminat bedelinin hasar tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 ## İstanbul BAM 45. HD 2023/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895397100)
 
 İSTİNAF SEBEPLERİ Davacı vekili yasal süresi içinde sunmuş olduğu istinaf dilekçesinde özetle; sıra cetveli kararını 21.01.2020 tarihinde tebliği olduğu ve dava açma süresinin tebliğden itibaren başlaması gerektiği, arabuluculuk sürecinin başlamasından sonra ermesine kadar geçirilen sürede zaman aşımı ve hak düşürücü sürelerinin işlemeyeceği ve bu haliyle davanın süresinde davanın açıldığı belirtilmiştir.
 
@@ -109,12 +133,16 @@ Kanunun amacı ve kapsamı 1. maddede, hukuk uyuşmazlıklarının arabuluculuk 
 
 ## İstanbul BAM 45. HD 2022/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759575800)
+
 İSTİNAF SEBEPLERİ Davacı vekili yasal süre içerisinde sunmuş olduğu istinaf dilekçesinde özetle; iflas müdürlüğünün red kararı tebliğ edildikten sonra arabuluculuk yoluna başvurduklarını, arabulucuya başvurunun dava açma süresinin durdurduğunu, bu nedenle davanın hak düşürücü süre içinde ikame edildiğini belirterek, mahkeme kararının kaldırılmasını talep etmiştir.
 
 İflas sayılı dosyası ile ilgili vermiş olduğu cevabı yazısına göre, davacı vekili 66 kayıt numarası ile iflas masasına alacak kaydı yaptırarak tebliğ masrafını yatırmış, iflas dairesince düzenlenen sıra cetvelinde alacağın tamamı reddedilmiş, sıra cetveli davacı vekiline 19/12/2019 tarihinde tebliğ edilmiştir. Davacı vekili tarafından tebligat masraf avansı yatırıldığından 15 günlük yasal sürenin, tebliğ tarihinden itibaren hesaplanması ve bu durumda davanın en geç 03/01/2020 tarihinde açılması gerekmektedir. Ancak davacı vekili tarafından 22/12/2019 tarihinde arabuluculuğa başvurulmuş, arabuluculuk son tutanağı 13/01/2020 tarihinde düzenlenmiş ve eldeki dava 23/01/2020 tarihinde açılmıştır. Dava açılmadan önce arabuluculuğa başvurulduğundan, öncelikle kayıt kabul davasının arabuluculuk dava şartına tabi olup olmadığının değerlendirilmesi gerekmektedir. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu, 07/06/2012 tarihinde kabul edilerek, 22/06/2012 tarihli Resmi Gazetede yayımlanmıştır.
 Kanunun amacı ve kapsamı 1. maddede, hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesinde uygulanacak usul ve esasları düzenlemek olarak ifade edilmiş, 2. fıkrada ise, bu kanunun yabancılık unsuru taşıyanlar da dahil olmak üzere ancak tarafların üzerinde serbestçe tasarruf edebilecekleri iş ve işlemlerden doğan özel hukuk uyuşmazlıklarının çözümlenmesinde uygulanacağı, aile içi şiddet iddiasını içeren uyuşmazlıkların arabuluculuğa elverişli olmadığı belirtilmiştir.
 
 ## İstanbul BAM 45. HD 2022/288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738094200)
 
 İSTİNAF SEBEPLERİ Davacı vekili yasal süre içerisinde sunmuş olduğu istinaf dilekçesinde özetle; iflas müdürlüğünün red kararı tebliğ edildikten sonra arabuluculuk yoluna başvurduklarını, arabulucuya başvurunun dava açma süresinin durdurduğunu, bu nedenle davanın hak düşürücü süre içinde ikame edildiğini belirterek, hukuki güvenlik ve öngörülebilirlik ilkelerini ihlal eden mahkeme kararının kaldırılmasını talep etmiştir.
 

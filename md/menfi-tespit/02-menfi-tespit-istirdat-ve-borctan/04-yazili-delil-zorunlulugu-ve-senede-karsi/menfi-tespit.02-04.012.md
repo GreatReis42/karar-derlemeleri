@@ -52,6 +52,8 @@ Yukarıda belirtilen açıklamalar doğrultusunda yapılan değerlendirmede;6100
 
 ## İstanbul BAM 44. HD 2025/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183751800)
+
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili şirket aleyhine İstanbul Anadolu 24. İcra Dairesi... esas sayılı dosyası ile takip başlattığını, müvekkilinin böyle bir borcu bulunmadığını, müvekkili şirket davacı tarafın vereceği hizmet karşılığı olarak söz konusu çeki boş bir şekilde teminat olarak davacıya verdiğini, müvekkili şirketin, karşılığını alamadığı bir hizmet olmamasına rağmen gerçekte olmayan bir borcu yerine getirmek durumunda kalacağını ve bu durumda karşı taraf sebepsiz zenginleşmiş olacağını, tüm bu nedenlerle açılan davanın kabulü ile İstanbul Anadolu 24. İcra Dairesi...
 
 …
@@ -77,6 +79,8 @@ KARAR: Mahkemece "...Bu hükümler ışığında dava konusu icra takibine müst
 "Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür" normu ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 193 üncü maddesinde geçen; "İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir." normu ve yine 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 200 üncü maddesi uyarınca senetle ispatının zorunlu bulunduğu, somut olayda davacı tarafça davalının iddiasının ispatı için tanık delili ikamesine muvafakat edilmediği, davalı tarafından ikame edilen yemin teklifinin davacı tarafından eda edildiği, yeminin kesin delil olduğu, yemin delili ile sübut bulduğu üzere davacının dava konusu icra takibinden dolayı davalıya herhangi bir borcunun bulunmadığı kanaatine varılarak davacının davasının kabulüne karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2025/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170337000)
 
 İLK DERECE MAHKEME KARARI:
 Mahkemece; dava dilekçesi ekinde yer alan üç adet 3.500-TL.lik banka ödemesine ilişkin dekontlarda, borç paranın iadesine dair açıklama yer alıp, dava konusu çeke mahsuben yapıldığına dair bir ifade de bulunmadığından bu ödemelerin dava konusu çeke ilişkin olarak yapıldığı hususunun ispatlanamadığı, dava dilekçesi ekinde yer alan bir adet 13.008,05-USD'lik ve bir adet 13.800-TL'lik banka ödeme dekontlarının davalı tarafından da kabul edildiğinden bu ödeme miktarlarının çek için yapılan ödemeler olduğu, bu dekontlar haricinde takip talebinde davalı tarafından ödeme olarak kabul gören 251,71-USD'nin takip talebinde toplam çek bedelinden mahsup edildiğinden çeke mahsuben yapılan ödeme olduğu 73.000-USD ödeme iddiası bakımından ise çeke ilişkin olarak yapılacak ödemelerin elden yapılmasını yasaklayan bir düzenleme olmadığı, davalı tarafın davacı beyanının sonradan yazıldığı ve kendi beyanının da çekin teslim alınmasına ilişkin olduğu yönündeki iddiasını yazılı delil ile ispatlaması gerektiği, ancak davalının buna ilişkin yazılı delil ibraz etmediği, davacı vekilinin 73.000-USD'lik ödemenin elden yapıldığına ilişkin iddiasının yerinde olduğu, davalı tarafından ödendiği kabul edilen ve
@@ -104,6 +108,8 @@ Nakliyat Sanayi ve Ticaret Anonim Şirketi ile birleşmesine, buna göre karar b
 Davacı vekili ve davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157430400)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Kayseri Genel İcra Müdürlüğü'nün E:... sayılı dosyasına konu senetten dolayı davacılar ... ve ... Ltd, Şti'nin ...'na karşı iddia edilen borcun varlığını inkar ettiklerini, böyle bir borcun asla doğmadığnıı, bu yüzden ispat yükünün davalı/alacaklıya ait olduğunu, menfi tespit davalarında borçlu borcun varlığını inkar ediyorsa, bu durumda ispat yükü davalı durumunda olmasına karşılık alacaklıya düşeceğini, ...'na karşı borcun varlığını inkar ettikleri için davada ispat külfetinin alacaklı- davalıda olduğunu, bu kapsamda Yargıtay 20. HD. , 2019/2494 E., 2019/3652 K. , T.
 
@@ -154,6 +160,8 @@ Davacının istinaf başvurularının KABULÜ ile Manisa Asliye Ticaret Mahkemes
 
 ## İstanbul BAM 43. HD 2025/1160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178549600)
+
 Davalı ... vekili cevap dilekçesinde özetle; müvekkili, davalı şirketin ortaklarının aynı zamanda icra takibine konu senedin lehdarı ... inş. Mimarlık Müh, San. ve Tic.
 
 …
@@ -170,6 +178,8 @@ Asıl ve birleşen davada davalılar vekilinin istinaf başvurusunun HMK'nın 35
 
 ## İstanbul BAM 16. HD 2025/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171708700)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında ticari ilişkinin mevcut olduğunu, takip ve davaya konu alacağın dayanağı malların davacıya davalı tarafından kargo gönderileriyle teslim edildiğini, İstanbul 4.İcra Müdürlüğü’nün ... sayılı icra takip dosyası ve bu dosyadan ilamsız icra takibine konu edilen 02.01.2014 tanzim tarihli, her biri 1.250 USD bedelli ve ödeme tarihleri 30.09.2014, 30.11.2014, 31.12.2014 olan 3 adet bonolardaki imzaların davacıya ait olduğunu, davacının bu yöndeki itirazlarının yerinde olmadığını, takip türünün ilamsız takip olduğunu, davacı tarafın kambiyo senedine mahsus takiplerde ileri sürülebilecek zamanaşımı itirazını davaya konu ilamsız icra takibinde ileri sürmesinin isabetli olmadığını savunarak haksız ve dayanaksız davanın reddini, işbu davanın açılmasında ve borcun ödenmemesinde tamamen kötüniyetli olan davacı hakkında İ.İ.K. md 72/4 uyarınca alacağın %20’sinden az olmamak üzere kötüniyet tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -183,6 +193,8 @@ Yukarıda yapılan tüm bu açıklamalar nedeniyle davacının menfi tespit iste
 Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143995100)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 

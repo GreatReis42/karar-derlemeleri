@@ -26,11 +26,15 @@ Taraflar arasındaki ihtiyari arabuluculuk tutanağının iptali davasından dol
 
 ## Yargıtay 9. HD 2023/13260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970732400)
+
 Davacı vekili tarafından 21.02.2023 tarihinde verilen dilekçeyle; Bölge Adliye Mahkemesinin 01.02.2023 tarihli kararının maddi hataya dayalı olduğu, dava konusu ihtilafın 4447 sayılı İşsizlik Sigortası Kanunu (4447 sayılı Kanun) hükümlerine göre çözümlenmesi gereken bir konu olduğu, taraflar arasındaki ilişkinin 4857 sayılı Kanun'a tâbi bir ilişki olmaması nedeniyle dava şartı zorunlu arabuluculuğun söz konusu olmadığı, öte yandan; İlk Derece Mahkemesinde dava açılmadan önce arabuluculuk başvurusunda bulunulduğu ancak başvurunun taraflar arasında işçi işveren ilişkisi bulunmadığı, dava konusunun dava şartı olarak zorunlu arabuluculuk sürecine tabi olmadığı gerekçesiyle reddedildiği belirtilerek ve buna ilişkin belgeler sunulmak suretiyle maddi hatanın düzeltilmesi istenilmiştir.
 
 “Kanuna, ... veya toplu ... sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır.
 
 ## Yargıtay 9. HD 2023/466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865054100)
 
 Öte yandan, somut olayda arabuluculuk son tutanak tarihi gözetildiğinde, bu tarih itibarıyla 08.09.2021 imza tarihli 01.01.2021-31.12.2022 yürürlük tarihli toplu ... sözleşmesi henüz imzalanmadığından 01.01.2021 tarihinden sonraya ilişkin fark ücretin hesaplanmasında bu toplu ... sözleşmesinde öngörülen ücret zammı oranının uygulanmaması da yerindedir.
 

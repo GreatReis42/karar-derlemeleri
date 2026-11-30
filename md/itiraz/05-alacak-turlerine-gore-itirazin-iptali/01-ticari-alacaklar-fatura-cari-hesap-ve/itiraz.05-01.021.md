@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/89 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189913000)
+
 …
 
 :Dava; açık (cari) hesap alacağının tahsili için başlatılan icra takibine vaki itirazın iptaline ilişkindir.Mahkemece yapılan bilirkişi incelemelerinde; davacının kayıtlarında takip tarihi itibariyle 52.709,84.-TL (KDV Hariç, 44,669,36.-TL) -TL alacaklı olduğunu, davalının ticari defterlerinde 51.011,06 TL borçlu bulunduğu, 2.599,33-TL farkın, davacı kayıtlarında yer alan ancak davalı kayıtlarında yer almayan faturalardan kaynaklandığı yolunda rapor sunulmuştur.Davalı vekili; faturanın akdi ilişkiyi kanıtlamadığını, davacı ile akdi ilişkisi bulunmadığını ileri sürmüştür.Taraflar arasında yazılı cari hesap sözleşmesi yoktur. Ticari ilişkinin açık hesap şeklinde işlediği belirlenmiştir. İcra takibinde cari hesap bakiyesi talep edilmiştir.Açık hesap ilişkisi; önceki borçlar tahsil edilmemesine rağmen, taraflar arasındaki ticari ilişkinin devam etmesi durumudur. Açık hesap ilişkisinde, taraflar tek taraflı veya karşılıklı olarak alacaklarını hesaba kaydedip belirli hesap dönemlerine bağlı kalmaksızın hesaplaştıklarından, bu ilişkiye TTK’nın cari hesaba ilişkin hükümleri uygulanmaz.
@@ -59,6 +61,8 @@ Taraf vekillerinin istinaf başvurusunun ayrı ayrı kabulüne, kararın 6100 sa
 
 ## İstanbul BAM 43. HD 2026/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194737900)
+
 Davacı vekili istinaf dilekçesinde özetle; bilirkişi raporundaki tespitlerin yerinde olmadığını ve hüküm kurmaya da elverişli olmadığını, davalı tarafın ticari defterlerinde yapılan incelemelerde 30/06/2018 tarihi itibariyle 1.658.932,33-TL borcunun bulunduğunun da tespit edildiğini, yapılan tespitlerin yerinde olmadığını, hesaplamanın dava açıldığı tarihteki şartlara göre değerlendirilmesi gerekirken, bilirkişilerin tarafsızlıktan uzak ve adeta davalı taraf gibi tespit ve incelemeler yaptığını, davalı tarafça ödemezlik def’i de ileri sürülmediğini, iş bu ödemeden kaçınma durumunun takas/mahsup hakkı olarak nitelendirilerek kabul edilmesinin hukuken olanaklı olmadığını, sözleşmenin hiçbir maddesinde ödemezlik def’inden bahsedilmediğini, ticari defterlere kaydedilen tüm alacakların sadece işçilere yapılan ödemeleri kapsamadığını, davalının kendi vekillerine ve arabuluculara yapmış olduğu ödemelerin davacıdan tahsil edilmesinin hukuken olanaklı olmadığını, bu nedenlerle de dosyanın yeniden bilirkişiye tevdii ile itirazları doğrultusunda rapor alınarak yeniden değerlendirme yapılması gerektiğini, eksik ve hatalı bilirkişi raporuna dayalı olarak kurulan hüküm kurulduğunu beyanla, ilk
 derece Mahkemesince verilen kararın kaldırılmasını ve davanın kabulüne karar verilmesini talep ve istinaf etmiştir.
 
@@ -75,6 +79,8 @@ Davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddes
 
 ## Ankara BAM 22. HD 2026/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194524900)
+
 Davalı vekili cevap dilekçesinde özetle; alacağın zamanaşımına uğradığını, arabuluculuk dava şartının yerine getirilmediğini, faturalara konu malların davacı tarafından geç teslim edilmesi nedeniyle müvekkilinin zarara uğradığını, müvekkilinin davacıya borcunun bulunmadığını savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -90,6 +96,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Kahramankazan İcra Müdürlüğünün 2022/699 Esas sayılı takip dosyasının yapılan incelemesine göre, 27/06/2022 tarihinde davacı alacaklı tarafından davalı borçlu aleyhine teklif formu ve GİB2020000000107 numaralı faturaya dayalı olarak 91.950,32 TL (teklif formu ve sevk irsaliyesine istinaden 4.400,00 Euro+KDV=5.192,00 Euro karşılığı), 3.680,12 TL (GİB2020000000107 fatura numaralı alacak), 9.728,76 TL işlemiş faiz olmak üzere toplam 105.359,20 TL alacağın tahsili için ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde takibe ve borca itiraz ettiği, itirazın iptali davasının İİK 67.maddesi uyarınca süresinde açıldığı anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2026/79 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194736200)
 
 Davalı vekili cevap dilekçesinde özetle;Davacı tarafından ikame edilen işbu davanın, 1 yıllık zamanaşımı süresine tabi olup, ilgili gönderi tarihi dikkate alındığında davacının taleplerinin zamanaşımına uğradığını, huzurdaki davanın yetkisiz mahkemede ikame edilmiş olup yetkisizlik kararı verilmesi gerektiğini, mezkûr taşımada müvekkili şirkete izafe edilebilecek hiçbir bir kusur bulunmadığı, olayda tam tazminata hükmedilmesini gerektiren koşulların bulunmadığı, kesinlikle kabul anlamına gelmemekle birlikte bir an için müvekkili şirketin sorumluluğu kabul edilecek olsa dahi taşıyanın sorumluluğu ttk hükümleri uyarınca sınırlı olduğu, bu nedenle de gönderinin değerini kaybeden kısmının her bir kilogramı için 8,33 özel çekme hakkına uygun olarak hesaplanmasının dikkate alınması gerektiği, davacının müvekkili şirketten herhangi bir alacağı olmadığından ve söz konusu alacak iddiasının yargılamayı gerektirmesi sebebiyle icra takibine itiraz edildiğini, haksız şekilde başlatılan icra takibi ve bu dava nedeniyle davacı aleyhine yüzde yirmiden az olmamak kaydıyla kötü niyet tazminatına hükmedilmesi gerektiğini beyanla öncelikle huzurdaki dava bakımından usule yönelik zamanaşımı ve yetki
 itirazları incelenerek davanın usulden reddine, sayın Mahkeme aksi kanaatte ise davacının müvekkili şirketten herhangi bir hak ve alacağının bulunmadığı hususu ile esasa ilişkin diğer itiraz ve beyanları dikkate alınarak davanın esastan reddine, haksız ve kötü niyetli başlatılan takip nedeniyle %20’den aşağı olmamak üzere kötüniyet tazminatına hükmedilmesine, yargılama giderleri ile vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
@@ -113,6 +121,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 45. HD 2026/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192653500)
+
 Davacı vekili dava dilekçesinde; Taraflar arasında teknolojik-elektronik mal kurulum hizmeti verildiğini, davacı şirketin söz konusu kurulumu yapmasına rağmen davalının para borcunun ifasını gereği gibi ve tam bir şekilde yerine getirmediğini, bu nedenle davalı/borçluya karşı İstanbul Anadolu 4. İcra Dairesi'nin ... E.
 
 …
@@ -134,6 +144,8 @@ Taraflar arasındaki akdi ilişki inkâr edilmemiş olup, dosya kapsamına göre
 Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/71 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195302300)
 
 Davalı vekili cevap dilekçesinde özetle; zamanaşımı itirazlarının bulunduğunu,, dava konusunun deniz yolu taşımasından kaynaklanan navlun ücreti olduğunu, bu sebeple davanın Deniz Ticaret davalarına bakmakla görevledirilen İstanbul 17 Asliye Ticaret Mahkemesine gönderilmesi gerektiğini, temlik alan davacı her ne kadar dava dilekçesinde belirttiği2 adet faturadan alacaklı olduğunu iddia etmiş ise de müvekkili şirketin ticari defter ve muhasebe kayıtlarında borç alacak durumu farklı olduğunu, müvekkili şirketin ... ...
 

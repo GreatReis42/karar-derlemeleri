@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/2296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168400200)
+
 Somut olaydan davacının takip tarihinden evvel davalıyı temerrüde düşürdüğüne dair dosyada herhangi bir delil bulunmadığı, bu haliyle davalının takip tarihi ile temerrüde düştüğü ve davacının takip öncesi işlemiş faiz talebinin yerinde olmadığı, reddi gerektiği" gerekçesi ile;"1-Davanın kısmen kabulü ile İstanbul 7. İcra Müdürlüğünün 2022/29697 sayılı dosyasındaki icra takibine vaki itirazın kısmen iptaline, takibin 231.903,03 TL asıl alacak üzerinden devamına, asıl alacak miktarına takip tarihinden itibaren yasal faiz işletilmesine,2-Davacının icra inkar tazminatı talebinin reddine" karar vermiştir.Kararı davacı vekili ile davalı vekili istinaf etmiştir.Davacı vekili istinaf dilekçesinde; İlk derece mahkemesinde yapılan yargılama sonucunda davanın kısmen kabulüne ve inkar tazminatı isteminin reddine karar verilmiş olup, "kısmen red" ve inkar tazminatının reddi yönünde verilen karar usul ve yasaya aykırı olduğundan, istinaf yoluna başvurmak gerektiği,.dava dilekçesinde belirtildiği üzere, 21/10/2021 tarihli ve 10509-16 sayılı Enerji Piyasası Düzenleme Kurulu (...) kararının Ankara 2.
 İdare Mahkemesinin 2021/2641 Esas sayılı davası ile iptal edildiği, anılan karara karşı yapılan temyiz başvurusu sonucunda Danıştay 13.
 
@@ -32,6 +34,8 @@ davacıya ödeme yapması gerektiğine dair hiçbir mahkeme kararı bulunmadığ
 
 ## İstanbul BAM 3. HD 2025/2165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167268500)
+
 Dava, araç tamir hizmet sözleşmesi gereğince düzenlenen faturaların tahsili talebiyle başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -40,6 +44,8 @@ Yani ihtiyati haciz kararı verilebilmesi için ispat gerekmez, yaklaşık ispat
 Yaklaşık ispat durumunda ise hâkim o iddianın ağırlıklı/kuvvetli ihtimal olarak doğru olduğunu kabul etmekle birlikte, zayıf bir ihtimal de olsa, aksinin mümkün olduğu ihtimalini göz ardı etmez.İİK'nın 258/1. maddesinin ikinci cümlesinde "Alacaklı alacağı ve icabında haciz sebebi hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur." şeklinde yapılan düzenleme ile alacaklının ihtiyati haciz talep edebilmesi ve ihtiyati haciz kararı verilebilmesi için alacağın varlığı ve istenebilir olduğunun tam ve kesin olarak ispat edilmesi gerekliliği aranmamış olmakla birlikte bu konuda mahkemeye kanaat getirecek delillerin sunulması gerektiği kabul edilmiştir.Borçlu tarafından kendisi dinlenmeden verilen ihtiyati hacze karşı İİK'nın 265/1. maddesine uyarınca, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzurunda yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edilebilir. İİK'nın 265/3. Maddesinde ise, Mahkemenin, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddedeceği, düzenlenmiştir.
 
 ## İstanbul BAM 14. HD 2025/1900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188376300)
 
 Noterliğinde düzenlenen 12.08.2025 tarihli kat ihtarnamesinde kredi müşterisine kullandırılan sözleşmelerde diğerlerinin sözleşmeyi müşterek ve müteselsil kefil olarak imzaladıkları, kullandırılan krediler nedeniyle borçlu oldukları belirtilmek suretiyle toplam 55.386.666,67 TL nakdi alacağın ihtarnamenin tebliğ tarihinden itibaren bir gün içerisinde ödenmesinin talep edildiği ve ödemenin gerçekleştirilmemesi sonucunda banka tarafından 29.08.2025 tarihli dilekçe ile kredi borçlusu ve tüm kefiller hakkında 55.528.333,00 TL üzerinden ihtiyati haciz talep ettiği, genel kredi sözleşmesinin 45.maddesinde yetki sözleşmesi başlığı ile sözleşmeden doğacak her türlü anlaşmazlıklarda İstanbul Mahkemeleri ve İcra Dairelerinin yetkili olacağının belirtildiği, mahkemece talep üzerine 03.09.2025 tarihli D.İş sayılı kararı ile %15 teminat karşılığında ihtiyati haciz kararı verdiği, itiraz eden şirket tarafından ihtiyati haciz şartlarına, mahkemenin yetkisine itiraz edildiği, mahkeme tarafından itirazın reddedildiği, alacaklı bankanın ise 15.08.2025 tarihinde İstanbul Banka Alacakları İcra Dairesinin ...sayılı dosyasında ihtiyati haciz konusu yapılan alacak yönünden takip başlatılmış olduğu
 anlaşılmıştır.İİK'nın 257. maddesinde ihtiyati haciz şartları düzenlenmiş olup maddede, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısının, borçlunun yedinde veya üçüncü şahıstan olan taşınır ve taşınmaz mallarını ve alacakları ile diğer haklarını ihtiyaten haczettirebileceği belirtilmiş, maddenin 2. fıkrasında ise iki bent halinde, vadesi gelmemiş borçlardan dolayı, borçlunun muayyen yerleşim yerinin olmaması, borçlunun taahhütlerinden kurtulmak maksadı ile mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa ihtiyati haciz istenebileceği düzenlenmiştir.İİK'nın 258. hükmüne göre, ihtiyati haciz kararı verilebilmesi için mahkemenin alacağın varlığı ve miktarı hakkında kanaat edinmiş olması yeterlidir. Mahkemenin alacağın varlığına kanaat getirmesinden anlaşılması gereken alacağın usul kurallarına göre kesin bir şekilde ispat edilmesi değildir.
@@ -54,6 +60,8 @@ Taraflarca aksi kararlaştırılmadıkça, dava, sadece sözleşmeyle belirlenen
 HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 11. HD 2025/1878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188703600)
 
 Davalı vekili, zamanaşımı yeni bir rapor ve tanık dinlenmesi yönündeki taleplerin reddinin yerinde olmadığı, davanın ihbarı görev itirazı ve sözleşmenin uyarlanması talepleri hakkında herhangi bir karar verilmediği, davalıya verilen teminat mektubu karşılığı bankanın 11.000,00 TL lik blokesinin euroya çevrilmemesinden davacının sorumlu olduğu, mevzuat- döviz tevdiyat rehni şerhli genel kredi sözleşmesinin dosyaya ibraz edilmediği, müvekkilinin TL hesabına neden bloke konulduğunun teminat mektubunun ise neden euro olarak verildiğinin belli olmadığı, bilirkişi tarafından aksine yönelik değerlendirmenin doğru olmadığı, davacı nezdindeki davalı adına 25.11.2011 tarihinde açılan vadeli hesabına 14.02.2012 teminat mektup tarihi itibariyle mektup bedeline karşılık 11.000,00 TL bloke konulmuş ise de gerek mektup bedeli karşılığı teminatın nakden alındığı gerekse tutarın euro olarak blokede bulundurulmaması ya da euroya çevrilmemesinden banka çalışanı ve banka yönetiminin açık bir hizmet kusurunun olduğu, bu işlemlerden kaynaklı kendisinin sorumlu olmaması gerektiği, davacı bankanın işleminin dürüstlük kuralına aykırı olduğu, alınan teminata ilişkin özel bir sözleşme sunulmadan yahut bu
 konudaki eksiklik giderilmeden rapor düzenlenmesinin yerinde olmadığı, bankacılık hukuku bakımından teknik itirazların karşılanmadığı belirtilerek bu yönde yeni bir inceleme yapılması, ihbar talebinin karşılanması, ayıplı bankacılıktan kaynaklı tanık dinlenmesi ve sözleşmenin uyarlanması hakkında taleplerin incelenmesi ve değerlendirilmesi için hükmün kaldırılması gerektiği istinaf nedenleri olarak ileri sürmekle kararın kaldırılmasını istemiştir.
@@ -72,6 +80,8 @@ Mahkemece bilirkişi incelemesine başvurulduğunda; raporun, olayın özellikle
 
 ## Kayseri BAM 6. HD 2025/1721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173537200)
+
 Davalı ... Ltd.
 
 …
@@ -84,6 +94,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 3. HD 2025/1705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153863500)
+
 E.. sayılı İcra takibinde 64.031,40 TL asıl alacak, 2.401,18 TL faiz ve 432,21 TL faizin KDV tutarı olmak üzere toplam 66.864,79 FL takibinin olduğu, davalılar tarafından kullanılan kaçak tüketim tutarının, EPDK birim fiyatları ve ilgili yönetmelikleri doğrultusunda asıl alacak tutarının 62.329,41 TL, faiz tutarının 2.305,33 TL ve KDV sinin 414,96 TL olmak üzere toplam 65.049.,70 TL hesaplandığı, davacının, davalılardan toplamda 65.049,70 TL alacaklı olduğu"belirtilmiştir.Dava konusu takipte alacağın toplam 66.864,79 TL olarak belirtildiği,mahkemece 65.049,70 TL yönünden itirazın iptaline karar verildiği,reddedilen 1.815,09 TL yönünden karar kesinlik sınırı altında kaldığından davalı şirket yönünden davacı istinaf dilekçesinin, HMK 341, 346 ve 352/1-b maddeleri uyarınca karar kesinlik sınırı altında kaldığından reddi gereklidir.Bununla birlikte davalı ... yönünden istinaf incelemesinde; Kaçak tutanağının davalı şirket hakkında tutulmasına rağmen takibin davalı şirket ve diğer davalı gerçek kişi adına açıldığı görülmüş, davalı diğer davalı ...'nun şirketin anda İTO kayıtlarında kurucu ortağı olduğu anlaşılmıştır.
 4721 sayılı Türk Medeni Kanunun 49.maddesi hükmüne göre tüzel kişiler, kanuna ve kuruluş belgelerine göre gerekli organlara sahip olmakla, fiil ehliyetini kazanırlar. Aynı kanunun 50.maddesi hükmüne göre de organları, hukukî işlemleri ve diğer bütün fiilleriyle tüzel kişiyi borç altına sokarlar ve organlar, kusurlarından dolayı ayrıca kişisel olarak sorumludurlar. Bu hukuksal olguların sonucu olarak tüzel kişinin organı niteliğindeki yöneticilerin, tüzel kişi adına ve yararına işledikleri haksız fiillerden dolayı zarar gören üçüncü kişilere karşı tüzel kişi ile birlikte Borçlar Kanununun 41 ve Türk Medeni Kanunu'nun 50/3.maddesi hükmüne göre haksız fiil faili olarak sorumlu tutulmaları gerekir. Bu halde tüzel kişinin ve organlarının sorumluluğun türünün Borçlar Kanununun 51.maddesi hükmünde düzenlenen zincirleme (müteselsil) sorumluluk olacağı kuşkusuzdur.
 
@@ -91,10 +103,14 @@ Dosya içeriğinden, davalı ...'nun şirketin tek ortağı olduğu gibi aynı z
 
 ## İstanbul BAM 17. HD 2025/1672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185291400)
+
 İlk derece mahkemesince, taraflar arasındaki sözleşme kapsamında yetkili icra dairesi yönünden Türk Borçlar Kanunu'nun 89. maddesinin uygulanma imkanı bulunmadığı, icra takibinin davalının yerleşim yeri icra dairelerinde başlatılmadığı, bu haliyle ortada geçerli bir icra takibinin bulunmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.Karar, davacı vekili tarafından yasal süresi içerisinde istinaf edilmiştir.Dava, danışmanlık hizmet bedeli açıklamalı faturaya dayalı başlatılan takibe vaki itiraz üzerine açılan itirazın iptali davasıdır. İtirazın iptali davası ilamsız icra takibine itiraz üzerine duran takibin devamını sağlamaya yönelik açılan bir davadır. Bu nedenle hangi takibe yönelik açılmış ise o takipte belirtilen alacakla ilgili yargılama yapılarak hüküm kurulması gerekir. Diğer bir ifade ile itirazın iptali davası takibe bağlı bir davadır. Takipte belirtilen miktardan fazlasına karar verilemez. Davacı tarafından, 12.730,02 TL alacağının tahsili amacıyla davalı aleyhine icra takibi başlatılmış, davanın itirazı üzerine icra takibinin durmasına karar verilmiştir. Yargılama neticesinde, davanın usulden reddine karar verilmiştir.
 İş bu karar davacı vekili tarafından istinaf edilmiştir. Kararın verildiği tarih olan 2025 tarihi itibariyle kesinlik sınırı nazara alındığında ilk derece mahkemesi kararı kesin niteliktedir. HMK'nın 341/2 maddesi gereğince miktar veya değeri 3.000,00 TL'yi geçmeyen mal varlığı davalarına ilişkin kararlar kesindir. Bu miktar, yeniden değerleme oranı ile hüküm tarihi olan 2025 yılı itibariyle 40.000,00 TL'ye ulaşmıştır. HMK'nın 346. maddesi gereğince kesin karara yönelik istinaf başvurusu ile ilgili ilk derece mahkemesince karar verilebileceği gibi bu konuda olumlu yada olumsuz bir karar oluşturulmadan, istinaf incelemesine gönderilen dava dosyaları ile ilgili olarak aynı yasanın 352/1. maddesi gereğince istinaf mahkemesince de karar verilmesi mümkündür.
 
 ## İstanbul BAM 44. HD 2025/1669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185806200)
 
 Davacı vekili dava dilekçesinden özetle; Davacı-alacaklı müvekkili tarafından davalı-borçlu şirket aleyhine, ... Alım-Satım İşlerimde Kâr al seviyelerini müvekkilinin bilgi ve rızası olmadan geriye yönelik değiştirilmesi ile müvekkilinin haksız bir şekilde silinen bakiyesinin iadesi için İstanbul 22. İcra Müdürlüğü'nün...
 
@@ -113,10 +129,14 @@ Usûl ve yasaya uygun İstanbul 5. Asliye Ticaret Mahkemesİ'nin 15/12/2022 tari
 
 ## İstanbul BAM 3. HD 2025/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154310000)
+
 E sayılı icra dosyasına yöneltilen itirazın 146.972,12 TL asıl alacak, 10.408,86 TL gecikm zammı (uygulanmış faiz) ve 1.873,59 TL gecikme zammının Kdv si (faiz uygulanmayacak ek alacak ) olmak üzere toplam 159.254,57 TL yönünden iptaline ve takibin bu miktar üzerinden devamına, asıl alacağın % 20 si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine, karar verilmiştir.Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.Dava, elektrik kullanım fatura bedelinin tahsili talebiyle başlatılan takibe vaki itirazın iptali istemine ilişkindir.Mahkemesince davanın kısmen kabulüne karar verilmiş, karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur. Dava dosyası istinaf incelemesi için dairemize gönderilmiş ise de, 12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunununda Bazı Değişiklikler Yapılmasına Dair 6763 sayılı yasa ile, HMK 341. madde 2. fıkrasında "Miktar veya değeri üçbin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir.
 Ancak manevi tazminat davalarında verilen kararlara karşı miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir" şeklinde yapılan yasa değişikliği 02/12/2016 tarihinde yürürlüğe girmiştir. Karar tarihi itibarıyla, kesinlik sınırı ise 28.250,00 - TL'dir.Somut uyuşmazlıkta, davacı tarafından istinaf edilen davanın reddedilen kısmı 20.217,61 TL olup, karar tarihinde davacı yönünden miktar itibarıyla karar kesindir. Bu itibarla, istinaf konusu kararın HMK 341. ve 346. maddelerine göre kesin olması sebebiyle, davacı istinaf dilekçesinin HMK 341, 346 ve 352/1-b maddeleri uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2025/1559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174007600)
 
 Asıl ve birleşen dava, davacının yurt dışından ayrı konişmentolar ile ithal ettiği emtiaların teslimi için, taşyıcı acentesi olan davalıya ihtirazi kayıt ile çeşitli adlar altında ödediği fatura bedellerinin, davalıdan geri alınması amacıyla başlattığı ilamsız icra takibine vaki itirazın iptali ve icra inkar tazminatı taleplerine ilişkindir.Mahkemece asıl davanın reddine, birleşen davanın ise kısmen kabulüne karar verilmiş, asıl davada verilen karara karşı davacı vekili, birleşen davada verilen karara karşı ise taraf vekilleri istinaf başvurusunda bulunmuşlardır.Asıl ve birleşen davada davacının istinaf başvurusunun değerlendirilmesi;29906 Sayılı Resmi Gazete'de yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2 madde hükmü uyarınca miktar ve değeri 3.000,00 TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, yeniden değerleme oranındaki artış sonucu Yerel mahkeme hükmünün verildiği 2022 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 8.000,00 TL olmuştur.
 Mahkemece asıl davada davanın reddine, birleşen davada ise davanın kısmen kabulüne karar verilmiş olup, asıl davada reddine karar verilen ve davacı tarafça istinaf incelemesine konu edilen miktar 2.082,32 TL, birleşen davada reddine karar verilen ve davacı tarafça istinaf incelemesine konu edilen miktar ise 3.007,65 TL olduğundan, her iki davada verilen kararın kesin nitelikte olduğu anlaşılmıştır. Bu nedenle, asıl ve birleşen davada davacının istinaf başvurusunun 6100 sayılı HMK'nın 341 ve 352/1. maddesi gereğince usulden reddine karar verilmesi gerekmiştir.Birleşen davada davalının istinaf başvurusunun değerlendirilmesi; Somut uyuşmazlıkta, davacı tarafından;
@@ -130,6 +150,8 @@ Asıl ve birleşen davada davacının istinaf başvurusunun 6100 Sayılı HMK'n�
 
 ## Adana BAM 17. HD 2025/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171272600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece".... Yapılan incelemede, davacı alacaklı tarafından ...
 
 …
@@ -137,6 +159,8 @@ Asıl ve birleşen davada davacının istinaf başvurusunun 6100 Sayılı HMK'n�
 Buna göre; karar tarihi olan 23/05/2023 tarihi itibariyle kesinlik sınırı 17.830,00 TL olup, itirazın iptali talep edilen takip dosyasında talep edilen toplam alacağın 5.148,80 TL olduğu, davacı tarafça açılan davada dava değerinin de 5.148,80 TL olduğu gözetildiğinde HMK'nın yukarıda atıf yapılan 341/2. maddesine göre mahkemenin verdiği kararın kesin olduğu, gerekçeli kararda sehven istinaf kanun yolunun açık olduğunun gösterilmesinin kesin olan karar hakkında taraflara istinaf yoluna başvurma hakkı sağlamayacağı anlaşılmıştır.
 
 ## İzmir BAM 11. HD 2025/1082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161566100)
 
 Davalılar vekilleri istinafa cevap dilekçesi ile davacının istinaf başvurusunun reddini talep etmiştir.
 

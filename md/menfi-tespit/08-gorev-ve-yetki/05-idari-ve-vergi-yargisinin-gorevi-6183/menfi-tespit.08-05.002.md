@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/1100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570987900)
+
 Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Mülga 506 sayılı Kanun’un 80. maddesi uyarınca prim alacağının tahsili 
 Kanımızca açılan davanın menfi tespit davası değil ödeme emri tebligatının iptali olarak nitelendirilmesi ve davacı adına çıkartılan ödeme emri tebligatının iptaline karar verilmesi gerekmektedir. Böylece tebligat yapılan davacı adresinde …
 
 ## Yargıtay HGK 2019/1061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570952500)
 
 Mahkemece, 6183 sayılı Kanun'un 58. maddesi gereğince 7 günlük hak düşürücü süre içerisinde açılmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -66,6 +70,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalılar vekil
 
 ## Yargıtay 3. HD 2026/76 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195760900)
+
 Davacı vekili; 6446 sayılı Elektrik Piyasası Kanunu'nun (6446 sayılı Kanun) Geçici 6. maddesi kapsamında çıkarılan Genel Aydınlatma Yönetmeliği (Yönetmelik) ile Genel Aydınlatma Tebliği (Tebliğ) uyarınca, davalı tarafça müvekkili şirketin görev bölgesinde yapılan genel aydınlatma denetimi sonrasında hazırlanan nihai rapor ile Temmuz 2013 ile Ağustos 2014 dönemleri arasında fazla ödeme yapıldığı tespit edilerek, 48.754.057,42 kWh tüketim karşılığı olarak 24.794.029,97 TL'nin iadesinin talep edildiğini, ancak talep edilen tutarın yasal dayanağı bulunmadığını, rapora yapılan itirazlarının ise değerlendirilmediğini ileri sürerek, müvekkilin davalıya borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -84,6 +90,8 @@ Hal böyle olunca, İlk Derece Mahkemesince; idari yargının görevli olması n
 
 ## Yargıtay 3. HD 2025/4209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175655800)
+
 Davacı vekili; davalı İdarenin, dava dışı amme borçlusunun müvekkili şirketteki alacağının devam ettiği iddiası ile vadesi geçmiş borcu bulunan dava dışı şirketin alacağına 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79. maddesi uyarınca haciz uygulayarak alacağın kendisine ödenmesini talep ettiğini, müvekkili şirketin dava dışı amme borçlusuna hizmet teslimi yaptırdığını, bu nedenle her zaman alacaklı durumda olduğunu, davalı İdarece e-tebligat yoluyla iletilmesi gereken haciz ihbarnamesinin usulüne uygun olarak yapılmadığını ileri sürerek; müvekkili şirketin davalı İdareye karşı herhangi bir borcunun bulunmadığının tespitini talep etmiştir.
 
 …
@@ -99,6 +107,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/8911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083231900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -121,6 +131,8 @@ Davacı vekili ve davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm
 
 ## Yargıtay 10. HD 2024/8465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079619600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -133,6 +145,8 @@ Bölge Adliye Mahkemesinin 15.12.2022 tarihli ve 2021/1108 E., 2022/1864 K. say�
 Davalı SGK vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061021900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -150,6 +164,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2023/3686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014048300)
+
 Davacı vekili; davalı ... tarafından diğer davalı kamu borçlusu şirketin müvekkili nezdindeki hak ve alacaklarına 18.12.2012 tarihli yazı ile haciz konulduğunun bildirildiğini, söz konusu haciz ihbarnamesine süresinde itiraz edildiği halde haciz ihbarnamesinin kesinleştirilerek ödeme emri gönderildiğini, haciz ihbarnamesinin tebliğ tarihi itibariyle davalı şirkete müvekkili şirketin borcunun bulunmadığını, davacı defterlerinin usulüne uygun olduğunu ve ödemelerin bankadan yapıldığını ileri sürerek; haciz bildirisinin tebliği tarihinde davalı kamu borçlusu şirkete borçlu olmadığının tespitine ve davalı ... tarafından düzenlenen ödeme emirlerinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -162,6 +178,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 emrinin iptali isteminin yargı yolu nedeniyle usulden reddine, davacının davalıya borçlu olmadığının tespitine karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/3289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987659100)
 
 Davacı vekili; müvekkilinin, "...- Reklam" ünvanlı işyerinin sahibi ve müdürü olduğunu, ... yerinde sigortalı işçi olan dava dışı ...'in davalı ... Müdürlüğüne olan vergi borcundan dolayı 29.01.2020 tarihinde tebliğ edilen haciz yazısına süresinde itiraz edilmemesi üzerine müvekkili aleyhine 08.12.2020 tebliğ tarihli ödeme emrinin düzenlendiğini, dava dışı ...'in asgari ücretle çalıştığını ve 16.04.2020 tarihinden itibaren 7244 sayılı Kanun'un 9 uncu maddesi ile 4857 sayılı ... Kanunu'na eklenen Geçici 10 uncu madde kapsamında ücretsiz izne ayrıldığını ve adı geçene herhangi bir ödeme yapılmadığını, davalı tarafça başlatılan takibin haksız olduğunu ileri sürerek, müvekkilinin dava dışı ...'e 515,610,98 TL borcu olmadığının ve bu nedenle davalıya ödenmesi gereken herhangi bir tutar bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -181,6 +199,8 @@ Bu halde, İlk Derece Mahkemesince; davacının talebinin doğrudan ödeme emrin
 
 ## Yargıtay 3. HD 2023/3289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987659100)
+
 Davacı vekili; müvekkilinin, "...- Reklam" ünvanlı işyerinin sahibi ve müdürü olduğunu, ... yerinde sigortalı işçi olan dava dışı ...'in davalı ... Müdürlüğüne olan vergi borcundan dolayı 29.01.2020 tarihinde tebliğ edilen haciz yazısına süresinde itiraz edilmemesi üzerine müvekkili aleyhine 08.12.2020 tebliğ tarihli ödeme emrinin düzenlendiğini, dava dışı ...'in asgari ücretle çalıştığını ve 16.04.2020 tarihinden itibaren 7244 sayılı Kanun'un 9 uncu maddesi ile 4857 sayılı ... Kanunu'na eklenen Geçici 10 uncu madde kapsamında ücretsiz izne ayrıldığını ve adı geçene herhangi bir ödeme yapılmadığını, davalı tarafça başlatılan takibin haksız olduğunu ileri sürerek, müvekkilinin dava dışı ...'e 515,610,98 TL borcu olmadığının ve bu nedenle davalıya ödenmesi gereken herhangi bir tutar bulunmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -196,6 +216,8 @@ Bu halde, İlk Derece Mahkemesince; davacının talebinin doğrudan ödeme emrin
 İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un 371 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978863700)
 
 Davacı vekili; dava dışı şirketin kamu borcundan dolayı müvekkili şirkete 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanun'un 79 uncu maddesine göre haciz bildirimi yapıldığını, 7 günlük itiraz süresinden sonra itiraz edildiğini, ardından ödeme emri düzenlendiğini, dava dışı şirkete en son borcun 28.08.2015 tarihinde verilen 31.12.2015 tarihli çekle bitirildiğini, alınan nakliye hizmetinin karşılığının tamamen ödendiğini, davalı idareye ödemeyi gerektirir borç bulunmadığını ileri sürerek, müvekkilin borçlu olmadığının tespiti ve başlatılan takibin iptaline karar verilmesini talep etmiştir.
 
@@ -214,6 +236,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 10. HD 2023/2084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931011200)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirket hakkında 2012/12 nci ay ile 2013/09-12 aylarına ilişkin olarak prim tahakkuku işlemi tesis edildiğini, resen prim tahakkukuna ilişkin kurum işleminin yasal olmadığını, ayrıca yine davacı şirkete ait işyerinden Kuruma verilen eksik gün belgelerinin geçersiz sayılması sebebiyle Kurumca resen düzenlenen ek aylık prim ve hizmet belgelerinden dolayı 13.11.2014 tarihli 5.615.447 sayılı ve 16.01.2015 tarihli 277.196 sayılı idari para cezalarının tahakkuk ettirildiğini, davacı şirkete yapılan idari para cezası tebliğinin bulunmadığını, para cezalarının yasal süresi içerisinde hiçbir itiraza uğramaksızın kesinleştiğini ve bunların tahsili amacıyla 6183 sayılı Kanun'a göre Kurum tarafından icra takibi yapıldığını, yerleşik Yargıtay içtihatlarında, idari para cezalarına itiraz edilmeksizin kesinleşmiş olması durumunda dahi icra takibinin mevcut olduğu durumda menfi tespit davası açılabileceğinin yer aldığını, idari para cezalarının tahakkukuna dayanak olan kurum işlemlerinin istinaf ve temyiz incelemesi sonucunda kesinleşen mahkeme kararları ile iptal edildiğini, bu bağlamda asıl işleme "bağlı-tabi" olan idari para cezalarının da yerinde
 olmadığını ileri sürerek, idari para cezası işlemleri ile 2012/12 nci ay ve 2013/09-12 nci aylarına ilişkin 4.350,03-TL prim borcu tahakkukuna ilişkin kurum işleminin iptaline, davacı şirketin idari para cezaları ile prim borcu sebebiyle Kuruma borçlu olmadığının tespitine karar verilmesini istemiş, 15.06.2021 tarihli celsede; 2012/12 nci aya yönelik prim borcu açısından davadan feragat ettiklerini beyan etmiştir.
 
@@ -231,6 +255,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2022/16764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957639800)
+
 Davacı vekili; dava dışı ...'in davalı Alaşehir Vergi Dairesine olan vergi borcu nedeni ile müvekkili şirkete 6183 sayılı yasanın 79.maddesi uyarınca haciz bildirisi gönderildiğini, 19/01/2017 tarihinde bildirinin tebliğ edildiğini, müvekkili şirketin dava dışı ...'e herhangi bir borcunun bulunmadığını, Alaşehir Vergi Dairesince gönderilen haciz ihbarnamesi tarihi itibariyle müvekkil şirketin dava dışı ...'e herhangi bir borcunun bulunmadığını belirterek; davalı tarafından vergi dairesince gönderilen haciz ihbarnamesine dayalı olarak yapılabilecek icra takip işlemlerin yargılama sonuna kadar tedbiren durdurulmasını, haciz bildirisinin iptalini, dava dışı ...'e davacı şirketin herhangi bir borcunun olmadığının tespitini talep etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -245,6 +271,8 @@ Davalı vekili, davanın reddini savunmuştur.
 SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının HMK 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/1005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794823500)
 
 Davacı vekili; davalı ... tarafından müvekkilinin ortağı olduğu ... Petrol Ürünleri Ltd. Şti.'ne gönderilen 26/06/2013 tarihli haciz bildirisinde ticari iş yaptığı ...
 
@@ -263,6 +291,8 @@ miktar alacak için davacıya yapılmış bir haciz ihbarnamesi olmadığından 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen Bölge Adliye Mahkemesi kararının HMK 373/1. maddesi gereğince kaldırılmasına ve İlk Derece Mahkemesi kararının HMK 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/9332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732774100)
 
 Davacı vekili, ... Vergi Dairesinin vergi mükellefi davadışı ... Tic.
 

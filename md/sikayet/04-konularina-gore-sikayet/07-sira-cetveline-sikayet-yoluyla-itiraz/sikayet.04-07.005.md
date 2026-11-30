@@ -22,11 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2021/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714010700)
+
 İlk derece mahkemesince, şikayetçi vergi dairesinin alacağının haciz tarihinden önceki tarihli ve ayakta bulunan Fethiye 2. İcra Müdürlüğünün 2013/3973 Esas ve Fethiye 2.
 
 …
 
-Somut olayda, şikayete konu sıra cetvelinin 1. sırasında yer alan şikayet dışı Hüseyin Pektaş’ın 19.08.2013 tarihli haczi ilk haciz olup, şikayetçi Vergi Dairesi satış tarihi olan 22.05.2017 tarihinden önce, 22.04.2016 günü, bedeli paylaşıma konu taşınmaz üzerine haciz koyduğundan, 6183 sayılı Kanun'un 21/1. maddesi uyarınca şikayet dışı Hüseyin Pektaş'ın ilk haczine iştirak hakkı bulunduğu anlaşılmaktadır.
+Somut olayda, şikayete konu sıra cetvelinin 1. sırasında yer alan şikayet dışı ...’ın 19.08.2013 tarihli haczi ilk haciz olup, şikayetçi Vergi Dairesi satış tarihi olan 22.05.2017 tarihinden önce, 22.04.2016 günü, bedeli paylaşıma konu taşınmaz üzerine haciz koyduğundan, 6183 sayılı Kanun'un 21/1. maddesi uyarınca şikayet dışı ...'ın ilk haczine iştirak hakkı bulunduğu anlaşılmaktadır.
 
 Hal böyle olunca icra müdürlüğünce sıra cetveli düzenlenirken vergi dairesinin ilk haciz olan .... ile garameye katılması gerekirken vergi dairesi 1. sıra (....) 2. sıra (.... Nak. İnş. .... Malz. San. ve Tic. Ltd. Şti.) nin garame hesabı yapılarak sıra cetveli düzenlemesi doğru olmamıştır. Bu durumda mahkemece; şikayetçi vergi dairesi haczinin ilk hacze iştiraki ile, paylaşıma konu miktar dikkate alındığında, alacağının tamamı tutarında pay ayrılması gerektiği belirtilerek cetvelin iptaline karar verilmesi gerekirken, yapılan garame hesabına 08.10.2013 haciz tarihli 2. sıra alacaklısı şikayet olunan .... Nakliye İnş. .... Malz. San. ve Tic. Ltd. Şti.‘nin de dahil edilmiş olduğu sıra cetveline şikayetin reddedilmesi doğru olmamıştır. Bu durumda mahkemece şikayet dışı alacaklı ....’ın sıra cetveline itiraz etmemesi nedeniyle aleyhine oluşan usuli kazanılmış haklar da dikkate alınarak, yukarıda açıklanan gerekçelerle, şikayetin kabulüne karar verilmesi için, bölge adliye mahkemesi kararı kaldırılarak ilk derece mahkemesi kararının bozulması uygun görülmüştür.
 
@@ -34,9 +36,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 17. Huku
 
 ## Yargıtay 15. HD 2021/1515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653689700)
+
 HMK'nın 362/1-a maddesi gereğince, Bölge Adliye Mahkemesi kararları için öngörülen kesinlik sınırı 2018 yılı için 47.530,00 TL'dir.Somut olayda, şikayete konu sıra cetvelinde satış bedelinden arta kalan ve paylaştırmaya esas alınan bedel 34.335,02 TL olup, yerel mahkemece şikayetin reddine dair verilen karara karşı şikayetçi vekilince yapılan istinaf başvurusu, Bölge Adliye Mahkemesince esastan reddedilmiştir. Şikayetçiye ödenmeyen miktar, en fazla sıra cetvelinde paylaştırmaya esas alınan bedel olan 34.335,02 TL olup, şikayete konu bu miktar 47.530,00 TL'yi geçmediğinden, 21.11.2018 tarihli karar kesin niteliktedir.
 
 ## Yargıtay 6. HD 2021/1452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704037800)
 
 İcra İflas Kanununun 138. maddesi ve devamında mahcuz malların satılmasını müteakiben izlenecek yol düzenlenmiştir. Paylaştırma işlemi ve sıra cetveli düzenleme ödevi borçluya ait mahcuz üzerinde ilk haczi uygulayan icra dairesine aittir. Bu yönüyle, Bölge Adliye Mahkemesi kararı isabetlidir. Ancak hükümde bir kısım alacaklıların haczinin düştüğü bir kısmının ise ayakta olduğuna ilişkin sıra cetvelini bağlayan tüm ifadelerin gerekçeden çıkarılması gerekmiştir. Zira kanunun amir hükmü gereği paylaştırma ve sıraya ilişkin tüm hususların İcra Müdürü tarafından tetkik edilmesi gerekmektedir. Bu nedenle, bedeli paylaşıma konu mahcuz üzerinde düzenlenen sıra cetvelinin ilk haczi koyan İcra Müdürlüğü tarafından yapılmamış olması karşısında salt bu gerekçeyle asıl ve birleşen davaların kabulü gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, ancak sonucu itibariyle doğru olan kararın gerekçesi değiştirilmek suretiyle onanması gerekmiştir.
 
@@ -46,15 +52,21 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün gerekçesi değiştirilerek O
 
 ## Yargıtay 15. HD 2021/1425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655952200)
+
 İcra ve İflas Kanunu'nun 142. maddesine göre sıra cetveline itiraz davaları kural olarak genel mahkemelerde görülür. İtiraz yalnız sıraya ilişkin ise görev İcra Mahkemesinindir. (İİK'nın m.142/son). Somut olayda, şikayet olunan ... İnşaat A.Ş'nin alacağının itirazın iptali davası nazara alınmadan sıra cetveline fazla yazıldığı iddia edilmekte olup, alacağın esasına ilişkin itiraz bulunduğundan dava genel mahkemede görülmelidir. Bu durumda, İcra Mahkemesince görevsizlik kararı verilmesi gerekirken esasa girilerek yazılı şekilde hüküm oluşturulması bozmayı gerektirmiştir.
 
 Bozma nedenine göre şikayetçi vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle şikayetçi ... A.Ş. vekilinin temyiz itirazlarının kabulüne, (2) no.lu bentte açıklanan nedenlerle bozma nedenine göre şikayetçi vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, ... Bölge Adliye Mahkemesi 17. Hukuk Dairesi'nin 2018/1502 Esas 2018/1581 Karar sayılı ve 11.10.2018 günlü kararının kaldırılarak ... 2.İcra Hukuk Mahkemesinin 2015/111 E., 2016/996 K. ve 27.12.2016 günlü kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2021/1332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651582200)
+
 02.03.2005 tarihli ve 5311 sayılı Kanun'un 25. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 364/1. maddesine göre Bölge Adliye Mahkemesi Hukuk Dairesince verilen ve miktar ve değeri 10.000 TL’yi geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı, 24.11.2016 tarih ve 6763 sayılı Kanun'un 4. maddesi ile 02.12.2016 tarihinden itibaren 40.000 TL’ye, 20.02.2019 tarih ve 7165 sayılı Kanun’un 1. ve 2. maddesi ile 28.02.2019 tarihinden itibaren 58.800 TL’ye, 01/01/2020 tarihinden itibaren de 72.070 TL, 01.01.2021 tarihinden itibaren 78.630,00 TL’ye çıkarılmıştır.Somut olayda sıra cetvelinde şikayet olunan ... Vergi Dairesine 53.219,55 TL, şikayet olunan SGK’ya ise 6.754,05 TL para ayrılmıştır. Uyuşmazlık konusu olan sıra cetvelinde şikayet olunanlara ödenen miktarlar, bölge adliye mahkemesinin karar tarihi olan 28.03.2019 tarihi itibariyle temyiz kesinlik sınırının altında kalmaktadır. Bölge Adliye Mahkemesi Hukuk Dairesi tarafından bu konuda temyiz dilekçesinin reddine karar verilebileceği gibi, verilmemiş olması halinde Yargıtay'ca temyiz isteminin reddine karar verilebilir. Bu nedenle temyiz isteminin reddi gerekmiştir.SONUÇ:
 
 ## Yargıtay 6. HD 2021/946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699384100)
 
 Şikayetçi tarafça, bedeli paylaşıma konu taşınmazın satış bedelinden ipotek alacaklısı bankadan alacağı temlik alan kişiye hukuka aykırı olarak daha fazla pay ayrıldığı iddiasıyla ayrı bir dosyada şikayet başvurusu yapılmış olup, Yargıtay denetiminden geçerek kesinleşen, Konya 4. İcra Hukuk Mahkemesinin 04.06.2015 tarih ve 320 E., 533 K. sayılı kararıyla, temlik alacaklısının alacak miktarının 143.068,70 TL değil de 97.737,57 TL olduğu tespit edilerek, şikayetin kabulüne karar verilmiştir. Bu karar gereği artan tutar, daha sonra düzenlenecek ek bir sıra cetveli ile haciz alacaklıları arasında paylaştırılacak olup, söz konusu şikayetin sonucundan, öncelikli olarak şikayetçi ...'ın yararlanacağı ve artan tutarın, düzenlenecek ek sıra cetvelinde, onun alacaklı olduğu icra dosyalarına tahsis edileceği açıktır. Bu nedenle, icra mahkemesinin, haciz tarihi itibariyle şikayetçinin dosyalarının sıra cetvelinde arka sıralarda bulunduğu, artan tutar bulunsa bile şikayetçiye her halükarda pay kalmayacağı yönündeki gerekçesinde isabet görülmemiş ise de sonucu itibariyle doğru olan kararın HMK’nın 370/4. maddesi uyarınca gerekçesi değiştirilerek onanması gerekmiştir.
 
@@ -62,11 +74,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle şikayetçi miras�
 
 ## Yargıtay 15. HD 2021/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636724900)
+
 Menkul ya da para hacizlerinde haciz tarihinde borçluya ait menkul ya da paranın mevcut olması gerekir. Somut olayda şikayet olunanın haciz müzekkeresi gönderdiği tarihte vekalet ücreti ipoteğin paraya çevrilmesi yoluyla takip yapan alacaklı bankaya ait olup bankanın vekili ile arasındaki vekalet ücreti iç ilişkiyi ilgilendirir. Bu durumda geçerli bir haciz bulunmadığından vekalet ücreti için sıra cetvelinde pay ayrılmasının doğru olmadığı gerekçesiyle sıra cetvelinin iptaline karar verilmesi gerekirken yazılı gerekçeyle karar verilmesi doğru görülmemişse de karar sonucu itibariyle doğru olduğundan, hükmün HUMK 438/son maddesi uyarınca gerekçesi değiştirilerek onanmasına karar vermek gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi kararına ilişkin şikayet olunan vekilinin tüm temyiz sebeplerinin reddiyle, sonucu itibariyle doğru olan hükmün gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 15. HD 2021/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636708200)
 
 İlk derece mahkemesi kararına karşı, şikayetçi vekilince istinaf kanun yoluna başvurulması üzerine, ...Bölge Adliye Mahkemesi 12.
 
@@ -76,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ... Bölge Adliye Mahkemesi 12. Hukuk D
 Şikayet olunan alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yoluyla takipte gönderilen ödeme emrine beş gün içinde itiraz edilmemesi üzerine, icra takibi kesinleşmiş ve on günlük ödeme süresinin ödemesiz geçmesiyle ihtiyati haciz de kendiliğinden kesin hacze dönüşmüştür. (İİK 264/5.) Şikayet olunan alacaklı, her ne kadar 400.000,00 TL asıl alacak, 812,05 TL işlemiş faiz olmak üzere 400.812,05 TL üzerinde takibe girişmiş ise de kesin hacze dönüşen ihtiyati haciz miktarı 50.000,00 TL'dir. Takip konusu yapılan miktar üzerinden ayrıca yeni bir haciz uygulanmamıştır. O halde şikayet olunanın kesinleşen haciz tutarı 50.000,00 TL olup, sıra cetvelinde şikayet olunana bu miktar ile bu miktar üzerinden satış tarihine kadar hesaplanacak faiz ve takip masrafları kadar pay ayrılmalıdır.Açıklanan bu nedenlerle, şikayetçi vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi hükmü kaldırılarak, şikayetin kabulü ile sıra cetvelinin iptaline karar verilmesi gerekirken, yanılgılı gerekçeyle, istinaf başvurusunun reddi doğru olmamış, kararın bozulması uygun görülmüştür.SONUÇ:
 
 ## Yargıtay 23. HD 2021/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631367600)
 
 İlk derece mahkemesince, takip dosyasının itiraz üzerine durduğu, açılan itirazın iptali davasından da feragat edildiği, devam eden bir icra takibinden söz edilemeyeceği gerekçesiyle şikayetin kabulüne karar verilmiştir.
 
@@ -89,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adana Bölge Adliye Mahkemesi 10. Hukuk
 
 ## Yargıtay 23. HD 2021/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631567500)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, tarafların alacaklarının 6183 sayılı Yasa kapsamında kaldığı, aynı sırada bulunan alacakların garameten paylaştırılacağından sıra cetvelinin usule ve yasaya uygun olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
 
 …
@@ -98,6 +118,8 @@ Somut olayda, her iki idarenin alacağı da kamu alacağı olup 6183 sayılı Ka
 SONUÇ: Yukarıda açıklanan nedenlerle şikayetçi vekilinin temyiz itirazlarının kabulü ile, ilk derece mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun reddine ilişkin İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi kararı usul ve yasaya aykırı görüldüğünden kararın şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624768700)
 
 Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, borçluya ait satışı yapılan gayrimenkuller üzerinde Çekirge Vergi Dairesinin 14.04.2014 tarihli, 3.438,76 TL tutarlı haczinin olduğu, başka haczinin olmadığı, sıra cetvelinin hatalı olduğu gerekçesiyle şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir. Karara karşı şikayet olunan vekilince istinaf kanun yoluna başvurulması üzerine Bursa Bölge Adliye Mahkemesi 5.
 
@@ -109,9 +131,13 @@ HMK'nın 362/1-a maddesi gereğince Bölge Adliye Mahkemesince verilen ve miktar
 
 ## Yargıtay 23. HD 2020/4315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624573200)
+
 Sıra cetveline yönelik şikayetler kural olarak sıra cetvelinde kendisine pay ayrılan ve şikâyet sonucunda hakları haleldar olabilecek kimselerin huzuru ile görülmelidir. 19. Hukuk Dairesinin 26.01.2011 tarih ve 14362 E., 685 K. sayılı ilamında da açıklandığı üzere, somut olayda satış bedeli ... adlı kişiye isabet ettirilmiş, adı geçen yargılamaya katılmış ancak mahkemece karar başlığında maddi hataya dayalı olarak ...’ın adı gösterilmiştir. Dosyada taraf sıfatı bulunmayan, adı geçenin hükmü temyiz hakkı olmadığından, temyiz isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 23. HD 2020/3613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615159000)
 
 İlk derece mahkemesince, paraların paylaştırılması aşamasında İzmir 5. Asliye Ticaret Mahkemesinin 2014/769 esas sayılı dava dosyası ile verilen ara karar gereğince sıra cetveli yapılmasında bir usulsüzlük bulunmadığı yönünde karar verilmiş olduğu gerekçesiyle şikayetin reddine karar verilmiştir.
 
@@ -123,11 +149,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle İzmir 5.İcra Hukuk Mahkemesi kararın�
 
 ## Yargıtay 12. HD 2020/2886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581430700)
+
 Şikayetçinin icra mahkemesine başvurusu, sıra cetveli yapılmasına ilişkin olup, mahkemenin 05.4.2018 olan karar tarihinden önce 27.10.2017’de sıra cetveli düzenlenmiş olduğundan, şikayetin konusunun kalmadığı düşünülerek, konusu kalmayan şikayet hakkında karar verilmesine yer olmadığına karar verilmesi gerekirken, yazılı şekilde şikayetin reddine hükmedilmesi isabetsizdir. Dairemizin onama ilamının maddi hataya dayalı olup usuli kazanılmış hak oluşturmayacağı da nazara alınarak, hükmün açıklanan nedenle bozulması gerekirken Dairemizce onandığı anlaşılmakla şikayetçinin karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ : Şikayetçinin karar düzeltme isteminin kabulü ile Dairemizin 18.3.2019 tarih ve 2018/15799 E. - 2019/4579 K. sayılı onama ilâmının kaldırılmasına …
 
 ## Yargıtay 23. HD 2020/2356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590884300)
 
 Davacı vekili, müvekkili bankanın, davalı müflis şirketten çek karnesi bedeli olarak 7.050,00 TL gayri nakdi alacağı bulunduğunu, bu alacak nedeniyle banka hesabında bulunan 6.150,00 TL üzerinde hapis hakkına sahip olduğunu, davalı iflas müdürlüğünün haksız olarak bu parayı kendi hesaplarına aktardığını ve sıra cetvelinde bu alacağa 4. sırada yer verdiğini ileri sürerek, söz konusu bedelin sıra cetveline dahil edilmeksizin müvekkiline ödenmesini talep ve dava etmiştir.
 
@@ -149,6 +179,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen B
 
 ## Yargıtay 23. HD 2020/2346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591033800)
+
 Mahkemece sıra cetvelinin iptaline karar verilmiş ise de; icra memurluğunca düzenlenecek yeni sıra cetvelinin, İİK’nın 17/2 maddesi uyarınca hangi usullere göre yapılması gerektiği yönünde yol gösterilmemiştir.
 
 …
@@ -158,6 +190,8 @@ Bu itibarla; mahkemece, alacaklılar ... ve ... Bankası A.Ş.’nin ihtiyati ha
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada şikayet olunan-birleşen davada şikayetçi ... Bankası vekili ile asıl-birleşen davada şikayet olunanlar ..., ..., ..., ..., ..., ... haricindeki tüm şikayet olunanlar vekillerinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle, asıl davada şikayet olunan-birleşen davada şikayetçi ... Bankası vekili ile asıl-birleşen davada şikayet olunanlar ..., ..., ..., ..., ..., ... haricindeki tüm şikayet olunanlar vekillerinin (1) numaralı bent dışındaki diğer temyiz itirazlarının kabulü ile asıl ve birleşen dava yönünden hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/2249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591287300)
 
 Mahkemece, iddia ve tüm dosya kapsamına göre, sıra cetvelini ilk haczi koyan icra müdürlüğünün yapması gerektiği gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -170,6 +204,8 @@ Mahkemece, iddia ve tüm dosya kapsamına göre, sıra cetvelini ilk haczi koyan
 SONUÇ: Yukarıda açıklanan nedenlerle şikayetçi vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın değişik gerekçe ile ONANMASINA …
 
 ## Yargıtay 23. HD 2020/2243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591036100)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, sıra cetvelinin usul ve yasaya uygun düzenlendiği gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -185,15 +221,21 @@ SONUÇ:Yukarıda (1) no.lu bentte açıklanan nedenlerle hükmün re'sen BOZULMA
 
 ## Yargıtay 23. HD 2020/1772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579824700)
+
 5311 sayılı Kanun ile İİK'na eklenen geçici 7. madde uyarınca uygulanmasına devam edilen aynı Kanun'un 363. maddesine göre, sıraya dair şikayet ve itirazın ret veya kabulüne dair kararlar, sıra cetveline konu paylaşım bedelinin anılan temyiz sınırını geçmemesi halinde, temyiz kabiliyetinden yoksundur. Somut olayda, sıra cetveline konu paylaşım bedeli 989,00 TL olup temyiz kesinlik sınırı altında olduğundan, mahkeme kararı kesin niteliktedir.
 
 ## Yargıtay 23. HD 2020/1537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579473200)
 
 Sıra cetvelinin iptaline ilişkin şikayette sıra cetvelindeki diğer alacaklıların takip dosyalarında borçluya yapılan tebligatın usulsüz olduğunu ileri sürme hakları olup, mahkemece gerekçede borçlunun bu husuta şikayet hakkı olmadığının belirtilmesi doğru görülmemiş ise de karar gerekçesinin belirtilen husus haricinde kalan bölümü ve karar sonucu itibariyle doğru olduğundan, HUMK'nın 438/son maddesi uyarınca hükmün, yukarı da yazılı gerekçesi çıkarılması sureti ile onanmasına karar vermek gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının reddi ile, sonucu itibariyle doğru olan hükmün, gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 23. HD 2020/1249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588270700)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, nafaka alacağının İİK’nın 206/1-c maddesi gereğince rüçhanlı olduğu, düzenlenen sıra cetvelinde herhangi bir hata bulunmadığı gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -204,6 +246,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, nafaka alacağının �
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazının kabulüyle hükmün şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588220400)
 
 Mahkemece iddia, savunma ve dosya kapsamına göre, 6183 Sayılı Yasa'nın 21. maddesin de göre 3. kişilerce haczettirilen mallar, paraya çevrilmeden önce o mal üzerine amme alacağı için de haciz konulursa bu alacağın hacze iştirak edeceği ve satış bedelinin aralarında garemeten paylaştırılacağının kararlaştırıldığı, alacaklı vergi dairesinin haczinin icra satış tarihinden önce gerçekleştiği, 4.sıra haciz alacağı olduğu bu durumda şikayetçi vergi dairesinin hacze iştirak ettirilerek, satış bedelinin garemeten paylaştırılması gerektiğinden şikayetin kısmen kabulü ile şikayetçinin sıra cetvelinin iptali talebinin reddine, paylaşıma ilişkin talebinin kabulü ile Adalar İcra Müdürlüğünün 2012/790 Esas sayılı dosyasındaki satış bedelinin garameten paylaştırılmasına karar verilmiştir.
 
@@ -217,6 +261,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün re'sen BO
 
 ## Yargıtay 23. HD 2020/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586487600)
+
 Mahkemece iddia, savunma ve dosya kapsamına göre, şikayetçi tarafından 21.07.2015 tarihli ihtiyati haciz kararına dayalı olarak kambiyo senetlerine özgü icra takibine başlandığı, Deniz Kuvvetleri Komutanlığında doğmuş hak ve alacaklarının haczi için 89/1 müzekkeresi yazıldığı şikayetçinin paylaşıma konu hak ediş bedeli üzerinde haczi yada rehni bulunmadığı, bedeli paylaşıma konu mal üzerinde haczi ya da rehni bulunmayan şikayetçinin sıra cetvelinin iptalini istemekte de hukuki yararı bulunmadığından şikayetin reddine karar verilmiştir.
 
 …
@@ -226,6 +272,8 @@ Sıra cetveline itiraz eden alacaklının icra takibinin ve buna bağlı olarak 
 SONUÇ: Yukarıda açıklanan nedenle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nın 366.maddesi uyarınca gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 23. HD 2020/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576932600)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, sıra cetvelinde 1. sırada yer alan şikayet olunana ait İstanbul 19. İcra Müdürlüğünün 2013/10816 Esas sayılı takip dosyasındaki haczin şikayetçi haczinden önce olduğu ve önce kesinleştiği gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -241,6 +289,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlar
 
 ## Yargıtay 23. HD 2020/657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586479400)
+
 Diğer yandan, sıra cetveline yönelik şikayetlerde icra mahkemesi, önüne gelen şikayetleri sonuçlandırmak ve icra müdürüne bu yönde talimat vermekle görevli olup, düzenlenecek yeni sıra cetvelinde sıra cetvelinin hangi ilkelere göre düzenleneceğini belirtmesi, diğer anlatımla alacaklıların ne miktar için hangi sıralarda yer alması gerektiğini saptaması, hukuka uygun olmayan kısımları göstermesi, bu çerçevede işlem yapılması için icra müdürüne (İİK'nın 17. maddesine kıyasen) talimat vermesi gerektiğinden, iptal nedenlerinin gerekçede belirtilmesi ve hüküm fıkrasında sıra cetvelinin iptaline karar verilmesi ile yetinilmesi gerekir. İcra mahkemesince bu husus gözetilmeksizin hüküm fıkrasında iptal gerekçelerine yer verilmesi de kabul şekli itibariyle hatalı olmuştur.
 
 …
@@ -248,6 +298,8 @@ Diğer yandan, sıra cetveline yönelik şikayetlerde icra mahkemesi, önüne ge
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunan ... Tarım Ürünleri Çıçır Mad. İnş. Gıda Tur. Taah. İth. İhr. San ve Tic. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile hükmün, adı geçen şikayet olunan yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592434300)
 
 İcra dairesinin yapmış olduğu sıra cetvelinde kendilerine pay ayrılmayan (4.,5.,6.,7.ve 8.) sırada yer alan icra dosya alacaklıları, pay ayrılmama durumunu kabullenerek icra mahkemesinde şikayet yoluna gitmediklerine göre, sıra cetveline konu paradan pay alma taleplerinin bulunmadığı kabul edilmelidir. Sıra cetvelinde pay ayrılmayan ve bu durumu şikâyet konusu yapmayan alacaklılar, bu davranışlarıyla, sıra cetvelinde pay ayrılan ve kendilerinden sonra yer verilen ancak pay ayrılmayan müşteki/alacaklı lehine usuli kazanılmış hak doğmasına sebebiyet vermişlerdir. Zira, sıra cetvelinde 4,5,6,7,ve 8. sırada bulunanların sıra cetveline yönelik şikayette bulunmayarak “pay almak istemedikleri veya paranın ilk üç sıraya verilmesine razı olduklarını” zımni olarak kabul etmişlerdir. Bu durumda dokuzuncu sıranın üstündeki 4.,5.,6.,7.,ve 8.sıradaki alacaklılar şikayet yoluna gitmediklerine göre “taleple bağlılık” ve “usuli kazanılmış hak” ilkeleri gereğince yeniden yapılacak sıra cetvelinde artık yer alamayacaklardır.
 Dolayısıyla, müştekinin sıra cetvelinde pay ayrılan ilk üç sıra alacaklılarının geçerli hacizlerinin bulunmadığı ve kendisine pay ayrılması gerektiği konusunda şikâyet hakkı doğmuştur.

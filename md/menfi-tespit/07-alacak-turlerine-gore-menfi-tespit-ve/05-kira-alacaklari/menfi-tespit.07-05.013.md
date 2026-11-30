@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013975400)
+
 İLK DERECE MAHKEME KARARI: Mahkemece;ön protokolde mutabakat sağlanacak olan 80.947-TL kira bedellerinin hisse devir bedelinden mahsup edileceğinin yazılı olduğu, takibe konu senetler yönünden vade tarihlerinden itibaren faiz hesabı yapılarak yapılan ödemelerin TBK nın100 madde gereğince öncelikle faiz ve masrafdan düşülmesi gerektiği,ön hisse devir protokolünden sonra asıl sözleşmenin şekil şartlarına uygun olarak yapılması nedeniyle ön hisse devir sözleşmesinin geçerli olduğu,ön hisse devir protokolünün iptali talebinin reddi gerektiği,hisse devir protokolünde mutabık kalınan 80.947-TL kira bedeli düşülerek ve takip tarihinden önce ödenen 15.000-TL ile takip tarihinden hemen sonra ödeme emri tebliğe çıkartılmadan önce ödenen 25.000-TL'nin yukarıda anlatıldığı şekilde mahsup edilerek davalı tarafça 319.294,84 -TL asıl alacak, 18.937,44-TL işlemiş faiz, 95,78-TL komisyon bedeli olmak üzere takip başlatması gerekirken 136.894,28-TL fazla miktarlı takip başlattığı gerekçesiyle davacının menfi tespit talebinin kısmen kabulüne, davacının İstanbul 1.
 İcra Dairesi'nin ...nolu icra dosyasından dolayı 94.705,16-TL ana para, 42.160,07-TL işlemiş faiz, 28,42-TL'de komisyon bedeli olmak üzere toplamda 136.894,28-TL borçlu olmadığının tespitine, fazla istemin ve kötüniyet tazminatı isteminin reddine karar verilmiştir.
 
@@ -48,6 +50,8 @@ Taraflar arasındaki protokolde davalının alacağı karşılığında davacıy
 
 ## İstanbul BAM 16. HD 2024/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999223600)
+
 İNCELEME Dairemizce İstanbul Asliye Ticaret Mahkemesi 14.ATM'nin 2009/419, 2011/519 Karar sayılı ilamı incelendiğinde; asıl davada davacının ... AŞ, davalıların ....ltd şti, ... olduğu; birleşen dosyada davacının ... AŞ, davalıların ... mirasçılar olduğu (...), dava konusunun itirazın iiptali istemine ilişkin olduğu, mahkemece asıl ve birleşen davadada itirazların kısmen iptaline, takibin150.000TL ipotek limiti ile sınırlı olmak üzere devamına, fazla istemin reddine, %40 icra inkar tazminatına hükmedilmesine" karar verilmiş olup kararın takibin tüm feriler dahil 150.000TL yi geçemeyeceği, takip tarihi itibarı ile 81.570,97USD 13.695TL ve sözleşmenin feshi ile muaccel hale gelmiş 1.396.428,88USD kira alacağı bulunduğu bilirkişi raporu ile anlaşıldığından açılan davanın kısmen kabulüne" şeklinde gerekçelendirildiği, asıl dava tarihinn 05.06.2009, birleşen dava tarihinin 20.05.2010 olduğu görülmüştür.
 İlk derece mahkemesinin kararı Yargıtay 11.HD'nin 2021/7582 Esas, 2023/2289 Karar sayılı 13.04.2023 tarihli ilamı ile; davalı ...'a usulüne uygun tebligat yapılmadığı gerekçesi ile adı geçen davalı yönünden bozulduğu, davalı ... ...Şti yönünden ise temyiz isteminin süreden reddine karar verildiği, bu davanın ise 11.05.2012'de açıldığı anlaşışmıştır. Menfi tespit istemine konu finansal kiralama sözleşmesi noterde düzenleme şeklinde hazırlanmış olup asıl borçluya atfen davacı şirketin adı ve altında şirket temsilcisi olarak ... ismi olduğu, davacı asilin isminin ise sözleşmede müteselsil kefil olarak yer aldığı, Ticaret Sicil kayıtlarına göre ...ve ...'ın şirketi münferiden temsile yetkili oldukları görülmektedir …
 
@@ -56,6 +60,8 @@ Taraflar arasındaki protokolde davalının alacağı karşılığında davacıy
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacılar vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009509000)
 
 İNCELEME İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasının incelenmesinde; davalı alacaklı ... A.Ş.nin davacı/borçlular .... Şti., ... ve ... aleyhine 02.12.2015 tarihinde kambiyo senetlerine mahsus yolla, 6 adet bonaya dayalı olarak, 96.018.00 TL. asıl alacak, 5.612.24 TL işlemiş faiz ve 421,71 TL. komisyon olmak üzere toplam 102.051, 95 TL. alacağın takip tarihinden itibaren asıl alacağa işleyecek yıllık %50 faizi ile birlikte tahsilini talep ettiği, ödeme emrinin borçlulara tebliği ile takibin kesinleştiği görülmektedir. İstanbul 10. Asliye Ticaret Mahkemesinin 2016/33 E. Sayılı dosyasının incelenmesinde davalının, davacılar aleyhine, Ankara ... Noterliğinin 25.09.2014 tarih ve ... yevmiye nolu evrakı üzerinden tanzim edilen 04.06.2015 tarih ve ... nolu Finansal kiralama Sözleşmesi ile kiralanan malların iadesini talep ve dava ettiği, 22.03.2017 tarih ve 2017/400 K. Sayılı kararı ile malların iadesine karar verildiği, 26.5.2016 tarihli ara kararı ile iade edilen mallar üzerinde tasarruf yetkisi verildiği ve kararın 6.6.2107 tarihinde kesinleştiği görülmektedir.
 Mali müşavir bilirkişi ...’dan alınan 02.08.2018 tarihli bilirkişi raporu ile davacı tarafın ticari defter ve belgelerin ibraz etmediği için incelemediği, bankalardan temin edilen ve davalı vekilince sunulan ödeme dekontları itibariyle davacılar tarafından davalıya 355.700.36 TL. ödeme yapıldığı tespit edilmiştir.Muhasebe ve finans uzmanı ...’ndan alınan 20.09.2018 tarihli bilirkişi raporu ile; davacı ile davalı arasında Ankara .... Noterliğinin 25.09.2014 tarih ve ... yevmiye nolu evrakı üzerinden 04.06.2015 tarih ve ... nolu Finansal kiralama Sözleşmesi akdedildiği, kira bedelini ödenmesi üzerine davalının Beşiktaş ...
@@ -66,6 +72,8 @@ Noterliğinin 10.11.2015 tarih ve ... yevmiye nolu evrak üzerinden keşide etti
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davalarda; taraf vekillerinin istinaf talebinin KISMEN KABULÜNE,2-İstanbul 1. Asliye Ticaret Mahkemesi'nin 11/03/2020 tarih, 2019/362 Esas - 2020/166 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010963000)
 
 …
 
@@ -79,6 +87,8 @@ KARAR: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 35. HD 2024/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002542300)
+
 İlk derece mahkemesince gerekli ve yeterli inceleme yapmaksızın, salt davalı beyanlarına istinaden kira ilişkisinden doğan alacak için dava konusu bonoların alındığı kararını verdiğini ancak müvekkilinin böyle bir senet imzalayıp vermediğini, açıkça imza itirazında bulunulan verilmediği söylenen senetlerin salt davalı beyanına dayanılarak kira ilişkisinden doğan alacak için alındığının kabul edilip, bonolardaki alacağın varlığı ve miktarının saptanmasının kira ilişkisinin irdelenmesine bağlı tutulmasının açılan davadaki iddiaları yok saydığını, görevsizlik kararı verilmesinin açıkça usule, yasaya ve hakkaniyete de aykırı olduğunu belirterek kararın kaldırılmasına karar verilmesini talep etmiştir. İstanbul ... İcra Müdürlüğünün ... Esas sayılı (eski esas ...) dosyasının incelenmesinde; davalı alacaklı tarafından ... Tic. Ltd. Şti., ... ve ...'ya karşı 18.600,00 USD asıl alacak, 69,56 USD işlemiş faiz, 160,15 USD komisyon olmak üzere 18.829,71 USD üzerinden takip başlatıldığı, takibe dayanak yapılan 29/07/2015 düzenleme, 27/10/2015 vade tarihli 18.600,00 USD bedelli bonoda davacının kefil olarak isim ve imzasının bulunduğu görülmüştür. İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı (eski esas ...) dosyasında 18.600,00 USD asıl alacak, 123,07 USD işlemiş faiz, 55,80 USD komisyon olmak üzere 18.778,87 USD üzerinden takip başlatıldığı, takibe dayanak yapılan 29/07/2015 düzenleme, 28/09/2015 vade tarihli 18.600,00 USD bedelli bonoda davacının kefil olarak isim ve imzasının bulunduğu görülmüştür.Dosyaya sunulan 01/06/2014 başlangıç tarihli 1 yıl süreli iş yeri kira sözleşmesinde kiracının dava dışı ... Tic. Ltd. Şti., kiraya verenlerin ..., ... olduğu, aylık kira bedelinin 18.600 USD olarak tespit edildiği, davacı ...'un kefil olarak isim ve imzasının yer aldığı anlaşılmıştır. Dava, Kira Alacağının Tahsili İçin Başlatılan İcra Takibinden Dolayı Borçlu Olmadığının Tespiti talepli bir davadır.Yasal dayanağı İİK'nun 72. maddesidir.
 
@@ -88,6 +98,8 @@ HMK 4/a maddesi gereğince "kiralanan taşınmazların İcra İflas Kanununa gö
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İlk derece mahkemesinin kararı usul ve yasaya uygun bulunduğundan, HMK'nın 353/1-b-1 maddesi gereğince davacının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2023/3358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976776000)
 
 K A R A R Dava, menfi tespit istemine ilişkindir. Sulh Hukuk mahkemesince, "...bononun kambiyo senedi vasfına haiz olduğu, senet metninde teminat senedi olduğuna dair ibare de bulunmadığı, kambiyo senetleri illetten mücerret senetler olup bu tür senetlerden kaynaklanan davalarda Asliye Ticaret Mahkemelerinin görevli olduğu,..." gerekçesiyle görevsizlik kararı verilmiştir. Asliye Ticaret mahkemesi ise, "...taraflar arasında kira alacağı haricinde bonoların verilme sebebini oluşturacak başkaca bir ticari ilişkinin olmadığı, takibin dayanağı olan bonoların kira alacağının teminatı olarak verildiği anlaşılmıştır. Yukarıdaki ilamlar ve kanun maddesine göre iş bu davaya bakmaya görevli mahkemenin sulh hukuk mahkemesi olduğu..." gerekçesiyle karşı görevsizlik kararı verilmiştir.
 HMK 4/1-a bendinde, "kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı icra ve iflas kanununa göre ilamsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda" Sulh Hukuk Mahkemelerinin görevli olduğu hükme bağlanmıştır.Somut olayda, davacı taraf, bononun teminat olarak kira sözleşmesi gereği verildiği ancak davalının maliki bulunmadığı yeri kiraladığının anlaşılması sonrasında geçersiz kira ilişkisine istinaden verilen bononun bedelsiz kaldığını iddia ederek işbu davayı açtığı, davalının ise bononun kira ilişkisi gereği değil, davacının işine para yatırdığından dolayı alındığı, kira ilişkisinin teminatının olmadığı savunulmuştur. Senedin verilme sebebinin inkar edildiğine ve takibe konu bono, 6102 sayılı Türk Ticaret Kanunu’nda unsurları ile birlikte düzenlendiğine göre, senedin teminat olarak verilip verilmediği, karşılıksız olup olmadığı meselesinin aynı Kanunun 4/1-a maddesi hükmü uyarınca asliye ticaret mahkemesinde çözümlenmesi gerekmektedir.
@@ -145,6 +157,8 @@ verilmesi hatalı olmuş olup, davacı vekilinin bu yöndeki istinaf talebinin k
 
 ## İstanbul BAM 16. HD 2023/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914588400)
+
 DELİLLER: Davalı alacaklı vekilinin İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasına ibraz ettiği, 25/04/2022 tarihli dilekçesinde; takipten sonra dosya borçlusu ... tarafından 19/07/2019 tarihinde 100.000 TL tutarında haricen ödeme yapıldığı, dosyaya bildirilmesinin atlandığı, borçlunun kiracısı ...'un daha önce doğrudan dosyaya ödediği kira bedellerinin icra müdürlüğü hesabından ödeme dönmesi nedeniyle, Nisan Ayı kira bedeli 3.000 TL 31/03/2022, Mart ayı kira bedeli 3.000 TL 07/03/2022 tarihinde doğrudan kendilerine ödenerek haricen tahsil edildiğini beyanla, toplam 106.000 TL'nın tahsil harcının belirlenmesini ve kapak hesabının yapılmasını talep ettiği anlaşılmıştır. Dosyada bulunan tahsilat makbuzundan borçlu davacı ... tarafından Karşıyaka ... İcra Müdürlüğü'nün hesabından İst. Anadolu İcra Müdürlüğü hesabına 194.174,92 TL ödeme yapıldığına dair 29/04/2022 tarihli tahsilat makbuzu düzenlendiği anlaşılmıştır.
 
 …
@@ -153,10 +167,14 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 
 ## İstanbul BAM 44. HD 2023/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914769000)
+
 Şti. olduğu, ikinci cirantasının davalılardan ... olduğu, son hamilin ise davalılardan ... olduğu, davalı keşideci ... ile davacı lehtar ... arasında temel ilişkide kira alacağına dayalı olarak çekin verildiği, mahkememizce alınan 30/10/2017 tarihli grafolog bilirkişi raporunda... Bankası Burhaniye şubesine ait, 13/06/2015 tarihli 90.200,00 TL lik çekte yapılan inceleme de çekte tahrifat yapılarak 10.200 TL lik çekin 90.200 TL şekline dönüştürüldüğü belirtilmiş olup, ayrıca dosya kapsamında bulunan taraflar arasındaki kira sözleşmesi incelendiğinde yıllık kira bedelinin 10.200 TL olarak belirlendiği de dikkate alınarak" gerekçesiyle, Davanın kısmen kabulüne kısmen reddine, davacının İstanbul ... İcra Müdürlüğünün ... esas sayılı icra dosyasında takibe dayanak 13/06/2015 keşide tarihli, ... Bankası Burhaniye şubesine ait, 0276290 sayılı çekten dolayı asıl alacak 89.000,00 TL yönünden 78.800,00 TL borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine, davacının kötüniyet tazminatı talebinin yasal koşulları oluşmadığından reddine karar verilmiştir. Davacı vekili 17/03/2020 tarihinde ilk derece mahkemesince verilen karar ilamını süresinde istinaf etmiştir. Davalı ... SAN. TİC.
 LTD. ŞTİ. vekili 08/04/2020 tarihinde ilk derece mahkemesince verilen istinaf başvurusuna cevap dilekçesi ile karar ilamını süresinde istinaf etmiştir. Davalı ... vekili 19/03/2020 tarihinde ilk derece mahkemesince verilen istinaf başvurusuna cevap dilekçesi ile karar ilamını süresinde istinaf etmiştir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; kıymetli evraktan kaynaklanan menfi tespit davasıdır. İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir.
 
 ## Ankara BAM 15. HD 2023/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871371300)
 
 Davacı vekili dava dilekçesinde özetle; özel bir eğitim kurumu olan ....
 
@@ -172,6 +190,8 @@ dilekçesinin davalıya tebliğ edilerek savunma hakkı tanınması gerektiğini
 Dava dışı .... Şti. ile davalı kiraya veren ... arasında 20.07.2017 başlangıç tarihli 15 yıl süreli özel okul niteliğinde kira sözleşmesi düzenlenmiştir. Davacı,... bu kira sözleşmesini müşterek müteselsil kefil sıfatı ile imzalamıştır. Davacı tarafından, kiralanan taşınmazın kira bedellerine teminat olarak verildiği iddia edilen senetlerin tahsilinin önlenmesi amacı ile menfi tespit davasının açıldığı ve taraflar arasındaki kira ilişkisine ait olduğu anlaşıldığından, kira sözleşmesinden kaynaklanan her türlü uyuşmazlıklarda 6100 Sayılı HMK.nun 4/1-a maddesine göre Sulh Hukuk Mahkemesi görevlidir. Görev dava şartı olup, yargılamanın her aşamasında mahkemece resen gözönüne alınması gerekir. Bu durumda görevli mahkeme Sulh Hukuk Mahkemesi olup, mahkemece yazılı şekilde görevsizlik kararı verilmesinde bir usulsüzlük bulunmadığından, yerel mahkeme kararı usul ve yasaya uygun bulunduğundan, bu nedenlerle davalı vekilinin istinaf kanun yolu başvuru isteminin esastan reddine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 15. HD 2023/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871417100)
 
 Mahkemece; 6100 Sayılı HMK'nın 114/1, 115/2, 6502 Sayılı Yasanın 83/2 maddeleri uyarınca göreve ilişkin dava şartı eksikliği nedeniyle davanın usulden reddine, Mahkemenin görevsizliğine, dosyanın karar kesinleştiğinde görevli Sulh Hukuk Mahkemesine gönderilmesine karar verilmiştir.
 

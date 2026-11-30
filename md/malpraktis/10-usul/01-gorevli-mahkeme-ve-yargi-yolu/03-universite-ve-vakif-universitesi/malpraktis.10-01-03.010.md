@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2020/5299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605199400)
+
 Davalılar davacının ameliyatı sonrasında dosyada mevcut kayıtlara göre ayağının üzerine basmamasına ilişkin eğitimleri yapılarak taburcu edildiğini, davacının düzenli olarak pansumanlara gelmediğini, 16.07.2010 tarihinde vidanın çıkarılması sırasında uyacağı kurallar ve kontrole gelmesi konusunda bilgilendirilmesine rağmen 6-7 aylık sürede kontrole gelmediğini, 2011 yılında tekrar geldiğinde ayağında artroz geliştiği ve kırığın kaynamadığının tespit edildiğini, hastaya ayak bileğinin sabitlenmesi gerektiğinin söylenerek operasyon önerildiğini, meydana gelen durumun bir komplikasyon olduğunu, ayağa baskı yapılmamasına ilişkin önerilere uyulmamasının bu riski artırdığını, davacının ameliyat sonrası bakım sürecini aksatması nedeniyle ihmalinden kaynaklandığını savunarak, davanın reddini dilemişlerdir.
 
 Mahkemece, bozmaya uyularak yapılan yargılama sonucu davanın reddine, karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
@@ -35,6 +37,8 @@ Bu durumda mahkemece, hastane tarafından gönderilen tedavi evraklarında davac
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560512100)
 
 Davacı, çocuğunun olmaması üzerine tüp bebek uygulamasına başladıklarını, bu nedenle davalı ... Sistem Özel Tıp Hizmetleri Merkezi A.Ş.'nin işletiminde bulunan tıp merkezine giderek rahim içi filminin çekilmesini istediğini, fakat merkezde çalışan diğer davalı doktorun filmi çekemediğini, tampon uygulandığını ve başkaca bir işlem yapamayacaklarını beyan ederek gönderdiklerini, uygulamadan hemen sonra kendisini kötü hissettiğini, başının döndüğünü ve acı içerisinde kaldığını, dışarı çıktıklarında aşırı kanama olduğunu fark ettiklerini, bunun üzerine ...
 
@@ -52,6 +56,8 @@ Bu durumda, davalıların hukuki konum ve sorumlulukları, dosyada mevcut delill
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/8383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564029100)
 
 Davacı vekili, davacılardan ...’in 07.02.2012 tarihinde yaptırmış olduğu ultrason neticesinde rahminde myom olduğunun tespit edildiğini, davalı doktorlar ... ve ... tarafından diğer davalı ... kuruluşunda gerçekleştirilen muayenesi neticesinde ameliyat olması gerektiği teşhisine ulaşılarak 07.03.2012 tarihinde bu iki davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası dinmeyen büyük acılar çekmesi sonucu başvurduğu davalı hastanede ameliyat sırasında vücudunun içinde gazlı bez unutulduğunun farkedildiğini ve diğer davalı doktor ...’ın da katılımı ile gerçekleşen ve davalı üç doktorun birlikte icra ettiği ikinci bir ameliyat geçirmek zorunda kaldığını, ikinci ameliyattan sonra da karın ağrısı şikayetinin sürdüğünü, yoğun bakıma alınmak zorunda kaldığını, üçüncü bir ameliyat daha geçirdiğini, taraflar arasındaki vekalet ilişkisi gereği davalıların bu yaşanılanlardan sorumlu olduğunu ileri sürerek; toplamda 490.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -71,6 +77,8 @@ SONUÇ:Yukarıda açıklanan nedenle hükmün davacılar yararına BOZULMASINA �
 
 ## Yargıtay 4. HD 2019/4087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538237400)
+
 Davacı vekili, davacının, geçirmiş olduğu trafik kazası sonucu her iki bacağınında kırıldığını ve davalı...Üniversitesinde tedavisinin yapıldığını, her iki bacağının da ameliyat edilerek platin takıldığını, davalı doktorun, yanlış ve hatalı tedavisi nedeniyle takılan platinlerin kırıldığını ve ikinci kez ameliyat olmak zorunda kaldığını, platinlerin kırılmasında doktorun kişisel kusurunun yanında diğer davalı CBI firmasınında sorumluluğunun bulunduğunu, davalı CBI firması tarafından satılan platinin gereken tıbbi kalite ve evsafta olmaması nedeniyle diğer davalılarla birlikte kusurunun bulunduğunu belirterek uğradığı maddi ve manevi zararın tazminini talep etmiştir.
 
 Davalılar, davanın reddini istemiştir.
@@ -87,6 +95,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda (1), (2) ve (3) numaralı bentlerde g�
 
 ## Yargıtay 4. HD 2019/3464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514942700)
+
 Davalı, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, Adli Tıp Kurumu 2. İhtisas Kurulu tarafından düzenlenen rapor, tanık beyanları, hastane kayıtları dikkate alınarak, davalı tarafından davacıya uygulanan tedavi ve uygulamaların tıp kurallarına uygun olduğu, davalının özen yükümlülüğüne uygun davrandığı, davacıya gerekli bilgilendirmelerin yapıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -98,6 +108,8 @@ Davaya konu edilen olayda;... Üniversitesi Hastanesinde doktor olarak görev ya
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 20/06/2019 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2019/1819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498189000)
 
 Davacılar, davalı doktorun hatalı tedavisi sonucu murislerinin vefat ettiğini, davalı doktorun taksirle ölüme neden olmak suçundan yargılanarak cezalandırıldığını beyan ederek maddi ve manevi zararlarının tazminini istemişlerdir.
 
@@ -112,6 +124,8 @@ Davaya konu edilen olayda ... Üniversitesi Hastanesinde doktor olan davalının
 SONUÇ Temyiz edilen kararın yukarıda açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/4377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355453900)
 
 Davacı,eşinin ... Hastanesinde bir süre lösemi tedavisi gördükten sonra davalı hastanede tedaviye devam edildiğini, davalının tedavi için yüksek miktarda paralar talep ettiğini, nakile hazırlık olarak davacının 44.027,62 TL ödeme yaptığını naklin yapılmasından sonra 19.577,00 TL'lik fatura kesildiğini, davacının donörün nakile hazırlanması masrafı olarak 17.000,00 TL daha ödeme yaptığını, 05/03/2010 tarihinde davalı hastanenin ... ile anlaşmasının sona erdiğini, davalının ...'dan 84.000,00 TL tahsil etmesine rağmen davacıdan da para tahsil ettiğini mükerrer tahsilat nedeniyle 63.600,00 TL'nin davalıdan tahsiline ve davalının kötü niyet tazminatı ile sorumlu tutulmasına karar verilmesini istemiştir.
 
@@ -128,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352860900)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -142,6 +158,8 @@ O halde Mahkemece, davacıya uygulanan operasyon ve tedaviler ile sonrasına ili
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/17383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329972100)
 
 Davacılar, murislerinin, kalın bağırsakda tümöral kitle tanısıyla davalı hastanede, davalı doktora ameliyat olduğunu, hastanın uzun süre iyileşemediğini, iyileşememesinin nedeninin hatalı ameliyat neticesinde ameliyatlı bağırsak bölgesinden karın boşluğuna sıvı sızıntısının tespit edilememesi ve zamanında gerekli takip ve müdahelenin yapılmamasından dolayı yaygın peritonit olduğunu, hastanın akabinde iki kez daha ameliyat geçirmek zorunda kaldığını, akabinde vefat ettiğini ileri sürerek, davacıların her biri için ayrı ayrı olmak üzere 25.000,00TL den toplam 50.000,00TL manevi tazminatın ve 2.500,00TL maddi tazminatın faizi ile birlikte tahsiline karar verilmesini istemişlerdir.
 
@@ -158,6 +176,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacıların sair temyiz itir
 
 ## Yargıtay 13. HD 2016/6478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219741900)
+
 Davacı, davalı Doç.
 
 …
@@ -172,6 +192,8 @@ Hal böyle olunca mahkemece Üniversite hastanelerinde görev yapan, dava konusu
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2015/12923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126441000)
 
 Davacı, davalı üniversite hastanesi bünyesinde çalışan davalı doktor tarafından belindeki rahatsızlık nedeniyle ameliyat edildiğini, ameliyat neticesinde doktor hatasından dolayı kısmi felç geçirdiğini belirterek davalılardan maddi ve manevi tazminat talep etmiştir.
 
@@ -188,6 +210,8 @@ Davaya konu edilen olayda, davacı, davalı üniversite hastanesinde çalışan 
 SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/6161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177729400)
 
 Davalı, 04.3.2011 tarihli ameliyatın başarılı geçtiğini, ameliyat sırasında ve sonrasında herhangi bir sıkıntı yaşanmadığını, komplikasyonu olmayan hastanın sağlıklı bir şekilde 08.03.2011'de taburcu olduğunu, bu durumun hasta dosyası içeriğiyle de sabit olduğunu, koter yanığının operasyondan sonra oluşabilecek bir yara olmadığını, yatmaya bağlı olarak oluşan ve sonrasında enfeksiyon kapan “bası yarası”ndan hastaneyi sorumlu tutmanın haksızlık olduğunu, davacının vücudunda bası yarası oluştuğunu ve iş bu yaranın enfeksiyon kaptığını savunarak, davanın reddini dilemiştir.
 
@@ -206,6 +230,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 13. HD 2014/29245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103336900)
+
 Davacılar, I.. G..'nün hamileliğini B.. H.. kadın doğum uzmanı Dr.S..
 
 …
@@ -221,6 +247,8 @@ Somut olayda mahkemece Adli Tıp Kurumunun doktorlara atfedilebilecek kusur bulu
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/22860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103069300)
 
 Davacı, davalı şirkete ait hastahanede diğer davalı Dr. S.. K.. tarafından prostat ameliyatı yapıldığını, ameliyattan bir süre sonra ağrı ve cinsel işlev bozukluğu gibi şikayetlerin oluştuğunu, davacının şikayetler üzerine dr.
 
@@ -239,6 +267,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 3. HD 2014/17157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294797400)
+
 Davalı-karşı davacı vekili cevap ve karşı dava dilekçesi ile; davacının, müvekkiline gelmeden önce Marmara Üniversitesinde başarısız bir operasyon geçirdiğini, müvekkilinin 04.02.2006 tarihinde davacıya göğüs ve burun ameliyatını yaptığını, ameliyat öncesi iyileşme sürecinin davacıya ayrıntılı olarak anlatılarak 6 ay ile 1 yıl içinde izlerin büyük oranda geçeceğinin belirtildiğini, 05.09.2006 tarihinde yapılan son kontrolde her iki operasyona ilişkin sonuçların mükemmel olduğunun gözlendiğini, davacının da bunu ifade ettiğini; ancak, memedeki olağan ameliyat izlerinin 6 ay ile 1 yıl arasında azalarak geçeceğinin bildirilmesine rağmen, davacının ısrarları üzerine artı bir iyileşme olması için 12.09.2006 tarihinde küçük basit bir operasyonun da başarı ile yapıldığını; davacının beyanlarının tamamen gerçek dışı olduğunu, davacının kendisinin de hemşire olduğunu, evinin uzaklığı, trafik vs gibi nedenlerle pansumanlarını kendisini yapabileceğini bildirdiğinden ısrarlara rağmen bazı pansumanlara gelmeyerek kendisinin yaptığını, davacının bugüne kadar 10.000 TL hekimlik ücretini ödemediğini, davanın reddi ile her türlü talep ve hakları saklı kalmak kaydı ile müvekkilinin hak etmiş olduğu
 10.000 TL hekimlik ücretinin, dava tarihinden itibaren yasal faizi ile birlikte davacı ve karşı davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -254,6 +284,8 @@ Somut olayda; davacının, göğsündeki simetri bozukluğunun giderilmesi amac�
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 4. HD 2014/13450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94881700)
 
 Davaya konu edilen olayda, Akdeniz Üniversitesi Tıp Fakültesi Hastanesinde doktor olan davalının, hatalı ameliyat yaparak davacının kolundan sakat kalmasına neden olduğu ileri sürülmüştür. Kamu görevlilerinin görevleri kapsamında yetkisini kullanırken kusurlu eylemleri nedeniyle oluşan zarardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen koşullara uygun olarak, idare aleyhine açılabileceğine göre, somut olayda karşı yana husumet tevcih edilmesi doğru değildir.
 

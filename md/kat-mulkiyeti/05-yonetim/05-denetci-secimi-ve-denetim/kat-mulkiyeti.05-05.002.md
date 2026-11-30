@@ -244,7 +244,7 @@ Tapu müdürlüğünden gönderilen yönetim planının 7. maddesine göre de no
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106390300)
 
-634 sayılı Kat Mülkiyeti Yasası’nın 41.maddesinde; kat maliklerinin denetim işini, kendi aralarından sayı ve arsa payı çoğunluğu ile seçecekleri bir denetçiye veya denetim kuruluna verebilecekleri öngörülmüştür. Denetçilerin kat malikleri arasından seçileceğine ilişkin Yasanın bu hükmü de nazara alınarak iptali istenen 26.01.2012 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan Cemil Gülhan'ın denetçi seçilmesine ilişkin kararın iptaline hükmedilmesi gerekirken, bu yöndeki istemin de reddi doğrultusunda karar verilmiş olması doğru görülmemiştir.
+634 sayılı Kat Mülkiyeti Yasası’nın 41.maddesinde; kat maliklerinin denetim işini, kendi aralarından sayı ve arsa payı çoğunluğu ile seçecekleri bir denetçiye veya denetim kuruluna verebilecekleri öngörülmüştür. Denetçilerin kat malikleri arasından seçileceğine ilişkin Yasanın bu hükmü de nazara alınarak iptali istenen 26.01.2012 tarihli kat malikleri kurulu kararındaki, kat maliki olmayan ...'ın denetçi seçilmesine ilişkin kararın iptaline hükmedilmesi gerekirken, bu yöndeki istemin de reddi doğrultusunda karar verilmiş olması doğru görülmemiştir.
 
 ## Yargıtay 18. HD 2014/4465 K.
 

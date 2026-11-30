@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 23. HD 2025/820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172843500)
+
 Davacı vekili; davalı ...'in, müvekkili hastane bünyesinde göz hastalıkları uzmanı olarak görev yapmakta olduğunu, davalı ... tarafından hasta ...'na 30.05.2014 tarihinde fakoemülsifikasyon ile katarakt cerrahisi uygulandığını, ameliyat sonucunda oluşan enfeksiyon nedeniyle görme yetisini kaybettiğinden bahisle hasta ... ve diğer davacılar tarafından maddi ve manevi tazminat istemiyle Ankara 4. Tüketici Mahkemesi nezdinde şirket aleyhine dava açıldığını, davacı şirket tarafından 05.05.2022 tarihinde toplam 282.685,84 TL icra dosyasına ödeme yapıldığını, dava konusu ödemenin, davalı doktor tarafından gerçekleştirilen tıbbi müdahale sonucunda uğranılan maddi ve manevi zararın tazmini amacıyla yapıldığından, davalı doktor ile doktorun zorunlu mali sorumluluk sigortasının bulunduğu ...
 
 …
@@ -38,6 +40,8 @@ HMK m. 353/1,a.3. gereğince, Ankara 2. Asliye Ticaret Mahkemesi'nin 2023/18E., 
 
 ## Ankara BAM 23. HD 2024/627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018359000)
+
 Davacı vekili Asliye Hukuk Mahkemesine sunduğu dava dilekçesinde; müvekkilinin 2008 yılında ikinci çocuğuna hamile kaldığını ve hamilelik süresince gerekli muayene ve takibin ... Hastanesinde kadın doğum uzmanı olan davalı ... tarafından yapıldığını, 30.11.2008 tarihinde ise sezaryenla doğumun gerçekleştiğini, davalı doktor tarafından doğum sırasında müvekkilinin sol yumurtalığında bulunan kistin temizlendiğinin söylendiğini, müvekkilinin taburcu edildikten sonra karnında şişlik ve ağrı şikayetlerinin başladığını, gitmiş olduğu muhtelif doktorlarca bu rahatsızlıkların sebebinin teşhis edilemediğini, ... Hastanesinde 03.11.2012 tarihinde yapılan ameliyatında vücudundan etrafı zarla çevrili havlu parçası çıkarıldığını, davalı aleyhine Kayseri 2.
 
 …
@@ -50,6 +54,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 
 ## İzmir BAM 11. HD 2024/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996235800)
+
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; İDM tarafından İstanbul 10.
 ASH 2010/225 E. sayılı dava dosyasının kesinleşip kesinleşmediği sorulup kesinleşen dosya kapsamında davalı ... tarafından ne kadar ödeme yapıldığına ilişin ödeme belgeleri dosyaya kazandırılıp, davacı sigortalıları dava dışı ... ... ve ...'in kaza tarihi veya tedavi sürecinde Türk vatandaşı olup olmadıkları ilgili yerlerden tespit edilip, ... ve davalı sigorta şirketi nezdinde bu kişilerin yurt dışındaki tedavisine ilişkin gerek sigortalıya gerek ise Alman Sigorta Kurumuna herhangi bir ödeme yapılıp yapılmadığının sorularak netleştirilmesini müteakip, davalıların tedavi giderlerinden kaynaklı sorumluluğuna ilişkin anılan ilke ve esaslar çerçevesinde rücuya konu alacak miktarının tespiti için dosyanın daha sönce görevlendirlen doktor bilirkişi ile birlikte sosyal güvenlik ve sigorta birlirkişinin oluşacak alanında uzman bilirkişi kuruluna tevdi ile davacı sigortalılarının tedavisine ilişkin davacı tarafından yapılan ödemeye konu tedaviler ile davacı sigortalılarının yaralanması arasında illiyet bağı bulunup bulunmadığı, davacı sigortalılarının mevcut yaralanmasına göre söz konusu tedavilerin yapılmasının gerekli olup olmadığı, söz konusu tedavilerin hangilerinin belgeli
 hangilerinin belgesiz olduğu, her bir gerekli tedavi yönünden ödeme tarihinin hangi tarih olduğu, Almaya ile Türkiye arasındaki anlaşma gereğince Alman Sigorta Kurumuna ödeme yapılmış ise bu ödemenin rücu alacağından mahsup edilip edilmeyeceğini, 2012/5 sayılı geneldenin uygulama yeri bulunup bulnmadığı ve davalı ... tarafından anılan dosya kapsamında yapılan ödemenin davalının poliçe limitini tüketip tüketmediği gösterir; ayrıntılı ve gerekçeli, denetime açık şekilde rapor alınarak, varsa rapora yönelik itirazlar da giderilip, oluşacak sonuca göre usuli kazanılmış haklar gözetilerek davalı varsa sigorta şirketinin sorumluluğunun tedavi giderleri poliçe teminat limiti ile sınırlı olduğu da belirtilemek sureti ile infaza elverişli şekilde karar verilmesi gerekirken, eksik araştırma ve incelemeyle yazılı biçimde karar verilmesi doğru görülmemiştir.
@@ -59,6 +65,8 @@ hangilerinin belgesiz olduğu, her bir gerekli tedavi yönünden ödeme tarihini
 İzmir 3.Asliye Ticaret Mahkemesinin 21.01.2021 tarih 2016/705 E. - 2021/42 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2023/885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953032500)
 
 Asliye Ticaret Mahkemesi'nin 2014/136 E. sayılı dosyasına konu itirazın iptali davasına konu alacaklarının dosyaya sundukları deliller incelenmeden tanzim edilen bilirkişi raporlarına dayanılarak usul ve yasaya aykırı şekilde reddedildiğini, bu davaya konu fatura alacağının cezai şart alacağı haricindeki kalemlerinin; karşı taraf personelinin sözleşmeye aykırı olarak müvekkili şirketçe karşılanmış olan masrafları, iş sağlığı ve güvenliği ekipmanlarında karşı tarafın eksik olması nedeni ile yapılan ekipman alım masrafları, sözleşme kapsamında sarf malzemelerinin karşı tarafa ait olmasına rağmen müvekkili şirket deposundan bu malzemeleri alan karşı tarafa kesilen sarf malzemesi bedelleri, karşı tarafın özensiz imalatı sonucu oluşan zarar bedellerinin karşı tarafa rücu edilmesi, karşı taraf personeline sağlanan ve fakat karşı taraf yükümlülüğünde olan ilaç ve sağlık harcamalarının rücusuna, KKTC sigorta kurumuna karşı taraf adına, karşı taraf çalışan personeline istinaden ödenen sigorta primlerinin sözleşme gereği rücusuna ilişkin olduğunu, sözleşme hükümlerine göre açıkça davacı/b.davalı tarafça karşılanması gereken bu masraflara ilişkin taleplerinin kabul görememesinin usul ve
 yasaya aykırı olduğunu, bu alacak kalemlerinden, Sözleşmenin 16 ve 11.10 maddesi gereği tahakkuk ettirilen 21.178,11-TL +KDV ile sözleşmenin 11.6 maddesi gereği tahakkuk ettirilen 1.471,69-TL+KDV'lik alacak taleplerinin varlığı veya yokluğu hususunda bilirkişi raporlarında hiçbir inceleme yapılmadığı gibi kararda da bu hususta hiçbir değerlendirme bulunmadığını, sözleşme hükümleri kapsamında, davaya dayanak faturada ... no.lu kesinti icmali 21.178,11-TL ile ... no.lu kesinti icmali 1.471,69-TL kalemler 11 ayrı gruba bölünerek liste ve ekindeki dayanak tutanak, belgeler ve fotoğraflar ile delillendirilmiş şekilde mahkemenin dikkatine sunulduğunu, ilgili tabloda belirtildiği üzere ve sözleşmenin anılan maddeleri gereği, İşçi Sağlığı ve Güvenliği Teçhizatı, İlaç, Uçak Bileti, konaklama, internet, telefon, sözleşme gereği davalı şirkete ait olan malzemeler, sarf malzemeleri, müvekkiline iade edilmeyen iş güvenliği malzemeleri vb. masraflar müvekkili şirket tarafından karşılanmak suretiyle, karşılıkları davalı şirkete, davaya dayanak fatura ile tahakkuk ettirildiğini, ilgili icmallerin ekindeki faturalar ile bu rücû kalemleri ispatlanmış olup bu belgelerin dosyaya sunulduğunu, bunların
@@ -70,6 +78,8 @@ bilirkişilerin raporda belirttikleri gibi bu hususta tek yazışmanın bu e-pos
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurularının KABULÜNE, 2-İstanbul 18. Asliye Ticaret Mahkemesi'nin 27/03/2023 tarih, 2014/877 Esas, 2023/217 Karar sayılı kararının KALDIRILMASINA …
 
 ## Antalya BAM 4. HD 2022/1939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839337300)
 
 Davacı vekili dava dilekçesinde özetle; ... Hastanesi acil servisinde görevli davalı doktorun eksik ve kusurlu tedavisi nedeniyle Antalya 1. İdare Mahkemesinin 23/03/2016 gün ve .... esas, .... sayılı kararı üzerine hasta .... ile anne ve babasına 17/05/2016 tarihinde 58.348,02 TL tazminat ve yargılama giderleri ödendiği, davalı ....
 
@@ -90,6 +100,8 @@ Yukarıda açıklanan yasal düzenleme 27/05/2022 tarihli Resmi Gazete'de yayın
 Antalya 2. Asliye Ticaret Mahkemesi'nin .... Esas - ...Karar sayılı, 01/04/2021 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-4) bendi gereğince kararın davalı .... Sigorta A.Ş. yararına ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2022/840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846190100)
 
 Davalı ... vekili asıl dava dosyasına sunmuş olduğu cevap dilekçesinde özetle; dava dışı ....'ın 04/08/2014 – 04/08/2015 tarihleri arasında Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı olduğunu, dava dışı sigortalının tıbbın gerektirdiği azami beceriyi gösterdiğini ve yapılabilecek en iyi tedaviyi yaptığını, aksini davacının kanıtlaması gerektiğini, davacı tarafın tazminat taleplerinin dayanaksız ve fahiş olduğunu, tazminat hakkının doğabilmesi için hukuka aykırı eylem, bu eylem sonucu ortaya çıkmış zarar, illiyet bağı ve kusur unsurlarının bir arada bulunması gerektiğini, manevi tazminat talebinin zenginleşme aracı olarak kullanılmaması gerektiğini belirterek davanın reddini istemiştir.
 

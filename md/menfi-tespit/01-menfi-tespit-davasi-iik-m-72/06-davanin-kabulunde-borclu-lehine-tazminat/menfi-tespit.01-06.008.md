@@ -85,6 +85,8 @@ Dairemizin işbu, tarafların istinaf başvurularının HMK'nın 353/1-b.1.madde
 
 ## Adana BAM 9. HD 2026/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207593900)
+
 Davalı vekili cevap dilekçesinde özetle, müvekkilinin "Alacağın Devri Sözleşmesi" ile .... İcra Müdürlüğü'nün ...
 
 …
@@ -131,6 +133,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 3. HD 2026/880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202967600)
+
 Davalı vekili cevap dilekçesinde özetle; 20/03/2023 tarihinde davacı borçluya ait mahalde davalı kurum kaçak ekipleri tarafından yapılan kontrollerde dağıtım sistemine müdahale ederek ayrı bir hat çekmek suretiyle sayaçtan geçirilmeksizin kaçak elektrik kullanıldığını tespit edildiğini, borçlu yan adına ... seri nolu kaçak elektrik tutanağı tanzim edildiğini, tesbit ve tahakkukta hata bulunmadığını beyanla, haksız ve mesnetsiz davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -142,6 +146,8 @@ Yerel Mahkeme, icra inkar ve kötü niyet tazminatına ilişkin istemlerimizi " 
 Tesbit edilen bu hususlar yeniden yargılama gerektirdiğinden, eçıklanan nedenlerle; tarafların istinaf başvurusunun kabulü ile kararın HMK 353/1-a-6 maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 3. HD 2026/816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202988800)
 
 Davacı vekili dava dilekçesinde özetle; ... hizmet/tüketim hesap numaralı abonelikle ilgili (eski dönemde ... hizmet/tüketim numaralı) kaçak elektrik kullanımından doğduğu iddia edilen alacak hakkında borçlu olmadıklarının tespiti ile yine bu kaçak elektrik kullanımından doğduğu iddia edilen alacakla ilgili gerçekleştirilen İstanbul Anadolu 10. İcra Müdürlüğü'nün ... E.
 

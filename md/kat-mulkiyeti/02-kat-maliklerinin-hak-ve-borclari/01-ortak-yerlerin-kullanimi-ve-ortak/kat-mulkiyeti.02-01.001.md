@@ -183,7 +183,7 @@ Ana taşınmazın ortak yerlerine yapılan müdahalenin önlenmesi ve onaylı mi
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143138900)
 
-Sitesi Yönetimi adına avukata vekâlet veren Hayri Yılmaz, İlhami Kiki’nin aynı zamanda kat maliki olduğundan dava açılması için özel yetkilendirmeye ihtiyaç bulunmadığı, yönetim planında da ayrıksı bir düzenleme bulunmadığı anlaşılmakla, davanın kabulü ile 3 nolu blok içindeki ortak yere vaki haksız müdahalenin men’i ile projeye aykırılığın giderilerek ortak yerin eski hale iadesi yönünde verilen İlk Derece Mahkemesi kararında isabetsizlik görülmediği, ilk derece mahkemesince delillerin takdirinde usul ve kanuna aykırılık görülmediğinden; davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Sitesi Yönetimi adına avukata vekâlet veren ..., ...’nin aynı zamanda kat maliki olduğundan dava açılması için özel yetkilendirmeye ihtiyaç bulunmadığı, yönetim planında da ayrıksı bir düzenleme bulunmadığı anlaşılmakla, davanın kabulü ile 3 nolu blok içindeki ortak yere vaki haksız müdahalenin men’i ile projeye aykırılığın giderilerek ortak yerin eski hale iadesi yönünde verilen İlk Derece Mahkemesi kararında isabetsizlik görülmediği, ilk derece mahkemesince delillerin takdirinde usul ve kanuna aykırılık görülmediğinden; davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## Yargıtay 5. HD 2025/1095 K.
 

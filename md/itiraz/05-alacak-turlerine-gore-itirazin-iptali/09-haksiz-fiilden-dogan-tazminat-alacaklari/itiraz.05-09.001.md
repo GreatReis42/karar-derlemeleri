@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/1001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638312000)
+
 Davacı vekili 12.11.2013 harç tarihli dava dilekçesinde; Kars 2. İcra Dairesinin 2012/1146 E. sayılı dosyasında yapılan icra takibinde davalının 04.11.2012 tarihli itiraz dilekçesi ile borca ve ferilerine itiraz etmesi üzerine takibin durduğunu, yapılan itirazda herhangi bir neden belirtilmediği gibi itirazın da haklı bir yanı bulunmadığını ileri sürerek takibe vaki itirazın iptaline, takibin devamına, davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
 …
@@ -37,6 +39,8 @@ Hukuk genel kurulunda yapılan görüşmeler sırasında, somut olayda hasar tal
 verilmesi gerektiği yönünde görüşler ileri sürülmüş ise de; bu görüşler yukarıda açıklanan nedenlerle Kurul çoğunluğunca benimsenmemiştir.
 
 ## Yargıtay HGK 2015/1745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115304300)
 
 Davalılar vekili, davanın reddi gerektiğini savunmuştur.
 
@@ -184,6 +188,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2026/2137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201729500)
+
 Davacı vekili dava dilekçesinde; 11.09.2011 tarihinde, davacı ... şirketine Zorunlu Mali Sorumluluk Sigortası ile sigortalı olan aracın sürücü ... idaresindeyken yapmış olduğu kaza sonucu dava dışı ...'nın yaralandığını ve davacı ... tarafından yaralanana 134.937,00 TL ödeme yapıldığını, kaza sırasında sigortalı aracın istiap haddinin üzerinde yolcu taşıması nedeni ile meydana gelen kazanın oluşunda sürücünün %100 kusurlu olduğunu, Karayolu Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4.ç.maddesi gereğince ödenen bedelin sigortalıya rücu hakkı bulunduğundan, davalı hakkında Ankara 7. İcra Müdürlüğü'nün 2018/2837 sayılı dosyasında yapılan takibe haksız olarak itiraz edilmesi nedeni ile itirazın iptali ile %20 icra inkar tazminatına karar verilmesini istemiştir.
 
 …
@@ -217,6 +223,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 4. HD 2026/1301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206407600)
+
 Davacı vekili dava dilekçesinde; Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi bulunmayan, davalılardan ...'ın işleten ve diğer davalı ...'nın sürücüsü olduğu aracın karıştığı trafik kazası sonucu araçta yolcu olan ...'ın yaralandığını, davacı müvekkili tarafından dava konusu kazada yaralanan ...'a % 23 maluliyet oranı ve davalı sürücünün 2/8 kusur oranı esas alınarak 03.04.2013 tarihinde 25.618,00 TL ödeme yapıldığını, yapılan ödemenin rücuen tahsili için sürücü davalı ... ile araç maliki ... hakkında icra takibi başlatıldığını, fakat davalılar tarafından takibe itiraz edilmesi üzerine takibin durdurulmasına karar verildiğini belirterek davalıların haksız itirazının iptali ile davalılar hakkında %20 icra inkar tazminatına hükmedilmesini istemiştir.
 
 …
@@ -234,6 +242,8 @@ Kabule göre de; alacak likit olmayıp yargılamayı gerektirdiğinden davacın�
 Davalı ... vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2026/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204310600)
 
 …
 

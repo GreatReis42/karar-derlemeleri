@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2024/2153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059468000)
+
 Eş söyleyişle, kaçak elektrik tutanağı, aksi sabit oluncaya kadar geçerli belgelerden değildir ( Y.3.HD 2021/4894 E., 2021/10580 K.; 2022/8164 E-2023/954 sayılı ilamları da aynı yöndedir.). Davacının istinaf dilekçesinde atıf yaptığı Yargıtay 3.
 Hukuk Dairesi'nin 25.03.2024 tarih ve 2024/83 Esas, 2024/1218 Karar sayılı ilamında gerekçeleri belirtilmek suretiyle kaçak elek- trik tutanaklarının aksi sabit oluncaya dek geçerli belgelerden olmadığı, kaçak elektrik enerjisi tüketi- minin tespit edilmesinde, ilgili tüzel kişinin tespitini doğru bulgu ve belgelere dayandırması ve tüketici haklarının ihlal edilmemesinin esas olduğu, ispat yükünün kaçak elektrik kullandığı yönündeki tespite dayanarak davaya konu bedeli talep eden şirkete ait olduğu, kaçak elektrik kullanımının çeşitli yöntemlerle yapılabilmesi nedeniyle tespit işlemleri için farklı usuller ve buna bağlı olarak yapılacak çeşitli işlemler öngörüldüğünden her uyuşmazlıkta somut olayın özellikleri ile bildirilen delillerin ayrı ayrı değerlendirilmesi gerektiği, kaçak elektrik kullandığı tespiti üzerine ilgili mevzuat uyarınca tahakkuk ettirilen faturalar nedeniyle yapılan ihtiyati haciz başvurularında; somut olayın özellikleri ile bildirilen delillerden, alacağın ve 2004 sayılı Kanun’un 257 ve devamı maddelerinde öngörülen ihtiyati haciz koşullarının varlığı kanaatine varan mahkemenin, ölçülülük ilkesine uygun düşecek şekilde ihtiyati haciz kararı verebileceğini
 belirtmiştir. Yukarıda belirtilmiş olduğu üzere, haksız fiile dayalı davalarda alacağın haksız fiil tarihinde muaccel olacağından, koşulların bulunması halinde "ölçülülük ilkesi" de nazara alınarak talep edilen alacağın tamamı üzerine olmasa da, bir miktar alacak için ihtiyati haciz kararı verile- bileceği tartışmasızdır. Somut uyuşmazlıkta birleşen dosya davacısı elektrik dağıtım şirketi olan ... alacağını yaklaşık ispat noktasında ;kaçak tespit tutanaklarına,bu tutanağa dayanarak yaptığı tahakkuk ve faturalara ,video görüntülerine dayanmaktadır.
@@ -30,6 +32,8 @@ Alacağın dayanağını oluşturan ... nolu 25.10.2023 tarihli tutanağın ... 
 Birleşen dosya davacısı tarafından sunulan kaçak tespit tutanakları ve buna dayalı tutanak ve faturaların, uzman görüşünün ve bilirkişi raporunun takdiri delil niteliğinde olduğu, gerek kaçak kullanım türü ve yerinin niteliği, süresi , hesaplamada esas alınacak diğer unsurların ispat yükünün davacı üzerinde olduğu noktasında duraksama yoktur. İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahke- menin ''alacağın varlığı hakkında kanaat edinmiş olması'' yeterli olduğu hususu yukarıda açıklanmıştır. Takibe konu alacağın varlığı ve miktarının yargılama aşamasında sunulan deliller ve bilirkişi rapo- ruyla belirleneceği tartışmasız olup gelinen aşamada yaklaşık ispat sağlanmamıştır. Yargılamanın bulunduğu aşama itibariyle İİK 257. vd maddeleri gereği ihtiyati haciz şartlarının oluşmadığı gözetildiğinde talebin reddine karar verilmesi isabetlidir.
 
 ## Adana BAM 9. HD 2024/2005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097439500)
 
 Davalı ... Ticaret Sicil Müdürlüğü vekili, ihyası istenen ilgili Tasfiye Halinde ...
 
@@ -50,6 +54,8 @@ Somut olayda, davanın, ek tasfiyeye ilişkin TTK'nun 547. maddesi kapsamında a
 
 ## İstanbul BAM 12. HD 2024/1981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140283500)
+
 Tutulan tutanakta taşıyıcının veya adamlarının imza veya onayını taşımadığından tutanak davalıyı bağlamamakta ise de 24/07/2015 tarihinde e-mail atılarak davalının konudan bilgilendirildiği görülmekte olup TTKnın 889.maddesine göre teslimden sonra yapılan bildirimin yazılı olmasının şart olduğu, bildirimin, telekomünikasyon araçları yardımıyla da yapılabileceği hüküm altına alınmasına göre gönderilen e-mailin hasar bildirimi olarak değerlendirilmesi gerektiği ve yasal süresi içinde yapıldığı, davacıya ait koli bantları sökülmek sureti ile kargonun açıldığı ve sonra şeffaf bantla yapıştırıldığının sunulan fotoğraflardan görülebildiği , gerçekleştirilen taşımanın pervasızca davranış kusuruna yol açacağı ve taşıyıcının sınırlı sorumluluk hükümlerinden yararlanamayacağı gözetildiğinde Davalı vekilinin bu gönderiye ilişkin istinaf sebebi de yerinde görülmemiştir.Davalı tarafından davacı tarafın cari hesap borcuna ilişkin olarak açtığı Bakırköy 4 ATM nce verilen davanın kabulüne ilişkin karar Dairemizin 2018/190 esas-1347 karar sayılı kararı ile "Bu durumda ilk derece mahkemesince, iş bu davaya konu icra takibinin cari hesaba ilişkin olduğu, davalı tarafın hem iş bu davada savunmasına
 konu ettiği hem de kendi başlattığı icra takibine ve itirazın iptali davasına konu ettiği faturalarının taraflar arasındaki cari hesap borç-alacak tutarının tespitinde dikkate alınacağı gözetilerek, iş bu davadaki davacı cari hesap alacağının tespiti için, İstanbul 18.ATM ’nin 2016/1082 Esas sayılı dosyası bekletici mesele yapılarak sonucuna göre bir karar verilmesi gerektiğinden kaldırılmıştır.Elde ki bu davada; Davacı taraf takibe konu alacak yönünden Bakırköy 4.
 
@@ -61,6 +67,8 @@ Nolu 38 adet ... güneş gözlükleri konu alan 2 adet, toplam bedeli olan 17.32
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 18. Asliye Ticaret Mahkemesi'nin 2016/1082 Esas - 2020/57 Karar sayılı 28/01/2020 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davanın reddine …
 
 ## İstanbul BAM 13. HD 2024/1979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103352500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/04/2022 tarih ve 2021/393 Esas - 2022/271 Karar sayılı kararında;
 "Yasal dayanakları ortaya konularak yapılan bu açıklamalardan sonra somut olaya gelindiğinde; taraflar arasında ticari ilişki bulunduğu, dava konusu takibe ilişkin borç bakiyesi bulunduğu ve bu anlamda cari hesap borç ilişkisinin oluştuğu, davacının bu cari hesap alacağının tahsili istemiyle icra dosyasında takip yaptığı, davalının yasal süresi içerisinde yaptığı itiraz üzerine takibin durmasına karar verildiği, dava konusu faturaların davacı defterlerine kayıtlı olduğu, davalı defterlerinin incelenmesinde davacıya borçlu olmadığının görüldüğü, ticari defterler arasındaki farkın tarafların birbirine karşı keşide ettiği faturaların birbirleri defterlerinde yer almamasından kaynaklandığı, BA/BS formlarının mali bilirkişi tarafından incelenmesinde dava konusu faturaların içerisinde olup olmadığının anlaşılamadığı, bu halde dava konusu olan faturaların davalıya tebliğ edildiği ve fatura muhteviyatının davalıya teslim edildiğinin ispat yükünün yukarıda ayrıntılı açıklandığı üzere davacıda olduğu, davacının dava konusu malı teslim ettiğini ispatlaması gerektiği, dosya kapsamında malı teslim ettiğini ispatlayamadığı, mahkememizce davacının dava dilekçesinde açıkça yemin deliline dayanması
@@ -82,6 +90,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## Bursa BAM 7. HD 2024/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218756500)
+
 Davalı vekili cevap dilekçesinde, davacı 13.05.... tarihli sözleşmeden doğan yükümlülüklerini yerine getirmediğinden ... .... Noterliği'nin ... tarih ... yevmiye nolu ihtarnamesi ile eksikliklerin giderilmesinin ihtar edildiğini, ihtarın gereği yerine getirilmediğinden ... ....
 
 …
@@ -100,6 +110,8 @@ Dava konusu alacak eser sözleşmesinden kaynaklanın alacağın yargılama sonu
 
 ## İstanbul BAM 14. HD 2024/1899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104370100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde Dava; davacı borçlunun ... (Eski ...) ve ...
 
 …
@@ -114,6 +126,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvuru n
 
 ## İstanbul BAM 13. HD 2024/1896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093346000)
+
 Buna göre, likit bir alacaktan söz edilebilmesi için, ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi veya bilinmesinin gerekmekte olması; böylece, borçlunun borç tutarını tahkik ve tayin etmesinin mümkün bulunması; başka bir ifadeyle, borçlunun yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda olması gerekir. Gerek borç ve gerekse borçlu bakımından, bu koşullar mevcut ise, ortada likit bir alacak bulunduğu kabul edilmelidir.” şeklinde açıklamıştır. Bir alacağın likit olup olmadığı hususu değerlendirilirken her uyuşmazlık kendi koşullarında değerlendirilecek, alacağın miktarının belli ve sabit ya da borçlu tarafından bilinebilir olduğu durumlarda söz konusu alacağın likit olduğu kabul edilecektir. Yargıtayın yerleşik kararlarına göre fatura alacakları likit niteliktedir. Yargıtay 19. Hukuk Dairesi’nin 2006/7446 E. ve 2007/741 K. Numaralı kararına göre;
 “Uyuşmazlık, davacının davalıya faturayla sattığı mal bedelinden kaynaklanan alacağın tahsili istemiyle girişilen icra takibine vaki itirazın iptali istemine ilişkin olup, borcun miktarı belirlenebilir (likit, hesap edilebilir) olduğundan, dava dilekçesinde icra inkar tazminatı isteyen davacı yararına İİK.nun 67/2 nci maddesi uyarınca tazminata hükmedilmesi gerekirken yazılı gerekçe ile bu istemin reddi doğru görülmemiştir.” denilerek fatura alacağının likit niteliği belirtilmiştir.
 
@@ -122,6 +136,8 @@ Buna göre, likit bir alacaktan söz edilebilmesi için, ya alacağın gerçek m
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100426600)
 
 TTK'nın 21/2. maddesi uyarınca tebliğe rağmen faturayı süresinde itiraz ve iade etmeyerek, ticari defterlerine borç kaydeden tacir, fatura münderecatını aynen kabul etmiş ve faturayı gönderen taraf, faturaya dayalı bu alacağının varlığını (HMK m. 222) uyarınca ispatlamış olur.
 Bu durumda ispat külfeti davacı tarafta olup tüm bu değerlendirmeler ışığında, ibraz edilen fatura içeriği malların davalıya teslim edildiği ve davalıdan alacaklı olduğunun davacı tarafça kanıtlanması gerekmektedir.6100 Sayılı HMK.' nın 222 maddesi uyarınca kanuna uygun olarak veya olmayarak tutulmuş olan ticari defterlerin münderecatı, sahibi ve halefleri aleyhine delil sayıldığı, davalının 2018 dönemine ait BA formu ile 2 adet KDV hariç toplam 46.575,00 TL. miktarlı faturayı vergi dairesine beyan ettiği, İcra takibine ve davaya konu 2 adet faturanın davalının ticari defterlerinde kayıtlı olduğu, davalı tarafın TTK'nın 21/2. maddesinde yazılı 8 günlük yasal süre içerisinde faturaya itiraz edip iade ettiğini iddia etmediği gibi bu yönde dosya kapsamında delil olmadığı, davalının BA formu ile vergi dairesine bildirdiği ve ticari defterlerinde kayıtlı 2 adet faturanın ve içeriği malların davalıya teslim edildiğinin kabulü gerekir. Davacının faturaya dayalı alacağın varlığını HMK'nın 222. maddesi uyarınca kanıtlamış olduğu, bu tesbitler doğrultusunda davacının davalıya mal teslim ettiğini ve davalıdan alacaklı olduğunu ispat etmiştir.
@@ -134,6 +150,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;A-Davalının istinaf başvurusunun us
 
 ## İstanbul BAM 12. HD 2024/1861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097312200)
+
 …
 
 : Dava; ticari satımdan kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptaline ilişkindir. 6102 sayılı TTK'nın 21/2. maddeye göre faturaya itiraz edilmediğinde içeriği kesinleşir ise de, akdi ilişkinin yazılı delillerle ispatı gerekir. Fatura ticari defterlere kayıt edilmiş ise artık faturanın delil olmasıyla ilgili bu maddeye değil ticari defterlerin delil olmasıyla ilgili HMK'nın 222. maddeye bakmak gerekir. Bu nedenle ticari defterlere kaydedilmiş fatura akdi ilişkinin varlığını da kanıtlar.
@@ -143,6 +161,8 @@ olmadığından davacı vekilinin istinaf başvurusunun esastan reddine karar ve
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093584900)
 
 Davalı faturalara itiraz ettiğine ilişkin bir belge sunmadığı gibi süresinden sonra haklı bir neden göstermeden düzenlediği iade faturaları nedeniyle davacının alacağı bakımından aleyhe bir sonuç doğurması mümkün değildir.İade faturalarının davacının defterlerinde kayıtlı olmadığı bilirkişi raporunda yazılıdır.Dayanağı olmayan iade faturaları kadar bilirkişi raporunda 51.428,23-TL borç miktarı hesabı incelenen taraf ticari defterleri kapsamında doğru olduğu halde, ilk derece mahkemesince 14.116,30-TL lik faturada maddi hata yapıldığı gerekçesiyle 61. 428,23-TL alacak bulunduğunu kabulü doğru olmamıştır. Davacının faturası 14.116,30-TL ise de bu fatura için 4.116,30-TL iade faturası ile borç hesabı kapatılmıştır. Davacı vekili bilirkişi raporuna itiraz etmemiş, rapor gibi karar verilmesini talep etmiştir. Bilirkişi raporunda TTK'nın 1530 maddesi uyarınca faiz hesaplaması yapmış, mahkemece de taleple bağlı kalınarak işlemiş faiz bakımından itirazın iptaline karar verilmiştir. Taraflar arasındaki ilişki taşıma sözleşmesi olup TTK'nın 1530. maddesi mal tedariki sözleşmelerinde uygulanır.
 İşlemiş faiz talebi için TBK'nın 117. maddesi uyarınca davacı borçluya bir temerrüt ihtarı tebliği veya borcun ifa tarihinin bir sözleşme hükmüyle tayin edilmiş olması gerekir. Ancak davacıya keşide edilmiş bir ihtar bulunmadığı gibi, bu hususta akdedilen bir sözleşme de olmadığından takip tarihinden önceki dönem için işlemiş faiz talep hakkı bulunmadığından bu kalem isteğin reddine karar verilmek gerekirken işlemiş faiz bakımından itirazın iptaline karar verilmesi doğru olmamıştır. Temerrüde ilişkin istinaf nedeni yerindedir. İcra takibine konu edilen faturalar temmuz, ağustos 2023 tarihlerine ait olup icra takibi 05.10.2023 tarihinde başlatılmıştır. Taşıma sözleşmesinden doğan alacaklar TTK'nın 930(1)maddesi uyarınca 1 yıllık zamanaşımına tabi olup süresinde icra takibi başlatıldığından davalı vekilinin zamanaşımına yönelik istinaf nedeni yerinde olmayıp, icra takibinde reeskont avans faizi talep edildiğinden asıl alacağa avans faizi işletilmesi yerindedir.

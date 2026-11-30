@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/7783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942443700)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ...Orman Ürünleri Madencilik Ltd. Şti. isimli şirkette 15.10.2014 tarihli genel kurul kararı ile şirket müdürü olarak görev aldığını, 10.11.2014 tarihli genel kurul kararı ile şirket müdürlüğü görevinin son bulduğunu, aynı tarihte iş yerinden de çıkışının verildiğini, şirket müdürlüğünün sona erdiğine dair kararın Ticaret siciline gönderilmediğini bu nedenle sorumlu tutulduğunu öğrendiğini, yapılan işlemin hukuka aykırı olduğunu belirterek SGK ... İl Müdürlüğünce 2014 Ekim- 2016 Mart ayına ilişkin prim borçlarından dolayı 2015/19886, 19887, 19888, 2016/13140, 2016/13141, 2016/13142 sayılı ödeme emirlerinin iptaline ve bu döneme ilişkin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ ve 10 ucnu ay borçlarına denk gelmesi nedeniyle bunun infazda gözetilebilece�
 B-Davacının davalı kurum tarafından gönderilen 2015/19886, 2015/19887, 2015/19888 sayılı takipler nedeni ile 2014 yılı 9 ve 10 uncu aylar hariç olmak üzere davalı kuruma borçlu olmadığının tespitine, fazlaya ilişkin istemin reddine, ” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968957400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -59,6 +63,8 @@ Re'sen öngörülen gerekçe ile İlk Derece Mahkemesi kararının hüküm fıkr
 
 ## Yargıtay 11. HD 2023/5311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966250900)
+
 Davacılar vekili dava dilekçesinde; davacı şirket ile davalı ... şirketi arasında üç adet makinenin kiralanması konusunda finansal kiralama sözleşmesi imzalandığını, davacı gerçek kişinin sözleşmeye kefil olduğunu ve bu sözleşmeden kaynaklanan doğmuş ve doğacak alacakların teminatı olmak üzere davalı şirket lehine davacı şahsın pay sahibi olduğu parsel üzerinde ipotek tesis edildiğini, ancak sözleşme konusu makinelerin vaat edilen sürede teslim edilmediğini, teslim edildikten sonra da çalışmadığını, davalı şirketin hiçbir suretle destek hizmeti vermediğini, bu nedenle sözleşmeye dayalı alınan bonolardan dolayı başlatılan kambiyo senedine özgü takip ve ipoteğin paraya çevrilmesi yoluyla takipten dolayı borçlu olmadıklarının tespitini, ipoteğin fekkini, davalının ipotek bedelinin %20’sinden aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -77,6 +83,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/1128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766143400)
+
 Davacı vekili, müvekkilinin aleyhine, davalı banka tarafından yapılan İzmir 18. İcra Müdürlüğünün 2014/15491 Esas, 2014/15492 Esas; İzmir 2. İcra Müdürlüğünün 2014/14576 Esas sayılı dosyaları veya başka bir sebeple davalı bankaya borçlu olmadığını, icra dosyalarında davacı yönünden borç sebebi olarak dava dışı 3.kişi ... lehine verildiği iddia edilen kefalete dayanıldığını, müvekkilinin dava dışı 3.kişi ... lehine 2012 yılında tüketici kredisine istinaden kefil olduğunu, kredinin asıl borçlu ... tarafından ödenerek tamamen kapatıldığını, müvekkilinin 2012 yılından sonra başkaca bir borç için kefil olmadığını, davalının alacak iddiasında haksız ve kötü niyetli olduğunu ileri sürerek takip dosyalarında belirtilen toplam 33.288.- TL nedeniyle borçlu olmadığının tespitine ve kötü niyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının kefaletinin müvekkil banka ile akdedilen 27/02/2012 tarihli kefaletnamede bu genel kredi sözleşmesine bağlı ek sözleşmeler kapsamında kredi kullanılması halinde, nakdi veya gayrinakdi kredilerden kaynaklanan doğmuş ve doğacak tüm borçların 20.000.- TL’sine kadar müştereken ve müteselsilen kefil olunduğunun yazılı olduğunu, kefaletin verildiği Genel Kredi Sözleşmesine istinaden müvekkil bankaca kredi alan ... lehine ticari taksitli krediler kullandırıldığını, ticari kredili mevduat hesabı açıldığını savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -90,6 +98,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 3. HD 2022/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747494200)
+
 Davacı; taşınmazını 01/09/2018 başlangıç tarihli ve üç yıl süreli kira sözleşmesi ile kiralayan davalının kira süresi sona ermeden önce kiralananı tahliye etmek istediğini bildirdiğini, bu talebi kabul etmediğini ancak davalının anahtarları notere teslim ederek kiralananı tahliye ettiğini, sözleşmede kira bedelinin yıllık peşin olarak ödeneceği kararlaştırıldığı halde davalının 01/09/2019 tarihinde başlayan döneme ait KDV dahil 301.041,60TL kira bedelini ödemediğini, kira sözleşmesi uyarınca davalı tarafından verilmiş olan 30/08/2019 tarihli ve 100.000TL bedelli çeki bankadan tahsil etmesi nedeniyle bakiye 201.041,60TL alacağının kaldığını, sözleşmenin 7. maddesinde peşin ödenen kira bedellerinin iade edilmeyeceğine ilişkin hüküm bulunduğunu, bu hükmün cezai şart niteliğinde olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, bakiye 201.041,60TL'nin öncelikle cezai şart alacağı olarak, olmadığı takdirde kira alacağı olarak 01/09/2019 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
 …
@@ -102,6 +112,8 @@ ettiği KDV dahil 20.600TL'nin mahsubu sonucu alacağının 180.981,60TL olarak 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı kiraya verenin temyiz itirazlarının reddiyle HMK'nın 370 inci maddesi uyarınca birleşen davada verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746721400)
 
 Davacı, davalı ile iki adet kredi sözleşmesi imzaladıklarını, kredilerin süt sığırcılığı yapmak için Tarım Bakanlığı kontrolünde kullandırılan tarımsal sübvansiyonlu 7 yıl faizsiz ödemeli teşvik kredisi olduğunu, teminat olarakta ipotek verdiğini, kullandığı ilk kredide sorun çıkmadığını fakat ikinci dilimde kullandığı 290.000,00 TL’lik krediye ilişkin olarak çiftliğinde bulunan 93 baş süt sığırının sığır tüberkülozu hastalığına yakalandığını durumu derhal davalıya ve Tarım Bakanlığı'na bildirildiğini ve bakanlık yetkililerince tarafına ait hayvan çiftliğinin karantinaya alınarak içerisindeki hayvanların kesildiğini, hayvanların TARSİM Sigorta poliçesi ile sigortalanmasına rağmen TARSİM’in bu hastalığı kapsam dışı bıraktığını, kesimden elde edilen 147.401,80 TL'nin 28/02/2013 tarihinde davalı bankadaki hesabına gönderildiğini, gönderilen bu paranın davalı bankaca kredi borcuna mahsup edildiğini ve bankaca diğer borçlarının da muaccel hale getirilerek hem genel haciz yolu ile hem de ipoteğin paraya çevrilmesi yolu ile icra takibine girişildiğini, meydana gelen hastalığın mücbir sebep sayılması gerektiğini ve davalı bankanın vadesi gelmeden krediyi muaccel hale getirdiğini ileri
 sürerek borçlu olmadığının tespitine ve %40 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
@@ -120,6 +132,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2021/3320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651450300)
+
 İpoteğin paraya çevrilmesi yolu ile ilamsız icra takibinde örnek 9 numaralı ödeme emrinin tebliği üzerine borçluların yasal sürede icra dairesine ibraz ettiği itiraz dilekçesinde, ödeme emrinde belirtilen anapara alacak kalemine bir itirazları bulunmadığından tebliğinden itibaren 30 günlük yasal süre içinde 43.344.56 TL’nin dosyaya yatırılacağı ancak; alacağın muacceliyet tarihi, faiz oranı ve ferilerinin haksız talebi ile işlemiş ve işleyecek faize, faiz oranına ve ferilerine açıkça itirazda bulundukları, bunun üzerine, alacaklının, itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece “ 1-Davanın kısmen kabul kısmen reddine 2-... 11.
 İcra Müdürlüğü’nün 2018/15423 Esas sayılı dosyasına yapılmış 3.367,68 TL faiz kalemi yönünden takibin durdurulması kararının devamına itirazın bu tutar yönünden kaldırılmamasına, bakiye kalan tutar 261.919,89 TL yönünden itirazın kaldırılmasına, takibin devamına 2- 261.919,89 TL'nin yüzde yirmisi oranında icra inkar tazminatına hükmedilmesine ” karar verildiği, borçlu yanca ilk derece mahkemesi kararına karşı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, bayilik ilişkisinden doğan teminat ipoteğinden dolayı genel mahkemelerde dava açılıp, alacak miktar olarak belirlenmeden ipoteğin paraya çevrilmesi yolu ile borçlu hakkında takip yapılması usulsüzdür, alacağın tahsil edilip edilmeyeceğinin yargılamayı gerektirdiği gerekçesi ile “ borçlu vekilinin istinaf başvurusunun kabulüne, HMK'nun 353- (1) b) 2) mad. gereğince mahkeme kararının kaldırılmasına, itirazın kaldırılması isteminin reddine,... ” karar verildiği anlaşılmıştır.
 
@@ -128,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 SONUÇ : Davalı alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 01.10.2020 tarih ve 2019/1853 E. - 2020/1704 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/2334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657430200)
 
 İlk derece mahkemesince; yargılama sırasında ve ilamdan önce hazırlanan mutabakatnameye dayanarak ilamdan sonra menfi tespit ve istirdat davası açılmasının usulen mümkün olmadığı ve mutabakatnamenin yerine getirilip getirilmediğinin de belgelendirilmediği gerekçesiyle davanın reddine karar karar verilmiştir.
 
@@ -142,6 +158,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 373/1 maddesi 
 
 ## Yargıtay 23. HD 2020/1065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588852400)
+
 Mahkemece kesin süre içerisinde gider avansının yatırılmaması sebebiyle asıl davanın usulden reddine dair verilen karar, asıl davada davacı vekilinin temyizi üzerine Dairemizce bozularak, mahkemece uyulan bozma ilamı ve tüm dosya kapsamına göre; davacı tarafça üyelikten çıkarılması sebebiyle davalının kendisinin ve üyeliği devraldığı ... tarafından yatırılan aidatların ödenmemesi sebebiyle davacı aleyhine icra takibine girişildiği, davalının 29.06.2007 tarihli noter ihtarnamesi ile ihraç edildiği, davalının üyeliğine ilişkin masraf hissesi düşürüldükten sonra davacı kooperatiften 20.929,15 TL aidat iade hakkı mevcut ise de, davalının bu alacağının 28.07.2009 tarihinde muaccel hale geldiği ve bu sebeple takip tarihi itibariyle davalının davacıdan muaccel bir alacağının bulunmadığı gerekçesiyle, asıl ve birleşen davanın kabulüne, takipten sonra davacı kooperatif tarafından icra dosyasına yatırılan 59.590 TL'nin davalıdan tahsiline, davalının kötüniyetli takip yapmış olduğu ispatlanamadığından kötüniyet tazminatının reddine karar verilmiştir.
 
 …
@@ -151,6 +169,8 @@ Gerek 1163 Sayılı Kooperatifler Kanunu'nun 17. maddesi, gerekse Kooperatif Ana
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl-birleşen davada davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle asıl-birleşen davada davalı vekilinin temyiz itirazlarının kabulü ile asıl ve birleşen dava yönünden hükmün asıl-birleşen davada davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561000900)
 
 Davacı, taşımacılık iş kolunda faaliyette bulunan THY A.O ve THY Teknik A.Ş. şirketlerinde yetkili bir sendika olup 18.000 üyesi olduğunu, sendika yönetiminin 2013 Aralık ayında yapılan seçimle değiştiğini, birtakım fahiş faturaların olduğu tespit edildiğinden davalı ile ticari ilişkinin kesildiğini, davalının 2004 yılında sendikaya çiçek sattığını, fakat faturalara KDV yansıtılmadığını, daha sonra vergi incelemesine girdiğini, vergi dairesi tarafından kesilen 30.440,00-TL KDV ve 1.363,00-TL ceza ödemek zorunda kaldığını, bunu sendikadan rücu amaçlı icra takibi başlattığını, takibin usulsüz tebligat nedeniyle kesinleştiğini, davalının 2004 yılında sendikaya kestiği faturalar incelendiğinde çok yüklü miktarlarda fatura kesildiğinin görüleceğini, bu faturalarda belirtilen malların teslimi yapılmadığı halde fatura bedellerinin davalıya ödendiğini, mal alımın KDV dahil fiyatı ile yapıldığını, yani davalıya ödenen miktar içinde KDV olduğunu, davalının bununla ilgili talep hakkı bulunmadığını, faiz isteme şartlarının da oluşmadığını ileri sürerek, Büyükçekmece 3.
 
@@ -168,6 +188,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 11. HD 2019/7883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569301200)
+
 Davacı vekili, müvekkilinin davalı şirketin ortağı olduğunu, şirketin makina satışından elde edilen gelirin şirketin diğer ortağı olan ...'in ölümü sebebi ile mirasçılarına dağıtılması sırasında davacıya yapılacak ödemelerden 63.782,00 TL kesinti yapıldığını, kesintinin nedeninin ise, şirkete ait muavin kayıtlarında görüldüğü üzere davacının davalı şirkete borçluymuş gibi tek taraflı kayıtlar düzenlenmesi olduğunu, muavin kayıtlarında davacının borç hanesine yazılan tutarlardan 15.300,00 TL'nin dava konusu yapıldığını, ancak 48.572 TL borcu olmadığını, davalı şirketin bu alacağını kanıtlamak zorunda olduğunu, şirket ve banka kayıtlarına bakıldığında 10/01/2006- 30/06/2006 tarihleri arasında şirketin banka hesabından kendisi için para çekmediği ve şirketin kasasından böyle bir paranın çıkmadığının görüleceğini ileri sürerek, davacının davalı şirkete borçlu olmadığının tespiti ile şirkete ödenen 48.572,00 TL’nin istirdatını talep ve dava etmiştir.
 
 Davalı vekili, davacının davaya konu borcu olduğu için bu bedelin ödeme yapılırken mahsup edildiğini, borca konu bedellerin davalının Ziraat Bankası Uşak Şubesi’nde bulunan hesabına Hazine tarafından 5084 sayılı Yasa hükümleri gereği verilen enerji desteği için yatırılmış olan bedellerden kaynaklandığını, söz konusu borcun 15.300,00 TL tutarındaki kısmı için Uşak 1. Asliye Hukuk Mahkemesi'nin 2006/318 esas sayılı dosyası ile dava açıldığını ve verilen kararın kesinleştiğini savunarak davanın reddini istemiştir.
@@ -182,6 +204,8 @@ Ayrıca mahkemenin verdiği ilk kararda davacının borçlu olmadığı ve bu ne
 
 ## Yargıtay 3. HD 2019/1841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499563400)
+
 Davacı; davalı kiraya veren tarafından, ... 10. İcra Müdürlüğü'nün 2012/8581 E. sayılı takip dosyası ile, 07.12.2010 başlangıç tarihli 1 yıl süreli kira sözleşmesine dayalı olarak hakkında icra takibi başlatıldığını, kira sözleşmesini kefil sıfatıyla imzaladığını, takibe dayanak yapılan kira sözleşmesindeki kefalet kaydının kendi beyanı ile örtüşmediğini, davalı tarafından sonradan eklendiğini, asıl kira sözleşmesinin elektrik ve su abonelik işlemlerinde ilgili kurumlara verildiğini, bahse konu kira sözleşmesi uyarınca 1 yıllık kira süresi ile sorumlu olduğunu, takibe konu borçtan ötürü sorumluluğuna gidilemeyeceğini ileri sürerek; haksız ve kötüniyetli başlatılan icra takibi nedeniyle borçlu olmadığının tespitine, icra tehdidi altında ödemek zorunda kaldığı bedelin tespiti ile davalıdan istirdadına, davalı aleyhine kötüniyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı; davacının, 07.12.2010 başlangıç tarihli kira sözleşmesini kefil sıfatıyla ve hür iradesi ile imzaladığını, davacının iddialarının gerçeği yansıtmadığını, kira sözleşmesinin 10. maddesine göre, kefilin sorumluluğunun 5 yıl süre ile 3 yıllık kira bedeli tutarında sınırlandırıldığını, davanın hak düşürücü süre içinde açılmadığını savunarak; davanın reddini istemiştir.
@@ -195,6 +219,8 @@ Davalı; davacının, 07.12.2010 başlangıç tarihli kira sözleşmesini kefil 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, ikinci ve üçüncü bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498742500)
 
 İlk derece mahkemesince; yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporuna göre, davaya konu bononun davacılarca ödenmiş kredi borcuna karşılık alınan teminat senedi olduğu anlaşılmakla asıl ve birleşen davanın kabulüne ve davacıların davaya konu bono nedeniyle davalıya borçlu olmadığının tespitine karar verilmiş, hükme karşı davalı banka vekili tarafından istinafa başvurulmuştur.
 

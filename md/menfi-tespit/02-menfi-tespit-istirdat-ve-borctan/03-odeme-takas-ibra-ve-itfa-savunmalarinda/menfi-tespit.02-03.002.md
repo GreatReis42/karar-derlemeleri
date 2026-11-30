@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2026/665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203128700)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine, keşidecisi... Tar. Amb.
 
 …
@@ -61,6 +63,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan 
 
 ## Yargıtay 11. HD 2026/473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199033800)
+
 Davacı vekili dava dilekçesinde; davalının aynı zamanda oğlu olan müvekkilleri murisi ...'yı gerçek dışı borçlandırmak üzere müvekkili ...’ın miras ve mal rejimi tasfiyesinden kaynaklı haklarına kavuşmasını engellemeyi amaçladıklarını ve bu doğrultuda muris ...'nın annesi davalıya muvazaalı şekilde 10.09.2009 düzenleme, 10.01.2011 vade tarihli 500.000,00 TL miktarlı bono keşide ettiğini, daha sonra 21.04.2011 tarihinde ... . İcra Müdürlüğünün 2011/2734 E.
 
 …
@@ -95,6 +99,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 370/1 madd
 
 ## Yargıtay 11. HD 2026/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196103300)
+
 Davacı vekili dava dilekçesinde; bir süre davalı şirketin bayisi olarak bulunan müvekkilinin, uhdesinde bulunan üç adet traktörün davalı talimatı ile davalının ... ve ... bayilerine satışı nedeniyle, ... bayii ... firmasınca 15.04.2015 keşide tarihli 99.630,00 TL tutarlı ve 20.05.2015 keşide tarihli 102.972,00 TL tutarlı çeklerin keşide edilerek verildiğini, iş bu çeklerin kendisi tarafından da cirolanarak davalı distribütöre verildiğini, çekleri cirolama sebebinin muhasebesel nedenlere dayalı olduğunu, gerçekte bu çeklerden ötürü müvekkilinin sorumlu görülemeyeceğini ancak davalının çekleri bayii olan ... firmasından tahsil edememesi üzerine müvekkilinin cirosu nedeniyle davacıyı sorumlu tuttuğunu, çeklerin tutarı karşılığı farklı tarihlerde yapılan toplam 166.208,20 TL'nin davalıdan istirdadı gerektiğini, bakiye tutar 36.392,79 TL yönünden davacıya borçlu bulunulmadığını, ayrıca davalıya herhangi bir borcunun bulunmadığını ileri sürerek toplam çek bedeli olan 202.600,99 TL'den müvekkili tarafından ödenen 166.208,20 TL'nin avans faiziyle istirdadına, bakiye 36.392,79 TL'den borçlu olmadığının tespitine (menfi tespit ) ve davacı şirket tarafından davalıya verilen 1.000.000,00 TL
 bedelli teminat ipoteğinin de fekkine karar verilmesini talep etmiştir.
 
@@ -112,6 +118,8 @@ istirdat ve menfi tespit talebi yönünden bu taleplere ilişkin dava değeri ol
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199986700)
 
 Davacı vekili dava dilekçesinde; davalının özelleştirme yüksek kurulu kararı ile özelleştirme kapsamına alındığını, bu kapsamda düzenlenen 24.07.2016 tarihli işletme hakkı devir sözleşmesi ile davalı tarafından yürütülen elektrik dağıtım faaliyetlerinin davacıya devredildiğini, sözleşmenin 7.4 maddesi uyarınca dağıtım faaliyetinin davalı tarafından yürütüldüğü dönemde meydana gelen iş ve işlemlerin sorumluluğu davalıya ait olduğu gibi 7.6 maddesi uyarınca sözleşme imza tarihinden önceki her türlü hukuki ve cezai sorumluluğun davalı üzerinde bulunduğunu, devir sözleşmesi öncesinde düzenlenen kaçak elektrik tespit tutanağı sebebiyle açılan istirdat davası kapsamında mahkeme kararı uyarınca tahsil edilen fazla tutarın üçüncü şahsa iadesine dair hüküm kurulması üzerine davacı tarafça kök istirdat davasında hükmedilen bedel, temyiz masraf ve harcı, karar düzeltme para cezası, karar düzeltme masraf ve harcı, onama harcına dair ödemeler yapıldığını, söz konusu ödemelere dayanak işlem tarihinin 2004 yılı olup bu tarihin İşletme Hakkı Devir Sözleşmesi imza tarihinden önce olduğunu, yapılan bu ödemelerden davalının sorumlu tutulması gerektiğini ileri sürerek her bir ödeme yönünden ödeme
 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
@@ -131,6 +139,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazların
 
 ## Yargıtay 10. HD 2025/5555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157201400)
+
 Davalı Kurum vekili cevap dilekçesinde özetle;
 6100 sayılı HMK'nın 119. maddesi gereğince talep sonucunun açık olması hususuna riayet edilmeyerek hangi ödeme emirlerinin ve bunların toplam ne kadarlık kısmının iptalinin talep edildiğinin açıklanmadığını, davanın istirdat davası olması nedeniyle bu davalarda hak düşürücü sürenin 1 yıl olduğunu, buna göre davanın 1 yıllık hak düşürücü süre içerisinde açılmadığından süre yönünden reddi gerektiğini, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 88/20. maddesi gereğince limited şirket müdürlerinin görev yaptıkları süre içerisinde tahakkuk eden şirket borçlarının tamamından Kuruma karşı şirket tüzel kişiliği ile birlikte müştereken ve müteselsilen sorumlu olduğunu, hacizlerin davacılara tebliğ edilmemiş veya usulsüz tebliğ edilmiş olduğu iddialarının mesnetsiz olduğunu, davacı ... adına 2010 yılında muhtelif tarihlerde düzenlenen ödeme emirlerinin bizzat kendisi ya da davacı ... tarafından tebliğ alındığını, davacı ...'in her iki şirketin borcunu 6111 sayılı Kanun ve 5510 sayılı Kanun kapsamında yapılandırdığını, yine şahsın icraya intikal eden borçları için 26.01.2017 tarihinde adına ilanen tebligat yapıldığını, dolayısıyla 6183 sayılı Kanun'un 103. maddesi
 gereğince zamanaşımını kesen haller mevcut olduğundan Kurum işlemlerinin hukuka ve mevzuata uygun olduğunu beyanla; davanın reddini talep etmiştir.
@@ -146,6 +156,8 @@ Bu bağlamda, kamu alacaklarının tahakkuk ve tediye tarihlerinin rastladığı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178300600)
 
 Davacılar vekili dava dilekçesinde; müvekkili şirketlerin davalı bankaya borçlu bulunduklarını, bu kredinin “...” şirketleri tarafından kullanıldığını, büyük bir kısmının ödendiğini, bankanın hukuki işlemleri sonucunda müvekkillerinin davalı bankaya ödeme planı ve tutarı hakkında teklifler sunduklarını, davalı bankaya borçlu olan dava dışı gerçek kişi tarafından borcun ödenmesine rağmen bu şahıs tarafından şirkete ait ve diğer müteselsil kefillere ait taşınmazların ele geçirilmesini görmezden gelen davalı bankanın, İstanbul 10. İcra Dairesinin 2003/185 E. sayılı dosyasından 08.11.2007 tarihinde müvekkili davacı ...
 
@@ -166,6 +178,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazl
 
 ## Yargıtay 3. HD 2025/4251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177039900)
+
 Davacı vekili; müvekkili aleyhine Bursa 17. İcra Müdürlüğünün 2020/4015 E. sayılı dosyasında tarihi belli olmayan adi bir senet dayanak gösterilerek icra takibi başlatıldığını, aynı senede dayanılarak ... Noterliği'nin 31.12.2019 tarihli ihtarnamesi ile alacak talebinde bulunulduğunu, müvekkilinin ihtarname ile itiraz ettiğini, davalıya senet vermesini gerektirir bir ilişkileri bulunmadığını, tebligatın usulsüzlüğü nedeniyle itiraz edemediğinden takibin kesinleştiğini, imzanın kendisine ait olmadığını, alacağın varlığını kabul etmemekle birlikte zamanaşımına uğradığını belirterek, takip konusu senetten dolayı müvekkilinin borçlu olmadığının tespiti ile kötü niyet tazminatına hükmolunmasını talep etmiştir.
 
 …
@@ -181,6 +195,8 @@ Bölge Adliye Mahkemesinin ilam başlığında tarih ve sayısı belirtilen kara
 (2) numaralı bent uyarınca temyiz olunan Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2025/4230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182616900)
 
 Davacılar vekili; davacı şirket ile dava dışı ... Petrol Taşımacılık İnşaat Taahhüt Turizm San. ve Tic. A.Ş (...) arasında 17.09.2014 tarihli golf arabası kira sözleşmesinin düzenlendiği ve bu sözleşme kapsamında davalıya takip konusu çekin verildiğini, dava dışı ...’nin kiracısı olduğu ...
 
@@ -199,6 +215,8 @@ tespit davasının reddine karar verilmiş olmasında da bir isabetsizlik bulunm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158241700)
 
 Davacı vekili; müvekkili ... ile davalının ortak olarak 60.000,00 TL bedelle bir kepçe satın aldıklarını ve bu satış ile ilgili olarak 20.05.2011 tarihli sözleşme imzaladıklarını, davalının bu kepçe alımından doğan 30.000,00 TL'lik borcunu müvekkili ...'in eşi olan diğer davacı ...'ın hesabına farklı tarihlerde banka havalesi ile gönderdiğini, müvekkili ...'in sonrasında ortak oldukları kepçeyi 60.000,00 TL'ye dava dışı 3.kişiye sattığını, bu satış nedeniyle davalının 30.000,00 TL'lik alacağı doğduğunu, bu alacağı 13.000,00 TL'sinin dava dışı 3.kişi tarafından elden, bakiye 17.000,00 TL'nin ise müvekkili ... tarafından banka havaleleri ile ödendiğini, yine davalı adına dava dışı 3.kişilerce 600,00 TL ödeme yapıldığını, davalının buna rağmen her iki müvekkili hakkında Adana 6.
 

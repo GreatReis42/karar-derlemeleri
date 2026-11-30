@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847947000)
+
 Davacı vekili; müvekkilinin davalıya ait dükkânı 12.04.2016 tarihli sözleşmeyle satın aldığını, sözleşme gereği taşınmaz üzerindeki icra borçlarının davalı tarafça ödenmesi gerekirken ödenmediğini, bunun üzerine müvekkilinin icra dosyalarına ödeme yapmak durumunda kaldığını, bu suretle ödenen 124.721,26TL ipotek borcundan davalının sorumlu olduğunu, iadesi yönünde başlatılan icra takibine ise haksız şekilde itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +57,8 @@ Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci f
 
 ## Yargıtay 6. HD 2024/5152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115319800)
+
 İlk Derece Mahkemesince, eser sözleşmesi uyarınca hak ediş ve teminat bedelinin tazmini için başlatılan icra takibine itirazın iptali davasında, dava konusu işlerle ilgili olarak mevzuatta belirlenmiş usul ve esaslara bariz aykırılıkların olduğu iddiası ile ilgili somut kanıtı bulunması halinde, 4735 sayılı Kamu İhaleleri Sözleşmeleri Kanununun 20. maddesine göre, yüklenicinin taahhüdünü, şartname ve sözleşme hükümlerine uygun olarak yerine getirmemesi üzerine, idarenin en az 10 gün süreli ve nedenleri açıkça belirtilen ihtarına rağmen aynı durumun devam etmesi halinde, ayrıca protesto çekmeye ve hüküm almaya gerek kalmaksızın kesin teminatı gelir kaydedilip ve sözleşme feshedilerek hesabı genel hükümlere göre tasfiye etmesi gerekirken gerekeni yapmadığı, genel hukuk kuralları çerçevesinde hak arama yollarını kullanabilecekken, salt idari soruşturmayı bekleme cihetine giderek yükleniciye borcunu ödemekten kaçınması işleminde idarenin kusurlu olduğu, taraflar arasında düzenlenmiş 03.10.2017 tarihinde imzalanan hakediş raporunda ihale konusu işte eksik, noksan, hata bulunmadığı, hakedişte 55.094,40 TL kesintiler düşüldükten sonra "yükleniciye ödenecek tutar" satırına gösterilen
 miktarın zamanaşımına da uğramadığı gerekçesiyle davanın kısmen kabulüne, itirazın iptali ile takibin 332.464,20 TL asıl alacak üzerinden devamına, alacak likit olmadığından şartları oluşmayan icra inkar tazminat talebinin reddine karar verilmiştir.
 
@@ -63,6 +67,8 @@ miktarın zamanaşımına da uğramadığı gerekçesiyle davanın kısmen kabul
 SONUÇ: Yukarıda açıklanan nedenlerle Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi kararına ilişkin davalı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926219300)
 
 DAVALI-KARŞI DAVACI : ... Savunma Sanayi ve Havacılık Ticaret Ltd.
 
@@ -81,6 +87,8 @@ itibarla iş bedeli 650.088,84 TL'den ödemeler toplamı 202.245,47 TL'nin indir
 fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876803700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında 20.10.2015 tarihli sözleşme akdedildiğini, ancak daha sonra tarafların şifahi olarak anlaşması neticesi bu sözleşme geçersiz kılınarak müvekkilinin Lojistik Depo binası, Çelik Konstrüksiyon imalat ve montaj ve altyapı ve temel işi ve Perde duvarları yapımı işini yüklendiğini, iş kapsamında müvekkili tarafından faturalar kesilerek davalı firmaya tebliğ edildiğini, bu faturaların bir kısmının ödendiğini, Gebze 4.
 
@@ -102,6 +110,8 @@ verilmiştir.
 
 ## Yargıtay 3. HD 2022/9655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864616700)
+
 Davacılar; imzaladıkları 14/02/2012 tarihli vekalet sözleşmesi ile haklarında yürütülen soruşturma dosyasında davalıların vekilliğini üstlendiklerini, avukatlık ücretinin 200.000 USD peşin, 400.000 USD ise soruşturma dosyasında tedbiren el konulan paranın üzerindeki tedbir kararının kaldırıldığı tarihte ödenmek üzere net 600.000 USD olarak kararlaştırıldığını, görevlerini devam ettirdiklerini, tedbirin 15/02/2013 tarihinde kaldırılmasıyla bakiye ücretin de muaccel hale geldiğini, ancak davalıların farklı tarihlerde ve farklı tutarlarda yaptıkları dört parçalı ödeme ile toplamda 150.000 TL karşılığı 82.492,48 USD ödediklerini, takip tarihi itibariyle sözleşmeye dayalı vekalet alacaklarının 754.990,22 USD olduğunu, sehven 750.222,55 USD talep edildiğini, davalıların haksız şekilde yetkiye ve borca itiraz ettiklerini iddia ederek; takibe vaki itirazın iptali ile lehlerine icra inkar tazminatına hükmedilmesini talep etmişlerdir.
 
 Davalılar; vekalet sözleşmesi imzalandığında davacıların şahitler huzurunda tedbiren el konan paranın üzerindeki tedbiri üç ay içinde kaldırmayı vaad ederek sözleşmenin imzalanmasını sağladıklarını, soruşturma süreci ve el koyma sebebiyle sağlıklı karar verebilme yeteneğine sahip olmadıklarını, psikolojik baskı altında olduklarını, sözleşmenin imzalanmasında yanılma ve hataya düştüklerini, sözleşme koşulunun gerçekleşmediğini, el konulan paraların üzerine vergi dairelerince haciz konduğunu, savcılık dosyası hacizlere dayanak olduğundan hacizler ile savcılık dosyasının bağımsız düşünülemeyeceğini, para ile ilgili münakaşalar çıktıktan sonra davacıların dosya ile ilgilenmediklerini, işlem yapmadıklarını, takip tarihinde borçları bulunmadığını savunarak, davanın reddini istemişlerdir.
@@ -120,6 +130,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK'nın 428. 
 
 ## Yargıtay 6. HD 2022/2751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779666400)
+
 Asıl dava sözleşme dışı işlere, birleşen Edirne 1. Asliye Hukuk Mahkemesi’nin 2001/147 Esas, 2001/16 Esas, 2001/22 Esas, 2001/17 Esas, 2001/23 Esas, 2001/12 Esas, 2001/15 Esas, 2001/21 Esas, 2001/14 Esas, 2001/146 Esas, 2001/144 Esas, 2001/20 Esas, 2001/18 Esas, 2001/19 Esas, 2001/13 Esas, 2001/11 Esas, 2001/145 Esas, Edirne 2. Asliye Hukuk Mahkemesi’nin 2001/33 Esas, 2001/21 Esas, 2001/236 Esas, 2001/34 Esas , 2001/27 Esas, 2001/26 Esas , 2001/30 Esas, 2001/32 Esas, 2001/35 Esas, 2001/31 Esas, 2001/25 Esas, 2001/29 Esas, 2001/234 Esas, 2001/235 Esas, 2001/155 Esas, 2001/153 Esas, 2001/154 Esas, 2001/233 Esas, 2001/22 Esas, 2001/24 Esas, 2001/28 Esas sayılı dosyaları faturaya dayalı iş bedelinin tahsili için başlatılan takibe yapılan itirazın iptali, birleşen Edirne 1. Asliye Hukuk Mahkemesi’nin 2002/280 Esas sayılı dosyası bakiye iş bedelinin tahsili, birleşen Edirne 1. Asliye Hukuk Mahkemesi’nin 2005/44 Esas sayılı dosyası takip konusu yapılmayan bakiye iş bedelinin tahsili, birleşen Edirne 1.
 Asliye Hukuk Mahkemesi’nin 2016/1117 Esas sayılı dosyası ise yargılamanın uzun sürmesi nedeni ile güncellenmiş bedelin tahsili ve munzam zararların tazmini istemleri ile açılmış olup mahkemece birleşen dosyalardaki itirazın iptaline ilişkin olarak davaların dayanağı olan icra takip dosyalarının faturaya dayalı olarak başlatılan icra takipleri olduğunu, takip dayanağı faturaların, tek başına davacının davalıdan alacaklı olduğunu ve alacağın varlığını ve miktarını ispatlamaya yeterli olmadığını, bilirkişi raporunda da takip konusu bir kısım faturaların tamamının icra takibinden önce tahsil edildiğini ve bir kısmının da kısmi tahsilata rağmen fatura bedelinin tamamı için icra takibi yapıldığının tespit edildiğini belirtip davacının alacaklarının varlığını ve miktarını ispatlayamadığı ve gerekçesi ile itirazın iptali davaları ile birleşen Edirne 1. Asliye Hukuk Mahkemesi’nin 2005/44 Esas sayılı dosyasındaki davanın reddine ve itirazın iptali davalarının reddine karar verilmesi nedeni ile de Edirne 1. Asliye Hukuk Mahkemesi’nin 2016/1117 Esas sayılı dosyasındaki davanın reddine ve birleşen Edirne 1.
 Asliye Hukuk Mahkemesi’nin 2002/280 Esas sayılı dosyasındaki davanın kabulüne karar verilmiş ise de birleşen Edirne 1. Asliye Hukuk Mahkemesi’nin 2002/280 Esas sayılı dosyasında alınan 21.01.2004 tarihli bilirkişi raporunda; sözleşme kapsamında yapılan işler ile sözleşme dışı yapılan işlerin ve bedellerinin tespit edildiği anlaşılmaktadır. Bu durumda; davacının sözleşme kapsamında yaptığı işler ile sözleşme harici yaptığını iddia ettiği işlerin dosya kapsamında ispatlandığının kabulü gerekmektedir. Açıklanan nedenle mahkemece; Edirne 1. Asliye Hukuk Mahkemesi’nin 2002/280 Esas sayılı dosyasında alınan 21.01.2004 tarihli bilirkişi raporundaki tespitlere göre asıl ve birleşen davalarda karar verilmesi gerekirken davacının alacaklarının varlığını ve miktarını ispatlayamadığı gerekçesi ile asıl ve birleşen Edirne 1. Asliye Hukuk Mahkemesi’nin 2005/44 Esas, 2016/1117 Esas 2001/147 Esas, 2001/16 Esas, 2001/22 Esas, 2001/17 Esas, 2001/23 Esas, 2001/12 Esas, 2001/15 Esas, 2001/21 Esas, 2001/14 Esas, 2001/146 Esas, 2001/144 Esas, 2001/20 Esas, 2001/18 Esas, 2001/19 Esas, 2001/13 Esas, 2001/11 Esas, 2001/145 Esas, 2005/44 Esas, 2016/1117 Esas Edirne 2.
@@ -132,6 +144,8 @@ Bu durumda mahkemece; asıl dava sözleşme dışı işlere yönelik olduğundan
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/9901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710379900)
 
 Davacı asıl davasında; arsa sahibi davalılar tarafından verilen vekaletname ile sözleşme yapma yetkisi verilen ... Konut Yapı Kooperatifi ile 24/08/2005 tarihinde Yapı Denetimi ve Hizmet Sözleşmesi imzaladıklarını, sözleşmedeki yükümlülüklerini yerine getirdiklerini, ancak hizmet bedelinin ödenmediğini, ödenmeyen alacağın tahsili için başlattıkları icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek, davalıların icra takibine vaki itirazlarının iptali ile icra inkar tazminatına hükmedilmesini istemiş, birleşen davasında ise asıl davadaki davalı ...'ın davadan önce vefat etmesi nedeni ile mirasçıları olan davalılardan aynı sebeplerle 104.897,00 TL alacağın faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -148,11 +162,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 6. HD 2021/580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701689700)
+
 Dava, eser sözleşmesinden kaynaklı bakiye iş bedeli alacağının tahsili için başlatılan ilamsız icra takibine itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
 Davacı vekili dava dilekçesi ile davalı site hakkında Malatya 8. İcra Müdürlüğü’nün 2016/23693 esas sayılı dosyası üzerinden icra takibi başlatılmasına rağmen davalının itirazı üzerine takibin durduğunu, itirazın haksız olduğunu, taraflar arasında asansör ve hidrofor bakımına ilişkin bir bakım sözleşmesi bulunduğunu ve davacı müvekkilinin, davalı sitenin asansör bakım ve onarımı işlerini yaptığını ileri sürerek, takibe yapılan itirazın iptaline, takip konusu miktarın %20’sinden aşağı olmamak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
-Davalı vekili cevap dilekçesi ile sitede 7 adet blok bulunduğunu, bunların dava dışı asansör firmalarından hizmet aldığını, her bir blokta bireysel yönetim oluşturularak gelir gider hesaplarının ayrıldığını, davacıya herhangi bir borçlarının bulunmadığını, davacı ile imzalanmış bir sözleşme olmadığını, sunulan bakım sözleşmesinin dava dışı .....Site Yöneticisi adına ...tarafından imzalandığını, ancak bu sözleşmenin de davalı müvekkilince 15.09.2015 tarihinde feshedildiğini, davacı ile ...arasında imzalanan bakım sözleşmesindeki imza ile yönetici ve hizmet alım sözleşmesindeki ...adına atılan imzaların birbirinden farklı olduğunu, Turgay Uçar’dan ibraname alındığını ileri sürerek, davanın reddini savunmuştur.
+Davalı vekili cevap dilekçesi ile sitede 7 adet blok bulunduğunu, bunların dava dışı asansör firmalarından hizmet aldığını, her bir blokta bireysel yönetim oluşturularak gelir gider hesaplarının ayrıldığını, davacıya herhangi bir borçlarının bulunmadığını, davacı ile imzalanmış bir sözleşme olmadığını, sunulan bakım sözleşmesinin dava dışı .....Site Yöneticisi adına ...tarafından imzalandığını, ancak bu sözleşmenin de davalı müvekkilince 15.09.2015 tarihinde feshedildiğini, davacı ile ...arasında imzalanan bakım sözleşmesindeki imza ile yönetici ve hizmet alım sözleşmesindeki ...adına atılan imzaların birbirinden farklı olduğunu, ...’dan ibraname alındığını ileri sürerek, davanın reddini savunmuştur.
 
 Mahkemece yapılan yargılama ve değerlendirme neticesinde, davalı apartman yönetimi ile dava dışı ... Profesyonel Site Yönetimi adına ...arasında 10.04.2015 tarihinde yönetici ve hizmet alım sözleşmesi imzalandığı, sözleşmenin ...
 
@@ -166,11 +182,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Adalet Bakanlığı’nın kanun yarar
 
 ## Yargıtay 4. HD 2019/4916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542750000)
+
 Yargılama giderleri arasında bulunan avukatlık ücreti, haklılık durumuna göre vekille temsil edilen taraf yararına hesap ve takdir edilir. Konusu belli bir değerle ilgili bulunan davalarda vekalet ücreti nispi tarifeye göre belirlenir. Mahkemece davacı idare tarafından davalılar ..., ... ve ... hakkındaki yersiz ödemelere dair itirazın iptaline konu maddi tazminat istemi reddedildiğine göre, reddedilen miktar üzerinden adı geçen davalılar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre nispi vekalet ücretine hükmedilmelidir. Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak, maddi tazminat istemi tümden reddedilen davalılar yararına vekalet ücretine hükmedilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Kanunu'nun 438/7 maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
 
 SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenle hüküm fıkrasına yeni bir bent eklenerek “7- Davalılar ..., ... ve ... kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 13. maddesine göre belirlenen 4.696,98 TL vekalet ücretinin asıl dava davacısı SGK'dan alınarak bu davalılara verilmesine,” cümlesinin yazılmasına, asıl dava davacısı- birleşen dava davalısı SGK vekili ve asıl dava davalısı ...'ın temyiz itirazlarının ilk bentte açıklanan nedenlerle reddi ile kararın düzeltilmiş bu şekliyle ONANMASINA ve aşağıda yazılı onama harcının davalı ...'a yükletilmesine ve davalılar ...
 
 ## Yargıtay 19. HD 2018/5826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462532100)
 
 Davacı vekili, davalı şirketin davacıdan faturalar karşılığı mal aldığını, davalının fatura bedellerini ödemediğini, alacağın tahsili için ... Anadolu 20. İcra Müdürlüğünün 2015/12583 E. nolu dosyası ile icra takibi yapıldığını, davalının takibe itiraz ettiğini ileri sürerek, itirazın iptaline ve davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -184,11 +204,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/10241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280106000)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 ... 1. Asliye Ticaret Mahkemesince, taraflar arasındaki sözleşmeye dayalı dava, mutlak ya da nisbi ticari davalardan olmayıp eser sözleşmesine dayalı olduğu, uyuşmazlık konusu itirazın iptali davası davanın açıldığı tarih itibarı ile eser sezleşmesine dayalı olduğundan 6100 sayılı HMK'nın 2/I maddesi uyarınca uyuşmazlığın asliye hukuk mahkemesinde görülerek sonuçlandırılması gerektiği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## Yargıtay 4. HD 2016/10020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269120700)
 
 Dava itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 

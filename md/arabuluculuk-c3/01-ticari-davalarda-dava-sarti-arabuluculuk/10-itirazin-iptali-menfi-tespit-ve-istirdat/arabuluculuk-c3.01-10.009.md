@@ -21,20 +21,28 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 53. HD 2025/22 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108849900)
+
 Dava dosyası ilk olarak İstanbul 37. Asliye Hukuk Mahkemesi'nin 2023/208 Esas sırasına kaydedilmiş, bu mahkemece 20/12/2023 tarihinde görevsizlik kararı verilmesi sonrasında dosya istinafa konu Mahkeme esasına kaydedilmiştir. Mahkemece, işbu istirdat davasının açıldığı 28/07/2023 tarihinden önce arabuluculuk dava şartının getirildiği, dosya içeriği incelendiğinde dava konusu edilen uyuşmazlıkla ilgili davacı tarafın arabuluculuk dava şartını yerine getirmediği gerekçesiyle, 6100 sayılı Yasanın 114/2 ve TTK'nın 5/A maddesi gereğince arabuluculuk dava şartı yokluğu nedeni ile davanın usulden reddine, karar verilmiştir. Davacı vekili istinafında, bu davanın öncelikle İstanbul 37. Asliye Hukuk Mahkemesinin 2023/208 E. sayılı dosyasıyla açıldığını, akabinde Mahkemece 20.12.2023 tarihli ve 2023/338 K.
 Sayılı kararıyla görevsizlik verildiğini ve taleplerine binaen davanın görevli Asliye Ticaret Mahkemesine tevdi edildiğini, akabinde görevli mahkemede davanın açılma tarihinin 12.02.2024 olduğunu, taraflarınca 02.11.2023 tarihinde İstanbul Arabuluculuk Bürosuna başvurulduğunu ve tarafların yapılan görüşme sonucunda anlaşamamaları üzerine 21/11/2023 tarihli ''Arabuluculuk Son Tutanağı (Anlaşamama) Tutanağı'' düzenlendiğini, buna göre emsal Yargıtay kararlarında da belirtildiği üzere somut olayda arabuluculuk başvurusunun süresinde yapıldığının kabul edilmesi gerektiğini, taraflarınca, arabuluculuk başvurusunun yapılmış olduğu ve dosyada tutanağın bulunmaması halinde taraflarına süre verilmesi talep edildiği halde Mahkemece taraflarına süre verilmediği gibi davanın da hukuka aykırı olarak usulden reddedildiğini, süre taleplerinin zapta geçirilmediğini belirterek, kararın kaldırılmasını talep etmiştir.
 
 ## İzmir BAM 17. HD 2024/2240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112260300)
+
 5 Nisan 2023 tarihinde Resmi Gazetede yayınlanan 7445 sayılı İcra ve İflas Kanunu ile bazı kanunlarda değişiklik yapılmasına dair Kanun'un 31. maddesi ile ticari nitelikteki menfi tespit davalarının da zorunlu arabaluculuk kapsamına alınmasına rağmen yapılan bu yasal değişikliğin 01/09/2023 tarihinden itibaren yürürlüğe girecek olması ile eldeki tefrik edilen davaların 04/10/2021 ve 28/03/2022 tarihinde açılmış olması dikkate alınarak Yargıtay 19.Hukuk Dairesinin Bölge Adliye Mahkemeleri Hukuk Dairelerinin kesin nitelikteki kararları arasındaki uyuşmazlığın giderilmesine ilişkin verdiği 13.02.2020 tarih 2020/85 Esas-2020/454 Karar sayılı ile ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabuluculuğa gidilmesinin zorunlu olmadığına ve arabulucuya gidilmiş olmasının bir dava şartı olmadığına karar verildiğinden davaların zorunlu arabulucuğa tabi olmadığı da görülmektedir.
 
 ## İzmir BAM 11. HD 2024/2082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102708900)
 
 6102 sayılı TTK'nın 5/A maddesi gereğince ticari dava niteliğindeki davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiş olup 01/09/2023 tarihinde yürürlüğe girmek üzere anılan kanunda değişiklik yapan 28/03/2023 tarih ve 7445 sayılı Kanunun 30. maddesi ile anılan düzenlenmedeki “paranın ödenmesi olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında” şeklinde değiştirilmek suretiyle; itirazın iptali, menfi tespit ve istirdat davalarının da dava şartı olan zorunlu arabuluculuğa tabi olduğu hüküm altına alınmıştır.
 
 Anılan düzenlenme çerçevesinde; eldeki davanın açıldığı tarih itibariyle davacının menfi tespit davasının dava şartı olan zorunlu arabuluculuğa tabi olmadığı sabittir. Nitekim, bu konu hakkındaki Bölge Adliye Mahkemeleri Hukuk Daireleri’nin kesin nitelikteki kararları arasındaki uyuşmazlığın giderilmesine yönelik Yargıtay 19.HDB'nın 13.02.2020 tarih ve 2020/85 Esas - 2020/454 Karar tarihli ilamı ile ticari uyuşmazlıklarda menfi tespit davasının zorunlu arabuluculuğa tabi olmadığı da benimsenmiştir. Her ne kadar 6102 sayılı yasanın TTK'nun 5/A maddesinde 01/09/2023 tarihinde yürürlüğe girmek üzere 28/03/2023 tarihli ve 7445 sayılı Kanunun ile değişiklik yapılarak ticari dava niteliğindeki menfi tespit davasının dava şatı olan zorunlu arabuluculuğa tabi olduğu belirtilmiş ise de davanın açıldığı tarih itibariyle anılan kanun değişikliğinin geçmişe şamil olacak şekilde eldeki davaya uygulanması genel hukuk prensipleri kapsamında mümkün değildir.
 
 ## İzmir BAM 11. HD 2024/1902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081280800)
 
 GEREKÇE : Dava, genel kredi sözleşmesine dayalı menfii tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle dava açılmadan önce davacının arabulucuya müracaatta bulunmadığından, dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
 
@@ -44,11 +52,15 @@ Bu kapsamda, dosya içerisindeki bilgi ve belgelere göre, mahkemece uyuşmazlı
 
 ## İzmir BAM 11. HD 2024/1558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065504600)
+
 GEREKÇE :Dava, davacı ortak ile davalı Kooperatif arasındaki, davacı adına kayıtlı taşınmazın usulüne uygun olarak teslim edilmeyerek zarar verdiği iddiasıyla başlatılan icra takibine yapılan itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın arabuluculuğa başvuru dava şartının eksikliği nedeniyle davanın usulden reddine karar verilmiştir.
 
 Dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile dayandıkları delilere göre, görevsizlik kararı verilmesinden sonra, davacının arabulucuya başvuru dava şartının yerine getirildiği hususunda dosyaya sunulan herhangi bir belge veya delil bulunmadığı gibi, davacının bu yönde bir iddiasının da bulunmadığı anlaşılmakla, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde olmadığı değerlendirilerek, yerinde görülmeyen istinaf itirazlarının HMK'nun 353/1-b.1 maddesi gereğince reddine karar verilmiştir.
 
 ## İzmir BAM 11. HD 2024/1495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064428000)
 
 Uyuşmazlık, incelemeye konu davanın arabuluculuk dava şartına tabi olup olmadığı noktasında toplanmaktadır.
 
@@ -64,6 +76,8 @@ Eldeki davanın çek nedeniyle borçlu olunmadığının tespitine ilişkin oldu
 
 ## İzmir BAM 20. HD 2024/1121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057104500)
+
 28/03/2023 tarihli ve 7445 sayılı Kanunun 31 inci maddesiyle değişik 6102 sayılı Türk Ticaret Kanunu md.5.A /1 de "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." denilmiştir. Söz konusu kanun hükmü 01.09.2023 tarihinde yürürlüğe girmiş, iş bu dava 20.09.2023 tarihinde açılmıştır.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 'Dava Şartı Olarak Arabuluculuk' başlıklı 18/A maddesinde ise "(1) İlgili kanunlarda arabulucuya başvurulmuş olması, dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.
@@ -71,6 +85,8 @@ Eldeki davanın çek nedeniyle borçlu olunmadığının tespitine ilişkin oldu
 28/03/2023 tarihli ve 7445 sayılı Kanunun 31 inci maddesiyle değişik 6102 sayılı Türk Ticaret Kanunu md.5.A /1 uyarınca iş bu çek istirdadı davası, aynı zamanda menfi tespit istemini de içerdiğinden arabuluculuğa tabidir ve bu husus dava şartıdır. Bu nedenle, mahkemece verilen kararda usul ve yasaya aykırı bir husus bulunmadığından, davacının istinaf isteminin esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2024/817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035780700)
 
 İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davacı vekili istinaf dilekçesinde özetle, İstanbul 17.
 Asliye Ticaret Mahkemesi 2021/367E. sayılı dosyasında 11.10.2023 tarihinde karar verilmiş olup gerekçeli kararın 27.10.2023 tarihinde yazıldığını ve bu kararın taraflarına 01.12.2023 tarihinde tebliğ edildiğini; yasal süresi içinde mahkemenin usul ve yasaya aykırı kararını istinaf ettiklerini, Mahkemece dava zorunlu arabuluculuk yolunun işletilmemesi sebebiyle reddedilmişse de davanın açıldığı tarih itibarıyla itirazın iptali davalarının zorunlu arabuluculuğa tabi davalardan biri olmadığını, Davalının adresine tebligat yapılamadığından davanın dilekçeler teatisi her ne kadar 2023 yılında tamamlanmışsa da işbu davanın Eylül 2021’de ikame edildiğini; mahkemenin de bildiği üzere her davanın açıldığı dönemin somut koşullarına ve hukuki düzenlemelerine göre değerlendirilmesi gerektiğini; bu nedenle işbu davanın dava şartları incelenirken Eylül 2021 yılına ait hukuki düzenlemelerin dikkate alınması gerektiğini, Bu davanın açıldığı dönemde, hem doktrinde hem de mahkemeler nezdinde itirazın iptali davasının dava şartının arabuluculuğa tabi olup olmadığı yoğun şekilde tartışılmakta; neredeyse her mahkeme farklı karar vermekte olduğunu; doktrinde itirazın iptali davasının icra hukukuna özgü
@@ -84,16 +100,22 @@ Antalya 1. İcra Müdürlüğünün ... esas sayılı dosyasının incelenmesind
 
 ## Ankara BAM 15. HD 2024/22 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990979100)
+
 Somut olayda; taraflar arasında 13/10/2020 tarihli araç kiralama sözleşmesi imzalandığı, davalı tarafından davacı aleyhine sözleşme kapsamında verilen bono bedelinin tahsili için Gölbaşı İcra Müdürlüğünün 2020/1320 Esas sayılı dosyasında icra takibi yapıldığı, davacı tarafından ise işbu icra dosyasından dolayı borçlu olmadığının tespiti istemi ile iş bu davanın açıldığı ve davacı tarafça; teminat karşılığında icra veznesindeki paranın alacaklıya verilmemesine ilişkin ihtiyati tedbir kararı verilmesini talep ettiği anlaşılmaktadır. Taraflar arasında bono bedeli hususunda uyuşmazlık bulunmakta olup, davanın konusu olmayan hususlarda ihtiyati tedbir kararı verilemeyeceği gibi, işbu dava icra takibinden sonra açıldığından İİK'nun 72. maddesi gereğince icra takibinin ya da tahliyenin durdurulmasına ilişkin ihtiyati tedbir kararı da verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini isteyebilir.
 O halde Mahkemece; davacı vekilinin talebinin bu yönden kabulüne karar verilmesi gerekirken yanılgılı değerlendirme ve yukarıdaki gerekçe ile talebin reddi doğru görülmemiş, ayrıca dava, 30/03/2023 tarihinde açılmış olup bu tarihte yalnızca tacirler arasındaki alacak ve benzeri davalarda zorunlu arabuluculuk müessesi söz konusu olup, dava tarihi itibariyle davacının tacir olmadığı ve uyuşmazlığın zorunlu arabuluculuğa tabi olmadığından talebin bu gerekçeyle de reddi doğru görülmemiş olup, davacı vekilinin istinaf kanun yolu başvurusunun kabulü ile yerel mahkemenin 16/06/2023 tarihli ara kararının kaldırılmasına ve dosyanın yeniden hüküm verilmek üzere mahkemesine gönderilmesine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2023/417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883482700)
 
 İSTİNAF SEBEPLERİ Davalı vekili yasal süresi içinde sunmuş olduğu istinaf dilekçesinde özetle; davacı tarafça arabuluculuk bürosuna başvuru olmadan itirazın iptal davası açıldığı, verilen yetkisizlik kararının hatalı olduğu, dava konusu icra dosyası henüz açılmamışken yapılan arabuluculuk toplantısının davaya konu edilen icra dosyası için yapıldığını kabul edebilmek ve sirayet edebileceğini düşünmenin mümkün bulunmadığı belirtilmiştir.
 
 İcra Müdürlüğü'nün ... Esas sayılı dosyasında ödeme emrinin vekile tebliği suretiyle takibe devam edilmesine dair karar verilmiştir. Davalı vekilince sunulan istinaf yasa yoluna başvuru dilekçesinde, arabuluculuk dava şartı yerine getirilmediği ve davacı tarafın bahse konu arabulucu başvurusuna konu edilen icra dosyasının İstanbul ... İcra Müdürlüğü'nün ... E. sayılı icra dosyası olduğu belirtilmiş, istinaf dilekçesine karşı verilen cevap dilekçesinde de arabuluculuk dava şartını yerine getirildiği ve 16.04.2019 tarihinde rücuen tazminat talebiyle İstanbul ... İcra Müdürlüğü nezdinde ...
 
 ## Adana BAM 9. HD 2023/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881408000)
 
 01.2019 tarihinde yürürlüğe giren 6102 sayılı Kanun'un 5/A. maddesinde "dava şartı olarak arabuluculuk" başlığı ile; "Bu Kanun'un 4. maddesinde ve diğer kanunlarda belirtilen ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenleme yapılmıştır.
 

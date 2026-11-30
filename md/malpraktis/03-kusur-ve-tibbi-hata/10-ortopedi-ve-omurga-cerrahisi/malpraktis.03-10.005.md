@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2017/4016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354628700)
+
 Davacı, 08.10.2010 tarihinde öğretmen olarak görev yaptığı okulda öğrencilerin oynadığı topun üzerine basarak düşmesi üzerine ayağını beton zemine çarptığından ayağında kırık meydana geldiğini, davalı doktor tarafından 09.10.2010 tarihinde ameliyat edildiğini, 12.10.2010 tarihine kadar hastanede kaldığını, taburcu olurken davalı doktorun 2 günde bir pansumana gelmesi gerektiğini söylediğini, 45 gün boyunca pansumana gidip gelmesine rağmen yaranın iyileşmediğini, sonrasında aynı hastanede dermatoloğa gittiğini bir süre daha tedavi uyguladığını, ancak yaranın iyileşmediğini, yaranın iyileşmemesi üzerine ... üniversitesine, ... el mikro cerrahi ortopedi ve travmatoloji hastanesine muayene ve tedavi için gittiğinde bu tür yaranın bir dakika bile açık kalmaması gerektiği, kemiğin enfeksiyon kapması halinde ayağının kesilme riskinin olduğunun söylendiğini, bunun üzerine 2 kez ameliyat olduğunu ve kolundan alınan dokunun yaranın olduğu bölgeye nakledildiğini, halen enfeksiyonun geçmediğini ve yaranın kapanmadığını ileri sürerek, 1.000,00 TL maddi 20.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -38,6 +40,8 @@ Anılan rapor, yaranın açık kalması durumunda ortaya çıkacak sonuçlar ve 
 SONUÇ: Yukarıda 1 no'lu bentte açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/6289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220116800)
 
 Davacılar vekili, müvekkillerinden ...’ün 14.01.2013 tarihinde, davalı kadın doğum uzmanı ...’ın müdahalesiyle, davalı ...’nde sezaryenle doğum yaptığını, davalı doktorun doğumun çok iyi geçtiğini belirtmesine rağmen doğumdan hemen sonra, bebeğin aşırı derecede inlemeye başladığını, bu durumun yedi saat boyunca devam ettiğini, bebeğin yeni dünyaya gelmesi nedeniyle durumun normal olduğunun söylendiğini, hiçbir doktorun ilgilenmediğini, sadece ebe hemşirenin geldiğini, onun da ne yapacağını bilemediğini, akabinde bebeğin hızlı ve inlemeli solunum teşhisiyle ...’ne sevk edildiğini, yapılan kontroller sonucunda bebeğin sağ ayağında kemik kırığı meydana geldiğinin tespit edildiğini, bebeğin 9 gün boyunca yenidoğan ünitesinde yattığını, bu durumun müvekkilleri davacıları çok üzdüğünü, derin bir acı yaşadıklarını, davalıların gerekli özen ve titizliği göstermediklerini ileri sürerek her bir müvekkili için 20.000,00’er TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -59,6 +63,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2014/32977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103222300)
+
 Davacı, ayağında meydana gelen parçalı kırık nedeniyle davalı kurumda çalışan davalı doktor tarafından ameliyat edilerek 28.04.2010 tarihinde taburcu edildiğini, 05.06.2010 ve 26.06.2010 tarihlerinde verilen randevulara uygun olarak kontrole gittiğini, bu kontrollerde ayağında ağrı olduğunu söylemesine rağmen durumun normal olduğunun söylendiğini, 16 - 20.07.2010 tarihleri arasında ayağındaki vidanın ameliyatla alındığını, bundan sonra ayağının üzerine basabileceği ve normal yaşamına dönebileceği, ancak ağrı ve şişmenin 1 yıl süreceği belirtilerek bir yıl sonra kontrole gelmesinin söylendiğini, ancak ağrıların dayanılmaz hale gelmesi üzerine 24.01.2011 tarihinde davalıya başvurduğunu,yine normal olduğunun söylendiğini,ağrıların devamı üzerine 07.02.2011 tarihli başvurusunda ayağının sabitleneceğinin söylendiğini,bunun üzerine başka hekimlere gitme ihtiyacı duyduğunu,bu muayenelerde davalının yaptığı ilk ameliyatta ayağın eğik olarak kaynadığı ve vidanın çıkarıldığı sırada durumun tespit edilerek düzeltme imkanı olduğu, röntgen filmlerine rağmen tespit edilmemesinin kusur olarak belirtildiğini, davalı hekimin kusuru nedeniyle ayağının sabitlendiğini ilere sürerek;
 5.000 TL maddi ve 70.000 TL manevi tazminatın 25.04.2010 tarihinden itibaren yasal faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -77,6 +83,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün kararı temyiz eden davacı ya
 
 ## Yargıtay 13. HD 2014/14669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102946500)
+
 Davacı, 16.08.2010 tarihinde davalı hastanede bel fıtığı ameliyatı olduğunu, ameliyat sırasında yüzüstü yatırıldığını ve yüzüne koruma amaçlı jel sürüldüğünü, sürülen jelin kayması nedeniyle gözünün baskı altında kaldığını ve oksijen yetersizliği sonucunda gözünde görme kaybı oluştuğunu, gözünde oluşan hasarın giderilmesi için tedavi görmesine rağmen sonuç alınamadığını, hatalı ve kusurlu tedavi yüzünden büyük acı ve üzüntü yaşadığını ileri sürerek 50.000 TL manevi tazminatın davalıdan tahsilini istemiştir.
 
 Davalı, uygulanan operasyonun başarı ile sonuçlandığını, davacının hastaneden şifa ile taburcu olduğunu, davacının gözünde gelişen hususların ameliyat pozisyonuna bağlı olarak görülebilen bir komplikasyon olduğunu, yüze sürülen koruyucu jelin kaymasının söz konusu olmadığını, ameliyat sırasında olumsuz bir gelişmenin olmadığını, davacının ameliyattan sonra gözünde oluşan komplikasyonun tedavi edilerek giderildiğini ve meydana gelmiş bir zararın olmadığını savunarak haksız davanın reddini dilemiştir.
@@ -92,6 +100,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacı yararı
 
 ## Yargıtay 13. HD 2014/794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102646000)
+
 Davacı, 14.7.2009 tarihinde düşme sonucu bilinci kapalı vaziyette davalı hastaneye müracaat edildiğini, yoğun bakım sonrası iki kez ameliyat edildikten sonra taburcu olduğunu, ancak ağrıları artınca başka bir hastaneye müracaat ettiğini ve Uludağ Tıp Fakültesine sevk edilerek takılan tüm platinlerin söküldüğünü ileri sürerek, davalının kusuru nedeni ile maddi ve manevi tazminata karar verilmesini istemiştir.
 
 Davalı, davacının tedavisinde ve ameliyatında yapılması gereken her türlü tıbbi işlem ve müdahalenin yapıldığını, hiçbir kusurun bulunmadığını savunarak davanın reddini dilemiştir.
@@ -105,6 +115,8 @@ Adli Tıp Kurumu 3.İhtisas Kurulu’nun 4.5.2012 tarihli raporuna göre; yapıl
 SONUÇ; Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106061300)
 
 Davacı vekili, davalının Trafik (ZMSS) Sigortacısı olduğu aracın kusurlu şekilde davacıya çarparak yaralanmasına sebebiyet verdiğini ileri sürerek, ıslahla birlikte 10.200,00 TL. geçici iş göremezlik tazminatının faiziyle davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -121,6 +133,8 @@ Dava tarihinden önce Ortopedi Uzmanı tek doktor tarafından düzenlenen 04.2.2
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/31321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491608800)
 
 Davacı, 25.6.2005 tarihinde yüksekten düşme sonucu, ayağında kırık olması nedeniyle tedavi amacıyla ... Devlet Hastanesine başvurduğunu ve acil servisinde çekilen röntgenlerle birlikte daha iyi bir tedavi göreceği umuduyla, Davalı ... hastaneye yatırıldığını, Davalı Dr. ... tarafından ameliyat edildiğini, ameliyattan bir süre sonra yürümek istetildiğinde yürüyemediğini, tekrar çekilen filminde femur boyun kırığının tespit edildiğini, baka doktorlara danışıldığında, sakat kalma tehlikesinin bulunduğunu, bunun üzerine Özel ...
 
@@ -144,13 +158,15 @@ kod numarası bulunan çivinin femur ve humeris kırıklarında kullanıldığı
 
 …
 
-mütalaa olunmuş ve mahkemece de bu rapora itibar edilerek hüküm tesis edilmiştir. Oysa, az yukarıda da açıklandığı üzere, hastane yönetimi kayıtların tutulmasından sorumlu olup, ibraz olunan ve tarihsiz çekilen filmlerin hangi hastanede çekildiğinin araştırılmak suretiyle, Davalı hastanede çekildiğinin anlaşılması durumunda üzerinde tarih bulunmamasının hastanenin kusurundan kaynaklandığının kabul edilmesi, gerektiği gibi, Adli Tıp Raporunda, ameliyattan 45 gün sonra çekildiği ifadelerde belirtildiğinden, bu ifadelerin Davalı tanıklarının beyanlarına göre bu saptamanın yapıldığı, oysa, Davalı tanığı olarak dinlenen ...’nin davada Davalı konumda bulunduğu gibi, diğer tank Mehmet Akif Altay’ın da, esasında tedaviyi gerçekleştirilen hekim olduğu, bu haliyle tanıkların ifadelerine itibar edilemeyeceği, öte yandan davacı tanığı Adile Avcı ise, beyanında, taburcu edildikten sonra tekrar şanmed hastanesine gittiklerinde tekrar filmini …
+mütalaa olunmuş ve mahkemece de bu rapora itibar edilerek hüküm tesis edilmiştir. Oysa, az yukarıda da açıklandığı üzere, hastane yönetimi kayıtların tutulmasından sorumlu olup, ibraz olunan ve tarihsiz çekilen filmlerin hangi hastanede çekildiğinin araştırılmak suretiyle, Davalı hastanede çekildiğinin anlaşılması durumunda üzerinde tarih bulunmamasının hastanenin kusurundan kaynaklandığının kabul edilmesi, gerektiği gibi, Adli Tıp Raporunda, ameliyattan 45 gün sonra çekildiği ifadelerde belirtildiğinden, bu ifadelerin Davalı tanıklarının beyanlarına göre bu saptamanın yapıldığı, oysa, Davalı tanığı olarak dinlenen ...’nin davada Davalı konumda bulunduğu gibi, diğer tank ...’ın da, esasında tedaviyi gerçekleştirilen hekim olduğu, bu haliyle tanıkların ifadelerine itibar edilemeyeceği, öte yandan davacı tanığı ... ise, beyanında, taburcu edildikten sonra tekrar şanmed hastanesine gittiklerinde tekrar filmini …
 
 Çektiklerini ve kalça kırığının olduğunu ve çürüme başladığını söylediklerini aktarmış olduğu, bu durumda tanığın bu beyanı dikkate alınarak,, Mahkemece, bu konuda yeniden bir değerlendirme yapılarak, Davacı tarafın Adli Tıp raporuna itirazları da dikkate alınarak gerekirse Üniversitelerin ilgili kürsülerinden (ortopedi ve travmotoloji, radyoloji) seçilecek akademik kariyere sahip bilirkişi heyetinden rapor alınarak, kayıtların düzenli tutulmasından davalı hastanenin sorumlu olduğu da gözetilerek hasıl olacak sonuca uygun bir rapor alınması gerekirken, eksik incelemeyle ve yetersiz Adli Tp Raporuna dayalı olarak hüküm tesisi usul ve yasaya aykırı olup, bu sebeple kararın bozulması gerekirken,sehven onandığı bu kez yapılan incelemeyle anlaşıldığından Dairemizin 11.6.2013 gün ve 2013/5590 esas ve 2013/15759 karar sayılı kararının kaldırılmasına ve açıklanan nedenlerle kararın bozulmasına karar vermek gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle,Davacı’nın karar düzeltme isteminin kabulü ile, Dairemizin 11.6.2013 gün ve 2013/5590 esas ve 2013/15759 karar sayılı kararının kaldırılmasına ve açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/22618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566725500)
 
 Davacılar...'un sağ dizindeki menüsküs nedeniyle ameliyat olmak için... Hastanesinde başvurduğunu, bu hastanede Dr. ... tarafından ameliyat edildiğini, operasyon bittiğinde ameliyatın hastanın sağ dizi yerine hiçbir şikayetinin olmadığı sol dizinde yapıldığının anlaşıldığını, durumun yetkililere bildirilmesi üzerine hastadan ve yakınlarından hiçbir izin alınmadan davacı ...'nın sağ dizinden ameliyata alındığını, sol dizinden hiç şikayeti yokken yapılan ameliyat sonrası şişlik, ağrı ve hareket zorluğu oluştuğunu, bu olaylar nedeniyle üzüldüklerini ve manevi sıkıntı yaşadıklarını ileri sürerek .... için 30.000,00 TL ve .....için 10.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile birlikte davalılardan tahsiline karar verilmesini istemişlerdir.
 
@@ -167,6 +183,8 @@ Hükme esas alınan Adli Tıp raporunda "Kişinin kendisine uygulanacak ameliyat
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/21929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561964100)
 
 Davacılar, davacı ...’in 29.03.2003 tarihinde hidrosefali hastalığı bulunan diğer davacı ...'yı doğurduğunu, davacı annenin hamileliği esnasında davalı hastanede çalışan diğer davalı doktora 01.08.2002-02.08.2002, 11.10.2002 tarihinde muayene olup ultrason filmleri çektirdiği halde hidrosefali hastalığını teşhis edememesi nedeni ile kusurlu olduğunu, erken teşhis halinde hastalığın sonlandırılabileceği gibi erken tedaviye başlanabileceğini, davalıların ağır kusurlarının olduğunu, küçük....n hastalığının tedavisinin imkansız olarak dünyaya gelmesi nedeni ile bakıma muhtaç olduğunu, hem annenin hem de diğer davacı eşin maddi ve manevi yönden zarara uğradığını ileri sürerek küçük ... için 72.759,00 TL maddi tazminat, 36.480,00 TL bakıcı masrafı ile davacı anne ve baba için toplam 6000 TL maddi tazminat ile 40.000 TL manevi tazminata karar verilmesini istemişlerdir.
 
@@ -185,6 +203,8 @@ SONUÇ:Yukarıda 1. ve 2.bentte açıklanan nedenlerle davalılar tarafından te
 
 ## Yargıtay 4. HD 2013/11864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989852700)
+
 Davacı, silahlı saldırı sonucu kolundan yaralandığını, Karaman Devlet Hastanesinde davalı doktor ... tarafından ameliyat edildiğini, ameliyatta kullanılmak üzere belirlenen malzemelerin diğer davalı medikal sahibi ... tarafından temin edildiğini, kendisinden platin parasının da tahsil edilmesine rağmen kolunda platin kullanılmadığının anlaşıldığını, haksız eylem nedeniyle maddi ve manevi olarak zarara uğradığını belirterek tazminat talebinde bulunmuştur.
 
 Davalılar, ameliyatın kapalı redüksiyon yöntemi ile yapıldığını, bu yöntemde platin kullanılmasının tıbben gerekli olmadığını, ameliyat sırasında kullanılması muhtemel malzemelerin hasta yakınları tarafından temin edildiğini, tazminat şartları oluşmadığını ileri sürerek davanın reddini savunmuşlardır.
@@ -199,11 +219,15 @@ SONUÇ: Temyiz olunan kararın yukarıda (1) no'lu bentte gösterilen nedenle da
 
 ## Yargıtay 4. HD 2013/8843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264838300)
+
 Dosya kapsamından, davalılardan ...'ın davacı idareye ait hastanede ortopedi uzmanı olarak görev yaptığı, davalı tarafından yapılan ameliyat sonrasında hastanın kardiak arrest sonucu öldüğü, uyandırma işlemi sırasında davalının hastanede bulunmadığı, yine ameliyat tarihinde anestezi uzmanının izinli olduğu ve anestezi teknikerleri ile operasyonun yapıldığı anlaşılmaktadır. Davalının, hastanın ölümünde kişisel kusurunun hangi oranda olduğuna dair bir bilirkişi raporu alınmamıştır. Şu durumda, hastane şartları, beklenmeyen durumlar gibi ölüm olayına etkili olabilecek hususlar araştırılarak, davalının kusur oranı konusunda uzman bilirkişi heyetinden rapor alınmalı ve rücuun kapsamı buna göre belirlenmelidir. Bu husus gözönüne alınmaksızın eksik incelemeye dayalı kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalılardan ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/3351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531967600)
 
 Davacı, davalı hastanenin reklamlarında şeker hastalarının iyileşmeyen yaralarının “Hiperbarik Oksijen tedavisi” ile iyileştirildiğini görerek davalı hastaneye başvurduğunu, ortopedi doktoru olan diğer davalı tarafından muayene edilerek oksijen tedavisine başlandığını, ancak her geçen gün bacağındaki ağrılarının arttığını, buna rağmen doktorun tedaviye devam ettiğini, sol ayak orta parmağının kangren olduğunu ve ameliyatla alındığını, buna rağmen doktorun ısrarla tedaviye ettiğini, kesilen parmağının enfeksiyon kaparak uzun süre iyileşmediğini, ayağının gittikçe kötüleşmesi üzerine başka bir hastaneye başvurduğunu, orada diğer ayak parmaklarının da alındığını, kendisine yanlış ve bilinçsizce bir tedavi uygulandığını, hastanenin bu tedaviyi uygulamak için ruhsatının bulunmadığını ve doktorun da konunun uzmanı olmadığını, tedavi nedeniyle hastaneye seans başı ücret ödediğini, araçla gidip gelmek hatta bazen şoför tutmak zorunda kaldığını, yeme içme vs harcamalarda bulunduğunu ileri sürerek, fazlaya ve manevi tazminata ilişkin hakları saklı kalmak üzere 7.000-TL maddi tazminatın faizi ile davalılardan tahsiline karar verilmesini istemiştir.
 

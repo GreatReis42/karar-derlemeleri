@@ -55,13 +55,19 @@ BK.nun 105. maddesinde düzenlenen munzam zarar alacağının, asıl alacak dava
 
 ## İstanbul BAM 8. HD 2026/1196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217766500)
+
 Munzam zarar; alacağını vaktinde borçludan alamayan alacaklının malvarlığında iradesi dışında meydana gelen ve temerrüt faizinin üzerinde bulunan zarar olup, her ne kadar munzam zararın olduğu hususunun alacaklı tarafından ispatlanması durumunda alacaklının temerrüt nedeniyle uğradığı ve temerrüt faizini aşan bakiye zararının borçludan tahsilini talep edebilmesi 6098 sayılı Borçlar Kanunu'nun 122.maddesi kapsamında mümkün ise de, karşılanması öngörülen faizi aşan zararın, genel ekonomik olumsuzlukların (-ülkede cari enflasyon oranı, yüksek ve değişken döviz kurları, mevduat faizleri-) dışında, davacının durumuna özgü, somut vakıalarla ispatlanması gereken bir durum olmasına, başka bir ifadeyle munzam zararın, somut olarak ispatının gerekmesine, olumsuz ekonomik verilere üzerinden varsayıma dayalı hesap yapılamayacak olmasına,…
 
 ## İstanbul BAM 8. HD 2026/1195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217757200)
+
 Munzam zarar; alacağını vaktinde borçludan alamayan alacaklının malvarlığında iradesi dışında meydana gelen ve temerrüt faizinin üzerinde bulunan zarar olup, her ne kadar munzam zararın olduğu hususunun alacaklı tarafından ispatlanması durumunda alacaklının temerrüt nedeniyle uğradığı ve temerrüt faizini aşan bakiye zararının borçludan tahsilini talep edebilmesi 6098 sayılı Borçlar Kanunu'nun 122.maddesi kapsamında mümkün ise de, karşılanması öngörülen faizi aşan zararın, genel ekonomik olumsuzlukların (-ülkede cari enflasyon oranı, yüksek ve değişken döviz kurları, mevduat faizleri-) dışında, davacının durumuna özgü, somut vakıalarla ispatlanması gereken bir durum olmasına, başka bir ifadeyle munzam zararın, somut olarak ispatının gerekmesine, olumsuz ekonomik verilere üzerinden varsayıma dayalı hesap yapılamayacak olmasına,…
 
 ## İstanbul BAM 8. HD 2026/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217722800)
 
 Munzam zarar; alacağını vaktinde borçludan alamayan alacaklının malvarlığında iradesi dışında meydana gelen ve temerrüt faizinin üzerinde bulunan zarar olup, her ne kadar munzam zararın olduğu hususunun alacaklı tarafından ispatlanması durumunda alacaklının temerrüt nedeniyle uğradığı ve temerrüt faizini aşan bakiye zararının borçludan tahsilini talep edebilmesi 6098 sayılı Borçlar Kanunu'nun 122.maddesi kapsamında mümkün ise de, karşılanması öngörülen faizi aşan zararın, genel ekonomik olumsuzlukların (-ülkede cari enflasyon oranı, yüksek ve değişken döviz kurları, mevduat faizleri-) dışında, davacının durumuna özgü, somut vakıalarla ispatlanması gereken bir durum olmasına, başka bir ifadeyle munzam zararın, somut olarak ispatının gerekmesine, olumsuz ekonomik verilere üzerinden varsayıma dayalı hesap yapılamayacak olmasına,…
 
@@ -96,8 +102,6 @@ Munzam zararda ise, geçmiş günler faizi ile karşılanamayan bir zararı oldu
 Munzam zararda ise, geçmiş günler faizi ile karşılanamayan bir zararı olduğunu kanıtlamak zorundadır. TBK'nın 120. maddesi ile geçmiş günler faizinin nasıl belirleneceği düzenlenmiş iken, 122. (818 sayılı BK'nın 105. maddesi) maddede buna ilişkin bir düzenlemenin yer almamış olması da davacının zarara uğradığını kanıtlama yükünde olduğunu göstermektedir. Salt ülkenin içinde bulunduğu ekonomik olumsuzluklar munzam zararın kanıtı olarak kabul edilemez. O halde davacının munzam zararını genel ekonomik olumsuzluklar dışında, somut vakıalarla kanıtlaması gerekir. Ancak somut zararın kanıtlanması halinde ekonomik veriler dikkate alınarak zarar miktarı belirlenebilir, (HGK'nın 31.10.2007 2007/701-800 Esas, 798 Karar) (Yargıtay 17. Hukuk Dairesinin 18.3.2013 tarih ve 2012/11411 Esas, 2013/3535 Karar sayılı ilamı).
 
 ## Konya BAM 3. HD 2023/2998 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977104300)
 
 Kural olarak, sigorta ilişkisinde hasar bedelinin hiç ödenmemesi veya geç ödenmesi halinde sigorta ettiren, TBK.nun 122 nci maddesi uyarınca munzam zarar adı altında ayrıca oluşan zararlarını da isteyebilir. TBK.nun 105/1 nci maddesine göre, alacaklının uğradığı zarar, temerrüt faizinden fazla olduğu takdirde, borçlu kendisine hiçbir kusur isnat edilemeyeceğini ispat etmedikçe bu zararı dahi tazmin ile yükümlüdür. Her ne kadar yasa hükmünde temerrüt faizini aşan bir zarardan söz edilerek, zararın türü ve özellikleri konusunda bir açıklık bulunmamakta ise de, buradaki zararı, borçlu temerrüde düşmeden borcunu ödemiş olsaydı alacaklının mal varlığının kazanacağı durum ile temerrüt sonucu ortaya çıkan ve oluşan durum arasındaki fark, temerrüt faizi ile karşılanamayan, onu aşan bölüme tekabül eden zarar şeklinde ifade etmek mümkündür. Munzam zararda her olayın kendi yapısı ve özelliği içerisinde değerlendirme yapılması, taraflar arasındaki hukuki ilişki gözetilerek zararın belirlenmesi gerekir.
 

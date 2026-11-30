@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090473000)
+
 İlk derece mahkemesince; dosya kapsamına alınan bilirkişi heyet raporu ile, kazanın meydana gelmesinde, davalı sürücü ...'in tamamen kusurlu olduğu, davacı tarafça müteveffa ...'nun destek olduğu hak sahibine yaptığı ödemenin yerinde olduğu, kazada kömürlüğü hasar gören ...'e yapılan ödemenin de kadr-i maruf olduğunun belirlendiği, davacının, davalılara rücu hakkı bulunduğu, alacağın likit olmaması sebebiyle icra inkar tazminatı talebinin reddi gerektiği kanaati ile; "1-Davanın KABULÜ İLE; 2-Davalı borçlunun.... Sayılı icra takip dosyasına yaptığı itirazın iptali ile takibin 84.725,00-TL asıl alacak bakımından kaldığı yerden devamına,3-İcra inkar tazminatına ilişkin talebin alacak likit bulunmadığından reddine" karar verilmiş, karara karşı davalı ... vekilince istinaf kanun yoluna başvurulmuştur.
 Davalı ... vekilinin istinaf nedenleri; kazanın meydana gelmesinde araç sürücüsü olan diğer davalı ...'in herhangi bir kusuru bulunmadığı, her ne kadar kaza anında diğer davalının ehliyetnamesinin olmadığı ileri sürülmüş ise de davalının sürücü belgesinin bulunduğu, ehliyetnamesinin bulunmadığı halde dahi kazanın sürücü belgesi bulunmamasından kaynaklı olarak meydana gelip gelmediği araştırılmadan ve bu hususa yönelik kusur incelemesi yapılmadan karar verilmesinin hatalı olduğu, davaya konu kazada vefat eden ...'nun yaşlı ve bakıma muhtaç olduğu, eşi ...'ya destek olamayacağı göz ardı edilerek davacı tarafça tazminat ödemesi yapılmasının hatalı olduğu, bilirkişi raporuna itirazlarının dikkate alınmadığı hususlarına ilişkin olup, davalı vekili istinaf aşamasında sunduğu beyan dilekçesi ile; kazaya karışan sigortalı aracı uzun süreli kira sözleşmesi ile dava dışı kişiye kiraladığını, aracın işleteni olmadığını bildirmiştir.Dava, .. poliçesi kapsamında zarar gören 3. kişilere ödenen tazminatın, sigortalıdan rücuen tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -31,6 +33,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Başlıkta bilgileri yazılı bulun
 
 ## İstanbul BAM 43. HD 2024/1741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101155000)
+
 Hasar ihbarı yapılmasından sonra yaptırılan ekspertiz incelemesinde, meydana gelen hasarın Türkiye'den havayoluyla Malezya'ya yapılan sevkiyat sırasında muhtemelen yapılan aktarmalar ve tahliyeler esnasında emtianın sert kaba elleçlenmesi, yağmur suyuna maruz kalması sonucu oluştuğunun ve hasarın teminat dahilinde olduğunun rapor edilmesi üzerine davacı sigorta şirketi tarafından 09.07.2019 tarihli banka dekontu ile 7.141,75 USD sigortalı hesabına ödenmiş ve buna ilişkin ibraname ile her türlü talep ve dava hakkı davacı sigorta şirketine temlik ve devredilmiştir.Davacı takip alacaklısı tarafından davalı takip borçluları aleyhine ... sayılı takip dosyasında "sigortalı ... A.Ş.'ye ait ilaç cinsi emtiaların borçluların sorumluluğunda ... sefer sayılı uçuşları nedeniyle uğramış olduğu zarar sebebiyle sigortalıya ödenen tazminatın rücu talebi" sebebine dayanılarak 7.141,75 USD'nin tahsili istemiyle 05.09.2019 tarihinde ilamsız takip başlatılmış, itiraz üzerine takip durmuştur.Davacı taraf, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca 3.746,73 USD alacağa ilişkin itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.
 Davalı tarafça diğer savunmaların yanı sıra husumet itirazında bulunulmuştur.Türk Ticaret Kanunu'nun (TTK) 1472. maddesi uyarınca; sigortacının, sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir. Sigortacı; ancak, sigortalısının meydana gelen zarardan dolayı üçüncü kişilere karşı dava hakkı varsa bu hakka ödediği bedel oranında halef olacaktır.Taşımaya konu ithalata ilişkin satıcı ...
 
@@ -39,6 +43,8 @@ Davalı tarafça diğer savunmaların yanı sıra husumet itirazında bulunulmu�
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekili ve davalı ... Şubesi vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084640000)
 
 …
 
@@ -50,6 +56,8 @@ Karar tarihinde yürürlükte bulunan AAÜT'nin 13/4. maddesine göre ise maddi 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl davada davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin 26/06/2024 Tarih 2021/798 Esas 2024/443 Karar sayılı kararın HMK'nun 353(1)b-2 gereği KALDIRILMASINA; "Asıl davada; 1-Davalılar ... Lojistik Limited Şirketi ile ... hakkındaki davanın kısmen kabulü ile İstanbul Anadolu ... İcra Dairesinin ... Esas sayılı icra dosyasında takibe itirazın asıl alacak miktarı üzerinden iptaline …
 
 ## Sakarya BAM 7. HD 2024/1445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084461300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ... şirketinin davalıya doğan zararı hiç bildirmediğini, 21.07.2016 tarihinde işlem yaparak Evolog Nakliyat'a ödeme yaptığını ancak sigorta şirketinin davalı şirkete işbu zarar hakkında bildirimde bulunulmadığı gibi talebin de zamanaşımı süresi geçtikten sonra istendiğini, bu nedenle zamanaşımına uğradığını, davalı şirket ile sigorta sözleşmesi akdeden Evolog Nakliyat arasında sadece taşıma navlunu üzerinde anlaşma sağlandığını, konteynır taşımaları ile ilgili iş güvenliği mevzuatı gereği müvekkili şirket sürücülerinin yüklemeye, boşaltmaya nezaret etmelerine izin verilmediğini, davalı şirketin işbu davaya konu olan taşıma sözleşmesinin Gümrük mevzuatına göre T1 türü bir taşıma olduğunu, ana taşıyıcının Evolog Nakliyat Limited Şirketi olduğunu, taşıma teamülleri gereği ana sorumlunun da Evolog Nakliyat olduğunu, Evolog Nakliyatın en üst limitte taşıma navlunu alıp bir alt taşıyıcılara yükünü taşıttığını, dolayısıyla davalı firmanın taşıdığı ürünlerin ilk taşıtıcısı olan ve Evolog ile anlaşan CSUN firması ile, taşıma koşulları, taşıma güvenliği, malın cinsi, yükleme gibi taşımanın sağlıklı yapılıp sonlanmasını sağlayan tüm bilgiler
 hususunda Evolog Nakliyatın muhatap ve bilgi sahibi olduğunu, davacının davayı açmakta haksız olduğunu, davacı ... şirketinin ekspertiz raporu üzerinden müvekkiline icra açmakla beraber bu alacağın doğrudan davalıya yönlendirilemeyeceğini, davalı şirketin direkt olarak sigorta sözleşmesinin tarafı olmadığı gibi işbu ekspertiz raporunun hazırlanması ve sovtaj değerlendirilmesi yapılırken de bundan haberdar olmadığını, zarara konu ürünlerin taşıma koşullarına göre yüklenmediğini; kazalı konteyner açıldığında davalı firmanın fotoğraflardan da anlaşılacağı gibi malın güvenliği düşünülerek gerekli paketlemenin ve paletlenmenin yapıldığını, fakat yükün sağa sola kaymaması için kalan boşlukların doldurulması için hiçbir lashing faaliyeti işleminin yapılmadığını fark ettiğini; davalı firmanın işbu yükün yanlış yüklenmesinde bir dahli bulunmadığını beyanla; davanın reddine karar verilmesini talep etmiştir.
@@ -71,6 +79,8 @@ Asliye Ticaret Mahkemesi’nin 06.02.2019 tarih, 2018/155 Esas, 2019/75 Karar sa
 
 ## İstanbul BAM 43. HD 2024/1437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081413700)
+
 Dava; Türkiye – Almanya arasında karayoluyla taşınırken taşıyıcının tesislerinde çalınıp bulunamayan yük nedeniyle tazminat ödeyen sigortacının taşıyıcıya karşı halefiyete dayalı başlatılan icra takibine itirazın iptali davasıdır.
 
 …
@@ -84,6 +94,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İstanbul BAM 17. HD 2024/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088622800)
+
 Şti.'nin iş yerinin mimari projesini çizdiği ve dekorasyon konusunda danışmanlık hizmeti verdiği, elektrik panosunun yapım işini üstlenmediği, dosyaya sunulan faturalarda elektrik panosunun diğer davalı ... Elektrik şirketi tarafından yapıldığı anlaşılmakla olayda bu davalı şirketin sorumluluğu bulunmadığından bu davalı şirket yönünden davanın reddine karar verilmesi yerindedir. Hükme ve denetime elverişli teknik bilirkişi raporları ile tanık anlatımlarına göre, yangının çıkmasında %75 oranında kiracı davalı iş yeri işleticisi ... San. ve Tic. Ltd. Şti. sorumlu olduğundan teminat kapsamında olan olay nedeniyle sigortacısı davalı ... Sigorta şirketi de sorumlu olacaktır. Kapatılan Y. 17. HD. 14.6.2012 T. 2012/3832 E. 2012/7812 K. Sayılı ilamı; "Dava, TTK’nun 1301.maddesine dayanılarak açılan rücuen tazminat istemine ilişkindir.
 Davacı ve davalı sigorta şirketlerinin de imzalarının bulunduğu ve 1.4.2005 tarihinde yürürlüğe giren “sigorta şirketlerinin birbirlerine olan rücu taleplerinin hızlandırılması hakkında protokolün 2/A maddesi uyarınca davalı sigorta şirketinin temerrüt tarihinin belirlenmesi ve 5. maddesi gereğince de olayda ek puan ilave edilerek ticari faize karar verilmesi gerekmektedir." şeklindedir. Dosya kapsamına her iki sigorta şirketi tarafından da bir protokol sunulmamıştır. Yine davalı sigorta şirketine karşı davaya itirazın iptali davası olarak devam edilmemiştir. Tazminat davası olarak dava açılmıştır. Rücuen tazminat davalarında ödeme tarihinden itibaren faiz talep edilebilir. Zaten olayda da takip tarihi(03/08/2015) ve ödeme emrinin davalıya tebliğ tarihi (07/08/2015) davacı sigorta şirketinin ödeme tarihinden (15/08/2015) önce olduğundan davalı sigorta şirketi ödeme tarihinden itibaren taleple bağlı şekilde işleyecek yasal faiziyle birlikte zarardan sorumlu olacaktır. Faizin başlangıç tarihi yönünden davalı tarafın istinaf sebebi bulunmadığından davacının bu yöndeki istinaf talebi de yerinde değildir. Kapatılan Y. 17. HD. 13/11/2019 T. 2016/16062 E. 2019/10594 K sayılı ilamı;
 “Dava, TTK 1301. maddesine dayalı olarak açılan rücuan tazminat istemine ilişkindir. Müteselsil sorumluluk Yasadan kaynaklanan bir sorumluluktur.
@@ -92,6 +104,8 @@ Borçlar Kanunu'nun "müşterek borçluların mesuliyeti" başlığını taşıy
 Şti'nin %25 kusurlu olduğu belirlenmiştir. Davacı vekili, sigortalısına ödediği işyeri zararının tamamının davalılardan müteselsilen alınmasını talep etmiştir. Davacının davasını teselsül hükümlerine göre açmasına, ödediği zararın tamamının davalılardan müteselsilen tahsilini talep etmesine, müteselsil sorumlulukta kural olarak borçlulardan her birinin borcun tamamından sorumlu olmasına, kusurun paylaştırıldığı durumlarda zarar görenin isterse tüm hasar sorumluları hakkında dava açabileceği gibi sadece bunlardan birisinden de hasarın tamamını isteyebilmesine göre kusuru olan davalıların tazminatın tamamından müştereken müteselsilen sorumlu olduğu tarafların kusurunun iç ilişkide değerlendirilmesi gereken bir husus olduğu gözetilerek sonucuna göre karar verilmesi gerekirken yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.” şeklindedir.
 
 ## İstanbul BAM 43. HD 2024/1351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071401500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava, davacı tarafça poliçe kapsamında dava dışı sigortalıya ödenen bedelin rücuen tahsili amacıyla başlatılan takibe itirazın iptali istemine ilişkindir. Davalı tarafça yetki ilk itirazında bulunulmuş olup itirazın iptali davası için HMK'da özel bir yetki düzenlemesi bulunmamakta olup genel yetki kurallarının geçerli olduğu,davanın dayanağının davacı sigortalısı ...
 
@@ -106,6 +120,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 14. HD 2024/1317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072161400)
+
 05.02.2021 tarihli ek bilirkişi raporunda; derdest davada tartışılan “... numaralı aracın sol ön ve sol arka lastiklerinde sürtünmeden kaynaklanan deformasyon hasarı ile ... numaralı aracın arka lastiğinde deformasyona bağlı olan 1.680,80 TL tutarındaki hasar dışında kalan diğer araçlar üzerindeki hasarların; “niteliği ve niceliği” itibariyle davalının kusurundan değil; teamüllere uygun bir şekilde yeni araçların, “açık taşıtla” taşınmasına bağlı harici rizikolara bağlı olduğundan, davalı nakliyeci ...'un davacıya ve/veya kendi akidi konumundaki davacının dava dışı sigortalısı ...'e karşı tazminat bağlamında “sorumluluğunun doğmadığı”, dava dosyasında, davanın dayandığı takip tarihinden önce davalının davacı karşısında mütemerrid durumda olduğunu tevsik eden bir belge bulunmadığından, davanın kabulü halinde davalı tarafın (hükmolunacak tazminat tutarının) takip tarihinden itibaren işleyecek faizden de sorumlu tutulabileceği belirtilmiştir. Mahkemece, yukarıda yer verilen gerekçelere istinaden davanın kısmen kabulüne karar verilmiştir.
 TTK'nın 875. maddesi gereğince, taşıyıcı, eşyanın taşımak üzere teslim alınmasından teslim edilmesine kadar geçen süre içinde, eşyanın ziyaından, hasarından veya teslimindeki gecikmeden doğan zararlardan sorumludur. TTK'nın 876. maddesinde, sorumluluktan kurtulma üst başlığı altında, ziya ,hasar ve gecikmenin taşıyıcının en yüksek özeni göstermesine rağmen kaçınamayacağı ve sonuçlarını önlemeyeceği sebeplerden meydana gelmişse taşıyıcının sorumluluktan kurtulacağına yer verilmiştir. TTK'nın 878. maddede ise özel haller başlığı altında, TTK'nın 878/1-a bendinde, sözleşme veya teamüle uygun olarak üstü açık bir aracın kullanılmış olması yahut güverteye yükleme yapılması hali, ziya, hasar veya teslimdeki gecikmeden dolayı taşıyıcının sorumluluktan kurtulacağı haller arasında belirtilmiştir. Somut olayda, dava dışı şirket ile davalı şirket arasında taşıma sözleşmesi neticesinde araçların nakillerinin gerçekleştirildiği, söz konusu taşıma sırasında bir kısım hasarların meydana geldiği anlaşılmaktadır.
 
@@ -118,6 +134,8 @@ Kabul 1.024,94 TL asıl alacak için işlemiş faiz olan 69,27 TL ile kabul edil
 HÜKÜM: Yukarında açıklanan gerekçelerle;A-Davalı vekilinin istinaf başvurusu yönünden; 1-İlk derece mahkeme kararının HMK'nın 341/2. maddesi gereğince karar tarihi itibariyle miktar yönünden kesin olduğundan, davalı vekilinin istinaf dilekçesinin HMK'nın 352/1.b ve 346. maddeleri gereğince reddine,2-Davalı tarafından yatırılan istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince davalıya iadesine,3-Davalı tarafından yapılan kanun yolu giderlerinin kendi üzerinde bırakılmasına,B-Davacı vekilinin istinaf başvurusu yönünden; Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının işlemiş faiz alacağı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2024/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051700200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 27/05/2021 tarih 2019/507 Esas 2021/430 Karar sayılı kararında;''.... Her ne kadar davalılar tarafından derdest davada tartışılan hasar için Montreal Sözleşmesinin 31.
 

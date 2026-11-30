@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/11400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714677700)
+
 Davacı, davalının bankadan kullanmış olduğu kredi nedeniyle kendisinden tahsil edilen masrafların iadesi için T.C.
 
 …
@@ -37,6 +39,8 @@ Davalı, bankaca ödemenin yapıldığının bilgilendirmesinin asıla değil ve
 SONUÇ: Yukarıda birinci bentte ve ikinci bentte açıklanan nedenlerle Adalet Bakanlığının HMK'nın 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz talebinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/7141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697541100)
 
 Davacı; 25/12/2017 tarihinde yapılan kontrol sırasında elektrik abonesi olan davalının sayaç faz girişinden sayaç faz çıkışina kanca atmak suretiyle kaçak elektrik kullandığının tespit edildiğini, bu durumun tutanağa bağlanmasından sonra davalı hakkında kaçak tahakkuku yapıldığını, akabinde davalının kaçak elektrik kulanmadığı iddiasıyla kaçak tahakkukuna dair işlemin iptali için tüketici hakem heyetine başvurduğunu, böyle bir iddianın mahkemede ileri sürülebilecek olmasına rağmen tüketici hakem heyeti tarafından davalının başvurusunun kabulüne karar verildiğini, ayrıca kaçak elektrik tutanağının aksi sabit oluncaya kadar geçerli resmi belgelerden olduğunu ancak tüketici hakem heyetince abonenin ya da tanığın imzasının bulunmaması nedeniyle belgenin eksik düzenlendiğinin ve resmi belge niteliğinde olmadığının kabul edildiğini ileri sürerek; Akçakale İlçe Tüketici Hakem Heyeti tarafından verilen 13/03/2018 tarihli kararın iptalini talep etmiştir.
 
@@ -54,9 +58,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığının HMK'nın 363 ü
 
 ## Yargıtay 20. HD 2019/4624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387800)
+
 Ankara 16. Tüketici Mahkemesince, davacının borçlu olmadığının tespitini talep ettiği ve hakem heyetince davalıya iadesine karar verilen tutarın hesap işletim ücreti olduğu ve 6502 sayılı Kanun kapsamında değerlendirilemeyeceği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## Yargıtay 13. HD 2018/12142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479948900)
 
 Davacı, davalı şirket ile dershane hizmeti almak amacıyla aralarında sözleşme yaptıklarını, maddi durumu ve sağlık durumunun uygun olmaması nedeniyle kursa devam edemeyeceğini dershane müdürüne bildirmiş olmasına rağmen, diğer belgelerle birlikte kendisine imzalatılan senet nedeniyle aleyhine takip başlatıldığını, takip konusu yapılan senetin nama yazılması gerektiği halde emre düzenlenmiş olması ve her bir taksit ödemesi için ayrı ayrı senet düzenlenmesi şartının ihlal edilmiş olması nedenleriyle senetin gerçersiz olduğunu ileri sürerek; ... 29.İcra Müdürlüğü'nün 2015/13082 sayılı dosyası nedeniyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -69,6 +77,8 @@ Dava, kurs hizmetine karşılık verilen senet nedeniyle başlatılan takipte, b
 SONUÇ: Yukarıda belirtilen nedenlerle Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına temyiz talebinin kabulü ile ... 6.Tüketici Mahkemesi'nin 05.12.2017 tarih 2016/907 E., 2017/550 K. sayılı kararının sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/2269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418747900)
 
 Davacı, ilgili adreste davalının elektrik abonesi olduğunu,hakkında 13.02.2014 tarihinde kaçak tutanağı tutulduğunu,bu tutanağa itiraz ettiğini ancak itirazının reddedildiğini,kendisinin tarafına tahakkuk ettirilen borçları zamanında ödediğini,buna rağmen ilgili kaçak tutanağına istinaden hakkında 2.528,02 TL borç tahakkuk ettirildiğini, ancak sayaca hiçbir müdahalede bulunmadığını,söz konusu tutanağın gerçeğe aykırı olduğunu ileri sürerek,fazlaya ilişkin hakları saklı kalmak üzere 2.528,02 TL ‘lik kaçak tahakkukundan borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -86,6 +96,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğin
 
 ## Yargıtay 19. HD 2018/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409360600)
+
 Davacı vekili, davalı banka tarafından davacı aleyhine kredi kartı borcu için başlatılan takipte talep edilen temerrüt faizinin (takip öncesi ve takip sonrası işletilen) kanuna aykırı olduğunu iddia ederek, bu aykırılığın ve kanuna uygun faiz oranının tespitini talep ve dava etmiştir.
 
 Davalı vekili, davanın görevli mahkemede açılmadığını, davacının davalı ile ticari kredi imzaladığını, davacının faiz oranlarının hukuka aykırı olduğu yönündeki iddiasının yerinde olmadığını savunarak davanın reddini istemiştir.
@@ -98,6 +110,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle T.C. Adalet Bakanlığı’nın 22.02.2
 
 ## Yargıtay 15. HD 2018/40 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403640500)
+
 Kesin hesaplar ile kesin kabul tutanağının onaylanmasından sonra kesin hakediş düzenlenecek olup, somut olayda kesin hakediş idarece 25.03.1998 tarihinde onaylanmış ise de 25.03.1998 tarihli kesin hakedişe yüklenici ortak girişim tarafından "Halen Tahkim Heyetinde görülmekte olan alt-temel ve diğer birim fiyatlardaki tüm talep haklarımız mahfuz olmak kaydı itirazı ile" itiraz edildiği ve yüklenici ortak girişimi oluşturan şirketlerce, 28.02.1996 tarihinde ve kesin kabul tutanağının onaylanmasından önce taraflar arasında imzalanan 05.03.1987 tarihli ... Otoyolu Kazancı ... Oto yolunun (bağlantı yolları dahil) proje, yapımı ve 1 yıllık bakım işine dair sözleşme ve 14.12.1989 tarihli 1 nolu ek sözleşme kapsamında kesin hesaba esas teşkil edecek 32 alacak kalemi ve alt-temel imalatı nedeniyle ödenen iş bedeli yönünden borçlu olmadığının tespitine ilişkin eldeki davanın dayanağı olan hakem davasının açıldığı anlaşılmaktadır.
 
 …
@@ -107,6 +121,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen dosya davacıların�
 …
 
 ## Yargıtay 13. HD 2016/17895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274350900)
 
 Davacı, davalı tarafından ... 4. İcra Müdürlüğü’nün 2013/5700 Esas sayılı dosyası ile hakkında takip başlatıldığını ancak kendisinin davalı firmadan hiç alışveriş yapmadığı gibi İstanbul ilinde dahi bulunmadığını ileri sürerek, 3965,19 TL üzerinden yapılan takibe borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -119,9 +135,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararın
 
 ## Yargıtay 20. HD 2016/8560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280104600)
+
 Kooperatif üyesi esnaf tarafından kullanılan krediye ilişkin masrafın tüketiciye iadesine dair Tüketici Sorunları Hakem Heyeti kararının hukuka aykırı olduğunu iddia edilerek davalı tarafından başlatılan takibe ilişkin borçlu olmadığının tespitini talep ettiği eldeki davada davacı tacir ise de, davalının esnaf olduğu anlaşıldığından, ticari dava niteliğinde olmayan uyuşmazlığın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 13. HD 2016/3226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225937800)
 
 Davacı, davalı spor kulübü ile Profesyonel Futbolcu sözleşmesi imzalandığını, sözleşmeye göre alacakları olan 67.511 TL maç başı alacağının ödenmediği gibi para cezası verildiğini, sportif başarısızlık gerekçesiyle para cezası verilemeyeceğini, kulüp yönetmeliğinde verilen cezanın dayanağının bulunmadığını, ayrıca disiplin yönetmeliğinin kendisine ve TFF tebliğ edilmediğini,usulüne uygun bir disiplin yönetmeliğinin bulunmadığını ileri sürerek; 67.511 TL alacağın sözleşmede belirlenen ödeme tarihlerinden itibaren yasal faizi ile tahsiline ve davalı tarafından uygulanan 10.000 TL para cezası nedeniyle borçlu bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -140,6 +160,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün 
 
 ## Yargıtay 3. HD 2015/18572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135876400)
+
 Davacı vekili, dava dilekçesi ile; davalı tarafından, davacı aleyhine fatura borcundan kaynaklanan icra takibi yapıldığını; davacının, davalı ile sözleşme imzalamadığını, hat alıp kullanmadığını, sahtecilik yapanlar hakkında kamu davası açıldığını ileri sürerek; 2.563.80 TL takip bedelinden borçlu olmadığının tespitine ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, cevap dilekçesi ile; davanın reddini ve kötüniyet tazminatına hükedilmesini istemiştir.
@@ -154,6 +176,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 19. HD 2015/14648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192956400)
+
 Davacı vekili, davalının iki farklı kredi kartı ve ek hesabı dolayısıyla müvekkili bankaya borçlandığını, söz konusu borca istinaden müvekkili bankanın davalının hesabından 2.248,82 TL miktarda takas ve mahsup hakkını kullandığını, davalının ise tüketici hakem heyetine başvurusuyla yapılan mahsup bedelinin iadesi yönünde karar alındığını, alınan kararın hakem heyetinin görevine girmediğini, ayrıca 1.750,00 TL'nin davalının hesabına iade edildiğini ileri sürerek, hakem heyeti kararının kaldırılması ile müvekkili bankanın borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin maaş hesabından talimat olmadan kredi kartı borcuna ilişkin kesinti yapılmasının hukuka aykırı, hakem heyeti kararının usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -165,6 +189,8 @@ Taraflar arasındaki uyuşmazlık 4822 sayılı kanunla değişik 4077 sayılı 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/17023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88612900)
 
 Davacı vekili dilekçesinde; müvekkilinin, satın aldığı konut nedeniyle 27.09.2012 tarihinde davalı dağıtım şirketine başvurarak abonelik sözleşmesi imzaladığını; ancak, davalı dağıtım şirketinin konutun önceki döneme ait tüketim borcunu gerekçe göstererek elektriğini kestiğini; bu nedenle, 15.11.2012 tarihli taksitlendirme protokolünü imzalamak zorunda kalan müvekkilinin, haksız olarak tahsil edilen meblağın iadesi için tüketici sorunları hakem heyeti başkanlığına başvurduğunu, hakem heyetinin müvekkilini haklı bularak haksız olarak tahsil edilen meblağın iadesine karar verdiğini, söz konusu kararın iptali için davalı dağıtım şirketinin açtığı davanın reddedildiğini ileri sürerek; müvekkilinin taksitlendirme protokolündeki 2.305,98 TL tutarındaki borçtan sorumlu olmadığının tespiti ile bugüne kadar ödediği toplam 1.369,18 TL nin istirdatını talep etmiştir.
 
@@ -182,6 +208,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2014/9052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289271600)
+
 Davalı, husumet itirazında bulunmuş ve haksız açılan davanın reddini savunmuştur.
 
 …
@@ -190,6 +218,8 @@ Dosyadaki belgelerden davacı ile davalı GSM şirketi arasında, düzenlenen ka
 2011 tarihinde ilamsız icra takibi yaptığı, Hakem Heyetince 04.07.2011 tarihinde faturaların iptali ve kampanya harici kısım yönünden aboneye gerekli bilgilendirilme yapılmadığından istemin kabulüne karar verilerek faturaların iptali ile kampanya bedeli kadar borçlu olduğunun tespitine karar verildiği, icra dosyasında ödeme emrinin davacıya 01.07.2011 tarihinde tebliğ edildiği, davacının icra dosyasına yasal itiraz süresi içerisinde kısmen itirazda bulunmuş, kısmen ödeme yapmış ise de, davalı şirket tarafından itiraz süresi dolmadan ve takip kesinleşmeden davacı aracı üzerine 06.07.2011 tarihinde ilk haczin konulduğu, haksız olarak konulan bu ilk haczin kaldırılmasından sonra davacı itirazı üzerine duran takibe ve taraflar arasında Tüketici Mahkemesinde Hakem Heyeti kararına itiraz davası sürmekte olmasına karşın davalı vekilince istenen haciz ile davacının evine hacze gidilerek 13.03.2012 tarihinde ikinci haczin tutanağa bağlandığı, eldeki davanın ise haksız olarak yapılan bu iki haciz işlemine dayalı olarak açıldığı anlaşılmaktadır.
 
 ## Yargıtay 13. HD 2013/17545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664106000)
 
 Davacı, davalı kulllandığı kredi nedeniyle 2.700,00 TL dosya masrafının iadesi için Tüketici sorunları Hakem Heyetine başvurduğunu, hakem heyetince bu bedelin iadesine karar verildiğini ileri sürerek hakem heyeti kararının iptaline karar verilmesini istemiştir.
 
@@ -205,6 +235,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; mahkeme kararının gerekçesinin yuka
 
 ## Yargıtay 3. HD 2013/7899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256623200)
+
 Davacı vekili dava dilekçesinde; davacının aleyhine icra takibi başlatıldığını, takipte belirten hattın davacı tarafından kullanılmadığını, davacının kimlik bilgileri kullanılarak abonelik başvurusu yapıldığını, hattın açıldığını, Cumhuriyet Başsavcılığına şikayette bulunulduğunu, soruşturma dosyasında imzanın davacıya ait olmadığının tespit edildiğini, belirterek borçlu olmadığının tespitine ve %40 tazminata karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; tüketici sorunları hakem heyetinin görevli olduğunu, takip durduğundan davacının hukuki yararının bulunmadığnı, hattın satışının bayilerce yapıldığını, tazminat talebinin yerinde olmadığnıı belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -218,6 +250,8 @@ Mahkemenin genel hükümlere göre davaya bakmakla görevli olduğu halde davac�
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 15. HD 2012/7980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517298100)
 
 Dava, faiz alacağının tahsili istemine ilişkin olup, hakem heyetince davanın kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
 
@@ -236,6 +270,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itiraz
 
 ## Yargıtay 13. HD 2010/5313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773385700)
+
 Davacı, davalı şirketin yetkili bayii ile görüntülü telefon aboneliği sözleşmesini imzaladığını, sadece telefon makinesini kullanmak suretiyle görüşme yapabileceğini düşünerek sözleşmeyi imzaladığını, ancak daha sonradan bunun ancak internet üzerinden gerçekleştirilebileceğini öğrendiğini, yetkili bayiinin yanlış bilgilendirmesi ve esaslı hata nedeniyle imzalamış olduğu sözleşmeyi iptal ettirmek üzere başvuruda bulunduğunda ise, 400,00 TL cezai şart ödenmesi halinde talebinin kabul edileceğinin bildirildiğini, oysa bu talebin haksız şart niteliğinde olduğunu ileri sürerek, görüntülü telefon aboneliği sözleşmesinin iptaline, talep edilen 87,00 TL ve 21 ay boyunca ödenmesi gereken aylık 29,00 TL nedeniyle borçlu bulunmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, davacının serbest iradesi ile videofon taahhütnamesi imzaladığını, görüntülü konuşma hizmetini sağlayacak olan telefon cihazının da davacıya teslim edilip, sistemin kullanıma hazır hale getirildiğini, sözleşmenin açık hükmü gereğince, 24 aylık süreden önce videofon hizmetinden vazgeçilmesi durumunda, ücretsiz olarak verilen cihazın bedeli olan KDV dahil 400,00 TL’nin ve varsa diğer borçların ödenmesi gerektiğini savunarak, davanın reddini dilemiştir.
@@ -247,5 +283,7 @@ Dava, taraflar arasındaki, görüntülü telefon aboneliği sözleşmesinin ipt
 SONUÇ : 1. bent gereğince, temyiz dilekçesinin reddi yönündeki 12.11.2009 tarihli ek kararın kaldırılmasına …
 
 ## Yargıtay 19. HD 2009/7750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884965900)
 
 Uyuşmazlık, hakem kararı ile hüküm altına alınan inşaat işleri yaptırılmasından doğan alacağın tahsili amacıyla yapılan takibe ilişkin menfi tespit istemine dair olup, uyuşmazlığın niteliğine göre, kararın temyiz incelemesi Dairemizin görevi dışındadır.

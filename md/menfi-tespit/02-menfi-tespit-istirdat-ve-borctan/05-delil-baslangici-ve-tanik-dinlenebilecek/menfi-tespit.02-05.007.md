@@ -144,6 +144,8 @@ Karşıyaka Asliye Ticaret Mahkemesinin 11.10.2023 tarih 2022/650 E. - 2023/660 
 
 ## Adana BAM 9. HD 2026/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203714200)
+
 Davalı vekili, davacı, dilekçesinde müvekkil ile aralarında faize para alışverişinden dolayı müvekkilden birden fazla borç senedi aldığını beyan etmiş ise de bu durum gerçeği yansıtmadığını, müvekkilinin davalıdan almış olduğu borca karşılık alacağını tahsil edebilmek amacıyla icra takibinde bulunmuş ve akabinde icra dairesi tarafından ödeme emri düzenlendiğini, müvekkil hiç bir zaman vermiş olduğu borç para için faiz talep etmediğini, HMK madde 200 "Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin yapıldıkları zamanki, miktar veya değerleri ikibinbeş yüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 
 …
@@ -187,6 +189,8 @@ Dosya kapsamı itibariyle davacının yetkilisi olduğu şirketten kendisine ke�
 Davacı vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 21. HD 2026/605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201624000)
 
 Davacı vekili, müvekkilinin ayakkabı imalatı yaptığı sırada içine düştüğü ekonomik kriz ve tecrübesizliğinden faydalanan davalı tarafından, faizle borç verme (tefecilik) ilişkisi kapsamında baskı, hile ve korkutma yoluyla boş bir senede imza attırıldığını, davalının hukuki ve ticari hiçbir dayanağı bulunmayan bu senedi sonradan 535.000,00 TL gibi fahiş bir bedelle ve "malen" kaydı düşerek doldurup Ödemiş İcra Müdürlüğü’nün 2021/930 E. sayılı dosyası üzerinden icra takibine koyduğunu, taraflar arasında senedin bedelini haklı çıkaracak ne bir ticari ilişki ne de yakın bir akrabalık bağı bulunmadığını, davalının savcılık ifadesinde senedin "verilen altın karşılığı" alındığını iddia etmesine rağmen kendisinin sarraf olmadığını ve tanık beyanlarına göre sistematik olarak tefecilik faaliyeti yürüttüğünü, nitekim davalı hakkında Ödemiş Cumhuriyet Başsavcılığı’nın 2021/3368 sayılı dosyası ile tefecilik ve dolandırıcılık suçlarından soruşturma yürütüldüğünü, müvekkilinin şahsi ve ailesel huzurunun bu süreçte bozulduğunu, halihazırda işsiz olması nedeniyle dava masraflarını karşılama gücünün bulunmadığını ileri sürerek; müvekkilinin adli yardım talebinin kabulü ile soruşturma dosyası dikkate
 alınarak takibin tedbiren durdurulmasına, müvekkilinin 31/10/2020 düzenleme tarihli,10/11/2020 ödeme tarihli ve 535.000,00 TL bedelli senet nedeniyle borcunun bulunmadığının tespitine, dava konusu senedin iptaline, davacı aleyhine yapılan Ödemiş İcra Müdürlüğü 2021/930 E.

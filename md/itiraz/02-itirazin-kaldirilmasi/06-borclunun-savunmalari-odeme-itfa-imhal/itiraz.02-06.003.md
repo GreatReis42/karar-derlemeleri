@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/2212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890678600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı yazılı kararı ile; takip konusu kira sözleşmesinde TBK'nın 583. maddesinde düzenlenen şartların oluşmaması nedeniyle kefiller yönünden istemin reddi gerektiği, İlk Derece Mahkemesince borçlu ... ... Ltd.Şti. hakkında itirazın kaldırılması yönünden hüküm kurulmadan tahliye kararı verilmesinin hatalı olduğu, borçluların itiraz dilekçelerinde talep edilen kira bedeline rakam belirtmek suretiyle itiraz etmedikleri, kira sözleşmesindeki kiranın yıllık ödeneceğine dair düzenleme karşısında borçlunun değişik tarihlerde kira ödemesi yapmasının ödeme tarihinin değiştirildiği anlamına gelmeyeceği, borçlular tarafından istinaf dilekçesi ekinde sunulan ödeme dekontları ile takip konusu kiralardan 2021 yılı Ocak, Şubat, Mart, Nisan ve Mayıs aylarına ait kiraların ödendiğinin ve 30 günlük ödeme süresi içerisinde de takip konusu kiraların tamamının ödendiğinin ispatlanamadığı ve bu suretle temerrüdün oluştuğu belirtilerek, borçlular ... ...
 Ltd.Şti. ile ...'ın istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararı kaldırılarak yeniden hüküm kurulmak suretiyle, adı geçen borçlular yönünden istemin reddine, alacaklılar aleyhine takip konusu asıl alacak üzerinden %20 oranında kötüniyet tazminatına hükmedilmesine, borçlu ... ... Ltd.Şti. yönünden istemin kabulü ile adı geçen borçlunun itirazının kaldırılmasına ve takibin devamına, takipten sonra yapılan ödemelerin icra dosyasında dikkate alınmasına, borçlu şirket aleyhine takip konusu asıl alacak üzerinden %20 oranında icra inkar tazminatına hükmedilmesine ve borçlu kiracı şirketin taşınmazdan tahliyesine hükmedilmiştir.
 
@@ -30,6 +32,8 @@ Ltd.Şti. ile ...'ın istinaf başvurularının kabulü ile İlk Derece Mahkemes
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894050900)
 
 Davacı vekili dava dilekçesinde; ödenmeyen kira borçlarına ilişkin takipte davalının yetkiye itiraz ettiğini, borcunun bulunmadığını belirterek haksız itiraz ettiğini ileri sürerek borçlunun itirazının kaldırılması ile takip konusu alacağın en az % 20'si oranında tazminata hükmedilmesine ve borçlunun takip konusu taşınmazdan tahliyesini talep etmiştir.
 
@@ -44,6 +48,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887358600)
+
 Somut olayda borçlular süresinde icra dairesine verdiği itiraz dilekçesinde borca ve ferilerine itiraz etmiş iseler de 16.07.2019 tarihli istinaf dilekçesinde İİK 68 maddesi kapsamında borcu ödediklerini ileri sürdükleri ancak borcun ödendiğinin İİK'nın 68 maddesinde yazılı belgelerle ispatlayamadıkları anlaşıldığından itirazın kaldırılmasına karar verilmesi usul ve yasaya uygundur.
 
 …
@@ -51,6 +57,8 @@ Somut olayda borçlular süresinde icra dairesine verdiği itiraz dilekçesinde 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921948700)
 
 Davalı borçlu istinaf başvurusunda; cevap dilekçesini tekrarla alacaklıya TBK'nın 136. maddesi uyarınca herhangi bir borçlarının bulunmadığı ve İlk Derece mahkemesince itirazlarının incelenmediği iddiasıyla kararın kaldırılarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -64,6 +72,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887355900)
+
 Davacı vekili dava dilekçesinde; davalı borçlu aleyhine örnek 7 ödeme emrine uygun takip başlatıldığını, borçlu vekili tarafından yasal süre içinde borcu olmadığını belirterek asıl alacağa, faize ve ferilerine itiraz edilmesi üzerine takibin durdurulmasına karar verildiğini, davalı borçlu tarafından dayanak belgedeki imzaya itiraz edilmediğini, borca itirazında haksız olduğunu, herhangi bir ödemenin yapılmadığını belirterek borca itirazın kaldırılmasına, borçlu aleyhine %20 tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -75,6 +85,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile bo
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888587700)
 
 Davalı borçlu cevap dilekçesinde; kira ödemelerinin banka aracılığıyla yapıldığını savunarak davanın reddini talep etmiştir.
 
@@ -89,6 +101,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891289700)
+
 Takibe konu aylara yönelik yapılan kira ödemeleri gösterecek şekilde ... Türk Katılım ... A.Ş.'den hesap dökümünün celp edildiği, dosyanın uzman bilirkişiye tevdii edildiği, raporun usul ve yasaya uygun olduğu, İİK'nın 269/c-1 maddesine göre itirazın yasal dayanağının bulunmadığı, takip hukuku yönünden geçerli bir ödeme belgesi sunamayan borçlunun itirazının yerinde olmadığı gerekçesiyle; borçlunun ... 3. İcra Müdürlüğü'nün 2021/1888 Esas sayılı icra dosyasına yapmış olduğu itirazın kaldırılması ile takibin devamına, borçlunun temerrüdü sabit olmakla; taraflar arasındaki aktin feshine, borçlunun "... Caddesi No: 103 A / B .../ ..." adresindeki taşınmazdan tahliyesine, takibe kötü niyetle itiraz edip takibin durmasına neden olan borçlunun takip konusu asıl alacak olan 64.900,00 TL'nin %20'si oranında (12.980,00 TL) inkar tazminatı ile sorumlu tutulmasına karar verilmiştir.
 
 …
@@ -96,6 +110,8 @@ Takibe konu aylara yönelik yapılan kira ödemeleri gösterecek şekilde ... T�
 İlk Derece Mahkemesi kararının hüküm bölümünün (1) numaralı bendinin silinerek karar metninden çıkarılmasına, yerine “... 3. İcra Müdürlüğü'nün 2021/1888 Esas sayılı icra dosyasına yapmış olduğu itirazın kaldırılması isteminin kısmen kabulüne, takibin 64.900,00 TL asıl alacak ve 2.799,59 TL olmak üzere toplam 67.699,59 TL üzerinden devamına” cümlesinin yazılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888596300)
 
 Tarafların sözleşmede kira ödemelerinin taşınmazın tümüyle boşaltıldığı tarihte başlaması, ancak bu tarihin hiçbir şekilde sözleşme tarihinden itibaren 1 yılı geçmemesi şeklinde kira başlangıç sürelerini kararlaştırdıkları, takip dosyasına yapılan itirazda kira sözleşmesine herhangi bir itirazda bulunulmadığı gibi sözleşme altındaki imzaya da itiraz edilmediğinden kira sözleşmesinin kesinleştiği, borçlunun ödeme iddiasında bulunmadığı gibi İİK'nın 296/c maddesi gereğince bir ödeme belgesi sunmadığı, yalnızca kira sözleşmesinin başlamadığı, kiralanın yerin kendisine teslim edilmediği iddiası ile borca itiraz ettiği, dar yetkili icra mahkemesinin genel mahkemede açılan ayıbın giderilmesi, sözleşmenin feshi, kira bedelinde indirim gibi bir davayı bekletici mesele yapmasının mümkün olmadığı gerekçesi ile itirazın kesin olarak kaldırılmasına, asıl alacağın %20'si oranında icra inkar tazminatının borçludan alınarak alacaklıya verilmesine karar verilmiştir.
 
@@ -105,6 +121,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888602700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; borçlu tarafından icra müdürlüğüne yapılan itirazda kira sözleşmesinin varlığına ve sözleşmedeki imzaya itiraz edilmediğinden sözleşmenin İİK'nın 68. maddesi anlamında belge olduğu, itirazın kaldırılması talebi dava olmadığından arabuluculuk kurumunun uygulanmayacağı ve İİK'nın 269/c maddesi gereğince borçlu tarafından borcun ödendiğinin ispatlanamadığı gerekçeleri ile İlk Derece Mahkemesi kararının yerinde olduğu belirtilerek borçlunun istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -112,6 +130,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; b
 ... 26. İcra Hukuk Mahkemesi’nin 03.12.2020 tarih ve 2019/495 E. - 2020/679 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/1303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888533000)
 
 Davacı alacaklılar dava dilekçesinde; davalı kira sözleşmesi gereğince üzerine düşen ifa yükünü yerine getirmeyerek kira bedelini ödemediğinden temerrüde düştüğünü, bu nedenle borçlu hakkında adi kira ve hasılat kiralarına ilişkin (örnek 13) ilamsız icra takibi başlatıldığını, dosya borçlusunun kiracı 23.09.2021 tarihinde borca itiraz talebinde bulunarak takibin durdurulduğunu, davalı borçlunun temerrüde düştüğü 2018/2019 yılına ilişkin alacakları hakkında ... 2. Sulh Hukuk Mahkemesi 2019/466 Esas sayılı dava dosyası üzerinden tahliye ve alacak davasının devam ettiğini, davalı borçlu itiraz dilekçesinde kira sözleşmesini reddetmeyerek, alacaklı görünen tarafa herhangi bir borcu olmadığını iddia ederek borca, faiz ve ferilerine itiraz ettiğini, davalı kiracının haksız ve hukuki dayanaktan yoksun itirazının kaldırılmasını ve taşınmazdan tahliyesini karar verilmesini talep etmiştir.
 
@@ -129,6 +149,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 6. HD 2023/1157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886940000)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri tarafından davalı borçlu aleyhine işçi alacaklarından kaynaklı ilamlı icra takibi yapıldığını, borçlu şirketin yapılan icra takiplerine rağmen geçen zaman içinde borcunu ödemediğini, icra takip dosyalarının "iflas yolu ile adi" takibe çevrildiğini, davalının alacağı sürüncemede bırakmak amaçlı kötü niyetli itirazda bulunduğunu, borcun varlığı hakkında hiç bir tereddüt yokken haksız itiraz edildiğini ileri sürerek itirazların kaldırılmasına ve davalı şirketin iflasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -144,6 +166,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ay
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886668800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -161,6 +185,8 @@ Borçlular vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 12. HD 2023/949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891268700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı yazılı kararı ile; İlk Derece Mahkemesinin alacaklının istinaf başvurusunun süreden reddine dair ek kararının yerinde olduğu belirtildikten sonra, borçlu tarafından takip dayanağı kira sözleşmesinin feshedildiği belirtilmiş ise de, borçlunun sözleşmedeki imzayı ayrıca ve açıkça inkar etmemesi nedeniyle artık borçlu kiracının kira borcunu ödediğini ispat etmesi gerektiği, kira sözleşmesindeki kira borcu kesinleştiğinden üçüncü bir kişinin kiracı olduğuna ve kira bedeline yönelik istinaf nedenlerinin yerinde olmadığı ve borçlu tarafından İİK'nın 269/c maddesi gereğince takip konusu aylara ilişkin kiraların ödendiğinin ispatlanamadığı gerekçeleriyle, alacaklının ek karara yönelik ve borçlunun asıl karara yönelik istinaf başvurularının ayrı ayrı HMK'nın 353/1-b-1 maddesi gereğince reddine hükmedilmiştir.
 
 …
@@ -168,6 +194,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı yazılı kararı ile; İl
 ... 1. İcra Hukuk Mahkemesinin 12.10.2021 tarih, 2020/706 E.- 2021/889 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873405100)
 
 Davalı cevap dilekçesinde; icra takibine yapılan itirazın kaldırılması için açılmış olan davanın şartlar oluşmadığından bu aşamada mümkün olmadığını, davacı tarafından mahkemeye İİK md.
 
@@ -182,6 +210,8 @@ bulunmadığı, ipoteğin belirtilen niteliği borçlunun itirazında ve yargıl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887080400)
 
 Davacı alacaklılar/ kiralayan vekili dava dilekçesinde; Borçlunun ek kira sözleşmesi gereği 30.5.2020 tarihinde ödemesi gereken 200.000 TL'yi ödemediğini, eksik ödeme yaptığı için haklı nedenle iade edildiğini, borçlunun itirazında kira akdini ve imzayı reddetmediğini, İİK 269/c maddesi uyarınca belge ibraz edemediğini, her ne kadar borçlu tarafça icra dosyasına 200.000,00 TL ödenmiş ise de itirazı kayıtla ödendiğini ve itiraz varlığını devam ettirdiğini ileri sürerek borçlu/kiracının haksız itirazının kaldırılmasına, %20'den aşağı olmamak üzere inkar tazminatına hükmedilmesi ve taşınmazdan tahliyesine karar verilmesini talep etmiştir.
 
@@ -198,6 +228,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ki
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980238200)
 
 Davacı-karşı davalı vekili dava dilekçesinde;...37. Noterliğinin 11.02.2011 tarih 4498 yevmiye numaralı vekaletnamesi ile davalıya, şirket tarafından genel vekaletname verdiğini, davalının bu vekaletname ile...4.
 
@@ -217,6 +249,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2023/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887379500)
+
 Davacı alacaklı vekili dava dilekçesinde; davalının 01.05.2007 başlangıç tarihli kira sözleşmesi ile ... mahallesi, 186 Sokak, No:6 Flash Otel ... ... adresinde kiracı olarak bulunduğunu, kira bedellerinin takip tarihine kadar toplam 122.405,00 TL olduğunu, ödenmeyen kira bedellerinin tahsili için takip başlatıldığını, davalı borçlunun itirazının haksız ve dayanaksız olduğunu beyanla davalının takipteki itirazının kaldırılmasına, davalı aleyhine icra inkar tazminatına hükmedilmesine ve kiralanan taşınmazdan tahliyesine karar verilmesini, talep etmiştir.
 
 …
@@ -234,6 +268,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885426000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı şirketin bir dönem yönetim kurulu üyeliğini yaptığını, huzur hakkı ücretlerinin ödenmemesi nedeniyle iflas yoluyla adi takibe giriştiklerini, davalının takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın kaldırılmasını ve davalı şirketin iflasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -250,6 +286,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1. 
 
 ## Yargıtay 12. HD 2022/10971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840767300)
+
 Takipte dayanağı olan ve karara esas alınan 01.03.2018 başlangıç tarihli 1 yıl süreli kira sözleşmesi ve ödenecek kira bedeli konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin ön yüzünde kira bedelinin “her yıl, yıllık peşin” olarak ödeneceği kararlaştırılmakla birlikte, sözleşmenin hususi şartlar 5. maddesinde kira bedelinin ayın ilk 5 gününde ve her ay peşin ödeneceği düzenlenmiştir. Buna göre kira bedelinin ne zaman ödeneceği konusunda uyuşmazlık bulunmaktadır. Borçlu da cevap dilekçesi ile kira bedelinin aylık olarak ödendiğini ileri sürmektedir. Kira bedelinin aylık ödenmesi gerektiğinin kabulü halinde ise takip tarihi itibariyle muaccel hale gelen ve ödenmeyen kira bedelinin bulunmadığı anlaşılmaktadır.
 
 …
@@ -257,6 +295,8 @@ Takipte dayanağı olan ve karara esas alınan 01.03.2018 başlangıç tarihli 1
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi'nin 31.12.2021 tarih ve 2020/2522 E. - 2021/2831 K. sayılı kararının KALDIRILMASINA ve İstanbul 19. İcra Hukuk Mahkemesi’nin 02.10.2020 tarih 2020/542 Esas 2020/1245 Karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/9109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869028800)
 
 Davacı vekili, davalıların murisi ...’un 01.05.2009 tarihinde müvekkilinden aldığı 100.000 Euro borcun karşılığında 30.10.2009 vadeli aynı miktarlı bonoyu verdiğini, murisin sağlık durumu sebebiyle bonoyu ödeyemeyeceğini belirterek birkaç defa süre aldığını, bu arada vefat ettiğini, bononun takibe konulduğunu, mirasçıların itirazı üzerine İcra Hukuk Mahkemesince takibin iptal edildiğini, tekrar takibe geçildiğini, davalıların itirazı ile takibin durduğunu, İcra Hukuk Mahkemesine sunulan raporda imzanın murise ait olduğunun tespit edildiğini, ancak neticede davanın reddedildiğini ileri sürerek temel ilişkiye dayalı dava açma hakkı saklı kalmak kaydıyla TTK’nın 732. maddesi uyarınca davalıların Bodrum 1.
 

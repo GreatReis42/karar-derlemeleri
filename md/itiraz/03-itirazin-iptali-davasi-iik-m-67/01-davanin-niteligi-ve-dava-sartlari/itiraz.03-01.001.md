@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/1001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638312000)
+
 Davacı vekili 12.11.2013 harç tarihli dava dilekçesinde; Kars 2. İcra Dairesinin 2012/1146 E. sayılı dosyasında yapılan icra takibinde davalının 04.11.2012 tarihli itiraz dilekçesi ile borca ve ferilerine itiraz etmesi üzerine takibin durduğunu, yapılan itirazda herhangi bir neden belirtilmediği gibi itirazın da haklı bir yanı bulunmadığını ileri sürerek takibe vaki itirazın iptaline, takibin devamına, davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
 …
@@ -38,6 +40,8 @@ Dava, kasko sigorta poliçesi kapsamında sigortalıya ödenen tazminatın rücu
 Bu açıklamalardan, sonra asıl uyuşmazlık konusu olan, davacının 01.04.2010 tarihli takibin yenilemesi talebinin ve icra dairesince bu talebin reddine ilişkin olarak verilen 05.05.2010 ret kararının 818 sayılı Borçlar Kanunu’nun (BK) 136/2 maddesi uyarınca 2918 sayılı Karayolları Trafik Kanunu’nun (KTK) 109/2. maddesindeki iki yıllık zamanaşımını kesen bir muamele olarak sayılıp sayılamayacağı hususu tartışılarak çözüme kavuşturulmalıdır. Bunun için de takip hukuku ile zamanaşımı arasındaki ilişki ve BK’da yer alan hükümler irdelenmelidir.
 
 ## Yargıtay HGK 2014/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84038000)
 
 Davalı S.. D.. vekili, talebin zamanaşımına uğradığını, davacının faiz talebinin haksız ve fahiş olduğunu, ticari faiz istenemeyeceğini ileri sürerek davanın reddini savunmuştur.
 
@@ -61,6 +65,8 @@ Alacaklı takip konusu alacakla ilgili, borçlunun itiraz ettiği alacağı içi
 
 ## Yargıtay HGK 2013/1505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77596400)
+
 Mahkemece, taraflar arasında işçi işveren ilişkisi bulunmadığından ayrıca 4904 sayılı özel yasada göreve ilişkin bir düzenleme bulunmadığından dava dilekçesinin görev yönünden reddine, karar kesinleştiğinde ve talep halinde dosyanın yetkili ve görevli Antalya Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
 
 …
@@ -79,11 +85,15 @@ Bilindiği üzere, itirazın iptali davası, müddeabihi takip konusu yapılmı�
 
 ## Yargıtay 5. HD 2025/7357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198316300)
+
 İtirazın iptali davasında usulüne uygun olarak başlatılmış ve itirazla durmuş bir takibin varlığı dava şartıdır. İtirazın iptali davasını gören mahkemenin, icra takibinin yapıldığı icra dairesinin yetkisine yönelik itirazı öncelikle incelemesi gerekir. Mahkemenin yetkisine yönelik bir itirazın var olup olmaması, bu sonuca etkili değildir. Eş söyleyişle, itirazın iptali davasında, mahkemenin yetkisine itiraz edilmiş olsun veya olmasın, mahkeme öncelikle, icra dairesinin yetkisine yönelik itirazı inceleyerek kesin olarak sonuçlandırmalıdır. Kaldı ki, itirazın iptali davasını görme yetkisi, takibin yapıldığı yer mahkemesine aittir. O nedenle, mahkemenin, icra dairesinin yetkisine yönelik itirazı incelemesi doğaldır. Bu yetki itirazının incelenmesi sonucunda, mahkeme, kendisinin yetkili olup olmadığını da belirlemiş olacaktır.
 
 İlamsız bir takipte yetkili icra dairesi de 2004 sayılı Kanun'un 50 nci maddesinin yollaması ile 6100 sayılı Kanun'un genel hükümlerine göre belirlenecektir. 6100 sayılı Kanun'un 6 ncı maddesine göre genel yetkili icra dairesi, davalı gerçek veya tüzel kişinin takibin yapıldığı tarihteki yerleşim yeri icra dairesidir. Yine aynı Kanun’un 16 ncı maddesine göre ise haksız fiilden doğan uyuşmazlıklarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi icra dairesi de yetkilidir. Aynı Kanun’un 10 uncu maddesine göre ise sözleşmeden doğan davaların sözleşmenin ifa edileceği yer mahkemesinde de açılabileceği hüküm altına alınmış olup, bu sebeple sözleşmeden doğan para borcunun tahsili için başlatılan takipte, sözleşmenin ifa edileceği yer icra dairesi de yetkili kılınmıştır. Takibin konusu sözleşmeden kaynaklı para borcu olduğunda, 6098 sayılı Kanun'un 89 uncu maddesine göre, aksi kararlaştırılmadıkça para borçları alacaklının ödeme zamanındaki yerleşim yerinde ifa edilecektir.
 
 ## Yargıtay 11. HD 2025/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123386800)
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, .... Liman İşletmeciliği A.Ş.'nin ise davalı tarafından taşınması kararlaştırılan yüklerin yükleme ve boşaltma işlemlerini yürüttüğünü, ... numaralı rıhtıma yükleme yapılırken müvekkili şirkete ait bir kısım boş tankların dış kısmında 17.02.2015 tarihinde hatalı yükmeden kaynaklı olarak sürtünme nedeniyle boya hasarı ve çizikler meydana geldiğini, yine aynı gün davalı işçilerin rıhtım üzerinde sapanladıkları 1000-T- 007 numaralı tankı, geminin 3 numaralı ambarı içerisinde yer alan alabanda altındaki istif yerine bırakmaya çalışırken anılan parça üzerinde bulunan borunun ağır hasar aldığını ve teslimin gerçekleşmediğini, müvekkili şirketin uğramış olduğu zararın karşılanmadığını bunun üzerine Mersin 3.
 
@@ -110,6 +120,8 @@ VI. SONUÇ :Yukarıdaki bent uyarınca davacı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2024/8657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109106600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin murisine ait ticari işletmenin davalı tarafından devralınmasına rağmen müvekkili murisinin vefatından sonra dahi davalının devir protokolüne göre ödemekle yükümlü olduğu meblağı ödemediği, ödenmeyen devir bedelinin tahsili için başlatılan takibe davalı tarafından haksız ve hukuka aykırı şekilde itiraz edildiği gerekçesiyle itirazın iptaliyle alacağın tahsiline, davalının %20 oranında icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -130,6 +142,8 @@ VI. SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle Böl
 
 ## Yargıtay 11. HD 2024/8054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095106500)
+
 Davalı vekili cevap dilekçesinde; müvekkili şirketlerden biri olan ... Petrol Nak.
 
 …
@@ -141,6 +155,8 @@ Petrol... Şti'ne ödeme emri tebliğ edilmiş ise de; hakkında alacaklı taraf
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066219800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile ... Pet. Ür.
 
@@ -161,6 +177,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/5256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060094200)
+
 Davalılar vekili cevap dilekçesinde; itirazın iptali davasında geçerli bir icra takibinin bulunmasının zorunlu olduğunu, müvekkilleri hakkında asliye ticaret mahkemesince verilen kesin mühlet süresi içerisinde davacı tarafın müvekkilleri aleyhine icra takibi başlatıldığını, geçerli takip olmadığından dava şartının gerçekleşmediğini belirterek davanın reddini istemiştir.
 
 …
@@ -177,6 +195,8 @@ reddedilen kısım yönünden davalılar yararına vekalet ücretine hükmedildi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116962800)
 
 Davacı vekili; taraflar arasında Paristanbul Evleri doğal granit döşeme işinin davacı tarafından yapılması hususunda anlaşma sağlandığını, davacının iki ayrı fatura ile hak ettiği iş bedellerinin ödenmemesi nedeniyle başlattıkları icra takibinin haksız itiraz neticesinde durduğunu ileri sürerek, takibe vaki itirazın iptali ile %20 icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -195,6 +215,8 @@ Davalı vekili; taraflar arasında sözleşme bulunmadığını, davacıya herha
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulüyle, İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesinin 17.11.2022 tarihli kararının gerekçesi değiştirilerek ve hüküm fıkrasının A)-B bendinin birinci paragrafındaki "133.455,51 TL" ibareleri hükümden çıkarılarak yerine "121.927,06 TL" ibarelerinin yazılmasına, A)-B bendinin ikinci paragrafındaki "133.455,51 TL" ibareleri hükümden çıkarılarak yerine "121.927,06 TL" ibareleri ve "...bu miktar üzerinden" ibaresinden sonra "tahsilde tekerrür olmamak kaydıyla" ibarelerinin yazılması ile "26.691,11 TL" ibareleri hükümden çıkarılarak yerine "24.385,41 TL" ibarelerinin yazılmasına ve kararın değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043487100)
 
 Davacı vekili dava dilekçesinde; dava konusu olayda taraflar arasında bir mal alım satım ilişkisinin mevcut olduğunu, bunun mal alım satımına yönelik şifahi bir sözleşme olduğunu, bu sözleşme ilişkisi gereği müvekkilinin sözleşme konusu malı teslim borcunu yerine getirdiğini, ancak davalı tarafın para borcunu ödemediğini, TBK'nın 89. maddesine göre para borçlarının alacaklının ödeme zamanındaki yerleşim yerinde ifa edileceğini, faturaların alt kısmında da ihtilaf halinde Kahramanmaraş Mahkemelerinin yetkili olduğunun belirtildiğini, bu faturalara karşı 8 gün içerisinde herhangi bir itirazda bulunulmadığını, Kahramanmaraş mahkemelerinin ve icra dairelerinin yetkisinin kabul edildiğini, faturalara karşı herhangi bir itiraz bulunulmadığından söz konusu faturalar ve münderecatının kabul edildiğini, borçlu şirket ile müvekkili şirket arasındaki ticari ilişkinin vergi dairesine bildirilen BA-BS formları ile açıkça görüldüğünü, borçlu tarafça resmi kayıtlara işlenen bu faturaların bedellerinin taraflarına ödenmediğini, müvekkili şirket ile resmi kayıtlarla sabit olan bu ticari ilişkiden dolayı herhangi bir borçlarının olmadığı iddiasının ispat yükünün borçlu tarafa ait olduğunu ileri
 sürerek taraflarınca Kahramanmaraş İcra Müdürlüğünün 2019/1609 esas sayılı takip dosyasına yapılan itirazın iptaline, takibin devamına, davalının %20'den aşağı olmamak üzere icra inkâr tazminatı ödemesine karar verilmesini talep ve dava etmiştir.
@@ -215,6 +237,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/2524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051532600)
+
 Davacı vekili dava dilekçesinde; taraflar arasında çiğ süt alım-satımı için sözleşme yapıldığını, müvekkilinin sözleşmede belirtilen miktarda sütü her gün davalı şirkete teslim etmek istediğini ancak davalı şirketin taahhüt ettiği günlük süt miktarını hiçbir zaman alamadığını, bu durumun faturalar ve diğer ticari defterler ile sabit olduğunu, sözleşmeden sonrakı ilk birkaç ay davalının aldığı süt miktarının bedellerini düzenli olarak ödediğini ancak devam eden aylarda ödeme günlerine uymadığını, müvekkilinin sözleşme gereği tüm yükümlülüklerini yerine getirdiğini ileri sürerek davalının icra takibine yaptığı itirazın iptaline, takibin devamına ve % 20' den aşağı olmamak üzere icra inkâr tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -231,6 +255,8 @@ Davalı vekili cevap dilekçesinde; davalı tarafın sütün müvekkilince tesli
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965353700)
 
 Davacı; kaçak elektrik kullandığı tespit edilen davalının hakkında başlatılan icra takibine haksız yere itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 

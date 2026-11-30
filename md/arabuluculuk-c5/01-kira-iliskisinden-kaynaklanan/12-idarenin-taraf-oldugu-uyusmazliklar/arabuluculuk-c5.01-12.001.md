@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 35. HD 2023/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913811800)
+
 GEREĞİ GÖRÜŞÜLDÜ DÜŞÜNÜLDÜ; İstinaf isteminde usul işlemleri tamam olduğundan, dairemiz üyesince düzenlenen rapor ve ilk derece mahkemesi dosyasının istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan asıl incelemesinde dairemizce karar verilmesi için eksiklik bulunmadığı; Davacı:Davalı şirket ile aralarında 26/03/2019 tarihli abonelik sözleşmesi düzenlendiğini, bu sözleşmeyi aylık 1.225,00-TL+KDV abonelik ücreti karşılığında 15/03/2019-31/12/2019 tarihleri arasında aboneye; üye, çalışan ve müşterilerine İstanbul Büyükşehir Belediyesi tasarrufunda bulunup ... A.Ş. tarafından işletilen İstanbul İli, Kadıköy ilçesinde bulunan ... lokasyon kodlu ... Caddesi Yol üstü otoparkının 7 araçlık kısmında aylık abonelik ücreti karşılığında kullanılması imkanı sağlandığını, borçlu şirket ile arasında var olan abonelik sözleşmesinin hükümleri gereğince abone şirketin sözleşmeye ilişkin ücret ödeme borcunu yerine getirmediğini, yalnızca 28/03/2019 tarihinde 110,32 TL ödeme yapıldığını, bu süreçte davalı şirketin yaptığı ödemeler sonucu oluşan 28/01/2020 tarihli cari hesap ekstresine göre davalı şirketin borcunun 13.732,25 TL olup bu miktar üzerinden İstanbul Anadolu ...
 İcra Müdürlüğü ... Esas sayılı dosya ile icra takibi başlatıldığını, Borçlu şirketin 08/07/2021 tarihinde borca itiraz ederek takibi durdurduğunu, bunun üzerine itirazın iptali davası açmak üzere ticari dava şartı arabulucuya başvurulduğunu, arabuluculuk görüşmeleri anlaşmama ile sonuçlandığını belirterek davanın kabulüne karar verilmesini talep etmiştir.
 

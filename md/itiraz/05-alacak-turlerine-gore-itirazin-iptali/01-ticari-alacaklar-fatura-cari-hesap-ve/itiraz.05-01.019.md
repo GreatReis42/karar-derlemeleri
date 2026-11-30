@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193243100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında bir takım lisans sözleşmeleri imzalandığını, taraflar arasındaki ilişki kapsamında daha önce imzalanan .../12/2007 tarihli Dublaj Hizmet Sözleşmesinde yer alan ve dava dilekçesinde detaylı belirtilen maddeler ışığında da müvekkili tarafından davalıya dublaj ve materyal ücreti hizmeti de verildiğini, bu kapsamda düzenlenen fatura bedellerinin ihtarnameye rağmen ödenmemesi üzerine, İstanbul .... İcra Müdürlüğünün ... E.sayılı dosyası üzerinden takip başlatıldığını, takibin davalı tarafın haksız ve kötü niyetli itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına, davalı aleyhine % 20’den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -44,6 +46,8 @@ Bu nedenle, özellikle ticaret mahkemelerinde itirazın iptali davalarında gör
 İstanbul ... Fikri ve Sınai Haklar Hukuk Mahkemesi'nin ../11/2023 gün ve 2021/... Esas, 2023/.. Karar sayılı kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196940500)
 
 Davalı vekili, istinaf başvuru dilekçesinde özetle;
 Mahkemenin cevap dilekçesindeki itirazları ile bilirkişi raporu ve ek bilirkişi raporuna karşı ileri sürdükleri olguları incelemeden taraflar arasındaki husumetin kaynağı konuları netleştirmeden raporun hükme esas alınmasının hukuka aykırı olduğunu, davacı tarafça sözleşmenin usulüne uygun feshedilmediğini, her yıl yenilenen ...bayiliği sözleşmesinin mevcut olduğunu, davacı şirket tarafından sözleşmeye istinaden cari hesap borcunun ödenmesi için 16.04.2018 tarihinde ihtarname keşide ettiğini, ancak müvekkili şirketin ihtarnameye yanıt verdiğini içeriğine itiraz etmediğini, davacının söz konusu ihtarnamede hem sözleşmenin feshini, hemde kanopi ve diğer demirbaşların iadesini talep ettiğini, sadece kanopi üzerindeki isim tabelalarının davalıya ait olduğunu, fesih sebeplerinden biri olarak ihtarnamede.... alımlarının durmasının gösterildiğini, oysa davacı şirketin son ürün tesliminden sonra müvekkili şirketin siparişlerinin gönderilmediğini, neden gönderilmediği sorulduğunda ise muhasebe talebi ile durdurulduğunu, yeni alınacak malın bedelinin peşin ödenmek şartıyla sevkiyatı yapılacağının ifade edildiğini, sözleşmede peşin ödemeye dair bir düzenlemenin olmadığını, 29.03.2017
@@ -74,6 +78,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bend
 
 ## Ankara BAM 27. HD 2026/199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196911100)
+
 Davacı vekili: Davalı şirket ile DSİ 11. Bölge Müdürlüğü arasındaki sözleşmeye konu olan “Göl-Su 4. Grup Göletlerin (Tekirdağ Merkez - Ferhedanlı+Karacahalil Gazi)” yapım işinin DSİ'nin de uygun görüşü alınarak müvekkili ile davalı şirket arasında 18.03.2014 tarihinde taşeronluk sözleşmesinin akdedildiğini, taraflar arasındaki sözleşmenin “Fiyat Farkları” başlıklı 9. maddesinde “DSİ ile işveren arasındaki sözleşmenin 14. maddesine göre hesaplanacak olan fiyat farkı taşerona ödenecektir.” denildiğini, DSİ tarafından davalı şirkete 12 hakedişte toplam 1.052.964,99 TL fiyat farkı ödemesi yapıldığını, bu açık hükme rağmen davalı şirketin müvekkiline fiyat farkı bedellerini ödemediğini, müvekkili tarafından KDV bedeli de eklenerek Ankara 12.
 
 …
@@ -98,6 +104,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## İstanbul BAM 15. HD 2026/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196321000)
+
 Dava; taraflar arasındaki eser sözleşmesinden kaynaklanan bakiye alacağın tahsili için davacı yüklenici tarafından başlatışan icra takibine , davalı iş sahibi tarafından yapılan itirazın iptali talebine ilişkin olup, mahkemece davanın kabulüne dair verilen karara karşı davalı vekili tarafından istinaf talebinde bulunulmuştur.Davacı yüklenici vekili; taraflar arasında ticari ilişki, buna bağlı olarak cari hesap bulunduğunu, davacı şirketin yapmış olduğu işleri faturalandırdığı ve davalıya faturaları tebliğ ettiğini, davalı tarafın faturaya veya yapılan işlere bir itirazı olmadığını, yapılan ödemelerden sonra davacı şirketin davalı şirketten bakiye alacağı kaldığını, alacağın tahsili amacıyla İstanbul ...İcra Müdürlüğünün ... esas sayılı dosyasıyla davalı şirket hakkında cari hesaba dayalı ilamsız icra yoluyla takip başlatıldığını, davalının itirazı üzerine takibin durduğunu belirterek; itirazın iptali ile takibin devamına, alacağın %20'si oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 Davalı iş sahibi vekili cevap dilekçesi ile; taraflar arasında yazılı cari hesap sözleşmesi bulunmadığından; davacının alacak iddiasını cari hesaba dayandırmasının mümkün olmadığını, davacının davalı şirketin müteahhitliğini üstlendiği binanın su izolasyon işlerini üstlendiğini, ancak davacının yüklendiği işi yerine getirmediğini, su izolasyonunu eksik ve hatalı şekilde yaptığını, davalı şirkete işi gereği gibi teslim etmediğini, yarım bıraktığını, buna karşılık davalı şirket tarafından davacıya hak edişinin eksiksiz ödendiğini, davacının kusurlu davranışları neticesinde apartman asansörlerini su bastığını ve davalının ciddi zarara uğradığını, davalı şirketin başka bir izolasyon firması olan ...Şti.ile anlaşarak söz konusu işi tamamlatmak zorunda kaldığını, ortada bir borç olmadığı ve davalı şirketin temerrüde düşürülmediğini; davacının faiz isteyemeyeceğini, talep edilen faizin de fahiş olduğunu belirterek; davanın reddini, %20'den az olmamak üzere kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -106,6 +114,8 @@ Davalı iş sahibi vekili cevap dilekçesi ile; taraflar arasında yazılı cari
 davalı tarafından; davacının yaptığı işlerin ayıplı olduğunu ileri sürülmüş ise de buna dair herhangi ayıp ihbarında bulunmadığı, 3. Bir kişiye yaptırdığını iddia ettiği işlerin bitirilmesinden sonra ve davacının düzenlediği faturadan 9 ay sonraya ilişkin olduğu, tarafların tacir oldukları anlaşıldığından istenen faiz oranının yerinde olduğu, mahkemece TTK nun 1530. Maddesine göre tesbit edilen temerrüt tarihine göre hesaplanan işlemiş faizinde doğru olduğu, alacağın davalının da defterine işlediği fatura nedeni ile belli olması sebebi ile icra inkar tazminatına hükmedilmesinin de yerinde olduğu anlaşıldığından; mahkemece davanın kabulüne karar verilmesi isabetli olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 17. HD 2026/195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194814200)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasındaki sözleşmeye istinaden, davacı şirketin göndermiş olduğu araçların ... hasarlarını giderdiğini, ve davacı şirkete fatura keserek ücretini tahsil ettiğini, sözleşmenin yeni koşullara uyarlanmasına rağmen uyarlanmamış gibi davranılmasının hukuka aykırı olduğunu, davacı şirket yetkilisi ile görüşüldüğünü ve iade tutarlarında %20 oranında indirim yapılacağının belirtildiğini, taraflar arasında bu konuda mail yazışmaları bulunduğunu, daha sonra davacı tarafından gönderilen sonraki mailde de indirim yapılmayacağının beyan edildiğini, ancak davacının bu anlaşmaya aykırı hareket ettiğini, işlem temelinin çöktüğünü, davacı iddialarının doğruluğunun kabulü halinde dahi ücret farkının kötü niyetli olarak fazla gösterildiğini, faizin davacının ortak kusuruyla oluştuğunu, icra inkar tazminatı şartlarının oluşmadığını belirterek davanın reddini ve davacının %20 den az olmamak üzere kötü niyet tazminatına mahkum edilmesini savunmuştur.
 

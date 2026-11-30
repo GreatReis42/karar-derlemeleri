@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 1. HD 2025/1631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183856700)
+
 Davacı Vekili İddia ve Beyanlarında Özetle; alacaklı olduğu iddia edilen tarafa 7.500,00TL borcu ve borcun vadesinin de 17/11/2022 tarihi olmasına rağmen açığa atılan imzanın kötüye kullanılarak bedelin ve vade tarihinin farklı doldurulduğunu, bu nedenle ... İcra Müdürlüğünün 2022/.... Esas sayılı takip dosyasındaki takibe ve borca itiraz ettiklerini, ayrıca kambiyo senedindeki rakam ile yazılan bedel ve yazı ile yazılan bedel arasında farklılık olduğunu, yazı ile belirtilen bedelin belirsiz olması sebebiyle yazıdaki bedele de itibar edilemeyeceğinden takibe konu senedin kambiyo senedi vasfında olmadığını beyan ederek öncelikle takibin durdurularak takibin iptali ve İİK gereğince lehine tazminat hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı Vekili Savunma ve Beyanlarında Özetle; açığa atılan imzanın kötüye kullanıldığı iddiasına dayalı beyanların ve taleplerin ancak genel mahkemelerde açılacak bir davada ileri sürülebileceğini, yapılan itirazın haksız ve kötü niyetli bulunduğunu beyan ederek davanın reddi ile İİK hükümleri gereğince davacı taraf aleyhine tazminata hükmedilmesini talep etmiştir.
@@ -38,6 +40,8 @@ Usulüne uygun şekilde icra mahkemesinde açılan itirazın kaldırılması dav
 
 ## Kayseri BAM 6. HD 2025/1502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167434600)
+
 Takip talebinde bulunan alacaklı yapmış olduğu takibin içeriğini ve alacağın kaynağını usulüne uygun olarak belirtmelidir. Başka bir deyişle alacaklı yapmış olduğu takip talebini kontrol yükümlülüğü altındadır. Genel haciz yoluyla yapılan ilamsız icra takibinde alacaklı alacağını bir belgeye bağlamak zorunda olmadığı ve icra dairesinin şeklî inceleme yapmak zorunda olduğu unutulmamalıdır. Kanun bu sıkı şekil şartları nedeniyle; icra ve iflas dairelerinin yaptığı işlemlerin Kanun’a ya da olaya uygun olmaması durumunda icra mahkemelerine yedi gün içinde şikâyet yoluna başvurulabileceğini düzenlemiş ve bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikâyet olunabilineceğini belirtmiştir. Zira İİK’nin 61. Maddesine göre gönderilen ödeme emrinin kendisinden beklenen sonuçları doğurması, ödeme emrinin borçluya tebliğ edilmesi ile mümkündür. Bu tebliğden sonra borçlu süresinde takibe itiraz ettiğinde itiraz ile kendiliğinden duran takibe devam edilebilmesi için alacaklının ya itirazın kaldırılması ya da itirazın iptali yoluna başvurması gerekir. (Yargıtay Hukuk Genel Kurulu 17.06.2021 tarih ve 2017/1299 E. 2021/779 K. )
 
 …
@@ -45,6 +49,8 @@ Takip talebinde bulunan alacaklı yapmış olduğu takibin içeriğini ve alaca�
 Kayseri 1.Asliye Ticaret Mahkemesi'nin 2025/355 Esas sayılı, 26/05/2025 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle itiraz eden karşı taraf davalı ... LTD. ŞTİ vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158558400)
 
 Davalı vekili cevap dilekçesi ile; davacı ile yapılan canlı hayvan alım satımına ilişkin müvekkili şirketin davacı şirkete karşı herhangi bir borcunun bulunmadığını, davacı şirket tarafından gönderilen canlı hayvanlara ilişkin alım bedelinin şirkete ödenmiş olduğunu, ödemelerin müvekkili şirketin ... Bankası ...
 
@@ -61,6 +67,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 İcra ve İflas Kanunu'nun 16 ncı maddesinde icra ve iflâs dairelerinin yaptığı işlemlerin Kanun’a ya da olaya uygun olmaması durumunda icra mahkemelerine yedi gün içinde şikâyet yoluna başvurulabileceği düzenlenmiş; aynı maddenin ikinci fıkrasında ise bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikâyet olunabileceği belirtilmiştir. Zira 2004 sayılı Kanun'un 61 inci maddesine göre gönderilen ödeme emrinin kendisinden beklenen sonuçları doğurması, ödeme emrinin borçluya tebliğ edilmesiyle mümkündür. Bu tebliğden sonra borçlu yasal süresi içinde takibe itiraz ettiği takdirde itiraz üzerine duran takibe devam edilebilmesi için takip alacaklısının ya itirazın kaldırılması ya da itirazın iptali yoluna başvurması gerekir.
 
 ## Sakarya BAM 7. HD 2025/1279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158856300)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı şirket adına kayıtlı ... plakalı araç 25/09/2021 tarihinde Tekirdağ ili, Şarköy ilçesinde tek taraflı yaralamalı trafik kazası geçirdiğini, Kazayı takiben ... plakalı araç ile ilgili açılan hasar dosyasında yapılan inceleme sonucu araca pert işlemi uyugulanmış ve Sompo Sigorta Anonim Şirketi tarafından davalı tarafa hasar tazminatı ödendiğini, Kazaya karışan ve pert işlemi uygulanan araç 17.11.2021 tarihinde trafikten çekilmiş ve dosyada mevcut bulunan Üsküdar 7.
 
@@ -88,6 +96,8 @@ HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere,
 
 ## Sakarya BAM 7. HD 2025/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140292600)
+
 İlk derece mahkemesince; "...Açılan davanın dava şartı yokluğu nedeniyle USULDEN REDDİNE, ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -99,6 +109,8 @@ Davalı tarafından istinaf başvurusuna karşı cevap dilekçesi verilmemiştir
 Kabule göre de; 2004 sayılı İİK 58/3 maddesi gereğince, alacak bir belgeye dayanmakta ise, belgenin aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş, borçlu sayısından bir fazla örneğinin takip talebi anında İcra Dairesine tevdii mecburidir. Ayrıca aynı kanunun 61/1 maddesi 2. Cümlesine göre de, takip belgeye dayanıyor ise, belgenin onaylı bir örneğinin ödeme emri ile birlikte borçluya gönderilmesi gerekir. Takip borçlusu sözü edilen ödeme emrine bu nedenle karşı çıkarsa İİK'nun 16. Md. Doğrultusunda merciiye şikayet yolu ile başvurabilir.
 
 ## İzmir BAM 11. HD 2025/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144336600)
 
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; hükümde Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçelere, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kurallarına göre hukuki ilişkinin doğru nitelendirilmesine, İcra Mahkemelerinin önüne gelen itiraz ve şikayetleri, İcra ve İflas Kanunu'nda düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından kesin hükme bağladığından, anılan mahkemenin kararlarının kural olarak maddi anlamda kesin hüküm niteliği taşımamasına, dava konusu bono üzerindeki imzanın davalıya ait olduğunun tespit edilmiş olmasına göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde görülmemiştir.
 
@@ -120,9 +132,13 @@ Dosya içeriği ve mevcut delillere göre ilk derece mahkemesinin ihtiyati haciz
 
 ## Sakarya BAM 7. HD 2025/721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134772400)
+
 Diğer yandan müflisin yakalanamayan ve nerede olduğu bilinmeyen ..., ..., ..., ....., ....., ..., ..., ... ve .... plaka sayılı araçlar hakkında 25.04.2024 tarihinde fevkalade alacaklılar toplantısı düzenlendiği ve anılan araçların masadan çıkarılmasına karar verildiği, anılan mal varlığı değerinin paraya çevrilmediği, ancak alacaklılar kurulu kararı gereği masadan çıkarıldıkları, çıkarıma işlemine karşı icra mahkemesinde şikayet yoluna da gidilmediği anlaşıldığından tasfiyenin bu şekilde sona erdirildiği anlaşılmıştır.
 
 ## Adana BAM 9. HD 2025/619 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138424200)
 
 Davacı; banka ile dava dışı şirket arasında kredi sözleşmeleri imzalandığını, davalıların bu sözleşmelere kefil olarak katıldığını, kredi borçlarının ödenmemesi üzerine hesapların kat edilerek gönderilen ihtarnamenin sonuçsuz kaldığını ileri sürmüş, davalılar ise; borcun hangi kredi sözleşmesinden kaynaklandığının açıklanmadığını, borcun kaynağı olan sözleşmenin ve bu sözleşmeye kefil olan borçluların ve kefalet miktarlarının tespit edilmesi gerektiğini, kefalet sözleşmelerinin hukuka aykırı düzenlendiğini, tüm bunlar sebebiyle davanın reddine karar verilmesi gerektiğini savunmuşlar, yerel mahkemece işbu davanın reddine karar verildiği, davacı tarafından karara karşı istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
@@ -135,6 +151,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 1-6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince davacı vekilinin ilk derece mahkemesi'nin kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146700500)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...davacının icra takip tarihi itibariyle davalıdan toplam 2700 $ alacaklı olduğu, takip ve dava konusu fatura ve eklerindeki gümrük beyannameleri, CMR belgesi ve faturalardan,...Firması tarafından 13.11.2017 tarihinde Isıl Teknik ...'na geri satıldığı anlaşılan 4 kap, 2670 kg ağılığında, 65 KW Isıl İşlem Makinesinin Erbil-Irak'tan İstanbul-Türkiye'ye ...'ya, akdi taşıyıcı olarak davacı ...
 
@@ -149,6 +167,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun
 
 ## Adana BAM 9. HD 2025/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126883000)
+
 Davacı vekili dava dilekçesinde özetle; alacaklı tarafın 09/04/2014 tarihli faturaya istinaden iddia ettiği kanuni rehin hakkı alacağın doğduğu tarihten itibaren 1 yıllık hak düşürücü süre geçmiş olduğunu ve rehin hakkı ortadan kalkmış olduğundan bu faturaya dayanarak rehin takibi yapılmasının mümkün olmadığını, İskenderun İcra Dairesi’nin sehven icra takibini kabul etmiş olması alacaklı tarafa yasanın vermediği bir hakkı vermeyeceğini, iş bu nedenle ... A.Ş’nin sıra cetvelinde yer almasının hukuken mümkün olmadığını, ... A.
 
 …
@@ -160,6 +180,8 @@ Davacı vekili dava dilekçesinde özetle; alacaklı tarafın 09/04/2014 tarihli
 Sıra cetveline ilişkin İİK 140.maddesine göre satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar. Düzenlenecek sıra cetvelinde alacaklılar İİK'nın 206.maddesine göre iflasta hangi sıraya gireceklerse o sıraya kabul edilirler. Bununla beraber ilk üç sıraya kayıt için muteber olan tarih haciz talebi tarihidir. İİK 141.maddesi gereğince düzenlenen sıra cetvelinin birer sureti icra dairesi tarafından ilgililere tebliğ edilir. Sıra cetvelinin tebliğinden itibaren 7 gün içinde ilgililer alacağın esas ve miktarına yönelik olarak itirazlarını genel mahkemede dava yoluyla, sadece sıraya yönelik itirazlarını ise icra mahkemesinde şikayet yoluyla ileri sürebilirler.
 
 ## Ankara BAM 23. HD 2025/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142702600)
 
 İlk derece mahkemesince "İstanbul 11. Asliye Ticaret Mahkemesinin 28/12/2023 tarihli ilamıyla davalı ...
 
@@ -206,6 +228,8 @@ TL ile sınırlı olarak karar verilmiş olup, taşkın bir haciz var ise bu hus
 
 ## Adana BAM 6. HD 2025/172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112032200)
+
 DAVACI VEKİLİ DAVA DİLEKÇESİNDE ÖZETLE: Müvekkili şirketin 10/07/2019 tarihli 16.000,00-TL bedelli fatura düzenlendiğini, davalı tarafından kısmi ödeme yapıldığını, bakiyesinin ödenmediğini, .... İcra Dairesi'nin ... Esas sayılı dosyası üzerinden ilamsız takip başlatıldığını, haksız ve hukuka aykırı itiraz üzerine takibin durduğunu, para alacağı olduğundan Adana İcra Dairelerinin ve Mahkemelerinin yetkili bulunduğunu, arabuluculuktan sonuç alınamadığını ileri sürerek ....
 
 …
@@ -222,10 +246,14 @@ Müvekkilinin tıp kongre ve organizasyonlarını yapan şirket olduğunu, 24-27
 
 ## İzmir BAM 17. HD 2024/2302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110732700)
+
 Müflis şirketin ticari defterlerinin iflas masası tarafından tedarikine çalışıldığı, bu bağlamda ticari defter kayıt ve belgelerin teslim edilmemesi eylemi ile ilgili olarak Aliağa C.Başsavcılığınca yürütülen 2015/580 soruşturma sayılı dosyada 15/06/2020 gün 2020/2040 karar no ile kovuşturmaya yer olmadığına karar verildiği, kararın tebliğe çıkmadığı için kesinleşmediği, iflas idaresi memurlarının kararın tebliğ ve itiraz yoluna başvuru için gereken işlemleri yapmadığı, sonuçta müflis şirkete ait ticari defter kayıt ve belgelerin tedarik edilmediği, oysa müflis şirketin gerçek alacak ve borç durumunun tespitinin ticari defter kayıt ve belgeler ile mümkün olabileceği, ticari defter belge ve kayıtsız gerçekleştirilen tasfiyenin müflis için oldukça olumsuz sonuçlar doğuracağı, özellikle gerçek alacaklılar ve hak sahipleri zararına muvazaalı borçlar ve alacaklar yaratabileceği; bu nedenle İİK'nun 209, 210/3, 310/7, 337.madde hükümlerinin kamilen uygulanmasının sağlanması ve gerektiğinde TCK'nun 161.madde hükmünün uygulanması için müflis şirket temsilci/temsilcileri hakkında şikayet yoluna başvurulması suretiyle müflis şirkete ait ticari defter kayıt ve belgelerin temininin
 gerçekleştirilmesi ve bu ticari defter kayıt ve belgelere göre tasfiyenin yürütülmesi gerektiği, …
 
 ## Ankara BAM 23. HD 2024/1577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092701100)
 
 Davacı vekili davalının iflasından önce ormanlık alan tahsisi için başvuruda bulunduğunu ve bu şekilde tahsis yapıldığını ancak taahhüt ettiği çeşitli borç kalemlerini ödemediğini ve bunlara itiraz ettiğini, bilahare Kemer Asliye Hukuk Mahkemesinde açtığı menfi tespit davasında (19/03/2013 gün ve 2000/458 E., 2013/273 K) adı geçenin anılan borcun sadece 356.333,-TL’lik kısmından sorumlu olduğunun kesin hükme bağlandığını ve fer’ileri ile birlikte 05/02/2016 günü iflas masasına 3.072.858,01 TL olarak kaydının istendiğini ancak iflas idaresinin bu istemi reddettiğini ve alacağın dördüncü sırada olduğunu belirlediğini ileri sürerek alacağın masaya kaydına karar verilmesini talep ve dava etmiştir.
 

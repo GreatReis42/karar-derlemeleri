@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 5. HD 2022/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826654500)
+
 Davalı vekili cevap dilekçesinde; Davacının aynı konuya dayalı önceki tarihlerde açılmış olan Sakarya ve İstanbul mahkemelerinde davalar bulunduğunu, aynı gerekçe ile Bursa mahkemesinde 3. bir dava açılmasının hukuken mümkün olmadığını, davacının itiraz nedenlerinin menşei satın aldıkları emtiaların ayıplı olduğuna ilişkin olduğunu, Bursa 2.
 
 …
@@ -44,6 +46,8 @@ O halde, dosya kapsamında sunulan mal alım sözleşmesi ve hesap mutabakatı d
 
 ## İzmir BAM 17. HD 2022/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759222600)
+
 Davalı şirket usulüne uygun meşruhatlı davetiye tebliğine rağmen cevap dilekçesi vermediği gibi duruşmalara da katılmamıştır.
 
 …
@@ -62,6 +66,8 @@ teslim edildiği, her ne kadar çek bir ödeme vasıtası olup, teslim edilen ma
 
 ## Kayseri BAM 6. HD 2022/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747090500)
+
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE VERMİŞ OLDUĞU İSTİNAFA CEVAP DİLEKÇESİNDEN ÖZETLE: Ödeme emrinin davacının Türkiye Ticaret Sicil Gazetesi'nde ilan edilen adresinde usul ve yasaya uygun olarak tebliğ edildiğini, davacının davalıya borçlu olmadığı aksine alacaklı olduğu yönündeki iddialarının gerçeği yansıtmadığını, gerçeğe aykırı iddialara dayalı davanın reddi gerektiğini, taraflar arasında gerçekleşen ticaret çerçevesinde davalının davacıya çeşitli tarihlerde çeşitli miktarlarda ürün teslim ettiğini, bunun karşılığında Kayseri Genel İcra Dairesi'nin...Esas sayılı takibe konu edilen tutarın davacı tarafça ödenmediğini beyan etmiş, davanın reddi ile davacının takibe konu alacağın %20’sinden az olmamak kaydıyla kötü niyet tazminatına mahkûm edilmesine, yargılama giderleri ve vekâlet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece mahkemesi tarafından yapılan yargılama sonucunda "...Mahkememiz dosya kapsamında tarafların ticari defterleri incelenmiştir. Anılan ticari defterlerin birbiriyle uyumlu olduğu, davacının davalıya borçlu olmadığı, alacaklı olduğu anlaşılmakla davanın kabulüne karar verilmiştir.
@@ -75,6 +81,8 @@ HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİ
 Davalı vekilinin Kayseri 1.Asliye Ticaret Mahkemesi 'nin 18/01/2022 tarih ve 2021/499 Esas 2022/40Karar sayılı ilamına karşı yaptığı istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2022/779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759223300)
 
 Davacı vekili; müvekkillerinin murisinin davalı kooperatifin üyesi olduğunu, davalı kooperatif bünyesinde çalışan yetkili personeller hakkında başlatılan soruşturmalar kapsamında kooperatif yetkililerinin ortaklarca ödenen paraları sahte tahsil fişi düzenleyerek zimmetlerine geçirdikleri, sahte imza ve sözleşmelerle ortakları borçlandırdıkları, ortakların güvenlerini kötüye kullanarak imzalarını almak suretiyle ürünlerini satılmış gibi göstererek zimmetlerine geçirdikleri, bu suretle hem kurumu hem de müvekkillerinin de aralarında bulunduğu pek çok ortağı zarara uğrattıklarının tespit edildiğini, bu şahıslar hakkında adli ve idari soruşturmalara devam edildiğini, 09.11.2012 tarih ve 10.500.00 TL meblağlı, 27.11.2012 tarih ve 2.000,00 TL meblağlı, 27.11.2012 tarih ve 4.800.00 TL meblağlı, 07.12.2012 tarih ve 1.000,00 TL meblağlı, 24.12.2012 tarih ve 294,44 TL meblağlı, 04.04.2013 tarih ve ve 280.00 TL meblağlı ve 29.06.2012 tarih ve 5.300,00 TL meblağlı senetlerin tamamı davalı kooperatife ödenmiş olmasına karşın yapılan ödemelerin borçtan düşülmediğini, 17.12.2012 tarih ve 7.000,00 TL meblağlı senet ile ilgili sözleşmedeki imza müvekkiline ait olmasına rağmen davalıdan bu yönde bir
 ürün kullanılmadığını, 01.04.2013 tarih ve 9.500,00 TL meblağlı senede konu 9,5 ton kimyevi gübrenin 7 tonu kullanılmış olup.
@@ -94,6 +102,8 @@ HMK'nın 353/(1)-a.4 ve 355. maddeleri uyarınca Kayseri 1. Asliye Ticaret Mahke
 
 ## İzmir BAM 17. HD 2022/779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755355300)
+
 İrsaliyeli faturaların ihtiyati haciz talepleri yönünden ispat gücü değerlendirilecek olursa; Yargıtay'ın yerleşik içtihatları, faturayı alacağın varlığı için yeterli görmemektedir zira tacirler arasındaki alacak-borç ilişkisi aslen ticari defter ve kayıtlarla ispat edilebilecektir. Ancak fatura; ticari hayat içerisinde satın alma işlemini onaylayan ve müşteriye teklif edilen fiyatı içerir yaygın kullanımı olan bir belgedir. Bu niteliği itibariyle; özellikle altında teslim alan imzasının da bulunduğu bir faturanın İhtiyati Haciz talebi için göz ardı edilmesi mümkün değildir. Faturanın aksi, malın ya da hizmetin teslim edilmemiş olduğu yine yaklaşık ispatla ispatlanabilecek olup ihtiyati haciz taleplerinde incelenebileceği gibi esas anlamda Menfi Tespit ya da İtirazın İptali Davasına konu edilebilecektir.
 
 …
@@ -101,6 +111,8 @@ HMK'nın 353/(1)-a.4 ve 355. maddeleri uyarınca Kayseri 1. Asliye Ticaret Mahke
 Aydın Asliye Ticaret Mahkemesi'nin 22.11.2021 tarih ve 2021/20 Değişik İş Esas sayılı ARA KARAR, usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati haciz kararına itiraz eden vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2022/767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763833000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında ticari ilişki bulunduğunu, bu ilişki uyarınca sipariş edilen mallar karşılığında 10.000,00'er TL bedelli iki adet çekin avans olarak davalıya verildiğini, ancak çeklerin verilme nedeni olan malların müvekkiline teslim edilmediğini, bu haliyle çeklerin bedelsiz kaldığını ileri sürerek dava konusu çekler uyarınca davalıya borçlu olunmadığının tespiti ile çeklerin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -115,6 +127,8 @@ Zira davalı tarafça delil listesi ekinde sunulan dava konusu ayakkabıların d
 
 ## İstanbul BAM 16. HD 2022/735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758980200)
+
 MAHKEME KARARI: İstanbul 14. Asliye Ticaret Mahkemesi'nin 06/10/2020 tarihli 2020/56 E. - 2020/575 K. sayılı kararıyla; "Davalı şirketin 3340 sayılı Finansal kiralama sözleşmesi üzerinden davacı şirketten ihtarnamenin tebliğ tarihi olan 28.06.2013 tarihi itibariyle 3.047,17-TL faturalanmış kira ve 87,03 temerrüt alacağı olduğu, ihtarnamenin tebliğinden itibaren 60 günlük sürenin dolduğu 27.08.2013 tarihine kadar davalı şirketin davacıya olan vadesi gelmiş borcunu kapatmadığı, Ayrıca davacının toplamda (temerrüt ve diğer masraflar hariç) bakiye 119.204,30-TL kira borcu kaldığı, bu itibarla FKK md, 31/1 ve taraflar arasındaki sözleşmenin 13. Maddesi gereği fesih şartlarının oluştuğu, Davacı ile davalı finansal kiralama şirketi arasındaki sözleşmeye konu malın teslimine ilişkin diğer davalı ...San, ve Tic, Ltd.
 Şti.'nin tanzim ettiği 31.12.2012 tarihli ... seri numaralı sevk irsaliyesinin davacı tarafından kaşe/imzalanarak teslim edildiği, ayrıca dosyaya mübrez belgelere göre davacının tanzim ettiği 08.01.2013 tarihli yazıda davalı finansal kiralama şirketine sözleşme konusu malın eksiksiz ve sağlam teslim alındığının beyan edildiği, davalı finansal kiralama şirketinin davacı ile aralarında finansal kiralama sözleşmesine istinaden diğer davalı ... San. ve Tic. Ltd. Şti.'ye 169.500,00-TL + 1.695-TL KDV olmak üzere toplam 171.195,00-TL ödediğinin bilirkişi raporu ile belirlendiği,... davalı finansal kiralama şirketi açısından fesih şartlarının oluştuğu kanaatine varıldığı...Birleşen dava yönünden; dava dosyasına sunulan deliller ve ticari defterler incelenmesi sonucu davacının ticari defterlerinin tespit yapmaya elverişli detay / nitelikte olmaması ve davacı ile davalı finansal kiralama şirketi arasındaki sözleşmenin 46.
 Maddesi (delil sözleşmesi) dikkate alınarak davalı finansal kiralama şirketinin ticari defterlerindeki kaydı verilere itibar edildiği, davalı finansal kiralama şirketinin ticari defterlerindeki kaydî verilere göre davacının ödeme planındaki finansal kiralama borçlarını ödemeyerek sözleşme kapsamındaki edimlerini yerine getirmediği bu nedenle davalı finansal kiralama şirketinin haklı nedenle sözleşmeyi feshettiği kanaatine varıldığı, Diğer davalı ... San. ve Tic. Ltd. Şti. açısından ise; davacı şirketin taraflar arasındaki eser sözleşmesi kapsamında ayıplı olduğunu ileri sürdüğü makineye ilişkin olarak Borçlar Kanunu'nun gerek 223. Gerekse de 474. maddesi gereği ayıp ihbarında bulunduğuna dair dosyaya mübrez bir bilgi veya belge bulunamadığı" gerekçesiyle; Asıl davada; davacı Finansal Kiralama Sözleşmesine konu makinenin aynen teslimi, istemi yerinde görülmediğinden reddine, İstanbul .... İcra Müdürlüğü'nün ...
@@ -125,6 +139,8 @@ Esas sayılı icra takibinin iptali isteminin de reddine, -Dosya ile birleşen �
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: Davacı -birleşen davada davalı vekilinin asıl ve birleşen dava yönünden, sair istinaf sebepleri incelenmeksizin istinaf isteminin KABULÜ İLE; 1-6100 sayılı HMK.'nın 353/1-a-6 maddesi gereğince İSTANBUL 14. ASLİYE TİCARET MAHKEMESİ'nin 06/10/2020 tarihli 2020/56 E. - 2020/575 K. sayılı kararının KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2022/613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771599700)
 
 Davalı vekili cevap dilekçesi ile; müvekkili şirket ile davacı ... Grup Teks...Ltd.
 
@@ -154,6 +170,8 @@ Açıklanan nedenlerle davanın reddine dair Dairemizin 03.03.2021 tarih ve 2019
 
 ## İstanbul BAM 15. HD 2022/561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746855300)
+
 Sayılı dosyasına konu davada tarafların ticari defter ve kayıtları üzerinden yaptırılan geniş kapsamlı bilirkişi incelemesi ve aldırılan bilirkişi raporu neticesinde müvekkilinin davalıdan alacaklı olduğunun tespit edildiğini, ihtiyati haciz kararı verilmesi için dosyasına ibraz ettikleri bu bilirkişi raporunun kanunun aradığı yaklaşık ispat şartını sağladığını, ilk derece mahkemesi tarafından faturaya dayandırılan alacağın yargılamayı gerektirdiği gerekçesiyle ihtiyati haciz talebinin reddine karar verilmesinin hukuka aykırı olduğunu, müvekkilinin takibe konu alacağının ödenmesi için borçlu davalıya Sultanbeyli ... Noterliği 09.03.2018 tarih ... sayılı ihtarnamesini gönderdiğini, ihtarnameye rağmen borcu ödemeyen davalının ihtarname tarihi itibariyle temerrüte düştüğünü, bu haliyle para alacağı bulunması, muaccel olması ve talep edilmesine rağmen ödememesi sebebiyle ihtiyati haciz koşullarının oluştuğunu, mahkemece ihtiyati haciz talebinin kabulüne karar verilmesi gerekirken yazılı gerekçeler ile reddinin hukuka aykırı olduğunu belirterek istinaf başvurusunda bulunmuştur.
 Talep, eser sözleşmesinden kaynaklı alacağın tahsili için yapılan takibe itirazın iptali davasında ihtiyati haciz istemine ilişkindir. Davacı yüklenici, davalı iş sahibidir. Davacı, taraflar arasında farklı tarihlerde eser sözleşmesi yapıldığını müvekkilinin edimini yerine getirmesine rağmen, davalının ödemesi gereken faturaları ödemediğini, davalının İstanbul Anadolu 7 ATM'de müvekkili aleyhine açtığı menfi tespit davasına taraf ticari defterleri üzerinde yapılan bilirkişi incelemesi sonucu alınan rapora göre davalının müvekkiline borçlu olduğunun tespit edildiğini, alacaklarının tahsili için yaptıkları takibe haksız itiraz edildiğini belirterek açtığı itirazın iptali davasında ihtiyati haciz kararı verilmesini talep etmiş, mahkemece ara kararla alacağın varlığının yargılamayı gerektirdiği, yaklaşık ispat şartının gerçekleşmediğinden bahisle talebin reddine karar verilmiştir. İhtiyatı haciz “Alacaklının, bir para alacağının zamanında ödenmesini güvence (garanti) altına almak için, mahkeme kararı ile, borçlunun mallarına önceden geçici olarak el konulması”dır.
 
@@ -164,6 +182,8 @@ Geçici hukuki korumalarda, bazen karşı tarafın dinlenmemesi, tüm delillerin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin tarih, 2021/597 Esas sayılı ara kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739277800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda "...Asıl davada davacı vekili tarafından takibe dayanak çek karşılığında müvekkili şirkete davalı şirket tarafından kumaş vb. emtia satışı yapılmadığı öne sürülmüştür.Kural olarak çek bir ödeme vasıtası olup mevcut bir borcun ifası amacıyla verildiğinin kabulu gerekmektedir.
 
@@ -177,11 +197,15 @@ Asıl davanın davacısı birleşen davanın davalısı vekilinin asıl ve birle
 
 ## Adana BAM 9. HD 2022/344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741156100)
+
 Adana 2. Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ...
 Karar sayılı kararı ile; davacının bedelsizlik iddiası ile çeke dayalı menfi tespit ve ödenen çekler bakımından istirdat talep ettiği, dava konusu çeklerin kitap satış sözleşmesine istinaden verildiği, ancak kitapların teslim edilmediği bu nedenle çeklerin bedelsiz kaldıklarının iddia edildiği, davacının çeklerin kitap satış sözleşmesi gereğince verildiğini yazılı ... ile ispat edemediği, verilen kesin sürede ticari defter ve belgelerden sadece 2017 yılına ait olanların ibraz edildiği, 2018 yılına ait defterlerin ibraz edilmediği, davacı 2017 yılı defterlerinin kapanış tasdiklerinin yaptırılmadığı ve sahibi lehine delil niteliği taşımadığı, dava konusu çeklerin 2017 yılı defterlerinde kaydının bulunmadığı, davalı ile 2017 yılında 4.210,51.TL'lik mal alışına dair faturanın defterlerde işlendiği, düzenlenen faturanın çek keşide tarihinden önceye ait olduğu ve bu faturanın çeklerden mahsubunun mümkün olmadığı, davalı şirket ticari defter ve belgelerin mahkememiz incelemesine sunulmadığı, dava dilekçesi ekinde sunulan fotokopiden davalı şirketin sorumluluğunu gerektirecek bir ıslak imzanın ve şirket kaşesinin bulunduğunun anlaşılmadığı, davacının çeklerin bedelsiz kaldığına dair
 iddiasını yazılı ... ile ispat edemediği anlaşıldığından açılan davanın reddine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 17. HD 2022/334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743319500)
 
 İLK DERECE MAHKEME KARARI: Mahkemece, tarafların ticari defterlerinin usulüne uygun tutulanların sahibi lehine delil olduğu hususuna değer verildiği, asıl davada, otelde gecelemeli konaklama sözleşmesi gereği Yunan Hava Yollarındanki grevden dolayı hava sahasının kapalı olması ve Cezayir Devletinin Savaş nedeni ile hava sahasını uçuşa kapatması sonucu davetlilerin gelmemesi nedeni ile davacının konaklama taahhüdünü yerine getiremediği, savaş ve grevin davacıdan kaynaklanmayan, öngörülemeyen imkansızlıklardan olduğu, bunun sonucu olarak davacının borcunun sona ermiş olduğu gerekçesiyle, asıl davanın kısmen kabulüne, 10.860,80 TL borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine, birleşen davanın reddine karar verilmiştir.
 

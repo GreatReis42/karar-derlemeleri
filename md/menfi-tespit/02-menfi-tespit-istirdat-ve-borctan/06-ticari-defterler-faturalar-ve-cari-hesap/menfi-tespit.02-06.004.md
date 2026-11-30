@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/4284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792341800)
+
 Davacı vekili, müvekkili banka tarafından lehtarı dava dışı Tümtaş Opetaş.... Ltd.Şti, muhatabı davalı olan 320.000.-TL bedelli teminat mektubunun düzenlendiğini, konusunun ise 1 adet otobüsün promosyon ve tanıtım otobüsüne dönüşümü işi olduğunu, davalı şirketin ise bu konunun dışında olarak lehtar ile arasındaki başka bir sözleşmeden kaynaklanan riskinin müvekkili bankadan tazmini yoluna gittiğini, davalının mektup konusu işle ilgili bir riski bulunmadığını ileri sürerek öncelikle mektubun tazmin talebine konu edilmesinin önlenmesi bakımından ihtiyati tedbir kararı verilmesine ve teminat mektubu nedeniyle müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davalı şirketin işveren sıfatıyla iki adet gezici tanıtım otobüsü ve üst yapı düzenlemesi işi için dava dışı yüklenici Tümtaş şirketiyle sözleşme imzaladığını, ancak yüklenici firmanın edimlerini yerine getirmediğini, bunun üzerine müvekkilinin davacı bankaya başvurarak teminatın tazminini talep ettiğini, ancak davacı bankanın dayanaksız ve soyut gerekçelerle ödeme yapmadığını savunarak davanın reddini istemiştir.
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesi'nce; teminat mektuplarının garanti akdi niteliğinde o
 Somut uyuşmazlıkta, nisbi değere tabi bulunan davada, davanın kabulüne ilişkin ilk derece mahkemesi kararı aleyhinde davalı tarafça istinaf kanun yoluna başvurulmuş olup, Bölge Adliye Mahkemesince davalının istinaf başvurusunun esastan reddine ve nisbi karar ve ilam harcının davalıdan tahsiline karar verilmiştir.
 
 ## Yargıtay 11. HD 2021/7213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723213000)
 
 Davacı vekili, dava dışı temlik eden Bordo ..A.Ş. tarafından muhtelif tarihlerde yurtdışından ithal edilen ürünlerin deniz yolu ile taşıma işini davalının üstlendiğini, davalının yükleri teslim ettiğini ve davalı tarafından kesilen navlun faturaları ile lokal masraf faturalarının temlik eden tarafından davalıya ödendiğini, ancak davalının hukuka aykırı olarak konteyner demurajı olarak 463.220,00 USD demuraj ücreti talep ettiğini, ancak navlun sözleşmesinde ve konişmentolarda bu yönde bir hüküm olmadığını, oluşacak demuraj için bu demuraja ait sürelerin de belirtilmediğini, ayrıca davalı tarafından temlik edene gemilere varış ihbarnamelerinin de gönderilmediğini, geminin limana ulaştığı tarih, boşaltma süreleri, demuraj süresi ve ücretlere ilişkin bilgi verilmediğini, davalının 73.916,00 USD tutarında dayanağı olmayan ek ödeme talep ettiğini, temlik edenin yükünü bir an önce teslim almak için ödemeleri yapmak zorunda kaldığını, toplam 603.919,00 USD bedelli çekleri 05.03.2014 tarihinde davalıya verdiğini, 06.03.2014 tarihinde ise ihtarname göndererek ihtirazi kaydını belirttiğini, demuraj faturalarını iade ettiğini, ayrıca davalının demuraj talep ettiği konteynerlerin sahibi veya
 işleteni olmadığını iddia ederek müvekkilinin 603.919,00 USD tutarındaki ödemenin 537.136,00 USD’si yönünden davalıya borçlu olmadığının tespitine ve bu tutarın ödeme tarihinden itibaren bankalarca bir yıl vadeli USD cinsinden mevduata uygulanan en yüksek faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, tarafların temyiz istemlerinin reddi 
 
 ## Yargıtay 11. HD 2021/6789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721089900)
+
 Davacı vekili, davacı ile davalı taraf arasında baza mekanizması satılması hususunda sözleşme yapıldığını, davacının davalıya 31.03.2018 tarihli 25.000.- TL, 31.03.2018 tarihli 30.000.- TL, 31.05.2018 tarihli 50.000.- TL, 31.11.2018 tarihli 45.000.- TL ve 31.12.2018 tarihli 45.000.- TL bedelli olmak üzere 5 adet toplam 195.000.- TL bedelli çekler verdiğini, bunun karşılığında davalı tarafın baza mekanizması vermeyi borçlandığını, davalı tarafın toplamda müvekkilinden 195.000.- TL karşılığı çek almasına rağmen sadece 55.814.- TL karşılığı baza mekanizması teslim ettiğini, davalı tarafın hali hazırda 31.03.2018 tarihli 25.000.- TL ve 31.03.2018 tarihli 30.000.- TL bedelli çekleri tahsil etmiş durumda olduğunu, davalının ödeme yapması hususunda davacıya baskı yaptığını ileri sürerek davacının 31.05.2018 tarihli 50.000.- TL, 31.11.2018 tarihli 45.000.- TL, 31.12.2018 tarihli 45.000.- TL'lik çekler bakımından 139.186,00 TL yönünden davalı tarafa borçlu olmadığının tespitine, davalı tarafta bulunmasının hiçbir hukuki dayanağı kalmamış bulunan çeklerin iadesine, alacaklı taraf haksız ve kötüniyetli olduğundan %20'den aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesine karar
 verilmesini talep ve dava etmiştir.
 
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 11. HD 2021/5605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708638800)
+
 Davacı vekili, taraflar arasında davalıya ait taşınmazın müvekkiline devri hususunda sözlü olarak anlaşmaya varıldığını ve müvekkilinin, taşınmazın devri için aralarında davaya konu çekin de bulunduğu toplam değeri 340.000.-TL olan 8 adet çeki davalıya verdiğini, davalının bu çeklerden 7 tanesini tahsil etmesine rağmen taahhüdünü yerine getirmediğini ileri sürerek, müvekkilinin davaya konu 70.000.-TL tutarlı çekten dolayı davalıya borçlu olmadığının tespitine ve çekin iadesine karar verilmesini talep etmiş, akabinde verdiği ıslah dilekçesiyle, davalı yanın davaya konu çeki icra takibine konu etmesi sebebiyle müvekkilinin asıl alacak ferileriyle birlikte icra dosyasına 90.590.-TL ödemek zorunda kaldığını, menfi tespit olarak açılan davanın bu suretle istirdat davasına dönüştüğünü belirterek, 90.590.-TL’nin davalıdan istirdadına karar verilmesini istemiştir.
 
 Davalı vekili, müvekkilinin davacıya taşınmaz satmadığını, davaya konu çeki ve diğer çekleri davacıdan olan başka bir alacağına istinaden aldığını savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -82,6 +90,8 @@ Somut olayda da davacı davaya konu çekin ödeme amacıyla değil, avans olarak
 Bu nedenle mahkemece, davalı tarafa da ticari defterlerini ibraz etmesi için süre verilmesi ve sunulmaması halinde ise HMK 220/3 ve 222. maddeleri uyarınca işlem yapması gerekirken, üstelik davalı vekili de kendi ticari defterlerini sunmaya hazır olduğunu yargılamanın son celsesinde beyan ettiği halde eksik incelemeye dayalı olarak davanın reddine karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 11. HD 2021/5240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695133800)
 
 Davacı vekili; davalının müvekkile toplam 456.170,41 TL tutarında 9 adet fatura kestiğini, bu faturalar karşılığında çek ve banka havaleleri ile toplam 452.873,77 TL tutarında davalı şirkete ödeme yapıldığı halde davalıya teminat olarak verilen 165.000.-TL bedelli çekinde takibe konulduğunu, müvekkilince haciz baskısı altında 130.000.-TL ödeme taahhüdünde bulunulduğunu, daha sonra da 10.000.-TL ödeme yapıldığını, davalıya 6.703,36 TL tutarında fazla ödeme yaptığını ileri sürerek icra takibi ve dava konusu çek nedeniyle borçlu bulunmadıklarının tespiti ile fazla ödenen 6.703,36 TL’nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -96,6 +106,8 @@ Bölge Adliye Mahkemesince yapılan istinaf incelemesinde; haciz sırasında dav
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin sair temyiz istemlerinin reddine, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının davacı yararına BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2021/4647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681146900)
 
 Davacılar vekili, davalı tarafından davacılar aleyhine her biri 12.500,00 TL tutarlı dört adet bono ile toplam 50.000,00 TL asıl alacak bedelli kambiyo senedine dayalı icra takibi başlatıldığını, davalı çalışanı ...'a un siparişi vermek amacı ile teminat olarak verilen bonoların sanki davacıların davalı şirkete borcu varmış gibi haksız ve hukuka aykırı işlem yapıldığını, taraflar arasında 5-6 yıldır devam eden ticari ilişkinin bulunduğunu, davacılar tarafından vadeli çalışılan dönemde, davalı tarafa verilen tüm senet bedellerinin ödendiğini ve siparişlere ilişkin faturaların da davalı tarafça gönderildiğini, davalı firma yetkilileri ile yapılan görüşmede çalışanları ...'a senetleri elden un siparişine karşılık teminat olarak teslim ettiklerini, davalıdan 300 çuval un alacakları bulunduğunu, ileri sürerek takip konusu bonolar nedeniyle davacıların borçlu olmadığını tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -114,6 +126,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 
 ## Yargıtay 11. HD 2021/3189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652591900)
+
 Davacı vekili, davacının imal ettiği tekstil ürünlerini davalının %99 hissedarı olduğu dava dışı Özmelek Tekstil San. ve Tic. Ltd. Şti.’ne sattığını, davalının karşılığında gerek şirketi gerekse kardeşi ... adına olan çekleri keşide ederek verdiğini, Yapı Kredi Bankası...Şubesine ait 30.11.2013 tarihli 86.500,00 TL bedelli ve 31.12.2013 tarihli 86.500,00 TL bedelli keşidecisi Özmelek Tekstil San. ve Tic.
 
 …
@@ -123,6 +137,8 @@ Bölge Adliye Mahkemesi’nce, işbu alacak davasının, davacının alacağına
 mahkemesince yukarıda açıklanan hususlar dikkate alınarak davacının 85.000,00 USD alacak talebinde haklı olduğunun tespiti ile davanın kabulü gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmesinin doğru görülmediği gerekçesiyle davacı vekilinin istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına, davanın kabulü ile 85.000,00 USD’nin dava tarihinden itibaren işleyecek 3095 sayılı Yasa'nın 4/a maddesi uyarınca Devlet Bankalarının USD ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranında faiz işletilmek suretiyle ve İstanbul 5. İcra Müdürlüğü’nün 2014/3919 esas sayılı, İstanbul 34. İcra Müdürlüğü’nün 2014/14161 esas sayılı ve Küçükçekmece 2. İcra Müdürlüğü’nün 2014/5751 esas, 2014/5752 esas ve 2014/5753 esas sayılı icra takipleri ile tahsilde tekerrür etmemek kaydıyla davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
 ## Yargıtay 19. HD 2018/5888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462800600)
 
 Davacılar vekili, taraflar arasındaki bayilik sözleşmesinin gereği olarak davalı lehine ipotek tesis edildiğini, ipoteğin, bayilik sözleşmesinin teminatı olduğunu, doğmamış bir borç için verildiğini ancak davalının davacılar aleyhine icra takibi başlattığını, davacıların davalıya hiçbir borcunun olmadığı hatta 386,00 TL alacaklı olduğunu ileri sürerek söz konusu icra takibinden dolayı davacıların davalıya borçlu olmadığının tespitine, davalı aleyhine kötü niyet tazminatına karar verilmesini ve taşınmaz üzerindeki ipoteğin kaldırılmasını talep ve dava etmiştir.
 
@@ -136,6 +152,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/6041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371729000)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama sonunda davacının davalıya 8.000,00 TL borçlu olduğunun tespitine yönelik olarak verilen kararın taraf vekillerince temyiz edilmesi üzerine Dairemizin 17/06/2014 gün ve 2013/14967-2014/11344 sayılı ilamı ile menfi tespit davalarında borçlu olunmadığının tespiti istemine ilişkin hüküm kurulması gerektiği, mahkemece olumlu tespit hükmü kurulmasının yasaya aykırı olduğu gerekçesiyle bozulmuş, mahkemece bozma ilamına uyulduktan sonra tüm dosya kapsamına göre davalının cari hesap ekstresine göre davacıdan 312.440,00 TL alacaklı olduğu görülse de davalının ticari defterlerinin usulüne uygun olmadığı ve taraflar arasında yazılı bir cari hesap sözleşmesi olmadığından cari hesap sözleşmesinin bulunmadığının kabul edildiği, dava konusu çekin teminat çeki olarak verildiğinin davacı tarafından ispat edilemediğinden çek iptali isteminin reddine, bilirkişi raporunda davalının 8.000,00 TL alacaklı olduğu belirtildiğinden davanın kısmen kabulü ile davacının davalıya 8.000,00 TL dışında borçlu olmadığının tespiti ile çek iptali isteğinin reddine, karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -147,6 +165,8 @@ Bu durumda mahkemece konusunda uzman bir bilirkişiye ticari defter ve kayıtlar
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/2183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888965600)
 
 Davacı vekili, davalının İzmir 12. İcra Müdürlüğü’nün 2004/6718 sayılı dosyadan bir çeke dayanarak müvekkili aleyhine takibe geçtiğini, takip konusu çekin davalıya teminat olarak verildiğini, müvekkilinin davalıya borcu bulunmadığını ileri sürerek 30.09.2004 tarihli çekten dolayı borçlu olmadığının tespitine, % 40 tazminata karar verilmesini talep ve dava etmiştir.
 

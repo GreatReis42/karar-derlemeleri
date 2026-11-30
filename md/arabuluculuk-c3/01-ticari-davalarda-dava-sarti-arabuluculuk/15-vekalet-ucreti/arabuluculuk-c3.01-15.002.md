@@ -75,6 +75,8 @@ Arabuluculuk aşamasında yapılan ve Hazine tarafından karşılanan 1.320,00 T
 
 ## Ankara BAM 35. HD 2026/757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207498400)
+
 Dosyanın Dairemize gönderilmesinden sonra davacı vekili 14/04/2026 tarihli dilekçe ile, davalı ile sulh olunduğunu, ödeme aldıklarını belirterek davadan feragat ettiğini beyan etmiş, davalı vekili 16/04/2026 tarihli dilekçesi ile davacı ile sulh olunduğunu, yargılama gideri ve vekalet ücreti talepleri bulunmadığını, arabuluculuk ücretini ödeyeceklerini bildirmiştir.
 
 ## Ankara BAM 31. HD 2026/740 K.
@@ -99,9 +101,13 @@ Davalı sigorta vekilinin cevap dilekçesinde özetle; davacı her ne kadar arab
 
 ## Ankara BAM 25. HD 2026/483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195606900)
+
 Mahkeme gerekçesinde; “…dava dilekçesi ekinde aslından bir suret bulunan arabuluculuk tutanağı dikkat alındığında, davalıların mazeret bildirmeksizin arabuluculuk toplantısına katılmaması nedeni ile 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu madde 18/A-11 uyarınca davacı tarafından yapılan yargılama giderlerinin tümü davalılar .... Ltd Şti ve ... Taah...A.Ş üzerinde bırakılarak, bu davalılar lehine vekalet ücretine hükmedilmeyerek mahkememizce 16/09/2022 tarihinde karar verilmiştir.
 
 ## Kayseri BAM 6. HD 2026/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196109700)
 
 Davacı vekilinin dava dilekçesinden özetle;“Müvekkil şirket nezdinde ... poliçe numaralı ... Kobi Sigortası ile sigortalı bulunan dava dışı ... Ltd. Şti. nin işletmekte olduğu ...satış mağazasının bulunduğu; ... Anonim Şirketi'nin yönetiminde, aynı zamanda ... Kooperatifi'ne ait, ... Mah. ... Cad. No:... .../KAYSERİ adresli işyerinde, ... tarihinde yangın tesisatına bağlı vanada suların patlaması neticesinde hasar ve zarar meydana geldiğini, hasarın meydana geldiği bina ... A.Ş. Tarafından ... Poliçe Numaralı Kapsamlı İş Yeri Sigortası ile sigortalı olduğunu, ilgili tarihte meydana gelen hasar ve zarar neticesinde müvekkil şirket tarafından sigortalısına 19/08/2022 tarihinde 92.629,A44-TL hasar bedeli ödendiğini; ödenen 92.629,44-TL bedelin tahsili hususunda; müvekkil sigorta şirketinin, davalılar aleyhine Kayseri Genel İcra Müdürlüğü'nün ... E. Sayılı dosyası ile icra takibi başlatıldığını; yapılan takibin davalıların itirazları sonucu durdurulduğunu; 27/01/2023 tarihinde arabuluculuğa başvurduklarını;
 Kayseri Arabuluculuk Bürosu ... sayılı dosyası kapsamında yapılan arabuluculuk görüşmeleri neticesinde anlaşma sağlanamadığını; davalının itirazının iptali için bu davayı açtıklarını, tüm bu nedenler ile haksız hukuka aykırı ve kötü niyetli itirazın iptali ile takibin devamına ve davalıların takip konusu alacağın %20 sinden az olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
@@ -112,6 +118,8 @@ HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere,
 
 ## Ankara BAM 24. HD 2026/277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197281300)
+
 MAHKEME KARARI:Mahkemece; davanın, TTK'nın 5/A ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-2 maddesi göndermesi ile HMK'nın 114/2 ve 115/1-2 maddeleri uyarınca arabuluculuk dava şartı yokluğu nedeniyle usulden reddine, 28/11/2025 tarihli ek karar ile “Davalının vekil ile temsil edilmesi nedeniyle karar tarihinde yürürlükte bulunan Avukatlık Ücret Tarifesi uyarınca hesaplanan 45.000,00 TL," cümlesinin hükme (5) numaralı bent olarak eklenerek tavzihine karar verilmiştir.
 
 İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:Davacı vekili istinaf başvurusunda, görevsizlik kararı sonrasında arabuluculuk sürecinin başlatıldığını, 08/10/2025 tarihli anlaşamama son tutanağı ile tamamlandığını ve tutanağın süresi içerisinde görevli mahkemeye sunulduğunu, davanın dava şartı yokluğundan usulden reddine karar verilmesinin usul ve yasaya aykırı olduğunu ayrıca hükümde yer almayan vekalet ücretine tavzih yoluyla hükmedilmesinin HMK'nın 305. maddesine aykırı olduğunu, hüküm fıkrasının genişletildiğini ileri sürerek, tavzih kararının da kaldırılarak davanın kabulüne karar verilmesini talep etmiştir.
@@ -121,6 +129,8 @@ Uyuşmazlık Asliye Ticaret Mahkemesinde görülecek davadaki arabuluculuk dava 
 Dosya kapsamından, davanın ilk olarak açıldığı Ankara 40. Asliye Hukuk Mahkemesi tarafından verilen görevsizlik kararının kesinleşmesi üzerine dosyanın Ankara 14. Asliye Ticaret Mahkemesine gönderildiği, anılan mahkemece davacı vekiline ticaret mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurma dava şartı nedeniyle varsa arabuluculuk tutanağını 1 haftalık kesin süre içerisinde dosyaya sunulması aksi takdirde davanın usulden reddine karar verileceği ihtarını içeren tebligat çıkarıldığı ve akabinde dava şartı yokluğu nedeniyle davanın reddine karar verildiği anlaşılmıştır.
 
 ## İzmir BAM 14. HD 2026/223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202829500)
 
 Birleşen Muğla Asliye Ticaret Mahkemesi'nin 2022/338 Esas, 2022/266 Karar sayılı dosyasında davacı.... Şirketi vekili tarafından verilen dava dilekçesinde özetle;
 Ayıplı çatı imalatı ile ilgili daha önce müvekkil şirket adına açtıkları 2021/188 esas sayılı davada çatıda yapılan işleri ayırmadan, çatıda oluşan sehim olayı üzerine arabuluculuk başvurusu talebinde bulunduklarını, başvuru formuna sadece çatı ile alakalı yapılan son işlere ilişkin olduğu ayıp da bu sözleşmenin ifasından sonra ortaya çıktığı ikinci sözleşme olan Alt Çatı ve Üst Çatı Ön Üretimli Bakır Kaplama İşleri Sözleşmesi adının yazılması, birinci sözleşme olan Ön Üretimli Çelik Konstrüksiyon İmalat ve Montaj İşleri Sözleşmesinin ayrıca Başvuru Formuna yazılmamış olması nedeni ile mahkemece 22.12.2021 tarihli ön inceleme ve tahkikat duruşma tutanağı ile çatı işindeki ayıplı imalat iddialarına dayalı talepleri yönünden Ön Üretimli Çelik Konstrüksiyon İmalat ve Montaj İşleri Sözleşmesi kapsamında, sözleşme ile ilgili dava şartı olan arabuluculuk süreci tamamlanmadığından davanın görülemeyeceği bu sözleşme ile ilgili dava şartının eksik olduğu belirtildiğinden, bu sözleşme ile ilgili de arabuluculuk süreci tamamlanarak davanın açılması zarureti hasıl olduğunu, davacı müvekkili şirket ile davalı şirket arasında 22.01.2019 tarihinde imzalanan " Ön Üretimli Çelik Konstrüksiyon
@@ -133,6 +143,8 @@ müvekkil şirketi ödenmesine, yargılama giderleri ve vekalet ücretinin daval
 sorumluluğu bulunduğunu belirterek söz konusu ayıbın giderilmesi için gerekli bedel ile imalatın ayıplı yapılması yüzünden uğranılan zararın tazmini için şimdilik 20.000,00 TL'nin tahsili istemiyle dava açılmıştır.Açılan bu dava Muğla Asliye Ticaret Mahkemesi'nin 2021/188 Esas sayılı dava dosyası ile birleştirilmiştir.
 
 ## İstanbul BAM 12. HD 2026/107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194899600)
 
 Birleşen 2020/7 esas sayılı davada davalı ... lehine takdir olunan 5.100-TL vekalet ücretinin davacıdan alınarak davalı ...'a verilmesine,Asıl ve birleşen 2020/34, 2020/35 ile 2020/36 esas sayılı dosyalar bakımından Adalet Bakanlığı bütçesinden karşılanan 1.320-TL arabuluculuk ücretinin davacıdan alınarak Hazine'ye ödenmesine,…
 
@@ -148,6 +160,8 @@ Ltd. Şti olup davacının keşide tarihinde işbu şirketin ortak ve yetkilisi 
 ## İstanbul BAM 44. HD 2026/64 K.
 
 ## İzmir BAM 11. HD 2026/46 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190129000)
 
 Diğer taraftan, davalı sigorta şirketinin sorumluluğu poliçe limitiyle sınırlı olup Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.2.b maddesi uyarınca kabul edilen dava değerinin poliçe limitini aşması halinde davalıya yükletilecek yargılama gideri, harç ve vekalet ücretinin toplam tazminatın, dava değerinin limite oranı dahilinde hüküm altına alınması gerekir.
 (Yargıtay 17.HD'nin 14.06.2017 tarih ve 2016/12075 - 017/5498 K. ) Bu kapsamda Mahkemece hükmedilen toplam 4.189 Euro tutarındaki tazminatın dava tarihindeki kur üzerinden TL karşılığının (4.189 Euro x 20,2215 TL =84.707,86 TL) bakiye poliçe limiti olan 96.750 TL'nin altında kalması nedeniyle mahkemece davanın kabul ve red oranına göre davalıların yargılama gideri ve vekalet ücretinden müştereken ve müteselsilen sorumlu tutulmasında isabetsizlik bulunmadığı, davalı vekilinin bu yöndeki istinaf itirazının yerinde olmadığı, ancak davalı sigorta şirketinin sorumluluğunun bakiye poliçe limitiyle sınırlı olup, bakiye poliçe limitinin hüküm fıkrasında açıkça gösterilmesi gerektiği halde bunun yapılmamış olmasının hükmün infazında tereddüte neden olacağı, davalı vekilinin bu yöndeki istinaf itirazının yerinde olduğu, öte yandan mahkemece davacı tarafça davadan önce davalı sigorta şirketine 2918 Sayılı Kanunun 97.maddesi gereğince başvuru yapıldığı davacının da kabulünde olduğundan, bu durumda ayrıca 5325 Sayılı Yasanın 18/A maddesi gereğince arabuluculuk yoluna başvurma şartı aranmadığı halde bu yola başvurulmuş olması karşısında arabuluculuk ücretinin davalı sigorta şirketine

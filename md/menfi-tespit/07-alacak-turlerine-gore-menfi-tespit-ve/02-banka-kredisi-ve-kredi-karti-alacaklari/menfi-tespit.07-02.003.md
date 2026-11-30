@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/5890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180444200)
+
 Davalı vekili cevap dilekçesinde; müvekkili bankanın Gaziantep Ticari Şubesi ve dava dışı kredi borçlusu ... Gıda ve Kimya A.Ş. arasında GKS imzalandığını, bu sözleşmeleri davacı kefillerin de müteselsil kefil sıfatıyla imzaladığını, anılan sözleşmeye istinaden nakdi ve gayrinakdi krediler kullandırılmış olduğunu, kredinin ihtarname ile muaccel hale getirildiğini, davacıların müvekkili bankaya borçlarının olmadığı yönündeki iddialarının hiçbir dayanağının olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Borca Mahsuben Alınan Senet" açıklaması düşülmüş olup davaya konu bonon
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181362100)
 
 Davacı vekili; müvekkilinin davalı Bankadaki hesabını kapatırken haberinin olmadığı bir 30.000,00 TL tutarlı kredinin ve kredi kartının kullanılmış olduğunu öğrendiğini, kredi sözleşmesindeki imzanın müvekkiline ait olmadığını, kredi kartının da müvekkiline teslim edilmediğini belirterek, müvekkilinin bilgisi ve haberi olmadan kullandırılan krediden ve kredi kartı borcundan dolayı borçlu olmadığının tespiti ile ödemek zorunda kalınan bedellerin yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -54,6 +58,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2025/4408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176003700)
+
 Davacı vasisi vekili; davalı Bankanın müvekkilinin annesi ’ya emekli maaşından mahsup edilmek üzere 6.191,03 TL kredi kullandırdığını, ancak kredi sözleşmesi tarihinde ...’un akli dengesinin yerinde olmadığını, müvekkilinin kız kardeşinin bir şekilde annesini Bankaya götürerek kredi çektirdiğini, ...’nın maaşından kesinti yapılınca durumdan haberdar olunduğunu ve açılan vesayet davasında müvekkilinin vasi tayin edildiğini, kredi kullandırma yaş sınırı altmış beş iken yetmiş altı yaşında kullandırılan kredinin geçersiz olduğunu ileri sürerek, kredi sözleşmesinin iptali ile maaş kesintilerinin iadesine karar verilmesini talep etmiştir.
 
 …
@@ -69,6 +75,8 @@ Mahkemesinin 30.01.2014 tarihli ve 2012/934 E., 2014/81 K. sayılı kararıyla; 
 Temyiz olunan Mahkeme kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/2960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165869200)
 
 Davacı vekili dava dilekçesinde; dava dışı şirket ile dava dışı banka arasında akdedilen genel kredi sözleşmesine müvekkilinin müteselsil kefil olduğunu, bankanın müvekkiline karşı ilamsız icra takibi yaptığını ve takibin kesinleştiğini, akabinde dava dışı alacaklının takibe konu alacağı davalıya temlik ettiğini, borcun ödendiğini, aksi kanaat halinde dahi bu kadar borcun bulunmadığını ileri sürerek müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -92,6 +100,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekilleri
 
 ## Yargıtay 11. HD 2024/8109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103171100)
+
 Davalı vekili cevap dilekçesinde; davalının söz konusu genel kredi sözleşmesini ... Şirketi'nin ortağı olduğu dönemde imzaladığını, ortaklıktan 01.11.2013 tarihinde ayrıldığını ve bankaya bu durumun bildirildiğini, müteselsil kefaletin sona erdirilmesi ve bu krediden kaynaklanan risklere karşı teminat olarak verilen ipoteğin kaldırılması amacıyla şirket ile banka arasındaki ilişkilerin yeniden düzenlenmesinin istendiğini, bu doğrultuda ...
 
 …
@@ -113,6 +123,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz itirazları
 
 ## Yargıtay 11. HD 2024/5193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064438700)
+
 Asliye Ticaret Mahkemesinin 2011/854 E. sayılı dosyasında her ne kadar davacı olarak ... da dava açmış ise de bu davacının kredi sözleşmesinde ve geri ödeme planında imzasının bulunmadığı, bu nedenle davalı bankaya karşı açılan davada aktif husumet ehliyeti olmadığı, dosyada mevcut ayrıntılı ve denetime elverişli olan son bilirkişi raporu ile taraflar arasında yapılan kredi sözleşmesine istinaden davacı şirkete pek çok kredi kullandırıldığı, davacıya kullandırılan kredilerden tahsil edilen masrafın 1.600,00 TL olduğu, taraflar arasında geri ödeme planının düzenlendiği 13.05.2009 tarihi itibariyle her bir kredi nedeniyle ödenmemiş taksit tutarları ile bu tutarların gecikme faizlerinin bakiyeleri ilave edilmesi suretiyle davacı şirketin 13.05.2009 tarihindeki kredi borçlarının hesaplanması gerektiği, 13.05.2009 tarihi itibariyle davacı şirketin ödemesi gerekli borç miktarının 414.389,97 TL ana para, 1.440,68 TL gecikme faizi ve BSMV olmak üzere 475,191,36 TL olduğu, davacının vadesinde ödemediği taksitler için vade tarihinden borcun yapılandırıldığı 13.05.2009 tarihine kadar temerrüt faizi uygulanması gerektiği, taraflarca imzalanan geri ödeme planında krediler için uygulanan gecikme
 faiz oranının aylık % 7 olarak belirtildiği, yine taraflar arasındaki sözleşmenin 34.6 maddesi gereğince temerrüt faizinin ticari kredilere uygulanan en yüksek faiz oranının %100 fazlası olarak belirlendiği, davalı banka tarafından 07.07.2011 tarihinde Merkez Bankasına bildirilen faiz oranının %35 olduğu, bu oranın %100 fazlasının %70 faize tekabül ettiği, bu sebeple davalı bankaca uygulanan faiz oranının sözleşme hükmüne ve diğer bankaların uyguladığı faiz oranlarına yakın olduğu, ayrıca geri ödeme planında değişken faiz değil sabit faiz oranı uygulandığı, değişken olanın sadece taksit miktarı olduğu, davalı banka tarafından 13.05.2009 tarihinde davacı tarafa yeni bir kredi kullandırıldığı iddia edilmesine rağmen bu tarihte kullanıldığı belirtilen 500.751,00 TL tutarındaki kredinin davacı şirketçe daha önce kullanılan kredilerin tasfiyesi amacıyla kullandırılmış kredi olduğu, davalı bankanın bu işlemde aç-kapat yöntemi ile davacıya ait kredileri yeniden finanse ettiği, davacıya yeniden kredi ödemeyip mevduat hesabına alacak kaydedilmesine müteakip diğer kredi borçlarına mahsup edilmiş olması nedeniyle bu kredinin yeni bir kredi olmayıp önceki kredilerin yapılandırılması ve
 tasfiyesi amacıyla yapılmış bir işlem olduğu, davacı şirketin daha önce kullandığı kredileri ödemekte geciktiği, bu nedenle taraflar arasında bu kredilerin kapatılıp tek bir kredi altında toplanması hususunda anlaşmaya varıldığı ve bu tek kredinin geri ödeme planının 13.05.2009 tarihinde düzenlendiği, davalı bankanın bu krediden erken ödeme ücreti tahsil etmesinin mümkün olmadığı, çünkü bu ücretin tahsil edilebilmesi için kredi borçlusunun bankaya fiilen geri ödeme planında belirtilen vadelerden daha erken tarihte bir ödeme yapması gerektiği, oysa taraflar arasında düzenlenen 13.05.2009 tarihli geri ödeme planı ile davacı şirket tarafından davalı bankaya herhangi bir kredi ödemesi yapılmadığı, bankanın kasasına fiili para girişi olmadığı, bu sebeple kredinin erken kapatılmasının söz konusu olmadığı, davacı taraftan fazladan tahsil edilen miktarın erken kapama ücreti olarak tahsil edilmesinin mümkün olmadığı, davacı şirketten fazladan tahsil edilen tutarın 21.918,93 TL olduğu, bu miktarın erken ödeme ücreti olarak tahsil edildiği, bu miktar tahsil edilmemiş olsaydı davacıya kullandırılacak kredinin 500.751,00-21.918,93 = 478.832,07 TL olacağı, bu miktar üzerinden geri ödeme planının
@@ -123,6 +135,8 @@ düzenlenmesi halinde asıl dava tarihi itibariyle davacı şirketin davalı ban
 Temyiz olunan birleşen 2011/854 E. ve 2012/111 E. sayılı davalara yönelik Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039934500)
 
 Davacı vekili, davalı şirket tarafından Diyarbakır 1. İcra Müdürlüğünün 2009/10450 esas sayılı dosyası ile aleyhine yapılan icra takibinin haksız ve hukuka aykırı olduğunu, Yapı Kredi Bankası A.Ş. İle hiçbir sözleşme imzalamadığını, söz konusu bankaya hiçbir kredi başvurusu bulunmadığını, takibe konu kredi kartlarının hiçbir talep olmaksızın düzenlenmiş olması nedeniyle alacaklı bankanın gerekli özeni göstermediğinin açık olduğunu belirterek davaya ve icra takibine konu olan hususlarla ilgili olarak borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -142,6 +156,8 @@ Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 439 uncu 
 
 ## Yargıtay 11. HD 2023/7661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003535000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada davacı ... ve ... yönünden davanın reddine diğerleri yönünden kısmen kabulüne, birleşen menfi tespit davasının kısmen kabulüne, birleşen itirazın iptali davasının reddine karar verilmiştir.
 
 …
@@ -160,6 +176,8 @@ Mahkeme kararının re'sen BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964237000)
+
 Şti'ye kefalet limiti tutarında kredinin kullandırıldığı, kredi borcunun süresinde ödenmemiş olması nedeniyle alacaklı bankanın hesabı kat ederek davalılara kat ihtarnamesini gönderdiği, davalıların hesap kat ihtarnamesinin tebliğ edildiği 08.09.2010 tarihinden bir gün sonra 09.09.2010 tarihinde mütemerrit oldukları, kredi sözleşmesi uyarınca temerrüt faiz oranının yıllık %80 olup itirazın iptali davası olan asıl dava dosyasına ilişkin olarak talep konusu 954.914,02 TL asıl alacak miktarı ile %80 temerrüt faizi oranı üzerinden 418.040,14 TL temerrüt faizi ve 20.902,01 TL faizin %5'i BSMV olmak üzere toplam 1.393.856,16 TL üzerinden takip yapılabileceği, takip tarihi olan 25.03.2011 tarihinden itibaren asıl alacak miktarı üzerinden %80 temerrüt faizi ve faizin %5'i oranında BSMV'nin talep edilebileceğinin bilirkişi raporları ve tüm dosya kapsamından anlaşıldığı, davacı banka tarafından icra takibinin 25.03.2011 tarihinde başlatıldığı, takibe davalı borçlularca 04.05.2011 tarihinde itiraz edildiği, taraflar arasındaki protokolün ise 23.06.2011 tarihinde akdedildiği, yaptırılan bilirkişi incelemesi ile tespit edilen alacak miktarı, protokolün 1. maddesi ile belirlenen borç miktarları
 itibariyle davalıların müteselsil kefil olarak borçlu bulundukları, her ne kadar 6098 sayılı Kanun'un 592 nci maddesi hükmü kefiller yönünden alacaklıya karşı davalılarca belirtildiği gibi şahsi def'i hakkı imkanı vermekte ise de, protokol hükümleri borcu ortadan kaldırıcı nitelikte hükümler içermemekte olup tam tersi satış aşamasına kadar davacı alacaklıya icra takiplerini devam ettirme hakkı, borçlular yönünden ise takiplere vaki itirazları geri çekme yükümlülükleri içerdiği, icra takibi ile yukarıda tespit edilen alacak tutarı, alacağın 500.000,00 TL'lik kısmı yönünden takip başlatıldığı gözetildiğinde, icra takip tarihinde davacının ileri sürdüğü alacağın sabit olduğu, yine takibe itiraz tarihinde itiraz eden davalı kefillerin itirazlarının haksız olduğunun anlaşıldığı, bu nedenle davalı tarafın yerinde görülmeyen itirazlarının iptali ile takibin devamına ve alacak likit olmakla davalı tarafın itiraz tarihi itibariyle geçerli oran olan alacağın %40'ı oranında icra inkar tazminatı ile mahkumiyetine karar vermek gerektiği, birleşen menfi tespit davası yönünden ise, banka tarafından başlatılan İstanbul Anadolu 12.
 
@@ -168,6 +186,8 @@ itibariyle davalıların müteselsil kefil olarak borçlu bulundukları, her ne 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865523900)
 
 Davacılar vekili, davalı banka tarafından müvekkilleri hakkında icra takibine konu edilen bono nedeniyle müvekkillerinin davalı bankaya borçlu olmadığını, senedin müvekkili şirketler ile davalı banka arasında imzalanan genel kredi sözleşmesinin teminatı olarak verildiğini, davalı bankaya ayrıca teminat olarak ipotek de verildiğini, bankanın ipoteğin paraya çevrilmesi yolu ile takibe giriştiğini, müvekkillerinin davalıya başkaca bir borçlarının da bulunmadığını ileri sürerek müvekkillerinin söz konusu bono nedeniyle davalı borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -187,6 +207,8 @@ Bu durumda uyuşmazlık konusu olmayan miktarla ilgili davacının menfi tespit 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/3931 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793235800)
 
 Davacı vekili, davalı bankanın ... Şubesi ile dava dışı Megakom Şirketi arasında 30/09/2009 tarihli genel kredi sözleşmesi imzalandığını, davacının sözleşmeyi müşterek borçlu müteselsil kefil olarak imzaladığını, ancak kefil olunan miktar ile diğer kısımların boş bırakıldığını, ayrıca davalı banka lehine ipotek verildiğini, asıl borçlunun borcunun ödenmemesi üzerine hesabın kat edilip Ankara 15. İcra Müdürlüğü'nün 2012/11013 Esas sayılı ipoteğin paraya çevrilmesi yolu ile ve Ankara 15.
 

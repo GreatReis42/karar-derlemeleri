@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2013/8163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602505700)
+
 Bu durumda uyuşmazlık, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesindeki miktar ile sınırlı olarak ödeme yapılmasını da kapsamakta olup, zorunlu sigortanın 6102 Sayılı TTK.nda düzenlenmesine ve aynı yasanın 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine göre, ticari dava niteliğindeki uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 9. HD 2026/1378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213144700)
 
 Davalı vekili cevap dilekçesinde özetle;
 Başvurucular vekilinin müvekkili kuruma yapılan başvurusu sonrasında dosya münderecatı incelendiğini, yapılan inceleme sonucunda ...’ün 11.12.2011 tarihinde trafik kazası geçirdiği, 12.08.2012 tarihinde öldüğü görüldüğünü, soruşturma kapsamında düzenlenen 08.02.2012 tarihli tutanakta hayati tehlikesinin kalmadığı belirtildiğini, bu nedenle ...’ün 12.08.2012 tarihinde ölümünün 11.12.2011 tarihli kazadan kaynaklandığına dair herhangi bir kayıt veya belge bulunmadığını, usulüne uygun başvuru yapılmadığını, müteveffa ...’ün ölümü ile söz konusu trafik kazası arasında illiyet bağı bulunmadığından başvurunun reddine karar verilmesi gerektiğini, başvurucu vekili tarafından 26.01.2021 tarih ... sayılı başvuru ile Sigorta Tahkim Komisyonuna başvuru yapıldığını, başvuru neticesinde Uyuşmazlık Hakem Heyeti tarafından ... sayılı karar verildiğini, kesin hüküm itirazında bulunduklarını, kaza tarihi 25.06.2005 itibari ile geçerli olan 5237 sayılı Türk Ceza Kanunu’nda öngörülen 8 yıllık zamanaşımı süresi, 11.12.2019 tarihinde sona erdiğini, müteveffanın tek taraflı yaptığı kaza sonunda bir zararının oluştuğunu ispatlaması gerektiğini, ... ...’nın sorumluluğu teminat limiti ve kusur oranı ile
@@ -46,10 +50,14 @@ Davacı ... vekili ile davalı ... ... vekilinin istinaf başvurusunun KABULÜ i
 
 ## İstanbul BAM 13. HD 2026/1351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215827200)
+
 1219 sayılı Tababet Ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'un Ek 12. maddesi ile; kamu veya özel sağlık kurum ve kuruluşlarında çalışan veya mesleklerini serbest olarak icra eden tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanlara, tıbbi kötü uygulama nedeniyle kendilerinden talep edilebilecek zararlar ile kendilerine yapılacak rüculara karşı sigorta yaptırma zorunluluğu getirilmiştir. Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın A.1. maddesi;
 "Bu sigorta sözleşmesi, 1219 sayılı Kanunun Ek 12 nci maddesi çerçevesinde, serbest ya da kamu veya özel sağlık kurum ve kuruluşlarında çalışan tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanların poliçe kapsamındaki mesleki faaliyeti ifa ederken, sözleşme tarihinden önceki on yıllık dönemdeki veya sözleşme süresi içinde mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak sözleşme süresi içinde kendisine yapılan tazminat taleplerine, bu taleple bağlantılı yargılama giderleri ile hükmolunacak faize ve sigortalı aleyhine ileri sürülen tazminat talebine ilişkin makul giderlere karşı poliçede belirlenen limitler dahilinde teminat sağlar." şeklindedir. Genel şartların B.5. maddesinde de zarar görenin doğrudan dava hakkı düzenlenmiştir.
 
 ## İstanbul BAM 13. HD 2026/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
 
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
@@ -65,6 +73,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 madde
 
 ## Denizli BAM 4. HD 2026/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210796200)
+
 Davalı vekili cevap dilekçesinde özetle; Davaya konu olan tarihi 09/06/2021 tarihi olduğunu, dava tarihi ise 23/08/2023 tarihli olduğunu, haksız fiilden kaynaklı tazminat talepleri 2 yıllık zamanaşımına tabi olduğunu, 2 yıl geçtikten sonra dava açılamayacağını, bu itibarla zamanaşımı itirazında bulunduklarını, ... plakalı araç sürücüsünün kazaya etken olduğunu, dosyada alınacak kusur raporu ve dosya sonucu bu kişiyi de etkileyeceğinden davanın ... plakalı araç sürücüsüne ve eğer araç sahibi farklı kişiyse araç sahibine de davanın ihbarını talep ettiklerini, davacı tarafın müvekkili şirkete yapmış olduğu başvuruda eksik evrak ile başvuru yapmış olduğundan KTK madde 97. uyarınca işbu davanın usulden reddine karar verilmesi gerektiğini, olayda hatır taşıması mevcut olduğunu, kusur durumunun Adli Tıp Kurumu Trafik İhtisas Dairesi tarafından tespitini talep ettiklerini, Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik'e uygun olarak rapor düzenlenmek üzere dosyanın Adli Tıp Kurumu 3.
 
 …
@@ -77,6 +87,8 @@ Kaza tarihinde ... plakalı motorsikletin davalı sigorta şirketi tarafından t
 
 ## Samsun BAM 3. HD 2026/1142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220197500)
+
 Davacı vekili 01/10/2024 tarihli dava dilekçesinde özetle; müvekkil kazazede bebek .... ve annesi müvekkil ....'ın 31/05/2022 tarihinde yolcu olarak bulunduğu .... plakalı araç, sürücü ....'nin sevk ve idaresinde seyir halinde iken direksiyon hakimiyetini kaybederek yoldan çıkması ve sürücü ....'ün sevk ve idaresindeki .... plakalı araçla çarpışması neticesinde yaralamalı trafik kazası meydana geldiğini, her iki müvekkilde de kalıcı maluliyet oluştuğunu, kazazede bebek ....'ın hayati tehlikesinin olduğunu ve tıbbi müdahale ile giderilemeyecek şekilde yaralandığını, dava konusu trafik kazası nedeniyle müvekkil bebek sakat kaldığından ve halen tedavisi devam ettiğinden ve ailesinin maddi durumunun kötü olmasından dolayı adli yardım talebinin kabulünü talep ettiğini, trafik kazası nedeniyle bebek .... bakımından 1.000,00 TL maddi tazminat (800,00 TL iş göremezlik tazminatı + 100,00 TL tedavi gideri + 100,00 TL bakıcı gideri) ile 5.000.000,00 TL manevi tazminat, annesi .... bakımından 1.000.000,00 TL manevi tazminat, babası .... bakımından 1.000.000,00 TL manevi tazminat olmak üzere toplam 7.001.000,00 TL kaza tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan
 tahsiline karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -87,6 +99,8 @@ Davalı vekili 30/10/2024 tarihli cevap dilekçesinde özetle; davanın dayanağ
 Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şarları A.2 maddesinin (i) fıkrasında Kurul Raporu: Usulüne uygun olarak tanzim edilen, 20.02.2019 tarihli ve 30692 sayılı Resmî Gazete’de yayımlanan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik ve Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmeliğe göre düzenlenen, sakatlık oranını, geçici iş göremezlik süresini ve bakıcı ihtiyacını gösterir kurul raporunu ifade ettiği belirtilmiş olsa da, Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmelik incelendiğinde; Yönetmeliğin amacının terör, kaza ve yaralanmaya bağlı olarak çocuklar ile ilgili özel gereksinim alanlarının belirlenmesine yönelik raporun hazırlanmasına ilişkin usul ve esasları belirlemek olduğu anlaşılmaktadır. Yönetmeliğin 4 üncü maddesinin (n) fıkrasında ise “Özel gereksinim” çocuğun toplumsal yaşama eşit katılabilmesi için bedensel ya da gelişimsel işlev kısıtlılığı olmayan bireylerden farklı sağlık, eğitim, rehabilitasyon, cihaz, ortez, protez, çevresel düzenlemeler ve diğer sosyal ve ekonomik haklara ve hizmetlere gereksiniminin olmasını ifade ettiği belirtilmiştir.
 
 ## İstanbul BAM 12. HD 2026/1124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215525600)
 
 Davacı vekili; İstanbul 27. İcra Dairesinin... Esas sayılı dosyasına konu icra takip dosyasına vaki asıl alacak miktarı olan 59.210,94-TL.sına takip tarihinden itibaren yasal faiz işletilmesinin hukuka aykırı olduğunu, davanın niteliği itibariyle Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk sigortacısı olan davalı ...A.Ş'ne de dava açıldığından, zorunlu hekim sigortası yaptırmakla mükellef olanlar sigortaya ilişkin hükümler TTK nda düzenlendiğinden bahisle TTK'nun 4.
 
@@ -99,6 +113,8 @@ Dava, davacı doktor tarafından gerçekleştirilen tıbbi müdahale nedeniyle a
 Davacı hekim davalı şirket nezdinde Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı olup; Tıbbi kötü Uygulamaya ilişkin zorunlu mali sorumluluk sigorta Genel şartlarının "sigortanın konusu " başlıklı A.1 maddesinde " Bu sigorta sözleşmesi 1219 sayılı kanunun Ek.12 maddesi çerçevesinde serbest yada kamu veya özel sağlık kurumları ve kuruluşlarında çalışan tabib, diş tabibi ve tıpda uzmanlık mevzuatı gereği uzman olanların (Değişik ibare RG-26.07.2014-29072) poliçe kapsamındaki mesleki faaliyetleri icra ederken sözleşme tarihinden önce ki 10 yıllık dönemde veya sözleşme süresi içinde mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak sözleşme süresi içinde kendisine yapılan tazminat taleplerine, bu taleple bağlantılı yargılama giderlerine, hak kazanılacak faize, sigortalı aleyhine ileri sürülen tazminat talebine ilişkin makul giderlerie karşı poliçede sağlanan limite kadar teminat sağlar denilmektedir. Esasen davalının poliçe teminatına itirazı yoktur.
 
 ## İzmir BAM 11. HD 2026/1000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214037500)
 
 Dava, dava dışı şahsa hizmet kusuru kapsamında yapılan ödemenin rücusu istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın usulden reddine karar verilmiştir.
 
@@ -115,6 +131,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 11. HD 2026/997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213728200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece iddia, savunma, ATK raporu, bilirkişi raporu ve tüm dosya kapsamına göre, somut olayda davalının önünde seyir halinde olan otomobile tehlikeli şekilde yaklaşıp söz konusu otomobilin sol arka kısmına çarpmasıyla kazanın oluşumuna sebebiyet verdiği, bu hukuka aykırı fiil neticesinde bir zararın meydana geldiği ve zarar ile davalının hukuka aykırı fiili arasında uygun illiyet bağının bulunduğu, davacıların bedensel zararlarının tespiti amacıyla iş göremezlik durumlarını belirlemek için rapor alındığı, davacılardan ....'nin iş göremezlik oranının hesaplandığı, diğer davacının sürekli iş göremezlik durumunun olmadığı, alınan bu rapora dayalı olarak aktüerya hesap raporuyla tazminat miktarının hesaplandığı, alınan hesap raporunun TRH 2010 hesaplamalarına uygun olarak yapıldığı anlaşılmakla kusur durumu, davacıların iş göremezlik durumları, dikkate alınarak davanın kısmen kabulü ile; davacı ... yönünden 14.570,77-TL iş göremezlik tazminatının davalılardan alınarak davacı....'a verilmesine, hükmedilen bu tazminata davalı sigorta şirketi yönünden dava tarihinden itibaren, diğer davalılar yönünden ise kaza tarihi olan 07.11.2015 tarihinden
 itibaren yasal faiz işletilmesine, 6.000-TL manevi tazminatın davalılar ......
 
@@ -130,6 +148,8 @@ Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası yönünden, zar
 
 ## İstanbul BAM 9. HD 2026/862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209533400)
+
 Davalılar cevap dilekçeleri sunmamıştır.
 
 Mahkemece yapılan yargılama sonucunda, "Maddi tazminat talebi yönüyle davanın kabulü ile; 3.758,27-TL geçici iş göremezlik tazminatı ve 77.317,61-TL sürekli iş göremezlik ve 20.450,00-TL faturalı tedavi gideri tazminatı olmak üzere toplam 101.525,88-TL maddi tazminatın, davalı sigorta şirketi yönüyle ödeme tarihi olan 20/05/2020 tarihinden itibaren işleyecek yasal faizle ve sigorta poliçe limitiyle sınırlı sorumlu olmak üzere, diğer davalılar yönüyle ise kaza tarihi olan 21/12/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, manevi tazminat talebi yönüyle davanın kısmen kabulü ile 10.000,00 TL manevi tazminatın davalılar ... ve ...'dan kaza tarihi olan 21/12/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin manevi tazminat talebinin reddine" karar verilmiştir.
@@ -139,6 +159,8 @@ Mahkemece yapılan yargılama sonucunda, "Maddi tazminat talebi yönüyle davan�
 Trafik kazası nedeniyle sağlık hizmet sunucularınca verilen tedavi hizmet bedellerinin tamamının Sosyal Güvenlik Kurumu tarafından karşılanması esasının getirilmesi amacıyla, 25.02.2011 tarihinde yürürlüğe giren 6111 sayılı Kanunun 59. maddesi ile 2918 sayılı Karayolları Trafik Kanunu'nun 98. maddesi değiştirilmiş, anılan değişiklik ile trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmi ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesinin olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı kararlaştırılmıştır. Bu nedenle davacının dava konusu belgeli/faturalı sağlık giderlerinin tümünden Sosyal Güvenlik Kurumu, belgesiz/paramedikal giderlerden ise aracın işleteni, sürücüsü ve Zorunlu Mali Sorumluluk Sigortacısı sorumludur.
 
 ## Bursa BAM 5. HD 2026/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218403400)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı müteveffa ...'ın, ... tarihinde davacı şirket hastanesinde hastane başhekimi Genel Cerrahi Uzmanı ... operatörlüğünde bir safra kesesi ameliyat geçirdiğini, safra kesesi ameliyatı sırasında takılan klipslerin gevşemesi ve hastanın kesesinde sızıntı olması nedeniyle hastanın ... tarihinde sevk edildiği hastanede vefat ettiğini, Mütevaffanın mirasçıları tarafından .... Asliye Hukuk Mahkemesinin ... E. sayılı dosyası ile davacı ve davacı bünyesinde başhekim olarak çalışan Genel Cerrahi Uzmanı ... aleyhine açılan tıbbi uygulama hatası iddiasına dayalı maddi ve manevi tazminat davasının; ... ...
 
@@ -156,6 +178,8 @@ Yine ... A.Ş. Tarafından, sigorta ettiren ... ve Sağlık hizmetleri A.Ş., si
 
 ## İstanbul BAM 40. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213139200)
+
 Davacı vekili dava dilekçesinde özetle; 02/01/2012 tarihinde, davalının Zorunlu Mali Sorumluluk Sigortacısı (...) olduğu aracın yolun karşısına geçmekte olan dava dışı ... ve ...'e çarparak yaralanmalarına neden olduğunu, adı geçen yaralıların Alman Sosyal Güvenlik Kurumu olan müvekkili bünyesinde sigortalı olduklarını ve ilk tıbbi müdahalenin Türkiye'de yapıldığını, akabinde ülkeleri Almanya'da tedavilerine devam edildiğini, Almanya'da yapılan ameliyat ve tedavi giderlerinin müvekkili tarafından karşılandığını, müvekkilinin sigortalı ... için 10.171,65 Euro ve ... için 1.560,63 Euro olmak üzere toplam 11.732,28 Euro hizmet ve tedavi gideri ödediğini, tebliğ edilen ihtarnameye rağmen davalının ödeme yapmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 11.732,28 Euro alacağının aynen veya fiili ödeme günündeki kur üzerinden, ihtarnamenin tebliğ tarihi olan 19/03/2014 tarihinden itibaren işleyecek ticari (avans) faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili şirket nezdinde (...) poliçesiyle sigortalı olduğunu, davacının teminat dışında bulunan tedavi gideri ve dolayılı zararlara ilişkin taleplerinin reddine karar verilmesini talep etmiştir.
@@ -172,6 +196,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemes
 
 ## İstanbul BAM 8. HD 2026/644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209343500)
+
 Davalı ... Anonim Şirketi vekili cevap dilekçesi ile; dava konusu ... sevk ve idaresinde bulunun ... plakalı araç için müvekkili şirketçe 31/10/2012-31/10/2013 tarihleri arasında, Karayolları Zorunlu Mali Sorumluluk Poliçesi düzenlendiğini, müvekkili şirketin sorumluluğunun, poliçe üzerinde yazılı teminat limitleri ile sınırlı olmak üzere, poliçede yazılı özel şartlar ve trafik sigortası genel şartları kapsamı ile sınırlı olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -184,6 +210,8 @@ Genel Şartlar A.6. maddesinin (c) bendinde 'İlgililerin, sigortalının soruml
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı ... Anonim Şirketi vekili ile davalı ... Anonim Şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 13. HD 2026/375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199351900)
 
 Davacı vekili dava dilekçesinde özetle; davacı ...'nın, davacı ...'nın annesi olduğunu, gebelik takibinin dava dışı Dr. ... tarafından yapıldığını, Dr. ...'ın Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesinin 06.08.2020 - 2021 tarihlerinde geçerli olmak üzere davalı ...Sigorta Şirketi tarafından düzenlendiğini, sigortalı doktorun, gebelik takibinde davacı anneyi down sendromunu tespit eden testler, doğruluk oranları, alternatif tespit seçenekleri ve bunların reddedilmesi halinde başta down sendromu olmak üzere ortaya çıkacak riskler konusunda usulünce aydınlatmayarak küçük ...'nın down sendromlu olarak doğmasına sebebiyet verdiğini, oysa down sendromunun gebelikte tespiti mümkün olan, tespiti halinde de 2827 SK'na göre gebeliğin sonlandırılmasına izin verilen bir özür olduğunu, yüksek Yargıtay 11.
 
@@ -202,6 +230,8 @@ Dosya kapsamından sigortalı doktorun çalıştığı...Devlet Hastanesinde dav
 
 ## Konya BAM 5. HD 2026/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199265500)
+
 Davacılar vekili dava dilekçesinde özetle; davalı ........'ın müvekkilleri ........ ve ........'in kızları, diğer müvekkillerinin kardeşi olan ........'ın ameliyatı sırasında komplikasyon yönetiminde tıbbi hata sonucu ölümüne sebebiyet verdiğini, olay neticesinde Konya .... Asliye Ceza Mahkemesinin ...
 
 …
@@ -214,6 +244,8 @@ Rapordaki tespitlerin dosya kapsamına uygun olduğu sonucuna varıldığından 
 Her ne kadar davalı sigorta şirketi tarafından vekalet ücreti, yargılama gideri ve faiz gibi feri nitelikteki alacakların da limit içinde olduğu iddia edilmiş ise de, davalı sigorta şirketinin kendisinin sebebiyet verdiği feri nitelikteki gider ya da alacağın tutarın poliçe limitinden mahsup edilmesi mümkün olmadığından bu iddianın dinlenebilir nitelikte olmadığı kabul edilmiş ve davacı ........ ile davacı ........'ın maddi tazminat davalarının kabulüne karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2026/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198473200)
 
 Davalı ... ... .... Ltd.
 

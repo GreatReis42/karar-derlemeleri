@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/1258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703143800)
+
 HMK 114/1-c maddesi uyarınca mahkemenin görevli olması dava şartı olup, HMK 115/1 maddesi gereği dava şartları mahkemece davanın her aşamasında kendiliğinden araştırılması gereken kamu düzenine ilişkin hususlardandır. HMK 355/1. maddesinin 2. cümlesindeki bölge adliye mahkemesi kamu düzenine aykırılık gördüğü taktirde bunu resen gözetir hükmü uyarınca öncelikle mahkemenin görevine ilişkin dava şartı eksikliği yönünden inceleme yapılmıştır. Bir davanın ticari dava olabilmesi için, tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın 6102 Sayılı Türk Ticaret Kanunu'nun 4. maddesinde sayılan davalardan olması gerekir. Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ticari işletmeyle ilgisi yoksa ticari davanın varlığından söz edilemez. Taraflar arasındaki 10/01/2011 tarihli alacağın temliki sözleşmesinin temelindeki alacak, davacı ile dava dışı Tasfiye Halinde ... A.Ş. nezdindeki ... numaralı kâr ve zarar katılım hesabı olmakla birlikte, dava, hukuki niteliği itibari ile, davacı ile dava dışı Tasfiye Halinde ...
 A.Ş. nezdindeki ... numaralı kâr ve zarar katılım hesabı sözleşmesinden bağımsız olarak, taraflar arasında düzenlenen ve kendi başına hüküm ifade eden, 01/01/2011 tarihli alacağın temliki sözleşmesinden kaynaklanan bakiye alacağın tahsiline yönelik ilamsız icra takibine yapılan itirazın iptali davası olup, davacı tacir olmadığından, yasada belirtilen her iki tarafın tacir olması ve ticari işletmesi ile ilgili hususlardan doğmasına ilişkin koşul bulunmadığı gibi, TTK 4. maddesinde sayılan davalardan da olmadığından, davanın ticaret mahkemesinde görülmesi mümkün değildir. Taraflar arasındaki 10/01/2011 tarihli alacağın temliki sözleşmesinin temelindeki alacak, davacı ile dava dışı Tasfiye Halinde ... A.Ş. nezdindeki ... numaralı kâr ve zarar katılım hesabı olduğundan, yatırım amaçlı işlemdir. İşlemin niteliği nazara alındığında, davacının tüketici olduğu kabul edilemez.
 
@@ -31,6 +33,8 @@ Asliye Ticaret Mahkemesi'nin 04/12/2017 tarihli, 2016/660 esas ve 2017/865 karar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile, 2- İstanbul 7. Asliye Ticaret Mahkemesi'nin 04/12/2017 tarih, 2016/660 Esas 2017/865 karar sayılı kararının, 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2021/1230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694549800)
 
 Davalı vekili cevap dilekçesi ile; müvekkilinin Tüpgaz bayii olarak faaliyet gösterdiği iş yerinde davacının ürünlerini satmak için bayilik sözleşmesi imzaladığını, bayilik sözleşmesi şartlarına uygun olarak bir kaç yıl ticari ilişkisinin sorunsuz devam ettiğini, sonraki dönemlerde davacı şirket tarafından aynı bölgede dağıtım yapan diğer Tüpgaz şirketleri ile rekabet edemeyecek oranlarda pahalı ürünler satması nedeniyle müvekkilinin ısrar ve sürekli görüşmelerine rağmen fiyat güncellemesi yapılmadığını ve bu nedenle şirket ile sorunlar yaşanmaya başladığını, müvekkilinin herhangi bir borcu olmamasına rağmen haksız olarak para almaya çalışıldığını, müvekkilinin beyanı dışında itiraz dilekçesinde belirttiği gibi herhangi bir borcu bulunmadığını, kötü niyetli olarak icra takibi başlatıldığını, tüm bu sebeplerden dolayı davanın reddine karar verilmesini talep etmiştir.
 
@@ -49,6 +53,8 @@ Dava hukuki niteliği itibarıyla "İtirazın İptali (Sözleşmeye Bağlı) " t
 Yukarıda belirtilen sebeplerle, İlk Derece Mahkemesince 7155 Sayılı Kanunun 20. maddesi ile değişik TTK'nun 5/A maddesi hükümlerine göre, itirazın iptali davası açılmadan önce arabulucuya başvurulmuş olması gerektiği, yasal düzenleme dikkate alındığında söz konusu dava şartının noksanlığı sonradan giderilebilecek nitelikte olmadığı, davacı tarafça arabuluculuk kurumuna başvurulmaksızın doğrudan doğruya eldeki itirazın iptali davasının açıldığı, bu itibarla eldeki davada dava şartının gerçekleşmediğiden davanın dava şartı yokluğundan usulden reddine ilişkin kararın usul ve yasaya uygun olduğu, davacılar vekilinin istinaf sebeplerinin yerinde olmadığı anlaşıldığından, davacı tarafın istinaf başvurusunun esastan reddine karar verilerek hüküm fıkrasının aşağıdaki şekilde oluşturulması uygun görülmüştür.
 
 ## İstanbul BAM 14. HD 2021/1202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696105700)
 
 Dava, davalı taşıyana teslim edilen emtianın hırsızlığa konu olması suretiyle oluşan zarar bedelinin, taşıyanın sorumluluğu kapsamında davalıdan tahsili için başlatılmış olan ilamsız icra takibine vaki itirazın İİK'nın 67. maddesi uyarınca iptali istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davanın reddine karar verilmiş; bu karara karşı, davacı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Dosya içerisinde müşteki sıfatıyla ...'ın 06.05.2016 tarihli verdiği ifadesinde, ... adlı işyerinde çalıştığını, ... plaka sayılı kamyoneti ile ... adına ... ürünlerini bayilerine dağıttığını, 05.05.2016 tarihinde depodan malları aracına yüklediğini, evinin önüne gelerek aracı park ettiğini, kasanın kapalı kasa ve kilitlerinin de çelik kilit olduğunu, sabah kalktığını kasanın kapaklarını açık bir şekilde gördüğünü ve araçta bulunan 372 parça ... marka eşyanın çalındığını anladığını, ürünlerin tamamının kapalı vaziyette ambalaj içinde olduğunu beyan etmiştir.
 Dosya içerisindeki tutanakta, 33 kalem muhtelif sayıda elektrikli eşyanın ... plakalı araçtan çalınmış olduğuna ilişkin ibare mevcuttur. Yine genel toplamı 109.950,09 TL olan ... tarafından ... A.Ş. adına keşide edilen muhtelif sayıda elektrikli eşyaya ilişkin e-fatura mevcuttur. ''Kiralık Taşıma Sözleşmesi'' adlı belgenin incelenmesinde, iş sahibinin ..., taşıyıcının ... oldukları, ...ın müşterilerine ait olan muhtelif ürünlerin taşıyıcının araçlarıyla taşınması konusunda anlaşılmış olduğu, sözleşmenin 25.12.2016 tarihinde imzalandığı ve süresinin bir yıl olduğu anlaşılmaktadır. Davaya esas İstanbul ...
@@ -80,6 +86,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 
 ## İstanbul BAM 43. HD 2021/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671135600)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince, davaya dayanak ilâmsız icra takibinde borçlu vekili icra dairesinin yetkisi ile borca birlikte itiraz ettiği, davalı-borçlunun adresi Yenimahalle/ Ankara olduğu, tacir sıfatını haiz olmadığından ipotek senedinde yer alan yetki sözleşmesi eldeki davada geçerli olmadığu, ayrıca ipoteğe konu taşınmazın bulunduğu yer de Yenimahalle/ Ankara olduğu, icra takibi yetkisiz icra dairesinde yapıldığı gerekçesiyle dava şartı yokluğu sebebiyle davanın usûlden reddine karar verilmiştir. Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -94,6 +102,8 @@ Bu açıklamalar ışığında, davacı tarafça icra takibinden önce, ipotek v
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, istinafa konu ilk derece mahkemesinin kararının HMK.'nın 353(1)b-2 maddesi gereği KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2021/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692717100)
 
 Davacı vekili, genel kredi sözleşmesine kefil olan davalı hakkında başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamı ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -120,12 +130,16 @@ Erzurum Asliye Ticaret Mahkemesinin 15/03/2018 tarihli ve 2017/357 Esas, 2018/10
 
 ## İstanbul BAM 16. HD 2021/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648413300)
+
 G E R E K Ç E : İlamsız takibe dayalı itirazın iptali davasında, mahkeme davalı borçlunun, icra takibinde Trabzon İcra Müdürlüğü'nün yetkili olmadığı yönündeki itirazını haklı bularak, yetkili icra müdürlüğünde başlatılmış usulüne uygun takip bulunmadığından dava şartı yokluğundan davanın reddine karar vermiştir. Davalı vekilinin mahkemenin yetkisine de itiraz etmişse de, mahkemece icra takibinde yetki itirazında bulunulması halinde öncelikli olarak, İcra Müdürlüğü'nün yetkili olup olmadığının incelenmesi yerinde olmuştur. İtirazın iptali davasının incelenebilmesi için, usulüne uygun takip başlatılmış olması ve geçerli bir itirazın bulunması dava şartıdır. Takibe konu alacağın, sigorta sözleşmesi nedeniyle ödenen bedelin rücuen tazmini talebinden kaynaklandığı ve ödeme emrine ekli eksper raporu ve dava dilekçesindeki beyanlardan, sigorta sözleşmesine konu ekskavatörün arızalandığı ve davacı tarafça imalat hatası olduğu iddiasıyla takip başlatıldığı anlaşılmıştır. Davacı vekili, istinaf dilekçesinde, haksız fiil sorumluluğunda yetkili mahkemeyi belirleyen, HMK 16. Maddesinin uygulanacağını ileri sürmüşse de, hasar haksız fiilden kaynaklanmadığından istinaf sebebi yerinde değildir.
 Bu durumda takibin HMK 6. madde gereğince genel yetkili, davalı borçlunun yerleşim yerinin bağlı olduğu İstanbul Anadolu İcra Müdürlüğünde başlatılması gerekirken, yetkili olmayan Trabzon İcra Müdürlüğünde başlatılması nedeniyle, usulüne uygun takip bulunmadığından dava şartı yokluğundan davanın reddine karar verilmesi usul ve yasaya uygun görülmekle, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665384000)
 
 …
 
@@ -138,6 +152,8 @@ Aynı yasanın 5.maddesinde ise ticaret mahkemelerinin görevi düzenlenmiş ve 
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı vekilinin istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin KABULÜNE, 2-Kocaeli 2.Asliye Ticaret Mahkemesinin 2017/557 Esas, 2018/203 Karar ve 22/03/2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665310000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece benimsenen bilirkişi raporu doğrultusunda; davalıların dava dışı şirket ile banka arasında imzalanan 12/03/2104 tarihli genel kredi sözleşmesine şirketin önceki borçlarını da kapsar şekilde 7.500.000,00 TL limitle müteselsil kefil oldukları, banka tarafından kullandırılan kredilerin geri ödemesinin yapılmaması üzerine hesabın kat edilerek 01/06/2016 tarihli ihtarın keşide edildiği, ihtarın tebliğinin sağlanamaması nedeniyle takip tarihi itibarıyla temerrüde düştükleri, sözleşmede gayri nakdi alacağın deposunun kefillerden istenebilir olduğuna ilişkin hüküm bulunmadığı, bu nedenle depo isteminin yerinde olmadığı, nakdi alacak bakımından rapordaki belirlenen tutarda bankanın alacaklı olduğu gerekçesiyle nakdi alacağın kısmen kabulüne, gayri nakdi alacağın deposu talebinin reddine karar verilmiştir.
 
@@ -156,6 +172,8 @@ HMK'nın 282. maddesine göre de, hâkim, bilirkişinin oy ve görüşünü diğ
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, İstinaf incelemesine konu ilk derece mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca, KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649667000)
 
 İtirazın iptali davası daha önce açılmış olduğundan asıl davada davalı ... hakkında dava açılması için davacılar bakımından hukuki yarar bulunmamaktadır. Hukuki yarar dava şartı olduğundan asıl davada ... hakkındaki davanın bu nedenle reddine karar vermek gerekmiştir.Asıl davada, tahsilde tekerrür olmamak üzere ... dışındaki davalılar yönünden hüküm kurulmuştur. Yargılama sırasında davalılardan ... sözleşmedeki imzaya itirazda bulunmuş ise de yapılan incelemede sözleşmedeki imzanın kendisine ait olduğu belirlenmiş, adı geçen davalı imzanın kendisine ait olduğu tespitini içeren raporu kabul etmiştir. Sözleşmenin II. Maddesinde devredenlerin devredecekleri, devralanların da devraldıkları hisseler somutlaştırılmıştır. O halde davalı/devralanların sorumlulukları toplam devir bedelinden, devraldıkları hisseye tekabül eden kısmından daha fazla olmamalıdır. Sözleşmeye göre toplam devir bedeli 1.800.000.-EURO olduğuna göre, Davalı ... 598.835/ 600.000, Davalı ... 291 / 600000, Davalı ... 291/ 600000, Davalı ... 291/ 600.000'lük kısmından sorumludur. Buna göre 598.835/ 600000 = 1.796 504.99.-EURO davalı ...'ın sorumluluk tutarıdır.
 Hüküm altına alınması gereken tutar, bu tutardan az olduğundan adı geçen davalı bu tutarın tamamından sorumludur. 291/ 600000 x 1800000= 873,00.-EURO (bu tutar, ..., ... ve ...'ın sorumlu olduğu tutar olup bunun TL karşılığı 2.026,14.-TL'dir.

@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/2005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164529800)
+
 K A R A R: Yukarıda açıklanan nedenlerle;Davacının istinaf talebinin kabulüyle, HMK 353/1-b-2 maddesi gereğince ara karar kaldırılarak yeniden ; Davacının ihtiyati haciz talebinin kabulüne, İstanbul ... İcra Dairesi'nin ... sayılı Takip dosyasına konu fatura ile ilgili olarak;
 203.198,74 TL TL ile sınırlı olmak kaydıyla, borçlunun taşınır ve taşınmaz malları ile 3. kişilerdeki hak ve alacakları üzerine kayden ihtiyati haciz konulmasına ,İş bu ihtiyati haciz işleminden dolayı borçluların ve 3. şahısların uğramaları muhtemel zarar ve ziyana karşılık, alacağın %15'i oranında HMK 87. maddesine uygun nakit veya kesin ve süresiz banka teminat mektubunun davacı tarafça işbu kararın tebliğinden itibaren 1 hafta içinde dosyaya sunulmasına,Teminatın ilk derece mahkemesince alınmasına, teminat yatırıldığında ihtiyati haciz kararından bir suretinin infazı için talep eden davacı tarafa verilmesine,Peşin alınan istinaf karar harcının, istinaf edene isteği halinde ilk derece mahkemesince iadesine,İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine,Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-f maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 04/09/2025 …
 
 ## İstanbul BAM 14. HD 2025/1957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187659800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamından; taraflar arasında satıma dayalı ticari ilişki bulunduğu, davalı tarafça satışa istinaden düzenlenen toplam 52.706,62-TL bedelli 3 adet faturanın davacı defterlerinde kayıtlı olduğu, davacının satışa istinaden ödeme aracı olarak davaya konu ...
 
@@ -57,6 +61,8 @@ Ltd.Şti olarak görüldüğü, mahkemece söz konusu aracın işleteninin davac
 
 ## Sakarya BAM 5. HD 2025/1908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183437400)
+
 Davacı vekili dava dilekçesi ile; Davalı takip alacaklısı Arda İnş. Turizm San. Taah.
 
 …
@@ -64,6 +70,8 @@ Davacı vekili dava dilekçesi ile; Davalı takip alacaklısı Arda İnş. Turiz
 Somut olayda; dava 2004 sayılı İcra İflas Kanunun 89 maddesi 3. Fıkrasına istinaden gönderilen haciz ihbarnamesi nedeni ile ihbarnameye muhattap olan üçüncü kişi tarafından açılan menfi tespit davasında görevli mahkemenin; davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeni ile asliye hukuk mahkemesidir. Tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının veyahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesine bir etkisinin bulunmadığına, Yargıtay 6. Hukuk Dairesinin 2023/5228 E- 2023/6458 K sayılı ilamıyla uyuşmazlığın kesin olarak çözülmesine ilişkin karar dikkate alındığında, Bu nedenlerle; Sapanca 1.Asliye Hukuk Mahkemesinin yargı yeri olarak belirlenmesine karar vermek gerekli ve yerinde görülmüştür.
 
 ## İstanbul BAM 44. HD 2025/1803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188015700)
 
 Davalı vekili cevap dilekçesinde özetle; davaya konu icra takibinin ilamsız takip olarak açıldığı, davacı borçluya ödeme emrinin 31/05/2016 tarihinde tebliğ edildiğini, davacının yasal süre içerisinde itiraz etmediğini ve borcun varlığını kabul ettiğini, davacının, kızının okul kaydının eğitim öğretim dönemi başlamadan iptal edildiğine ilişkin iddiaları tamamıyla gerçek dışı olduğunu belirterek davanın reddini talep etmiştir.
 
@@ -81,11 +89,15 @@ Davanın konusu İİK 72 maddeye göre açılan menfi tespit ve 7.957,00 TL., ni
 
 ## İstanbul BAM 14. HD 2025/1791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184645700)
+
 Talep, ihtiyati haciz kararı sonrası ihtiyati haczin teminat mektubuna kaydırılmasına ilişkin ara 04.09.2024 tarihli karar uyarınca, borçlu tarafından sunulan teminat mektubunun, İİK'nın 264. maddesi gereğince süresinde dava açılmaması nedeniyle iadesi istemine ilişkindir. İlk derece mahkemesinin 06.09.2024 tarihli ek kararı ile teminat mektubunun iadesi isteminin reddine dair verilen ek karara karşı, borçlu vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinafa konu ek karar başlığında talep tarihinin 14.10.2024, karar tarihinin ise 16.10.2024 olduğu yazılı ise de UYAP sisteminde yapılan kontrolde kararın 04.09.2024 tarihinde verildiği, istinaf dilekçesinde de 04.09.2024 tarihli kararın istinaf edildiği anlaşılmıştır.
 HMK'nın 341/1. maddesi hükmüne göre, ilk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara ve yüze karşı verilen ihtiyati tedbir ve ihtiyati haciz kararlarına karşı istinaf yoluna başvurulabilir.İhtiyati hacze itiraz edenler vekilinin istinaf talebine konu ara kararı, süresi içinde ihtiyati haczi tamamlayan merasimin yerine getirilerek dava açılmadığı iddiası ile İİK'nın 264 ve 266. maddeleri uyarınca yatırılan teminatın iadesine ilişkindir. İlk derece mahkemesinin istinaf konusu kararı, İİK'nın 264/4. maddesi uyarınca verilmiş bir karardır. Bu düzenleme ile maddenin ilk üç fıkrasında düzenlenen yükümlülüklerin yerine getirilmemesi halinde nelerin yapılacağı maddenin 4.fıkrasında "Alacaklı bu müddetleri geçirir veya davasından yahut takip talebinden vazgeçerse veya takip talebi kanuni müddetlerin geçmesiyle düşerse veya dava dosyası muameleden kaldırılıp da bir ay içinde dava yenilenmezse veya davasında haksız çıkarsa ihtiyati haciz hükümsüz kalır ve alakadarlar isterse lazım gelenlere bildirilir." şeklinde düzenlenmiştir.
 İlk derece mahkemesince, süresinde arabuluculuk dava şartının yerine getirildiği iddiasıyla teminat mektubunun iadesi isteminin reddine karar verilmiş ve bu karara karşı ihtiyati hacze itiraz edenler vekili istinaf başvurusu yapmıştır.Yukarıda açıklandığı üzere, HMK'nın 341. maddesinde, İİK'nın 258/3 ve 265/5. maddelerinde ilk derece mahkemesinin ihtiyati haciz konusunda istinaf yoluna başvurulabilecek kararları sayılmıştır. Bunlar arasında, mahkemenin İİK'nın 264/4 ve 266. maddeleri uyarınca verdiği kararlar sayılmamıştır. Bu hukuki açıklamalara göre, davacı vekilinin istinaf başvurusuna konu ettiği ara kararı, istinafı kabil karar değildir.Açıklanan bu gerekçelerle, HMK'nın 352. maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, istinaf başvurusunun usulen reddine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2025/1649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182182500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı şirkete 21.05.2020 çıkış tarihli Küçükçekmece/İstanbul ile Mulhouse/Fransa arasında verildiği taşıma hizmeti karşılığı düzenlenen faturaların ödenmediğini, faturaların navlun, varış gümrükleme ücreti ve ADR sınıfı emtia taşıma farkı olduğunu, faturaların davalı şirkete tebliğ edilmesine rağmen ödenmediğini, 3.825,00 Euro bedelli fatura alacağının tahsili amacıyla İstanbul Anadolu 7. İcra Müdürlüğünün ...
 
@@ -94,6 +106,8 @@ Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı şirkete 21.05.
 HMK'nın 353/1.a.4 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, 2-Yukarıdaki açıklamalar ışığında davanın yeniden görülmesi için dosyanın kararı veren ilk derece mahkemesine gönderilmesine,3-Davacı tarafından yatırılan istinaf peşin karar harcının, talep hâlinde, ilk derece mahkemesince davacıya iadesine,4-Kaldırılan ilk derece mahkemesi kararının icrasıyla ilgili olarak İİK'nın 36. maddesi uyarınca yatırılan teminatların, yatıran taraflara iadesine,5-Yapılan kanun yolu giderlerinin, ilk derece mahkemesince, yeniden verilecek hükümle birlikte yargılama giderleri içinde değerlendirilmesine,6-Gerekçeli kararın ilk derece mahkemesince taraflara tebliğine dair;HMK'nın 353/1.a maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonunda, oy birliğiyle ve kesin olarak karar verildi. 22.10.2025 …
 
 ## İstanbul BAM 44. HD 2025/1526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184202200)
 
 Davacı vekili dava dilekçesinde özetle; dava konusu 02.01.2019 tarihli ... Bankası A.Ş. Lüleburgaz Şubesine ait, 2910958 Çek No.'lu, 02.03.2019 tarihli...
 
@@ -118,6 +132,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 12/01/20
 
 ## İstanbul BAM 16. HD 2025/1458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177996700)
+
 MAHKEME KARARI: İstanbul 16. Asliye Ticaret Mahkemesi 27/05/2025 tarihli 2024/521 E. - 2025/418K. sayılı kararıyla; "...Yargılama devam ederken davanın açıldığı 04.09.2024 tarihinden sonra, İstanbul 11. İcra Hukuk Mahkemesinin 2024/461 esas ve 2024/675 karar sayılı kesin kararı ile 05.12.2024 tarihinde, takip dayanağı senedin vade kısmında 12.11.2024 yazılı bulunan tarihteki "4" rakamının üzeri çizilerek yanına "3'' rakamının yazılmak sureti ile vade tarihinin 12/11/2023 tarihine getirildiği bu düzeltmede keşideci imza veya parafının bulunmadığı bu nedenle düzeltmeden önceden vade tarihi olan 12/11/2024 tarihinin dikkate alınması gerektiği, senedin metin kısmında ise vade tarihi olarak 12/11/2023 tarihinin yazılı olduğu, bu durumda senette 12/11/2024 ve 12/11/2023 olmak üzere iki vade tarihi bulunduğu bu haliyle, takibe dayanak teşkil eden söz konusu belgede çift vade bulunduğundan, senet bono niteliğinde bulunmadığından İİK 170/a maddesi uyarınca İstanbul 2.
 İcra Müdürlüğünün ... esas sayılı takip dosyasından icra takibinin davacılar yönünden iptaline dair karar verildiği, anılan karar ile davaya konu senedin kambiyo vasfının bulunmadığının tespiti ile eldeki davaya konu takibin de iptaline kesin olarak karar verildiği, davacının mahkememiz dosyasındaki taleplerine yönelik uyuşmazlığın bu karar ile çözülmüş olduğu, takibin iptal edildiği anlaşılmakla konusuz kalan davanın esası hakkında karar tesisine yer olmadığına, davacılar dava açmakta haklı olduğundan yargılama gideri ve vekalet ücretinin davalıdan tahsiline, taraflar arasında hukuki ilişki bulunduğuna yönelik davalı savunmaları bulunduğu görülmekle davalının takipte kötüniyetli olduğu ispat edilemediğinden şartları oluşmayan kötü niyet tazminatı talebinin reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
@@ -127,11 +143,15 @@ MAHKEME KARARI: İstanbul 16. Asliye Ticaret Mahkemesi 27/05/2025 tarihli 2024/5
 
 ## İstanbul BAM 3. HD 2025/1419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147835400)
+
 Yasal şartlar oluşmadığından icra-inkar tazminat takdirine yer olmadığına, 2- Harçlar Kanunu gereğince alınması gereken toplam 8.442,41 TL harçtan daha önceden ödenen toplam 2.560,79 TL harç düşüldükten sonra ,bakiye 5.881,62 TL harcın birleşen davalı ...'dan alınarak Hazine'ye irad kaydına, 3- Davacı ... tarafından yatırılan 269,85 TL başvurma harcı, 2.560,79 TL peşin harç olmak üzere toplam 2.830,64 TL harcın davalı ...'dan alınarak davacı ,,,'a ödenmesine, 4- 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-(11)-(13) maddesi ve Arabuluculuk Kanunu Yönetmeliği tarife hükümleri uyarınca Adalet Bakanlığı bütçe- sinden ödenen 3.120,00 TL arabuluculuk ücretinin davanın kabul /reddi oranında yapılan hesaplama neticesinde 1.818,62 TL'sinin ..'dan, 1.301,38 TL'sinin ..'dan tahsili ile Hazine adına gelir kaydına, 5- ... tarafından sarf edilen ve dosyaya yansıyan bilirkişi, keşif, tebligat, müzekkere gideri 2.945,80 TL yargılama giderinin kısmen kabul ve red oranına göre yapılan hesaplaması neticesinde 1.218,22 TL'sinin ...'tan tahsili ile ...'ya ödenmesine, 6-... tarafından sarf edilen ve dosyaya yansıyan 170 TL yargılama giderinin kısmen kabul ve red oranına göre yapılan
 hesaplaması neticesinde 99,69 TL'sinin davacı-birleşen davalıdan alınarak davacı ...'a ödenmesine, 7- Davalı ... kendisini vekil ile temsil ettirdiginden A.A.Ü.T göre hesaplanan 30.000,00-TL maktu vekalet ücretinin ...'tan alınarak davalıya verilmesine, 8- Davacısı ... kendisini vekil ile temsil ettirdiğinden A.A.Ü.T göre hesaplanan 30.000,00TL vekalet ücretinin davalı ...'dan alınarak birleşen dosya davacısı ...'a verilmesine, 9- Davacı tarafça yatırılan gider avansından kullanılmayan kısmın karar kesinleştikten sonra davacıya iadesine, İstinaf incelemesiyle ilgili olarak; Peşin alınan istinaf karar harcının, istinaf edenlere isteği halinde ilk derece mahkemesince iadesine, ... asıl dava yönünden alınması gereken 427,60 TL karar ve ilam harcından, peşin alınan 615,40 TL harcın mahsubu ile bakiye 187,80 TL'nin bu taraftan alınarak hazineye irat kaydına, ...
 Birleşen dava yönünden istinaf sebebiyle yapmış olduğu 40,00 TL istinaf yargılama giderinin ...'tan alınarak ... verilmesine, ...'ın istinaf sebebiyle yapmış olduğu 260,00 TL istinaf yargılama giderinin ...'nın alınarak ...'a verilmesine, İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olmakla istinaf edenlere ilk derece mahkemesince iadesine, Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 27/05/2025 …
 
 ## Ankara BAM 22. HD 2025/1354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181952100)
 
 Davalı vekili cevap dilekçesinde özetle; senedin icra dosyası borcuna karşılık verilmesi nedeniyle husumetin icra dosyasında alacaklı olan ...'a yöneltilmesi gerektiğini, senet alındı belgesinde de senedin icra dosya borcuna karşılık verildiği ve ödendiğinde icra dosyasına mahsup edileceğinin belirtildiğini, alacaklı vekili olan müvekkiline husumet yöneltilemeyeceğini, senedin davacı tarafın istek ve iradesi ile borç ödeme amacıyla verildiğini, davacının sebepsiz zenginleşme hükümlerine göre takip borçlusuna ödediği miktarı istemesi gerektiğini savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -150,6 +170,8 @@ Takip borçlusu ... tarafından takip alacaklısı ... aleyhine Ankara 31.Asliye
 
 ## İstanbul BAM 16. HD 2025/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182356700)
+
 Davacı vekili dava dilekçesinde; müvekkillerinden ...'ün keşidecisi olduğu ve diğer müvekkili ... Tic. Ltd.
 
 …
@@ -162,6 +184,8 @@ Dava, menfi tespit istemine ilişkindir.İlk derece mahkemesince davanın kabul�
 
 ## İstanbul BAM 14. HD 2025/1260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160501700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dosyanın yapılan incelemesinde; davacı tarafın Büyükçekmece ... İcra Dairesi'nin ...
 
 …
@@ -173,6 +197,8 @@ ve Arabuluculuk Kanunu Yönetmeliği Tarife hükümleri uyarınca Adalet Bakanl�
 …
 
 ## İstanbul BAM 16. HD 2025/1247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172413200)
 
 "...Her ne kadar istinaf bozmasından önce mahkememizin 2018/906 esas sayılı dosyasında gelen bilirkişi raporunda, taraflar arasındaki husumete konu çekin üzerindeki ... Döküm Şirketine ait imzaların , ... Ticaretin yetkilisi ...'ın eli ürünü olmadığı kanaatine varıldığı belirtilmiş ise de, istinaf bozmasından sonra davacı şirketin açmış olduğu dava, davacı vekili tarafından süresi içerisinde yetkili mahkemeye gönderilmediğinden, davanın açılmamış sayılmasına karar verilmesi sebebiyle, dosyada asıl borçlu olan ... Döküm şirketinin alacaklıya , borçlu olmadığı yönünde kesinleşmiş herhangi bir mahkeme kararı bulunmamaktadır. Açılmamış sayılmasına karar verilen dosyada bulunan bilirkişi raporunda, çek üzerindeki imzanın borçlu şirket yetkilisinin eli ürünü olmadığı yönündeki rapor kesin mahkeme kararı yerine geçmemekte olup, borçlu yılmaz döküm şirketinin alacaklı davalı ... Kabloya borçlu olmadığı kesin olarak tespit edilemediğinden dosyamızda, davacı olan ...'ın alacaklıya borçlu olan ...Kablo şirketine borçlu olmadığını ispatlaması gerekmektedir.
 
@@ -196,6 +222,8 @@ Davalı tarafı dava sırasında iflas eden aleyhine iflastan önce açılan ve 
 Davalı vekilinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Yerel Mahkeme kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177817900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ara kararı veren ilk derece Mahkemesi tarafından ihtiyati tedbir talebi hakkında yapılan inceleme ve değerlendirme sonunda, "mevcut delillerin değerlendirilmesi sonucu dosyanın mevcut durumu itibariyle tedbir için gerekli olan yaklaşık ispat şartının gerçekleştiği, mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağı ya da tamamen imkânsız hâle geleceği, bu nedenle İİK'nın 72/2. Maddesi gereğince tedbir şartlarının oluştuğu anlaşılmakla tedbir talebinin kısmen kabulüne," karar verilmiştir.
 

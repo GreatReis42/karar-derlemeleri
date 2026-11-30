@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2026/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198102800)
+
 Mahkemece; dava dilekçesi ekinde sunulan deliller ve özellikle Adalet Bakanlığı Adli Tıp Kurumu Başkanlığı 1.
 
 …
@@ -35,11 +37,15 @@ Aleyhine ihtiyati haciz verilen (itiraz eden)-davalı ... vekilinin ilk derece m
 
 ## Sakarya BAM 5. HD 2025/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182134400)
+
 "...Mahkememizin 2025/305 E.
 Sayılı dosyasında 14.04.2025 tarihli ara kararı ile, "1-Davacının ihtiyati haciz talebinin, takine konu edilen asıl alacak miktarı olan 1.746.880,00.- TL yönünden ve bu meblağın %30'u oranında teminat mukabilinde KABULÜNE, 2-Davalının yedinde veya üçüncü şahısta olan taşınır ve taşınmaz malları ve alacakları ile diğer haklarının borca yetecek miktarının İHTİYATİ HACZİNE, 3-Miktarı ve nevi tayin edilen teminatın mahkeme veznesine yatırıldığına dair belge ibraz edildiğinde, kararın bir suretinin İİK'nın 261. maddesi gereğince 10 gün içinde Mahkememiz yargı çevresindeki icra dairesinde infaz edilmek üzere alacaklıya verilmesine," şeklinde karar verildiği ve Gebze İcra Müdürlüğünün 2024/32367 Esas sayılı dosyasında ihtiyati hacizlerin tatbik edildiği, davalı-alacaklı tarafından, davacı-borçlu hakkında 02/12/2024 tarihinde icra takibine başlandığı, örnek 7 ödeme emrinin düzenlenerek 08/12/2024 tarihinde davacı-borçluya tebliğ edildiği, davacı-borçlu tarafından 04/12/2024 tarihinde icra takibine itiraz edilerek takibin durdurulduğu, davacı-borçlu hakkında Gebze İcra Müdürlüğü'nün 2024/32367 Esas sayılı dosyasında yapılmakta olan haciz/ihtiyati haciz sonrası icra işlemlerine karşı,
 İİK'nın 266. Md gereğince icra takibi başladıktan sonra İcra Hukuk Mahkemesi'nin görevli ve yetkili olduğu, icra müdürlüğünde esas takibe geçildikten sonra İcra Müdürlüklerince verilen kararlarla ilgi mahkememizin denetleme yetkisinin olmadığı ve açıklanan nedenlerle icra memurunun işlemlerine karşı açılacak davalarda mahkememizin görevli olmadığı anlaşılmakla Açılan davada HMK'nın 114/1-c maddesinde düzenlenen göreve ilişkin dava şartı noksanlığı bulunduğundan, HMK'nın 115/2. maddesi gereğince davanın usulden reddine,,." şeklinde karşı görevsizlik kararı verilmiştir. 09/12/2025 tarihinde kesinleşmiştir.
 
 ## İstanbul BAM 13. HD 2025/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160554000)
 
 Sayılı dosyasında memur işlemini şikayet davası ikamesi sonucunda muhatap lehine karar verilmesi üzesrine İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2015/421 E.
 Sayılı dosyasında verilen kararın gerekçelendirildiğini ve net olmakla beraber davacı ...ve yetkilisi olduğu ... tarafından bu mahkeme kararının aksi yönünde yani mektup tazmininin engellendiği yönünde bir karar getirilmemiş olduğundan ve muhatap tarafından yapılan tazmin talebi neticesinde teminat mektubunun 10.07.2015 tarihinde tazmin edildiğini, Mahkeme kararıyla tazmin edilmesine karar verilmiş teminat mektubunu usulüne uygun tazmin talebinin gelmesiyle tazmin eden Müflis Banka tarafından borçluya rücu edilmesinden daha normal bir durum söz konusu olmayacağını, bu nedenle hükme esas alınan bilirkişi raporunda raporunda teminat mektubunun vadesinin dolduğu ve hatta hükümsüz kaldığı yönündeki tespitlerin hatalı, haksız ve kesinleşmiş mahkeme kararı doğrultusunda hukuka aykırı olduğunu, Teminat mektubundan kaynaklı riskin doğmuş olması nedeniyle alacaklı tarafından hem ipoteğin paraya çevrilmesi yoluyla hem de genel haciz yolu ile icra takibi yapılmasının mümkün olduğunu, Yukarıda açıklandığı gibi müflis banka yönünden gayrinakdi risk gerçekleştiğini, teminat mektubu için usulüne uygun tazmin talebinde bulunulduğunu, davacı ...'nun yetkilisi olduğu ...'in iflas dosyası tarafından
@@ -50,6 +56,8 @@ bankaya gönderilen yazının iptaline karar verildiğini ve mektup bedeli olan 
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının KABULÜ ile; İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 18/05/2022 tarih ve 2015/601 Esas ve 2022/421 Karar sayılı kararının HMK'nın 297, 353/1-a.6 ve 355. maddeleri uyarınca KALDIRILMASINA …
 
 ## Adana BAM 6. HD 2025/172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112032200)
 
 DAVACI VEKİLİ DAVA DİLEKÇESİNDE ÖZETLE: Müvekkili şirketin 10/07/2019 tarihli 16.000,00-TL bedelli fatura düzenlendiğini, davalı tarafından kısmi ödeme yapıldığını, bakiyesinin ödenmediğini, .... İcra Dairesi'nin ... Esas sayılı dosyası üzerinden ilamsız takip başlatıldığını, haksız ve hukuka aykırı itiraz üzerine takibin durduğunu, para alacağı olduğundan Adana İcra Dairelerinin ve Mahkemelerinin yetkili bulunduğunu, arabuluculuktan sonuç alınamadığını ileri sürerek ....
 
@@ -71,6 +79,8 @@ Dava, itirazın iptaline ilişkindir.
 
 ## İstanbul BAM 43. HD 2024/1977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110040000)
+
 İlk derece Mahkemesince: Davacı ... yönünden husumet itirazının kabulü ile dava şartı yokluğundan HMK 114/1-d, 115 maddeleri gereğince davanın usulen reddine, Davacının ... vakfına geçen %1 (600.000 adet ) payın devrine ait işlemlerin geçersizliği ve muarazanın giderilmesi, ...A.Ş.'nin genel kurulunda ... oy hakkından yoksun olduğunun tespiti, ...A.Ş yönetim organının bulunmadığı ve şirketin organsız kaldığının tespiti taleplerinin İstanbul 9 ATM nin 2011/263 -2014/174 sayılı ve 01/04/2014 tarihli kesinleşmiş kararı gereğince kesin hüküm nedeni ile reddine, Davalı ... in yönetim kurulu başkanı ve davalı ...'in yönetim kurulu üyesi olarak şirkete verdiği (davacının talebi ile bağlı olmak üzere ) 500.000 TL zararın davalılarından dava tarihinden itibaren ...
 
 …
@@ -86,9 +96,13 @@ KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı ..., davalıl
 
 ## Ankara BAM 13. HD 2024/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044411500)
+
 Somut olayda; davanın iflas tasfiyesini yönetimine ilişkin olarak iflas idare memurunun tasfiyeye konu markanın tescil yenileme işleminin yapılmamasına yönelik memur işlemini şikayeti olduğu, yani iflas idaresinin bir hakkın yerine getirilmemesi, olumlu ve olumsuz bir karar verilmemesi kapsamında İ.İ.K.16.maddesi kapsamında şikayet konusu edildiği ve davanın doğrudan marka yenileme davası olmaması nedeniyle davanın İcra Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İzmir BAM 17. HD 2024/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011300900)
 
 Buna ilişkin olarak açılacak olan davada da; görevli mahkeme icra hukuk mahkemesi olacaktır. İcra Hukuk Mahkemesinin görev alanına giren memur işlemini şikâyet veya yapılan / alınan karara itiraz niteliği taşıyacağından davanın genel görevli mahkeme dışında icra müdürlüğünün yapması gerekli işlemlerin denetimini yapan İcra Hukuk Mahkemesi tarafından görülmesi gereklidir. Bu nedenle mahkememizin görev alanına girmeyen dava hakkında görevsizlik kararı vermek gerekmiştir, gerekçesi ile, davacının davasının mahkememiz görev alanına girmeyip icra hukuk mahkemesinin görev alanına girdiğinden mahkememizin görevsizliğine, dosyanın görevli İzmir Nöbetçi İcra Hukuk Mahkemesine talep halinde ve karar kesinleştiğinde gönderilmesine, esasın bu şekilde kapatılmasına,"şeklinde karar verilmiştir, …
 
@@ -106,6 +120,8 @@ Haksız haciz nedeniyle manevi tazminata hükmedilebilmesi için davalının hak
 
 ## İstanbul BAM 4. HD 2023/2550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932281500)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, yedieminin hukuki sorumluluğuna dayalı olarak maddi tazminat istemine ilişkindir. 6100 sayılı HMK'nın 114/1 ve 115. maddeleri gereğince görev sorunu, öncelikle irdelenmelidir. 2004 sayılı İİK'nın 358. maddesinde; "Üçüncü şahıs, icraca haczolunup kendisine bırakılan malları icra dairesinden istendiği anda evvelki vaziyetinde iade ile mükelleftir. Bu surette eline bırakılan malların kendisine atfolunamayacak bir sebepten dolayı telef ve ziyaını ispat edemeyen üçüncü şahıs hakkında ceza takibinden başka evvelce tespit edilmiş olan kıymetler, hükme hacet kalmaksızın icra dairesince re'sen tazmin ettirilir. Bu kıymetleri tazmin ile mükellef olanlar, icra dairesinin bu baptaki talep ve kararlarına karşı icra mahkemesine, 16'ıncı maddede tayin edilen müddet içinde şikayette bulunabilirler." hükmü düzenlenmiştir.
 Maddenin açık hükmü karşısında, icra dairesi işlem yapmakla yetkili olup; buna karşı da icra mahkemesi nezdinde şikayet yolu açıktır. Adli Yargıda Asliye Ticaret Mahkemesinde böyle bir davanın açılmasının yasal dayanağı bulunmadığından davanın davalılar ... ve ...AŞ. yönünden hukuki yarar yokluğu sebebiyle usulden reddi yerine uyuşmazlığın esası yönünde karar verilmesi yerinde olmamıştır (Benzer mahiyette Yargıtay 4.HD'nin 2015/11259 E.-2015/14182 K., ,2015/13963 E.- 2015/14187 K. Sayılı ilamları ve dairemizin 2019/1532 E-2021/1840 K. Sayılı ilamı).Davalı yediemin ... ve yedi emin depo işleteni ...AŞ. hakkında İİK m 358 hükmügereğince hükme hacet olmadan işlem yapılabileceği, davacının bu davalılara karşı eldeki davayı açmada hukuki yararının bulunmadığı gözetilerek davanın bu davalılar yönünden de usulden reddine karar verilmesi gerekirken esasa ilişkin karar verilmesi kanuna aykırı olup davalılar vekilinin istinaf talebinin kabulü gerekmiştir. Yukarıda açıklanan hususlar gereğince davacı vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine, davalılar ... AŞ.
 Ve ... vekilinin istinaf talebinin kabulüne, ilk derece mahkemesi kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince kaldırılmasına ancak bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, Asıl davanın davalılar ... ve ...Ltd. Şti. yönünden HMK'nın 114/d ve 115/2 maddeleri gereğince, davalı ... hakkındaki davanın HMK'nın 114/h ve 115/2 maddeleri gereğince dava şartı yokluğundan usulden reddine, Birleşen davanın HMK'nın 114/h ve 115/2 maddeleri gereğince dava şartı yokluğundan usulden reddine yönelik yeniden karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -113,6 +129,8 @@ Ve ... vekilinin istinaf talebinin kabulüne, ilk derece mahkemesi kararının 6
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/1338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969151400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece 11.07.2023 tarihli ara karar ile "...dava dosyasında fazladan ödenen paranın iadesi talebi olup icra müdürlüğünce çıkarılan muhtıranın mahkememiz davası ile ilgili olmayıp, ipoteğin paraya çevrilmesi yoluyla yapılan takip nedeniyle ancak İstanbul Anadolu 24.
 
@@ -126,6 +144,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-İhtiyati tedbir tale
 
 ## İstanbul BAM 16. HD 2023/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887111400)
+
 GEREKÇE: Talep, finansal kiralama konusu malların ihtiyati tedbir yoluyla iadesi talebine ilişkindir. Dairemizin önüne gelen uyuşmazlık ise, mahkemece verilen ihtiyati tedbir kararına yönelik itiraz ve şikayetin reddi kararının istinafı istemidir. İlk derece mahkemesince davacının finansal kiralama sözleşmesinden kaynaklanan taşınmaz malların iadesi yönündeki tedbir isteminin kabulüne karar verildiği, müdahale talep eden/şikayet eden ... Turizm A.Ş. vekilinin ihtiyati tedbirin uygulanmasına yönelik itiraz ve şikayet yoluna gittiği, mahkemece 09/01/2023 tarihli ara karar ile şikayetin reddine karar verildiği görülmüştür. Karar müdahale talep eden/şikayet eden ... Turizm A.Ş. vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. 6361 Sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu uyarınca finansal kiralama konusu malın mülkiyeti davacı finansal kiralama şirketine aittir. Sözleşmenin sona ermesiyle davacının malın iadesini isteme hakkı mevcuttur.
 Davacının, davalının aralarındaki finansal kiralama sözleşmesine aykırı davranması nedeniyle sözleşmeyi fesih bildiriminde bulunduklarını beyanla işbu davada sözleşmeye konu taşınmazın iadesini talep ettiği; mahkemece "Taşınmazın tedbiren davalıdan alınarak yediemin sıfatıyla davacıya teslimine" dair ihtiyati tedbir kararı verildiği, verilen ihtiyati tedbir kararının infazı sırasında ihtiyati tedbir kararının yerine getirilmesi kapsamında verilen icra müdürlüğü kararının üçüncü kişi (müdahale talep eden/şikayet eden ... Turizm A.Ş.) tarafından kaldırılması (şikayet) isteminin mahkemece reddedildiği anlaşılmıştır. İcra İflas Kanunu'nun 276.maddesinde, "Tahliyesi istenen yerde kiracıdan başka bir şahıs bulunur ve işgalde haklı olduğuna dair resmi bir vesika gösteremezse derhal tahliye olunur. Şu kadar ki, bu şahıs resmi bir vesika gösterememekle beraber daireye ibraz olunan mukavele tarihinden evvelki bir zamandan beri orayı işgal etmekte bulunduğunu beyan eder ve bu beyanı icra memuru tarafından mahallinde yapılacak tahkikatla teeyyüt ederse memur, tahliyeyi tehirle üç gün içinde keyfiyeti icra mahkemesine bildirir.
 İcra mahkemesi, tarafları dinliyerek icabına göre tahliyeyi emreder veya taraflardan birinin yedi gün içinde mahkemeye müracaat etmesi lüzumuna karar verir. Bu müddet içinde mahkemeye müracaat edilirse, davanın neticesine göre hareket olunur. 36 ncı madde hükümleri burada da uygulanır. Dava etmiyen taraf iddiasından vazgeçmiş sayılır." düzenlemesi dikkate alındığında; şikayet eden tarafından sunulan beyan ve dilekçelerden ... Turzim A.Ş. ile davalı arasında akdedildiği belirtilen kira sözleşmesinin tarihinin 01.10.2018 olduğu ve 24.06.2016 tarihli Finansal Kiralama Sözleşmesi'nden sonraki tarihli olduğundan şikayetin reddine dair ilk derece mahkemesinin isabetli olduğu anlaşıldığından müdahil ... Turizm A.Ş. vekilinin istinaf isteminin reddine karar verilmiştir.
@@ -133,6 +153,8 @@ Davacının, davalının aralarındaki finansal kiralama sözleşmesine aykırı
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Müdahale talep eden/şikayet eden ...Turizm A.Ş. vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/2284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846188400)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... Açılan davada HMK'nın 114/2 maddesinde düzenlenen diğer kanunlarda yer alan dava şartlarına ilişkin noksanlık bulunduğundan HMK'nun 115/2. maddesi gereğince DAVANIN USULDEN REDDİNE ...
 

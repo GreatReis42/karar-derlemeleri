@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2021/649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658355400)
+
 Şti. tarafından süre sonu beklenmeksizin 19.08.2013 tarihinde sözleşmenin feshedildiği, üç adet teminat mektubu tutarı 2.190.000 TL'nin davacı tarafından 21.08.2013 tarihinde nakde çevrilerek bedellerinin tahsil edildiği analaşılmaktadır.Davacı vekili yargılama sürecinde, takip tarihinden önce 21.08.2013 tarihinde tahsil edilen üç adet teminat mektubu tutarı 2.190.000 TL'nin, Tekirdağ istasyonu için 16 yıllık intifa bedeli olarak peşinen ödenen 2.900.000 USD+KDV'nin, sözleşmelerin geçersiz kalması nedeniyle intifa bedelinin karşılıksız kalan süresi için mahsup edildiğini belirtmiştir.Eldeki davada, davacı iddiasını akaryakıt satımından kaynaklı olarak keşide edilen faturalardan kaynaklı borcunun kendisine ödenmediği iddiasına dayandırmıştır. Takibe dayanak olarak da 43 adet faturanın gösterildiği, dava konusunun takibe vaki itirazın iptali davası olduğu anlaşılmaktadır.
 Yargılama aşamasında alınan ek rapordaki; davalı tarafından davacıya verilmiş bulunan üç adet teminat mektubunun tazmini neticesi tahsil edilen tutar olan 2.190.000 TL'nin akaryakıt alım satımından kaynaklı fatura alacağından mahsup edilmemesi, intifa hakkının sona ermesi üzerine kullanılamayan süreye ait intifa bedeli iadesi amacıyla davalı ... adına keşide edilen 26.12.2012 tarihli 2.498.816.38 TL tutarlı davacı faturasından mahsup edilmesinin yerinde görülmesi halinde, bulunan sonuca göre davacının alacak isteminin yerinde görülebileceği tespitine göre mahkemece hüküm kurulduğu anlaşılmaktadır. Davacının bakiye döneme ilişkin intifa bedeli alacağına ilişkin İstanbul 3. Asliye Ticaret Mahkemesinin 2014/293 E 2017/ 260 K 21.03.2017 tarihli kararının istinaf incelemesi sonucu Dairemizin 2018/810 E 2019/537 K 18.04.2019 tarihli kararı ile "...Davacının, davalıdan, bakiye dönem için intifa bedeli talep hakkının bulunup bulunmadığının ortaya konulması gerekir. Kendilerine intifa bedeli ödenen davalının, davadan önce taşınmaz üzerindeki kuru mülkiyet haklarını ... devrettiği, taşınmazın artık maliki olmadığı anlaşılmaktadır.
 
@@ -30,6 +32,8 @@ Bu nedenle, davcının, intifa süresinden bakiye döneme isabet eden kısım i�
 Davacı tarafından nakte çevrilen üç adet teminat mektubu tutarı 2.190.000 TL'nin 30.06.2017 tarihli bilirkişi ek raporundaki tespit ve hesaplamaları ışığında, davalının akaryakıt alımına ilişkin takip konusu 43 adet faturadan kaynaklanan alacağından düşülmesi gerekir.
 
 ## İzmir BAM 11. HD 2021/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658325200)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -42,12 +46,16 @@ dosya, 06.01.2021 tarih 2021/9 muhabere ile 06.01.2021 tarih 2021/10 muhabere, 2
 
 ## İstanbul BAM 17. HD 2021/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660685200)
+
 Sİ VE HUKUKİ NİTELENDİRME: Dava, sözleşmeden kaynaklı alacağın tahsili amacıyla başlatılan icra takibine karşı açılan itirazın iptali davasıdır. İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyası incelendiğinde; davacının davalı aleyhinde 07.03.2013 tarihinde 18.530,80 TL üzerinden takip başlattığı, davalının takibe 12.03.2013 tarihinde itiraz ederek durdurduğu, davanın yasal bir yıllık süre içerisinde açıldığı anlaşılmıştır. Sözleşme ilişkisi yanlar arasında çekişmesiz olup uyuşmazlık, takip tarihi itibari ile davacının davalıdan alacaklı olup olmadığı noktasında toplanmıştır. Mahkemece tarafların ticari defter ve belgeleri üzerinde inceleme yapılmasına karar verilmiş bilirkişi raporu alınmıştır.
 16.06.2014 tarihli bilirkişi raporunda; taraf ticari defterlerinin lehlerine delil niteliği taşıdığı, davacı şirketin incelenen ticari defterlerine göre; davacı şirketin takip tarihi itibariyle davalı şirketten 18.530,81 TL alacaklı olduğu, davalı şirketin incelenen 2013 yılı ticari defterlerine göre, davalı şirketin takip tarihi itibariyle davacı şirkete 13.873,12 TL borçlu olduğu, taraflar arasındaki bakiye farkının takip tarihi itibariyle (18,530,81 - 13.873,12 =) 4.657,69 TL olduğu, bakiye farkının davacı şirketin ticari defterlerinde kayıtlı olup, davalı şirketin ticari defterlerinde tespit edilmeyen 2013 yılındaki 5 adet faturadan kaynaklandığı, ihtilaf konusu irsaliyeli faturalar üzerinde teslim adı, soyadı ve imzasının bulunmadığı, taraflar arasındaki ihtilaf konusu 5 adet fatura ile fatura içeriği hizmetin davacı şirkete verildiği dava dosyasındaki bilgi ve belgeler üzerinden kanıtlanamadığından, davacı şirketin takıp tarihi itibariyle davalı şirketten 13.873,12 TL talep edebileceği, 01.11.2013 tarihinde davacı şirketin vekillerine 14.828,48 TL olarak yapılan ve davalı şirketin kayıtlarına 12.584,16 TL bedelle kaydedilen ödemenin ise Bakırköy ...İcra Müdürlüğü’ nün ...
 E, sayılı dosyasına istinaden yapılan bir ödeme olduğu, her iki dosya konusunun aynı olup olmadığı bilinmediğinden bu tutarın davacı şirketin alacağından mahsup edilip edilmeyeceği hususundaki nihai takdirin mahkemeye ait olduğu belirtilmiştir. Bilirkişiler itirazların değerlendirildiği 16.02.2015 tarihli ek raporlarında kök raporu aynen tekrar etmişlerdir.Davalı vekili cevap dilekçesinde, Bakırköy ... İcra Müd. ... E. sayılı dosyası konusunda bir savunma getirmemiş, Sosyal Güvenlik Kurumundan gelen müzekkerelere ilişkin beyan ve dava kapsamında genel beyan konulu 04.10.2016 tarihli dilekçesinde "... bilirkişi raporunda yapılan incelemelerde takip tarihinden sonra davacı ile ilişkiler dikkate alınmamıştır. Taraflar Bakırköy ... icra Müdürlüğünün ... E. sayılı dosyasında mutabakata varmışlar ve bu dosya ödeme ile infaz olmuştur. Davacı yanın davaya konu ettiği taleplerinin işbu dosya ile bağlı olup olmadığı belirsizdir.
 Davacı yan iddiasını bu kapsamda da kanıtlayamadığından davanın reddi gerekmektedir." yönünde beyanda bulunmuştur.Somut olayda, takip tarihi 07.03.2013 tarihi olup, davalının ticari defter ve kayıtlarına göre takip tarihi itibari ile davacıya 13.873,12 TL borçlu gözüktüğü sabittir. Takipten sonra 01.11.2013 tarihinde davacı şirketin vekillerine 14.828,48 TL olarak yapılan ve davalı şirketin kayıtlarına 12.584,16 TL bedelle kaydedilen ödemenin ise Bakırköy ... İcra Müdürlüğü’ nün ... E, sayılı dosyasına istinaden yapılan bir ödeme olduğu, eldeki davanın takip tarihi itibari taraflar arasındaki alacak-borç ilişkisine göre sonuçlandırıldığı, mahkeme kararında usul ve yasaya aykırılık bulunmadığı anlaşılmakla istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 43. HD 2021/642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666017000)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Cari hesap alacağını oluşturan faturaların deniz taşımasına ilişkin navlun bedeline ait olduğu, deniz taşıma sözleşmesi deniz ticareti sözleşmelerinden olduğundan davaya bakma görevi Deniz ticareti ve sigortalarına bakmakla görevlendirilen İstanbul 17 Asliye Ticaret Mahkemesine ait bulunmaktadır.
 
@@ -60,6 +68,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2021/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666019300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Toplanan tüm delillere ve dosya kapsamına göre; davacı tarafından dava dışı ... hava yolu şirketi tarafından davacı adına fazla navlun bedeli tahahkuk ettirilmesinden dolayı fazla tahakkuk ettirilen navlun bedelinden kaynaklı davacı tarafından davalı adına düzenlenen 6.630,00-USD bedelli faturadan kaynaklı alacağın tahsili için davalı aleyhine icra takibi başlatıldığı ancak davalı tarafça borca itiraz edildiği, davacı tarafından mahkememizde iş bu itirazın iptali davası açıldığı ve mahkememiz tarafından yapılan yargıla sırasında alınan hükme dayanak teşkil etmeye elverişli bilirkişi heyet raporunda davacının "istiflenemez yük" bilgisine göre navluna hak kazandığı ve bunun muhatabının dava dışı ithalatçı-alıcı olduğu, davacının alacak ve takip mesnedi gösterdiği faturanın "karşı taraf ödemeli" taşıma senedi AWB gözetildiğinde navlun - taşıma bedeli alacağı konusu ile davalıya karşı düzenlenemeyeceği, görülen işin davalıya değil dava dışı ithalatçıya görüldüğünün tespit edildiği anlaşılmakla davanın pasif husumet yokluğu nedeniyle reddine," karar verilmiştir.
 
 …
@@ -71,6 +81,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Taraf vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652309700)
 
 Esas sayılı dosya kapsamında davalı borçlunun yapmış olduğu itirazın iptaline, takip konusu doğan zarar 72.390,13TL, işlemiş faizi 304,23 TL ve yoksun kalınan kar 25.428,93TL olmak üzere toplam 98.123,29TL alacak üzerinden takip tarihinden itibaren işleyecek avans faizi ile takibin devamına, fazla istemin reddine, davacının icra inkar tazminatı talebinin reddine karar verilmiştir.Davalı vekili istinaf dilekçesiyle, dava konusu ayıplı imalata konu tekstil ürünlerinin tartışmasız müvekkilinin imalatı olduğunu ön kabulüne yeter ve bu hususta değerlendirme yapmaya elverişli ispat vasıtalarının dosyada bulunmadığının açık olduğunu, hangi kesim işine ilişkin olduğunun sipariş formları, fatura,sevk irsaliyesi gibi özel ve resmi evraklarla ortaya konmamış olan bu ayıplı ifa iddiasının şifahi olanın kayda geçirilmesinden ibaret olan günlük konuşma dilinin kullanıldığı mahiyeti meşkuk telefon mesaj dökümleriyle ispata çalışılması ve ayıp ihbar mükellefiyetinin bu suretle yerine getirildiğinin söylenmesinin hukuk düzeninin ve yasaların dikkate alacağı bir usul olmadığını, hükme ve bilirkişi raporlarının tanzimine esas incelemenin, ayıplı mallar davacı tarafından mahkemeye sunulmadan ya da
 fiziken bulundukları yerde mahkeme refakatinde bir keşif yapılmadan,yani dava konusu ürünlerin mahkeme ve bilirkişilerce fiziken görülmeden yapıldığını, ayrıca davacı tarafın ayıplı tekstil ürünlerinin, lazer kesim işlemi müvekkili tarafından yapılan mallar olup olmadığını objektif surette ortaya koymamış, iddia edilen adette ayıplı mal söz konusu olup olmadığına dair sayım dahi yapılmadığını, halbuki 13/12/2016 tarihli celsede verilen 3 nolu ara karar gereği, dosyanın “ticari defterlerin incelenmesinden sonra, ayıplı ifa konusunda davacı şirket deposunda ve yerinde yapılacak inceleme ile rapor tanzimine karar verilmişken” iş bu yola başvurulmayıp, sadece dosyada mevcut CD görüntüleri ve fotoğraflar üzerinden ayıplı ifa incelemesi yapılması ve rapor sunulmasının usul ve yasaya aykırı olduğunu, davalı taraf olarak kendilerinin de hazır bulunacakları bir keşif ile ayıplı ifaya konu malların,bu malların taşıdığı iddia edilen ayıplarının taraflarınca da görülmesi temin edilerek, bu emtianın lazer kesim işleminin müvekkilince yapılan mallar olup olmadığı hususunda beyan ve itiraz haklarının kullanılması gerektiğini, davacının ...’dan aldığı 100.000’i bulan siparişleri yetiştirebilmek
@@ -87,6 +99,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 45. HD 2021/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665351000)
+
 San Tic A.Ş.'nin ''... mah ... no:16 Avcılar/İstanbul adresindeki iş yeri 23.09.2013/2014 vade tarihleri arasında ... no'lu ticari paket poliçesine istinaden sigortalı iş yerinin bulunduğu binanın 2. katında faaliyet gösteren ... San Tic A.Ş. İsimli iş yerinde 10.07.2014 tarihinde meydana gelen yangın neticesinde sigortalı mahalde ve binada yüklü hasar meydana geldiği ve toplamda 78.560 TL hasar bedeli ödendiği belirtilerek 78.560 TL asıl alacak,6.731,91 TL işlemiş faiz olmak üzere toplam 85.291,91 TL alacağın tahsili için ilamsız takip başlattığı, İstanbul ... İcra Dairesi'nin ... e sayılı takip dosyasında ise; 491.857,32 TL asıl alacak, 48.148,05 TL işlemiş faiz olmak üzere toplam 540.005,37 TL alacağın tahsili için ilamsız takip başlattığı davalının yasal süresinde hasarın davalının kusuru olmaksızın meydana geldiği itirazında bulunmak suretiyle ödeme emrine, borç miktarının tamamına, faiz ve faiz oranına , vekalet ücretine, tüm fer ilerine itiraz ettiği, davaların yasal 1 yıllık süre içerisinde açıldığı anlaşılmıştır.
 Birleşen (İstanbul 1.Asliye Ticaret Mahkemesi'nin 2015/1246 E 2017/587 K saylı dosyası) da dosyasında verilen 15.06.2017 tarihli karar ile her iki davanın tarafları aynı olup, her iki dava da anı neden dayalı olarak farklı icra takip dosyaları üzerinden başlatılan icra takiplerine davalı tarafından yapılan itirazın iptali istemli olduğundan HMK 166/1 maddesi uyarınca dava dosyalarının birleştirilmesine dair karar verilmiş ve yargılamaya İstanbul 1. Asliye Ticaret Mahkemesinin 2015/1245 E sayılı dosyası üzerinden devam edilmiştir. Yangın raporu: 10.07.2014 tarihli İBB İtfaiye Müdürlüğü tarafından düzenlenen raporda, müdahaleden önce kesik kesik duman ile alevlerin çıktığı ve herhangi bir müdahalenin olmadığı, 3 katlı binanın 3. Katında yaklaşık 3330 metre kare alana sahip, alanın 800 metre karesinin ... A.Ş. Ye ait, 2500 metre karelik alanın ise ... A.Ş.
 
@@ -95,6 +109,8 @@ Birleşen (İstanbul 1.Asliye Ticaret Mahkemesi'nin 2015/1246 E 2017/587 K sayl�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;A- Davacının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661007500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece benimsenen bilirkişi raporu doğrultusunda, taraflar arasında imzalanan satın alma sözleşmesine göre 120 gün vade ve 15 gün opsiyon süresi dolmadan icra takibi yapıldığı gerekçesiyle davanın reddine karar verilmiştir. Bu karara karşı, davacı vekili tarafından istinaf yoluna başvurulmuştur.
 
@@ -111,6 +127,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf talebinin 
 
 ## İstanbul BAM 15. HD 2021/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646706300)
+
 03/04/2015 tarihli çek kaydı 40.000,00 TL; borç bakiyesi'nin 14.905,24 TL olduğu; bu kapsamda davacının davalıdan takip tarihi itibari ile 14.905,24 TL alacaklı olduğu gerekçesi ile davanın kısmen kabulü ile, bu miktara vaki itirazın iptali ile takibin diğer şartlarla aynen devamına; alacağın %20 oranındaki 2.981,00 TL icra inkar tazminatının davalıdan tahsiline karar verilmiş; kısa kararda davanın kısmen kabulüne ibaresinin sehven yer aldığı, davanın kabulüne dair karar verildiği; ancak, kısa kararla gerekçeli kararın çelişemeyeceğine dair usulü ilke gereğince bu husus gerekçeli kararda belirtilmiştir. Davalı vekili istinaf dilekçesi ile; davacı tarafından ibraz edilen teslim tutunağının sonradan düzenlendiğini; doğru tutanağın kendileri tarafından ibraz edildiğini ancak bazı sıkıntılar yüzünden aslının mahkemeye sunulamadığını, davacı elindeki surette başlama ve bitiş tarihlerinin yazıldığını kendileri tarafından sunulan surette ise tarih olmadığını, sonradan eklendiğine karine teşkil ettiğinden aksinin davacı tarafından ispat edilmesi gerektiğini;
 02/07/2015 tarihli tutanağın 1.250 TL eksik işler tutanağı olduğunu, işin 03/07 de bitmiş ise 02/07 de eksik iş tutanağının neden tutulduğunu; işe ilişkin tespitin mahkeme tarafından yapılması gerekirken defter incelemesi ile sonuca gidildiğini; 3,kişiden alınan hizmetin işin eksik yapıldığını gösterdiğini; delil tespiti yapılmamasının aleyhe sonuç doğurmayacağını; müvekkilinin 67.993TL ödeme yaptığını; iş teklif formunda 67.260 TL olduğunu, bilirkişinin fatura üzerinden değerlendirme yaptığını; davacı imzalı hak ediş raporunun 57.460 TL iken davacının 65.734 TL fatura kestiğini, davacının hak ediş üzerindeki rakamı faturalandırması gerektiğini; müvekkilinin eksik iş ve tamirat bedeli olarak yaptığı kesintilerin yapılan işlere ait olduğunu, bilirkişilerce hesaba alınmamasının kabul edilemiyeceğini; müvekkilinin yaptığı tüm ödemelerin hesaba alınmadığını; faturaya itiraz edilmiş olduğundan alacağın likit olmadığını, inkar tazminatına hükmedilmesinin yerinde olmadığını belirterek kararın kaldırılmasını ve davanın reddini talep etmiştir. İstanbul Anadolu ....
 
@@ -119,6 +137,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf talebinin 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1-Davalı vekilinin istinaf talebinin KISMEN KABULÜNE, 2-İstanbul 16. Asliye Ticaret Mahkemesi'nin 04/07/2018 tarih ve 2015/1022 esas, 2018/671 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652105900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece icra dosyası, yapılan bilirkişi incelemesi sonucunda davacının faturayı düzenlemesinden sonraki tarihli davalı tarafından fatura düzenlenmiş olması, davalının TTK 23, TBK 117,125/2 ve 223 maddeleri gereğince gecikmeli ve eksik teslim iddiaları konusunda davacıya yöneltilmiş talebi bulunmaması ve ifayı kabul etmeden ve ifa kabulü sırasında cezai şart talep hakkını saklı tuttuğuna dair çekince koymadığından davanın kabulü ile davalının itirazının 34.564,50- TL üzerinden iptaline ve davalının asıl alacağın % 20 si 6.913-TL inkar tazminatı ile mahkumiyetine karar verilmiştir.
 
@@ -132,6 +152,8 @@ Davalının TBK 179/2 maddesi gereğince ürünleri teslim alarak ifayı çekinc
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649706200)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, “ Konaklama Hizmet Sözleşmesi “ kapsamında düzenlenen, konaklama bedeline dair faturaların tahsili İstemi amacı ile başlatılan icra takibine karşı itirazın iptali davasıdır. Dosya kapsamından, dava konusu faturalara esas olan 10.12.2014 tarihli sözleşmenin 1. maddesinde, sözleşmenin taraflarının davacı ve davalı şirket olarak gösterildiği, davacı şirketin “ Otel “, davalı şirketin ise “ Acente” olarak yer aldığı, 3. maddede sözleşmenin konusunun, acentenin Çanakkale Turları çerçevesinde getireceği konuklara ekte verilen pansiyon bazında otel olarak konaklama hizmeti verilmesi işi olduğu, 4. maddede, sözleşmenin 10.12.2014 tarihinden geçerli olmak üzere 31.12.2016 tarihine kadar 2 yıl süreyle acentenin konuklarına sözleşmeye konu olan konaklama hizmetini vereceği olarak belirlendiği, 7. maddede, konaklama kapasitesinin, sözleşme süresince her seferinde minimum 2 otobüs (80-100 kişi ) maksimum 5 otobüs (250 kişi ) olmak üzere toplam 6.000 kişi getireceği, 12.000 geceleme yapacağının belirtildiği, konaklama bedellerinin 8. maddede düzenlendiği, sözleşmenin davacı şirket ve dava dışı ...
 

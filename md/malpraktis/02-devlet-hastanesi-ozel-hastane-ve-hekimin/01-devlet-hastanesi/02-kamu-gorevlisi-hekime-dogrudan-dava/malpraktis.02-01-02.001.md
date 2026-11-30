@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2024/982 E., 2025/1327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166596100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; daha önce davanın reddi yolunda verilen kararın ...
 
 …
@@ -34,6 +36,8 @@ Hakkındaki arama kararı ölçüsüz bir şekilde gerçekleştirilen, j) Eşyas
 Davanın görev yönünden reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/915 E., 2025/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159236900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -50,6 +54,8 @@ mahalli olan Özel Harekat Şube Müdürlüğünde ve mesai saatleri içinde ger
 
 ## Danıştay 10. D. 2024/4716 E., 2024/6365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152381500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -65,6 +71,8 @@ Dosyanın incelenmesinden; davacının Uzman Jandarma Çavuş olarak Türk Silah
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6405 E., 2024/4947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122271600)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -83,6 +91,8 @@ Davanın görev yönünden reddine ilişkin ... İdare Mahkemesi kararına yöne
 
 ## Danıştay 10. D. 2021/431 E., 2024/4354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126102400)
+
 Dosyanın incelenmesinden, her ne kadar İdare Mahkemesince, "670 sayılı KHK'nın 5. maddesi kapsamında yapılan değerlendirmede, 670 sayılı KHK'nın 5. maddesi kapsamında Maliye Bakanlığı tarafından yapılacak ödemelerin, devralınan varlıklarla ilgili olup kanaat getirici defter, kayıt ve belgelerle tevsik edilen borç ve yükümlülükleri tespite ve hiçbir şekilde devralınan varlıkların değerini geçmemesi, ek mali külfet getirmemesi, kefaletten doğmaması ve Fethullahçı Terör Örgütü (FETÖ/PDY)’ne aidiyeti, iltisakı veya irtibatı olmayan kişilerle gerçek mal veya hizmet ilişkisine dayanması şartıyla yapılabileceği, davacıların talebinin manevi tazminata ilişkin olduğu, ilgili davada manevi tazminat koşullarının olup olmadığı ve dolayısıyla manevi tazminata ilişkin bir hüküm kurulmadığı, devralınan varlıklarla ilgili, kanaat getirici defter, kayıt ve belgelerle tevsik edilen borç ve yükümlülükler kapsamında bir alacağın varlığından söz edilmesine olanak bulunmadığı, ilgili yasal düzenleme gereğince idari başvuru üzerine idari merci tarafından verilecek karar aleyhine idari yargıda dava açılabileceği, bu aşamada yargısal denetimin sadece idari merci tarafından verilen kararının hukuksal
 denetimiyle sınırlı olduğu dikkate alındığında, kanaat getirici defter, kayıt ve belgelerle tevsik edilen borç ve yükümlülükler kapsamında değerlendirilemeyecek olan manevi tazminat başvurusunun reddedilmesine dair işlemde hukuka aykırılık görülmediği, bu nedenle davacının tazminat talebinin de reddi gerektiği" gerekçesiyle davanın reddine karar verilmiş ve istinaf başvurusu da "davacıların kişisel kusura dayalı zararlar için adli yargıda zararı verdiği iddia edilen şahıslar aleyhine şahsi tazminat davası açabilecekleri, bu yolla açılacak davanın da 675 sayılı Kanun Hükmünde Kararname'nin 16. maddesinin 4. bendinde belirtilen, 675 sayılı KHK kapsamında açılan, kapatılan kurum ve kuruluşlarla ilgili alacak davalarına ilişkin olarak adli yargıda dava konusu edilemeyecek türde bir dava olmayacağı, şahsi kusurdan kaynaklı bir tazminat davası niteliğinde olacağı" şeklindeki açıklama eklenerek reddedilmiş ise de yukarıda yer verilen mevzuat uyarınca kapatılarak Hazine ve Maliye Bakanlığına devredilen Fatih Üniversitesi Rektörlüğü Tıp Fakültesi Dragos Sema Hastanesinde davacılardan ...'e 29/07/2015 tarihinde yapılan ''endoskopi'' tıbbi müdahalesi neticesinde yaşamsal organlarına kalıcı ve
 ağır zarar veren sonuçların ortaya çıkmasında idarenin hizmet kusurunun bulunduğu ileri sürülerek uğranıldığı iddia edilen zararlara karşılık davacı ... için 300.000,00 TL manevi ve eşi ... için 50.000,00 TL manevi tazminatın, dava tarihten itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan davanın açıldığı, olayda davalı idarenin hizmet kusurunun bulunup bulunmadığının tespit edilmesi amacıyla uyuşmazlığın esasına girmek suretiyle karar verilmesi gerekirken, uyuşmazlığın esasına girilmeden verilen davanın reddi yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun açıklamalı olarak reddi yönündeki temyize konu İstanbul Bölge İdare Mahkemesi 7. İdari Dava Dairesi kararında hukuki isabet bulunmamaktadır.
@@ -93,13 +103,17 @@ ağır zarar veren sonuçların ortaya çıkmasında idarenin hizmet kusurunun b
 
 ## Danıştay 8. D. 2021/4599 E., 2023/7298 K.
 
-Bölge İdare Mahkemesi kararının özeti: Dava konusu uyuşmazlıkta, davacının yaralanmasına neden olan olayın tatil günü olan pazar günü öğleden sonra 16:00 sıralarında meydana geldiği, tartışma sonrası öğrenci olan …'ın davacıya yumruk atması sonucu gözlüğün kırılması nedeniyle cam parçasının gözüne batması sonucu davacının yaralandığı, olayın yatakhanede meydana geldiği, olaydan sonra okulda bulunan öğretmenlerin gerekli müdahaleyi yaptıkları, davacıyı hastaneye götürdükleri, olayla ilgili gerekli inceleme ve soruşturmanın yapıldığı, Ahmet Korkmaz hakkında ceza davasının açıldığı da nazara alınarak olayda kusursuz sorumluluk ilkesininde uygulanmasının mümkün olmadığı, öte yandan, davacının uğradığı zararın diğer öğrencinin suç teşkil eden şahsi kusurundan kaynaklandığı dikkate alındığında oluşan zarar ile idari faaliyet arasındaki illiyet bağınında tamamen kesilmiş olduğunun da açık olduğu sonucuna varılarak, davalı idarelerin istinaf istemlerinin kabulüne, ... İdare Mahkemesi'nce verilen … gün ve E: …, K: … sayılı kararın kaldırılmasına, 2577 sayılı Yasanın değişik 45/4 maddesi uyarınca yeniden yapılan inceleme sonucunda davanın reddine, karar verilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048785700)
+
+Bölge İdare Mahkemesi kararının özeti: Dava konusu uyuşmazlıkta, davacının yaralanmasına neden olan olayın tatil günü olan pazar günü öğleden sonra 16:00 sıralarında meydana geldiği, tartışma sonrası öğrenci olan …'ın davacıya yumruk atması sonucu gözlüğün kırılması nedeniyle cam parçasının gözüne batması sonucu davacının yaralandığı, olayın yatakhanede meydana geldiği, olaydan sonra okulda bulunan öğretmenlerin gerekli müdahaleyi yaptıkları, davacıyı hastaneye götürdükleri, olayla ilgili gerekli inceleme ve soruşturmanın yapıldığı, ... hakkında ceza davasının açıldığı da nazara alınarak olayda kusursuz sorumluluk ilkesininde uygulanmasının mümkün olmadığı, öte yandan, davacının uğradığı zararın diğer öğrencinin suç teşkil eden şahsi kusurundan kaynaklandığı dikkate alındığında oluşan zarar ile idari faaliyet arasındaki illiyet bağınında tamamen kesilmiş olduğunun da açık olduğu sonucuna varılarak, davalı idarelerin istinaf istemlerinin kabulüne, ... İdare Mahkemesi'nce verilen … gün ve E: …, K: … sayılı kararın kaldırılmasına, 2577 sayılı Yasanın değişik 45/4 maddesi uyarınca yeniden yapılan inceleme sonucunda davanın reddine, karar verilmiştir.
 
 …
 
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/5698 E., 2023/5889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058736500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -118,6 +132,8 @@ Bölge İdare Mahkemesince; davacıya yapılan ameliyat türlerinde üreterin ko
 
 ## Danıştay 10. D. 2019/8794 E., 2023/4441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047533900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın maddi tazminat istemi yönünden reddine, manevi tazminat istemi yönünden kısmen kabulüne, kısmen reddine ve toplam 55.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davacılara ödenmesine karar verilmiştir.
 
 …
@@ -130,6 +146,8 @@ külfetleri karşısında eşitlik, hakkaniyet ve nasafet ilkeleri gereği oldu�
 Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına karşı taraflarca ve davalı idare yanında müdahillerce yapılan istinaf başvurularının gerekçeli olarak reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/8808 E., 2023/2424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002824100)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -144,6 +162,8 @@ nedeniyle manevi olarak zarara uğradığı, kusursuz sorumluluk ilkesinden hare
 
 ## Danıştay 10. D. 2021/6621 E., 2022/3428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834836900)
+
 Davacı tarafından, görevi başında meydana gelen olay nedeniyle uğradığını ileri sürdüğü maddi ve manevi zararın kusursuz sorumluluk ilkesi uyarınca tazmini istemiyle görülmekte olan dava açılmıştır.
 
 …
@@ -156,6 +176,8 @@ Kusursuz sorumluluk, kamu hizmetinin görülmesi sırasında kişilerin uğradı
 
 ## Danıştay 10. D. 2021/5350 E., 2022/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810048400)
+
 Anılan raporun kişisel kusura (hangi doktorun eyleminin kusurlu olduğuna) yönelik bilgi içermemesi nedeniyle gerçekleştirilen tıbbi işlemlerdeki kusurun hangi doktora ait olduğunun açıklığa kavuşturulması amacıyla Cumhuriyet savcılığınca yeniden rapor düzenlenmesi talebinde bulunulması üzerine Adli Tıp 8. İhtisas Kurulunca yapılan ve bu kez Enfeksiyon Hastalıkları ve Mikrobiyoloji Uzmanının yanı sıra Beyin Cerrahisi Uzmanının da katıldığı değerlendirme sonucu düzenlenen … tarihli ve … sayılı raporda;
 "Kişinin ölümünün genel beden travmasına bağlı kalatası ve ekstremite kemik kırığı ile birlikte iç organ yaralanması ve gelişen komplikasyonlar sonucu meydana geldiği, trafik kazası ile ölüm arasında illiyet bağı bulunduğu, Karadeniz Ereğli Devlet Hastanesi'nde yapılan işlemlerin tıp kurallarına uygun olduğu, Bülent Ecevit Üniversitesi Uygulama ve Araştırma Hastanesi'nde dalakta subkapsüler kanama tespit edilen hastanın genel cerrahi kliniği tarafından takiplerinin yapılmasının uygun olduğu, takiplerinde ek patoloji tespit edilmeyen, otoresi olan kişinin beyin cerrahi servisine devrinin yerinde olduğu, otoresi olan hastaya ampirik olarak başlanan Seftriakson ve Metranidazol isimli antibiyotiklerin uygun olduğu, kişide gelişen Menenjitin bir komplikasyon olduğu, ancak kişiye 27/08/2017 tarihinde yapılan laboratuvar tetkikinde WBC değerinin 10400/ml ve 31/08/2017 tarihinde yapılan laboratuvar tetkikinde WBC değerinin (beyaz kan hücresi değeri) 25500/ml olduğu, takiplerinde 4'lü analjiziye rağmen baş ağrılarında azalma olmadığı, geçmeyen baş ağrıları olan ve lökositozunda artış olan hastaya enfeksiyon hastalıkları konsültasyonu istenerek ileri tetkik yapılması gerekirken, 01/09/2017
 tarihinde Enfeksiyon Hastalıkları Kliniğinden hastanın klinik durumundan ve lökösitozundaki artıştan bahsetmeden sadece Seftriakson isimli ilacın onayının istenmesinin uygun olmadığı, dolayısıyla komplikasyon yönetiminin eksik olduğu cihetle Beyin ve Sinir Cerrahisi Uzmanı Prof. …'nın tıbbi uygulama hatası bulunduğu, ancak kişide gelişen acinobacter menenjitinin mortalitesi dikkate alındığında zamanında uygun tedavi başlansa dahi kurtulmasının kesin olmadığı, yaralanmanın niteliği ve ağırlığına göre eksik uygulamanın trafik kazası ile kişinin ölümü arasında illiyet bağını kesmeyeceği, Özel Umut Hastanesinde yapılan işlemlerin tıp kurallarına uygun olduğu " görüşleri bildirilmiştir.
@@ -165,6 +187,8 @@ tarihinde Enfeksiyon Hastalıkları Kliniğinden hastanın klinik durumundan ve 
 Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiğinden …
 
 ## Danıştay 10. D. 2017/2572 E., 2021/5024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731471900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -178,6 +202,8 @@ Esasen görev kusuru, kamu görevlisinin hizmetten ayrılamayan kişisel kusuru 
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6686 E., 2021/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680230800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; ... Sulh Ceza Mahkemesi tarafından Adli Tıp Kurumu 1.
 
@@ -195,6 +221,8 @@ Davanın kısmen reddi ile kısmen kabulüne ilişkin temyize konu ... İdare Ma
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/2693 E., 2021/603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692551200)
+
 Belirtilen bu durum karşısında, yürütülen kamu hizmeti sırasında meydana gelen özel ve olağandışı zararın, davacılar murisinin kendi kişisel kusurundan doğmamış olması nedeniyle, kusursuz sorumluluk ilkesi uyarınca giderilmesinin hakkaniyet gereği olduğu, …
 
 …
@@ -202,6 +230,8 @@ Belirtilen bu durum karşısında, yürütülen kamu hizmeti sırasında meydana
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin .... İdare Mahkemesinin temyize konu ...tarih ve E:..., K:... sayılı ısrar kararının ONANMASINA …
 
 ## Danıştay 15. D. 2017/1238 E., 2017/6239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383963500)
 
 …
 
@@ -214,6 +244,8 @@ Asliye Ceza Mahkemesi'nce doktorun kusurunun bulunup bulunmadığının tespiti 
 Açıklanan nedenlerle; davalı tarafın kararın düzeltilmesi isteminin kısmen KABULÜNE, ....İdare Mahkemesi'nin ... tarih ve ... sayılı kararının maddi tazminatın kabulüne ilişkin kısmının BOZULMASINA oyçokluğuyla …
 
 ## Danıştay 15. D. 2013/4062 E., 2016/3523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355478300)
 
 …
 

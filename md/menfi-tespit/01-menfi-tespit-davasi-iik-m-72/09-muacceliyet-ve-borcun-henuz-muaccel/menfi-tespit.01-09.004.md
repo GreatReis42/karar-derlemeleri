@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2013/18318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264350100)
+
 Davacı vekili dilekçesinde; müvekkili ile, dava dışı ...... ile ...... arasında ........2008 tarihli harici satım sözleşmesi imzalandığını, sözleşme gereğince dava dışı şahısların davacıya 17128 GBP ödeme yaptıklarını, müvekkilinin, davalı tarafından gönderilen ........2011 tarihli ihtaname ile dava dışı ..... ile ......'in alacaklarını davalıya temlik ettiklerini öğrendiğini, dava dışı bu şahıslar tarafından davacıya 17128 TL ödemede bulunulmasına rağmen, davalının ...
 
 …
@@ -40,6 +42,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2013/14508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762414000)
+
 Davacı, davalı ... A.Ş. den satın aldığı dairenin sözleşmede kararlaştırılan sürede teslim edilmediğini, davalının edimini ifa edemediğini, dava konusu ... Evleri projesi için konut kredisi veren davalı bankanın da doğan zarardan sorumlu olduğunu peşin ve kredi taksitleri ile şimdiye kadar ... olduğu konut bedelinin davalılardan müştereken ve müteselsilen tahsiline, vadesi gelmemiş kredi taksitleri yönünden borçlu olmadığının tespitine, konutun süresinde teslim edilmemesi nedeniyle uğradığı kira kaybının davalı ...
 
 …
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle mahkemenin davalı ... A
 
 ## Yargıtay 6. HD 2013/13492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530203300)
+
 Davada ve takipte dayanılan ve hükme esas alınan 01/06/2004 başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmenin özel şartlar bölümünün 1/e maddesinde kiranın geç ödenmesi halinde, kiracı tarafından aylık %10 faiz ödeneceği kararlaştırılmıştır. Davalı kiralayan 08/06/2009 tarihinde davacı kiracı hakkında yaptığı icra takibinde bu maddeye dayanarak Haziran/2009 ile Haziran/2010 ayları arası ödenmeyen ve muaccel hale gelen 177.138.-TL kira alacağının aylık %10 faiziyle birlikte tahsilini istemiştir.
 
 …
@@ -63,6 +69,8 @@ Davada ve takipte dayanılan ve hükme esas alınan 01/06/2004 başlangıç tari
 SONUÇ:Yukarıda (2) No'lu bentte yazılı nedenlerle davacı vekilinin temyiz itirazının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/12293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536999700)
 
 Taraflar arasında düzenlenen kira sözleşmesinin ikinci maddesinde iki kira bedeli üst üste ödenmediği takdirde kontrat süresi sonuna kadar kiraların muaccel olacağına dair muacceliyet koşuluna yer verildiği görülmekte ise de; dosya kapsamından kiracının TTK.nu kapsamında tacir olup olmadığı anlaşılamamaktadır. Bu durumda mahkemece kiracının tacir olup olmadığı araştırılarak, tacir olması durumunda hakkında TBK.nun 346.maddesinin 01.07.2012 tarihinden itibaren 8 yıl süre ile uygulanamayacağı gözetilmeli, tacir olmadığının anlaşılması halinde ise; yeni yasal düzenleme karşısında bu koşulun davalı kiracı yönünden geçersiz hale geldiği kabul edilerek değerlendirmenin takip tarihi itibariyle ödenmemiş muaccel kira alacağına göre yapılması, muacceliyet koşulu gereğince istenen aylar kirası yönünden alacak isteğinin reddine karar verilmesi gerekir.
 
@@ -72,6 +80,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/8017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539031600)
+
 Öte yandan, mahkemece birleşen davada ... 31. İcra Müdürlüğü'nün 2010 / 3873 sayılı dosyasına konu edilen ve muaccel hale geldiği iddia edilen kira bedelleri dolayısıyla kiracının kira borcunun olmadığının tespiti talebi, bilirkişilerin belirlediği imalat bedellerinin kira borcundan takas ve mahsubu sonucu kabul edilmiş ise de, 01.07.2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanunu'nun 346. maddesinin ikinci cümlesi kira sözleşmelerine konulan muacceliyet şartlarını geçersiz kıldığından kiraya veren sözleşmenin özel 8. maddesi gereğince muaccel hale geldiğinden söz ederek bir yıllık kira parasını isteyemeyecektir. Kiralanan konut niteliğinde olup Türk Borçlar Kanunu'nun 346. maddesinin ikinci cümlesinin uygulaması, kiracının Türk Ticaret Kanunu anlamında tacir sayılmaması nedeniyle 6353 Sayılı Kanun'un 53. maddesi ile değişik 6217 Sayılı Kanun'un geçici 2. maddesi hükmü gereğince erteleme kapsamında da değildir.
 Kiraya veren takip konusu edilen Mart 2010 – Temmuz 2010 arası aylar kirasını henüz istenebilir hale gelmeden 10.02.2010 tarihinde icraya koymuş olduğundan bu aylar kirası yönünden mahkemece bu nedenle istemin reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması da doğru görülmemiştir.
 
@@ -80,6 +90,8 @@ Kiraya veren takip konusu edilen Mart 2010 – Temmuz 2010 arası aylar kirasın
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/6208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510834700)
 
 Davacı vekili, davacının davalı kooperatif üyesi olduğunu, üyeliği dolayısıyla kooperatife olan borcunu ödediğini, buna rağmen davalı kooperatifçe ... ... Müdürlüğü'nün 2009/175 sayılı dosyasıyla müvekkili hakkında takibe geçildiğini ileri sürerek, davacının davalı kooperatife borçlu olmadığının tespitine, haksız ve kötüniyetli takipte bulunan davalı hakkında kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +107,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 13. HD 2013/1687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254602300)
+
 Davacı, dava dışı arkadaşı tarafından davalı şirketten taksitle satın alınan iki adet motosiklet ile ilgili olarak düzenlenen ve altında imzası bulunan muacceliyet sözleşmesindeki gecikme faizi ve cezai şarta ilişkin hükümlerin haksız şart oluşturduğunu ve aynı borç ile ilgili olarak yeni senetler düzenlenerek borcun yenilendiğini, bu nedenle daha önce düzenlenen senetlerin geçersiz olduğunu belirterek Antalya 14. İcra Müdürlüğü'nün 2010/8031 sayılı dosyasından dolayı borçlu olmadığının tespitine karar verilmesini ve % 40'tan aşağı olmamak üzere tazminata hükmedilmesini istemiştir.
 
 Davalı, muacceliyet sözleşmesindeki hükümlerin haksız şart oluşturmadığını, borcun yenilenmesinin ve aynı borca ilişkin iki ayrı takip yapılmasının da söz konusu olmadığını savunarak davanın reddini dilemiştir.
@@ -108,6 +122,8 @@ SONUÇ:1. Bent gereğince davalının diğer temyiz itirazlarının reddine, 2. 
 
 ## Yargıtay 6. HD 2013/1534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410460400)
+
 Davacı vekili dava dilekçesinde müvekkillinin 25.11.2002 başlangıç tarihli üç yıl süreli kira sözleşmesi ile mecuru kiraladığını,sözleşmenin 8. maddesine göre kira bedellerinin ödenme tarihleri belirlenip kira bedeli karşılığında otuziki adet senet alındığını,bu senetlerin sözleşmede belirtildiği gibi teminat senetleri niteliği taşıdığını ve bu nedenle kayıtsız ve şartsız bir borç ikrarını ihtiva etmediğini senetlerin kambiyo senedi vasfını taşımadığının ispatlandığını,bu teminat senetlerinin iadesi için ihtar keşide ettiklerini,ayrıca taşınmazın ...... Sulh Hukuk Mahkemesinin 2004/1165 esas sayılı dosyası ile açılan ve kesinleşen dava sırasında tahliye edildiğini, otuziki adet emre muharrer senetten onyedi adedinin ...
 
 …
@@ -118,6 +134,8 @@ Yargıtay Hukuk Genel Kurulu'nun bozma kararı üzerine, dosya 2012/227 esas num
 SONUÇ:Davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 03.04.2012 gün ve 2012 1470-5174 sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 23. HD 2012/1656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532299400)
 
 Davacı vekili, davalının kooperatif üyesi olduğunu, üyelikten 19.02.2008 tarihinde istifa ettiğini, istifasının kooperatif yönetimince kabul edildiğini, davalının buna istinaden icra takibi başlattığını, ödeme emrinin kooperatifin taşınma döneminde Tebligat Kanunu'nun 35. madde hükmüne göre tebliğ edildiğinden takibin kesinleştiğini ancak, alacağın takip tarihi itibariyle muaccel olmadığını ileri sürerek, müvekkilinin ... 25. İcra Müdürlüğü'nün 2008/6591 sayılı takip dosyasından borçlu olmadığının tespitine ve %40 kötüniyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -135,7 +153,9 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle,davalı vekilinin 
 
 ## Yargıtay 19. HD 2011/6540 K.
 
-Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre dava dışı takip borçluları Atilla Evren ve Nihat Başbuğ'un davacı şirketteki kâr payı toplamının 17.365.94.- TL.olduğu, davacının borçluların şirketteki kâr payları oranında borçtan sorumlu bulunduğu gerekçeleriyle davanın kısmen kabulüne, haciz ihbarnamesi nedeniyle davacının 44.873.49.-TL.davalıya borçlu olmadığının tespitine, reddedilen tutar olan 17.365.94.- TL.üzerinden % 40 oranında hesaplanan 6.946.37.-TL.tazminatın davacıdan alınarak davalıya verilmesine karar verilmiş, hüküm taraflar vekillerince temyiz edilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812477600)
+
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre dava dışı takip borçluları ... ve ...'un davacı şirketteki kâr payı toplamının 17.365.94.- TL.olduğu, davacının borçluların şirketteki kâr payları oranında borçtan sorumlu bulunduğu gerekçeleriyle davanın kısmen kabulüne, haciz ihbarnamesi nedeniyle davacının 44.873.49.-TL.davalıya borçlu olmadığının tespitine, reddedilen tutar olan 17.365.94.- TL.üzerinden % 40 oranında hesaplanan 6.946.37.-TL.tazminatın davacıdan alınarak davalıya verilmesine karar verilmiş, hüküm taraflar vekillerince temyiz edilmiştir.
 
 Kural olarak ileride doğacak muhtemel bir hakkın haczi mümkün değildir. Bu nedenle İİK.nun 89. maddesi gereğince 3. şahsa, borçlunun nezdinde doğmuş ve doğacak hak ve alacaklarının haczini şeklinde haciz ihbarnamesinin çıkarılması halinde 3. şahsın sorumluluğu haciz müzekkeresinin kendisine ulaştığı tarihteki mevcut durumla (fiili durumla) sınırlı olacağının ileride doğacak, doğması muhtemel bu hakkın bu aşamada 3. şahısça net olarak bilinmesi mümkün olmadığından bu şekilde çıkarılan haciz ihbarnamesi yukarıda açıklanan nedenle muhtemel alacaklar açısından sonuç doğurmaz. İki kişi arasında mevcut hukuki münasebete dayanan henüz doğmamış olmakla birlikte doğması muhtemel bulunan alacakların haczi mümkünse de somut olayda müstakbel alacak haczinin koşulları bulunmamaktadır. Sermaye şirketi türü olan limited şirketlerde ortağın kar payı alacağı, ortaklar kurulunun TTK.nun 539/4. maddesi gereğince kar dağıtma kararı ile muacceliyet kazanır.
 Bu durumda mahkemece yukarıda açıklanan ilkeler doğrultusunda dava dışı takip borçlularının ortak olduğu şirketten alacağının olup olmadığının belirlenerek varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken yazılı şekilde hüküm tesisinde isabet görülmemiştir.
@@ -143,6 +163,8 @@ Bu durumda mahkemece yukarıda açıklanan ilkeler doğrultusunda dava dışı t
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17200700)
 
 Davacı vekili, müvekkilinin maliki olduğu taşınmaz üzerinde dava dışı E....
 
@@ -161,6 +183,8 @@ Dava, davalı kooperatifin dava dışı ortağının davalı aracılığıyla ku
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin temyiz isteminin reddine ilişkin 25.07.2011 tarih 2011/908-2011/195 E.K. sayılı kararının kaldırılmasına …
 
 ## Yargıtay 19. HD 2008/11583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889734000)
 
 Davacılar vekili, davalı banka ile müvekkilleri arasında 4 adet Kredi Sözleşmesi imzalandığını, bankanın kredi sözleşmelerinden doğacak borcun teminatı olarak verilen çekleri Ankara 29. İcra Müdürlüğü’nün 2003/3564, 2003/3565, 2003/3567, 2003/3568 sayılı dosyalardan takibe koyduğunu, çeklerden doğan alacağın muaccel olmadığını, ödemelerin anaparaya mahsup edilmesi gerektiğini, ihtardan sonra cari hesaba faiz yürütülemeyeceğini ileri sürerek müvekkillerinin davalı bankaya takip konusu çeklerden dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

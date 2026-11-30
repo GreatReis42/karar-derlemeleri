@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2026/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194769800)
+
 Davacılar vekili dava dilekçesinde; davacıların desteği ...in 25.8.2013 tarihli iş kazasında vefatı nedeniyle davalı şirket aleyhine ...8. İcra Müdürlüğünün 2014/3054 Esas sayılı dosyası ile maddi ve manevi tazminat talebi ile icra takibi yaptığını,davalının takibe itiraz ettiğini belirterek, itirazın iptaline, fazlaya dair hakları saklı kalmak kaydıyla anne için 150.000 TL,baba için 150.000 TL maddi (cenaze masrafları ve destekten yoksun kalma) ve 200.000 TL manevi tazminat olmak üzere toplam 500.000 TL tazminatın olay tarihinden yasal faizi ile birlikte tahsili ve İİK md.72 uyarınca %40 dan aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2022/2625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735637200)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -49,6 +53,8 @@ Buna göre; ilamsız takip yapılmış olması, borçlunun bu takibe itiraz etme
 Takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan takip borçlusuna karşı açılan itirazın iptali davasının konusu, icra takibine konu edilen alacaklar olup, davanın amacı itirazla duran takibin devamını sağlamaktır. Bu dava, yargılama usulü bakımından genel hükümlere tabidir. Davalı borçlunun icra dosyasında ileri sürdüğü itirazlar dışındaki itirazlarını da bu dava içinde ancak cevap süresi içinde ileri sürmesi olanaklıdır. Eğer cevap süresi içinde davalı/borçlu diğer itirazlarını ileri sürmezse mahkeme bunları kendiliğinden göz önüne alamaz, takibe itiraz edilirken bildirilen sebeplerle sınırlı araştırma yapmak durumunda kalır. Nitekim aynı hususlara Yargıtay Hukuk Genel Kurulu'nun 17/09/2019 tarihli ve 2017/19-824 E. - 2019/885 K. sayılı kararında da değinilmiştir.
 
 ## Yargıtay 17. HD 2016/8883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276857400)
 
 Davalı vekili, icra takip dosyasında yetki itirazında bulunduklarını, yetki itirazlarını aynen tekrar ettiklerini, kazada araç sürücünün asıl kusurlu olduğunu, yola girmemiş ineğe çarptığını, inek için kendisine 2.000,00 TL ödendiğini belirterek davanın reddini savunmuştur.
 

@@ -302,7 +302,7 @@ Dosya içindeki bilgi ve belgeler ve özellikle kat malikleri kurulu kararları 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802569900)
 
-Dosya içindeki bilgi ve belgelerin incelenmesinde, davacılara ait 95 nolu bağımsız bölümün, iptale konu edilen kat malikleri kurulu karar tarihi olan 10.08.2008 tarihinde tapuda davacıların murisi Ahmet Kahyaoğlu adına kayıtlı olduğu, daha sonra 21.08.2008 tarihinde el birliği mülkiyetli olarak davacı mirasçılar adına intikalen tescil edildiği anlaşılmakta olup, mirasçılardan ...'nın 10.08.2008 günlü toplantıya bizzat katıldığı ve
+Dosya içindeki bilgi ve belgelerin incelenmesinde, davacılara ait 95 nolu bağımsız bölümün, iptale konu edilen kat malikleri kurulu karar tarihi olan 10.08.2008 tarihinde tapuda davacıların murisi ... adına kayıtlı olduğu, daha sonra 21.08.2008 tarihinde el birliği mülkiyetli olarak davacı mirasçılar adına intikalen tescil edildiği anlaşılmakta olup, mirasçılardan ...'nın 10.08.2008 günlü toplantıya bizzat katıldığı ve
 
 hazirun cetvelini diğer davacı mirasçılar adına da imzaladığı ve muhalefetini de açıkça yazdırmadığından, Kat Mülkiyeti Yasası'nın 33. maddesi gereğince alınan kararların katılanların oybirliği ile alındığı belirtildiğinden artık davacıların bu kat malikleri kurulu toplantısı ve alınan kararların iptali ile ilgili dava açma hakkı bulunmadığından davanın tümüyle reddi yerine yazılı olduğu şekilde kısmen kabulüne karar verilmesi doğru görülmemiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180398300)
+
 Davacılar vekili; 12.02.2016 tarihinde davalı hastanede bebeklerinin doğumun gerçekleştiği sırada bebeğin saçlı başının görünmesine rağmen davalı hastane çalışanı ...'in ilgili doktorun gelmediği gerekçesi ile doğumu başlamış olan bebeği davacı anne ...’in uyarısına rağmen önce eli ile itekleyerek bebeğin rahim içinde kalmasına neden olduğunu, tampon yaparak bebeğin ana rahminden çıkışını engellediğini, bebeğin uzunca bir süre bu şekilde kaldığını ve doktorun gelmesinin beklendiğini, bilahare doktorun gelmesi ile bebeğin başının serbest bırakıldığını ve doğumun gerçekleştiğini, bebeğin yaklaşık onbeş dakika kadar ana rahmine geri itilmesi ile havasız kaldığını, bu durumdan dolayı bebeğin yoğun bakım ünitesine alınması gerektiği davalı hastanede de yoğun bakım ünitesi bulunmadığından ...
 
 …
@@ -38,6 +40,8 @@ Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158427200)
 
 Davalılar vekili; hamilelik sürecinde davacı hastanın normal olarak kontrollerinin yapıldığını, davacının durumunun titizlikle takip edildiğini, doğum sonrası da davacının kontrolleri ve takibinin sıkı bir şekilde yapıldığını, yaşanan olayda kusurlarının bulunmadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
 
@@ -56,6 +60,8 @@ Bu durumda Mahkemece davacıya ait doğum öncesi tüm tıbbi belgeler de getirt
 
 ## Yargıtay 3. HD 2025/2769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157218500)
+
 Davacılar vekili, müvekkili ...'in davalı şirketi işlettiği, hastanede davalı doktor ... tarafından gebelik takibinin yapıldığını, ilk 4 ay sonrasında müvekkili ...'in el ve ayaklarının şişmeye başladığını, davalı doktorun bu durumun normal olduğunu diyet yapması gerektiğini önerdiğini, gebeliğinin 26. haftasında yapılan idrar tahlilinde yüksek miktarda protein kaçağı tespit edilmesine rağmen davalı doktorca bir önlem alınmadığını, erken doğum yapması ihtimaline karşın müvekkiline iğne yapıldığını, iğneden sonra müvekkilinin rahatsızlandığını, körlük ve karın ağrısı şikayeti ile 29.11.2015 tarihinde gece sıralarında davalı hastaneye götürüldüğünü, burada acil sezeryana alındığını, sonrasında idrar çıkışının olmadığını, bu durumun diğer davalı doktor ... tarafından takip edildiğini, hastaneye gelen yakınlarının tavsiyesi üzerine Çapa Tıp Fakültesine sevk edildiğini, yapılan muayenesinde çoklu organ yetmezliği tanısı konulduğunu, halen 2 böbrek kaybı nedeniyle diyalize girmek zorunda olduğunu, bebeğin ise erken doğması nedeniyle bir takım tedaviler gördüğünü ileri sürerek; fazlaya dair hakları saklı kalmak kaydı ile müvekkili ... için 500,00 TL ve küçük için 500,00 TL olmak üzere
 toplam 1.000,00 TL maddi tazminat ile müvekkili ... için 300.000,00 TL ve küçük için 200.000,00 TL olmak üzere toplam 500.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek en yüksek mevduat faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -68,6 +74,8 @@ Hal böyle olunca, Mahkemece tam teşeküllü üniversite hastanelerinde görev 
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162855000)
 
 Davacı vekili; müvekkilinin 11.01.2021 tarihinde, davalı özel sağlık kurumuna bağlı hastaneye omuz ağrısı şikayeti ile müracaat ettiğini, diğer davalı doktor tarafından muayene edildiğini, MR çekildiğini, ağrı kesici reçete edildiği ve fizik tedavi önerildiğini, kemik tümörü ihtimalinin değerlendirilmediğini, 27.03.2021 tarihinde Üniversite Hastanesinde yapılan tetkikler sonucunda durumunun acil olduğunu öğrendiğini ve dava dışı özel hastanede tahliller yapılarak davacıya kemik kanseri teşhisi konulduğunu, davacının kanser hastalığının daha önce tespit edilmemesinde davalıların kusurlu olduklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,000 TL maddi tazminat ile 120.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ O halde Mahkemece tam teşekküllü bir Üniversite Hastanesinde görevli ilgili
 
 ## Yargıtay 3. HD 2025/2093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162467400)
+
 Davacı vekili; müvekkilinin, davalı doktor tarafından davalı hastanede yapılan sezaryen yöntemiyle doğumdan sonra ayaklarının altına konulan sıcak su torbalarının uzun süre ayaklarında kaldığı ve narkozun etkisiyle sıcaklığı hissetmemesi sebebiyle ayaklarında ikinci derece yanık oluşmasından dolayı zarara uğradığını ileri sürerek; 20.000,00 TL manevi, 1.000,00 TL maddi tazminatının davalılardan tahsilini talep etmiştir.
 
 …
@@ -100,6 +110,8 @@ Hal böyle olunca, Mahkemece tam teşekküllü üniversite hastanelerinde görev
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163739400)
 
 Davacılar vekili; müvekkili ...'in ölen eşi, ... ve ...'in babası ...'in 07.03.2017 tarihinde mide daralması nedeniye Op.Dr. ... tarafından ameliyata alındığını, ameliyat çıkışında herhangi bir cihaza bağlı olmayan ...'in hastanenin 5. katındaki servis odasına alındığını ve 15 dakika içerisinde de kan değerlerinin yükselmesi ve beynine oksijen gitmemesi sebebiyle kalbinin durduğunu, söz konusu hastane odasında acil müdahale için gerekli ekipman bulunmaması dolayısıyla hemşirelerin müdahalesinin yeterli gelmemesi ve saat itibariyle müdahale edilecek doktor bulunmaması sebebiyle müvekkilin eşine gecikmeli bir şekilde müdahale edildiğini, hastanın eks olduğu ancak daha sonra hayata döndürüldüğü bilgisinin verildiğini ve 4-5 aylık yoğun bakım süreci sonunda hayatını kaybettiğini, hasta ...'e muayene sırasında konulan teşhis ve ameliyat sebebi; hastane epikriz raporunda da bizzat hastane yetkilileri tarafından belirtildiği üzere, "gastrokoskopide pilor darlığı" sebebiyle önerilen cerrahi müdahale olduğu; yapılacak olan ameliyatla ilgili ve dolayısıyla komplikasyonları ile ilgili hasta ve yakınlarına acık bir şekilde hiçbir bilgi verilmediğini, davacıların murisi ...'in davalı
 hastanedeki tedavilerinde ayıplı hizmet sunulduğu, hatalı tedavi uygulandığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 5.000,00 TL maddi (destek) tazminatı ile 500.000.00 TL manevi (... için 200.000,00 TL, iki çocuk için ayrı ayrı 150.000,00 er TL ) tazminatın ölüm tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
@@ -118,6 +130,8 @@ O halde Mahkemece; tam teşekküllü bir Üniversite Hastanesinde görevli ilgil
 
 ## Yargıtay 3. HD 2025/1521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163483100)
+
 Davacılar vekili; murisleri ...'ün kasık ve bel ağrısı şikayetiyle davalı davalı hastanenin acil servisine başvurduğunu, hastanedeki doktoru bilgilendirmek amacı ile daha önce stent takıldığı bilgisinin ilgili doktora iletildiğini ancak doktor tarafından bu beyanların hiç dikkate alınmayarak fıtık ameliyatı olması gerektiği yönünde telkin edildiğini, davalı hastanenin acilinde sadece serum takılarak tedavi edilen müteveffanın, serum bitince evine gönderildiğini ancak eve varamadan fenalaşması üzerine tekrar aynı hastaneye getirildiğini, bu defa müteveffanın hemen ameliyata alındığını, aynı gün ikinci ameliyatı geçirdiğini, ikinci ameliyat sonrası hastanın tansiyonu düştüğünü ve vefat ettiğini, ancak ilk müracaatından sonra hastayı eve gönderen hastanenin yaptığı hatayı fark ederek müteveffanın evini arayarak, hastanın derhal hastaneye gelmesini söylediğini, ilk hastaneye müracaatta stentte yaşanan kanamanın fark edilmemiş olması nedeniyle davalıların kusurlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, davacı eş için şimdilik 1.000,00 TL maddi, 150.000 TL manevi, çocuklar için ayrı ayrı 100.000,00'er TL manevi tazminatın tahsilini talep etmiştir.
 
 …
@@ -134,6 +148,8 @@ O halde Mahkemece, tam teşekküllü Üniversite Hastanelerinde görevli, içeri
 
 ## Yargıtay 3. HD 2025/1216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149694100)
+
 Davacı vekili; 04.04.2014 tarihinde öksürük şikayeti ile davalı şirkete ait ...
 
 …
@@ -145,6 +161,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 12.02.2020 tarihli ilamıyla; bilirk
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122779000)
 
 Davalı ... vekili; müvekkilinin gerekli dikkat ve özeni göstererek her aşamada hasta yakınlarına bilgi verdiğini, davacıya yapılan işlemin başarılı olarak sonuçlanmasına rağmen bacaktaki doku kaybı nedeniyle hastanın durumu iyiye gitmediğini, meydana gelen sonuç yönünden müvekkilin kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -166,6 +184,8 @@ O halde Mahkemece tam teşekküllü ve daha davacının önce tedavi gördüğü
 
 ## Yargıtay 6. HD 2024/4448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122684900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 2016 yılında Gazi Üniversitesi Diş Hekimliği Fakültesinde diş hekimi olarak görev yapmakta olan davalı ... tarafından ağız ve diş sağlığı bölümünde implant ve buna bağlı tedaviler amacıyla tedavi edildiğini, müvekkiline yapılan implantların ömürlük olduğunun söylenmesine rağmen düşmeye başladığını, davalı doktorun hatalı işlem uyguladığını belirterek implant ve buna bağlı tedaviler ile porselenlerin düşmesinden kaynaklı olarak uğramış olduğu zararların tespiti ile uygulanacak implant ve buna bağlı tedaviler ile porselen dişlerin bedeli olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 12.000,00 TL maddi tazminat ile 8.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde; müvekkilinin Gazi Üniversitesi Diş Hekimliği Fakültesinde kadrolu çalışan bir diş hekimi olduğunu, müvekkilinin yapmış olduğu işlemlerin kendi nam ve hesabına yapmadığını, husumetin ancak idareye yöneltilebileceğini, görevli mahkemenin idare mahkemeleri olduğunu, zamanaşımı itirazlarının bulunduğunu, müvekkilinin hiçbir zaman ömür boyu garanti vermediğini, müvekkilinin tıbbi müdahalenin sonucunu garanti edemeyeceğini, müvekkilinin tıp ilminin tüm gereklerine uygun olarak hareket ettiğini ve tedaviyi tamamladığını belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -179,6 +199,8 @@ Davalı ... vekili cevap dilekçesinde; müvekkilinin Gazi Üniversitesi Diş He
 2547 sayılı Yükseköğretim Kanununun 12/1-g maddesinde sağlık hizmetleri ile diğer hizmetlerde modernleşmeyi, üretimde artışı sağlayacak çalışma ve programlar yapmak, uygulamak ve yapılanlara katılmak, bununla ilgili kurumlarla işbirliği yapmak yükseköğretim kurumlarının görevleri arasında sayılmıştır. Üniversite hastaneleri de kurumların bu göreviyle bağlantılı olarak sağlık amaçlı eğitim hizmetleri, araştırma faaliyetleri gerçekleştiren ve topluma sağlık hizmeti sunan sağlık kurumlarıdır. Kamu tüzel kişisi olan üniversitelerin sunduğu sağlık hizmetlerinin de kamu hizmetinin yerinde getirilmesi niteliğinde olacağı açıktır.
 
 ## Yargıtay 3. HD 2024/3321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114312600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -202,6 +224,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104763600)
+
 Davalı ... vekili; davalının davacılardan ...'e uyguladığı tedavinin tıbbi ve deontolojik kaidelere uygun olduğunu, kusurlu ve hukuka aykırı bir fiilinin mevcut olmadığını, yapılan muayene, gözlem, teşhis, müdehale ve tedavi işlemlerin tıp biliminin gereklerine uygun olduğunu davaya konu edilen doğum süreci ile ilgili davalının kusurundan bahsedilemediğini, davaya konu edilen doğum süreci ile ortaya çıktığı iddia edilen zarar arasında tıbben nedensellik bağı mevcut olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -217,6 +241,8 @@ Hal böyle olunca, Mahkemece tam teşeküllü üniversite hastanelerinde görev 
 İlk Derece Mahkemesi kararının yukarıda yazılı gerekçeyle BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089602500)
 
 Davacı vekili; müvekkilinin karın ve sırt ağrısı şikayeti ile davalı hastaneye müracaat ettiğini ve diğer davalı doktor tarafından 18.08.2015 tarihinde ameliyat edildiğini, ameliyattan sonra bir kısım sorunlar yaşamasına rağmen taburcu edildiğini ve bir süre sonra ağrılarının ve sorunlarının devam etmesi üzerine Ankara Üniversitesi Tıp Fakültesi Hastanesine müracaat ettiğinde vücudunda zehirlenme olduğu tespit edilerek ameliyat edildiğini, yoğun bakımda ve serviste kaldığını, uzun süre iyileşemediğini ve bu süre içinde başkalarının yardımı ile yaşadığını, tedavi masrafları yaptığını ve gelirinden yoksun kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 25.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -234,6 +260,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/2304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089238000)
+
 Davalı ...
 
 …
@@ -249,6 +277,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 29.05.2019 tarihli ve 2016/13748 E.,
 Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428 inci maddesi gereğince davalı ... Hastanesi Sağlık Hizmetleri Ltd. Şti. yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098706000)
 
 Davacılar vekili, 27.08.2007 tarihli iş kazasında ağır derecede yanarak yaralanan murisleri ...'nin aynı gün sırasıyla Gebze Fatih Devlet hastanesine, Dr. Lütfi Kırdar Kartal Eğitim ve Araştırma Hastanesine, Cerrahpaşa Tıp Fakültesi Hastanesine ve ... Hastanesine sevk edildiğini burada 4 gün kaldıktan sonra da Gata Haydarpaşa Hastanesine sevk edildiğini ve 03.09.2007 tarihinde vefat ettiğini, bu süreçte tüm hastanelerdeki sorumluların gerekli özen ve dikkati göstermediğini hastane hastane dolaştırılırken tedavinin gecikmesi nedeniyle murislerinin vefat ettiğini, yanık oranı Cerrahpaşa Tıp Fakültesinde %50 olarak belirlenmişken Gata Haydarpaşa Hastanesinde %74 olarak tespit edildiğini, Cerrahpaşa Hastanesinde tedaviye hemen başlamayarak serviste yer olmadığı gerekçesiyle yanık tedavi ünitesi bulunmayan ...
 

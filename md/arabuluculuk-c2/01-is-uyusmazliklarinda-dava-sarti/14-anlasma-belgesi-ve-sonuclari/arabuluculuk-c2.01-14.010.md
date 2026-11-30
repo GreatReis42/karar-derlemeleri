@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2024/11009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107653700)
+
 Ülkemizde hukuk uyuşmazlıklarında alternatif bir uyuşmazlık çözüm yöntemi olarak arabuluculuk, ilk defa 07.06.2012 tarihli ve 6325 sayılı Kanun ile kabul edilmiştir. Daha sonra başta 12.10.2017 tarihli ve 7036 sayılı İş Mahkemeleri Kanunu (7036 sayılı Kanun) olmak üzere bazı kanunlarla arabuluculuk, dava şartı hâline getirilmiştir.
 
 Arabuluculuk, 6325 sayılı Kanun'un 2 nci maddesinin birinci fıkrasının (b) bendinde, "Sistematik teknikler uygulayarak, görüşmek ve müzakerelerde bulunmak amacıyla tarafları bir araya getiren, onların birbirlerini anlamalarını ve bu suretle çözümlerini kendilerinin üretmesini sağlamak için aralarında iletişim sürecinin kurulmasını gerçekleştiren, tarafların çözüm üretemediklerinin ortaya çıkması hâlinde çözüm önerisi de getirebilen, uzmanlık eğitimi almış olan tarafsız ve bağımsız bir üçüncü kişinin katılımıyla ve ihtiyarî olarak yürütülen uyuşmazlık çözüm yöntemini ..." olarak tanımlanmıştır. Uyuşmazlık ise tarafların üzerinde serbestçe tasarruf edebilecekleri çıkar aykırılığından ... ve özel hukuktan kaynaklanan her türlü anlaşmazlıktır.
@@ -69,15 +71,21 @@ Ayrıca her ne kadar ilk oturum tutanağında başvurucunun bir kısım alacakla
 
 ## Yargıtay 9. HD 2024/11005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101659500)
+
 Davalı işyerinde, 5510 sayılı Kanun'a 7438 sayılı Kanun ile eklenen geçici 95 inci maddeden faydalanarak emeklilik sürecine dair toplantı yapılarak işçiler aydınlatılmış; tekrar işe başlamak isteyenlerden talep alınacağı, iş başvuru formu doldurmalarının isteneceği ancak herkesin işe davet edilmeyeceği işçilere bildirilmiştir. Yapılan bu toplantıda, davacı ve diğer işçilerin emeklerinden dolayı bir otelde emeklilik tebrik plaket töreni düzenleneceği, yine aynı otelde arabuluculuk faaliyetlerinin yapılacağı da işçilere açıklanmıştır.
 
 Dairemizce temyiz incelemesi yapılan emsal dosya davacıları ile davacıya ait anlaşma tutanaklarından ve tanık beyanlarından; otelde yapılan plaket töreni ardından arabuluculuk sürecine geçildiği, bu aşamada arabuluculuğun hukuki sonuçları konusunda davacıya bilgilendirme yapıldığı, davacının arabuluculuk son tutanağının içeriğini bildiği ve dinlenen davalı tanık beyanlarından; görüşmelere herkesin ayrı ayrı alındığı, arabulucunun tutanağı okumak isteyenlere süre tanıdığı, işçilere herhangi bir baskı uygulanmadığı anlaşılmaktadır. Sürecin şeffaf bir şekilde yürütüldüğü ve düzenlenen arabuluculuk tutanağının şekli anlamda da usul ve yasaya uygun olduğu tespit edilmiştir.
 
 ## Yargıtay 9. HD 2024/10897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073172200)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı 15.02.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği 15.02.2022 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 10. HD 2024/10791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129237300)
 
 Uyuşmazlık, iş kazası nedeni ile destekten yoksun kalma tazminatında, ihtiyari arabuluculuk sonunda düzenlenen tutanağın uyuşmazlığı sona erdirip erdirmediği, arabuluculuk anlaşma tutanağı nedeni ile aynı isteklerle ilgili dava açılıp açılmayacağı noktasında olup aşırı yararlanma ve irade fesadı nedeni ile arabuluculuk anlaşma tutanağının geçersizliğine ve geçersizlik halinde fark destekten yoksun kalma nedeni ile maddi ve manevi tazminatların istemine ilişkindir.
 
@@ -101,6 +109,8 @@ Gabin (aşırı yararlanma) halinde, arabuluculuk tutanağına karşı bağlı o
 Taraflar arasındaki ihtiyari arabuluculuk tutanağı, maddi anlamda bir sulh sözleşmesi olup, yukarda belirtilen yasal emredici kurallar kapsamında incelenmesi gerekir. Bu tutanağın özellikle aşırı yararlanma kapsamında geçersizliği ileri sürüldüğüne göre maddi tazminat yönünden kusur ve destek zararı hesaplanmalı, anlaşma ile hüküm altına alınanların ödenip ödenmediği araştırılmalı, gabin ve aşırı yararlanmanın gerçekleşip gerçekleşmediği üzerinde durulmalı sonucuna göre hüküm kurulmalıdır. İhtiyari arabuluculuk tutanağının yukarıda açıklanan maddi ve hukuki olgular kapsamında geçerliliği değerlendirilmeden, 6285 sayılı HUAK'ın 18/5 maddesi uyarınca ilam niteliğinde olduğu ve dava açılamayacağı gerekçesi ile davanın reddine karar verilmesi hatalıdır. Dairemizin 02.05.2023 tarih ve 2021/2800 Esas-2023/4645 Karar, 17.09.2024 tarih 2023/6024 Esas 2024/8622 Karar sayılı ve 12.09.2024 tarihli 2023/2864 Esas 2024/8516 Karar ilamları da bu yöndedir.
 
 ## Yargıtay 10. HD 2024/10790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129236200)
 
 Uyuşmazlık; iş kazası nedeni ile iş göremezliğe uğradığını iddia eden sigortalının tazminat istemiyle ilgili ihtiyari arabuluculuk sonunda düzenlenen tutanağın uyuşmazlığı sona erdirip erdirmediği, arabuluculuk anlaşma tutanağı nedeni ile aynı isteklerle ilgili dava açılıp açılmayacağı noktasında olup aşırı yararlanma ve irade fesadı nedeni ile arabuluculuk anlaşma tutanağının geçersizliğine ve geçersizlik halinde fark maddi ve manevi tazminat alacağına hak kazanılıp kazanılamayacağına ilişkindir.
 
@@ -126,6 +136,8 @@ Bu tutanağın özellikle aşırı yararlanma kapsamında geçersizliği ileri s
 ise manevi tazminat olarak anlaşılan miktarın ödenmesi halinde manevi tazminatın bölünmezliği ilkesi de gözetilerek dosya kapsamındaki bilgi ve belgelere göre davacının fazlaya ilişkin talep hakkının bulunup bulunmadığı değerlendirilerek sonucuna göre hüküm kurulmalıdır.
 
 ## Yargıtay 9. HD 2024/10645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071289100)
 
 Somut uyuşmazlıkta davacı vekili, asıl dava dilekçesi ile davacının iradesinin sakatlandığını ileri sürerek iş sözleşmesinin feshini içeren ihtiyari arabuluculuk anlaşma tutanağının iptalini talep etmiş; birleşen dava ile iş sözleşmesini sonlandırma işleminin hem müvekkilinin gerçek iradesini yansıtmadığını hem de sözleşmenin feshinde müvekkilinin herhangi bir kusurunun söz konusu olmadığını belirterek iş sözleşmesinin feshinin geçersizliğinin tespiti ile işe iadesine, dava dosyasının, Ankara 31. İş Mahkemesinin 2022/683 Esas sayılı dava dosyası ile birleştirilmesine karar verilmesini talep etmiştir. Ankara 12. İş Mahkemesinin 10.01.2023 tarihli ve 2023/10 Esas, 2023/21 Karar sayılı kararı ile aralarında fiilî ve hukuki bağlantı bulunduğu gerekçesiyle işe iade davasının, Ankara 31. İş Mahkemesinin 2022/683 Esas sayılı davası ile birleştirilmesine karar vermiştir.
 

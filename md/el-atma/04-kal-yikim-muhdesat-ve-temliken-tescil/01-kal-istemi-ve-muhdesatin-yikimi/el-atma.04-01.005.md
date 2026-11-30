@@ -78,7 +78,7 @@ Dava, çaplı taşınmaza elatmanın önlenmesi ve kal isteklerine ilişkindir.
 
 …
 
-Dava konusu taşınmaz, evveliyatında davacının babası Mesut İmamoğlu adına kayıtlı olup, 2005 yılında satış suretiyle davacı adına tescil edilmiştir. Gerek yargılama sırasında dinlenilen tanık beyanlarından, gerekse de Bünyan Asliye Ceza Mahkemesinin 2014/292 Esas ve 2015/133 Karar sayılı dosyasında dinlenen tanık beyanlarından, davalı ...’ın, davacının babası ile varılan anlaşmaya istinaden dava konusu alanı kullandığı ve su deposunu yaptığı anlaşıldığına göre, davalının iyiniyetli olduğunun kabulü ile yapının kal’ine karar verilirken TMK’nin 723. maddesinin gözetilmesi gerekirken doğrudan kal kararı verilmesi doğru olmamıştır.
+Dava konusu taşınmaz, evveliyatında davacının babası ... adına kayıtlı olup, 2005 yılında satış suretiyle davacı adına tescil edilmiştir. Gerek yargılama sırasında dinlenilen tanık beyanlarından, gerekse de Bünyan Asliye Ceza Mahkemesinin 2014/292 Esas ve 2015/133 Karar sayılı dosyasında dinlenen tanık beyanlarından, davalı ...’ın, davacının babası ile varılan anlaşmaya istinaden dava konusu alanı kullandığı ve su deposunu yaptığı anlaşıldığına göre, davalının iyiniyetli olduğunun kabulü ile yapının kal’ine karar verilirken TMK’nin 723. maddesinin gözetilmesi gerekirken doğrudan kal kararı verilmesi doğru olmamıştır.
 
 SONUÇ: Davalı tarafın temyiz itirazlarının 2.bentte açıklanan nedenle kabulüyle 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile HUMK’un 428. maddesi uyarınca BOZULMASINA …
 

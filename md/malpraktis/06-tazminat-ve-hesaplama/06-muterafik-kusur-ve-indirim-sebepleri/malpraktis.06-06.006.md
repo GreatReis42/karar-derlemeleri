@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2022/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861534500)
+
 Davacılar vekili dava dilekçesinde özetle;
 25.03.2015 tarihinde meydana gelen yaralamalı trafik kazasında davalı ...'nun asli kusurlu olarak müvekkillerinin yaralanmalarına sebebiyet verdiğini, trafik kazası sonucunda müvekkili ...'in hayati tehlike geçirmeksizin BTM ile giderilemez, vücutta kemik kırığı oluşacak ve kırığın hayat fonksiyonlarını Orta(2) derecede etkileyecek şekilde, diğer müvekkili ...'ün hayati tehlike geçirmeksizin basit tıbbi müdahale ile giderilebilecek şekilde, ...'ün ise hayati tehlike geçirmeksizin basit tıbbi müdahale ile giderilemez, vücudunda kemik kırığı oluşacak ve kırığın hayat fonksiyonlarını orta(2) derecede etkileyecek şekilde yaralandıklarını, açıkladığı nedenlerle oluşan maddi zarara ilişkin şimdilik her bir müvekkili için 300,00'er TL olmak üzere toplam 900,00-TL maddi tazminatın olay tarihinden itibaren reeskont avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, DAVACI ... ve ... için 30.000 ve davacı ... için 10.000 TL olmak üzere manevi zarara ilişkin olarak toplam 70.000,00-TL manevi tazminatın davalılardan ( sigorta şirketleri hariç olmak üzere) olay tarihinden işleyecek reeskont avans faizi ile birlikte müştereken ve müteselsilen tahsiline, yargılama
 giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
@@ -36,6 +38,8 @@ Sigorta A.Ş. tarafından ZMSS poliçesi ile sigortalanmış olan ... plakalı a
 
 ## Konya BAM 3. HD 2022/1819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800108800)
+
 Davalı tarafa usulüne uygun olarak davetiye tebliğ edilmiş, davalı ... vekili cevap dilekçesinde özetle;
 Müvekkili şirketin sorumluluğunun karayolları trafik kanunu’nun 85/1. ve trafik poliçesi genel şartlarının 1. maddesi gereğince sigortalı araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğunu, davaya konu kazaya karışan ... plaka sayılı aracın müvekkili .... nezdinde ... numaralı Trafik Sigorta Poliçesi ile 05.07.2011/2012 tarihleri arasında sigortalı olduğunu, müvekkil şirketin Zorunlu Mali Sorumluluk Sigortası gereğince dava konusu zararlara ilişkin olarak sorumluluğu poliçe limiti ile (ölüm-s.sakatlık şahıs başına 200.000,00 TL) sınırlı olup sigortalı araç sürücüsünün kusuru oranında ve zarar nispetinde olduğunu, kazaya sebep olan olayda öncelikle kusur durumunun net ve kesin olarak tespitinin gerektiğini, sigortalının araç sürücüsüne raci kusur ve zararı kanıtlanması gerektiğini, zararın kanıtlanamaması halinde müvekkili şirketin sorumluluğunun olmadığını, sigorta şirketinin sigortalısının kusuru oranında tazminat ödemesi yapmakla yükümlü olduğu gözönüne alınarak öncelikle davacı tarafından müvekkil şirket sigortalısı araç sürücüsünün kusuru bulunduğunun ispat edilmesi gerektiğini, davacının sürekli sakatlık durumu Adli Tıp Kurumu 3.
 
@@ -50,6 +54,8 @@ Davacı vekilinin ve davalı ...'in istinaf başvurusunun açıklanan sebeplerle
 
 ## Ankara BAM 26. HD 2022/1498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782031600)
+
 Davacı vekili dava dilekçesinde; 19/01/2018 tarihinde ... ... sevk ve idaresindeki aracın direksiyon hakimiyetini kaybetmesi neticesinde trafik kazası meydana geldiğini ve araçta yolcu olarak bulunan davacının yaralanarak malul kaldığını, kazanın meydana gelmesinde tüm kusurun araç sürücüsünde olduğunun tespit edildiğini, davacının kusura etkisinin olmadığını, kazaya karışan aracın ZMMS poliçesinin davalı ... şirketi tarafından yapıldığını, zararların tazmini için davalı ... şirketine başvurulmasına rağmen herhangi bir ödeme yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000.00 TL geçici ve sürekli iş göremezlik tazminatının (9.800,00TL’sı sürekli, 200,00TL’sı geçici olmak üzere) temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; 23/09/2019 tarihli dilekçesi ile maddi tazminata ilişkin dava değerini bilirkişi raporu doğrultusunda artırarak 19.500,64 TL geçici iş göremezlik tazminatı ile 201.939,83 TL sürekli iş göremezlik tazminatı olmak üzere toplam 221.440,47 TL maddi tazminatın temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
 Davalı vekili cevap dilekçesinde; Aracın davalı ... şirketine sigortalı olduğunu, davacının geçici iş göremezlik zararlarının SGK tarafından karşılanması gerektiğini, bu nedenle davalının herhangi bir sorumluluğunun bulunmadığını, geçici iş göremezlik tazminatının ... teminatı kapsamı dışında olduğunu, davalının sorumluluğunun sigortalı araç sürücüsünün kusuru oranında ve poliçe limitleriyle sınırlı olduğunu, söz konusu kazada hatır taşımasının olduğunu, bu nedenle tazminattan indirim yapılması gerektiğini, tazminata yasal faiz işletilmesi gerektiğini ileri sürerek davanın reddini savunmuştur.
@@ -63,6 +69,8 @@ Kabule göre de davacı araçta yolcu konumunda olup, davalı ... şirketinin za
 Davalı ... ... ... A.Ş. vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773369300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -80,6 +88,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Tic. A.Ş. il
 
 ## Adana BAM 3. HD 2022/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731374900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabulüne, davacının kaza nedeniyle uğradığı 336.615,09 TL maluliyet zararından takdiren %40 indirim yapılmak suretiyle 201.969,05 TL'nin dava tarihinden itibaren uygulanacak yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -87,6 +97,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Tic. A.Ş. il
 Somut olayda; Adli Tıp Kurumu raporunda belirtilen hususlarda davacı yanın gerekli tedaviyi yaptırmayarak, zararın artmasına kendi kusuruyla yol açmış olacağından müterafik kusurunun bulunduğu değerlendirilerek, davacının uğradığı zarar miktarından müterafik kusur nedeniyle indirim yapılması gerekmekte ise de mahkemece takdiren %40 oranında müterafik kusur indirimi yapılarak karar verilmiş olması halinde uygulanan takdiri indirim oranının yüksek olduğu değerlendirilmekle, davacı yanın zararın artmasına kendi kusuruyla yol açmış olması nedeniyle takdiren %20 oranında indirim yapılarak karar verilmesi gerektiği kanaatiyle davacı vekilinin bu yöndeki istinaf sebebi yerinde görülmüştür.
 
 ## İstanbul BAM 9. HD 2020/3825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611595100)
 
 Bu açıklamalar çerçevesinde, somut uyuşmazlıkta olay tarihi, kusur durumu, kazanın oluş şekli, davacının alkollü sürücünün aracına binmiş oluşu nedeniyle müterafik kusuru, davacının yaralanmasının basit tıbbi müdahale ile giderilebilecek nitelikte olması ve tarafların dosyaya yansıyan ekonomik ve sosyal durumları ile yukarıda açıklanan ilkelerle birlikte dikkate alındığında mahkemece davacı için belirlenen manevi tazminat miktarının bir miktar yüksek olduğu, 4.000,00 TL manevi tazminata hükmedilmesinin uygun olacağı kanaatine varılmıştır.
 Karar tarihinde yürürlükte bulunan 2018 yılı AAÜT'nin 10/2.maddesinde manevi tazminat davasının kısmen reddi durumunda, karşı taraf vekili yararına tarifenin üçüncü kısmına göre hükmedilecek ücretin, davacı vekili lehine belirlenen ücreti geçemeyeceği düzenlendiğinden ve 3/2 maddesinde Müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek vekalet ücretine hükmolunacağından; davalılar vekillerinin, davalı vekillerine müstakillen vekalet ücreti takdir edilmesi gerektiği ve reddedilen manevi tazminat miktarı üzerinden vekalet ücreti hesaplanması gerektiği yönündeki istinaf itirazları yerinde değildir.
@@ -96,6 +108,8 @@ Karar tarihinde yürürlükte bulunan 2018 yılı AAÜT'nin 10/2.maddesinde mane
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacı vekilinin istinaf başvurusunun REDDİNE, davalı .... San. ve Tic. Ltd. Şti. vekili ile davalı ... vekilinin yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının maddi tazminata yönelik istinaf başvularının HMK'nın 352/1-b maddesi gereğince REDDİNE, B-Davalı ... San. ve Tic. Ltd. Şti. vekili ile davalı ... vekilinin vekillerinin yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının manevi tazminata ilişkin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/3704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555641700)
 
 Dava, tek taraflı yaralamalı trafik kazasından kaynaklanan sürekli iş göremezlik, geçici iş göremezlik, bakıcı gideri ve tedavi giderlerine yönelik tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

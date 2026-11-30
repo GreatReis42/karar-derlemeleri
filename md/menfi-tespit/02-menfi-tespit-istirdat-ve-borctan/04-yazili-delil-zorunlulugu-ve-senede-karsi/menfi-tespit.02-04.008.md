@@ -71,6 +71,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bend
 
 ## Ankara BAM 22. HD 2026/636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207802700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilin, davalı ...’e olan 4.600,00 TL nakit borcu için 2015 yılında 5.000,00 TL tutarlı senet imzaladığını ve ismi geçen davalıya verdiğini, senette sadece rakam kısmının doldurulduğunu, davacının 4.600,00 TL'lik borcu PTT havalesi ile davalı ...’e gönderdiğini ve borcu kapattığını, ancak davalı ...'in senedi iade etmediğini, 2018 yılı Mart ayında müvekkilin diğer davalı ... vekili tarafından arandığını ve 56.000,00 TL tutarındaki senet nedeniyle Ankara 29.
 
 …
@@ -87,6 +89,8 @@ ile ilgili olduğuna ilişkin bir açıklamanın yer almadığı, diğer yandan 
 Davaya konu 29/09/2015 tanzim, 10/10/2015 vade tarihli senet üzerinde yazılı rakamın 5.600,00 TL olmasına karşın ekleme yapılmak suretiyle senet (bono) miktarının 56.000,00 TL olarak değiştirildiği ve bu şekilde senet üzerinde tahrifat yapıldığı sabit olmakla birlikte, davacı yanın, senedin 4.600,00 TL borç karşılığında düzenlendiği ve bu bedelin PTT havalesi ile ödendiği yönündeki iddiasını yazılı delil ile ispat edemediği anlaşılmaktadır. Bu hali ile davacının, icra takibine konu senedin (56.000,00 TL - 5.600,00 TL) 50.400,00 TL'lik kısmı yönünden borçlu olmadığının tespitine karar verilmesinde bir isabetsizlik bulunmamaktadır.
 
 ## Sakarya BAM 7. HD 2026/611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204760600)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı taraf vekil eden tarafından davacı ... aleyhine Gebze İcra Müdürlüğünün 2022/31675 Esas sayılı dosyası ile başlatılan takibin, usulüne uygun şekilde kesinleştiğini, davacının Kuğu Tasarım Mobilya Mimarlık İnş. Nakl.
 
@@ -116,6 +120,8 @@ belge mahiyeti olmasının yanı sıra, yazılı delil ile ispatlanacak hususlar
 Davalı-birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## İzmir BAM 21. HD 2026/605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201624000)
 
 Davacı vekili, müvekkilinin ayakkabı imalatı yaptığı sırada içine düştüğü ekonomik kriz ve tecrübesizliğinden faydalanan davalı tarafından, faizle borç verme (tefecilik) ilişkisi kapsamında baskı, hile ve korkutma yoluyla boş bir senede imza attırıldığını, davalının hukuki ve ticari hiçbir dayanağı bulunmayan bu senedi sonradan 535.000,00 TL gibi fahiş bir bedelle ve "malen" kaydı düşerek doldurup Ödemiş İcra Müdürlüğü’nün 2021/930 E. sayılı dosyası üzerinden icra takibine koyduğunu, taraflar arasında senedin bedelini haklı çıkaracak ne bir ticari ilişki ne de yakın bir akrabalık bağı bulunmadığını, davalının savcılık ifadesinde senedin "verilen altın karşılığı" alındığını iddia etmesine rağmen kendisinin sarraf olmadığını ve tanık beyanlarına göre sistematik olarak tefecilik faaliyeti yürüttüğünü, nitekim davalı hakkında Ödemiş Cumhuriyet Başsavcılığı’nın 2021/3368 sayılı dosyası ile tefecilik ve dolandırıcılık suçlarından soruşturma yürütüldüğünü, müvekkilinin şahsi ve ailesel huzurunun bu süreçte bozulduğunu, halihazırda işsiz olması nedeniyle dava masraflarını karşılama gücünün bulunmadığını ileri sürerek; müvekkilinin adli yardım talebinin kabulü ile soruşturma dosyası dikkate
 alınarak takibin tedbiren durdurulmasına, müvekkilinin 31/10/2020 düzenleme tarihli,10/11/2020 ödeme tarihli ve 535.000,00 TL bedelli senet nedeniyle borcunun bulunmadığının tespitine, dava konusu senedin iptaline, davacı aleyhine yapılan Ödemiş İcra Müdürlüğü 2021/930 E.
@@ -152,6 +158,8 @@ Usûl ve yasaya uygun İstanbul Anadolu .... Asliye Ticaret Mahkemesinin ..../12
 
 ## Ankara BAM 21. HD 2026/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208460300)
+
 Mahkemece yapılan yargılama sonunda 2017/17 Esas 2019/508 Karar sayılı karar ile davanın reddine karar verildiği, davacılar iflas idaresi vekilinin istinaf kanun yoluna başvurması üzerine Dairemizin 2021/253 Esas 2023/170 Karar sayılı kararıyla dosyanın heyetçe bakılması gerektiği gerekçesiyle ilk derece mahkemesi kararının kaldırılmasına, dosyanın mahkemesine gönderilmesine karar verildiği görülmüş, anılan karar üzerine dosya 2023/261 Esas sırasına kaydı yapılmıştır.
 
 …
@@ -168,6 +176,8 @@ Eskişehir Asliye Ticaret Mahkemesi'nin 11/10/2023 tarih ve 2023/261 Esas 2023/8
 
 ## İzmir BAM 11. HD 2026/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203053100)
+
 Yapılan açıklamalar ile yukarıda belirtilen ve yerleşik uygulamada belirlenen ilke ve esaslar çerçevesinde yapılan incelemede; dava, senedin irade sakatlığı ile verildiği iddiasına dayanan menfi tespit istemine ilişkin olup, ileri sürülen iddia ve savunma karşısında ispat külfetinin davacı yanda olduğu, iddianın ileri sürülüş biçimine göre senede karşı senetle ispat yasağının istisnalarından olan hile iddiasına dayanılmakla bu yönden ileri sürülen iddianın KYOK karanının kesinleşmesi ile ispatlanamadığı gibi dinlenen tanık beyanlarından aksi durumun çıkarılmasının mümkün olmadığı göz önüne alındığında davacının ileri sürdüğü iddiaların sübuta ermediği yönündeki mahkeme görüşünün yerinde olduğu anlaşılmakla birlikte ispat yükü kendisine düşen davacı tarafça dava dilekçesinde açıkça "yemin" deliline dayanılmış ise de davacı tarafa yemin teklif hakkının hatırlatılması ve oluşacak sonuç çerçevesinde bir karar verilmesi gerekirken, yemin teklif etme hakkı hatırlatılmaksızın hüküm tesisi doğru olmamış, bununla birlikte her ne kadar İDM'ce ret gerekçeleri arasında davacının yemin deliline dayanmadığı belirtilmiş ise de davacının bu yönde bir iradesinin olmadığı gibi esasen davacı yanca
 davalı asilin isticvap ile dinletilmesine yönelik 15/11/2021 tarihli dilekçesi bulunmakla bu dilekçenin görmezden gelinmesi de doğru olmamış bu kapsamda eksik araştırma ve incelemeyle yazılı biçimde karar verilmesi mümkün olmayacağından davacı vekilinin istinaf sebebi yerinde görülmüştür.
 
@@ -176,6 +186,8 @@ davalı asilin isticvap ile dinletilmesine yönelik 15/11/2021 tarihli dilekçes
 İzmir 7. Asliye Ticaret Mahkemesince verilen 16/12/2021 tarih, 2020/493 esas ve 2021/1165 karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199090200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı şirketten alacağı nedeniyle .... İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi açıldığı, ödeme emrini içerir tebligatın borçlu şirketin kayıtlı çalışanına tebliğ edildiği, takibe süresi içinde itiraz edilmediği, icra takibinin kesinleştiği, bunu üzerine davacı tarafın davacının tebligatın iptali istemli dava açtığını, mahkeme ilamı ile reddedildiğini, tarafların ticari defterleri, BA/BS beyanları ile davalı alacağının sabit olduğu davanın reddine ve %20 tazminata karar verilmesi talep edilmiştir.
 
@@ -188,6 +200,8 @@ Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı şirketten ala
 1)-.... Asliye Ticaret Mahkemesi'nin ... tarih, ... Esas ve ... Karar sayılı kararına karşı davacı ve davalı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199327900)
 
 İlk derece mahkemesi tarafından yapılan yargılama sonucunda "...Somut olay değerlendirildiğinde: davacı, kambiyo senedinden dolayı borçlu olmadığının tespitini istediğine göre, konunun hem kambiyo hem de ispat hukuku açısından ele alınıp, değerlendirilmesi gerekir. Somut olayda, davacı borçlu, emre yazılı bonodalarda yer alan imzasını inkâr etmiş değildir. Senet sebepten mücerret olmakla, davacının ileri sürdüğü iddiaların varlığını yazılı delille ispat yükü altında olduğunun kabulü gereklidir. Davalı tarafından davacı aleyhine bonoya dayanılarak takip yapılmış, davacı takibe konu edilen senedin teminat senedi olduğuna dayanmış ve borcu bulunmadığını ileri sürerek eldeki davayı açmıştır. Davacı bedelsizlik iddiasını HMK'nun 200 ve 201. maddesi hükümleri uyarınca kesin delille (yazılı delille) ispatlaması gerektiğinden davacı tarafça ispat edilemediği, dava dilekçesinde yemine dayanmadığı anlaşılmakla ispat edilemeyen asıl ve birleşen davanın reddine karar vermek gerekmiştir.
 
@@ -217,6 +231,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 KARAR: Mahkemece "...Davacı vekilinin dava konusu ettiği ve borçsuzluğunun tespitini istediği bononun incelenmesinden bononun davacı tarafın teminat iddiasının aksine "nakden" bedel kayıtlı olduğu, usul hukukunda senede karşı senetle ispat zorunluluğu ilkesinin kabul edildiği, senede bağlı olan her çeşit iddiaya karşı def'i (savunma) olarak ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemlerin tanıkla değil ancak senet (kesin delil) ile ispatlanabileceği, bononun nakden kaydını içerdiği, bu kayıt karşısında bedelsizlik bakımından açılan menfi tespit davasında da ispat yükünün davacı borçluda olduğu, davalının senedi talil etmediği, ispat yükünün yer değiştirmediği, davacı vekiline yemin deliline de dayanılması sebebi ile yemin deliline dayanmaya devam edip etmeyecekleri hususunun da hatırlatılmasına rağmen davacı tarafın süresi içerisinde yemin deliline dayanmaya devam ettiklerine dair beyan dilekçesi de sunmadığı görülmekle açılan davanın reddine karar vermek geremiştir.
 
 ## Adana BAM 9. HD 2026/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199129800)
 
 Dava, menfi tespit istemine ilişkindir.
 

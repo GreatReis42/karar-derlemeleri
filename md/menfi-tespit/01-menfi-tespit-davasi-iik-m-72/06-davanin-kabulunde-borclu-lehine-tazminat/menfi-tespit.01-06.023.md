@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808018500)
+
 Dava, kefalet sözleşmesinin geçerli olmadığından bahisle borçlu olunmadığının tespiti(menfi tespit), davasıdır.
 
 …
@@ -51,6 +53,8 @@ bulunmak istiyoruz." denilmekte olup verilen ödeme taahhüdü ihtirazı kayıt 
 
 ## İstanbul BAM 16. HD 2022/891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762130900)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 9.Asliye Ticaret Mahkemesi'nin 07.11.2019 tarih ve 2018/510 Esas - 2019/1381 Karar sayılı kararıyla; "...dava konusu senedin kambiyo senedi vasfında olmaması, borç sözleşmesinin ve kambiyo senedinin TBK.'nın 27/1. maddesi gereğince kesin hükümsüz olması nedenlerinden dolayı davalılar tarafından davacı aleyhine bu senede dayalı olarak yapılan icra takibinden dolayı davacının borçlu olmadığının tespitine ve yargılama sırasında icra dosyasına borcun ödenmesi sebebiyle davacının istirdat talebinin kabulü ile, icra dosyasına yapılan 812.459,25 TL ödemenin ödeme tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
 
 …
@@ -61,6 +65,8 @@ Mahkemece toplanan delillere göre, "...dava konusu senedin kambiyo senedi vasf�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılar vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-İstanbul 9.Asliye Ticaret Mahkemesi'nin 07/11/2019 tarih, 2018/510 E. - 2019/1381 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760640200)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 1.Asliye Ticaret Mahkemesi'nin 20.11.2019 tarih ve 2016/564 Esas - 2019/1192 Karar sayılı kararıyla; "...esasen bilirkişi ve Adli Tıp raporları gerekçeli, ayrıntılı hükme elverişli olup teknik olarak yeterli niteliktedir. Zaten çıplak gözle yapılan incelemede dahi imzalar arasındaki farklılık hayatın olağan akışı içinde normal bir kişi tarafından dahi tespit edilebilecek niteliktedir.
 
@@ -73,6 +79,8 @@ Her ne kadar davalı vekili tarafından "Davacı tarafından senetler müvekkile
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-Bakırköy 1.Asliye Ticaret Mahkemesi'nin 20/11/2019 tarih, 2016/564 E. - 2019/1192 K. sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778714400)
 
 DAVALI ...'IN SAVUNMALARININ ÖZETİ :
 
@@ -93,6 +101,8 @@ davacı lehine tazminata hükmedilebilmesi için, borçluyu menfi tespit davası
 
 ## İzmir BAM 11. HD 2022/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774254600)
+
 Davalı ..., nüfus cüzdanının 12.08.2009 tarihinde işyerinden meçhul şahıslar tarafından çalındığını, çalınan kimliğinde bir şekilde değişiklik yapan ya da kimlik bilgilerini kullanarak sahte belge düzenleyen şahıs bir çok olaya karışmış olmalı ki şüpheliler ... ve ... hakkında soruşturma başlatıldığını, takipsizlik kararı verildiğini, davacıların dava açtıkları ... ile kendisinin farklı olduğunu, dava açılan kişinin ... kimliğini kullandığını savunarak davanın reddini istemiştir.
 
 …
@@ -106,6 +116,8 @@ Somut olayda asıl davada dava konusu tüm çekler yönünden çeklerin istirdat
 
 ## İstanbul BAM 45. HD 2022/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776540000)
+
 Davaya konu uyuşmazlıkta; icra takibi dayanağını 01.10.2007 vade tarihli alacağın oluşturduğu belirtilmiş olup bu döneme ilişkin alacağın mevcut olup olmadığı, alacağın bulunması halinde davacının sorumlu tutulduğu miktarın bilirkişi raporunda açıklığa kavuşturulması gerekmektedir. Yukarıda belirtilmiş olduğu üzere davalı kooperatifin 25.06.2006 tarihli genel kurul toplantısının 13. Gündem maddesi kapsamında daire başına ödenecek toplam tutarın 13.900 TL olarak belirtildiği ve bu haliyle davacının yaptığı ödemenin tenzili ile bakiye 8.900 TL'lik borcu kaldığı belirtilmiş ise de, takipteki vade tarihi nazara alınmak suretiyle davacının kooperatif aidat borcu varlığının hiçbir şüpheye mahal bırakılmaksızın tespit edilmesi gerekmektedir. İş bu nedenle, davalı kooperatifin 25.06.2006 tarihli genel kurul toplantısına ait tüm belgelerin eksiksiz olarak dosya arasına alınarak takibe konu ödeme emrinde belirtilen'' 8.900,00 TL'lik 01.10.2007 vade tarihli diğer alacak (kooperatif 150 no'lu üyelik alacağı) alacağın hangi alacak kalemlerine dayandığı da araştırılarak davacının menfi tespit davası açmasında haklılık durum ve oranının incelenmesi gerekmektedir.
 Aynı zamanda, dosyaya ibraz edilen İstanbul Anadolu 3. İcra Hukuk Mahkemesi'nin 2017/738 esas, 2018/661 karar sayılı ilamı ile İstanbul Bölge Adliye Mahkemesi 20. Hukuk dairesinin 2019/696 esas 2019/2391 karar sayılı ilamı incelendiğinde, uyuşmazlığa konu takip dosyasında usulsüz tebliğ şikayeti iddiasının yerinde olduğu ve Tebligat Kanununun 32. Maddesi gereğince davacının usulsüz tebliğden haber olduğu 16.06.2017 tarihine göre tebliğ tarihi tespitine karar verildiği anlaşılmaktadır. Bu haliyle davacı vekilinin davanın konusuz kaldığı yönündeki beyanının karşılanmasına yönelik anılan iş bu dava dosyası incelenmek suretiyle varılacak sonuç çerçevesinde karar ihdası yoluna gidilmelidir.
 
@@ -116,6 +128,8 @@ Kötü niyet tazminatı yönünden yapılan inceleme: Davacı (borçlu ) lehine 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalının tarafın istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2017/733 Esas, 2018/943 Karar sayılı ve 19/09/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729456700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 13. Asliye Ticaret Mahkemesi'nin 05.02.2019 tarih ve 2017/641 Esas - 2019/83 Karar sayılı kararıyla; "...
 
@@ -128,6 +142,8 @@ Diğer davalılar ... ve ...'ın takip açmadıkları gözetildiğinde İİK.72 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf talebinin KISMEN KABULÜNE, KISMEN REDDİNE, 2-İstanbul 13.Asliye Ticaret Mahkemesi'nin 05/02/2019 tarih, 2017/641 E. - 2019/83 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721865800)
 
 Hâkim, tarafların kendisine sundukları maddi vakıaların hukuki niteliğini (hukuki sebepleri) kendiliğinden (re’sen) araştırıp bularak hükmünü dayandırdığı hukuk kurallarını ve bunun nedenlerini gerekçede açıklar. Anayasa’nın 141’nci maddesi gereğince bütün mahkemelerin her türlü kararlarının gerekçeli olması gereklidir. Gerekçenin önemi Anayasal olarak hükme bağlanmakla gösterilmiş olup, gerekçe ve hüküm birbirine sıkı sıkıya bağlıdır. Kanunun aradığı anlamda oluşturulacak kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar; kararın gerekçesinin de sonucu ile tam bir uyum içinde o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığını ortaya koyacak; kısaca maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterecek nitelikte olması gerekir.
 Tarafların dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtay’ın hukuka uygunluk denetimini yapabilmesi için ortada usulüne uygun şekilde oluşturulmuş, hükmün hangi nedenle o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün ve buna uyumlu hüküm fıkralarının bulunması zorunludur. Mahkemece kanıtlanmış hangi maddi vakıalardan dolayı davada hukuki yarar bulunmadığı sonucuna ulaşıldığı açıklanarak, dosyada kanıtlanmış maddi vakıalar ile verilen hüküm arasında bağlantı sağlanmadığından, davacı vekilinin hukuki yararın olmadığının nasıl tespit edildiğinin açık olmadığı, dava konusu maddi vakılarla çıkarımının nasıl yapıldığı, neden/sonuç ilişksinin nasıl kurulduğunun belli olmadığına ilişkin istinaf sebebinin kabulüne karar verilmiştir. 3) Bononun alacaklı elinde bulunması borcun ödenmediğine karine olduğundan, davalı tarafın bonoları teslime hazır olduğunu bildirmesi, fiilen teslim edilmediği sürece davacı tarafın borçtan kurtulması sonucunu doğurmaz.
@@ -144,6 +160,8 @@ Cebr-i icra tehditi altında tanzim edilerek verilen ve davalı açısından mü
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin kısmen KABULÜ ile, 2- Bakırköy 6. Asliye Ticaret Mahkemesi'nin 15/09/2021 tarih ve 2019/698 E. 2021/771 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722908600)
 
 Dava, İİK 72 maddesi kapsamında çek nedeniyle başlatılan icra takibinden dolayı borçlu olunmadığının tespiti davasıdır.
 

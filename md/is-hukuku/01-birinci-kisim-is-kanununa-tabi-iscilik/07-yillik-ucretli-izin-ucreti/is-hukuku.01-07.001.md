@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863339200)
+
 Yıllık ücretli izin hakkı ve izin süreleri ile ilgili düzenlemeler ise 4857 sayılı İş Kanunu’nun 53 vd. maddelerinde yer almaktadır. Buna göre Kanun’un “Yıllık ücretli izin hakkı ve izin süreleri” başlıklı 53. maddesinin 1. fıkrasında, işyerinde işe başladığı günden itibaren, deneme süresi de içinde olmak üzere, en az bir yıl çalışmış olan işçilere yıllık ücretli izin verileceği; 2. fıkrasında, yıllık ücretli izin hakkından vazgeçilemeyeceği; 3. fıkrasında ise, niteliklerinden ötürü bir yıldan az süren mevsimlik veya kampanya işlerinde çalışanlara bu Kanunun yıllık ücretli izinlere ilişkin hükümlerinin uygulanmayacağı düzenlenmiştir.
 
 ## Yargıtay 9. HD 2026/5612 K.

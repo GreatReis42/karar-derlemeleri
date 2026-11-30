@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/4511 E., 2023/6417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060126800)
+
 9\. maddesi ile değiştirilen 12. maddesinin 1. fıkrası bakımından, ayakta teşhis ve tedavi yapılan özel sağlık kururluşlarına ilişkin ilk düzenlemenin yürürlüğe konulduğu 09/03/2000 tarihinden beri tıp merkezlerinin, gerek alt yapı özellikleri, gerekse sunulan sağlık hizmetleri, personelin sayısı ve niteliği itibarıyla en nitelikli sağlık kuruluşları oldukları, bu Yönetmelik döneminde dahi cerrahi müdahalelerin müstakil binada kurulan tıp merkezleri ve tıp dal merkezlerinde yapılmasına izin verildiği, yaklaşık 20 yıl öncesinden beri tıp merkezlerinin ayakta teşhis ve tedavi verilen özel sağlık kuruluşları arasında en üst düzey şartlara sahip olması gerektiğinin bilinebilir ve öngörülebilir olduğu, mevzuat hükümlerinin hiç değiştirilmemesinin beklenmesinin hiç kimse için, bilhassa tacirler açısından haklı bir beklenti olarak kabul edilemeyeceği, dava konusu düzenleme ile getirilen iki bin metrekare şartının Yönetmeliğin yürürlüğe girdiği tarihten sonra açılan tıp merkezlerine yönelik olduğu, 01/10/2019 tarihli Yönetmelik değişikliği öncesinde A tipi tıp merkezlerinin ruhsatlandırılmasında da müstakil olma şartının aranmakta olduğu, 01/10/2019 tarihli Yönetmelik değişikliğiyle
 birlikte “tıp merkezi” olarak ruhsat alacak tüm kuruluşlardan istenen önemli kriterlerden birisinin de imar mevzuatında sağlık tesisi açılması öngörülen müstakil binalarda sağlık hizmeti sunulması olduğu, 01/10/2019 tarihinden önce ruhsatlandırılmış A tipi, B tipi ve C tipi tıp merkezlerinin Yönetmeliğin geçici 3. maddesinde yer alan hükümlere tabi olarak faaliyetlerine devam edecek oldukları, zaten müstakil olan A tipi tıp merkezlerinin kapsam dışında bırakıldığı, durum B ve C tipi tıp merkezleri açısından değerlendirildiğinde, eski Yönetmelik hükümleri kapsamında faaliyetlerine devam eden bu kuruluşların Yönetmelik değişikliği kapsamında “tıp merkezi” olarak ruhsat alma talebinde bulunmadıkları sürece müstakil olmalarının zorunlu tutulmadığı, ayrıca müstakil binası olup yerinde dönüşecek kuruluşların iki bin metrekare şartından muaf tutulduğu, düzenlemenin tıp merkezlerinin daha kompleks ve donanımlı fiziki yapıya sahip binalarda sağlık hizmeti sunulması amacına yönelik olduğu;
 
@@ -37,6 +39,8 @@ Netice itibarıyla kısmen davanın reddine …
 
 ## Danıştay 10. D. 2019/12198 E., 2023/6416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058648700)
+
 Davacı tarafından; şirketlerinin tıp merkezi işletmekte olduğu, tıp merkezinin açılabilmesi için belirlenen “az on uzman hekim” şartının hangi kriterlere göre belirlendiğinin belli olmadığı, ihtiyaçlar ve standartlar belirlenmeden, tıp merkezlerinin açılabilmesi için “en az on uzman hekim kadrosunun istihdam edilmesi” zorunluluğu getirilmesinin hizmet gereklerine aykırı olduğu ileri sürülerek anılan madde hükümlerinin iptalini istemektedir.
 
 …
@@ -49,6 +53,8 @@ Netice itibarıyla kısmen davanın reddine …
 
 ## Danıştay 10. D. 2019/11928 E., 2023/6415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058688800)
+
 10/10/2019 tarihli ve 30914 sayılı Resmî Gazete’de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen asıl Yönetmeliğin Ek-9 Tıp Merkezlerinde Yapılabilecek Cerrahi İşlemler Listesinin, “...SUT kodlu vitrektomi, anterior, ...SUT kodlu Vitrektomi, pars plana ve ...SUT kodlu Vitro-retinal cerrahi, tüm işlemler” adı altındaki işlemlerin B ve C tipi tıp merkezlerinde yapılmasına izin verilmemesine yönelik düzenleme bakımından, Şirketlerinin dava konusu Yönetmelik hükümlerine göre ruhsatlandırıldığı, çalışma uygunluk belgesinde faaliyet branşları arasında göz cerrahisi branşı ve cerrahi müdahale biriminin yer aldığı, göz cerrahi branşının çalışma alanlarından birinin de vitrektomi ve vitro-retinal cerrahi işlemler olduğu, bu işlemlerin Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin 23. maddesinde tıp merkezlerinde uygulanacak cerrahi müdahale vakalarının neler olacağına yönelik belirlenen kriterlere de uygun olduğu, düzenlemenin bilimsel ve tıbbi bir gerekçesinin olmadığı, listenin süreklilik arz eden kurullar olan Tıpta Uzmanlık Kurulu, Yüksek Sağlık
 Şurası tarafından belirlenmesi gerektiği, işlemde kamu yararının da bulunmadığı, listede yer verilen bir çok işlemin dava konusu işlemlerden daha ağır cerrahi işlemler olduğu, dava konusu işlemlerin üç yıldır şirketlerine ait tıp merkezinde yapıldığı, hiç bir hasta şikayetinin bulunmadığı, vikroretinal cerrahi işlemlerin yapılabilmesi ile ilgili gerekliliklerin, ameliyathane koşullarında ve cihaz altyapısı ile hekim bilgisi dahilinde olduğu, bu durumda bu işlemleri genel hastanede yapmakla B tipi ve C tipi dahil tıp merkezlerinde yapmak arasında gerek ameliyathane koşulları gerekse cerrahi ve tıbbi açısından hiçbir fark olmadığı, ameliyathane koşullarına bakıldığında da arada hiçbir fark olmadığı, vitroretinal cerrahi işlemlerin artık neredeyse tamamının günlük cerrahi işlem olarak değerlendirildiği, iddia edilerek anılan düzenlemelerin iptali istenilmektedir.
 
@@ -58,6 +64,8 @@ Netice itibarıyla kısmen davanın reddine …
 
 ## Danıştay 10. D. 2021/223 E., 2023/6414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064402600)
+
 Davacı tarafından; dava konusu düzenlemeler ile, değişiklik öncesi ruhsat almış olan tıp merkezlerinin kazanılmış haklarının korunmadığı, koşulları ağırlaştırıcı şekilde personel, bina, alan standartları ve uzmanlık dalı koşulu getirildiği, kadro değişikliği, uzman kadro temini gibi düzenlemelerin haksız rekabete ve haksız kazanca sebebiyet vereceği, daha önce faaliyette bulunan, değişen duruma göre araç bekleme alanı oluşturması mümkün olmayan ve otopark alanı temin edemeyecek durumda olan tıp merkezlerinin haklarının korunmadığı, özel sağlık kuruluşlarında çalışan tabiplerin çalışacakları özel sağlık kuruluşu sayısında kısıtlama getirildiği, iki yıl içinde en az iki uzmanlık dalında on uzman hekim kadro şartı getirilmesinin kazanılmış haklara aykırı olduğu, kurumsal sözleşme ile çalışanların sözleşmesinin 30/06/2020 tarihi itibarıyla sona ermesi sebebiyle yeni sözleşme hakkının kısıtlandığı iddiasıyla bakılan davanın açıldığı anlaşılmıştır.
 
 …
@@ -66,6 +74,8 @@ Davacı tarafından; dava konusu düzenlemeler ile, değişiklik öncesi ruhsat 
 Bu testlerin varsa kalite kontrolü ve kalibrasyon sonuçları bu Yönetmelik hükümlerine uygun olarak kayıt altına alınır ve saklanır.
 
 ## Danıştay 10. D. 2022/3109 E., 2023/6033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045298400)
 
 TEMYİZ_EDENLERİN_İDDİALARI :
 Davacılar tarafından; bilirkişi raporunda bebeğe zamanında otopsi yapılmadığının belirtildiği, şüpheli bir şekilde ölen bebeğe zamanında otopsi yapmayan görevli devlet kurumu ve personellerin kusur ve sorumluluklarının bilirkişi heyetince ve yerel mahkemece değerlendirilmediği, mevcut otopsi raporlarıyla bebeğin ölüm nedeninin kesin olarak hemoliz (bakla zehirlenmesi) olarak belirlendiği ve enfeksiyona dair ya da enfeksiyonun bebeğin ölümüne katkısına dair hiçbir somut bulgu olmadığı, olsa dahi bu enfeksiyonun tedavisine ve sorumluların kusuruna ilişkin değerlendirme yapılmadığı, yalnızca varsayımsal açıklamalarla yetinilerek doktorun kusur oranının belirlenmesi ve indirim yapılmasının hatalı olduğu, her halükarda bebeğin rahatsızlığı ne olursa olsun, sorumlu doktorun teşhis ve tedaviye başlaması ve gerekirse başka bir uzman doktora ya da hastaneye yönlendirmesi gerektiği, tamamen idarenin sorumluluğunda olan bu hususta, gerekli işlemlerin yapılmamış olması nedeniyle idareye tam kusur atfedilmesi gerekirken, kusur oranının 4/8 olarak belirlenmesi ve Mahkemece buna göre hüküm verilmesinin hukuka ve hakkaniyete aykırı olduğu; davalı idare tarafından, ortaya çıkan zararın idarenin
@@ -78,6 +88,8 @@ Davanın kısmen kabulü kısmen reddi yolundaki ... İdare Mahkemesinin … tar
 … sayılı temyize konu kararının yukarıda belirtildiği şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 10. D. 2019/12238 E., 2023/5859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058709200)
 
 2\) 15/02/2008 tarihli ve 26788 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğin, 10/10/2019 tarihli ve 30914 sayılı Resmî Gazete’de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen Ek-9 sayılı listenin sebep unsuru yönünden hukuka aykırı olduğu iddia edilerek tamamının ve listenin açıklamalar kısmında yer alan "\* İşaretli işlemler B ve C tipi olarak ruhsatlandırılmış olan tıp merkezlerinde yapılamaz." yönündeki açıklamanın, iptali istenilmektedir.
 
@@ -93,6 +105,8 @@ Netice itibarıyla kısmen davanın reddine …
 
 ## Danıştay 10. D. 2019/12239 E., 2023/5858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064402400)
+
 Davacı Dernek tarafından, değişiklik öncesi, tıp merkezlerinde estetik merkezi birimi kurabilecek hekimler "kendi kadrolarında bulunan tabipler" olarak belirlenmesine rağmen, dava konusu düzenleme ile deri ve zührevi hastalıkları uzmanı, plastik rekonstrüktif ve estetik cerrahi uzmanı ve Bakanlıkça onaylı medikal estetik sertifikası olan hekimler olarak sınırlandırılmasının, aynı alanda tıbbi uygulama yapabilme hak ve yetkisi bulunan ve bu sebeple de tıp merkezleri bünyesinde kurulan estetik birimlerinde çalışabilen Dernek üyesi kulak-burun ve boğaz hastalıkları uzmanı hekimler yönünden hak kaybına sebebiyet verildiği, tıpla ilgili bir alanda uzmanlığın yegane ölçüsünün, alınan uzmanlık eğitimi programları (çekirdek ve genişletilmiş müfredat programları) ve o program kapsamında hekimlere kazandırılan yetkinlikler olduğu, tüm dünyada, bu programları başarı ile tamamlayan hekimlerin, eğitim aldıkları konularda gerekli ve yeterli mesleki ehliyete sahip olduğunun kabul edildiği, kulak-burun ve boğaz hastalıkları uzmanlarının, Tıpta Uzmanlık Kurulu tarafından belirlenen uzmanlık eğitimi çekirdek müfredatı programı kapsamında, beş yıllık uzmanlık eğitimi süresince plastik cerrahi
 konusunda eğitim aldıkları, estetik amaçlı sağlık hizmeti konusunda mesleki ehliyete sahip oldukları, bütün bu değerlendirmeler göz önüne alınmaksızın uygulamaya konulan düzenleyici işlemde hukuka uygunluk bulunmadığı iddialarıyla dava açılmıştır.
 
@@ -103,6 +117,8 @@ Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetm
 
 ## Danıştay 10. D. 2019/12202 E., 2023/5856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064442000)
+
 1219 sayılı, 3359 sayılı, 3153 sayılı, 992 sayılı Kanunlar ile I sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 355'inci maddesinin 1'inci fıkrasının (a) ve (c) bentleri ve 508'inci maddesi ile davalı idareye tanınan yetkiye dayanılarak, kaynak israfı ve atıl kapasiteye yol açılmaksızın, ülke düzeyinde dengeli, verimli ve kaliteli sağlık hizmeti sunulmasını sağlamak üzere ayakta teşhis ve tedavi yapılan özel sağlık kuruluşlarının yapılandırılmaları, ruhsatlandırma işlemleri, faaliyetleri ve faaliyetlerine son verilmesi, denetimleri ve diğer hususlar ile ilgili usûl ve esasları düzenlemek amacıyla, Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelik hazırlanmış ve 15.2.2008 gün ve 26788 sayılı Resmi Gazetede yayımlanarak yürürlüğe konulmuştur.
 
 Söz konusu Yönetmeliğin 5'inci maddesiyle, aynı Yönetmeliğin 6'ncı maddesi başlığıyla birlikte değiştirilmiş, “Tıp merkezlerinin temel özellikleri ve kadroları başlıklı" 6'ncı maddenin iptale konu edilen 2'nci fıkrasında, "Tıp merkezleri en az iki farklı uzmanlık dalında olmak üzere en az on uzman hekim kadrosuyla açılır." hükmüne; 9'uncu maddesiyle değişik 12'nci maddesinin 1'inci fıkrasında, "Tıp merkezi müstakil binalarda kurulur. Ancak tıp merkezi binasının toplam kapalı alanı iki bin metrekareden küçük olamaz.”hükmüne; aynı yönetmeliğin 15'inci maddesiyle değişik 19'uncu maddesinin 4'üncü fıkrasında, "Çalışan uzman tabip sayısı 10 (on)’un altına düşen tıp merkezinin üç ay içinde uzman eksikliğini giderememesi halinde üç ay daha ek süre verilir. Verilen ek süre sonunda uzman eksikliğinin giderilememesi halinde ruhsatnamesi en fazla iki yıl süreyle askıya alınır. Bu süre sonunda uzman eksikliğini gideremeyen tıp merkezinin ruhsatnamesi iptal edilir. Askı süresi içerisinde veya süre sonunda işletenin talebi halinde kuruluş polikliniğe çevrilebilir. Askıya alınma tarihinden itibaren iki yıl içinde uzman eksikliği giderilir ise tıp merkezi yeniden faaliyete geçirilir.
@@ -110,6 +126,8 @@ Ruhsatın askıya alınması ve tekrar faaliyete geçirilmesi işlemi müdürlü
 Estetik birimi için asgari bu Yönetmelikte poliklinik odası için tanımlanmış fiziki mekân ve asgari tıbbi donanım bulunmak zorundadır." hükmüne, 22'nci maddesi ile geçici 12'nci maddeye eklenen 5'inci fıkrasında, "Bu fıkrayı ihdas eden Yönetmeliğin yürürlüğe girdiği tarihten önce yürürlükte bulunan bu Yönetmeliğin ek 1 inci maddesinin on sekizinci fıkrası kapsamında kurumsal sözleşme ile çalışanların sözleşmeleri en geç 30/6/2020 tarihinde sona erer." hükmüne ve 24'üncü maddesi ile eklenen Ek-15 ile "Tıp Merkezleri Bünyesinde Açılacak Estetik Birimlerinde Yapılabilecek İşlemler Listesi"ne yer verilmiştir.
 
 ## Danıştay 10. D. 2019/11723 E., 2023/5757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044328700)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla davanın reddine karar verilmiştir.
 
@@ -123,6 +141,8 @@ Estetik birimi için asgari bu Yönetmelikte poliklinik odası için tanımlanm�
 
 ## Danıştay 10. D. 2019/7967 E., 2023/5661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060187200)
+
 Dava konusu yönetmeliğin 4/l maddesinde," Türkiye Diyaliz Veri Sistemi (TÜRKDİVES): Merkezlerin/ünitelerin ve hastaların demografik ve tıbbi verilerinin kaydedilmesi, toplanması, izlenmesi, analizi ve raporlanmasını kapsayan web tabanlı veri kayıt sistemini İfade edeceği" hükmü, 9. Maddesinin 6. Fıkrasının (b) bendinde, "Nefroloji yan dal eğitimi verilen devlet üniversitesi hastaneleri veya eğitim ve araştırma hastaneleri bünyesinde, Bakanlıktan izin almak kaydı ile planlamadan muaf olarak en fazla on cihaz kapasitesinde üniteler kurulabilir. İl bazında yeni ünite kurulması ihtiyacı olması durumunda talepler, Diyaliz Hizmetleri İzlem, Denetim ve Değerlendirme Komisyonu tarafından değerlendirilir, komisyonca hazırlanan rapor gerekçeleri ile birlikte müdürlük tarafından Bakanlığa gönderilir. Bakanlıkça uygun bulunarak izin belgesi verilen ünitelerin ruhsatlandırma işlemleri müdürlükçe yürütülür.
 (a) bendi kapsamında kurulan ünite müdürlüğün uygun gördüğü kamuya ait bir diyaliz merkezine tıbbi işleyiş açısından bağlı olarak, kurulan hastanenin başhekiminin görevlendireceği sertifikalı bir hekim, sertifikalı hekim bulunmaması durumunda, hastanede görevli herhangi bir hekimin gözetiminde, (b) bendi kapsamında kurulan ünitede, ilgili klinik yetkilisi sorumluluğunda, beş cihaza kadar en az bir diyaliz teknikeri veya sertifikalı hemşire ile diyaliz hizmeti verilebilir. Ünitelerde her tedavi seansında beş hastaya kadar en az bir; daha sonraki her beş hasta için ilâve bir diyaliz teknikeri veya sertifikalı hemşire bulunur. Diyaliz tedavisi gören her hastanın ayda en az bir defa uzman tabip değerlendirmesi yapılır. Bu ünitelerin durumları ile ilgili bilgiler, düzenli olarak TÜRKDİVES’e girilir. Üniteler bünyesinde bulundukları hastanelerin Bakanlıkça belirlenen bölgeler içinde taşınması ve/veya başka bir hastane ile birleşmesi durumunda taşınabilir ve/veya birleşebilir. Birleşme durumunda ünite kapasitesi birleşilen hastanedeki merkez veya ünite kapasitesine ilave edilir.
 Üniteler cihaz sayının on’a ulaşması ve hemodiyaliz cihazı başına düşen hasta sayısının dört ve üstü olması durumunda üç yıl içerisinde merkeze dönüştürülerek merkez olarak ruhsatlandırılır.
@@ -135,6 +155,8 @@ TÜRKDİVES’e girişini sağlar."hükmü, 2 . fıkrasında, "Bakanlıkça kuru
 Hükmü, (2). fıkrasında, Periton diyaliz eğitimine aşağıdaki sıralamaya göre; a) Kamu veya özel periton diyaliz merkezlerinde çalışan, b) Yeni açılacak periton diyaliz merkezlerinde çalışacağı müdürlük tarafından bildirilen, c) Herhangi bir resmî veya özel kurum ve kuruluşta çalışmayan, ç) Kamuda veya özel sağlık kuruluşunda diyaliz merkezi dışında görevli, diyaliz teknikeri unvanını haiz kişiler başvurabilir.
 
 ## Danıştay 10. D. 2019/7873 E., 2023/5660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060401500)
 
 Davacı tarafından, nefroloji yan dal eğitiminin yalnızca devlet üniversiteleri veya eğitim araştırma hastanelerinde verilmediği, vakıf üniversiteleri bünyesindeki nefroloji yan dal eğitiminin yok sayıldığı, eşitlik ilkesine aykırı davranıldığı iddiasıyla dava konusu Yönetmeliğin 4. maddesinin birinci fıkrasının (m) bendinde ve 9. maddesinin altıncı fıkrasının (b) bendinde yer alan "nefroloji yan dal eğitimi verilen devlet üniversite hastaneleri" ibarelerinin, 9. maddesinin üçüncü fıkrasında ve 15. maddesinin birinci fıkrasının (a) bendinde yer alan "nefroloji yan dal eğitimi olan devlet üniversiteleri" ibarelerinin iptali istenilmektedir.
 

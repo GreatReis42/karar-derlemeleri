@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6661 E., 2021/3715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694970800)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -35,6 +37,8 @@ Davanın kısmen kabulü ile kısmen reddi yolunda verilen temyize konu ... İda
 
 ## Danıştay 10. D. 2020/4254 E., 2021/3615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694964400)
+
 Öte yandan, her ne kadar davacılardan ...'ın tedavi sürecinde yer alan ... ve ... müdahil konumda bulunmakta ise de, adı geçen davacının Bor Devlet Hastanesindeki tedavi sürecine katılan diğer hekimlerin (..., ...) müdahil konumda olmadığı görüldüğünden, ...'ın anılan sağlık kuruluşunda gerçekleştirilen takip ve tedavisinde davalı idarenin hizmet kusuru bulunduğundan bahisle uğranıldığı iddia edilen maddi ve manevi tazminatın ödenmesine karar verilmesi isteminden kaynaklanan işbu davanın ihbarı için, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesi ile anılan maddenin atıfta bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 61. ve devamı maddeleri hükümleri uyarınca gerekli koşulların oluştuğu anlaşılmakta olup, Mahkemece, esastan yeniden karar verilirken dava konusu olayda idare ile arasında rücu ilişkisi doğabilecek kişi veya kişilerin tespit edilerek davanın res'en ilgililere davaya müdahil olabilme haklarını kullanabilmelerini teminen davanın ihbarı gerektiği açıktır.
 
 …
@@ -42,6 +46,8 @@ Davanın kısmen kabulü ile kısmen reddi yolunda verilen temyize konu ... İda
 Davanın kısmen kabulü kısmen reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6503 E., 2021/3614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687750200)
 
 TEMYİZ_EDENLERİN_İDDİALARI : Davacı tarafından, ilaçla tedavi yönteminin uygulanmadığı, cerrahi müdahale için gastroenteroloji, cerrahi, patoloji ve radyoloji uzman hekimlerinden oluşan bir konsey kararı gerektiği, 06/02/2020 tarihli Adli Tıp Kurumu raporu ile 30/06/2020 tarihli bilimsel mütalaanın çelişmesi nedeniyle olaya yönelik olarak bir üniversite hastanesince rapor düzenlenmesi gerektiği, Adli Tıp Kurumu raporlarının da çeliştiği, hükme esas almaya elverişli olmadığı, bilimsel mütalaadaki tespitlerin değerlendirilmediği, doktorun ameliyat deneyimi kazanma saikiyle ameliyatı gerçekleştirdiği, ilaçla tedavi yöntemi uygulanırken bu tedavinin sonuçları beklenmeden kalın bağırsağın tamamı ile ince bağırsak ve rektumunun bir kısmının alınması yöntemini seçmesinin hayatın olağan akışına aykırı olduğu, gerekli ve yeterli bilgilendirme yapılmadan onam formunun imzalatıldığı, imzalanan onam formunda kalın bağırsağın bir kısmının çıkarılacağının belirtildiği, manevi tazminat tutarını artırma talebinin incelenmediği, dava devam ederken %75 oranında sürekli malul kaldığını öğrendiği, gerçekleştirilen tıbbi müdahalelerin tıp kurallarına uygun olmadığı ileri sürülmektedir.
 
@@ -52,6 +58,8 @@ Davalı idare tarafından, bozma kararı üzerine alınan Adli Tıp Kurumu rapor
 Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2020/506 E., 2021/3461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677606500)
 
 Dava konusu istem: İzmir Rüştü Ünsal Polis Meslek Yüksekokulu Müdürlüğünde öğrenci adayı olan davacının sağlık yönünden giriş şartlarını haiz olmadığının anlaşılması nedeniyle Polis Meslek Yüksekokulu Müdürlüğünden ilişiğinin kesilmesine ilişkin … tarih ve … sayılı Polis Akademisi Başkanlığı işleminin iptali istemidir.
 
@@ -89,6 +97,8 @@ sayılı Polis Akademisi Başkanlığı işleminin iptali istemiyle bakılan dav
 
 ## Danıştay 12. D. 2019/1223 E., 2021/3161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727425000)
+
 DAVALI ... BAKANLIĞININ SAVUNMASI :
 
 …
@@ -105,6 +115,8 @@ Bu ödemeye hak kazanılmasında ve ödenmesinde aylıklara ilişkin hükümler 
 
 ## Danıştay 10. D. 2020/2211 E., 2021/2715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789294800)
+
 Ayrıca bakılan dava, davacılar tarafından, Uşak Üniversitesi Rektörlüğü ve Sağlık Bakanlığı'na karşı açılmış olup, davacılardan ...'a yönelik müdahalelerin, anılan idareler tarafından birlikte kullanım kapsamındaki Uşak Üniversitesi Tıp Fakültesi Eğitim ve Araştırma Hastanesinde, Sağlık Bakanlığı bünyesinde görev yapan personel tarafından gerçekleştirildiği anlaşıldığından, bozma kararı sonrasında Bölge İdare Mahkemesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin birinci fıkrasının (c) bendi uyarınca Uşak Üniversitesi Rektörlüğü davalı konumundan çıkarılıp, dosya Sağlık Bakanlığı husumetiyle uyuşmazlık hakkında karar verilmesi gerekmektedir.
 
 …
@@ -113,6 +125,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin .... İdare Mahkemesi kararı
 
 ## Danıştay 8. D. 2018/3352 E., 2021/2219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673297500)
+
 Davacı meslek kuruluşunun, 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun'un eki Ek-1 sayılı Eczacılıkta Uzmanlık Dalları ve Eğitim Süreleri başlıklı çizelgenin 2. satırının Anayasa'ya aykırılık iddiası yerinde görülmemiştir.
 
 …
@@ -120,6 +134,8 @@ Davacı meslek kuruluşunun, 6197 sayılı Eczacılar ve Eczaneler Hakkında Kan
 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanunun Ek 1. maddesinde; ''Eczacılığın herhangi bir uzmanlık dalında uzman olmak ve o unvanı ilan edebilmek için Sağlık Bakanlığınca kabul ve ilan edilen Türkiye eğitim kurumlarınca verilmiş veya yabancı memleketlerin eğitim kurumlarından verilip Sağlık Bakanlığınca belirlenen Türkiye eğitim kurumlarından biri tarafından tasdik edilmiş ve Sağlık Bakanlığınca tescil olunmuş bir uzmanlık belgesini haiz olmak şarttır.
 
 ## Danıştay 8. D. 2019/8622 E., 2021/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668594500)
 
 Davacı vekili tarafından, müvekkilinin 12 yaşında geçirmiş olduğu mesane taşı ameliyatının sağlık durumunda herhangi bir aksaklığa neden olmadığı, hastalık olarak değerlendirilemeyeceği, dava konusu Yönetmelik düzenlemesinin Kanunun ve Yönetmeliğin bütününe aykırı olduğu ileri sürülmektedir.
 
@@ -132,6 +148,8 @@ Davacının Kastamonu Polis Meslek Yüksekokulu'na geçici kaydının yapıldı�
 Davacının Kastamonu Polis Meslek Yüksek Okulu'ndan ilişiğinin kesilmesine ilişkin ... tarih ve ... sayılı dava konusu işlemin İPTALİNE …
 
 ## Danıştay 8. D. 2017/4403 E., 2021/595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649677900)
 
 Davacı tarafından, rahatsızlığının organ ve sistem fonksiyonlarını bozmadığı ve tıbbi tedaviye ihtiyacı olmadığı yapılan Yönetmelik değişikliği neticesinde durumunun açık şeklide öğrenciliğe engel olmaktan çıkarıldığı ileri sürülmektedir.
 
@@ -157,6 +175,8 @@ Dava konusu, davacının Polis Amirleri Eğitim Merkezi Müdürlüğü'nden ili�
 
 ## Danıştay 10. D. 2017/1846 E., 2020/4821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642732200)
+
 Kararın gerekçesinde;
 
 …
@@ -171,6 +191,8 @@ Diğer taraftan, davalı idarelerce işlem tesisine esas Sağlık Bakanlığı T
 IPL cihazlarının tedavi amaçlı üretilenleri ile epilasyon amaçlı üretilenleri arasında teknik özellik yönünden bir fark olmadığının tespit edilmesi; sözkonusu cihazlarla yapılacak uygulamaların yara, yanık gibi kalıcı komplikasyonlara sebep olabileceği ve sorumluluğun hekimlerce üstlenilmesini haklı kılacak bilimsel görüşler karşısında; yalnız hekimlerce tanı ve tedavi hizmetlerinde kullanılması sözkonusu olan IPL cihazıyla bu konuda yeterliliği şüpeli olan güzellik uzmanlarına yetki tanınmasına ilişkin düzenlemede hukuka uyarlık görülmemiştir …
 
 ## Danıştay 10. D. 2015/2874 E., 2020/3552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637143400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; maddi zarar, kişilerin mal varlığında iradeleri dışında ortaya çıkan kayıp ve eksilmeyi ifade edeceğinden, olayda henüz gerçekleşmiş bir gerçek zararın bulunmadığı, icra dosyasında borcun tahsil imkanının ortadan kalkmadığı, borcun tahsili için asıl borçlu olan şirkete yönelik takibin devam ettiği ve davacı tarafından uğranıldığı ileri sürülen zararın tazmini isteminin yerinde bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -206,6 +228,8 @@ Davanın reddine ilişkin temyize konu .. İdare Mahkemesinin … tarih ve E:..,
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/2322 E., 2020/2401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637942700)
+
 Anayasa'da sosyal bir hak olarak düzenlenen sağlık hakkının, toplumun ve bireylerin sağlık yönünden güvenliğinin sağlanmasını ifade ettiği; bu niteliğinden ötürü sağlık hakkının, günümüzde sosyal devlet ilkesinin bir unsuru olarak kabul edildiği; sağlık hizmetinin yerine getirilmesinde, bu hizmetin özelliği ve insan yaşamının önemi nedeniyle, hizmetin kalitesinin ön planda yer aldığı, bu nedenle, salt sağlık harcamalarında tasarruf sağlamak, sağlık kurum ve kuruluşlarına yapılan ödemeler noktasında ortaya çıkan denetim noksanlığını gidermek amacıyla yapılan düzenlemelerin, sağlık hizmetinin tıp biliminin öngördüğü biçimde yerine getirilmesini engelleyecek nitelikte olmaması gerektiği; öte yandan, hastalıkların geçmişte olduğu gibi, günümüzde de bireyleri ve toplumları tehdit eden risklerin en önemlilerinden biri olduğu dikkate alındığında, sağlık hakkının kullanılmasına engel teşkil edecek düzenlemelerin hukuka uygunluğundan söz edilemeyeceği;
 
 25/03/2010 tarih ve 27532 mükerrer sayılı Resmi Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin "Şeker Ölçüm Çubukları" başlıklı 7.3.5. maddesinin 1. fıkrasının (b) ve (d) bentleri ile Tebliğe ekli "EK-5/A Fiyatlandırılmış Tıbbi Sarf Malzemeleri Listesi"nin 437. sırasının iptali istemiyle açılan dava sonucunda Danıştay Onuncu Dairesinin 02/03/2012 tarih ve E:2010/10024, K:2012/644 sayılı kararıyla;
@@ -217,6 +241,8 @@ Sağlık Bakanlığı Refik Saydam Hıfzısıhha Merkezi Başkanlığı tarafın
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Onbeşinci Dairesinin temyize konu 27/02/2019 tarih ve E:2014/8939 …
 
 ## Danıştay 15. D. 2013/5966 E., 2018/7175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500021800)
 
 Davacı tarafından; Ek-1'de Sağlık Hizmet Sunucusunda çalışacak hekimlere ilişkin belgeler kısmında " Oda kayıt belgesi" ve "başka muayenehane veya sağlık kuruluşunda çalışıp çalışmadığına yönelik "oda onayına" yer verilmediği gerekçesiyle eksik düzenleme nedeniyle iptalinin istenildiği, sözleşmenin 2007 ve 2009 tarihli olanlarında oda onayının olduğunu, 2012 tarihli sözleşme ile kaldırıldığını, bunun yerine dava konusu halinde hekimlere personel çalışma belgesi (noter onaylı) düzenlemesine yer verildiğini, bu düzenleme ile odaların denetim yetkisinin kaldırılmaya çalışıldığı bu durumun Türk Tabipler Birliği Kanunu ve yargısal içtihatlara aykırı olduğu, gerekli denetim için oda kayıt belgesi veya onayın aranması gerektiği, hekimin odaya kaydının olduğuna dair belge aranmamasının kayıt yaptırmadan hekim çalışması sonucunu doğuracağı, ve bu hekimlerin deontoloji ve hekimlik mesleği etik kurallarına aykırı davranışlarının denetiminin de yapılamaması sonucu doğuracağı, dava konusu işlemdeki eksik düzenleme nedeniyle odanın bu yetkilerini kullanmasının engellendiği, iddia edilmektedir.
 
@@ -231,6 +257,8 @@ müracaatında bulunanlardan Tabib Odası Belgesi istenilmesinin yasal bir zorun
 .... Odası tarafından, yetki sınırları dahilindeki hekimlerin hangi sağlık kuruluşunda çalıştıklarının tespiti ve takip edilmelerini sağlamak amacıyla da söz konusu belgenin alınmasının zorunlu olduğu ileri sürülse de, hekimlerin çalışma müracaatlarına esas olmak üzere çalışmak istedikleri yeni sağlık kuruluşunu belirterek, alacakları bu belgeye istinaden görev yerlerinin sağlıklı olarak tespit etmenin mümkün olamayacağı, nitekim çalışma izni verilmeyen hekimler açısından bu durumun ortaya çıkacağı, ayrıca 6023 sayılı Kanun'un 5. maddesinin son fıkrası uyarınca, gerek hekimlerin ve gerekse bunları istihdam eden müesseselerin tayin, nakil, işten ayrılma ve benzeri değişiklikleri en geç 15 gün içerisinde ilgili tabip odasına bildirme mecburiyetinde oldukları da açıktır.
 
 ## Danıştay 15. D. 2013/8184 E., 2018/3299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407903000)
 
 Davacı tarafından mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 

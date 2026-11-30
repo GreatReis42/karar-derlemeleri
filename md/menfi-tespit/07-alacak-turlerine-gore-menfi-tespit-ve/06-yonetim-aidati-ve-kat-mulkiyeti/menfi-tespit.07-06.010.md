@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142315300)
+
 Davalılar vekili cevap dilekçesinde özetle; alacağın varlığının kooperatif bilançosu ile sabit olduğu, yapılan haciz ve tahsilat işlemlerinin usulüne uygun olduğu, bilançonun resmi belge niteliği haiz olduğu, müteveffanın ... ile profesyonel iş ilişkisi dışında bir bağlantı veya anlaşması bulunmadığı, kat maliklerinin aidat yatırmakla yükümlü oldukları, davacının iddia ve taleplerinin tümünün gerçek dışı olup dürüstlük kuralına aykırı olduğu beyanı ile davanın reddini talep etmiştir.
 
 …
@@ -30,7 +32,7 @@ Davalılar vekili cevap dilekçesinde özetle; alacağın varlığının koopera
 
 …
 
-Davacı vekili istinaf dilekçesinde özetle; yerel mahkemece ticari defterlerin 6100 sayılı kanunun 222/4 maddesi gereğince davacı aleyhine delil teşkil ettiği; ticari defterlere göre davalıların murisi Necdet Menekşenin davacı kooperatiften 125.854,79-TL alacaklı olduğu; bilirkişi raporunda tevsik edilmeyen 64.873,35-TL ile ticari defter kayıtlarına mükerrer işlendiği tespit edilen 8.883,65-TL'nin 125.854,79-TL'den mahsup edilmesine rağmen bilirkişinin bu mahsup işlemine mahkemece iştirak edilmediği, çünkü davacı şirketin davalıların kusuru nedeni ile davacının uğradığı zarara ilişkin Kocaeli 2.
+Davacı vekili istinaf dilekçesinde özetle; yerel mahkemece ticari defterlerin 6100 sayılı kanunun 222/4 maddesi gereğince davacı aleyhine delil teşkil ettiği; ticari defterlere göre davalıların murisi ...nin davacı kooperatiften 125.854,79-TL alacaklı olduğu; bilirkişi raporunda tevsik edilmeyen 64.873,35-TL ile ticari defter kayıtlarına mükerrer işlendiği tespit edilen 8.883,65-TL'nin 125.854,79-TL'den mahsup edilmesine rağmen bilirkişinin bu mahsup işlemine mahkemece iştirak edilmediği, çünkü davacı şirketin davalıların kusuru nedeni ile davacının uğradığı zarara ilişkin Kocaeli 2.
 
 …
 
@@ -38,6 +40,8 @@ Davacı vekili istinaf dilekçesinde özetle; yerel mahkemece ticari defterlerin
 kooperatifin davalılar murisine borcunun 60.981,44-TL – 8.883,30-TL = 52.098,14-TL olarak hesaplandığı, şu halde takip tutarı (133.854,79-TL) esas alındığında davacı kooperatifin takip tutarının 81.756,65-TL’lik kısmı yönünden borcunun bulunmadığı, buna ilaveten dava dilekçesinde kooperatif yöneticisinin verdiği zararın ve aidat borcunun ayrıca talep edildiği derdest davaların bulunduğunun beyan edildiği, bu nedenle işbu dava ile ilgili olup olmadığı Mahkemenin takdirinde olmakla birlikte muhasebe kayıtları ile dayanak belgeleri üzerinde yapılan mevcut incelemeler sırasında gerçekte var olmayan/mükerrer ödeme kayıtlarına bağlı olarak davacı kooperatifin en azından 29.769,71-TL zarara uğratıldığının tespit edildiği mütalaa edilmiştir.
 
 ## Ankara BAM 23. HD 2025/655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157191500)
 
 Davacı vekili; müvekkilinin üyesi olduğu davalı üst birlik tarafından müvekkiline gönderilen Ankara 50. Noterliğinin 26.02.2021 tarihli 1. ihtarnamesi ve aynı noterliğin 31.03.2021 tarihli 2. ihtarnamesi ile (2020 aralık ayı aidatı dahil) 214.048,52 TL aidat borcunun, 262.862,87 TL faiz borcunun ödenmesinin istendiğini, müvekkilince ihtarnamelere itiraz edildiğini, ikinci ihtarnameden sonra 30 günlük süre içinde 28.04.2021 tarihinde müvekkilince faiz borcu olan 14.061,04 TL'nin davalının banka hesabına ödendiğini, 30.03.2021 tarihinde de ana para borcuna istinaden 50.000,00 TL ödeme yapıldığını, davalı tarafça Ankara 50. Noterliğinin 20.05.2021 tarihli ihtarnamesi ile müvekkilinin ortaklıktan çıkarıldığının bildirildiğini, müvekkilinin Ankara 3.
 
@@ -50,6 +54,8 @@ düşmeyebileceği, ihraç kararını müteakip yasal sürede yapılan davacı i
 
 ## İzmir BAM 11. HD 2025/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137496000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın kooperatif ortaklığından kaynaklanan kooperatif alacağının tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkin olduğu, davacı defter ve belgelerinin bilirkişi tarafından yerinde incelendiği, davalı tarafın defter kayıt ve belgelerini sunmadığı, davacının yapılan defter incelemesi neticesinde 193.810,00 TL aidat borcunun bulunduğu, buna karşılık davalı tarafça 236.250,00 TL ödeme yapıldığı, incelenen davacı defterlerin doğrultusunda davalının ortaklık yükümlülükleri kapsamında borçlu olmadığının tespit edildiği gerekçesiyle davanın reddine, yasal şartları oluşmayan kötü niyet tazminatının reddine karar verilmiştir.
 
 …
@@ -58,6 +64,8 @@ Somut olayda, 01.02.2021 tarihine kadar olan cari hesap borcu nedeni ile davacı
 toplantısında 2017 den beri katılan ve arsasını ... dışından temin eden üyelerin aidatlarının konut başına 40.00 TL olarak belirlenmesine karşın, davacı tarafından 2018 yılı Temmuz-Aralık ayları arasında konut başına aidat bedelinin 90.00 TL olarak hesaplanmasından kaynaklandığı, takip tarihinden önce davalı tarafça yapılan 30.000 TL tutarındaki ödemenin de düşüldüğü anlaşılmaktadır.
 
 ## Ankara BAM 22. HD 2025/552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142806700)
 
 Davacı vekili Asliye Hukuk Mahkemesine hitaben düzenlendiği dava dilekçesinde özetle; davalının müvekkili aleyhine davalı ile dava dışı ... arasında imzalanan kira sözleşmesi ve müvekkili ile davalı arasında imzalanan işletme devir sözleşmesine dayalı olarak kira bedeli, peşinat, tadilat masrafı ve yönetim gideri açıklaması ile ilamsız icra takibi başlattığını, müvekkilinin işletmekte olduğu ...
 
@@ -71,6 +79,8 @@ Ankara 31.Asliye Hukuk Mahkemesinin 05/10/2022 Tarih, 2021/618 Esas, 2022/463 Sa
 sözleşme içeriği nazara alındığında kendisinden basiretli davranması beklenecek olan davalının söz konusu işletmeyi devralırken ruhsatı olup olmadığı hususunda gerekli özeni gösterip araştırma yapması gerektiği, davacının da bu konuda herhangi bir yazılı taahhüdünün bulunmadığı, takibe konu edilen kira sözleşmelerinde davacının imzası bulunmadığından sorumlu tutulamayacağı yine aynı şekilde tadilat masrafı yahut aidat adı altında yapılan ödemelerden de davacının sorumlu olduğunun kabul edilemeyeceği, ispat yükü üzerinde olan davalının, davacının borçlu olmadığı yönündeki iddiasının aksini ispata elverişli delil sunamadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 ## İstanbul BAM 45. HD 2025/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152823100)
 
 Asliye Ticaret Mahkemesince talimat yoluyla davalı tarafın ticari defter ve kayıtları incelemediğinden bu konuda rapor aldırılamamaıştır.İlk Derece Mahkemesince nitelikli hesaplama uzmanı ve mali müşavirden oluşan bilirkişi heyetinden aldırılan 06.09.2018 tarihli raporda:"...davalı ...'nin ticari defterleri üzerinde yapılan incelemeler neticesinde davalı şirketin davacı şirketten 83.405,01 TL alacaklı olduğunun tespit edildiği, ancak bu alacağın 18/02/2004 tarihli Barter sözleşmesi uyarınca üyelik aidatına ilişkin mi yoksa işlem komisyonu mu olduğu ve hangi dönemden veya hangi işlemden kaynaklandığına ilişkin muavin dökümlerinden tespit yapılmasının mümkün olmadığı ve bu alacağın tespitine ilişkin haricen bir bilgi ve belgenin dosya kapsamında tespit edilemediği..." bilirkişi heyetindeki nitelikli hesaplama uzmanı bilirkişinin değişmesi ile aldırılan 17.01.2020 tarihli ek raporda:"taraflar arasında bir barter sözleşmesinin bulunduğu ve bu sözleşmeden kaynaklanan uyuşmazlığın çözümü için sırasıyla emredici hükümlerin, emredici hükümlere aykırı olmamak kaydıyla taraflar arasında yapılan sözleşme hükümlerinin, emredici nitelikte olmayan ticari hükümlerin, ticari örf ve adet
 kurallarının ve genel hükümlerin uygulanması gerektiği, taraflar arasında sözleşmeye bağlı olarak cari hesap sözleşmelerinin bulunduğu, ancak dosya kapsamından tarafların cari hesap işleyişiyle ilgili TTK ve TBK'daki özel hükümleri dikkate aldıklarının söylenemeyeceğini, hesap devresinin süresi barter sözleşmesinde bir ay olarak belirtilmiş olmasına rağmen dosyada örneği mevcut 08/02/2014 tarihli Nakit Hesap Ekstresinin başlangıç ve bitiş tarihinin 01.07.2009 / 31.12.2011 olarak belirtildiği, bu durumda söz konusu hesap ekstresiyle TTK m.
@@ -87,6 +97,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istin
 
 ## İzmir BAM 11. HD 2025/69 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107530500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece; davalı vekilinin 16.11.2021 tarihli duruşmada dava konusu borcun davacının eşi mevcut kooperatif üyesi tarafından tamamen ödendiğini, davacının bir borcunun kalmadığını, icra dosyasına bildirimde bulunacaklarını beyan ettiği; İzmir 27.
 
 …
@@ -98,6 +110,8 @@ GEREKÇE : Dava, kooperatif aidat alacağının tahsili amacıyla başlatılan i
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/2042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111995500)
 
 Davalı iflas idaresi üyesi 10.09.2020 havale tarihli beyan dilekçesi ile; iflas kararının henüz kesinlemediğini, davacı tarafından iflas masasına alacak kayıt talebinde bulunulduğunu, yapılan değerleme sonucunda alacak kaydı yaptırılan davacının dilekçe ekinde alacağını teşvik edici bilgi ve belge bulunmadığının alacağının reddedildiğini, davanın açılmasına sebebiyet verilmediği için yargılama giderlerinin müvekkiline yükletilmemesini savunmuştur.
 
@@ -119,6 +133,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 2014/569 Esas sayılı dosyasında, dav
 Karşıyaka Asliye Ticaret Mahkemesi'nin 13/12/2022 tarih, 2020/255 Esas ve 2022/915 Karar sayılı kararına karşı davacı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2024/1604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092189300)
 
 Davacı vekili dava dilekçesinde özetle; davalı Kooperatif Başkanlığınca müvekkili aleyhine Ankara 30. İcra Müdürlüğünün 2013/13000 E. sayılı dosyası ile icra takibi başlatıldığını, muhtelif tarihlerdeki genel kurul kararlarına istinaden aidat ve eski borç bakiyesi olmak üzere 24.444,-TL asıl alacak ve 9.924,59 TL işlemiş faiz olmak üzere toplam 34.368,59 TL alacak için icra takibi yapıldığını, ödeme emrinin 29/09/2014 tarihinde “...” adresinde Tebligat Kanununun 21. maddesi uyarınca muhtara tebliğ edildiğini, MERNİS’te kayıtlı adresi olmadığı halde muhtara tebligat yapılmasının yasaya ve usule aykırı olduğunu, müvekkilinin davalı kooperatifin üyesi olmadığını, Ankara 30.
 
@@ -144,6 +160,8 @@ Kabule göre de; birleşen Konya ..Asliye Ticaret Mahkemesi'nin .... Esas sayıl
 
 ## Ankara BAM 23. HD 2024/1512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086005600)
+
 Asıl dava, kooperatif üyeliğinden kaynaklanan aidat alacağının tahsili için başlatılan icra takibine itirazın iptali, birleşen davalar ise çıkma payı alacağına dayalı kayıt kabul ve menfi tespit ve istirdat istemine ilişkindir.
 
 …
@@ -151,6 +169,8 @@ Asıl dava, kooperatif üyeliğinden kaynaklanan aidat alacağının tahsili iç
 HMK m. 353/1,b,1 gereğince; Ankara 9. Asliye Ticaret Mahkemesi'nin 2012/236E., 2020/167K. sayılı dava dosyasında verdiği 02/03/2020 tarihli kararına yönelik asıl davada davacı - birleşen dosyalarda davalı Müflis S.S. ... Konut Yapı Kooperatifi temsilcisi - İflas İdaresi vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 17. HD 2024/999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070063700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacı tarafça tüm borçları ödenen evin karşılığında tapuya ferdileştirme kaydı koyularak adına tahsis edilmiş olunan konut neticesinde davacının kooperatif üyesi olduğu, diğer yandan davacı tarafça Mart 2013 tarihinde taşınmazın satıldığı ve bu satım ile de kooperatif üyeliğinin son bulduğu belirtilmiş olup bu hususta kooperatif ana sözleşmesinin 13.
 
@@ -164,9 +184,13 @@ ilişkiye geçilmeyen kooperatiflerde bağımsız bölüm satılması ancak hiss
 
 ## Ankara BAM 23. HD 2024/883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036294100)
+
 Ne var ki İlk derece Mahkemesince bilirkişi görüşüne itibarla, Yargıtay 23. Hukuk Dairesinin 09.03.2020 tarih ve 2017/391 E., 2020/1615 K. sayılı; "Dava, kooperatif aidat alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece Dairemizin kararına atıfta bulunularak kooperatifin zamanaşımına uğramayan ve talep edebileceği aidat miktarları hesaplanarak hüküm altına alınmış ise de; kooperatif üyesinin bağımsız bölüm talep hakkı zamanaşımına uğramaz. Kooperatif tarafından bunun karşılığında talep edilecek olan inşaat gideri olarak talep edilen aidata da zamanaşımı işlemesi mümkün değildir. Ancak genel gider aidatı zamanaşımı süresi içerisinde istenmesi gereken aidat türüdür. Bu durumda mahkemece talep edilen aidatın inşaat maliyeti ile ilgili olup olmadığı değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde yanılgılı gerekçe ile hüküm kurulması doğru görülmemiştir." kararı doğrultusunda istenen aidatların genel gider ve inşaat finansmanı bölümü varsayıma dayalı olarak ayrılmış ve genel gider bölümünün zaman aşımına uğradığının kabulüyle yazılı şekilde karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2024/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016556300)
 
 Davacı vekili dava dilekçesinde özetle; eşi ...'ın son birkaç yılda psikolojik sorunlar yaşadığını, sonrasında ise tamamen vurdumduymaz olarak bir çok hatalı işe girdiğini, başkasının borcunu üstlendiğini, taşınmazlarını devrettiğini, akıbetini sormadığını, bir çok borca girdiğini, bir çok senet düzenlediğini, kendisinden ne istenirse hayır demeden yaptığını, hakkında yapılan asılsız takiplere itiraz etmediğini, kontrolden tamamen çıktığını, bu nedenle kendisi hakkında kısıtlama talebinde bulunduğunu, Gebze 2.Sulh Hukuk Mahkemesi'nin 2019/198 Esas sayılı dosyasından kısıtlama kararı verilmesini talep ettiklerini, geçici vesayet kararı aldığını, arabuluculuk başvurusunu yaptığını, eşinin 2010 yılında davalı kooperatifin Darıca ilçesinde yapmaya başladığı binaları bitirememesi nedeni ile sıkıntı yaşayan kooperatif başkanı ...'ye yardım ettiğini, inşaatı bitirmesi için ortağı olduğu Çalışkanlar İnş.
 
@@ -183,6 +207,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının iddialarının haksız v
 Eldeki davanın takipten sonra açılan menfi tespit davası olması, takip nedeniyle borçlu olmadığının tespitinin istenmesi nazara alındığında takibe konu edilen “S.S. Ayışığı Konut Yapı Kooperatifi ... adresinde bulunan binaya ilişkin C Blok 3 ve 4 Nolu dairelerin 2010 yılından itibaren 07 Haziran 2010 tarihli ve 29.06.2016 Genel Kurul Kararı gereğince ödenmeyen aidat bedelleri”yle ilgili bir değerlendirme ve araştırma yapılması gerekirken taleple bağlılık kuralına aykırı bir şekilde takibe konu edilmeyen bir hususta karar verilmesi hatalıdır. (benzer yönde Yargıtay 19. Hukuk Dairesinin 2015/17289 esas 2016/7601 karar sayılı ilamı, Yargıtay 11. Hukuk Dairesinin 2023/4351 esas 2023/5198 karar sayılı ilamı)
 
 ## İstanbul BAM 45. HD 2024/441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023021900)
 
 Dava, kooperatif üyeliğinden kaynaklanan aidat alacağının tahsili amacıyla başlatılan icra takibinden dolayı borçlu olmadığının tespiti istemine ilişkindir.
 

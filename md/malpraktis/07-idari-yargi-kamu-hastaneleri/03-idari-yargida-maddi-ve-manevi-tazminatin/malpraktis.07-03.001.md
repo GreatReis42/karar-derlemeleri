@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/1686 E., 2026/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227887500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:...
 
 …
@@ -36,6 +38,8 @@ Bu itibarla; Bölge İdare Mahkemesince, müteveffanın geçirdiği 28/12/2016, 
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin... tarih ve E:... K:... sayılı temyize konu kararının, İdare Mahkemesi kararının maddi tazminat istemlerinin reddine ilişkin kısmına yönelik istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2025/808 E., 2026/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233816300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin davanın reddi yolunda verdiği kararının Danıştay Onuncu Dava Dairesinin 04/11/2021 tarih ve E:2019/6657, K:2021/5316 sayılı kararıyla bozulması üzerine bozma kararına uyularak verdiği ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasındaki bilgi ve belgeler ile Adli Tıp 3.
 
@@ -53,6 +57,8 @@ Temyize konu ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararın�
 
 ## Danıştay 10. D. 2023/394 E., 2026/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233815700)
+
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; maddi tazminat istemi yönünden; İdare Mahkemesi kararının maddi tazminat isteminin reddine ilişkin kısmının usul ve hukuka uygun olduğu, dilekçede ileri sürülen iddiaların kararın bu kısmının kaldırılmasını gerektirecek nitelikte görülmediği, manevi tazminat istemi yönünden; olayda, Adli Tıp Kurumu 7. Adli Tıp İhtisas Kurulunca hazırlanan raporda;
 ".. ağır cerrahi ameliyatlar sırasında tekniğin tabii bir sonucu olarak küçük bebeklerde özellikle uç organlarda ve ekstremitelerde dolaşım bozuklukları görülebileceğinin tıbben bilindiği, bu durumun her türlü dikkat ve özene rağmen engellenemez bir komplikasyon olduğu.." belirtilmekle birlikte, davacıların bu konuda yeterince aydınlatıldığına ve bu işleme rıza gösterdiğine dair geçerli onamın alınmadığı, meydana gelen zararın davalı idarenin hizmet kusurundan kaynaklanmadığı görülmüşse de, gerçekleştirilen cerrahi müdahalenin komplikasyonları hakkında davacıların bilgilendirilerek rızasının alındığına ilişkin aydınlatılmış onam belgesinin olmadığı, dolayısıyla cerrahi müdahale öncesi komplikasyonlar hakkında bilgilendirme yapılarak onam alınmamış olmasının, sağlık hizmetinin gerektiği gibi yürütülmediği konusunda davacılarda endişe ve üzüntüye yol açtığı gerekçesiyle davacıların istinaf istemlerinin kısmen kabulüne, kısmen reddine, İdare Mahkemesi kararının maddi tazminatın reddi yönünden onanmasına, manevi tazminat istemi yönünden kaldırılmasına, manevi tazminat isteminin kısmen kabulüne, kısmen reddine, çocuk... için 15.000,00 TL, anne ve baba için ayrı ayrı 10.000,00 TL manevi
 tazminatın başvuru tarihinden işletilecek yasal faiziyle birlikte davalı idarece davacılara ödenmesine, fazlaya ilişkin manevi tazminat istemlerinin reddine karar verilmiştir.
@@ -62,6 +68,8 @@ tazminatın başvuru tarihinden işletilecek yasal faiziyle birlikte davalı ida
 3\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyize konu manevi tazminat istemlerinin kısmen kabulüne ilişkin kısmının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 10. D. 2023/1632 E., 2026/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230599200)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile Adli Tıp Kurumu Başkanlığı 7.
 
@@ -79,6 +87,8 @@ Bu durumda, davacının aydınlatılarak onay verme hakkının elinden alınmas�
 
 ## Danıştay 10. D. 2022/2540 E., 2026/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233479800)
+
 Bu durumda, davacılar yakını hastanın intihar riski tıbbi kayıtlarda sabit olmasına rağmen, gözetimden uzak kaldığı bir anda hastanenin güvenlik açığından faydalanarak intihar edip yaşamına son verdiği görülen uyuşmazlık konusu olayda, temyize konu Bölge İdare Mahkemesi İdari Dava Dairesi kararında yer verilen gerekçenin aksine, hastanın eşinin refakati eşliğinde hastaneye yatırılıp tedavisine başlanması ve eşinin hastayı biran yalnız bırakması sonucu intihar vakasının gerçekleşmesinde, idarenin hizmet kusurunun ortadan kalktığından bahsedilemeyeceği açıktır.
 
 Öte yandan; olayda idarenin hizmet kusuru bulunmakla birlikte, hasta yakını davacı eşin, refakat etmediği bir anda olayın gerçeklemiş olması nedeniyle müterafik kusurunun bulunup bulunmadığının, müterafik kusurun varlığı için, ilgilisinden alınan "sözlü onamın" yeterli olup olmadığının da ayrıca değerlendirilmesi suretiyle yeniden bir karar verilmesi gerektiği sonucuna ulaşıldığından, davanın reddi yolundaki temyize konu kararda hukuki isabet bulunmamaktadır.
@@ -88,6 +98,8 @@ Bu durumda, davacılar yakını hastanın intihar riski tıbbi kayıtlarda sabit
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/1550 E., 2026/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234062700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; davacı tarafından bilirkişi raporuna yapılan itirazlar raporu kusurlandırabilecek nitelikte görülmediğinden, dava dosyasına sunulan bilgi ve belgeler ile Adli Tıp 7.
 
@@ -100,6 +112,8 @@ Bu itibarla; 18/02/2014 tarihli dekompresyon ameliyatının ve 18/11/2014 tarihi
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu .. Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/2002 E., 2026/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1232786700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ...tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumu 7.
 
@@ -117,6 +131,8 @@ Davacı tarafından, sol ayağında meydana gelen lezyon nedeniyle başvurduğu 
 
 ## Danıştay 10. D. 2023/1987 E., 2026/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233486700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararla; Adlî Tıp Kurumu Başkanlığı 7.
 
 …
@@ -130,6 +146,8 @@ davanın açıldığı anlaşılmaktadır.
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/3926 E., 2026/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233820700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -147,6 +165,8 @@ Davanın kabulüne ilişkin ... İdare Mahkemesi kararına yönelik olarak yapı
 
 ## Danıştay 10. D. 2023/2603 E., 2026/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1232867300)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; davacıya uygulanan hatalı ameliyat nedeniyle idarenin hizmet kusurunun bulunduğu gerekçesiyle davanın kabulüne, toplam 1.260.938,36 TL maddi ve 250.000,00 TL manevi tazminatın idareye başvuru tarihi olan 12/06/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idare tarafından davacıya ödenmesine karar verilmiştir.
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; dosyanın incelenmesinden, davacı vekili tarafından gönderilen 12/06/2019 günlü ihtarname ile Urla Devlet Hastanesi'nde 27/06/2018 tarihinde kendisine yapılan cerrahi müdahalede hizmet kusuru bulunduğu iddiasına dayanarak davalı Sağlık Bakanlığı'ndan maddi ve manevi tazminat isteminde bulunduğu, söz konusu başvurunun 12/06/2019 tarihinde davalı idareye elektronik ortamda tebliğ edildiği, bilahare bu başvurunun cevap verilmemek suretiyle reddi üzerine 15/10/2019 tarihinde bakılan davanın açıldığı, bu durumda, 12/06/2019 tarihinde davalı idarenin kayıtlarına giren başvurunun 60 günlük süre içinde cevap verilmemek suretiyle 11/08/2019 tarihinde reddedilmiş sayılması ile anılan tarihten itibaren 60 gün içinde en son 10/10/2019 tarihinde açılması gerekirken, bu süre geçirildikten sonra 15/10/2019 tarihinde süresinde açılmadığı anlaşılan davanın esasının incelenmesinin hukuken mümkün olmadığı gerekçesiyle davacının istinaf başvurusunun reddine, davalı idarenin ve müdahilin istinaf başvurusunun kabulüne, mahkeme kararının kaldırılmasına, davanın süre aşımı nedeniyle reddine karar verilmiştir.
@@ -156,6 +176,8 @@ Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İda
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/877 E., 2026/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233824200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla, dava konusu olayda, uygulanan teşhis ve tedavi işlemlerinin tıp ilmine uygun olduğu ve sağlık çalışanlarına herhangi bir kusur atfedilemeyeceğinin Adli Tıp Kurumu Başkanlığı 8.
 
@@ -169,6 +191,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2022/7651 E., 2026/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219724900)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -181,6 +205,8 @@ Dava dosyasının incelenmesinden; karın ağrısı şikayetiyle gittiği Türka
 
 ## Danıştay 10. D. 2022/4463 E., 2025/7170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219724400)
+
 Öte yandan; davalı idarenin 27/11/2012 tarihinde gerçekleştirilen ameliyat öncesinde, uygulanacak olan anestezi, kendisi ile ilgili tıbbi gerçekler, önerilen tıbbi girişimler, her bir girişimin olası risk ve yararları, önerilen girişimlerin seçenekleri, tedavisiz kalmanın etkisi, tanı, sonuç ve tedavinin gidişatı hakkında bilgilendirme yapılmak suretiyle rızanın alındığına ilişkin aydınlatılmış hasta onam formunun dosyaya (kaybolduğu gerekçesi ve kayıp tutanağı dayanak gösterilerek) sunulamadığı görüldüğünden, tıbbi kayıtlardaki anılan eksikliğin davacılarda, hastanede yapılan tetkik ve tedavinin gerektiği gibi yürütülmediği yönünde şüphe, endişe ve üzüntüye yol açtığı sonucuna varılmakla, davacıların manevi zararının karşılanması için manevi tazminat takdirine gidilmesi ve davacıların duyduğu elem ve ızdırabı giderecek makul bir tutarda manevi tazminata hükmedilmesi gerektiği sonucuna varılmıştır.
 
 …
@@ -189,6 +215,8 @@ Dava dosyasının incelenmesinden; karın ağrısı şikayetiyle gittiği Türka
 
 ## Danıştay 10. D. 2022/6379 E., 2025/7165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222785000)
+
 Dosyanın incelenmesinden; davacılar yakını müteveffa ...'ın soluk borusuna fasulye kaçması sonucu 07/10/2016 tarihinde Tavşanlı Doç.Dr.Mustafa Kalemli Devlet Hastanesi acil servisine götürüldüğü, buradaki görevli doktor tarafından yapılan ilk müdahalesi sonrası herhangi bir sorun gözükmediği gerekçesi ile taburcu belgesine nefes almasında zorluk veya morarma olması halinde hemen acil servise gelinmesi belirtilerek taburcu edildiği, ertesi gün gece yarısı tekrar rahatsızlanması nedeniyle aynı hastaneye götürülmesi üzerine akciğerlerde sorun olduğu, ameliyat edilmesi gerektiği belirtilerek başka hastaneye sevkinin gerekmesi nedeniyle hastane arayışına girildiği ve gece saat 04.40'da sevkine başlandığı, tedavisi devam etmekte iken 11/10/2016 tarihinde vefat ettiği, bunun üzerine davacılar tarafından, yakınlarının ölümünde davalı idarenin hizmet kusuru bulunduğundan bahisle maddi ve manevi tazminat ödenmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
 …
@@ -196,6 +224,8 @@ Dosyanın incelenmesinden; davacılar yakını müteveffa ...'ın soluk borusuna
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının maddi tazminat istemine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2023/2291 E., 2025/7163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221086200)
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesince; kararın maddi tazminata ilişkin kısmının hukuka uygun olduğu, davacılar tarafından ileri sürülen hususlar, kararın maddi tazminata ilişkin kısmının kaldırılmasını gerektirecek nitelikte görülmediğinden, kararın maddi tazminatın reddine ilişkin kısmına yönelik davacıların istinaf başvurusunun reddi gerektiği, kararın manevi tazminata ilişkin kısmı incelendiğinde, davalı idare tarafından, ...'e uygulanan ameliyatların sonuçlarının ve olası komplikasyonlarının tam ve doğru olarak anlatıldığına dair yazılı ve imzalı aydınlatılmış onam alınmadığı sabit olduğundan, olayın oluş şekli ve sonuçları da dikkate alınarak söz konusu eylem nedeniyle hem kendisinin hem de anne ve babasının duyduğu elem ve ızdırabı kısmen de olsa hafifletmeyi amaçlayacak ölçüde, Dairemizin ilke kararları da dikkate alınarak, davacılardan ... için 40.000,00 TL manevi, annesi ... için 10.000,00 TL manevi, babası ... için ayrı ayrı 10.000,00 TL manevi olmak üzere toplam 60.000,00 TL manevi tazminatın davacıların idareye başvurduğu 12/11/2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davacılara ödenmesi, manevi tazminat talebinin fazlaya ilişkin kısmının ise reddine karar verilmesi
@@ -206,6 +236,8 @@ gerektiği sonucuna varıldığı gerekçesiyle davalı idarenin istinaf başvur
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... K:... sayılı temyize konu kararının, manevi tazminata ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 8. D. 2023/132 E., 2025/6882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183396500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; dosya içeriğindeki bilgi ve belgeler incelendiğinde, Şanlıurfa ili, Viranşehir ilçesi,
 
@@ -225,6 +257,8 @@ Dava dosyasının incelenmesinden; Şanlıurfa ili, Viranşehir ilçesi, ... Mah
 
 ## Danıştay 10. D. 2024/6116 E., 2025/6107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212799200)
+
 İlk Derece Mahkemesi kararının özeti: Davanın kabulü yolunda verilen ilk kararın Danıştay Onuncu Dairesinin 12/10/2020 tarih ve E:2019/6321, K:2020/3581 sayılı kararı ile manevi tazminat isteminin kabulüne ilişkin kısmının onanması, maddi tazminat isteminin kabulüne ilişkin kısmı ile hükmedilen manevi tazminata yürütülen yasal faizin başlangıç tarihine ilişkin kısmının bozulması üzerine, ... İdare Mahkemesince bozulan kısım yönünden bozmaya uyularak; dosya kapsamında bulunan bilgi ve belgeler ile olay kapsamında düzenlenen Adli Tıp Kurumu raporları birlikte değerlendirildiğinde, davacılar murisi ...'a ...
 
 …
@@ -238,6 +272,8 @@ TALEP_EDENLERİN_İDDİALARI : Davacılar tarafından, Danıştay Onuncu Dairesi
 
 ## Danıştay 10. D. 2022/6474 E., 2025/5551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209552200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın kabulüne karar verilmiştir.
 
 …
@@ -249,6 +285,8 @@ Davacı vekili tarafından, müvekkilinin karın ağrısı, bulantı ve kusma ş
 Bakılan uyuşmazlıkta, davacıya yönelik hatalı tıbbi müdahalenin gerçekleştiği ve dolayısıyla manevi zararın oluştuğu / ortaya çıktığı yıl göz önünde bulundurulduğunda, davacı adına hükmedilen manevi tazminat miktarının Dairemiz içtihatlarına göre yüksek olması nedeniyle manevi tazminatın amaç ve niteliği de dikkate alınarak olay karşısında duyulan acıyla da orantılı olacak şekilde yeniden ve takdiren belirlenmesi gerektiğinden temyize konu Bölge İdare Mahkemesi kararının manevi tazminata ilişkin kısmının bozulması gerektiği kanaatinde olmam nedeniyle, kararın belirtilen kısmının da onanması yolundaki çoğunluk kararına katılmıyorum.
 
 ## Danıştay 10. D. 2022/3634 E., 2025/5547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218204500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının 04/10/2019 tarihinde fıtık ameliyatına alındığı, ameliyatın ardından enfeksiyon gelişmesi ve orşiektomi yapılarak sol testisinin alınmasına ilişkin hadisenin Adli Tıp Kurumu raporunda bu tür ameliyatlardan sonra meydana gelebilecek komplikasyon olarak değerlendirildiği, bunun dışında davacıya uygulanan tıbbi müdahalelerde hizmet kusuru bulunduğu ve gelişen hadisenin kusura bağlı olarak meydana geldiği ortaya konulamadığından tazminat talebinin reddi gerektiği, gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -262,6 +300,8 @@ Dava konusu olayda, davalı idarenin hizmet kusurunun bulunduğu açıkça ortay
 
 ## Danıştay 10. D. 2022/1583 E., 2025/5546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217981900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden, davacıya dava konusu olayla ilgili olarak uygulanan tedavi işlemlerinde idarenin hizmet kusurunun bulunduğuna yönelik bir tespit bulunmadığı, başka bir deyişle kusur ile zarar arasında illiyet bağı bulunmadığından meydana geldiği ileri sürülen zarardan idarenin sorumlu tutulmasına hukuken olanak bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -274,6 +314,8 @@ Bu durumda, dava konusu olayda davacıların, tıbbi kayıtların eksik tutulmas
 
 ## Danıştay 10. D. 2022/5590 E., 2025/5545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211688600)
+
 Dosyanın incelenmesinden, davacılardan anne ...'un 25/07/2017 tarihinde Gazi Yaşargil Eğitim ve Araştırma Hastanesine başvurduğu, saat 21:00’de NST’ye bağlandığı, çekilen USG’de baş geliş, amniyon mayi yeterli olduğu, 26/07/2017 tarihinde çekilen USG’de baş geliş, amniyon mayi yeterli olduğu, saat 11:00’de "..." isimli ilacın enjekte edildiği, 27/07/2017 tarihinde ... konsültasyon cevabında doğum planlanması önerildiği, 28/07/2018 tarihinde 19:00’da Propess uygulandığı, 29/07/2018 tarihinde Propess tedavisi sonlandırılarak sezaryen operasyonuna alındığı, küçüğün 30/07/2018 tarihinde 9/10 APGAR’lı olarak doğduğu, muayenesinde hipotonik olduğu, anne yanına verildiği, anne yanında satürasyonun yükselmemesi ve inleme şikayetleri ile yenidoğan yoğun bakım ünitesine alındığı, entübe edildiği, "ampisilin" ve "gentamisin" tedavisine başlandığı, "konjenital pnömoni" ön tanısı ile takip edildiği, 31/07/2017 tarihinde yapılan transfontanel USG’de özellik saptanmadığı, kan ve gaita kültürlerinde patojen üremediği, 04/08/2018 tarihinde extübe edilerek NCPAP’a alındığı 07/08/2018 tarihinde hood O2’ye geçildiği, 10/08/2018 tarihinde oksijen ihtiyacı olmadığı, 15/08/2018 tarihinde önerilerde
 bulunularak ve 6 (altı) ay sonra poliklinik kontrolüne çağrılarak taburcu edildiği, sonrasında Diyarbakır Çocuk Hastalıkları Hastanesince düzenlenen ...tarih ve ... sayılı "Çocuklar İçin Özel Gereksinim Raporu (ÇÖZGER)"nda çocuğun engel durumunun serebral palsi hastalığından kaynaklı olup sinir sistemi alanı bakımından özel koşul gereksiniminin olduğu hususunun belirtildiği, davacılar tarafından, 30/07/2017 tarihinde Diyarbakır Gazi Yaşargil Eğitim ve Araştırma Hastanesinde doğan ...'un, doğum sırasında ve sonrasında uygulanan yanlış tıbbi müdaheleler neticesinde engelli hale gelmesinde davalı idarenin hizmet kusurunun bulunduğundan bahisle uğranıldığı ileri sürülen zararlara karşılık maddi ve manevi tazminatın davanın açıldığı tarihten itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -282,6 +324,8 @@ bulunularak ve 6 (altı) ay sonra poliklinik kontrolüne çağrılarak taburcu e
 2\. ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2023/5702 E., 2025/5496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230757700)
 
 İlk Derece Mahkemesi kararının özeti : ...
 
@@ -298,6 +342,8 @@ Hava Harp Okulu öğrencisi olan davacının geçirdiği ameliyat sonrasında ü
 DAVALI İDARENİN TEMYİZ İSTEMİNİN KISMEN KABULÜ ile temyize konu kararın maddi tazminatın kabulüne ilişkin kısmının, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 2/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 10. D. 2022/3626 E., 2025/5004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210842900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 

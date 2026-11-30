@@ -36,6 +36,8 @@ Bu nedenle; sayın çoğunluğun, takibe dayanak 09/03/2016 tanzim, 19/09/2018 �
 
 ## Ankara BAM 22. HD 2024/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083889400)
+
 Davalı davaya cevap vermediği gibi yargılamaya da katılmamıştır.
 
 …
@@ -49,6 +51,8 @@ Alacağın ödenmesi ancak tasfiye sonunda masa mevcudunun sıra cetveline uygun
 
 ## İstanbul BAM 14. HD 2024/756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030059300)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk derece mahkemesi, ihtiyati hacze itirazı değerlendirdiği 27.02.2024 tarihli ek kararıyla; "... itiraz eden tarafın ileri sürdüğü iddialar yargılama gerektiren konular olup ancak açılacak menfi tespit davasında değerlendirilebileceği, mahkememizce yapılan tetkikte, senet yönünden herhangi bir senedi geçersiz kılacak bir duruma da rastlanılmadığı, imza itirazı,muvazaa ödeme olgusunun vs durumunun ispata matuf konular olup, bu aşamada bunun ispatını sağlayacak mahiyette delilin de bulunmadığı anlaşılmakla itirazın reddine dair karar verilmiştir...
 
 …
@@ -61,6 +65,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. ve İİK'nın 
 
 ## İstanbul BAM 16. HD 2024/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999223600)
+
 İNCELEME Dairemizce İstanbul Asliye Ticaret Mahkemesi 14.ATM'nin 2009/419, 2011/519 Karar sayılı ilamı incelendiğinde; asıl davada davacının ... AŞ, davalıların ....ltd şti, ... olduğu; birleşen dosyada davacının ... AŞ, davalıların ... mirasçılar olduğu (...), dava konusunun itirazın iiptali istemine ilişkin olduğu, mahkemece asıl ve birleşen davadada itirazların kısmen iptaline, takibin150.000TL ipotek limiti ile sınırlı olmak üzere devamına, fazla istemin reddine, %40 icra inkar tazminatına hükmedilmesine" karar verilmiş olup kararın takibin tüm feriler dahil 150.000TL yi geçemeyeceği, takip tarihi itibarı ile 81.570,97USD 13.695TL ve sözleşmenin feshi ile muaccel hale gelmiş 1.396.428,88USD kira alacağı bulunduğu bilirkişi raporu ile anlaşıldığından açılan davanın kısmen kabulüne" şeklinde gerekçelendirildiği, asıl dava tarihinn 05.06.2009, birleşen dava tarihinin 20.05.2010 olduğu görülmüştür.
 İlk derece mahkemesinin kararı Yargıtay 11.HD'nin 2021/7582 Esas, 2023/2289 Karar sayılı 13.04.2023 tarihli ilamı ile; davalı ...'a usulüne uygun tebligat yapılmadığı gerekçesi ile adı geçen davalı yönünden bozulduğu, davalı ... ...Şti yönünden ise temyiz isteminin süreden reddine karar verildiği, bu davanın ise 11.05.2012'de açıldığı anlaşışmıştır. Menfi tespit istemine konu finansal kiralama sözleşmesi noterde düzenleme şeklinde hazırlanmış olup asıl borçluya atfen davacı şirketin adı ve altında şirket temsilcisi olarak ... ismi olduğu, davacı asilin isminin ise sözleşmede müteselsil kefil olarak yer aldığı, Ticaret Sicil kayıtlarına göre ...ve ...'ın şirketi münferiden temsile yetkili oldukları görülmektedir …
 
@@ -69,6 +75,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. ve İİK'nın 
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacılar vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009509000)
 
 İNCELEME İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasının incelenmesinde; davalı alacaklı ... A.Ş.nin davacı/borçlular .... Şti., ... ve ... aleyhine 02.12.2015 tarihinde kambiyo senetlerine mahsus yolla, 6 adet bonaya dayalı olarak, 96.018.00 TL. asıl alacak, 5.612.24 TL işlemiş faiz ve 421,71 TL. komisyon olmak üzere toplam 102.051, 95 TL. alacağın takip tarihinden itibaren asıl alacağa işleyecek yıllık %50 faizi ile birlikte tahsilini talep ettiği, ödeme emrinin borçlulara tebliği ile takibin kesinleştiği görülmektedir. İstanbul 10. Asliye Ticaret Mahkemesinin 2016/33 E. Sayılı dosyasının incelenmesinde davalının, davacılar aleyhine, Ankara ... Noterliğinin 25.09.2014 tarih ve ... yevmiye nolu evrakı üzerinden tanzim edilen 04.06.2015 tarih ve ... nolu Finansal kiralama Sözleşmesi ile kiralanan malların iadesini talep ve dava ettiği, 22.03.2017 tarih ve 2017/400 K. Sayılı kararı ile malların iadesine karar verildiği, 26.5.2016 tarihli ara kararı ile iade edilen mallar üzerinde tasarruf yetkisi verildiği ve kararın 6.6.2107 tarihinde kesinleştiği görülmektedir.
 Mali müşavir bilirkişi ...’dan alınan 02.08.2018 tarihli bilirkişi raporu ile davacı tarafın ticari defter ve belgelerin ibraz etmediği için incelemediği, bankalardan temin edilen ve davalı vekilince sunulan ödeme dekontları itibariyle davacılar tarafından davalıya 355.700.36 TL. ödeme yapıldığı tespit edilmiştir.Muhasebe ve finans uzmanı ...’ndan alınan 20.09.2018 tarihli bilirkişi raporu ile; davacı ile davalı arasında Ankara .... Noterliğinin 25.09.2014 tarih ve ... yevmiye nolu evrakı üzerinden 04.06.2015 tarih ve ... nolu Finansal kiralama Sözleşmesi akdedildiği, kira bedelini ödenmesi üzerine davalının Beşiktaş ...
@@ -79,6 +87,8 @@ Noterliğinin 10.11.2015 tarih ve ... yevmiye nolu evrak üzerinden keşide etti
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davalarda; taraf vekillerinin istinaf talebinin KISMEN KABULÜNE,2-İstanbul 1. Asliye Ticaret Mahkemesi'nin 11/03/2020 tarih, 2019/362 Esas - 2020/166 Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988383000)
 
 Davalı vekili cevap dilekçesinde özetle; davalı bankanın Gebze Şubesi ile dava dışı borçlu ONDO Tekstil Gıda Turz Kuyumculuk Oto İnş San ve Tic Ltd.
 
@@ -96,6 +106,8 @@ talebin reddine dair verilen karar hukuka aykırı olduğundan istinaf incelemes
 Taşınmaz maliki üçüncü kişiye 4721 sayılı Kanun'un 887 nci maddesine göre ihbar yapılmamışsa takip yapılması da mümkün değildir. 4721 sayılı Kanun'un 887 nci maddesine göre "İpotekli taşınmazın maliki borçtan şahsen sorumlu değilse, alacaklının ödeme isteminin ona karşı etkili olması, bu istemin hem borçluya, hem kendisine karşı yapılmış olmasına bağlıdır." Madde metnindeki "ödeme istemi" terimi ile neyin kastedildiğini kanunun gerekçesinden çıkarmak mümkündür. "887 nci maddeyle rehinli taşınmaz maliki borçtan şahsen sorumlu değilse, alacaklının ödeme ihbarlarının borçlu ile birlikte ona da yapılması zorunlu kılınmaktadır. Aksi takdirde ihbara bağlanacak alacağın muacceliyeti sonucu gerçekleşmeyecektir." Şu hâlde "ödeme istemi" teriminden anlaşılması gereken muacceliyet ihbarıdır (Müjgan Tunç Yücel, Banka Alacaklarının İpoteğin Paraya Çevrilmesi Yoluyla Takibi, İstanbul 2010, s.299-300).
 
 ## Ankara BAM 31. HD 2024/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998694100)
 
 Sonuç olarak davacı ...ile dava dışı Ortak Girişim arasında imzalanan eser sözleşmesi kapsamında yüklenicinin 4 nolu hak edişten dolayı iş sahibi nezdinde alacağının doğmadığı, temlik eden yüklenicinin alacağının doğmamış olması nedeniyle temlik alan davalının temliknameye istinaden iş sahibi ... alacağını talep edemeyeceği, takip tarihi itibariyle temliknameden kaynaklanan alacağın muaccel olmadığı, bu nedenle davacı ...'nin Ankara 7. İcra Müdürlüğünün 2018/10344 Esas sayılı dosyasındaki takibe konu 500.000,00 TL asıl alacak ve 106.191,78 TL gecikme zammı toplamı olan 606.191,78 TL miktarla icra dosyasından ve ayrıca takibe konu Gemlik 2. Noterliğinin 27/09/2017 tarihli temlik sözleşmesinden dolayı davacının davalıya borçlu olmadığı kanaatine varılmakla davacının davasının kısmen kabulüne borçlu olmadığına karar verilen miktarın üzerinde kalan alacak yönünden davacının dava açmasından hukuki yarar bulunmadığından HMK 114 ve 115 maddeleri gereğince davanın usulden reddine karar verilmiştir.
 
@@ -118,6 +130,8 @@ Mahkememizce Davacı Şirketin Uyuşmazlık Konusu Döneme ilişkin Ticari Defte
 
 ## Ankara BAM 25. HD 2023/2001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942168300)
+
 Mahkemece, davanın reddine karar verilmiştir.
 
 Davacı vekili istinaf başvuru dilekçesinde özetle; müvekkili bankanın dava dışı borçluya herhangi bir borcu bulunmadığını, bankalar tarafından rehine ilişkin hakların bildirilmesinin akabinde istihkak prosedürünün işletilmesi gerektiğini, bu işlemler tamamlanmadan haciz yazısı gönderilemeyeceğini, bankanın alacağı bulunup bulunmadığının netleştirilmesi gerektiğini, müvekkili bankanın riskleri bulunması nedeniyle riskler kapsamında rehin hakkına istinaden mahsup işlemi yapıldığını ve yapılmaya devam edilmesi gerektiğini, ayrıca İİK gereğince haciz ihbarnamesi prosedürü işletilmeden adeta işletilmiş gibi bedelin talep edilmesinin mümkün olmadığını, hükme esas alınan bilirkişi raporunun hukuka aykırı olduğunu, müvekkilinin ne davalıya ne de dava dışı borçluya herhangi bir borcu bulunmadığını, davanın kabulü gerektiğini ileri sürmüştür.
@@ -128,6 +142,8 @@ Dosyada bulunan kanıt ve belgelere, kararın dayandığı yasal gerekçelere, d
 
 ## İstanbul BAM 16. HD 2023/1831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974680300)
+
 İNCELEME İstanbul .... İcra Dairesi'nin ... Esas sayılı dosyasında; ... tarafından ... aleyhine icra takibi başlatıldığı, 13.216,00 TL fatura bedeli, 5.106,45 TL işlemiş faiz olmak üzere toplam 18.322,45 TL alacağın fazlaya ilişkin hakları saklı kalmak ve tahsilde tekerrür olmamak kaydıyla takip tarihinden itibaren fiili ödeme tarihine kadar asıl alacağa işleyecek yıllık %21,25 ticari temerrüt faizi ile tahsili talep edilmiştir.SMM- SPK KGK bağımsız denetçi bilirkişi raporunda özetle; "..Taraflar arasında maaş sözleşmesi akdedilmiştir. ...@... mail adresinden ... Bey merhaba, Faturayı maaşlar yattıktan sonra aşağıdaki şekilde kesebilirsiniz. yine aynı hesaptan ... hn. Merhaba faturalar tarafıma ulaştı maillerinin gönderildiği, Davaya konu faturanın davacı defterlerinde yer almadığı, Rapor içerisinde de detaylandırıldığı üzere; Taraflar arasında "Maaş Ödeme Sözleşmesi" başlıklı 10.08.2015 tarihli sözleşme akdedildiği, bu sözleşme ile davalı kurumda çalışan 34 kişiye ait maaş ödemelerinin davacı ... aracılığı ile yapılması hususunda anlaşmaya varıldığı, Söz konusu sözleşmenin 13.
 Maddesinde KDV Dahil fatura bedelinin 13.216.-TL olarak belirtildiği, sözleşme üzerinde her iki tarafa ait kaşe ve imza yer aldığı, Davalı yanca keşide edilen faturanın davacı banka tarafından 08.09.2015 tarihinde teslim alındığı, fatura içeriği hakkında dahi davacı bankanın yönlendirmesi ile mutabık kalınarak davaya konu edilen faturanın oluşturulduğu, Davacı banka kayıtlarında takip tarihi olan 23.12.2019 tarihinde davalı şirketçe dava konusu edilen faturanın işlenmemiş olduğu, Davalı şirket hesaplarında takip tarihi olan 23.12.2019 tarihinde 13.216.-TL davacı bankadan alacaklı olduğu, Davacı bankanın 16.12.2019 tarihinde davalı vekili tarafından gönderilen e-mail ile temerrüde düşürüldüğü, takip tarihine kadar geçen süre için 13.216.-TL anapara için 46,90.-TL faiz talep edebileceği " yönünde görüş bildirilmiştir. 01.07.2021 tarihli bilirkişi ek raporunda özetle; Taraflar arasında "Maaş Ödeme Sözleşmesi" başlıklı 10.08.2015 tarihli sözleşme akdedildiği, bu sözleşme ile davalı kurumda çalışan 34 kişiye ait maaş ödemelerinin davacı ... aracılığı ile yapılması hususunda anlaşmaya varıldığı, sözleşmenin 13.
 Maddesinde KDV Dahil fatura bedelinin 13.216.-TL olarak belirtildiği, sözleşme üzerinde her iki tarafa ait kaşe ve imza yer aldığı, 13.1. maddesinde ise aynı tarihte davalının alacağının muaccel hale geldiği, Davalı yanca keşide edilen faturanın davacı banka tarafından 08.09.2015 tarihinde teslim alındığı, fatura içeriği hakkında dahi davacı bankanın yönlendirmesi ile mutabık kalınarak davaya konu edilen faturanın oluşturulduğu, 16.12.2019 tarihli email içeriğinde temerrüde düşürüldüğünü, Davacı banka kayıtlarında takip tarihi olan 23.12.2019 tarihinde davalı şirketçe dava konusu edilen faturanın işlenmemiş olduğu, Davalı şirket hesaplarında takip tarihi olan 23.12.2019 tarihinde 13.216.-TL asıl alacak olmak üzere davacı bankadan alacaklı olduğu, Sayın Mahkemenin de uygun görmesi halinde söz konusu alacak için 5.177,37.-TL faiz talep edebileceği yönünde görüş bildirmiştir.
@@ -137,6 +153,8 @@ Maddesinde KDV Dahil fatura bedelinin 13.216.-TL olarak belirtildiği, sözleşm
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/1825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974071400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı 30 adet bonoda aval konumunda ise de söz konusu muacceliyet sözleşmesinin tarafı olmadığı, sözleşmenin sonuçlarına katlanmasının kendisinden beklenemeyeceği, takip tarihi itibariyle muacceliyet şartı gerçekleşmediği, belirtilerek; davacının davasının kısmen kabulüne, 18/12/2018 - 18/08/2020 vade tarihleri arasındaki toplamda 113.500,00-TL senet yönünden borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine, bono bedelleri üzerinden % 20 kötü niyet tazminatının davalıdan tahsiline, karar verilmiştir.
 
@@ -155,6 +173,8 @@ Davalının istinaf başvurusunun KABULÜ ile İzmir 7.Asliye Ticaret Mahkemesin
 
 ## İstanbul BAM 12. HD 2023/1262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926694200)
+
 EK KARAR: Mahkemece; 21/06/2023 tarihli ek karar ile; İİK.265. maddesine göre, borçlu kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebileceği, somut olayda, ihtiyati haciz kararına itiraz eden, ihtiyati haciz kararına esas bakımından itiraz etmiş olup, talep konusu bono yönünden alacağın muaccel olması ve rehinle temin edilmemiş olması şartlarının gerçekleştiği, itiraz eden tarafça ileri sürülen, itiraz eden şirketin ihtiyati haciz talep eden ... ile ticari ilişkisi bulunmadığı ve senet üzerinde yer alan imzanın senedin imzalandığı tarihteki itiraz eden şirket yetkilisi olan kişiye ait olmadığı iddialarının ancak açılabilecek menfi tespit davasında değerlendirilebileceği dikkate alınarak ihtiyati haciz kararına itirazın reddine karar verilmiştir.
 
 …
@@ -162,6 +182,8 @@ EK KARAR: Mahkemece; 21/06/2023 tarihli ek karar ile; İİK.265. maddesine göre
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden ... A.Ş vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2023/1245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978375700)
 
 Davacı vekili; müvekkilinin Dubai menşeili ... grubuna dahil olduğunu, yabancı sermaye ile çimento fabrikası yatırımı gerçekleştirdiğini, 21/05/2009 tarihinde de... Üretim tesisinin inşasına ön hazırlık oluşturması için sahada hafriyat, tesviye ve düzleştirme işlerini yerine getirmesi için davalı ile sözleşme yaptığını, davalının bu sözleşmeden kaynaklanan 233.776,77 TL alacağı olduğundan bahisle müvekkili aleyhine Ankara 30.
 
@@ -178,6 +200,8 @@ Mahkemece yapılan yargılama sonucu 06/02/2017 tarih ve 2014/1114 Esas-2017/62 
 Yukarıda eser sözleşmelerinde teslim ve muacceliyete ilişkin açıklamalar yapılmış olup, bu açıklamalar ve sözleşme hükümleri kapsamında taraf beyan ve delilleri birlikte değerlendirilerek takip tarihi itibariyle takibe konu alacağın muaccel hale gelip gelmediği, takipten önce iş sahibinin temerrüde düşürülüp düşürülmediği hususları incelenip değerlendirilerek sonucuna göre karar verilmesi gerekirken, teslim ve muacceliyet şartı sözleşme ve genel hükümler çerçevesinde incelenip değerlendirilmeksizin yazılı şekilde hüküm kurulması doğru olmamıştır.
 
 ## İstanbul BAM 13. HD 2023/1107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914079200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 18/01/2019 tarih ve 2015/409 Esas - 2019/25 Karar sayılı kararı ile; " ...26.06.2009 tarihinde düzenlenen bono o tarihte açılan 150.000 TL.lık taksitli krediyi kapsamaktadır. Söz konusu kredi vadesi olan 26.06.2010 tarihinde tasfiye edilmiş,Davacının davalı Banka ile ticari ilişkisinin 26.02.2011 tarihinde ipoteğin fekki tarihinde sona erdiği, bu tarihten sonra açılan kredilerle ilgisinin olmadığı, dolayısıyla senedin düzenlenme gerekçesi olan borç ortadan kalkmıştır.
 

@@ -60,6 +60,8 @@ Davalı vekili; istirdat talebinin bir yıllık hak düşürücü süre içinde 
 
 ## Yargıtay HGK 2025/70 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131817700)
+
 Diğer taraftan 2004 sayılı Kanun'un 127. maddesinde taşınmaz satışlarında satış ilanının bir örneğinin borçluya tebliği zorunludur. Hukuk Genel Kurulunun 06.04.2016 tarihli ve 2014/12-1752 Esas, 2016/478 Karar ile 03.11.2020 tarihli ve 2017/12-326 Esas, 2020/824 Karar sayılı kararlarında da vurgulandığı üzere satış ilanının borçluya tebliğ edilmesindeki amaç borçlunun da satışa ilişkin hazırlıklar yapabilmesi ve imkân bulduğu ölçüde satışa katılımı arttırarak daha rekabetçi bir ortam yaratılmasına, dolayısıyla ihalenin daha yüksek bir bedelle yapılmasına ve daha çok borçtan kurtulmasına fırsat oluşturulmasıdır.
 
 …
@@ -67,6 +69,8 @@ Diğer taraftan 2004 sayılı Kanun'un 127. maddesinde taşınmaz satışlarınd
 İzah edilen nedenlerle, direnme kararının onanması gerekirken bozulmasına dair Sayın Çoğunluğun kararına muhalifim.
 
 ## Yargıtay HGK 2023/457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920493800)
 
 Davacı vekili, tarafların ortak murisi adına kayıtlı bulunan taşınmaz üzerindeki 21.08.2009 tescil tarihli ve 600.000,00 TL bedelli ipotek borcunun murisin ölümünden sonra müvekkili tarafından ödenerek ipoteğin kaldırıldığını, davalının miras hissesi oranında tereke borcundan sorumluluğunun bulunmasına rağmen başlatılan icra takibine haksız olarak itiraz ettiğini ileri sürerek davalının itirazının iptali ile takibin devamına, davalı aleyhine icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -84,6 +88,8 @@ Tüm bu nedenlerle Bölge Adliye Mahkemesinin direnme kararının onanması gere
 
 ## Yargıtay HGK 2022/1610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876697800)
+
 Davacı vekili; davalının kullandığı kredinin teminatı olarak üzerinde ipotek tesis edilen taşınmazın kredi borcunun ödenip ipoteğin kaldırılması şartı ile satın alındığını ancak davalının kötü niyetli olarak bu borcu ödememesi üzerine dava dışı alacaklı bankanın başlattığı ipoteğin paraya çevrilmesi yoluyla takipte müvekkilinin ipotek borcunu ödemek zorunda kaldığını, bu suretle ödenen 94.483TL tutarındaki bedelin davalıdan tahsili yönünde başlatılan icra takibine haksız şekilde itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -97,6 +103,8 @@ Dolayısıyla ipotekli taşınmazın devredilmesi durumunda, taşınmazı devred
 
 ## Yargıtay HGK 2022/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759678600)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin dava dışı üçüncü kişi ...’nun geçirmiş olduğu trafik kazasındaki kusursuz sorumluluğu nedeniyle, ...'ye, "Harici Sulh, İbra, Feragat ve Alacak, Dava ve Dava Haklarının Temliki Sözleşmesi" ile 10.000TL ödeme yaptığını, ...’nun bu sözleşme ve ödemeden önce müvekkili şirket aleyhine, Antalya 2. Asliye Hukuk Mahkemesinin 1999/983 E. sayılı dosyasında ve bu dosya ile birleşen Antalya Asliye 4.
 
 …
@@ -109,6 +117,8 @@ Hukuk Genel Kurulunda yapılan görüşmeler sırasında; davanın tazminat öde
 ile bozulması gerektiği yönünde görüş ileri sürülmüş ise de; bu görüş yukarıda açıklanan nedenlerle Kurul çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2021/738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685291600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 29.09.2009 tarihinden iş sözleşmesini haklı nedenlerle feshettiği 03.05.2011 tarihine kadar davalıya ait taş ocağında vagon direkçi ve dinamit ateşçisi olarak üç öğün yemek ve işçi koğuşundan yararlanmak suretiyle aylık net 1.970TL ücretle hafta tatili ve yıllık izin kullandırılmaksızın haftanın 7 günü 08.00-19.00 saatleri arasında çalıştığını ileri sürerek kıdem tazminatı, yıllık izin, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsilini talep etmiştir.
 
@@ -126,6 +136,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının açıkl
 
 ## Yargıtay HGK 2021/643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688736600)
+
 4\.
 
 …
@@ -137,6 +149,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının açıkl
 Somut olaya gelince iflas erteleme talebinin 20.07.2016 tarihinden önce yapıldığı, tüm dosya kapsamından borca batıklığı devam eden davacı şirketlerin iyileştirme projesi kapsamında borçtan kurtulmalarının mümkün olmadığının anlaşıldığı, şirketin iflasına karar verilmesinde bir isabetsizlik bulunmamasına göre istinaf başvurusunun reddi gerekirken gerekçesi değiştirilmek sureti ile esas hakkında karar verilmesi doğru görülmemiş, bu nedenle ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi’nin 2017/830 sayılı kararının bozulması ve ilk derece mahkemesinin usul ve yasaya uygun kararının onanması gerekmiştir,…” gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2019/1373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579506600)
 
 Mahkemece; davaya konu borcun davalı zamanaşımına uğradığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -158,6 +172,8 @@ SONUÇ : Davalı Sosyal Güvenlik Kurumu Başkanlığı vekilinin temyiz itirazl
 
 ## Yargıtay HGK 2019/1054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570946800)
+
 Davalı, diğer hissedarlarla birlikte takip miktarından müteselsilen sorumlu olan davacının, iş bu davayı açmakta hukuki yararının bulunmadığını savunarak, davanın reddini dilemiştir.
 
 Mahkemece, “davalı avukatın, toplam sekiz kişi hakkında 2.800.000,00 TL üzerinden müteselsilen tahsil talepli icra takibi başlatması üzerine, davacının, takibe itiraz etmemekle, bu tutar üzerinden müteselsil sorumluluğu kesinleştiği halde, fazlaya ilişkin haklarını saklı tutmaksızın borcun 1/8 tutarı olan 350.000,00 TL üzerinden borçlu olmadığının tespiti istemiyle dava açtığı, bu durumda davacının, dava etmediği ve fazlaya ilişkin talep hakkını saklı tutmadığı için icra takibinden arta kalan (2.800.000,00-350.000,00 TL) 2.450.000,00 TL daha ilave borcu bulunduğundan, 350.000,00 TL nedeniyle borçlu olmadığı tespit edilse bile bu miktarın, itiraz etmediği alacak kesimini karşılamadığı gerekçesiyle davacının dava açmakta hukuki yararının bulunmadığı” belirtilerek, davanın hukuki yarar yokluğu nedeniyle reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
@@ -178,6 +194,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2019/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510532700)
+
 Davacı vekili (asıl ve birleşen davada); davalı şirkete ait seralara kaynak ve tül çekme işlerini alan davalı ...’in yanında çalışan müvekkilinin 06.09.1997 tarihinde tül takmak için çıktığı seranın çatısında bulunan yaklaşık 4 metre uzunluktaki profil boruyu aşağı atmak üzere kaldırdığında, borunun seranın üzerinden geçen yüksek gerilim hattına temas etmesi sonucu sera içine düşerek ağır yaralandığını ve %10.2 oranında malul kaldığını, meydana gelen iş kazası nedeniyle maddi olarak zor duruma düştüğünü, manevi olarak yıprandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000TL maddi ve 5.000TL manevi tazminatın kaza tarihinden itibaren işleyecek faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili, yapılan işin müvekkilinin hissedarı bulunduğu.... Tarım Tohumculuk A.Ş’ye ait olduğunu, bu nedenle husumet yönünden davanın reddi gerektiğini, şirket yönünden ise işin taşeron olan diğer davalı ...’e verildiğini, aralarında istisna sözleşmesi olup, davacının ...'in işçisi olduğunu, Antalya 2.
@@ -192,6 +210,8 @@ Bilindiği üzere zamanaşımı, en basit anlatımla, yasanın öngördüğü be
 
 ## Yargıtay HGK 2019/128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499010300)
+
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -203,6 +223,8 @@ Birçok Yargıtay kararında vurgulandığı üzere, alacaklının alacak hakkı
 SONUÇ: Davalı ... vekili ile davalı Akdeniz Temizlik ve İlaçlama Hiz. Org. Tur. İnş. Bilg ve Dan. Tic. Ltd. Şti. vekilinin temyiz itirazlarının ayrı ayrı reddi ile kararın yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2018/1994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476457300)
 
 Davalı vekili, sözleşmenin varlığının doğru olduğunu, davacının kurduğu sistemin ayıplı çıktığını, uyarılara rağmen ayıbın giderilmediğini, müvekkilinin başka bir program kullanmak zorunda kaldığını, davacı programıyla tamamen farklı bulunduğunu, davacının edimlerini yerine getirmediğini, talep hakkının bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -226,6 +248,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2016/478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233697600)
+
 Satış ilanının borçluya tebliğ edilmesindeki amaçlardan biri, borçlunun da satışa ilişkin hazırlıklar yapabilmesi ve imkân bulduğu ölçüde satışa katılımı arttırarak daha rekabetçi bir ortam yaratılmasına, dolayısıyla ihalenin daha yüksek bir bedelle yapılmasına ve daha çok borçtan kurtulmasına fırsat yaratılmasıdır. Dosya içindeki bilgi ve belgelerden borçlunun satış tarihinden haberdar olduğu anlaşılmakta ise de yukarıda açıklanan gayeye ulaşılabilmesi bakımından bu bilgilenmenin, sözü edilen hazırlıkları yapmaya yetecek bir süre önce gerçekleşmesi şarttır.
 
 …
@@ -233,6 +257,8 @@ Satış ilanının borçluya tebliğ edilmesindeki amaçlardan biri, borçlunun 
 SONUÇ: Şikâyetçi vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115868800)
 
 Davalı vekili, davacı tarafın sigortalısının tüm zararlarının karşılandığını belirterek davanın reddini savunmuştur.
 
@@ -251,6 +277,8 @@ Bu durumda, yukarıda açıklandığı üzere müteselsil borçlulardan birisini
 SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle ONANMASINA …
 
 ## Yargıtay HGK 2011/555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77239800)
 
 Davacı/alacaklı/ yüklenici vekili; müvekkilinin 15.10.2010 tarihli fatura nedeniyle davalı iş sahibinden 5.003.20 TL alacaklı olduğunu; davalının bu miktarın 2.500,00 TL sini ödeyip, 2.503.20 TL’sini ise ödemediğini, bunun üzerine davalı aleyhine icra takibine giriştiklerini, ödeme emrinin tebliği üzerine 18.05.2010 tarihinde 2.500,00 TL ödeme yaptığını, 3.20 TL sını ise ödemediğini, buna karşın icra masrafı ve vekalet ücretinden kurtulmak için takibin tamamına itiraz ettiğini, yapılacak ödemelerin öncelikle alacağın ferilerin düşülmesi gerektiğini, ifadeyle takibe vaki itirazın iptaline, takibin avans faizi uygulanmak suretiyle devamına, takipten sonra yapılan ödemenin icra müdürlüğünce yapılacak hesapta nazara alınmasına ve davalı aleyhine %40 icra inkar tazminatına, karar verilmesini istemiştir.
 

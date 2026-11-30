@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/2096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186048000)
+
 Turizm unvanlı şirkete 15.01.2019 tarihli kira sözleşmesi ile aylık 35.000-TL bedel ile kiralandığı, bu nedenle davacı tarafça sözleşmeden kaynaklanan 20.390,40-USD cezai şart ile 1.430,13-USD işlemiş faizin tahsili istemiyle ilamsız takip başlatıldığı anlaşılmaktadır. Taraflarca imzalanan sözleşme altında ... adı altında ...'nin adı ve imzası bulunmakta olup, sözleşmenin sağ üst köşesinde ise davacı ...'ın ticaret unvanı ve iletişim bilgileri yer almaktadır. Davacı tarafça sunulan sözleşmeye göre sözleşmeyi imzalayan ..., davacı firmada emlak danışmanı olarak görev yapmaktadır. Aksinin kabulü ve bu kişinin vekaletsiz iş gören olarak kabulü halinde de, davacının bu sözleşmeye dayalı olarak icra takibi başlatması, söz konusu işleme onay verdiği anlamına gelmektedir. Davalının husumete ilişkin istinaf nedeni yerinde görülmemiştir.Sözleşme 19.03.2018 tarihinde 90 gün süreli olarak düzenlenmiş olup, 3/d maddesinde, davalı mal sahibinin sözleşme süresince ve sona ermesinden sonra 1 yıl içerisinde davacıyı devre dışı bırakarak onun bulduğu kişi ve kuruluşlar ile davacının onayı olmadan kiralama yapması, cezai şarta bağlanmıştır.
 Somut olayda da davacı devre dışı bırakılarak 15.01.2019 tarihinde kira sözleşmesi akdedilmiş olup, sözleşme imza tarihinden sonra yürürlüğe girmiş olan TTH Yönetmeliğin sözleşmelerin süresine ilişkin 15/3-e bendi hükmünün uygulanması halinde dahi her durumda süre itibariyle cezai şart koşulu gerçekleşmiştir. Bu nedenle somut uyuşmazlık bakımından Taşınmaz Ticareti Hakkında Yönetmeliğin süreye ilişkin hükmünün sonuca etkisi bulunmamaktadır. Sözleşmede taşınmazın kira bedeli aylık 12.000-USD olarak belirlenmiş, cezai şart miktarı ise maksimum kira bedelinin %12'si+KDV (17.280-USD+KDV) olarak kararlaştırılmış olup, toplam 20.390,40-USD'ye karşılık gelmektedir. Tellalın sözleşmeye aykırı bir şekilde devre dışı bırakılarak taşınmazın kiralanması nedeniyle, sözleşmede kararlaştırılan hizmet bedeline ilaveten cezai şart tutarının da talep edilmesi mümkündür.
 
@@ -36,6 +38,8 @@ Taraf vekillerinin istinaf başvurusunun kabulüne; İstanbul 4. Asliye Ticaret 
 
 ## İstanbul BAM 17. HD 2025/1716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187484700)
+
 Davalı vekili cevap dilekçesinde özetle; Somut olayda isimleri dava dilekçesinde bildirilen gemilere 67.694,22 ton moloz elleçleme ve yükleme işi yapıldığı ve bunun ücreti ödenmediği iddia edildiğinden gemiye yükleme ve elleçleme yönünden TITK.nun 1142 vd. maddelerinde özel hükümler ile düzenlenmiş bulunduğundan görev itirazında bulunulduğunu, taraflar arasında herhangi bir sözleşmenin mevcut olmadığını, dava dilekçesine de bu yönde bir sözleşme eklenmediğini, müvekkili şirketin davacı şirkete karşı herhangi bir haksız fiil söz konusu olmadığını, bu durumda davanın hukuki sebebinin haksız zenginleşme olduğu ve davanın zamanaşımına uğradığı, müvekkil şirketin kendisine tebliğ edilen dava konusu faturayı Bakırköy 44.
 
 …
@@ -47,6 +51,8 @@ Bu nedenle Mahkemece, davalının icra takibine konu hizmet bedelini döviz cins
 Bakırköy 3. Asliye Ticaret Mahkemesinin 2020/603 Esas, 2021/1081 Karar sayılı ve 18/11/2021 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182914600)
 
 …
 
@@ -63,6 +69,8 @@ Davacı ve davalı vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 mad
 
 ## İstanbul BAM 12. HD 2025/1513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172310600)
+
 Dava, ticari satım sözleşmesi kapsamında teslim edilmeyen ürün bedelinin tahsili için davalı aleyhine başlatılmış icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -76,6 +84,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 15. Asliye Ticaret 
 
 ## İstanbul BAM 15. HD 2025/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185065100)
+
 Asıl dava, taraflar arasındaki eser sözleşmesi uyarınca davacı yüklenici tarafından düzenlenen fatura alacağına ilişkin başlatılan icra takibine davalı iş sahibi tarafından yapılan itirazın iptali, birleşen dava ise; aynı eser sözleşmesinden kaynaklanan ayıp ve eksiz iş sebebiyle davacı iş sahibi tarafından açılan menfi tespit istemine ilişkin olup, mahkemece asıl davanın kabulüne, birleşen davanın reddine dair verilen karara karşı birleşen dosya davacısı vekili tarafından istinaf talebinde bulunulmuştur.Asıl dosyada davacı yüklenici vekili; davalı şirkete ofis dolabı, masa imalatı ve tamirat işleri hizmeti verdiğini, bu hizmet nedeniyle davalı şirkete Seri A, Sıra No ..., 21.08.2019 tarihli 102.400,40 TL bedelli fatura tanzim edildiğini, faturanın davalı şirkete gönderildiğini, davalı şirket tarafından faturadan kaynaklanan borcun 92.639,99 TL'si ödendiğini, bakiye 9.760,41-TL'nin ise ödenmediğini, bakiye kalan 9.760,41 TL’lik borç nedeniyle 03.06.2021 tarihinde davalı şirket aleyhine İstanbul 2. İcra Dairesi’nin ...
 E. sayılı dosyasıyla icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini belirterek; itirazının iptali ile davalının %20’den aşağı olmamak üzere icra inkar tazminatı ödemeye mahkum edilmesini talep ve dava etmiştir. Asıl dosyada davalı iş sahibi vekili; davalı şirket tarafından, davalının hizmeti karşılığı 92.639,99-TL ödendiğini, ödenen ilgili miktarın davacı tarafın 15/07/2019'da belirtmiş olduğu "KDV Dahil 92.488 TL" den dahi yüksek tutar olduğunu, daha sonrasında ilgili firma tarafından belirttiği tekliflere taraflarından onay verilmediğini, ilgili firmadan mobilyalar alınmışsa da; kendilerinden faturanın düzeltilmesinin istendiğini, mobilyaların alındığı dönemde mobilyalardaki teşvik gereği KDV'nin %8 olması gerekirken, davacı tarafça %18 lik bir KDV yükletildiğini, belirterek; davanın reddini talep etmiştir. Birleşen İstanbul 12.
 
@@ -84,6 +94,8 @@ E. sayılı dosyasıyla icra takibi başlatıldığını, davalının takibe hak
 süpürgelikler dışında somut başka bir iş belirtmediği de gözetildiğinde; eksik iş bulunmadığının anlaşıldığı, 28/11/2024 tarihli bilirkişi raporunda süpürgeliklerin yapımında yüklenicinin ayıplı işinin bulunmadığı, nem ve rutubet sebebiyle süpürgeliklerin şiştiğinin tespit edildiği, davalı birleşen davacı, nem ve rutubet ölçümü yapılmadan belirtilen tespite itiraz etmiş ise de, keşif esnasında gösterilen kopan süpürgeliklerin bulunduğu odanın çamaşır odası olduğu, çamaşır yıkanan, kurutulan ve ütülenen bir odada nem ve rutubetin artmasının doğal olduğu ve bilirkişi tarafından yapılan tespitin yerinde olduğu, asıl davada; fatura içeriğinin BA-BS formları ve mutabakat metni ile uyumlu olması gözetilerek; davalı birleşen davacının takipte itirazının yerinde olmadığı, alacağın likit olduğu, birleşen dava yönünden yapılan incelemede ise; yüklenicinin yaptığı işlerde ayıp ve eksik iş bulunmadığı, menfi tespit davasında uygulanan bir tedbir kararı bulunmadığı için İİK md. 72/4 uyarınca tazminata hükmedilmediği, gerekçesi ile; Asıl dava yönünden: davanın kabulüne; İstanbul 2. İcra Müdürlüğü’nün ... Esas sayılı takip dosyasında davalı birleşen davacı borçlunun yaptığı itirazın iptaline …
 
 ## İstanbul BAM 43. HD 2025/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182598900)
 
 Davalı vekili cevap dilekçesinde özetle; taraflara arasındaki dava konusu sözleşmeye göre müvekkilinin bir sene içerisinde davalıya davacıya toplam 1.100.000,00-TL ödemesi gerektiğini, bayilik sözleşmesinin asıl tarihinin 17/03/2008 olduğunu, davacının belirttiği 17/03/2009 tarihinin daha sonra davacı tarafından elle yazıldığını, davacının özel evrakta değişiklik yaptığını, taraflar arasındaki hukuki ilişkinin 3 yıl 6 ay sürdüğünü, sözleşme fesih tarihinin 30/09/2011 olduğunu, aynı tarihte davacının ödemekten kaçındığı alacakları için İstanbul 7. İcra Dairesinin...
 
@@ -101,6 +113,8 @@ Davacı ... davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi u
 
 ## İstanbul BAM 15. HD 2025/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183554400)
+
 Maddesinde tekliflerinin %18 KDV dahil değildir ibaresi açıkça yer almakta olduğunu, sözleşmenin gerek dosyada sunulu davalı tarafından keşide edilen ihtarname metin içeriği, gerek ise davalı tarafından sunulan cevap dilekçesi içeriğinde davalı davalı tarafından kabul edilmiş olduğu tartışmasız olduğu, teklif KDV dahil olmadığı açık olduğunu iş bedelinin 283.139,46 TL olduğunu belirterek asıl davanın kabulüne karar verilmesi gerektiğini belirterek, mahkeme kararının kaldırılarak asıl dava yönünden davanın kabulüne karar verilmesini, karşı davanın reddine karar verilmesini talep etmiştir. Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 Davacı-karşı davalı yüklenici, davalı-karşı davacı iş sahibidir.Davada davacı, davacının davalıya yaptığı 04.09.2014 tarihli teklif davalı tarafından kabul edilerek taraflar arasında davalıya ait otel binasının mekanik tesisat, yangın tesisatı ile kazan ve doğalgaz tesisi yapımı için eser sözleşme ilişkisi kurulduğunu, iş bedeli KDV hariç 246.208,23 TL olduğu, eser sözleşmesi teklif- icap ve kabul şeklinde kurulduğunu, iş bedeli olarak Kağıthane ilçesinde yapılan ve inşaası tamamlanmak üzere olan binada bir daire verilecek, daire 220.000,00 TL kabul edileceğini, daire bedeli düşüldükten sonra kalan kısmın %20 kısmı peşin, bakiye %40 kısmı 60 günlük çekle ve kalanı da iş betiminde nakit olarak ödeneceği kararlaştırıldığını, davalı tarafından devir edilecek daire 400.000,00 TL bedelle başkasına satıldığını, belirlenen hiçbir iş bedeli ödenmediğini, toplam iş bedeli olan 468.996,00 TL iki adet fatura kesilerek davalıya ihtarname ile gönderildiğini, davalı cevbi ihtarnamesinde fazla fatura kesildiğinden itiraz ettiğini, alacak için icra takibi başlattıklarını takibe itiraz üzerine durması sebebiyle itirazın iptali ile %20 icra inkar tazminatının tahsili talep etmiştir.
 
@@ -111,6 +125,8 @@ A)1- Davalı-karşı davacı vekilinin istinaf talebinin REDDİNE,2-Davacı-kar�
 …
 
 ## İstanbul BAM 15. HD 2025/1319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183508800)
 
 Noterliğinin ... yevmiye nolu ihtarı ile davalıya ihtar çekildiğini, 25 günde anahtar tesliminin yapılması üzerinde sözlü anlaşma yapmış olmalarına rağmen ve üzerinden 8 aylık bir süre geçmiş olmasına rağmen işlerinin bitmediğini, yapılmış olan işlerin de ayıplı olduğu, iş yerinin kapalı olmasından dolayı yüksek miktarda ticari kaybının olduğunu, 730.000,00 TL ödeme yapılmış olmasına rağmen işin tamamlanamadığını; müvekkilin iş yerinin uzun süre kapalı olmasından dolayı ticari hayatı bozulmuş ve alacaklıları tarafından müvekkil icraya verildiğini, davalı, müvekkil ile yapmış olduğu anlaşmaya aykırı davranmış müvekkilin iş yerinin uzun bir süre kapanmasına sebebiyet verdiğini, müvekkilin kendisine yapmış olduğu ödeme karşılığı vermesi gereken hizmeti anlaşılan sürede vermemiş, yapmış olduğu işleri ise hatalı ve ayıplı yaptığını, müvekkil tarafından daha sonra söz konusu hatalı ve eksik yapılan işleri dava dışı 3 kişilere yaptırıldığını, müvekkilce 730.000 TL ödeme yapılıp, davalı yanca 596.120 TL'lik iş yapılmasından dolayı davalı yana karşı icra takibi başlatıklarını, davalı yanca söz konusu icra takibine itiraz edildiğini, müvekkil yapılacak tadilat ve dekorasyon işleri için
 davalı yana 730.000,00 TL ödeme yapıldığı, ancak davalı yanca 596.120,00 TL'lik fatura kesildiğini, fazla ödenen bedelin tahsili gerektiğini, davalının kestiği faturalar ile yapılan işin uyuşmadığını mahkemece kabulüne karar verilmesi hatalı olduğunu, davada yalnızca eksik ifa için dava hakkımızı kullanmış, ayıplı ifa için dava hakkımızı saklı tutmuş olsak da yerel mahkemece ısrarla ayıplı ifa yönünden tespitler yapıldığını ve yalnızca ayıplı ifanın bildirim süresinde ihbar edilip edilmediği hususu üzerinde durulduğunu, kabul anlamına gelmemekle birlikte şayet eksik ifanın yanında ayıplı ifa sebebiyle de huzurdaki davayı ikame etmiş olsa idik; burada da eser sözleşmelerinde ihbara gerek olmaksızın zamanaşımı süresi içerisinde seçimlik hakkımızı kullanabileceklerini, Yargıtay ilamları ile de sabit olduğunu, TBK'nın 474.
@@ -125,6 +141,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 4. Asliye Ticaret
 
 ## İstanbul BAM 15. HD 2025/1289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183463500)
+
 Dava; taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan icra takibine vaki itirazın iptali talebine ilişkin olup, mahkemece davanın reddine dair verilen karara karşı taraf vekillerince istinaf başvurusunda bulunulmuştur.Davacı vekili, taraflar arasında 05/03/2018 tarihinde imzalanan alt yüklenici sözleşmesi gereğince müvekkilinin davalının yapımını yüklendiği ... Öğrenci Yurdu'nun kaba inşaat işini yapmayı üstlendiğini, sözleşmenin 4. maddesinde, iş bedeli ödemelerinin yapılacağı tarihlerin ve miktarlarının açıkça belirtildiğini, davalının ödemesi gereken toplam iş bedelinin 18.500.000,00TL olarak kararlaştırıldığını, ancak davalının bugüne kadar 50 parça şeklinde ve "... Öğrenci Yurdu C/H mahsuben" açıklaması ile 8.568.000,00TL ödeme yaptığını, bakiye 9.932.000,00TL'nin ödenmediğini, bunun üzerine müvekkili tarafından davalı hakkında İstanbul 29.İcra Müdürlüğü'nün ...Esas sayılı dosyasından takip yapıldığını, ancak davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek itirazın iptaline, takibin devamına ve icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -132,6 +150,8 @@ Dava; taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan iş bedel
 el yazılarıyla tevsik ettikleri 10.12.2018 tarihli belgelere göre işçilere toplam 717.470,00 TL elden ödeme yapıldığının görüldüğü ,Dosya kapsamında bulunan whatsupp yazışmalarına göre de, davalı şirket yetkilisinin davacıya karşılıklı olarak oturup aralarındaki alacak verecek meselesini çözmeyi teklif ettiği, bunun her iki taraf içinde iyi olacağını belirttiği ,Tüm bu delillerin incelenmesinde davacı tarafından işçilere 714.470.,00 TL tutarında elden ödeme yapılması ticari teamüllere ve hayatın olağan akışına uygun görülmediği, gabin iddiası için delil oluşturma çabası olarak değerlendirildiği, whatsupp yazışması içeriğinden davacının içinde bulunduğu durumun davalı tarafından bilindiği ve bu durumdan yararlanılmak suretiyle faydanıldığı sonucunun çıkarılamayacağı, davacı yanın alacağı için zaten dava açmış olmasına rağmen, yargılama sırasında sulh sözleşmesini imzaladığı, dosya kapsamında davalı yanın davacının müzayaka halinden faydalandığını ispatlar yönde bir delil bulunmadığı, salt işçi eylemlerinin basına yansıması davalının kötü niyetinin ispatlanması yönünden delil olarak kabul edilemeyeceği, sulh protokolünün geçerli olduğu anlaşıldığından kanıtlanamayan davanın reddine …
 
 ## İstanbul BAM 15. HD 2025/1286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183465200)
 
 A.Ş ile yapılması hususunda anlaşmaya varıldığını belirterek, asıl davanın reddine karar verilmesini istemiş; karşı davasında ise, davacının edimlerini yerine getirmemesi işi yarım, eksik ve ayıplı ifa etmesi nedeniyle dava dışı firma ile işin tamamlanması, eksik ve ayıpların giderilmesi için bu firmaya 2.140.210,88-TL ödeme yapıldığını, davacı ile yapılan anlaşması gereğince 2.773.000,00 TL'ye yaptırılacak işin, davacının ayıplı imalatı ve işi süresinde bitirememesi nedeniyle diğer firmaya 2.140.210,88-TL ödeme yapması ve davacıya da 1.391.790,72-TL ödemiş olması nedeniyle toplamda 3.532.001,60-TL'ye mal edilen ve yine işlerin süresinde yapılmaması nedeniyle davalının müşterilerine geç teslim yapmak zorunda kalmasından dolayı uğradığı zarar saklı kalmak kaydıyla, 759.001,60-TL'nin ticari faizi ile birlikte davacı- karşı davalıdan tahsiline karar verilmesini talep ve dava etmiştir.Mahkemece; asıl davanın eser sözleşmesinden kaynaklı cari hesap alacağına ilişkin itirazın iptali davası, karşı davanın ise eksik iş nedeniyle 3.şahısa ödenen fazla bedelin tahsili davası olduğu, tarafların tanıklarının beyanları, mahallinde yapılan keşif ve keşif sonucu alınan bilirkişi raporuna göre,
 asıl dava yönünden, davacı- karşı davalının yaptığı iş ve iş sahibi davalı tarafından yapılan ödemeler dikkate alındığında, bakiye hakediş alacağının 233.582,38 TL+KDV olduğu; karşı dava yönünden ise bilirkişi raporu ile sözleşmede işin süresi 300 gün olarak belirlenmiş olup, yer tesliminin gecikmeli olarak 17/06/2011 tarihinde yapıldığı, işin bitim tarihinin 17/04/2012 tarihi olması gerektiği, sözleşmenin 49. maddesinde fesih halinin düzenlendiği, iş bedelinin anahtar teslim 2.350.001,97 TL (KDV hariç) olarak kararlaştırıldığı, taraflar arasındaki uyuşmazlığın Nisan 2012 tarihinde başladığı, uyuşmazlığın giderilemediği, hakem sıfatı ile sorunu çözmek üzere ...'nun devreye girerek yapılan uzlaşma görüşmeleri sonucunda ... ile davalı ...

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750718700)
+
 Davalı tarafından cevap dilekçesi sunulmadığı anlaşılmıştır.
 
 …
@@ -43,6 +45,8 @@ Somut olayda; davacı vekili, davacı şirketin kantin ve büfe işletmeciliği 
 
 ## İstanbul BAM 12. HD 2021/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683158600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; ...'ya aynı gün hem haciz ihbarnamesi hem de temlik sözleşmesinin tebliğ edildiği, ancak ... firmasının açtığı icra takibinde gönderilen birinci haciz ihbarnamesi 07.09.2016 tarihli ihtiyati haciz kararına dayanmakta olup, söz konusu ihtiyati haciz kararı ile tevdi mahalline bırakılan alacak üzerine haciz konulması nedeniyle devrinin mümkün olmadığı, dolayısıyla 08.09.2016 tarihinde yapılan temlik sözleşmesi ile söz konusu alacağın davacıya temlik edilmesinin mümkün olmadığı, paranın tevdi mahalline bırakılması ile davalı ...'ın taraf sıfatı ortadan kalktığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ Kesinleşen haciz işlemi doğrultusunda tevdi mahallindeki para icra dairesinin
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2020/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581522700)
 
 İNCELEME VE GEREKÇE Dava, davacıların ortak olduğu şirketin davalıların yönetici oldukları dönemde haksız eylemleri neticesi zarara uğratılması sebebiyle tazminat istemine dayalı olarak açılmıştır. Yani, TTK'nın 553-561. maddeleri arasında düzenlenen yönetim kurulu üyelerinin ve yöneticilerinin sorumluluğu kapsamında açılan tazminat davasıdır. İstinaf incelemesi HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. TTK'nın 553. maddesine göre, yönetim kurulu üyeleri ve yöneticilerin kanun ve esas sözleşmeden doğan yükümlülüklerine aykırı olarak kusurlu fiil ve işlemleri sonucunda şirketin doğrudan uğradığı zarar sebebiyle şirkete, pay sahiplerine ve alacaklılara karşı zarardan sorumludurlar. Dava dilekçesindeki anlatımdan davalı banka yöneticilerinin bir dönem şirket yönetim kurulunda bulunduğunun iddia edildiği anlaşılmakla davacıların bankaya karşı açmış oldukları davada aktif dava ehliyetini haiz olup olmadıklarının ilk derece mahkemesince denetlenmediği görülmektedir. Zira davalı banka cevap dilekçesinde husumet itirazında bulunmuştur.
 Her ne kadar ilk derece mahkemesince, davalıların ibra edildikleri gerekçesiyle sorumlu olmadıklarına karar verilmiş ise de davalılar hakkında verilen ibra kararının ilgili zarar kaleminin tüm açıklığı ile genel kurulda tartışılması halinde gerçek anlamda borçtan kurtulma olarak değerlendirilebileceği, oysa ki gerekçeli kararda davalılar hakkındaki ibra kararının verildiği genel kurul tutanaklarının içeriğine ilişkin herhangi bir değerlendirme bulunmadığı sadece sözkonusu genel kurul kararlarına tarih belirtilerek atıfta bulunulduğu anlaşılmakla bahsi geçen ibra kararları içerik itibariyle denetlenerek dava dilekçesinde ileri sürülen zarar kalemlerinin de genel kurulda ne şekilde tartışıldığı ilk derece mahkemesince tespit edilmemiştir.

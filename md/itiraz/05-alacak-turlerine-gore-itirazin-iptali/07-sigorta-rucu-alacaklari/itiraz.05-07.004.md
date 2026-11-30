@@ -225,6 +225,8 @@ Davacı .. . Anonim Şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 
 
 ## Kayseri BAM 6. HD 2026/820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203720400)
+
 Davalı vekilinin cevap dilekçesinden özetle; davacı olayı tamamen çarpırtarak gerçekle ilgili olmayan beyanlarda bulunduğunu, olayla ilgili ayrıntılı görüntü kayıtları bulunmakta ve bunlar savcılık soruşturmasında incelenerekincelenerek kusur raporu düzenlendiğini, bu raporda diğer şahsın asli kusurlu olduğu ortaya çıktığını, ... olay günü mahalle arasında gittiğinin farkında olarak normal bir şekilde seyrederken şahsın gecenin karanlığında koyu renkli bir giysi ile yolun ortasında trafik güvenliğini tehlikeye düşürecek şekilde durmasından dolayı olay meydana geldiğini, hiç bir şekilde olay yerinde hızla kaçmak vs. bir durum söz konusu dahi olmadığını, zira ortada güvenlik kamera görüntüleri olduğunu, yine aynı şekilde kazanın olduğu yer taşıt yolunun üzeri olması, asfaltın kenarlarında yaya kaldırımları bulunmasına rağmen şahsın yolun orta şeridinde beklemesi ...'nin kusurlu olduğunun açık bir göstergesi olduğunu, davacı araç sürücüsünün çarpmayı fark etmemesinin mümkün olmadığına yönelik beyanı tamamen niyet okumadan ibaret olduğunu, davacı vekilinin ortada yüzlerce güvenlik kamerasının bulunduğu bir yerde sorgulamalar sonucu failin yakalandığı iddiası da doğru olmadığını,
 emniyet tarafından mobese kayıtları incelenerek araç sürücüsüne ulaşıldığını, açıklanan nedenlerle haksız ve hukuki dayanaktan yoksun davanın reddi ile yargılama gideri ve vekalet ücretinin de karşı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
 

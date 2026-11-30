@@ -34,6 +34,8 @@ Davaya Antalya 3. Asliye Ticaret Mahkemesince bakılması gerektiği halde davan
 
 ## İzmir BAM 17. HD 2024/1484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076933000)
+
 Davacı vekili sunmuş olduğu dava dilekçesi ile davacı ile davalı arasında davaya konu senedin düzenlenmesine esas teşkil edecek herhangi bir ticari veya hukuki ilişki bulunmadığını, takip ve davaya konu senetten dolayı davacının davalıya bir borcunun bulunmadığını, davalı tarafın takibe konu yapılan senedin hangi hukuki ilişkiye istinaden düzenlendiğini ispatlamak zorunda olduğundan bahisle davaya konu senet ve icra takibinden dolayı davacının davalıya borçlu olmadığının tespitine ve yine davalının takibinde kötüniyetli olduğundan takibe konu tutarın %20'sinden aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili ise sunmuş olduğu cevap dilekçesi ile takip ve davaya konu senetteki imzanın davacı borçlu tarafından inkar edilmediği, davaya konu bononun ödeme vaadi niteliğinde bir kambiyo senedi olup, bağımsız borç ikrarını içerdiği, bu nedenle davalının davaya konu senedin temelinde yatan asıl borç ilişkisinin varlığını ve mahiyetini ispat etmek zorunluluğunun bulunmadığı, takibe konu bononun kambiyo senedi vasfında olduğundan illetten mücerret olup bu nedenle bonodan dolayı borçlu bulunmadığı yönündeki iddianın davacı tarafça yazılı delillerle ispatlanması gerektiğinden bahisle açılan davanın reddine, davacı borçlunun %20 oranında kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
@@ -51,9 +53,13 @@ Hukuk Dairesi'nin 2017/2865 esas 2019/1307 karar sayılı kararları da bu yönd
 
 ## Kayseri BAM 1. HD 2024/1384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068853100)
+
 Tüm dosya kapsamı birlikte değerlendirildiğinde; Davacılar tarafından İzmir 8. İcra Müdürlüğünün... E. Sayılı icra takip dosyasından gönderilen haciz ihbarnameleri nedeniyle borçlu olmadığının tespiti istemiyle iş bu dava açılmış olup, davacılara haciz ihbarnamelerinin gönderildiği icra dosyasının incelenmesinde takibin kambiyo senedine dayalı yapılmış kambiyo takibi olduğu yukarıda belirtilen ilamlarda belirtildiği üzere davaya bakmakta görevli mahkemenin Asliye Ticaret Mahkemesi olduğu anlaşılmakla, görevin kamu düzeninden olması, yargılamanın her aşamasında resen gözetilmesi gerektiği hususu dikkate alınarak mahkememizce görevsizlik kararı vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur. " gerekçesiyle Ticaret Mahkemesinin görevli olduğuna ilişkin karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2024/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071294600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda, üç yıllık zamanaşımı süresinin dolduğu anlaşılmakla davaya bakma görevinin tarafların tacir olmaması ve dava konusu edilen bononun zamanaşımına uğraması nedeniyle İstanbul Anadolu Asliye Hukuk Mahkemeleri olduğundan mahkememizin görevsizliğine, ..." karar verilmiştir.
 
@@ -66,6 +72,8 @@ Davalı tarafça zamanaşımına ilişkin bir takım itirazlar ileri sürülmü�
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-3 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/1332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050026200)
 
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; "İstanbul 22.
 
@@ -80,6 +88,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istina
 
 ## Adana BAM 4. HD 2024/1309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066757800)
+
 Davacı vekili dava dilekçesinde özetle; Davacı müvekkili dava konusu kaçak kullanımın iddia edildiği resturant-kır bahçesini 26/06/2023 tarihinde, ....Noterliği'nin ... Yevmiye Numaralı kira sözleşmesiyle dava dışı kiracı ...'dan alt kiracı sıfatıyla kiraladığını, dava konusu kaçak elektrik tespit tutanağına konu olan taşınmazda elektrik aboneliği bulunmakta olup taşınmaz sahibi ... adına ... tesisat numarasıyla, ... müşteri numarası,... sözleşme hesap numarasıyla kayıtlı olduğunu, gerek davacı müvekkili, gerekse de dava dışı ...; taşınmaz sahibi ... isimli şahıstan abonelik sözleşmesini devralmadığı gibi söz konusu elektriği olduğu gibi kullanmaya devam ettiğini, müvekkili kaçak elektrik tespit tutanağına konu ... Mah. ...
 
 …
@@ -88,9 +98,13 @@ Davacı vekili dava dilekçesinde özetle; Davacı müvekkili dava konusu kaçak
 
 ## Sakarya BAM 5. HD 2024/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064562800)
+
 Gebze 6.Asliye Hukuk Mahkemesinin 02/01/2021 tarih 2020/146 E 2021/231K sayılı kararı ile; Dava, İİK 89/3. maddesine dayalı menfi tespit isteminden ibarettir. Eldeki dava ticari dava değildir. Dava, İİK'nın 89. maddesine dayalı menfi tespit davasıdır. Davacı ile davalı arasında doğrudan bir ticari ilişki bulunmamaktadır. Tarafların tacir olması da davayı ticari kılmamaktadır. Uyuşmazlık takip hukukundan kaynaklanmakta olup görevli mahkeme asliye hukuk mahkemesidir. Yukarıda izah olunan ticari davalardan hiç bir kategoriye de girmediği, davanın ticari dava olmadığı da değerlendirilmiştir. Saptanan ve hukuksal durum bu olunca TTK'nın 4 ve 5. maddeleri kapsamında "ticari dava" olarak nitelendirilemeyeceği ve davaya bakmanın asliye hukuk mahkemelerinin görevi kapsamında olduğu anlaşılmakla Mahkememizin karşı görevsizliğine dair, açılan davada HMK'nın 114/1-c maddesinde düzenlenen göreve ilişkin dava şartı noksanlığı bulunduğundan, HMK'nın 115/2. maddesi gereğince davanın usulden reddine'' karar verilmekle; Gebze Asliye Ticaret Mahkemesinin 2022/972 esasına kaydı yapılarak yargılamaya devam edilmiştir.
 
 ## İstanbul BAM 8. HD 2024/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048202100)
 
 K A R A R Görülmekte olan dava; İİK'nın 89/3.maddesi kapsamında borçlu olmadığının tespiti istemine ilişkin menfi tespit davası olup, ilk derece mahkemesince; 1/Mahkememizin görevli olmaması nedeniyle, HMK'nun 114/.1.(c).b,115. maddeleri gereğince davanın dava şartı yokluğundan reddine, mahkememizin görevsizliğine, 2/01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli Bakırköy Asliye Hukuk Mahkemesi'ne gönderilmesini talep etmelerinin gerektiğine, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğine karar verilmiş, davalı ... vekili tarafından; davaya bakma hususunda görevli mahkemenin Asliye Ticaret Mahkemesi olduğu, ilk derece mahkemesinin Asliye Hukuk mahkemesi'nin görevli olduğu yönündeki belirlemesinde isabet bulunmadığı, kararın kaldırılması gerektiği belirtilerek, yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur.
 Dava, İİK'nın 89. maddesi kapsamında menfi tespit davasıdır. Dava dilekçesi içeriğine göre icra takibinde, davacıya İİK'nın 89. maddesine dayalı ihbarnameler gönderilmiş, 3.haciz ihbarnamesini müteakip davacı tarafından; borcunun bulunmadığı iddiasıyla eldeki dava açılmış olup, davacı ile takip alacaklısı ve takip borçlusu arasında doğrudan bir ticari ilişki bulunmamaktadır. Bu anlamda uyuşmazlık ticari bir uyuşmazlık değil takip hukukundan kaynaklanmakta olup, İİK'nın 89.maddesindeki haciz ihbarnamesi üzerine açılan menfi tespit davalarında görevli mahkeme genel mahkeme olan Asliye Hukuk Mahkemesidir. Ayrıca temel ilişkinin ticari nitelikte bulunmasının veya borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının görevin belirlenmesinde, bir etkisi bulunmamaktadır (-bkz..Yargıtay 19. Hukuk Dairesi'nin 12.04.2016 gün 2016/3568 E., 2016/6425 K. sayılı 26/02/2016 tarih ve 2015/15365 E., 2016/3253 K. Sayılı kararı-) Hal böyle olunca da, ilk derece mahkemesinin görevsizlik kararı isabetli olup, karara karşı davalı vekilinin istinaf başvurusu yerinde değildir.
@@ -99,6 +113,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca; 1/Usul ve yasaya uygun olan ve bilgi
 
 ## İstanbul BAM 19. HD 2024/1235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034793300)
+
 GEREKÇE: Dava, İİK.'nun 72.maddesine dayalı olarak açılan menfi tespit davasıdır. Taraflar arasındaki uyuşmazlık, davacının kullandığı krediden kaynaklı borcunun bulunup bulunmadığı, takibe konu edilen alacağın zamanaşımına uğrayıp uğramadığı, mahkemenin açılmamış sayılmasına yönelik kurulan hükmün yerinde olup olmadığı hususundadır. İlk derece mahkemesince, icra dosyası, sözleşme, ihtarname dosya arasına alınarak bilirkişi incelemesi yaptırıldığı görülmüştür. İlk derece mahkemesince " ... davacı vekilinin vekillikten çekilme dilekçesi mahkememizce davacı asile yeni duruşma günü de bildirir şekilde usulüne uygun tebliğ edilmesine rağmen, dosyaya yeni bir vekil tarafından vekaletname sunulmadığı ve mahkememizde yapılan açık duruşmasında 08/12/2022 tarihli duruşmaya davacı asilin ve tarafların katılmaması nedeni ile dosyanın işlemden kaldırılmasına karar verilmiş ve aradan üç ayı aşkın bir zaman geçmiş olmasına rağmen yenilenmeyip takipsiz bırakılmış olması..." gerekçeleriyle davanın açılmamış sayılmasına karar verildiği görülmüştür. Görev hususu kamu düzenine ilişkin olup taraflarca ileri sürülmese dahi yargılamanın her aşamasında resen ele alınır.
 Açılan dava, icra dosyası sebebiyle borçlu olmadığının tespiti amacıyla açılan menfi tespit davasıdır. Tüketici kredi sözleşmesinden kaynaklı uyuşmazlıklarda Tüketici Mahkemesi görevlidir. 5411 sayılı yasanın 142. Maddesindeki düzenleme " fon, fon bankaları ve faaliyet izni kaldırılan bankaların iflas ve tasfiye idareleri tarafından açılacak hukuk davalarına Asliye Ticaret Mahkemesi tarafından bakılır. O yerde birden fazla Asliye Ticaret Mahkemesi bulunması halinde de 1. ve 2. Numaralı Asliye Ticaret Mahkemelerinde görüleceği " yönündedir. Burada dikkat edilmesi gereken kanun metnine göre tüketici tarafından açılan değil fon tarafından açılacak davalar yönünden Asliye Ticaret Mahkemesinin görevli olduğu kabul edilmiştir. Açılan davanın menfi tespit davası olması ve fona karşı açılması nedeniyle taraflar arasındaki uyuşmazlık bu haliyle Tüketici Kanunu kapsamında değerlendirilmesi gerekir. Yargıtay 13. Hukuk Dairesinin 2007/9209 Esas, 2007/14577 Karar sayılı ilamı da bu yöndedir.. Bu nedenle mahkemenin Tüketici Mahkemesine görevsizlik kararı vermesi gerekirken işin esasına girmesi yerinde görülmemiştir.
 Bu nedenle davacının istinaf başvurusu incelenmeksizin mahkemece verilen kararın kaldırılmasına ve belirtilen hususlar çerçevesinde yeniden yargılama yapmak üzere dosyanın mahkemesine iadesine karar vermek gerekmiştir. Açıklanan tüm bu nedenlerle aşağıdaki şekilde hüküm tesisi usul ve yasalara uygun görülmüştür.
@@ -106,6 +122,8 @@ Bu nedenle davacının istinaf başvurusu incelenmeksizin mahkemece verilen kara
 HÜKÜM: Yukarıda açıklanan nedenlerle;Davacının istinaf başvurusu incelenmeksizin;İstanbul 10. Asliye Ticaret Mahkemesinin 2021/122 Esas 2023/380 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2024/1230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048515400)
 
 Davacı vekili dava dilekçesi ile; Müvekkilinin çiftçilik işiyle uğraştığını, 2018 yılından önce tarım arazisinde kullanılmak üzere zirai ilaç ve gübreyi davalı kooperatiften karşıladığını, davalı kooperatiften alınan mal ve emtia bedellerini vadesinde ödememesi üzerine ... İcra Dairesi'ne ait ... Esas sayılı dosyasından müvekkili hakkında icra takibi başlatıldığını, davalı kooperatif borcun 155.725,46.TL olduğu yönünde borç bildiriminde bulunması üzerine davalı kooperatif yetkilileri ile görüşen müvekkilinin 2018 yılından sonra kooperatiften herhangi bir mal almadığını ve mevcut borcunun 7166 sayılı yasa uyarınca icra dosyasından yapılandırdığını ve yapılandırma taksitlerini vadesinde ödediğini beyan ettiğini bu sebeple müvekkilinin borçlu bulunmadığının tespitini talep etmiştir.
 
@@ -121,6 +139,8 @@ Somut olayda, davacının çiftçi, davalının kooperatif olduğu, uyuşmazlı�
 
 ## Adana BAM 9. HD 2024/1227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050354400)
+
 Davacı vekili dava dilekçesi ile;
 Müvekkili şirket ile davalı arasında anlaşma yapıldığını, davalı şirketin anlaşma konusu malları müvekkili şirkete teslim etmesi gerektiğini, müvekkilinin davalıya mal karşılığı olarak ... numaralı 200.000,00.TL bedelli, ... numaralı 200.000,00.TL bedelli, ... numaralı 150.000,00.TL bedelli ve ... numaralı 200.000,00.TL bedelli 4 adet avans çeki verdiğini, anlaşma konusu malların müvekkiline teslim edilmediğini, çeklerden 02/10/2023 tarihli çekin tahsil edildiğini ve müvekkili yönünden geri dönüşü olmayan zararların meydana geldiğini, anlaşmayla ilgili olarak tüm vecibelerin müvekkili şirketçe yerine getirildiğini ancak davalı tarafın edimlerini yerine getirmediğini, davalı şirkette yetkili olarak çekleri teslim ettikleri kişilere taraflarınca hiç bir şekilde ulaşılamadığını, müvekkillerinin mağdur olduğunu ve zarara uğradığını belirterek, davalarının kabulü ile borçlu olmadıklarının tespitine, söz konusu çeklerin icra takibine konulmasını önlemek amacıyla teminatlı veya teminatsız olarak icra takibine konulmaması ve ödenmemesi yönünde ihtiyati tedbir kararı koyularak ödenmemesini ve bu konuda ilgili bankaya müzekkere yazılmasını, akabinde dava konusu çekin iptalini ve yargılama
 giderleri ile vekalet ücretinin davalı üzerinde bırakılmasını talep etmiştir.
@@ -131,9 +151,13 @@ Somut olayda, tarafların tacir olduğu, uyuşmazlığın kambiyo senedinden kay
 
 ## İstanbul BAM 43. HD 2024/1214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060228600)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava menfi tespit istemine ilişkindir. Davanın görüldüğü İstanbul 39. Asliye Hukuk Mahkemesince, Mahkemelerinin görevsizliğine, görevli mahkemenin Asliye Ticaret Mahkemeleri olduğuna dair 02/11/2023 tarihli karar davanın taraflarına en son 05/01/2024 tarihinde tebliğ edilmiş, ilk derece mahkemesince kararın doğru bir şekilde 20/01/2024 tarihinden kesinleştiği şerh edilmiştir. 6100 HMK 20. md. gereği kesinleşme tarihinden itibaren iki haftalık yasal süre olan 05/02/2024 tarihinden sonra davacı vekilince 07/02/2024 tarihinde dosyanın görevli mahkemeye gönderilmesine karar verilmiş, İstanbul 18. Asliye Ticaret Mahkemesince de süresinde gönderme talebi bulunmadığından dosyanın Asliye Hukuk Mahkemesine iadesine karar verilmiştir.Asliye Ticaret Mahkemesince verilen karar gönderme niteliğinde olup 6100 HMK 341. md. sayılan istinafı kabil kararlardan olmadığı anlaşılmakla davacının istinaf dilekçesinin reddine karar verilmek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2024/1152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048511800)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; davanın, gemi satışı nedeniyle verildiği belirtilen kambiyo senedinden kaynaklı borçlu olunmadığının tespitine ilişkin menfi tespit davası olduğu, taraflar arasında 22/05/2018 tarihli tekne satımına ilişkin adi yazılı sözleşme yapıldığı hususunda ihtilaf bulunmadığı, ihtilaf takip konusu kambiyo senedinin bu sözleşme uyarınca verilip verilmediği, İstanbul Anadolu ... İcra Dairesinin .. esas sayılı, İstanbul Anadolu ... İcra Dairesinin ... esas sayılı dosyalarında davacının davalılara borcu bulunup bulunmadığı hususunda olduğunu, uyuşmazlığın deniz ticaretine ilişkin olduğu, bu kapsamda deniz ticaretine ilişkin bir uyuşmazlıktan kaynaklanan eldeki bu davada Asliye Ticaret Mahkemesi değil, Deniz İhtisas Mahkemesinin görevli olacağı, Asliye Ticaret Mahkemesi ile Deniz İhtisas Mahkemesi arasındaki ilişki görev ilişkisi olup HMK'nın 114/1-c maddesine göre dava şartlarından olan mahkemenin görevli olması davanın her aşamasında mahkemece kendiliğinden (hmk m. 115/1) nazara alınması gerektiği gerekçesiyle, mahkemece davada İstanbul 17. Asliye Ticaret Mahkemesi görevli olduğuna karar verilmiştir.
 
@@ -143,6 +167,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... vekilinin istinaf başvuru
 
 ## Ankara BAM 22. HD 2024/1048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068840700)
+
 Dosyanın yapılan incelemesine göre, davacı tarafından menfi tespit istemiyle Ankara 7. Asliye Hukuk Mahkemesinin 2013/596 esas sayısına kayden açılan davada Ankara 7. Asliye Hukuk Mahkemesinin 2013/596 esas, 2014/160 karar sayılı kararı ile görevsizlik kararı verilerek dosyanın Asliye Ticaret Mahkemesine gönderilmesine hükmedildiği, Ankara(Kapatılan) 17. Asliye Ticaret Mahkemesinin 2014/202 esas, 2014/166 karar sayılı kararı ile karşı görevsizlik kararı verilmesi ve anılan karara yapılan temyiz başvurusu üzerine Yargıtay 20. Hukuk Dairesinin 08/10/2015 tarih ve 2015/5394 esas, 2015/8797 karar sayılı ilamıyla kararın bozulduğu, Ankara 17. Asliye Ticaret Mahkemesinin yargı yeri olarak belirlenmesine karar verildiği, Ankara 17. Asliye Ticaret Mahkemesinin kapatılması üzerine Ankara 8. Asliye Ticaret Mahkemesinin 2015/822 esas sayısına kayden yapılan yargılama neticesinde 02/11/2021 tarihinde menfi tespit talebinin kısmen kabulüne karar verildiği anlaşılmıştır.
 
 ## Konya BAM 4. HD 2024/1041 K.
@@ -150,6 +176,8 @@ Dosyanın yapılan incelemesine göre, davacı tarafından menfi tespit istemiyl
 Somut olayda "bankacılık işlemi" niteliğindeki tarımsal kredi sözleşmesinden kaynaklı alacağın tahsiline yönelik yapılan ilamsız icra takibinin dayanağı olan tarımsal kredi sözleşmesinde davacının kefilliğinin bulunmamasına dayalı olarak menfi tespit davası açıldığı, Tarımsal Kredi Sözleşmesi'ne dayalı davalar TTK'nın 4/1-f maddesi kapsamında mutlak ticari dava niteliği bulunduğundan (Yargıtay 11.Hukuk Dairesinin 01/04/2021 tarih ve 2020/4396 E-2021/3198 K sayılı emsal kararı) görevli mahkeme asliye ticaret mahkemesidir.
 
 ## Ankara BAM 22. HD 2024/1015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074583000)
 
 Davalı ... Bankası A.Ş. vekili, diğer davalı ... şirketi ile müvekkili banka arasında imzalanan kredi sözleşmelerine istinaden kredi kullandırıldığını, borcun ödenmemesi üzerine ... şirketi ve kefiller aleyhine İstanbul 31.
 
@@ -163,6 +191,8 @@ Somut olayda davacıya ait taşınmaz üzerindeki ipoteğin dava dışı şirket
 
 ## Kayseri BAM 1. HD 2024/1004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037396600)
+
 Davacı taraf dava dilekçesinde özetle; Davalı takip alacaklısı ...'nun, dava dışı takip borçlusu ...’den 18.716,47 TL'lik alacağı için Kayseri Genel İcra Dairesinin ...
 
 …
@@ -170,6 +200,8 @@ Davacı taraf dava dilekçesinde özetle; Davalı takip alacaklısı ...'nun, da
 Kayseri 11. Asliye Hukuk Mahkemesince; "Davanın, davalı ile dava dışı borçlu arasında düzenlenen kambiyo senedine dayanılarak başlatılan icra takibi nedeniyle davacının borçlu olmadığının tespiti istemine yönelik olduğu, takibin kambiyo senetlerine özgü icra takibi olması itibariyle ticari iş niteliğinde olduğu, ticari iş niteliğindeki takip dosyasından gönderilen ihbarnameye karşı açılan menfi tespit davasının da ticaret mahkemesinde görülmesi gerektiği, Yargıtay 19. HD'nin 2019/1500 E. ve 2019/4799 K. sayılı ilamı ile Kayseri Bölge Adliye Mahkemesi 1. Hukuk Dairesinin 2023/1013 E ve 2023/725 K sayılı ilamının da bu yönde olduğu, TTK’nun 26.06.2012 tarih ve 6335 Sayılı Yasanın 2. maddesi ile değişik 5. maddesinde, Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu, dolayısıyla bonoya dayalı menfi tespit davalarında görevli mahkemenin Asliye Ticaret Mahkemesi olduğu anlaşılmakla; mahkememizin görevsizliği nedeniyle davanın usulden reddine yönelik aşağıdaki hüküm kurulmuştur." gerekçesiyle Kayseri Asliye Ticaret Mahkemesinin görevli olduğuna ilişkin karar verilmiştir.
 
 ## Ankara BAM 27. HD 2024/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091490800)
 
 Davacı vekili istinaf dilekçesinde özetle: Müvekkilinin gerçek kişi tacir olduğunu, davalı idare tarafından ihale edilen "Çubuk Belediyesi Hizmet Binası Yapım İşi" ihalesine ilişkin taraflar arasında 25/05/2017 tarihli eser sözleşmesi imzalandığını ve sözleşme gereğince davalı idareye teminat mektubu sunulduğunu, davalı idarenin haksız ve hukuka aykırı işlemleriyle sözleşmeye konu teminat mektubunu nakde çevirmesi suretiyle müvekkilinden tahsil edilen miktar yönünden borçlu olunmadığının tespitine, teminat mektubunun nakde çevrilen tutarının ve teminat mektubunun nakde çevrilmesinden kaynaklı bankaca müvekkilinden tahsil edilen diğer kalemlerin de mektubun nakde çevrildiği 04.01.2022 tarihinden işleyecek ticari faiziyle davalıdan tahsiline karar verilmesini talep ettiklerini, davanın ilk önce Çubuk Asliye Hukuk Mahkemesinde açıldığını, 2022/469 Esas numarasıyla görülen davada mahkemece 07/12/2022 tarihinde verilen kararla davanın görüm ve çözüm merciinin Ankara Asliye Ticaret Mahkemeleri olduğu gerekçesi ile görevsizlik kararı verildiğini ve görevsizlik kararının kesinleşmesi akabinde talepleri üzerine dosyanın Ankara 4.
 
@@ -191,10 +223,14 @@ Davaya Antalya 6. Asliye Hukuk Mahkemesi'nce bakılması gerektiği halde davan�
 
 ## Adana BAM 14. HD 2024/948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067654400)
+
 …
 
 .... Asliye Hukuk Mahkemesince; "... İcra Müdürlüğünün ... sayılı dosyasında takip borçlusu ... Gıda İnş. İth. İhr. San. Ve Tic. Ltd. Şti'ne davacının borçlu olmadığının tespiti talebiyle iş bu davanın açıldığı, ... İcra Müdürlüğünün ... Esas sayılı dosyasının takip dayanağının bono olduğu ve kambiyo senedine mahsus haciz yoluyla takip yapılmış olduğu, kambiyo senedinin TTK da düzenlenmiş olması nedeniyle uyuşmazlığın TTK'nın 4/1. maddesi uyarınca ticari dava niteliğinde olduğu," gerekçesiyle ... Asliye Ticaret Mahkemesinin görevli olduğu belirtilerek görevsizlik kararı verildiği anlaşılmıştır.
 
 ## Bursa BAM 4. HD 2024/944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216274600)
 
 Somut olayda; davanın borçlu olmadığının tespiti talebine ilişkin olarak 05/11/2020 tarihinde açıldığı, ... esas sayılı dosyada takip talebinin kambiyo senetlerine özgü takip olduğu, takibe konu senetle ilgili TTK hükümlerinin tartışılması ve değerlendirilmesi gerektiğinden görevli mahkemenin ticaret mahkemesi olduğu, bu sebeple asliye ticaret mahkemesinin yargı yeri olarak belirlenmesi gerektiği anlaşılmıştır.

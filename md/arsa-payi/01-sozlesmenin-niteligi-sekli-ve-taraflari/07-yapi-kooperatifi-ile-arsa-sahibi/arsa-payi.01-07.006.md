@@ -59,11 +59,11 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ... ve ... vekillerinin temy
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433969400)
 
-Davacı vekili, müvekkili kooperatif ile arsa sahipleri davalı ... ve dava dışı Şükrü Kaplan arasında 28.04.2000 tarihinde arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, sözleşmeden kaynaklanan edimlerini yerine getirmiş olmasına rağmen, müvekkiline düşen dairelerin tapularının devredilmediğini ileri sürerek, 6,7,8,9 ve 10 nolu bağımsız bölümlerden 3 tanesinin müvekkiline ait olduğunun tespitini, tespit edilenlerin müvekkili adına tescilini talep ve dava etmiştir.
+Davacı vekili, müvekkili kooperatif ile arsa sahipleri davalı ... ve dava dışı ... arasında 28.04.2000 tarihinde arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, sözleşmeden kaynaklanan edimlerini yerine getirmiş olmasına rağmen, müvekkiline düşen dairelerin tapularının devredilmediğini ileri sürerek, 6,7,8,9 ve 10 nolu bağımsız bölümlerden 3 tanesinin müvekkiline ait olduğunun tespitini, tespit edilenlerin müvekkili adına tescilini talep ve dava etmiştir.
 
 Davalılar, davanın reddini istemişlerdir.
 
-Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, 28.04.2000 tarihli sözleşmenin davacı kooperatif ile arsa sahipleri davalı ... ve dava dışı Şükrü Kaplan arasında düzenlendiği, sözleşme tarihinde sözleşmeye konu parselin, adı geçenler dışında da paydaşlarının bulunduğu, tüm paydaşların sözleşmede yer almadığı, bu haliyle TMKnın 692. ve 818 sayılı BKnın 20/1. (TBK 27/1.) maddesi hükümlerine ayrı olarak düzenlenen sözleşmenin geçersiz olduğu, geçersiz sözleşmeye dayalı olarak tapu iptal ve tescil isteminde bulunulamayacağı gerekçesiyle, davanın reddine karar verilmiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, 28.04.2000 tarihli sözleşmenin davacı kooperatif ile arsa sahipleri davalı ... ve dava dışı ... arasında düzenlendiği, sözleşme tarihinde sözleşmeye konu parselin, adı geçenler dışında da paydaşlarının bulunduğu, tüm paydaşların sözleşmede yer almadığı, bu haliyle TMKnın 692. ve 818 sayılı BKnın 20/1. (TBK 27/1.) maddesi hükümlerine ayrı olarak düzenlenen sözleşmenin geçersiz olduğu, geçersiz sözleşmeye dayalı olarak tapu iptal ve tescil isteminde bulunulamayacağı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
 

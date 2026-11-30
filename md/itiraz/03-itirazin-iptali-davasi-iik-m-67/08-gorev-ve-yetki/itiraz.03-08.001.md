@@ -46,6 +46,8 @@ Somut olayda, davalı asilin süresi içerisinde sunduğu cevap dilekçesinde ye
 
 ## Yargıtay 5. HD 2026/5277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205441400)
+
 Yetki sözleşmesi bulunduğu öne sürülen poliçenin incelenmesinde davaya konu olayla bir ilgisinin bulunmadığı, dosya davacısının halefi olarak davayı açtığı dava dışı ... ile bir ilgisinin bulunmadığı, davaya konu ... poliçe nolu nakliyat emtia katılım sigorta poliçesinin incelenmesinde ise yetki sözleşmesi bulunmadığı gibi yapılan tacir araştırmasında da dava dışı ödeme yapılan ...'ın tacir olmadığı anlaşıldığından yetki sözleşmesi yapamayacağı anlaşılmış olup 6100 sayılı Kanun’un 19 uncu maddesinin 2 fıkrasının son cümlesi gereğince yetki itirazında bulunan tarafın yetkili mahkemeyi doğru olarak göstermesi gerektiği aksi halde bu itirazın yapılmamış sayıldığı, 6100 sayılı Kanun’un 6 ncı maddesi uyarınca davalının yerleşim yeri olan İzmir adresi itibariyle İzmir Asliye Ticaret Mahkemeleri yetkili olup davalı tarafından yetkili mahkemenin İstanbul Asliye Ticaret Mahkemeleri olarak belirtilmesi karşısında usule uygun bir yetki itirazının varlığından söz edilemeyeceği gerekçesiyle mahkemenin yetkisizliğine karar verilmiştir.
 
 ## Yargıtay 5. HD 2026/4764 K.
@@ -67,9 +69,13 @@ yerinin Sultangazi ilçesi olduğu ve yargı çevresi olarak Gaziosmanpaşa Adli
 
 ## Yargıtay 5. HD 2026/4314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208595800)
+
 Bir davada, birden fazla yetkili mahkeme bulunması halinde yetkili mahkemeyi seçme hakkı davacıya aittir. Davacı, yetkisiz bir mahkemede dava açmışsa, seçme hakkı itiraz eden davalıya geçer, davalının bildirdiği yetkili mahkemede davanın görülmesi gerekir. Yetki itirazının dinlenebilmesi için, davalı itirazında yetkili mahkemenin gösterilmesi zorunludur. Davacı, genel ve özel yetki kurallarına göre, kendisine verilen seçimlik hakkını yasaya uygun kullanmaz ise seçim hakkı davalıya geçer. Seçim hakkı kullanılırsa davalının bildirdiği yetkili mahkemeye dosyanın gönderilmesine karar verilir. Yetkisizlik kararında, yetki itirazında bildirilmemiş olan mahkemenin yetkili olduğuna karar verilemez.
 
 ## Yargıtay 5. HD 2026/4263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207815400)
 
 Somut olayda, davacının alacağının tahsili için İzmir 19. İcra Dairesinde takip başlatıldığı, davalının icra dairesinin yetkisine itirazda bulunmadığı, böylelikle icra dairesinin yetkisinin kesinleştiği anlaşılmaktadır. İcra dairesinin yetkisine itiraz edilmemesinin o yerdeki mahkemeyi itirazın iptali yönünden yetkili hale getirmezse de taraflar arasında uyuşmazlık konusu olmayan Kapalı Satış Noktası Sözleşmesinin 19 uncu maddesinde sözleşmeden doğacak anlaşmazlıklarda İzmir Mahkemelerinin yetkili olduğu kararlaştırılmıştır. Dava, 6100 sayılı Kanun yürürlüğe girdikten sonra, 19.07.2023 tarihinde açılmış olup, sözleşmedeki yetki şartının geçerli olup olmadığı 6100 sayılı Kanun hükümlerine göre belirlenecektir. Sözkonusu Kanun'un Yetki Sözleşmesi başlıklı 17 nci maddesinde “tacirler ve kamu tüzel kişilerinin” sözleşme ile “bir veya birden fazla” yetkili mahkemeyi belirleyebilecekleri öngörülmüştür. Düzenleme ile gerçek kişilerin korunması amaçlanmış, tacirler veya kamu tüzel kişileri dışındaki gerçek kişilerin, kendi aralarında yetki sözleşmesi yapmaları kabul edilmemiştir.
 Dosya kapsamından tarafların dava konusu sözleşmenin imzalandığı zamanda tacir olduğu anlaşıldığından sözleşmedeki yetkiye ilişkin düzenlemenin geçerli olduğu, davacının yetki şartına uygun olarak İzmir Mahkemelerinde dava açtığı anlaşıldığından, uyuşmazlığın İzmir 14. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
@@ -94,6 +100,8 @@ A.Ş.'nin yerleşim yerinin de İzmir İli sınırları içerisinde bulunduğu, 
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 5. HD 2026/3491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203556700)
 
 Dosya kapsamında dava dilekçesinin davalılara 22.05.2024 tarihinde tebliğ edildiği, davalıların davaya cevap vermedikleri, tarafların ön inceleme duruşmasına davet edilmesi amacıyla gönderilen 30.10.2024 tarihli ön inceleme tensip tutanağının davalılara 15.11.2024 tarihinde tebliğ edildiği, bu tarihten sonra 26.11.2024 tarihinde davalıların yetki itirazında bulundukları, kesin yetki kuralı bulunmayan eldeki davada yetki itirazının cevap dilekçesinde ileri sürülmesi gerekmekte olup, yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hale geleceği, davalılar tarafından süresi içerisinde verilmiş bir cevap dilekçesi olmadığından, mahkemesince dilekçeler teatisi tamamlandıktan sonra verilen beyan dilekçesinde ileri sürülen yetki itirazının dikkate alınarak yetkisizlik kararı vermesinin usul ve yasaya aykırı olduğu, bu hali ile davanın açıldığı mahkemenin yetkili hale geldiği gerekçesiyle yetkisizlik kararı verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199090200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı şirketten alacağı nedeniyle .... İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi açıldığı, ödeme emrini içerir tebligatın borçlu şirketin kayıtlı çalışanına tebliğ edildiği, takibe süresi içinde itiraz edilmediği, icra takibinin kesinleştiği, bunu üzerine davacı tarafın davacının tebligatın iptali istemli dava açtığını, mahkeme ilamı ile reddedildiğini, tarafların ticari defterleri, BA/BS beyanları ile davalı alacağının sabit olduğu davanın reddine ve %20 tazminata karar verilmesi talep edilmiştir.
 
 …
@@ -88,6 +90,8 @@ Usûl ve yasaya uygun İstanbul .... Asliye Ticaret Mahkemesi'nin 28/09/2023 tar
 
 ## İstanbul BAM 12. HD 2026/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198637900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece;dava konusu çekin avans olduğuna dair yazılı bir delil bulunmadığı, davacı tarafça, çekin avans olarak verildiği ve malların teslim edilmediğine dair ticari defter kayıtları dışında herhangi bir delil ibraz edilmediği, davacının avans kaydıyla tek taraflı olarak tuttuğu ticari defter kayıtları da tek başına iddiayı ispata yeterli olmadığı,tarafların ticari defterlerinden sadece aralarındaki ticari ilişki kapsamıyla alacaklılık borçluluk durumunun tespit edilebildiği, doğrudan dava konusu çeke açık atıf yapan bir tespitin bulunmadığı gerekçesiyle, davanın reddine, İİK 72/4 maddesi uyarınca takip durdurulup davalı alacaklının alacağına ulaşması bu suretle geciktiğinden davalının %20 oranda tazminata karar verilmiştir.
 
 …
@@ -109,6 +113,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 12. HD 2026/471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201759400)
+
 İLK DERECE MAHKEME KARARI : Mahkemece, bilirkişi raporuyla da tespit edildiği üzere, davacının protokolde belirlenen 2.000.000-TL tutarındaki ürünü 31/10/2019 tarihine kadar davalıya teslim etmediği, bu nedenle protokolün 3. maddesindeki "borç mal karşılığı ödenmiş olacağından geçmişe dönük olarak borcun sadece 2.366.321,-TL'lik kısmı bitmiş olacaktır" şartının da geçersiz hale geldiği, taraf şirketlerin incelenen ticari defter ve kayıtlarına göre, davacının ürün teslimini vadesinde yerine getirmemesinden dolayı taraflar arasındaki protokol şartlarının yerine getirilmediği, bu nedenle davacının davalıya borcunun bulunduğu ve davacının protokolden dolayı davalıya borçlu olmadığını ispatlayamadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -116,6 +122,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195574000)
 
 Davacı vekilinin 07/01/2026 tarihli dava dilekçesinde özetle; Dava konusu çeklerin toplam bedeli oldukça yüksek olduğunu, vadeleri geldiğinde bu çeklerin bankaya ibraz edilerek karşılıksız çıkması, davacı şirketin yetkilisi ...'in ticari itibarını ve kredibilitesini ağır şekilde zedeleyeceğini, bankalar nezdinde "karşılıksız çek keşidecisi" olarak kaydedilmesi, gelecekteki ticari faaliyetlerini imkansız hale getireceğini, dava dilekçesinin ekinde sunduğu avans hesabı muavin dökümü, çeklerin avans olarak verildiğini ve temel bir alacak-borç ilişkisine dayanmadığını yaklaşık olarak ispatlandığını, malın teslim edilmediği hususu ise hayatın olağan akışına göre davalı tarafından ispatlanması gereken bir durum olduğunu bu nedenle çeklerin ödenmesi durumunda, davacının ödediği bedeli geri alabilmek için ayrıca bir istirdat davası açmaları gerekeceğinden hem yargılama masraflarını artıracak hem de davalının mali durumu göz önüne alındığında tahsilat riskini beraberinde getireceğinin belirtildiği ayrıca İİK m.
 
@@ -128,6 +136,8 @@ Az yukarıda yapılan genel açıklamalar, yasa maddeleri, davacı vekilinin 14/
 Kayseri 1. Asliye Ticaret mahkemesi'nin 2026/13 Esas sayılı, 16/01/2026 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle davacı vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199969600)
 
 Davacı vekili dava dilekçesinde özetle;müvekkilinin madeni yağ satışı işi ile iştigal eden firma olduğunu, müvekkili firmanın davalıya bir kısım madeni yağ satışı yaptığını, toplam olarak 12.190,87 TL bedelli madeni yağ satışı yapıldığını, davalıya faturasını kestiğini ve malları teslim ettiğini, müvekkili ile davalı uzun zamandır çalıştığını, davalının almış olduğu ürünlerin bedelini tüm sözlü uyarılara rağmen ödemediğini, borcunu ödemeyen davalıya karşı ... İcra müd. ... E.
 
@@ -149,6 +159,8 @@ birlikte nakden ödemeye dair karşı tarafın ya da onun yetkili temsilcisinin 
 1-6100 sayılı HMK'nin 353/1-b-1 maddesi gereğince davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195496100)
 
 …
 
@@ -172,6 +184,8 @@ Davacı vekili istinafa cevap dilekçesinde özetle: Yerel mahkeme tarafından v
 Ticari defterleri delil olarak gösteren tarafın ticari defterleri usulüne uygun tutulmuş ve alacağa dayanak faturalar da defterde kayıtlı ancak karşı tarafın ticari defterleri usulüne uygun tutulmamış ise ticari defterlere delil olarak dayanan tarafın usulüne uygun kayıtları içeren ticari defterleri lehine kati delil teşkil edecektir. Somut olayda, davacı ticari defterleri usule uygun tutulmuş olup, sahibi lehine delil teşkil edeceği; davacının ticari defterlerinde bulanan ödeme kayıtlarına göre davacının takip tarihi itibari ile davalıya borcu bulunmadığı; davalı defterleri ise usule uygun olmayıp aleyhine delil teşkil edeceği; davalı defterlerinde davacının ödeme kayıtları yer almıyor ise de, somut olayda, davacının ödeme savunmasına ilişkin, usule uygun tutulmuş defterleri kendi lehine kesin delil teşkil edeceğinden ve davalı tarafça da aksi ispat edilemediğinden Mahkemece davacının davasının kabulüne karar verilmesinde bir isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 44. HD 2026/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196149700)
 
 Davalı tarafın davaya cevap vermediği tespit edilmiştir.
 

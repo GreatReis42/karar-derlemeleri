@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670219100)
+
 …
 
 : Dava, davaya konu çek nedeniyle borçlu olunmadığının tespiti(menfi tespit) davasıdır.İstinafa gelen uyuşmazlık temelde, davalıların çeki kötüniyetli olarak iktisap edip etmedikleri, davacının çek nedeniyle davalılara borçlu olup olmadığı noktasındadır. Davacı ile davalı ... arasında imzalanan 07/05/2016 tarihli protokol ile, toplam bedeli 510.000,00 TL olan 9 adet çek karşılığında, batarya ve yedek parçaların 2016 yılı fiyat listesinden %65 iskonto ile davacıya sevkedileceği, davalı ...'ya avans olarak verilen çeklerin ciro edilemeyeceği ve siparişler gönderilmez ise çeklerin iade edileceği kararlaştırılmıştır. 07/05/2016 tarihli protokolde geçen çekler arasında bulunan davaya konu 50.000,00 TL bedelli ve 0139423 seri numaralı çek ... Tavşanlı Şubesinde tanımlı hesaptan davacı tarafından davalı ... lehine 30/09/2017 tarihinde keşide edilmiş ve çek sırasıyla ..., ... ve ... tarafından ciro edilmiştir. Dava konusu çeke dayalı olarak İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasında, davalı ... tarafından davalı ... ve davacı ... hakkında kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatılmıştır.
@@ -43,6 +45,8 @@ korunması iddia ve amacıyla hareket ederek hukuki yollara başvurduğu, itiraz
 
 ## İstanbul BAM 43. HD 2021/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643752800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 15/01/2021 tarihli ara kararı ile, davanın niteliği ve miktarı ile talebin yargılamayı gerektiriyor olması, davacının davalı ... hakkındaki davayı atiye bıraktığına ilişkin 11/12/2020 tarihli dilekçesi kapsamında ihtiyati tedbir isteminin reddine karar verilmiştir. Bu ara karara karşı, ihtiyati tedbir isteyen davacı vekili tarafından istinaf yoluna başvurulmuştur.
 
 …
@@ -55,6 +59,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati tedbir isteyen/davacı vek
 
 ## İstanbul BAM 14. HD 2021/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650063800)
+
 İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle, davanın kısmen kabul kısmen reddine karar verilmiş; bu karara karşı, davacı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.
 
 Davacı avans niteliğinde verildiği söylenilen çeklerin bedelsiz kaldığından bahisle menfi tespit davası açmıştır. Dosya kapsamında İİK'nın 72/VI. maddesine göre tedbir kararı verilmemiş ve borçta ödenmiş olursa davaya istirdat olarak devam edileceği bilinmektedir. Somut olayda; davacı vekili bilirkişi raporundan sonra gerek yazılı gerekse duruşma sırasındaki beyanlarında her ne kadar davasını 987.000,00 TL üzerinden açmış olsa da bir kısım malların karşı tarafça müvekkiline teslim edildiğini ileri sürerek 690.120,88 TL ve icra dosyasına yatırılan 175.153,00 TL üzerinden istirdat taleplerinin bulunduğu, diğer kısım yönünden davanın konusuz kaldığını ileri sürmüştür. Mahkemece de beyan doğrultusunda karar verilmiştir.Mahkemenin istirdat talebi hakkındaki kararına karşı bir istinaf başvurusu yoktur. Yine, ilk derece mahkemesinin, istirdat miktarını aşan dava değeri yönünden davanın konusuz kaldığına dair tespitine karşı da bir istinaf yoktur. Davacının istinaf başvurusu, davanın konusuz kalın kısmı yönünden mahkemenin vermesi gereken kararın türü ve bu kısma ilişkin yargılama giderlerinin davalı tarafa yüklenmesi gerektiğine ilişkindir.
@@ -62,6 +68,8 @@ Somut olayda bilirkişi raporunda belirlendiği ve mahkeme kararında da benimse
 Somut olayda, davanın açıldığı tarih itibariyle menfi tespit talebinin haklı olduğu, ancak dava devam ederken davalının bir kısım malları teslim etmesi nedeniyle davanın kısmen konusuz kaldığı sabit olduğuna ve esasen mahkemenin bu konudaki tespitine karşı bir itiraz bulunmamasına göre, mahkemece, konusuz kalan kısım hakkında karar verilmesine yer olmadığına karar verilmesi ve davalının tüm yargılama giderlerinden, davanın tümü kabul edilmiş gibi sorumlu tutulması gerekir.
 
 ## İstanbul BAM 13. HD 2021/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641437000)
 
 Çekin bedelsiz olduğunun bilinmesi gereken an, çekin devralındığı andır. İspat yükü davacı tarafta olup, dosya kapsamı ile davacının, davalı ... firmasının dava konusu çeki, bedelsiz olduğunu bilerek devraldığı ve davacıyı zarara uğratmak maksadıyla hareket ettiği ispatlanmadığından, keşideci davacının, çekin lehtara avans olarak verildiği ve bedelsiz kaldığı iddiasına dayanarak hamil davalıya karşı sorumluluktan kurtulamayacağı, kaldı ki mahkemece alınan bilirkişi raporunda, davalılar arasında ticari ilişki bulunduğu, davalı ... firmasının diğer davalıdan alacaklı olduğu, dava konusu çekin de alacağa karşılık ciro ile alındığının tespit edildiği anlaşılmakla, davacı vekilinin istinaf sebepleri yerinde değildir. Davacı tarafça istinaf dilekçesi ile ihtiyati tedbir talebinde bulunulmuşsa da; davacının talebi Dairemiz ara kararları ile değerlenmiş olup, bu nedenle yeniden incelenerek, bir karar verilmemiştir. İstinaf aşamasında davalı ... vekili ibraz ettiği dilekçe ile; Davacı tarafça, işbu davaya konu çek hakkında 27.01.2017 tarihinde Tavşanlı 2. Asliye Hukuk mahkemesinin 2017/41 E.
 Sayılı dosyası ile menfi tespit davası açıldığını, davanın halen derdest olduğunu, huzurdaki davanın mükerrer olduğunu belirterek, mahkeme kararının, dava şartı yokluğundan ortadan kaldırılmasına ve davanın reddine karar verilmesini talep etmiştir. Tavşanlı 2. Asliye Hukuk Mahkemesinin 2017/41 esas sayılı dosyasının UYAP ortamından incelenmesinde; davanın 27/01/2017 tarihinde açıldığı, davacının ... San. ve Tic. Ltd Şti, davalının ... San. ve Tic. Ltd. Şti, ... olduğu, davacı tarafça bir kısım çeklerle birlikte dava konusu ... Tavşanlı Şubesine ait 31/07/2017 düzenleme tarihli ... çek numaralı 70.000,00-TL bedelli çekten dolayı, menfi tespit ve istirdat davasının kabulüne karar verilmesinin talep edildiği, mahkemece yapılan yargılama sonucunda 20/09/2020 tarihinde, asıl ve birleşen davanın reddine karar verildiği, verilen kararın henüz kesinleşmediği anlaşılmıştır. Yapılan incelemeden anlaşılacağı üzere, davaya konu çekten dolayı davalı ... San. ve Tic. Ltd. Şti. aleyhine Tavşanlı 2.
@@ -72,9 +80,13 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 14. HD 2021/175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630278700)
+
 Her ne kadar istinaf incelemesi için dosya Dairemize gönderilmiş ise de, inceleme konusu ilk derece mahkemesi kararına konu menfi tespit talebi; daha önce bedeli ödenen ve bedelsiz kalan çekin haksız olarak yeniden icra takibine konu edildiği iddiasına dayanmaktadır. Dava bu haliyle ticari dava niteliğinde menfi tespit davası olduğundan, Hakimler ve Savcılar Kurulunun 25.06.2020 gün ve 564-586 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 16-44. Hukuk Dairesine ait olduğundan, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 44. HD 2021/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629040100)
 
 Dava; kambiyo senedinden kaynaklı menfi tespit istemine ilişkin olup, uyuşmazlık senedin teminat olarak alınıp alınmadığı, senedin kötü niyetli olarak icra işlemine konu olup olmadığı hususlarına ilişkindir.
 
@@ -93,6 +105,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin isti
 
 ## İstanbul BAM 16. HD 2020/1778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600525400)
+
 …
 
 :Dava; takibe konu edilen kambiyo senedinden dolayı borçlu bulunmadığının tespiti isteminden ibarettir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davacı yanın iddiası ; senedin teminat senedi olduğu ve takibe konu edilemeyeceği noktasındadır.Davacının teminat olarak senedi verdiği dava dışı şirketle olan ticari ilişkisinde dava dışı şirketin ticari kayıtlarında senedin yer almaması senedin teminat senedi olduğunun göstermediği gibi, senet metninde de nakden kaydı taşıması nedeni ile ve teminat olduğuna ilişkin başkaca bir yerinde herhangi bir açıklama bulunmaması da nazara alındığında ; davacının bu yönde ispat vasıtası getirmemiş olmasına nazaran istinaf başvurusunun esastan reddine karar verme kgerekmiştir.
@@ -100,6 +114,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin isti
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE 2-Alınması gereken 54 …
 
 ## İstanbul BAM 15. HD 2020/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619535000)
 
 Ticaret Ltd.Şti'nin işe devam edip sonuçlandırması ihtimalinin kalmadığını ileri sürerek takip konusu bonodan dolayı borçlu olmadığının tespitine ve davalı hakkında %20 üzerinden kötüniyet tazminatına hükmedilmesine, karar verilmesini talep ve dava etmiştir.Birleşen davada davalı vekili, sözleşmeye konu iş nedeniyle davacının ortağı olduğu şirkete malzeme temin edilmesi için avanslar verildiğini, bu iş avansları ve ödemeler nedeniyle oluşan borca karşılık olarak, davacı ile diğer ortak ve yetkililerin 300.000,00 TL bedelli senedi sözleşmenin tanziminden 3,5 ay sonra borçlarına karşılık olarak verdiklerini, davacının ortağı olduğu şirketin halen müvekkiline borcu bulunduğunu, davacının teminat senedi iddiasının hukuki bir mesnedinin olmadığını, senedin teminat senedi olduğuna dair sözleşmede ve senette bir metin bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.Mahkemece, inşaat sahasının davacı alt yükleniciye teslim edildiği ve imalatın-işin başladığı; dolayısıyla taslak projeler üzerinden işin devam ettiği, projelerin geç onaylanmasının işi geciktirmediği gibi bu hususta davacı tarafın davalıyı temerrüde düşürmediği, taraflar arasındaki malzeme temininin
 sözleşme ilişkisinin başlangıcında bulunmadığı, bilahare malzemenin davalı alt yüklenici tarafından temin edildiği, bu hususun da davalı taraf savunmasında geçen yeterli malzeme ve ekipmanın şantiyede bulunmadığı yönündeki savunmayı teyit ettiği, ayrıca hak ediş ödemesindeki gecikme veya malzeme bedelinin mahsubu sonrası bakiyenin ödenmesi hususunda davacı alt yüklenicinin davalı yüklenici temerrüde düşürülmediği, davalı tarafın temerrüdünün bu anlamda kanıtlanamadığı, dava konusu işin takvime uygun ilerlemediği ve gecikme meydana geldiği, davalı yüklenici tarafından fesih öncesinde davacı alt yükleniciye yeterli malzeme ve ekipman temini ve işin ilerleme seviyesi ile ilgili eksikliklerin giderilmesi noktasında gerekli bildirimlerin yapıldığı ve eksikliklerle ilgili gerekli tutanakların tutulduğu, her ne kadar davacı tarafça hakedişlerinin geç ödendiği veya hiç ödenmediğinden bahisle hacze maruz kaldığı savunulmuş ise de; her iki tarafında kabulünde ve ihtilafsız olan dosyadaki icra dosya örneklerinden de anlaşılacağı üzere davacı tarafın alacaklıları tarafından şantiyede haciz uygulandığı ve iş makinelerinin -malzemenin haczedildiği, işin fiilen durduğu, şantiyedeki inşaatın
@@ -110,6 +126,8 @@ devamının davacı alt yüklenicinin sorumluluğunda olup hakedişlerinin geç 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının usul yönünden KABULÜNE, 2-İstanbul 16. Asliye Ticaret Mahkemesi'nin 29/03/2018 tarih, 2014/433 Esas, 2018/298 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/1427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614766900)
 
 Baştan beri işletmeyi bedelsiz ele geçirmeyi hedeflemiş ve bu hedefine de mahkeme kararıyla ulaşmaya yakın hale geldiğini, Mahkeme gerekçesini şirket pay devrinin yapılmamasına dayandırdığı ve sorunu sadece şekli boyuta indirgediği, tarafların amaçlarını, hak ve çıkarlarını hiç gözetmediği, bu sınırlı ve yanlı denilebilecek bakışı ile davacıya adeta prim sağladığını, Türk Borçlar Kanununa göre müvekkillerin direndiğinden, edimini yerine getirmediğinden söz edilemeyeceğini, Davacının hileli işlemleri bu kadar bariz iken, müvekkillerine yarattığı mağduriyetin ağırlığı da ortada iken, mahkemenin bu durumu yasal şekline uydurmaya çalışmasının anlaşılamadığını, ortada açık bir haksızlık ve mağduriyet olduğu ve mahkemenin bu mağduriyetin ayrı bir dava ile giderilmesi yönündeki görüşü kabul edilemeyeceği gibi mağduriyetin bunca yıldan sonra giderilmesinin de mümkün olmadığını,Aşamalardaki savunmaları ve yukarıda da açıklandığı üzere; davacı taraf bu işletmeyi hukuken ve fiilen devraldığı, işletmeyi sürdürdüğü ve halen de fiilen bizzat kendisi işletmekte olduğunu, bu salonda kendisini çalışıyor göstermesi mahkemeyi kandırma, hukuku çarptırmadan öte bir şey olmadığını, Davacının
 müvekkillerinin tüm haklarını engellemek ve alacaklarından mahrum bırakmak için kurduğu şirketin hisselerini dolayısıyla çelişmenin esasını oluşturan işletmeyi pay devri yapmak suretiyle kaçırdığını, Kabul anlamına gelmemek kaydıyla, davacı vekilinin POS cihazlarıyla ilgili açıklamaları konuyu saptırmaya yönelik olduğu, davacı uzun yıllar bu işletmenin sorumluluğu üstlendiği ve şirketin ortağı olması itibarıyla her yönü ile işletmeyi bilen kişi olduğu, POS cihazlarının da durumunu bilen ve buna göre işletmeyi teslim alıp işleten kişi olduğu, bu konu ile ilgili alacak iddiası varsa ayrı bir dava konusu yapması gerektiğini, Davacı vekili müvekkilinin şu anda kuaför salonunu işleten ortaklıkta davacının hissesinin bulunmadığını ve çalışan durumunda olduğunu söylemesi iddialarının dolaylı bir ikrarı olduğunu, Şu anda kuaförü çalıştıran ve davacı tarafın 3. Kişi dediği "...
@@ -123,6 +141,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2020/1371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612954900)
+
 Asliye Ticaret Mahkemesinde 2019/882 E. sayılı menfi tespit davası açıldığı, buna göre ihtiyati tedbire itiraz konusunda inceleme yaparak karar verme görevinin HMK 390/1 maddesine göre asıl davanın görüldüğü mahkemeye ait olduğu, mahkemece itiraz hususunda karar verilmek üzere dosyanın asıl davanın görüldüğü mahkemeye gönderilmesi gerekirken inceleme yapılarak karar verilmesinin hatalı olduğu gerekçesi ile, İstanbul 9. Asliye Ticaret Mahkemesi'nin 14/11/2019 tarih ve 2019/1311 D. İş - 2019/1335 Karar sayılı - ihtiyati tedbire itirazın kabulüne - dair ek kararının HMK 353/1-a3 maddesi gereğince kaldırılmasına, ...İhtiyati tedbire itiraz edenin itirazının incelenmesi için dosyanın İstanbul 21. Asliye Ticaret Mahkemesi'nin 2019/882 Esas sayılı dosyasına gönderilmesine karar verilmiştir. Davacılar vekilinin 23/06/2020 tarihli dilekçesiyle talebi üzerine; mahkemenin 12/08/2020 tarihli ara kararıyla, ihtiyati tedbir talebinin kabulüne karar verilmiş, davalı tarafça tedbire itiraz edilmesi üzerine mahkemenin 29/09/2020 tarihli ara kararı ile itirazın reddine karar verilmiş, bu ara karara karşı davalı tarafça istinaf talebinde bulunulmuştur. HMK'nın 389. maddesinde;
 "Mevcut durumda meydana gelebilecek bir değişme sebebiyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkansız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hallerinde uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. " düzenlemesi yer almaktadır. Aynı yasanın 390/3 maddesi,'' Tedbir talep eden taraf, dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkca belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır'' düzenlemesini içermektedir. Görülmekte olan menfi tespit davasının, icra takibinden sonra açıldığı anlaşılmaktadır. İİK'nun 72/3. maddesinde; ''İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemeyeceği düzenlenmiştir.
 
@@ -135,6 +155,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 …
 
 ## İstanbul BAM 16. HD 2020/1278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585816500)
 
 …
 

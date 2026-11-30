@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/2831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933277000)
+
 Davacı vekili dava dilekçesinde; müvekkili bankanın Atakum Şubesince, kredili müşterilerinden Baysun Su ve Neabati Ürünler Değerlendirme Nakliyat Tic. ve San. A.Ş. ile imzalanan 14.07.2017 tarihli 5.000.000,00 TL bedelli Genel Kredi Sözleşmesi gereğince taksitli ticari krediler, ticari artı para kredisi ve ticari segment müşterilerine kullandırılan kredi kartı olan "biz.card" kullandırıldığını, davalı borçluların ise genel kredi sözleşmesini kefil sıfatı ile imzaladığını, kefalet limitleri gereğince borcun tamamından sorumlu olduğunu, borçluların kredinin geri ödemeleriyle ilgili edilmelerini yerine getirmemeleri üzerine, borçlu firma ve kefillerine Gebze 3.
 
 …
@@ -38,6 +40,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/2724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936673200)
+
 Mahkemece 27.11.2014. tarih, 2012/350 E. ve 2014/447 K. sayılı kararı ile her iki şirketin de ticari defterlerinin usulüne uygun tutulmadığı, taraflar arasında hesap mutabakatı olmadığı, ancak davacı tarafından davalıya satılan mallar için kesilen faturaların her iki tarafın ticari defterlerinde kayıtlı olduğu, dolayısıyla kesilen faturalar ve mal teslimi konusunda taraflar arasında uyuşmazlık bulunmadığı, uyuşmazlığın yapılan ödemelerin, karşılıksız kalan çek ve senetlerin tarafların ticari defterlerine karşılıklı olarak kaydedilmemesinden, yani tek taraflı kaydedilmesinden ve mükerrer kayıt yapılmasından kaynaklandığı, asıl davaya konu senet borçlarının davalı tarafından ödendiği, davacının ticari defterlerine göre davalıdan 195.072,32 TL alacaklı olduğu, bu miktardan 22.142,00 TL yani senet bedelleri düşüldükten sonra birleşen dosyanın 165.300,32 TL üzerinden açıldığı, davalının ticari defterlerine göre ise davacıya 92.727,66 TL borçlu olduğu, bu borcun ödendiğinin davalı tarafından ispat edilemediği, dosyada alacağı ispata yarar başkaca bir delil ve kayıt bulunmadığı gerekçesiyle asıl davanın reddine, birleşen davanın ise kısmen kabulü ile takibin 92.727,66 TL üzerinden
 devamına, birleşen davanın kabul ve reddedilen miktarları bakımından taraflar lehine %40 oranında tazminata karar verilmiş, hüküm asıl ve birleşen dosya davacısı vekili tarafından temyiz edilmiştir.
 
@@ -50,6 +54,8 @@ Yargıtay (kapatılan) 19. Hukuk Dairesinin 03.05.2016 tarih, 2016/1692 E. ve 20
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/2461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983814500)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -71,6 +77,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 6. HD 2023/2452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927788600)
+
 Davacı yüklenici vekili asıl dava dilekçesinde özetle; davacı şirket ile davalı hastane arasında 30.06.2011 tarihinde yapılan ihale sonucunda hastane yazılım bakım sözleşmesinin imzalandığını, edimlerini yerine getirdikleri halde 2011 Eylül, Ekim, Kasım aylarına ilişkin kesilen hizmet faturalarının ödenmediğini, haksız olarak sözleşmenin feshedilip kesin teminatın paraya çevrildiğini belirterek, sözleşmenin feshinin haksız olduğunun tespiti ile, irad kaydedilen 28.515,00 TL teminat mektubu bedeli ve 66.528,00 TL ödenmeyen fatura bedeli alacağın tahsilini talep etmiştir.
 
 …
@@ -86,6 +94,8 @@ Yargıtay (kapatılan) 15. Hukuk Dairesi 22.01.2018 tarihli 2017/2554 Esas, 2018
 Davacı-birleşen davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936311800)
 
 Davacı; damadı olduğu davalının, maliki bulunduğu arsanın 280 m²'lik kısmını 150.000 TL bedelle satmayı önermesi üzerine aralarında 31.08.2010 tarihli harici sözleşmenin akdedildiğini, sözleşmeye göre arsa bedeli olan 150.000 TL için davalıya 42.500 TL kaparo verdiğini, bakiye 107.500 TL’yi ise taksitlerle ödediğini, edimini yerine getirmesine rağmen davalı tarafça dava konusu taşınmazın devrinin yapılmadığını, yaptığı araştırma sonucunda ise taşınmazın 8 yıl önce dava dışı kişiye satıldığını öğrendiğini, bu durumu bildirdiği davalının dava konusu taşınmazı devredemeyeceğini ve aldığı parayı tarafına ödemeyi teklif ettiğini, davalı tarafça 10.04.2017 tarihinde 10.000 USD’nin tarafına ödendiğini, bakiye bedelin ise ödenmediğini, bunun üzerine davalı hakkında icra takibi başlattığını, davalının takibe haksız olarak itirazı üzerine takibin durduğunu ileri sürerek; itirazın iptali ile takibin devamına, davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiş; 20.05.2019 tarihli dilekçesi ile davasını alacak davası olarak ıslah etmiştir.
 
@@ -109,6 +119,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/1683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965277400)
+
 Davacı; 06.07.2018 tarihinde 125.000 TL, 16.08.2018 tarihinde 50.000 TL ve 05.09.2018 tarihinde 70.000 TL olmak üzere davalıya toplam 245.000 TL tutarında borç para vermesine rağmen, davalının ödünç aldığı parayı kendisine geri ödemediğini, sürekli oyaladığını, alacağının tahsili amacıyla davalı aleyhine icra takibi başlattığını, davalının haksız itirazı nedeniyle takibin durduğunu ileri sürerek; itirazın iptali ile takibin devamını, davalının icra inkar tazminatına mahkum edilmesini talep etmiş; 15.10.2021 tarihli ıslah dilekçesi ile davayı tamamen ıslah ettiğini bildirip aynı vakıalara dayanarak, davalının kendisinden ödünç aldığı toplam 245.000 TL'yi ödemediğinden bahisle, 245.000 TL alacağının ıslah tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -124,6 +136,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın tüketi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939063200)
 
 Davacı vekili dava dilekçesinde; davacının yemek fabrikası olduğunu ve davalı ...Ş.'nin personeli için bu fabrikadan yemek satın aldığını, fakat bedelini ödemediğini, bu nedenle 8 adet fatura ve 2.500,00 TL bedelli bono nedeniyle davalı ...Ş.'ye yönelik takip başlatıldığını, ancak bu şirketin davalı Soylu İplik A.Ş.’ye devredildiğinin öğrenildiğini, iş yerini devralan diğer davalı şirketin borçtan müşterek ve müteselsil olarak sorumlu olduğunu iddia ederek itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiş, ıslah dilekçesi ile talebini toplam 15.800,20 TL alacağının davalılardan müştereken ve müteselsilen tahsili olarak değiştirmiştir.
 
@@ -146,6 +160,8 @@ Davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile mahkeme kararının 
 
 ## Yargıtay 6. HD 2023/1159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913085200)
+
 Davacı vekili dava dilekçesinde özetle; hakem kararının HMK'nın 439/2. maddesine aykırı olduğunu ve iptaline karar verilmesi gerektiğini, tahkim şartı (anlaşması) nın geçersiz olduğunu, tahkim şartının genel işlem koşulu niteliğinde olduğunu, davalının açıkça bilgi verip bunların içeriğini öğrenme imkanı sağlamadığı, davacının hukuki yardım almasına imkan verilmediğinin açık olduğunu, itirazın iptali davasının tahkimde görülemeyeceğini, itirazın iptali ve alacak davasının birlikte görülemeyeceğini, davalının alacak talebinin ve hakem'in kabulünün dayanaksız ve hukuka aykırı olduğunu, alacağın mevcudiyeti ile ilgili hakem kabul ve kararlarının da usul ve yasaya maddi gerçeği aykırı olduğunu, hakemin sözleşmede ödeme tarihindeki kurun esas alınacağının yazılı olduğunu ve davalının ise tanzim tarihindeki kurun esas alındığını görmediğini, davalının hizmet verdiğini ispatlayamadığını, dava konusu fatura içeriklerinin sözleşmeler ile örtüşmediğini, masraflarla igili hesaplamaların yanlış olduğunu, hakemin eksik tetkikat yaptığını, bilirkişi incelemesi yapmadığını, uzman görüşü tarafların uzman görüşü sunma zorunluluğu olmadığını ileri sürerek 10/03/2022 tarihli hakem kararının iptaline
 karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +179,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2023/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893419600)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı/borçlu Kent Kart Ege Elektronik San. ve Tic. A.Ş. arasında 21.01.2014 tarihinde Satış ve Teknik Hizmet Sözleşmesi akdedildiğini, ardından 30.06.2014 tarihinde Ek Protokol imzalandığını, bu sözleşmenin konusunu, belirlenen cihazların alıcı/Kent Kart Ege Elektronik San. ve Tic.
 
 …
@@ -178,6 +196,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Ma
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980469500)
 
 Davacı; taşınmazını kiraya verdiğini davalının gereken bakımları yapmayarak zarar verdiğini, mahkeme aracılığıyla yaptırdığı delil tespiti ile bu hususun belirlendiğini ve bu doğrultuda davalı aleyhine zarar bedelinin tahsili için icra takibi başlattığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek; itirazın iptaline ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -195,6 +215,8 @@ Davalı tarafın tespit giderine yönelik temyiz itirazının kabulü ile temyiz
 
 ## Yargıtay 9. HD 2022/17100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859799600)
+
 Davacı vekili dava dilekçesinde; davalılar arasında asıl işveren alt işveren ilişkisi bulunduğunu, davacının davalı Bayır Mühendislik Proje İnşaat Enerji Üretim ve Enerji Nakil Hat. Taah. Turizm San. ve Tic.
 
 …
@@ -210,6 +232,8 @@ Bilirkişi hesaplaması net 6.453,27 TL, kıdem tazminatı, 29.612,31 TL ihbar t
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2022/15997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859268900)
 
 Davacı vekili dava dilekçesinde; müvekkili Şirket tarafından davalı işçiye ... sözleşmesinin devamı sırasında, işçi tarafından talep edilmesi üzerine banka kanalı ile borç niteliği avans ödemesi yapıldığını, devam eden süreçte davalı işçinin emniyeti suistimal niteliğinde davranışlarda bulunduğunun tespit edildiğini ve davalının ... sözleşmesinin müvekkili Şirket tarafından haklı nedenle feshedildiğini, davalı işçi tarafından müvekkili Şirketten hiçbir hak ve alacağının bulunmadığına dair ibraname imzalandığını, davalıya verilen borç niteliğindeki avansın geri ödenmemesi nedeniyle davalı işçi aleyhine ... 21. İcra Müdürlüğünün 2018/7847 Esas sayılı dosyası ile takip yapıldığını ancak davalı tarafından icra dosyasına haksız ve kötüniyetli olarak itiraz edildiğini ... sürerek davalının itirazının iptali ile davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -227,6 +251,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/13870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854416700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -247,6 +273,8 @@ Davalı vekili cevap dilekçesinde; davacının hak etmiş olduğu primlerin öd
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2022/12743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856337000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait özel hastanede doktor olarak çalışırken ... sözleşmesinin haksız nedenle feshedildiğini, açmış olduğu işe iade davası sonucunda işe iadesine karar verildiğini ve kararın Yargıtayca onanarak kesinleştiğini, işe başlatılmak üzere işe başlatma talebinde bulunduğunu ve işverence işe davet edildiğini ancak işe davetin samimi olmadığını iddia ederek fark kıdem ve ihbar tazminatı, fark 4 aylık boşta geçen süre ücreti ile işe başlatmama tazminatının ve 4 aylık ücret ve diğer hakları için başlatmış olduğu takibe yapılan haksız itirazın iptali ile %20'den az olmayacak şekilde icra inkar tâzminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

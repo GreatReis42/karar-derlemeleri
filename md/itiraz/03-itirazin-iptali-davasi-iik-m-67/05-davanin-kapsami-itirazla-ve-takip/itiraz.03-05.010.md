@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194295100)
+
 Davacı asil dava dilekçesinde özetle; davalı borçlu ile davacının ortak olduklarını, dava dışı ... Sağlık Ürünleri San. İç ve Dış Tic.
 
 …
@@ -33,6 +35,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının iş bu davayı açmakta 
 Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde, itirazın iptali talebiyle açılan eldeki davanın ıslah yoluyla alacak davasına dönüştürülmesi mümkün ise de, davacının 26/10/2022 tarihli ıslah dilekçesi icra takibinde talep edilen toplam 34.269,77 TL alacağa vaki itirazın iptali istemi ile açılan davanın alacak davasına dönüştürülmesine ilişkin olmayıp, davacı vekilince dava dilekçesinde talep edilmeyen ve hiç dile getirilmeyen 5.329,14 TL'ye yönelik alacak isteminin ıslah ile davaya eklenerek bu miktarın davalıdan tahsili istemine ilişkin olduğundan ve ıslah yoluyla dava dilekçesinde talep edilmeyen ve hiç dile getirilmeyen bu miktarın ıslah yoluyla talep edilmesi mümkün olmadığından ilk derece mahkemesince anılan talebin reddine karar verilmesi usul ve yasaya uygun olmakla birlikte 5.329,14 TL yönünden usulüne uygun açılan bir dava bulunmadığından reddedilen bu miktar üzerinden davalı yararına vekalet ücretine hükmedilmesi usul ve yasaya aykırı olduğundan davacı vekilinin davalı yararına hükmedilen vekalet ücretine yönelik istinaf itirazları yerinde görülmüştür.
 
 ## İstanbul BAM 14. HD 2025/1731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183691000)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacının 26.719,86 USD taşıma bedeli için başlatmış olduğu takip yönünden; icra dosyasının incelenmesinde takip talebinde ve ödeme emrinde yabancı para alacağının Türk parası karşılığının İİK'nın 58. maddesinin emredici kuralına aykırı biçimde gösterilmediğinin tespit edildiği, itirazın iptali davasına konu usulüne uygun bir icra takibinin olmadığının kabulü ile (aynı yönde Yargıtay 19. Hukuk Dairesinin 2014/12593 E., 2015/9366 K. ve 24.06.2015 tarihli kararı; İstanbul BAM 17.
 
@@ -50,6 +54,8 @@ Davacı vekilinin istinaf başvurusunun esastan reddine; davalı vekilinin istin
 
 ## Kayseri BAM 6. HD 2025/1501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167371100)
+
 Takip miktarının %15 i veya sayın mahkemece uygun görülecek teminat karşılığında İİK 72/3 maddesi uyarınca icra veznesine yatırılacak paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir kararı verilmesini …
 
 …
@@ -61,6 +67,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi 'nin 2025/204 D.İş Esas-2025/206 D.İş kar
 Somut olayda; davacıya ait otel işletmesindeki su kullanımı nedeniyle davalı kurum tarafından tahakkuk ettirilen su faturasının yüksek olduğu, davalı ile yapılan görüşmelerde anlaşma sağlanamadığı ve oteldeki suyun kesilmemesi için fatura bedellerinin ödenmek zorunda kalındığı, yapılan fazla ödemenin tahsili için davalı aleyhine Antalya Genel İcra Dairesinin ... Esas sayılı dosyasında yapılan takibe haksız olarak itiraz edildiğinden bahisle ıslah edilmiş haliyle 16.055,43 TL fatura alacağı, 11.363,47 TL işlemiş faiz olmak üzere toplam 27.148,90 TL üzerinden itirazın iptali istemli eldeki dava açılmış olup, ilk derece mahkemesince yapılan yargılama sonucunda; "1- Davanın kısmen kabulü ile; davalının Antalya Genel İcra Müdürlüğünün ... E sayılı dosyasına yapılan vaki itirazın iptaline, 16.055,43 TL asıl alacak, 5.498,78 TL faiz alacağı yönünden takibin devamına, fazlaya ilişkin talebin reddine, 2-Davacının icra inkar tazminatı talebinin reddine," karar verilmiş, karara karşı taraf vekillerince istinaf kanun yoluna başvurulmuştur.
 
 ## İstanbul BAM 45. HD 2025/1416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188434700)
 
 Davalı... Hizmetleri A.Ş. vekili cevap dilekçesi ile; Radyoloji Hizmet Sözleşmesi ve Danışmanlık Sözleşmesi'nin tarafların rızası ile diğer sözleşmenin ise haklı sebeple feshedildiğini, davacının iddialarının aksine, davacının sözleşme edimlerini gereği gibi ifa etmediğini,Teknik Servis ve ...
 
@@ -83,6 +91,8 @@ gerekçeler doğrultusunda kaldırılmasına ve davanın yeniden görülmesi iç
 Asıl davada davalı-birleşen davada davacı ... vekilinin birleşen dosya yönünden istinaf nedenleri şimdilik incelenmeksizin, asıl dava yönünden istinaf başvurusunun KABULÜ ile, BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ'nin 25/01/2024 tarihli ve 2023/838 Esas 2024/71 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2025/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190697600)
 
 Davalı taraf cevap dilekçesi sunmamıştır.
 
@@ -121,6 +131,8 @@ Somut olayda, faiz alacağı yönünden davanın ıslah edildiği ileri sürülm
 
 ## Samsun BAM 3. HD 2025/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182639500)
+
 Davacı vekili 18/01/2022 havale tarihli dava dilekçesinde özetle; davalı ....'nın asıl borçlu ....'nin doğmuş ve doğacak borçlarının teminatı olmak üzere, maliki olduğu taşınmaz üzerinde 4.000.000,00-TL bedelle ipotek tesis ettiğini, müvekkili şirket'in alüminyum malzeme ve kompozit panel üretimi yapan bir şirket olup, davalı ....'nin müvekkili şirkete 734.452,52-TL borcu bulunduğunu, davalılara borcun ödenmesi, aksi takdirde ipoteğin paraya çevrilmesi yolu ile takibe geçileceği hususunda Bakırköy 26. Noterliği'nin 14.08.2020 tarihli ve .... yevmiye no'lu ihtarnamenin keşide edildiğini, ihtarnameye rağmen borcun ödenmemesi üzerine davalılar aleyhine Samsun İcra Müdürlüğü'nün ....
 
 …
@@ -132,6 +144,8 @@ Davalılar vekili 15/02/2022 havale tarihli cevap dilekçesinde özetle; Davacı
 Yapılan incemeler sonucu yukarıda açıklandığı üzere davacı şirketin takip miktarı 789.163,84 TL alacaklı olduğu, davalının ise 6 fatura bedeli 691.538,00 TL ile alacaklı olduğu tespit edilmiştir. Mahsubu sonrası davacı 97.625,84 TL alacaklı kalmaktadır. Ancak takip tarihi sonrası yapılan ödemeler olduğu davacı vekili tarafından 05/06/2024 tarihli dilekçe ile bildirilmiş olduğundan bu kez ödemelerin mahsubu ile dava tarihi itibariyle borç/alacak miktarının tespiti gerekmiştir. 28/06/2024 tarihli raporda yapılan ödemeler işlemiş faizler hesap edilmek suretiyle bulunmuştur. Bu cümleden olmak üzere 26/10/2020 tarihinde yapılan 54.756,23 TL ve 09/11/2020 tarihine yapılan 12.095,36 TL faizleri de işletilmek suretiyle kalan 12.140,27 TL masraflarda mahsup edildikten sonra davacının bakiye alacağı 48.311,31 TL tespit edilmiştir.
 
 ## Sakarya BAM 5. HD 2025/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168461300)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -186,6 +200,8 @@ Kabule göre de: davacı tarafça takipten önce gönderilen Beyoğlu 20. Noterl
 
 ## Ankara BAM 21. HD 2025/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181827800)
+
 Davacı; dava dışı sigortalı ... Seyahat ve Turizm Hizmetleri Ltd.
 
 …
@@ -221,6 +237,8 @@ Davalı vekili davaya cevap dilekçesinde özetle; davaya konu yol çalışması
 Davacı vekili ve davalı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Adana BAM 6. HD 2025/1064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166948900)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Müvekkili şirketin davacı firma tarafından takip konusu yapılan 17.317,09-TL’ lik borcunun olmadığını, dava dilekçesine konu ilamsız takibe konu edilen faturaların bedelinin müvekkili firma tarafından eksiksiz olarak davacı tarafa ödendiğini ve bu konuda taraflar arasında mutabakat bile sağlandığını, müvekkili ile davacı firma arasında hesap mutabakatı yapılmasına rağmen davacının haksız olarak icra takibi başlatmasının kötü niyetli olduğunu gösterdiğini belirterek davanın reddine, davacının takip miktarının %20’sinen aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine, yargılama giderleri ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2024/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999223600)
+
 İNCELEME Dairemizce İstanbul Asliye Ticaret Mahkemesi 14.ATM'nin 2009/419, 2011/519 Karar sayılı ilamı incelendiğinde; asıl davada davacının ... AŞ, davalıların ....ltd şti, ... olduğu; birleşen dosyada davacının ... AŞ, davalıların ... mirasçılar olduğu (...), dava konusunun itirazın iiptali istemine ilişkin olduğu, mahkemece asıl ve birleşen davadada itirazların kısmen iptaline, takibin150.000TL ipotek limiti ile sınırlı olmak üzere devamına, fazla istemin reddine, %40 icra inkar tazminatına hükmedilmesine" karar verilmiş olup kararın takibin tüm feriler dahil 150.000TL yi geçemeyeceği, takip tarihi itibarı ile 81.570,97USD 13.695TL ve sözleşmenin feshi ile muaccel hale gelmiş 1.396.428,88USD kira alacağı bulunduğu bilirkişi raporu ile anlaşıldığından açılan davanın kısmen kabulüne" şeklinde gerekçelendirildiği, asıl dava tarihinn 05.06.2009, birleşen dava tarihinin 20.05.2010 olduğu görülmüştür.
 İlk derece mahkemesinin kararı Yargıtay 11.HD'nin 2021/7582 Esas, 2023/2289 Karar sayılı 13.04.2023 tarihli ilamı ile; davalı ...'a usulüne uygun tebligat yapılmadığı gerekçesi ile adı geçen davalı yönünden bozulduğu, davalı ... ...Şti yönünden ise temyiz isteminin süreden reddine karar verildiği, bu davanın ise 11.05.2012'de açıldığı anlaşışmıştır. Menfi tespit istemine konu finansal kiralama sözleşmesi noterde düzenleme şeklinde hazırlanmış olup asıl borçluya atfen davacı şirketin adı ve altında şirket temsilcisi olarak ... ismi olduğu, davacı asilin isminin ise sözleşmede müteselsil kefil olarak yer aldığı, Ticaret Sicil kayıtlarına göre ...ve ...'ın şirketi münferiden temsile yetkili oldukları görülmektedir …
 
@@ -30,6 +32,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacılar vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2024/160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995990700)
 
 Ayrıca özel temsil yetkisinin olmadığı sonucuna varılsa bile, davalı vekilince taraflar arasında yıllardır süre gelen ilişki kapsamında vekaletname ibrazıyla söz konusu işlemlerin yapıldığı ileri sürüldüğüne göre, işbu senetlerin davacı defterlerinde de kayıtlı bulunup bulunmadığı araştırılarak, davacı şirketin dava dışı ... ile ...'ın gerek davalıya gerekse de dava dışı üçüncü şahıslara düzenlediği senetlere TBK'nın 46. maddesi uyarınca onay ve icraat verilmesi durumunda yapılan işlemin geçerli olacağı da gözetildiğinde mahkemece davalı defterlerinin bu yönüyle de incelenerek sonucu dairesinde hareket edilmesi ve ikinci aşama olarak imza incelemeleri yaptırılması gerekirken, eksik incelemeye dayalı olarak yazılı gerekçelerle davanın kabulüne karar verilmesi doğru olmamış, davalı vekilinin istinaf sebepleri bu yönlerden HMK'nın 353/1-a-(6) gereğince yerinde görülmekle kararın kaldırılarak mahal mahkemesine iadesi gerekmiştir.
 
@@ -57,6 +61,8 @@ Dosya kapsamına göre davalı .... tarafından davacılar aleyhine 30/12/2019 v
 
 ## İstanbul BAM 16. HD 2023/1648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953584100)
+
 İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesince yapılan yargılama sonucunda; "..Somut olayda; davaya konu edilen çeklerin dava dışı ...AŞ tarafından keşide edildiği, davacıların keşideci şirketin keşide tarihinde yetkilisi oldukları, davacı asillerin çek keşidecisi olmadığı, çek üzerinde şahsi sorumluluklarını gerektirir bir imza,yazı vs olmadığı, davalı tarafından dava konusu çekler sebebiyle davacılar değil dava dışı keşideci şirket ...
 
 …
@@ -66,6 +72,8 @@ GEREKÇE:Dava, İİK 72.maddesine dayalı olarak açılan menfi tespit davasıd�
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacılar vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935234600)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesince yapılan yargılama sonucunda; Detaylı, gerekçeli, denetime elverişli bilirkişi raporu doğrultusunda, senet aslındaki imzanın davacıya ait olmadığının sabit olduğu gerekçesiyle, davanın kabulü ile, İstanbul ... İcra Müdürlüğünün ... takip sayılı dosyası ile icra takibine konu yapılan 05/02/2018 düzenleme tarihli, 16/02/2018 vade tarihli, 150.000,00 TL bedelli senet nedeniyle davacının davalıya borçlu olmadığının tespitine, davacının kötüniyet tazminatı isteminin reddine karar verilmiştir.
 
@@ -78,6 +86,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## Gaziantep BAM 11. HD 2023/977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949702600)
+
 Davalı .......... Tekstil vekili, öncelikle menfi tespit davası boyutunda somut olayın irdelenmesi ve davacının dava konusu edilen alacağa yönelik kabul beyanlarının olup olmadığının değerlendirilmesi gerektiğini, zira borcun kabulünden sonra iş bu borca karşı menfi tespit davası açılamayacağını, davacının gerek ........ esas sayılı dosyalarına sundukları .......... tarihli talep dilekçelerinde TBK 188. madde hükmüne göre takas talebinde bulunmuş olmaları gerekse de ..........
 
 …
@@ -85,6 +95,8 @@ Davalı .......... Tekstil vekili, öncelikle menfi tespit davası boyutunda som
 Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığı delillere, duruşma sürecini yansıtan tutanaklara ve gerekçe içeriğine göre, mahkemece taraflar arasındaki uyuşmazlığın somut olayın özelliklerine uygun olarak belirlendiği, yargılamanın HMK'da belirtilen usullere uygun olarak yürütüldüğü, taraflarca gösterilen hükme etki edecek delillerin usulüne uygun olarak toplandığı, delillerin takdirinde ve yasa kurallarının olaya uygulanmasında bir isabetsizlik görülmediği, özellikle davanın temelini teşkil eden .......... tarihli protokolün davacıyı bağlayıcılığının ortaya konulamaması ve davacı adına imza atanların temsil yetkisinin olmaması karşısında bağlayıcı olmayan protokole göre takip yapılamayacağı, somut olayda icra mahkemesinde davacının beyanlarının alacağın ikrarı mahiyetinde olmadığı anlaşılmakla yerel mahkeme gerekçesinin yerinde olduğu, kararda kamu düzenine aykırı başkaca herhangi bir husus da bulunmadığı, kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalı ........ Tekstil San. ve Tic. Ltd. Şti. vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 ## Ankara BAM 31. HD 2023/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904597800)
 
 Davalı tarafın ödeme savunmasıyla ilgili olarak ... Şube Müdürlüğü'nden, ...
 
@@ -97,6 +109,8 @@ Mahkemece yukarıda belirtilen gerekçelerle davanın kabulüne karar verilmiş 
 Alacaklılar arasında takip arkadaşlığı bazı hallerde söz konusu olur. Bu kimi zaman zorunlu, kiminde de isteğe bağlı olabilir. Alacaklılar arasında zorunlu takip arkadaşlığı konusundaki örneklerden biri de adi ortaklığa ait bir alacağın takibi halidir. Ortakları arasında gizli temsil ilişkisi bulunmayan veya sözleşme ile veya alınan bir kararla ortaklardan birine ortaklığı temsil yetkisi verilmemiş ise adi şirketlerde, şirketin bir alacağının ancak bütün ortaklar tarafından imzalanacak ortak bir takip talebi ile icraya konulabilir. (İtirazın İptali Davaları, Dr. Adnan Değnekli - Sedat Kısa, sayfa 26-27)
 
 ## İstanbul BAM 16. HD 2023/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872809000)
 
 İLK DERECE MAHKEMESİNİN KARARI: İlk derece mahkemesinin 14.10.2022 tarihli ara kararında; "...İİK 72/3 mad. uyarınca takipten sonra açılan menfi tespit davalarında tedbir yolu ile takibin durdurulmasına karar verilemeyeceği gibi İİK 72/3 mad. uyarınca teminatsız olarak da tedbir kararı verilemeyeceği ayrıca Mahkememizin 30/09/2022 tarihli tensip tutanağının 9/A başlıklı ara kararı uyarınca harç eksikliğinin de tamamlanmadığı anlaşılmakla bu aşamada davacı vekilinin ihtiyati tedbir talebinin reddine..."karar verilmiştir.
 
@@ -113,6 +127,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekil
 
 ## İstanbul BAM 16. HD 2023/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864338900)
+
 İLK DERECE MAHKEMESİNİN KARARI: "...Dosya içerisine sunulan sicil kayıtlarının incelenmesinde; ... Ltd.
 
 …
@@ -127,6 +143,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davacı vekil
 
 ## İstanbul BAM 17. HD 2023/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858701900)
+
 İLK DERECE MAHKEME KARARI: İlk derece mahkemesince; davacının, davalı kooperatif üyesi olduğu konusunda taraflar arasında herhangi bir ihtilafın bulunmadığı, davacının 30.09.2013 tarihinde ...
 Blok D:... nolu kooperatif dairesini devraldığı, Kooperatif ana sözleşmesinin 46. maddesinde kooperatifin temsili için kooperatif başkanı ile yönetim kurulu üyelerinden birinin birlikte imzasının gerektiği, davacı tarafından ibraz edilen makbuzlarda sadece o dönemde kooperatif başkanı olan ...'in imzasının bulunduğu, davacı tarafından kooperatif başkanı ...'e yapılan ödemelerin kooperatif kayıtlarında gösterilmediği, bu sebeple kural olarak tek imza ile düzenlenen ve kooperatif kayıtlarına işlemeyen makbuzların kooperatifi bağlamayacağının kabulü gerektiği, ancak davalı kooperatifin kayıtlarına geçen başka üyelerden tahsil edilmiş olan ödeme makbuzlarında yine kooperatif başkanının tek başına imzasının bulunduğu ve bu şekilde yapılan tahsilatların teamül haline geldiğinin tespit edilmesi halinde tahsilatların kooperatif başkanı tarafından tek imza ile yapıldığı ve davalı kooperatifin bu şekilde yapılan tahsilatları benimsediğinin kabulü gerekeceğinden bu durumda davacının yaptığı ödemelerin davalı kooperatife yapılmış olduğunun kabulü gerekeceği, buna göre, incelenen defter kayıtlarından bu husus tespit edilemediğinden ve bu nedenle davacının ödeme yaptığı tarihlerde kooperatif
 adına yapılan tahsilat makbuzlarının incelenmesi ve bu şekilde yapılan tahsilatların kooperatif kayıtlarında geçip geçmediğinin tespiti gerektiğinden davalı kooperatif vekiline, davacının ödeme yaptığı tarihler arasında üyelere kesilen makbuz suretlerine ilişkin kayıtları sunması için kesin süre verildiği ve aksi taktirde eski kooperatif başkanı ...'in davacı gibi diğer üyelerden tahsil ettiği paralara ilişkin tek imzalı makbuz düzenlediğinin kabulü ile yargılamaya devam edileceğinin ihtar edildiği, buna rağmen verilen kesin süre içinde istenen kayıtlar sunulmadığından ve davalı kooperatifin kayıtlarına geçen başka üyelerden tahsil edilmiş olan ödeme makbuzlarında yine kooperatif başkanının tek başına imzasının bulunduğu ve bu şekilde tahsilatların önceki kooperatif başkanı ... tarafından tek imza ile yapıldığı ve davalı kooperatifin bu şekilde yapılan tahsilatları benimsediğinin kabulü ile sonuç olarak davacının yaptığı ödemelerin davalı kooperatife yapılmış olduğu kanaatine varıldığı belirtilerek davacının, davalıya ödediği 358.340,00 TL üyelik bedeli yönünden borçlu olmadığının tespitine karar verilmiştir.
@@ -136,6 +154,8 @@ adına yapılan tahsilat makbuzlarının incelenmesi ve bu şekilde yapılan tah
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2016/1270 Esas, 2019/366 Karar ve 29/03/2019tarihli kararının HMK 353/1a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2023/43 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851694200)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 8.Asliye Ticaret Mahkemesi'nin 07.07.2020 tarih ve 2015/275 Esas - 2020/313 Karar sayılı kararıyla; "Yukarıdaki incelenen dosyalar ve kayıtlara göre protokolde geçen her iki icra dosyasına dayanak çeklerin keşide tarihleri itibarı ile dava dışı ... nın davacı şirketin temsilcisi olmadığı, davacı tarafça dayanılan protokol tarihinin İst. ... İcra Müd.nün ...
 
@@ -152,6 +172,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## Kayseri BAM 6. HD 2023/14 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848641000)
+
 Davalı vekili cevap dilekçesinde özetle; davacının ileri sürdüğü hususların sırf müvekkilinin alacağına kavuşmasına engellemek ve de geciktirmek maksadıyla ileri sürülmüş hukuki dayanaktan yoksun iddialar olduğunu, davacıların aleyhlerinde başlatılan takibe istinaden işbu davada ileri sürmüş oldukları hususlarda Kayseri 2.
 
 …
@@ -165,11 +187,15 @@ HMK 353/1-b.2 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istina
 
 ## İstanbul BAM 37. HD 2022/2885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831015400)
+
 K A R A R Dava, menfi tespit istemine ilişkindir. Bakırköy 6. Sulh Hukuk Mahkemesince, "... Somut olayda, davacı tarafça kira sözleşmesinin teminatı olarak verildiği öne sürülerek dava açılmış ise de davacı ile davalı arasında kira sözleşmesi bulunmadığı gibi davacının kefil olarak imzaladığı dosya içerisinde bulunan kira sözleşmesinde de davalı taraf değildir. Mahkememiz 3. Celsesinde de davalı ile arasında kira sözleşmesi bulunmadığının davacı tarafça beyan edildiği, Öte yandan taraflar arasında takibe dayanak senedin davalının taraf olmadığı kira sözleşmesinin teminatı olarak verildiği noktasında uyuşmazlık bulunduğu gibi davacı dayanağı kira sözleşmesinde de takibe esas senedin teminat olarak verildiğine dair bir belirtimde bulunmamaktadır. Bu nedenle kambiyo niteliğinde olan senetten kaynaklanan menfi tespit davalarında T.T.K.'nın 4.maddesi uyarınca görevli mahkemenin Ticaret Mahkemesi olması nedeniyle mahkememizin görevsizliğine ..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 4. Asliye Ticaret Mahkemesi ise, "...
 Yapılacak yargılamada öncelikle yapılacak iş ,fiili bir araç kiralama olup olmadığı ,araç kiralama sözleşmesinin dava dışı ...tarafından hangi sıfatla akdedildiği,yetkisiz temsilci,vekaletsiz iş görme ,vekalet ilişkisi,ticari temsilci sıfatlarına haiz olup olmadığı ,sözleşmenin geçerli olup olmadığı hususları olmakla iş bu konunun Sulh Hukuk Mahkemesi görevinde olduğu ,yukarıdaki içtihat uyarınca da sulh hukuk mahkemesinin görevli olduğuna dair karşı görevsizliğe ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.Teminat senedi bir sözleşmeye güvence olarak ileri sürülen, sözleşmeye konu olan iş eksik veya hiç yapılmazsa karşı tarafın zararını tazmin etmek üzere karşılıklı menfaat ilkesine göre hazırlanmış güvence belgesidir. Ayrıca, teminat senetlerinin düzenlenmesi konusunda dikkatli olunması gereken hususlar vardır. Teminat senetlerinde senedin teminat senedi olduğu açıkça senet metninde belirtilmeli ya da senede atıf yapılarak ayrıca teminat senedine konu olan sözleşme de hazırlanarak senedin teminat senedi olduğunun belirlenebilir olması sağlanmalıdır.
 Borç senedi ise; herhangi para veya mal borcuna ilişkin vadesi, tutarı belirlenmiş tarafların bilerek, isteyerek vardığı anlaşma üzerine ödeme sözü niteliği taşıyan imzalı kıymetli evrak, bonodur. Dosya kapsamından, menfi tespit davasına konu Bakırköy ... İcra Müdürlüğünün ... esas sayılı dosyasının, kambiyo senetlerine özgü haciz yolu ile başlatılmış bir takip olduğu ve takip dayanağı senedin kambiyo senedi vasfına haiz olduğu, senet üzerinde açıkça teminat senedi olduğuna dair ibare bulunmadığı, dosya içerisinde taraflar arasında düzenlenmiş herhangi bir kira sözleşmesi bulunmadığı, bu nedenle davanın kambiyo hukukundan kaynaklandığı ve mutlak ticari dava niteliğinde olduğu anlaşılmakla uyuşmazlığın Bakırköy 4. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 16. HD 2022/2017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833879600)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 18. Asliye Ticaret Mahkemesi 23/01/2020 tarihli 2017/1045E.-2020/45K.
 

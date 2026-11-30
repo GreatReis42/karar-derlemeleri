@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2025/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170357400)
+
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili aleyhine bonoya dayalı icra takibi başlattığını, bonodaki el yazısıyla yazılan kısım ile bononun altındaki imzaların müvekkiline ait olmadığını, müvekkilinin okuma yazma bilmediğini, imza atamadığını, tüm resmi işlemlerini parmak iziyle yaptığını, taraflar arasında hiçbir hukuki ilişki bulunmadığını, hayvancılık ile uğraşan müvekkilinin yılın belli zamanlarında yaylada göçebe olarak yaşadığını, 2016 yaz aylarında 3-4 aile ile ve hayvanlarla birlikte ... köyüne gittiklerini, bölgeden korucubaşı olarak sorumlu olan ve halk arasında ağa olarak bilinen davalı alacaklı ...'un o bölgede göçebe kalanları yanına çağırdığını, müvekkilinin arkadaşlarıyla birlikte davalının yanına gittiğini, davalının müvekkili ve arkadaşlarının kimliklerini alarak ayrıldığını, biraz zaman geçtikten sonra karakola bildirmek için müvekkilinden ve arkadaşlarından elindeki kağıdı imzalanmasını istediğini, müvekkilinin okuma yazması olmadığını söylemesine rağmen imzalaması istendiğinden kağıdı karalayıp vermek zorunda kaldığını, belgenin senet niteliğinde olmadığını, daha sonra kötüniyetli olarak müvekkili adına bono düzenlenip icraya konulduğunu,
 yapılan inceleme sonucunda imzanın müvekkiline ait olmadığının tespit edileceğini belirterek müvekkilinin icra dosyası nedeniyle borçlu olmadığının tespitine, bononun iptaline ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -39,6 +41,8 @@ ilişkinin varlığını ispatlayamadığı gerekçesiyle davacı tarafın daval
 Yukarıda ayrıntılarıyla açıklanan bilgi ve belgelere göre, davacı her nekadar imza inkarıyla birlikte bedelsizlik iddiasına dayalı menfi tespit talebinde bulunmuş ise de, davacının 17/07/2018 tarihli savcılık şikayet dilekçesi ile Eruh İcra Hukuk Mahkemesinin 21/11/2019 tarihli tanık beyanında da anlaşılacağı üzere davacının senetteki imzayı ikrar ettiği anlaşıldığından senetteki imzanın davacıya ait olduğunun kabulü gerekir. Bedelsizlik iddiası yönünden ise, ispat yükü davacı üzerindedir.
 
 ## Kayseri BAM 6. HD 2025/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140812200)
 
 Davalı ... Vekili istinafa cevap dilekçesinde özetle; İstinafa cevap dilekçesinde arz ve izah edilen ve mahkemece re'sen nazara alınacak nedenlerle; davacı tarafın istinaf başvurusunun esastan reddine, Kayseri 2.
 
@@ -87,6 +91,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Tekirdağ BAM 4. HD 2025/753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169693600)
+
 Davacı vekili 26.05.2025 havale tarihli istinaf başvuru dilekçesinde özetle; ...İcra Dairesi'nin.... Esas sayılı dosyasındaki icra takibine konu her biri 175.000,00 TL değerindeki iki senedin, 01/10/2019 tarihli satış sözleşmesine bağlı teminat senedi olduğunu, sözleşmeden kısmen dönüldüğünü, devredilen taşınmaz bedelinin banka havalesiyle ödendiğini ve senetlerin güven ilişkisiyle geri alınmadığını, gerçek borç ilişkisi bulunmadığını, kardeş olan şirket yetkililerince senedin haksız takibe konulduğunu ve bu hususların dosyadaki satış sözleşmesi, tapu kayıtları ve ticaret sicil kayıtlarıyla desteklendiğini, her ne kadar İlk Derece Mahkemesi tarafından yazılı delil şartı gerekçesiyle davanın reddine karar verilmiş ise de, bu kararın usul ve yasaya aykırı olduğunu ileri sürerek istinaf incelemesi neticesinde kaldırılmasını talep etmiştir.
 
 …
@@ -98,6 +104,8 @@ Dava; taşınmaz satım sözleşmesi sebebiyle imzalanan bono nedeniyle borçlu 
 Menfi tespit davalarının bazı türlerinde, kural olarak ispat yükü davalı alacaklıya düşmekte ise de, bu kural mutlak nitelikte olmayıp, bir kambiyo senedinin teminat amacıyla verildiğinin ve bedelsiz kaldığının iddia edilmesi suretiyle açılan menfi tespit davasında ispat külfeti, değişen ispat yükü çerçevesinde davacı borçluya düşmektedir. Somut olayda da davacının iddiasını ileri sürüş biçimi dikkate alındığında üç aşamalı bir ispat yükü altında olduğunun kabulü gerekir. Davacı ilk olarak bononun teminat amacıyla verildiğini, bu teminatın sözleşmeye konu taşınmazları devretme vaadine karşılık olduğunu, sonrasında da bononun teminat amacının işlevsiz kaldığını yani bedelsiz kaldığını ispat yükü altındadır.
 
 ## Ankara BAM 22. HD 2025/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146548800)
 
 Davacı vekili, müvekkilleri aleyhine davalı tarafından Ankara 13.İcra Müdürlüğü’nün 2021/12158 Esas sayılı icra takibinin başlatıldığını, takibe dayanak bononun ... Grup Oto. Turizm İnş.
 
@@ -127,6 +135,8 @@ Dairemizin 11/06/2018 tarih ... Esas ... Karar sayılı ilamı ile; davaya konu 
 Şirketine karşı açtığı menfi tespit ve istirdat davasının reddine, davalı ... Factoring A.Ş.'ne karşı açtığı istirdat davasının reddine, birleşen dava yönünden ise, davalı ... Ltd. Şirketine karşı açtığı menfi tespit davasının derdestlik sebebiyle, HMK'nın 114/1-ı ve 115/2. maddelerince usulden reddine, davalı ... Factoring A.Ş.'ne karşı açtığı menfi tespit davasının dava açıldıktan sonra davaya konu ... keşide tarihli 16.200,00 TL bedelli çekin davalı ... .. Ltd. Şti. tarafından bedeli ödenerek davalı ... Faktoring A.Ş.'den iade alındığı anlaşıldığından konusu kalmayan davanın esası hakkında karar vermeye yer olmadığına karar verilmiştir.
 
 ## Tekirdağ BAM 4. HD 2025/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141554700)
 
 Davalı ....... vekili cevap dilekçesinde özetle; ....... İcra Hukuk Mahkemesinin .......
 
@@ -161,6 +171,8 @@ Tüm bu açıklamalar ışığında somut olaya gelince; davacı, davalıya dava
 
 ## İstanbul BAM 12. HD 2025/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134886100)
+
 GEREKÇE: Dava, teminat amacıyla boş olarak verildiği ancak anlaşmaya aykırı olarak doldurulduğu ve bedelsiz kaldığı ileri sürülen bonoya dayalı icra takibi nedeniyle borçlu olunmadığının tespiti istemine ilişkindir. Dairemizin 07/09/2018 tarihli ilamında, davaya konu senet hakkında görülmekte olan Çorlu 2. Asliye Ceza Mahkemesi'ndeki davanın sonucunun bekletici mesele yapılması gerektiği belirtilmiş, mahkemece ceza davasının sonucu beklenmiş ve sanık-davalı ... hakkında teminat olarak aldığı senedi teminat durumu ortadan kalkmasına rağmen, karşılığı olmadığını bilerek, senedin eksik kısımlarını sonradan düzenleyerek işleme koymakla üzerine atılı bedelsiz senedi kullanmak suçundan eylemine uyan TCK'nın 156/1. maddesi uyarınca 5 ay hapis ve 80-TL adli para cezasıyla cezalandırılmasına, nihai olarak hükmün açıklanmasının geri bırakılmasına karar verilmiştir.
 Söz konusu karara karşı sanık-davalı tarafından Anayasa Mahkemesi'ne yapılmış bireysel başvurusu sonucunda, ... başvuru nolu ve 14/12/2023 tarihli kararıyla hükmün açıklanmasının geri bırakılması kararı açısından adil yargılanma hakkının ihlal edildiği gerekçesiyle, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere kararın mahkemeye gönderilmesine karar verilmiştir. UYAP üzerinden yapılan incelemede, Anayasa Mahkemesi'nin kararına istinaden Çorlu 2. Asliye Ceza Mahkemesi'nin 2024/207 esas ve 2024/736 karar sayılı dosyasında yeniden yargılama yapılmış ve 24/10/2024 tarihli nihai kararla, sanığın üzerine atılı suçun oluşabilmesi için senedin bedelsiz kaldığının yazılı delille ispatının zorunlu olduğu, bu haliyle sanığın üzerine atılı suçu işlediğine dair her türlü şüpheden uzak yeterli delil bulunmadığından sanığın beraatine karar verildiği tespit edilmiştir. Bu karara karşı katılan-davacı ... vekilinin istinaf yoluna başvurduğu ve dosyanın Tekirdağ BAM 4. CD'nin 2025/362 E. sırasına kaydedildiği, incelemesinin sonuçlanmadığı tespit edilmiştir. TBK'nın 74. maddesi gereği ceza hakimi tarafından tespit edilen maddi vakıa hukuk hâkimini bağlar.
 Bu durumda ve yukarıda yazılan hukuki durumda meydana gelen değişmeler doğrultusunda, davacı tarafça delil olarak dayanılan kesinleşmemiş beraat kararı verilmiş Çorlu 2. Asliye Ceza Mahkemesi'nin 2024/207 esas ve 2024/736 karar sayılı dosyası celp edilip incelenerek, mahkemece gerekli görülmesi halinde işbu dava yönünden bekletici mesele yapılıp sonucuna göre bir karar verilmesi için, söz konusu ceza davası kararının değerlendirilmesi gerektiği gerekçesiyle, kararın kaldırılmasına ve dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir. Açıklanan nedenlerle, davalı vekilinin istinaf sebebi yerinde görülmekle başvurusunun kabulü ile hükmün kaldırılarak, davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -168,6 +180,8 @@ Bu durumda ve yukarıda yazılan hukuki durumda meydana gelen değişmeler doğr
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne; Tekirdağ Asliye Ticaret Mahkemesi'nin 10/02/2022 Tarih 2022/25 Esas - 2022/128 Karar sayılı kararının HMK'nın 353(1)a-6 maddesi gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Yatırılan 1.793 …
 
 ## İstanbul BAM 16. HD 2025/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129179700)
 
 MAHKEME KARARI: İstanbul 12.Asliye Ticaret Mahkemesi'nin 22/06/2023 tarihli 2022/497E. - 2023/560 K. sayılı kararıyla; "...davacı tarafa dava dilekçesinde dayanak iddialarını ispata yarar yazılı belge ve delillerini sunması için kesin süre verilmiş davayı ispatlar nitelikte bilgi ve belgenin davacı tarafça süresi içinde sunulmadığı anlaşılmış olup davacı vekili davacı aleyhine başlatılan 3 adet bonoya dayalı takipte bonoların bedelsiz olduklarını iddia ederek menfi tespit isteminde bulunmuş olup ayrıca senet metinlerinde malen kaydı bulunmakta ve inançlı işlem ile senetlerin tanzim edildiği iddiasında bulunmaktadır davalı şirket dava konusu bonolarda lehtar konumunda olup davacı keşidecidir dava konusu bono kambiyo vasfında olup senedin tanzim sebebinde talil yapan davacı bedelsizliğe yönelik iddiasını yazılı delil karşısınında kesin deliller ile ispat etmelidir.
 Davacı tarafa delillerini ibraz etmesi için kesin süre verilmiş ve mevcut delil durumuna göre karar verileceği hususu ihtar edilmiş davacı tarafından iddiasını ispatlaması gereken davacının bildirdiği deliller toplanmış olup dava konusu bonoların bedelsiz olduğu iddiasının davacı tarafından yazılı ve kesin deliller ile ispatlanamaması nedeni ile davanın sübut bulunmadığından reddine" karar verilmiştir.
@@ -177,6 +191,8 @@ Davacı tarafa delillerini ibraz etmesi için kesin süre verilmiş ve mevcut de
 G E R E K Ç E: Dava, icra takiplerinden sonra açılan ve bonodan kaynaklanan menfi tespit davasıdır. Mahkemece davanın reddine karar verilmiş …
 
 ## Ankara BAM 22. HD 2025/436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142425200)
 
 Davacı vekili, müvekkilinin "..." unvanı ile Talatpaşa Bulvarında saz (bağlama) imalatı yaptığını, bu sazların imalatı için, sazların kalitesine, çeşitlerine göre farklı farklı ağaç türleri gerektiğini, saz imalatları için gereken kayın, akağaç, ceviz, maun, dışbudak, dut ağaçları için keresteci davalı ... ve hammaddeci ... ile ön görüşmeler yapıldığını, davalılarca hammadde ve işleme yapılarak malzemelerin gönderilmesi hususunda bir uzlaşmaya varılınca davalı ... adına 2.000'er TL'lik 25 adet senet verildiğini, ...'nun işleme yaptığını, bu malların hammaddesini diğer davalı ...'in temin ettiğini, bu kişilerin beraber çalıştığını, senetlerin ödemeleri başladığı, ilk senedin vadesi geldiği anda malların da Ankara'da bulunan davacının işyerine işlemeleri yapılmış olarak teslimatının başlayacağının kararlaştırıldığını, senetlerden 2 adetinin ödendiğini, anlaşmadan itibaren 2 ay geçmesine karşın davalının üzerine düşen yükümlülükleri yerine getirmeyince, davacının ...'yu arayıp durumun nedenini sorduğunu, davalıların ekonomik olarak sıkıntıya girdiklerini, bu nedenle malları teslim edemeyeceklerini, davacının verdiği senetleri ve ödenen paraların iadesini istediğini, ancak davalıların
 senetleri iadeye yanaşmadıklarını, davalıların Ankara 20.
@@ -194,6 +210,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, takibe dayanak bon
 Davaya konu bono malen kaydını içermekte olup, bu kayıt karşısında bedelsizlik bakımından açılan menfi tespit davasında da ispat yükü davacı borçludadır. Bedelsizlik iddiası, 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı TTK) 687. maddesi anlamında bir kişisel def’idir. Bedelsizlik bir kişisel def’i olduğundan lehtar tarafından hamile karşı ileri sürülebilir. Ancak borçlu, hamilin çekleri bilerek kendi zararına devraldığını kanıtlamak şartıyla hamile karşı da bedelsizlik def’ini ileri sürebilir.
 
 ## İzmir BAM 11. HD 2025/395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125659100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı aleyhine başlatılan icra takibinde takibe dayanak olarak gösterilen 5 adet çek olduğu, davacı tarafça davalıya 80.000,00 TL'den fazla ödeme yapıldığının beyan edildiği görülmüş olmakla davalıya yapılan ödemelerin takibe konu çeklere ilişkin olduğu hususunu ispatlar ve ödeme miktarının şüpheye mahal bırakmayacak şekilde belirlenmesini sağlar kayıt ve delillerin davacı tarafça dosyaya sunulmadığı, dava dilekçesine ekli ödeme belgelerinin takibe dayanak çeklere ilişkin olduğunu gösterir herhangi bir kaydın dosyada mevcut olmadığı, dava konusu icra takibi kambiyo senetlerine mahsus icra takibi olup, dayanılan kayıtların kambiyo senedi olması nedeni ile davacı tarafından borçlu olunmadığına ilişkin iddianın da aynı ispat değerinde deliller ile ispatlanması gerektiği, davacının yaptığını iddia ettiği ödemelerin takibe dayanak çeklere ilişkin olup olmadığını gösterir kayıt tespit edilememekle birlikte başkaca yan delillerle de bu hususun belirlenemediği, davalının takibe konu çeklere dayalı alacağın tahsil edildiğine ilişkin kabulünü içerir herhangi bir delilin de davacı tarafça dosyaya sunulmadığı, bu haliyle yapıldığı iddia

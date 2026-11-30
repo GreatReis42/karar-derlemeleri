@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/3438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226079900)
+
 Mahkemece bozmaya uyularak verilen karar taraf vekillerince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 02.06.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -39,9 +41,13 @@ fazlaya ilişkin istemin reddine, davacıların manevi tazminat talebinin kısme
 
 ## Yargıtay 3. HD 2026/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217797500)
+
 Somut olay bir destekten yoksun kalma tazminatı değildir. Bu nedenle destekten yoksun kalma tazminat ilkeleri doğrultusunda hesaplama yapılması hatalıdır. Çocuğun 22 yaşına kadar tüm bakım masraflarının hesaplanıp kusurlu bulunan hekime yükletilmesi de hatalıdır. Hasta ile hekim arasındaki sözleşme gereği hekim sorumluluklarını yerine getirememesi sonucu hasta beklentisi karşılanmadığı durumda yukarıda belirtildiği gibi zarar belirlenemiyorsa TBK 50/2 maddesi kapsamında hâkim, “uğranılan zararın miktarı tam olarak ispat edilemiyorsa hâkim, olayların olağan akışını ve zarar görenin aldığı önlemleri göz önünde tutarak, zararın miktarını hakkaniyete uygun olarak belirler.” Bu kapsamda hâkimin zararı maddi tazminat olarak değil manevi tazminat altında belirlemesi yerinde olacaktır.
 
 ## Yargıtay 3. HD 2026/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231214500)
 
 Davacılar vekili; müvekillerinin oğlu ...'in 18.06.2011 tarihinde köyün 500 metre kadar uzağındaki davalıya enerji nakil hattı direğine tırmanması sonucu elektrik çarpmasına maruz kaldığını, direğin 6-7 metre yüksek olduğunu ve direğe çıkmayı önleyecek herhangi bir önlemin alınmadığının olay yeri tutanağında da belirttiğini, 11.09.2013 tarihli hastane raporunda elektrik çarpması sebebiyle sağ gözde körlük ve sol gözde de görme kaybı yaşandığının belirtildiğini, köyün elektrik direklerinde direğe çıkmayı önleyici herhangi bir önlem alınmaması sonucu davacıların çocuğunun ağır şekilde yaralandığını, davacının ileriki yaşantısında iş kaybı yaşayıp ailesine ve kendisine katkı sunamayacağını, sağlık raporuna istinaden vesayet altına alındığını, ne kendisinin ne de yakınlarının geçimini sağlayacak gelir elde etmekten uzak olduğunu, ömür boyu sürekli olarak başkasının yardımına muhtaç olduğunu, davacıların çocuğunun uğradığı maddi ve manevi zararın hizmet kusuru çerçevesinde davalı şirketçe tazmin edilmesini sağlamak için davayı açtıklarını ileri sürerek; olay tarihinden itibaren yürütülecek yasal faizlerle birlikte 1.000,00 TL maddi, 70.000,00 TL manevi olmak üzere fazlaya ilişkin
 hakları saklı kalmak kaydıyla toplam 71.000,00 TL tazminatın davalıdan tahsilini talep etmiştir.
@@ -62,6 +68,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 371. Maddesi uyarınc
 
 ## Yargıtay 4. HD 2025/16777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1229067800)
+
 Davacılar vekili dava dilekçesinde; davacılardan ...'in eşi, diğer davacıların annesi olan ... 05.04.2010 tarihinde rahatsızlandığını, davacı tarafın hastayı ... ... ... Devlet Hastanesi acil servisine götürdüğünü, davalı ... bünyesinde görev yapan ve acil serviste nöbetçi doktor olan davalı ...'in(Direk) hastaya yanlış ve kusurlu müdahalede bulunduğunu, hastayı hastaneye kabul etmediğini, hastanın sevki için davacıların ambulans isteklerini kabul etmediğini, davacı tarafın hastayı kendi araçları ile başka bir hastaneye sevk ederken hastanın yolda hayatını kaybettiğini, davalı doktor ...'in haksız eylemi nedeniyle davacıların yakınının vefat ettiğini, davalı doktorun ve davalı ...
 
 …
@@ -77,6 +85,8 @@ Somut olayda; davalı ... bünyesinde görev yapan ve acil serviste nöbetçi do
 Yukarıda (3) numaralı bentte açıklanan nedenlerle davacılar ..., ... ve ... vekilinin davalı ...'e yönelik temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/6296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207454700)
 
 Davacı vekili; müvekkilinin müteveffa eşi ....'ın 21.12.2015 tarihinde davalı şirket hastanesinde davalı doktor tarafından mide küçültme ameliyatına alındığını, 24.12.2015 tarihinde taburcu edildiğini, 2 gün sonra ağrılarının artması nedeniyle davalı şirket hastanesine başvurduğunu, burada gerekli tetkikler yapılmadan serum verilip eve yollandığını, aynı ağrıların tekrar artması üzerine 28.12.2015 tarihinde davalı şirket hastanesine başvurduğunu, yoğun bakıma alındığını, 40-50 gün kadar davalı şirket hastanesinin yoğun bakımında kaldıktan sonra yoğun bakım ünitesinin yetersizliği nedeniyle dava dışı üniversite hastanesine sevk edildiğini ve burada 10 gün daha yoğun bakım tedavisi görüp 24.02.2016 tarihinde vefat ettiğini, davalı şirket ve davalı doktorun müteveffada gelişen komplikasyona müdahalede kusurlu olduklarını belirterek, fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL maddi tazminat ile 10.000,00 TL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep etmiş;
 17.05.2023 tarihli ıslah dilekçesiyle 1.280.041,11 TL destekten yoksun kalma tazminatı ile 10.000,00 TL manevi tazminatın 24.02.2016 olay tarihinden itibaren mevduata uygulanan en yüksek faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
@@ -96,6 +106,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 3. HD 2025/5289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184236700)
+
 Davacılar vekili; 1984 doğumlu murisleri ... davalı şirkete ait Hastanede, davalı doktor tarafından 09.06.2004 tarihinde ameliyatla safra kesesinin alındığını, ameliyat sonrası iyileşemeyen ... rahatsızlığını dile getirmek üzere aynı Hastane ve doktora aralıklarla üç kez gitmesine karşın gerekli tıbbi müdahalenin yapılmadığını, ...
 
 …
@@ -114,6 +126,8 @@ Davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 3. HD 2025/2007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156034200)
+
 Davacılar vekili; müvekkillerinin oğlu ...'in 03.10.2011 tarihinde öğrenci olduğu okulun bahçesinde davalılardan ... tarafından darp edildiğini ve Devlet Hastanesinde bir müddet tedavi edildiğini, ardından Adana iline sevk edildiğini ve 09.12.2011 tarihinde tedavi edildiği hastanede kurtarılamayarak vefat ettiğini, olayın davalılardan ...'ın anlattığı gibi olmadığını, sadece itekleme ile yüzdeki derinin kalkarak sıyrılmasının mümkün olmadığını, davalı ...'ın meydana gelen olayda kasti hareket ettiği ve kusurlu olduğunu, davalılardan anne ve babanın ise çocukları üzerinde gözetim ve denetim görevlerini özenle yerine getirmediklerini, bu nedenle çocuklarının fiillerinden sorumlu olduklarını, müvekkillerinin çocuklarının ölümü nedeni ile onun maddi desteğinden yoksun kaldıklarını ileri sürerek; 3.000,00 TL maddi ve 50.000,00 TL manevi tazminatının davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -130,6 +144,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanunun Geçici 3. maddesi atfı
 
 ## Yargıtay 3. HD 2025/1723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170287700)
+
 Davacılar vekili; müvekkillerinin anneleri ...'nın 18.08.2017 tarihinde karın bölgesinden sancılanması üzerine davalı hastaneye götürdüklerini, davalı hastanenin acil servisinde yapılan ilk kontrollerde safra kesesinde taş olduğu ve yatışının yapılması gerektiğinin belirtilmesi üzerine davalı doktor ... tarafından ameliyata alındığını, ameliyat sırasında aort yan damarında kesi oluşması üzerine kalp damar cerrahı ile ameliyatın devam ettiğini, ameliyat sonrası yoğun bakıma alındığını, aynı gün kesiden kaynaklı kanamanın tekrar başlaması üzerine yeniden ameliyat olup, ameliyat sonrası tekrar yoğun bakıma a1ındığı 19.08.2017 tarihinde vefat ettiğini belirterek, operasyon esnasında aort yan damarlarında yapılan hatalı kesiden kaynaklı kanama nedeniyle ölüm olayında sorumlu olmaları nedeniyle fazlaya ilişkin hakları saklı tutularak davalılardan 2.000,00 TL destekten yoksun kalma tazminatı ile 1.000,00 TL hastane ve defin gideri zararı ve 600.000,00 TL. manevi tazminatın tahsilini talep etmiş, yargılama sırasında verdiği 12.03.2021 tarihli dilekçe ile hastane ve defin masraflarına ilişkin 1.000,00 TL maddi tazminat talebini atiye bırakmıştır.
 
 …
@@ -145,6 +161,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142127700)
 
 Davacılar vekili; murisleri ...'in artan bel ve kalça ağrıları nedeniyle davalı ...
 
@@ -163,6 +181,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 
 ## Yargıtay 3. HD 2025/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151321200)
+
 Davalı ...
 
 …
@@ -176,11 +196,13 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Mahkemeleri Kanunu'nun Ge�
 
 ## Yargıtay 4. HD 2024/8414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097236300)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
 
-Davacılar vekili dava dilekçesinde; müvekkillerinin eşi ve babaları olan İhsan Kızılgöz’ün sürücüsü olduğu araç ile davalı ...'in sürücüsü ve davalı ...'nın maliki olup davalı ... firması adına yolcu taşıyan otobüsün 10.07.2000 tarihinde karıştığı trafik kazası sonucunda İhsan Kızılgöz'ün vefat ettiğini, davalılara ait otobüsün Türkiye Genel Sigorta AŞ tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) ile sigortalı olduğunu belirterek fazlaya ilişkin talep hakkı saklı kalmak kaydıyla davacı ... için 10.000,00 TL manevi, 110,00 TL maddi, davacı ... için 7.500,00 TL manevi, 100,00 TL maddi, davacı ... için 7.500,00 TL manevi, 100,00 TL maddi tazminat olmak üzere toplam 25.310,00 TL tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davacılar vekili dava dilekçesinde; müvekkillerinin eşi ve babaları olan ...’ün sürücüsü olduğu araç ile davalı ...'in sürücüsü ve davalı ...'nın maliki olup davalı ... firması adına yolcu taşıyan otobüsün 10.07.2000 tarihinde karıştığı trafik kazası sonucunda ...'ün vefat ettiğini, davalılara ait otobüsün Türkiye Genel Sigorta AŞ tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) ile sigortalı olduğunu belirterek fazlaya ilişkin talep hakkı saklı kalmak kaydıyla davacı ... için 10.000,00 TL manevi, 110,00 TL maddi, davacı ... için 7.500,00 TL manevi, 100,00 TL maddi, davacı ... için 7.500,00 TL manevi, 100,00 TL maddi tazminat olmak üzere toplam 25.310,00 TL tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
 
@@ -198,6 +220,8 @@ Değerlendirme bölümünün (2) numaralı bentlerinde açıklanan nedenlerle da
 …
 
 ## Yargıtay 3. HD 2024/4519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117695800)
 
 1\.
 

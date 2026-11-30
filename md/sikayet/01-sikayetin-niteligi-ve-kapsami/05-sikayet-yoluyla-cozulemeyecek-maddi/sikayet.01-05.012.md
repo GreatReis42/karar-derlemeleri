@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935863300)
+
 Ve ... tarafından imzalandığı, belgenin içeriği incelendiğinde, TBK'nın 184.maddesinde karşılığını bulan alacağın devri sözü verme niteliğinde olduğu ve mevcut haliyle alacağın temliki sözleşmesi değil alacağın temlikinin şartlara bağlı olarak taahhüt edildiği sözleşme olduğu, bu taahhüde dayanılarak alacağın temlik edildiğinin dar yetkili icra mahkemesince değerlendirilemeyeceği anlaşılmakla, icra müdürlüğünün şikayete konu işleminin usul ve esas yönünden hukuka uygun olduğu dikkate alınarak Mahkemece şikayetin reddine karar verilmesi gerekirken, şikayetin kabulüne karar verilmesi isabetsizdir..." İstinaf kararının usul ve yasaya aykırı olması sebebi ile Yargıtay nezdinde temyiz yoluna gidilmiş ise de, Yargıtay 12.Hukuk Dairesi'nin 2022/7860 Esas ve 2023/470 Karar sayılı kararı ile istinaf mahkemesi kararının onandığını, Yargıtay tarafından verilen ONAMA kararı ile temliğin geçerliliğine ilişkin bir karar verilmemiş olup, sadece dar yetkili icra mahkemesi tarafından bu hususta bir karar verilmesinin usul ve yasaya aykırı olduğunun belirtildiğini; bu karara rağmen davalılardan ... A.Ş.'nin henüz onama kararı taraflarına tebliğ dahi edilmeden dosya alacağını diğer davalı ... İnş.
 Ve Tic. A.Ş.' ye yeniden temlik ettiğini; esasen davalı ...A.Ş.'nin müvekkili Banka alacağını usul ve yasaya aykırı olarak ve tasarruf yetkisi bulunmamasına rağmen diğer davalıya temlik ettiğini; iş bu temliğin geçersiz olduğunu,... firmasının icra dosyasına sunmuş olduğu talep ile Yargıtay onama kararı ile müvekkili Bankanın alacaklı sıfatının kaldırılmasını talep etmekte olduğunu; dolayısı ile davalı taraf müvekkil Bankanın 2018 tarihli taahhütname başlıklı belge gereğince alacaklı sıfatında olduğunu, davalı ... firmasının alacağa ilişkin tasarruf yetkisinin olmadığını bilmekte olduğunu; buna rağmen müvekkili Bankadan mal kaçırmak kastı ile yapılan bu işlemin yok hükmünde olduğunu, Borçlar Kanunu m.
 
@@ -30,6 +32,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davacının istinaf başvurusunun 
 
 ## Ankara BAM 22. HD 2023/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945870100)
+
 Mahkemece, davalı/alacaklı tarafından davacılar/borçlular aleyhine Ankara 18. İcra Müdürlüğünün 2017/1294 Esas sayılı dosyası ile bonoya istinaden kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığı, davacılarca her ne kadar takibe konu senedin teminat senedi olduğunu ve yukarıda belirtilen sözleşmelerin teminatı olarak verildiğini belirterek, söz konusu bono nedeniyle davacıların borçlu olmadığının tespitini talep etmiş ise de; gerek Ankara 1.
 
 …
@@ -38,6 +42,8 @@ Ankara 1.İcra Hukuk Mahkemesinin 2017/98Esas sayılı dosyasının incelenmesin
 Ciro edilemez." ibaresinin yer aldığı, senette yazılı bu ibarelerde senedin hangi ilişkinin teminatı olduğu yazılı olmadığı gibi, borçlu tarafça sunulan 12.12.2014 tarihli Garanti Sözleşmesinde takibe konu senede ilişkin herhangi bir atıf yapılmadığı, ayrıca alacaklı tarafından da bu iddianın kabul edilmediği, bu itibarla davanın reddine ilişkin mahkeme kararının yerinde olduğu, dosya kapsamı, ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vaka ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık olmadığı anlaşıldığından, davacı borçlular vekilinin istinaf başvurusunun esastan reddine karar verilmiştir...'' gerekçesiyle verilen kararı bakımından istinaf talebinin reddine karar verilmiştir.Yargıtay 12.HD ce 03.06.2020 tarihinde onanarak kesinleşmiştir.
 
 ## Adana BAM 9. HD 2023/1117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967781100)
 
 Davalı vekili cevap dilekçesi ile; müvekkilinin taşıyanı olduğu geminin taşıma sözleşmesi ve konşimento tahtında yükleme işlemlerinin tamamlanması akabinde sefere başlamış ve boşaltma limanı Mersin'e ulaştığını, ancak müvekkili şirketin taşımaya ve taşıma sözleşmesine ilişkin olarak muaccel hale gelen navlun ve demuraj/bekleme ücreti alacağı defalarca talep edildiği ancak bakiye 4.291.227,07 ABD Doları navlun ve demuraj alacağı ödemekten imtina edildiğini, davanın öncelikle usulden, her halükarda esastan reddine, davacı aleyhine alacak miktarının %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -52,6 +58,8 @@ D.İş sayılı dosyası ile konulan ihtiyati tedbir kararının kaldırılması
 
 ## İzmir BAM 17. HD 2023/1115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910365800)
+
 Davacı vekili istinaf dilekçesinde özetle; İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/992 Esas sayılı dosyasında müvekkili tarafından, İzmir 2. İcra Müdürlüğü 2017/3784 Esas sayılı dosyasından 13.10.2022 tarihli sıra cetveline esas olmak karar tensip tutanağı ile düzenlenmiş olan sıra cetveline itiraz davası açıldığını, mahkeme tarafından, dava dosyasından verilen 19.12.2022 tarihli karar ile Ticaret Mahkemesinin görevsiz olduğuna, Asliye Hukuk Mahkemesinin görevli olduğuna karar verildiğini, İzmir 7.
 
 …
@@ -64,6 +72,8 @@ Davacı vekili istinaf dilekçesinde özetle; İzmir 7. Asliye Ticaret Mahkemesi
 
 ## Adana BAM 9. HD 2023/1081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962929300)
+
 Davacı vekili dava dilekçesi ile; müvekkilinin ... San. Ve Tic.
 
 …
@@ -75,6 +85,8 @@ Davacı vekili dava dilekçesi ile; müvekkilinin ... San. Ve Tic.
 Somut olayda davacı tarafça emtianın taşınması işine karşılık navlun bedelinin ödendiğinden bahisle emtianın tedbiren davacıya teslimi talep edilmiş ise de; davalı tarafından Mersin 7. İcra Müdürlüğü'nün ... Esas sayılı dosyasında TTK 1201 maddesi uyarınca taşımaya konu emtia üzerinde navlun ve demuraj bedellerinin ödenmediğinden bahisle hapis hakkını kullandığı anlaşılmakla davalının navlun ve demuraj alacağı bulunup bulunmadığı, varsa belirtilen alacakların davacının sorumluluğunda olup olmadığı hususların yargılamayı gerektirdiği, mevcut delil durumu, tüm dosya kapsamı davalı tarafından emtia üzerinde hapis hakkının kullanılması hususları birlikte değerlendirildiğinde bu aşamada emtianın tedbiren davacıya teslimi şartlarının oluşmadığı, ilk derece mahkemesince tedbir isteminin reddi yönündeki kararının usul ve yasaya uygun olduğu, davacı vekilinin aksi yöndeki istinaf nedenleri yerinde olmadığı anlaşılmıştır.
 
 ## Adana BAM 9. HD 2023/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913784500)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine Mersin 1. İcra Müdürlüğü'nün ... esas sayılı takip dosyasında ilamsız icra takibinde bulunduğunu, ödeme emrinde borcun varlığıyla iddia olunan evraktan dolayı 65.068,33.TL'nin asıl borç ve ferileri ile birlikte 102.810,26.TL borçlu bulunulduğunu iddia ettiğini, müvekkilinin, alacaklı ile hiçbir şekilde hukuki ve ticari irtibatının olmadığını, bu borcu kabul etmediğini, bu nedenle borca ve ferilerine kesin olarak itiraz ettiklerini ancak İcra Müdürlüğü tarafından süresinde itiraz yapılmadığı gerekçesi ile itirazın reddedildiğini ileri sürerek Mersin 1. İcra Müdürlüğü'nün ...
 
@@ -92,6 +104,8 @@ Dairemizin 28/06/2019 tarih ve ... E., ... K.sayılı kaldırma kararında belir
 
 ## İstanbul BAM 44. HD 2021/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667904000)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu, İcra ve İflas Kanunu'nda bir hüküm olmayan hallerde, ancak İcra ve İflas Kanunu'nda açıkça gönderme olması (İİK 50, 68/a-4 gibi) veya bu kanunun özel veya genel hükümlerine aykırı olmaması (zorunlu dava arkadaşlığı) hallerinde uygulanabilir. Bu ilkeler ışığında HMK'nun 209/1. maddesinin ilamsız icra takiplerine etkisi değerlendirilmelidir. Bu maddeye göre “adi bir senetteki yazı veya imza inkar edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz.” Bu maddenin icra takiplerinde uygulanması gerektiğine ilişkin olarak İcra ve İflas Kanununda bir hüküm bulunmamaktadır.Kambiyo senetlerine özgü haciz yolu ile yapılan takipte, takibe konu kambiyo senedi altındaki imzaya itiraz, İİK'nın 170. maddesinde özel olarak düzenlendiğinden, imza inkarı nedenine dayalı sahtelik iddiası hakkında, sonraki genel kanun olan HMK'nun 209. maddesi uygulanamaz. İmza itirazı, İİK'nun 170/1. maddesi uyarınca satıştan başka icra takip muamelelerini durdurmaz. Ancak icra mahkemesi itirazla ilgili kararına kadar takibin geçici olarak durdurulmasına karar verebilir (İİK 170/2).
 Öte yandan yazıda tahrifat gibi imza itirazı dışındaki bir nedene dayalı itirazlar borca itiraz niteliğinde olup, bu konunun da İİK' nın 169/a maddesinde düzenlenmiş olması nedeniyle, HMK'nın 209. maddesinin bu yönden de uygulama yeri bulunmamaktadır. Bu nedenle mahkemece icra takibinin olduğu yerde bırakılmasına yönelik tedbir talebinin kabulüne karar verilmesi doğru olmamıştır. İcra mahkemesi, önüne gelen itiraz ve şikayetleri, İcra ve İflas Kanunu'nda düzenlenen özel usul kurallarını uygulayarak takip hukuku bakımından kesin hükme bağladığından, anılan mahkemenin kararları kural olarak maddi anlamda kesin hüküm niteliği taşımaz. Bu nedenle borca veya imzaya itirazın incelenmesi sırasında sahtelik iddiasına dayalı olarak genel mahkemelerde açılan davaları bekletici mesele yapamayacağı gibi takibin durdurulmasına da karar veremez. Sadece ...nın 169/a-2. maddesi uyarınca itirazın esası hakkındaki kararına kadar icra takibinin muvakkaten durdurulmasına karar verebilir.
 
@@ -101,6 +115,8 @@ Zira İİK'nın 72/3. maddesinde özel ve açık bir düzenleme var iken ve HMK'
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1- İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun KABULÜNE,2- 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin 2019/1119 Esas ve 03/03/2021 tarihli ihtiyati tedbir ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400113700)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkilinin alacağının muvazaalı olmadığını, İstanbul Anadolu ... İcra Dairesinin ...
 
@@ -121,6 +137,8 @@ Bunun dışında İİK 142.maddeye göre, icra takibi sonucunda, icra müdürlü
 İstanbul 15. Asliye Ticaret Mahkemesinin, 2015/733 Esas, 2017/231 Karar sayılı 30/03/2017 tarihli kararının HMK'nun 353/1a.3 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395170900)
 
 İcra mahkemesinin amacı yargılama konusunu takip hukuku çerçevesinde ortaya çıkan uyuşmazlı seri bir halde sonuca bağlamaktır. İşte bu nedenle, icra mahkemesinin takip hukuku çerçevesinde verdiği kararların genel mahkemeler açısından kural olarak kesin hüküm teşkil etmemektedir. Medeni usul hukukunda kesin hüküm, bir yargısal kararın verilmesinden sonra, aynı taraflar aynı konu ve aynı dava sebebine dayanarak, yeniden dava açılamayacağına ilişkin bir özelliktir. İcra mahkemesinin şekli anlamda kesinleşen kararları maddi anlamda kesin hüküm teşkil etmez. İcra mahkemelerinin sınırlı yargılama yetkisi olduğu ve sınırlı yargılama yetkisi nedeniyle de verdiği kararlarının etkisinin sadece o takip açısından etkili olur. İcra mahkemeleri tarafından verilen ve şekli manada kesinlik arz eden kararlar icra takibi seviyesinden ve aynı takip için kesin hüküm teşkil ederler.Yeni bir takipte veya takip mevzuunun mahkemeye intikalinde ise hiçbir bağlayıcılık kuvvetine sahip değildirler. İcra mahkemesinin takip hukukuna ilişkin kararları sonradan mahkemelerde açılan davalarda, maddi anlamda esas hak bakımından kesin hüküm teşkil etmezler.
 Bu nedenle icra mahkemesince verilen kararlara rağmen çoğu kez, aynı taraflar arasında aynı konu ve aynı sebebe dayanılarak genel mahkemelerde dava açılmasında kesin hüküm engeli yoktur. (Baki KURU İcra ve İflas El Kitabı Sh-79, HMU age. V Cilt Sh-503-5044, 12.HD 07/10/2003 15447/19735 / UYAR 2.Cilt s.2165. Aynı şekilde 12.HD 12/02/2013 1163/3645; HGK 11/04/2007 12/166-197; 12.HD 28/12/2011 2783/31314 vb) Yine yargılama sırasında ara karar ile verilen ihtiyati tedbir kararları da kesin hüküm teşkil etmezler. Değişen şartlara göre her zaman kaldırılmaları, yeniden kurulmaları veya kapsamlarının daraltılarak genişletilmeleri mümkündür. Bu nedenle müdahil vekilinin bu hususlara yönelik istinaf talepleri yerinde görülmemiştir.

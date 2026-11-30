@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/6596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067846600)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Temyiz olunan Mahkeme kararının yukarıda açıklanan nedenlerle BOZULMASINA �
 
 ## Yargıtay 11. HD 2024/4684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058667200)
+
 Davacı vekili dava dilekçesinde; dava dışı İran menşeli ... Iranian Şirketine ait aracın Tahran-İstanbul seferini yapmakta iken 10.07.2011 tarihinde meydana gelen kaza sonucunda davalıların murisi ...'in hayatını kaybettiğini, davalılar tarafından müvekkilinin, ... Iranian Şirketinin acentesi olduğu iddia edilerek kazaya karışan aracın işleteni ...
 
 …
@@ -57,6 +61,8 @@ Uyuşmazlık, menfi tespit davasının ve kötü niyet tazminatının koşullar�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/4231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042008200)
 
 Davacı vekili dava dilekçesinde özetle; davalı Kurum tarafından düzenlenen 2003 yılı 3.ay ile 8.aya ilişkin prim borcuna ilişkin ödeme emrinin müvekkili ...'e 25.10.2022 tarihinde tebliğ edildiğini, ödeme emrinin usul yönünden hukuka aykırı olduğunu ve kanunun aradığı şartları taşımadığını, ödeme emrine konu olan borçların ... Tekstil San. ve Tic. A.Ş.'ye ait olduğunu, müvekkili ... böyle bir borcu olmadığı gibi ödeme emrine konu borç zamanaşımına da uğradığından müvekkil tarafından 28.10.2022 tarihli dilekçe ile davalı Kuruma başvurularak söz konusu ödeme emrinin iptalini talep ettiğini, şirket yönetim kurulu üyeliği nedeniyle kendisine ödeme emri tebliğ edilmiş olsa da müvekkilin sadece 17 gün yönetim kurulu üyeliğini yaptığını, imza yetkisinin bulunmadığını, şirketin 02.02.2003 tarih ve 2003/2 nolu kararı ile ...
 
@@ -76,6 +82,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/4060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117383500)
+
 Davacı vekili; 2042548 ve 2716899 numaralı abonelik sözleşmeleri ile kullanmakta olduğu elektriğin, 2044199 numaralı abonelik sözleşmesinden doğan 10.322,70 TL tutarındaki borç nedeniyle kesildiğini, ancak davalıya borcunun bulunmadığını ve mevcut borca ilişkin zamanaşımı süresinin geçtiğini ileri sürerek, kesilen elektriğin kullanımına açılmasını ve davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -91,6 +99,8 @@ K. sayılı kararıyla; dava konusu borcun ait olduğu faturaların 24.07.2000-0
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120159300)
 
 Mahkemece yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -112,6 +122,8 @@ Temyiz olunan kararın 6100 sayılı Kanunun geçici 3 üncün maddesi atfıyla 
 
 ## Yargıtay 11. HD 2024/3420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060120600)
+
 Davacı vekili dava dilekçesinde; müvekkili aleyhine senede dayalı takip başlatıldığını, takibe konu senet üzerindeki imzanın müvekkiline ait olmadığını belirterek müvekkilinin borçlu olmadığının tespitine ve takibin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -124,7 +136,7 @@ Mahkemece 04.12.2014 tarih, 2013/110 E. ve 2014/645 K. sayılı kararı ile topl
 
 …
 
-Mahkemenin 19.07.2023 tarih, 2022/244 E. ve 2023/236 K. sayılı kararı ile davanın Edremit 1. İcra Müdürlüğünün 2012/179 E. sayılı takibine konu alacaklısının ..., borçlusunun Fadıl Sevinç, Küçük Döviz, ...; tanzim tarihi 01.10.2000, ödeme tarihi 01.11.2003 olan 136.000,00 USD bedelli senetten dolayı davacı ...'ün borçlu olmadığının tespiti istemine ilişkin olduğu, takibe konu senette alacaklı görünen ... tarafından Turgay Perçin'e, onun tarafından da ... adlı kişiye temlik yapıldığı, Edremit İcra Hukuk Mahkemesi'nin 11.05.2017 gün ve 2017/12 E., 2017/207 K. sayılı kararı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiği ve kararın Yargıtay 12.
+Mahkemenin 19.07.2023 tarih, 2022/244 E. ve 2023/236 K. sayılı kararı ile davanın Edremit 1. İcra Müdürlüğünün 2012/179 E. sayılı takibine konu alacaklısının ..., borçlusunun ..., Küçük Döviz, ...; tanzim tarihi 01.10.2000, ödeme tarihi 01.11.2003 olan 136.000,00 USD bedelli senetten dolayı davacı ...'ün borçlu olmadığının tespiti istemine ilişkin olduğu, takibe konu senette alacaklı görünen ... tarafından ...'e, onun tarafından da ... adlı kişiye temlik yapıldığı, Edremit İcra Hukuk Mahkemesi'nin 11.05.2017 gün ve 2017/12 E., 2017/207 K. sayılı kararı ile zamanaşımı nedeniyle icranın geri bırakılmasına karar verildiği ve kararın Yargıtay 12.
 Hukuk Dairesi'nin 2018/9437 E., 2019/11663 K. sayılı ilamı ile 02/07/2019 tarihinde onanarak kesinleştiği, 2004 sayılı İcra İflas Kanunu'nun (2004 sayılı Kanun) 33/a maddesi uyarınca alacaklı tarafından 7 gün içerisinde genel mahkemelerde dava açılmamış olması karşısında ilgili kararın kesin hüküm teşkil ettiği, davacı vekilinin 30.09.2019 tarihli dilekçesi ile karar verilmesine yer olmadığına ilişkin karar verilmesini talep ettiği, 2004 sayılı Kanun'un 72 nci maddesi uyarınca icra dosyası kapsamında yapılan ödemelerle ilgili olarak ilgili yasa hükmü gereğince eldeki davaya istirdat yönünden devam edilmesine karar verildiği, davacı tarafından icra dosyasına yapılan ödeme miktarı olan 69.574,30 TL'nin davalılardan tahsili ile davacıya verilmesi gerektiği gerekçesiyle davaya konu Edremit 1. İcra Müdürlüğünün 2012/279 sayılı icra dosyası ile ilgili olarak takibin zamanaşımı nedeniyle geri bırakılmış olması nedeniyle menfi tespit talebi yönünden karar verilmesine yer olmadığına, Edremit 1. İcra Müdürlüğünün 2012/279 sayılı icra dosyasında davacının ödediği 69.574,30 TL'nin davalılardan tahsili ile davacıya verilmesine karar verilmiştir.
 
 …
@@ -132,6 +144,8 @@ Hukuk Dairesi'nin 2018/9437 E., 2019/11663 K. sayılı ilamı ile 02/07/2019 tar
 Bir kısım davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040979200)
 
 Davacı vekili dava dilekçesinde; davacı aleyhine Bakırköy ....
 
@@ -149,6 +163,8 @@ davalı vekilinin istinaf sebepleri yerinde olmadığı, davanın hak düşürü
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/3114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059395400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
@@ -171,6 +187,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un 370 inci 
 
 ## Yargıtay 3. HD 2024/2767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091540200)
+
 Davacı vekili; davalı idare tarafından müvekkilinin işyeri adresine gönderilen ihtarname ile borçlu olduğu belirtilen 138.536,30 TL'lik meblağın faturalardan kaynaklandığı ileri sürülen kısmının 38.020,00 TL, 100.516,30 TL'nin ise gecikme cezası olduğunu, talep edilen meblağdan dava dışı kiracının sorumlu bulunduğunu ayrıca talep edilen borcun zamanaşımına uğradığını ileri sürerek; davanın kabulü ile 17.09.2013 tarihli ihtarname ile müvekkilinden talep edilen borç ve fer'ilerinden davalı idareye borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -189,6 +207,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 6. HD 2024/2755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086076200)
+
 Mahkemece alacak davasında verilen ilk kararda, kooperatif üyesi olan davacının davalı kooperatife fazladan ödediği 11.622,00 TL, kombi bedeli 1.750,00 TL, kendisine ödenmeyen 8.126,00 TL ve huzur hakkı ücreti 3.000,00 TL olmak üzere toplam 24.588,00 TL alacağın tahsilini talep ettiği, davacının fazladan ödediği 19.748,00 TL 'yi geri isteme hakkının olduğu, bu durumu menfi tespit davasındaki bilirkişi raporu ile öğrendiği, 30/12/2012 tarihli celsede rapora itirazının olmadığını beyan ettiği, 30/12/2012 tarihinden itibaren yasayla belirlenen iki yıllık zamanaşımı süresinin dolduğu, 05/01/2009 tarihli fatura muhteviyatı kombi bedeli ve 2008 yılına ait huzur hakkı ücret alacağına ilişkin talep yönünden de 5 yıllık zamanaşımı süresinin dolduğu gerekçesiyle, davanın reddine karar verilmiştir.
 
 Mahkeme kararına karşı davacı vekili tarafından temyiz yoluna başvurulması üzerine Dairemizin(Kapatılan 23. Hukuk Dairesi) 17.10.2018 tarihli ve 2016/4884 E. ve 2018/4769 K. sayılı ilamıyla; somut olayda zamanaşımının başlangıç tarihinin davacı üye tarafından ikame edilen menfi tespit davasının kesinleşme tarihi olduğu, Mahkemece uyuşmazlığın sebepsiz zenginleşme hükümlerine göre çözülerek davanın zamanaşımı nedeniyle reddine karar verilmesinin doğru görülmediği gerekçesiyle, bozma kararı verilmiştir.
@@ -199,7 +219,9 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz istemlerinin 
 
 ## Yargıtay 3. HD 2024/1837 K.
 
-Davacı vekili; 2007 yılında davalı Bankanın, Ataköy Şubesinde çalışan Nevin Uğurlu'ya yardımda bulunmak maksadıyla 10.000,00 TL ihtiyaç kredisi başvurusu yaptığını, Banka görevlisi Nevin Uğurlu'nun davalı Bankadaki görevini kullanarak, iradesi dışında 20.000,00 TL kredi kullandığını, ...'nun bu kredinin 13 aylık taksitini ödediğini, geri kalan kısmı ödemeyince ilk krediyi kullanırken davacıya imzalatılan boş makbuzların ve boş A4 kağıdının kullanılarak usulsüz işlemler ve sahte imzalarla 28.04.2009 tarihinde müvekkili adına tekrar bir kredi çekilerek önceki kredinin kapatıldığını, davacının bilgisi dışında çekilen kredi tutarının 20.000,00 TL olduğunu, davalı yanca kredilerden dolayı Kadıköy 6.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087081300)
+
+Davacı vekili; 2007 yılında davalı Bankanın, Ataköy Şubesinde çalışan ...'ya yardımda bulunmak maksadıyla 10.000,00 TL ihtiyaç kredisi başvurusu yaptığını, Banka görevlisi ...'nun davalı Bankadaki görevini kullanarak, iradesi dışında 20.000,00 TL kredi kullandığını, ...'nun bu kredinin 13 aylık taksitini ödediğini, geri kalan kısmı ödemeyince ilk krediyi kullanırken davacıya imzalatılan boş makbuzların ve boş A4 kağıdının kullanılarak usulsüz işlemler ve sahte imzalarla 28.04.2009 tarihinde müvekkili adına tekrar bir kredi çekilerek önceki kredinin kapatıldığını, davacının bilgisi dışında çekilen kredi tutarının 20.000,00 TL olduğunu, davalı yanca kredilerden dolayı Kadıköy 6.
 
 …
 
@@ -210,6 +232,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; Bakırköy 8. Asl
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050987800)
 
 Davacı vekili dava dilekçesinde; dava dışı Şeker Faktoring Hizmetleri A.Ş. tarafından 2014 yılında 28.05.2008 keşide tarihli çekin müvekkili aleyhine takibe konulduğunu, takibe konu çekin zamanaşımına uğramış olması nedeniyle takibin iptali davası açtıklarını, ilk derece mahkemesi tarafından davanın reddine karar verilmiş ise de, istinaf mahkemesince takibin kesinleşmesinden önceki zamanaşımı nedeniyle davacı şirket bakımından takibin durdurulmasına karar verildiğini, istinaf incelemesi devam ederken takip alacağının davalı şirketçe temlik alındığını, istinaf incelemesi sonucu beklenmeden müvekkil şirket aleyhine icra işlemlerinin başlatıldığını, icra tehdidi altında müvekkilinin 122.295,00 TL'yi ödemek zorunda kaldığını, yapılan bu ödemenin iadesi gerektiğini, bunun için davalı aleyhine icra takibi başlattıklarını, davalının kötü niyetli olarak borca itiraz ettiğini, itirazında haksız olduğunu belirterek itirazın iptaline, borçlunun %20 icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -227,6 +251,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/1048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026581800)
+
 Davacı vekili; abone olmadan tarımsal sulama amaçlı kaçak elektrik kullandığından bahisle müvekkili aleyhine tutanak düzenlenip kaçak elektrik bedeli tahakkuk ettirildiğini, müvekkilinin davaya konu köyde ikamet etmediği gibi herhangi bir kuyusu ve tarlasının da bulunmadığını iddia ederek,2011/6 dönemine ilişkin tutulan kaçak elektrik tutanağı nedeniyle tahakkuk ettirilen 46.126,80 TL bedelden dolayı davalı şirkete borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -242,6 +268,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; Kızılt
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005831200)
 
 Davacı vekili; müvekkilinin Hava Kuvvetleri Komutanlığı emrinde hava pilot yüzbaşı olarak görev yapmaktayken sağlık raporu ile 26.12.2014 tarihinde malülen emekliye sevk edildiğini, davalı idare tarafından müvekkili aleyhine mecburi hizmet yükümlülüğünün tamamlanmadığından bahisle 01.04.2015 tarihli yazıyla 94.995,11 TL borç tahakkuk ettirildiğini, müvekkilinin iddia edildiği gibi eksik hizmet süresinin bulunmadığını belirterek; şimdilik 5.000,00 TL yönünden borçlu olmadığının tespitine karar verilmesini istemiş, bozma sonrasında verdiği 13.07.2021 tarihli ıslah dilekçesiyle dava değerini 76.702,91 TL'ye yükseltmiştir.
 
@@ -260,6 +288,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 10. HD 2023/12711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008637400)
+
 Dairemizin 26.04.2022 tarih ve 2021/8606 Esas, 2022/6415 Karar sayılı kararı ile somut olayda, olayın oluş biçimi ve iş kazasının varlığına ilişkin Kurum tarafından ikinci kez düzenlenen inceleme raporundaki kazalı işçi ve davalı Vakfa ilişkin kusur değerlendirmeleri dikkate alınıp, davalı Vakfın yapı denetim firmasının sorumluluğuna ilişkin istinaf başvuru nedenleri üzerinde durulup, her ne kadar ceza dava dosyası zamanaşımı nedeniyle ortadan kaldırılmış ise de eldeki dosyada bu yöne ilişkin iddia ve ispatın tahkikat süresince ileri sürülmemesi nedeniyle ceza dava dosyası içeriği de yapı denetim firması yönünden irdelenip kazanın meydana geldiği inşaat işyerine ilişkin olarak yapı denetim firmasının mevcut olduğunun anlaşılması halinde ilgililere kusur izafe edilip edilmeyeceğinin de değerlendirilmesi, ayrıca iş güvenliği önlemlerine uyulmasının kazalı bakımından hem ödev hem de sorumluluk olduğu dikkate alınıp kazaya konu iskeledeki çalışma kapsamında kendi can güvenliğinin sağlanmasına yönelik olarak gerekli tedbirlerin alınması yönünde işverene başvurup başvurmadığı, emniyet kemeri, emniyet filesi gibi kazayı önleyici tedbirlerin alınmasını talep edip etmediği ve tehlikeli
 çalışma ortamında kendisinin kişisel olarak ne gibi bir önleme başvurduğu hususlarının da irdelenmesi, varsa rücuan tazminat dava dosyası içeriğini gözetecek ve bu çerçevede kusurun oran ve aidiyetlerini belirleyecek şekilde uzman heyetten kusur raporu alınıp sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmesinin isabetsiz olduğu, kabul ve uygulamaya göre de asıl dava dosyasının davalısı ...’un istinaf başvurusu asıl dava dosyasına yönelik olmamasına karşın asıl dava dosyası yönünden de ...’un istinaf başvurusunun kabulüne karar verilmiş olması, diğer yandan asıl dava dosyasında davalı ... hakkındaki davanın reddine, diğer bir deyişle ...’un tazminatlardan sorumlu olmadığına karar verilmiş olmasına rağmen ... ve Vakıf tarafından açılan menfi tespit istemine ilişkin birleşen dava dosyasının ... yönünden de reddine karar verilmesi nedeniyle her iki dosya hakkında verilen kararlar arasında çelişki oluşturulması, yine davalı Vakfın ünvanının karar başlığında eksik gösterilmesinin hatalı olduğundan bahisle Bölge Adliye Mahkemesi kararının bozulmasına karar verilmiştir.
 
@@ -268,6 +298,8 @@ Dairemizin 26.04.2022 tarih ve 2021/8606 Esas, 2022/6415 Karar sayılı kararı 
 KARAR YAZIM TARİHİ : 30.05.2023" rakam ve sözcüklerinin yazılması suretiyle Bölge Adliye Mahkemesi kararının DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/10085 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983681100)
 
 Davacı vekili, Kurumun 16.04.2019 tarihli ve E.5884042 sayılı ödemeye çağrı mektubunun 26.04.2019 tarihinde tebliğ edildiğini, işbu ödemeye çağrı mektubuna itiraz edilerek yeniden hesaplama talep edildiğini, davalı Kurum tarafından itirazın reddedildiğini, ret kararının 14.05.2019 tarihinde tebliğ alındığını beyan ederek, davacı şirkete gönderilen 16.04.2019 tarihli, E.5884042 sayılı ve ''prim borcunun ödenmesi'' konulu ''Ödemeye Çağrı Mektubu'' konulu işlemin iptaline, zamanaşımına uğramış borçlara itirazın kabulü ile söz konusu borcun bilirkişi marifeti ile tespitine, zamanaşımına uğramış borçların mahsup edilerek davacı şirketin prim ve gecikme zammı borcunun tespiti ile tespit edilen meblağ üzerinden tahakkuk işlemi yapılmasına karar verilmesini talep etmiştir.
 

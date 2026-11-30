@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 1. HD 2023/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890845500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı ...'ın dolandırıcılık maksadı ile müvekkiline çeşitli hile ve desiseler yaparak müvekkilini kandırarak ana parası 45.000 TL olan bir kredi çektirdiğini ve anaparası 45.000 TL olan müvekkiline çektirdiği krediyi müvekkilden aldığını, kendi borçlarını ödediğini, bu durumu zaten davacı tarafın da dava dilekçesinde kabul ve ikrar ettiğini, yani davacı tarafın müvekkiline borçlu olduğunu borcun dayanağı olan hukuki ilişkiyi dava dilekçesinde kabul etmişlerdir.
 
 …
@@ -31,6 +33,8 @@ Dava, menfi tespit ve ödenen bedelin istirdatı isteklerine ilişkindir.
 Somut olayda; davacının ihtiyacı nedeniyle davalı adına ihtiyaç kredisi çekilmesi sebebiyle davalıya verilen bononun işleme konulması sonucu yapılan icra takibinde borçlu olmadığının tespiti ve istirdat talebinde bulunulmuş olup bu durumda dava, kambiyo senedinden dolayı borçlu olunmadığının tespiti istemine ilişkindir. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinin (a) bendirde, bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağının belirtildiği, bonoya ilişkin hükümler de Türk Ticaret Kanunda düzenlenmiş olup aynı kanunun 778/1-ı maddesi uyarınca poliçenin iptaline ilişkin 757 ila 763. madde hükümlerinin bono yönünden de uygulanacağı, Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu anlaşıldığından uyuşmazlığın Asliye Ticaret Mahkemesince çözümlenmesi gerekir.
 
 ## İstanbul BAM 15. HD 2023/995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947423300)
 
 Tüketici Mahkemesinin 2015/43 D.iş sayılı dosyası ile tespit yaptırıldığını ve yapılan tadilata karşılık davacının ne kadar alacağı olduğunun belirlendiğini, mahkemenin delil tespitinde belirlenen rakamları kabul etmesine rağmen davanın reddine karar verildiğini, mahkemece 29/04/2019 tarihli ara kararı ile mahallinde keşif yapılmasına karar verildiğini, ancak 4 yıl sonra yapılacak keşifle, başkasına tamamlattırılan işlerin tespit edilemeyeceğinden ara karardan dönülmesini, aksi halde sürenin gelecek celseye kadar uzatılmasını istediklerini, ancak bu talebin reddedildiğini, keşfin yapılmasının zaruri olduğu konusunda mahkemece ısrar edilmesi durumunda keşif masraflarının yatırılacak olduğunu, maddi gerçeğin ortaya çıkarılmadığını, dava konusu senedi iade etmesi için davalıya ihtar gönderildiğini, ancak iade etmediğini, davalının kendisine iş yapan davacıya borç vermesinin hayatın olağan akışına aykırı olduğunu belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini talep etmiştir.Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı yüklenici, davalı iş sahibidir.
 Davacı tarafça bina dışı çatı tadil ve restorasyonu konulu eser sözleşmesinden kaynaklanan menfi tespit ve alacak istemine ilişkin açılan davada İstanbul Anadolu 6. Asliye Hukuk Mahkemesi'nin 19/12/2017 tarih, 2016/353 Esas 2017/459 Karar sayılı kararı ile mahkemenin görevsizliğine ve dosyanın Asliye Ticaret Mahkemesine gönderilmesine karar verilerek, taraflarca istinaf yoluna başvurulmaksızın kararın kesinleştiği; bilahare dosya kendisine gönderilen yerel mahkemece menfi tespit ve alacak istemli davanın reddine karar verildiği anlaşılmaktadır. Davacı vekili istinaf dilekçesiyle, esasa ilişkin itirazların dışında, görevli mahkemenin İstanbul Anadolu Asliye Hukuk Mahkemesi olduğunu ileri sürerek istinaf talebinde bulunmuştur. 6100 sayılı HMK'nın 2. maddesi uyarınca dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.
@@ -43,9 +47,13 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istina
 
 ## İstanbul BAM 3. HD 2023/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878482600)
+
 Bakırköy 1.ATM 2022/406 esas sayılı dosyasında, davacının ..., davalının ..., davanın 05/01/2018 tarihinde açılan menfi tespit davası olduğu, davacının 18/12/2017 tarihli ... ve ... fatura numaralı kaçak kulanım faturası içeriğine göre tahakkuk ettirilen faturanın tahsilinin durdurulması ile borçlu olmadığının tespitinin talep edildiği, mahkemenin 21/10/2020 tarih 2018/24 esas, 2020/798 karar sayılı kararının Yargıtay 3.Hukuk Dairesinin 01/03/2022 tarih 2021/8885 esas 2022/1646 karar sayılı ilamı ile bozulmasına karar verilmesi sonrası mahkemenin 2022/406 esas sırasına kaydedilen dosyanın derdest olduğu belirlenmiştir. Mahkeme bu davanın tarafları ve konusu itibariyle Bakırköy 1. Asliye Ticaret Mahkemesinin 2022/406 Esas sayılı dosyası arasında fiili ve hukuki bağlantı bulunduğu , Bakırköy 1. Asliye Ticaret Mahkemesinin 2022/406 Esas sayılı dava dosyasının daha önce açıldığı gerekçesi ile; "1-Mahkeme dosyası ile Bakırköy 1. Asliye Ticaret Mahkemesinin 2022/406 Esas sayılı dosyası arasında şahsi, fiili ve hukuki irtibat bulunduğu anlaşıldığından her iki davanın HMK 166.maddesi uyarınca BİRLEŞTİRİLMESİNE,2-Yargılamanın daha önce açılan Bakırköy 1.
 
 ## İstanbul BAM 15. HD 2023/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911370000)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava; eser sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine itirazın iptali talebine ilişkin olup, mahkemece davanın reddine dair verilen karara karşı davacı yanca istinaf talebinde bulunulmuştur. Davacı vekili, müvekkilinin davalıdan cari hesaptan kaynaklanan alacağı bulunduğunu, söz konusu alacağın tahsili için davalı aleyhine Bakırköy ...İcra Müdürlüğünün ... esas sayılı dosyası ile icra takibi yaptıklarını, ancak davalının yetki, zamanaşımı, borca ve fer'i lerine itirazı üzerine takibin durduğunu belirterek, itirazın iptaline, takibin devamına ve %40'tan az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Davalı vekili, taraflar arasındaki ilişkinin kaynağının eser sözleşmesi olduğunu, Bakırköy ... İcra Müdürlüğünün yetkili olmadığını, yetkili icra müdürlüğünün müvekkilinin yerleşim yeri olan Malatya İcra Müdürlüğü olduğunu, taraflar arasında daha önce görülen İstanbul 9.Asliye Ticaret Mahkemesinin 2009/155 esas sayılı dava dosyasında incelenen 2 adet faturadaki açıklamadan da anlaşılacağı üzere alacağın dayanağının eser sözleşmesi olduğunu ve TBK'nın 147.
 Maddesi uyarınca 5 yıllık zamanaşımına tabi olduğunu, faturaların 11/02/2008 tarihli olması nedeniyle 2013 yılı itibariyle zamanaşımı süresinin dolduğunu belirterek, öncelikle davanın zamanaşımı nedeniyle reddine, ayrıca davanın esastan reddine, kötüniyet tazminatının davacıdan tahsiline karar verilmesini talep etmiştir.Mahkemece, taraflar arasındaki ilişkinin TBK'nın 146. maddesindeki alacak borç ilişkisine dayandırılarak borcun 10 yıllık zamanaşımına tabi olduğu, faturanın 11/02/2008 tarihli olduğu, alacağın zamanaşımna uğramadığı, davalının derdestlik itirazının ise İstanbul 9. Asliye Ticaret Mahkemesinin 2009/155 Esas 2015/122 Karar sayılı dosyasında davaya konu edilen 30/05/2008 keşide tarihli ...a ait 1097 nolu 40.000,00 TL bedelli çekten dolayı davacısı ... Ltd Şti'nin davalı ... Ltd Şti'ne borçlu olmadığının tespiti talepli dava olduğu, bu davada davacının davasının kabulüne karar verilerek davacının İstanbul ... İcra Müdürlüğü'nün ...
@@ -56,6 +64,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## Erzurum BAM 1. HD 2023/621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883454000)
+
 Dava, İİK'nın 89/3 maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan 3 kişi tarafından açılan menfi tespit isteğine ilişkindir.
 
 …
@@ -65,6 +75,8 @@ Bu itibarla ticari iş niteliğindeki kambiyo senedine istinaden başlatılan ta
 Bu nedenle, icra takibi kambiyo senedine dayalı olup mutlak ticari dava niteliğinde olacağından eldeki dosyaya bakma görevinin Erzurum Asliye Ticaret Mahkemesi'ne ait olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 13. HD 2023/566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881427600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 12/10/2020 tarih ve 2016/879 Esas 2020/540 Karar sayılı kararında; "...Her ne kadar davacının uyuşmazlığa konu taşıt kredisinden ötürü borçlu olduğu kesinleşmiş mahkeme kararı ile sabit ise de davalı tarafından İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -83,6 +95,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## İstanbul BAM 14. HD 2023/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887467200)
+
 Asıl dava, İİK'nın 67. maddesi uyarınca ticari satıma ilişkin açık hesap alacağının tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ve icra inkâr tazminatının tahsili talebine; karşı dava ise menfi tespit talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda asıl davanın kabulüne karşı, davanın kısmen kabulüne karar verilmiş; bu karara karşı, her iki taraf vekillerince, yasal süreleri içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Asıl dava yönünden yapılan istinaf incelemesinde; Dosya kapsamında bulunan Büyükçekmece ... İcra Müdürlüğünün ...
 Esas sayılı icra dosyasının incelenmesinde; davacı takip alacaklısı tarafından davalı takip borçlusu aleyhine 14.555,06 TL cari hesap alacağı, buna işlemiş 917,57 TL faiz ile 8.192,88 TL cari hesap alacağı ile buna işlemiş 367,67 TL faiz olmak üzere toplam 24.033,18 TL alacak yönünden icra takibi başlatıldığı, davalı tarafından süresinde verilen itiraz dilekçesi ile borcun tamamına ve ferilerine itiraz edildiği itiraz üzerine takibin durduğu ve davanın bir yıllık yasal hak düşürücü sürede açıldığı anlaşılmıştır. Öncelikle, asıl davada davacı, takip konusu ettiği alacağın bir kısmına yönelik olarak eldeki itirazın iptali davasını açmış olup davacının takip konusu olan ve itiraza uğrayan alacağının bir kısmı için itirazın iptali davası açmasına engel bir durum bulunmadığından asıl davalı vekilin aksi yöndeki istinaf sebebi yerinde değildir. Asıl davada davacı taraf, davalı ile aralarında ticari ilişki bulunduğunu, bu kapsamda davacıya mal teslim ettiğini, davalı tarafından bu ilişkiden kaynaklanan cari (açık) hesap alacağının ödenmediğini ileri sürmüş, asıl davalı tarafça, ticari ilişki ve sözleşme bulunmadığı savunulmuştur.
 Dosya kapsamında bulunan faturaların davacı tarafından davalı adına düzenlediği, mahkemece taraf defterleri üzerinde bilirkişi incelemesi yaptırıldığı, davalı vekilince sunulan dilekçe ile yerinde inceleme talep edilmesine rağmen bilirkişinin davalı yana ulaşamadığı, davalının defterlerini sunmadığı görülmektedir.
@@ -95,6 +109,8 @@ Bu sebeplerle, karşı davalı vekilinin ticari ilişki bulunmadığı yönünde
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İzmir BAM 17. HD 2023/510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882204700)
 
 Davalı vekili cevap dilekçesi ile özetle; davanın yetkisiz yerde açıldığını, yetkili mahkemelerin Balıkesir Mahkemeleri olduğunu, zira; ifa yerinin yetkili olacağını, borcun ödenme yerinin alacaklının yerleşim yeri olduğunu, yokluklarında yapılan tespite itirazlarını bildirdiklerini, tespit raporunu kabul etmediklerini, davacı tarafın müvekkilinden 06/05/2017 tarihli 518544 ve 518549 numaralı, 15/05/2017 tarihli 518566 numaralı ve 30/05/2017 tarihli faturalardaki ürünleri aldığını, 3 adet faturanın bulunduğunu, davacının müvekkiline halen 12.870,30-TL borcunun bulunduğunu, bu borcun ödenmediğini, bu nedenle davacı hakkında icra takibi başlatıldığını, müvekkilinin, davacı tarafın ihtarına Balıkesir 4.
 
@@ -116,6 +132,8 @@ Tüm dosya kapsamına, taraflara arsındaki ihtarnamalere, tespit raporuna göre
 ödenmediği anlaşıldığından 3.630,00 TL'sinin davacıya iadesine, ödenmeyen 12.870,30 TL'lik kısım içinde borçlu olmadığının tespitine karar vermek gerekmiştir.
 
 ## İstanbul BAM 44. HD 2023/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888456100)
 
 Taraflar arasında uyuşmazlık konusu olan/ olmayan hususlarla bunlara ilişkin delillerin tartışılması, ret ve üstün tutulma sebepleri, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebep şu şekildedir: Dava; İİK m.89/3'ten kaynaklanan menfi tespit istemine ilişkindir. Hukuk mahkemelerinin hangileri olduğu ve bunların kuruluşu 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 4 ve 5 inci maddelerinde düzenlenmiştir. Kanunun 6 ncı maddesinin ikinci fıkrasına göre asliye hukuk mahkemeleri, sulh hukuk mahkemelerinin görevleri dışında kalan ve özel hukuk ilişkilerinden doğan her türlü dava ve işler ile kanunların verdiği diğer dava ve işlere bakar. Bu husus 6100 sayılı Hukuk Muhakemeleri Kanununun 2 nci maddesiyle de teyit edilmiştir. Anılan maddenin ikinci bendi Hukuk Muhakemeleri Kanununda ve diğer kanunlarda aksine düzenleme bulunmadıkça, asliye hukuk mahkemesinin diğer dava ve işler bakımından da görevli olduğunu vurgulamıştır.
 Asliye Ticaret Mahkemeleri de 5235 sayılı Kanunun 5. maddesinin üçüncü fıkrasında düzenlenmiştir ve 6102 sayılı Türk Ticaret Kanununun 5 inci maddesinin 1 numaralı bendi uyarınca bu mahkemeler, aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir. 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde hangi işlerin ticari dava olarak nitelendirilecekleri belirlenmiş, anılan kanunun 5. maddesinde asliye ticaret mahkemesi ile asliye ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu belirtilmiştir. Ticari davaları, mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür. Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır.
@@ -154,6 +172,8 @@ Davacı şirket temsilcilerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 madde
 
 ## İstanbul BAM 16. HD 2023/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865948600)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 15. Asliye Ticaret Mahkemesi'nin 02.02.2021 tarih ve 2015/60 Esas - 2021/72 Karar sayılı kararıyla; "Tarafların iddia ve savunmaları doğrultusunda yapılan yargılama, toplanan deliller, bilirkişi raporu ile dosya kapsamındaki tüm belge ve bilgiler birlikte değerlendirildiğinde; davacı taraf murisi ... adına sahte olarak düzenlendiğini iddia ettiği senetler sebebiyle İstanbul ...
 
 …
@@ -165,6 +185,8 @@ Davacı vekili tarafından "Muris-borçu ...’in 2005 yılı itibariyle kullanm
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876266200)
 
 Diğer taraftan bahsi geçen çeklerin 2012 ve 2013 keşide tarihli olup her birinin ödendiği bankalara yazılan müzekkere cevaplarında belirtilmiştir. Bu durumda davacının her iki icra takibine konu olan kambiyo senedi yerine yukarı belirtilen çekleri verdiği ve bu çeklerin takipten önce ödendiği anlaşıldığından davacının davalıya İstanbul .... İcra Dairesi'nin ... E. ve Gaziosmanpaşa ... İcra Dairesi'nin ... E. sayılı dosyaları ile bu dosyalara konu olan çek ve senetten dolayı borçlu olmadığının tespitine karar verilmesi gerekirken davanın reddedilmesi doğru olmamıştır. Birleşen İstanbul 14. ATM'nin 2017/368 esas sayılı dosyasında davacı şirket vekili; İstanbul ... İcra Dairesi'nin ... E. sayılı dosyasında keşidecisi olduğu... bank 20/01/2013 tarihli, ...seri nolu 15.000-TL bedelli çeke istinaden başlatılan icra takibinden dolayı borçlu olmadığının tespitini talep etmekte olup, ... tarafından keşide edilerek davalıya verilen, her biri 16/08/2013 keşide tarihli ve 10.933-TL bedelli, 15/12/2013, 15/01/2013 ve 15/02/2014 vade tarihli üç adet senet nedeniyle takibe konu 15.000-TL bedelli çekten dolayı borcunun kalmadığını ileri sürmektedir.
 Bahsi geçen üç adet senedin her biri davalıya ait cari hesap ekstresinde yer almakta, senetlerin cari hesaba kaydı ile birlikte 20/08/2013 tarihi itibariyle cari hesaptaki davalının alacağı sıfırlanmakta ise de senetlerin günü geldiğinde ödenmemesi nedeniyle tekrardan davacı şirket aleyhine borç kaydedilmiş olup, davacının bahsi geçen senet bedellerinin ödendiğine ilişkin herhangi bir delil ibraz edilmemiştir. Kambiyo senedinin cari hesaba kaydedilmiş olması borcu kendiliğinden sona erdirmez. Davacı bu senet bedellerinin ödendiğine dair bir delil ibraz etmemiştir. Bu nedenle birleşen 2017/368 Esas sayılı davanın İstanbul ... İcra Dairesi'nin ... E. Sayılı takip dosyası yönünden reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Birleşen 2017/368 Esas sayılı davanın konusu oluşturan diğer icra dosyası olan İstanbul ... İcra Dairesi'nin ... E. Sayılı dosyasında takibe konulan çekte birleşen davacı şirket lehtar olarak yer almaktadır.

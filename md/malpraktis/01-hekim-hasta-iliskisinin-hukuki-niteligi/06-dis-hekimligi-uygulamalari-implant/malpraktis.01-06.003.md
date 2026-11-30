@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/1660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168170600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dişlerinde mevcut rahatsızlığı sebebiyle davalıya başvurduğunu, davalı ile uygulanacak tedavi hususunda anlaştıklarını, davalının röntgen dahi çekmeden tedaviye başladığını, 6 aylık sürede sadece 2 diş çekimi, 1 dolgu ve 2 sağlam dişin kesilmesi işlemini tamamladığını, davalının hatalı işlem yaptığını, bu nedenle ciddi ağrılar yaşadığını, davalıya tedaviye devam edilemeyeceğinin bildirildiğini, ihtarname gönderilerek ödenen 3.000,00 TL'nin iadesi ve manevi tazminat talebinde bulunulduğunu davalının ödeme yapmayacağını bildirdiğini, müvekkilinin Uludağ Üniversitesinde öğretim görevlisi olduğunu, çocuk sahibi olmadan önce diş tedavisini tamamlaması gerektiğinden tedaviye başladığını, tedavi sürecinin uzadığını, müvekkilinin ciddi ağrılar yaşadığını, bu durumun çocuk özlemi ile birleşerek müvekkili ile eşinin hiç yaşamadığı kavgaları yaşamalarına sebep olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 3.000,00 TL maddi, 20.000,00 TL manevi tazminatın ihtarname tebliğ tarihinden itibaren faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ Açıklanan sebeplerle; Temyiz incelemesine konu Mahkeme kararının BOZULMASINA
 
 ## Yargıtay 6. HD 2025/1327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144256200)
+
 Davacı vekili dava dilekçesinde;davacının dişlerindeki rahatsızlık sebebi ile implant yapılması için davalıya başvurduğunu, 12 adet implant yapılması için 26.000 İsviçre Frangı ödenmesi hususunda anlaşıldığını ve paranın tamamının ödendiğini, ancak tedavi devam ederken üst implantların üç kez düştüğünü ve diş tedavisine İsviçre’de devam ettiğini beyan ederek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.529,20 (İsviçre Frangının) dava tarihindeki kur üzerinden karşılığı olan 57.307,06 TL ile 25.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiştir.
 
 …
@@ -60,6 +64,8 @@ Bu durumda mahkemece meydana getirilen eserin ayıplı olduğu dikkate alınıp,
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/1202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144235200)
 
 Davacı vekili dava dilekçesinde; davacının 2017 yılının Nisan aynda davalı kuruma diş tedavisi için gittiğini, davalı kurumda doktorlar tarafından tedavi süreci hazırlandığını, 1,5 yılı geçmesine rağmen dişlerinin halen tedavi edilmediğini, başkaca tedaviler için ücret talep edildiğini, 17.800,00 TL peşin ödeme yapıldığını, 24.000,00 TL ücret çıkardığını, yapılan protezlerin çok büyük ve birbiri ile uyumsuz olduğunu, davacının sağlam dişinin de kırıldığını, ikinci kez yapılan protezin alt büyük üsttekiler küçük olduğunu, sürekli düştüğünü, tedavi esnasında ağız içinde çıkan açık yaralar sebebiyle kanama ve doku hasarı meydana geldiğini, öksürük nöbetleri geçirildiğini, rutin form denilerek yeni ödeme belgeleri imzalatıldığını, yapılan tedavinin yetersizliği ve yanlışlığı yüzünden yeniden tedavi alınmak zorunda kalındığını ve yeni giderler oluştuğunu beyanla 40.000,00 TL maddi, 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -79,6 +85,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 
 ## Yargıtay 6. HD 2025/893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135750100)
+
 Davacı vekili, taraflar arasında diş tedavisi ve estetiği konusunda anlaşmaya varıldığını, davalıların tıbbi uygulama hatası nedeniyle, davacının çene, diş ve dudak yapısında geri dönülemez şekilde anatomik bozulmalar meydana geldiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, sözleşmenin feshi nedeniyle davalı tarafa ödenen 12.500,00 TL'nin iadesine, yarım kalan işi tamamlama ve tedavi masrafları için 10.000,00 TL maddi tazminatın ve ihlal edilen kişilik hakları ve bozulan vücut bütünlüğü nedeniyle 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -94,6 +102,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davalı yüklenici
 Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127202100)
 
 Davacı vekili, müvekkilinin 31/08/2012 tarihinde davalıya ait Özel ... Hastanesine tedavi olmak için gittiğini ancak tedavi kapsamında aynı tarihte yapılan iğne sonucunda sağ ayağının felç olduğunu, yanlış müdahale nedeniyle ömrünün sonuna kadar sakat kaldığını ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatı, 2.000,00 TL geçici iş göremezlik tazminatı, 100,00 TL tedavi masrafı 2.900,00 TL bakıcı gideri olmak üzere toplam 10.000,00 TL maddi tazminat ile 60.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -111,6 +121,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/5124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112682600)
+
 Davacı vekili, müvekkilinin 16.09.2016 tarihinde sol alt çene molar bölgede ağrı şikayeti ile davalılardan Dentpro Ağiz ve Diş Sağlığı Polikliniğine başvurduğunu, bu poliklinikte diğer davalı diş hekimi ...'in hastası olduğunu, müvekkilinin muayene sonucu pulputus teşhisi konularak, kanal tedavisine başlandığını, iki seanslık tedavi sonrası ilgili dişte apse geliştiği görülerek 01.10.2016 tarihinde diş hekimi tarafından bu apseli dişin çekildiğini, müvekkilinin dişin çekimi sonrasında ağrılarının devam ettiğinden, Ankara Üniversitesi Diş Hekimliği Fakültesine müracaat ettiğini, burada yatarak tedavi gördüğünü, ardından ameliyat olması gerektiğinin belirtildiğini ve 6 dişinin çekilmesi ile birlikte ameliyat olmak zorunda kaldığını, müvekkilinin çok sayıda dişini kaybetmesine sebep olduğunu, yapılan tıbbi müdahalenin hukuka da aykırı olduğunu, gerekli aydınlatma yükümlülüğünün yapılmadığını, tıbbi müdahalenin özenle yerine getirilmediğini belirterek, fazlaya ilişkin hakları saklı tutularak şimdilik 3.000,00 TL maddi tazminat ile 50.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesini talep etmiştir.
 
 …
@@ -126,6 +138,8 @@ Bu durumda, mahkemece öncelikle üniversitelerin diş hekimliği bölümünde g
 18.03.2021 tarihli kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/5053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123538900)
 
 Davalılar vekili; şirkete ait hastaneye ve hastanede görevli hekime yükletecek bir kusur bulunmadığını, müvekkili hekimin operasyonların tamamında tıbbın gereklerine uygun davrandığını, davacı hastayı yapılan müdahaleler konusunda aydınlattığını ve onayını aldığını, davacının şikayetlerinin ameliyattan önce var olan rahatsızlıklardan kaynaklandığını belirterek, davanın reddini istemiştir.
 
@@ -143,6 +157,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2024/4448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122684900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 2016 yılında Gazi Üniversitesi Diş Hekimliği Fakültesinde diş hekimi olarak görev yapmakta olan davalı ... tarafından ağız ve diş sağlığı bölümünde implant ve buna bağlı tedaviler amacıyla tedavi edildiğini, müvekkiline yapılan implantların ömürlük olduğunun söylenmesine rağmen düşmeye başladığını, davalı doktorun hatalı işlem uyguladığını belirterek implant ve buna bağlı tedaviler ile porselenlerin düşmesinden kaynaklı olarak uğramış olduğu zararların tespiti ile uygulanacak implant ve buna bağlı tedaviler ile porselen dişlerin bedeli olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 12.000,00 TL maddi tazminat ile 8.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde; müvekkilinin Gazi Üniversitesi Diş Hekimliği Fakültesinde kadrolu çalışan bir diş hekimi olduğunu, müvekkilinin yapmış olduğu işlemlerin kendi nam ve hesabına yapmadığını, husumetin ancak idareye yöneltilebileceğini, görevli mahkemenin idare mahkemeleri olduğunu, zamanaşımı itirazlarının bulunduğunu, müvekkilinin hiçbir zaman ömür boyu garanti vermediğini, müvekkilinin tıbbi müdahalenin sonucunu garanti edemeyeceğini, müvekkilinin tıp ilminin tüm gereklerine uygun olarak hareket ettiğini ve tedaviyi tamamladığını belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -157,6 +173,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 
 ## Yargıtay 6. HD 2024/3777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120981500)
+
 İlk Derece Mahkemesince diş kaplama protez tedavisinden kaynaklanan tazminat istemine ilişkin davada; bilirkişi raporları çerçevesinde, davacının şikayet konusu olan protezleri, Yeditepe Üniversitesi Diş Hekimliği Fakültesi’nde yenilenerek ağız içi protetik durumu değişmiş olduğundan, davaya konu protezlerin ağız içi muayenesinin yapılamadığı, davacının ilk yaptırdığı protezinin değiştirilerek yeniden yapılması gibi davaya konu protezinin delillerinin ortadan kalkması sonucu ilk protezin tam bir değerlendirilmesi yapılamadığı, Adli Tıp Kurumu 7.
 
 …
@@ -169,6 +187,8 @@ Yüklenici olan hekimin bu düzenlemeden de anlaşılacağı üzere edimini sada
 SONUÇ: Yukarıda 3 numaralı bentte açıklanan sebeplerle; davacı vekilinin temyiz istemlerinin kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112759100)
 
 Davacı vekili asıl dava dilekçesinde; 25.10.2014 tarihinde ticari otobüsün sebep olduğu tek taraflı kazada davacının ağır yaralanarak malul kaldığını, otobüs sürücüsünün %100 kusurlu olduğunu ve yolcu olan müvekkilinin kusursuz olduğunu, kaza tarihi itibariyle ticari otobüsün Ferdi Kaza Koltuk Sigortası ile davalı ... nezdinde sigortalanmış olduğunu, maluliyet oranında oluşan zararın davacıya ödenmesi gerektiğini ileri sürerek, 175.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -186,6 +206,8 @@ Yine Yargıtay’ın yerleşik kararlarına göre, tedavi ve iyileşme için yap
 
 ## Yargıtay 6. HD 2024/2786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086111500)
+
 Davalı vekili, davacının kontrol ve muayenesi neticesinde kendisine uygulanan teşhis ve tedaviye yönelik tıbbi uygulamaların tamamının tıp kurallarına uygun yapılmış olduğu, davalının herhangi bir hata ve kusurunun bulunmadığının sabit olunduğunu savunarak, davanın reddini istemiştir.
 
 İlk derece mahkemesince, implant cerrahisi ile ilgili komplikasyonlardan bir diğeri de implantın çene kemiği ile kaynamaması olduğu, bu gibi komplikasyonlar uygulamanın standartlara uygun olmasına veya her türlü tedbirin alınmasına rağmen ortaya çıkabileceği, hastaya yapılan 7 implanttan 2 tanesinin kaynamaması sonucunda komplikasyon oluştuğu, hekim özen borcunu yerine getirmek maksadı ile ilk olarak kemik tozu ile bu iki implantı destekleyip kurtarmayı hedeflediği, fakat bu işlem de başarısız olduğu, bunun da her türlü tedbirin alınmasına rağmen ortaya çıkabilecek bir komplikasyon durumu olduğu, hekim tanıya uygun tedavi seçme ve yürütme yükümlülüğünü yerine getirdiği, oluşan komplikasyonların yönetimi için doğru uygulamalar yapıldığı ve nihayetinde hastanın protetik üst yapısını destekleyecek 5 adet implant hala hastanın ağzında olduğu ve protetik üst yapıyı desteklemesi için kullanıldığı, implant tedavisinde hekim kusuru bulunmadığı, tıp kurallarına uygun olarak gerekli özen ve dikkat gösterildiği, davacının uğramış olduğu maddi ve manevi zarar bulunmadığı gerekçesi ile davanın reddine karar verilmiştir.
@@ -200,6 +222,8 @@ Bu durumda mahkemece meydana getirilen eserin ayıplı olduğu dikkate alınarak
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095560700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkiline davalı tarafından 2013 yılı Ağustos ayında yapılan implantın dış kaplamasının Aralık ayında takıldığını, tedavi bedeli olarak 450,00 Euro ödediğini, bu tarihten sonra müvekkilinde davaya konu sağlık sorunlarının baş gösterdiğini, Almanya'ya döndüğünde müvekkiline sedef teşhisi konulduğunu, Almanya’da sigortanın karşılamadığı 216.03 Euro ödeme yaptığını, son olarak iltihaplandığından implantını çıkarıldığını ve üç dişinin çekildiğini, yapılan testte implantın üretildiği titanyum metalinin alerji yaptığının anlaşıldığını, sadece dişlerinde değil kas ve cilt dokusunda iltihaba neden olduğunu, alerjik olduğu bilinen metali yeterli ve gerekli teknik araştırma yapmadan uyguladıklarından davalı hekim ile adam çalıştıran davalı işletmenin sorumlu olduğunu ileri sürerek, 666,03 Euro maddi tazminat ile 60.000 Euro manevi tazminatın ödeme günündeki TL değerinin yasal faizi ile birlikte tahsilini talep etmiştir.
 

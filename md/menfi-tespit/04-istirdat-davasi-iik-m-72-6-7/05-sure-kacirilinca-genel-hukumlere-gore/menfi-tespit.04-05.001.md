@@ -25,6 +25,8 @@ Yargıtay 3. Hukuk Dairesinin içtihatlarının bir kısmının ayıp nedeniyle 
 
 ## Yargıtay HGK 2022/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781962500)
+
 Davacı vekili; müvekkilinin yetkilisi ve ortağı olduğu dava dışı ... Klima Soğutma Danışmanlık Oto ve İş Makineleri A.Ş. tarafından keşide edilip davalı şirketin eline geçen 15.300TL bedelli çeke dayanılarak davalı şirket tarafından keşideci şirkete yöneltilen icra takibinde müvekkilinin, yetkilisi ve ortağı bulunduğu anılan şirketin mallarının haczedilip muhafaza altına alınmasını önlemek amacı ile haciz baskısı altında kefil sıfatı ile borcu ödemek zorunda kaldığını, ...
 
 …
@@ -36,6 +38,8 @@ Davalı vekili; davacının ödemeleri 2009 yılında yapması nedeniyle bir sen
 İstanbul 21. Asliye Ticaret Mahkemesinin 27.11.2013 tarihli ve 2013/85 E., 2013/260 K. sayılı kararı ile; karara esas alınan bilirkişi raporunda sebepsiz zenginleşme konusu bedele ilişkin faiz oranının da hesaplandığı, icra takibi ile talep edilen bedelin uyumlu olduğu gerekçesiyle davanın kabulü ile takibin kaldığı yerden devamına, asıl alacak üzerinden %20 inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 ## Yargıtay HGK 2021/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726587900)
 
 Davacı vekili dava dilekçesinde; davalı şirketin 13.09.2006 tarihli sözleşme kapsamında 7011 kodlu hizmet bedelini dayanak göstererek Beyoğlu 1. İcra Müdürlüğünün 2008/15886 sayılı dosyasında müvekkili aleyhine icra takibi başlattığını, müvekkilinin genel müdürlükten aldığı onay ile toplam 14.516,98TL’yi menfi tespit ve istirdat davası açılması şartıyla davalıya ödenmek üzere icra dosyasına yatırdığını, oysa davalı ile imzalanan sözleşme ve sözleşmenin eki teknik şartname hükümleri gereğince davalıya ödeme yapılmasını gerektiren bir durum olmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 7.500TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -53,6 +57,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726588500)
+
 Davacı vekili 31.08.2006 tarihli dava dilekçesinde; müvekkili nezdinde hâlen sözleşmeli müdür yardımcısı olarak çalışan davalının üç yıllık yüksekokul mezunu olmasına rağmen hatalı intibak ile kendisine dört yıllık yüksekokul mezunu çalışanların hesaplama cetveline göre ödeme yapıldığını, davalının bu durumdan mağdur edilmemesi için maaşından kesinti yapılması yönünde Genel Müdürlüğün karar aldığını ancak davalının bu işleme itiraz ettiğini ve fazla yapılan ödemeleri iade etmediğini ileri sürerek 20.05.2002-14.07.2006 tarihleri arasında fazladan ödenen 7.617,42TL nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -68,6 +74,8 @@ Ne var ki taraflar arasındaki ihtilâfa ilişkin olarak yargılama süreci boyu
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun “Geçici Madde 3” atfı uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638226800)
 
 Davacı vekili Kadıköy Nöbetçi Asliye Ticaret Mahkemesine verdiği 04.04.2012 tarihli dava dilekçesinde, müvekkilinin olmayan bir borç nedeniyle Ümraniye 3. İcra Dairesinin 2012/1340 Tal. sayılı dosyasına, davalı alacaklı tarafın haciz tehdidi altında 39.199,45TL ödemek zorunda kaldığını, davalının haksız olarak zenginleştiğini, bu nedenle sebepsiz zenginleşme hükümlerine göre icra dosyasındaki paranın davalı alacaklıya ödenmeden avans faizi ile müvekkiline geri verilmesine, davalı tarafın kötü niyetli olması nedeniyle %40’dan aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Direnme kararının yukarıda gösterilen nedenlerden dolayı, HMK’nın geçic
 
 ## Yargıtay HGK 2020/197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602266000)
+
 Davacı vekili 02.09.2010 tarihli dava dilekçesinde; davalı tarafından Konya 12. İcra Dairesinin 2010/6257 takip sayılı dosyası üzerinden dava dışı borçlu Karyapı Proje Üretim Lojistik İnşaat Taah.
 
 …
@@ -101,6 +111,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının 6100 say�
 
 ## Yargıtay HGK 2019/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512388600)
+
 Davalı ... Faktoring Hizmetleri A.Ş.
 
 …
@@ -112,6 +124,8 @@ Bilindiği üzere, HMK’nın 33. (HUMK’nın 76.) maddesi hükmüne göre dava
 SONUÇ: Asıl ve birleşen dosya davacısı ... San. ve Tic. A.Ş. vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen bu değişik gerekçe ve nedenlerden dolayı usulden BOZULMASINA …
 
 ## Yargıtay HGK 2018/1442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470253800)
 
 Davalı vekili cevap dilekçesinde; reaktif oranlarının 01.01.2008 tarihinden itibaren değişeceğinin 09.01.2007 tarihli, 26398 sayılı Resmi Gazetede yayınlandığını; Resmi Gazetede yayınlanmış bir konunun yeniden ilgililere tebliğ edilmesi gerekmediğini, buna rağmen tüm abonelere olduğu gibi davacı firmanın otoprodüktör ortağına da bu konuda tebligat yapıldığını; mesken hariç 15 kW kurulu gücün üzerindeki her abonenin kompanzasyon yapma ve reaktif tüketimi ölçen ölçü sayaçları takma zorunluluğu olduğunu;
 EPDK Müşteri Hizmetleri Yönetmeliğine göre, kompanzasyon sistemini kurmayan abonelere ölçü devresinde bulunan aktif ve reaktif sayaçların kaydettiği tüketim değerlerinin söz konusu oranları geçmesi halinde reaktif bedel tahakkuk ettirilmekte olduğunu; her abonenin kompanzasyon tesisini günlük veya kendisinin belirleyeceği belirli periyotlarla kontrol etmesi gerektiğini; davacı aboneye tahakkuk edilmesi gereken reaktif bedel nedeniyle eksik tüketim tahakkuk edilmiş olduğunu; bu durumda bu tür abonelere EPDK Müşteri Hizmetleri Yönetmeliğinin 19., 20. ve 21. maddeleri gereğince geriye dönük olarak o aylardaki birim fiyatlar üzerinden eksik tahakkuk miktarı hesaplanarak ek tahakkuk yapılmakta olduğunu; abonenin aktif ve reaktif ölçü sistemini, yönetmelikte belirtilen oranlarda aktif tüketime göre reaktif tüketimini ayarlamakla,sisteme zarar veren harmoniklere karşı kompanzasyon tesisi kurmakla ve bunu kontrol etmek veya ettirmekle mükellef olduğunu; fatura göndersin ya dagönderilmesin, yönetmelik gereği mesken harici 15 kW kurulu gücün üzerinde sözleşmesi bulunan her abonenin sistemden çektiği reaktif enerji bedelini kendisinin kompanze ederek kontrol etmek zorunda olduğunu; taraflar
@@ -130,6 +144,8 @@ Dava, davacının, davalıya ödediği toplam 327.162,46 TL'nin sebepsiz zenginl
 …
 
 ## Yargıtay HGK 2012/597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77342500)
 
 Davalı S.. B..vekili cevap dilekçesinde; davacı 3.şahıs A..
 
@@ -175,6 +191,8 @@ Dosyanın incelenmesinde, avukat olan davacının ... eğitimi ve belgesi olmama
 
 ## Yargıtay 11. HD 2026/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196650000)
+
 Davalı ... vekili cevap dilekçesinde; İİK'nın 89/1 hükmü kapsamında üçüncü şahıs tarafından açılacak menfi tespit davasının 15 günlük sürede açılması gerekirken, huzurdaki davanın bu süre geçtikten sonra açıldığını, hak düşürücü sürede açılmayan işbu davanın esasa dahi girmeden usulden reddi gerektiğini, davacıya yapılan tebligatların usulüne uygun olup, usulsuz tebligat konusunda yapılan şikayetin de ....
 
 …
@@ -190,9 +208,13 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 4. HD 2025/12389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167135300)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, mahkemenin açık nitelemesine göre de sebepsiz zenginleşmeye dayalı istirdat istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 3. HD 2025/5246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205038400)
 
 Davacı vekili; davacı Üniversitenin yer altı sularına (kuyu sularına) ilişkin iki adet aboneliği bulunduğunu, üniversite tarafından kuyu suyu kullanıldığını, içme suyu kullanılmamasına rağmen davalı tarafından söz konusu aboneliklere 2018 yılı Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Kasım ve Aralık dönemlerine ait faturalarda atık su bedeli adı altında bedel taahhuk ettirildiğini ileri sürerek söz konusu bedellerin ödeme tarihinden itibaren hesaplanacak yasal faiziyle iadesine karar verilmesini talep etmiştir.
 
@@ -209,6 +231,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ü
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 371. maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020357700)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin ... bir işyeri olarak 23.02.2015 tarihinde faaliyetlerine başladığını, davalının İstanbul 32. İcra Müdürlüğü'nün 2015/30602 E. sayılı dosyası ile ... Yumurta, ... ..., ... ..., ... ..., Maksimum Kulüp Spor Faaliyetleri ve Medur Gıda Ltd.
 
@@ -227,6 +251,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 3. HD 2024/1483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081007800)
+
 Davacı vekili; müvekkilinin yetkilisi olduğu ... İnşaat Adi Komandit Şirketi ile davalının yönetim kurulu üyesi olduğu ... Yapı A.Ş. arasında ticari ilişki bulunduğunu, müvekkilinin yetkilisi olduğu şirketin ...
 
 …
@@ -240,6 +266,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108382400)
 
 Davacı vekili dava dilekçesinde; gümrük müfettiş yardımcısı olarak görev yapan davalıya teftiş sonucu tanzim etmiş olduğu 08.08.2003 tarihli rapor uyarınca davacı idare tarafından ikramiye ödendiğini, sonrasında ek tahakkuk işlemi ile ilgili dava dışı vergi yükümlüsünün vergi mahkemesinde açtığı davayı kazandığını ve verilen bu ikramiyenin iadesinin davalıdan istendiği, ancak davalı tarafından ödeme yapılmadığını, davalıya yapılan ödemenin haklı bir nedeninin kalmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ikramiye ödemesi olan 99.949,95 TL'nin ödeme tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -257,7 +285,9 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz edilen Bölge Adl
 
 ## Yargıtay 6. HD 2024/335 K.
 
-Davacı taşeron vekili dava dilekçesinde özetle; davalı şirketlerin ortak girişim olarak TOKİ'ye ait iki ayrı işin yüklenicisi olduklarını, yapılacak inşaatların konut bölümlerinin elektrik işlerinin davacı tarafça yapılmasına dair 01.01.2007 tarihli sözleşme imzalandığını, davacının edimlerini yerine getirmekteyken mali sıkıntıya düştüğünü, bu sebeple bir kısım malzeme alımının davalı şirketlerce yapılmasına ilişkin ek protokol imzalandığını, protokol uyarınca ... bitiminde çözülmesi kaydıyla davacıya ait bir taşınmazın davalı şirketlerden birinin yetkilisi olan davalı ... lehine ipotek ettirildiğini, davacının yarım bıraktığı işlerin üçüncü kişilere tamamlattırıldığını ve işin TOKİ'ye teslim edildiğini ancak davacının taşınmazı üzerindeki ipoteğin kaldırılmadığını, hatta kötü niyetli biçimde ipoteğin paraya çevrildiğini, cebri icra satışında taşınmazın ...’ya, ondan Hasan Yıldız'a, Hasan Yıldız'dan da davalı ... isimli kişiye satıldığını, davacının ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004063000)
+
+Davacı taşeron vekili dava dilekçesinde özetle; davalı şirketlerin ortak girişim olarak TOKİ'ye ait iki ayrı işin yüklenicisi olduklarını, yapılacak inşaatların konut bölümlerinin elektrik işlerinin davacı tarafça yapılmasına dair 01.01.2007 tarihli sözleşme imzalandığını, davacının edimlerini yerine getirmekteyken mali sıkıntıya düştüğünü, bu sebeple bir kısım malzeme alımının davalı şirketlerce yapılmasına ilişkin ek protokol imzalandığını, protokol uyarınca ... bitiminde çözülmesi kaydıyla davacıya ait bir taşınmazın davalı şirketlerden birinin yetkilisi olan davalı ... lehine ipotek ettirildiğini, davacının yarım bıraktığı işlerin üçüncü kişilere tamamlattırıldığını ve işin TOKİ'ye teslim edildiğini ancak davacının taşınmazı üzerindeki ipoteğin kaldırılmadığını, hatta kötü niyetli biçimde ipoteğin paraya çevrildiğini, cebri icra satışında taşınmazın ...’ya, ondan ...'a, ...'dan da davalı ... isimli kişiye satıldığını, davacının ...
 
 …
 

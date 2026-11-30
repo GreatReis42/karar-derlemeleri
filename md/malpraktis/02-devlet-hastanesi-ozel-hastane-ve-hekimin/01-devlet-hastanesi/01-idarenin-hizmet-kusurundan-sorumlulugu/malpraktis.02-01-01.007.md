@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2023/4360 E., 2025/2020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171737300)
+
 POMEM öğrencisi olamaz" yönünde tıbbı kanaat bildirildiği, bunun üzerine İdare Mahkemesince, 03/01/2018 tarihli Yönetmelik hükümleri ve Ankara Şehir Hastanesince açıklanan tıbbi kanaat esas alınmak suretiyle dava konusu işlemin iptaline karar verildiği; söz konusu karara karşı 03/01/2018 tarihli Yönetmeliğin Ek-3-8-A-1 hükümleri gereği her böbreğin ayrı ayrı yapısal ve fonksiyonel yönden tam ve sağlam olması gerektiği iddiasıyla istinaf kanun yoluna başvurulduğu, Dairenin 24/03/2021 tarihli ara kararı ile "Ankara 29 Mayıs Devlet Hastanesi ve Ankara Gülhane Eğitim ve Araştırma Hastanesince düzenlenen sağlık kurulu raporları ile davacıya 'Total Böbrek Fonksiyonuna %35 Katılan Hafif Küçük Boyutlarda ve Fonksiyonları Azalmış Sol Böbrek, Hidronefroz' teşhisi konulduğu, adıgeçenin İdare Mahkemesince sevk edildiği Ankara Şehir Hastanesince düzenlenen sağlık kurulu raporunda ise "2 yaşında sol up darlık nedeniyle opere olmuş, aktif şikayet yok sol flank kesi skarı + cre:0,68 gfr:122 Usg: Sol böbrekte grade 1 hidronefroz mevcut olup, pelvis AP çapı 25 mm'dir.
 Operasyon öncesi sol böbrek katkısı %35 şuan sol böbreğin fonksiyona katkısı %33 hastanın mevcut durumda başarılı olarak geçirilmiş sol up darlık operasyonu" tanısı konularak "03/01/2018 tarihli ve 30290 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Emniyet Teşkilatı Sağlık Şartları Yönetmeliği Ek-3, 8-C-3-b'ye uyar.
 
@@ -35,9 +37,13 @@ POMEM öğrencisi olamaz." yönünde tıbbi görüş belirtildiği, böylece, yu
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/65 E., 2025/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231428500)
+
 Hastalıkların tedavisinde kullanılacak ilaçların öncelikle ilgili endikasyonlarda etkinlik ve güvenilirliğinin bilimsel verilerle kanıtlanması gerektiği, mevzuatında belirlenen diğer şartlarla birlikte etkinlik ve güvenilirlik koşullarını sağlayan ilaçların Sağlık Bakanlığınca ruhsatlandırıldığı ve bunun üzerine ilaç bedellerinin Sosyal Güvenlik Kurumunca ödenebilir hale geldiği, bunun yanı sıra bir ilacın ruhsatlandırılması, endikasyon tespitiyle ilgili klinik çalışmaların tamamlanması ve bu çalışmaların olumlu sonuçlarının değerlendirilmesini zorunlu kılmakla birlikte, bilimsel çalışmaları henüz tamamlanmamış ancak bazı çalışmalarda sağ kalım avantajı ve ölüm oranının düşürülmesine faydalı olabileceğinin bilimsel literatürce desteklendiği durumlarda, Sağlık Bakanlığı tarafından ilgili danışma komisyonlarının da görüşü alınmak suretiyle endikasyon dışı ilaç kullanımına izin verildiği, endikasyon tespiti bakımından yürütülen klinik ilaç araştırmalarının ise, Faz I, Faz II, Faz III ve Faz IV şeklinde dört aşamadan oluştuğu, bu aşamalar sonunda yeterli bilimsel verilere ulaşılması halinde ilacın ruhsatlandırılmasına geçildiği, bu konudaki yetkinin de ilaç otoritelerine ait olduğu, …
 
 ## Danıştay 10. D. 2021/3472 E., 2025/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169970100)
 
 DAVANIN_KONUSU : İstanbul Valiliği İl Sağlık Müdürlüğünün ... tarih ve E-... sayılı işlemi ile işlemin dayanağı olan 27/03/2002 tarih ve 24708 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinin eki EK-2 "Özel Hastane Müeyyide Formu"nun 10. satırında yer alan "Acil sağlık hizmet sunumunda, mevzuat hükümlerine aykırı ilave ücret alındığının tespit edilmesi halinde","Bir önceki aya ait brüt hizmet gelirinin binde biri oranında idari para cezası verilir", "fazla alınan ücretin iadesi sağlanır" cümlelerinin iptali ve 3359 sayılı Sağlık Hizmetleri Temel Kanunu'nun ek 11. maddesinin 4. fıkrasındaki "Sağlık Bakanlığınca belirlenen acil hastaya müdahale esaslarına;... bir önceki aya ait brüt hizmet gelirinin yüzde beşine kadar idari para cezası uygulanır." cümlesinin ve 5. fıkrasındaki "... idari para cezaları bir kat artırılarak uygulanır; üçüncü defa işlenmesinde ise sağlık kurum ve kuruluşunun ilgili bölümünün veya tamamının faaliyeti on güne kadar durdurulur." cümlesinin Anayasaya aykırı olduğu ileri sürülerek iptali için itiraz yoluyla Anayasa Mahkemesine başvurulması istenilmektedir.
 
@@ -53,6 +59,8 @@ için Anayasa Mahkemesine başvurulması gerektiği iddia edilmektedir.
 
 ## Danıştay 8. D. 2023/6068 E., 2025/199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150097200)
+
 15.09.2022 tarihli ve 31954 sayılı Resmi Gazete'de yayımlanan Yükseköğretim Kurumlarında Döner Sermaye Gelirlerinden Yapılacak Ek Ödemenin Dağıtılmasında Uygulanacak Usul ve Esaslara İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 3. maddesi ile 2547 sayılı Kanun'un 58. maddesinin (c) fıkrası kapsamındaki personele yapılan ek ödeme; sabit ödeme, ek ödeme ve teşvik ek ödemesi olmak üzere olmak üzere üçe ayrılmış ve asıl Yönetmelik'in "Dağıtım esasları" başlıklı 5. maddesinin 9. fıkrası: "2547 sayılı Kanun'un 58. maddesinin (c) fıkrası kapsamındaki personele yapılan ek ödeme, temel ek ödeme ile teşvik ek ödemesinden oluşur.
 Temel ek ödeme, sabit ek ödeme ile taban ödeme toplamından oluşur. a) Sabit ek ödeme; üniversitelerin 2547 sayılı Kanunun 58 inci maddesinin (c) fıkrası kapsamındaki personeline aynı maddenin (i) fıkrasının üçüncü paragrafı ile Sağlık Bakanlığından görevlendirilen personele 4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları ile Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun ek 3 üncü maddesi uyarınca yapılan ödemedir. b) Taban ödeme; personelin ödüllendirilerek motivasyonunun artırılması amacıyla yapılan ödemedir. 2547 sayılı Kanunun 58 inci maddesinin (c) fıkrası kapsamındaki personele yapılacak bu ödeme, Ek-4’te yer alan tablodaki kadro unvanına göre belirlenen taban katsayısının en yüksek devlet memuru aylığı ile çarpımı sonucu bulunan tutardır. Bu ödemenin hesaplanmasında aktif çalışılan gün katsayısı ayrıca çarpan olarak kullanılır.
 Ancak bu ödeme mesai saatleri dışında serbest meslek faaliyetinde bulunan veya özel sağlık kuruluşlarında çalışmakta olanlara ödenmez. c) Teşvik ek ödemesi; personelin görev yaptığı tesiste hizmete katkısı ve verimliliği ile finansal sürdürülebilirliği sağlama ve hizmetin kalitesi gibi kriterler göz önüne alınarak mesai içi ve mesai dışı çalışmalarına karşılık olarak döner sermayeden personele yapılan ödemedir." şeklinde düzenlenmiştir.
@@ -65,6 +73,8 @@ Mesai saatleri dışında döner sermaye gelirlerine katkıları bulunulması h�
 Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiği oyuyla aksi yöndeki çoğunluk kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2023/1237 E., 2024/7534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161179500)
 
 DÜŞÜNCESİ : Dava, 27/03/2002 tarih ve 24708 sayılı Resmî Gazete’de yayımlanan Özel Hastaneler Yönetmeliği'nin, 07/01/2023 tarih ve 32066 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen ek 5. maddesinin birinci fıkrasının (ı) bendinin birinci cümlesinde yer alan "yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan" ibaresi ile "Özel hastaneler, ilgili branştaki toplam kadro sayısının üçte birini aşmayacak şekilde hekimle sözleşme yapabilir." şeklindeki ikinci cümlesinin, üçüncü cümlesinde yer alan "sözleşme yaptığı hastanelerin birinde" ibaresinin, "Muayenehane hekimiyle yapılan sözleşmenin taraflarca imzalanmış nüshası, özel hastane tarafından SKYS’ye eklenir ve müdürlüğe gönderilir." şeklindeki beşinci cümlesinin, 2. maddesi ile eklenen geçici 20. maddesinde yer alan "sözleşme yapacakları hastanelerin birinde" ibaresinin hukuka aykırı olduğu ve sözkonusu geçici 20. maddesinin eksik düzenlendiğinden bahisle iptali istemiyle açılmıştır.
 
@@ -80,6 +90,8 @@ Bu durumda, davanın reddine karar verilmesi gerektiği oyuyla aksi yönde oluş
 
 ## Danıştay 8. D. 2020/772 E., 2024/7229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137339300)
+
 DÜŞÜNCESİ : Dava, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın “A5. Kapsama Giren Teminat Türleri” başlıklı maddesinin birinci fıkrasının (b) bendinde yer alan “bakıcı giderleri, tedaviyle ilgili diğer giderler ile trafik kazası nedeniyle çalışma gücünün kısmen veya tamamen azalmasına bağlı giderler” ibaresinin iptali istemiyle açılmıştır.
 
 …
@@ -92,6 +104,8 @@ Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiği görüşüyl
 
 ## Danıştay 10. D. 2020/5036 E., 2024/4391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124773200)
+
 5510 Sayılı Yasanın "Hizmet basamakları ve sevk zinciri" başlıklı 70 maddesinde;"Bu Kanunun uygulanması bakımından sağlık hizmeti sunucuları birinci, ikinci ve üçüncü basamak olarak Sağlık Bakanlığı tarafından basamaklandırılır. Bu basamaklar ve sağlık hizmet sunucuları arasında sevk zinciri; tanı, ön tanı, hekimlerin ve diş hekimlerinin uzmanlıkları dikkate alınmak suretiyle tüm yurtta veya il ya da ilçe bazında Sağlık Bakanlığının görüşü alınarak Kurum tarafından belirlenir. Aile hekimleri birinci basamak hizmet sunucuları içinde yer alır. Kurumca sağlık hizmetlerinin sağlanabilmesi için, genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişiler sevk zinciri kurallarına uygun hareket etmek zorundadır. (Ek cümle:
 17/1/2012-6270/10 md.) 60 ıncı maddenin birinci fıkrasının (c) bendinin (1), (3) ve (9) numaralı alt bentlerinde sayılanların, Kurumla sözleşmeli üniversite ve istisnai hallerde özel sağlık hizmeti sunucularına müracaat edebilme koşulları ile uygulamaya ilişkin usul ve esaslar Kurum tarafından belirlenir" hükmü getirilirken sağlık harcamalarındaki artışı aşağı çekebilmek ve 1. basamak sağlık hizmeti sunucularını desteklemek amaçlandığı halde iptali istenilen düzenleme ile yasa hükmünün amacına aykırılık yaratılmış olup hukuka uyarlık bulunmamaktadır.
 
@@ -101,6 +115,8 @@ Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiği görüşüyl
 
 ## Danıştay 10. D. 2020/5039 E., 2024/4384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117746400)
+
 DAVALILARIN_SAVUNMASI: Sağlık Bakanlığı tarafından, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'un 63. maddesinde, Kurumca finansmanı sağlanacak sağlık hizmetlerinin teşhis ve tedavi yöntemleri ile (f) bendinde belirtilen sağlık hizmetlerinin türleri, miktarları, kullanım süreleri ve ödeme usül ve esaslarının Sağlık Bakanlığının görüşü alınmak suretiyle belirleneceği öngörülmüş ise de, Bakanlığın bu yetkisinin görüş bildirmekten ibaret hazırlık işlemi olduğu, nihai yetkinin Sosyal Güvenlik Kurumuna ait olduğu, bu nedenle hasım mevkiinden çıkarılmaları ve uyuşmazlığın münhasıran Sosyal Güvenlik Kurumu husumetiyle çözümlenmesi gerektiği, Sosyal Güvenlik Kurumu Başkanlığı tarafından, 5510 sayılı Kanun'un 72. maddesi uyarınca Sosyal Güvenlik Kurumuna verilen görevlerin yerine getirildiği, fiyat belirleme yetkisi kullanılırken Kurumun ilgili kuruluşlardan gelen tüm değerlendirmeleri incelediği, bu şekilde yetkinin hukuka ve kamu yararına uygun olarak kullanıldığı savunulmuştur.
 
 …
@@ -109,9 +125,13 @@ DAVALILARIN_SAVUNMASI: Sağlık Bakanlığı tarafından, 5510 sayılı Sosyal S
 
 ## Danıştay 10. D. 2021/1483 E., 2024/4315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125995500)
+
 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun ''Finansmanı sağlanan sağlık hizmetleri ve süresi'' başlıklı 63. maddesinde; Kurumun, finansmanını sağladığı sağlık hizmetlerinin teşhis ve tedavi yöntemi ile ödeme usul ve esaslarını Sağlık Bakanlığının görüşünü alarak belirlemeye yetkili olduğu kurala bağlanmıştır. Bu kurala göre, bir geri ödeme kurumu olan Sosyal Güvenlik Kurumunun finansmanını sağladığı sağlık hizmetlerinin teşhis ve tedavi yöntemi ile ödeme usul ve esaslarını sağlık otoritesi olan Sağlık Bakanlığının görüşünü almak suretiyle belirlemesi gerekmektedir. Ancak, maddede Bakanlığın uygun görüşünün alınması yönünde bir sınırlama bulunmadığından Kurumun, Bakanlık görüşünün tıbbi ve bilimsel verilere aykırı olduğunu ortaya koymak suretiyle aksine bir düzenleme yapabilmesi de mümkündür.
 
 ## Danıştay 10. D. 2020/3010 E., 2024/4311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125992600)
 
 DAVALININ_SAVUNMASI :
 Davalı idare tarafından, 5510 sayılı Kanun'da tanımlanan genel sağlık sigortalısı ile bakmakla yükümlü olduğu kişilerin sağlık hizmetlerinin Sosyal Güvenlik Kurumunca karşılanmakta olduğu, anılan Kanun’un 63. maddesine göre, Kurumca finansmanı sağlanacak sağlık hizmetleri arasında “acil sağlık hizmetleri”nin de tanımlandığı ve bu hizmetin verilmesine ilişkin kriterlerin ilgili Kanun çerçevesinde düzenlenen Sağlık Uygulama Tebliği'nin “Acil sağlık hizmetleri” başlıklı 2.3. maddesinde belirlendiği, anılan Kanun’a göre, Kurumla sözleşmeli/protokollü ve sözleşmesiz sağlık hizmeti sunucularında acil hallerde alınan sağlık hizmeti bedelinin Kurumca karşılandığı ve genel sağlık sigortalısı ile bakmakla yükümlü olduğu kişilerden veya Kurumdan herhangi bir ilave ücret talep edilmediği, bununla birlikte Sağlık Uygulama Tebliği'nin 2.3. maddesinin birinci fıkrası ile üçüncü fıkrasında yer verilen hükümler gereği verilen hizmetin Kurumca acil sağlık hizmeti olarak değerlendirilmesi gerektiği, bu bağlamda, davacının durumunun başvurduğu hastane tarafından acil hal kapsamında değerlendirilmediğinin anlaşıldığı, davacının tercihen özel hastaneye başvurduğunun düşünüldüğü, davacı tarafından
@@ -119,6 +139,8 @@ bahsedilen Sağlık Bakanlığının duyurusunda Covid-19 tanısının acil hal 
 09/04/2020 tarihli dava konusu değişiklik ile acil sağlık hizmeti kapsamına alındığı, kişilerin özel sağlık hizmeti sunucularına ve üniversite hastanelerine de acil olarak kabulünün sağlandığı, pandemi süresince pandemi olgularının tanı ve tedavileri için bir bedel belirleme söz konusu olmadığından, Sağlık Hizmetleri Fiyatlandırma Komisyonu ve Sağlık Bakanlığı görüşüne başvurulmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 2. D. 2019/1347 E., 2024/3645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093716200)
 
 DAVALI ... VE ...
 
@@ -129,6 +151,8 @@ DAVALI ... VE ...
 Yönetmelikler" başlıklı 8. maddesinde ise, ''Aile hekimi ve aile sağlığı çalışanlarının çalışma usul ve esasları; çalışılan yer, kurum ve statülerine göre öncelik sıralaması; aile hekimliği uygulamasına geçişe ve nakillere ilişkin puanlama sistemi ve sayıları; aile sağlığı merkezi olarak kullanılacak yerlerde aranacak fiziki ve teknik şartlar; meslek ilkeleri; iş tanımları; performans ve hizmet kalite standartları; hasta sevk evrakı, reçete, rapor ve diğer kullanılacak belgelerin şekli ve içeriği, kayıtların tutulması ile çalışma ve denetime ilişkin usul ve esaslar, Sağlık Bakanlığınca çıkarılacak yönetmelikle düzenlenir.
 
 ## Danıştay 10. D. 2020/6594 E., 2024/3495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116787800)
 
 Davacı tarafından birinci fıkrada yer alan hasta iletişim birimlerinin isimleri dışında bu birimlerin nasıl oluşturulacağı nasıl çalışacağı yönünde hiç bir düzenlemeye yer verilmediği belirtilerek düzenlemenin eksik olduğu iddia edilmiş ise de, Yönetmelikte kurulması öngörülen iletişim birimlerine ilişkin uygulamaların alt düzenlemelerde gösterilmesinde hukuka aykırılık görülmemiştir.
 

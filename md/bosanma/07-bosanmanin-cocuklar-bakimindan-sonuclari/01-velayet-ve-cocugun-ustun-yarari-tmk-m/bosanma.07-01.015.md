@@ -195,7 +195,7 @@ Kişisel ilişkinin düzenlenmesinde; çocuk yönünden, ana ve baba sevgi ve il
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85500200)
 
-Küçük Ceyda 09.12.2007 doğumlu olup, annesi 24.07.2009 tarihinde ölmüş, küçüğün velayeti kanun gereği babasına kalmıştır (TMK.m.336/3). Dava, küçüğün dedesi (babasının babası) tarafından açılmıştır. Olayları açıklamak taraflara, hukuki nitelendirme hakime aittir. (HMK.m.33) Davacı, çocuğun velayetine sahip babanın, bu görev ve sorumluluğunu yerine getirmediğini, yükümlülüklerini ağır biçimde savsakladığını ileri sürdüğüne göre, istek velayetin kaldırılmasını da içermektedir. O halde tarafların gösterdikleri ve mahkemece re'sen gerekli görülecek delillerin toplanarak bütün delillerin Türk Medeni Kanununun 348'nci ve 349'ncu maddeleri çerçevesinde değerlendirilerek, sonucuna göre karar verilmesi gerekirken, bu husus nazara alınmadan yazılı şekilde hüküm kurulması doğru bulunmamıştır.
+Küçük ... ... doğumlu olup, annesi 24.07.2009 tarihinde ölmüş, küçüğün velayeti kanun gereği babasına kalmıştır (TMK.m.336/3). Dava, küçüğün dedesi (babasının babası) tarafından açılmıştır. Olayları açıklamak taraflara, hukuki nitelendirme hakime aittir. (HMK.m.33) Davacı, çocuğun velayetine sahip babanın, bu görev ve sorumluluğunu yerine getirmediğini, yükümlülüklerini ağır biçimde savsakladığını ileri sürdüğüne göre, istek velayetin kaldırılmasını da içermektedir. O halde tarafların gösterdikleri ve mahkemece re'sen gerekli görülecek delillerin toplanarak bütün delillerin Türk Medeni Kanununun 348'nci ve 349'ncu maddeleri çerçevesinde değerlendirilerek, sonucuna göre karar verilmesi gerekirken, bu husus nazara alınmadan yazılı şekilde hüküm kurulması doğru bulunmamıştır.
 
 ## Yargıtay 2. HD 2014/889 K.
 

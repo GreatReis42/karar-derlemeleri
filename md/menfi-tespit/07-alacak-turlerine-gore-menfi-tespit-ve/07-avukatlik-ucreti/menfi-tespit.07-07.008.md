@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2011/6023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002858200)
+
 Davacı ... vekili Avukat ... tarafından, davalı ... ... ... aleyhine 29/12/2008 gününde verilen dilekçe ile menfi tespit istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 15/06/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, daha önceden belirlenen 15/02/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı adına gelen olmadı, karşı taraftan davacı banka vekili Avukat ... geldi, davalı vekili Avukat ...'in gönderdiği dilekçede tren saatinden dolayı gecikeceğini bildirdiği, yetişememesi halinde ise yeni bir duruşma günü verilmesini istediği görüldü, saat 10.30'a kadar beklenildi. Başka bir güne duruşma günü verilmesi talebi yerinde görülmedi. Açık duruşmaya başlandı.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA ve peş
 
 ## Yargıtay 13. HD 2010/12010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773231000)
+
 Davacı, avukatı olan davalıların vekalet ücreti alacağı için kendisi hakkında icra takibi yaptıklarını ileri sürerek, borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalılar, davanın reddini savunmuşlardır.
@@ -42,11 +46,13 @@ Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz
 
 …
 
-davanın tarafı olan ... dairelerin verilmemesi durumunda, davalı avukatlara ayrıca 13.000 YTL prim ödeneceği belirtilmiştir. Davalı avukatlar, davacının babası ve ücret sözleşmesinin tarafı olan dava dışı İsmet Akınalan hakkında, ... İcra Müdürlüğünün 2007/11482 sayılı icra takibi ile 2006/415 Esas sayılı dosyanın vekalet ücretinin tahsilini istemişler, İsmet Akınalan'ın takibe itirazı üzerine, ... 5.Asliye Hukuk Mahkemesinin 2008/5 Esas sayılı dosyasında itirazın iptali istenmiş, yapılan yargılama sonunda 19.2.2007 tarihli sözleşmedeki şart gerçekleşmediğinden, davalıların vekalet ücretine hak kazanmadığı gerekçesiyle, davanın reddine karar verilmiş ve bu karar kesinleşmiştir. ... 5.asliye Hukuk Mahkemesinin 2008/5 Esas sayılı dosyasındaki kesinleşmiş karar, eldeki dosya için kuvvetli delil sayılır. Bu karar karşısında davalılar, davacıdan vekalet ücreti isteyemezler. Davanın kabulü gerekirken yazılı şekilde reddine karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+davanın tarafı olan ... dairelerin verilmemesi durumunda, davalı avukatlara ayrıca 13.000 YTL prim ödeneceği belirtilmiştir. Davalı avukatlar, davacının babası ve ücret sözleşmesinin tarafı olan dava dışı ... hakkında, ... İcra Müdürlüğünün 2007/11482 sayılı icra takibi ile 2006/415 Esas sayılı dosyanın vekalet ücretinin tahsilini istemişler, ...'ın takibe itirazı üzerine, ... 5.Asliye Hukuk Mahkemesinin 2008/5 Esas sayılı dosyasında itirazın iptali istenmiş, yapılan yargılama sonunda 19.2.2007 tarihli sözleşmedeki şart gerçekleşmediğinden, davalıların vekalet ücretine hak kazanmadığı gerekçesiyle, davanın reddine karar verilmiş ve bu karar kesinleşmiştir. ... 5.asliye Hukuk Mahkemesinin 2008/5 Esas sayılı dosyasındaki kesinleşmiş karar, eldeki dosya için kuvvetli delil sayılır. Bu karar karşısında davalılar, davacıdan vekalet ücreti isteyemezler. Davanın kabulü gerekirken yazılı şekilde reddine karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/9939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826506500)
 
 Davacı, 2005/552, 553, 554, 11693, 11694, 11695, 11799 takip nolu ödeme emirlerinin iptali ile borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -64,6 +70,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/4774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826222900)
+
 Davacı, 8.318.77 TL prim borcu bulunmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -78,7 +86,9 @@ Somut olayda davacı dava dilekçesinde, 8,318,77 TL borçlu olmadığının tes
 
 ## Yargıtay 13. HD 2010/2989 K.
 
-Davacı, murisi ... Şahinden kalan taşınmazlar için babası ... tarafından açılan kendisine velayeten İzaleyi Şuyu Davası açtığını, davalı avukatın bu davada kendisini vekil sıfatı ile temsil ettiğini, ... 3.Sulh Hukuk Mahkemesinde yapılan yargılamada ortaklığın satış suretiyle giderilmesine ilişkin verilen kararın Yargıtayca onanarak kesinleştiğini, davalı tarafın ...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772180300)
+
+Davacı, murisi ... kalan taşınmazlar için babası ... tarafından açılan kendisine velayeten İzaleyi Şuyu Davası açtığını, davalı avukatın bu davada kendisini vekil sıfatı ile temsil ettiğini, ... 3.Sulh Hukuk Mahkemesinde yapılan yargılamada ortaklığın satış suretiyle giderilmesine ilişkin verilen kararın Yargıtayca onanarak kesinleştiğini, davalı tarafın ...
 
 …
 
@@ -96,6 +106,8 @@ SONUÇ: Yukarıda (1) nolu bentde açıklanan nedenlerle davacının sair temyiz
 
 ## Yargıtay 21. HD 2010/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824016400)
+
 Mahkemece tüzel kişilik tarafından yapılmış bir ödemenin ispatlanamadığı, davacının dayandığı belgenin ibraname niteliğinde bulunmadığından davanın reddine karar verilmiş ve bu karar süresinde taraf avukatlarınca temyiz edilmiştir.
 
 Davanın reddine ilişkin yerel mahkeme kararı doğrudur. Ancak davacı takibe konu alacağın haciz tarihindeki miktarı olan 19.396,00-TL bakımından borçlu olmadığının tespiti istemi ile dava açtığı ve buna göre de harcını da yatırdığına göre, davanın reddi nedeniyle bu miktar üzerinden nispi avukatlık ücretine karar verilmek gerekirken, davacı yararına maktu avukatlık ücreti takdiri usul ve yasaya aykırı olup bozma nedenidir.
@@ -105,6 +117,8 @@ Davanın reddine ilişkin yerel mahkeme kararı doğrudur. Ancak davacı takibe 
 Yerine: “Davanın reddi nedeniyle, hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davalı yararına 2.327,52-TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA …
 
 ## Yargıtay 21. HD 2009/8561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867462300)
 
 Davacı,yersiz maaş ödemesinden dolayı borcunun olmadığının % 40 icra inkar tazminata karar verilmesini istemiştir.
 
@@ -124,17 +138,23 @@ SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 1. ve 3. bentleri
 
 ## Yargıtay 19. HD 2009/5508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884241800)
+
 Aralarında bağlantı bulunması nedeniyle menfi tespit davası, itirazın iptali dava dosyası ile birleştirilip mahkemece her iki davanın esası hakkında ayrı ayrı karar verilmiştir. Ancak, birleştirilen davalar bağımsızlıklarını koruduklarından her dava için ayrı ayrı avukatlık ücreti hüküm altına alınmak gerekirken, yazılı gerekçe ile birleştirilen davalar yönünden ... bir vekalet ücreti doğru görülmemiştir.
 
 SONUÇ : Yukarıda (1)nolu bentte açıklanan nedenlerle davacı- birleşen dava davalısı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı birleşen dava davacısı Birleşik Fon Bankası A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/6235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886886900)
+
 Bu durumda mahkemece davacının 1.930 DM ve ferileri dışında borçlu olmadığının tespitine, davalının takibe girişmekte haksız ve kötüniyetli olduğu anlaşıldığından İİK.’nun 72/5. maddesi uyarınca 25.070 DM.’nin YTL karşılığı kötüniyet tazminatına hükmedilmesi ve avukatlık ücretinin de buna göre belirlenmesi gerekirken bu yönler gözden kaçırılarak yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/5015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835700200)
 
 Davacı, ...,davalı bankadan konut kredisi kullandığını, diğer davalıların da kefil olduklarını, davalının sözleşme ile belirlenen vadeden önce taksit ödemelerinin düzenli devam ettiği sırada haklı gerekçe göstermeksizin tek taraflı sözleşmeyi fesih ettiğini ve kalan borcun vadesinden önce tamamının istendiğini ileri sürerek, davalı bankaya 11.655.463.529 TL borçlu olmadığının tespitine ve sözleşmenin uygulanmasına karar verilmesini istemiştir.
 
@@ -148,6 +168,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın “hüküm” ba�
 
 ## Yargıtay 21. HD 2008/1060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875716000)
+
 Davacı, eksik işçilik bildirimi nedeniyle Kurumun prim ve geçikme zammı tahakukuna ilişkin işlemin iptaliyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -159,6 +181,8 @@ Taraflarca takip edilmediğinden işlemden kaldırılan dosyanın üç ay içeri
 SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasına “Davalı SSK Başkanlığı vekille temsil edilmekle karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7.maddesi gereğince 400.00,YTL vekalet ücretinin davacıdan alınarak davalı SSK Başkanlığı’na verilmesine.” Sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA …
 
 ## Yargıtay 13. HD 2007/9599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839128300)
 
 Davacı, davalı bankadan aldığı kredi kartı ile yaptığı harcamaların bedelini ödeyememesi nedeniyle hakkında icra takibi yapıldığını bildirerek, 4822 sayılı kanun kapsamında borcunun tespitini talep etmiştir.
 
@@ -176,6 +200,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenle davalının sair temyiz itirazlar
 
 ## Yargıtay 15. HD 2007/6702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859661400)
+
 Öte yandan icra takibine konu çek yönünden borçlu bulunulmadığının tespiti istenen miktar 28.583.953.975 TL. menfi tesbit ve iadesi istenen takibe konu olmayan çeklerin miktarı 24.240.000.000 TL. olup davanın toplam değeri 52.823.953.975 TL.’dir. Harçlar yasasının 30.maddesi uyarınca bu miktar üzerinden noksan harç davacıya tamamlattırıldıktan sonra davaya devam edilmesi gerekir. Bu husus gözden kaçırılarak noksan harç ikmal ettirilmeksizin yargılamaya devam edilmesi ve borçlu bulunmadığının tespitine karar verilen çeklerin toplam değeri 41.967.251.700 TL. olduğundan bu miktar üzerinden nisbi ilâm harcı alınması ve karar tarihinde yürürlükte bulunan tarifeye göre davacı lehine nisbi vekâlet ücreti tayini gerekirken 21.767.251.700 TL. üzerinden harç ve avukatlık ücreti hesaplanıp hüküm altına alınması da kabul şekli itibariyle yerinde olmamıştır.
 
 …
@@ -185,6 +211,8 @@ SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalının tüm, davacının diğ
 …
 
 ## Yargıtay 19. HD 2006/5825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889792100)
 
 Davacı vekili, taraflar arasında borç ilişkisi bulunmadığını, davalı tarafından takibe konan bononun müvekkilinden tehdit ve zor kullanılarak alındığını, açık olan senedi davalının istediği şekilde doldurduğunu belirterek, borçlu olmadıklarının tespitine, senedin iptaline, % 40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -214,6 +242,8 @@ Hemen belirtilmelidir ki Avukatlık Asgari Ücret Tarifesi’nin 2/1 maddesi; �
 
 ## Adana BAM 9. HD 2026/1018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207152500)
+
 Davacılar vekili dava dilekçesinde özetle; davalı tarafından müvekkillerinin murisi ... aleyhine bonoya dayalı icra takibi başlatıldığını, murisin ölümünden sonra da kendilerine ödeme emri gönderildiğini, ancak müvekkillerinin davalılara borçlu olmadığını, zira müvekkillerinin yasal süre içerisinde murisin mirasını reddettiklerini belirterek müvekkillerinin davalıya borçlu olmadıklarının tespitine karar verilmesini talep etmiş olup, davalı vekili ise davanın reddine karar verilmesini talep etmiştir. Neticede mahkemece yazılı gerekçeyle davanın kabulüne karar verilmiş olup, işbu karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -240,6 +270,8 @@ Davacı iflas idare memurları vekilinin ilk derece mahkemesi kararına ilişkin
 
 ## İstanbul BAM 3. HD 2026/342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192975900)
+
 Davacı; davalı ile aralarındaki 01.06.2022 tarihli elektrik enerjisi satış sözleşmesi kapsamında indirimli tarifeden fatura tahakkuk ettirileceğinin kararlaştırıldığını, ancak davalının... ve sözleşmeye kurallarına aykırı fatura düzenlemesi sebebiyle sözleşmenin haklı olarak feshedildiğini, davalının buna rağmen cayma bedeli faturası tahakkuk ettirdiğini , haksız şekilde tahakkuk ettirilen söz konusu fatura açısından borçlu olmadığını iddia ve beyan etmiştir.
 
 Davalı ise, sözleşmede faturalamanın nasıl yapılacağının açıkça belirtildiğini, dolayısıyla... tarifeleri üzerinden faturalandırma yapmak gibi bir zorunlulukları olmadığını, cayma bedeli faturasının da sözleşmede belirlenen usulle tahakkuk ettirilmiş bir fatura olduğunu savunmuştur.
@@ -250,12 +282,16 @@ Davalı ise, sözleşmede faturalamanın nasıl yapılacağının açıkça beli
 
 ## İstanbul BAM 14. HD 2025/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184648600)
+
 POS hesaplarındaki hak ve alacakların temlikine ilişkin sözleşmelerin ve Beyoğlu 43. Noterliğinin 02.05.2018 tarihli ...
 Y sayılı işlemi ile onaylanan temliknamenin hükümsüzlüğünün tespiti taleplerinin reddine, 2-Dava dışı ...'ın şahsi kefaletinden kaynaklı bir sorumluluğunun kalmadığının tespiti talebinin aktif husumet ehliyeti bulunmadığından reddine, 3-Konusu kalmayan ipoteğin fekki talebi hakkında karar verilmesine yer olmadığına, 4-Menfi tespit davasından istirdat davasına dönüşen davada, istirdat talebinin kabulü ile 2.856.143,97 Euro asıl alacak, 20.04.2020 tarihine kadar işlemiş 282.966,00 Euro temerrüt faizi olmak üzere toplam 3.139.107,97 Euro alacağın, asıl alacak bölümüne 20.04.2020 tarihinden itibaren işletilecek ve 3095 sayılı kanunun 4/a maddesi uyarınca hesaplanacak temerrüt faizi ile birlikte davalıdan alınıp davacıya verilmesine, 5-Davacının yasal koşulları oluşmayan kötü niyet tazminatı talebinin reddine,6-Hüküm altına alınan istirdat miktarının dava tarihindeki kur karşılığı üzerinden Harçlar Kanunu I Sayılı Tarife uyarınca hesaplanan 1.162.696,45 TL nispi karar ve ilam harcından, peşin ve tamamlama harcı olarak alınan toplam 539.530,79 TL harcın mahsubu ile bakiye 623.165,66 TL nispi karar ve ilam harcının davalıdan tahsiline, Hazineye gelir kaydına,7-Davacı tarafından yatırılan
 toplam 573.721,69 TL harç giderinin davalıdan alınarak davacıya verilmesine, 8-Davacı, kendisini avukatla temsil ettirdiğinden, hüküm altına alınan istirdat tutarı üzerinden karar tarihinde yürürlükte bulunan A.A.Ü.T.'ne göre hesaplanan 1.210.417,64 TL nispi vekalet ücretinin davalıdan alınıp davacıya verilmesine,9-Davacı kendisini avukatla temsil ettirdiğinden, HMK'nın 331/1 ve karar tarihinde yürürlükte bulunan A.A.Ü.T.'ne göre ve harçlandırılan ipotek bedeli üzerinden hesaplanan 1.256.000,00 TL nispi vekalet ücretinin davalıdan alınıp davacıya verilmesine,10-Davalı kendisini avukatla temsil ettirdiğinden, reddedilen temliknamelerin iptali talebi bakımından A.A.Ü.T.'ne göre hesaplanan 102.037,31 TL nispi avukatlık ücretinin davacıdan alınıp davalıya verilmesine, 11-Davacı tarafından harç dışında yapılan 97.098,51 TL yargılama giderinin, davadaki haklılık oranlarına göre takdiren belirlenen 85.000,00 TL'lik bölümünün davalıdan alınıp davacıya verilmesine; bakiye kısmın davacı üzerinde bırakılmasına, 12-Davalı tarafından yapılan 1.970,00 TL yargılama giderinin, davadaki haklılık oranlarına göre takdiren belirlenen 470,00 TL'lik bölümünün davacıdan alınıp davalıya verilmesine;
 bakiye kısmın davalı üzerinde bırakılmasına,13-Taraflarca yatırılan ve kullanılmayan gider ve delil avansları bakiyelerinin, karar kesinleştiğinde, resen taraflara iadesine;
 
 ## Adana BAM 9. HD 2025/1340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156817000)
 
 Davacı vekili dava dilekçesinde özetle, davalı tarafından müvekkili aleyhine bonoya dayalı icra takibi başlatıldığını, ancak müvekkilinin dava ve takip konusu bonodan dolayı davalıya borçlu olmadığını belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiş olup, mahkemece yazılı gerekçeyle arabuluculuk dava şartı yerine getirilmediğinden davanın usulden reddine karar verilmiştir. İşbu karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
@@ -266,6 +302,8 @@ Bu nedenle, mahkemece arabuluculuk dava şartının yerine getirilmemesi sebebiy
 reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## İzmir BAM 17. HD 2025/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163271200)
 
 Davalı .... Ltd.
 

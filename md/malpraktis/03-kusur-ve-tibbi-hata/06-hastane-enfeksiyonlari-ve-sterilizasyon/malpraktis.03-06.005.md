@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/1785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919318700)
+
 İlk Derece Mahkemesi kararı davalı ... vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 09.05.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ Davalının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve k
 
 ## Yargıtay 3. HD 2023/1327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964627500)
+
 Davalı ...Ş. vekili; görevli mahkemenin Asliye Hukuk Mahkemeleri olduğunu, davanın zamanaşımı nedeniyle reddinin gerektiğini, doktorun davacının kendisine muayene olması ve devamındaki tedavi ve takip aşamalarında tıbbi sorumluluklarını yerine getirdiğini, ameliyat sonrası davacıya süreçle ilgili bilgilendirme yapıldığını, onam alınmaksızın herhangi bir işlem yapılmasının söz konusu olmadığını, davacıya oluşabilecek komplikasyonların açıklandığını, davacının gerekli özen gösterilmediği iddialarının gerçeği yansıtmadığını, Enfeksiyon Kontrol Komitesi tarafından inceleme yapıldığını ve herhangi bir olumsuz sonuca varılmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -53,6 +57,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ma
 
 ## Yargıtay 3. HD 2023/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911943500)
+
 Davacı; böbrek taşı kırdırmak için gitmiş olduğu Özel Medical Park Hastanesinde gözünde oluşan ağrı nedeniyle de muayene olduğunu, yapılan yanlış teşhis ve tedaviler sonucunda sol gözünde %100 görme kaybının oluştuğunu, estetik olarak da gözün çıplak kullanılamayacak bir hal alarak renginin grileştiğini, tek gözüyle yaşamaya çalıştığını, davalı doktorların gerek teşhis gerek tedavi sürecinde özen yükümlülüklerine yerine getirmediklerini, hastane, ilaç muayene ve ameliyat masrafları yönünden de maddi zarara uğradığından olay tarihinden itibaren mevduata uygulanan en yüksek faizi ile birlikte 1.000 TL maddi, 250.000 TL manevi tazminata karar verilmesini istemiştir.
 
 …
@@ -61,9 +67,11 @@ Davalı ... Hiz.
 
 …
 
-Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla, bozma ilamına uyularak alınan bilirkişi raporu doğrultusunda, davacı hastada diabetes mellitus hastalığı mevcut olduğu için bu durumun ameliyat sonrası enfeksiyonları kolaylaştırıcı bir faktör olarak değerlendirildiği, sol gözde olunan katarakt ameliyatından yaklaşık 5 ay sonra esas tanının konulabildiği, bu gecikmenin tek başına katarakt ameliyatını yapan doktorlara yüklenemeyeceği, hastanın tüm tedavilerini özel hastanelerde yaptırdığı dolayısıyla her türlü doktor ve tıp kurumuna erişimin olduğu, sağ gözün ameliyatını da bu süreçte daha sonra dava ettiği doktor Dr. ...'ye yaptırdığı, hastanın sol gözünde yaşadığı mağduriyetin ameliyatını yapan ve tıbbi tedavisinde bulanan Dr. ..., Dr. Murat Hacımustafaoğlu ve Dr. ...'ın ihmal, hata veya özensizliğine bağlanamayacağı, tazminata konu olayda davalı doktor ve hastanelerin kusurlarının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla, bozma ilamına uyularak alınan bilirkişi raporu doğrultusunda, davacı hastada diabetes mellitus hastalığı mevcut olduğu için bu durumun ameliyat sonrası enfeksiyonları kolaylaştırıcı bir faktör olarak değerlendirildiği, sol gözde olunan katarakt ameliyatından yaklaşık 5 ay sonra esas tanının konulabildiği, bu gecikmenin tek başına katarakt ameliyatını yapan doktorlara yüklenemeyeceği, hastanın tüm tedavilerini özel hastanelerde yaptırdığı dolayısıyla her türlü doktor ve tıp kurumuna erişimin olduğu, sağ gözün ameliyatını da bu süreçte daha sonra dava ettiği doktor Dr. ...'ye yaptırdığı, hastanın sol gözünde yaşadığı mağduriyetin ameliyatını yapan ve tıbbi tedavisinde bulanan Dr. ..., Dr. ... ve Dr. ...'ın ihmal, hata veya özensizliğine bağlanamayacağı, tazminata konu olayda davalı doktor ve hastanelerin kusurlarının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2023/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981753100)
 
 Davacı vekili dava dilekçesinde; müteveffa ...'ün yakınları tarafından müvekkili İdare aleyhine Konya 1. İdare Mahkemesinde açılan manevi tazminat davası neticesinde verilen 26.04.2016 tarihli 2015/1010 E., 2016/494 K.
 
@@ -81,6 +89,8 @@ Sağlık Bakanı gelen işin niteliği ve sayısına göre, başka bir Bakan yar
 
 ## Yargıtay 3. HD 2022/1613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761016200)
+
 Davalı, kusur bulunmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -93,6 +103,8 @@ kültür alınması ve intravitreal enjeksiyon (ön planda antibakteriel) yapıl
 SONUÇ: Yukarıda birinci bentte açıklanan nedenle hükmün HUMK'nın 428. maddesi gereğince taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/12888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715953700)
 
 Davalı, kusur bulunmadığını savunarak davanın reddini dilemiştir.
 
@@ -108,6 +120,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına
 
 ## Yargıtay 3. HD 2021/7071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697374600)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 …
@@ -121,6 +135,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 
 
 ## Yargıtay 3. HD 2021/1509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653578100)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın reddine karar verilmiş, hüküm, davacılar tarafından temyiz edilmiştir.
@@ -133,6 +149,8 @@ Bu genel açıklamalardan sonra somut olaya bakılacak olursa, mahkemece, İstan
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/2475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583788200)
 
 Davacılar vekili;davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracı davacı ...’in sürücüsü olduğu diğer davacı ...’nın yolcu olarak bulunduğu araca çarpması neticesinde meydana gelen trafik kazasında davacı ...'ın sağ sol bacaklarında kırıklar meydana gelecek şekilde yaralandığı, hastanede yatarak tedavi gördüğünü, sonrasında ise istirahatı için 6 aylık rapor verildiğini, toplam 5 kez ağır operasyon geçirdiğini, kaza tarihinde hamile olan eşinin de manevi olarak zarar gördüğünü belirterek ... için 8.000,00 TL maddi tazminatın davalıların tümünden, ... için 15.000,00 TL manevi tazminat ile ... için 5.000,00 TL manevi tazminatın ise sigorta şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep etmiştir.
 
@@ -153,6 +171,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı .... vekilinin 
 
 ## Yargıtay 13. HD 2019/12141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645917400)
+
 Davacı, burnundaki rahatsızlık nedeniyle davalılardan ...
 
 …
@@ -172,6 +192,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün davac�
 
 ## Yargıtay 13. HD 2019/10975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562388000)
+
 Davalılar, kusur bulunmadığını savunarak davanın reddini dilemişlerrdir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -188,6 +210,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA �
 
 ## Yargıtay 13. HD 2019/7752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514879900)
+
 Davacı, iş kazası ile elini taş motoruna kaptırdığını ve parmağının koptuğunu, kazadan sonra tedavi edilmek üzere getirildiği davalı hastanede yapılan yanlış tıbbi müdahale ile maluliyet oranının arttığını, sağ elini kullanamaz hale geldiğini ileri sürerek, maddi manevi tazminat isteminde bulunmuştur.
 
 Davalı, davanın reddini dilemiştir.
@@ -201,6 +225,8 @@ Dava, tedavi nedeniyle getirilen hastanede yeterli özenin gösterilmemesi neden
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/5451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424467200)
 
 Davacı, davalı şirketin işlettiği hastanede, davalı şirket doktorlarından ... tarafından 10/09/2008 tarihinde bel fıtığı ameliyatı olduğunu ve 14/09/2008 tarihinde hastaneden taburcu edildiğini, ameliyattan iki hafta sonra başlayan şiddetli ağrı sebebi ile hemen kendisini ameliyat eden Dr. ...'a başvurduğunu, şiddetli ağrıları olduğunu, hareket edemez halde olduğunu, yürüyemediğini, eğilip doğrulamadığını, yatakta dahi yardım olmadan sağa sola dönemediğini söylediğini, ancak yapılan tetkiklerde şikayetlerinin nedeninin bir türlü bulunamadığını ve yaklaşık 6 ay boyunca böyle devam ettiğini, bu sırada davalı şirket hastanesinde görevli ortopedi doktoru Dr.... tarafından rahatsızlıklarından dolayı kalça eklemlerinde kireçlenme olabileceği düşüncesi ile her iki kalçasından iğneler yapıldığını, bu süreçten sonra ağrıların nedeni olarak enfeksiyon teşhisi konulduğunu ve enfeksiyon tedavisine başlandığını, uzun süren ilaç tedavisinden sonuç alınamayınca Dr.... tarafından 2010 Nisan ayında ...
 
@@ -221,6 +247,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/2644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429631000)
+
 Davalı ... vekili cevap dilekçesinde, davacının ameliyat öncesi ve sonrası yapacaklarını söylendiği ve aydınlatma görevinin yerine getirildiğini, davacıya ameliyat sonrasında kullanması gereken sporcu sütyenini yanında getirmesi gerektiğinin bildirildiği ve sigara içme öyküsü bulunması nedeniye sigara içmemesi ve içilen ortamlardan uzak durması gerektiğinin bildirilmesine rağmen hastanın ameliyat sonrası kontrole geç geldiği gibi, 6 ay boyunca kullanması gereken sporcu sütyeninin yerine sentetik kumaştan oluşan bir sütyenle geldiğini, anılan balenli dar sütyeni sekiz saat boyunca kullandığını, bu nedenle iki memesinde de komprese olduğunu, hastanın iskemi repervüzyon hasarının kalıcı olması olasılığı için gerekli olan 6 saatlik iskemi süresinin aşıldığını, yapılan muayene sonucunda davacının sol meme başında kapilatire azlığı gözlendiğini, dar sütyenin çıkartılarak takibe alındığını, tedaviye uymadığı verilen ilaçları almadığı anlaşıldığından tedavisine hastane koşullarında damar yolu açılarak sabah akşam antibiyotik ve ... kesici tedavisi uygulandığını, davacının isteği üzerine 2008 yılının ocak ayında tedaviye başlandığını ve meme başı bölgesindeki deri kazınarak greft ile tekrar
 oranımına karar verildiğini, greft seçeneği için hastanın sezeryan yara izlerinden faydalanıldığını, ancak davacının verilen talimatlara uymaması kontrollere düzensiz gelmesi ve sigara kullanması nedeniyle iki kez greft konulmak zorunda kaldığını, yere düşen greftin hastaya kullanılmayıp yeni dönor alındığını, greft tuttuktan sonra meme ucunun oluştulmasının planlandığını, ilk olarak kalıcı dolgu yöntemini denendiğini, dolgunun yetersiz kalması üzerine iki kez flep cerrahi yönteminin de denendiğini, ancak istenilen yükseltinin yakalanamaması üzerine delay flep ile onarımının altı ay sonra yapılmasına karar verildiğini, davacının bu süre dolmadan davayı açtığını, kendi kusurlu davranışları sonucu komplikasyon olarak çıkan sonuçtan sorumlu olmadıklarını savunarak davanın reddini istemiştir.
 
@@ -233,6 +261,8 @@ Bu nedenlerle mahkemece yapılacak iş, aralarında plastik ve estetik cerrahi, 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/12914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388129000)
 
 Davalılar, davanın reddini dilemişlerdir.
 

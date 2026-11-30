@@ -102,7 +102,7 @@ Dava, ortaklığın giderilmesi istemine ilişkindir.
 
 …
 
-Somut olayda; dava konusu taşınmaz ''natamam kargir bina ve arsa'' niteliğiyle tapuda tescil edilmiş olup Nevşehir Sulh Hukuk Mahkemesinin 2013/189 Esas sayılı dava dosyası üzerinden kat irtifakı veya kat mülkiyeti bulunmayan taşınmazda birinci kattaki konut Türk Medeni Kanunu'nun 652. maddesi gereği taraflardan biri olan Fikret Sataşmaz'a özgülenmiştir. Ne var ki taşınmazda kat irtifakı veya kat mülkiyeti kurulmadığından özgüleme kararının da uygulanması mümkün değildir.
+Somut olayda; dava konusu taşınmaz ''natamam kargir bina ve arsa'' niteliğiyle tapuda tescil edilmiş olup Nevşehir Sulh Hukuk Mahkemesinin 2013/189 Esas sayılı dava dosyası üzerinden kat irtifakı veya kat mülkiyeti bulunmayan taşınmazda birinci kattaki konut Türk Medeni Kanunu'nun 652. maddesi gereği taraflardan biri olan ...'a özgülenmiştir. Ne var ki taşınmazda kat irtifakı veya kat mülkiyeti kurulmadığından özgüleme kararının da uygulanması mümkün değildir.
 
 O halde, taraflara dava konusu taşınmazda bulunan dört katlı bina için kat irtifakı veya kat mülkiyeti kurulması için ilgili makama başvurmak üzere süre verilmesi, taşınmazda kat irtifakı veya kat mülkiyeti kurulması halinde Nevşehir Sulh Hukuk Mahkemesinin 2013/189 Esas sayılı dosyası üzerinden verilen karar gözetilerek ...'a özgülenen bağımsız bölüm dışındaki bağımsız bölümler üzerindeki ortaklığın giderilmesine karar verilmesi, kat irtifakı veya kat mülkiyeti kurulamaması halinde ise taşınmaz ve üzerindeki bina ile birlikte ortaklığın giderilmesine karar verilmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde hüküm tesisi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
 

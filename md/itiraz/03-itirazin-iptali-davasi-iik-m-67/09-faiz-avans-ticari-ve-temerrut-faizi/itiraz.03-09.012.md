@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131285400)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; bilirkişi rapora göre davacının davalıdan 9.613,00 TL aidat alacağı, 1.140,00 TL Dış cephe, 13,852,55 TL Faiz alacağı bulunduğunun bildirildiği, raporun hukuku uygun denetime elverişli olması nedeniyle hükme esas alındığı, asıl alacağın aidat ve dış cephe alacağı olduğu bu nedenle likit olduğu gerekçesi ile davanın kısmen kabulüne, davalının İstanbul Anadolu ... icra Dairesi'nin ... sayılı dosyasına yaptığı itirazın kısmen iptali ile takibin 9.613,00 TL aidat alacağı, 1.140,00 TL dış cephe alacağı, 13,852,55 TL faiz alacağı olmak üzere takip şart ve koşullarında aynen devamına, fazlaya ilişkin itirazın iptali istemin reddine, asıl alacak olan 10.753,00 TL.nin %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin istin
 
 ## İstanbul BAM 45. HD 2025/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110060000)
+
 Bu durumda davacının ayrıldığı yıl bilançosuna göre masraf hissesi hesaplanarak, kalan miktar yönünden değerlendirme yapılması gerekmektedir. ...Dava dilekçesinin harca esas değer bölümünde 129.480,00 TL alacak gösterilerek bu miktar üzerinden nispi harç yatırılmış ancak konu ve sonuç kısımlarında "itirazın iptali ile takibin devamı" talep edilerek, işlemiş faizi de kapsayacak biçimde istemde bulunulmuştur. Mahkeme "Davanın Kabulüne, Davalının ... Sayılı 172.596,84 TL icra takibi dosyasında yapmış olduğu itirazının iptaline, 129.480,00 TL olan asıl alacağa takip tarihinden itibaren yasal faiz işletilmesine" karar verilmiştir. Davacının talebi ve mahkeme kararı işlemiş faizi de kapsamasına rağmen, işlemiş faiz talebi yönünden eksik harç ikmal edilmeden hüküm tesis edilmesi hatalıdır. Bu durumda 492 sayılı Harçlar Kanunu uyarınca eksik harcın tamamlatılması gerekmektedir... " gerekçesiyle karar kaldırılmıştır.Mahkemenin 28/11/2023 tarihli kararı;
 "...Mahkememizce işlemiş faiz talebi yönünden eksik harç ikmal edilmiş, dosya bilirkişiye tevdi edilerek İstinaf ilamı doğrultusunda davacının kooperatif üyeliğinden ayrıldığı yıl bilançosuna göre masraf hissesinin hesaplanması ve davacının alacak miktarının belirlenmesi için ek rapor aldırılmıştır. ...Dava önceki yargılamada alınan kök bilirkişi raporu ve kaldırma sonrası alınana 31/08/2023 tarihli ek bilirkişi raporunda tespit edildiği üzere;
 
@@ -45,6 +49,8 @@ Bu durumda davacının ayrıldığı yıl bilançosuna göre masraf hissesi hesa
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116066200)
 
 …
 
@@ -64,6 +70,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı ve davalılar vekilinin istina
 
 ## İstanbul BAM 43. HD 2025/33 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116038400)
+
 …
 
 :Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş olup, reddedilen kısım yönünden davacı vekili istinaf yasa yoluna başvurmuştur. Davacı banka ile davalı ... arasında 18.11.2013 tarihli 60.000 TL tutarlı kredi çerçeve sözleşmesi imzalandığı, kredi sözleşmesi kapsamında davalıya 02.07.2015 tarihinde 19.000 TL, 16.10.2015 tarihinde 20.000 TL, 09.02.2016 tarihinde 10.000 TL, 09.03.2016 tarihinde 17.000 TL tutarında ticari kredi kullandırıldığı anlaşılmıştır.Davalılar ... ve ...'in 18.11.2013 tarihinde 50.000 TL tutarlı kefalet sözleşmesi imzaladıkları, imzalanan sözleşmenin 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 583.maddesinde "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz.
@@ -79,6 +87,8 @@ KARAR:Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 43. HD 2025/22 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118616400)
+
 TTK 732. maddesinde düzenlenen sebepsiz zenginleşme davası kambiyo senetlerine mlahsus bir dava niteliğinde olup 6098 sayılı TBK 77 ve devamında düzenlenen sebepsiz zenginleşme davasından farklıdır. TTK 732. Maddesine dayalı davanın hangi şartlarda açılacağı maddede sınırlayıcı olarak gösterilmiştir. Buna göre hamil hakkını talep ve takip hususunda yasada öngörülen formaliteleri yerine getirmemiş ve kanun hükmü uyarınca hakkını kaybetmiş olmalıdır.Burada TBK 77. Maddesi anlamında bir sebepsiz iktisabın varlığından söz edilemez. Ayrıca zenginleşen ve fakirleşen mal varlıkları arasında, sebepsiz zenginleşme davası açabilmek için gerekli olan doğrudan doğruya ilişkiye (illiyet bağına) fakirleşen ve zenginleşen mal varlıkları arasında meydana gelen bir "mal varlığı kaynamasına"da TTK 732 hükmünde yer verilmemiştir. TTK 732 maddeden doğan talebin temel borç ilişkisi ile bir ilgisi yoktur. Hamil bu talep hakkını kendisiyle doğrudan doğruya herhangi bir hukuki ilişkiye girmediği düzeneyene veya senendi kabul eden muhataba karşı ileri sürmektedir. ( Prf.dr. Hasan Pulaşlı, Kıymetli Evrak Hukuku Esasları 7.
 Baskı sayfa 245) bu durumda davalının bu yönlere ilişen istinaf sebepleri yerinde görülmemiştir.Davalı taraf davaya dayanak çeki dava dışı lehdar ...Şti.ne ödediğini, sebepsiz zenginleşmediğini savunmuştur. Davalı ile dava dışı lehdar arasında açık hesap şeklinde çalışan bir ilişki olduğu, davalının dava konusu çeki dava dışı lehdara teslim ettiğine dair ticari defterlerinde kayıt bulunduğu görülmektedir. Ancak ödeme iddiasına dayanak yaptığı banka dekontunda verilen çek numarasının ve ödenen bedeli dava konusu çekle uyuşmamaktadır. Davalı iyi niyetli olarak dava konusu çeki ödediğini ispatlamış değildir. Kaldı ki taraflarca aralarındaki hukuki ilişkiden doğan borcun kambiyo senedi ile ödenmesi kararlaştırıldığında, kambiyo senedinin düzenlenmesi kural olarak borcun yenilendiği anlamına gelmez ve hem asıl borç ilişkisinden doğan borç hem de ona binaen kambiyo senedinden doğan kambiyo borcu mevcudiyetini korur (818 sayılı Borçlar Kanunu, m.114/II; 6098 sayılı Türk Borçlar Kanunu, m. 133/II).
 
@@ -91,6 +101,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 8. HD 2024/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098406100)
+
 Dava konusu olayda davalı şirket çalışanı ...'in % 100 (Yüzdeyüz) oranında asli ve tamamen kusurlu olduğu, Davacı şirketin zararından davalıların sorumlu olduğu, Davacı şirketin davalılardan talep edebileceği toplam maddi zararının 57.189,00 TL olduğu, Davacının faiz talebi yönünden yapılan incelemede davalılardan temerrüt tarihinden itibaren temerrüt faizi talep edebileceği tespitinin dosya kapsamına uygun ve denetime elverişli olduğu anlaşılmış, seçenekli olarak düzenlenen faiz hesabında 365 gün esas alınmak sureti ile yapılan hesaplama Mahkememizce benimsenerek davacının davalılardan takip öncesi 5.124,94-TL avans faizi edebileceği..." şeklindeki gerekçeyle; -Davacı tarafça açılan DAVANIN KISMEN KABULÜ ile; -Davacı tarafın başlattığı İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı icra dosyasında borçlu davalılar tarafından 57.189,00-TL asıl alacak, 5.124,94-TL işlemiş faiz olmak üzere toplam 62.313,94-TL alacağa yönelik yapılan İTİRAZIN İPTALİNE, takibin belirtilen miktarlar yönünden takip tarihinden itibaren asıl alacağa işleyecek avans faizi ile birlikte kaldığı yerden devamına, fazlaya ilişkin istemin reddine, Alacak likit olmadığından koşulları oluşmayan icra inkar tazminatı talebinin reddine, karar verilmiştir. Karara karşı davalılar vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri; davaya konu olay yaşanılan sel felaketi nedeniyle meydana geldiği, yani ortada mücbir sebep bulunduğu ve bu durum illiyet bağını kestiği halde, haksız ve isabetsiz 07/09/2020 günlü bilirkişi raporunun hükme esas alınması suretiyle yazılı biçimde karar verilmiş olmasının usul ve yasaya aykırı olduğuna yöneliktir.
 
@@ -99,6 +111,8 @@ Esas sayılı icra dosyasında borçlu davalılar tarafından 57.189,00-TL asıl
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 20. Asliye Ticaret Mahkemesi'nin 03/02/2021 tarih ve 2019/202 Esas - 2021/114 Karar sayılı kararına karşı davalılar vekilinin istinaf başvurusunun KISMEN KABULÜNE, a/İstinaf yasa yoluna başvuran davalılar tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalılara iadesine, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, d/İstinaf yasa yoluna başvuran davalılar tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin ise takdiren yapan davalılar üzerinde bırakılmasına, 2/İstanbul 20. Asliye Ticaret Mahkemesi'nin 03/02/2021 tarih ve 2019/202 Esas - 2021/114 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106872300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 25/02/2022 tarih ve 2019/578 Esas - 2022/130 Karar sayılı kararında; "Dava hukuki niteliği itibariyle, ... sayılı icra takibine davalının yapmış olduğu itirazın İİK 67. maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.İİK. mad.
 
@@ -118,6 +132,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Tarafların istinaf başvurusunun KAB
 
 ## İstanbul BAM 12. HD 2024/1832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096238500)
+
 …
 
 :Henüz alacaklı tarafından itirazın iptali davasının açılmadığı bir evrede borçlunun itiraza konu borcu kısmen veya tamamen ödemesi mümkündür.Borçlu, itirazın iptali davası açılmamışken itiraza konu borcu tamamen öderse, alacaklının itirazın iptali davası açmasına gerek kalmayacak,dava açmakta hukuki yararı bulunmayacaktır. Zira itirazın iptali davası açılmasında amaç, itiraz nedeniyle durmuş olan takibin devamını sağlamaktır. Takibin devamı yoluyla elde edilecek olan sonuç (alacağın tahsili), borçlunun tüm borcu ödemesiyle zaten gerçekleşeceğine göre gerçekleşmiş olan bu sonucu sağlamak üzere bir dava açılmasında hukuki yarar olmayacaktır. Bunun gibi, takibe konu borcun kısmen ödendiği durumlarda da ödenmeyen borç tutarına yönelik itirazın iptali davasında, itirazdan sonra ödenen miktar bakımından itirazın iptalinin istenilmesinde hukuki yarar yoktur.(Yargıtay HGK'nin 2017/11-80 Esas, 2017/889 Karar sayılı ve 03/05/2017 tarihli; 2011/19-532 Esas, 2011/640 Karar sayılı ve 19/10/2011 tarihli;
@@ -130,6 +146,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 43. HD 2024/1816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104431000)
+
 Esas sayılı takip dosyasında ticari kredi kartı için 8 .931,61 TL Asıl Alacak, 420,13 TL İşlemiş Temerrüt Faizi, 21,00 TL BSMV; ticari kredili mevduat hesabı için 10.839,77 TL Asıl Alacak, 563,37 TL İşlemiş Temerrüt Faizi, 28,17 TL BSMV, 1.207,32 TL masraf toplamı 22.011,37 TL alacağın tahsili istemiyle 27.12.2016 tarihinde ilamsız icra takibi başlatılmış, davalı kefiller tarafından borca itiraz edilmesi üzerine takip durmuştur. Bu takibe karşı yapılan itiraz üzerine kredi borçlusu ... Turizm İşletmeleri A.Ş.'nin 15.07.2016 tarihinde birleşme nedeniyle sicil kaydının terkin olması ve şirketin ... Lokantacılık ve Turz. İşlet. A.Ş.'ne tasfiyesiz infisah yoluyla bütün aktif ve pasifleriyle birlikte külli halefiyet yoluyla devredilmesi (birleşmesi) nedeniyle hem kefil olan davalılar ..., ... hem de asıl borçlu yerine geçen ... Lokantacılık ve Turz. İşlet. A.Ş.'ne aleyhine birleşen davaya konu olan itirazın iptali davası açılmıştır. Türk Medeni Kanunun (TMK) "teslime bağlı rehin" başlıklı 939.maddesine göre Kanunda öngörülen ayrık durumlar dışında taşınırlar, ancak zilyetliğin alacaklıya devri suretiyle rehnedilebilir.
 Rehneden de tasarrufta bulunma yetkisi olmasa bile rehin konusu taşınıra iyiniyetle zilyet olan kimse, zilyetlik hükümlerine göre edinimi korunduğu ölçüde rehin hakkı kazanır. TMK'nın "ayrık durumlar" başlıklı 940/2.maddesine göre ise gerçek veya tüzel kişilerin alacaklarının güvence altına alınması için, kanun gereğince bir sicile tescili zorunlu olan taşınır mallar üzerinde, zilyetlik devredilmeden de taşınır malın kayıtlı bulunduğu sicile yazılmak suretiyle rehin kurulabilir. Somut olayda rehin veren ... İşletmeleri A.Ş. ile davacı banka arasında imzalanan marka rehni sözleşmesi, markanın ticari işletmeden ayrı olarak rehnedilmesi haline ilişkin olduğundan, sözleşme tarihi itibariyle yürürlükte olan 556 Markaların Korunması Hakkında Kanun Hükmünde Kararname'nin 15/2.maddesine göre TMK'nın rehin hakkına ilişkin hükümleri uygulanacaktır. TMK'nun 954/1. maddesinde hak ve alacakların rehnedilebileceği, ikinci fıkra da ise aksine düzenleme bulunmadıkça teslime bağlı rehin hükümlerinin uygulama alanı bulacağı düzenleme altına alınmıştır.
 
@@ -141,6 +159,8 @@ Söz konusu bu düzenleme uyarınca müteselsil kefil hakkında alacağın tesli
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davalılar ... ve ... vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093584900)
 
 Davalı faturalara itiraz ettiğine ilişkin bir belge sunmadığı gibi süresinden sonra haklı bir neden göstermeden düzenlediği iade faturaları nedeniyle davacının alacağı bakımından aleyhe bir sonuç doğurması mümkün değildir.İade faturalarının davacının defterlerinde kayıtlı olmadığı bilirkişi raporunda yazılıdır.Dayanağı olmayan iade faturaları kadar bilirkişi raporunda 51.428,23-TL borç miktarı hesabı incelenen taraf ticari defterleri kapsamında doğru olduğu halde, ilk derece mahkemesince 14.116,30-TL lik faturada maddi hata yapıldığı gerekçesiyle 61. 428,23-TL alacak bulunduğunu kabulü doğru olmamıştır. Davacının faturası 14.116,30-TL ise de bu fatura için 4.116,30-TL iade faturası ile borç hesabı kapatılmıştır. Davacı vekili bilirkişi raporuna itiraz etmemiş, rapor gibi karar verilmesini talep etmiştir. Bilirkişi raporunda TTK'nın 1530 maddesi uyarınca faiz hesaplaması yapmış, mahkemece de taleple bağlı kalınarak işlemiş faiz bakımından itirazın iptaline karar verilmiştir. Taraflar arasındaki ilişki taşıma sözleşmesi olup TTK'nın 1530. maddesi mal tedariki sözleşmelerinde uygulanır.
 İşlemiş faiz talebi için TBK'nın 117. maddesi uyarınca davacı borçluya bir temerrüt ihtarı tebliği veya borcun ifa tarihinin bir sözleşme hükmüyle tayin edilmiş olması gerekir. Ancak davacıya keşide edilmiş bir ihtar bulunmadığı gibi, bu hususta akdedilen bir sözleşme de olmadığından takip tarihinden önceki dönem için işlemiş faiz talep hakkı bulunmadığından bu kalem isteğin reddine karar verilmek gerekirken işlemiş faiz bakımından itirazın iptaline karar verilmesi doğru olmamıştır. Temerrüde ilişkin istinaf nedeni yerindedir. İcra takibine konu edilen faturalar temmuz, ağustos 2023 tarihlerine ait olup icra takibi 05.10.2023 tarihinde başlatılmıştır. Taşıma sözleşmesinden doğan alacaklar TTK'nın 930(1)maddesi uyarınca 1 yıllık zamanaşımına tabi olup süresinde icra takibi başlatıldığından davalı vekilinin zamanaşımına yönelik istinaf nedeni yerinde olmayıp, icra takibinde reeskont avans faizi talep edildiğinden asıl alacağa avans faizi işletilmesi yerindedir.

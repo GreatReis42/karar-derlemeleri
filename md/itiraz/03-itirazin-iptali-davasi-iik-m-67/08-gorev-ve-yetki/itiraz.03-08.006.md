@@ -129,6 +129,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İzmir BAM 8. HD 2026/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203677500)
+
 Davacı vekili Fethiye 3. Asliye Hukuk Mahkemesine tevzi edilen dava dilekçesinde özetle; Davalı tarafından Fethiye İcra Müdürlüğünün 2022/10316 Esas sayılı dosyası kapsamında tebliğ edilen ödeme emrine karşı süresi içerisinde yapılan itiraz üzerine İcra Müdürlüğü tarafından takibin durdurulmasına karar verildiğini, itirazın haksız ve kötü niyetli olduğunu, davacı ve davalı arasındaki sözleşme gereği davacının havuz yapımı edimini yerine getirdiğini, ödeme işleminin süresi içerisinde davalı tarafından yapılmadığını belirterek, itirazın iptaline ve takibin devamına, asıl alacağın %20’sinden aşağı olmamak üzere davalı aleyhine icra inkar tazminatına karar verilmesini istemiştir.
 
 …

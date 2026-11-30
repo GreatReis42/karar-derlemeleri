@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 18. HD 2021/1644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684408000)
+
 Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir." Olay tarihi 13.10.2009 tarihi olduğu için,bu tarih itibariyle yürürlükte olan mülga 818 sayılı BK.53. maddesine göre, “Hakim kusur bulunup bulunmadığına veya haksız eylemi işleyenin ayırtım gücüne sahip olup olmadığına karar vermek için, ceza hukukunun sorumluluk kurallarıyla bağlı olmadığı gibi, ceza mahkemesince verilen aklama (beraat) kararıyla da bağlı değildir. Bundan başka, ceza mahkemesinin kararı, kusurun değerlendirilmesi ve zarar tutarının saptanması konularında da hukuk hakimini bağlamaz.” 6098 sayılı TBK.74.maddesine göre de:"Hâkim, zarar verenin kusurunun olup olmadığı, ayırt etme gücünün bulunup bulunmadığı hakkında karar verirken, ceza hukukunun sorumlulukla ilgili hükümleriyle bağlı olmadığı gibi, ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir. Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz. "şeklinde düzenlemeler yapılmıştır.
 Mülga BK m.53 ve TBK m.74’de yapılan düzenleme uyarınca, hakim, zarar verenin kusurunun olup olmadığı, ayırt etme gücünün bulunup bulunmadığı hakkında karar verirken, ceza hukukunun sorumlulukla ilgili hükümleriyle bağlı olmadığı gibi ceza hakiminin kusurun değerlendirilmesine ve ve beraat kararıyla da bağlı değildir. Bu nedenle hukuk hakimi, ceza hakiminin hem mahkumiyet, hem de beraat kararıyla bağlı olmaksızın, haksız fiilin bütün unsurlarını, sorumluluk hukuku yönünden, yeniden inceleyebilir. Bu taktirde hukuk hakimi, ceza kararını ve orada yer alan değerlendirmeleri serbestçe göz önünde tutabilir. Onlardan yararlanır ve hatta karardaki görüşe katılabilir. Ancak hukuk hakimi, görmekte olduğu dosyanın bir parçası haline gelmiş bulunan ceza hakimi kararından herhangi bir sebeple ayrılmak istediği zaman, bunun gerekçesini göstermek zorundadır. (Geniş açıklama için bkz. Fikret EREN, Borçlar Hukuku Genel Hükümler, 21. Baskı, Ankara, 2017, s.849 vd.). Taraflar arasında kusurun aidiyeti ve oranı noktasında uyuşmazlık bulunduğu anlaşılmaktadır.
 
@@ -30,6 +32,8 @@ Asliye Ceza Mahkemesi'nin 2017/55 Esas, 2017/480 Karar sayılı dosyasında, dav
 Kesinleşmiş maddi vakıalar hukuk hakimini de bağlayacağından, davalı doktorun hastayı vekalet ilişkisine dayalı olarak takip ettiği, vekalet ilişkisinde verilen hizmet sırasında kusurlu davrandığı sabit olup, bu nedenle haksız fiilden dolayı davalının tazminatla sorumlu tutulması usul ve yasaya uygundur. Davalı istinaf dilekçesinde asgari geçim indiriminin uygulanmadığını beyan etmiş ise de, davacı anne ev hanımı olduğundan geliri bulunmadığı anlaşılmakla, asgari geçim indiriminin yapılamayacağı göz önüne alındığında, davalının bu konudaki istinaf talebinin de reddi gerekir. Dosyada mevcut deliller birlikte değerlendirildiğinde, ilk derece mahkemesince verilen karar usul ve yasaya uygundur. O nedenle davalı ... A.Ş. istinaf talebinde haklı değildir. Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler doğrultusunda; davalı ... A.Ş.'nin istinaf başvurusunun HMK m.353/1-b-1 uyarınca oybirliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 26. HD 2021/1543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686231500)
 
 Davacılar vekili dava dilekçesinde; 25/03/2013 günü davalı ...’ün sevk ve idaresindeki minibüsün çarpması sonucunda davacı yaya ...’ın ağır şekilde yaralandığını belirterek 2.070,91 TL maddi tazminatın tüm davalılardan, 25.000,00 TL manevi tazminatın davalılar ... ve ...... 25/03/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş, yargılama sırasında davacının vefatı nedeniyle veraset ilamında belirtilen mirasçılarından alınan vekaletnameler gereğince mirasçılar huzurunda yargılamaya devam edilmiş; davacılar vekili 18/12/2018 tarihli duruşmada alınan imzalı beyanı ile 29/11/2018 tarihli dilekçe ekinde sunduğu ibraname ve feragatnameye istinaden maddi tazminat taleplerinden feragat ettiklerini belirtmiştir.
 
@@ -41,6 +45,8 @@ Bu durumda davalı sürücünün olayda tamamen kusurlu olduğu, davacı yaya m�
 üzüntü, elem, ıstırap, keder, sıkıntı, manevi tazminatın amacı, zenginleştirme ve fakirleştirme amacı taşımaması, caydırıcı olması, özendirici olmaması ve ... Karar sayılı ... kararındaki kriterler gözetildiğinde davacı için yerel mahkemece takdir edilen manevi tazminat miktarı çok az olup,davacı müteveffa için 10.000,00 TL manevi tazminatın hakkaniyete daha uygun düşeceği sonucuna varıldığından, davacı vekilinin bu yöne ilişkin istinaf talebi de yerinde görüldüğünden, davacılar vekilinin istinaf talebinin kabulü ile yerel mahkeme kararının HMK’nın 353/1-b-2 maddesi uyarınca kaldırılması ve düzeltilerek yeniden esas hakkında karar verilmesi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur. (HMK'nın 355. maddesi gereğince istinaf sebepleri ile bağlı kalınarak yapılan inceleme sonunda, infazda tereddüt olmaması için yerel mahkeme kararının Dairemizce düzeltilen ve kaldırılan kısımları dışında kalan hüküm fıkrası aynen yazılmıştır.)
 
 ## İzmir BAM 11. HD 2021/1496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706757600)
 
 Davalı .... vekili, zamanaşımı def'inde bulunarak davanın reddini istemiştir.
 
@@ -60,6 +66,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 14. HD 2021/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706937400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Mahkememizce yapılan yargılama ve toplanan tüm delillerden, açılan davanın haksız fiil hukuki nedenine dayalı maddi ve manevi tazminat davası olduğu, davacının olay tarihi olan 09/09/2005 tarihinde saat 13:30 sularında ... isimli ...
 
 …
@@ -73,6 +81,8 @@ KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarın
 
 ## İzmir BAM 11. HD 2021/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697241900)
+
 Davalı şirket vekili, müvekkili şirketin sorumluluğunun poliçe özel ve genel şartları çerçevesinde poliçe metni üzerinde yazılı yazılı teminat sınırları içinde olduğunu, ölüm, sakatlık halleri için kişi başına teminat limitinin 2012 yılı için 225.000,00 TL olduğunu, menevi tazminatın teminat kapsamında olmadığını, kazanın meydana gelmesinde sigortalı araç sürücüsünün kusurunun bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -84,6 +94,8 @@ Davalı şirket vekili, müvekkili şirketin sorumluluğunun poliçe özel ve ge
 Davalı ... vekilinin istinaf başvurusunun KABULÜ ile İzmir 5. Asliye Ticaret Mahkemesi'nin 24.04.2018 tarih 2017/677 E. 2018/468 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2021/1168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707973100)
 
 Davalılar cevap dilekçesi vermemişlerdir.
 
@@ -100,6 +112,8 @@ Bunun yanı sıra kaza anında havanın yağışlı oluşu ve kazanın kavşak i
 
 ## İstanbul BAM 9. HD 2021/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641739400)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -112,6 +126,8 @@ Aynı kaza nedeniyle soruşturma başlatılan ceza dosyası kapsamından hazırl
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-I- Davalı ... A.Ş. vekili ve davalı ... vekilinin davacı ... lehine kabul edilen maddi tazminata ilişkin istinaf başvurularının HMK'nın 352/1-b maddeleri gereğince REDDİNE, II- Davalı ... A.Ş. vekili ve davalı ... vekilinin diğer davacılar aleyhine istinaf başvurularının 353/1-b/1. maddesi gereğince REDDİNE, III. Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 19. HD 2019/439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478919500)
 
 GEREKÇE: Dava, davacının eşinin teşhis ve tedavisi için davalı hastaneye başvurmaları sonucu tedavi gideri olarak alınan senetlerdeki borcun olmadığının tespiti talebine ilişkindir. Mahkemece taraf delilleri toplanılmış, ceza yargılamasının soruşturma aşamasında alınan adli tıp kurumu raporu ceza dava sırasında alınan yüksek sağlık şurası raporu ve davacıların açtığı tazminat davasıyla İstanbul 11. Asliye Hukuk Mahkemesinin dosyasında alınan adli tıp kurumu raporları sonucu davalı tarafın kusuru yönünden değerlendirme yapılarak tıbbı hizmet ve hastane hizmetleri hususunda davalı tarafın kusurunun tedavi giderlerine etkisi ve miktarı yönünden de bilirkişi heyet raporunun alındığı ve sonucuna göre davalı tarafın kusurunun tedavi giderlerine %60 oranında etkisi olduğu tespit edilerek davaya konu senetlerin toplamı 20.000,00 TL olmakla davacının bu senetlerden dolayı 12.000,00TL borçlu olmadığının tespitine karar verildiği görülmüştür. Mahkemece yapılan değerlendirmeler denetime ve dosyaya uygun bilirkişi heyet raporu nedeniyle verilen karar usul ve yasaya uygundur.
 Her ne kadar dava kambiyo senetlerine dayanmakta ise de söz konusu senetlerin taraflar arasındaki tedavi masraflarına ilişkin düzenlendiği icra takibinin lehtar tarafından doğrudan keşideciye karşı başlatıldığı, aradaki ilişkinin bu nedenle ileri sürülebileceği görülmekle davalı tarafın mücerretlik ilkesine ilişkin iddiaları yerinde değildir. Davalı hastane ve görevlilerinin kusur durumu dosyaya celbedilen adli tıp kurumu ve yüksek sağlık şurası raporlarıyla belirlenmiş olup bu yöndeki davalı istinafları da haklı görülmemiştir. Senetlerin davacının eşinin rahatsızlığı nedeniyle bunun baskısı ve zarureti sonucu davacı tarafça imzalandığı anlaşılmakla hür iradeyle imzalandığı yönündeki itiraz da yerinde değildir. Aynı şekilde davacı taraf tedavi giderlerinin tamamından sorumlu tutulmaması gerektiği yönündeki istinafı, dosya kapsamı, tedavi giderlerine ilişkin yapılan teknik inceleme ve bilirkişi raporu göz önüne alındığında haklı bulunmamıştır. Açıklanan nedenlerle her iki tarafın istinaf talebinin reddine ilişkin aşağıdaki hüküm kurulmuştur.

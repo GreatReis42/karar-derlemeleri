@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2008/10661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837006800)
+
 Davacı, davalı hastanede davalı doktor tarafından tüplerinin bağlanması için ameliyat edildiğini, hatalı ameliyat sonucunda kalın bağırsağı ve yumurtalığının parçalandığını, bu nedenle yeniden ameliyat olmak zorunda kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 YTL. maddi, 20.000,00 YTL manevi tazminatın tahsilini istemiş, 25.10.2007 tarihli ıslah dilekçesi ile maddi tazminat talebini 1.924,74 YTL ye çıkarmıştır.
 
 Davalılar, davanın reddini dilemiş, davalı hastane Islahla istenen miktarın zamanaşımına uğradığını savunmuştur.
@@ -35,6 +37,8 @@ Davacının, 25.10.2007 tarihli ıslah dilekçesi ile istediği 924,74 YTL’lik
 SONUÇ: Birinci bent gereğince davacı ile davalı Dr... tüm, davalı ... Hastanesinin sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle mahkeme kararının temyiz eden davalı .... Şti. yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/8805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839421200)
 
 Davacılar, ... ’nin 14.02.2005 tarihinde davalı şirkete ait hastanede doğuma alındığını, sabah suni sancı verilmesine rağmen doğumun akşam saatlerinde ve kanama başlaması nedeniyle sezeryan ameliyatı ile gerçekleştirildiğini, davacı ...’in sakat doğduğunu, tedavi gördüğü Çapa Tıp Fakültesi Hastanesinde sakatlığının sebebi olarak; doğum süresinde oksijensiz kalmasının, yanlış müdahale nedeniyle beyinde geri dönüşü olmayan kan pıhtısı bulunmasının doktorlar tarafından söylendiğini, doktorun kusuru ile çocuklarının sakat kaldığını, davalıların zarardan sorumlu olduklarını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000 YTL maddi tazminatın davalılardan alınmasına karar verilmesini istemişlerdir.
 
@@ -52,6 +56,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacılar yarar
 
 ## Yargıtay 13. HD 2008/4548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835027500)
+
 Davacı, davalının doktor olduğunu, hamileliği boyunca davalının muayenehanesinde takip edildiğini, 30.9.2004 tarihinde SSK hastanesinde doğum yaptığını, oğlu Kadirin down sendromlu doğduğunu, davalı doktorun hamileliği sırasında gerekli özeni göstermediğini, yapılması gereken testleri yaptırmadığını, bunun sonucunda telafisi imkansız mardi ve manevi zararlara uğradıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ... için 1000,00 YTL ... için 1000,00 YTL maddi 7.500,00 YTL manevi, Gönül için 1000,00 YTL maddi 7.500,00 YTL manevi tazminatın 30.9.2004 tarihinden itibaren yasal faizi ile tahsilini istemiştir.
 
 Davalı, Kusuru bulunmadığını, davanın zamanaşımına uğradığını savunarak davanın reddini dilemiştir.
@@ -65,6 +71,8 @@ göre davanın temelini vekalet sözleşmesi oluşturmaktadır.Eş deyişle dava
 SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar lehine BOZULMASINA …
 
 ## İstanbul BAM 13. HD 2026/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
 
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
@@ -81,6 +89,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 madde
 
 ## Adana BAM 17. HD 2026/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189111800)
+
 DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: ... Sigorta şirketi de maddi tazminat bakımından müşterek müteselsil sorumlu olup, maddi tazminat talebinin bu sigorta yönünden tümden reddi yerinde olmadığını, her ne kadar tazminat miktarının mali mesulüyet poliçesi kapsamında kaldığı ve ihtiyarı mali mesulİyet poliçesi kapsamına girmediği gerekçesiyle reddedilmişse de delillerin değerlendirilmesinde yanılgıya düşüldüğünü, maddi tazminat hesabında 2385,65-TL tedavi gideri için yapılan yakıt giderinin dikkate alınmaması delillerin değerlendirilmesinde hukuka aykırı olduğunu, zarar görenin kurtarılmasının, sağlığının ve çalışma gücünün geri gelmesi v.b. için yapılan, yapılması gerekli olan bütün giderler zarar tutarının belirlenmesinde gözönünde bulundurulması gerektiğini, tedavi için yapılan ulaşım giderlerinin, kusurlu olan tarafa yüklenmesi gerektiğini, ...
 
 …
@@ -88,6 +98,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: ... Sigorta �
 Dava konusu uyuşmazlığın çözümünde, davacı taraf ile davalı doktor ve hastane arasındaki ilişki vekalet ilişkisi olduğu ve tüketici mahkemesinin görevli olduğu, tıbbi malpraktis nedeniyle doktorun sigorta şirketine karşı açılacak davalarda ise Asliye Ticaret Mahkemesinin görevli olduğu , ancak davanın doktor ve hastane ile birlikte arada sözleşme ilişkisi bulunmayan sigorta şirketi / şirketlerine karşı birlikte açıldığında, temel ilişki olan vekalet sözleşmesinin TKHK kapsamında kaldığı, davalılar arasında ihtiyari dava arkadaşlığı bulunduğu, usul ekonomisi, müteselsil sorumluluk ilkesi, uyuşmazlığın nitelik itibarıyla nispeten işin uzmanı olan mahkemece karara bağlanması, davaların makul süre içinde bitirilmesi yükümlülüğü hususları değerlendirildiğinde, davaların birlikte tüketici mahkemelerinde görülmesi gerekmektedir.
 
 ## İstanbul BAM 43. HD 2025/1885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187955200)
 
 Davalı vekili cevap dilekçesinde özetle; işbu dosya kapsamında Kadın Doğum Uzmanı Doktor ..., dava konusu olay benzeri riskler bakımından müvekkil şirket tarafından tanzim edilen 07.01.2016 - 07.01.2017 vadeli 105279216 poliçe nolu Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile güvence altına alındığını, davalı hekimin hukuki sorumluluğunun tespiti için Adli Tıp Kurumu 3.
 
@@ -106,11 +118,15 @@ Güncel yargı kararlarında ve sayın çoğunluğun bu dosyadaki kararında old
 
 ## İstanbul BAM 43. HD 2025/1884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187813300)
+
 3095 sayılı yasanın 2/2 fıkrası " Türkiye Cumhuriyet Merkez Bankasının önceki yılın 31 Aralık günü kısa vadeli avanslar için uyguladığı faiz oranı, yukarıda açıklanan miktardan fazla ise, arada sözleşme olmasa bile ticari işlerde temerrüt faizi bu oran üzerinden istenebilir. " hükmü gereği ticari işlerde temerrüt halinde avans faizi talep edilmesi mümkündür. Sorumluluk sigortalarında davalı sigortacının sorumluluğu sigorta örtüsüne aldığı kişinin sorumluluğu ile sınırlıdır. Davalı sigortacının kendi temerrüdü ve dava açılmasına sebep olması gibi kendi şahsını ilgilendiren haller saklı kalmak şartıyla, davacı zarara sebep olan kişiden ne talep edebilecek ise sigortacıdan onu talep edebilir. Bu duruma zarara sebep olan olayda davacı zarara verenden hangi faiz türünü talep edebilecek ise sorumluluğu poliçe limiti ile üstlenen sigortacıdan da o faiz türünü talep edebilir. Somut olayda davalı sigortalısı doktorlar devlet hastanesinde çalışmakta olup ticari işletme faaliyeti kapsamında davacılarla bir sözlemesi bulunmamaktadır. Taraflar arasındaki ilişki ticari olmayıp vekalet akdine dayanan adi iştir.
 Bu durumda davanın sigortalı doktora açılması halinde yasal faize hükmedilmesi gerektiği anlaşılmakla sigortacı hakkında kurulan hükümde de yasal faize hükmedilmesi gerekirken avans faizine hükmedilmesi isabetli olmadığından bu yöne ilişkin istinaf istemi yerindedir. Anayasa Mahkemesinin 14 Mart 2025 günlü resmi gazetede yayınlanan 2024/29 E. 2024/226 K sayılı kararı ile 6100 sayılı HMK 326. Maddesinin 2. Fıkrasının manevi tazminat davaları yönünden iptal edilmiştir. Karar 14/12/2025 tarihinde yürürlüğe girmiştir. Bu durumda dairemiz karar tarihi itibarıyla reddedilen manevi tazminatlar yönünden davalı yararına vekalet ücretine hükmedilmediği gibi yargılama giderlerinin dağıtımında da dikkate alınmamıştır. HMK'nın 355.
 Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; küçük ...'in maddi ve manevi tazminat talebinin kabulüne karar verilmesi isabetli görülmemiş, anne ...'ın manevi tazminat talebinin kabulüne karar verilmesinde ise isabetsizlik görülmemiş ve bu nedenle davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından Dairemizce esas hakkında yeniden karar verilmek suretiyle davanın kısmen kabulüne dair aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 19. HD 2024/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034788400)
 
 …
 
@@ -125,6 +141,8 @@ Görev kamu düzenine ilişkin olması sebebi ile de tarafların itirazları olm
 HÜKÜM: Yukarıda açıklanan nedenlerle;Davacının istinaf başvurusu incelenmeksizin,İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 2021/62 Esas 2023/949 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 13. HD 2024/646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007307200)
 
 Davalı vekili cevap dilekçesinde özetle; davacıda meydana gelen durumun doğum öncesi anormallikten kaynaklanabileceğini, meydana gelen zararın doğumdan kaynaklandığının ispatlanması gerektiğini, serebral palsi hastalığının nedeninin tam olarak bilinmediğini, soruşturma neticesinde görevli doktor hakkında takipsizlik kararı verildiğini, yapılan işlemlerin tıp kurallarına uygun olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -146,6 +164,8 @@ Dava, 6098 sayılı TBK'nın 502 vd. maddeleri uyarınca dava dışı doktorun v
 
 ## İstanbul BAM 13. HD 2023/1914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974071800)
+
 Yine davacı annenin 31/10/2013 günü de giriş yaptığı, 01/11/2013 günü çıkışının verildiği, aynı epikriz formunda tek taraflı 08/11/2013 tarihli sonradan eklenti yapılarak üçlü tarama testinin riskli çıkması nedeniyle hastaya amniyosentez önerildiği, risklerinin anlatıldığı ve hastanın kabul etmediği yazılıdır. Davalı vekiline 14/03/2018 tarihli ön inceleme celsesinin 2 nolu ara kararı uyarınca HMK'nın 140/5 maddesi uyarınca ihtarat yapılmış olup, belge niteliğinde başkaca delil somutlaştırmamıştır. Görüldüğü üzere epikriz formlarında tek taraflı olarak doktor tarafından tutulmuş notlar mevcut olup, bu kayıtlar hastane idaresi ile doktor arasındaki iç ilişkiyi ilgilendirir. Ancak, bu kayıtlar tek taraflı tutulduğundan davacı anne babanın riskler konusunda bilgilendirildiği ve aydınlatıldığı hususunu ispata elverişli değildir. Kaldı ki bu durum davacıların da kabulünde değildir. Tek taraflı olarak hastane idaresi ile doktor arasındaki iç yazışma ve notları içerir bilgi ile belgeler davacının aleyhine sonuç doğuramaz.
 Davacının bu epikrizde herhangi bir imzası olmadığı gibi usulüne uygun belgeler ile de veyahut sözlü dahi olsa davacı tarafın kültürel bilgi düzeyine uygun olarak aydınlatıldığı, amniyosentezin önemi, faydası ve olası risklerinin anlatıldığı tespit edilememiştir. Bu nedenle tıp heyetinden alınan bilirkişi raporundaki fikre iştirak olunmamıştır.Hekim ile hasta arasındaki ilişki vekalet akdi mahiyetinde olup, doğum tarihinde yürürlükte bulunan 6098 sayılı Borçlar Kanunu'nun vekalet akdini düzenleyen TBK'nın 502 vd. maddeleri uyarınca, vekil vekâlet görevine konu işi görürken yöneldiği sonucun elde edilmemesinden sorumlu değil ise de, bu sonuca ulaşmak için gösterdiği çabanın, yaptığı işlemlerin, eylemlerin ve davranışların özenli olmayışından doğan zararlardan dolayı sorumludur. Vekilin sorumluluğu, genel olarak işçinin sorumluluğuna ilişkin kurallara bağlıdır. Vekil işçi gibi özenle davranmak zorunda olup, en hafif kusurundan bile sorumludur. (TBK'nın 396/1 md.) O nedenle, doktorun meslek alanı içinde olan bütün kusurları, hafif de olsa, sorumluluğun unsuru olarak kabul edilmelidir.
 
@@ -158,6 +178,8 @@ alma hakkı kapsamında onu aydınlatmalıdır. Somut olayda, hekimin down sendr
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 14. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih ve 2017/115 Esas - 2021/401 Karar sayılı kararının HMK' nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771219800)
 
 Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -176,12 +198,16 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ve feri müdahil vekilinin ist
 
 ## İstanbul BAM 18. HD 2021/1644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684408000)
+
 Olay tarihinde yürürlükte olan 818 sayılı Borçlar Kanun'unun 53. maddesi gerekse de yargılama sırasında yürürlüğe giren 6098 sayılı Türk Borçlar Kanun'unun 74.maddesi hükmü gereğince, hukuk hakimi kesinleşen ceza mahkemesi kararındaki maddi olgu ile bağlıdır. Ceza Mahkemesi kendisine has usulü olanakları nedeniyle hükme esas aldığı maddi olayların varlığını saptamada daha geniş yetkilere sahiptir. Bu nedenle, hukuk hakiminin, ceza hakiminin fiili hukuka aykırılığını ve illiyet bağı saptayan maddi vaka konusundaki kabulü ve ceza mahkemesinin kabul ettiği olayın gerçekleşme şekli, diğer bir değişle maddi vakanın kabulü konusunda hukuk hakimini bağlar. Ancak gerek öğretide gerekse Yargıtay'ın yerleşmiş içtihatlarında ceza hakiminin tespit ettiği maddi olaylarla ve özellikle "fiilin hukuka aykırılığı" konusuyla hukuk hakiminin tamamen bağlı olacağı kabul edilmektedir. Diğer anlatımla, maddi olaylar ve yasak eylemlerin varlığını saptayan ceza mahkemesi kararı taraflar yönünden kesin delil niteliğini taşır (Yargıtay Hukuk Genel Kurulu 27/04/2011 tarih, 2011/17-50 esas, 2011/231 Karar sayılı ilamı). Davalılardan ... hakkında İstanbul Anadolu 1.
 Asliye Ceza Mahkemesi'nin 2017/55 Esas, 2017/480 Karar sayılı dosyasında, davalının kusurlu eylemi ile taksirle bir kişinin ölümü suçundan dolayı cezalandırılmasına karar verildiği, kararın Yargıtay 12. Ceza Dairesi'nin 2018/1842 Esas, 2019/2439 Karar sayılı ilamı ile düzeltilerek onandığı anlaşılmıştır.Ceza davasının dayanak yaptığı Adli Tıp Kurumu raporunda, "muayene edilen çocuğun vital bulgularının kayıt altına alınmaması (ateş, nabız, solunum,) akciğer grafisinin çekilmemiş olması, hastanın pramatür doğuşu, yaşı, sık enfeksiyon geçirmesi ve konulan tanı dikkate alındığında, hastaneye yatışının yapılarak takip ve tedavisinin yapılması gerektiği halde ayakta tedavi edilmesi nedeniyle, çocuğu muayene eden hekimin kusurlu olduğu, kusurlu eylem ile ölüm arasında illiyet bağı bulunduğu" tespit edilmiştir.
 
 Kesinleşmiş maddi vakıalar hukuk hakimini de bağlayacağından, davalı doktorun hastayı vekalet ilişkisine dayalı olarak takip ettiği, vekalet ilişkisinde verilen hizmet sırasında kusurlu davrandığı sabit olup, bu nedenle haksız fiilden dolayı davalının tazminatla sorumlu tutulması usul ve yasaya uygundur. Davalı istinaf dilekçesinde asgari geçim indiriminin uygulanmadığını beyan etmiş ise de, davacı anne ev hanımı olduğundan geliri bulunmadığı anlaşılmakla, asgari geçim indiriminin yapılamayacağı göz önüne alındığında, davalının bu konudaki istinaf talebinin de reddi gerekir. Dosyada mevcut deliller birlikte değerlendirildiğinde, ilk derece mahkemesince verilen karar usul ve yasaya uygundur. O nedenle davalı ... A.Ş. istinaf talebinde haklı değildir. Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler doğrultusunda; davalı ... A.Ş.'nin istinaf başvurusunun HMK m.353/1-b-1 uyarınca oybirliğiyle esastan reddine karar verilmesi sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## Konya BAM 6. HD 2019/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704117000)
 
 Davalı ... İnş. ve Özel Sağlık Hiz.
 

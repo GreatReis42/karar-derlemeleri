@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640115000)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesi kararı ile; "...Dava menfi tespit davasıdır. Dava açılış tarihi 07/08/2019 dur.
 
 …
@@ -37,6 +39,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 16. HD 2020/2341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620283200)
+
 G E R E K Ç E :Dava üçüncü şahıs tarafından açılan menfi tespit ve istirdat davasıdır.TTK'nın 5/A maddesindeki düzenlemeye göre, "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A/2. maddesinde "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.
 Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü düzenlenmiştir. 6102 sayılı TTK' nın 4. maddesinde belirtilen uyuşmazlıklardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri olan davalarda, arabuluculuk dava şartı olarak belirlenmiştir. Somut olayda; üçüncü şahıs tarafından açılan menfi tespit ve istirdat davasında, istirdat talebi bir miktar paranın ödenmesi talebini içerdiğinden, arabuluculuk dava şartına tabi olmakla birlikte, menfi tespit davası konusu bir miktar paranın ödenmesi olan bir alacak ya da tazminat davası olmadığından arabuluculuğa tabi değildir. Bu durumda, Yargıtay 11.
 Hukuk Dairesi'nin "..aralarında bağlantı bulunan ve miktara tabi olan ve olmayan talepleri bir arada içeren, talep yığılmasının söz konusu olduğu davaların ticari arabuluculuğa tabi olmaksızın mahkemece çözüme kavuşturulması gerektiğine" ilişkin 10.02.2020 tarih ve 2019/3048 – 2020/1093, 17.02.2020 T. ve 2020/197-2020/1578, 10/06/2020 tarihli, 2019/4851 Esas- 2020/2732 Karar sayılı emsal kararları gereğince, arabuluculuğa tabi olmayan menfi tespit davası ile birlikte açılan istirdat davası da arabuluculuk dava şartına tabi olmayacağından, aksi yöndeki mahkeme gerekçesi yerinde değildir. Kaldı ki mahkemenin 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A/2.
@@ -46,12 +50,16 @@ H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davacılar vekilinin istinaf is
 
 ## İstanbul BAM 16. HD 2020/1790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600524300)
+
 Kaldı ki Yargıtay 19. Hukuk Dairesi de ESAS NO: 2020/85 KARAR NO : 2020/454 KARAR TARİHİ : 13.02.2020 olan BÖLGE ADLİYE MAHKEMELERİ HUKUK DAİRELERİ’NİN KESİN NİTELİKTEKİ KARARLARI ARASINDAKİ UYUŞMAZLIĞIN GİDERİLMESİNE YÖNELİK KARAR ile "....Kanun maddesinin metni ve gerekçesi bu kadar açık ve net olup zorlamayla da olsa genişletici bir yorum yapılmasına elverişli değildir. Zaten ileri ve özgürlükçü hukuk düzenlerinde zorunlu ve emredici kuralların dar yorumlanması esastır.
 Hal böyle olunca, yukarıda mahiyeti açıklanan menfi tespit davalarının ticari bir dava olduğu için TTK’nun 5/A maddesi kapsamına alınması ve böyle bir davayı açmak isteyen kişinin önce arabulucuya başvurmaya zorlanması, kanuna aykırı olduğu gibi sayısız hukuki sakıncalara da neden olacaktır...." denilerek uyuşmazlık hakkında bağlayıcı karar vermiştir.Mahkememizin de uygulaması baştan itibaren aynı görüş doğrultusundadır.Bu nedenle ; eldeki dava kambiyo senedi hakkında bir borçlu bulunmadığnıın tespiti olmakla zorunlu arabuluculuğa tabi olmadığından ilk derece mahkemesinin kararı yerinde görülmediğinden istinaf başvurusun kabulü ile kararın kaldırılmasına ve yargılama yapılmak üzere ilk derece mahkemesine gönderilmesine karar vermek gerekmiştir.
 
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353/1-a-4 ve 353/1-a-6 maddeleri gereğince KABULÜ ile ilk derece mahkemesi kararının KALDIRILMASINA Yargılama yapılması için dosyanın ilk derece mahkemesine GÖNDERİLMESİNE 2- Davalı yanca yatırılan peşin harcın talebi halinde yatırana iade edilmesine 3-İstinaf yargılama gideri olan başvuru harcı gideri 148 …
 
 ## İstanbul BAM 3. HD 2020/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605227800)
 
 Bunu göre dava açılmadan önce zorunlu arabuluculuğa başvurulmuş olması 7155 sayılı Kanun'un 20. Maddesiyle TTK'ye eklenen 5/A ve HMK'nın 114/2. Maddeleri uyarınca dava şartıdır. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 2. Bendinin son cümlesi uyarınca davacının İİK'nin 72/3. Maddesi gereği istediği ihtiyati tedbir kararı bu aşamada verilemeyeceğinden davanın, dava şartı yokluğu nedeniyle bir an önce sonlandırılması davacı tarafın da lehine olduğu " gerekçesiyle TTK'nin 5/A, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 2. bendinin son cümlesi, HMK'nin 114/(2) ve 115. maddeleri uyarınca arabulucuya başvurulmadan dava açılmasına ilişkin dava şartı noksanlığından usulden reddine karar verilmiştir. Karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur. Davacı istinaf başvurusunda özetle; İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin 21/03/2019 tarih, 2019/521 Esas, 2019/423 Karar sayılı ilâmında "ticari dava niteliğindeki menfi tespit davalarının açılabilmesi için arabulucuya başvurma zorunluluğu bulunmadığı" emsal kararı nedeniyle kararın kaldırılmasını istemiştir.
 Dava, borcu olmadığı halde baskı altında ve tehditle imzalatılan senetler nedeniyle menfi tespit istemine ilişkindir. Gerçekte var olmayan bir borç ya da geçersiz bir hukuki ilişki nedeniyle icra takibine maruz kalması muhtemel olan veya icra takibine maruz kalan bir kimsenin (borçlunun) gerçekte borçlu bulunmadığını ispat için açacağı dava, menfi tespit olarak adlandırılmaktadır. Menfi tespit davası İcra ve İflas Kanunu (İİK)’nun 72. maddesinde düzenlenmiştir. Bu maddeye göre, borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir. Bu düzenlemeden de anlaşılacağı üzere menfi tespit davasında amaç bir hukuki ilişkinin veya bir hakkın gerçekten mevcut olmadığının tespitidir. Başka bir deyişle hukuki bir yarar bulunması koşuluyla sonuçta alacak-borç ilişkisi doğuracak bir durumun olmadığının tespiti amaçlanır. Dayanılan hukuki ilişkinin gerçekten mevcut olmadığı icra takibine maruz kalmadan önce ileri sürülebileceği gibi, icra takibinden sonra da ileri sürülebilir.
@@ -61,6 +69,8 @@ Dava, borcu olmadığı halde baskı altında ve tehditle imzalatılan senetler 
 söz konusu olacak, ancak, dava şartı arabuluculuğa tabi olmaksızın sonuçlandırılması hali gündeme gelecektir ki yasa koyucunun amacının bu olmadığı anlaşılmaktadır. Ayrıca yasal düzenlemede, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında arabuluculuk zorunlu hale getirilirken, dava tipi olarak bir sınırlandırma yapılmadığı, taleplerden söz edildiği de dikkate alındığında Ticari Menfi Tesbit davasının da zorunlu arabuluculuk kapsamında olduğu kabul edilmelidir. Yüksek Yargıtay 11. Hukuk Dairesi'nin 10/02/2020 tarih ve 2019/3048 Esas - 2020/1093 Karar sayılı ilamında da menfi tespit davasında dava konusunun bir miktar alacağa ilişkin olduğu açık olup 7155 sayılı Yasa'nın 20. maddesi ile TTK’nrn 5. maddesine eklenen 5/A maddesi kapsamında menfi tespit davasında arabulucuya başvurmanın dava şartı olduğu vurgulanmıştır. O halde; izah edilen nedenler ve mahkemenin gerekçesine göre de, arabulucuya başvurmak dava şartı olarak kabul edildiğinden TTK’nın 5/A ve 6325 SK'nun 18/A maddesi 2.bendi son cümlesi uyarınca, arabulucuya başvurulmadan dava açılamayacağından dava şartı yokluğundan davanın reddine ilişkin kararda isabetsizlik görülmemiştir. Bu itibarla …
 
 ## İstanbul BAM 13. HD 2020/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591156900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece mahkemesi 27/02/2020 tarih 2018/950 Esas (üzerinden birleşen İst. And. 11. ATM'nin 2019/252 Esas sayılı dosyası yönünden) sayılı ara kararında;"İİK 72. maddesinin menfi tespit ve istirdat davalarında ihtiyat tedbir kararının hangi hallerde verileceği açıklanmıştır. İş bu maddeye göre "borçlu icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir" hükmü yer almaktadır.İİK 72/2 maddesi ise icra takibinden önce açılan menfi tespit davalarında ihtiyati tedbir kararının hangi durumda verileceği belirtilmiş ve buna göre "icra takibinden önce açılan menfi tespit davasına bakan mahkeme talep üzerine alacağın %15 inden aşağı olmamak üzere gösterilecek teminat mukabilinde icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir" hükmü yer almaktadır.İİK 72/3 maddesi ise icra takibinden sonra açılan menfi tespit davasında, ihtiyati tedbir yoluyla takibin durdurulmasına dair karar verilemeyeceği açık bir şekilde belirtilmiştir.Yargıtay 19. Hukuk Dairesi'nin 2012/14719 esas, 2013/2145 karar sayılı ilamında da İİK 72 maddesinin 3.
 Fıkrasına göre icra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yoluyla takibin durdurulmasına karar verilemeyeceği ancak borçlunun gecikmeden doğan zararı karşılamak ve alacağın %15'inden aşağı olmamak üzere göstereceği teminat karşılığında mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebileceği, somut olayda menfi tespit davasının icra takibinden sonra açılmış olduğundan kanun hükmü gözetilerek karar verilmesi gerekirken, tedbiren icra takiplerinin durdurulmasına karar verilmesinin usul ve yasaya aykırı olduğu belirtilmiştir.
@@ -74,6 +84,8 @@ Hukuk Dairesinin 2019/2276 Esas - 2020/186 Karar sayılı ilamlarında kambiyo s
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585313000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 25/12/2019 tarih 2019/795 Esas 2019/125 Karar sayılı kararında;"Dava, TTK’nun 818/1-s yollamasıyla 757-764. maddeleri hükümlerine göre zayii (kayıp) nedeniyle çek iptali istemine ilişkindir.6102 sayılı TTK'nın 818/1-s maddesinin yollamasıyla dava konusu çek zayii davasında uygulanması gereken TTK'nın 758. maddesine göre: (1) Poliçeyi eline geçiren kişi bilindiği takdirde, mahkeme, dilekçe sahibine iade davası açması için uygun bir süre verir.(2) Dilekçe sahibi verilen süre içinde davayı açmazsa, mahkeme, muhatap hakkındaki ödeme yasağını kaldırır.Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayii olması halinde hak sahibine iptal kararı alarak hakkını senetsiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.
 
@@ -95,6 +107,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 13. HD 2020/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579113200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/05/2019 tarih ve 2019/28 Esas - 2019/608 Karar sayılı kararında; "Davacı alacaklı vekilinin 7155 S.Y.' nın 23. maddesinde 6325 S.Y.'nın 4.
 
 …
@@ -110,6 +124,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davacıların istinaf başvurusunun 
 
 ## İstanbul BAM 15. HD 2020/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581791400)
+
 Bu husus, alacak ve tazminat davalarında bir miktar paranın ödenmesi olarak tezahür ettiği gibi, menfi tespit davalarında ise bir miktar paranın ödenmemesi olarak ortaya çıktığından konu itibariyle menfi tespit davasının da dava şartı olan zorunlu arabuluculuk kapsamında kaldığının kabulü gerekir. Zira, kanun koyucunun amacı, uyuşmazlıkların yargı önüne gelmeden, taraflar arasında bir arabulucu vasıtasıyla görüşmeler yapılmak suretiyle, daha hızlı ve kesin olarak çözülmesi ve bu çözüm yolunun olabildiğince geniş uyuşmazlık ve dava türlerine uygulanmasıdır. Bu amaç göz önüne alındığında, konusu bir miktar paranın ödenmesi olan menfi tespit davalarında da zorunlu arabuluculuğa başvurmanın dava şartı olduğu sonucuna varılmaktadır. Aksinin kabulü halinde kanun koyucunun amacına aykırı yorum yapılmış olacağından, bu yorum tarzı hukuka uygun düşmeyecektir. Kaldı ki, İİK'nın 72/1. maddesinde "Borçlu icra takibinden önce veya takip sırasında borçlu olmadığını tespit için menfi tespit davası açabilir", 72/6.
 Maddesinde "Borçlu, menfi tesbit davası zımmında tedbir kararı almamış ve borç da ödenmiş olursa, davaya istirdat davası olarak devam edilir." 72/7. maddesinde "Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını istiyebilir." hükmü düzenlenmiş olup, bu hükümler göz önüne alındığında da, menfi tespit davasında alacaklının icra takibi ile elde etmek istediği para alacağı bakımından borçlu olunmadığının tespiti; paranın ödenmek zorunda kalınması halinde ise istirdat davasına dönüşerek bu bir miktar paranın geri alınması söz konusu olmaktadır. TTK'nın 5/A maddesinde belirtilen bu bir miktar para alacağının taraflardan hangisine ait olduğu önem taşımamaktadır. Bu nedenle, "bir miktar paranın tahsili" istemli alacak veya tazminat davası ile "bir miktar para borcu bulunmadığının tespiti" istemli menfi tespit davasının "aynı bir miktar paraya ilişkin" olduğu gözden kaçırılmamalıdır.
 
@@ -118,6 +134,8 @@ Taraflar arasındaki dava menfi tespit davası olup, her iki taraf da tacir oldu
 
 ## İstanbul BAM 16. HD 2020/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573866300)
+
 …
 
 : Asıl ve birleşen davalar, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. 6102 Sayılı TTK'nun 5/A maddesi uyarınca konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulması dava şartıdır.Eldeki davalar, icra takibi nedeniyle menfi tespit davası olup konusu bir miktar paranın ödenmesi olan alacak ve tazminat talebine ilişkin değildir. Dolayısıyla eldeki davalar zorunlu arabuluculuğa tabi davalardan değildir. Mahkemece açıklanan bu husus gözetilmeden yanılgılı değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır. Hal böyle olunca asıl ve birleşen davaların davacı vekilinin istinaf talebinin kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -125,6 +143,8 @@ Taraflar arasındaki dava menfi tespit davası olup, her iki taraf da tacir oldu
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davaların davacı vekilinin istinaf talebinin KABULÜNE,2-Bakırköy 1.Asliye Ticaret Mahkemesi'nin 16/07/2019 tarih, 2019/382 esas, 2019/823 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2020/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618268300)
 
 Osmaniye Şubesi'ne ait ... nolu 05/06/2019 tarihli 20.000,00-TL tutarındaki çalıntı çek ile ilgili müvekkili şirketlerin davalılara herhangi bir borçlarının olmadığı hususunun tespiti ile ödeme emirlerinin ve icra takibinin iptaline, yargılama esnasında müvekkillerinin mağduriyetinin önlenmesi için takibin tedbiren durdurulmasına, davalıların %20 tazminata mahkum edilmelerine karar verilmesini talep etmiştir. Mahkemece; davanın menfi tespit talebine ilişkin olduğu, 01/01/2019 tarihinde yürürlüğe giren 7155 Sayılı Yasanın 20.maddesi ile 6102 Sayılı TTK'nun 5/A maddesi olarak eklenen madde hükmü gereğince TTK'nun 4.maddesinde ve diğer kanunlarda belirtilen ticari davalardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olarak düzenlendiği, davanın madde düzenlemesine aykırı olarak arabuluculuk kurumuna başvuru yapılmadan açılmış olması nedeniyle dava şartı yokluğundan reddine karar verilmesi gerektiği gerekçesiyle; "1-7155 sayılı Yasa ile değişik 6102 sayılı TTK'nun 5/A ve aynı sayılı yasa ile değişik 6325 sayılı kanunun 18/A maddesinin 1.
 

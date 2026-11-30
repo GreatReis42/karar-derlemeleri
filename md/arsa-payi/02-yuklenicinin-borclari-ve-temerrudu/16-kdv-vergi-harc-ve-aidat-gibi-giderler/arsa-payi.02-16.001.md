@@ -143,7 +143,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle Eskişehir 1. Asliye Hukuk Mahkemesi ka
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989596900)
 
-Davacı vekili dava dilekçesinde; müvekkili ile davalı ve dava dışı Sıdıka Akçar arasında imzalanan 27.04.2015 tarihli Düzenleme Şeklinde Taşınmaz Satış Vaadi ve Arsa Payı Karşılığı İnşaat Sözleşmesi uyarınca müvekkilinin edimlerini yerine getirdiğini, davalıya sözleşmede belirlenen daireleri teslim ettiğini, ancak davalının sözleşmenin ilgili "arsa sahiplerine ait harcamalar" başlıklı 8. maddesine aykırı olarak müvekkilince fatura edilmiş olan KDV bedelini ödemekten imtina ettiğini, alacağın gönderilen ihtarnameye rağmen ödenmediğini, alacağın tahsili için başlatılan icra takibine davalı itirazının haksız olduğunu ileri sürerek, itirazın iptali ile alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davacı vekili dava dilekçesinde; müvekkili ile davalı ve dava dışı ... arasında imzalanan 27.04.2015 tarihli Düzenleme Şeklinde Taşınmaz Satış Vaadi ve Arsa Payı Karşılığı İnşaat Sözleşmesi uyarınca müvekkilinin edimlerini yerine getirdiğini, davalıya sözleşmede belirlenen daireleri teslim ettiğini, ancak davalının sözleşmenin ilgili "arsa sahiplerine ait harcamalar" başlıklı 8. maddesine aykırı olarak müvekkilince fatura edilmiş olan KDV bedelini ödemekten imtina ettiğini, alacağın gönderilen ihtarnameye rağmen ödenmediğini, alacağın tahsili için başlatılan icra takibine davalı itirazının haksız olduğunu ileri sürerek, itirazın iptali ile alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
 

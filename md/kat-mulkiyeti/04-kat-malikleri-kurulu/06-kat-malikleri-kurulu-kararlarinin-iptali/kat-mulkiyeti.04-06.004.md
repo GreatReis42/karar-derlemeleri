@@ -183,7 +183,7 @@ Yargıtay’ın yerleşmiş uygulamalarına göre kat malikleri kurulu kararlar�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879486800)
 
-Kat malikleri kurulu kararlarının iptali davalarında iptali istenen toplantıya katılıp olumlu oy veren tüm kat maliklerinin davaya dahil edilmesi gerekir. Dosyadaki bilgi ve belgelerden, özellikle anataşınmaza ait tapu kaydı ile iptali istenen 21.11.2004 günlü kat malikleri kurulu kararına ait karar tutanağından 2 numaralı bağımsız bölüm maliki Salih Tanju Karahan, 3 numaralı bağımsız bölüm maliki ..., 4 numaralı bağımsız bölüm maliki ..., 6 numaralı bağımsız bölüm maliki ..., 7 numaralı bağımsız bölüm maliki ..., 8 numaralı bağımsız bölüm maliki ... ile 9 numaralı bağımsız bölüm maliki ...'un da toplantıya katılıp olumlu oy verdiği anlaşılmaktadır.
+Kat malikleri kurulu kararlarının iptali davalarında iptali istenen toplantıya katılıp olumlu oy veren tüm kat maliklerinin davaya dahil edilmesi gerekir. Dosyadaki bilgi ve belgelerden, özellikle anataşınmaza ait tapu kaydı ile iptali istenen 21.11.2004 günlü kat malikleri kurulu kararına ait karar tutanağından 2 numaralı bağımsız bölüm maliki ..., 3 numaralı bağımsız bölüm maliki ..., 4 numaralı bağımsız bölüm maliki ..., 6 numaralı bağımsız bölüm maliki ..., 7 numaralı bağımsız bölüm maliki ..., 8 numaralı bağımsız bölüm maliki ... ile 9 numaralı bağımsız bölüm maliki ...'un da toplantıya katılıp olumlu oy verdiği anlaşılmaktadır.
 
 ## Yargıtay 18. HD 2006/3730 K.
 

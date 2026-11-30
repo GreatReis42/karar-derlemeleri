@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/4654 E., 2021/4225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717321700)
+
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesince; davacıların yargılanmanın yenilenmesi dilekçesinde yalnızca maddi tazminat yönünden talepte bulunduğu, Avrupa İnsan Hakları Mahkemesinin 25/06/2019 tarih ve 54969/09 başvuru numaralı kararında İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşmenin 8. maddesinin esas yönünden ihlal edilmediğine ve davacıların maddi tazminat taleplerinin reddine karar verildiği, davacıların taleplerinin yalnızca maddi tazminata ilişkin olması ve anılan Avrupa İnsan Hakları Mahkemesi kararında davacıların maddi tazminat talebinin kabul edilmemesi ve bu yönüyle haklarının esas yönünden ihlal edilmediğine karar verilmesi nedeniyle, Avrupa İnsan Hakları Mahkemesi tarafından davacılar lehine manevi tazminata hükmedildiği ve davacıların yargılamanın yenilenmesi dilekçesinde manevi tazminat talebi olmadığı dikkate alındığında, maddi tazminat talebinin reddine ilişkin kararın İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşmenin 8. maddesini ihlal etmediği ve bu konuda Avrupa İnsan Hakları Mahkemesi tarafından ihlal kararı verilmediğinden, olayda yargılamanın yenilenmesi koşullarının oluşmadığı gerekçesiyle yargılamanın yenilenmesi isteminin reddine karar
 verilmiştir.
@@ -42,6 +44,8 @@ Yukarıda özetlenen gerekçeyle, davacıların yargılamanın yenilenmesi istem
 
 ## Danıştay 10. D. 2021/1360 E., 2021/4223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793185000)
+
 TARAFLARIN_SAVUNMALARI : Davacılar tarafından, davanın reddi yolundaki önceki karara esas alınan Adli Tıp Kurumu raporunun kanun gereği geçersiz olduğundan raporlar arasında çelişki bulunduğu iddiasının dayanaksız olduğu, doktorların ifadeleri incelendiğinde hizmet kusurunun net olarak görüldüğü, saatlerin dahi önemli olduğu bir hastalıkta doktorlar arasındaki koordinasyonsuzluğun teşhisin 8 - 9 gün geç konulmasına sebep olduğu, Danıştay'ın bozma kararı sonrasında aldırılan Adli Tıp Kurumu raporunda tıp kurallarına aykırı olan hususlar açıkça belirtilerek hizmet kusurunun ortaya konduğu, miktar artırımına konu tazminat yönünden dava açma süresinin dolmadığı, miktar artırımının 6100 sayılı Kanun'un uygulamasından farklı olarak ayrı bir dava niteliğinde olmadığı, bu nedenle tazminata davalı idarenin temerrüde düştüğü tarihten itibaren faiz yürütülmesi gerektiği, manevi tazminat tutarının fahiş olmadığı, aksine caydırıcılık özelliğini karşılamaktan uzak olduğu belirtilerek, davalı idare ve davalı yanında müdahillerin temyiz istemlerinin reddi gerektiği savunulmaktadır.
 
 …
@@ -50,6 +54,8 @@ Davalı idare ve davalı yanında müdahillerin maddi tazminata yönelik temyiz 
 
 ## Danıştay 10. D. 2019/9642 E., 2021/4222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793187100)
+
 TARAFLARIN SAVUNMALARI : Davalı idare tarafından, dava konusu olay bakımından, tazminat ödeme yükümlülüğünün doğması için gereken şartların gerçekleşmediği, Adli Tıp Kurumu raporuna rağmen herhangi bir somut gerekçeye dayanmaksızın davacının ameliyattaki komplikasyon nedeniyle sürekli olarak engelli hale gelmesi ile sağlık personelinin eylemi arasında illiyet bağı kurularak tazminata hükmedildiği, hükmedilen tazminat tutarının fahiş olduğu, manevi tazminata ancak hüküm tarihinden itibaren faiz işletilebileceği, maddi tazminatın artırılan kısmına da başvuru tarihinden itibaren faiz işletilmesinin mümkün olmadığı, davacı aleyhine hükmedilen vekalet ücretinin mevzuata uygun olduğu, davacıların temyiz istemlerinin reddi gerektiği savunulmuş olup, davacılar ve davalı yanında müdahiller tarafından savunma verilmemiştir.
 
 …
@@ -57,6 +63,8 @@ TARAFLARIN SAVUNMALARI : Davalı idare tarafından, dava konusu olay bakımında
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının, İdare Mahkemesi kararının manevi tazminat isteminin kısmen kabulüne, kısmen reddine ilişkin kısmına yönelik istinaf başvurularının reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6719 E., 2021/4218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697149200)
 
 Davalı idare tarafından, Adli Tıp Kurumu raporunda davalı idarenin personeli olan doktorların bir kusurunun bulunmadığının belirtildiği, ceza davasında beraat kararı verildiği, söz konusu ölüm olayı ile hasta hakkını ihlal olarak gösterilen fiiller arasında uygun rabıta bulunmadığı, müteveffanın daha önce riskli bazı tıbbi ameliyeler geçirdiği, tazminat takdirinde bu hususun da göz önüne alınması gerektiği ileri sürülmektedir. Davalı yanında müdahillerden …
 
@@ -69,6 +77,8 @@ tarafından, olaya ilişkin Adli Tıp Kurumu raporunda müdahillerin kusuru olma
 Davanın kısmen kabulü, kısmen reddi yolundaki … İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6681 E., 2021/4046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717019200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen raporda, her iki hastanede davacıya uygulanan ameliyat ve tedavilerin tıp kurallarına uygun olduğu, ameliyatlar sonucu gelişen rahatsızlıkların komplikasyon niteliğinde bulunduğu yolunda görüş bildirildiği anlaşıldığından, olayda davalı idarenin kusura dayalı ya da kusursuz sorumluluğu bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -86,6 +96,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 10. D. 2020/838 E., 2021/3857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687652800)
+
 Davalı idare tarafından, dava konusu enjeksiyonda idareye atfı kabil bir hizmet kusurunun bulunmadığı, hastane ve benzeri kurumlarda yürütülen sağlık hizmetlerinden faydalananların, hizmetin yapılmasından ve tıbbi girişimlerden doğabilecek bazı komplikasyonlarla karşı karşıya kalabileceği, sağlık hizmetlerinde en ileri teknolojilerde dahi %100 garantili bir hizmetin henüz sunulamadığı, olayda enjeksiyonun hatalı bölgeye yapıldığına dair kesin bir tespitin olmadığı, hadisenin tıbbi komplikasyon olup, enjeksiyondan bağımsız da karşılaşılabilen bir durum olduğu, daha önceki bozulan kararda idare aleyhine toplam 10.766,48TL yargılama giderine hükmedildiği ve idarece ödendiği, bozulması istenen kararda ise tahsil edilen kalemlere ilişkin tespit yapılmadan yeniden harç ve yargılama giderine hükmedildiği, her ne kadar “tahsilde tekerrür olmamak kaydıyla” ibaresi eklense de hükmün yargısal denetime açık olması için mahkemece tahsil edilecek miktarın açıkça bildirilmesinin gerekli olduğu, kaldı ki idare Harçlar Kanunu'nun 13. maddesi (j) bendi kapsamında genel bütçeye dahil idarelerden olduğu için harçtan muaf tutulduğu, idarenin kanunen muaf olduğu halde yargı harcı ödemek durumunda
 kaldığı ileri sürülmektedir.
 
@@ -94,6 +106,8 @@ kaldığı ileri sürülmektedir.
 Davanın kabulü yolundaki ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2020/4599 E., 2021/3754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691849800)
 
 Davacı … tarafından, … Devlet Hastanesi'nde iki gün boyunca atardamar yaralanmasının tespit edilip müdahale edilmemesi nedeniyle kas ve sinirlerinin zarar gördüğü, kaslarının büyük bölümünün ameliyatla alındığı, bacağında fonksiyon kaybı geliştiği ileri sürülerek maddi ve manevi zararlarının karşılanması talebiyle davalı idareye yapılan başvurunun zımnen reddi üzerine bakılmakta olan dava açılmıştır.
 
@@ -111,6 +125,8 @@ Açıklanan nedenlerle; davacıların temyiz istemlerinin reddi, davalı idareni
 
 ## Danıştay 10. D. 2016/2923 E., 2021/3749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788888600)
+
 İlk Derece Mahkemesi kararının özeti: ....
 
 …
@@ -122,6 +138,8 @@ Bedensel zararlarda tedavi giderleri kapsamında estetik ya da benzeri ameliyat 
 Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:.. sayılı kararının davacılardan ...'ın maddi tazminat talebinin reddine ilişkin kısmının oyçokluğuyla BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6661 E., 2021/3715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694970800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -135,6 +153,8 @@ Davanın kısmen kabulü ile kısmen reddi yolunda verilen temyize konu ... İda
 
 ## Danıştay 10. D. 2019/11579 E., 2021/3618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788889900)
+
 Dava konusu istem: Davacılar tarafından; yakınları ....'nin 25/08/2012 tarihinde ... ili, ... ilçesinde geçirdiği trafik kazası sonucu ... Hitit Üniversitesi Eğitim ve Araştırma Hastanesi acil servisine kaldırıldığı, tedavi sonrasında gözetim altında tutulması gerekirken taburcu edildiği ve tekrar durumunun ağırlaşması üzerine 31/08/2012 tarihinde Osmancık Devlet Hastanesine müracaat ettiği, buradan ... Hitit Üniversitesi Eğitim ve Araştırma Hastanesine sevkinin yapıldığı ancak yapılan müdahalelerin sonuç vermemesi nedeniyle 02/09/2012 tarihinde hayatını kaybettiği, söz konusu olayda davalı idarenin sağlık personelinin kusurunun bulunduğu ileri sürülerek uğranıldığı iddia edilen zarara karşılık .... için 10.000,00 TL maddi, 100.000,00 TL manevi; ... için 5.000,00 TL maddi, 30.000,00 TL manevi; ... için 5.000,00 TL maddi, 20.000,00 TL manevi; diğer davacılar için ayrı ayrı 25.000,00 TL manevi olmak üzere toplam 20.000,00 TL maddi ve 250.000,00 TL manevi tazminatın ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -142,6 +162,8 @@ Dava konusu istem: Davacılar tarafından; yakınları ....'nin 25/08/2012 tarih
 Davalı idarenin temyiz isteminin kısmen reddi ile kararın diğer davacılar yönünden manevi tazminat isteminin kısmen kabulüne ve reddedilen maddi tazminat miktarı üzerinden maktu vekalet ücretine hükmedilmesine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2020/6503 E., 2021/3614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687750200)
 
 TEMYİZ_EDENLERİN_İDDİALARI : Davacı tarafından, ilaçla tedavi yönteminin uygulanmadığı, cerrahi müdahale için gastroenteroloji, cerrahi, patoloji ve radyoloji uzman hekimlerinden oluşan bir konsey kararı gerektiği, 06/02/2020 tarihli Adli Tıp Kurumu raporu ile 30/06/2020 tarihli bilimsel mütalaanın çelişmesi nedeniyle olaya yönelik olarak bir üniversite hastanesince rapor düzenlenmesi gerektiği, Adli Tıp Kurumu raporlarının da çeliştiği, hükme esas almaya elverişli olmadığı, bilimsel mütalaadaki tespitlerin değerlendirilmediği, doktorun ameliyat deneyimi kazanma saikiyle ameliyatı gerçekleştirdiği, ilaçla tedavi yöntemi uygulanırken bu tedavinin sonuçları beklenmeden kalın bağırsağın tamamı ile ince bağırsak ve rektumunun bir kısmının alınması yöntemini seçmesinin hayatın olağan akışına aykırı olduğu, gerekli ve yeterli bilgilendirme yapılmadan onam formunun imzalatıldığı, imzalanan onam formunda kalın bağırsağın bir kısmının çıkarılacağının belirtildiği, manevi tazminat tutarını artırma talebinin incelenmediği, dava devam ederken %75 oranında sürekli malul kaldığını öğrendiği, gerçekleştirilen tıbbi müdahalelerin tıp kurallarına uygun olmadığı ileri sürülmektedir.
 
@@ -152,6 +174,8 @@ Davalı idare tarafından, bozma kararı üzerine alınan Adli Tıp Kurumu rapor
 Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 13. D. 2016/4828 E., 2021/3522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727409200)
 
 Davacı tarafından, bir yıl süreyle ihalelere katılmaktan yasaklanmasına dair işlemden dolayı, Uludağ Üniversitesi'nin ... kayıt numaralı ihalesini kazandığı hâlde sözleşme imzalanamadığı ileri sürülerek mahrum kaldığı kâr kaybına karşılık maddi tazminat talep edilmekte ise de; davacının mahrum kaldığını ileri sürdüğü gelirin, ancak anılan ihaleye ilişkin sözleşmenin imzalanmasından sonra ihale konusu işin sözleşmede öngörülen şartlara göre tamamlanması hâlinde elde edilebileceği, bu çerçevede davacının yasaklama dönemine ilişkin kâr kaybından dolayı uğradığını ileri sürdüğü zarar varsayıma dayandığından ve varsayıma dayalı olarak tazminata hükmedilemeyeceğinden, davacı şirketin maddi tazminat talebinin reddedilmesi gerektiği sonucuna varılmıştır.
 
@@ -164,6 +188,8 @@ Yargılama nedeniyle alınan harçlar, yapılan tebliğ ve posta giderleri gibi 
 Tazminat isteminin yukarıda özetlenen gerekçeyle kısmen kabulü, kısmen reddi yolundaki ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı temyize konu kararında 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın hüküm fıkrasında yer alan "aşağıda dökümü yapılan ...-TL yargılama giderinin davadaki haklılık oranına göre ...-TL'sinin davacı üzerinde bırakılmasına, kalan ...-TL yargılama giderinin davalı idareden alınarak davacıya verilmesine" ibaresinin "aşağıda ayrıntısı gösterilen ...-TL yargılama giderinin davadaki haklılık oranına göre ...-TL'lik kısmının davalı idareden alınarak davacıya verilmesine, kalan ...-TL yargılama giderinin davacı üzerinde bırakılmasına" şeklinde; "Avukatlık Asgari Ücret Tarifesi uyarınca maddi tazminat istemi yönünden nispi olarak ...-TL avukatlık ücretinin davacıdan alınarak davalı idareye verilmesine" ibaresinin ise, "Avukatlık Asgari Ücret Tarifesi uyarınca maddi tazminat istemi yönünden ...-TL maktu vekâlet ücretinin davacıdan alınarak davalı idareye verilmesine" şeklinde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2020/506 E., 2021/3461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677606500)
 
 Dava konusu istem: İzmir Rüştü Ünsal Polis Meslek Yüksekokulu Müdürlüğünde öğrenci adayı olan davacının sağlık yönünden giriş şartlarını haiz olmadığının anlaşılması nedeniyle Polis Meslek Yüksekokulu Müdürlüğünden ilişiğinin kesilmesine ilişkin … tarih ve … sayılı Polis Akademisi Başkanlığı işleminin iptali istemidir.
 
@@ -201,6 +227,8 @@ sayılı Polis Akademisi Başkanlığı işleminin iptali istemiyle bakılan dav
 
 ## Danıştay 10. D. 2020/5607 E., 2021/3442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692934100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu ...
 
 …
@@ -215,6 +243,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin ... İdare Mahkemesi kararın
 
 ## Danıştay 10. D. 2016/9357 E., 2021/3346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788818100)
+
 Buna göre; olay günü ceza infaz kurumunda düzeni bozucu davranışlarda bulunduğu yargı denetiminden geçerek kesinleşen 2 adet disiplin cezası ile sabit olan davacının aynı zamanda kendisine müdahale etmek isteyen kurum personeline bıçakla mukavemet etmek suretiyle görevi yaptırmamak için direnme suçunu da işlediğinin sabit olduğu, bu hadiseler esnasında vücudunun çeşitli yerlerinde basit tıbbi müdahale ile giderilebilecek nitelikte sıyrık ve çiziklerin davacının haksız ve hukuka aykırı eylemlerinin bastırılması için kendisine müdahale edildiği esnada ve eline takılan kelepçeyi çıkartmak için bileklerini zorladığı esnada oluştuğu, ayrıca, gözlem odasına alınmasının da davacının konusu suç olan fiilleri neticesinde alınan bir tedbir niteliğinde olduğu değerlendirildiğinden, olayda davalı idareye atfedilebilecek bir hizmet kusuru bulunmadığı anlaşılmaktadır.
 
 Öte yandan; İdare Mahkemesince, davacının bıçak temin edebilmesi ve gözlem odasından battaniyeyle taşınması noktalarında da idareye hizmet kusuru atfedilmiş ise de; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'a istinaden yürürlüğe konulan Ceza İnfaz Kurumlarında Bulundurulabilecek Eşya ve Maddeler Hakkında Yönetmeliğin 6. maddesi uyarınca (uç kısmı sivri olmamak ve 10 cm uzunluğunu geçmemek kaydıyla) meyve bıçağı bulundurulmasında mevzuata aykırı bir yön bulunmadığı; ayrıca davacının gözlem odasında hareketsiz ve yarı baygın bir şekilde yatıp uyaranlara tepki vermemesi nedeniyle zaman kaybetmeksizin sağlık görevlilerine teslim edilebilmesini teminen odada bulunan battaniye ile ambulansa taşınmasının davacının sağlığına kavuşması için aciliyet gerektiren bir müdahale olduğu anlaşıldığından, belirtilen yönlerden de idarenin hizmet kusuru işlemediği kanaatine varılmıştır.
@@ -224,6 +254,8 @@ Buna göre; olay günü ceza infaz kurumunda düzeni bozucu davranışlarda bulu
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının, maddi tazminat isteminin reddi ile manevi tazminat isteminin kısmen reddine ilişkin kısımlarının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2019/6852 E., 2021/3277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691888500)
 
 Bakılan davada, davacı …
 
@@ -245,6 +277,8 @@ Davanın kabulüne ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:
 
 ## Danıştay 10. D. 2019/6605 E., 2021/3276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691714000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Cumhuriyet Başsavcılığı tarafından olayla ilgili olarak alınan Adli Tıp Kurumu 1.
 
 …
@@ -257,6 +291,8 @@ Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesi'nin ... tarih ve E
 
 ## Danıştay 10. D. 2019/6638 E., 2021/3274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697147300)
+
 Olayla ilgili olarak düzenlenen Adli Tıp Kurumu raporunda, bağırsak perforasyonu sonucu yaşamını yitiren davacılar yakınının ameliyat sonrası çekilen batın BT'sinde hava sıvı seviyeleri görüldüğü için bağırsak perforasyonu olabileceği düşünülerek acil ameliyata alınması gerekirken ameliyat edilmemesi nedeniyle genel cerrahi uzmanı hekimin kusurlu olduğunun belirtildiği, dolayısıyla olayda görevini gereği gibi yerine getirmeyen sağlık personelinin sebep olduğu zarardan davalı idarenin hizmet kusuru ilkesi uyarınca sorumlu olduğu açıktır.
 
 …
@@ -264,6 +300,8 @@ Olayla ilgili olarak düzenlenen Adli Tıp Kurumu raporunda, bağırsak perforas
 Davanın kısmen kabulü, kısmen reddine ilişkin temyize konu … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/10177 E., 2021/2961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683030200)
 
 Davalı idare tarafından, davaya konu tedavi ile ilgili öğretim üyesi, uzman ve personelin kusur, ihmal veya hatasının bulunmadığı, olaya yönelik soruşturma kapsamında alınan bilirkişi raporunda da bu yönde görüş bildirildiği, meni muhakeme kararının onanarak kesinleştiği, dosyadaki Adli Tıp Kurumu raporunda da tıbbi hatanın varlığı konusunda kesin ve net bir kanaate yer verilmediği, kesin olmayan ihtimallere dayalı olarak kanaat bildirildiği, davacıların temyiz istemlerinin reddi gerektiği savunulmaktadır.
 

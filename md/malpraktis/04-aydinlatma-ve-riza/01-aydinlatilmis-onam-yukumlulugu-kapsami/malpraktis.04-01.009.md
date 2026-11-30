@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/4285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125320900)
+
 Davacı vekili; müvekkilinin 19.09.2010 tarihinde davalı hastaneye başvurarak iki yıldır sürmekte olan bel ve sol bacak ağrısı nedeniyle tedavi olmak istediğini, yapılan tetkikler sonucu acil ameliyat olmasının önerildiğini ve ertesi gün ameliyata alındığını, ameliyattan sonraki gün iyi olduğu söylenerek çelik korse ile taburcu edildiğini ancak ağrılarının artarak devam etmesi üzerine tekrar hastaneye başvurduğunu ve yapılan tetkikler sonucu ilk ameliyatın başarısız olduğu anlaşıldığından 13.10.2010 tarihinde tekrar ameliyata alındığını, ameliyattan sonraki ikinci gün daha da ağırlaşarak yürümekte zorluk çekmeye başladığını, yapılan tetkikler sonucu ilk ameliyattan önce yarım santim olan omur açıklığının ikinci ameliyattan sonra iki santime çıktığının anlaşılması üzerine 15.10.2010 tarihinde üçüncü kez ameliyata alındığını, iyileşmemesine rağmen 29.10.2010 tarihinde hastaneden taburcu edildiğini, şiddetli ağrılarının devam etmesi üzerine davalıları aradığını ve kendisine 6 ay sonra düzeleceğinin ve günde iki kez ağrı kesici ve B12 vitamini içmesinin söylendiğini, bunlara rağmen iyileşmeyen müvekkilinin Irak'ta gitmiş olduğu hastanelerde yapılan tetkikler sonucu ameliyatının
 başarısız olduğunun anlaşıldığı, Maslak ...
 
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/4224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109147100)
+
 Davacı vekili; davacının bel fıtığı şikayetiyle davalı hastaneye başvurduğunu ve diğer davalı doktor tarafından 04.03.2009 tarihinde ameliyatının gerçekleştirildiğini, ameliyat sonrasında bir iyileşme olmadığı gibi vücudunda kasılmalar ve belden aşağısında kısmi felçlik yaşadığını ve hiçbir iyileşme belirtisi bulunmamasına rağmen davalı hastaneden 17.03.2009 tarihinde taburcu edildiğini, fizik tedaviye başlatmadığını, durumunda bir değişiklik olmaması nedeniyle bir başka doktora muayene olması neticesinde ameliyatın yanlış yapıldığı bilgisinin verildiğini ve fizik tedaviye başlatıldığını, ancak davacının eski sağlığına kavuşamadığını, davalıların kusuru nedeniyle maddi ve manevi zarar oluştuğunu ileri sürerek fazlaya ilişkin hakkları saklı kalmak kaydıyla; 10.000,00 TL maddi ve 30.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -52,6 +56,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; operasyo
 
 ## Yargıtay 3. HD 2024/4223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107731100)
+
 Davacılar vekili; davacı ...'ya 2012 yılında davalı hastanede diğer davalı doktor tarafından fıtık ameliyatı yapıldığını, ameliyat sonrası davacının taburcu olduğunu ancak aradan geçen zamanda iyileşme gözlemlenmediği gibi ağrılarının şiddetlendiğini ve yürüyemez hale geldiğini, başka bir hastaneye başvurduklarında ilk ameliyat sırasında takılan vidaların çıkarıldığını, yapılan ameliyatın tıp kurallarına uygun olmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 3.250,00 TL maddi, 100.000,00 TL manevi tazminatın faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
 …
@@ -63,6 +69,8 @@ Davalılar vekili; müvekillerinin kusuru olmadığını savunarak, davanın red
 Somut uyuşmazlıkta, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine ve özellikle Mahkemece bozma ilamı uyarınca Üniversitelerin ana bilim dallarında çalışan konusunda uzman bilirkişi heyetinden alınan raporda, davalı doktorun davacı ...'ya yaptığı ameliyat ve sonrasında yaptığı muayeneler ve istediği tetkiklerin tıp literatürüne uygun olduğu, hastaya uygulanan tek taraflı vida takılma işleminin yanlış bir yöntem olmadığının belirtildiği, dosya içerisinde onam formunun yer aldığı ve dava dilekçesinde yer alan iddialar da dikkate alınarak davacılar vekilinin karar düzeltme talebinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2024/4213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114483400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -84,6 +92,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2024/4210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114458400)
+
 Davacı vekili; müvekkilinin sol memesindeki mastit hastalığı nedeniyle 2005 yılından, ameliyat tarihi olan 20.02.2012 tarihine kadar tedavi gördüğünü, 2012 yılı Ocak ayında davalı ...'ın Bakırköy'deki muayenehanesine gittiğini, yapılan kontrollerde, müvekkiline kansere yakalanmış olduğu, acil olarak ameliyat edilmesi gerektiği, kanserin sol memeyi sarmış olması halinde küçük bir ihtimalle göğsünün alınabileceğinin bildirildiğini, 20.02.2012 tarihinde davalı Bakırköy ...
 
 …
@@ -104,6 +114,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/4121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107967000)
+
 Davacılar vekili; müvekkili ...'nın davalı hastanede diğer davalı doktor kontrolünde 22.05.2017 tarihinde sezeryan doğumuna alındığını, doğum sonrasında sondasının içinde aşırı kan olduğunun fark edildiğini, kanın idrar yolu enfeksiyonu ile ilgili olup olmadığını davalı doktora sorduklarında enfeksiyona tedbiren önlem aldığını söyleyerek ve sonda takarak 23.05.2017 tarihinde taburcu edildiğini, ağrılarının ve sancılarının devam ettiğini, davalı doktorun durumun geçici olduğunu belirterek yine ağrı kesici gibi bir takım ilaçlarla taburcu ettiğini, müvekkilinin tekrar fenalaştığını, bu defa Uludağ Üniversitesine başvurduğunu ve yatışının yapıldığını, yapılan kontroller sonucunda mesanesinde yaklaşık 3 cm'lik açık olduğunun tespit edildiğini ve ameliyata alındığını, kısa aralıklarla üç kez cerrahi müdahale geçirdiğini, davalı doktorun olumsuz ihtimalleri düşünmeksizin ve gerekli tedbirleri almaksızın müvekkilinin sağlığını tehlikeye attığını, bu süreçte müvekkilinin eşinin ve çocuklarının olumsuz etkilendiğini, manevi zarar gördüklerini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 200,00 TL maddi ve 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek
 yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -121,6 +133,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/4097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120214800)
+
 Davalı şirket vekili, davanın zaman aşımına uğradığını ve diğer davalı ile aynı savunmaları ileri sürerek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -132,6 +146,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117407300)
 
 Davacı vekili; davacının 25.12.2013 tarihinde bel fıtığı şikayeti ile ... Kocaeli Hastanesi polikliniğine başvurduğunu, muayene sonucunda bel fıtığı saptandığını ve ameliyat olması gerektiğinin söylendiğini, 03.01.2014 tarihinde davalı hastanede davalı doktor tarafından ameliyat yapıldığını, doktorun 2 adet sinire dokunması sebebiyle 6 gece hastanede, taburcu olduktan sonra da 225 gün istirahatli kaldığını, ameliyat sonrası 20 seans fizik tedavi yapıldığını, ameliyatın üzerinden 1 yıl geçmesine rağmen sağlığına kavuşamadığını, ameliyat nedeni ile maddi ve manevi zarara uğradığını ileri sürerek; fazlaya ilişkin hakkını saklı tutarak, 1.000,00 TL maddi ve 200.000,00 TL manevi tazminatın yasal faizi ile birlikte davalılardan tahsilini talep etmiştir.
 
@@ -149,6 +165,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 
 ## Yargıtay 11. HD 2024/4009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054527300)
+
 Davalı vekili cevap dilekçesinde; hekim ...'nın müvekkili tarafından 17.08.2018-2019 vadeli poliçe ile sigortalandığını, davacının gebelik takibinde sigortalı tarafından takip edildiği dönemdeki tüm test ve tetkiklerin eksiksiz yapıldığını, mevcut tıbbi yöntemlerle down sendromunun %100 tespitinin mümkün olmadığını, eğer test ve tetkiklerde düşük risk çıktı ise bu durumda da hekime kusur atfedilmesinin mümkün olmadığını, testlerin tespit oranları değişkenlik gösterdiği gibi her doğum öncesi anomalinin doğumu sonlandırma endikasyonu da bulunmadığını, hastanın ikili tarama testi gibi yöntemlerle yüksek risk grubunda bulunmadığı durumlarda, amniyosentez, kordosentez ve CVS gibi invazif işlemlerin yapılmasının tıbbi açıdan mümkün olmadığını, ayrıca davacı küçüğün doğum tarihi dikkate alındığında, davacının sigortalı hekime gebeliğin çok ileri döneminde geldiğini, bahsi geçen haftaların, down sendromunun teşhisi için kritik önem arzeden 2'li ve 3'lü tarama testlerinin yapılabildiği dönem içinde olmadığını, üstelik ileri gebelik haftasında gebeliğin tahliyesi imkanının da ortadan kalktığını, hastada amniyosentez veya kordosentez endikasyonu yok ise hekimin down sendromunu teşhis
 etmesinin tıbben mümkün olmadığını, hastanenin ve hekimin sorumluluğunun doğabilmesi için gerçekleştirilen teşhis ve tedavi yöntemlerinde tıbbi standartın uygulanmamış olması gerektiğini, tıbbi standardın uygulandığı yerde, hekimin müdahalesi tıp biliminin gereklerine de uygun ise hekimin kusur veya sorumluluğundan söz edilemeyeceğini, davacıların tazminat taleplerinin dayanaksız ve fahiş olduğunu, dava konusu olayda davalı hekimin herhangi bir kusuru bulunmadığı gibi iddia edilen zarar ve gerçekleştirilen tedavi arasında illiyet bağı da bulunmadığını, ilgili mevzuat ve tıbbi standarda uygun olarak gerçekleştirilen teşhis ve tedavi işlemlerinin, hukuka aykırı eylem niteliği de taşımadığını savunarak davanın öncelikle zaman aşımı nedeniyle olmadığı takdirde esastan reddine karar verilmesini istemiştir.
 
@@ -163,6 +181,8 @@ kaynaklanan özen borcuna aykırı davranışından dolayı sorumlu olduğu, dav
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107914500)
 
 Davacı vekili; müvekkilinin 1992 yılında beyin tümörü teşhisiyle ameliyat olduğunu ve bu ameliyat sonrası kullandığı ilaçların yan etkisiyle kalça kemiklerinde erime meydana geldiğini, ortopedi doktoru olarak görev yapan davalı ... tarafından 1995 yılında sağ kalçasından, 1996 yılında sol kalçasından iki adet ameliyat gerçekleştirildiğini, söz konusu operasyonlardan sonra 2015 yılında müvekkilin sağ kalçasında tekrar sorunlar ortaya çıktığını ve daha önce operasyonu yapan davalı ...'un diğer davalı Özel ... Hastanesinde göreve başladığını öğrenmesi üzerine Özel ...
 
@@ -180,6 +200,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/3954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138377500)
+
 Davacı vekili; müvekkilinin 12.07.2011 tarihinde Havza Devlet Hastanesinde yaptırdığı tetkikler neticesinde troid bezlerinin sağ ve sol lobunda birer adet nodül olduğunu öğrendiğini, Samsun Eğitim ve Araştırma Hastanesinde yapılan incelemelerde ise üç ay sonraya takip önerildiğini ve cerrahi müdahalenin gerekliliğinden bahsedildiğini, davacının bu rapor ve tetkiklerle davalı şirkete ait özel hastaneye başvurarak davalı doktora muayene olduğunu, doktorun basit bir operasyonla o bölgeyi temizleyeceğini beyan etmesi üzerine onun verdiği güvenle ameliyat olmayı kabul ettiğini, 05.02.2014 tarihinde “toksik olmayan guatr” tanısıyla ameliyatın gerçekleştirildiğini ve iki gün sonra taburcu edildiğini, ancak müvekkilinin ses kısıklığının aradan geçen zamana rağmen halen geçmediğini, konuşma zorluğu yaşamaya başladığını, konuşmaya çalıştıkça ağrı ve yorgunluğunun arttığını, bunun için ses terapisi aldığını ancak çözüm olmadığını, hekimin cerrahi müdahalenin komplikasyonlarını hastasına açıkça izah ederek bunu da onam formuna yazması ve hastaya bu operasyonla ilgili karar için düşünme süresi vermesi gerektiğini, ancak davalıların ameliyat öncesi müvekkilini yeterince aydınlatmadığı gibi
 alınan onam formlarının da yasal unsurları taşımadığını, bu sebeple davalıların kusurlu olduğunu, müvekkilinin vergi dairesinde memur olarak çalışmakta olup kazanma gücünde eksiklik meydana geldiğini, maddi ve manevi zarara uğradığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL maddi tazminat ile 100.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -193,6 +215,8 @@ vokal kord paralizisi ve ses kısıklığı hususunda gerekli aydınlatmayı iç
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107844200)
 
 Davacılar vekili;
 59 yaşında olan murislerine davalı hastanede kalp kapakçıkları ve aort ameliyatı yapılacağı söylendiği halde bilgileri dışında murislerinin sağ bacağından damar alınarak by pass ameliyatı yapıldığını, ameliyat esnasında yapılan yanlış müdahale neticesinde kalbinin sağ tarafının çalışmadığını, ameliyat sonrası steril ortamda özenle bakılması gerekirken 5 yataklı hijyensiz yoğun bakım odasına alındığını, damar alınan bacağın enfeksiyon kaptığını ve bu hususun müvekkillerinden saklandığını, enfeksiyon kapan bacağın önce diz altından sonra ise diz üstünden kesildiğini, ameliyattan önce yapılması gerekli olan doppler, tomografi, ultrasonografi, tahlil ve testlerin yapılmadığını, murislerinin aort damarında 4 kez kanama olması nedeniyle bilgileri dışında tekrar tekrar ameliyat edildiğini, hastane mikrobu kaptığı halde müvekkillerini bilgilendirmediklerini, davalıların aydınlatma ve onam alma yükümlülüklerini ihlal ettiklerini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL maddi tazminatın, davacı ... için 100.000 TL, davacı ... için 50.000,00 TL manevi tazminatın ölüm tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve
@@ -212,6 +236,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107802400)
+
 Davacı vekili; müvekkilinin 2011 yılında bisikletten düşmesi neticesinde göz retinasında oluşan sorunlar nedeniyle davalı hastanede, diğer davalı doktor tarafından retina dekolmanı teşhisiyle ameliyat edildiğini, ameliyattan sonra sol gözün görme yetisini kaybettiğini, davalı doktor tarafından ameliyattan önce yeterli bilgilendirmelerin yapılmadığını, davalıların kusurlu olduklarını beyan ederek; fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL maddi tazminat ile davacının yaşadığı manevi üzüntü nedeniyle 1.000.000,00 TL, bu durumdan etkilenen ailesinin menfaatine ise 500.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -227,6 +253,8 @@ Dosya içerisinde davacıda tespit edilen travmatik yırtıklı retina dekolman�
 İlk Derece Mahkemesi kararının HMK'nın 371 inci maddesi gereği davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/3777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120981500)
 
 İlk Derece Mahkemesince diş kaplama protez tedavisinden kaynaklanan tazminat istemine ilişkin davada; bilirkişi raporları çerçevesinde, davacının şikayet konusu olan protezleri, Yeditepe Üniversitesi Diş Hekimliği Fakültesi’nde yenilenerek ağız içi protetik durumu değişmiş olduğundan, davaya konu protezlerin ağız içi muayenesinin yapılamadığı, davacının ilk yaptırdığı protezinin değiştirilerek yeniden yapılması gibi davaya konu protezinin delillerinin ortadan kalkması sonucu ilk protezin tam bir değerlendirilmesi yapılamadığı, Adli Tıp Kurumu 7.
 

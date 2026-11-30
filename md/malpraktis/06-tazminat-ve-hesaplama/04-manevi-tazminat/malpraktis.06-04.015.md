@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 4. HD 2025/2334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181868800)
+
 Davacılar vekili 25/06/2019 tarihli dilekçesi ile; davalı ....'in, İzmir 22. Asliye Ceza Mahkemesinde devam eden 2018/116 E. sayılı dosyaya ... plaka sayılı araca ilişkin .... Sigorta A.Ş. tarafından tanzim edilmiş poliçe örneğini sunmuş olması nedeniyle ...Sigorta A.Ş.'ye karşı dava açılmış olup,... plaka sayılı aracın sigorta poliçesini tanzim eden sigorta şirketinde hataya düşüldüğünü belirterek, HMK'nun 124/3. maddesi uyarınca düzenlemiş bulundukları ekte sunulu dava dilekçesinin ...
 
 …
@@ -38,6 +40,8 @@ Davalılar araç sürücüsü ve araç işleteni vekilinin tüm istinaf nedenler
 
 ## İstanbul BAM 13. HD 2025/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186758400)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili ... ...'un diğer müvekkileri ... ... ile ... ...'un çocuğu olduğunu, Dr.... ve Dr. ...'in müvekkili ... ...'un gebeliğini takip eden doktorlar olduğunu, birden çok doktorun gebelik takibi yapmasının hiçbir doktoru müteselsil sorumluluktan kurtaramayacağını, davalı ...Sigorta Şirketi'nin doktorların ZMMS poliçesini düzenlediğinin Sigorta Bilgi ve Gözetim Merkezinde yapılan sorgulamadan anlaşıldığını ve teminat limiti dahilinde doktorlara yüklenen maddi, manevi zarardan doğan sorumluluğu sigorta şirketinin üstlendiğini, sorumluluğun geriye dönük 10 yıl olduğunu, müvekkili ... ...'un gebeliği boyunca davalının sigortalısı doktorlar tarafından takip edildiğini, doktorların genel olarak tıbbi kötü uygulamaları sonucu down sendromunun gebelikte teşhis edilemediğini, ve küçük ...'un down sendromlu doğduğunu, doktorların müvekkilini yeterince aydınlatmadığını, ileri testleri önermediklerini, CVS ve amniosentez yapmadıklarını, sakat bir çocuğun doğumuna sebep olduklarını, müvekkili olan anne ve babayı derin üzüntü ve acı çekmeye mahkum ettiklerini, doktorların kötü tıbbi uygulaması sonucu çocuğun down sendromlu olduğunun doğumdan sonra
 anlaşıldığını, kendilerini bağlayıcı ve sınırlayıcı olmamakla birlikte küçük ...'nun iş görememezlik oranının %43 olarak tespit edildiğini, davalının sigortalısı olan doktorların tam kusuruna dayanılmadığını, müteselsilen talepte bulunduklarını, Asliye Ticaret Mahkemesinin bu davaya bakmakta görevli olduğunu iddia ederek müvekkili ... ... için 15.000 TL. maddi tazminat, 20.000 TL.manevi tazminat, müvekkili ... ... için 10.000 TL.manevi tazminat ve ... ... için 10.000 TL.manevi tazminata hükmedilmesi ve toplam 55.000 TL.tazminatın dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +55,8 @@ Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi ge
 
 ## Konya BAM 3. HD 2025/2124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174648500)
+
 Davalı ........
 
 …
@@ -58,6 +64,8 @@ Davalı ........
 Bedensel zarar kavramına, "ruhi bütünlüğün ihlali, sinir bozukluğu veya hastalığı", "ruhi ve asabi sağlık bütünlüğü" gibi hallerin de girdiği kabul edildiğine göre; eğer bir kimsenin cismani zarara maruz kalması sonucunda, onun ana, baba, eşi, çocukları gibi çok yakınlarından birinin de aynı eylem nedeniyle hukuken korunan ruhi ve asabi sağlık bütünlüğü ağır bir şekilde haleldar olmuşsa onlar da manevi tazminat talep edebilirler. Çünkü bu durumda olanların zararları ile haksız eylem arasında uygun illiyet bağı vardır ve zararlarının niteliği itibariyle onların da ihlal edilen normun (TBK 56) koruma amacı içinde bulunduklarının ve hukuka aykırılık bağının gerçekleştiğinin kabulü gerekir. Başka bir anlatımla, böyle hallerde, yansıma yoluyla değil, doğrudan doğruya zarara maruz kalma söz konusudur. Nitekim aynı husus Yargıtay Hukuk Genel Kurulunun 28.03.2014 gün ve 2013/21-2219 Esas 2014/411 Karar sayılı kararında da açıkça ifade edilmiştir. (Yargıtay Hukuk Genel Kurulu 05.06.2015 Esas 2013/21-2215 Karar:2015/1487)
 
 ## İstanbul BAM 43. HD 2025/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187782800)
 
 Davalı vekili cevap dilekçesinde özetle; Hekim ...’in müvekkili şirkete S-...-0-0 nolu Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Mesuliyet Sigorta Poliçesi ile 04.11.2016-2017 tarihleri arasında sigortalı olduğunu, riziko tarihinin doğru saptanması gerektiğini, riziko tarihi olarak öncelikle hekim ...'e başvuru olup olmadığını, hakkında yapılan şikayet olup olmadığı ve haberinin olup olmadığının, araştırılması gerektiğini, tıbbın özel ve teknik bilgiyi gerektiren bir bilim dalı olduğunu, meydana gelen zarara hekimin sebebiyet verip vermediği, zarar ile uygulanan işlem arasında illiyet bağı olup olmadığının tespitinin önemli olduğunu, davanın hekime ihbar edilmesini talep ettiklerini, miktar açısından tazminat taleplerinin davacının maddi zararını ve sebebini somut delillerle kanıtlaması gerektiğini, manevi tazminat taleplerinin ise zenginleşmeye sebep olacak yükseklikte olduğunu, davanın reddini, sınırlı sorumluluk ilkesinin, gerçek zararın giderilmesinin kusur oranında sorumluluk ilkesinin gözetilerek kusur ve tazminat miktarının hesaplanmasını talep etmiştir.
 
@@ -67,6 +75,8 @@ Davalı vekili cevap dilekçesinde özetle; Hekim ...’in müvekkili şirkete S
 Manevi tazminata hükmedilebilmesi için aynı zamanda TBK'nın 58. maddesinde belirtilen şartlar dahilinde kişilik haklarına yönelik bir saldırının da mevcudiyeti gerekir. Manevi zarar, kişinin duygusal dengesini bozan, yaşama sevincini, yaşama keyfini azaltan, panik, korku, dehşet, yas, öfke, iğrenme, elem, küçük düşme, utanç duyma, moralsizlik, tedirginlik, ümitsizlik, yalnızlık hissi, aşağılık hissi, hayal kırıklığı gibi olumsuz duygular, sarsıntılar veya fiziksel acılar olarak tanımlanabilir (Sözleşmeye Aykırılıktan Doğan Manevi Tazminat, Arzu Genç Arıdemir, İstanbul 2008, s. 184 vd.).(Yargıtay 11. HD'nin 24/09/2019 Tarih, 2018/4239 E - 2019/5756 K sayıl ilamı)
 
 ## İstanbul BAM 43. HD 2025/1885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187955200)
 
 Davalı vekili cevap dilekçesinde özetle; işbu dosya kapsamında Kadın Doğum Uzmanı Doktor ..., dava konusu olay benzeri riskler bakımından müvekkil şirket tarafından tanzim edilen 07.01.2016 - 07.01.2017 vadeli 105279216 poliçe nolu Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile güvence altına alındığını, davalı hekimin hukuki sorumluluğunun tespiti için Adli Tıp Kurumu 3.
 
@@ -85,11 +95,15 @@ Güncel yargı kararlarında ve sayın çoğunluğun bu dosyadaki kararında old
 
 ## İstanbul BAM 43. HD 2025/1884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187813300)
+
 3095 sayılı yasanın 2/2 fıkrası " Türkiye Cumhuriyet Merkez Bankasının önceki yılın 31 Aralık günü kısa vadeli avanslar için uyguladığı faiz oranı, yukarıda açıklanan miktardan fazla ise, arada sözleşme olmasa bile ticari işlerde temerrüt faizi bu oran üzerinden istenebilir. " hükmü gereği ticari işlerde temerrüt halinde avans faizi talep edilmesi mümkündür. Sorumluluk sigortalarında davalı sigortacının sorumluluğu sigorta örtüsüne aldığı kişinin sorumluluğu ile sınırlıdır. Davalı sigortacının kendi temerrüdü ve dava açılmasına sebep olması gibi kendi şahsını ilgilendiren haller saklı kalmak şartıyla, davacı zarara sebep olan kişiden ne talep edebilecek ise sigortacıdan onu talep edebilir. Bu duruma zarara sebep olan olayda davacı zarara verenden hangi faiz türünü talep edebilecek ise sorumluluğu poliçe limiti ile üstlenen sigortacıdan da o faiz türünü talep edebilir. Somut olayda davalı sigortalısı doktorlar devlet hastanesinde çalışmakta olup ticari işletme faaliyeti kapsamında davacılarla bir sözlemesi bulunmamaktadır. Taraflar arasındaki ilişki ticari olmayıp vekalet akdine dayanan adi iştir.
 Bu durumda davanın sigortalı doktora açılması halinde yasal faize hükmedilmesi gerektiği anlaşılmakla sigortacı hakkında kurulan hükümde de yasal faize hükmedilmesi gerekirken avans faizine hükmedilmesi isabetli olmadığından bu yöne ilişkin istinaf istemi yerindedir. Anayasa Mahkemesinin 14 Mart 2025 günlü resmi gazetede yayınlanan 2024/29 E. 2024/226 K sayılı kararı ile 6100 sayılı HMK 326. Maddesinin 2. Fıkrasının manevi tazminat davaları yönünden iptal edilmiştir. Karar 14/12/2025 tarihinde yürürlüğe girmiştir. Bu durumda dairemiz karar tarihi itibarıyla reddedilen manevi tazminatlar yönünden davalı yararına vekalet ücretine hükmedilmediği gibi yargılama giderlerinin dağıtımında da dikkate alınmamıştır. HMK'nın 355.
 Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; küçük ...'in maddi ve manevi tazminat talebinin kabulüne karar verilmesi isabetli görülmemiş, anne ...'ın manevi tazminat talebinin kabulüne karar verilmesinde ise isabetsizlik görülmemiş ve bu nedenle davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından Dairemizce esas hakkında yeniden karar verilmek suretiyle davanın kısmen kabulüne dair aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## Konya BAM 3. HD 2025/1765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169529300)
 
 Davalı ...... Anonim Şirketi vekili cevap dilekçesinde özetle; mahkemenizce res’en göz önüne alınacak sebeplerle öncelikle dava şartı yokluğu nedeniyle davanın usulden reddini, Mahkeme aksi kanaatte ise öncelikle açıklanan nedenlerle Kusur raporu alınmak üzere dosyanın Adli Tıp Kurumu Trafik İhtisas Dairesi'ne gönderilmesini, maluliyet raporu alınmak üzere davacının Adli Tıp Kurumu 3.
 
@@ -103,6 +117,8 @@ Yukarıda belirtilen manevi tazminat kriterleri,davacının tespit edilen sosyal
 
 ## Sakarya BAM 3. HD 2025/1737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172891300)
+
 Davalı ...
 
 …
@@ -115,6 +131,8 @@ Toplumsal hayatın bir parçası olarak hakim, manevi tazminat talepleriyle ilgi
 
 ## İstanbul BAM 8. HD 2025/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176660000)
+
 ATM'nin 2020/84 E. Sayılı dosyasının KABULÜ ile,257.996,39-TL sürekli iş göremezlikten kaynaklı maddi tazminatın davalı ... yönünden kaza tarihi olan 11/02/2015 tarihinden itibaren, davalı sigorta şirketi yönünden 23/12/2015 tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine karar verilmiştir.Karara karşı davalı sigorta şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri;
 01/06/2015 tarihinde yürürlüğe giren ZMM Sigorta Poliçesi Genel Şartları uyarınca vekil edeni sigorta şirketinin geçici iş göremezlik zararından ve tedavi gideri zararlarından sorumlu tutulamayacağının karar yerinde gözetilmediği, ayrıca kusura ve maluliyete ilişkin tespitlerde de isabet bulunmadığı gibi davacının kaza nedeniyle elde ettiği gelir ve tazminatlar tespit edilerek belirlenecek tazminatlardan düşülmesi gerekirken bunun yapılmamış olmasının da hatalı bulunduğu ve davacının, kaza anında emniyet kemerinin takılı olup olmadığı belirsiz olduğundan, müterafik kusurlu sayılarak müterafik kusur indirimi yapılması gerekirken, bunun yapılmamış olmasının da isabetsiz olduğuna yöneliktir.Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.1-Haksız fiil sonucu çalışma gücünün kaybedildiği, bedensel bütünlüğün bozulduğu ve maluliyet oluştuğu iddiasıyla maddi ve manevi tazminat talep edilmesi durumunda; zararın kapsamının belirlenmesi açısından malûliyetin varlığı ve oranı ile davacının iyileşme süresinin ne olduğunun belirlenmesi esaslı unsur olup, bu yöndeki belirlemelerin ise;
 
@@ -126,6 +144,8 @@ Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anab
 1/Davalı sigorta şirketi vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 16. Asliye Ticaret Mahkemesi'nin 17/11/2021 tarih ve 2017/582 Esas - 2021/801 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2025/1610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200625400)
 
 Davalı ...
 
@@ -144,6 +164,8 @@ Meydana gelen kazada davacının kazanın oluşumunda herhangi bir kusurunun bul
 
 ## İstanbul BAM 12. HD 2025/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179029800)
+
 Bu durumda uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkiler, komplikasyonlar ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskler konusunda bilgilendirmenin, davalıların sigortalıları hekimler tarafından davacı annenin sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapıldığının, davacı anneyi bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğinin geçerli delillerle ispatlanamadığı, davalıların sigortalısı bulunan hekimlerin aydınlatma yükümlülüğünü yerine getirmediği anlaşılmaktadır. Bu itibarla teşhis ve tedavi hizmetini üstlenen sigortalı hekim, davacı çocuğun down sendromlu olarak doğmasından dolayı değil, bu kapsamda aydınlatma yükümlülüğünü yerine getirmeyerek vekalet sözleşmesinden kaynaklanan özen borcuna aykırı davranışından dolayı sorumludur.
 Bu nedenle hekimin sigortacısı olan davalı ... şirketinin poliçe kapsamında meydana geldiği anlaşılan zarardan sorumlu tutulması gerekirken, mahkemece yazılı gerekçeyle davanın reddine karar verilmesi isabetsizdir.20/07/2010 yürürlük tarihli Tıbbi Kötü Uygulamaya İlişkin ZMMS Sigortası Genel Şartlarında; serbest ya da kamu veya özel sağlık kurum ve kuruluşlarında çalışan tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanların poliçe kapsamındaki mesleki faaliyeti ifa ederken mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak sözleşme süresi içinde kendisine yapılan tazminat taleplerine, bu taleple bağlantılı yargılama giderleri ile hükmolunacak faize ve sigortalı aleyhine ileri sürülen tazminat talebine ilişkin makul giderlere karşı poliçede belirlenen limitler dahilinde teminat sağlayacağı düzenlenmiş olup, poliçe kapsamında teminat altına alınan tazminat türleri bakımından herhangi bir ayrım yapılmamıştır. Uyuşmazlık konusu sigorta poliçesinde de aynı hüküm yer almaktadır. Poliçede sigorta teminatı olay başına 800.000-TL ile sınırlıdır.
 
@@ -155,6 +177,8 @@ Davacı ...'un down sendromlu olarak doğduğu ve maluliyet oranının %100 oldu
 Davacılar vekilinin istinaf başvurusunun kabulüne; İstanbul 4. Asliye Ticaret Mahkemesi'nin 2020/419 Esas - 2023/140 Karar sayılı 21/02/2023 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davacıların maddi ve manevi tazminat davasının reddine" İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 615 …
 
 ## İstanbul BAM 13. HD 2025/1424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169523800)
 
 Hasta Hakları Yönetmeliği'nin 15. maddesinde hekimin hastasını aydınlatma yükümlülüğü altında olduğu dolaylı da olsa belirtilmiş bulunmaktadır. (Yargıtay Hukuk Genel Kurulu; 2020/11-592 Esas, 2022/356 Karar, 22.03.2022 T.)Down sendorumu, bir kromozom anomalisi olup, Mahkemece alınan bilirkişi heyet raporunda açıklandığı üzere, bu konuda tanı konulabilmesi için fetusa ait hücre elde edilerek, bu hücreler üzerinde kromozom analizi yapılması gerekmektedir. Bunun için Ülkemizde amniyosentez ve koryonvillus biyopsisi olmak üzere iki yöntem uygulanmaktadır. Son yöntem olan hücre dışı DNA analizi ise yüksek maliyetli olduğundan henüz sıklıkla uygulanan ve masrafları SGK tarafından karşılanan bir yöntem değildir. Sayılan bu yöntemler down sendromunun tanısı için uygulanmakta olup, bu yöntemlere başvurulabilmesi için gebelikte down sendromu riskinin bulunması gerekir. Bunun için gebeliğin ilk haftalarından itibaren ikili-üçlü ve dörtlü tarama testleri yapılmakta ve down sendromu riskinin bulunması halinde kesin tanı için girişimde bulunulmaktadır. Somut olayda; davacı anne, dava dışı hekime ilk kez gebeliğinin 23. haftasında muayene olmuştur.
 Bundan önce kendisini muayene eden hekim tarafından down sendromu riski tespit edilmediği gibi, gebeliğin daha önceki haftalarında uygulanması öngörülen ikili-üçlü ve dörtlü tarama testleri de yapılmamıştır. Dava dışı hekimin, davacı anneyi muayene ettiği hafta ve bu haftadan önce down sendromu riskini tespit eden bir tetkik yapılmamış olması nazara alındığında, davacıları, ikili/üçlü ve dörtlü tarama testleri ve yine herhangi bir şekilde down sendromu riski tespit edilmemişken, anne için çeşitli riskler barındıran veya yüksek maliyetli olan tanı testlerinin yapılması gerektiği konusunda bilgilendirme/aydınlatma yükümlülüğü altında olduğu ve bu yükümlülüğünü ihlal ettiğinin kabulü mümkün değildir.

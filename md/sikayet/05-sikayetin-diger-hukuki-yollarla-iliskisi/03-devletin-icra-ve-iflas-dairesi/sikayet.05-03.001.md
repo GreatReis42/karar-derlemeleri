@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897789700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 30.03.2014 tarihinde yapılan mahalli idareler seçimlerinde ... ili, ... ilçesi belediye başkanlığına aday olduğunu, ilçe seçim kurulunca adaylığı kabul edilerek seçimlere katıldığını, en çok oyu alarak belediye başkanı seçildiğini, ancak ... İlçe Seçim Kurulunun 03.04.2014 tarihli ve 2014/22 sayılı kararı ile sabıka kaydındaki bilgilere göre seçilme yeterliliğine sahip olmadığı gerekçesiyle seçimlerin iptaline karar verildiğini, bu karara karşı yapılan itirazın ...
 
 …
@@ -37,6 +39,8 @@ Dolayısıyla somut olayda Yargıtay 4. Hukuk Dairesi tarafından davacının ta
 
 ## Yargıtay HGK 2022/469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790229400)
+
 Davacılar vekili dava dilekçesinde; İstanbul ili Sarıyer ilçesi İstinye Mahallesi 1061 ada 71 parselde kayıtlı 14 ve 15 nolu bağımsız bölümlerin 1/2'şer hissesinde müvekkillerinin malik olduğunu, 14 nolu bağımsız bölümün 1972 tarihli, 15 nolu bağımsız bölümün ise 1986 tarihli projeye uygun olarak tapuya tescil edildiği ve arsa payı alındığını, binanın projesinin ve rölöve projesinin tasdiklendiğini, 15 nolu bağımsız bölümün ruhsatının verildiğini, yapı kullanım iskan belgesinin olduğunu, 14 nolu çekme katın tam kata dönüştürülerek 14 ve 15 nolu bağımsız bölümler olarak tapuya tescil edildiğini, Sarıyer Sulh Hukuk Mahkemesinin 10.10.2003 tarihli ve 2002/36 E.
 
 …
@@ -53,6 +57,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile Yargıtay 5. Hukuk Dairesi
 
 ## Yargıtay 3. HD 2025/5926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204925300)
+
 Davacı vekili; müvekkilinin Ankara 15. İcra Müdürlüğünün 2007/9040 Esas sayılı dosyasıyla icra takibi başlattığı dava dışı borçlu şirketin Ankara 2. Asliye Ticaret Mahkemesinin 2009/415 Esas sayılı dosyası ile menfi tespit davası açtığını, talep üzerine Mahkemece 01.07.2009 tarihinde takibe konu alacağın tamamının borçlu-davacı tarafından icra veznesine yatırılması halinde 555.111,96 TL'nin alacaklıya ödenmemesi hususunda dava sonuna kadar ihtiyati tedbir kararı verildiğini, borçlu şirketin 21.08.2009 tarihli dilekçesiyle icra dosyasına .....bankası ......
 
 …
@@ -68,6 +74,8 @@ Davalı vekili; davacının zararını dava dışı şirketten istemesi gerekti�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2023/10105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994834800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -89,6 +97,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 4. HD 2020/1070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581236400)
+
 Davalı, dava konusu olayda icra müdürünün kusuru bulunmadığını belirterek davanın reddi gerektiğini savunmuştur.
 
 İlk derece mahkemesince, ... 2.
@@ -102,6 +112,8 @@ Davalı, dava konusu olayda icra müdürünün kusuru bulunmadığını belirter
 SONUÇ :Yukarıda açıklanan nedenlerle, temyiz olunan Bölge Adliye Mahkemesi kararının HMK 373/1. maddesi gereğince KALDIRILMASINA ve ilk derece mahkemesi kararının HMK 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2019/2450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501705800)
 
 Davalı vekili; davanın zamanaşımı nedeniyle ve oluşan zararda icra memurunun bir kusuru bulunmadığından esastan da davanın reddi gerektiğini savunmuştur.
 

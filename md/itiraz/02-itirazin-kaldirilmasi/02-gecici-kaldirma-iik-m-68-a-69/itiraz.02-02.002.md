@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2015/5309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131557300)
+
 Davacı yüklenici vekili, müvekkili şirketin işverenin İller Bankası olan Yeşilhisar atıksu arıtma tesisi işini üstlendiğini, taahhüdünde bulunan işin beton temininin davalılardan M.. Y.. tarafından yapıldığını, ancak M..
 
 …
@@ -39,6 +41,8 @@ SONUÇ, Yukarıda açıklanan nedenlerle davacı vekili tarafından temyiz oluna
 
 ## Yargıtay 12. HD 2014/16949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85626700)
+
 İİK'nun 68/a maddesi gereğince itirazın kaldırılmasına karar verilmesi gerekirken itirazın iptaline karar verilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesine göre kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Ergani İcra Hukuk Mahkemesi'nin 25.03.2014 tarih ve 2013/27 E.-2014/17 K. sayılı kararının hüküm bölümünün ikinci bendinde yer alan “iptaline" ibaresinin silinmesine …
@@ -54,6 +58,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Ergani İcra Huku
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2013/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/250938100)
 
 Davacı vekili, müvekkiline ait elektrik direğine davalının işleteni olduğu aracın çarpması sonucu hasarlanması nedeni ile ....169,53.-TL tutarında yapılan takibe itizarın iptalini ve % 40 ... inkar tazminatının tahsilini talep etmiştir.
 
@@ -71,11 +77,15 @@ Açıklanan nedenlerle yerel mahkeme kararının onanması gerekirken bozulması
 
 ## Yargıtay 12. HD 2012/38990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60276500)
+
 Somut olayda lehdar olan alacaklı, keşideci borçluyu takip ettiğinden imzanın ona ait olup olmadığını bilebilecek durumdadır. Ancak yukarıda özetlenen açık yasa hükmünde mahkemece İİK.68/a maddesi 4. fıkrasına göre yapılacak bir imza incelemesi neticesinde tarafların tazminatla sorumlu tutulacakları düzenlendiğinden ve mahkemece herhangi bir imza incelemesi yapılmaksızın C. Başsavcılığınca alınan rapordaki maddi olgulara dayanılarak sonuca gidildiği anlaşıldığından alacaklının tazminat ve para cezası ile sorumlu tutulması isabetsiz ve hükmün bu nedenle bozulması gerekmekte ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Kdz. Ereğli 1. İcra Mahkemesinin 05.04.2012 tarih, 2009/504 E. 2012/188 K. sayılı kararının hüküm bölümünün %20 tazminata ve %10 para cezasına ilişkin 3. ve 4. paragraflarının silinerek karar metninden çıkarılmasına, kararın düzeltilen bu şekliyle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2012/6886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807978100)
 
 Davacı vekili, müvekkili hakkında icra takibine konan senetteki imzanın sahte olduğunu, DİM barajının kamulaştırılması sırasında köylülerden, onlara yardımcı olmak amacıyla ... tarafından çok sayıda belge alınıp, dolandırıcılık yapıldığını, ...’in Ağır Ceza Mahkemesinde yargılandığını, takip alacaklısının da ...’in akrabası olduğunu belirterek müvekkilinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -89,11 +99,15 @@ SONUÇ:Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/8861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058519100)
+
 Davada dayanılan ve hükme esas alınan 1.4.2004 başlangıç tarihli ve bir yıl süreli kira sözleşmesine davalı karşı koyarak imza inkarında bulunmuştur. Davacının, bu sözleşmeye dayanarak tahliye istekli olarak başlatmış olduğu icra takibi üzerine icra mahkemesince düzenlenen ödeme emri yasal içerikli olup, itiraz ve ödeme süresi açıkça belirtilmiştir. Bu şekilde takip yapılmasında ve dava açılmasında bir usulsüzlük yoktur. Ancak takip dayanağı kira sözleşmesindeki imza davalı tarafından inkar edildiğine göre mahkemece yapılacak iş, İİK 68/a maddesine göre, davalının tatbikata medar imzaları üzerinde yoksa huzurda imza örnekleri alınarak uzman bilirkişi aracılığıyla bilirkişi incelemesi yaptırılıp sonucuna göre hüküm kurulması gerekirken yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/21356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66369000)
 
 Borçlunun sunduğu, altında alacaklının imzası olan 11.06.2008 tarihli belgede, borçlusu keşideci şirket olan senet tutarları belirtilerek takip konusu senetlerden 25.03.2007 vadeli 2.000,00 TL miktarlı senet haricindeki bonoların vade ve miktarlarının yazılı olduğu, alacaklı tarafından bu senetlerin miktarlarının tarafına ödendiğinin belirtildiği, belgenin senetlerin merkez bankasındaki protesto bildirim kaydının kaldırılmasını isteyen dilekçe olduğu görülmüştür. Söz konusu belge ile takip konusu senetlerdeki tarih ve miktarlarla keşideci ve lehtar isimlerinin birebir örtüştüğü görülmektedir. Ayrıca belgede senetlerin protesto kaydının kaldırılması istenmiş olup, takip dosyasında senetlerin protesto edildiğine ilişkin ödememe protestolarının mevcut bulunduğunun da göz ardı edilmemesi gerekir. Bu durumda alacaklının imzasını taşıyan bir ödeme belgesi ile ilgili olarak yapılacak işlem, İİK'nın 169/a-3. maddesinde düzenlenmiştir.
 Buna göre, mahkemece İİK'nın 68/a maddesindeki usule göre alacaklıya meşruhatlı davetiye çıkarılmalı, duruşmaya gelmediği takdirde icra takibinin geçici olarak durdurulmasına karar verileceği davetiyeye yazılmalı, duruşmaya gelmesi ve imzasını inkar etmesi halinde ise, yöntemince örnek imzalar alınarak sonuca gidilmesi gerekirken eksik inceleme ile yazılı şekilde istemin reddi isabetsizdir. Kaldı ki, mahkemece alacaklıya tebligat yapılmışsa da, meşruhatlı davetiyenin anılan maddedeki unsurları içermediği de anlaşılmaktadır.
@@ -102,11 +116,15 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2009/5820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68597100)
+
 Borçlunun icra mahkemesine başvurusu ödeme emrinin usulsüz tebliğ edilmesi, takibe konu senetlerden birindeki imzanın kendisine ait olmadığı ve ödeme emirlerinden birinde 400.000 YTL diğerinde 200.000 YTL üzerinden sorumlu tutulduğu yönündedir. İİK.nun 170/3. maddesine göre icra hakimi İİK. 68/a-3. maddesine göre yapacağı inceleme sonucunda inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. Aksi halde imzanın borçluya ait olmadığı sonucuna ancak yaptıracağı bilirkişi incelemesi ile ulaşabilir. İmzaya itirazının çözümü HUMK.nun 275 ve devamı maddeleri gereğince özel ve teknik bilgiyi gerektirmekte olup, bilirkişi incelemesi yaptırılmaksızın eksik inceleme ile imzanın borçluya ait olmadığı biçiminde sonuca gidilmesi doğru olmadığı gibi borçlunun borçtan sorumlu olduğu miktara ilişkin itirazla ilgili olarak olumlu olumsuz bir karar verilmemesi de isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/22006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70816200)
 
 İİK.nun 170/3. maddesi gereğince icra mahkemesi İİK. 68/a-4 maddesine göre yapacağı inceleme sonucunda inkar edilen imzanın (borçluya ait olmadığına) kanaat getirirse itirazın kabulüne karar verir. Somut olayda bilirkişi raporunda yer alan belirsizliğin karar gerekçesinde yazılı olanın aksine borçlu lehine yorumlanması zorunludur. Zira, takibe başlayan ve icra dosyasına sunduğu bonodaki imzanın borçluya ait olduğunu iddia eden, alacaklı olup, bu iddianın ispat külfeti de adı geçene ait bulunmaktadır. O halde, yukarıda açıklanan raporların içeriğine göre iddiasını ispat edemeyen alacaklı olup imzaya itirazın kabulü yerine reddi isabetsizdir.
 
@@ -116,11 +134,15 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2007/11835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72578800)
+
 Borçlunun senetteki imzanın kendisine ait olmadığı yönündeki itirazı sonucu mahkeme tarafından duruşmada takibe konu bonodaki imza ile borçlunun huzurda alınan imzaları ve vekaletnamedeki imzası karşılaştırarak itirazın kabulüne karar vermiş ise de; Somut olayda gözlendiği gibi icra hakimi İİK. 68/a maddesi 3. fıkra nedeniyle yapacağı inceleme ile ancak imzanın borçluya ait olduğuna karar verebilir. İmzaya itirazın çözümünün HUMK’un 275.ve devamı maddeleri gereğince özel ve teknik bilgiyi gerektirmekte olup, bilirkişi incelemesi yaptırılmaksızın eksik inceleme ile imzanın borçluya ait olmadığı biçiminde sonuca gidilmesi isabetsizdir.
 
 SONUÇ:Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkemenin kararının yukarıdaki nedenlerle İİK366 ve HUMK’nun 428.maddeleri gereğince (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/6701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72849900)
 
 Sair temyiz itirazları yerinde değil ise de; İİK 68/a son maddesine göre, alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
 
@@ -130,11 +152,15 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile, Ankara 1
 
 ## Yargıtay 12. HD 2007/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72431200)
+
 Sair temyiz itirazları yerinde değil ise de; İİK'nin 4949 sayılı kanununda değişik 170/3 maddesi hükmü aynen icra mahkemesi, İİK 68/a maddesinin 4. fıkrasına göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulune karar verir.İtirazın kabulu kararı ile takip durur hükmünü içermektedir. Yasal bu düzenlemeye rağmen mahkemece imzaya itirazı kabul edilen borçlu yönünden takibin durdurulması yerine iptaline karar verilmesi isabetsiz olup kararın bu nedenle bozulması gerekirsede bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması gerekmiştir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile İzmir 4.İcra Mahkemesinin 24.08.2006 tarih 2006/133 E 2006/536 K, sayılı kararının 1 nolu bendinde yazılı icra takibinin davacı yönünden iptali kelimelerinin silinerek yerine icra takibinin davacı yönünden durdurulmasına kelimelerinin yazılmasına mahkeme kararının düzeltilen bu şekliyle İİK.366. ve HUMK.438. maddeleri uyarınca ( ONANMASINA )
 
 ## Yargıtay 12. HD 2006/13823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842685100)
 
 Borçluya icra dairesinin yetki çevresi içerisinde ödeme emri tebliğ edilmişse icra mahkemesindeki ilk duruşmada bizzat hazır bulunmaya mecburdur. (İİK.68/a-2).Borçlu vekil aracılığı ile itiraz etmiş olsa bile, ilk duruşma davetiyesinin borçlunun kendisine de tebliğ edilmesi zorunludur.
 
@@ -180,6 +206,8 @@ Burada yeri gelmişken ihtiyari takip arkadaşlığına değinmekte fayda vardı
 
 ## İstanbul BAM 16. HD 2026/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203682900)
+
 İstanbul 8. İcra Hukuk Mahkemesinin 2019/629 Esas sayılı dosyası incelendiğinde; davacı ... tarafından davalı ... aleyhine İstanbul 30. İcra Müdürlüğünün ... Esas sayılı dosyasının durdurulması talepli dava açıldığı, 13/02/2020 tarihli, 2019/629 Esas, 2020/123 Karar sayılı gerekçeli karar ile İİK 69/a uyarınca ilgili belgeler sunulmadığından davanın reddine karar verildiği görülmüştür.
 
 …
@@ -187,6 +215,8 @@ Burada yeri gelmişken ihtiyari takip arkadaşlığına değinmekte fayda vardı
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalının yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/1609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085596200)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ile aralarında süre gelen bir ticaret bulunduğunu, bu ticaret kapsamında davacının daha önceden keşide etmiş olduğu Kocaeli İcra Dairesi'nin 2019/99419- 2019/99421-2019/107457 E sayılı dosyaları ile icra takibi yaptıklarını, davacının taksitlendirme talebinde bulunduğunu, tarafların mutabık kalarak borç sonlandırma sözleşmesi imzaladıklarını, davacı tarafın bu sözleşmeye göre 04.10.2019 tarihinde 10.000,00-TL, 28.10.2019 tarihinde 10.000,00-TL olmak üzere toplamda 20.000,00-TL ödeme yaptığını, borcun 225.000,00-TL olduğu konusunda ve sözleşmede belirtilen vadelerde ödeneceği husususnda mutabık kalındığını, davacının sözleşmede yazılı vadelere ilişkin olarak senetler keşide ederek verdiğini, sözleşmenin 5. maddesi uyarınca da dava konusu 225.000,00-TL bedelli çeki verdiğini, çekin vade tarihinde karşılıksız olduğunun öğrenildiğini, davacının Kocaeli 3.
 
@@ -213,6 +243,8 @@ Eldeki dava alacak davası olmayıp itirazın iptali davası niteliğindedir. Ya
 
 ## Ankara BAM 22. HD 2023/1740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982253200)
+
 Mahkemece; HMK 211/1-a maddesi gereğince davacılara ait imza örnekleri alınmış olup, dava konusu bonodaki imzaların ile karşılaştırıldığı, borçlular ... ve ...'nın sol el imzalarının bonodaki imzalarlar ile uyumluluk gösterdikleri mahkemece tespit edildiği, bu haliyle davacıların bonodaki imzalardan sorumlu oldukları, dosya bilirkişi incelemesine gönderilmiş ise de, bilirkişi tarafından davacıların sadece sağ el ile imzaları mukayese edildiğinden hatalı inceleme yapıldığı bu nedenle bilirkişi raporlarına itibar edilmediği gerekçesiyle davanın reddine karar verilmiş, hükme karşı davacılar vekilince istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -225,21 +257,29 @@ Kambiyo senetlerine dayalı olarak başlatılan takiplerde imzaya itiraz konusun
 
 ## İstanbul BAM 19. HD 2021/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656590500)
+
 İSTANBUL 13. ASLİYE TİCARET MAHKEMESİnin 15/01/2021 tarihli, 2018/22 Esas 2021/64 Karar sayılı dosyasında verilen karar istinaf incelemesi için dairemize tevzi edilmekle dairemiz yukarıda belirtilen esas sırasına kaydı yapıldı.Dava ticari dava mahiyetindeki itirazın iptali davasıdır. Dairemizin görevi "6098 sayılı TBK 2. kısmında yer alan ve diğer dairelerin görevine girmeyen sözleşmeler ile özel kanunlara göre yapılıp diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar sonucu verilen hüküm ve kararlar " dır. İstanbul Bölge Adliye Mahkemesi 16 ve 44 Hukuk Dairesisinin görevi ise "Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; a) İİK'nın 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar, b) İİK'nın 69. maddesinden kaynaklanan borçtan kurtulma davaları sonunda verilen hüküm ve kararlar, c) İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlar"dır.
 Dolayısıyla istinaf konusu yapılan ilk derece mahkemesi kararının incelenmesinde Dairemiz görevli değildir.Açıklanan nedenlerle, Dairemizin iş bölümü yönünden görevsizliğine, dosyanın görevli ve iş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 16 ve 44 Hukuk Dairesi'ne gönderilmesine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 8. HD 2021/588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640262900)
 
 GEREĞİ DÜŞÜNÜLDÜ:İş bölümü sorunu, öncelikle irdelenmelidir. ( HMK m.352). Taraflar arasındaki davanın ilk derece mahkemesi tarafından yapılan yargılaması sonunda verilen karara karşı istinaf başvurusunda bulunulmuştur. İş bölümü öncelikle incelenmelidir. (HMKm. 352) Dava, icra takibine dayanak ... A.Ş. Samsun Organize Sanayi Bölgesi Şubesi'ne ait ... seri nolu 63.500,00-TL tutarlı, 20.01.2016 keşide tarihli çekteki kaşe ve imzanın sahte olduğu iddiasıyla bu çekten dolayı borçlu olmadığının tespiti isteğine ilişkindir.
 Bu haliyle uyuşmazlığın İİK 72. maddesine dayalı; menfi tespit davası nitelinde bulunduğu anlaşıldığından, istinaf incelemesi görevi dairemizde olmayıp, dosyanın geliş tarihinde geçerli bulunan İ.BAM İş Bölümü Kararının 16, 44 HD.' ne ait (2-Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; a) İİK'nın 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar, b) İİK'nın 69. maddesinden kaynaklanan borçtan kurtulma davaları sonunda verilen hüküm ve kararlar, c) İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlar,) uyarınca 16, 44 HD.' nin görevli bulunduğu anlaşıldığından, istinaf incelemesi için dosyanın aidiyet kararı verilerek anılan dairelere gönderilmesine karar verilmesi gerektiği, Açıklanan nedenlerle, dosyanın görevli daireye gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 19. HD 2019/2661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553743100)
+
 Dosya incelendi. İstanbul 7. Asliye Ticaret Mahkemesi 2018/436 Esas, 2019/478 Karar sayılı dosyasında davanın görev yönünden reddine dair verilen karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur.İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 2019/2054 Esas, 2019/1411 Karar sayılı dosyasında, bonoya dayalı menfi tespit istemine ilişkin davada İİK.'nun 72. Maddesi kapsamında ticari dava niteliğinde olduğundan bahisle istinaf inceleme görevinin, Başkanlar Kurulu kararı uyarınca İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine ait olduğundan görevsizliğe " şeklinde karar vererek dosyanın İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi'ne gönderilmesine karar verilmiştir.İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesinin 2019/2717 Esas, 2019/2625 Karar sayılı dosyasında, uyuşmazlık konusu olan bononun borç ilişki nedeniyle verildiğinden bahisle istinaf inceleme görevinin, Başkanlar Kurulu kararı uyarınca İstanbul Bölge Adliye Mahkemesi 18. ve 19. Hukuk Dairelerine ait olduğundan görevsizliğe " şeklinde karar vererek dosyanın Dairemize gönderildiği görülmüştür.
 Dairemizce yapılan inceleme sonucunda; dava, kambiyo senedine dayalı yapılan takip sebebiyle borçlu olmadığının tespitine yönelik İİK.'nun 72. Maddesine dayalı olarak açılan menfi tespit davasıdır. Türk Ticaret Kanunun 4. maddesi ve 5/2. maddesi ile özel yasalarda hangi davaların ticari dava olduğu açıkça yazılmıştır. Mutlak ticari davalarda tarafların tacir olup olmadığına bakılmaksızın ticari nitelikte olduğunu kabul edilen davalardır. Nispi ticari davalar ise her iki taraf için ticari sayılan konulardan doğan davalardır. Nispi ticari davadan söz edebilmek için iki koşulun bir arada olması gerekir. Birinci koşul her iki tarafın da tacir olması, ikinci koşul ise dava konusu uyuşmazlığın tarafların ticari işletmesi ile ilgili olmasıdır. İstinafa konu davanın kambiyo senedine dayalı yapılan takip sebebiyle borçlu olmadığının tespiti istemiyle açıldığı sabittir. Dolayısıyla mutlak ticari dava söz konusudur. Bu husus İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesinin vermiş olduğu görevsizlik kararıyla da tespit edilmiştir.
 İstanbul Bölge Adliye Mahkemesi Başkanlar Kurulu'nun iş bölümüne dair düzenlemesi uyarınca " Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere;a) İİK'nın 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar,b) İİK'nın 69. maddesinden kaynaklanan borçtan kurtulma davaları sonunda verilen hüküm ve kararlar,c) İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlar," ın istinaf incelemesinin dairemizin görevi dışında kaldığı kanaatiyle, dosyanın görevli İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesine gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2019/1992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539369900)
 
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul 13. Asliye Ticaret Mahkemesinin 2018/43 Esas, 2019/593 Karar ve 27/06/2019 tarihli kararına karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir.Taraflar arasında, halı, mobilya ve tekstil ürünlerinin satımı konusunda, cari hesaptan kaynaklı alacak ve bu ilişki çerçevesinde verilen çek ve senet ile kefaletten kaynaklı uyuşmazlık bulunmaktadır.
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, ceza ve hukuk dairelerinin numaraları ile aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin sayılı kararı gereğince, Deniz Hukuku, Kooperatifler Hukuku, Taşıma Hukuku ve Sigorta Hukuku uygulamasından ve istisna sözleşmelerinden doğan davalar hariç olmak üzere; a) İİK'nın 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar, b) İİK'nın 69. maddesinden kaynaklanan borçtan kurtulma davaları sonunda verilen hüküm ve kararlar, c) İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararlara ilişkin istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 16.Hukuk Dairesine verilmiştir.

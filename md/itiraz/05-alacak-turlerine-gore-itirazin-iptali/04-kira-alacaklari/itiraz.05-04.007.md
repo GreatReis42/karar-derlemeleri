@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2015/8032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131145200)
+
 Dava, davacının kira alacağının tahsili ve kiralananın tahliyesi amacıyla başlattığı ilâmsız icra takibine davalının yaptığı itirazın iptali istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ Buna göre, kira sözleşmesi hükümleri uyarınca çözümlenecek olan uyuşma
 
 ## Yargıtay 6. HD 2015/7551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127537600)
+
 Dava, kira bedelinin tahsili için icra takibine yapılan itirazın iptali ve temerrüt nedeniyle kiralananın tahliyesine ilişkindir.
 
 …
@@ -43,6 +47,8 @@ Bu nedenle takip tarihine göre Ağustos 2014 ayı kirası muaccel (istenebilir)
 SONUÇ:Hükmün yukarda 1 nolu bentte yazılı nedenle tahliyeye ilişkin kısmın ONANMASINA …
 
 ## Yargıtay 6. HD 2015/7532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127864800)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
@@ -57,6 +63,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 610
 
 ## Yargıtay 6. HD 2015/6457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137467700)
+
 Dava, kira alacağının tahsili için başlatılan takibe vaki itirazın kaldırılması ve tahliye istemine ilişkindir.
 
 …
@@ -70,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 6. HD 2015/5168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149487100)
+
 Takibe dayanak yapılan ve hükme esas alınan 01.04.2011 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira bedelinin 600,00 TL olduğu.her ayın onunda ödeneceği ve yıllık kira artışının Tüfe/Üfe oranının altında kalmamak üzere %10 oranında olacağı düzenlenmiştir.Davacı vekili tahliye talepli olarak 21.02.2013 tarihinde başlattığı icra takibi ile 2012 Nisan -Eylül ayları arası aylık 650 TL'den 3.900 TL kira alacağı ile 617.82 TL su bedeli ve 613.19 TL elektrik bedelinin tahsilini talep etmiştir. Ödeme emrinin tebliği üzerine davalı borçlular süresinde yaptıkları itirazlarında alacaklıya herhangi bir borçlarının olmadığını belirtmişlerdir. Davacı vekili dava dilekçesinde davalının önceki ödemelerini de sürekli geciktirerek kısım kısım ve düzensiz yaptığını belirterek takip konusu dönemlere isabet eden ödenmeyen aylar kiralarının tahsili için takip başlatıldığını yasal süresinde ödemede bulunmadıkları gibi haksız olarak takibe itiraz ettiklerini belirterek itirazın iptaline takibin devamına ve %20 icra inkar tazminatına hükmedilmesini istemiştir.
 Davalılar vekili ise talep konusu yapılan alacağın 30.03.2012 tarihinden sonraki döneme ait olması sebebiyle müşterek borçlu müteselsil kefil H.. P..'in sorumlu olmadığını, yapılan ödemelerin tamamı mahsup edilmeksizin alacak talebinde bulunulduğunu, su ve elektrik bedeli olarak istenilen dönemlerin tahliyeden sonraki aylara ilişkin olduğunu belirterek davanın reddini ve %20 kötü niyet tazminatına hükmedilmesi gerektiğini savunmuştur.
 
@@ -80,6 +90,8 @@ SONUÇ:Yukarıda açıklanan (2) ve (3) no.lu nedenlerle davacı ve davalılarda
 …
 
 ## Yargıtay 6. HD 2015/5089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145452600)
 
 Dava, kira bedeli ve KDV'nin tahsili için icra takibine yapılan itirazın iptaline ilişkindir.
 
@@ -95,6 +107,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2015/2546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149870700)
+
 Dava, kira bedelinin tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -109,6 +123,8 @@ SONUÇ:Yukarıda 2 ve 3 nolu bentlerde açıklanan nedenlerle temyiz itirazları
 
 ## Yargıtay 17. HD 2014/18595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/374022100)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -116,6 +132,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Somut olayda, davacı davalı aleyhine kira alacağı ile muhtelif nedenlerden kaynaklandığını (elektirk bedeli, elden borç vs.) iddia ettiği borçları yönünden başlattığı takibe davalının haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir. Sulh Hukuk Mahkemesi kira alacağına ilişkin davayı tefrik ederek geri kalan talepler bakımından görevsizlik kararı vermiş olup, eldeki dava kira alacağı dışındaki alacakların tahsili istemine ilişkindir. Bu şekilde malvarlığına ilişkin olan ve kira ilişkisinden kaynaklanmadığı anlaşılan uyuşmazlığın, dava tarihi itibariyle yürürlükte olan 6100 Sayılı HMK'nin 2. maddesi gereğince davanın ... 4. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2014/17102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372784800)
 
 Dava, itirazın kaldırılması ve taşınmazın tahliyesi istemine ilişkindir.
 
@@ -127,6 +145,8 @@ Dava, itirazın kaldırılması ve taşınmazın tahliyesi istemine ilişkindir.
 Somut olayda davacı, kira alacağının tahsili için başlatılan takibe yapılan itirazın iptali ile temerrüt nedeni ile kiralananın tahliyesini ve kira bedelinin tahsilini talep etmiş, davalı ise icra takibine yönelik itirazında alacaklı ile aralarındaki sözleşmeyi ve sözleşmedeki imzayı reddetmiş ve borcu olmadığını belirterek takibe itiraz etmiştir. Buna göre taraflar arasındaki kira sözleşmesinin varlığı ve kira bedelinin tespiti ihtilaf konusu olup bu hususlar yargılamayı gerektirdiğinden uyuşmazlığın Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 6. HD 2014/14613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97541500)
 
 Dava, ödenmeyen kira bedellerinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -144,6 +164,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 6. HD 2014/14362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/309554600)
+
 Dava kira alacağının tahsiline yönelik icra takibine yapılan itirazın iptali ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -159,6 +181,8 @@ SONUÇ: Yukarıda 1 nolu bentte yazılı nedenlerle tahliyeye yönelik hükmün 
 
 ## Yargıtay 6. HD 2014/13710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97454900)
+
 Davacı, 24.01.2012 tarihinde haciz istekli olarak başlatmış olduğu icra takibi ile sözlü kira akdine dayalı olarak aylık 550,00 TL'den 10.09.2008-10.09.2011 tarihleri arasındaki 36 aylık kira bedeli olan 19.800,00 TL ödenmediğinden davalıdan tahsilini istemiştir. Davalı vekili icra takibine itirazında müvekkilinin alacaklı görünene borcu bulunmadığını, kira alacaklarının tamamının elden ve nakit ödendiğini, ayrıca kira sözleşmesinde kira bedelinin aylık 165,00 TL olarak belirlendiğini, icra takibinde ise hangi miktardan yapıldığının belli olmadığını, bu nedenle borca, aylık kira bedeline, faize ve tüm fer'ilerine itiraz ettiğini, belirtmiştir.
 
 …
@@ -171,6 +195,8 @@ Davacı dava dilekçesinin deliller bölümünde her türlü deliller demek sure
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2014/13563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97435000)
 
 Dava kira bedelinin tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -187,6 +213,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2014/13303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97410500)
+
 İcra ve İflas Kanunu’nun 67/2 maddesinde düzenlenen icra inkar tazminatının amacı alacağın tahsilini geciktirmeye yönelik haksız itirazları önlemektir. Eğer alacaklı itirazın iptali davasında haklı çıkar ve borçlunun itirazının haksızlığına karar verilirse istek halinde alacaklı yararına, eğer davalı borçlu haklı çıkar ve dava reddedilirse bu kez alacaklının takibinde haksız ve kötü niyetli olması koşulu ile yine istek halinde borçlu yararına tazminata hükmedilir. Ne var ki icra inkar tazminatı, niteliği gereği ancak itirazın iptali davası sonucunda davanın tamamen veya kısmen kabulüne karar verilmesi koşuluna bağlı olarak hükmolunan miktar üzerinden tahsiline karar verilebilecek bir tazminattır. Yasa ile güdülen amaç borçlu olduğu miktarı bilebilecek durumda olan borçlunun ödeme emri üzerine icra borcunu inkar etmesini önlemek, gerçekte alacaklı olmayan alacaklının da borçluya zarar vermesini engellemektir.
 
 Somut olayda, icra takibinde ve davada dayanılan ve hükme esas alınan 06.02.2004 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira parası 6.500 TL olarak belirlenmiş, sözleşmenin özel şartlar bölümü 12. maddesinde, yıllık kira artışının her kira döneminin altıncı ve onikinci ayının sonunda yapılacağı, söz konusu altışar aylık kira artışında İTO'nun TEFE+ TÜFE'nin geçmiş bir yıla ait ortalama artışının yarısının baz alınacağı kararlaştırılmıştır. Yine sözleşmenin özel şartlar bölümü, 19. maddesi gereğince birinci yıl kira bitiminde kira bedeli 10.000 Dolar olacaktır. Bu şartlar geçerli olup tarafları bağlar. Davacı da, anılan kira sözleşmesine dayanarak Kadıköy 1. İcra Müdürlüğü’nün 2008 / 2793 sayılı icra dosyası ile 25.02.2008 tarihinde başlatmış olduğu icra takibi ile Ağustos 2005- Ocak 2008 arası aylar kirasının tahsili için haciz ve tahliye istekli icra takibi yapmış, davalının takibe itiraz etmesi üzerine itirazın iptali ve icra inkar tazminatının hüküm altına alınması için işbu dava açılmıştır.
@@ -197,6 +225,8 @@ SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 6. HD 2014/12960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97541000)
+
 İcra takibinde ve davada dayanılan ve hükme esas alınan 01.07.1997 başlangıç tarihli ve on yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede kira parasının KDV hariç brüt cironun % 3'ü olduğu kararlaştırılmıştır. Sözleşmenin özel şartlar bölümü 6.4.maddesinde de, herhangi bir kira bedelinin süresinde ödenmemesi halinde bu konuda ayrıca bir ihtar keşidesine gerek kalmaksızın ödemede gecikilen her ay için muaccel kira parasının aylık % 10'u oranında temerrüt faizinin net olarak tahsil edileceği düzenlenmiştir. Davacı kiraya veren tarafından davalı alt kiracı aleyhine başlatılan icra takibinde Ocak -Aralık 2012 ayları kirasının tahsili istenmiştir. Davalı kiracının takibe yasal süresi içinde itiraz etmesi üzerine açılan işbu davada mahkemece, uyuşmazlığa ilişkin olarak alınan bilirkişi raporu çerçevesinde, kira alacağına akdi aylık % 10 faiz oranı uygulanması sonucu belirlenen alacak miktarı üzerinden itirazın iptaline karar verilmiştir.
 Bununla birlikte 01.07.2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki 6101 Sayılı Kanun'un 7. maddesinde, Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76. faize ilişkin 88. temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddelerinin görülmekte olan davalarda da uygulanacağı hüküm altına alınmıştır. Türk Borçlar Kanunu'nun 120. maddesi gereğince, uygulanacak yıllık temerrüt faizi oranı sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte bulunan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık faiz oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz. Akdi faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdi faiz oranı birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faizi oranı hakkında akdi faiz oranı geçerlidir.
 Bu durumda icra takibine konu edilen temerrüt faizi konusunda davanın halen derdest olması sebebiyle 6098 Sayılı Türk Borçlar Kanunu'nun 120. maddesi çerçevesinde değerlendirme yapılarak bir karar verilmesi yönünden hükmün bozulması gerekmiştir.
@@ -204,6 +234,8 @@ Bu durumda icra takibine konu edilen temerrüt faizi konusunda davanın halen de
 SONUÇ:Yukarıda ( 2 ) No'lu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/12911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97530300)
 
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815462200)
+
 Kararın kesinleşme tarihinden itibaren, muristen mirasçılara intikal eden 2 ay 20 günlük süre 26/03/2016 tarihinde saat 23:59'da sona ermesine rağmen dava bu tarihten çok sonra 29/11/2016 tarihinde açıldığından diğer davacılar yönünden de BK 31. maddesindeki hak düşürücü süre dolduğundan, davanın hak düşürücü süre sebebiyle ret kararı yerinde olmakla istinaf sebebinin reddine karar verilmiştir. 2-Davacı vekili tarafından dava dilekçesinde 4 numaralı delil olarak muris ...'ın Bakırköy Cumhuriyet Savcılığı'nda bulunan şikayet dilekçelerine dayanılmış ise de; dava dilekçesi içeriğinde soruşturma evrak numaralarının belirtilmediği, yargılama aşamasında da soruşturma numaraları belirtilerek celbi talep edilmediğinden dosya kapsamına alınmadığı, bu hali ile davacıların murisinin, irade sakatlığı sebebiyle dava konusu senetten dolayı borçlu olmadığını bildirdiği veya verdiğini geri istediğine dair irade beyanının davalı ...'a ulaştığının kanılanmadığı tespit edilmiştir.
 TBK 39. maddesi uyarınca yapılacak bildirimin geçerliliği için şekil şartı öngörülmemiş ise de; irade beyanında açıkça sözleşme (somut olayda dava konusu senet) ile bağlı olunmadığının veya verilen şeyin geri istendiğinin belirtilmesi ve muhataba uluşması madde metninin düzenlenmesinden anlaşılmaktadır. Açılan boşanma davasında verilen gerekçeli kararda; "eşinin kendisinin saflığından, okur yazar olmayışından yararlanarak içirmiş olduğu hapların da verdiği sarhoşluk sonucu 50.000,00 TL'lık senedi iradesi dışında imzalattığını" beyan ettiği dava dilekçesi özetinde belirtilmiş olup; bu beyan taraflar arasındaki geçimsizlik sebebinin açıklanması mahiyetinde olduğundan, açıkça senet ile bağlı olunmadığı beyanın veya bu senet sebebi ile ödeme yapılmış ise iadesi talebini içermediğinden TBK 39. maddesinde belirtilen bildirim mahiyetinde olmadığından, davacı vekilinin C. Savcılığındaki şikayet ve soruşturmaların, açılan boşanma davasının davalı ...'a irade açıklaması yapıldığını göstereceğine ilişkin istinaf sebebinin reddine karar verilmesi gerekmiştir. 3-Bir davada maddi vakaları anlatmak taraflara, hukuki nitelendirmeyi yapmak mahkeme hakimine aittir.
 
@@ -34,6 +36,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## Kayseri BAM 6. HD 2022/1254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777147600)
+
 Yüksek Mahkeme kararlarının yerleşik kararlarının hasız ve yersiz davanın reddine karar verilmesi yönünde olduğu bilirkişi raporuyla açıklığa kavuştuğunu, Yüksek Yargıtayın yerleşik kararlarında, menfi tespit davasında;
 "haciz sırasında, borcun kabul edildiğine dair" borçlu tarafından verilen "taahhüt beyanının" gözetilerek menfi tespit davasının "reddine" karar verilmesi gerektiğini kabul ettiğini, davacı-borçlu, sonradan menfi tespit davası konusu etmeye çalıştığı borcuna mahsuben, davalı- alacaklıya birçok ödemeler yapmış olup borcunu bu şekilde de kabul etmiş olduğunun anlaşılmasına rağmen; kabul etmiş olduğu aynı borç hakkında menfi tespit davası açmaya hakkının bulunmadığı Yüksek Yargıtayın yerleşik kararlarıyla açıkça kabul edildiğini, Yüksek Yargıtayın kararları ve davacı-borçlunun "borcunun olmadığından bahisle" menfi tespit davası konusu yapmaya çalıştığı çekle ilgili birçok ödemeler yaptığına ilişkin ödeme dekontları yargılama sırasında taraflarınca Yerel Mahkemeye ibraz edildiğini, görüldüğü gibi davacı, alacaklı davalıya olan borcunu kabul ettiğinden dolayı, davalı-alacaklı vekili olan taraflarına dosyadaki borcuna mahsuben toplam 29.412,00-TL ödeme yaptığını, Yüksek Mahkemenin, aynı şekilde, kıyasen, takip hukukuna ilişkin İİK.m.
 170/a.3.f.sı hükmü gereğince borcunu kısmen de olsa kabul eden kişinin, takip konusu senedin kambiyo vasfında olmadığı iddiasıyla genel hükümlere göre dava açma hakkının olamayacağı yönünde görüş bildirdiğini, Davacı-borçlu ...'nın, bizzat kendi kabul ve taahhüdünde olduğu gibi; Kayseri Genel İcra Müdürlüğünün ... Esas sayılı takip dosyasıyla yürütülen, kendisinin keşide ettiği ve imzası bizzat kendisinden sadır olan, ...
@@ -43,6 +47,8 @@ Yüksek Mahkeme kararlarının yerleşik kararlarının hasız ve yersiz davanı
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/03/2022 tarih ve 2021/241 Esas - 2022/183 sayılı kararın KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/1244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773743800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "....Mahkememiz dosyasının Kayseri Bölge Adliye Mahkemesi'nin 2021/999 esas 2021/1194 karar sayılı ilamı ile kaldırılması öncesinde 2019/46 esas sayılı dosyasında yapılan yargılama sırasında 21/03/2019 tarihinde işlemden kaldırılmasına karar verildiği, 31/03/2019 tarihinde yenilendiği, mahkememizin esas hakkında kararı sonrası 14/10/2020 tarihinde tekrardan işlemden kaldırıldığı ve 15/10/2021 tarihinde ise yenilendiği 6102 sayılı Kanun'un 4/2 maddesine göre basit yargılama usulünen geçerli olduğu HMK'nın 150 ve 324.
 
@@ -68,6 +74,8 @@ Sayılı dosyasından bonoya ve dava tarihi itibarıyla zaten icra takibine konu
 İş bu sebeple birleşen söz konusu davanın reddine karar verilmesi gerekirken davanın kabulüne karar verilmesi usul ve yasaya aykırı olduğunu, ileri sürerek açıklanan bu ve re'sen gözetilecek nedenlerle ilk derece mahkemesince verilen kararın kaldırılmasını istemiştir.
 
 ## Bursa BAM 5. HD 2022/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816794200)
 
 Davacı vekili dava dilekçesi ile; müvekkili şirket ile davalı faktoring firması arasında yapılan sözleşme kapsamında davalı şirketin elinde bulunan teminat senedine istinaden Bursa 18. İcra Müdürlüğünün 2015/4921 Esas sayılı dosyası ile icra takibi başlattığını, takipten önce davalı firmaya verilen 30/06/2015 keşide tarihli 6.000,00 TL tutarlı 310351 nolu 07/08/2015 keşide tarihli 27.500,00 TL tutarlı 45004 nolu çeklerin vadesinde ödenmesine ve ayrıca 23/06/2015 tarihli çek nedeniyle de bankaca ödenmesi gereken zorunlu karşılığın tahsiline rağmen şirket tarafından yapılan ödemelerin ana para alacağından düşülmediğini bu ödemeler sonrası müvekkili şirketin riskinin 30.050,00 TL'ye indiğini ileri sürerek 34.700,00-TL tutarında borçlu bulunmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -104,6 +112,8 @@ Buna göre takip tarihi itibari ile davalı alacaklı bankanın, taraflar arası
 
 ## Diyarbakır BAM 6. HD 2022/1172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765834600)
+
 Mahkemece yapılan yargılama neticesinde; davanın 2004 sayılı İİK m. 170/a uyarınca takibin iptali ve icranın geri bırakılması istemine ilişkin olduğu, davanın bu niteliği itibarıyla icra hukuk mahkemesinde görülüp sonuçlandırılması gerektiği gerekçesiyle, Mahkemenin görevsizliği nedeni ile 6100 sayılı HMK m.
 
 …
@@ -122,6 +132,8 @@ Tüm bu gerekçelerle, davacı tarafından açılan dava 2004 sayılı İİK m. 
 
 ## Ankara BAM 27. HD 2022/1049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827703000)
+
 Davalı tarafa usulüne uygun tebligat yapılmış olup , yazılı cevap dilekçesi verilmemiştir.
 
 …
@@ -132,7 +144,9 @@ Yine açılan menfi tespit davasında , icra takibinin taraf teşkili yönünden
 
 ## Adana BAM 9. HD 2022/1027 K.
 
-Davacı vekili dava dilekçesi ile; Adana 2.İcra Müdürlüğü'nün 2003/... esas sayılı takip dosyası ile müvekkillerinden davacı ..., müvekkillerin mirasbırakanı ... ve Osman Kıymacı aleyhine Ziraat Bankası'na ait 10/07/2003 tarihli ve ... numaralı ve 12.000,00.TL bedelli çek için icra takibi başlatıldığı, müvekkili ... tarafından imzaya itiraz edildiği ve Adana 2. Asliye Ticaret Mahkemesi'nin 15/12/2016 tarihli ve 2007/...
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783566300)
+
+Davacı vekili dava dilekçesi ile; Adana 2.İcra Müdürlüğü'nün 2003/... esas sayılı takip dosyası ile müvekkillerinden davacı ..., müvekkillerin mirasbırakanı ... ve ... aleyhine Ziraat Bankası'na ait 10/07/2003 tarihli ve ... numaralı ve 12.000,00.TL bedelli çek için icra takibi başlatıldığı, müvekkili ... tarafından imzaya itiraz edildiği ve Adana 2. Asliye Ticaret Mahkemesi'nin 15/12/2016 tarihli ve 2007/...
 
 …
 
@@ -152,6 +166,8 @@ Somut olayda; ilk derece mahkemesince zamanaşımı nedeniyle diğer davacılar 
 
 ## Kayseri BAM 6. HD 2022/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758329300)
+
 13762 E. - 4705 K.) menfi tespit davasının şartlarının oluşmadığını, davacı/borçlular, İİK m.66-67 gereğince icra takibi başlatılması halinde borca itiraz ederek de takibi durdurma hakkına sahip olduklarını, İİK m.68’de yazılı belgelerden bulunmayan alacaklıya karşı borçlunun borçlu olmadığının tespiti için menfi tespit davası açmasında korunmaya değer ve güncel bir hukuki yararı olmadığını ( Baki Kuru, İcra ve İflas Hukukunda Menfi Tespit Davası ve İstirdat Davası, Ankara 2003, sf.26 ) Dolayısı ile icra takibi başlatılması halinde borca itiraz ederek takibi durdurma imkanına sahip borçlunun menfi tespit davası açmasının usul ekonomisine aykırı olup, kötü niyete dayalı olarak alacağın tahsilini geciktirmeye yönelik olduğunu, davacının davalı banka ile imzaladıkları sözleşmelerde mütesesil kefil sıfatını haiz olup, borçtan sorumlu olduğunu, davacıların Genel Nakdi ve Gayrınakdi Kredi Sözleşmesinin "KEFALET BEYANLARI VE GERÇEK KİŞİ KEFİLLERİN EŞ RIZASI" başlıklı 15. bölümleri imzaladıklarını, sözleşmede davacıların ...'ın ...doğmuş ve doğacak borçlarına müşterek borçlu ve müteselsil kefil olduklarını, herhangi bir bankaya karşı borç altına giren kişi ile bu borca "kefil" olan kişi
 BK.487/2 ve TK.7 maddesi uyarınca o borçtan dolayı müteselsilen sorumlu olduklarını, bu maddeler uyarınca "asıl borçlu" ile o borca "kefil" olan kişi arasında sorumluluk derecesi yönünden hiçbir fark olmadığını, banka alacağının tamamını asıl borçludan ( BK.142 ) tek başına isteyebileceği gibi, müteselsil kefilden de tek başına isteyebileceğini, genel nakdi ve gayrınakdi kredi sözleşmelerinde kefiller kefalet limitleri kapsamında asıl borçlunun doğmuş ve doğacak tüm borçlarından sorumlu olduğunu, süresiz kredi sözleşmelerinde kefaletin de süresiz kurulması nedeniyle kefil doğmuş ve doğacak tüm borçlardan sorumlu olduğunu, Yar. 11. HD 14.09.2012 T. 2011/5684 E. 2012/13371 K. Sayılı kararında “davacının kefil olduğu kredi sözleşmesinde süre bulunmadığı için sözleşmenin süresiz olduğunun kabulü gerekmektedir.
 
@@ -161,6 +177,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 23/02/2022 tari
 
 ## Ankara BAM 22. HD 2022/960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783901900)
+
 Davacı yan cari hesap ilişkisi kapsamında alacak borç ilişkisinin kalmadığı ve mal alım astım ilişkisi kapsamında verilen teminatların elden çıkarılması nedeniyle zarara uğradığını iddia etmiş, davalı yan ise davanın reddini savunmuştur. Mahkemece yapılan yargılama sonunda menfi tespit ve tazminat davasının reddine karar vermiştir.
 
 …
@@ -168,6 +186,8 @@ Davacı yan cari hesap ilişkisi kapsamında alacak borç ilişkisinin kalmadı�
 Ne var ki somut olayda dava değeri olarak da menfi tespit talebine yönelik herhangi bir değer göstermeden tazminat olarak 100.000,00 TL harca esas değer gösterilmek suretiyle anılan miktar üzerinden harç yatırılarak açılmış ise de dava dilekçesindeki talep davacının cari hesap ilişkisi kapsamında borçlu olmadığının tespiti istemiyle açılmıştır. Davacı borçlu olmadığının tespitini istediğine göre talep konusu bölünebilir değildir. Davacı menfi tespit davasına konu talebinde değer göstermemiştir. Bu nedenle davacının menfi tespit davasında kısmi dava olması mümkün değildir. Dava, menfi tespit davası niteliğinde olmakla nispi harca tabi olup kısmi dava olarak da açılamaz(Yargıtay 19.Hukuk Dairesi’nin 11/02/2019 tarih 2017/2989 E., 2019/798 K. sayılı ve 06/06/2017 tarih 2016/7775 E., 2017/4600 K. sayılı emsal kararları), kaldı ki dava dilekçesinde davanın kısmi dava olarak açıldığı yönünde bir ifadeye de rastlanılmamıştır.
 
 ## İstanbul BAM 43. HD 2022/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786020800)
 
 …
 
@@ -187,6 +207,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf istemleri nazara alındığında, davalı banka tarafından konkordato talep eden davacı şirket aleyhine Konya ...Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyasında açılan çekişmeli alacak davasında ve yine davalı banka tarafından konkordato talep eden davacı şirketin kefilleri konumunda bulunan diğer davacılar aleyhine başlatılan icra takibine itiraz üzerine açılan Konya ...Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyasındaki itirazın iptali davasında davalı banka ile davacılar arasındaki alacak borç durumunun belirleneceği, davacıların bu davalardan bağımsız olarak ayrı bir menfi tespit davası açmalarında hukuki yararlarının bulunmadığı, konkordatonun kısmi feshi için davalı banka tarafından Konya ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyasında açılan davanın da alacak ve itirazın iptali davalarında değerlendirileceği bu itibarla ilk derece mahkemesinin vakıa ve hukuki değerlendirmesinde herhangi bir isabetsizliğin bulunmadığı kanaatine varıldığından davacıların istinaf başvuru taleplerinin HMK'nın 353/1.b.1 maddesi uyarınca esastan reddine dair aşağıdaki şekilde hüküm kurulmuştur …
 
 ## Adana BAM 9. HD 2022/655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763945200)
 
 DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 

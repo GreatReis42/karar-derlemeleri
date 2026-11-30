@@ -129,6 +129,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2026/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208408900)
+
 Davacı vekili dava dilekçesinde; davalı tarafından, davacı ile dava dışı ihbar olunan şirkete karşı başlatılan kambiyo senetlerine özgü haciz yoluyla takip sırasında işbu dosyanın tarafları arasında yapılan ve ibra hükümlerini içeren protokol uyarınca 55... ve 55... plakalı araçların fiilen alacaklı vekiline teslim edilerek resmi devri işlemlerinin noter vasıtasıyla gerçekleştirildiğini, taraflar arasında imzalanan ibraname uyarınca 26.04.2024 tarihinde alacaklı vekili tarafından hacizlerin kaldırılmasına rağmen müvekkili hakkında 14.10.2024-16.10.2024 tarihlerinde yeniden haciz işlemi uygulandığını ileri sürerek müvekkilinin Samsun İcra Dairesinin 2022/95056 E. sayılı dosyasında borçlu olmadığının tespitine ve akabinde davaya konu icra takibinin iptaline, davalının icra takibi başlatmasında haksız ve kötüniyetli olması nedeniyle davalı aleyhine borcun %20'sinden az olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -177,6 +179,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 370/1 madd
 
 ## Yargıtay 3. HD 2026/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202855300)
+
 Davacı vekili, dava dışı şirketin vergi borcu nedeniyle 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanunu'nun 79. maddesi uyarınca müvekkiline haciz bildirisi gönderildiğini, haciz bildirisi müvekkil şirketin temsilcisi, yetkilisi, mütaaddit müdürü veya müsdahdemlerinden herhangi birine tebliğ edilmediği için tebligatın usulsüz olduğunu, müvekkilinin 14.02.2022 tarihinde öğrendiğini ve süresinde itiraz ettiğini, öte yandan müvekkilinin, vergi borçlusu ... San. Tic.
 
 …
@@ -194,9 +198,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 12. HD 2026/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202380000)
+
 Takibe konu ilamın hüküm kısmında davacının menfi tespit talebi, vermiş olduğu kesin teminat mektuplarından dolayı borçlu olmadığının tespitine ilişkin olup, alacak talebi ise yüklenici olan alacaklının ödenmeyen iş bedelleri yönündendir. Her iki talebin konuları farklı olup, aynı ilamda farklı fıkralarda yazılı olması, eda hükmü içeren alacağın tahsili ilamının icrası için kesinleşmesini gerektirmez. HMK'nın 367/2. fıkrası kapsamına giren kararlardan değildir. Her iki birleşen dava yönünden ortak olarak yargılama giderlerine hükmedilmiş olması nedeniyle menfi tespit ilamlarını ferilere ilişkin eda hükmü içeren kısımları için de İİK'nın 72. maddesi gereğince kesinleşmesi gerektiğinden sadece hükümde menfi tespit ve alacak hükümleri için ayırt edilmeksizin ortak olarak hükmedilen nispi karar ve ilam harcı, vekalet ücret ve yargılama giderleri yönünden takibin kısmen iptali ile yetinilmesi gerekirken takibin tamamen iptal edilmiş olması isabetsiz olup, bozulması görüşünde olduğumdan hükmün onanması yönündeki çoğunluk görüşüne katılamıyorum. 20.01.2026 …
 
 ## Yargıtay 11. HD 2025/4728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177062400)
 
 Dava ve Hukuki Nitelendirme Asıl dava, bankacılık hizmet sözleşmeleri kapsamında genel kredi sözleşmesi ve teminat mektup bedellerinden kaynaklı alacakların tahsili için başlatılan icra takibine vaki itirazın iptali istemine, birleşen dava ise teminat mektup bedellerinden sorumlu olunmadığı iddiasına dayalı menfi tespit istemine ilişkindir.
 
@@ -207,6 +215,8 @@ Birleşen davaya konu kesin teminat mektupları 27.05.2014 tarihinde nakde çevr
 VI.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davalılar vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince asıl davaya yönelik verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092928000)
 
 Davalı vekili cevap dilekçesinde; taraflar arasında 04.01.2018 tarihinde 10.000.000,00 TL limitli genel kredi sözleşmesi imzalandığını, davacı şirkete geri ödeme planlarına bağlı olarak iki ayrı taksitli ticari kredi kullandırıldığını, bu kredilerin, (00074-LO-l8010942019) numaralı 09.01.2018 kullandırım tarihli 1.250.000,00 TL tutarlı, TL Libor + %5,65 (taban %19,50 olmak üzere) oranında değişen faizli 11.01.2021 vadeli taksitli ticari kredi, (00074-LO-18011544617) kredi numaralı 15.01.2018 kullandırım tarihli 1.250.000,00 TL tutarlı, TL Libor + %5,65 (taban %19,50 olmak üzere) oranında değişen faizli 18.01.2021 vadeli taksitli ticari kredi şeklinde belirlendiğini, davacıların bu kredilere ilişkin borçlarının devam ettiğini, kredilere dair ödeme ve diğer ayrıntıların göründüğü kredi ekstrelerini sunduklarını savunarak mesnetsiz davanın reddine karar verilmesini istemiştir.
 

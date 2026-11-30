@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577134500)
+
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; davacının alacak talebini açıkça takip eki belgede de belirtildiği gibi ödenmeyen faturalara dayandırdığı, cari hesap ilişkisine dayanmadığı, dosyaya delil olarak ibraz ettiği apostil şerhli defter ve kayıtlarında 2013 ve 2014 yıllarına ilişkin olup davalı ödemelerinin bu defterlerinde kayıtlı olduğu, öte yandan bilirkişi heyeti kök raporunda davalının her bir ödemesinin neyin karşılığı yapıldığı da açıkça gösterilmiş olup davacının takipte dayandığı faturaların ödenmediği yönündeki iddiasını ispat edemediği faturalardan ötürü davalıdan alacaklı olmadığı gerekçesiyle davanın reddine; davalı tarafça kötü niyet tazminatı talep edilmiş ise de davacının takip yapmakta haksız ve kötü niyetli olduğu saptanamadığından talebin reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 16. HD 2020/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573394400)
+
 …
 
 : Dava ticari satımdan kaynaklanan itirazın iptali davasıdır. İtirazın iptali davası takibe sıkı sıkıya bağlı bir dava olmakla ; davacının takipte cari hesap ve faturalardan kaynaklanan alacak bakiyesi açıklaması ile hem cari hesap ekstresini eklediği hem de 4 adet fatura eklediği görülmektedir Bu durumda mahkemenin sadece 4 adet faturayı dikkate alarak 2. bilirkişiden aldığı 2. ek rapor bu nedenle dikkate alınmamalıdır. İlk bilirkişi raporunun da hüküm kurmaya elverişli olmadığı , taraf kayıtlarını ve alacağın varlık ve miktarını tespite yeterli olmadığı görülmüştür. ikinci bilirkişinin ilk raporunda tespit olunduğu üzere davacının irsaliye ile kanıtladığı, teslim imzalı faturalar toplamı alacağının 3.710,59 TL olduğu anlaşılmış olmakla bu miktar üzerinden hüküm kurulması gerekmekte , takip öncesi temerrüd de bulunduğundan ana alacak üzerinden takibin devamına hükmedilmesi ve icra inkar tazminatı talebinin de buna göre belirlenmesi gerekirken farklı ve hatalı gerekçe ile hüküm kurulması doğru olmayıp, istinaf başvurusun kabulüne ve davanın esası hakkında yeniden hüküm kurulmasına karar vermek gerekmiştir.
@@ -44,6 +48,8 @@ Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESA
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı vekilin istinaf başvurusunun KABULÜ İLE Bakırköy 4. Asliye Ticaret Mahkemesi'nin 4.10.2016 tarih ve 2014/149 Esas ve 2016/735 Karar sayılı kararının HMK 353/ b-2 maddesi gereğince KALDIRILMASINA 2-İlk derece mahkemesine açılan davada a- Davanın kısmen kabulü ile davalı yanın Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasına yapmış olduğu itirazın kısmen iptaline takibin 3.710 …
 
 ## İstanbul BAM 44. HD 2020/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596965100)
 
 Dava faturaya dayalı alacağın tahsili için yapılan takibe itirazın iptaline ilişkindir.
 
@@ -56,6 +62,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun B
 
 ## İstanbul BAM 14. HD 2020/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575404600)
+
 İtirazın iptali davasına esas İstanbul .... İcra Müdürlüğünün ... esas sayılı dosyası incelendiğinde; 18.000 USD cezai şartın ve 45.600 TL katkı payı bedelinin takip talebine konu edilmiş olduğu görülmektedir.Katkı payı bedelinin karşılıksız kalan süresi bakımından hesaplanması, davacının iade talep edebileceği tutarın kıstelyevm usulüne göre belirlendiği anlaşılmaktadır. Ancak her ne kadar katkı payı bedelinin dava dışı .... Ltd. Şti. tarafından ödenmiş olduğu istinafa konu edilmiş olsa da dosya kapsamındaki faturalardan anlaşılacağı üzere, işletme katkı payı açıklamalı 25.12.2014 tarihli faturanın, davalı tarafından dava dışı .... Ltd. Şti. adına keşide edildiği, ....San. Ltd. Şti.'nin ise 25.12.2014 tarihli e faturayı düzenleyerek davacı şirkete göndermiş olduğu anlaşılmaktadır. Dolayısıyla davacının davalıdan işletme katkı payı talep etme hakkı bulunmaktadır. Somut olayda; sözleşme hükümlerinin genel işlem şartı niteliğinde olsa bile TBK'nın 20 vd maddeleri uyarınca, genel işlem koşulu içeren sözleşme yapılması mümkündür. Bu tür sözleşmelerdeki hükümlerin geçersiz kabul edilebilmesi için aynı Kanun'un 25.maddesi uyarınca içerik denetimi yapılması gerekir.
 Tarafların her ikisi de tacirdir bu nedenle cezai şarta ilişkin hükümlerin tacirin basiretli davranma yükümlülüğü ve sözleşme hürriyeti kapsamında ele alınması gereklidir. Bu itibarla sözleşmenin ceza koşulu içeren hükümlerinin ve katkı payının iade edileceğine ilişkin hükümlerinin davalının durumunu dürüstlük kuralına göre ağırlaştıran haksız şart niteliğinde olmadığı kanaatine varıldığından, bu konuda ileri sürülen istinaf talebi yerinde görülmemiştir.Dosya kapsamında yargılama gideri olarak değerlendirilmesi gereken delil tespitinin talep edilmesinde davalının hukuki yararının bulunduğu, ayrıca ilk derece mahkemesince alınan bilirkişi raporunun ticari defterin hazır edilmesi hususunda verilen ara karara istinaden davacı tarafın ticari defterleri, dava dışı firmanın yasal ticari defterlerinde kayıtlı olan cari hesap ekstresi ve davalının dava dışı .....
 
@@ -63,6 +71,8 @@ Tarafların her ikisi de tacirdir bu nedenle cezai şarta ilişkin hükümlerin 
 Bu konudaki istinaf nedeni kısmen haklı olup, kararın bu yönden düzeltilmesi gerekmiştir.Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, ilk derece mahkemesinin istinafa konu kararının delil tespit giderleri ve ihtarname masrafı yönünden düzeltilmek üzere kaldırılarak davanın esası hakkında Dairemizce yeniden hüküm verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2020/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604765600)
 
 Davalı taraf davaya cevap vermemiştir.
 
@@ -76,6 +86,8 @@ Nitekim faturaya dayalı para alacağının tahsili amacıyla başlatılan icra 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601419900)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece "taraflar arasında emtia-kargoların taşınmasına ilişkin bir çekişme bulunmadığını, davacı ile davalının ödeme taahhüdü ile ... hizmeti de kabulünde olmak üzere taşıdığı emtia kargolara özen borcunu göstererek edimini yerine getirdiğini, dosyaya sunulan belgelerin incelenmesi ve tespiti kapsamında davacının davalıdan fatura tarihi itibariyle toplam 22.480,22-TL alacağını talep edebileceğini, davacının talebi olan alacak üzerinden takibin ticari avans faiziyle birlikte devamına, davalının icra inkar tazminatına mahkum edilmesi istemlerinin mahkeme takdirinde olduğu açıklanmış, bilirkişi kök ve ek raporlarında açıklandığı üzere davacının emtialara özen borcunu göstererek edimini yerine getirdiği ve 22.480,82 TL alacağının olduğu subut bulduğundan, yine davacı vekili bilirkişi raporunda belirlenen miktar üzerinden davanın kabulüne karar verilmesini talep ettiğinden, itirazın iptali ile bu miktar üzerinden takibin devamına karar vermek gerektiği, alacak faturaya dayalı likit ve muayyen olduğundan 22.480,82 TL alacak üzerinden %20 icra inkar tazminatının davalıdan alınarak davacıya verilmesi gerektiği" gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
@@ -91,6 +103,8 @@ KARAR:Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin HM
 
 ## İstanbul BAM 43. HD 2020/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596268100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, Davacı gerçek kişi ... davalıdan ariyet/emanet yoluyla havale/aktarma hizmeti almıştır. TBK 299 da düzenlenen ariyet sözleşmesi hükümleri gereğince dava mutlak ticari dava değildir.
 
 …
@@ -105,6 +119,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 8. HD 2019/3446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527460200)
+
 Davacı vekili dava dilekçesi ile; mülkiyeti müvekkili şirkete ait ... plaka sayılı aracın 08/08/2015 tarihinde ...'ın sevk ve idaresinde iken kazaya karıştığını ve kaza neticesinde davalılardan ...Müşavirlik Ltd.Şti.nin sigortalı çalışanı ...'nın vefat ettiğini, müteveffanın mirasçıları tarafından Bakırköy 29.İş Mahkemesinin 2013/14 Esas sayılı dosyasını ile uğramış oldukları maddi manevi zararların tahsili istemi ile alacak davası açıldığını, Bakırköy 29.İş Mahkemesi kararı gereğince hükmolunan bedelin tamamının icra takibine konulduğunu, İstanbul Anadolu ....İcra Müdürlüğü'nün ... Esas sayılı dosyasına borcun tamamı olan 136.743,67-TL'nin müvekkili şirket tarafından yatırıldığını ve akabinde davalılar aleyhine İstanbul ....İcra Müdürlüğü'nün ...
 
 …
@@ -117,12 +133,16 @@ Davalı ... A. Ş. vekili tarafından yapılan istinaf başvurusunun gerekçede 
 
 ## İstanbul BAM 37. HD 2019/2821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549558600)
+
 K A R A R Dava, itirazın iptaline ilişkindir.İstanbul Anadolu 14. Sulh Hukuk Mahkemesi, dava konusu taşınmazın 21 ve 23 no.lu parseller üzerinde kurulu olduğu, toplu yapı şerhinin bulunmadığı, bu haliyle Kat Mülkiyeti Kanunu 66,67 ve devamı maddeleri gereğince toplu yapıya geçildiğine dair şerh veya beyan bulunmadığından mahkememizin görevsizliği sabit görülmekle, neticeten görev yönünden dava dilekçesinin reddine, karar kesinleştiğinde ve talep halinde dosyanın görevli İstanbul Anadolu Nöbetçi Asliye Hukuk Mahkemesine gönderilmesi gerekçesiyle görevsizlik kararı vermiştir.İstanbul Anadolu 30. Asliye Hukuk Mahkemesince, Dava, ortak gider alacağının tahsili için yapılan takibe itirazın iptaline ilişkindir. Davacı taraf, AVM'de kiracı olan davalı şirketin ortak gider alacağını ve aidatı ödemediğini ileri sürmektedir. 6102 sayılı TTK'nın 5/1. maddesi uyarınca, ticari davalara bakmak görevi, asliye ticaret mahkemesine aittir. Ticari davalar, mutlak ve nispi ticari davalar olarak ikiye ayrılmaktadır. Nispi ticari davalar, TTK'nın 4/1. maddesinin ilk cümlesinde tarif edilmiş olup, her iki tarafın da "ticari işletmesiyle ilgili hususlardan kaynaklanan" hukuk davalarıdır.
 Mutlak ticari davalar ise, tarafların tacir olup olmadıklarına ve uyuşmazlığın tarafların ticari işletmeleri ile ilgili bulunup bulunmadığına bakılmaksızın yasa gereği ticari dava sayılan uyuşmazlıklardır. TTK'nın 4/1-a ve devamı bentlerinde yazılan uyuşmazlıklar ile diğer yasalarda ticari dava olduğu belirtilen uyuşmazlıklar, mutlak ticari davalardır. Somut olayda, her iki tarafta ticari şirket olduğuna göre, her iki tarafın ticari işletmesiyle ilgili husustan doğan uyuşmazlığın TTK'nın 4/1-a maddesine göre asliye ticaret mahkemesinde çözümlenmesi gerekir. O halde görev nedeniyle davanın reddi gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 5. Asliye Ticaret Mahkemesi ise, tapu kayıtlarının incelenmesinden; dava konusu taşınmazın 21 ve 23 no.lu parseller üzerinde kurulu olduğu, toplu yapı şerhinin bulunmadığı, bu haliyle Kat Mülkiyeti Kanunu 66,67 ve devamı maddeleri gereğince toplu yapıya geçildiğine dair şerh veya beyan bulunmadığı, bu nedenle uyuşmazlıkta Kat Mülkiyeti Kanunu hükümlerinin değil, genel hükümlerin uygulanması gerektiği, dava konusu olayla aynı hususları barındıran emsal nitelikteki Yargıtay 20. Hukuk Dairesi'nin 21/01/2016 tarihli 2015/14733 E.
 2016/707 K sayılı ilamında da görevli mahkemenin genel görevli Asliye Hukuk Mahkemesi olduğunun belirtildiği anlaşıldığından somut uyuşmazlığı çözmeye görevli mahkemenin Asliye Hukuk Mahkemesi olduğu değerlendirilerek davanın dava şartı yokluğu nedeni ile usulden reddine, karar verilmiştir.HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmü yer almaktadır.Diğer taraftan, 634 sayılı Kat Mülkiyeti Kanununun Ek 1. maddesinde ise; bu Kanunun uygulanmasından doğacak her türlü anlaşmazlığa sulh mahkemelerinde bakılacağı hükmüne yer verilmiştir.Somut olayda talebin, davalı tarafından ödenmeyen ortak gider borcunun tahsili amacıyla yapılan takibe vaki itirazın iptaline ilişkin olduğu anlaşılmaktadır.Dosya içindeki bilgi ve belgelerle, tapu kayıtlarının incelenmesinden; davaya konu apartmanın birden fazla parsel üzerinde kurulu olduğu, ancak her bir parsel için kat malikleri kurulu kararının bulunmadığı ve 5711 sayılı Kanunun 22. maddesi ile Kat Mülkiyeti Kanununa eklenen 66. ve devamı maddelerinde düzenlenen
 Toplu Yapılara İlişkin Özel Hükümlere göre taşınmazda henüz toplu yapı yönetimine geçilmediği anlaşılmaktadır. Bu nedenle uyuşmazlıkta Kat Mülkiyeti Kanunu hükümlerinin değil, genel hükümlerin uygulanması gerektiğinden görev hususu da genel hükümler çerçevesinde belirlenmelidir. Bu nedenle uyuşmazlığın, İstanbul Anadolu 30. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 16. HD 2019/2512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541496800)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE :Dava cari hesap alacağını tahsil amacıyla yapılan takibe vaki itirazın iptali isteminden ibarettir.Mahkemece incelenen davacı yan kayıtlarına göre alacağı hesaplatmış ve bu miktar üzerinden itirazın iptaline karar vermiştir.Davaya yasal sürede cevap verilmemesinin usuli ve hukuki sonuçları Yargıtay Hukuk Genel Kurulu'nun 2014/13-856 Esas ve 2016/ 523 Karar sayılı dosyasında oldukça kapsamlı olarak ele alınmıştır. Genel Kurul Kararında özetle ".....Anayasanın 90. maddesinin beşinci fıkra hükmü uyarınca, milletlerarası andlaşma hükümlerinin esas alınacak olması nedeniyle ilk olarak belirtilmesi gerekir ki; Avrupa İnsan Hakları Sözleşmesi (AİHS)’nin 6. maddesinde düzenlenen adil yargılanma hakkının en önemli unsurlarından bir tanesi de yargılamanın “makul bir süre içinde” bitirilmesi ilkesidir.
 Bu bağlamda, Avrupa İnsan Hakları Mahkemesi (AİHM), devletlerin yasal sistemlerini mahkemelerin 6. maddede yer alan şartlara, makul bir sürede yargılama dahil olmak üzere uyacak şekilde düzenlemek ile görevli olduğunu belirtmiştir (AİHM, Zimmerman ve Steiner –İsviçre, 13 Temmuz 1983, 29. paragraf).Bir davaya taraf olan herkesin karşı taraf karşısında kendisini önemli bir dezavantajlı konumda bırakmayacak şartlarda, iddialarını mahkemeye sunabilmesi için makul bir fırsata sahip olabilmelidir (AİHM, De Haes ve Gijsels-Belçika, 24 Şubat 1997). Tarafların gösterilen tüm delillerden haberdar olması ve görüş bildirebilmesi de adil yargılanma hakkı kapsamında gözetilmesi gereken ilke olarak belirtilmiştir (AİHM, Borgers-Belçika, 30 Ekim 1991).Anayasanın 141. maddesinde de “davaların en az giderle ve mümkün olan süratle sonuçlandırılması yargının görevidir” denilmek suretiyle davaların makul bir süre içerisinde bitirilmesi gerekliliği açıkça düzenlenmiştir.
@@ -134,6 +154,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başv
 
 ## İstanbul BAM 16. HD 2019/2154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533965900)
+
 …
 
 : Asıl dava, faturalardan kaynaklanan alacağın tahsili için başlatılan takibe vaki itirazın iptaline ilişkindir. Karşı dava ise malların geç teslim edildiği iddiasına dayalı olarak uğranıldığı belirtilen zarar ve cezai şartın tahsiline ilişkindir. Mahkemece, bilirkişilerden rapor alınmış ve hükme dayanak yapılmış ise de, davalı-karşı davacı vekilince söz konusu rapora karşı gerekçeleri gösterilmek suretiyle ayrıntılı şekilde itiraz edildiği görülmüştür. Bu durumda mahkemece bilirkişi heyetine uluslararası taşımacılık ve gümrük işlerinden anlayan bir uzmanın da eklenmesi suretiyle mevcut bilirkişilerden karşı davadaki taleplere ilişkin olarak ek rapor veya yeni bir bilirkişi heyetinden rapor alınması suretiyle tüm deliller birlikte değerlendirildikten sonra varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup açıklanan bu yönlerden davalı-karşı davacı vekilinin istinaf talebinin kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -141,6 +163,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başv
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı-karşı davacı vekilinin istinaf talebinin KABULÜNE,2-Bakırköy 5.Asliye Ticaret Mahkemesi'nin 27/02/2017 tarih, 2015/106 esas, 2017/166 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2019/2134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527230500)
 
 Dava, itirazın iptali istemine ilişkindir.
 

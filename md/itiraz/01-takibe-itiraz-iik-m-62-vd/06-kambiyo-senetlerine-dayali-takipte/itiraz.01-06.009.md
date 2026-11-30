@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2017/3155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393483100)
+
 Davacı vekili, müvekkilinin davalı ... aleyhine 50.000,00 TL bedelli senet sebebiyle ... 1. İcra Müdürlüğü'nün 2007/2155 E.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/24862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137608500)
+
 Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe ilişkin olarak borçlular süresi içerisinde söz konusu bononun bankadan çekilen krediye ilişkin olarak verildiğini ileri sürerek borca itirazda bulunmuştur. Bu itiraz İİK 'nun 168/5, maddesi gereğince borca itiraz olup, itirazın incelenmesi İİK'nun 169/a maddesi uyarınca yapılıp sonuçlandırılmalıdır.
 
 Mahkemece borçlu itirazı yerinde görülmediğinden İİK'nın 169/a maddesi uyarınca reddine karar vermek gerekirken, itirazın kaldırılması davası varmış gibi itirazın kaldırılması davasının reddine karar verilmesi doğru değildir.
@@ -50,6 +54,8 @@ SONUÇ : Borçluların temyiz itirazlarının reddi ile mahkeme kararının hük
 
 ## Yargıtay 12. HD 2013/27401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55082400)
+
 Ancak, hem tebligatın usulüne uygun, hem de itirazın örnek 10 numaralı ödeme emrinin tebliğinden itibaren 5 günlük sürede yapıldığının anlaşılması halinde, artık gecikmiş itiraza ilişkin anılan yasa hükmünün uygulanması mümkün bulunmamaktadır.
 
 Somut olayda, icra dosyasının incelenmesinde, borçluya örnek 10 numaralı ödeme emrinin 14.02.2013 tarihinde tebliğ edildiği ve borçlunun İİK'nun 168/3-5. maddesinde öngörülen yasal süre içerisinde, 18.02.2013 tarihinde başvurduğu anlaşıldığına göre, uyuşmazlığın gecikmiş itirazı düzenleyen İİK'nun 65. maddesin hükmüne göre değil; borca, imzaya ve yetkiye itiraz ile, kambiyo takibine ilişkin şikayeti düzenleyen İİK'nun 168. maddesi ve devamı hükümlerine göre çözümlenmesi gerekir.HMK'nun 33. Maddesinde hakimin Türk Hukuku'nu re'sen uygulayacağı emredici yasal düzenlemesine yer verilmiş olup, uyuşmazlığın hukuki nitelendirmesi ve uygulanacak yasa hükümlerinin tespiti hakime ait bir görev olduğundan, İcra Mahkemesine sunulan dilekçede gecikmiş itirazdan sözedilmiş olması sonuca etkili değildir.
@@ -59,6 +65,8 @@ Somut olayda, icra dosyasının incelenmesinde, borçluya örnek 10 numaralı ö
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/30728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57050900)
 
 İhtiyati haciz kararını alan alacaklı bu kararı İİK.un 261. maddesi uyarınca 10 günlük süre içerisinde icra ettirir ve İİK.un 264/1. maddesi uyarınca yasal 7 günlük süre içerisinde genel haciz yolu ile takibini başlatması gerekir.Bu yasal süre içerisinde takibe geçilmez ise alınan ihtiyati haciz kararı kendiliğinden kalkar.Borçlu bu takibe karşı süresiiçerisinde icra müdürlüğüne itirazda bulunur ise bu itiraz ile takip duracağı için alacaklı yasal süre içerisinde duran takibin devamını sağlayabilmek için icra mahkemesinde itirazın kaldırılmasını ister, şayet bu istem icra mahkemesince rededilir ise reddin tebliği tarihi itibarı ile 7 günlük süre içerisinde alacak davası açar ise ihtiyati haciz devam eder aksi halde ihtiyati haciz düşer.Yukarıda belirttiğimiz gibi yasa koyucu bunu genel haciz yolu ile yapılan takibe ilişkin olarak bu yasal düzenlemeyi yapmıştır.Somut olayımızda yapılan takip kambiyo senetlerine mahsus haciz yolu ile başlatılmış olup alınan ihtiyati haczin devamlılığını sağlıyan bu takip icra mahkemesince iptal edilmiş olup ihtiyati haczin dayanağı kalmadığından ihtiyati haciz düşer.Zira,kambiyo senetlerine özgü yol ile yapılan takipte itiraz İİK.un 169. maddesi
 uyarınca takibi durdurmayacağı için İİK.un 264/2. maddesinde belirtilen prosedürün bu takipte uygulanması düşünülemez …
@@ -114,6 +122,8 @@ DELİLLER:İstanbul 1. İcra Dairesinin... sayılı dosyası incelendiğinde; al
 
 ## Adana BAM 9. HD 2026/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205867400)
+
 Davalı vekili cevap dilekçesinde özetle; icra süresince davacı tarafın itiraz etmediğini, davacı tarafından verilen senedin vadesinde ödenmemesi nedeniyle icra takibine konu edildiğini, davacıların her ikisinin aktif husumet ehliyeti ve davacı sıfatının bulunmadığını, davalı tarafından davacılara verilmiş bir zarar bulunmadığını, icra takibine konu edilen bononun teminat senedi olmadığını, haciz edilen malların bozulmasına ve çürümesine sebep olanın bizzat davacı taraf olduğunu, bu nedenlerle; davaların hak düşürücü süre, zaman aşımı süreleri dikkate alınarak reddine, olmadığı takdirde davanın esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -151,6 +161,8 @@ DELİLLER:İstanbul Anadolu 21. İcra Müdürlüğünün ... sayılı dosyası i
 
 ## Adana BAM 9. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200297700)
+
 Davacı vekili dava dilekçesinde özetle; davacı hakkında alacaklı ... tarafından ... İcra Müdürlüğünün ..., ... Esas, ...
 
 …
@@ -187,6 +199,8 @@ Davacı vekili, müvekkilinin davalının kefil olarak yer aldığı 01.05.2020 
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ANTALYA 1. ASLİYE TİCARET MAHKEMESİ'nin 11/02/2026 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Diyarbakır BAM 11. HD 2026/364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202694200)
 
 Davacı vekili; davalı tarafından müvekkili aleyhine 11/03/2021 tarihinde Diyarbakır İcra Müdürlüğü’nün 2021/22848 E. sayılı dosyası ile kambiyo senedine dayalı olarak icra takibi başlatıldığını, takibinin dayanağı olan 20/02/2021 düzenlenme, 05/03/2021 vade tarihli 55.000,00TL tutarındaki bononun müvekkili tarafından tanzim edilmediğini, seneteki kaşenin müvekkili tarafından bonoya basılmadığını, bono üzerindeki imzaların da müvekkiline ait olmadığını, ödeme emrinin müvekkiline tebliğ edilmesi üzerine müvekkilinn 25/03/2021 tarihinde Diyarbakır 1.
 
@@ -231,6 +245,8 @@ Davalı ...... vekili ihtiyati tedbir kararına itiraz dilekçesinde özetle; Ko
 Yargıtay HGK'nin söz konusu emsal içtihadı, kambiyo senetlerine mahsus haciz yoluyla icra takibinde, imza ve/veya borca itiraz halinde, icra hukuk mahkemelerinin 6100 s. HMK'nin 209. maddesini uygulayamayacaklarına, icra takip hukuku yönünden 2004 s. İİK'nın 169. vd. maddelerinin özel hüküm olarak uygulanması gerektiğine dair bir içtihat olup, genel mahkemelerin menfi tespit davalarında 6100 s. HMK'nin 209. maddelerini uygulamalarına engel bir içtihat değildir.
 
 ## İzmir BAM 11. HD 2025/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167014300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının davalıya eft ile yaptığı ödemeler ve kredi kartı kullandırmak suretiyle yaptığı belirtilen ödemeler açısından bilirkişi raporu kazandırılmakla birlikte, iddialar ve savunmaların bir bütün olarak değerlendirilmesi sonucunda yapılan eft lerin davalıya olan senet borcuna ilişkin olarak gönderildiğinin davacı yanca ispatlanamadığı, kredi kartına ilişkin ve dava dışı diğer kişiler yönünden kredi kartına yönelik alışveriş yönünden ise davalı tarafça iddia edilen kişilerin de kredi kartından alışveriş yaptığı ve bu alışverişlerin dahil edilmesi neticesi tüm alışveriş toplamının 157.026,60 TL olduğu, kredi kartı slipleri üzerinde kart sahibin adı ve kimlik bilgileri yer almadan da alışverişin kart sahibin gerçek ihtiyacı için mi yoksa davacı yan tarafından yapılan kullanım için mi olduğuna yönelik bir bilgiye rastlanılmadığı, yapılan ödemelerin senet borcu yönünden yapıldığına dair ödeme evraklarında bir bilgi bulunmadığı, küsuratlı ödemelerin bir kısmının davalının kredi kartı borç miktarı ile örtüşse de senet borcu yönünden küsuratlı ödeme yapılmasının hayatın olağan akışına uygun olmadığı, ispat yükü üzerinde olan davacının

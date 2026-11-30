@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/6485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207717500)
+
 Davacı vekili, davalının müvekkili aleyhine Zonguldak 3.İcra Dairesinin 2013/2386 sayılı dosyası ile ilamsız icra takibi başlattığını, müvekkilinin icra müdürünün itirazın süresinde olmaması nedeniyle reddine ilişkin işlemine yönelik şikayetlerinin Zonguldak İcra Mahkemesinin 2014/289 Esas sayılı kararıyla reddedildiğini, müvekkilinin üstünde .... adlı Lokantasının bulunduğu taşınmazı açılan ihaleye girerek 05.01.2012 tarihinde davalıdan 931.966,00 TL’ye satın aldığını, teminat ve bir kısım ödeme dışında kalan 711.000,00 TL için davalı ile bir anlaşma yapıldığını, müvekkilinin her biri 237.000,00 TL bedelli üç adet çek verdiğini, ardından müvekkilinin ödeme yaparak çek asıllarını geri aldığını, çeklerden birinin üçüncü kişiye verilmesi nedeniyle ödemenin de üçüncü kişiye yapıldığını, müvekkilinin üçüncü çekten 157.000,00 TL ve faizi kadar borcu kaldığını, müvekkilinin davalıya takip tarihi olan 06.08.2013 tarihinde 157.000,00 TL asıl alacak ve bunun yasal faizi olan 27.000,00 TL kadar borcunun olduğunu, bunun dışında kalan kısım için yapılan takibin haksız olduğunu, davalının ödenen kısım hakkında da takip yaptığını, davalının ancak yasal faiz talep edebileceğini, takip talebindeki
 ve ödeme emrindeki faiz oranlarının birbirinden farklı olduğunu takip talebinde aylık 1.40 faiz talep edildiğini, ödeme emrinde ise değişen oranlarda yasal faiz denildiğini ileri sürerek 157.000,00 TL asıl alacak ve yasal faizi (27.000,00 TL) dışında talep edilen miktarlar yönünden ve kabul edilen miktara işleyecek yasal faiz üstündeki faiz oranı yönünden borçlu olmadığının tespitine, alacağın %20 oranında kötüniyet tazimantına karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunun 371.maddesi gere
 
 ## Yargıtay 3. HD 2025/5517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206076000)
+
 Davacı- birleşen davada davalı vekili, taraflarca 12.11.2015 tarihinde İktisadi Kalkınma (İKAP2) Mali Destek Programı kapsamında Destek Sözleşmesi imzalandığını, sözleşmede proje maliyetinin % 50'sinin davalı tarafından hibe edilmesinin kararlaştırıldığını, proje için toplam 979.617,40 TL harcama yaptığını, sözleşmeden doğan tüm edimlerini yerine getirmesine rağmen davalının 89.808,70 TL eksik ödeme yaptığını sözleşmeyi haklı olarak feshettiğini ileri sürerek yaptığı tüm hibe ödemelerini (400.000,00) geri talep ettiğini, 50.000,00 TL teminat mektubunu haksız olarak nakde çevirdiğini, oysa ki sözleşmeye aykırı davranmadığını, sözleşmenin feshinin haksız olduğunu, davalıya 400.000,00 TL borçlu olmadığını, aksine davalının 89.808,70 TL daha ödeme yapması gerektiği için şirketin alacaklı olduğunu ileri sürerek 400.000,00 TL borçlu olmadığının tespitine, 89.808,70 TL alacağının 4.12.2017 tarihinden itibaren Merkez Bankasının uyguladığı reeskont faizinin üç puan fazlası ile birlikte tahsiline karar verilmesini istemiştir.
 
 …
@@ -58,6 +62,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 11. HD 2025/5175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186716200)
+
 Davacı vekili dava dilekçesinde; davalının, aleyhinde takip yaptığı ...
 
 …
@@ -74,6 +80,8 @@ V. SONUÇ: Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 3. HD 2025/4974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184444100)
+
 Davacılar vekili; davacıların murisleri tarafından davalı bankadan kullanılan konut kredisi sırasında ve ödeme müddeti içerisinde kredi sözleşmesi ve sigorta taahhütnamesi ile yetkilendirildiği halde davalının sorumluluğunu yerine getirmeyerek ... sigortası yaptırmadığını, bu nedenle ölüm sonrası bankaya ödeme yapmak zorunda kaldıklarını, davalı banka tarafından sözleşme tarihi ve takip eden yıllarda kredi borçlusu adına ... sigortası yerine ferdi kaza sigortası yaptırılıp sigorta primlerinin de tahsil edildiğini, bu şekilde mağduriyete neden olunduğunu ileri sürerek; kredi borcu olarak ödemek zorunda kaldıkları miktardan şimdilik 5.000,00 TL'nin tahsiline, bakiye kredi borcu için davalıya borçlu olmadıklarının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -89,6 +97,8 @@ Ayrıntıları Hukuk Genel Kurulunun 25.01.2022 tarih, 2019/536 E., 2022/43 K. s
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi gereğince davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/4570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180785800)
 
 Davacı vekili; müvekkilinin .. Cd. .. Apt.
 
@@ -108,6 +118,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 6. HD 2025/3871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193659600)
+
 Davalı vekili süresinde cevap dilekçesi sunmamıştır.
 
 …
@@ -121,6 +133,8 @@ Temyiz olunan Mahkeme kararının asıl ve birleşen davada davalı lehine BOZUL
 …
 
 ## Yargıtay 11. HD 2025/3196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160046300)
 
 Davacı vekili dava dilekçesinde; müvekkili aleyhine davalı ... tarafından iki adet bonoya dayalı olarak icra takibi başlatıldığını, icra takibine konu bonoların müvekkili ile davalılardan ...'in birlikte dava dışı ...'in kullanmış olduğu üretici kredi sözleşmesine kefalet nedeniyle düzenlendiğini, dava dışı asıl borçlunun borcunu ödemediğini, bunun üzerine davalı ...'in borcu ödeyerek bonoları bir tutanakla dava dışı bankadan teslim aldığını, babası olan davalı takip alacaklısı ...’e ciro ettiğini, bonolarda müvekkili ile davalı ...'in hukuken aval veren durumunda olduklarını, bu nedenle müvekkilinin borcun 1/3'ünden sorumlu olduğunu ileri sürerek müvekkilinin icra takibine konu borcun 2/3 oranına isabet eden 3.455.000.000,00 TL’lik (3.455,00 TL) kısmından borçlu olmadığının tespitine ve davalılar aleyhine kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -142,6 +156,8 @@ V.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. HD 2025/2534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165788200)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile birleşen davada maddi ve manevi tazminat davalarının tamamen reddi durumunda nispi vekâlet ücretine değil maktu vekâlet ücretine hükmedilmesi gerektiği gerekçesi ile taraf vekillerinin asıl davaya yönelik istinaf başvurusunun esastan reddine; davacı vekilinin birleşen davaya yönelik istinaf başvurusunun kısmen kabulü ile birleşen davaya ilişkin İlk Derece Mahkemesi kararının vekâlet ücreti yönünden düzeltilmek üzere kaldırılarak birleşen davanın esası hakkında yeniden hüküm kurulmasına, bu doğrultuda; asıl davada pos hesaplarındaki hak ve alacakların temlikine ilişkin sözleşmelerin ve ....
 Noterliğinin 02.05.2018 tarih ... yevmiye sayılı temliknamenin hükümsüzlüğünün tespiti talebinin reddine, ...'ın şahsi kefaletinden kaynaklı bir sorumluluğunun kalmadığının tespiti talebinin aktif husumet ehliyeti bulunmadığından reddine, menfi tespit davasından istirdat davasına dönüşen davada talebin kısmen kabulüyle ... euronun 20.04.2020 tarihinden itibaren 3095 sayılı Kanun'un 4/a maddesi gereğince Devlet Bankalarının euro ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranında temerrüt faizi ile davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, İpoteklerin fekki talebinin davanın konusuz kalması nedeniyle bu hususta karar verilmesine yer olmadığına, birleşen davanın reddine karar verilmiş, karar, taraf vekillerince temyiz edilmiştir.
 
@@ -150,6 +166,8 @@ Noterliğinin 02.05.2018 tarih ... yevmiye sayılı temliknamenin hükümsüzlü
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle asıl ve birleşen davada davacı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/1185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131828500)
 
 Davacı vekili dava dilekçesinde; davalının aynı zamanda oğlu olan müvekkilleri murisi 'nın gerçek dışı borçlandırılarak, müvekkili ...’ın miras ve mal rejimi tasfiyesinden kaynaklı haklarına kavuşmasını engellemeyi amaçladıklarını ve bu doğrultuda muris 'nın annesi davalıya muvazaalı şekilde 10.09.2009 düzenleme, 10.01.2011 vade tarihli 500.000,00 TL miktarlı bono keşide ettiğini, daha sonra vadesinde borcun ödenmediği gerekçesiyle 21.04.2011 tarihinde Kocaeli 4.İcra Müdürlüğü 2011/2734 E.
 
@@ -164,6 +182,8 @@ Davalı vekili cevap dilekçesinde davanın reddini savunmuştur.
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı ... vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/1156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143280900)
 
 Davacı vekili dava dilekçesinde; davacı iş sahibi ile davalı yüklenici arasında 25.05.2018 tarihli eser sözleşmesi imzalandığını, bu sözleşme gereği yapılacak elektrik işlerine karşılık davalıya 9 adet çek verildiğini ancak davalının işi yapmadığını ileri sürerek çekler nedeni ile borçlu olmadıklarının tespitini ve çeklerin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -181,6 +201,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi karar
 
 ## Yargıtay 10. HD 2025/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174631500)
+
 Davacı vekili dava dilekçesinde; icra takibine konu borcun bulunmadığının tespiti, yaşlılık aylıklarından kaynaklanan yersiz aylık borcu olmadığının tespiti, yaşlılık aylığının kesilmesi işleminin iptali, ödenmeyen aylıkların yasal faizleriyle tahsilini talep etmiştir.
 
 …
@@ -197,6 +219,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2024/10577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114297400)
+
 Taşınmaza ve buna ilişkin ayni haklara, aile ve kişiler hukukuna ilişkin ilamlar (HMK 367/2. madde), mahkûmiyete ilişkin ceza ilamlarının tazminat ve yargılama giderlerine ilişkin kısımları, (5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 4. maddesi), Kira tespit ilamları (12.11.1979 tarih 1979/1-3 Sayılı İçtihadı Birleştirme Kararı.), menfi tespit davasına ilişkin ilamlar ( İİK 72. madde.), Yabancı Mahkeme ilamlarının tenfizi hakkındaki kararlar (5718 sayılı Kanun 57/2 ), Sayıştay Kararları (6085 sayılı Sayıştay Kanunu 53. madde), İdare aleyhine açılan haciz veya ihtiyati haciz uygulamaları ile ilgili davalarda verilen kararlar (2577 sayılı İYUK 28/1) kesinleşmeden takibe konu edilemezler. Menfi tespit istemi yargılama aşamasında istirdata dönüşse bile, yasa gereği bu tür ilamların icrası için kesinleşme şartı aranmalıdır.
 
 …
@@ -204,6 +228,8 @@ Taşınmaza ve buna ilişkin ayni haklara, aile ve kişiler hukukuna ilişkin il
 Borçlunun temyiz itirazının kabulü ile yukarıda yazılı nedenlerle Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 02.04.2024 tarih ve 2024/322 E. - 2024/703 K. sayılı kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/6177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083825200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin ticari ilişki kapsamında davalıya 25.000,00 USD bedelli 4 adet çeki verdiğini, ancak karşılığında davalının mal teslimini gerçekleştirmediğini, hayatın olağan akışı gereği 2013 yılında keşide edilen çekler için 2016 yılına kadar işlem yapılmadan beklenemeyeceğini ileri sürerek Bakırköy 5. İcra Müdürlüğünün 2016/2787 sayılı dosyasına konu çekler nedeniyle müvekkilinin davalıya borçlu olmadığının tespitini, tazminatın tahsilini talep etmiştir.
 
@@ -221,6 +247,8 @@ başvurusunun esastan reddine, davalının esasa ilişkin istinaf başvurusunun 
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2024/6085 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045557500)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; bu defa davanın reddine karar verilmiştir.
 
@@ -241,6 +269,8 @@ Mahkemenin 19.02.2020 tarih ve 2018/374 Esas, 2020/153 Karar sayılı kararıyla
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2024/6043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043539000)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile "Somut olayda, mahkemece verilen nihai kararda davacı lehine faiz alacağına hükmedilmediği, her ne kadar davacı vekilince sunulan ıslah dilekçesi ile dava menfi tespitten istirdat davasına ıslah yolu ile dönüştürülmüş ise de mahkemece verilen kararın bu yönde tavzih yolu ile değiştirilmesinin mümkün olmadığı ilgili husunun ancak olağan kanun yolları ile talep edilebileceği belirtilen nedenle ilk derece mahkemesi kararı kaldırılarak talebin reddine dair yeniden hüküm kurulması gerekmiştir." gerekçesiyle "1-)davalı SGKB vekilinin istinaf başvurusunun kabulüyle, 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1-b maddesinin (2) numaralı alt bendi uyarınca Şanlıurfa 3. İş Mahkemesi'nin 2022/360 Esas - 2023/314 Karar sayılı dosyasında verilen 18.09.2023 tarihli tavzih talebinin kaldırılarak, düzeltilerek esas hakkında yeniden karar verilmesi suretiyle;
 

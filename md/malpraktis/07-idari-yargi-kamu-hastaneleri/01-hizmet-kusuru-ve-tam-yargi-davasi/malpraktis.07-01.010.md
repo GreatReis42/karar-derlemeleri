@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2022/5013 E., 2025/1246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162069500)
+
 Uyuşmazlık konusu olayda, davacının yaralanmasına ilişkin meydana gelen olaydan sonra tedavi maksadıyla gittiği Dr. Ersin Aslan Eğitim ve Araştırma Hastanesinde polis tarafından alınan ifadesi neticesinde, 27/07/2019 günü saat 09:00 sıralarında kolluk tarafından tanzim edilen olay yeri görgü tespit ve araştırma tutanağında; olayla ilgili olarak olay yerini gören kameranın olmadığı ve şüpheli şahıs bulunmadığı, şahsın düştüğü yerin yaklaşık 1,5 metre yükseklikte toprak çakıllı zemin olduğu, yolun yapım aşamasında bulunduğunun tespit edilerek olay yerinin çizilen basit krokisine göre yapımı devam eden yolun etrafında herhangi bir uyarı levhası ve yayaların düşmesinin önleyici herhangi bir bariyerin olmadığının dosyada yer alan olay yeri tespit tutanağı ve fotoğraflardan anlaşıldığı, bu durumda davacının yaralanmasına sebep olan olayın meydana geldiği yerde yapılan yol çalışmasının meskun mahal içinde olması ve mahalde yaşayan insanların zarar görmesinin engellemek için gerekli tedbirlerin alınmaması sebebiyle meydana gelen zararın davalı idarenin hizmet kusurundan kaynaklandığı açıktır.
 Hal böyle olunca, hizmet kusurundan kaynaklı davacının zararlarının davalı idarece tazmininin gerektiğinde kuşku bulunmamaktadır.
 
@@ -34,6 +36,8 @@ hususların belirtildiği, ancak davacının raporun tanzim edildiği 26/04/2021
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... gün ve E:... K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/4856 E., 2025/1213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166480500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, davacıların müşterek çocuğunun ileri bir merkeze sevkinin, sağlık personellerinden olan acil tıp teknisyeni ile yapılmasının mevzuata uygun olduğu, Adli Tıp Kurumu Başkanlığı İstanbul Sekizinci Adli Tıp İhtisas Kurulu raporunun hükme esas alınabilir nitelikte olduğu, davacıların müşterek çocuğu ...'nın Bitlis Devlet Hastanesi acil servisine ilk kez başvurduğu 08/02/2015 tarihi ve sonrasında yapılan tetkik, tedavi ve tıbbî müdahaleler ile sevk işleminin tıp kurallarına uygun olduğu, davalı idareye atfedilebilecek bir kusur bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -48,6 +52,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/670 E., 2025/1116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226675100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K... sayılı kararıyla; olaya ilişkin olarak Adli Tıp 3.
 
 …
@@ -59,6 +65,8 @@ KARŞI TARAFIN SAVUNMALARI : Davacılar tarafından, dava konusu tek çocukları
 Dava konusu tazminat isteminin kısmen kabulüne ilişkin .... İdare Mahkemesinin temyize konu ... tarih ve E:..., K...sayılı ısrar kararının ONANMASINA …
 
 ## Danıştay 10. D. 2021/4238 E., 2025/1115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168962700)
 
 Dosyanın incelenmesinden; davacıların murisi müteveffa ...'nun 24/12/2011 tarihinde karın ağrısı şikayetiyle Dr.
 Nafiz Körez Sincan Devlet Hastanesine başvurduğu, burada ...'na Dr. ... tarafından ilk müdahale kapsamında serum takılıp, iğne vurularak sabah saatlerinde taburcu edildiği, ancak karın ağrısının geçmemesi üzerine gece 22.00 sıralarında tekrar hastaneye geldiği, karın bölgesinde şiddetli ağrı olduğunu söylediği, bu defa, hastaya 24/12/2011 tarihi sabah 09.00'dan 25/12/2011 tarihi saat 09.00'a kadar genel cerrahi uzmanı Dr. ... tarafından müdahale edildiği, Dr. ... tarafından hastadan film istenildiği, filmde perforasyon bulgusu ve diğer radyolojik herhangi bir bulgusu olmaması üzerine, hastanın gözleme alındığı ve semptomatik tedavi uygulanmaya başlandığı, ancak hastanede ultason cihazı bulunmadığından, Dr. ... tarafından, hastaya ultrason çekimi yapılamadığı, gece saatlerinde hastanın durumunun iyiye gittiği düşünülerek serumunun çekildiği ve Dr. ... tarafından karın ağrılarının devam etmesi durumunda tekrar hastaneye başvurulması gerektiği ve başka bir hastanede ultrason çektirilmesi gerektiği bildirilerek hastanın 25/12/2011 tarihinde gece saatlerinde taburcu edildiği, 26/12/2011 tarihinde ...'nun hastaneye ex duhul olarak gelmesi ve kendisine yapılan ilk müdahalenin ardından
@@ -74,6 +82,8 @@ Dr. ... tarafından muayenesinin yapılıp damar yolu açıldığı, tetkiklerin
 
 ## Danıştay 10. D. 2021/3472 E., 2025/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169970100)
+
 Davalı idarelerden İstanbul Valiliği tarafından, davanın süresinde açılıp açılmadığının resen tetkikinin gerektiği, davacıya müeyyide uygulanmadan önce, konuyla alakalı inceleme başlatıldığı, muhakkik görevlendirildiği, muhakkik tarafından yapılan inceleme kapsamında işin taraflarıyla görüşüldüğü, eldeki bilgi/belgeler birlikte değerlendirilerek rapor hazırlandığı, hazırlanan rapor doğrultusunda adı geçen kuruluşa müeyyide uygulandığı, idarelerin kamu yararını, kamu hizmetinin etkin şekilde yürütülmesini teminen mevzuatı eksiksiz uygulamak durumunda oldukları, mevzuata uygun hareket ederek dava konusu işlemin tesis edildiği, dava konusu idari işlemin usul ve yasaya uygun olduğu savunulmaktadır.
 
 …
@@ -88,6 +98,8 @@ Acil servise başvuran hastalara, yoğun bakım hizmeti dâhil olmak üzere gere
 
 ## Danıştay 10. D. 2021/4981 E., 2025/1033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213068600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla davanın reddine karar verilmiştir.
 
 …
@@ -99,6 +111,8 @@ TEMYİZ_EDENİN_İDDİALARI : Davacı tarafından, ikinci ameliyatın EMG tetkik
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1748 E., 2025/878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171252500)
 
 Davacı, uygulanan enjeksiyon sonrasında sinir zedelenmesi nedeniyle yürümede güçlük çektiği, fizik tedaviye başladığı ve ameliyat sonrası düzelme olmadığı, üst kemik çıkıntısının sol tarafa kaydığı, burun deliklerinin boyutunun değiştiği iddiası ile 27/11/2017 tarihli dilekçe ile davalı idareye başvurarak uğranılan zararın tazmin edilmesini istemiş, başvurusunun cevap verilmemek suretiyle reddi üzerine bakılan davayı açmıştır.
 
@@ -113,6 +127,8 @@ Yukarıda özetlenen gerekçeyle manevi tazminat isteminin kısmen kabulüne ili
 
 ## Danıştay 10. D. 2021/2945 E., 2025/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169084400)
+
 İlk Derece Mahkemesi kararının özeti:...
 
 …
@@ -125,6 +141,8 @@ TEMYİZ_EDENİN_İDDİALARI : Davacılar tarafından, 07/01/2016 tarihinde Zekai
 
 ## Danıştay 10. D. 2024/979 E., 2025/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213316500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 
 …
@@ -136,6 +154,8 @@ TEMYİZ_EDENİN_İDDİALARI: Davalı idare tarafından, Mahkemece hükme esas al
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı kararının temyize konu kabule ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2021/4315 E., 2025/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166360500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumunca düzenlenen raporda davacıların yakını müteveffa ...'nun tanı, teşhis ve tedavisiyle ilgili olarak gerek Ankara Üniversitesi Tıp Fakültesi İbni Sina Hastanesi gerekse Ankara Numune Eğitim ve Araştırma Hastanesinde yapılan eylemlerin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu ve bu hususta idarelere kusur yüklenemeyeceği nazara alındığında uyuşmazlık bakımından davalı idarelerin hizmet kusurunun bulunduğundan söz edilemeyeceği sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -152,6 +172,8 @@ E.Ç. tarafından öksürük ilacı yazıldığı ve acil servisten taburcu edil
 
 ## Danıştay 10. D. 2021/4246 E., 2025/619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166361200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -165,6 +187,8 @@ E.Ç. tarafından öksürük ilacı yazıldığı ve acil servisten taburcu edil
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/3747 E., 2025/617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166385800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -181,6 +205,8 @@ teşhis edildiği tarihte hangi seviyede olduğu, bu seviyedeki hastalıkta, ...
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2915 E., 2025/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160174500)
+
 Dava konusu istem: Davacı tarafından, ... tarihinde Ondokuz Mayıs Üniversitesi Tıp Fakültesi Hastanesinde sezaryenle gerçekleştirilen doğum sırasında sağ böbreği ile idrar kesesi arasına bir aparatın takıldığı, bu aparatın en fazla 3 veya 4 ay sonra vücuttan alınması gerekirken bu durumun kendilerine söylenmediği operasyon sırasında tutulan raporda yer almadığı, aradan 3 yıl kadar bir zaman geçtikten sonra davacının dayanılmaz ağrılarla doktora gittiği, film çekilince aparatın vücutta fazla kalması sonucu böbreğin deforme olduğunun anlaşıldığı, DJ stentin çıkarıldığı ancak böbreğin eski durumuna gelmesinin mümkün olmadığı ileri sürülerek çalışma gücü kaybı nedeniyle 175.000,00 TL maddi, duyduğu acı ve elem karşılığı 175.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 
 …
@@ -188,6 +214,8 @@ Dava konusu istem: Davacı tarafından, ... tarihinde Ondokuz Mayıs Üniversite
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen reddi ile temyize konu ısrar kararının maddi tazminat istemi yönünden davanın reddine ilişkin kısmının onanması …
 
 ## Danıştay 10. D. 2021/3749 E., 2025/455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165336700)
 
 Davacılar tarafından, dava konusu olayda idarenin hizmet kusurunun bulunduğu, zararının tazmin edilmesi gerektiği, tüm maddi tazminat istemlerinin, bu masrafların SGK tarafından karşılanıp karşılanamayacağı, mutad ve mutad olmayan tedavi giderleri, bakıcı giderleri yönünden bilirkişi incelemesi yaptırılması gerektiği, eksik incelemeye dayalı karar verildiği, maddi tazminat isteminin kabulü gerekirken reddine karar verilmesinin hukuka aykırı olduğu, manevi tazminat istemlerinin tamamının kabulüne karar verilmesi gerektiği ileri sürülmektedir.
 
@@ -202,6 +230,8 @@ Davacılar tarafından, dava konusu olayda idarenin hizmet kusurunun bulunduğu,
 …
 
 ## Danıştay 10. D. 2021/3658 E., 2025/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165337200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun birlikte değerlendirilmesinden; davacıya uygulanan tedavi ve yapılan sevk işlemlerinde idarenin hizmet kusurunun bulunduğuna yönelik bir tespit bulunmadığından, meydana gelen zarardan idarenin sorumlu tutulmasına hukuken olanak bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

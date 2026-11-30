@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121285500)
+
 Davacılar vekili; 05.01.2012 günü ikiz bebeklerinin dünyaya geldiğini, erken doğum nedeniyle bebeklerden ...'nin davalı Hastanesinin yeni doğan ünitesine yatırıldığını, 20.03.2012 tarihinde taburcu edildiğini, 01.06.2012 tarihinde diğer bebekleri Nilüfer Beren'in rahatsızlanması sebebi ile davalı Hastaneye tekrar geldiklerinde doktor tarafından ...'in de muayene edilmesi akabinde bebeğe ROP Evre 5 tanısı konulduğunu, tedavinin bu safhada mümkün olmadığını, davalı yanın ihmalinin ağır derecede olduğunu, ceza davası da açıldığını, ...'in malul kaldığını, muhtemelen hiç göremeyeceğini ileri sürerek, 5.000,00 TL maluliyetten kaynaklanan işgörmezlik tazminatı, 5.000,00 TL bakıcı gideri, 1.000,00 TL tedavi gideri olmak üzere şimdilik 11.000,00 TL maddi tazminatın ayrıca ... yönünden 500.000,00 TL manevi tazminat, ... ve ... için 250.000,00 TL olmak üzere toplam 500.000,00 TL manevi tazminatın haksız eylem tarihi olan 15.02.2012 tarihinden itibaren işleyecek ticari avans faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ce
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2025/128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163672800)
 
 Davacı vekili dava dilekçesinde; davacının yolcu olarak bulunduğu motosiklet ile sigortası bulunmayan araç arasında 23.05.2017 tarihinde meydana gelen kazada müvekkilinin yaralandığını, Gaziantep 1. Asliye Ticaret Mahkemesi için düzenlenmiş 10.05.2018 tarihli raporda Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik hükümlerine göre tanzim edilmiş raporda özür oranının tespit edilemediğini, maluliyetinin zamanla değiştiği ve arttığı alınan rapor ile %5 oranında maluliyeti olduğunun anlaşıldığını, belirsiz alacak davası olarak ikame edilen davada 5.000,00 TL sürekli iş göremezlik tazminatının 27.09.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -54,6 +58,8 @@ Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 10. HD 2024/12875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119531200)
+
 Davalı Kurum vekili cevap dilekçesinde özetle; Kurum işleminde bir hata bulunmadığını beyanla, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -66,6 +72,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2024/12479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172244100)
+
 Davacı vekili dava dilekçesinde; 07.02.2018 tarihinde davalının zorunlu trafik sigortacısı olduğu aracın kusuru ile sebebiyet verdiği kazada araçta yolcu konumunda olan davacının yaralandığını, sigorta şirketince medikal değerlendirme sonucu kısmi bir ödeme yapıldığını ancak medikal firma tarafından ne kadar maluliyet belirlendiği konusunda taraflarına bilgi verilmediğini, ancak kaza sebebiyle müvekkilinde oluşan maluliyet oranının yükseldiğini, Eskişehir Osmangazi Sağlık Uygulama ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından 09.11.2021 tarihinde düzenlenen raporda özür oranının %24,3 olarak tespit edildiğini ve bu oranın artan maluliyet niteliğinde olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 40.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsilini talep etmiştir.
 
 …
@@ -77,6 +85,8 @@ Davalı vekili cevap dilekçesinde; başvuran tarafından arabuluculuk yoluna ba
 Açıklanan nedenlerle; taraflar arasındaki ihtiyari arabuluculuk dosyasında ödemeye esas alınan maluliyet raporu ile arabuluculuktaki anlaşmadan sonra davacının gördüğü tedavi ile yapılan tetkiklere ilişkin tedavi belgeleri de temin edildikten sonra, eldeki davaya konu maluliyet artışı (yeni olgu) iddiasının dayanağı olan rapordaki arazların irdelenmesi, arabuluculuk anlaşma tarihinden sonra davacının maluliyetinde artış olup olmadığı ve varsa bu artışın oranı üzerinde duran ve bu artışın maluliyette gelişen durum (artış- yeni olgu) olup olmadığını özel olarak inceleyen, maluliyette gelişen durum olduğunun tespiti halinde bu yeni olgunun ortaya çıktığı tarihi net biçimde belirleyen Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik ve cetvellerine göre düzenlenecek maluliyet raporu alınıp oluşacak sonucuna göre karar verilmesi için İtiraz Hakem Heyeti kararının bozulması gerektiği kanaatinde olduğumdan, sayın çoğunluğun onama kararına katılmıyorum.
 
 ## Yargıtay 4. HD 2024/11006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115070300)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 24.04.2020 tarihinde yaptığı trafik kazası sonucu araçta yolcu olarak bulunan müvekkilinin malul kaldığını, arabuluculuk anlaşması sonucu sigorta şirketi tarafından müvekkiline 104.120,00 TL sürekli iş göremezlik, geçici iş göremezlik tazminatı ve geçici bakıcı gideri ödemesi yapıldığını, tazminat ödemesi yapıldıktan sonra müvekkilinin geçirdiği ameliyat sonrası sürekli iş göremezlik oranında %4 artış olduğunu, artan maluliyet nedeniyle sigorta şirketine yapılan başvuruya red cevabı verildiğini belirterek fazlaya ait ve munzam zarardan kaynaklanan talep hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatı ile yargılama gideri olarak kabul edilecek olan vekalet harcı, vekalet pulu, komisyona başvuru ücreti, bilirkişi ücreti, adli tıp rapor ücreti ve takdir edilecek yol masrafının ve AAÜT madde 17/2 hükmü gereği vekalet ücretinin tam miktar üzerinden hesaplanarak davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 97.869,96 TL’ye yükseltmiştir.
 
@@ -95,6 +105,8 @@ nedeniyle 16.11.2021 tarihinde temerrüdün gerçekleştiği belirtilerek hükme
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101120800)
 
 Davacılar vekili dava dilekçesinde;
 24.08.2017 tarihinde müvekkillerinden ..., ... ve ...'ın davalı şirkete ait otobüste yolcu olarak bulunduğunu, sürücünün direksiyon hakimiyetini kaybetmesi sonucu tek taraflı trafik kazası meydana geldiğini, kazada 8 kişinin öldüğünü, 35 kişinin de yaralandığını, kaza neticesinde müvekkillerinden ...'ın çene kemiğinin kırıldığını, yüzünde sabit eser kaldığını, ...'in basit tıbbi müdahale ile giderilemeyecek derecede yaralandığını, ...'in ise çok ağır surette yaralandığını, uzun süre yoğun bakımda kaldığını, konuşma yeteneğini yitirdiğini, motor değerlerinin halen çok düşük olduğunu, epilepsi nöbetleri olduğunu, bakıcı olmaksızın yaşamasının mümkün olmadığını, bu süreçte müvekkillerinin yüksek miktarda harcama yaptığını, manevi zarara uğradığını, davacılardan ...'nın da annesinin bakımını üstlenip anne sevgi ve şefkatinden yoksun kalması nedeniyle büyük üzüntü yaşadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere müvekillerinin maddi zararları nedeniyle herbiri için şimdilik 1.000,00'er TL olmak üzere toplam 3.000,00 TL'nin ve manevi tazminat olarak ... için 50.000,00 TL, ... için 100.000,00 TL, ... için 100.000,00 TL ve ... için 600.000,00 TL'nin kaza tarihinden
@@ -115,6 +127,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar�
 
 ## Yargıtay 4. HD 2024/8056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112881900)
+
 Davacı vekili dava dilekçesinde; 14.07.2020 tarihinde davacının yolcu olarak bulunduğu davalı nezdinde ZMSS poliçesi olan aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını, davacı taraf ile davalı ... şirketinin arabuluculukta anlaştığını, davalının davacıya ödeme yaptığını ancak anlaşma tarihinden sonra davacının kazadan kaynaklı sakatlıklarına ilişkin yeni operasyonlar geçirdiğini, davacının maluliyetinde artış meydana geldiğini, davalının ödemesinin eksik olduğunu, dava dilekçesinin ekinde sundukları Dokuz Eylül Üniversitesi Tıp Fakültesi Araştırma Uygulama Hastanesi Adli Tıp Anabilim Dalı Başkanlığının 15.09.2021 tarihli raporuna göre davacının % 23 oranında maluliyetinin bulunduğunu, bakiye tazminat talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +145,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 10. HD 2024/7636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064401200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı Kurumda 4 aydır çalışmakta iken 10.10.2012 tarihinde davalı şirkete ait ... plakalı araç ile bir arızanın onarımı için ... ilçesine gitmekle görevlendirildiğini, söz konusu aracın arızalı olduğunu bilen müvekkilinin durumu araçlardan sorumlu bulunan ... adlı şahsa bildirdiğini, ancak bu araç haricinde bir araç olmaması sebebi ile kendilerinden işin bu araçla takibinin istendiği, müvekkilinin arkadaşı ... ile yola çıktığını, yolda iş kazası meydana geldiğini, yaşanan olayın müvekkilinin ilk tıbbi müdahalelerinin tamamlanmasının ardından SGK'ya bildirildiğini, SGK'nın meydana gelen iş kazası ile ilgili olarak işveren tarafından kendilerine herhangi bir bildirim yapılmadığını beyan ettiğini, kazaya karışan araca ait sigorta süresinin 15.02.2012 tarihinde dolduğunu ve müvekkilinin edindiği bilgiye göre bu araca ait sigortanın yenilenmediğini, iş kazası sonucu sürekli iş göremez durumuna gelen sigortalının iş gücü kaybı nedeniyle cismani zarara uğradığını, müvekkili lehine 122.525,18 TL maddi ve 50.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -142,6 +158,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının müvekkil şirket çalı
 Diğer taraftan 6100 sayılı Hukuk Muhakemeleri Kanunu’nun yürürlüğe girmesi üzerine usulü müktesep hakkın yeniden kavram olarak değerlendirilmesi gerekir. Zira kanunun kısmi dava başlığı taşıyan 109. Maddesinin son fıkrasında açıkça “Dava açılırken, talep konusunun kalan kısmından açıkça feragat edilmiş olması hâli dışında, kısmi dava açılması, talep konusunun geri kalan kısmından feragat edildiği anlamına gelmez.” düzenlemesine yer verilmiştir. Görüldüğü gibi kısmi miktar talep eden davacı, fazlaya ilişkin haklarını saklı tutmadığı ve açıkça da bakiye kısmından feragat etmedikçe geri kalan kısmını ek dava(veya ıslah) yolu ile edebilmektedir. O halde yargılama sırasında davacı tarafın kusur oranına, iş göremezlik oranına itiraz etmemesi, açıkça da feragat etmediği sürece kusur veya maluliyet oranının daha sonra lehine değişmesi halinde bakiyesini talep etme hakkı doğduğundan, usulü kazanılmış hak teşkil etmeyecektir.
 
 ## Yargıtay 4. HD 2024/7148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109887700)
 
 Davacı vekili dava dilekçesinde; davalıya sigortalı aracın, yaya haldeki müvekkiline çarpması sonucunda davacı çocuk Ada'nın yaralandığını, davadan önce sigorta şirketine başvurduklarını ancak ödeme yapılmadığını, bu sebeple fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 15.001,00 TL sürekli iş göremezlik tazminatının faizi ile birlikte davalı taraftan tahsilini talep etmiştir.
 
@@ -161,6 +179,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 4. HD 2024/6166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108195300)
+
 Davacı vekili dava dilekçesinde; 17.02.2013 tarihinde meydana gelen trafik kazası sonucunda, yolcu olan müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -177,6 +197,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle, dava
 
 ## Yargıtay 3. HD 2024/4296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117699500)
+
 Davacı vekili; müvekkilinin ... Madencilik İşletme Ltd Şti'nin yer altı linyit madeni kömür ocağında çalışmakta iken 16.01.2006 tarihinde gözüne kömür parçası ve çamur gelmesi neticesinde iş kazası geçirdiğini, bir gözündeki görme işlevini kaybettiğini, davalı Göz Hastalığı Uzmanı tarafından yeterli dikkat ve özen gösterilmediğini, yapılan tedavinin iyileşme sağlamayarak tam tersine durumunu kötüleştirdiğini, eksik ve yanlış tedavi nedeniyle, görme kaybının önlenemediğini, görme kaybı oluşmasında kusur ve ihmali bulunan davalı doktor tarafından maddi ve manevi olarak zarara uğratıldığını ileri sürerek; fazlaya ilişkin dava ve hakları saklı tutularak 100,00 TL maddi, 100.000,00 TL manevi olmak üzere toplamda 100.100,00 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -188,6 +210,8 @@ Davalı vekili; davacının iddialarının doğru olmadığını, davacının 10
 Mahkemenin 04.02.2016 tarihli ve 2015/451 E., 2016/130 K. sayılı kararıyla; Adli Tıp Kurumu raporunda davacının kaza öncesi ve kaza sonrasında gözünde meydana gelen görme kaybında davalı tarafından yapılan tedavinin maluliyette bir rol oynamadığı, maluliyetin artmasında hekim uygulamalarının katkısının bulunmadığı belirtildiği, davalının kusurunun bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2024/4285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125320900)
 
 Davacı vekili; müvekkilinin 19.09.2010 tarihinde davalı hastaneye başvurarak iki yıldır sürmekte olan bel ve sol bacak ağrısı nedeniyle tedavi olmak istediğini, yapılan tetkikler sonucu acil ameliyat olmasının önerildiğini ve ertesi gün ameliyata alındığını, ameliyattan sonraki gün iyi olduğu söylenerek çelik korse ile taburcu edildiğini ancak ağrılarının artarak devam etmesi üzerine tekrar hastaneye başvurduğunu ve yapılan tetkikler sonucu ilk ameliyatın başarısız olduğu anlaşıldığından 13.10.2010 tarihinde tekrar ameliyata alındığını, ameliyattan sonraki ikinci gün daha da ağırlaşarak yürümekte zorluk çekmeye başladığını, yapılan tetkikler sonucu ilk ameliyattan önce yarım santim olan omur açıklığının ikinci ameliyattan sonra iki santime çıktığının anlaşılması üzerine 15.10.2010 tarihinde üçüncü kez ameliyata alındığını, iyileşmemesine rağmen 29.10.2010 tarihinde hastaneden taburcu edildiğini, şiddetli ağrılarının devam etmesi üzerine davalıları aradığını ve kendisine 6 ay sonra düzeleceğinin ve günde iki kez ağrı kesici ve B12 vitamini içmesinin söylendiğini, bunlara rağmen iyileşmeyen müvekkilinin Irak'ta gitmiş olduğu hastanelerde yapılan tetkikler sonucu ameliyatının
 başarısız olduğunun anlaşıldığı, Maslak ...

@@ -26,7 +26,7 @@ Davalı vekili cevap dilekçesi ile; davacı iddialarını kabul etmediklerini, 
 
 …
 
-Mahkemece, iddia, savunma, toplanan deliller uyarınca; alınan grafolog bilirkişi raporunda "bankacılık hizmetleri sözleşmesi” başlıklı belge aslı üzerinde bulunan "müşteri/yetkili imzası" bölümünde “sedat kaya" adına atfen atılı bulunan imzaların, Sedat Kaya'nın eli ürünü olduğu, bankacı bilirkişi tarafından tanzim edilen 26/10/2021 tarihli ek raporda özetle; davacı ...'nın; 27/07/2018 dava tarihi itibariyle toplam borç tutarının 573.947,64 TL, 14/01/2019 taşınmazların satış tarihi itibariyle borcunun, 603.573,39 TL olduğunun bildirildiği, bilirkişiler tarafından tanzim edilen kök ve ek raporlarda davaya konu hususlar gerekçeli, ayrıntılı olarak açıklanmış, raporların mahkemece hükme esas alınmaya yeterli olduğu kanaatine varılarak, davacının, ilgili icra dosyasına dayalı olarak davalı tarafa borcunun devam ettiği/borçlu olduğu tespit edilmekle birlikte davanın reddine, yasal şartları oluşmadığından davalı tarafın kötüniyet tazminatı talebinin reddine karar verilmiştir.
+Mahkemece, iddia, savunma, toplanan deliller uyarınca; alınan grafolog bilirkişi raporunda "bankacılık hizmetleri sözleşmesi” başlıklı belge aslı üzerinde bulunan "müşteri/yetkili imzası" bölümünde “sedat kaya" adına atfen atılı bulunan imzaların, ...'nın eli ürünü olduğu, bankacı bilirkişi tarafından tanzim edilen 26/10/2021 tarihli ek raporda özetle; davacı ...'nın; 27/07/2018 dava tarihi itibariyle toplam borç tutarının 573.947,64 TL, 14/01/2019 taşınmazların satış tarihi itibariyle borcunun, 603.573,39 TL olduğunun bildirildiği, bilirkişiler tarafından tanzim edilen kök ve ek raporlarda davaya konu hususlar gerekçeli, ayrıntılı olarak açıklanmış, raporların mahkemece hükme esas alınmaya yeterli olduğu kanaatine varılarak, davacının, ilgili icra dosyasına dayalı olarak davalı tarafa borcunun devam ettiği/borçlu olduğu tespit edilmekle birlikte davanın reddine, yasal şartları oluşmadığından davalı tarafın kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
 
@@ -37,6 +37,8 @@ Davacı vekili istinaf dilekçesi ile; kefaletin geçerliliği, uygulanan faiz o
 Bursa 8. İcra Müdürlüğünün ....Esas sayılı dosyası üzerinden yapılan takipte davacıdan 60.000,00 TL asıl alacak, 10.136,64 TL faiz, BSMV ve masraf talep edilmektedir. Davacı tarafından ileri sürülen hukuki sebepler kefaletin geçersizliğine, takipte istenen borcun miktarına yönelik borçtan sorumlu olunmadığı nedenine dayalı olduğundan dava başlangıcında alınması gereken peşin harç, asıl alacak yanında takipte talep edilen fer'i alacak kalemleri üzerinden olmalıdır. Dava açılışında davacı tarafından asıl alacak üzerinden peşin harç yatırılmıştır. Mahkemece 10.136,64 TL alacak yönünden 492 sayılı Harçlar Kanunu’nun 30 ve 32. maddeleri uyarınca davacı yana süre verilip, eksik harcın yatırılmaması halinde de, HMK'nın 150. maddesi gereğince işlem yapılması, harç ikmalinin yapılması halinde yargılamaya devam ile sonuca gidilmesi gerekirken, kamu düzenine ilişkin harç ikmali yapılmaksızın yazılı şekilde davanın reddine karar verilmesi doğru görülmemiştir.
 
 ## İstanbul BAM 13. HD 2025/916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147181700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/03/2025 tarih ve 2023/712 Esas - 2025/293 Karar sayılı kararında;"Dava, kefalet sözleşmesinde eş rızasının bulunmamasına dayalı menfi tespit istemine ilişkindir. Marmara Kaymakamlığı Mal Müdürlüğünün 25/05/2024 tarihli cevabi yazısında; davacının 31/12/2020 tarihinde işi terk ettiği, 213 sayılı Vergi Usul Kanunu'nun 176 ve 177.
 
@@ -49,6 +51,8 @@ Maddesine göre taraf teşkili sağlanmadan karar verilmesi usul ve yasaya aykı
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacı tarafın istinaf başvurusunun USULEN KABULÜ ile; Bakırköy 4. Asliye Ticaret Mahkemesi'nin 12/03/2025 Tarih ve 2023/712 Esas - 2025/293 Karar sayılı kararının HMK'nın 355. ve 353/1-a-4 maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159313200)
 
 Davalı banka vekili cevap dilekçesinde özetle; davalı banka ile dava dışı ... İnş.
 
@@ -63,6 +67,8 @@ Taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince
 
 ## Ankara BAM 21. HD 2025/764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159355000)
+
 Davalı Banka vekili Ankara Aile Mahkemesine sunduğu cevap dilekçesinde özetle; müvekkili ... AŞ'nin ...
 
 …
@@ -74,6 +80,8 @@ Davacı vekili istinaf dilekçesinde özetle; yerel mahkemenin çoğunluk karar�
 İncelenen ipotek akit tablolarında aile konutu olduğu için eş muvafakatinin bulunduğu görülmekle, her ne kadar Aile Mahkemesi yargılaması kapsamında alınan bilirkişi raporlarında iş bu ipotek tesisi için verilen eş muvafakatine ilişkin belgelerde imza incelemesi yapılmış ise de, davacının talebinin ipoteğin geçersizliği olmayıp, dahili davalı eş ile davalı banka arasında imzalanan kefalet sözleşmesinin eş rızası alınmadığı için geçersiz olduğunu yönünde olduğu, bu bağlamda davacının talebinin ve dava sonucu ulaşmak istediği sonucun , dosya numarası bildirilen icra takipleri dolayısıyla İİK 72 madde uyarınca borçlu olmadığının tespitine ilişkin olmayıp, icra takibinin dayanağı olan hukuki ilişkinin yani 24/12/2012 tarihli 8.000.000,00 TL bedelli ve 09/04/2014 tarihli 16.000.000,00 TL bedelli genel kredi sözleşmelerine kefil olan davacının eşi dahili davalı ...'in kefaletinin geçersiz olduğunun tespiti olduğu anlaşılmıştır.
 
 ## Adana BAM 9. HD 2025/755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138680600)
 
 Davalı vekilinin cevap dilekçesinde özetle; Davaya konu kredi sözleşmesinde davacı tarafın müteselsil kefil olduğunu, dava dışı ...'nin borcunu ödememesi üzerine hem borçlu hem de kefil hakkında icra takibine geçildiğini, borca süresi içerisinde itiraz etmediğini, takibin kesinleştiğini, menfi tespit davası açılmasının hakkaniyet kurallarına aykırı olduğunu belirterek açılan davanın davanın reddini talep ve beyan etmiştir.
 
@@ -95,6 +103,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 
 ## Ankara BAM 21. HD 2025/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159407400)
+
 Mahkemece; tefrik edilen davanın menfi tespit davası olduğu, dava şartı arabuluculuğa ilişkin, konusu bir miktar para olan menfi tespit davalarında arabuluculuğa başvuru şartının 01/09/2023 tarihinden itibaren dava şartı olduğu, her ne kadar davalı vekilince arabuluculuğa başvurduklarına ilişkin tutanak sunulmuş ise de, sunulan tutanağın Ankara Banka Alacakları İcra Dairesinin 2023/98039 takip sayılı dosyasına yapılan itirazın iptali istemine ilişkin olduğu ve aynı arabuluculuk görüşmesinde davacının karşı dava olarak eldeki menfi tespit davasının görüşülmesine muvafakat etmediği, davacının "menfi tespit" davasına yönelik dava ikame edilmeden önce arabuluculuğa başvurulmadığı gerekçesiyle; "6325 sayılı Kanunun 18/A-2 maddesi ile HMK'nın 115/2. maddesi gereğince, davanın, dava şartı yokluğu sebebiyle usulden reddine" ilişkin karar verilmiş, karara karşı davacı tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -111,6 +121,8 @@ Davacı istinaf dilekçesinde özetle; davalı banka tarafından, söz konusu GK
 Ankara 7. Asliye Ticaret Mahkemesi'nin 06/06/2024 tarih ve 2024/423 Esas 2024/388 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154804200)
 
 Davacı vekili dava dilekçesinde özetle; davacı ile dava dışı asıl borçlu arasında akdedilen 30/05/2018 tarihli 25.000.000,00 TL tutarlı, 05/08/2019 tarihli 25.000.000,00 TL tutarlı ve 09/06/2020 tarihli 50.000.000,00 TL tutarlı kredi sözleşmelerinden dolayı müvekkili şirketin sorumluluğunun bulunmadığını, bankanın krediye asıl borçluya kullandırdığını, müvekkilinin kredi sözleşmelerinden doğan kefaletinin geçersiz olduğunu, davacı bankanın elinde asıl borçlu tarafından verilmiş farklı ve çok değerli taşınmazlar üzerinde ipotekler bulunduğunu, alacağını tümüyle karşılayan rehinle temin edilmiş olmasına rağmen davacı bankanın kefile karşı takip yapmasının hukuka aykırı olduğunu, takip dayanağı olarak gösterilen kredi çerçeve sözleşmesindeki kefaletin yetkisiz temsilci tarafından imzalandığından geçersiz olduğunu, takip dayanağı olarak gösterilen kredi çerçeve sözleşmesindeki yazılardaki imzanın atıldığı tarihlerde müvekkili şahısların şirket ortağı olmadıklarını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin dava konusu sözleşmelerden dolayı karşı davalı bankaya borçlu olmadığının tespitini karar verilmesini talep ve dava etmiştir.
 
@@ -145,6 +157,8 @@ A.Ş.'nin ve davalının bankaya doğmuş ve doğacak borçlarının teminatın�
 
 ## Ankara BAM 21. HD 2025/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152162300)
+
 Davalı vekili cevap dilekçesinde özetle; davacılar tarafından keşide edilerek müvekkiline sunulan vekaletnameye göre kredinin yetkili kişi tarafından kullanıldığını, kullanılan kredinin bch kredisi olduğunu, 24/12/2017 tarihinden bu yana farklı tarihlerde kullanılan kredilerin şirketin bilgisi dışında kullanıldığı iddiasının hayatın olağan akışına aykırı olduğunu, davacının iradesi dışında kullanıldığını ileri sürdüğü krediyi bir yıl boyunca harcadığını, kredinin varlığından habersiz olmadığını, dava konusu hesap üzerinde yapılan işlemler karşısında herhangi bir ihtirazi kayıt ileri sürmediğini, çek sorumluluk bedellerinin sözleşme gereğince müvekkili tarafından talep edilebileceğini, takip tarihinden sonra davacı tarafından bazı çeklerin iade edildiğini, cevap dilekçesi tarihi itibarıyla 7 adet çek yaprağının iade edilmemiş durumda bulunduğunu, 7.840,00 TL bedelin depo edilmesi gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -156,6 +170,8 @@ Mahkemece, davacıların davalı bankadan kredi kullandıkları, kullanılan kre
 Anılan icra takip dayanağı genel kredi sözleşmesi incelendiğinde, davalı banka ile davacı şirket arasında 15/11/2012 tarihli 1.000.000,00 TL limitli genel kredi sözleşmesi imzalandığı, davacı ...'in sözleşmede aynı tarihte, 1.250.000,00 TL limit ile müteselsil kefil sıfatıyla imzasının bulunduğu, kefilin eş rızasının alındığı, kefaletin sözleşme tarihinde yürürlükte bulunan TBK'nun 583 vd. maddelerindeki koşullara uygun olduğu dosya içeriğiyle sabittir.
 
 ## İzmir BAM 11. HD 2025/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125660600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacı davası ile; dava dışı asıl borçlunun birden fazla kredi borcu olduğunu, kendisine önceden imzalatılan kefalet sözleşmesinin sonraki kredilere de kefalet olarak kullanıldığı, kendisinin yeterince aydınlatılmadan kefalet sözleşmesinin imzaladığını belirterek borçtan sorumlu olmadığını iddia etmiş, 09.10.2014 tarihli kredi sözleşmesine davacının aynı tarihli kefalet sözleşmesi ile kefil olduğu, eşinin de aynı tarihli muvafakatnamesinin dosya içerisinde bulunduğu, kefalet sözleşmesi ve eşin muvafakatnamesinin incelenmesinde 100.000,00 TL ile sınırlı olmak üzere asıl borçlunun kullandığı ya da kullanacağı nakdi/gayrinakdi tüm borçları kapsadığı, davacı tarafın eş muvafakatinin doğmamış borçları kapsayacak şekilde verilmesinin mümkün olmadığı yönündeki savunması yerinde olmadığı, davacı ve eşinin 100.000 TL ile sınırlı olarak ve açıkça doğacak tüm borçları kapsayacak şekilde sözleşmeye imzaladıklarını, muvafakatnamenin sadece ileride imzalanacak olan tüm kefalet sözleşmelerini kapsaması mümkün değilken, aynı kefalet sözleşmesi kapsamında kullandırılacak tüm borçları
 miktarla sınırlı olarak temin edeceğini, alınan rapor ile borç kalemlerinin ayrı ayrı hesaplandığı gerekçesiyle davanın kısmen kabulü ile, davacının Aydın İcra Müdürlüğünün 2021/37734 Esas sayılı takibi nedeniyle faizin BSMV'si kaleminden 268,50 TL borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine karar verilmiştir.
@@ -169,6 +185,8 @@ GEREKÇE : Dava, kefaletin geçersizliği nedeniyle genel kredi sözleşmesinden
 Aydın Asliye Ticaret Mahkemesince verilen 14.06.2022 gün ve 2022/92 E. 2022/440 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127364600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili aleyhinde 24/06/2013 tarihli kredi sözleşmesine istinaden 1.612.575,35 TL'nin tahsili amacıyla Ankara 9. İcra Müdürlüğünün 2014/14567 sayılı dosyası ile takip başlatıldığını, takibe dayanak kredi sözleşmesinde eş muvafakati bulunmadığından geçersiz olduğunu ve müvekkilinin sorumlu tutulamayacağını, davalının takipte kötü niyetli olduğunu iddia ederek müvekkilinin Ankara 9. İcra Müdürlüğünün 2014/14567 sayılı dosyasında borçlu olmadığının tespitine, %20'den az olmamak üzere tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -189,6 +207,8 @@ Uyuşmazlık; 24/06/2013 tarihli kredi sözleşmesindeki davacının kefaletinin
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117323300)
 
 Yerel mahkemece verilen karar ile; " ....
 

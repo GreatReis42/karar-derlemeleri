@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2013/28408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54222000)
+
 Somut olayda menfi tespit davasında verilen tedbir kararı gereğince borçlu tarafça yatırılan %50 teminat karşılığında takip tedbiren durdurulmuştur. Borçlu tarafça bu teminatın haricinde dosya borcunun tamamının icra dosyasına depo edilmesi halinde alacaklının dosya alacağı ile menfi tespit davasının lehine sonuçlanması durumunda alacağını geç almış bulunmaktan doğacak zararı garanti altına alınmış olacaktır. Haczin amacı, borcun tahsilinin sağlanması olup, borçluyu taciz ederek ya da baskı kurarak ödemeye zorlama maksadıyla haciz yapılamayacağı gibi, teminat ile birlikte dosya borcunun tamamının icra dosyasına yatırılması halinde de daha önce konulmuş hacizlerin kaldırılması gerekir. Aksi halin varlığı başta İİK'nun genel mantığına ve 85/son maddesi hükmüne açıkça aykırılık teşkil edeceği gibi, temel hak ve özgürlüklerin korunması ilkesine de ters düşer. O halde mahkemece, şikayetin kabulüne karar verilmesi gerekirken yazılı gerekçeyle istemin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/23890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52799200)
 
 Alacaklının 08/10/2010 tarihinde bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı, borçlunun teminat senedi iddiası ile icra mahkemesine başvurması sonucu Ankara 9. İcra Mahkemesinin 24/11/2011 tarih ve 2010/1109 E.- 2011/1087 K.sayılı kararı ile İİK.nun 170/a maddesi gereğince iş bu takibin iptaline karar verildiği, bu arada borçlu tarafından yine takip dayanağı senedin teminat amaçlı verildiği iddiası ile 09/11/2010 tarihinde açılan menfi tespit davasının Ankara Asliye Onbirinci Ticaret Mahkemesince 16/04/2012 tarih ve 2011/329 E.-2012/97 K.sayılı kararı ile reddine karar verildiği, kararın 31/10/2012 tarihinde kesinleştiği; menfi tespit davasının reddi üzerine alacaklı tarafından aynı senede dayalı olarak 14/05/2012 tarihinde yeniden kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı görülmektedir.
 
@@ -38,6 +42,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/31535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56877800)
+
 Anılan hacizlerden sonra, Karadeniz Ereğli 1. Asliye Hukuk Mahkemesi’nin 2011/350 Esas No’lu dosyası ile borçlunun menfi tespit davası açtığı ve yargılama sırasında İİK’nun 72/2. maddesi hükmüne uygun olarak 05.08.2011 tarihinde takip konusu alacağın %15’i oranında teminat karşılığı icra takibinin durmasına karar verildiği ve aynı tarihte belirtilen tutar kadar nakdi teminatın mahkeme veznesine yatırıldığı; tedbir kararının uygulanması için de icra müdürlüğüne talepte bulunulduğu anlaşılmaktadır.
 
 …
@@ -45,6 +51,8 @@ Anılan hacizlerden sonra, Karadeniz Ereğli 1. Asliye Hukuk Mahkemesi’nin 201
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/9707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56535700)
 
 Asliye ticaret mahkemesinin takibe konu kararının incelenmesinde menfi tespit davası niteliğinde olduğu ancak istirdat davasına dönüştüğü tahsil edilen 231.626.76 TL nin davalı (borçludan) tahsiline karar verildiği bu kararın taraflarca temyiz edilmesi üzerine Yargıatay 11. Hukuk Dairesinin 14.10.2008 tarih 2007/3126 esas 2008/11741 karar sayılı kararıyla davalı borçlunun tüm temyiz itirazlarının reddedilerek sadece davacı alacaklı yararına bozulduğu anılan bozma kararında istirdata hükmedilen bedelle ilgili faize ve ayrıca icra inkar tazminatına hükmedilmesi gerektiğinin belirtildiği ve yine tarafların karar düzeltme istemlerinin 27.02.2009 tarihinde reddedildiği şikayete konu icra takibinin ise 02.06.2009 tarihinde başlatıldığı görülmüştür.
 
@@ -54,17 +62,23 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2012/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58363900)
+
 Şu hale göre şikayetçi borçlu yönünden 18.7.2007 tarihli icra takip işleminden 24.6.2008 tarihli menfi tespit dava tarihine kadar zamanaşımını kesen bir işleme rastlamadığından TTK.nun 726.maddesinde öngörülen 6 aylık zamanaşımı süresi geçmiştir. Mahkemece bu borçlu yönünden zamanaşımı kabul edilerek icranın geri bırakılmasına karar verilmesi gerekirken şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/27756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66209400)
+
 Kocaeli Asliye Hukuk mahkemesince verilen menfi tespit ilamına dayanılarak borçlu hakkında yapılan ilamsız takip itiraz edilmeksizin kesinleşmiştir. Gönderilen takip dosyası fotokopileri arasında, borçluya ödeme emrine tebliğine ilişkin tebligat parçasına rastlanılmamıştır. Bu itibarla şikayetin yerindeliğini denetlemek mümkün olmamıştır. Ancak borçlu vekili, vekille takip edilen işlerde tebligatın vekile yapılması gerektiğinden bahisle usülsüz tebliğ edilen ödeme emrinin iptali isteği ile icra mahkemesine başvurmuştur. İtiraz ve şikayet takip hukukuna özgü tarafları, konuları ve sonuçları birbirinden tamamiyle farklı müesseseler olup başvuru şikayet niteliğinde olmakla İİK'nun 18. maddesi koşullarında esasının incelenerek bir karar verilmesi gerekirken itirazın süresini ve şeklini düzenleyen İİK'nun 62. maddesi hükmünden bahisle davanın reddine dair hüküm tesisi isabetsizdir. Bu nedenle kararın bozulması gerekirken sehven onandığı görülmekle borçlunun karar düzeltme isteğinin kabulüne karar verilmesi gerekmiştir.
 
 SONUÇ : Borçlunun karar düzeltme isteğinin kabulü ile 12. Hukuk Dairesinin 11.07.2011 tarih ve 2011/425-15198 sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 12. HD 2008/17459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70390100)
 
 İİK.’nun 72/5 maddesinde menfi tespit davası borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade olunacağı hükme bağlanmıştır. Somut olayda şikayete konu takip için Ankara Asliye 7.Ticaret Mahkemesine açılan menfi tespit davası 05.10.2006 tarihinde borçlu lehine sonuçlanmış, karar 20.11.2007 tarihinde kesinleşmiştir. Bu durumda mahkemece şikayetin kabulüne karar verilmesi gerekirken olayda uygulama yeri olmayan İİK.’nun 40.maddesi gerekçe gösterilerek istemin reddi isabetsizdir.
 
@@ -171,6 +185,8 @@ Sayılı ilamında da bu hususun vurgulandığı ve " senette düzenleyenin imza
 
 ## Kayseri BAM 6. HD 2026/1033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208429100)
+
 Şubesinden talep edilen belgeler temin edilememiş; dolayısıyla Banka ile asıl borçlu arasında imzalanan bir sözleşme olup olmadığı, Sözleşme imzalandığı esnasında aynı anda senette imzalanıp imzalanmadığı, Sözleşme imzalandı ise sözleşmeye istinaden kredi kullandırılıp kullandırılmadığı, Banka tarafından kullandırılan ve ödenmeyen krediler bulunup bulunmadığı konularında Bilirkişi Tarafından görüş belirtilemediğini, Kayseri Cumhuriyet Başsavcılığının 28.11.2024 Tarihli, 2024 / 37968 Soruşturma ve 2024 / 39691 Karar Sayılı soruşturmaya yer olmadığına dair kararında Kayseri 2. Asliye Ticaret Mahkemesine ...bank Tarafından cevap verilmemesinin ihmal suretiyle görevi kötüye kullanma suçuna vücut vermeyeceği, görevi kötüye kullanma suçunun yasal unsurlarının oluşmadığı, 5326 Sayılı Kabahatler Kanununun 32. Maddesine göre emre aykırı kabahat davranışı olduğu sonuç ve kanaatine varılarak kamu adına soruşturma yapılmasına yer olmadığına dair hüküm tesis edildiğini, ... Plaka Sayılı Traktörün 161.000,00-TL'ye ihale edilmesi sonucunda Kayseri 4.
 İcra Hukuk Mahkemesinin 2021 / 187 Esas Sayılı dosyası kapsamında Müvekkil ...'a herhangi bir para iadesi olmadığını, davadaki aleyhe olan hususları kabul etmemekle beraber davayı dava dilekçede fazlaya ilişkin haklar saklı kalmak kaydıyla ikâme edilmesi nedeniyle dava değeri 20.10.2025 Tarihinde şu şekilde belirlendiğini, Haciz Tarihinden itibaren Müvekkil ... Traktör kullanamadığından Tazminat Talebi İçin; 50.000,00-TL olan talebinde değişiklik yapılmadığını, ... Plaka Sayılı ... Model ...Markalı Traktörün güncel piyasa değeri Tazminat Talebi İçin; 50.000,00-TL olan talebi 950.000,00-TL yükseltilerek 1.000.000,00-TL olarak belirlendiğini, Kayseri Banka Alacakları İcra Dairesinin ... Esas Sayılı Dosyası \[Takip Çıktısı : 311.223,44-TL] Hakkındaki Menfi Tespit Davası İçin; 10.000,00-TL olan talebi 301.223,44-TL yükseltilerek 311.223,44-TL olarak belirlendiğini, traktörün Güncel Piyasa Değeri Tazminatı yönünden 16.223,62-TL Tamamlama Harcı; Menfi Tespit Davası yönünden 5.144,14-TL Islah Harcı UYAP Avukat Portal üzerinden yatırıldığını, fazlaya ilişkin hakları saklı kalmak kaydıyla, haciz Tarihinden itibaren Müvekkilim ...
 
@@ -193,6 +209,8 @@ Bu karara karşı davacı vekili, yasal süresi içinde istinaf kanun yoluna ba�
 
 ## Sakarya BAM 7. HD 2026/632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204704400)
+
 Davacı vekili dava dilekçesinde özetle; davalı banka tarafından Akyazı İcra Dairesinin 2018/999 Esas sayılı dosyasında başlatılan ipoteğin paraya çevrilmesi yoluyla takipte ödeme emrinde sözleşmeye aykırı olarak fazladan ödeme kalemlerinin talep edildiğini, ipoteğin 120.000-TL tutarlı azami meblağ ipoteği olduğunu, ipoteğin davacının oğlu ...'e ait olan 67.297,38-TL'lik ticari krediye ilişkin olduğunu, ancak bankanın çek garanti bedeli gayri nakit depo bedeli alacağı, Business kart ve Esnek ticari hesap alacağı gibi diğer kalemleri de sözleşmeye aykırı olarak talep ettiğini, ayrıca 120.000-TL'yi aşan borçtan sorumlu tutulamayacağını, taşınmazın aile konutu olması sebebiyle diğer eşin rızası olmadan ipotek verilemeyeceğini, davacının eşi tarafından ipoteğe konu taşınmazın aile konutu olması sebebiyle ipoteğin kaldırılması talebiyle Akyazı Asliye Hukuk Mahkemesinin 2017/657 Esas sayılı dosyasında açılan davada verilen kararın halen Sakarya Bölge Adliye Mahkemesi 2.
 
 …
@@ -209,6 +227,8 @@ O halde, dava menfi tespit davası olarak açıldığına ve daha sonra davacı 
 
 ## İstanbul BAM 44. HD 2026/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203940300)
+
 GEREKÇE:İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İstanbul 13. İcra Müdürlüğünün ... sayılı dosyası nedeniyle borçlu olmadığının tespiti talebine ilişkin ...nun 72/3.maddesine göre açılmış Menfi Tespit davasıdır.
 
 ## Konya BAM 6. HD 2026/497 K.
@@ -224,6 +244,8 @@ Somut olayda davalı tarafından davacı aleyhine Konya ....İcra Müdürlüğü
 Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195225600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili tarafından İstanbul .. İcra Müdürlüğü'nün ... E.(Eski İstanbul .......
 

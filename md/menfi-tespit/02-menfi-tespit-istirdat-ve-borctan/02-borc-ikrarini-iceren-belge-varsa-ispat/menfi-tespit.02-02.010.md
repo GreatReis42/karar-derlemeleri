@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200297700)
+
 Davacı vekili dava dilekçesinde özetle; davacı hakkında alacaklı ... tarafından ... İcra Müdürlüğünün ..., ... Esas, ...
 
 …
@@ -43,6 +45,8 @@ Kural olarak kambiyo senetlerine dayalı takiplerde imza inkarının bulunması 
 
 ## İzmir BAM 11. HD 2026/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203053100)
+
 Yapılan açıklamalar ile yukarıda belirtilen ve yerleşik uygulamada belirlenen ilke ve esaslar çerçevesinde yapılan incelemede; dava, senedin irade sakatlığı ile verildiği iddiasına dayanan menfi tespit istemine ilişkin olup, ileri sürülen iddia ve savunma karşısında ispat külfetinin davacı yanda olduğu, iddianın ileri sürülüş biçimine göre senede karşı senetle ispat yasağının istisnalarından olan hile iddiasına dayanılmakla bu yönden ileri sürülen iddianın KYOK karanının kesinleşmesi ile ispatlanamadığı gibi dinlenen tanık beyanlarından aksi durumun çıkarılmasının mümkün olmadığı göz önüne alındığında davacının ileri sürdüğü iddiaların sübuta ermediği yönündeki mahkeme görüşünün yerinde olduğu anlaşılmakla birlikte ispat yükü kendisine düşen davacı tarafça dava dilekçesinde açıkça "yemin" deliline dayanılmış ise de davacı tarafa yemin teklif hakkının hatırlatılması ve oluşacak sonuç çerçevesinde bir karar verilmesi gerekirken, yemin teklif etme hakkı hatırlatılmaksızın hüküm tesisi doğru olmamış, bununla birlikte her ne kadar İDM'ce ret gerekçeleri arasında davacının yemin deliline dayanmadığı belirtilmiş ise de davacının bu yönde bir iradesinin olmadığı gibi esasen davacı yanca
 davalı asilin isticvap ile dinletilmesine yönelik 15/11/2021 tarihli dilekçesi bulunmakla bu dilekçenin görmezden gelinmesi de doğru olmamış bu kapsamda eksik araştırma ve incelemeyle yazılı biçimde karar verilmesi mümkün olmayacağından davacı vekilinin istinaf sebebi yerinde görülmüştür.
 
@@ -51,6 +55,8 @@ davalı asilin isticvap ile dinletilmesine yönelik 15/11/2021 tarihli dilekçes
 İzmir 7. Asliye Ticaret Mahkemesince verilen 16/12/2021 tarih, 2020/493 esas ve 2021/1165 karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199090200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı şirketten alacağı nedeniyle .... İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi açıldığı, ödeme emrini içerir tebligatın borçlu şirketin kayıtlı çalışanına tebliğ edildiği, takibe süresi içinde itiraz edilmediği, icra takibinin kesinleştiği, bunu üzerine davacı tarafın davacının tebligatın iptali istemli dava açtığını, mahkeme ilamı ile reddedildiğini, tarafların ticari defterleri, BA/BS beyanları ile davalı alacağının sabit olduğu davanın reddine ve %20 tazminata karar verilmesi talep edilmiştir.
 
@@ -63,6 +69,8 @@ Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı şirketten ala
 1)-.... Asliye Ticaret Mahkemesi'nin ... tarih, ... Esas ve ... Karar sayılı kararına karşı davacı ve davalı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2026/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201069000)
 
 Davacı vekilinin dava dilekçesinde özetle; Samsun İcra Dairesi'nin .... esas sayılı dosyasında üzerinden başlatılan icra takip dosyasına ait ödeme emrinin müvekkili tarafından 18/08//2023 tarihinde tebliğ alındığını, başlatılan icra takibine itiraz edildiğini ve müvekkiline ait olduğu iddia edilen imzaya Samsun 1.
 
@@ -97,6 +105,8 @@ KARAR: Mahkemece "...Davacı vekilinin dava konusu ettiği ve borçsuzluğunun t
 
 ## İstanbul BAM 44. HD 2026/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200441700)
+
 MAHKEME KARARI;İstanbul 8. Asliye Ticaret Mahkemesi'nin 16/12/2025 tarihli 2023/704 E- 2025/830 K sayılı kararıyla; davacı tarafça, dava ve takip konusu bonodaki imzanın kendisine ait olmadığının ileri sürüldüğü, sahtelik iddiası mutlak def'ilerden olup herkese karşı ileri sürülebileceği, mahkemece Grafoloji uzmanı Bilirkişi ...'dan alınan 23/05/2025 tarihli bilirkişi raporu ile, dava ve takip konusu bonodaki borçlu sıfatıyla davacı adına atılı imzaların davacıya ait olmadığının tespit edildiği, davalı tarafça, imzanın davacıya ait olduğu, hatta Küçükçekmece 5.
 Asliye Hukuk Mahkemesinin 2021/15 esas sayılı dosyası kapsamına davacı vekilince sunulan istinaf dilekçesi ile açıkça imzanın davacıya ait olduğunun ikrar edildiği savunulmuşsa da, dilekçedeki beyanların, açıkça dava konusu senetteki imzanın davacıya ait olduğunu ikrar mahiyetinde olmadığı, davalı tarafça, üzerine düşen ispat külfeti yerine getirilemediği, bonodaki imzanın davacıya ait olduğunun ispatlanamadığı, davacının davasında haklı olduğu, dava ve takip konusu bonodaki imzanın davacıya ait olmadığı, davalı tarafından imzası davacıya ait olmayan sahte imzalı belge ile takip başlatılması nedeniyle kötü niyetli olarak hareket edildiği" gerekçesiyle; davanın kabulü ile, davacının, davalıya, dava konusu icra takip dosyası ve dayanağı bonodan borçlu olmadığının tespitine, takibin iptaline, kesinleşen takip konusu alacağın %20'si oranında kötü niyet tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
@@ -105,6 +115,8 @@ Asliye Hukuk Mahkemesinin 2021/15 esas sayılı dosyası kapsamına davacı veki
 Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 16/12/2025 tarih ve 2023/704 E., 2025/830 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208365600)
 
 Davalı ... .... Ltd.
 
@@ -128,6 +140,8 @@ Dosya kapsamında imza incelemesine yönelik olarak Adli Tıp Kurumu'ndan alına
 
 ## Diyarbakır BAM 11. HD 2026/369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202515900)
+
 Davacı vekili eldeki davada, müvekkili hakkında davalı tarafından başlatılan Diyarbakır İcra Müdürlüğü'nün 2020/75113 Esas sayılı icra takip dosyasına dayanak çekin satın alınan malzemelere karşılık davalıya verildiğini, çek bedelinin davalıya ödendiğini ileri sürerek bedelsizlik nedenine dayanmıştır.
 
 …
@@ -140,6 +154,8 @@ Menfi tespit davasının konusunu oluşturan senedin bedelsizliğine dair iddiay
 
 ## İstanbul BAM 16. HD 2026/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196104900)
+
 MAHKEME KARARI: Gebze Asliye Ticaret Mahkemesi 21/02/2024 tarihli 2017/918E. - 2024/146 K. sayılı kararıyla; "...Gebze .... İcra dairesinin ... Esas ve ...
 Esas sayılı dosyalarında takibe konu 25.000,00 TL miktarlı, 28/02/2017 tanzim tarihli, 28/04/2017 vade tarihli senetlerden birinin bedelsiz kaldığı-sözleşmeye aykırı olarak kullanıldığı, diğerinin ise teminat amaçlı olduğu davacı tarafça iddia edilmekte olup, davacı tarafın bu iddialarını ispat yükünün yine davacı üzerinde olduğu ve iddialarının ancak yazılı delille ispatlanabileceği, davacı tarafın ispat yükünü yerine getirmediği, dosyada iddiaları ispatlar nitelikte yazılı delil bulunmadığı, bekletici mesele yapılan, davalıların şüpheli olduğu soruşturma dosyasının kovuşturmaya yer olmadığına yönelik karar ile sonuçlandığı ve kesinleştiği, Mahkememizce davacı tarafa yemin delili hatırlatılmış olup, davacı vekili tarafından sunulan 22/11/2023 tarihli yemin metni tebliğ edilerek, duruşmada hazır bulunan davalı ... duruşmaya katılarak yemini eda etmiş olup, sonuç itibariyle davacının iddiasını kesin delillerle ispat edemediği dikkate alınarak davanın reddine, davacının davayı kötü niyetli olarak açtığı davalılar tarafından ispat edilemediğinden, davalıların kötüniyet tazminatı istemlerinin reddine..." karar verildiği görülmüştür.
 
@@ -148,6 +164,8 @@ Esas sayılı dosyalarında takibe konu 25.000,00 TL miktarlı, 28/02/2017 tanzi
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2026/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206047100)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava dilekçesindeki hususları kabul etmediklerini, borcun öğrenme zamanı ile dava açılış zamanları arasında çelişki olduğunu, dava konusu icra dosyasında ödeme emrinin 12/02/2007 tarihinde düzenlendiğini ve davacı tarafa tebliğ edildiğini, davacının borcu öğrendiği yıldan 2022 yılına kadar beklemesinin hayatın olağan akışına aykırı olduğunu, davanın zamanaşımına uğradığını, davacının imza konusunda icra dosyasına herhangi bir itirazı bulunmadığını, uygulanan faiz oranın yasal olduğunu belirterek davanın reddini savunmuştur.
 
@@ -176,6 +194,8 @@ Kambiyo senetlerinden olan bono arkasındaki temel ilişkiden bağımsız borç 
 Hukuk Dairesi'nin 2020/4083 Esas ve 2021/4099 Karar sayılı, 26/04/2021 tarihli ilamında da açıklandığı üzere ceza davası sonunda tefeciliğe ilişkin maddi vakıa kesinleştiğinden 6098 sayılı TBK’nın 27/1. maddesi hükmü uyarınca, kanunun emredici hükümlerine, ahlaka ve kamu düzenine aykırı sözleşmeler geçersiz olacağından, dava konusu bononun hukuken geçerli olmadığı, dolayısıyla söz konusu bu belirleme doğrultusunda mevcut dosyanın konusunu oluşturan bononun tefecilik suçu kapsamında alındığına ilişkin maddi vakıa belirlemesinin yapıldığı, ceza mahkemesinde belirlenen bu maddi vakıanın hukuk hakimini bağlayıcı nitelikte olması nedeni ile bononun tanzim tarihinde yürürlükte bulunan 6098 sayılı TBK’nın 27/1. maddesi gereğince kesin hükümsüz olduğu anlaşılmış olmakla bu hükümsüzlükten dolayı dosya davacısının davalı aleyhine açmış olduğu menfi tespit davasının kabulünde bir isabetsizlik bulunmadığından davalı yanın bu hususa ilişkin istinaf itirazları yerinde görülmemiştir.
 
 ## İzmir BAM 20. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201463600)
 
 Davalı vekili cevap dilekçesinde özetle; davacı-borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, (2022/3878 - Manisa 1. İcra Dairesi - İcra Dosyası) öncelikle dava dilekçesinde belirtilen iddialarının tümünün geçersiz olduğunu, kambiyo senetleri illetten mücerret senetler olduğunu asıl borç ilişkisinden bağımsız bir borcu ifade ettiğini, davaya konu somut olayda imzaların Borçlu-Davacıya ait olduğunu, gerçek bir kambiyo borç ilişkisini içerdiğini, dava dilekçesinde bahsedilen İzmir 17.
 

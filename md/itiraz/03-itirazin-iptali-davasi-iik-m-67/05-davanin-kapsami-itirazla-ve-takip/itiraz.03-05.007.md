@@ -45,6 +45,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## Adana BAM 6. HD 2026/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200873200)
+
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Arabuluculuk dava şartı yerine getirilmeden dava açıldığını, müvekkili idare tarafından davacı şirkete işin devredilmesi hususunda herhangi bir davet yapılmadığını, devir sözleşmesinin 5.8.
 
 …
@@ -83,6 +85,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 3. HD 2026/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203128200)
+
 Davacı vekili dava dilekçesinde özetle; davacının İstanbul Avrupa yakası bölgesinde görevli elektrik tedarik şirketi olan uyuşmazlık dışı ...
 
 …
@@ -113,6 +117,8 @@ Davacı yüklenici, taraflar arasındaki sözleşme kapsamındaki edimlerini yer
 Dosya kapsamının incelenmesinde; davacı vekilince sunulan 22.06.2021 tarihli ıslah dilekçesi ile davanın tamamen ıslah edilerek itirazın iptali davasının alacak davasına dönüştürüldüğü ve talep sonucunun açıkça 8.215,22 Euro alacağın tahsili olarak belirlendiği anlaşılmıştır. Her ne kadar davacı vekili tarafından tam ıslah yoluna başvurularak dava alacak davasına dönüştürülmüş ise de, İlk Derece Mahkemesince verilen ilk kararda uyuşmazlık itirazın iptali davası olarak değerlendirilerek hüküm kurulmuş, daha sonra tavzih kararı ile bu husus düzeltilmeye çalışılmıştır. Ancak, 6100 sayılı HMK'nın tavzih kurumuna ilişkin hükümleri uyarınca, hükmün kapsamını ve niteliğini değiştirecek mahiyetteki bu hususun tavzih yoluyla düzeltilmesi mümkün değildir.
 
 ## Adana BAM 3. HD 2026/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195979900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, Davacının talep edebileceği sürekli iş göremezlik zararının bulunmadığı ve geçici iş göremezlik zararınına ilişkin olarak Sigorta Tahkim Komisyonunun ... tarihli ... karar sayılı tahkim dosyasına istinaden halihazırda tarafına ödeme yapılmış olduğundan davanın reddine karar verilmiştir.
 
@@ -159,6 +165,8 @@ Diğer taraftan, davacının takip miktarından (403.309,80 TL) dava açılmadan
 
 ## Ankara BAM 22. HD 2026/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206871200)
+
 Davalı vekili, Ankara 3. Asliye Ticaret Mahkemesi’nde açılan davanın fatura alacağına dayalı kısmi dava olduğunu, dolayısıyla belirsiz alacak olarak nitelendirilemeyeceğini, bu nedenle zamanaşımı ve hak düşürücü süre itirazında bulunduklarını, dava şartı arabuluculuktan 1 yıldan fazla süre sonra davanın açıldığını, bu nedenle itirazın iptali dava açma süresinin aşıldığını, davacının düzenlediği faturaların sahte olduğunu, şirketin ortada olmadığını, fatura gereği teslim etmesi gereken malları da teslim etmediğini bildirerek davanın reddini istemiştir.
 
 …
@@ -170,6 +178,8 @@ Mahkemece, toplanan delillere ve tüm dosya kapsamına göre, davacı tarafında
 Somut olayda, davacı tarafından icra takibine itiraz üzerine 512.222,87 TL dava değeri üzerinden itirazın iptali davası açıldığı, yargılama sırasında dava dilekçesinin tamamının ıslahı yönünde 08/05/2023 tarihli ıslah dilekçesi sunularak 304.953,80 TL'nin 11.10.2018 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline dair alacak talebinde bulunulduğu anlaşılmıştır. Davacı yanın 08/05/2023 tarihli ıslah dilekçesi ile itirazın iptali davası alacak davasına çevrilmiştir. Bundan böyle alacak davasına ilişkin şartlar değerlendirilecek olup, takibin mükerrer nitelikte olup olmadığı denetlenemeyecektir.
 
 ## İstanbul BAM 16. HD 2026/521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201638900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı yapımcı arasında "..." isimli televizyon dizisinin bölüm hikayesi/senaryo ve diyaloglarının yazılması ve teslimine yönelik olarak 03/02/2016 tarihinde sözleşme yapıldığını, müvekkilinin sözleşme gereği tüm edimlerini eksiksiz yerine getirdiğini, davalının dizinin yurt dışı satış gelirlerinden, eser sahibi müvekkiline sözleşmeyle kararlaştırılmış haklarını ödememesi üzerine 17/02/2017 tarihinde bir ek protokol düzenlenerek, 31/12/2016 tarihine kadar tahsil edilmiş olan yurtdışı satış gelirlerinden müvekkilinin payının ödendiğini, ancak bu tarihten sonraki yurt dışı satış paylarının ihtarname sözleşme fesih bildirimine rağmen ödenmediğini ileri sürerek, yurtdışı satış gelirlerinden kaynaklanan gelirden şimdilik 50.000.TL tellif ücretinin temerrüt tarihinden itibaren faizleriyle birlikte, fesih bildirimine rağmen dizinin izinsiz olarak pazarlandığının tespiti ile FSEK 68.maddesi uyarınca şimdilik 1.000.TL telif tazminatının, FSEK 70/3.maddesi uyarınca şimdilik 1.000.TL kar bedelinin, 50.000-TL manevi tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -190,6 +200,8 @@ Asıl ve birleşen davada davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 
 
 ## İstanbul BAM 17. HD 2026/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204368900)
+
 Davacı vekili 27.08.2018 tarihli ıslah dilekçesi ile; itirazın iptali davasının alacak davasına dönüştürdüklerini, bu doğrultuda davanın kabulü ile cezai şart olan 11.343,73 Amerikan Doları'nın dava tarihi itibariyle hesaplanacak olan 3095 Sayılı Kanun'un 4/A maddesine göre devlet bankalarının Amerikan Doları ile açılmış vadeli mevduat hesabına ödediği en yüksek faiz oranı ile davalının fiili ödeme tarihindeki TCMB'nin efektif satış kuru üzerinden müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -206,6 +218,8 @@ Mahkemece; sözleşmenin 9. maddesi incelendiğinde, kiracı imzalamış olduğu
 İtirazın iptali davası, davacı takip alacaklısı tarafından ödeme emrine itiraz eden takip borçlusuna karşı açılır. Ancak somut olayda, ilamsız icra takibinin alacaklısı .... A.Ş. iken dava ... Ltd. Şti. tarafından açılmıştır. Bir başka anlatımla dava takip alacaklısı tarafından açılmadığına göre ortada usulüne uygun bir dava bulunmadığından ıslah işlemi ile itirazın iptali davasının alacak davasına dönüştürülebilmesi de mümkün değildir. Bu nedenle ıslah işlemine itibar edilmeden usulüne uygun olarak açılmış bir itirazın iptali davası bulunmadığından bahisle davanın reddine karar verilmesi gerektiği görüşünde olduğumdan bu yönden karara muhalif kaldığımı bildiririm.
 
 ## Adana BAM 9. HD 2026/495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198552700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında süregelen ticari ilişki kapsamında müvekkili tarafından davalıya mal satışı yapıldığını, ancak işbu satışlar nedeniyle düzenlenen fatura bedellerinin ve cari hesaptan kaynaklı borcun ödenmediğini, cari hesaptan kaynaklı alacağın tahsili amacıyla başlatılan icra takibine de haksız olarak itiraz edildiğini belirterek itirazın iptali ile takibin devamına karar verilmesini talep etmiş olup, davalı vekili ise müvekkilinin davacıya borçlu olmadığını belirterek davanın reddine karar verilmesini talep etmiştir. Neticede mahkemece yazılı gerekçeyle davanın kabulüne karar verilmiş olup, işbu karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 

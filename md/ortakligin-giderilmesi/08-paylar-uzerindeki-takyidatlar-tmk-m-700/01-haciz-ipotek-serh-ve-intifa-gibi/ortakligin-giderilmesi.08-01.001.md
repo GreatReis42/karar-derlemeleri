@@ -93,7 +93,7 @@ Somut olaya gelince; Dava konusu 1077 ada 4 parsel sayılı taşınmaz paydaşı
 
 Öte yandan, dava konusu 1077 ada 4 parsel sayılı taşınmazda 15.09.1956 tarihinde ... lehine kurulmuş intifa hakkı bulunduğu anlaşıldığından mahkemece bu hak sahibinin davaya dahil edilmesi gerektiği ve satış suretiyle ortaklığın giderilmesi istenen taşınmaz üzerinde 4721 sayılı TMK'nın yürülüğe girdiği 01.01.2002 tarihinden önce kurulmuş bir intifa hakkı bulunduğundan taşınmazın 14.3.1960 tarihli ve 1/3 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca intifa hakkı ile yükümlü olarak satılması gerektiği göz ardı edilerek hüküm kurulması hatalı bulunmuştur.
 
-Diğer taraftan, (kapatılan).... Asliye Hukuk Mahkemesinin 2011/84 Esas sayılı dosyası ile dava konusu 1077 ada 4 parsel sayılı taşınmaz paydaşlarından bir kısmı, paydaş Esme Yılmaz mirasçılarına karşı, taksim sözleşmesine dayalı tapu iptal tescil davası ikame etmişlerdir. İlgili dosyada verilecek karar, dava konusu 1077 ada 4 parsel sayılı taşınmazın paydaşlarını değiştirebileceğinden mahkemece sonucunun beklenilerek işin esası hakkında karar verilmesi gerekirken yazılı olduğu şekilde karar verilmesi doğru değildir.
+Diğer taraftan, (kapatılan).... Asliye Hukuk Mahkemesinin 2011/84 Esas sayılı dosyası ile dava konusu 1077 ada 4 parsel sayılı taşınmaz paydaşlarından bir kısmı, paydaş ... mirasçılarına karşı, taksim sözleşmesine dayalı tapu iptal tescil davası ikame etmişlerdir. İlgili dosyada verilecek karar, dava konusu 1077 ada 4 parsel sayılı taşınmazın paydaşlarını değiştirebileceğinden mahkemece sonucunun beklenilerek işin esası hakkında karar verilmesi gerekirken yazılı olduğu şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 18. HD 2016/8105 K.
 

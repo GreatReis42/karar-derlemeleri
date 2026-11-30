@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888590900)
+
 Davacı vekili; 01.01.2003 doğum tarihli müvekkilinin duchenne musküler distrofi (DMD/kas erimesi) teşhisi sebebiyle tedavi gördüğünü, ayak uçlarına basabildiğini ancak yürüyemediğini, tedavisini yapan doktor tarafından ataluren etken maddeli translarna isimli ilacın kullanımı amacıyla izin talebinde bulunulması üzerine Türkiye İlaç ve Tıbbi Cihaz Kurumu tarafından 15.06.2015 tarihli ve 75023 sayılı yazı ile sözü edilen ilacın ambulatuvar olmayan hastalarda etkinliği ve güvenirliği olmadığı gerekçesiyle başvurunun reddedildiğini, Ankara 11.
 
 …
@@ -39,6 +41,8 @@ karar verilmesi gerektiği belirtilerek kararın ilave nedenlerle bozulması yö
 
 ## Yargıtay HGK 2022/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845505600)
+
 5\.
 
 …
@@ -54,6 +58,8 @@ Yargıtay 13. Hukuk Dairesinin bozma ilamı sonrası ... Üniversitesi Tıp Fak�
 Davacının temyiz itirazlarının reddi ile Yargıtay 3. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın ONANMASINA …
 
 ## Yargıtay HGK 2022/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828862700)
 
 Davalı ...
 
@@ -71,6 +77,8 @@ Davacı asil, 10 Eylül 2019 tarihli dava dilekçesinde; İ... Tüketici Mahkeme
 Davacının temyiz itirazlarının kabulü ile Yargıtay 3. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın usulden BOZULMASINA …
 
 ## Yargıtay HGK 2021/960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685288100)
 
 4\.
 
@@ -91,6 +99,8 @@ Davacılar vekilinin temyiz itirazlarının kabulüyle direnme kararının yukar
 
 ## Yargıtay HGK 2013/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86489300)
+
 Davalılar, Voltoren yerine muadili bir ilacın yapıldığını, ilacın kullanımının yasaklanmadığını, ameliyatla ilgili bir komplikasyon olmadığını, hastanın sol ayağında hareket azlığı meydana geldiğini, düşük ayak teşhisi konulduğunu, hastanede ücretsiz ve sürekli fizik tedavi gördüğünü, büyük ölçüde iyileştiğini, ameliyat dahil bütün ihtiyaçların hastane tarafından karşılandığını savunarak, davanın reddini dilemişlerdir.
 
 Mahkemece, Adli Tıp Kurumu raporları esas alınarak ve davalıların kusur ve ihmallerinin bulunmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -107,19 +117,23 @@ SONUÇ: Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararın
 
 ## Yargıtay HGK 2006/111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77205700)
+
 Davalılar ise; Anayasa 129/5,657 Sayılı Yasa'nın 13. maddesi gereği idari yargı yerinde idare aleyhine açılması gerektiğini, hastanın ilk müracaat ettiği tarihte ameliyatta kullanılan mikroskop camı arızalı olduğundan Ankara hastanesine sevk edildiğini, 3 gün süren her türlü tetkik ve tahliller yapıldıktan sonra ameliyata karar verildiğini, idari soruşturmada doktor ihmali olmadığını, hastane ve ameliyathane şartlarının bu vakalara uygun olduğu sonucuna varıldığını, kusurları olmayan gerçek kişilerin kusuru olmadığını belirleyen savcılığın takipsizlik kararı verdiğini, bu tür ameliyatlar için yoğun bakım ( ünitesi bulunmasının zorunlu olmadığını ileri sürerek istemin reddedilmesi gerektiğini savunmuşlardır.
 
 Yerel mahkemece; Anayasa'nın 129/5 maddesi gereğince kamu görevlilerinin yetki ve görevlerini yerine getirirken işledikleri kusurlardan doğan tazminat davalarının kendilerine rücu edilmek kaydıyla ancak idare aleyhine açılabileceği, davalı kuruma izafe edilen eylemin tamamen idari nitelikte olduğu, 2577 sayılı İdari Yargılama Usulü Yasasının 2. maddesi hükmünce tam yargı davası olan bu davaya bakma görevinin idari yargı alanına girdiği, Ankara Büyükşehir Belediyesine yönelik davanın nitelik itibariyle idari yargının görev alanına girdiği için açılan davaya ait dava dilekçesinin bu davalı yönünden yargı yolu itibariyle, diğer davalılar yönünden ise husumet yokluğuna binaen reddine karar verilmiştir.
 
 …
 
-Davacılar, davalı Büyükşehir Belediyesinde davacılardan Selahattin Özcan’ın işçi olarak çalıştığını, rahatsızlanan eşinin daha öncede davalı Belediyeye ait hastanede ameliyat edildiğini, olay tarihinde yine aynı hastanede yoğun bakım ünitesi olmadığı halde, bu hastanede görevli doktor olan diğer iki davalı tarafından yapılan ameliyat sırasında öldüğünü, olayda hastanenin ağır ihmali olduğu iddiası ile tazminat talebiyle bu davayı açmışlardır.
+Davacılar, davalı Büyükşehir Belediyesinde davacılardan ...’ın işçi olarak çalıştığını, rahatsızlanan eşinin daha öncede davalı Belediyeye ait hastanede ameliyat edildiğini, olay tarihinde yine aynı hastanede yoğun bakım ünitesi olmadığı halde, bu hastanede görevli doktor olan diğer iki davalı tarafından yapılan ameliyat sırasında öldüğünü, olayda hastanenin ağır ihmali olduğu iddiası ile tazminat talebiyle bu davayı açmışlardır.
 
 …
 
 Öyle olunca davalı doktor hakkındaki davanın da husumet yönünden reddine dair mahalli mahkemenin kararı doğru olmaktadır. Aksi takdirde, devlet ve benzeri kamu kuruluşlarına ait hastanelerde atama tasarrufu ile görev yapan doktorlar, huzur ile rahat ve serbestçe görev yapamaz hale geleceklerdir. Yazılan bir ilacın binlerce kişiye yan etkisi olmadığı halde, sadece reçetesine yazılan kişiye yan etki yapmasından, ameliyat sırasında elektriğin kesilmesi halinde jeneratörün devreye hiç girmemesi, veya geç girmesinden veya hastahanenin jeneratörünün olmamasından ve hastanın zarar görmesinden de doktorların sorumlu olacakları sonucu çıkacaktır.
 
 ## Yargıtay 3. HD 2026/3707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231235900)
 
 Davalılar vekili; tıp bilimi ve mesleğin kurallarına uygun ve özenle hareket etmekle yükümlü olan hekimin hiçbir şekilde hastaya sağlığını garanti etmediğini, bu nedenle hekimin sorumlu tutulamayacağını, komplikasyon halinde hekime kusur izafe edilemeyeceğinden hekime ve dolayısıyla da hastaneye dava açılmasının mümkün olmadığını, müvekkili tarafından onam alınmasına gerek görülmediğini, davacının şikayetleri ile ilgili davalı hastaneye başvurduğunu ve tedaviye başlandığını, yapılan fiziki muayene o an için DVT'nin düşünülmediğini ve bu nedenle yazılı onam alınmadığını savunarak davanın reddini dilemiştir.
 
@@ -137,6 +151,8 @@ Bu haliyle hükme esas alınan bilirkişi raporu kendi içerisinde çelişkilidi
 1 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/3692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231066700)
 
 Mahkemece bozmaya uyularak verilen karar, davacı ve davalı şirket vekili tarafından duruşmasız, davalı ... vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 09.06.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir …
 
@@ -160,6 +176,8 @@ Davacılar vekilinin vekalet ücretine yönelik temyiz itirazının kabulü ile 
 
 ## Yargıtay 3. HD 2026/1916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218928400)
+
 Davacı vekili; müvekkillerinden ...'in sağ göz alt kapağında oluşan şalazyon nedeniyle daha önce ... Üniversitesi Tıp Fakültesinde operasyon geçirdiğini ancak şalozyon kitlesinin yeterince küçülmemesi nedeniyle, davalı ...'nin göz doktoru olarak çalıştığı diğer davalı Özel ...
 
 …
@@ -179,6 +197,8 @@ Sağlık Bakanlığının 2019/11 sayılı Genelgesinde "Enjeksiyon uygulamalar�
 
 ## Yargıtay 3. HD 2026/1910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218925800)
+
 Davalı ...
 
 …
@@ -197,6 +217,8 @@ Her ne kadar İlk Derece Mahkemesince, 18.11.2022 tarihli bilirkişi kurulu rapo
 
 ## Yargıtay 3. HD 2026/1767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219202000)
+
 Davacılar vekili asıl davada; müvekkili ...'in ilk doğum nedeniyle davalı hastanede çalışan davalı Dr. ... tarafından hamileliğinin izlendiğini, kontrollerinin yapıldığını, ancak davacı ... bebeğin anomalili olarak doğduğunu, bunun zamanında gereken teşhisin konulmamasından kaynaklandığını, bu nedenle çocuğun evde tamamen bakıma, özel eğitime ve özel tedaviye muhtaç olduğunu, davacının doktor tarafından tam olarak aydınlatılmadığını, sonrasında diğer hastanelerde yaptırdıkları tetkikler sonucunda davalıların özensiz olarak takip işlemini yürüttüklerinin ortaya çıktığını, davalıların vekalet ilişkisi kapsamında sorumlu olduklarını ileri sürerek; 1.000,00 TL maddi tazminat ile 200.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 12.01.2011 tarihli ıslah dilekçesi ile maddi tazminata ilişkin talebini 400.000,00 TL'ye yükseltmiş, 25.02.2020 tarihli dilekçesi ile de ... adında bir hekim olmadığı tüm kurum ve kuruluş beyanları ile sabit olması nedneiyle davalı ...'ya yönelik davasından feragat etmiştir.
 
 …
@@ -208,6 +230,8 @@ Nitekim Hekimlik Meslek Etiği Kuralları 26. maddesinde düzenleme yapılmış 
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca temyiz eden davacı ... yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2026/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230859600)
 
 Davacı vekili dava dilekçesinde; davalı ...'in olay tarihinde ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalında görevli doktor, davalı ...'ın ise ... Üniversitesi Tıp Fakültesi Çocuk Sağlığı ve Hastalıkları Anabilim Dalı Başkanı olarak görevli olduğunu, 01.12.2005 tarihinde dava dışı ... isimli kişinin ...
 
@@ -224,6 +248,8 @@ Dosyanın incelenmesinde, davalı ...'in olay tarihinde ... Üniversitesi Tıp F
 kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220281900)
 
 Davacılar vekili; davacı annenin gebelik kontrollerinin davalı hastanede görevli davalı kadın doğum uzmanınca 07.03.2018, 24.04.20 18... .05.2018 tarihlerinde ultrasonla yapıldığını, yapılan kontrollerde cenin ile ilgili hiçbir olumsuzluktan bahsedilmediğini, müvekkillerinin 12.07.2018 tarihinde kontrole gittiklerinde davalı doktorun hastaneden ayrıldığını öğrenmeleri üzerine dava dışı hastanede başka bir doktora muayene olunduğunu ve "bebeğin dizden aşağısının olmadığının" söylendiğini, davalı doktora bu durum anlatıldığında "biz bunu nasıl kaçırmışız hep üst kısmına mı bakmışız" dediğini, süre geçtiği için gebeliğin sonlandırılamadığını, bebeğin 05.10.2018 tarihinde dizden aşağısı olmayacak şekilde dünyaya geldiğini, davalı doktorun müvekkillerine karşı işini yaparken gerekli özen ve sadakat borcunu yerine getirmediğini, aile ile dalga geçer gibi beyanda bulunduğunu, davalı doktorun davranışı nedeniyle, davalı hastanenin ise adam çalıştıran sıfatıyla sorumlu olduğunu, bebeğin yaşamı sürecinde fiziksel engelinden dolayı ömür boyu çalışma kaybı yaşayacağını, ailenin maddi ve manevi çöküntü yaşadığını, davacı küçüğe diğer bebeklere göre daha çok özen gösterilmesi gerekeceğini ileri
 sürerek; davacı küçük için iş gücü kaybı, engellilik, iş göremezlik nedeni ile şimdilik 1.000,00 TL, bakıcı gideri olarak şimdilik 1.000,00 TL olmak üzere toplam 2.000,00 TL belirsiz alacağın, davacı anne ve baba için ayrı ayrı 200.000,00'er TL, davacı küçük için 250.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.

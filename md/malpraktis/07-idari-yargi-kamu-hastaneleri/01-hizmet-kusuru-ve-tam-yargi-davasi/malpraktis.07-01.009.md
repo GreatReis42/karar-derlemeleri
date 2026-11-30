@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/7467 E., 2025/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170042300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -36,6 +38,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2021/7331 E., 2025/2014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168680800)
+
 …
 
 -Kişiye anestezi öncesi zor entübasyon tanısı konmuş olduğu, doktor ifadelerinde de belirtildiği üzere tek zor entübasyon aracı olan kılavuz teli ve ucu kıvrılan bleytli laringoskopun entübasyon işlemi için hazır bulundurulduğu ve 3 anestezi doktorunun vakaya dahil olduğu, vakaya dahil olan son doktorun laringoskop ile bakarak entübasyon denemesinde dahi bulunmadığı hususları birlikte gözetildiğinde hastanın durumu ve mevcut imkanlar dahilinde burun eti operasyonundan 4 kez (hekim ifadelerine göre) entübasyon denemesi yapılmadan önce vazgeçilmesi gerekip gerekmediğinin, genel durumu belirtilen şekilde olan hastanın entübe edilmesi için başka tıbbi yöntemleri başvurulmasının mümkün olup olmadığının ve aynı yöntemin 4 kez denenmesinin tıbben doğru olup olmadığının, hastanın genel anestezi alabileceğine yönelik değerlendirmenin hatalı olup olmadığının yeterince irdelenmediği görülmektedir.
@@ -45,6 +49,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 Temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin...1 tarih ve E..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/4279 E., 2025/1891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169001000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -63,6 +69,8 @@ Bu nedenle, Bölge İdare Mahkemesince, anılan gerekçeye yer verilmeden davac�
 
 ## Danıştay 2. D. 2023/3681 E., 2025/1823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171742800)
+
 Şehir Hastanesine sevkedilmesi üzerine ilgili Hastane tarafından düzenlenen... günlü, ... sayılı sağlık kurulu raporunun klinik bulgular kısmında; "4 yıl önce düşme sonrası sağ klavikula kırığı nedeniyle opere edilen hasta. İmplantlar çıkartılmış. FM:omuz eklem rom açık. Ek patoloji yok. X-ray: Ekte mevcut. A dilimi 1. maddeye uygun." tespitlerine yer verildiği ve karar kısmında "ETSŞY Ek-3-9-A-1'E uyar, POMEM öğrencisi olur" ifadesine yer verildiği; davalı idare tarafından istinaf ve temyiz dilekçeleri ekinde sunulan evraklarda;
 "hakem hastane raporunda davacının elenme nedeni olan 'geçirilmiş omuz eklem çıkığı cerrahisi (bankart)' tanısından bahsedilmediği ve 'klavikuladan implant çıkarımı' tanısı ile A diliminin belirlendiği, davacının klavikula kırığı ile ilgili durumunun kendilerince de görüldüğü ve bu yönüyle aleyhte işlem yapılmadığı, klavikuladan implant çıkarılmasının engel tanı olmadığı, ancak 'omuz eklem çıkığı' ve 'omuz eklem patolojisinin cerrahi ile tedavisi' durumlarının mutlak engel olan durumlar olduğu, idari işlem ile ilgili olmayan bir tanı üzerinden sağlam kararı verildiği, bu nedenle davacının aynı hastaneye tekrar sevkiyle 'geçirilmiş omuz eklem çıkığı cerrahisi (bankart)' tanısı yönünden gerekirse MR çekilmek suretiyle ve bu sağlık özgeçmiş bilgisinin olup olmadığı üzerinden karar verilmiş bir rapora istinaden işlem yapılmasının uygun olacağı" şeklinde beyanlarda bulunulduğu görülmektedir.
 
@@ -71,6 +79,8 @@ Bu nedenle, Bölge İdare Mahkemesince, anılan gerekçeye yer verilmeden davac�
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ...günlü, E:... K:... sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 2/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 10. D. 2021/5357 E., 2025/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170195300)
 
 İlk Derece Mahkemesi kararının özeti... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumu raporunda, Bartın Kadın Doğum ve Çocuk Hastalıkları Hastanesinde ve Ankara Dr.
 
@@ -83,6 +93,8 @@ Bu nedenle, Bölge İdare Mahkemesince, anılan gerekçeye yer verilmeden davac�
 Temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/6474 E., 2025/1661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169939800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -99,6 +111,8 @@ TL (miktar artırımı ile birlikte 126.059,71 TL), eşi ...na 4.000,00 TL (mikt
 
 ## Danıştay 10. D. 2021/6890 E., 2025/1660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170104400)
+
 İdare Mahkemesince olayda hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 8. İhtisas Kurulunca düzenlenen... tarih ve ... sayılı raporda; "Tıbbi belgelerinde kayıtlı verilere göre 18.10.2016 tarihinde acil başvurusuna ait Selahattin Eyyubi Devlet Hastanesi Poliklinik Epikriz Raporu'nda akut üst solunum yolu enfeksiyonu tanımlanmamış ön tanısı ile akciğer grafisi istendiği ve çekildiği, 19.10.2016 tarihli acil başvurusuna ait Selahaddin Eyyubi Devlet Hastanesi Poliklinik Epikriz Raporunda ani kardiyak ölüm, kardiyak arrest, tanımlanmamış ön tanıları ve ani kardiyak ölüm tanısı ile kardiyopulmoner resüsitasyona yönelik tedavi ve tıbbi girişimlerin yapıldığı, 19.10.2016 tarih saat:... ve sıra no:... ile ... adlı kişinin ex duhul olduğu, kardiyak arrest, CPR, monitörizasyon, derin trakeal aspirasyon, arter kan gazı, ex duhul geldiği, saat:00.30'da ex kabul edildiği dikkate alındığında otopsisi yapılmayan kişinin mevcut belgelerle kesin ölüm nedeninin bilinemediği, -Tıbbi belgelerinde kayıtlı verilere göre 18.10.2016 tarihinde acil başvurusuna ait Selahaddin Eyyubi Devlet Hastanesi Poliklinik Epikriz Raporu'nda:
 Akut üst solunum yolu enfeksiyonu tanımlanmamış ön tanısı ile akciğer grafisi PA (acil) istendiği ve çekildiği, myadren 75 mg 10 ampul, maxthi (muscoril) 4 mg/2 ml İM 6 ampul ilaçlarının önerildiği ve buna ilişkin hastane otomasyon işlem girişlerinin olduğu, 19.10.2016 tarihli acil başvurusuna ait Selahattin Eyyubi Devlet Hastanesinde Poliklinik Epikriz Raporunda ani kardiyak ölüm, kardiyak arrest, tanımlanmamamış ön tanıları ve ani kardiyak ölüm tanısı ile kardiyopulmoner resüsitasyona yönelik tedavi ve tıbbi girişimlerin yapıldığı, -Adli tahkikat dosyasındaki ifadenin kabulü halinde müştekinin ifadesinde şahsın göğüs ağrısı ve göğüste sıkışma hissi ile acil servise başvurduğu, şikayetleri göz önünde bulundurulduğunda ilgili hekim tarafından ekg ve myokard nekroz gösterge parametrelerinin (troponin) takibinin yapılması gerektiğinden teşhis ve tedavi sürecinde tıp kurallarına uygun davranmadığı,-Adli tahkikat dosyasındaki doktor ifadesi ve tıbbi belgeler incelendiğinde kişinin üst solunum yolu enfeksiyonu ile acil servise başvurduğu, tetkik istenildiği, semptomatik tedavi uygulandığının belirtildiği, bu ifade ile tıbbi kayıtların kabulü halinde hastayı değerlendiren ve tedavisini
 planlayan Diyarbakır Selahaddin Eyyubi Devlet Hastanesinde yapılan işlemlerin tıbben uygun olduğu" yönünde görüş bildirilmiştir.
@@ -108,6 +122,8 @@ planlayan Diyarbakır Selahaddin Eyyubi Devlet Hastanesinde yapılan işlemlerin
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2024/2938 E., 2025/1595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171509400)
 
 Davacı tarafından; usule ilişkin olarak, istinaf dairesince kesin olarak karar verilmiş ise de, kararın üçlü yargılama sistemine tabi olup temyiz yoluna başvurulması gerektiği; esasa yönelik ise, istinaf dilekçesinde belirttiği hususların hukuki ve maddi arka planının değerlendirilmediği, eksik incelemeyle karar verildiği, idarenin hizmet kusurundan kaynaklanan mağduriyetinin ve karşılaştığı hukuksuzlukların dikkate alınmadığı, kişilik haklarının ihlal edildiği, kendisine herhangi bir iş ve görev verilmediği, şube personeline puantaj olarak yapılan gıda ödemelerinin kendisine yapılmadığı, hem maddi hem de manevi zararı olduğu ileri sürülerek, bölge idare mahkemesi kararının aleyhe olan kısımlarının bozulması istenilmektedir.
 
@@ -125,6 +141,8 @@ DAVACININ TEMYİZ İSTEMİNİN KISMEN KABULÜ ile temyize konu kararın, manevi 
 
 ## Danıştay 10. D. 2021/5780 E., 2025/1578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169740800)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -136,6 +154,8 @@ DAVACININ TEMYİZ İSTEMİNİN KISMEN KABULÜ ile temyize konu kararın, manevi 
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı temyize konu kararının, İdare Mahkemesi kararının, manevi tazminat isteminin kısmen kabulüne ilişkin kısmına yönelik olarak davalı idare ve davalı idare yanında müdahil tarafından yapılan istinaf başvurusunun kabulü ile İdare Mahkemesi kararının manevi tazminat isteminin kısmen kabulüne ilişkin kısmının kaldırılmasına …
 
 ## Danıştay 10. D. 2021/7394 E., 2025/1516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169025800)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ... tarih ve E:...
 
@@ -149,6 +169,8 @@ görüntülemele nedeniyle radyasyona maruz kaldığı, maluliyete yönelik değ
 Temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2021/7861 E., 2025/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169026200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; meydana gelen olaya ilişkin Adli Tıp Kurumu ......
 
@@ -164,11 +186,15 @@ Temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/65 E., 2025/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231428500)
+
 28/12/2018 tarih ve 30639 (1. mükerrer) sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nde Değişiklik Yapılmasına Dair Tebliğ'in 25. maddesi ile asıl Yönetmeliğin 4.2.33. maddesinde yapılan dava konusu değişiklik ile, bevacizumab etkin maddeli ilacın, düzenlemede belirtilen göz hastalıklarına ait tedavi giderlerinin geri ödemesinin yapılabilmesi için, ilk derece tedavi olarak kullanım zorunluluğu getirildiği, …
 
 Dosyadan ve davalı idarelerin savunmalarından; "bevacizumab etkin maddesinin, VEGF'nin tüm izoformlarına etkili insanlaştırılmış rekombinant antikor olduğu, metastatik kolo-rektal kanserlerin sistemik tedavisi için onay almış olan ilacın, faz Ill çalışması olmamasına rağmen tüm dünyada endikasyon dışı (off label) olarak göz hastalıklarında göz içi enjeksiyonu şeklinde kullanıldığı, yapılmış olan çeşitli çalışmalarda bevacizumabın, diyabetik maküla ödeminde (DMÖ), santral retinal ven tıkanıklığında, retinal ven tıkanıklığı ile diyabete bağlı neovaskülarizasyonlarda ve yaşa bağlı maküla dejenerasyonuna (YBMD) sekonder gelişen koroidal neovasküler membran tedavisinde etkili bulunduğu, bevacizumab ile ranibizumab ve afliberceptin karşılaştırıldığı tüm randomize klinik çalışmalarda her üç ilacın etkin olduğu, aralarında anlamlı etkinlik farkının olmadığı ve yan etki oranlarının benzer olduğu"nun anlaşıldığı, buna göre, göz hastalıkları için ruhsatlı ürünler mevcut iken, kanser tedavisi için ruhsatlı, göziçi kullanımı endikasyon dışı olan bevacizumab etkin maddesini içeren ilacın, zorunlu ilk derece tedavi olarak geri ödeme kapsamına alındığı, …
 
 ## Danıştay 10. D. 2021/6195 E., 2025/1321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166609200)
 
 Bununla birlikte, davacının davalı idarenin hizmet kusuru nedeniyle yanağında oluşan yanık izinin tedavisi amacıyla estetik operasyon geçirmesi halinde ödemek zorunda kaldığı Sosyal Güvenlik Kurumu tarafından karşılanmayan zararlarının tazminini davalı idareye başvurarak talep edebileceği açıktır.
 
@@ -177,6 +203,8 @@ Bununla birlikte, davacının davalı idarenin hizmet kusuru nedeniyle yanağın
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat isteminin reddine yönelik kısmının yukarıda belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 10. D. 2021/3627 E., 2025/1320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166604100)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyada var olan bilgi ve belgeler ile Adli Tıp Kurumu Üçüncü Üst Kurulunun ... tarih ve ... sayılı raporunun birlikte değerlendirilmesinden, davacıların müşterek çocuğu ...'e Osmaniye Devlet Hastanesinde konulan teşhis ve tedavinin tıp kurallarına uygun olduğu, acil serviste tedaviyi uygulayan Dr....'a ve dolayısıyla davalı idareye atfedilebilecek bir hizmet kusuru mevcut olmadığı bu haliyle idareyi maddi ve manevi tazminat ödemekle sorumlu tutma olanağı bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -191,6 +219,8 @@ Bununla birlikte, Mahkemece hükme esas alınan, Adli Tıp Üst Kurulunca düzen
 
 ## Danıştay 10. D. 2021/2023 E., 2025/1273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168756000)
+
 Öte yandan, İdare Mahkemesince hükme esas alınan Adli Tıp Kurumu ... Adli Tıp İhtisas Kurulunun ... tarih ve ... karar numaralı raporunda, davalı idare yanında müdahil olan biyolog ...'in uygulamalarının tıp kurallarına uygun olmadığı yönünde görüş bildirilmişse de; davalı idare yanında müdahil hakkında ...Asliye Ceza Mahkemesinin... esas sayılı dosyasında yürütülen yargılama sonucunda, olay kapsamında düzenlenen Adli Tıp Kurumu .... Adli Tıp Üst Kurulunun ... tarih ve ... karar numaralı raporunda özetle; "...03.15 sıralarında yoğun bakıma alınan kişinin takiplerinde arter kan basınçlarının tedrici olarak düştüğü ve drenden gelenleri olduğu, dolayısıyla kişinin kanamasının devam ettiğinin ve acil bir şekilde kan takılması gerektiğinin anlaşıldığı, yoğun bakım hekimi tarafından kişiye kan istemi yapılmasının hemşireye iletilmiş olduğu ifade edilse de yoğun bakımda izlenen kişinin kan transfüzyonundan hekimin sorumlu olduğu cihetle;
 Yoğun Bakım Hemşiresi ...'ya tıbbi hata atfedilemeyeceği, dolayısıyla Anestezi Uzmanı Dr. ....’nin kan istemini gecikmeli olarak 05.21 sıralarında yapmasının ve kan istek formunda acil bir istek olduğunu belirtmemesinin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olmadığı, …
 
@@ -199,6 +229,8 @@ Yoğun Bakım Hemşiresi ...'ya tıbbi hata atfedilemeyeceği, dolayısıyla Ane
 Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak davalı idare ve davalı idare yanında müdahil tarafından yapılan istinaf başvurusunun kısmen kabulü ile kısmen reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen GEREKÇE ile ONANMASINA …
 
 ## Danıştay 8. D. 2022/5825 E., 2025/1266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162059100)
 
 Uyuşmazlık konusu olayda, davacının ...
 Akademi Mimarsinan yüzme havuzundaki soyunma kabininin önünde düşmesi olayında davalı idarenin hizmet kusurunun bulunup bulunmadığı, kabinin önünde bulunan zeminin kaygan olmayan malzemeden yapılıp yapılmadığı, havuz ve çevresinde iş sağlığı ve güvenliği açısından gerekli tedbirlerin alınıp alınmadığı hususlarının tespiti maksadıyla Mahkemece yapılan keşif neticesinde hazırlanan 22/02/2021 tarihli bilirkişi raporunda özetle; ''.. kazanın meydana geldiği yerde güvenlik önlemlerini yeterince almayan, tesiste iş sağlığı ve güvenliği konusunda aktif ve yeterli bir organizasyon sağlamayan, gerekli güvenlik tedbirlerini almayan, kabinin zemin kısmını yönetmeliğe uygun kaymaz özellikte malzeme ile kaplanmasını sağlamayan, sırlı malzeme ile zemin kaplama uygulaması yaptıran, kabin zemininde kaymayı engelleyici herhangi bir kaydırmaz malzeme (paspas) kullanılmasını sağlamayan, kazazedenin güvenlik önlemi alınmayan tesiste güvensiz bir şekilde bulunmasına engel olmayan, kabin zeminini kaymaya yol açmayan malzeme ile yapmayan, tesisi yeterince denetlemeyen, tesiste bulunan alanlar ile ilgili mevcut ve muhtemel durumları içeren risk değerlendirmesi yapmayan/yaptırmayan ve bu şekilde çalışma

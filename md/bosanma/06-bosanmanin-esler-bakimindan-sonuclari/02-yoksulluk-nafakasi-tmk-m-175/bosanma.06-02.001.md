@@ -271,7 +271,7 @@ Hâl böyleyken, boşanmaya yol açan olaylarda ağır kusurlu olan davacı birl
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382591200)
 
-Yoksulluk nafakasının temelini teşkil eden Sincan Aile Mahkemesinin 2009/1012 E., 2009/922 K. sayılı dosyasında yapılan araştırmada tarafların 23.10.2009 tarihli karar ile anlaşmalı olarak boşandıkları, taraflarca imzalanan protokolün 5. maddesinde ...’ın, Ülya Parlak'a aylık 2.000,00 TL yoksulluk nafakası ödemeyi kabul ettiği, anılan protokolün boşanmanın eki niteliğinde kabul edilerek mahkemece, Ülya lehine 2.000,00 TL yoksulluk nafakasına hükmedildiği görülmüştür.
+Yoksulluk nafakasının temelini teşkil eden Sincan Aile Mahkemesinin 2009/1012 E., 2009/922 K. sayılı dosyasında yapılan araştırmada tarafların 23.10.2009 tarihli karar ile anlaşmalı olarak boşandıkları, taraflarca imzalanan protokolün 5. maddesinde ...’ın, ...'a aylık 2.000,00 TL yoksulluk nafakası ödemeyi kabul ettiği, anılan protokolün boşanmanın eki niteliğinde kabul edilerek mahkemece, Ülya lehine 2.000,00 TL yoksulluk nafakasına hükmedildiği görülmüştür.
 
 ## Yargıtay HGK 2017/1089 K.
 

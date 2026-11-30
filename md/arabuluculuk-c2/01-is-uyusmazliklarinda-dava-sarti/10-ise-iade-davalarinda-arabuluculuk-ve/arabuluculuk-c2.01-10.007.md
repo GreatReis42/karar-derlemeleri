@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2022/10403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847496900)
+
 İşçinin, hak ve alacaklarını en kısa sürede ve en basit yoldan almasını sağlamaya yönelik getirildiği anlaşılan arabuluculuk kurumun, işçinin aleyhine yorumlanması doğru olmaz. Aksine 7036 sayılı Kanun’un gerekçesinde belirtildiği gibi zayıf konumda olan işçinin korunması esastır.
 
 Kaldı ki arabuluculuğa başvurma işçi açısından olduğu gibi işveren açısından da zorunluluktur.
@@ -39,6 +41,8 @@ Başka bir deyişle başvuru formu uygulamasının başladığı 02.....2018 tar
 Somut uyuşmazlıkta; Yönetmelik yürürlük tarihinden sonra davacı vekili tarafından yapılan arabuluculuk başvurusunda ve 15.....2020 tarihinde düzenlenmiş “Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağı”nda arabuluculuk konusu uyuşmazlıklar; işe iade, ihbar tazminatı, kıdem tazminatı ve fazla çalışma ücreti alacağı olarak belirtilmiştir. Görüldüğü gibi, son tutanakta yer almayan ve arabuluculuk görüşmelerine dâhil edilmeyen yıllık izin ücreti alacağı bakımından zorunlu dava şartı yerine getirilmediğinden, davanın usulden reddine karar verilmesi gerekirken esasına girilerek davanın reddine karar verilmesi bu gerekçe ile hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2022/5475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791446900)
 
 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 3 üncü maddesinin birinci fıkrasında "Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır." şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Aynı maddenin yirmi birinci fıkrası uyarınca uygulanan 6325 sayılı Kanun’un 15 inci maddesinin üçüncü fıkrasında ise "Taraflarca kararlaştırılmamışsa arabulucu; uyuşmazlığın niteliğini, tarafların isteklerini ve uyuşmazlığın hızlı bir şekilde çözümlenmesi için gereken usul ve esasları göz önüne alarak arabuluculuk faaliyetini yürütür." denilmek sureti ile arabuluculuk faaliyetinin ne şekilde sürdürüleceği belirlenmiştir.
 
@@ -59,6 +63,8 @@ Dava şartı olarak arabuluculuğun ağır koşullara bağlanması ve birkaç de
 Belirtilen sebeplerle; somut uyuşmazlıkta, dava şartı olarak arabulucuya başvurma şartının yerine getirildiği kabul edilerek işin esasına girilmelidir. Mahkemece davanın usulden reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2022/3499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759039600)
 
 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 3 üncü maddesinin birinci fıkrasında “Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır.” şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Aynı Kanun'un 3 üncü maddesinin yirmi birinci fıkrası uyarınca uygulanan 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) 15 inci maddesinin üçüncü fıkrasında ise “Taraflarca kararlaştırılmamışsa arabulucu; uyuşmazlığın niteliğini, tarafların isteklerini ve uyuşmazlığın hızlı bir şekilde çözümlenmesi için gereken usul ve esasları göz önüne alarak arabuluculuk faaliyetini yürütür.” denilmek sureti ile arabuluculuk faaliyetinin ne şekilde sürdürüleceği belirlenmiştir.
 
@@ -84,6 +90,8 @@ Somut uyuşmazlıkta; Yönetmelik yürürlük tarihinden önce yapılan arabuluc
 Belirtilen sebeple dava konusu izin alacağı yönünden zorunlu arabuluculuk dava şartı yerine getirilmediğinden davanın usulden reddine karar verilmesi gerekirken işin esasına girilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2021/14240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704488500)
 
 Talep eden ... Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 18/02/2021 tarih, 2021/415 Esas ve 2021/274 Karar sayılı kararı ile ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 2019/570 Esas ve 2019/1808 Karar sayılı kararları arasındaki uyuşmazlık, işe iade talebi ile açılan davalardan önce başvurulması gereken arabuluculuk aşamasında asıl işveren ile alt işverene karşı birlikte başvuru zorunluluğunun bulunup bulunmadığı noktasındadır.
 
@@ -112,6 +120,8 @@ Arabuluculuk dava şartı olup, Kanunun açık hükmü gereği asıl işveren il
 Sonuç olarak, asıl işveren alt işveren ilişkisinin varlığı halinde, asıl işveren ile alt işveren aleyhine birlikte arabulucuya başvurulmadığı sürece dava şartının yerine getirildiğinden söz edilemeyeceğinden, davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekir.
 
 ## Yargıtay 9. HD 2020/5774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586859600)
 
 “Davacı fesih bildiriminin kendisine tebliğ edildiği tarihte, halen yurtdışında çalışmaya devam etmektedir. Davacıya her ne kadar ihbar öneli verilmişse de, bu önel yurtdışında çalışıyorken geçeceğinden, işe iade davası açmasına engel bir durum olup, davacının yurtdışında çalışması devam ederken, Türkiye'de yapılması gerekli bir işlem olan arabuluculuk kurumunu işletebilmesinin kendisinden beklenmesi de doğal olarak beklenemeyecektir. Davacıya yapılan önelli fesih bildiriminin, hakkın engellenmesi mahiyetinde olduğu değerlendirildiğinde, hak düşürücü sürenin de tebliğ tarihinden değil, önelli fesih bildirimine karşı kullanılması gereken yasal hakkın kullanılmasına mani durumun ortadan kalkmasından itibaren işletilmesi gerekecektir. Bir kimsenin kanuni hakkını kullanması için avukat tutmaya zorlanması mümkün olmayacağından ve gerek arabuluculuk, gerekse dava sürecinin avukat ile yürütülmesi gibi yasal bir zorunluluk bulunmadığından, bu çözüm yolu Anayasa'nın 36.maddesinde kabul edilen hak arama hürriyeti ve adil yargılanma hakkına dair hükmüne de uygun düşecektir.
 

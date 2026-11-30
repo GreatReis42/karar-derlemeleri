@@ -92,7 +92,7 @@ Dava, ortaklığın giderilmesi isteğine ilişkindir.
 
 Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
 
-Dava konusu edilen ve satışına karar verilen 4904 parsel sayılı taşınmazın tapu kaydından 3402 sayılı Kadastro Kanununun 22/A maddesi uygulamasıyla 113 ada 5 parsel sayılı taşınmaz olduğu ve yargılama esnasında 04.09.2013 tarihinde satın alma nedeniyle Mehmet Ufuk kızı Su Güldemir adına tam hisse ile tescil edildiği, taşınmazda davacının payının bulunmadığı anlaşılmaktadır. Bu durumda mahkemece davacının aktif dava ehliyeti bulunmadığından 4904 parsel sayılı taşınmaz yönünden aktif dava ehliyeti yokluğu nedeni ile davanın reddi gerekirken ortaklığın satış suretiyle giderilmesine karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+Dava konusu edilen ve satışına karar verilen 4904 parsel sayılı taşınmazın tapu kaydından 3402 sayılı Kadastro Kanununun 22/A maddesi uygulamasıyla 113 ada 5 parsel sayılı taşınmaz olduğu ve yargılama esnasında 04.09.2013 tarihinde satın alma nedeniyle ... adına tam hisse ile tescil edildiği, taşınmazda davacının payının bulunmadığı anlaşılmaktadır. Bu durumda mahkemece davacının aktif dava ehliyeti bulunmadığından 4904 parsel sayılı taşınmaz yönünden aktif dava ehliyeti yokluğu nedeni ile davanın reddi gerekirken ortaklığın satış suretiyle giderilmesine karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
 
 ## Yargıtay 14. HD 2014/11283 K.
 

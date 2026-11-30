@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2020/1549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579919500)
+
 Şikayetçi borçlunun icra mahkemesine başvurusunda, takip alacaklısı… Ltd. Şti.’ne yapılan ipotek alacağının devri işleminin, bu devri yapan ... … Ltd.
 Şti. hakkında verilen ihtiyati tedbir kararı gereğince geçersiz olduğunu, ayrıca ipoteğin limit ipoteği olması nedeniyle takip alacaklısının İİK’nun 150/ı gereğince ilamlı takip yapamayacağını ve sair iddialarını ileri sürerek takibin dudurulmasını talep ettiği, mahkemece, takip konusu limit ipoteği olup alacaklı kredi kuruluşu olmadığından İİK’nun 150/ı maddesi gereğince takip yapamayacağından bahisle şikayetin kısmen kabulü ile icra emrinin iptaline, icra müdürlüğünce yeniden düzenlenecek ödeme emrinin 10 milyon TL üzerinden düzenlenmesine karar verildiği, kararın taraflarca istinafı üzerine Bölge Adliye Mahkemesi’nce tarafların istinaf başvurularının esastan reddine karar verildikten sonra, ilk derece mahkemesinin icra emrinin iptali kararının yerinde olduğu belirtildikten sonra, yeniden düzenlenecek ödeme emrindeki miktarın hükümde düzenlenmesinin hatalı olduğuna değinilerek bu kısım çıkartılmak suretiyle, icra emrinin iptali yönünde yeniden hüküm kurulduğu, kararın taraflarca temyizi üzerine Dairemizce borçlunun temyizi kısmen kabul edilerek, ipotek alacağının devri işleminin geçersiz olduğu gerekçesiyle takibin iptali gerektiği belirtilerek Bölge Adliye Mahkemesi kararının
 bozulduğu, Bölge Adliye Mahkemesi’nce bozma kararına direnilerek önceki hükmün yeniden kurulduğu, direnme kararının taraflarca temyiz edildiği görülmektedir.
@@ -34,6 +36,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 
 ## Yargıtay 23. HD 2019/741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490226600)
+
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; şikayetçi tarafça Bakırköy Sigorta Müdürlüğünün haczi düştüğü gerekçesiyle sıra cetveline itiraz etmiş ise de 6183 Sayılı Yasa uyarınca taşınmaz hacizlerine ilişkin zaman aşımı sınırlaması bulunmadığı ve bu suretle Sosyal Güvenlik Kurumu haczinin ayakta olduğu ve müdürlükçe düzenlenen sıra cetvelinin usul ve yasaya uygun olduğu anlaşılmakla sıra cetveli itirazının reddine karar verilmiştir.
 
 …
@@ -45,6 +49,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre; şikayetçi tarafça Ba
 SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485679100)
 
 Davacı, yaptığı ... takibinde borçlunun işyerinde bazı malları haczettirdiğini, sonrasında bu malların yanması üzerine sigorta alacağı doğduğunu, sıra cetvelinde üst sıraya alınan davalı ile borçlu arasında muvazaalı işlemler yapıldığını, sigorta şirketinin 01.04.2008 tarihli ödemesinin mal bedeli olması nedeniyle kendisine isabet ettirilmesi ve sıra cetvelinde ilk sırada yer alması gerektiğini, takip kesinleşmeden gönderilen haciz ihbarnamelerinin sigorta şirketi tarafından reddedildiğini, geçersiz haciz ihbarnameleri gereği sıra cetveli düzenlendiğini, kendisi tarafından 27.02.2009 tarihinde birinci haciz ihbarnamesi gönderildiğini ve şirketin buna itiraz etmediğini ileri sürerek, davalının alacağının muvazaalı olması nedeniyle, kendi alacağının ilk sırada yer almasına karar verilmesini talep ve dava etmiştir.
 
@@ -62,6 +68,8 @@ SONUÇ: Yukarda açıklanan nedenle, davalı vekilinin temyiz itirazının kabul
 
 ## Yargıtay 12. HD 2018/7430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432737700)
+
 Alacaklı tarafından borçlu hakkında başlatılan genel haciz yolu ile ilamsız icra takibinde, şikayetçi icra kefilleri icra mahkemesine yaptıkları başvuruda, icra kefaletinin geçersiz olduğunu ileri sürerek icra kefaletinin iptalini ve mallarına konulan hacizlerin kaldırılmasına karar verilmesini istedikleri, mahkemece icra kefaletlerinin iptaline karar verildiği, alacaklının temyizi üzerine kararın Dairemizce; “...İcra kefaletinin geçersizliği nedeniyle iptali istemi, yargılamayı gerektirmesi nedeniyle genel mahkemede ileri sürülebileceği, icra mahkemesine başvurularak iptali talep edilemeyeceği, ancak icra kefaletinin şekil şartlarına uygun olmadığı belirlendiğinden, şikayetçiler icra emrinin iptalini istemediğine göre mahkemece malları üzerine konulan haczin kaldırılması ile yetinilmesi gerektiği...” yönünde bozulduğu, mahkemece, bozma ilamına uyulmasına karar verilerek davanın kısmen kabulüne icra emirlerinin iptaline karar verildiği anlaşılmaktadır.
 
 …
@@ -69,6 +77,8 @@ Alacaklı tarafından borçlu hakkında başlatılan genel haciz yolu ile ilams�
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2018/4375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424370700)
 
 Kambiyo senetlerine mahsus haciz yoluyla takipte borca itiraz, İİK.nun 169/a maddesinde, kambiyo hukuku bakımından şikayet ise aynı Kanunun 170/a maddesinde düzenlenmiş olup, borçlu, borcu olmadığını veya senedin kambiyo vasfını haiz olmadığını ya da takip alacaklısının yetkili hamil olmadığını iddia ediyor ise, bu itirazını ve şikayetini İİK. nun 168. maddesi uyarınca ödeme emrinin tebliğinden itibaren 5 günlük sürede icra mahkemesine bildirmelidir.
 
@@ -79,6 +89,8 @@ Kambiyo senetlerine mahsus haciz yoluyla takipte borca itiraz, İİK.nun 169/a m
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2017/3140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/323911900)
 
 İİK'nun 4. maddesi gereğince icra mahkemesi, icra müdürlüğü işlemine karşı yapılan itiraz ve şikayetleri incelemeye görevlidir. İcra mahkemeleri, önlerine gelen takip hukukuna yönelik şikayet, itiraz ve itirazın kaldırılmasına yönelik başvurular hakkında ya kabul ya da ret kararı verebilir. Görevsizlik kararı veremez. Ancak dava niteliği taşıyan ve apaçık genel mahkemenin görevine girdiği belli olan, örneğin; boşanma davası, tapu iptal tescil davası, nüfus davası, ortaklığın satış yoluyla giderilmesi...vb. bir başvuru hakkında görevsizlik kararı vermesi gerekir.
 
@@ -92,6 +104,8 @@ SONUÇ : Şikayetçilerin karar düzeltme istemlerinin kabulü ile Dairemizin 09
 
 ## Yargıtay 12. HD 2016/24509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281322300)
+
 Hemen belirtmek gerekir ki, İİK’nun 38. maddesi gereğince icra dairesindeki kefaletler ilamların icrası hakkındaki hükümlere tabi olup; icra kefaletinin geçersizliğine yönelik iddia yargılamayı gerektirdiğinden, genel mahkemede ileri sürülebilecek bir husus olup; dar yetkili icra mahkemesinde, tartışılma ve değerlendirilme olanağı bulunmamaktadır.
 
 …
@@ -99,6 +113,8 @@ Hemen belirtmek gerekir ki, İİK’nun 38. maddesi gereğince icra dairesindeki
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/10929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231574000)
 
 Alacaklı tarafından genel haciz yoluyla başlatılan takipte, şikayetçinin, icra kefaletinin geçersiz olduğunu ileri sürerek icra kefaletinin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, TBK'nun 583/1. maddesi uyarınca eşin kefalete rızasının bulunmadığı ve kefalete ilişkin kısmın borçlunun el yazısı ile yazılmadığı gerekçesi ile şikayet kabul edilerek icra kefaletinin ve icra kefili adına düzenlenen icra emrinin iptaline karar verildiği anlaşılmaktadır.
 
@@ -112,6 +128,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul Anad
 
 ## Yargıtay 23. HD 2016/5312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280742100)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; şikayet olunanlardan sadece ...'ya ödeme yapıldığı, bu nedenle diğer davalılar yönünden şikayetçinin sıra cetveline itiraz davası açmada hukuki yararı bulunmadığı, ...'nın alacağı prim alacağı olup, 5510 sayılı Yasa'nın 93. maddesine göre 10 yıllık zamanaşımına tabi olduğu ve satış tarihi itibariyle 10 yıllık zamanaşımının dolmadığı, özel bir alacağın kamu alacağına iştirak edemeyeceği gerekçesiyle, şikayetin reddine karar verilmiştir.
 
 …
@@ -124,6 +142,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASI
 
 ## Yargıtay 23. HD 2016/3959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237875700)
+
 Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, ... alacaklarının zamanaşımını kesen sebeplerin varlığı nedeniyle zamanaşımına uğramadığı, taşınmazın ..... İcra Müdürlüğü olduğundan satış bedelinin bu icra müdürlüğüne gönderildiği, 24.12.2012 tarihli sıra cetvelinde şikayetçinin alacağına yer verilmediği ve sıra cetvelinin şikayetçiye tebliğ edilmediği, bu nedenle bu şikayetin süresinde olduğunun kabulü gerektiği, sıra cetvelinde şikayetçinin alacağına yer verilmemesinin yasaya aykırı olduğu gerekçesiyle şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir.
 
 …
@@ -133,6 +153,8 @@ Sıra cetveline şikayet davalarında İcra Mahkemesi görevlidir. Ancak itiraz 
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/3352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246998500)
 
 Borçluya ait mahcuz satış bedelinin bütün alacaklıların alacağını karşılamaması halinde düzenlenecek sıra cetveline itiraz, alacağın esas ve miktarına yönelikse dava yoluyla genel mahkemede (İİK’nın mad.142/1), itiraz sadece sıraya yönelikse şikayet yoluyla icra mahkemesinde (İİK’nın mad. 142/son) ileri sürülmelidir. Somut olayda, limited şirket yetkilisi olduğu iddia edilen borçlunun, şirketin ....'ya olan sigorta prim borcundan dolayı şahsi malvarlığı ile sorumlu tutulmasına ilişkin koşullar gerçekleşmeden, diğer anlatımla önce şirket hakkında takip yapılıp tahsil etme yolu tüketilmeden, şikayet olunan tarafından, prim alacağı nedeniyle ortağın aracına haciz konulmasının ve şikayet olunana pay ayrılmasının doğru olmadığı ileri sürülmüştür. 5510 sayılı ... Sigortası Kanunu’nun 88. maddesinin 16. fıkrasında, "Kurumun sigorta primleri ve diğer alacakları haklı bir sebep olmaksızın bu Kanunda belirtilen sürelerde ödenmez ise tüzel kişiliğe haiz işverenlerin şirket yönetim kurulu üyeleri de dahil olmak üzere üst düzeydeki yönetici veya yetkilileri ile kanuni temsilcileri Kuruma karşı tüzel kişi işverenleri ile birlikte müştereken ve müteselsilen sorumludur." hükmüne yer verilmiştir.
 Bu hükme göre; ....'nun tüzel kişi işveren şirket hakkında takibat yapmadan, doğrudan yönetici hakkında 6183 sayılı Yasa uyarınca önce takibe girişme ve bunun üzerine haciz koydurma yetkisi bulunmaktadır. .... Kurumu’nun prim alacaklarından dolayı kanuni temsilcilerin sorumluluğu fer’i bir sorumluluk olmayıp birinci derecede ve doğrudan bir sorumluluk olup, kurumun temsilcinin malı üzerinde haciz işlemi uygulatabilmesi için öncesinde 6183 sayılı Yasa uyarınca bir takip başlatması gerekir.
@@ -144,6 +166,8 @@ Somut olayda, şikayet dışı .... Müdürlüğü'nce kamu alacağı olan prim 
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237089100)
 
 Mahkemece, iddia, bilirkişi raporu ve dosya kapsamına göre, şikayet olunanın alacaklarına ilişkin Vergi mahkemesinde görülen dosyanın derdest olduğu, şikayet olunanın alacağının sıra cetvelinde sırası belirlenmeden nizalı alacak olarak kayıt edilmesi gerektiği gerkçesiyle, kabul edilmesine karar verilmiştir.
 
@@ -159,12 +183,16 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunan ve
 
 ## Yargıtay 12. HD 2015/28442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402730800)
+
 İİK'nun 38. maddesi gereğince icra dairesindeki kefaletler ilâmların icrası hakkındaki hükümlere tâbi olup, icra kefaletine ilişkin başvurular ilama aykırılık iddiası niteliğinde olduğundan, İİK'nun 16/2. maddesi uyarınca süresiz şikayete tabi olup, sair temyiz nedenleri yerinde değil ise de;
 
 Şikayetçi icra kefili ..., icra mahkemesine başvurusunda özetle; haciz işlemi sırasında yapılan icra kefalet işleminin kendi el yazısı ile yazılması gerekirken icra memurunun el yazısı ile yazıldığını, baskı altında kefil olarak imzasının alındığını ileri sürerek, kefalet işleminin ve buna bağlı olarak gönderilen icra emrinin iptaline karar verilmesini istediği, mahkemece yapılan yargılama sonunda, kefalet sözleşmesinde eşin rızası yanında kefalet akdinin el yazısı ile yazması sureti ile hüküm ifade edeceği, haciz aşamasında ...'nın kefaletinin kanuni şartları ihtiva etmemiş olması sebebiyle hükümsüz olduğu gerekçesi ile ... yönünden icra kefilliği ve kefaletin iptaline, sair itirazlarının husumet yokluğundan reddine karar verildiği görülmektedir.İİK.’nun 38. maddesi gereğince icra dairesindeki kefaletler ilamların icrası hakkındaki hükümlere tabi olup; icra kefaletinin geçersizliği nedeniyle iptali istemi yargılamayı gerektirdiğinden, genel mahkemede ileri sürülebilecek bir husus olup, şikayet yoluyla icra mahkemesine başvurularak iptali talep edilemez.Ancak, İİK.'nun 38. maddesi uyarınca ilam hükmünde olan icra kefalet işleminin, ilamlı icra takibine konu edilebilmesi, bir diğer
 ifade ile icra kefiline icra emri tebliğ edilebilmesi için icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir. Kefaletin şekli anlamda geçersiz olması halinde bile, sadece icra kefiline gönderilen icra emrinin iptali ile yetinilmesi gerekir.Öte yandan, kefalet tutanağının, kefaletin şeklini düzenleyen Türk Borçlar Kanunu'nun 583. maddesinde belirtilen şartlarda düzenlenmediği, esasen bu hususun mahkemenin de kabulünde olduğu görülmektedir.Hal böyle olunca, mahkemece, borçlu ... yönünden, alacaklının 02.03.2015 tarihli icra emri gönderilmesi talebi üzerine, borçlu ...'ya gönderilen icra emri varsa, bu icra emrinin iptaline karar verilmesi ile yetinilmesi gerekirken, yazılı şekilde icra kefilliği ile kefaletin iptaline dair hüküm tesisi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 12. HD 2015/27926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130687200)
 
 Bu durumda, somut olayda, şikayetçi tarafından icra kefalet işleminin geçersiz olduğu hususu ileri sürülmüş ise de; bu iddianın incelenmesinin genel mahkemede yargılamayı gerektirdiği ve dar yetkili icra mahkemesinde dinlenemeyeceği açıktır. Şayet icra kefaleti usulüne uygun düzenlenmemiş ise icra mahkemesince istem icra kefaletinin iptali değil, icra emrinin iptali şeklinde sonuçlandırılması gerekir.
 
@@ -174,6 +202,8 @@ SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/24515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135783200)
+
 İİK'nun 38. maddesi gereğince icra dairesindeki kefaletler ilamların icrası hakkındaki hükümlere tâbi olup, icra kefaletinin geçersizliği nedeniyle iptali istemi yargılamayı gerektirdiğinden, bu husus ancak genel mahkemede ileri sürülebilir. Bir başka anlatımla şikayet yoluyla icra mahkemesine başvurularak icra kefaletinin iptali talep edilemez.
 
 …
@@ -181,6 +211,8 @@ SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul 2. İcra Hukuk Mahkemesi’nin 19.03.2015 tarih ve 2015/322 E., 2015/283 K. sayılı kararının hüküm bölümünün ikinci bendinde yer alan " icra kefaletinin iptaline" sözcüğünün karar metninden çıkarılmasına …
 
 ## Yargıtay 12. HD 2015/15516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171107400)
 
 Kambiyo senetlerinde İİK.'nun 169/a maddesi gereğince dar yetkili icra mahkemesi imza inkarı dışındaki sahtecilik iddiasını inceleyemez. Çünkü bu maddede incelenebilecek itiraz sebepleri; a)İtfa, b)İmhal, c)Zamanaşımı ve d)İmzaya itiraz olmak üzere sınırlı olarak sayılmıştır. Senette sahtecilik iddiasını inceleme görevi genel yetkili mahkemelere aittir. İmza itirazı da borca itirazdır. Yasa koyucu imza itirazının inceleme şeklini ayrıntılı olarak İİK.'nun 170.maddesinde düzenlediği halde sahtecilik itirazının incelenme şeklini İİK.'nda düzenlememiştir. Yasa koyucunun böyle bir iradesi olsa idi sahtecilik itirazının incelenme şeklini de belirlerdi. Takip hukukunda düzenlenmeyen bir konuda yorum yolu ile görevli olunduğunu söylemek Anayasa'ya, İİK.'nuna ve İçtihadı birleştirme kararına açıkça aykırılık oluşturmaktadır.
 
@@ -193,18 +225,24 @@ O halde mahkemece verilen kararın yasaya uygun olduğu, karar düzeltme talebin
 
 ## Yargıtay 8. HD 2015/12264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152255000)
+
 Borçlu vasisinin dayanak belgenin geçersizliği yönündeki iddiası ise genel mahkemelerde yargılamayı gerektirir bir husus olup, dar yetkili icra mahkemesince değerlendirilemeyeceğinden şikayetin reddine karar verilmesi gerekirken yazılı gerekçeyle kabul edilerek takibin iptaline karar verilmesi doğru değildir.
 
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/11972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396374500)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:Sair temyiz itirazları yerinde değil ise de;Şikayetçinin icra mahkemesine başvurusunda, icra kefalet işleminin geçerli olmadığı nedeniyle iptali ile geçersiz icra kefaletine dayalı olarak emekli maaşı üzerine konulan haczin kaldırılmasını istediği anlaşılmıştır.İcra kefaletinin geçersizliği nedeniyle iptali istemi yargılamayı gerektireceğinden, genel mahkemede ileri sürülebilecek bir husus olup, şikayet yoluyla icra mahkemesine başvurularak, iptali talep edilemez.Ancak, İİK.nun 38.maddesi uyarınca icra dairesindeki kefaletler, ilamların icrası hakkındaki hükümlere tabidir. Buna göre ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir.
 Bu nedenle de icra emri tebliği üzerine İİK.nun 16.maddesine göre şikayet yoluyla icra mahkemesine başvurulması halinde mahkemece TBK'nun 581 ve devamı maddeleri kapsamında değerlendirme yapılarak, icra kefalet işleminin İİK.nun 38.maddesi uyarınca ilamlı icra takibine konu edilip edilmeyeceğini değerlendirerek, ilamlı takibe konu edilemeyeceğinin belirlenmesi halinde, kefaletin geçersizliğine değil, bu kefalete dayalı olarak gönderilen icra emrinin ve yapılan işlemlerin iptaline karar vermek gerekirSomut olayda, mahkemece icra kefaletinin şekil şartlarına uygun olmadığı belirlendiğine göre, anılan kefalete dayalı olarak şikayetçiye icra emri tebliğ edilmesi ve maaşı üzerine haciz konulması doğru değildir.Bu durumda mahkemece, yalnız icra emrinin iptaline ve icra emrinin iptaliyle şikayetçi hakkındaki takip kesinleşmemiş olacağından hakkındaki hacizlerin kaldırılması ile yetinilmesi kefaletin iptaline karar verilmesi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 23. HD 2015/6266 K.
 
-Davacı kurum vekili, ödenmeyen prim ve eklerinden dolayı dava dışı borçlu Kemal Akçay aleyhine 2002/1391-92 Muh. sayılı dosya ile icra takibi yapıldığını ve taşınmazları üzerine haciz şerhinin işlendiğini, borçlu adına kayıtlı ve üzerinde 1. sırada hacizleri bulunan dubleks mesken niteliğindeki taşınmazın satıldığını, satış işlemi sırasında yapılan kesintilerden sonra bakiye 74.967,18 TL'nin sıra cetveli yapılmak üzere Samsun 5. İcra Müdürlüğü'nün 2007/175 Esas sayılı dosyasına gönderildiğini, yapılan 21.02.2012 tarihli sıra cetvelinde İlkadım Sosyal Güvenlik Merkezinin 1. sırada yer aldığını ve 3.234,00 TL ayrıldığını, bu paranın müdürlük hesabına yatırıldığını, 21.02.2012 tarihli haczi de kaldırdıklarını, ancak yapılan itiraz neticesinde Samsun 1.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118145600)
+
+Davacı kurum vekili, ödenmeyen prim ve eklerinden dolayı dava dışı borçlu ... aleyhine 2002/1391-92 Muh. sayılı dosya ile icra takibi yapıldığını ve taşınmazları üzerine haciz şerhinin işlendiğini, borçlu adına kayıtlı ve üzerinde 1. sırada hacizleri bulunan dubleks mesken niteliğindeki taşınmazın satıldığını, satış işlemi sırasında yapılan kesintilerden sonra bakiye 74.967,18 TL'nin sıra cetveli yapılmak üzere Samsun 5. İcra Müdürlüğü'nün 2007/175 Esas sayılı dosyasına gönderildiğini, yapılan 21.02.2012 tarihli sıra cetvelinde İlkadım Sosyal Güvenlik Merkezinin 1. sırada yer aldığını ve 3.234,00 TL ayrıldığını, bu paranın müdürlük hesabına yatırıldığını, 21.02.2012 tarihli haczi de kaldırdıklarını, ancak yapılan itiraz neticesinde Samsun 1.
 
 …
 
@@ -227,6 +265,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, hükmün re'sen BOZUL
 …
 
 ## Yargıtay 23. HD 2015/5728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118547900)
 
 Davacı vekili, Lüleburgaz 2. İcra Müdürlüğü'nün 2009/2411 Esas sayılı takip dosyasındaki birinci sıradaki alacak miktarının 14.678,03 TL olduğuna dair yapılan hesaplamanın doğru olmadığını, sıra cetvelindeki alacaklarının daha fazla olduğunu ileri sürerek, sıra cetvelinin iptali ile yeniden sıra cetveli oluşturulmasına karar verilmesini talep ve dava etmiştir.
 

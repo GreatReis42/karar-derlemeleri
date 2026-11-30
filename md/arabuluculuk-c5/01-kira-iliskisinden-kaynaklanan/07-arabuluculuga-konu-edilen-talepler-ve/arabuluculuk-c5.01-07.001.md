@@ -39,11 +39,15 @@ vekillerine verildikten sonra başka bir dosyanın duruşmasının devamı sıra
 
 ## Ankara BAM 35. HD 2025/1666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184632700)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Arabuluculuk sürecinin başlaması ve sürelere etkisi" kenar başlıklı 16. maddesi ise şu şekildedir:
 
 Somut olayda, arabuluculuk süreci olan 2/1/2023-26/1/2023 tarihleri arasında zamanaşımı süresinin durduğu gözetildiğinde, ıslaha karşı zamanaşımı defi yerinde değildir.
 
 ## Adana BAM 9. HD 2025/1454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158700200)
 
 İskenderun Asliye Ticaret Mahkemesi'nin 27/03/2025 tarih ve ... Esas, ... Karar sayılı kararı ile; arabuluculuk tutanağının başvuru tarihinin 28/01/2025 ve dava açılış tarihinin ise 27/01/2025 olduğunu, davacı tarafça dava açılmadan önce arabulucuya başvurulduğuna ilişkin herhangi bir bilgi ve belgenin mevcut olmadığını, buna göre davacının zorunlu arabuluculuk süreci tamamlanmadan eldeki davayı açtığını, böyle olunca, davanın ticari nitelikte ve dava tarihi itibariyle zorunlu arabulucuya tabi dava olduğunun sabit olup, arabuluculuğun dava tarihinde yerine getirilmesi gereken bir dava şartı olduğunu, sonradan tamamlanabilir ve giderilebilir şartlardan olmadığı anlaşıldığından davanın usulden reddine karar verildiği anlaşılmıştır.
 
@@ -52,6 +56,8 @@ Davacı tarafından, davalı ile imzalanan araç kiralama sözleşmesi kapsamın
 Bu gerekçeler doğrultusunda, davaya bakma görevinin Sulh Hukuk Mahkemesi olması sebebiyle mahkemece görevsizlik kararı verilmesi gerekirken arabuluculuk dava şartı yokluğundan davanın usulden reddine karar verilmesi doğru bulunmamıştır.
 
 ## İstanbul BAM 49. HD 2024/482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010107900)
 
 İcra Müdürlüğü'nün ... sayılı dosyasına sunulan faturalardan kaynaklanan davalı şirketten 150.000,00-TL bakiye cari hesap (açık hesap) alacağının bulunduğunu, davalı borçlunun takibe haksız olarak itiraz ettiğini belirterek itirazın iptalini talep ettiği, Davalı-karşı davacının; taraflar arasında araç kiralama hususunda anlaşmaya varıldığını, davacı karşı davalının müvekkiline araç kiralaması gerekirken anlaşmaya uymadığını ve araçları kiralamadığını, müvekkili şirketin başta okullar olmak üzere kamu kurumlarına servis taşımacılığı hizmeti verdiğini, iş bu servis araçlarının müvekkilinin envanterinde ve ilgili kamu kurumlarına bildirmesinin zorunlu olduğunu, davacı karşı davalının söz konusu haksız göndermiş olduğu faturada belirttiği araçları kiralamadığını belirterek davanın reddini savunduğu, karşı davasında; davacı karşı davalı yanca sağlayacağı araçlar nedeni ile ön ödeme olarak kendisine 06/07/2021, 31/05/2021, 28/04/2021 tarihlerinde toplamda 150.000 TL ön ödeme yapıldığını, ancak bu ödeme karşılığında davacı karşı davalının ne bir mal ne de bir hizmet verdiğini, davacı karşı davalının haksız aldığı ödemeleri müvekkiline faizi ile birlikte ödemesi gerektiğini belirterek
 karşı davalarının kayıt ve kabulüne karar verilmesini talep ettiği, Bakırköy ... İcra Müdürlüğünün ...
@@ -64,6 +70,8 @@ Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk 
 Somut olayda, dava, kira parasının tespiti, kira sözleşmesindeki artış oranının yeniden belirlenmesi ve oluşacak kira alacağının tahsili istemine ilişkindir. Kira ilişkisinden kaynaklanan bu uyuşmazlıklar dava tarihi itibariyle zorunlu arabuluculuğa tabidir. Dava dilekçesinde davadan önce arabuluculuğa başvurulduğuna dair bir açıklama yapılmamış, arabuluculuk anlaşmama son tutanağı dava dilekçesi ile birlikte dosyaya sunulmamıştır. Ancak bu durum davadan önce arabulucuğa başvurulmadığının kabulü için yeterli değildir. Bu itibarla, mahkemece, 6325 sayılı Yasa’nın 18/A maddesinin 2. bendi gereğince davacıya son tutanağı dosyaya sunması için bir haftalık kesin süre verilip, sonucuna göre hareket edilmesi gerekirken, davadan önce arabuluculuğa başvurulmadığı peşinen kabul edilerek, davanın dava şartı yokluğundan reddine karar verilmesi doğru olmamıştır.
 
 ## Bursa BAM 4. HD 2023/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911867400)
 
 Davalı ....'nin ürünün uğradığı zarar için 10.000,00 TL bedelli olarak kısmi karşı dava açtığı, mahkemece 15.10.2020 tarihinde karşı dava tefrik edilip Bandırma 1. Asliye Hukuk Mahkemesi'nin 2020/284 Esasına kaydedildiği ve davanın arabuluculuk dava şartına uyulmamış olması nedeniyle usulden reddine karar verildiği, bu kararın kesinleştiği görülmektedir.
 

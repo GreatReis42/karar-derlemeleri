@@ -24,6 +24,8 @@ Temyizen incelenen kararda belirtilen gerekçelere göre ve özellikle davacın�
 
 ## Yargıtay 3. HD 2022/9352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854508000)
+
 Davalı, dosyada davacının arabuluculuk başvurusunu yapmadığını, dava şartlarının tamamlanmadığını, davacı yanın talepleri yönünden zamanaşımı itirazlarının bulunduğunu, hak düşürücü süre geçtikten sonra davanın açıldığını savunarak davanın reddini dilemiştir.
 
 Dava; taşınmazın gizli ayıplı olması nedeniyle taşınmazın tapusunun iadesi ile taşınmaz bedelinin ve taşınmazın onarımı için yapılan ödemelerin tahsili istemine ilişkindir. Uyuşmazlık davanın niteliği gereği zorunlu arabuluculuğa başvurulması gerekip gerekmediği noktasında toplanmaktadır.
@@ -39,6 +41,8 @@ O halde, ilk derece mahkemesince davanın niteliği gereği tüketici işlemi ma
 
 ## Yargıtay 4. HD 2022/3932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759601700)
+
 … tarihi itibariyle arabuluculuğa başvurunun zorunlu olduğu, dava açılmadan önce davacı tarafça arabuluculuğa başvurulmadığı gerekçesiyle davanın usulden reddine karar verilmiştir. Eksik inceleme ile karar verilemez.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinde, ilgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine ilişkin hükümlerin uygulanacağı düzenlenmiştir. Buna göre eldeki davada uygulanacak olan Kanun; 6502 sayılı Tüketicinin Korunması Hakkında Kanundur. Tüketicinin Korunması Hakkında Kanuna eklenen 73/A maddesi ile de arabuluculuk, zorunlu dava şartı olarak düzenlenmiştir. Ancak anılan düzenlemenin Tüketicinin Korunması Hakkında Kanuna eklenme tarihi 22/07/2020'dir. Eldeki davaların açılış tarihleri ise 18/11/2019 olup dava tarihi itibari ile tüketici davalarında arabuluculuk zorunlu dava şartı olarak düzenlenmiş değildir.
@@ -48,6 +52,8 @@ O halde, ilk derece mahkemesince davanın niteliği gereği tüketici işlemi ma
 Buna göre dava açıldığı tarihte zorunlu arabuluculuğa ilişkin dava şartı yürürlükte olmadığından davanın dava şartı yokluğu nedeni ile usulden reddine karar verilmesi doğru görülmemiş, işin esasına girilerek karar verilmek üzere hükmün bozulmasına karar vermek gerekmiştir.
 
 ## Yargıtay 4. HD 2021/4361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693243200)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinde, ilgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk süresine ilişkin hükümlerin uygulanacağı düzenlenmiştir. Buna göre eldeki davada uygulanacak olan kanun; Tüketicinin Korunması Hakkında Kanun olduğundan, Tüketicinin Korunması Hakkında Kanuna eklenen 73/A maddesi ile arabuluculuk, zorunlu dava şartı olarak düzenlenmiştir. Anılan düzenlemenin Tüketicinin Korunması Hakkında Kanuna eklenme tarihi ise 22.07.2020 tarihidir. Eldeki davanın açılış tarihi 28.05.2019 olup dava tarihi itibari ile tüketici davalarında arabuluculuk zorunlu dava şartı olarak düzenlenmiş değildir.
 

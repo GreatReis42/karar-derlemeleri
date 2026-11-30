@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2015/6696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137191600)
+
 Davacı vekili, müvekkili ile davalı arasında taşımadan kaynakla cari hesap ilişkisinin bulunduğunu, müvekkilinin davalıdaki alacağının tahsili için Bakırköy 5. İcra Müdürlüğü'nün 2012/20739 esas sayılı dosyasında takip başlattığını, davalının borca itirazı nedeniyle takibin durduğunu ileri sürerek davalının icra takibine yaptığı itirazın iptaline ve takibin devamına, asıl alacağın % 40'ından aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı tarafından yapılan takibin 31.5.2012 tarihli taşıma sözleşmesi nedeniyle düzenlenen navlun alacağı faturasına dayandığını, söz konusu taşıma sözleşmesinde uyuşmazlıkların İstanbul Ticaret Odası Uzlaştırma ve Hakem Bilirkişilik Yönetmeliği uyarınca çözümleneceğinin düzenlenilmesi nedeniyle tahkim itirazında bulunduklarını, müvekkiliyle davalı arasında İ.'dan T.'ye taşınan dava dışı O.G.Mak. San. ve Tic.
@@ -41,6 +43,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 3. HD 2015/3568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141612800)
+
 Davacı vekili dava dilekçesinde; davalının 2011639 no'lu elektrik tesisatına ilişkin mesken abonesi olduğunu, tahakkuk ettirilen fatura bedellerini ödemediğini, alacağın tahsili için başlatılan icra takibine davalı tarafından haksız olarak itiraz edilmesi üzerine takibin durduğunu, takibin devamını sağlamak amacıyla Tüketici Sorunları Hakem Heyeti Başkanlığı'na itirazın iptali istemi ile başvurulduğunu, hakem heyetince “itirazın iptali talebinin Tüketici Sorunları Hakem Heyetinin görevi kapsamında bulunmadığı, mahkemenin incelenmesi gerektiği” gerekçesiyle reddedildiğini öne sürerek, Tüketici Sorunları Hakem Heyeti kararının iptali ile takibin devamına karar verilmesini talep etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -52,6 +56,8 @@ Mahkemece; dosya kapsamına göre, davalının borçtan sorumlu tutulamayacağı
 Hâl böyle olunca; İcra ve İflas Kanunu'nun 67. maddesinde, takip talebine itiraz edilen alacaklının, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebileceği ve Tüketici Sorunları Hakem Heyetlerinin “mahkeme” niteliğini taşımadıklarıda dikkate alınarak; dava konusu uyuşmazlığın (itirazın iptali davasına bakma) Tüketici Sorunları Hakem Heyetinin görevi kapsamında bulunmadığı kuşkusuz olup, mahkemenin davacının talebini bu gerekçeyle reddetmesi gerekirken, esasa girilerek farklı bir gerekçeyle ret kararı vermesinde isabet bulunmamakta ise de, hükmün gerekçesi bu şekilde düzeltilerek sonucu itibariyle doğru olan hükmün ONANMASINA, 27,70 TL onama harcının mahallinde alınmasına, 05.03.2015 günü oybirliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2015/1726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147336000)
 
 Davacı vekili asıl dava dilekçesinde, davalının kendisine ait taşınmazlarda kiracı olarak bulunduğunu, bir kısım aylara ilişkin kira bedellerini ödemediğini, kendisi aleyhine icra takibi yaptığını, ihtarname gönderdiğini, buna karşılık davalının kira bedellerini ödemediğini belirterek itirazın iptali ile takibin devamına, temerrüt nedeniyle sözleşmenin feshine, kiralananın tahliyesine, %40 icra inkar tazminatına karar verilmesini, birleşen dava dilekçesinde ise, davalı kiracının pastahane dükkanın kiracısı olduğunu ve 2010/8. ay ila 2011/5. ay arası aylık 396,00 TL den, 2011/6. ay ila 2011/12. ay arası aylık 455,00 TL den kira bedellerini ödemediğini, bu nedenle 27.12.2011 tarihli ihtarnamenin keşide edildiğini belirterek temerrüt nedeniyle akdin feshi ile kiralananın tahliyesine, birikmiş aylara ait kira alacağının faiziyle beraber tahsiline karar verilmesini istemiştir.
 
@@ -65,6 +71,8 @@ Mahkemece davacı vekiline harç tamamlaması için süre verilerek sonucuna gö
 SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle, asıl dava ile ilgili verilen hükmün tahliyeye ilişkin bölümünün ONANMASINA …
 
 ## Yargıtay 13. HD 2014/23087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103003900)
 
 Davacı avukat, davalı G.. A..’nin (GTİ), Türkiye Odalar ve Borsalar Birliği (TOBB) Tahkim Divanında görülmüş olan, P.. Ofisi…A.Ş. tarafından GTİ aleyhine açılan 2010/1 numaralı tahkim davasında, GTİ tarafından S..…A.Ş. aleyhine açılan 2010/2 numaralı tahkim davasında ve Setur…A.Ş. tarafından GTİ aleyhine açılan 2010/2 numaralı tahkim davasına ilişkin karşı davada, sahibi olduğu Çekinmez Hukuk Bürosundan avukatlık hizmeti aldığını, hukuk bürosu olarak, davalı şirketi tahkim davalarında başarı ile temsil ederek, söz konusu davaların GTİ lehine sonuçlanmasını sağladıklarını, taraflar arasında yazılı ücret sözleşmesi bulunmadığından, Avukatlık Kanununun (AK) 164.
 
@@ -82,6 +90,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle, temyiz edilen hükmün BOZULMASINA �
 
 ## Yargıtay 12. HD 2014/7900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86385300)
+
 O zaman elinde ilam olan bir alacaklı bu kadar avantajlar var iken neden ilamsız icrayı tercih eder? Burada ilk akla gelen ilamlı icra takiplerinde uygulanan İİK.nun 36.maddesini bir diğer anlatımla borçlunun icranın geri bırakılması kararı alarak takibi durdurmasını bertaraf etmek olabilir. Bir diğer neden de ilamın bozulması halinde takibin durmasının ve sonrasında alacağın olmadığı ya da daha az olduğunun ilamla belirlenmesi halinde icranın iadesinin yolunu kapatmak olarak düşünülebilir (İİK..m 40).
 
 İcra ve İflas Kanıınu'nda hüküm bulunmayan hallerde bu kanuna aykırı düşmediği ölçüde genel nitelikte olan Hukuk Muhakemeleri Kanunu'nun hükümlerinin icra takipleri hakkında da uygulanması gerekir. 6100 Sayılı HMK'nun 29/1 .maddesine göre ise taraflar, dürüstlük kuralına uygun davranmak zorundadırlar. Buna göre elinde ilam olan bir alacaklının ilamlı icra takibi yapmak yerine ilamsız icra takibi yapmasının anılan maddede düzenlenen dürüstlük kuralı ile bağdaşmayacağı muhakkaktır.
@@ -93,6 +103,8 @@ Kaldı ki mahkemeye başvurup alacağını ilama bağlayan bir kişinin ilamlı 
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 4. HD 2013/17977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/282903100)
 
 Dava itirazın iptali istemine ilişkindir.
 
@@ -107,6 +119,8 @@ Davacı, 2004-2009 yılları arası birliğin başkanlığını yapan davalını
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 18/11/2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2013/7753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257754300)
 
 Davacı vekili dilekçesinde, davalı, borçlu hakkında, telefon faturasından kaynaklanan alacağın tahsili amacıyla icra takibi başlatıldığını, davalının borca itirazı üzerine, itirazın iptali amacıyla Tüketici Hakem Heyetine başvurulduğunu ancak hakem heyetinin itirazın iptali davalarında genel mahkemelerin görevli olduğu gerekçesiyle taleplerinin redle sonuçlandığını belirterek, tüketici hakem heyeti kararının kaldırılarak, davalının haksız itarazının iptaline karar verilmesini dava ve talep etmiştir.
 
@@ -126,6 +140,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2012/27826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611433300)
+
 Davacı, davalı ile 02.07.2009 başlangıç ve 31.05.2012 bitiş tarihlerini kapsayan profesyonel futbolcu sözleşmesi imzaladıklarını, davalı tarafından ... 4. Noterliğinin 12.08.2011 tarihli ihtarnamesiyle sözleşmenin feshedildiğini, 2009-2010 ve 2010-2011 futbol sezonlarına ait ödenmeyen alacakları için davalı hakkında icra takibi yaptığını, davalının takibe itiraz ettiğini ileri sürerek, icra takibine itirazın iptali ile takibin devamına, % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -143,6 +159,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/18573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810850800)
+
 Davacı vekili, davalının müvekkilinden faturalar karşılığı almış olduğu mal bedellerini ödemediğini, alacağın tahsili için davacı şirketin merkezinin bulunduğu ... İcra Dairesinde davalı aleyhine girişilen icra takibinde yetkiye ve borca itiraz ettiğini belirterek itirazın iptaline, takibin devamına, tazminata karar verilmesini taleple dava etmiştir. Davalı vekili, yetkili icra dairesi ve mahkemenin davalı şirketin merkezinin bulunduğu ve feshedilen sözleşmede de yetkili olarak belirlenen ...
 
 …
@@ -151,6 +169,8 @@ Dosya kapsamından, davacı-alacaklının yerleşim yerinin ..., davalı-borçlu
 Hal böyle olunca, davacı tarafından yetkili ... icra dairesinde icra takibi yapıldığından icra dairesinin yetkisine ilişkin itiraz yerinde değildir.Bu durumda mahkemece açıklanan bu yönler değerlendirilip mahkemenin yetkisine itirazda değerlendirilerek bir karar verilmesi için hükmün bozulması gerekmiştir.SONUÇ:
 
 ## Yargıtay 19. HD 2012/3046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811385400)
 
 Davalı, davaya cevap vermemiştir.
 
@@ -167,6 +187,8 @@ Mahkemenin, tahkim itirazını reddederek işin esasına girip uyuşmazlığı �
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulüne mahkeme kararının davacı yararına BOZULMASINA bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına …
 
 ## Yargıtay 19. HD 2009/5522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886792000)
 
 Dava, satıştan kaynaklanan bakiye alacağın tahsili için girişilen icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 

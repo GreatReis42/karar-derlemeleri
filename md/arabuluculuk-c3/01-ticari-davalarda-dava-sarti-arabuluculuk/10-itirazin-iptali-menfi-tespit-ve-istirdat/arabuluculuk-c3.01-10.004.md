@@ -128,6 +128,8 @@ Davalı vekili tarafından dava kapsamında arabuluculuk başvurusunun dava şar
 
 ## Adana BAM 6. HD 2026/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200873200)
+
 25/10/2024 tarihli Ticari Uyuşmazlıklarda Dava Şartı Arabuluculuk Son Tutanağının incelenmesinde; arabuluculuk sürecinin 04/10/2024 tarihinde başladığı, 25/10/204 tarihinde bittiği, sürecin anlaşamama ile sonuçlandığı anlaşılmıştır.
 
 7445 sayılı Kanun'un 43/1-a maddesi uyarınca 01/09/2023 tarihinden itibaren yürürlüğe giren 6102 sayılı TTK'nun 5/A. Maddesinde yer alan (Ek:6/12/2018-7155/20 maddesi): "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." şeklindedir.

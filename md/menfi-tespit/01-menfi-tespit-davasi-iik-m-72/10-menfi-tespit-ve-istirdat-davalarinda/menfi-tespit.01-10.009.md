@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2009/5604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16793100)
+
 İlamlı icra takibinde İİK'nun 33/4 fıkrasında borçlunun sadece istirdat davası açabileceği belirtilmiştir. Bu hükümden ilamlı icrada menfi tespit davası açılamayacağı sonucuna varılamaz. İİK'nun 41.maddesinin yollaması ile İİK'nun 72.maddesi ilamlı icra takiplerinde de uygulama alanı bulur. Ancak, ilama dayalı ilamlı icra takiplerinde borçlu, ilamın verildiği tarihten önceki dönemde borcun itfa edilmiş veya zamanaşımına uğramış olduğunu ileri sürerek istirdat veya menfi tespit davası açamaz. Aksi halin kabulü HUMK'nun 237.maddesinde belirtilen maddi anlamda kesin hükme aykırı düşer (Baki Kuru, İcra ve İflas Hukuku El Kitabı s.817 ve 818).
 
 …
@@ -30,17 +32,23 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2007/20907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16555500)
+
 İcra mahkemesinin yukarıdaki kuralı tekrarlayan gerekçesi yasaya uygundur. Ancak, borçlunun açtığı İnegöl İkinci Asliye Hukuk Mahkemesi'nin 2004/56 Esas sayılı menfi tespit davasının HUMK'nın 409/5. maddesi gereğince açılmamış sayılmasına karar verilmiştir. Bu durumda anılan davanın zamanaşımının kesilmesi yönünde takibe bir etkisinin bulunduğundan söz edilemez. Yerleşik Yargıtay uygulaması bu yönde olup, itirazın kabulüne karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
 
 Sonuç: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK'nın 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/9000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72197500)
+
 Borçlar Kanunu'nun 132/son maddesine göre menfi tespit davasının sonuçlanıp kesinleşmesinden sonra yeni bir zamanaşımı süresi işlemeye başlayacaktır. Bu nedenle yukarıda belirtildiği üzere borçlu tarafından açılan menfi tespit davası zamanaşımını keseceğinden, menfi tespit davasının kesinleşmesine kadar zamanaşımı işlemeyeceğinden 02.01.2002 menfi tespit davasının açılma tarihinden kesinleşme tarihi olan 13.09.2005 tarihine kadar zamanaşımı süresi işlemeyeceğinden yapılan takip ile ilgili olarak zamanaşımı süresi gerçekleşmiştir. Mahkeme kararının bu nedenle bozulmasına karar vermek gerekirken, onandığı anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 03.10.2006 tarih 2006/15183 Esas 2006/18053 Karar sayılı onama kararının kaldırılarak mahkeme kararının yukarıda açıklanan nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/5233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888707000)
 
 Davalı vekili, İİK.nın 72/7. maddesi uyarınca davanın (1) yıllık hak düşürücü süre içinde açılmadığını, davacının aynı zamanda esas borçlu olması nedeni ile limiti aşan miktardan da sorumlu olduğunu, davacının maddi hukuk bakımından müvekkiline borçlu olduğunu, davacının kötüniyetli olarak dava açtığını, müvekkilinin davalıdan alacaklı olduğu miktar nedeni ile takas mahsup talebinde bulunduklarını belirterek davanın reddi gerektiğini savunmuştur.
 
@@ -52,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 10. HD 2007/3317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16017700)
+
 Davanın yasal dayanağı 506 Sayılı Sosyal Sigortalar Kanununun 84.maddesi olup, anılan madde uyarınca yanlış ve yersiz olarak alınmış olduğu anlaşılan primlerin ve ferilerinin geri verilmesi gerekmekte olup , söz konusu madde uyarınca istirdat davasına konu olan alacak, 10 yıllık zamanaşımına tabidir ve dava tarihi ( 08.09.2005 ) itibarıyle de dava süresinde açılmıştır.
 
 …
@@ -59,6 +69,8 @@ Davanın yasal dayanağı 506 Sayılı Sosyal Sigortalar Kanununun 84.maddesi ol
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2006/21248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73997700)
 
 Ancak borçlu tarafından açılan menfi tespit davası, alacaklı durumundaki davalının itirazını defi yolu ile ileri sürdüğü cihetle borçlu tarafından alacaklı aleyhine açılan davanın da bu nedenle zamanaşımını kesmesi gerekir. Nitekim Yargıtay HGK.nun 20.1.1996 tarih 1996/12-654 esas 1996/805 karar sayılı kararı ile de aynı ilke kabul edilmiştir. Somut olayda borçlu tarafından Ankara 8.Asliye Ticaret Mahkemesinin 2004/703 esas sayılı dosyası ile 13.12.2004 tarihinde menfi tespit davası açıldığı ,alacaklının anılan davada verdiği 30.05.2005 tarihli cevap dilekçesi ile davanın reddini talep ederek alacak iddiasında bulunduğu ve yargılamanın halen derdest olduğu görülmüştür.Bu dava süreci içinde ve menfi tespit kararının kesinleşme tarihine kadar zamanaşımı süresi işlemeyeceğinden ,Mahkemece zamanaşımı itirazının reddine karar verilmesi bu nedenle doğru olup sonucu doğru kararın onanması gerekmiştir.
 
@@ -138,6 +150,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Ankara BAM 25. HD 2026/839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202723500)
+
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 Davalı vekili, davanın zamanaşımına uğradığını, icra takibi ve satış işlemlerinin yasalara uygun olarak yapıldığını, icra takibinin başlatılmasında müvekkilinin iyi niyetli olduğunu, 21.04.2025 tarihli bilirkişi raporuna karşı itirazlarının ve ek rapor alınması taleplerinin dikkate alınmadığını, yetersiz rapora göre hüküm kurulduğunu, aracın satış işlemlerinde yapılan 25.07.2019 tarihli kıymet takdiri raporunda aracın piyasa değeri 25.000TL olarak belirlenmiş ise de aracın 17.500TL'ye satıldığını, bilirkişi tarafından araç kiralama ücreti hesaplamasının aracın piyasa değerini fazlasıyla geçtiğini, gerek mahrum kalınan süre gerekse de aracın kiralama ücretinin hatalı hesaplandığını, davacının, aracın rayiç değerin altında satıldığı iddiasının da kabul edilemeyeceğini, bilirkişi tarafından hesaplanan rayiç değerin gerçek satış değerinin çok üzerinde olduğunu, rayiç değer hesabında aracın açık artırma sonucu satıldığı miktar olan 17.500TL’nin dikkate alınması gerektiğini, davacının icra aşamasında kendi üzerine düşen sorumluluğu yerine getirmediğini, davanın reddinin gerektiğini ileri sürerek istinaf kanun yoluna başvurmuştur.
@@ -147,6 +161,8 @@ Davalı vekili, davanın zamanaşımına uğradığını, icra takibi ve satış
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf nedenleri gözetildiğinde; menfi tespit davasının kesinleşme tarihi (09/09/2021) ile dava tarihi (08/06/2022) gözetildiğinde davanın zamanaşımına uğramadığı, davaya konu icra takibi nedeniyle davacının davalıya borçlu olmadığı tespit edilip, buna ilişkin karar kesinleştiğine göre yapılan takibin haksız olduğunun sübuta erdiği, haksız takip nedeniyle davacı zarara uğramış olup maddi tazminat talep koşullarının oluştuğu, hükme esas alınan bilirkişi raporunda; icra takibi kapsamında satılan davacıya ait aracın modeli, yaşı, nitelikleri, hasar ve yıpranmışlık durumu gözetilerek rayiç bedeli belirlenip davacıya ödenen ihale bedelinin tenzili ile bakiye araç bedelinin hesaplandığı, rayiç bedele ilişkin belirlemenin icra dosyasında alınan kıymet takdir raporu ile de uyumlu bulunduğu, araç mahrumiyet zararında hesaplama yapılan sürenin davaya konu aracın özelliklerine, rayiç değerine ve dosya kapsamına göre makul olduğu, raporun gerekçeli, taraf, mahkeme ve kanun yolu denetimine elverişli, dosya kapsamına uygun ve yeterli bulunduğu anlaşılmakla ilk derece mahkemesince yazılı şekilde karar verilmesinde isabetsizlik görülmemiştir.
 
 ## Ankara BAM 21. HD 2026/521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206891300)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacının sorumluluğunun devam etmekte olduğunu, teminat mektuplarında zamanaşımının sözkonusu olmadığını bildirerek, hukuki dayanaktan yoksun davanın reddine, sözkonusu teminat mektuplarının davalı idarece tazmin edilmesine karar verilmesini talep etmiştir.
 
@@ -193,6 +209,8 @@ Yerel mahkeme kararının esası incelenmeksizin ORTADAN KALDIRILMASINA ve davan
 
 ## Adana BAM 3. HD 2026/245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189614700)
+
 Davalı vekili cevap dilekçesinde özetle; tazminat davasının iki yıllık zamanaşımı süresi içinde açılması gerektiğini, huzurda dava süre geçtikten sonra açıldığından davanın reddedilmesi gerektiğini, davacının, müvekkili şirkete borçlu olup borcunu ödemediğinden icra takibi başlatıldığını, ihtiyati haciz kararının haksız olmayıp ticari satıma konu ürünlerin çalınmış olup buna ilişkin karakol şikayetleri bulunduğunu, haksız ihtiyati haciz kararı nedeniyle tazminata hükmedilebilmesi için, haksız fiil sorumluğuna benzer şekilde, haksız ihtiyati haczin icra edilmiş olmasının yanında bir zararın ve zarar ile uygulanan haksız ihtiyati haciz tedbiri arasında illiyet bağının bulunması gerektiğini, davacının dosya borcunu teminat olarak ödeyip icra takibini durdurma imkanı varken takibi durdurmadığını, bu davranış şeklinin hayatın olağan akışına uygun olmadığı kötü niyetin göstergesi olduğunu beyan ederek huzurdaki davanın haksız ve kötü niyetli, hukuki dayanaktan yoksun olarak açılmış olması sebebiyle;
 
 …
@@ -213,11 +231,13 @@ Yargıtay ....Hukuk Dairesi'nin ... Esas, ... Karar sayılı ilamında; "...dava
 
 ## Adana BAM 9. HD 2025/2668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187097100)
+
 Davalı vekili cevap dilekçesinde özetle; "... Davacıların mahkemenizde ileri sürmüş oldukları itirazlar; borca itiraz niteliğinde itirazlardır.
 
 …
 
-İlk Derece Mahkemesi kararında özetle; "...,Yapılan incelemede davacıların murisi ...'nun hayatta iken davalı ... Adıyaman'a bono verdiği, borcun ödenmemesi üzerine davalı tarafından Mersin 8.
+İlk Derece Mahkemesi kararında özetle; "...,Yapılan incelemede davacıların murisi ...'nun hayatta iken davalı ...'a bono verdiği, borcun ödenmemesi üzerine davalı tarafından Mersin 8.
 
 …
 
@@ -230,6 +250,8 @@ Karar sayılı kararıyla mirasın hükmen reddi davasının kabulüne karar ver
 verilmesi usul ve esas bakımından hukuka uygun bulunmuş, davalı vekili ile davacılar vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## İzmir BAM 4. HD 2025/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183001100)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafın İzmir 22. İcra Müdürlüğü'nün 2019/1759 E.
 
@@ -258,6 +280,8 @@ Kaldı ki, zamanaşımına uğramış bir borcun ödenmesi için verilen şey ge
 ..Asliye Ticaret Mahkemesinin.. Esas sayılı dava dosyasında eldeki davaya konu borçlu olunmadığının tespiti talep edilen.. tarihli satış sözleşmesine sebebi ile davacıya karşı kısmi alacak davası açıldığı, mahkemece söz konusu davada davanın zamanaşımından reddine karar verildiği, kararın istinaf incelemesinde olduğu, aynı satış sözleşmesinden kaynaklı kısmi alacak davası devam ederken menfi tespit davası açılmasında davacının hukuki yararının bulunmadığı, her ne kadar alacak davası kısmi alacak davası olarak açılmış ise de eda davası niteliğinde olduğundan ve eda davası varken olumsuz tespit davası açılmasında hukuki yarar bulunmadığı gerekçesiyle davanın hukuki yarar yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 ## İzmir BAM 4. HD 2025/1660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170114000)
 
 Davalı vekili cevap dilekçesinde özetle; sözleşme gereğince davacıya ve onun bildirdiği yerlere çok miktarda finansman sağlandığını ve ödeme yapıldığını , ancak davacı tarafın bu paraların birçoğunu geçmişten gelen borçlarına kullanması nedeniyle üretim için gerekli ve yeterli çalışmaları yapamadığını, taahhüt ettiği ürünün çok altında ürün teslim ettiğini, tarafların bir araya gelerek hesap yaptıkları ve bakiye borç için senet verildiğini, senedin teslim edilmeyen mallar nedeni ile bakiye alacak için verildiğini, bu alacak için takip yapıldığını, davacı tarafın borcu ödemek için bir faaliyete girmediğini, müvekkil firmanın davacıdan 260.794.96 TL bakiye alacağı olduğunu direktifleri ve bilgileri dahilinde üreticilere ödenen paralardan hiç bahsetmediğini, uyuşmazlığın müstahsillere ödenen paradan kaynaklandığını alacak miktarının 2017 tarihinde kesinleştiğini, taşkın haciz iddiasının doğru olmadığını, mahcuzların bozulmasından davalı şirketin sorumlu olmadığını, davacının usulsüz yahut kötü niyetli olarak tanımladığı işlemlere karşı, şikayet hakkını zamanında kullanmayarak tazminata konu etmesinin de hukuka aykırı olduğunu, manevi tazminat koşullarının oluşmadığından bahisle
 davanın reddine karar verilmesini talep etmiştir.

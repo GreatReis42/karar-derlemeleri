@@ -30,6 +30,8 @@ Kanun'un 98. maddesinde düzenlenen sigorta şirketlerine aktarım yükümlülü
 
 ## Yargıtay HGK 2022/1556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861704600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine kredi kartı borcu nedeniyle icra takibi başlatıldığını belirterek, dosyanın zamanaşımına uğraması nedeniyle müvekkilinin borcunun olmadığının tespitine; bu iddia reddedilirse, ilgili faiz ve avukatlık ücretinin 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un (TKHK) 5. maddesine aykırı olması sebebi ile geçersiz sayılmasına ve yasal faiz uygulanarak borcun tespitine; bu talep de kabul edilmez ise 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 120. ve 88. maddeleri uyarınca faiz hesaplaması yapılarak borcun tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -48,6 +50,8 @@ Mahkeme tarafından yapılan bilirkişi incelemesi sonucu kredi kartları kullan
 
 ## Yargıtay HGK 2022/675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792528500)
+
 Çorum İcra (Hukuk) Mahkemesinin 23.07.2013 tarihli ve 2013/486 E., 2013/540 K. sayılı kararı ile; olumlu (müsbet) ve olumsuz (menfi) tesbit hükümlerinin yargılama giderleri ve avukatlık ücretine ilişkin kısmının ayrık olarak (istisnaen) cebri icra kabiliyetine sahip olduğundan yani eda hükmünü içerdiğinden 12.11.1979 tarihli ve 1/3 sayılı İçtihadı Birleştirme Kararı gereğince kesinleştikten sonra ilâmlı icra yolu ile icraya konulabileceği, takip dayanağı ilâmın menfi tespit davasına ilişkin olup kesinleşmedikçe icra takibine konu edilemeyeceği gerekçesiyle şikâyetin kabulü ile Çorum 4. İcra Müdürlüğünün 2013/3606 E. sayılı takip dosyası ile yapılan takibin iptaline karar verilmiştir.
 
 …
@@ -55,6 +59,8 @@ Mahkeme tarafından yapılan bilirkişi incelemesi sonucu kredi kartları kullan
 Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2022/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750142400)
 
 Davacı vekili dava dilekçesinde; avukat olan davalının müvekkilinin eski işçisi olan dava dışı ...'ın vekili sıfatıyla davacı aleyhine ... İş Mahkemesinin 2012/212 esas sayılı dosyasında alacak davası açtığını, dava devam ederken dava dışı işçinin tüm haklarını aldığını beyan ederek kendi iradesi ile davadan feragat ettiğini, müvekkili ile dava dışı işçi sulh olmadığı hâlde davalının Avukatlık Kanunu’nun 165. maddesi uyarınca müvekkili ile dava dışı işçi aleyhine ...
 
@@ -72,11 +78,15 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736927200)
+
 Somut olayda; alacaklı tarafından borçlu aleyhine başlatılan ilamlı icra takibine dayanak İstanbul 1.
 Asliye Ticaret Mahkemesinin 07.05.2007 tarihli ve 2006/133 E., 2007/273 K. sayılı ilamında “1-149.143,55YTL rucuen tazminatın (50.000,00YTL'sinin 04.10.2005 ödeme tarihinden, 49.143.55YTL'sinin 10.11.2005 ödeme tarihinden, 50.000,00YTL'sinin 21.11.2005 ödeme tarihinden itibaren) 3095 Sayılı Kanunun 2/3 maddesi gereğince değişen oranda Merkez Bankasınca ilan edilen avans faiz oranları üzerinden (%30 faiz oranını geçmemek üzere) davalıdan tahsiline, 2- Mahkememizin 21.03.2005 tarihli ... plakalı vasıtanın trafik sicil kaydı üzerine konulan ihtiyati tedbir kararının karar kesinleşinceye tadar devamına, 3- Karar tarihinde yürürlükteki harç tarifesi gereği alınması gereken 8.053,75YTL harcın peşin alınan 2.013,50YTL harçtan mahsubu ile bakiye 6.040.25YTL harcın davalıdan tahsili ile hâzineye gelir kaydına, 4- Davacı vekili lehine karar tarihindeki avukatlık asgari ücret tarifesi gereği hesap ve taktir olunan 11.248,61YTL nispi avukatlık ücretinin davalıdan tahsili ile davacıya verilmesine, 5- Davacı tarafından yapılan yargılama giderleri toplamı 643,80YTL'nin davalıdan tahsili ile davacıya verilmesine,” hükmedilmiştir.
 Şikâyete konu olan ilamlı takipte alacaklı tarafından 149.143,55TL asıl alacak, 23.189,02TL işlemiş faiz, 643,80TL ilam yargılama gideri, 6.040,25TL ilam bakiye karar harcı + Yargıtay onama harcı 11.248,61TL ilam vekâlet ücreti olmak üzere toplam 190.895,23TL’nin tahsili talep edilmiştir.
 
 ## Yargıtay HGK 2020/12 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602088800)
 
 Davacı vekili 19.04.2012 tarihli dava dilekçesinde; avukat olan müvekkilinin davalılardan ...’e vekâleten diğer davalıya karşı, Ankara 20. İcra Dairesinin 2009/6163 E. sayılı dosyasında 204.554,23TL borçlu olmadığının tespitine ilişkin Ankara 18.
 
@@ -85,6 +95,8 @@ Davacı vekili 19.04.2012 tarihli dava dilekçesinde; avukat olan müvekkilinin 
 Madde metninden de anlaşılacağı üzere, avukatlık ücretinden müteselsil sorumluluk iki durum için öngörülmüş olup, bunlardan ilki iş sahibinin birden fazla olması hâlinde iş sahiplerinin avukata karşı olan müteselsil sorumluluğu, ikincisi ise iş sahibinin hasmı ile sulh olması veya her ne suretle olursa olsun anlaşmayla sonuçlanan ve takipsiz bırakılan işlerde, iş sahibi ile karşı tarafın (hasmın) avukata karşı olan müteselsil sorumluluğudur.
 
 ## Yargıtay HGK 2007/840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76822000)
 
 Davalı davanın reddini dilemiştir.
 
@@ -105,6 +117,8 @@ Hukuk Dairesinin 19.12.2002 gün ve 2002/11444-13732 sayılı ilamıyla, tarafla
 Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen nedenlerden dolayı (değişik gerekçeyle) H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76737600)
 
 Taraflar arasında yapılan ücret sözleşmesi tarihsiz ise de, içeriğinden sözleşmenin 12.7.2001 tarihinden sonra yapıldığı hiçbir şüphe ve tereddüde yer vermeyecek şekilde anlaşılmaktadır. Bu nedenle sözleşmenin değerlendirilmesi 4667 sayılı yasa ile değişik Avukatlık Kanununun 163. ve 164.maddelerine göre yapılmıştır. Tarihsiz avukatlık sözleşmesinde taraflar, avukatlık ücretini 30.000.000.000 lira olarak kararlaştırmışlar, peşin ödenen 6.000.000.000 liranın dışında kalan 24.000.000.000 liranın ödenmesini de 12.7.2001 tarihli celsede verilen ara kararı gereği, şufa davasının davacısı tarafından şufa bedelinin yatırılmaması sonucu verilecek mahkeme kararının Yargıtay'ca onanarak kesinleşmesi halinde veya ara kararı gereği yatan şufa bedelinin davanın sonuçlandığı tarihe kadar üst düzeyde gelir elde edecek şekilde değerlendirilmesinin sağlanması, yani her iki halde de davanın sonuçlanması şartına bağlanmıştır. Sözleşmede, her iki şartında gerçekleşmemesi halinde kalan 24.000.000.000 liranın ödenmeyeceğine dair bir hüküm bulunmamaktadır. Öyle olunca bu iki şartta, ücretten kalan miktarın ne zaman ödeneceğine dair belirlemeye yöneliktir.
 Mahkemenin de kabulünde olduğu üzere, yapılan ücret sözleşmesi geçerlidir. Başarıya göre ücret ödenmesini öngören bir sözleşme de değildir. Mahkeme sözleşmeyi değerlendirmede bu yönde yanılmıştır. Kaldı ki, davalı karşı davacı avukatın vekil olarak takip ettiği şufa davasında şufa bedeli 512.520.000.000 liranın kooperatif adına bir ay vadeli hesaba yatırılıp değerlendirilerek davacıya 616.555.841.470 lira olarak ödendiği, dolayısı ile sözleşmede kararlaştırılan ikinci şartın da gerçekleştiği, şufa bedelinin ne kadar süreli ve vadeli olarak bankaya yatırılmasının avukat olan davalının değil, yargılamayı yapan mahkeme hakiminin takdirinde olduğu da bir gerçektir. Bu konuda davalının avukat olarak yapması gerekip de yapmadığı bir şeyde yoktur. Taraflar arasında geçerli olan sözleşmeye göre, davalı-karşı davacı avukat bakiye kalan ücrete hak kazanmıştır. Mahkemece 24.000.000.000 lira ile ilgili davanın reddine karar verilmesi gerekirken, sözleşmenin değerlendirilmesinde yanılgıya düşülerek aksi düşüncelerle yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
@@ -141,6 +155,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205467500)
+
 İzmir 14. Asliye Hukuk Mahkemesinin ilam başlağında tarih ve sayısı belirtilen kararıyla; davacı kooperatifin iptalini talep ettiği sözleşmeyi imzaladıktan ve sözleşme konusu işin davalı avukatça tamamlanıp bitirilmesinden sonra düzenlenen sözleşmenin usul ve yasaya aykırı olduğunu ileri sürerek iptalini talep etmesinin hakkın kötüye kullanılması niteliğinde bulunduğu, bir hakkın kötüye kullanılması niteliğindeki taleplerin hukuken korunmasının mümkün olmadığı, ayrıca düzenlenen sözleşmede sözleşmenin geçersiz sayılmasını gerektirecek derecede ağır hukuka aykırılık hallerinin de bulunmadığı, sözleşmenin kanuna aykırı kısımlarının uygulanmayıp yerinin Kanun maddeleri ile doldurulmak suretiyle ayakta tutulmasının mümkün olduğu, davalı avukatın söz konusu davanın takibini yaparak vekalet görevini yerine getirmiş olması nedeniyle sözleşmede kararlaştırılan bu davaya ilişkin olarak belirlenecek vekalet ücretini hak ettiği, dava konusu gayrimenkullerin değerinin Ayvalık 2.
 Asliye Hukuk Mahkemesinin 2018/75 Talimat sayılı dosyası üzerinden tespit edilmiş olduğu, 5.542.142.36 TL kazanılan kısmın kesinleşme tarihi itibariyle müddeabbih olduğu, taraflar arasındaki Avukatlık Ücret Sözleşmesindeki dava konusunun parasal karşılığı ile o tarih itibari ile yürürlükte bulunan Avukatlık Kanunu uyarınca asgari akdi oran olan %5 üzerinden yapılan hesaplama sonucu bulunan vekalet ücretinin 286.357,12 TL olduğu, sözleşmede belirtilen %4 oranın yasal oranın altında olması nedeniyle uygulanmasının mümkün olmadığı, bu durumda taraflar arasında yapılmış olan Avukatlık Ücret Sözleşmesinin esaslı noktalar bakımından geçerli olduğu ve sözleşme konusu işin davalı avukat tarafından takip edilerek tamamlandığı, yapılan hesaplamalara göre bu miktarın 286.357,12 TL olarak belirlendiği, davacı avukatın hukuk müşavirliği hizmeti karşılığı alacağı ücretin sözleşmede ayrıca kararlaştırılmış olması nedeniyle hukuk müşavirliği nedeniyle aldığı ücretlerin yürüttüğü dava nedeniyle hak ettiği vekalet ücreti alacağından mahsup edilmesinin mümkün olmadığı, her iki alacak kalemlerinin ayrı konulara ilişkin bulunması nedeniyle birbirlerinden takas ve mahsup edilemeyeceği gerekçesiyle asıl
 davanın reddine, birleşen davanın talep arttırım dilekçesi kapsamında 286.357,12 TL üzerinden kısmen kabulü ile bu miktarın 10.000,00 TL'nin birleşen dava tarihi olan 27.07.2016 tarihinden, kalan 276.357,12 TL'nin talep arttırım tarihi olan 11.02.2022 tarihinden itibaren işleyecek yasal faizi ile birlikte birleşen davada davalıdan tahsili ile davacıya ödenmesine, birleşen davacının fazlaya ilişkin isteminin reddine karar verilmiş, karara karşı süresi davacı/birleşen davalı vekili ve davalı/birleşen davacı vekili istinaf başvurusunda bulunmuştur.
@@ -150,6 +166,8 @@ davanın reddine, birleşen davanın talep arttırım dilekçesi kapsamında 286
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183566000)
 
 Davalı vekili; azlin haksız olduğunu ve Avukatlık Kanunu gereği ücret sözleşmesinin geçerli olduğunu savunarak davanın reddini, İİK'nın 72/4. maddesine göre dava konusu miktarın %20'si oranında tazminatın davacıdan tahsilini istemiştir.
 
@@ -162,6 +180,8 @@ Bozmaya uyan Bölge Adliye Mahkemesinin ilam başlığında tarih ve sayısı be
 Dahili davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182784200)
 
 Davacılar vekili; uzun yıllar boyunca müvekkillerinin davalı avukattan avukatlık hizmeti aldıklarını, bu kapsamda danışmanlık sözleşmesi imzaladıklarını, bu sözleşmelerin gereğinin yerine getirilemediğini, İstanbul 6. İcra Müdürlüğünün 2016/6802 E., 2009/28201 E. ve 2009/28202 E. numaralı icra dosyalarıyla müvekkilleri aleyhine icra takipleri başlatıldığını, icra dosya borcunu davalıya ödediklerini, bu kapsamda vermiş oldukları çeklerin davalı tarafından tahsil edildiğini, ancak icra dosyalarına bildirilmediğini, ödemelerin bildirilmemesi sebebiyle müvekkillerinin hesaplarına haciz konulduğunu belirterek, icra dosyalarından dolayı borçlu bulunmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -178,6 +198,8 @@ Davalı vekili; dava dilekçesinin açık ve net olmadığını, davanın istird
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 371. maddesi uyarınca taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179711300)
 
 Davacı vekili; davacının ... Restaurant'ın sahibi olduğunu, davalı idare nezdinde ... sayaç numarasında kayıtlı ... hizmet, ... hesap numaralı (kurumun sayaç değiştirme işlemi sebebiyle ... olarak hesap numarası değişen) işyeri elektrik aboneliğinin bulunduğunu, davalı ... tarafından müvekkili hakkında kaçak elektrik kullanım bedeline ilişkin olarak 31.07.2023 tarih ... fatura nolu 255.420,06 TL bedelli ve yine aynı tarihli ... 449.482,63 TL tutarlı faturaların usule aykırı düzenlendiğini ileri sürerek, davacı müvekkilin davalıya karşı bu faturalardan kaynaklı borcu olmadığının tespit edilmesi ile bu faturaların iptaline karar verilmesini istemiştir.
 
@@ -196,6 +218,8 @@ Temyiz olunan, Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 371.
 
 ## Yargıtay 3. HD 2025/2607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158058900)
+
 Davacı vekili; taraflar arasında Özel Sağlık Hizmeti Satın Alım Sözleşmesi bulunduğunu, davalı Kurum tarafından 16.10.2020 tarihli ve E.48907673-109.99-12452904 sayılı ve Özel ... Hastanesi konulu yazıları gereğince cezai şart ve kesinti işlemi tesis edildiğini, yapılan işlemlerin hukuka aykırı olduğunu belirterek; fazlaya ilişkin hakları saklı kalmak üzere, davacı şirket tarafından işletilen Hastanenin aleyhine tesis edilen 147.378,50 TL cezai şart ve yersiz olduğu iddia edilen 574.684,31TL hizmet bedeli kesintisi toplamı 722.062,81 TL nedeniyle davalı Kuruma borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -211,6 +235,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; Ma
 Bölge Adliye Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150503200)
 
 Davacı vekili; davalı ile alacağını müvekkiline devreden dava dışı avukat ... arasında 21.03.2016 ve 27.04.2016 tarihli avukatlık ücret sözleşmelerinin imzalandığını, buna göre takip edilecek dosyada dava değerinin %10'u ile KDV'sinin ücret olarak ödeneceğinin kararlaştırıldığını, dosyada bilirkişinin dava değerini 2.939.063,58 TL olarak belirlemesinden sonra buna göre harcın yatırıldığını, ancak davacının haksız olarak ...'u azlettiğini, ödenmeyen karşı yan ve akdi vekalet ücreti alacağının ihtarnameye rağmen ödenmemesi üzerine ilamsız icra takibi başlatıldığını ileri sürerek, davalının takibe yaptığı itirazın iptaline karar verilmesini talep etmiştir.
 

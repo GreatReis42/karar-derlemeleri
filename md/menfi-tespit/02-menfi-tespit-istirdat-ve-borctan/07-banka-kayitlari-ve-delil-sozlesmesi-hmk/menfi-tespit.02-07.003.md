@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/5678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064987700)
+
 Davalı vekili cevap dilekçesinde; davacı tarafın belirttiği bütün hususların soruşturma dosyasında da belirtildiğini, savcılığın yürüttüğü soruşturma neticesinde de kovuşturmaya yer olmadığına kararı verildiğini, davacı tarafça yapılan itirazların da reddedildiğini, davacı tarafın babasının hayattayken kendisine senedi zorla imzalattığı beyanının doğru olmadığını, davacının savcılığa verdiği dilekçede babasının tehditle değil rızası ile danışıklı dövüş şeklinde imzaladığını ifade ettiğini, davacının babasının söz konusu senetlerin tahsili için, müvekkilinin başlattığı icra takiplerine hiçbir itiraz etmediğini ve borcu kabul ettiğini, evinde yapılan haciz işlemlerinde de bizatihi kendisinin imzasının bulunduğunu, davacı tarafın, babasının ticaretle uğraşmadığını, böyle bir nakit alışverişinin olmadığını ve müvekkilinin mali durumunun bunu karşılayacak durumda olmadığı beyanlarının da gerçeği yansıtmadığını savunarak davanın reddi ile icra takiplerindeki miktar üzerinden %20 icra inkar tazminatının davacıdan alınarak taraflarına ödenmesine karar verilmesini istemiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/4669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112805100)
+
 İlk Derece Mahkemesi kararına karşı davalı vekilince istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
 
 …
@@ -50,6 +54,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 Yukarıda (3a) numaralı paragrafta açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (3b ve 3c) bentlerinde açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararı KALDIRILARAK; Ordu 3. Asliye Hukuk Mahkemesi'nin 2021/292 Esas …
 
 ## Yargıtay 11. HD 2024/4238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043297500)
 
 Davacı vekili dava dilekçesinde; davalı banka tarafından davacı aleyhine Denizli 5.İcra Müdürlüğünün 2012/7583 sayılı dosyası ile 20.01.2012 tanzim 20.07.2012 vadeli 72.500,00 TL bedelli ve Denizli 5.İcra Müdürlüğünün 2012/7578 sayılı dosyası ile 24.10.2011 tanzim 17.05.2012 vadeli 32.600,00 TL bedelli senetlere istinaden icra takibi yapıldığını, icra takip dosyalarında davacıya ait olmayan bir adrese tebligat yapıldığı için davacının icra takiplerinden sonradan haberdar olduğunu, davacının ödeme emrinin tebliğ edildiği ''......'' isimli şahsı tanımadığını, senet üzerinde yazılı bulunan adresin de davacıya ait olmadığını, takip dayanağı olan senetler üzerindeki imzaların davacıya ait olmadığını, senetler üzerinde lehtar olarak bulunan diğer davalı ...ile davacının hiçbir ilişkisinin mevcut olmadığını, müvekkilinin senetler nedeniyle borçlu olmadığını ileri sürerek davacının takibe konu senetlerden dolayı borçlu olmadığının tespitini talep etmiştir.
 
@@ -71,6 +77,8 @@ Davalı Banka vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 11. HD 2024/4230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064287100)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -90,6 +98,8 @@ Bölge Adliye Mahkemesinin 12.11.2020 tarihli, 2019/2239 E.ve 2020/1458 K. sayı
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107930200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -112,6 +122,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 11. HD 2024/3976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132235800)
+
 Davacı vekili dava dilekçesinde; davalı tarafın müvekkili ... hakkında önce ihtiyati haciz talebinde bulunarak ardından Nevşehir İcra Müdürlüğü'nün 2021/9326 E. sayılı dosyası ile icra takibi başlatarak müvekkili adına kayıtlı taşınır ve taşınmaz mallar, banka hesapları ve vasıtalar üzerine haciz konulmasını sağlandığını, müvekkili adına kayıtlı ve taşımacılık yapan tırlar üzerine haciz ve yakalama şerhleri konulduğunu, müvekkilinin davalıya hiçbir borcu bulunmadığını, müvekkilinin Acıgöl'de bulunan Sınırlı Sorumlu Acıgöl Karayolu Yük Taşıma Kooperatifi'nin üyesi olup 06.09.2021 tarihinde yapılan kooperatif genel kurulunda bu kooperatifin başkanlığına seçildiğini, müvekkilinin koaperatife üye olurken kooperatifin o tarihte üye olan tüm üyeleri ile birlikte kooperatif harici taşıma yapılmaması, kooperatife zarar verici faaliyette bulunulmamasını ve üyeler arasında bütünlüğü sağlamayı amaçlı o zamanki kooperatif başkanı olan ...'a ve onunla birlikte aynı zamanda kooperatif başkanının eniştesi ve kooperatifin sigortalı muhasebecisi olan ...'a araç başı 50.000,00 TL'na karşılık olmak üzere müvekkilinin 6 adet ticari vasıtası (tır-çekici) olmasından dolayı toplam 300.000,00 TL bedelli,
 alacaklı hanesi, vade ve tanzim tarihleri boş kambiyo senedi teminat maksadıyla verildiğini, teamül gereği Türkiye'de bulunan tüm taşıma kooperatiflerinde üyelerden bu şekilde boş teminat senedi alındığını, söz konusu kooperatifte 06.09.2021 tarihinde genel kurul toplantısı yapıldığını, eski başkan ...'ın seçimi kaybettiği ve müvekkili ...'ın seçimi kazandığını, eski başkan ...'ın bunun üzerine müvekkili tarafından diğer üyelerle birlikte kooperatife teminat maksadıyla verilen 300.000,00 TL bedelli bonoyu kızkardeşinin eşi olan ...'ı alacaklı gösterip doldurarak ve haksız yere ihtiyati haciz kararı alarak icra takibi başlatıldığını belirterek davacının Nevşehir İcra Müdürlüğü'nün 2021/9326 E. sayılı dosyasında ve bu dosyaya konu bono nedeniyle davalıya borçlu olmadığının tespitine karar verilmesini, davalının % 20 kötüniyet tazminatı ödemesine karar verilmesini talep etmiştir.
 
@@ -130,6 +142,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/3618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043618100)
+
 Davacılar vekili dava dilekçesinde; davalının davacılar aleyhine bonoya dayalı takip yaptığını, takip dayanağı bononun davacı şirketin imzaladığı genel kredi sözleşmesinde kefil olan diğer davacılar tarafından teminat amaçlı olarak davalıya verildiğini, davalının kredi hesabıyla ilgili işlem veya takip yapmaksızın bonoyu takibe konu ettiğini, bono nedeniyle davacıların borçlu olmadıklarını ileri sürerek davacıların bono nedeniyle davalıya borçlu olmadıklarının tespitini ve kötü niyet tazminatının davalıdan tahsilini talep etmiştir.
 
 …
@@ -147,6 +161,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2024/3230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102909800)
+
 Davacı vekili; davacının Kalkan'da bulunan evine kendisinin bulunmadığı dönemde kimliği belirsiz kişilerce bilgi ve rızası dışında girildiğini, adına kayıtlı telefondan milletler arası görüşmeler yapıldığını, söz konusu olayla ilgili ceza soruşturmasının bulunduğunu, yapılan görüşmeler nedeniyle davalı şirket tarafından gönderilen faturaya itiraz edilmesine rağmen borcun ödenmesi gerektiğinin bildirildiğini ileri sürerek; davacının davalıya 6.377,40 TL borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -163,6 +179,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 11. HD 2024/3195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040978100)
+
 Mahkemece 13.02.2018 tarih, 2017/362 E. ve 2018/126 K. sayılı kararı ile asıl davanın kısmen kabulü ile; Malatya 1.
 
 …
@@ -174,6 +192,8 @@ Dairemizin 14.10.2020 tarih, 2020/4818 esas ve 2020/4103 karar sayılı kararıy
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039601900)
 
 Davacı vekili dava dilekçesinde; davalı tarafından davacı aleyhine kambiyo senetlerine özgü takip başlatıldığını, takibe konu bononun taraflar arasındaki traktör alım satımına ilişkin olarak teminat amaçlı verildiğini, taraflar arasındaki alım satım nedeniyle davacının davalıya borcu kalmadığını, bu nedenle takip nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -195,6 +215,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038894200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıdan cari hesaba istinaden toplamda 135.000,00 TL ticari alacağı bulunduğunu, davalının borcunu ödememesi sebebiyle hakkında önce icra takibi başladıldığını takibe davalı borçlu tarafından itiraz edilerek takibin durduğunu ileri sürerek haksız olarak yapılan itirazın iptali ile takibin devamına karar verilmesini, takip tarihinden itibaren asıl alacağa reeskont-avans faizinin işletilmesine, borçlunun %20'den aşağı olmayacak şekilde icra inkar tazminatına kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -212,6 +234,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 10. HD 2024/2631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054229900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin babasından dolayı aldığı hak sahibi olarak aldığı yetim aylığının kesilmesine yönelik işlemin iptaline, yetim-ölüm aylığı almaya hak kazandığının tespiti ile aylık bağlanmasına karar verilmesini talep etmiştir.
 
 …
@@ -228,6 +252,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051308200)
 
 Davacı vekili dava dilekçesinde; davalı banka ile dava dışı ... arasında imzalanan genel nakdi ve gayri nakdi kredi sözleşmesini davacının 5.000,00 TL limitle kefil sıfatı ile imzaladığını, davacının kefil olduğu kredi borcunun ödenerek kapandığını, daha sonra dava dışı asıl borçlu ...'in limit artırım sözleşmesi ile kredi limitini artırarak kredi kullandığını, davacının limit artırımlarında imzası bulunmadığından kefalet sorumluluğu bulunmadığını ileri sürerek davacı hakkında yapılan takip nedeniyle borçlu olunmadığının tespiti ile davacının maaşından kesilen paraların istirdatına karar verilmesini talep etmiştir.
 
@@ -248,6 +274,8 @@ Davalı banka vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının B
 …
 
 ## Yargıtay 11. HD 2024/1945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051087800)
 
 Davacı vekili asıl ve birleşen dava dilekçelerinde; müvekkilinin dava dışı Tanrıkulu İnşaat ve Tic. Ltd şirketi ile imzaladığı genel faktoring sözleşmesinde davalıların kefil sıfatı ile yer aldıklarını, dava dışı asıl borçlu şirketin edimlerini yerine getirmediğini ve hakkında Ankara 8. Asliye Ticaret Mahkemesinin 2015/575 E. ve 2016/317 K. sayılı ilamı ile iflas kararı verildiğini, borcun asıl borçlu veya kefillerce ödenmediğini ileri sürerek, asıl davada fazlaya ilişkin haklarını saklı tutarak şimdilik 10.000,00 TL'nin, birleşen davada ise 1.089.232,00 TL'nin hakkın doğum tarihinden itibaren işleyecek yasal faizi ile birlikte alacağın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini dava etmiştir.
 

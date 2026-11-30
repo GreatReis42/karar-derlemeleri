@@ -22,11 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/556 K.
 
-Davacı vekili dava dilekçesinde; davacı ile davalı ...Ş. arasında bayilik sözleşmesi imzalandığını, davacının toplamda 700.000,00 TL tutarlı 13 adet çeki davalı şirketlere keşide ederek ödeme taahhüdünü yerine getirdiğini, ancak davacı şirkete sadece 120.000,00 TL'lık mal teslimi yapıldığını, davalı şirketin sahibi ... Akkülah'ın FETÖ terör örgütü ile bağlantısı olduğunu ileri sürerek toplamda 420.000,00 TL tutarlı menfi tespit davasının kabulüne, 10 adet çekin iadesine veya iptaline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016979900)
+
+Davacı vekili dava dilekçesinde; davacı ile davalı ...Ş. arasında bayilik sözleşmesi imzalandığını, davacının toplamda 700.000,00 TL tutarlı 13 adet çeki davalı şirketlere keşide ederek ödeme taahhüdünü yerine getirdiğini, ancak davacı şirkete sadece 120.000,00 TL'lık mal teslimi yapıldığını, davalı şirketin sahibi ...'ın FETÖ terör örgütü ile bağlantısı olduğunu ileri sürerek toplamda 420.000,00 TL tutarlı menfi tespit davasının kabulüne, 10 adet çekin iadesine veya iptaline karar verilmesini talep etmiştir.
 
 …
 
-Davalı cevap dilekçesinde; müvekkili şirketlerin kapatıldığına dair haberlerin ... dışı olduğunu, şirket sahibi ... Akkülah'ın tutuklanmasının darbe girişimi ile ilgisinin olmadığını savunarak davanın reddini istemiştir.
+Davalı cevap dilekçesinde; müvekkili şirketlerin kapatıldığına dair haberlerin ... dışı olduğunu, şirket sahibi ...'ın tutuklanmasının darbe girişimi ile ilgisinin olmadığını savunarak davanın reddini istemiştir.
 
 …
 
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016730400)
 
 Davacılar vekili dava dilekçesinde; 12.01.2013 tarihinde vefat eden müvekkillerinin murisi ... ...'nun sağ olduğu sırada kendisine sağlanacak para yardımı karşılığında vekaletnameli vekili ... vasıtasıyla davalı şirket lehine ipotek tesis ettiğini, ancak davalı şirketin taahhüdünü yerine getirmediğini, aksine Kütahya 4.
 
@@ -55,6 +59,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/7391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990131700)
+
 Davacı vekili dava dilekçesinde; davalıların davacı aleyhine bonoya dayalı icra takibi başlattıklarını, takip dayanağı bononun davacı tarafından tanzim edilerek davalılara verilen bir bono olmadığını, bono altındaki imzanın davacıya ait olmadığını, ait olsa bile bononun davalılar tarafından davacıya emeklilik işlemleriyle ilgili evrakların imzalatılması sırasında davacıya fark ettirilmeden imzalattırılmış olabileceğini, taraflar arasında davacının davalılara bono vermesini gerektirecek başkaca bir hukuki işlem bulunmadığını ileri sürerek davacının davalılara takibe konu bonodan dolayı borçlu olmadığının tespitini ve kötü niyet tazminatının davalılardan tahsilini talep etmiştir.
 
 …
@@ -70,6 +76,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile,da
 Davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981723000)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinden ... ile davalı şirket arasında ... plaka sayılı MAN marka 2006 model çekici ile ... plaka sayılı SERİN marka 2012 model yarı römorkun (açık kasa) satımını konu alan bir satış sözleşmesi yapıldığını, taraflar 17.07.2012 tarihinde yarı römork nitelikli araç için .... Noterliği 4368 yevmiye numaralı ve çekici nitelikli araç için ise ....
 
@@ -89,6 +97,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/6701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994554600)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin babaları müteveffa ...'nin 02.12.2017 tarihinde vefat ettiğini, sağlığında hiçbir işle uğraşmadığını, bir şirketi, tarımsal kooperatifi, ticari işletmesi, hatlı arabası, yahut para alışverişine konu faaliyetinin bulunmadığını, davalının ne surette bu senedi aldığını açıklamasının dahi mümkün olmadığını, vefat ederken yaşının 84 olduğunu, müvekkillerinin babaları ...’nin vefatından sonra Kelkit İcra Dairesinin 2018/25 E. sayılı dosyası ile 770.00,00 TL tutarında bir senedin müvekkilleri aleyhine takibe konulduğunu, ...'nin senedi imzaladığı iddia edilen düzenleme tarihinde 84 yaşında olduğunu, müvekkillerinin takip alacaklısı şahsa böyle bir borcunun bulunmadığını, senedin iktisabının kötü niyetli olduğunu ve irade fesadı ile kazanımın gerçekleştiğini, müteveffa ...’den sağlığında almış oldukları senedi vefatından sonra takibe koyduklarını, müteveffa ...’nin ciddi sağlık problemlerinin olduğunu bildikleri için vefatını beklediklerini ve vefatından sonra müvekkillerine icra takibini başlattıklarını, takibin haksız ve kötü niyetli olduğunu, senedin hile, ikrah yolu ile müteveffanın düşkünlüğü ve zayıflığından çirkince yararlanılarak
 ele geçirildiğini iddia ederek dava konusu 16.12.2015 düzenleme tarihli, 04.02.2017 ödeme günlü, 770.000,00 TL bedelli bononun iptaline, müvekkillerinin borçlu olmadıklarının tespitine, kötü niyetli takip tazminatına karar verilmesini talep etmiştir.
 
@@ -106,6 +116,8 @@ Her ne kadar İlk Derece Mahkemesince yukarıda açıklanan gerekçelerle senedi
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990563400)
 
 Davalı vekili cevap dilekçesinde; iflas tasfiye dosyasında alınan kararlar gereğince menfi tespit talep edilen 1.321.000,00 TL ile ilgili olarak davacıya karşı Kadıköy 1.
 
@@ -125,6 +137,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/5944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981449600)
+
 Davacı vekili birleşen 2016/1401 E. dava dilekçesinde; davalıların müvekkili banka müşterilerinden Aytaç Oto...San. Tic. Ltd.
 
 …
@@ -140,6 +154,8 @@ Uyuşmazlık, menfi tespit istemiyle açılan asıl davada dava konusu genel kre
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979157700)
 
 Davacı vekili dava dilekçesinde; davalının, müvekkili şirket aleyhine icra takibi başlattığını, müvekkilinin davalıya borcu bulunmadığını, müvekkili şirketin iki ortağı olduğunu, ortaklardan ...'nın firmanın mal varlığını hukukun arkasından dolanarak kendi üstüne geçirebilmek için alacaklı olduğunu iddia eden ... ile anlaşarak şirket aleyhine takip başlattığını ve şirkete tebliği engelleyebilmek için tebligatı bizzat icra dairesinden tebliğ aldığını, aynı anda borcu kabul ettiğini tüm itiraz ve şikayet haklarından feragat ettiğini beyan ederek icra dosyasını kesinleştirdiğini, müvekkilinin davalıya borcu bulunmadığını, hiçbir belgeye dayanmadan yapılmış bulunan icra takibinde ispat külfetinin alacaklı olduğunu iddia eden tarafa ait olduğunu ileri sürerek müvekkili şirket aleyhine yapılan icra takibinin iptaline ve borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -158,6 +174,8 @@ Dosyadaki yazılar, mahkemece uyulan bozma kararı gereğince hüküm verilmiş 
 
 ## Yargıtay 11. HD 2023/4979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954596100)
+
 Davacılar vekili dava dilekçesinde; davalının babası ...'nün Tasfiye halinde Ünlü Askı Tekstil Ltd. Şti.'ne ait demirbaş ve bir kısım hammaddeleri müvekkili şirkete bedeli ileride kazancından ödenmesi kaydıyla devrettiğini, anlaşmalarına göre müvekkilinin devir bedeli 200.000,00 TL'yi peyderpey ödeyeceğini, ancak ...'nün müvekkilinden teminat olarak bir senet istediğini, müvekkilinin de duyduğu güven nedeni ile bir bonoyu yalnızca miktar ve isim haneleri doldurulduktan sonra imzalayarak teslim ettiğini, müvekkilinin tasfiye halinde Ünlü Askı Tekstil Ltd.
 
 …
@@ -173,6 +191,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947408400)
 
 Davacı vekili dava dilekçesinde; davalı ...'ın, Bursa 17. İcra Müdürlüğünün 2014/5711 E. sayılı dosyasında diğer davalı takip borçlusu için müvekkili şirketine haciz ihbarnamesi gönderdiğini, müvekkili şirketin davalı Denktek Metal Kalıp Oto ve Tekstil San. İç ve Dış Tic.
 
@@ -193,6 +213,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davanın davalı D
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985248400)
 
 İlk Derece Mahkemesi kararı taraf vekillerince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 16.10.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -216,6 +238,8 @@ Yukarıda açıklanan nedenlerle, temyiz incelemesine konu asıl dava ve karşı
 
 ## Yargıtay 11. HD 2023/3075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111064600)
+
 Davacı vekili dava dilekçesinde; dava ve takip konusu 12.750,000,00 TL bedelli bonodaki imzanın davacıya ait olmadığını, ayrıca bonodaki yazıların da davacının eli ürünü olmadığını, bonoya göre davacının işbu bonoyu ...'a verdiğinin gözüktüğünü, davacının davalılar ile hiçbir ticari veya ticari olmayan ilişkisi bulunmadığını iddia ederek takip dosyasına konu olan bono nedeniyle borçlu olmadığının tespiti ile davalılar aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -232,6 +256,8 @@ kaldırılmasına, davanın kısmen kabulüne, kısmen reddine, davacının dava
 Davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946976200)
 
 Davacılar vekili; müvekkillerinin murisi ... tarafından davalı lehine keşide edilen bonoya dayalı olarak takip başlatıldığını, murislerinin davalıdan almaya ihtiyacı olmadığını, maddi durumunun iyi olduğunu, davalının murisleri ölmeden önce senedin vadesi dolunca takip yapmadığını, kötü niyetli olarak keşideci murisin vefatından sonra takip başlattığını ileri sürerek icra takibine konu bonodan borçlu olmadıklarının tespiti ile bononun iptali, aksi kanaatte olunması halinde muris terekesi borca batık olduğundan mirasın kendiliğinden reddedilmiş sayılacağını bu nedenle yapılan icra takibinin iptalini, davalı aleyhine %40 tazminata hükmedilmesine karar verilmesini talep etmiştir.
 

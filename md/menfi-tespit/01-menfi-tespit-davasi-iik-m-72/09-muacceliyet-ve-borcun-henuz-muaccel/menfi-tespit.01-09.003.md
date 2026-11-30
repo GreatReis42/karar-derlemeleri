@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/12124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485763400)
+
 Davacı, dava konusu taşınmazı 24.04.2013 tarihinde eski malik dava dışı ...'dan ipotekli şekilde satın aldığını ve bu tarihten itibaren geçmiş 3 taksit ile diğer devam eden taksitleri günü gününe eski malikin konut kredisi hesabına EFT olarak ve konut kredisi ödemesi açıklaması ile yatırdığını ve böylece 14 taksit ödemesi yaptığını, ödemeleri düzenli şekilde yapmasına rağmen davalı bankanın ... 13.
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda 1. ve 2. bentte açıklanan nedenlerle hükmün BOZULMASINA �
 
 ## Yargıtay 10. HD 2018/2271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428501100)
+
 Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -52,6 +56,8 @@ Eldeki davada, Mahkemece, uyuşmazlık konusu 2001/1-2003/3. aylarına ait prim 
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406142300)
 
 Davacı; taraflar arasında imzalanın 01/04/2010 tarihli kira sözleşmesine istinaden davalıya ait taşınmazda kiracı olduğunu, davalı tarafından sözleşmedeki muacceliyet hükmü de işletilerek aleyhinde takip yapılmasına rağmen davalıya herhangi bir borcu bulunmadığını, talep edilen kira bedelinin ise taraflar arasında düzenlenen sözleşmeye aykırı olduğunu belirterek borçlu bulunmadığının tespiti ile takibin iptaline ve icra tehdidi altında ödenmek zorunda kalınan 21.125,00-TL nın istirdadına karar verilmesini talep etmiştir.
 
@@ -68,6 +74,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğin
 
 ## Yargıtay 13. HD 2017/8336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366872700)
+
 Davacı, davalıya her hangi bir nedenle borçlu olmadığını, hakkında davalı tarafından başlatılan ilamsız icra takibinden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, davacı ile kardeş olduklarını, davacıya tereke yönetimi için vekalet verdiğini, davacının bu vekaletle murislerinin hesabından para çektiğini ve bir kısım altınlarıda uhdesine geçirdiğini, kendisine miras payı oranında ödeme yapması gerektiğini savunarak, davanın reddini dilemiştir.
@@ -82,6 +90,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 8. HD 2016/13045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253809500)
+
 Bu istisnai hükümlere göre, menfi tespit ilamının İİK. nun 72/5. maddesi uyarıca kesinleşmeden takibe konulması olanaklı değildir. İlam bir bütün olup, ilamda yer alan eklentiler de aynı kurala tabidir. İlamda yer alan tüm alacak kalemlerinin ilamın kesinleştiği tarihte muaccel hale geleceği belirgin olmakla, ilam kesinleşmeden eklentilerin ayrıca takibe konu edilmeleri de söz konusu olamayacaktır.
 
 …
@@ -89,6 +99,8 @@ Bu istisnai hükümlere göre, menfi tespit ilamının İİK. nun 72/5. maddesi 
 SONUÇ; Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle, İİK'nun 366 ve HUMK'nun 428. maddeleri gereğince BOZULMASINA …
 
 ## Yargıtay 10. HD 2016/9453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/235411000)
 
 Mahkemece, ilâmında belirtildiği şekilde, davanın reddine karar verilmiştir.
 
@@ -101,6 +113,8 @@ Sosyal Güvenlik hukukunun kapsamı, Kurumu'nun prim alacağının hukuki niteli
 Ancak mahkemece “davacının, prim borcunun zamanaşımına uğradığı gerekçesine” dayanıldığı, bu nedenle başka bir inceleme yapılmadığına yönelik kabulü yerinde değildir. Dava dilekçesinin içeriğinde açıkça inşaat bir bütün olarak ele alındığı takdirde eksik işçilik bildiriminin de söz konusu olmadığı belirtilerek prim borcuna da itiraz edildiğinden işin esasına girilmek suretiyle araştırma yapılarak bir karar verilmesi gerekirken; eksik araştırma sonucu davanın reddine karar verilmesi hatalı olduğundan kararın bu gerekçe ile bozulması gerektiği görüşündeyim.
 
 ## Yargıtay 23. HD 2016/1872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247486800)
 
 Davacı vekili, müvekkili arsa sahibi ile davalı arasında arsa payı karşılığı inşaat yapım sözleşmesi olduğunu, davalı şirket temsilcisinin müvekkilinden teminat amaçlı boş senet aldığını ve senedin icra dosyasından takibe konu olduğunu, sözleşme konusu edimlerin davalı şirketçe yerine getirilmediğini ileri sürerek, müvekkilinin borçlu olmadığının tespitine ve davalının % 20 kötüniyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -117,6 +131,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 8. HD 2016/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156159900)
+
 Mahkemece, dayanak ilamda menfi tespit ile birlikte 10.750 TL'nin istirdatına karar verildiği,istirdat ilamlarının takibe konulması için kesinleşmesinin gerekmediği gerekçesiyle şikayetin reddine karar verilmiş, hüküm, borçlu vekilince temyiz edilmiştir.
 
 Menfi tespit ilamları, İcra ve İflas Kanunu'nun 72/5. maddesi hükmüne göre kesinleşmeden takibe konulamaz. İlam bir bütün olup, ilamda yer alan eklentiler de aynı kurala tabidir. İlamda yer alan tüm alacak kalemlerinin, ilamın kesinleştiği tarihte muaccel hale geleceği belirgin olmakla, ilam kesinleşmeden eklentilerin de ayrıca takibe konu edilmeleri söz konusu olamaz. Diğer bir anlatımla; borçlunun borçlu olmadığını kanıtlamak için açtığı menfi tespit davası sonunda alınan ilamın, tazminat ve yargılama giderine ilişkin bölümleri, davanın kabulü ya da reddine ilişkin bölümü ile bir bütündür. Bu kalemlerin kesinleşmesi ve infazı ancak bir bütün olarak ilamın kesinleşmiş olmasına bağlıdır. Dolayısıyla, ilamın esas hakkındaki hükmü kesinleşmeden vekalet ücreti ve icra inkar tazminatına ilişkin hüküm bölümü ayrıca infaz ve icra takibine konu edilemez. (HGK. 07/11/1990 tarih, 1990/12-46 esas, 1990/564 karar sayılı kararı, Dairemizin ... tarih 2014/... esas, 2014/... karar sayılı kararı)
@@ -127,6 +143,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 8. HD 2015/16477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136404100)
+
 Somut olayda; takip konusu İstanbul 26. Asliye Ticaret Mahkemesi'nin 2012/72 Esas 2014/54 Karar sayılı ilamı incelendiğinde; mahkemenin yorumunun tam aksine borçlu tarafın açtığı davalar kabul edilip borçlu olmadığının tespitine karar verilmiştir. İlamda yer alan eklentiler de ilamın kesinleştiği tarihte muaccel hale geleceği belirgin olmakla, ilam kesinleşmeden eklentilerin de ayrıca takibe konu edilmeleri söz konusu olamaz.
 
 …
@@ -135,16 +153,20 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 11. HD 2015/9707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130957900)
+
 Mahkemece iddia ve dosya üzerinden yapılan inceleme neticesinde borçlu H.İ. A.'ın Kale Asliye Hukuk Mahkemesi'nin 2014/122.
 
 …
 
 Talep, genel kredi sözleşmesine dayalı ihtiyati haciz istemine ilişkin olup, mahkemece yukarıda özetlenen gerekçe ile talebin reddine karar verilmiştir. Ancak, İİK'nın 257/1. madde ve fıkrasında “Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.” Aynı Yasa'nın 257/2. madde ve fıkrasında ise, “Vadesi gelmemiş borçtan dolayı yalnız, borçlunun muayyen yerleşim yeri yoksa, borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa ihtiyati haciz istenebilir.” hükmü düzenlenmiştir.
-Bu itibarla, anılan yasal düzenleme karşısında menfi tespit davası açılması İİK'nın 257/1. maddesi uyarınca ihtiyati haciz kararı verilmesine engel olmadığı gibi, 257/2. maddeki koşulların muaccel değil, müeccel alacaklar için aranması gerektiği, karşı taraf borçluların talep dışı Halil İbrahim Ak'ın alacaklı Banka'dan çekmiş olduğu kredinin müşterek borçlu ve müteselsil kefili oldukları göz önünde bulundurularak talep hakkında 6098 sayılı TBK'nın 586. madde koşullarının oluşup oluşmadığı değerlendirilmek suretiyle bir karar vermek gerekirken yazılı şekilde hüküm tesisi doğru olmamış, bozmayı gerektirmiştir.
+Bu itibarla, anılan yasal düzenleme karşısında menfi tespit davası açılması İİK'nın 257/1. maddesi uyarınca ihtiyati haciz kararı verilmesine engel olmadığı gibi, 257/2. maddeki koşulların muaccel değil, müeccel alacaklar için aranması gerektiği, karşı taraf borçluların talep dışı ...'ın alacaklı Banka'dan çekmiş olduğu kredinin müşterek borçlu ve müteselsil kefili oldukları göz önünde bulundurularak talep hakkında 6098 sayılı TBK'nın 586. madde koşullarının oluşup oluşmadığı değerlendirilmek suretiyle bir karar vermek gerekirken yazılı şekilde hüküm tesisi doğru olmamış, bozmayı gerektirmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz talep eden (alacaklı) vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati haciz talep eden yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/8289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128529600)
 
 Davacı vekili dava dilekçesinde, davalı kiraya verenin 2007 yılı Ekim ayı ile 2013 yılı Temmuz ayı arası aylık 300 TL ve her yıl 50'şer TL artarak 2011 Ekim ayından sonra aylık 500 TL den olmak üzere 29.000 TL kira asıl alacağı, 4.883,23 TL işlemiş faiz olmak üzere toplam 33.883,23 TL için icra takibi yaptığını, taraflar arasında 31.07.2000 tarihli sözleşme bulunduğunu, sözleşmede artış kararlaştırılmadığını, davaya konu mecurun aylık kirasının 01.07.2011 tarihine kadar 30 TL olduğunu, bu tarihten sonra 250 TL ye çıkarıldığını, ayrıca takip tarihinin 18.10.2012 olup henüz muaccel olmayan kiralar içinde takip yapıldığını belirterek toplam 39.600 TL için davacı kiracının borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -159,6 +181,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 15. HD 2015/4444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132392900)
+
 Mahkemece hukuki yarar bulunduğu kabul edilerek dava tarihine göre alacağın talep edilebilir durumda olup olmadığı incelenmiştir. Burada gözetilen hukuki yarar dava açılmasındaki hukuki yarar olup davacı davranışına göre belirlenen hukuki yarardır.
 
 …
@@ -166,6 +190,8 @@ Mahkemece hukuki yarar bulunduğu kabul edilerek dava tarihine göre alacağın 
 Karar düzeltme aşamasında değerli çoğunluk tarafından, “mahkemece yapılan inceleme sonucu verilen karar alacağın varlığını esastan inceleyen bir karar olmayıp dava tarihi itibariyle alacağın muaccel olmadığı, erken istenen bir alacak olduğu gerekçesiyle menfi tespit kararı verilmiş olduğundan, kararın esastan incelemeye dayalı bir karar olmadığı, dava tarihi itibariyle istenebilmesine esas şartlar yerine getirilmeden talepte bulunulduğundan talep edilebilir bir alacak olmadığı ve erken alacak talep edildiği için alacağın talep edilmesinde hukuki yarar bulunmadığı saptanarak verilmiş menfi tespit kararıdır. Buradaki hukuki yarar, davalının alacağını talep etmesindeki hukuki yarar olup, davalı davranışına göre belirlenmiştir. Sonuç olarak mahkemece alacağın erken istenmesinde hukuki yarar bulunmadığına dayalı bir karar verilmiştir. Bu durumda takibe konu edilen alacak miktarına maktu vekalet ücreti ve harca hükmedilmesi doğru olduğundan” düzeltilerek onama ilamı kaldırılmış ve karar onanmıştır.
 
 ## Yargıtay 19. HD 2015/3807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197033500)
 
 Davalı vekili, icra takibinde davacıya tebligat yapılamadığını, bu nedenle davacının davayı açmakta hukuki yararı bulunmadığını bildirerek, davanın reddini, %100'den aşağı olmamak üzere tazminatın davacıdan tahsilini istemiştir.
 
@@ -179,6 +205,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 6. HD 2015/3545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147582300)
+
 Davacı kiracı vekili dava dilekçesinde; Davalı kiralayan tarafından başlatılan icra takibi ile Türk Borçlar Kanunun'un 346. Maddesine aykırı olarak muaccel hale gelen kira alacaklarının tahsilinin istendiğini, kira bedellerinin davalının banka hesabına ödendiğini, 2012 yılı Mayıs ayı sonunda kiralananı boşaltmak zorunda kaldığını, 01/06/2012 tarihinde anahtarların kiralayana teslim edildiğini, belirterek icra takibinden dolayı borçlu olmadığının tespitine karar verilmesini talep etmiştir. Davalı vekili ise 6098 sayılı Türk Borçlar Kanun'unun 346.
 
 …
@@ -191,11 +219,15 @@ SONUÇ: Yukarıda (2) ve (3) nolu bentlerde açıklanan nedenlerle temyiz itiraz
 
 ## Yargıtay 6. HD 2015/1476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146783700)
+
 Somut olayda; Taraflar arasında düzenlenen ve hükme esas alınan 1.1.2008 başlangıç tarihli kira sözleşmesinin 4.maddesinde "...ödenmeyen ayı takip eden kira bedelleri muaccel olacağına" ilişkin muacceliyet (ceza) koşuluna yer verildiği görülmekte ise de; kiralanan işyeri olup(soğuk demirci), dosya içeriğinden kiracının TTK. kapsamında tacir olup olmadığı anlaşılamamaktadır. Bu durumda mahkemece T.T.K.nun 14,17,1463.maddeleri, 5362 Sayılı Esnaf ve Sanatkârlar Meslek Kuruluşları Kanununun 3.maddesi çerçevesinde kiracının tacir olup olmadığı araştırılarak, tacir olması durumunda hakkında TBK.nun 346. maddesinin 01.07.2012 tarihinden itibaren 8 yıl süre ile uygulanamayacağı, muacceliyet koşulunun geçerli olacağı, davalının tacir olmaması halinde ise TBK. 346. maddesi gereğince kira sözleşmesindeki muacceliyet hükmünün geçersiz olacağı, ayrıca davacının tacir olması yada tacir olmaması hallerinde 6098 sayılı Türk Borçlar Kanunu’nun 88. ve 120/f.1-2 maddeleri gereğince davalı tarafça talep edilebilecek faizin avans yada yasal faiz olup olmayacağı hususları üzerinde durulmadan eksik incelemeye dayalı olarak yazılı şekilde karar verilmesi doğru değildir.
 
 SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/14326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97510900)
 
 Açıklandığı üzere davacı kiracının sözleşmeden dönmesi haksız olduğu gibi, sözleşmenin özel şartlar bölümü 19. maddesindeki feshi ihbar sürelerine de uymamıştır. Davalı da gerek cevabi ihtarnamesinde, gerek cevap dilekçesinde, sözleşmedeki muacceliyet şartı gereği bir yıllık kira döneminin sonuna kadar olan kira paralarının tahsili için dava açma hazırlıkları içinde olduğunu bildirmiştir. Davacı kiracının kira süresi sona ermeden kira sözleşmesini tek taraflı feshederek kiralananı tahliye etmesi durumunda, kiracı kural olarak kira süresinin sonuna kadar kira parasından sorumludur. Bununla birlikte davalı kiraya verenin bu yerin yeniden kiralanması konusunda gayret göstermesi, böylece zararın artmasını önlemesi için kendisine düşen ödevi yapmak durumundadır. Bu durumda davalının zararı, tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye ilişkin kira parasından ibarettir.
 Taraflar da bu süreyi sözleşmenin özel 19. maddesinde altı ay olarak kararlaştırdıklarından davacının talep edebileceği kira parası tahliye tarihinden altı aylık sürenin sonuna kadar olup, bu tarihten sonra davacı kiracının kira parasına ilişkin bir sorumluluğu olmayacaktır. Mahkeme ise, bu husus üzerinde durmadan davacı kiracının menfi tespit istemini ret etmiştir. Bu durumda mahkemece yapılacak iş, sözleşmenin özel 19. maddesi çerçevesinde davalının talep edebileceği yoksun kalınan kira parası konusunda inceleme yaparak, bu miktarı aşan kısım yönünden davacının menfi tespit isteminin kabulüne karar vermekten ibaret olmasına karşın, eksik inceleme sonucu yazılı şekilde hüküm kurulması doğru görülmediğinden hükmün bozulması gerekmiştir.
@@ -204,6 +236,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile yukarıda ( 2 ) No'
 
 ## Yargıtay 6. HD 2014/13419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/308737600)
+
 Taraflar arasında düzenlenen kira sözleşmesinde muacceliyet koşuluna yer verildiği görülmekte olup, yeni yasal düzenleme karşısında bu koşulun taşınmazın konut olarak kiralanması nedeniyle davalı- karşı davacı kiracının sıfatına göre geçersiz hale geldiğinin kabulü gerekir. Bu nedenle takip tarihi itibariyle 2013 yılının Eylül ila 2014 yılının Mart ayları arasındaki kiraları muaccel olmadığından, muacceliyet koşulu gereğince istenen kira bedelleri yönünden davanın kabulüne karar verilmesi gerekir.
 
 …
@@ -211,6 +245,8 @@ Taraflar arasında düzenlenen kira sözleşmesinde muacceliyet koşuluna yer ve
 SONUÇ:Yukarıda (1) No'lu bentte yazılı nedenlerle asıl davaya ilişkin hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2014/9028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88201700)
 
 Davacı vekili dava dilekçesinde; davalı tarafından Ankara 7. Aile Mahkemesi'nin 2011/418 Esas ve 2012/418 Karar sayılı ilamı nedeniyle Ankara 29. İcra Müdürlüğü'nün 2012/5681 takip sayılı dosyası ile davacı hakkında hükmedilen nafaka alacağının vadesinde ödenmediği gerekçesi ile ilamlı icra takibi yapıldığını, davacı tarafından 17.01.2012 tarihinde 2.000 USD, 06.10.2011 tarihinde 1.000 USD, 13.07.2011 tarihinde 2.000 USD nafaka ve 3.000 USD tazminat için ödeme yapıldığını, ayrıca Ankara 30.
 
@@ -230,6 +266,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2014/5108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370123300)
+
 Asıl dava, taraflar arasındaki şarta bağlı sözleşme gereğince verilen ve şart gerçekleşmediğinden muaccel olmadığı iddia olunan senede istinaden davalı tarafça başlatılan takip nedeniyle borçlu olunmadığının tespiti istemine; birleşen dava ise takip konusu bono nedeniyle alınan ihtiyati haciz kararına itiraz istemine ilişkindir.
 
 …
@@ -237,6 +275,8 @@ Asıl dava, taraflar arasındaki şarta bağlı sözleşme gereğince verilen ve
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2014/629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107198700)
 
 Davacı vekili, müvekkili ile davalı alacaklı arasında 22.04.2009 tarihli borç yapılandırma ve ödeme sözleşmesi imzalanarak, daha önceki 02.08.2006 tarihli protokolün feshedildiğini ilk protokolde teminat amacıyla verilen senetlerin, ikinci protokolle müvekkiline iadesinin kararlaştırıldığını, ancak senetlerin iade edilmediğini, her iki protokolde yer alan senetlerin icra takibine konulduğunu borcun ödeme planına uygun olarak ödendiğini ileri sürerek, teminat senedi olan dört adet bonoya dayanılarak başlatılan takipten dolayı borçlu olmadığının tespiti ile senetlerin iptaline karar verilmesini talep ve dava etmiştir.
 

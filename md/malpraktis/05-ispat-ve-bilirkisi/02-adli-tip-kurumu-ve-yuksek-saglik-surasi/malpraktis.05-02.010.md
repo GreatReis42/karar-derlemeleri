@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/6432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828902900)
+
 Davacı, geçirmiş olduğu iş kazası sonrasında davalı hastanede çalışan diğer davalı doktor tarafından tedavi edildiğini, ancak yanlış tedavi nedeniyle zarar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 7.000,00 TL maddi,10.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 3. HD 2021/12888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715953700)
+
 Davalı, kusur bulunmadığını savunarak davanın reddini dilemiştir.
 
 Mahkemece, davacıların maddi tazminat taleplerinin ayrı ayrı reddine, manevi tazminat taleplerinin ayrı ayrı kabulü ile 10.000,00'er TL'nin olay tarihi olan 10.08.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline dair verilen karar davalı tarafından temyiz edilmesi üzerine Yargıtay (kapatılan) 13. Hukuk Dairesi’nin 14.11.2019 tarih ve 2016/23410 Esas ve 2019/11332 Karar sayılı ilamıyla “...sözlü yargılama ile ilgili HMK.'nun 186. maddesinde gösterilen usule riayet edilmek suretiyle bir karar verilmesi gerekirken, bu yön gözardı edilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırı olduğundan..” gerekçesiyle usulden bozulmuştur.
@@ -51,6 +55,8 @@ Bir davada dayanılan maddi olguları hukuksal açıdan nitelendirmek ve uygulan
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/8589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696518600)
 
 Davacılar; davalı hastanenin üroloji bölümünde mesane sarkması ameliyatı olan annelerinin, ameliyat esnasında bağırsaklarının kesilmesi ve kesik halde bırakılarak ameliyatın sonlandırılması sonucunda dışkı ve diğer sıvıların karın bölgesinde dolması ve bağırsakların açıkta kalması sonucu öldüğünü, olayın tıbbi anlamda komplikasyon olmadığını, ameliyat ve sonuçları hakkında bilgilendirme veya aydınlatma yükümlülüğünün yerine getirilmediğini, davalı hastanenin kusurlu ve kusursuz sorumluluğunun bulunduğunu ileri sürerek; 200.000 TL manevi tazminata ve tarihinde 16 yaşında olan ve annesinin maddi desteğinden yararlanan davacı ... lehine şimdilik 1.000 TL maddi tazminata karar verilmesini talep etmişlerdir.
 
@@ -72,6 +78,8 @@ SONUÇ : Yukarıda birinci bentte açıklanan nedenlerle, 6100 sayılı HMK'nın
 
 ## Yargıtay 3. HD 2021/8515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697735500)
+
 Davalı, davacının taleplerinin zaman aşımına uğradığını, kendisi tarafından yapılan sezaryende batın içerisinde spanç veya gaz kompresi kullanılmadığını, davacının son şikayeti üzerine kendisine gelmesi üzerine çalıştığı hastanede tetkiklerinin yapıldığını, daha sonra ise davacının 19 Mayıs Üniversitesi'ne başvurduğunu, sargı bezinin ilk sezaryen ameliyatı sırasında bırakılma ihtimalinin yüksek olduğunu belirterek davanın reddini dilemiştir.
 
 İlk derece mahkemesince, davalı doktorun vekalet görevini yürütürken gerekli titizliği ve özeni göstermediği ve kusurlu olduğu ispat edilemediğinden davanın reddine karar verilmiş, hüküm davacı tarafından istinaf edilmiştir.
@@ -88,6 +96,8 @@ Dava konusu ameliyatın tıbbi kurallara uygun şekilde yapıldığı ve bu husu
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/8422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696722900)
 
 Davacılar, murisleri ...'in göğüs ağrısı şikayetiyle davalı şirkete bağlı hastaneye başvurduğunu, davalı doktor ... tarafından muayene edildiğini, teknisyen tarafından efor testi uygulandığını ve ciddi bir durum olmadığı bildirilerek evine gönderildiğini, 23.09.2011 tarihinde murisin ofisinde fenalaştığını ve ambulansla önce Yenibosna ... Hastanesi'ne, oradan Bakırköy ..
 
@@ -114,6 +124,8 @@ SONUÇ: Yukarıda açılanan nedenlerle ilk derece mahkemesince verilen karara y
 
 ## Yargıtay 4. HD 2021/2234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666971200)
+
 Davacı vekili 26.08.2019 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 01.05.2017 tarihinde davacının yolcu olarak bulunduğu, davalının sigortacısı olduğu aracın karıştığı kaza sonucu davacının malul kalacak şekilde yaralandığını, davalıya yapılan başvuruya rağmen ödeme yapılmadığını belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla 41.000,00 TL sürekli iş göremezlik tazminatının başvuru tarihinden itibaren yasal faizi ile davalı ... şirketinden tahsiline karar verilmesini talep etmiş, dava değerini 119.305,00 TL‘ye yükseltmiştir.
 
 …
@@ -125,6 +137,8 @@ Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yöneli
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/1514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653612400)
 
 Davacılar, resmi evlilik birliği olmadan birlikte yaşamakta olduklarını, bu birliktelik neticesinde davacı ...'nın hamile kaldığını, gebelik süreci boyunca tüm tıbbi takiplerinin davalı şirkete ait Silivri Hayat Hastanesinde diğer davalı doktor tarafından yapıldığını, hamileliğinin sekizinci ayında, 02.08.2012 tarihinde sancıları olması üzerine davalı hastaneye başvurduğunu, hastaneden ağrı kesici yapılarak evine gönderildiğini gece tekrar sancılanması üzerine yeniden hastaneye geldiğini, müdahale eden ebenin davalı doktora telefon ile bilgi verdiğini, davalı doktorun talimatı üzerine kan tahlili için kan alındığını ve hastaneye yatışının yapıldığını, durumunun giderek ağırlaştığını, sabaha kadar bu halde şiddetli ağrı ve sancılar içinde odada tutulduğunu, sabah davalı doktor’un geldiğini, ultrason ve NST'ye bağlandığını, bebeğin kalp atışlarının olmadığının fark edilmesi üzerine acil sezeryana alındığını ve bebeğin ölü olarak doğurtulduğunu, davalı doktor ve davalı özel hastane tarafından gerekli müdahalenin yapılmamış olması nedeniyle bebeklerini kaybettiklerini ileri sürerek 40.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini
 istemişlerdir.
@@ -142,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 13. Hukuk Dairesinin 12.12.2018 tarih, 
 
 ## Yargıtay 3. HD 2021/1509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653578100)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın reddine karar verilmiş, hüküm, davacılar tarafından temyiz edilmiştir.
@@ -156,6 +172,8 @@ Bu genel açıklamalardan sonra somut olaya bakılacak olursa, mahkemece, İstan
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/1053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651831100)
 
 Davacı, davalının uzun yıllardan beri doktoru olduğunu ve sağlık sorunlarını iyi bildiğini, 2003 yılında davalının yönlendirdiği Dr. ...tarafından ameliyat yapıldığını, şikayetlerinin geçmemesi üzerine davalıya müracaat ettiğini, 2005 yılında ikinci ameliyatını davalıya Özel ... Hastanesinde yaptırdığını ve sağ yumurtalığının alındığını zannettiğini, 2007 yılında ... Hastanesinde tüp bebek tedavisine başladığı sırada sağ yumurtalığının yerinde durduğunu, sol yumurtalığının alındığını öğrendiğini ve büyük psikolojik travma yaşadığını, yanlış alınan yumurtalığına rağmen tüp bebek tedavisini Özel Batı ...
 
@@ -176,6 +194,8 @@ O halde, mahkemece, rapor düzenlemeye ehil ve donanımlı bir Üniversiteden, k
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/5978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623131300)
 
 Davacılar, müşterek kızları ...'un davalı hastanede, davalı doktor ... tarafından 20.05.2009 tarihinde sol gözünden ameliyat edildiğini, doktorun kusuru nedeni ile sol gözünün görme yeteneğini kaybettiğini ileri sürerek; küçük ... için 150.000 TL maddi, 200000 TL manevi tazminat ile diğer davacılar ... ve ... için 75.000'er TL manevi tazminatın davalılardan tahsilini istemişler, yargılama sırasında maddi tazminat taleplerini ıslah ile 172.341,27 ye yükseltmişlerdir.
 

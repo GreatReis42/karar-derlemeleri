@@ -66,7 +66,7 @@ Davalı ....Sanayi AŞ vekili davaya cevap dilekçesinde özetle; uyuşmazlık k
 
 …
 
-İlk derece mahkemesince yeniden yapılan yargılama sonucunda verilen ve istinaf incelemesine konu olan kararda özetle; davalı ....yönünden ilk verilen karardaki aynı gerekçe ile davanın sübuta erdiği, davalı ....Çelik AŞ aleyhine açılan dava bakımından ise davanın zorunlu arabulucu koşuluna tabi olduğu ve dava öncesi belirtilen şartın yerine getirilmediği, bu durumun davanın usulden reddini iktiza ettiği gerekçesiyle davalı ....Çelik AŞ aleyhine açılan davanın arabuluculuk dava şartı yokluğundan usulden reddine, davalı ....hakkındaki davanın kabulü ile 6.000,00 TL araç değer kaybının ve 12.749,40 TL ticari kazanç kaybı olmak üzere toplam 18.749,40 TL maddi tazminatın kaza tarihinden işleyecek yasal faizi ile birlikte davalı Rafet Uğurlu'dan tahsiline karar verilmiştir.
+İlk derece mahkemesince yeniden yapılan yargılama sonucunda verilen ve istinaf incelemesine konu olan kararda özetle; davalı ....yönünden ilk verilen karardaki aynı gerekçe ile davanın sübuta erdiği, davalı ....Çelik AŞ aleyhine açılan dava bakımından ise davanın zorunlu arabulucu koşuluna tabi olduğu ve dava öncesi belirtilen şartın yerine getirilmediği, bu durumun davanın usulden reddini iktiza ettiği gerekçesiyle davalı ....Çelik AŞ aleyhine açılan davanın arabuluculuk dava şartı yokluğundan usulden reddine, davalı ....hakkındaki davanın kabulü ile 6.000,00 TL araç değer kaybının ve 12.749,40 TL ticari kazanç kaybı olmak üzere toplam 18.749,40 TL maddi tazminatın kaza tarihinden işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline karar verilmiştir.
 
 …
 
@@ -113,6 +113,8 @@ Hukuk Dairesi'nin Bölge Adliye Mahkemeleri Hukuk Daireleri'nin kesin niteliktek
 Manisa Asliye Ticaret Mahkemesi'nin 29/09/2022 tarih ve 2022/126 Esas 2022/1293 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekili ile davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 17. HD 2026/955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206366300)
 
 Mahkemece iddia / savunma ile dosya kapsamında yer alan belge ve deliller ışığında," Davanın kabulüne," karar verilmiştir. Karar, davalı vekili tarafından istinaf edilmiştir.
 
@@ -193,6 +195,8 @@ Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 15. Asliye Ticaret 
 
 ## İstanbul BAM 43. HD 2026/890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206629900)
+
 GEREĞİ DÜŞÜNÜLDÜ:Talep, derdest menfi tespit davasında ihtiyati tedbir kararı verilmesi istemine ilişkindir. Davacı vekilince davalı şirketin 1.550.268,18 TL’yi diğer davalılara iade etmesinin engellenmesi yönünde ihtiyati tedbir konulması talep edilmiş, ilk derece mahkemesince ihtiyati tedbir talebinin reddine karar verilmiştir.Davacı vekilince ihtiyati tedbir talebinin reddine ilişkin ara karara karşı istinaf yasa yoluna başvurulduktan sonra ilk derece mahkemesince davanın arabuluculuk dava şartı yokluğun nedeniyle usulden reddine karar verilmiştir. Bu durumda davacı vekilinin ihtiyati tedbir talebine yönelik istinaf başvurusu konusuz kalmış olup, konusu kalmayan istinaf başvurusu hakkında inceleme yapılması mümkün olmadığından, davacı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına dair karar verilmiştir.
 
 ## Diyarbakır BAM 6. HD 2026/853 K.
@@ -216,6 +220,8 @@ Yukarıda anılan ilke ve esaslar çerçevesinde yapılan değerlendirmede; 7445
 …
 
 ## Adana BAM 6. HD 2026/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200873200)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Arabuluculuk dava şartı yerine getirilmeden dava açıldığını, müvekkili idare tarafından davacı şirkete işin devredilmesi hususunda herhangi bir davet yapılmadığını, devir sözleşmesinin 5.8.
 

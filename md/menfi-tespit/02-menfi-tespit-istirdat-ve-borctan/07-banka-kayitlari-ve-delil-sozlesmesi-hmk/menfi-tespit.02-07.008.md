@@ -75,6 +75,8 @@ Davalı-birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353/1-
 
 ## İzmir BAM 21. HD 2026/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201624000)
+
 Davacı vekili, müvekkilinin ayakkabı imalatı yaptığı sırada içine düştüğü ekonomik kriz ve tecrübesizliğinden faydalanan davalı tarafından, faizle borç verme (tefecilik) ilişkisi kapsamında baskı, hile ve korkutma yoluyla boş bir senede imza attırıldığını, davalının hukuki ve ticari hiçbir dayanağı bulunmayan bu senedi sonradan 535.000,00 TL gibi fahiş bir bedelle ve "malen" kaydı düşerek doldurup Ödemiş İcra Müdürlüğü’nün 2021/930 E. sayılı dosyası üzerinden icra takibine koyduğunu, taraflar arasında senedin bedelini haklı çıkaracak ne bir ticari ilişki ne de yakın bir akrabalık bağı bulunmadığını, davalının savcılık ifadesinde senedin "verilen altın karşılığı" alındığını iddia etmesine rağmen kendisinin sarraf olmadığını ve tanık beyanlarına göre sistematik olarak tefecilik faaliyeti yürüttüğünü, nitekim davalı hakkında Ödemiş Cumhuriyet Başsavcılığı’nın 2021/3368 sayılı dosyası ile tefecilik ve dolandırıcılık suçlarından soruşturma yürütüldüğünü, müvekkilinin şahsi ve ailesel huzurunun bu süreçte bozulduğunu, halihazırda işsiz olması nedeniyle dava masraflarını karşılama gücünün bulunmadığını ileri sürerek; müvekkilinin adli yardım talebinin kabulü ile soruşturma dosyası dikkate
 alınarak takibin tedbiren durdurulmasına, müvekkilinin 31/10/2020 düzenleme tarihli,10/11/2020 ödeme tarihli ve 535.000,00 TL bedelli senet nedeniyle borcunun bulunmadığının tespitine, dava konusu senedin iptaline, davacı aleyhine yapılan Ödemiş İcra Müdürlüğü 2021/930 E.
 
@@ -92,6 +94,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-a.6 maddesi uyarınca kabu
 
 ## Ankara BAM 21. HD 2026/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208460300)
+
 Mahkemece yapılan yargılama sonunda 2017/17 Esas 2019/508 Karar sayılı karar ile davanın reddine karar verildiği, davacılar iflas idaresi vekilinin istinaf kanun yoluna başvurması üzerine Dairemizin 2021/253 Esas 2023/170 Karar sayılı kararıyla dosyanın heyetçe bakılması gerektiği gerekçesiyle ilk derece mahkemesi kararının kaldırılmasına, dosyanın mahkemesine gönderilmesine karar verildiği görülmüş, anılan karar üzerine dosya 2023/261 Esas sırasına kaydı yapılmıştır.
 
 …
@@ -107,6 +111,8 @@ Anılan onay formu karşısında dava konusu icra takip dayanağı 7 adet bononu
 Eskişehir Asliye Ticaret Mahkemesi'nin 11/10/2023 tarih ve 2023/261 Esas 2023/839 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2026/549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199327900)
 
 Davacı vekilinin istinaf başvuru dilekçesinden özetle; mahkemece somut olayda bonoda yer alan imzanın inkar edilmediğini, senedin illetten mücerret olduğunu, iddia olunan vakıaların varlığının yazılı delille ispat edilmediğini, dava dilekçelerinde belirttikleri üzere müvekkilleri ile davalı arasında 31/10/2017 tarihinde taş ocağı işletmesinde müvekkili ... ile dava dışı ... arasında ortaklık kurulmasına ilişkin sözleşme kurulduğunu, bu sözleşmeye istinaden tarafların sözleşmede belirtilen edimlerini yüklendiğini, buna istinaden de davaya konu bononun boş ve bedelsiz olarak davalıya teslim edildiğini, ekteki ifade evraklarında görüleceği üzere davalı ifadesinde söz konusu bononun sözleşmeye istinaden alındığını açıkça ifade ettiğini, hatta ifadesinde sözleşmeyi de sunduğunu, davalının babası olan sözlemeye e bizzat tanık olduğunu ifade eden ... ifadesinde senedin hisse satış bedeli ve yıllık kar payı karşılığında verildiğini açıkça ifade ettiğini, tüm bu beyanların ikrar niteliğinde olduğunu, en başta nakden kayıtlı senedin aslında sözleşme ortaklığına ilişkin düzenlendiği yönündeki beyanların senedin talili niteliğinde olduğunu, ispat yükünün davalıya geçtiğini, HMK md 202 hükmünde
 senetle ispat zorunluluğu bulunan hallerde delil başlangıcı bulunursa tanık dinlenebileceğinin düzenlendiğini, sözleşmede taahhüt edilen ortaklık payının 450.000 TL iken senedin 5.000.000 TL olarak doldurulmasının hayatın olağan akışına ters olduğunu, dava dilekçelerinde açıkça senedin boş olarak teslim edildiğinin belirtilmesine rağmen mahkemece senet üzerinde yazı incelemesi yapılmadığını, tahkikat aşamasında mahkemece tarafların ticari defterlerinin incelenmesine karar verildiğini, tüm bu nedenlerle resen gözetilecek hususlar neticesinde fazlaya ilişkin talep ve dava haklarının saklı kalmak kaydı ile istinaf başvurularının kabulü ile yerel mahkeme kararının kaldırılmasını, davalarının kabulü ile müvekkilinin Kayseri Genel İcra Dairesi'nin ...
@@ -125,6 +131,8 @@ KARAR: Mahkemece "...Davacı vekilinin dava konusu ettiği ve borçsuzluğunun t
 
 ## İstanbul BAM 15. HD 2026/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208352400)
+
 Davacı vekili; Müvekkili ile davalı arasında 10.07.2012 tarihli protokol imzalandığını, taraflar arasında daha önceden kurulan ... (... ile ... arasında) Adi ortaklığı tarafından ...'nin Rize ...'daki ...
 
 …
@@ -139,6 +147,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 16. HD 2026/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195496100)
+
 …
 
 değerindeki senet bakımından ise iddia ve savunmalar ile deliller belirli usul kesitine kadar ileri sürülmesi gerektiği, HMK madde teksif ilkesi gereğinde dikkate alınmamıştır. Delil sözleşmesinin niteliği bakımından ise, HMK madde 193/2 uyarınca taraflardan birinin ispat hakkının kullanımını imkânsız kılan veya fevkalade güçleştiren delil sözleşmeleri geçersiz olduğu düzenlenmiş olup taraflar arasındaki sözleşmenin 8. Maddesinde "tek taraflı" düzenlenen defter ve kayıtların kesin delil olacağı düzenlenmiş olup Yargıtay 11.HD., E. 2021/5386 K.2023/49 T.09.01.2023 kararında “her ne kadar taraflar arasında imzalanan bayilik sözleşmesinin 22. maddesinde davalı şirket ticari defter ve kayıtlarının münhasır delil olarak kararlaştırıldığına dair hüküm var ise de diğer tarafın ispat hakkını ortadan kaldıran veya önemli ölçüde güçleştiren delil sözleşmesinin, 6100 sayılı Kanun’un 193 üncü maddesine göre geçerli kabul edilemeyeceği, bu nedenle taraf ticari defterlerinin karşılıklı incelenmesinin 6100 sayılı Kanun’un 222 inci maddesine uygun olduğu” şeklinde olup bu kapsamda delil sözleşmesi geçersiz olarak kabul edilmiştir.
@@ -149,6 +159,8 @@ SMM bilirkişi tarafından tarafların ticari defter ve kayıtları üzerinde ya
 Davacı vekilinin ve davalı vekilinin istinaf istemlerinin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, BAKIRKÖY . ASLİYE TİCARET MAHKEMESİ'nin .../11/2024 tarihli 2021/.... E. - 2024/.... K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196104900)
 
 MAHKEME KARARI: Gebze Asliye Ticaret Mahkemesi 21/02/2024 tarihli 2017/918E. - 2024/146 K. sayılı kararıyla; "...Gebze .... İcra dairesinin ... Esas ve ...
 Esas sayılı dosyalarında takibe konu 25.000,00 TL miktarlı, 28/02/2017 tanzim tarihli, 28/04/2017 vade tarihli senetlerden birinin bedelsiz kaldığı-sözleşmeye aykırı olarak kullanıldığı, diğerinin ise teminat amaçlı olduğu davacı tarafça iddia edilmekte olup, davacı tarafın bu iddialarını ispat yükünün yine davacı üzerinde olduğu ve iddialarının ancak yazılı delille ispatlanabileceği, davacı tarafın ispat yükünü yerine getirmediği, dosyada iddiaları ispatlar nitelikte yazılı delil bulunmadığı, bekletici mesele yapılan, davalıların şüpheli olduğu soruşturma dosyasının kovuşturmaya yer olmadığına yönelik karar ile sonuçlandığı ve kesinleştiği, Mahkememizce davacı tarafa yemin delili hatırlatılmış olup, davacı vekili tarafından sunulan 22/11/2023 tarihli yemin metni tebliğ edilerek, duruşmada hazır bulunan davalı ... duruşmaya katılarak yemini eda etmiş olup, sonuç itibariyle davacının iddiasını kesin delillerle ispat edemediği dikkate alınarak davanın reddine, davacının davayı kötü niyetli olarak açtığı davalılar tarafından ispat edilemediğinden, davalıların kötüniyet tazminatı istemlerinin reddine..." karar verildiği görülmüştür.
@@ -171,6 +183,8 @@ Ticari defterleri delil olarak gösteren tarafın ticari defterleri usulüne uyg
 
 ## İstanbul BAM 44. HD 2026/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196149700)
+
 Davalı tarafın davaya cevap vermediği tespit edilmiştir.
 
 …
@@ -187,6 +201,8 @@ Dosyanın tetkikinde; dava konusu olan Bakırköy 8. İcra Müdürlüğünün ..
 Bakırköy 5. Asliye Ticaret Mahkemesinin 11/10/2023 tarih, 2022/1023 E. 2023/822 K. sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193703500)
 
 Davalı vekili cevap dilekçesinde; davacı borçlunun davaya konu çekin teminat olarak verildiği gerekçesi ile İstanbul .... İcra Hukuk Mahkemesinin 2016/668 Esas sayılı dosyası ile dava açtığını ve davanın reddedildiğini, tüm safahattan geçerek de kesinleştiğini, davacı borçlunun dilekçesinde bahsettiği diğer çeki ile ilgili ise aynı gerekçelerle ile itiraz da bulunduğunu, İstanbul ...
 

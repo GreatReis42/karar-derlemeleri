@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2012/186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687897200)
+
 Takipte dayanılan ve karara esas alınan 01.05.2008 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmeye göre kira parası senelik 26.000 Euro olup her yılın 30 Eylül gününe kadar ödeneceği kararlaştırılmıştır. Sözleşmenin özel şartlar 5.maddesinde ise; kontrat karşılığı mülk sahibine her biri 26.000Euro olan üç adet senet verildiği belirtilmiştir. Sözleşmedeki bu düzenleme karşısında tarafların anlaşması ile kira parasının tahsili ticari senede bağlanmıştır. Verilen senetlerin bono niteliğine haiz olduğu takip dosyasına sunulan fotokopilerden anlaşılmaktadır. Bono ya da çeke dayalı alacak aranacak borç niteliğinde olup bu durumda B.K.’nun 73/1.maddesi hükmü uygulanmaz. Ticari senetlerin ciro kabiliyeti olduğundan, alacaklı kiralayan tarafından da ciro edildiğinden, kiracının verdiği senedin kimin elinde olduğunu bilmesi gerekir. Bu durumda kira parasının tahsili bakımından öncelikle ticari senetlerin tahsiline ilişkin yollara müracaat etmek gerekir. Bu nedenle davanın reddine karar verilmesi gerekirken yazılı gerekçe ile kabulü usul ve yasaya aykırıdır.
 
 …
@@ -29,6 +31,8 @@ Takipte dayanılan ve karara esas alınan 01.05.2008 başlangıç tarihli ve ü�
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2010/14958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968279000)
 
 Davalı mirasçılar, dava günü murisin ölmüş olması nedeniyle ölü şahıs hakkında dava açılamayacağından, ayrıca lehdar ismi çizilerek davacı ismi yazılmışsa da bu hususu borçlu imzalamadığından, senet kambiyo senedi vasfını kaybettiği gibi, takipte sunulmayan bu senet dava sırasında ibraz edilmiş olmakla davanın reddini savunmuşlardır.
 
@@ -40,6 +44,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2010/10273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812963700)
+
 Davalı vekili, müvekkilinin kredi kartlarıyla ilgili son yasal düzenlemeden yararlanmak için müracaatta bulunacağını beyan etmiştir.
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davalının itirazının yerinde olmadığı, takibe konulan borç kalemlerinin doğru olduğu gerekçeleriyle davanın kabulüne, davalının itirazının iptaline, takibin kaldığı yerden devamına ve davalının % 40 oranında icra inkar tazimatıyla sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -49,6 +55,8 @@ Hükme esas alınan bilirkişi raporu ayrıntılı incelemeyi içermediği gibi 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/5194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814043600)
 
 Davacı vekili, 3167 Sayılı Kanun’un 10.maddesi gereğince davalının karşılıksız çıkan çekler dolayısıyla ödemesi gereken çek tazminatının tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, % 40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -62,6 +70,8 @@ Olayda TMK.nun 6 ve halin olağan akışına göre davacının kanundan doğan t
 
 ## Yargıtay 3. HD 2010/1940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965635800)
+
 Oysa, davaya konu icra takibi kambiyo senedine dayalı olarak değil kira sözleşmesine dayalı olarak yapılmış, takip talebinde ödenmeyen aylar için kira sözleşme tarihi tanzim tarihi olarak ve ödeme tarihleride ... olarak ifade edilmiş olup, takip talebine eklenmiş senet de bulunmamaktadır. İcra takibine ilişkin dosyadaki senet fotokopileri ise davalının borca itiraz dilekçesinin ekli olan senetlerdir. Mahkemece eksik ve yanılgılı incelemeye dayalı olarak icra takibinin usulsüzlüğünden bahisle davanın reddi doğru görülmemiştir.
 
 …
@@ -69,6 +79,8 @@ Oysa, davaya konu icra takibi kambiyo senedine dayalı olarak değil kira sözle
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2009/10127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887965300)
 
 Davacı vekili, müvekkili banka ile müflis dava dışı şirket arasındaki genel kredi sözleşmesinin kefilleri hakkında İstanbul 14.İcra Müdürlüğünün 2003/17782 Esas sayılı takip dosyasından yapılan icra takibinin vaki itiraz üzerine durduğunu belirterek, asıl ve birleşen dosyada her iki kefil için ayrı ayrı itirazın iptaline, takibin devamına, davalıların alacağın %40’ından aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -84,19 +96,23 @@ SONUÇ: Yukarıda açıklanan (1) numaralı nedenden dolayı davalılar vekiller
 
 ## Yargıtay 13. HD 2009/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830901800)
+
 Davacı, dava dışı alacaklı ...’nın davalı hakkında yaptığı icra takibine davalının itiraz ettiğini, bu yüzden takibin durduğunu kendisinin, ...’nın alacağını temlik aldığını ileri sürerek icra takibine vaki itirazın iptaline karar verilmesini istemiştir.
 
 Davalı, duruşmalara katılmadığı gibi cevapta vermemiştir.
 
 Mahkemece, icra takibine konu yapılan belgede davacı ve davalının müştereken borçlu olduklarını, davacının müşterek borçlu davalıya karşı talepte bulunabilmesi için tüm borcu takip alacaklısına ödemesi gerektiğini, davacının bu borcu ödediğini ispatlayacak herhangi bir belge ibraz etmediğini, tek başına temlik belgesinin borcun ödendiğini göstermeyeceğini belirterek davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
 
-Dava dışı ... tarafından dava dışı ... ... Hizmetleri Sanayi ve Ticaret Ltd. Şti. Hakkında 9.6.2003 tarihinde başlatılan icra takibinde, borçlu şirket tarafından ödeme emrinde alacaklı adresi gösterilmediğinden ödeme emrinin iptali isteminde bulunduğu, ... İcra Tetkik Mahkemesinin 1.10.2003 tarih 2003/17 Esas 2003/22 Kararı ile ödeme emrinin iptaline karar verildiği, karar kesinleşmeden takip alacaklısının aynı takip üzerinden 30.10.2003 tarihinde borçlu olarak ... ... Hizmetleri San. Ve Tic. Ltd. Şti., ... Kahya, ... ve Av. ... göstererek yeni bir ödeme emri çıkarttığı ve bu ödeme emrine gösterilen tüm borçluların 12.11.2003 tarihinde itiraz ettiği, takip alacaklısının alacağını 31.12.2003 tarihinde davacıya temlik ettiği, bundan sonra davacının davalı aleyhinde eldeki davayı açtığı anlaşılmaktadır. Mahkemece yukarıda belirtilen gerekçe ile davanın reddine karar verilmiş ise de, davacıya alacağı temlik eden ... ... İcra Müdürlüğüne verdiği 9.6.2003 tarihli ilk takip talebinde sadece ... ... Hizmetleri San. Tic. Ltd.
+Dava dışı ... tarafından dava dışı ... ... Hizmetleri Sanayi ve Ticaret Ltd. Şti. Hakkında 9.6.2003 tarihinde başlatılan icra takibinde, borçlu şirket tarafından ödeme emrinde alacaklı adresi gösterilmediğinden ödeme emrinin iptali isteminde bulunduğu, ... İcra Tetkik Mahkemesinin 1.10.2003 tarih 2003/17 Esas 2003/22 Kararı ile ödeme emrinin iptaline karar verildiği, karar kesinleşmeden takip alacaklısının aynı takip üzerinden 30.10.2003 tarihinde borçlu olarak ... ... Hizmetleri San. Ve Tic. Ltd. Şti., ..., ... ve Av. ... göstererek yeni bir ödeme emri çıkarttığı ve bu ödeme emrine gösterilen tüm borçluların 12.11.2003 tarihinde itiraz ettiği, takip alacaklısının alacağını 31.12.2003 tarihinde davacıya temlik ettiği, bundan sonra davacının davalı aleyhinde eldeki davayı açtığı anlaşılmaktadır. Mahkemece yukarıda belirtilen gerekçe ile davanın reddine karar verilmiş ise de, davacıya alacağı temlik eden ... ... İcra Müdürlüğüne verdiği 9.6.2003 tarihli ilk takip talebinde sadece ... ... Hizmetleri San. Tic. Ltd.
 Şti.’ni borçlu göstermiş olup, sadece bu şirket aleyhine aynı tarihte düzenlenen ödeme emrinin icra tetkik merciince iptal edilmesi üzerine, bu kez ilk takip talebinde gösterilen borçlu şirketin yanında aralarında davalının da bulunduğu 3 kişi daha aleyhine 30.10.2003 tarihli 2.ci bir takip talebi düzenlemek suretiyle buna dayanılarak icra müdürlüğünce çıkarılan aynı tarihli ödeme emrine, davalının; ilk takip talebinde borçlu gösterilmediği, bundan sonra aynı dosyada borçlu olarak gösterilmesinin mümkün olmadığı gerekçesiyle itiraz ettiği görülmüştür. Gerçekten ilk takip talebinde borçlu olarak gösterilmeyen kişinin aynı dosyada yeniden düzenlenecek takip talebinde borçlu gösterilmesi ancak takip talebinin yeniden harçlandırılmasıyla mümkündür. İcra dosyası incelendiğinde davalının borçlu gösterildiği yeni takip talebinin harçlandırılmadığı anlaşılmaktadır. Bu durumda davalıyla ilgili geçerli bir takip talebinden bahsedilmesi mümkün değildir. Geçerli olmayan takip talebine dayalı çıkarılan icra ödeme emri de geçersiz olacağından, bu ödeme emrine itirazında iptali istenemez.
 Mahkemece bu gerekçe ile davanın reddi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmeyip hükmün düzeltilerek onanması HUMK.nun 438/7 maddesi hükmü gereğidir.
 
 SONUÇ: Yukarıdaki bentte açıklanan nedenlerden dolayı hükmün gerekçesinin az yukarıda açıklanan şekilde değiştirilip düzeltilmesine ve temyiz edilen hükmün değiştirilip düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 17. HD 2008/5343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870828300)
 
 Davacı vekili, Ankara 8.Asliye Hukuk Mahkemesi’nin 2004/214 Esas, 2005/69 Karar sayılı dosyasında, meydana gelen bir trafik kazası nedeniyle dava dışı araç maliki tarafından açılan tazminat davasında, müvekkili şirket ile davalı trafik sigorta şirketi aleyhine müteselsilen tahsile karar verildiğini ve kararın kesinleşerek icra takibine konulduğunu, dosya borcunun tamamının müvekkili şirketçe ödendiğini, davalı sigorta şirketinin ilama göre sorumlu olduğu 2.137.50 YTL’nin fer’ileriyle birlikte rücuen tahsili için başlatılan ilamsız icra takibinin itiraz üzerine durduğunu belirterek, itirazın iptaliyle takibin devamına karar verilmesini talep etmiştir.
 
@@ -111,6 +127,8 @@ Somut olayda da, davalı borçlunun ödeme emrine yaptığı itirazın davacı a
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/5011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859675200)
 
 Bir alacağa temerrüt faizi yürütülebilmesi için muaccel olması yeterli olmayıp ayrıca alacaklının usulüne uygun ihtarı ile borçlunun temerrüde düşürülmesi zorunludur. 4489 sayılı Yasa ile değişik 3095 sayılı Kanuni Faiz ve Temerrüt Faizine ilişkin Kanunun 2/2 maddesi ile ticari işlerde sabit faiz oranı uygulaması terkedilmiş, maddeye göre belirlenecek oranlarda değişen faiz uygulamasına geçilmiştir. Öte yandan İİK’nın 67/2. maddesi uyarınca hükmedilecek icra inkâr tazminatının Dairemizce asıl alacak üzerinden hesaplanıp tahsil edileceği kabul edilmektedir. Somut olayda takipten önce temerrüt gerçekleşmediği halde takip talebinde gösterilen işlemiş faize itirazın iptâlini sağlayacak ve faize faiz yürütülmesi ile sabit faiz oranı uygulanması sonucunu doğuracak şekilde hüküm tesisi doğru olmamıştır. Kararın bu sebeplerle bozulması gerekir ise de, yapılan yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
 

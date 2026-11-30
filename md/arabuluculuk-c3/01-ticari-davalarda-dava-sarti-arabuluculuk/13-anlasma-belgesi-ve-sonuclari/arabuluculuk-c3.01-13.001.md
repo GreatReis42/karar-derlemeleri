@@ -41,6 +41,8 @@ Açıklanan nedenlerle, İİK’nın 308/b. maddesinde düzenlenen çekişmeli a
 
 ## Yargıtay 12. HD 2025/7705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190994200)
+
 Bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile ilamsız icra takibinin kesinleşmesinden sonra, ciranta ...’ın icra müdürlüğüne başvurusunda; takip alacaklısı ile ciranta arasında yapılan 14.12.2023 tarihli arabuluculuk tutanağı ve aynı tarihli devir beyanı başlıklı belge sunulmak suretiyle, taraflar arasındaki temel ilişkinin sözleşmeden dönme yoluyla feshi nedeniyle takip konusu alacağın ciranta ...’a geçtiğini ileri sürerek adı geçen cirantanın takip dosyasına alacaklı olarak eklenmesini, mevcut alacaklı ... A.Ş.’nin ise taraf kaydının silinmesini istediği, icra müdürlüğünün 05.01.2024 tarihli kararıyla talebin kabul edilmesi üzerine ciranta ...’ın takip alacaklısı haline getirildiği, takip borçluları keşideci ...
 A.Ş., lehtar ciranta ... ve ciranta ...’nun icra mahkemesine yaptıkları başvuruda ise; takip dosyası alacağının, alacaklı tarafından borçlu cirantaya temlikinin itfa sonucunu doğurduğunu ve bu suretle kambiyo takibinin bu itfa ile sona erdiğini, söz konusu takip bakımından alacaklı ve borçlu sıfatlarının birleştiğini, bu nedenlerle ciranta tarafından alacaklı sıfatıyla kambiyo takibine devam edilemeyeceğini belirterek takibin iptalini talep ettikleri, İlk Derece Mahkemesince, takip dosya alacağının tüm feriyle birlikte borçlu cirantaya temlikinin itfa sonucunu doğuracağı ve itfayla takibin son bulması nedeniyle aynı takipte alacaklı ve borçlu sıfatı birleşen ciranta tarafından takibe devam edilemeyeceğinden bahisle istemin kabulü ile takibin iptaline hükmedildiği, kararın şikayet edilenler ... ve ...
 A.Ş. tarafından istinaf edilmesi sonucunda Bölge Adliye Mahkemesince, kambiyo senedinden ... alacak hakkının hamil tarafından kendisinden önceki cirantaya temlik yoluyla iadesinin, alacaklı ve borçlu sıfatının birleşmesi sonucunu doğuracağına işaret edildikten sonra, takip konusu alacağı devralan cirantanın artık aynı takip dosyasında takibe devam edemeyeceği, kambiyo hukuku çerçevesinde açacağı yeni bir takiple alacağı isteyebileceği belirtilerek, istinaf başvurularının esastan reddine karar verildiği, kararın adı geçenler tarafından temyiz edildiği görülmüştür.
@@ -49,10 +51,14 @@ Somut uyuşmazlıkta; takip dayanağı bononun incelenmesinde, ... A.Ş.’nin k
 
 ## Yargıtay 12. HD 2025/7112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183536300)
+
 Somut uyuşmazlıkta; takip dayanağı bononun incelenmesinde, ... A.Ş.’nin keşideci olduğu senedin, lehtar ...’nun cirosu ile ...’ya, adı geçenin cirosu ile ...’a, ...’ın cirosuyla da takip alacaklısı hamil ... A.Ş.’ye geçtiği, alacaklı ... A.Ş. tarafından kendisinden önceki tüm cirantalar ve keşideci hakkında kambiyo takibine başlandığı, takibin tüm borçlular yönünden kesinleşmesinden sonra alacaklıdan önceki ciranta ...’ın, 20.12.2023 tarihinde icra müdürlüğüne başvurarak, ... Arabuluculuk Bürosunun ... numaralı dosyasından düzenlenen 14.12.2023 tarihli arabuluculuk anlaşma tutanağı ile aynı tarihli ek devir beyanı başlıklı belge gereğince takip konusu alacağın ...’a geçtiğinden bahisle kendisinin takibe alacaklı olarak eklenmesini ve ...
 A.Ş.’nin dosyadan silinmesini istediği, müdürlüğün 05.01.2024 tarihli kararı ile alacağın devredildiği (temlik) beyanları dosyanın aktif alacaklısı tarafından talep edilebileceği, bunun da temlik edilen borçlulardan biri olması halinde yine haricen tahsile karine oluşturacağından iş bu nedenle borçlu ... vekilinin dosyaya alacaklı olarak eklenmeleri talebinin REDDİNE karar verildiği, 12.01.2024 havale tarihli dilekçe ile ... vekili, dosya borcunun haricen tahsil edilme durumunun bulunmadığı, takip alacaklısı ile varılan anlaşma uyarınca dosya alacağının müvekkiline TBK'nın 125. maddesi uyarınca temlik edildiğini, dosyaya alacaklı olarak kaydının yapılması talep edilmekle 15.01.2024 tarihli icra müdürü kararı ile, senedin diğer borçluları ile ... arasındaki rücu ilişkisi ve sair hususların yargılamayı gerektirmesi, alacaklı ve borçlu sıfatının bir şahısta birleşmesi halinde borç sakıt olur hükmü gereği takip dosyasında borçlu taraf alacağı devralarak takipte hem borçlu hem de alacaklı durumda olduğundan artık aynı takipte devam edemeyeceği ayrı bir takip yapma zorunluluğu bulunduğu belirtilerek talebin reddine karar verildiği anlaşılmıştır.
 
 ## Yargıtay 12. HD 2024/10850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112438300)
 
 Bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile ilamsız icra takibinin kesinleşmesinden sonra, ciranta ... tarafından icra müdürlüğüne yapılan başvuru ile, takip alacaklısı ile ciranta arasında yapılan 14.12.2023 tarihli arabuluculuk tutanağı ve aynı tarihli devir beyanı başlıklı belge sunularak, taraflar arasındaki ... ilişkinin sözleşmeden dönme yoluyla feshi nedeniyle takip konusu alacağın ciranta ...’a geçtiğini ileri sürerek adı geçen cirantanın takip dosyasına alacaklı olarak eklenmesinin, mevcut alacaklı ... ... A.Ş.’nin ise taraf kaydının silinmesinin istendiği, icra müdürlüğünün 12.01.2024 tarihli kararıyla talebin kabul edilmesi üzerine takip borçluları keşideci ... ...
 A.Ş., lehtar ciranta ... ve ciranta ...’nun icra mahkemesine yaptıkları başvuru ile, takip dosyası alacağının, alacaklı tarafından borçlu cirantaya temlikinin itfa sonucunu doğurduğunu ve bu suretle kambiyo takibinin bu itfa ile sona erdiğini, söz konusu takip bakımından alacaklı ve borçlu sıfatlarının birleştiğini, bu nedenlerle ciranta tarafından alacaklı sıfatıyla kambiyo takibine devam edilemeyeceğini belirterek takibin iptalini talep ettikleri, İlk Derece Mahkemesince, takip dosya alacağının tüm feriyle birlikte borçlu cirantaya temlikinin itfa sonucunu doğuracağı ve itfayla takibin son bulması nedeniyle aynı takipte alacaklı ve borçlu sıfatı birleşen ciranta tarafından takibe devam edilemeyeceğinden bahisle istemin kabulü ile takibin iptaline hükmedildiği, kararın şikayet edilenler ... ve ... ...
@@ -62,15 +68,21 @@ Somut uyuşmazlıkta; takip dayanağı bononun incelenmesinde, ... ... A.Ş.’n
 
 ## Yargıtay 11. HD 2024/5627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060786800)
+
 Dava, 6325 sayılı Arabuluculuk Kanunu (6325 sayılı Kanun) uyarınca icra edilebilirlik şerhi verilmesi istemlidir. Dava, açıklanan bu niteliği itibariyle 6325 sayılı Kanunu’nun 18 inci maddesinin üçüncü bendi uyarınca çekişmesiz yargı işi kapsamında olup, İlk Derece Mahkemelerinin çekişmesiz yargı işleri bakımından verdikleri kararlara karşı vaki istinaf başvuruları bakımından Bölge Adliye Mahkemelerince verilen kararlara karşı, 6100 sayılı Kanun’un 362 nci maddesinin birinci fıkrasının (ç) bendi uyarınca temyiz yoluna başvurulamaz.
 
 ## Yargıtay 4. HD 2024/5463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070971000)
 
 Taraflar arasında düzenlendiği beyan olunan ''Arabuluculuk Huzurunda Müzakere Edilerek Tarafların Uyuşmazlığı Sona Erdiren Anlaşma Belgesi '' başlıklı belgenin aslının onaylı bir örneğinin,…
 
 Davacı ...'ın Gerede Sulh Hukuk Mahkemesinin 19.01.2018 tarihli ve 2017/614 Esas, 2018/41 Karar sayılı kararı ile kısıtlanmış olduğu anlaşılmakla; vesayet makamınca arabuluculuk işlemlerine ilişkin varsa verilen kararların, dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
 
 ## Yargıtay 6. HD 2024/1236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093422900)
 
 Eldeki uyuşmazlık, İcra ve İflas Kanunu'nun 308/b. maddesinde düzenlenen ve anılan maddede “alacakları itiraza uğramış”kavramı ile ifade edilen konkordato talep eden borçlunun alacağa itiraz etmesi sonucu “çekişmeli alacak” haline gelen alacaklarla ilgili alacaklının yasada belirtildiği üzere tasdik kararının ilanı tarihinden itibaren bir ay içinde açması gereken alacak davasının 6102 sayılı Türk Ticaret Kanununun 5/A. maddesi kapsamında dava açılmadan önce zorunlu arabuluculuğa tabi olup olmadığı ve dava şartı olan zorunlu arabuluculuğun dava açıldıktan sonra Hukuk Muhakemeleri Kanunu'nun 115/2. maddesi kapsamında mahkemece davacıya arabulucuya başvurmak için süre verilmesi suretiyle giderilip giderilemeyeceği noktasında toplanmaktadır.
 
@@ -89,6 +101,8 @@ Somut olaya gelince, yukarıda açıklanan nedenlerle, konkordato hukukunun kamu
 
 ## Yargıtay 6. HD 2024/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018555100)
+
 Eldeki uyuşmazlık, İcra ve İflas Kanununun 308/b. maddesinde düzenlenen ve anılan maddede “alacakları itiraza uğramış”kavramı ile ifade edilen konkordato talep eden borçlunun alacağa itiraz etmesi sonucu “çekişmeli alacak” haline gelen alacaklarla ilgili alacaklının yasada belirtildiği üzere tasdik kararının ilanı tarihinden itibaren bir ay içinde açması gereken alacak davasının 6102 sayılı Türk Ticaret Kanununun 5/A. maddesi kapsamında dava açılmadan önce zorunlu arabuluculuğa tabi olup olmadığı ve dava şartı olan zorunlu arabuluculuğun dava açıldıktan sonra Hukuk Muhakemeleri Kanununun 115/2. maddesi kapsamında mahkemece davacıya arabulucuya başvurmak için süre verilmesi suretiyle giderilip giderilemeyeceği noktasında toplanmaktadır.
 
 Arabuluculuk, tarafsız ve bağımsız bir üçüncü kişinin yardımı ile bir araya gelen tarafların kendi iradelerine tabi başka bir deyişle üzerinde serbestçe tasarruf edebilecekleri hukuki uyuşmazlıkları birlikte müzakere ederek çözümü kendi menfaatlerine göre sağladıkları yine alternatif bir uyuşmazlık çözümü yöntemidir. Arabuluculukta yapılan anlaşma taraflar arasında sonuç doğurur. Nitekim; Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A-1. maddesi uyarınca arabuluculuk faaliyeti sonunda varılan anlaşmanın kapsamı taraflarca belirlenir. Anlaşma belgesi düzenlenmesi halinde bu belge taraflar ve arabulucu tarafından imzalanır. Taraflar arabuluculuk faaliyeti sonunda bir anlaşmaya varırsa bu anlaşma belgesinin icra edilebilirliğine ilişkin şerh verilmesini talep edebilirler ve bu şerhi içeren anlaşma ilam niteliğinde belge sayılarak ilamların icrasına ilişkin genel hükümlere göre yerine getirilir.
@@ -104,6 +118,8 @@ Bununla birlikte, yine çekişmeli alacaklının arabulucuya başvuru için sür
 Açıklanan nedenlerle, İİK’nın 308/b. maddesinde düzenlenen çekişmeli alacaklarla ilgili davanın açılmasından önce arabuluculuğa başvurulması zorunluluğu konkordato hukukunun kamusal karakteri, tüm alacaklıları ilgilendirmesi, tarafların iradeleri ile kendi aralarında yapacakları anlaşmanın konkordato alacaklıları arasında eşitsizlik yaratacak nitelikte olması, konkordatoda ödemeler dengesini bozacak olması nedeniyle yasal düzenlemelere uygun görülmemiş, kararın bu nedenlerle bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2022/1359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748257200)
 
 Eldeki uyuşmazlık, İcra ve İflas Kanunu’nun 308/b. Maddesinde düzenlenen ve anılan maddede “alacakları itiraza uğramış”kavramı ile ifade edilen konkordato talep eden borçlunun alacağa itiraz etmesi sonucu “çekişmeli alacak” haline gelen alacaklarla ilgili alacaklının yasada belirtildiği üzere tasdik kararının ilanı tarihinden itibaren bir ay içinde açması gereken alacak davasının 6102 sayılı Türk Ticaret Kanununun 5/A. Maddesi kapsamında dava açılmadan önce zorunlu arabuluculuğa tabi olup olmadığı ve dava şartı olan zorunlu arabuluculuğun dava açıldıktan sonra Hukuk Muhakemeleri Kanununun 115/2.maddesi kapsamında mahkemece davacıya arabulucuya başvurmak için süre verilmesi suretiyle giderilip giderilemeyeceği noktasında toplanmaktadır.
 

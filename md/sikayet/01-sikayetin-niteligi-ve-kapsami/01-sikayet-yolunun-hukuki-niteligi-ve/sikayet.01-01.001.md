@@ -65,6 +65,8 @@ Mahkemece yapılacak iş öncelikle davacıya nispi harcı tamamlaması için Ha
 
 ## Yargıtay HGK 2026/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033600)
+
 Bölge Adliye Mahkemesinin 29.11.2023 tarihli ve 2022/3639 Esas, 2023/2530 Karar sayılı kararı ile; takip dayanağı belgenin alacaklı vekili tarafından takip talebi ile aynı anda 14.12.2021 tarihinde icra dosyasına sunulduğu, icra dosyasına Ulusal Yargı Ağı Projesi (UYAP) sisteminde ''icra/ödeme emri gönderilmesi talebi'' olarak kaydedilerek borçluya çıkartılan ödeme emri tebliğ mazbatasında da ödeme emrinin eki belge olarak yazıldığı, borçlu tarafından takip dayanağı belgelerin ödeme emri ile birlikte kendisine tebliğ edilmediğine yönelik şikâyet yoluna başvurulduğu iddia edilmediği gibi takip dayanağı belgede ilgili bankadan alınan ödeme dekontunun alt kısmına açıkça borçlu tarafından belirtilen miktarın borç olarak alındığı yazılarak imzalandığı, borçlu tarafından açıkça imza inkârında bulunulmadığı, takip dayanağı belgenin İİK’nın 68/1. maddesi kapsamında kayıtsız şartsız borç ikrarını içeren belge niteliğinde olduğu, borçlu tarafından borcun bulunmadığının aynı kuvvette yazılı delille ispat edilemediği, hüküm kurmaya elverişli bilirkişi raporunda talep edilen faiz tutarında fazlalık bulunmadığının belirtildiği gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -72,6 +74,8 @@ Bölge Adliye Mahkemesinin 29.11.2023 tarihli ve 2022/3639 Esas, 2023/2530 Karar
 Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2026/253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033000)
 
 Alacaklı vekilince icra müdürlüğünün 27.09.2018 tarihli işlemine karşı şikâyet yoluna başvurulması üzerine Akçaabat İcra (Hukuk) Mahkemesinin 10.05.2019 tarihli ve 2018/157 Esas, 2019/44 Karar sayılı kararıyla şikâyetin reddine karar verilmiş, verilen karar istinaf edilmemesi üzerine 01.05.2023 tarihinde kesinleşmiştir. Bu durumda icra mahkemesinin kesinleşmiş kararıyla alacaklı vekilinin kesin aciz belgesi verilmesi talebinin reddine karar verildiğinden, ortada kesin aciz belgesi bulunduğundan ve zamanaşımı süresinin yirmi yıl olduğundan söz edilemez. Ayrıca takip dosyasında borçlu adına kayıtlı 61... plakalı araç ve Trabzon ili, ... ilçesi, ... Mahallesi 1 15... parsel sayılı taşınmaz bulunduğundan 25.09.2018 tarihli haciz tutanağının kesin aciz vesikası hükmünde olduğu da kabul edilemez.
 Her ne kadar icra mahkemesi kararının gerekçesinde borçlu adına kayıtlı araç ve taşınmazın üzerine haciz konulduğu ancak satış işleminin yapılmadığı, haciz işlemi sırasında borçlunun haczi kabil hiçbir mal bulunmadığının haciz tutanağına yazıldığı ve bu şekilde düzenlenen haciz tutanağının İİK'nın 143. maddesi anlamında kesin aciz belgesi niteliğinde olduğu belirtilmiş ise de aslolan hüküm fıkrası olduğu gibi gerekçe de kendi içinde çelişkilidir.
@@ -113,9 +117,13 @@ Asıl ve birleşen davalarda davalı-karşı davacılar vekilinin temyiz itirazl
 
 ## Yargıtay HGK 2025/764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200745500)
+
 Diğer yandan, bilindiği üzere Yargıtay İçtihadı Birleştirme Kararları konularıyla sınırlı, içeriğiyle yol gösterici ve sonucuyla bağlayıcıdır. Alacaklının yasal süresi içinde usulüne uygun olarak yaptığı satış talebinin icra müdürünce reddine ilişkin kararın şikayet yolu ile ortadan kaldırılmaması hâlinde yasal sürenin geçmesi ile özellikle sıra cetveline esas alınacak haczin düşüp düşmeyeceğine ilişkin 2016/4 Esas, 2018/1 Karar sayılı YİBBGK kararının içeriğinde açıkça “… bir işlemin yapılmasını isteyen taraf, o işlemin yapılması için gerekli masrafları avans olarak yatırmalıdır. İcra ve İflas Kanunu Yönetmeliğinin 6. maddesine göre, bu masrafların, tahsilat makbuzu karşılığında para olarak alınması gerekir. Aksi takdirde talep yapılmamış sayılır. Az da olsa satış avansının yatırılmış olması, usulüne uygun bir satış talebinin bulunduğu anlamına gelir. Yatırılan masrafın yetmeyeceğinin sonradan anlaşılması hâlinde bunun tamamlanması istenebilirse de, masraf hiç yatırılmamışsa geçerli bir talebin varlığından söz edilemez.” demektedir.
 
 ## Yargıtay HGK 2025/571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179641200)
 
 Davacı vekili; müvekkili ile dava dışı ... İnşaat Maden Petrol Üretim Nakliyat Hizmetleri Ltd. Şti.
 
@@ -134,6 +142,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163282700)
+
 6\. 5510 sayılı Kanunu'un yürürlüğe girmesiyle SSK, Bağ-Kur, Emekli Sandığı gibi kurumların hepsi Sosyal Güvenlik Kurumu çatısı altında toplanmıştır. 17.04.2008 tarihli ve 5754 sayılı Kanun'la değişik 5510 sayılı Kanun'un 93. maddesi ile bu kanuna göre bağlanan gelir, aylık ve ödeneklerin haczedilemeyeceği hükme bağlanmıştır. Bu hükme rağmen icra memurlarının alacaklının talebi üzerine SGK tarafından bağlanan emekli maaşlarını haczetmek zorunda olması nedeniyle borçlunun şikâyet yoluyla icra mahkemesine başvurarak haczin kaldırması gerekmekteydi. Bu durum icra mahkemelerinin gereksiz yere meşgul edilmesine yol açmaktaydı. Alacaklının talebiyle icra memurunun SGK tarafından bağlanan maaşa haciz konulmasını ve haczi kaldırmak için borçlunun şikâyet yoluyla icra mahkemesine başvurmak zorunda olmasını önlemek amacıyla borçlu lehine 18.02.2009 tarihli ve 5838 sayılı Kanun’un 32. maddesiyle yukarıda belirtilen cümle eklenmiştir.
 
 …
@@ -142,16 +152,22 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163363000)
+
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında, Özel Dairenin yerleşik içtihatlarında satış ilanının ihaleden yedi gün ve daha fazla süre önce tebliğ edilmesi hâlinde makul süre bulunduğunun kabul edildiği, somut olayda satış ilanının vasiye usulüne uygun olarak ihaleden otuz dört gün önce tebliğ edildiği, satış ilanı tebliği ile ihale arasında makul süre bulunduğu, tutukluluğun fiil ehliyetinin ve vasilik görevinin sona erme sebeplerinden olmadığı, vasinin fiil ehliyetine sahip olup cezaevinde ... 3.
 Noterliğinin 15.03.2023 tarihli ve \*\*\*\*\* yevmiye No.lu vekâletnamesiyle borçlunun vasisi olarak Av. ...’a vekâletname verdiği ve adı geçen vekilin ihalenin feshi istemiyle icra mahkemesine başvurduğu, şikâyet dilekçesinde borçlunun hükümlülüğü ve vasinin tutukluluğu sebebiyle satış ilanının şekline ve içeriğine karşı şikâyet yoluna başvurmak için gerekli zamana ve borcu ödeyerek satışı önleyebilme imkânına sahip olamadıkları, muhtemel alıcılara satışı duyuramadıkları şeklinde iddialar ileri sürülmediği, borçlunun hükümlü ve vasisinin tutuklu olması hâlinde satışın yapılamayacağına ilişkin yasal bir düzenleme bulunmadığı, dolayısıyla borçlunun hükümlü ve vasisinin tutuklu olmasının fesih sebebi olmadığı gerekçesiyle direnme kararının onanması gerektiği görüşü ileri sürülmüş ise de bu görüş, yukarıda açıklanan nedenlerle Kurul Çoğunluğunca benimsenmemiştir.
 
 ## Yargıtay HGK 2025/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131862500)
 
 Şikâyetçi borçlu icra mahkemesine verdiği dilekçede taşınmazın hâline münasip olduğundan haczedilemeyeceği iddiasında bulunmuş olup 2004 sayılı Kanun'un 82/1-12. maddesinde düzenlenen haczedilmezlik iddiası şikâyet niteliğindedir.
 
 2\. 2004 sayılı Kanun'un 82/1-12. maddesine dayalı olarak haczedilmezlik şikâyetinde bulunulabilmesi için şikâyet tarihi itibarıyla hukuken geçerli bir haczin varlığı şarttır. Bu nedenle borçlunun haczedilmezlik şikâyetinde bulunması üzerine öncelikle 2004 sayılı Kanun'un 106 ve 110. maddeleri uyarınca haczin kalkıp kalkmadığının belirlenmesi gerekir. Şikâyet tarihinden önce haczin kalkmış olduğunun belirlenmesi hâlinde şikâyetin konusu olmayacağından başvurunun fuzuli yapıldığı kabul edilmelidir. Şikâyet tarihi itibarıyla satış isteme süresinin henüz dolmadığı hâllerde ise şikâyetin incelenmesi sırasında haczin kalkıp kalkmadığının mahkemece değerlendirilmesi ve haczin kalktığının tespiti hâlinde şikâyetin konusuz kaldığının kabulü gerekeceğinden şikâyetin esası hakkında karar verilmesine yer olmadığına karar verilmesi gerekir.
 
 ## Yargıtay HGK 2025/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131817700)
 
 Yargıtay Hukuk Genel Kurulunun 21.12.2022 tarih ve 2021/345 E. - 2022/1820 K. sayılı kararında da işaret edildiği gibi; ihalenin feshi istemleri, şikayet niteliğinde olup şikâyet hakkının kullanılabilmesi için şikâyet ehliyetinin yanında diğer bir koşul şikâyeti ileri sürmek isteyen kişinin şikâyette hukuki yararının bulunmasıdır. İİK’nın 134. maddesinin 11. fıkrasında ihalenin feshi isteminde bulunanın fesihte hukuki yararı bulunması gerektiği açıkça hükme bağlanmıştır. Bu madde uyarınca ihalenin feshini isteyebilecek kişilerin, somut bir olayda ihalenin feshini isteyebilmesi için ihalenin feshedilmesinde hukuki yararının (menfaatinin) bulunması şarttır. Bir başka ifadeyle ihalenin feshini isteyen kişinin, somut bir ihalenin feshi sebebine dayanması ve bu yolsuzluk nedeniyle menfaatinin ihlâl edilmiş olması gerekir.
 Kanun hukuki yarar şartını, “İhalenin feshini şikâyet yolu ile talep eden ilgili, vâki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur” şeklinde düzenlemiş olup, bu hükmün kanuna koyulma nedeni, ihalelerin lüzumsuz şikâyet ve itirazlarla sürüncemede bırakılarak takiplerin sonucunun belirsiz kalması ve meçhul işlemlerden çekinerek cebri satışlara iştirak etmeme duygusunun yerleşmemesi, sonuç olarak talebi artırıcı kimliği ile borçluyu korumaya ve taşınmazın gerçek değeri ile satılmasını sağlamaya yöneliktir.
@@ -162,9 +178,13 @@ Kanun hukuki yarar şartını, “İhalenin feshini şikâyet yolu ile talep ede
 
 ## Yargıtay HGK 2025/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121508900)
+
 İİK 134/II maddesine göre ihalenin feshi yalnız şikayet yolu ile icra mahkemesinden istenebilir. Satışa (paraya çevirme) hazırlık işlemleri öncesinde ve arttırmaya hazırlık işlemlerinde veya arttırma sırasında yapılmış usulsüzlük ya da kanuna aykırılıklar nedeniyle ihalenin feshi istenebilir.
 
 ## Yargıtay HGK 2024/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103357200)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; bozma kararında belirtildiği üzere emekli maaş haczi, haciz tarihinden itibaren borç bitinceye kadar süregelen bir işlem olmakla her haciz yeni bir şikâyet hakkı doğuracağından emekli maaşının haczedilmezliğine yönelik şikâyetin herhangi bir süreye tabi olmadığı, ancak şikâyetin süresiz olması şikâyet hakkının kullanılabilmesine yönelik olup şikâyetin niteliği gereği kamu düzeninden olduğu sonucunu doğurmayacağı gibi kamu düzeninden olan ve mahkemece resen gözetilmesi gereken kesin hükmün sonuçlarını bertaraf edecek bir kural da olmadığı, somut olayda borçlunun 2015 yılında emekli olduğu, Samsun 1.
 İcra (Hukuk) Mahkemesinin 06.10.2020 tarihli ve 2020/80 Esas, 2020/383 Karar sayılı kararının borçlunun emeklilik tarihinden sonra verildiği, belirtilen karar ile eldeki şikâyet tarihi arasında borçlunun hukuki statüsünde ve şikâyetine gerekçe yaptığı sebeplerinde bir değişiklik olmadığı, borçlunun emekli maaşından yapılan her kesinti yeni bir hukuki işlem olmakla birlikte yapılan tüm kesintilerin 22.01.2014 tarihli muvafakatnameye ve muvafakat gereğince yazılmış 08.01.2020 tarihli haciz müzekkeresine dayalı olarak yapıldığı, aynı takip dosyasından aynı taraflar arasında ve aynı taahhüde dayalı olarak aynı sebebe dayalı şikâyet hakkında daha önce icra mahkemesince verilen ve kesinleşen kararın artık takip hukuku yönünden kesin hüküm kuvvetini kazandığı, aksinin kabulünün hukuki güvenlik ilkesine uygun düşmeyeceği gerekçesiyle direnme kararı verilmiştir.
@@ -175,6 +195,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2024/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055594400)
+
 Şikâyetin konusu, icra ve iflas dairelerinin yapmış oldukları işlemlerdir. İcra dairesinin işleminden maksat, somut olay karşısında icra dairesinin davranış biçimidir. İşlemin, şikâyete konu olabilmesi için mutlaka memurun olumlu bir davranışının olması gerekmez. İcra memurunun yapması gereken bir işlemi yapmaması veya ihmâl etmesi, sürüncemede bırakması durumunda da bu olumsuz davranışı şikâyet konusu olabilir. Bir muamelenin şikâyet konusu olabilmesi için şikâyet edenin mutlaka zarar görmesi gerekmediği gibi icra organının kusurlu olması da gerekmez.
 
 …
@@ -182,6 +204,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 2004 sayılı Kanun'un 5311 sayılı Kanun ile değişik 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044944300)
 
 Bölge Adliye Mahkemesinin 27.04.2022 tarihli ve 2021/2402 Esas, 2022/1106 Karar sayılı kararı ile; takip talebinde yabancı para alacağının TL karşılığının gösterildiği ancak icra müdürlüğünce takip talebine aykırı olarak düzenlenen ödeme emrinde yabancı para alacağının TL karşılığının gösterilmediği, her ne kadar ödeme emri ve takip talebinde yabancı para alacağının TL karşılığının gösterilmemesi hâlinde Hukuk Genel Kurulunun 12.05.1999 tarihli ve 1999/12-271 Esas, 99/301 Karar sayılı kararında da benimsendiği üzere ödeme emrindeki bu noksanlığın kamu düzeni ve devletin hükümranlık hakları ile ilgili olup süresiz şikâyet nedeni olduğu gibi mahkemece de takibin her safhasında resen göz önünde tutulması gerektiği şeklinde yerleşmiş uygulama mevcut ise de eldeki dosyada takip talebinde yabancı para alacağının gösterildiği ancak icra müdürlüğünce maddi hatayla ödeme emrinde yabancı para alacağının TL karşılığının yazılmadığı, ödeme emrinde yabancı para alacağının TL karşılığının gösterilmemiş olmasının maddi hataya müstenit olup borçluya süresiz şikâyet hakkını vermeyeceği, takip talebinde TL karşılığının gösterilmiş olması nedeniyle bu hususun her zaman tamamlanabilecek eksikliklerden
 olduğu, süresinde şikâyet yoluna başvurulmadığı durumlarda ödeme emrinin iptalinin gerekmeyeceği, kaldı ki borçluların usulsüz tebliğ şikâyeti üzerine Serik İcra (Hukuk) Mahkemesinin 31.07.2019 tarihli ve 2018/275 Esas, 2019/325 Karar sayılı kararıyla ödeme emri tebliğ tarihinin düzeltilmesine karar verildiği, verilen kararın istinafı üzerine Bölge Adliye Mahkemesinin 2019/2614 Esas, 2020/229 Karar sayılı kararıyla verilen istinaf başvurusunun esastan reddine ilişkin kararın temyizi üzerine Özel Dairenin 2020/4090 Esas, 2020/10894 Karar sayılı kararı ile onandığı, Bölge Adliye Mahkemesince ve Özel Dairece takip talebinde yabancı para alacağının TL karşılığının gösterilmiş olmasına rağmen ödeme emrinde bulunmaması hususunun resen değerlendirilmediği ve borçlular tarafından da bu hususun ileri sürülmediği, bu aşamadan sonra dosyanın geçirdiği safahat göz önüne alındığında takip talebinde bulunmasına rağmen ödeme emrinde maddi hataya müstenit olarak yabancı para alacağının TL karşılığının gösterilmemesi nedeniyle takibin iptaline ilişkin şikâyetin süreye tabi olması gerektiği gibi 4721 sayılı Türk Medeni Kanun’un (4721 sayılı Kanun) 2 nci maddesi kapsamında iyiniyet kurallarına aykırı
@@ -193,18 +217,26 @@ Bu hususlar dikkate alındığında, kararın kamu düzenine aykırı olması ne
 
 ## Yargıtay HGK 2024/17 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991913600)
+
 O halde; Bölge Adliye Mahkemesince, borçlu tarafından yapılan 176.300,00 TL ödemeden, icra müdürlüğünce alacaklının hesabına gönderilen 157.448,15 TL’nin mahsubu ile icra dosyasında kalan bir para varsa, bu paranın, itirazın iptali davası sonucuna göre borçluya iadesi tabii ise de; alacaklıya ödenen 157.448,15 TL’nin şikayet yolu ile iadesi mümkün olmadığından bu kısım yönünden şikayetin reddi gerektiğinden, icra müdürlüğüne yatırılan paranın tamamının borçluya iadesine karar verilmesi isabetsizdir..." gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2023/1151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998827400)
 
 Bölge Adliye Mahkemesinin 16.09.2022 tarihli ve 2022/1045 Esas, 2022/1289 Karar sayılı kararı ile; satış ilanının şikâyetçi borçlu vekiline 16.08.2021 tarihinde e-tebligat ile tebliğ edildiği, bu durumda borçlunun satışa hazırlık işlemleri olan kıymet takdirini ve satış şartnamesinin içeriğini en geç 16.08.2021 tarihinde öğrendikleri, bu iddialara yönelik yedi günlük şikâyet süresinde şikâyet yoluna başvurulmadığından ihalenin feshi sebebi olarak dayanılmasının mümkün olmadığı, dolayısıyla İlk Derece Mahkemesince bu iddiaların reddine karar verilmesinde isabetsizlik bulunmadığı, 2004 sayılı Kanun’un 134 üncü maddesinin sekizinci fıkrası uyarınca yerleşik Yargıtay uygulamasına göre ihale bedelinin, en az muhammen bedel kadar olması hâlinde ihalede zarar unsurunun gerçekleşmediğinin kabulünün gerektiği, somut olayda şikâyet konusu taşınmazın muhammen bedelinin 421.743,75 TL, satış bedelinin 528.000,00 TL olduğu, bu durumda zarar unsuru gerçekleşmemiş olup şikâyetçinin ihalenin feshini istemekte hukuki yararının bulunmadığı, şikâyet tarihi itibariyle yürürlükte olan 2004 sayılı Kanun’un 134 üncü maddesinin ikinci fıkrası hükmü karşısında şikâyetin hukuki yarar yokluğundan reddi
 hâlinde para cezasına hükmedilmeyeceği gerekçesiyle şikâyetçi vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının resen kaldırılarak, yeniden hüküm kurulmak suretiyle şikâyetin hukuki yarar yokluğundan reddine, şikâyetçi aleyhine para cezasına hükmedilmesine yer olmadığına karar verilmiştir.
 
 ## Yargıtay HGK 2023/1123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984063000)
+
 Somut olay değerlendirildiğinde ise; alacaklı vekili tarafından borçlu aleyhine ... Anadolu 9. İcra Müdürlüğünün 2012/16008 Esas sayılı dosyasında başlatılan ilâmlı icra takibinde dayanak ilâmın bozulması üzerine 2004 sayılı Kanun'un 40 ıncı maddesi uyarınca alacaklı vekiline 06.11.2017 tarihli muhtıra gönderilmiş ve alacaklı vekili bu muhtıraya karşı şikâyet yoluyla icra mahkemesine başvurmuştur. İcra Mahkemesince verilen şikâyetin kısmen kabulüne ilişkin kararı borçlu vekili tarafından yasal on günlük süresinde istinaf edilmiştir. Borçlu vekilinin istinaf dilekçesi alacaklı vekiline 23.07.2018 tarihinde tebliğ edilmiş, alacaklı vekili 03.08.2018 tarihinde katılma yoluyla istinafa başvurmuştur.
 
 ## Yargıtay HGK 2023/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416300)
 
 Diğer taraftan Kanun koyucu, icra dairesinin işlemlerine karşı şikâyet yolunu öngördüğünden (2004 sayılı Kanun md. 16), icra dairesi yaptığı hatalı işlemlerini kendisi düzeltemez. İcra tebliğleri, PTT veya memur vasıtasıyla icra dairesi adına yapıldığından icra dairesinin işlemlerindendir. Bu yüzden, icra tebliğine ilişkin şikâyet hakkı borçluya ait olup, icra müdürünce doğrudan doğruya göz önünde tutularak geçersiz sayılamaz. Ödeme emri tebliğ işleminin usulsüzlüğü, borçlu tarafından 2004 sayılı Kanun'un 16 ncı maddesinin birinci fıkrası uyarınca yasal yedi günlük süre içinde icra mahkemesinde şikâyet yoluyla ileri sürülmesi hâlinde incelenebilir (Timuçin Muşul, Tebligat Hukuku, Ankara 2018, s. 596-597).
 
@@ -213,6 +245,8 @@ Diğer taraftan Kanun koyucu, icra dairesinin işlemlerine karşı şikâyet yol
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2022/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865765300)
 
 Bu hükümle, ihalenin feshini isteyebilecek olan hukuk süjeleri açıkça vurgulandığı gibi, şikâyetçilerin yurt içinde adres göstermeleri koşulu öngörülmüştür (Postacıoğlu, İlhan/ Altay, Sümer: İcra Hukuku Esasları, ... 2010, s. 616).
 
@@ -224,6 +258,8 @@ Yurtiçinde adres bildirimi davanın görülebilirliği esasına değil davanın
 
 ## Yargıtay HGK 2021/933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685235000)
+
 Diğer taraftan 3065 sayılı Katma Değer Vergisi Kanunu’nun 1/3-d maddesine göre müzayede mahallerinde yapılan satışlar katma değer vergisine tabidir. Bilindiği üzere, müzayede kavramı; açık artırma suretiyle yapılan satışı, satışın gerçekleştiği yer de müzayede mahalli olarak adlandırılmaktadır. İcra dairelerinde icra memurlarınca yapılan satışlar müzayede usulü ile gerçekleştirilmekte ve icra satış memurlarının satış yaptıkları yerde müzayede mahalli sayılmaktadır. Hukuki sonuçları itibariyle esasen, müzayedenin İİK hükümlerine göre yapılması, satışların özel ya da aleni artırma ile gerçekleştirilmesi durumu değiştirmez.
 
 İİK’nın 16. maddesinde öngörülen yasal sürede ilgililer tarafından icra mahkemesine şikâyet yolu ile başvurularak satış ilanının iptali istenebilir. Satış ilanı iptal edilmediği sürece herkes için kesinleşir. İhaleye katılmaya istekli olabilecek kişiler, satış ilanında belirtilen şartlara göre pey sürüp sürmeyeceklerine karar verirler. İhale bir kamu tasarrufu olup, satış ilanında ve şartnamede belirtilen şartlara göre gerçekleştirilir. Kamusal işlemin güvenilirliği de bu şekilde sağlanmış olur. Nitekim bu hususlar Hukuk Genel Kurulunun 06.04.2021 tarihli ve 2017/12-365 E., 2021/437 K. sayılı kararında da benimsenmiştir.
@@ -233,6 +269,8 @@ Diğer taraftan 3065 sayılı Katma Değer Vergisi Kanunu’nun 1/3-d maddesine 
 Şikâyetçi üçüncü kişinin temyiz itirazlarının reddi ile direnme kararının değişik gerekçe ve nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2020/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638238700)
 
 Davalı vekili cevap dilekçesinde; davanın açılmasında hukuki yarar olmadığını, ihalenin herkese açık yapıldığını ve taşınmazın değerinin yükseldiğini (muhammen bedelin üzerinde satıldığını), diğer iddialarının da yerinde olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 

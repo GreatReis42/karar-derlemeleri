@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
+
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
 
@@ -44,6 +46,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2024/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094662700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Makine ve Kimya Endüstrisi Kapsül Fabrikası Müdürlüğünde koruma ve güvenlik görevlisi olarak çalıştığını, davalı ...’ın da aynı yerde güvenlik görevlisi olduğunu, olay günü taraflar arasında yaşanan tartışma neticesinde müvekkilinin silahla yaralandığını, yapılan ceza yargılaması sonucunda davalı ...'ın cezalandırılmasına, müvekkilinin ise beraatine karar verildiğini, davalı ...'ın silah taşımaması gerektiğine dair düzenlemelere rağmen davalı Makine ve Kimya Endüstrisi Kurumunun ...'ı çalıştırmaya devam ettiğini, müvekkilinin işine ise son verildiğini, olaya bağlı olarak işgücü kaybına uğradığını, cinsel performansında düşüklük olduğunu ve engelli hâle geldiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 200,00 TL maddi ve 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş; 01.10.2020 tarihli dilekçesiyle maddi tazminat talebini 18.840,36 TL’ye artırmıştır.
 
 …
@@ -62,6 +66,8 @@ tazminat talebinin reddine, davalı ... aleyhine açılan manevi tazminat davas�
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081293900)
 
 Davacılar vekili; müvekkillerinin murisi ...'ın 15.04.1996-20.08.2006 tarihleri arasında davalı şirkette çalıştığını, 18.02.2007 tarihinde vefat ettiğini, davalı işyerinde 2002 yılına kadar ham madde olarak asbest kullanıldığını, 2002 yılında asbestin kanserojen madde ihtiva etmesi nedeniyle yasaklanmasından sonra başka plastik maddelerle çalışılmaya devam edildiğini, müteveffanın kanserojen maddelerle temas hâlinde olması nedeniyle mezotelyoma (akciğer zarı kanseri) hastalığına yakalandığını, 2006 yılında dört kez ameliyat olduğunu, murisin yakalandığı hastalığın nedeninin asbest olduğunu, davalı işverenin koruyucu önlem almayarak davacılar murisinin meslek hastalığına yakalanmasına ve 18.02.2007 tarihinde ölümüne sebep olduğunu, Çalışma ve Sosyal Güvenlik Bakanlığı İş Teftiş Kurulu Başkanlığınca düzenlenen raporda müteveffa ...'ın hastalığının işyerindeki çalışma şartlarından kaynaklanan meslek hastalığı olabileceğinin tespit edildiğini, bu nedenlerle davacıların murisinin maluliyetine ve vefatına meslek hastalığının neden olduğunun tespitine verilmesini talep etmiştir.
 
@@ -83,6 +89,8 @@ Bu sebeplerle, bozma kararı verilmesi gerekirken, çoğunluğun direnme kararı
 
 ## Yargıtay HGK 2024/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038567600)
+
 Davacı vekili; 20.07.2003 tarihinde sevk ve idaresindeki araç ile yol kenarında bulunan müvekkiline çarparak yaralanmasına neden olduğunu, müvekkilinin bu kaza nedeniyle günlerce iş ve gücünden kaldığını, bakıma muhtaç hâle geldiğini ve tedavi gördüğünü, maddi ve manevi olarak zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi ve 5.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 14.11.2016 tarihli dilekçe ile 6.062,22 TL geçici iş göremezlik, 75.022,58 TL sürekli iş göremezlik tazminatı toplamı olmak üzere maddi tazminat taleplerini 81.084,80 TL olarak ıslah ettiklerini bildirmiş, 05.01.2017 tarihinde ıslah harcını ikmal etmiştir.
 
 …
@@ -99,9 +107,11 @@ gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2018/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421452300)
+
 Dava, rücuen tazminat istemine ilişkindir.
 
-Davacı SGK vekili, davalı işyeri işçilerinden sigortalı Mehmet Savaş’ın meslek hastalığına yakalandığını, meslek hastalığı nedeniyle sigortalıya yapılan ödemeler neticesinde toplam 57.984,46 TL Kurum zararı meydana geldiğini, sigortalının meslek hastalığına yakalanmasında iş sağlığı ve güvenliği kurallarının öngördüğü önlemleri almayan işverenin kusurlu ve sorumlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.798,44 TL Kurum zararının tahsiline karar verilmesini talep etmiştir.
+Davacı SGK vekili, davalı işyeri işçilerinden sigortalı ...’ın meslek hastalığına yakalandığını, meslek hastalığı nedeniyle sigortalıya yapılan ödemeler neticesinde toplam 57.984,46 TL Kurum zararı meydana geldiğini, sigortalının meslek hastalığına yakalanmasında iş sağlığı ve güvenliği kurallarının öngördüğü önlemleri almayan işverenin kusurlu ve sorumlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.798,44 TL Kurum zararının tahsiline karar verilmesini talep etmiştir.
 
 …
 
@@ -116,6 +126,8 @@ Kanunda bahsi geçen yönetmelik ise Çalışma Gücü ve Meslekte Kazanma Güc�
 Kaldı ki hastalığın meslek hastalığı olarak kabulü için sadece listede yer alması yeterli olmayıp aynı zamanda hastalığın işçinin hastalığa neden olan işte çalışmaya başlamasından itibaren belirli bir zaman geçmesinden sonra ortaya çıkması da gereklidir. Örneğin Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği’nin 20’inci maddesinin birinci fıkrasına göre “Pnömokonyozun meslek hastalığı sayılabilmesi için, sigortalının, havasında pnömokonyoz yapacak yoğunluk ve nitelikte toz bulunan yeraltı veya yerüstü işyerlerinde toplam olarak en az üç yıl çalışmış olması şarttır” (C. Tuncay/Ö. Ekmekçi s. 401).
 
 ## Yargıtay 4. HD 2026/6226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230086000)
 
 Davacı vekili dava dilekçesinde; davacının 17.12.2016 tarihinde babası ...'un sevk ve idaresindeki araçta yolcu olarak bulunduğu esnada davalı ... yönetimindeki araç ile çarpışması sonucu davacının ağır yaralandığını, savcılık kusur raporuna göre araç sürücüsü ...'un asli kusurlu, araç sürücüsü davalı ...'ın tali kusurlu bulunduğunu, davacının kaza sonucu önce ... Devlet Hastanesi, daha sonra ... Eğitim Araştırma Hastanesine sevk olunduğunu, burada yapılan ameliyat sonucu yatalak ve %100 malûl kaldığını, vesayet altına alındığını, kaza tarihinde davacının 28 yaşında evli ve çocuksuz olup ...
 
@@ -136,6 +148,8 @@ Davalı ... vekilinin tüm temyiz itirazlarının reddi ile usul ve kanuna uygun
 
 ## Yargıtay 4. HD 2026/5592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228299000)
+
 Davacı vekili dava dilekçesinde; 21.04.2023 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı motosikletin karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 15.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 506.370,11 TL’ye yükseltmiştir.
 
 …
@@ -153,6 +167,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2026/4419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227833800)
+
 Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle davacının yanlış böbreğinin ameliyat edilmesi nedeniyle kusurun bulunduğu sabit ise de, davacının doğru taraftaki böbreğe ilişkin olarak yapılan ikinci ameliyattan sonra meydana gelen ve komplikasyon olduğu belirlenen inmenin davalının yanlış böbreğe yönelik tıbbi girişimle illiyetinin olmadığının bilirkişi raporuyla belirlenmiş olmasına, davacının sağ böbrekteki taşın alınması amacıyla yapılacak ameliyata ilişkin olarak aydınlatılmış onamının alınmış olmasına, Adli Tıp Kurumunun kusura ilişkin olarak verdiği rapora davacı tarafça itiraz edilmemiş olmasına, davacının yanlış yapılan tıbbi girişim nedeniyle daimi iş göremezliğinin olmadığının tespit edilmiş olması nedeniyle iyileşme süresi için geçici iş göremezlik tazminatına hükmedilmiş olmasının yerinde bulunmasına, olay tarihi ve ameliyatın kapalı yapılması dikkate alındığında hükmedilen manevi tazminat tutarının uygun olduğunun anlaşılmasına göre davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 …
@@ -160,6 +176,8 @@ Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle davac�
 Davacı vekilinin temyiz itirazlarının reddiyle temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/4415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227825200)
 
 Davacılar vekili; davacılar ... ve ...'un kızı, diğer davacıların kardeşi olan ...'un ayrı yumurta ikizi olan kardeşine göre gelişme geriliği ve kafasında şekil bozukluğu oluşması nedeniyle davalı doktor ... tarafından muayene edilerek ameliyat edilmesine karar verildiğini, ameliyatın basit bir operasyon olduğunun belirtildiğini, ancak ameliyatın yaklaşık 15 saat sürerek ...'ın 40 gün yoğun bakımda kaldığını, bu sürede hastane yetkililere tarafından hiçbir bilgi verilmediğini, 10.04.2008 tarihinde taburcu edildiğini, müvekkillerinin, çocukta göz takibinin olmadığını ve duymadığını anladıklarını, bunun üzerine çocuğu tekrar doktora götürdüklerini, doktorun “bu konuda bilgimiz vardı ancak düzelme ümidiyle size bilgi vermedik” şeklinde müvekkillerine söylediğini, doktorun müvekkillerine bilgi vermemesi ve aydınlatma yükümlülüğünü yerine getirmemesi nedeniyle kusurlu olduğunu, davalıların özen yükümlülüğüne aykırı davrandığını ileri sürerek; davacı ... için fazlaya ilişkin hakları saklı kalmak şartıyla günde üç bakıcı olmak üzere 300.000,00 TL bakıcı masrafı, 200.000,00 TL manevi tazminat; baba ... için 150.000,00 TL, anne ... için 150.000,00 TL, diğer davacı kardeşler için ayrı ayrı
 5.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL manevi tazminat, %100 iş gücünü kaybeden ... için 150.000,00 TL maddi tazminatın olay tarihi olan 10/04/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; davacılar vekili 26.06.2013 tarihli dilekçesiyle, davacı ... için %100 iş gücü kaybına ilişkin 150.000,00 TL'lik maddi tazminatı 250.000,00 TL'ye; 300.000,00 TL'lik bakıcı masrafını 1.200.000,00 TL'ye; manevi tazminat talebini 200.000,00 TL'den 220.000,00 TL'ye; manevi tazminatı baba ... için 150.000,00 TL'den 170.000,00 TL'ye, anne ... için 150.000,00 TL'den 170.000,00 TL'ye, diğer davacı kardeşler için ayrı ayrı 5.000,00'er TL'den ayrı ayrı 20.000,00'er TL olmak üzere bütün davacılar için toplam 535.000,00 TL'den 680.000,00 TL olarak ıslah etmiştir.
@@ -179,6 +197,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 3. HD 2026/3707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231235900)
+
 Davalılar vekili; tıp bilimi ve mesleğin kurallarına uygun ve özenle hareket etmekle yükümlü olan hekimin hiçbir şekilde hastaya sağlığını garanti etmediğini, bu nedenle hekimin sorumlu tutulamayacağını, komplikasyon halinde hekime kusur izafe edilemeyeceğinden hekime ve dolayısıyla da hastaneye dava açılmasının mümkün olmadığını, müvekkili tarafından onam alınmasına gerek görülmediğini, davacının şikayetleri ile ilgili davalı hastaneye başvurduğunu ve tedaviye başlandığını, yapılan fiziki muayene o an için DVT'nin düşünülmediğini ve bu nedenle yazılı onam alınmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -194,6 +214,8 @@ Kaldı ki davacının, akciğerine pıhtı atması sonucunda kalbinin durduğu v
 1 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/3606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230540400)
 
 Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle hükme esas almaya yeterli nitelikteki Adli Tıp Kurumu 7. İhtisas Dairesinin, davacıya nörojenik mesane ve bilateral vezikoüreteral reflü tanılarının konulabilmesi için gerekli olan tetkiklerin yapılmadığı, bu nedenle ameliyat öncesi tanısal işlemlerde eksiklik olduğu, üreteroneosistostomi ameliyatının nörojenik mesane tanısı olan hastalar için fayda sağlamayacağının tıbben bilindiği, dolayısıyla sağ üreteroneosistostomi ve DJ stent takılması ameliyatının tıbbi gerekliliğinin olmadığı yönündeki mütealası karşısında hekimin özen borcuna aykırı davrandığının sabit olmasına, öte yandan yine Adli Tıp tarafından davacıya daha sonra başka sağlık kuruluşunda yapılan ameliyatın dava konusu ameliyatla illiyetinin bulunmayıp davacının mevcut hastalığına ilişkin olduğunun bildirilmesi, davacının daimi maluliyetinin olmaması ve olay tarihi dikkate alındığında hükmedilen manevi tazminat miktarının yerinde olduğunun anlaşılmasına göre, davacı vekili ile davalı ... vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 

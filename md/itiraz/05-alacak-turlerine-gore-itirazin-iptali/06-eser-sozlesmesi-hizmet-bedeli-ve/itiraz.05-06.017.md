@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018972800)
+
 Dava, fatura alacağın tahsili amacıyla başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Ankara BAM 27. HD 2024/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030925400)
+
 Davacı vekili özetle; taraflar arasında Konya Akşehir Altuntaş Depolanması ve Sulaması ile Isparta Eğirdir Gökçehöyük Şeyh Göleti ve Sulaması projesinde mühendislik yapı yerlerinin ve mühendislik jeolojisi ile doğal yapı gereçleri çalışmalarının yapılmasına ilişkin sözleşmelerin akdedildiğini, müvekkili şirketin sözleşme gereği üzerinde düşen edimleri eksiksiz yerine getirdiğini, davalı şirket ortağı tarafından işlerin tamamlandığına ve ödeme yapılacağına dair e-posta gönderildiğini, yapılan işlerin Devlet Su İşleri Genel Müdürlüğü tarafından da incelenip onaylandığını, müvekkilinin 05.09.2018 tarihli faturayı düzenlediğini, ancak davalı şirketin ödeme yapmadığını, alacağın tahsili için Ankara 20.
 
 …
@@ -42,6 +46,8 @@ Davacı vekili özetle; taraflar arasında Konya Akşehir Altuntaş Depolanması
 Sözleşme feshedilmiş olmakla, sözleşmedeki işin yapılmasına ilişkin aşamalara dayalı ödeme oranları dikkate alınmaksızın yapıldığı ispatlanan ve kabul edilen iş bedelinden, ispatlanan ödeme miktarı mahsup edilmek suretiyle davacı taşeronun bakiye hakediş alacağı belirlenerek sonucuna göre hüküm kurulması, buna göre dosya kapsamı itibariyle davacının talep edebileceği toplam iş bedeli 236.080 TL'den ödeme miktarı 183.449,15 TL'nin mahsubu ile davanın itirazın iptali talepli olduğu gözetilerek takip talebinde yazılı alacak miktarı üzerinden davanın kabulüne, yasal şartları oluşmadığından icra inkar tazminatı talebinin reddine karar vermek gerekirken hatalı değerlendirmeyle yazılı şekilde hüküm tesisi dosya kapsamına, usul ve yasaya uygun bulunmadığından davacı vekilinin istinaf başvurusunun kabulüne, mahkeme kararının HMK 353/1.b.2 madde gereğince kaldırılmasına ve davanın kabulüne dair yeniden hüküm tesisine karar verilmiştir.
 
 ## İstanbul BAM 53. HD 2024/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014603000)
 
 Dönme halinde sona erme geriye etkili sonuç doğuracağından taraflar sebepsiz zenginleşme hükümlerine göre aldıklarını karşı tarafa iade etmekle yükümlüdür.Bu açıklamalar doğrultusunda dosya kapsamı değerlendirildiğinde, taraflar arasındaki eser sözleşmesi henüz ifa ile sonuçlanmadan davacı iş sahibi tarafından sözleşmeden dönülerek, davaya konu icra takibinde davalı yükleniciye ödendiği ihtilafsız olan toplam 44.000,00 TL'lik iş bedeli ödemesinin iade edilmeyen bakiye 16.000,00 TL'lik kısmının iadesi talep edildiğine, davalı yüklenici tarafından karşılıklı fesih iddiasına karşı çıkılmakla birlikte toplam 39.0000,00 TL'lik bedel iade edildiğine ve kalan 16.000,00 TL'nin kapora olduğu iddia edilerek iade edilmediği ileri sürüldüğüne göre, mahkemece TBK'nın 125/3 maddesindeki, ''sözleşmeden dönme hâlinde taraflar, karşılıklı olarak ifa yükümlülüğünden kurtulurlar ve daha önce ifa ettikleri edimleri geri isteyebilirler.'' hükmü ve davalı tarafça cevap ve savunmalarında ifaya hazırlık kapsamında yapılan imalat, davacının temerrütü nedeniyle uğradığını iddia ettiği maddi zarar veya başkaca bir sebep bakımından açık bir şekilde mahsup itirazında bulunulmamış olması göz önünde
 bulundurulmak suretiyle, davacının davasının kabulü ile davaya konu takibe yapılan itirazın asıl alacak miktarı üzerinden iptaline karar karar verilmesi gerektiği halde, Mahkemece yukarıda özetlenen hatalı gerekçeyle davanın reddine karar verilmiş olması usul ve yasaya aykırı bulunmaktadır.Açıklanan nedenlerle, davacı vekilinin istinaf talebinin kabulü ile, yerel mahkeme kararının HMK'nın 353/1-b-2. bendi gereğince kaldırılarak, davanın kabulü ile davalı tarafça davaya konu takibe yapılan itirazın asıl alacak miktarı üzerinden iptaline ve alacak miktarı likit olduğundan davalı aleyhine %20 oranında icra inkar tazminatı hükmedilmesine dair yeniden esas hakkında karar verilmesi gerekmiş, dava dilekçesinde sadece asıl alacak miktarı dava değeri olarak gösterilip bu meblağ bakımından itirazın iptali talebinde bulunulduğundan takipte talep edilen işlemiş faize yapılan itiraz yönünden bir değerlendirme yapılmamış, dava dilekçesinde asıl alacağa takipten itibaren avans faizi işletilmesi talep edilmiş ise de takip talebinde yasal faiz işletilmesi talep edildiğinden bu talebi dikkate alınmış, verilen bu yeni karara göre reddedilen bir miktar bulunmadığından davalı vekilinin istinaf talebi
@@ -65,6 +71,8 @@ Ticari nitelikteki satış sözleşmelerinde, satış bedelinin tahsili için ba
 
 ## Ankara BAM 27. HD 2024/263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014487500)
+
 Dava, eser sözleşmesinden kaynaklanan itirazın iptali, birleşen dava alacak istemine ilişkin olup, mahkemece verilen karara karşı, taraf vekillerince istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -78,6 +86,8 @@ sözleşmeye uygun olarak ifa etmediği, bu nedenle iş sahibinin sözleşmeden 
 
 ## İstanbul BAM 15. HD 2024/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009560700)
+
 Noterliği'nin ihtarnamesi ile gönderildiği Her ne kadar eser sözleşmelerinde tanık dahil her türlü delille ayıp ihbarı ispat edilebilir ise de, davalı tarafça, açık ayıp olduğu sabit olan olayda ayıp ihbarının süresi içerisinde yapıldığı ispat edilememiş olup, reklamasyon faturasının düzenlendiği 04/05/2018 tarihinden, davacıya gönderilen 27/11/2019 tarihili ihtar arasında 1.5 yıldan fazla bir süre geçtiği yine davalı tarafça, davacı ile zararın paylaşımına ilişkin anlaşma yapıldığı ve davacının ayıbı kabul ederek zarara katlanmayı kabul ettiği beyan edilmiş ise de, bu iddiasını ispata ilişkin herhangi bir delilde ibraz edilemediği, davalının ispatlanamayan ayıp iddialarına itibar edilmediğinden ve takibe konu faturadaki hizmetin verildiği hususunda uyuşmazlık bulunmadığından ödemeye ilişkin herhangi bir savunma yapılmadığından davacının asıl alacak yönünden açmış olduğu, icra takibi faturadan kaynaklanan alacağın tahsiline yönelik olduğu,bu durumda açılan itirazın iptali davasında hüküm altına alınan alacak bilinebilir, bir başka deyişle likit olduğundan hükmedilen miktarın % 20'si oranında İİK.nun 67. maddesi uyarınca davacı yararına tazminata hükmedilmesine karar verilerek
 davanın kabulü ile 28.855,00 TL asıl alacak yönünden davalının Bakırköy ...İcra Müdürlüğü'nün ... esas sayılı takibe vaki itirazın iptaline, takibin asıl alacak yönünden devamına, asıl alacağa takip tarihinden itibaren 3095 Sayılı kanunun 2/2. Maddesi gereğince Merkez Bankasının kısa vadeli krediler için ön gördüğü değişen oranlarda avans faiz oranını geçmemek üzere talep doğrultusunda yasal faiz oranının uygulanmasına, asıl alacağın %20'si üzerinden hesap edilen 5.771,00 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -86,6 +96,8 @@ davanın kabulü ile 28.855,00 TL asıl alacak yönünden davalının Bakırköy
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 7. Asliye Ticaret Mahkemesi'nin 23/10/2020 tarih, 2020/36 Esas, 2020/734 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2024/250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003683100)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, ihlalli geçiş bedelinin tahsili için yapılan takibe itirazın iptaline ilişkindir. Dosya kapsamından davacı şirketin 9.960,65 TL geçiş ücreti ile geçiş ücretinin 10 katı 99.606,50 TL ceza tutarı olmak üzere toplam 109.567,15 TL alacağın tahsili için davalı aleyhinde İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibi başlattığı, davalının takibe süresinde itirazı üzerine eldeki itirazın iptali davasının açıldığı, yargılama sırasında 6001 Sayılı Yasa'nın 30/5 maddesinde düzenlenen, geçiş bedelinin 10 katı tutarındaki cezanın 4 katı olarak değiştirildiği anlaşılmaktadır. Mahkemece, 9.960,65 TL geçiş ücreti ve 4 katı ceza tutarı 39.842,60 TL olmak üzere toplam 49.803,25 TL alacak yönünden takibin devamına karar verilmiş, taraflar hükmü istinaf etmiştir. 1-Davalı vekilinin istinaf başvurusu yönünden yapılan incelemede; Davalı vekili, geçiş ücretlerinden araç kiralayanların sorumlu olduğunu, yeterli bakiye bulunmasına rağmen geçiş ücretinin tahsil edilmediğini, kendilerine bildirim yapılmadan ceza uygulandığını, ayrıca icra inkar tazminatı istenemeyeceğini belirterek hükmü istinaf etmiştir.
 Davanın dayanağını oluşturan 6001 sayılı Karayolları Genel Müdürlüğünün Hizmetleri Hakkında Kanun’un 30/5. maddesinde “...(5) 4046, 3465 ve 3996 sayılı kanunlar çerçevesinde işletme hakkı verilen veya devredilen otoyollar veya erişme kontrolünün uygulandığı karayollarından geçiş ücretlerini ödemeden geçiş yapan araç sahiplerinden, işletici şirket tarafından geçiş ücreti ödemeden giriş çıkış yaptığı mesafeye ait geçiş ücreti ile birlikte, bu ücretin on katı tutarında ceza genel hükümlere göre tahsil edilir. ...” hükmü düzenlenmişken 25/05/2018 tarih ve 30431 sayılı Resmi Gazete'de yayımlanan 16/5/2018 tarih ve 7144 sayılı Kanunun 18. maddesi ile birinci ve beşinci fıkralarında yer alan “on” ibareleri “dört” şeklinde değiştirilmiştir. Aynı Kanunun 19. maddesi ile 6001 sayılı Kanuna geçici 3. madde ilave edilmiştir.
@@ -97,6 +109,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Taraf vekillerinin istinaf başvurus
 …
 
 ## İstanbul BAM 17. HD 2024/158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994867000)
 
 Davacı vekili dava dilekçesi ile; müvekkili şirket tarafından işletilen köprü ve otoyoldan, davalı şirkete ait araçların ihlalli geçişleri nedeniyle, geçiş ücretleri ve 10 katı oranında ceza tutarının tahsili için davalı aleyhine Bakırköy ... İcra Müdürlüğünün ...
 
@@ -119,10 +133,14 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 15. HD 2024/141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987460000)
+
 6100 sayılı HMK'nın 2. maddesi uyarınca dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir. Öte yandan, 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesinde, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın bu maddede sayılan dava ve işlerin asliye ticaret mahkemelerince incelenerek karara bağlanacağı hükme bağlanmıştır.Davanın eser sözleşmesinden kaynaklanan itirazın iptali istemine ilişkin olduğu, davalı şirket tacir ise de dosya kapsamına alınan yazışmalardan davacının tacir olmayıp esnaf olduğu, davanın TTK'nın 4. maddesinde sayılan dava ve işlerden olmadığı anlaşılmaktadır.
 Eser sözleşmelerinden kaynaklanan dava ve işlere asliye ticaret mahkemesi tarafından bakılacağına dair özel bir düzenleme de bulunmamaktadır.Bu nedenle, davayı görüp sonuçlandırma görevi asliye hukuk mahkemesine ait olduğundan mahkemece davanın usul yönünden reddi ile dosyanın asliye hukuk mahkemesine gönderilmesine karar verilmesi usul ve yasaya uygun bulunmuştur.
 
 ## İstanbul BAM 15. HD 2024/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991735500)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava; taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup; mahkemece davanın zamanaşımını nedeniyle reddine dair verilen karara karşı davacı vekilince istinaf talebinde bulunulmuştur.Davacı vekili, İstanbul Anadolu ... icra Müdürlüğü'nün ... Esas sayılı (Eski ... Esas sayılı) dosyasından taraflarınca başlatılmış olan ilamsız icra takibine aynı davalı/borçlu şirket tarafından yasal süresi içerisinde yapılan itiraz üzerine İstanbul Anadolu Asliye Ticaret Mahkemesi'nin 2014/452 Esas sayılı itirazın iptali davasında 25/05/2017 tarih ve 2017/565 Karar sayılı karar ile davalarının kısmen kabulüne karar verildiğini, bu kararın istinaf incelemesi sonucu Dairemizin 28/02/2019 tarih, 2017/1275 Esas ve 2019/259 Karar sayılı kararı ile kaldırılarak yeniden hüküm tesis tesis edildiğini, Dairemiz kararının davalı şirket tarafından temyiz edildiğini, Yargıtay (Kapatılan) 15.
 Hukuk Dairesi'nin 27/11/2019 tarih ve 2019/1845 Esas, 2019/4871 Karar sayılı kararı ile Dairemiz kararının onanarak kesinleştiğini, kararda, asıl alacak üzerinden ve takip tarihinden itibaren "3095 Sayılı Yasanın 4/a Maddesi uyarınca devlet bankalarının USD cinsi döviz ile açılmış 1 yıl vadeli mevduat hesabına ödenen en yüksek faiz oranının uygulanmasına karar verildiğini, akabinde 2,5 oranındaki "nakdi teminat kesintisi" bakiye alacağı için aynı davalı/borçlu şirket aleyhine taraflarınca yeniden yasal takip başlatıldığını, kesinleşen Dairemiz kararında "...davacı taşeronca yapılan imalat bedelinin; 361.934,54 Dolar, ödemelerin is; 271.641,66 Dolar, buna göre bakiye alacağın 90.292,88 Dolar olduğu, gümrük vergisi ile ilgili olarak her ne kadar sözleşme kapsamında fatura edilmiş tutar üzerinden denilmiş ise de %7 gümrük vergisi kesintisi hakediş bedeli üzerinden hesaplandığında 25.335,41 Dolar gümrük vergisi kesintisi yapıldığında davacı tarafın bakiye alacağının 64.957,47 Dolar olduğu, taraflar arasında düzenlenen sözleşmenin 3.Maddesinde sözleşmenin konusunun davalı ...
@@ -133,12 +151,16 @@ ilk takipten sonraki bir tarihte yapılmış olması nedeniyle, kesin teminatın
 
 ## Ankara BAM 27. HD 2024/41 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987230700)
+
 Davalı vekili özetle; davacıya 52.000 TL ödeme yapıldığını, kalan iş bedelinin malzeme tedarikçisine ödendiğini, kontrol sonucu dış cephede saç yüzeyinde dalgalanma ve ondülasyon tespit edildiğini, ayıpların tutanak altına alındığını, davacının montaj tamamlandıktan sonra gerdirme işlemi uyguladığını, ancak dalgalanmanın giderilemediğini, durumun tutanak altına alındığını, davacının ikinci bildirime rağmen onarım yapmadığını, bozulan totemin fotoğraflanarak söküldüğünü, eserin dalgalanma ve ondülasyon nedeniyle teknik ve görsel açıdan kullanılmasının mümkün olmadığını, müvekkilinin zarara uğradığını, kule üzerindeki çinko kenet kaplamayı söktürmek zorunda kaldığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 İlk Derece Mahkemesince; "Dava İtirazın iptali ve icra inkar tazminatı davasıdır. Davacı taraflar arasında eser sözleşmesi olduğunu, sözleşmeden kaynaklı olarak bakiye ödenmeyen fatura alacağının olduğunu olduğunu iddia etmektedir. Davalı taraf aralarındaki eser sözleşmesini inkar etmemekle birlikte eserin ayıplı olarak teslim edildiğini iddia etmektedir. Davalı tarafın ticari defterleri bilirkişi tarafından incelenmekle davalının ticari defterlerinde icra takibine konu olan faturanın kayıtlı olduğu ve davalının ticari defterlerine göre icra takip tarihi itibari ile davacının davalıdan 16.950,83 TL alacaklı olduğu anlaşılmıştır.
 Davacı faturaya konu eserin ayıplı olarak teslim edildiğini iddia etmekte ise de; buna ilişkin bir ayıp tespitinin olmadığı, yalnızca yapılan kulenin cephe çinko kenet kaplama imalatındaki kusurlar nedeni ile yönetim tarafından sökülmesine karar verildiğine ilişkin tutanak ve fotoğraflar sunulduğu, ayıplı eserin sökülerek kaldırıldığı, ve öncesinde mahkemece ayıba ilişkin herhangi bir tespit yaptırılmadığı, yine dosya da davacıya ayıba ilişkin yapılan herhangi bir ayıp ihbarına da rastlanılmadığı, 6098 sayılı yasanın 477 maddesi gereği davalının eseri bu hali ile kabul etmiş sayılacağından, davalının yapılan icra takibine itirazı haksız bulunmakla itirazın iptaline karar" vermek gerektiği gerekçesiyle "1-Davanın KABULÜNE, Ankara 26. İcra Müdürlüğünün 2019/3036 esas sayılı icra dosyasına davalı tarafından yapılan itirazın iptali ile takibin kaldığı yerden aynen devamına, 2- 3.390,16 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar vermiştir.
 
 ## İstanbul BAM 45. HD 2024/18 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989252000)
 
 Dava, hizmet ilişkisinden kaynaklanan faturaya dayalı başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
@@ -150,6 +172,8 @@ TTK'nın 23/2. maddesi uyarınca tebliğe rağmen faturayı süresinde itiraz ve
 Bu durumda Vergi Dairesine bildirdiği takip tutarı ile aynı miktarlı hizmete dair hizmet bedelini ödediğini yahut beyan ettiği bildirimin davaya konu fatura dışında başka bir ticari ilişkiden kaynaklandığı ispat etmesi gerekmekte olup aksi davalı tarafça ispatlanamadığından söz konusu fatura yönünden yapılan itirazın iptaline karar verilmesinde bir isabetsizlik görülmemiştir.
 
 ## İzmir BAM 14. HD 2023/1863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978889300)
 
 Davacı vekili tarafından verilen verilen dava dilekçesi ile özetle; Davalı tarafından İzmir 14. İcra Müdürlüğü’ nün 2021/13026 E. sayılı dosyası kapsamında tebliğ edilen ödeme emrine karşı süresi içerisinde yapılan itiraz üzerine İcra Müdürlüğü tarafından takibin durdurulmasına karar verildiğini, davalı tarafından yapılan İcra Müdürlüğü’ne itirazın haksız ve kötü niyetli olduğunu, davacı şirket müdürü "... Mah. ...
 
@@ -171,6 +195,8 @@ yapılması gerektiğinden ilk derece mahkemesi tarafından verilen kararda usul
 İzmir 3. Asliye Ticaret Mahkemesi'nin 29.09.2022 tarih ve 2022/186 Esas, 2022/707 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacı vekilinin bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962970600)
 
 …
 

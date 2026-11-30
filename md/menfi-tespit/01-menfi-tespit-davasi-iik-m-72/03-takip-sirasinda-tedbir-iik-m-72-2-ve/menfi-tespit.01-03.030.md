@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2022/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819595700)
+
 Dava, menfi tespit istemine ilişkin olup, istinafa konu uyuşmazlık ise mahkemenin 21/04/2022 tarihli itirazın reddi kararına ilişkindir.
 
 …
@@ -37,6 +39,8 @@ davalının tedbir kararının kaldırılması yönündeki itirazının yerinde 
 
 ## İstanbul BAM 43. HD 2022/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826855900)
+
 İİK 72. maddesi gereğince ihtiyati talep eden geçici hukuki koruma kararlarının genel olarak düzenlendiği HMK hükümleri uyarınca ihtiyati tedbir kararı verilebilmesinin koşulları kapsamında haklığının yaklaşık olarak ispat etmek zorundadır. Davalı ... tarafından Bakırköy 3 ATM'nin 27/06/2022 tarihli 2022/176 Esas, 2022/175 Karar sayılı ihtiyati haciz kararı ile 23/06/2022 keşide tarihli 27.750 USD bedelli çeke istinaden , Bakırköy ... İcra Dairesi'nin ... Esas sayılı icra dosyası ile kambiyo senetlerine özgü haciz yolu ile davacılar ...Ltd,Şti ve ...Ltd,Şti ile dava dışı çirantalar ... İnşaat , ... hakkında takip başlattığı anlaşılmaktadır. Dosyada mevcut çek fototkopisinden; Takip dayanağı 27.750,00 USD bedelli 23/06/2022 keşide tarihli ,keşide yeri İstanbul olan çekin keşidecisinin davacı ... Ltd,Şti, lehtarının ve ilk cirantası davacı ...Ltd,Şti olduğu, çekin sırası ile ... İnşaat, ... ve ... tarafından cirolandığı, çekin 23/06/2022 tarihinde ibraz edildiği, çek üzerinde Bakırköy 4 ATM'nin 17/06/2022 tarihli ihtiyati tedbir kararı bulunduğu görülmektedir. Somut olayda davacılar takibe konu çekin keşidecisi ve lehdarı olup, çekin lehdardan sonraki ciranta ...
 İnşaata malzeme satışına avans olarak verilen bedelsiz çek olduğunu, şirketten sonraki ciranta dava dışı ...'nın da bu şirketin yetkilisi olduğunu ve çeki kaybettiğini belirtmesine rağmen muvazaalı olarak çeki davalıya devrettiğini ve davalının da kötüniyetli olduğunu belirterek bedelsiz çek nedeniyle borçlu olmadığının tespitini talep etmektedir. Çek bir ödeme aracı olup, kural olarak muaccel bir borcun tasfiyesi amacıyla verilir. Soyut borç ikrarı içeren çekin bedelsiz olduğu veya hamilin elinden rızası dışında çıktığı ve hamilin iktisabında ağır kusurlu veya kötü niyetli olduğu dosyanın mevcut durumu itibariyle yaklaşık ispat düzeyinde kanıtlanamdığından ihtiyati tedbir talebininn reddi yerine kabulüne karar verilmesi doğru bulunmamıştır.
 
@@ -45,6 +49,8 @@ davalının tedbir kararının kaldırılması yönündeki itirazının yerinde 
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun KABULÜ İLE; Bakırköy 1. Asliye Ticaret Mahkemesi'nin 2022/624 Esas sayılı dosyasında 04/08/2022 tarihinde verilen ihtiyati tedbire itirazın reddine ilişkin ara kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784336700)
 
 Davacı/İhtiyati tedbir talep eden vekili talep ve dava dilekçesinde özetle; davalı tarafından İzmir 5.
 
@@ -67,6 +73,8 @@ Davacı/ihtiyati tedbir talep eden vekilinin İzmir 1. Asliye Ticaret Mahkemesi'
 
 ## İstanbul BAM 44. HD 2022/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786059200)
+
 Kötü niyetten maksat, senedin önceki hamilin elinden rızası hilafına çıktığını bilmek veya bilebilecek durumda bulunmaktır. Ağır kusur ise, - örneğin, hamilin hüviyetinin sorulmaması gibi- senedin iktisabında olağan özenin gösterilmemesini ifade eder. Yine, TTK.nun 686/2. maddesindeki “poliçe hamilin elinden herhangi bir surette çıkmış bulunursa...” ibaresi, poliçenin önceki hamilin elinden rızası hilafına çıkmış olmasını, yani çalınmasını, tehdit ya da hile ile alınmasını, kaybedilmesini veya rıza ile fakat devri sakatlayan hukuki olgularla elden çıkmasını ifade etmektedir. Ancak senedi çalan veya hile ile hamilinden alan ya da bulan kişinin sahte ciro ile devretmesi halinde, bunu bilmeyen ve bilebilecek durumda da olmayan; eş söyleyişle, kötüniyetli ve ağır kusurlu bulunmayan (yeni) hamil korunur. (Poroy-Tekinalp, Kıymetli Evrak Hukuku Esasları, Genişletilmiş 15. baskı, s. 154 vd.).. Bu tür davalarda, çekin önceki hamilin elinden rızası hilafına çıkarak yeni hamil tarafından kötü niyet veya ağır kusur ile iktisap edildiği iddiasını ispat külfeti davacıya ait olup anılan olgular tanık dâhil her türlü delile kanıtlanabilir.
 Çekin, keşidecinin elinden rızası hilafına çıktığı iddiası, tanık dahil her türlü delille kanıtlanabilir. TBK.'nun 74. maddesi gereğince hukuk hakimi, ceza mahkemesinin beraat kararı ile bağlı değil ise de, mahkumiyet kararı ve tespit edilen maddi olgularla bağlıdır. Somut olayda, ilk derece mahkemenin gerekçesinde sözü edilen soruşturma dosyasında dava dışı ... hakkında takipsizlik kararı verildiği, davalının soruşturma dosyasında şüpheli olarak yer almadığı ve dava dışı ... ile davacılar arasında ticari ilişki bulunduğu belirtilmiş olup sonucuna ilişkin olarak dosyada takipsizlik kararı bulunmaktadır. Dosya kapsamındaki soruşturma evrakında çekin çalınma suretiyle ele geçirildiğinin sübut bulmadığı görülmüştür. TTK'nın 686. maddesi uyarınca davalının kötüniyetli hamil olduğuna ilişkin delil olarak dayanılan soruşturma dosyasının takipsizlik sebebiyle sonuçlanması dikkate alınarak davalının kötü niyetli olduğu kabul edilemeyecektir.
 
@@ -78,6 +86,8 @@ Ancak davanın açıldığı sırada başlatılmış bir icra takibi bulunmadı�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesi'nin 27/11/2018 tarih ve 2015/257 E., 2018/877 K. sayılı kararına karşı davacılar vekili ve davalı vekili tarafından yapılan istinaf taleplerinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779039600)
 
 İlk derece mahkemesince yapılan yargılama, toplanan deliller, bilirkişi raporu ile tüm dosya kapsamı birlikte değerlendirildiğinde;
 "...ihtiyati haciz talebine konu belgenin kambiyo senedi niteliğindeki çek olması, rehinle teminat altına alınmaması ve talep tarihinde alacağın muaccel olduğu, her ne kadar çekin lehtarı tarafından Erciş 3.Asliye Hukuk Mahkemesinde açılan menfi tespit davasında ödeme yasağı kararı verilmiş ise de bu kararın ihtiyati haciz kararı verilmesine engel olmadığı, itiraz edenlerin çekteki imzalara yönelik bir inkarlarının bulunmadığı, çekin yasal lehtarı olduğunu iddia eden ihtiyati haciz talep edenin sunduğu dilekçedeki iddiaları, itiraz edenlerin talebe konu çekin ihtiyati haciz talep edenin eline haksız olarak geçtiğine dair hiçbir delil, bilgi ve belgeyi dosyaya sunmadıkları, itiraz edenlerin itiraz dilekçelerinde dile getirdikleri ihtiyati haciz talep edenle ticari ilişkilerinin bulunmadığı, çekin ihtiyati haciz talep edene keşide ve ciro edilip teslim edilmediği iddialarının yargılama konusu olup bu aşamada bu konuda hiçbir delil sunulmaması..." gerekçesiyle dikkate alınmasının mümkün bulunmadığı birlikte gözetildiğinde itiraz edenlerin haklı, usul ve yasaya uygun bulunmamakla itirazın reddine karar verilmiştir.
@@ -92,6 +102,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 44. HD 2022/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783564100)
+
 İcra mahkemesi, tazminat hakkındaki davayı genel hükümlere göre halleder.Üçüncü şahıs, kusuru olmaksızın bir mani sebebiyle müddeti içinde haciz ihbarnamesine itiraz etmediği takdirde 65 inci madde hükmü uygulanır. (Değişik son cümle: 17/7/2003-4949/22 md.) Her hâlde üçüncü şahıs, borçlu ile kötü niyetli alacaklıya karşı dava açarak ödemek zorunda kaldığı paranın veya teslim ettiği malın iadesini isteyebilir.Malın teslimi mümkün olmazsa, alacaklı icra mahkemesine müracaatla değerini üçüncü şahsa ödetmek hakkını haizdir." hükmü düzenlenmiştir. Davacı taraf davanın, 2004 Sayılı İİK'nın 72.maddesi gereğince açılan davalı alacaklıya karşı borçlu olunmadığının tespiti davası olduğu iddiasındadır. Davacı vekili her ne kadar taleplerinin İİK 72. maddesindeki menfi tespit davası olduğunu beyan etmiş ise de bir davada maddi vakaları anlatmak taraflara, hukuki tasnifi yapmak mahkeme hakimine aittir. Davanın İİK 72/1. maddesindeki menfi tespit yada 72/7. maddesindeki istirdat davası olabilmesi için davacının borçlu olması ve bu borçtan dolayı aleyhine icra takibi başlatılma ihtimalinin bulunması veya başlatılmış icra takibinin olması zorunludur.
 Davaya konu icra dosyasında, davacı 3. kişi konumunda olduğundan, İİK 72. maddesindeki menfi tespit ve istirdat davasının unsurları mevcut değildir.Bununla birlikte, 1.ve 2.haciz ihbarnamelerine 7 gün içinde itiraz etmeyen davacının yasal kural gereği borç zimmetinde sayılır ve 3.haciz ihbarnamesinin tebliğinden itibaren 15 gün içerisinde menfi tespit davası açarak, dava açtığına dair belgeyi bildirimin yapıldığı tarihten itibaren 20 gün içerisinde ilgili icra dairesine teslim ettiği takdirde hakkında yürütülen cebri icra işlemleri menfi tespit davası sonunda verilen kararın kesinleşmesine kadar durur. Mahkemece ihtiyati tedbir yoluyla icra işlemlerinin durdurulmasına karar verilmesinde hukuki yarar yoktur.
 
@@ -100,6 +112,8 @@ Davaya konu icra dosyasında, davacı 3. kişi konumunda olduğundan, İİK 72. 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun Tekirdağ Asliye Ticaret Mahkemesi'nin 01/03/2022 tarih ve 2022/215 E. sayılı ara kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774248900)
 
 Dava ve takiplere konu senedin 26/03/2018 tanzim, 31/10/2018 vade tarihli, keşidecesi davacı ..., lehtarı ... olan 15.000.000,00 TL bedelli bono vasfında olduğu, lehtarın beyaz ciro ile bonoyu ciroladığı, Davacı aleyhine İstanbul ... İcra Dairesi'nin ... takip dosyasında 24/04/2021, İstanbul ... İcra Dairesi'nin ... takip dosyasında 22/03/2021 tarihinde ... tarafından, İstanbul ... İcra Dairesi'nin ... takip dosyasında 30/11/2020 tarihinde, 1.000.000,00'ar TL için, İstanbul ... İcra Dairesi'nin ... takip dosyasında 18/01/2021 tarihinde 5.000.000,00 TL için ... tarafından davalı hakkında kambiyo senetlerine mahsus yolla takip başlatıldığı, davacının 15/03/2022 tarihinde , ... ve ... aleyhine mevcut davayı açtığı tespit edilmiştir. 2004 Sayılı İİK'nın 72. maddesinin 1. ve 2. fıkrası ile 3. fıkrasının ilk cümlesi; "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir. İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir.
 İcra takibinden sonra açılan menfi tespit davasında, ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebilir." HMK 209. maddesi; "Adi bir senetteki yazı veya imza inkar edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz" şeklinde düzenlenmiştir. HMK tüm davalara ilişkin tedbir usulünü düzenleyen genel bir yasa olup, İİK ise, takip hukukundan doğan ihtilaflara ilişkin özel bir yasadır. Hukukun genel kuralı uyarınca, ihtilafa ilişkin özel yasa mevcut ise genel nitelikteki HMK'nın tedbire ilişkin hükümleri uygulanmaz. Tedbir isteyen taraf, İstanbul ... İcra Dairesi'nin ..., İstanbul ... İcra Dairesi'nin ..., İstanbul ... İcra Dairesi'nin ..., İstanbul ...
@@ -110,6 +124,8 @@ Dava, icra katibinden sonra açılan menfi tespit davası olduğundan, İİK 72/
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 14. Asliye Ticaret Mahkemesi'nin tarih ve 2022/171 E. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782177900)
 
 Mahkemece davalının ihtiyati tedbir kararının kaldırılması talebinin değerlendirilmesi için HMK'nun 394/4 maddesi gereğince duruşma açılmasına karar verilmiş, taraf ve vekillerin beyanı alınmıştır.
 
@@ -124,6 +140,8 @@ DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 Maddenin düzenleniş biçimi nazara alındığında, düzenlemeyle borçluya alacaklının gecikmeden doğan zararlarını karşılamak üzere teminat yatırarak, icra veznesindeki paranın alacaklıya ödememesini isteme hakkı tanınmıştır. Söz konusu düzenlemeye göre, ihtiyati tedbir kararı verilmesi için yaklaşık ispat veya HMK'nun 389.maddesindeki şartlarının araştırılmasına gerek bulunmamaktadır. Dolayısıyla bu durumda mahkemenin tedbir hususunda takdir hakkı bulunmamakta, sadece teminat tutarını belirlemede takdir hakkı bulunmaktadır. Bu nedenle, mahkemece, HMK.'nun 389. maddesinde belirtilen yaklaşık ispat koşulunun gerçekleşmediği gerekçesiyle talebin reddine karar verilmiş ise de, davanın icra takibinden sonra açılan menfi tespit davası olduğu gözetilip, İİK'nun 72/3 maddesi gereğince, davacının ihtiyati tedbir talebinin teminat karşılığından kabulüne karar verilmesi gerekirken, reddine karar verilmiş olması usul ve yasaya aykırıdır.
 
 ## İstanbul BAM 43. HD 2022/874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783937100)
 
 İLK DERECE MAHKEMESİ KARARI: İhtiyati tedbir talep eden vekili tarafından, kefalet ve ipoteğin geçerli olmadığından bahisle, ihtiyati tedbir kararı verilmesi talep edilmiş, Mahkemece talep kabul edilerek İstanbul ... İcra Müdürlüğü ...
 
@@ -140,6 +158,8 @@ Bu sebeple alacaklı banka ile imzalanan kredi sözleşmesine verilen kefalet ve
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun KABULÜ İLE; İstanbul 19. Asliye Ticaret Mahkemesi'nin 2021/552 Esas sayılı dosyasında 15/02/2022 tarihinde verilen ihtiyati tedbire vaki itirazın reddine ilişkin ara kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776701600)
 
 Ltd. Şti. tarafından Gaziantep 3. Asliye Ticaret Mahkemesi'nin 2021/493 Esas sayılı dosyasında çek zayi davası açıldığını ve mahkemece tedbir kararı verildiği için çekin haklı olarak ödenmediğini, 28.02.2022 tarihinde bankaya ibraz edildiğinde bu yönde şerh konulduğunu, buna rağmen davalılardan ...
 AŞ.'nin kötüniyetli şekilde müvekkili hakkında önce ihtiyati haciz kararı aldığını, akabinde de icra takibi başlatıldığını ve hesaplarına bloke konulduğunu, müvekkili başlatılan icra takibi neticesinde mağdur olduğundan ve telafisi mümkün olmayan zararlar ile karşı karşıya kaldığından, açılan menfi tespit davasında öncelikle takibin teminatsız durdurulması, eğer bu mümkün değil ise mahkemece takdir edilecek teminat karşılığında durdurulmasının talep edildiğini, talepleri ve kanun hükmü dar ve eksik yorumlanarak tedbir talebinin reddine dair kararın kanuna, güncel Yargıtay İçtihatlarına da aykırı olduğunu, (Yargıtay Hukuk Genel Kurulu 16.09.2021 Tarih ve 2017/1644 Esas, 2021/1017 Karar sayılı kararı) arz ettiği ve resen dikkate alınacak diğer nedenlerle hukuka aykırı yerel mahkeme kararının kaldırılmasına ve teminat karşılığında ihtiyati tedbir talebinin kabulüne karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Karar aleyhine davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.

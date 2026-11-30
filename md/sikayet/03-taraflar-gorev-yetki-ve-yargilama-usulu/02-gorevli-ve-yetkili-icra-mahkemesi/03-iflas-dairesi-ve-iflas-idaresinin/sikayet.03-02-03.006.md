@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/5939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120292900)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre; 19.03.2010 tarihli sıra cetvelinin davacıya 05.11.2010 tarihinde tebliğ edildiği, İİK'nın 235. maddesi uyarınca sıra cetveline 7 gün içinde itiraz edilebileceği gerekçesiyle, süresi geçirildikten sonra yapılan şikayetin reddine karar verilmiştir.
 
 …
@@ -35,11 +37,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itir
 
 ## Yargıtay 23. HD 2014/4896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118585400)
+
 Adi tasfiye uygulanması halinde İİK'nın 226-229. madde hükümleri uyarınca iflas masasını temsil yetkisi iflas idare memurlarına; İİK'nın 218. madde hükmü uyarınca basit tasfiye usulü uygulanması halinde ise, bu yetki iflas dairesine aittir.
 İlgili iflas müdürlüğüne müzekkere yazılarak son durum itibariyle müflisin iflas tasfiye şeklinin ve buna göre masayı temsile yetkili olan ilgililerin ve temsil yetkilerinin kapsamının, İİK'nın 223. maddesi uyarınca iflas idare memurları seçilmiş ve adi tasfiyeye geçilmiş ise, iflas idare memurlarının isim ve adresleri ile münferiden ya da müştereken temsile yetkili olup olmadıklarının sorulması, gerekçeli karar ve işbu geri çevirme kararı ile şikayetçi vekilinin temyiz dilekçesinin davalı İflas İdaresi'ne tebliğe çıkarılması; münferiden ya da müştereken temsile yetkili olanlardan Tebligat Kanunu'nun 12. madde hükümleri uyarınca birine bu kararların ve temyiz dilekçesinin usule uygun olarak tebliğ edildiğinin tespiti halinde, temyiz ve temyize cevap süresi işlemeye başlayacağından, temyiz ve temyize cevap süresinin beklenilmesi; kararı münferiden temsile yetkili olan iflas idare memurlarından birinin ya da diğer olasılıkta hepsinin birlikte kaleme almaları gereken dilekçe ile temyiz etmeleri halinde temyiz dilekçesinin eklenmesi, şayet adi tasfiyeye geçilmemesi ve basit usule devam edilmesi halinde İflas Dairesi'ne (Bakırköy İflas Müdürlüğü'ne) karar ve temyiz dilekçesi tebliği
 yapıldığından başkaca bir işlem yapılmadan Dairemize gönderilmesi, …
 
 ## Yargıtay 23. HD 2014/4418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114768200)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; şikayetin yasal süresi içinde yapılmış olduğu, şikayetteki talep içeriğine göre talebin şikayet değil genel hükümlere dayalı sıra cetveline itiraz olarak görülmesi gerektiği gerekçesiyle, şikayete konu talep hakkında mahkemece karar verilmesine yer olmadığına, şikayet dilekçesinin bu nedenle reddine karar verilmiştir.
 
@@ -54,6 +60,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayetçi vekil
 
 ## Yargıtay 12. HD 2014/3661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85098200)
+
 İzmir 6. İcra Müdürlüğü nün 2011/11380 E. sayılı takip dosyası ile yürütülen icra takibinde borçlu J.C. T. Deri Temsilcilik Tic Ltd Şti' ne ait iki adet araç kaydına 04.01.2012 tarihinde haciz şerhi işlendiği, bu araçların şikayetçi Kamil F. Y.'ın alacaklısı olduğu İzmir 7. İcra Müdürlüğü'nün 2012/1090 E. sayılı takip dosyasında 20.09.2012 tarihinde satılarak paraya çevrildiği ve satış bedelinin ilk haczi koyan İzmir 6. İcra Müdürlüğü'nün 2011/11380 E. sayılı takip dosyasına gönderildiği, İzmir 6. İcra Müdürlüğü'nün 07.10.2013 tarihli kararı ile borçlular hakkında iflas dosyası açıldığından, paraların paylaştırılması işlemlerinin iflas idaresi tarafından yapılması gerektiğine karar verildiği görülmüştür.
 
 …
@@ -61,6 +69,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayetçi vekil
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2014/2729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112561900)
 
 Davacı vekili, müvekkili tarafından 29. İcra Müdürlüğü'nün 2009/6742 sayılı dosyası ile müflis davalı aleyhine 1.500.000,-TL bedelli çeke dayanarak kambiyo senetlerine mahsus haciz yolu ile 765.072,74 TL alacağın tahsili için icra takibinde bulunulduğunu, davalı tarafından Ankara 9.
 
@@ -78,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenle davalı iflas idaresi vekilinin karar düz
 
 ## Yargıtay 23. HD 2014/2707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112398200)
+
 Mahkemece, taraflara tebligat çıkartılmadan dosya üzerinde yapılan inceleme sonucunda, 11.06.2013 tarihli sıra cetveline alınmayan şikayetçinin alacağının gerçek bir borç ilişkisine dayanıp dayanmadığının uyuşmazlık konusu olduğu, şikayetçinin iddiasının alacağın esasına ilişkin olduğu, davaya bakma görevinin Asliye Ticaret Mahkemesine ait olduğu gerekçesiyle, şikayetin görev yönünden reddine karar verilmiştir.
 
 …
@@ -89,6 +101,8 @@ Bu durumda, mahkemece, şikayet olunan iflas idaresine şikayet dilekçesi tebli
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün, şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/1910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111430300)
 
 Davacı vekili, müflis şirket hakkında 15.04.2009 tarihinde iflasın açılmasına karar verildiğini, müflis şirketin 01.05.2007 başlangıç tarihli kira sözleşmesi ile R. A. ait fabrikayı kiraladığını ve şirketin R. A. olan 148.979,00 TL kira borcunun iflas masasına alacak olarak kaydedildiğini, R.
 
@@ -107,6 +121,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2014/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110412400)
+
 Somut olayda, şikayetçi, iflas sıra cetvelinde başka bir alacaklının kabul edilen miktar kadar alacağı bulunmadığına ya da sırasına yönelik bir şikayette bulunmayıp, iflas idaresinin İİK'nın 233. maddesi hükmüne aykırı işleminin iptalini talep ettiğinden ve alacağın esası ile ilgili bir ihtilaf bulunmamakla, mahkemece görevli olduğunun kabulü ile uyuşmazlığın esası incelenip sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru olmamıştır.
 
 …
@@ -114,6 +130,8 @@ Somut olayda, şikayetçi, iflas sıra cetvelinde başka bir alacaklının kabul
 SONUÇ: Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün, şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/37133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55398300)
 
 İflasın ertelenmesi davası sonucunda şirketin iflasına karar verildiği, bu karar ile iflas masası oluşturulduğu, ancak iflas kararının temyiz aşamasında bozulduğu, bunun üzerine iflas yargılamasını yapan Denizli Asliye Ticaret Mahkemesince iflas kararından önce verilen tedbir kararlarının aynen devamına karar verildiği, bundan sonra icra müdürlüğünce tedbirlerin kaldırılmasına, iflas masasının görevinin bozma ile sona erdiğinin tespiti ile dosya ve mevcut belgelerin geri istenmesine karar verildiği, bu karara karşı iflas masası vekili tarafından şikayet yoluna başvurulduğu, icra mahkemesince iflas idaresinin görevinin devam ettiği kabul edilmekle birlikte şikayet konusu diğer hususlarda iflas idaresinin şikayet hakkı bulunmadığı gerekçesiyle şikayetin kısmen kabulüne karar verildiği anlaşılmıştır.
 
@@ -123,6 +141,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 12. HD 2013/35916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55158900)
+
 TTK.nun 730/18.maddesi göndermesi ile çekler hakkında de uygulanması gereken aynı kanunun 662.maddesine göre zamanaşımı, dava açılması, takip talebinde bulunulması davanın ihbar edilmesi ve alacağın iflas masasına bildirilmesi sebepleriyle kesilir. Kanundaki dava tabirinden maksat sadece eda davalarıdır. Anılan maddede mücerret dava açılmasından söz edilmektedir. İcra mahkemesinde imzaya itiraz, istihkak, izale-i şuyu, kıymet takdirine itiraz, tasarrufun iptali vb. nitelikte davalar bu dava kavramı içine girmez. İİK 170/1. maddesine göre borçlu tarafından icra mahkemesine yapılan imzaya itiraz ve mahkemece verilen kararın temyizi, satıştan başka icra muamelelerini durdurmadığı gibi tek başına da zamanaşımını kesmez. Ancak icra mahkemesince takibin tedbiren durdurulmasına dair bir karar verilmişse zamanaşımı bu süre içerisinde işlemez.
 
 …
@@ -130,6 +150,8 @@ TTK.nun 730/18.maddesi göndermesi ile çekler hakkında de uygulanması gereken
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/35403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54984700)
 
 Bu durumda, somut olayda, şirketin iflası nedeniyle vekaleti ve müflis şirketi temsil yetkisi sona eren vekilin iflas müdürlüğü işlemine karşı şikayet yoluyla icra mahkemesine başvurması mümkün değildir.
 
@@ -139,6 +161,8 @@ SONUÇ :3.kişi şirketin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 12. HD 2013/34101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54040900)
+
 Şikayetçi üçüncü kişinin iflas idaresinin 09/04/2013 tarihli kararına istinaden iflas müdürlüğünce verilen 15/04/2013 tarihli, ihale konusu taşınmazın İİK.nun 135.gereğince tahliyesi ile ihale alıcısına teslim edilmesi kararının ve bu karar çerçevesinde Kemer İcra Müdürlüğüne yazılan talimatın iptali istemi ile icra mahkemesine başvurduğu, mahkemece, şikayetin reddine karar verildiği, iş bu karara karşı şikayetçinin temyiz talebinin de, İİK.nun 363.maddesi gereğince temyizi kabil olmadığından reddine karar verildiği anlaşılmaktadır.
 
 …
@@ -147,6 +171,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme karar
 
 ## Yargıtay 12. HD 2013/31009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/54174700)
+
 Takip dayanağı çekin ibraz süresinin dolduğu tarih itibariyle uygulanması gereken 6762 Sayılı TTK.nun 726. maddesine göre çeklerde zamanaşımı süresi 6 aydır. 6762 Sayılı TTK.nun 730. maddesinin göndermesi ile uygulanması gereken aynı Kanun'un 662 ve 663. maddelerinde zamanaşımını kesen sebepler sınırlı olarak sayılmıştır. Bunlar "dava açılması", "takip talebinde bulunulması", "davanın ihbar edilmesi" ve "alacağın iflas masasına bildirilmesi"dir. Dava açılmasından kasıt esas olarak alacaklı tarafından açılan davalar olup, Hukuk Genel Kurulu'nun 1996/684-805 sayılı ve 21.11.1996 tarihli kararında benimsendiği üzere borçlunun açtığı menfi tespit davası da zamanaşımını keser. Ancak borçlu tarafından icra mahkemesine yapılan itiraz ve şikayet takibi durdurmayacağından zamanaşımını kesmez.
 
 …
@@ -154,6 +180,8 @@ Takip dayanağı çekin ibraz süresinin dolduğu tarih itibariyle uygulanması 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Terme İcra Hukuk Mahkemesi'nin 05.03.2013 tarih ve 2012/32 E., 2013/10 K. sayılı kararının hüküm bölümünün 1. maddesinde yer alan "takibin geri bırakılmasına" şeklindeki ibarenin silinerek karar metninden çıkarılmasına, yerine "takibin durdurulmasına" ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2013/14949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527451300)
 
 Mahkemece, konusuz kalan dava hakkında karar vermeye yer olmadığına dair verilen karar davacı vekilinin temyizi ile Dairemizin 17.10.2012 günlü kararı ile temyiz isteminin reddine, hükmün onanmasına karar verilmiş, bu karara karşı davacı vekilinin karar düzeltme istemi üzerine yeniden yapılan inceleme sonucu;
 
@@ -169,9 +197,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istem
 
 ## Yargıtay 17. HD 2013/10208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793492300)
+
 Asliye Ticaret Mahkemesi ise; Ticaret Mahkemesinde kayıt kabul davası açılmış olduğundan talebin kayıt kabul davası olmayıp İİK m.16 gereğince iflas dairesinini muamelesini şikayet olduğundan bahisle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 23. HD 2013/7995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525087000)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, İİK'nın 206/1 maddesinde belirtilen "rehin" ifadesinin, bütün ipotek ve taşınır rehinlerini kapsadığı gözönünde bulundurularak, davacı banka ile müflis şirket arasında düzenlenmiş banka sözleşmelerinde yer alan "rehin hakkı" ifadesine ilişkin sözleşme hükmünün, rehin hukuku esas prensipleri çerçevesinde, alenilik taşıyan bir rehin sözleşmesi olarak kabul edilemeyeceği ve bu sözleşmeye dayanılarak İİK'nın 23/3. maddesinde belirtilen ve aynı Yasa'nın 206/1 maddesinde ifade edilen rehin tabiri kapsamında bir alacak olarak değerlendirilemeyeceği gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -184,6 +216,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, İİK'nın 206/1 madde
 SONUÇ: Yukarıda açıklanan nedenlerle şikayetçi vekilinin temyiz itirazlarının reddi ile hükmün gerekçesi değiştirilmek suretiyle ONANMASINA …
 
 ## Yargıtay 23. HD 2013/7588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511207300)
 
 Davacı vekili, iflas idaresine müflis ... Un Çeltik Yağ San. ve Tic. A.Ş.'nin vergi borcu 584.568,91 TL olarak bildirildiği ve iflas idaresinin yetkisi olmadığı halde kamu alacağını tenkise tabi tutarak alacağın 316.953,76 TL'sini reddettiğini, öte yandan müvekkilinin amme alacağının tamamının birinci sırada yer alması gerektiğini ileri sürerek, sıra cetvelinin müvekkilinin alacağının miktarı ve sırasına yönelik kısmının iptaline, amme alacağının tamamının birinci sırada gösterilmesinin hükme bağlanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -201,9 +235,11 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 
 …
 
-SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı ... Tuncer'in temyiz itirazlarının kabulü ile mahkemenin ....07.2012 tarihli ek kararının kaldırılmasına …
+SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı ...'in temyiz itirazlarının kabulü ile mahkemenin ....07.2012 tarihli ek kararının kaldırılmasına …
 
 ## Yargıtay 23. HD 2013/5373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507102400)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre, 4562 sayılı Organize Sanayi Bölgeleri Kanunu'nun .../.... maddesi uyarınca OSB alacaklarının ödenmesi koşulu ile sanayi bölgesi içinde bulunan taşınmazların satışına izin verileceği, OSB alacaklarının özel yasa gereği İİK'nın 206. maddesinde sayılan imtiyazlı alacaklardan olduğu ve sıra cetvelinde ilk sırada yer alması gerektiği gerekçesiyle, şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir.
 
@@ -214,6 +250,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre, 4562 sayılı Organize Sana
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, şikayet olunanlar ..., ... Mal Müdürlüğü, ... Vergi Dairesi Müdürlüğü, Başbakanlık Gümrük Müsteşarlığı, ..., ... ...., Türkiye Finans Katılım ... A.Ş., ..., ..., ... ve ... vekillerinin, (...) numaralı bentte açıklanan nedenlerle, Müflis .... Kimya San. ve Tic. A.Ş. iflas idaresi vekilinin temyiz itirazlarının kabulü ile hükmün, temyiz edenler yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/2704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486436600)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre, iflas idaresince, şikayetçinin borçluya ait taşınmaz üzerindeki ipotek hakkı nedeni ile sıra cetveline dahil edilmesine ilişkin talebe iflas idare memurları tarfından kabul veya redde ilişkin bir karar verilmediği, ipotekli taşınmaz hakkında açılan ... ....Asliye Ticaret Mahkemesi'nin 2008/244 Esas sayılı dosyasının sonucunun beklemesine karar verildiği anlaşılmış ise de iflas idare memurları tarafından talep hakkında olumlu ya da olumsuz bir karar verilmesi gerektiğinden şikayetin kabulüne karar verildiği gerekçesiyle, şikayetin kabulü ile iflas idaresi memurlarınca şikayetçinin alacak kaydı için yaptığı talep konusunda karar verilmesine karar verilmiştir.
 
@@ -232,6 +270,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle şikayet olunan 
 
 ## Yargıtay 12. HD 2012/35205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620630700)
+
 …
 
 ... 6.Asliye Ticaret Mahkemesi'nin 04.03.2003 tarih ve 2002/109 Esas, 2003/215 Karar sayılı ilamı ile... Otelcilik ve Turizm AŞ'nin iflasına karar verildiği, ... İflas Dairesi'nin 2003/4 sayılı dosyasından yapılan ihalede, borçluya ait 19 parsel sayılı taşınmazın... İnşaat A.Ş.'ye satıldığı ve satışın kesinleşmesinden sonra, şikayetçi üçüncü şahsa İİK.nun 135.maddesi gereğince tahliye emri gönderildiği anlaşılmıştır.
@@ -242,15 +282,21 @@ SONUÇ : İflas idaresi ve ihale alıcısının temyiz itirazlarının kabulü i
 
 ## Yargıtay 12. HD 2012/21593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61020000)
+
 Somut olayda, satış ilanı, iflas idaresi memuruna tebliğ edildiğine, ayrıca borçlu şirketin ticaret sicilindeki adresine gönderilen tebligatın bila tebliğ iade edilmesi üzerine aynı adrese, 7201 Sayılı Tebligat Kanunu’nun 6099 Sayılı Kanunla değişik 35/4.maddesi gereğince usulüne uygun tebligat yapıldığına ve borçlu şirket, ihalenin yapıldığı 21/10/2011 tarihinden itibaren yasal yedi günlük süreden sonra ihalenin feshi istemi ile icra mahkemesine başvurduğuna göre, istemin süre aşımından reddine karar verilmesi gerekirken işin esası incelenerek sonuca gidilmesi ve istemin süre aşımından reddi halinde ise işin esasına girilmeyeceğinden borçlunun para cezasına mahkum edilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, sonuçta ihalenin feshi istemi reddedildiğinden ve para cezasına ilişkin yanlışlığın giderilmesi de yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile Kadıköy 1. İcra Mahkemesi'nin 28/12/2011 tarih ve 2011/1606 E-1887 K. sayılı kararının hüküm bölümünün para cezasına ilişkin ikinci paragrafının karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 17. HD 2012/13564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789568100)
+
 Somut olayda; Yönetim ve denetimi TMSF'ye devrolunan Müflis Türkiye ... Bankası T.A.Ş iflas idaresinin tasfiye işlemleri çerçevesinde, müflis bankaya ait 60 ton civarında hurda kağıt ve naylon mevduat cüzdan kılıfının ihale ile satışa çıkarılmış olduğu, 21.12.2009 tarihinde yapılan ihalede davalı ...'ya 19.500 Tl bedel ile ihale edilmiş olduğu ancak davalının satış şartnamesinde belirtilen süre içerisinde satış bedelini ödemeyerek ihalenin feshine sebep olduğu, ikinci ihalenin 10.000 Tl bedel üzerinden yapıldığı gerekçesiyle davacı tarafından, iki ihale bedeli arasındaki fark, faiz ve bsmv talep edilmiştir. İki ihale bedeli farkı ve temerrüt faizi, hükme,takip yapılmasına gerek olmaksızın icra dairesince tahsil olunacağından İİK 133/2 hükmü kapsamında olan uyuşmazlığın ... 14. İcra Hukuk Mahkemesince görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 12. HD 2012/12984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60725600)
 
 TTK.nun 726. maddesi gereğince, hamilin; cirantalarla keşideci ve diğer çek borçlularına karşı haiz olduğu müracaat hakları ibraz müddetinin bitiminden itibaren altı ay geçmekle müruruzamana uğrar. İİK.nun 168/5 maddesi gereğince, borçlu, alacağın zaman aşımına uğradığı itirazını sebepleri ile birlikte beş gün içinde icra mahkemesine bir dilekçe ile bildirerek itiraz edebilir. Zamanaşımına uğramış olan kambiyo senedi bu niteliğini kaybetmeyeceğinden, bu tür senede dayalı takiplerde, borçluya örnek 7 ödeme emri değil, 10 örnek ödeme emri gönderilmesi gerekir ve icra müdürü takip konusu senedin zamanaşımına uğradığından bahisle borçluya örnek 10 ödeme emri göndermekten kaçınamaz( Talih Uyar İcra ve İflas Kanunu Şerhi El Kitabı sy 2248 dip not. 74 de belirtilen 12.HD 4.3.1997 t. 1987/2402- 26.2.1996 t. 2210/2383).
 Aksi düşüncenin kabulü halinde, zamanaşımına uğrayan senedin kambiyo vasfını kaybettiği kabul edilir ise İİK.nun 170/a maddesi gereğince İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı hususunu re'sen nazara alarak bu fasla göre yapılan takibi iptal etmesi gerekir. Oysaki bu husus borçlu tarafın şikayeti üzerine icra mahkemesinin görevi içindedir. Kaldı ki TTK.nun 730. maddesi yollaması ile çekler hakkında da uygulanan TTK.nun 662. maddesinde, Müruruzaman; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi sebepleriyle kesilir hükmü yer almaktadır. Zamanaşımına uğrayan çekin kambiyo vasfını yitirdiğinin kabulü halinde dahi icra müdürlüğünce çeklerin ibraz edildiği tarihten takip tarihine kadar zamanaşımını kesen sebeplerin bulunup bulunmadığının tespiti de mümkün değildir.
@@ -261,6 +307,8 @@ SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 23. HD 2012/6361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247441500)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre, şikayetçinin ilama dayalı alacağının tahsili için 15.06.2009 tarihinde başlatılan icra takibine itirazda bulunulmasından sonra 12.11.2009 tarihinde borçlunun iflasına karar verilmesi nedeniyle takibe iflas idaresinin taraf olduğu, icra mahkemesince verilen kararın kesinleşmemesi nedeniyle takibin kesinleşmediği, bu nedenle alacağın 1. sırada yer almasına ilişkin şikayetin alacağın nizalı olması nedeniyle reddi gerektiği gerekçesiyle, şikayetin reddine karar verilmiştir.
 
 …
@@ -270,6 +318,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre, şikayetçinin ilama dayal�
 SONUÇ: Yukarıda açıklanan nedenle şikayetçi vekilinin temyiz itirazlarının reddi ile hükmün HUMK'un 438/son maddesi uyarınca gerekçesi değiştirilmek suretiyle ONANMASINA …
 
 ## Yargıtay 23. HD 2012/5922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553923300)
 
 Mahkemece, iddia, toplanan kanıtlar ve tüm dosya kapsamına göre, 19.10.2010 tarihinde dosya üzerinden yapılan inceleme sonucunda şikayetin haklı olduğu gerekçesiyle, kabulüne dair verilen kararın şikayet olunan vekili tarafından temyiz edilmesi üzerine, Yargıtay Yüksek 19. Hukuk Dairesi’nin 30.03.2011 tarihli ilamıyla; şikayetin duruşma açılarak incelenmesi ve KDV alacağın rüçhaniyetinin vergiye konu mallarla sınırlı olup, bu malların masada bulunup bulunmadığının araştırılması gerektiği gerekçesiyle bozulmasına karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2013/16165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260935200)
+
 Davacı vekili dilekçesinde; müvekkilinin adi yazılı sözleşme ile, tamamlayarak 31.12.2010 tarihinde teslim edilmek üzere davalıya sattığı taşınmazdan dolayı peşin aldığı 130.000 TL bedel için teminat olarak bononun 10.05.2010 tarihinde ihtiyati haciz kararı alınarak takibe konulmasının yasaya aykırı olmasından dolayı, teminat senedi olduğunun ve müvekkilinin borçlu olmadığının tespitini talep etmiş, bilahare 29.11.2010 tarihinde senet bedeli 130.000 TL ana para ile bunun dışında takip masrafı ve faiz olarak ödenen 43.500 TL'nın istirdadını talep yönünde davasını ıslah etmiştir.
 
 Davalı vekili cevabında; sözleşmenin geçersiz olduğunu, senedin karşılığı bulunması nedeniyle teminat senedi olmadığını, davacının taşınmazı sözleşmeye uygun imal etmeyip, daha küçük ve eğri konumlanacak şekilde yapmakta olduğunu belirterek davanın reddini savunmuştur.
@@ -38,6 +40,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 15. HD 2013/5401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258586000)
+
 Dava, eser sözleşmesinden kaynaklanmış olup, ayıplı ifa sebebiyle menfi tespit, istirdat ve uğranılan zararın giderilmesi istemlerine ilişkindir.
 
 …
@@ -48,6 +52,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itir
 
 ## Yargıtay 7. HD 2013/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243252300)
+
 HUMK’un 74. (HMK'nun 26. m) maddesi hükmüne göre mahkeme, tarafların iddia ve savunmaları ve talepleri ile bağlıdır. Mahkemenin istekten fazlasına hükmetmesi olanak dışıdır. Davacının istemi menfi tespite ilişkin olup, yargılama sırasında bedelin ödendiği gerekçesi ile istemini istirdada dönüştürülmüştür. İstirdat isteminin yanında faiz talebinde bulunulmamıştır. Ne var ki mahkemece faiz konusunda talep olmadığı halde ödeme tarihinden önceki bir dönemi de kapsayacak şekilde faize hükmedilmiş olması doğru değilse de bu husus yargılamanın tekrarını gerektirmediğinden kararın düzeltilerek onanması gerekmiştir.
 
 …
@@ -56,6 +62,8 @@ faiziyle birlikte” ibaresinin hüküm yerinden çıkartılmasına, kararın d�
 
 ## Yargıtay 10. HD 2012/24737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153139800)
+
 506 sayılı Yasanın 80. maddesinde öngörülen prim ve diğer Kurum alacaklarının (4447 sayılı Kanunun işsizlik sigortasına ilişkin 49/5. maddesi kapsamında işsizlik sigortası primlerinin de) süresinde ödenmemesi halinde tahakkuk ettirilen “gecikme zammı”; prim borcunun zamanında ödenmemesi halinde Kurumca talep edilecek kamu hukuku karakterli bir para alacağı için öngörülen nitelikli temerrüt faizi olup(Hukuk Genel Kurulunun 18.02.2004 tarih ve 2004/104-94 sayılı kararı), Borçlar Kanununun 104/son maddesi hükmünde ifadesini bulan “geçmiş günler faizinin tediyesinde temerrüt sebebi ile faiz yürütülemeyeceği” ilkesine aykırı olarak ödeme emrinde yer alan gecikme zammına faiz işletilerek ödenmesinin talep edilmesi yasal dayanaktan yoksun olup, davacı tarafından bu kaleme ilişkin ödemelerin iadesinin talep edilmesi yerinde ise de, 506 sayılı Yasanın 84. maddesinde 10 yıllık süreye ilişkin primlerin istirdatının mümkün olduğunun düzenlenmiş olması karşısında, istirdatı mümkün alacak tutarının yeniden belirlenmesi gerektiği gözetilmemiştir.
 
 …
@@ -63,6 +71,8 @@ faiziyle birlikte” ibaresinin hüküm yerinden çıkartılmasına, kararın d�
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2012/19540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143006700)
 
 Mahkemece, davanın kabulüne karar verilmiştir.
 
@@ -76,6 +86,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/15108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809416900)
+
 Mahkemece, uyuşmazlığın siparişi olmadan davacıya gönderilen ve iade edilen 112.388,89 TL tutarındaki mal bedelinden davacının sorumlu olup olmayacağı noktasında toplandığı, sözleşmenin 7.maddesinde sipariş şeklinin açıkça düzenlendiği, sipariş verilmeden mal gönderilmeyeceğinin kararlaştırılmış olduğu, bu nedenle davalı savunmasının yerinde olmadığı gerekçeleriyle henüz tahsil edilmeyen 2 adet çekten dolayı davacının davalıya borçlu olmadığının tespitine, fazladan ödenen çek bedellerinin istirdatına, davalının icra takibinde kötü niyetli olmaması nedeniyle kötü niyet tazminatı isteminin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -85,6 +97,8 @@ Dava menfi tespit şeklinde açılmış ise de yargılama sırasında menfi tesp
 Sonuç: Yukarıda (1) numaralı bentte açıklanan nedenle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte gösterilen sebeple temyiz itirazlarının kabulü ile hüküm fıkrasının 1’inci bendinin son cümlesinde yer alan “Bu miktardan 158.651,56 TL’ye dava tarihinden itibaren reeskont faizi uygulanmasına.” ifadesinin, “Bu miktardan 158.651,56 TL’ye ıslah tarihi olan 20/5/2009 tarihinden itibaren reeskont faizi uygulanmasına.” şeklinde değiştirilmesine ve hükmün bu şekliyle düzeltilerek ONANMASINA …
 
 ## Yargıtay 11. HD 2012/10877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061747900)
 
 Davacı vekili, müvekkilinin davalı bankadan genel kredi sözleşmesine istinaden kredi kullandığını, bazı ayların kredi taksitini vadesinden sonra ödemek zorunda kaldığını, davalı bankanın gecikmeler için müvekkiline sözleşmede belirlenen faiz oranı yerine fahiş faiz oranı uyguladığını ileri sürerek şimdilik 1.000 TL'nin reeskont faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -101,6 +115,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2012/9481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059633500)
+
 Davacı vekili, müvekkillerinin davalıdan 2.500,00 TL borç alarak davalı ile ödünç sözleşmesi imzaladıklarını, temerrüt faizinin sözleşmede aylık %20 olarak yazılmış olduğunu, aldıkları borca istinaden davacı tarafından müvekkilleri aleyhine icra takibi başlatıldığını, müvekkillerinin fazladan 8.400,00 TL ödeme yapmak zorunda kaldıklarını ileri sürerek 8.400,00 TL’nın avans faiziyle birlikte davalıdan istirdatına karar verilmesini istemiştir.
 
 Davalılar vekili, sözleşme ile belirlenen aylık %20 faiz oranının yasal düzenlemelere uygun olduğunu savunarak davanın reddini istemiştir.
@@ -115,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 4. HD 2011/6969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003842600)
+
 Mahkeme bozma ilamına uymuş ve dosya üzerinden yeniden bilirkişi incelemesi yaptırmış, hükme esas alınan bilirkişi incelemesine göre karar vermiştir. Ancak davacı taraf ödeme tarihinden itibaren faiz talep ettiği halde mahkeme istirdatına karar verilen paranın dava tarihinden itibaren faizi ile alınmasına karar verilmiş olması usul ve yasaya aykırı olup kararının bozulması gerekmiştir.
 
 …
@@ -123,11 +141,15 @@ SONUÇ: Temyiz olunan kararı yukarıda (2) numaralı bentte gösterilen nedenle
 
 ## Yargıtay 3. HD 2010/10904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967476000)
+
 Ayrıca, dava dilekçesinde istirdat isteminde faiz talebi bulunmadığı halde talep aşılarak alacağın, (temerrüt olgusu da araştırılmadan) ödeme tarihinden faizi ile tahsiline karar verilmesi usul ve yasaya (HUMK md.76, BK 101 vd. maddeler) aykırıdır.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 19. HD 2008/10823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888057800)
 
 Davacı vekili, müvekkili aleyhine bonoya dayanılarak kambiyo senetlerine özgü icra takibine girişildiğini, takipte talep edilen işlemiş faizin % 70 faiz oranına göre talep edildiğini, ancak takip tarihinden sonrası için ise aylık % 9 (yıllık % 108) faiz oranı istendiğini, buna göre ödemeler yapılmasına rağmen 3.788.189.000.-TL. daha borç bulunduğunu, oysa takipten sonrası için de % 70 faiz oranı üzerinden hesaplama yapılsa idi borç kalmayacağı gibi 2.523.753.000.-TL. fazla ödeme olacağını ileri sürmüş ve müvekkilinin takip dosyası nedeniyle borcunun bulunmadığının tespiti ile fazladan ödenen bedelin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte geri ödenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -141,6 +163,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 21. HD 2008/8275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81764500)
+
 Davacı, geç ödenen yaşlılık aylığının faiz alacağının tahsiline karar verilmesini istemiştir.
 
 …
@@ -152,6 +176,8 @@ Yapılacak iş; davalı Kurum’un aynı mahkemeye fuzulen yapılan ödemeler i�
 SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2008/3477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80574300)
 
 Davacı, 1.3.2004 tarihinden itibaren yaşlılık aylığı bağlanmasına hak kazandığının tesbiti ile aksine Kurum işleminin iptaline, yaşlılık aylığının yasal faiziyle tahsiline, borcu olmadığının tesbitine karar verilmesini istemiştir.
 
@@ -168,6 +194,8 @@ Yapılacak iş; davacıdan davalı Kurumca haksız şekilde istirdat edilen ayl�
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/1431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858281400)
 
 Davalı reddini savunmuştur.
 
@@ -222,6 +250,8 @@ Davalı vekili 26/10/2022 havale tarihli cevap dilekçesinde özetle; hak düş�
 
 ## İzmir BAM 11. HD 2026/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203755800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, bilirkişi raporunda belirlenen banka alacağı miktarına göre somut olayda borç ödenmesine rağmen eldeki dava borcun ödenmesinden sonra menfi tespit istemiyle açılmış, sonradan istirdat davası olarak ıslah da edilmediği, borcun ödenmesi dava tarihinden sonra olmadığından davanın kendiliğinden istirdat davasına dönüşmesi ve davaya istirdat davası olarak devam edilmesi mümkün olmadığı, borcun ödenmesinden sonra menfi tespit davası açılmasında hukuki yarar bulunmadığından ve hukuki yarar dava şartı olduğundan davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
 …
@@ -235,6 +265,8 @@ edilmeyeceğinin tespitine yönelik açık, anlaşılır, denetime elverişli ik
 Manisa Asliye Ticaret Mahkemesinin 12.06.2025 tarihli, 2024/286 Esas ve 2025/563 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2026/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197772000)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2025/137 esas, 2025/544 karar sayılı, 08/07/2025 tarihli kararı ile; "Somut uyuşmazlıkta, davacının icra dosya borcu için yaptığı ödemenin İİK 72/7 maddesi gereğince ödeme tarihinden itibaren 1 yıllık hak düşürücü süre içerisinde iadesinin talep edilmesi gerektiği, borcun zamanaşımına uğradığı ve zamanaşımına uğramış borcun ödendiğinin, İstanbul Anadolu 16. İcra Hukuk Mahkemesi 2022/36 Esas, 2022/128 Karar sayılı kararının İstanbul Bölge Adliye Mahkemesi 20.
 

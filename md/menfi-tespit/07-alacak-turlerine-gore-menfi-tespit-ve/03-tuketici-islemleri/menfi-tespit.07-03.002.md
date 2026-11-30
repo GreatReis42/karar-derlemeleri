@@ -39,6 +39,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 370/1 madd
 
 ## Yargıtay 4. HD 2025/15607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189361300)
+
 Davacılar vekili dava dilekçesinde; davacının mirasçısı olduğu müteveffa ..'ın davalılardan .... .. Şubesi'nden 15.000,00 TL kredi kullanmış olduğunu, bu kredi sözleşmesi ile birlikte diğer davalı .. Emeklilik ve ..
 
 …
@@ -55,6 +57,8 @@ Davalı ... A.Ş. vekili ve davalı .. Emeklilik ve Hayat A.Ş. vekilinin yerind
 
 ## Yargıtay 4. HD 2025/9531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181217100)
+
 Davalı ... vekili cevap dilekçesinde ; davanın Ticaret Mahkemesinde bakılması gerektiğini, davacıların aktif husumetlerinin olmadığını, beyan yükümlülüğüne aykırılıktan dolayı sözleşmeden cayılmış olması nedeniyle sigorta değerinin ödenmesinin mümkün bulunmadığını, Hayat Sigortası Genel Şartlannın C.2.2 maddesi gereğince, gerek sigortalı, gerekse sigorta ettirenin sigorta sözleşmesinin yapılması sırasında kendisince bilinen ve sigortacının sözleşmeyi yapmaması veya daha ağır şartlarda yapmasını gerektirecek halleri bildirme zorunda olduğunu, bu yükümlülüğün ihlali halinde sigortacının sözleşmeden cayabileceğini, bu yükümlülüğün kasten ihlali halinde ise riziko gerçekleşmiş olsa bile sigortacının sözleşmeden cayabileceğini ve prime hak kazanacağını, sigortalının SGK takip listesine göre 04.05.2009 tarihinden itibaren kardiyoloji servisinde, 06.10.2009 tarihinden itibaren de nefroloji servisinde tedavi gördüğünü, poliçenin ise 09.10.2013 tarihinde düzenlendiğini, buna rağmen sigortalının sağlık problemi olmadığını ifade etmesinin beyan yükümlülüğünün kasten ihlali olduğunu, müvekkili şirketin sigorta bedelinden sorumlu tutulması halinde bile davacıya sorumluluğun en fazla borcu aşan
 kısım için olabileceğini, faiz talebinin yerinde olmadığını beyanla, davanın reddine karar verilmesini talep etmiştir.
 
@@ -67,6 +71,8 @@ Mahkemenin 09.09.2015 tarihli ve 2014/1806 Esas, 2015/1786 Karar sayılı karar�
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206672300)
 
 Davacı vekili; davalı bankaca 29/12/2022 tarihinde davacıya ait 541-011-13 284 numaralı hesabında bulunan 35.000,00 TL bakiye üzerine hukuka aykırı şekilde bloke konulduğunu, dava konusu işleme dayanak Sözleşme Öncesi Bilgi Formu’nun teslim tarihinin 10.06.2008 Konut Kredisi Sözleşmesinin tarihinin ise 11.06.2008 olduğunu, ortada geçerli bir Konut Kredi Sözleşmesi bulunmadığını, davalı bankanın 11 yıl sonra icra takibi başlattığını, ödeme emrinin usulsüz olarak tebliğ edilerek kesinleştirildiğini, kendilerinin öğrenme tarihi olan 20.09.2019 tarihinde icra dairesinde borca itiraz edildiğini, aynı tarihte Ankara 14. İcra Hukuk Mahkemesi 2019/1005 E. 2019/1184 K.
 
@@ -84,6 +90,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 h�
 
 ## Yargıtay 11. HD 2025/6088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182998800)
+
 Davalı vekili cevap dilekçesinde; davacının kasten davalının tescilli markası "... Sigorta" markasına tecavüz teşkil edecek şekilde "...
 
 …
@@ -96,6 +104,8 @@ SİGORTA" markasının esas unsurlarının "..." ve "..." ibareleri olduğu, her
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205400500)
 
 Davacı vekili; müvekkili hakkında kaçak elektrik kullanımından kaynaklı olarak davalı ... şirketince 467.448,54 TL tutarında fatura düzenlenip müvekkili hakkında icra takibi başlatıldığını, müvekkilinin kaçak elektrik kullanmadığını, davalı ... şirketince yapılan işlemlerin usulsüz olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, borcun 100,00 TL'lik kısmından davalıya borçlu olmadığının tespitine karar verilmesini talep etmiş, 14.03.2024 tarihli ıslah dilekçesi ile talebini 655.155,68 TL'ye yükseltmiştir.
 
@@ -115,6 +125,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206160200)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; sözleşmenin davacı tarafından feshedildiği hususu gelinen aşamada ihtilaf konusu olmadığı, simsarlık sözleşmesi sonrasında asıl sözleşmenin kurulmadığının da sabit olduğu, taraflar arasındaki sözleşmenin 6. maddesinde kararlaştırılan, müşterinin haklı veya mucbir sebep olmaksızın sözleşmeyi feshedemeyeceği, feshi halinde müşterinin sözleşmenin 6. maddesinde düzenlenen satıcı hizmet bedeli ve alıcı hizmet bedelinden oluşan cezai şartı davalıya ödeyeceği yönündeki hükmünün, sözleşmenin tarafları bağlayacağı sürenin sözleşmede yazılı olmaması ve fesih tarihi itibariyle tarafların sözleşme ile bağlı olması beklenen makul sürenin de geçmiş bulunması nazara alındığında, matbu olarak düzenlenen sözleşmenin belirtilen maddesinin, davacı tüketici bakımından tek taraflı olarak düzenlenen feshe dayanan cezai şart niteliğinde olup geçerli kabul edilemeyeceği, bu durumda mahkemece varılan neticede isabetsizlik olmadığı anlaşılmakla davalının bu yöndeki istinaf başvurusu yerinde olmadığı, dava ve takip konusu sözleşmeye dayalı olarak davacı borçlu aleyhine takip başlatan davalının, davacının kendisine borcu olmadığını
 bildiği, buna rağmen icra takibine giriştiği, takipte kötüniyetli olduğunun dosyadaki bilgi, belge ve delillere göre ispatlanamadığı anlaşılmakla davalının kötüniyet tazminatı ile sorumlu tutulmasına hukuken olanak olmadığı gerekçesiyle davalının kötü niyet tazminatına yönelik istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, yeniden davanın kabulüyle Datça İcra Müdürlüğünün 2022/301 Esas sayılı dosyasında davacının davalıya takip tarihi itibari ile borçlu olmadığının tespitine, kötüniyet tazminatı talebinin reddine, karar verilmiş; karara karşı, süresi içinde davalı vekili temyiz isteminde bulunmuştur.
 
@@ -123,6 +135,8 @@ bildiği, buna rağmen icra takibine giriştiği, takipte kötüniyetli olduğun
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2025/5515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174390900)
 
 İlk Derece Mahkemesince; şikayetçi/borçlu hakkında ilamlı icra takibi başlatıldığı, takip dayanağının Bakırköy 9. Tüketici Mahkemesinin 21.06.2022 tarihli, 2021/7 E.-2022/376 K. sayılı ilamı olduğu, şikayetçi/borçlu tarafından asıl davaya konu taşınmaza ilişkin tapu kaydının iptaliyle tescilinin talep edildiği, iş bu dosyayla birleştirilen Bakırköy 2.
 
@@ -133,6 +147,8 @@ Bakırköy 9. Tüketici Mahkemesinin 21.06.2022 tarihli, 2021/7 E.- 2022/376 K. 
 …
 
 ## Yargıtay 3. HD 2025/4816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187864900)
 
 Davacı vekili; müvekkilinin iki ayrı iş yerine ait .. 47... .. tesisat numaralı sayaçlara ilişkin olmak üzere davalı tarafından 10.07.2019 tarihinde iki ayrı kaçak elektrik tüketimi tespit tutanağı tutulduğunu, davalının elektriği keseceğine dair kısa mesajları ve uygulamaları karşısında tehdit ve baskılara maruz kaldığını, 4...7 tesisat numaralı sayaca 231.220,00 TL ve 4...3 tesisat numaralı sayaca 215.800,00 TL kaçak elektrik tüketim bedelinin yansıtıldığını, işletmelerinin elektriğinin kesilmemesi için faturaların 10 eşit takside bölündüğünü, 12.07.2019 tarihinde 2 ayrı sayaç için toplam 44.702,79 TL ödeme yaptığını, işyerinde kaçak elektrik kullanılmadığını, bu nedenle müvekkili tarafından ödenen 44.209,00 TL tutarındaki bedelin ödeme tarihinden itibaren T.C. ..
 
@@ -151,6 +167,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180832200)
+
 Davacı vekili; müvekkilinin maliki olduğu bağımsız bölümü dava dışı ..'ya kiraladığını, kiracının kira bedelini ödememesi üzerine hakkında icra takibi başlatıldığını ve icra yoluyla tahliye edildiğini, müvekkilinin davalı İdareye abonelik başvurusunda bulunduğunu, ancak İdarece müvekkili ile ilgisi bulunmayan borçlar nedeniyle taşınmaza su verilmediğini ve 7.979,84 TL para talep edildiğini, kiracının taşınmazı tahliye ettiği tarihten bu yana taşınmazda herhangi bir şekilde su kullanılmadığını ileri sürerek; müvekkilinin ... nolu abonelikten dolayı davalı İdareye borçlu olmadığının tespitini ve müvekkili adına abonelik tesisine karar verilmesini talep etmiştir.
 
 …
@@ -167,6 +185,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173276500)
+
 Davacı vekili asıl davada; davalı şirket ile devre mülk sözleşmesi adı altında hisseli gayrimenkul satış sözleşmesi imzaladığını, paylı mülkiyete ilişkin tapu devri yapıldığını, ancak devri yapılan ayni haktan hiç faydalandırılmadığını, cayma ihtarnamesi gönderildiğini, ancak sonuç alamadığını belirterek, ayni hak devir sağlayan devre mülk sözleşmelerin feshine ve sözleşmelerden dolayı borçlu olmadığının tespitine, ödenen 63.245,00 TL’nin temerrüt tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -180,6 +200,8 @@ başlıklı 07.11.2020 tarihli sözleşmenin iptaline, bu sözleşmelerden kayna
 Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173259400)
 
 Davacı vekili; davalı şirketin 01.11.2022 tarihli faturası ile tarımsal sulama kullanımı kaynaklı olarak müvekkiline borç çıkarıldığını, dava konusu borca ilişkin olarak ... dosyasıyla icra takibi başlatıldığını, müvekkilinin tapu kayıtları, ÇKS kayıtları ve tarımsal gelir beyannameleri incelendiğinde dava konusu borcu doğuracak büyüklükte herhangi bir işleminin olmadığını, müvekkilinin böyle bir borcu bulunmadığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla, ... Esas dosyası tarımsal sulama kaynaklı borcun iptaline karar verilmesini talep etmiş, davacı vekili 05.09.2024 tarihli ıslah dilekçesi ile 100,00 TL olan dava değerini 21.205,37 TL olarak ıslah etmiştir.
 
@@ -197,6 +219,8 @@ kararın sonuca etkili olmamak üzere aynı Kanun'un 363. Maddesinin ikinci fık
 
 ## Yargıtay 3. HD 2025/3270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157924400)
+
 Davacı vekili; müvekkilinin, davalı ... İnşaat A.Ş. ile 18.10.2017 tarihli gayrimenkul satış vaadi sözleşmesi imzalayarak ...
 
 …
@@ -212,6 +236,8 @@ Bozmaya uyan Bölge Adliye Mahkemesinin ilam başlığında tarih ve sayısı be
 Temyiz olunan Bölge Adliye Mahkemesi kararının hüküm fıkrasının (1) numaralı bendinde yer alan "senetlerin İPTALİNE ve davacı tüketici yönünden bu senetlerin geçersiz olduğunun TESPİTİNE" ifadesinin hükümden çıkartılarak …
 
 ## Yargıtay 3. HD 2025/3236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157893900)
 
 Davacı vekili; müvekkili ile davalılardan ... Ltd. Şti.'nin 02.08.2019 tarihinde taşınmaz devri konusunda anlaştıklarını, sözleşmeye istinaden, müvekkiline ait bir adet villanın devredildiğini, kapora olarak 70.000,00 TL'nin elden ödendiğini, kalan tutar için de davalı ...
 
@@ -230,6 +256,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155840100)
+
 Davacı vekili, müvekkili ile davalı ... Yapı şirketi arasında 01.08.2017 tarihinde A Blok 32 numaralı dairenin satışına ilişkin sözleşme düzenlendiğini, davalı firma hesabına 250.000,00 TL ödediğini, ancak davalı ... Yapı şirketinin edimini yerine getiremeyeceğinin anlaşılması üzerine davalı şirketle 22.06.2018 tarihinde fesih protokolü yapıldığını, fesih protokolü gereğince nakit ödenen 250.000,00 TL ve 15.05.2018 vadeli 300.000,00 TL bedelli senet ile 15.09.2018 vadeli 300.000,00 TL bedelli senedin protokol tarihinden itibaren 5 gün içerisinde müvekkiline iadesi gerekirken ödeme ve senetlerin iadesinin gerçekleşmediğini, ayrıca 15.05.2018 vadeli, 300.000,00 TL bedelli senedi 3. kişiye verdiğini ve bu bedelin 200.000,00 TL'sini ödediğini, 100.00,00 TL kısmını ödemediğinden de diğer davalı ...
 
 …
@@ -245,6 +273,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; el
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162468400)
 
 Davacı dava dilekçesinde; davalı şirket ile 27.10.2016 tarihinde noterde düzenleme şeklinde gayrimenkul satış vaadi sözleşmesi imzaladığını, bu sözleşme ile davaya konu ... ili, ... ilçesi, ... mahallesi, ... ada, ... parselde ... Blok, ...
 

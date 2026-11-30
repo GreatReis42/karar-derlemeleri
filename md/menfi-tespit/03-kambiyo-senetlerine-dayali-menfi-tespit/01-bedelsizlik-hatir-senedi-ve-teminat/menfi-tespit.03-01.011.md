@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127461400)
+
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkiline karşı borcu olmadığı ve müvekkilinin senedi davacıdan zorla aldığı iddiasını hiçbir şekilde kabul etmediklerini, müvekkilinin davacıdan hiçbir şekilde zorla senet almadığını, takibe konu edilen senedi müvekkilinin hukuki ve yasal olarak elinde bulunduran hamil olarak icra takibine koyduğunu, senet yağmasının iftira olduğunu, iki tarafın da ticaretine ilişkin olarak defterlerinde senede konu alışverişin yer almadığı hususunu da kabul etmediklerini, senedin illetten mücerret bir evrak olduğunu, senede konu borcu doğuran hukuki ilişkiden bağımsız olduğunu, defterlerde yer almamasının senedin niteliğine etki etmediği gibi davacıyı da borçtan kurtarmayacağını, defter incelemesine muvafakat etmediklerini, davacının ve firmasının müvekkiline vermiş olduğu başkaca çek ve senetler de olduğunu, müvekkilli ile ticaretler yaptıklarını belirterek fazlaya ilişkin her türlü dava ve talep hakları saklı kalmak kaydı ile davanın reddini, öncelikle tedbirin kaldırılmasını, davacının haksız ve kötüniyetli olarak dava açması sebebiyle asıl alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına mahkum edilmesini, yargılama giderleri
 ve vekalet ücretinin davacıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 03/12/2024 tarih ve 
 
 ## İstanbul BAM 43. HD 2025/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142738200)
+
 Dava, avans olarak verilen çekler karşılığında ürün teslim edilmemesi nedeniyle çekler nedeniyle borçlu olmadığının tespiti(menfi tespit), ipoteğin fekki, teminat mektubunun iadesi ile maddi ve manevi zararların tazmini davasıdır.
 
 …
@@ -53,6 +57,8 @@ Teslim edilen ürün bedeli 299.964,28 TL olduğuna göre 55.035,72 TL tutarınd
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2025/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126606900)
 
 Davalı vekili cevap dilekçesinde; bononun sebepten mücerret olması nedeniyle ispat yükünün davacıda bulunduğu, eser sözleşmesinden kaynaklı olarak davacının edimlerini eksiksiz olarak yerine getirmediği, ayıplı imalattan kaynaklı olarak imal edilen direğin devrildiğinden davanın reddini savunmuştur.
 
@@ -95,6 +101,8 @@ Tüm bu açıklamalar ışığında somut olaya gelince; davacı, davalıya dava
 
 ## İstanbul BAM 13. HD 2025/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131815200)
+
 Şti. arasında imzalanan 14/05/2014 tarihli Halı Satım Sözleşmesi uyarınca sözleşmede miktar ve adedi belirlenen mal karşılığı alıcı firma olan davacının dava konusu çekinde aralarında bulunduğu 13 adet çeki satıcı davalı firmaya teslim ettiği, malların teslimatlarının yapılmaması üzerine 23/06/2014 tarihlinde karşılıklı olarak sözleşmenin feshedildiği, çeklerin 3 gün içerisinde alıcı firma olan davacıya teslim edileceğinin kararlaştırıldığı, davalının dava konusu çeki teslim etmeyerek davalı ... Faktoring firmasına verdiği, ibraz edilen çekin 18/03/2015 tarihinde bedelinin tamamının ödendiği anlaşılmıştır. Dava konusu çekin keşidecisinin davacı, lehdarının davalı ... San. ve Tic. Ltd. Şti., hamilinin ise davalı ... A.Ş. olduğu anlaşılmıştır.
 Faktoring işleminin tarafları olan müşteri (firma), faktoring şirketi (faktor) ve borçlu arasındaki ilişkiler açısından 6361 sayılı Kanun'un 9/2 ve buna bağlı olarak 6098 sayılı TBK'nın 188/1. maddeleri hükmünün uygulanması gerektiği, 6098 sayılı TBK'nun 188/1 maddesinin ''Borçlu, devri öğrendiği sırada devredene karşı sahip olduğu savunmaları, devralana karşı da ileri sürebilir.'' hükmü gereğince, davalı ... şirketinin Halı Satım Sözleşmesi uyarınca aldığı çekleri, sözleşmenin karşılıklı olarak feshedilmesi nedeniyle davacıya teslim yükümlülüğü altında olduğu, çeklerin bedelsiz kaldığı, yapılan bilirkişi incelemesinde her iki tarafın (davacı ve davalı ... firması) kayıtlarında da 13 adet çek karşılığı 883.000 TL 'lik fatura düzenlenmediğinin tespit edildiği, dolayısıyla dava konusu çekin bedelsiz kaldığının anlaşıldığı, alacağın temliki hükümleri uyarınca davacının bu iddiasını bedelsiz senedi davalı ... firmasından devralan davalı faktoring şirketine karşı da ileri sürebileceği anlaşılmakla, davanın kabulü ile, davacının ...
 Şehitkamil Şubesine ait 48.000 TL bedelli çekten dolayı davalılara borçlu olmadığının tespiti ile, 48.000 TL' nin ödeme tarihi olan 18/03/2015 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan istirdadına, yasal şartlar oluşmadığından kötü niyet tazminatı takdirine yer olmadığına, dair aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, '' Davanın KABULÜ ile; Davacının ...
@@ -104,6 +112,8 @@ Faktoring işleminin tarafları olan müşteri (firma), faktoring şirketi (fakt
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... Faktoring A.Ş.nin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140098600)
 
 Esas sayılı icra dosyasının dayanağı 30/11/2014 tarihli ve 500.000,00-TL bedelli çekin keşidecisinin davacı ...Şirketi, lehdarının ... olduğu, ... ve ...'ın aynı zamanda çek için aval verdikleri, çekin lehdar tarafından ... Şirketine ciro edildiği, bu şirket tarafından ... Şirketi'ne, ... Şirketi tarafından ise ... Şirketi'ne ciro edildiği, bu çekte ...'in aval veren olarak isim ve imzasının bulunmadığı görülmüştür.Somut olayda toplanan tüm deliller birlikte değerlendirildiğinde;30/05/2014 tarihli protokolde; ... Şirketi'nin alacaklı; ... Şirketi'nin borçlu olduğu, ... Şirketi ile ...'in kefil sıfatıyla protokole imza attıkları, protokol ile faktoring müşterisi ... Şirketi'nin ...
 Şirketi'ne, protokolde vadeleri belirtilen dava konusunu da oluşturan toplam 2.000.000,00-TL bedelli üç adet çekten doğan borcunu teminen ...'ın maliki olduğu taşınmaz üzerinde 30/05/2014 tarihinde 3.000.000,00-TL limitle iptek tesis edildiğinin, çeklerin vadesinde ödenmemesi halinde ipoteğin paraya çevrileceğinin, çeklerin vadesinde ödenmesi halinde ipoteğin terkin edileceğinin kararlaştırıldığı ve imza altına alındığı, protokolü ...Şirketi adına yetkilisi sıfatıyla ...'nın imzaladığı, protokolün taraflar yönünden bağlayacağı olduğu anlaşılmıştır.Asıl ve birleşen davada davacılar ... Şirketi ve ... vekilince, çeklerin bedelsiz olduğu ve davalı ... Şirketi tarafından gerçekte var olmayan bir alacağın satın alınarak, ... ve ... Şirketlerinin Kuruluş ve Faaliyet esasları hakkındaki yönetmeliğin şirketlerin yapamayacakları iş ve işlemler başlıklı 22. Madde hükmüne açıkça aykırı şekilde işlem gerçekleştiğini, çeklerin ciro silsilesinde yer alan ... Şirketi arasında organik bağ bulunduğunu, aralarında düzenlenen faturanın gerçek bir ticari ilişkiye dayanmadığını ileri sürdükleri anlaşılmıştır.
@@ -118,6 +128,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;Asıl ve Birleşen davada d
 
 ## İstanbul BAM 53. HD 2025/461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147796300)
+
 İcra Dairesi Müdürlüğü'nün ... E. Sayılı dosyasında icra takibine konu düzenleme tarihi 15/05/2020 vade tarihi 10/06/2020 olan 500.000,00 TL bedelli bono nedeni ile davacının davalılara borçlu bulunmadığının tespitine, yargılama sırasında kısmi ödeme yapıldığından yapılan ödeme bakımından dava kısmen istirdat davasına dönüşmekle, 461.658,96-TL nin ödeme tarihi olan 18.06.2021 tarihinden itibaren yasal faizi ile birlikte icra takibi başlatan davalı ...'ten istirdatına, kötü niyet tazminat talebinin reddine, karar verilmiştir.
 Davalı ... vekili istinafında, davacı tarafın, teminat senedi olduğunu iddia ettiği kambiyo senedine karşı bu iddiasını yazılı ve kesin delille ispatlamakla yükümlü olduğunu ancak sunmuş olduğu bir yazılı ve kesin delil bulunmadığını, sunmuş olduğu protokolün kambiyo senedi metninin aksini iddia etmeye yarar delil niteliğinde olmadığını, yerel mahkemece ve bilirkişi heyeti tarafından senedin teminat senedi olduğunun kabulü, Karacasu Asliye Hukuk mahkemesi dosyasında 8 ve 9 nolu bağımsız bölümler üzerinde ihtiyati tedbir kararı olması nedeniyle bu aşamada devrinin mümkün olmaması gerekçesine dayandığından, Karacasu Asliye Hukuk Mahkemesinde görülen davanın sonucunun beklenmesi gerektiğini, zira Karacasu Asliye Hukuk Mahkemesinde davanın reddine ve ihtiyati tedbirin kaldırılmasına karar verilmesi halinde dava konusu senetten kaynaklı alacağın talep edilebilir olacağını, davacının dolandırıcılık iddiaları sonucu açılmış olan İstanbul 3.
 
@@ -126,6 +138,8 @@ Davalı ... vekili istinafında, davacı tarafın, teminat senedi olduğunu iddi
 ...'in diğer davalı ...'dan para alacağına karşılık senedi devraldığını savunmasına rağmen böyle bir para alımına dair hiç bir belge sunamaması ve tüm dosya kapsamı göz önünde bulundurulduğunda, davalı ...'in inşaatın yapımı ve işleri hakkında bilgi sahibi olduğu ve senedin teminat senedi olduğunu bilebilecek durumda olduğu, bu nedenle temel ilişkiye dair def'i ve itirazların bu davalıya karşı da ileri sürülebilecekleri, bu davalının somut olayda senedin mücerretliği ilkesinden faydalanamayacağı anlaşıldığından, Mahkemece davacının menfi tespit ve istirdat taleplerinin her iki davalı bakımından da kabulüne dair verilen karar usul ve yasaya uygun bulunmaktadır. Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekillerinin istinaf başvurularının HMK'nın 353/1-b-1. bendi gereğince ayrı ayrı esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 44. HD 2025/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129381200)
 
 …
 
@@ -160,6 +174,8 @@ Bedelsizlik iddiası bir “doğrudan doğruya defi”, kişisel defidir. Burada
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125889700)
 
 Buna göre 124.676,20-TL olarak belirlenen davacı alacağından sözleşme ve protokol gereği 1.014,80-TL ... bedelinin mahsubu ile bakiye 123.661,40-TL alacağa hükmedilmesi gerekirken eksik alacağa hükmedilmesi doğru olmamıştır. Davadan evvel davalı temerrüde düşürülmediğinden dava tarihi itibariyle temerrüt faizi işletilmesi yerindedir.Davacının diğer istemi, sözleşme gereği teminat olarak davalıya verildiği ileri sürülen 500.000-TL bedelli bononun iptaline ilişkin olup, niteliği itibariyle menfi tespit istemini içermektedir.Kambiyo senedi niteliğinde olan bono, düzenlenmesine esas teşkil eden temel ilişkiden bağımsız, karşı edimin ödenmesi şartına bağlanamayan, kayıtsız şartsız bir bedelin ödenmesi taahüdünü içeren mücerret (soyut) bir borç ilişkisini ifade etmektedir. Kambiyo senetlerinde soyutluk prensibinin en önemli işlevi ispat açısından kendisini gösterir. Buna göre, bir kambiyo senediyle borç altına giren kimse, borçlu olmadığını iddia ediyor ise bu hususu ispat etmekle yükümlüdür. Kambiyo senedinin teminat amacıyla verildiği iddiası, temelinde bedelsizliğe dayalı bir iddiadır.
 Ancak kural olarak kambiyo senedinin teminat olarak verilmesi senedin doğrudan bedelsizliğine yol açmaz, teminat altına alınan borcun yerine getirilmesi ve teminat ihtiyacının ortadan kalkması ile senet bedelsiz hâle gelir.Taraflarca imzalanan sözleşmenin teminat başlıklı 7. maddesinde, yüklenicinin sözleşmeden doğan zarar ve cezai şart bedellerinin teminatı olmak üzere tedarikçi (davacı) tarafından yükleniciye 500.000-TL bedelli teminat mektubu verileceği hüküm altına alınmıştır. Yargılama sırasında davacının yemin teklifi üzerine davalı şirket yetkilisince davacıdan teminat mektubu veya teminat senedi alınmadığına dair yemin edilmiştir. Ancak ilk derece mahkemesi karar tarihinden sonra 09.02.2022 tarihinde dava dışı ... tarafından davacı aleyhine kambiyo senedine dayalı takip başlatılmış olup,dayanak bononun incelenmesinde; 07.08.2018 keşide tarihli, keşidecisi davacı, lehtarı davalı şirket olan 500.000-TL bedelli bononun lehtar davalı tarafından şirket yetkilisi ...'a, onun tarafından da ...'a ciro edilerek davacı aleyhine takibe konulduğu anlaşılmaktadır.

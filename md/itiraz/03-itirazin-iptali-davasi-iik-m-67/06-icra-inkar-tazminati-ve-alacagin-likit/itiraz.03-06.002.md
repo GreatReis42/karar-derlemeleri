@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/2703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114407200)
+
 Davacı vekili dava dilekçesinde; müvekkili tarafından iş yeri paket sigorta poliçesi ile sigortalanan ...'da faaliyet gösteren iş yerlerinde hanın ortak yerinde çıkan yangın nedeniyle emtiaların hasar gördüğünü, müvekkilince sigortalılarına hasar tazminatı ödendiğini, yangının çıkmasından sorumlu ... isimli iş yerinin sigortacısı davalı hakkında icra takipleri yapıldığını, davalının takiplere haksız olarak itiraz ettiğini ileri sürerek İstanbul 18. İcra Müdürlüğü'nün 2015/1484, 2015/1485 ve 2015/1486 numaralı takiplere yapılan itirazların iptaline, alacağın %20'si oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 …
 
 ## Yargıtay 3. HD 2024/2509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089668100)
 
 Davacı vekili; davalının, ...
 
@@ -62,6 +66,8 @@ Mahkeme kararının hüküm fıkrasının (2) numaralı bendinde yer alan “As�
 
 ## Yargıtay 6. HD 2024/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094538500)
+
 Davacı vekili dava dilekçesinde; davalı tarafın satın aldığı hizmet ve malzeme için 29 adet fatura ile toplam 1.598.374,00 TL borçlu olduklarını, borcun vadesinde ödenmemesi üzerine alacağın tahsili amacıyla başlatılan İzmir 16.
 
 …
@@ -80,6 +86,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 6. HD 2024/1014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084605100)
+
 Davalı vekili cevap dilekçesinde özetle; davanın müvekkili firmaya değil, ...
 
 …
@@ -95,6 +103,8 @@ Mahkemece yapılan yargılama sonucunda, davanın kabulü ile; İstanbul Anadolu
 İcra inkâr tazminatı, yukarıdaki maddede de belirtildiği gibi İİK’nın 67/II. maddesinde düzenlenmiştir. Bu maddeye göre, bir itirazın iptali davasında, borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, ret veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkûm edilir.
 
 ## Yargıtay 11. HD 2024/505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016958000)
 
 Davacı vekili dava dilekçesinde, müvekkili ile davalı şirket arasında imzalanan 06.10.2011 tarihli sözleşme uyarınca davalının müvekkiline ait iş yerindeki bir kısım malzemeyi çıkardıktan sonra iş yerini en geç 16.03.2012 tarihine kadar teslim etmesi gerektiği halde bunu yerine getirmediğini, davalı cevap dilekçesinde belirtilen tutanakta adı geçen ...'in müvekkili şirket adına taşınmazı teslim alma yetkisinin olmadığını, tutanak içeriğinin gerçeği yansıtmadığını, 8 günlük sürede iş yerinin tesliminin mümkün olmadığını, davalıya keşide edilen ihtarnamenin sonuçsuz kalması üzerine, sözleşmede iş yerinin belirlenen sürede tahliye edilmemesi halinde öngörülen paranın tahsili için başlattıkları icra takibine davalının tümü ile itiraz ettiğini, protesto masrafı yönünden itirazın kabul edildiğini ancak diğer itirazların haksız olduğunu ileri sürerek itirazın iptali ile icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -115,6 +125,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 12. HD 2023/9142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997324000)
+
 Öte yandan, şikayete konu icra dosyası ile ilgili olarak borçlu defalarca kez yargı yoluna başvurmuş, şikayetlerde bulunmuş ve icra dosyasında ödeme emrine itiraz etmiştir. Borçlunun ödeme emri tebliği üzerine yasal süresi içerisinde icra dairesine yapmış olduğu itirazının incelenmesinde; zaman aşımı itirazı, imzaya itiraz ve borca itirazlarını ve ödeme emrine yönelik şikayetlerini ileri sürdüğü itiraz üzerine takibin durduğu, akabinde alacaklı tarafça itirazın iptali davası açıldığı, yapılan yargılama sonunda ... 2.
 Asliye Hukuk Mahkemesince tesis edilen 26/05/2016 tarih, 2014/247 Esas - 2016/351 Karar sayılı karar ile; davanın kısmen kabulü ile davalının itirazının 15.000.000,00 USD Amerikan Doları asıl alacak ve temerrüt tarihi olan 06/07/2012 tarihinden takip tarihine kadar işlemiş 1.228.229,17 USD Amerikan Doları olmak üzere toplam 16.228.229,17 USD Amerikan Doları üzerinden iptali ile takibin bu miktar üzerinden devamına, hüküm altına alınan 15.000.000,00 USD Amerikan dolarının %20'si tutarında (3.000.000,00 USD) icra inkar tazminatının davalıdan alınarak davacıya verilmesi yönünde karar verilmiş olduğu, borçlunun başvurusu üzerine yapılan temyiz incelemesi sonunda Yargıtay 11. Hukuk Dairesi'nin 23.03.2017 tarih, 2016/13131 Esas - 2017/1769 Karar sayılı ilamı ile kararın bozulmasına karar verildiği; bozma sonrasında dosya yeni esasa kaydedilerek yapılan yargılama sonunda ise ... 2. Asliye Hukuk Mahkemesinin 01/11/2018 tarih, 2018/297 Esas - 2018/405 Karar sayılı kararı ile aynı kararda direnilmesine karar verildiği, direnme kararının yeni bir karar olduğu gerekçesiyle Yargıtay Hukuk Genel Kurulu tarafından dosyanın Yargıtay 11. Hukuk Dairesi’ne gönderildiği, Yargıtay 11.
 Hukuk Dairesi’nin 08/11/2019 tarih, 2019/4025 Esas ve 2019/7000 Karar sayılı ilamı ile kararının bozulmasına karar verildiği, tarafların karar düzeltme talebi sonucu yapılan inceleme ile Yargıtay 11. Hukuk Dairesi’nin 23/03/2021 tarih, 2020/1116 Esas ve 2021/2777 Karar sayılı ilamı ile kararın değişik gerekçe ile bozulmasına karar verildiği, ... 2. Asliye Hukuk Mahkemesinin 23/09/2021 tarih, 2021/171 Esas - 2021/330 Karar sayılı kararı ile bozma öncesi kararda direnilmesine dair ikinci kez direnme kararı verildiği, Yargıtay Hukuk Genel Kurulu’nun 29.03.2022 tarih, 2021/11-933 Esas - 2022/389 Karar sayılı ilamı ile direnme kararı uygun bulunarak davalı vekilinin diğer temyiz itirazlarının incelenmesi için dosyanın Yargıtay 11. Hukuk Dairesi’ne gönderilmesine karar verildiği ve neticeten Yargıtay 11.
@@ -125,6 +137,8 @@ Hukuk Dairesi’nin 14.03.2023 tarih, 2023/1030 E. - 2023/1555 K. sayılı ilam�
 Alacaklının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 05/05/2023 tarih ve 2022/3352 E. - 2023/1187 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/4245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019226100)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -149,6 +163,8 @@ Yukarıda “Değerlendirme” bölümünün “2” inci bendinde açıklanan n
 
 ## Yargıtay 5. HD 2023/3068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898427500)
+
 Davacı vekili asıl dosyaya ilişkin dava dilekçesinde; İzmir ili, ... ilçesi, ... Mahallesi 791 ada 26 parsel 1.
 
 …
@@ -164,6 +180,8 @@ Belediyesinde olduğu anlaşıldığından kamulaştırmasız el koyma nedeni il
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920400000)
 
 Davacı vekili dava dilekçesinde; davalının, müvekkili ile arasındaki ticari ilişkiden kaynaklanan faturaya dayalı borcunu ödememesi üzerine alacağın tahsili için başlatılan takibin davalının itirazı üzerine durduğunu belirterek itirazın iptali ile davalı aleyhine %20 oranında icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -185,6 +203,8 @@ Davacı vekilinin icra inkar tazminata yönelik temyiz itirazlarının kabulü i
 
 ## Yargıtay 3. HD 2023/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893352600)
+
 Davacı; dava konusu vinçlere ilişkin davalı şirket ile 01.12.2008 ve 1.8.2009 başlangıç tarihli ve altı ay süreli kira sözleşmeleri imzaladığını, bu kira ilişkisi çerçevesinde düzenlenen faturalar, cari hesap ilişkisi ve ihtarnameler nedeniyle takip tarihi itibariyle 496.333 USD, 130.000 EURO ve 12.154 TL asıl alacak ile sözleşmede yer alan faiz oranıyla birlikte ödenmesi gereken feri alacakların davalı borçlu tarafından ödenmediğini, davalı hakkında başlattığı takibin yapılan itiraz üzerine durduğunu ileri sürerek; itirazın iptaline ve takibin devamına, davalının icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
 …
@@ -200,6 +220,8 @@ Mahkemece; davanın kısmen kabulü ile işlemiş faizleriyle beraber 520.140.10
 İcra inkâr tazminatı 2004 sayılı İcra ve İflas Kanunu'nun 67 nci maddesinde düzenlenmiştir. Söz konusu hükme göre; takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, uygun bir tazminatla mahkûm edilir. İcra inkar tazminatı asıl alacağın feri niteliğinde olup, asıl alacağa bağlı olarak belirlenmektedir.
 
 ## Yargıtay 4. HD 2022/16762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949055400)
 
 Davalı vekili; davacının delilleri arasında yer alan tespit raporunun delil olarak kabul edilemeyeceği, hasarın teminat kapsamında olmadığı, aksi kabulde dahi tazminat miktarının ispatlanması gerektiği, alacağın likit olmadığını belirterek davanın reddini istemiştir.
 

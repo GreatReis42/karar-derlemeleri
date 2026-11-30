@@ -34,6 +34,8 @@ Ankara 2. İcra Müdürlüğü'nün 2019/5730 Esas sayılı icra takibinde; dosy
 
 ## İstanbul BAM 3. HD 2026/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203015700)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu sayacın bulunduğu ... Mahallesi ... Cd.
 
 …
@@ -47,6 +49,8 @@ Maddesinin 1/b bendine göre ilgili kullanım yerinde dağıtım sistemine müda
 gerektiği, davaya konu kaçak elektrik kullanımına ilişkin yerine tekel bayi işletmesi olduğu; mahalde günlük elektrik tüketimi için yönetmelik kapsamında 2 vardiya 14 saat üzerinden yapılan hesaplamada vergili ve cezalı toplum fatura bedelinin 9.868,52 TL olduğu anlaşılmakla takip kapsamında talep edieln 376.148,36 TL kaçak elektrik bedeli; 6.143,75 TL gecikmiş gün faizi; 1.228,75 TL faizin KDVsi olmak üzere toplam 383.520,86 TL takip tutarı yönünden davalının borca ve ferilerine itiraz etmekte haklı olduğu anlaşılmakla davacının davasının kısmen kabulüne, davalının İstanbul 9. İcra Müdürlüğü’nün ... Esas sayılı dosyasında yapılan itirazın 9.868,52 TL üzerinden iptaline, takibin iş bu miktar üzerinden takip talepnamesindeki şartlarla devamına, fazlaya ilişkin talebin reddine karar vermek gerekmiştir. Alacak likit olmayıp yargılamayı gerektirdiğinden davacı lehine icra inkar tazminatı talebinin reddine karar verilerek aşağıdaki şekilde hüküm kuurlmuştur." gerekçeleriyle …
 
 ## İstanbul BAM 44. HD 2026/718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206597700)
 
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İİK'nın 72. maddesi kapsamında, bedelsizlik iddiasına dayalı olarak bonolar yönünden menfi tespit istemine ilişkindir. İlk derece mahkemesi tarafından davacının icra takibinin (önlenmesine) durdurulmasına yönelik ihtiyati tedbir talebinin reddine karar verildiği, davacı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür.Somut olaya uygulanması gereken İcra ve İflas Kanunu'nun (İİK) 72/2 maddesi; ''İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir. '' İİK'nın 72/3.maddesi ise; "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez.
 Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini isteyebilir" şeklinde düzenlenmiş olup HMK'nın 390/3. maddesi gereğince tedbir talep eden taraf, davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır.
@@ -134,6 +138,8 @@ Somut olayda, talebe konu icra takibi dava öncesinde başlamıştır. İİK'nun
 
 ## İstanbul BAM 12. HD 2026/616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205059200)
+
 İstirdat davasında ise menfi tespit davalarından farklı olarak davacı kıymetli evrak üzerinde hak iddia etmektedir. İcra takibinin konusu alacak üzerinde aslında gerçek hamil olduğunu iddia eden kişi lehine çek borçlusunun veya keşidecinin, yatırdığı bedelin alacaklıya ödenmemesine ilişkin bir ihtiyati tedbir kararı verilmesi mümkündür. İstirdat davacısının; kendisi dışında borca itirazı olmayan keşidecinin yatırdığı bedelin de aslında kendisinin hak sahibi olduğu bedelin dosyanın davalısı olan hamil-alacaklıya ödenmemesini talep etme hakkı bulunmaktadır. İstirdat davasında bu şekilde bir ihtiyati tedbir kararı verilmesini yasaklayan yasal düzenleme bulunmamaktadır.
 
 …
@@ -154,6 +160,8 @@ Davacıların istinaf başvuru taleplerinin ESASTAN REDDİNE …
 Esas sayılı dosyasındaki icra takibi nedeniyle icra veznesine hangi yolla olursa olsun girmiş veya girecek her türlü paranın tedbiren davalı ...'a ödenmemesine/verilmemesine talebinin kabulüne...." gerekçesiyle, ihtiyati tedbir talebinin kabulü ile, İİK'nın 72/3.maddesi gereğince dava konusu edilen miktar olan 750.392,12 TL'nin takdiren % 20’i oranındaki 150.078,42 TL nakdi teminat tutarını mahkeme veznesine yatırdığında veya muteber bir bankanın kesin ve süresiz, kayıtsız ve şartsız nitelikteki teminat mektubunu ibraz ettiğinde Ilgın İcra Müdürlüğü ... Esas sayılı dosyasındaki icra takibi nedeniyle icra veznesine hangi yolla olursa olsun girmiş veya girecek her türlü paranın tedbiren davalı ...'a ödenmemesine/verilmemesine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2026/611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203271800)
 
 Davacılar vekili dava dilekçesinde özetle; taraflar arasında, merkezi ...'da bulunan şirketteki davalı hisselerinin davacılara devri amacıyla hisse devir protokolü imzalandığını, porotokole ...
 
@@ -210,6 +218,8 @@ Davacı vekili ihtiyati tedbir talepli dava dilekçesinde özetle; müvekkili ş
 Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200280500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket aleyhine ......İcra Müdürlüğü’nün ... E sayılı takip dosyasında kambiyo senetlerine mahsus örnek 10 ödeme emri düzenlenerek gönderildiğinin öğrenildiğini, ödeme emrinin henüz müvekkiline tebliğ edilmediğini, takipten 01.06.2018 tarihinde .... İcra Müdürlüğü’nün ... talimat nolu dosyası ile uygulanan ihtiyati haciz nedeniyle haberdar olunduğunu ve icra takip dosyasında inceleme yapıldığını, icra takip dosyasının dayanağını oluşturan ...
 

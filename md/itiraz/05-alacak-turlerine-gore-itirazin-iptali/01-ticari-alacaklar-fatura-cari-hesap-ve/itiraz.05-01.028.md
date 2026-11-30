@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177775600)
+
 Davalı vekili cevap dilekçesinde özetle; Davacı taraf ile Müvekkili arasında uzun yıllar süre gelen bir ticari ilişki söz konusu olduğunu, müvekkili şirketin davacı şirketten satın almış olduğu ürünlerle ihalelere girdiğini, hizmetler verdiğini, fakat bu huzurdaki yargılamaya konu olan somut olayda davacı şirketin kötü niyetli ve hukuka aykırı şekilde müvekkil şirketi maddi ve manevi olarak zor durumda sokarak, müvekkili şirketin zararına sebebiyet verdiğini, ödeme dekontları incelendiğinde, ödemenin yapıldığının görüleceğini, müvekkili şirketin ticari defterleri incelendiğinde davacı şirkete hiç bir surette borcu olmadığının açık bir şekilde görüleceğini, müvekkili şirketin ticari defterlerinin ve cari hesaplarının incelenmesini talep ettiklerini, bu hususun dahi davacı şirketin haksız ve kötü niyetle icra takibi başlattığını gözler önüne sereceğini, öncelikle haksız davanın reddine, dava bedelinin %20'sinden az olmamak üzere kötü niyet tazminatına, yargılama giderleri ile vekalet ücretinin davacı üzerine bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -33,6 +35,8 @@ Somut olayda; davacı tarafından davalıya taşıma hizmeti verildiği, verilen
 Davacı tarafından düzenlenen yabancı para içerikli faturalar davalı tarafından da kabul edilerek ticari defterlerine kaydedilmiş, fatura karşılıkları ise fatura tarihindeki kur üzerinden Türk Lirası olarak ödenmiş olup, dava konusu fark ise fatura tarihleri ile fiili ödeme tarihleri arasındaki kur farkından kaynaklanmaktadır. Davacının faturaları yabancı para cinsi üzerinden düzenlenmiş, davalı ödemeleri ise Türk Lirası üzerinden yapmış olmakla, yabancı para üzerinden kurulan temel ilişkide fatura tarihindeki kur ile ödeme tarihindeki kur arasındaki farkın istenebilmesi için, bu konuda bir teamülün varlığı da aranmayacağından, fatura tarihi ile fiili ödeme tarihi arasındaki kur farkının istenebilmesi mümkündür. Bu nedenle davalı vekilinin bu yöndeki istinaf gerekçesi yerinde görülmemiştir"İstanbul BAM, 12. HD., E. 2021/892 K. 2021/963 T. 24.6.2021; "K ur farkı ile ilgili uyuşmazlığa gelince; teklif mektubunda kalıp bedelinin Euro, profil ve işçilik bedellerinin ise USD üzerinden kararlaştırıldığı ve ödeme şekli başlıklı bölümde ödemelerin ne şekilde yapılacağı açıkça belirtilmiştir.
 
 ## İstanbul BAM 12. HD 2025/1621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180200200)
 
 Sonuç olarak, faturanın sözleşmenin ifa safhasıyla ilgili olduğu için TTK’nın 23/2. maddesine göre süresinde itiraz olunmamak suretiyle kabul edildiği varsayılan fatura içeriği ancak sözleşmenin ifa safhasıyla ilgili olarak faturada yer alması olağan sayılan satılan malın cinsi, veya yapılan işin adedi, türü bedeli gibi hususlara ilişkin olabilir. Faturadaki gecikme halinde vade farkı alınacağına ilişkin kayda itiraz edilmemesi, faturada yer almakla birlikte taraflar arasındaki sözleşmede düzenlenmemiş bir hususa ilişkin kaydın da kabul edildiği anlamına gelmez.
 Vade farkı kaydının faturanın zorunlu içeriğinde olmayıp, yasal sürede itiraz edilmedi diye kabul edilmesinin ağır bir sonuç doğuracağı; faturadaki vade farkı uygulanır ibaresinin yazılması halinde TTK nın 23/1. maddesindeki karinenin uygulama alanı bulmayacağı, zira fatura sözleşme olmadığı gibi, faturaya itiraz edilmemesinin de ona sözleşme niteliği vermeyeceği, faturalara (bedelin belli bir sürede ödenmesi halinde vade farkı ödenir.) ibaresinin yazılarak karşı tarafa tebliği ve karşı tarafça TTK nın 23/2. maddesi uyarınca sekiz gün içinde itiraz edilmemesi halinde bu durum sadece fatura münderecatının kesinleşmesi sonucunu doğurup vade farkının davalı yanca kabul edildiği ve istenebileceği anlamına gelmeyeceğine" karar verilmiştir.Anılan içtihadı birleştirme kararı ile, somut olayda olduğu gibi vade farkıdüzenlenmesine ilişkin olan satım faturasında vade farkına ilişkin kayda ve faturaya itiraz edilmemesi halinde kaydın vade farkı talebine hak vermeyeceği, taraflar arasında vade farkı ödeneceğine ilişkin bir sözleşme hükmü veya ticari defterlerinde vade farkı uygulanmasına ilişkin teamül bulunmadığı, teamülden anlaşılması gerekenin taraflar arasındaki ticari ilişkide bu yönde
@@ -46,6 +50,8 @@ Ancak asıl alacağa icra takip tarihinden itibaren aylık %5 oranında vade far
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179839600)
 
 Davalı vekili cevap dilekçesinde özetle; davalı şirketin TMSF'ye devredilmediğini, TMSF'nin kayyum olarak atandığını, davanın TMSF'ye ihbar edilmesi gerektiğini, davacının İstanbul 9.İcra Müdürlüğü ... esas sayılı dosyası ile müvekkili aleyhine icra takibi başlatıldığını, yasal süresi içinde itiraz ettiklerini, TMSF 1.Tahsilat Başkanlığının oluru ile Ticari İktisadi Bütünlük oluşturulmasının uygun bulunduğunu ve davalı şirketi grubu için Ticari İktisadi Bütünlük oluşturulmasına ilişkin karar verildiğini, 5411 sayılı Bankacılık Kanunu'nun 134.maddesi düzenlemesi uyarınca TMSF'ye kayyumluk yetkisi devredilen ve TİB oluşturulması kararı verilen şirketlerin tüm mal ve hakları üzerinde haciz, koruma altına alma ve satış işlemlerinin yapılamayacağı kararı verildiğini, bu nedenle davalı şirket mal varlığı üzerinde hiçbir suretle haciz, muhafaza altına alma ve satış işlemlerinin yapılmayacağının ön görüldüğünü, İstanbul Anadolu 23.İcra Müdürlüğünün ... esas sayılı dosyası kapsamında haciz işlemlerinin yapıldığını, takip tarihi itibariyle müvekkil şirket hakkında TİB kararı verilmesi nedeniyle menkul, gayrimenkul ve her türlü hak ve alacaklar ile üçüncü kişiler nezdindeki varlıkları
 hakkında haciz, muhafaza ve satış işlemlerinin talep edilemeyeceğinden dolayı hacizlerin kaldırıldığını, davacının icra dosyasından feragat ettiğini, icra dosyasına konu senet hakkında ödeme protokolü düzenlenebilmesi için senet aslının müvekkili şirkete iade edilmesi gerektiğini, senedin teslim edilmemesinden dolayı protokolün düzenlenemediğini, protokolün düzenlenmesinin ön şartının senet aslının teslim edilmiş olması gerektiğini savunarak; davanın reddini, %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini, yargılama ve vekalet ücretinin davacı üzerinde bırakılmasını talep ve beyan etmiştir.
@@ -63,6 +69,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## İstanbul BAM 12. HD 2025/1603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174332600)
+
 Dava; üç adet fatura bakiyesi alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 Davaya konu İstanbul Anadolu 10. İcra Dairesinin ... esas sayılı takip dosyasında; davacı alacaklı tarafından davalı aleyhine 28/12/2017 tarihinde 30/09/2017 tarihli 32.040,54- TL bedelli, 30/06/2017 tarihli 26.857,98- TL bedelli fatura ve 31/08/2017 tarihli 35.372,86- TL tutarlı faturadan bakiye kalan 3.542,8- TL tutarındaki faturalar dayanak yapılarak toplam 62.445,60 -TL alacağın tahsili için genel haciz yoluyla ilamsız takip yapıldığı ,davalı borçlu davacı alacaklının 30/06/2017 tarihli 26.857,98- TL tutarındaki faturanın daha önce yine davacı tarafından İstanbul Anadolu 4. İcra Dairesinin ... Esas sayılı dosyası ile icra takibine konulduğunu beyan ederek borcun tamamına ve faize itiraz edilmiştir.Dava dilekçesinde ;davacı tarafından davalı takip borçlusunun icra dosyasına yaptığı itirazında belirttiği 30/06/2017 tarihli 26.857,98- TL bedelli faturayı mahsup ettikten sonra kalan 35.587,62- TL alacağın tahsili için itirazın iptali davası açılmıştır. İstanbul Anadolu 4. İcra Dairesinin ...
@@ -76,6 +84,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESAS
 
 ## İstanbul BAM 12. HD 2025/1570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177407900)
+
 Davalı, poşetlerin ayıplı olduğundan bahisle fatura için aynı bedelli 21/09/2020 tarihli iade faturasını düzenlemiş davalı da bu iade faturasını ticari defterlerine kayıt etmiştir.Davacı, sonrasında davalıya 18/09/2020 tarihli faturayla aynı bedel ve içerikteki 08/10/2020 tarihli faturayı tekrar keşide etmiştir.
 Alınan bilirkişi raporunda, davacının ticari defterlerini inceleme için sunmadığı, fakat davacının sunduğu davalıya ilişkin hesap ekstresinde takip dayanağı 18/09/2020 tarihli fatura, bu fatura için davalının düzenlediği 21/09/2020 tarihli iade faturası ile takip dayanağı faturayla aynı tutar ve içerikli 08/10/2020 tarihli faturanın kayıtlı olduğu, 08/10/2020 tarihli faturaya ilişkin irsaliye bulunmadığı ve cari hesap ekstresinde davacının davalıdan 24.514,50-TL alacaklı göründüğü; davalının usulüne uygun tutulan 2020 yılı ticari defterlerinde takip dayanağı 18/09/2020 ve davalının 21/09/2020 tarihli iade faturasının kayıtlı olduğu, davacının kestiği 08/10/2020 tarihli faturanın kayıtlı olmadığı ve davacıya bir borcu görünmediği; davacının BS kaydında 18/09/2020 ve 08/10/2020, BA kaydında da davalının 21/09/2020 tarihli iade faturasının bildirildiği; davalının BA kaydında 18/09/2020 ve BS kaydında 21/09/2020 tarihli iade faturasının bildirildiği ancak 08/10/2020 tarihli faturanın BA bildiriminin bulunmadığı tespit edilmiştir.Davacı vekili 01/02/2022 havale tarihli dilekçesinin ekinde, Ekim 2020 dönemine ilişkin 20.775-TL tutarlı BS-BA mutabakatını içeren davalıya gönderilmiş
 24/11/2020 tarihli e-postayı ve davalının da bu mutabakatı imzaladığını gösterdiğini iddia ettiği 25/11/2020 tarihli cevabi e-postayı sunmuştur.Davalı temsilcisi 05/04/2022 tarihli duruşmadaki isticvabında, davacıdan alınan ürünlerin ayıplı çıktığı için iade edildiğini, 24/11/2020 tarihli mutabakat belgesindeki imzanın kendisine ait olmadığını, muhasebeciye ait olduğunu, muhasebecinin hatalı işlemler yapması nedeniyle işine son verildiğini ve mutabakat olmadığını beyan etmiştir.
@@ -85,6 +95,8 @@ Davacı eldeki itirazın iptali davasına konu icra takibinde, 18/09/2020 tarihl
 HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/1569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188080000)
 
 Davalı vekili cevap dilekçesinde özetle; takip başlatılırken dayanak belgelerin sunulmadığını, dava açarken sunulan ancak takibe sunulmayan belgelerin, mailler ve irsaliyelerin dikkate alınamayacağını, davanın açılmasında hukuki yararın bulunmadığını, faturalar ile irsaliyelerin uyumsuz olduğunu, davacının edimlerini yerine getirmediğini, alacaklı olduğunu ispat etmesi gerektiğini savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -104,6 +116,8 @@ Dosya kapsamında tarafların ticari defterlerinin incelenmesine ilişkin olarak
 
 ## İstanbul BAM 13. HD 2025/1558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173984500)
+
 Asliye Ticaret Mahkemesi'nde 2018/1359 E. sayılı dosya ile itirazın iptali davasının ikame edildiğini, huzurdaki davanın konusu ise davalı ile müvekkili şirket arasında süre gelen ticari ilişki kapsamında, aynı cari hesaptan kaynaklı alacağın tahsili amacıyla, İstanbul 5. İcra Müdürlüğü'nün ... E. sayılı dosyasında başlatılan takibe yönelik yapılan itirazın iptali olduğundan, 6100 sayılı yasanın 166. maddesi ve usul ekonomisi gereği dava konusu, taraflar ve dayanak belgeler arasında bağlantı bulunduğundan, huzurdaki davanın, İstanbul 19. Asliye Ticaret Mahkemesi'nin 2018/1359 E. sayılı dosyası ile birleştirilmesini talep ettiklerini, müvekkili şirket tarafından 3.750,35 TL cari hesaptan kaynaklı alacağın tahsili amacıyla İstanbul 32. İcra Müdürlüğü'nde ... E. sayılı dosya ile icra takibi başlatıldığını, akabinde davacı tarafça İstanbul 5. İcra Müdürlüğü'nün ...
 
 …
@@ -111,6 +125,8 @@ Asliye Ticaret Mahkemesi'nde 2018/1359 E. sayılı dosya ile itirazın iptali da
 Asıl davada davacı-birleşen davada davalının asıl davaya yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 341. ve 352/1. maddeleri gereğince USULDEN REDDİNE, 2-Asıl davada davacı-birleşen davada davalının birleşen davaya yönelik istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177134200)
 
 Davacı vekili, dava dilekçesinde özetle; Müvekkilinin, ... A.Ş.'den davalılardan doğan hak ve alacakları temlik aldığını, ... ... San. ve Tic.
 

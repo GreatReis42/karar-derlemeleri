@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/1065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859768900)
+
 Kambiyo senedinin teminat senedi olarak verildiğini iddia eden bu hususu yazılı belge ile ispatlamalıdır. Senedin teminat amaçlı verildiğinin kabul edilebilmesi için, neyin teminatı olarak verildiğinin açıkça yazılması gerekir.(YHGK 06.03.2013 tarih ve E:2012/12-768 - K:2013/312 ). Temel borç ilişkisindeki bir edimin teminatı olarak düzenlenen kambiyo senetlerinde, teminat ettikleri husus gerçekleşinceye kadar geçici bedelsizlik, gerçekleşince kesin bedelsizlik söz konusudur. Eğer teminat ettikleri husus gerçekleşmez ise senette bedelsizlik ortadan kalkacaktır. (YHGK 'nun 19/04/2022 tarih ve E: 2019/(19)11-449 -K: 2022/569 )Türk Medeni Kanunu’nun 6. Maddesi; “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür” hükmünü içermektedir. Yine HMK’nın 190/1. maddesine göre ise, ispat yükü, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Öte yandan ispat yüküyle ilgili kanunda açık bir hüküm bulunması halinde öncelikle ona bakılmalıdır. İspat yüküne ilişkin bu genel kural menfi tespit davaları için de geçerlidir.
 Bono nedeni ile borçlu olunmadığının tespitini içeren davada ispat yükü kural olarak senedin bedelsiz olduğunu iddia eden tarafa aittir. Davaya konu bono metninde teminat amaçlı olarak verildiğine yönelik bir açıklama yoktur. Bononun teminat olarak verildiği iddiasının 6100 sayılı HMK'nun 200 ve 201 maddeleri uyarınca yazılı delillerle kanıtlanması gerekmektedir. Yerleşik Yargıtay uygulamasına göre senedin teminat senedi olarak verildiği iddiasının senede açıkça atıf yapan bir sözleşme ile de ispatı mümkündür.Somut olayda, Davacı ... ile davalı arasında düzenlenen İşletme sözleşmesinin 10.4 Maddesinde "işletmeci sözleşmenin imzalanmasını takiben toplam değeri 500.000 TL olan iki adet teminat mektubu verecektir. Teminatın 250.000 TL tutarındaki kısmını otelin açılışına bir ay kalıncaya kadar kiralayana teslim edecektir. Diğer teminat mektubu olan 250.000 TL tutarındaki teminat mektubunun 31.12.2014 tarihine kadar teslimi yapılmadığı takdirde ihbara gerek kalmaksızın sözleşme kendiliğinden fesih edilmiş sayılacaktır." düzenlemesi bulunmaktadır.
 
@@ -52,6 +54,8 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777886200)
+
 Bedelsizlik iddiası, 6102 sayılı Türk Ticaret Kanunu’nun (6102 Sayılı TTK) 687. maddesi anlamında bir kişisel def’idir. Bedelsizlik bir kişisel def’i olduğundan düzenleyen tarafından kural olarak ancak senet lehtarına karşı ileri sürülebilir. Ancak borçlu, hamilin senedi bilerek kendi zararına devraldığını kanıtlamak şartıyla hamile karşı da bedelsizlik def’ini ileri sürebilir. Kambiyo senedinin teminat amacıyla verildiği iddiası temelinde bedelsizliğe dayalı bir iddiadır. Bu durumda davacının senetlerin bedelsiz olduklarını dava değeri itibarıyla kesin delille kanıtlaması gerekmektedir. Zira bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf o vakıayı ispat etmelidir. İspat yüküne ilişkin bu genel kural, menfi tespit davaları için de geçerlidir. Yani, menfi tespit davalarında da tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, bu genel kural uygulanacaktır. Bu davalarda da bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf o vakıayı ispat etmelidir. Diğer bir değişle, alacaklı olduğunu iddia eden kişi borcunun dayandığı hukuki sebebi ve onun geçerli olduğunu ispat etmek zorundadır.
 Ancak alacaklı bonoya dayalı alacağını talep ettiğinde ispat soyutluğu karinesi sebebiyle sebep göstermek zorunda değildir. Alacağını bonoyu sunarak iddiasını ispatlamış kabul edilmektedir. Artık borcunun olmadığını ispatlamak zorunda olan borçludur. Bu açıklamalar ışığında dosya kapsamı itibarıyla 6100 Sayılı HMK'nın 200. ve 201. maddelerine göre bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin, yapıldıkları zamanki miktar veya değerleri ikibinbeşyüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 
@@ -62,6 +66,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## Kayseri BAM 4. HD 2022/889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782801000)
+
 DAVACI KARŞI DAVALININ KARŞI DAVAYA CEVABI: Davacı vekili, karşı davaya cevap dilekçesinde özetle; müteahhit firmanın binayı tamamen bitirdiği gerekçesiyle ...
 
 …
@@ -71,6 +77,8 @@ Maddesinde taşeron firmanın tapuları erken alması halinde iş sahibine 135.0
 TL üzerinden karar verilmesinin hatalı olduğu görülmektedir.
 
 ## İstanbul BAM 12. HD 2022/877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779142600)
 
 …
 
@@ -83,6 +91,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı ... Ltd. Şti. vekilinin isti
 
 ## İstanbul BAM 54. HD 2022/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852126400)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Yasal dayanak:Hukuk Muhakemeleri Kanunu; 4,190, 191. maddeleri, Türk Medeni Kanunu 6. maddesi, Türk Borçlar Kanunu 299 vd maddeleri, Yargılama konusu olayda: Davacılar vekili dava dilekçesinde; davalı alacaklı tarafından, müvekkilleri aleyhine, İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı dosyasından takip başlatıldığını, söz konusu takibin durdurulması taleplerinin İstanbul Anadolu 5. İcra Hukuk Mahkemesinin 2022/252 esas sayılı dosyasından reddedildiğini, müvekkillerinin davalı şirkete herhangi bir borçlarının bulunmadığını, takibe dayanak senedin teminat senedi olduğunu, müvekkili ... açısından ise husumet itirazlarının bulunduğunu, müvekkili şirket ile davalı şirket arasında yapılan iskele kiralama sözleşmesinin m bendinde teminat kararlaştırıldığını ve teminat senedinin sözleşmenin eki olarak düzenlendiğini, senedin boş olarak düzenlendiğini, davalı tarafından sonradan doldurulduğunu, söz konusu senedin teminat senedi olması sebebiyle müvekkillerinin herhangi bir borcu bulunmadığını, senedin düzenleme tarihi içermediğini belirterek, müvekkillerinin İstanbul Anadolu ...
 İcra Müdürlüğünün ... esas sayılı icra takibi ve dayanak senet sebebiyle borçlu olmadığının tespitine, %20 'den az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir. Davalı vekili sunmuş olduğu cevap dilekçesinde; davacı ...nin senedin tanzim edildiği tarihte diğer borçlu davacı şirketin yetkilisi olduğunu, davacı tarafından şirket kaşesi dışına atılan imzadan bizatihi kendisinin sorumlu olduğunu, aval olarak senetten sorumlu olduğunu, takibe dayanak olan senedin teminat senedi olmadığını, üzerinde teminat senedi olduğuna dair herhangi bir ifadenin yer almadığını, senet incelendiğinde, senedin düzenleme tarihi içerdiğinin görüleceğini, davacıların takip konusu senet kapsamında iskelenin hasarsız ve eksiksiz teslim edilmesi sebebiyle müvekkili şirkete borçlarının bulunmadığı yönündeki iddianın kabulünün mümkün olmadığını, takip konusu senette mücerretlik ilkesinin söz konusu olduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.Mahkemece; İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 2020/235 değişik iş esas sayılı dosya örneği ile İstanbul Anadolu ...
 İcra Müdürlüğünün ... esas sayılı dosya örneği dosya arasına alınmış ve ''taraflar arasında kira sözleşmesi olduğu hususunda ihtilaf bulunmadığı, kira sözleşmesinde senetten bahsedilmesi gözetildiğinde taraflar arasındaki uyuşmazlığın kira ilişkisinden kaynaklandığı, bu haliyle mahkemenin görevsiz olduğu'' gerekçesiyle davanın mahkemenin görevsizliği nedeniyle usulden reddine, dosyanın görevli İstanbul Anadolu Nöbetçi Sulh Hukuk Mahkemesine gönderilmesine karar verilmiştir. Dava, kambiyo senedine dayalı olarak başlatılan icra takibine konu edilen senedin teminat amaçlı olarak verildiği iddiası ile açılan menfi tespit davasıdır.HMK'nın 4. maddesine göre, kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalarda Sulh Hukuk Mahkemeleri görevlidir.Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine, ya da re'sen gözetilmesi gerekmektedir.
@@ -91,6 +101,8 @@ Davacı şirketin davalı ile yapmış oldukları 02/11/2019 tarihli iskele kira
 H Ü K Ü M:Yukarıda açıklanan nedenlerle,Davalının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752273200)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -102,6 +114,8 @@ Hamil olan davalı ...'nın bu bonoyu davacının zararına, kötüniyetle iktis
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Gebze Asliye Ticaret Mahkemesi'nin 27/03/2018 tarih ve 2017/303 E., 2018/285 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733413100)
 
 Davacı tarafın ıslah dilekçesi kapsamı nazara alındığında; senedin hatır senedi olarak düzenlendiği iddiasını tekrarla, düzenlenmesi sırasında iradesinin sakatlandığını, "rıza hilafına" elden çıktığını iddia ederek, dava sebebini ıslah etmiş, senedin bedelsiz olduğu iddiasını ve menfi tespit netice-i talebini değiştirmediğinden HMK 181. maddesinde belirtilen kısmi ıslah niteliğindedir.Mahkemece,; Takip ve davaya konu senedin bono vasfında olduğundan, mücerretlik ilkesinin geçerli olduğu, davacının hatır senedi olarak düzenlendiğini, teminat olarak verildiğini kesin delillerle kanıtlaması gerektiği, bu konuda yazılı delil sunulmamış olduğu, dava konusu bonoda davalının lehtar olarak adının bulunduğu dikkate alındığında, ıslah dilekçesi ile ileri sürülen "davalı tarafından hileyle ele geçirildiği" iddiasının dinlenemeyeceği, davacının davaya konu iddialarını kanıtlayamadığı, dava dilekçesinde yemin deliline dayanıldığından yemin teklif hakkının hatırlatıldığı, davacı tarafça davalıya yemin teklif edildiği, davalının usulüne uygun yemin ederek, davaya konu senedin nakit karşılığı alındığını, hatır senedi olmadığını beyan ettiğinden, kanıtlanamayan davanın reddine karar verilmiştir.
 Mahkemece senedin hatır senedi olduğu belirtildiğinden, senedin ticari ilişkide teminat olarak kullanılmak üzere düzenlendiği ilk dava dilekçesi dışında ıslah dilekçesinde de belirtildiğinden, ıslah dilekçesinden öncesine ilişkin sebeplere dayanılarak gerekçe oluşturulduğuna ilişkin istinaf sebebinin reddine karar verilmesi gerekmiştir. İddia ediliş şekline göre davacının öncelikle senedin hatır senedi olduğunu, düzenlemesi sırasında iradesinin sakatlandığını ve takiben elinden rızası hilafına çıktığını kanıtlaması gerekir. Kambiyo senetleri, kural olarak mevcut bir borç için düzenlendiklerinden, teminat maksadıyla düzenlenmeleri istisnaidir ve bu durumun da soyutlukla yakından ilişkisi bulunmaktadır. Bono metnine teminat amacıyla verildiğinin yazılması hâlinde senedin soyutluğu ortadan kalkmakta ve devir kabiliyeti sınırlanmakta, bu ibarenin yazılmaması hâlinde ise keşidecinin teminat iddiasının ispatlanması, lehdarla sınırlı olmak üzere, yazılı delile ihtiyaç göstermektedir.
@@ -125,6 +139,8 @@ Ancak söz konusu belgede geçmişte alınan tarihsiz teminat çeklerinin ayrın
 Taraf vekillerinin istinaf başvurularının HMK'nun 353/1-b/1 maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722468200)
 
 Ticaret Limited Şirketi'nden hırsızlık iddiası ile işten çıkarıldığı sırada, tarafından açılacak herhangi bir işçilik alacağı davasında kendisini garantiye almak için davalı tarafça depoya kilitlenmek suretiyle bono ve içeriğini bilmediği bir kısım evraklara imza attırıldığından, hırsızlık olayı ile ilgisi olmadığından, imzalatılan bono dayanak gösterilerek başlatılan İstanbul ... İcra Müdürlüğü'nün ...E sayılı takip dosyasından dolayı davalı tarafa borçlu olmadığının tespitine ilişkindir. Mahkemece, davanın, davalı işveren tarafından işçi alacaklarına ilişkin almış olduğu teminat senedinden borçlu olmadığının tespitine ilişkin olduğu, senedin teminat senedi olduğu iddiası işçi ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle doğan bir uyuşmazlık olduğu, uyuşmazlığın çözümünde iş mahkemeleri görevli olacağından davanın görev şartı yokluğu nedeni ile usulden reddine karar verilmiş olup karar yukarıdaki sebeplerle istinaf edilmiştir. İş Mahkemelerinin görev alanını belirleyen 5521 Sayılı İş Mahkemeleri Yasası'nın 1. maddesinde;
 " İş Kanunu'na göre işçi sayılan kimselerle ( o kanunu değiştiren 2. maddenin Ç, D ve E fıkralarında istisna edilen işlerde çalışanlar hariç) işveren veya işveren vekilleri arasında iş aktinden veya İş Kanunu'na dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözülmesi ile görevli olarak lüzum görülen yerlerde iş mahkemeleri kurulur." düzenlemesi mevcuttur. Yasal düzenleme uyarınca bir davanın iş mahkemesinde görülebilmesi için, davanın iş akdinden veya iş kanunundan doğması, taraflarının işçi ve işveren veya işveren vekili olması gerekir. Yargıtay 7 HD'nin 30/04/2015 tarihli 2015/4788-7757 esas ve karar sayılı kararında da belirtildiği üzere; tüzel kişiler, soyut birer varlık olduklarından iradesini oluşturacak ve oluşan iradeyi açıklayacak organları vardır. Limited şirketin icra işlerini yapmak ve ortaklığı temsil etmek üzere ortaklığa müdür veya müdürler atanabilir. Limited ortaklık sözleşmesinde ortaklığın idare ve temsili ayrıntılı biçimde gösterilebilir. Sözleşmede aksi kararlaştırılmış olmadıkça, ortaklar hep birlikte müdür sıfatıya ortaklık işlerini idare ve temsile yetkilidir.

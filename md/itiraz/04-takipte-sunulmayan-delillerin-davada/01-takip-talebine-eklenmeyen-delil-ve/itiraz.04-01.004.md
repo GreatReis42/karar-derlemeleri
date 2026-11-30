@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2017/2988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/321357300)
+
 Somut olayda, ... 4. Asliye Hukuk Mahkemesi'nin 2014/482 Esas sayılı itirazın iptali isteminin kabulüne yönelik kısa kararın takip dosyasına sunularak, takibin devamı ile haciz yapılması talep olunmuş, icra müdürlüğünce talep doğrultusunda işlem yapıldığı görülmüştür.
 
 …
@@ -29,6 +31,8 @@ Somut olayda, ... 4. Asliye Hukuk Mahkemesi'nin 2014/482 Esas sayılı itirazın
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2017/2052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324710400)
 
 Davacı vekili, müvekkilinin tüzel kişiliği kaldırılan ... Belediyesi'ne verdiği taşıma hizmeti faturasının ödenmediğini, 6360 sayılı Kanun'un Geçici 2/2-a maddesi uyarınca tüzel kişiliği kaldırılan belediyelerin borçlarının ...'ne devredildiğini, taşıma ücretinin tahsili için davalı aleyhine başlatılan icra takibine yapılan itirazın haksız olduğunu ileri sürerek itirazın iptalini ve icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
@@ -44,6 +48,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün tem
 
 ## Yargıtay 10. HD 2017/1836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354461200)
+
 Eldeki davada, geri çevirme kararımızdan sonra gelen belgelerden, davacı Kurum tarafından 08.07.2013 tarihli iç yazışma gereğince davalının takibe itirazının bulunduğu ve takibin de 27.05.2013 tarihi itibariyle durdurulması nedeniyle eldeki davanın açıldığı anlaşılmakta ise de, aslen davalının takip aşamasında icra Dairesinin yaptığı işleme karşı şikâyet yoluna başvurmasından sonra, davalının takipte ödeme emrini tebliğ tarihinin 15.06.2012 olarak belirlendiği, davalının ise 02.07.2012 tarihinde itiraz etmesi ile takip dosyası içerisinde de kısmen tahsilâtların devam ettiği ve sonuç olarak takibin durmadığının anlaşılması karşısında mahkemece bu durumun dikkate alınması gerekirken yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
 
 …
@@ -51,6 +57,8 @@ Eldeki davada, geri çevirme kararımızdan sonra gelen belgelerden, davacı Kur
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/5103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280637400)
 
 Davacı vekili, taraflar arasında imzalanan hizmet sözleşmesi uyarınca müvekkilinin, davalı tarafa, teknik destek, denetim, güvenlik ve danışma hizmetleri vermeyi üstlendiğini, müvekkilinin tüm edimlerini yerine getirmesine rağmen, sözleşmenin, davalı tarafından, 23.11.2010 tarihinde, 28.02.2011 tarihinden geçerli olmak üzere ve sebepsiz olarak, alacaklar ödenmeksizin feshedildiğini, müvekkilince sözleşmeden doğan alacakların fatura edilerek davalıya gönderildiğini, ancak faturaların davalı tarafça iade edildiğini, bunun üzerine... sayılı dosyası ile başlatılan icra takibinin 8.944,39 TL'lik kısmına davalı tarafından haksız olarak itiraz edildiğini ileri sürerek, takip konusu alacağın 8.944,39 TL'lik kısma yönelik itirazın iptali ile % 40 oranda icra inkâr tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -66,6 +74,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 19. HD 2016/5074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230715200)
+
 Davacı vekili, müvekkili banka ile dava dışı...'ne 20/04/2004 tarihinde 100.000,00 TL bedelli genel kredi taahhütnamesine istinaden kredi kullandırıldığını, davalının söz konusu kredi taahhütnamesinde müşterek borçlu ve müteselsil kefil sıfatının bulunduğunu, borcun ödenmemesi üzerine icra takibine geçildiğini, itiraz üzerine takibin durduğunu ileri sürerek davalının itirazının iptaline, takibin devamına, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı, dava dışı şirketin 2004 yılında kullandığı krediye kefil olduğunu, kredinin ödendiğini, 2006 yılında dava dışı şirketin hissedarlığından ayrıldığını, 2010 yılında kullandırılan krediden haberinin olmadığını, borcu bulunmadığını savunarak, davanın reddini istemiştir.
@@ -78,6 +88,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2016/1344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216800500)
+
 Somut olayda da Asliye Hukuk Mahkemesi'nin 13.01.2015 tarihli, 2010/310 Esas – 2015/8 Karar sayılı ilamının itirazın iptaline ilişkin kısmı eda hükmünü içermeyip itirazla duran takibin devamını sağlayan bir karar niteliğindedir. Kaldı ki eda hükmü içerdiği düşünülse bile ödeme emrinde istenen miktarları aşan kısım yönünden alacaklının yeni bir takip yapması gerekirdi. Bu nedenle söz konusu ilam, ilgili takip dosyasına sunularak takibin devamı sağlanmalıdır.
 
 …
@@ -86,6 +98,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/29959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/163895500)
+
 Somut olayda, ... Asliye Ticaret Mahkemesi'nin 2014/720 Esas, sayılı itirazın iptali isteminin kabulüne yönelik kısa kararın icra takip dosyasına sunularak, dosyanın yenilenmesi ile haciz yapılması talep olunmuş, talep doğrultusunda işlem yapıldığı görülmüştür. İtirazın iptali ile ilgili kısa karara ilişkin duruşma tutanağı HMK'nun 297. maddesindeki unsurları taşımadığı ve dolayısıyla itirazın iptaline dair ilam niteliğinde sayılamayacağı için gerekçeli karar ibraz edilmeden, duran takibin kısa karar ile devamının sağlanması olanaklı değildir.
 
 …
@@ -93,6 +107,8 @@ Somut olayda, ... Asliye Ticaret Mahkemesi'nin 2014/720 Esas, sayılı itirazın
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/29150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129773600)
 
 Somut olayda icra dosyasında, borçlu S.. S.. adına ödeme emrinin ilk olarak takip talebinde gösterilen adresine tebliğe çıkarıldığı, bu tebligatın adresten taşındığı açıklaması ile bila tebliğ iade edilmesi üzerine, alacaklının talebi ile borçlunun mernis adresine bu kez tebliğ zarfı üzerine "mernis adresi" olduğu yazılarak posta memuru tarafından T.K.'nun 21/2. maddesine göre 20.01.2015 tarihinde tebliğ edildiği, tebliği çıkaran merci tarafından bu adresin muhatabın adres kayıt sistemindeki adresi olduğu için tebligatın TK.'nun 21/2. maddesine göre tebliğ edilmesi gerektiğine ilişkin bir şerhin verilmediği anlaşılmıştır. Sözkonusu tebligat bu hali ile 7201 sayılı Tebligat Kanununun 21/2 maddesi ile Tebligat Yönetmeliği'nin 16/2. maddesi hükümlerine uygun yapılmadığından usulsüzdür.
 
@@ -104,6 +120,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/27632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130599500)
+
 Yukarıda değinilen yasal düzenlemeler gereğince, ülkemizin ve Almanya'nın 3028 sayılı Kanun ile onaylanması uygun bulunan Yabancı Resmi Belgelerin Tasdiki Mecburiyetinin Kaldırılması Sözleşmesi'nin tarafı olduğu, yabancı devlet makamlarınca düzenlenen şikayete konu vekaletnamenin Türkiye'de kullanılabilmesi için Türk makamlarının onayına gerek olmadığı gibi, icra müdürlüğünce borçlu vekiline gönderilmesine karar verilen muhtıra tebliğ edilmeden önce 24.4.2015 tarihinde apostil şerhli vekaletnamenin alacaklı vekilince takip dosyasına sunulduğu anlaşılmıştır.
 
 …
@@ -112,6 +130,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2015/26544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130039100)
+
 Somut olayda, Beykoz İcra Hukuk Mahkemesi'nin 2014/153 Esas, 2014/410 Karar sayılı itirazın kaldırılması isteminin kabulüne yönelik kısa kararın icra takip dosyasına sunularak, haciz ve dosya kapak hesabı yapılması talep olunmuş, dosya kapak hesabının ve hacizlerin de bu talep doğrultusunda yapıldığı görülmüştür. İtirazın kaldırılması ile ilgili kısa karara ilişkin duruşma tutanağı HMK'nun 297 maddesindeki unsurları taşımadığı ve dolayısıyla itirazın kaldırılmasına dair ilam niteliğinde sayılamayacağı için gerekçeli karar ibraz edilmeden, duran takibin kısa karar ile devamının sağlanması olanaklı değildir.
 
 …
@@ -119,6 +139,8 @@ Somut olayda, Beykoz İcra Hukuk Mahkemesi'nin 2014/153 Esas, 2014/410 Karar say
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 4. HD 2015/13909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144888000)
 
 Davacı, davalı tarafından aleyhine başlatılan icra takibi kapsamında, emekli maaşına haciz konularak kesinti yapıldığını, haksız kesintinin iadesi için davalı hakkında başlattığı icra takibinin davalının itirazı üzerine durduğunu belirterek, itirazın iptali ile takibine devamına karar verilmesini talep etmiştir.
 
@@ -134,6 +156,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda (2-a-b) numaralı bentlerde gösterile
 
 ## Yargıtay 23. HD 2015/6488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119829700)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre; şikayetçi tarafça şikayet dışı borçlu H.....hakkında ipoteğin paraya çevrilmesi yoluyla ilamlı takip başlatıldığı, takibin kesinleşmesi üzerine borçlu adına kayıtlı taşınmazın 10.12.2014 tarihinde açık arttırma yoluyla satıldığı, icra müdürlüğünce satış bedelinin şikayetçi ipotek alacaklısı ile şikayet olunan vergi dairesi arasında paylaştırıldığı, takibe dayanak 08.10.2010 tarih 16724 yevmiye sayılı ipotek akit tablosu incelendiğinde söz konusu ipoteğin 190.000,00 TL bedelli ve üst sınır ipoteği olduğu, takip konusu alacak miktarının 41.465,14 TL olduğu, satış tarihi itibariyle alacak miktarının 53.425,42 TL 'ye ulaştığı, söz konusu satış bedelinden kalan miktarın ise yani paylaşıma konu miktarın ise 130.746,00 TL olduğu, bu miktarın 53.425,42 TL'sinin şikayetçi ipotek alacaklısına, kalan 77.302,58 TL'sinin ise 2. sırada haczi bulunan şikayet olunana ödenmesine karar verildiği, üst sınır ipoteğinde limit dahilinde şikayetçi bankanın kalan asıl alacakları ve fer'ileri toplamı için ayrı bir icra takibi yapıp haciz koydurmasına gerek kalmaksızın alacağının ilk sırada ödenmesinin mümkün bulunduğu, bu nedenle icra müdürlüğünün
 25.12.2014 günlü sıra cetvelindeki gerekçesinin usulüne uygun olmadığı gerekçesiyle, şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir.
 
@@ -148,6 +172,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin tüm temyiz 
 
 ## Yargıtay 12. HD 2015/6200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179962500)
+
 Somut olayda. Antalya 5. Asliye Ticaret Mahkemesi'nin 2012/325 Esas, 2014/126 Karar sayılı itirazın iptali davasının kabulüne yönelik kısa kararın 25.03.2014 tarihinde verildiği, gerekçeli kararın ise 11.04.2014 tarihinde yazıldığı, takip dosyasındaki haciz taleplerinin ise 28.03.2014, 31.02.2014 ve 04.04.2014 tarihli olduğu ve hacizlerin de bu talepler doğrultusunda yapıldığı görülmüştür. Dolayısıyla, haciz taleplerinin, gerekçeli karar yazım tarihinden önce olduğu bir başka deyişle Antalya 5. Asliye Ticaret Mahkemesinin 2012/325 Esas sayılı dosyasındaki kısa karar takip dosyasına sunularak haciz işlemleri yapıldığı anlaşılmakla; İtirazın iptali ile ilgili kısa kararına ilişkin duruşma tutanağı. HMK'nun 297 maddesindeki unsurları taşımadığı ve dolayısıyla itirazın iptaline dair ilam niteliğinde sayılamayacağı için gerekçeli karar ibraz edilmeden, duran takibin kısa karar ile devamının sağlanması olanaklı değildir.
 
 …
@@ -155,6 +181,8 @@ Somut olayda. Antalya 5. Asliye Ticaret Mahkemesi'nin 2012/325 Esas, 2014/126 Ka
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2015/2449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201532300)
 
 Davacı vekili, davalı kooperatifin, müvekkilinin alt birliği olduğunu, anasözleşmesinin 11. maddenin (f) bendi uyarınca davalının “sulama bedellerinin %2’si kadar miktarı üst birlik hesabına yatırma yükümlülüğünün bulunduğunu," bu hüküm nedeniyle 2005, 2006, 2007, 2008 ve 2009 yılları için borç tahakkuk ettirilmesine rağmen ödenmemesi üzerine davalı hakkında icra takibi başlatıldığını ancak davalının takibe haksız olarak itiraz ettiğini ileri sürerek, davalının itirazının iptaline ile %40 icra inkâr tazminatının ve %10 para cezasının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -167,6 +195,8 @@ b-Dava, sulama bedelinin tahsiline yönelik takibe itirazın iptali istemine ili
 SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (1-a) no'lu bentte davacı vekilinin, (2-b) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201456600)
 
 Davacı vekili, müvekkili kooperatifin üyesi olan davalının, bir kısım aidat, yol ve yalıtım katkı payını ödememesi üzerine 5.075 TL'lik miktar üzerinden icra takibi başlattıklarını ancak davalının haksız itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile alacağın %20'si oranında icra inkâr tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -184,11 +214,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, taraf vekillerini
 
 ## Yargıtay 12. HD 2014/30475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86167100)
+
 Somut olayda, takip dayanağı belgelerin takip talebine eklenmediği ve nitelikleri itibariyle İİK'nun 68/1. maddesinde yer alan ve alacaklıya genel haciz yolu ile takip yapma imkanı tanıyan mücerret borç ikrarını içeren bir belge olmadığı anlaşılmaktadır. Borçlu tarafından da hukuki ilişkinin varlığı ve borç kabul edilmediğine göre, mahkemece, itirazın kaldırılması talebinin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/28834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84937600)
 
 Somut olayda da, borçlunun icra mahkemesine başvurusu, İİK'nun 16. maddesi uyarınca, itirazın iptali davasının kabulüne ile ilişkin kararın taraflarınca tehiri icra talepli temyiz edilmesi ve takip dosyasına sunulan teminat mektubu nedeniyle hacizlerin kaldırılmasına yönelik şikayet olup yukarıda yapılan açıklamalar ışığında ve şikayetin niteliği itibariyle mahkemece yapılması gereken iş; duruşma açarak tarafların delillerini toplamak ve oluşacak sonuca göre şikayet hakkında bir karar vermektir.
 
@@ -198,6 +232,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 8. HD 2014/14838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98731000)
+
 Bu durumda, Mahkemece, takip dayanağı ilamda tahsili istenen alacak kalemi yönünde eda hükmünün bulunmadığı ilamlı icra takibine konu edilemeyeceği, ancak önceki takip dosyasına sunularak o dosya üzerinde takibe devam edilebileceği nazara alınarak, şikayetin kabulü ile takibin iptaline karar verilmesi yerine, yazılı gerekçeyle şikayetin reddi yönünde hüküm kurulması isabetsizdir.
 
 …
@@ -205,6 +241,8 @@ Bu durumda, Mahkemece, takip dayanağı ilamda tahsili istenen alacak kalemi yö
 SONUÇ: Borçlunun temyiz isteminin kabulü ile Mahkeme kararının yukarıda açıklanan nedenle İİK'nun 366 ve HMK'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/10937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107267100)
 
 Mahkemece yapılan yargılama sonunda, toplanan deliller, alınan bilirkişi raporuna göre davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 
@@ -217,6 +255,8 @@ Asıl kredi borçlusunun mirasçıları ile ipotek borçlusu aleyhine birlikte t
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/2710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107066900)
 
 Davacı vekili, davalı şirket ile müvekkili şirket arasındaki ticari ilişki dolayısı ile davalının fatura karşılığında müvekkilinden ürün aldığını, takip tarihi itibariyle ödenmesi gereken toplam 1.837,39-TL tutarın ödenmediğini, bu nedenle davalı aleyhine İstanbul 36.
 
@@ -234,6 +274,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2013/22709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52400700)
+
 Somut olayda, alacaklı tarafından takip dayanağı senedin onaylı örneğinin takip talebine eklendiği ve senet aslının ceza davası nedeniyle C.Savcılığı emanetinde bulunduğunun bildirildiği görülmektedir. Bu durumda takip talebinde İİK.nun 58. maddesine aykırılık bulunmamaktadır.
 
 …
@@ -241,6 +283,8 @@ Somut olayda, alacaklı tarafından takip dayanağı senedin onaylı örneğinin
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/8943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53080500)
 
 Somut olayda; takip dosyasına ibraz edilen Niğde 1. noterliğinin 25.09.2000 tarih ve 11991 yevmiye numara ile aynı noterliğin 18.12.2003 tarih ve 12999 yevmiye numaralı vekaletnameler ile Av. E. K.'nun vekil tayin edilmiş, aynı vekil tarafından 10.02.2009 tarihli mal beyanı dilekçesi takip dosyasına sunulmuş, Niğde 2. Asliye Hukuk Mahkemesi'de açılan itirazın iptali davasında şikayetçiyi vekil olarak temsil etmiştir. Bu durumda borçlunun icra takip dosyasında vekil ile temsil edildiği anlaşılmış olmakla, satış ilanının da vekile tebliği yukarıda açıklanan yasa hükümleri uyarınca zorunludur.
 
@@ -250,11 +294,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2012/29666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60286900)
+
 O halde, mahkemece, borçlu itirazını kısmen ödeme olgusuna dayandırmakla borç doğuran hukuki ilişkiyi kabul etmiş ise de, alacaklı tarafından sunulan sözleşme başlıklı belgelerde, Kadıköy İcra Dairelerinin yetkisinin kabul edildiği, ancak, takip talebine eklenmediği ve borçluya tebliğ edilmediği nazarı itibara alınarak, öncelikle anılan belgelere ve belgelerdeki imzaya ilişkin borçlunun beyanı alınmak suretiyle oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile yetki itirazının kaldırılması isteminin reddi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2012/7473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804648300)
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
@@ -265,6 +313,8 @@ Davaya konu icra takip dosyasına sunulan itiraz dilekçesinin incelenmesi sonuc
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/6493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806854700)
 
 Dava, faturaya dayalı alacağın tahsili için başlatılan icra takibinde yetki ve borca vaki itirazın iptali istemine ilişkindir.
 
@@ -278,6 +328,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2012/4666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614892100)
+
 Mahkemece, ilâmında belirtildiği şekilde, süresinde açılmayan davanın reddine karar verilmiştir.
 
 …
@@ -289,6 +341,8 @@ O halde mahkemece, davalı tarafından icra takip dosyasına sunulan itiraz dile
 SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/3544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805272500)
 
 Dava, faturaya dayalı bakiye alacağın tahsili için girişilen icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 

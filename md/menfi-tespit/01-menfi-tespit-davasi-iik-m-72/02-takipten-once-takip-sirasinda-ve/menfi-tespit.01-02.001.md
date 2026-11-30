@@ -47,6 +47,8 @@ Bir başka anlatımla; kendisine karşı icra takibi yapılmış olan borçlu, �
 
 ## Yargıtay HGK 2026/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041500)
+
 5\.
 
 …
@@ -67,6 +69,8 @@ Taraf vekillerinin temyiz itirazlarının kabulüyle direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734267600)
+
 Davacı vekili dava dilekçesinde; ...
 
 …
@@ -80,6 +84,8 @@ Menfi tespit davası, davalı tarafından varlığı iddia edilen bir hukukî il
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686776900)
 
 Davacı vekili; davalı Bankanın yan kuruluşu tarafından müvekkili ve eşi adına iradesi dışında 12 adet bireysel emeklilik sözleşmesi oluşturularak müvekkilinden anılan sözleşmeler kapsamında katkı payı ve benzeri ödemelerin alındığını, şikâyet üzerine davalı Banka tarafından şifahen taahhütte bulunulmasına rağmen sorunun giderilmediğini, hatalı işlemlere ilişkin olarak müvekkili aleyhine ... 3.
 
@@ -96,6 +102,8 @@ Davalı vekili; davaya konu bireysel emeklilik sözleşmelerinin davacı ve eşi
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/1054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570946800)
 
 Davalı, diğer hissedarlarla birlikte takip miktarından müteselsilen sorumlu olan davacının, iş bu davayı açmakta hukuki yararının bulunmadığını savunarak, davanın reddini dilemiştir.
 
@@ -116,6 +124,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 …
 
 ## Yargıtay HGK 2012/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77432100)
 
 Davacı, 2139 ada 10 parsel numaralı taşınmazın 163 m²'lik kısmının davalı belediye tarafından 11.01.1985 tarihli tahsis belgesi ile dava dışı M.
 
@@ -141,6 +151,8 @@ Bu kapsamda özellikle vurgulanmak gerekir ki menfi tespit davası İİK'da düz
 
 ## Yargıtay 3. HD 2025/4184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173259400)
+
 Davacı vekili; davalı şirketin 01.11.2022 tarihli faturası ile tarımsal sulama kullanımı kaynaklı olarak müvekkiline borç çıkarıldığını, dava konusu borca ilişkin olarak ... dosyasıyla icra takibi başlatıldığını, müvekkilinin tapu kayıtları, ÇKS kayıtları ve tarımsal gelir beyannameleri incelendiğinde dava konusu borcu doğuracak büyüklükte herhangi bir işleminin olmadığını, müvekkilinin böyle bir borcu bulunmadığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla, ... Esas dosyası tarımsal sulama kaynaklı borcun iptaline karar verilmesini talep etmiş, davacı vekili 05.09.2024 tarihli ıslah dilekçesi ile 100,00 TL olan dava değerini 21.205,37 TL olarak ıslah etmiştir.
 
 …
@@ -159,6 +171,8 @@ kararın sonuca etkili olmamak üzere aynı Kanun'un 363. Maddesinin ikinci fık
 
 ## Yargıtay 12. HD 2025/4096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151260100)
+
 Somut olayda; alacaklı tarafından 30.11.2019 vade tarihli bonoya ilişkin olarak üç yıllık zamanaşımının dolmasından sonra 01.03.2024 tarihinde takibe geçilmiş olup, takipten önce borçlu tarafından Kahramanmaraş 2. Asliye Hukuk Mahkemesinin 2022/533 E. sayılı dosyasından 16.09.2022 tarihinde menfi tespit davası açıldığı (dava dosyasının daha sonra Kahramanmaraş 5. Asliye Hukuk Mahkemesinin 2022/470 Esasına kaydedildiği) görülmüştür. Menfi tespit davasından sonra icra takibinin açıldığı nazara alındığında, TTK'nın 778. maddesi delaletiyle 749. maddesinde düzenlenen zamanaşımı uygulamasının takipten sonraki menfi tespit davaları için öngörülüp, takip öncesi açılan davada, takibin tedbiren durdurulmasına yönelik bir tedbir kararı da bulunmadığı nazara alındığında, açılan menfi tespit davasının zamanaşımını kesmeyeceğinin kabulü gerekir.
 
 O halde İlk Derece Mahkemesince; tedbir kararı bulunmayan takipten önce açılan menfi tespit davasının zamanaşımını kesmeyeceği ve dayanak bononun takipten önce zaman aşımına uğradığı gerekçesi ile zamanaşımı iddiasının kabulü gerekirken yazılı gerekçe ile reddi isabetsiz olup, Bölge Adliye Mahkemesince de istemin esastan reddine karar verilmesi doğru görülmemiş ve İlk Derece Mahkemesi kararının bozulması gerekmiştir.
@@ -168,6 +182,8 @@ O halde İlk Derece Mahkemesince; tedbir kararı bulunmayan takipten önce açı
 Kahramanmaraş İcra Hukuk Mahkemesinin 18.07.2024 tarih ve 2024/202 E.-2024/558 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086841700)
 
 Davacı vekili; davalılardan Birleşik Dağıtım Pazarlama Turizm Tic. ve San. A.Ş. tarafından diğer davalı ... Dağıtım Pazarlama San. ve Tic.
 
@@ -186,6 +202,8 @@ Kanunun ön gördüğü on beş günlük hak düşürücü süre içerisinde men
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2023/5570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002748100)
 
 Davacı vekili dava dilekçesinde; 25.12.2015 tarih 50761 yevmiye numaralı resmi senetle 3123 ada 22 parsel sayılı taşınmazda müvekkili adına kayıtlı hissede davalı lehine 580.000,00 TL bedelli ipotek tesis edilmiş ise de müvekkilinin davalıya borcu bulunmadığını, davalıdan bu tutarda para veya mal alınmadığını, davalı tarafından müvekkili aleyhine ... 16. İcra Dairesinin 2017/1039 Esas sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını belirterek, müvekkilinin söz konusu ipotek nedeniyle davalıya borçlu olmadığının tespitine, davalının kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -207,6 +225,8 @@ Menfi tespit davası, 2004 sayılı Kanun'un 72 ... maddesinde düzenlenmiştir.
 
 ## Yargıtay 11. HD 2023/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920495300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıdan aldığı kumaşlara teminat olarak 40.000,00 Amerikan doları meblağlı bononun vade ve düzenleme tarihi açık olarak davalıya verildiğini, alınan kumaşlara karşılık tahsilat makbuzları ile ödemeler yapıldığını, bu ödemeler nedeniyle borç sona erdiği için teminat bonosunun geri istendiğini ancak davalının bu bonoyu iade etmediği gibi vade ve düzenleme tarihlerini doldurarak haksız icra takibine konu yaptığını, müvekkilinin mecburen davalı ile anlaşma yoluna gittiğini ve şifahen 33.000,00 TL üzerinde anlaşmaya varıldığını, davalıya müşteri çeklerinin verildiğini, bu çeklerin tahsil edildiğini ayrıca, davalı vekiline 1.500,00 TL bedelli on adet senet verildiğini, bu senetlerin de ödendiğini, buna rağmen icra takibine devam edilerek hacizli malların satışından 13.000,00 TL daha tahsil edildiğini haczedilen bazı malların zamanında satışı istenmediği için hacizlerin düştüğünü ancak malların yedieminde bulunamadığını ileri sürerek müvekkilinin borçlu olmadığının tespiti ile icra dosyası ile senedin iptaline, fazla yapılan ödemelerin reeskont faizi ile birlikte istirdatına %40 tazminatın davalıdan tahsiline, şimdilik 1.000,00 TL maddi
 tazminatın reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -223,6 +243,8 @@ Takibe dayalı menfi tespit davalarında, öncelikle takip tarihi itibariyle as�
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/11400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714677700)
 
 Davacı, davalının bankadan kullanmış olduğu kredi nedeniyle kendisinden tahsil edilen masrafların iadesi için T.C.
 
@@ -242,6 +264,8 @@ SONUÇ: Yukarıda birinci bentte ve ikinci bentte açıklanan nedenlerle Adalet 
 
 ## Yargıtay 15. HD 2021/1981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663963400)
+
 Davacı vekili, taraflar arasındaki 08.04.2019 tarihli sözleşme gereğince verilen bir kısım çeklerin bedelsiz kaldığının tespiti ile bu çekler nedeniyle müvekkillerinin davalıya borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.Davalı vekili, davanın reddini istemiştir.
 
 İlk derece mahkemesince 6102 sayılı TTK’nın 5/A. maddesi ile 6325 sayılı Yasa’nın 18/A maddesinin 2. fıkrası hükümleri gereğince ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabulucuya başvurulmasının dava şartı olduğu gerekçesiyle HMK 115/2 maddesi gereğince davanın dava şartı yokluğu nedeniyle usulden reddine dair verilen karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulması üzerine ...Bölge Adliye Mahkemesi 15. Hukuk Dairesi'nce istinaf başvurusunun esastan reddine karar verilmiş, verilen karar davacı vekilince temyiz edilmiştir.
@@ -253,6 +277,8 @@ Dava; eser sözleşmesinden kaynaklı borçlu olunmadığının tesbitine ilişk
 SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz isteminin kabulü ile ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi'inin 02.06.2020 tarih ve 2020/619 esas ve 2020/535 karar sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2021/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696628000)
 
 Davacı-birleşen dava davalısı vekili; müvekkili şirket ile Milli Savunma Bakanlığı İstanbul Tedarik Bölge Başkanlığı arasında 2014/38360 İhale kayıt numaralı sözleşme imzalandığını, ihale konusu işlerin yapılması için davalı şirket ile akdedilen 12.06.2014 tarihli sözleşme gereğince müvekkilinin edimlerini tam ve eksiksiz yerine getirdiğini, ödemeye ilişkin davalı tarafa çek ve teminat mektubu verildiğini, ancak davalı tarafça boyalı kumaşın teknik şartnamesindeki kumaş özelliklerine uygun olarak sağlam ve noksansız olarak teslim edilmediğini, teslim edilen malın renk tonu farklılığı nedeniyle teknik şartnameye uygun olmadığından ihale makamı tarafından reddedildiğini, malların tamamının kararlaştırılan tarihte teslim edilmeyip 10.09.2014 tarihinden sonra teslim edildiğini, davacı şirket tarafından 12.06.2014 tarihli sözleşmeye istinaden verilen 500.000,00 TL bedelli çekin; muaccel olması ve muaccel olduğu tarih itibariyle malın reddine ilişkin yapılan itirazın henüz sonuçlanmaması nedeniyle ödendiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile Finansbank A.Ş.
 

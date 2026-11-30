@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/7661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003535000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada davacı ... ve ... yönünden davanın reddine diğerleri yönünden kısmen kabulüne, birleşen menfi tespit davasının kısmen kabulüne, birleşen itirazın iptali davasının reddine karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ ve ...'ın, davalı ...Ş.'ye karşı açtıkları menfi tespit davasının kabu
 Mahkeme kararının re'sen BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977557300)
 
 Davacı vekili dava dilekçesinde; akli melekeleri yerinde olmayan müvekkilinin hukuki ehliyetinin bulunmadığını, yeğenleri Naci ve Hüseyin’in bu durumdan yararlanıp kendisini borç ilişkisinin içine soktuğunu, bu kişilerin kredi sözleşmelerinin teminatı olarak müvekkilinin taşınmazlarının ipotek edildiğini, kredi borcu ödenmeyince bankanın ihtar gönderdiğini, ihtar ekinde ipoteğin hangi kredi için verildiğinin belirtilmediğini, sözleşme tarihinde 77 yaşında olan müvekkili için sağlık raporu alınmadığını, davacının 32.556,46 TL ile sorumluluğunun sınırlandığını, bankanın ipoteğin paraya çevrilmesi yoluyla takip başlattığını, takipte müvekkilinin borcun tamamından sorumlu tutulduğunu ileri sürerek müvekkilinin icra takibine konu ipotek sebebiyle davalıya ipotek borcundan ve dosya borcunun tamamından borçlu olmadığının tespitini talep etmiştir.
 
@@ -60,22 +64,26 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/5824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988159300)
+
 Davacı asıl dava dilekçesinde; üzerine kayıtlı ve sahibi olduğu ... plakalı araçlar için davalı bankadan değişik zamanlarda üç farklı ticari taşıt kredisi kullandığını, kullandığı krediler nedeniyle davalı bankaca bu üç aracın kaydına rehin konulduğunu, ... ve ...plakalı araçlar için kullandığı taşıt kredilerinin borcunun sona erdiğini, ...plakalı araç için kullandığı taşıt kredisinin 15.346,48 TL daha borcunun bulunduğunu, buna rağmen kredi borcu biten araçlar üzerindeki rehnin bankaca hukuka aykırı olarak kaldırılmadığını iddia ederek... plakalı araçlar açısından davalı bankaya borcu olmadığının tespitine, araçlar üzerindeki rehinlerin kaldırılmasına,... plakalı araç açısından ödemiş olduğu 28 adet taksit karşılığı 53.712.68 TL borçlu olmadığının tespitine, bu taşıt kredisine ilişkin henüz 5 adet taksitin dava tarihi itibarıyla henüz vadesi gelmediğinden dava süresince ... plakalı araca ilişkin taşıt kredisinin tüm borcu ödendiği takdirde bu ticari taşıt kredisi nedeniyle de borçlu olmadığının tespitine ve bahse konu taşıt kredisi borcu sona erdiğinden söz konusu taşıt kredisi nedeniyle davalı bankanın araç üzerine konulan rehnin kaldırılmasına karar verilmesini talep etmiştir.
 
 …
 
-Davalı vekili cevap dilekçesinde; davacı ile müvekkili banka arasında imzalanan genel nakdi ve gayrinakdi kredi sözleşmesi, business card üyelik sözleşmesi, bankacılık hizmetleri sözleşmesi, taşıt kredisi ve rehin sözleşmesine istinaden borçluya krediler kullandırıldığını, davacı ile müvekkil banka arasında imzalanan taşıt kredisi ve rehin sözleşmeleri ile de davacı adına kayıtlı 06 FU 3047, ... ve 06 DY 9637 plakalı araçların kendisinin her türlü kredi sözleşmelerinden veya her ne sebeple olursa olsun doğmuş ve doğacak, kefalet dahil her türlü borçlarının teminatı olarak müvekkil bankaya rehnedildiğini, müvekkili banka alacağının ödenmemesi üzerine ihtarname gönderildiğini savunarak davanın reddini istemiştir.
+Davalı vekili cevap dilekçesinde; davacı ile müvekkili banka arasında imzalanan genel nakdi ve gayrinakdi kredi sözleşmesi, business card üyelik sözleşmesi, bankacılık hizmetleri sözleşmesi, taşıt kredisi ve rehin sözleşmesine istinaden borçluya krediler kullandırıldığını, davacı ile müvekkil banka arasında imzalanan taşıt kredisi ve rehin sözleşmeleri ile de davacı adına kayıtlı ..., ... ve ... plakalı araçların kendisinin her türlü kredi sözleşmelerinden veya her ne sebeple olursa olsun doğmuş ve doğacak, kefalet dahil her türlü borçlarının teminatı olarak müvekkil bankaya rehnedildiğini, müvekkili banka alacağının ödenmemesi üzerine ihtarname gönderildiğini savunarak davanın reddini istemiştir.
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu 06 FU 3047 ve 06 DY 9637 plakalı araçların yalnızca 04.12.2015 tarihli ve 27.08.2014 tarihli ticari taşıt kredisinden kaynaklanan borçların teminatını teşkil etmek üzere rehnedildikleri, söz konusu sözleşmelerde veya dosyaya sunulan diğer kredi sözleşmelerinde araçların başkaca hangi sözleşmelerden kaynaklanan alacaklara teminat teşkil ettikleri hususunun açıkça belirtilmediği, böylelikle dava konusu araçların diğer sözleşmelerden kaynaklanan borçların teminatı olarak kabul edilmesinin hukuka aykırı olduğu anlaşılmakla davacının, tamamen ödenerek kapatılan 04.12.2015 tarihli ve 27.08.2014 tarihli ticari taşıt kredisi sözleşmeleri nedeniyle borçlu olmadığının tespitine ve bu sözleşmeler kapsamında rehnedilen 06 FU 3047 ve 06 DY 9637 plakalı araçların teminat işlevi sona ermekle araçlar üzerindeki rehinlerin kaldırılmasına karar vermek gerekirken bu sözleşmeler ve araçlar yönünden davanın reddine karar verilmesinde isabet görülmediği, ancak 13.04.2016 tarihli ticari taşıt kredi sözleşmesinden kaynaklanan borcun sona ermediğinin davacınında kabulünde olduğu, yargılama sırasında da borcun ödenmediği
-anlaşılmakla bu sözleşme ve sözleşme kapsamında rehnedilen ... plakalı araç yönünden davanın reddine karar verilmesi usul ve yasaya aykırılık görülmediği gerekçesiyle davacı asılın istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne, davacının 04.12.2015 tarihli ve 27.08.2014 tarihli ticari taşıt kredisi sözleşmeleri nedeniyle davalı bankaya borçlu olmadığının tespitine, 06 DY 9637 ve 06 FU 3047 plakalı araçlar üzerindeki rehinlerin kaldırılmasına karar verilmiştir.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu ... ve ... plakalı araçların yalnızca 04.12.2015 tarihli ve 27.08.2014 tarihli ticari taşıt kredisinden kaynaklanan borçların teminatını teşkil etmek üzere rehnedildikleri, söz konusu sözleşmelerde veya dosyaya sunulan diğer kredi sözleşmelerinde araçların başkaca hangi sözleşmelerden kaynaklanan alacaklara teminat teşkil ettikleri hususunun açıkça belirtilmediği, böylelikle dava konusu araçların diğer sözleşmelerden kaynaklanan borçların teminatı olarak kabul edilmesinin hukuka aykırı olduğu anlaşılmakla davacının, tamamen ödenerek kapatılan 04.12.2015 tarihli ve 27.08.2014 tarihli ticari taşıt kredisi sözleşmeleri nedeniyle borçlu olmadığının tespitine ve bu sözleşmeler kapsamında rehnedilen ... ve ... plakalı araçların teminat işlevi sona ermekle araçlar üzerindeki rehinlerin kaldırılmasına karar vermek gerekirken bu sözleşmeler ve araçlar yönünden davanın reddine karar verilmesinde isabet görülmediği, ancak 13.04.2016 tarihli ticari taşıt kredi sözleşmesinden kaynaklanan borcun sona ermediğinin davacınında kabulünde olduğu, yargılama sırasında da borcun ödenmediği anlaşılmakla bu sözleşme ve
+sözleşme kapsamında rehnedilen ... plakalı araç yönünden davanın reddine karar verilmesi usul ve yasaya aykırılık görülmediği gerekçesiyle davacı asılın istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne, davacının 04.12.2015 tarihli ve 27.08.2014 tarihli ticari taşıt kredisi sözleşmeleri nedeniyle davalı bankaya borçlu olmadığının tespitine, ... ve ... plakalı araçlar üzerindeki rehinlerin kaldırılmasına karar verilmiştir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/5570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002748100)
 
 Davacı vekili dava dilekçesinde; 25.12.2015 tarih 50761 yevmiye numaralı resmi senetle 3123 ada 22 parsel sayılı taşınmazda müvekkili adına kayıtlı hissede davalı lehine 580.000,00 TL bedelli ipotek tesis edilmiş ise de müvekkilinin davalıya borcu bulunmadığını, davalıdan bu tutarda para veya mal alınmadığını, davalı tarafından müvekkili aleyhine ... 16. İcra Dairesinin 2017/1039 Esas sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla takip başlatıldığını belirterek, müvekkilinin söz konusu ipotek nedeniyle davalıya borçlu olmadığının tespitine, davalının kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -93,6 +101,8 @@ O hâlde, davacı ile davalı arasında davaya konu ipoteğe ... teşkil eden bo
 
 ## Yargıtay 11. HD 2023/5416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960610300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin maliki olduğu taşınmazda eşi ...'ın yetkilisi olduğu dava dışı Ene Tıbbi Malz. San. ve Tic. Ltd.
 
 …
@@ -101,7 +111,7 @@ Davalı vekili cevap dilekçesinde; dava konusu ipoteğin davacının eşinin ye
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davada öncelikle çözümlenmesi gereken uyuşmazlığın menfi tespit davası olduğu, bu nedenle ipoteğin fekki davasının sonucunun beklenmesinin gerekmediği, her ne kadar ipotek senedinde, ipoteğin dava dışı Ene Tıbbi Malzeme Ltd. Şti.'nin borcu için verildiği belirtilmemiş ise de davacının dava dışı Ene Tıbbi Malzeme Ltd. Şti. yetkilisi Mikail Yıldız'ın eşi olduğu ve ipoteğin dava dışı Ene Tıbbi Malzeme Ltd. Şti.'nin davalı firmaya olan borçları için verildiği dava dilekçesinde açıklandığından davacı vekilinin ipoteğin geçerli olmadığı şeklindeki istinaf sebebinin yerinde olmadığı, davacı dava konusu borcun barter çeki ile ödendiğini iddia etmiş ise de davalı vekilinin bu çekin tahsil edilmediği şeklindeki savunması karşısında söz konusu çek karşılığı davalıya ödeme yapıldığının ispat edilemediği, ipoteğin paraya çevrilmesi yoluyla takip yapılamayacağı ve ipoteğin vadesinin gelmediğine ilişkin istinaf sebeplerinin ise istinaf davasının konusunu oluşturmadığı, davacının icra takip aşamasında ilamlı takip yapılamayacağına dair itirazda bulunduğu ve Adana 2.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile davada öncelikle çözümlenmesi gereken uyuşmazlığın menfi tespit davası olduğu, bu nedenle ipoteğin fekki davasının sonucunun beklenmesinin gerekmediği, her ne kadar ipotek senedinde, ipoteğin dava dışı Ene Tıbbi Malzeme Ltd. Şti.'nin borcu için verildiği belirtilmemiş ise de davacının dava dışı Ene Tıbbi Malzeme Ltd. Şti. yetkilisi ...'ın eşi olduğu ve ipoteğin dava dışı Ene Tıbbi Malzeme Ltd. Şti.'nin davalı firmaya olan borçları için verildiği dava dilekçesinde açıklandığından davacı vekilinin ipoteğin geçerli olmadığı şeklindeki istinaf sebebinin yerinde olmadığı, davacı dava konusu borcun barter çeki ile ödendiğini iddia etmiş ise de davalı vekilinin bu çekin tahsil edilmediği şeklindeki savunması karşısında söz konusu çek karşılığı davalıya ödeme yapıldığının ispat edilemediği, ipoteğin paraya çevrilmesi yoluyla takip yapılamayacağı ve ipoteğin vadesinin gelmediğine ilişkin istinaf sebeplerinin ise istinaf davasının konusunu oluşturmadığı, davacının icra takip aşamasında ilamlı takip yapılamayacağına dair itirazda bulunduğu ve Adana 2.
 İcra Hukuk Mahkemesinin 2013/396 E., 729 K. sayılı kararı ile davanın reddine karar verildiği anlaşılmakla davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -109,6 +119,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 2. HD 2023/5202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984247300)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkilleri ... tarafından dava konusu taşınmazın davalı şirketin borçları için davalı Banka lehine ipotek tesis edildiğini ancak diğer müvekkili...'nin muvafakatinin gerektiğinin söylenmesi üzerine, bunu kabul etmediğini daha sonradan sahte belge düzenlenerek muvafakat verildiğini öğrendiklerini, suç duyurusunda bulunduklarını ileri sürerek Banka lehine kurulan ipotek nedeniyle bankaya borçlu olmadığının tespitine ve ipoteğe bağlı işlemlerin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -126,6 +138,8 @@ Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/5172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979116600)
+
 Davalı vekili cevap dilekçesinde; müvekkili banka ile dava dışı Tiyaş Gıda ... Ltd.
 
 …
@@ -139,6 +153,8 @@ Elazığ 3. İcra Müdürlüğünün 2016/2501 E. sayılı icra takibi ile sın�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858946700)
 
 Davacı vekili, ...’ın 08.06.2011 tarihli mahkeme kararı ile vesayet altına alınıp kararın kesinleştiğini, kısıtlı davacının son üç yıldır medeni haklarını kullanamayacak durumda olduğunun vesayet kararı ve raporlar ile tespit edildiğini, tam ehliyetsizlerin yaptığı hukuki işlemlerin mutlak butlan makul olup, yapılan işlemlerin yok hükmünde olduğunu iddia ederek, davalı lehine tesis edilen ipotekler ile bonoların ...’ın ehliyetsizliği nedeni ile iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -157,6 +173,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan sebeplerle hükmün temy
 
 ## Yargıtay 5. HD 2022/8339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786482200)
+
 İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6.
 
 …
@@ -166,6 +184,8 @@ Dosyada bulunan kanıt ve belgelere göre, davacıya ait taşınmazlara haciz ş
 Davacının temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nın 370. maddesi gereğince ONANMASINA …
 
 ## Yargıtay 11. HD 2022/7710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842004600)
 
 Davacı vekili; müvekkilinin davalının hakim ortağı olduğu dava dışı Global Food GMBH ve MG Food SA adlı şirketlerle akdedilen 10.11.2006 ve 08.02.2007 tarihli cari hesap sözleşmeleri uyarınca bu şirketlere 200.000 Euro kredi kullandırdığını, davalının da bu sözleşmeleri kefil sıfatıyla imzaladığını, kullandırılan krediler geri ödenmediği gibi şirketlerin malvarlığı bulunmadığından tüzelkişiliklerine son verildiğini, 04.02.2015 tarihli hesap özetine göre müvekkilinin bu şirketlerden toplam 138.584 Euro alacaklı olduğunu, bu borca karşılık davalının dava dışı ... isimli şahıstan olan toplam 378.885.- TL tutarındaki alacağını müvekkiline temlik ettiğini, buna karşılık ...’ın bu takibe ilişkin menfi tespit davası açtığını ve davanın kısmen kabulüne ve müvekkili aleyhine tazminat, harç ve vekalet ücretine karar verildiğini, ...’ın alacaklı olduğu tutarı takibe konu ettiğini, dolayısıyla bu temlikname uyarınca müvekkiline devredilen alacak karşılıksız çıktığı gibi müvekkilinin menfi tespit davası nedeniyle 103.060,72 TL borca girdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 176.060.- Euro karşılığı 492.932,78 TL alacağın aynen veya fiili ödeme günündeki kur
 üzerinden dava tarihinden itibaren işletilecek avans faiziyle davalıdan tahsiline karar verilmesini talep etmiş, 20.05.2015 tarihli dilekçesinde ise, fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 175.462,52 Euro karşılığı 490.347,55 TL alacağın aynen veya fiili ödeme günündeki kur üzerinden dava tarihinden itibaren işletilecek avans faiziyle davalıdan tahsiline karar verilmesini talep ettiklerini bildirmiştir.
@@ -189,6 +209,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 3. HD 2022/5662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793662100)
+
 Davacı, 1936 doğumlu olduğunu, 2013 yılında 4 adet taşınmazı ile ilgili olarak varlığı ve miktarı tartışmalı olmakla beraber oğlu ... ... ...'ın borcu için davalıya ipotek verdiğini, bu ipoteğin taraf olmadığı borç yapılandırma sözleşmesi kapsamında verildiğini, söz konusu anlaşmada imzasının olmadığını, kabul anlamına gelmemekle birlikte ipoteklerin dışında ek bir teminat/kefalet/garanti de öngörülmediğini, ipotek akit tablosunda yer alan kefalet kaydının geçersiz olduğunu, kefalet sözleşmesinin şartlarının oluşmayıp kefaletin akdinin kesin hükümsüz olduğu gerekçesiyle iş bu davayı ikame ettiklerini belirterek Bakırköy 7. İcra Müdürlüğünün 2016/8527 Esas sayılı dosyasında davalı tarafa borçsuz olduğunun tespitine, davalının takipte haksız ve kötü niyetli olması nedeniyle %20'den aşağı olmamak kaydı ile kötü niyet tazminatına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -204,6 +226,8 @@ Bölge adliye mahkemesince, dava açıldığında asıl takip dosyasından veril
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının HMK'nin 371 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/4009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792037100)
 
 İlk Derece Mahkemesince, iddia, savunma ve dosya kapsamına göre; davacı vekilinin TEB A.Ş. ye ait 07/10/2015 keşide tarihli-150.000,00 TL meblağlı çekin haricen müvekkili şirkete iade edilmiş olduğunu bildirmesi nedeniyle bu çek yönünden davanın konusuz kaldığı, Ziraat Bankası A.Ş.'ye ait 07/10/2015 keşide tarihli-150.000,00 TL bedelli çek yönünden ise davalının davacı ile aralarındaki anlaşmaya aykırı davrandığı ve bu çek karşılığından herhangi bir mal vermediği gerekçesiyle asıl davada TEB A.Ş ye ait 7128900 seri numaralı-07/10/2015 keşide tarihli-150.000,00 TL bedelli çek yönünden dava konusuz kaldığından karar verilmesine yer olmadığına, Ziraat Bankası A.Ş.'ye ait 0012038 seri numaralı-07/10/2015 keşide tarihli 150.000,00 TL bedelli çek yönünden davanın kabulüne, davacının davalı Akbel Süt ve Süt Ürünleri San. ve Tic.
 

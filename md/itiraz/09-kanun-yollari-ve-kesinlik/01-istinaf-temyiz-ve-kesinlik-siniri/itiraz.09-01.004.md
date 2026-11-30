@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2015/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183015600)
+
 Davacı vekili, müvekkili tarafından konut sigorta poliçesi ile sigortalı dairenin davalıların maliki bulunduğu daireden sızan sular nedeniyle hasarlandığını, müvekkilinin sigortalısına ödediği 3.727,72 TL tazminatın faiziyle birlikte tahsili için davalılar hakkında başlattığı takibe davalıların itiraz ettiğini ileri sürerek, itirazın iptalini talep ve dava etmiştir.
 
 Davalı ..., davaya cevap vermemiştir.
@@ -34,6 +36,8 @@ HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 427. maddesinde 
 
 ## Yargıtay 12. HD 2014/9927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86092800)
+
 Bu durumda mahkemece, alacağın varlığı ve miktarı yargılamayı gerektirdiğinden, itirazın kaldırılması isteminin reddi yerine kabulüne karar verilmesi isabetsizdir.
 
 Öte yandan icra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK'nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Mahkemece verilen karar İİK'nun 68. maddesine dayalı itirazın kaldırılması istemine ilişkin olup kesin nitelikte bulunmadığından, kararın kesin olarak verilmesi de doğru görülmemiştir.
@@ -41,6 +45,8 @@ Bu durumda mahkemece, alacağın varlığı ve miktarı yargılamayı gerektirdi
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2014/3814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97377800)
 
 Davalı borçlu süresi içinde, alacaklıyı tanımadığını ve borcu bulunmadığını belirterek takibe itiraz etmiştir. Davalı borçlu itirazında, icra takibinde dayanılan kira sözleşmesi altındaki imzasını açık ve kesin olarak reddetmemiştir. Davalı borçlunun bu şekildeki itirazı borca itiraz niteliğindedir. İİK.nun 269/2. maddesi hükmüne göre borçlu itirazında kira akdini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse akdi kabul etmiş sayılır. Davalı borçlu takibe itirazında açıkça ve ayrıca kira sözleşmesindeki imzasına ve alacağın miktarına karşı çıkmadığına göre, kira ilişkisi ve takip konusu miktar kesinleşmiştir. Bu durumda alacaklı davacının itiraz üzerine icra takibinde dayandığı kira sözleşmesine istinaden itirazın kaldırılmasını istemesinde bir usulsüzlük yoktur. Bu itibarla mahkemece, işin esası hakkında bir karar vermek gerekirken, yazılı şekilde yargılamayı gerektirdiğinden bahisle istemin reddine karar verilmesi doğru değildir.
 
@@ -50,11 +56,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 12. HD 2012/35273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620734500)
+
 Bu durumda uyuşmazlık konusu değerin, İİK'nun 4949 Sayılı Kanunla değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı Kanun'un ek 1. maddesinin 1. fıkrası uyarınca üzerinde olduğu anlaşılmış olmakla Dairemizin 22.03.2012 tarih ve 2011/23548 E.-2012/9165 K. sayılı tamyiz dilekçesinin reddine ilişkin kararının oybirliğiyle kaldırılmasına karar verildi. Alacaklının mahkeme kararına yönelik temyiz itirazlarının incelenmesine geçildi:
 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2012/19504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58910900)
 
 Alacaklı tarafından yapılan itirazın kaldrılması isteminin kabulüne dair icra mahkemesi kararının borçlu 17/11/2011 tarihinde tebliğ edildiği ve adı geçen borçlunun İİK'nun 363/2 maddesinde öngörülen yasal 10 günlük süre içerisinde 28.11.2011 tarihinde icra mahkemesine verdiği dilekçe ile anılan kararı temyiz ettiği halde, dairemizce maddi hata sonucunda temyizin 29/11/2011 tarihinde yapıldığı kabul edilerek süre aşımı nedeni ile temyiz dilekçesinin reddi doğru olmadığından dairemizin 12/01/2012 tarih ve 2012/405-69 sayılı temyiz dilekçesinin reddine dair kararının oybirliğiyle kaldırılmasına karar verildikten sonra mahkeme kararının incelenmesine geçildi:
 
@@ -63,6 +73,8 @@ Alacaklı tarafından yapılan itirazın kaldrılması isteminin kabulüne dair 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2009/6586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884232300)
 
 Davalı vekili, davaya bakma görevinin İstanbul Ticaret Mahkemesine ait olduğunu, ayrıca davacının müvekkiline teslim ettiği kumaşların ayıplı olduğunu, durumun davacıya bildirildiğini öne sürerek davanın reddi gerektiğini savunmuştur.
 
@@ -79,6 +91,8 @@ Dava, taraflar arasındaki ticari ilişki nedeniyle oluştuğu iddia edilen ve t
 İşte bütün bu sorular karşısında, kesin olarak verilen işbölümü kararları ile yasal yollar açık olmak üzere verilen yetkisizlik ve görevsizlik kararlarının kesinleştikten sonra dosyanın kararda belirtilen mahkemeye gönderilmesi için tanınan on günlük sürenin hesaplanmasında sürenin ilk günü hesaba katılmaksızın takip eden günden itibaren dikkate alınması,hukukun eşitlik kurallarına,Anayasanın 90. maddesine ve AİHS’sinin 6. maddesinde belirtilen adil yargılama kurallarına daha uygun düşeceğinden yerel mahkeme kararının bozulması gerektiği kanaatinde olduğumdan, sayın çoğunluğun onama yönünde oluşan görüşüne katılamıyorum.
 
 ## Yargıtay 19. HD 2009/3409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886948100)
 
 Davalılar vekili, kefil olan müvekkillerinden limitin üzerinde talepte bulunulduğunu, kart hamili müvekkilinin kredi kartı kapsamındaki borçlarını ödediğini bildirerek davanın reddi gerektiğini savunmuştur.
 

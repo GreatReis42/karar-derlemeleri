@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2025/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189507500)
+
 Davacı vekili istinaf dilekçesinde, her ne kadar taraflar arasında vade farkı uygulanacağının kararlaştırıldığına veya bu yönde bir uygulama bulunduğuna yönelik somut bir delil bulunmadığı, 7.109,49TL bedelli faturadan kaynaklı bir alacak bulunmadığı belirtilmişse de bilirkişi raporuna bu yönüyle itiraz ettiklerini, davalı tarafa da yüksek miktarlı vekalet ücreti takdiri usul ve yasaya aykırı olduğunu, müvekkilinin davalıdan cari hesapta 33.209,86 TL tutarında alacaklı olduğunun tespit edildiğini, davanın kısmen değil tamamen kabulü ile davalı aleyhine icra inkar tazminatına hükmedilmesi gerektiğini belirterek kararın kaldırılmasını talep etmiştir.
 
 …
@@ -64,6 +66,8 @@ Tarafların istinaf başvuru taleplerinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184759700)
+
 MAHKEME KARARI:İstanbul Anadolu 12.Asliye Ticaret Mahkemesi 05/12/2023 tarihli 2023/241E. - 2023/862 K. sayılı kararıyla; "... İstanbul Anadolu 18. İcra Hukuk Mahkemesince de imza itirazı sebebiyle dava konusu senetlere dayalı olarak takiplerin durdurulmasına karar verilmiş olup verilen karar da İstanbul BAM 20 HD.'nin 2020/1795 E., 2021/1478 K. Sayılı kararı ile onanmıştır. İstanbul BAM 44. HD'nin 2020/1217 Esas, 2022/1059 Karar sayılı ilamı da nazara alınarak usulüne uygun olarak alınmış bir bilirkişi raporu bulunduğundan ve bu raporunda istinaf incelemesinden geçtiğinden usul ekonomisi gereğince yeniden bilirkişi raporu alınmayarak icra hukuk mahkemesince alınan rapor hükme esas alınmıştır. Sahtecilik iddiasının mutlak defi olması ve herkese karşı ileri sürülebilecek olması nedeniyle davalı şirketin iyiniyetli hamil olmasının sonuca etkili olmadığı, senetteki imzanın davacı tarafa ait olmadığının tespiti nedeniyle başkaca araştırılacak hususun bulunmadığı ve tüm bu hususlar gözetildiğinde davanın reddi yönünde karar vermek gerekmiştir.2004 sayılı İcra ve İflas Kanunu'nun 72.maddesi, menfi tespit davası açan borçlunun tazminat isteme hakkı vardır.
 Anılan maddenin 5. fıkrası aynen; “Dava borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde yirmisinden aşağı olamaz.” hükmünü içermektedir.Madde metninden de açıkça anlaşıldığı üzere menfi tespit davası açmak zorunda bırakılan borçlunun tazminat talep edebilmesi için gerekli koşullar; bu yönde bir talep olması, borçluya karşı icra takibi yapılmış bulunması ile takibin haksız ve kötüniyetli olmasıdır.Başka bir ifadeyle; İİK.nun 72/5. maddesi hükmüne göre, menfi tespit davasının davacı (borçlu) lehine sonuçlanması üzerine, alacak likit olsun veya olmasın, böyle bir alacağa dayalı takibin, haksız ve kötüniyetli olması halinde, istem varsa, davacı (borçlu) lehine kötüniyet tazminatına hükmedilmesi gereklidir.
 Takibin haksız olması tek başına yetmemekte, ayrıca kötüniyetli olması da gerekmekte olup, ispat yükü; takibin kötüniyetli olduğunu iddia eden davacı (borçlu)’nun üzerindedir.Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir hükmünde, takibin haksız olması tek başına yetmemekte, ayrıca kötüniyetli olması da gerekmektedir. Somut olayda davalının kötüniyetli olduğu ispat edilemediğinden davacının kötüniyet tazminatı talebinin reddine karar vermek gerekmiştir.
@@ -82,6 +86,8 @@ Dosyada bu yönde bir delil olmadığı için davalı aleyhine %20 oranında kö
 Sayın çoğunluğun kötüniyet tazminatına yönelik görüşüne katılmakla birlikte; davalının diğer istinaf sebeplerinin esastan reddine ilişkin görüşüne katılmıyorum.
 
 ## İstanbul BAM 16. HD 2025/1424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183579600)
 
 Davalı ... Vekili cevap dilekçesinde özetle; Davanın, davacı ... ... yönünden husumetten reddi gerektiğini, davacı ... ...'ın çeki keşide ederek diğer davacıya verdiğini yani ciro ettiğini çek üzerinde tüm tasarrufunu kaybettiğini, söz konusu çeklerin müvekkili şirket tarafından çalındığı iddiasının gerçeği yansıtmadığını, müvekkilinin çekleri fatura, irsaliye ve cari ilişki kapsamında ...'ndan aldığını, müvekkilinin çeklerinin kayıp yada çalıntı olduğunu bilmesinin mümkün olmadığını, müvekkilinin çeklerin yasal hamili olduğunu beyanla haksız davanın reddini talep etmiştir.
 
@@ -102,6 +108,8 @@ Her ne kadar davanın reddine karar verilmiş ise de dava sırasında yapılan �
 Somut olayda davalı tarafından davacı şirket ile dava dışı ........ ve ........ hakkında Konya ....İcra Müdürlüğü'nün ... Esas sayılı dosyası ile toplam 6 adet bonoya dayalı olarak asıl alacak 180.000,00 TL olmak üzere toplam 191.906,71 TL alacak için kambiyo senetlerine mahsus yolla icra takibi başlatıldığı, davacı şirketin bonolarda keşideci olarak yer aldığı, davalının ise bonolarda lehtar konumunda olduğu, davacı şirketin bonolardaki imzaların şirket yetkilisine ait olmadığını iddia ederek davalıya borçlu olmadığının tespitini ve asıl alacağın %20sinden az olmamak üzere icra inkar tazminatına hükmedilmesini talep ettiği, ilk derece mahkemesince Adli Tıp Kurumu'ndan imza incelemesi ile ilgili alınan rapor hükme esas alınarak davanın kabulüne karar verildiği, davacının tazminat talebinin ise davacının icra inkar tazminatı talep ettiği, borçlu lehine hükmedilebilecek tazminatın icra inkar tazminatı olmadığı, taleple bağlılık kuralı gereğince kötüniyet tazminatına hükmedilemeyeceği gerekçesiyle reddedildiği, davacının reddedilen tazminat talebin yönünden istinaf talebinde bulunduğu anlaşılmıştır.
 
 ## İstanbul BAM 16. HD 2025/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175723300)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili ile davacı-borçlu arasında imzalanan dava konusu senetlerin davacının müvekkiline olan borcu sebebiyle aralarında düzenlendiğini, davacının işbu davayı tamamen borçtan kaçma maksadıyla açtığını, davaya konu icra dosyalarının usul ve yasaya uygun olarak açıldığını, davacı-borçlu tarafça sunulan herhangi bir dekont ya da ödeme belgesi bulunmadığını savunarak açılan davanın reddine, davacının %20' den az olmamak üzere kötü niyet tazminatı ödemeye mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davacıya yükletilmesine karar verilmesini beyan etmiştir.
 
@@ -143,6 +151,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Sakarya BAM 7. HD 2025/1270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158530700)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının iddialarının doğru olmadığını, senedin sözleşmeye aykırı doldurulduğunun yazılı belge ile ispatı gerektiğinin, suçlama sebebiyle takipsizlik kararı verildiğini, davalının davacıya gönderdiği mesaj içeriğinde alacak talebi olup, tehtit bulunmadığını, tanık dinletilmesine muvafakat etmediğini belirterek davanın reddine ve tazminata hükmolunmasına, karar verilmesini talep etmiştir.
 
 …
@@ -150,6 +160,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının iddia
 İİK 72/5 maddesi gereğince icra takibinin haksız ve kötü niyetli olduğu anlaşılmakla davacının tazminat talebinin kabulüne ve icra takip konusu alacağın %20 si oranında hesaplanan 664.498,60 TL tazminatın davalıdan alınarak davacıya verilmesine ... " karar verilmiştir.
 
 ## İstanbul BAM 44. HD 2025/1257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177607300)
 
 Davalı vekili istinafa cevap dilekçesinde özetle; davacı borçlu hakkında açılan icra takibinin kesinleştiğini, borçlunun süresinde açıkça imzaya itiraz etmediğini, artık hukuki bakımdan borçlu hale geldiğini, bahse konu kesinleşmiş icra takibini bertaraf etmek için bu davayı açtığını, davanın borçlu olunmadığının tespitine ilişkin ikame edildiğini, dava dilekçesinin sonuç kısmında bu talebin bulunduğunu, davalının çekteki imzanın müvekkiline ait olmadığına ilişkin menfi tespit davası olduğuna ilişkin istinaf nedenlerini yerinde olmadığını, dava menfi tespit davası olduğundan genel hükümler uyarınca borç ilişkisinin araştırıldığını, takibe dayanak yapılan çekteki imzanın davacıya ait olup inkar kastıyla farklı da atılmasının olağan olduğunu, süresi içinde imzaya etmemesinin, davacı ile müvekkili arasında mal alım satımına dair hukuki ilişkisinin bu hususu kanıtlar nitelikte olduğunu, mahkeme kararının hukuka uygun olduğunu, tüm bu nedenlerle davalının istinaf başvurusunun reddine karar verilmesini talep etmiştir.
 
@@ -164,6 +176,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin isti
 
 ## Samsun BAM 3. HD 2025/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181192600)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkiline dava dışı ....tarafından çekilen krediler için icra dosyaları ile icra takibi başlatıldığını, davalının kefil olarak bankaya ödediği miktarın tamamını ancak asıl borçlu .... talep etme hakkı bulunduğunu, Borçlar Kanunu'na göre müteselsil kefillerden her birinin borcun tamamından sorumlu olup, bir kefilin diğer kefile ancak onun hissesi kadar rücu hakkı olduğunu, müvekkilinden icra dosyaları kasamında para tahsil edildiğini ve bu paranın sorumluluğunun üzerinde olduğunu, fazla ödenen bedelin davalıdan tahsilini talep ettiklerinden bahisle müvekkilinin davalıya icra dosyasında talep edilen bedeller kadar borçlu olmadığının tespitine, davalı tarafından müvekkilinden fazla tahsil edilen bedel karşılığı olmak üzere şimdilik 1.000TL'nin ödeme tarihlerinden işleyecek yasal faizi ile birlikte davalıdan alınarak müvekkiline verilmesine, icra takiplerinin müvekkili yönünden durdurulmasına ve müvekkilinin mal varlığına konulan hacizlerin kaldırılması yönünde ihtiyati tedbir kararı verilmesine, özellikle satış talep edilen Samsun İcra Müdürlüğünün .... esas sayılı dosyasındaki satışın durdurulmasına karar verilmesini talep
 ve dava ettiği anlaşılmıştır.
 
@@ -176,6 +190,8 @@ Maddesindeki düzenleme nazara alınarak yerel mahkemece bankacı bilirkişiden 
 aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2025/1164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170011800)
 
 Bu itibarla, ispat yükü, söz konusu kendisine havale edilen bedelin tamamının davalı şirketin borçlarının kapatılması amacıyla kullanıldığını ileri süren davacı taraf üzerinde bulunmaktadır. Somut olayda bilirkişi raporu ile , davalı şirket tarafından ... Organize Sanayi Şubesi nezdindeki hesabından davacı tarafa farklı tarihlerde toplam 417.570,00 TL tutarında ödeme yapıldığı, davacı tarafça bu ödemelere ilişkin olarak ... ...
 Bankası'na davalı şirket adına yapılan 260.000,00 TL tutarında senet ödemesi ile, ticaret sicil kayıtlarına göre 25.05.2017 tarihine kadar davalı şirketin ortağı olan dava dışı ... adına 50.105,00 TL tutarında senet ödemesi yapıldığının tespit edildiği toplam 310.105,00 TL nin davalı yararına ödemede kullanıldığının ispatlandığı , ancak davacı yan kredi kartından yapılan bir kısım harcamaların da davalı yararına yapıldığı ve kendisi tarafından ödendiği, yine 88.000,00 TL tutarında davalı emrine aslında bedelsiz çek keşide ettiği ve davalının bu çeklerle borçlarını ödediği iddia edilmiş ise de; kredi kartına bağlı bu harcamaların davalı için yapıldığı, bu ödemelerin davalı şirket borçları kapsamında yapıldığının davacı tarafça ispat edilemediği , aynı şekilde davacının davalı ile uzun süre ortak gibi hareket ettiği ve ticari ilişki içinde bulunduğunu ileri sürdüğü, söz konusu çeklerin dava konusu ilişki içinde verildiği ve bedelsiz olduğu iddiasının yazılı delil ile ispatının bulunmadığı, davalı tarafça gönderilen bedelden 107.465,00 TL’lik kısım yönünden davalı yararına herhangi bir ödeme veya işlem yapıldığına ilişkin somut delil bulunmadığı, bu nedenlerle menfi tespit davasının

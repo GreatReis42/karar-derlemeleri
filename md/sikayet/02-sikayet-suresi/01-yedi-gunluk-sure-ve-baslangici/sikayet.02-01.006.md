@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898262400)
+
 Davalı-alacaklılar vekili cevap dilekçesinde ; satış ilanının davacı şirkete ve vekillerine usulüne uygun olarak tebliğ edildiğini, mahkeme kararı doğrultusunda icra dosyasında düzeltmeler yapıldığını, dava dilekçesindeki taşınmaza ilişkin hususların kıymet takdiri tebliğinden sonra ileri sürülmediğini, beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; b
 
 ## Yargıtay 12. HD 2023/1549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888184900)
+
 Davalı ihale alıcısı cevabında; ihalenin usulüne uygun olduğunu savunarak davanın reddini talep etmiştir.
 
 …
@@ -49,6 +53,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; s
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895269800)
 
 İlk Derece Mahkemesince; asıl ve birleşen dosyalarda şikayetin kabulü ile Kavak İcra Müdürlüğünün 2020/88 talimat ve 2020/89 talimat sayılı dosyalarında 09.07.2020 tarihli haciz tutanağı ile haczedilen 1 adet primer darbeli kırıcı, 1 adet besleyici ve hazne grubu, 1 adet çift tahrikli elek, 1 adet trafo, 1 adet darbeli sekonder kırıcı, 1 adet 900 aymak dikmili, 1 adet bypas eleği, 17 adet bant, 3 adet kamyon yükleme bankeri ve 2 adet besleme bankerine konulan hacizlerin kaldırılmasına karar verilmiştir.
 
@@ -62,6 +68,8 @@ Haczedilmezlik şikayeti kural olarak İİK'nın 16/1. maddesi uyarınca yedi g�
 
 ## Yargıtay 12. HD 2023/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888579300)
+
 Borçluya ödeme emrinin 28.01.2021 tarihinde, satış ilanının ise vekiline 29.04.2021 tarihinde tebliğ edildiği, kıymet takdir raporunun usulsüz tebliğ edildiği iddia edilmiş ise de borçlu tarafından rapora itiraz edildiği, borçlunun ilgililere yapılan tebligatların usulsüzlüğün ileri süremeyeceği, satışa hazırlık işlemi mahiyeti taşıyan artırma şartnamesinin hazırlanması ve sair işlemlerde herhangi bir usulsüzlük bulunmadığı gibi satış ilanı tebliğinden itibaren İİK'nın 16/1. maddesinde öngörülen yasal yedi günlük sürede satışa hazırlık işlemlerine ilişkin usulsüzlük iddiasının şikayet yoluyla ileri sürülmemesi nedeniyle daha sonra aynı nedene dayalı olarak ihalenin feshinin istenemeyeceği, re'sen yapılan incelemede de fesih gerektiren bir durum bulunmadığının tespit edildiği gerekçesi ile şikayetin reddi ile ihale bedeli olan 316.000,00 TL'nin %10'u oranında 31.600,00 TL para cezasının borçludan tahsili ile Hazineye irat kaydına karar verilmiştir.
 
 …
@@ -70,11 +78,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1445 K.
 
-Davacı vekili dava dilekçesinde, müvekkiline satış ilanı, kıymet takdir raporu ve ödeme emrinin usulüne uygun tebliğ edilmediğini, 18.09.2020 tarihinde ödeme emrini tebliğ alan Işıl İçer'in müvekkili firmada çalışmadığını, ayrıca ödeme emriyle birlikte ipoteğe ilişkin evrakların gönderilmediğini, satış ilanının ve kıymet takdirinde taşınmazın esaslı niteliklerine yer verilmediğini, bu durumun ihaleye katılımı azalttığı ve taşınmazların değerinin düşük bedel üzerinden tespiti ile piyasa rayiçlerinin altında ihale edilmesine sebep olduğu, satış ilanında esaslı niteliklerin eksik ve hatalı tespitinin ihalenin feshi nedeni olduğu, taşınmaza ilişkin son tahkikatların dosyasına alınmadığını, ilanın bir ay önceden yapılmadığını, tirajı 50.000,00 üzerinde yurt genelinde dağıtımı yapılan gazete ile bir ay önce satış ilanının yayınlanmadığını belirterek dört adet taşınmaza ilişkin ihalenin feshini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886691400)
+
+Davacı vekili dava dilekçesinde, müvekkiline satış ilanı, kıymet takdir raporu ve ödeme emrinin usulüne uygun tebliğ edilmediğini, 18.09.2020 tarihinde ödeme emrini tebliğ alan ...'in müvekkili firmada çalışmadığını, ayrıca ödeme emriyle birlikte ipoteğe ilişkin evrakların gönderilmediğini, satış ilanının ve kıymet takdirinde taşınmazın esaslı niteliklerine yer verilmediğini, bu durumun ihaleye katılımı azalttığı ve taşınmazların değerinin düşük bedel üzerinden tespiti ile piyasa rayiçlerinin altında ihale edilmesine sebep olduğu, satış ilanında esaslı niteliklerin eksik ve hatalı tespitinin ihalenin feshi nedeni olduğu, taşınmaza ilişkin son tahkikatların dosyasına alınmadığını, ilanın bir ay önceden yapılmadığını, tirajı 50.000,00 üzerinde yurt genelinde dağıtımı yapılan gazete ile bir ay önce satış ilanının yayınlanmadığını belirterek dört adet taşınmaza ilişkin ihalenin feshini talep etmiştir.
 
 …
 
-Davalı alacaklı vekili cevap dilekçesinde; sair iddialarının yanında davacı şirketin tek yetkilisinin ... olduğu, İlhan Erişe satış ilanı tebliğ edildiği, davacının satış ilanınından haberdar olduğu, tebligatları alan Işıl İşelin şirketin çalışanı olduğu iddiaları ile davanın reddini talep etmiştir.
+Davalı alacaklı vekili cevap dilekçesinde; sair iddialarının yanında davacı şirketin tek yetkilisinin ... olduğu, ...e satış ilanı tebliğ edildiği, davacının satış ilanınından haberdar olduğu, tebligatları alan ... şirketin çalışanı olduğu iddiaları ile davanın reddini talep etmiştir.
 
 …
 
@@ -85,6 +95,8 @@ Davalı alacaklı vekili cevap dilekçesinde; sair iddialarının yanında davac
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/1437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885309400)
 
 Davacı vekili dava dilekçesinde; gayrimenkul açık artırma şartnamesinin ve ekinin matbu bilgisayar çıktısı şeklinde ayrı sayfalar halinde düzenlendiğini, satışı yapılan taşınmazın değerine yönelik ilanının mahallinde yayımlanan gazete aracılığı ile ilanı gereken gazetelere yapılmadığını, belediye hoparlöründen ilan edildiğine ilişkin tutanakların dosya içerisine alınmadığını, şartname ve ilanda rüçhanlı alacaklıların alacak toplamı ile satış giderlerinin gösterilmemesi nedeniyle ihaleye iştirak edemediklerini, KDV oranının artırma şartları bölümünde gösterilmediğini, taşınmazın bulunduğu mahalle muhtarlığında ilan yapıldığına ilişkin tutanağa ve icra dairesinin ilan askı ve indirme tutanaklarına rastlanılmadığını, açık artırma tutanağında ihale olunan taşınmazın hangi taşınmaz olduğunun yazılmadığını, ihale olunan taşınmazın ihale müddetinin bitiminden sonra ihale olunduğunu belirterek ihalenin feshine karar verilmesini talep etmiştir.
 
@@ -102,6 +114,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 12. HD 2023/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887679700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı yazılı kararı ile;
 İİK'nın 363 ve 365. maddeleri gereğince süresi geçmiş şikayete ilişkin kararların kesin olduğundan bahisle İlk Derece Mahkemesinin şikayetin süreden reddine dair karar kısmına yönelik istinaf başvurusunun usulden reddedildiği belirtildikten sonra, şikayete konu bir kısım taşınmazın ihalesinin icra müdürlüğünce düşürülmesi nedeniyle HMK'nın 114/1-h ve 115/1. maddeleri gereğince bu taşınmazlara yönelik şikayetin hukuki yarar yokluğundan reddine dair İlk Derece Mahkemesi kararının yerinde olduğu, toplam ihale bedelinin toplam dosya alacağını karşılamaması nedeniyle TMK'nın 873/3. maddesine aykırılık bulunmadığı, borçlunun kıymet takdir raporuna itirazının süreden reddedilmiş olması ve şikayet dilekçesinde kıymet takdir raporu veya mahkemenin süreden ret kararına bir itirazı bulunmadığından kıymete ilişkin iddiaların ihalenin feshi nedeni yapılamayacağı, şikayet dilekçesinde fesadın dayanağının açıklanmadığı ve 7 günlük şikayet süresinden sonra ileri sürülen iddiaların dinlenemeyeceği, satış ilanının yapıldığı gazetenin yeterli olduğu gerekçeleri ile borçlunun istinaf başvurusunun kısmen kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden hüküm kurulmak suretiyle bir kısım
 taşınmazlar yönünden şikayetin süreden reddine, bir kısım taşınmazlar yönünden satışın düşmesi nedeniyle şikayetin hukuki yarar yokluğundan reddine ve bir kısım taşınmazlar yönünden de İİK'nın 128/a maddesi gereğince iki yıllık süre içerisinde satış yapılmaması ve pandemiye münhasır durma sürelerinin burada uygulanmaması nedeniyle ihalenin feshine hükmedilmiştir.
@@ -112,6 +126,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/1268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885408900)
+
 Satış ilanı borçlular vekiline 08.02.2021 tarihinde tebliğ edildiğinden en geç bu tarihten itibaren 7 günlük yasal süre içeresinde satışa hazırlık işlemlerine yönelik şikayette bulunulmadığından, sonradan bu hususların ihalenin feshi sebebi olarak ileri sürülemeyeceği, satış kararına uygun olarak satışın mahalli gezatede ilan edildiği, birden fazla kez ilan edilmesinin gerekmediği, HMK'nın 357. maddesi uyarınca, istinaf dilekçesinde ileri sürülen satış ilanının dosyada ilgili olarak bulunan kişilere ve kendilerine usulsüz olarak tebliğ edildiği, dosyada 100. madde malumatlarının usulüne uygun toplanmadığı, açık artırma tutanağı ve pey sürme listesinde ilgili icra müdürlüğünün kaşesi ve mührünün bulunmadığı hususları ilk derece mahkemesinde ileri sürülmediğinden istinaf incelemesinde değerlendirilmesinin mümkün olmadığı, re'sen yapılan incelemede de kamu düzenine aykırılık bulunmadığı, İlk Derece Mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu gerekçesi ile istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiştir.
 
 …
@@ -119,6 +135,8 @@ Satış ilanı borçlular vekiline 08.02.2021 tarihinde tebliğ edildiğinden en
 Borçluların temyiz itirazlarının kısmen kabulü ile İlk Derece Mahkemesi kararının hüküm fıkrasının (2) numaralı bendinde yer alan “ayrı ayrı ihale bedelinin %10’u olan 44.000 TL” ibaresinin çıkartılarak yerine “ihale bedelinin % 5'i oranında" ibaresinin yazılmasına, İlk Derece Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2 ve 7343 sayılı Yasa'nın 33. maddesi ile eklenen geçici 18/4. maddelerinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370/2. maddesi uyarınca bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887897300)
 
 Davacılar vekili dava dilekçesinde, müvekkillerinin hissedar muris ...'ın mirasçıları olduğu ve müvekkillerine satış ilanı tebliğ edilmediği, taşınmazın değerinin düşük olduğu iddiası ile ihalenin feshine karar verilmesini istemiştir.
 
@@ -137,6 +155,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885797400)
+
 Davacı vekili dava dilekçesinde; satış ilanının ilgililere usulüne uygun olarak tebliğ edilmediğini ve bu nedenle ihaleye katılımın az olduğunu, satış ilanının ilan panosu ve adliye divanhanesine asılmadığını buna dair tutanakların dosyada bulunmadığını, ayrıca satış ilanının yerel gazetede yapıldığından ihaleye katılımın az olduğunu belirterek ihalenin feshine karar verilmesini talep etmiştir.
 
 …
@@ -154,6 +174,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 12. HD 2023/1188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888854700)
+
 Davalı alacaklı vekili cevap dilekçesinde; davacının usulsüz tebligata ilişkin iddialarını kabul etmediğini, davacının dosya kapsamındaki tüm işlemlerden haberdar olduğunu ileri sürerek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -167,6 +189,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2. 
 
 ## Yargıtay 12. HD 2023/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885762700)
+
 Davalı alacaklı vekili cevap dilekçesinde; kıymet taktirine itiraz üzerine kıymetin kesinleştiğini, peyin kendileri tarafından alacağa mahsuben 1.040.000,00 TL (Bir Milyon Kırk Bin Türk Lirası) olarak sürüldüğünü, bu hususta gerektiğinde satışı gerçekleştiren İcra Müdürü ve tellalın tanık sıfatıyla dinlenebileceğini, davacıların iddia ettiği gibi bir pey sürülmediğini, hatta peyi (1.040.000,00 - Bir Milyon Kırk Bin Türk Lirası) sürmelerinden sonra da satışın devam ettiğini, pey sürme işlemlerinin diğer ihale katılımcıları tarafından da gerçekleştirilmeye devam ettiğini, satış hazırlıklarının tamamlanmadığı yönündeki iddialarının soyut olduğunu belirterek davanın reddine, borçluların ihale bedelinin %10 oranında para cezasına mahkum edilmesine karar verilmesini istemiştir.
 
 …
@@ -179,6 +203,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 
 ## Yargıtay 12. HD 2023/1132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885374500)
+
 Alacaklı tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla ilamlı takibe karşı, borçlunun, icra mahkemesine başvurusunda, sair şikayet nedenlerinin yanı sıra gönderilen ihtarnamede belirtilen alacak tutarları ile takip talebinde ve icra emrinde belirtilen tutarların farklı olduğunu ileri sürülerek takibin iptaline karar verilmesin talep ettiği, İlk Derece Mahkemesince; hesap kat ihtarnamesinin borçluya usulüne uygun tebliğ edilmediği gerekçesiyle şikayetin kabulüne ve icra emrinin iptaline karar verildiği, alacaklının istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince; alacaklının istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararı kaldırılmasına, şikayetin yedi günlük yasal süreden sonra yapıldığı ve sair sebeplerle davanın reddine karar verildiği, bu kararın Dairemizce; sair temyiz itirazları yerinde görülmeyerek, ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibinde, ihtarnamede belirtilen alacak tutarları ile takip talebinde ve icra emrinde belirtilen tutarların farklı olduğuna yönelik başvurunun ilama aykırılık niteliğinde olduğu, İİK'nın 16/2. maddesine göre süresiz şikayete tabi olduğu belirtilerek şikayetin esası incelenmek suretiyle oluşacak
 sonuca göre karar verilmek üzere bozulduğu, Bölge Adliye Mahkemesince; bozma üzerine yapılan yargılama neticesinde; şikayetin kısmen kabulü ile ... İcra Müdürlüğünün 2019/4498 E. sayılı dosyasındaki 01.08.2019 tarihli icra emrindeki, asıl alacağın 624.182,72 TL, işlemiş faizin 36.456,07 TL, BSMV'nin 1.822,80 TL olmak üzere toplam alacağın 662.461,59 TL olarak düzeltilmesine aşan kısım bakımından takibin iptaline, fazlaya ilişkin istemin reddine karar verildiği anlaşılmıştır.
 
@@ -187,6 +213,8 @@ sonuca göre karar verilmek üzere bozulduğu, Bölge Adliye Mahkemesince; bozma
 SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 02.11.2022 tarih, 2022/1660 E. - 2022/2749 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2023/1112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885757300)
 
 Davacı borçlu vekili şikayet dilekçesinde; satış ilanının tüm ilgililere tebliğ edilmediğini, kıymet takdirine itirazları üzerine mahkemece aldırılan raporun taşınmazın değeri dışında dikkate alınmadığını, satış ilan ve şartnamesinin usulüne uygun olarak düzenlenmediğini, belediye ve gazete ilanına ilişkin usullere uyulmadığını, alacağın toplu ipotekle teminat altına alınmasına rağmen birden fazla takip başlatılmasının ve taşınmazların tamamının aynı anda satışının talep edilmemesinin uslsüz olduğunu ileri sürerek taşınmaz ihalesinin feshini talep etmiştir.
 
@@ -204,6 +232,8 @@ karar verilmiştir.
 Şikayetçi borçlunun temyiz itirazının kısmen kabulü ile İlk Derece Mahkemesi kararının hüküm fıkrasının bir numaralı bendinde yer alan “%10'u olmak üzere 11.600,00-TL” ibaresinin çıkartılarak yerine “% 5'i oranında para cezası” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 12. HD 2023/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887724100)
 
 Davacı borçlu vekili; ödeme emrinin usulsüz tebliğ edildiğini, tebliğ tarihinin ıttıla tarihi olan 18.06.2020 olarak tespit edilmesi gerektiğini, yetkili temsilcinin vefat ettiğini, şirketin usulüne uygun şekilde temsil edilemediğini, şirket adına açılan icra takiplerinden haberdar olunamadığı için itiraz edilmediğini, ayrı bir temsil ve yönetim kayyımı atandığını, şirket müdürü ...’un şirket unvanı altında atacağı münferit imzası ile şirketi her hususta temsil ve ilzam etmesine” karar verildiğini, müvekkili şirket temsil eksikliğinin giderilerek böylece, bahse konu icra takibinden ve icra takibinden gönderilen ödeme emrine karşı itiraz başvurusunda bulunması imkânı doğduğunu, ödeme emrinde belirtildiği şekilde bir borcu bulunmadığından, yetkiye, ödeme emrine, borca, faizine ve diğer tüm fer’ileri ile takibe itiraz edilmesi zorunluluğu da hâsıl olduğunu, zaman aşımı definde bulunduklarını, alacaklı tarafça icra takibine dayanak yapılan belgelerin müvekillerine tebliğ edilmediğini, yine gönderilen ödeme emrinde İcra Müdürlüğünün mührüne de İcra Müdürünün imzasına da yer verilmediğini, ödeme emrinin iptali gerektiğini beyanla, şikayetlerinin ve gecikmiş itirazlarının kabulü ile icra
 takibinin durdurulmasına, usulsüz tebligat nedeniyle ödeme emrinin tebliğ tarihinin 18.06.2020 olarak düzeltilmesine, ödeme emrinin iptaline karar verilmesini talep etmiştir.
@@ -223,6 +253,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873476100)
+
 …
 
 \- Satışa hazırlık işlemlerinden kaynaklanan nedenlerle ihalenin feshi isteminde bulunulabilmesi için, usulsüz olduğu ileri sürülen hususun ihaleden önce şikayetçi tarafından öğrenilmemiş olması, öğrenilmiş ise; İİK'nın 16/1 maddesinde öngörülen yasal yedi günlük sürede icra mahkemesi nezdinde şikayet konusu yapılmış olması gerektiği, yasanın öngördüğü bu olanağı kullanmayanların, aynı şikayet nedenleri ile ihalenin feshini talep edemeyeceği; satış ilanında taşınmazın m² sinin eksik yazıldığı beyan edilmişse de satış ilanının tebliğinden itibaren yasal 7 günlük süre içinde şikayet hakkının kullanılmadığı, bu nedenle taşınmazın m²'sinin eksik tespit edildiği itirazının yerinde görülmediği, …
@@ -233,6 +265,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893766900)
+
 Şikayete konu ihale tarihi itibariyle uygulanması gereken İİK'nın 134. maddesinin ikinci fıkrası gereğince yalnızca satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler, yurt içinde bir adres göstermek koşuluyla, icra mahkemesinden şikayet yolu ile ihale tarihinden itibaren yedi gün içinde ihalenin feshini isteyebilirler.
 
 …
@@ -240,6 +274,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 SONUÇ : Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK’nın 366. ve HUMK’nın 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2023/930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885744400)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; satışa hazırlık işlemlerinin yedi günlük süre içerisinde şikayete konu edilmediği bu nedenle ihalenin feshi aşamasında incelenemeyeceği, bu itibarla şikayetçiler vekiline yapılan kıymet takdir raporu tebliği yönünden imza incelemesi yaptırılması ve istinaf aşamasında ileri sürülen Ağır Ceza Mahkemesi dosyasının incelenmesinin sonuca etkili olmadığı, ilanların satış kararına uygun olarak yapıldığı, şikayetçilerin teminat tutarını ihale saatine kadar yatırmamaları nedeniyle ihaleye katılamadıkları, İlk Derece Mahkemesinde ileri sürülmeyen kamera kayıtlarının incelenmesi ve usulsüzlük iddialarının istinaf aşamasında ileri sürülemeyeceği, kıymet takdir raporu tarihinden itibaren 2 yıllık süre geçmeden satış yapıldığı, satış bedelinin taşınmazın muhammen değerinin %50'si ile satış masraflarını karşıladığı gerekçeleri ile istinafa başvurusunun esastan reddine karar verilmiştir.
 

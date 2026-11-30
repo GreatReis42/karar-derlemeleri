@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044006300)
+
 Ayrıca çek üzerindeki tarihin keşideci tarafından paraflandığı ve keşidecinin takip konusu çekin düzenleme tarihinde yapılan değişiklikteki imzasını inkâr etmediği , davacı keşidecinin iradesinin fesada uğratılarak çek keşide tarihi üzerinde düzeltme yaptığı iddiası konusunda herhangi bir delil gösterilmediği gözetildiğinde keşide tarihindeki değişikliğin de keşideci tarafından yapıldığı ve benimsendiğinin kabulü gerekir. Davacıların bu yönlere ilişen istinaf sebepleri yerinde görülmemiştir.Türk Medeni Kanunu’nun 6. Maddesi; “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür” hükmünü içermektedir. Yine HMK’nın 190/1. maddesine göre ise, ispat yükü, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Öte yandan ispat yüküyle ilgili kanunda açık bir hüküm bulunması halinde öncelikle ona bakılmalıdır. İspat yüküne ilişkin bu genel kural menfi tespit davaları için de geçerlidir. Çek nedeni ile borçlu olunmadığının tespitini içeren davada ispat yükü kural olarak senedin bedelsiz olduğunu iddia eden tarafa aittir.
 Çekin teminat olarak verildiği iddiasının 6100 sayılı HMK'nun 200 ve 201 maddeleri uyarınca yazılı delillerle kanıtlanması gerekmektedir. Yerleşik Yargıtay uygulamasına göre senedin teminat senedi olarak verildiği iddiasının senede açıkça atıf yapan bir sözleşme ile de ispatı mümkündür. Davacı şirketin satıcı ile davalı ... ve dava dışı ... alıcılar olarak yer aldığı 05.11.2015 tarihli taşınmaz satış sözleşmesinin "sözleşmenin konusu" başlıklı 2. Maddesinde ... ili ... İlçesi, ... Mevki Pafta ..., ... nolu parseldeki ...adlı siteden / projeden yapılmakta olan A Bloktan 16 adet bağımsız bölümün, B Bloktan 7 adet bağımsız bölümün, C Bloktan 8 adet bağımsız bölümün, D Bloktan 16 adet bağımsız bölümün , E Bloktan 4 adet bağımsız bölümün sözleşme ekleri ve teknik şartname kapsamında öngörüldüğü şekilde alıcılara her türlü takyidattan ari şekilde satışına ilişkin olduğunun belirtildiği, sözleşmenin "satış bedeli, teminat ve ödeme şekli" başlıklı 3.maddesinde "... 51 adet bağımsız bölümün toplam satış bedeli 4.284.000,00 USD dir ..
 
@@ -30,6 +32,8 @@ Ayrıca çek üzerindeki tarihin keşideci tarafından paraflandığı ve keşid
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026099800)
 
 Olup bononun keşide tarihinin 18/08/2015(tam net değil), ödeme tarihinin 06/12/2015 olduğu,bono arkasında lehtar/cirantanın kaşe ve imzasının olduğu, bononun ihdas nedeni kısmının boş olup ihdas sebebinin yazılmadığı, bono davalı elinde olduğundan ciro yoluyla hamil olduğu anlaşılmıştır. TTK'nun 776. maddesi uyarınca bonolar kayıtsız ve şartsız belli bir bedeli ödeme vaadini içermekte olup, bonoda ihdas nedeninin gösterilmesi gerekmeyip, ihtiyari kayıttır. Bu nedenle bir illete bağlı olması gerekmez ve kural olarak ispat yükü senedin bedelsiz olduğunu ileri süren tarafa aittir. Kambiyo senetlerinde bedelsizlik iddiası ancak kesin delilleri ile ispat edilebilir. Menfi tespit davalarında ispat yükü kural olarak davalı alacaklı üzerindedir. Ancak kambiyo senedine dayalı olarak alacak talebinde bulunulması halinde ispat yükü borçlu olmadığını iddia eden davacı üzerindedir.Dava konusu bonoda davacı kefil (aval veren ) olup imzası davacı tarafça kabul edilmiştir. Bir davada ileri sürülen vakıadan kendi lehine haklar çıkaran taraf o vakıayı ispat etmelidir (TMK m.6).
 Davacı taraf, dava konusu bono nedeniyle davalıya borçlu olmadığını ileri sürdüğüne göre, bono bedelinin ödendiği ve bedelsizlik iddiasının davacı tarafça ispatlanması gerekmektedir. HMK'nın 201. maddesi gereğince yazılı bir belgeye (senede) bağlanmış olan iddiaya karşı def’i olarak ileri sürülen hususların yazılı delille ispatlanması gerekmektedir. Davacı tarafından ileri sürülen hususların tanıkla ispatı mümkün değildir.Davacı tarafça, bono bedelinin ödendiğine dair kredi kartı ekstreleri ve ...
@@ -40,6 +44,8 @@ maddesi uyarınca usulüne uygun delillerle kanıtlanamadığı tesbit edilmiş 
 HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davalının istinaf başvurusunun KABULÜ İLE; İstanbul 14. Asliye Ticaret Mahkemesi'nin 12/10/2021 tarih ve 2021/104 Esas - 2021/863 Karar sayılı kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA ve dairemizce yeniden esas hakkında hüküm kurularak; 1-Davanın REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047502800)
 
 …
 
@@ -53,6 +59,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ... vekilinin istinaf başvur
 
 ## İzmir BAM 11. HD 2024/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009889200)
+
 Dava, asıl ve birleşen dava menfi tespit istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle asıl dava ile birleşen 2016/1492 E.
 
 …
@@ -64,6 +72,8 @@ Toplanan tüm bu deliller ile hukuki ve maddi vakıalar karşısında; davaya ko
 Kambiyo senetleri ile ilgili hak sahipliğini ispat külfeti hakkındaki TTK'nun 686 ve 790. ( 6762 sayılı 598 ve 702.) maddeleri gereğince cirosu kabil bir çeki elinde bulunduran kimse son ciro beyaz ciro olsa bile kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde salahiyetli hamil sayılır. Çizilmiş cirolar bu hususta yazılmamış hükmündedir. Somut olayda davaya konu çekte davacı borçlu keşideci olup alacaklı hamil ...'ün çek arkasında ciranta imzası bulunan isim ve imzasının karalanmak suretiyle çizildiği, cirosunun iptal edilmiş olduğu anlaşılmaktadır. ...'ün cirosu iptal edildiğinden davacının bu davalıya da borçlu olmadığının tespitine karar verilmesi gerekirken aksi şekilde verilen kararda hukuki isabet bulunmamaktadır. Bu itibarla, belirtilen hususlar yönünden istinaf başvurusu yerindedir.
 
 ## Sakarya BAM 5. HD 2024/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008616500)
 
 Davalı vekili cevap dilekçesinde özetle;
 
@@ -84,6 +94,8 @@ Davacı 76.000,00 TL ve 20.000,00 TL olmak üzere çek bedeli olarak toplam 96.0
 
 ## İstanbul BAM 44. HD 2024/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008275500)
+
 Bedelsizlik iddiasının ise yazılı delil ile kanıtlanması gereklidir. Menfi tespit davasında alacağın varlığını ispat yükü kural olarak davalı taraf üzerindedir.Dava konusu uyuşmazlıkla ilgili olarak ileri sürülen dolandırıcılık fiiline ilişkin olarak İstanbul Anadolu 8. Ağır Ceza Mahkemesi'nin 2018/135 E.sayılı dosyası ile davalılar hakkında dolandırıcılık suçundan yargılama yapıldığı, 2019/66 Karar ve 07/02/2019 tarihli karar ile davalıların , nitelikli dolandırıcılık, resmi belgede sahtecilik ve güveni kötüye kullanma suçlarından mahkumiyetlerine karar verildiği, Sanık ... yönünden hükmün açıklanmasının geri bırakılmasına karar verildiği bu kararın 03.05.2019 tarihinde kesinleştiği, diğer mahkumiyet kararları yönünden kararın henüz kesinleşmemiş olduğu anlaşılmaktadır. Ceza yargılaması sırasında davalı ..., davacıların çeklerini kırdırıp parasını geri vermek üzere aldığını, diğer davalılar vasıtasıyla çekleri kırdırdıklarını, parasını davacılara verdiklerini beyan etmiş, kardeşi olan diğer davalılar da bu beyanı doğrular nitelikte çekleri kırdırıp parasını gönderdiklerini savunmuş, Davalı ... nakliye bedeli karşılığı kendisine çek verildiğini beyan etmiştir.
 Ceza yargılaması Sanık ... yönünden kesinleşmiş olup, kesinleşen ceza davasında tespit edilen maddi vakıa hukuk hakimini bağlar. Yine davalıların ceza yargılaması sırasındaki beyanları kendilerini hukuken bağlar. Bu nedenle davalıların davacı taraf çeklerini nakit ihtiyacının karşılanması için aldıkları hususu kendi beyanları ile sabit olup, karşılıklarının davacıya ödendiği yolundaki ödeme iddiasının ise ispatına yarar her hangi bir yazılı delil sunmadıkları, çeklerin; davacıya finansman sağlanacağı yolunda inandırılmak suretiyle alındığı , ciro yoluyla piyasaya sürüldüğü, geçerli bir hukuki ilişki kapsamında verilmediği ve bedelsiz oldukları dosya kapsamı ile anlaşılmaktadır. Davalı yan alacağın varlığını ve geçerli bir hukuki temele dayalı olduğunu ispatlayamamıştır. -... Tic. Ltd. Şti tarafından keşide edilen, .../Kadıköy Şubesi muhataplı, ... çek no'lu 01/04/2010 keşide tarihli ve 14.500,00TL. bedelli çek, Bakırköy .... İcra Müdürlüğü’nün ...
 
@@ -94,6 +106,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 44. HD 2024/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006803200)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava İİK 72.maddesine dayalı icra takibinden sonra açılan menfi tespit ve fazla ödenen miktarın istirdadı istemine ilişkindir. Davacı takip konusu 20.000,00 TL bedelli senet nedeniyle borcun dava dışı kişilere ait hesaplardan ... ismi belirtilerek borç ödemesi açıklaması ile 32.750,00 TL olarak banka yoluyla ödendiğini ileri sürmüştür. Kambiyo senetleri temel hukukî ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir. Bu kapsamda bono; ödeme vaadi niteliğinde bir kambiyo senedidir. Dosya kapsamına göre, dava konusu senedin TTK 776.maddesi uyarınca zorunlu unsurlara havi bono vasfında olduğu, bedelsizlik iddiası TTK m.687 maddesi anlamında bir kişisel def'î olduğundan düzenleyen tarafından kural olarak ancak senet lehtarına karşı ileri sürülebilir.
 Borçlunun, temel borç ilişkisinden dolayı herhangi bir nedenle sorumlu tutulamayacağını ileri sürerek bedelsizliğe dayalı açtığı menfi tespit davasında kambiyo senedine bağlı temel alacağın geçersiz olduğu, sona erdiği iddiasına dayalı olarak maddi hukuk bakımından borcun olmadığı ileri sürülür. Bedelsizlik iddiasını ispat yükü TMK'nın 6. ve HMK 190 maddesi gereğince davacıya düşer ve yazılı ve kesin delil ile kanıtlanması gerekir. İstanbul Anadolu ... İcra Müdürlüğü’nün ... E. sayılı icra takip dosyası ile, davalı tarafından kambiyo senetlerine özgü haciz yolu ile 01.12.2016 düzenleme, 20.02.2017 vade tarihli, 20.000,00 TL bedelli , keşidecisi davacı, lehtarı davalı olan bonoya dayalı takibe geçildiği ödeme emrinin 02.08.2018 tarihinde tebliğ olunduğu, İstanbul Anadolu 6. İcra Hukuk Mahkemesi Hakimliği’nin 2018/468 E. sayılı dosyası ile takibin iptali davası açıldığı, 28.02.2019 tarihli karar ile davanın reddine karar verildiği görülmektedir. Davalı hesabına 17.03.2017 - 22.11.2017 tarihleri arasında dava dışı kişiler tarafından yapılan 8 adet havale ile toplam 32.750,00 TL ödeme yapılmıştır.
 Somut olayda, davalının hesabına , dava dışı davacının yakını olduğu beyan edilen kişiler tarafından Taner borç ödemesi, ... adına, şeklinde davacı işmi belirtilen açıklamalarla ödeme yapıldığı, bu ödemelere ilişkin olarak, davalı vekili 07.01.2020 tarihli duruşmadaki beyanında, yapılan ödemeler başka alacaklarla ilgili olup dava konusu senetle ilgili değildir şeklinde beyanda bulunmuştur. Davalı asil ise, 15.12.2020 tarihli celsedeki beyanında; "Bana okuduğunuzu yemin metninin birinci kısmında bahsedilen ... Bankasındaki hesabına yapılan ödemeler, davaya konu bono için yapılmadı, davacı ile aramızda bono dışında da başkaca alacak verecek ilişkisi vardı, Davacı ve Dava Dışı baldızı olan ... Gümrük Müdürlüğünden ceza yemişler bana durumu bahsettiler, ben de bu cezayı onlar adına ödedim, ödediğim bedel 52.500 TL .dir. Davaya konu bonoyu da bu Gümrük cezasını ödediğim için verdiler, karşı taraf ile aramızda mal alışverişi vardır, hesabıma yapılan 32.750.
@@ -102,6 +116,8 @@ Tl.lik ödeme de bu mal alışverişi içindir, ben bunu kabul ediyorum ancak da
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin KABULÜ ile;2-İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 15/12/2020 tarih, 2019/145 E. 2020/695 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011958700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...davacı tarafça takibe konu senedin teminat senedi olduğu ileri sürülmüş ise de takip konusu senedin düzenlenme tarihi 10/08/2016 iken, teminat senedine dair hüküm içeren sözleşme tarihinin 27/03/2010 olduğu, sözleşmede kararlaştırılan teminat senedi tutarı ile takibe konulan senet tutarının farklı olduğu, davacı tarafça davalıya yemin teklif edilmiş ise de dava dilekçesinde yemin deliline dayanılmamış olduğu, takibe konulan senedin teminat senedi olduğunun davacı tarafça kesin delille ispatlanması gerekirken ispatlanamadığı.." gerekçesiyle davanın reddine, karar verilmiştir.
 
@@ -115,6 +131,8 @@ Bono metninde, takip konusu bononun teminat senedi olduğuna ilişkin bir açık
 HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin gerekçeye yönelik istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının gerekçesi düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2024/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011914400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece dava konusu senetlerde imzaya yönelik itiraz olmadığı, borçlu olunmadığının yazılı delil ile ispatının gerektiği takibe konu 10.000-TL bedelli senedin düzenleme tarihinin 17/06/2014, vadesinin 10/03/2016 olması, 5.000-TL bedelli senedin düzenleme tarihinin 05/01/2015, vadesinin 05/03/2016 olması, dava konusu senetlerin düzenleme ve vade tarihlerinin ibranamedeki tarihten sonra olduğunun anlaşılması karşısında ibranamenin takip konusu senetleri kapsamadığı kabul edilmiş, davacıya yemin hakkı hatırlatılmış ve davacının yemin deliline dayanmadığı gerekçesiyle ,ispatlanamayan davanın reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2012/16481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054771300)
+
 Dosya kapsamına, toplanan delillere, delillerin taktirinde bir isabetsizlik bulunmamasına göre davalının hükmün esasına yönelik temyiz itirazları yerinde değildir.
 
 Ancak davacı tarafından 18.8.2010 tarihinde başlatılan icra takibinde 1.983,51 TL elektrik gideri ve 208,62 TL işlemiş faizin tahsili istenmiş; davalının itirazı üzerine 13.4.2011 tarihinde itirazın iptali davası açılmıştır. Davalı tarafından takibe konu alacağın 225.47 TL'si 26.8.2010 tarihinde ,162.47 TL si 26.8.2010 tarihinde, 208,61 TL'si 13.10.2010 tarihinde kalan 1.595,57 TL'si ise 1.7.2011 tarihinde ödenmiştir.
@@ -29,6 +31,8 @@ Buna göre mahkemece sadece dava tarihinden sonra yapılan ödeme üzerinden icr
 alınmasına mahal olmadığına, 12.12.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2012/11427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057011000)
 
 Dava, kira alacağının tahsili istemi ile yapılan takibe vaki itirazın iptali istemine ilişkindir.
 
@@ -42,6 +46,8 @@ SONUÇ:Yukarıda 2. bentte açıklanan nedenlerle temyiz itirazlarının kabulü
 
 ## Yargıtay 6. HD 2012/11386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057068800)
+
 Davacı vekili, dava dilekçesinde, davalılardan ... ve ...Teks.İnş.Turz. Gıda Tarım Mak.Akaryakıt İth.İhr.San. ve Tic.Ltd.Şti.'nin 15.2.2008 başlangıç tarihli kira sözleşmesinde kiracı diğer davalı ...'ın ise müteselsil kefil ve müşterek borçlu olduğunu, aylık kira parasının 4.000.-TL olup, 2008 yılı Temmuz,Ağustos, Eylül ayları kira parasının ödenmediğini ve yapılan takibe haksız itiraz edildiğini ileri sürerek itirazın iptalini istemiştir. Davalılar vekili ise davalı ...'ın kiracı olmadığını, şirketi temsilen sözleşmeyi imzaladığını ve aylık kiranın 3.000.-TL'ye indirildiğini ve kiraların elden ödendiğini belirterek davanın reddini savunmuştur.
 
 Davada dayanılan ve hükme esas alınan 15.2.2008 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır.Sözleşmenin ilk sayfasında kiracı kısmında davalı şirket ve davalı ...'ın ismi bulunmakta yine kiracı imza kısmında da bu iki davalının adı ve iki adet imza yer almaktadır. Davacı tarafından davalılar aleyhine başlatılan takip konusu dönem dışındaki aylara ilişkin icra takiplerine yapılan itirazın iptali ile ilgili Aydın 1. Sulh Hukuk Mahkemesinin 2009/186 Esas ve 2009/483 Karar sayılı ve Aydın 1. Asliye Hukuk Mahkemesinin 2008/570 Esas ve 2009/368 Karar sayılı davalarında da davalı ... kiracı kabul edilmiştir. Bu durumda davalı ...'ın da kiracı olduğu anlaşıldığından bu davalı hakkında da davanın kabulüne karar vermek gerekirken yazılı gerekçe ile davalı ... ile ilgili talebin reddi doğru olmadığı gibi; İİK.'nun 67. madde uyarınca itirazın iptali davasında borçlunun itirazının haksızlığına karar verilirse borçlunun icra inkar tazminatı ile sorumlu tutulacağı açıklandığı halde kötüniyetin bulunmadığından söz edilerek davacının icra inkar tazminatı isteminin reddine karar verilmesi de doğru görülmemiştir.
@@ -51,6 +57,8 @@ Davada dayanılan ve hükme esas alınan 15.2.2008 başlangıç tarihli ve bir y
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/10218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054482900)
 
 Dava, ödenmeyen kira parasının tahsiline yönelik olarak başlatılan icra takibine vaki itirazın iptali, kiralananın tahliyesi ve %40 icra inkar tazminatı istemine ilişkindir.
 
@@ -62,7 +70,9 @@ SONUÇ : Yukarıda 1.bentte açıklanan nedenlerle davalının temyiz itirazlar�
 
 ## Yargıtay 13. HD 2012/7914 K.
 
-Davacı, murisi ... Şenergin'e ait taşınmazları davalının satın aldığını, tapuda devir yapıldığını, ancak 50.000 tL bakiye satış bedelini ödemediğini, yapılan icra takibine de itiraz ettiğini ileri sürekek itirazın iptaline karar verilmesini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754911500)
+
+Davacı, murisi ...'e ait taşınmazları davalının satın aldığını, tapuda devir yapıldığını, ancak 50.000 tL bakiye satış bedelini ödemediğini, yapılan icra takibine de itiraz ettiğini ileri sürekek itirazın iptaline karar verilmesini istemiştir.
 
 Davalı, davanın reddini savunmuştur.
 
@@ -76,6 +86,8 @@ SONUÇ: Birinci bentte açıklanan nedenlerle davacının diğer temyiz itirazla
 
 ## Yargıtay 15. HD 2012/6237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762783700)
+
 Davacı, davasında icra takibinde istemiş olduğu asıl alacak yanında sözleşme tarihinden icra takibinin başlatıldığı tarihe kadar geçen süre için 130,00 TL tutarında işlemiş faiz bakımından da itirazın iptali ve takibin devamını talep etmiş, mahkemece bu miktar yönünden de talep kabul edilmiştir.
 
 818 sayılı Borçlar Kanunu'nun 101/I maddesi uyarınca muaccel bir borcun borçlusu, alacaklının ihtarı olmaksızın temerrüde düşmüş sayılmaz. Dosyada davacının davalıya yönelik alacak konusunda icra takibi öncesinde onu temerrüde düşürdüğüne dair ihtar niteliğinde bir belgeye rastlanmamıştır. Bu nedenle davacı ancak icra takibinden itibaren faize hak kazanabilir. Bu yönüyle, davanın takip tarihine kadar işlemiş faiz yönünden reddi gerekirken, sözleşme tarihinden itibaren icra takibine kadar geçen süre için de faiz hesaplanmak suretiyle icra takibinin devamına karar verilmiş olması doğru olmamıştır.
@@ -85,6 +97,8 @@ Diğer taraftan İİK'nın 67/II. maddesi uyarınca itirazın iptali ve takibin 
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasının 1 numaralı bendinde yer alan "2.155,00 TL asıl, 130,00 TL işlemiş faiz alacağı yönünden itirazın iptaline …
 
 ## Yargıtay 15. HD 2012/4759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767014700)
 
 Diğer yandan; mahkemece, Borçlar Kanunu'nun 104/son maddesi hükmüne aykırı olarak temerrüt faizine, temerrüt faizi uygulanması sonucu doğurur şekilde karar verilmesi de isabetli olmamıştır. Kaldı ki, icra takibinde önce davalının davacı tarafından borçlu temerrüdüne düşürülmüş olduğuna ilişkin dosya kapsamında bilgi ve belge bulunmamaktadır.
 
@@ -96,6 +110,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 7. HD 2012/3547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103834000)
+
 Mahkemece asıl alacağın %40’ı oranında icra inkar tazminatının da tahsiline karar verilmiştir.
 
 İcra İflas Kanunu’nun 67. maddesine göre itirazın iptaline karar verilmesi halinde alacaklı yararına icra inkar tazminatına hükmedilebilmesi için alacaklının haklılığının tespit edilmiş olması yeterli olmayıp, alacağın da likit ve muayyen, bir başka deyişle taraflarca önceden belirlenmiş veya basit bir işlem hesaplanabilecek nitelikte olması, miktarının belirlenebilmesi için yargılamanın gerekmemesi zorunludur. Haksız fiilden kaynaklanan tazminat alacaklarında hükmedilecek miktarın belirlenmesi B.K.nun 42. maddesi uyarınca hakimin takdirinde olduğundan öğreti ve uygulamada bu tür alacakların likit ve muayyen olmadığı kabul edilmektedir. Bu nedenle, davacının icra inkar tazminatına ilişkin talebinin reddine karar verilmelidir. Mahkemenin bu yönü gözetmemesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
@@ -103,6 +119,8 @@ Mahkemece asıl alacağın %40’ı oranında icra inkar tazminatının da tahsi
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, temyiz olunan kararın (2) ve (3) nolu bentlerde gösterilen nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/1774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576736200)
 
 Dosya kapsamına, toplanan delillere, kararın dayandığı gerekçeye göre, davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde değildir.
 
@@ -113,6 +131,8 @@ Davacının icra inkâr tazminatına ilişkin temyizine gelince; İİK. 67/2. ma
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle davalının temyiz isteminin REDDİNE 3 nolu bentte açıklanan nedenlerle davacının temyiz talebinin kabulü ile hükmün inkar tazminatına hasren BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804917300)
 
 Davacı vekili, davalı ile davacı banka arasında imzalanan kredili mevduat sözleşmesi hükümleri kapsamında davalının ek hesaptan kullandığı kredinin geri ödemesinde temerrüde düştüğünü, davalıya borcun ödenmesi için noter aracılığıyla ihtarname gönderilmesine rağmen borcun ödenmediğini, bunun üzerine davalı aleyhine başlatılan ilamsız icra takibine davalının itiraz etmesi üzerine takibin durduğunu ileri sürerek davalının haksız itirazının iptali ile takibin devamına ve davacı lehine %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -127,6 +147,8 @@ Mahkemece yapılan yargılama sonunda toplanan delillere ve benimsenen bilirkiş
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/17621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758703100)
 
 Davacı,davalı ...'nün 213 nolu elektrik abonesi olduğunu,bu kişinin oğlu olan diğer davalı ... tarafından müştereken kaçak elektrik kullanmaları nedeniyle kaçak elektrik tespit tutanağı düzenlendiğini,tahakkuk miktarı 2.284,49 TL asıl alacak üzerinden icra takibi yapıldığını,ancak daha sonra kaçak kullanımın ikinci kez olduğunun farkedilerek tahakkukun düzeltilerek ödenecek bedelin artırıldığını,icra takibi yapıldığını,davalı tarafların itirazı üzerine takibin durduğunu belirterek itirazın iptali ile % 40 icra inkar tazminatının davalı taraflardan tahsilini talep etmiştir.
 
@@ -144,6 +166,8 @@ SONUÇ:Birinci bentte açıklanan nedenlerle, davacının tüm,davalıların di�
 
 ## Yargıtay 19. HD 2011/14664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812044100)
+
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davalının abone olup, tüketilen elektrik bedellerinden sorumlu olduğu gerekçesiyle davanın kabulüne, itirazın iptaline, takibin devamına, davalının kötüniyetli olarak borcu inkar ettiğine dair kanaat oluşmadığı gerekçesiyle de davacının icra inkar tazminatı talebinin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -153,6 +177,8 @@ Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davalının abone ol
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2011/11818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555628500)
 
 Davacı, davalı belediyeye ait sosyal tesisler ve cami inşaatının elektrik onarım işlerini yaptığını, 8.476,95 TL alacağı bulunduğunu, ödenmemesi üzerine icra takibine giriştiğini, davalı belediyenin takip konusu miktarın 3.000,00 TL’sini kabul ettiğini, fazla kısmına itiraz yönelttiğini, itirazın iptalini, %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -170,6 +196,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/10597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811270400)
+
 Dava, banka kredi sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine yönelik itirazın iptali istemine ilişkindir.
 
 …
@@ -179,6 +207,8 @@ Uyuşmazlık icra takibine itirazın iptali isteminden ibaret olup, davanın ve 
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davacı vekilinin tüm temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalılardan ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/9038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030704300)
 
 Davacı vekili, müvekkili ile davalı arasında ticari ilişkinin olduğunu fakat müvekkilinin alacağını alamadığını, davalının borcunu ödememesi üzerine aleyhine icra takibi yapıldığını, icra takibinden sonra davalının borcunu kısmen ödediğini, bakiye 4.060 USD borcun kaldığını ileri sürerek, müvekkilinin bu miktarda alacaklı olduğunun tespitine, itirazın iptaline, takibin devamına, icra takibine konu asıl alacak miktarının %40'ından az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -194,11 +224,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2011/5733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764780100)
+
 İtirazın iptali davası sonucu alacaklı yararına icra inkâr tazminatına hükmedilebilmesi için ...nın 67/2. maddesi uyarınca borçlunun takibe karşı yaptığı itirazın haksız olması ile birlikte alacağında likid (muayyen) olması gerekir. Davada alacak yapılan yargılama ve BK.nın 366. maddesi uyarınca alınan bilirkişi raporu ile saptandığına göre ortada likid bir alacak olmadığından davacının icra inkâr tazminatı isteminin reddi gerekirken bu yön gözardı edilerek icra inkâr tazminatına hükmedilmesi usul ve yasaya aykırı görülmüş, karar bu yönden bozmayı gerektirmiş ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK.nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
 
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca yerel mahkeme kararının hüküm fıkrası ikinci bendinde yer alan “itirazın iptal edilen kısmı üzerinden %40 icra inkâr tazminatı olan 5.712,21 TL’nin davalıdan tahsili ile davacıya verilmesine” cümlesinin hüküm fıkrasından çıkarılmasına, yerine “yasal koşulları oluşmadığından davacının icra inkâr tazminatı isteminin reddine” cümlesinin yazılmasına, hükmün değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2011/5322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811343300)
 
 Davalı vekili, müvekkilinin davacıdan 8.500 TL bedelli mal aldığını ve bedelini ödediğini, teslim edilmeyen mallara ilişkin talebin yerinde olmadığını savunarak davanın reddini istemiştir.
 
@@ -215,6 +249,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle taraf vekillerinin sai
 
 ## Yargıtay 11. HD 2011/4184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019198600)
+
 Davacı-karşı davalı vekili, müvekkilinin UPS logosu ile taşıma işi yaptığını, davalıyla aralarında 30.01.2006 tarihli taşıma sözleşmesi bulunduğunu, taşımadan kaynaklı alacak olan 17.883,19 TL'nin tahsili için başlattıkları icra takbine itiraz edildiğini, itirazın akabinde 328,34 TL haricen ödeme yapıldığını, kalan kısmın ödenmediğini ileri sürerek, 17.554,85 TL üzerinden itirazın iptali ile takibin devamına, %40 icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiş, karşılık davanın süresinde açılmadığını, davalıya eksik mal teslimi yapılmadığı gibi, eksik teslimat hususunun usulüne uygun olarak tespit edilmediğini savunarak karşılık davanın reddini istemiştir.
 
 …
@@ -224,6 +260,8 @@ Kabule göre de, davacı taraf icra takibi yaptığı 17.883,19 TL.'nin 328,34 T
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı-karşı davacı vekilinin sair temyiz itirazlarının REDDİNE, (2), (3) ve (4) numaralı bentlerde açıklanan nedenlerle davalı-karşı davacı vekilinin temyiz itirazlarının kabulüyle kararın davalı-karşı davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/3965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751462300)
 
 Davacı, inşaa ettiği binadan bir daireyi davalı ... 'a 24.6.2004 tarihli harici sözleşme ile satarak tapusunu devrettiğini, dairenin sözleşmede kararlaştırıldığı üzere 31.12.2004 tarihinde teslim edilmesine rağmen, davalının bakiye satış bedeli olan 10.000.00 TL.nı ödemediği gibi icra takibine de haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemiştir.
 
@@ -237,11 +275,13 @@ Davacı-karşı davalı açtığı davada icra takibine vaki itirazın iptali il
 
 …
 
-SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalı-karşı davacıların tüm, davacı-karşı davalının diğer temyiz itirazlarının reddinne, (2) numaralı bent uyarınca mahkeme kararının hüküm bölümünün A/3 numaralı bölümünün bütünüyle karardan çıkartılarak yerine aynen (hükmolunan asıl alacak tutarı olan 10.000.00 TL.nın %40'ı oranındaki icra inkar tazminatının davalı-karşı davacı ... Oktay'dan alınanarak davacı-karşı davalıya verilmesine, davacı-karşı davalının fazlaya ilişkin taleplerinin reddine) söz ve rakamlarının yazılmasına, hükmün bu değiştirilmiş ve düzeltilmiş şekliyle ONANMASINA
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalı-karşı davacıların tüm, davacı-karşı davalının diğer temyiz itirazlarının reddinne, (2) numaralı bent uyarınca mahkeme kararının hüküm bölümünün A/3 numaralı bölümünün bütünüyle karardan çıkartılarak yerine aynen (hükmolunan asıl alacak tutarı olan 10.000.00 TL.nın %40'ı oranındaki icra inkar tazminatının davalı-karşı davacı ...'dan alınanarak davacı-karşı davalıya verilmesine, davacı-karşı davalının fazlaya ilişkin taleplerinin reddine) söz ve rakamlarının yazılmasına, hükmün bu değiştirilmiş ve düzeltilmiş şekliyle ONANMASINA
 
 …
 
 ## Yargıtay 19. HD 2011/144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807432000)
 
 Davalı, davaya cevap vermemiştir.
 
@@ -254,6 +294,8 @@ Banka Kredi Sözleşmesi’nden kaynaklanan alacak likit (bilinebilir, belirlene
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/18125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781996400)
 
 Davacı, Dava dışı Kooperatif ile aralarında bulunan tarımsal sulama aboneliği nedeni ile doğan muhtelif dönemlerine ilişkin enerji borcu ödenmeyince dava dışı kooperatif ve borca kefil olan davalılar aleyhine icra takibi yaptığını, davalı borçluların kefil oldukları borca haksız olarak itiraz ettiklerini, itirazın haksız olduğunu zira, davalılar ile aralarında 24.04.2003 tarihinde kooperatifin borçlarının taksitle ödenmesine ilişkin protokol yapıldığını, bu protokol ile davalılar protokol tarihinden evvelki dönem borçlarını ödemeye şahsen kefil olduklarını, bir kısım ödeme yaptıktan sonra ödemeyi taahhüt ettikleri 2002/11 döneme ait borcu ödemediklerini belirterek, itirazın iptali ile ödemeler düştükten sonra takibin 84.040,57- YTL üzerinden devamına ve %40'tan az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -270,6 +312,8 @@ Dava İİK.nun 67.maddesine dayalı itirazın iptaline ilişkin olup, mahkemece 
 SONUÇ: Yukarıda (1) nolu bentte yazılı nedenle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2010/10414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062420400)
 
 Davacı vekili, davalının müvekkiline ait taşınmazda 01.09.2006 başlangıç tarihli ve dört ay süreli kira sözleşmesi ile kiracı olduğunu, icra takibine rağmen kira bedellerini ödemediğini ileri sürerek kira alacağının tahsiline, itirazın kaldırılmasına, kiralananın tahliyesine ve icra inkar tazminatının davalıya yükletilmesine karar verilmesini istemiş, 01.07.008 tarihli dilekçesi ile itirazın iptalini istediklerini beyan etmiştir. Davalı vekili, takibe dayanak kira sözleşmesi altındaki imzayı kabul etmediklerini, taraflar arasında konusu ve tarafları aynı olan davalar bulunduğunu, faize itiraz ettiklerini, mahkemenin görevli olmadığını belirterek davanın reddini savunmuştur. Mahkemece, itirazın iptaline, 32.000,00 TL asıl alacağın tahsiline ve asıl alacak tutarı üzerinden %40 oranında icra inkar tazminatına karar verilmiştir.
 

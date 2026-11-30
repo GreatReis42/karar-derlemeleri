@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203680100)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket vekili tarafından müvekkiline ait adreste müvekkili ile alakası bulunmadığı halde İstanbul 22. İcra Müdürlüğünün ... Esas sayılı dosyasından yazılan talimat ile Beykoz İcra Müdürlüğünün ...
 
 …
@@ -39,6 +41,8 @@ Davalı ... ... A.Ş. vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyar
 
 ## Kayseri BAM 6. HD 2025/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180678600)
+
 Davacı vekili dava dilekçesinde özetle; davalının oto galericilik işi yaptığını, müvekkilinin, 2013 yılında davalıdan ... model ... marka bir traktör satın aldığını, ödeme için aralarında 22.10.2013 düzenlenme 30.04.2016 vade tarihli 24.000,00 TL miktarlı bono düzenlendiğini, davalının, aradan kısa bir süre geçtikten sonra söz konusu traktörü müvekkilinin evinin önüne kadar gelerek müvekkilinden geri aldığını, müvekkilin de buna karşılık aralarında düzenlenmiş olan bonoyu isteyince davalı bonoyu vermeye yanaşmadığını, daha sonra müvekkilinin, davalıya ulaşamadığını, davalının, söz konusu bu bono ile aralarındaki anlaşmadan 5 sene sonra Kayseri 1. İcra Müdürlüğü ...
 
 …
@@ -52,12 +56,16 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 37. HD 2025/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154757000)
+
 K A R A R Büyükçekmece 4. Asliye Hukuk Mahkemesince, "...Dava dilekçesinin incelenmesinde; davanın Asliye Ticaret Mahkemesine hitaben açıldığı anlaşılmıştır. Büyükçekmece Adliyesi'nde Asliye Ticaret mahkemesi bulunmadığı gibi Asliye Ticaret mahkemesi sıfatıyla da mahkememizin davalara bakma sıfatı da kaldırılmış olduğu, Asliye Ticaret mahkemesi olarak Bakırköy Asliye Ticaret Mahkemeleri görevli ve yetkili olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 7. Asliye Ticaret Mahkemesi ise, "...her ne kadar Büyükçekmece 4.
 Asliye Hukuk Mahkemesi tarafından dava, davanın Ticaret Mahkemesi sıfatıyla açılmış olması sebebine dayanarak görevsizlik kararı vermiş ise de , dava dilekçesi anlatımı ile sabit olduğu üzere taraflar arasında ticari ilişkinin bulunmadığı, davacının yaptığı ödemenin sebepsiz zenginleşme hükümlerine göre davalıdan tahsiline yönelik eldeki davanın haksız fiile dayalı yapılan ödemenin genel hükümler çerçevesinde iadesi talep edilmekle uyuşmazlığın, yukarıdaki açıklamalar doğrultusunda ticari dava olarak nitelendirilemeyeceği..." gerekçesiyle görevsizlik yönünde karar vermiştir. ... tarafından açılan işbu dava, trafik kazasından kaynaklanan kalıcı maluliyet nedeniyle davalıya ödenen tazminatın, kalıcı maluliyetin olmadığı hususunun sonradan anlaşılması sebebiyle, bu kere istirdatı istemine ilişkindir. 5684 sayılı Sigortacılık Kanununun 14. maddesinde, sigortalının tespit edilememesi durumunda kişilere gelen bedensel zararların, ... tarafından zorunlu sorumluluk sigortaları için saptanan geçerli teminat miktarları üzerinden karşılanacağı düzenlenmiştir.
 2918 sayılı 93. maddesinde, zorunlu mali sorumluluk sigortası genel şartları, teminat tutarları ile tarife ve talimatları Hazine Müsteşarlığının bağlı bulunduğu Bakanlıkça tespit edilip, Resmi Gazetede yayımlanacağı ve Tarife Uygulama Esasları Hakkındaki Yönetmeliğin 3. maddesinde de, sigorta teminatlarının trafik sigortası kapsamında sağlanan maddi teminat ile tedavi gideri, sakatlanma ve ölüm teminatlarını kapsayacağı bildirilmiştir. Bunlara göre ...nın sorumluluğu, üstlendiği zorunlu mali mesuliyet sigortası kapsamında olduğu, bunun da, Sigortacılık Yasası ve TTK.'nun 1483/I. maddesinden kaynaklandığı ve aynı Yasanın 4. maddesine göre TTK'dan kaynaklanan uyuşmazlıkların ticari dava sayılacağı nazara alındığında davanın, Asliye Ticaret Mahkemesinde görülmesi gerekmektedir. (Yargıtay (Kapatılan) 17. Hukuk Dairesinin 03.04.2019 tarihli 2016/10560 Esas, 2019/4062 Karar sayılı kararı)(Yargıtay 4.
 Hukuk Dairesi 2021/17896 esas- 2021/4942 karar sayılı uyuşmazlığın giderilmesine dair kararı ise, ... tarafından üçüncü kişilere(zarar verene/işletene) açılan rücu davalarına ilişkin olup, ...nın sorumluluğuna dayalı açılan davalara -zarar görenin, ...na karşı açtığı veyahut güvence hesabının, zarar görene karşı açmış olduğu istirdat/menfi tespit davaları- ilişkin değildir.)
 
 ## İstanbul BAM 44. HD 2025/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185764600)
 
 Davalı ... vekili cevap dilekçesinde; davacı tarafından keşide edilen ve davalının elinde bulunan senetlerin İstanbul 27. İcra Müdürlüğü'nün ...
 
@@ -79,6 +87,8 @@ Davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353
 
 ## İstanbul BAM 44. HD 2025/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185995900)
+
 Davacılar vekili dava dilekçesinde özetle; İstanbul 9. İcra Müdürlüğü ... Esas sayılı dosyasından yazılan talimatla Bakırköy 2.
 
 …
@@ -99,6 +109,8 @@ Davacılar vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 9. Asliye Ticare
 
 ## Ankara BAM 26. HD 2025/1607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186820500)
+
 Davacı vekili dava dilekçesinde; 22.06.2017 tarihinde davacının sigortalısı dava dışı sürücü ... sevk ve idaresindeki araç ile davalı ... sevk ve idaresindeki motosiklet ile çarpışması neticesinde dava konusu yaralamalı trafik kazası meydana geldiğini, davalıya, sigortalı araç sürücüsünün %75 kusuruna istinaden 34.868,00 TL tazminat ödendiğini, ancak Afyonkarahisar 6.
 
 …
@@ -115,11 +127,15 @@ Dava, trafik kazası neticesinde, zarar görene yapılan ödemenin sorumlu oluna
 
 ## İstanbul BAM 3. HD 2025/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141409300)
+
 Bu yükümlülük özellikle zenginleşmenin geçerli olmayan ya da gerçekleşmemiş veya sona ermiş bir nedene dayanması durumunda doğmuş olur.
 Buna göre borcun kaynağı olarak öngörülen sebepsiz zenginleşmeden söz edilebilmesi için; bir taraf zenginleşirken diğerinin fakirleşmesi, zenginleşme ve fakirleşme arasında uygun nedensellik (iliyet) bağının bulunması ve zenginleşmenin hukuken geçerli haklı bir sebebe dayalı olmaması gerekmektedir.Somut olayda, davacının işyerinde yapılan hacize dayanak teşkil eden icra takibinin dava dışı borçlu aleyhine yapıldığı, davacı ile dava dışı borçlunun aynı şirket olduğunun ya da aralarındaki bağın ispat edilemediği, bu nedenle de, davacının borcu ödemesi nedeni ile sebepsiz zenginleşenin davalı alacaklı olduğu, çünkü; davacının ödediği bedelin, davalının malvarlığına dahil olduğu anlaşılmıştır.Öyle ise mahkemece, bu ilke ve esaslar gözetilerek, dava konusu olayda davacı ile dava dışı borçlu arasında organik bağ olmadığının tespiti ile davacının ödediği bedelin istirdatına yönelik olarak yazılı şekilde karar verilmesi isabetlidir.Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davalının istinaf başvurusunun HMK 353/1-b.1 maddesi uyarınca ayrı ayrı reddine karar
 verilmesi gerekmiştir.
 
 ## İstanbul BAM 12. HD 2025/1061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160193500)
 
 Dava, satış sözleşmesi kapsamında keşide edilen senetlerden dolayı bedelsizlik iddiasına dayalı menfi tespit istemine ilişkindir.
 
@@ -137,6 +153,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2025/1033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158538500)
+
 Diğer bir deyişle, bir davada maddi olayı anlatmak taraflara, hukuki nitelendirmeyi yapmak hakime aittir. (HUMK'nun 76.md, HMK'nun 33.md). Her ne kadar davacı tarafça eldeki davanın istirdat davası niteliğinde olmadığı, sebepsiz zenginleşme hükümleri gereğince açıldığı ileri sürülmüş ise de; dava borçlu olunmadığı halde ödendiği ileri sürülen paranın tahsili için açıldığından, açılan dava niteliği itibariyle istirdat davasıdır. İcra ve İflas Kanunu'nun 72/7. Maddesine göre, borçlu olmadığı halde ödeme yapan kişi ödediği tarihten itibaren bir sene içinde genel hükümler çerçevesinde dava açarak paranın geriye alınmasını isteyebilir. Yerleşik Yargıtay uygulaması gereğince, istirdat davasının koşullarının oluştuğu durumlarda davaların sebepsiz zenginleşme davası olarak nitelendirilmesi doğru görülmemekte ve davaya istirdat davası olarak bakılması gerektiği kabul edilmektedir. (Yargıtay 19. Hukuk Dairesi 2016/17619 Esas, 2017/3930 Karar; 2015/1355 Esas, 2015/11705 Karar;
 2016/3867 Esas, 2016/15577 Karar) İİK'nın 72/7. maddesi uyarınca; ''Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını isteyebilir,'' düzenlemesi mevcut olup, eldeki dava yerleşik Yargıtay uygulaması gereğince istirdat davası niteliğinde olduğundan, bir yıllık hak düşürücü süreye tabidir. Somut olayda, İstanbul 19 İcra Hukuk Mahkemesinin 2012/1048 Esas sayılı dosyasının 29/11/2012 tarih ve 2012/1048 E. sayılı tensip kararı uyarınca verilen ihtiyati tedbir kararına istinaden 32.150,00 TL.nin icra müdürlüğüne yatırıldığı, Mustafa Kemalpaşa İcra Müdürlüğünün ... Esas sayılı dosyasından İstanbul ... İcra Müdürlüğünün ... Esas sayılı doyasına gönderilen 07/05/2013 tarihli müzekkere ile;
 
@@ -146,6 +164,8 @@ Borçlu ...'e ödeme emri çıkartılarak takibin kesinleştiğini, borçlunun m
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157345200)
 
 İcra Hukuk Mahkemesi'nin 2017/250 Esas sayılı dosyada takibin iptali için açtığı davanın reddine karar verilmesinden sonra dosya istinaf incelemesindeyken 14.09.2018 tarihinde davacı tarafından 583.667,20 TL ödeme yapılması üzerine 18.09.2018 tarihinde icra dosyası infaz olarak kapatılmıştır.Asıl davada davacı, iradesi sakatlanarak borç altına sokulduğunu, davalı tarafından alacaklı sıfatı ile takibe konan bonoların teminat senedi niteliğinde olup, kambiyo vasfı bulunmadığını, bu nedenlerle borçlu olmadığı bir parayı icra dosyasına ödemek mecburiyetinde kaldığını ileri sürerek ödemiş olduğu paranın iadesini talep etmiştir.
 Buna göre asıl dava, İcra ve İflas Kanunu'nun (İİK) 72/7. maddesine dayalı istirdat istemine ilişkin olup, maddeye göre takibe itiraz etmemiş veya itirazın kaldırılmış olması yüzünden borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde umumi hükümler dairesinde mahkemeye başvurarak paranın geri alınmasını isteyebilir.Birleşen davada davacı, iradesi sakatlanarak, kandırılmak suretiyle borç altına sokulduğunu, davalının 2.000.000 TL tutarındaki borçtan kalan miktarın ödenmesini istemesi üzerine taşınmazlarını satın alan kişilerin tasarrufun iptali davasına muhatap edileceği ve bu nedenle şahsi olarak da itibarsızlaşacağı korkusu ile "20.10.2015 tarihli sözleşmeden kaynaklanan kefalet borcu ödemesi" açıklamasıyla 21.09.2018 tarihinde davalıya ait banka hesabına 576.100,00 TL ödeme yaptığını belirterek, bu ödemenin haksız ve sebepsiz yere olduğu iddiasıyla iadesini talep etmiştir. Buna göre birleşen dava, Türk Borçlar Kanunu'nun (TBK) 77.maddesinde yer alan sebepsiz zenginleşmeye dayalı ödenen bedelin iadesi istemine ilişkindir.

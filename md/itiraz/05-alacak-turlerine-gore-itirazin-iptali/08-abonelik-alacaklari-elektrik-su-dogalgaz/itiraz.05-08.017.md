@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2023/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879779000)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul 24. Asliye Hukuk Mahkemesince, "... davanın ticarethane/dükkan için elektrik kullanım sebebiyle başlatılan takibe yönelik itirazın iptali talebinden ibaret olduğu anlaşılmıştır. 6102 Sayılı Türk Ticaret Kanunu'nun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngören 6335 sayılı Yasa gereğince açıkça bu tür işlerde Ticaret Mahkemesi yetkili kılındığı ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 8.
 Asliye Ticaret Mahkemesince ise, "... davanın, abonelik sözleşmesi nedeniyle düzenlenen fatura alacağının tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali ile takibin devamı ve icra inkar tazminatı istemlerine ilişkin olduğu, İstanbul Ticaret sicil müdürlüğünden celp olunan kayıtlar incelendiğinde, davalının gerçek kişi ticari işletme kaydının bulunmadığı, davalının İstanbul Şoförler Esnaf Odası'na 17.03.1986-09.03.1989 ila 09.03.1989-06.12.2007 tarihleri arasında kayıtlı bulunduğu, Vergi dairesinden gelen cevabi yazıda da davalının 30.06.1979-30.06.1985 ile 23.01.1987-25.10.1994 tarihleri arasında mükellef olduğu olduğu, davalının faaliyetinin esnaf sınırları içinde kaldığı ve tacir sayılamayacağının anlaşıldığı ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir Dosya kapsamına ve ticaret mahkemesince yapılan araştırmalara göre davalının tacir sıfatının bulunmadığı, elektrik aboneliğinin iş yeri olmasının davalıyı tacir olarak nitelendirmek için yeterli olamayacağı, uyuşmazlığın elektrik tüketim bedelinden kaynaklandığı, davalının tüketici ve tacir sıfatının bulunmaması nedeniyle davanın Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## İzmir BAM 6. HD 2023/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892788000)
 
 Dava, icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -35,6 +39,8 @@ Dava, icra takibine vaki itirazın iptali istemine ilişkindir.
 Somut olayda; Dava, davalının kaçak elektrik kullandığının tesbiti üzerine belirlenen kaçak kullanım bedelinin tahsili için yapılan icra takibine vaki itirazın iptali istemidir. Davanın açıldığı Aydın 2. Asliye Hukuk Mahkemesi ile Aydın Asliye Ticaret Mahkemesi arasında olumsuz görev uyuşmazlığı doğmuştur. Davalı, davacı şirketten işyeri için abonelik sözleşmesi ile elektrik enerjisi satın almıştır. Bilahare yapılan kontrolde davalının kaçak elektrik kullandığının tesbiti üzerine kaçak kullanımdan dolayı kaçak bedelinin tahsili cihetine gidilmiştir. Dosyada yer alan kayıtlarda kaçak elektrik tutanağının oluşturulma tarihi 2020 yılıdır. Davalı yan ise işyerindeki işini 2019 tarihinde sonlandırmıştır. Vergi dairesi kaydı ile bu durum sabittir. Dosyadaki bilgi ve belgelere göre davalının tacir olduğu yönünde kanıt yoktur. TTK 4. maddesinde sayılan mutlak- nispi ticari davalardan değildir. Mevcut dosya kapsamına göre eldeki davanın çözüm yeri genel mahkeme olup, Aydın 2. Asliye Hukuk Mahkemesince görülmelidir.
 
 ## Adana BAM 5. HD 2023/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882312900)
 
 İlk derece mahkemesince; Davacı tarafından davalı aleyhine açılan davanın kısmen kabulüne, sabit olan 21.156,98 TL asıl alacak, 175,94 TL %18 KDV, 977,44 TL gecikme zammı üzerinden toplam 22.310,36 TL alacak bedeline ve bu bedele isabet eden takip giderleriyle davalıdan alınıp davacıya verilmek üzere borçlu davalının Adana 8.
 
@@ -48,6 +54,8 @@ gerektiği yine uygulanacak faiz oranının ise davalının tacir olması durumu
 kurulmuştur.
 
 ## İstanbul BAM 45. HD 2023/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885424400)
 
 Dava, sigortalanan iş yerinde meydana gelen yangın nedeniyle sigortalıya ödenen hasar bedelinin, 6102 Sayılı TTK'nın 1472 maddesi uyarınca rücuen tazmini amacıyla başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
@@ -65,6 +73,8 @@ Mahkemece ekspertiz raporu ile ihbar olunan ...'ın sigortalısının zararında
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf başvurusunun KISMEN KABULÜ İLE, HMK' nın 353/1-b-2 bendi uyarınca İstanbul Anadolu 9. Asliye Ticaret Mahkemesinin 2020/490 E. 2022/67 K. Sayılı ve 08/02/2022 karar tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## Adana BAM 5. HD 2023/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881781000)
 
 İlk derece mahkemesince; 6100 sayılı HMK.nun 114/1-c maddesi delaletiyle 6100 sayılı HMK.nın 115/2 maddesi gereğince davanın mahkememizin görevsizliği nedeniyle dava şartı yokluğundan usulden reddine, 6100 sayılı HMK.nın 20/1 maddesi gereğince taraflardan birinin süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkememize başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi halinde dosyanın görevli ve yetkili ADANA Nöbetçi Sulh Hukuk Mahkemesine gönderilmesine, karar verildiği görülmüştür.
 
@@ -86,6 +96,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/1-b-2 md.si gereğince ESAST
 
 ## İstanbul BAM 3. HD 2023/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864255800)
+
 Dava, ödenmeyen elektrik faturalarının tahsili talebiyle başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -98,6 +110,8 @@ Davalının istinaf talebi yönünden ise; davalı adına abonelik tesis edildi�
 
 ## İstanbul BAM 3. HD 2023/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860211800)
+
 6100 sayılı HMK’nın 355. maddesi gereğince istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava, taraflar arasındaki abonelik sözleşmesi kapsamında düzenlenen fatura alacağının tahsili talebiyle başlatılan takibe vaki itirazın iptali istemine ilişkindir. Dosya kapsamından, davacı tarafından davalı aleyhine MTS sistemi üzerinden Aydın İcra Müdürlüğü'nün ... Esas sayılı dosyası ile takip başlatıldığı davalı tarafça takibe itirazda hem yetki hem de borca itiraz edildiği anlaşılmaktadır. İlamsız bir takipte yetkili icra dairesi de İİK 50. maddesinin yollaması ile HMK genel hükümlerine göre belirlenecektir. HMK'nın 6. maddesine göre genel yetkili icra dairesi, davalı gerçek veya tüzel kişinin takibin yapıldığı tarihteki yerleşim yeri icra dairesidir. Aynı Kanunun 10.maddesine göre ise sözleşmeden doğan takiplerde, sözleşmenin ifa edileceği yer icra dairesi de yetkilidir. Bu da özel yetkiye ilişkin bir düzenlemedir.
 Takip davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir.Takibin konusu para borcu olduğunda ise, davanın açıldığı tarihte yürürlükte bulunan 6098 sayılı TBK 89. maddesine göre, aksi kararlaştırılmadıkça para borçları alacaklının ödeme zamanındaki yerleşim yerinde ifa edilecektir. Davanın dayanağı icra takibine konu para alacağı olup, talep edilen borç TBK 89. Mad- desi uyarınca götürülecek borçlardandır.İtirazın iptali davası da alacağa dayalı bir dava olduğundan TBK 89 .maddenin uygulanması imkanı da söz konusudur. Somut olayda, davalının adresi "Şişli/ İstanbul" olup HMK 6. Madde gereğince İstanbul (Çağlayan) İcra Daireleri yetkili olduğu gibi, BK 89 md gereğince davacının adresi itibariyle Denizli İcra Daireleri yetkilidir. Takibin başlatıldığı Aydın İcra dairelerinin iş bu takipte yetkili olmadığı ve takibin yetkisiz icra dairesinden başlatıldığı tartışmasızdır. Davacının Merkezi Takip Sisteminden kaynaklanan istinaf nedenlerine gelince; 7155 sayılı Abonelik Sözleşmesinden Kaynaklanan Para Alacaklarına İlişkin Takibin Başlatılması Usulü Hakkında Kanunun 1.
 
@@ -106,12 +120,16 @@ Takip talebinde belirtilen icra dairesinde haciz işlemlerinin başlatılabilmes
 
 ## İstanbul BAM 3. HD 2023/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866158800)
+
 Dava ödenmediği ileri sürülen kaçak elektrik fatura bedelinin tahsiline yönelik yapılan takibe itirazın iptali ve icra inkar tazminatı ile ihtiyati haciz kararı verilmesi talebine ilişkindir. İİK.nun 257. maddesinde "İhtiyati haciz" şartları düzenlenmiştir. Bu hükme göre, müeccel bir alacak için kural olarak ihtiyati haciz istenemez. İstenebilmesi için, alacaklının alacağını vadesinde alabilmesinin ciddi bir şekilde tehlikeye düştüğüne veya düşmekte olduğuna delalet edecek hallerin varlığı şarttır. Bu haller İİK 257/2 maddesinde sayılmış olup, vadesi gelmemiş borçtan dolayı, borçlunun muayyen ikametgahı yoksa; borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar yada bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa, bu nedenlerden birinin bulunması halinde ihtiyati haciz istenebilir. İİK 258. maddesine göre, alacaklı alacağı ve icabında haciz sebepleri hakkında kanaat getirecek delil göstermeye mecburdur. Alacağın varlığını muayyen bir ihtimal dahilinde gösteren vakıaların ispat edilmesi yeterlidir. Yargıtay 23.Hukuk Dairesi Başkanlığının 2016/5783 E.
 2016/4664 K.sayılı kararında "Talep ihtiyati haciz istemine ilişkindir. İİK'nun 257 vd. maddeleri gereğince para borcu alacaklısı rehinle temin edilmemiş bir alacağı için borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz malları ile alacaklarını haczettirebilir. İhtiyati haciz kararı verilebilmesi için tam ispat gerekmemekte olup, mahkemenin alacağın ve ihtiyati haciz sebeplerinin varlığına kanaat getirmesi yeterlidir (İİK'nun 258/1- gerçeğe benzerlik karinesi). Somut olayda, talep eden alacağının dayanağı olarak tek taraflı olarak düzenlediği sözleşmeye dayalı faturayı göstermiştir. Bu durumda, mahkemeye alacağın varlığına kanaat getirilecek yeterli delil sunulmadığından, ihtiyati haciz kararının koşulları mevcut değildir. Mahkemece, itirazın kabulü yerine yazılı şekilde reddi yerinde olmamış, bozmayı gerektirmiştir" denilmiştir. Dava itirazın iptaline ilişkin olup, ihtiyati hacze konu alacak fatura alacağına dayanmaktadır.
 
 Davada dava konusu alacağın tek taraflı düzenlenen tutanağa dayalı olması sebebiyle, davalının bu tutanağın aksini ispat imkanı olup,kaçak elektrik kullanımının tesbitinin haksız fiil olması sebebiyle de yargılama gerektirdiği, bu aşamada yaklaşık ispat koşulunun varlığına kanaat oluşturacak bir durumun bulunmadığı anlaşıldığından, davada İİK 257. madde gereği ihtiyati haciz şartlarının oluşmadığı kanaatine varılmıştır. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, birleşen dosya davacısının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## Adana BAM 15. HD 2023/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970354100)
 
 Davalı şirket, davanın reddini talep etmiştir.
 
@@ -125,6 +143,8 @@ Somut uyuşmazlıkta davacı, davalı şirkete ait reklam panolarında perakende
 
 ## Ankara BAM 24. HD 2023/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859043600)
+
 Mahkemece, asıl davanın ve birleşen davanın kısmen kabulüne karar verilmiş, verilen hüküm asıl ve birleşen davacı vekilleri tarafından istinaf edilmiştir.
 
 …
@@ -135,6 +155,8 @@ su bedeli tahakkuka bağlanmış ve süresi içinde ödenmesi istenmiş, ödeme 
 
 ## İstanbul BAM 3. HD 2023/219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854623900)
+
 Davada tarafların şirket olmaları nedeniyle görevli mahkemenin Asliye Ticaret mahkemesi olduğu açıktır.Bu nedenle davalının mahkemenini görevine ilişkin istinaf talebi yerinde görülmemiştir. Ayrıca taraflar arasında iki adet abonelik sözleşmesinin bulunduğu, davalının herbir abonelik sözleşmesine konu alanda ödemediği faturalar nedeniyle davacının davalı hakkında İstanbul ... İcra Müdürlüğünün ... E. İstanbul ... İcra Müdürlüğünün ... E ve İstanbul ... İcra Müdürlüğünün ... E Sayılı icra dosyaları ile takip yaptığı ileri sürülerek,davalının maruz kaldığı icra takiplerinden dolayı herbir abonelik yönünden davalı için cezai şart faturası düzenlenerek, bu kez her iki cezai şart faturasının tahsiline yönelik İstanbul ... İcra Müdürlüğü'nün ... E. sayılı dosyası ile icra takibi yapıldığı,bu takibe itirazın iptalinin ve icra inkar tazminatının bu davada talep edildiği görülmüştür. İstinaf incelemesi sırasında davacının davalı hakkında yaptığını bildirdiği ödenmeyen fatura alacaklarına yönelik İstanbul ... İcra Müdürlüğünün ... İstanbul ... İcra Müdürlüğünün ... ve İstanbul ...
 İcra Müdürlüğünün ... sayılı icra dosyalarına ait kayıtlar uyap üzerinden celbedilmiş,davacının davalı hakkında bu üç takip dosyasında ödenmeyen dönem faturalarının tahsili için icra takibi yaptığı anlaşılmıştır. Davacı taraf davalının her iki aboneliğine ilişkin fatura dökümleri ile cezai şarta ilişkin en yüksek fatura bedellerinin listesini ve cezai şart fatura bilgisini liste halinde dosyaya sunmuştur.
 
@@ -142,6 +164,8 @@ Taraflar arasındaki özleşmenin 4.5 maddesinde” Abonenin sözleşmenin herha
 E Sayılı icra dosyalarında ödenmeyen fatura borçları ile takibe maruz kaldığı anlaşılmakla, davalının sözleşme hükmünü ödenmeyen faturalar açısından ihlal etmesi sebebiyle davacı tarafın cezai şart alacağı doğmaktadır.
 
 ## İzmir BAM 14. HD 2023/145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858416700)
 
 Davalı avukatı tarafından verilen yanıt dilekçesinde özetle; müvekkiline daha önceden herhangi bir eksik ve ayıp iş ihbarında bulunulmadığını, müvekkilinin sözleşme konusu işleri fenne ve sözleşmeye uygun şekilde yerine getirdiğini, iddiaların yersiz olduğunu bildirerek davanın reddine %20 kötü niyet tazminatının tahsiline karar verilmesi gerektiğini savunmuştur.
 

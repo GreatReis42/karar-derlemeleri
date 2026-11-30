@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 19. HD 2026/336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197046400)
+
 Davacı dava dilekçesinde özetle; Davacının sahibi olduğu ... plaka sayılı otobüsün yakıt bedeline istinaden başlatılan icra takibi nedeniyle borçlu olmadığının tespitini talep etmiştir.
 
 Davalı vekili dilekçesinde özetle; 04.09.2025 tarihli ara kararıyla verilen ihtiyati tedbir kararının kaldırılmasını, davacının menfi tespit davasının reddini, davanın açılmasında kötüniyetli olan davacının İ.İ.K. md 72/4 uyarınca alacağın %20'den az olmamak üzere kötüniyet tazminatına hükmolunmasına, yargılama giderleri ve vekâlet ücretinin karşı taraf üzerine bırakılmasına, karar verilmesini talep etmiştir.
@@ -36,6 +38,8 @@ Maddesinde ise, "İhtiyati tedbir, dava açılmadan önce, esas hakkında görev
 Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk bakımından incelemeye tabii tutarak yapmış olduğu istinaf incelemesinde; İstinafa konu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından HMK 353/1-b maddesi gereğince davalının istinaf kanun yolu başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196068700)
 
 Davacı vekili dava dilekçesinde; davacı ...'nın davacı şirketin ortağı ve müdürü olduğunu, davacı şirket ile davacı ... şirketi arasında ilaçlı ...... alım sözleşmesi imzalandığını, davalı ...Hastanesi ile cari hesap ilişkisi olduğunu, kesilen faturaya göre çek tevdi edilerek ödeme yapılmakta olduğunu, davalı şirketin medikal malzeme ticareti yapamayacağını beyan ederek stentleri grup şirketi olan... ..şti den alabileceğini beyan ettiğini, ... .. ...şti ile sözleşme yapıldığını, mal teslimi için 4 aylık süre belirlendiğini, ... ...şti'nin 180.044 TL lik çeki teslim ettiğini, 54.582,04 TL ve 58.270,32TL 'lik fatura düzenlenerek mal teslimi yapıldığını, davacı şirketin çeki ... şirketine teminat olarak vererek karşılığında kredi kullandığını, çekin karşılıksız çıktığını, davalı ...Hastanesinin .... fiyatı düşürülerek yeni ... teslimi yapılması karşılığında davalı ... şirketinin ödeme yapacağını beyan ederek teminat senedi istediğini, 69.500TL ve 49.500TLbedelli senetlerin verildiğini, ek olarak 96 adet daha ... teslim edildiğini, ... hesabına 69.500TL ve 49.500TL ödeme yapıldığını bu ödemenin faktoring şirketine gönderildiğini, 69.500TL'lik 2.ödeme için davalı ... ..Ştinin
 180.044Tl'lik çekin iadesini şart koştuklarını, çek aslının faktoring şirketinden alınarak ...hastanesinin muhasebecisine teslim edildiğini, mal teslimi, çek iadesine rağmen bedelsiz kalan çek ve bononun iade edilmediğini belirterek müvekkileri tarafından düzenlenen 45.500,00TL tutarında hamiline bono ile 20/02/2012 tarihli 69.500,00TL tutarlı çek nedeni ile müvekkillerin davalılara borçlu olmadığının tespitine, iş bu çek ve bononun bedelsizliğine karar verilmesini talep etmiştir.
@@ -58,6 +62,8 @@ Bu durumda davacıların; "çek, bono ve taraflar arasındaki tüm ticari ilişk
 
 ## İstanbul BAM 12. HD 2026/316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196761900)
+
 Davacılar vekili; davalının müvekkillerinin mirası reddettiklerinden haberinin olduğunu, arabuluculuk görüşmelerinin yapıldığını, davalının bu süreçte icra dosyasından feragat etmediğini, davalının icra dosyasına sunduğu yazının da icra dosyasından feragat anlamına gelmediğini, feragatin hüküm ve sonuçlarını doğurabilmesi için koşulsuz, şartsız ve her türlü şüpheden uzak olması gerektiğini, bu nedenle davanın konusuz kalmadığını, davacının bahsi geçen dilekçesini tahkikat aşamasından sonra verdiğini, kötüniyet tazminatına hükmedilmemesinin de hatalı olduğunu,davanın nisbi harca tabi olduğunu, bu nedenle vekalet ücretinin de nisbi olması gerektiğini belirterek kararın kaldırılmasını talep etmiştir.
 
 …
@@ -65,6 +71,8 @@ Davacılar vekili; davalının müvekkillerinin mirası reddettiklerinden haberi
 HMK'nın 327 maddesi gereğince "Gereksiz yere davanın uzamasına veya gider yapılmasına sebebiyet vermiş olan taraf, davada lehine karar verilmiş olsa bile, karar ve ilam harcı dışında kalan yargılama giderlerinin tamamını veya bir kısmını ödemeye mahkûm edilebilir". Dava belirli bir para alacağı için yapılan icra takibinden dolayı borçlu olmadığının tespiti davası olduğundan nispi harca tabi bir dava olup, davacılar lehine vekalet ücretinin nispi olarak takdiri gerekir. Ne var ki mirasın reddi kararı icra takibine itiraz süresi içerisinde kesinleştiği halde davacıların takibe itiraz ederek takibi durdurma imkanı varken, bu yola başvurmayarak menfi tespit davasının açılmasına kendilerinin sebebiyet verdiği anlaşılmakla, anılan yasal düzenleme gereğince davacılar lehine vekalet ücreti maktu olarak takdir edilmiştir.
 
 ## İstanbul BAM 12. HD 2026/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197663000)
 
 "Davanın davalı ... ...... Şti yönünden kabulü ile davacının adı geçen davalı şirkete keşidecisi ...olan, ... ... nolu 30/12/2019 tarihli, 14.000-TL bedelli, keşidecisi... ...AŞ olan, ... ... nolu 15/12/2019 tarihli 97.480-TL bedelli ve ... nolu 31/10/2019 tarihli 87.803-TL bedelli çekler nedeniyle borçlu olmadığının tespitine, dava konusu çeklerin davacıya iadesine,Davanın davalı ... ...AŞ yönünden pasif husumet nedeniyle ,Davalı ... ...AŞ'nin tazminat talebinin reddine " İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 13.613,02-TL karar ve ilam harcından, davacı tarafından yatırılan 3.403,26-TL nin mahsubu ile kalan 10.209,76-TL harcın davalı ... ... ... Şti'den alınarak Hazine'ye gelir kaydına,Davacı tarafça yatırılan 3.462,56-TL peşin harçlar ile Davacı tarafça yapılan 2.500-TL bilirkişi ücreti, 124,60-TL tebliğ gideri olmak üzere toplam 2.624,60-TL yargı giderinin davalı .... ... Şti'den alınarak davacıya ödenmesine,Davacı vekili için AAÜT uyarınca takdir olunan 45.000-TL vekalet ücretinin davalı ... ... ...
 Şti'den alınarak davacıya verilmesine, Davalı ... ...AŞ lehine takdir olunan 45.000-TL vekalet ücretinin davacıdan alınarak bu davalıya verilmesine, Adalet Bakanlığı bütçesinden ödenen 1.320-TL arabuluculuk ücretinin davalı ... ... ... Şti'den tahsili ile Hazineye ödenmesine"Alınması gereken 13.613,02-TL istinaf karar harcından peşin yatırılan 3.403,26-TL harcın mahsubu ile kalan 10.209,76-TL harcın davalı ... ... ... Şti'den alınarak Hazine'ye ödenmesine,Davacı ve davalı ....AŞ tarafından yatırılan peşin istinaf karar harcının (Davacı 179,90-TL, davalı .....AŞ 3.403,26-TL) karar kesinleştiğinde ve istek halinde kendilerine iadesine,Davalı ... ... ... Şti tarafından yapılan giderlerin üzerinde bırakılmasına, Davacı tarafından yapılan 77-TL istinaf yargı giderinin davalı ... ... ... Şti'den alınarak davacıya verilmesine, Gerekçeli kararın bir örneğinin taraf vekillerine tebliğine, HMK 'nun 361/1. maddesi uyarınca kararın tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabileceğine, dosya üzerinde yapılan inceleme sonucunda oy birliğiyle karar verildi. 19/02/2026 …
@@ -95,6 +103,8 @@ Davalı vekili, müvekkili şirketin tarım ürünleri ticareti ve üretimi ile 
 
 ## Adana BAM 9. HD 2026/241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195134100)
+
 Davacı vekili dava dilekçesi ile; davalı banka tarafından, müvekkili aleyhine ... İcra Müdürlüğü'nün ... Esas sayılı dosyasından icra takibi başlatıldığını, takibe konu ... tanzim ... vade tarihli 1.350.000,00.TL bedelli bonoda borçlunun dava dışı ...., müvekkilinin ise avalist olduğunu, bononun dava dışı ....
 
 …
@@ -116,6 +126,8 @@ E sayılı dosyasında takibe konulduğu, aldırılan bilirkişi raporu uyarınc
 
 ## İstanbul BAM 16. HD 2026/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193702100)
+
 DELİLLER: Çatalca ... E. sayılı dosyası incelendiğinde; davalı şirket tarafından davacı aleyhine 6.000,00 TL asıl alacak olmak üzere, harç, vekalet ücreti ve masraf alacağıyla birlikte toplam 6.814,85 TL alacak için 28/03/2012 tarihinde ilamsız icra takibi başlatıldığı, alacağın dayanağının ödeme emri metninde "... plakalı aracın 23/03/2010 tarihinden itibaren işlemiş yediemin otopark ücreti” olarak yazıldığı, davacı tarafından 02/04/2012 tarihinde borca itiraz edildiği ve takibin durdurulduğu görülmüştür....... ... E. Sayılı icra dosyası incelendiğinde; davalı şirket tarafından davacı aleyhin 5.000,00 TL asıl alacak için 09/05/2019 tarihinde ilamsız icra takibi başlatıldığı, alacağın dayanağının ödeme emri metninde "... plakalı aracın 23/03/2010 tarihinden itibaren işlemiş yediemin otopark ücreti” olarak yazıldığı, davacı vekili tarafından ..../05/2019 tarihinde yetkiye ve borca itiraz edildiği, takibin durduğu anlaşılmıştır.
 
 …
@@ -123,6 +135,8 @@ DELİLLER: Çatalca ... E. sayılı dosyası incelendiğinde; davalı şirket ta
 Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, BAKIRKÖY .... ASLİYE TİCARET MAHKEMESİ'nin .../07/2024 tarihli 2023/.. E. - 2024/.. K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200484900)
 
 Davacı dava dilekçesinde özetle; Davalı Banka tarafından Gaziantep 3. Noterliği'nin 26/11/2017 tarih ve 25154 yevmiye no'su ile ... Bankası A.Ş. tarafından gönderilen hesap kat ihtarnamesi ile kredi hesaplarının kat edildiğini, usulüne uygun eş muvafakati alınmadığını, bu nedenle kefaletin geçerli olmadığını, Davacı bankanın, aleyhine başlattığı Gaziantep 13.İcra Müdürlüğü'nün 2017/107358 Esas sayılı icra takibinin kefaletin geçerli olmaması nedeni ile iptali gerektiğini ileri sürerek borçlu olmadığının tespitine ve davalı tarafın kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -173,6 +187,8 @@ Harç, yargılama gideri ve vekalet ücreti yönünden asıl ve birleşen ... E.
 
 ## Adana BAM 17. HD 2026/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189717200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece"....
 
 …
@@ -184,6 +200,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF NEDENLERİ: Davacı ... G
 Buna göre; karar tarihi olan 06/06/2024 itibariyle kesinlik sınırı 28.250,00 TL olup davacının dava dilekçesinde dava değerini 44.445,51 TL olarak gösterdiği, davaya dayanak icra takibindeki alacağın da 44.445,51 TL olduğu, mahkemece kısmen kabul verilen miktarın 13.002,36 TL olduğu, karar tarihi olan 2024 yılı itibariyle mahkemece verilen kısmen kabul kararının davalı yönünden istinaf sınırının altında kaldığı ve kararın davalı yönünden kesin nitelikte olduğu, gerekçeli kararda sehven istinaf kanun yolunun açık olduğunun gösterilmesinin kesin olan karar hakkında taraflara istinaf yoluna başvurma hakkı sağlamayacağı anlaşılmıştır.
 
 ## İstanbul BAM 44. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194020800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili aleyhine İstanbul 35. İcra Dairesinin... Esas sayılı dosyasından kambiyo senetlerine özgü icra takibi başlatıldığını, müvekkilinin icra ödeme emrinden 09/08/2022 tarihinde TK.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142127700)
+
 Davacılar vekili; murisleri ...'in artan bel ve kalça ağrıları nedeniyle davalı ...
 
 …
@@ -40,6 +42,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 
 ## Yargıtay 3. HD 2025/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151321200)
+
 Davalı ...
 
 …
@@ -52,6 +56,8 @@ için 50.000,00 TL olmak üzere toplam 125.000,00 TL manevi tazminatın 05.12.20
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Mahkemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi uyarınca usulden BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141176900)
 
 Davacı vekili; müvekkilinin doğuştan sağ ayağının dış yan kısmında deformite bulunduğunu, tedavi için davalı doktorun çalıştığı davalı şirketin işlettiği özel hastaneye başvurduğunu, davalı doktorun bunun basit bir operasyon olduğunu, ayağındaki deformitenin düzeleceğini ve iki ay içinde hiçbir şeyinin kalmayacağını belirtmesi üzerine 29.08.2006 tarihinde ameliyat olduğunu ancak ayağındaki ağrıların geçmediğini, ayaktaki deformitenin artarak devam etmesi üzerine başka bir doktor tarafından olaydan bir yıl sonra tekrar aynı operasyonu geçirmek zorunda kaldığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi, 50.000,00 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan tahsilini istemiş, 23.05.2012 tarihli ıslah ile maddi tazminat talebini 14.644,47 TL'ye yükseltmiştir.
 
@@ -69,6 +75,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 11. HD 2024/6040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080296200)
+
 Davalı İzmit Özel Poliklinik vekili cevap dilekçesinde; görev itirazının kabulü ile, dosyanın görevli Kocaeli Asliye Ticaret Mahkemesine gönderilmesi gerektiğini, olayda doktorun eylemi ile sonuç arasında illiyet bağı bulunmadığını, kusurlarının olmadığını, küçüğün vücut ölçüleri nedeniyle çocuk cerrahisi tarafından ameliyat edilmesinin mümkün olmadığını, davacı anne baba bakımından tazminat şartlarının oluşmadığını, tazminat miktarlarının fahiş olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -80,6 +88,8 @@ B)Manevi Tazminat talebinin kısmen kabulü ile, 80.000,00 TL manevi tazminatın
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/5122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123520800)
 
 Davalılar vekili, davacının talebinin zamanaşımına uğramış olup, davanın bu sebeple reddi gerekmekte olduğunu, davacı ile davalı arasındaki ilişkinin eser sözleşmesi olarak nitelendirilemeyeceğini belirterek davanın reddini istemiştir.
 
@@ -94,6 +104,8 @@ Açıklanan nedenlerle davalı hekimin taahhüt edilen sonucu tam ve gereği gib
 ve 10.11.2022 tarihli kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125320900)
 
 Davacı vekili; müvekkilinin 19.09.2010 tarihinde davalı hastaneye başvurarak iki yıldır sürmekte olan bel ve sol bacak ağrısı nedeniyle tedavi olmak istediğini, yapılan tetkikler sonucu acil ameliyat olmasının önerildiğini ve ertesi gün ameliyata alındığını, ameliyattan sonraki gün iyi olduğu söylenerek çelik korse ile taburcu edildiğini ancak ağrılarının artarak devam etmesi üzerine tekrar hastaneye başvurduğunu ve yapılan tetkikler sonucu ilk ameliyatın başarısız olduğu anlaşıldığından 13.10.2010 tarihinde tekrar ameliyata alındığını, ameliyattan sonraki ikinci gün daha da ağırlaşarak yürümekte zorluk çekmeye başladığını, yapılan tetkikler sonucu ilk ameliyattan önce yarım santim olan omur açıklığının ikinci ameliyattan sonra iki santime çıktığının anlaşılması üzerine 15.10.2010 tarihinde üçüncü kez ameliyata alındığını, iyileşmemesine rağmen 29.10.2010 tarihinde hastaneden taburcu edildiğini, şiddetli ağrılarının devam etmesi üzerine davalıları aradığını ve kendisine 6 ay sonra düzeleceğinin ve günde iki kez ağrı kesici ve B12 vitamini içmesinin söylendiğini, bunlara rağmen iyileşmeyen müvekkilinin Irak'ta gitmiş olduğu hastanelerde yapılan tetkikler sonucu ameliyatının
 başarısız olduğunun anlaşıldığı, Maslak ...
@@ -113,11 +125,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094635500)
+
 Davacılar vekili; 1984 doğumlu murisleri ...'un davalı hastanede, davalı doktor tarafından 09.06.2004 tarihinde ameliyatla safra kesesinin alındığını, ameliyat sonrası iyileşemeyen ...'un rahatsızlığını dile getirmek üzere aynı hastane ve doktora aralıklarla üç kez gitmesine karşın gerekli tıbbi müdahalenin yapılmadığını, ...'un 27.06.2004 günü vefat ettiğini, otopsi sonucunda, “kişinin ölümünün ameliyat sonrası ortaya çıkan sistik arter (safra kesesine ait atardamar) kaynaklı iç kanamaya bağlı hipovolemik şok sonucu meydana gelmiş olduğu"nun belirtildiğini ileri sürerek, maddi manevi tazminat istemişlerdir.
 
 …
 
-Davalılar vekili; merhum ... Kaya'nın 09.06.2004 tarihinde müvekkili şirkete bağlı olan Özel ...
+Davalılar vekili; merhum ...'nın 09.06.2004 tarihinde müvekkili şirkete bağlı olan Özel ...
 
 …
 
@@ -128,6 +142,8 @@ Mahkemenin 03.04.2014 tarihli ve 2006/233 E., 2014/332 K. sayılı kararıyla; d
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102844700)
 
 Davacılar vekili; müvekkili ...'in eşi ve diğer müvekkilerinin annesi olan ...'in davalı ...'nde kalp ameliyatı sonrası yoğun bakıma alındığını, iki üç saat kadar sonra da hastanın yoğun bakım ünitesinden çıkarılarak normal odaya alındığını, normal odada başka bir hasta ve hastanın ziyaretine gelmiş sekiz-on kişi civarında hasta yakını bulunduğunu, bu durumun müvekkillerince görevli kişilere iletildiğini, ancak gerekli özenin gösterilmediğini, hasta yakınlarının uyarılmadığını, ameliyattan birkaç gün sonra hastanın durumunun ağırlaştığını, durumu derhal ameliyatı yapan davalı doktor ...'a ilettiğini, müteveffanın iki adet kaburga kemiğinin kırıldığını ve yeniden ameliyata alınması gerektiğini söylediğini, müteveffanın ilk ameliyattan 4 gün sonra tekrar ameliyat edildiğini, iki saat yoğun bakımda tutulduktan sonra yine bir başka hasta ve hastanın birden fazla yakınlarının bulunduğu normal odaya alındığını, ikinci ameliyatın ardından da müvekkillerinin yine kendi imkanlarıyla dışarıdan tıbbi cihaz temin ettiğini, davalı doktorun ameliyattan birkaç gün sonra herşeyin yolunda olduğunu, bayram bitiminde 31.07.2014 tarihinde hastanın taburcu edilebileceğini söylediğini, 30.07.2014
 tarihinde müteveffanın durumunun ağırlaştığını, müvekkillerinin hastanın yoğun bakıma alınmasını istediğini ancak diğer davalı doktorun yaptığı muayene sonrası bayram nedeniyle yoğun bakımın kapalı olduğunu söylediğini, davalı doktorların defalarca aranmasına rağmen müdahale için gelmediklerini, bir buçuk saatlik çırpınma sonrasında hastanın müvekkillerinin gözü önünde vefat ettiğini, her iki doktorun ve hastanenin de vekalet görevlerini gereği gibi ifa etmediklerini, hastaya en zorunlu müdahalelerin dahi zamanında ve gereği gibi yapılmadığını ileri sürerek, müvekkillerinin uğradığı manevi zararın tazmini için her bir müvekkili adına 40.000,00 TL toplam 360.000,00 TL manevi tazminatın dava tarihinden işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -151,6 +167,8 @@ Somut uyuşmazlıkta dosya kapsamında yer alan tüm raporlarda; Adli Tıp Kurum
 
 ## Yargıtay 3. HD 2024/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104763600)
+
 Davalı ... vekili; davalının davacılardan ...'e uyguladığı tedavinin tıbbi ve deontolojik kaidelere uygun olduğunu, kusurlu ve hukuka aykırı bir fiilinin mevcut olmadığını, yapılan muayene, gözlem, teşhis, müdehale ve tedavi işlemlerin tıp biliminin gereklerine uygun olduğunu davaya konu edilen doğum süreci ile ilgili davalının kusurundan bahsedilemediğini, davaya konu edilen doğum süreci ile ortaya çıktığı iddia edilen zarar arasında tıbben nedensellik bağı mevcut olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -166,6 +184,8 @@ Hal böyle olunca, Mahkemece tam teşeküllü üniversite hastanelerinde görev 
 İlk Derece Mahkemesi kararının yukarıda yazılı gerekçeyle BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085234000)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile meme küçültme operasyonu, karın germe ve yağ aldırma operasyonu yapılması için görüştüğünü ve 04.12.2015 tarihinde meme küçültme ve karın germe operasyonunun gerçekleştiğini, ameliyat tarihinden 15 gün sonra da yağ aldırma ameliyatının gerçekleştirilmesinin kararlaştırıldığını, davalı tarafından meme küçültme operasyonu için davacıya boy ve elverişlilik konusunda garanti verilmesine rağmen ameliyat sonrası enfeksiyon durumu olduğunu ve giderek arttığını 8 ay boyunca davalı doktor tarafından oyalandığını, davacının memesinde doku kaybı meydana geldiğini, bu süreçte ruhsal çöküntü yaşadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi, 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir …
 
@@ -184,6 +204,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2024/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086822400)
+
 1\.
 
 …
@@ -196,6 +218,8 @@ Yukarıda 3. bentte yazılı gerekçelerle Bölge Adliye Mahkemesi kararının h
 
 ## Yargıtay 3. HD 2024/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011180500)
+
 Davacı vekili, davalı doktor ...'in 11.08.2009 tarihinde tüm karşı gelmelerine rağmen iki gözüne birden katarakt ameliyatı yaptığını ve ameliyat sırasında steril olmayan cihazların kullanılması sonucu gözlerinde oluşan komplikasyon sebebiyle her iki gözünü kaybettiğini, davalı doktor ...'in kendisinin hatalı olduğunu kabul ettiğini ve bir kısım hastane masraflarını karşıladığını ancak daha fazlasını karşılayamayacağını, kendisinin sigortalı olduğunu, sigortasına başvurmaları halinde tazminat ve masrafların sigorta tarafından karşılanacağını söylediğini ve bunun üzerine davalı ... şirketine müracaat ettiklerini, ancak sigorta şirketince önce doktor aleyhine dava açılması gerektiği, mahkemece tazminata hükmedilmesi halinde sigortanın bu tazminatı poliçe kapsamında ödeyeceğinin bildirildiğini ileri sürerek, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla, şimdilik 10.000,00 TL maddi tazminatın ameliyat tarihinden ödeme tarihine kadar işleyecek en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 200.000,00 TL manevi tazminatın olay tarihinden itibaren en yüksek faiziyle birlikte davalılardan sigorta şirketi bakımından poliçe limiti ile sınırlı
 olmak üzere müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiş, 06.04.2018 tarihli ıslah dilekçesi ile de toplam 337,086,64 TL maddi tazminat ile 200.000,00 TL manevi tazminatın dava tarihi olan 23.07.2010 tarihinden tahsil tarihine kadar işleyecek en yüksek banka reeskont faizi ile birlikte davalılardan (davalı ... şirketinin poliçe miktarı kadar sorumlu tutularak) tahsilini istemiştir.
 
@@ -204,6 +228,8 @@ olmak üzere müştereken ve müteselsilen tahsiline karar verilmesini talep ve 
 Bozmaya uyan Mahkemece verilen 06.11.2019 tarihli ve 2016/305E., 2019/365K. sayılı kararıyla; davanın iş göremezlik maddi tazminat talebi yönünden kabulü ile, 10.000,00 TL iş göremezlik maddi tazminat talebinin davalı ... ve Gelişim Hastanesi yönünden olay tarihi olan 11.08.2009 tarihinden itibaren, diğer davalı Ergo Sigorta şirketi yönünden ise dava tarihi olan 23.07.2010 tarihinden itibaren işleyecek yasal faiz oranları ile birlikte davalı ... açısından poliçe limiti ile sorumlu olmak üzere davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, manevi tazminat davası yönünden ise davanın kısmen kabul kısmen reddi ile, 100.000,00 TL manevi tazminatın davalı ... ve Gelişim Hastanesi yönünden olay tarihi olan 11.08.2009 tarihinden itibaren, diğer davalı Ergo Sigorta şirketi yönünden ise dava tarihi olan 23.07.2010 tarihinden itibaren işleyecek yasal faiz oranları ile birlikte, davalı ... açısından poliçe limiti ile sorumlu olmak üzere davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davacı vekilinin fazlaya ilişkin manevi tazminat talebinin reddine karar verilmiş; karara karşı taraf vekilleri temyiz isteminde bulunmuştur.
 
 ## Yargıtay 4. HD 2023/7797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013696000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -226,11 +252,13 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/4310 K.
 
-Davacı vekili dava dilekçesinde; müvekkilinin burnunda bulunan şekil bozukluğunun giderilmesi talebi ile başvurduğu davalı hekim Selahattin Tolunay tarafından 10/03/2007 tarihinde Batı Bahat Hastanesinde estetik operasyon gerçekleştirildiğini, operasyon sonrası davalı hekimin burnun 6 ay içerisinde oturacağını söylediğini ancak burnundaki sorunların 1 yıl geçmesine rağmen giderilemediğini ve davalı hekim tarafından ikinci operasyonun yapıldığını ancak burnundaki şekil bozukluğunun daha kötü hale geldiğini, başka hekimlerin üçüncü bir operasyon geçirmesi gerektiğini söylediğini, fazlaya ilişkin hakları saklı kalmak kaydı ile 3500,00 TL ilk operasyon bedeli, 800,00 TL ikinci operasyon bedeli, 20.700,00TL yapılması gereken düzeltme operasyonu bedeli olmak üzere toplamda 25.000,00 TL maddi tazminat ve 100.000,00 TL manevi tazminat alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990800800)
+
+Davacı vekili dava dilekçesinde; müvekkilinin burnunda bulunan şekil bozukluğunun giderilmesi talebi ile başvurduğu davalı hekim ... tarafından 10/03/2007 tarihinde Batı Bahat Hastanesinde estetik operasyon gerçekleştirildiğini, operasyon sonrası davalı hekimin burnun 6 ay içerisinde oturacağını söylediğini ancak burnundaki sorunların 1 yıl geçmesine rağmen giderilemediğini ve davalı hekim tarafından ikinci operasyonun yapıldığını ancak burnundaki şekil bozukluğunun daha kötü hale geldiğini, başka hekimlerin üçüncü bir operasyon geçirmesi gerektiğini söylediğini, fazlaya ilişkin hakları saklı kalmak kaydı ile 3500,00 TL ilk operasyon bedeli, 800,00 TL ikinci operasyon bedeli, 20.700,00TL yapılması gereken düzeltme operasyonu bedeli olmak üzere toplamda 25.000,00 TL maddi tazminat ve 100.000,00 TL manevi tazminat alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
 
-Davalı ... Tolunay vekili cevap dilekçesinde; 10/03/2007 tarihli ilk operasyonun başaralı bir şekilde yapıldığını, ancak hastanın talepleri üzerinde 16/07/2008 tarihinde ikinci bir kez revizyon operasyonunun yapıldığını, söz konusu operasyonların tıbbi ilkerele uygun olarak yapıldığını, davacının kıkırdak yapısı nedeni ile hekimin kusuru olmaksızın bazı sonuçların ortaya çıkabileceğini, davacının revizyon operasyonu sonrası davalı hekime başvurusu olmadığını savunarak davanın reddine karar verilmesini istemiştir.
+Davalı ... vekili cevap dilekçesinde; 10/03/2007 tarihli ilk operasyonun başaralı bir şekilde yapıldığını, ancak hastanın talepleri üzerinde 16/07/2008 tarihinde ikinci bir kez revizyon operasyonunun yapıldığını, söz konusu operasyonların tıbbi ilkerele uygun olarak yapıldığını, davacının kıkırdak yapısı nedeni ile hekimin kusuru olmaksızın bazı sonuçların ortaya çıkabileceğini, davacının revizyon operasyonu sonrası davalı hekime başvurusu olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
 

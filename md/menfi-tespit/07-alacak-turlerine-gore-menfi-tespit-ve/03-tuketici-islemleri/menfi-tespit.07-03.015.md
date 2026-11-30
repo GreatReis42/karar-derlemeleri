@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 7. HD 2023/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207033400)
+
 Davalı vekili cevap dilekçesinde, taraflar arasındaki sözleşmeye göre davanın ticaret mahkemesinde değil tüketici mahkemelerinde açılması gerektiğini, davanın ticaret mahkemesinde açılmasının kabulü halinde ise arabuluculuk yoluna gidilmediğini, çevre yönetimi hizmeti alım sözleşmesi gereği davacının üstlendiği iş esnasında davacının görevi olduğu halde atıksu deşarjı konulu çevre izin belgesinin alınmaması nedeni ile yapılan denetim sonrası bu belgenin bulunmamasının gerekçe gösterilerek kesilen para cezasının ödenmek zorunda kalınması nedeniyle bu bedelin davacıdan tahsili istendiğini, taraflar arasında akdedilen sözleşmenin 4.maddesinde açıkça davacının yapmakla yükümlü olduğu görevlerin belirlendiğini beyanla davanın usulden aksi halde esastan reddine karar verilmesini talep etmiştir.
 
 Mahkemece, taraflar arasında çevre yönetimi hizmet alım sözleşmesi bulunduğu, davalının sözleşme kapsamında ödeme edimini yerine getirmesine rağmen davacının çevresel konularda alması gerekli izin, lisans ve belgeleri alma, güncelleme veya yenileme çalışmalarını yürütme görevini tam ve eksiksiz yerine getirmediği bu nedenle yapılan denetimde davalıya idari para cezası kesildiği, davalıya uygulanan idari yaptırım kararında davacı şirketin sorumlu ve kusurlu olduğu gerekçesiyle davanın reddine karar verilmiştir.
@@ -34,6 +36,8 @@ Somut olayda davalı ... yönetimi, ticari veya mesleki amaçla hareket etmeyip 
 
 ## İstanbul BAM 12. HD 2023/1594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955103200)
+
 GEREKÇE: Dava, satış sözleşmesi gereği ayıplı olduğu ileri sürülen cihaz için sözleşmesinin feshi ile ödenen bedelin istirdatı ile bakiye senetlerden borçlu olmadığının tespiti talebine ilişkindir. Dava ,ilk olarak Bakırköy 1. Asliye Ticaret Mahkemesinde açılmış görevsizlik kararı ile Küçükçekmece 4. Asliye Hukuk Mahkemesince bilirkişi incelemesi yaptırılmış, davalı tarafça rapora itiraz edilmiş, mahkemece tüketici mahkemesinin görevli olduğu gerekçesi ile Bakırköy 5. Tüketici Mahkemesine gönderilmiş, Tüketici Mahkemesinin de görevsizlik kararı vermesi sonucu İstanbul Bölge Adliye mahkemesi 37. Hukuk dairesince Bakırköy 1. Asliye Ticaret mahkemesinin yargı yeri olarak belirlendiği, mahkemece davada davalı vekili bulunduğu halde, tebligatın TK 35. Maddesine göre davalı şirkete yapıldığı görülmüştür. 6100 sayılı HMKnun "Hukuki dinlenilme hakkı" başlıklı 27. maddesinde, davanın tarafları, müdahiller ve yargılamanın diğer ilgililerinin, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip oldukları ifade edilmiştir. Bu hak, ilk olarak yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını içerir.
 Yargılamanın hukuka uygun ve sağlıklı bir biçimde sürdürülebilmesi, iddia ve savunmanın özgürce ileri sürülebilmesi ve delillerin eksiksiz olarak toplanıp tartışılabilmesi, öncelikle tarafların yargılamadan haberdar edilmeleri ile olanaklıdır. Davanın tarafları ile vekillerinin davaya ilişkin işlemleri öğrenebilmesi için, tebligatın usulüne uygun olarak yapılması, duruşma gün ve saatinin kendilerine bildirilmesi gerekmektedir. Duruşma günü ile tebligatın yapıldığı tarih arasında makul bir süre olmalıdır. Aksi takdirde tarafların hukuksal hakları kısıtlanmış olur. Tebligat Kanunu 11. Maddesi uyarıca "Vekil vasıtası ile takip edilen işlerde tebligat vekile yapılır" hükmü gereği Bakırköy 1. Asliye Ticaret mahkemesinde davalı vekili olmasına rağmen asile yapılan tebligatın geçersiz olduğu, davalı vekilinin usulüne uygun şekilde duruşmaya davet edilmediği,taraf teşkili sağlanmadan davanın görüldüğü, davalının savunma hakkının kısıtlandığı anlaşılmaktadır.Davalının savunma hakkının kısıtlanmasına sebebiyet verildiği gözetilerek usulü eksikliğin giderilerek sonucuna göre karar verilmesi gerektiğinden kararın kaldırılması gerekmiştir. Diğer yandan kabule göre;
 10.000,00 TL üzerinden açılan davada mahkemece sözleşmenin feshi ile her biri 5.000,00 TL den 9 adet olan toplam 45.000,00 TL lik senetlerin iadesine karar verilmiş olup , senetler yönünden eksik harcın tamamlattırılmadığı ,kabule göre tavzihte 15.3.2015, 15.4.2015 , 15.5.2015 ve 15.6.2015 tarihli senetlerin sehven 2014 yılı olarak yazılmış olduğu, bedelin tahsiline karar verilmesine rağmen cihaz iadesi ile ilgili herhangi bir hüküm kurulmadığı gözetilerek ; mahkemece eksik harcın tamamlattırılıp, tebligat eksikliği giderilerek sonucuna göre karar verilmesi gerektiğinden davalı vekilinin istinaf istemlerinin kabulü ile HMK'nın 353/1-a-4. maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -42,11 +46,15 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 37. HD 2023/1531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899997700)
+
 K A R A R Dava, menfi tespit ve ipoteğin kaldırılması talebine ilişkindir. Bakırköy 3. Tüketici Mahkemesince, "...Somut uyuşmazlıkta, davalı ... İnş. Ve Tic.A.Ş. hakkında Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2020/917 Esas, 2020/311 Karar sayılı dosyası üzerinden 30.03.2021 tarihinde iflas kararı verildiği, Bakırköy ... İflas Dairesi'nin ... iflas sayılı dosyasında iflas işlemlerine devam edildiği, eldeki asıl davanın, iflas kararı verilmesinden sonra, 11/06/2021 tarihinde açılan eldeki davanın iflas idaresine yönelik olarak yürütülmesi ile talebin aslında İİK.nun 235.maddesi gereğince sıra cetveline itiraz (kayıt kabul) davası olduğu, İİK.nun 235/1.maddesi gereğince, sıra cetveline itiraza ilişkin davaların, iflasa karar verilen yerdeki Ticaret Mahkemesine açılması zorunlu olduğu anlaşılmakla, mahkememizin görevsiz olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 3. Asliye Ticaret Mahkemesice,"...davacının alacak yada taziminat talebinin bulunmadığından, talep alacağının masaya kaydedilmesine yönelik olmayıp, müflis şirketin aktifinde yer alan bir hakkının masadan çıkartılarak, borçlu olmadığının tespiti ile ipoteğin terikini istemine ilişkidir.
 Bu davanın kayıt kabul davası olarak kabulü mümkün değildir. Kayıt Kabul niteliğinde olmayan menfi tespit ve ipoteğin kaldırılması yönünden İİK'da özel düzeleme yer almadığından taraflar arasındaki işin niteliğine göre görevli mahkemenin belirlenmesi zorunludur. Yukarıda bahsi geçen emsal T.C. Ankara Bölge Adliye Mahkemesi 3. Hukuk Dairesi, 2018/2294 Esas, 2019/1663 Karar ile T.C. Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi, 2018/1612 Esas, 2018/1609 Karar sayılı ilamı da bu yöndedir. Hal böyle olunca, davanın tüketicinin açmış olduğu menfi tespit ve ipoteğin kaldırılması talebinden ibaret olduğu, uyuşmazlığın çözümünde tüketici mahkemelerinin görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir.İİK.'nın 235.maddesi uyarınca kayıt kabul davaları, iflasından önce müflisten alacaklı olanların alacaklarını iflas masasına kaydetmek için açtığı davalardır.
 İİK'nın 194. maddesinde; iflasın açılması ile kural olarak müflisin taraf olduğu hukuk davalarının duracağı ve ancak ikinci alacaklılar toplantısından on gün sonra davaya devam olunabileceği hususu düzenlenmiş olup, ikinci alacaklılar toplantısında dava konusu alacağın masaya kabul edilmemesi halinde de davaya kayıt kabul davası olarak devam edilerek bir karar verilmesi gerekir. Somut olayda ise: dava konusu uyuşmazlığın konut satımından kaynaklanan menfi tespit ve ipoteğin kaldırılmasına ilişkin olduğu, her ne kadar dava tarihinden önce davalı hakkında iflas kararı verilmiş ise de; davada, davalı/müflis şirketin iflas masasına giren mal ve haklara ilişkin alacak iddiasının söz konusu olmadığı, diğer bir deyişle davanın kayıt kabul davası niteliğinde bir alacağa ilişkin bulunmadığı ve davacının ipoteğin kaldırılması talebi yönünden İİK'nın 235. maddesinin uygulama alanının bulunmadığı, taraflar arasında 6502 sayılı Kanun kapsamında tüketici işlemi bulunduğu, davacının satıcı ve yüklenici olan davalı şirket karşısında tüketici konumunda olduğu anlaşılmakla uyuşmazlığın tüketici mahkemesinde çözümlenmesi gerekmektedir.
 
 ## Ankara BAM 24. HD 2023/983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903678300)
 
 Mahkemece, R-S fazlarında akım bilgisi olmadığını, hafıza bilgileri, sayaç inceleme ve mühürleme tutanağındaki bilgilerin birbiriyle uyumlu olduğunu, bilirkişi hesabına göre de her iki halde de fazla fatura bulunmadığı nedeniyle davanın reddine karar verilmiş, hükme karşı davacı vekili tarafından istinaf talebinde bulunulmuştur.
 
@@ -66,6 +74,8 @@ Davacı vekilinin istinaf talebinin HMK.'nun 353/1-b/1. maddesi gereğince ESAST
 
 ## İstanbul BAM 16. HD 2023/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904675400)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 01.06.2021 tarih ve 2020/217 Esas - 2021/373 Karar sayılı kararıyla; "... davacı ile dava dışı ...
 
 …
@@ -77,6 +87,8 @@ Tüketici Mahkemesinin 2017/190 Esas sayılı dosyası ile açılan menfi tespit
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874245800)
 
 İLK DERECE MAHKEMESİNİN KARARI: "Davacının Bursa ... İcra Müdürlüğünün ...
 
@@ -90,6 +102,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davalı vekil
 
 ## İstanbul BAM 16. HD 2023/420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871680700)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 9 Asliye Ticaret Mahkemesi'nin 2019/319 E. - 2021/78 K. sayılı kararıyla; "Davacı ile dava dışı ...şirketi arasında devre tatil sözleşmesine istinaden davaya ve takibe konu bono senetlerin düzenlendiği, bono senetlerin dava dışı ... şirketi tarafından cirolanarak takip alacaklısı davalıya verildiği;Davacı tarafından mahkememiz nezdinde icra takibinden sonra açılan menfi tespit davasında uyuşmazlığın "İstanbul Anadolu ...İcra Dairesinin ...
 
 …
@@ -101,10 +115,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 
 
 ## İstanbul BAM 37. HD 2023/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866355200)
+
 K A R A R Dava, kaçak elektrik tüketim bedelinden kaynaklanan menfi tespit talebine ilişkindir. İstanbul Anadolu 32. Asliye Hukuk Mahkemesince, "...Somut olayımızda kaçak elektrik tutanağında abone grubunun ticarethane olarak belirlendiği, davacı tarafından dava dilekçesinde davaya konu yerin ticari işletme olduğunun belirtildiği, davacı tarafın davaya konu işletmeye dair beyanlarının bağlayıcılığı, davalının da ticari işletme olması sebebiyle bu davanın çözüm ve görüm yerinin Asliye Ticaret Mahkemeleri olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 5. Asliye Ticaret Mahkemesince ise, "... Gelen müzekkere cevapları incelendiğinde, davacının gerek ticaret sicilde kaydının bulunmaması, gerekse vergi dairesi kayıtlarından esnaf sınırında kaldığının anlaşılması durumunda artık davacının tacir olmadığı ve dava tarihi itibariyle herhangi bir şirkette ortaklık ve yöneticiliğininde bulunmadığı anlaşılmış olmakla mahkememizin davaya bakmakla görevli olmadığı ve uyuşmazlığın çözüm yerinin Asliye Hukuk Mahkemeleri olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir.
 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Buna göre, bir uyuşmazlığın ticari dava nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. Dosya kapsamı ve ticaret sicil müdürlüğünün yazı cevabına göre davacının tacir sıfatının bulunmadığı, kaçak elektrik kullanılan yerin iş yeri olmasının, davacıyı tacir olarak nitelendirmek için yeterli olamayacağı, uyuşmazlık konusunun, işyerinde kaçak ve abonesiz olarak elektrik kullanıldığı gerekçesiyle tahakkuk ettirilen elektrik bedelinden kaynaklandığı, davacının tacir ve tüketici sıfatı bulunmaması nedeniyle uyuşmazlığın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Kayseri BAM 1. HD 2023/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870563300)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Talep, merci tayinine ilişkindir.Eldeki dava dosyasının davalısı olan ... tarafından, işbu dosya davacısı aleyhine Kayseri 1.Tüketici Mahkemesinin 2020/416 Esas sayılı dava dosyası ile bonodan kaynaklanan menfi tespit davası açıldığı, akabinde işbu dosya davacısı tarafından ... aleyhine Kayseri Genel İcra Dairesinin ... sayılı takip dosyası ile faturaya dayalı icra takibi başlatıldığı ve ... tarafından bu takibe itiraz edilmesi üzerine Kayseri 1.Tüketici Mahkemesinin 2020/592 Esas sayılı dava dosyası ile itirazın iptali davası açılmış olup 2020/592 Esas sayılı dava dosyasının aynı mahkeme nezdinde yürüyen 2020/416 Esas sayılı dava dosyası ile birleştirilmesine karar verilmiş ve sonrasında Kayseri 1.Tüketici Mahkemesinin 2020/416 Esas 2021/497 Karar sayılı kararı ile görevsizlik kararı verilip dosya Kayseri 6.Asliye Hukuk Mahkemesine gönderilmiştir. Kayseri 6.
 Asliye Hukuk Mahkemesince, uyuşmazlığın davanın ve birleşen dosyanın kambiyo senedine ilişkin menfi tespit ve itirazın iptali davası olması nedeniyle davanın mutlak ticari dava niteliğinde olduğu, bu sebeple davaya Asliye Ticaret Mahkemesince bakılması gerektiğinden bahisle görevsizlik kararı verilmiş ve dosya Kayseri 2. Asliye Ticaret Mahkemesine gönderilmiştir.
@@ -112,6 +130,8 @@ Asliye Hukuk Mahkemesince, uyuşmazlığın davanın ve birleşen dosyanın kamb
 Kayseri 2. Asliye Ticaret Mahkemesi nezdindeki 2022/508 Esas sayılı dava dosyasında yargılama sürerken 14/12/2022 tarihli celsede Kayseri 1. Tüketici Mahkemesinde açılan ve aynı mahkemenin 2020/416 Esas sayılı dava dosyası ile birleştirilmesine karar verilen davacısı ... Ltd. Şti, davalısı ... olan 2020/592 Esas 2021/311 Karar sayılı dava dosyasının eldeki dava dosyasından tefrikine karar verildiği, tefrikine karar verilen dava dosyasının 2022/1398 Esas sırasına kaydedildiği, akabinde ise 2022/917 Karar sayılı ilam ile itirazın iptaline konu uyuşmazlığın faturadan kaynaklı olduğu ve davalısının ikinci sınıf tüccar olduğu gerekçesiyle davaya bakmakla görevli mahkemenin Asliye Hukuk Mahkemeleri olduğundan bahisle karşı görevsizlik kararı verildiği anlaşılmaktadır. 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış …
 
 ## Ankara BAM 24. HD 2023/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859043600)
 
 Mahkemece, asıl davanın ve birleşen davanın kısmen kabulüne karar verilmiş, verilen hüküm asıl ve birleşen davacı vekilleri tarafından istinaf edilmiştir.
 
@@ -122,6 +142,8 @@ Tarifeler Yönetmeliğinin ilgili maddeleri uyarınca, layıkıyla görevlerini 
 su bedeli tahakkuka bağlanmış ve süresi içinde ödenmesi istenmiş, ödeme yapılmaması üzerine, asıl alacak, gecikme zammı, KDV olmak üzere 19.240,41 TL’lik bedel üzerinden icra takibi yoluna gidilmiş, süresi içinde yapılan itirazla icra takibi durdurulmuş bulunduğundan, itirazın iptali davası açılmış, 19.240,41 TL’lik itirazın iptali talebi konusunda, 11.138,89 TL’lik bölümünde haklı olduğu ve 11.138,89TL’lik bedel üzerinden icra takibinin devamına, icra inkâr tazminatı konusunun sayın mahkemenin yetkisinde bulunduğu“ belirtilmiştir.
 
 ## Samsun BAM 5. HD 2023/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858109400)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından davacı aleyhine Samsun İcra Müdürlüğü'nün .... E. sayılı dosyası takip tarihi itibari ile 1.927,00-USD alacak talepli ilamsız icra takibi başlatıldığını, ödeme emrinin Tebligat Kanunu 21. maddeye göre muhtara bırakıldığından davacının ücretine haciz gelmesi üzerine davacı tarafından öğrenildiğini, davacı adına ilamsız icra takibi başlatılmış ise de davacının böyle bir borcu olmadığını, borcun sebebi ile olarak "15/09/2020 tarihli .... Sitesi ....
 
@@ -161,6 +183,8 @@ Davacının istinaf talebinin KABULÜ ile; Konya ... Asliye Ticaret Mahkemesi'ni
 
 ## İzmir BAM 17. HD 2022/1774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827021500)
+
 Davalı vekili cevap dilekçesinde özetle; Davacıların bankanın Heykel/Bornova Şubesi müşterisi ... Şti. nin ortakları olup, borçlu şirket adına kullanılan 18.01.2011 tarihli Kredi Genel Sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıklarını, kredi sözleşmesinden doğan kredilerin ödenmediğinden ihtarnamenin keşide edildiğini, davalılar hakkında İzmir 5.
 
 …
@@ -176,6 +200,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 İzmir 3. Asliye Ticaret Mahkemesi'nin 28/02/2019 tarih ve 2017/300 Esas 2019/169 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacılar vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837038300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, İzmir 12. Sulh Hukuk Mahkemesi'nin 2021/381 Esas ve 2021/833 Karar sayılı dosyasında davacı ...'un 04.02.2021 tarihinde vefat eden eşi ...'un mirasının gerçek reddine ilişkin karar verildiği ve kararın kesinleştiği, müteveffa ...'a ilişkin kredi sözleşmesinin gönderildiği, her ne kadar davalı (temlik alan) tarafça davacının murisi olan ...'un kredi borcundan kaynaklı olarak davacı aleyhine İstanbul ...
 

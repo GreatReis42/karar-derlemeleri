@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/14872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240612500)
+
 Davacılar, murislerinin plastik fabrikasında çalıştığı sırada zehirlenerek kalp krizi geçirmesi üzerine 06.04.2007 tarihinde davalı hastaneye kaldırıldığını, kalbinin çalıştırılarak yoğun bakıma alındığını,yoğun bakım sırasında yapılan tetkikleri ve kardiyoloji uzmanının konsültasyonu sonucu bir kalp rahatsızlığının bulunmadığının tespit edildiğini, murisin arkadaşları tarafından dumandan rahatsızlandığının doktorlara iletildiği ve davalı hastane doktorları tarafından zehirlenmeden şüphelenilmesine rağmen bunun gereklerinin yapılmadığını, sekiz gün süren yoğun bakım tedavisi sonucu vefat ettiğini, her ne kadar ölüm sebebi olarak kalp krizi olduğu belirtilmiş ise de, zehirlenme nedeniyle yapılması gereken tedavinin uygulanmamasına bağlı olarak ölümün gerçekleştiğini ileri sürerek; fazlaya ilişkin haklarını saklı tutarak 10.000 TL maddi tazminatın davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
 Davalı ... savunmasında, hastaya gerekli tıbbi müdahalenin yapıldığını kusurlarının bulunmadığını savunarak davanın reddini dilemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yar
 
 ## Yargıtay 13. HD 2016/9749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225999200)
+
 Davacı, 13/10/2010 günü tedavisi için davalı şirkete ait tıp merkezinin acil servisine müraacat ettiğini, acil serviste görevli doktor tarafından reçetesi yazıldıktan sonra görevli hemşire tarafından kendisine iğne yapıldığını, hemşirenin yapmış olduğu iğne sırasında tarifi imkansız bir acı duyduğunu, sağ ayağının üzerine basamaz hale geldiğini, yarım saate kadar durumun düzeleceği söylendiğini fakat ayağa kalkamadığını, daha sonra aynı şirketin tıp merkezinin nöroloji bölümüne başvurduğunu, muayene eden nörologun fizik tedaviye sevkettiğini, burada 15 gün fizik tedavi görmesine rağmen hiçbir düzelme olmadığını, bu nedenle ...Tıp Merkezi'ne kendi imkanları ile gidip gelmek zorunda kaldığını, aradan geçen süreye rağmen halen koltuk değnekleri ile yürüyebildiğini, ayak parmaklarını hareket ettiremediğini ileri sürerek fazlaya ilişkin hakları saklı kalması kaydı ile 16.400,00 TL maddi ve 50.000,00 TL manevi olmak üzere toplam 66.400,00 TL tazminatın olay tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemiştir.
 
 Davalı, tedavinin usulüne uygun olduğunu savunarak davanın reddini dilemişdir.
@@ -52,6 +56,8 @@ müdahaleyi güvence altına almaktadır. Ayrıca, uygulamanın tedavi yada yaş
 SONUÇ :Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/4678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219412200)
 
 Davacı, davalı hastanede diğer davalı doktor eliyle bel fıtığı ameliyatı olduğunu, ameliyat sonrasında bacaklarının felç kaldığını, doktor hatası nedeniyle uğradığı bu zarardan davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi, 70.000,00TL manevi tazminatın davalılardan faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 12.10.2015 tarih, 2015/28051
 …
 
 ## Yargıtay 13. HD 2016/3243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228608400)
 
 Davacılar, davalı şirkete ait Hastanede murisleri ...'in, uzun yıllar boyunca periyodik kontrollerinin yapıldığı bir sırada murislerine pankreas kanseri teşhisi konulduğunu, davalılardan Prof.
 
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalılar yararına
 
 ## Yargıtay 13. HD 2016/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221797200)
+
 Davacılar, oğulları ...'nın 24.7.2006 tarihinde halsizlik ve karın ağrısı şikayeti ile davalı şirketin işlettiği hastaneye yatırıldığını, aynı tarihli genel durum raporunda, safra kesesinde taş olduğu, pankreasta sorun olmadığının açıklandığı, 25.7.2006 tarihinde davalı hastanede diğer davalı doktorlar tarafından radyolojik girişim (...) uygulandığını, 2 saat süren girişimin başarısız olduğunu, normalin üstünde kontrast madde enjekte edildiğinden pankreasa ciddi zarar verildiğini, taşın alınamadığı gibi, şiddetli karın ağrısının geliştiğini, buna rağmen davalıların 2. defa ... uygulanacağını bildirince başka bir hastaneye götürdüklerini ve 27.7.2006 tarihinde durumu ağırlaşınca açık ameliyata alındığını, ancak 22.8.2006 tarihinde nekrotizan pankreatit nedeni ile vefat ettiğini ileri sürerek, 20.000 'er TL. manevi tazminatın faizi ile birlikte davalılardan tahsilini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -110,6 +120,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacılar yarar
 
 ## Yargıtay 13. HD 2014/34504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103197300)
+
 Davacı, geçirdiği kaza sonrası davalı hastanede film çekildikten sonra doku zedelenmesi teşhisi konulduğunu, istirahat etmesine rağmen ağrıları dinmeyince başka sağlık kuruluşuna başvurduğunu ve burada ilk teşhisin hatalı olduğunun, femur kırığı nedeniyle acil ameliyat olması gerektiğinin anlaşıldığını total kalça protezi ameliyatı olduğunu, yanlış teşhis nedeniyle zaman ve işgücü kaybettiğini, tedavisinin güçleştiğini, hayati riske maruz kaldığını ileri sürerek 13.000,00TL maddi, 30.000,00TL manevi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı kusurunun bulunmadığını savunarak davanın reddini dilemiştir.
@@ -124,6 +136,8 @@ O halde, mahkemece yukarıdaki açıklamalar ışığında dosyadaki iddia, savu
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/22861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103072600)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -143,7 +157,9 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 11. HD 2013/21626 K.
 
-Davacı başvuru sahibi ..., sigorta kuruluşu tarafından tanzim edilen 55126701 nolu Tıbbi Kötü Uygulamaya İlişkin Mali Sorumluluk Sigorta Poliçesi kapsamında sigortalı bulunan Dr. Saffet Aybars Akkor tarafından yapılan 23.03.2012 tarihli ameliyatın hatalı yapıldığı ve belirtilen nedenle de zorunlu olarak ikinci bir ameliyatın yapılmak zorunda kalındığını ileri sürerek, ikinci olarak yapılan ameliyat giderleri olan 100.014.00 TL’nin ameliyatı yapan doktorun zorunlu sorumluluk sigorta poliçesi kapsamında davalıdan tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045984100)
+
+Davacı başvuru sahibi ..., sigorta kuruluşu tarafından tanzim edilen 55126701 nolu Tıbbi Kötü Uygulamaya İlişkin Mali Sorumluluk Sigorta Poliçesi kapsamında sigortalı bulunan Dr. ... tarafından yapılan 23.03.2012 tarihli ameliyatın hatalı yapıldığı ve belirtilen nedenle de zorunlu olarak ikinci bir ameliyatın yapılmak zorunda kalındığını ileri sürerek, ikinci olarak yapılan ameliyat giderleri olan 100.014.00 TL’nin ameliyatı yapan doktorun zorunlu sorumluluk sigorta poliçesi kapsamında davalıdan tahsilini talep etmiştir.
 
 Davalı (karşı taraf) Axa Sigorta A.Ş. vekili, müdahalede tıbbi uygulama hatası olup olmadığı konusunda bilirkişi incelemesi yapılması gerektiği ayrıca her halükarda ikinci yapılan ameliyatta yapılan giderler ile ilk ameliyat sonucu doğan zararlar arasında illiyet bağının olması gerektiğini savunarak, talebin reddini istemiştir.
 
@@ -154,6 +170,8 @@ Sigorta Tahkim Komisyonu'nca, bilirkişi raporu ve tüm dosya kapsamına göre, 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı (başvuru sahibi) vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2013/9515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560899700)
 
 Davacı, oğlu ...'ın gözüne tel batması nedeniyle davalı Halkalı Polikliniğinde genel cerrahi uzmanı davalı ... tarafından muaeyene ve tedavi edildiğini, reçete yazıp bunları kullan geçer dediğini ilaçları kullandığı halde sol gözünün tam görme kaybına neden olduğunu, davalılar aleyhine ceza yargılamasının devam ettiğini, yanlış tedavi nedeni ile maddi ve manevi zarara uğradığını ileri sürerek fazlaya ilişkin talep ve dava haklarını saklı tutarak 6.685.00 Tl maddi, 100.000,00 Tl manevi olmak üzere toplam 106.685,00 Tl tazminatın bu davalılardan müşterek ve müteselsilen 15.06.2001 tarihinden itibaren faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -171,6 +189,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacı yararı
 
 ## Yargıtay 13. HD 2013/3351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531967600)
+
 Davacı, davalı hastanenin reklamlarında şeker hastalarının iyileşmeyen yaralarının “Hiperbarik Oksijen tedavisi” ile iyileştirildiğini görerek davalı hastaneye başvurduğunu, ortopedi doktoru olan diğer davalı tarafından muayene edilerek oksijen tedavisine başlandığını, ancak her geçen gün bacağındaki ağrılarının arttığını, buna rağmen doktorun tedaviye devam ettiğini, sol ayak orta parmağının kangren olduğunu ve ameliyatla alındığını, buna rağmen doktorun ısrarla tedaviye ettiğini, kesilen parmağının enfeksiyon kaparak uzun süre iyileşmediğini, ayağının gittikçe kötüleşmesi üzerine başka bir hastaneye başvurduğunu, orada diğer ayak parmaklarının da alındığını, kendisine yanlış ve bilinçsizce bir tedavi uygulandığını, hastanenin bu tedaviyi uygulamak için ruhsatının bulunmadığını ve doktorun da konunun uzmanı olmadığını, tedavi nedeniyle hastaneye seans başı ücret ödediğini, araçla gidip gelmek hatta bazen şoför tutmak zorunda kaldığını, yeme içme vs harcamalarda bulunduğunu ileri sürerek, fazlaya ve manevi tazminata ilişkin hakları saklı kalmak üzere 7.000-TL maddi tazminatın faizi ile davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, atardamar tıkanması olarak bilinen Buerger hastalığı bulunan davacıya başarılı bir tedavi uygulandığını, bu hastalıkta amputasyonun hastalığın gidişatında beklenen bir durum olduğunu, kusurlarının bulunmadığını savunarak, davanın reddini dilemişlerdir.
@@ -186,6 +206,8 @@ Bir davada dayanılan maddi olguları hukuksal açıdan nitelendirmek ve uygulan
 SONUÇ:Açıklanan nedenlerle davacı tarafından temyiz olunan mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/12807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753229200)
 
 Davacı, 24.04.2004 günü geçirdiği trafik kazası sonucu yaralandığını ve ...
 
@@ -206,6 +228,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların tüm,davac
 
 ## Yargıtay 4. HD 2012/9299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013878500)
+
 Konunun iyi anlaşılabilmesi için örnek vermek gerekirse: Sabahleyin aracı ile kamu hizmetini yapmak için çalıştığı hastaneye gelen doktorun, aracını park ederken kendisinden önce tedavi olmak için hastaneye gelmiş olan bir hastanın aracına çarpıp zarar vermesi halinde bu, doktorun kamu hizmetiyle alakalı olmayan kişisel kusurudur. Aynı doktorun aracını park ettikten, hastanedeki poliklinik odasına girdikten sonra görevi olan sağlık hizmeti ile ilgili yaptığı (teşhis, tedavi ve ameliyat gibi) eylemlerde bir kusur olursa bu kusur hizmet kusurudur.
 
 …
@@ -213,6 +237,8 @@ Konunun iyi anlaşılabilmesi için örnek vermek gerekirse: Sabahleyin aracı i
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte açıklanan nedenle davalı ..., ..., ..., ..., ... ve ... yönünden husumet nedeniyle, (1) nolu bentte açıklanan nedenle davalı ... yönünden görev nedeniyle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 24/05/2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2012/6062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750069800)
 
 Davacılar, bebekleri Yusuf'un rutin kontrollerini davalı hastanede ve diğer davalı çocuk hastalıkları uzmanı doktor ...
 
@@ -232,6 +258,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle davacılar yararın
 
 ## Yargıtay 13. HD 2011/14750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760263800)
+
 Davalılar davanın reddini savunmuşlardır.
 
 …
@@ -242,6 +270,8 @@ O halde, mahkemece yukarıda açıklanan hususlarla ilgili olarak inceleme yapı
 SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin kabulüne, Dairemizin 05.04.2011 tarih ve 2010/13731 Esas 2011/5263 Karar sayılı onama kararının kaldırılmasına ve mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2011/2996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658348400)
 
 Dava konusu olayda; safra kesesi rahatsızlığı nedeniyle SSK Meram Hastanesi'ne yatırılan davacının eşinin, davalılardan Doktor ... tarafından ameliyat edildiği, ağrılarının dinmemesi nedeni ile 3 gün hastanede tutulduğu, rahatsızlığına tanı konulmadan Tıp Fakültesi Hastanesi'ne gönderilen hastanın yaşamını yitirdiği; otopsi sonucu Adli Tıp Kurumu'ndan alınan raporda, ameliyat sırasında bağırsaklardaki kesi nedeniyle hastanın hayatını kaybettiği ve davalı doktorun 4/8 oranda kusurlu olduğunun belirtildiği anlaşılmaktadır.
 

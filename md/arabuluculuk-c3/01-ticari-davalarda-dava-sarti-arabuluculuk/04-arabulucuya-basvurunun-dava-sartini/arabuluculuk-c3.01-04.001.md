@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/2668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940979400)
+
 Dosya kapsamından davacı bankanın arabuluculuk bürosuna başvurduğu, büro tarafından görevlendirilen arabulucunun taraflara toplantı gün ve saatini bildiren davetiyeleri gönderdiği ancak davalının katılım sağlamamasından müzakerelere başlanamaması sebebiyle arabuluculuk faaliyetinin anlaşmama ile sonuçlandığı gerekçesiyle anlaşmama tutanağı düzenlendiği anlaşılmaktadır.
 
 6325 sayılı Kanun'un 18 inci maddesinin A/2 bendinde yer alan ; "Taraflara ait iletişim bilgileri, görevlendirilen arabulucuya büro tarafından verilir. Arabulucu bu iletişim bilgilerini esas alır, ihtiyaç duyduğunda kendiliğinden araştırma da yapabilir. Elindeki bilgiler itibarıyla her türlü iletişim vasıtasını kullanarak görevlendirme konusunda tarafları bilgilendirir ve ilk toplantıya davet eder. Bilgilendirme ve davete ilişkin işlemlerini belgeye bağlar." hükmü ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin 24 üncü maddesinin üçüncü bendinde ise; "Taraflara ait iletişim bilgileri, görevlendirilen arabulucuya adliye arabuluculuk bürosu tarafından verilir. Arabulucu bu iletişim bilgilerini esas alır, ihtiyaç duyduğunda kendiliğinden araştırma da yapabilir. Elindeki bilgiler itibarıyla her türlü iletişim vasıtasını kullanarak görevlendirme konusunda tarafları bilgilendirir ve ilk toplantıya tarafları ve varsa avukatlarını birlikte davet eder. Bilgilendirme ve davete ilişkin işlemlerini belgeye bağlar.
@@ -27,6 +29,8 @@ Arabulucu taraflara ulaşamaması hâlinde, ulaşmak için hangi yolları denedi
 Somut olayda alacağın tahsili amacıyla başlatılan ilamsız icra takibinde belirtilen adrese ödeme emrinin tebliğ edildiği, davalının bu adrese yapılan tebliğ üzerine takibe itiraz ettiği ve bu adresin arabuluculuk davetlerinde belirtildiği, 08.11.2019 tarihli arabuluculuk son tutanağında ise arabulucu, büro tarafından kendisine verilen adres ve telefon bilgilerini kullanarak bilgilendirme ve davete ilişkin işlemleri yerine getirdiği ve bu hususları yerine getirmiş olmasına rağmen neden ulaşamadığını da son tutanakta belirttiğinden, arabuluculuk faaliyetinin usulüne uygun olarak yürütüldüğü ve arabuluculuk dava şartının yerine getirildiği kabul edilerek işin esasına girilerek karar verilmesi gerektiğinden, davanın dava şartı yokluğundan usulden reddi kararı doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Sakarya BAM 3. HD 2026/818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203472400)
 
 7155 sayılı Kanun'un 20. maddesiyle TTK'ya eklenen 5/A maddesinde, Türk Ticaret Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiştir.
 

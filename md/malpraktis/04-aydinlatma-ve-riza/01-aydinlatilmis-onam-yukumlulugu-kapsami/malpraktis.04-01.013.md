@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/2264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979068200)
+
 Davacı vekili müvekkilinin;
 22.09.2015 tarihinde böbreğindeki ağrı nedeniyle davalı hastaneye başvurduğunu, doktorların kendisinde ... taşı olduğundan hastaneye yatırılması gerektiğini söylediğini, aynı ... hastaneye yatışının gerçekleştiğini, cerrahi operasyonun ertesi günü uyandığında sağ bacağının alt kısmını hareket ettiremediğini ve his kaybı yaşamaya başladığını, kendisine bu durumun geçici olmasının umulduğunun söylendiğini, birkaç ... sonra davalı hastaneye tekrar gittiğinde ayağındaki his kaybından ve yürüyememe durumundan bahsettiğini ancak yakında geçer denilerek tekrar evine gönderildiğini, bilahare İzmir Bozyaka Eğitim ve Araştırma Hastanesine başvurduğunu, bu kurumda yapılan tetkikler sonucunda ... taşı ameliyatı sırasında doktorun bir hatasının mevcut olduğunu, yaşadığı bu sağlık skandalının olağan bir komplikasyon olmadığını öğrendiğini, organının işlevini yitirmesinin söz konusu olduğunu, şu an yürüyemediğini ve bacağının diğer bacağa oranla inceldiğini belirterek maddi tazminat taleplerinin sürekli ve geçici iş göremezlikten ... tazminat ile tedavi ve yol masrafları olduğunu beyan ederek fazlaya ilişkin hakkı saklı kalmak kaydıyla şimdilik 5.000,00 TL maddi, 25.000,00 TL manevi tazminatın
 ameliyat tarihi olan 22.09.2015 gününden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini istemiş, 25.01.2020 tarihli bedel artırım dilekçesiyle, 06.12.2020 tarihli bilirkişi raporuna göre uğramış olduğu maddi zararların tespit edildiği, buna göre günlük kazancının 95,00 TL olduğuna yönelik rapor hesaplamasından yola çıkarak, sürekli maluliyetinden kaynaklı zararının 235.550,49 TL, belgeli tedavi giderlerinin 1.108,00 TL, tedavi amaçlı ulaşım giderlerinin 400,00 TL olmak üzere toplam 237.058,49 TL maddi tazminat alacağının olduğu tespitinin yapıldığını, geçici iş göremezlik bakımından herhangi bir hesaplama yapılmadığını ancak buna ilişkin rapora itirazlarını ve diğer yasal haklarını saklı tutarak maddi tazminat talebini 237.558,49 TL'ye çıkartarak toplam alacağın 22.09.2015 tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini istemiştir.
@@ -42,6 +44,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ...
 
 ## Yargıtay 6. HD 2023/2259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919326700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı doktora “liposaction” ameliyatı için başvurduğunu, yapılan görüşmeler neticesinde “lazer lipolizm” ameliyatı olmaya karar verdiğini, ameliyat sonrasında vücudunda morluklar ve şişlikler meydana gelmesi üzerine derhal davalı doktorla iletişime geçtiğini, davalı doktorun her şeyin normal olduğunu, yapılan masajlara devam edilmesi gerektiğini söylediğini, durumun düzelmemesi üzerine ülkesinde bulunan bir doktora başvuran müvekkilinin çökme ve erimelerin düzelmeyeceğini, ameliyat izlerinin baki kalacağını, yağ dokusu konulsa bile erime ihtimalinin yüksek olduğunu öğrendiğini, yapılan estetik operasyonun cerrahın hatasından kaynaklanan sebeplerle geri dönülemez hasarlara sebep olduğunu beyanla, şimdilik 1.000,00 TL maddi tazminat ile 50.000,00 TL manevi tazminatın 11/03/2015 tarihinde davalıya gönderilen ihtarname tarihinden itibaren faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -57,6 +61,8 @@ Davalı vekili cevap dilekçesinde özetle; işlem sonrası morluk ve ödemler k
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968000300)
 
 1\.
 
@@ -74,8 +80,10 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/1765 K.
 
-Davacılar vekili; davacı ...'un 22.07.2015 tarihinde kontrol için Özel IMC Hastanesine gittiğini, burada doktor ... tarafından yapılan kolonoskopi işlemi sırasında kalın bağırsağının iki ayrı yerinden delindiğini, ağrıları artınca ertesi gün 23.07.2015 tarihinde Mersin Üniversitesi Tıp Fakültesine gittiğini ve burada ameliyata alındığını, fakat kalın bağırsaklarının dikilmesinin mümkün olmadığını, o günden bu yana kolostomi torbası ile gezmekte olduğunu, normal yollarla tuvaletini yapmasının mümkün olmadığını, bu durumun gerek kendisini gerekse de aile bireylerini derinden etkilemiş olduğunu, kendisine Mersin Devlet Hastanesince %65 oranında özürlü raporu verildiğini, mesleğinin terzilik olduğunu, artık hiçbir şekilde mesleğini ifa edemediğini, bir ömür boyu kolostomi torbası ile gezmek zorunda kaldığını, bu durumun davalıların kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 3.000,00 TL maddi tazminatın,1.578,07 TL tedavi masrafının ve yine 150.000,00 TL manevi tazminatın,.. için 30.000,00 TL manevi tazminatın, Burcu Toy için 15.000,00 TL manevi tazminatın, Tekin Toy için 15.000,00 TL manevi tazminatın, Uğur Toy için 15.000,00 TL manevi
-tazminatın, .... için 15.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965350200)
+
+Davacılar vekili; davacı ...'un 22.07.2015 tarihinde kontrol için Özel IMC Hastanesine gittiğini, burada doktor ... tarafından yapılan kolonoskopi işlemi sırasında kalın bağırsağının iki ayrı yerinden delindiğini, ağrıları artınca ertesi gün 23.07.2015 tarihinde Mersin Üniversitesi Tıp Fakültesine gittiğini ve burada ameliyata alındığını, fakat kalın bağırsaklarının dikilmesinin mümkün olmadığını, o günden bu yana kolostomi torbası ile gezmekte olduğunu, normal yollarla tuvaletini yapmasının mümkün olmadığını, bu durumun gerek kendisini gerekse de aile bireylerini derinden etkilemiş olduğunu, kendisine Mersin Devlet Hastanesince %65 oranında özürlü raporu verildiğini, mesleğinin terzilik olduğunu, artık hiçbir şekilde mesleğini ifa edemediğini, bir ömür boyu kolostomi torbası ile gezmek zorunda kaldığını, bu durumun davalıların kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 3.000,00 TL maddi tazminatın,1.578,07 TL tedavi masrafının ve yine 150.000,00 TL manevi tazminatın,.. için 30.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ....
+için 15.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsilini talep etmiştir.
 
 …
 
@@ -91,6 +99,8 @@ Davacı ... vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve
 
 ## Yargıtay 6. HD 2023/1677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919450400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -102,6 +112,8 @@ Davalı Davalı ... Sağlık Tesisleri Limited Şirketi cevap dilekçesinde; 11.
 Yargıtay (kapatılan) 15. Hukuk Dairesinin 23.05.2018 tarihli ve 2018/415 Esas, 2018/2123 Karar sayılı kararıyla, mahkemece alınan 13.03.2014 tarihli bilirkişi raporunda ilk onam formunun yetersiz olduğu, hastanın yani davacının yeterince aydınlatılamadığı, yapılmış operasyon sırasında yapılacak ameliyata daha titizlikle yaklaşılması gerektiğinin açıklandığı, bu durumun davalı doktorun davacıyı uyarı görevini yerine getirmediğini ortaya koyduğundan, mahkemece sorumluluğunun bulunmadığının kabulünün yerinde olmadığı, Mahkemece davalıların sorumlu olduklarının kabulü ile konusunda uzman bilirkişi heyeti oluşturularak davacının talep edebileceği maddi tazminat miktarının hesaplattırılması, uygun miktarda manevi tazminat miktarının belirlenip sonucuna göre karar verilmesi gereğine işaret edilerek kararın bozulmasına karar verilmiştir.
 
 ## Yargıtay 6. HD 2023/1483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917332800)
 
 Davacı vekili dava dilekçesinde özetle; davacının meme dikleştirme, alt bacak ve dudak dolgunlaştırma estetik operasyonlarının gerçekleştirilmesi için davalı doktor ile anlaştığını, operasyon için 22.000,00 TL ödeme yaptığını, istenilen sonucun elde edilemediğini, daha sonra 3 operasyon daha geçirmesine rağmen herhangi bir düzelme olmadığını, operasyon yerlerinin daha kötü bir hal aldığını, yapılan operasyonun hatalı olduğunu, yaşanan olaylar nedeniyle maddi ve manevi zarara uğradığını ileri sürerek uğramış olduğu 22.000,00 TL maddi 20.000,00 TL manevi tazminatın davalıdan tahsilini talep etmiş, maddi tazminat miktarı kadar davalının hesabına bloke konulmasına ve 10.000,00 TL geçici ödeme yapılmasına karar verilmesini talep etmiştir.
 
@@ -119,6 +131,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/1327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964627500)
+
 Davalı ...Ş. vekili; görevli mahkemenin Asliye Hukuk Mahkemeleri olduğunu, davanın zamanaşımı nedeniyle reddinin gerektiğini, doktorun davacının kendisine muayene olması ve devamındaki tedavi ve takip aşamalarında tıbbi sorumluluklarını yerine getirdiğini, ameliyat sonrası davacıya süreçle ilgili bilgilendirme yapıldığını, onam alınmaksızın herhangi bir işlem yapılmasının söz konusu olmadığını, davacıya oluşabilecek komplikasyonların açıklandığını, davacının gerekli özen gösterilmediği iddialarının gerçeği yansıtmadığını, Enfeksiyon Kontrol Komitesi tarafından inceleme yapıldığını ve herhangi bir olumsuz sonuca varılmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -130,6 +144,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ma
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/1266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906161800)
 
 Davacı vekili dava dilekçesinde özetle; davacının 2012 yılında geçirdiği bir operasyonla silikon taktırmak suretiyle göğüslerini büyüttüğünü ancak sonuçlarından rahatsız olunca göğsündeki silikonların çıkarılması için davalı hekim ile anlaştığını, davalı tarafından müvekkilinin silikonlarının çıkarılması işleminin yapılmadığını, eskileri çıkarılıp yerine yenileri konularak neredeyse eskisi kadar büyük bîr hale getirildiğini, ameliyatın yanlış planlanması nedeniyle göğüs uçlarının genişleyerek pembe renge dönüştüğü ve etrafında çıkık kocaman bir iz kaldığını, davalının hatası nedeniyle 28.04.2014 tarihinde yeniden ameliyat olmak zorunda kaldığını, davalının tedavinin başlangıcında müvekkilini aydınlatma yükümlülüğünü yerine getirmediğini, son olarak davacının yurt dışında bir kliniğe başvurarak silikonlarının çıkartıldığını, davalı hekimin taahhüt ettiği neticeyi gerçekleştiremediğini belirterek; davalı tarafından uygulanan hatalı ameliyatlar nedeni ile müvekkilinin uğradığı maddi zararlardan 35.000,00 TL ile yaşadığı üzüntü ve ruhsal çöküntü nedeni ile 250.000 TL manevi tazminatın 11/11/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep
 etmiştir.
@@ -148,6 +164,8 @@ Bu durumda mahkemece yapılacak iş; dosyanın İstanbul Üniversitesi Tıp Fak�
 
 ## Yargıtay 6. HD 2023/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897245300)
+
 Davalı vekili cevap dilekçesinde; davacının 2007 Ağustos ayında müvekkilinin muayenehanesine gelmiş olup yapılan muayene sonucu göğsünde bulunan fibroadenomun operasyon ile alınarak göğsüne protez takılmasına karar verildiğini, göğse yerleştirilen protezin büyük ve yanlış kullanılmadığı gibi cilt altına da konmadığını, mentor marka protezlerin dünyanın en iyi protezi olduğunu, ameliyat sonrası çekilen fotoğraflarda memelerinde herhangi bir morluk, şişlik ya da şekil bozukluğunun mevcut olmadığını, davacının en son 26/09/2007 tarihinde kontrole geldiğini, en son kontrolden 1,5 sene sonra 03.03.2009 tarihinde kist şikayetiyle geldiğinde ise sağ ve sol memede kistler tespit edildiğini, kendisinden ultrasonografi istendiğini ancak hastanın bir daha gelmediğini, protezlerin kas altına konduğunu, kistlerin meme dokusunda olup protezler ile ilgili olmadığını, davacının, müvekkilinin ameliyatı gerçekleştirmiş olduğu 08/08/2007 tarihinden sonra 2010 yılında doktor ... ...'na iki kez ve aynı doktora üçüncü kez ameliyat olduğunu bu ameliyatlar protez konması, protez koyma işlemi yönünden her hangi bir sakınca olmadığını gösterdiğini, ayrıca doktor ... ... tarafından yapılan 3 ameliyattan
 sonra müvekkilimin davacıya yaptığı ameliyatların tarafsız bir bilirkişi tarafından değerlendirilmesinin mümkün olmadığını çünkü bu durumdan sonra yapılacak değerlendirmelerin müvekkili tarafından yapılan ameliyat sonuçları değil doktor ... ... tarafından 2010 ve 2011 yılında yapılan toplam 3 ameliyatın sonucunu göstereceğinin, öncesinde alınan bir doktor raporu olmadığından dava dilekçesinde beyan edilen hususların ispat edilmesinin mümkün olmadığını belirterek, usul ve yasaya aykırı olarak haksız yere dava ikame eden davacının davasının reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -160,6 +178,8 @@ Yargıtay 15. Hukuk Dairesi 26.11.2018 tarih ve 2018/4621 Esas, 2018/4686 Karar 
 Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894612300)
 
 Davacı vekili dava dilekçesinde; müvekkili ...'nın, küçük ...'nın annesi olup gebelik takibinin dava dışı Dr. ... tarafından yapıldığını, anılan doktorun Tıbbi Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta poliçesinin 16.03.2020-16.03.2021 tarihlerinde geçerli olmak üzere davalı tarafından düzenlendiğini, sigortalı doktorun gebelik takibinde davacı anneyi down sendromunu tespit eden testler, doğruluk oranları, alternatif tespit seçenekleri ve bunların reddedilmesi halinde ortaya çıkacak riskler konusunda usulünce aydınlatmayarak küçük ...'nın down sendromlu olarak doğmasına sebebiyet verdiğini, Yargıtayın down sendromunu teşhise yönelik imkanlar konusunda hastayı aydınlatmayan doktorun sorumlu olacağını kabul ettiğini ileri sürerek fazlaya dair talep ve dava hakkı mahfuz kalmak kaydıyla, müvekkili küçük ... için 450.000,00 TL iş göremezlik (bakıcı ücreti dahil maddi) tazminatı, 40.000,00 TL manevi tazminat, müvekkili ... için 20.000,00 TL manevi tazminat olmak üzere toplam 510.000,00 TL tazminatın dava tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -179,6 +199,8 @@ Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının "davanın g
 
 ## Yargıtay 3. HD 2023/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980231500)
+
 Davacılar,... 14. Asliye Ticaret Mahkemesine verdikleri dava dilekçesinde, on beş aylık bebeklerinin cinsel organının şişmesi üzerine...
 
 …
@@ -196,6 +218,8 @@ Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871557800)
+
 Davacı vekili, müvekkili...'nın hamileliği boyunca Dr. ... tarafından takip edildiğini, davalının doktorun zorunlu mali sorumluluk sigortacısı olduğunu, doktorun genel olarak tıbbi kötü uygulaması sonucu down sendromunun hamilelikte teşhis edilemediğini ve müvekkillerinin çocuğu küçük ...'in down sendromlu olarak doğduğunu ileri sürerek, toplam 130.000,00 TL tazminatın davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -210,7 +234,9 @@ Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının "davanın g
 
 ## Yargıtay 11. HD 2022/6669 K.
 
-Davacılar vekili; müvekkili Nimet Güler'in hamileliği sürecine ilişkin olarak davalı ...Ş.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826190300)
+
+Davacılar vekili; müvekkili ...'in hamileliği sürecine ilişkin olarak davalı ...Ş.
 
 …
 
@@ -224,6 +250,8 @@ Somut olayda mahkemece, davalı sigortalısının aydınlatma yükümlülüğün
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabulü kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/4162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774181500)
 
 Davacılar; bebek sahibi olabilmek için davalı ... (A.Ş.nin işlettiği) ... Merkezi'ne başvurduklarını, üç başarısız denemeden sonra evlat edinmeyi düşünmeye başladıklarını, bu aşamada davalı doktorun kendilerine ...
 

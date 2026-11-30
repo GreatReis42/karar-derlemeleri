@@ -156,7 +156,7 @@ Davacı vekili dava dilekçesinde; davalı yüklenici ... İnş. Ltd.
 
 …
 
-Davalı arsa sahibi Mehmet Beşir Topra cevap dilekçesinde; yüklenicinin inşaatı süresinde tamamlamaması nedeniyle arsa payı karşılığı inşaat sözleşmesinin karşılıklı feshedildiğini ve inşaatın yapımının başka bir yükleniciye devredildiğini beyan ederek davanın reddini istemiştir.
+Davalı arsa sahibi ... cevap dilekçesinde; yüklenicinin inşaatı süresinde tamamlamaması nedeniyle arsa payı karşılığı inşaat sözleşmesinin karşılıklı feshedildiğini ve inşaatın yapımının başka bir yükleniciye devredildiğini beyan ederek davanın reddini istemiştir.
 
 …
 
@@ -172,7 +172,7 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862239600)
 
-Davalı ... cevap dilekçesinde; dava konusu inşaatın yapımında davacı ile kendisinin üzerine düşen görevi yerine getirdiğini, müteahhitin de işi bitirdiğini, davacının 11 nolu bağımsız bölüme hak kazandığını, ancak buna rağmen arsa sahibi ve İsmail Türkeri'nin 11 nolu bağımsız bölümü davacıya vermediklerini, açılan davayı itiraz etmediğini, bu hali ile davayı kabul ettiğini savunmuştur.
+Davalı ... cevap dilekçesinde; dava konusu inşaatın yapımında davacı ile kendisinin üzerine düşen görevi yerine getirdiğini, müteahhitin de işi bitirdiğini, davacının 11 nolu bağımsız bölüme hak kazandığını, ancak buna rağmen arsa sahibi ve ...'nin 11 nolu bağımsız bölümü davacıya vermediklerini, açılan davayı itiraz etmediğini, bu hali ile davayı kabul ettiğini savunmuştur.
 
 …
 

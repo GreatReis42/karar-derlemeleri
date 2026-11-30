@@ -58,7 +58,7 @@ SONUÇ:Yukarıda (1.) bentte belirtilen nedenle davalı vekilinin sair temyiz it
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16615200)
 
-Mahkemece, işin %58 seviyesinde gerçekleştirildiği sözleşme adi yazılı olup geçersiz ise de işe başlanmakla geçerli hale geldiği gerekçesiyle akdin feshine, cezai şart isteminin reddine, 30.673,00 YTL kira alacağının davalıdan tahsiline karar verilmiş, karar Mehmet Ozan vekilince temyiz edilmiştir.
+Mahkemece, işin %58 seviyesinde gerçekleştirildiği sözleşme adi yazılı olup geçersiz ise de işe başlanmakla geçerli hale geldiği gerekçesiyle akdin feshine, cezai şart isteminin reddine, 30.673,00 YTL kira alacağının davalıdan tahsiline karar verilmiş, karar ... vekilince temyiz edilmiştir.
 
 …
 

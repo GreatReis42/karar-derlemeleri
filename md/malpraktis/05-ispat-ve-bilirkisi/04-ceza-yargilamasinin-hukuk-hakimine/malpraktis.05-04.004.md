@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2017/2595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345229200)
+
 Davalı, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, davanın kabulüne karar verilmiştir.
@@ -33,6 +35,8 @@ TBK’nun 74. ( BK’nun 53. ) maddesi uyarınca hukuk hakimi, ceza mahkemesinin
 SONUÇ : Temyiz edilen kararın yukarıda (2/a-b) sayılı bentte gösterilen nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/12988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226577100)
 
 Davacılar, davalı doktorun doğum sırasında sorun olmasına rağmen sezeryan yapmayıp normal doğumda ısrarcı olmasıyla bebeğin beynine oksijen gitmemesi sonucu bebeğin özürlü olduğunu, buna davalı doktorun sebebiyet verdiğini ileri sürerek maddi ve manevi tazminat istemişlerdir.
 
@@ -49,6 +53,8 @@ Dosya kapsamı incelendiğinde, davalı doktorun, davaya konu eylemi ile ilgili 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2016/10944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269150700)
 
 Davacı idare; davalının ... Çocuk Hastanesinde görevli doktor olduğunu, yüksek ateş şikayeti ile getirilen dava dışı bebeğin muayenesinin davalı doktor tarafından yapılarak evine gönderildiğini, ilerleyen saatlerde bebeğin ateşinin yükselmeye devam ettiğini ve neticesinde yaşamını yitirdiğini, bebeğin yakınları tarafından ... 1.
 
@@ -68,6 +74,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle davalı yararı
 
 ## Yargıtay 13. HD 2016/8502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224359800)
+
 Davacılar, 22.10.1985 doğumlu ...' ın normalin üstünde bir zekaya sahip olduğunu ve ileri derecede kimya bilgisinin olduğunu, 12.10.2004 tarihinde evde kimya çalışmaları sırasında siyanür zehirlenmesine maruz kalması üzerine acilen davalı şirkete ait özel hastaneye kaldırıldığını, burada kendileri tarafından siyanür zehirlenmesi olduğu söylenmesi üzerine acilen müdahale edildiğini 5 saat ...' nın komada kaldığını sonradan şuurunun açıldığını ve 2 gün sonra MR ve tomografi çekilmeden beyninde hiçbir hasar olmadığı sadece psikolojik tedavi önerilerek davalılar tarafından taburcu edildiğini, psikolojik tedavi için dava dışı ...ne yatırıldığını burada durumunun daha da ağırlaşması üzerine dava dışı ...' ne götürüldüğünü, yapılan tetkikler sonucunda konuşma ve yürüme zorluğunun beyin hasarından dolayı oluştuğunu, ...' da sekonder parkinsonizm hastalığının geliştiğinin bildirildiğini, bu hastalığın toksik zehirlenmeye bağlı olarak yoğun bakım sırasında siyanür antidotları kullanılması gerekirken kullanılmaması, oksijen çadırına alınması gerekirken alınmaması yani uygulanan yanlış tedavi sonucu oluştuğunu ...' ın halen tedavisinin yurtdışında sürdürüldüğünü, tedavi için bir çok gider
 yapıldığını, iş gücü kaybının oluştuğunu, ... ile birlikte davacı olan anne ve babanında gerek maddi gerekse manevi yönden çok zor sıkıntılar yaşadıklarını ileri sürerek davacı ... için 100.000.00.TL maddi ve 150.000.00.TL manevi tazminat ile davacı anne ve baba içinde ayrı ayrı 100.000.00.TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına
 
 ## Yargıtay 20. HD 2016/5334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231594100)
+
 Taraflar arasında görülen dava sırasında davalı vekili tarafından 04.01.2016 tarihli dilekçe ile özetle; \[...davacıların 2006 yılının ocak ayında davalı hekimin yaptığı ameliyatta hatasının olduğundan bahisle maddi ve manevi tazminat davası açtıkları, aynı olay nedeni ile davalı hekim hakkında açılan ceza davasında beraat kararı verildiği ve bu kararın Yargıtay denetiminden geçerek kesinleştiği, tazminat davası kapsamında; hekimin kusurunun bulunmadığının tespiti için Adli Tıp İhtisas Kurulu, Adli Tıp Genel Kurulu, Karadeniz Teknik Üniversitesi Öğretim Üyeleri ve Gazi Üniversitesi öğretim üyelerinden oluşan bilirkişi kurulundan alınan raporlarla dava konusu olayın aydınlandığı, dosyada mevcut raporlar arasında çelişki olmadığı, raporların olayı aydınlatacak nitelikte olduğu, buna karşın hâkimin zaten dosya arasında olan bir kısım belgeleri tekrar hastaneden istemeye yönelik ara karar kurup dosyanın yeniden bilirkişiye tevdiine karar verdiği, hâkimin karar vermekten imtina ettiği, hakkın yerine getirilmesinden kaçındığı, her bir celse arasındaki sürelerin uzun tayin edildiği,...] gerekçeleri ile reddi hâkim talebinde bulunulmuştur.
 
 …
@@ -93,6 +103,8 @@ Taraflar arasında görülen dava sırasında davalı vekili tarafından 04.01.2
 Hâkimin reddi için ileri sürülen sebepler işin esası yönünden temyiz sebebi olup, HMK’nın 36. maddesinde tanımı yapılan sebeplerden değildir. Açıklanan nedenlerle yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2016/4678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219412200)
 
 Davacı, davalı hastanede diğer davalı doktor eliyle bel fıtığı ameliyatı olduğunu, ameliyat sonrasında bacaklarının felç kaldığını, doktor hatası nedeniyle uğradığı bu zarardan davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi, 70.000,00TL manevi tazminatın davalılardan faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 12.10.2015 tarih, 2015/28051
 
 ## Yargıtay 17. HD 2016/3200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227281000)
+
 Davacı vekili, müvekkiline ait yabancı plakalı araca davalıların sürücüsü ve hisseli malikleri olduğu aracın alkollü ve kusurlu olarak çarpması sonucu araç içindekilerinin yaralandığını, davalı araç sürücüsünün müvekkili ve eşine karşı taksirle yaralamadan ceza aldığını, kaza nedeniyle manevi çöküntüye uğradığını, araçta 35.000 TL hasar meydana geldiğini, bunun 17.500 TL'sinin davalı aracın dava dışı sigorta şirketi tarafından karşılandığını, 6.000 TL değer kaybı olduğunu, 6 gün ücretsiz izin alan müvekkilinin 623,28 Euro (1.500 TL) zarara uğradığını beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla 25.000 TL maddi, 5.000 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle davalılardan tahsilini talep etmiştir.
 
 …
@@ -120,6 +134,8 @@ Davacı ...'in davaya konu olay sonucu basit tıbbi müdahale ile giderilebilece
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/15039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162757200)
 
 Davacı vekili, davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı olduğu aracın, müvekkilinin sevk ve idaresindeki motosiklete çarparak müvekkilinin yaralanmasına sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL maddi (iş gücü kaybı, araç hasarı, yol ve tedavi gideri) ve 15.000,00 TL manevi tazminatın (sigorta şirketi poliçe limiti kapsamında sorumlu olacak şekilde) 29.04.2009 kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -136,6 +152,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 4. HD 2015/12852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183321200)
+
 Davacı, kendisini kasten yaralayan ve tehdit eden davalının bu fiilleri nedeniyle manevi tazminat talep etmiştir.
 
 Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
@@ -149,6 +167,8 @@ Dava konusu olay nedeniyle, davalının yaralama ve tehdit fiilinden dolayı yar
 SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/10447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173767200)
 
 Davacılar, murisleri ...'in 26.2.2005 tarihinde rahatsızlanıp davalı hastaneye yatırıldığını, yapılan kusurlu müdahale nedeniyle henüz 48 yaşındaki yakınlarını 10 gün içinde kaybettiklerini ileri sürerek, davacılardan ... için 1.500 er TL maddi tazminat ile davacı eş ...için 20.000 TL kızı... için 15.000 TL oğlu ... için 15.000 TL diğer evlatları ... için 10.000 er TL manevi tazminatın müteselsilen davalılardan alınmasına karar verilmesini istemiş, sonrasında ıslah dilekçesi ile maddi tazminat taleplerini arttırmışlardır.
 
@@ -168,6 +188,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacılar yara
 
 ## Yargıtay 13. HD 2015/10393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173593700)
+
 Davacılar, çocukları ..'ın davalıya ait ...Çocuk Evinde davalının bakım ve gözetiminde iken parmağının sıkışarak koptuğunu, davalının gereken dikkat ve özeni göstermemesi nedeniyle 4 yaşındaki.... ve kendilerinin büyük acılar çektiğini ileri sürerek her bir davacı için 10.000,00-TL olmak üzere toplam 30.000,00-TL manevi tazminatın, olay tarihinden itibaren işleyen faiziyle birlikte davalıdan tahsiline karar verilmesini istemişlerdir.
 
 Davalı, olayın bir kaza olduğunu, ihmal ve kusurunun bulunmadığını, çocuğun parmağında küçük bir sıyrık olduğunu ve tamamen iyileştiğini, basit müdahale ile giderilebilecek nitelikte bulunduğunu savunarak davanın reddini dilemiştir.
@@ -182,6 +204,8 @@ Hal böyle olunca mahkemece, zararın yoğunluğu, davalının pişmanlığı vb
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/7614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94775500)
 
 Dava, haksız fiile dayalı manevi tazminat istemine ilişkindir.
 
@@ -199,6 +223,8 @@ SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle
 
 ## Yargıtay 4. HD 2013/15402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/263080300)
+
 Davacı, davalıların kendisini darp ettiğini beyanla, uğranılan zararın davalılardan tazminini talep etmiştir.
 
 Davalılar, ceza kararının temyiz edilmeksizin kesinleştiğini ve esas kendilerinin mağdur olduğunu beyanla açılan davanın reddini savunmuşlardır.
@@ -212,6 +238,8 @@ Davaya konu olayda, ... Sulh Ceza Mahkemesi 29/07/2010 tarih, 2010/187 Esas ve 2
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/6202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515375700)
 
 Davacılar vekili, davalıların sürücüsü ve işleteni ile trafik sigortacısı oldukları aracın 28.11.2003 tarihinde neden olduğu trafik kazası sonucunda müvekkillerinin yaralandığını, davacılardan ... ’ın kalça kemiğinin kırıldığını, ona bakıcı tutmak zorunda kalındığını ve davalı sürücünün tam kusurlu olduğunu belirterek davacı Şükriye için 5.000,00 TL maddi ve 2.000,00 TL manevi, diğer davacı ... için 2.000,00 TL maddi ve 2.000,00 TL manevi tazminatın faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -229,6 +257,8 @@ SONUÇ; Yukarıda (1) sayılı bentte açıklanan nedenlerle davacılar vekilini
 
 ## Yargıtay 13. HD 2013/4018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539118300)
+
 Davacı, geçirdiği trafik kazası sonucunda bacağının kırıldığını ve ameliyat olduğunu, kontrollerinin davalı hastanede görevli davalı doktor tarafından yapıldığını, platinleri çıkarılırken bacağının tekrar kırıldığını, yeniden ameliyat olmak zorunda kaldığını, yanlış tedavi nedeniyle bacağının kısaldığını, sakat kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 100.000-TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -243,6 +273,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının temyiz eden davacı
 
 ## Yargıtay 4. HD 2013/1854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262101100)
+
 Davacı, eşi olan davalının evlilik birliğinin devamı sırasında kendisini öldürmeye teşebbüs etmesi ve ağır şekilde yaralaması nedeniyle maddi ve manevi tazminat istemiştir.
 
 Davalı, taraflar arasında görülen boşanma davasında da aynı nedenden tazminat istendiğini ve hüküm altına alındığını, dosyanın Yargıtay'da olduğunu aynı konuda derdest dava bulunduğunu savunmuştur.
@@ -254,6 +286,8 @@ Dosyadaki belgelerden, davalı kocanın davacı karısını tahrik altında basi
 SONUÇ : Temyiz olunan kararın yukarıda gösterilen nedenlerle davalı yararına BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 07/02/2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 22. HD 2012/18244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851800100)
 
 Davalı işveren, 22.02.2010 tarihindeki olaylar sebebiyle dava açıldığını 24 Nisan 2010 tarihinde işyeri servisini yapan firma yetkilisinin getirdiği dava dosyası suretinden öğrendiklerini, bu dosyada 22.02.2010 tarihinde grev esnasında fabrikalarında greve katılmayan çalışan işçileri hedef alan, fabrikalarının işçilerini taşıyan servis araçlarının işçiler otobüse bindiği esnada taşlanması ve işveren vekilide dahil küfürler edilmesi ve sloganlar atılması ve çalışanlarının yaralanması olayı ile ilgili olarak yapılan inceleme sonucunda davacının bu olayda yer aldığı, olay tarihindeki polis tutanakları, kamera kayıtları ile tespit edildiğini, bu sebeplerle iş sözleşmesinin 4857 sayılı İş Kanunu'nun işverenin derhal fesih hakkı başlıklı 25. maddesinin II. bendinin (b), (d), (e), (ı) fıkraları gereğince bildirimsiz ve tazminatsız olarak 29.04.2010 tarihinde fesih edildiğini belirterek, davanın reddine karar verilmesi gerektiğini savunmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113864300)
+
 Davacılar vekili dava dilekçesinde; 07.09.2016 tarihinde dava dışı.....ın idaresindeki aracı ile davacının kullandığı motosiklete çarpması sonucunda yaralamalı trafik kazası meydana geldiğini, kazanın meydana gelmesinde davalı ... şirketine sigortalı aracın sürücüsü.....ın kusurlu olduğunu, her ne kadar kaza tespit tutanağında davacıya asli kusur verilmiş ise de kazanın meydana gelmesinde diğer araç sürücüsünün kusurlu olduğunu, kaza neticesinde davacının basit tıbbi müdahale ile giderilemez şekilde yaralandığını, kazaya sebep olan aracın davalı ...
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Davacılar vekilinin tüm temyiz itirazlarının reddiyle temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019217900)
 
 Davacılar vekili; müvekkili ...'in 15.04.2014 tarihinde dava, doktor gözetiminde davalı hastaneden doğduktan sonra akabinde 6 gün boyunca yoğun bakım ünitesinde kaldığını, davalıların müvekkilinin15.04.2014 ile 21.04.2014 tarihleri arasında davalı hastanenin yoğun bakım ünitesinde steril bir ortamda kalmasını ve dış etkilere kapalı bir ortamda gözetim altında tutulmasını temin etmesinin gerekmesine rağmen bu şartları temin edememesi, uzman tabipler görevlendirerek tedavi ettirmemesi nedeniyle ve yine davalı Dr....'ın da müvekkilinin ailesine gerekli bilgileri vermemesi, müvekkiline rahatsızlığının tedavisi için gerekli tedavileri uygulamaması, müvekkilinin alınan kan değerlerinde CRP değeri devamlı arttığı halde bu durumun tedavisini yapmaması, CRP değerinin düşürülmesi için alınması gerekli tedbirleri almaması, menenjit mikrobunun tedavisi hususunda geç kalması nedeniyle kusurlu olduğunu belirterek müvekkilinde (...) oluşan işgücü kaybı nedeni ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107 nci madde hükümleri gereğince şimdilik 5.000,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar
 verilmesini, müvekkilinde (...) meydana getirdiği manevi zararların tazmini için özellikle müvekkilinin yaşının da göz önünde bulundurulmak sureti ile 100.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tazminine karar verilmesini talep etmiştir.
@@ -54,6 +58,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; bi
 Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017025200)
 
 Davacılar vekili karşı dava dilekçesinde; müvekkillerinden Prof. Dr. ... ...'ın diyabet alanında çalıştığını, 2005 yılında başlanan dava konusu eserin bilgisayar programına dönüştürme projesi çalışmalarına diğer müvekkillerinin de kendi konuları ile ilgili katkıda bulunduklarını, üç kişilik tıp ekibi olarak devam eden çalışmalar sonucunda 24 ana ve 414 alt bölümden oluşan eserin ortaya çıktığını, müvekkillerinden Prof. Dr. ... ...'ın Kadıköy 26.
 
@@ -75,6 +81,8 @@ Davacılar- karşı davalılar vekilinin temyiz itirazlarının kabulü ile Mahk
 
 ## Yargıtay 3. HD 2024/516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011083300)
+
 Davalılar vekili; davacı ...’e yapılan tıbbi müdahalelerin tıbba ve fenne uygun olduğunu, erken doğumdan kaynaklanan komplikasyonlardan müvekkillerinin sorumlu olmadığını, müvekkil doktorların olayın başından beri bebeğin her durumunu bebeğin ailesi ile paylaştığını, vekâlet akdinin gereği olarak hasta yakınlarına tüm bilgilerin eksiksiz verildiğini, hastanın göz muayenesinin daha ilk yatışında planlandığını ancak ne yazık ki bu tip riskli bebeklerde görülebilecek en ağır durumlardan biri olan intrakranial kanamanın gerçekleşmesi, hastanın ikinci kez yoğun bakıma yatırılmasının göz muayenesinin gerçekleşmesini engellediğini, zira müvekkillerinin öncelikli amacının bebeğin hayatta kalmasını sağlamak olduğunu, yoğun bakımda kaldığı süre zarfında göz muayenesinin elde olmayan tıbbi sebepler nedeniyle yapılamadığını, müvekkillerinin sonuç sorumluluğu olmadığını, istenen manevi tazminatın fahiş olduğunu, tıbbi teşhis ve tedavilerinin yürütülmesinde müvekkil hekimlerin ve müvekkil hastaneye hiçbir kusurun yüklenemeyeceğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -92,6 +100,8 @@ Ve davalı ... yönünden bebeğin uygun zamanda muayene edilmesini sağlamayan 
 
 ## Yargıtay 3. HD 2024/485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015063700)
+
 Davacı vekili; 24.10.1974 doğumlu olan davacının 10.10.2008 tarihinde kist operasyonu için davalı ... hastanesinde davalı doktor ........., tarafından yapılacak ameliyat öncesi anestezi ilacının verilmesi sırasında yüzü ve vücudunun kızarmaya başladığını, nefesinin kesildiğini, solumunun suni aparatlarla yerine getirildiğini, ameliyatın ertelendiğini, olaydan hemen sonra çekilen MR ile beynin oksijensiz kaldığının ve boyun sapındaki 4 damardan üçünde damar diseksiyonu meydana geldiğinin tespit edildiğini, davalı doktor...'in yönlendirmesiyle ambulansla diğer davalı...Hastanesine gönderildiğini, bu hastanedeyken sağ kulağının hiç sol kulağının çok zor duyduğunu fark ettiğini, davalı...hastanesinde işitme kaybı için yüksek basınç testinin uygulanmadığını, gelinen süreçte davacının boyun damarlarının üçünün iyileştiğini birini ise vücudun tamamen tıkayarak yok ettiği, sağ kulağının hiç duymadığını, sol kulağının cihaz takılırsa 3-5 desibel duyduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 200.000,00 TL manevi, şimdilik 20.000,00 TL maddi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -107,6 +117,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usuli Muhakemeleri Kanunu’nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017882200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -125,6 +137,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021492300)
+
 1\.
 
 …
@@ -140,6 +154,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; A
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033196800)
 
 Davalı vekili; davacı ...'nin şirket hastanesinde prematüre bir bebek dünyaya getirdiğini ve doğumdan sonra sağlıklı bir şekilde taburcu edildiğini, prematüre bebeğin gelişme geriliği nedeniyle daha sonra yoğun bakıma alındığını ve uzun süre tedavi gördüğünü, 1360 gram ağırlığında doğan bebekte beyin içi kanama ve devamında hidrosefali olayının geliştiğini, bu üzücü gelişmelerde hastane ile hekimlerin kusur, ihmal ve hatalarının bulunmadığını savunarak davaların reddini dilemiştir.
 
@@ -157,6 +173,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428 inci maddesi gere�
 
 ## Yargıtay 3. HD 2024/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005714300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -172,6 +190,8 @@ Dairemizin 03.02.2021 tarihli ve 2020/7370 E., 2021/804 K. sayılı ilamıyla; d
 Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005741900)
 
 Davacı vekili; 21.11.2011 tarihinde davacının boyun ağrısı şikayeti nedeniyle davalı hastaneye başvurduğunu ve nöbetçi doktorun onayıyla hemşire tarafından kendisine iğne yapıldığını, iğnenin kalçadan enjekte edilmesi sırasında büyük bir acı hissettiğini, devamında da ayağında ağrı ve uyuşmanın sürdüğünü, başka bir sağlık kurumunda yapılan muayene neticesinde yapılan iğnenin kalça ve uyluk düzeyinde siyatik sinir yaralanmasına neden olduğunu öğrendiğini, bu rahatsızlık nedeniyle çok sıkıntı ve acı çeken davacının tedavisine devam edildiğini, bu rahatsızlık nedeniyle işlerini de ifa edemediğini, maddi ve manevi zarara uğradığını ve ortaya çıkan bu sonucun davalının kusuru nedeniyle oluştuğunu ileri sürerek; fazlaya dair haklarını saklı tutmak suretiyle 1.000,00 TL maddi ve 30.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 16.03.2023 tarihli ıslah ile birlikte maddi tazminat talebini 156.408,28 TL'ye yükseltmiştir.
 
@@ -189,6 +209,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2024/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011206000)
+
 Yargıtay (Kapatılan) 13.
 Hukuk Dairesinin 14.01.2020 tarihli ve 2018/6045 E., 2020/98 K. sayılı ilamıyla; yargılama sırasında Yüksek Sağlık Şurasından raporlar alındığı, raporlarda davalı doktor ile hastanenin herhangi bir kusuru olmadığı belirlenmiş ise de; anılan raporların taraf iddialarını yanıtlayacak ve davalı doktorun teşhis ve tedavide yeterli özen ve dikkati gösterip göstermediğini ortaya koyacak nitelikte yeterli açıklamayı içermediği, olayda davalıların kusurlu olup olmadığının tespiti için bu raporlara dayanılarak hüküm kurulamayacağı, nitekim davacı tarafça bu raporlara itiraz edildiği, o halde mahkemece, doğum öncesindeki muayene ve tedavilere ilişkin tüm bilgiler, kayıtlar ilgili hastaneden celp edilerek üniversitelerin tıp fakültelerinde görevli öğretim üyelerinden kadın hastalıkları ve doğum konusunda uzman, akademik kariyere sahip üç kişilik bilirkişi kurulundan, davalı doktorun doğum esnasında aldığı kararlar, özellikle doğum haftası ve bebeğin kilosu dikkate alınarak normal doğum için yeterli şekilde aydınlatıp aydınlatmadığı, hastaneye yatırıldığından sonraki saat 16:00 ile 18:00 saatleri arasında anne ve bebeğin takibinin düzenli olarak yapılıp yapılmadığı, normal doğumun
 gerçekleşmesi için uygulanan ilaçların ve yöntemlerin tıbben uygun olup olmadığı, doğum saati ve tüm aşamalar birlikte değerlendirildiğinde doktorun sezeryan kararı almasında bir gecikme olup olmadığı konularında, nedenlerini açıklayıcı, davacı iddialarını karşılayacak şekilde taraf, mahkeme ve Yargıtay denetimine elverişli rapor alınarak, sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulmuş olmasının usul ve yasaya aykırı olduğu gerekçesiyle kararın bozulmasına karar verilmiştir.
@@ -198,6 +220,8 @@ gerçekleşmesi için uygulanan ilaçların ve yöntemlerin tıbben uygun olup o
 Davacılar vekilinin karar düzeltme talebinin kabulü ile Dairece verilen 21.03.2023 tarihli ve 2022/5015 Esas, 2023/691 Karar sayılı onama ilamının kaldırılarak Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/12018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118793600)
 
 Davalı vekili cevap dilekçesinde, maluliyet raporunun kabul edilemez olduğunu zira kaza ile illiyet bağı olmadığını, tazminat hesabının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz esasına göre yapılması gerektiğini, geçici iş göremezlik tazminatından sorumlu olmadıklarını, rapor ücretinden sorumlu olmadıklarını, avans faizi talep edilemeyeceğini , davacı lehine vekalet ücretinin nispinin 1/5'i oranında verilebileceğini beyanla davanın reddi gerektiğini savunmuştur.
 
@@ -210,6 +234,8 @@ Açıklanan nedenlerle; davacının kazadaki yaralanmasına ilişkin olup da dos
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/8193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006869300)
 
 Davacılar vekili dava dilekçesinde; davalı ...'ın 12.04.2011 tarihinde ... adına kayıtlı, davalı ... nezdinde ...
 
@@ -226,6 +252,8 @@ Ancak kaza epikriz raporunda ve dosya kapsamında alınan raporlarda davacının
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle, davacılar vekilinin davacı ... yönünden temyiz itirazının kabulü ile temyiz olunan İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2023/7621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929860000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın husumetten reddine karar verilmiştir.
 
@@ -246,6 +274,8 @@ Daire mahkemece, bozmaya uyulduğu halde bozmanın gereğinin yerine getirilmedi
 Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/7614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932870900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne dair karar verilmiştir.
 

@@ -253,7 +253,7 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 
 …
 
-Bilindiği üzere, arsa payı karşılığı inşaat sözleşmesinin dönme veya fesihle sona erdirilmesi için, ya tarafların iradelerinin bu konuda birleşmesi, ya da feshin mahkeme kararıyla hüküm altına alınması gerekmektedir. Somut olaydaki istekler, dönmenin sonuçlarına ilişkin olduklarından, öncelikle bu konunun açığa kavuşturulması gerekmektedir. Uyuşmazlığa bu yönden bakıldığında ise, 10.05.2011 tarihli arsa payı karşılığı inşaat sözleşmesinde taraf olduğu halde, sözleşmenin feshini bildiren anılan ihtarnamede adı yer almayan paydaşlardan Kadriye Yıldız isimli şahsında sözleşmede taraf olduğu anlaşılmaktadır. O nedenledir ki, bulunulan aşama itibariyle sözleşmenin dönme ile sona erdirilmesi mümkün değildir.
+Bilindiği üzere, arsa payı karşılığı inşaat sözleşmesinin dönme veya fesihle sona erdirilmesi için, ya tarafların iradelerinin bu konuda birleşmesi, ya da feshin mahkeme kararıyla hüküm altına alınması gerekmektedir. Somut olaydaki istekler, dönmenin sonuçlarına ilişkin olduklarından, öncelikle bu konunun açığa kavuşturulması gerekmektedir. Uyuşmazlığa bu yönden bakıldığında ise, 10.05.2011 tarihli arsa payı karşılığı inşaat sözleşmesinde taraf olduğu halde, sözleşmenin feshini bildiren anılan ihtarnamede adı yer almayan paydaşlardan ... isimli şahsında sözleşmede taraf olduğu anlaşılmaktadır. O nedenledir ki, bulunulan aşama itibariyle sözleşmenin dönme ile sona erdirilmesi mümkün değildir.
 
 …
 

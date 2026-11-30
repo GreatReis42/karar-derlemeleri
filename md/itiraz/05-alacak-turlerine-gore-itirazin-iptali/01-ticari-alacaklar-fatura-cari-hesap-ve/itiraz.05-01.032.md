@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171005900)
+
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dosyanın yapılan incelemesinde itirazın iptali davasının hak düşürücü süre içerisinde açıldığı, BA , BS kayıtlarının, icra dosyasının celp edildiği, dosyada delillerin toplandığı, mali müşavir bilirkişi ...'dan rapor ve ek rapor alındığı, raporun denetime elverişli olduğu, davacının 2016-2017-2018 ve 2019 yılı ticari defterlerinin lehine delil niteliğinde olduğu, davalının rapor ve ek raporda ticari defterlerini ibraz etmediği, davacı tarafça ürün satışına ilişkin davalı tarafa 9 adet fatura düzenlendiği, bu faturalardan 7 adetinin davalı tarafça bildiriminin yapıldığı, tarafların ba ve bs bildirimlerinin uyumlu olduğu, 2 adet faturanın ise bildirim sınırı altında kalması sebebiyle bildiriminin yapılamadığı, her iki şirket arasında organik bağın bulunduğu, davalı tarafın ba bildiriminde bulunduğu malların karine olarak kendisine teslim edildiğinin kabulünün gerekeceği aksi hususun davalı tarafça ispatının gerektiği ispat etmesi gerektiği, bildirimi yapılamayan iki faturadan sonrada taraflar arasındaki ticari ilişkinin devam ettiği ve diğer faturaların BA bildirimi ile
 bildirilmesi de dikkate alınarak davacı tarafın 9 adet faturaya konu ürünü davalıya teslim ettiği ve ücrete hak kazandığı değerlendirilerek davanın kabulüne, ..." karar verilmiştir.
@@ -58,6 +60,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 14. HD 2025/1103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160538900)
+
 Asliye Ticaret Mahkemesine talimat yazılmış ve davalının ticari defterlerini ibraz etmemesi nedeniyle inceleme yapılmadığı anlaşılmıştır. Mahkemece alınan bilirkişi raporunun 5.sayfasının 4.maddesinde satım konusu emtiaların sevk irsaliyesi ile davalıya teslim edildiği belirlenmiştir. Davacı, sözleşmeden kaynaklanan edimini yerine getirerek emtiayı davalıya teslim etmiştir. Bu aşamadan sonra davalının HMK'nın 190 ve TMK'nın 6. maddesine göre ödeme olgusunu veya ödeme yapılmasına gerek bulunmadığını usulüne uygun delillerle kanıtlaması gerekmektedir. Davalı vekili ödeme olgusuna dayanıp kanıtlamamış, aksine emtianın tam olarak teslim edilmediğini savunmuştur. Ancak yukarıda belirtildiği üzere, davacının ticari defterleri üzerinde inceleme yapan bilirkişi raporundaki tespitlere göre, emtianın sevk irsaliyesi ile davalıya teslim edildiği anlaşılmıştır. Davacı teslimi kanıtlayıp, davalı ödemeyi veya emtiada ayıp bulunduğunu kanıtlamadığından mahkemece davanın kabulüne karar verilmesi yerindedir. İlk derece mahkemesince tarafların sunduğu deliller toplanmış ve hukuki dinlenilme imkanı sağlanmıştır.
 Davalının ticari defterlerini mahkemeye veya talimat mahkemesine ibraz etmemesi nedeniyle inceleme yapılamamıştır. Hukuk yargılamasında davalının dayandığı defterin mahkemece cebri şekilde inceleme imkanı bulunmaktadır. Ticari defterin ibraz edilmemesinin sonuçları mahkemece davalıya ihtar edilmesine rağmen ticari defterler inceleme için sunulmamıştır. Bu nedenle mahkemece davalının defterlerinin incelenmemesi yerindedir. İİK'nın 67/2. maddesine göre itirazın iptali davasında, borçlunun itirazının haksızlığına karar verilirse borçlu, diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkûm edilir. Dava konusu alacak faturadan kaynaklanan bakiye alacak olması sebebiyle likit niteliktedir ve dava dilekçesinde de talep edildiğinden davacı lehine %20 oranında icra inkâr tazminatına hükmedilmesi yerindedir. İstinaf başvurusunda, takip öncesi işlemiş faize ilişkin açık bir istinaf nedeni bulunmamaktadır.
 
@@ -66,6 +70,8 @@ Davalının ticari defterlerini mahkemeye veya talimat mahkemesine ibraz etmemes
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 45. HD 2025/1099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179541000)
 
 Davacı vekili dava dilekçesinde; davacının iş arama sitesi olduğunu, iş verenlerin uzman insan kaynakları tarafından kontrol edilmiş başvurular arasından açık pozisyonlara uygun kalifiye elemanları rahatça istihdam edildiğini, davalı şirketinde bu siteye abone olduğunu, ancak müvekkili tarafından verilen hizmetin karşılığı olan borçlarını ödemediğini, davacı firmanın davalıya kesmiş olduğu faturaların toplam bedelinin 13.381,20 TL olduğunu, davalı ile davacı şirketin tahsilat akıbetinin yapmış olduğu görüşmelerin olumlu yaklaşımlara rağmen ödenmediğini, bunun üzerine Bakırköy 16. İcra Dairesi'nin...E. sayılı dosyasından icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini beyanla, itirazın iptali ile icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -85,6 +91,8 @@ Somut olayda; davanın kabulü kararına konu alacağın faturaya dayalı likit 
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, 6100 sayılı HMK'nın 353/1.b.2 bendi uyarınca Bakırköy 1. Asliye Ticaret Mahkemesi'nin 04/03/2025 tarihli 2024/282 E. 2025/267 K. sayılı kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLEREK;a-Davanın KABULÜ ile davalının …
 
 ## Ankara BAM 22. HD 2025/1086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171519900)
 
 Davalı vekili cevap dilekçesinde özetle; takipte borçlu olarak...'in gösterildiğini, müvekkilinin unvanının ... Tekstil San. ve Tic.
 
@@ -106,6 +114,8 @@ Ankara 17.İcra Müdürlüğünün 2017/7959 Esas sayılı takip dosyasının ya
 
 ## İstanbul BAM 14. HD 2025/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160556500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... tarafların ticari defter ve belgelerinin birbirini teyit ettiği, aradaki farkın nedenine ilişkin olarak davalı tarafın defterlerinde yer alan ancak davacının defterlerine yer almayan 3 adet faturadan kaynaklı olduğu, yukarıda da anlatıldığı üzere davalı tarafça bu 3 adet fatura konusu alacağın usulünce ispat edilmediği anlaşılmıştır.
 
 …
@@ -126,6 +136,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyar�
 
 ## İstanbul BAM 14. HD 2025/1081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160555300)
+
 Davalı vekili, savunmasında özetle; Davacı tarafın alacağınının zamanaşımına uğradığını, zaten müvekkillerinin davacıya borcu bulunmadığını, 11 rulo kumaşın taşıma sırasında kaybolduğunu, mail yazışmaları sonucunda kayıp kumaş bedeli olan 1.661,15 Euro'nun müvekkillerine ödenmediğini, konvansiyon hükümleri 17. maddeye göre müvekkillerinin zararının ödenmesi gerektiğini, müvekkillerinin davacıdan alacaklı olduğunu, davanın haksız ve kötü niyetli olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... taraflar arasındaki esas çekişmenin CMR konvansiyonun 32. maddesindeki zamanaşımı ve kayıp mal bedeli üzerinde gündeme geldiği görülmektedir. Zira davalı taraf bu durumla İlgili olarak İstanbul ...
@@ -141,6 +153,8 @@ KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6 maddesi uyarınc
 
 ## İstanbul BAM 17. HD 2025/1075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167668000)
+
 Esas sayılı dosyasında 39.851,00 TL asıl alacak, 4,18 TL KDV alacağı, 3.550,20 TL vekalet ücreti, 1.849,22 TL harç ve 23,20 TL masraf olmak üzere toplam 45.277,80 TL'nin tahsili amacıyla ilamsız icra takibi başlattığı, davalının takibe ve borca karşı itirazda bulunduğu, itirazın davacı alacaklıya tebliğine dair bir belgeye rastlanmadığından işbu itirazın iptali davasının yasal süresi içerisinde açıldığı anlaşılmıştır.Tarafların ticari defterleri üzerinde inceleme yapılması amacıyla seçilen mali müşavir bilirkişi tarafından sunulan 05/02/2020 tarihli raporda; davacı şirketin 2012-2013-2014-2015-2016-2017 yıllarına ilişkin ticari defterlerinin usulüne uygun olarak tutulduğu ve delil vasfına haiz olduğu, davacının 2017 yılından itibaren yevmiye ve kebir defterlerini elektronik defter olarak tutmaya başladığı, davacının ticari defterlerine göre davalıdan 39.851.45 TL alacaklı olduğu, davalının inceleme günü gelmediği gibi yerinde inceleme talebinde de bulunmadığı, dosyaya sunulan faturalar incelendiğinde davacının 01.12.2016 tarihine kadar kâğıt fatura 01.12.2016 tarihinden itibaren e-fatura düzenlediği, kâğıt faturaların davalıya teslim edildiğine dair bir belge veya fatura üzerinde
 hizmetin teslim edildiğine dair bir imza bulunmamakla birlikte fatura tutarlarının sözleşmenin 5.3 ve 6.1 maddesinde belirtilen tutarlara uygun olarak düzenlendiği, davacının kestiği faturalar üzerinde ...com.tr ve ...com.tr elektronik posta adresleri bulunsa da gelen SGK kayıtlarına göre adı geçenlerin ve ayrıca e-mail yazışması yapılan ...'ın davalı çalışanı olarak gözükmediği, davacının kestiği e-faturaların KEP hesabı üzerinden davalı tarafından otomatik olarak görülme imkanının olduğu, dosya kapsamına göre davalının, adına düzenlenen e-faturalara yasal süresi içerisinde itiraz etmediğinin görüldüğü, ... davalı şirket çalışanı olmasa da mail üzerinde yazılan tarih, fatura numarası ve fatura tutarlarının 23/06/2017 tarihli hesap bakiyesi olan 36.783,45 TL'nin davacının cari hesaplarıyla birebir tuttuğu, davacının, davalı adına düzenlediği e-faturalara davalının itiraz etmemiş olmasının e-fatura öncesinde düzenlenen kağıt faturaların da kabulü anlamını taşıdığı bildirilmiştir.Davacı tarafından hizmetin verilip verilmediğinin tespiti amacıyla seçilen bilgisayar mühendisi bilirkişi tarafından sunulan 15/04/2021 tarihli raporda; davalı tarafın canlı radyo yayını yapmak sureti ile
 davacının sistemlerini aktif olarak kullandığı ve oluşan veri trafiğinin büyük miktarının canlı yayınlar vesilesi ile oluştuğu, bunun yanı sıra davacı taraf sunucularında davalıya ait video/fotoğraf türü dosyaların depolandığı ve gerçekleşen veri trafiklerinden internet kullanıcılarının depolanan bu verilere erişim sağladığı, dolayısı ile davacı taraf sisteminin kullanılmış olduğu kanaatinin oluştuğu bildirilmiştir.Davacı tarafından dosya kapsamına sunulan sözleşmenin konusu, davalının internet üzerinden yapacağı içerik dağıtım hizmetleri için kurulacak internet yayın platformu ve sağlanacak hizmetleri kapsamaktadır.
@@ -150,11 +164,15 @@ Bu durumda hizmetin verildiği ve alacağın varlığı ispatlandığından Mahk
 
 ## İstanbul BAM 3. HD 2025/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137777100)
+
 Müvekkili kurum ekiplerince 10.07.2024 tarihinde yapılan kontrollerde davalının ... kaçak tutanağı ile davacının EPDK Tüketici Hizmetleri Yönetmeliğinin 42. maddesinin 1/b bendine göre " Perakende satış sözleşmesi veya ikili anlaşması mevcutken ayrı bir hat çekmek suretiyle dağıtım sistemine müdahale ederek sayaçtan geçirilmeksizin elektrik enerjisi tüketmesi," tespit edilmiş ve Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin ilgili maddeleri doğrultusunda davacıya karşı tutanağa istinaden kaçak elektrik faturası tahakkuk ettirilmiş olduğu, borç ödenmediğinden İstanbul ... İcra Dairesi... Sayılı dosyası ile icra takibi başlatılmış ve aynı zamanda da müvekkil kurumun alacağını teminat altına alabilmek maksadıyla İstanbul 18. Asliye Ticaret Mahkemesi 2024/675 E dosyası dava açılış tarihinde ihtiyati haciz talebinde bulunulduğu, ilgili dosya İstanbul 13.
 Asliye Ticaret Mahkemesi dosyası ile birleştirildiğinden bu mahkemece ihtiyati haciz talebinin reddine karar verildiğini,ancak 2024 tarihli güncel istinaf ve Yargıtay kararlarında kaçak elektrik tüketiminden kaynaklı fatura alacaklarının, dosyaya sunulan kaçak görüntüleri, video kayıtları ile yaklaşık ispatın sağladığından bahisle ihtiyati haciz talebinin kabul edilebileceğine ilişkin güncel kararları yerel mahkeme tarafından göz ardı edildiği, yerel mahkemeye sunulmuş olan kaçak elektrik tespit tutanakları, kaçak görüntüleri, video kayıtları ve mükerrer tutanaklar ile yaklaşık ispatın sağlandığı,Yargıtay 3.
 Hukuk Dairesi, 2024/83 Esas 2024/1218 Karar Sayılı 25.03.2024 Tarihli Bölge Adliyesi Mahkemeleri Kararları Arasındaki Uyuşmazlığın Giderilmesi Kararında her somut olaya göre değerlendirilme yapılması gerektiğinin belirtildiğini, bu sebeplerle kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir.HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; asıl ve birleşen davalar , itirazın iptali ve menfi tesbit talebine ilişkindir.Davanın dayanağı olan icra takip dosyasında birleşen dosya davacısı ... tarafından toplam 2.860.510.37 TL alacağın tahsili için ilamsız takip yapılmıştır.
 
 ## Ankara BAM 31. HD 2025/1054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186019200)
 
 Dava, taraflar arasındaki hafriyat işleri nedeniyle iş bedeli karşılığı olarak düzenlenen faturalar sebebiyle bakiye alacağın ödenmesi amacıyla davalı hakkında başlatılan icra takibine davalının yaptığı itirazın iptali ile icra inkar tazminatı istemine ilişkindir.
 

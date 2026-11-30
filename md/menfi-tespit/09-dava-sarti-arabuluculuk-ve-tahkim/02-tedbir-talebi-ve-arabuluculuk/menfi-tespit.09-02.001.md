@@ -37,6 +37,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/6889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204375500)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 08.01.2016 tarihinde inanç sözleşmesi adı altında imzalanan sözleşme gereğince müvekkilinin kendisine ait olan taşınmazı 1.250.000,00 USD karşılığında davalıya satmayı kabul ve taahhüt ettiğini, söz konusu arsaya konulacak haciz için 2.000.000,00 USD'lik bir bono düzenlendiğini ve davalıya inanç sözleşmesine ilişkin olarak işbu bonoyu teslim ettiğini, davalının ise müvekkiline işbu senetten dolayı herhangi bir hak ve alacağının olmadığını kabul ve taahhüt ettiğini, davalının sözleşme edimlerini yerine getirmeyerek müvekkili aleyhine işbu bonoya dayalı icra takibi başlattığını, müvekkilinin icra takibinden dolayı davalıya herhangi bir borcu bulunmadığını ileri sürerek Gaziantep İcra Müdürlüğü'nün 2016/167883 E. sayılı dosyasında başlatılan icra takibinin tedbiren durdurulması ile birlikte müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +57,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 …
 
 ## Yargıtay 19. HD 2020/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588703500)
 
 Davalı-alacaklı tarafından var olduğu savunulan bir hukukî ilişkinin var olmadığının tespiti için davacı-borçlu tarafından açılan davaya, menfi tespit davası denilmektedir. Borçlu, icra takibinden önce veya sonra menfi tespit davası açabilir.
 
@@ -125,9 +129,13 @@ Somut dosyada; Kocaeli İcra Müdürlüğü’nün 2024/119949 E. Sayılı dosya
 
 ## İstanbul BAM 43. HD 2026/890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206629900)
+
 GEREĞİ DÜŞÜNÜLDÜ:Talep, derdest menfi tespit davasında ihtiyati tedbir kararı verilmesi istemine ilişkindir. Davacı vekilince davalı şirketin 1.550.268,18 TL’yi diğer davalılara iade etmesinin engellenmesi yönünde ihtiyati tedbir konulması talep edilmiş, ilk derece mahkemesince ihtiyati tedbir talebinin reddine karar verilmiştir.Davacı vekilince ihtiyati tedbir talebinin reddine ilişkin ara karara karşı istinaf yasa yoluna başvurulduktan sonra ilk derece mahkemesince davanın arabuluculuk dava şartı yokluğun nedeniyle usulden reddine karar verilmiştir. Bu durumda davacı vekilinin ihtiyati tedbir talebine yönelik istinaf başvurusu konusuz kalmış olup, konusu kalmayan istinaf başvurusu hakkında inceleme yapılması mümkün olmadığından, davacı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına dair karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2026/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198926000)
 
 Davacı borçlu vekilince, talep dilekçesi ile talebe konu senette davacıya atfen atılan imzanın davacının eli ürünü olmadığı yönündeki iddiasına dayalı olarak davaya konu icra takibinden dolayı davacının davalıya borçlu olmadığının tespiti ile dava sonuçlanıncaya değin davaya konu icra takibinin ihtiyati tedbir yoluyla durdurulmasına karar verilmesi talep edilmiş ise de;
 
@@ -147,6 +155,8 @@ Arabuluculuk bürosuna başvurulmasından sonra, başvuran taraf aleyhine uyuşm
 
 ## Adana BAM 9. HD 2025/2303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180989900)
+
 İlk derece mahkemesince verilen 21/05/2025 tarihli karar ile, davanın menfi tespit davası olup, 29/07/2024 tarihinde açıldığı, 6325 sayılı kanunun 18/A-2 maddesi uyarınca, menfi tespit davasında dava açılmadan önce arabulucuya başvurulması gerektiği, 28/03/2023 tarihli ve 7445 sayılı Kanunun 31 inci maddesiyle değişik 6102 sayılı TTK'nın 5/A maddesi uyarınca da dava açılmadan önce arabulucuya başvurulması gerektiği, davacı tarafa 05/05/2025 tarihli tensip tutanağı ile verilen kesin süre içerisinde arabuluculuk son tutanağının sunulamadığı, arabuluculuğun dava tarihinde yerine getirilmesi dava şartı olup, sonradan tamamlanabilir ve giderilebilir şartlardan olmadığı gerekçesiyle, davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -156,6 +166,8 @@ Hukuk Dairesinin 27/09/2011 tarihli, 2011/9936 Esas ve 2011/11507 Karar sayılı
 7475 sayılı Kanunun 31. Maddesi ile değişik TTK'nun 5/A maddesi gereğince arabuluculuk dava şartı yokluğu nedeniyle usulden reddine, ihtiyati tedbir kararı nedeniyle alacağına geç kavuşan alacaklı lehine İİK 72/4 maddesi uyarınca asıl alacağın %20'si oranında tazminata hükmedilmesine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2025/1896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184220100)
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava; İstanbul Anadolu 15. İcra Müdürlüğü'nün ... esas sayılı kambiyo takibine dayanak bonodan ötürü davalıya borçlu olmadığının tespiti istemli menfi tespit davasıdır. Davacı tarafından eldeki menfi tespit davası ikam edilmeden önce İstanbul Anadolu 5 Asliye Ticaret Mahkemesi'nin 2025/327 D.İş sayılı dosyası üzerinden, icra veznesine yatacak paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı verilmesi talep edilmiş, mahkemece 2025/327 D.İş, 2025/288 Karar sayılı ve 11/03/2025 tarihli karar ile istemin %15 teminat mukabilinde kabulüne karar verilmiştir. Bu karara karşı aleyhine ihtiyati tedbir kararı verilen tarafından itiraz kanun yoluna başvurulmuştur.
 Davacı tarafından ihtiyati tedbir kararı akabinde, arabuluculuk süreci tamamlanarak 21/04/2025 tarihinde eldeki menfi tespit davası ikame edilmiş, mahkemece, menfi tespit davasının eki sayılan ihtiyati tedbir dosyasına sunulan itiraz duruşmalı olarak değerlendirilmiş ve 18/07/2025 tarihli ara karar ile tedbire itirazın reddine karar verilmiştir. Davalı yanca tedbire itirazın reddine dair bu karara karşı istinaf kanu yoluna başvurulmuştur. İstanbul Anadolu 15. İcra Dairesi'nin ... esas sayılı takip dosyası kapsamından; davalının davacı aleyhine, 250.000,00-Euro bedelli, 02/10/2024 tanzim tarihli, 05/02/2025 vadeli bonoya dayalı olarak toplam 250.000,00-Euro alacağın tahsili talebiyle kambiyo senetlerine özgü icra takibi başlattığı anlaşılmıştır.İİK'nın 72/3. maddesi uyarınca; icra takibinden sonra açılan menfi tespit davasında tedbir yolu ile takibin durdurulmasına karar verilemez. Ancak borçlu gecikmeden doğan zararları karşılamak ve alacağın %15'inden az olmamak kaydıyla göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yolu ile icra veznesindeki paranın alacaklıya verilmemesini isteyebilir.
@@ -180,6 +192,8 @@ Dosyanın incelenmesinde, menfi tespit davası açılması için gereken arabulu
 
 ## Kayseri BAM 6. HD 2025/1501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167371100)
+
 Müvekkil şirket tarafından menfi tespit davası ikame olunacağından ve ancak 6102 sayılı TTK 5/A maddesi uyarınca dava açılmadan önce dava şartı arabuluculuk yoluna başvurulması zorunlu olduğundan dava ikamesinden önce müvekkilin daha da mağdur olmaması bakımından, İİK md 72 son fıkrası gereğince davalının da ikameti yetkili olduğundan ve davalının da adresinin Kayseri olduğudan sayın mahkemenizde işbu tedbir talebinde bulunma zorunluluğu hasıl olmuştur.
 
 …
@@ -200,6 +214,8 @@ Değişik İş sayılı dosyasına teminatı 08.06.2020 tarihinde yatırdığı,
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2025/1154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158517900)
 
 Davalı vekili cevap dilekçesinde özetle;
 

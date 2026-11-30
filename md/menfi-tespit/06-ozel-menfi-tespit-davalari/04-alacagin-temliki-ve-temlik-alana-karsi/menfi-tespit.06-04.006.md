@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/4534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792148600)
+
 Davacı, aleyhine Kocaeli 5. İcra Müdürlüğü'nün 2015/5213 esas sayılı dosyası üzerinden başlatılan icra takibine dayanak teşkil eden 08/05/2015 vade tarihli 147.000,00 TL tutarlı senedin altındaki imzanın kendisine ait olduğunu, ancak kendisinin borçlu olmadığını, bu senedin boş ve teminat senedi olarak davalıdan araba kiralanması için verildiğini, kiralanan arabanın teslimatından sonra bu teminat senedinin iade edileceği konusunda tarafların anlaştıklarını, ancak aracın teslim edilmesine karşın davalının senedi iade etmediğini ve 147.000.-TL olarak doldurarak icra takibine konu ettiğini, davacı hakkında suç duyurusunda bulunduğunu ileri sürerek, 08/05/2015 vade tarihli 147.000,00 TL tutarındaki senedin iptaline ve senetten dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının senedin altındaki imzayı inkar etmediğini, soyut iddialarda bulunduğunu, borçlu olmadığına dair herhangi bir belgeyi ibraz etmediğini belirterek, davanın reddini istemiştir.
@@ -37,6 +39,8 @@ Dava, 147.000.-TL tutarlı bonodan dolayı davacının borçlu olmadığının t
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulüyle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/12593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723276400)
 
 Davacı; dava dışı ... Ltd. Şti. nin davalıdan olan alacağını temlik aldığını, ...
 
@@ -56,6 +60,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi u
 
 ## Yargıtay 3. HD 2021/11200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734498600)
+
 Davalı, davanın reddini dilemiş; birleşen Bakırköy 6. Asliye Hukuk Mahkemesi'nin 2012/601E. sayılı dava dosyasında, davalı ...'in, boşandığı eşinden alamadığı birikmiş nafaka alacaklarının tahsili için takip başlattığını, takipteki bedeli Bakırköy 18.
 
 …
@@ -67,6 +73,8 @@ Bakırköy 18. Noterliğinin 03/08/2011 tarih 13073 yevmiye nolu “Temlikname�
 Asliye Hukuk Mahkemesinin 2011/348 E. sayılı dosyası ile takip borçlusu ... ...'ın kendisine gayrimenkul sattığı ... adlı kişiye açılan tasarrufun iptali davasının da davalıya devredildiğini, davalı tarafından hazırlanan 03/08/2011 tarihli temliknamenin müvekkiline imzalatıldıktan sonra Bakırköy 18.Noterliğinde 03/08/2011 tarih ve 13073 yevmiye no'su ile onaylandığını, temlik belgesi içeriği dikkate alındığında hukuken icradaki nafaka alacağının tahsili amaçlı olarak verildiğinin açık olduğunu, nafaka dosyasında borçlu ...'in SGK'dan aldığı emekli maaşına haciz konulduğunu, borçlunun emekli maaşından hacizle kesilen paraların davalı tarafından alındığını, müvekkilinin davalıyı Bakırköy 3. Noterliğinin 13/02/2012 gün ve 03987 yevmiye no'lu işlem ile vekaletten azlettiğini, davacı ile davalının hısım olmadığını, birikmiş nafaka ve tazminat alacağı toplamı olan 94.923,00 TL'nin hiç bir makul sebep yokken davalıya temlikinin söz konusu olamayacağını belirterek, davacı müvekkilinin Bakırköy 9.İcra Müdürlüğünün 2011/6735 E. sayılı nafaka dosyası alacağının davalıya temlikine dair, Bakırköy 18. Noterliğinin 03/08/2011 gün ve 13073 yevmiye nolu temliknamesinin iptaline karar verilmesini …
 
 ## Yargıtay 11. HD 2021/7213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723213000)
 
 Davacı vekili, dava dışı temlik eden Bordo ..A.Ş. tarafından muhtelif tarihlerde yurtdışından ithal edilen ürünlerin deniz yolu ile taşıma işini davalının üstlendiğini, davalının yükleri teslim ettiğini ve davalı tarafından kesilen navlun faturaları ile lokal masraf faturalarının temlik eden tarafından davalıya ödendiğini, ancak davalının hukuka aykırı olarak konteyner demurajı olarak 463.220,00 USD demuraj ücreti talep ettiğini, ancak navlun sözleşmesinde ve konişmentolarda bu yönde bir hüküm olmadığını, oluşacak demuraj için bu demuraja ait sürelerin de belirtilmediğini, ayrıca davalı tarafından temlik edene gemilere varış ihbarnamelerinin de gönderilmediğini, geminin limana ulaştığı tarih, boşaltma süreleri, demuraj süresi ve ücretlere ilişkin bilgi verilmediğini, davalının 73.916,00 USD tutarında dayanağı olmayan ek ödeme talep ettiğini, temlik edenin yükünü bir an önce teslim almak için ödemeleri yapmak zorunda kaldığını, toplam 603.919,00 USD bedelli çekleri 05.03.2014 tarihinde davalıya verdiğini, 06.03.2014 tarihinde ise ihtarname göndererek ihtirazi kaydını belirttiğini, demuraj faturalarını iade ettiğini, ayrıca davalının demuraj talep ettiği konteynerlerin sahibi veya
 işleteni olmadığını iddia ederek müvekkilinin 603.919,00 USD tutarındaki ödemenin 537.136,00 USD’si yönünden davalıya borçlu olmadığının tespitine ve bu tutarın ödeme tarihinden itibaren bankalarca bir yıl vadeli USD cinsinden mevduata uygulanan en yüksek faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, tarafların temyiz istemlerinin reddi 
 …
 
 ## Yargıtay 11. HD 2021/6914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723343000)
 
 Davacı vekili, müvekkili aleyhine İstanbul Anadolu 16. İcra Müdürlüğü'nün 2014/6935 E sayılı dosyasıyla icra takibi başlatıldığını, süresi içerisinde itiraz sunduklarını, müvekkil hakkında icra takibinin devam ettiğini, takip dosyasında 8 adet bono bulunduğunu, bonolardaki imzaların birbirinden farklı olduğunu, söz konusu imzaların müvekkile ait olmadığını ileri sürerek takibin iptalini, takip ve takibe konu bonolar nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

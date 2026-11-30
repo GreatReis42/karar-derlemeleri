@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108939900)
+
 Davacı vekili; müvekkilinin 2013 Mart ayında AML M2 (Akut Myeloid Lösemi) hastalığına yakalandığını öğrenmesi üzerine davalı Hastanede bu hastalığı ile ilgili olarak tedavi görmeye başladığını, kemoterapi ve diğer tedavilerin yapıldığını, bu aşamada vücudunun sıvı topladığını, sırt bölgesinden enjeksiyon yardımı ile sıvı alındığını, bu durumun birkaç gün sonra yeniden olduğunu, davalı Dr. ... tarafından yapılan yanlış tedavi ve işlem uygulaması ile müvekkilinin vücuduna takılan kataterin vücut boşluğunda olması gerekirken dalağın içinde olduğunun görüldüğünü, dalağının çok ciddi şekilde hasar gördüğünü, yapılan ameliyat ile müvekkilinin dalağının zorunlu olarak alındığını, genç yaşta sakat kaldığını, tüm bu nedenlerle şimdilik 20.000,00 TL maddi, 250.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/3678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104987500)
+
 Davacı vekili; müvekkillerinin çocuğu olan ...'nın öksürük, hırıltı şikayetiyle davalı hastaneye başvurduğunu, gereken tedavinin geciktirildiğini, bu süreçte çocuğun karnının şişmeye devam ettiğini, daha sonra çocuğun Hatay Devlet Hastanesi'ne sevk edildiğini, burada yoğun bakıma alınan çocuğun bağırsak ve midesinin delindiğinin anlaşıldığını, çocuğa uygulanan tedavinin hatalı olduğunu, hastane ve hekim tarafından aydınlatılmış onam yükümlülüğünün de yerine getirilmediğini beyanla çocuğun kalıcı maluliyetinin belirlenerek maluliyet kaynaklı maddi zararının tespiti ve tazmini, tıbbi tedavi kaynaklı tedavi gideri ile yol ücretleri ile refakatçi zararının HMK 107 maddesi uyarınca belirlenerek avans faizi ile birlikte tahsilini talep etmiştir.
 
 …
@@ -55,6 +59,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; bi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107644500)
 
 Davacı vekili; müvekkilinin 15.01.2008 tarihinde sağ dizindeki ağrı nedeniyle davalı Özel ... Hastanesine başvurduğunu ve bir dizi tahlil sonucunda geri gönderildiğini, daha sonra sağ dizindeki şişlik ve ağrılar sonucunda tekrar davalı Özel ...
 
@@ -76,6 +82,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/3384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098888700)
+
 Davalılar vekili; dava süresinde açılmadığından zamanaşımı itirazı bulunduğunu, tedavinin tıbbın kurallarına uygun olduğunu, davacıdan alınan rızanın tıbbi açıdan yeterli olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -88,6 +96,8 @@ Davacının söz konusu rapora itirazı üzerine dosyaya kazandırılan 30.01.20
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120966300)
 
 Davacı vekili; müvekkilinin davalılardan ... ile estetik ameliyat olmak üzere 17.200,00 Türk Lirası karşılığı anlaştığını, ameliyatın davalıya ait olan diğer davalı şirket kliniğinde gerçekleştirildiğini, ameliyattan sonra vücudunun olağan yapısının estetik müdahale sonucu tamamen bozulduğunu, ameliyattan sonra 2 gün boyunca kaybettiği aşırı kan sebebiyle kalbinde halen daha devam etmekte olan çarpıntılar yaşadığını ileri sürerek, ödenen ameliyat bedelinin şimdilik 1.000,00 Türk Lirasının ödeme tarihinden itibaren işleyecek yasal faiziyle, yeni bir estetik ameliyat ve tedavi giderleri için şimdilik 1.000,00 Türk Lirası maddi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle, 150.000,00 Türk Lirası manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -105,6 +115,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İlk Derece Mahkemesi kararı ile bu ka
 
 ## Yargıtay 3. HD 2024/3093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125319900)
+
 1\.
 
 …
@@ -121,6 +133,8 @@ Temyiz olunan kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkra
 
 ## Yargıtay 3. HD 2024/2707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098355300)
+
 Davacılar vekili; davacıların murisi ...'in 03.01.2011 tarihinde iş yerinde rahatsızlanması sonucu Kocaeli Özel ...
 
 …
@@ -132,6 +146,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089602500)
 
 Davacı vekili; müvekkilinin karın ve sırt ağrısı şikayeti ile davalı hastaneye müracaat ettiğini ve diğer davalı doktor tarafından 18.08.2015 tarihinde ameliyat edildiğini, ameliyattan sonra bir kısım sorunlar yaşamasına rağmen taburcu edildiğini ve bir süre sonra ağrılarının ve sorunlarının devam etmesi üzerine Ankara Üniversitesi Tıp Fakültesi Hastanesine müracaat ettiğinde vücudunda zehirlenme olduğu tespit edilerek ameliyat edildiğini, yoğun bakımda ve serviste kaldığını, uzun süre iyileşemediğini ve bu süre içinde başkalarının yardımı ile yaşadığını, tedavi masrafları yaptığını ve gelirinden yoksun kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 25.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -149,6 +165,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/2336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089264800)
+
 Davacı vekili; müvekkilinine davalı doktor tarafından böbrek taşının lazerle kırılması ameliyatı yapıldığını, lazer dışarıya çekilirken takılıp mesaneyi yırtması sonucunda açık ameliyata dönüldüğünü, devam eden süreçte müvekkilinin davalı tarafından 3 kez ameliyat edildiğini ve davalı hastane tarafından tedavinin devamı için devlet hastanesi doktoruna yönlendirilmek istendiğini, davalıların hatalı ve kusurlu eylemleri nedeni ile çok sıkıntılı aylar geçirdiğini ve zarara uğradığını belirterek şimdilik 10.000,00 TL maddi ve 200,000 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -160,6 +178,8 @@ Bölge Adliye Mahkemesinin ilam başlığında tarih ve sayısı belirtilen kara
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089238000)
 
 Davalı ...
 
@@ -177,6 +197,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428 inci maddesi gere�
 
 ## Yargıtay 3. HD 2024/2216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088884600)
+
 Davacı vekili; müvekkilinin, davalı şirkete ait ...
 
 …
@@ -188,6 +210,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088149900)
 
 Davacılar vekili, davacı anne ve babanın küçük kızları ...'in down sendromu ile dünyaya geldiğini, gebelik takibinin davalı doktor ve hastane tarafından yapıldığını, annenin hamileliği süresince kendisine hamileliğin normal seyrinde ilerlediğinin söylendiğini, 21.07.2018 tarihinde doğumu karşılayacak maddiyatı olmadığı için başka bir hastanede doğumun gerçekleştiğini, doğum sonrası çocuğun down sendromlu olarak dünyaya geldiğini öğrenen davacıların şok ve yıkım yaşadığını, davalı doktor tarafından böyle bir durumdan haberdar edilmediğini, bebeğin bakımı için müvekkilinin işinden ayrıldığını, maddi ve manevi olarak büyük problemlerle karşılaştıklarını, davalı hastane ve doktorun sorumluluklarını gereği gibi ifa etmemesi nedeniyle bebeklerinin Down sendromlu olduğunu olduğunu, şimdilik baba ve anne için ayrı ayrı 1.000,00 TL ve küçük ... için 5.000,00 TL olmak üzere 7.000,00 TL maddi tazminatın küçüğün doğumundan itibaren işleyecek olan avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline; uğranılan manevi zararlar için baba ve anne için ayrı ayrı 100.000,00 TL ve küçük ... için 300.000,00 TL olmak üzere 500.000,00 TL manevi tazminatın küçüğün doğum tarihinden
 itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -201,6 +225,8 @@ Yargıtay Hukuk Genel Kurulu'nun 2020/11-592 E. ve 2022/ 356 K. sayılı ilamın
 Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092697600)
 
 Davacılar vekili; müvekkili ...'nın bel fıtığı rahatsızlığı nedeniyle çektiği yoğun bel ağrısının tedavisi için Medikal Park Samsun Hastanesine müracaat ettiğini ve beyin cerrahı Dr.... tarafından muayene edildiğini, bu doktora muayene olmadan 5 yıl önce Samsun Devlet Hastanesinde bel ameliyatı olduğunu, doktorun bu rahatsızlığı ancak bir ameliyatla giderilebileceğini ifade ettiğini, 10.09.2009 tarihinde 1. ameliyatı olduğunu, 1. ameliyat sonrası müvekkilinde ağrılarında azalma olmadığını, dizlerinde de his kaybı yaşamaya başladığını, ameliyatının ardından 11 ay geçmesine rağmen müvekkilinin belinde yoğun ağrıları ve dizlerinde meydana gelen hafif de olsa his kaybında değişme olmadığını, bunun üzerine davalı doktorun 05.08.2010 tarihinde yaptığı 2. ameliyattan sonra müvekkilinin dizlerinde ve kasık, bacak bölgelerinde çok ciddi bir his kaybı yaşadığını, 2. kez ameliyattan sonra idrarını kontrol edemez hale geldiğini, cinsel hayatı tamamen bittiğini, mesleğini icra etmekte zorlanmakta ve mesleğini devam ettiremeyecek duruma geldiğini, davacının eşi ...'nın olaylardan etkilendiğini, göbeğinden takılı idrar torbasının davacı ...'nın ürperti ve tiksinti uyandırdığını, aydınlatma
 yükümlülüğünün yerine getirilmediğini, ... için fazlaya dair haklarının saklı kalmak kaydıyla 1.000,00 TL maddi, 200.000,00 TL manevi tazminat talebinin kabulünü, davacı ...
@@ -218,6 +244,8 @@ Kusur incelemesine ilişkin gerek hukuk gerekse de ceza dosyasında alınan bili
 İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un 371 inci maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095137300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilin burnundaki kırıklık, şekil yamukluğu ve nefes problemi rahatsızlığı üzerine, davalı hastanede 20.09.2016 tarihinde ameliyat olduğunu, bu ameliyat için 1.500,00 TL ödediğini, ameliyattan sonra tamponları çıkarmak için gittiğinde burnundaki yamukluğun halen gitmediğini, doktorun ödemler ve şişliğin inince bunun düzeleceğini söylediğini, 2 yıl sonra tekrar hastaneye gittiğinde yapılan muayene sonucunda, ilk yapılan ameliyatın başarılı olmadığı, burnunun düşük olduğu, kalkması gerektiği, sol tarafa doğru kayık olduğu, burnun kemer kısmının törpülenmesi, burun kanatlarının açık ön tarafa dağılmış olduğu ve toplanması gerektiği, nefes alma sorunu da olmak üzere tüm bu sonuçların ikinci bir ameliyatla düzeltilebileceğinin söylenmesi üzerine 27.08.2018 tarihinde ikinci kez ameliyat olduğunu ve bu ameliyat için de 7.000,00 TL ödeme yaptığını, ama bu ameliyatın da başarısız geçtiğini, rahatsızlıkların giderilmediğini, doktorların ve davalı hastanenin tam kusurlu olduğunu, davacı müvekkilinin mağduriyetinin giderilmesi için yeni bir ameliyat olmak zorunda olduğunu belirterek, şimdilik 1.000,00 TL (tedavi giderleri ve yeni ameliyat masrafı)
 maddi tazminat ile 20.000,00 TL manevi tazminatın davalı hastaneden tahsilini talep etmiştir.
@@ -237,6 +265,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ö
 
 ## Yargıtay 3. HD 2024/1822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087053600)
+
 Davacı vekili; müvekkilinin 06.07.2004 tarihinde davalı şirkete ait sağlık kuruluşunda, diğer davalı doktor tarafından muayene edildiğini, kendisine göz içi lens operasyonu tavsiye edildiğini, davalı doktorun televizyonlardaki programları ve muayene sırasında son teknoloji, gözüne en uygun lens takılacağı beyanı üzerine operasyonda davalı doktoru tercih ettiğini, 09.07.2004 tarihinde, müvekkiline göz içi lens operasyonu yapıldığını, operasyondan kısa bir süre sonra opere edilen gözünde kanamalar geliştiğini, bu gözün giderek küçülerek diğer gözü ile boyut bakımından farklılıklar oluştuğunu, yine, operasyondan kısa bir süre sonra, müvekkilinin bu gözünün yansımalı bir şekilde görmeye başladığını, Hollanda'da bulunan ...
 
 …
@@ -252,6 +282,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094687300)
 
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

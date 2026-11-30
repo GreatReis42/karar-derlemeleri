@@ -50,6 +50,8 @@ Somut uyuşmazlıkta; Mahkemece davaya Tüketici Mahkemesi sıfatı ile bakılma
 
 ## Yargıtay 3. HD 2025/6003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205021200)
+
 7251 sayılı Kanunun 59. maddesi ile, 6502 sayılı Kanunun 73. maddesinden sonra gelmek üzere “Dava şartı olarak arabuluculuk'' başlığıyla eklenen 73/A maddesi gereğince Tüketici Mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiştir.
 
 6502 sayılı Kanunun 73/A-1.maddesinde a) Tüketici Hakem Heyetinin görevi kapsamında olan uyuşmazlıklar, b) Tüketici Hakem Heyeti kararlarına yapılan itirazlar, c) 73. maddenin 6. fıkrasında belirtilen davalar, ç) 74. maddede belirtilen davalar d) Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklarda ise dava şartı olarak arabuluculuğa ilişkin hükümlerin uygulanmayacağı hüküm altına alınmıştır.
@@ -59,6 +61,8 @@ Somut uyuşmazlıkta; Mahkemece davaya Tüketici Mahkemesi sıfatı ile bakılma
 Temyiz olunan kararda belirtilen gerekçeye, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına ve davanın 04.09.2020 tarihinde açıldığı, bu tarih itibariyle Tüketici Mahkemelerinde görülen davaların zorunlu arabuluculuğa tabi olmasına rağmen arabuluculuğa başvurulmadan davanın açıldığının anlaşılmasına göre de davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2025/4794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181506300)
 
 7251 sayılı Kanun'un 59. maddesi ile, 6502 sayılı Kanun'un 73. maddesinden sonra gelmek üzere “Dava şartı olarak arabuluculuk'' başlığıyla eklenen 73/A maddesi gereğince tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiştir.
 
@@ -70,6 +74,8 @@ Temyiz olunan kararda belirtilen gerekçeye, tarafların karşılıklı iddia ve
 
 ## Yargıtay 6. HD 2025/4018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195390000)
+
 7251 sayılı Kanun'un 59 uncu maddesi ile, 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un 73 üncü maddesinden sonra gelmek üzere “Dava şartı olarak arabuluculuk'' başlığıyla eklenen 73/A maddesi gereğince tüketici mahkemelerinde görülen uyuşmazlıklarda 28.07.2020 tarihinden itibaren dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiştir.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na "Dava Şartı Olarak Arabuluculuk" başlığı ile eklenen 18/A maddesinin ikinci fıkrasında; "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir" düzenlemesi getirilmiştir.
@@ -77,6 +83,8 @@ Temyiz olunan kararda belirtilen gerekçeye, tarafların karşılıklı iddia ve
 Somut olayda; yukarıda yapılan açıklamalar ve Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesinin, İlk Derece Mahkemesinin 23.05.2024 tarihli kararını kaldıran, 03.10.2024 tarihli ilamı doğrultusunda, davacı vekiline daha önce başvurulmuş ise arabuluculuk tutanağının aslını mahkemeye vermesi için ihtarla 1 haftalık kesin süre verilmesine rağmen arabuluculuk tutanağı dosyaya sunulmadığından, İlk Derece Mahkemesince davanın arabuluculuk dava şartı yokluğundan usulden reddine karar verilmesinde isabetsizlik yoktur.
 
 ## Yargıtay 3. HD 2025/3236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157893900)
 
 7251 sayılı Kanun'un 59. maddesi ile, 6502 sayılı Kanun'un 73. maddesinden sonra gelmek üzere “Dava şartı olarak arabuluculuk'' başlığıyla eklenen 73/A maddesi gereğince tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiştir.
 
@@ -88,6 +96,8 @@ Somut olayın incelenmesinde; her ne kadar kararda davanın niteliği itibariyle
 
 ## Yargıtay 3. HD 2025/2849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155308300)
+
 6502 sayılı Kanun'un 73/A maddesinin birinci fıkrasında yer alan '"a) Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar, b) Tüketici hakem heyeti kararlarına yapılan itirazlar, c) 73 üncü maddenin altıncı fıkrasında belirtilen davalar, ç) 74 üncü maddede belirtilen davalar, d) Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar" hariç Tüketici Mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiştir.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na "Dava Şartı Olarak Arabuluculuk" başlığı ile eklenen 18/A maddesinin ikinci fıkrasında; "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi getirilmiştir.
@@ -95,6 +105,8 @@ Somut olayın incelenmesinde; her ne kadar kararda davanın niteliği itibariyle
 Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesine ve kararda belirtilen gerekçelere göre, yukarıda yer verilen hukuk kuralları gereği arabuluculuğa başvurulmadan dava açılması durumunda davanın dava şartı yokluğundan reddine karar verilmesi gerektiği ve İlk Derece Mahkemesince de bu yönde karar verildiği anlaşılmakla, davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2024/2397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089556900)
 
 6502 sayılı Kanun'un 73/A maddesinin birinci fıkrasında yer alan '"a) Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar, b) Tüketici hakem heyeti kararlarına yapılan itirazlar, c) 73 üncü maddenin altıncı fıkrasında belirtilen davalar, ç) 74 üncü maddede belirtilen davalar, d) Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar" hariç Tüketici Mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiştir.
 
@@ -104,6 +116,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 
 ## Yargıtay 3. HD 2024/2 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044151900)
+
 6502 sayılı Kanun'un 73/A maddesinin birinci fıkrasında yer alan '' a) Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar, b) Tüketici hakem heyeti kararlarına yapılan itirazlar, c) 73 üncü maddenin altıncı fıkrasında belirtilen davalar, ç) 74 üncü maddede belirtilen davalar, d) Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar'' hariç Tüketici Mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiştir.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na "Dava Şartı Olarak Arabuluculuk" başlığı ile eklenen 18/A maddesinin ikinci fıkrasında; "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi getirilmiştir.
@@ -112,11 +126,15 @@ Temyizen incelenen Bölge Adliye Mahkemesinin kararında da; dava açılmadan ö
 
 ## Yargıtay 3. HD 2023/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935756600)
+
 6502 sayılı Tüketicinin Korunması Hakkında Kanunu'nun "Dava şartı olarak arabuluculuk" kenar başlıklı 73/A maddesi şöyledir:
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinde, "(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır. (2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir..." hükmüne yer verilmiştir.
 
 ## Yargıtay 3. HD 2022/7275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842812200)
 
 07/06/2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “arabuluculuk” müessesesi benimsenmiştir.
 
@@ -130,6 +148,8 @@ Somut olayda; davacı vekili tarafından 21/09/2020 tarihinde asliye hukuk mahke
 
 ## Yargıtay 3. HD 2022/4302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776473700)
+
 Adalet Bakanlığının 07/04/2022 tarihli yazısında; davanın 04.09.2019 tarihinde açıldığı, davanın tüketici mahkemesinde görüldüğü, 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 73/A maddesi ile getirilen dava şartı arabuculuk ile ilgili düzenlemenin ise 28.07.2020 tarihinden sonra açılan davalar hakkında uygulanması gerektiği göz önünde bulundurularak mahkemece, yargılamaya devam edilerek toplanacak delillere göre karar verilmesi gerekirken, dava şartı arabuluculuk kapsamında kaldığı gerekçesi ile usulden reddine karar verilmiş olmasının usul ve yasaya aykırı bulunduğu ileri sürülerek; kararın, 6100 sayılı HMK’nın 363 üncü maddesinin birinci fıkrası uyarınca kanun yararına bozulması talep edilmiştir.
 
 Dava, davalı bankadan kullanılan tüketici kredisinde uygulanan kartel faizi nedeniyle uğranılan zararın tazmini istemine ilişkindir. Uyuşmazlık dava konusu uyuşmazlığın çözümünde arabuluculuğa başvurulmasının zorunlu olup olmadığı noktasında toplanmaktadır.
@@ -142,6 +162,8 @@ Bu durumda yukarıda yapılan açıklamalar ile somut olaya ilişkin maddi ve hu
 
 ## İstanbul BAM 4. HD 2025/4627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184139100)
+
 Dosyanın incelenmesinde davanın 26.12.2022 tarihinde Asliye Hukuk Mahkemesinde Açıldığı, Asliye Hukuk Mahkemesi tarafından Ticaret Mahkemesi yönünde verilen görevsizlik kararının 09.09.2025 tarihinde kesinleştiği, davacının ise dosya ticaret mahkemesine tevzi edildikten sonra 02.10.2025 tarihinde arabuluculuk başvurusunda bulunduğu anlaşılmıştır.
 
 6325 sayılı yasanın 18/a-2 maddesine göre; Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir.
@@ -149,6 +171,8 @@ Dosyanın incelenmesinde davanın 26.12.2022 tarihinde Asliye Hukuk Mahkemesinde
 Davacı tarafından dosyaya sunulan arabuluculuk tutanağından arabulucuya başvurulmadan dava açıldığı anlaşılmakla istinaf talebi yerinde görülmemiştir.
 
 ## İzmir BAM 13. HD 2024/1986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082078700)
 
 Kuşadası 3. Asliye Hukuk Mahkemesine 2023/35 Esas sayılı dosya üzerinden açılan davada mahkemece 25.10.2023 tarihinde Aydın Asliye Ticaret mahkemelerinin görevli olduğundan davanın usulden reddine karar verilmiş, bu karara karşı istinaf kanun yoluna başvurulmaması üzerine karar 05.12.2023 tarihinde kesinleşmiş, 26.12.2023 tarihinde ise dosya görevli ve yetkili ticaret mahkemesine tevzi olunmuş, bu kez ticaret mahkemesince arabuluculuğa başvurulmadığından Aydın Asliye Ticaret Mahkemesinin 2023/130 Esas-2023/862 Esas-2024/244 Karar sayılı 26.04.2024 tarihli kararla davanın usulden reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/1624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074891400)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava İİK 72/1 maddesi uyarınca icra takibinden sonra açılan menfi tespit istemine ilişkindir.Davacı vekili, Büyükçekmece ... İcra Müdürlüğünün ... Esas sayılı dosyasıyla takibe konulmuş olan bononun dolandırıcılık, ve senedin yağması, hata, hile ve tehdit ikrah sonucu elde edilmiş olan hukuken geçersiz batıl bir bono olduğunu, icraya konan senedin vadesi olmayan ve adres bilgisi boş bırakılan senedin tarafına tehdit ve baskılarla imzalatılmış olduğunu, kendisinin bir borcu olmadığını, senetteki ciro imzasının da sahte olabileceğini beyanla icra takip dosyasına borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 Davalı vekili, alacağının geçerlilik şartlarına haiz ve imzası borçlu davacı tarafından da ikrar edilmiş bir bono ile ispat edilmiş olduğunu, davacı borçlunun kötü niyetli ve borcunu ödememek için gerçek olmayan iddialarda bulunduğunu, kendi imzası dışında senetteki üçüncü kişilerin imzasına itiraz etmesinin imzaların bağımsızlığı ilkesine ters olduğunu, senedin zorla imzalatıldığı ,teminat senedi olduğu, lehtar olan cirantanın imzasının sahte olduğu iddialarının çelişkili olduğunu beyanla davanın reddine karar verilmesini talep etmiştir. Büyükçekmece ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında, alacaklının davalı , borçlunun ise davacı ve dava dışı ... olduğu, 129.000,00 TL asıl alacak 3.604,93 TL işlemiş faiz olmak üzere toplam 132.604,93 TL üzerinden kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı , takip dayanağı senedin 17.09.2019 düzenleme ve 17.10.2019 vade tarihli, lehtarının ..., borçlusunun davacı ... olduğu, arka yüzünde lehtar ve davalının cirosu bulunduğu görülmektedir.
 Menfi tespit davasında borçlu borcun varlığını inkar ediyorsa, kural olarak, hukukî ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve alacaklı hukukî ilişkinin ( borcun ) varlığını kanıtlamak durumundadır. Kambiyo senetleri temel hukukî ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir.
@@ -35,6 +37,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 13. HD 2024/1595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078730700)
+
 Mahkemece taşınmazlar başında keşif ve bilirkişi incelemesi yapılması yönünde karar verilmesine rağmen bu hususlar yerine getirilmeden hüküm verilmesinin usule aykırı olduğu, her ne kadar dava konusu çeklerde davalının cirosu yok ise de, çeklerin davalıya tesliminden sonra beyaz ciro ile şirket yönetim kurulu başkanına teslim edildikleri, zira çeklerde cirosu bulunan ...'ın davalı şirketin yönetim kurulu başkanı olduğu, davacılar tarafından çeklerin davalıya verildiğinin sözleşme ile de sabit olduğu, davalının da bu durumu kabul ettiği, bu nedenlerle davalının sorumluluktan kurtulamayacağı, Mahkemenin pasif husumet nedeniyle menfi tespit talebinin reddi kararının hatalı olduğu, her ne kadar taşınmaz satış sözleşmesi adi yazılı şekilde yapılmış ise de, Yargıtay kararları ile bazı durumlarda bu tür sözleşmelerin geçerli kabul edildiği, sözleşmedeki edimler ifa edildikten sonra geçersizliğin ileri sürülmesinin dürüstlük kuralına aykırı olduğu, bu nedenle Mahkemenin kira kaybı talebini reddetmesinin de hatalı olduğu, taraflar arasındaki uyuşmazlığın aynı sözleşmelerden kaynaklanması karşısında Mahkemece altı ayrı vekalet ücretine hükmedilemeyeceği ve bu sebeplerle kararın kaldırılması
 gerektiğine ilişkindir. Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre;
 
@@ -47,6 +51,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun
 
 ## İstanbul BAM 16. HD 2024/1590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073491900)
+
 G E R E K Ç E: Dava, icra takibinden sonra açılan menfi tespit davasıdır. Davacı, takibe konu çekin keşidecisi olduğunu, çekin lehtarı görünen ... San. ve Tic. A.Ş. imzasının sahte olduğundan bahisle, çekten dolayı borçlu olmadığının tespitine karar verilmesini talep etmiş, ilk derece mahkemesince davanın reddine, davacının 229.984,18 TL’nin %20’si kadar icra inkar tazminatı ödemesine karar verilmiş, karara karşı davacı vekili tarafından istinaf yargı yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davacının davaya konu 30/04/2020 keşide tarihli ve 172.013,33 TL bedelli çekin keşidecisi olduğu, davacının çekteki imzasını inkar etmediği, davacının çeki lehtar ... San. ve Tic. A.Ş. adına düzenlediği ve akabinde çekin lehtara gönderilmek için kargoya verildiğinde çalındığını iddia ettiği, takibe konu çekte lehtar ... San. ve Tic. A.Ş.’nin ciro ve kaşesinin bulunduğu, lehtarın cirosundan sonra üç ciranta cirosunun daha mevcut olduğu ve en son çekin hamili davalı tarafından ...
 A.Ş.’ne ciro yoluyla devredildiği, bankaya ibraz edildiği, ancak işlem yapılmadığı görülmüştür. Türk Ticaret Kanunu'nun 677. maddesi hükmüne göre, ticari senetteki geçersiz imza sadece kendisi yönünden hükümsüzlük sonucu doğurur. Senetteki her imza diğerlerinden bağımsız olarak sadece imza sahibini bağlar. İmzaların bağımsızlığı ilkesi, çeke atılı her geçerli imzanın sahibini bağladığını, geçersiz imzaların sahiplerinin sorumlu tutulmamasına rağmen, çekin geçerliliğini ortadan kaldırmadığını ifade eder. Geçerli imzaların sahipleri, başkasının imzasının geçersiz olduğunu ileri sürerek kambiyo sorumluluğundan kurtulamazlar. Geçersiz bir imza sahibini bağlamaz ise de, ciro zincirini de koparmaz. Buna göre somut olayda çekteki ciro silsilesinin görünüşte düzgün olduğu, keşideci olan davacının kendisinden sonra gelen lehtar ve cirantaların imzalarının sahteliğine dayanarak sorumluluktan kurtulamayacağı, davalının Büyükçekmece C. Başsavcılığının 2020/16780 sor. sayılı soruşturmasında taraf olmadığı, İstanbul ... İcra Müdürlüğünün ... Esas sayılı takip dosyasında çek bedelini alacaklı ... A.Ş.’ne ödediği, Büyükçekemce C.
 Başsavcılığından çekin onaylı örneğini alarak davaya konu icra takibini başlattığı, davalının kötüniyetli hamil olduğunun davacı tarafça ispatlanamadığı, bu nedenle davalının çekin yasal hamili olduğu, davalıdan çek bedelini tahsil eden ... A.Ş. ile davacı arasında yapılan ve davalının taraf olmadığı protokolün davalıya karşı ileri sürülemeyeceği, alınan bilirkişi raporlarında, çekin davalının ticari defterlerinde kayıtlı olduğu, ancak mal ve hizmet teslimi ile fatura tespit edilemediği belirtilmişse de, kambiyo senedi olan çek sebepten mücerret olduğundan, ispat külfetinin genel kuralın aksine davacı üzerinde bulunduğu, bu nedenlerle, davanın reddine dair ilk derece mahkemesi kararı isabetli olduğundan, davacı vekilinin istinaf isteminin reddine karar verilmiştir.
@@ -54,6 +60,8 @@ Başsavcılığından çekin onaylı örneğini alarak davaya konu icra takibini
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1. maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073808400)
 
 Mahkemece hükme esas alınan bilirkişi raporlarının eksik, hatalı ve birbirleri ile çelişki olduğu, rapora karşı itirazları ile yeni bir bilirkişiden rapor alınması taleplerinin haksız olarak reddedildiği, davacının bizzat davalıya göndermiş olduğu mesaj ile borcunu kabul ettiği hususunun bilirkişi raporu ile gerekçeli kararda değerlendirilmediği, davacının herhangi bir baskı altında olmaksızın ödeme yaptığı, Mahkemece faiz başlangıç tarihinin hatalı şekilde belirlendiği ve bu sebeplerle verilen kararın hatalı olup kaldırılması gerektiğine ilişkindir.Dosya kapsamından; tarafların ticari defterleri üzerinde inceleme yapılmak suretiyle düzenlenen kök bilirkişi raporunda, davacının 2012 ila 2018 yıllarına ait ticari defterlerinin incelendiği, raporda davacı tarafından 2017 ve 2018 yıllarına ait ticari defterlerin açılış ve kapanış tasdiklerinin ibraz edilmediğinin bildirildiği ve bu yıllara ait defter açılış ve kapanış onaylarının tablo halinde gösterilmediği, bununla birlikte davacının davalı ile olan ticari ilişkisinin tespiti açısından 2017 yılı başlangıcı esas alınarak bu tarihten sonra kayıtlara alınan çeklerin gösterildiği, bu tarihten önce ve sonrasına ilişkin bir hesap
 dökümünün olmadığı, davalının ticari defterleri yönünden yapılan incelemede ise 2012 ila 2016 yıllarına ait ticari defterlerin incelendiği belirtilerek hangi defterlerin açılış ve kapanış tasdiklerinin sunulmadığının gösterildiği, davalının ticari defterlerinde davacı ile olan ticari ilişkisinin ise 18.05.2010 tarihinden 15.10.2014 tarihine kadar olan kısmının incelendiği ve raporda hesap dökümü yapılarak bu tarihler arasında davalı tarafından düzenlenen faturalar ile davacı tarafından yapılan ödemelerin hesaplandığı, buradan hareketle davacının kendi ticari defterlerine göre 04.03.2017 tarihi itibariyle davalıdan 72.271,63 TL alacaklı olduğunun, davalının ticari defterlerine göre ise 15.10.2014 tarihi itibariyle davalıya 48.263,77 TL borçlu olduğunun tespit edildiği, bundan sonra ise davalının ticari defter kayıtlarında bulunan faturaların davacının defterlerinde kayıtlı olup olmadığı belirlendikten sonra yine davalının defterlerindeki davacı ödemelerinin toplam fatura bedelinden mahsubu ile alacak borç durumunun belirlendiği, ek raporda ise davacının 2017 yılı ticari defterlerinde davalı adına ödeme olarak kaydettiği 4 adet çekin davalıya ciro edildiği ve tahsil edilmiş oldukları
@@ -68,6 +76,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KA
 
 ## Kayseri BAM 6. HD 2024/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044030800)
+
 Davalı ... vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, müvekkilinin ... Mah. ...
 
 …
@@ -80,6 +90,8 @@ bedeli ödenmiş bono senedinin davalı ... tarafından yağmalandığı ve müv
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/03/2024 tarih ve 2023/41 E. - 2024/274 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051004600)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Asıl davada;Davacıların İstanbul ... İcra Daresinin ... sayılı takip dosyasında takibe konulan 07.03.2014 keşide tarihli ... seri nolu 100.000 Euro bedelli, muhatabı ...
 
@@ -101,6 +113,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Taraf vekillerinin ist
 
 ## İstanbul BAM 14. HD 2024/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065342400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...
 
 …
@@ -116,6 +130,8 @@ Bu kapsamda bir kimsenin muntazam bir ciro zinciriyle çeki iktisabı, kendisine
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Adana BAM 9. HD 2024/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045196000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin müteahhitlik ve inşaat alanında faaliyet gösterdiğini, ticari faaliyeti kapsamında alacaklarına istinaden keşidecisi ... Mimarlık Taah. İnş.Emlak Yapı ith.İhr...Ltd.Şti.'den aldığını, Ingbank ...
 

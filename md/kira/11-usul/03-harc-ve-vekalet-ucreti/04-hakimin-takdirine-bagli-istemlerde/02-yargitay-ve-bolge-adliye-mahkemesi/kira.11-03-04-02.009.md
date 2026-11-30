@@ -26,7 +26,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106439300)
 
-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/2 maddesine göre manevi tazminat yönünden davanın kısmen kabul kısmen reddi halinde davalı lehine hükmedilecek nisbi vekalet ücreti davacı lehine hükmedilen vekalet ücretini geçemez. Manevi tazminat isteminin reddedilen kısmı kabul edilen kısmından fazladır. Davacılar yararına manevi tazminat yönünden 3.550,00 TL vekalet ücretine hükmedilmiş olup davalılar C.. K.. ve Yeşim Koyunbaba yararına da aynı miktarda vekalet ücretine hükmedilmesi gerekirken 8.050,00 TL vekalet ücretine hükmedilmesi doğru değildir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/2 maddesine göre manevi tazminat yönünden davanın kısmen kabul kısmen reddi halinde davalı lehine hükmedilecek nisbi vekalet ücreti davacı lehine hükmedilen vekalet ücretini geçemez. Manevi tazminat isteminin reddedilen kısmı kabul edilen kısmından fazladır. Davacılar yararına manevi tazminat yönünden 3.550,00 TL vekalet ücretine hükmedilmiş olup davalılar C.. K.. ve ... yararına da aynı miktarda vekalet ücretine hükmedilmesi gerekirken 8.050,00 TL vekalet ücretine hükmedilmesi doğru değildir.
 
 ## Yargıtay 4. HD 2014/15042 K.
 

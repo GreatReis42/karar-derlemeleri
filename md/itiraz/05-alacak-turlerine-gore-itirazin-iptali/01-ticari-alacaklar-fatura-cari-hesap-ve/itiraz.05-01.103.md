@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647620900)
+
 İstinafa konu uyuşmazlığın, saklama sözleşmesinden kaynaklı itirazın iptali davası olup iş bölümü kararına göre saklama sözleşmesinden kaynaklanan alacak davaları dairemizin görevinde ise de itirazın iptali davası görev alanımızda değildir. Dava bu haliyle ticari dava niteliğindeki itirazın iptali davası olduğundan; Hâkimler ve Savcılar Kurulu Birinci Dairesi'nin, İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri ve Ceza Daireleri arasındaki iş bölümüne ilişkin; 02/09/2020 tarihli ve 36826 sayılı kararına göre; "İİK'nın 67. maddesine göre açılan ticari dava niteliğindeki itirazın iptali davaları sonunda verilen hüküm ve kararlar" ile ilgili istinaf incelemesi İstanbul Bölge Adliye Mahkemesi 16.-44. Hukuk Dairesi'ne ait bulunduğundan dosyanın İstanbul Bölge Adliye Mahkemesi 16.-44 Hukuk Dairesi'ne gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2021/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649696900)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, " İnsan Kaynakları Süreçleri Yapılandırma Projesi Hizmet Alımı Sözleşmesi " kapsamında fatura alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Taraflar arasında; davalı şirketin idare, davacı şirketin yüklenici olarak nitelendirildiği dava konusu 14/09/2017 tarihli hizmet alım sözleşmesinin düzenlendiği, hizmet alım sözleşmesi kapsamında davacı yüklenici şirket tarafından davalı şirket adına eğitim ve konferans bedeli adı altında faturalar düzenlendiği, taraf şirketlerin karşılıklı olarak faturaların ödenmesi ve faturaların kabul edilmeyerek iade edildiğine dair karşılıklı ihtarnamelerin düzenlendiği, davacı şirket tarafından İstanbul ... İcra Müdürlüğünün ... Esas sayılı icra takip dosyasında 04/05/2018 tarihinde 652.540,00 TL alacağın tahsili amacıyla ilamsız icra takibi başlatıldığı, takip konusu alacağın sebebinin sözleşmenin beşinci maddesinin ikinci fıkrasına göre verilen 79 adet eğitim hizmet bedeli olduğunun belirtildiği, davalı şirket tarafından takibe karşı ve borca karşı itirazda bulunulduğu konularında herhangi bir uyuşmazlık yoktur.
 Uyuşmazlık, terör örgütlerine aidiyeti, iltisakı veya irtibatı nedeniyle 5271 sayılı Ceza Muhakemesi Kanunun 133.maddesi uyarınca kayyum atanan ve devamında kayyumların yetkileri Tasarruf Mevduatı Sigorta Fonuna devredilen şirketler aleyhine açılan davalar hakkında davanın dava şartı yokluğu nedeniyle ret kararının usulüne uygun olup olmadığıdır. Dosya kapsamından ve özellikle davalı vekilinin cevap dilekçesi ve eklerinden, davalı şirketin, Anayasanın 121.maddesi ile 25/10/1983 tarihli ve 2935 sayılı Olağanüstü Hal Kanunun 4.maddesine göre; Cumhurbaşkanının başkanlığında toplanan Bakanlar Kurulunca 15/08/2016 tarihinde kararlaştırılan 1 Eylül 2016 tarihli, 29818 sayılı ikinci mükerrer Resmi Gazetede yayınlanan, 674 sayılı Olağanüstü Hal Kapsamında Bazı Düzenlemeler Yapılması Hakkındaki KHK'nin 19.maddesinde;
@@ -45,6 +49,8 @@ Ankara 2.Asliye Ticaret Mahkemesince ise; dilekçe içeriğinde iflas takibi ned
 
 ## İstanbul BAM 17. HD 2021/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642805000)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava, " ... - Filo Müşteri Servis - Bakım Sözleşmesi " kapsamında alacağın tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Dosya kapsamından; taraflar arasında 30/04/2015 tarihli sözleşme imzalandığı, sözleşmede, davalının filo müşterisi, davacının ise şirket olarak yer aldığı, sözleşmenin konusunun filo müşterisinin sözleşmede öngörülen ve tanımlanan şekilde servis ve serviste kullanılan yedek parça hizmetlerinden yararlanması ile tarafların hak alacak ve borçlarının düzenlenmesi olduğu, sözleşme süresinin üç yıl olarak belirlendiği, ödemenin sözleşmenin sekizinci maddesinde ödeme vadesinin otuz gün olarak belirtildiği, vadesi gelen ödemelerin şirket adına açılmış bulunan banka hesaplarına yatırılacağına yer verildiği, davacı şirket tarafından davalı ... 2015 tarihli faturalar düzenlendiği, faturaların değişik tutarlı olduğu, davacı vekilinin davalı hakkında Bakırköy ... İcra Müdürlüğünün ...
 Esas sayılı dosyasında toplam 8.428,88 TL cari hesap alacağının tahsili amacıyla 26/11/2015 tarihinde ilamsız icra takibi başlattığı, davalı tarafından takibe karşı yasal süre içerisinde itiraz edildiği, davacının ise İİK 67.maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu itirazın iptali davasını açmış olduğu anlaşılmıştır. Taraflar arasında imzalanan sözleşme konusunda herhangi bir uyuşmazlık yoktur.
 
@@ -57,6 +63,8 @@ incelemesinde faturaların içeriği ve tebliğinin usulüne uygun olup olmadı�
 
 ## İstanbul BAM 44. HD 2021/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646098300)
+
 Bilirkişi raporuna karşı yapmış oldukları itirazların değerlendirilmeden karar verildiğini, Davacının, davalıya ait ürünleri sözleşme gereğince teşhir etmediğini, sipariş verip mağazasında bulundurmadığını, bu nedenle açılış bedeline ilişkin olarak düzenlenen faturaların haksız olduğunu,Sözleşmeden doğan borçların ödendiğini,Düzenlenen faturalar her ne kadar davalı defterlerine işlenmiş ise de, bu faturaların mağaza açılış desteğine ilişkin olduğunun davalı tarafça düşünülmediğini, bu faturaların sözleşme gereğince düzenlendiğinin düşünüldüğünü, bu nedenle deftere kaydedildiğini, ancak bu faturaların deftere kaydedilmiş olmasının kabul anlamına gelmeyeceğini, Sözleşmedeki mağaza kavramının fiziki mağaza olarak değerlendirilmesi gerektiğini, internet mağazası açılmasının az gerektirdiğini veya neredeyse hiç yatırım gerektirmediğini beyan ederek mahkeme kararının kaldırılmasına karar verilmesini talep etmiştir.
 İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, davacı tarafça davalı adına düzenlenen ''mağaza açılış desteği'' içerikli 2 adet faturadan kaynaklı olarak cari hesap nedeniyle başlatılan icra takibine vaki itirazın iptali davasıdır.Bakırköy .... İcra Dairesinin ...
 
@@ -67,6 +75,8 @@ HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerekmiş
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun Bakırköy 1. Asliye Ticaret Mahkemesi'nin 19/09/2017 tarih ve 2016/909 E. 2017/636 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642583900)
 
 …
 
@@ -80,6 +90,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf b
 
 ## İstanbul BAM 45. HD 2021/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653001600)
+
 Asliye Ticaret Mahkemesinin 2017/1118 E. ayılı dosyasında davacının Zemin Etüd, davalının PM olduğu, İstanbul 33. İcra Müdürlüğünün ... E. sayılı dosyası ile PM aleyhinde 135.043,68 TL'si İstanbul ili, Pendik ilçesinde deniz sondajı yapılmasına ilişkin sözleşme konusu alacak, 6.577,77 TL'si ise Katar'da verilen mühendislik hizmetine ilişkin alacak olmak üzere toplam 141.621,45 TL üzerinden başlatılan icra takibine, PM tarafından yapılan itirazın iptalinin talep edildiği, davanın 25/12/2017 tarihinde açıldığı, her iki dosyaya konu sözleşmelerin ve tarafların aynı olduğu, dosyalar arasında fiili ve hukuki irtibat bulunduğu açıktır. Yargıtay 15. Hukuk Dairesinin 21/05/2018 tarihli 2018/535 E. 2018/2069 K. sayılı ilamı; "Takas müessesesi 6098 sayılı TBK'nın 139 ve devamı maddelerinde düzenlenmiştir. Maddenin birinci fıkrası gereğince, iki kişi, karşılıklı bir miktar para veya özdeş diğer edimleri birbirine borçlu bulundukları takdirde her iki borç muaccel ise her biri alacağını borcuyla takas edebilecektir. Aynı maddenin ikinci fıkrasına göre de alacaklardan biri çekişmeli olsa bile takas ileri sürülebilecektir.
 Yine TBK 143/I. maddesi hükmünce; takas, borçlunun takas iradesini alacaklıya bildirmesiyle gerçekleşecek olup bu durumda her iki borç, takas edilebilecekleri anda daha az olan borç tutarınca sona erecektir. Bu durumda mahkemece, davalı tarafça süresi içinde takas def'iinde bulunulduğu, çekişmeli olsa dahi borçlunun varlığını ileri sürdüğü alacağı için takas defiinde bulunabileceği, davalı yüklenicinin davanın karara bağlanmasından sonra davacı taşeron aleyhine açtığı asıl davanın dayanağını oluşturan eser sözleşmesinin ifası sırasında uğradığı zararlarla ilgili takas ileri sürdüğü ve sigortadan tahsil ettiği miktarlar dışında karşılanmayan zararı ile ilgili İzmir 11.
 
@@ -91,6 +103,8 @@ Birleştirmenin koşulu olan bağlantı kavramı ise aynı Yasanın 166/4 maddes
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı / karşı davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 4. Asliye Ticaret Mahkemesi'nin 2017/1017 E. 2019/315 K. sayılı ve 29/03/2019 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2021/317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642779400)
 
 Davalı cevap vermemiştir.
 
@@ -109,6 +123,8 @@ Bu anlatılanlar ışında Mahkemece taraflara ait ticari defterler üzerinde ka
 
 ## İstanbul BAM 43. HD 2021/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646061000)
+
 …
 
 :Dava, cari hesap borcuna dayalı olarak başlatılan ipoteğin paraya çevrilmesi yoluyla icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, davalı tarafın vade farkı ve bunun KDV'sinden sorumlu olup olmadığı ile reddedilen kısım yönünden davalı yararına vekalet ücreti ve %20 tazminata hükmedilmesinin gerekip gerekmediği noktasındadır.Vade farkı, taraflar arasında, borcun vadesinde ödenmemesi halinde mal ve hizmet bedeline belirlenen oranda ekleme yapılmak suretiyle borcun ulaştığı miktarı belirleyen bir unsurdur. Başka bir deyişle mal ve hizmet bedelinin ödenmesi gereken günde ödenmemesi halinde, alacağın gecikmesi nedeniyle ulaştığı miktar, yani mal ve hizmetin yeni fiyatıdır. Bu yönüyle vade farkını faizden ayırt etmek büyük önem arz etmektedir. Dolayısıyla, vade farkı istemi faiz niteliğinde olmayıp, geç ödemeden doğan fiyat farkıdır.Temerrüt faizi ise, borçlunun ifası mümkün ve muaccel olan bir borcu zamanında ifa etmemesi ile birlikte, gecikmiş duruma düşmesi halinde talep edilebien bir faiz çeşididir. Başka bir deyişle; temerrüt faizi, borçlunun ifada nitelikli bir gecikmesi halinde, zamanında ödenmeyen borç için ödenmesi gereken faizdir.
@@ -123,6 +139,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davacı vekilinin istin
 
 ## İstanbul BAM 17. HD 2021/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640817300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, tarafların ticari defter ve kayıtları ile bilirkişi raporuna göre; davacının faturaya dayanan alacakları için davalı borçlu hakkında İstanbul ...
 
 …
@@ -135,6 +153,8 @@ Asliye Ticaret Mahkemesinin 2013/134 Esas sayılı dosyasından 14.04.2014 tarih
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalının istinaf başvurusunun KABULU İLE, HMK'nun 353/1b-2 maddesi uyarınca İstanbul 8. Asliye Ticaret Mahkemesinin 21/12/2017 tarih ve 2014/1319 Esas, 2017/1027 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2021/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635317900)
 
 Mahkemece hükme esas alınan bilirkişi raporunda, davalının defterlerini ibraz etmediği, davacı şirketin ticari defterleri incelenerek davacı şirket kayıtlarına göre davacı şirketin davalı şirketten takip tarihi itibarı ile 77.457,49 TL alacaklı olduğu; taraflar arasında akdedilen 24.05.2018 tarihli Protokol ekinde yer alan eksik ve ayıplı imalat listesi dikkate alınarak ... Apartmanında ve ... Apartmanında yapılan teknik incelemede, tespit edilen ayıpların açık ayıp niteliğinde olduğu, bu ayıbın 1.000.00 TL onarım bedeli ile giderilebileceğinin belirlendiği, mahkemece söz konusu ayıplara ilişkin davalı işsahibinin herhangi bir ayıp ihbarının olmadığı gerekçesi ile itirazın iptaline karar verilmiştir. Davacı ile davalı şirket arasında 16.02.2016 tarihinde ... isimli taşınmazın cephe kaplama doğrama işlerinin yapılması için 2.999.000,00 TL bedelli sözleşme ile 22.08.2016 tarihli ... isimli proje içinde 577.000,00 TL bedelli yüklenici sözleşmesi yapıldığı;
 12/10/2017 tarihli ek protokol ile değeri 350.000,00 TL olan taşınmaz konusunda barter ödeme yapılacağı hususunun belirlendiği ve 24/05/2018 tarihi itibarıyla tarafların eksik işleri belirleyerek cari hesap mutabakatı sonucu 118.000,00 TL nesafet kesintisi ve barter ödeme sonrası kalan 57.000,00 TL borcun eksiklerin tamamlanması halinde 60.000,00 TL olarak ödeneceği kararlaştırılmıştır. Taraflar arasında 24/05/2018 tarihi itibarıyla tarafların eksik işleri belirleyerek cari hesap mutabakatı sonucu 118.00,00 TL nesafet kesintisi ve barter ödeme sonrası kalan 57.000,00 TL borcun eksiklerin tamamlanması halinde 60.000,00 TL olarak ödeneceği kararlaştırıldığına göre, ayrıca ayıp ihbarına gerek olmaksızın bilirkişinin belirlediği 1.000,00 TL onarım bedelinin bu miktardan düşülmek suretiyle iş bedeli hakkında karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru olmamıştır.

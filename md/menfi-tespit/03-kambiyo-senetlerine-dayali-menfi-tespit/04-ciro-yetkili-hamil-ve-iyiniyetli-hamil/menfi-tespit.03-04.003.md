@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/18227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806826500)
+
 Davalı ... vekili, davaya konu çeklerin nama yazılı olduğunu doğal olarak da ilk cironun davalı ... Madencilik Ltd.
 
 …
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalı vekilinin sair tem
 
 ## Yargıtay 19. HD 2012/10187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805708500)
+
 Davacı vekili, davalının müvekkili aleyhine icra takibi yaptığını, takibe konu senedin dava dışı ve davacının eşi olan ...'a boş olarak verilen teminat senedi olup, bedelsiz olduğunu, müvekklinin söz konsu senetle ilgili ... aleyhine açtığı menfi tespit davasının derdest olduğunu davalının, ...'ın yakını olduğunu, senedin sonradan doldurulduğunu ve davalıya muvazalı olarak devredildiğini, senette alacaklı ve borçlu sıfatının birleştiğini, bu nedenle ortadan bir borç bulunmadığını iddia ederek boçlu olmadıklarının tespiti ile davalının tazminata mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili 12.10.2011 tarihli dilekçesinde, dava dışı ...'ın müvekkilinden aldığı para karşılığı dava konusu senedi ciro ederek verdiğini, müvekkilinin iyiniyetli 3. kişi olduğunu, taraflar arasında geçen olayların müvekkilini bağlamayacağını savunarak davanın reddi ile lehlerine tazminata karar verilmesini istemiştir.
@@ -47,6 +51,8 @@ Dava konusu senet, davacı ... tarafından düzenlenmiş olup lehdarı dava dı�
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/8003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813567500)
 
 Davacı vekili, davalı tarafından 8 adet çeke dayalı başlatılan takipte, borcun asıl sahibinin müvekkili şirketin ortağı Sezgin US olup takip alacaklısı davalının bu şahsın kayınpederi olduğunu, şirket ortaklarının anlaşarak şirket borçlarını kendi aralarında paylaştıklarını, şirketin takip konusu çekler nedeniyle lehdar dava dışı Atmaca Ltd Şti’ne olan borçlarının Sezgin Us tarafından üstlenildiğini çeklerin bu kişi tarafından ödenip, davalı kayınpederinin taşınmazı üzerine konulan ipoteğin fekkedildiğini, çeklerin müvekkili şirkete verilmeyerek davalıya alacağın temliki suretiyle ciro edilerek, müvekkili aleyhine takibe geçildiğini ileri sürerek, çeklerin çek hükmünde olmadığının, ciro zincirinin kopuk olduğunun ve davalıya borçlu olmadığının tespitini ve çekler ile takibin iptalini talep ve dava etmiştir.
 
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2012/5764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805338900)
+
 Davalı vekili, müvekkilinin ...’dan olan alacağına karşılık bu bonoları aldığını belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap ve toplanan deliller doğrultusunda davacının, davalının kötüniyetli hamil olduğunu ve bilerek davacı zararına iktisapta bulunduğunu kanıtlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -71,6 +79,8 @@ Dava konusu bonoların lehdarı ... olup bonolardan ikisi ...'dan ...'a bu kişi
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/3924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806273800)
 
 Davalı vekili, takibe konu çekin müvekkil bankanın kredi borçlusu ... tarafından devir ve temlik cirosu ile temlik alındığını, davanın haksız ve hukuki dayanaktan yoksun olduğunu, reddi gerektiğini savunmuştur.
 
@@ -83,6 +93,8 @@ Menfi tespit davasında davacı borçlu lehine tazminata hükmedilebilmesi için
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/8276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810195900)
 
 Davacı vekili, taraflar arasında tuz alım satım ilişkisi bulunduğunu, 30.04.2009 tarih ve 6945577 numaralı Türk Ekonomi Bankası’na ait 49.700.00.-TL’lik çeke karşılık mal tesliminin yapılmadığını ileri sürerek söz konusu çek nedeniyle müvekkilinin borçlu olmadığının tesbitine karar verilmesini talep ve dava etmiş, yargılama sırasında davacı vekili dava dışı ... Zahire Ltd.Şti.’nin yalnızca müvekkili aleyhine icra takibine giriştiğini, bu icra dosyasına ödeme yapıldığını davaya istirdat davası olarak devam ettiklerini belirtmiştir.
 
@@ -98,6 +110,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2010/10014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032061100)
+
 Davacılar vekili, davalının müvekkilleri hakkında başlattığı ilamsız takibe süresinde itiraz ettiklerin, alacaklının talebi üzerine İcra Tetkik Merci Hakimliğince müvekkillerinin itirazının kaldırıldığını, takip konusu borcun zamanaşımına uğradığını, müvekkillerinin davalıya borcu bulunmadığını, müvekkili ...'un ciranta olduğunu, süresinde ödememe protestosu çekilmediğinden müracaat hakkının yitirildiğini ileri sürerek, müvekkillerinin davalıya borçlu olmadığının tespiti ile % 40 oranında kötüniyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacıların takibe itirazında zamanaşımı itirazını ileri sürmediğini, müvekkilince kambiyo senetlerine mahsus takip yapılmadığını, ilamsız takip yapıldığını, cirantaya ödememe protestosu çekilmediğinden bahisle menfi tespit davası açılamayacağını savunarak, davanın reddini istemiştir.
@@ -112,6 +126,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı ... vekili
 
 ## Yargıtay 11. HD 2010/2778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013731900)
+
 Mahkemece, duruşmalı inceleme neticesinde itirazın kabulüne,ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
 …
@@ -124,9 +140,11 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati haciz kararı alan a
 
 ## Yargıtay 11. HD 2010/1681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008727800)
+
 Davacı vekili, müvekkili şirket emrine düzenlenmiş olan 26.09.2006 keşide tarihli 30.000 YTL bedelli çekin müvekkilinin işyerinden çalındığını, Şişli C. Başsavcılığı’na suç duyurusunda bulunulduğunu, Kadıköy 3. Asliye Ticaret Mahkemesi’nin 2006/451 Esas sayılı dosyası ile çalınan çekler için iptal davası açıldığını, yargılama devam ederken davalı ...’ın dava konusu çeke dayalı olarak İstanbul 3.İcra Müdürlüğü’nün 2006/15629 Esas sayılı dosyasında hamil sıfatı ile takip başlattığını, çekin arka yüzünde müvekkili şirketin cirosu olarak görünen kısımdaki kaşenin, şirket adresinin sahte olduğunu, imzanın şirket temsilcilerine ait olmayıp sahte olduğunu, davalının kötüniyetli olduğunu, çalıntı çek ile takip yaptığını ileri sürerek, TTK’nun 675 vd. maddeleri uyarınca 26.09.2006 tarih ve 30.000 YTL bedelli çekin istirdadına karar verilmesini talep ve dava etmiştir.
 
-Davalı vekili, müvekkilinin dava konusu çeki alacağına karşılık ... Aksoy’dan ciro ve teslim yolu ile iktisap ettiğini, dava konusu çek emre düzenlenmiş olup TTK’nun 700/1 ve 702 maddeleri uyarınca yetkili hamil olduğunu, çekteki ciro silsilesinin tam olduğunu, müvekkilinin iyiniyetli 3. kişi olduğunu, iktisapta müvekkiline atfedilecek bir kusur bulunmadığını, keşidecinin İstanbul 3.
+Davalı vekili, müvekkilinin dava konusu çeki alacağına karşılık ...’dan ciro ve teslim yolu ile iktisap ettiğini, dava konusu çek emre düzenlenmiş olup TTK’nun 700/1 ve 702 maddeleri uyarınca yetkili hamil olduğunu, çekteki ciro silsilesinin tam olduğunu, müvekkilinin iyiniyetli 3. kişi olduğunu, iktisapta müvekkiline atfedilecek bir kusur bulunmadığını, keşidecinin İstanbul 3.
 
 …
 
@@ -141,6 +159,8 @@ TTK’nun 704. maddesi hükmünde "Çek herhangi bir suretle hamilinin elinden �
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/3859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885237000)
 
 Davacılar vekili, müvekkillerinin murisi ...’in davalı ...’dan faizle borç para aldığını, paranın teminatını teşkil etmek üzere 6 adet keşide tarihi ve yeri boş çek verdiğini, ayrıca taşınmazını davalıya teminat gösterdiğini, 6 adet çekin 4 adedini davalı ... tarafından Bolu İcra Müdürlüğünün 2001/4232 sayılı dosyasından takibe konulması üzerine Bolu 2. Asliye Hukuk Mahkemesinin 2001/471 Esas sayılı dosyasından dava açıldığını, halen davalı ...’nın elinde 4.500.000.000 TL ve 5.000.000.000 TL bedelli 2 adet çek bulunduğunu, davalı ...’ya olan borcun 05.01.2001 tarihli protokolle ödendiğini, protokolden 4 gün sonra muris ...’in hayatını kaybettiğini, davalının bu durumdan faydalanarak çeklerin tahsilini istediğini, çeklerden dolayı müvekkillerinin borcu bulunmadığını ileri sürerek müvekkillerinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

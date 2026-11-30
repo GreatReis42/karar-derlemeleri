@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097345200)
+
 Davacı vekili; müvekkilinin prostat şikayetiyle davalı şirkete bağlı özel hastaneye gittiğini, tedavi sırasında baş ağrısı şikayetiyle hemşirelerin sol kalçasından iğne yaptığını, hatalı iğne nedeniyle engelli bir birey haline döndüğünü ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi ve 40.000,00 TL manevi tazminat talep etmiş, 15.06.2015 tarihli ıslah dilekçesiyle maddi tazminat talebini 47.172,46 TL'ye yükseltmiştir.
 
 …
@@ -37,6 +39,8 @@ Mahkemenin 02.07.2015 tarihli ve 2013/141 E., 2015/1248 K. sayılı kararıyla; 
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098888700)
 
 Davalılar vekili; dava süresinde açılmadığından zamanaşımı itirazı bulunduğunu, tedavinin tıbbın kurallarına uygun olduğunu, davacıdan alınan rızanın tıbbi açıdan yeterli olduğunu savunarak davanın reddini istemiştir.
 
@@ -59,6 +63,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2024/3353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120966300)
+
 Davacı vekili; müvekkilinin davalılardan ... ile estetik ameliyat olmak üzere 17.200,00 Türk Lirası karşılığı anlaştığını, ameliyatın davalıya ait olan diğer davalı şirket kliniğinde gerçekleştirildiğini, ameliyattan sonra vücudunun olağan yapısının estetik müdahale sonucu tamamen bozulduğunu, ameliyattan sonra 2 gün boyunca kaybettiği aşırı kan sebebiyle kalbinde halen daha devam etmekte olan çarpıntılar yaşadığını ileri sürerek, ödenen ameliyat bedelinin şimdilik 1.000,00 Türk Lirasının ödeme tarihinden itibaren işleyecek yasal faiziyle, yeni bir estetik ameliyat ve tedavi giderleri için şimdilik 1.000,00 Türk Lirası maddi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle, 150.000,00 Türk Lirası manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalılar vekili; müvekkillerine yüklenebilecek bir kusurun mevcut olmadığını, davacı hastanın iyilik hali ile taburcu edildiğini, sadece kan oranında düşüklük mevcut olup, kendisine kan nakli yapılması gerektiği halde nakil işlemini kabul etmediğini, ameliyat sonrası döneme ilişkin uyarıları dikkate almaması ve tavsiyelere uymaması sebebiyle komplikasyonların oluşmasının mümkün olduğunu, hekimin, hastaya verdiği tavsiye ve yönelttiği uyarılara riayet edilmemesi nedeniyle ortaya çıkabilecek zararlardan sorumlu tutulmasının yasal olarak mümkün olmadığını savunarak, davanın reddini istemiştir.
@@ -74,6 +80,8 @@ Somut olayda, Adli Tıp Kurumu'ndan ve bilirkişi heyetinden alınan raporlarda 
 SONUÇ: Yukarıda açıklanan nedenlerle İlk Derece Mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin kararın usul ve yasaya aykırı olması nedeniyle HMK'nun 373/1. maddesi gereğince Samsun Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararı KALDIRILARAK; Samsun .1 Tüketici Mahkemesinin 2018/392 E. ve 2022/277 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114312600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -97,6 +105,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/3157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114309000)
+
 Mahkemece önceki kararda direnilmesi üzerine Hukuk Genel Kurulunca değişik gerekçeyle direnme kararının bozulmasına karar verilmiştir.
 
 …
@@ -117,6 +127,8 @@ Bozmadan sonra alınan bilirkişi raporunda gluteal bölgeye yapılan IM enjeksi
 
 ## Yargıtay 3. HD 2024/3029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102844700)
+
 Davacılar vekili; müvekkili ...'in eşi ve diğer müvekkilerinin annesi olan ...'in davalı ...'nde kalp ameliyatı sonrası yoğun bakıma alındığını, iki üç saat kadar sonra da hastanın yoğun bakım ünitesinden çıkarılarak normal odaya alındığını, normal odada başka bir hasta ve hastanın ziyaretine gelmiş sekiz-on kişi civarında hasta yakını bulunduğunu, bu durumun müvekkillerince görevli kişilere iletildiğini, ancak gerekli özenin gösterilmediğini, hasta yakınlarının uyarılmadığını, ameliyattan birkaç gün sonra hastanın durumunun ağırlaştığını, durumu derhal ameliyatı yapan davalı doktor ...'a ilettiğini, müteveffanın iki adet kaburga kemiğinin kırıldığını ve yeniden ameliyata alınması gerektiğini söylediğini, müteveffanın ilk ameliyattan 4 gün sonra tekrar ameliyat edildiğini, iki saat yoğun bakımda tutulduktan sonra yine bir başka hasta ve hastanın birden fazla yakınlarının bulunduğu normal odaya alındığını, ikinci ameliyatın ardından da müvekkillerinin yine kendi imkanlarıyla dışarıdan tıbbi cihaz temin ettiğini, davalı doktorun ameliyattan birkaç gün sonra herşeyin yolunda olduğunu, bayram bitiminde 31.07.2014 tarihinde hastanın taburcu edilebileceğini söylediğini, 30.07.2014
 tarihinde müteveffanın durumunun ağırlaştığını, müvekkillerinin hastanın yoğun bakıma alınmasını istediğini ancak diğer davalı doktorun yaptığı muayene sonrası bayram nedeniyle yoğun bakımın kapalı olduğunu söylediğini, davalı doktorların defalarca aranmasına rağmen müdahale için gelmediklerini, bir buçuk saatlik çırpınma sonrasında hastanın müvekkillerinin gözü önünde vefat ettiğini, her iki doktorun ve hastanenin de vekalet görevlerini gereği gibi ifa etmediklerini, hastaya en zorunlu müdahalelerin dahi zamanında ve gereği gibi yapılmadığını ileri sürerek, müvekkillerinin uğradığı manevi zararın tazmini için her bir müvekkili adına 40.000,00 TL toplam 360.000,00 TL manevi tazminatın dava tarihinden işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -134,6 +146,8 @@ Somut uyuşmazlıkta dosya kapsamında yer alan tüm raporlarda; Adli Tıp Kurum
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115268400)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -154,6 +168,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile; murisin ölüm ne
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102816700)
 
 Davacı vekili; müvekkilinin gözlerinde yüksek değerde hipermetrop ve astigmat rahatsızlığı olduğunu, küçük yaşlarından itibaren gözlük ve lens kullandığını, davalı doktor tarafından muyane edildiğini, müvekkilinin davalı doktora aile geçmişinden ve diğer aile bireylerinin laser operasyonu olamadıklarından bahsederek, kendisine başarılı bir operasyon yapılıp yapılmayacağını sorduğunu, müvekkilinin 08.06.2013 tarihinde diğer davalı hastanenin Altunizade şubesinde davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası yapılan tespitlerde vaadedilenin aksine gözündeki rahatsızlığın düzelmediğini ve gözünün lens ya da gözlük ile de çözümlenmeyecek şekilde bulanık görüşe mahkum edildiğini, bunun akabinde müvekkilinin davalı doktora yeniden muayene olduğunu ve davalı doktorun da ameliyat neticesinin bu şekilde sonuçlandığını, bu sonuçtan üzüntü duyduğunu, ancak durumu düzeltmek için de elinden herhangi bir şey gelmediğini beyan ettiğini, bu surette müvekkilinin davalı hastanede meydana gelen ameliyat nedeniyle fayda görmediği ileri sürerek; ameliyat giderlerinin iadesini, ayrıca diğer ilave muayene, tetkik ve başarısız ameliyat nedeniyle telafisi güç manevi zarara da uğraması
 nedeniyle mesleki sorumluluk hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL maddi ve 150.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -177,7 +193,9 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 4. HD 2024/2721 K.
 
-Davacılar vekili dava dilekçesinde; davacıların veraset ilamı uyarınca Reyhan Yıldırım'ın mirasçıları olduğunu, müvekkili Deniz Yıldırımın babası ve İngrid'in eşi olan Reyhan Yıldırım'ın 07.01.2016 tarihinde vefat ettiğini, 03.09.2015 tarihinde Reyhan Yıldırım'ın davalı şirkette Garantör Hayat Sigortası yaptırdığını, oluşan vefat neticesinde bu sigorta poliçesine dayanak olarak müvekkillerinin poliçe teminatını almak üzere davalıya başvuru yaptıklarını, davalı şirketin başvuruyu Reyhan Yıldırımın kronik karaciğer hastalığını belirtmemesi nedeniyle reddettiğini, Reyhan Yıldırım'ın kronik karaciğer hastalığı bulunduğu yönündeki iddiaların doğru olmadığını beyanla fazlaya ilişkin haklarının saklı kalması kaydıyla şimdilik 30.000,00 TL'nin başvuru tarihinden itibaren faiziyle birlikte davalı şirketten alınarak davacılara ödenmesini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113947600)
+
+Davacılar vekili dava dilekçesinde; davacıların veraset ilamı uyarınca ...'ın mirasçıları olduğunu, müvekkili ... babası ve İngrid'in eşi olan ...'ın 07.01.2016 tarihinde vefat ettiğini, 03.09.2015 tarihinde ...'ın davalı şirkette Garantör Hayat Sigortası yaptırdığını, oluşan vefat neticesinde bu sigorta poliçesine dayanak olarak müvekkillerinin poliçe teminatını almak üzere davalıya başvuru yaptıklarını, davalı şirketin başvuruyu ...ın kronik karaciğer hastalığını belirtmemesi nedeniyle reddettiğini, ...'ın kronik karaciğer hastalığı bulunduğu yönündeki iddiaların doğru olmadığını beyanla fazlaya ilişkin haklarının saklı kalması kaydıyla şimdilik 30.000,00 TL'nin başvuru tarihinden itibaren faiziyle birlikte davalı şirketten alınarak davacılara ödenmesini talep etmiştir.
 
 …
 
@@ -190,6 +208,8 @@ Davacılar vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge 
 
 ## Yargıtay 3. HD 2024/2707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098355300)
+
 Davacılar vekili; davacıların murisi ...'in 03.01.2011 tarihinde iş yerinde rahatsızlanması sonucu Kocaeli Özel ...
 
 …
@@ -201,6 +221,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101479100)
 
 Davacılar vekili; müvekkili ...'ın 2014 yılında tedavi olmak amacıyla davalı şirketin işlettiği hastaneye gittiğini, kulak boğaz burun doktoru dava dışı ...'a muayene olduğunu, doktorun ameliyat olması gerektiğini belirtilmesi üzerine 2014 yılı Mart ayında kulak burun boğaz doktorları ... ve davalı ... tarafından ameliyat edildiğini, ancak şikayetlerinin geçmediğini, bunun üzerine müvekkilinin 2015 yılında davalı doktor ... tarafından tekrar ameliyat edildiğini, ameliyat sonrasında sağ gözünde görme kaybının oluştuğunu, bu itibarla, doktorların kusurlu hareketleri sonucunda müvekkilinin maddi ve manevi zarara uğradığını beyanla; fazlaya ilişkin hakları saklı kalmak kaydı ile, 1.000,00 TL maddi, müvekkilinin organ kaybı nedeniyle yaşadığı tarif edilemez acı ve sıkıntılar nedeniyle şimdilik 250.000,00 TL manevi, ... eşi müvekkili ... yönünden fazlaya ilişkin hakları saklı kalmak kaydı ile, 1.000,00 TL maddi, 50.000,00 TL manevi olmak üzere toplam 2.000,00 TL maddi, 300.000,00 TL manevi tazminatın ameliyat tarihi olan 14.01.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -217,6 +239,8 @@ Somut uyuşmazlıkta davacıya yapılan işlemin tıp kurallarına uygun olduğu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089602500)
 
 Davacı vekili; müvekkilinin karın ve sırt ağrısı şikayeti ile davalı hastaneye müracaat ettiğini ve diğer davalı doktor tarafından 18.08.2015 tarihinde ameliyat edildiğini, ameliyattan sonra bir kısım sorunlar yaşamasına rağmen taburcu edildiğini ve bir süre sonra ağrılarının ve sorunlarının devam etmesi üzerine Ankara Üniversitesi Tıp Fakültesi Hastanesine müracaat ettiğinde vücudunda zehirlenme olduğu tespit edilerek ameliyat edildiğini, yoğun bakımda ve serviste kaldığını, uzun süre iyileşemediğini ve bu süre içinde başkalarının yardımı ile yaşadığını, tedavi masrafları yaptığını ve gelirinden yoksun kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 25.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 

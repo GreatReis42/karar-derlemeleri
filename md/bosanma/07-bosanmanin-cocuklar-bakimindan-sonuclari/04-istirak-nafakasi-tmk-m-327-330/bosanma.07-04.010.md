@@ -150,7 +150,7 @@ Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğin
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82988800)
 
-Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre küçük Zeki Can'ın ihtiyaçlarına nazaran takdir edilen iştirak nafakası çoktur. Mahkemece Medeni Kanunun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+Tarafların gerçekleşen sosyal ve ekonomik durumlarına, nafakanın niteliğine, günün ekonomik koşullarına göre küçük ...'ın ihtiyaçlarına nazaran takdir edilen iştirak nafakası çoktur. Mahkemece Medeni Kanunun 4. maddesindeki hakkaniyet ilkesi de dikkate alınarak daha uygun nafakaya hükmedilmesi gerekir. Bu yön gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
 
 ## Yargıtay 3. HD 2013/10820 K.
 

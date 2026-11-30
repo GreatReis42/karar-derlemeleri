@@ -334,7 +334,7 @@ Dava, çaplı taşınmaza elatmanın önlenmesi ve yıkım isteklerine ilişkind
 
 Davacı, kayden malik olduğu 103 ada 50 Parsel sayılı taşınmaza 47 ve 48 parsel sayılı taşınmaz maliklerinin yakını olan davalının, beton döküp duvar yapmak ve taşınmazın yola olan cephesini kapatmak suretiyle müdahale ettiğini ileri sürerek elatmanın önlenmesi ile duvarın yıkımına karar verilmesini istemiştir.
 
-Davalı, husumet itirazında bulunmuş, dava konusu taşınmazı haricen satın aldığını, yaklaşık 36 yıldır kullandığını, kadastro sırasında oğlu Ramazan Karaaslan’a devrettiğini belirterek davanın reddini savunmuştur.
+Davalı, husumet itirazında bulunmuş, dava konusu taşınmazı haricen satın aldığını, yaklaşık 36 yıldır kullandığını, kadastro sırasında oğlu ...’a devrettiğini belirterek davanın reddini savunmuştur.
 
 Mahkemece, 47 ve 48 parsel sayılı taşınmaz maliklerinin dava dışı 3. kişiler olduğu husumetin tapu kayıt maliklerine yöneltilmediği gerekçesi ile davanın husumet yokluğu nedeniyle reddine karar verilmiştir.
 

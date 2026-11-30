@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643853400)
+
 İİK 67.maddesi uyarınca itirazın iptali davasının tebliğ tarihinden itibaren 1 yıllık hak düşürücü süre içinde açılmadığından, davanın usul bakımından reddine karar verilmesini, 04.03.2015 tarihli bilirkişi raporunda; davacı tarafından sunulan 2 adet fatura içeriği malların davalıya teslimine ilişkin teslim belgesi veya imzalı irsaliye sunmamış olduğu, davacının davalıdan herhangi bir alacağının bulunmadığı, aksine dosya içeriği belgelerden, 4.675,00-TL'lik ödeme tutarı kadar davalıya borçlu olduğu, 25.05.2015 tarihli bilirkişi ek raporunda; 2010 yılı ticari defterlerinin sunulmadığından, inceleme yapılamadığı, 10.07.2015 tarihli bilirkişi ek raporunda; mahkemenin talimatı doğrultusunda İstanbul 6. Sulh Hukuk Mahkemesinin 2013/668 Esas sayılı dosyasının incelenmesinde dosya ve kasada davacıya ait ticari defterlerin bulunmadığı, bu nedenle inceleme yapılamadığı, 18.07.2016 tarihli raporda; davacıya ait 2011 yılı ticari defterlerinden yevmiye ve envanter defterlerinin kapanış tasdiklerinin yaptırılmamış ve defteri kebir defterinin sunulmamış olması nedeniyle, Yargıtay 19.H.D. 2015/5613 e. - 2016/483 K.
 Ve 21.01.2016 tarihli kararları uyarınca kendi lehlerine delil olamayacağından, son rapor tarihine kadar dosyaya sunulmuş defter, fatura, irsaliye vs delil bulunmadığı halde, tam aksi yönde 2.955,74-TL borçlu olduğuna ilişkin görüşün mahkemece dayanak yapılması hukuka aykırılık oluşturduğu faturanın tek başına alacağın varlığını ispata yeterli olmadığını,Yargıtay 19. Hukuk Dairesi 2016/8001 Esas - 2017/5603 Karar sayılı 05.07.2017 günlü kararında belirttiği üzere, kural olarak satıcının satış konusu malın teslimini kanıtlamak zorunda olup, davacının belge sunarak malın davalı tarafa teslim edildiğini kanıtlamadığından, davacının kendi defterindeki kayıtlar belge ile desteklenmediği sürece tek başına davacı lehine delil olarak kabul edilemeyeceğini, kesin delillerle Yerel Mahkeme tarafından davanın reddine karar verilmesi gerekirken hatalı şekilde kabule karar verilmesi nedeniyle hukuka aykırı mahkeme kararının kaldırılmasını, yeniden inceleme yapılarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -34,6 +36,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 3. HD 2020/990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599810100)
+
 Borçlar Kanunun 66 maddesine göre 1 yıllık süre içinde davacı talepte bulunmadığından zamanaşımı gerçekleşmiştir. BK 66 maddesinin uygulanması gerekmektedir. mahkemenin zamanaşımı itirazımızı değerlendirmeden karar vermesi yerinde değildir...Mahkemenin geçersiz sözleşme gerekçesi yerinde değildir- sözleşmeden haksız şekilde vazgeçilmesi söz konusudur.Öte taraftan taraflar arasında yapılmış satış vaadi sözleşmesi söz konusu değildir. Olmayan satış vaadinin resmi şekilde yapılmadığı gerekçesi davanın kabulü hatalıdır. Taraflar satış konusunda anlaşmış (tapulu taşınmaz satışının tapuda yapılacağı hususu dikkate alındığında) davacı ön ödemesini yapmış, davalı da tapuda talep açmış, harçları ödemiş ancak davacı tapuya gelmeyerek oyalama yolu ile alımdan vazgeçmiştir. Taraflar arasında satış vaadi değil, ön satış gerçekleşmiştir. Davacı taşınmaz alımı için ön ödeme yapmış, davalı ön ödemeyi kabul ederek tapuya müracaat ile harç ve sair yatırarak satışı kabul etmiştir. Dolayısıyla davacının satım sözleşmesini hiçbir gerekçe göstermeden haksız fesh etmesi durumu söz konusudur.
 Çünkü Ön sözleşmenin söz konusu olabilmesi için yapılan sözleşmede, taraflardan birinin veya her ikisinin, gelecekte borç doğuran diğer bir sözleşmeyi yapmayı üstlerine almış bulunması veya bulunmaları gerekir. Olayımızda bir ön sözleşme söz konusudur. Bu gibi durumlarda, birbirinden kesin olarak ayırt edilmesi gereken iki sözleşme vardır: Bunlardan birincisi, ileride yapılacak sözleşmenin hazırlayıcısı, öncüsü durumunda olan ön sözleşme, diğeri de gelecekte yapılması taraflardan biri veya her ikisince yüklenen asıl sözleşmedir.Mahkeme davacının iddiaları çerçevesinde bir araştırma yapmamış-bilirkişi incelemesi yapmamıştır- davalının savunmasını dikkate almamıştırDavalı tüm yükümlülüklerini yerine getirmiş ancak davacı oyalama sureti ile hiç bir haklı ve geçerli neden illeri sürmeden alımdan vazgeçmiştirMahkemenin faize hükmetmesi de yanlıştır, herhangi bir temmerüt hali doğmamasına rağmen faiz işletmesi usul ve yasaya aykırıdır. Davacının faiz talebi yerinde değildir.İşlemiş ve işletilmesi talep edilen faizi kabul etmiyoruz.
 
@@ -41,6 +45,8 @@ Mahkeme temerrüt olmadığı halde faizi kabul edip, bu faizi de ana paraya dah
 E. sayılı takip dosyasında; incelenmesinde davacı alacaklının davalı borçlu aleyhine ilamsız icra takibine giriştiği, davalı borçlunun borcunun bulunmadığından dolayı itiraz ettiği,ilamsız takibin durduğu anlaşılmıştır. Davalı vekili, dava konusu alacağın Borçlar Kanunu’nun 66. maddesi hükmü gereğince 1 yıllık zamanaşımı süresine tabi olduğunu, dava konusu edilen paranın müvekkiline 25.02.2015 tarihinde gönderilmesine rağmen, icra takibinin bir yıllık süre bittikten sonra 26.02.2016 tarihinde açıldığını beyan etmiştir. Olayda uygulanması gereken, 6098 sayılı Türk Borçlar Kanunu’nun Sebepsiz Zenginleşmeden Doğan Borç İlişkilerini düzenleyen Üçüncü Ayırımının, “Zamanaşımı” başlıklı 82. maddesi, hükmüne göre; “Sebepsiz zenginleşmeden doğan istem hakkı, hak sahibinin geri isteme hakkı olduğunu öğrendiği tarihten başlayarak iki yılın ve her hâlde zenginleşmenin gerçekleştiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar.” Buna göre ,paranın gönderilme tarihi ile takip tarihine göre 2 yıllık süre geçmemiş olduğundan, dava konusu edilen alacak zamanaşımına uğramamış olup,bu yöne ilişkin istinaf sebepleri yerinde görülmemiştir.
 
 ## İstanbul BAM 12. HD 2020/903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596208000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, İ.İ.K.'nın 67/1. maddesine göre, alacaklının itirazın iptali davasını, itirazın kendisine tebliği tarihinden itibaren bir yıl içinde açabileceğinin belirtildiği, tebliğ olmaması halinde sürelerin muhatabın itirazı öğrendiği tarihten itibaren başlayacağının kabulü gerekeceği, davacı tarafından davalı aleyhine 11/10/2017 tarihinde takip başlatıldığı, başlatılan takibe davalı tarafından 17/10/2017 tarihinde itiraz edildiği, itiraz üzerine takibin durduğu, bilahare davacı tarafından İstanbul 27.
 
@@ -55,6 +61,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2020/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582716300)
+
 Dosyada mevcut icra takip dosyasının incelenmesinde; davacı takip alacaklısı sigorta şirketi tarafından davalı borçlu şirket aleyhine, ödenen sigorta tazminatının rücuen tazminine dayalı olarak itirazın iptali istemine konu icra takibinin ise yetkisiz icra müdürlüğünde 14/01/2013; yetkili icra müdürlüğünde ise 26/04/2013 tarihinde başlatıldığı, İstanbul Anadolu .... İcra müdürlüğünün ... nolu dosyasında ödeme emrinin 26/04/2013 tarihinde düzenlendiği, borçlunun borca 23/05/2013 tarihli dilekçe ile itiraz ettiği, daha sonra borçlu usulsüz tebligat yapıldığı gerekçesi ile İstanbul Anadolu 5 İcra hukuk Mahkemesine 23/05/2013 tarihinde dava açtığı ve 27/05/2013 tarih ve 2013/299 Esas, 2013/358 Karar sayılı kararı ile;'' davacı adına ödeme emri tebliğinin TK.nun 12 ve 13 maddelerine ve T.Tüzüğünün 20-21 maddelerine aykırılığının tespitine, TK. 32 ve T. Tüzüğünün 53 maddesine göre ıttıla tarihi 22/05/2013 tarihinin tebliğ tarihi addolunmasına,'' karar verildiği, icra müdürlüğünce 28/01/2014 tarihli karar ile takibin durdurulmasına karar verildiği, bu icra takibininde TBK'nun 154/2.maddesine ( BK’nun 133/2.
 Maddesine) göre zamanaşımını kestiği ve TBK'nun 156/1 BK’nun 135/1.) Maddesine göre zamanaşımının kesilmesiyle birlikte yeni bir zamanaşımı süresinin başladığı, TBK'nın 157/2 ( B.K'nın 136//2.) maddesinde zamanaşımı icra takibiyle kesilmişse alacağın, takibine ilişkin her işlemden sonra yeniden işlemeye başlayacağının düzenlendiği, Ödeme emri tebliği, icra takip işlemi olması nedeni ile İstanbul Anadolu 5 İcra hukuk Mahkemesinin 27/05/2013 tarih ve 2013/299 Esas, 2013/358 Karar sayılı kararı ile;'' davacı adına ödeme emri tebliğinin TK.nun 12 ve 13 maddelerine ve T.Tüzüğünün 20-21 maddelerine aykırılığının tespitine, TK. 32 ve T. Tüzüğünün 53 maddesine göre ıttıla tarihi 22/05/2013 tarihinin tebliğ tarihi addolunmasına,'' karar verilmiş olup 22/05/2013 tarihinde zamanaşımının tekrar kesildiği ve 1 yıllık yeni bir süre işlemeye başlamıştır. Borçlu şirket , ödeme emrine 23/05/2013 tarihli dilekçe ile itiraz ederek takibi durdurmuştur.
 Takibin itirazla durmasından sonra, alacaklı yeni bir takip işlemi yapma yetkisini kazandığı anda süre yeniden işlemeye başlayacak olup davanın 12/05/2014 tarihinde bir yıllık zamanaşımı süresi içerisinde açıldığı ve zamanaşımı süresinin dolmadığı görülmekle, davacı vekilinin istinaf sebebi yerinde görülmüştür.( Yargıtay 19 HD' nin 2012/10127 Esas - 2012/18090 Karar sayılı içtihadı benzer mahiyettedir.) 6100 sayılı HMK’ nin 353/1-a6 maddesinde, tarafların davanın esasıyla ilgili olarak gösterdikleri delillerin hiçbiri toplanmadan veya gösterilen deliller hiç değerlendirilmeden karar verilmiş olması hususu davanın esası incelenmeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar verilen hallerden sayılmıştır. Tarafların davada ileri sürdükleri iddia ve savunmalarının bir kısmının hiç bir şekilde değerlendirilmemiş olması halide HMK' nın 353/1-a6 maddesi kapsamında değerlendirilmelidir.
@@ -63,6 +71,8 @@ Sonuç itibariyle, ilk derece mahkemesince uyuşmazlığın giderilmesi için ge
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KABULÜ ile; 1-İstanbul Anadolu 5. Asliye Ticaret Mahkemesi' nin 14/05/2019 tarih ve 2014/946 Esas - 2019/600 Karar sayılı kararının HMK' nın 353/1-a6. maddesi uyarınca KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 12. HD 2020/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578037400)
 
 İLK DERECE MAHKEMESİ KARARI :Mahkemece; taşıma sözleşmesine ilişkin davada CMR konvansiyon hükümleri gereğince taşıma esnasında şoför olan davalı ...' ın pasif husumet ehliyetinin yokluğu nedeniyle reddine ,diğer davalı taşıyıcının CMR hükümleri uyarınca sorumluluktan kurtulma hallerinin hiçbirisini ispat edemediği, bilirkişi kurulunca yapılan tespit neticesinde 261.436,21- TL olarak hesaplanan bedelden CMR hükümleri gereğince davalı ...'ın sorumlu olacağı, CMR 27/1.
 
@@ -80,6 +90,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 15. HD 2020/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577370900)
+
 Bakırköy ...İcra Müdürlüğü'nün ... esas sayılı takip dosyası ile; davacı tarafından davalı aleyhine 09/08/2011 tarihinde 1.646.665,35 TL asıl alacak ve faiz toplamı 1.660.046,24 TL'nin tahsili amacı ile ilamsız takip başlatıldığı, ödeme emrinin davalı borçluya 12/08/2011 tarihinde tebliğ edildiği, davalı tarafından 25/08/2011 tarihinde faturadan doğan borcu bulunmadığı gerekçesi ile borca ve ferilerine itirazda bulunduğu, icra müdürlüğünce itirazın süresinde olmadığı belirlenerek takibin devamına karar verildiği, borçlu şirket tarafından yapılan şikayet üzerine Bakırköy 3.İcra Hukuk Mahkemesi'nin 26/08/2011 tarih 2011/1519 esas 1140 karar sayı ile ödeme emri tebliğinin usulsüzlüğünün tespitine, tebliğ tarihinin 25/08/2011 olarak kabulüne karar verildiği anlaşılmaktadır. Davacı tarafça Bakırköy ...İcra Müdürlüğü'nün ... esas sayılı takip dosyasına ait vekalet ücretine itirazın iptali ile ilgili 18/04/2014 tarihinde açılan davada, Bakırköy 6.Asliye Ticaret Mahkemesi'nin 2014/495 Esas ve 2015/407 Karar sayılı ilamı ile davanın kısmen kabulüne karar verilmiş, kararın temyizi üzerine Yargıtay 15.
 Hukuk Dairesi'nin 2015/4539 Esas ve 2016/3235 Karar sayılı ilamı ile hükmün bozulmasına karar verilmiş, yerel mahkemece bozmaya uyularak 2017/366 Esas, 2017/660 Karar sayılı karar ile davalı borçlunun takibe itirazının davacıya tebliğinden itibaren yasal süresinde takibe konu asıl alacak ve işlemiş faiz yönünden açılmış bir itirazın iptâli davası mevcut olmayıp, açılan bu davada asıl alacak miktarı üzerinden tarife uyarınca hesaplanan vekâlet ücreti yönünden itirazın iptâli ve takibin devamının talep edildiği, vekâlet ücreti asıl alacağın fer'i niteliğinde olup, davacı asıl alacak ve işlemiş faiz yönünden harçlandırmak suretiyle itirazın iptâli davası açmadığı ve alacağı mahkemece hüküm altına alınmış olmadığı gerekçesiyle davanın reddine karar verilmiş ve temyiz edilen hükmün Yargıtay 15. Hukuk Dairesi'nin 2018/210 esas, 2018/2016 karar sayılı kararı ile onanmasına karar verilmiştir. İİK.'nın 67. Maddesi gereğince itirazın iptali davası itiraz dilekçesinin alacaklıya tebliğinden itibaren 1 yıllık hak düşürücü süre içerisinde açılması gerekmektedir.
 
@@ -87,6 +99,8 @@ Hukuk Dairesi'nin 2015/4539 Esas ve 2016/3235 Karar sayılı ilamı ile hükmün
 Tüm bu hususlar bir arada değerlendirildiğinde yerel mahkemece davanın hak düşürücü süre içinde açılmaması nedeniyle reddine karar verilmesi yerinde olmuştur.
 
 ## İstanbul BAM 43. HD 2020/265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606081800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece benimsenen bilirkişi raporu doğrultusunda, davacının bayiilik sözleşmesinden kaynaklanan cari hesap alacağının 38.904,07 TL olduğu gerekçesiyle davanın kabulü ile davalıların itirazının iptaline takibin devamına ve % 20 oranında icra inkar tazminatına hükmedilmesine karar verilmiştir. Bu karara karşı davalılar vekilince İstinaf kanun yoluna başvurulmuştur.
 
@@ -108,6 +122,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf talebin
 
 ## İstanbul BAM 17. HD 2019/2336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557868200)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; taraflar arasındaki sözleşmenin davalı/borçlu tarafından bildirimsiz fesih yolu ile "sözleşmenin uzadığı tarihten sonra" feshedildiği, ilgili sözleşmenin 7.maddesine göre ," bildirimsiz fesih talebinde bulunulması halinde bir aylık hizmet fatura bedelinin fesih tarihinden itibaren bir hafta içerisinde nakden ve defaten ödemeyi kabul eder" hükmü gereği talep edebileceği gözönüne alındığında fatura bedeli asıl alacak üzerinden itirazın iptali ile, hesaplanan talep edilebilir 166,90 TL faiz üzerinden itirazın iptaliyle takibin devamına, likit alacağa haksız itiraz nedeniyle %20 icra inkar tazminatına hükmedilmesine karar verilmiştir.
 
 …
@@ -117,6 +133,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf talebin
 ulaştığı, sözleşme bu tarihte sona ereceğine göre temerrüt tarihi 1 hafta sonrası olan 08/03/2014 tarihinden itibaren avans faiz üzerinden yapılan hesaplamada işlemiş faizin 166,96 TL tutarında olduğu tespiti yapılmıştır.
 
 ## İstanbul BAM 17. HD 2019/2216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550354200)
 
 …
 

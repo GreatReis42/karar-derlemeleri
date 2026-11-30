@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2021/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640781200)
+
 …
 
 :Asıl ve birleşen dava, bankacılık işleminden kaynaklanan itirazın iptali davasıdır. Davacı taraf, hem asıl davaya hem birleşen davaya konu icra takiplerinde "kredi üyelik sözleşmesi, ihtarname ve hesap özeti" şeklinde dayanak göstermiştir. Yargılama sırasında birden çok bilirkişi raporu alınmış olup mahkemece en son alınan rapor hükme esas alınarak yazılı şekilde hüküm kurulduğu görülmüştür. İtirazın iptali davaları takibe sıkı sıkıya bağlı davalardır. İtirazın iptali davalarının görülmesi için gereken koşullardan bir tanesi de takip tarihi itibariyle alacağın muaccel olmasıdır. Yine itirazın iptali davalarında haklılık durumu takip tarihi itibariyle değerlendirilmelidir. Her ne kadar davacı banka tarafından hesabın kat edilmesiyle birlikte alacak muaccel hale gelmekte ise de, davacı banka tarafından davalı tarafa gönderilen hesap kat ihtarnamesinde borcun ödenmesi için 3 günlük atıfet tanındığı görülmüştür. Bu durumda atıfet süresi boyunca muacceliyet ertelenmiş sayılır. Somut olayda davacı tarafça davalı ve dava dışı ... gönderilen Beyoğlu ....
@@ -29,6 +31,8 @@ Noterliği'nin 21/02/2014 tarihli ve ... yevmiye numaralı ihtarnamesinin asıl 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davanın davalı vekilinin istinaf talebinin KABULÜNE, 2-Kocaeli 1.Asliye Ticaret Mahkemesi'nin 05/10/2017 gün, 2014/1346 Esas, 2017/648 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2020/1369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620893800)
 
 Dava, taşınan emtianın zayi olması sebebiyle nakliyat abonman sigorta poliçesi kapsamında dava dışı sigortalıya ödenen bedelin, akdi ve fiili taşıyıcılardan tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67.maddesi uyarınca iptali davasıdır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davanın davalılar ... Şti. Yönünden özel dava şartı gerçekleşmediğinden usulden reddine; davalılar ... Şti. ve ... Şti. yönünden mahkemenin yetkisizliği nedeniyle usulden reddine karar verilmiş, bu karara karşı davacı vekili tarafından, yasal süresi içerisinde, istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Sigorta şirketi sigorta bedelini ödedikten sonra hukuken sigorta ettiren yerine geçer ve bu sebeple sigortalı mal sahibinin hak ve yetkilerine sahip olur. Bu halefiyet ilkesi gereğince, sigortalının zarar sorumlusuna karşı tazminat davasını hangi yer mahkemesinde açması gerekiyor ise, sigorta şirketinin de rücu davasını aynı yer mahkemesinde açması gerekir. Yargıtay 3.
 HD 2016/13218 esas 2018/2456 karar 14/03/2018 tarihli karar içeriğinde de işaret edildiği üzere; Hukukumuzda borçtan kurtulma davası (İİK. m. 69/II, ) menfi tespit ve istirdat davaları (İİK. m. 72/VIII ve İİK. m. 89/III) için özel yetki hükümleri kabul edilmiş, bu davaların icra takibinin yapıldığı icra dairesinin bulunduğu yer mahkemesinde açılabileceği düzenlenmiş olmasına karşın, itirazın iptali davası için özel bir yetki kuralı düzenlenmemiştir. Bu nedenle itirazın iptali davalarında HMK'nın yetkiye ilişkin düzenlemelerinin uygulanması gerekmektedir. Usul yasasında da bu davalar bakımından kesin bir yetki kuralı düzenlenmemiştir. İİK'nın 50. maddesi uyarınca, icra dairesinin yetkisi konusunda HMK'nın, mahkemelerin yetkisine ilişkin hükümleri uygulanır. HMK'nın 6, 7. Maddelerinde yer alan düzenlemeler uyarınca; davalı birden fazla ise, dava bunlardan birisinin yerleşim yeri mahkemesinde açılabilir.
@@ -41,6 +45,8 @@ Bu nedenle ilk derece mahkemesinin mahkemenin yetkisine ilişkin değerlendirmel
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.a.4 maddesi uyarınca İlk Derece Mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2020/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606246400)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için yapılan icra takibine vaki itirazın iptali talebine ilişkin olup; mahkemece, davanın kabulüne dair verilen karara karşı, davalı tarafça istinaf talebinde bulunulmuştur. Davacı vekili, müvekkili şirketin davalı şirketten ticari ilişkiden doğan alacağının olduğunu, bu alacağın tahsili için müvekkili tarafından davalı aleyhinde Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı dosyası üzerinden takip yapıldığını, davalının haksız itirazı üzerine takibin durdurulduğunu ileri sürerek, davalının itirazının iptaline, takibin devamına ve davalı hakkında % 20 oranında icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 Davalı vekili, icra takibinin yetkisiz İcra Dairesinde yapıldığını, müvekkili şirketin ikametgah adresi itibariyle yetkili icra dairesinin İstanbul İcra Daireleri olduğunu, istinafa konu davanın görüldüğü mahkemenin de davaya bakmaya yetkili olmadığını, taraflar arasında müvekkil şirketin, kendi müşterisi olan ... firmasının, Avrupa Seramik / Küçükçekmece bayisi için yapılacak olan bir tabelanın imalatının davacı tarafça yapılması konusunda anlaşma yapıldığını, davacının müşteri onayını beklemeden hatalı ebatta tabela yaptığı için bu tabelanın kullanılmadığını, davacının kendi kusurunu kabul ederek ikinci bir tabela yaptığını, önceki hatalı tabela ile yeni yapılan ikinci tabelanın müvekkiline fatura edildiğini, hatalı üretilen ilk tabelanın halen davacının deposunda muhafaza edildiğini, hatalı tabela tutarının müvekkili tarafından müşterisi ... firmasına fatura edilemediğini, bu nedenle müvekkili tarafından davacıya hatalı üretilen tabela ücretinin ödenmediğini, icra takibinde davacı tarafça talep edilen alacak kalemleri yönünden müvekkilinin davacıya borcunun bulunmadığını savunarak davanın reddine ve davacı hakkında kötü niyet tazminatına hükmedilmesine karar verilmesini
@@ -58,6 +64,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A) 1-Davalı vekilinin is
 
 ## İstanbul BAM 12. HD 2020/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596150000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, görülmekte olan davada yalnız ipotek veren aleyhine itirazın iptali davası açılmış olup, ayrıca davalı ipotek borçlusuna takipten önce ihtar çekilmemiş olması nedeniyle dava şartı bulunmadığından davanın usulden reddine karar verilmiştir.
 
 …
@@ -71,6 +79,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2020/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581854400)
+
 Dava, açık hesap ticari ilişkiden kaynaklı bakiye alacağın tahsili için yapılan icra takibine itiraz üzerine açılan itirazın iptali davasıdır.
 
 …
@@ -81,6 +91,8 @@ Esas sayılı icra dosyası olup dava şartının gerçekleştiği gözetilmeksi
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 8. Asliye Ticaret Mahkemesi' nin 27/06/2019 tarih ve 2018/307 Esas - 2019/691 Karar sayılı kararının HMK' nın 353/1-a-4 maddesi uyarınca KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 13. HD 2020/100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570564300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece Mahkemesi 06/03/2019 tarih ve 2018/466 Esas - 2019/332 Karar sayılı kararında; "...Mahkememizce toplanan deliller birlikte değerlendirildiğinde; davacılar tarafından davalı banka tarafından aleyhlerine başlatılan genel kredi sözleşmesinden kaynaklı alacağa ilişkin icra takibindeki faiz oranın kanuna uygun şekilde tespiti istemiyle eldeki dava açılmış ise de, borçlu davacılar tarafından dava konusu icra takibine sundukları itiraz dilekçesi borca, faiz, faiz oranına itiraz etmeleri üzerine takibin durduğu ve alacaklı banka tarafından itirazın iptali davası açılmakla davanın İstanbul 3.
 
@@ -94,6 +106,8 @@ Asliye Ticaret Mahkemesi'nin 2017/1041 Esas sayılı dosyasında açılan itiraz
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davacıların istinaf başvurusunun KISMEN KABULÜ ile, İstanbul 9. Asliye Ticaret Mahkemesi' nin 06/03/2019 tarih ve 2018/466 Esas - 2019/332 Karar sayılı kararının HMK 353/1-b2 maddesi gereğince KALDIRILMASINA ve dairemizce esas hakkında yeniden hüküm kurularak; 1-Davanın hukuki yarar dava şartı yokluğundan HMK.114/1-h …
 
 ## İstanbul BAM 43. HD 2020/44 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596268100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, Davacı gerçek kişi ... davalıdan ariyet/emanet yoluyla havale/aktarma hizmeti almıştır. TBK 299 da düzenlenen ariyet sözleşmesi hükümleri gereğince dava mutlak ticari dava değildir.
 
@@ -109,6 +123,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 13. HD 2019/1727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553104000)
+
 Çünkü gerekçeli karar henüz davalı tarafa tebliğ edilmemiş olup, tebliğden itibaren HMK 345 maddesine göre 2 haftalık istinaf süresi bulunmaktadır. Gerekçeli karar ve muhtıra aynı tebligatla davalıya 20/02/2018 tarihinde tebliğ edilmiştir. Dolayısıyla eksik harç ve gideri tamamlamak için davalı tarafın 2 haftalık süresi bulunmaktadır. Davalı eksik harcı bu iki haftalık süre içinde de yatırmamıştır. Davalı taraf eksik harcı 400 TL olarak 12/09/2018 tarihinde ek kararı da istinaf ettikten sonra yatırmıştır. Mahkemenin ilk muhtırası süresinden önce olduğundan geçersiz olup, gerekçeli kararın tebliğinden itibaren 2 haftalık istinaf süresi geçtikten sonra HMK 344 maddesine göre gönderilmiş bir muhtıra bulunmamaktadır. Bu nedenle mahkeme ek kararının usul ve yasaya aykırı olduğu bu nedenle kaldırılmasına karar verilmiştir.Davalı tarafın asıl kararı istinafına gelince, dava itirazın iptali davasıdır.
 Davalı borçlu takibe itirazında icra müdürlüğünün yetkisine itiraz etmiş olup, yetkili icra müdürlüğünün Kars icra müdürlüğü olduğunu ileri sürmüştür.İtirazın iptali davaları takibe sıkı şekilde bağlı olup, itirazın iptâli davasının görülebilmesi, geçerli bir icra takibinin varlığına bağlıdır. Ortada geçerli takip yoksa itirazın iptâli davasının görülebilmesine usulen olanak yoktur. İcra dairesinin yetkisine itiraz halinde bu itiraz usulünce incelenip sonuçlandırılmadığı sürece geçerli bir takibin varlığından söz edilemez. Emsal HGK'nın 20.11.2002 tarih 2002/19-900 E 2002/994 K sayılı ilamında bu husus hakim tarafından re'sen dikkate alınması gereken dava şartı olarak kabul edilmiştir. Yargıtay’ın kararlılık kazanmış uygulamasına göre, itirazın iptali davasını gören mahkeme, icra dairesinin yetkisine yönelik itirazı inceleyebilir. Mahkemenin yetkisine yönelik bir itirazın var olup olmaması, sonuca etkili değildir. Başka bir ifadeyle, itirazın iptali davasında, mahkemenin yetkisine itiraz edilmiş olsun veya olmasın, mahkeme öncelikle tetkik merciinin (icra hukuk mahkemesinin) yerine geçerek, icra dairesinin yetkisine yönelik itirazı inceleyerek kesin olarak sonuçlandırmalıdır.
 
@@ -121,6 +137,8 @@ Hakim, tarafların kendisine sundukları maddi vakıaların hukuki niteliğini (
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KABULÜ ile; 1-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 2015/1223 Esas 2017/863 Karar sayılı 04/06/2018 tarihli ek karar ile 21/11/2017 tarihli kararın HMK.nun 353/1-a4 maddesi uyarınca KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 12. HD 2018/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457294100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacının, takipte ve dava dilekçesinde, davalı adresini,Ankara olarak bildirdiği, gerek davada gerek takipte tüm tebligatların davalının "Ankara'' adresine yapıldığı, genel yetkili mahkemenin Ankara Mahkemeleri olduğu, TBK 89/1 madde uyarınca alacaklının yerleşim yerinde de takip yapılabilir ise de davacının gerek takipte gerekse dava dilekçesinde adresinin Kadıköy / İst. olup İst.
 
@@ -139,6 +157,8 @@ Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 12. HD 2018/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453706200)
+
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, itirazın iptali davalarında davanın görülebilme ön koşulu icra takibinde borçlu/davalıların geçerli bir itirazlarının bulunması olduğu, borçlu/davalıların bu davaya konu icra dosyasındaki borca ve faize itirazlarından dava açılmadan önce 07/10/2015 tarihinde açık imzaları ile vazgeçtikleri, davada geçerli bir itiraz bulunmadığı gerekçesiyle davanın hukuki yarar yokluğu nedeniyle reddine, taraflar lehine tazminat takdirine yer olmadığına karar verilmiştir.
 
 …
@@ -154,6 +174,8 @@ Hukuki yarar 6100 sayılı HMK'nun 114/1-h maddesi uyarınca dava şartı olup a
 Davalı lehine hükmedilen vekalet ücretine ilişkin "Davalı taraf kendisini vekille temsil ettirdiğinden karar tarihinde geçerli AAÜT’deki esaslara göre belirlenen 5.162,92 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” şeklindeki 5. bendinin KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413640100)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında 06/07/2012 tarihli ve yürürlük tarihi 09/07/2012 tarihli Özel Güvenlik Hizmetleri Sözleşmesinin akdedildiğini, Sözleşmenin 7.maddesinde sözleşmenin süresi ve feshinin düzenlenmiş olduğunu, sözleşmenin bildirimsiz feshi durumunda bildirimsiz fesih talebinde bulunan tarafın, diğer tarafa 1 aylık fatura bedelini en geç 1 hafta içinde ödeneceğinin düzenlendiğini, davalı tarafın 13/02/2014 tarihli ihtarname ile sözleşmeyi bildirimsiz feshettiğini, bu nedenle davalı aleyhine İstanbul Anadolu ...İcra Müdürlüğünün...Esas sayılı dosyası ile icra takibi başlatıldığını, başlatılan icra takibine davalı tarafından itiraz edilmesi üzerine takibin durduğunu, durdurulan takibin devamına, %20 dan az olmamak üzere kötü niyet tazminatına hükmedilmesine ve yargılama giderleri ve vekalet ücretinin davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
@@ -171,6 +193,8 @@ Bu nedenle, icra takibinin kesinleşip kesinleşmediği ve buna bağlı olarak i
 
 ## İstanbul BAM 17. HD 2018/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404464400)
+
 Davacı vekili dava dilekçesinde özetle; İstanbul Anadolu ...İcra Müdürlüğünün ... sayılı dosyası ile başlatılan icra takibine davalı tarafından itiraz edilmesi üzerine durdurulan takibin devamına, %20'den az olmamak üzere kötü niyet tazminatına hükmedilmesine ve yargılama giderleri ve vekalet ücretinin davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
 …
@@ -186,6 +210,8 @@ Davalı vekili cevap dilekçesinde özetle; müvekkilin davacıya borcu olmadı�
 İstanbul Anadolu 5. Asliye Ticaret Mahkemesinin 14/11/2017 Tarih ve 2015/949 E. 2017/1060 K. Sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392772700)
 
 Mahkemece; davalı ... hakkında İstanbul 6. Asliye Ticaret Mahkemesi'nin 2000/361 E., 2000/270 K.
 

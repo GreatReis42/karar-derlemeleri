@@ -49,6 +49,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 12. HD 2025/230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121451700)
+
 …
 
 : Dava, ticari satım sözleşmesi kapsamında verildiği, ancak satışı kararlaştırılan malların teslim edilmediği ileri sürülerek, bonoların tahsili amacıyla başlatılan her iki icra takibi kapsamında ödemek zorunda kaldığı bedelin istirdatı istemine ilişkindir. 6098 sayılı TBK'nın 207. maddesi, “Satış sözleşmesi, ... sözleşme ile aksi kararlaştırılmadıkça veya aksine bir âdet bulunmadıkça, satıcı ve alıcı borçlarını aynı anda ifa etmekle yükümlüdürler." hükmünü haizdir. Hükümden anlaşılacağı üzere, aksi kararlaştırılmadıkça satış sözleşmelerinde alıcı ile satıcının edimlerini aynı anda eda etmeleri esastır. O halde, alım satım akdine konu malı teslim almadan satıcıya avans ödemesi yaptığını iddia eden davacı, bu iddiasını ispat yükü altındadır. Satış sözleşmesinde aksine bir anlaşma olmadığı takdirde, tarafların edimlerini aynı anda ifa etmeleri kural olduğundan, peşin satış karinesi uyarınca davacının davalıya avans niteliğinde ödeme yaptığını ve karşılığında mal teslim edilmediğini yazılı delillerle kanıtlaması gerekir. Diğer yandan bono, bağımsız borç ikrarını içeren bir senettir.
@@ -60,6 +62,8 @@ Ancak davacı açığa atılan imzaların akabinde malların teslim edilmediğin
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 4. Asliye Ticaret Mahkemesi'nin 2018/1032 Esas - 2021/647 Karar sayılı 06/10/2021 tarihli kararının, HMK'nın 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın reddine …
 
 ## İstanbul BAM 43. HD 2025/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124743100)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece Mahkemesince, 25.10.2023 tarihli ara karar ilen teminatsız olarak kabulüne karar verilen ihtiyati tedbir kararına itiraz hakkında duruşma açılmış olup, dosya üzerinden yapılan inceleme ve değerlendirme sonunda istinaf incelemesine konu 17.12.2024 tarihli ara kararda "...Tedbir kararına itirazın değerlendirilmesi: Mahkememizce yapılan değerlendirmede, itiraz kapsamında sunulan bilgi ve belgelerin mahkememizin HMK 389 vd maddeleri kapsamında verilmiş olan 25/10/2023 tarihli ihtiyati tedbir kararını kaldırmayı gerektirir nitelikte olmadığı, tedbir kararında da belirtildiği üzere dava dilekçesindeki açıklamalar, sunulan belgeler, başka mahkeme dosyaları ve bu dosyalarda alınan kayyım denetim raporları ve bu raporlardaki değerlendirmeler dikkate alınarak, her ne kadar mahkememizc yapılacak yargılamada da incelemeler yapılacak ise de takip işlemlerinin sürmesi halinde ileride telafisi güç veya imkansız zararların oluşacağıbileceği kanaati ile, davalı tarafların ihtiyati tedbir kararına itirazlarının reddine karar verilmiştir.
 
@@ -73,6 +77,8 @@ Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde on
 KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle;1-İhtiyati tedbire itiraz eden ve ihtiyati tedbir talep eden davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119606700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 11/02/2022 tarih 2018/304 Esas- 2022/95 Karar sayılı kararında;"Dava, İİK'nın72. ve TTK'nın 792. maddelerine göre menfi tespit talebidir. ... sayılı dosyasının celp edilip incelenmesinde; Davalı ... AŞ. tarafından dava dışı ...
 
@@ -91,6 +97,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KAB
 
 ## İstanbul BAM 44. HD 2025/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107177200)
+
 Çekin rıza dışı elden çıkması halinde ispat yükü, çekin yetkili hamili olduğunu ve rızası hilafına elinden çıktığını ileri süren davacıya ait olup, davacının iddiasını kesin ve inandırıcı delillerle kanıtlaması gerekmektedir.Davacı istinaf istemine ilişkin olarak;Somut olayda, dava konusu çekin lehdar olarak davacı ... lehine düzenlendiği, keşidecisinin dava dışı olduğu, lehtara teslim edilmek üzere kargo firmasına teslim edilen çekin çalındığı, sırasıyla lehtar,...Nakliye.., ... İht..., ...Mimarlık..., cirolarının bulunduğu, çekin Baha Mimarlık tarafından ...Bankası TAŞ şubesine temlik ve ciro edildiği ödeme yasağı kararı nedeniyle işlem yapılamadığı görülmektedir. TTK 818.maddesindeki atıfla çeklerde de uygulanması gereken aynı kanunun 677. maddesinde düzenlemeye göre senet kişileri herhangi bir sebeple bağlamayan imzalar içerirse, diğer imzaların geçerliliği bundan etkilenmez.
 İmzaların bağımsızlığı olarak ifade edilen bu ilkeye göre, poliçeye atılan her geçerli imzanın sahibini bağladığını, geçersiz imzanın sahiplerini sorumlu kılmamalarına rağmen poliçenin geçerliliğini ortadan kaldırmadığını ifade eder.Çekin “mücerretlik” vasfı nedeniyle davalının çeki edinme nedenini açıklama mecburiyeti bulunmamaktadır. Dava konusu çekteki ciro silsilesi görünürde düzgün olup, şeklen çeki elinde bulunduran kişinin hamil sıfatını ispat eder niteliktedir. Ciro silsilesinde bir kopukluk söz konusu olmadığından hamil senedin illetten mücerret olması ilkesinden yararlanır. Lehtar imzasının geçersiz, sahte olduğunun ileri sürülmesi, ciro zincirini koparmaz ise de, davacının çek istirdatını isteyebilmesi için çalınan çekin davalı tarafından kötü niyetli ya da ağır kusurlu olarak elde edildiği ve icraya konduğunu kanıtlaması gerekir. 6102 sayılı TTK’nın 792. maddesinde belirtilen kötü niyetten maksat, senedin önceki hamilin elinden rızası hilafına çıktığını bilmek veya bilebilecek durumda bulunmaktır. Ağır kusur ise, senedin iktisabında olağan özenin gösterilmemesini ifade eder.
 
@@ -100,10 +108,14 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İs
 
 ## İstanbul BAM 3. HD 2024/2541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071522100)
+
 Tutanağın aksinin iddia edilmesi halinde bundan kendisine hak bahşeden kişinin aksini ispat etmesi gerekir." hükmüne yer verildiğini, Yargıtay 19. Hukuk Dairesinin 2011/1285 E. 2011/4014 K. Sayılı ilamında; "Dosyaya bir örneği sunulan kaçak elektrik tutanağında dava konusu sayacın kulak mühürlerinin orijinal olmadığı belirtilmiş ve yine bir örneği dosyaya sunulan sayacı muayene kağıdında ise, sayacın kulak mühürleriyle ve numaratörleriyle oynanmış olduğu açıklanmıştır. Bu tutanaklar aksi sabit oluncaya kadar geçerli belgelerden olup..." hükmüne yer verildiğini, bu durumda lgili tüketimin EPTHY hükümleri kapsamında kaçak elektrik kullanımı olduğunu, müvekkili şirket tarafından yapılan tespit ve tahakkukta hata bulunmadığını, açıklanan nedenlerle usuli itirazlarının dikkate alınarak huzurdaki davanın usulden reddine karar verilmesini, nihayetinde haksız ve mesnetsiz davanın esastan reddine karar verilmesini talep etmiştir. İlk Derece Mahkemesi tarafından yapılan yargılama sonunda; " -Somut olayda bilirkişi tarafından düzenlenen ek raporda;
 Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği'nin 26 vd. maddelerine göre hesaplama yapıldığı, yapılan hesaplamada usul ve yasaya aykırı bir yan bulunmadığı görülmektedir. Buna göre her ne kadar davacı tarafın kaçak elektrik kullandığı mevcut tutanaklar ve alınan bilirkişi rapor ile sabit ise de davalı şirket tarafından davacı aleyhine düzenlenen kaçak elektrik fatura bedellerinin mevzuata ve olayın oluş şekline uygun olmadığı, ... seri numaralı zabıt ile tahakkuk ettirilen 27.711,90-TL bedelli faturanın revize edilmesi gerektiği, bu nedenle iş bu fatura bedelinin 187.382,14-TL'lik kısmı yönünden davacı tarafın davalıya yana borçlu olmadığı ve davacı tarafından 22/06/2022 tarihinden yapılan ödeme ile fazladan yapılan ödemenin iadesi gerektiğinden ıslah dilekçesi doğrultusunda davanın kabulüne karar verilmiş ve aşağıdaki şekilde hüküm tesis edilmesi gerekmiştir." gerekçeleriyle 1-Davanın KABULÜ ile; -Sabit olan 187.382,14 TL bedelin davalıdan istirdatı ile davacıya verilmesine, karar verilmiştir.Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.
 
 ## Kayseri BAM 6. HD 2024/2479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101672700)
 
 Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Bölge Adliye Mahkemesi kaldırma kararının içeriğine göre icra takibine konu senedin adi senet hükmünde olduğu, davalılardan ...'in senet konusu alacağı temlik aldığını ispat külfeti altında olduğu, davalının süresinde cevap dilekçesi ve delil sunmadığı, bu nedenle davalı ...'in alacağı temlik aldığını ispat eder nitelikte yazılı delil sunmaması nedeniyle bu davalı yönünden açılan davanın kabulüne karar verilmesi gerektiği kanaatine varılmıştır. Her ne kadar yemin davetiyesi bu davalının sehven vekiline tebliğ edilmiş ise de istinaf mahkemesinin kaldırma kararı içeriğine göre davacının bu davalıya karşı ispat yükü altında olmadığı, tam tersi davalı ...'in ispat yükü altında olması nedeniyle yeniden davalı asile yemin davetiyesi çıkarılmasına gerek görülmemiştir.
 Diğer davalı ... yönünden ise istinaf kaldırma kararı öncesi ve sonrasında gelinen aşama itibariyle davacının bu davalıya borçlu olmadığı yönünde her hangi bir delil sunamadığı, ancak dava dilekçesinde yemin deliline dayanması nedeniyle davacıya bu hakkı hatırlatıldığında yemin teklif edeceğini beyan ettiği, davacı tarafça verilen kesin süre içerisinde 06/05/2024 tarihli yemin metninin sunulduğu, yemin metninin davalı ...'e tebliğ edilmiş, davalının yeminin yapılacağı duruşma gün ve saatinde mahkememizde hazır bulunmuştur.
@@ -116,6 +128,8 @@ KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/09/2024 tarih
 
 ## Adana BAM 9. HD 2024/2320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109369500)
+
 Davacı vekili dava dilekçesi ile; müvekkili şirketin davalı ... Petrol Ltd.Şti ile arasında hiçbir ticari alışveriş olmadığını, müvekkili şirketin davalıdan 200.000 TL lik bir akaryakıt almak gibi bir durumunun ve imkanın olmadığını, davaya konu çekin muhasebede kaybolduğunu, davalı ... firmasının eline geçirdiği çeki diğer davalı faktoring firmasına temlik ettiğinin öğrenildiği, davaya konu çek muhasebede kaybolan hiçbir bedel taşımayan çek olduğu, bedelsilik definin davalı ... Petrol Firmasına karşı ileri sürülebileceği gibi irsaliyeye dayanmayan ve sahte içerikli faturalara dayalı olarak temlik alan diğer davalı faktorin şirketine karşıda ileri sürülebileceği, açıklanan nedenlerle müvekkili şirketin lehtarı bulunduğu, iradesi dışında kaybolan ve şimdiye kadar hiçbir ticari ilişkide bulunmayan davalı ...
 
 …
@@ -127,6 +141,8 @@ Davalı ... Factoring A.Ş. vekili cevap dilekçesi ile; davacı tarafın davaya
 .... Asliye Ticaret Mahkemesi'nin 15/06/2021 tarih, ... Esas, ... Karar sayılı kararı ile; uyuşmazlık konusu alacağı usulüne uygun olarak temlik aldığını ispat yükü altında bulunan davalı faktoring şirketine bu hususu ispat edemediği,bu sebeple davacının davalılara borçlu olmadığı ve fakat uyuşmazlık konusu çek bedelinin yargılama sırasında davalı faktoring şirketince dava dışı keşideciden tahsil edilmiş olduğu, davacının uyuşmazlık konusu çekte kendisinden sonra cirosu bulunan davalı ... Petrol Ltd. Şti'nden ve bu çeki diğer davalıdan usulüne uygun olmayacak şekilde temlik alan ve yargılama sırasında tahsil eden davalı ... Faktoring A.Ş'den çek bedelini istirdat talep hakkının bulunduğu gerekçesi ile davanın kabulüne, 200.000,00.TL alacağın 23/12/2015 tarihinden itibaren değişen oranlarda işleyecek avans aizi ile birlikte davalılardan müştereken müteselsilen alınarak davacıya verilmesine, karar verildiği anlaşılmıştır.
 
 ## Adana BAM 9. HD 2024/1838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086285600)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirket aleyhine istirdat davasının açılabilmesi için kanunun aradığı gerekli şartların oluşmadığını, davacı tarafın avans ve güvene istinaden keşide edildiği şeklindeki iddialarının dikkate alınmaması gerektiğini, dava konusu çekin illetten mücerret olmakla birlikte müvekkil şirketin hizmeti nedeniyle keşide edildiğini, müvekkili şirketin davacı şirkete mühendislik ve müşavirlik hizmeti sunduğunu, bu hizmetten kaynaklanan borcun dava konusu çekle ödendiğini, davacının çekin avans olarak keşide edildiği yönündeki iddiasını ispat etmekle yükümlü olduğunu, öncelikle müvekkili şirket aleyhine açılan davanın İİK 72 de öngörülen dava şartı yokluğundan reddi, davacının müvekkili şirkete borcunun ifası için verilen dava konusu çekin avans ve güvene istinaden keşide edildiği yönündeki iddiası ispatlanmadığından davanın reddine, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -143,6 +159,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 Menfi tespit davalarında ispat yükü kural olarak davalı alacaklı üzerindedir. Ancak kambiyo senedine dayalı olarak alacak talebinde bulunulması halinde ispat yükü borçlu olmadığını iddia eden davacı üzerindedir. Kural olarak çek bir ödeme vasıtası olup mevcut bir borcun tasfiyesine yönelik olarak verilir. Dava konusu çekin avans olarak verildiği, çekin bedelsiz olduğu yönündeki iddianın davacı tarafından kesin deliller ile ispatlanması gerekir.
 
 ## Kayseri BAM 6. HD 2024/1832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068594400)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Müvekkilinin eşi ...'in davalı şirkete olan borcundan dolayı hakkında icra takibi başlatıldığını, ... bu dosyaya ödeme taahhüdünde bulunduğunu, ancak borcunu ödeyemediği için hakkında taahhüdü ihlalden ceza aldığını ve cezası kesinleşerek hapse girdiğini, müvekkilinin eşini hapisten kurtarmak adına davalı şirket sahibi ... ile görüşmüş olduğunu, ödeme konusunda yardımcı olmasını istemiş olduğunu, müvekkilinin eşi ...68.000 TL'lik borçtan dolayı hapse girdiğini, müvekkilinin bu borcun ödenmesi için tescili...üzerinde bulunan ...marka aracın devrini... üzerine verdiğini,... bu aracı değeri daha fazla olmasına rağmen 40.000-TL saydığını, müvekkiline eşinin borcu, avukat ücreti, mahkeme masrafı vs.
 

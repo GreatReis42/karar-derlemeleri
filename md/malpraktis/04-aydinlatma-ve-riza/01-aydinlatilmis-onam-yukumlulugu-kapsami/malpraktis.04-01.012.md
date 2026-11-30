@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/5811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988154100)
+
 Davacılar vekili dava dilekçesinde; müvekkili ...'ün diğer müvekkili ...'ün çocuğu olduğunu, müvekkili ...'ü hamileliği süresince kadın doğum uzmanı Dr. ...'ın takip ettiğini, davalı ... şirketinin kadın doğum uzmanı Dr. ...'ı tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesini tanzim ederek tarifede belirlenen 800.000,00 TL'lik teminat limiti dahilinde maddi, manevi zarardan doğan sorumluluğu üstlendiğini, müvekkilinin hamileliği boyunca davalının sigortalısı doktor tarafından takip edildiğini, anılan doktorun genel olarak tıbbi kötü uygulaması sonucu down sendromunun hamilelikte teşhis edilemediğini ve küçük ...'ün down sendromlu olarak doğduğunu, vekâlet ilişkisi kapsamında davalının özen borcunun bulunduğunu, çocuğun iş göremezlik oranının %85 olarak tespit edildiğini iddia ederek müvekkili küçük ... için 15.000,00 TL maddi (bakıcı ücreti dahil) ve 20.000,00 TL manevi tazminat, müvekkili anne ... için 10.000,00 TL manevi tazminat olmak üzere toplam 45.000,00 TL tazminatın dava tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 19.02.2020 tarihli değer artırım dilekçesi ile maddi tazminat talebi yönünden fazlaya
 dair talep ve dava hakları mahfuz kalmak kaydıyla müvekkili küçük ... için maddi tazminat talebini 770.000,00 TL'ye yükseltmiştir.
 
@@ -31,7 +33,9 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile te
 
 ## Yargıtay 11. HD 2023/4180 K.
 
-Davacılar vekili; müvekkili Nimet Güler'in hamileliği sürecine ilişkin olarak davalı ...Ş.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003605900)
+
+Davacılar vekili; müvekkili ...'in hamileliği sürecine ilişkin olarak davalı ...Ş.
 
 …
 
@@ -43,6 +47,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davalının, uygul
 olarak hesaplandığı, davalının tacir olması nedeniyle avans faizine hükmedileceği, davalının dava dışı sigortalının kusuru ile oluşan maddi ve manevi zararların sorumluluğunu sigorta poliçesindeki şartlar dâhilinde teminatla sınırlı olarak yüklendiği gerekçesiyle davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/3583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024736500)
 
 Davacı vekili; müvekkilinin hemoroit şikayeti ile davalı hastaneye başvurarak davalı hekime muayene olduğunu, 15.08.2017 tarihinde davalı hekim tarafından ameliyat edildiğini, müvekkiline lazerle yapılacak basit bir operasyon olduğu bildirilmesine rağmen ameliyatta, anal kanalın üst kısmında bulunan hemoroitlerin ikisine lazerle, diğer ikisine ise klasik cerrahi operasyonla müdahale edildiğini, bir aylık rapor döneminde iyileşme gösteremediğini ve büyük tuvaletini yapamaz hale geldiğini, şikayetin devam etmesi nedeniyle davalı hekim tarafından 4-5 defa anal dilatasyon (genişletme operasyonu) gerçekleştirildiğini, bu süreçte davalılar tarafından sürekli düzeleceği telkiniyle oyalandığını, daha sonra başka doktorlar tarafından yapılan muayenelerde, ameliyat esnasında anüsün sonunda bulunan kasların kesilmesi sebebiyle tuvaletini yapamadığı ve anüs çevresindeki kasların kasılma görevini gerçekleştiremediğinin söylendiğini, bu sebeple iki ameliyat daha geçirmek zorunda kaldığını, ancak tam iyileşme sağlayamadığını, ilk operasyondan beri ishal yapıcı ilaçlar ile yaşamaya çalıştığını ileri sürerek, müvekkilinin yapmış olduğu her türlü tedavi gideri, diğer operasyonlar için yaptığı
 masraflar, yol, konaklama masrafları, çalışma gücünün eksilmesi ve yitirilmesinden kaynaklanan kayıplar ve ekonomik gücündeki sarsılma nedeniyle şimdilik 1.000,00 TL belirsiz alacağın ve yaşadığı psikolojik travma ile kişilik haklarının zedelenmesi sebebiyle 750.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
@@ -56,6 +62,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014018400)
 
 Davacı vekili; müvekkilinin, davalı şirket tarafından işletilen hastaneye karın bölgesindeki şiddetli ... şikayeti sebebiyle başvurduğunu, muayeneyi yapan doktor eşliğinde hemşire tarafından davacıya her iki kalçasından iki adet ... kesici ilaç enjekte edildiğini, enjeksiyonun hatalı yapılması neticesinde davacıda siyatik sinir lezyonu oluştuğunu ve ... gücü kaybına uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla tedavi giderlerine karşılık 3.000,00 TL, kazanç kaybına karşılık 15.000,00 TL, ... gücü kaybına karşılık 6.000,00 TL, ekonomik geleceğinin sarsılmasından dolayı şimdilik 6.000,00 TL maddi tazminat ile 20.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -73,6 +81,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/3311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003357200)
+
 Davalılar vekili; davacıya tıbbin gerektirdiği tetkik ve tedavinin başarı ile uygulandığını, davalı hastane ve doktora kusur izafe edilmesinin mümkün olmadığını, davacının dilekçesinde de bahsettiği üzere başka bir merkezde başka bir doktor tarafından da ameliyat edildiğini, şikayetlerinin bu operasyon sebebiyle olup olmadığının tespit edilemediğini, davacının kistlerinin de alınmadığını iddia ettiğini ancak yapılan operasyonla kistinin alındığının sabit olduğunu, tazminat talepleri bakımından illiyet bağının tespitinin gerektiğini belirterek, davacının haksız ve yersiz davasının reddini istemiştir.
 
 …
@@ -85,6 +95,8 @@ Tüketici Mahkemesinin istinafa konu edilen 06.10.2022 tarihli ve 2018/199 E., 2
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964068100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin nefes almada problemler yaşadığını, bu nedenle sıkıntılarının giderilmesi için davalı hastaneye müracaat ettiğini, davalı hastanede Plastik Cerrahi bölümü hekimi olan diğer davalı tarafından muayene edildiğini ve nefes almasını kolaylaştırmak için operasyon yapılmasına karar verildiğini, davacının ilk olarak 04/07/2014 tarihinde davalı hastanede ameliyata alındığını, ameliyat sonrası tüm tavsiyelerine uymuş olduğunu, ameliyat sonrası davacının nefes alma probleminin geçmediği gibi şiddetlenerek arttığını, davalı doktorun davacıyı yeniden muayeneye çağırdığını ve yeni bir operasyon yapmaya karar verdiğini, bunun üzerine müvekkilinin ikinci kez ameliyat olduğunu, doktorun davacıya ameliyat öncesi ve sonrasında yeterli bilgi vermediğini, ameliyat öncesi davacıya bir takım kağıtlar imzalattığını,ikinci ameliyattan sonra da nefes alma probleminin düzelmediğini, üstelik burnun sol tarafında çökme meydana gelmiş olduğunu, bu nedenlerle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 500,00 TL maddi tazminatın ve 30.000,00 TL manevi tazminatın ilk ameliyat tarihi olan 04/07/2014 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -103,6 +115,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile h�
 
 ## Yargıtay 3. HD 2023/3222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976917800)
+
 Davacı vekili; davalılardan Özel ... Kadın Doğum Cerrahisi Ltd. Şti.nin işlettiği özel hastanede 30.08.2012 tarihinde diğer davalı tarafından müvekkilinin sol gözüne katarakt ameliyatı yapıldığını, aynı gün taburcu edildiğini, ameliyattan sonraki gün müvekkilinin gözündeki sıkıntıların devam ettiğini, ağrı ve sızıların oluştuğunu, müvekkilinin ameliyat eden davalı doktor ...'e başvurduğunu, ancak davalı doktor ...'in yaşadığı sağlık sorununa çözüm bulamadığını, bu nedenle müvekkilinin ...
 
 …
@@ -115,6 +129,8 @@ Dava dosyasının incelemesinde; İlk Derece Mahkemesince bozma içeriğine uygu
 
 ## Yargıtay 6. HD 2023/3155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984945800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı ile bir kısım estetik operasyonların gerçekleştirilmesi için 4.000,00 TL bedel karşılığında anlaştığını, müvekkilinin yüzüne 17.04.2018 tarihinde dolgu işlemi uygulandığını, operasyonu takip eden 8. günde müvekkilinin yüzünün şiştiğini, iki kez anjiyo ödem atağı geçirdiğini, yüzünde kistler oluştuğunu, davalının kistleri alıp düzeltme yapmadığını, müvekkilinin kendi imkanları ile tedavi olduğunu, yüzünde sabit iz kaldığını, davalının uyguladığı işlem sonrasında istenen sonucun elde edilemediğini, göçükler, apseler oluştuğunu, maddi ve manevi zarar gördüğünü ileri sürerek, 4.000,00 TL maddi, 20.000,00 TL manevi tazminatın olay tarihinden işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -123,15 +139,17 @@ Davalı vekili cevap dilekçesinde özetle; tarafların dolgu işlemi için anla
 
 …
 
-Yukarıda yer verilen ilke ve açıklamalar ışığında somut olay değerlendirildiğinde; ilk derece mahkemesince görüşüne başvurulan estetik plastik ve rekonstrüktif cerrahi uzmanı Op. Dr. Barış Şahin tarafından düzenlenen 21/10/2020 tarihli raporda, çehrede sabit eser oluşturacak skar izlenmediği, dolgu işlemleri her ne kadar basit gibi görünse de sonrasında enfeksiyon, kistleşmeler ve öngörülemeyen pek çok ciddi duruma neden olabileceği, hastaların sonrasında bu nedenle operasyon geçirebilmesi gerekebileceği, kalıcı izler olabileceği, davacının işlem öncesinde imzaladığı onam formunda bunların anlatıldığı, hastanın aydınlatılma yükümlülüğünün yerine getirildiği, davacıya yapılan işlemin tıbbın gereklerine uygun olarak yapıldığı kanaatinin bildirildiği, bu rapora itiraz üzerine görüşüne başvurulan estetik plastik ve rekonstrüktif cerrahi uzmanı Prof. Dr. Tacettin Güçer ve Av.
-Erol Ergin tarafından düzenlenen 17/03/2021 tarihli bilirkişi kurulu raporunda da ilk rapor içeriği ile benzer mahiyette, davalı doktor tarafından yapılan işlemin genel kabul gören tıbbi uygulamalara uygun olduğu, herhangi bir kusurlu eyleminin tespit edilemediği, bu tür operasyonlar sonrasında beklenmeyen ve kişiden kişiye değişebilen bazı komplikasyonların meydana gelebileceği, muhtemelen davacının kullanılan ilaçlar nedeniyle alerjik reaksiyon gösterdiği, davacının yüzünde sabit eser niteliğinde bir iz kalmadığı, bu nedenle onarım ve düzeltme gerektirecek bir işlem ve maliyet hesaplaması belirtilmediği, davacının İnsan Hakları ve Biyotıp Sözleşmesi'nin 5. maddesine ve Hekimlik Meslek Etiği Kurallarının 26. maddesine uygun biçimde davalı doktor tarafından bilgilendirildiği, yazılı kabul ve onayının alındığı kanaatinin bildirildiği, alınan raporlara dayanılarak davalı hekimin kusurunun bulunmadığı gerekçesiyle dava reddedilmişse de; taraflar arasındaki sözleşmenin eser sözleşmesi niteliğinde olduğu, yukarıda yapılan açıklamalar gözetildiğinde davacının dolgu işlemi ile ilgili isteminin, yüklenici tarafından daha güzel bir görünüme kavuşturulacağı yönünde bir garanti verilmesi ve
-müdahale sonrası sürecin sağlıklı bir şekilde neticelendirilmesi niteliğinde olduğu, ancak yapılan doldu işlemi sonrasında taahhüt edilen sonuç gerçekleşmediğinden davacıya yapılan estetik müdahalenin sonucu itibariyle davacı iş sahibi yararına sonuç vermediği anlaşıldığından, dava konusu tıbbi müdahalenin eser sözleşmesi niteliğinde olduğunu gözetmeyen ve bu hususta değerlendirme içermeyen bilirkişi raporlarına dayanılması hatalı olmuştur.
+Yukarıda yer verilen ilke ve açıklamalar ışığında somut olay değerlendirildiğinde; ilk derece mahkemesince görüşüne başvurulan estetik plastik ve rekonstrüktif cerrahi uzmanı Op. Dr. ... tarafından düzenlenen 21/10/2020 tarihli raporda, çehrede sabit eser oluşturacak skar izlenmediği, dolgu işlemleri her ne kadar basit gibi görünse de sonrasında enfeksiyon, kistleşmeler ve öngörülemeyen pek çok ciddi duruma neden olabileceği, hastaların sonrasında bu nedenle operasyon geçirebilmesi gerekebileceği, kalıcı izler olabileceği, davacının işlem öncesinde imzaladığı onam formunda bunların anlatıldığı, hastanın aydınlatılma yükümlülüğünün yerine getirildiği, davacıya yapılan işlemin tıbbın gereklerine uygun olarak yapıldığı kanaatinin bildirildiği, bu rapora itiraz üzerine görüşüne başvurulan estetik plastik ve rekonstrüktif cerrahi uzmanı Prof.
+Dr. ... ve Av. ... tarafından düzenlenen 17/03/2021 tarihli bilirkişi kurulu raporunda da ilk rapor içeriği ile benzer mahiyette, davalı doktor tarafından yapılan işlemin genel kabul gören tıbbi uygulamalara uygun olduğu, herhangi bir kusurlu eyleminin tespit edilemediği, bu tür operasyonlar sonrasında beklenmeyen ve kişiden kişiye değişebilen bazı komplikasyonların meydana gelebileceği, muhtemelen davacının kullanılan ilaçlar nedeniyle alerjik reaksiyon gösterdiği, davacının yüzünde sabit eser niteliğinde bir iz kalmadığı, bu nedenle onarım ve düzeltme gerektirecek bir işlem ve maliyet hesaplaması belirtilmediği, davacının İnsan Hakları ve Biyotıp Sözleşmesi'nin 5. maddesine ve Hekimlik Meslek Etiği Kurallarının 26. maddesine uygun biçimde davalı doktor tarafından bilgilendirildiği, yazılı kabul ve onayının alındığı kanaatinin bildirildiği, alınan raporlara dayanılarak davalı hekimin kusurunun bulunmadığı gerekçesiyle dava reddedilmişse de; taraflar arasındaki sözleşmenin eser sözleşmesi niteliğinde olduğu, yukarıda yapılan açıklamalar gözetildiğinde davacının dolgu işlemi ile ilgili isteminin, yüklenici tarafından daha güzel bir görünüme kavuşturulacağı yönünde bir garanti
+verilmesi ve müdahale sonrası sürecin sağlıklı bir şekilde neticelendirilmesi niteliğinde olduğu, ancak yapılan doldu işlemi sonrasında taahhüt edilen sonuç gerçekleşmediğinden davacıya yapılan estetik müdahalenin sonucu itibariyle davacı iş sahibi yararına sonuç vermediği anlaşıldığından, dava konusu tıbbi müdahalenin eser sözleşmesi niteliğinde olduğunu gözetmeyen ve bu hususta değerlendirme içermeyen bilirkişi raporlarına dayanılması hatalı olmuştur.
 
 …
 
 Mahkemece taleplerin reddine karar verilmiş, sayın çoğunluk kararın bozulmasına karar vermiştir.
 
 ## Yargıtay 6. HD 2023/3137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982670700)
 
 Davacı vekili dava dilekçesinde özetle; davacının göğüslerinin büyük olması nedeniyle davalı hastanede davalı ... ile görüştüğünü, davalı doktorun göğüs toparlama ile sıkıntının giderilebileceğini ve kollarda sarkma olduğundan kol germe ameliyatının da birlikte gerçekleştirilebileceğini söylediğini, 2 operasyon için 7.000-TL bedel karşılığında 10.04.2014 tarihinde davalı hastanede davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası oluşan iltihap ve ağrılar için her defasında verilen antibiyotiklerle eve gönderildiğini, davacının gittiği farklı hastanelerde doktor mağduru olduğunun söylendiğini, ameliyattan 9 ay sonra ağrı ve sıkıntılarının devam etmesi üzerine aynı hastaneye tekrar giderek tekrar başka yerde ameliyat olmak için ücret talep ettiğini, hastane yönetiminin davalı doktor ...'in fazla şikayet aldığından işine son verildiğini, hatanın kendilerinde olduğunu beyan ederek ikinci ameliyatı ücretsiz yapacaklarını söylediğini ve davacının, diğer davalı doktor ... ile görüşerek 13.01.2015 tarihinde ameliyat edildiğini, ameliyattan sonra davacının sıkıntılarının devam ettiği ve değişen hiç birşey olmadığı, davalı doktorlar tarafından gerçekleştirilen ameliyatlardan
 sonra davacının kolunu kullanamaz olduğunu, omuzunda yırtık ve buna bağlı kistler oluştuğunu, kolunun altında ve göğsünde sürekli kontrol altında olduğu kitleler oluştuğunu, göğsünün birinin büyük, birinin küçük kaldığını, kolunda potluk oluştuğunu, estetik ameliyat denilmesine rağmen dikiş izlerinin kaldığını, davacının, her ameliyat sonrası işe gidemediği ve rapor almak zorunda kaldığından davacının işine son verildiğini, davacının ameliyat için arabasını sattığını, psikolojisinin bozulduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000-TL maddi, 200.000-TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istenmiştir.
@@ -152,6 +170,8 @@ sonrası sürecin sağlıklı bir şekilde neticelendirilmesi niteliğinde oldu�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995404500)
 
 Davacı; bel fıtığı şikayetiyle davalı hastaneye başvurduğunu ve diğer davalı doktor ... tarafından 04.03.2009 tarihinde ameliyatının gerçekleştirildiğini, ameliyat sonrasında bir iyileşme olmadığı gibi vücudunda kasılmalar ve belden aşağısında kısmi felçlik yaşadığını ve hiçbir iyileşme belirtisi bulunmamasına rağmen davalı hastaneden 17.03.2009 tarihinde taburcu edildiğini, devam eden süreçte davalı doktor tarafından sürekli kendisine düzeleceğinin bildirdiğini, fizik tedaviye başlatmadığını, durumunda bir değişiklik olmaması nedeniyle bir başka doktora muayene olması neticesinde kendisine ameliyatın yanlış yapıldığı bilgisinin verildiğini ve fizik tedaviye başlatıldığını, ancak eski sağlığına kavuşamadığını, ortaya çıkan bu sonucun davalıların kusuru nedeniyle oluştuğunu ileri sürerek fazlaya ilişkin hakkı saklı kalmak kaydıyla; 10.000,00 TL maddi ve 30.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -175,6 +195,8 @@ Davacının tüm temyiz itirazlarının reddi ile usul ve kanuna uygun kararın 
 
 ## Yargıtay 3. HD 2023/2853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980606100)
+
 Davacı; davalı Özel Sağlık Kurumuna şeker hastalığı nedeniyle göz damarlarında oluşan kanamanın tedavisine ilişkin olarak müracaat ettiğini, diğer davalı doktor tarafından lazer tedavisi ve iğne yapıldığını, iğneden sonra gözde ağrı ve akıntı oluşması üzerine tekrar davalı Özel Sağlık Kurumuna müracaat ettiğini, davalı doktorun izinde olması nedeni ile herhangi bir işlem yapılmadığını, davalı hastanede gerekli işlemlerin yapılmaması nedeniyle dava dışı ... Göz Hastanesine müracaat ettiğinde daha önce uygulanan tedavinin yanlış olduğu söylenerek ameliyat edildiğini ve görme yetisini kaybettiğini, davalının hatalı tedavi uyguladığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi tazminat ile 75.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -191,6 +213,8 @@ Mahkemece yapılan yargılama sırasında, dava konusu olayın niteliğine uygun
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960843400)
 
 Davacılar; davacı ...’ın davalı şirketin işletmekte olduğu hastanede fıtık ameliyatı olduğunu, ancak yapılan hatalı tıbbi uygulama sonucunda sol ayağında düşük ayak durumu oluştuğunu, tedaviden önce bilgi verilmediğini ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ...’ın ... gücü kaybı için 1.000,00 TL maddi tazminat ve 50.000,00 TL manevi tazminat, davacılar ... ve ... için 25.000,00'er TL manevi tazminat olmak üzere toplam 100.000,00 TL manevi tazminat ile HMK’nın 107 nci maddesine göre belirlenecek maddi tazminatın dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemişlerdir.
 

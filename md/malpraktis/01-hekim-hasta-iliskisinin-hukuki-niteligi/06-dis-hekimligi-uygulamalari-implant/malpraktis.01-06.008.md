@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065126000)
+
 Dava, Tıbbi Kötü Muamaleye ilişkin Zorunlu Mali Sorumluluk Sigortası Poliçesi kapsamında rizikonun gerçekleşmesi nedenine dayalı tazminat istemine ilişkindir.
 
 …
@@ -36,6 +38,8 @@ Ayrıca sigortacı veya acentesi rizikonun gerçekleşme ihtimalinin kalmadığ�
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Bursa BAM 13. HD 2024/273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209571700)
 
 Davalı sigorta şirketi vekili cevap dilekçesinde; usul yönünden davanın zamanaşımına uğradığını, davacının bindiği motosikleti kulanan ... ... motosiklet kullanma (A-A2) ehliyeti bulunmadığını, davacının bulunduğu motosikletin tam kusuru olduğunu, Emniyet araçların öncelikle geçiş hakkı olduğunu, kusur tespiti yönünden keşif yapıldıktan sonra dosyanın İstanbul ATK Trafik İhtisas Daire Başkanlığından kusur oranlarını belirtir rapor alınması gerektiğini, davacının ehliyeti bulunmayan kişinin kullandığı motosiklete binmesi tek başına BK.
 
@@ -55,6 +59,8 @@ Kaza nedeniyle zarar görenin sağlığına kavuşması için gerekli olan muaye
 
 ## İzmir BAM 17. HD 2024/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002364200)
+
 Taraflar arasında tanzim edilen 20.08.2015 tarihli sözleşmede, sözleşmeye konu işin, sözleşmenin imzalanmasından sonra 10 gün içinde tamamlanacağına yönelik şart yer almasına rağmen, sistemin kurulumunun tamamlanıp çalıştırılıp amacına uygun çalıştığının taraflarca görülüp kabul edildiğine ilişkin bir tespit veya bir tutanak bulunmadığı, davacının davalıya keşide ettiği 13/10/2015 tarihli ihtarname ile sözleşmeyi feshettiği, eserin demonte halde fabrika depolama sahasında bulunduğu, boruların bir kısmının söküldüğü, üzerinde kauçuk kaplı olduğu, sistemin büyük kısmının dış ortamda bulunduğu ve yer yer boyalarının dökülüp paslanma oluştuğu, kaynak tekniğinin uygun olmadığı, davalı tarafça eserin yapıldığı, kurulum aşamasına gelindiği, davacı tarafça boruların kauçuk kaplanarak muhafaza altına alınmasının istendiği, tanık beyanlarına göre davalı tarafın sunduğu kauçuk kaplama malzemesinin davacı tarafça zayıf görülerek başka malzeme tavsiye ettikleri, bu malzemenin İstanbul'da bulunması ve temininin zor olması nedeniyle işin zamanında teslim edilemediği, sözleşmede sulu fıskiyenin yatay veya dikey olacağı yönünde bir açıklık olmadığı, davacı tarafça montaj aşamasında projeye göre
 dikey olması gerektiğinin bildirildiği, davalı tarafça kesilerek çevrildiği, davacı tanığının beyanından kauçukların düzgün olmadığı, yapıştırma alanlarının açık olduğu, hava emiş filtrelerinin tellerinin olmadığı, bazı noktalarda kaplama olmadığı, davalı tarafın eksikleri ve ayıpları gidermedikleri için kurulan yarı montajı işlerine mani olduğu için söktükleri anlaşılmaktadır. Böyle bir imalatın yerine montajının yapılması, çalıştırılıp test edilmesi, sistemi kullanacak fabrika çalışanlarının bilgilendirilmesi, bu işlerin tutanakla tespit edilmesi ve garanti şartlarında teslim edilmesinin daha uygun olacağı düşünülmüştür.
 
@@ -63,6 +69,8 @@ dikey olması gerektiğinin bildirildiği, davalı tarafça kesilerek çevrildi�
 İzmir 7. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarih ve 2021/152 Esas 2021/485 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı-birleşen dava davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999307100)
 
 Davalı ... vekili cevap dilekçesinde, zamanaşımı itirazında bulunduklarını, dava açmak için yasada öngörülen sürenin mağdurun uğradığı zararı ve failini öğrendiği tarihten itibaren iki yıl olduğunu, uyuşmazlığın, haksız fiile dayalı alacak davası olduğunu, görevli mahkemenin Asliye Hukuk Mahkemesi olduğunu, davacının sağlık sorunlarının, mevcut sağlık sorunlarından kaynaklanıp kaynaklanmadığı hususunun açıklığa kavuşturulması gerektiğini, meydana gelen kazada, şoförün kusurlu bulunması halinde bunun kişisel kusur sayıldığını, idareleri aleyhine açılan davanın reddi gerektiğini belirterek; davanın reddini talep etmiştir.
 
@@ -80,7 +88,9 @@ Diş tedavi giderlerine ilişkin olarak ise, Ankara Üniversitesi Diş Hekimliğ
 
 ## Bursa BAM 13. HD 2024/81 K.
 
-Davacı vekili dilekçesinde, 07.02.2015 tarihinde davalılardan ...'un sevk ve idaresindeki 16 JH 140 plakalı araç ile seyir halinde iken davacı ...'a çarparak yaralanmasına sebebiyet verdiğini, ...'a ait ...plakalı araç diğer davalı ... Türk Sigorta Şirketi'ne ZMMS poliçesi ile sigortalı bulunduğunu, davalı ... hakkında taksirle yaralamaya neden olmak suçundan ... 2.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197346300)
+
+Davacı vekili dilekçesinde, 07.02.2015 tarihinde davalılardan ...'un sevk ve idaresindeki ... plakalı araç ile seyir halinde iken davacı ...'a çarparak yaralanmasına sebebiyet verdiğini, ...'a ait ...plakalı araç diğer davalı ... Türk Sigorta Şirketi'ne ZMMS poliçesi ile sigortalı bulunduğunu, davalı ... hakkında taksirle yaralamaya neden olmak suçundan ... 2.
 
 …
 
@@ -97,6 +107,8 @@ Dava, trafik kazasından ötürü meydana gelen yaralanma nedeniyle maddi ve man
 Bunun yanında davacının gelir kaybı, geçici iş görmezlikten kaynaklanmakta olup, 28.12.2016 tarihli diş hekimi raporunda davacının tedavi süresinin 6 ay olduğunun belirtildiği, dosya kapsamına göre davacının çene kemiği ve dişlerinde kırık meydana geldiğinin anlaşılmasıyla tedavi süresinin geçici iş görmezlik süresi olarak kabulünde de bir isabetsizlik görülmediğinden buna ilişkin istinaf isteminin reddi gerekmiştir.
 
 ## İzmir BAM 20. HD 2023/1906 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975229800)
 
 Davalı ... Turizm Ltd.
 
@@ -115,6 +127,8 @@ Davacı, yaralanması nedeniyle tümüyle iyileşip eski sağlığına kavuşunc
 Davalı sigorta şirketi vekilinin istinaf itirazlarının KABULÜ ile, İzmir 4. Asliye Ticaret Mahkemesi'nin 2017/71 Esas - 2020/580 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2023/1801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967354900)
 
 Davacı vekili dava dilekçesinde özetle; 06/09/2018 tarihinde ......sevk ve idaresindeki .... plakalı aracı ile ... istikametinden ...Caddesi istikametine seyir halinde iken ... Kavşağına yaklaştığı sırada müvekkili ...'a çarptığı ve müvekkili ...'ın hayati tehlike geçirecek şekilde ve basit tıbbi müdahale ile giderilemeyecek ölçüde yaralandığını, .... plaka sayılı araç sürücüsü bu kazanın oluşumunda kusurlu olduğunu, Erzurum 3.Asliye Ceza Mahkemesi'nin 2019...Esas sayılı dosyasında bu kusura ilişkin tespit ve değerlendirmelerin mevcut olduğunu, davacı müvekkilinin geçirmiş olduğu trafik kazası sonucu Erzurum ........
 
@@ -137,6 +151,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, mahkemece verile
 
 ## Antalya BAM 4. HD 2022/1939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839337300)
+
 Davacı vekili dava dilekçesinde özetle; ... Hastanesi acil servisinde görevli davalı doktorun eksik ve kusurlu tedavisi nedeniyle Antalya 1. İdare Mahkemesinin 23/03/2016 gün ve .... esas, .... sayılı kararı üzerine hasta .... ile anne ve babasına 17/05/2016 tarihinde 58.348,02 TL tazminat ve yargılama giderleri ödendiği, davalı ....
 
 …
@@ -156,6 +172,8 @@ Yukarıda açıklanan yasal düzenleme 27/05/2022 tarihli Resmi Gazete'de yayın
 Antalya 2. Asliye Ticaret Mahkemesi'nin .... Esas - ...Karar sayılı, 01/04/2021 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-4) bendi gereğince kararın davalı .... Sigorta A.Ş. yararına ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/1446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721072500)
 
 Davalı ...
 
@@ -177,6 +195,8 @@ Davaya konu edilen kazada, davacının 2 dişinin yerinden çıktığı, olay ye
 
 ## Konya BAM 3. HD 2021/1366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688868200)
+
 Davacı vekili dava dilekçesiyle özetle; müvekkilinin 22/02/2019 tarihinde Nevşehir-Aksaray karayolunda seyir halinde iken önünde seyir eden davalı araç sürücüsü ve işleteni ... idaresindeki kamyonette taşınan hayvanlardan Simental cinsi ineği yola düşürdüğünü, akabinde müvekkilinin bu hayvana çarptığını ve yaralanmalı ve maddi hasarlı trafik kazasının meydana geldiğini, müvekkilinin basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığını, kazanın oluşumunda davalı sürücü ve araç işleteni .... tam kusurlu olduğunu ve açıkladığı nedenlerle müvekkilinin bedensel zarara uğraması nedeniyle fazlaya ilişkin hakları saklı kalmak üzere şimdilik 500,00 TL geçici ve sürekli iş göremezlik tazminatının tüm davalılardan, 4.000,00 TL tedavi masrafının ... ve ..., 85.000,00 TL hasar, zarar, değer kaybı ve aracın kullanılamadığı süreye ilişkin zarar tazminatının tüm davalılardan, 4.800,00 TL hasara uğrayan cep telefonu bedelinin tüm davalılardan, 617,00 TL rapor almak için ödenen tutarın davalılar ... ve ... ve 400,00 TL araç taşıma bedelinin tüm davalılardan müştereken ve müteselsilen alınarak müvekkiline ödenmesini dava ve talep etmiştir.
 
 Davalı sigorta şirketi vekili cevap dilekçesiyle özetle; dava dilekçesinde kazaya karıştığı bildirilen ... plakalı aracın müvekkili şirket nezdinde 26/10/2018-2019 tarihleri arası geçerli olmak üzere ... nolu poliçe ile sigortalı bulunduğunu, müvekkili şirketin üçüncü kişilerin uğramış olduğu bedin zararlardan, sigorta poliçesinde belirtilen azami limitlerle ve işletenin veya işletenin eylemlerinden sorumlu tutulduğu kişilerin kusuru oranında maddi tazminat ile sorumlu olduğunu, delil tespit gideri, ekspertiz ücreti, araç çekim ve taşıma bedeli, telefon bedeli, vekalet ücreti, keşif harcı, tebligat gideri, bilirkişi ücreti vb gibi masrafların teminat dışında bulunduğunu, kusur durumunun tespitinin gerektiğini, maluliyet raporunun yönetmeliğe uygun olarak alınması gerektiğini, geçici iş göremezlik, tedavi gideri ve bakıcı gideri tazminatının poliçe kapsamında bulunmadığını, müterafik kusur durumunun göz önünde bulundurulması gerektiğini ve açıkladığı nedenlerle davanın reddine karar verilmesini talep etmiştir.
@@ -186,6 +206,8 @@ Davalı sigorta şirketi vekili cevap dilekçesiyle özetle; dava dilekçesinde 
 ZMMS Genel Şartları'nın A.5.b. maddesine göre; Üçüncü kişinin trafik kazası dolayısıyla bedenen eski haline dönmesini teminen protez organ bedelleri de dahil olmak üzere yapılan tüm tedavi giderlerini içeren teminattır. Kaza nedeniyle mağdurun tedavisine başlanmasından itibaren mağdurun sürekli sakatlık raporu alana kadar tedavi süresince ortaya çıkan bakıcı giderleri, tedaviyle ilgili diğer giderler ile trafik kazası nedeniyle çalışma gücünün kısmen veya tamamen azalmasına bağlı giderler sağlık gideri teminatı kapsamındadır. Sağlık giderleri teminatı Sosyal Güvenlik Kurumunun sorumluluğunda olup ilgili teminat dolayısıyla sigorta şirketinin ve Güvence Hesabının sorumluluğu 2918 sayılı Karayolları Trafik Kanununun 98 inci maddesi hükmü gereğince sona ermiştir. Anılan düzenleme ile tedavi süresince ortaya çıkan bakıcı giderleri, tedaviyle ilgili diğer giderler ve çalışma gücünün kısmen veya tamamen azalmasına bağlı giderler sağlık giderleri kapsamında sayılarak Sosyal Güvenlik Kurumunun sorumluluğunda olduğu belirlenmiştir.
 
 ## İstanbul BAM 9. HD 2020/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571688900)
 
 Dava, trafik kazasından kaynaklanan sürekli iş göremezlik, geçici iş göremezlik, bakıcı ve tedavi giderine yönelik tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

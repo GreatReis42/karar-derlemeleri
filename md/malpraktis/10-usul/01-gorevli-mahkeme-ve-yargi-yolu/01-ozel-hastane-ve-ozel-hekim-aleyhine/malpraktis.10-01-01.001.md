@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2026/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231630800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin estetik ve sağlık açısından zorunlu olan ameliyatının, davalı üniversiteye ait hastanede, davalı doktorlar tarafından gerçekleştirildiğini, ameliyatın başarısız geçtiğini, ameliyat sonrası ciddi sağlık sorunları ile karşılaştığını, tekrar ameliyat olmak zorunda olduğunu, sağlık sorunları nedeniyle işsiz kaldığını, hem bedenen hem de ruhsal olarak büyük bir çöküş yaşadığını, depresyona girdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 250,00 TL geçici iş göremezlik, 250,00 TL kalıcı iş göremezlik, 250,00 TL tedavi ve hastane giderleri, 250,00 TL yeni operasyon, işsizlik, yol ücretlerinden kaynaklı giderler olmak üzere 1.000,00 TL maddi ve 70.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -38,6 +40,8 @@ Kanunu'nun 13/1. maddesindeki yasal güvenceden yararlanmayacakları, bu durumda
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183376200)
 
 Davacı vekili asıl davada; müvekkilinin böbrek sancıları nedeniyle davalı şirkete ait .. Hastanesine gittiğini, yapılan tetkikler ve tahliller sonucu böbreğinde taş olduğu ve bunun lazer yöntemi ile alınacağını söylediklerini, 29.06.2013 tarihinde hastaneye yatıp aynı gün ameliyat olduğunu, ameliyatı üroloji doktoru diğer davalı ...'ın yaptığını, ameliyat esnasında müvekkilinin mesane kanalının koparıldığını ve böbreğinin alınmak zorunda kalındığını, müvekkilinin bundan sonraki yaşamını tek böbrekle sürdürmeye mahkum edildiğini ileri sürerek, 100.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -60,6 +64,8 @@ Mahkemece uyulan bozma kararlarında belirtilen hukuki esaslar gereğince hükü
 
 ## Yargıtay 3. HD 2025/2232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147703700)
+
 Somut olayda, davacılar ile davalı doktor ve özel hastane arasındaki ilişki vekalet akdi niteliğindedir ve Dairemizin öteden beri değişmeyen uygulaması da bu yöndedir. Vekalet akdi ise 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanun kapsamına alınmış olup, 28.05.2014 tarihinden sonra açılan davalarda, Tüketici Mahkemeleri görevlidir. Nitekim bu husus 6502 sayılı Kanun'un geçici 1. maddesiyle çözüme bağlanmış durumdadır. Görev kamu düzenine ilişkin olup yargılamanın her aşamasında resen gözetilir. Görev konusunda kazanılmış hak olmaz. O halde Mahkemece, müstakil Tüketici Mahkemesi var ise davaya bakmakla Tüketici Mahkemeleri görevli olduğundan görevsizlik kararı verilmesi, müstakil Tüketici Mahkemesi yok ise ara kararı ile uyuşmazlığa Tüketici Mahkemesi sıfatı ile bakılmasına karar verilmek suretiyle uyuşmazlığın çözülmesi gerekirken, yazılı şekilde davaya Asliye Hukuk Mahkemesi olarak bakılmış olması usul ve yasaya aykırı olup, bozmayı gerektirir.
 
 …
@@ -69,6 +75,8 @@ Somut olayda, davacılar ile davalı doktor ve özel hastane arasındaki ilişki
 …
 
 ## Yargıtay 6. HD 2024/4448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122684900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 2016 yılında Gazi Üniversitesi Diş Hekimliği Fakültesinde diş hekimi olarak görev yapmakta olan davalı ... tarafından ağız ve diş sağlığı bölümünde implant ve buna bağlı tedaviler amacıyla tedavi edildiğini, müvekkiline yapılan implantların ömürlük olduğunun söylenmesine rağmen düşmeye başladığını, davalı doktorun hatalı işlem uyguladığını belirterek implant ve buna bağlı tedaviler ile porselenlerin düşmesinden kaynaklı olarak uğramış olduğu zararların tespiti ile uygulanacak implant ve buna bağlı tedaviler ile porselen dişlerin bedeli olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 12.000,00 TL maddi tazminat ile 8.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -83,6 +91,8 @@ Davalı ... vekili cevap dilekçesinde; müvekkilinin Gazi Üniversitesi Diş He
 Kamu tüzel kişilerinin yürüttükleri kamu hizmetiyle de ilgili olsa borçlar hukuku anlamında yaptıkları sözleşmeler de olacaktır. Bu sözleşmelerden doğan uyuşmazlıklar özel hukuk alanında kalacağından adli yargı görevli olacak ise de sağlık alanında verilen kamu hizmetlerinin alınması bu anlamda bir özel hukuk sözleşmesinin kurulması anlamına gelmemektedir. Bu hizmetin sunulmasında asıl amaç kamu hizmeti verilmesi olup kâr elde etme gayesiyle ticari faaliyette bulunulmuş sayılamayacağından üniversiteler 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 3/1-ı maddesi kapsamında sağlayıcı tanımına da girmezler. Zira bu hükümdeki tanıma göre sağlayıcı, kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla tüketiciye hizmet sunan ya da hizmet sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi ifade eder. Sağlık kamu hizmetinin ticari ve mesleki amaçlarla sunulmuş olması düşünülemeyeceğinden bir tüketici işleminin varlığından ve tüketici mahkemesinin görevli olduğundan da söz edilebilmesi mümkün değildir.
 
 ## Yargıtay 3. HD 2024/3825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107779400)
 
 Davacı vekili asıl davada; müvekkilinin böbrek sancıları nedeniyle davalı şirkete ait ... Hastanesine gittiğini, yapılan tetkikler ve tahliller sonucu böbreğinde taş olduğu ve bunun lazer yöntemi ile alınacağını söylediklerini, 29.06.2013 tarihinde hastaneye yatıp aynı gün ameliyat olduğunu, ameliyatı üroloji doktoru diğer davalı ...'ın yaptığını, ameliyat esnasında müvekkilinin mesane kanalının koparıldığını ve böbreğinin alınmak zorunda kalındığını, müvekkilinin bundan sonraki yaşamını tek böbrekle sürdürmeye mahkum edildiğini ileri sürerek, 100.000,00 TL manevi tazminatın davalıların müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -105,6 +115,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanun’un Geçici 3 üncü madd
 
 ## Yargıtay 3. HD 2024/3213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104918700)
+
 Davacı vekili; müvekkilinin uyku apnesi rahatsızlığı sebebiyle davalı şirkete ait Konya ... Hastanesine başvurduğunu ve hastanede 28.02.2018 tarihinde kulak burun boğaz uzmanı davalı Dr. ... tarafından apne ameliyatı yapıldığını, yapılan bu ameliyat sırasında doktorun gerekli olan özen ve ihtimamı göstermemesinden kaynaklı olarak bir takım yanlış müdahalelerde bulunduğunu, bundan dolayı müvekkilinde kalıcı mağduriyet oluştuğunu, ameliyat neticesinde sağlığına kavuşamadığı gibi eski durumundan daha kötü bir duruma geldiğini ve iki ayrı ameliyat daha geçirmesine rağmen doktor hatasından kaynaklanan mağduriyetinin giderilemediğini, müvekkilinin Özel ... Hastanesinde Prof.
 
 …
@@ -122,6 +134,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 3. HD 2024/2445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089602500)
+
 Davacı vekili; müvekkilinin karın ve sırt ağrısı şikayeti ile davalı hastaneye müracaat ettiğini ve diğer davalı doktor tarafından 18.08.2015 tarihinde ameliyat edildiğini, ameliyattan sonra bir kısım sorunlar yaşamasına rağmen taburcu edildiğini ve bir süre sonra ağrılarının ve sorunlarının devam etmesi üzerine Ankara Üniversitesi Tıp Fakültesi Hastanesine müracaat ettiğinde vücudunda zehirlenme olduğu tespit edilerek ameliyat edildiğini, yoğun bakımda ve serviste kaldığını, uzun süre iyileşemediğini ve bu süre içinde başkalarının yardımı ile yaşadığını, tedavi masrafları yaptığını ve gelirinden yoksun kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 25.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -137,6 +151,8 @@ Ankara 13. Asliye Hukuk Mahkemesinin 13.07.2018 tarihli ve 2018/433 E., 2018/281
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011083300)
 
 Davalılar vekili; davacı ...’e yapılan tıbbi müdahalelerin tıbba ve fenne uygun olduğunu, erken doğumdan kaynaklanan komplikasyonlardan müvekkillerinin sorumlu olmadığını, müvekkil doktorların olayın başından beri bebeğin her durumunu bebeğin ailesi ile paylaştığını, vekâlet akdinin gereği olarak hasta yakınlarına tüm bilgilerin eksiksiz verildiğini, hastanın göz muayenesinin daha ilk yatışında planlandığını ancak ne yazık ki bu tip riskli bebeklerde görülebilecek en ağır durumlardan biri olan intrakranial kanamanın gerçekleşmesi, hastanın ikinci kez yoğun bakıma yatırılmasının göz muayenesinin gerçekleşmesini engellediğini, zira müvekkillerinin öncelikli amacının bebeğin hayatta kalmasını sağlamak olduğunu, yoğun bakımda kaldığı süre zarfında göz muayenesinin elde olmayan tıbbi sebepler nedeniyle yapılamadığını, müvekkillerinin sonuç sorumluluğu olmadığını, istenen manevi tazminatın fahiş olduğunu, tıbbi teşhis ve tedavilerinin yürütülmesinde müvekkil hekimlerin ve müvekkil hastaneye hiçbir kusurun yüklenemeyeceğini savunarak davanın reddini talep etmiştir.
 
@@ -155,6 +171,8 @@ Ve davalı ... yönünden bebeğin uygun zamanda muayene edilmesini sağlamayan 
 
 ## Yargıtay 3. HD 2024/473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024997000)
+
 Davacı vekili; davacının 23.03.2015 tarihinde kayak yaparken sağ bacağını kırdığını ve davalı özel sağlık kurumuna bağlı hastanede, diğer davalı doktor tarafından 23.03.2015 tarihinde ameliyat edildiğini, ancak ameliyatın gereği gibi yapılmaması nedeniyle davacının ayağının daha kötü hale geldiğini ve yürüyemediğini, davalıların kusurlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -166,6 +184,8 @@ Kayseri 6. Asliye Hukuk Mahkemesinin 02.11.2016 tarihli ve 2017/662 E., 2017/658
 Temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007833300)
 
 Davacı vekili; müvekkilinin bacağında bulunan bir rahatsızlık nedeni ile davalı doktorun çalışmakta olduğu hastaneye müracaat ettiğini, davalı hekimin, ameliyat olması gerektiğine karar verdiğini, 17.06.2015 tarihinde ameliyat edildiğini, ameliyat esnasında, pek çok tıbbi makale ve bilimsel çalışma raporlarına göre yapılması gereken kan inceltici iğnenin (trombosit iğnesi) müvekkiline yapılmadığını, bunun neticesinde müvekkilin bacağındaki yaraların daha da büyüdüğünü, ameliyatın sonuçsuz kalmakla birlikte ameliyat öncesinden daha ağır bir duruma geldiğini, yaraların halen açık olduğunu ve kapanmadığını, gerek Türkiye'de gerekse de yurt dışında tedavi olduğunu ama tüm tedavilerin sonuç vermediğini, bunun sebebinin ise yapılmayan trombosit iğnesi olduğunu, davalının ihmali olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 44.539,82 TL maddi, 10.000,00TL manevi tazminatın davalıdan taahsiline karar verilmesini talep etmiştir.
 
@@ -183,8 +203,10 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/1765 K.
 
-Davacılar vekili; davacı ...'un 22.07.2015 tarihinde kontrol için Özel IMC Hastanesine gittiğini, burada doktor ... tarafından yapılan kolonoskopi işlemi sırasında kalın bağırsağının iki ayrı yerinden delindiğini, ağrıları artınca ertesi gün 23.07.2015 tarihinde Mersin Üniversitesi Tıp Fakültesine gittiğini ve burada ameliyata alındığını, fakat kalın bağırsaklarının dikilmesinin mümkün olmadığını, o günden bu yana kolostomi torbası ile gezmekte olduğunu, normal yollarla tuvaletini yapmasının mümkün olmadığını, bu durumun gerek kendisini gerekse de aile bireylerini derinden etkilemiş olduğunu, kendisine Mersin Devlet Hastanesince %65 oranında özürlü raporu verildiğini, mesleğinin terzilik olduğunu, artık hiçbir şekilde mesleğini ifa edemediğini, bir ömür boyu kolostomi torbası ile gezmek zorunda kaldığını, bu durumun davalıların kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 3.000,00 TL maddi tazminatın,1.578,07 TL tedavi masrafının ve yine 150.000,00 TL manevi tazminatın,.. için 30.000,00 TL manevi tazminatın, Burcu Toy için 15.000,00 TL manevi tazminatın, Tekin Toy için 15.000,00 TL manevi tazminatın, Uğur Toy için 15.000,00 TL manevi
-tazminatın, .... için 15.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsilini talep etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965350200)
+
+Davacılar vekili; davacı ...'un 22.07.2015 tarihinde kontrol için Özel IMC Hastanesine gittiğini, burada doktor ... tarafından yapılan kolonoskopi işlemi sırasında kalın bağırsağının iki ayrı yerinden delindiğini, ağrıları artınca ertesi gün 23.07.2015 tarihinde Mersin Üniversitesi Tıp Fakültesine gittiğini ve burada ameliyata alındığını, fakat kalın bağırsaklarının dikilmesinin mümkün olmadığını, o günden bu yana kolostomi torbası ile gezmekte olduğunu, normal yollarla tuvaletini yapmasının mümkün olmadığını, bu durumun gerek kendisini gerekse de aile bireylerini derinden etkilemiş olduğunu, kendisine Mersin Devlet Hastanesince %65 oranında özürlü raporu verildiğini, mesleğinin terzilik olduğunu, artık hiçbir şekilde mesleğini ifa edemediğini, bir ömür boyu kolostomi torbası ile gezmek zorunda kaldığını, bu durumun davalıların kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 3.000,00 TL maddi tazminatın,1.578,07 TL tedavi masrafının ve yine 150.000,00 TL manevi tazminatın,.. için 30.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ... için 15.000,00 TL manevi tazminatın, ....
+için 15.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsilini talep etmiştir.
 
 …
 
@@ -201,6 +223,8 @@ tazminat davasının reddine karar verilmiştir.
 Davacı ... vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2022/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740110400)
 
 Dava, yanlış tıbbi tedavi sebebine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -223,6 +247,8 @@ Davalı doktorlar açısından ise, hastanenin kurumsal hizmet kusuru ile hekimi
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesinin ilk derece mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/298892000)
 
 Davacı vekili, müvekkili ..., 07.02.2012 tarihinde normal doğum ile küçük ...'ı dünyaya getirdiğini, müvekkilinin doğumunu, ... Bölge Hastanesi'nde gece doktor bulunmadığından, ...Hastanesi'nde yaptığını, 11 aylıkken bronşit hastalığı için gitmiş olduğu doktorun aileyi nörolojiye yönlendirdiğini, küçük ...'ın anne karnında beyinciğinin gelişmemiş olduğunun ortaya çıktığını, küçüğe % 92 engelli sağlık kurulu raporu verildiğini, hamilelik döneminde kontrollerini takip eden Dr. ...'un hamilelik döneminde gerekli özeni göstermediğini ve tedbirli davranmadığını, ayrıca gerekli aydınlatmayı yapmayarak hamileliği sonlandırma hakkınında ellerinden alındığını, hekimin kusurlu olduğunu, hekimin fiillerinden dolayı davalı şirketin poliçe kapsamında sorumluluğunun bulunduğunu iddia ederek maddi manevi tazminat talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/7467 E., 2025/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170042300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -36,6 +38,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2021/7331 E., 2025/2014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168680800)
+
 …
 
 -Öte yandan, kişinin sevk edildiği ... Üniversitesi Tıp Fakültesi Göğüs Cerrahisi Hastanesinde 10/01/2018 tarihinde özofagus perforasyonu (yemek borusu yırtılması) tanısına yönelik olarak fiberoptik bronkoskopi aleti ile tek seferde entübe edilerek ameliyata alındığı görüldüğünden ... Şehir Hastanesindeki entübasyon işlemine yönelik uygulamaların ve zor entübasyon vakasında fiberoptik bronkoskopi aleti hazır bulundurulmadan entübasyon işlemine başlanmasının kusur içerip içermediği hususunun da açıklanması gerekmektedir.
@@ -45,6 +49,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 Temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin...1 tarih ve E..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/5512 E., 2025/2012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169114700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K... sayılı kararıyla; davacının görme kaybı yaşamasına ilişkin olayda davacı tarafın iddiaları da göz önünde bulundurularak uygulanan işlemlerin bilimsel tıp kurallarına uygun olup olmadığı, uygun değilse tarafların kusur oranlarının ne olduğunun tespiti amacıyla düzenlenen Adli Tıp Kurumu 2.
 
@@ -60,6 +66,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve 
 
 ## Danıştay 8. D. 2024/6303 E., 2025/1915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202688500)
+
 İstemin Özeti : Marmara Üniversitesi Tıp Fakültesi ... Anabilim Dalında tıpta uzmanlık öğrencisi olan davacı tarafından, hastane hekimi olmadığı ve uzmanlık belgesi bulunmadığı halde tıbbi müdahalede bulunduğundan bahisle Tıpta ve Diş Hekimliğinde Uzmanlık Eğitim Yönetmeliği'nin 11. maddesinin 3. fıkrası uyarınca ilişiğinin kesilmesine ilişkin... tarih ve ...sayılı Tıp Fakültesi Yönetim Kurulu kararının iptali istemiyle açılan davada; davanın reddi yolundaki .... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı kararının Danıştay Sekizinci Dairesinin 04/04/2024 tarih ve E:2022/5139, K:2024/2162 sayılı kararı ile bozulması üzerine, bozma kararına uyularak istinaf başvurusunun kabulüne dava konusu işlemin iptaline dair ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı Kanunun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -67,6 +75,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve 
 ... Bölge İdare Mahkemesi... İdari Dava Dairesince verilen karar ve dayandığı gerekçe usul ve kanuna uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın ONANMASINA ve temyiz giderlerinin istemde bulunan üzerinde bırakılmasına …
 
 ## Danıştay 10. D. 2021/4274 E., 2025/1889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170075300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyadaki bilgi ve belgeler ile ... tarih ve ... sayılı Adli Tıp Kurumu 8.
 
@@ -80,6 +90,8 @@ tedavi verildiği, gerekli tüm tetkiklerin istendiği, sevk koşullarının sa�
 2 ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/5163 E., 2025/1834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220987500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -95,6 +107,8 @@ Açıklanan nedenlerle, temyize konu Bölge İdare Mahkemesi kararının manevi 
 
 ## Danıştay 10. D. 2021/5357 E., 2025/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170195300)
+
 İlk Derece Mahkemesi kararının özeti... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumu raporunda, Bartın Kadın Doğum ve Çocuk Hastalıkları Hastanesinde ve Ankara Dr.
 
 …
@@ -107,6 +121,8 @@ Gebelik öncesi dönemden başlayarak, çevresel etkenler, düşük öyküsü, e
 Temyize konu ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/5352 E., 2025/1667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170074900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumu raporu ile dosyada yer alan bilgi ve belgelerin birlikte incelenmesinden, anne ...’ın Ankara Zekai Tahir Burak Kadın Sağlığı Eğitim ve Araştırma Hastanesinde yapılan gebelik takiplerinde ve doğum sürecinde hizmet kusuru bulunmadığı, yapılan uygulamaların tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, sağlık hizmetini sağlık personeli ile yürüten idareye atfı kabil kusur bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -122,6 +138,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 10. D. 2021/6231 E., 2025/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169745500)
+
 Dosyadaki bilgi ve belgelerin incelenmesinden, davacılar yakını ...'in 27/08/2016 tarihinde yüksekten düşme nedeniyle Gazi Üniversitesi Tıp Fakültesi Sağlık Araştırma ve Uygulama Merkezi Hastanesi acil servisine getirildiği, acil servise ilk gelişinde yapılan muayenesi ve tetkiklerine bağlı olarak ilgili branşlardan konsültasyonlar istenip takip ve tedavisine başlanıldığı, konsültasyon sonuçları neticesinde göğüs cerrahisine yatış verildiği, yer olmaması nedeniyle kalp ve damar cerrahi servisine yatışının yapıldığı, burada göğüs cerrahisi tarafından kan gazı ve PA akciğer grafileri ile takip edildiği, 3 gün takip sonunda genel durumunun iyi olduğu değerlendirilerek 3 gün sonra göğüs cerrahi polikliniğine gelmek üzere taburcu edildiği, taburcu edildikten sonra Başhekim Dr. ...'ın refakatinde ambulans ile Atatürk Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesine sevk edildiği, genel durumu kötü, solunum sıkıntısı olan hastanın tromboemboli ön tanısıyla yüksek kanama riski ve multiple fraktürü nedeniyle 01/09/2016 tarihinde Ankara Üniversitesi Tıp Fakültesi İbn-i Sina Hastanesine sevk edildiği, aniden bilinç bulanıklığı gelişen davacılar yakınının aynı gün vefat
 ettiği, davacılar tarafından yakınlarının ölümünde davalı idarenin hizmet kusurunun bulunduğu ileri sürülerek davalı idareye tazminat ödenmesi istemiyle yapılan başvurunun zımnen reddi üzerine bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -130,6 +148,8 @@ ettiği, davacılar tarafından yakınlarının ölümünde davalı idarenin hiz
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata yönelik kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2021/6209 E., 2025/1633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169745000)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -144,6 +164,8 @@ Dosyadaki bilgi ve belgelerin incelenmesinden; davacının Hitit Üniversitesi E
 
 ## Danıştay 10. D. 2021/5322 E., 2025/1517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169934000)
+
 Uyuşmazlık konusu olayda, müteveffaya uygulanan tedavi sürecinin tıbbi kurallara uygun olup olmadığı, ölüm olayında doktor ve diğer tıbbi personel hatasının olup olmadığı hususlarının tespit edilerek, eğer varsa kusur oranının belirlenip düzenlenecek raporun gönderilmesinin istenilmesine karar verilmesi üzerine Hacettepe Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen ... tarih ve ... sayılı raporda özetle, "19/01/2016 tarihinde Ankara Gölbaşı Hasvak Devlet Hastanesi Acil Servisine iştahsızlık, halsizlik, ağızdan beslenememe ve ağızda yara şikayetleri ile gelen ve daha sonra 31/01/2016 tarihinde Ankara Üniversitesi Tıp Fakültesi Acil Tıp Anabilim Dalına başvuran hastanın gerektiği gibi muayene edildiği ve kayıtlarının düzgün tutulduğu, hastanın ilk başvurduğu tarihte menenjiti düşündürecek bir bulgunun olmadığı, hastaya yapılan uygulamaların tıbbi kurallara uygun olduğu, hastanın yaşı ve klinik semptomları dikkate alınarak söz konusu şikayetlerinden dolayı ileri tetkiklerinin yapıldığı, müteveffa ...'ın gerek yaşı, gerek öz geçmişinde ek kronik sistemik tıbbi hastalıklarından dolayı klinik durumu ve ek hastalıklarının tanı koymayı güçleştirdiği, tıbbi durumu
 riskli olması nedeniyle gerekli önlemlerin alındığı ve ilgili birimlerle sürekli konsülte edildiği, müteveffa ...'ın takibinde gereken özen, bilgi ve beceri gösterildiği, hastanın tanı ve tedavisinde herhangi bir ihmal ve kusur işlenmediği, hastanın yatışından itibaren yakın takip edilerek modern tıp uygulamalarına uygun bir şekilde tedavi edildiği, Ankara Gölbaşı Hasvak Devlet Hastanesi ve Ankara Üniversitesi Tıp Fakültesi'ne başvuran ...'ın tedavi süresince takibinde gereken özen, bilgi ve beceri gösterildiği, bu süreçte ihmali davranışta bulunulmadığı, tıbbi kötü uygulama hatasına yönelik ve diğer personelin kişinin ölümünde kusurunun olmadığı" şeklinde görüş ve kanaate yer verildiği görülmektedir.
 
@@ -152,6 +174,8 @@ riskli olması nedeniyle gerekli önlemlerin alındığı ve ilgili birimlerle s
 Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/7394 E., 2025/1516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169025800)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesinin ... tarih ve E:...
 
@@ -166,6 +190,8 @@ Temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih v
 
 ## Danıştay 10. D. 2021/6001 E., 2025/1392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1223194900)
+
 DAVANIN KONUSU : Davacılar tarafından, yakınları ...'ın Dokuz Eylül Üniversitesi Hastanesinde, dizaltı ve dizüstü amputasyon işlemlerinin uygulanması aşamalarında, gereken dikkat ve özeninin gösterilmemesi nedeniyle enfeksiyon kaptığı, yapılan son ameliyattan iki gün sonra vefat ettiği, olayda davalı idarenin hizmet kusurunun bulunduğu iddiasıyla eşi ... için 5.000,00 TL maddi, 100.000,00 TL manevi, çocukları olan diğer davacıların her biri için ayrı ayrı 50.000,00 TL manevi tazminatın temerrüt tarihinden itibaren avans faiziyle birlikte ödenmesine karar verilmesi istenilmektedir.
 
 …
@@ -176,6 +202,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2021/3966 E., 2025/1331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166607100)
+
 İdare Mahkemesince olayda hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 2. İhtisas Kurulu'nun ... tarih ve ... sayılı raporunda; "23/09/2011 tarihinde Kızıltepe Devlet Hastanesine kusma şikayetiyle yatırılan, 25/09/2011 tarihinde solda inguinal bölgeye kadar uzanan sert kitlesel şişlik izlenmesi üzerine çekilen ADBG'de mide hizasında büyük hava sıvı seviyesi izlenen, ailesinin kendi isteğiyle Mardin Medical Park Hastanesi'ne başvuran, aynı gün 25/09/2011 tarihinde Mardin Kadın Doğum ve Çocuk Hastalıkları Hastanesi'nde mide volvulusu ön tanısıyla yatırılan, metabolik asidoz olduğu, kan gazı düzeldikten sonra operasyon planlanan, ancak yoğun bakım gerekeceği ifade edilip mide volvulus+mide perforasyonu tanılarıyla Dicle Üniversitesi Tıp Fakültesi Çocuk Cerrahi Bölümü'ne acil sevk edilen, mide perforasyonu ve diafragma evantrasyonu tanısıyla preop arrest geçiren, ameliyat notunda midede büyük kurvator 3 cmlik perforasyon, protorax olduğu anlaşıldığı, diafram açıldığı spontan solunum alan hasta postop 3.
 Gün extübe edildiği belirtilen, konvülziyonlar tespit edilmesi üzerine epanitün başlanan, 05/11/2011 tarihli EEG sinde; sol temporalde daha belirgin, her iki temporal de intermitant yavaş dalga aktivitesi izlendiği belirtilen, 02/12/2013 tarihinde hipoksik iskemik ensefalopati sekeli, serebral palsi, epilepsi tanısıyla nöroloji bölümünde değerlendirilen ... hakkında düzenlenen tıbbi evrakların incelenmesi sonucunda; hastada mide volvulusu gelişmiş olduğu, bu nedenle başvurduğu Kızıltepe Devlet Hastanesi Acil Servisi'nde gerekli muayene ve tetkikleri yapılarak, Çocuk Hastalıkları Servisi'ne Uz. Dr. ... tarafından yatırılıp 2 gün izlendiği, ancak akut batın tablosunun fark edilemediği, bu nedenle tanının gecikmiş olarak konulduğu, bu aşamadan sonra yapılacak USG tetkik ve bilahare ameliyatı için Mardin Kadın Doğum ve Çocuk Hastalıkları Hastanesi ve Dicle Üniversitesi Tıp Fakültesi Çocuk Cerrahi Bölümüne yönlendirilmesi ve bu iki hastanede yapılan tetkik, tedavi ve ameliyatın tıp kurallarına uygun olduğu, Kızıltepe Devlet Hastanesi'nde yatırıldığı dönemde Uz.
 Dr. ... tarafından tanının zamanında konulamamasının özen eksikliği olduğu, ancak hastanın yaşı itibariyle (4 aylık) teşhis konulmasının bazı vakalarda güçlük arz ettiğinin de bilinmesi gerektiğinin" belirtildiği, Adli Tıp Kurumu 3. İhtisas Kurulu'nun ... tarih ve ... sayılı raporunda ise özetle; "...'ın mevcut nörolojik tablosu nedeniyle Grup 1 olarak kabul olunduğu ve halihazırda A ve E cetveline göre %100 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, kişinin %100 oranında malul sayılmasını gerektiren nörolojik tablo ile 2. Adli Tıp İhtisas Kurulunca özen eksikliği izafe edilmiş olan Dr. ...'nün eylemi arasında doğrudan ilişki kurulamayacağı" yönünde görüş bildirilmiştir.
@@ -185,6 +213,8 @@ Dr. ... tarafından tanının zamanında konulamamasının özen eksikliği oldu
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/3627 E., 2025/1320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166604100)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyada var olan bilgi ve belgeler ile Adli Tıp Kurumu Üçüncü Üst Kurulunun ... tarih ve ... sayılı raporunun birlikte değerlendirilmesinden, davacıların müşterek çocuğu ...'e Osmaniye Devlet Hastanesinde konulan teşhis ve tedavinin tıp kurallarına uygun olduğu, acil serviste tedaviyi uygulayan Dr....'a ve dolayısıyla davalı idareye atfedilebilecek bir hizmet kusuru mevcut olmadığı bu haliyle idareyi maddi ve manevi tazminat ödemekle sorumlu tutma olanağı bulunmadığı sonucuna varıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -199,6 +229,8 @@ Dr. ... tarafından değerlendirilerek aileye sabah reçete edilen ilaçların k
 
 ## Danıştay 10. D. 2021/2612 E., 2025/1268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212926600)
+
 İSTEMLERİN_KONUSU : Davacılar tarafından, müşterek çocukları 'in doğuştan kalça çıkıklığı tanısı nedeniyle 27/06/1997 tarihinde Dicle Üniversitesi Tıp Fakültesi Hastanesinde geçirdiği ameliyat esnasında yanlış anestezi uygulanması, tıp kurallarına uygun tetkik ve tedavisinin yapılmaması sonucu çocuklarında beyin hasarı oluşmasına sebebiyet verildiği ve çocuklarının yatağa bağımlı hale geldiği olayda davalı idarenin hizmet kusurunun bulunduğu iddiasıyla için 100.000,00 TL (miktar artırım dilekçesi ile artırılarak 1.151.396,652 TL) maddi, 100.000,00 TL manevi, anne... ve baba ... için 2.159.697,605 TL maddi (bakıcı gideri) tazminat ve anne... ve baba ... için ayrı ayrı 50.000,00 TL manevi tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda; Avrupa İnsan Hakları Mahkemesi kararı gereği yeniden yapılan yargılama sonucunda davanın reddi yolunda verilen kararın Danıştay (Kapatılan) Onbeşinci Dairesinin 26/12/2018 tarih ve E:2014/6640, K:2018/8514 sayılı kararı ile bozulması üzerine .... İdare Mahkemesince bozmaya uyularak davanın kısmen kabulü ile kısmen karar verilmesine yer olmadığı yolunda verilen ... tarih ve E:...
 K:.. sayılı kararın taraflarca aleyhlerine olan kısımlarının temyizen incelenerek bozulması istenilmektedir.
 
@@ -209,6 +241,8 @@ K:.. sayılı kararın taraflarca aleyhlerine olan kısımlarının temyizen inc
 …
 
 ## Danıştay 10. D. 2021/3438 E., 2025/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169087300)
 
 İlk Derece Mahkemesi kararının özeti:...
 
@@ -227,6 +261,8 @@ nolu idrar kültürü sonucunda Klebsiella bakterisinin ürediğinin rapor edild
 
 ## Danıştay 10. D. 2021/3596 E., 2025/1132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169089500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -238,6 +274,8 @@ Olayda, davalı idarenin hizmet kusuru bulunup bulunmadığının tespiti amacı
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/670 E., 2025/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226675100)
 
 Dava konusu istem: Davacılar tarafından, müşterek çocukları olan...'in, ateş ve idrarından kan gelmesi şikayetleriyle götürüldüğü Celal Bayar Üniversitesi Hastanesinde gözetim altında tutulup gereken tetkik ve tedaviler yapılmadan taburcu edildikten bir gün sonra hayatını kaybetmesinde davalı idarenin ağır hizmet kusuru bulunduğu ileri sürülerek davacıların her biri için 150.000,00 TL olmak üzere toplam 300.000,00 TL manevi tazminatın küçüğün ölüm tarihi olan 23/08/2009 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istenilmiştir.
 

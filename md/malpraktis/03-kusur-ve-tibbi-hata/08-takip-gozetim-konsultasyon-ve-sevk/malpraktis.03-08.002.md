@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/3411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226017800)
+
 Davacı vekili; müvekkili ...in ikiz gebelik sonucu sezaryen ile kendisini takip eden doktorun şehir dışında bulunması nedeniyle başka bir doktor tarafından doğumunun yaptırıldığını, çocuklarının sağlıkla dünyaya geldiğini, ancak rahimdeki kanamanın durdurulamadığını, bu nedenle başka hastaneye sevkedildiğini, tüm müdahalelere rağmen kanamanın durdurulamayıp rahminin alındığını, organ kaybı nedeniyle doktorun ve hastane yönetiminin sorumluluğu bulunduğunu ileri sürerek şimdilik Muazzez için 10.000.00 TL maddi, 650.000.00 TL manevi tazminatın, eşi müvekkil Özcan için 100.000.00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219008400)
+
 Davacılar vekili; müvekkillerinden ...'ın hamileliği sırasında kontrollerinin davalı kadın doğum uzmanı ... tarafından yapıldığını, 08.03.2009 tarihinde davalı ... Ltd.
 
 …
@@ -55,6 +59,8 @@ Dosyanın incelenmesinde, yargılama sırasında alınan bilirkişi raporlarınd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216729600)
 
 Davacı vekili; müvekkiline 23.08.2017 tarihinde davalı hastanede davalı doktor ... tarafından laparoskopik nefrektomi ameliyatı yapıldığını, ameliyatında davalı ...’in yeterli özeni göstermediğini, ameliyat sırasında bağırsağının delindiğini, 7 gün hastanede kaldığını, ağrılarının geçmediğini, hastaneden çıktıktan sonra tekrar ağrıları nedeniyle ...
 
@@ -73,6 +79,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2026/2799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216313200)
+
 Davalı ... vekili; müvekkilinin tıbbi kusurunun ya da ihmalinin bulunmadığını, davacı küçüklerin muayene ve kontrollerinin zamanında yapıldığını, ROP gelişiminin başladığı noktada tedavinin yapılabilmesi için derhal sevk edildiklerini, sevk tarihinden sonra sevk edilen birimlerce gerekli müdahalenin yapılmaması halinde illiyet bağının kesilmiş olduğunu, taleplerin fahiş olduğunu savunarak; davanın reddini istemiştir.
 
 …
@@ -81,6 +89,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayılı belirtilen kararıyla; da
 alınıp asgari ücret üzerinden hesaplama yapıldığı, tazminat miktarlarının belirlenmesinden sonra asıl davada talep edilen miktarı aşan kısımlar yönünden ek dava açıldığı, bilirkişi raporunda asgari ücret miktarının esas alınmasında hata olmadığı gibi bu yöndeki raporun tebliğine rağmen süresinde davacılar tarafından rapora yapılan bir itiraz olmadığı, hüküm altına alınan manevi tazminat miktarında hukuka aykırılık bulunmadığı, davalı şirket vekili ile davalı ... vekili ek dava yönünden zamanaşımı itirazında bulunmuşlar ise de zamanaşımı süresinin zarar miktarının öğrenilmesi ile başlayacak olması, davacıların zarar miktarını 14.02.2024 tarihli bilirkişi raporu ile öğrenmeleri dikkate alındığında ek davanın süresinde açıldığı, davalıların hakkaniyet indirimi yapılmasına ilişkin istinaf sebeplerinin yerinde olmadığı gerekçesiyle; taraf vekillerinin istinaf başvurularının esastan reddine karar verilmiş; karara karşı, süresi içinde davacılar vekili, davalı ... A.Ş. vekili ile ... vekili temyiz isteminde bulunmuşlardır.
 
 ## Yargıtay 3. HD 2026/2794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218272300)
 
 Davacılar vekili; müvekkili ...'in 04.10.2015 tarihinde baş ağrısı şikayetiyle uyandığını, aniden bayıldığını, şuurunun yerinde olmadığını, yoğun kusma şikayetiyle saat 23:30 sularında davalı Hastanenin acil servisine müracaat ettiğini, teşhis için tomografi çekildiğini, intraserebral hemoraji, subaraknoid hemoraji ve anevrizma saptantığını, 05.10.2015 tarihinde saat 00:30 sularında icapçı Beyin ve Sinir Cerrahı Uz. Prof.
 
@@ -97,6 +107,8 @@ Hal böyle olunca, dosyadaki verilere göre sevkin geç yapıldığının kabul�
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212653400)
 
 Davacılar vekili; müvekkili ...'in eşi müteveffa ...'yi gebelik süresince düzenli olarak Özel ... Hastanesine kontrollere götürdüğünü, kontrollerini kadın doğum doktoru ...'nun yaptığını, hamileliğinin 7 ve 8. aylarında nefes darlığı ve göğüs ağrısı şikayetiyle karşılaştıklarında bu durumu ...'ya bildirdiklerini, doktorun çocuk büyüyor normaldir diyerek başından savdığını, doğumun normal şartlarda 20-25 mayıs tarihleri arasında olacağını, ancak 1 ay kadar önce 29 Nisan ve 30... tarihi akşamında fenalaştığını ve davalı hastanelerin acil servisine başvurduğunu, kendisine bir adet serum takılıp taburcu edildiğini, 1 Mayıs 2013 günü tekrar rahatsızlanarak ...
 
@@ -116,6 +128,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA
 
 ## Yargıtay 3. HD 2026/2723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216036400)
+
 Davacı vekili; davalıların murisi ...'in covid nedeniyle tedavi gördüğü ... Hastanesi'nden 18.02.2021 tarihinde yakınlarının talebi doğrultusunda, 112 Komuta Kontrol Merkezi olmaksızın, müvekkili şirketin ambulansı ile müvekkili şirkete ait hastaneye transfer edildiğini, müteveffanın müvekkil şirkete ait hastanede tedavi gördüğünü, tedavi sürecinde vefat ettiğini, davalıların murisinin müvekkili şirketten aldığı bu sağlık hizmetine ilişkin fatura düzenlendiğini, müteveffa ...'in mirasçılarına karşı icra takibi başlattığını, davalıların itirazı üzerine takibin durduğunu, yapılan itirazın haksız olduğunu ileri sürerek, itirazın iptaline ve icra takibinin devamına, icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -134,6 +148,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/2404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222832600)
+
 Davalı vekili; konulan teşhis ve tedavide herhangi bir kusur ve ihmal bulunmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -145,6 +161,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222816000)
 
 Davacılar vekili, müvekkillerinin küçük kızı ...'in davalıların mesleki kusurları nedeniyle vefat ettiğini, ...
 
@@ -163,6 +181,8 @@ tedavi yöntemi konusunda aydınlatma külfetinin yerine getirilip getirilmediğ
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1221332200)
 
 Davacı vekili, davalı şirketin ...
 
@@ -183,6 +203,8 @@ gerekmiştir.
 Davacı vekilinin vekalet ücretine yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının kaldırılmasına …
 
 ## Yargıtay 3. HD 2026/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218546900)
 
 Davacı vekili; müvekkilinin davalı şirketin işlettiği hastanede, diğer davalı doktor ... tarafından 10.09.2008 tarihinde bel fıtığı ameliyatı olarak 14.09.2008 tarihinde taburcu edildiğini, ameliyattan iki hafta sonra başlayan şiddetli ağrı sebebi ile davalı doktora başvurarak şiddetli ağrıları olduğunu, hareket edemediğini, yürüyemediğini, eğilip doğrulamadığını, yatakta dahi yardım olmadan sağa sola dönemediğini söylediğini, ancak yapılan tetkiklerde şikayetlerinin nedeninin bir türlü bulunamadığını ve yaklaşık 6 ay boyunca durumun böyle devam ettiğini, bu sırada davalı şirket hastanesinde görevli dava dışı ortopedi doktoru tarafından rahatsızlıklarından dolayı kalça eklemlerinde kireçlenme olabileceği düşüncesi ile her iki kalçasından iğneler yapıldığını, bu süreçten sonra ağrıların nedeni olarak enfeksiyon teşhisi konularak tedavisine başlandığını, uzun süren ilaç tedavisinden sonuç alınamayınca davalı doktor tarafından 2010 Nisan ayında dava dışı ...
 

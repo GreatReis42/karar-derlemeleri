@@ -91,7 +91,7 @@ Dosya içerisindeki bilgi ve belgelerin incelenmesinden, mahkemece yeterli araş
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492567000)
 
-Davada kat malikleri kurulu kararının iptali istenildiğine göre böyle bir dava sözü edilen karara olumlu oylarıyla katılan kat maliklerine ya da yönetime karşı açılmalıdır. Davalı ...'ün yöneticilik görevi yargılama esnasında bittiği ve yeni yönetici davacı ... olduğu her ne kadar davada yönetici yardımcısı Burak Birol'un apartmanı temsil edeceği davacı tarafça
+Davada kat malikleri kurulu kararının iptali istenildiğine göre böyle bir dava sözü edilen karara olumlu oylarıyla katılan kat maliklerine ya da yönetime karşı açılmalıdır. Davalı ...'ün yöneticilik görevi yargılama esnasında bittiği ve yeni yönetici davacı ... olduğu her ne kadar davada yönetici yardımcısı ...'un apartmanı temsil edeceği davacı tarafça
 
 bildirilmiş ise de buna ilişkin kararın yönetim kurulu kararı olup kat malikleri kurulu kararı olmadığından bu aşamada karara olumlu oy veren kat maliklerinin haklarının ihlal edilmemesi için malik sıfatıyla diğer olumlu oy veren kat maliklerinin davaya dahil edilip, taraf teşkili sağlanarak oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve araştırma neticesinde davanın kabulüne karar verilmesi doğru görülmemiştir.
 

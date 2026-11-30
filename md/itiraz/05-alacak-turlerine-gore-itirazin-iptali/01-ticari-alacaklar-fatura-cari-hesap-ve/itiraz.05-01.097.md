@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2021/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660742700)
+
 İcra Müd. ... e sayılı dosyası takip talebi incelenirse ... no ‘lu hattın icra takibine konu edilen hatlar arasında olmadığı, bilirkişinin yaptığı hesaba kaltılmaması gerekeceği , raporun hükme esas alınmasının hatalı olduğu, gerekçeli karardaki sabit ücret değerlendirmesinin somut durumla bağdaşmadığı, müvekkili şirket tarafından tarife ve paket ücretleri üzerinden yapılan indirimler neticesinde taahhüt edilen fatura tutarının davalıya fatura edilldiği, ek paket, paket aşım ücretleri ve yurtdışı kullanımlarının davalının mesuliyetinde olan ücretlendirmeler olduğu , çıkan erken iptal bedellerinde de hata bulunmamadığı ,ayrıca davalının hatlarını ...’ya taşıyarak mevcut sözleşmenin iptalini sağladığı Müşteri Temsilcisinin teklifte ilettiği rakamın indirimler sonrası paket ücretler toplamı olduğu, Katma Değerli Servis kullanımları, Ekip Mobil Hizmeti, ek kullanımlar, paket aşımları ve cihaz taksitlerinin dahil olmadığı, bu bilgi davalıyla paylaşılmış olmasına rağmen rakip operatör tarafından ihtarname göndermesi durumunda cayma bedeli yansıtılamayacağı bilgisi verildiği için ihtarname gönderdiğini ,bu hususun değerlendirme dışı bırakıldığı ,eksik inceleme ve hatalı bilirkişi raporuna
 dayalı olarak verilen kararın usul ve hukuka aykırı olduğu ileri sürülmüştür. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava, telefon borcu sebebiyle yapılan takipte ,borca itirazın iptali talebine ilişkindir. Davanın dayanağı olan, Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında , davacı alacaklı tarafından davalı borçlu aleyhine 7.200,35 TL asıl alacak, 1,20 TL faizsiz istenen asıl alacak, 891,10 TL işlemiş yıllık faiz (%48 oranından hesaplanmış) 160,40 TL işlemiş faizin KDV'si, 222,78 TL işlemiş faizin ÖİV'si olmak üzere toplam 8.475,83 TL üzerinden ilamsız icra takibi başlatıldığı ve davalı borçlu tarafından süresi içerisinde takibe itiraz edilerek takibin durduğu anlaşılmıştır.
 
 ## İstanbul BAM 12. HD 2021/1405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685040600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; taraflar arasında ticari alacak ve sözleşmenin mevcut olmadığı, davalının nakliye şoförü olup tacir olmadığı, davacının, davalıdan sahte navlun iddiası ile zarardan sorumluluk ilkesi doğrultusunda haksız fiil açık hesap alacağı talep etmişse de; sözleşmenin tarafları davacı ile dava dışı ... olup, davalının sözleşme dışı olduğu sahte navlun nedeniyle haksız fiilden/sebepsiz zenginleşmeden sorumlu tutulduğu,davalının tacir sıfatını haiz olmadığı, aralarındaki ilişkinin genel hükümlere tabi adi alacağa dayandığı, davanın ticari dava olmadığı, uyuşmazlığın genel hükümler çerçevesinde asliye hukuk mahkemesi'nde görülüp sonuçlandırılması gerektiğinden davanın göreve ilişkin dava şartı noksanlığı nedeniyle usulden reddine karar verilmiştir.
 
@@ -40,6 +44,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 45. HD 2021/1389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717103800)
+
 Nitekim husumet ehliyetiyle ilgili itiraz zamanı yasa ile tayin ve takdit edilmiş bir ilk itiraz veya mahkemece nazara alınması davalı tarafından ileri sürülmesi bağlı bir defi mahiyetinde olmayıp davanın her safhasında taraflarca dermeyanı mümkün ve mahkemece re'sen nazara alınması zorunludur. Sıfat, dava konusu subjektif hak ile taraflar arasındaki ilişkidir. Taraf ehliyeti, dava ehliyeti ve davayı takip yetkisi, davanın tarafların kişilikleriyle ilgili olduğu halde, taraf sıfatı dava konusu subjektif hakka ilişkindir. Bir subjektif hak dava etme yetkisi kural olarak o hakkın sahibine aittir. Bu nedenle o hakka ilişkin bir davada davacı olma sıfatı da o hakkın sahibine aittir. (aktif husumet) Bir subjektif hak kendisinden davalı istenebilecek olan kişi o hakkı uymakla yükümlü olan kişidir (Davalı sıfatı, pasif husumet) Alacak davası, o alacağın borçlusundan başka üçüncü kişiye karşı açılırsa, dava konusu alacağın mevcut olmadığından dolayı değil davalının davalı sıfatına sahip olmadığından ( sıfat yokluğundan, husumetten) dolayı reddedilir .(Prof. Dr. Baki Kuru, Medeni Usul Hukuku El Kitabı, Yetkin Yayınları, cilt I , Mart-2020, s 105) ''...
 Davacı alacaklılar tarafından davalı borçlu aleyhine başlatılan takip 2 adet faturaya dayalı ilamsız takiptir. Takip dayanağı faturaların incelenmesinden bu faturaların ... adlı işletmeye sahip ... ve ortakları Adi Ortaklığı tarafından davalıya keşide edildiği anlaşılmaktadır. Faturadaki ... işletme adı olup, takip alacaklısı ... Ltd.Şt’nin bu faturada herhangi bir sıfatı olmadığından takipte alacaklı taraf ehliyeti olmadığından açılan itirazın iptali davasında da aktif dava ehliyeti bulunmamaktadır. Bu husus mahkemece resen dikkate alınması gereken dava şartıdır..'' (Yargıtay 19 H.D. 2017/5168 k 2018/6211 K ) Hukuk Muhakemeleri Kanununun 124. maddesinde bir davada taraf değişikliğinin ancak karşı tarafın açık rızası ile mümkün olacağı, ancak maddi bir hatadan kaynaklanan veya dürüstlük kurallarına aykırı olmayan taraf değişikliği talebinin karşı tarafın rızası aranmaksızın hakim tarafından kabul edileceği kanunun amir hükmünden anlaşılmaktadır.
 
@@ -51,6 +57,8 @@ Yargıtay HGK 14.12.2011 tarih, 2011/19-617 Esas, 2011/749 Karar, 03.05.2006 tar
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2021/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681842800)
 
 Mahkemece, davalı vekili tarafından aşamalarda eldeki davaya konu alacak kalemleri ile Gaziantep 1. Asliye Ticaret Mahkemesine ait 2016/779 esas sayılı dava dosyasındaki alacak kalemlerinin aynı olduğu yönünde beyanda bulunulduğu, Gaziantep 1.
 
@@ -68,6 +76,8 @@ A.Ş., ...., ..., ... ve ... olduğu, toplam asıl alacak miktarının .... TL o
 
 ## İstanbul BAM 14. HD 2021/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696876900)
+
 Asıl ve birleşen davalar, taraflar arasında bayilik sözleşmesi ilişkisi kapsamında davacı bayi tarafından verildiği ileri sürülen avans çekleri ile ödemelerin istirdadı amacıyla başlatılan takibe yönelik itirazın İİK'nın 67. maddesi uyarınca iptali istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda yazılı gerekçeyle asıl davanın kısmen kabulüne, birleşen davanın reddine karar verilmiş; bu karara karşı, her iki taraf vekillerince, ayrı ayrı ve yasal süreleri içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Davacı ile ... A.Ş. Arasında düzenlenen 28.03.2005 tarihli bayilik sözleşmesinin incelenmesinde; sözleşme ile davacı bayinin şirkete ait ... marka ürünleri İstanbul Avrupa yakasında satışının üstlenildiği, bu ürünlerin bayi tarafından satın alınarak market, restoran vb. satış noktalarında veya alt bayilere satışına ilişkin esasların düzenlendiği anlaşılmıştır. Davalı ... A.Ş. tarafından 10.11.2010 tarihinde İstanbul Anadolu 5.
 Asliye Ticaret Mahkemesinin 2014/530 Esas sayılı dosyasında bayilik sözleşmesinden kaynaklanan cari hesap alacağının tahsili amacıyla başlatılan takibe yönelik itirazın iptali davası açılmıştır. Anılan davada Kadıköy ... İcra Müdürlüğünün ... Esas sayılı dosyasında talep edilen 702.964,49 TL alacağın tahsiline yönelik itirazın iptali talep edilmiş, mahkemece alınan bilirkişi raporlarına göre davacının alacağının bulunmadığı, davalının 525.631,37 TL alacağının bulunduğu belirlenmiştir. Mahkemece alınan ikinci bilirkişi ek raporunda da davacının 767.693,10 TL alacağı bulunduğu belirlenmesi üzerine ilk derece mahkemesince davanın reddine karar verilmiştir. Dava dilekçesine ekli, ödendi belgesi ve ibranamenin incelenmesinde; davacı şirket tarafından iki adet taşınmazın 16.01.2009 tarihinde ... A.Ş.'ye 400.000 TL'lik borca mahsuben devir edildiği, tapu devrinin gerçekleştirildiği, bu nedenle taşınmazın protokolde belirtildiği şekliyle 400.000 TL bedelli borca mahsuben devir edildiğinin kabul edilmesi gerektiği anlaşılmıştır.
 
@@ -76,6 +86,8 @@ Asliye Ticaret Mahkemesinin 2014/530 Esas sayılı dosyasında bayilik sözleşm
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1.maddesi uyarınca, her iki taraf vekillerinin asıl ve birleşen davalara yönelik istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 43. HD 2021/1312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706576600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "taraflar arasındaki uyuşmazlık banka ödeme dekontu ile başlatılan icra takibine itiraza ilişkin itirazın iptali olup, TTK'nun 4.maddesinde sayılan diğer anlatımla bu maddede 6098 sayılı TBK'na atıf yapan sözleşmelere ilişkin olmadığından mutlak ticari davalardan olmadığı, her ne kadar davacı taraf tacir ise de davalı gerçek kişi olması nedeni ile hakkında tacir araştırması yapılmış, davalının Ticaret Sicil Müdürlüğünde tacir kaydının bulunmadığı, Vergi Dairesi yazı cevabında da işletme ve bilanço hesabına göre defter tuttmadığının belirtildiği, 1.
 
@@ -90,6 +102,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı ve davalı v
 
 ## İstanbul BAM 44. HD 2021/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695743200)
+
 Re’sen tanzim edilen ve yazılı bir sözleşmeye dayanmayan faturaların karşı tarafa gönderilmesi ve hatta muhatap kayıtlarında yer almasının dahi fatura konusu malın teslim edildiği yahut hizmetin yerine getirildiği şeklinde yorumlanamayacağını, karşılıklı cari hesap ilişkisi içerisinde çok sayıda fatura, teslimat ve ödemeye dayalı olarak çalışmakta bulunan tacirler arasında gönderilen faturaların dönemsel olarak mutabakat sağlanmak üzere kayda alınması ve bu ilişki içerisinde eksik teslimat, mal iadeleri vesair sebeplerle her bir fatura konusu malın teslim edildiğinin anında kontrol edilebilmesi mümkün bulunmadığından, faturaların kayda alınmalarının fatura konusu malların teslim edildiği anlamına gelmeyeceğini,Bu sebeple çok sayıda fatura teatisine dayalı cari hesap ilişkilerinde, bir ya da birden fazla faturanın ticari kayıtlarında yer almasının, fatura konusu malların teslim edildiği veya hizmetin yerine getirildiği şeklinde değerlendirilmemesi gerektiğini, Mal tesliminin davacı tarafça ispat edilmesi gerektiğini, davacının mal teslimi yönünden imzalı sevk irsaliyesi sunmadığını, mal tesliminin ...Kargo ile yapıldığını ileri sürdüğünü, bu doğrultuda ...
 Kargo' ya müzekkere yazılıp, teslim belgeleri celp edildiğini, ...
 
@@ -101,6 +115,8 @@ Kargo’dan gelen belgeler tetkik edildiğinde, davacı tarafça Ereğli Şubesi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 05/12/2017 tarih ve 2014/1037 E.- 2017/963 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688102900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/03/2019 tarih 2016/332 Esas - 2019/643 Karar sayılı kararında; " Taraflar arasında bir süre devam eden ve çok yönlü olan akdi ilişki ihtilafsız olup; taraflar arasındaki ihtilafın, takip tarihi itibariyle davacı şirketin davalı şirketten alacaklı olup olmadığı, alacaklı ise, bunun miktarının ne olduğu hususunda toplandığı belirlenmiştir.
 
@@ -128,6 +144,8 @@ Dava, ticari satım sözleşmesinden kaynaklanan alacağın tahsili için giriş
 
 ## İstanbul BAM 13. HD 2021/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682772200)
+
 Asliye Ticaret Mahkemesinde yapılan yargılama ve akabinde verilen onama kararı ve icra dosyası incelendiğinde davalının itirazının haksız ve kötü niyetli olduğunun anlaşılacağını beyan ederek icra dosyasına yapılan itirazın iptali ile takibin devamına, davalının %20 den az olmamak kaydıyla icra inkar tazminatına mahkum edilmesine karar verilerek yargılama gideri ve vekalet ücretinin davalı üzerine bırakılmasını talep ve dava etmiştir.Davalı vekili cevap dilekçesi ile, davacının talebinin dayanağının İstanbul 21.ATM nin 2011/138 esas sayılı dosyası ile açılan kısmi dava sonucu 16.800.000.USD. cezai şart tespit edildiği iddiasına dayandığını, ancak talep edilen cezai şartın koşullarının aslen gerçekleşmediğini, ayrıca söz konusu mahkeme kararının henüz kesinleşmediğini, bu nedenle mahkeme kararını dayanak göstererek fazladan 16.790.000.USD talep edilmesinin usulen mümkün olmadığını, davacının cezai şart talep haklarının var olup olmadığı kesin olarak belirlenmediğinden ikinci kez cezai şart talepli olarak ilamsız takip başlatmasının ve bu takibe de henüz sonucu belli olmayan mahkeme kararını dayanak göstermesinin hukuk düzenine aykırı olduğunu, esasa ilişkin beyanlarında ise
 müvekkilinin sözleşmeye uygun olarak ve süresinde ifa ettiğinden davacının cezai şart talep hakkının doğmadığını, söz konusu taahhütnamede sözleşme ve sözleşme dışı tüm siparişlerin bir sipariş mektubu ile gönderilmesi ile kesin siparişe dönüştüğünü, müvekkiline tüm sipariş mektubu ulaştığı andan itibaren süresi içinde davacıya tesliminin gerçekleştiğini, biran için ifada gecikmeye düşüldüğü düşünülecek olsa dahi ifa sırasında itirazi kayıt ileri sürmeyen davacının cezai şart talep hakkının düştüğünü, ayrıca dayanak olarak gösterilen kısmi davada inceleme konusu yapılmamış hususların davayı etkileyemeyeceğini, mahkemenin değerlendirmesini 10.000.USD'lik miktar göz önünde bulundurarak yaptığını, bu nedenle huzurdaki davada hakimin kısmi davadaki değerlendirmeden bağımsız olarak talebi başka açılardan da değerlendirmesi gerektiğini, davacı tarafından talep edilen miktarın müvekkilinin mahvına yol açacak nitelikte olup olmadığının değerlendirilmesi gerektiğini, bir an için cezai şart talep edilebileceği düşünülecek olsa dahi icra takibi ile talep edilen cezai şart miktarının ahlaka aykırı fahiş ve hakkaniyet dışı olduğunu, sözleşmede kararlaştırılan tüm teslimatlar ile hatta sözleşme
 dışı ek teslimatların dahi süresinde ve tarafların karşılıklı iradelerine uygun olarak gerçekleştirildiğini, davacının sözleşmeden beklediği ve elde ettiği fayda cezai şart ile korunması amaçlanan menfaatler borcun ihlalinin olup olmadığı, var ise kusurun ağırlığı, müvekkilinin sözleşmeden beklediği fayda ve müvekkilin ekonomik durumu gibi koşullar göz önünde bulundurulacak olursa davacı tarafın talep ettiği cezai şart miktarının orantısız olduğunu, talep edilen cezai şartın miktarı müvekil şirketin ekonomik özgürlüğüne ağır bir şekilde kısıtlayarak hatta mahvına neden olacak derecede yüksek olduğunu beyan ederek davacı tarafından açılan davanın reddi ile icra takibinin iptaline, davacı yana %20 den aşağı olmamak kaydıyla kötü niyet tazminatı yükletilmesine karar verilerek yargılama gideri ve vekalet ücretinin davacı üzerine bırakılmasını talep etmiştir.
@@ -137,6 +155,8 @@ dışı ek teslimatların dahi süresinde ve tarafların karşılıklı iradeler
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 Sayılı HMK' nın 353/1-b1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703143800)
 
 HMK 114/1-c maddesi uyarınca mahkemenin görevli olması dava şartı olup, HMK 115/1 maddesi gereği dava şartları mahkemece davanın her aşamasında kendiliğinden araştırılması gereken kamu düzenine ilişkin hususlardandır. HMK 355/1. maddesinin 2. cümlesindeki bölge adliye mahkemesi kamu düzenine aykırılık gördüğü taktirde bunu resen gözetir hükmü uyarınca öncelikle mahkemenin görevine ilişkin dava şartı eksikliği yönünden inceleme yapılmıştır. Bir davanın ticari dava olabilmesi için, tarafların her ikisinin tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğması veya ticari nitelikte çekişmesiz yargı işi olması veyahut da açılan davanın 6102 Sayılı Türk Ticaret Kanunu'nun 4. maddesinde sayılan davalardan olması gerekir. Taraflardan biri tacir değilse veya tacir olmasına rağmen uyuşmazlığın ticari işletmeyle ilgisi yoksa ticari davanın varlığından söz edilemez. Taraflar arasındaki 10/01/2011 tarihli alacağın temliki sözleşmesinin temelindeki alacak, davacı ile dava dışı Tasfiye Halinde ... A.Ş. nezdindeki ... numaralı kâr ve zarar katılım hesabı olmakla birlikte, dava, hukuki niteliği itibari ile, davacı ile dava dışı Tasfiye Halinde ...
 A.Ş. nezdindeki ... numaralı kâr ve zarar katılım hesabı sözleşmesinden bağımsız olarak, taraflar arasında düzenlenen ve kendi başına hüküm ifade eden, 01/01/2011 tarihli alacağın temliki sözleşmesinden kaynaklanan bakiye alacağın tahsiline yönelik ilamsız icra takibine yapılan itirazın iptali davası olup, davacı tacir olmadığından, yasada belirtilen her iki tarafın tacir olması ve ticari işletmesi ile ilgili hususlardan doğmasına ilişkin koşul bulunmadığı gibi, TTK 4. maddesinde sayılan davalardan da olmadığından, davanın ticaret mahkemesinde görülmesi mümkün değildir. Taraflar arasındaki 10/01/2011 tarihli alacağın temliki sözleşmesinin temelindeki alacak, davacı ile dava dışı Tasfiye Halinde ... A.Ş. nezdindeki ... numaralı kâr ve zarar katılım hesabı olduğundan, yatırım amaçlı işlemdir. İşlemin niteliği nazara alındığında, davacının tüketici olduğu kabul edilemez.
@@ -148,9 +168,13 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 4. HD 2021/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660802100)
+
 GEREĞİ DÜŞÜNÜLDÜ: İş bölümü sorunu, öncelikle irdelenmelidir. (HMK m.352). Dava konusu uyuşmazlık ve istinaf istemi; İİK 67.maddeye göre açılan ticari dava niteliğindeki itirazın iptali isteminden kaynaklanmaktadır. Dava, tacirler arası borçlu olmamasına rağmen hakkında icra takibi yapılması nedeniyle ödemek zorunda kaldığı bedelin iadesine ilişkin itirazın iptali talebine yöneliktir. Bu durumda istinaf isteğini inceleme görevi; Hâkimler ve Savcılar Kurulu Birinci Dairesinin 25/06/2020 tarihli ve 564 sayılı kararı ile İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri ve Ceza Daireleri arasında 01/09/2020 tarihinden itibaren geçerli olan İş Bölümü uyarınca, İstanbul Bölge Adliye Mahkemesi 16.ve 44. Hukuk Dairesi/ Hukuk Daireleri görevli bulunmaktadır. Ne var ki; İstanbul BAM 44. Hukuk Dairesince de Dairelerinin görevsiz olduğu gerekçesiyle aidiyet kararı verildiğinden görevli dairenin belirlenmesi için dosyanın İstanbul Bölge Adliye Mahkemesi Başkanlar Kuruluna gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2021/1225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702465800)
 
 Dava, cari hesap alacağının tahsili amacı ile başlatılan icra takibine karşı itirazın iptali davasıdır.
 

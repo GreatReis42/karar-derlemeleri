@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897393700)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava menfi tespit istemine dayanmakta olup dava kısmi dava olarak açılmış, İlk Derece Mahkemesince davacı tarafından dava değeri gösterilerek bakiye peşin harç yatırılmadığından davanın açılmamış sayılmasına karar verilmiştir.İhtilaf davanın davanın kısmi dava olarak açılıp açılamayacağı noktasındadır. Yargıtay HGK’nın 16.05.2019 tarih ve 2016/22-1166 Esas, 2019/576 Karar sayılı ilamında da belirtildiği üzere koşulları oluşmadığı halde belirsiz alacak davası olarak açılan bir dava, usul ekonomisi ilkesi gözetilerek hukuki yarar, yani dava şartı yokluğu nedeni ile hemen usulden reddedilmemelidir.
 HGK’nın anılan kararında, bu halde çeşitli ihtimallere göre nasıl işlem tesis edilmesi gerektiği açıklanmış olup, davacının davasını belirsiz alacak davası olarak nitelendirdiği ancak belirsiz alacak davası koşullarının bulunmadığı ihtimalde kısmi dava koşulları bulunuyorsa, başka bir deyişle davanın kısmi dava olarak açılabilmesi mümkün ise mahkemenin açılmış olan davayı doğrudan bir ara kararıyla kısmi dava olarak görüp karara bağlaması gerektiği belirtilmiştir (Aynı yönde Yargıtay 11. Hukuk Dairesinin 2021/4318 E. - 2022/5118 K., 2020/8201 E. - 2022/3819 K. sayılı kararları). Yine Yargıtay Hukuk Genel Kurulunun 02.12.2021 tarihli ve 2017/(19)11-938 E., 2021/1565 K. Sayılı kararında ihtarname gönderilmesi üzerine açılan menfi tespit davasında "... somut olay değerlendirildiğinde; davacı taraf dava dışı ... Çelik Tic. Ltd. Şti. ile ... arasında imzalanan 2005 tarihli genel kredi sözleşmesinde 150.000TL limitle kefil olduğundan bahisle davalının kendisine gönderdiği 06.01.2009 tarihli ihtarname nedeniyle eldeki davayı 07.01.2009 tarihinde açmıştır.
 İhtarnamede davacının dahil olduğu asıl borçlu ve kefillerden toplam 585.334,48TL alacak talebinde bulunulmuş, davacı “şimdilik” kaydıyla fazlaya ilişkin hakları saklı tutarak ihtarnamede gösterilen bedelin 150.000TL’sinden borçlu olmadığının tespitine ve dava dilekçesinin sonuç kısmında da 150.000TL’den borçlu olmadığının tespitine karar verilmesini talep etmiştir.
@@ -35,6 +37,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 44. HD 2023/787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916300000)
+
 Sayılı dosyasının davacı şirket yönünden iptaline karar verilmiş olmasının ve hali hazırda davacı yönünden derdest bir icra takibi bulunmamasının işbu davanın icra takibinden önce açılan menfi tespit davası olarak kabul edilmesinin hukuken mümkün olmadığını davacının istinaf taleplerinin reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İİK'nın 72. maddesinden kaynaklanan, takibe konu senedin sahteliği ve borç bulunmadığı iddiasına dayanan menfi tespit istemine ilişkindir. Uyuşmazlığa konu talep; davacının ihtiyati tedbir yolu ile takibin durdurulması talebinin reddine dair verilen ilk derece mahkemesinin kararının yerinde olup olmadığına ve davanın icra takibinden önce mi icra takibinden sonra mı açıldığına ilişkindir. İhtiyati tedbirin şartları 6100 Sayılı HMK'nın 389. ve devamı maddelerinde belirtilmiştir. Menfi tespit davasının icra takibine etkisi ise 2004 Sayılı İİK'nın 72. maddesinde özel olarak düzenlenmiştir.
 İİK'nın 72/3. uyarınca, icra takibinden sonra açılan menfi tespit davasında özel düzenleme gereğince, ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez ancak borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde on beşinden aşağı olmamak üzere göstereceği teminat karşılığında, Mahkemeden ihtiyati tedbir yolu ile icra veznesindeki paranın alacaklıya verilmemesini isteyebilir, ihtiyati tedbirin şartlarının oluşup oluşmadığı noktasında talebin kabulüne veya reddine karar vermede taktir hakimindir. İİK m.
 
@@ -47,6 +51,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin ist
 
 ## İstanbul BAM 4. HD 2023/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871257200)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İİK 72. maddesi kapsamında açılan menfi tespit davasıdır. Yapılan yargılama sonunda davanın konusuz kalması sebebiyle karar verilmesine yer olmadığına karar verilmiştir. Karar; İcra takibindeki icra emrinin İcra Mahkemesince iptal edilmiş olmasına dayandırılmıştır. İcra Mahkemesinde alacağın varlığına ilişkin bir yargılama yapılmadığı gibi bu hususta bir karar da verilmemiştir. İcra mahkemesi iptal gerekçesi alacak sebebine göre ilamlı takip yapılamayacak olmasıdır. İş bu davanın konusu ise takibe konu edilen alacak sebebiyle davacının davalıya borcunun bulunup bulunmadığıdır. Son duruşmada davacı vekili, önceki beyanlarımızı tekrar ediyoruz, davamızın kabulüne karar verilsin demiş, davalı vekili; önceki beyanlarımızı tekrar ediyoruz, icra hukuku mahkemesinin kararı icra emrinin iptaline yöneliktir, dosyada alınan bilirkişi raporuna göre davacı tarafın borcunun bulunduğu sabittir, bu sebeple davanın reddine karar verilsin, demiştir.
@@ -55,6 +61,8 @@ Bu durumda taraflar arasındaki çekişme konusu devam etmekte ve icra mahkemesi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Taraf vekillerinin istinaf talebinin yukarıda açıklanan sebeplerle KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesinin 20/10/2020 tarih, 2018/103 Esas - 2020/561 karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889687400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... isimli kişi ile askeri ihalelere girebilmek için vekaletname verilmesi konusunda anlaştıklarını ve bu amaçla ...'a 10.12.2015 tarihli vekaletnameyi verdiğini, ...'ın bu vekaletname ile müvekkili adına girdiği bir askeri ihaleyi alarak güven tesis ettiğini, daha sonra Yeni Foça'da askeri malzeme satan bir arkadaşının işyerini devretmek istediğini ve çok kar edeceğini söyleyerek müvekkilini ... isimli bir kişi ile tanıştırdığını, ...'ın bu işyerini resmi olarak arkadaşı olan davalı ... adına açtığını ve devretmek istediklerini söyleyerek müvekkilini ikna ettiğini, söz konusu işyerinin 2016 Şubat, Mart ve Nisan aylarında 3 taksit halinde ödemek şartıyla toplam 25.000,00-TL karşılığında müvekkiline devri konusunda 2016 yılı Ocak ayında sözlü anlaşma yapıldığını, işyerinin resmi işleteni olan ... ile de tanışan müvekkiline davalının da işyerinin çok karlı olduğunu ancak fazla ilgilenemediğini söylediğini, işyerini teslim alacağı gün işyerinin mal sahibi olan ...'ın işyerine geldiğini ve ...'in kendisine 5.000,00-TL kira borcu olduğunu, bu borcu ödemesi şartıyla müvekkili ile kira sözleşmesi yapacağını söylediğinden 5.000,00-TL
 eski kira borcunu ...'a müvekkilinin ödemek zorunda kaldığını, işyerinin devir alınıp kira akdi yapıldıktan sonra ...'ın bu işyerini kendisinin daha iyi işleteceğini söyleyerek müvekkilinden 01/03/2016 tarihli ikinci vekaletnameyi aldığını, bu arada ...'ın müvekkilini arayarak 5.000,00-TL'ye acil ihtiyacı olduğunu, taksitleri davalı ...'a değil kendisine ödemesi gerektiğini söylemesi üzerine müvekkilinin 5.000,00-TL nakit gönderdiğini, ...'ın müvekkiline taksitler konusunda acele etmesine gerek olmadığını, arkadaşı olan ...'la müvekkili namına devir sözleşmesi yaptığını ve senet verdiğini, bu senetleri ödediğine dair yazılı belge aldığını ve senetleri de yırtarak iptal ettiğini, işyerinin mülk sahibi olan ...'a verdiği 5.000-TL için de yazılı belge aldığını, ...'a herhangi bir borcunun kalmadığını, kalan 15.000-TL'yi kendisine ödemesi gerektiğini, dükkanda para kazandıkça peyderpey ödeyebileceğini söyleyerek bir yandan müvekkilini rahatlatırken diğer yandan müvekkilini oyaladığını sonradan öğrendiğini ve verdiği vekaletnameleri daha sonra iptal ettirdiğini, müvekkilinin ... veya ... ile hiçbir yazılı sözleşme yapmadığını, senet vermediğini, işyerinin devrinden kalan 15.000-TL borcu
@@ -84,6 +92,8 @@ Davacı vekilinin istinaf itirazlarının KISMEN KABULÜ ile; Karşıyaka Asliye
 
 ## İstanbul BAM 44. HD 2023/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900968700)
+
 Borçlunun icra takibinden önce veya sonra menfi tespit davası açabilmesi için borçlu olmadığının tespitinde hukuki yararının bulunması şarttır. Buna rağmen, borçlunun, alacaklının harekete geçmesini beklemeden borçlu olmadığının tespitinde korunmaya değer bir yararı bulunabilir. Bu tür bir yararının bulunması halinde borçlu, borçlu olmadığının tespiti için dava açabilir. ... HMK'nın 389. Maddesi uyarınca, "Mevcut durumda meydana gelebilecek bir değişme sebebiyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkansız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hallerinde uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." Aynı Kanun'un 390/3 maddesinde, "Tedbir talep eden taraf, dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır" düzenlemesini içermektedir. ... Dosyada bulunan belgelerde davacı tarafça dava ve tedbir konusu senetlerin davalı tarafından davacıdan baskı ve tehdit yolu ile zorla imzalatıldığı iddia edilmiştir. ... Davalı yanca davacı hakkında Küçükçekmece ...
 İcra Müdürlüğü'nün ... Esas sayılı dosyasında, düzenleyeni ... (...), lehtarı ... olan, 22.07.2023 tanzim ve 01.01.2023 vade tarihli ve 25.000 USD bedelli senede istinaden kambiyo senetlerine mahsus takip yapıldığı; düzenleyeni ... (...), lehtarı ... olan 01.04.2023 vade tarihli ve 25.000 USD bedelli, 01.07.2023 vade tarihli ve 25.000 USD bedelli, 01.10.2023 vade tarihli ve 25.000 USD bedelli senetlerin icra takibine konu yapılmasının tedbiren talep edildiği görülmektedir. ...
 
@@ -109,6 +119,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2023/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888448600)
+
 Taraflar arasında uyuşmazlık konusu olan/ olmayan hususlarla bunlara ilişkin delillerin tartışılması, ret ve üstün tutulma sebepleri, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebep şu şekildedir: Dava ve talep; İİK m.72'den kaynaklanan; imza sahteciliği iddiasına dayanan menfi tespit istemi ile icra veznesine yatırılacak paranın davalı- alacaklıya ödenmemesi konusunda İstanbul Anadolu ... İcra Dairesi'nin ... Esas ve İstanbul Anadolu ... İcra Dairesi'nin ... Esas sayılı takip dosyalarında ihtiyati tedbir kararı verilmesi istemine ilişkindir. Uyuşmazlık; mahkemece verilen ihtiyati tedbir kararının yerine olup olmadığı ile davalı tarafın ihtiyati tedbire itirazın reddi kararının yerinde olup olmadığı noktasında toplanmaktadır. Kanun koyucu, düzenlemeler yaparken hukuk devleti ilkesinin bir gereği olan ölçülülük ilkesiyle bağlıdır. Bu ilke ise “elverişlilik”, “gereklilik” ve “orantılılık” olmak üzere üç alt ilkeden oluşmaktadır.
 “Elverişlilik”, başvurulan önlemin ulaşılmak istenen amaç için elverişli olmasını, “gereklilik” başvurulan önlemin ulaşılmak istenen amaç bakımından gerekli olmasını, “orantılılık” ise başvurulan önlem ve ulaşılmak istenen amaç arasında olması gereken ölçüyü ifade etmektedir. Bir kurala uyulmaması sebebiyle kanun koyucu tarafından öngörülen yaptırım ile ulaşılmak istenen amaç arasında da “ölçülülük ilkesi” gereğince makul bir dengenin bulunması zorunludur. İİK'nın 72/2. maddesi, borçlu icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir. İcra takibinden önce açılan menfi tesbit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir şeklinde düzenlenmiştir. İİK'nın 72/3.maddesinde ise, icra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez ancak göstereceği teminat karşılığında mahkemeden icra veznesindeki paranın alacaklıya verilmemesini isteyebilir denilmiştir.
 
@@ -120,6 +132,8 @@ Somut olayda; dosya kapsamına göre; davacının tedbir talebi yönünden taraf
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 09.03.2023 tarihli ve 2022/935 Esas sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866927200)
 
 İLK DERECE MAHKEMESİNİN KARARI: "... Davanın KABULÜNE, a-Davacı ...
 
@@ -134,6 +148,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 …
 
 ## İstanbul BAM 12. HD 2023/315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044133700)
 
 …
 

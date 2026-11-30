@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2026/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194714600)
+
 D.İş – 2025/656 K. sayılı dosyasında verilen ihtiyati tedbir kararının devamı ile ayrıca yeni ihtiyati tedbir kararı verilmesini talep ettiği, mahkemenin 08/09/2025 tarihli tensip tutanağının 16 numaralı ara kararı ile ihtiyati tedbir talebinin reddedildiği, dosya kapsamı, dava dilekçesi ve sunulan belgeler birlikte değerlendirildiğinde, davanın menfi tespit istemine ilişkin olduğu, HMK’nın 389, 390, 393 ve 397. maddeleri ile İİK’nın 72. maddesinde düzenlenen ihtiyati tedbir şartlarının somut olayda yeniden tedbir verilmesini gerektirir nitelikte bulunmadığı, İstanbul Anadolu 5. Asliye Ticaret Mahkemesince daha önce verilen ihtiyati tedbir kararının, aksi belirtilmedikçe nihai kararın kesinleşmesine kadar devam edeceği hususunun yasal düzenleme gereği olduğu, bu nedenle davacı vekilinin söz konusu tedbir kararının devamına ve her hâlükârda yeni bir ihtiyati tedbir verilmesine yönelik talebinde ayrıca ve yeniden korunmaya muhtaç güncel bir hukuki yarar bulunmadığı, İstanbul Anadolu ... İcra Dairesinin 2025/.....
 Esas sayılı dosyasına yönelik icra takibinin durdurulması ve bonolara ilişkin takip başlatılmasının ve ciro edilmesinin yasaklanması yönündeki talepler bakımından da mevcut dosya kapsamı itibarıyla yeni bir ihtiyati tedbir verilmesini gerektirir koşulların oluşmadığı anlaşıldığından, davacı vekilinin ihtiyati tedbirin devamı ve yeni ihtiyati tedbir taleplerinin reddine karar vermiştir. Mahkemenin 15.10.2025 tarihli ara kararı ile; İstanbul Anadolu 5. Asliye Ticaret Mahkemesinin 2025/....
 
@@ -31,6 +33,8 @@ herhangi bir borcunun bulunmadığının tespitine, teminat amacıyla düzenlene
 
 ## İstanbul BAM 15. HD 2026/116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193002100)
+
 Davacı ... vekili dava dilekçesi ile ; davacı ... şirketi ile arsa sahibi dava dışı ......... Koop. İle kat karşılığı inşaat sözleşmesi yapıldığını ve davaya konu ... konut projesine başlandığını, bu kapsamda davalı ... şirketi ile B/1 ve B2 Blok mekanik tesisat işlerine ilişkin 23/03/2007 tarihli sözleşme imzalandıklarını, bu sözleşmeden sonra ek protokol ile de sözleşme konusu bloklarda arsa sahiplerine ait dairelerin mekanik tesisat işlerinin de davalı ... tarafından üstlenildiğini, davalının bu sözleşme hükümleri gereği alacak iddiası ile davacı aleyhine Üsküdar ....
 
 …
@@ -39,6 +43,8 @@ E sayılı icra takibine itirazın iptali için açılan ) itirazın iptali dava
 E sayılı takip 07/07/2011 tarihinde başlatılmıştır.) başlatıldığı nazar alınarak, 6352 sayılı yasa ile değişiklik yapılmadan önceki İİK.nun 67/2 maddesi uyarınca alacağın %40 ı oranında icra inkar tazminatına hükmedildiği, gerek birleşen 2011/612 E sayılı davaya konu Üsküdar 6. İcra Müdürlüğü'nün ... E; gerekse birleşen 2011/1129 E sayılı davaya konu Üsküdar 6. İcra Müdürlüğü'nün ... E sayılı takipte asıl alacakla birlikte işlemiş faiz de talep edildiği, ancak dava açılırken davalar asıl alacak üzerinden harçlandırılmış olduğundan asıl alacak kalemleri ile ilgili hüküm kurulduğu, gerekçesi ile; Ana davada, (evveliyatı Kadıköy 5. ATM'nin 2011/293 Esas iken İstanbul Anadolu 3. ATM'nin 2014/450 Esas sırasına kaydedilen kök davada); Davacı ....Ltd. Şti'nin 06/11/2007 tarihli 260.000 TL bedelli banka teminat mektubunun iadesi, hükümsüzlüğünün tespiti taleplerinin REDDİNE, Birleşen Kadıköy 1. ATM 2011/604 Esas sayılı menfi tespit/istirdat istemli davada; Davacı ... .. A.Ş'nin açtığı davanın kısmen kabulü ile Üsküdar 6. İcra Müdürlüğü'nün ... Esas sayılı takipte, davacının 224.341,99 TL'lik tutar kadar davalı ...
 
 ## İstanbul BAM 3. HD 2026/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189428800)
 
 Davalı taraf davaya cevap vermemiştir.
 
@@ -57,6 +63,8 @@ Islah dilekçemizin incelenmesi ile de görüleceği üzere, müvekkil şirkete 
 Dolayısıyla da müvekkil şirket tarafından aynı konuya istinaden davalı şirkete iki farklı ödeme yapılmak zorunda kalınmış olup, işbu ödemelerden biri huzurdaki işbu davanın ikame edilmesinden sonra yapıldığından ve yapılan her iki ödeme de aynı ilişkin olduğundan tarafımızca talebimizin değeri arttırılarak davamız ıslah edilmiş ve talep sonucumuzun miktarı arttırılmıştır. İşbu hususta Sayın Yüksek Mahkemenin de bilgisinde olduğu üzere, HMK'nın 181. maddesindeki kısmen ıslah niteliğinde olup, bu durum tamamen kanuna dayanan bir hakkın kullanımıdır ve tek başına bu sebeple de Yerel Mahkemenin gerekçeli kararında belirttiği gibi dava konusu yapılmayan bir alacağın talep edilmesi de söz konusu değildir.İşbu sebeple de istinaf talebimizin kabulü ile 15.12.2017 tarihinde yapılan ödeme yönünden talebin reddine yönelik usul ve yasaya aykırı kısımlarının istinaf incelemesi neticesinde kaldırılmasına ve yeniden yargılama yapılarak haklı davamızın ıslah dilekçemiz doğrultusunda tümüyle kabulüne karar verilmesi gerekmekte" şeklindeki istinaf sebepleri ile kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir.
 
 ## İstanbul BAM 44. HD 2026/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190557700)
 
 Davacı vekili Av. ... 05/11/2025 tarihli dilekçesinde özetle; taraflarından 06.03.2025 Tarihli oturumda verilen, lehtara ait 1.cirantanın sahte olduğuna ilişkin İhtiyati Tedbir verilmesi taleplerinin reddedilmesi üzerine bu celsede verilen red kararı taraflarından İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesi nezdinde itirazları üzerine incelendiğini, 44.
 
@@ -77,6 +85,8 @@ gerekçesiyle Dairemizin 30.04.2025 tarih, 2025/543 E., 2025/706 K. sayılı kar
 Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 14/01/2026 tarih ve 2024/709 E. 2026/31 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/78 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188671100)
 
 Davacı taraf ile dosya borçlusu arasında organik bağ bulunmakta olup, dosya kapsamındaki bilirkişi raporlarının eksik incelemeye dayandığını, asıl rapora itirazlarının incelenmediğini, hazırlanan ek raporun çoğu sayfasında kök rapora beyan ve itiraz kısmına yer verdiklerini, dosyadaki delillerin tümünü incelemediklerini, davacı taraf her ne kadar 2012 yılında borçlu şirketin kendisine ait hisselerinin tamamını ...'a devrettiğini iddia etmişse de, bilirkişi raporunda CD içerisinde yer alan kayıtlarla da davacının aynı yıl borçlu şirket ...... ....
 
@@ -99,6 +109,8 @@ A- Davacının Menfi Tespit Talebi Yönünden: Davalı tarafından kök rapora y
 
 ## İstanbul BAM 44. HD 2026/39 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191430700)
+
 Davacı vekili dava dilekçesinde özetle; İstanbul 11. İcra Müdürlüğü'nün ... esas sayılı dosyası ile müvekkili aleyhine başlatılan takibe dayanak yapılan 13.11.2018 keşide tarihli 28.000,00 TL bedelli ... seri numaralı çek üzerindeki imzanın müvekkiline ait olmadığını ve ayrıca müvekkilinin davalıya karşı herhangi bir borcunun bulunmadığını, bu nedenlerle müvekkilinin borçlu olmadığının tespitine, karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; Huzurdaki davanın menfi tespit davası olduğunu, davacının işbu tespit davasını açmakla hukuki yararı olduğunu ispat etmekle mükellef olduğunu, davacının huzurdaki davaya konu çekin yetkili yasal son meşru hamili olan müvekkiline karşı işbu davayı ikame ettiğini, davanın ikamesindeki hukuki menfaatini kanıtlar hiçbir belge veya delil ibraz edemediğini, davacının işbu davada hiçbir hukuki yararı bulunmadığını, izah edilen nedenlerle, huzurdaki davanın hukuki yarar yokluğundan reddine karar verilmesini, talep etmiştir.
@@ -117,6 +129,8 @@ Ltd., adına düzenlenen 26/07/2018 tarihli 28.000,00 TL bedelli faturanın bulu
 Usûl ve yasaya uygun İstanbul 18. Asliye Ticaret Mahkemesi'nin 12/06/2023 tarih ve 2022/426 E., 2023/486 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/30 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190273700)
 
 Davalı vekili savunmasında özetle; davacı tarafın müvekkili şirketten makine alımı yaptığını ve makine alımına ilişkin taahhütte bulunduğunun dilekçe ekinde sunmuş oldukları 09.01.2019 tarihli sözleşme ile ispatlanmakta olduğunu, davacı tarafından müvekkili şirkete verilmiş bulunan 31.12.2019 tarihli çekin herhangi bir mal alımı için verilmemiş olduğunu, müvekkili şirkete o tarihte bulunan mevcut borçların mahsubu için verildiğini, hatta müvekkili şirket tarafından davacı tarafa 27.12.2019 tarihinde '' - 719.878,52-TL tutarındaki borcun 7 gün içerisinde ödenmesi, aksi taktirde cari hesaptan kaynaklanan borç için yasal yollara başvurulacağının ihtar edildiğini, mevcut cari borçların ihtar edildiğini, davacı tarafın ve müvekkili şirketin muavin defterleri incelendiğinde görüleceği üzere, müvekkili şirketle aralarında bulunanan cari hesap ilişkisinde temerrüde düştüğünü ve dava konusu 150.000,00- TL'lik çeki de mevcut borca ilişkin verdiğinin davada açık olduğunu, davanın reddi gerektiğini, dava dayanağı icra takibinin, kambiyo senedi olan çeke ilişkin olduğunu, borçlu davacının borçlu olmadığına ilişkin iddiasının, HMK m.
 

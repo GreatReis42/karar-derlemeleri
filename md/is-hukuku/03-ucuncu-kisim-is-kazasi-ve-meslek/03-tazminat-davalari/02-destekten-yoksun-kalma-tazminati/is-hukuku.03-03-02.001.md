@@ -21,13 +21,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794744600)
+
 Görüldüğü üzere destekten yoksun kalma tazminatının konusu, desteğin yitirilmesi nedeniyle yoksun kalınan zarardır. Buradaki amaç, destekten yoksun kalanların desteğin ölümünden önceki yaşamlarındaki sosyal ve ekonomik durumlarının korunmasıdır. Olaydan sonraki dönemde de destek olmasa bile onun zamanındaki gibi aynı şekilde yaşayabilmeleri için muhtaç oldukları paranın ödettirilmesidir. Ancak destekten yoksun kalma tazminatına hükmedilmesi için öncelikle ölen ile destekten yoksun kalan arasında maddi yönden düzenli ve eylemli bir yardımın varlığı gerekir.
 
 ## Yargıtay HGK 2021/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726494100)
+
 Bu itibarla Borçlar Kanunu’nun 45/2. ve sonradan yürürlüğe giren Türk Borçlar Kanunu’nun 53/3. maddeleri uyarınca ölüm hâlinde ölenin yardımından faydalananlar, bu yüzden uğradıkları kayıpların tazminini tazminat sorumlusundan talep etme hakkına sahiptirler. Bu tazminat türü, destekten yoksun kalma tazminatı olarak adlandırılmakta olup destekten yoksun kalanların desteğin ölümünden önceki yaşamlarındaki sosyal ve ekonomik durumlarının korunması amaçlanmaktadır.
 
 ## Yargıtay HGK 2013/395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86217300)
 
 Yasa metninden de anlaşıldığı üzere; destekten yoksun kalma tazminatının konusu, desteğin yitirilmesi nedeniyle yoksun kalınan yardımdır. Bu tazminatın amacı, ölüm olayı olmasaydı ölenin yardımda bulunduğu kimselere yardımda bulunmaya devam edeceğinin düşünülmesi ve ölüm olayının bu süreci kesmesi sonucu destekten yararlanan kimselerin uğradıkları zararın peşin ve toptan şekilde tazmin edilmesi, bu kimselerin ölüm olayından önceki durumlarına kavuşturulmasıdır. Eş söyleyişle amaç, destekten yoksun kalanların desteğin ölümünden önceki yaşamlarındaki sosyal ve ekonomik durumlarının korunmasıdır.
 
@@ -36,6 +42,8 @@ Yasa metninden de anlaşıldığı üzere; destekten yoksun kalma tazminatının
 818 sayılı Borçlar Kanunu’nun 45 inci maddesi(6098 sayılı Türk Borçlar Kanunu’nun 53 üncü maddesi) gereği destekten yoksun kalma tazminatının mahiyeti ve amacı, ölenin eylemli yardımını alanların, desteğin ölümünden sonra da bu yardımdan mahrum kalmaması olduğuna göre destekten yoksun kalma tazminatına hükmedilebilmesi için her şeyden önce destek alma hakkı olan kişinin, destek alma ihtiyacının devam etmesi gerekir. Bu itibarla; dul kalan eşin yeniden evlenmesi halinde destekten yoksun kaldığı sürenin önceki eşin ölüm tarihi ile yeniden evlenme tarihi arasındaki süreye göre hesaplanması gerekmektedir.
 
 ## Yargıtay 4. HD 2025/15979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203812400)
 
 6098 sayılı Türk Borçlar Kanunu’nun 53. maddesi gereği destekten yoksun kalma tazminatının mahiyeti ve amacı, ölenin eylemli yardımını alanların, desteğin ölümünden sonra da bu yardımdan mahrum kalmaması olduğuna göre destekten yoksun kalma tazminatına hükmedilebilmesi için her şeyden önce destek alma hakkı olan kişinin, destek alma ihtiyacının devam etmesi gerekir. Bu itibarla; dul kalan eşin yeniden evlenmesi halinde destekten yoksun kaldığı sürenin önceki eşin ölüm tarihi ile davacının yeniden evlenme tarihi arasındaki süreye göre hesaplanması gerekmektedir.
 

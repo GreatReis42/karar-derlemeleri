@@ -22,9 +22,11 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9003 K.
 
-Davacı vekili, davalı tarafından müvekkili aleyhine Bakırköy 10.İcra Müdürlüğünün 2012/19248 esas sayılı dosyası ile 20.09.2012 vade tarihli 436.000,00 TL, 20.09.2012 vade tarihli 530.000,00 TL ve 20.10.2012 vade tarihli 533.600,00 TL bedelli 3 adet senede istinaden toplam 1.526.600.-TL alacak için icra takibi başlatıldığını, ancak takip konusu senetlerin organize bir sahtecilik ve dolandırıcılık eyleminin mahsulü olup, müvekkilinin takip konusu senetler nedeniyle davalıya herhangi bir borcunun bulunmadığını, davalı ...'un müvekkilinin 2007 yılında vefat eden eşi Metin Varol'un kardeşi olduğunu, davalının müvekkiliyle yaptığı görüşmelerde kendi el yazısı ile döviz olarak yaptığı hesabı Türk lirasına çevirerek neticede Metin Varol'dan 63.635,00-TL alacağı olduğunu belirterek 20.09.2012 tarihli ve 63.600,00 TL meblağlı bir adet senedi davacıya imzalattığını, davalının bir süre sonra tekrar müvekkilini arayarak almış olduğu 63.600.-TL bedelli senedi kullanamadığını, bu nedenle senetteki meblağı ikiye bölüp iki senet haline getirmek istediğini söyleyerek 30.09.2012 vadeli 30.000,00 TL ve 20.10.2012 vadeli 33.600,00 TL meblağlı iki yeni senedi müvekkiline imzalattığını ve ilk
-imzalattığı senet olduğunu beyan ettiği bir senedi yırtıp attığını, davalının 30.09.2012 tarihli 30.000,00 TL ve 20.10.2012 tarihli 33.600,00 TL bedelli senetlerin vadesi geldiğinde müvekkilinin çalıştığı şirkete gelerek senet bedellerini aldığını ve imza kısmını yırttığını, senetleri davacı müvekkiline verdiğini, senetlerin bedelini elden almak suretiyle senetleri davacı müvekkiline iade eden davalının senetlerin imza kısmını yırttığını ve ayrıca senetlerin üzerine kendi el yazısı ile iptal edilmiştir yazarak senet arkasında kendisine ait olan ciroyu da karaladığını, icra takibine konu senetlerin fotokopisi incelendiğinde davalı ...'un yaklaşık bir yıl önce davacıya imzalattığı 20.09.2012 vadeli 63.600,00 TL meblağlı senede 4 rakamı ve dörtyüz yazısı eklenmek suretiyle senedin 463.600,00 liralık senet haline getirildiğini, 30.09.2012 vadeli 30.000,00 TL bedelli senete 5 rakamı ve beşyüz yazısı eklenerek senedin 530.000,00 liralık senet haline getirildiğini, 20.10.2012 vadeli 33.600,00 TL bedelli senede 5 rakamı ve beşyüz yazısı eklenerek 533.600,00 liralık senet haline getirildiğinin anlaşıldığını, sahte senetlerle ilgili yaptıkları şikayet üzerine Bakırköy Cumhuriyet
-Başsavcılığının 2012/113379 sayılı dosyasıyla soruşturma başlatıldığını, yapılan icra takibi ile ilgili Bakırköy 2.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875330300)
+
+Davacı vekili, davalı tarafından müvekkili aleyhine Bakırköy 10.İcra Müdürlüğünün 2012/19248 esas sayılı dosyası ile 20.09.2012 vade tarihli 436.000,00 TL, 20.09.2012 vade tarihli 530.000,00 TL ve 20.10.2012 vade tarihli 533.600,00 TL bedelli 3 adet senede istinaden toplam 1.526.600.-TL alacak için icra takibi başlatıldığını, ancak takip konusu senetlerin organize bir sahtecilik ve dolandırıcılık eyleminin mahsulü olup, müvekkilinin takip konusu senetler nedeniyle davalıya herhangi bir borcunun bulunmadığını, davalı ...'un müvekkilinin 2007 yılında vefat eden eşi ...'un kardeşi olduğunu, davalının müvekkiliyle yaptığı görüşmelerde kendi el yazısı ile döviz olarak yaptığı hesabı Türk lirasına çevirerek neticede ...'dan 63.635,00-TL alacağı olduğunu belirterek 20.09.2012 tarihli ve 63.600,00 TL meblağlı bir adet senedi davacıya imzalattığını, davalının bir süre sonra tekrar müvekkilini arayarak almış olduğu 63.600.-TL bedelli senedi kullanamadığını, bu nedenle senetteki meblağı ikiye bölüp iki senet haline getirmek istediğini söyleyerek 30.09.2012 vadeli 30.000,00 TL ve 20.10.2012 vadeli 33.600,00 TL meblağlı iki yeni senedi müvekkiline imzalattığını ve ilk imzalattığı senet olduğunu
+beyan ettiği bir senedi yırtıp attığını, davalının 30.09.2012 tarihli 30.000,00 TL ve 20.10.2012 tarihli 33.600,00 TL bedelli senetlerin vadesi geldiğinde müvekkilinin çalıştığı şirkete gelerek senet bedellerini aldığını ve imza kısmını yırttığını, senetleri davacı müvekkiline verdiğini, senetlerin bedelini elden almak suretiyle senetleri davacı müvekkiline iade eden davalının senetlerin imza kısmını yırttığını ve ayrıca senetlerin üzerine kendi el yazısı ile iptal edilmiştir yazarak senet arkasında kendisine ait olan ciroyu da karaladığını, icra takibine konu senetlerin fotokopisi incelendiğinde davalı ...'un yaklaşık bir yıl önce davacıya imzalattığı 20.09.2012 vadeli 63.600,00 TL meblağlı senede 4 rakamı ve dörtyüz yazısı eklenmek suretiyle senedin 463.600,00 liralık senet haline getirildiğini, 30.09.2012 vadeli 30.000,00 TL bedelli senete 5 rakamı ve beşyüz yazısı eklenerek senedin 530.000,00 liralık senet haline getirildiğini, 20.10.2012 vadeli 33.600,00 TL bedelli senede 5 rakamı ve beşyüz yazısı eklenerek 533.600,00 liralık senet haline getirildiğinin anlaşıldığını, sahte senetlerle ilgili yaptıkları şikayet üzerine Bakırköy Cumhuriyet Başsavcılığının 2012/113379 sayılı
+dosyasıyla soruşturma başlatıldığını, yapılan icra takibi ile ilgili Bakırköy 2.
 
 …
 
@@ -40,6 +42,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/8432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875832100)
+
 Davalı vekili, davacının iddialarının gerçeği yansıtmadığını, çekin davacının borcu sebebiyle verildiğini, davacının çek nedeniyle borçlu olmadığını yazılı delille ispat etmek zorunda olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece tüm dosya kapsamına göre; davaya konu çeklerin aradaki ticari ilişki sebebiyle verildiğinin ve mal/ hizmet alımının olmadığının ispat yükünün davacı tarafa ait olduğu, ancak bu hususun da davacı tarafça ispat edilemediği, çekin bir ödeme aracı olması nedeniyle sebepten mücerret olduğu gerekçesiyle davanın reddine, koşulları oluşmadığından kötüniyet tazminatı isteminin reddine karar verilmiştir.
@@ -54,6 +58,8 @@ Asliye Hukuk Mahkemesi’nin 01.02.2018 tarih ve 2016/21 Esas, 2018/53 Karar say
 SONUÇ: Yukarıda açıklanan nedenlerle açıklanan nedenlerle, davalı vekilinin temyiz istemlerinin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/4374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776411600)
 
 Davacı, davalı ile hiçbir tanışıklık veya ticari ilişkisi olmadığı halde 01/11/2013 tarih 24.891,84 TL, 05/11/2013 tarih 10.610,00 TL bedelli faturalara dayanılarak aleyhine takibe girişilmiş olduğunu öğrendiğini, oysaki takip konusu faturadaki herhangi bir işlem, mal veya hizmet tesliminin davalı ile aralarında yapılmadığını, faturaların kendisine tebliğ edilmediği gibi, takipte belirtilen adreste herhangi bir ticari faaliyetinin de olmadığını ileri sürerek; aleyhine yapılan icra takibi nedeniyle borçlu olmadığının tespitine ve %20 oranında kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -71,11 +77,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden dava
 
 ## Yargıtay 11. HD 2022/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745864200)
+
 Mahkemece, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 201. maddesi uyarınca senede karşı ileri sürülecek her türlü iddianın senetle ispat edilmesi gerektiği, davacının kambiyo senedinin hüküm ve kuvvetini ortadan kaldıracak yazılı bir belge sunamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm tarafların istinaf etmemesi üzerine kesinleşmiştir.
 
 Anılan kesin karar hakkında Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü’nün 08.09.2021 tarih ve 39152028-153.01-1321-2020-E. 1502/24503 sayılı kanun yararına temyiz isteminde özetle, Davacı ...’ın davalı şirkete verdiği bonolar nedeniyle borçlu olmadığının tespitine dair davanın Tüketici Mahkemesinde görülmesi gerekirken Ticaret Mahkemesince yargılamaya devam edilerek karara bağlandığı, öte yandan davacının boş verdiği senedin hile ile doldurulduğu iddiasıyla ilgili tanık dinlenmeden karar verildiği, kararın gerek içerik gerekse usul yönünden hatalı olduğu bildirilerek kanun yararına bozulması talep edilmiştir.
 
 ## Yargıtay 11. HD 2022/150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739436900)
 
 Davacı vekili, müvekkili şirket tarafından düzenlendiği iddia olunan 01/03/2006 düzenlenme tarihli, 01/12/2013 vade tarihli 500.000,00 TL bedelli bonoyu dayanak yapmak suretiyle davalı tarafından icra takibi yapıldığını, davacı şirket ile davalı arasında hiçbir hukuki ve ticari veya alacak-borç ilişkisi bulunmadığını, bonoda imza dışındaki tüm alanların daktilo kullanılmak suretiyle doldurulduğunu, bononun düzenleme tarihi ile vade tarihi arasında yedi yıllık bir süre olduğunu, davalının senetleri protesto dahi ettirmemiş olmasının ortada gerçek bir alacağın var olmadığını ve davalının kötü niyetli olduğunu ortaya koyduğunu, davacı şirketin önceki unvanının ...
 
@@ -88,6 +98,8 @@ Davalı vekili, davacı şirkete nakit borç para verildiğini ve karşılığı
 Ne var ki ispat yükü, yargılamanın başından sonuna kadar bir tarafın üzerinde kalacaktır şeklinde bir kural bulunmamaktadır. Menfi tespit davacısının ileri sürdüğü iddiaların niteliği veyahut davalı alacaklının senet gibi kesin bir delile dayanması hallerinde, ispat yükü, borçlu olmadığını iddia eden davacı tarafa geçecektir. Somut vakıada da gözlemlendiği üzere alacak, bonodan kaynaklanmışsa ispat yükü yer değiştirerek tekrar borçlu-davacı tarafa geçecektir. Zira HMK 200/1 maddesi: “Bir hakkın doğumu, düşürülmesi, devir, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve ifası maçıyla yapılan hukuki işlemlerin, yapıldıkları zamanki miktar veya değerleri ikibin beşyüz lirasını geçtiği takdirde senetle ispat olunması lazımdır” hükmünü amirdir. Nitekim HMK 201 maddesi de senede karşı senetle ispat kuralını getirerek; karşıt iddialarla ilgili tanık dinlenemeyeceğini hükme bağlamıştır.
 
 ## Yargıtay 11. HD 2021/5605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708638800)
 
 Davacı vekili, taraflar arasında davalıya ait taşınmazın müvekkiline devri hususunda sözlü olarak anlaşmaya varıldığını ve müvekkilinin, taşınmazın devri için aralarında davaya konu çekin de bulunduğu toplam değeri 340.000.-TL olan 8 adet çeki davalıya verdiğini, davalının bu çeklerden 7 tanesini tahsil etmesine rağmen taahhüdünü yerine getirmediğini ileri sürerek, müvekkilinin davaya konu 70.000.-TL tutarlı çekten dolayı davalıya borçlu olmadığının tespitine ve çekin iadesine karar verilmesini talep etmiş, akabinde verdiği ıslah dilekçesiyle, davalı yanın davaya konu çeki icra takibine konu etmesi sebebiyle müvekkilinin asıl alacak ferileriyle birlikte icra dosyasına 90.590.-TL ödemek zorunda kaldığını, menfi tespit olarak açılan davanın bu suretle istirdat davasına dönüştüğünü belirterek, 90.590.-TL’nin davalıdan istirdadına karar verilmesini istemiştir.
 
@@ -102,6 +114,8 @@ Bu nedenle mahkemece, davalı tarafa da ticari defterlerini ibraz etmesi için s
 
 ## Yargıtay 11. HD 2020/4220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625386900)
+
 Davalı vekili, davacının, eniştesinin kurduğu şirkete yapacakları yatırım ile FOREX piyasasında para kazanacaklarını söylediği bunun üzerine davalının çeşitli bankalardan kredi çekerek ilk etapta 250.000,00 TL’yi vererek karşılığında dava konusu senedi aldığını, ancak daha sonra dolandırıldığını anladığını, senede dayalı olarak başlattığı takipten sonra imzalanan protokolün tarafların gerçek iradelerini yansıtmadığını, gabin halinin mevcut olduğunu ve protokol hükümleri yerine getirilmediğinden protokolün geçersiz olduğunu savunarak davanın reddini istemiştir.
 
 İlk derece mahkemesince yapılan yargılama sonunda, taraflar arasında şekli şartları itibariyle geçerli yazılı bir ibra protokolü olduğu, davalı tarafın ibra protokolünün geçersiz olduğuna ilişkin yazılı bir delil sunamadığı, protokolde kararlaştırılan borcun tamamının ödenmemesi nedeniyle protokolün geçersiz olacağı iddiasının gerek protokolde borcun protokol tarihi itibariyle ödendiği kaydına yer verildiği gerekse HMK'nın 201. maddesi düzenlemesi karşısında kabul görmediği, davalının şirket sahibi olduğu, taraflar arasında imzalanan ibra protokolünde davalının öğretmen olan davacıya nazaran daha basiretli davranması gerektiği, zira davalının davacıya göre para ilişkisinden kaynaklanan konularda daha bilgili ve deneyimli olmasının hayatın olağan akışına uygun düşeceği kanaati ile davalının gabin iddiası dikkate alınmadığı, kötüniyet tazminatının şartlarının oluşmadığı gerekçesiyle davanın reddine karar verilmiş, hükme karşı taraf vekillerince istinafa başvurulmuştur.
@@ -111,6 +125,8 @@ Bölge adliye mahkemesince, davacının kefili olduğu senet yönünden yapılan
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2020/3823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581375700)
 
 Davacı, davalı ile aralarında 21.04.2014 tarihli komisyonculuk sözleşmesi imzalandığını, sözleşmede kararlaştırılan 11.278,00USD ücretin, 5.000 USD 23.05.2014 tarihinde davalı şirket yetkilisinin babasına elden ödendiğini, 5.130 USD sinin ise 26.05.2014 tarihinde İş Bankası şubesine davalıya elden ödendiğini ayrıca davacı şirket tarafından davalı şirkete 2.950,00 TL ve 1.550,00 TL lil faturalar karşılığında mobilya satışının yapıldığını, bu satıştan kaynaklanan alacağın bir kısımın da bu borca mahsup edildiğini, 17/04/2014 tarihinde takip konusu borç için şirket temsilcisi ... ön avans olarak davacı şirketin T. İş Bankası ... Büsan Şubesinden 500,00 TL havale yapıldığını böylelikle davacının davalıya bir borcu kalmadığı halde davalı tarafından, aleyhine ...
 
@@ -130,6 +146,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacının sair karar d�
 
 ## Yargıtay 19. HD 2020/1222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595316000)
+
 Mahkemece yapılan yargılama neticesinde, davacının yöneticisi olduğu ... Granit Seramik San.ve Tic.
 
 …
@@ -142,6 +160,8 @@ olarak tekrar alıcıya iade edilmesine rağmen çekin anlaşmaya aykırı olara
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/2161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505816800)
 
 Davacı vekili, müvekkilinin, davalı ... ile 2007 yılından bu yana evli olduğunu, her iki tarafın da ikinci evliliği olduğunu, davacı ile davalı evleneceği zaman davalının davacıdan kendisini evlilik süresi içerisinde emekli etmesini ve bir de kendisine otomobil almasını istediğini, bu sözüne karşılık kendisine güvence verilmesini istediğini, davacının da sadece imza atmış olduğu diğer unsurları tamamen boş olan 1 adet senedi 2007 yılında davalıya verdiğini, evlilik birliği devam ederken davalının senetteki imza dışında bulunan diğer bütün unsurları kendisi doldurarak ... 1. İcra Müdürlüğü 2014/8223 esas sayılı dosyası ile icra takibi başlattığını, senet karşılığında davalının hiçbir para vermediğini iddia ederek borçlu olmadığının tespitine ve icra takibinin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -156,6 +176,8 @@ Dava, bono nedeniyle borçlu olmadığının tespiti istemine ilişkindir. HMK 2
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/6538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468437400)
 
 Davacılar vekili, davalı tarafından davacılar aleyhine ... 1. İcra Müdürlüğünün 2012/5435 Esas sayılı takip dosyasıyla kambiyo senetlerine mahsus haciz yoluyla icra takibine başvurulduğunu, ancak icra takibine konu bononun çift vade içeren 03/01/2002 tanzim tarihli 30/04/2012 ve 03/01/2012 vade tarihli 225.000,00 TL bedelli bono olduğunu, bononun çift vade içermesi nedeniyle geçersiz olduğu ve kambiyo senedine mahsus takibe konu olamayacağını, senedin düzenlenmesine dayanak taraflar arasındaki hayvan alım satım sözleşmesi uyarınca davalı-satıcının müvekkiline hayvanları eksik teslim ettiğini, aynı borç için ...
 
@@ -174,6 +196,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle ... Bölge Adliye Mahkemesi 11. Hukuk Da
 
 ## Yargıtay 19. HD 2018/6001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462826100)
+
 Davacı vekili, 84 yaşında olan davacının yaşlılığından ve gözlerinde ileri derecede görme kaybı olmasından faydalanılarak davalı öz kızı tarafından icra takibine konu senedin davalının oğlunun kız arkadaşı kargo görevlisi kılığında müvekkilinin evine gelerek kargo teslimi yapılarak açığa alınan imzası ile sonradan oluşturulduğunu, davalının müvekkiline senet bedeli 410.000,00 TL borç verecek ekonomik gücü bulunmadığı gibi müvekkilinin bu miktar parayı borç almasını gerektirir bir durumun da bulunmadığını, senedin bedelsiz olduğunu ileri sürerek müvekkilinin icra takibine konu senet sebebiyle borçlu olmadığının tespitine ve müvekkili lehine kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -184,6 +208,8 @@ Cumhuriyet Başsavcılığı tarafından verilen 29.03.2016 tarihli takipsizlik 
 Dosyadaki yazılara, kararın maddi hukuka ve usul hukukuna uygun olmasına göre, davacı-mirasçılar vekili ve kısıtlı davacı -mirasçı ... vasisi ... vekili yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... Bölge Adliye Mahkemesi 17 . Hukuk Dairesi’nin 30/11/2017 gün, 2017/543 E.-2017/1344 K. sayılı hükmünün ONANMASINA …
 
 ## Yargıtay 15. HD 2018/4404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463291200)
 
 Davacı vekili, müvekkili ile davalının dekorasyon işlerinin yapılması hususunda anlaştıklarını ve 92.000,00 TL tutarında üç adet çek verdiğini, davalının bedeli peşin almasına rağmen işe başlamadığını ve çek üzerinde tahrifat yaptığını, ibraz süresi gelen çekin muhatap bankaya ibraz edildiğini, ancak işin yapılmaması nedeniyle müvekkilinin çek karşılığını bankada bulundurmadığından karşılıksız kaşesi vuruluduğunu, çek nedeniyle borçlu olmadığının tespiti ile çekin iptâline karar verilmesini istemiştir.
 

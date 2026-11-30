@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/1417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089098200)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece "Dava, davacının faturaya dayalı alacağın tahsili amacıyla başlatılan Bakırköy ... İcra Müdürlüğü'nün ...
 
 …
@@ -35,6 +37,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı tarafın istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.2 bendi ve 355.maddesi uyarınca KABULÜ ile Bakırköy 7. Asliye Ticaret Mahkemesi'nin 17/07/2024 tarihli 2023/102 E. 2024/781 K. sayılı kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## İzmir BAM 14. HD 2024/1415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079695600)
 
 Davalı vekili tarafından verilen 04/11/2022 tarihli cevap dilekçesinde özetle; Davacının, dava konusu kur farkı faturasına yönelik daha öncesinde İzmir 26.
 
@@ -54,6 +58,8 @@ Sulh sözleşmesine göre, davacı tarafça kur farkı alacağının talep edile
 …
 
 ## İstanbul BAM 43. HD 2024/1414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068046700)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Kur farkı alacağının fatura tarihi ile ödeme tarihi arasındaki farktan kaynaklanan alacak olduğundan ancak Türk Lirası olarak istenebileceği, nitekim davacının kur farkından kaynaklı olarak kur farkı faturası düzenlemediği, davacının Amerikan doları üzerinden icra takibi başlatıp alacak talebinde bulunmasının mümkün olmadığı,İİK.
 
@@ -97,6 +103,8 @@ Davacı vekilinin İlk Derece Mahkemesi ara kararına ilişkin istinaf başvurus
 
 ## Ankara BAM 22. HD 2024/1387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091720800)
+
 Davacı vekili,davalıların kurmuş olduğu adi ortaklık ile davacı arasında mal satımına ilişkin ticari ilişki bulunduğunu, davalıların son cari hesap borcu olan 32.495,06 TL'yi ödemediklerinden aleyhlerinde Ankara 27. İcra Dairesi’nin 2017/4017 esas sayılı dosyası ile icra takibi başlatıldığını ve borçlu şirket tarafından takibe kısmen itiraz edilerek 14/03/2017 tarihinde 247,50 TL'nin (tahsil harcı ve masrafları ile birlikte 587,92 TL) takip dosyasına ödendiğini, bakiye 32.221,04 TL yönünden takibin itiraz ile durduğunu, itirazın haksız olduğunu iddia ederek davalının itirazın iptali ile takibin devamına, alacağın %20'sinden az olmamak kaydıyla icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -117,6 +125,8 @@ Somut olayda davacı ile davalıların içinde bulunduğu adi ortaklık arasınd
 
 ## İstanbul BAM 43. HD 2024/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071400200)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " somut olayda, davacı taraf tacir ise de İstanbul Ticaret Sicil Müdürlüğü'nün ve Gelir İdaresi Başkanlığının müzekkere cevabından, davalının dava tarihi itibariyle tacir sıfatını taşımadığının tespit edildiği, buna göre eldeki davanın her iki tarafın ticari işletmesiyle ilgili nispi ticari dava olarak nitelendirilmesinin de mümkün olmadığı, mahkememizin mutlak ve nispi ticari dava niteliği taşımayan işbu davaya bakmakla görevli olmadığı, davalı ile davacı arasındaki uyuşmazlığın genel hükümler uyarınca asliye hukuk mahkemesinde çözümlenmesi gerektiği anlaşıldığından görevle ilgili düzenlemelerin kamu düzenine ilişkin olması nedeniyle taraflarca ileri sürülmese dahi yargılamanın her aşamasında re'sen gözetilmesi gerektiği nazara alınarak davanın 6100 sayılı HMK 114/1-c ve 115/2 maddesi uyarınca görev yönünden usulden reddine ve mahkememizin görevsizliğine," karar verilmiştir.
 
 …
@@ -129,6 +139,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2024/1347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075798400)
+
 Bir diğer deyişle, davacının takibe konu alacağının dayanağı faturalarını BS formları ile bildirdiği, davalının da bu faturaları BA formuyla vergi dairesine bildirdiği ihtilafsız olup davalının alacağa dayanak faturaları mal alış bildirimi olarak vergi dairesine bildirdiği gözetildiğinde, fatura konusu malların davalıya tesliminin kanıtlandığı sonucuyla hüküm kurulması yerinde olmuştur. Bu nedenle davalı tarafın aksine istinaf nedenleri yerinde görülmemiştir. Davalı vekili, davalı ticari defterlerinin yerinde incelenmesi taleplerine rağmen bilirkişi tarafından incelenmediği ileri sürülmüş ise de bilirkişilerin defter ibrazına rağmen incelemenin yapılmadığına dair bir olguyu ortaya koymamıştır. Davalı vekilinin muavin defter kayıtlarını e mail ile bilirkişiye gönderdiği gibi davalının alacağın dayanağı faturayı BA formu ile vergi dairesine bildirmesi ile mal tesliminin kanıtlandığı, bedelinin ödendiğinin davalı yanca kanıtlanamadığı nazara alındığında, bu yöndeki istinaf sebebi de yerinde görülmemiştir.
 İİK'nın 67/2. maddesine göre itirazın iptali davasında, borçlunun itirazının haksızlığına karar verilirse borçlu, diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir. Somut olayda, dava konusu açık hesap ve faturaya dayalı alacak likit olup icra inar tazminatına hükmedilmesi yerinde olup aksi yöndeki istinaf sebepleri yerinde görülmemiştir. Davalı vekilince, takip talebinde yer alan ve TTK'nın 1530/7 maddesine göre belirlenen %21,25 oranında işleyecek faiz oranının yerinde olmadığı istinaf sebebi olarak ileri sürülmüştür. Davalı vekili, gerek takibe itirazında gerekse bilirkişi raporuna itiraz dilekçesinde bu hususa deyinmiştir.
 
@@ -137,6 +149,8 @@ Bir diğer deyişle, davacının takibe konu alacağının dayanağı faturalar�
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca davalı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının faiz yönünden düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2024/1326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072312800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava, alacağın tahsili için başlatılan icra takibine itirazın iptaline ilişkindir.Davacı tarafından 18/06/2020 tarihli reklamasyon faturası kesilmesinde haklı olup olmadığı, faturaya konu düğmelerin ayıplı imal edilip edilmediği, sorumluluğun davalıya mı yoksa imalatçı firmaya mı ait olduğu, davacının alacaklı olduğu miktar bulunup bulunmadığı noktasında uyuşmazlık olduğu tespit edilmiştir.... sayılı dosyasının incelenmesinde, Davacı tarafından davalı aleyhine 80.886,18 TL asıl alacağın tahsili amacıyla ilamsız takip başlatıldığı, süresinde borç ve ferilerine itiraz edilmesi sonucu takibin durduğu, itiraz ve davanın süresinde olduğu anlaşılmıştır.Mahkememizce satıma ilişkin fatura, cari hesap ekstresi, arabuluculuk tutanağı dosyaya konulmuş taraf defterleri ve belgeleri üzerinde bilirkişi incelemesi yapılmasına karar verilmiş olup, ayıp iddiası da bulunmakla heyete tekstil mühendisi bilirkişi eklenerek rapor alınmıştır.
 

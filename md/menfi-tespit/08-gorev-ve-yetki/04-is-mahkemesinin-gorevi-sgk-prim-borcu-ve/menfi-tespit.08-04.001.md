@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879516300)
+
 Davacı vekili, davalının müvekkiline ihtarname göndererek müvekkili tarafından işletilen ...
 
 …
@@ -33,6 +35,8 @@ Mahkemece tarafların arasındaki ilişkinin mahiyetinin ne olduğu hususunda ta
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520374800)
 
 Davacı vekili, müvekkiline davalı Kurum tarafından tebliğ edilen 01.06.2012 ve 04.06.2012 tarihli haciz yazılarına verilen cevabi yazının sehven 7 günlük yasal süre geçirildikten sonra davalı idareye teslim edilebildiğini, haciz yazılarında isimleri belirtilmiş bulunan borçluların müvekkil banka nezdinde bulunan hesaplarındaki tutarlar üzerinde banka riskleri bulunduğunu ve hesapların rehinli olup üzerlerinde hacizler olduğunu, bu sebeple haciz tatbik edilemediğini ve Banka nezdinde hiçbir hak ve alacağının da bulunmadığını ileri sürerek haciz yazılarına süresinde cevap verilemediğinden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -49,19 +53,23 @@ uygulanma olanağının bulunmadığı, 5510 sayılı Kanun’un 88. maddesindek
 
 ## Yargıtay HGK 2019/556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520420800)
+
 Davacı vekili; müvekkiline davalı Kurum tarafından tebliğ edilen 01.06.2012 tarihli haciz yazısına verilen cevabi yazının sehven yedi günlük yasal süre geçirildikten sonra davalı idareye teslim edilebildiğini, haciz yazısında ismi belirtilmiş bulunan borçlunun müvekkil banka nezdinde bulunan hesabında -0- (sıfır) bakiye bulunduğundan haciz tatbik edilemediğini ve Banka nezdinde hiçbir hak ve alacağının da bulunmadığını, bu nedenle haciz bildirisinde yazılı borç miktarının müvekkil bankadan talep edilmesinin mümkün olmadığını ileri sürerek borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı ... vekili; MTG Gemi İnş. San.
 
 …
 
-Mahkemece; Şeref Timur'un banka hesaplarında sıfır bakiyenin olduğu ve MTG Gemi Ltd. Şti.’nin talep edilen dönemlerde davacı bankada herhangi bir hesap ve işleminin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Mahkemece; ...'un banka hesaplarında sıfır bakiyenin olduğu ve MTG Gemi Ltd. Şti.’nin talep edilen dönemlerde davacı bankada herhangi bir hesap ve işleminin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
 
 İş Mahkemesi tarafından, davanın esastan kabulüne karar verilmiş, kararın temyizi üzerine ise Özel Dairece “6183 sayılı Kanun’un 79. maddesi düzenlemesi gereğince eldeki davayı çözümlemekle görevli mahkemenin genel mahkemeler olduğu, bu nedenle görevsizlik kararı verilmesi gerekirken, yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olmasının usul ve yasaya aykırı olduğu gerekçesi ile bozulmuş, yerel mahkemece “6183 sayılı Kanun’un 79. maddesi gereğince açılacak menfi tespit davalarının genel mahkemelerde yani adli yargı mahkemelerinde açılmasının gerektiği, adli yargıda ise 5521 sayılı Kanun ve 5510 sayılı Kanun’un 101. maddesi gereğince prim borcuna dayanan davada özel görevli mahkeme olan iş mahkemelerinin görevli olduğu” gerekçesi ile bozma kararına karşı direnilmiştir.
 
 ## Yargıtay 9. HD 2025/10405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194170600)
 
 Davacı vekili dava dilekçesinde; davalı işveren tarafından takibe konu borcun kaynağını teşkil eden senedin, müvekkili ile davalı arasında hiç bir ticari ilişkiye dayanmayan, işverenlerin işçilerden en başta işe girerken düzenlenmesi istenilen ve hatta zorunlu tutulan, teminat amacıyla imzaladığı senetlerden olduğunu, davalı tarafın hemen hemen her personeline bu gibi senetleri teminat amacıyla imzalatmakta olduğunu, müvekkilinin davalı Şirkete karşı daha yeni işe başladığı tarihte 10.000,00 Euro borçlanmış olmasının mantıken ve hukuken hiçbir tutar yanının olmadığını ileri sürerek davalı tarafından ... .
 
@@ -79,6 +87,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2024/15664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105912000)
+
 Davacı vekili dava dilekçesinde; davalı ile müvekkili davacı arasında iş ilişkisi bulunduğunu ve davacının davalıya ait işyerinde 2016 yılına kadar ücret ve prim karşılığı çalıştığını, işverenin davacıdan işe girişte açık bono düzenlemesini istediğini, davacının da kuyumcu olarak faaliyet gösteren işyerlerindeki yaygın uygulama nedeni ile boş senet olarak tabir edilen imzalı bonoyu işyeri sahibine teslim ettiğini, işten ayrılan davacıya yeniden birlikte çalışma teklifinde bulunan davalının görüşme sırasında işe girerken imzaladığı bonoyu uzatarak doldurmasını istediğini, davacının buna itiraz etmesi üzerine, davalı ve yanında bulunan T.Ç'nin tehdit ve baskıları nedeni ile bonoyu imzalamak zorunda kaldığını, davacının senet lehdarı olarak görünen T.Ç'yi tanımadığını ve aralarında herhangi bir ticari alışveriş de olmadığını ileri sürerek icra takibine konu bono nedeni ile davacının borçlu olmadığının tespitine karar verilmesini ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -95,6 +105,8 @@ Somut olayda davacının, davalıya ait kuyumcu olarak faaliyet gösteren işyer
 
 ## Yargıtay 9. HD 2024/13309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093917300)
+
 Davacı vekili dava dilekçesinde; davalının, müvekkili olduğu Banka nezdinde çalıştığını, bankamatik ikmalleri sırasında zimmetine geçirdiği paralardan dolayı Bankanın zarara uğramış olduğunu, bu nedenle iş sözleşmesinin müvekkili işverence haklı nedenle feshedildiğini, davalı hakkında suç duyurusunda bulunulduğunu ve hakkında ceza davası açılmış olduğunu, davalı borçlunun zimmetine geçirdiği paralar için Erzurum 1.
 
 …
@@ -109,6 +121,8 @@ Ayrıca bazı ticari ve iş uyuşmazlıklarıyla ilgili itirazın iptali, menfi 
 
 ## Yargıtay 9. HD 2024/9901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054733600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -121,6 +135,8 @@ ermesinden bir gün sonra aynı il sınırlarında aynı alanda iştigal eden ra
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117408900)
 
 Davacı vekili; taraflar arasında imzalanan sağlık hizmeti satın alma sözleşmesi kapsamında ameliyatlarda gereksiz malzeme kullanıldığı gerekçesi ile davalı tarafından 29.03.2019 tarihli işlem ile davacı hakkında borç tahakkuku yapıldığını, yazının 10.04.2019 tarihinde tebliğ alındığını, tıbbi malzemelerin hastanede görevli doktorlarca talep edilip ameliyatlarda kullanımlarının gerekli ve uygun görüldüğünü, yazıya konu tıbbi malzemelerin tümünün satışının finansmanının kuruma olduğunun yazıyla sabit olduğunu, kaldı ki tıbbi malzemelerin ameliyatlarda gereksiz kullanıldığına dair kesinleşmiş mahkeme kararı olmadığını, kurum işleminin yerinde olmadığını ileri sürerek; 29.03.2019 tarihli ve 4.900.308 ilgi sayılı işleminin iptali ile davacının davalı Kuruma borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -138,6 +154,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 10. HD 2023/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952775700)
+
 Davalı vekili cevap dilekçesinde özetle; işvereni ... Şekerleme San.
 
 …
@@ -151,14 +169,20 @@ Maddesindeki “6183 sayılı Kanun’un 79/4 üncü maddesinde haciz bildirisi 
 
 ## Yargıtay 5. HD 2022/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734535000)
+
 506 sayılı Sosyal Sigortalar Kanunu'nun 134. maddesinde; “Bu kanunun uygulanmasından doğan uzlaşmazlık, yetkili iş mahkemelerinde veya bu davalara bakmakla görevli mahkemelerde görülür.” hükmü ve 80. maddesinin 6. fıkrasında; “Kurum alacaklarının tahsilinde 21/07/1953 tarih ve 6183 sayılı Kanun'un uygulanmasından doğacak uyuşmazlıkların çözümlenmesinde, alacaklı Sigorta Müdürlüğü’nün bulunduğu yer iş mahkemesi yetkilidir.” hükümleri yer almakta iken, 01/10/2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun 101. maddesinde; “Bu Kanun’da aksine hüküm bulunmayan hallerde, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği” düzenlenmiş, görev konusu açıklanmış olmasına karşın, Kurumun taraf olduğu uyuşmazlıklarda yetkili mahkemenin neresi olacağına dair Kanunda açık bir düzenleme bulunmamaktadır.
 5510 sayılı Kanun'un 88. maddesinin 19. fıkrası ile “Kurumun prim ve diğer alacaklarının tahsilinde, 6183 sayılı Amme Alacaklarının Tahsil Usûlü Hakkında Kanun’un uygulamasından doğacak uyuşmazlıkların çözümlenmesinde Kurumun alacaklı biriminin bulunduğu yer iş mahkemesinin yetkili olduğu” düzenlenmişse de, anılan kesin yetki kuralının uygulanabilmesinin yasal koşulu uyuşmazlığın, Kurum alacaklarının takip ve tahsiline ilişkin olarak 6183 Sayılı Kanun’un uygulanmasından doğmuş bulunmasıdır.
 
 ## Yargıtay 10. HD 2021/12826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695305000)
+
 Davanın açıldığı Adana 2. Asliye Hukuk Mahkemesince yapılan inceleme neticesinde, 24/01/2014 tarih 2011/913-2014/29 sayılı karar ile davacının borçlu olmadığının tespitine, davacının tazminat talebinin reddine dair verilen kararın davalı Kurum tarafından temyiz edilmesi üzerine Yargıtay 17. Hukuk Diresi'nce 18.9.2017 gün ve 2016/5488-2017/7831 sayılı ilamı ile, “İş Mahkemesinin görevli olması nedeniyle dava dilekçesinin görev yönünden reddine karar verilmesi gerekirken işin esasının incelenerek yazılı şekilde hüküm tesisi doğru görülmemiştir” gerekçesiyle bozulmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2020/2304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588329900)
 
 …
 
@@ -167,6 +191,8 @@ Davanın açıldığı Adana 2. Asliye Hukuk Mahkemesince yapılan inceleme neti
 Mahkemece bozma ilamına uyulmasına karar verilerek, davaya Asliye Hukuk Mahkemesi sıfatıyla bakılarak, davanın reddine karar verilmiştir.
 
 ## Yargıtay 10. HD 2020/1999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585283800)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın yargı yolu caiz olması nedeniyle dava şartı yokluğundan usulden reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, Erzurum Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -188,6 +214,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, Erzurum Bölge Adliye Mahkemesi 6. Hu
 
 ## Yargıtay 17. HD 2019/11330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566394000)
+
 Davacı vekili, müvekkili Banka'ya davalı kurum tarafından ... ve ...'nin ... Başkanlığına olan borçları nedeni ile tebliğ edilen haciz yazılarına verilen cevabi yazıların sehven 7 günlük yasal süre geçirilerek davalı kuruma teslim edildiğini, ayrıca haciz yazıları gönderilen borçluların banka nezdinde hiçbir hak ve alacağının bulunmadığını, bu nedenle haciz talebi içeren yazılardaki borçlular için haciz tatbik edilemediğini belirterek, davalı kuruma borçlu olmadıklarının tespitini talep etmiş, prim borçlusu ... ile ilgili dava tefrik edilmiştir.
 
 Davalı vekili, 6183 sayılı Yasa'nın 79. maddesi hükmüne göre kamu borçlusunun 3. şahıslardaki alacak ve haklarına dair hakların haczine ilişkin bildirime 7 gün içinde itiraz edilmediği takdirde borcun 3. şahıs zimmetine geçeceğini belirterek banka tarafından haciz ihbarnamesine süresinde itiraz edilmemesi nedeniyle davanın reddini talep etmiştir.
@@ -202,6 +230,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle usul ve yasaya uygun bu
 
 ## Yargıtay 10. HD 2019/2221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503548100)
+
 Mahkemece, ilamında belirtilen gerekçelerle, davanın kabulüne karar verilmiştir.
 
 …
@@ -213,6 +243,8 @@ Somut olayda dava, idari para cezası nedeniyle borçlu bulunmadığının tespi
 SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/1272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516292000)
 
 Davalı SGK vekili; davacı kurumda kayıtlı işveren ...'ın davalı kuruma olan borçlarının davacı şirketteki alacaklarının haczi yolu ile tahsili amacı ile 6183 sayılı yasaya göre davacı şirkete haciz bildirisi tebliğ edildiğini, davacının yasal süre içerisinde öngörüldüğü şekilde itiraz etmemesi halinde haciz bildirgesine konu alacağın davacı şirketin zimmetinde sayıldığını, davacı kurumun işleminin yerinde olduğunu belirterek açılan davanın reddini savunmuştur.
 
@@ -226,6 +258,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle usul ve yasaya uygun bu
 
 ## Yargıtay 10. HD 2018/10826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465367000)
+
 Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
 
 …
@@ -238,6 +272,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2018/9610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486108200)
+
 Eldeki uyuşmazlığın 6183 sayılı Yasanın 79 maddesinin 4. fıkrasında dayanağını bulan ve bir yıllık süre içerisinde genel mahkemede açılması gereken menfi tespit davası niteliğinde olduğu, sınırlı yetki ile donatılmış iş mahkemesinin görevli olmadığı belirgin ise de, Yargıtay 17. Hukuk Dairesinin 23.05.2012 tarih 2012/2387-6672 Esas-Karar sayılı ilamına uyulara....... Hukuk Mahkemesinin 20.11.2012 tarihli İş Mahkemelerinin görevli olduğundan bahisle verilen görevsizlik kararının temyiz edilmeksizin kesinleşmesi karşısında, işin esasının incelenmesine geçilmiştir.
 
 …
@@ -245,6 +281,8 @@ Eldeki uyuşmazlığın 6183 sayılı Yasanın 79 maddesinin 4. fıkrasında day
 SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2018/9392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453774300)
 
 Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
 
@@ -258,6 +296,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 22. HD 2018/6370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438395700)
+
 Davacı vekili, müvekkili işçinin, davalı asıl işverene.. Restaurantta işletme müdürü olarak çalıştığını, iş sözleşmesinin haksız feshedilmesi nedeniyle işsizlik ödeneğinden faydalanmak için Sosyal Güvenlik Kurumu'na başvurduğunda sigorta yapılmadığını öğrendiği, aylık ücretinin net 2.500,00 TL olup işverence ödenmediğini, sürekli fazla mesai yaptığını belirterek ihbar tazminatı ile fazla mesai, ücret ve işsizlik ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
 
 …
@@ -266,11 +306,13 @@ Davalı vekili; belirsiz alacak davası açılamayacağını, davacının iddia 
 
 …
 
-Somut olayda; davacı 16.08.2011tarihinden 30.06.2012 tarihine kadar davalı işyerinde işletme müdürü olarak görev yapmıştır. Belirtilen dönemde resmi kayıtlarda davacının davalı şirketin ortağı olmadığı, ancak .. 7.Asliye Hukuk Mahkemesinde açılan Ömer Ertekin'in işverene gönderdiği ihtarname nedeniyle borçlu olmadığının tespitine dair menfi tespit davasında verilen iş mahkemelerinin görevli olduğu yönündeki kararının da Yargıtay 13. Hukuk Dairesi'nin 2014/27918 esas 2014/24616 karar sayılı ilamı ile görevli olup olunmadığı konusunda araştırma yapılması gerekçesiyle bozulduğu ve davanın halen derdest olduğu anlaşılmaktadır. O davada verilecek karar bu davanın sonucunu da etkileyeceğinden bekletici mesele yapılarak neticeye göre karar verilmesi gerekirken yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Somut olayda; davacı 16.08.2011tarihinden 30.06.2012 tarihine kadar davalı işyerinde işletme müdürü olarak görev yapmıştır. Belirtilen dönemde resmi kayıtlarda davacının davalı şirketin ortağı olmadığı, ancak .. 7.Asliye Hukuk Mahkemesinde açılan ...'in işverene gönderdiği ihtarname nedeniyle borçlu olmadığının tespitine dair menfi tespit davasında verilen iş mahkemelerinin görevli olduğu yönündeki kararının da Yargıtay 13. Hukuk Dairesi'nin 2014/27918 esas 2014/24616 karar sayılı ilamı ile görevli olup olunmadığı konusunda araştırma yapılması gerekçesiyle bozulduğu ve davanın halen derdest olduğu anlaşılmaktadır. O davada verilecek karar bu davanın sonucunu da etkileyeceğinden bekletici mesele yapılarak neticeye göre karar verilmesi gerekirken yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/5320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423869500)
 
 Davacı, davalının işyerinde işçi olarak çalıştığını, işe girerken kendisinden teminat seneti alındığını, senet karşılığında bir borcu bulunmadığını, ancak senedin doldurularak davalı yanca icra takibine konulduğunu ileri sürerek, borçlu olmadığının tespiti ile davalının haksız ve kötüniyetli takip yapmış olması nedeniyle kötüniyet tazminatına mahkum edilmesini istemiştir.
 

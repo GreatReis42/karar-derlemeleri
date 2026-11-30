@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184200600)
+
 Bu genel açıklamadan sonra, hemen belirtmelidir ki, bono; ödeme vaadi niteliğinde bir kambiyo senedi olup, bağımsız borç ikrarını içerir. Menfi tespit davasında İİK m.72 uyarınca ispat yükü kural olarak davacıda olup paranın sebep davalıya verilmesi lazım gelmediğini ispatlamalıdır. Kıymetli evrak ilişkisinin varlığı halinde ispat yükü açısından değerlendirme yapıldığında: bonoda kural olarak ispat yükü senedin bedelsiz olduğunu iddia eden tarafa aittir. Davacı taraf senedin dava dışı ...'a, ... Mühendislik İnş. San. ve Tic. Ltd. Şti.'ne iade edilsin diye verildiği iddiasında olup, temel olarak bedelsizlik iddiasında bulunmuştur.
 Davacı ispat yükü altında olup, senet illetten mücerret olduğundan ve senet üzerinde nakden yazılı olduğu anlaşılmakla taraflar arasındaki hukuki ilişki senede bağlandığından artık tanık dinlenmesinin mümkün görülmediği, sadece senedin muvazaa iddialarına ilişkin tanık dinlenebileceği, Mahkemece dinlenen tanığın muvazaa iddiasına ilişkin olarak bilgisinin bulunmadığı, sadece senedin hangi amaçla verildiği konusunda bilgisinin olduğu, senedin amaç dışı işlem gördüğü ve Selim'e muvazaa ile verildiği iddiasının ise Selim'e yönelik olarak ispata muhtaç olduğu, davacının senedin iade edilmek üzere ...'a verildiği, ...'ın da davalı ...'e verdiği, Selim'in muvazaalı olarak senedi aldığı iddiasının ticari defter kayıt incelemesi ile ispatlanamayacağı, tanık beyanının yeterli olmadığı, dosya kapsamında muvazaa iddiasını ispatlar yeterli delil bulunmadığı, davacının bononun bedelsiz kaldığını yazılı delille ispatlayamadığı tespit edilmiş, sonuç olarak tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf
 sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -31,6 +33,8 @@ sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi 
 Usûl ve yasaya uygun İstanbul 1. Asliye Ticaret Mahkemesi'nin 23/11/2022 tarih ve 2021/581 E., 2022/966 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184201400)
 
 Davacı vekili dava dilekçesinde özetle; davalı ile müvekkili arasında 21/02/2019 tarihli "beyandır" başlıklı ...'ın şahit olarak imza koyduğu bir belge imzalandığını, söz konusu senette "...’ün hesabından ...’a 08.09.2016 tarihinde 50.000 TL ve 16.09.2016 tarihinde 50.000 TL olmak üzere toplamda 100.000 TL borç gönderilmiştir. İşbu borcun asıl alacaklısı ...’dür. ... 100.000 TL tutarındaki parayı, ...’e elden teslim etmiş ve ...’a gönderilmesini istemiştir." yazılmış ise de söz konusu bedelin müvekkilinin hesabına hiçbir zaman gönderilmediğini, buna rağmen söz konusu çekin icra takibine konu edildiğini beyanla müvekkilinin Küçükçekmece 3.
 
@@ -52,6 +56,8 @@ Usûl ve yasaya uygun Bakırköy 4. Asliye Ticaret Mahkemesi'nin 13/04/2023 tari
 
 ## İstanbul BAM 44. HD 2025/1493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184202000)
+
 Davacılar vekili istinafa cevap dilekçesinde özetle; senedin teminat senedi olduğunun davalı ticari defter ve kayıtları ile sabit olduğunu, bilirkişi tarafından davalı şirket muhasebe yetkilisinden, faktöring işlemlerinde uygulanacak usul ve esaslara ilişkin yönetmeliğin 8/3 maddesi çerçevesinde, vadesinde ödenmeyen alacak için ayrılan karşılık ile ilgili muhasebe kaydının ibraz edilmesi talep edildiğini buna karşılık davalı tarafça davacı şirket nezdinde karşılık ayrılmadığının beyan edildiğini, bu durumun yönetmeliğe aykırı olduğunu, davalının ticari defterlerinde, tarafımıza 16.11.2015 temlikname tarihinde, 2.276.000,00 TL tutarındaki temlik alacağına karşılık yalnızca 1.820.800,00 TL iskontolu ödeme yapıldığını, buna mukabil davalının Eyüp Belediyesinden doğmuş alacaklarından 2.276.000,00 TL'sini 16.11.2015 tarihinde davalı yana temlik ettiğini, ilgili belediye tarafından davalı yana 2.477.523,37 TL ödeme yapıldığını, bu anlamda dava dışı belediyenin temlikname tutarının tamamını 15.01.2018 tarihi itibarıyla ödemiş olduğunu, davalının borçlu belediyeye karşı 2 yıl hiçbir işlem yapmadığını ve gecikmeden dolayı sorumlu olduğunu, davalının sözleşmeyi feshettiği iddiasını
 destekleyen hiçbir delilin dosyada bulunmadığını ve bu nedenle davalının sözleşmeyi feshettiği iddiasının geçerli olmadığını, sözleşmenin iç sayfalarının imzasız olduğunu ve bu sayfalarda yer alan sözleşme maddelerinden borçlu ve kefillerin sorumlu tutulamayacağını, senedin alındığını ve davalı defterlerine kaydedildiği tarihin 16.11.2015 temlik tarihinden 3 gün sonra 19.11.2015 olduğu dikkate alındığında alacağın bu tarih itibarıyla muaccel olmadığının tespit edildiğini, müvevkkilinin alacağını hem iskontolu bir şekilde devretmesi nedeniyle eksik aldığını hem de üstüne icra zoruyla 578.059.32 TL daha ödediğini, bilirkişi raporu ile senedin teminat senedi olduğu ve davalının bunu haksız yere birden fazla kez icraya koyduğunun sabit olduğunu, bunu yaparken de hem ...
 
@@ -69,6 +75,8 @@ A.Ş.’nin alacağı geç veya eksik tahsil etmesi hâlinde bunun sorumluluğun
 Davalı vekilinin istinaf isteminin KABULÜ ile,2- İstanbul 14. Asliye Ticaret Mahkemesi'nin 02/12/2021 tarih, 2017/763 E., 2021/1057 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183751800)
 
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili şirket aleyhine İstanbul Anadolu 24. İcra Dairesi... esas sayılı dosyası ile takip başlattığını, müvekkilinin böyle bir borcu bulunmadığını, müvekkili şirket davacı tarafın vereceği hizmet karşılığı olarak söz konusu çeki boş bir şekilde teminat olarak davacıya verdiğini, müvekkili şirketin, karşılığını alamadığı bir hizmet olmamasına rağmen gerçekte olmayan bir borcu yerine getirmek durumunda kalacağını ve bu durumda karşı taraf sebepsiz zenginleşmiş olacağını, tüm bu nedenlerle açılan davanın kabulü ile İstanbul Anadolu 24. İcra Dairesi...
 
@@ -91,6 +99,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 13/01/2
 
 ## İstanbul BAM 44. HD 2025/1404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182875700)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili tarafından yapılan icra takipleri sonucunda davacı aleyhine açılan tasarrufun iptali davası sebebi ile davacı haksız ve mesnetsiz olarak işbu davayı açtığını, davacı ile müvekkili arasında yapılan ticari ilişki sebebi ile söz konusu senetler davacı tarafından verildiğini, taraflar arasında uzun zamandır devam eden ticari ilişki sebebi ile müvekkili ticari defterlerinde kayıtlı bulunan faturalardaki malı davacıya ...
 
 …
@@ -107,6 +117,8 @@ Davacı keşideci, bonoların davalı lehtar ile aralarındaki ticari ilişki ka
 Davalı vekilinin istinaf isteminin KABULÜ ile;2-İstanbul 4. Asliye Ticaret Mahkemesinin 03/02/2023 tarih, 2021/417 E. 2023/95 K. sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182857700)
 
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın, dava şartı olan mecburi arabuluculuk sürecine başvurup sonuçlandırmadan bu davayı açmış olduğunu, her ne kadar menfi tespit davası için arabuluculuk sürecine başvurulmasının dava şartı olmadığı düzenlenmişse de burada davacı tarafın, davalı müvekkilinden 401.413,70-TL nin %20 si oranında tazminat talep ettiğinden artık arabuluculuğa başvurmanın zorunlu hale geldiğini, bu sebeple davacı tarafın dava şartı olarak arabuluculuk sürecine başvurmadığı için davasının dava şartı yokluğundan reddi gerektiğini, davalı müvekkilinin davacıdan olan kambiyo alacağına ilişkin olarak Bakırköy 9.
 
@@ -132,6 +144,8 @@ Davacı vekilinin istinaf başvurusunun kısmen kabulü ile HMK 353/1-b-2 maddes
 Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- Bakırköy 2. Asliye Ticaret Mahkemesinin 27/12/2022 tarih, 2022/433 E., 2022/1086 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2025/1342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183542800)
 
 10.12.2016 tarih, ... nolu , 31.500,00 TL lik çek nedeni ile başlatılan icra takibi nedeni ile borçlu olmadıklarının tespitine, çek tahsil edilmişse davasının istirdat davasına dönüştürülmesine ve paranın iadesine, karar verilmesini talep ve dava etmiştir.Birleşen davada davalı vekili cevap dilekçesi ile ciro işlemi ile yalnızca çekten doğan haklar ciro edilene devredilmekte, yeni hamil alacağı tahsil yetkisine kavuştuğunu, bu sebeple bozuk olmayan ciro silsilesi ile devredilen çekin hamilinin yetkili olmadığı iddiasında bulunmanın hukuka aykırı olduğunu, ayrıca çekin taraflar arasındaki sözleşme ilişkisinden bağımsız olarak tedavül gördüğünü, davanın muhatabının davalı değil, ticari sözleşmede kimin imzası varsa o kişinin olması gerektiğini, kendisine ancak, çek metninden anlaşılan sebeplerle ödememe definin ileri sürülebileceğini, davacıların hangi sebeple olursa olsun, borçları bulunmadığı iddiasını çekin yetkili hamili olan, ticari ilişkinin tarafı olmayan 3. şahıs konumundaki davalıya yöneltemeyeceğini belirterek; davanın reddini talep ve dava etmiştir.Mahkemece 16/05/2019 tarihli karar ile; asıl dava yönünden; dosya kapsamına sunulan 19/11/2016 tarihli davalı ... ile ihbar
 olunan şirket arasında ... İnşaat A.Ş. Kristalşehir Projesindeki daire giriş çelik kapıları, yangın ve metal kapıları imalatına ilişkin sözleşme yapıldığı, 21/11/2016 tarihli davalı ...' nın ihbar olunan ... şirketine hitaben yazdığı dava konusu çeklerin davalıdan alınması nedeniyle çek bedellerinin alacaklarına istinaden davacıya ödenmesi istemine ilişkin virman talimatı ve ihbar olunanın beyan dilekçesinde muhtemelen davalının kendisi ile sözleşme yapmasını sağlamak amacıyla davacıların kendi çeklerini davalıya verdiklerine ilişkin beyanları nazara alındığında; dava konusu çeklerin davacılardan ... tarafından keşide edildikten sonra diğer davacı ...Ş. tarafından yukarıda belirtildiği üzere davalı ile ihbar olunan ...

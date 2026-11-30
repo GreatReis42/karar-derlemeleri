@@ -253,7 +253,7 @@ Davacı aracı kendisi kullanacak ya da nitelikleri belirlenen ve yeterli person
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361593400)
 
-... Asliye Hukuk Mahkemesince, davacıya ait olan 06 BZ 9510 plaka sayılı aracının davalı tarafından kiralandığı ve bedellerinin ödenmemesi nedeni ile kira alacağının tahsili amacıyla başlatılan takibe itirazın iptali için açılmıştır. Dava kira alacağı ile ilgili olduğundan bu davaya bakma görevi HMK'nın 4/1. maddesi gereğince değerine bakılmaksızın sulh hukuk mahkemesi görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+... Asliye Hukuk Mahkemesince, davacıya ait olan ... plaka sayılı aracının davalı tarafından kiralandığı ve bedellerinin ödenmemesi nedeni ile kira alacağının tahsili amacıyla başlatılan takibe itirazın iptali için açılmıştır. Dava kira alacağı ile ilgili olduğundan bu davaya bakma görevi HMK'nın 4/1. maddesi gereğince değerine bakılmaksızın sulh hukuk mahkemesi görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## Yargıtay 3. HD 2017/7743 K.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638113800)
+
 Yasal dayanağını 2004 sayılı İcra ve İflas Kanunu (İİK)’nun 67. maddesinden alan itirazın iptali davası, alacaklının icra takibine karşı borçlunun yaptığı itirazın iptali ile İİK’nın 66. maddesine göre itiraz üzerine duran takibin devamını sağlamayı amaçlamaktadır. İtirazın iptali davası, müddeabihi; takip konusu yapılmış ve borçlunun itiraz etmiş olduğu alacak olan bir davadır. Mahkeme genel hükümlere göre yapacağı inceleme sonucunda, borçlunun borçlu olduğu kanısına varırsa, borçlunun itirazının iptaline (ve şartları varsa icra inkâr tazminatına) karar verir. Mahkeme, alacaklının takip konusu yaptığı alacağının mevcut olmadığı sonucuna varırsa, itirazın iptali davasının reddine karar verir. Bu ret kararının kesinleşmesi ile alacaklının başlatmış olduğu (ve borçlunun itirazı ile duran) icra takibi iptal edilmiş sayılır.
 
 …
@@ -59,6 +61,8 @@ Bu nedenle mahkemece; birleşen davada hüküm altına alınan alacak üzerinden
 
 ## Yargıtay 3. HD 2025/4984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184494400)
+
 Davacı vekili asıl davada; taraflar arasında yapı denetim ve hizmet sözleşmesinin yapıldığını, sözleşme uyarınca .. İlçesi Bağlıca Mahallesinde bulunan imarın 467 71... parselini teşkil eden taşınmazın denetlenmesi karşılığında ödeme yapılması hususunda anlaşmaya varıldığını, sözleşmeden doğan edimlerini noksansız yerine getirdiğini, ancak davalılar tarafından ödenmesi gereken alacağın ödenmediğinden davalılar hakkında icra takibine girişildiğini, borçluların takibe itiraz ettiklerini beyanla itirazın iptali ile takibin kaldığı yerden devamına ve %40 tan az olmamak kaydı ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -76,6 +80,8 @@ Mahkeme kararının hüküm fıkrasının 1 numaralı bendinde yer alan "104.897
 
 ## Yargıtay 3. HD 2025/4537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182595100)
+
 Davacı vekili, müvekkilinin davalı ile aralarındaki ödünç sözleşmesi gereği, kendi banka hesabından davalının banka hesabına 07/10/2021 tarihinde "Borç verme" açıklamasıyla 300.000,00TL, 07.10.2021 tarihinde "Borç Veriyorum" açıklamasıyla 244.850,00 TL, 15.11.2021 tarihinde "Emanet verme" açıklamasıyla 84.950,00 TL olmak üzere toplam 629.800,00TL para gönderdiğini, davalının ödünç olarak aldığı parayı ödememesi üzerine Kayseri Genel İcra Dairesinin 2022/14524 Esas sayılı dosyasında ilamsız icra takibi başlattığını ve ödeme emrinin davalıya 17.03.2022 tarihinde tebliğ edildiğini, takibin itiraz üzerine durduğunu, ödeme emrinin tebliğinin TBK m.392 hükmü kapsamında paranın istenmesi niteliğinde olduğunu, bu tarihten itibaren 6 haftalık süre geçtiğini ileri sürerek 629.800,00 TL'nin temerrüt tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -91,6 +97,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla, İ
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094538500)
 
 Davacı vekili dava dilekçesinde; davalı tarafın satın aldığı hizmet ve malzeme için 29 adet fatura ile toplam 1.598.374,00 TL borçlu olduklarını, borcun vadesinde ödenmemesi üzerine alacağın tahsili amacıyla başlatılan İzmir 16.
 
@@ -109,6 +117,8 @@ Davalı vekili cevap dilekçesinde; 488 sayılı Damga Vergisi Kanunu'nun 1 no'l
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2023/6870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003972400)
 
 Davacı vekili dava dilekçesinde; davacının müşterisi olan dava dışı firmanın hesabından davalının hesabına 10.000,00 USD transfer edilmesi gerekirken yanlışlıkla 100.000,00 USD transfer edildiğini, davalının havale edilen parayı hesaptan çektiğini, davalının yanlışlıkla fazla ödenen 90.000,00 USD'yi iadeye yanaşmaması üzerine davalı aleyhine icra takibi yapıldığını, davalı tarafından takibe haksız olarak itiraz edildiğini ileri sürerek itirazın iptalini, icra inkar tazminatına karar verilmesini ayrıca haksız fiil tarihinden takip tarihine kadar icra takibinde talep edilmeyen faiz bedeli olarak 7.075,00 USD'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -132,6 +142,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2023/3388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003210800)
+
 Davacı vekili; davacının davalı şirket ile yaptıkları emlak satış sözleşmesi gereğince üzerine düşen yükümlülüğü yerine getirerek ödemelerini yaptığını, ancak davalının üzerine düşen yükümlülükleri yerine getirmediğini, bunun üzerine davalı hakkında ... İcra Müdürlüğünün 2020/2235 E. sayılı dosyası ile icra takibine başlanıldığını, davalının haksız itirazı sonucunda takibin durdurulmasına karar verildiğini, haksız itirazın iptali ile takibin devamına ve davalının avans faiziyle birlikte icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -148,6 +160,8 @@ gönderildiğinin kabul edildiği dikkate alındığında davalının istinaf se
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939063200)
 
 Davacı vekili dava dilekçesinde; davacının yemek fabrikası olduğunu ve davalı ...Ş.'nin personeli için bu fabrikadan yemek satın aldığını, fakat bedelini ödemediğini, bu nedenle 8 adet fatura ve 2.500,00 TL bedelli bono nedeniyle davalı ...Ş.'ye yönelik takip başlatıldığını, ancak bu şirketin davalı Soylu İplik A.Ş.’ye devredildiğinin öğrenildiğini, iş yerini devralan diğer davalı şirketin borçtan müşterek ve müteselsil olarak sorumlu olduğunu iddia ederek itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiş, ıslah dilekçesi ile talebini toplam 15.800,20 TL alacağının davalılardan müştereken ve müteselsilen tahsili olarak değiştirmiştir.
 
@@ -170,6 +184,8 @@ Davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile mahkeme kararının 
 
 ## Yargıtay 9. HD 2022/18194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860251900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Dışişleri Bakanlığı Konsolosluk İşleri Genel Müdürlüğü nezdinde davalı Şirket işçisi olarak çalıştığını, ... sözleşmesinin 28.02.2018 tarihi itibarıyla davalı işveren tarafından haksız ve bildirimsiz olarak feshedilmesi üzerine işe iade talepli dava açtığını, ... 26. ... Mahkemesinin 2018/90 Esas sayılı dosyası ile yargılaması yapılan davanın kabulle sonuçlandığını, ...
 
 …
@@ -185,6 +201,8 @@ Diğer taraftan itirazın iptali davasında icra inkar tazminatına karar verile
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/7138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821436900)
 
 Davacı; davalıdan 15/08/2012 tarihinde 29.000 TL bedelle araç satın aldığını, araç için davalıya 5.000 TL ve 24.000 TL bedelli iki adet senet verdiğini, davalının senet bedelleri ödendiğinde aracı adına tescil ettirmeyi taahhüt ettiğini, senet bedellerini vadesinde ödediğini, ancak davalının aracı adına tescil ettirmediğini, bu sırada aracın pert olduğunu öğrendiğini, ayrıca araca 3.000 TL masraf yaptığını ve davalı aleyhine başlatılan bir icra takibi sonucu aracın kendisinden alındığını ileri sürerek, ödediği araç bedelinin iadesi için başlattığı takibe vaki itirazın iptalini ve lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -202,6 +220,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz i
 
 ## Yargıtay 11. HD 2022/4197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790157500)
+
 Davacı vekili, davalının temsilcisi bulunduğu dava dışı şirketin dava dışı bankaya kredi sözleşmesinden kaynaklanan borcuna müvekkilinin, davalının ve dava dışı ...'un müşterek borçlu müteselsil kefil olduklarını, kredi borcunun ödenmemesi üzerine borcun müvekkili ve dava dışı ... tarafından 1/2 oranında paylaşılarak ödendiğini, müvekkilinin yaptığı ödemenin 1/3'nün davalıdan tahsili için girişilen takibe davalı tarafından itiraz edildiğini ileri sürerek, icra takibine itirazın iptalini talep ve dava etmiş; yargılama aşamasında ıslah dilekçesiyle alacak talebinde bulunmuştur.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -215,6 +235,8 @@ Tarafından tesis edilmemiş olduğunun, asıl borçlu ile davacı kefil arasın
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2021/12648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723306400)
 
 Davacı; davalının bankadan çektiği 5.000 TL bedelli ihtiyaç kredisine kefil olduğunu, davalı ödeme yapmaması nedeniyle krediyi ödemek durumunda kaldığını, ödediği miktara ilişkin takip başlattığını, davalının haksız olarak itiraz ettiğini ileri sürerek; takibe vaki itirazın iptaline ve davalının icra inkar tazminatına mahkum edilmesini, 7.734,16 TL toplam alacağın ödeme yaptığı 28/03/2011 tarihinden itibaren yasal faizi ile birlikte tahsilini talep etmiştir.
 
@@ -231,6 +253,8 @@ Dosyadaki bilgi ve belgelerden; davacının 7.734,16 TL asıl alacak ve 2.717,55
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, HUMK'nın 428. maddesi gereğince hükmün ikinci bentte açıklanan nedenlerle hükmün davacı yararına, üçüncü ve dördüncü bentlerde açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617838100)
 
 Prof. Dr. Süha Tanrıver, özel bir dava şartının genel bir dava şartına dönüştürülme gayretinin sağlıklı ve doğru bir yaklaşım biçimi olmadığına dikkat çekerek, itirazın iptali davasının takip prosedürünün bütünü içinde yer alan, esas itibariyle onun ayrılmaz bir parçasını oluşturan ve takibin işleyişini sağlamaya yönelmiş bulunan bir dava konumunda bulunduğu için dava şartı arabuluculuk kurumunun kapsamı dışında kalacağını, itirazın iptali davasının, hukuki niteliği itibariyle, sadece borçlunun, itirazının iptali ve takibin devamına karar verilmesiyle icra inkâr tazminatına çarptırılmasını hedefleyen bir tespit davası olduğu yönündeki düşünce kabul edilecek olursa, dava zaten bir alacak davası olma kimliğinden tümüyle soyutlanacağı için, yapılmış bulunan bu çözümlemeye, daha kolaylıkla ulaşılabileceğini belirtmiştir (Prof. Dr. Süha Tanrıver; Dava Şartı Arabuluculuk Üzerine Bazı Düşünceler: TBB Dergisi 2020 \[147] Mart-Nisan,Yıl:32, s:123).
 

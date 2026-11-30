@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/18938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814156200)
+
 Davacı; davalı bankayla dava dışı ... arasında akdedilen genel kredi sözleşmesinde kefil bulunduğundan bahisle aleyhine girişilen takibe itiraz etmesi sonucu takibin durduğunu ve davalı banka tarafından ... 2. Asliye Hukuk Mahkemesinde itirazın iptali davası açılmış ise de dava dışı asıl borçluyu tanımadığını başka bir şahıs kefil olduğu sırada takibe konu sözleşmenin de kendisine farkında olmadan imzalatıldığını düşündüğünü belirterek kredi sözleşmesinden dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -32,12 +34,16 @@ Yanlar arasında aynı konudaki uyuşmazlıkla ilgili olarak davalı banka taraf
 
 ## Yargıtay 19. HD 2012/18490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810587600)
+
 Davacı vekili, müvekkilinin davalılara bir borcu bulunmadığı halde davalılardan müvekkilinin eşi ... ile ...’ın anlaşmaları sonucunda davalı ...’un müvekkili imzasını taklit etmek suretiyle 23.000 TL’lik bir adet çek ile her biri 3000’er TL olan toplam 30.000 TL tutardan on adet bonoyu keşide ettiğini, bu senetler ve çekin davalı ... tarafından müvekkili aleyhine iki ayrı takibe konu edildiğini ve usulsüz tebligatlarla bu takiplerin kesinleştiğini akabinde müvekkili adına kayıtlı taşınmazın satışının gerçekleştirilerek davalılardan . adına tescil edildiğini, bu davalının da kötü niyetli olup diğer davalılarla birlikte hareket ettiğini belirterek takiplerin iptaline, çek ve bonolardan dolayı müvekkilinin davalılara borçlu bulunmadığının tespitine, tapu kaydının iptaliyle müvekkili adına tesciline karar verilmesini talep ve dava etmiştir.Davalılardan ... davacı iddialarının doğru olmadığını bildirmiştir.Davalı ... vekili, davacı iddialarının doğru olmadığını bildirerek, davanın reddi gerektiğini savunmuştur.Diğer davalı.ise husumet itirazında bulunmuş ve davanın reddini savunmuştur.Mahkemece; davaya konu iki ayrı icra dosyasında davalılardan sadece ...’ın alacaklı sıfatı bulunduğu,
 diğer iki davalının alacaklı konumunda olmadığı ve davanın menfi tespit davası niteliğinde bulunduğu gözetilerek davalı ... yönünden davanın ayrılarak ayrı bir esasa kaydedilmesine, diğer davalılar bakımından ise bu davalılara pasif husumet düşmediğinden bahisle dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
-Kambiyo senedine karşı menfi tespit davası kambiyo senedinin lehtarı, cirantaları ve hamiline karşı açılabilir. Keşideci açtığı menfi tespit davasında lehdara borçlu olmadığını, ciranta ve hamilin kambiyo senedini keşidecinin zararına bilerek ciro yoluyla devraldığını ispat etmesi gerekir. Davacı kambiyo senedinin cirantası ve hamiline karşı bu davayı açtığına göre ciranta yönünden davanın husumetten reddi isabetsiz olduğu gibi, cirantalar ile hamile karşı birlikte dava açılması usul ve yasaya uygun olduğundan hamil yönünden tefrik kararı verilmesi de doğru değildir. Öte yandan davacının takip sonucu taşınmazı satın alan Fayik Kılıç aleyhine husumet yöneltmesi de mümkündür. Mahkemece bu yönler gözetilerek bütün deliller toplanıp varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken yazılı şekilde hüküm tesisinde isabet görülmemiştir.SONUÇ:
+Kambiyo senedine karşı menfi tespit davası kambiyo senedinin lehtarı, cirantaları ve hamiline karşı açılabilir. Keşideci açtığı menfi tespit davasında lehdara borçlu olmadığını, ciranta ve hamilin kambiyo senedini keşidecinin zararına bilerek ciro yoluyla devraldığını ispat etmesi gerekir. Davacı kambiyo senedinin cirantası ve hamiline karşı bu davayı açtığına göre ciranta yönünden davanın husumetten reddi isabetsiz olduğu gibi, cirantalar ile hamile karşı birlikte dava açılması usul ve yasaya uygun olduğundan hamil yönünden tefrik kararı verilmesi de doğru değildir. Öte yandan davacının takip sonucu taşınmazı satın alan ... aleyhine husumet yöneltmesi de mümkündür. Mahkemece bu yönler gözetilerek bütün deliller toplanıp varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken yazılı şekilde hüküm tesisinde isabet görülmemiştir.SONUÇ:
 
 ## Yargıtay 12. HD 2012/16890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61182800)
 
 İİK'nun 72. maddesinin 1. fıkrasına göre borçlu icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir. Aynı maddenin 5. fıkrasında; davanın borçlu lehine hükme bağlanması halinde; “... Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötüniyetli olduğu anlaşılırsa talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar haksızlığı anlaşılan takip konusu alacağın %40'ından az olamaz” hükmü yer almaktadır.
 
@@ -52,6 +58,8 @@ Mahkemece, ilama uygun olarak yapılmış icra takibine yönelik iptal isteminin
 
 ## Yargıtay 19. HD 2012/15926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819241300)
+
 İİK'nın 89/3. maddesine göre “Üçüncü şahıs, haciz ihbarnamesinin kendisine tebliğinden itibaren yedi gün içinde itiraz etmezse, mal yedinde veya borç zimmetinde sayılır ve kendisine gönderilen haciz ihbarnamesine süresinde itiraz etmediği, bu nedenle de malın yedinde veya borcun zimmetinde sayıldığı ikinci bir ihbarname ile bildirilir. Bu ikinci ihbarnamede ayrıca, üçüncü şahsın ihbarnamenin kendisine tebliğinden itibaren yedi gün içinde ikinci fıkrada belirtilen sebeplerle itirazda bulunması, itirazda bulunmadığı takdirde zimmetinde sayılan borcu icra dairesine ödemesi veya yedinde sayılan malı icra dairesine teslim etmesi istenir. İkinci ihbarnameye süresi içinde itiraz etmeyen ve zimmetinde sayılan borcu icra dairesine ödemeyen veya yedinde sayılan malı icra dairesine teslim etmeyen üçüncü şahsa on beş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması, aksi takdirde zimmetinde sayılan borcu ödemeye veya yedinde sayılan malı teslime zorlanacağı bildirilir.”
 
 Görüldüğü gibi 3. haciz ihbarnamesinin tebliğinden itibaren anılan yasa hükmü uyarınca 15 günlük süre içerisinde menfi tespit davası açılmaması halinde borcun ödenmesi yasal bir zorunluluk olarak hükme bağlanmıştır. Davacının zimmetinde sayılan borcu ödedikten sonra İİK'nın 89/5. maddesi uyarınca ödemek zorunda kaldığı paranın iadesi istemi ile dava açabileceği kuşkusuzdur. Zira anılan yasa hükmünde; “her halde üçüncü şahıs, borçlu ile kötü niyetli alacaklıya karşı dava açarak ödemek zorunda kaldığı paranın veya teslim ettiği malın iadesini isteyebilir” denilmektedir.
@@ -62,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz eden davalı ... vekilinin temyi
 
 ## Yargıtay 19. HD 2012/14953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809135700)
+
 Davalı vekili, bonoda tahrifat olmadığını belirterek davanın reddini istemiştir.
 
 Mahkemece iddia, cevap, bilirkişi raporu ve toplanan deliller doğrultusunda takibe konu bononun miktar kısmında tahrifat yapıldığı, asıl miktarın 1.500 TL.olduğu, bunun da 500 TL.sinin ödendiği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -71,6 +81,8 @@ Dava İİK.nun 72.maddesine dayalı menfi tespit davasıdır. Menfi tespit daval
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/10713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054644500)
 
 Davacı vekili, dava dilekçesinde, müvekkilinin davalının mülkiyetinde bulunan fuar sergi salonlarında kiracı olduğunu, davalı kiralayan tarafından ihtiyaç nedeniyle açılan tahliye davasının kabulle sonuçlanması üzerine davacının 1-5-6 ve 7 No'lu sergi salonlarından 24.12.2008 tarihinde icra marifeti ile tahliye edildiğini, bu tarihten sonraki dönem için kira borçları olamayacağını belirterek , bu dönem kira paralarına ilişkin davacı hakkında yapılan icra takibinden dolayı borçlu olmadığının tespitini talep etmiştir. Davalı vekili, davacının icra takibine süresinde itiraz ettiğini ve takibin durduğunu, itirazın hükümden düşürülmesi amacıyla itirazın iptali davası açtıklarını, bu aşamada kiracının menfi tespit istemekte hukuki yararının olmadığını belirterek, davanın reddine karar verilmesini savunmuştur.
 
@@ -85,6 +97,8 @@ SONUÇ:Yukarıda açıklanan nedenrle temyiz itirazlarının kabulü ile 6100 sa
 
 ## Yargıtay 7. HD 2012/8396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108191800)
+
 Bir an için davacı ...'ın muris ...'nin külli halefi sıfatıyla takip borçlusu olduğu düşünülse dahi, takip tarihinde ölü olan muris ... hakkında açılan takip usulsüz bir takip olduğundan, davacı ...'ın usulsüz takip nedeniyle borçlunun külli halefiyetinden söz edilemez. O halde takipten sonra açılan menfi tespit davasında hukuki yararı bulunmayan davacı ...'ın davasının, aktif husumet ehliyeti yokluğundan red edilmesi gerekirken yazılı şekilde ...'ın davasının da kabulü yoluna gidilmesi bozmayı gerektirmiştir.
 
 …
@@ -93,6 +107,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle kararın
 
 ## Yargıtay 15. HD 2012/7734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517213000)
+
 Davacı arsa sahibi tarafından ... 3. Asliye Hukuk Mahkemesi’nin 2006/339 Esas sayılı dosyası ile sözleşme dışı yapılacak işlerin bedelleri olarak yüklenici şirkete 45.000,00 TL’lik senet verildiği, ancak bu miktarda fazla iş yapılmadığı iddiasıyla menfi tespit davası açıldığı, bu dosyanın menfi tespit dosyası ile birleştirildiği, daha sonra ayrıldığı anlaşılmıştır. Menfi tespit davasına konu olan sözleşme dışı yapılan işlerin yapım süresinin bu dosyada dava konusu gecikme tazminatının süresine etkisi olacağından, menfi tespit davası halen derdest ise HUMK’nın 45, temyiz incelemesinin yapıldığı sırada yürürlükte olan HMK’nın 166. maddesi uyarınca dosyaların birleştirilmesi gerekir. Belirtilen menfi tespit davası karara çıkmış ise, o dosyada belirlenecek sözleşme dışı işlerin yapılmaları için gerekli sürenin, süreye etkisinin menfi tespit dosyasındaki belirlemeler dikkate alınarak tespit edilmesi zorunludur. Mahkemece bu konular dikkate alınmadan ayırma kararı verilip, bu dosyanın karara çıkartılması da doğru olmamıştır.
 
 …
@@ -100,6 +116,8 @@ Davacı arsa sahibi tarafından ... 3. Asliye Hukuk Mahkemesi’nin 2006/339 Esa
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı yüklenici şirketin sair temyiz itirazlarının reddine, 2, 3 ve 4. bentleri uyarınca kararın davalı yüklenici şirket yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/6997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808237700)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -112,6 +130,8 @@ Bu durumda davacı borçlu olmadığı halde ödemek mecburiyetinde kaldığı p
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/5693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998831800)
 
 Dava, muvazaa nedeni ile tasarrufun iptali istemine ilişkindir.
 
@@ -133,6 +153,8 @@ Sonuç olarak, İİK'nun 277 ve devamı maddelerindeki koşullar oluşmadan aç�
 
 ## Yargıtay 19. HD 2012/4915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812501000)
+
 Dava, davalı tarafından, davacıya ait sayacın eksik tüketim kaydettiği tespitine dayalı olarak geçmişe dönük düzenlenen ek tahakkuk faturası nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
 Davalı vekili, yapılan işlemin mevzuata uygun olduğunu bildirerek davanın reddini savunmuştur.
@@ -149,9 +171,13 @@ SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz 
 
 ## Yargıtay 12. HD 2012/4332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62021000)
+
 Takibin dayanağı olan ilamın İİK'nun 72. maddesinde düzenlenen menfi tespit davasının devamı niteliğinde olan istirdat davasına ilişkin olmayıp, genel hükümlere göre müstakilen açılan istirdat davasına ilişkin olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438.
 
 ## Yargıtay 19. HD 2012/4075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806773800)
 
 Davacı vekili, müvekkilinin toptan gıda ve gıda ürünleri ve sair emtialar alanında satış ve pazarlama işi ile iştigal ettiğini, hırsızlık sonucu müvekkiline ait çeklerin çalındığını, dava konusu çekin davalı şirket tarafından takas bankasına ibraz edildiğini, ancak keşideci imzasının benzememesi nedeniyle işlem yapılmadan iade edildiğini ileri sürerek çekten dolayı borçlu olmadığının tespitine, çekin iptaline ve %40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -164,6 +190,8 @@ Mahkemece, davalı hamilin çeki kötü niyetli veya ağır kusurlu olarak ele g
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2012/1012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78927800)
 
 Davacı, davalı Z. F. tarafından aleyhine icra takibi yapıldığını, icra takibinin iptali ve borcunun olmadığının tespiti için davalı Z. aleyhine menfi tespit davası açtığını, fakat bu davanın devamı sırasında Z.'nin icra takibini devam ettirerek 140 ada 99 parsel sayılı taşınmazı satışa çıkartarak alacağına karşılık icra yoluyla aldığını, daha sonra da yakın arkadaşı olan diğer davalı N. A.'a muvazaalı olarak devrettiğini, Z. ve N.'nin birlikte hareket ettiklerini ileri sürüp, tapu kayıtlarının iptali ile adına tescilini istemiştir.
 
@@ -185,6 +213,8 @@ Davacının, temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nede
 
 ## Yargıtay 11. HD 2011/17257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040982700)
+
 Davacı vekili, müvekkilinin 6 yıldır ERİNOKS ticaret ünvanı ve markası ile hizmet verdiğini, davacının tanıtım işaretine yoğun emek ve maddi harcama yaparak ayırtedicilik kazandırdığını, davalıların yıllarca suskun kaldıktan sonra müvekkili şirkete keşide ettiği ihtarname ile marka hakkına tecavüz edildiği iddiasında bulunduğunu, oysa yıllardır sessiz kalarak hak kaybına uğranıldığını, davalıların iyiniyet kurallarına aykırı davranışının haksız rekabet oluşturduğunu ileri sürerek, davacının ticari işlerine yönelik olarak yanlış, yanıltıcı ve lüzumsuz yere incitici beyanlarla ihtarname keşide etmek suretiyle ortaya konulan muarazanın giderilmesine, bu yolla vaki haksız rekabetin men'ine, karar özetinin trajı yüksek bir gazetede ilanına karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, yetki itirazında bulunmuş, müvekkillerinin uzun yıllardır faaliyet gösteren, sektörlerinde önde gelen firmalar olduklarını, ERİNOKS ticaret ünvanını kullananan davacı firmanın sadece Ankara'da faaliyet göstermesi nedeniyle müvekkil firmaca farkedilmediğini, durumun öğrenilmesi üzerine düzenlenen ihtarnamenin davacıya gönderildiğini, davalıların markası ile davacının ibaresinin fonetik ve okunuş bakımından aynı, görsellik bakımından da yakın olması nedeniyle ihtarlarının haklı olduğunu savunarak davanın reddini savunmuştur.
@@ -204,6 +234,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle yerel mahkemece verile
 
 ## Yargıtay 12. HD 2011/16622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62772100)
+
 Mahkemece, menfi tespit davasının açıldığı Asliye Hukuk Mahkemesince icra takibinin durdurulması yönünde herhangi bir karar verilmediğinden bütün sürelerin işleyeceği, dolayısıyla bu aşamada haciz düştüğünden bahisle satışa ilişkin talebin reddi yolundaki 02/ 12 /2010 tarihli memur muamelesinin doğru olduğu gerekçesiyle şikâyetin reddine karar verilmiştir.
 
 Türk Ticaret Kanununun 662. maddesinde zamanaşımının hangi hallerde kesileceği belirtilmiştir. Anılan maddede mücerret dava açılmasından söz edilmekte olup, bu davanın kimin tarafından açılacağı hususunda bir açıklık bulunmamaktadır. Borçlunun açacağı menfi tespit davasında, alacaklı durumundaki davalı, iddiasını def’i yolu ile ileri sürdüğü için borçlunun açtığı bu dava zamanaşımını keser (HGK.nun 22.02.1984 T. 1981/11-716 E. – 1984/141 K.) (HGK.nun 20.11.1996 tarih ve 1996/12-654 e. – 1996/805 K.).
@@ -213,6 +245,8 @@ Menfi tespit davasının, takip öncesi veya sonrası açılmış olması zamana
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/14251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810530200)
 
 Davalı vekili, davacının davasını imza inkarı ve tebligatların geçersizliği hukuki sebeplerine dayandırdığını, bu nedenle dava açma süresinin ödeme emrinin tebliğinden itibaren başlayan (1) yıllık süre ile sınırlı olduğunu, davacının davayı süresinde açmadığını, icra dosyasının infazen işlemden kaldırıldığından dava açmakta hukuki yarar bulunmadığını yapılan tebligatların usulüne uygun olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -225,6 +259,8 @@ Davacı, dava dilekçesinde davalıya borçlu olmadığının tespitini talep et
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/7717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810397500)
 
 Mahkemece asıl dava yönünden, davacının mal satım amacıyla davalı ... Mak.San.AŞ.’ye verdiği çeklerin mal teslimi olmadığından bedelsiz kaldıkları, ancak dava dışı 3.kişilere davacı tarafından ödenen çek bedellerinin istirdadı şartlarının oluşmadığı, birleşen dava yönünden ise, davalıların factoring şirketleri olup, ...
 
@@ -239,6 +275,8 @@ Somut olayda davacının davalı elinde bulunan çeklerden dolayı borçlu olmad
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle asıl dava yönünden, (2) nolu bentte açıklanan nedenlerle birleşen dava yönünden davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/7034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812652300)
 
 Davalı vekili, yetki itirazında bulunmuş, bununla birlikte müvekkilinin iyiniyetli üçüncü kişi olduğunu belirterek davanın reddini istemiştir.
 

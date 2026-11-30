@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915620500)
+
 Davacı tarafından müvekkili şirkete usulüne uygun bir başvuruda bulunulmadığından davanın usulden reddedilmesi gerektiğini, HMK madde 114/2’den atıfla KTK madde 97 hükmü gereği yargı yollarına başvurmadan önce davacıların sigorta şirketine başvuru yapma zorunluluğunun bir dava şartı olduğunu, dosyada mevcut bilirkişi raporuna itiraz dilekçelerinde belirttikleri üzere, Kaza Tespit Tutanağının taraflarına tebliğ edilmediğinden ve uyap sisteminde de bulunmadığından söz konusu iddiaların denetiminin mümkün olmadığını, poliçenin düzenleme tarihi ve kazanın gerçekleştiği iddia olunan tarih arasında sadece 1 gün olmasının kazanın poliçe düzenleme tarihinden önce gerçekleştiği hususunda şüphe uyandırdığını, trafik ihtisası bulunmayan makine mühendisi bilirkişi tarafından tespit edilen sigortalı aracın kusur oranının gerçeğe uygun tespit edilmemiş olup yerel mahkemece dosyanın Adli Tıp Trafik İhtisas Dairesine gönderilmesi taleplerinin değerlendirilmeden hüküm kurulmasının hatalı olduğunu, müvekkili şirkete usulüne uygun başvuru yapılmadığından faizin takip tarihinden değil dava tarihinden itibaren işletilmesi gerektiğini, yeterli incelemeye haiz olmayan bilirkişi raporunda tespit edilen
 hasar bedelinin fahiş olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuan tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 12. HD 2023/1002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911235900)
+
 …
 
 : Dava, sigorta riskinin gerçekleşmesi sonucu sigortalıya ödenen hasar bedelinin rücuen tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. Davacı takip alacaklısı tarafından, davalı takip borçluları hakkında İstanbul ... İcra Müdürlüğü'nün ... sayılı dosyası ile 08/11/2021 tarihinde, davalılar aleyhine, taşıma poliçesine dayanarak, 18.373-euro asıl alacak üzerinden ilamsız icra takibi başlatılmıştır. 2004 sayılı İİK'nın 4949 sayılı Kanunun 12. Maddesi ile değiştirilen 58/3. Maddesinde, alacağın veya istenen teminatın Türk parasıyla tutarı ve faizli alacaklarda faizin miktarı ile işlemeye başladığı gün, alacak veya teminat yabancı para ise alacağın hangi tarihteki kur üzerinden talep edildiği ve faizinin takip talebinde gösterilmesi gerektiği düzenlenmiştir. Aynı durum, İİK.nun 60/1. maddesi gereğince ödeme emri için de söz konusudur. Yabancı para alacağın karşılığı TL’nın gerek takip talepnamesinde gerekse ödeme emrinde gösterilmesi yasaca zorunlu kılınmıştır.İtirazın iptali davalarında usulüne uygun bir icra takibinin bulunması dava şartıdır.
@@ -47,6 +51,8 @@ Ancak, aynı sebebe dayalı olarak dava usulden red kararı verildiği gözönü
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/02/2023 tarihli 2022/194 Esas - 2023/119 Karar sayılı kararının, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; İtirazın iptali davasının özel dava şartı yokluğundan usulden reddine …
 
 ## İstanbul BAM 53. HD 2023/885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953032500)
 
 Asliye Ticaret Mahkemesi'nin 2014/136 E. sayılı dosyasına konu itirazın iptali davasına konu alacaklarının dosyaya sundukları deliller incelenmeden tanzim edilen bilirkişi raporlarına dayanılarak usul ve yasaya aykırı şekilde reddedildiğini, bu davaya konu fatura alacağının cezai şart alacağı haricindeki kalemlerinin; karşı taraf personelinin sözleşmeye aykırı olarak müvekkili şirketçe karşılanmış olan masrafları, iş sağlığı ve güvenliği ekipmanlarında karşı tarafın eksik olması nedeni ile yapılan ekipman alım masrafları, sözleşme kapsamında sarf malzemelerinin karşı tarafa ait olmasına rağmen müvekkili şirket deposundan bu malzemeleri alan karşı tarafa kesilen sarf malzemesi bedelleri, karşı tarafın özensiz imalatı sonucu oluşan zarar bedellerinin karşı tarafa rücu edilmesi, karşı taraf personeline sağlanan ve fakat karşı taraf yükümlülüğünde olan ilaç ve sağlık harcamalarının rücusuna, KKTC sigorta kurumuna karşı taraf adına, karşı taraf çalışan personeline istinaden ödenen sigorta primlerinin sözleşme gereği rücusuna ilişkin olduğunu, sözleşme hükümlerine göre açıkça davacı/b.davalı tarafça karşılanması gereken bu masraflara ilişkin taleplerinin kabul görememesinin usul ve
 yasaya aykırı olduğunu, bu alacak kalemlerinden, Sözleşmenin 16 ve 11.10 maddesi gereği tahakkuk ettirilen 21.178,11-TL +KDV ile sözleşmenin 11.6 maddesi gereği tahakkuk ettirilen 1.471,69-TL+KDV'lik alacak taleplerinin varlığı veya yokluğu hususunda bilirkişi raporlarında hiçbir inceleme yapılmadığı gibi kararda da bu hususta hiçbir değerlendirme bulunmadığını, sözleşme hükümleri kapsamında, davaya dayanak faturada ... no.lu kesinti icmali 21.178,11-TL ile ... no.lu kesinti icmali 1.471,69-TL kalemler 11 ayrı gruba bölünerek liste ve ekindeki dayanak tutanak, belgeler ve fotoğraflar ile delillendirilmiş şekilde mahkemenin dikkatine sunulduğunu, ilgili tabloda belirtildiği üzere ve sözleşmenin anılan maddeleri gereği, İşçi Sağlığı ve Güvenliği Teçhizatı, İlaç, Uçak Bileti, konaklama, internet, telefon, sözleşme gereği davalı şirkete ait olan malzemeler, sarf malzemeleri, müvekkiline iade edilmeyen iş güvenliği malzemeleri vb. masraflar müvekkili şirket tarafından karşılanmak suretiyle, karşılıkları davalı şirkete, davaya dayanak fatura ile tahakkuk ettirildiğini, ilgili icmallerin ekindeki faturalar ile bu rücû kalemleri ispatlanmış olup bu belgelerin dosyaya sunulduğunu, bunların
@@ -59,6 +65,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin isti
 
 ## İstanbul BAM 8. HD 2023/810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898532100)
+
 İcra Müdürlüğünün ... Esas sayılı takip dosyasına yaptığı itirazın iptali ile takibin, takipte talep edilen 18.045,10 TL asıl alacak ile 3.015,41 TL işlemiş faiz üzerinden devamına, devamına karar verilen alacağa takip tarihinde geçerli olan yıllık %19,50 oranında avans faizi oranının uygulanmasına" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur. Davalı vekilinin istinaf nedenleri; araç sürücüsünün tam kusurlu olduğu iddiasına ilişkin herhangi bir inceleme yapılmadığı, bilirkişi raporu alınmadığı, hükme esas alınan bilirkişi raporunun yetersiz olduğu, icra takibinden evvel kendisine herhangi bir bildirimde bulunulmadığı, ekspertiz raporunun tebliğ edilmediği, bildirimde bulunulmamasına rağmen ödeme tarihinden itibaren faiz işletilmesinin hukuka aykırı olduğu, davanın Küçükçekmece 3.
 Asliye Hukuk Mahkemesi'nce verilen görevsizlik ilamı üzerine bakılmasına rağmen müvekkili lehine vekalet ücreti ve yargılama giderine hükmedilmemesinin hatalı olduğu hususlarına ilişkindir.Dava, zorunlu mali mesuliyet sigorta poliçesinden kaynaklanan rücuen tahsili talebi ile başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.Zorunlu Mali Sorumluluk Sigortası'nda, sigortacının rücu hakkı, KTK'nin 95/2 maddesi ile ZMSS poliçesi genel şartlarında düzenlemeye tabi tutulmuştur.
 ZMSS Poliçe Genel Şartlarının B.4 maddesinde düzenlenen ağır kusur veya kasıt hali, oto yarışına katılma, ehliyetnamesiz motorlu araç kullanmak, uyuşturucu veya alkollü olarak araç kullanmak istiap haddinin aşılması, aracın çalınması veya gasp edilmesinde işletenin kusuru gibi haller sigortacının sigortalısına rücu sebeplerindendir.Bu tür davalarda sigortacı, 2918 sayılı KTK'nin 95/2 maddesi uyarınca tazminat yükümlülüğünün azaltılması ve kaldırılmasına ilişkin halleri 3. kişilere karşı ileri süremeyeceğinden zarar görene ödeme yaptıktan sonra sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını ve indirilmesini sağlayabileceği oranda kendi sigorta ettirenine rücu edebilecektir.
@@ -70,6 +78,8 @@ GEREĞİ DÜŞÜNÜLDÜ; Gerekçe Uyarınca,1-Davalı vekilinin istinaf başvuru
 
 ## İstanbul BAM 8. HD 2023/697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885859800)
+
 19/12/2018 tarihli Resmi Gazetede yayımlanarak yürürlüğüne giren 7155 Sayılı Kanunun 20. maddesi ile 6102 Sayılı TTK'ya eklenen 5/A maddesi gereğince ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmasından önce arabulucuya başvurulmuş olmasının dava şartı olarak düzenlendiği, davacı tarafın Asliye Hukuk Mahkemesi'ne dava açarken arabuluculuğa başvurmadığı, dosyanın görevsiz mahkemeden mahkemelerine geldiği esnada da arabuluculuğa başvurulmadığı, davacı tarafa arabuluculuk yönünden muhtıra çıkartıldıktan sonra 08/07/2022 tarihinden sonra arabuluculuğa başvuruda bulunulduğu, 7155 sayılı kanunun 20.maddesiyle 6102 sayılı TTK'nun 5.maddesine eklenen 5/A maddesi gereğince ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvuru yapılması gerektiği, bu hususun dava şartı olduğu, söz konusu davadaki talep para alacağını içerdiğinden arabuluculuk dava şartına tabi olduğu, söz konusu eksikliğin tamamlanabilir dava şartı niteliği taşımadığı, mahkemelerine dava açıldıktan sonra arabuluculuğa başvurulduğu anlaşıldığı şeklindeki gerekçeyle görülmekte olan
 davanın Türk Ticaret Kanunu'nun 5/A, 6325 sayılı Kanunun 18/A-2, Hukuk Mahkemeleri Kanunu'nun 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğu nedeni ile usulden reddine karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri; verilen kararın usul ve yasaya aykırı olduğu, usul ekonomisine de uygun düşmediği, hak arama özgürlüğünü kısıtlar mahiyet taşıdığı, emsal nitelikteki Yargıtay 17. Hukuk Dairesinin 2020/3187 Esas - 2021/762 Karar sayılı içtihatı gözetilerek İstanbul BAM 14. Hukuk Dairesi'nce verilen 2021/321 Esas - 2021/797 Karar sayılı ilamın değerlendirilmediği, bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. Dava; trafik kazasına bağlı olarak oluşan araç hasar bedelini kasko sigorta poliçesi kapsamında ödeyen sigortacının halifiyet kuralları gereğince yaptığı ödemenin rücuen tahsili amacıyla başlattığı icra takibine vaki itirazın iptali isteğine ilişkindir.
 
@@ -78,6 +88,8 @@ davanın Türk Ticaret Kanunu'nun 5/A, 6325 sayılı Kanunun 18/A-2, Hukuk Mahke
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881444600)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin otobüs durağında beklerken ... plakalı aracın kendisine çarpması sonucu ağır yaralandığını, bu nedenle İzmir 1.
 
@@ -102,6 +114,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/777 Esas ve 2022/1
 
 ## İstanbul BAM 12. HD 2023/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044211800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; yükte meydana gelen hasar sebebi ile emtia sigortacısı ... Sigorta tarafından sigortalı ...
 
 …
@@ -116,6 +130,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 8. HD 2023/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876826000)
+
 İcra müdürlüğünün ... esas sayılı dosyasındaki alacak miktarına ilişkin davalı borçlu tarafından yapılan itirazın 54.821,26 TL ( Kızı ... için 4.133,22 TL eşi ... için 50.688,04 TL olmak üzere) için İİK 67 maddesi gereğince İPTALİNE, fazlaya ilişkin talebin reddi ile takibin devamına, -Alacak likit olmadığından davacı lehine icra inkar tazminatı hükmedilmesine yer olmadığına, karar verilmiştir. Karara karşı davalı vekili ve katılma yolu ile de davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davalı vekilinin istinaf nedenleri; görülmekte olan davada vekil edenine ait araç sürücüsünün kusur durum ve oranının hatalı belirlendiği, ayrıca olayda açıkça hatır taşıması olduğu halde yazılı biçim ve şekilde hatır taşıması bulunmadığı görüşünden hareketle herhangi bir indirim yapılmaksızın karar verilmiş olmasının isabetsiz bulunduğu, kaldı ki araç sürücüsü ... ehliyetini fiilen teslim almamış olsa dahi araç kullanmak için gerekli eğitimleri almış ve süreci başarıyla tamamlamış olması nedeniyle rücu şartlarının esasen gerçekleşmediğinin mahkemece gözetilmediği, bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir.
 Davacı vekilinin istinaf nedenleri ise; davanın tamamının kabulüne karar verilmesi gerekirken kısmen kabulüne karar verilmiş olmasının ve buna bağlı olarak icra inkar tazminatına ilişkin talebin de reddedilmiş olmasının isabetsiz bulunduğuna ilişkindir. Dava; Zorunlu Trafik Sigortacısı tarafından zarar gören üçüncü kişilere poliçe kapsamında ödenen tazminatın, sigortalıdan rücuan tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir. 1-29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2 madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, hüküm tarihi itibariyle kesinlik sınırı 4.400,00-TL'ye çıkartılmıştır.
 
@@ -124,6 +140,8 @@ Davacı vekilinin istinaf nedenleri ise; davanın tamamının kabulüne karar ve
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı sigorta şirketi vekili tarafından yapılan istinaf başvurusunun (1) sayılı bentte gösterilen nedenle HMK'nın 341/2, 346/1 ve 352. madde hükümleri gereğince USULDEN REDDİNE; davalı ... vekili tarafından yapılan istinaf başvurusunun ise (2) sayılı bentte açıklanan sebeplerle HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920622000)
 
 DAVACI ISLAH VE TALEP AÇIKLAMA: Davacı vekili 06.02.2015 tarihli dilekçesinde; dava dilekçesinde talep ettikleri 1.000-TL kar mahrumiyeti, 1.000-TL geçmiş yıl faaliyet zararı, 1.000-TL yatırım harcaması, 1.000-TL şüpheli alacaklar, 1.000-TL ... kampanya zararı, 65.000-TL portföy tazminatı ve 30.000-TL manevi tazminattan, sadece portföy tazminatı yönünden talep ettikleri 65.000-TL'yi 743.170,72-TL'ye yükselterek, bu miktar portföy tazminatının dava tarihinden itibaren reeskont faizi ile birlikte davalıdan tahsilini talep etmiştir.
 

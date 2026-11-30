@@ -38,6 +38,8 @@ Dosya kapsamına göre, arabuluculuk son tutanağında dava konusu alacakların 
 
 ## Yargıtay 9. HD 2025/8092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179877500)
+
 Uyuşmazlık, 01.09.2023 tarihinde önce açılan menfi tespit davası yönünden arabuluculuğa başvurunun dava şartı olup olmadığına ilişkindir.
 
 10.2017 tarihli ve 7036 sayılı Kanun'un 3. maddesi ile kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve işe iade davaları dava şartı arabuluculuk kapsamına alınmıştır. Daha sonra bu maddeye 7445 sayılı Kanun'un 41. maddesiyle eklenen cümlede, söz konusu alacak ve tazminatlarla ilgili olarak açılan itirazın iptali, menfi tespit ve istirdat davaları bakımından da arabuluculuğun dava şartı olduğu öngörülmüştür.
@@ -48,11 +50,15 @@ Menfi tespit davalarını dava şartı arabuluculuğun kapsamına alan yasal dü
 
 ## Yargıtay 9. HD 2024/4338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047109800)
+
 Uyuşmazlık, davacının teminat senedi nedeniyle borçlu olup olmadığı, borçlu olmadığının tespiti talebi ve icra yoluyla ödenen miktarın istirdatı talepleri yönünden arabuluculuk dava şartının yerine gelip gelmediği ile kötüniyet tazminatının şartlarının oluşup oluşmadığı hususlarına ilişkindir.
 
 7036 sayılı İş Kanunu'nun 3 üncü maddesi ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun ilgili hükümleri.
 
 ## Yargıtay 9. HD 2023/17336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982567400)
 
 Somut uyuşmazlıkta davacı kıdem tazminatı, yıllık izin ücreti ve bakiye ücret alacağı ile bu alacakların işlemiş faizinin tahsili için davalı işveren aleyhine 15.11.2022 tarihinde ilamsız icra takibi başlatmış; takibe itiraz edilmesi üzerine açılan itirazın iptali davasında Mahkemece, davanın arabuluculuk dava şartının yokluğu sebebiyle usulden reddine karar verilmiştir. Ancak dosya kapsamından davacının aynı alacaklar için daha önce davalı işveren aleyhine arabuluculuğa başvurduğu, 26.08.2021 tarihinde başlayan faaliyetin 10.09.2021 tarihinde anlaşmama (son) tutanağının düzenlenmesi ile sona erdiği anlaşılmaktadır.
 
@@ -66,6 +72,8 @@ Belirtilen hususlar ışığında Mahkemece davanın, arabuluculuk dava şartı 
 
 ## Yargıtay 10. HD 2021/15246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715430900)
+
 Dosya kapsamı incelendiğinde, trafik kazası sonucu sigortalıya ödenen geçici iş göremezlik bedelinin davalı sigorta şirketinden rücuan tahsili için başlatılan takibe yapılan itirazın iptalinin talep edildiği, mahkemece 6102 sayılı Kanunun 5/A maddesi gereğince özel dava şartı olan arabuluculuğa başvuru şartı yerine getirilmediğinden dava şartı yokluğu nedeniyle davanın reddine kesin olarak karar verildiği anlaşılmıştır.
 
 Diğer taraftan, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin birinci fıkrasında; "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine ilişkin aşağıdaki hükümler uygulanır." hükmü yer almaktadır.
@@ -77,6 +85,8 @@ Diğer taraftan, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun
 Somut olayda, 5510 sayılı Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlığa ilişkin davanın ticari dava niteliğinde olmadığı, 5510 sayılı Kanunun 101 inci maddesi gereği iş mahkemelerinin görevli olduğu, 7036 sayılı Kanunun 3 üncü maddesi uyarınca arabuluculuğa başvuru şartı aranmaksızın sonuçlandırılması gerektiği gözetilmeksizin, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 9. HD 2021/6513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652843500)
 
 Taraflar arasında menfi tespit davasında zorunlu arabulucuya başvurulmasının gerekip gerekmediği konusunda uyuşmazlık bulunmaktadır.
 

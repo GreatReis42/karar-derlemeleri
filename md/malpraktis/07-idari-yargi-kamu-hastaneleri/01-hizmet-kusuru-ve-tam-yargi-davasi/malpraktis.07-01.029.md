@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/4325 E., 2022/999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915409600)
+
 17/07/2004 tarihinde kabul edilip, 27/07/2004 tarihli Resmî Gazete'de yayımlanan 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanunun 1. maddesinde, ''Bu Kanunun amacı, terör eylemleri veya terörle mücadele kapsamında yürütülen faaliyetler nedeniyle maddî zarara uğrayan kişilerin, bu zararlarının karşılanmasına ilişkin esas ve usulleri belirlemektir.''; 2. maddesinin 1. fıkrasında, ''Bu Kanun, 3713 sayılı Terörle Mücadele Kanununun 1 inci, 3 üncü ve 4 üncü maddeleri kapsamına giren eylemler veya terörle mücadele kapsamında yürütülen faaliyetler nedeniyle zarar gören gerçek kişiler ile özel hukuk tüzel kişilerinin maddî zararlarının sulhen karşılanması hakkındaki esas ve usullere ilişkin hükümleri kapsar.''; 2. maddesinin 2. fıkrasında, '' Aşağıda belirtilen zararlar bu Kanun'un kapsamı dışındadır: ...f) 3713 sayılı Kanunun 1 inci, 3 üncü ve 4 üncü maddeleri kapsamındaki suçlar ile terör olaylarında yardım ve yataklık suçlarından mahkûm olanların bu fiillerinden dolayı uğradığı zararlar.''; 6. maddesinin 1. ve 2. fıkralarında, ''Zarar gören veya mirasçılarının veya yetkili temsilcilerinin zarar konusu olayın öğrenilmesinden itibaren altmış gün
 içinde, her hâlde olayın meydana gelmesinden itibaren bir yıl içinde zararın gerçekleştiği veya zarar konusu olayın meydana geldiği il valiliğine başvurmaları hâlinde gerekli işlemlere başlanır. Bu sürelerden sonra yapılacak başvurular kabul edilmez. Bu Kanun kapsamındaki yaralanma ve engelli hâle gelme durumlarında, yaralının hastaneye kabulünden hastaneden çıkışına kadar geçen süre, başvuru süresinin hesaplanmasında dikkate alınmaz. İlgili valilik dışında diğer valilikler, kaymakamlıklar, Türkiye Cumhuriyeti dış temsilcilikleri, diğer bakanlıklar ile kamu kurum ve kuruluşlarına yapılan başvurular ilgili valiliğe gönderilir.'';
 
@@ -33,6 +35,8 @@ dört katından yirmidört katı tutarına kadar, c) Çalışma gücü kaybı, y
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/208 E., 2022/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813956100)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararıyla; olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması için alınan Adli Tıp Kurumu raporları ve ilgili hekim hakkında açılan ceza yargılamasında yer alan tespitlerin birlikte değerlendirilmesi neticesinde, tıbbi müdahalede yeterli özenin gösterilmemesi sebebiyle olayda hizmet kusuru olduğu, davacıların maddi tazminat istemlerinin belirlenmesi için yaptırılan bilirkişi incelemesi sonucunda dosyaya sunulan raporda toplam 115.027,00 TL maddi tazminatın hesaplandığı, söz konusu raporun hükme esas alınabilir nitelikte olduğu gerekçesiyle davanın kısmen kabulü ile 115.027,00 TL maddi tazminatın 100.000,00 TL'lik kısmının davalı idareye başvuru tarihinden, arttırılan 15.027,00 TL'lik kısmının miktar artırım dilekçesinin davalı idareye tebliğ edildiği tarihten itibaren işletilecek yasal faiziyle birlikte davalı idare tarafından davacıya ödenmesine, olay nedeniyle duyulan üzüntüye karşılık olarak ise, 100.000,00 TL manevi tazminatın davalı idareye başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalı idarece davacıya ödenmesine, fazlaya ilişkin 200.000,00 TL manevi
 tazminat isteminin reddine karar verilmiştir.
@@ -46,6 +50,8 @@ Bu durumda, hastanın şikayetlerinin içeriği konusunda tarafların beyanları
 Davanın kısmen kabulüne, kısmen reddine ilişkin …İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu …Bölge İdare Mahkemesi …İdare Dava Dairesinin …tarih ve E:…, K:…sayılı kararının, manevi tazminat istemine ilişkin kısmının oy birliğiyle BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6642 E., 2022/238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798589200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu ...
 
@@ -61,9 +67,13 @@ c) Reddedilen maddi tazminat miktarı üzerinden davalı idare lehine nispi veka
 
 ## Danıştay 10. D. 2021/1220 E., 2022/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809754700)
+
 DÜŞÜNCESİ : Davanın, dava konusu Yönetmeliğin ekinde yer alan Ek-6 Müeyyide Formu'nun birinci satırı dışındaki satırlarına ilişkin kısmının 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesinin üçüncü fıkrasının (c) bendi ve 15. maddesinin birinci fıkrasının (b) bendi uyarınca ehliyet yönünden reddi; dava konusu Yönetmeliğin 7. maddesinin ikinci fıkrasında yer alan " ... bu Yönetmelikte tanımlanan tıbbi işlemlerin yapılabildiği sağlık kuruluşudur." cümlesi ile ekinde yer alan Ek-13 Muayenehanede Yapılabilecek Tıbbi İşlemler Listesi'ne ilişkin kısmının 2577 sayılı Kanun'un 14. maddesinin üçüncü fıkrasının (d) bendi ve 15. maddesinin birinci fıkrasının (b) bendi uyarınca incelenmeksizin reddi; dava Konusu Yönetmeliğin 7. maddesinin ikinci fıkrasında yer alan "... bu Yönetmelik ile belirlenen asgari şartları taşıyan ve ..." ibaresi, ekinde yer alan Ek-6 Müeyyide Formu'nun birinci satırı, Ek-14 muayenehane uygunluk belgesine ilişkin kısmının 2577 sayılı Kanun'un 14. maddesinin üçüncü fıkrasının (e) bendi ve 15. maddesinin birinci fıkrasının (b) bendi uyarınca süre aşımı nedeniyle reddi gerektiği düşünülmektedir.
 
 ## Danıştay 10. D. 2021/4606 E., 2022/138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802629200)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince; Danıştay Onuncu Dairesi'nin 20/05/2015 tarih ve E:2011/6448, K:2015/2381 sayılı bozma kararına uyularak, ...'in tutuklandıktan sonra yapılan psikolojik muayenelerinde ileri derecede psikolojik sağlık sorunu olduğunun tespit edildiği, bu durumun sağlık raporları ile sabit olduğu, davalı idarenin de bu durumdan haberdar olduğu, Adli Tıp ....
 Adli İhtisas Kurulunun ... tarih ve ... sayılı kararında, psikotik bozukluk denilen akıl hastalığının saptandığı, fiilinin hukuki anlam ve sonuçlarını idrak etme ve bu fiil ile ilgili olarak davranışlarını yönlendirme yeteneğini ortadan kaldıracak boyuttaki bu akıl hastalığının etkisi altında olduğu, suç nedeniyle cezai sorumluluğu olmayıp, korunma ve tedavi amaçlı akıl hastalarına özgü güvenlik tedbirlerinin uygulanmasının uygun bulunduğu yönünde görüş bildirildiği, anılan rapor ile daha önce düzenlenmiş raporlar arasında çelişki olması sebebiyle yeniden bir rapor alınmasına karar verilmiş ise de; bu süreçte yeni rapor gelene kadar anılan Adli Tıp Kurumu raporu gereklerinin yerine getirilmediği, bu derece ağır sağlık sorunu olan kişinin tedavisinin sağlanması amacıyla hastaneye gönderilmesi, akıl sağlığı olanlara özgü güvenlik tedbirlerinin uygulanması gerekirken, aksine tek başına müşahade koğuşunda tutulduğu, psikolojik durumunun daha da ağırlaştığı ve kendisini asmak suretiyle intihar ettiği, nitekim raporlar arasındaki çelişkinin giderilmesi amacıyla düzenlenen Adli Tıp Kurumunun ... tarih ve ... sayılı raporunda, müteveffada şizofreni denilen akıl hastalığı olduğu, hastane
@@ -74,6 +84,8 @@ Adli İhtisas Kurulunun ... tarih ve ... sayılı kararında, psikotik bozukluk 
 Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının redde ilişkin kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2020/5661 E., 2022/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809732100)
 
 Davalı idare tarafından, Anayasa Mahkemesi kararının davacı küçüğe ait hasta dosyasının ibraz edilememesine dayandığı, Adli Tıp Kurumu raporunda da meydana gelen sonucun bir komplikasyon olduğunun tespit edildiği, idarelerine herhangi bir kusur atfedilemediği, davacıların maddi tazminata yönelik taleplerini somutlaştıramadığı savunulmaktadır.
 
@@ -98,6 +110,8 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 10. D. 2019/10234 E., 2022/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808263100)
+
 Olaya yönelik olarak Adli Tıp 2. İhtisas Kurulunca hazırlanan raporda, davacıya 01/02/2010 tarihinde kapalı olarak uygulanan safra kesesi ameliyatı sırasında koledokta meydana gelen yaralanmanın bir komplikasyon olduğu, açık ameliyata geçilerek davacıya yapılan cerrahi işlemin doğru olduğu belirtilmiş ise de; davacının söz konusu ameliyattan sonraki şikayetlerinin temelinin, bu ameliyatta ana safra kanalının kesilmesinden kaynaklandığı ve başkaca ameliyatlar geçirmek zorunda kaldığı göz önünde bulundurulduğunda, bu durumun davacıda ömür boyu duyacağı bir üzüntüye yol açacağı sabit olup, olay nedeniyle davacının uğradığı manevi zararın, manevi tatmin sağlayacak, makul bir tutarın ödenmesine karar verilmek suretiyle giderilmesi gerekmektedir.
 
 …
@@ -105,6 +119,8 @@ Olaya yönelik olarak Adli Tıp 2. İhtisas Kurulunca hazırlanan raporda, davac
 Davanın kısmen kabulü, kısmen reddine ilişkin … İdare Mahkemesi kararına yönelik olarak taraflarca yapılan istinaf başvuruları neticesinde verilen temyize konu … Bölge idare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının, İdare Mahkemesi kararının davanın reddine ilişkin kısmına karşı davacı tarafından yapılan istinaf başvurusunun reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2021/5350 E., 2022/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810048400)
 
 Olayla ilgili olarak … Cumhuriyet Başsavcılığı'nın … sayılı dosyasında yürütülen soruşturma kapsamında alınan Enfeksiyon Hastalıkları ve Mikrobiyoloji Uzmanının katılımıyla toplanan Adli Tıp Kurumu 8. İhtisas Kurulunun … tarih ve … sayılı raporunda; "Kişide gelişen menenjit hastalığının komplikasyon olduğu fakat kafatası kemik kırığı, baş ağrısı ve lökositozu olan hastada enfeksiyon hastalıkları konsültasyonu istenip lomber ponksiyon işleminin yapılması gerekirken, antibiyoterapi ve analjezik tedaviye devam edilmesinin komplikasyon yönetimi açısından gecikmeye neden olduğu, bunun eksiklik olduğu cihetle yapılan işemlerin tıp kurallarına uygun olmadığı oybirliği ile mütalaa olunur." görüşüne yer verilmiştir.
 
@@ -124,6 +140,8 @@ Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiğinden …
 
 ## Danıştay 8. D. 2021/504 E., 2021/7325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737362400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararında; uyuşmazlığın çözümünün teknik bilgiyi gerektirdiğinden, davacının (KC'de HEMANJİOM) hastalıkları yönünden sağlık şartlarını taşıyıp taşımadığının tespit edilebilmesi amacıyla, davacının talebi dikkate alınarak Mahkemenin 18.11.2019 tarihli ara kararı ile talimat yoluyla davacının belirlenecek bir hakem hastaneye sevkinin sağlanarak, yapılacak muayene ve tetkikler sonucu davacının Polis Amirleri Eğitim Merkezi öğrencisi olup olamayacağına ilişkin verilecek raporun Mahkemeye gönderilmesi ...
 
 …
@@ -137,6 +155,8 @@ Bu nedenle davacının durumunun Emniyet Teşkilatı Sağlık Şartları Yönetm
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 12. D. 2021/3055 E., 2021/7199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760823300)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… , K:
 
@@ -160,7 +180,7 @@ Hastanesinde yapılan kontrolünde 07/05/2019 - 10/06/2019 tarihleri arasında "
 
 …
 
-tarafından 17/06/2019 tarihinde yapılan muayenesi sonucu "Opere Diz (anterior) (posterior) çapraz ligament burkulma ve gerilmesi teşhisi konulmuş olup uzun süreli tedavi gerekmektedir." şeklinde düzenlenen başhekim onaylı raporu ve yine aynı hastaneden Uz. Dr. Nihan Timur tarafından 17/06/2019 tarihinde yapılan muayenesinde "\[sol diz] dizin iç bozukluğu mevcut olup hastanın fizik tedavi ve rehabilitasyon görmesi uygundur." şeklinde düzenlenen başhekim onaylı raporları sunduğu görülmüştür.
+tarafından 17/06/2019 tarihinde yapılan muayenesi sonucu "Opere Diz (anterior) (posterior) çapraz ligament burkulma ve gerilmesi teşhisi konulmuş olup uzun süreli tedavi gerekmektedir." şeklinde düzenlenen başhekim onaylı raporu ve yine aynı hastaneden Uz. Dr. ... tarafından 17/06/2019 tarihinde yapılan muayenesinde "\[sol diz] dizin iç bozukluğu mevcut olup hastanın fizik tedavi ve rehabilitasyon görmesi uygundur." şeklinde düzenlenen başhekim onaylı raporları sunduğu görülmüştür.
 
 Yukarıda yer verilen Uzman Erbaş Kanunu'nun 10. maddesinde, uzman erbaşların hava değişimi ve istirahat süresinin toplamının, tedavi süresi hariç olmak üzere son bir yılda üç ayı geçemeyeceğinin düzenlendiği, Kanun hükmünden de açıkça anlaşılacağı üzere tedavi amacıyla verilecek olan hava değişimi ve istirahat sürelerinin üç aylık süreninin hesabında sayılmayacağı, aksi yöndeki bir kabulün, meslekleri gereği her an yaralanma, hastalanma riski altında görev yapan uzman erbaşları, tedavi amacıyla verilen raporlar neticesinde sözleşmelerinin feshedilmesi durumuyla karşı karşıya bırakacağı açıktır.
 
@@ -169,6 +189,8 @@ Yukarıda yer verilen Uzman Erbaş Kanunu'nun 10. maddesinde, uzman erbaşların
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin … İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi … İdari Dava Dairesinin temyize konu … tarih ve E:… , K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6529 E., 2021/6752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811391100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -184,6 +206,8 @@ Davalı idarenin karar düzletme isteminin ise KABULÜ İLE, davanın reddine il
 
 ## Danıştay 10. D. 2019/1178 E., 2021/6289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802537400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması için ceza soruşturması ve kovuşturması aşamasında Adli Tıp Kurumu 3.
 
 …
@@ -197,6 +221,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesinin ...
 
 ## Danıştay 10. D. 2019/6908 E., 2021/6225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750740400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nce; davacıların maddi ve manevi tazminat taleplerini kızları …'ün vefat etmesi olayına dayandırdıkları, ancak vefat eden kişinin, 2008 yılı Temmuz ayında … Polikliniğine gidilmesi ile başlayan süreçle bağlantılı olarak vefat ettiği hususunun açık olmadığı, ilgili kişinin bu olaylara bağlı olarak vefat ettiği kabul edilse dahi Adli Tıp Kurumu raporunda da belirtildiği üzere, adı geçen poliklinikte ilgili kişiye müdahale edilip edilmediği, kim tarafından müdahale edildiği, müdahalenin hangi sınırlar içinde olduğu hususlarının eldeki bulgularla somut olarak ortaya konulamadığının anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -209,9 +235,11 @@ içerisinde eksikliklerini gidermediği tespit edildiği takdirde sağlık kurul
 
 …
 
-… İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının, davacı Nevzat Gürlük yönünden 2577 sayılı İdari Yargılama Usulü Kanun'un 26. maddesinin uygulanmasını teminen; davacı Emine Gürlük yönünden ise esastan BOZULMASINA …
+… İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının, davacı ... yönünden 2577 sayılı İdari Yargılama Usulü Kanun'un 26. maddesinin uygulanmasını teminen; davacı ... yönünden ise esastan BOZULMASINA …
 
 ## Danıştay 10. D. 2019/6826 E., 2021/6201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750734000)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 1. İhtisas Kurulunca hazırlanan raporda, konulan tanıya göre ameliyat endikasyonunun uygun olduğu, gelişen sigmoid kolon perforasyonunun bu tür ameliyatlar sonrasında görülebilecek komplikasyonlardan biri olduğu, meydana gelen ölümde sağlık personelinin kusurunun bulunmadığı yönünde görüş bildirildiğinden, gerçekleşen zararda idareye yüklenebilecek bir kusurun bulunmadığı, bu haliyle olayda gerçekleşen zarar ile tıbbi müdahele arasında bir illiyet bağının varlığından hukuken söz etme imkanı da bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

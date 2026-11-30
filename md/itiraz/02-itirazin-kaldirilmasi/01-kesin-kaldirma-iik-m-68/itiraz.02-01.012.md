@@ -33,6 +33,8 @@ Son olarak davacı vekili İİK'nın 68/b maddesi gereği hesap özetinin tebli�
 
 ## Erzurum BAM 3. HD 2022/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738844500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka şubesi tarafından davalı ...'a aralarında düzenlenen sözleşmeye istinaden kredi kartı ve çek kredisi kullandırıldığını, diğer davalı ...'ın kredi sözleşmesinde müşterek borçlu ve müteselsil kefil olarak imzalarının bulunduğunu, sözleşmeden doğan borçlu kefil hakkında Erzurum ... Noterliğinin 07/01/2016 tarihli ve ... yevmiye nolu kat ihtarnamesinin keşide edildiğini, ihtarnameye rağmen borcun ödenmemesi üzerine Erzurum .... İcra Müdürlüğünün 2016/...
 
 …
@@ -53,6 +55,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 44. HD 2021/672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664188800)
+
 İcra Müdürlüğü ... E. sayılı dosyaya yapılan itirazın kaldırılması için Anadolu ll.İcra Hukuk Mahkemesi 2014/171 E. sayılı dosya ile ikame edilen davanın mahkemece; icra takibi İİK 68.maddesinde sayılan belgelere dayanmadığı için reddine karar verildiğini, Anadolu ...İcra Müdürlüğü ... E. sayılı dosyaya yapılan itirazın kaldırılması amacıyla; Anadolu ll.İcra Hukuk Mahkemesi 2014/170 E.sayılı dosya ile ikame edilen davada ise, 09.07.2014 tarihinde dosyanın işlemden kaldırılmasına karar verildiğini, davacının müvekkiline borcu olmadığına ilişkin işbu menfi tespit davasının yasal dayanağı bulunmadığını, müvekkili tarafından davacı £ firmaya 5 adet fatura düzenlenerek tebliğ edildiğini, tedarikçi sözleşmesinde belirlenen bazın gerçekleşmesi halinde ciro pirim şartının düzenlendiğini, baz gerçekleştiğinden yılsonunda müvekkilinin davacıya ciro pirimi faturası düzenlediğini, davacının İzmir ...
 
 …
@@ -61,6 +65,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun �
 
 ## İstanbul BAM 16. HD 2020/2037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613725900)
+
 C-)İlk Derece Mahkemesi Kararı : İlk derece mahkemesince; "Davamızın dayanağını oluşturan takip konusu çek, Yargıtay 12. HD'nin 2015/2912 Esas - 2015/10966 Karar sayılı kararı ile İİK'nun 68. Maddesinde belirtilen imzası ikrar edilmiş belge niteliğinde sayıldığından,alacağın söz konusu belgeye dayalı olması karşısında,takibe davalı borçlunun itiraz etmesi nedeniyle ortaya çıkan ihtilaf icra mahkemesinde çözümlenebilir niteliktedir. Yargıtay 19. HD'nin yukarıda belirtilen içtihadı dikkate alındığında, davacı, dava konusu takibe itiraz üzerine İstanbul 6. İcra Hukuk Mahkemesinin 2014/476 Esas sayılı dosyasında itirazın kaldırılması davası açmışken ve davanın reddine ilişkin mahkeme kararı Yargıtay 12. HD'nin 22.04.2015 tarihli kararı ile bozulmuş olup söz konusu dava derdest iken ihtilafın anılan icra mahkemesinde çözümlenmesi gerektiği halde mahkememizde 27.03.2015 tarihinde iş bu davayı açmasında hukuki yarar bulunmadığı kanaatine varılmış, bu nedenle açılan davanın reddine; davacının takipte haksız ve kötü niyetli olduğu ispatlanamadığından davalının kötü niyet tazminat talebinin reddine" şeklinde karar verildiği görülmüştür.
 
 …
@@ -68,6 +74,8 @@ C-)İlk Derece Mahkemesi Kararı : İlk derece mahkemesince; "Davamızın dayana
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince KABULÜNE ; İlk derece mahkemesi kararının KALDIRILMASINA 2- İlk derece mahkemesine açılan davada A. Davanın konusuz kalması nedeni ile esas hakkında hüküm kurulmasına yer olmadığına B.İtiraz haksız olup …
 
 ## İstanbul BAM 12. HD 2019/577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497389300)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece yapılan yargılama sonucu; Van .... İcra Dairesinin ....
 
@@ -80,6 +88,8 @@ Esas sayılı dosyasında, davalı-alacaklı tarafından ilamsız icra takibi ya
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 3.Asliye Ticaret Mahkemesi'nin 31/10/2017 Tarih 2014/348 Esas 2017/929 Karar sayılı hükmün HMK 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 16. HD 2018/2637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454984900)
 
 Davacı vekili dava dilekçesinde; davalının Bursa ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyası ile yürütülen takibe itiraz ettiğini, yapılan itirazın haksız ve hukuka aykırı olduğunu, davaya konu alacağın müvekkili ile davalı arasındaki ticrari ilişki sebebiyle kesilen faturalardan kaynaklandığını, müvekkilinin davalıdan 8.114,65 TL alacaklı olduğunu, davalının ihtarlara rağmen borcunu ödemediğini, ticari defterlerin incelenmesini talep ettiklerini, davalının icra takibini uztmak maksadıyla borca itiraz ettiğini beyanla, borçlunun itirazının iptaline, takibin devamına ve borçlunun haksız itirazı sonucu alacağın %20 sinden aşağı olmamak üzere inkar tazminatına çarptırılmasına, takibe konu borç olan asıl miktar 8.114,65 TL'ye takip tarihinden itibaren yasal faiz yürütülmesine karar verilmesini, talep ve dava etmiştir.
 

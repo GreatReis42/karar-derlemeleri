@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187933700)
+
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.1.
 
 …
@@ -44,6 +46,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca 
 
 ## İstanbul BAM 43. HD 2025/1878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184188400)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu olayın ne şekilde meydana geldiğinin davacının hangi tarihlerde sigortalı hekimle görüştüğünün doğum öncesi gebelik takiplerinin hangi hastanelerde yapıldığına ilişkin hiçbir bilginin dava dilekçesinde verilmediğini, müvekkili şirketin davacıya tedavi işlemlerini yapan hekim veya hastane olmadığını, müvekkili şirket sigortalısı Prof. Dr. ...'ın tam zamanlı olarak ...
 
 …
@@ -63,6 +67,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu 
 
 ## İstanbul BAM 12. HD 2025/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179029800)
+
 İLK DERECE MAHKEME KARARI : Mahkemece; ATK raporunda belirtildiği üzere davacı anneye yapılan tarama testinin risk sınırının altında olduğundan güncel uygulamalarda davacı anneye amniosentez önerilmesinin beklenmediği, gebelik takip sürecinde yapılan USG’lerde fetal anomali saptanmadığı, bu nedenle hekimin ikili ve üçlü testlerde risk bulunmayan durumlarda artık daha ileri tetkik olan CVS veya amniosentez yaptırılmasının önerilmesi ve bunlar hakkında bilgi verilmesi gerekliliğinin bulunmadığı, dosyadaki delil ve belgeler ile alınan ATK raporu ile sigortalı Dr. ...'nun davacı ... ...'un durumuna uygun tetkikleri istediği, doğru hekimlik yaptığı, tıbbi kötü uygulamasının bulunmadığı, hastayı aydınlatma yükümlülüğünü yerine getirdiği, yapılan mevcut testlerde gebelikte riskli bir durum bulunmadığının anlaşılması ile daha ileri testler olan CVS veya amniosentez yaptırılmasını önerilmesi ve bunlar hakkında bilgi verilmesi gerekliliğinin bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -70,6 +76,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu 
 Davacılar vekilinin istinaf başvurusunun kabulüne; İstanbul 4. Asliye Ticaret Mahkemesi'nin 2020/419 Esas - 2023/140 Karar sayılı 21/02/2023 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davacıların maddi ve manevi tazminat davasının reddine" İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 615 …
 
 ## İstanbul BAM 43. HD 2025/1410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182904900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, ".. davalı ...'nın sigortalısı dava dışı hekimin aydınlatma yükümlülüğünü yaptığını isbat edememekle davacı down sendromlu küçüğün down sendromlu olarak %100 oranında malul olarak dünyaya geldiği, aydınlatma yükümlülüğünün yapıldığının davalı tarafça isbat edilmesi gerektiği ancak dosya kapsamında bu hususun isbat edilemediği mahkememizce anlaşılmış ve ATK raporuyla maluliyet oranı daha fazla hesap edildiğinden her halükarda poliçe limiti aşılacağından usul ekonomisi ilkesi çerçevesinde yeniden aktüer raporu alınmamış ve maddi tazminat taleplerinin davalı ... yönünden tümden kabulüne karar verilmiş, her ne kadar davacı yan tazminat taleplerine dava tarihinden itibaren avans faizi yürütülmesini talep etmiş ise de davacıların tacir olmadığı, davalı ... şirketinin sigortalısının da doktor olup tacir vasfında olmadığı, davalı ... şirketlerinin tacir olmasının ise işin vasfını ticari kılmayacağı dolayısıyla avans faizi talebinin yerinde olmadığı sonucuna varılarak hükmedilen tutarlara yasal faiz uygulanmasına karar verilmiş, davalı ...
 
@@ -90,6 +98,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Ankara BAM 35. HD 2025/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150059600)
+
 Davacılar vekili birleşen dosyada dava dilekçesi ile; asıl dosyada talep edilenden bakiye kalan destekten yoksunluk tazminatı alacağı olan davacı ... için 2.461.244,96 TL, davacı ... ... için 205.459,60 TL ve davacı ... için 450,688,42 TL destekten yoksunluk tazminatının İMM klozu kapsamında 20/03/2016 tarihinden itibaren avans faiziyle davalının sıralı sorumluluğu gereği tahsili ile davacılara ödenmesine karar verilmesini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde; birleştirme talebinin dosyaların aynı düzey ve sıfattaki mahkemeler arasında açılmış davalar olmaması sebebiyle reddini, davanın araç sürücüsüne ihbarını, esas yönünden de haksız davanın reddini savunmuştur.
@@ -103,6 +113,8 @@ Olayda, suçun işleniş şekli, kusur durumu ile hak ve nesafet kuralları da g
 
 ## İstanbul BAM 45. HD 2024/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077385300)
+
 Hastanesinde Doç. Dr. ... tarafından düzenlenen 10/02/2005 tarih ve ... no.lu Kalp Kateterizasyonu ve Anjiografi Raporunda "tanı" kısmında "normal koroner arterler, kalsifik aort kapağı (biküspid)" şeklinde belirtilmiştir. Yine aynı tarihli epikriz raporunda ise hastanın uzun süren göğüs ağrısı şikayeti olduğu, 1 ay önce ağır eforu takiben oluşan ve 2 saat kadar süren, aralıklı ve hala devam eden baskı şeklinde göğüs ağrısı nedeniyle yatırıldığı belirtilerek,"Fizik muayenesinde: TA:120/70 mmHg,Nb: 86/dak. Aort adağında 3/6 sistolik ejeksiyon üfürümü EKG :Akut İnferior MİEKO: Diyafragmatik şiddetli hipokinezi, Aort kapağı kalsifik,biküspid, aort kapak alanı 1,1cm2 olarak saptanmış.KORONER ANJİOGRAFİ VE KATETERİZASYON: PTCA amacıyla koroner anjiografi yapılmış, koroner arterler normal bulunmuş, Aort kapağı şiddetli kalsifik ve biküspid olarak saptanmış, infarktüsün muhtemelen koroner spazma bağlı olduğu kararına varılmış, ... ve serviste takip edilen hastada herhangibir komplikasyon gelişmemesi üzerine 14/02/2005 tarihinde reçetesi verilerek ve kontrole gelmesi önerilerek taburcu edilmiştir." şeklinde rapor düzenlenmiştir.Davacının ...
 Merkezinde temin edilen kayıtları incelendiğinde ise; 20/01/2007, 10/05/2008 ve 08/11/2010 tarihli Ekokardiyografi Raporlarında, sonuç kısmında "Biküspik aort kapak ve hafif düzeyde aort darlığı" belirtilmiş, yine bu hastanede 23/08/2005 tarihinden itibaren, dava tarihine kadar oluşturulan muayene raporlarında, öykü kısmında biküspid aort kapağı ve hafif darlığı belirlendiği açıklanmıştır.Kalp ve Damar cerrahisi uzmanı Opr. Dr. .. tarafından düzenlenen 12/11/2018 tarihli ek raporda; Hastanın aort kapak darlığının ve biküspid aort hastalığının, 2005 yılında tanısal alarak saptanmış olduğu Amerikan Hastanesinden verilen 10/02/2005 - 14/02/2005 Tarihli ve Doç.Dr.... imzalı Epikriz raporu ile sabit olup, daha sonra geçirmiş olduğu aort kapak ameliyatının sigorta ödeme kapsamında olup olmadığının değerlendirilmesi için bir sigorta hukukçusundan görüş alınması gerektiği yönünde kanaat bildirilmiştir.Ticaret hukuku ABD öğretim üyesi Doç.
 
@@ -113,6 +125,8 @@ Dr. .... tarafından düzenlenen 27/02/2020 tarihli bilirkişi raporunda; davac�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 2014/223 E. 2021/122 K. Sayılı 08/02/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049758900)
 
 Dava, tıbbı kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -130,6 +144,8 @@ PMF 1931 tablosunu nazara alarak ve asgari ücret üzerinden yapılan hesaplamal
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2023/2029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975062000)
 
 Davacılar vekili dava dilekçesinde özetle; küçük ...'ın diğer müvekkillerinin müşterek çocuğu olduğunu, davalı sigorta şirketi ile dava dışı doktor ...'in Tıbbi Kötü Uygulamaya ilişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi tanzim ettiklerini, müvekkili ...'ı hamilelik sürecinin en önemli ayı olan 12. haftasında takip ve muayene eden dava dışı doktorun özen ve aydınlatma yükümlülüğüne aykırı davrandığını, bu nedenle down sendromunun hamilelikte teşhis edilmediğini ve küçük ...'ın down sendromlu olarak doğduğunu ileri sürerek, doktorun mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 1.000,00-TL maddi tazminatın, fiilin gerçekleşmesinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, down sendromlu ... için 75.000,00-TL, anne ... için 75.000,00-TL, ve baba ... için 75.000,00-TL olmak üzere toplam 225.000,00-TL manevi tazminatın, dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

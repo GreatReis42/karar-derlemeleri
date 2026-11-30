@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2022/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728568100)
+
 İcra Müdürlüğünün ... sayılı takip dosyasında , 10.131,43 TL asıl alacak , 2.115,27 TL gecikme cezası toplamı olmak üzere 12.246,70 TLnın tahsiline dair yapılan ilamsız takibin itiraz sonrası durdurulduğu anlaşılmıştır. Mahkeme,dava konusu İstanbul-Avcılar ... Mahallesi- ... Sokak, No:... adresindeki binanın ... No’lu dükkanının abonelik sözleşmesinin dava dışı ... adına olduğu , davalının fiili kullanıcı olduğu , 16.10.2003 tarihinde borç nedeniyle iptal edilmiş olmasına rağmen aynı adreste faaliyete başlayan ...
 Ticaret Limited Şirketinin ISKİye müracaat ederek kendi adına yeni bir abonelik sözleşmesi yapması gerekirken, aynı dükkan (İşyeri) için başkası adına kayıtlı olan ve borç nedeni İle iptal edilen ... no’lu sözleşmenin tesisatına kayıt dışı önce ... numaralı sayacı ve daha sonrada ... numaralı sayacı takarak su kullandığının anlaşıldığı ,anılan eylemin aynı zamanda karşılıksız yararlanma suçunu oluşturduğu anlaşılmakla davalının zamanaşımı defi yerinde olmayıp,davacı kurum tarafından davalı tarafa tahakkuk ettirilen borç tebliğ edilmediği anlaşılmakla gecikme cezası talep edemeyeceği, kaçak su bedeli 2.374,98 TL + kaçak su cezası bedeli 2.261,03 TL = 4.636,01 TL üzerinden davanın kısmen kabulü gerektiği gibi, İİK 67/2 uyarınca alacağın likit olmadığı gerekçesiyle ; "1-Davanın kısmen kabulüne, 2-Davalı borçlunun Küçükçekmece ... İcra Dairesinin... Sayılı takip dosyasına yaptığı itirazın kaçak su bedeli 2.374,98 TL + kaçak su cezası bedeli 2.261,03 TL = 4.636,01 TL üzerinden iptali ile takibin bu miktar üzerinden aynen devamına, fazlaya ilişkin istemin reddine, 3-Davacının icra inkar tazminatı talebinin alacak yargılamayı gerektirdiği anlaşılmakla reddine" karar vermiştir.
 Karara karşı davacı vekili ile istinafa cevap dilekçesinde katılma yoluyla istinaf dilekçesinde davalı vekili istinaf talebinde bulunmuştur. Davalının katılma yoluyla istinaf talebinde bulunmasına rağmen istinaf harçlarını yatırmaması nedeniyle eksikliğin giderilmesi yönünden Dairemizin ... E....
@@ -30,6 +32,8 @@ K.sayılı ilamı ile dosyanın mahkemesine geri gönderildiği,usulüne uygun m
 Davada, kaçak su kullanım bedeline dayalı fiili kullanıcı olduğu ileri sürülen davalı hakkında tutulan 2 det kaçak su tutanağına dayalı yapılan tahakkuka ilişkin yapılan takibe itirazın iptali ve icra inkar tazminatı talep edilmiştir.Alınan bilirkişi kök raporunda;10.09.2013 tarihli ilk tutanak için kaçak su bedeli ve kaçak su cezası sayaç üzerinde belirlenen 176 nı3 üzerinden yeniden hesaplandığında; Fatura No: .... Son Ödeme Tarihi: 23.12.2013, Fatura Tutan: 3 867,74 TL/310 m3 x 176 m3 = 2.195,88 TL, Kaçak su cezası (kaçak su vem):2,195,88/1,05 =2,091,31 TL, olup; Takip Tarihi (25.03.2016 tarihi) İtibarıyla İSKİ alacaklarının; Fatura No Tutan Son OdemeT/TakİP Tarihi Gecen Sure (gün) G.Cezası Takip tarihindeki (25.03.2016 tarihindeki) İSKİ alacağının: •Su ve kaçak su bedeli (asıl alacak):2.465,67 TL. •Kaçak su cezası {kaçak su yeni):2.091.31 Tl. (I.tutanaktan kaynaklanan) •Kaçak su cezası (kaçak svı yeni) 169,72 TL (2.tutanaktan kaynaklanan) •Açma/Kapama Bedeli 7,50 Tl. •Yukarıda belirtilen su vc kaçak su bedellerinin Gecikme Cezası: 1.413,47 TL olmak üzere.Toplamı;
 
 ## İstanbul BAM 43. HD 2022/447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760778300)
 
 Dava, simsarlık sözleşmesi gereğince hak edilen ücret alacağının tahsili için başlatılan icra takiplerine vaki itirazın iptali istemine ilişkindir.
 
@@ -44,6 +48,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davanın davalı ve
 
 ## İstanbul BAM 15. HD 2022/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736386200)
+
 Müdürlüğü'nden alınan Gölet Yapım İşi Kamulaştırma Haritalarının kontrol ve tasdikleri hususunda 11.11.2013 tarihli sözleşme düzenlendiği, dosyada bulunan ilgili idare yazıları ile bilirkişi raporuna göre davalı yüklenicinin edimini sözleşmeye uygun olarak ifa ettiği ve idarece iş sahibine hak edişlerin ödendiği, iş sahibi tarafından sözleşme bedeline mahsuben davalıya 23.255,84 TL ödenmesine rağmen bakiye 7.980.29 TL'nin ödenmediği gerekçesiyle, davanın kabulüne, davalının Küçükçekmece ...İcra Müdürlüğü'nün ... Esas sayılı dosyasına vaki itirazının 7.980,29-TL asıl alacak üzerinden iptaline, asıl alacağa takip tarihinden itibaren yıllık %9.00 oranında yasal faiz uygulanarak takip talebindeki diğer koşullar ile devamına, icra inkar tazminat talebinin reddine karar verilmiştir.Davalı vekili istinafında, cevap dilekçesindeki savunmalarını tekrar ederek kararın ortadan kaldırılmasına ve davanın reddine karar verilmesini talep etmiştir.
 Davacı vekili katılma yoluyla istinafında, kararın icra inkar tazminatına hükmedilmemesi yönünden kaldırılarak, talepleri doğrultusunda icra inkar tazminatına hükmedilmesini talep etmiştir.Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı taşeron, davalı yüklenicidir. Dava, 11/11/2013 tarihli "Kamulaştırma Harita Yapım İşine" ilişkin eser sözleşmesine dayalı olarak bakiye iş bedeli alacağının tahsili için sözleşmenin yüklenici olarak tarafı olan "HMG İş Ortaklığının" 3 ortağına karşı başlatılan ilamsız icra takibine, sadece davalı adi ortak şirket tarafından yapılan itirazın iptali talebine ilişkindir.Davalı şirket tarafından, sözleşmenin HMG iş ortaklığı ile imzalandığı, davalı ile imzalanmadığı, bu nedenle davaya konu alacağın ve faturanın Adi Ortaklıktan talep edilmesi gerektiği, Adi Ortaklık ile yaptığı görüşmeye göre davacının iş bedelinin ödenmiş olduğu belirtilerek davanın reddi talep edilmiştir.
 
@@ -51,6 +57,8 @@ Davacı ile HMG İş Ortaklığı arasında imzalanan 11.11.2013 tarihli sözle�
 Davanın konusu paradan başka bir şey ise davanın (mecburi dava arkadaşı olan) bütün ortaklara karşı birlikte açılması gerekirken, davanın konusu para ise; ortaklar bu borçtan müteselsil sorumlu (ihtiyari dava arkadaşı) olduklarından, ortaklardan biri, bazıları yada tümüne karşı dava açılabilecektir. (Yargıtay 15.H.D. 31/05/2016 tarihli 2016/2586-3097 sayılı kararı) Bu açıklamalar ışığında somut olaya gelince; davacı taşeron tarafından, dava dışı yüklenici HMG adi ortaklığının 3 ortağına birden bakiye iş bedeli alacağının tahsili için icra takibi başlatmış, bu takibe karşı sadece davalı adi ortak şirket tarafından itirazda bulunulması üzerine itirazın iptali davası da sadece bu adi ortağa karşı açılmıştır. Davanın konusu para alacağına ilişkin olup adî ortakların her birinin müteselsil sorumluluğu esas olduğundan, adî ortaklardan sadece birisi tarafından yapılan itirazın iptali davası açılmış olmasında usul ve yasaya aykırılık yoktur.
 
 ## İstanbul BAM 15. HD 2022/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738238200)
 
 Esas sayılı dosyası ile davalı borçlu aleyhine 297.822,47-TL asıl alacacağın tahsili amacıyla 05/11/2010 tarihinde başlatılan takibe yönelik olarak 227.705.14 TL nin ödendiği, 70.117.33 TL alacak kaleminin ise hiç oluşmadığı iddiası ile yapılan itirazın iptali istemi olduğu, davalı tarafından, davacının toplam 6 adet hak edişinden; % 10 üzerinden 297.822.46 TL nakit teminat kesintisi yapıldığı, davacının da Üsküdar ...
 İcra Müdürlüğünün ... sayılı dosyası ile bu miktarın tahsili için icra takibi başlattığı, davacının takip tarihi itibariyle davalıdan cari hesap bakiyesi olarak 462.366.12 TL alacağının olduğu, ancak davacının, bu alacağını değil de, ticari defter kayıtlarında işlem gören sadece 297.822.47 TL nakit teminat kesintisini talep ettiği, davalının takipten sonra davacıya 227.705.14 TL ödeme yaptığı ve davacının takip tarihinden sonraki alacak bakiyesinin kalan 70.117.33 TL ye yönelik itirazın haksız olup iptali gerektiği, birleşen davada takip konusu alacağın faturaya dayalı olup likit ve hesap edilebilir nitelikte olması nedeniyle davalı-borçlunun İİK'nın 67/2. maddesine göre hükmolunan alacağın %20 oranı üzerinden hesaplanan icra inkar tazminatından da sorumlu olması gerektiği gerekçesi ile, Asıl davada Davanın KABULÜ ile;
@@ -65,6 +73,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A) Davalı vekilinin birl
 
 ## İstanbul BAM 53. HD 2022/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841395600)
+
 Hukuk Dairesi ve 6.Hukuk Dairesi'nin yerleşik içtihatları ve uygulamasında da; eser sözleşmesi ilişkisinin varlığı kabul edilip sözleşmede bedel yazılı olmaması ya da sözlü sözleşme ilişkisinde tarafların bedelde anlaşamamaları halinde yüklenicinin gerçekleştirdiği imalât bedelinin sözleşme tarihinde yürürlükte bulunan 6098 sayılı TBK'nın 481. maddesi hükmünce yapıldığı yıl mahalli piyasa rayiçleriyle hesaplanacağı kabul edilmektedir.Bu açıklamalar doğrultusunda dosya kapsamı değerlendirildiğinde, taraflar arasında davalının hissedarı ve müteahhidi olduğu binanın "11.09.2013 tarihli riskli yapı tespit raporunun davacı tarafından hazırlanmasına" ilişkin sözlü bir anlaşma bulunmakla birlikte, bu anlaşmada iş bedelinin kararlaştırılmamış olduğu, mahkemece alınan bilirkişi heyeti raporunda, bu riskli yapı raporunun düzenlendiği yıl piyasa rayiçlerine göre 5.000,00 TL + KDV (5.900,00 TL) bedelin bu raporun konusunu oluşturan yapı için kadri maruf bir bedel olduğu, buna göre mahkemece davacının itirazın iptali talebinin asıl alacak bakımından kabulü gerekirken, davanın tümden reddine karar verilmiş olmasının usul ve yasaya aykırı olduğu, takipteki işlemiş faiz ile davadaki icra inkar
 tazminatı taleplerinin ise, davalının takipten önce temerrüte düşürüldüğü ispat edilemediğinden ve alacak bilirkişi incelemesi ile belirlendiğinden likit kabul edilemeyeceğinden yerinde olmadığı anlaşılmıştır.Açıklanan nedenlerle, davacı vekilinin istinaf talebinin kısmen kabulü ile, yerel mahkeme kararının HMK'nın 353/1-b-2. bendi gereğince kaldırılarak, davanın kısmen kabulü ile, davalının davaya konu takibe itirazının asıl alacak yönünden iptaline, işlemiş faiz talebi yönünden itirazın iptali talebinin reddine ve alacak likit olmadığından icra inkar tazminatı talebinin de dair yeniden esas hakkında karar verilmesi gerekmiştir.
 
@@ -73,6 +83,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1- Davacı vekilinin ist
 …
 
 ## İstanbul BAM 3. HD 2022/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725645000)
 
 Caddesi tarafında binaya giren ... ana su borusunun patlaması ile caddeye göre düşük kodlu iş yerine su akması nedeniyle hasar meydana geldiği iddia edilerek, hasar nedeniyle sigortalıya ödenen meblağın davalıdan tahsiline yönelik başlatılan icra takibine itiraz noktasında toplandığı, sigortalı tarafından davacı şirkete yazılan ihbar bildirimi üzerine davacı sigorta şirketinin eksper görevlendirerek, olay yerinde tespit yaptırdığı, ekspertiz raporuna göre ...
 Caddesi tarafından binaya giren ... ana su borusunun 16/04/2014 tarihinde patlaması ile suların arka caddeye göre düşük kodlu işyerine tavandan akması sonucu hasarın meydana geldiğinin tespit edildiği,mahkemece de kabul gören bilirkişi raporundaki tespitlere göre, davaya konu hasarın sigortalı işyerinin arka tarafından binaya giren ... ana su borusunun patlamasından kaynaklandığı ve sızan bu suların sigortalı işyeri içerisine girmesi sonucu oluştuğu, olayın ve zararın oluşumunda %100 kusurlu olduğu tespit edilen davalı ...'nin 6098 sayılı TBK'nun 49.maddesine göre sorumlu olduğu, davacının, eksper tarafından belirlenen 16.17,53TL tutarındaki hasar bedelinden tenzili muafiyet uygulamadan 20/05/2014 tarihinde sigortalısına ödeme yaptığı, TTKnun 1472.maddesine göre, sigortacının hasar bedelini ödemekle, poliçe kapsamında ödediği bedel yönünden sigortalısının kanuni halefi olduğu ve onun hak kazandığı tüm haklara aynen sahip olduğu, poliçe kapsamı dışındaki ödemelerin ise hatır ödemesi olup, bu halde davacının 16.172,53TL(ödediği bedel) - 1.800TL(tenzili muafiyet)=14.372,53TL yönünden aktif husumet ehliyeti bulunduğu, poliçedeki artışın maddi hata yapılarak şerhin yanlış yazıldığı,
@@ -87,6 +99,8 @@ Caddesi tarafından binaya giren ... ana su borusunun 16/04/2014 tarihinde patla
 arasında 1.375,04TL işlemiş faiz talep edebileceği,davacının takipte 14.372,53 TL asıl alacak+1.375,04 TL işlemiş faiz= 15.747,57 TL alacaklı olduğu belirlenmekle, kök bilirkişi raporunun taraf,mahkeme ve Yargıtay denetimine elverişli olduğu,bu nedenle yeni bilirkişi incelemesi yapılmasının gerekmediği anlaşılmıştır.
 
 ## Adana BAM 6. HD 2022/354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742102400)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Yapılan çelik çatı projesinde hatalı oluk eğimlerinden dolayı klima santrallerinin olduğu çatı katı kazan dairesinde su sızıntısı oluştuğunu, güneş enerji borularında birçok kez su kaçakları oluştuğunu, davacı firmanın iyi niyetle tamir ettiğini, planlama iyi yapılmadığından panellerin 2 ad. vinç çağrılarak taşınmasının sağlandığını, güneş enerjilerini devreye almak için ...
 
@@ -105,6 +119,8 @@ Davacı taraf, davalının Adana merkezde yaptırdığı ... Otel'in, dış ceph
 İlk derece mahkemesince davanın kabulü ile itirazın iptaline ilişkin verilen karar yerinde ise de, alacağın varlığı ve miktarı, yapılan keşif ve alınan bilirkişi raporuyla tespit edildiğinden alacak likit değildir. Bu yönüyle davacı vekilinin icra inkar tazminatı talebinin reddine karar verilmesi gerekirken icra inkar tazminatına hükmedilmiş olması yerinde değildir.
 
 ## Kayseri BAM 6. HD 2022/338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730253600)
 
 Dava, ilamsız icra takibine yapılan itirazın iptali talebine ilişkindir.
 

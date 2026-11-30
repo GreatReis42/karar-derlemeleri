@@ -62,7 +62,7 @@ Olayın gelişimi, istek ve savunma ile mahkemenin gerekçesi birlikte değerlen
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644582300)
 
-06 AT 3963 plaka sayılı araç nedeniyle davalıya yapılan sigorta ödemesi ve araç bedeli TMK.nun 202 maddesine göre edinilmiş maldır. Bu halde, mahkemece, sigortacı tarafından ödenen miktar ile aracın üçüncü kişiye satımından kaynaklanan miktar belirlenerek bu miktarın yarısının TMK.nun 236/1. maddesine göre davacının katılma alacağı olduğu kabul edilerek, davacının talebi de dikkate suretiyle hüküm altına alınması gerekirken yazılı gerekçe ile araç yönünden davanın reddine karar verilmesi usul ve yasaya uygun değildir.
+... plaka sayılı araç nedeniyle davalıya yapılan sigorta ödemesi ve araç bedeli TMK.nun 202 maddesine göre edinilmiş maldır. Bu halde, mahkemece, sigortacı tarafından ödenen miktar ile aracın üçüncü kişiye satımından kaynaklanan miktar belirlenerek bu miktarın yarısının TMK.nun 236/1. maddesine göre davacının katılma alacağı olduğu kabul edilerek, davacının talebi de dikkate suretiyle hüküm altına alınması gerekirken yazılı gerekçe ile araç yönünden davanın reddine karar verilmesi usul ve yasaya uygun değildir.
 
 ## Yargıtay 8. HD 2012/9488 K.
 

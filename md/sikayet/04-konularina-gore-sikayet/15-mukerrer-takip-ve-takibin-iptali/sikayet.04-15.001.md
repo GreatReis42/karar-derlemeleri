@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2026/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033000)
+
 Bölge Adliye Mahkemesinin 25.03.2024 tarihli ve 2023/1246 Esas, 2024/584 Karar sayılı kararı ile; aynı takip dosyasında veya aynı alacak için daha sonra yapılan takip dosyasında, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararlarının kesinleşmiş olması koşuluyla sonraki icra mahkemesi kararları için kesin hüküm teşkil edeceği, Akçaabat İcra (Hukuk) Mahkemesinin 10.05.2019 tarihli ve 2018/157 Esas, 2019/44 Karar sayılı kararının gerekçesinde haciz tutanağının kesin aciz vesikası hükmünde olduğunun belirtildiği, bu nedenle aciz vesikasının kesin aciz belgesi niteliği taşıdığı, dolayısıyla uygulanacak zamanaşımı süresinin yirmi yıl olduğu gerekçesiyle istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden hüküm kurulmak suretiyle şikâyetin reddine karar verilmiştir.
 
 …
@@ -28,6 +30,8 @@ Bölge Adliye Mahkemesinin 25.03.2024 tarihli ve 2023/1246 Esas, 2024/584 Karar 
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031692400)
 
 İcra ve İflas Kanunu’nun 167 nci maddesinin birinci fıkrasına göre alacaklının kambiyo senetlerine özgü haciz yolu ile takip yapabilmesi için alacağının mutlaka bir kambiyo senedine bağlı olması gerekir. 2004 sayılı Kanun'un 168 inci maddesinin 3 ve 170/a maddesinin birinci fıkrasına göre kambiyo senetlerine özgü haciz yolu ile takipte borçlu, ödeme emrinin tebliğinden itibaren beş gün içinde icra mahkemesine başvurarak, takibe dayanak senedin kambiyo senedi niteliğinde olmadığını ileri sürerek takibin iptalini talep edebilir. 2004 sayılı Kanun'un 170/a maddesinin ikinci fıkrasına göre süresinde yapılmak kaydıyla borçlu tarafından başka bir şikâyet veya itirazda bulunulması üzerine bu husus icra mahkemesince kendiliğinden ve öncelikle dikkate alınır. Bu inceleme sonucunda icra mahkemesi takip dayanağı senedin kambiyo senedi niteliğinde olmadığı kanısına varır ise icra takibinin iptaline karar verir. Ancak 2004 sayılı Kanun'un 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz.
 Başka bir anlatımla borçlu imzaya itirazını geri almış veya borcu kısmen veya tamamen kabul etmiş ise, takip dayanağı senet kambiyo senedi niteliğinde olmasa veya alacaklı kambiyo hukuku gereğince takip hakkına sahip olmasa bile, icra mahkemesi 2004 sayılı Kanun'un 170/a maddesine göre şikâyet üzerine veya resen takibin iptaline karar veremez.
@@ -38,6 +42,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919406000)
+
 …
 
 ...Takibe konu belgede alacaklının kambiyo hukuku mucibince takip hakkına sahip olmaması, İİK'nun 170/a maddesi hükmü gereğince takibin iptali sebebi ise de, aynı maddenin son fıkrası uyarınca; her ne suretle olursa olsun borç kısmen veya tamamen kabul edilmiş ise, icra mahkemesi yukarıda belirtilen sebebe dayanarak İİK'nun 170/a maddesi gereğince takibin iptaline karar veremez.
@@ -47,6 +53,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 4\. 2004 sayılı Kanun'un 170/a maddesi gereğince icra mahkemesi, müddetinde yapılan şikâyet ve itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını resen nazara alarak kambiyo senetlerine özgü haciz yolu ile yapılan takibi iptal edebilir. Ancak 2004 sayılı Kanun'un 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz. Başka bir anlatımla borçlu imzaya itirazını geri almış veya borcu kısmen veya tamamen kabul etmiş ise, takip dayanağı senet kambiyo senedi niteliğinde olmasa veya alacaklı kambiyo hukuku gereğince takip hakkına sahip olmasa bile icra mahkemesi 2004 sayılı Kanun'un 170/a maddesine göre şikâyet üzerine veya re'sen takibin iptaline karar veremez.
 
 ## Yargıtay HGK 2019/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387700)
 
 Yerel Mahkemece;
 Yargıtay’ın yerleşik içtihatları ve görüşüne göre, bir senedin teminat senedi vasfını taşıyabilmesi için ya senet üzerinde neden teminat verildiği ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirleneceği, aksi hâlde senedin teminat senedi vasfını taşımayacağı, bu nedenledir ki; teminat senedi vasfını taşımayan senedin bono niteliğinde olacağı ve kambiyo senetlerine özgü haciz yolu ile takip konusu edilebileceği, senette ya da başka bir belge ile teminatın ne için verildiğinin belirlenmesi durumunda teminat senedinin kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilemeyeceği, genel haciz yolu ile takip yapılabileceği ya da bir alacak davasına konu edilebileceği, somut olayda takip dayanağı belgenin kambiyo senedi vasfında olduğu, takip alacaklısı ve takip borçlusu arasında ipotekli bir borç ilişkisi mevcut bulunsa da alacaklının tahsilde tekerrüre meydan vermemek kaydı ile isterse bonoyu kambiyo senetlerine mahsus takip yolu ile takipte icra takibine konu edebileceği veya ipoteğin paraya çevrilmesi yolu ile icra takibi başlatabileceği, aradaki kredi borcu ilişkisinin münhasıran takip dayanağı belgeyi kambiyo
@@ -64,6 +72,8 @@ Bu inceleme sonucunda icra mahkemesi takip dayanağı senedin kambiyo senedi nit
 Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düzenleme 6100 sayılı HMK'nın 119. maddesidir. Bu maddede “Dayanılan hukuki sebepler” ve “Açık bir şekilde talep sonucu”nu göstermek ödevi davacıya yüklenmiştir. Davacı, dilekçesinde “tarafımıza gönderilen ödeme emrinin iptal edilip ÖRNEK-7 form gönderilmesine karar verilmesini ilgili yasa maddeleri ışığında talep etmekteyiz,...İİK-170/a-2 madde ve fıkraları uyarınca İVEDİLİKLE ilintili icra dosyasının ve tarafımıza gönderilen ödeme emrinin iptaline karar verilmesini ilgili yasa maddeleri ışığında talep etmekteyiz... duruşmasız evrak üzerinden incelenerek ...yokluğumda karar verilmesini talep etmekteyiz” demektedir.
 
 ## Yargıtay HGK 2014/929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84134600)
 
 Hakkında icra takibi yapılan borçlular, mirası reddettiklerini bildirerek hakkındaki takibin iptalini icra mahkemesinden isteyebilirler. Mirasçı sıfatı ile hakkında takip yapılan borçlunun bu başvurusu, İİK. nun 16.madde kapsamında şikayet olarak kabul edilmelidir. Bu konudaki şikayet ise taraf ehliyetine ilişkin olup kamu düzeni ile ilgili olduğundan, İİK. nun 16/2.maddesi uyarınca süreye de tabi değildir.
 

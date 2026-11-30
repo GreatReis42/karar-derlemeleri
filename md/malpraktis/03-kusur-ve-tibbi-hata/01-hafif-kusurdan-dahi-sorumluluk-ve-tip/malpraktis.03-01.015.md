@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/14872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240612500)
+
 Davacılar, murislerinin plastik fabrikasında çalıştığı sırada zehirlenerek kalp krizi geçirmesi üzerine 06.04.2007 tarihinde davalı hastaneye kaldırıldığını, kalbinin çalıştırılarak yoğun bakıma alındığını,yoğun bakım sırasında yapılan tetkikleri ve kardiyoloji uzmanının konsültasyonu sonucu bir kalp rahatsızlığının bulunmadığının tespit edildiğini, murisin arkadaşları tarafından dumandan rahatsızlandığının doktorlara iletildiği ve davalı hastane doktorları tarafından zehirlenmeden şüphelenilmesine rağmen bunun gereklerinin yapılmadığını, sekiz gün süren yoğun bakım tedavisi sonucu vefat ettiğini, her ne kadar ölüm sebebi olarak kalp krizi olduğu belirtilmiş ise de, zehirlenme nedeniyle yapılması gereken tedavinin uygulanmamasına bağlı olarak ölümün gerçekleştiğini ileri sürerek; fazlaya ilişkin haklarını saklı tutarak 10.000 TL maddi tazminatın davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
 Davalı ... savunmasında, hastaya gerekli tıbbi müdahalenin yapıldığını kusurlarının bulunmadığını savunarak davanın reddini dilemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yar
 
 ## Yargıtay 3. HD 2016/13962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327849400)
+
 Davacı dava dilekçesinde; davacının, 2007 yılının Eylül ayında davalı ile davacıya yapılacak implant montajı ile porselen dişten oluşan alt/üst çene damak montajı için anlaştıklarını, davacının tedavinin tamamlanmasının ardından, çenesinde ağrı ve rahatsızlık hissettiğini ve alt çenesindeki protezlerin implantlarıyla beraber çıktığını, davalının, davacının şikayetlerini çenenin alışma süresinde olduğu ve şikayetlerinin zamanla geçeceğine yönelik beyanlarıyla geçirdiğini, ancak 2011 yılı Nisan ayında alt protezin 2 adet implantıyla beraber yerinden çıktığını, yapılan tetkiklerde davacının alt çene kemiklerinin zamanla ufalandığından bahisle davalının garantiyi üstlenmediğini, alt protezi iki adet implantlarıyla beraber yeniden çıkan davacının 2 ayrı diş hekimine kontrole gittiğini ve her iki hekiminde alt ve üst çeneye çakılan implantların eğik olarak çakıldığından dolayı alt çene protezinin 3 yıl gibi kısa bir sürede üzerinde 2 implantla beraber yerinden çıktığını belirttiklerini, davacının davalı hakkında...Diş Hekimleri Odasına şikayette bulunduğunu, yapılan tespit sonucunda, davalının uyguladığı implant tedavi ve montajının hatalı olduğuna ilişkin görüş bildirildiğini, davalının
 söz konusu uygulama için gerekli ve yeterli planlamayı yapmadığını, uygulama için davacının bütün doğal dişlerinin davalı hekim tarafından çekildiğini, ayrıca estetik açıdan uygulama öncesinden daha kötü duruma geldiğini, sosyal güvenini kaybettiğini ileri sürerek fazlaya ilişkin her türlü talep ve dava hakları saklı kalmak kaydıyla 20.000 TL maddi, 20.000 TL manevi olmak üzere toplam 40.000 TL tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -53,6 +57,8 @@ Hal böyle olunca, mahkemece yapılacak iş, davacı tarafça idare mahkemesinde
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/7357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221964100)
 
 Davacılar, davalı ...'in davalı Hastanede kadın doğum uzmanı olduğunu, eşinin doğumunun hastanede doktor tarafından gerçekleştirildiğini, doğumda küçük ...'in omuz takılması sonucunda sol kolunun sakat kaldığını, davalıların gerekli dikkat ve ihtimamı göstermeyerek, kusurlu davrandığını, diğer davalı Hastanenin de, istihdam eden sıfatıyla sorumlu olduğunu, manevi yönden çöküntüye uğrayıp, ruhsal bütünlüklerinin ağır şekilde ihlale uğradığını ileri sürerek, 10.000 Tl. maddi, 55.000 manevi tazminatın 15.5.2003 tarihinden, itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişlerdir.
 
@@ -70,6 +76,8 @@ SONUÇ : Yukarıda açıklanan nedenle temyiz olunan kararın davacılar yararı
 
 ## Yargıtay 13. HD 2016/6289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220116800)
+
 Davacılar vekili, müvekkillerinden ...’ün 14.01.2013 tarihinde, davalı kadın doğum uzmanı ...’ın müdahalesiyle, davalı ...’nde sezaryenle doğum yaptığını, davalı doktorun doğumun çok iyi geçtiğini belirtmesine rağmen doğumdan hemen sonra, bebeğin aşırı derecede inlemeye başladığını, bu durumun yedi saat boyunca devam ettiğini, bebeğin yeni dünyaya gelmesi nedeniyle durumun normal olduğunun söylendiğini, hiçbir doktorun ilgilenmediğini, sadece ebe hemşirenin geldiğini, onun da ne yapacağını bilemediğini, akabinde bebeğin hızlı ve inlemeli solunum teşhisiyle ...’ne sevk edildiğini, yapılan kontroller sonucunda bebeğin sağ ayağında kemik kırığı meydana geldiğinin tespit edildiğini, bebeğin 9 gün boyunca yenidoğan ünitesinde yattığını, bu durumun müvekkilleri davacıları çok üzdüğünü, derin bir acı yaşadıklarını, davalıların gerekli özen ve titizliği göstermediklerini ileri sürerek her bir müvekkili için 20.000,00’er TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar davanın reddini dilemişlerdir.
@@ -84,6 +92,8 @@ Doğumdan sonra bebeğin inlemesine ve bunun uzun saatler boyunca devam etmesine
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/5642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207445500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sağ yirmilik dişinin dolgusunun kırılıp diş etine batması şikayeti ile 04/01/2012 tarihinde tavsiye üzerine davalı diş hekimine başvurduğunu, davalı hekim tarafından yapılan fiziki muayene sonucu, alt-üst çene kemiklerinde çok büyük kemik erimesi olduğu, dişlerinin hepsinin çekilip komple protez damak yapılması gerektiği, başka bir tedavi şansının olmadığının bildirildiğini, müvekkili tarafından implant uygulamasının yapılıp yapılamayacağı sorulduğunda ise, mevcut çene kemiğine implant yapılamayacağının söylendiğini, müvekkilinin başka seçenek olmadığına inandırılması üzerine 6.000,00 TL karşılığında 24 dişinin çekilip protez damak yapıldığını, üst damak protezi damağa uygun yapılmadığı için 21/12/2012 tarihinde ... Ü...
 
@@ -100,6 +110,8 @@ Davaya dayanak yapılan maddi olgu, gerekli tedavi yapılmak suretiyle dişlerin
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/3243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228608400)
 
 Davacılar, davalı şirkete ait Hastanede murisleri ...'in, uzun yıllar boyunca periyodik kontrollerinin yapıldığı bir sırada murislerine pankreas kanseri teşhisi konulduğunu, davalılardan Prof.
 
@@ -124,6 +136,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalılar yararına
 
 ## Yargıtay 3. HD 2016/1256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205162600)
+
 Davacı vekili dilekçesinde; müvekkilinin annesi ...'ın davalı şirkete bağlı ... hastanesinde plastik cerrah olarak çalışan diğer davalı doktor ... tarafından yapılan ameliyat sonrasında hayatını kaybettiğini, ameliyat öncesinde ...'ta bulunan rahatsızlıkların davalı doktora anlatılarak uyarıldığını, doktorun gerekli tahlilleri yapacakları yönünde beyanda bulunduğunu, fakat buna rağmen müvekkilin annesinin ameliyat sonrasında vefat ettiğini, henüz 13 yaşında olan müvekkilinin annesini kaybetmesi neticesinde ruhsal anlamda büyük bir çöküş yaşadığını ileri sürerek; 20.000 TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000 TL maddi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı şirket vekili cevap dilekçesinde; ...'ın müvekkili şirkete ait hastaneye karnında yağ oluşumu şikayeti ile başvurduğunu, akabinde gerekli tüm tıbbi tetkik ve tahlillerin yapılmasından sonra ameliyat edildiğini, ameliyat sonrasında da gerekli takiplerin yapıldığını ve herhangi bir olumsuz durumla karşılaşılmadığını, 25.01.2008 günü hastanın aniden kötüleşmesi üzerine derhal müdahalenin yapıldığını ancak hastanın vefat ettiğini, tüm bu aşamalarda müvekkili şirketin üzerine düşen yükümlülükleri yerine getirdiğini, herhangi bir kusurunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -139,6 +153,8 @@ SONUÇ: Mahkeme kararının yukarıda açıklanan gerekçe ile bozulması gereki
 
 ## Yargıtay 13. HD 2015/37646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179931400)
+
 Davacılar, murisleri ... "un 11.12.2005 tarihinde nefes darlığı, göğsünün sol tarafında ağrı, sol kolda ağrı, kusma şikayetleri ile rahatsızlanması üzerine, davalı hastaneye kaldırıldığını, murislerine gece 1.00 den sabah 9.00 a kadar tansiyon ölçümü ve serum bağlanması dışında hiç bir tıbbi müdahalenin yapılmadığını, bilahare murislerinin kalp krizi sonucunda 13.45 de öldüğünü, davalı doktorun gerekli dikkat ve ihtimamı göstermeyerek, kusurlu davrandığını, diğer davalı Hastanenin de, istihdam eden sıfatıyla sorumlu olduğunu, manevi yönden çöküntüye uğrayıp, ruhsal bütünlüklerinin ağır şekilde ihlale uğradığını ileri sürerek, maddi ve manevi tazminat olmak üzere toplam 35000 TL nin 11.12.2005 tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişlerdir.
 
 …
@@ -153,6 +169,8 @@ Ceza Mahkemesinde aldırılan bu raporlar davacıların iddialarını karşılam
 SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/21059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474952000)
 
 Davacı, davalı doktor ... tarafından yapılan muayene sonucu fıtık ameliyatı yaptığını, ameliyat sonrasında sağ testisi ve baldırında oluşan şiddetli ağrı nedeniyle davalıya başvurduğunu, kullanılan ilaçlara rağmen bu durumun geçmediğini, sonrasında üroloji doktoru olan diğer davalıya yönlendirildiğini, bu doktor tarafından yumurtalıkta biriken suyun alınması amacıyla ameliyat olduğunu,bu ameliyata rağmen ağrısının devam ettiğini, sonrasında testiste biriken kan nedeniyle çürüme olduğu ve alınacağının söylenmesi üzerine davalılara güvenmeyerek bir başka hastanede ameliyat olduğunu ve testisinin alındığını, iş gücü ve cinsel yaşamının sekteye uğradığını ileri sürerek; şimdilik 5.000 TL maddi ve 50.000 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -174,6 +192,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının tüm, davacı
 
 ## Yargıtay 3. HD 2015/17155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131710000)
+
 Davacı vekili dilekçesinde; müvekkilinin 2008 yılında davalı şirkete ait hastanede diğer davalılar tarafından diş tedavisi işlemleri (üst çene orta hattının düzeltilmesi ve eksik olan sol ikinci kesici dişin yerine implant yapılması için yer açılmasını içeren ortodontik tedavi) başlatılıp 2011 yılı Nisan ayına kadar adı geçen hastanede tedavilerinin sürdüğünü, daha sonra başka bir hastaneye başvurduğunda müvekkiline uygun olmayan tedavi ve implant uygulamaları hazırlığı yapıldığının belirlendiğini, bu tedaviler nedeniyle müvekkilinin 4 yıl boyunca ağrılar yaşayıp, sıkıntılar çektiğini olumlu sonuç alamadığını, bu nedenle yanlış uygulamalardan doğan eylemleri nedeniyle 3.143.39 TL maddi, 50.000 TL manevi tazminatın davalılardan tahsilini talep etmiştir.
 
 Davalı E..
@@ -189,6 +209,8 @@ Bu durumda mahkemece, davacı vekilinin dilekçesindeki itirazları da karşıla
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/15543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174609900)
 
 Davacılar, kızları ...'nın davalı hastanede 26.12.2002 tarihnde dünyaya geldiğini, doğumdan iki gün sonra bebekte hiçbir problem olmadığı, mevcut sarılığın önemsiz bir bebek sarılığı olduğu bildirilerek taburcu edildiklerini, bebeğin kontrolü için 3 gün sonra hastaneye gelmelerinin söylendiğini, hatta taburcu olduklarının ertesi günü başka bir vesile ile tekrar davalı hastaneye gittiklerinde yapılan kontrolde yine mevcut sarılığın önemsiz olduğu belirtildiğinden, randevu gününde kontrol için gittiklerini ancak bebekteki sarılık oranı yüksek çıkınca kendi hastanelerinde yoğun bakım ünitesi olmaması nedeniyle başka bir hastaneye gitmelerinin söylendiğini, bunun üzerine başka bir hastaneye gittiklerinde oradaki yetkililerin, sarılık mikrobunun bebeğin beynine ciddi zarar vermiş olduğunu, belki 1 saat önce gelinse kurtulabileceğini ancak geç kalınmış olduğunu belirttiklerini, uzun süren tedaviye de cevap vermediğini, çocuğa şuan ağır zeka geriliği tanısı konulduğunu ve tüm vücut fonksiyon kaybı oranının %90 olduğunu, bu durumun oluşmasına davalıların özensiz ve kusurlu hareketlerinin sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile, 5.000TL maddi
 tazminat ile davacı anne için 25.000TL, davacı baba için 25.000TL olmak üzere toplam 50.000TL manevi tazminatın yasal faizi ile birlikte davalılardan tahsilini istemişler; 12.11.2013 tarihli ıslah dilekçesiyle maddi tazminat taleplerini 345.120,88TL olarak artırmışlardır.

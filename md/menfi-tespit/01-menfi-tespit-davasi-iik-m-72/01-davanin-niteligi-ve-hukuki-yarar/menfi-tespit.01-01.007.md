@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2016/4756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200537900)
+
 Davacı vekili dilekçesinde;davalı kurumun müvekkiline 2007 yılı Aralık ayına ilişkin 35.808,66 TL fatura gönderdiğini ve elektriğin kesilmesi üzerine taraflar arasında ihtilaf oluştuğunu, müvekkilinin menfi tespit davası açtığını, dava sonucunda müvekkilinin 4.574,65 TL borçlu olduğu, 31.234,01 TL borçlu olmadığının tespitine karar verildiğini, karar içeriğinde faturanın herhangi bir dayanağı olmadığı varsayıma dayalı olarak hazırlandığının belirtildiğini, davacının bu afaki miktarı ödeyemediği için elektriğinin kesildiğini ve bu nedenle arazisindeki ağaçların zarar gördüğünü, açtıkları menfi tespit davasında ağaçların kuruma tehlikesini bildirdirerek elektriğin tedbiren açılmasını talep ettiklerini ancak mahkemece tedbir kararı verilmediğini, susuzluk nedeniyle müvekkilinin 980 adet 25 yaşlarında mandalina-portakal ağacının kuruduğunu, bu kuruma sonucunda 2008,2009,2010,2011 yıllarına ilişkin ürün kaybının söz konusu olduğunu, şayet davalı tarafından doğru miktarda borç fatura edilseydi müvekkilinin bu miktarı rahatlıkla ödeyip ağaçların kuruması durumu ile karşılaşmayacağını ileri sürerek, kuruyan ağaç bedelleri ve yıllar itibariyle ürün kaybının belirlenmesini ve ürün kaybının
 yaşandığı 2008 yılı Mart ayından itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, ayrıca uzun yıllar emek harcayarak büyüttüğü ve tam verim elde etmeye başladığı ağaçların kurumasının müvekkilinde manevi zarara yol açtığını ileri sürerek 15.000 TL manevi tazminatın da davalıdan tahsiline karar verilmesini talep ve dava etmiş, davacı vekili maddi tazminat yönünden bilirkişi raporu ile belirlenen 360.666,09 TL üzerinden harcını 28.05.2013 tarihinde ikmal etmiştir.
 
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 19. HD 2016/3214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230578200)
+
 Davacı vekili birleşen davada, dava konusu takip dosyasına dayanak 4 adet teslim fişindeki imzanın davalının murisi ...'a ait olmadığını, murisin ....nin %50 oranında ortağı olduğunu, teslim fişlerinde teslim alan kısmında “...” yazdığını, murisin karşı tarafa borcu olmadığını ileri sürerek davacının icra takip dosyasında ve başka borcunun bulunmadığının tespitine, takibin iptaline, %40 kötü niyet tazminatına karar verilmesini istemiştir.
 
 Mahkemece yapılan yargılamada toplanan delillere ve benimsenen bilirkişi raporuna göre; icra takibine konu mal teslim fişlerinin ... adına tanzim edildiği, teslim alan kısmında sadece imza bulunduğu, davacının ticari defterlerinde ... adına bir kaydın bulunmadığı ancak ....den 31.12.2012 tarihi itibariyle 501,69 TL alacaklı olduğunun tespit edildiği, bu durumun da davacının ... ile ticari ilişkisinin bulunduğunu gösterdiği, davacının anılan şirketten alacağını tahsil edebileceği, davalılara husumet yöneltilemeyeceği gerekçesiyle davanın husumet yönünden reddine karar verilmiş, hüküm asıl davada davacı-birleşen davada davalı vekilince temyiz edilmiştir.
@@ -46,6 +50,8 @@ Dava konusu icra takibine itiraz üzerine alacaklı-davacı tarafından itirazı
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2016/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207986200)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -61,6 +67,8 @@ SONUÇ: Yukarıda gösterilen nedenlerle; HUMK’un 440-442 maddeleri gereğince
 
 ## Yargıtay 19. HD 2016/2012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229375200)
+
 Davacı vekili, davalı tarafından müvekkili aleyhine bonoya dayalı olarak takip başlatıldığını, tarafların bir araya gelerek alacak ve borç ilişkisini protokole bağladıklarını ve bu protokol uyarınca ödemelerde bulunduklarını, yeni iki adet senet verildiğini ve bunların da ödendiğini ileri sürerek, borçlu olmadıklarının tespitini talep ve dava etmiştir.
 
 Davalı vekili, borcun tasfiyesi yönünden 30.06.2003 tarihli protokol düzenlendiğini yapılan ödemelerin protokolün 3. maddesi uyarınca faize mahsup edildiğini ve borcun devam ettiğini beyan ederek davanın reddini istemiştir.
@@ -75,6 +83,8 @@ SONUÇ : Yukarıda açıklanan nedenle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 19. HD 2016/1105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229036900)
+
 Bu durumda öncelikle HMK'nın 31. maddesinde yer alan hakimin davayı aydınlatma görevi çerçevesinde davacılara menfi tespit talebiyle ilgili miktar yönünden açıklama yaptırılarak menfi tespit davasına konu edilen miktar yönünden 492 sayılı Harçlar Kanunu'nun 28/a ve 32. maddeleri uyarınca eksik peşin harcın tamamlattırılması gerekmektedir. Zira eksik peşin harç tamamlanmadıkça davaya devam edilemez.
 
 …
@@ -82,6 +92,8 @@ Bu durumda öncelikle HMK'nın 31. maddesinde yer alan hakimin davayı aydınlat
 SONUÇ : Yukarıda açıklanan nedenlerle asıl davanın davalı-birleşen davanın davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/30286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135400700)
 
 Davacı, davalı ile aralarında PVC işinden kaynaklı ticari bir ilişki olduğunu, bu ilişki başladığı sırada davalıya 100.000,00 TL bedelli bonoyu teminat senedi olarak verdiğini, aralarında anlaşmazlık çıkması üzerine ticari ilişkinin devam etmemesini kararlaştırdıklarını, 07.07.2014 tarihindeki hesaplaşmaya göre davalıya 15.400,00 TL borcu olduğunun belirlendiğini, bunun üzerine 100.000,00 TL bedelli teminat senedini iade etmesi karşılığında 15.400,00 TL bedelli senedi vereceğini davalıya söylediğini, davalının da kabul etmesi üzerine bonoyu boş olarak imzaladığını, davalının 100.000,00 TL bedelli senedi vereceği sırada bononun üzerinde lehtar ve keşideci olarak kendi adı olduğunu fark edince, davalının boş olarak imzaladığı bonoyu cebine koyduğunu ve “benim senden 998.000,00 TL alacağım var, boş bonoya bu miktarı yazacağım” dediğini, bu arada polis çağırdığını ve her iki bononun da davalıda kaldığını, davalının Cumhuriyet Savcılığı dosyasında 100.000,00 TL lık bononun teminat olarak kendisine verildiğini ve kendisinin alacağının sadece 15.400,00 TL olduğunu kabul ettiğini, takibe dayanak 100.000,00 TL lık bono aslı incelendiğinde lehtar kısmında adının altına davalının adının da
 yazıldığını, bu değişiklikle ilgili kendisinin hiçbir parafının olmadığını, lehtar kısmına davalının adının sonradan ilave edildiğini, ayrıca lehtar ve keşideci kısmında kendi adının yazdığını, bu durumda bononun geçersiz olduğunu ileri sürerek, 100.000,00 TL lik bonoya dayalı icra takibinden dolayı davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
@@ -102,6 +114,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın BO
 
 ## Yargıtay 19. HD 2015/17506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194577200)
+
 Davacı vekili, taraflar arasındaki ticari ilişki kapsamında müvekkilince davalıdan satın alınan toplam mal bedelinin 332.986,34 TL olduğunu, buna karşılık 31.900,00 TL çek bedelinin ve 985,89 TL bakiye bedelinin ödendiğini, 271.720,66 TL değerinde de mal iadesi yapıldığını, 23.379,79 TL bakiye borç kalmasına rağmen 198.892,00 TL asıl alacak talep edildiğini ileri sürerek, davalıya 170.512,21 TL borçlu olmadığının tespiti ile takibe konu edilen çeklerin bu kadarlık kısmının ve takibin belirtilen bölüm üzerinden iptaline ve % 40 oranında kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, yanlar arasında mal iadesine yönelik bir anlaşma bulunmadığını, hiçbir mecburiyeti olmadığı halde müvekkilinin davacıdan bir kısım malları iade aldığını, iade edilen malların çoğunluğunun bozuk olduğu ve iade faturasında belirtilen malların bir kısmının da eksik gönderildiğini, kabul edilen toplam iade bedelinin 101.108,66 TL olduğunu, bu durumda davacının 199.977,69 TL borcu kaldığını, davanın haksız olduğunu bildirerek, davanın reddini savunmuş ve % 40 oranında tazminatın davacıdan tahsilini istemiştir.
@@ -115,6 +129,8 @@ Dava menfi tespit davası olup, borçlu bulunulmayan kısım açıkça gösteril
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/17107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193548200)
 
 Davalı vekili; davanın reddini istemiştir.
 
@@ -134,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/16335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192871400)
+
 Davalı vekili, müvekkilinin kötüniyetli olmadığını, davacıların İİK'nun 89. maddesinin birinci ve ikinci fıkraları uyarınca kendilerine tebliğ edilen ihtarnamelere yasal süresi içerisinde cevap vermedikleri için üçüncü haciz ihbarnamesinin gönderildiğini, kusurun davacılarda olduğunu, açılan davayı kabul ettiklerini, bundan dolayı müvekkilinin yargılama giderleri ile sorumlu tutulamayacağını belirterek, kabul beyanları doğrultusunda davanın kabulüne, davanın açılmasına sebebiyet verilmediğinden müvekkilinin yargılama giderleri ile sorumlu tutulmamasına karar verilmesini istemiştir.
 
 Mahkemece, her ne kadar davalı vekili davayı kabul etmiş ise de, haciz ihbarnameleri davalı alacaklının talebi ile gönderildiğinden davalının icra inkar tazminatı ile yargılama giderlerinden muaf tutulmasının mümkün olmadığı gerekçeleri ile davanın kabulüne, davalı tarafça dava açılmasına sebebiyet verildiği için icra dosyasındaki asıl alacağının % 20'si oranında icra ve inkar tazminatının davalıdan alınarak davacılara verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -146,6 +164,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA
 
 ## Yargıtay 19. HD 2015/14906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192544800)
+
 Davalı vekili, dava konusu icra takibine ilişkin tarafları ve konusu aynı olan itirazın iptali davasının derdest olduğunu , dolayısıyla davacı tarafından ileri sürülen taleplerin yeniden dava konusu yapılamayacağını,müvekkili banka ile dava dışı şirket arasında imzalanan sözleşmede davacıların müşterek ve müteselsil kefil olduklarını ,ayrıca davacı ... 'ın ipotek verdiğini ,dava dışı şirketin kredi borcunun ödememesi üzerine , hesabın kat edilip ,takip yapıldığını savunarak davanın derdestlik nedeni ile reddine karar verilmesini talep etmiştir.
 
 Mahkemece, davanın derdestlik nedeni ile usulden reddine karar verilmiş , hüküm davacılar vekili tarafından temyiz edilmiştir.
@@ -155,6 +175,8 @@ Dava itirazın iptali davası açıldıktan sonra aynı konu ile ilgili açılm�
 SONUÇ : Yukarıda belirtilen nedenlerle hükmün gerekçesi düzeltilerek ONANMASINA …
 
 ## Yargıtay 19. HD 2015/14532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192746300)
 
 Davacı vekili, müvekkili aleyhinde ... İcra Müdürlüğü'nün 2014/118 esas numaralı dosyası ile başlatılan icra takibinin dayanağı olan bono bedelinin ödenmiş olduğunu, bedelsiz kalan bonoyu işleme koyan davacının kötünüyetli olduğunu iddia ederek müvekkilinin dava konusu icra takibi ve dayanağı bono nedeniyle davalıya herhangi bir borcunun bulunmadığının tespitini, %20 'den az olmamak kaydıyla kötünüyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -168,17 +190,21 @@ SONUÇ:Yukarıda açıklanan nedenlere yerel mahkeme kararının davacı yararı
 
 ## Yargıtay 19. HD 2015/14246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191701500)
+
 Mahkemece, toplanan delillere göre; davacının mükerrerlik iddiasının yerinde olmadığı, zira davalı tarafça ilamsız takip ve rehnin paraya çevrilmesi yoluyla takip yapıldığı,rehinli traktörün satılarak borcun 19.000,00 TL'sinin ödendiği, bakiye borcun ise ödenmediği ve ilamsız takibe konu edildiği, ayrıca dava konusu alacağın zamanaşımına uğramadığı, bunun yanında davacının dava tarihi itibariyle 8.235,03 TL borçlu olduğu, asıl ve birleşen davaların ispatlanamadığı gerekçesiyle asıl ve birleşen davaların reddine karar verilmiş, hüküm asıl ve birleşen dava davacıları vekili tarafından temyiz edilmiştir.
 
 …
 
-Kabule göre ise; İİK'nun 72. maddesine dayalı olarak açılan menfi tespit davasının nisbi karar ve ilam harcına tabi olduğu, mahkemece davaya asliye hukuk mahkemesi sıfatıyla bakılacak ise, davacı tarafa asıl ve birleşen davalarda dava tarihi itibariyle ne miktar üzerinden borçlu olmadığının tespitini talep ettiği açıklattırılarak, bu tutarlar üzerinden eksik harcın tamamlatılması gerektiği gözetilmeden yargılamaya devam edilmesi doğru olmadığı gibi, karar başlığında birleşen dava davacıları... ve Murat Ayhan'ın gösterilmemesi de doğru görülmemiştir.
+Kabule göre ise; İİK'nun 72. maddesine dayalı olarak açılan menfi tespit davasının nisbi karar ve ilam harcına tabi olduğu, mahkemece davaya asliye hukuk mahkemesi sıfatıyla bakılacak ise, davacı tarafa asıl ve birleşen davalarda dava tarihi itibariyle ne miktar üzerinden borçlu olmadığının tespitini talep ettiği açıklattırılarak, bu tutarlar üzerinden eksik harcın tamamlatılması gerektiği gözetilmeden yargılamaya devam edilmesi doğru olmadığı gibi, karar başlığında birleşen dava davacıları... ve ...'ın gösterilmemesi de doğru görülmemiştir.
 
 Ayrıca, uyuşmazlığın çözümüne yönelik olarak alınan bilirkişi raporları ise yeterli incelemeyi içermediği gibi denetime de açık değildir. Mahkemece, konusunda uzman bir bilirkişi heyetine özellikle davacı tarafça yapılan ödemelerin icra dosyalarına yansıyıp yansımadığı ve davacının dava tarihi itibariyle icra takiplerinden dolayı borçlu olup olmadığı hususunda inceleme yaptırılarak sonucuna göre bir karar verilmesi gerekirken, yetersiz ve denetime açık olmayan bilirkişi raporlarının hükme esas alınması da doğru olmamıştır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/4523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199151500)
 
 Mahkemece yapılan yargılama sonucunda, davalı vekili cevap dilekçesi ile birlikte davayı kabul etmiş ise de, davalının davanın açılmasına sebebiyet verdiği anlaşıldığından masraf ve ücreti vekalet ile sorumlu tutulması gerektiği gerekçeleriyle, davanın kabulü ile, Uşak 4.
 
@@ -190,6 +216,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalı vekil
 
 ## Yargıtay 4. HD 2015/4097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/151649200)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -200,6 +228,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle davacı yararına 
 
 ## Yargıtay 12. HD 2015/3005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173141100)
+
 Borçlar Kanunu’nun 133. maddesine nazaran daha özel nitelikte bulunan ve çekin ibraz tarihine göre yürürlükte olan 6762 Sayılı TTK.nun 730/18. maddesi gereğince çekler hakkında da uygulanması gereken aynı Kanunun 662. maddesinde zamanaşımını kesen sebepler “dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi” şeklinde sınırlı olarak sayılmıştır. Yine, TTK.nun 730/18. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 663/2. maddesi gereğince zamanaşımı kesilince son işlem tarihinden itibaren müddeti aynı olan yeni bir zamanaşımı işlemeye başlar. Ayrıca, alacaklının, takibin devamını sağlayıcı nitelikte her takip işlemi ile de zamanaşımı kesilir ve yeni bir süre işlemeye başlar.
 
 TTK.nun 662. maddesinde, mücerret dava açılmasından söz edilmiş olup, bu davanın kimin tarafından açılacak bir dava olduğu hususunda açıklık bulunmamakta ise de, zamanaşımını keseceği belirtilen dava, alacaklının açacağı davalardır. Ancak, borçlu tarafından açılan menfi tespit davasında, alacaklı bu davaya katılmış ve alacak iddiasını ileri sürmüş ise, borçlunun açtığı menfi tespit davası da zamanaşımını keser. Menfi tespit davası sonuçlanıp kesinleşinceye kadar zamanaşımı işlemez. Öte yandan zamanaşımını kesen işlemler kimin için yapılmışsa onun için geçerli olur.
@@ -209,6 +239,8 @@ Mahkemece, borçlular tarafından Asliye Ticaret Mahkemesinin 2010/550 E. sayıl
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2015/2736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171882700)
 
 Davacılar, eczacı murisleri hakkında 2009 ilaç alım protokolü çerçevesinde davalı kurum tarafından uygulanmak istenen alacak ve cezai şart istemi yönünden borçlu olmadıklarının tespitini istemişlerdir.
 
@@ -224,6 +256,8 @@ Asliye Hukuk Mahkemesinin 2012/830 esas 2014/522 karar sayılı dosyasında ... 
 
 ## Yargıtay 12. HD 2015/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174062700)
+
 Alacaklının borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlattığı, takibin kesinleştiği, borçlunun Asliye Ticaret Mahkemesinde menfi tespit davası açtığı, bu mahkemeden alınan derkenar ile icra müdürlüğüne başvurup, sahtelik iddiasına dayanarak açılan menfi tespit davası nedeniyle icra takibinin HMK.nun 209. maddesi uyarınca durdurulması talebinde bulunduğu, bu talebin reddi üzerine icra mahkemesine şikayet yoluna başvurduğu, mahkemece şikayetin kabulü ile HMK.nun 209. maddesi uyarınca takibin şikayetçi borçlu yönünden durdurulmasına karar verildiği anlaşılmaktadır.
 
 İcra ve iflas hukuku, icra ve iflas takiplerinin usul hukuku niteliğindedir. Bu hukuk dalının amacı, bir yandan takip alacaklısının alacağına kavuşması için borçlu veya üçüncü kişilerin çıkarabilecekleri zorlukları ortadan kaldırmak, diğer yandan kötüniyetli takiplere karşı takip borçlusunun kendisini korumasını sağlayacak hukuki çareler bulmak, bu arada takipten etkilenen üçüncü kişilerin menfaatlerini korumak, takip işlemlerinin yapılması sırasında insan hak ve hürriyetlerinin ihlal edilmesini önlemektir. İcra iflas hukukunun en önemli kaynağı İcra ve İflas Kanunu olup, bu Kanun, icra ve iflas takibinden tahsile kadar uygulanması gereken usul hükümlerini düzenlemektedir.
@@ -233,6 +267,8 @@ Alacaklının borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine özgü 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 18. HD 2014/18710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106960300)
 
 Davacı vekili dava dilekçesinde, davacının GATA'dan mezun olarak tabip subay olarak görev yapmakta iken, Türk Silahlı Kuvvetlerinden ilişiğinin kesildiğini, davalı idarece mecburi hizmet yükümlülüğünü tamamlamadan ilişiğinin kesilmesi nedeniyle 36.696,84 TL borç tahakkuk ettirildiğini belirterek, idarece ödenmesi istenen borcun 16.415,00 TL sinden borçlu olmadığının tespitini istemiş, mahkemece davacının kısmi dava olarak açtığı davada hukuki yararı bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

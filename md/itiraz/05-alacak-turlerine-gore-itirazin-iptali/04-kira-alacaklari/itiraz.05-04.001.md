@@ -21,11 +21,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709860700)
+
 Davacı vekili; dava konusu taşınmazın İzmir 12. İcra Dairesinin 2005/7617 sayılı dosyası üzerinden müvekkiline ihale edildiğini ve ihalenin 06.04.2007 tarihinde kesinleşerek taşınmazın 12.03.2008 tarihinde davacı şirket adına tescil edildiğini, taşınmazda oturan davalının ise yapılan sözlü uyarılara rağmen müvekkili şirketin izin ve muvafakati olmaksızın taşınmazı kullanmaya devam ettiğini, İzmir 27.
 
 …
 
-Davalı; ecrimisile konu taşınmaz kendi adına kayıtlı iken taşınmazı kızı Yasemin Demir'e satış suretiyle devrettiğini, daha sonra icra takibi başlatıldığını ve taşınmazın davacı şirkete geçtiğini, tarafına herhangi bir sözlü uyarı yapılmadığını, ihtarname ile kendisinden ecrimisil istendiğini ancak taşınmazı tahliye ettikten sonra tebligat yapıldığını, bu nedenle ihtarnameye cevap verme gereği duymadığını, ekonomik gücünün de bulunmadığını, taşınmazı ihtarnameden önce tahliye ettiğini belirterek, davanın reddini savunmuştur.
+Davalı; ecrimisile konu taşınmaz kendi adına kayıtlı iken taşınmazı kızı ...'e satış suretiyle devrettiğini, daha sonra icra takibi başlatıldığını ve taşınmazın davacı şirkete geçtiğini, tarafına herhangi bir sözlü uyarı yapılmadığını, ihtarname ile kendisinden ecrimisil istendiğini ancak taşınmazı tahliye ettikten sonra tebligat yapıldığını, bu nedenle ihtarnameye cevap verme gereği duymadığını, ekonomik gücünün de bulunmadığını, taşınmazı ihtarnameden önce tahliye ettiğini belirterek, davanın reddini savunmuştur.
 
 …
 
@@ -45,6 +47,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan
 
 ## Yargıtay HGK 2021/1057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709858600)
+
 Davacı vekili dava dilekçesinde; davalının, müvekkiline ait gayrimenkulde kiracı olduğunu, 2008-2009 arası bir yıllık kirayı ödediğini ancak 2009-2010, 2010-2011 ve 2012-2013 dönemlerine ilişkin kira bedellerini ödemediğini, bunun üzerine davalı aleyhine İstanbul Anadolu 6. İcra Dairesinin 2012/24246 E. sayılı dosyası ile icra takibi başlatarak kira bedellerinin ödenmesi ve gayrimenkulü tahliye etmesi talebinde bulunduklarını, davalının icra takibine itirazında, 2009-2010 dönemine ilişkin ödeme yapıldığı hususunda müvekkilinin imzasını içeren makbuz veya banka dekontu ibraz etmediğini ileri sürerek itirazın iptali ile kira bedellerinin ödenmesine, davalının kiralanandan tahliyesine ve asıl alacağın %20’si oranında icra inkâr tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -61,6 +65,8 @@ Yapılan açıklamalar ışığında somut olay değerlendirildiğinde; davacın
 Davalının ödeme ve yıllık kira bedelinin 6.000TL olduğu savunması üzerinde durularak oluşacak sonuca göre alacakla ilgili olumlu-olumsuz bir karar verilmesinin gerekip gerekmediğine ilişkin uyuşmazlık yönünden; davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA (IV-B)
 
 ## Yargıtay HGK 2006/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77079500)
 
 Ne var ki, mahkemece 01.01.2002'den itibaren iki aylık kira alacağına yönelik itirazın, aylık kira bedeli aylık 5.000.000.000.-TL kabul edilerek, 10.000.000.000 -TL üzerinden iptali doğru değildir. Yukarıda açıklandığı şekilde 1.12.1996 başlangıç tarihli sözleşme ve davacı tarafından teklif olunup, davacının eda ettiği yemin sonucu aylık kiranın 2000 USD olduğunun kabulü gerekir. Yeminden dönülmesi de mümkün olmadığına göre bu miktar üzerinden sözleşmenin özel şartlar 6. maddesi ve 4531 Sayılı Yasa hükümleri nazara alınarak istenen aylar kira bedeline hükmetmek gerekirken yazılı şekilde karar verilmesinin doğru olmadığı bu defaki incelemeden anlaşılmıştır. Davalı vekilinin karar düzeltme istemi bu nedenle yerindedir …
 

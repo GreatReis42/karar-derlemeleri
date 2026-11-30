@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186055300)
+
 …
 
 : Asıl dava; ... işletme sözleşmesinin haksız feshi nedeniyle maddi zararın tazmini, birleşen dava sözleşme süresince oluşan cari hesap alacağının tahsili için başlatılan icra takibine vaki itirazın iptali talebine ilişkindir. Öncelikle ;davalı vekilinin usulü itirazlarının halli gerekir.
@@ -33,6 +35,8 @@ Taraflara beyanda bulunabilmeleri için ayrıca süre verilmez"hükmünü haiz o
 Asıl davanın reddine …
 
 ## İstanbul BAM 13. HD 2025/2095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186943300)
 
 Davalı ...
 
@@ -46,6 +50,8 @@ Anılan hükmün dava açılmadan önce arabuluculuğa başvurulması gerektiği
 Davalılar ... Sigorta A.Ş. ve ... Nakliyat...Ltd. Şti.'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/2021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187800400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...Taraflar arasında düzenlenen yazılı bir sözleşme bulunmadığı ancak davacının 2020 yılına ait defterlerinin incelenmesinde taraflar arasında ticari ilişki bulunduğu, davacı tarafından davalıya verilen nakliye hizmetinden kaynaklı davalı şirkete 16/11/2020 tarihli 3.540,00-TL bedelli 28/12/2020 tarih 3.363,00-TL bedelli ve 16/12/2020 tarihli 3.363,00 TL bedelli toplam 10.266,00-TL bedelli 3 adet faturanın kesildiği, faturaların davacının 2020 yılı yevmiye defterlerinde kayıtlı olduğu anlaşılmış olup davalı tarafından sunulan tediye makbuzları ile ... isimli şahısa 18/11/2020 tarihinde 3.540,00-TL, 16/12/2020 tarihinde 3.363,00-TL ve 28/12/2020 tarihinde 3.363,00-TL olmak üzere toplam 10.266,00-TL bedelli ödeme yapıldığının anlaşıldığı ve makbuzlarda ... isimli şahsın imzasının bulunduğu ve bu şahsın davacının sigortalı çalışanı olduğu dosyaya sunulu hizmet dökümünden anlaşılmış olup yine makbuzlarda davaya konu fatura numaralarının belirtildiği, buna göre davaya ve takibe konu fatura bedelleri davacının sigortalı çalışanına makbuz karşılığında takip öncesi ödenmiş olup davalı tarafından ödeme olgusunun ispatlandığı anlaşılmakla..." gerekçesiyle davanın reddine, karar verilmiştir.
@@ -61,11 +67,15 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 3. HD 2025/1996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164529500)
+
 Nolu 05.01.2024 tarihli ilam ile, "dava konusu mahallin iş yeri ve alacağın yargılamaya muhtaç olduğu, söz konusu faturalar nedeniyle elektriğin kesilmesi halinde davacının telafisi güç zararlarının doğacağına dair yaklaşık ispatın sağlandığı"gerekçesiyle istinaf başvurusunun HMK 353/1-b-1 md gereğince reddine karar verilmiştir. İlk Derece Mahkemesince 05.08.2024 tarihli ara karar ile;"Davalı-birleşen dosya davacı vekilinin ihtiyati tedbirin kaldırılmasına ve ihtiyati haciz kararı verilmesine ilişkin taleplerinin reddine, "karar verilmiştir.Bu ara kararın ... tarafından istinafı üzerine, dairemizce yapılan inceleme sonucu 2024/2727 E- 2024/2571 K.
 Nolu 08.10.2024 tarihli ilam ile;İhtiyati haciz kararı ile ilgili olarak;Birleşen davada asıl talep; kaçak elektrik kullanım bedelinin tahsili talebiyle başlatılan takibe vaki itirazın iptali talebine ilişkin olup alacaklı vekili alacağı güvence altına almak amacıyla ihtiyati haciz talep etmiş, mahkemece ihtiyati haciz talebi 05.08.2024 tarihli ara karar ile reddedilmiş ve bu ara karar istinafa getirilmiştir.İstinaf konusu kararın niteliğine göre,bu aşamada uyuşmazlık ihtiyati haciz koşullarının olu- şup oluşmadığı ve yaklaşık ispatın sağlanıp sağlanmadığı noktasındadır.2004 sayılı Kanun’un “İhtiyati Haciz Şartları” kenar başlıklı 257.maddesi: Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklariyle diğer haklarını ihtiyaten haczettirebilir.Vadesi gelmemiş borçtan dolayı yalnız aşağıdaki hallerde ihtiyati haciz istenebilir:1.Borçlunun muayyen yerleşim yeri yoksa;
 2.Borçlu taahhütlerinden kurtulmak maksadiyle mallarını gizlemeye, kaçırmaya veya kendisi kaçmağa hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlâl eden hileli işlemlerde bulunursa;Bu suretle ihtiyati haciz konulursa borç yalnız borçlu hakkında muacceliyet kesbeder.”Aynı Kanun’un “İhtiyati Haciz Kararı” kenar başlıklı 258. maddesi“İhtiyati hacze 50 nci maddeye göre yetkili mahkeme tarafından karar verilir.
 
 ## İstanbul BAM 43. HD 2025/1980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187929200)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya kapsamı birlikte değerlendirildiğinde ;Davacı vekili ... alımı konusunda ihale açtığını, ihaleyi dava dışı ... ... Enerji Sistemleri Ltd.'nin kazandığını, anılan firmanın da jeneratörleri davalıdan temin ettiğini, ... ...
 
@@ -79,6 +89,8 @@ Hukuki ayıp malın kullanımının hukuken sınırlandırılmış olmasıdır (
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190349800)
 
 İLK DERECE MAHKEMESİ KARARI :
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ,davacı alacağının ispat edildiği, davalı tarafça her ne kadar davacıya olan borcun çeklerle ödendiği iddia edilmiş ise de ödeme yapıldığı ileri sürülen çeklerin zaten davacı ticari defterlerine işlenmiş olup taraflar arasındaki dava konusu faturalardan önceki ticari ilişkiye ait ödemeler olduğu ve alacak bakiyesinden düşüldüğü, bu nedenlerle davalının borca itirazının haksız olduğu kanaatine varılarak davanın asıl alacak yönünden kabulüne, alacağın miktarı likit olduğundan davacının icra inkar tazminatı talebinin de kabulüne, davalının takipten önce temerrüde düşürülmemesi nedeni ile davanın işlemiş faiz talebin yönünden reddine ..." karar verilmiştir.Mahkemece, 20.12.2021 tarihli ek karar ile, ''Mahkememizin yukarıda numarası ve tarafları yazılı dava dosyasından verilen 20/12/2021 günlü karar davalıya 02/02/2022 tarihinde tebliğ olunmuş, davalı ... vekili olarak Av. ... tarafından 16/02/2022 tarihli dilekçe ile mahkememiz kararına karşı istinaf talebinde bulunulduğu ve istinaf dilekçesine ek sunulan "Vekaletname" başlıklı evrakın boş sayfa olması hasebiyle mahkememizce
@@ -101,6 +113,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 43. HD 2025/1923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190300300)
+
 İLK DERECE MAHKEMESİ KARARI : İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tüm bu nedenlerle davacının incelenen kayıtlarında davalının davacıya 85.185,68 TL tutarda borçlu bulunduğu ve davacının alacağının varlığını ispat ettiği anlaşılmış olup davacının davasının kabulü ile davalının İstanbul Anadolu 16. İcra Müdürlüğünün ...
 
 …
@@ -116,6 +130,8 @@ Davanın KABULÜNE, davalının İstanbul Anadolu 16. İcra Müdürlüğünün .
 
 ## İstanbul BAM 13. HD 2025/1918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184217500)
+
 Küçükçekmece 4.İcra Müdürlüğü’nün ... Esas sayılı dosyasının celbedilip incelenmesinden, davacı tarafından demuraj ücreti içerikli faturalara dayalı 15.651,50 Euro cari hesap alacağının tahsili için davalı aleyhine ilamsız icra takibi başlatıldığı, itiraz üzerine takibin durduğu, itirazın iptali davasının ise İİK'nun 67.maddesine göre süresi içerisinde açıldığı görülmüştür.Dava davalı adına 30.08.2019 tarih, 2551838 no.lu ve 1.598,50 Euro tutarlı , 30.08.2019 tarih, 2551840 no.lu ve 4.817,00 Euro tutarlı, ; 30.08.2019 tarih, 2551837 no.lu ve 1.698,50 Euro tutarlı, 29.08.2019 tarih, 2551825 no.lu ve 2.102,00 Euro tutarlı, 30.0S.2019 tarih, 2551841 no.lu ve 3.537,00 Euro tutarlı, 30.08.2019 tarih, 2551839 no.lu ve 1.898,50 Euro tutarlı, varış limanı demuraj masrafı açıklamalı faturaların düzenlenmiş olduğu, taşımalara ilişkin olarak davacı tarafça ... adına acente sıfatıyla 2913-0318-902.011, 2913-0318-901.011, 2913-0316-902.011, 2913-0316-902.013, 2913-0316-902.012 sayılı konişmentoların düzenlenmiş olduğu, konişmentolara göre göndereni davalı olan rulo tel emtiasının Aliağa Limanından Valencia limanına taşındığı anlaşılmaktadır.
 Dosyaya sunulan hat konişmentolarının yükleteninin davacı olduğu, konişmentoların fiili taşıyan ... Ltd. Adına acente olarak Belstar Denizcilik tarafından tarafından düzenlendiği görülmüştür. Dava konu taşımalara ilişkin navlun faturalarının ise davacı tarafından davalı adına düzenlendiği, dosyaya sunulan bilirkişi raporunda navlun faturaların tarafların ticari defterlerinde kayıtlı olduğunun tespit edildiği, buna göre davacının dava konusu taşımalarda akdi taşıyan, davalının ise taşıtan konumunda olduğu anlaşılmaktadır.Dosyaya sunulan bilirkişi raporunda navlun sözleşmesinin taraflarının taşıyan ve taşıtan olduğu, satıcı ile alıcı arasındaki DAP teslim şekline göre navlun sözleşmesi kurma borcunun davalı satıcıda olduğu, dosyaya sunulan yazışma ve konişmento talimatlarına göre davalının taşıtan olduğu, konteyner gecikme ücretinin navlun teferrruatı olduğu belirtilerek davalının demuraj ücretinden sorumlu olduğu belirtilmiş ise de; TTK nun 1205/1. maddesinde " Eşyayı gönderilene teslim etmiş olan taşıyan, TTK. 1203.maddeye göre gönderilenden istenebilecek olan alacakların ödenmesini taşıtandan isteyemez.
 Ancak taşıtanın zararına olarak sebepsiz zenginleştiği oranda taşıyan taşıtana rücu edebilir." düzenlemesi, TTK nun 1207/1 maddesinde "Gönderilen eşyanın teslimini isteme hakkını kullanmazsa, taşıtan navlun sözleşmesi gereğince navlunu ve diğer alacakları taşıyana ödemekle yükümlüdür." düzenlemesi bulunmaktadır. Davalı taraf, yükün gönderilene teslim edildiğini ileri sürmüş, davacı taraf da aksini iddia ve ispat etmemiştir. Dava dışı gönderilenin yükü teslim almış olduğu anlaşıldığından TTK'nın anılan hükümlerine göre davalı taşıtanın oluşan demuraj ücretinden sorumluluğu bulunmamaktadır.
@@ -125,6 +141,8 @@ Ancak taşıtanın zararına olarak sebepsiz zenginleştiği oranda taşıyan ta
 Davalının istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187638100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacının, davalı banka nezdinde bulunan ... sayılı hesabından hesabından, 02.03.2009 tarihinde ... fiş numarası ile 125.000,00 TL'nin çekildiği, dekonttaki imzanın davacının imzası olduğu hususunda bir uyuşmazlık yoktur.İhtilaf, davacının çekim yönünde bir talimatı olup olmadığı, imzanın güvene dayalı olarak boş dekont üzerine atılıp atılmadığı hususundadır.Olaya ilişkin, İstanbul 8.Ağır Ceza Mahkemesi 2010/69 Esas, 2014/25 Karar sayılı kesinleşen kararında, zimmet iddiaları yönünden, 'Her ne kadar mahkememize kamu davası açan İstanbul Cumhuriyet Başsavcılığının 2010/24473 sayılı iddianamesinde müşteki-mağdur olarak gösterilen ..., ...,..., ...
 
@@ -142,6 +160,8 @@ Firması hesabına yatırıldığı, yatış fişlerindeki imzaların hesap sahi
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2025/1898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194313700)
 
 Davalı; Türk Borçlar Kanunun 73. maddesine göre, rücu davalarında zamanaşımı süresinin 2 yıl olduğunu, ödeme tarihi göz önünde bulundurulduğunda davanın zamanaşımına uğradığını, özelleştirme süreci, konuya ilişkin tüm yasal düzenlemeler, taraflar arasında akdedilen sözleşmeler, gerek Özelleştirme İdaresi Başkanlığı ile yatırımcı firma arasında akdedilen sözleşme, gerekse Özelleştirme İdaresi talimatlarının tümünün birlikte yapılacak bir değerlendirme sonucu iş bu davanın haksızlığının ortaya çıkacağını savunarak haksız davanın öncelikle usulden, aksi halde esastan reddine karar verilmesini istemiştir.
 

@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2022/3701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741199900)
+
 Kayseri 1. Tüketici Mahkemesi’nce, Bünyan Kaymakamlığı Tüketici Sorunları Hakem Heyeti Başkanlığı 'nın 23/03/2015 tarih 039120150000128 sayılı kararına karşı Bünyan'da bulunan yetkili ve görevli Bünyan Asliye Hukuk Mahkemesi’ne itirazın iptali davası açması gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 11. HD 2022/3672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790336600)
 
 Davacı vekili, müvekkili şirket ile ilgili davalı borçlu Cosco Shıppıng Co. Ltd. arasında Deniz Nakliye Anlaşması imzalandığını ve imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, Limak İskenderun Ulus.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 3. HD 2022/2130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748394200)
+
 Davacı; davalılar ile aralarında akdedilen 30.04.2012 tarihli hukuki ve mali danışmanlık hizmet sözleşmesi gereğince davalıların ortak olduğu adi ortaklığa sözleşme gereğince danışmanlık hizmeti sunduğunu, ancak sözleşme feshedilmediği halde davalıların Eylül 2013 tarihinden itibaren sözleşmede kararlaştırılan ücretini ödemediğini, kendisine sözleşmenin feshedildiğine ilişkin herhangi bir bildirim yapılmadığını, sözleşmenin 4.4. maddesinde de fesih halinde ücretin tamamının ödeneceğinin kararlaştırıldığını, gönderdiği ihtarnameye rağmen ücretinin ödenmemesi üzerine davalılar aleyhine icra takibi başlattığını, davalıların itirazları üzerine takibin durduğunu, itirazın haksız olduğunu ileri sürerek, itirazın iptali ile takibin devamına ve davalılar aleyhine alacağın %20’si oranında icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 Davalılar; davanın reddini dilemiştir.
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın HUMK'nın 428. m
 
 ## Yargıtay 3. HD 2022/654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733375000)
+
 Davacı, davalıların şirketin müşterisi olduğunu, davalı ...in 16/10/2014 tarihinde 1.105,00-TL bedelle Samsung Galaksy S3 mini cep telefonu aldığını, davalı...'in de bu alışverişe kefil olduğunu, yine davalı ...in 08/11/2014 tarihinde 1.207,00-TL bedelle ...Mobile Discovery cep telefonu satın aldığını, diğer davalı...'in bu alışverişe de kefil olduğunu, davalıların bu alışverişleri nedeni ile kısmi ödeme yaptıklarını, ancak kalan meblağı ödemediklerini, kalan 2.116,93-TL alacağının olduğunu, daha önce 2017/481 esas sayılı dava dosyası ile itirazın iptali davası açıldığını, ancak uyuşmazlıkla ilgili hakem heyetine başvurulmadığı için davanın dava şartı yokluğundan usulden reddine karar verildiğini, bu sebeple Silivri İlçe Tüketici Hakem Heyetine başvurduğunu, fakat hakem heyetince mahkeme ilamına aykırı karar verildiğini belirterek Silivri İlçe Tüketici Sorunları Hakem Heyeti Başkanlığı’nın 27/11/2017 Tarih ve 058120170001029 sayılı kararının kaldırılmasına karar verilmesini talep etmiştir.
 
 Davalı, süresinde olmayan cevap dilekçesi ile ödemeyi yaptığını beyan ederek davanın reddini dilemiştir.
@@ -79,6 +87,8 @@ Yapılan bu açıklamalar ışığında somut olay değerlendirildiğinde; davac
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle Adalet Bakanlığı’nın kanun yararına bozma talebinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/8272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799125300)
 
 Davacı vekili; davalının işleteni bulunduğu motosikletin müvekkili şirket nezdinde 19/04/2011-19/04/2012 tarihleri arasında sigortalı olduğunu, 22/05/2011 tarihinde ehliyetsiz sürücü...'nın sevk ve idaresindeki sigortalı aracın karıştığı trafik kazası neticesinde ... ...'in %18 oranında malul kaldığını, Hakem Heyeti kararına istinaden zarar görene 18.635,15 TL tazminat ödemesi yapıldığını, bu ödemenin tahsili için davalı aleyhine Mersin 1. İcra Müdürlüğünün 2013/8636 sayılı dosyası ile icra takibi başlatıldığını, icra takibine haksız olarak itiraz edildiğini belirterek itirazın iptali ile takibin devamına, alacağın %20 sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -97,6 +107,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 11. HD 2020/5785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632525600)
+
 Davacı vekili, davacı bankanın Kavaklıdere şubesiyle davalı KAR Mühendislik A.Ş. arasında akdedilen ve diğer davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzası bulunduğu Genel Kredi Sözleşmelerine istinaden Gayrinakdi/Teminat Mektubu kredisi tesis edilerek teminat mektubu verildiğini, davalıların sözleşmeden kaynaklanan yükümlülüklerinin yerine getirilmemesi üzerine 24.06.2013 tarihli ihtarname keşide olunarak teminat mektubu devre komisyonu faiz ve eklentilerinden kaynaklan 71.430,00 TL'nin ödenmesi, ayrıca teminat mektubu bedeli olan 294.500 USD’nin de depo edilmesinin ihtar edildiğini, ihtara konu teminat mektubunun 12.07.2013 tarihinde şubeye teslim edildiğini, ancak mektup teslim edilmiş olsa bile komisyondan kaynaklanan borcun devam ettiğini, 71.430,00 TL tutarındaki teminat mektubu komisyonu ile faiz ve eklentilerinin tahsili amacıyla Ankara 13.
 
 …
@@ -107,6 +119,8 @@ Hesaplanan miktar ise teminat mektuplarının verilme ve iade tarihleri gözetil
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/5239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612402600)
 
 Davacı, davalı spor kulübünün sözleşmeli sporcusu olduğunu, 1.375,00 TL ücret alacağının davalı spor kulübü tarafından ödenmediğini, bu nedenle başlattığı takibe davalının itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
@@ -121,6 +135,8 @@ Görev, kamu düzenine ilişkin olup, mahkemece kendiliğinden dikkate alınabil
 SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına temyiz talebinin kabulü ile Kastamonu 1.Asliye Hukuk Mahkemesi’nin 27.11.2018 tarih ve 2018/302 E., 2018/380 K. sayılı kararının sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/5164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586852500)
 
 Davacı, dava dışı avukat ... ile arasında İzmir 2. Noterliğinde düzenlenmiş 23.12.2003 tarihli temlikname bulunduğunu, bu temlikname ile ...'nun müvekkilleriyle yapmış olduğu Avukatlık Ücret Sözleşmesi gereği Milli Eğitim Bakanlığı aleyhine açacağı davadan hak edeceği vekalet ücretlerinin bir kısmını ivazlı olarak kendisine temlik ettiğini, davanın açılıp müvekkilleri lehine sonuçlanması üzerine ...’nun bu ilama dayalı olarak İzmir 7.
 
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar ... ve ...’ın t
 
 ## Yargıtay 11. HD 2020/5050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630259400)
+
 Davacı vekili, davacı ile davalı arasında imzalanan sözleşmenin temelinden sarsılması nedeniyle taraflar biraraya gelerek “ayrılma sözleşmesi” imzaladıklarını, sözleşmenin 3. maddesinde “Yukarıda belirtilmiş olan ödemeler için işlem vergisinin oluşması halinde yazılı olan taksitlere usulüne uygun fatura kesimine göre kanuni işlem vergisi tutarı eklenecektir ve birlikte ödenecektir.
 
 …
@@ -152,6 +170,8 @@ Bölge Adliye Mahkemesince, dava konusu uyuşmazlığın taraflar arasındaki ay
 Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2020/3580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589087900)
 
 Davacı, davalının dava dışı ...’ı dersaneye kaydettirdiğini, 2.500,00 TL olan dersane ücretinin 200,00 TL'sini ödediğini, bakiye kalan 2.300,00 TL’yi ise ödemediğini, başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
@@ -170,6 +190,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 15. HD 2020/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585863300)
+
 Davacı vekili, davalı ile davacı şirketin aralarında akdettiği inşaat sözleşmesinden kaynaklı ticari ilişki neticesinde, Sosyal Güvenlik Kurumu nezdindeki yükümlülüklerin yerine getirilmemesi sonucunda doğan zararın tahsiline ilişkin olarak ...17. İcra Müdürlüğü’nün 2015/1194 Esas sayılı dosyası üzerinden davalı şirkete rücu edildiğini, davalı şirketin takibe itiraz ettiğini belirterek davalı şirketin icra takibine itirazının iptâline ve %20 oranında kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -179,6 +201,8 @@ Somut olayda; davanın, tahkim itirazı nedeniyle usulden reddine karar verilmi�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 4. bendinde yer alan "...54.771,84 TL ücreti vekâletin..." ifadesinin çıkartılarak yerine "1.500,00 TL maktu ücreti vekâletin" ifadesinin yazılmasına, hükmün düzeltilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2019/11932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556371900)
 
 Davalı, davanın reddini dilemiş, birleşen davada, ... İl Tüketici Hakem Heyeti Başkanlığınca verilen kararın itirazen iptaline, uğradığını iddia ettiği maddi ve manevi zararlara karşılık 60.000,00 TL’nin davacı-birleşen dosya davalısından tahsilini istemiştir.
 
@@ -194,9 +218,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ... Bölge Adliye Mahke
 
 ## Yargıtay 2. HD 2019/8275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536459900)
+
 İtirazın iptali ile takibin devamına karar verilen para alacağının miktarı 2100 TL olup karar tarihindeki parasal kesinlik sınırı olan 3200,00 TL’yi aşmadığından Hukuk Usulü Muhakemeleri Kanunu'nun 472/2.maddesi gereğince temyiz sınırı altında kalan para alacağına ilişkin karar kesindir. Açıklanan nedenle, alacağın kendisine, faize, bu dava nedeniyle hükmedilen icra inkar tazminatı ve vekalet ücretlerine yönelik hükümler de kesin olup, tarafların temyiz dilekçelerinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2019/7059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692071500)
 
 Davacı vekili; davalı ... ile müvekkili arasında konusu İntrend Tekstil San. Ve Tic. Ltd.
 
@@ -216,6 +244,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davacı vekilinin sair t
 
 ## Yargıtay 13. HD 2019/6195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515113300)
+
 Davacı banka vekili, davalının 23.06.2015 tarihinde kullandığı tüketici kredisi nedeniyle ödenmesi gereken 25. ve 26. taksitleri ödemediğini, bu kapsamda hesabın kat edilerek 6.198,30 TL alacak için takibe geçildiğini, ancak davalının haksız şekilde takibe itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
 Mahkemece, dava değeri itibariyle hakem heyeti başvuru sınırının altında kalan uyuşmazlıktan dolayı doğrudan mahkemeye başvurulamayacağı ve icra takibi yapılamayacağı gerekçesi ile davanın usülden reddine karar verilmiş; miktar itibariyle kesin olan hüküm, Yargıtay Cumhuriyet Başsavcılığı tarafından kanun yararına bozulması istemi ile temyiz edilmiştir.
@@ -227,6 +257,8 @@ Somut olayda, tüketici davalının davacı bankadan tüketici kredisi kullanmı
 SONUÇ: Yukarıda belirtilen nedenlerle Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına temyiz talebinin kabulü ile, ... 1.Tüketici Mahkemesi'nin 23.02.2018 tarih 2018/99 E., 2018/133 K. sayılı kararının sonuca etkili olmamak üzere kanun yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/5709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506384500)
 
 Davacı, davalı kulüp ile aralarında yaptıkları 22.08.2013 başlangıç tarihli ... Futbolcu Sözleşmesi kapsamında, ödenmesi gereken 20.000,00 TL ücret alacağının tahsili için başlattığı takibe davalı kulübün itiraz ettiğini ileri sürerek; itirazın iptaline ve fazlaya ilişkin haklar saklı kalmak suretiyle 20.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 

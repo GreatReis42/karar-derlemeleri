@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2014/20589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/334894200)
+
 İİK'nun 96. maddesi gereğince; "üçüncü bir şahıs tarafından o mal üzerinde mülkiyet veya rehin hakkı iddia edildiği takdirde, icra dairesi bunu haciz ve icra zabıtlarına geçirir ve keyfiyeti iki tarafa bildirir ve istihkak iddiasına karşı itirazları olup olmadığını bildirmek üzere alacaklı ve borçluya üç günlük mühlet verir...", yine aynı Yasa'nın 97. maddesinde; istihkak iddiasına karşı alacaklı veya borçlu tarafından itiraz edilirse, icra memuru dosyayı hemen icra mahkemesine verir. İcra mahkemesi varacağı kanaate göre takibin devamına veya talikine karar verir, ayrıca aynı Yasa 99. maddesinde; "haczedilen şey, borçlunun elinde olmayıp da üzerinde mülkiyet veya diğer bir ayni hak iddia eden üçüncü kişi nezdinde bulunursa, bu kişi yedieminliği kabul ettiği takdirde bu mal muhafaza altına alınmaz.
 İcra müdürü, üçüncü kişi aleyhine icra mahkemesinde istihkak davası açması için alacaklıya yedi gün mühlet verir, düzenlemeleri mevcut olup, anılan bu ilkeler ışığında işlem yapma yetkisi asıl takibin yapıldığı yer icra dairesine ait olup, aynı Yasa'nın 79. maddesi gereğince yazılan talimat üzerine malların bulunduğu yer icra dairesince yapılan haciz işlemi sırasında bu işlemler yapılamaz talimat icra dairesi istihkak iddiasını zabta geçirerek evrakı asıl icra dairesine gönderir. Asıl İcra Dairesi'nce üçüncü kişinin istihkak iddiası iddiası üzerine açıklanan bu ilkeler doğrultusunda işlemler yapılır.
 
@@ -31,6 +33,8 @@ SONUÇ: Şikayetçi vekilinin karar düzeltme isteminin kabulü ile Dairemizin 1
 
 ## Yargıtay 12. HD 2014/18209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86831200)
+
 Öte yandan, borçlunun kambiyo hukuku bakımından şikayeti başlığını taşıyan İİK'nun 170/a-2.maddesi gereğince alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususunun yasal süresi içerisinde icra mahkemesinde şikayet yoluyla ileri sürülmesi halinde mahkemece taraflar gelmese dahi re'sen karar verilebilir. Öyleyse borçlu vekili, takibe dayanak 14.170,00 USD bedelli çekin arkasının yazılmadığını ve alacaklının bu çek yönünden müracaat hakkını kaybettiğini ileri sürerek icra mahkemesine şikayet yoluyla …
 
 …
@@ -38,6 +42,8 @@ SONUÇ: Şikayetçi vekilinin karar düzeltme isteminin kabulü ile Dairemizin 1
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/18133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86772600)
 
 İ.İ.K.'nun 168. maddesinde yazılı yasal 5 günlük süreden sonra, şikayet yoluyla icra mahkemesine yapılan başvuru sonucunda takip dayanağı çekin kambiyo senedi vasfı bulunup bulunmadığının incelenmesi söz konusu olamayacağından, takibin aynı Yasanın 170/a maddesi uyarınca iptal edilmesi isabetsizdir.
 
@@ -47,6 +53,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2014/17449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86124200)
+
 İİK' nun 134/2. maddesine göre ihalenin feshine ilişkin şikayetin, ihale tarihinden itibaren 7 günlük süre içinde yapılması gerekir. Somut olayda, ihale tarihinden itibaren işleyecek 7 günlük şikayet süresinin son günü 02/07/2013 tarihi olup, bu tarihte yapılmış olan şikayet süresindedir.
 
 …
@@ -54,6 +62,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 14/01/2014 tarih ve 2013/ 34170 E. – 2014/ 294 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2014/16672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85377200)
 
 Öte yandan, İİK'nun 16. maddesinde "şikayet ve şartları" düzenlenmiştir. Sözü edilen maddenin 1. fıkra hükmüne göre, "Kanunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere İcra ve İflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır.'' Aynı maddenin 2. fıkrasında ise; ''Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir."hükmüne yer verilmiştir.
 
@@ -65,11 +75,15 @@ SONUÇ :3.kişinin temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2014/16562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85277800)
+
 İİK'nun 127. maddesi gereğince satış ilanının bir suretinin borçluya tebliği zorunludur. Tebliğ işleminin yapılmamış ya da usulsüz yapılmış olması başlı başına ihalenin feshi nedenidir. Satış ilanının tebliğ edilmediği ve usulsüz tebliğ edildiği iddiası ancak ilgilisince ileri sürülebilir. İhalenin feshi istemine ilişkin şikayet dilekçesinde, satış ilanının ihalenin feshini isteyin borçlulara usulüne uygun olarak tebliğ edilmediğine ilişkin bir iddiada bulunulmadığından mahkemece resen satış ilanı tebliğinin usulsüz olduğu gözetilemez. Fesih istemine konu olan ihalede, feshi gerektirir başkaca bir neden de bulunmadığına göre belirtilen bu gerekçe ile ihalenin feshine ilişkin istemin reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/15927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84642500)
 
 Şikayete konu olayda, ihalenin feshi isteminde bulunulan taşınmaz, Samsun 3. İcra Müdürlüğünün 2012/12 Talimat sayılı dosyası ile satışı yapılan yerdir. Şikayetin niteliği itibariyle takip alacaklısı ve ihale alıcısı hasım gösterilmek suretiyle yargılama yapılmıştır. Yukarıda belirtildiği şekilde zarar unsuru bulunmadığından adı geçenler yönünden ihalenin feshi isteminin reddi aynı hukuksal nedene dayandırılmıştır. Bu durumda, Avukatlık Asgari Ücret Tarifesinin uygulanması gereken 3/2.maddesi gereğince, ret sebebi ortak olan davalılar lehine tek vekalet ücreti takdiri gerekirken, şikayetçinin, davalı olan ihale alıcısı ve alacaklı için ayrı ayrı avukatlık ücreti ile sorumlu tutulması doğru değildir.
 
@@ -81,6 +95,8 @@ Vekalet ücretine ilişkin 4 ve 5. bentlerinin karar metninden çıkarılmasına
 
 ## Yargıtay 12. HD 2014/15366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85279800)
+
 Somut olay incelendiğinde, 30.04.2011 tarihli çek için 23.05.2011 tarihinde icra takibine başlandığı, örnek 10 numaralı ödeme emrinin borçluya 27.05.2011 tarihinde tebliğ edildiği, borçlunun 09.06.2011 tarihinde icra mahkemesine başvurusunda usulsüz tebligat nedeniyle tebliğ tarihinin 06.06.2011 olarak düzeltilmesini talep ettiği ve çekin düzenleme tarihinin 30.04.2009 iken 30.04.2011 tarihi olarak düzeltildiğini, düzeltmedeki imzanın kendisine ait olamdığını ileri sürdüğü, İstanbul 8. İcra Hukuk Mahkemesi'nin 28.12.2012 tarih 2011/ 732 E., 2012/ 1221 K. sayılı kararı ile; ödeme emri tebliğ tarihinin 06.06.2011 tarihi olarak düzeltildiği ve 'çekin keşide tarihindeki paraf imzanın çekin keşidecisi olan davacıya ait olmadığı, çekin keşide tarihinin 30.04.2009 olarak kabul edilmesi gerektiği, yasal süreden sonra 03.05.2011 tarihinde bankaya ibraz edildiğinden çekin kambiyo senedi vasfını yitirdiği' gerekçeleri ile İİK'nun 170/a maddesi gereğince takibin iptaline karar veriliği, iş bu kararın dairemizin 22.10.2013 tarih 2013/ 21888 E.,2013/ 32801 K. sayılı kararı ile bozulduğu anlaşılmıştır.
 
 Borçlunun icra mahkemesine 09.06.2011 tarihli başvurusu şikayet niteliğinde olup İİK'nun 22. maddesi gereği bu şikayet, icra mahkemesince karar verilmedikçe icrayı durdurmaz. Bu durumda İcra dosyasında alacaklı tarafından 01.11.2011 tarihinde bankaya haciz ihbarnamesi gönderilmesi talep edildikten sonra İstanbul 8. İcra Hukuk Mahkemesi'nin 2011/732 E. sayılı dosyasında verilen takibin iptaline dair karar tarihi olan 28.12.2012 tarihine kadar, takibi ilerletmeye yönelik herhangi bir talepte bulunulmadığı, 6 aylık zamanaşımı süresinin dolduğu anlaşıldığından, mahkemece borçlunun zamanaşımı şikayetinin kabulü ile İİK'nun 71. ve 33/a. maddeleri uyarınca icranın geri bırakılmasına karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
@@ -88,6 +104,8 @@ Borçlunun icra mahkemesine 09.06.2011 tarihli başvurusu şikayet niteliğinde 
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/14955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85164900)
 
 Öte yandan, kıymet takdirine ilişkin eksikliklerin ihalenin feshi sebebi olarak ileri sürülebilmesi için süresinde icra mahkemesine itiraz edilmiş olması zorunludur. Somut olayda olduğu gibi şikayetçiye yapılan kıymet takdiri tebliğ işleminin usulsüz olduğu kabul edilse bile, şikayetçi 14.02.2014 tarihinde ve satıştan makul süre önce kıymet takdirini öğrendiği halde yasal 7 günlük süre içerisinde kıymet takdirine itiraz etmemiş ve kıymet takdiri kesinleşmiştir.Belirtilen durum karşısında, kıymet takdiri tebliğ işleminin usulsüz olması ihalenin feshi sebebi olarak ileri sürülemeyeceği gibi kıymet takdirine ilişkin nedenlerle ihalenin feshi yoluna da gidilemez.
 
@@ -97,6 +115,8 @@ SONUÇ :İhale alıcısı hissedarların temyiz itirazlarının kabulü ile mahk
 
 ## Yargıtay 12. HD 2014/14937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85200200)
+
 Borçlunun tahrifat nedeniyle sahtecilik iddiası borca itiraz niteliğinde olup, icra mahkemesi bu itirazı incelemekle görevlidir. Borçlunun borcunun olmadığına ilişkin ileri sürdüğü sebep, icra mahkemesinin görevini tayinde belirleyici bir unsur değildir. Mahkemece, İİK'nun 169/a ve 170/a maddeleri kapsamında borçlunun itirazının esasının incelenerek sonucuna göre karar verilmesi gerekirken, Samsun Cumhuriyet Başsavcılığının 2014/2501 soruşturma sayılı dosyasında yürütülen "bedelsiz kalmış teminat senedini tahsile koymak suretiyle dolandırıcılık" suçuna ilişkin soruşturma gerekçe gösterilerek, HMK'nun 209. maddesi uyarınca anılan soruşturma sonuçlanıncaya kadar icra takibinin durdurulması yönünde hüküm tesisi isabetsizdir.
 
 …
@@ -105,11 +125,15 @@ Borçlu senetteki imzaya itiraz etmemiş senet bedelinde tahrifat yapıldığın
 
 ## Yargıtay 12. HD 2014/11570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88171500)
+
 Karabük 2. İcra Müdürlüğü'nün 2012/429 T. sayılı dosyasından 07.08.2012 tarihinde yapılan menkul haczine ilişkin haciz tutanağının incelenmesinde, haczin K... S.. S.. -/-. Blok No:- C-K adresinde yapıldığı, haciz sırasında D.. C..'ün söz alarak, borçlu şirketlerin faaliyetlerinin sona erdiği ve işyerinin 3. kişi CT C.. T.. Otom. İnş. İth. İhr. San Tic. Ltd. Şti'ne ait olduğunu belirtmiş ise de, hacze karşı beyanda bulunan kişinin haczedilen menkullere ilişkin açıkça bir istihkak iddiası bulunmamaktadır. 3. kişinin haczedilen menkullere ilişkin usulüne uygun bir istihkak talebi bulunmadığına göre; istihkak prosedürüne ilişkin İİK'nun 96 ve devamı maddelerinin uygulanmasını gerektirir bir neden bulunmamaktadır. Belirtilen bu gerekçe ile alacaklı vekilinin şikayetinin kabulüne karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/10900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87536800)
 
 İlgililer icra dairesinin satışa hazırlık işlemlerine karşı, işlemin öğrenildiği tarihten itibaren İİK'nun 16/1. maddesi gereğince hak düşürücü nitelikte olan yedi günlük süre içerisinde icra mahkemesine şikayette bulunabilirler. Bu şikayet üzerine mahkemece verilecek kararlar kesin olmakla beraber, süresinde şikayet hakkının kullanıldığı hallerde icra mahkemesi kararının, ihalenin feshinin istenmesi sırasında incelenmesi mümkündür. Ancak, yasanın öngördüğü bu olanağı kullanmayanlar, aynı şikayet nedenleri ile ihalenin feshini talep edemezler. Her ne kadar mahkeme, satışa hazırlık işlemlerine karşı yasal sürede başvuru yapılmadığından ihalenin feshi istemini süre aşımından reddetmiş ise de, burada borçlunun icra mahkemesine başvurusu İİK'nun 134. maddesine göre süresinde olup, mahkemenin kabulü esasın değerlendirilmesinde gözetilecek hususlardandır. Bu durumda, mahkemece, süresinde yapılan başvuru nedeniyle borçlunun fesih nedenlerinin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı gerekçe ile ihalenin feshi isteminin süre aşımından reddi isabetsizdir.
 
@@ -119,6 +143,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2014/10547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87083500)
+
 Şikayetçi borçlu F.. A..'a satış ilanı tebliğine ilişkin belgede tebligatın ''Annesine E.A.'' şerhiyle yapıldığı yazılıdır. Mazbatada muhatap namına kendisine tebligat yapılan şahsın, muhatapla aynı konutta oturduğuna ilişkin bir bilgi bulunmadığından, bu şahsa yapılan tebligat, Tebligat Kanunu'nun 16.maddesine göre usulsüzdür.
 
 Dairemizin süreklilik arz eden içtihatlarına göre, borçluya satış ilanının tebliğ edilmemesi veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebi olup, mahkemece ihalenin feshi talebinin bu nedenle kabulü gerekirken yazılı gerekçelerle reddi isabetsiz olduğu gibi borçlunun ihalenin feshi istemiyle birlikte meskeniyet şikayetinde de bulunduğu halde meskeniyet şikayeti hakkında olumlu-olumsuz bir karar verilmemesi de doğru görülmemiştir.
@@ -126,6 +152,8 @@ Dairemizin süreklilik arz eden içtihatlarına göre, borçluya satış ilanın
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2014/7140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118448000)
 
 Davacı vekili, İcra Hukuk Mahkemesi'ne sunduğu dilekçesinde, müvekkili şirketin iflas işlemlerinin davalı Bakırköy 1. İflas Müdürlüğü'nün 2009/28 Esas sayılı dosyası ile yürütüldüğünü, müflis şirketin gerçekten borçlu olmadığı ve itiraz ettiği şirketlerin alacak iddiaları kabul edilerek sıra cetveline dahil edildiğini, davalı yanca müflisin hukuki menfaatlerinin korunmadığını ileri sürerek, sıra cetvelinin iptalini talep ve dava etmiştir.
 
@@ -144,6 +172,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, müflis davacı �
 
 ## Yargıtay 12. HD 2014/6244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84681300)
+
 İİK.nun 134/2. maddesinde ihalenin feshi talebi üzerine icra mahkemesinin, talep tarihinden itibaren 20 gün içinde duruşma yapacağı ve taraflar gelmeseler bile icabeden kararı vereceği hüküm altına alınmıştır.
 
 O halde mahkemece duruşma açılarak İİK'nun 126 ve 134. maddeleri gereğince ihalenin feshi şikayeti yönünden gerekli inceleme yapıldıktan sonra oluşacak sonuca göre bir karar verilmesi gerekirken ihalenin feshi istemi hakkında olumlu olumsuz bir karar verilmemesi isabetsizdir.
@@ -151,6 +181,8 @@ O halde mahkemece duruşma açılarak İİK'nun 126 ve 134. maddeleri gereğince
 SONUÇ : Şikayetçilerin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/5972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84472800)
 
 İİK’nun 134/2.maddesinde; “İhalenin feshini, Borçlar Kanunu'nun 226 ncı maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler yurt içinde bir adres göstermek koşuluyla icra mahkemesinden şikayet yoluyla ihale tarihinden itibaren yedi gün içinde isteyebilirler" hükmü yer almaktadır. İhalenin feshi için icra mahkemesine başvuran kişi borçlu konumunda olup, takip dosyasında Türkiye'deki açık adresi bulunduğu gibi, vekiline verdiği vekaletnamesinde adresinin de yazılı olduğu görülmektedir. Dairemizin süreklilik arzeden yerleşik içtihatlarında da açıklandığı üzere, bu durumda adres gösterme koşulunun yerine getirildiğinin kabulü gerekir. Aksinin kabulü fazla şekilcilik olup, hak zayine sebebiyet vermektedir.
 
@@ -162,11 +194,15 @@ SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme karar�
 
 ## Yargıtay 12. HD 2014/5266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86848600)
+
 Dairemizin süreklilik arzeden içtihatlanna göre, borçluya satış ilanının usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir. Bu nedenle şikayetçilerin isteminin kabulü ile ihalenin feshine karar verilmesi gerekirken bu hususun gözardı edilmesi doğru değildir.
 
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/4217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85736400)
 
 Somut olayda; 07.04.2010 tarihinde alacaklı tarafça borçlu hakkında vekalet ücreti alacağına ilişkin olarak takip yapıldığı, 7 örnek ödeme emrinin 09.04.2010 tarihinde borçluya tebliğ edilip takibin itiraz edilmeksizin kesinleştiği görülmüştür. Borçlunun icra mahkemesine başvurusu fuzuli olup doğrudan sonuç doğurmayacağından istemin reddine karar vermek gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
@@ -175,6 +211,8 @@ Somut olayda; 07.04.2010 tarihinde alacaklı tarafça borçlu hakkında vekalet 
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2014/3849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367050800)
 
 Davacı borçlu vekili, ....İcra Müdürlüğünün 2009/2989, 2991 ve 2596 sayılı takip dosyalarından haczedilen menkullerin dava dışı ..... Finansal Kiralama A.Ş.'ne leazingli olduğunu haczedilemeyeceğini ileri sürerek haczin kaldırılmasını talep etmiştir.
 
@@ -190,6 +228,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı borçlu vekilinin
 
 ## Yargıtay 12. HD 2014/3353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84828800)
+
 Her ne kadar mahkemece, ihale konusu taşınmazın borçlu şirketin aktifinde iki yıldan fazla süredir bulunması nedeniyle KDV'den müstesna olduğu gerekçesi ile ihalenin feshine karar verilmiş ise de, satış ilanı tebliğine rağmen bu husus yasal sürede şikayet konusu yapılmadığı gibi borçlu vekilinin ihalenin feshi istemi ile icra mahkemesine başvurusunda da fesih nedeni olarak gösterilmemiştir. Yargılama sırasında borçlu vekili 23/09/2013 tarihli dilekçesinde KDV Kanununun 17/4-r maddesi gereğince KDV alınamayacağını iddia etmiştir. Satış ilanı tebliğ edildiği halde süresinde şikayet edilmeyen satış öncesi işlemler kesinleşmiş olup, ihalenin feshi istemli dilekçede de ileri sürülmeyen bu husus mahkemece re'sen gözetilemez.
 
 …
@@ -198,6 +238,8 @@ SONUÇ :İhale alıcısının temyiz itirazlarının kabulü ile mahkeme kararı
 
 ## Yargıtay 12. HD 2014/2235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85857200)
+
 Şikayetçi üçüncü kişinin icra mahkemesine başvurusu, borçlunun şikayetçi nezdinde hisse sahibi olmasının menkullerin haczini sağlamayacağına ve 10/07/2013 tarihinde haczedilen menkullerin kendisine ait olması nedeniyle haczin kaldırılmasına yöneliktir. Diğer bir anlatımla, mahcuzlar hakkında istihkak iddiasında bulunmaktadır. Bu hali ile şikayetçinin başvurusu istihkak davası niteliğindedir. HMK.nun 33.maddesi gereğince hukuki tavsif hakime ait olup, mahkemece, istihkak kapsamında yargılama yapılması gerekir.
 
 …
@@ -205,6 +247,8 @@ SONUÇ :İhale alıcısının temyiz itirazlarının kabulü ile mahkeme kararı
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2014/2234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98514500)
 
 Mahkemece dosya üzerinden yapılan inceleme sırasında 12.11.2012 gün, 2011/4 Değişik İş sayılı karar ile; takibin devamı kararı verilirken üçüncü kişiye 7 gün içinde istihkak davası açması konusunda açıkça süre verilmediğini, kararın alacaklı ve borçlu aleyhine verildiğini, mahcuzların üçüncü kişinin zilyetliğinde olması nedeni ile İİK’nun 99. maddesi gereğince icra takibinin ertelenmesine karar verildiği gerekçesi ile alacaklı vekilinin talebinin reddine ve teminat karşılığında takibin ertelenmesine kararının devamına karar verilmiş; hüküm, şikayet eden alacaklı vekili tarafından temyiz edilmiştir.
 
@@ -218,11 +262,15 @@ Yukarıda açıklanan nedenlerle şikayet eden alacaklı vekilinin bu yönleri a
 
 ## Yargıtay 12. HD 2014/2098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85873200)
+
 Borçlunun icra mahkemesine başvurusu İİK'nun 16. maddesi kapsamında icra dairesi işlemini şikayet niteliğinde olup, mahkemece işin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi isabetsizdir.
 
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/1826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85515700)
 
 Şikayetçi, ihale konusu taşınmazların 3/20 hissesinin maliki olan kişi olup, İİK.nun 127.maddesi uyarınca tapuda kayıtlı adresinin bulunması halinde adı geçenin bu adresine satış ilanının tebliği zorunlu olup, tebligatın hiç yapılmaması veya usulsüz tebliğ edilmesi, başlı başına ihalenin feshi nedenidir.
 
@@ -234,6 +282,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 12. HD 2014/876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84924300)
+
 İİK'nun 16. maddesi gereğince icra dairelerinin yaptığı muamelelerin kanuna aykırı olması, hadiseye uygun bulunmaması, bir hakkın yerine getirilmemesi veya sebepsiz sürüncemede bırakılması gibi durumlarda, takibin şekline bakılmaksızın icra mahkemesine şikayet olunabilir.
 
 Takibin kesinleşmesinden sonra, takip tarihinden itibaren değişen oranlarda faiz uygulanması gerektiğine ilişkin iddia, borçlu veya alacaklı tarafından İİK'nun 16. maddesi uyarınca icra mahkemesinde şikayet yoluyla ileri sürülmesi halinde değerlendirilebilecek bir husus olup, icra müdürlüğünce, talep olmaksızın kendiliğinden takipten sonraki dönemleri kapsayacak şekilde dosya borcunun hesaplanmasına ve alacaklıya muhtıra gönderilmesine karar verilemez.
@@ -243,6 +293,8 @@ Takibin kesinleşmesinden sonra, takip tarihinden itibaren değişen oranlarda f
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/39177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55238800)
 
 İİK.nun 58/3.maddesi gereğince alacak bir belgeye dayanmakta ise, belge aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine verilmesi ve ayrıca Hukuk Genel Kurulu'nun 02.02.2000 tarih ve 2000/12-50 E. 2000/47 K. sayılı kararında da açıklandığı üzere İİK.nun 61/1. maddesi 2. cümlesi gereğince de takip bir belgeye dayanıyorsa, belgenin onaylı bir örneğinin ödeme emri ile birlikte borçluya gönderilmesi zorunludur.
 
@@ -254,6 +306,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/38675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55034700)
+
 Somut olayda ihalenin feshine konu olan taşınmazın mülkiyeti tescilden önce ve tapu iptali ve tescil ilamına dayalı olarak şikayetçiler tarafından kazanılmıştır. Diğer bir ifade ile Türk Medeni Kanunu'nun 705/2. maddesi uyarınca mülkiyet tescilden önce mahkeme kararı ile şikâyetçilere geçmiştir. Bu nedenle şikayetçiler henüz ihale gerçekleşmeden, malik olduklarından, tapudaki ilgili sıfatına sahip olduklarından İİK. nun 134/2.maddesinde öngörülen ihalenin feshini isteyebileceklerden iseler de taşınmaz tapuda adlarına kayıtlı olmadığından tapu siciline kayıtlı ilgili durumunda değillerdir ve İİK. nun 127.maddesine göre kendilerine satış ilanı tebliği gerekmez.
 
 O halde mahkemece şikayetçilerin ihalenin feshi taleplerinin esasının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken istemlerinin husumetten reddi yönünde hüküm tesisi isabetsizdir.
@@ -262,6 +316,8 @@ SONUÇ : Şikayetçilerin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 12. HD 2013/38661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55032400)
+
 Borçlunun icra mahkemesine başvurusu bu hali ile ihtiyati haciz kararına itiraz niteliğinde olmayıp, icra takibinin durdurulmasına karar verilmesi nedeni ile konulan hacizlerin kaldırılmasına ve dolayısıyla icra müdürünün ihtiyati haczin infazı ile ilgili işlemine yönelik şikayet niteliğindedir. İİK. nun 261/son maddesine göre ise ihtiyati haczin infazı ile ilgili şikayeti inceleme görevi icra dairesinin bağlı olduğu icra mahkemesine aittir.
 
 …
@@ -269,6 +325,8 @@ Borçlunun icra mahkemesine başvurusu bu hali ile ihtiyati haciz kararına itir
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/37483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61912200)
 
 Somut olayda, şikayetçiye gönderilen 02.7.2010 tarihli yazı İİK.nun 78. maddesi kapsamında ve haciz müzekkeresi niteliğinde olup, İİK.nun 89/1. maddesine uygun 1. haciz ihbarı vasfında değildir. Şikayetçide borçluya ait alacak var ise haciz gereği işlem yapması yeterli olup 89. maddeye göre olumsuz koşulların meydana gelmesi söz konusu değildir. Ancak haciz konusu paranın varlığı halinde 3.kişi para üzerine haciz koymakla yetinmelidir. Bu hacze ilişkin şikayet hakkı da (haczedilmezlik şikayeti) borçluya ait olup 3. kişi DSİ Genel Müdürlüğü'nün şikayette hukuki yararı bulunmamaktadır.
 
@@ -280,11 +338,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2013/36577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55362700)
+
 İİK.nun 134/2.maddesinde yer alan; "ihalenin feshi talebinin esasa girilerek reddine karar verilmesi halinde, icra mahkemesi, davacıyı, feshi istenilen ihale bedelinin %10'u oranında para cezasına mahkum eder" hükmü uyarınca para cezasına, feshi istenilen, ancak fesih istemleri reddedilen her iki taşınmazın ihale bedellerinin toplamı üzerinden hükmedilmesi gerekirken, şikayete konu bir taşınmaza ait ihale bedeli üzerinden hükmolunması doğru değildir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/36439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62086100)
 
 Şikayetçinin icra mahkemesine başvurusu İİK. nun 16.maddesine dayalı şikayet niteliğindedir. Bu maddeye dayalı olarak şikayet yoluna ise icra müdürünün işleminden zarar gören hukuken korunmaya değer yararı olan herkes şikayet yoluna başvurabilir. Buna göre icra müdürünün işlemi doğrudan şikayetçi üçüncü kişinin hukukunu etkilediğinden şikayet yoluyla icra mahkemesine başvurarak icra müdürlüğü işleminin iptali ya da düzeltilmesini isteyebilir.
 
@@ -293,6 +355,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/36247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55162200)
 
 Şikayette bulunan hissedar tarafından ortaklığın giderilmesi davasında verilen karar doğrultusunda yapılan ihale sonrası satış memurluğunca düzenlenen tevzi tablosunun hatalı olduğu iddia edilmiş, Mahkemece alınan bilirkişi raporu doğrultusunda tevzi tablosuna ilişkin raporun iptali ile yeni tevzi raporunun satış memurluğunca düzenlenmesine karar verilmiştir.
 

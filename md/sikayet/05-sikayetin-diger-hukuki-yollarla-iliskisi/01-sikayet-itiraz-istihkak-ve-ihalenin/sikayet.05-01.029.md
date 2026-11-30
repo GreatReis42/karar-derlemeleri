@@ -55,6 +55,8 @@ Buna göre, alacaklı, yabancı para alacağının TL karşılığını, takip t
 
 ## İzmir BAM 8. HD 2026/828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201652700)
+
 Davanın açıldığı İzmir 13.İcra Hukuk Mahkemesince, şikayete konu edilen ihtiyati haciz kararı genel mahkemede görülen dava sırasında ara karar ile verilmiş olup, gerçekte ihtiyati tedbir niteliğinde bir karardır. Borçlu hakkında herhangi bir icra takibi henüz başlatılmamış olup, sadece genel mahkeme yargılaması sırasında verilen ihtiyati tedbir mahiyetindeki ihtiyati haciz kararının infaz edildiği görülmektedir. Bu durumda, ihtiyati haciz kararının infazına ilişkin şikayetleri inceleme görevi, ihtiyati tedbir mahiyetindeki ihtiyati haciz kararını veren İzmir 1. Asliye Ticaret Mahkemesine aittir. Sonuç olarak, ihtiyati haczin ihtiyati tedbir niteliğinde olduğu değerlendirilerek ihtiyati tedbirin infazına ilişkin şikayetlerin de kararı veren mahkemece incelenmesi gerektiği gerekçesiyle mahkememizin görevsizliği nedeniyle davaların usulden reddine, karar kesinleştiğinde iki haftalık süre içerisinde talep edildiğinde dosyanın görevli ve yetkili İzmir 1. Asliye Ticaret Mahkemesine gönderilmesine karar verilmiş, karar 03.03.2026 tarihinde kesinleşmiştir.
 
 Dosyanın gönderildiği İzmir 1. Asliye Ticaret Mahkemesince, her ne kadar davacı tarafça, İzmir 12. İcra Müdürlüğü'nün 2026/132 E. sayılı dosyasına yatırmış oldukları 125.500,00 TL nakit teminat karşılığında bu icra dosyasından müvekkili şirket aleyhine tatbik edilen tüm ihtiyati hacizlerinde kaldırılmasına karar verilmesine yönelik olarak davalı hakkında İzmir 13.
@@ -67,6 +69,8 @@ Hukuk Dairesi Başkanlığı'na gönderilmesine karar verilmiş, karar 31.03.202
 haksız bir şekilde müvekkili şirketin taşınır , taşınmaz malları ile 3. kişilerdeki hak ve alacaklarına ihtiyati haciz konulmasının talep edildiğini, ilgili kararın İzmir 12. İcra Müdürlüğü ' nün 2026/132 Esas sayılı dosyasına konu edilerek ihtiyati haciz takibi başlatıldığını, müvekkili şirket aleyhine ihtiyati haciz tatbik edildiğini, müvekkili şirket adına 52 adet araç ile 11 adet bankaya ihtiyati haciz şerhi işlendiğini, müvekkili şirket aleyhine 125.500,00 TL ile sınırlı olarak ihtiyati haciz kararı alınmışsada müvekkili adına kayıtlı 52 adet araç değerinin ihtiyati haciz miktarını yüzlerce kez karşılayacağının açık olduğunu, taşkın haczin mevcut olduğunun görüldüğünü, taşkın haciz olması sebebiyle kaldırılması talep edildiğini ancak müdürlük tarafından taleplerinin reddedildiğini, ihtiyati hacizlerin kaldırılması amacıyla dosyaya 125.500,00 TL nakit teminat yatırıldığını, ihtiyati haczin teminat karşılığında kaldırılması amacıyla İzmir 13. İcra Hukuk Mahkemesi ' nin 2026/49 Esas sayılı dosya ile başvuru yapıldığını, taşkın ihtiyati hacizlerin kaldırılması amacıyla sunmuş oldukları taleplerin reddine ilişkin müdürlük kararlarının kaldırılmasına karar verilmesini istemiştir.
 
 ## Kayseri BAM 6. HD 2025/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148344800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İlk derece Mahkemesi kararı ile; İİK'nun 265. maddesi gereğince ihtiyati hacze itiraz nedenleri sınırlı olup, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edilebileceği düzenlenmiştir. İtiraz eden vekili itiraz dilekçesinde, ihtiyati haczin şartları oluşmadığından bahisle itiraz etmiştir.
 
@@ -82,12 +86,16 @@ Haczin kaldırılıp mahcuzun istihkak davacısına teslimi takip hukuku yönün
 
 ## İstanbul BAM 13. HD 2025/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125795500)
+
 Mahkemenin gerekçesinde davacının istinaf sebebini de karşılar şekilde açıkladığı üzere, genel kurul toplantısında alınan kararın, davalı şirketin taşınmazının satışına ilişkin olmadığı, davalı şirket taşınmazı üzerinde ipotek bulunduğu, taşınmazın ipotek takibi neticesinde zaten ihale edilmiş olduğu, bu ihalenin feshi için şikayet yoluna başvurulduğu, davanın derdest olduğu, genel kurulda gündemin üç nolu maddesi ile alınan kararların anılan ipoteğin teminat altına aldığı alacağın, davacı şirket lehine koşulların oluşması kaydıyla tamemen tasfiye edilmesi için kredi alacaklısı ile görüşme yapılması, buna göre davalı şirket lehine koşulların sağlanması ve ihalenin feshi davası henüz derdest iken tüm kredi borcunun silinmesi kaydıyla, ihalenin feshi davasından feragat edilmesi ve bunu genel kurulda kabul edilmesi halinde şirket yönetim kuruluna bu görüşmeleri yapmak üzere yetki verilmesi konusunda olduğu, dolayısıyla toplantı ve karar nisabının, esas sözleşmenin on altıncı maddesine değil, TTK'nun 418 maddesindeki toplantı ve karar nisabına tabi olduğu, kararın olağan toplantı ve karar nisabına uygun şekilde alındığı, yokluk, butlan veya iptal edilebilirlik koşullarının oluşmadığı,
 az yukarda iki nolu genel kurul kararına ilişkin açıklamalarda değinildiği üzere, davacının dava dilekçesinde, hisse devrinin geçersiz olduğu iddiası ile pay sahipliğine itiraz ettiği dava dışı Keleşoğlu İnşaat firmasının, şirket pay defterinde ve sicil kayılarında pay sahibi olarak göründüğü, bu firmaya yapılan hisse devrinin geçersiz olup olmadığı eldeki davanın konusunu oluşturmadığı gibi, bu hissedarın oyu yok sayılsa, yahut olumsuz olarak kabul edilse dahi toplantı ve karar nisabının oluştuğu, davacının akdi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır. Sonuç itibariyle; ilk derece mahkemesi hüküm ve gerekçesinde usul ve yasaya aykırı bir yön bulunmadığı gibi, kamu düzenine aykırılık da tespit edilmediğinden, davacı yanın istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090713800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/08/2024 (Ara Karar Tarihi) tarih 2016/799 Esas (Derdest Dava Dosyası) sayılı kararında; "Menfi tespit davasına konu alacak nedeniyle ... sayılı ipoteğin paraya çevrilmesi suretiyle yapılan takibin, İstanbul 18. İcra Hukuk Mahkemesinin 2022/818 esas 2023/555 karar sayılı kararı ile davacı borçlu yönünden iptaline karar verildiği, davalının istinaf talebinin İst.
 
@@ -102,6 +110,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalı yanın birleşen dava yönü
 
 ## İstanbul BAM 14. HD 2024/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022144900)
+
 Ancak uygulamada yaşanan sorunlar ve özellikle emanet paralarının bankaca düşük oranda nemalandırılması üzerine bu kez Personel Genel Müdürlüğünün 22.09.2017 tarih ve 7174 sayılı nemalandırma konulu genelgesi ile ihalenin feshi davasındaki bedelin 104/1 sayılı genelgedeki gibi üç kamu bankasının, ilgili mevzuat hükümleri çerçevesinde TC Merkez Bankasına mevduat ilan edilen faiz oranları bildirim formu ile bildirilen ve şubelerinde ilan edilen bir aylık mevduata uygulanacak tabela faizi (cari faiz) oranından en yükseğinden az olmamak üzere nemalandırılması hususunda Cumhuriyet Başsavcılıklarına talimat gönderilmiştir. Personel Genel Müdürülğünün 22.09.2017 tarih ve 7176 nolu nemalandırma konulu yazısında ise Anayasa Mahkemesinin ihlal kararı ile mülkiyet hakkının ihlalinin tespiti karşısında, ihlalin sonuçlarının kaldırılması için yasal çalışmaların sürdüğü, bu nedenle ihale bedelinin icra dairesince nemalandırılması gerektiği belirtilmiştir. İhale bedelinin Küçükçekmece ... İcra Müdürlüğünün 24.10.2017 tarih ve ... talimat sayılı yazsı ile bankanın ...
 Mahallesi şubesine gönderildiği ve anılan yazıda ihale bedelinin aylık (33 günlük ) hesapta ve en yüksek faiz uygulanarak değerlendirilmesi istenmiştir. Davacı vekilinin, bankanın nemalandırma oranına itiraz ettiği, icra müdürlüğünce itiraz yazısının bankaya bildirildiği ve bankaca nemalandırmanın yasaya uygun yapıldığının bildirildiği görülmüştür. TC Merkez Bankasının 24.03.2020 tarihli yazısı ile bankaların Türk lirası cinsinden açılan hesaplara verdikleri azami faiz oranlarının 2017/10. ay ile 2019/11 ay için gönderildiği anlaşılmaktadır. Bankacı bilirkişiden alınan raporda, mevduata uygulanacak en yüksek faizin ne şekilde tespit edileceğinin Bankacılık Kanunu'nda düzenlendiği, anılan Kanun'un 144. maddesinin verdiği yetkiye dayanılarak bankaların faiz ve ücretlerin serbestçe belirlenebileceği, ancak Merkez Bankasının yasaca belirlenen en yüksek mevduatı sürekli takip ederek ilan ettirdiği ve 24.10.2017 ile 02.07.2011 tarihleri arasında bir ay vadeli mevduatlara uygulanan en yüksek banka mevduat faizi oranlarının bildirildiği belirlenmiştir.
 
@@ -113,6 +123,8 @@ Bankaca uygulanan faiz oranın düşük olduğu iddiasıyla davacı vekilinin ic
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2024/372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011177800)
 
 Mahkemece; davalı ... Şirketinin, %55 pay sahibi ve şirket müdürü olduğu, şirket müdür tarafından, şirket aleyhine girişilen icra takibinde yapılan ihaleye yönelik Ankara 7.
 
@@ -127,6 +139,8 @@ Ankara 6. Asliye Ticaret Mahkemesi'nin 10/03/2022 tarih ve 2022/28 Esas 2022/177
 
 ## İstanbul BAM 4. HD 2023/2101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911092800)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; Haksız istihkak iddiasına dayalı maddi tazminat istemine ilişkindir. İlk Derece Mahkemesince yaptırılan inceleme sonucunda alanında uzman bilirkişi heyeti tarafından düzenlenen bilirkişi raporunun dosya kapsamındaki diğer delillerle örtüşmesine ve denetime elverişli olmasına,uzman bilirkişi raporunda belirtilen tespitlerin hükme esas alınmasında bir usulsüzlük görülmemesine göre davacı vekilinin bu yöne değinen istinaf istemi yerinde değildir. Dairemizin bir çok kararında vurgulandığı üzere; hak arama özgürlüğü; Anayasa’nın 36. maddesinde;“Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir” şeklinde yer almıştır.
@@ -137,6 +151,8 @@ Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeri�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/1287 Esas - 2022/1169 Karar sayılı kararına yönelik davacı vekili tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979736400)
 
 Davalı ... vekili cevap dilekçesinde özetle, davacının iddia ettiği şekilde, açılan hesaplara uygulanan faiz oranlarının düşük olması ve faiz oranlarındaki fark nedeniyle kaybı olmasının söz konusu olmadığını, ihale bedelinin nemalandırılmasının tamamen rutin prosedüre uygun olarak yapıldığını, herhangi bir aykırı işlemin söz konusu olmadığnı, müzekkere gereğince bu dosya adına açılan hesaba uygulanan faiz oranı ile aynı dönemde aynı şekilde açılan diğer mahkeme/icra müdürlüğü hesaplarına uygulanan faiz oranları arasında herhangi bir farklılığın olmadığını, davacının bankanın müşterisi olmadığından vadeli mevduat faizi talebinin yerinde olmadığını belirterek davanın reddini savunmuştur.
 
@@ -157,6 +173,8 @@ Dava; yatırılan ihale bedeline bankanın müşterilerine uyguladığı oranın
 İİK 134. maddesinin 5. fıkrasından kaynaklı nemalar, alacaklıya alacağının yanında ihalenin kesinleşmesine kadar tahsil edememesi nedeniyle ödenmesi gereken ve depo edilen ihale bedelinin getirisi niteliğinde paralardır. Böylece ihale alıcısının ihalenin feshi halinde, kendi yatırdığı paranın tamamı üzerinde hakkı olup, nema ihale alıcısına ödenir. (Yargıtay 4.Hukuk Dairesi Esas No: 2019/3127 - Karar No: 2021/7447)
 
 ## İstanbul BAM 14. HD 2023/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864300300)
 
 Asliye Ticaret Mahkemesinin 2011/535 Esas sayılı dosyasında ...’nin gayrimenkullerine konulan ihtiyati tedbir kararına 04.10.2011 tarihinde muttali olunduğu, bu sebeple ... tarafından gerek 09.05.2011 tarihli sözleşme altında verilmiş gerekse de iş bu ek sözleşme altında verilmiş ve verilecek olan ABD Doları tutarlara 04.10.2011 tarihinden itibaren %14,50 oranında faiz uygulanması hususunda tarafların mutabık olduğu belirtilmiştir. Dosya kapsamından, davalı ... A.Ş'nin 22.03.1991 tarihinde ana sözleşmesinin tescil edildiği, şirketin (A) grubu hissedarlarının, ...
 San.ve Tic.A.Ş, ...,..., ..., ..., ..., ..., ..., ... ve ... olduğu, şirketin kurucuları arasında Kocaeli Vilayeti Gebze İlçesine bağlı Dilovası Belediyesi’ninde yer aldığı, şirketin amaç ve konususun ana sözleşmesinin 4. maddesinde, özel liman ve gemi işletmeciliği ile depolamacılık ve özel antrepoculuk, her türlü kimyasal ve boyar maddelerin, cam petrol ve petrol ürünlerinin tüm metal ve ürünleri ile alaşımlarının yurt içi ve yurt dışı kara, hava, deniz ve demiryolu taşımacılığı, perakende olmamak şartıyla alımı, satımı ve pazarlaması vb olduğu, 24.01.2007 tarihli olağan genel kurul toplantısına ait hazirun cetvelinde, hissedarların, ...,... ..., ..., Dilovası Belediyesi ve ...’in yer aldığı, 08.04.2011 tarihli genel kurul toplantısına ait hazirun cetvelinde, pay sahiplerinin ve sermaye miktarlarının ...(99.460.996), ... Limited(60.000.000),, ... (10.000.000),... (1), ... (1),... (1) ve... (1) olduğu, ... ve ... şirketinin İsviçre uyruklu, ... şirketinin ise Rusya uyruklu ortaklar olduğu, Şişli ... İcra Müdürlüğünün ... Esas sayılı dosyasında yapılan icra takibinde satış sonrasında 84.000.000 adet ...

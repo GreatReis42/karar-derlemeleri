@@ -33,6 +33,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2026/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033000)
+
 Bu noktada belirtmek gerekir ki icra mahkemelerinin takip hukukuna ilişkin kararları maddi anlamda kesin hüküm oluşturmadığından genel mahkemelerde açılan davalarda kesin hüküm tartışmasına konu edilmez ise de takip hukuku bakımından birbirlerine kesin hüküm oluşturabilir. Aynı takip dosyasında veya aynı alacak için daha sonra yapılan takip dosyasında, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmiş olması koşuluyla sonraki icra mahkemesi kararları için (şikâyet, itirazın kaldırılması) kesin hüküm teşkil ederler (Baki Kuru, Hukuk Muhakemeleri Usulü, İstanbul, 2001, C. V, s.5043-5044).
 
 …
@@ -40,6 +42,8 @@ Bu noktada belirtmek gerekir ki icra mahkemelerinin takip hukukuna ilişkin kara
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153900000)
 
 Davacılar vekili; davalı ... ve Depoculuk A.Ş'nin (... A.Ş.) %95 oranındaki A Grubu hisselerinin 2006 yılı Aralık ayında Lüksemburg’da kurulmuş müvekkili ... ...’a (...) devredildiğini, ...’un ortaklarının ise %50 hisseye sahip dava dışı ... ...
 
@@ -57,6 +61,8 @@ Mahkemenin delil olarak dayandığı icra hukuk dosyasında verilen bozma karar�
 
 ## Yargıtay HGK 2022/1582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870268900)
+
 Uyuşmazlığın çözümünden önce belirtmek gerekir ki icra mahkemesi kararları kural olarak maddi anlamda kesin hüküm teşkil etmemekle birlikte, aynı takip dosyası nedeniyle, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmek koşuluyla sonraki şikâyet yönünden birbirlerine karşı kesin hüküm teşkil ederler.
 
 …
@@ -65,9 +71,13 @@ Borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yuka
 
 ## Yargıtay HGK 2021/1587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736927200)
+
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında; kesin hüküm olduğu ileri sürülen icra mahkemesi kararının 31.03.2014 tarihli icra memurunun borçlunun talebinin reddine ilişkin kararın iptali ile ilgili olmasına karşılık, Hukuk Genel Kurulunun inceleme konusu yaptığı şikâyete konu işlem 16.04.2014 tarihli olup şikâyet konularının farklı olduğu, ilk şikâyet ile ilgili icra mahkemesi kararının icra müdürünün ret işleminin iptali iken, ikinci şikâyette ise icra memurunun muhtıra çıkarma yönündeki işleminin iptalinin talep edildiği, borçlunun şikâyetinde ileri sürdüğü hâlde icra mahkemesinin hüküm fıkrasında haklı olarak yer vermediği talepler hakkında mahkeme kararının kesin hüküm oluşturmayacağı, kesin hüküm olduğu ileri sürülen icra mahkemesinin ret kararı ile derdest şikâyette ileri sürülen talep sonucunun aynı olmadığı gibi, ilk kesinleşen icra mahkemesi kararının gerekçesi de kesin hüküm kapsamında olmadığı gerekçesi ile karar düzeltme isteminin reddine karar verilmesi gerektiği yönünde ileri sürülen görüş yukarıda açıklanan nedenlerle Kurul çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2020/736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638233000)
 
 Davacı vekili dava dilekçesinde; davalı tarafından icra takibine konu edilen senet bedellerini ödeyip ibraname aldığını belirterek davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -85,9 +95,13 @@ Mahkemece bilirkişi incelemesi yaptırılmamış icra hukuk mahkemesinde alına
 
 ## Yargıtay HGK 2020/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602042600)
+
 İcra mahkemesinin takip hukukuna ilişkin kararları (özellikle itirazın kaldırılması talebi ile şikâyetin kabul veya reddine ilişkin kararları) kural olarak maddi anlamda değil sadece takip hukuku bakımından kesin hüküm teşkil ederler. Çünkü icra mahkemesi itirazın kaldırılması kararını diğer mahkemeler gibi HMK'da öngörülen her türlü delille değil, İİK'da düzenlenen belirli güçlü delillere dayalı olarak o takip bakımından bir karar vermektedir. Ancak aynı konuda verilmiş icra mahkemesi kararlarından bir önceki karar, bir sonraki karar karşısında kesin hükmün hukuki sonuçlarını doğurur (Kuru, B.: İcra ve İflas Hukuku, Ankara 2013, s. 79). Maddi anlamda kesin hüküm teşkil etmeyen icra mahkemesi kararları aleyhine yargılamanın iadesi veya kanun yararına temyiz yoluna başvurulamaz. İcra mahkemesi kararının tarafları genel mahkemeler önünde aynı alacak için yeniden dava açabilirler. İcra mahkemesi kararları ilgili olduğu icra takibi bakımından kesin hüküm oluşturduğu ve takibin devamı için gerekli olduğu göz önüne alındığında şekli anlamda kesinleşen karara karşı temyiz kanun yolunun açılması alacaklının alacağına kavuşmasını geciktireceği için hak arama özgürlüğünü zedeleyecektir.
 
 ## Yargıtay HGK 2019/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570956400)
 
 Davacı, kayden maliki olduğu 311 ada 3 parsel sayılı taşınmazın iflas idaresince ihâleye fesat karıştırılmak suretiyle davalıya satışının yapıldığını, satış kararının alınması ve ihâlenin hazırlanması aşamasında davalı ile işbirliği yapan iflâs idaresi görevlilerinin yolsuz işlemler ve belgelerde tahrifatlar yaptıklarını, satış bedelinin düşük olduğunu ileri sürüp, yolsuz tescil nedeniyle tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
 
@@ -105,6 +119,8 @@ Mahkemece bozma kararına uyularak yapılan yargılama sonucunda; dava konusu ta
 
 ## Yargıtay HGK 2016/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185673700)
+
 Mahkemece, icra hukuk mahkemesince alınan Adli Tıp raporunda davaya konu senetteki borçlu imzasının davacıya ait olmadığının belirlendiği, hükmün Yargıtay'ca onanarak kesinleştiği gerekçesiyle davanın kabulüne, icra takibine konu senetten dolayı davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm temlik alan davalı ....A.Ş. tarafından temyiz edilmiştir.
 
 …
@@ -121,6 +137,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2015/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115745800)
+
 Davalı, yaptıkları icra takibinin yerinde olduğunu, dayanak senedin teminat senedi olmadığı gibi, davacının ibraz ettiği ödeme belgesindeki imzanın kendilerine ait olmadığını, borcun ödenmediğini belirterek, davanın reddini talep etmiştir.
 
 Mahkemece, ilk davada alınan kriminal Polis Laboratuarınca düzenlenen 25.11.2008 tarihli bilirkişi raporu esas alınarak gerek teminat senedi ve gerekse ödeme iddiaları yönünden davacının iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiş; hükmün, davacı tarafça temyiz edilmesi üzerine Dairemizin 29.6.2011 tarihli ve 2011/3877–10367 sayılı ilamı ile hükmün onanmasına karar verilmiş; davacı karar düzeltme talebinde bulunmuştur.
@@ -134,6 +152,8 @@ Dar yetkili Antalya 4. İcra Hukuk Mahkemesince alınan bilirkişi raporuna kar�
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2012/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77139000)
 
 Mahkemece, şikayetin kabulü ile tahliye emrinin iptaline karar verilmiştir.
 
@@ -155,12 +175,16 @@ Davalı/borçlunun temyiz isteminin kısmen kabulü ile Denizli Bölge Adliye Ma
 
 ## Yargıtay 5. HD 2025/9874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173849800)
+
 …
 
 mahkemesinin takip hukukuna ilişkin vereceği kararların maddi anlamda kesin hüküm teşkil etmeyeceği gibi davacıların yolsuz tescil sebebiyle tapu iptal ve tescil istemlerine de bir etkisi olmayacağı, kaldı ki mahkemece, davacının talebi takip hukukuna ilişkin şikayet olarak nitelendirilse bile icra mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmeyip davanın reddine karar verilmesi gerekirken davacıların talepleri bölünerek tefrik edilip görevsizlik kararı vermesi hatalı olduğundan davacılar vekilinin istinaf talebinin yerinde olduğu, kabule göre de, davacıların talebi bölünüp tefrik kararı verildikten sonra hem tefrik edilen dosya hemde eldeki dosya açısından tefrik kararının hukuki anlamını yitirecek şekilde icra mahkemesine görevsizlik kararı verilmesi hatalı olduğu, ilk derece mahkemesince yapılacak işin eldeki davanın tefrik edilen dosya ile birleştirilerek davacının taleplerinin dava dilekçesindeki neticeyi talebe göre değerlendirilip, Daire kararında belirtilen dosyalar ve görev hususu da gözetilmek suretiyle davacının yolsuz tescil sebebiyle tapu iptal ve tescil istemleri konusunda karar verilmesinden ibaret olduğu gerekçeleriyle davacının istinaf
 başvurusunun esastan kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına karar verilmiştir.
 
 ## Yargıtay 11. HD 2024/6426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071705800)
 
 Davacı vekili dava dilekçesinde; davalı şirket tarafından dava dışı Bires Dağıtım Pazarlama Sanayi ve Ticaret A.Ş. aleyhine İstanbul 9. Müdürlüğünün 2019/30038 sayılı dosyasında başlatılan icra dosyası ile ilgili olarak müvekkiline gönderilen 1. Haciz İhbarnamesine ihtirazi kayıtla itiraz edildiğini ve ödeme yapılmaya başlandığını, 2.
 
@@ -182,6 +206,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz isteminin reddi
 
 ## Yargıtay 3. HD 2024/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086977600)
+
 Yargıtay (Kapatılan) 6. Hukuk Dairesinin 13.7.2009 tarihli ve 2009/849 E., 2009/6824 K. sayılı ilamıyla; davacı/davalı vekilinin tüm, davalı/davacı Bozdağ Kış Sporları San. Tic. A.Ş. vekilinin sair temyiz itirazları reddedilerek, birleşen 2006/1 E. sayılı dava dosyasında talep edilen menfi tespit isteminin reddine yönelik olarak, sözü edilen bu kira bedellerinin tahsili için yapılan takibe vaki itirazın kaldırılması yargılaması devam ederken 03.09.2001 tarihinde borçlu tarafından alacaklı aleyhine Asliye Hukuk Mahkemesinde kira bedelinin indirilmesi istemiyle dava açılmış ve bu dava neticesinde 11.11.2002 tarihli karar ile kira bedelinin başlangıçtan itibaren 1/3 oranında indirilmesine karar verilmiş, bu karar da yasal yollardan geçerek kesinleşmiş olup, borçlu davalı tarafça;
 İcra Mahkemesi kararı ile itirazının kaldırılmasına karar verilse de, Asliye Hukuk Mahkemesinde kira sözleşmesinin başlangıcından itibaren kira bedeli indirildiğinden bu karar gereğince asıl alacak, inkar tazminatı, yargılama gideri ve vekalet ücreti yönünden borçlu bulunmadığının tespiti talep edilmekle, icra mahkemesi kararları genel mahkemeden verilen kararlara karşı maddi anlamda kesin hüküm teşkil etmeyeceğinden, Mahkemece borçlu tarafından açılan borçlu olunmadığının tespitine yönelik davanın esası hakkında bir karar verilmesi gerektiğinden bahisle, hükmün bozulmasına karar verilmiştir.
 
@@ -191,18 +217,22 @@ konu edilmediğinden onandığını, bu kısımlar yönünden yeniden karar veri
 
 ## Yargıtay 11. HD 2023/7247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054682400)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin, davacı tarafla olan borç ilişkisinin ciro silsilesinden anlaşılmakta olduğunu, çekte tahrifat olarak iddia olunan düzeltmelerin paraflanarak yapıldığını, dava konusu çek üzerinde yapılmış olan düzeltmelerin yasada öngörülen şekle uygun şekilde yapıldığını savunarak davanın reddini istemiştir.
 
 …
 
-Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu çeke dayalı başlatılan kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde davacı borçlunun açmış olduğu borca itiraz davasında Erzurum İcra Mahkemesinin 2018/897 E., 2019/165 K. sayılı ilamının, icra mahkemesinin yargılama yetkisinin sınırlı olması ve şekli bir inceleme yapması nedeniyle eldeki menfi tespit davasında maddi anlamda kesin hüküm teşkil eden bir karar olmaması, dava konusu çeki bankaya ibraz eden son yetkili hamil Güven Peksoy'un 10.01.2019 tarihli Erzurum Cumhuriyet Başsavcılığının 2018/22006 soruşturma no.lu ifadesi, Türkiye İş Bankasının soruşturma dosyasına sunduğu 11.01.2019 tarihli müzekkere cevabında dava konusu 3526924 no.lu çekin 12.12.2016 keşide tarihli olduğu ve çekin ... tarafından Bosna Cad./Erzurum şubesine ibraz edildiği ve bankasının talebi üzerine işlemsiz iade edildiğinin bildirilmesi, banka yazısının ...'in 14.01.2019 tarihli savcılık ifadesi ile uyumlu olduğu, bu itibarla takibe konu çekin keşide tarihinde tahrifat yapıldığının ceza soruşturması ile de belirlenmiş olmasına göre ileri sürülen istinaf sebepleri dikkate alındığında mahkeme kararında
-usul ve esas yönünden yasaya aykırılık olmadığından davalı vekilinin istinaf başvurusunun esastan reddine karar verilmesi gerektiği gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile dava konusu çeke dayalı başlatılan kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde davacı borçlunun açmış olduğu borca itiraz davasında Erzurum İcra Mahkemesinin 2018/897 E., 2019/165 K. sayılı ilamının, icra mahkemesinin yargılama yetkisinin sınırlı olması ve şekli bir inceleme yapması nedeniyle eldeki menfi tespit davasında maddi anlamda kesin hüküm teşkil eden bir karar olmaması, dava konusu çeki bankaya ibraz eden son yetkili hamil ...'un 10.01.2019 tarihli Erzurum Cumhuriyet Başsavcılığının 2018/22006 soruşturma no.lu ifadesi, Türkiye İş Bankasının soruşturma dosyasına sunduğu 11.01.2019 tarihli müzekkere cevabında dava konusu 3526924 no.lu çekin 12.12.2016 keşide tarihli olduğu ve çekin ... tarafından Bosna Cad./Erzurum şubesine ibraz edildiği ve bankasının talebi üzerine işlemsiz iade edildiğinin bildirilmesi, banka yazısının ...'in 14.01.2019 tarihli savcılık ifadesi ile uyumlu olduğu, bu itibarla takibe konu çekin keşide tarihinde tahrifat yapıldığının ceza soruşturması ile de belirlenmiş olmasına göre ileri sürülen istinaf sebepleri dikkate alındığında mahkeme kararında usul ve
+esas yönünden yasaya aykırılık olmadığından davalı vekilinin istinaf başvurusunun esastan reddine karar verilmesi gerektiği gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/2146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895228400)
 
 Takibe konu bononun, TTK'nın 776. maddesinde sayılan unsurları içermekte olduğu, senet üzerinde herhangi bir kazıntı veya silinti olmadığı, borçlunun iddiasının, senet üzerindeki "TL" ibaresinin çizilip, USD ve Amerikan Doları yazıldığına ilişkin olduğu, takibe konu senette yazılan rakamın veya borcun türünün silinmesinin söz konusu olmadığı, senet doldurulurken matbu olarak gösterilen Türk Lirası kelimesinin çizilip USD, Amerikan Doları olarak yazıldığı, senet metninde yazı ile olan kısımda matbu olan Türk Lirası ibaresi çizilmeden Amerikan doları yazılmış ise de bu durumun rakamla yazılan kısımla çelişkili olmadığı, yazıyla yazılan kısımda matbu Türk Lirası ibaresi silinmeden Amerikan Doları yazılmasının senet üzerindeki diğer kayıtlar dikkate alındığında borçlanmanın Türk Lirasıyla yapıldığını göstermeyeceği, aksi kabulün aşırı şekilcilik olacağı, senet matbu olduğundan matbu kayıtlarda yapılan değişikliğin tahrifat olarak kabul edilemeyeceği, icra mahkemesi kararlarının takip hukuku bakımından kesin hükme bağlanması nedeniyle bu kararlar kural olarak maddi anlamda kesin hüküm teşkil etmeyeceğinden savcılık soruşturmasının bekletici mesele yapılmasına olanak bulunmadığı, kararın
 usul ve yasaya uygun olduğu, borçlunun istinaf başvuru nedenlerinin yerinde olmadığı, kararda kamu düzenine aykırı bir yön de bulunmadığı gerekçesi ile HMK'nın 353/1-b/1 maddesi uyarınca istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -212,6 +242,8 @@ usul ve yasaya uygun olduğu, borçlunun istinaf başvuru nedenlerinin yerinde o
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868534100)
 
 Davacı vekili dava dilekçesinde, takibin yetkisiz icra müdürlüğünde başlatıldığını, Büyükçekmece İcra Müdürlüğünün yetkili olduğunu, takibe konu senedin ... tarafından müvekkiline zorla imzalatıldığını, borca ve fer'ilerine itiraz ettiklerini beyanla takibin iptaline ve tazminata karar verilmesini talep etmiştir.
 
@@ -230,6 +262,8 @@ reddine karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/5799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841953600)
 
 Davacı vekili, davacı aleyhine iki adet 57.000.- TL tutarlı bonoya dayanılarak icra takibi başlatıldığını, davacı tarafından söz konusu bonolardaki imzaya itiraz edildiğini, mahkemece itirazın reddine karar verildiğini ve kararın kesinleştiğini, davalı hakkında ayrıca suç duyurusunda bulunulduğunu, ceza yargılaması sonunda beraat kararı verildiğini, temyiz incelemesinin devam ettiğini, söz konusu bonolardaki imzaların davacıya ait olmadığını, icra mahkemesince yaptırılan bilirkişi incelemesinde kimin tarafından düzenlendiği belli olmayan ...Trafik Tescil Şubesi'ne yazılmış, 03.07.2003 tarihli belge fotokopisinin incelemeye esas alındığını, davalının 28.08.2013 tarihli ifadesinde davacıdan 40.000.- TL alacağı kaldığını ifade ettiğini, ileri sürerek icra dosyasından dolayı 74.000.- TL borçlu olmadığının tespitini ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -252,6 +286,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 …
 
 ## Yargıtay 4. HD 2021/7456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740822300)
 
 Davacı vekili; müvekkilinin serbest avukat olup müvekkili ...’e vekaleten İstanbul 7. İcra Müdürlüğünün 2009/27171 sayılı dosyasından davalı aleyhine kambiyo senetlerine mahsus icra takibi başlattığını, bu dosyadan farklı zamanlarda toplam 442.314,43 TL tahsilat yapılarak, resmi vekalet ücreti dışında kalan tahsilatın ...’e imza mukabili ödendiğini, davalının Kadıköy 4.
 

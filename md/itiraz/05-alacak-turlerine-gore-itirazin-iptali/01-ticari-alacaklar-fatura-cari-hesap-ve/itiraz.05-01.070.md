@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 53. HD 2023/1021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964421400)
+
 A.Ş. tarafından yapılması, kesin hesabının da çıkarılması gerektiğinin tespit edildiği, kesinleşmiş mahkeme kararı ile geçici kabul ve kesin kabulün mahkeme kararı ile yapıldığı, geçici ve kesin kabulün geç yapılmasında yüklenicinin her hangi bir kusurunun olmadığı, yüklenicinin BK 357/3 maddesi gereğince ihbar yükümlülüğünün yerine getirdiğinin anlaşıldığı, aynı kararla henüz iade edilmemiş kesin teminat mektubunun iade koşulunun henüz oluşmamasının yüklenicinin sosyal güvenlik kurumundan bu işle ilgili ilişiksiz belgesini temin edip işverene verdikten sonra iade şartlarının oluşacağı dikkate alınarak teminat mektuplarının iadesi talebinin reddine karar verildiği ve kararın kesinleştiği, ihrazat karşılığı teminat mektupları yönünden; davalı tarafça geçici kabule heyetçe 21.06.2002 tarihinde başlanmasının uygun görüldüğünün belirtmiş olmasına rağmen geçici kabulü yapmadığı, normal koşullarda bir hafta-on gün arasında bitirilebileceğinden geçici kabulün yapılması gereken tarihin 01.07.2002 olduğu, geçici kabulün İstanbul 50.
 Asliye Ticaret Mahkemesinin 18.03.2014 tarih 2012/73 esas, 2014/67 karar sayılı kararı gereğince 24.08.2012 tarihinde yapılmış olduğu ve 2 adet kesin teminat mektubunun en geç 24.08.2012 tarihinde iade edilmesi gerektiği, ancak ... A.Ş., bu teminat mektuplarını 24.06.2013 tarihinde iade ettiği, 01.07.2002 tarihi ile 24.06.2013 tarihleri arasındaki dönem içinde ödenen banka teminat mektubu komisyonlarını, yükleniciye ödemek zorunda olduğu, davacı asıl dava konusu itirazın iptali talebi yönünden 01.07.2002 tarihi ile 11.05.2012 tarihleri arasında ödenmiş banka teminat mektubu komisyonlarını davalıdan talep edebileceği, kesin kabulün teminatı olarak düzenlenmiş teminat mektubu yönünden ise kesin kabulün yapılması gereken tarihin en geç 01.02.2003 tarihi olduğu, ancak kesin kabulün İstanbul 50. Asliye Ticaret Mahkemesinin 18.03.2014 tarih 2012/73 esas, 2014/67 karar sayılı kararı gereğince 03.10.2012 tarihinde yapılmış olmakla;
 
@@ -34,6 +36,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A) Asıl ve birleşen dav
 
 ## İstanbul BAM 12. HD 2023/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908945700)
+
 …
 
 : Talep; ticari satım nedeniyle düzenlenen faturalar bakiyesi için başlatılan takibe itiraz üzerine açılan itirazın iptali davasında ihtiyati haciz kararı verilmesi talebine ilişkindir. İİK'nın 258/1. maddesinin 2. cümlesine göre: "İhtiyati haciz kararı verilebilmesi için alacaklı, alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecburdur." Bu madde uyarınca İhtiyati haciz talep eden, İİK'nın 257/1. maddesi kapsamında bir para borcunun alacaklısı olduğunu, borcun rehinle temin edilmediğini ve borcun vadesinin gelmiş olduğunu yaklaşık olarak mahkemeye kanaat getirecek tarzda ispat etmek durumundadır. Kanaat verici delilden anlaşılması gereken ise alacağın varlığının tam olarak ispatı anlaşılmamalıdır. Somut olayda Mahkemece; alacağın USD olarak talep edilip edilemeyeceğinin ihtilaflı bulunduğu, yaklaşık ispatın sağlanmadığı gerekçesiyle ihtiyati haciz istemi red edilmiştir. Takibe konu faturaların tamamı USD cinsinden düzenlenmiş ve faturalar üzerinde vade tarihindeki TCMB kurundan ödeneceğine ilişkin kayıt bulunduğu anlaşılmaktadır.
@@ -45,6 +49,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati haciz isteyen davacı vekil
 
 ## Kayseri BAM 1. HD 2023/994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915175600)
+
 Davacı vekili dava dilekçesinde özetle; davalı aleyhine 27.07.2022 tarihinde 28.000 USD borcun tahsili için icra takibi başlatıldığını, davalının haksız olarak bu icra takibine itiraz ettiğini, borca konu senedin ödeme emri ile birlikte borçluya gönderilmesine rağmen davalı borçlunun borcu ödemekten imtina ettiğini belirterek itirazın iptali ile takibin devamına ve icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Kayseri 6. Asliye Hukuk Mahkemesince; "Mahkememizde açılmış olan iş bu dava, bonodan kaynaklanan itirazın iptali talebine ilişkindir. Kayseri Genel İcra Dairesi'nin ... Esas sayılı dosyasında dosyamız davalısı ... aleyhine olmak üzre davacı ... tarafından ilamsız icra takibinde bulunulmuş, davalının icra takibine yapmış olduğu itirazın iptali ile takibin devamına ve davalı aleyhine icra inkar tazminatına hükmedilmesi mahkememizden talep edilmiş ise de taraflar arasındaki uyuşmazlığın bonodan kaynaklanması sebebiyle 6102 sayılı Türk Ticaret Kanunu'nun 4. maddesi uyarınca uyuşmazlığın ticaret mahkemesi tarafından çözümlenmesi gerekmektedir." gerekçesiyle görevsizlik kararı verilmiş, Kayseri 1. Asliye Ticaret Mahkemesi ise; "Takip konusu bono, üzerinde düzenleme tarihi ve düzenleme yeri belirtilmediğinden kambiyo senedi vasfını haiz bulunmamaktadır.Bu durumda, uyuşmazlığın çözümünde kambiyo senetlerine ilişkin kuralların dolayısıyla Türk Ticaret Kanununa ilişkin hükümlerin tartışılması gerekmeyeceğinden davanın mutlak ticari dava niteliğinde olduğu söylenemez.
@@ -53,6 +59,8 @@ Vergi Dairesi'nin ... tarihli cevabi yazısında ise; davalı ...'ın işletme h
 Mahkemesi olduğu anlaşıldığından 6100 sayılı HMK'nın 21, 22 ve 23. maddeleri gereğince Kayseri 6.Asliye Hukuk Mahkemesi'nin yargı yeri olarak belirlenmesine ve dosyanın yargı yeri olarak tespit edilen mahkemeye gönderilmek üzere merci tayini talebinde bulunan mahkemeye iadesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 15. HD 2023/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935885300)
 
 20 Ekim 2017 - 6.000,00 Euro+ KDV, 1.ödeme : 20 Kasım 2017 - 6.000,00 Euro + KDV ve 2. ödeme : 20 Aralık 2017 - 6.500,00 Euro + KDV , sözleşme tarihinde, sözleşme peşinatı dışındaki ödemeler için ...'na vadeli çek verilecektir." şeklinde düzenlenmiştir. Asıl davada davacı şirket tarafından davalı hakkında eksik ve ayıplı iş bedeline istinaden İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile, 136.000,00 TL asıl alacak ve 938,96 TL işlemiş faiz ile 45.000,00 TL asıl alacak ve 310,68 TL işlemiş faiz olmak üzere toplam 182.249,64 TL'nin tahsili için 17/04/2018 tarihinde ilamsız takip yapıldığı, davalının itirazı üzerine takibin durdurulduğu, davacı yanca itirazın iptali istemli olarak eldeki asıl davanın açıldığı anlaşılmaktadır. Karşı davada davacı şirket tarafından davalı hakkında bakiye iş bedeline istinaden İstanbul ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyası ile, 24.480,00 TL miktarlı ve 08/02/2018 tarihli cari hesap, 6.500,00 Euro miktarlı ve 08/02/2018 tarihli alacak, 5.803,20 TL miktarlı ve 08/02/2018 tarihli KDV alacağına dayalı olarak, 24.480,00 TL cari hesap, 366,19 TL işlemiş faiz, 6.500,00 Euro asıl alacak, 24,43 Euro işlemiş faiz, 5.803,20 TL asıl alacak ve 86,81 TL işlemiş faiz olmak üzere toplam 30.736,20 TL ve 6.524,43 Euro alacağın tahsili için 06/04/2018 tarihinde ilamsız takip yapıldığı, davalının itirazı üzerine takibin durdurulduğu, davacı yanca itirazın iptali istemli olarak eldeki karşı davanın açıldığı anlaşılmaktadır. Taraf vekillerince mahkeme kararına karşı hem usulü yönden hem de esasa ilişkin olarak istinaf kanun yoluna başvurulduğundan öncelikle davalı-karşı davacı vekilinin usüli itirazlarının değerlendirilmesi gerekmiştir.Türkiye Cumhuriyeti Anayasası'nın 141/3. Maddesine göre "bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır." hükmü düzenlenmiştir.HMK'nın 297.
@@ -63,6 +71,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin isti
 
 ## Kayseri BAM 1. HD 2023/979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913973600)
+
 Aynı Kanunun 5. maddesinde ise aksine bir hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın Asliye Ticaret Mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir. Yasanın 645 ve devamı maddelerinde kıymetli evrak düzenlenmiş olup, takibin bonoya dayalı olarak yapıldığı, davanın itirazın iptali davası olduğu, bono yasal unsurlarının bulunup bulunmadığı zamanaşımına uğrayıp uğramadığı, alacağın olup olmadığı hususunun görevli mahkemece değerlendirilmesinin yapılması gerektiği, kıymetli evraklarla ilgili davalara bakma görevinin Asliye Ticaret Mahkemesinde olduğu,Bu durumda davaya bakma görevi Ticaret Mahkemesine ait olup görev kurallarının kamu düzenine ilişkin olması nedeniyle yargılamanın her aşamasında re'sen dikkate alınması gerektiğinden mahkememizce görevsizlik kararı vermek gerekmiş..." gerekçesiyle ve davaya Asliye Ticaret Mahkemesince bakılması gerektiğinden bahisle görevsizlik kararı verilmiş,Kayseri 1. Asliye Ticaret Mahkemesi ise;
 "Dosya kapsamına göre somut olayda; davacı belediyenin bonolara bir kambiyo senedi olarak değil bir ispat vasıtası olarak dayanmakta olduğu, bu durumda somut olay bakımından zamanaşımına uğramış bono ile ilgili Türk Ticaret Kanunu hükümlerinin tartışılması ve değerlendirilmesi gerekmediği, kaldı ki eldeki davanın Türk Ticaret Kanunu'nun 778. maddesi atfıyla bonolar için de uygulanan ve poliçelerde sebepsiz zenginleşmeyi düzenleyen 732. maddesine dayalı bir istemi de içermediği, anılan nedenle işbu davanın mutlak ticari dava olmadığı, davanın 6102 sayılı TTK'nun 5. maddesinde yapılan değişikliğin yürürlüğe girdiği tarihten sonra açıldığı, buna göre Asliye Hukuk ve Asliye Ticaret Mahkemeleri arasında görev ilişkisinin bulunduğu, davacının tacir olmadığı, buna göre eldeki davanın nispi ticari dava da olmadığı, mevcut uyuşmazlıkta Asliye Hukuk Mahkemesi'nin davaya bakmakla görevli olduğu anlaşılmaktadır. Bu durumda HMK'nun 114/1-c ve 115/2. maddesi gereğince göreve ilişkin dava şartı yokluğundan davanın usulden reddine, HMK'nun 21. maddesi gereğince işbu kararın kanun yoluna başvurulmadan kesinleşmesi halinde Kayseri 8.
 
@@ -70,6 +80,8 @@ Asliye Hukuk Mahkemesi ile mahkememiz arasında olumsuz görev uyuşmazlığı n
 Yapı Kooperatifi'ne 531.947,88-TL para cezası taakkuk ettirildiğini, 7735 ada 2 parselde adı geçen kooperatifin herhangi bir ilişkisinin kalmadığını, yapı sahibi ... , ... ve yapı müteahhidi ... A.Ş. olarak ruhsatlandırıldığını ve inşaatın tamamlandığını, dava dışı ... Yapı Kooperatifi adına tahakkuk etmiş bir para cezasının yapı müteahhidi olan ... A.Ş. tarafından ödenmesinin muhasebeleştirilmesi için ceza tahakkukunun ... A.Ş. olarak düzeltilmesi konusunun Encümen'e sunulmasının talep ettiğini, bunun üzerine ... Belediye Encümeni'nin 21/10/2014 tarihli ve 1534 sayılı kararı ile davalı ...
 
 ## İstanbul BAM 44. HD 2023/978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944737300)
 
 Esas sayılı dosyası üzerinden devam eden icra takibinin durmasını takiben davalının icra dosyasına yapmış olduğu itirazdan feragat ettiğini ve bu hususta dosya alacaklısı davacı ile haricen ödemeler konusunda anlaşıldığını, borcun haricen ödendiğini, dolayısıyla davanın konusuz kaldığını, mahkemece esasa dair karar verilmesine yer olmadığına karar verilmesi gerekirken icra inkar tazminatı yönünden hüküm kurulmasının hakkaniyetle bağdaşmadığını, aynı zamanda bu nedenle davacının hukuki yararının da bulunmadığını, 4721 sayılı Türk Medeni Kanunu’nun 2. maddesinde kesin bir şekilde herkesin hakkını kullanırken dürüstlük kuralına uymak zorunda olduğunun düzenlendiğini, yine bu maddenin 2. fıkrasında da hakkın açık bir şekilde kötüye kullanılmasını hukuk düzeninin korumayacağının düzenlendiğini, mevcut davada tarafların ödeme konusunda haricen anlaşmasına ve davalının ödemelerine başlamasına rağmen davacı tarafça açılan işbu itirazın iptali davasının, tamamen icra-inkar tazminatı almak saikiyle, kötü niyetle açıldığını, bu davada icra inkar tazminatına hükmedilmiş olmasının açık bir şekilde yasaya aykırı olduğunu,Davaya konu icra takibinin 09.03.2018 tarihinde başlatıldığını, itirazı
 takiben açılan itirazın iptali davasının açılma tarihinin 02.04.2018 olduğunu, dava dosyasında alınan bilirkişi raporunda ve gerekçeli kararda da açıkça belirtildiği üzere davalının ilk ödemeyi haricen 28.03.2018 tarihinde 1.000,00-TL olarak yaptığını, itirazın iptali davası açılmadan önce yapılan haricen ödemelerin itirazın iptali davasının bedelinde göz önüne alınması gerektiğinin açık ve kesin bir şekilde belirtildiğini beyan ederek, Mahkemece verilen kararın açıklanan nedenlerle kaldırılmasına karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava İİK'nun 67.maddesi kapsamında açılan itirazın iptali davasıdır.İstanbul İstanbul ...
@@ -84,6 +96,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istin
 
 ## İstanbul BAM 43. HD 2023/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956359200)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "..Davacı tarafından Mahkememizce belirlenen gün ve saatte ticari kayıt ve defterlerin sunulmadığı, bu durum karşısında yapılan ihtaratın sonucu olarak davacının ticari defter ve kayıtlarını ibrazdan kaçınmış sayıldığı gözetilmiştir. Davalı tarafından ticari ve kayıtların sunulduğu görülmekle; usule uygun tutulan ticari ve defter kayıtlarına itibar edilmiştir.
 
 …
@@ -95,6 +109,8 @@ Davacı, mahkemece yapılan ihtara rağmen ticari defterlerini mahkemeye sunmam�
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2023/965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057243200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilince fatura karşılığı davalıya satılan malların bedelinin ödenmemesi üzerine davalı aleyhine Trabzon İcra Müdürlüğünün 2020/3334 Esas sayılı dosyası üzerinden icra takibi yapıldığını, söz konusu takibin davalının itirazı üzerine durduğunu, arabuluculuk görüşmelerinden sonuç alınamadığını ileri sürerek icra takibine vaki itirazın iptali ile takibin devamına karar verilmesini ve davalı aleyhine icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -112,6 +128,8 @@ O halde mahkemece yapılması gereken iş; davanın faturaya dayalı ilamsız ic
 olduğu işlemiş faiz yönünden hesaplama yapılması suretiyle oluşturulacak bilirkişi raporuna istinaden bir karar verilmesinden ibarettir.
 
 ## İstanbul BAM 43. HD 2023/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953353200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, bilirkişi kök raporunun 6.7 ve 6.8 kısımlarda davacı tarafından davalı yana düzenlenen 5 adet 3.235,80TL tutarlı faturaya konu malların davacı yan tarafından davalı yana teslim edildiği ve edilmediği yönünde terditli hazırlandığı, 5 adet faturanın okunaklı suretleri bilirkişi raporundan sonra davacı vekilince sunulduğu, 06/03/2019 tarihli celse 1 nolu ara karar gereği davalı şirket yetkilisine isticvap davetiyesi çıkarılarak sunulan 5 adet fatura içeriği ve altındaki imzaya ilişkin isticvaba davet edildiği, davalı şirket yetkilisi isticvaba iştirak etmediği, mazeret de sunmadığı, böylece isticvaba konu hususları ikrar etmiş sayılacağı belirtilerek faturaya konu malların davacı yan tarafından davalı yana teslim edilmiş olduğu yönünde karar verilmiş ve taleple bağlılık ilkesi gereği davanın kabulüne karar verilmiştir.
 

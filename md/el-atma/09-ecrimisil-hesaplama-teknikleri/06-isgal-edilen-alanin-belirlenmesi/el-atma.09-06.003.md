@@ -84,7 +84,7 @@ Dava, müstakilen ecrimisil istemine ilişkindir.
 
 …
 
-Hal böyle olunca, fen bilirkişi raporunda C harfi ile gösterilen kısmın Hüseyin Koç'un ölümünden sonra kim ya da kimlerin tasarrufunda olduğunun belirlenmesi, bilirkişilerden ek rapor alınmak suretiyle krokide dava konusu taşınmazlar üzerindeki yerleri fiilen kullananların, kullandığı kısma isabet eden ecrimisil bedelinin tespit edilmesi ve hasıl olacak sonuca göre bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması doğru değildir.
+Hal böyle olunca, fen bilirkişi raporunda C harfi ile gösterilen kısmın ...'un ölümünden sonra kim ya da kimlerin tasarrufunda olduğunun belirlenmesi, bilirkişilerden ek rapor alınmak suretiyle krokide dava konusu taşınmazlar üzerindeki yerleri fiilen kullananların, kullandığı kısma isabet eden ecrimisil bedelinin tespit edilmesi ve hasıl olacak sonuca göre bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması doğru değildir.
 
 Bir kısım davalıların temyiz itirazları yerindedir. Kabulü ile hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA …
 

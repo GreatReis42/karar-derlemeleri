@@ -39,15 +39,21 @@ Her ne kadar dava dilekçesinde, daha önce icra mahkemesine dava açıldığı 
 
 ## Sakarya BAM 5. HD 2025/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182134400)
+
 "...Mahkememizin 2025/305 E.
 Sayılı dosyasında 14.04.2025 tarihli ara kararı ile, "1-Davacının ihtiyati haciz talebinin, takine konu edilen asıl alacak miktarı olan 1.746.880,00.- TL yönünden ve bu meblağın %30'u oranında teminat mukabilinde KABULÜNE, 2-Davalının yedinde veya üçüncü şahısta olan taşınır ve taşınmaz malları ve alacakları ile diğer haklarının borca yetecek miktarının İHTİYATİ HACZİNE, 3-Miktarı ve nevi tayin edilen teminatın mahkeme veznesine yatırıldığına dair belge ibraz edildiğinde, kararın bir suretinin İİK'nın 261. maddesi gereğince 10 gün içinde Mahkememiz yargı çevresindeki icra dairesinde infaz edilmek üzere alacaklıya verilmesine," şeklinde karar verildiği ve Gebze İcra Müdürlüğünün 2024/32367 Esas sayılı dosyasında ihtiyati hacizlerin tatbik edildiği, davalı-alacaklı tarafından, davacı-borçlu hakkında 02/12/2024 tarihinde icra takibine başlandığı, örnek 7 ödeme emrinin düzenlenerek 08/12/2024 tarihinde davacı-borçluya tebliğ edildiği, davacı-borçlu tarafından 04/12/2024 tarihinde icra takibine itiraz edilerek takibin durdurulduğu, davacı-borçlu hakkında Gebze İcra Müdürlüğü'nün 2024/32367 Esas sayılı dosyasında yapılmakta olan haciz/ihtiyati haciz sonrası icra işlemlerine karşı,
 İİK'nın 266. Md gereğince icra takibi başladıktan sonra İcra Hukuk Mahkemesi'nin görevli ve yetkili olduğu, icra müdürlüğünde esas takibe geçildikten sonra İcra Müdürlüklerince verilen kararlarla ilgi mahkememizin denetleme yetkisinin olmadığı ve açıklanan nedenlerle icra memurunun işlemlerine karşı açılacak davalarda mahkememizin görevli olmadığı anlaşılmakla Açılan davada HMK'nın 114/1-c maddesinde düzenlenen göreve ilişkin dava şartı noksanlığı bulunduğundan, HMK'nın 115/2. maddesi gereğince davanın usulden reddine,,." şeklinde karşı görevsizlik kararı verilmiştir. 09/12/2025 tarihinde kesinleşmiştir.
 
 ## Ankara BAM 13. HD 2025/1753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173699600)
+
 Ankara 3. Asliye Ticaret Mahkemesi ise; sıra cetvelinde bulunan alacağın esasına itiraz edilmediği, şikayetin alacağın sıra cetveline kaydedilmesine ilişkin takip hukuku kurallarının yanlış uygulamasına yönelik olduğu gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Erzurum BAM 1. HD 2025/1631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183856700)
 
 Davacı Vekili İddia ve Beyanlarında Özetle; alacaklı olduğu iddia edilen tarafa 7.500,00TL borcu ve borcun vadesinin de 17/11/2022 tarihi olmasına rağmen açığa atılan imzanın kötüye kullanılarak bedelin ve vade tarihinin farklı doldurulduğunu, bu nedenle ... İcra Müdürlüğünün 2022/.... Esas sayılı takip dosyasındaki takibe ve borca itiraz ettiklerini, ayrıca kambiyo senedindeki rakam ile yazılan bedel ve yazı ile yazılan bedel arasında farklılık olduğunu, yazı ile belirtilen bedelin belirsiz olması sebebiyle yazıdaki bedele de itibar edilemeyeceğinden takibe konu senedin kambiyo senedi vasfında olmadığını beyan ederek öncelikle takibin durdurularak takibin iptali ve İİK gereğince lehine tazminat hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -65,6 +71,8 @@ Usulüne uygun şekilde icra mahkemesinde açılan itirazın kaldırılması dav
 
 ## İstanbul BAM 12. HD 2025/1528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176627100)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 İİK nın 50. maddesi atfıyla HMK nın 20 hükmü, icra takipleri hakkında da uygulanır. HMK'nın 20. maddesinde: ''- (1) Görevsizlik veya yetkisizlik kararı verilmesi hâlinde, taraflardan birinin, bu karar verildiği anda kesin ise tebliğ, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliği tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerekir. Aksi takdirde dava açılmamış sayılır ve görevsizlik veya yetkisizlik kararı veren mahkemece bu konuda resen karar verilir.'' şeklindedir.Davacı tarafından Ankara İcra Dairesinde başlatılan takibin borçlu davalı tarafından icra dairesinin yetkisine ve borca itiraz edilmesi üzerine,alacaklı davacı tarafından Ankara 12.
@@ -76,6 +84,8 @@ Davacı şirket yetkilisinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uya
 
 ## İstanbul BAM 37. HD 2025/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143022100)
+
 İcra Hukuk Mahkemesi Esas-Karar No: değerlendirmeleri yapmıştır:"Somut olayda şikayete konu edilen ihtiyati haciz kararı İİK'nun 264/3. maddesine göre verilmiş olup, gerçekte ihtiyati tedbir niteliğinde bir karar olduğu, henüz herhangi bir icra takibinin başlatılmadığı, sadece genel mahkeme yargılaması sırasında verilen ihtiyati haciz kararının infaz edildiği görülmüştür. O halde; ilk derece mahkemesince, ihtiyati haciz hakkında bir takibin bulunmadığı, ihtiyati haczin ihtiyati tedbir niteliğinde olduğu değerlendirilerek ihtiyati haczin infazına ilişkin şikayetlerin de kararı veren Konya 4. İş Mahkemesince incelenmesi gerektiği gerekçesiyle davanın görevsizlik nedeniyle usulden reddine karar verilmesi gerekirken işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir."İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi 2020/2224 E., 2022/1032 K. Sayılı kararında da aynı yönde şu değerlendirmeleri yapmıştır:"İcra mahkemesi, genel mahkemelerce verilen tedbir ya da takibe bağlı olmayan ihtiyati haciz kararlarının infaz ve denetim makamı değildir.
 İhtiyati haciz işlemlerinin icra müdürlüğünce yerine getirilmesi kararı, infazının icra mahkemesince denetlenmesi sonucunu doğurmaz. Zira, bu hallerde icra memuru ihtiyati haciz kararını yerine getirme görevlisidir. Borçlu hakkında bir takip başlatılmaksızın, genel mahkemelerce verilen tedbir niteliğindeki ihtiyati haciz kararlarının infazına ilişkin şikayetler ile teminat karşılığında haczin kaldırılması taleplerinin icra mahkemesince incelenmesi mümkün değildir. Yine İİK'nın 261/3. maddesinde yazılı; ihtiyati haczin infazı ile ilgili şikayetlerin infazı yapan icra dairesinin bağlı olduğu icra mahkemesine yapılacağı yolundaki hüküm yalnızca infaza yönelik şikayetlerde İcra Mahkemesini görevli kılmakta ise de; henüz esas takibe geçilmemiş olduğu hallerde teminat karşılığında haczin kaldırılması, teminat miktarının belirlenmesi, teminatın icra müdürlüğünce belirlenip belirlenmeyeceğine ilişkin uyuşmazlıkların çözümünde İİK'nın 266. maddesinde yazılı ayrıksı hüküm nedeniyle icra mahkemesini görevli kılmamaktadır.
 
@@ -86,6 +96,8 @@ Maddesi kapsamında takibe başlanması niteliğinde olmaması nedeniyle usul ek
 HUKUK DAİRESİ DOSYA NO: 2025/349 -KARAR NO: 2025/713 )Somut olayda;infazı talep edilen şikayete konu ihtiyati haciz kararı, ihtiyati tedbir niteliğinde olup, ihtiyati tedbir kararının uygulanmasında icra müdürü infaz memuru olarak görev yapmaktadır. 6100 sayılı HMK'nın 394. maddesine göre, ihtiyati tedbirin infazına ilişkin şikayetler hakkında inceleme yapma görevi kararı veren mahkemeye ait olduğundan, uyuşmazlığın İstanbul 8.Asliye Ti-caret Mahkemesinde çözümlenmesi gerekmektedir. (Dairemiz DOSYA NO: 2024/1507 -KARAR NO: 2025/122 KARAR TARİHİ: 20/01/2025 )SONUÇ:Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 8.Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 16/05/2025 gününde oy birliği ile karar verildi.
 
 ## Samsun BAM 2. HD 2025/1305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181621100)
 
 İcra Mahkemeleri, İcra ve İflas işleri için kurulmuş özel bir yargı organıdır. İcra ve iflas dairelerinin muamelelerine karşı yapılan şikayetlerle itirazların incelenmesi icra mahkemesi hakimi yahut kanun gereğince bu görev kendisine verilmiş olan hakim tarafından yapılır (İİK'nun md. 4). Yargıtay HGK'nun... sayılı ve 19.11.2003 tarihli kararı ile de belirtildiği üzere, İcra Mahkemeleri, istisnalar saklı kalmak koşulu ile takip hukukuna ilişkin uyuşmazlıklara bakar ve bununla görevlidir. Bu tür istemler hakkında görevsizlik kararı veremez. İstem ya red veya kabul edilir. Ancak dava niteliği taşıyan ve apaçık genel mahkemelerin görevine girdiği belli olan, örneğin; menfi tespit, itirazın iptali, ihtiyati haciz kararına itiraz vb. davalar hakkında ise görevsizlik kararı vermeleri gerekmektedir.
 
@@ -111,12 +123,16 @@ Davacı dava dilekçesinde hem İİK'nun 72.maddesi anlamında menfi tespit iste
 
 ## İstanbul BAM 16. HD 2025/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145092500)
+
 G E R E K Ç E:Dava, İİK'nın 67.maddesine dayalı olarak açılan itirazın iptali davasıdır. İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş, karara karşı davalı vekili istinaf yargı yoluna başvurulmuştur.Dosya incelendiğinde; davalıya yetkili icra mahkemesince yeniden ödeme emri gönderilerek tebliğ edildiği, bu ödeme emrine de süresinde itiraz etmesi üzerine davacı tarafça işbu davanın açıldığı, usulüne uygun ödeme emri gönderilmediğine ilişkin bir şikayette bulunmadığı gibi davaya cevap dilekçesinde de bu konuda bir itirazının olmadığı tespit edilmiştir.Davalı tarafın, yetkili icra dairesine sunduğu dilekçe ile borçlu olmadığına dair borca itiraz ettikten ve ilk derece mahkemesince dava sonuçlandıktan sonra, usulüne uygun ödeme emri tebliğ edilmediğine dair istinaf talebinin yerinde olmadığı kanaatine varılmıştır.
 Ancak, Mahkemece taleple bağlı kalınarak, icra inkar tazminatının yabancı para alacağıyla ilgili icra takibine başlandığı tarihteki asıl alacağın TL karşılığına göre hesaplanması gerekirken, toplam alacağın dava tarihindeki TL karşılığına göre hesaplanması doğu olmamış, davalı vekilinin buna ilişkin istinaf talebi kabul edilmiştir.Bu nedenle, ilk derece mahkemesinin kararının kaldırılmasına, kazanılmış haklar saklı tutularak yeniden hüküm kurulmasına, davanın kısmen kabulüne, İstanbul ... İcra Dairesinin ... sayılı takip dosyasında davalının itirazının 15.244,36-USD alacak üzerinden iptaline, takip tarihinden itibaren 12.871,00-USD asıl alacağa 3095 sayılı yasanın 4/A maddesi uyarınca USD ile açılmış bir yıl vadeli mevduat hesabına kamu bankalarınca uygulanan en yüksek mevduat faizi işletilmek suretiyle takibin devamına, fazlaya dair talebin reddine,12.871,00-USD alacağın takip tarihindeki kur üzerinden TL karşılığının %20'si oranında 14.853,00-TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 H Ü K Ü M:Yukarıda açıklanan gerekçe ile:1-Davalı vekilinin istinaf isteminin esastan KISMEN KABULÜNE,2-6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İSTANBUL 13. ASLİYE TİCARET MAHKEMESİ'nin 10/05/2023 tarihli 2019/417 E. - 2023/373 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134881700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 5.Asliye Ticaret Mahkemesi'nin 17/01/2025 tarih ve 2024/429 E. ve 2025/47 K.sayılı ara kararı ile; "...2004 sayılı kanunun 89.
 
@@ -135,6 +151,8 @@ Hazırlanan bilirkişi raporu incelendiğinde takip tarihi itibariyle faiz hesab
 
 ## Adana BAM 14. HD 2025/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117309600)
+
 Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra Müdürlüğünün ... E sayılı dosyası ile icra takibi başlatıldığını, borçluya ödeme emrinin 18/03/2022 tarihinde tebliğ edildiğini, borçlu icra müdürlüğüne verdiği dilekçe ile borca itirazda bulunduğu, borçlunun itirazının yersiz olduğunu, kötü niyetli olarak ödemek istemediğini, davacı ile borçlu arasındaki ticari ilişkiden dolayı borçlunun davacıdan hayvanların yem ihtiyacını karşılamak için süt ve besi yemi aldığını, borçluyu defalarca aradığını, ancak ödeme yapılmadığını, borçlunun itirazının haksız olduğunu, davanın kabulüne, ...
 
 …
@@ -142,6 +160,8 @@ Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra M
 İcra Mahkemeleri önlerine gelen takip hukukuna yönelik şikayet, itiraz ve itirazın kaldırılmasına yönelik başvurular hakkında ya kabul ya da ret kararı verebilirler. Ancak görevsizlik kararı veremezler. O halde; icra mahkemesince itirazın kaldırılması talebinin esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken ticaret mahkemelerinin görevli olduğu gerekçesi ile talebin usulden reddine karar verilmesi isabetsizdir. (Yargıtay 12. Hukuk Dairesi, 2015/3974 -14073 K., Adana Bölge Adliye Mahkemesi 10. HD, 2024/1076 -1263 K.)
 
 ## İstanbul BAM 43. HD 2024/1977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110040000)
 
 GEREKÇE:Asıl dava; anonim şirket yöneticisinin sorumluluğundan kaynaklanan tazminat, ... vakfına geçen %1 (600.000 adet) payın devrine ait işlemlerin geçersizliği ve muarazanın giderilmesi, ...A.Ş.'nin genel kurulunda ... oy hakkından yoksun olduğunun tespiti, ...A.Ş yönetim organın bulunmadığı ve şirketin organsız kaldığının tespiti istemine ilişkindir. Birleşen Tuzla Asliye hukuk mahkemesinin 2007/541 esas dosyası ise; 2007/83 D.iş 2007/83 K. Sayılı dosyadan 03/04/2007 tarihinde verilen ek tedbir kararının uygulanması nedeniyle memur muamelesini şikayet, tedbirin infazı için yapılan işlemlerin durdurulması, diğer icra müdürlüklerine yazılan talimat işlemlerinin iptali istemine ilişkin Tuzla icra hukuk mahkemesinin 2007/101 Esas,2007/99 K sayılı dosyası ile açılıp görevsizlik kararı verilerek asliye hukuk mahkemesine gönderilen taleplere ilişkindir.
 
@@ -153,11 +173,15 @@ KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı ..., davalıl
 
 ## İstanbul BAM 37. HD 2024/1727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048711500)
+
 K A R A R Dava, Sıra Cetveline İtiraz talebine ilişkindir. Bakırköy ... İcra Hukuk Mahkemesince,"...Bakırköy ... İcra iflas Müdürlüğünün ... iflas sayılı dosyasında iflas idare memurlarınca düzenlenen sıra cetvelinde şikayet edenin alacağının 4. Sıra kaydına alındığı söz konusu alacağın kabul edildiği görülmüştür. Yukarıda icra iflas kanunu madde 235/4 ve 227 maddede sıra cetveline şikayet koşulları anlatılmıştır. Şikayet şartları sayılıdır, bu şikayet nedenleri usulüdür, işçilik alacağının iflas masasına imtiyazlı alacak olarak 1. Sırada kayıt edilmesi istemli şikayet kayıt kabul davasının konusudur, kayıt kabul davası sıra cetveline itiraz dava yoludur ve Asliye Ticaret Mahkemesinde görülür (İİK 235/1 Hükmü gereğince) şikayetçinin şikayeti Asliye Ticaret Mahkemesinin yargılama konusuna girdiği..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 3. Asliye Ticaret Mahkemesince,"..
 Davacının dava dilekçesinde uyuşmazlığın sıra cetvelinde yer alan alacağın esası ve miktarına ilişkin olmadığı, davacının yalnızca sıraya ilişkin itirazda bulunduğu, esasen davacı alacağının iflas masasına kayıt ve kabulüne karar verildiği(4.sırada kayıt olduğu), ancak tüketici olması ve tüketici alacağının olduğu belirtilen alacağın 1.sıraya kaydı yerine 4.sıraya kaydının yapılmasından ötürü davacının yalnızca sıraya ilişkin itirazda bulunduğu, alacak iflas masasına kayıt ve kabul edildiği dolayısıyla alacağın esası ve miktarı hakkında ihtilaf da bulunmadığı, İİK 142/3. maddesi hükmü uyarınca sıra cetvelinde yalnızca sıraya yönelik yapılan itirazların İcra Mahkemesinin görev alanında kaldığı anlaşıldığından eldeki uyuşmazlık bakımından İcra Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. İcra ve İflas Kanununun 142 nci maddesine göre sıra cetveline itiraz davaları, kural olarak genel mahkemede görülür; itiraz, sadece sıraya ve icra müdürünün icra hukuku kurallarına uygun davranmadığına ilişkin ise görev icra mahkemesindedir (İİK.m.142/son). Somut olayda, davacı müflis şirket aleyhine açmış olduğu tazminat davası sonucu Bakırköy 1.
 Tüketici Mahkemesince verilen tazminat kararı doğrultusunda iflas masasınca düzenlenen sıra cetvelinde tüketici konumunda olması sebebiyle ilk sırada olması gerekirken 4. Sırada yer aldığı belirtilerek sıra cetveline itirazda bulunmuştur. Davacının itirazının, alacağı imtiyazlı alacak olması ve üst sırada olması gerekirken 4.Sıraya alındığı iddiası olduğu, alacağın esasına ve miktarına yönelik bir şikayet bulunmadığı, itirazın şikayet niteliğinde bulunduğu anlaşılmakla, uyuşmazlığın Bakırköy 9. İcra Hukuk Mahkemesince görülüp sonuçlandırılması gerektiği anlaşılmıştır.
 
 ## İstanbul BAM 14. HD 2024/1650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098001300)
 
 Dava, davacı belediyenin Belediye Kanunu'nun 15/6 maddesi kapsamında haczedilmemesi gereken hesapta bulunan paranın haciz talebinde bulunan dava dışı kişilere icra aracılığıyla ödenmesinden kaynaklı alacak davasıdır.
 
@@ -176,9 +200,13 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-HMK'nın 353/1.b.1. maddesi uyarın
 
 ## Ankara BAM 13. HD 2024/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044411500)
+
 Ankara 1.Fikri ve Sınai Haklar Hukuk Mahkemesince ise; davanın iflas tasfiyesini yönetimine ilişkin olarak iflas idare memurunun tasfiyeye konu markanın tescil yenileme işleminin yapılmamasına yönelik memur işlemini şikayet olması nedeniyle İcra Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Ankara BAM 23. HD 2024/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038733800)
 
 Davacı (şikayetçi) vekili icra mahkemesine sunduğu dilekçe ile bedeli paylaşıma konu taşınmaz üzerinde ipotekle temin edilen alacaklarının 30.000,-TL olmasına rağmen müvekkiline 19.393,82 TL ödenmesinin hukuka aykırı olduğunu ileri sürerek sıra cetvelinin düzeltilmesine karar verilmesini istemiştir.
 

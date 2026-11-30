@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160237500)
+
 GEREKÇE Dava, imza inkarına dayalı menfi tespit istemine ilişkindir. İlk derece mahkemesince davanın kabulüne karar verilmiştir. Bu karara karşı davalı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Dava, menfi tespit istemine ilişkin olup, istirdat davasına ilişkin bir yıllık hak düşürücü sürenin iş bu uyuşmazlıkta uygulanamayacağı, davalının süreye ilişkin itirazlarının reddi gerektiği, imza inkarı mutlak defi niteliğinde olup herkese karşı ileri sürülebileceği, bilirkişi raporuna göre bonodaki imzanın davacı eli ürünü olmadığının tespit edildiği, bankalara müzekkere yazıldığı, dosyaya celp edilen vekaletnamenin kambiyo senedi düzenleme hususunda yetki içermediği, mevcut delil durumuna göre davanın kabulüne karar verilmesinin yerinde olduğu anlaşılmakla davalı vekilinin istinaf isteminin esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144151600)
 
 Dava nispi karar ve ilam harcına tabi bir dava olsa dahi dava konusuz kaldığından maktu yerine nispi karar ve ilam harcına hükmedilmesi hukuka açıkça aykırı olduğunu, icra takibinin ... için iddia ettiği şekilde tehdit oluşturma ihtimali kalmadığını, dolayısıyla davanın hukuki yarar yokluğundan reddine ve Türkiye Sigorta lehine vekalet ücreti yönünden karar verilmesi gerekirken, konusuz kalmasına karar verilmesi hukuka ve hakkaniyete aykırılık teşkil ettiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, borçlu olmadığının tespiti istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, davalı sigorta şirketi tarafından davacı ile dava dışı ... İnş. Şti. aleyhine İstanbul Anadolu ...İcra müdürlüğünün ... Esas sayılı dosyasında başlatılan icra takibi nedeniyle borçlu olmadığının tespiti istemine ilişkin olup, davalı tarafından daha sonra icra takibinden feragat edildiği anlaşılmaktadır. Yargıtay 19.
 Hukuk Dairesinin 13/02/2017 tarih, 2016/6749 E. ve 2017/1043 K. sayılı kararında vurgulandığı üzere "Dava İİK 72. maddesine göre açılan menfi tespit ve istirdat istemine ilişkindir. Alacaklı tarafından itirazın iptali davası açılması durumunda, menfi tespit davasında ileri sürülebilecek iddialar itirazın iptali davasında savunma sebebi olarak ileri sürülebileceğinden, bu durumda borçlunun ayrı bir menfi tespit davası açmakta hukuki yararı yoksa da, henüz alacaklı tarafından itirazın iptali davasının açılmamış olduğu durumda ise böyle bir imkan söz konusu olmadığından, borçlunun itirazın iptali davasının açılmasını beklemeden menfi tespit davası açmakta hukuki yararı bulunduğunun kabulü gerekir. Zira yapılan itiraz üzerine takip durmuşsa da, takibe itiraz sadece takip hukuku ile ilgili bir sonuç olup, kesin hükmün sonuçlarını doğurmaz.
@@ -41,11 +45,15 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekili ve dava
 
 ## İstanbul BAM 17. HD 2025/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136851000)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE Dava, istirdat istemine ilişkindir. Dosya kapsamından, davalı sigorta şirketinin sigortalısına ödediği sigorta tazminatının rücuen tahsili için davacı aleyhine Antalya İcra Dairesi'nin ... Esas, ve ... Esas sayılı dosyalarında icra takibi başlattığı, takiplerin kesinleştiği, davacının 22.01.2020 tarihinde icra dosyası borcunu ödediği ve ödemeden itibaren bir yıllık hak düşürücü süre içinde ödediği paranın iadesini talep ettiği anlaşılmaktadır.İlk derece mahkemesi, davacının AVM yöneticisi olarak davalının sigortalısında su sızmasından meydana gelen hasardan sorumlu olduğu gerekçesiyle davanın reddine karar verilmiş, davacı vekili hükmü istinaf etmiştir. İstinaf konusu edilen uyuşmazlık; AVM'de bulunan işyerinde meydana gelen hasarda davacı AVM yöneticisinin sorumlu olup olmayacağı, zararın salt yapı malikinden tazmini gerekip gerekmediği hususunda toplanmaktadır. Davacı ... A.Ş ile dava dışı mal sahibi arasındaki sözleşme incelendiğinde;
 AVM'nin tüm yönetimini üstlenmesi için davacının görevlendirildiği; yönetim sözleşmesinde kararlaştırılan tüm hususlarda davacının AVM malikini temsile yetkili olduğu; bu kapsamda davacının, AVM'deki işyerleriyle ilgili olarak kiralama da dahil her tür sözleşmeleri yapma, AVM'nin bakımı- tamiri ve ilgili diğer yapım sözleşmelerinden doğan hakları kullanma, bu sözleşmelerden kaynaklanan görevleri ifa konusunda AVM maliki şirketi temsile yetkili olduğu görülmektedir.Anılan yönetim sözleşmesi ile, davaya konu hasarın meydana geldiği AVM'nin tüm yönetimini üstlenmiş olan, AVM gibi çok sayıda işletmeyi bünyesinde barındıran yapıyla ilgili yönetim işlerini profesyonel olarak yerine getiren ve bu iş karşılığında ücret alan davacının, temsil yetkisinin kapsamı ve kiraya verenin sorumluluğuna ilişkin hükümler gereği, davalının sigortalısının işyerinde meydana gelen hasarda husumet ehliyeti bulunmaktadır.
 Buna göre davalı sigorta şirketine sigortalı işyerinde su taşkını sonucu meydana gelen hasarda, davacı AVM yöneticisinin sorumlu tutulmasında isabetsizlik bulunmadığından, mahkemece davacının istirdat isteminin reddine karar verilmesinde yerindedir.Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## Sakarya BAM 7. HD 2025/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133155300)
 
 Davacı vekili dava dilekçesinde özetle; Akyazı İcra Dairesinin 2019/242 E. sayılı dosyası alacaklısına davacı şirketin hiç bir borcu bulunmadığını, alacağın fatura dayandığı iddia edilmiş olmasına rağmen dosyaya herhangi bir fatura ibraz edilmediğini, davalı şirketin o dönemdeki davacı şirket yetkilisiyle birlikte hareket ederek davacı şirketi usulsüzce borçlandırma çabası içine girdiklerini ve davacı şirketin o tarihteki yetkilisinin bu amaçla takibe konu borca itiraz etmeyerek takibin kesinleştirildiğini ve davacı şirketin malların cebri icra yoluyla satıldığını ve bedellerinin davalı tarafından tahsil edildiğini, icra takibine konu yapılan borcun bulunmadığını, borcun varlığını ispat külfetinin davalıya ait olduğunu, davalının taraflar arasında bir ticari ilişkinin varlığını ve bu ilişkiden kaynaklı olarak davacıdan alacaklı olduğunu ispatlaması gerektiğini, belirterek davacının davalıya Akyazı İcra Dairesinin 2019/242 E. sayılı dosyasına konu yapılan borcunun bulunmadığının tespiti ile davalı tarafından cebri icra yoluyla haksız olarak tahsil edilen bedellerin istirdadına karar verilmesini ve kötüniyet tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -64,6 +72,8 @@ Ancak;
 süre nedeniyle reddine karar verilmesi doğru olmadığından hükmün gerekçesi değiştirilmek suretiyle, yeniden hüküm kurulmasına karar vermek gerekmiştir. (Benzer yönde Yargıtay 19. HD'nin 20/02/2020 tarih, 2019/3488 Esas ve 2020/561 Karar sayılı ilamı)
 
 ## İstanbul BAM 13. HD 2025/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127487200)
 
 İcra Hukuk Mahkemesinin 2019/273 E. sayılı dosyasından borcu olmadığına dair itiraz edildiğini, iş bu dosyadan yargılama yapılarak borçlunun iddialarının aksine dava reddedilerek hem dava hemde takibin kesinleştiğini, kesinleşen icra takibine istinaden hali hazırda hala icra takibi tam olarak tahsil edilememiş olup, devam ettiğini, dosya borcuna karşılık üzerine kayıtlı tek taşınmaz olan İstanbul Sultangazi İlçesi, ... Mah. ... Ada ... Parsel de bulunan taşınmaz cebri icra yoluyla 114.250 TL 'ye 3. Kişi olan ihale alacaklısına satıldığını ve satışın kesinleştiğini, icra takibi de borç bakiyesi kapanmadığından kalan bakiye için hali hazırda icra takibinin devam ettiğini, taşınmaz satışı dışında da herhangi bir tahsilatta yapılmadığını, güncel borç bakiyesinin devam ettiğini belirterek davanın reddine karar verilmesini talep etmiştir. Davaya konu Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasında, icra memurluğunca 10/01/2025 tarihli kapak hesabı yapıldığı ve bakiye borcun 831.300,39 TL. Olarak belirtildiği anlaşılmıştır.
 Somut olayda davacının talebi, icra takibine konu ( 02-12-2017 tanzim tarihli, 21-02-2019 vade tarihli 26.000Euro miktarlı bono) senetten kaynaklı davalıya borçlu bulunmadığının tespiti ile davalı tarafa ödenen 112.620.000 TL.'nin istirdadı istemine ilişkin olduğu, gerek davalı tarafın cevap dilekçesindeki beyanı, gerekse davaya konu icra dosyasından yapılan 10/01/2025 tarihli kapak hesabına göre icra takibine konu borcun tamamının ödenmediği ve takibin devam ettiği anlaşılmıştır. İİK 72. maddesinde belirtilen menfi tespit ve istirdat davası, menfi tespit davası olarak açılmasına rağmen daha sonra istirdat davasına dönüşebilen dava türü olup ayrıca İİK.'nun 72. Maddesi uyarınca, borcun ödenmesinden önce menfi tespit davası açılma imkanı getirilmiş olmasına göre, borcun bir kısmını cebri icra baskısı altında ödemiş olan borçlu henüz ödenmemiş alacak kesimi için menfi tespit davası, alacağın ödenmiş bölümü için de istirdat davası açabilir. İİK.'nun 72. maddesinde, menfi tespit davası açılması için bir süre öngörülmemiş olup, borç ödeninceye kadar her zaman menfi tespit davası açılabilir.
@@ -93,6 +103,8 @@ Mahkemece yazılı gerekçeyle, istirdat davasının hak düşürücü süre yö
 
 ## Samsun BAM 3. HD 2024/2321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113832300)
+
 Davalı vekilinin cevap dilekçesinde özetle; müvekkili banka ile dava dışı asıl borçlu... arasında Kredi Genel Sözleşmesi imzalandığını, davacı müşterek borçlu ve müteselsil kefil ....'nun kefaletiyle dava dışı asıl borçlu ....'e krediler kullandırıldığını, ilgili kredilerin borçları ödenmediğinden kredi hesaplarının kat edilerek ödenmeyen bu borçlar ile ilgili olarak asıl borçlu ve kefiller hakkında icra takibinin başlatıldığını, tebliğe çıkarılan ödeme emrine itiraz olmadığından takibin kesinleştiğini, gerek 27/03/2013 gerekse de 16/12/2013 tarihli sözleşme altındaki imzaların da davacıya ait olduğunu, takip tarihi itibari ile olan borcun ve iadesi gereken bir miktar olup olmadığının bilirkişi incelemesi ile ortaya çıkacağını, yapılacak incelemede hesaplamanın TBK 100. maddesi dikkate alınarak yapılması gerektiğini belirterek davanın reddine karar verilmesini talep ettiği anlaşılmıştır.
 
 …
@@ -100,6 +112,8 @@ Davalı vekilinin cevap dilekçesinde özetle; müvekkili banka ile dava dışı
 Ancak yerel mahkemece eldeki istirdat davasının 2004 sayılı Kanun'un 72 nci maddesinin yedinci fıkrasında öngörülen bir yıllık hak düşürücü süre içerisinde açılmadığı gerekçesiyle davanın reddine karar verilmiş ise de Yargıtay (kapatılan) 19. Hukuk Dairesinin 20.11.2019 tarih, ....E. ve.... K. ve 24.04.2017 tarih, .... E. ve .... K. sayılı ilamlarında da belirtildiği üzere icra dosyasındaki borç, tahsil harcı da dahil olmak üzere tüm ferileriyle birlikte tamamen kapatılmadığı sürece anılan Yasa hükmüyle öngörülen hak düşürücü süre işlemeye başlamaz. Somut olayda, davaya konu icra takibinin halen devam ettiği, infazen kapatılmadığı anlaşılmakta olup hak düşürücü süre işlemeye başlamadığından yerel mahkemece davanın hak düşürücü süre içerisinde açılmadığı gerekçesiyle usulden reddine karar verilmesi doğru görülmemiştir. (Yargıtay 11.Hukuk Dairesinin .... Esas, .... Karar sayılı ilamı)
 
 ## Adana BAM 9. HD 2024/1853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086228200)
 
 Davacı vekili dava dilekçesinde özetle; Babasıyla birlikte ... ilinde ağırlıklı olarak çiftçilikle iştigal ettiklerini, bu nedenle bir çok banka gibi davalı bankanın da müşterisi olduklarını, davalı bankanın kendisine ve babası lehine teminat mektubu/işyeri kredisi vs vermek için kredi sözleşmesi akdettiklerini, karşılığında miktar kısmı boş, imzalanmış bonoyu teminat olarak aldığını, bilahare davalı banka tarafından taraflarına gönderilen ihtarname ile kullandırılan kredilerden dolayı doğan yükümlülüklerin yerine getirilmediğinden bahisle kredi hesabının kat edildiğinin bildirildiğini, söz konusu ihtarname ve eklerinde hangi sözleşme/mevzuat hükmünün ne şekilde ihlal edildiğine ilişkin herhangi bir açıklama veya belgeye rastlanmadığını, yapılan usulsüz hesaplamanın da kabulünün mümkün olmadığını, listede borcun 309.000,00 TL olduğu iddia edilirken tek kullanılan ve yenilenmeyen kredi ve sözleşmeler ve teminat olarak bırakılan senet ile ilgili ...
 
@@ -117,6 +131,8 @@ Asıl ve birleşin davalı ... Yönetim A.Ş. vekili davanın zamanaşımı nede
 
 ## İzmir BAM 11. HD 2024/1816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075777200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, İİK'nın 72/7. maddesi gereğince istirdat davasının 1 yıllık hak düşürücü süre içerisinde açılması gerektiği, davacı tarafından ödemenin 09.11.2023 tarihinde yapıldığı, davanın ise 28.12.2023 tarihinde açıldığı gerekçesiyle, (gerekçeli kararın yazımı aşamasında sehven ödemenin 09.11.2022 tarihinde yapıldığı yönünde değerlendirme yapıldığı belirtilerek) davanın hak düşürücü süre nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -128,6 +144,8 @@ Asıl ve birleşin davalı ... Yönetim A.Ş. vekili davanın zamanaşımı nede
 İzmir 4. Asliye Ticaret Mahkemesinin 16.05.2024 tarihli 2023/1071 E. 2024/391 K. sayılı kararının KALDIRILMASINA …
 
 ## Samsun BAM 3. HD 2024/1794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078237100)
 
 Davalı vekili mahkememize sunduğu cevap dilekçesinde özetle; istirdat taleplerinin yasada öngörülen 1 yıllık hak düşürücü süre dolduğundan reddinin gerektiğini, mahkmenin aksi kanaatte olması halinde iki ayrı talebi içerir davanın ayrılmasını talep ettiklerini,....
 
@@ -141,6 +159,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, davacı ve davalı vekilinin yerinde bulunmayan istinaf kanun yolu başvurularının 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2024/1621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074899100)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Açılan davanın KABULÜ ile, İstanbul Anadolu ... İcra Müdürlüğü'nün ...
 
@@ -159,6 +179,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin isti
 
 ## İstanbul BAM 44. HD 2024/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065237500)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; "Davacının davasının hak düşürücü süre nedeniyle REDDİNE," karar verilmiştir.
 
 …
@@ -175,6 +197,8 @@ Maddesine göre, hak düşürücü süre içinde iptal hakkının mutlak surette
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 19. Asliye Ticaret Mahkemesi'nin 07/03/2024 tarih, 2023/334 E. 2024/190 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/1484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065220400)
 
 A.Ş. tarafından keşide edilen ve kendilerinde bulunan çekin zayii iddiası kesinlikle yanıltıcı ve gerçeğe aykırı bir beyan olup çeki teslim ettikten 1 yıla yakın süre sonra zayi nedeniyle iptal davası açılmış olduğunu, İstanbul Anadolu 7. As. Tic. MHK. 2018/592 Esas sayılı dosyası ile açılmış bulunan "zayii nedeniyle çek iptali" davası devam ederken çekin tahsili maksadıyla bankaya müracaat edilmesi üzerine mahkemenin tedbir kararına istinaden çek davalı tarafa belge verilmek kaydıyla alınmış ve mahkemeye teslim edilmiş olduğunu, Mahkeme muhatabın ortaya çıkması gerekçesiyle davacı tarafa "İstirdat davası" açmak için kesin bir süre verdiğini, ancak davacı mahkemenin isteminin aksine ve biraz da kazanma ihtimali olmadığı için istirdat davası değil de " Menfi Tespit” davası açtığını, çekin müvekkile teslim tarihi esas alındığında, menfi tespit talebinde bulunamayacağı, bu hakkın zamanaşımına uğradığının görüleceğini, davacı taraf İstanbul Batı 7. As. Tic.
 Mahkemesi'nin 2018/592 E sayılı dosyası ile açtıkları davada "çeklerin tarihli ve imzalı olup olmadığı hususunda herhangi bir beyan olmayıp, dilekçeden anlaşılan henüz kaybolmuş bir çekin varlığı olduğunu, halbuki 14 ay öncesinde verilen iki adet çek vardır ve bu çekler incelendiğinde seri numaralarının birbirini takip ettiği, 1.750.000.00 TL bedelli çekin nakden ödendiği de delillerle sabit olduğunu, davacının beyanına katılmak mümkün olmadığını, çünkü her iki çeki de sahibi oldukları iki şirketten ... A.Ş. adına keşide edip, ... mahiyetinde diğer şirket ... Lid.

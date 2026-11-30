@@ -27,7 +27,7 @@ Davacılar vekili; davacıların Sarıyer ilçesi, 104 parsel sayılı taşınma
 
 Davalı vekili; müvekkilinin 17/12/1984 tarihinde satın aldığı gayrimenkülün sınırını teşkil eden toprağın davacılar tarafından kazılması neticesinde toprak desteğini çekmeye başladığını ve davacılardan R.. Ç.. ile 24/12/1994 tarihinde yazılı olarak sözleştiklerini ve tecavüzlü olduğu iddia edilen alanın davalıya terki karşılığında istinat duvarını müvekkilinin yaptırmasını kararlaştırdıklarını, davalının istinat duvarını yaptırmasına rağmen devir ile ilgili yetkilendirmenin yapılmadığını, bu nedenlerle haksız ve hukuka aykırı davanın reddine karar verilmesini savunmuştur.
 
-Mahkemece, Rıfat Akıncının tüm mirasçıları davaya dahil olmadığından husumetten reddi, davacı R.. Ç.. yönünden kabulü ile 10.000,00 TL ecrimisilin kademeli yasal faizi ile birlikte tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Mahkemece, ...nın tüm mirasçıları davaya dahil olmadığından husumetten reddi, davacı R.. Ç.. yönünden kabulü ile 10.000,00 TL ecrimisilin kademeli yasal faizi ile birlikte tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 TMK. md.995'e göre: "İyi niyetli olmayan zilyet, geri vermekle yükümlü olduğu şeyi haksız alıkoymuş olması yüzünden hak sahibine verdiği zararlar karşılığında tazminat ödemek zorundadır."
 

@@ -9,8 +9,8 @@ konu:
   - "3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR"
 bolum: "04-02-03"
 parca: "23/44"
-sira: "9232-9268"
-karar_sayisi: 37
+sira: "9233-9268"
+karar_sayisi: 36
 onceki: "bosanma.04-02-03.022.md"
 sonraki: "bosanma.04-02-03.024.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wUKTzu-MpNYCjnKlOPSOzoHY3euhqBg1/view"
@@ -19,13 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR
 
-> Av. Hakan Dimdik, "Boşanma Davalarına İlişkin Emsal Kararlar" › §4. KUSUR › II. KARŞILIKLI KUSURLU DAVRANIŞLARIN DEĞERLENDİRİLMESİ › 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR · parça 23/44 · sıra 9232-9268. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 2. HD 2016/8320 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216626100)
-
-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı-davalı kadının, eşinin ailesini küçümsediği, davalı-davacı erkeğin ise ailesinin müdahalesine sessiz kaldığı, güven sarsıcı davranışlarda bulunduğu ve eşini eve almak istemediği anlaşılmaktadır. Gerçekleşen bu olaylara göre davalı-davacı erkeğin ağır kusurlu olduğunun anlaşılması karşısında yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, peşin alınan harcın mahsubuna ve 136.00'şar TL. temyiz başvuru harcı peşin alındığından başkaca harç alınmasına yer olmadığına, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere oybirliğiyle karar verildi. 25.04.2016 (Pzt)…
+> Av. Hakan Dimdik, "Boşanma Davalarına İlişkin Emsal Kararlar" › §4. KUSUR › II. KARŞILIKLI KUSURLU DAVRANIŞLARIN DEĞERLENDİRİLMESİ › 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR · parça 23/44 · sıra 9233-9268. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 2. HD 2016/8263 K.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146632800)
+
 Davacı vekili, 29.05.2020 tarihinde davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı araç ile meydana gelen zincirleme trafik kazası sonucu zarar gören araçlar için davacı tarafından ödeme yapıldığını, sigortalı araç sürücüsünün kazadan sonra olay yerini terk ettiğinden davalı sigortalıya rücu şartlarının oluştuğunu belirterek asıl davada ... ve ... plakalı araçlar için yapılan ödemelerin rücuen tahsili için Ankara 27. İcra Müdürlüğü'nün 2021/8591 Esas sayılı, birleştirilen dava dosyasında ... plakalı araç için yapılan ödemenin rücuen tahsili için Ankara 27. İcra Müdürlüğü'nün 2021/18974 Esas sayılı dosyası ile davalı hakkında başlatılan takibe itiraz edildiğini belirterek itirazın iptali ile icra takibinin devamına karar verilmesini talep etmiş, mahkemece asıl ve birleştirilen davanın kabulüne karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Asıl ve birleştirilen dosyada davalı vekilinin istinaf başvurusunun Hukuk Mu
 
 ## İstanbul BAM 40. HD 2025/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151619900)
+
 HMK'nin 303/1. maddesine göre, bir davaya ait şekli anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir.Somut uyuşmazlıkta, davacı vekili tarafından bakiye destekten yoksun kalma tazminatının tahsili talep edilmiştir. İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2017/371 (E) sayılı dosya ile açılan davada ise destekten yoksun kalma tazminatının tahsili için başlatılan takibe itiraz üzerine itirazın iptali talep edilmiştir. Bu itibarla, eldeki dava ile davacının İstanbul Anadolu 1. Asliye Ticaret Mahkemesinde açmış olduğu taleplerinin aynı olmadığı, eldeki davada bakiye tazminat talebinde bulunduğu göz önüne alındığında derdestlik itirazının değerlendirilmediğine ilişkin istinaf itirazı yerinde değildir.
 Toplanan delillerin ilk derece mahkemesinin kararı ve istinaf başvuru nedenleri de gözetilmek suretiyle incelenmesi ve değerlendirilmesi neticesinde; dosyadaki bilgi ve belgelere göre, mahkeme kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesi ile çıkarılan sonuç ve oluşturulan hükümde usul ve yasaya aykırılık olmamasına, Mahkemece hükmedilen tazminat miktarı ile geçici ödeme tutarının toplamının ıslah dilekçesi ile talep edilen toplam tazminat tutarı olması ile davanın tam kabulüne karar verilmesinin yerinde olmasına ve kaza tarihi itibariyle 330.000 TL olan poliçe limiti içinde kalmasına göre verilen kararda isabetsizlik bulunmamakta olup, davalı vekilinin istinaf itirazlarının reddi gerekmiştir.Ancak kabul edilen tazminat miktarı içerisinde dava tarihinden sona yapılan geçici ödeme miktarı da bulunduğundan vekalet ücreti hesabında dikkate alınması gerekirken, sadece hüküm altına alınan miktar üzerinden vekalet ücreti hesaplanmış olması doğru olmamıştır.
 
@@ -45,6 +49,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı vekilinin yukar�
 6100 sayılı HMK'nın "Yapılamayacak işlemler" başlıklı 357'inci maddesine göre; "Bölge adliye mahkemesi hukuk dairelerinde karşı dava açılamaz, davaya müdahale talebinde bulunulamaz, davanın ıslahı ve 166 ncı maddenin birinci fıkrası hükmü saklı kalmak üzere davaların birleştirilmesi istenemez, bölge adliye mahkemesince resen göz önünde tutulacaklar dışında, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez, yeni delillere dayanılamaz." Bu maddenin emredici hükmüne göre istinaf kanun yolu aşamasında ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez. Bu nedenle davacı tarafın davaya konu çekin arka yüzündeki davacı şirket yetkilisinin ciro imzasına yönelik itirazının istinaf aşamasında dinlenmesi hukuken mümkün olmadığından davacı tarafı istinaf talebinin reddine karar verilmiştir.
 
 ## Ankara BAM 35. HD 2025/596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150348800)
 
 Davacı - birleşen dava davacı vekili dava dilekçesinde; davalı ...'in idaresinde olan ve davalı ... AKARYAKIT şirketi adına kayıtlı olan aracın 06/08/2007 tarihinde yaya olan davacıya ve annesine çarptığını, çarpma sonucunda davacının Adli Tıp raporuna göre sürekli iş görmezliğe uğrayacak şekilde yaralandığını, kaza sonrasında annesinin de vefat ettiğini, kazaya bağlı ceza yargılaması ve tazminat yargılaması sürecinin devam ettiğini, Ankara 21. Asliye Hukuk Mahkemesinin 2019/330 Esas ve 2021/294 Karar nolu dosyasında annesinin ölümü nedeniyle ve kendisinin yaralanması nedeniyle maddi ve manevi tazminat talepli açılan davada verilen ilk kararın Yargıtay 17.
 
@@ -59,6 +65,8 @@ Asıl dosya davalıları ... ve ... Akaryakıt Enerji Üretim İnşaat Nakliyat 
 
 ## Adana BAM 6. HD 2025/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132315800)
+
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Her ne kadar davacı, borcun müvekkili şirket tarafından kötüniyetle ödenmediğini iddia etmiş ise de, asıl mal kaçırma ve kötüniyetle hareket edenin alacağı devreden ... Mühendislik End.
 
 …
@@ -66,6 +74,8 @@ DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Her ne kadar davacı, borcun müv
 .... İcra Dairesi'nin ... E. sayılı dosyasının incelenmesinde; Alacaklının ... Mühendislik Endüstriyel Elektrik Taahhüt ve Tic. Ltd. Şti., borçlunun ... Otomotiv Endüstri Anonim Şirketi olduğu, takibin ilamsız olduğu, takip miktarının 934.286,03 TL olduğu, takip dayanağının 07/09/2018 tarihli cari alacak fatura bedeli olduğu, borçlunun yetkili icra dairesinin ... İcra Daireleri olduğu, alacak miktarının yargılamayı gerektirmesi nedeniyle borcun tamamına, borcun ferileri olarak talep edilen faize itiraz etmesi üzerine takibin durdurulmasına karar verildiği anlaşılmıştır.
 
 ## İzmir BAM 11. HD 2025/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127256100)
 
 Davalılar vekili 25.05.2022 tarihli cevap dilekçesinin ıslahına yönelik vermiş olduğu dilekçesinde, dava dosyasından temin edilen kredi sözleşmesinin davalılar tarafından incelenmesinin sağlandığını ve neticede kefalet sözleşmelerindeki imzaların davalılara ait olduğu, ancak bunun dışında el yazısı ile yazılı kısımların davalıların eli ürünü olmadığının tespit edildiğini, takip talebinin incelenmesinde davacının "diğer asıl alacağı" olarak nitelendirdiği 14.580,18-TL'nin tahsilini talep ettiğinin görüldüğünü, ancak söz konusu tutarın ne kadarının asıl alacak, ne kadarının işlemiş faiz ve yine ne kadarının BSMV olduğunun takip talebinden anlaşılmadığını, eğer talep edilen tutar içinde işlemiş faiz var ise davalıların işlemiş faizden sorumluluğu bulunmadığını, zira davalılara usulüne uygun şekilde kat ihtarının tebliğ edilmediğini, takip talebinden ve dava dilekçesinden davacının da bu yönde bir iddiasının olmadığının anlaşıldığını, davacının arabuluculuk görüşmelerinde icra inkar tazminatı yönünde bir talebi olmadığını, arabuluculuk görüşmelerine konu edilmeyen icra inkar tazminatı talebine muvafakat etmediklerini, somut olayda geçerli bir eş rızasından söz etmenin olanaklı
 olmadığını, davanın bu nedenle de reddi gerektiğini, tüm bunların yanı sıra TBK madde 598 hükmü de dahil olmak üzere zamanaşımı def'i ve hak düşürücü süre itirazında bulunduklarını belirtmiştir.
@@ -97,6 +107,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Erzurum BAM 3. HD 2025/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132984200)
+
 Davalı vekili cevap dilekçesi sunmamıştır.
 
 …
@@ -114,6 +126,8 @@ Davalılar vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, mahkemece ver
 
 ## Ankara BAM 23. HD 2025/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142678300)
+
 Davalı vekili; öncelikle davacının gerek icra takibinde gerek dava dilekçesinde üye olduğu tarihi belirtmediğini, üyelik tarihinin 20/12/2005 olduğunu, istifanın ise 05/09/2012 tarihinde yapıldığını ve yönetim kurulunca 11/02/2013 tarihinde kabul edilerek kesinleştiğini, davacının takip talebinde istifa tarihi olan 05/09/2012 ve kesinleşme tarihi olan 11/02/2013 tarihinden sonra üye olmadığı ve ödememiş olduğu aidatları talep ettiğini, davalı müvekkilinin iddia edildiği gibi mevcut bir borcunun bulunmadığını, ayrıca davacı tarafından alacak muaccel olmadan takip başlatıldığını, bunun hukuka aykırı olduğunu, davacı tarafın istifasının kesinleşme tarihi itibariyle ve kesinleşen bilanço tarihi itibariyle ortak giderlerden payına düşen masrafları ödemediğini, ödemediği ve gecikmeli olarak ödemiş olduğu aidat, arsa payı ve ödememiş olduğu ortak giderlerde gecikme cezasını da ödemesinin gerektiğini, savunarak, davanın reddini istemiştir.
 
 …
@@ -129,6 +143,8 @@ HMK m. 353/1,a.6. gereğince, Eskişehir Asliye Ticaret Mahkemesi'nin 2017/1100E
 
 ## İstanbul BAM 17. HD 2025/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124715000)
+
 İLK DERECE MAHKEME KARARI:İlk derece mahkemesince; asıl dava bakımından, davacı karşı davalının 85.883,49 TL alacaklı olduğu değerlendirilerek asıl davanın kısmen kabulü ile, itirazın iptaline, alacak likit olduğundan %20 oranında icra inkar tazminatına hükmedilmesine karar verilmiş olup karşı dava bakımından ise, davanın belirsiz alacak niteliğinde olmadığından bahisle davanın değerinin tespit edilerek harçların yatırılması yönünden tesis edilen 10/04/2018 tarihli celse ara kararına istinaden davalı karşı davacının 10.000,00 TL'lik artırım yapıldığına ilişkin sunduğu 17/04/2018 tarihli dilekçenin talep artırım dilekçesi olarak kabul edilemeyeceği ve ıslah dilekçesi olarak kabulünün gerektiği, karşı davanın ıslahına yönelik sunulan 06/11/2020 tarihli dilekçenin ıslah dilekçesi olarak kabulü mümkün olmadığından dikkate alınmadığı, bu nedenle talebin 17/04/2018 tarihli ilk dilekçe kapsamında ele alınıp değerlendirildiği, davalı karşı davacı tarafından yapılan feshin haksız olduğu, bu nedenle talep edebileceği bir tazminatın bulunmadığı, davalı karşı davacı tarafından kesilen 85.883,49 TL bedelli faturanın cari hesap bakiyesinin kapatılması için kesilmesi nedeniyle hakediş alacağı
 olarak yorumlanamayacağı, ancak bilirkişilerce tespit edilen davacı karşı davalı yedinde bulunan davalı karşı davacıya ait ekipman bedellerinin iadesinin mümkün olduğu, bilirkişi raporunda 23.525,00 TL'lik ekipman bedeli tespit edilmiş ise de, davalı karşı davacının ekipman bedeline ilişkin talebinin 9.475,00 TL olduğu (06/11/2020 tarihli dilekçesi kapsamında) görüldüğünden ancak bu kadar bedele hükmedilebileceği, ekipman bedellerinin talebine ilişkin ihtarnamenin 01/11/2016 tarihinde tebliğ edildiği ve ihtarnamede gün verilmediğinden 02/11/2016 tarihinin temerrüt tarihi olarak kabul edildiği, buna göre 9.475,00 TL'nin 02/11/2016 tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davacı karşı davalıdan alınarak davalı karşı davacıya verilmesine, fazla talebin reddine dair karar verilmiştir.
 
@@ -138,6 +154,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davacı karşı davalı v
 
 ## Ankara BAM 21. HD 2025/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132848600)
+
 Davacı istinaf dilekçesinde özetle; Bilirkişi raporundaki hesaplamalara göre toplam alacak 780.606,65-TL olarak belirlenmesine rağmen takip talebinde toplam 753.434,62-TL talep edildiği gerekçesi ile bu tutarın istenemeyecek olmasına yönelik kabulün hatalı olduğunu, asıl borçlu şirkete ihtar tebliğ tarihinin diğer kefiller yönünden de aynı tarih olarak uygulanması gerektiğine yönelik bilirkişi raporu ile mahkeme kabulünün hatalı olduğunu, her bir kefilin kendisine yapılan tebliğ tarihlerine göre temerrüte düşeceğini, tüm krediler için bilirkişi raporunda 43.955,59-TL temerrüt faizi hesaplanmasına rağmen bunun takip talebindeki faiz oranlarına göre yüksek kaldığından talep edilemeyecek olmasına yönelik belirlemenin hatalı olduğunu, kredi borçlusu ... Danışmanlık Araştırma ve Proje Yönetimi Ltd.
 
 …
@@ -145,6 +163,8 @@ Davacı istinaf dilekçesinde özetle; Bilirkişi raporundaki hesaplamalara gör
 Hukuk Muhakemeleri Kanunu'nun 26/1 maddesinde “ Hâkim, tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir.” düzenlemesine yer verilmiştir. O halde davacı, takip talebinde yer alan asıl alacak ve işlemiş faiz ve masraf talepleri ile iş bu davada ki talepleriyle bağlı olup mahkemece, bilirkişi raporunda ki aynı usulle yapılan hesaplamalar dikkate alınmak suretiyle talepten fazlaya karar verilmemesinde bir isabetsizlik bulunmamaktadır. Bu hususa ilişkin davacı istinaf istemleri yerinde olmayıp reddi gerekir.
 
 ## Ankara BAM 31. HD 2025/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128599200)
 
 Davacı vekili tarafından verilen dava dilekçesinde özetle; Müvekkili şirketle borçlu şirket arasında ticari bir ilişki söz konusu olduğunu, müvekkilinin 2015 yılından beri borçlu ... A.Ş ile imalat, paketleme ve galvaniz işçiliği işleri ile ilgili çalıştığını, 30.05.2018 tarihli faturadan da anlaşılacağı üzere borçlu şirketin A-01094 sıra numaralı 30.05.2018 düzenleme tarihli faturanın ödemesini yapmadığını, fatura ücretlerinin ödenmemesi üzerine cari hesap ekstresindeki borç bakiyesi olan 108.343,15 TL'nin tahsili için Ankara 7.
 
@@ -169,12 +189,14 @@ Davacı vekili istinaf talebinde; Takip tarihi itabariyle alacağa konu borcun h
 
 …
 
-Dairenin kaldırma ilamında özetle; "Davalı kefil Dilara Aydın'ın kredi çerçeve sözleşmesinde adres bilgisinin bulunmadığı, genel kredi sözleşmesinde yer alan adresi itibariyle ihtarnamenin gönderildiği, ihtarnamenin adreste tanınmadığından bahisle 08/09/2016 tarihinde bilatebliğ iade edildiği, buna göre temerrüt tarihinin ihtarnamede belirtilen 1 günlük süre nazara alınarak 10/09/2016 tarihi olarak belirlendiği anlaşılmıştır. Yerel mahkeme tarafından dosya kapsamında aldırılan bilirkişi raporuna göre kısmi tahsilatların banka tarafından ana para alacağından mahsup edildiğinin tespit edildiği, bu uygulamanın borçlu lehine olduğundan hesaplamaların da bu doğrultuda yapıldığı belirtilmiştir.
+Dairenin kaldırma ilamında özetle; "Davalı kefil ...'ın kredi çerçeve sözleşmesinde adres bilgisinin bulunmadığı, genel kredi sözleşmesinde yer alan adresi itibariyle ihtarnamenin gönderildiği, ihtarnamenin adreste tanınmadığından bahisle 08/09/2016 tarihinde bilatebliğ iade edildiği, buna göre temerrüt tarihinin ihtarnamede belirtilen 1 günlük süre nazara alınarak 10/09/2016 tarihi olarak belirlendiği anlaşılmıştır. Yerel mahkeme tarafından dosya kapsamında aldırılan bilirkişi raporuna göre kısmi tahsilatların banka tarafından ana para alacağından mahsup edildiğinin tespit edildiği, bu uygulamanın borçlu lehine olduğundan hesaplamaların da bu doğrultuda yapıldığı belirtilmiştir.
 Bununla birlikte kısmi ödemelerin kredi bazında mahsup edildiği 23/12/2016 tarihinde takipteki kredilerin müşterek hesapta birleştirilerek muhasebeleştirildiği, akti ve temerrüt faizi yönünden sözleşme kefalet sayfasının 2.2 maddesinde belirlenen akdi faiz oranının %100 fazlası oranında cari temerrüt faizi uygulanması yönündeki düzenleme nazara alınarak banka tarafından uygulanan "işletme kredileri cari faiz oranının %36 olması ve temerrüt faizinin %72 oranında uygulanmasının banka talebi ile örtüştüğü, banka uygulamasına göre tahsilatların asıl alacaktan mahsubu yöntemiyle hesaplama yapıldığı, yine banka uygulaması doğrultusunda temerrüt tarihinin de hesap birleştirme tarihi olan 23/12/2016 tarihi olarak uygulandığı raporda belirtilmiştir.
 Buna göre bilirkişi tarafından alternatifli rapor düzenlendiği, davalı borçlunun 19/07/2012 tarihli KÇS sonrası düzenlenen 17/12/2013 tarihli KÇS'nin yeni sözleşme olarak kabulü halinde sadece çek kredisinden kaynaklı alacaklarını talep edebileceğinin kabulü ile talep edebileceği miktarın 138.025,07-TL olacağı,17/12/2013 tarihli KÇS'nin müşteri limit arttırma sözleşmesi olarak kabulü halinde talep edilebilecek miktarın toplam 1.893.377,65 TL olarak hesaplandığı anlaşılmıştır. Mahkemece raporun 2.seçeneği gereği ve limit artışı sözleşmesi olarak kabulü ile dava tarihi itibariyle talep edebileceği toplam bedelin 2.401.667,65 TL alacak ve asıl alacağa dava tarihinden itibaren %72 temerrüt faizi ve %5 BSMV uygulanması takibin bu miktar üzerinden devamına karar verilmiştir.Davacı tarafından icra takibine konu edilen alacak miktarı 2.127.615,02 TL olup, dava açılırken harç bu miktar üzerinden yatırılmıştır. Karar da ise ; talepten fazlasına hükmedildiği, hüküm altına alınan kısım yönüyle eksik harcın ikmal edilmediği anlaşılmıştır. Dolayısıyla talepten fazlaya hükmedilmiş olup, bu durum kamu düzenine ilişkindir.
-Ayrıca 17/12/2013 tarihli sözleşmenin 19/07/2012 tarihli sözleşme limitini arttırma sözleşmesi olarak kabulüne dair bu sözleşme ve kefalet sözleşmesinde ...'in imzası bulunduğu halde davalı Dilara Aydın'ın imzasının bulunmadığı göz ardı edilerek bilirkişi raporunun 2. seçeneğine göre hüküm kurulmuştur.Dosya kapsamında sunulan bilirkişi raporu hüküm kurmaya elverişli değildir. Takipten sonra yapılan çek tazmin bedelleri ile gerekse dava açıldıktan sonra çek tazmin bedelleri ayrı ayrı gösterilmek suretiyle bilirkişiden denetime elverişli bilirkişi raporu alınarak davacının istinaf talebinin kabulüne.." karar verilerek mahkememiz hükmünün kaldırılmasına karar verilerek dosya iade edilmiştir.
+Ayrıca 17/12/2013 tarihli sözleşmenin 19/07/2012 tarihli sözleşme limitini arttırma sözleşmesi olarak kabulüne dair bu sözleşme ve kefalet sözleşmesinde ...'in imzası bulunduğu halde davalı ...'ın imzasının bulunmadığı göz ardı edilerek bilirkişi raporunun 2. seçeneğine göre hüküm kurulmuştur.Dosya kapsamında sunulan bilirkişi raporu hüküm kurmaya elverişli değildir. Takipten sonra yapılan çek tazmin bedelleri ile gerekse dava açıldıktan sonra çek tazmin bedelleri ayrı ayrı gösterilmek suretiyle bilirkişiden denetime elverişli bilirkişi raporu alınarak davacının istinaf talebinin kabulüne.." karar verilerek mahkememiz hükmünün kaldırılmasına karar verilerek dosya iade edilmiştir.
 
 ## Ankara BAM 35. HD 2025/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118534500)
 
 Davalı, davaya cevap vermemiştir.
 

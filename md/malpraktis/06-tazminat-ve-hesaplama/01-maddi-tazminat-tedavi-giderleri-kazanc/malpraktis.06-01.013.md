@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187813300)
+
 Davalı vekili cevap dilekçesinde özetle; delillerin kendilerine tebliğ edildiğinde ek beyan ve karşı delil haklarını saklı tuttuklarını, öncelikle dava konusu olayın ne şekilde meydana geldiği; davacının hangi tarihlerde sigortalı hekimle görüştüğü; doğum öncesi gebelik takiplerinin hangi hastanelerde yapıldığına ilişkin hiçbir bilgi dava dilekçesinde verilmediğini, müvekkili şirketin, davacıya tedavi işlemlerini yapan hekim veya hastane olmadığını, delillerin gereği gibi toplanabilmesi için hekimin hangi tarihlerde hastayı gördüğünün, hangi işlemleri gerçekleştirdiğinin tespit edilebilmesi için davanın ihbarı bir zorunluluk olduğunu, bu nedenle davalı sigortalı hekime HMK md.64 vd. gereği ihbarını; işbu dilekçemiz ile dava dilekçesi ve eklerinin; ihbar olunan Dr. ... ... ile Dr. ...'a tebliği ile ihbarını talep ettiklerini, dava dilekçesi ekinde yer alan davacının kendi el yazısı ve imzasının yer aldığı beyan formunda ifade edildiği üzere, davacı gebelik takibinde Down sendromu riskinin farkında olduğunu, kendisine genetik bozukluklar nedeniyle Amniyosentez önerildiğini, kendisinin bu testleri kabul etmediğini, bebeğin down sendromlu doğması yoğun bakıma ihtiyaç duyacağını
 bildiğini buna rağmen bebeği dünyaya getirmek istediğini yazılı beyanıyla davacı ... ifade ettiğini, gebelik takibi sırasında down sendromunun teşhis edilemediği, davacıya bu hususlarda bilgi verilmediği yönündeki iddialar maddi ve hukuki dayanaktan yoksun olduğunu, davacı tarafın konuya ilişkin hastanın rızası çerçevesinde yapılabilecek tüm testler yapıldığını; ikili tarama testinde 1/71; üçlü tarama testinde 1/50 risk çıktığı ve bu durumda çocuğun çok yüksek ihtimalle down sendromlu doğacağı, kesin teşhis için amniyosentez yaptırması gerektiği ifade edildiği halde, gebeliğe devam etmek istemiş; ekte yer alan bu beyanıyla bebeği aldırma istek ve iradesi olmadığı gibi amniyosez de yaptırmak istemediğini açıkça ifade ettiğini, bu durum karşısında davanın reddinin gerektiğini, davacıya gebelik haftasına uyumlu tüm test ve tetkiklerin yapıldığını, down sendromu riskinin çok yüksek olduğu, bir bacakta kısalık olduğu, genetik anomali riskinin çok yüksek olduğu hususları erken haftalarda tespit edildiğini, gebeye bildirilerek amniyosentez testi yaptırmasının istendiğini, davacı, amniyosentez yaptırmak istemediğnii, gebeliğe devam edeceğini, bu çocuğu dünyaya getirmek istediğini ifade
 ettiğini, kendi el yazısıyla yazarak imzaladığını, dava konusu yapılan tüm iddiaların maddi ve hukuki dayanaktan yoksun olduğu izahtan vareste olduğunu, davanın reddine karar verilmesi gerektiğini, 27.01.2015 tarihli muayeneye ilişkin epikrizlerde de down riskinin tarama testlerinde yüksek geldiği, amniyosentez önerildiği hastanın kabul etmediği bilgisinin mevcut olmadığını, sigortalı hekimlerce gebeye yapılabilecek test, tetkik ve muayenelerle genetik anomali riskinin çok yüksek olduğunun tespit edildiğini, bu hususu davacıya bildirildiğini, amniyosentez yapıldığında dahi bilimsel olarak down sendromunun %100 teşhis edilebileceğini söylemenin mümkün olmadığını, her testin yanılma payı olduğu gibi; amniyon sıvısı yetersizliği, alınan örneğin sonuç vermemesi; ölçümü yapan cihazlara ilişkin sebepler vs. nedeniyle amniyosentez yapıldığında dahi kesin teşhis olunacağı garantisi bulunmadığını, dava konusu olayda, müvekkil sigortalısı hekimin kusurlu olduğu iddialarının kabulü mümkün olmadığını hastanenin ve hekimin sorumluluğunun doğabilmesi için, gerçekleştirilen teşhis ve tedavi yöntemlerinde tıbbi standartın uygulanmamış olmasının gerektiğini, tıbbi standartın uygulandığı yerde,
@@ -36,6 +38,8 @@ Yine Rahim Tahliyesi ve Sterilizasyon Hizmetlerinin Yürütülmesi ve Denetlenme
 Eğer hekim aydınlatma yükümlülüğüne aykırı davranmaz ve gerekli hususları kadına açıklar ise davacı ebeveynlerin Kanun tarafından tanınan bu hakkı kullanması mümkün olabilecektir.Down sendromunu anne karnında tespitine yönelik olarak gerekli olan tarama ve tanı testleri bakımından usulünce aydınlatıldığı ispatlanamadığından davacı annenin gerekirse gebeliği sonlandırma imkanı elinden alınmış olduğundan gebelik takibi yapan doktorların tıbbi kötü uygulamada bulunulduğunun kabulü gerekir.1219 sayılı Tababet Ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'un Ek Madde 12 ile Kamu veya özel sağlık kurum ve kuruluşlarında çalışan veya mesleklerini serbest olarak icra eden tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanlara, tıbbi kötü uygulama nedeniyle kendilerinden talep edilebilecek zararlar ile kendilerine yapılacak rüculara karşı sigorta yaptırma zorunluluğu getirilmiştir.
 
 ## İstanbul BAM 43. HD 2025/1881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187933700)
 
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.1.
 
@@ -57,6 +61,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca 
 
 ## Konya BAM 3. HD 2025/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170127200)
+
 Davacı vekilinin sunmuş olduğu dava dilekçesinde özetle;
 04.08.2022 tarihinde saat 18.15-18.30 sıralarında Konya İli Selçuklu ilçesinde, sürücü ........ idaresindeki ........ plaka sayılı çekici ve buna takılı ........ plaka sayılı yarı-römork ile sürücü ........ idaresindeki ........ plaka sayılı araç ile çarpıştığını, çarpışmanın etkisiyle ile müvekkilinin içinde yolcu olarak bulunduğu ........ plakalı araçtan savrulduğunu, kaza yerinde polis ekipleri tarafından tanzim edilen kaza tespit tutanağında davalı ........'in asli kusurlu olduğu, davacı ........'ın ise tali kusurlu olduğu görüş ve kanaatinin bildirildiğini, müvekkilinin gerçekleşen kaza nedeniyle ağır bir şekilde yaralandığını, konu ile alakalı olarak Konya CBS Soruşturma dosya numarası ... olup savcılık dosyasının celp edilmesini talep ettiğini, arabuluculuk görüşmeleri sonucunda anlaşmaya varılamadığını, müvekkilin tedavileri halen devam etmekte olup maddi zararı her geçen gün arttığını, müvekkilinin devam eden tedavileri için düzenli aralıklarla hastaneye gitmek zorunda kalıp bu hizmet bedelinin karşılığını kendisi ödediğini, müvekkilinin kaza sonrası maddi manevi sıkıntılar çektiğini, müvekkilinin söz konusu sıkıntıları ile gerçekleşen kaza arasında illiyet bağı
 bulunduğunu, sigorta şirketlerinin sorumluluğundan dolayı dava şartı olan başvuru yapılmış olmasına rağmen davacıya bir ödeme yapılmadığını, ........
@@ -72,6 +78,8 @@ Hukuk Dairesi 2020/3949 ESAS, 2021/2563 KARAR;YARGITAY 17. Hukuk Dairesi 2016/13
 
 ## Konya BAM 3. HD 2025/1765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169529300)
+
 Davalı ...... Anonim Şirketi vekili cevap dilekçesinde özetle; mahkemenizce res’en göz önüne alınacak sebeplerle öncelikle dava şartı yokluğu nedeniyle davanın usulden reddini, Mahkeme aksi kanaatte ise öncelikle açıklanan nedenlerle Kusur raporu alınmak üzere dosyanın Adli Tıp Kurumu Trafik İhtisas Dairesi'ne gönderilmesini, maluliyet raporu alınmak üzere davacının Adli Tıp Kurumu 3.
 
 …
@@ -83,6 +91,8 @@ Davacılar vekili sunduğu istinaf başvuru dilekçesinde özetle; yerel mahkeme
 Yukarıda belirtilen manevi tazminat kriterleri,davacının tespit edilen sosyal ve ekonomik durumuna, davacının kaza neticesinde yaralanmış olması alınan ATK raporuna göre davacının yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit Yönetmeliği hükümlerine göre sürekli iş göremezlik oranının %24 oranında bulunması, iyileşme süresinin 9 ayı bulacağı, davacı ......'un yaralanmasının basit nitelikte olmayıp sürekli maluliyete neden olmuş bulunması ve tedavi süreci ile davacı ...... dışındaki eşi ......'nin de de manevi tazminat şartlarının yukarıda anlatıldığı biçimde oluşması sebebiyle, davaya konu maluliyete neden olan yaralama eyleminin sabit bulunduğu, taksirli eylem neticesinde ağır yaralanmanın meydana gelmesi, oluşan maluliyet ile diğer davacının yakınlık durumu da gözetilerek, olayın gerçekleşme biçimi, yukarıda belirtilen manevi tazminat kriterleri, tarafların tespit edilen sosyal ve ekonomik durumlarına ve olayın oluş şekli dikkate alındığında, hükmedilen tazminatın AZ OLDUĞU, …
 
 ## Erzurum BAM 3. HD 2025/1610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200625400)
 
 Davalı ...
 
@@ -101,6 +111,8 @@ Meydana gelen kazada davacının kazanın oluşumunda herhangi bir kusurunun bul
 
 ## Kayseri BAM 3. HD 2025/1595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171700500)
+
 Davalı ...vekilinin cevap dilekçesinden özetle; davanın usulden reddinin gerektiğini, işbu kazada kusurun tamamının müvekkilinde olduğu iddiasının gerçeği yansıtmadığını, kaza tespit tutanağının mahkeme tarafından karar verilmesi için yeterli delil niteliğini arz etmediğini, değerlendirme yapıldığında müvekkilinin meydana gelen kazada davacıların iddia ettiği üzere tam kusurlu olamayacağının görüleceğini, geçici iş göremezlik tazminatı açısından tazminat hakkının doğabilmesi için kişinin iş sahibi yahut gelir elde etme durumunun olması gerektiğini, somut olayda davacı ...'ın kaza tarihi itibariyle çalışmadığını, herhangi bir gelir elde etmediğini, geçici iş göremezlik kaybına uğraması gibi bir durum söz konusu olmadığını, kazanç kaybının söz konusu olmadığını, çalışma gücünün azalmasından doğan maddi zarar açısından, davacı ...'ın yaralanması ayak kırılması, ...'ın yaralanması ise iyileşebilir kemik kırılması olduğunu, her iki yaralanmada sürekli iş göremezlik zararını doğuracak nitelikte olmadığını, iddiaların geçerli olmadığını, davacıların manevi tazminat talepleri hakkında, davacılar ... ve ...lehine manevi tazminata hükmedilmesine karar verilebilmesi için öncelikle davacılarda
 ağır bedensel zararın mevcut olup olmadığının tespiti gerektiğini, davacıların bütünen iyileştiğini, bu nedenle davacıların manevi tazminat taleplerinin reddi gerektiğini; ayrıca diğer davacılar olan ...ve ... da manevi tazminat talebinde bulunduğunu, ... ve ...işbu kaza nedeniyle ağır yaralanmamış olduklarından kardeşler lehine de manevi tazminata hükmedilmesi için gerekli olan şartların somut olayda doğmadığını, iş bu davacıların da manevi tazminat taleplerinin reddinin gerektiğini belirterek usule ve göreve ilişkin itirazları neticesi usul yönüyle davanın reddini talep ettikleri görülmüştür.
 
@@ -114,6 +126,8 @@ Teminat limitinin belirlenmesi konusunda ise, geçici bakıcı gideri ve geçici
 
 ## Ankara BAM 35. HD 2025/1566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182494700)
+
 Davalı ...
 
 …
@@ -126,6 +140,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 2. Asliye Ticaret Ma
 
 ## İstanbul BAM 12. HD 2025/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179029800)
+
 Bu durumda uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkiler, komplikasyonlar ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskler konusunda bilgilendirmenin, davalıların sigortalıları hekimler tarafından davacı annenin sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapıldığının, davacı anneyi bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğinin geçerli delillerle ispatlanamadığı, davalıların sigortalısı bulunan hekimlerin aydınlatma yükümlülüğünü yerine getirmediği anlaşılmaktadır. Bu itibarla teşhis ve tedavi hizmetini üstlenen sigortalı hekim, davacı çocuğun down sendromlu olarak doğmasından dolayı değil, bu kapsamda aydınlatma yükümlülüğünü yerine getirmeyerek vekalet sözleşmesinden kaynaklanan özen borcuna aykırı davranışından dolayı sorumludur.
 Bu nedenle hekimin sigortacısı olan davalı ... şirketinin poliçe kapsamında meydana geldiği anlaşılan zarardan sorumlu tutulması gerekirken, mahkemece yazılı gerekçeyle davanın reddine karar verilmesi isabetsizdir.20/07/2010 yürürlük tarihli Tıbbi Kötü Uygulamaya İlişkin ZMMS Sigortası Genel Şartlarında; serbest ya da kamu veya özel sağlık kurum ve kuruluşlarında çalışan tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanların poliçe kapsamındaki mesleki faaliyeti ifa ederken mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak sözleşme süresi içinde kendisine yapılan tazminat taleplerine, bu taleple bağlantılı yargılama giderleri ile hükmolunacak faize ve sigortalı aleyhine ileri sürülen tazminat talebine ilişkin makul giderlere karşı poliçede belirlenen limitler dahilinde teminat sağlayacağı düzenlenmiş olup, poliçe kapsamında teminat altına alınan tazminat türleri bakımından herhangi bir ayrım yapılmamıştır. Uyuşmazlık konusu sigorta poliçesinde de aynı hüküm yer almaktadır. Poliçede sigorta teminatı olay başına 800.000-TL ile sınırlıdır.
 
@@ -137,6 +153,8 @@ Davacı ...'un down sendromlu olarak doğduğu ve maluliyet oranının %100 oldu
 Davacılar vekilinin istinaf başvurusunun kabulüne; İstanbul 4. Asliye Ticaret Mahkemesi'nin 2020/419 Esas - 2023/140 Karar sayılı 21/02/2023 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davacıların maddi ve manevi tazminat davasının reddine" İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 615 …
 
 ## Ankara BAM 35. HD 2025/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178141800)
 
 Davalı vekili cevap dilekçesinde; başvuran tarafa toplam 62.659,00 TL maluliyet tazminatının, müvekkili tarafından ödenerek sorumluluğunu yerine getirmiş olduğunu, bu nedenle davanın reddi gerektiğini, mahkemece aksi kanaate varılması halinde ödeme tarihindeki verilere göre TRH 2010 mortalite tablosu kullanılarak hesaplama yapılması gerektiğini, müvekkili şirketin kaza tarihi itibariyle yalnızca sürekli iş göremezlik tazminatından sorumlu olduğunu, geçici iş göremezlik, bakıcı ve tedavi giderleri ile yol masrafının sorumluluk kapsamında bulunmadığını, Sosyal Güvenlik Kurumu'nun ödemiş olduğu tazminat varsa tespit edilerek ödenecek tazminattan düşülmesi gerektiğini, karşı tarafın başvuru şartını yerine getirmediğini, bu nedenle muaccel bir alacak bulunmadığını bildirerek, davanın reddini talep etmiştir.
 
@@ -153,6 +171,8 @@ Davacı ... istinaf dilekçesinde; mahkemece hükme esas alınan maluliyet rapor
 Tüm dosya kapsamından; olay tarihi olan 26/03/2019 günü dava dışı sürücü ...’in sevk ve idaresindeki ... plakalı otomobili ile kavşağa giriş yaptığında aynı sırada kavşağa giriş yapan dava dışı sürücü ... yönetimindeki ... plakalı otobüsün, içerisinde davacının yolcu olarak bulunduğu ... plakalı otomobile sağ yan kısmından çarpması sonucu savrularak park halindeki iki ayrı araca çarpması neticesinde kazanın meydana geldiği, meydana gelen kazada davacının yaralandığı, dosyada mevcut 26/05/2021 tarihli Adli Tıp Kurumu Ankara Trafik İhtisas Dairesi Başkanlığı tarafından düzenlenen rapora göre; kazanın meydana gelmesinde davacının içerisinde yolcu olarak bulunduğu ... plakalı otomobil sürücüsünün %90, ... plakalı otobüs sürücüsünün %10 oranında kusurlu olduğu, davacının eldeki davayı açmadan önce ... plakalı otomobilin ZMMS poliçesini düzenleyen davalı ... şirketine yaptığı başvuru nedeniyle davalı ... tarafından 26/06/2020 tarihinde davacıya maluliyeti nedeniyle 62.659,00 TL ödeme yapıldığı, davacının bu ödemenin yaralanmasından kaynaklı geçici ve sürekli iş göremezlik zararları ile bakıcı giderini karşılamaya yeterli olmadığı gerekçesi ile işbu davayı açtığı anlaşılmıştır.
 
 ## Konya BAM 3. HD 2025/1352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158542200)
 
 Davacı vekili dava dilekçesinde özetle; davacı 07/03/2021 tarihinde sürücüsü ...... idaresindeki ...... plakalı minübüs ve ...... idaresinde ki ...... plakalı çekici ve buna bağlı ...... plakalı yarı römorkun çarpışması neticesinde yaralandığını, davacı söz konusu kaza esnasında sürücüsü ...... idaresindeki ...... plakalı minibüs araç içerisinde seyahat ettiğini, davacının yaralanmasının basit tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olmadığını, kişiye acı veren, sağlığının ve algılama yeteneğini bozan durum oluşturduğunu, yaşamını tehlikeye soktuğunu, vücudunda kemik kırığına neden olup, kırıkların hayat fonksiyonlarına etkisinin ağır derecede olduğunu, ...... idaresindeki ...... plakalı aracın ...... Sigorta A.Ş., ...... idaresindeki ...... plakalı araç ise ...... Sigorta A.Ş. tarafından ZMSS bulunduğunu, kaza sonrasında Akşehir....
 

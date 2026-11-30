@@ -30,10 +30,14 @@ Ayrıca başvuruya konu olay tarihinde yürürlükte olan Yönetmelik'in 25. mad
 
 ## Yargıtay HGK 2025/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145638100)
+
 Tüm bu maddi ve hukukî olgular ışığında somut olay değerlendirildiğinde; davacı vekili 03.07.2009 tarihli dava dilekçesiyle, taraflar arasında imzalanan hizmet alım sözleşmesi kapsamında müvekkili şirket alacağının iflas masasına kaydı için yaptıkları başvurunun iflas idaresince reddine karar verildiğini ileri sürerek alacağın davalı müflis şirketin iflas masasına kaydına karar verilmesini talep etmiş, İlk Derece Mahkemesince 05.07.2019 tarihli ve 2019/376 Esas, 2019/623 Karar sayılı kararı ile, davalıya dava dilekçesi tebliğ edilmeden, dosya üzerinden yapılan inceleme sonucunda arabuluculuk dava şartı yerine getirilmeden davanın açılması nedeniyle davanın usulden reddine karar verilmiş, kararın davacı tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince 26.02.2020 tarihli ve 2020/372 Esas, 2020/378 Karar sayılı kararı ile, İlk Derece Mahkemesinin kayıt kabul davaları yönünden aksi yöndeki gerekçesinde isabet bulunmadığı, alacağın kayıt kabul istemine konu olabilecek müflis borçlarından olmayıp, iflastan sonra doğan ve müflisin genel hükümlere göre sorumlu olduğu bir alacak niteliğinde bulunduğu, buna göre İlk Derece Mahkemesinin somut uyuşmazlığın arabuluculuk dava şartı
 kapsamında kaldığı yönündeki kabulünün sonucu itibariyle doğru olduğu, İlk Derece Mahkemesi kararının gerekçesinin düzelterek yeniden esas hakkında karar verilmesi gerektiği gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine, İlk Derece Mahkemesince verilen kararın düzeltilerek yeniden esas hakkında karar verilmesine, davanın usulden reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2025/8872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177750400)
 
 Uyuşmazlık, davalı tarafından ZMSS poliçesi ile teminat altına alınan aracın davacının oğlunun sevk ve idaresindeki bisiklete çarpması sonucunda meydana gelen trafik kazası sonucunda davacının oğlunun vefat etmesi nedeniyle açılan tazminat davasında zorunlu arabuluculuğa başvurulmaması nedeniyle davanın dava şartı yokluğundan usulden reddine karar verilmesinin isabetli olup olmadığına ilişkindir.
 
@@ -44,6 +48,8 @@ Somut olayda; her ne kadar İlk Derece Mahkemesince uyuşmazlığın zorunlu ara
 Şu durumda İlk Derece Mahkemesince; 2918 sayılı Kanun'un 97 nci maddesi ile zorunlu mali sorumluluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği dava şartı olarak düzenlenmiş olup, 6325 sayılı Kanun'un 18/A maddesinin (18) numaralı fıkrası gereğince ayrıca arabuluculuğa gidilmesinin zorunlu olmadığı ve arabulucuya gidilmiş olmasının bir dava şartı olmadığı hususu gözetilerek işin esasının incelenmesi gerekirken yazılı şekilde karar verilmesi doğru değildir. Kararın açıklanan nedenle bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2025/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129896200)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu beşinci bölümünde ise “Dava Şartı Olarak Arabuluculuk" başlığı ile 18/A maddesinde, “1”. fıkrada, ilgili kanunlarda arabuluculuğa başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine hangi hükümlerin uygulanacağı 20 fıkra şeklinde gösterilmiştir. 18/A -15. fıkrada, 16/2. fıkraya benzer şekilde “Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez” düzenlemesine yer verilmiştir.
 

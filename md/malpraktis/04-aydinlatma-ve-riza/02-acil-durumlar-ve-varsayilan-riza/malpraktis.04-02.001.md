@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
+
 4\.
 
 …
@@ -38,10 +40,14 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay HGK 2020/304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602654300)
+
 Dosya kapsamından, olay akşamı asıl davanın davacısı ...’ın, çocuğunu yüksek ateş nedeniyle acil servise götürdüğü ve doktor tarafından yazılan ilacı almak üzere, asıl davanın davalısı ...’ın eşi olan, birleşen davanın davacısı ...’ın sahibi olduğu... eczanesine gittiği, davacının içinde bulunduğu ruh hali itibariyle telaşlı ve sinirli tavırlar içerisinde olduğu, reçetedeki ilaçları biran önce almak istediği, sırasının beklenmesi gerektiği belirtilerek uyarıldığı, eczane sahibi Raziye’nin, davacıya reçetede yazan ilacın muadili olduğu belirtilen başka bir ilacı verdiği, talep etmesine karşın reçetenin fotokopisinin davacıya verilmediği, davacının ilacı alıp eczaneden ayrıldığı, prospektüsünü kontrol ettiğinde 12 yaşından küçük çocuklarda kullanılamayacağına dair ibareyi okuyunca tekrar eczaneye gittiği ve bu konuda taraflar arasında tartışma yaşandığı, tartışma sırasında davacının, yüksek sesle “... eczanesi katildir, bu ilacı nasıl verirsiniz, yanlış ilaç veriyorlar” şeklinde tepki gösterdiği ve eczaneden ayrıldığı, asıl davanın davalısı Hasan’ın, eşi Raziye’nin ağlaması üzerine davacı ...’in arkasından eczaneden çıktığı, peşinden giderek davacıyı basit tıbbi müdahale ile
 giderilebilir şekilde yaraladığı ve davacıya küfrettiği anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2026/4413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1227814800)
 
 4\.
 
@@ -62,6 +68,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231235900)
+
 Davalılar vekili; tıp bilimi ve mesleğin kurallarına uygun ve özenle hareket etmekle yükümlü olan hekimin hiçbir şekilde hastaya sağlığını garanti etmediğini, bu nedenle hekimin sorumlu tutulamayacağını, komplikasyon halinde hekime kusur izafe edilemeyeceğinden hekime ve dolayısıyla da hastaneye dava açılmasının mümkün olmadığını, müvekkili tarafından onam alınmasına gerek görülmediğini, davacının şikayetleri ile ilgili davalı hastaneye başvurduğunu ve tedaviye başlandığını, yapılan fiziki muayene o an için DVT'nin düşünülmediğini ve bu nedenle yazılı onam alınmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -78,6 +86,8 @@ Bu haliyle hükme esas alınan bilirkişi raporu kendi içerisinde çelişkilidi
 1 Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222816000)
 
 Davacılar vekili, müvekkillerinin küçük kızı ...'in davalıların mesleki kusurları nedeniyle vefat ettiğini, ...
 
@@ -97,6 +107,8 @@ tedavi yöntemi konusunda aydınlatma külfetinin yerine getirilip getirilmediğ
 
 ## Yargıtay 3. HD 2026/1916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218928400)
+
 Davacı vekili; müvekkillerinden ...'in sağ göz alt kapağında oluşan şalazyon nedeniyle daha önce ... Üniversitesi Tıp Fakültesinde operasyon geçirdiğini ancak şalozyon kitlesinin yeterince küçülmemesi nedeniyle, davalı ...'nin göz doktoru olarak çalıştığı diğer davalı Özel ...
 
 …
@@ -114,6 +126,8 @@ Yapılacak aydınlatma hastanın kültürel, toplumsal ve ruhsal durumuna özen 
 
 ## Yargıtay 3. HD 2025/4786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181379600)
+
 Davacı vekili; müvekkilinin sol memesindeki mastit hastalığı nedeniyle 2005 yılından, ameliyat tarihi olan 20.02.2012 tarihine kadar tedavi gördüğünü, 2012 yılı Ocak ayında davalı ...'ın ..'deki muayenehanesine gittiğini, yapılan kontrollerde müvekkiline kansere yakalanmış olduğunun, acil olarak ameliyat edilmesi gerektiğinin, kanserin sol memeyi sarmış olması halinde küçük bir ihtimalle göğsünün alınabileceğinin bildirildiğini, 20.02.2012 tarihinde davalı .. ..
 
 …
@@ -130,6 +144,8 @@ raporların bozmaya uygun, taraf, Mahkeme ve Yargıtay denetimine elverişli old
 
 ## Yargıtay 3. HD 2025/4746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184922200)
+
 Davalı ... vekili, hastanın EKG’sinde değişiklik ve kardiyak enzimlerinden yükselme tespit edilince kardiyoloji konsültasyonu talep edildiğini davalı ... tarafından yapılan muayene sonucunda kalp krizi ve safra kesesi taşı olabileceğinin değerlendirildiğini ve ailenin talebi üzerine Kardiyoloji uzmanı Dr. ..’a bilgi verildiğini, Dr. ..'in söylemesi üzerine hastanın koroner yoğun bakım ünitesine yatırıldığını bu şekilde müvekkilinin sorumluluğundan ve gözetiminden çıktığını müvekkilinin üzerine düşen yükümlülükleri yerine getirdiğini savunarak davanın reddini istemiştir.
 
 …
@@ -144,6 +160,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/4256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198763400)
+
 Davalılar cevap dilekçelerinde; ayrı ayrı davacının belirttiği komplikasyonların ve olumsuzlukların meydana gelmesinde kendilerinin bir kusuru olmadığını, davacının oluşabilecek rahatsızlıklar konusunda uyarıldığı ve yeterince bilgilendirildiği halde, gerekli özen ve ihtimamı kendisinin göstermediğini, davanın reddini talep etmişlerdir.
 
 …
@@ -157,6 +175,8 @@ Bakanlığı'ndan gelen cevabi yazıda davalı hekim ...'nın acil durumlar dı�
 Temyiz olunan, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180117300)
 
 Davalı vekili; hastane doktorları üzerine düşen görevi büyük bir özveri ile yerine getirdiğini, ancak menenjit hastalığının teşhisi son derece zor olduğu gibi davacı hastada anılan bulgular görülmeksizin teşhis konulmasının da mümkün olmadığını, davacı hastanın geçirmiş olduğu hastalığın tedaviyi gerçekleştiren doktorların uyguladığı tedaviden ya da herhangi bir ihmalden kaynaklanmadığını savunarak davanın reddini istemiştir.
 
@@ -173,6 +193,8 @@ Dava dosyasının incelenmesinde; davacıların tüm delillerinin toplandığı,
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162465700)
 
 Davacı vekili; davacının bıçak ile iş yaparken bıçağın eline saplanması nedeniyle yaralanarak davalı hastaneye başvurduğunu, davacıya risk taşımayan bir ameliyat yapılacağının söylendiğini ve 11.09.2006 tarihinde davalı hastanede ameliyat edildiğini, lokal anestezinin yanında ağrı kesici olduğu söylenen bir de iğne yapıldığını, ameliyat sonrasında yapılan iğne ile bacağında yanma başladığını, kendisine durumun gecici olduğu söylenmesine rağmen zaman içinde bacağında uyuşma, karıncalanma, ağrı ve incelme başladığını, ayağının üstüne basamaz duruma geldiğini, maddi ve manevi olarak zarara uğradığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL maddi ve 75.000,00 TL manevi tazminatın ameliyat tarihi olan 11.09.2006 tarihinden itibaren yasal faiziyle davalıdan tahsilini talep etmiştir.
 
@@ -191,6 +213,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 4. HD 2023/8951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024787900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -200,7 +224,7 @@ Davacı vekili dava dilekçesinde; dava dışı ...'in 19.05.1997 tarihinde meyd
 …
 
 Davalı vekili cevap dilekçesinde; hastanın 19.05.1997 tarihinde acil servise müracaat ettiğini, ilk muayenesinin acil serviste yapıldığını, ardından davalıdan konsültasyon istendiğini, davalının hastayı muayene ettiğini, hiçbir felç durumu söz konusu olmadığını, şuurunun açık olduğunu ve hastanın kafasındaki yaranın kendisi gelmeden önce dikildiğini, kafa travması olduğu için bilgisayarlı beyin tomografi istediğini, aynı zamanda yan boyun filmi istediğini ve sonuçlarını incelediğini, acil serviste boyunluk olmadığı için hasta yakınlarına boyunluk reçetesi yazdığını, 19 mayıs tatil günü olduğu için temin edileceği yerlerin bile tarif edildiğini, acil serviste boyunluk olmamasının hastanenin hizmet kusuru olduğunu, hastanın servis dosyasında boyunluk reçetesinin yazıldığı ve hasta yakınlarına verildiği notunun mevcut olduğunu, hasta yakınlarının kendilerinin tercih ettiği özel bir ambulans ile hastayı Ankara’ya götürdüklerini, ceza dosyasında yakınlarının hasta götürülürken boyunluk takılmadığını söylediklerini, özel bir ambulansta boyunluğun bulunması gerektiğini, travmalı bir hastanın yanlış nakil edilmesi suçunun kendisine yüklenemeyeceğini, hastanın 19.05.1997 tarihinde beyin
-cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum Tolga Demiralp‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
+cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum ...‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
 
 …
 
@@ -212,6 +236,8 @@ nörolojik defisit olmadan, sadece vertebra kırığı tanısı geç konsa dahi 
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964631000)
 
 3\.
 

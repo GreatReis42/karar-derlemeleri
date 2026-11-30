@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188102000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava 6098 sayılı TBK'nın 212/2. maddesinde göre ticari satım sözleşmesinde satıcının temerrüdü iddiasına dayalı tazminatın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın İİK 67. Maddesine göre iptali talebidir.Taraflara usulüne uygun davetiyeler tebliğ edilmiş olup, ... sayılı takip dosya UYAP sureti dosyamız içerisine alınmıştır.... sayılı takip dosyası incelendiğinde; davacı tarafından davalı şirketinde içerisinde bulunduğu borçlular aleyhine toplam 4.796.498,27 USD üzerinden takip başlattığı, borçluların itirazı üzerine takibin durdurulduğu anlaşılmıştır.
 
 …
@@ -33,6 +35,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İzmir BAM 11. HD 2025/1825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184464900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, illiyet bağını kestiği iddia edilen tadilatın zararın vuku bulmasından sonra yapıldığı, davalının yapı maliki sıfatı ile meydana gelen zarardan sorumlu olduğu, illiyet bağını kesen bir nedenin bulunmadığı, davacının halefiyet ilkesi kapsamında ödediği tutarı davalıdan talep edebileceği anlaşılmakla davanın kabulü ile, davalının Karşıyaka 2.İcra Müdürlüğünün 2021/2227 Esas sayılı dosyasına yapmış olduğu itirazın iptaline, takibin 23.842,46 TL asıl alacak, 382,13 TL işlemiş faiz olmak üzere 24.224,59 TL takip çıkış miktarı üzerinden devamına, asıl alacağı takip tarihinden itibaren yasal faiz işletilmesine, karar verilmiştir.
 
@@ -46,6 +50,8 @@ Karşıyaka Asliye Ticaret Mahkemesinin 09/03/2023 tarih, 2022/415 esas ve 2023/
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -55,6 +61,8 @@ Yargıtay Hukuk Genel Kurulunun .... esas .... karar sayılı ilamının TMK 2.m
 Yargıtay Hukuk Genel Kurulu Çerçevesinde Tahkim Şartının Varlığı Halinde Genel İflas Yoluyla Takip Yapılmasının Değerlendirilmesi, Ankara Hacıbayram Üniversitesi Hukuk Fakültesi Dergisi, C.XXVI.Y 2022 Sa. 3)
 
 ## İstanbul BAM 45. HD 2025/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188204000)
 
 Davalı vekili cevap dilekçesi ile; ilgili faturaların düzenlendiği tarihte müvekkili firmaya, davacı tarafından herhangi bir tam tasdik raporu sunulmamakla beraber yükümlülüklerini yerine getirmediğini, işin yapılmaması nedeniyle salt fatura kesilmesinden kaynaklanan bir alacağın varlığından bahsetmek mümkün olmadığını, kaldı ki bu hususlar ve sözleşme içeriği ve uygulaması ile ilgili işlerin yapılıp yapılmadığı verilen hizmet gereğinin yerine getirilip getirilmemesi taraflar arasında yapılan sözleşme tahkim şartı gereği hakem yargılamasında ortaya konularak çözümlenmesi ve karara bağlanılması gerekeceğinden mahkemenizce esasa girilerek alacak iddiasına dair inceleme ve değerlendirme yapılamayacağını belirterek öncelikle tahkim itirazımızın kabulü ile davanın usulden reddine, mahkeme aks kanaatte ise esasa yönelik itirazlarımızın kabulü ile davanın reddine davacı aleyhine alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine, yargılama giderleri ve ücret-i vekaletin karşı yana tahmiline karar verilmesini talep etmiştir.
 
@@ -75,6 +83,8 @@ Somut olayda; uyuşmazlığın, tarafların serbest iradeleri ile tasarrufta bul
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188179400)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında imzalanan sözleşmenin 7.maddesinde taraflar arasındaki ihtilafların tahkim yolu ile çözüleceği hükme bağlandığını, davada taraflar arasındaki uyuşmazlığın işbu sözleşmenin uygulanmasından kaynaklandığı beyan ederek, tahkim itirazlarının kabulünü talep etmiştir.
 
@@ -114,6 +124,8 @@ Buna karşın mahkemece alınan bilirkişi raporunda Sigorta Tahkim Komisyonu İ
 
 ## Ankara BAM 31. HD 2025/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
+
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -140,11 +152,15 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152387600)
+
 Her ne kadar davacı tarafından; eldeki davanın konusunu oluşturan alacak miktarı ile Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından kabul edilen tazminat tutarı aynı olmadığından bahisle eldeki davanın kesin hüküm nedeniyle reddedilmesinin hatalı olduğu belirtilerek istinaf yasa yoluna başvurulmuş ise de; eldeki davanın taraflarının ve dava konusu kaza nedeniyle oluşan tazminat taleplerinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine başvuru konusu yapılan talepler ile aynı bulunduğu gözetildiğinde, davacı vekilinin bu yönü amaçlayan istinaf itirazının reddi gerekmiştir. Ancak; az yukarıda belirtilen nedenlerle, davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesince verilen kararın HMK'nın 353/1-a/4 maddesi gereğince kaldırılmasına, karar vermek gerektiği sonuç ve kanaatine varılmıştır.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 15/10/2024 tarih ve 2023/870 Esas 2024/856 Karar sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 23. HD 2025/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181941400)
 
 Davacı vekili özetle; taraflar arasında satış ve eser sözleşmesi imzalandığını, davalının sözleşme tarihinden kısa süre sonra teslim tarihini ötelemeye çalıştığını, ekipmanın zamanında teslim edilmemesi halinde YEKDEM teşviklerinden yararlanma imkanlarının ortadan kalkma riski bulunduğundan zarara uğrayacaklarını değerlendirerek davalının süre uzatım taleplerinin kabul edilmediğini, davalının sözleşmeyi eylemli ve haksız olarak 2019 yılında feshettiğini, buna rağmen bir yıl sonra ihtarname göndererek cezai şart talebinde bulunduğunu, müvekkilinin de cevabi ihtarname ile cezai şart talebinde bulunduğunu ve Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı itirazın kaldırılması ve iflas talepli davayı açtığını, müvekkilinin cezai şart alacağının tahsili için başlattığı Ankara 5.
 
@@ -166,6 +182,8 @@ HMK m. 353/1.a.4 gereğince, Ankara 3. Asliye Ticaret Mahkemesi'nin 2025/164 E.,
 
 ## İstanbul BAM 9. HD 2025/918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151348700)
+
 Yerel mahkemece verilen kararın şeklen doğru olduğunu ancak ortada trafik kazasında sürekli sakat kalmış, tahkim yargılamasını takip edemediği için maluliyet tazminat talebi reddedilmiş bir vatandaş bulunduğunu güncel bir maluliyet raporu temin edilmeden ve gerçekten maluliyet olup olmadığı belirlenmeden davanın reddinin kamu düzenine aykırı olduğunu ve Anayasa 17.madde ve AİHS 3. maddede düzenlenen vücut bütünlüğünün korunması hakkı ihlal edilmiş olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle sigorta şirketi tarafından ödenen tazminat bedelinin davalının kusuru oranında tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dava dışı esas tazminat alacaklısı ...'ın başvurusu sonucunda Sigorta Tahkim Uyuşmazlık Heyetinin 18/12/2015 tarih ve 2015E.13148.55-2015.K.14582 sayılı kararı ile 261.498,95 TL maddi tazminatın dosya davacısı ve davalısından müteselsilen alınarak dava dışı ...'a verilmesine karar vermiştir. Sigorta şirketlerinin hakem heyeti kararına itirazı üzerine Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti 15/02/2016 tarih 2016.İ.163-2016/İHK-301 Karar sayılı kararı ile itirazların reddine karar verilmiştir.Akabinde İtiraz Hakem Heyeti kararının temyiz edilmesi sırasında temyize konu borç takibe konulmuş ve takip sırasında belirtilen borç dosya davacısı tarafından ödenmiştir.
 Eldeki takibe ve davaya konu miktar davacı sigorta tarafından temyiz aşamasında olan yapılan ödeme olup, İtiraz Hakem Heyeti kararı Yargıtay 17.Hukuk Dairesi tarafından kaldırılmış ve başvurunun reddine karar verilmiştir.Mahkemece, "...Müteselsil sorumlulardan kendi payından fazlasını alacaklıya ödeyen borçlunun alacaklarının haklarına halef olacağı kuşkusuzdur.Ancak kendi payından fazlasını ödeyen borçlunun iç ilişkide diğer müteselsil borçlulara payları oranında rücu edebilmesi için ödemiş olduğu borcun mevcut olması gerekmektedir.
@@ -176,6 +194,8 @@ Dava dışı alacaklının başvurusu sonucunda Hakem Heyeti tarafından verilen
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146632800)
 
 Davacı vekili, 29.05.2020 tarihinde davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı araç ile meydana gelen zincirleme trafik kazası sonucu zarar gören araçlar için davacı tarafından ödeme yapıldığını, sigortalı araç sürücüsünün kazadan sonra olay yerini terk ettiğinden davalı sigortalıya rücu şartlarının oluştuğunu belirterek asıl davada ... ve ... plakalı araçlar için yapılan ödemelerin rücuen tahsili için Ankara 27. İcra Müdürlüğü'nün 2021/8591 Esas sayılı, birleştirilen dava dosyasında ... plakalı araç için yapılan ödemenin rücuen tahsili için Ankara 27. İcra Müdürlüğü'nün 2021/18974 Esas sayılı dosyası ile davalı hakkında başlatılan takibe itiraz edildiğini belirterek itirazın iptali ile icra takibinin devamına karar verilmesini talep etmiş, mahkemece asıl ve birleştirilen davanın kabulüne karar verilmiştir.
 
@@ -190,9 +210,13 @@ Asıl ve birleştirilen dosyada davalı vekilinin istinaf başvurusunun Hukuk Mu
 
 ## Adana BAM 14. HD 2025/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144033600)
+
 5957 sayılı Yasa'nın 10/5 maddesine (Yönetmelik md. 11/2) göre; uyuşmazlığın değeri belirlenen sınırın altında ise taraflar hal hakem heyetine başvurmak zorundadır ve bu tip uyuşmazlıklarda hal hakem heyetine başvuru şartı dava şartıdır. Taraflar hal hakem heyetinin kararlarına karşı on beş gün içinde hal hakem heyetinin bulunduğu yerde ticarî davalara bakmakla görevli asliye ticaret mahkemesine itiraz edebilir. Hakem heyetinin kararı ilam hükmündedir.
 
 ## İzmir BAM 11. HD 2025/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125319300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacı tarafça 8.171,85 TL tutarındaki alacağa ilişkin olarak genel haciz yolu ile başlatılan İzmir 8.
 
@@ -206,6 +230,8 @@ Sayılı kararında, ilk başvuru dosyası olan 2019/44696 E sayılı dosyada ha
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İzmir 6. Asliye Ticaret Mahkemesinin 04.07.2021 tarih 2021/888 Esas 2022/594 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119856900)
 
 İNCELEME VE GEREKÇE Dava, haksız fiil ve şirket yöneticisinin sorumluluğuna dayalı olarak başlatılan ilamsız icra takibine yönelik itirazın İİK'nın 67.maddesi uyarınca iptali talebine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davacının dava açmakta hukuki yararı bulunmadığı gerekçesiyle dava şartı yokluğundan davanın usulden redine karar verilmiş, bu karara karşı davacı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 18.06.2014 tarih, 6545 sayılı Kanun'un 45. maddesi ile değişik 5. maddesinde ''Asliye ticaret mahkemesi kurulan yerlerde bu mahkemelerde bir başkan ile yeteri kadar üye bulunur. Konusu parayla ölçülebilen uyuşmazlıklarda dava değeri beş yüz bin Türk Lirasının üzerinde olan dava ve işler ile dava değerine bakılmaksızın;
 İflas, iflasın kaldırılması, iflasın kapatılması, konkordato ve yeniden yapılandırmadan kaynaklanan iş ve davalara, 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununda hâkimin kesin olarak karara bağlayacağı işler ile davalara, şirketler ve kooperatifler hukukundan kaynaklanan genel kurul kararlarının iptali ve butlanına ilişkin davalara, yönetim organları ve denetim organları aleyhine açılacak sorumluluk davalarına, organların azline ve geçici organ atanmasına ilişkin davalara, fesih, infisah ve tasfiyeye yönelik davalara, 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır. Heyet hâlinde bakılacak davalarla ilgili olmak üzere, dava açılmadan önce veya açıldıktan sonra talep edilen ihtiyati haciz ve ihtiyati tedbirler de heyet tarafından incelenir ve karara bağlanır.'' hükmü yer almaktadır.

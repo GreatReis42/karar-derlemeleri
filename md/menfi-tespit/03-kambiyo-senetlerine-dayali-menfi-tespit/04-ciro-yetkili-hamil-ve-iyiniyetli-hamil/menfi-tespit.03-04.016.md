@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995437900)
+
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın davalı ... yönünden İcra dosyasında feragat edildği için konusuz kaldığından karar verilmesine yer olmadığına,2-Diğer davalılar yönünden de davacının bu davalılara borçlu olmadığının tespitine, 3-Kötü niyet tazminat talebinin şartları oluşmadığından reddine," karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Ancak davalı şirket cevap dilekçesinde davacının kendisine olan borcu öded
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı ... A.Ş. vekilinin istinaf isteminin KISMEN KABULÜ ile, 2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 22/10/2019 tarih, 2015/1217 E., 2019/1230 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## Diyarbakır BAM 6. HD 2024/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991211000)
 
 Davacı vekili; davacı şirketin hamili olduğu çekin kargoda kaybolduğunu ve bu çekten dolayı çek iptali davasını açtığını, dava konusu çekten dolayı, davacı aleyhine davalı tarafından icra takibi yapıldığını, bu çekten dolayı müvekkilinin borcu bulunmadığını, çeklerin kargoda kaybolduğuna ilişkin delillerin çek iptali için açılan dava dosyasında bulunduğunu, çek için ödeme yasağı konulduğunu, bedellerinin bankada olduğunu, davalı şirketin yetkili hamil olmadığını, çekin arkasında sahte cirolar bulunduğunu, ciro silsilesinin bozuk olduğunu, çekin arkası TTK hükümlerine göre yazılmadığından çekin kambiyo vasfını kaybettiğini, davalı şirketin, çek iptali davasına müdahale talebinde bulunduğunu, Mahkeme tarafından davalıya istirdat davası açması için süre verildiğini, istirdat davasının sonucunun bekletici mesele yapılacağından İİK madde 72 uyarınca icra dosyasında bulunan paranın alacaklıya ödenmemesi için %15 teminat karşılığında ihtiyati tedbir talebine karar verilmesini talep etmiştir.
 
@@ -49,6 +53,8 @@ Mahkemece yapılan yargılama neticesinde; ..... tarihli ara karar ile eldeki da
 II-) 6100 sayılı HMK’nın 355. maddesinin birinci fıkrası ikinci cümlesi gereği re'sen görülen kamu düzenine aykırılık nedeniyle İlk Derece Mahkemesinin yukarıda anılan kararın KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2024/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014519700)
 
 Davalı vekili, davaya konu çeklerin yetkilisi tarafından keşide edildiğini, üzerindeki ciro silsilelerinin tam olduğunu, müvekkilinin de yetkili hamil olduğunu, müvekkilinin çeki edinme nedenini kanıtlama yükümlülüğü de olmadığını, iş bu davada çekleri kaybettiğini ya da çaldırdığını iddia eden davacı tarafın iddiasını "senede karşı senet prensibi" gereği yazılı olarak ispat ile mükellef olduğunu, davacının dava dilekçesinde keşideciden aldığı çeki ciroladığını belirttiğini, hiç kimsenin keşideciden ya da lehtardan aldığı çeki cirolayarak saklamayacağını, bir çekin ancak kullanılacağı zaman cirolanacağını, aksi bir durumin hayatın olağan akışına aykırı olduğunu, müvekkilinin iyi niyetli 3. şahıs olduğunu, davacının iddialarının muhatabı olmadığını bildirerek davanın reddini istemiştir.
 
@@ -71,6 +77,8 @@ verilmesi gerektiği anlaşılmıştır.
 
 ## İstanbul BAM 44. HD 2024/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986553100)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; davanın kabulüne Davacının İstanbul .... İcra Müdürlüğünün ...
 
 …
@@ -83,6 +91,8 @@ temlik aldığının kabul edilemeyeceği, bedelsizlik def'inin davacı yanca te
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 19. Asliye Ticaret Mahkemesi'nin 08/07/2020 tarih ve 2018/519 E., 2020/309 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2024/13 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995905000)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirketlerin satış temsilcisi olan ......... ile yaptığı görüşmeler neticesinde iletişim sistemi almak için fiyat teklifi aldığını ve ve verilen fiyat teklifini kabul ettiğini, fiyat teklifinde yer alan ürünlere karşılık olarak ....... TL tutarlı, ...... tarihli .........ı tarafından verilen ....... seri numaralı çeki keşide ettiğini ve ......... talebi doğrultusunda davalı ......... teslim ettiğini, daha sonra davalı ......... bölge satış temsilcisi olan ........ sözleşmesini feshettiğini, çeke karşılık söz konusu malzemelerin müvekkili firmaya teslim edilmediğini, müvekkili şirketin çek nedeniyle borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -121,6 +131,8 @@ Eldeki davanın, Kambiyo takibi (örnek no:10) başlatılması nedeniyle açıla
 
 ## İstanbul BAM 12. HD 2023/1790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960413300)
+
 …
 
 : Eldeki dava TTK'nın 792. maddesine dayalı çek istirdadına ilişkin olup, davacı yetkili hamili olduğu çekin davalıdan istirdadını ve çalınan çek icra takibine konu edildiğinden icra dosyasına yatırılacak bedelin alacaklıya ödenmemesi için ihtiyati tedbir kararı verilmesini talep etmiş, mahkemece bu istem İİK 72. madde kapsamında değerlendirilerek icra veznesine yatırılan paranın alacaklıya ödenmemesi yolunda ihtiyati tedbir kararı verilmiştir. Davacı ciro zincirinde görünmediğinden davalı-alacaklıya yönelttiği talep istirdat istemidir. İstirdat son hamile yöneltilir. Son hamilin de davalı olduğu anlaşılmaktadır. İstirdat davasında ise menfi tespit davalarından farklı olarak davacı kıymetli evrak üzerinde hak iddia etmektedir. İcra takibinin konusu alacak üzerinde aslında gerçek hamil olduğunu iddia eden kişi lehine çek borçlusunun veya keşidecinin, yatırdığı bedelin alacaklıya ödenmemesine ilişkin bir ihtiyati tedbir kararı verilmesi mümkündür. İstirdat davacısının; kendisi dışında borca itirazı olmayan keşidecinin yatırdığı bedelin de aslında kendisinin hak sahibi olduğu bedelin dosyanın davalısı olan hamil-alacaklıya ödenmemesini talep etme hakkı bulunmaktadır.
@@ -147,6 +159,8 @@ Ağır Ceza Mahkemesinin ....... esas sayılı dosyasının sonucunun beklenmesi
 kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2023/1490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975420100)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın aktif husumet yokluğu nedeniyle reddine," karar verilmiştir.
 

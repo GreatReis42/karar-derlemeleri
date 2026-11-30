@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/2085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186677100)
+
 Davacı tarafından keşide edilen dava konusu ... ... seri nolu 31/07/2019 tarihli 134.238,60-TL bedelli çekin 30/01/2019 tarihli sözleşme kapsamında davalı ... ... ...AŞ lehine keşide edildiği, bu davalı tarafından çekin diğer davalı bankaya ciro edildiği, davacının bedelsizliğine dayalı olarak açtığı menfi tespit davasında davalı ... ...'in teslim edimini yerine getirmediği mallar nedeniyle dava konusu çekin bedelsiz kaldığının tespit edildiği, davalı ... ... yönünden davanın kabulüne, kötüniyeti ispat edilemeyen davalı banka yönünden davanın reddine karar verildiği, hükme karşı istinaf başvurusunun davacı tarafça yapıldığı anlaşılmakla, istinaf önüne gelen uyuşmazlık, dava konusu çekin bedelsizliğinin davalı bankaya karşı ileri sürülüp sürülemeyeceğine ilişkindir. Davalı lehtar ... ... tarafından çeklerin davalı bankaya ciro edildiği, davalı banka ile çek lehdarı davalı şirket arasında genel kredi sözleşmesi akdedildiği, kredi borçlarının ödenmemesi üzerine davalı bankaca 01/07/2019 tarihinde hesaplar kat edilerek dava konusu çekin takibe konu edildiği, çekin arkasındaki ciro kaydında herhangi bir ibare bulunmadığı anlaşılmaktadır.
 Ciro, emre yazılı senetlerin devri için, zilyetliğin devri ile birlikte bulunması gereken hukuki bir işlem olup; temlik, tahsil veya rehin amaçlarıyla yapılabilir. Temlik cirosu senette mündemiç hakkın devrini sağlarken, rehin cirosu bu hakkın rehnedilmesini sağlar. Temlik cirosu ile senedin mülkiyetinin ve senedin içerdiği hakkın devri için, ciro işlemi yanında taraflar arasında devir sözleşmesinin bulunması ve senet zilyetliğinin geçirilmesi gerekir. Temlik cirosu ile ciranta artık senedin nihai alacaklısı sıfatını kaybeder ve ciro yaptığı şahsa ve ondan sonra gelecek olanlara karşı sorumlu olur. Ciro şerhinden aksi anlaşılmadıkça her ciro, kural olarak temlik cirosu hükmündedir. Tahsil cirosu; hak üzerinde bir mülkiyet değişikliğine yol açmayıp, senet kendisine ciro edilen kimseye, senetten doğan alacağı tahsil edebilmesi için yetki verir. Tahsil cirosu açıkça bu ibareyi içeren bir ciro şeklinde yapılabileceği gibi uygulamada gizli tahsil cirosu olarak adlandırılan biçimde de yapılabilir. Rehin cirosu ise senette mündemiç alacağın, herhangi bir borç için teminat gösterilmesi amacıyla yapılan ciro türü olup, 6102 sayılı TTK'nın 689/1 maddesinde;
 "Ciro, "bedeli teminattır", "bedeli rehindir" ibaresini veya rehnetmeyi belirten diğer herhangi bir kaydı içerirse, hamil, poliçeden doğan bütün hakları kullanabilir; fakat kendisi tarafından yapılan bir ciro ancak tahsil cirosu hükmündedir." şeklinde düzenlenmiştir. Buna göre rehin cirosunda bir kambiyo senedinin üzerinde sadece rehin hakkı tesis edilmekte, dolayısıyla senedin mülkiyeti devralana geçmemektedir. Rehin cirosu, açık veya gizli rehin cirosu şeklinde yapılabilmektedir. Ciro şerhinde "bedeli teminattır", "bedeli rehindir" ibaresini veya diğer herhangi bir kaydı içeren ciro, rehin cirosu olarak ifade edilmektedir. Gizli rehin cirosu ise, senedin rehin cirosu ile devredildiğine ilişkin ciro beyanında herhangi bir kaydın yer almadığı ve rehin anlaşmasının cironun tarafları arasında yapılan ciroyu ifade etmektedir. Bunların dışında bir kambiyo senedinin inançlı işlemle teminat amacıyla devri de mümkündür. Bu kapsamda özellikle bankacılık uygulamasında başvurulan görünüşte temlik cirosu yapılarak kambiyo senedinin teminat amacıyla inançlı temlike konu edilmesinde, teminat amacıyla inançlı temlik cirosu söz konusudur.
@@ -32,6 +34,8 @@ Görünüşteki temlik cirosunun esasında gizli rehin cirosu olduğu iddia edil
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187439600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı tarafından davacı aleyhine kambiyo senedine dayalı olarak başlatılan icra takibinde dayanak olarak gösterilen senedin açığa imza atılması sureti ile elden edilen belgenin senede dönüştürülerek takibe konduğu, senedin tanzim tarihinde davacının İzmir sınırları içinde olmadığı iddiası ile davacının borçlu olmadığının tespitinin talep edildiği, takibe dayanak belgenin kambiyo senedi vasfında bono olduğu, bonoda keşideci yerindeki imzanın davacıya ait olduğunun davacının da kabulünde olduğu, davacı tarafça dava konusu bonodaki imzanın açığa imza olarak değerlendirilmesi gerektiği belirtilmiş ise de kambiyo senedi niteliğini taşıyan bu nevi bir belgenin hangi amaçla düzenlendiği, teminat senedi olduğu, açığa imza olduğu iddialarının da yine aynı kuvvette yazılı bir delil ile ispatlanması gerektiği; davacı tarafından keşideci kısmında kendisine ait olduğu kabul edilen kambiyo senedinden dolayı borçlu olmadığını ispatlar nitelikte bir delil sunamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -52,6 +56,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Sakarya BAM 7. HD 2025/1738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173159100)
+
 Davacı vekili dava dilekçesinde özetle; hissedarı olduğu taşınmazın davalı ...'a satışı amacıyla ön anlaşma yapıldığını ancak bazı hissedarların şehir dışında olması sebebiyle devrin yapılamaması üzerine hisse devri için teminat olması amacıyla davalıya iki adet bono verildiğini, Türkiye'de bulunan hissedarların hissesi için kısa vadeli 200.000,00-TL bedelli, yurt dışında bulunan hissedarın hissesi için ise uzun vadeli 800.000,00-TL bedelli bonoların verildiğini, belirlenen tarihte devir yapılamayınca davalının her iki senedi Hendek İcra Dairesi'nin 2022/406 Esas sayılı dosyası ile icra takibine koyduğunu, mütevaffa ...'in (1/5) murislerinin hisseleri dışındaki tüm hisselerin 05.04.2022 tarihinde tapuda devredildiğini, bunun dışında davalı ile her hangi bir bireysel ve ticari ilişkisinin bulunmadığını, senetlerin teminat senedi olduğunu belirterek bahsi geçen senetlere dayanan icra takibi sebebiyle davalıya borçlu olmadıklarının tespiti ile %20'den aşağı olmamak üzere kötü niyet tazminatına hükmolunmasına karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; davalı tarafın zamanaşımı definde bulunduğunu, senedin bağımsız bir borç ikrarı niteliğinde olduğunu ve teminat senedi olduğu hususunun yazılı delille ispatının gerektiğini belirterek; davanın reddine karar verilmesini talep etmiştir.
@@ -66,6 +72,8 @@ Kural olarak kambiyo senetleri soyut borç ikrarını içeren senetlerdir. Kambi
 Davalı yeminli beyanında senetlerin teminat senedi olmadığını söylemekle birlikte senetlerin verilmesinin temelinde taşınmaz alış verişi olduğunu, taksi plakasını satarak elde ettiği para ile yatırım amacıyla bahsi geçen taşınmazı satın aldığını ancak tapuda bir kısım payın devri gerçekleşmediğinden daha sonrasında taşınmazı satıp beklediği kazancı elde edemediğini, bu suretle ortaya çıkan zararının tazmini maksadıyla söz konusu senetlerin taşınmazın satışı ve bedelinin ödenmesinden sonraki bir tarihte düzenlenerek kendisine verildiğini ifade etmiştir.
 
 ## İstanbul BAM 13. HD 2025/1730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180271700)
 
 Davacı vekili dava dilekçesi ile;Müvekkil şirketin, davalılardan ... ... Teks. San. ve Tic.
 
@@ -91,6 +99,8 @@ A-Davalı... A.Ş.'nin istinaf başvurusunun KABULÜ ile; İstanbul 7. Asliye Ti
 
 ## İstanbul BAM 44. HD 2025/1696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185863000)
+
 Davalı ... vekilinin cevap dilekçesinde özetle; Davacı tarafından açılan davanın usule aykırı olduğunu, yasal dayanaktan yoksun olduğunu, zira davacının dava dilekçesinde ... plakalı aracı diğer davalı ...'dan kiraladığını beyan ettiğini, 3. Kişi tarafından yapılan trafik kazası nedeniyle uğranılan zararın karşılanması sebebiyle imzalatılan evrakın bono haline getirildiğini, söz konusu bonoya dayalı olarak İstanbul Anadolu 14.
 
 …
@@ -106,6 +116,8 @@ Dava konusu senedin keşidecisinin davacı, hamilinin davalı ... olduğu, TTK 6
 Usûl ve yasaya uygun İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 02/03/2023 tarih ve 2019/564 E., 2023/206 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186009700)
 
 Davalı vekili cevap dilekçesi sunmamıştır.
 
@@ -123,6 +135,8 @@ Davalı vekilinin İstinaf başvurusunun kabulü ile, HMK 353/1-b-2. maddesi ger
 Davalı vekilinin istinaf isteminin KABULÜ ile,2- İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 16/02/2023 tarih, 2022/168 E., 2023/127 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186010500)
 
 Davalı vekili tarafından sunulan 03/01/2020 tarihli cevap dilekçesinde özetle; iş bu davanın İstanbul 10. İcra müdürlüğü ... esas sayılı dosya üzerinden yürütülen satış aşamasındaki dosyada, müvekkilinin alacağına kavuşmasını daha da geciktirmek üzere zamana oynanmak üzere açıldığını, davacının hukuken korunmaya değer bir menfaati bulunmadığından HMK 106/2. uyarınca davanın dava şartı bulunmadığından bahisle reddinine karar verilmesi gerektiğini, davacının İstanbul 10.
 
@@ -145,6 +159,8 @@ Maddesinde suç olarak düzenlendiği bu konuda yemin ettirilmesinin HMK 226/1c 
 …
 
 ## İstanbul BAM 43. HD 2025/1575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184023500)
 
 Dava, icra takibinden sonra açılan menfi tespit davasıdır.
 

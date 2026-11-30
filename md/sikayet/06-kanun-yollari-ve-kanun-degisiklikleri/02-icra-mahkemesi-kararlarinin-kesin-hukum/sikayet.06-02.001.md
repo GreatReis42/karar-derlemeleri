@@ -46,6 +46,8 @@ Bu konuda genel mahkemelerde dava hakkının saklı olduğu da İcra İflas Kanu
 
 ## Yargıtay HGK 2025/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153900000)
+
 Davacılar vekili; davalı ... ve Depoculuk A.Ş'nin (... A.Ş.) %95 oranındaki A Grubu hisselerinin 2006 yılı Aralık ayında Lüksemburg’da kurulmuş müvekkili ... ...’a (...) devredildiğini, ...’un ortaklarının ise %50 hisseye sahip dava dışı ... ...
 
 …
@@ -62,6 +64,8 @@ Mahkemenin delil olarak dayandığı icra hukuk dosyasında verilen bozma karar�
 
 ## Yargıtay HGK 2024/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103357200)
+
 Bölge Adliye Mahkemesinin 18.05.2022 tarihli ve 2022/929 Esas, 2022/1846 Karar sayılı kararı ile; icra mahkemesi kararlarının maddi anlamda kesin hüküm teşkil etmese de kendi aralarında kesin hüküm oluşturdukları, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 303 üncü maddesinin birinci fıkrasının “Bir davaya ait şeklî anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir” şeklinde düzenlendiği, somut olayda daha önce borçlu tarafından emekli maaşına konulan haczin kaldırılmasına yönelik şikâyette Samsun 1. İcra (Hukuk) Mahkemesinin 06.10.2020 tarihli ve 2020/80 Esas, 2020/383 Karar sayılı kararıyla şikâyetin reddine karar verilmiş olup kararın 17.10.2020 tarihinde kesinleştiği gerekçesiyle İlk Derece Mahkemesinin kararının kaldırılarak yeniden hüküm kurulmak suretiyle 6100 sayılı Kanun’un 114/1-i maddesi uyarıncaemekli maaşına konulan haczin kaldırılmasına yönelik şikâyetin kesin hüküm nedeniyle reddine karar verilmiştir.
 
 …
@@ -69,6 +73,8 @@ Bölge Adliye Mahkemesinin 18.05.2022 tarihli ve 2022/929 Esas, 2022/1846 Karar 
 Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2023/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891567700)
 
 Davacı-üçüncü kişi vekili dava dilekçesinde; alacaklı tarafından borçlu aleyhine ... 1. İcra Müdürlüğünün 2013/9569 Esas sayılı dosyasında başlatılan ilâmlı icra takibinde 28.12.2017 (doğrusu 26.12.2017) tarihinde davacı üçüncü kişinin ticari merkezinin bulunduğu adreste haciz yapıldığını, davacıya ait malların haczedilmesi üzerine istihkak iddiasında bulunduklarını, ...
 
@@ -86,6 +92,8 @@ Hukuk Genel Kurulunun çoğunluğunun istinaf isteminin süre yönünden reddine
 
 ## Yargıtay HGK 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919400900)
+
 Davalı vekili; senet bedellerinin ödenmesi konusunda davacı ile senet borçluları ve üçüncü kişiler arasında 09.03.2007 tarihli protokol düzenlendiğini, bu protokole göre senet bedellerinin Hastuğ Toprak San. ve Tic. AŞ adına ...
 
 …
@@ -95,6 +103,8 @@ Mahkemenin takip hukukuna ilişkin kararları sadece yürütülen takip konusu b
 
 ## Yargıtay HGK 2022/1938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863756700)
+
 Şikâyet konusunu idarî işlemler oluşturduğundan, şikâyet medeni usul hukuku anlamında bir dava değildir. Şikâyette kişiler arasında uyuşmazlık yoktur. Şikâyet ile icra ve iflas memurlarının işlemlerinin kanuna veya olaya aykırılığı ileri sürülür. Takibin esasını oluşturan uyuşmazlığın maddi hukuk açısından incelenmesi ve bunun hakkında karar verilmesi şikâyette mümkün değildir. Şikâyete konu işlemin iptalini talep eden kişinin takibin diğer taraflarına karşı ileri sürebileceği bir sübjektif hakkı yoktur. Medeni usul hukukundaki davada, davacı ve davalı olmak üzere iki taraf yer alır. Davanın konusunu tarafların sübjektif hakları oluşturur. Örneğin eda davası söz konusu ise dava kabul edildiğinde davalı bir şeye mahkûm edilir. Şikâyet hakkında verilen kararlar maddi anlamda kesin hüküm teşkil etmez. Dava sonunda verilen kararlar ise kesin hüküm teşkil eder ve aynı konuda ve aynı taraflar arasında yeniden dava açılamaz.
 
 …
@@ -102,6 +112,8 @@ Mahkemenin takip hukukuna ilişkin kararları sadece yürütülen takip konusu b
 Borçlular ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2022/1582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870268900)
 
 Hukuk Muhakemeleri Kanunu’nun 114/1-i maddesi uyarınca kesin hüküm dava (şikâyet) şartı olup, kesin hüküm oluşturan bir mahkeme kararının varlığının tespiti hâlinde, aynı Kanun’un 115. maddesinin 2. fıkrası gereğince, dava (şikâyet) şartı noksanlığı nedeniyle davanın (şikâyetin) usulden reddedilmesi gerekir.
 
@@ -111,12 +123,16 @@ Borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yuka
 
 ## Yargıtay HGK 2022/1441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858638400)
+
 Somut olayda, şikayetçinin alacaklı olduğu Ankara 32. İcra Müdürlüğü'nün 2012/11038 E sayılı dosyasında, bedeli paylaşıma konu taşınırlara Erzincan 1. İcra Müdürlüğü'nün 2012/304 Tal. sayılı dosyası ile 16.10.2012 tarihinde haciz işlemi uygulanmıştır. Mahcuz malların, Erzincan 1. İcra Müdürlüğü'nün 2012/2612 E. sayılı dosyasında bir başka alacaklının talebi üzerine 16.05.2013 tarihinde satıldığı, şikayetçi tarafça bu tarihe kadar satış talebinde bulunulmadığı anlaşılmıştır. Geçici 10. madde kapsamında, başlatılan takip işlemi 16.10.2012 tarihli haciz işlemi olup, bu işlemin tarihi 6352 Sayılı Yasa'nın 21. maddesinin yürürlüğe girdiği 05.01.2013 tarihinden önce olduğundan, bu takip işlemi hakkında değişiklikten önceki sürenin uygulanması ve haciz tarihinden itibaren satış isteme süresinin 1 yıl olduğunun kabul edilmesi gerekmektedir. Mahcuz mallar, şikayetçinin haczinden itibaren 1 yıllık süre içerisinde başka bir dosyadan satılmış olduğundan, satış tarihi itibariyle şikayetçinin haczi ayaktadır. (M.Oskay-C.Koçak İİK şerhi 7 cilt, Ank. sah. 3046; Y.19.HD. 04.12.2001 gün ve 8906 E 8078 K).
 Bu durumda, mahkemece, şikayetçinin haczinin satış tarihi itibariyle ayakta olduğu ve tarafı olmadığı Erzincan 1. İcra Hukuk Mahkemesi'nin 16.05.2013 tarih ve 131 E, 136 K. sayılı icra memur muamelesini şikayete ilişkin ilamının şikayetçi yönünden kesin hüküm oluşturmadığı gözetilerek, uyuşmazlığın esasının incelenmesi ve sonucuna göre bir karar verilmesi gerekirken, henüz yapılmayan satış talebinin esas alınması suretiyle yanılgılı gerekçeyle yazılı şekilde karar verilmesi doğru olmamıştır…” gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2022/601 K.
 
-Mahkemece, dava konusu taşınmazın aile konutu olduğu hususunda tereddüt bulunmadığı, bankanın ipotek tesis ederken basiretli bir tacir gibi davranarak bu konuda bir araştırma yapmadığı TMK’nın 194/1. maddesi uyarınca aile konutu üzerinde tasarrufta bulunan eşin, diğer eşin açık rızasını almak zorunda olduğu için dava konusu taşınmazın tapu kaydının iptali ile davalılardan Şehmuz Arslan (davacının eşi) adına tapuya kayıt ve tesciline karar verildiği, kararın ise Özel daire tarafından cebri icraya dayanan mülkiyet aktarımı TMK’nın 194/1. kapsamına giren bir tasarruf olmadığı, mülkiyeti nakleden cebri ihalenin, davacı eşin açık rızası olmadan tesis edilmiş olan ipoteğe dayalı takibe dayanıyor olması da cebri ihaleden önce ipotek hükümsüz kılınmadıkça sonuca etkisinin bulunmadığı, ihalenin feshi davasının da reddedilip kesinleştiği, o hâlde davalı bankanın mülkiyeti kazanmasının dayanağı olan cebri ihalenin geçerli ve ayakta olduğu için davanın reddi gerektiği görüşü ile bozma kararı vermiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757633600)
+
+Mahkemece, dava konusu taşınmazın aile konutu olduğu hususunda tereddüt bulunmadığı, bankanın ipotek tesis ederken basiretli bir tacir gibi davranarak bu konuda bir araştırma yapmadığı TMK’nın 194/1. maddesi uyarınca aile konutu üzerinde tasarrufta bulunan eşin, diğer eşin açık rızasını almak zorunda olduğu için dava konusu taşınmazın tapu kaydının iptali ile davalılardan ... (davacının eşi) adına tapuya kayıt ve tesciline karar verildiği, kararın ise Özel daire tarafından cebri icraya dayanan mülkiyet aktarımı TMK’nın 194/1. kapsamına giren bir tasarruf olmadığı, mülkiyeti nakleden cebri ihalenin, davacı eşin açık rızası olmadan tesis edilmiş olan ipoteğe dayalı takibe dayanıyor olması da cebri ihaleden önce ipotek hükümsüz kılınmadıkça sonuca etkisinin bulunmadığı, ihalenin feshi davasının da reddedilip kesinleştiği, o hâlde davalı bankanın mülkiyeti kazanmasının dayanağı olan cebri ihalenin geçerli ve ayakta olduğu için davanın reddi gerektiği görüşü ile bozma kararı vermiştir.
 
 …
 
@@ -124,11 +140,15 @@ Görüldüğü üzere ihalenin feshi isteminin reddi kararının kesinleşmesi v
 
 ## Yargıtay HGK 2021/1587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736927200)
+
 Öncelikle belirtmek gerekir ki, icra mahkemesince verilen kararlar, kural olarak maddi anlamda kesin hüküm teşkil etmemekle birlikte, aynı takip dosyası nedeniyle, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararları, kesinleşmek koşuluyla sonraki şikâyet yönünden birbirlerine karşı kesin hüküm teşkil ederler.
 
 Hukuk Muhakemeleri Kanunu’nun 303. maddesinin 1. fıkrası; “Bir davaya ait şeklî anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir” hükmünü içermektedir.
 
 ## Yargıtay HGK 2021/1157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720101400)
 
 İstanbul Anadolu 3. İcra (Hukuk) Mahkemesinin 21.04.2016 tarihli ve 2016/230 E., 2016/454 K. sayılı kararı ile;
 Hukuk Genel Kurulunun 01.06.2011 tarihli ve 2011/1-321 E., 2011/382 K. sayılı kararının değerlendirilmesi neticesinde yolsuz bir tescile dayanılarak yapılan ihale sonrasında icra mahkemesinde ihalenin feshi talebi reddedilse dahi genel mahkemelerde yolsuz tescile dayalı olarak tapu iptali ve tescil davasının açılabileceği sonucuna varıldığı, somut olayda taşınmaz borçlu adına kayıtlı iken haciz işlemi yapıldığı, hacizden sonra taşınmazın borçlu adına tescilinin yolsuz olduğu mahkeme kararı ile tespit edilerek tapu sicilindeki mülkiyetin yolsuz tescilden önceki hâle getirildiği, bu aşamadan sonra ihaleye hazırlık işlemleri sırasında tapu malikinin icra mahkemesinden haczin fekkini talep ettiği ve yine satışın durdurulmasını istediği, ihalenin feshi talebinde yolsuz tescilin terkininden önce borçlu tapu maliki aleyhine yapılan haczin hüküm ve sonuç doğuracağı kabul edilerek ihalenin feshi talebinin reddedilmesi hâlinde kesin hüküm oluşturmayan icra mahkemesi kararı sonrasında yukarıda belirtilen Hukuk Genel Kurulu kararı uyarınca genel mahkemelerde yolsuz tescile dayalı tapu iptal ve tescil davasının rahatlıkla açılabileceği ve yolsuz tescile dayalı haciz ve satış işlemleri icra
@@ -141,6 +161,8 @@ Alacaklı vekili ile ihale alıcısı vekilinin temyiz itirazlarının kabulü i
 
 ## Yargıtay HGK 2021/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685236200)
+
 Şikâyet ise İİK'nın 16, 17 ve 18. maddelerinde düzenlenmiştir. Şikâyet icra ve iflas dairelerinin, kanuna aykırı olan veya hadiseye uygun bulunmayan işlemlerinin iptali veya düzeltilmesi veya yerine getirilmeyen veya sebepsiz sürüncemede bırakılan bir hakkın yerine getirilmesi için icra takibinin taraflarına veya hukukî yararı bulunan diğer kişilere tanınmış kendine özgü bir kanun yoludur (Kuru, s. 103). Şikâyeti medeni usul hukukunda yer alan hiçbir dava çeşidi içine sokmak mümkün değildir. İİK’nın 16. maddesine göre icra ve iflas dairesi işlemlerine karşı şikâyet yoluna ancak kanunun çözümünü mahkemeye bırakmadığı konularda (örneğin İİK'nın 142. maddesi uyarınca sıra cetveline itiraz davası) gidilebilir. Kanun koyucunun bazı hâllerde şikâyet yolunu kapalı tutmasının nedeni, takibe bağlı maddi hukuka ilişkin sorunların mahkemelere bırakılması düşüncesidir (Pekcanıtez, H./ Simil, C.: İcra ve İflas Hukukunda Şikâyet, 2. B., ... 2017, s. 31, 49).
 
 Şikâyet konusunu idarî işlemler oluşturduğundan, şikâyet medeni usul hukuku anlamında bir dava değildir. Şikâyette kişiler arasında uyuşmazlık yoktur. Şikâyet ile icra ve iflas memurlarının işlemlerinin kanuna veya olaya aykırılığı ileri sürülür. Takibin esasını oluşturan uyuşmazlığın maddi hukuk açısından incelenmesi ve bunun hakkında karar verilmesi şikâyette mümkün değildir. Şikâyete konu işlemin iptalini talep eden kişinin takibin diğer taraflarına karşı ileri sürebileceği bir sübjektif hakkı yoktur. Medeni usul hukukundaki davada davacı ve davalı olmak üzere iki taraf yer alır. Davanın konusunu tarafların sübjektif hakları oluşturur. Örneğin eda davası söz konusu ise dava kabul edildiğinde davalı bir şeye mahkûm edilir. Şikâyet hakkında verilen kararlar maddi anlamda kesin hüküm teşkil etmez. Dava sonunda verilen kararla ise kesin hüküm teşkil eder ve aynı konuda ve aynı taraflar arasında yeniden dava açılamaz.
@@ -150,6 +172,8 @@ Alacaklı vekili ile ihale alıcısı vekilinin temyiz itirazlarının kabulü i
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2020/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579553800)
 
 Davacı vekili 23.03.2012 tarihli dava dilekçesinde; alacağını temlik aldıkları dava dışı Denizbank A.Ş. ile dava dışı Pizaş Pamukkale El Sanatı İşleri Tic. A.Ş. arasında genel kredi sözleşmesi akdedildiğini, davalı-borçlu ...’ın da işbu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, dava dışı şirketin kredi borcunu ödememesi üzerine kredi borcunun Denizli 4.
 
@@ -167,9 +191,13 @@ Direnme kararının temyizi üzerine Genel Kurul çoğunluk görüşü özel dai
 
 ## Yargıtay HGK 2020/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602042600)
+
 İcra mahkemesinin takip hukukuna ilişkin kararları (özellikle itirazın kaldırılması talebi ile şikâyetin kabul veya reddine ilişkin kararları) kural olarak maddi anlamda değil sadece takip hukuku bakımından kesin hüküm teşkil ederler. Çünkü icra mahkemesi itirazın kaldırılması kararını diğer mahkemeler gibi HMK'da öngörülen her türlü delille değil, İİK'da düzenlenen belirli güçlü delillere dayalı olarak o takip bakımından bir karar vermektedir. Ancak aynı konuda verilmiş icra mahkemesi kararlarından bir önceki karar, bir sonraki karar karşısında kesin hükmün hukuki sonuçlarını doğurur (Kuru, B.: İcra ve İflas Hukuku, Ankara 2013, s. 79). Maddi anlamda kesin hüküm teşkil etmeyen icra mahkemesi kararları aleyhine yargılamanın iadesi veya kanun yararına temyiz yoluna başvurulamaz. İcra mahkemesi kararının tarafları genel mahkemeler önünde aynı alacak için yeniden dava açabilirler. İcra mahkemesi kararları ilgili olduğu icra takibi bakımından kesin hüküm oluşturduğu ve takibin devamı için gerekli olduğu göz önüne alındığında şekli anlamda kesinleşen karara karşı temyiz kanun yolunun açılması alacaklının alacağına kavuşmasını geciktireceği için hak arama özgürlüğünü zedeleyecektir.
 
 ## Yargıtay HGK 2019/1332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579518800)
 
 Mahkemece 26.3.2013 tarihli duruşma tutanağında açılan davacılar arasında usul farkı olduğundan davaya şikayet olarak mı yoksa istihkak davası olarak mı devam ettiği konusunda açıklamada bulunması için üçüncü kişiye iki haftalık kesin süre verilmesine, davaya istihkak olarak devam ettiği takdirde aynı sürede peşin harç olarak yargılama giderlerini ikmal etmesine karar verilmiştir.
 
@@ -182,6 +210,8 @@ Mahkemece 26.3.2013 tarihli duruşma tutanağında açılan davacılar arasında
 HMK’nın 111/2 fıkrası hükmüne göre mahkemece, davacının asli talebinin esastan reddine karar vermedikçe fer’i talebini inceleyemez ve hükmü bağlayamaz.
 
 ## Yargıtay HGK 2019/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570956400)
 
 Davacı, kayden maliki olduğu 311 ada 3 parsel sayılı taşınmazın iflas idaresince ihâleye fesat karıştırılmak suretiyle davalıya satışının yapıldığını, satış kararının alınması ve ihâlenin hazırlanması aşamasında davalı ile işbirliği yapan iflâs idaresi görevlilerinin yolsuz işlemler ve belgelerde tahrifatlar yaptıklarını, satış bedelinin düşük olduğunu ileri sürüp, yolsuz tescil nedeniyle tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
 
@@ -199,6 +229,8 @@ Yukarıya aynen aktarılan hükümlerde açıklandığı gibi ihalenin feshi anc
 
 ## Yargıtay HGK 2019/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520332700)
+
 Mahkemece; 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (HMK) 114/1-ı maddesi ile aynı davanın daha önce açılmış ve hâlen görülmekte olmasının ikinci davanın görülebilirlik engeli olarak addettiği nazarı itibara alındığında, somut olayda borçlunun ilkin mahkemenin 2012/1061 esas sayılı dosyasından usulsüz tebligatın iptalini, 2012/1066 esas sayılı dosyası ile de takibe konu senedin teminat senedi olması ve senedin düzenleme tarihinin sonradan doldurulmuş olması nedeni ile takibin iptalini talep etmiş olduğu, kamu düzenine ilişkin olan ve ilk tespitle birlikte davanın görülmesini engelleyen bu olgular nedeni ile içerik açısından değerlendirme yapılmasına imkân bulunmadığı gerekçesiyle dava şartlarını içermeyen davanın reddine dosya üzerinden karar verilmiştir.
 
 …
@@ -213,6 +245,8 @@ Diğer dosyada verilen karar 09.04.2013 tarihinde verilen onama kararının tebl
 
 ## Yargıtay HGK 2017/1428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382500000)
+
 Mahkemece şikâyetçiler vekilinin şikâyetçilere ait vekâletnameleri asıl icra dosyasına ibraz ettiği, buna rağmen satış ilanlarının vekile değil doğrudan asillere tebliğ edildiği, bunun da tek başına ihalenin feshi nedeni olduğu gerekçesiyle şikâyetin kabulüne ve ihalenin feshine karar verilmiştir.
 
 …
@@ -220,6 +254,8 @@ Mahkemece şikâyetçiler vekilinin şikâyetçilere ait vekâletnameleri asıl 
 İcra mahkemesi kararları –kural olarak– maddi anlamda kesin hüküm teşkil etmezler ise de şekli ya da maddi anlamıyla kesin hükmün bazı sonuçları icra mahkemesi kararları için de söz konusu olur. Bir mahkeme kararının kesin hüküm haline gelmesi, bu kararın bir yandan taraflar için hukuki bir gerçeklik sayılması, bunların kararda gösterilen hakların sahibi ve borçların yükümlüsü haline gelmesi; öte yandan kararla çözümlenen hukuki sebep değişmedikçe taraflar arasında yeni bir dava konusu edilememesi anlamına gelir (Fabreguettes, M.P.: Adalet Mantığı ve Hüküm Verme Sanatı, Ankara 1945, s.62; Çenberci, M.: Hukuk Davalarında Kesin Hüküm –Muhkem Kaziye–, Ankara 1965, s.15; Domaniç, s.4; Kuru, C.V, 4987).
 
 ## Yargıtay HGK 2016/77 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185673700)
 
 Mahkemece, icra hukuk mahkemesince alınan Adli Tıp raporunda davaya konu senetteki borçlu imzasının davacıya ait olmadığının belirlendiği, hükmün Yargıtay'ca onanarak kesinleştiği gerekçesiyle davanın kabulüne, icra takibine konu senetten dolayı davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm temlik alan davalı ....A.Ş. tarafından temyiz edilmiştir.
 
@@ -237,6 +273,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2012/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77655700)
+
 Mahkemece, şikayetin kabulü ile tahliye emrinin iptaline karar verilmiştir.
 
 …
@@ -244,6 +282,8 @@ Mahkemece, şikayetin kabulü ile tahliye emrinin iptaline karar verilmiştir.
 Öte yandan, icra mahkemesinin bu konuda verdiği karar kesin hüküm teşkil etmeyeceğinden, üçüncü kişi genel mahkemede taşınmazda hacizden önceki tarihli bir sözleşmeye dayalı olarak bulunduğuna ilişkin tesbit davası açabilir. Bu dava, İİK'nun 72. maddesi anlamında bir menfi tespit davasıdır. Genel mahkemede bu davanın açılmış olması, icra mahkemesinde görülmekte olan şikayet bakımından bekletici mesele yapılmasını gerektirmez. Zira, icra takip hukukunun kendisine özgü şekli yapısı buna olanak vermez.
 
 ## Yargıtay HGK 2012/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77346400)
 
 Mahkemece, borçlunun yurtdışında bulunduğu, davalı alacaklı tarafça biliniyor olmasına rağmen davacının bulunmadığı belli olan adreslere tebligat yapılarak takibin kesinleştirildiği gerekçesi ile ödeme emri usulsüz kabul edilmiş, ödeme emrinin tebliğ tarihinin 14.01.2010 olarak tespitine karar verilmiş, alacaklı tarafça dosyaya sunulan takip konusu senetlerin arka yüzleri bulunmadığından İİK 58 ve 61.maddede yazılı şartın yerine gelmediği kanaatine varılarak ödeme emrinin iptaline hükmedilmiştir.
 
@@ -253,7 +293,9 @@ Mahkemece, borçlunun yurtdışında bulunduğu, davalı alacaklı tarafça bili
 
 ## Yargıtay HGK 2011/382 K.
 
-Davacı vekili, davacının 1972 yılından bu yana Fransa’da ikamet ettiğini, davalılardan Miral Berber aracılığı ile dava konusu taşınmazı yatırım amacıyla satın aldığını, bu alış verişten dolayı davalıya senetler verdiğini, bu senetlerden dolayı borçlarını ödediğini, ancak yurt dışında yaşaması, davalıya güvenmesi gibi sebeplerle senetleri iade almadığını, bu durumu fırsat bilen davalının senetlerden bir tanesini Mersin 4.İcra Dairesi Müdürlüğü'nün 2000/5449 Esas sayılı dosyası ile icra takibine koyduğunu, tamamen usulsüz olarak yapılan tebligatlar ile davacıdan habersiz olarak yapılan ihale sonucunda taşınmazı yolsuz olarak, alacağına mahsuben satın aldığını, tebligatları aldığı belirtilen kişilerin davacının yeğenleri olmadığı gibi onları tanımadığını, davalı Miral’ın iyiniyet karinesinden faydalanmak için de, daha sonra taşınmazı, olaylardan haberdar olan diğer davalılara aynı gün satış suretiyle devrettiğini, davacının taşınmazın satışından haberi olmadığından taşınmaza ilişkin vergileri de ödemeye devam ettiğini ileri sürerek, 7889 ada 2 parsel sayılı taşınmazın kaydının iptali ile davacı adına tesciline karar verilmesini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77050700)
+
+Davacı vekili, davacının 1972 yılından bu yana Fransa’da ikamet ettiğini, davalılardan ... aracılığı ile dava konusu taşınmazı yatırım amacıyla satın aldığını, bu alış verişten dolayı davalıya senetler verdiğini, bu senetlerden dolayı borçlarını ödediğini, ancak yurt dışında yaşaması, davalıya güvenmesi gibi sebeplerle senetleri iade almadığını, bu durumu fırsat bilen davalının senetlerden bir tanesini Mersin 4.İcra Dairesi Müdürlüğü'nün 2000/5449 Esas sayılı dosyası ile icra takibine koyduğunu, tamamen usulsüz olarak yapılan tebligatlar ile davacıdan habersiz olarak yapılan ihale sonucunda taşınmazı yolsuz olarak, alacağına mahsuben satın aldığını, tebligatları aldığı belirtilen kişilerin davacının yeğenleri olmadığı gibi onları tanımadığını, davalı Miral’ın iyiniyet karinesinden faydalanmak için de, daha sonra taşınmazı, olaylardan haberdar olan diğer davalılara aynı gün satış suretiyle devrettiğini, davacının taşınmazın satışından haberi olmadığından taşınmaza ilişkin vergileri de ödemeye devam ettiğini ileri sürerek, 7889 ada 2 parsel sayılı taşınmazın kaydının iptali ile davacı adına tesciline karar verilmesini istemiştir.
 
 Mahkemece; ihalenin feshi nedenlerine dayalı olarak genel mahkemede tapu iptali, tescil istemi ile dava açılamayacağı, davacının tescilin yolsuz olduğu iddialarını da kanıtlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
 

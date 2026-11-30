@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935094900)
+
 İNCELEME İstanbul Anadolu ... İcra Müdürlüğü'nün ... esas sayılı takip dosyasının incelemesinde; Davalı tarafından davacı aleyhine "30/01/2019 vade tarihli 26.500,00TL miktarlı çek" sebebine dayanılarak 26.500,00TL asıl alacak,113,26TL işlemiş faiz,2.650,00TL %10 tazminat,79,50TL %0,30 komisyon olmak üzere toplam 29.342,76TL alacağın tahsili amacıyla kambiyo senetlerine özgü haciz yoluyla icra takibi başlatıldığı anlaşılmıştır. - Davaya konu çek incelendiğinde; ... Maltepe Şubesine ait, 31/01/2019 tarihli, 26.500,00TL bedelli, ... numaralı,keşidecisinin davacı şirket olduğu, dava dışı ...Ltd.Şti emrine düzenlendiği ve davalı ...'a ciro edildiği görülmüştür. Davacı şirket için 2018-2019 yıllarına ilişkin BS formlarının Dava dışı ... Tic. Ltd Şti için 2018/2019 yıllarına ilişkin BA formlarının ilgili vergi dairelerinden celbedilmiştir. Dava dışı şirketin defterleri yönünden alınan bilirkişi raporunda;
 Dava dışı şirketin 2018-2019 yıllarına ait ticari defterlerinin usulüne uygun olduğu ve davalı lehine delil niteliği taşıdığı; davalı yan ticari defterlerinde, dava konusu 4541124 seri nolu 26.500 TL bedelli 11.07.2019 vadeli çekin defter kayıtlarında olmadığı, dava dışı şirketin ticari defter kayıtlarına göre, davacı şirket ile 2018-2019 yıllarında ticari ilişkisinin bulunmadığı belirtilmiştir. Davacı şirketin 2018/2019 yıllarına ilişkin ticari defter ve dayanak kayıtları ile birlikte inceleme yapılan 06/02/2022 tarihli bilirkişi raporunda bilirkişiler PROF Dr ... ile smm ... müşterek raporlarında özetle;Davacı ... Makine San. ve Tic. Ltd. Şti 'nin incelenen 2018-2019 yılları hesap dönemi yasal ticari defterlerinin; sahipleri lehine delil olma niteliklerinde olduklarının tespit edildiği, davacı ... Makine San. ve Tic. Ltd. Şti'nin nezdinde 2018 ve 2019 yılları muavin defteri hareketlerinde davalı ...'ın muavin kayıtlarının olmadığı görülmüş olup; dava dışı ... Petrol Ürünleri San. ve Tic. Ltd.
 Şti muavin defteri hesap hareketlerinin ticari defter kayıtlarıyla örtüştüğü ve muavin defterinin davalı aleyhine 1.639.609,31 TL borç bakiyesi verdiğinin tespit edildiği, KDV hariç aylık toplam satışın 5.000,00 TL üstünde olması durumunda; mükellefi bulunulan vergi dairesi müdürlüğü 'ne bildirimin zorunlu olduğu yasaya göre; davacının 2018/Mayıs dönemi KDV öncesi toplam satışının 1 adet belge ve 10.000,- TL olduğu, Bs ile beyanda bulunduğu, dava dışı ... San. ve Tic. Ltd. Şti'nin aynı adet ve tutarda alımını mükellefi bulunduğu Selçuk vergi dairesi müdürlüğü 'ne Form Ba ile beyan ettiği, tarafların beyanlarının bir biriyle örtüştüğü ve sayın mahkemenin söz konusu vergi dairelerinden celp ettirdiği ve dosya kapsamında görülen beyanlarıyla da örtüştüklerinin tespit edildiği, davalının dava dışı lehtar şirketin tek ortağı olan ... ile yakın akrabalık bağının olması halinde TTK 690 ve 599 md anlamında taraflar arasında ilişkiyi bilmesi gerektiği, kendisine karşı temel ilişkiden kaynaklanan savunmaları ileri sürebileceği, bu haliyle dava konusu çek sebebiyle davacının dava dışı lehtara karşı borçlu bulunmadığının ticari defterlerinden anlaşıldığı belirtilmiştir.
@@ -31,6 +33,8 @@ Dava dışı şirketin 2018-2019 yıllarına ait ticari defterlerinin usulüne u
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 53. HD 2023/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983125400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı yana 2017- 2018 yılları arasında toplam 241.400 Kg (300 NPI, 280 NPI, 240 NPI, 200 NPI Demiri, 300 HEA Demiri, Baklava Saç, Güçlendirme Bağlantı Flanşları, galvaniz boya, Antipas, Metal Kesme Taşı, Bazik Elektrot, Tiner, Metal Taşlama Taşı, Flap Zımpara, Kaynak Maskesi, Plastik Rulo, Rulo Başlığı, Maske Cam vs....) malzeme satışı yaptığını, bu durumun sevk irsaliyeli faturalar, cari hesap, defter ve kayıtlarla sabit olduğunu, müvekkilinin davacı yanda hali hazır 499.258 TL alacağı bulunduğunu, dava konusu edilen 31.12.2018 keşide tarihli, 6954157 seri nolu 500.000 TL miktarlı çekin davacı tarafça müvekkilinin cari hesap alacağına karşılık verildiğini, davacının mal ve hizmet almadığına ilişkin iddiasının afaki ve kötü niyetli olduğunu, dava konusu edilen diğer 05.01.2019 keşide tarihli 6954161 seri nolu 1.000.000,00 TL miktarlı çekin müvekkiline mal almak üzere bağlantı çeki olarak verildiğini, ancak davacı tarafın kendi iç ilişkilerinde meydana gelen nizadan kaynaklı olarak imalat ve çalışmaların askıya alındığını, söz konusu çekin müvekkili yedinde kaldığını, iş askıya alınınca müvekkilinin söz konusu çeki bankaya dahi
 ibraz etmediğini, davacı şirketin söz konusu çekin iadesi için müvekkilinden sözlü ya da yazılı talep yoluna gitmeksizin dava açtığını, davacının doğrudan dava açmasının nedeninin kendisini mağdur konumuna sokmaya çalışmak istemesinden kaynaklanığını, müvekkilinin, davacıdan sadece hakkı olanı talep ettiğini, 05.01.2019 keşide tarihli 6954161 seri nolu 1.000.000,00 TL miktarlı bağlantı çekinin davacı tarafa talep halinde iade edilebileceğini, davacının müvekkiline 3.757.000 TL miktarında ödeme yapıldığını ileri sürdüğünü, müvekkili şirketin defter ve kayıtları incelendiğinde müvekkiline iddia edilen paranın ödenmediğini, kaldı ki davacının müvekkilinden hiç bir mal ve hizmet almadığını ileri sürdüğünü ancak huzurdaki davayı sadece 1.500.000 TL üzerinden ikame ettiğini, davacının, davasını İstanbul Anadolu 6.
@@ -48,6 +52,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istina
 
 ## İstanbul BAM 44. HD 2023/1177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951667000)
+
 Çünkü hukukî ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıya düşer (6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) m. 190; 4721 sayılı Türk Medeni Kanunu (TMK) m.6).Fakat, menfi tespit davasını açan davacı (borçlu), davalının (alacaklı) varlığını iddia ettiği hukukî ilişkinin hiç doğmadığını iddia etmeyip, bilakis bu ilişkinin doğduğunu bildirerek başka bir nedenle hukukî ilişkinin geçersiz olduğunu veya son bulduğunu ileri sürmekte ise bu iddiayı ispat yükü TMK’nın 6. maddesi gereğince davacıya düşer. Örneğin; alacaklının dayandığı senedin karşılıksız olduğunu ispat yükü, davacıya (borçluya) düşer. Bunun gibi, davacı (borçlu), davalının (alacaklının) iddia ettiği alacağın ödeme, ibra ve takas gibi bir nedenle son bulduğunu ileri sürerse, bu iddiayı ispat yükü de davacı borçluya düşer (Kuru-El Kitabı, s.370 ilâ 372). Kambiyo senedi düzenlenmesine neden olan hukukî ilişkinin, karşılıklı borç yükleyen sözleşme olması ve bu sözleşmeden doğan borcun ifası için kambiyo senedinin düzenlenmesi hâli sıklıkla karşılaşılan bir durumdur.
 Karşılıklı borç yükleyen sözleşmelerde, temel borç ilişkisindeki para borcunun (kambiyo senedindeki temel alacağın) karşılığı olan edimin ifa edilmemesi hâlinde kambiyo senedinin bedelsizliğinden bahsedebilmek için, borçlunun TBK 125. maddesindeki seçimlik haklardan borcun ifa edilmemesi sebebi ile olumlu zararının tazminini veya sözleşmeden dönerek olumsuz zararının tazminini talep yolunu seçmesi gerekir. Zira seçimlik haklardan ilki olan borcun ifası ve gecikme tazminatının talep edilmesi durumunda, sözleşmenin ifasını talep eden taraf kendi borcunu ifa ile yükümlü olduğundan, senet henüz bedelsiz kalmayacaktır. Borçlunun zaten var olan borcun ifası ile gecikme tazminatı isteme hakkından vazgeçmesi ile alacaklı (kambiyo senedi borçlusu) ifayı talep etmek hakkını kaybederken, borçlu da asli edim yükümlülüğünü yerine getirme borcundan kurtulur.
 
@@ -57,6 +63,8 @@ aşağıdaki hüküm kurulmuştur.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile;2- Bakırköy 2. Asliye Ticaret Mahkemesi'nin 25/09/2019 tarih, 2018/912 E. 2019/968 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2023/1122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940699500)
 
 Davacı vekili, davalının Soğukpınar Köyünde ... Madencilik İnşaat Nakliye San. Tic.
 
@@ -80,6 +88,8 @@ Kabule göre de; davalının Bursa 3. İcra Müdürlüğünün 2017/6652 Esas sa
 
 ## Trabzon BAM 4. HD 2023/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153353100)
+
 Davacı vekili dava dilekçesinde özetle; davalı alacaklı tarafından müvekkili aleyhine kambiyo senedine özgü takip yoluyla icra takibine başlandığını, takip konusu bonoda malen kaydının bulunduğunu, ancak bono uyarınca müvekkiline herhangi bir mal tesliminin yapılmadığını, bu hususun davalının ticari defterlerinin incelenmesi suretiyle ortaya konulacağını ileri sürerek davalıya borçlu olunmadığının tespitine, davalı aleyhine tazminata hükmedilmesine arar verilmesini talep ve dava etmiştir.
 
 …
@@ -91,6 +101,8 @@ Davalı vekili cevap dilekçesinde özetle; davalı cevap dilekçesinde özetle 
 Dosyadaki yazılara, kararın dayandığı kanıtlara, yasaya uygun gerektirici nedenlere ve özellikle; davacının takip dayanağı bonoya ilişkin malın kendisine teslim edildiği yönündeki karinenin aksini kesin kanıtlarla ispat etmesi yükümlülüğünün bulunmasına, bu haliyle ispat yükü davacıda olup her ne kadar davalının ticari defterlerine dayanılmış ise de davalının tacir olmadığı anlaşılmakla bu yönde bilirkişi incelemesi yapılmasına olanak bulunmamasına, öte yandan davalının yemin teklifi doğrultusunda usulünce yemin eda ettiği de gözetildiğinde mahkemece davanın reddine karar verilmesinde bir isabetsizlik olmamasına göre; kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun HMK'nun 353/(1)-b-1. maddesi gereğince esastan reddine dair aşağıda belirtilen şekilde karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2023/984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911912400)
 
 İLK DERECE MAHKEMESİNİN KARARI: "...-Davanın KABULÜ İLE ; - Davacının İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı takibe konu ...
 
@@ -107,6 +119,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayıl�
 
 ## İstanbul BAM 17. HD 2023/933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944325400)
+
 İLK DERECE MAHKEME KARARI:İlk derece mahkemesince; davalının, davacıya düzenlemiş olduğu 16/07/2013 ve 29/11/2013 tarihli faturaların davacı ticari defterlerinde kayıtlı olduğu, bu faturalara dayanak teşkil eden irsaliyelerde kaşe ve imza bulunmadığı, 05/12/2013 ve 02/05/2014 tarihli, uyuşmazlık konusu olarak ibraz edilen faturaya dayanak sunulan servis teklif formunda dava dışı ... Ltd. Şti. firmasının bulunduğu, diğer servis teklif formunda kaşe ve imzanın bulunmadığı, davacının ticari defterlerinde dava konusunu oluşturan faturalara rastlanmadığı, takibe konu fatura içeriğindeki hizmetin yerine getirildiğinin ispat edilemediği gerekçesiyle davanın kabulü ile, Bakırköy ... İcra Müdürlüğünün ... Esas sayılı dosyasından yapılan takipte davacının borçlu bulunmadığının tespitine, davalının kötü niyeti ispat edilemediğinden kötü niyet tazminatı talebinin reddine dair karar verilmiştir.
 
 …
@@ -114,6 +128,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayıl�
 H Ü K Ü M: Yukarıda açıklanan gerekçelerle;1)Davalının istinaf başvurusunun KABULU İLE, HMK'nun 353/1b-2 maddesi uyarınca Bakırköy 3. Asliye Ticaret Mahkemesinin 2018/86 Esas, 2019/1046 Karar ve 30/10/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## Bursa BAM 5. HD 2023/933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933949500)
 
 Davacı vekili, müvekkili aleyhine Bursa 2. İcra Müdürlüğünün 2018/6121 Esas sayılı dosyasında 9 adet bono ve 3.
 
@@ -131,6 +147,8 @@ Somut olayda davacı taraf dava dilekçesinde, davalının ortak ve yetkilisi ol
 
 ## Sakarya BAM 7. HD 2023/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902862700)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; öncelikle davaya dayanak icra dosyasının ticari alacağa dayandığı ve davacının da tacir olduğunu, bu sebeple Asliye Ticaret Mahkemesinin görevli olduğundan görevsizlik kararı verilmesini, uyuşmazlığın esası yönünden de davacının dava dışı Burhan Toplu Tüketim Gıda İnş. Otomotiv Nak.
 
 …
@@ -146,6 +164,8 @@ Davacı vekili istinafa cevap dilekçesinde özetle; sadece davalının hesap d�
 HMK'nın 222-(2) maddesi uyarınca ticari defterlerin delil olarak kullanılabilmesi için kanuna göre eksiksiz ve usulüne uygun tutulmuş olması, açılış ve kapanış onayları yaptırılmış ve defter kayıtlarının birbirini doğrulamış olması şarttır. Somut olayda tarafların defterlerinin kanuna göre eksiksiz ve usulüne uygun tutulduğu, açılış kapanış onaylarının yaptırıldığı tespit edilmişse de defter kayıtlarının birbirini doğrulamadığı bilirkişi raporlarıyla tespit edilmiştir. Zira davalıya ait ticari defter kayıtlarında davalının davacıdan 54.140,28 TL alacaklı olduğu, davacıya ve dava dışı şirkete ait ticari defter kayıtlarına göre ise davacının davalıya borçlu olmadığı dolayısıyla tarafların ticari defter kayıtlarının birbirini doğrulamadığı, bu sebeple davanın kabulüne karar verilmesi gerektiği görülmüştür. İlk derece mahkemesinin nihai kararı vermeden önce gerekli araştırmayı yapmış olduğu ve hukuka uygun karar verdiği anlaşıldığından istinaf başvurusunun reddi gerekmiştir.
 
 ## Ankara BAM 31. HD 2023/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890976300)
 
 Davalı vekili tarafından verilen davaya cevap dilekçesinde özetle; Davacı ile müvekkili şirket arasında akdedilen 01.05.2017 tarihli sözleşme gereğince müvekkilinin ... ...
 
@@ -163,6 +183,8 @@ Bu sebeple mahkemece davacı tarafından üçüncü kişiye tamamlatıldığı s
 Ankara 1. Asliye Ticaret Mahkemesi'nin 21/10/2020 tarihli ve 2018/292 Esas 2020/620 Karar sayılı kararının 6100 sayılı HMK’nun 353/1-a-4 ve a-6 maddeleri gereğince KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2023/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056680300)
 
 Davacı vekili dava dilekçesinde özetle; davalı alacaklı tarafından müvekkili aleyhine Trabzon İcra Müdürlüğünün 2018/342 Esas sayılı dosyası üzerinden icra takibi başlatıldığını, takibin kesinleştiğini, takibin faturaya dayandırıldığını, ne var ki takip dayanağı olarak gösterilen faturaların tek taraflı düzenlendiğini, müvekkilinin bu faturalardan haberdar olmadığı gibi faturalara konu mal alışverişinin de bulunmadığını ileri sürerek icra takibi uyarınca davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -192,6 +214,8 @@ HMK 222. maddesine göre ticari defter sahipleri aleyhine delil teşkil edeceği
 
 ## İstanbul BAM 16. HD 2023/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872613300)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Asıl ve birleşen dava çeke dayalı menfi tespit isteminden ibarettir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davacı yan istinafı açısından; somut davada davacının öncelikle kambiyo senedinin bedelsiz kaldığını ve sonra da kambiyo senedini ciro yolu ile temlik alanların iktisabında kötüniyetli olduklarını ispatlaması gerekir. Dosyanın incelenmesinde, davalı ... şirketinin sunduğu deliller dikkate alındığında bir önceki cirantalarla hukuki ilişkinin faturalarla tesis edildiği ve temlik edilen alacak tutarının çek tutarlarını aşmadığı görülmektedir. Faturaların gerçek bir mal ve hizmet satışına ilişkin olup olmadığının denetiminin ancak davacının da hukuki işlemin tarafı olması halinde mümkündür. Asıl ve birleşen davaya konu çekler davacı tarafından davalı ... AŞ emrine düzenlenmiş, bu şirketinde çekleri cirolayarak dava dışı ... İnş. Taah. Dan. Dış Tic. Ltd şirketine verdiği, davalı ... şirketinin ise çekleri bu şirketten aldığı anlaşılmaktadır.
 Dosya içeriğinden davalı ... şirketinin 6361 sayılı Finansal Kiralama Faktöring ve Finansman Şirketleri Kanununun 9/2 maddesine uygun şekilde hareket ettiği anlaşılmaktadır. Aksi durumun yani; Faktoring yönetmeliğinin 22/2 maddesinde yazılı özel yükümlülüğün yerine getirilmediğinin ispat yükü davacı taraftadır. Bu bağlamda davalı ile dava dışı şirketin yöneticilerinin aynı kişilerden oluşmasının fatura karşılığı işlem yapılmadığı anlamına gelmeyeceğinden, ticari defterlerini sunmayan davalı açısından dava dışı şirket ve davalı şirket arasındaki faturaların BA/BS formlarının doldurulup Vergi bildiriminin yapılmış olması karşısında defterlerde var olduğuna dair güçlü karinenin aksine bir ispat bulunmadığından; factoring şirketinin tabi olduğu yasa ve yönetmelikler çerçevesinde hareket ettiği kabul edilmelidir. Buna göre davacı taraf üzerine düşen ispat yükünü yerine getiremediğinden istinaf taleplerinin reddi gerekmiştir. Davalı yan istinafı açısından ise ; ihtiyati tedbir yolu ile alacağına geç kavuşan davalı açısından tazminat verilmesi koşulları oluştuğu halde karar verilmemesi hatalı olmakla istinaf başvurusu yerindedir.
 Açıklanan nedenlerle; davacı yanın istinaf başvurusunun reddine ; davalı yanın istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince kabulüne ve kazanılmış haklar da gözetilmek suretiyle davanın esası hakkında yeniden hüküm kurulmasına karar vermek gerekmiştir.
@@ -203,6 +227,8 @@ B-BİRLEŞEN DAVADA; a-Davacının, davalı ... AŞ ye karşı açmış olduğu 
 …
 
 ## İstanbul BAM 17. HD 2023/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878994100)
 
 İLK DERECE MAHKEME KARARI: İlk derece mahkemesince; taraflar arasında sözleşmesel ilişkinin bulunduğu, davacı tarafından davalıya düzenlenen faturanın, tarafların delil vasfına haiz olan ticari defterlerinde kayıtlı olduğu, davalının temerrüde düşürülmemesi sebebiyle işlemiş faizin talep edilemeyeceğinden bahisle davanın kısmen kabulüne, takibin 3.894,00 Euro üzerinden devamına, 3.894,00 Euro'ya takip tarihinden itibaren davacının talebini aşmamak üzere 3095 sayılı kanunun 4/a maddesi gereğince faiz işletilmesine, fazlaya ilişkin istemin reddine, alacak likit ve belirlenebilir olduğundan % 20 icra inkar tazminatı olan 3.268,15 TL'nin davalıdan alınarak davacıya verilmesine dair karar verilmiştir.
 

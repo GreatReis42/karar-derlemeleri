@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184215300)
+
 Davacı vekili dava dilekçesinde özetle; banka ile asıl borçlu arasında Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi imzalandığını, kefillerin bu sözleşmeyi müteselsil kefil sıfatı ile imzalandıklarını, geri ödemeleri yapılmadığından ihtarname keşide edildiğini, ancak ödeme yapılmadığını, 185234 ve 185255 numaralı kredilerin KGF kefaleti ile kullandırıldığını, banka alacağının ödenmemesi üzerine İstanbul Anadolu 15. İcra Dairesi’nin ... Esas numaralı dosyada ilamsız icra takibine geçildiğini, itiraz edilerek takibin durdurulduğunu, itirazın hukuki bir dayanağının bulunmadığını, borcun mevcut ve faiz oranının hukuka uygun olduğunu, itirazın takibi sürüncemede bırakmak amaçlı olduğunu iddia ederek, itirazın iptaline ve takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Davalıların istinaf başvurularının KABULÜ ile; İSTANBUL ANADOLU 6. ASLİY
 
 ## İstanbul BAM 43. HD 2025/1859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187948500)
+
 Davalılar vekili cevap dilekçesinde özetle; kefalet sözleşmesi kaynaklı sorumluluklarının 10 yıllık hak düşürücü sürenin sona ermiş olması nedeniyle söz konusu olmadığını, borcun sebebinin takip talebinde açıkça gösterilmediğini, icra dairesine sunulmayan takip dayanağı bir belgeye dayanmanın mümkün olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 14. HD 2025/1731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183691000)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacının 26.719,86 USD taşıma bedeli için başlatmış olduğu takip yönünden; icra dosyasının incelenmesinde takip talebinde ve ödeme emrinde yabancı para alacağının Türk parası karşılığının İİK'nın 58. maddesinin emredici kuralına aykırı biçimde gösterilmediğinin tespit edildiği, itirazın iptali davasına konu usulüne uygun bir icra takibinin olmadığının kabulü ile (aynı yönde Yargıtay 19. Hukuk Dairesinin 2014/12593 E., 2015/9366 K. ve 24.06.2015 tarihli kararı; İstanbul BAM 17.
 
 …
@@ -75,6 +81,8 @@ Davacı vekilinin istinaf başvurusunun esastan reddine; davalı vekilinin istin
 
 ## İstanbul BAM 14. HD 2025/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182118600)
+
 Davacı vekili, istinaf başvuru dilekçesinde özetle; davalılardan tazmini gereken hasar tutarının 12.912,63 EURO olduğunu, davanın tam kabulü gerektiğini, ekspertiz raporunun hukuken delil niteliğini haiz olduğunu, icra inkar tazminatının, fiili ödeme tarihindeki kur üzerinden hesaplanması gerektiğini, ancak takip tarihindeki kurdan hesaplandığını, müvekkili lehine 10.546,94.-TL kanuni vekalet ücretine hükmedildiğini, ancak yerel mahkeme tarafından kabul edilen kısım olan 12.271,11 Euro'nun karar tarihindeki TL karşılığı (12.271,11 x 13.72 \[23/11/2021 tarihli Euro kuru]) 168.359,62 TL olup hesaplanacak vekalet ücretinin de AAÜT gereği 19.944,16 TL olması gerektiğini, bu nedenlerle ilk derece mahkemesinin istinafa konu kararının usul ve yasaya aykırı olduğunu belirterek, kararın kaldırılmasına ve davanın tümden kabulüne karar verilmesini istemiştir.
 
 …
@@ -89,6 +97,8 @@ Bu nedenlerle, takibe sıkı sıkıya bağlı itirazın iptaline ilişkin davada
 Davacı vekilinin istinaf başvurusunun reddine; HMK'nın 353/1.b.2.maddesi uyarınca, davalılar vekillerinin istinaf başvurularının kabulüne, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2025/1625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179879700)
 
 Davacı vekili dava dilekçesinde özetle;
 Davalı borçlu ... aleyhine Küçükçekmece İcra Müdürlüğü'nün...Esas sayılı dosyası ile ilamsız icra takibinde borca itiraz ettiğini ve takibin durdurulmasını istediğini, davalı hakkında Küçükçekmece İcra Müdürlüğü'nün...Esas sayılı dosyasıyla faturaya dayalı olarak 100.004,76 TL asıl alacak ve işlemiş faiz toplamının tahsili amacıyla genel haciz yoluyla takip yapıldığını, ödeme emrinin 08/06/2024 tarihinde tebliğ edildiğini, davalının 13/06/2024 tarihinde borca itiraz ederek takibin durdurduğunu, davalının icra takip dosyasına sundukları faturalardan dolayı borçlu bulunmakta olduğunu, davalının itirazında herhangi bir borcu olmadığını bahisle borca itiraz ettiğini, ancak icra takip dosyasına sunulan fatura ile ilgili herhangi bir açıklama getirmediğini ve ödeme belgesi de sunmadığını, davalının müvekkiline belirtilen faturadan dolayı borçlu olduğunu beyanla teminatsız olarak fatura alacaklarının tamamı yönünden mahkeme aksi kanaatte ise ölçülülük ilkesi gereğince mahkemece tespit edilecek teminat oranı yönünden ihtiyati haciz talebinin kabulünü, borçlunun borca ve icra takibine yaptığı itirazının iptalini, takibin Küçükçekmece İcra Müdürlüğü'nün...Esas sayılı dosyası üzerinden
@@ -123,6 +133,8 @@ euro = 6.3762 tl) (9.415,00 euro = 60.031,92 tl) karar verilmiştir.
 
 ## İstanbul BAM 15. HD 2025/1316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183532100)
+
 Maddesinde yetkisizlik kararı üzerine taraflardan birinin gönderme talebinde bulunabileceği belirtildiğinden, davalı-karşı davacı tarafından gönderme talebinde bulunulsa bile, dosya bir bütün olduğundan, her iki davanın da yetkili mahkemeye gönderildiği kabul edileceği, Bakırköy 1. Asliye Ticaret Mahkemesinin 21/12/2022 tarih ve 2022/673 esas, 2022/1186 karar sayılı kararında, itirazın iptali davasının kendisine gönderilmediği kabul edilerek, sadece ... AŞ tarafından açılan karşı dava yönünden karar verildiği, oysa dosya bir bütün olarak geldiğinden yetkisizlik kararı ile gönderilen asıl dava olan itirazın iptali davası hakkında da bir karar verilmesi gerektiği, itirazın iptali davası hakkında karar verilirken, icra takibinde icra dairesinin yetkisine itiraz edildiği gözetilerek, bu hususun da değerlendirilmesi gerektiği, bu durumda, 6100 Sayılı HMK'nın 294. ve 297. Maddeleri gözetildiğinde Ankara 12. Asliye Ticaret Mahkemesi'nde açılan asıl davadaki itirazın iptali talebi bakımından bir karar verilmemiş olması hatalı olduğu, bu sebepler göz önüne alınarak, Asıl davadaki ...
 AŞ tarafından açılan karşı dava ve birleşen davadaki asıl ve karşı davaya ilişkin istinaf itirazları hususunda bu aşamada bir değerlendirme yapılamadığından istinaf talebinin kabulü ile yerel mahkemece verilen kararın kaldırılmasına karar verilmiştir. Mahkemece dairemiz kaldırma kararı doğrultusunda inceleme yapılmıştır. Mahkemece, taraflar arasında 03/01/2012 tarihli Otoport projesi Yangın algılama sistemi, Seslendirme ve anons sistemi, 40 Kanal Head+end+digitürk+d smart sistemi, CCTV Sistemi, Acil çıkış yönlendirme armatürleri malzeme temini ile süpervizörlük test ve devreye alma işi konulu sözleşme imzalandığı, ... ... Elektrik Elektronik San. Ve Tic. Ltd. Şti.'nin (satıcı) yüklenici, ...'nin (alıcı) iş sahibi olduğu, ihtilafın asıl dosyada asıl dava yönünden Ankara 8.
 
@@ -147,6 +159,8 @@ olduğundan ve itirazın iptali davalarında usulüne uygun bir icra takibinin b
 
 ## Ankara BAM 21. HD 2025/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175504400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı ... Süt ve Süt Ürünleri Gıda Tem. Hay.
 
 …
@@ -168,6 +182,8 @@ Hukuk Dairesinin 24/05/2018 tarih ve 2016/18382 Esas 2018/2979 Karar sayılı em
 Gelinen aşamada İİK 45 maddesi ile usulüne uygun takip varlığı kamu düzeni ne ilişkin hususlar olduğundan davacı istinafa gelmiş olsa bile aleyhe hüküm yasağına tabi olmadıklarından re'sen dikkate alınmıştır.
 
 ## İzmir BAM 11. HD 2025/1044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159401200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı tarafından davalılar aleyhine İzmir Banka Alacakları İcra Müdürlüğü'nün 2021/61897 E sayılı dosyası ile başlatılan icra takibine davalıların itirazının iptaline yönelik olarak mahkemenin 2024/657 E sayılı dosyasında dava açılmış ise de davalılar ... Şirketi, ... tarafından İzmir 3.
 

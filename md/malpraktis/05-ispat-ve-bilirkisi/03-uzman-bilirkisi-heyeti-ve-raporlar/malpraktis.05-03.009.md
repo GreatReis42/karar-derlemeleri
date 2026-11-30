@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138377500)
+
 Davacı vekili; müvekkilinin 12.07.2011 tarihinde Havza Devlet Hastanesinde yaptırdığı tetkikler neticesinde troid bezlerinin sağ ve sol lobunda birer adet nodül olduğunu öğrendiğini, Samsun Eğitim ve Araştırma Hastanesinde yapılan incelemelerde ise üç ay sonraya takip önerildiğini ve cerrahi müdahalenin gerekliliğinden bahsedildiğini, davacının bu rapor ve tetkiklerle davalı şirkete ait özel hastaneye başvurarak davalı doktora muayene olduğunu, doktorun basit bir operasyonla o bölgeyi temizleyeceğini beyan etmesi üzerine onun verdiği güvenle ameliyat olmayı kabul ettiğini, 05.02.2014 tarihinde “toksik olmayan guatr” tanısıyla ameliyatın gerçekleştirildiğini ve iki gün sonra taburcu edildiğini, ancak müvekkilinin ses kısıklığının aradan geçen zamana rağmen halen geçmediğini, konuşma zorluğu yaşamaya başladığını, konuşmaya çalıştıkça ağrı ve yorgunluğunun arttığını, bunun için ses terapisi aldığını ancak çözüm olmadığını, hekimin cerrahi müdahalenin komplikasyonlarını hastasına açıkça izah ederek bunu da onam formuna yazması ve hastaya bu operasyonla ilgili karar için düşünme süresi vermesi gerektiğini, ancak davalıların ameliyat öncesi müvekkilini yeterince aydınlatmadığı gibi
 alınan onam formlarının da yasal unsurları taşımadığını, bu sebeple davalıların kusurlu olduğunu, müvekkilinin vergi dairesinde memur olarak çalışmakta olup kazanma gücünde eksiklik meydana geldiğini, maddi ve manevi zarara uğradığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL maddi tazminat ile 100.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -35,6 +37,8 @@ vokal kord paralizisi ve ses kısıklığı hususunda gerekli aydınlatmayı iç
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095291400)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -56,6 +60,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri
 
 ## Yargıtay 3. HD 2024/3590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107659700)
+
 Davacı vekili; müvekkillerinin çocuğu olan davacı ...'ın 22.09.2013 tarihinde davalı şirkete ait Hastanede 28 haftalık ve 1.500 gr olarak dünyaya geldiğini, 80 gün küvezde kaldığını, 09.12.2013 tarihinde taburcu olurken ... bebeğin sağlıklı olduğu bilgisinin verildiğini ve bebeğin hastanede kaldığı süre boyunca herhangi bir şekilde göz muayenesinin yapılmadığını, 20.12.2013 tarihinde yapılan göz muayenesinde göz iltihabı teşhisi konularak evlerine gönderildiklerini, ... Üniversitesi Hastanesinin önerisi ile 25.12.2013 tarihinde ...
 
 …
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098420900)
+
 Davacılar vekili, murisleri ...’nın şiddetli baş ağrısı nedeniyle 28.03.2011 tarihinde davalının işletmekte olduğu hastaneye kaldırıldığını, burada çekilen beyin tomografisi sonucuna göre murisin beyninde sol tarafta kanama olduğu ve acilen ameliyata alınması gerektiği belirtilerek Göztepe Eğitim ve Araştırma Hastanesine sevkedildiğini, sevkedilen hastanede mevcut tomografi sonucuna itibar edilerek murisin ameliyata alındığını, ancak ameliyat esnasında kanamanın sol tarafta olmadığının tespit edilmesi üzerine kafatasının kapatıldığını ve yeniden çekilen tomografi ile kanamanın sağ tarafta olduğunun anlaşıldığını, ikinci kez ameliyata alınan hastanın iyileşemeyerek vefat ettiğini, hastane çalışanlarının gereken özen ve dikkati göstermediğini, hastanın ikinci ameliyata alınarak direnci kırıldığından ve mevcut kanamanın durdurulması geciktiğinden hayatını kaybettiğini ileri sürerek destekten yoksun kalma tazminatına karşılık şimdilik 10.000,00 TL, manevi tazminat olarak 10.000,00 TL olmak üzere 20.000,00 TL tazminatın vefat tarihinden işleyecek yasal faizi ile davalıdan tahsilini istemişlerdir.
 
 …
@@ -89,6 +97,8 @@ Kapatılan 13. Hukuk Dairesinin 29.01.2016 tarihli, 2016/29696 E., 2019/12880 K.
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/3418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107605400)
 
 Davacılar vekili; davacı ...'in, davalı hastanede 2010 yılında doğum yaptığını, gebelik takibinin de başından itibaren davalı hastanede davalı doktor tarafından yapıldığını, sık aralıklarla muayene olduğunu, daha önceki iki doğumunda da doğan çocukların anomaliler ile dünyaya geldiğini, davalının yapılan tüm muayene ve testler sonucunda bebekte bir sorun olmadığını söylediğini, ancak bebeğin holoproz sefali hastalığı ile dünyaya geldiğini ve bakıma muhtaç vaziyette hayatına devam ettiğini, bunun farkedilmeyerek davacının kürtaj hakkının elinden alındığını ileri sürerek; şimdilik 1.000,00 TL maddi, 150.000,00 TL manevi tazminatın davalılardan faiziyle birlikte tahsilini talep etmiştir.
 
@@ -110,6 +120,8 @@ O halde Mahkemece, bebekteki hastalığın yapılan testler sonucu belirlenip be
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114312600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -133,6 +145,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/3082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108909100)
+
 Davalı ... San. ve Tic.
 
 …
@@ -148,6 +162,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ka
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102844700)
 
 Davacılar vekili; müvekkili ...'in eşi ve diğer müvekkilerinin annesi olan ...'in davalı ...'nde kalp ameliyatı sonrası yoğun bakıma alındığını, iki üç saat kadar sonra da hastanın yoğun bakım ünitesinden çıkarılarak normal odaya alındığını, normal odada başka bir hasta ve hastanın ziyaretine gelmiş sekiz-on kişi civarında hasta yakını bulunduğunu, bu durumun müvekkillerince görevli kişilere iletildiğini, ancak gerekli özenin gösterilmediğini, hasta yakınlarının uyarılmadığını, ameliyattan birkaç gün sonra hastanın durumunun ağırlaştığını, durumu derhal ameliyatı yapan davalı doktor ...'a ilettiğini, müteveffanın iki adet kaburga kemiğinin kırıldığını ve yeniden ameliyata alınması gerektiğini söylediğini, müteveffanın ilk ameliyattan 4 gün sonra tekrar ameliyat edildiğini, iki saat yoğun bakımda tutulduktan sonra yine bir başka hasta ve hastanın birden fazla yakınlarının bulunduğu normal odaya alındığını, ikinci ameliyatın ardından da müvekkillerinin yine kendi imkanlarıyla dışarıdan tıbbi cihaz temin ettiğini, davalı doktorun ameliyattan birkaç gün sonra herşeyin yolunda olduğunu, bayram bitiminde 31.07.2014 tarihinde hastanın taburcu edilebileceğini söylediğini, 30.07.2014
 tarihinde müteveffanın durumunun ağırlaştığını, müvekkillerinin hastanın yoğun bakıma alınmasını istediğini ancak diğer davalı doktorun yaptığı muayene sonrası bayram nedeniyle yoğun bakımın kapalı olduğunu söylediğini, davalı doktorların defalarca aranmasına rağmen müdahale için gelmediklerini, bir buçuk saatlik çırpınma sonrasında hastanın müvekkillerinin gözü önünde vefat ettiğini, her iki doktorun ve hastanenin de vekalet görevlerini gereği gibi ifa etmediklerini, hastaya en zorunlu müdahalelerin dahi zamanında ve gereği gibi yapılmadığını ileri sürerek, müvekkillerinin uğradığı manevi zararın tazmini için her bir müvekkili adına 40.000,00 TL toplam 360.000,00 TL manevi tazminatın dava tarihinden işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -167,6 +183,8 @@ Somut uyuşmazlıkta dosya kapsamında yer alan tüm raporlarda; Adli Tıp Kurum
 
 ## Yargıtay 3. HD 2024/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104763600)
+
 Davalı ... vekili; davalının davacılardan ...'e uyguladığı tedavinin tıbbi ve deontolojik kaidelere uygun olduğunu, kusurlu ve hukuka aykırı bir fiilinin mevcut olmadığını, yapılan muayene, gözlem, teşhis, müdehale ve tedavi işlemlerin tıp biliminin gereklerine uygun olduğunu davaya konu edilen doğum süreci ile ilgili davalının kusurundan bahsedilemediğini, davaya konu edilen doğum süreci ile ortaya çıktığı iddia edilen zarar arasında tıbben nedensellik bağı mevcut olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -182,6 +200,8 @@ Hal böyle olunca, Mahkemece tam teşeküllü üniversite hastanelerinde görev 
 İlk Derece Mahkemesi kararının yukarıda yazılı gerekçeyle BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098358400)
 
 Davalı Antalya Deva Sağlık Hizmetleri A.Ş vekili; davacının ilk etapta müvekkili hastaneye ya da davalı doktora başvurmadığını, önce Antalya Eğitim ve Araştırma Hastanesine başvurduğunu ve ilk müdahale ve tanının bu hastanede yapıldığını, Antalya Eğitim ve Araştırma Hastanesinde tespit edilen kırığın alçıya alınması nedeniyle stabilizasyonun korunması için alçı çıkarılmadan kontrol grafisi çekildiğini, 28.07.2017 tarihinde müvekkili hastaneye ilk gelişinde 4. parmağındaki ağrıdan hekime bahsetmediğini, muayene formunda duvara vurdum beyanında bulunduğunu, Antalya Eğitim ve Araştırma Hastanesinde çekilmiş ve raporlanmış olan sol iki yönlü el grafisi raporunda da belirtildiği üzere davacının şikayete konu olan 4. parmakta bir patolojiye rastlanmadığını, davacının sol el 4. parmağındaki mevcut durum ile müvekkili hastanede yapılan işlemler arasında illiyet bağı kurulamayacağını savunarak davanın reddini istemiştir.
 
@@ -199,6 +219,8 @@ kavuşturulduğu anlaşılmakla davacı vekilinin temyiz itirazlarının reddi i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102816700)
 
 Davacı vekili; müvekkilinin gözlerinde yüksek değerde hipermetrop ve astigmat rahatsızlığı olduğunu, küçük yaşlarından itibaren gözlük ve lens kullandığını, davalı doktor tarafından muyane edildiğini, müvekkilinin davalı doktora aile geçmişinden ve diğer aile bireylerinin laser operasyonu olamadıklarından bahsederek, kendisine başarılı bir operasyon yapılıp yapılmayacağını sorduğunu, müvekkilinin 08.06.2013 tarihinde diğer davalı hastanenin Altunizade şubesinde davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası yapılan tespitlerde vaadedilenin aksine gözündeki rahatsızlığın düzelmediğini ve gözünün lens ya da gözlük ile de çözümlenmeyecek şekilde bulanık görüşe mahkum edildiğini, bunun akabinde müvekkilinin davalı doktora yeniden muayene olduğunu ve davalı doktorun da ameliyat neticesinin bu şekilde sonuçlandığını, bu sonuçtan üzüntü duyduğunu, ancak durumu düzeltmek için de elinden herhangi bir şey gelmediğini beyan ettiğini, bu surette müvekkilinin davalı hastanede meydana gelen ameliyat nedeniyle fayda görmediği ileri sürerek; ameliyat giderlerinin iadesini, ayrıca diğer ilave muayene, tetkik ve başarısız ameliyat nedeniyle telafisi güç manevi zarara da uğraması
 nedeniyle mesleki sorumluluk hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL maddi ve 150.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -220,6 +242,8 @@ Yargıtay(Kapatılan) 13 ncü Hukuk Dairesinin 19.12.2019 tarihli ve 2016/24615 
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 439 uncu maddesi gereğince ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089602500)
 
 Davacı vekili; müvekkilinin karın ve sırt ağrısı şikayeti ile davalı hastaneye müracaat ettiğini ve diğer davalı doktor tarafından 18.08.2015 tarihinde ameliyat edildiğini, ameliyattan sonra bir kısım sorunlar yaşamasına rağmen taburcu edildiğini ve bir süre sonra ağrılarının ve sorunlarının devam etmesi üzerine Ankara Üniversitesi Tıp Fakültesi Hastanesine müracaat ettiğinde vücudunda zehirlenme olduğu tespit edilerek ameliyat edildiğini, yoğun bakımda ve serviste kaldığını, uzun süre iyileşemediğini ve bu süre içinde başkalarının yardımı ile yaşadığını, tedavi masrafları yaptığını ve gelirinden yoksun kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 25.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 

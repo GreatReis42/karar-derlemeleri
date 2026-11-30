@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003752600)
+
 Davalılar vekili; davacının bir yıllık zamanaşımı süresi içinde dava açmadığını, hekimin kusuruna dayanan sorumluluğun temelinde en önemli şartının fiilin işlenmesinde failin kusurlu olması olduğunu, hekimin mesleki anlamda yeterliliğe sahip olduğunu, ...'a hasta ... adına uygulanacak tedaviye rızasını içeren 28.03.2008 tarihli biofeedback kabul formunda uygulanacak tedaviye dair bilgi verildiğini ve ...'ın hasta ... adına rızası alındıktan sonra tedaviye başlandığını, hastanın rızası dışında malvarlığında bir azalma olmadığını, uygulanan tedavi sonrasında tedavi bedelinin rızası ile ... Sağlık Ltd.
 
 …
@@ -35,6 +37,8 @@ zarar talebinin yerinde olduğu gerekçesiyle davanın kabulüne, 11.563,20 TL d
 Mahkeme kararında hukuk kurallarının somut olaya uygulanmasında bir isabetsizlik olmamasına göre davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005823500)
 
 Davacılar vekili; davacıların 17 yıldır felçli olan kardeşleri ... için, davalı doktor ...'ye başvurduklarını, onun da basit bir ameliyat ile ...'ı iyileştireceğini söylediğini, bunun üzerine doktora inanılarak 10.800,00 TL ücret ödenerek ameliyat edildiğini, ancak kardeşlerinin ameliyattan çıkamadığını, ceza kovuşturmasında temin edilen ATK raporunda bu gibi hastalara ameliyatın lüzumsuz ve faydasız olduğunun açıklandığını, bu nedenle doktor ... hakkında ceza soruşturması başlatıldığını, her iki davacının kardeşlerinin vefatı nedeni ile 100.000'er TL olmak üzere toplam 200.000,00 TL manevi tazminata karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla, usul ve yasaya uyg
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985780800)
 
 Davacılar vekili, müteveffa ...'in 27.11.2018 günü 23.30 saati civarında aşırı titreme ve üşüme şikayeti ile davalı şirketin işletmekte olduğu özel hastane acil servisine giriş yaptığını, müteveffanın sarkidoz hastası olduğu ve buna ilişkin streoid ilacı devamlı surette kullandığının bildirildiğini, davalı doktorun bilgileri göz ardı ederek kan ve diğer tahlilleri istemeden soğuk algınlığı teşhisi koyarak reçeteye bir adet serum yazdığını, şikayetler serumdan sonra da devam ettiğinden müvekkillerinin durumu bildirmeleri üzerine başka bir doktor tarafından iğne yapıldığını ve taburcu edildiğini, taburcu olurken de şikayetlerin devam ettiğini, şikayet olunan doktorun telkinleri nedeni ile ciddi bir durum olmadığını düşünüp vekil edenlerin eve döndüğünü, 12-14 saat sonra müteveffada bilinç kaybı, titreme ve konuşma bozukluğu yaşandığını, 112 acil servisten istenen ambulans ile ...
 
@@ -69,6 +75,8 @@ düzeltilerek yeniden hüküm kurulmasına karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/1785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919318700)
 
 İlk Derece Mahkemesi kararı davalı ... vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 09.05.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -89,6 +97,8 @@ Davalının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve k
 
 ## Yargıtay 3. HD 2022/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751020200)
+
 Davalı şirket; doğumun gerçekleştiği tarih ile davanın açıldığı tarih arasında haksız fiil için öngörülen iki yıllık zamanaşımı süresinin geçtiğini savunarak, davanın reddini istemiştir.
 
 …
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 3
 
 ## Yargıtay 3. HD 2021/13003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728085200)
+
 Davalı ... Özel Sağlık Hizmetleri A.Ş., davaya konu olayla ilgili yapılan suç duyurusu nedeniyle soruşturmanın devam ettiğini, bu durumun bekletici mesele yapılması gerektiğini, hastada doktor kusuru bulunmadığını, komplikasyon geliştiğini ve komplikasyon sonrası tedavilerin de sonuç vermediğini, hastaların ameliyatından önce aydınlatılmış yazılı onam belgeleri alındığını, davalı hastanenin ekipman ve teçhizat yönünden İzmir'in en iyileri arasında olduğunu savunarak, davanın reddini dilemiştir.
 
 …
@@ -119,6 +131,8 @@ Davalı ... Özel Sağlık Hizmetleri A.Ş., davaya konu olayla ilgili yapılan 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların tüm temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/6957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696695000)
 
 Davacı, her iki gözünde de ileri derece miyop şikayetiyle davalı şirketin işlettiği Özel hastaneye başvurduğunu, diğer davalı doktor tarafından muayene edildikten sonra 28.02.2011 tarihinde ilk operasyonun gerçekleştirildiğini, bu operasyondan sonra gözün retina kısmında yırtılma gerçekleştiğini ve ikinci bir operasyon geçirmek zorunda kaldığını, bu işlemler sonucunda gözünde iyileşme olmadığını aksine görme oranının daha da düştüğünü, davalı doktor ve özel hastanenin hatalı uygulamaları nedeniyle zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla ıslah ile birlikte 157.279,00 TL maddi 150.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -137,6 +151,8 @@ Davacının, dava ve ıslah dilekçesi birlikte değerlendirildiğinde, hüküm 
 
 ## Yargıtay 3. HD 2021/5775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691001400)
+
 Davacı, doğuştan sağ ayağın dış yan kısmında deformite bulunduğunu, genç kız olması ve yaşamında dış görünüşünü etkileyen ve üzerinde psikolojik baskı oluşturan bu durumu nedeniyle davalı şirketin işlettiği özel hastaneye başvurduğunu, diğer davalı doktorun ise bunun çok basit bir operasyon olduğunu, ayağındaki deformitenin düzeleceğini ve iki ay içinde hiçbir şeyi kalmayacağını belirttiğini, 29.08.2006 tarihinde ameliyat edildiğini, 1,5 ay rapor verildiğini, bu dönemi evde ayağının üstüne basmadan annesi ve ablasının yardımı ile ihtiyaçlarını karşılayarak geçirdiğini, üç ay sonra koltuk değnekleri ile evlerine 400 metre uzakta olan okuluna servis ile gidip gelmeye başladığını ancak doktorunun 2 ay sonra hiçbir şey kalmaz demesine rağmen ayağındaki ağrıların geçmediğini, ayaktaki deformitenin daha da arttığını, şikayetlerinin artarak devam etmesi üzerine başka bir doktor ile görüşüldüğünü ve yeni bir operasyon önerildiğini, davacının bir yıl aradan sonra tekrar aynı operasyonu geçirmek zorunda kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000 TL maddi, 50.000 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline
 karar verilmesini istemiştir.
 
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan hükmün da
 
 ## Yargıtay 3. HD 2020/5633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625646200)
+
 Davacı, sol kasığındaki ağrılar nedeni ile davalı doktor ...'ye müracaat ettiğini, karın bölgesindeki fıtık teşhisi ile diğer davalı hastanede 26.9.2005 tarihinde ameliyatının gerçekleştiğini, ancak kendisine söylendiğinin aksine lokal anestezinin yerine genel anestezi uygulandığını, ve diğer davalı kadın doğum uzmanı ...'in de ameliyata dahil edilerek miyomlarının patlatıldığının söylendiğini, diğer davalı ...'nin de sorumlu hemşire olduğunu, taburcu olduğunun ertesi gününden itibaren ağrılarının devam etmesi ve kusma ve bulantı olması nedeni ile davalılara müracaatlarının da sonuçsuz kaldığını ve dava dışı Özel Gelişim Hastanesi'ne acil olarak gittiğini ve 4.1.2006 tarihinde yapılan operasyon sonucu batın bölgesinde ameliyat bezinin unutulduğunun ortaya çıktığını ve bu nedenle iç organlarının çürümesi sonucu rahim ve yumurtalıklarının alındığını, kalın ve ince bağırsaklarının da bir kısmının alındığını, davalıların ceza davasında da kusurlu görülerek cezalandırılmalarına karar verildiğini, davalıların ciddi mesleki kusurları olduğunu ileri sürerek, 2005 yılından bu zamana çektiği sıkıntı ve ızdırapların, bozulan bedensel ve ruhsal sıkıntılarının dengesi için 100.000 TL manevi
 tazminat ile 100.000 TL maddi tazminatın 26.9.2005 tarihinden itibaren yasal faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -167,6 +185,8 @@ Bölge Adliye Mahkemesi'nce, istinaf talep eden davalılar ... ve Özel ... Hast
 SONUÇ: Yukarıda açıklanan 1. bent gereğince, davalıların tüm temyiz itirazlarının reddine, 2. bent gereğince temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646020400)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -184,6 +204,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün davac�
 
 ## Yargıtay 4. HD 2017/4711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386240100)
+
 Dava, kasten yaralama eylemine dayalı manevi tazminat istemine ilişkindir.
 
 …
@@ -200,6 +222,8 @@ Mağdurun manevi tazminat talep edebileceği birden fazla kimse bulunması halin
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 18/09/2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2017/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/299458700)
 
 Davacı, sol gözündeki görme zayıflığı nedeniyle davalı kliniğe müracaat ettiğini, davalı doktor tarafından sol gözünün 4 defa ameliyat edildiğini, ancak hatalı davranışlar nedeniyle sol gözünün görme yeteneğini kaybettiğini ileri sürerek, 5.000 TL maddi, 30.000 TL manevi tazminatın davalılardan tahsilini istemiştir.
 

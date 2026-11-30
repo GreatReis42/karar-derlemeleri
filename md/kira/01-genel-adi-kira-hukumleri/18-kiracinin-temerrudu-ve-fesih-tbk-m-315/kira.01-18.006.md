@@ -41,6 +41,8 @@ bulunmadığı" mahkemece kabul edilmiş ise de; 20.5.2000 tarihli yazılı söz
 
 ## Diyarbakır BAM 6. HD 2026/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234922300)
+
 6361 Sayılı Finansal Kiralama Kanunu'nun sözleşmenin ihlali başlıklı 31. maddesinde ''... (1) Kiralayan, finansal kiralama bedelini ödemede temerrüde düşen kiracıya verdiği otuz günlük süre içinde de bu bedelin ödenmemesi hâlinde, sözleşmeyi feshedebilir. Ancak, sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz. Bir yıl içinde sözleşmede yer alan kira bedellerinden üçünü veya üst üste ikisini zamanında ödememesi sebebiyle ihtara muhatap olan kiracılarla yapılan sözleşmeler kiralayan tarafından feshedilebilir. (2) Taraflardan birinin sözleşmeye aykırı harekette bulunduğu hâllerde, bu aykırılık sebebiyle diğer tarafın sözleşmeyi devam ettirmesinin beklenemeyeceği durumlarda sözleşme feshedilebilir. (3) Kiracı ve kiralayan arasında finansal kiralama sözleşmesi ile ilgili ihtilaflarda, mahkemece finansal kiralama konusu malın ihtiyati tedbir kararı alınarak kiralayana veya üçüncü bir kişiye bırakılması durumunda kiralayan, mahkemeye malın rayiç değeri kadar teminat yatırmak suretiyle mal üzerinde tasarruf edebilir.
 Şu kadar ki; sözleşmenin feshinin haksız olduğuna karar verilmesi hâlinde kiralayan, kiracının zararını tazminle yükümlüdür. ...'' hükmü bulunmaktadır.
 
@@ -105,8 +107,6 @@ Bu haliyle, davacının son teklifle ilgili olarak davalı ve dava dışı mülk
 "Sözleşmede ödeme günü veya süresi belirtilmemişse veya belirtilen süre beşinci fıkraya aykırı ise, borçlu aşağıdaki sürelerin sonunda ihtara gerek kalmaksızın mütemerrit sayılır ve alacaklı faize hak kazanır: a) Faturanın veya eş değer ödeme talebinin borçlu tarafından alınmasını takip eden otuz günlük sürenin sonunda, b) Faturanın veya eş değer ödeme talebinin alınma tarihi belirsizse mal veya hizmetin teslim alınmasını takip eden otuz günlük sürenin sonunda..." düzenlemesi yer almaktadır. Somut olayda; alacağın dayanağını oluşturan 13.12.2017 tarihli faturanın, davalı tarafa 19.12.2017 tarihinde tebliğ edildiği, TTK 1530/4.a maddesi uyarınca faturanın borçlu tarafından alınmasını takip eden 30 günlük sürenin sonunda temerrüt oluşacağı gözetildiğinde faiz başlangıç tarihinin 19.01.2018 olduğuna karar vermek gerekmiştir.
 
 ## Konya BAM 6. HD 2023/484 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915593900)
 
 6361 sayılı Yasa'nın 31. maddesinde '' 1) Kiralayan, ... bedelini ödemede temerrüde düşen kiracıya verdiği otuz günlük süre içinde de bu bedelin ödenmemesi hâlinde, sözleşmeyi feshedebilir. Ancak, sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz. Bir yıl içinde sözleşmede yer alan kira bedellerinden üçünü veya üst üste ikisini zamanında ödememesi nedeniyle ihtara muhatap olan kiracılarla yapılan sözleşmeler kiralayan tarafından feshedilebilir.
 

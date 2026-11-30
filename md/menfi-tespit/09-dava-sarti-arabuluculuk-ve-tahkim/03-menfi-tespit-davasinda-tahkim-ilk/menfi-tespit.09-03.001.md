@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/1054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570946800)
+
 Davalı, diğer hissedarlarla birlikte takip miktarından müteselsilen sorumlu olan davacının, iş bu davayı açmakta hukuki yararının bulunmadığını savunarak, davanın reddini dilemiştir.
 
 Mahkemece, “davalı avukatın, toplam sekiz kişi hakkında 2.800.000,00 TL üzerinden müteselsilen tahsil talepli icra takibi başlatması üzerine, davacının, takibe itiraz etmemekle, bu tutar üzerinden müteselsil sorumluluğu kesinleştiği halde, fazlaya ilişkin haklarını saklı tutmaksızın borcun 1/8 tutarı olan 350.000,00 TL üzerinden borçlu olmadığının tespiti istemiyle dava açtığı, bu durumda davacının, dava etmediği ve fazlaya ilişkin talep hakkını saklı tutmadığı için icra takibinden arta kalan (2.800.000,00-350.000,00 TL) 2.450.000,00 TL daha ilave borcu bulunduğundan, 350.000,00 TL nedeniyle borçlu olmadığı tespit edilse bile bu miktarın, itiraz etmediği alacak kesimini karşılamadığı gerekçesiyle davacının dava açmakta hukuki yararının bulunmadığı” belirtilerek, davanın hukuki yarar yokluğu nedeniyle reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
@@ -40,6 +42,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararı
 …
 
 ## Yargıtay HGK 2007/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
 
 Taraf vekilleri ve Hakem Heyetini oluşturan hakemlerce imzalanan görev belgesinin 10.sayfasının “Dava ve Mukabil Davada Tatbik Edilecek Usul” başlıklı bölümünde Verilecek hakem kararına karşı Kanun yolunun 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerince icra edileceği belirtilmiştir. Taraflar Hakem Kurulu kararına karşı 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerine göre Kanun yoluna gitmekte anlaştıklarından yeni düzenleme nedeni ile de HUMK.516 vd. maddelerin olayda uygulama olanağı bulunmamaktadır. Bunun sonucu olarak olayda Milletlerarası Tahkim Kanununun uygulanması gerekir.
 
@@ -64,6 +68,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilin
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -83,6 +89,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204745700)
+
 Davacı vekili; davacı şirketin, davalı Kurum ile Sağlık Hizmeti Satın Alım Sözleşmesi imzaladığını, davalı Kurumun 06.02.2015 tarihli yazısıyla; 17.10.2014 tarihli inceleme raporuna istinaden, Kuruma 561.490,96 TL alacak ve 173.177,90 TL işlemiş faiz olmak üzere toplam 734.668,86 TL borcu bulunduğu ve bu borcun Kurum nezdindeki alacaklarından mahsup yoluyla tahsil edildiğinin bildirildiğini, 2012 yılına ait örnekleme yöntemi ile seçilen tedavi faturalarının ödendiği halde aradan iki yıl geçtikten sonra bazı sağlık hizmetlerinin ve kullanılan malzemelerin usulsüz bir şekilde fatura edildiğinden bahisle, borç çıkarılmasının hukuka aykırı olduğunu ileri sürerek; davalı Kurum tarafından yaratılan muarazanın meni ile alacağından haksız şekilde mahsup edilen 734.668,86 TL'nin davalı Kurumdan tahsilini talep etmiştir.
 
 …
@@ -100,9 +108,13 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 371. madde
 
 ## Yargıtay 3. HD 2025/3050 K.
 
-Yargıtay 3. Hukuk Dairesinin 06.11.2023 tarihli ve 2023/42932 E., 2023/3078 K. sayılı ilamının ilgili kısmı; "Dava dosyasının incelenmesinde; dava konusu uyuşmazlığın taraflar arasında imzalanan Toplum Yararına Proje kapsamında başka bir işte sigortalı olarak çalışmayan dava dışı Ahmet Karataş'ın 25.09.2020 tarihinde istihdam edilmesinden sonra, 05.05.2021 tarihinden itibaren sigortalı başka bir işte çalışması nedeniyle yersiz olarak ödeme yapılan 7.596,22 TL'nin iadesine ilişkin talep bakımından borçlu olmadığının tespiti istemine ilişkin olduğu, 3533 sayılı Kanun kapsamında kaldığı, uyuşmazlığın aynı Kanun'un 4. maddesi gereğince Asliye Hukuk Mahkemesince (hakem sıfatıyla) Hukuk Mahkemelerinde görevli en Yüksek Dereceli Hakim ya da Mahkeme başkanı tarafından çözülmesi gerektiği, görev hususunun kamu düzenine ilişkin olduğu anlaşılmaktadır.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155980700)
+
+Yargıtay 3. Hukuk Dairesinin 06.11.2023 tarihli ve 2023/42932 E., 2023/3078 K. sayılı ilamının ilgili kısmı; "Dava dosyasının incelenmesinde; dava konusu uyuşmazlığın taraflar arasında imzalanan Toplum Yararına Proje kapsamında başka bir işte sigortalı olarak çalışmayan dava dışı ...'ın 25.09.2020 tarihinde istihdam edilmesinden sonra, 05.05.2021 tarihinden itibaren sigortalı başka bir işte çalışması nedeniyle yersiz olarak ödeme yapılan 7.596,22 TL'nin iadesine ilişkin talep bakımından borçlu olmadığının tespiti istemine ilişkin olduğu, 3533 sayılı Kanun kapsamında kaldığı, uyuşmazlığın aynı Kanun'un 4. maddesi gereğince Asliye Hukuk Mahkemesince (hakem sıfatıyla) Hukuk Mahkemelerinde görevli en Yüksek Dereceli Hakim ya da Mahkeme başkanı tarafından çözülmesi gerektiği, görev hususunun kamu düzenine ilişkin olduğu anlaşılmaktadır.
 
 ## Yargıtay 6. HD 2025/2795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176481500)
 
 Davacı vekili dava dilekçesinde; davaya konu hakem kurulu kararın HMK' nın 349/ğ maddesine aykırı olduğunu, karar ile ihale sonrası imzalanan 28.09.2017 tarihli Uygulama Sözleşmesinin 37. maddesinin (g) bendi gereği Teklif Verme Şartnamesinin bir parçası olan ve sözleşmeyle birlikte uygulanması zorunlu olan EK:4 Teknik Değerlendirme Tablosunun yok sayıldığını, bu durumun ise ihaleye katılan diğer tüm isteklilerin ve sonuç olarak da kamunun haklarının gaspı sonucunu doğurduğundan kamu düzenine aykırılık teşkil etmekte olduğunu öne sürerek hakem heyeti kararın iptaline karar verilmesini talep etmiştir.
 
@@ -122,6 +134,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/1581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163670200)
+
 Davacı vekili; davalının icra takibine dayanak gösterilen 17.07.2019 tarihli danışmanlık sözleşmesine taraf olmadığını, işbu danışmanlık sözleşmesinin dava dışı ... Menajerlik Danışmanlık Tic.Ltd.Şti. ile müvekkili arasında imzalandığını, davalı takibe dayanak sözleşmede taraf sıfatını haiz olmadığından alacaklı olamayacağını, danışmanlık sözleşmesinde, 25.11.2021 vadeli 50.000 Euro danışmanlık ücretinin ödenmesinin Kulüp tarafından opsiyon kullanılması şartına bağlandığını, müvekkili ile dava dışı ...
 
 …
@@ -139,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 10. HD 2024/12802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116896700)
+
 Davalı/birleşen davacı Kurum vekili cevap dilekçesinde; Kurum işlemlerinde hata bulunmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -150,6 +166,8 @@ Ancak, yapılan inceleme ve araştırma hüküm kurmaya elverişli değildir. Ma
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/3251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041093600)
 
 Davacı vekili dava dilekçesinde; davalının keşide ettiği 55.000,00 TL ve 60.000,00 TL bedelli iki adet çeki dava dışı ...’ya teslim ettiğini, bu kişinin bankaya ibrazında çeklere karşılıksızdır şerhi düşüldüğünü, arka yüzlerinde müvekkilinin cirosu olmadığından ...’nın takip başlattığını, davalının mündemiç hak sahibi ...’nın olmadığı gerekçesiyle takipleri iptal ettirdiğini, Bakırköy 3. Asliye Ticaret Mahkemesinin 2014/328 E., 2016/207 K. sayılı kararında davalının ...’ya borçlu olmadığı tespit edilmişse de borcun yokluğunun değil var olan bir borcun takip hukukundan kaynaklanan prosedürlere uyulmadığı gerekçesiyle takibin iptal edildiğini, zira davalının ...’ya değil müvekkiline borçlu olduğunu, davalının anılan çekleri dava dışı ... Oto.
 
@@ -169,6 +187,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018976500)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; hakem kararının incelenmesinde tarafların da talebi ile tahkim başvurularının tek dosya altında birleştirildiği, davalı-davacı konumunda bulunan davacı şirketin cevap dilekçesinde "Comsa'nın iddialarına karşı talep ve karşı taleplerimiz" başlığı altında "sözleşmelerin gözden geçirilmesi ve uyarlanması konusunda talep ve karşı talepler" başlığı ile iddiaları ve savunmalarının açıklandığı, tahkim yargılama süreci, davalının ayrıca cevap dilekçesi sunma talebi veya bu yönde yapılmış itirazının olmadığı gibi, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15 inci maddesinin (f) bendi uyarınca; iddia edilen hususun kararın esasına etkili olması koşulunun somut olay yönünden gerçekleşmediğinin anlaşıldığı, davacının tüm talepleri hakkında tek hakem tarafından karar verilmiş olmakla bu iptal sebebinin de yerinde olmadığı, tahkim ilk itirazı esasa ilişkin bir itiraz olmadığından tahkim itirazı ile red edilmiş olan menfi tespit davasının kesinleşmesinin senetlerin kambiyo senedi mi yoksa teminat senedi mi olduğu hususunu etkilemesi sözkonusu olamayacağına göre bu yöne ilişkin iptal sebeplerinin de yerinde görülmediği,
 hakem kararının kamu düzenine aykırı olup olmadığının denetlenmesinin, esasa ilişkin hakemlerin doğru karar verip vermediğinin denetlenmesi anlamına gelmeyeceği, kamu düzenine aykırılık tespit edilmediği, tahkim şartının geçerli olduğu, hakemin tüm talepler hakkında karar verdiği, böylece tek hakem kararının iptalini gerektiren bir yön bulunmadığı, kararın icrasının bu davanın açılması ile kendiliğinden durduğu gerekçesiyle; davanın reddine, tedbir talebi hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -178,6 +198,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964653400)
+
 Taraflar arasında, İlk Derece Mahkemesinde görülen hakem heyeti kararına itiraz davasında davanın kısmen kabulüne, Yeşilyurt İlçe Tüketici Hakem Heyetinin 24.07.2020 tarih ve 017920200002948 sayılı kararının “Tüketicinin 07.12.2019 tarihli fatura gereği Evkur Alışveriş Merkezleri Tic. A.Ş.’ye 5.171,96 TL borçlu olduğu ve bakiye 2.266,03 TL için borçlu olmadığının tespitine,” şeklinde düzeltilerek onanmasına, fazlaya ilişkin talebin reddine, 16.11.2019 tarihli tüketici finansman sözleşmesinin iptaline, karar verilmiştir.
 
 …
@@ -185,6 +207,8 @@ Taraflar arasında, İlk Derece Mahkemesinde görülen hakem heyeti kararına it
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz istemlerinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/3483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790498400)
 
 Davacı vekili; davalı tarafından aleyhine Konya 2. İcra Müdürlüğü'nün 2020/1391 E. sayılı dosyası ile muris ...'a ait banka borcu dayanak gösterilmek suretiyle ilamsız takip başIatıldığını, muris ...'un 18/05/2019 tarihinde vefat ettiğini, Cihanbeyli Sulh Hukuk Mahkemesi'nin 2019/326 E. sayılı dosyası ile mirası reddettiğini, dolayısıyla takip tarihinde mirasçı sıfatının bulunmadığını, ancak borçlu olmadığı bir parayı haciz baskısı altında ödemek zorunda kaldığını, uyuşmazlığın çözümü için 06/02/2021 tarihinde ...İlçe Tüketici Hakem Heyeti'ne başvuru yaptığını, hakem heyetinin görevsizlik kararı verdiğini ileri sürerek ...İlçe Tüketici Hakem Heyeti'nin 25/02/2021 karar tarihli kararının iptali ile ödemiş olduğu 3.100.-TL'nın ödeme tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -199,6 +223,8 @@ Dava menfi tespit ve istirdat istemine ilişkin olup, davacı taraf öncelikle T
 SONUÇ: Yukarıda açıklanan nedenlerle, Adalet Bakanlığı’nın 6100 sayılı HMK'nın 363. maddesine dayalı kanun yararına bozma isteğinin kabulü ile hükmün sonuca etkili olmamak üzere kanun yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/12882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715947000)
 
 Davacı, Eskişehir 1.
 

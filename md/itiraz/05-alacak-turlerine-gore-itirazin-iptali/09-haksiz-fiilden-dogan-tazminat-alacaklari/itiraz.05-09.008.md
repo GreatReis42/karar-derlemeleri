@@ -33,11 +33,13 @@ toplamda 4.010,50 TL / 5,8008=691,37 USD ödeme yapıldığı belirtilmiş olup,
 
 ## Adana BAM 9. HD 2026/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203717500)
+
 Davacı vekili dava dilekçesi ile; müvekkili şirkete sigortalı bulunan ... San. Ve Tic.
 
 …
 
-Davalı Eyüp Düşen vekili cevap dilekçesi ile; müvekkili ile ... San.
+Davalı ... vekili cevap dilekçesi ile; müvekkili ile ... San.
 
 …
 
@@ -75,6 +77,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 12. HD 2026/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204452700)
+
 İLK DERECE MAHKEME KARARI :
 Mahkemece; davacının sigortalısı dava dışı firmanın Rusya'daki alıcı firmaya sattığı taze kiraz emtiasının, davalı taşıyan tarafından taşındığı, indirme sırasında kirazlarda hasar bulunduğunun tespit edildiği, emtianın %72,5’lik kısmının çöp durumda, %16,2’lik kısmı sınıf dışı hasarlı, %11,3’lük kısmı sağlam olduğu, sağlam olan emtianın Rusya pazarında paraya çevrildiği, 7.894,75-TL'nin ve muafiyet tutarının düşülmesi ile hasar bedelinin davacı tarafından sigortalısına ödendiği, davaya konu sevkiyat evraklarına yükleme sırasında üründe yüklemeden kaynaklı oluşabilecek uygunsuzlukla ilgili bir not düşülmediğinden ürünlerin taşıyıcıya tam ve sağlam teslim edildiği, teslimat sırasında fark edilen hasardan davalı taşıyıcının ... m.17/1 gereği sorumluğu olduğu, hasarın ısının seyir boyunca düzensiz olması nedeniyle meydana geldiği, davacı sigorta şirketi tarafından ödendiği belirtilen 154.818,54-TL zararın kadri maruf olduğu, tazminat alacağı yabancı para cinsinden olması nedeniyle yıllık %5 oranında faize uygulanabileceği, alacağın likit olmadığı gerekçesiyle davanın kısmen kabulüne, davalının itirazının kısmen iptali ile, takibin 154.818,54-TL asıl alacak, üzerinden devamına, alacağa
 takip tarihinden itibaren yıllık %5 faiz işletilmesine, fazlaya ilişkin istemin reddine, icra inkar tazminatı talebinin reddine karar verilmiştir.
@@ -84,6 +88,8 @@ takip tarihinden itibaren yıllık %5 faiz işletilmesine, fazlaya ilişkin iste
 Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2026/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203223200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin yıllardır aynı yerde faaliyetlerini yürüttüğünü, hiçbir kontrolde kaçak elektrik kullanımına rastlanılmadığını, tüketimine göre yüksek faturalar ödediğini, dava dilekçesinde belirtilen elektromanyetik cihazı müvekkilinin koymadığını, ayrıca söz konusu cihazın ne olduğunu, gerçekten elektrik sayacını uyutup uyutmadığını da bilmediğini, konu ile ilgili bilirkişi raporunun alınmasının gerektiğini, ceza miktarının hesaplamaya göre oldukça yüksek olduğunu, usulüne uygun hesaplama yapılmadığını, ihtilafsız kullanımın tespitinin gerektiğini, eğer tespitin olmaması halinde bir önceki yılın aynı dönemindeki fatura miktarının ihtilafsız kullanım olarak kabulünün gerektiğini, ihtilafsız kullanım tespit edildikten sonra ödenen faturalardaki kullanım miktarı ile ihtilafsız kullanım miktarı arasındaki farkın kaçak kullanım miktarı olarak belirlenebileceğini belirterek, davanın reddini, davacı aleyhine %40 kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -97,10 +103,14 @@ KARAR: Mahkemece "...Somut uyuşmazlıkta taraflar arasındaki uyuşmazlığın 
 
 ## İstanbul BAM 3. HD 2026/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200266600)
+
 Ayrıca birleşen davada hükme esas kök ve ek bilirkişi raporunda takipte gecikme zammının 6183 sayılı Amme Alacaklarının Tahsiline yönelik faiz hükümleri baz alınarak hesaplandığı belirlenmiştir.Asıl alacak tutarına esas belirlenen tutara ilişkin söz konusu faturanın son ödeme tarihinden takip tarihine kadar belirlenecek sürede işlemiş faizin avans faizi olarak hesaplanması,sonrasında belirlenecek işlemiş faizin KDV si de hesaplanarak hüküm kurulması gerekirken ,olayda uygulama yeri bulunmayan 6183 sayılı yasa hükmüne göre hesaplanan gecikme zammı ve faizin KDVsine göre yapılan hesaplamanın hatalı olduğu anlaşılmıştır.Bu doğrultuda birleşen davada faiz oranı ve işlemiş faiz ile faizin KDVsi açısından verilen karar usul ve hukuka uygun bulunmamış, birleşen davada davalının istinaf talebi yerinde görülmüştür.Bununla birlikte birleşen davada davacı ... istnafı yönünden ise ;kaçak elektrik kullanımı haksız fiil olduğundan icra inkar tazimnatı koşullarının oluşmadığı,ancak ;şirket yönetici ve ortağı diğer davalının da tüzel kişinin organı niteliğindeki yöneticilerin, tüzel kişi adına ve yararına işledikleri haksız fillerden dolayı zarar gören üçüncü kişilere karşı TBK madde 41 ve TMK
 madde 50/3 uyarınca haksız fiil faili olarak sorumlu tutulması gerektiği, tüzel kişinin ve organlarının sorumluluğun türünün Borçlar Kanununun 51. maddesi hükmünde düzenlenen zincirleme (müteselsil) sorumlu olmasına rağmen,birleşen davada diğer davalı ... hakkında davanın kabulü yerine pasif husumetten reddi usul ve hukuka uygun bulunmadığından ,birleşen davada davacı ...'ın buna yönelik istinafı da kabul edilmelidir. Buna göre, asıl davada istinaf talebi incelenmeksizin,sadece birleşen davada tarafların istinaf talebinin kabulü ile birleşen davadaki tüm davalılar hakkındaki kararın HMK 353/1-a-6 maddesi gereği kaldırılmasına, yeniden yargılama yapılmak üzere dosyanın ilk derece mahkemesine geri gönderilmesine karar verilmesi gerekmiştir.
 
 ## Adana BAM 3. HD 2026/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195979900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, Davacının talep edebileceği sürekli iş göremezlik zararının bulunmadığı ve geçici iş göremezlik zararınına ilişkin olarak Sigorta Tahkim Komisyonunun ... tarihli ... karar sayılı tahkim dosyasına istinaden halihazırda tarafına ödeme yapılmış olduğundan davanın reddine karar verilmiştir.
 
@@ -123,10 +133,14 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 37. HD 2026/687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202633400)
+
 İstanbul 32. Asliye Hukuk Mahkemesince, "...istikrar kazanmış Yargıtay içtihatları ile 2560 sayılı Kanun ve 6102 sayılı TTK'nın 16/1 maddesi gereğince davalı...'nin tacir sayıldığı, davacı şirketin de sermaye şirketi olduğu, tarafların tacir oldukları görülmekle uyuşmazlığın tarafların ticari işletmesiyle ilgili hususlardan doğduğu..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 2. Asliye Ticaret Mahkemesi ise, "... davacı sigorta şirketine sigortalı yerin konut olduğu, işyeri olmadığı, davacı sigorta şirketinin dava dışı sigortalısının haklarına halef olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir.Yargıtay İçtihadı Birleştirme Genel Kurulunun, 3 Temmuz 1944 tarih ve 5746 sayılı Resmî Gazetede yayımlanan 22.3.1944 tarih ve 37 E.- 9 K. sayılı kararında, "sigortacının sorumlu kişi aleyhine açacağı dava sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir.
 Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde içtihadda bulunmuştur.Bu nedenle uygulamada, sigorta rücu davalarının, TTK 1472. maddeden kaynaklanmış olması nedeniyle halefiyet ilkesi dikkate alındığında, davanın sigortalı ile zarar sorumlusu arasındaki ilişkiye göre görevli mahkemenin belirlenmesi gerektiği kabul edilmektedir. Bir başka ifadeyle sigortalı ile zarar sorumlusu arasındaki dava, ticari dava niteliğinde ise davaya ticaret mahkemesinde bakılacak, böyle değilse yani esas uyuşmazlık ticari nitelikte değilse böyle bir dava da ticaret mahkemesi görevli olmayacaktır.Dava, "Konut Paket Sigorta Poliçesi" ile sigortalı konutta, ... 'ye ait ana hat borusunun patlaması sonucu suların sirayeti nedeniyle meydana gelen hasarın, TTK'nın 1472. maddesinden kaynaklı halefiyet hakkına dayalı olarak davalı...'den rücuen tahsili(itirazın iptali yoluyla) istemine ilişkindir. Sigortalanan yer konut niteliğinde olup sigortalı da tacir olmayıp gerçek kişi olduğuna göre haksız fiilden kaynaklı davaya bakmak görevi asliye hukuk mahkemesine ait bulunmaktadır.
 
 ## İstanbul BAM 3. HD 2026/686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203205500)
 
 Davalılar vekili cevap dilekçesinde özetle; kabul etmemekle beraber davacının bir alacağı var ise bu alacağı diğer müvekkili .... Ltd.
 
@@ -135,6 +149,8 @@ Davalılar vekili cevap dilekçesinde özetle; kabul etmemekle beraber davacın�
 Mahkeme, asıl alacak yönünden; bilirkişinin ek-2 raporundaki hesp hatası düzeltilerek temerrüt ve takip tarihi tespit edilen asıl alacak tutarı 33.911,66 TL'ye işlemiş avans faizinin 23.691,24 TL olduğu, bunun KDV'sinin ise 4.264,42 TL olduğu, 29/08/2024 tarihi itibariyle davacının alacağının 61.867,32 TL olduğunun mahkemece hesaplandığı, davalı tarafça savcılık aşamasında yapılan 40.868,67 TL ödeme düşüldüğünde, davacının 29/08/2024 tarihi itibariyle bakiye 20.998,65 TL asıl alacağı kaldığı, takip tarihi itibariyle ise; 33.911,66 TL asıl alacak, 19/11/2021-03/12/2021 arası 217,87 TL işlemiş faiz ile 39,21 TL faizin KDV'si yönünden davacının haklı olduğu, bu suretle toplam değer olan 34.168,74 TL yönünden davacının haklı olduğu, ( 34.168,74 - 20.998,65) 13.170,09 TL yönünden davanın konusuz kaldığı, kullanımın haksız fiil niteliğinde olduğu, bu nedenle alacağın likit olmadığı gerekçesi ile;
 
 ## İstanbul BAM 3. HD 2026/683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203212500)
 
 Davacı vekili dava dilekçesinde özetle; "Müvekkili ... ... Limited Şirketinin, Merkez Mahallesi, ...Caddesi No:...
 
@@ -156,9 +172,13 @@ Somut dava dosyasında: dava dışı ... Kömür Sanayi ve Ticaret A.Ş ile dava
 
 ## Sakarya BAM 5. HD 2026/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203456600)
+
 Somut olayda; dava konusu trafik kazasından kaynaklı uğranılan araç kiralama bedeli zararının davalıdan tahsiline yönelik yapılan icra takibine itirazın iptali talebi olup, dava konusu uyuşmazlığın mutlak ticari dava olmayıp haksız fiile yönelik olduğundan, davacı tarafın tacir, davalının potansiyel vergi mükellefi kaydı bulunduğundan ve tacir olmadığından HMK 2 Madde uyarınca genel hükümlere göre Asliye Hukuk Mahkemesi görevli olduğundan, Bu nedenlerle; Kaynarca Asliye Hukuk Mahkemesinin yargı yeri olarak belirlenmesi karar vermek gerekli ve yerinde görülmüştür.
 
 ## İzmir BAM 4. HD 2026/659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199352000)
 
 Davalı vekili cevap dilekçesinde özetle; davalıların kusurlu olmadığını, tarafların kusur oranının tespiti, davacı tarafın gerek ZMMS gerekse kasko sigortalarının olup olmadığının tespiti ile bu kaza sonrası ikame araç kullanıp kullanmadığının araştırılmasını ve yine bu hususun Türkiye Sigorta ve Reasürans Şirketleri Birliği'nden sorulması, davacıya ait aracın 21 gün tamirde kalmasının mümkün olmadığı, dava konusu yapılan aracın onarım süresini gösteren bir belge de dava dosyasına sunulmadığı, davacı tarafın tamir süresi boyunca hiçbir kazanç sağlayamadığını ve kaybettiği kazanç miktarının 31.499,34 TL olduğunu ileri sürdüğünü, aracın tamiri için makul süre belirlenmesi ve sonrasında da aracın günlük kira bedelinin belirlenmesi gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -176,6 +196,8 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf iste
 
 ## İstanbul BAM 45. HD 2026/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208256000)
+
 DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE:Dava, trafik kazası sonucu maluliyet nedeniyle uğranılan zararın ... Poliçesi kapsamında tazmini istemine ilişkindir.Davaya konu Mersin 4. İcra Dairesi'nin .... sayılı dosyası incelendiğinde; takip alacaklısının ..., borçlularının ise ... A.Ş. olduğu, 109.000,00 TL asıl alacak ve 7.166,75 TL işlemiş faiz olmak üzere toplam 116.166,75 TL üzerinden 25.02.2015 tarihinde başlatılan icra takibinde Sigorta Tahkim Komisyonunun 2014/E.4949.23 ve 2014/4507 K. Sayılı 10.12.2014 tarihli kesinleşmiş ilamı, Mersin ... Noterliğinin 26.01.2015 tarih ve ... nolu ihtarnamesi borcun sebebine dayanıldığı, ödeme emrinin takip borçlusuna tebliğ edildiği, 04.03.2015 tarihinde yetkiye ve borca itiraz edildiği, alacaklı tarafından yetki itirazının kabul edilerek dosyanın İstanbul İcra Dairesine gönderildiği, İstanbul 4. İcra Dairesi'nin .... sırasına kaydedilen dosyada ödeme emrinin 07.05.2015 tarihinde tebliğ edildiği, 11.05.2015 tarihinde borca itiraz edildiği, 2004 sayılı İcra İflas Kanununun 67 nci maddesinin birinci fıkrası uyarınca 1 yıllık hak düşürücü süre içinde itirazın iptali davasının açıldığı tespit edilmiştir.Davalı şirket (önceki ünvanı ...
 A.Ş.) tarafından 25/08/2011-25/08/2012 dönemine ait ... numaralı ... ... Poliçesi ile sigortalı ... A.Ş.'nin sakatlanma ve ölüm (koltuk başına) 125.000,00 TL ve tedavi giderleri (koltuk başına) 125.000,00 TL üzerinden teminat altına alınmıştır. Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nin 22.07.2014 başvuru tarihli 2014/E.4949.23 sayılı, 10.12.2014 karar tarihli 2014/4507 K. sayılı dosyası incelendiğinde; başvuranın ..., sigorta kuruluşunun ... A.Ş. olduğu, 19.06.2012 tarihli kazada yaralanma nedeniyle ... Poliçesine istinaden tazminat ödemesine ilişkin talebin kabulü ile 16.000,00 TL maddi tazminatın 07.06.2014 tarihinden işleyecek yasal faizi ile birlikte ödenmesine, başvuru sahibinin teminat limitinin geri kalan kısmını talep etmekte muhtariyetine dair Sigorta Tahkim Komisyonuna 10 gün içinde itiraz yolu açık olmak üzere karar verildiği, kararın taraflara bildirildiği anlaşılmıştır. Dairemiz kararından sonra ... Başkanlığı'ndan aldırılan 10.12.2025 tarihli raporda:"25.03.2004 tarihli ... ...
 Sigortası Genel Şartları içeriğinde bulunan arıza listesinde kişiye trafik kazası sonucu yaralanması ile ilgili olarak konulan tanının doğrudan karşılığı bulunmamakla durumuna en uygun arıza türü seçilerek takdir kullanılmasının uygun olduğu değerlendirildi.
@@ -185,6 +207,8 @@ Sigortası Genel Şartları içeriğinde bulunan arıza listesinde kişiye trafi
 Davacı vekili ve davalı vekilinin istinaf başvurularının ayrı ayrı KABULÜ ile, İstanbul 9. Asliye Ticaret Mahkemesi'nin 03/03/2026 tarihli 2025/153 E. 2026/134 K. sayılı kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206013800)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ait aracın davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olduğunu, 15.09.2019 tarihinde davalı sigortalıya ait aracın yayaya çarpması neticesinde üçüncü kişiye ödenen tazminatların davalı sigortalıya rücu etmek amacıyla Ankara 2.
 
@@ -214,6 +238,8 @@ Tüm bu açıklamalar ışığında bilirkişi raporunda belirtildiği üzere ku
 HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2026/611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201924900)
 
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda:Dava, kasko sigorta poliçesi ile sigortalı aracın, trafik kazasında hasara uğraması nedeniyle dava dışı sigortalısının zararını ödeyen sigorta şirketinin 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesi uyarınca ödediği tazminatın rücuen tahsili için başlatılan takibe itiraz üzerine itirazın iptali istemine dayanmaktadır.Dosya kapsamında bulunan trafik polislerince düzenlenen tutanak içeriğinden; 14/03/2018 tarihinde saat 20.35 sularında, Gaziantep ...... İlçesi,....mah. ....
 Caddesinde 3 şeritli bölünmüş karayolunda sürücü ...'nın sevk ve idaresindeki ... plakalı aracı ile orta şeritte seyir halindeyken aracının sol ön yan kısımlarına (kendi beyanına göre) tehlikeli şekilde şerit değiştirerek sollama yapan ... plakalı arcın çarptığı ve kaza mahallinde durmayarak ayrıldığı ve kazanın bu şekilde meydana geldiği anlaşılmıştır.İlk Derece Mahkemesince makine mühendisi bilirkişisinden alınan 11/11/2021 tarihli raporunda, kaza mahallini terk eden ... plakalı araç sürücüsünün KTK 46/C-54/A/3 - 84/f ve KTK 94A/c- 103/a/3- 157/a/6 maddelerine aykırı hareketi nedeniyle kazanın meydana gelmesinde %100 oranında kusurlu olduğunun tespit edilmiştir.Somut olayda kaza sonrasında kaza tespit tutanağı tutulmadığı dava dışı ... plakalı araç sürücüsünün kazanın akabinde aynı gün emniyete giderek beyanda bulunduğu ve şahsın beyanına göre kaza tespit tutanağı düzenlendiği, beyanında kazaya karışıp kaza mahallinden ayrılan aracın ... plakalı beyaz renkli ... marka araç olduğunu bildirdiği, davalının davaya cevap vermeyerek davayı inkar ettiği, haksız fiile dayalı tazminat davalarında ispat külfetinin davacı tarafa ait olduğu, kazaya ilişkin kamera kaydının ve tanığın da

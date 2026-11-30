@@ -137,6 +137,8 @@ Tahkim Raporunda davacı taahhüdünde yapılan imalatlardan olan taşıyıcı k
 
 ## Ankara BAM 26. HD 2026/768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208378700)
+
 Davacı vekili dava dilekçesinde özetle; 24.10.2018 tarihinde davacı tarafından zorunlu mali sorumluluk sigortası ile sigortalanan davalı adına kayıtlı ...’in sevk ve idaresindeki ... plakalı aracın dava dışı ...’ın sevk ve idaresindeki ... plakalı otomobille çarpışması neticesinde ...'ın vefat ettiğini, ...'ın yakınları tarafından Sigorta Tahkim Komisyonuna yapılan başvuru neticesinde müteveffanın eşi, oğlu, kızı anne ve babası için davacı sigorta şirketi aleyhine tazminata hükmedildiğini, kararın icraya konulması üzerine Ankara 3.
 
 …
@@ -155,6 +157,8 @@ Davalı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. ma
 
 ## Kayseri BAM 6. HD 2026/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202540000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında ticari ilişki mevcut olduğunu, 10 Mart 2023 tarih ve ...-... numaralı sözleşme ile ticari ilişkilerinin yazılı olduğunu, söze konu sözleşme itibari ile müvekkilinin ödemeler yaptığını, davalı borçlunun ise müvekkiline mal teslimatı yaptığını, müvekkilinin son olarak yine bir ticari ilişki gereği davalıya 840.357,44 EUR ödeme yaptığını, ancak davalı tarafından Mayıs 2024 tarihinde yapılması gereken mal teslimatının yapılmadığını, davalı yanca mal teslimatı yapmamasının tedarik dar boğazından kaynaklandığını iddia edilerek teslimatı Haziran 2024’e ertelenmiş ise de, Haziran 2024’te de müvekkiline herhangi bir teslimat yapılmadığını, davalının, vekil ... ile yaptığı görüşmeler sonucunda tüm ihtar ve fesih bildirimlerinin taraflarına ulaştığı açıkça ikrar olunduğundan davalının kasıtlı ve kötü niyetli davranarak müvekkilini ağır mağduriyete uğrattığınin sabit hale geldiğini, bu noktada davalının sahibi olduğu ... şirketine huzurdaki davanın ihbar edilerek, davalı sıfatı ile dosyaya eklenmesini talep ederek, müvekkilinin yaşadığı maddi manevi zorluklar sebebiyle davalı aleyhine hem Almanya'da hem Türkiye'de yargıya
 başvurulduğunu, huzurdaki dava öncesinde Türkiye Kayseri Cumhuriyet Başsavcılığı 2025/18837 soruşturma numaralı dosya ile Almanya'da ise ...
 
@@ -171,6 +175,8 @@ Dosya üzerinden yapılan inceleme sonucunda; davacının dava dilekçesinde ile
 Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 22/12/2025 tarih ve 2025/456 E. - 2025/1142 K. sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195979900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, Davacının talep edebileceği sürekli iş göremezlik zararının bulunmadığı ve geçici iş göremezlik zararınına ilişkin olarak Sigorta Tahkim Komisyonunun ... tarihli ... karar sayılı tahkim dosyasına istinaden halihazırda tarafına ödeme yapılmış olduğundan davanın reddine karar verilmiştir.
 
@@ -198,6 +204,8 @@ Hukuk Dairesinin 2017/1445 Esas 2018/1438 Karar sayılı ilamı).Somut olayda, i
 
 ## İstanbul BAM 45. HD 2026/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208256000)
+
 DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE:Dava, trafik kazası sonucu maluliyet nedeniyle uğranılan zararın ... Poliçesi kapsamında tazmini istemine ilişkindir.Davaya konu Mersin 4. İcra Dairesi'nin .... sayılı dosyası incelendiğinde; takip alacaklısının ..., borçlularının ise ... A.Ş. olduğu, 109.000,00 TL asıl alacak ve 7.166,75 TL işlemiş faiz olmak üzere toplam 116.166,75 TL üzerinden 25.02.2015 tarihinde başlatılan icra takibinde Sigorta Tahkim Komisyonunun 2014/E.4949.23 ve 2014/4507 K. Sayılı 10.12.2014 tarihli kesinleşmiş ilamı, Mersin ... Noterliğinin 26.01.2015 tarih ve ... nolu ihtarnamesi borcun sebebine dayanıldığı, ödeme emrinin takip borçlusuna tebliğ edildiği, 04.03.2015 tarihinde yetkiye ve borca itiraz edildiği, alacaklı tarafından yetki itirazının kabul edilerek dosyanın İstanbul İcra Dairesine gönderildiği, İstanbul 4. İcra Dairesi'nin .... sırasına kaydedilen dosyada ödeme emrinin 07.05.2015 tarihinde tebliğ edildiği, 11.05.2015 tarihinde borca itiraz edildiği, 2004 sayılı İcra İflas Kanununun 67 nci maddesinin birinci fıkrası uyarınca 1 yıllık hak düşürücü süre içinde itirazın iptali davasının açıldığı tespit edilmiştir.Davalı şirket (önceki ünvanı ...
 A.Ş.) tarafından 25/08/2011-25/08/2012 dönemine ait ... numaralı ... ... Poliçesi ile sigortalı ... A.Ş.'nin sakatlanma ve ölüm (koltuk başına) 125.000,00 TL ve tedavi giderleri (koltuk başına) 125.000,00 TL üzerinden teminat altına alınmıştır. Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nin 22.07.2014 başvuru tarihli 2014/E.4949.23 sayılı, 10.12.2014 karar tarihli 2014/4507 K. sayılı dosyası incelendiğinde; başvuranın ..., sigorta kuruluşunun ... A.Ş. olduğu, 19.06.2012 tarihli kazada yaralanma nedeniyle ... Poliçesine istinaden tazminat ödemesine ilişkin talebin kabulü ile 16.000,00 TL maddi tazminatın 07.06.2014 tarihinden işleyecek yasal faizi ile birlikte ödenmesine, başvuru sahibinin teminat limitinin geri kalan kısmını talep etmekte muhtariyetine dair Sigorta Tahkim Komisyonuna 10 gün içinde itiraz yolu açık olmak üzere karar verildiği, kararın taraflara bildirildiği anlaşılmıştır. Dairemiz kararından sonra ... Başkanlığı'ndan aldırılan 10.12.2025 tarihli raporda:"25.03.2004 tarihli ... ...
 Sigortası Genel Şartları içeriğinde bulunan arıza listesinde kişiye trafik kazası sonucu yaralanması ile ilgili olarak konulan tanının doğrudan karşılığı bulunmamakla durumuna en uygun arıza türü seçilerek takdir kullanılmasının uygun olduğu değerlendirildi.
@@ -207,6 +215,8 @@ Sigortası Genel Şartları içeriğinde bulunan arıza listesinde kişiye trafi
 Davacı vekili ve davalı vekilinin istinaf başvurularının ayrı ayrı KABULÜ ile, İstanbul 9. Asliye Ticaret Mahkemesi'nin 03/03/2026 tarihli 2025/153 E. 2026/134 K. sayılı kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2026/649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205052800)
 
 Bütün davacıların taraf bulunduğu sözleşmenin 10. maddesinde Londra Mahkemeleri yetkili kılınmış olup, bu sözleşmede bir tahkim şartı yoktur. ... ile davalı şirket arasında imzalanan yine aynı şirketin münferit satış sözleşmesinde ise Zürih ticaret Mahkemelerin'de tahkim de çözümleneceği kararlaştırılmış ise de yukarıda yapılan açıklama doğrultusunda, istinafa gelinmeyen ve re'sen incelenemeyecek olan tahkim ilk itirazının incelenmesine yönelik bozma kararı usul ve yasaya uygun bulunmadığından, bozmaya konu kararda direnilmesine karar verilmiştir.
 

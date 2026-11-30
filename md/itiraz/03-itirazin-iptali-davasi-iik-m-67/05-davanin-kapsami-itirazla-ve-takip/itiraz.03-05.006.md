@@ -177,6 +177,8 @@ Açıklanan nedenlerle; kalan alacağa hükmedilmek gerekirken talebe aykırı �
 
 ## Adana BAM 9. HD 2026/897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204175300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında süregelen ticari ilişki kapsamında müvekkili tarafından davalıya taşıma hizmeti verildiğini, ancak işbu hizmet nedeniyle düzenlenen fatura bedellerinden kaynaklı cari hesap borcunun ödenmediğini, cari hesaptan kaynaklı alacağın tahsili amacıyla başlatılan icra takibine de haksız olarak itiraz edildiğini belirterek itirazın iptali ile takibin devamına karar verilmesini talep etmiş olup, davalı vekili ise müvekkilinin davacıya borçlu olmadığını belirterek davanın reddine karar verilmesini talep etmiştir. Neticede mahkemece yazılı gerekçeyle davanın kabulüne karar verilmiş olup, işbu karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -218,6 +220,8 @@ Bilirkişiler tarafından meydana gelen hasarın tespit edildiği, davacı taraf
 İzmir 5. Asliye Ticaret Mahkemesi'nin 13.06.2023 tarih ve 2020/90 Esas, 2023/503 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davalı vekilinin istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207378300)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin davalı ...'ne uzunca bir süredir nakliye hizmeti verdiğini, Bu hizmet karşılığında müvekkili tarafından davalı şirkete karşı faturalar kesildiğini, davalı yanca müvekkile karşı bir takım ödemeler yapıldığın, ancak davalı tarafından atılı icra dosyasına konu bakiye alacak tüm sözlü ve yazılı taleplere rağmen davalı yanca ödenmediğini, bu nedenle icra takibi başlatıldığını, ...Müdürlüğü'nün...esas sayılı dosyasıyla davalıya gönderilen ödeme emrine karşı davalı yanca yetkiye ve borca itiraz edildiğini, yetki itirazının kabulü ie birlikte atılı icra dosyası yetkili icra müdürlüğüne gönderildiğini, ....
 

@@ -38,6 +38,8 @@ Yukarıdaki açıklamalar çerçevesinde Mahkemenin arabuluculuğa başvurma sü
 
 ## Yargıtay HGK 2024/183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038853800)
+
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 11.09.2019 tarihli son tutanak dava dilekçesine eklenerek 14.10.2019 tarihinde somut dava açılmıştır. Hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplama 30.09.2019 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra, ihtilaf konusu olan son tutanak tarihi ile hesaplamaya esas alınan tarih arasında kalan talep dönemi için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay HGK 2024/182 K.
@@ -154,6 +156,8 @@ Hâl böyle olunca; arabuluculuk dava şartı yerine getirilmeyen yıllık ücre
 
 ## Yargıtay 9. HD 2026/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207076500)
+
 7036 sayılı İş Mahkemeleri Kanununun 3/1 hükmünde "Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır." düzenlemesine yer verilmiş, 3/2 hükmünde ise “Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir.” şeklindeki düzenlemeyle, arabulucuya başvurulmadan dava açılması hâlinde usulden ret kararı verilmesi gerektiği belirtilmiştir.
 
 Somut uyuşmazlıkta 25.02.2019 tarihli arabuluculuk son tutanağına göre arabuluculuğa konu edilen alacak kalemleri; kıdem ve ihbar tazminatı, yıllık izin, fazla çalışma ücreti alacağı, hafta tatili, ulusal bayram ve genel tatil çalışma alacağı, muvazaa (denkleştirme) ücreti, ücret alacağı, yol ve yemek alacağı, asgari geçim indirimi alacağı, sendikal haklardan kaynaklı alacaklardır.
@@ -166,9 +170,13 @@ Hâl böyle olunca; arabuluculuk dava şartı yerine getirilmeyen "ikramiye, ila
 
 ## Yargıtay 9. HD 2026/513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203274400)
+
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 15.11.2021 tarihli son tutanak dava dilekçesine eklenerek 23.11.2021 tarihinde somut dava açılmıştır. Mahkemece hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi raporunda, dava konusu alacaklara ilişkin hesaplama 24.12.2021 tarihine kadar yapılmıştır. Arabuluculuk faaliyeti ise tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Arabuluculuk son tutanak tarihinden sonra muaccel olan son tutanak tarihi ile hesaplamaya esas alınan tarih arasında kalan talep dönemi için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında; bu dönem yönünden davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2026/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200727900)
 
 Uyuşmazlık, 696 sayılı KHK kapsamında sürekli işçi kadrosuna geçirilen davacı işçiye kadroya geçişte düzenlenen belirsiz süreli iş sözleşmesi ve toplu iş sözleşmesi hükümlerine göre ödenmesi gereken ücretin tespiti ile davacının talep edilen fark ücret alacağına hak kazanıp kazanmadığı, dava şartı arabuluculuk son tutanağında yer almayan talepler bakımından ıslah dilekçesi sunulması için süre verilmesi gerekip gerekmediği hususlarındadır.
 
@@ -184,10 +192,14 @@ Ne var ki arabuluculuk dava şartının gerçekleştiği kabul edilerek davanın
 
 ## Yargıtay 9. HD 2025/9689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203962900)
+
 İhlal kararı üzerine yeniden yapılan yargılamada İlk Derece Mahkemesince davacının iş sözleşmesinin haksız olarak feshedildiği kabul edilerek ıslaha karşı zamanaşımı def'i dikkate alınmak suretiyle ıslah ile artırılan miktarların zamanaşımına uğradığı gerekçesi ile dava konusu kıdem ve ihbar tazminatı dava dilekçesinde talep edilen miktarlar yönünden hüküm altına alınmıştır. Davacı tarafın istinaf başvurusu Bölge Adliye Mahkemesince esastan reddedilmiştir. Bu karar sonrasında davacı tarafın dava konusu tazminat taleplerini dava yoluyla talep etme imkânı bulunmamaktadır. Oysa davacı tarafça yapılan bireysel başvuru üzerine yapılan inceleme sonrasında Anayasa Mahkemesince hak ihlaline karar verilmiştir. Zamanaşımı, harekete geçememek, istemde bulunamamak durumunda bulunan kimsenin aleyhine işlemez. Bu nedenle davacının bireysel başvurusu ile Anayasaya Mahkemesinin kararı sonrasında yeniden yargılamaya başlandığı tarihler arasında zamanaşımı süresinin işlemediğinin kabulü gerekmektedir.
 Buna göre davacı tarafça ihlal kararı sonrasında yapılan yargılamada dava konusu tazminatların miktarı, 09.01.2025 tarihli ıslah dilekçesi ile artırılmış olup davacının iş sözleşmesinin fesih tarihi, Bölge Adliye Mahkemesi karar tarihi, arabuluculuk sürecinde geçen ve Covid 19 salgını döneminde duran süreler ile ıslah tarihi dikkate alındığında davacının kıdem ve ihbar tazminatı taleplerinin zamanaşımına uğramadığı anlaşılmaktadır. Hâl böyle olunca davacının kıdem ve ihbar tazminatı taleplerinin ıslah dilekçesinde artırılan miktarlar üzerinden hüküm altına alınması gerekli iken yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2025/8918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191576800)
 
 ... Federasyonu İş Kanunu'nun 392. maddesinde 03.07.2016 tarihinde yapılan değişiklikle mahkemeye başvuru için zamanaşımı süresi 1 yıl olarak belirlenmiştir. Somut olayda; davacının iş sözleşmesinin, söz konusu Kanun değişikliğinin yürürlüğe girdiği tarihten sonra 11.03.2019 tarihinde sona erdiği dikkate alındığında uyuşmazlıkta 1 yıllık zamanaşımı süresinin uygulanması gerekmekte olup, dava tarihi itibarıyla da 1 yıllık zamanaşımı süresi dolmamıştır. O hâlde, davacı tarafın yasal süresi içinde ileri sürdüğü zamanaşımı def'i gözetilerek (ulusal bayram ve genel tatil, fazla çalışma ile hafta tatili ücretlerinin her bir aya ait alacağın muaccel olduğu tarihten itibaren bir yıllık sürenin geçmesiyle zamanaşımına uğrayacağı gözetilerek ve arabuluculukta duran süreler de dikkate alınarak) sonucuna göre bir karar verilmesi gerekirken, Bölge Adliye Mahkemesinin ikinci kaldırma kararında fazla çalışma, hafta tatili, ulusal bayram ve genel tatil gibi dönemsel alacaklar için 3 aylık zamanaşımı süresinin uygulanması gerektiğine yönelik dosya kapsamına uygun olmayan gerekçe ile yazılı şekilde sadece kıdem ve ihbar tazminatının kısmen kabulüne karar verilmesi hatalı olup bozmayı gerektirmiştir.
 

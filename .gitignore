@@ -4,3 +4,4 @@ yukle/
 *.rapor.json
 .DS_Store
 __pycache__/
+ek/maske.tsv

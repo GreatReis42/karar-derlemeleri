@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2011/13177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755923200)
+
 Davacı, davalının, ... 2 İcra Müdürlüğünün 2008/4106 E. Sayılı dosyasıyla aleyhine icra takibine başladığını, ancak takibe dayanak olan 10.06.2008 tanzim tarihli senedin davalıya teminat amacıyla boş olarak verildiğini, davalının senedi doldurup icraya koyduğunu, ayrıca senedin bedelinin "malen" alındığının yazılı olması nedeniyle davalının davacıya mal verdiği ispatlaması gerektiğini, taraflar arasında 1990 ila 1993 yılları arasında kısa bir süre gayri resmi olarak adi ortaklık bulunduğunu, alacağın buna ilişkin olduğunun iddia edilmesi halinde ise ortaklığın 1993 yılında sona ermesi nedeniyle alacağın zamanaşımına uğradığını, ileri sürerek eldeki davayı açmıştır.
 
 Davalı; taraflar arasında 18/04/1992 tarihli sözleşmeye göre balık çiftliği ortaklığı olduğunu,senedin adi ortaklıktaki tasfiye payına ilişkin olduğunu, davacının senet bedelini ödediğini yazılı belge yada kesin delille ispatlaması gerektiğini savunmuştur.
@@ -37,6 +39,8 @@ Bu durumda senedin adi ortaklıktaki tasfiye payına karşılık olarak düzenle
 SONUÇ:Yukarıda açıklanan nedenlerle davalı yanın temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/8386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16967100)
 
 Davacı vekili, müvekkili ile davalının kardeş olduğunu, davalının 31.12.2004 keşide tarihli bir çeke dayanarak müvekkili aleyhine takibe geçtiğini, çekin keşidecisinin davacılar ve davalının ortak murisi Nermin olduğunu, takibe konu çekle bir borçlanma yapılmasının hayatın olağan akışına aykırı olduğunu, murisin vekili olarak hareket eden davalının 13.01.2004 tarihinde azledildigini, murisin çekte yazılı meblağ kadar borçlanmasını gerektiren hiçbir neden bulunmadığını, çekin mirasçı olan davacıları mirastan yoksun bırakmak amacıyla muvazaalı olarak keşide edildiğini ileri sürerek müvekkillerinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 

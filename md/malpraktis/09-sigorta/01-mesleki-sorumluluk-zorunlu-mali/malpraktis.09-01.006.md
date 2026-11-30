@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996235800)
+
 5\. 2918 sayılı Kanun’un 98.maddesinde değişiklik yapan 6111 sayılı Kanun’un 59. maddesi ve geçici 1. maddesi ile, trafik kazası sebebiyle kazazedelerin sağlık hizmet bedellerinin ... tarafından karşılanacağı ve yine bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin de ... tarafından karşılanacağı hükme bağlanmıştır. Buna göre; 6111 sayılı Kanun gereği Kanun’un yayımlandığı tarihten önce ve sonra meydana gelen tüm trafik kazaları nedeniyle sunulan belgeli sağlık hizmet bedelleri ... tarafından karşılanacaktır. Bu nedenle davacının dava konusu tedavi giderlerinden belgeli/faturalı sağlık giderlerinin tümünden ..., (belgesiz/paramedikal giderlerden ise aracın işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı) sorumludur. ( Yargıtay 4. HD'nin 28.11.2022 tarih ve 2021/15851 E. - 2022/15654 K.)
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 İzmir 3.Asliye Ticaret Mahkemesinin 21.01.2021 tarih 2016/705 E. - 2021/42 K. sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/50 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994917100)
 
 Davacılar vekilinin 03/03/2022 tarihli bedel arttırımına ilişkin talebi ve buna dair 21/04/2022 tarihli talebin açıklanmasına ilişkin dilekçesi ile, dava dilekçesi ile talep edilen 10.000,00-TL iş göremezlik zararına ilişkin tazminat talebi miktarına 776.907,45-TL arttırılarak, toplam 786.907,45-TL iş göremezlik tazminatının 500.000,00-TL sının Taşıma ve İhtiyari Mali Mesuliyet Sigorta Poliçeleri kapsamında davalı ... AŞ den 286.907,45-TL sının Trafik ve İhtiyari Mali Mesuliyet Sigorta Poliçesi kapsamında davalı ... AŞ den tahsili talebinde bulunduğu görülmüştür.
 
@@ -45,6 +49,8 @@ Kazaya sebep veren ... plaka sayılı otobüsün, kaza tarihini kapsar sigorta p
 İzmir 2. Asliye Ticaret Mahkemesi'nin 29/06/2022 tarih, 2014/930 Esas ve 2022/515 Karar sayılı kararına karşı davacılar vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2023/2543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975747400)
 
 Dava, 6098 sayılı Türk Borçlar Kanunu'nun 49, 50, 54/1-3 ve 55 maddeleri kapsamında, trafik kazasına dayalı açılan, çalışma gücünün azalmasından veya yitirmesinden doğan (malüliyet) maddi tazminat davasıdır.
 
@@ -90,6 +96,8 @@ Davalı ... Sigorta A.Ş vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. mad
 
 ## Bursa BAM 5. HD 2023/2161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153876200)
+
 Davalı vekili cevap dilekçesinde özetle; Yetkili Mahkemenin İstanbul Anadolu mahkemeleri olduğunu, müvekkili şirkete husumet yöneltilmesinin hatalı olduğunu, Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın 19 Temmuz 2011 tarih 2010/1 sayılı Tebliğ ile değişik "A.1. Sigortanın Konusu" başlıklı maddesinde "... sözleşme tarihinden önceki on yıllık dönemdeki veya sözleşme süresi içindeki mesleki faaliyeti nedeniyle verdiği zararlara bağlı olarak sözleşme süresi içinde kendisine yapılan tazminat taleplerine (...) poliçede belirlenen limitler dahilinde teminat sağlar." şeklindeki yine 28/08/2012 tarih 2010/1 sayılı Tebliğ ile değişik "B.
 
 …
@@ -101,6 +109,8 @@ Mahkemece yapılan yargılama neticesinde; Her ne kadar davacı tarafça, doğum
 Dava; dava dışı doktorun özen yükümlülüğüne aykırı davrandığı iddasına dayalı, doktorun Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesini düzenleyen davalı ... şirketine karşı maddi ve manevi tazminat istemine ilişkindir.
 
 ## İzmir BAM 11. HD 2023/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967646500)
 
 Davalı ... cevap dilekçesi sunmamıştır.
 
@@ -115,6 +125,8 @@ GEREKÇE : Dava, trafik kazası nedeniyle karşı aracın sürücüsü ve zorunl
 Davalı ... Sigorta A.Ş. vekili ve davalı ... vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/1497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952075600)
 
 Poliçenin Mesleki Sorumluluk Sigortası bölümü; "1.Sigorta Konusu; Bu sigorta ile sigortacı; sigortalının poliçede belirtilen tıp doktoru sıfatıyla vermekte olduğu mesleki hizmetleri, kusurlu olarak gereği gibi yerine getirmemesinden ötürü hastanın ruhsal veya bedensel sağlığının bozulması veya ölümü dolayısıyla sigortalıya karşı ileri sürülecek tazminat taleplerinin sonuçlarına karşı sigortalıyı poliçede belirtilen teminat limitine kadar aşağıda yazılı özel şartlar ile ekli Mesleki Sorumluluk Sigortası Genel Şartları’nın A.1.maddesi (b) fıkrası hükümlerine göre sigorta eder.2.Teminat Kapsamı; a) Bir tazminat talebinin bu sigorta kapsamında sigortacı tarafından karşılanabilmesi için;-Poliçede belirtilen sigorta süresi içinde veya geriye dönüş tarihinden önce olmamak kaydı ile poliçe başlangıç tarihinden önce gerçekleşen ve sigortalının sorumluluğunu gerektiren bir olay dolayısıyla poliçe süresi içerisinde meydana gelmiş olan bir zararla ilgili bulunması ve - Tazminat talebinin sigorta süresi içinde veya sigorta süresinin sona ermesini izleyen 12 ay zarfında (uzatılmış bildirim süresi) sigorta şirketine iadeli taahhütlü mektupla yazılı olarak bildirilmiş bulunması Zorunludur.
 Bu koşulların tamamı hep birlikte gerçekleşmediği sürece, sigortacının sorumluluk sigortası kapsamında hiçbir ödeme yükümlülüğü doğmaz. b) Geriye dönüş tarihinden önce konulmuş teşhis veya uygulanan tedaviden kaynaklanan zararlar ve bundan dolayı ileri sürülecek tazminat talepleri teminat kapsamı dışındadır. Geriye dönüş tarihi, yeni düzenlenen poliçelerde poliçe başlangıç tarihinden 12 ay öncesi, ara vermeden yenilenen poliçelerde ise, ilk düzenlenen poliçenin başlangıç tarihinden 12 ay öncesidir." şeklinde düzenlenmiştir. Davacı doktor ile davalı sigorta şirketi arasında düzenlenen poliçede sigorta konusu, sigortalının poliçede belirtilen tıp doktoru sıfatıyla vermekte olduğu mesleki hizmetler dolayısıyla, sigortalıya karşı ileri sürülecek tazminat taleplerinin sonuçlarına karşı, sigortalıyı poliçede belirtilen teminat limitine kadar poliçe özel şartları ve Mesleki Sorumluluk Sigortası Genel Şartlarının A.1.maddesi (b) fıkrası hükümlerine göre sigorta etmektir.
@@ -132,6 +144,8 @@ HÜKÜM:Yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurus
 
 ## Ankara BAM 23. HD 2023/1239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915551700)
+
 Davacı vekili; müvekkili ...'ın sigortalı ...'ın çalıştığı davalı şirkete ait ...
 
 …
@@ -139,6 +153,8 @@ Davacı vekili; müvekkili ...'ın sigortalı ...'ın çalıştığı davalı ş
 Dava, dava dışı doktorun çalıştığı davalı şirkete ait ... Hastanesinde yapılan gebelik takibi neticesi bebeğin down sendromlu olarak doğması nedeniyle uğranılan zararın, davalı şirketten ve dava dışı doktorun Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortacısından tahsili istemine ilişkindir.
 
 ## İstanbul BAM 43. HD 2023/654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918986800)
 
 Dava; tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -152,6 +168,8 @@ Sigorta A.Ş. tarafından yapıldığı, bilahare doğumun gerçekleştiği ve �
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı, davalı ... Sigorta A.Ş. ve feri müdahil ... vekilinin istinaf başvurusunun HMK.'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2023/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056513600)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı doktor ......u'nun davacının tedavisi sırasında nefes borusuna takmış olduğu hortumun kötü müdahale neticesinde nefes borusunun yırtılmasına neden olduğunu, bunun sonucunda ise nefes borusunun iltihaplandığını ve davacının nefes alamaz duruma geldiğini, davacının bu olay sonrasında nefes borusuna büyük bir delik açılarak takılan cihaz ile yaşamaya devam ettiğini, bu nedenlerle davanın kabulü ile 400.000,00 TL manevi tazminat ve 10.000,00 geçici, sürekli iş göremezlik, sakatlık zararının davalıdan tahsili ile davacıya ödenmesine karar verilmesini dava ve talep ettikleri görülmüştür.
 
@@ -168,6 +186,8 @@ Mahkemece iddia, savunma ve dosya kapsamına göre; " davalı sigorta şirketi b
 Tıbbi Kötü Uygulamaya İlişkin Mali Sorumluluk Sigortası kapsamında sigortacıya tazminat talebinin yöneltilebilmesi için öncelikle sigorta sözleşmesi yapılması ve bu bağlamda poliçe düzenlenmesi gerekmektedir.
 
 ## Konya BAM 3. HD 2023/368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869972200)
 
 Davacı vekili ... havale tarihli dava dilekçesinde özetle; Davalı sürücü ... idaresindeki ... plakalı otobüs ile ... İstikametinden ... Caddesini takiben seyir edip ...
 
@@ -188,6 +208,8 @@ sorumluluktan kurtulur." şeklinde, KTK'nun 91/1.maddesinde;"İşletenlerin, bu 
 
 ## Antalya BAM 4. HD 2022/2178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850051800)
+
 Davacı vekili dava dilekçesinde özetle; ... Üniversitesi .... Fakültesi 1. sınıf öğrencisi olan davacı müvekkiline yaya geçinde davalı ...'ın sürücüsü, davalı ...'ın işleteni, davalı ... şirketinin trafik sigortacısı olduğu ... plaka sayılı aracın çarptığı, bu çarpma sonucu davacı müvekkilinin yaralandığından bahisle belirsiz alacak davası şeklinde açılan davada arttırılmış haliyle 240,00 TL tedavi gideri, 8.477,69 TL geçici iş görmezlik tazminatı, 67.200,00 TL mesleğe geç başlanmasından kaynaklanan tazminatın tüm davalılardan davalı ... şirketi yönünden dava tarihi, diğer davalılar yönünden olay tarihinden itibaren işleyecek yasal faiziyle birlikte müştereken ve müteselsilen tahsiline, 30.000,00 TL manevi zararın ise olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ...'tan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -207,6 +229,8 @@ Bununla birlikte TBK'nın 54. maddesinde tedavi giderleri, kazanç kaybı, çal�
 
 ## Bursa BAM 13. HD 2022/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809968300)
+
 Davalılar ... ve ... vekili cevap dilekçesinde, dava konusu trafik kazasında inşaat çukuru dolayısıyla aracından inen müvekkilinin mağdurenin alnındaki kanı görünce şok olduğunu, kazanın meydana geldiği yer mağdurun evinin yanı olması dolayısıyla ailesi ve komşuları hemen kaza yerine geldiğini ve çocuğu hastaneye götürdüklerini, kazanın şokunun üstünden mağdur ...'ın evine geçmiş olsun ziyaretine gidildiğini ve çocuğun tedavisini kusura bakılmaksızın ellerinden geldiğince yaptırmaya çalışacaklarını ve bu konuda kendilerine anlayışlı ve yardımcı olunması talebinde bulunulduğunu, ancak aile tarafından işbu durumun bir fırsat gibi görülecek para pazarlığına girildiğini, müvekkillerinin ailenin etik olmayan bu yaklaşımından dolayı çaresiz kaldıklarını, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -219,6 +243,8 @@ Mahkemece, davacı tarafın maddi tazminat talebinin kısmen kabulü ile, 342,00
 
 ## Trabzon BAM 4. HD 2022/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846190100)
+
 Davalı ... vekili asıl dava dosyasına sunmuş olduğu cevap dilekçesinde özetle; dava dışı ....'ın 04/08/2014 – 04/08/2015 tarihleri arasında Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı olduğunu, dava dışı sigortalının tıbbın gerektirdiği azami beceriyi gösterdiğini ve yapılabilecek en iyi tedaviyi yaptığını, aksini davacının kanıtlaması gerektiğini, davacı tarafın tazminat taleplerinin dayanaksız ve fahiş olduğunu, tazminat hakkının doğabilmesi için hukuka aykırı eylem, bu eylem sonucu ortaya çıkmış zarar, illiyet bağı ve kusur unsurlarının bir arada bulunması gerektiğini, manevi tazminat talebinin zenginleşme aracı olarak kullanılmaması gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -230,6 +256,8 @@ Mahkemece iddia, savunma ve dosya kapsamına göre; "davacının ameliyatını y
 6102 sayılı Türk Ticaret Kanunu'nun 1478. maddesi gereğince sorumluluk sigortalarında zarar görenin doğrudan sigortacıya dava açması mümkündür. Bu hüküm karşısında kamu görevlisi hekimin hizmet kusuruna vücut veren eylemi sebebiyle doğrudan sigortacıya dava açılabileceği düşünülebilir. Ne var ki Anayasa'nın 40/3 ve 129/5 hükümleri hizmetin gerçek sahibi olan idareyi asli ve birinci dereceden sorumlu kabul etmiş, müteselsil sorumluluğa yer vermemiştir. Dolayısıyla TTK'nın 1478. maddesinin Anayasa'nın 40/3 ve 129/5 hükümlerini bertaraf edecek şekilde uygulanması mümkün değildir.
 
 ## Konya BAM 6. HD 2022/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782638000)
 
 Uygun illiyet bağının olması durumunda mezkur dört(4) şartın varlığı halinde ortada bir haksız fiil vardır. ) şeklinde, TBK.54.maddesinde; "Bedensel zararlar özellikle şunlardır:1. Tedavi giderleri.2. Kazanç kaybı.3. Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar.4. Ekonomik geleceğin sarsılmasından doğan kayıplar." şeklinde, KTK'nun 97.maddesinde(6704 S.K. 5. Mad. İle değişiklik öncesi);"Zarar gören, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde doğrudan doğruya sigortacıya karşı talepte bulunabileceği gibi dava da açabilir." şeklinde, KTK'nun 99.maddesinde(6704 S.K. 6. Mad. İle değişiklik öncesi );"Sigortacılar, hak sahibinin kaza veya zarara ilişkin tespit tutanağını veya bilirkişi raporunu, sigortacının merkez veya kuruluşlarından birine ilettiği tarihten itibaren sekiz iş günü içinde zorunlu mali sorumluluk sigortası sınırları içinde kalan miktarları hak sahibine ödemek zorundadırlar." şeklinde düzenlemeler yapıldığı, aynı zamanda Sigortanın Konusu;
 Hekim mesleki sorumluluk sigortası; serbest ya da kamu veya özel sağlık kurum ve kuruluşlarında çalışan tabipler, diş tabipleri ve tıpta uzmanlık mevzuatına göre uzman olanların; poliçede belirtilen mesleki faaliyeti ifa ederken; sözleşme süresi içinde meydana gelen bir olay sonucu doğan ve sorumluluk hükümleri uyarınca tazmini sözleşmeye süresi içinde ya da sonrasında talep edilen zararlara, sözleşme yapılmadan önce veya sözleşme yürürlükteyken meydana gelen bir olay nedeniyle, sadece sözleşme süresi içinde sigortalıya karşı doğabilecek taleplere, bu zarar veya taleple bağlantılı yargılama giderine karşı belirlenen sigorta limitlerine kadar teminat sağlayan bir mali sorumluluk sigortasıdır (Genel Şartlar M.A.1). Buna göre kanunda belirtilen sağlık personeli, mesleki faaliyetlerini yerine getirirken ihmal neticesinde hastaya zarar verecek olurlarsa, bu zararları sigortacı karşılayacaktır.

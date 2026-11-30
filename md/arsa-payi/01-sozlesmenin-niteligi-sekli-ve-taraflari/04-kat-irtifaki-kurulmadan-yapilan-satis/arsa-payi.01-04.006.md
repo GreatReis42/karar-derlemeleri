@@ -8,8 +8,8 @@ konu:
   - "IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)"
 bolum: "01-04"
 parca: "6/11"
-sira: "327-341"
-karar_sayisi: 15
+sira: "327-342"
+karar_sayisi: 16
 onceki: "arsa-payi.01-04.005.md"
 sonraki: "arsa-payi.01-04.007.md"
 kaynak_pdf: "https://drive.google.com/file/d/1LDO38F_FatbwhaymCt75ai9Oz0D_evMe/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK)
 
-> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 6/11 · sıra 327-341. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar" › §1. SÖZLEŞMENİN NİTELİĞİ, ŞEKLİ VE TARAFLARI › IV. KAT İRTİFAKI KURULMADAN YAPILAN SATIŞ VAADİ VE İŞLEMLER (24.04.1978 TARİHLİ 1978/3-4 SAYILI İBK) · parça 6/11 · sıra 327-342. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 20. HD 2018/6591 K.
 
@@ -196,8 +196,7 @@ konu taşınmazda kat maliki olmadığı, arsa payı düzeltilmesine ilişkin da
 
 …
 
-Dava; projesine aykırı olduğu iddiası ile arsa payının düzenlenmesine yönelik olup mahkemece davanın kabulüne karar verilmiş ve bağımsız bölümlerin payları iptal edilip 1 nolu bağımsız bölümün projeye aykırı nitelikte olduğu nedeniyle tamamının iptal edilmiş olduğu anlaşılmış ise de kat mülkiyetine dayanak olan kat irtifakı listesinde 1 nolu bağımsız bölümün mevcut olup 16/100 hisseyle dublex konut niteliğinde o zaman ki malik Muhammed Hanefi Yıldırım adına tescil edildiği tapu kaydının da bu şekilde oluşup taşınmazın 2005 ve 2011 yıllarında el değiştirdiği anlaşılmakla Kat Mülkiyeti Kanununda öngörüldüğü şekilde kat irtifakının ve kat mülkiyetinin sona ermediği, terkin edilmediği müddetçe de mülkiyet hakkının geçerli olduğu ve kat mülkiyeti sona ermediği için bağımsız bölümün mevcut olmadığı hususunun ileri sürülemeyeceği arsa payı verilen bağımsız bölümlerin hukuken tescile konu olabileceği 1 nolu bağımsız bölümün dublex konut olarak davacı ... ve davalı ... adına tapuya tescil edildiği ortak yer olarakta gösterilmediği halde davacı ve davalının mülkiyet hakkını ortadan kaldırır şekilde tapunun iptali ile arsa paylarının diğer bağımsız bölümlere eklenmesine karar verilmesi doğru
-görülmemiştir.
+Dava; projesine aykırı olduğu iddiası ile arsa payının düzenlenmesine yönelik olup mahkemece davanın kabulüne karar verilmiş ve bağımsız bölümlerin payları iptal edilip 1 nolu bağımsız bölümün projeye aykırı nitelikte olduğu nedeniyle tamamının iptal edilmiş olduğu anlaşılmış ise de kat mülkiyetine dayanak olan kat irtifakı listesinde 1 nolu bağımsız bölümün mevcut olup 16/100 hisseyle dublex konut niteliğinde o zaman ki malik ... adına tescil edildiği tapu kaydının da bu şekilde oluşup taşınmazın 2005 ve 2011 yıllarında el değiştirdiği anlaşılmakla Kat Mülkiyeti Kanununda öngörüldüğü şekilde kat irtifakının ve kat mülkiyetinin sona ermediği, terkin edilmediği müddetçe de mülkiyet hakkının geçerli olduğu ve kat mülkiyeti sona ermediği için bağımsız bölümün mevcut olmadığı hususunun ileri sürülemeyeceği arsa payı verilen bağımsız bölümlerin hukuken tescile konu olabileceği 1 nolu bağımsız bölümün dublex konut olarak davacı ... ve davalı ... adına tapuya tescil edildiği ortak yer olarakta gösterilmediği halde davacı ve davalının mülkiyet hakkını ortadan kaldırır şekilde tapunun iptali ile arsa paylarının diğer bağımsız bölümlere eklenmesine karar verilmesi doğru görülmemiştir.
 
 …
 
@@ -238,3 +237,23 @@ Dava, kat mülkiyeti kurulu taşınmazın arsa pay oranlarının düzeltilmesi i
 Dosyadaki bilgi ve belgelere göre; kat mülkiyetinin sona erdirilmesi talebi bakımından, yasanın aradığı şartlar oluşmadığı halde mahkemece Kat Mülkiyeti Kanununun 49. maddesi uyarınca dava konusu taşınmazda kat mülkiyetinin sona erdirilerek tapu kütüğündeki buna ilişkin kaydın silinmesine, davacının arsa paylarının düzeltilmesi talebi bakımından ise herhangi bir araştırma yapılmadan reddine karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
+
+## Yargıtay 14. HD 2016/1605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223953300)
+
+Davacı, dava dışı yüklenicilerin 1976 yılı projesine göre yaptığı binadaki 26 numaralı bağımsız bölümün tadilat projesiyle 25 numaralı bağımsız bölüm ile birleştirildiğini, bu durumun tapu sicil müdürlüğüne bildirilmediğini, arsa payı karşılığı inşaat sözleşmesi gereği yüklenicilere bırakılan 25 ve 26 numaralı bağımsız bölümlerin yüklenici eşleri olan davalılar adına tescil edildiğini, onlarında 26 numaralı bağımsız bölümü davalı ...’a satış yoluyla devrettiğini, davalı ...’ın da 25.12.1990 tarihinde 26 numaralı bağımsız bölümün mülkiyetini davacıya naklettiğini, zeminde bir bütün olarak kullanılan 25 ve 26 numaralı bağımsız bölümlerin her ikisinin de tarafına satıldığını bildiğini, davalıların yaptırdığı tespit ile sadece 26 numaralı bağımsız bölümün tapu kaydının devredildiğinin anlaşıldığını, proje uyarınca bir bütün olduğunu görerek satın aldığından zarara uğradığını ileri sürerek, tapu kaydında gözüken 25 numaralı bağımsız bölümün yolsuz tescil nedeniyle adına tescilini veya ödediği satış bedeli 46.000,00 TL’den 25 numaralı bağımsız bölüme denk gelen payı hesaplanarak şimdilik 50.000,00 TL alınmasını istemiş, tazminat istemini 24.03.2014 günlü dilekçeyle 200.000,00 TL’ye
+yükseltmiştir.
+
+Davalı ..., zamanaşımı süresinin geçtiğini, tapu kayıtlarına güvenerek edindiği taşınmazı davacıya devrettiğini; ... ve ... dışındaki davalılar ise, davalı ...’a numaratajda 8/D olarak belirtilen taşınmazın satışının yapılıp, 8/c numaralı taşınmazın satılmadığını belirterek davanın reddini savunmuşlardır. Davalılar ... ve ... ise süresinde yanıt sunmamıştır.
+
+Mahkemece, 200.000,00 TL bedelin dava tarihinden itibaren işleyen faiziyle birlikte davalı ...’dan alınmasına karar verilmiştir.
+
+…
+
+Somut uyuşmazlıkta, dava konusu kat irtifakı kurulu 1 sayılı parseldeki dükkan niteliğindeki 25 numaralı bağımsız bölüm davalılar murisleri ... ve ...; dükkan niteliğindeki 26 numaralı bağımsız bölüm ise davacı adına kayıtlıdır. Hükme esas alınan 20.03.2014 günlü bilirkişi raporunda dava konusu 25 ve davacı adına kayıtlı 26 numaralı bağımsız bölümlerin bir bütün olarak kullanıldığı tespit edilmiştir. Çekişme konusu taşınmazın bulunduğu 1 sayılı parselde 634 sayılı Kat Mülkiyeti Kanunu’nun 14. maddesi uyarınca kat irtifakı kurulmuş olup, bağımsız bölümlerin arsa payları belirlenmiştir. Davacı adına kayıtlı 26 numaralı bağımsız bölümün mülkiyetinin naklini sağlayan 25.12.1990 günlü resmi senet içeriğinden 38/2050 arsa paylı zemin katta dükkan niteliğindeki taşınmazın satıldığı anlaşılmaktadır. Taşınmazda kat irtifakının kurulduğu tarihte yürürlükte bulunan Kat Mülkiyeti Kanunu’nun 14. maddesi gereği taşınmaz kat irtifakı anılan yasanın 12. maddesinin (a) ve (c) bentlerine uygun proje ile (d) bendindeki yönetim planının verilmesi ile kurulabilir.
+Dolayısıyla, dava konusu bağımsız bölüm ile davacı adına kayıtlı bağımsız bölümün zeminde bir bütün olarak kullanılması taşınmazların bir bütün olarak satılmasını gerektirmediği gibi dava konusu bağımsız bölümün mülkiyetinin davacıya aktarıldığına ilişkin satış sözleşmesi de bulunmamaktıdır. Bu nedenle, davacının kendisine satışı yapılan bağımsız bölümü bilmediğini ileri sürmesi tapu sicilinin aleniliği ilkesi ile uyuşmadığından istemin hüküm altına alınması doğru görülmemiştir.
+
+…
+
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddine; (2.) bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …

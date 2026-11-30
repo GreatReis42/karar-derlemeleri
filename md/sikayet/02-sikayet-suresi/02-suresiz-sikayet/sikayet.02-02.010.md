@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158371200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili banka yönünden Ankara 22. İcra Müdürlüğünün 2014/921 Esas sayılı dosyası ile 14.01.2014 tarihinde ilamsız takip başlatmış aynı zamanda ipotek borçlusu 3. kişi yönünden de aynı borca dair Ankara 22.
 
 …
@@ -33,6 +35,8 @@ Mahkemece asıl davada, davacı banka tarafından dava tarihinden sonra 02/11/20
 
 ## İstanbul BAM 44. HD 2025/599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144035700)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesin kararıyla; "Dava dilekçesi, cevap dilekçesi, taraf beyanları, birleştirilen dosya ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde; Asıl ve birleşen dava, menfi tespit isteminden ibarettir. Dava konusu, İstanbul ...
 
 …
@@ -41,6 +45,8 @@ GEREKÇE: İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi h�
 20/7/2017-7035 S.K./28. md) (1) Bölge adliye mahkemesi hukuk dairesince dosya üzerinde yapılacak ön inceleme sonunda aşağıdaki durumlardan birinin tespiti hâlinde öncelikle gerekli karar verilir: a) İncelemenin başka bir dairece veya bölge adliye mahkemesince yapılmasının gerekli olması b) Kararın kesin olması c) Başvurunun süresi içinde yapılmaması ç) Başvuru şartlarının yerine getirilmemesi d) Başvuru sebeplerinin veya gerekçesinin hiç gösterilmemesi (2 Ön inceleme heyetçe veya görevlendirilecek bir üye tarafından yapılır ve ön inceleme sonunda karar heyetçe verilir.(3) Eksiklik bulunmadığı anlaşılan dosya incelemeye alınır. Düzenlemesi yer almaktadır. Tüm dosya kapsamından, dosyanın davacılar vekilinin istinaf başvurusu üzerine dairemize gönderildiği, yapılan inceleme sırasında, yargılama sırasında davalı ...'a tebligatın ilanen tebliğ yoluyla yapıldığı, ancak gerekçeli kararın davalılardan ...'a tebliğ edilmediği anlaşılmakla öncelikle gerekçeli kararın davalı ...'a tebliğ edilmesi, istinaf süresi beklendikten sonra dosyanın dairemize gönderilmesi için mahkemesine geri çevrilmesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2025/568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134881700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 5.Asliye Ticaret Mahkemesi'nin 17/01/2025 tarih ve 2024/429 E. ve 2025/47 K.sayılı ara kararı ile; "...2004 sayılı kanunun 89.
 
@@ -54,6 +60,8 @@ Davada TTK 776 ve devamı maddelerinde düzenlenmiş olan bonolar nedeniyle bor�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 5. Asliye Ticaret Mahkemesi'nin 17/01/2025 tarih, 2024/429 E. 2025/47 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-3. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125579700)
 
 İNCELEME VE GEREKÇE Talep, İİK'nın 257 vd. maddeleri uyarınca ihtiyati haciz talebine ilişkindir. İlk derece mahkemesince ihtiyati haciz talebinin reddine karar verilmiş; bu karara karşı, alacaklı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahkemenin ''alacağın varlığı ve miktarı hakkında kanaat edinmiş olması'' yeterlidir. Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşılması gereken alacağın usul hukuku kurallarına göre kesin veya tam olarak ispat edilmesi değildir. Burada aranan ispat, kesin bir ispat olmayıp yaklaşık ispattır.Somut olayda, ihtiyati haciz talep dilekçesinin ekinde, borçlu gerçek kişinin, borçlu şirket adına imzaladığı sözleşme, fatura ve gümrük belgeleri gerekçe gösterilerek ihtiyati haciz talep edilmiştir. İstanbul 16. Asliye Ticaret Mahkemesince verine 2024/201-257 D.İş sayılı ihtiyati haciz kararı teminatın yatırılmaması nedeniyle uygulanmamıştır. Alacaklının İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı dosyasında başlattığı ve kesinleşen takipte ise ödeme emrinin tebliğinin usulsüzlüğü tespit edilerek, uygulanan kesin hacizler kaldırılmıştır. İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahkemenin ''alacağın varlığı ve mikterı hakkında kanaat edinmiş olması'' yeterlidir. Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşılması gereken alacağın usul hukuku kurallarına göre kesin veya tam olarak ispat edilmesi değildir. Burada aranan ispat, kesin bir ispat olmayıp yaklaşık ispattır. Somut olayda, borçlular vekilinin sunduğu beyan dilekçesinin içeriği ve alacaklı vekilinin sunduğu 17.01.2024 tarihli borç belgesinin kefalet ve şirketin borçluluğu yönünden bu aşamada yaklaşık ispat için yeterli görülmemesine ilişkin mahkeme gerekçesinin yerinde olduğu anlaşılmakla, alacaklı vekilinin yerinde görülmeyen istinaf başvuru nedenlerinin reddine karar verilmiştir. Yukarıda açıklanan gerekçelerle, HMK'nın 353/1.b.1 ve İİK'nın 258/3. maddeleri uyarınca dosya üzerinden yapılan inceleme sonucunda, alacaklı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki şekilde karar verilmiştir.
@@ -74,6 +82,8 @@ Alacaklı, borçlunun itirazının kendisine tebliğinden itibaren altı ay içi
 
 ## İstanbul BAM 45. HD 2025/145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115774500)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; ''...Tarafların ticari defter ve belgeleri incelenmiş olmakla, asıl dosya davalısı- birleşen dosya davacısı ... Şti'nin asıl dosya davacısı-birleşen dosya davalısı ...
 
 …
@@ -86,6 +96,8 @@ Ancak iflas davaları için yetki sözleşmesi yapılamaz ve iflas davası mutla
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı birleşen davalı vekilinin asıl ve birleşen dava yönünden istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/2387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098066900)
 
 Davacı vekili dava dilekçesinde özetle; ... 'nun borçlusu olduğu Kayseri Genel İcra Müdürlüğünün ...esas nolu icra dosyasında 45.000,00 TL alacağa yıllık reeskont faizi yerine aylık reeskont faizi ile uygulanması sonucu toplam dosya borcu üzerinden fazla ödenen bedeller düştükten sonra fazlaya ilişkin haklarının saklı kalmak şartıyla fazla ödenen 70.000,00 TL'nin istirdadına, borçlunun kötü niyetli olması nedeniyle görünen borcunun %20'si oranında kötü niyet tazminatı ödemesine, vekalet ücreti ve mahkeme masraflarının davalı üzerinde bırakılmasına karar verilmesini arz ve talep etmiştir.
 
@@ -101,6 +113,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 27/06/2024 tari
 
 ## İstanbul BAM 13. HD 2024/1904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090713800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/08/2024 (Ara Karar Tarihi) tarih 2016/799 Esas (Derdest Dava Dosyası) sayılı kararında; "Menfi tespit davasına konu alacak nedeniyle ... sayılı ipoteğin paraya çevrilmesi suretiyle yapılan takibin, İstanbul 18. İcra Hukuk Mahkemesinin 2022/818 esas 2023/555 karar sayılı kararı ile davacı borçlu yönünden iptaline karar verildiği, davalının istinaf talebinin İst.
 
 …
@@ -114,6 +128,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalı yanın birleşen dava yönü
 
 ## İzmir BAM 20. HD 2024/1761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102756500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı-borçluya da ödeme emri ve icra takibine dayanak çek suretinin usulüne uygun tebliğ edildiğini ve ..., kanunda belirtilen 5 gün içerisinde bir girişimde bulunmayarak çekteki imzanın kendisine ait olmadığı yönünde icra hukuk mahkemesine başvurmadığını yani davacı yanın imzanın kendisine ait olduğunu pek ala bilmekte olup bu sebeple de imzanın sahteliği hususunda ne icra hukuk mahkemesinde itiraz davası açtığını ne de imzanın kendisi tarafından atılmadığından bahisle ilgili kişi/kişiler hakkında suç duyurusunda bulunmadığını, davacının 9 yıl gibi çok uzun bir süre sonra çekteki imzanın kendisine ait olmadığı yönünden iddiada bulunması ve işbu davayı açmasında herhangi bir hukuki yarar ve iyi niyet bulunmadığını, çekte bulunan imzaların ismi yazan kişiler tarafından atıldığının esas olduğunu ve hamil konumunda bulunan müvekkili şirketin imzaların kime ait olduğu hususunu araştırma yükümlülüğünün bulunmadığını, davanın reddine karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -126,6 +142,8 @@ Somut olayda; dava dilekçesinde davacı tarafından dava tarihinden önce öden
 
 ## Sakarya BAM 7. HD 2024/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093590500)
+
 Davalı vekili cevap dilekçesinde özetle; İcraya konulan senedin sahte olduğu iddiasının doğru olmadığını, davacı tarafın aracının yakalanması ile takipten haberdar olduğu beyanın da gerçeğe aykırı olduğunu, davacı tarafın aynı konutta birlikte ikamet ettiği kardeşi ...'e usulüne uygun şekilde ödeme emrinin tebliğ edildiğini, davacı tarafından ödeme emrine karşı süresi içerisinde imzaya yönelik bir itirazda bulunulmadığını, davacı tarafın dosyaya sunulan kriminal uzmanlık raporunun sahtecilik suçlarının araştırılma usullerine aykırı olduğunu, el yazısı ve imza örneklerinin ... tarihinden önceki bir tarihe ait olması gerektiğini, tarafların ifadelerinin alındığı Kandıra Polis Merkezi Amirliğinde olayla ilgili verdikleri ifadelerin akabinde alınan örnekler olduğunu, davacının senet tarihinden önceki bir tarihe ait resmi kurumlara, bankalara vb. vermiş olduğu el yazısı ve imza örnekleri temin edilmediğini belirterek davanın reddini talep etmiştir.
 
 …
@@ -137,6 +155,8 @@ Davalı vekili cevap dilekçesinde özetle; İcraya konulan senedin sahte olduğ
 Ancak, 6100 sayılı yasanın 297/2.maddesine göre; Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Eldeki olayda mahkemenin hüküm kısmının 3 numaralı bendinde "...3-Davacı taraftan Kandıra İcra Müdürlüğü‘nün 2020/493 Esas sayılı dosyasında tahsil edilen, 55.652,38-TL'nin istirdatına" şeklinde hüküm kurulduğu, anılan bedelin kimden tahsil edileceğinin ve kime verileceğinin açıkça yazılmadığı, bu şekilde infazda tereddüt yaratacak şekilde hüküm kurulduğu anlaşıldığından anılan kararın kamu düzeni yönünden kaldırılması gerekmiştir.
 
 ## İstanbul BAM 45. HD 2024/1360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087737700)
 
 DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE İstinaf kanun yolu başvurusuna konu edilen karar hakkında inceleme; HMK m. 341 gereğince istinaf kanun yolu açık olan davadaki yasal şartları taşıyan istinaf incelemesi, HMK m. 355 gereğince resen gözetilen kamu düzenine aykırılık halleri dışında, taraflarca yargılama aşamasında ileri sürülen iddia ve savunma kapsamında kalan ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılmıştır. Dava, "Ticari Paket Sigorta Poliçesi" kapsamında oluşan hasar sebebiyle yapılan ödemenin rücuen tahsili amacı ile başlatılan ilamsız icra takibine vaki itirazın İİK m. 67/1 fıkrası uyarınca iptali istemine ilişkindir. Davacı ile dava dışı sigortalı ... San. ve Tic. A. Ş. arasında 01/02/2018-2019 tarihlerini kapsayan "Ticari Paket Sigorta Poliçesi" düzenlenmiş, sigortalının doğalgaz hattına yapılan kazı nedeniyle oluşan hasar sonucu davacı şirket tarafından sigortalısına 21/06/2018 tarihinde ödeme yapıldığına dair ödeme belgesi dosyaya ibraz edilmiştir. Davaya konu İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyası incelendiğinde; takip alacaklısının ... Sigorta A.Ş., borçlunun ise ... Ltd.
 Şti. olduğu, 33.957,81 TL asıl alacak üzerinden başlatılan icra takibinde kazı esnasında iş makinası tarafından verilen hasara dayalı borcun sebebine dayanıldığı, ödeme emrinin takip borçlusuna 28/05/2023 tarihinde tebliğ edildiği, 29/05/2023 tarihinde borca ve ferilerine itiraz edildiği, itiraz dilekçesinin takip alacaklısına tebliğ edilmediği nazara alındığında İİK m. 67/1 fıkrası uyarınca 1 yıllık hak düşürücü süre içinde itirazın iptali davasının açıldığı tespit edilmiştir. Davacı sigorta şirketi, eldeki davayı sigortalısının halefi olarak açtığına göre, zamanaşımı süresinin tayininde sigortalı ile davalı arasındaki ilişkinin hukuki mahiyeti nazara alınır. Yargıtay İçtihadı Birleştirme Kurulu'nun 22/03/1944 Tarih E. 37, K. 9, R.G. 03/07/1944 sayılı kararında "Sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava olmayıp; aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa, aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur." şeklinde vurgulanmıştır. 6098 sayılı TBK'nın 72.maddesinde;
@@ -167,6 +187,8 @@ Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasın
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/1060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581602500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, iddia, savunma, bilirkişi raporuna göre; davalılar vekiline duruşma esnasında depo emrinin yerine getirilmesi için kesin sürenin yüzüne karşı ihtar edildiği, depo emrine karşın gereğinin yerine getirilmediği, ilanların İİK'nun 166/2 maddesinde öngörüldüğü şekilde usulüne uygun şekilde yapıldığı, bu haliyle davalıların iflas şartlarının oluştuğu, davalı ... A.Ş hakkında Bakırköy 7.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2026/405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202638800)
+
 Bilirkişi raporunda ambalaj yetersizliğinin tali olduğu belirtildiğine göre zarardan %20 indirim yapılarak zarar miktarının 201.506,60 TL olarak belirlenmesinde ve davalılar ...Şirketi ve ...,... A.Ş.'nin sorumlu tutulmasında bir isabetsizlik görülmemiştir. Ancak, yukarıda açıklandığı gibi davanın itirazın iptali davası olması ve alacak davası şeklinde davanın karara bağlanması isabetle görülmemiştir. Bu halde davacı tarafından harçlandırılan takip öncesi işlemiş faiz talebinin de hüküm altına alınması gerektiğinden tespit edilen zarar tutarına ödeme tarihi olan 21.10.2019 tarihinden takip tarihine kadar faiz işletilmesi gerekir. 201.506,60 TL'nin, 21.10.2019-21.12.2019 tarihleri arası (61 gün-%18,25 faiz oranı) 6.145,95 TL; 21.12.2019-13.06.2020 tarihleri arası (175 gün-%13,75 faiz oranı) 13.284,25 TL; 13.06.2020-16.06.2020 tarihleri arası (3 gün-%10 faiz oranı) 165,62 TL olmak üzere 19.595,83 TL takip öncesi işlemiş faiz bulunmaktadır.Davacı davalı ... A.Ş.'nin de zarardan taşıyanın fiili temsilcisi olarak sorumlu olduğunu ileri sürmüş ise de, bu davalının ... firması acentesi olarak konişmentoyu düzenlemiş olması ve taşıyıcı sıfatının bulunmaması nedeniyle, TTK'nın 105.
 Maddesi uyarınca da acentenin doğrudan sorumluluğuna gidilmesinin mümkün olmamasına göre bu davalının dava konusu zarardan sorumlu tutulması mümkün değildir. Buna karşın konişmento bu davalı aracılığıyla düzenlendiğinden kendisine ... firması izafeten dava açılmasına bir engel bulunmamaktadır.Davalı ... Şirketi vekili kurtarma maliyeti adı altındaki bedelin kendilerinden talep edilemeyeceğini ileri sürmüş ise de, yukarıda açıklandığı üzere bu bedel tespit edilen zarar miktarına dahil edilmiş değildir. Ancak, davalının ileri sürdüğü gibi davanını reddedilen kısmı üzerinden davalı lehine vekalet ücretine hükmedilmemesi isabetli olmamıştır.Davalı ... izafeten ... A.Ş. Vekili hak düşürücü süreye ve davanın alacak davası olduğuna ilişkin itirazlarda bulunmuştur.
 
@@ -29,6 +31,8 @@ Hak düşürücü süre yönünden Dairemizin kaldırma kararında ayrıntılı 
 Şirketi vekilinin istinaf başvurularının ayrı ayrı kabulü ile ilk derece mahkemesi nihai kararının ve 14/10/2025 tarihli ek kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından Dairemizce ilk derece mahkemesi kararı düzeltilerek yeniden esas hakkında aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2026/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199418900)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Noterlik tarafından tasdik edilen ve aslının aynı olduğu tespit edilen çek için, bu belgenin çek aslı yerine geçecek mahkememizin kabulündedir. Bu nedenle ilk kararımızda da çek aslı davacı tarafından ibraz edilmesi halinde davanın kabulüne karar verileceği bildirilmiştir.
 
@@ -45,6 +49,8 @@ Bu nedenle davalının aksi yöndeki istinaf istemi yerinde görülmemiştir.HMK
 
 ## İstanbul BAM 43. HD 2026/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203099200)
+
 Davalı sürücü ...'in aracın içindeki malzemelerin değerini bilerek, yemek ihtiyacı için terk edip giderken daha güvenli ve emniyetli bir yere özellikle de göz önünde bulunabilecek yere park etmesi ve hırsızlığın önlenmesi için aracı terk etmeden önce tüm tedbirleri almış olması gerekirken, davalı şirketin kontrollü giriş çıkışın tam olarak sağlandığı kapısı olmasa da yine de hırsızlık gibi art niyetli şahısların ulaşmasının zor olduğu binanın bahçe otoparkına yada binanın malzemelerin teslim edileceği hırsızlığın meydana geldiği yere göre daha güvenli ve bina müştemilatının tam içinde kalan deposunun kapısının tam önüne park etmediği, depo kapısının önüne park etmesi gerektiği, ancak sokak üzerine, aracın arka kapılarının sokak tarafına bakacak şekilde park ettiği, bu şekilde dikkatsizlik ve tedbirsizlik ayrıca özensiz davranışı neticesi dava konusu hırsızlık olayının meydana gelmesi nedeniyle kusurlu olduğundan Mahkemece davanın davalılar .... Şti. İle davalı ... yönlerinden, davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.Ancak davacı tarafça davalı ....
 Şti. tarafından düzenlenen 16.04.2016 tarihli ... numaralı 152.334,00 TL bedelli faturanın ödendiğine ilişkin dosyaya herhangi bir belge sunulmadığından, iş bedelinin ödendiği ispatlanamadığından, 03.05.2018 tarihli raporda yapılan hesaplama denetime elverişli bulunarak, davacı söz konusu kumaşların tişört haline getirilmesi için herhangi bir ödeme yaptığını ispatlayamadığından, kumaşın kesim+ dikim+ ütü + paket bedeli olan KDV hariç 19.600 TL, 6.701,1 USD 'nin toplam maliyetten düşülerek 13.665,20 USD, 39.969,30 TL anaparadan sorumludur. Davalı taşıyıcı ile dava dışı sigortalı ile aralarında sözleşme ilişkisi bulunmadığından meydana gelen hasardan haksız fiil hükümleri uyarınca sorumlu olup, TBK 117 maddesi uyarınca haksız fiilin işlendiği tarihte borçlu temmerüdü gerçekleşecektir. Buna göre hasarın gerçekleştiği tarihten itibaren takip tarihine kadar tarihine kadar tarafların tacir olması sebebiyle avans faizi oranında işlemiş faiz talep edebilecektir. (Yargıtay 11. HD'nin 2008/10498 Esas 2010/1096 Karar sayılı ilamı).
 
@@ -55,6 +61,8 @@ Usul ekonomisi gereği bilirkişi incelemesine başvurulmaksızın resen işlemi
 Bu davalıların Büyükçekmece 2. İcra Müdürlüğü'nün ... sayılı takibe yaptığı itirazının kısmen iptali ile, takibin 39.969,30 TL asıl alacak, 954,34 TL işlemiş faiz olmak üzere toplam 40.923,64 TL yönünden İPTALİNE …
 
 ## İstanbul BAM 16. HD 2026/225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193243100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında bir takım lisans sözleşmeleri imzalandığını, taraflar arasındaki ilişki kapsamında daha önce imzalanan .../12/2007 tarihli Dublaj Hizmet Sözleşmesinde yer alan ve dava dilekçesinde detaylı belirtilen maddeler ışığında da müvekkili tarafından davalıya dublaj ve materyal ücreti hizmeti de verildiğini, bu kapsamda düzenlenen fatura bedellerinin ihtarnameye rağmen ödenmemesi üzerine, İstanbul .... İcra Müdürlüğünün ... E.sayılı dosyası üzerinden takip başlatıldığını, takibin davalı tarafın haksız ve kötü niyetli itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına, davalı aleyhine % 20’den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -79,6 +87,8 @@ Bu nedenle, özellikle ticaret mahkemelerinde itirazın iptali davalarında gör
 
 ## İstanbul BAM 43. HD 2026/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198268700)
+
 Bu durumda davalı, borcun doğmadığını veya borcu ödediğini ispatlamak zorunda olmakla birlikte faturalara konu malları teslim almadığı yönünde herhangi bir delil sunmamıştır. Bu nedenle davalının aksi yöndeki istinaf istemleri yerinde görülmemiştir.Taraflar arasında davalının 06.09.2019 tarihinde 10.000 TL, 13.09.2019 tarihinde 1.800 TL, 29.11.2019 tarihinde 50.000 TL olarak ödeme yaptığı, davalı şirketin sunduğu tahsilat makbuzuna göre davacının 26.03.2020 tarihinde 30.09.2020 keşide tarihli 50.000 TL bedelli çeki teslim aldığı ihtilafsızdır. Davacı ticari defterlerinde, bu çekin 2021 yılı başında işleme alındığı görülmekteyse de davacı tarafça dava dilekçesinde, 30.09.2020 tarihli çek ile ödeme yapıldığı ve ödemenin aynı gün TCMB USD satış kuru üzerinden hesaplanarak alacak bakiyesinden düşüldüğü açıkça belirtilmiştir.
 Dosya kapsamına alınan ilk bilirkişi raporunda, davalı tarafça yapılan ödemelerin ödeme tarihindeki kur dikkate alındığında, davacının davalıdan takip tarihi itibariyle 9.549,30 USD alacaklı olduğu; ikinci bilirkişi raporunda ise ilk seçenekte TL faturaların, TL tahsilatlara mahsup edilerek tasfiye edilmesiyle USD olarak düzenlenen faturaların işlem tarihindeki TCMB döviz alış ve satış kuruna göre davacı alacağının 9.685,27 USD olduğu , ikinci seçenekte davacının cari hesabındaki TL faturalar ile TL faturalara karşılık yapılan tahsilata denk gelen tutarları sadeleştirerek 61.800 TL tutarındaki ödemelerden 18.290 TL fatura bedeli düşüldüğünde 43.510 TL'ye ulaşıldığı ve bu tutar ile 30.09.2020 tarihindeki çeke ilişkin tahsilat TCMB döviz satış kurundan dolara çevrildiğinde davacı alacağının 9.685,18 USD olduğu belirtilmiştir.Eldeki uyuşmazlıkta, dava ve takibe konu faturalar yönünden akdi ilişkinin yabancı para cinsinden kurulmuş olmasına göre davalı tarafından Türk Lirası üzerinden yapılan ödemelerin ve 30.09.2020 çek bedelinin, ödeme tarihindeki ... Bankası USD satış kuru üzerinden hesaplanarak, faturalara ilişkin bakiye alacağın bulunması gerekir.
 
@@ -90,6 +100,8 @@ Hükme esas alınan ikinci bilirkişi raporu, bu doğrultuda hazırlanmış olup
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195737500)
 
 Davalı vekili, savunmasında özetle; davacı tarafından İstanbul Anadolu 2. İcra Müdürlüğünün ...
 
@@ -108,6 +120,8 @@ Bu nedenle mahkemece ödenen kısma ilişkin icra giderleri ve icra vekalet ücr
 
 ## İstanbul BAM 3. HD 2025/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180700400)
+
 Otomattan talep edebileceği miktarın 516.589,99-TL olduğu,bu tutara dava tarihinden itibaren avans faizi işletilmesi gerektiği gerekçesi ile;"1-Davanın KISMEN KABUL, KISMEN REDDİNE,-Buna göre davaya konu icra takip dosyasında 807.142,73-TL asıl alacak ve işleyecek faiz oranı yönünden davalının itirazının İPTALİ ile takibin DEVAMINA, fazlaya ilişkin itirazın iptali talebinin REDDİNE, davalı tarafından takipten sonra 20.09.2021 tarihinde yapılan ödemenin icra dairesince kapak hesabında gözetilmesine,2-Tarafların koşulları oluşmayan tazminat talebinin REDDİNE,3-Birleşen Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2022/907 Esas sayılı dosyasında davanın KABULÜNE, Buna göre;
 
 …
@@ -115,6 +129,8 @@ Otomattan talep edebileceği miktarın 516.589,99-TL olduğu,bu tutara dava tari
 ise 810.800,60-TL alacağının olduğu" belirtilmiştir.İtiraz üzerine bilirkişi heyetinden alınan 24/07/2024 tarihli ek raporda özetle;16.07.2020 tarihli “Otomat İşletim Sözleşmesi”ne riayet edilmesinin gerektiği, davalı yanın yapmış olduğu diğer harcamalara ilişkin hali hazırda 15.06.2023 tarihli bilirkişi heyeti raporunda hesaplamalar yapılmış olup, davalı karşı davacının birleşen davaya konu alacağının paraya çevrilen teminat mektubundaki alacak tutarı da katılarak 467.814,72 + 48.775,27 =516.589,99 olduğu,esas davada mahkemenin davacı yanın yukarıda detayları verilen iade faturalarının kabulünün gerekeceği yönünde kanaate varması halinde davacı yanın takip tarihi itibariyle 58.709,65 TL cari alacağının olduğu, aksi yönde kanaate varması halinde ise 810.800,60 TL alacağının olduğu" belirlenmiştir.Bilirkişi kök ve ek raporu taraf,mahkeme ve Yargıtay denetimine elverişli bulunmuştur.Buna göre asıl davada davacının takibe konu alacağının 810.800,60-TL olduğu bilirkişi raporu ile belirlenmiştir.Bundan sonra davacı vekili tarafından ıslahla davadaki talebin 810.800,60 TL ya çıkartıldığı görülmüş ise de, itirazın iptaline dair asıl davada takip talebindeki alacak talebinin 807.142 …
 
 ## Adana BAM 9. HD 2025/2693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187105700)
 
 Davacı vekilinin dava dilekçesinde özetle; Müvekkili banka ile borçlu ... San. ... Ltd.
 

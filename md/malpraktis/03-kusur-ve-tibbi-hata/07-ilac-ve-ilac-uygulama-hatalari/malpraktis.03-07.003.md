@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/1695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170242500)
+
 Davacı vekili; müvekkilinin 06.08.2009 tarihinde sağ ayağındaki ağrı nedeni ile davalı şirketin işlettiği ...Özel Cerrahi Hastanesine gittiğini, davalı doktora muayene olduğunu, 13.08.2009 tarihinde beline platin vidalar takıldığını, 18.08.2009 tarihinde ve daha sonraki tarihlerde ağrıları dinmediğinden davalı doktorlara başvurduklarını, davalının her şeyin normal olduğunu söyleyerek sürekli ağrı kesici ilaçlar verdiğini, ağrıları geçmediğinde davalının bu durumun psikolojik olduğunu söylediğini, daha sonra 01.04.2011 tarihinde müvekkilinin omirilik kanallarında daralma nedeni ile ikinci ameliyatı olduğunu, ağrıların kısa bir süre geçtiğini ancak daha sonra artarak yeniden başladığını, daha sonra dava dışı Prof.
 
 …
@@ -38,6 +40,8 @@ oluşmadığı, literatür kaynaklarıda dikkate alındığında belirtildiği g
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155389200)
 
 Davalılar vekili; davacı ...'in 21.06.2010 tarihinde müvekkili şirkete ait hastaneye doğum için müracaat ettiğini, saat 11.00’da yatışı yapıldığını, saat 12.45’te müvekkil Op. Dr.
 
@@ -56,6 +60,8 @@ Dosya içerisinde yer alan Mahkemece yaptırılan bilirkişi incelemesi sonucu a
 
 ## Yargıtay 3. HD 2025/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127202100)
+
 Davacı vekili, müvekkilinin 31/08/2012 tarihinde davalıya ait Özel ... Hastanesine tedavi olmak için gittiğini ancak tedavi kapsamında aynı tarihte yapılan iğne sonucunda sağ ayağının felç olduğunu, yanlış müdahale nedeniyle ömrünün sonuna kadar sakat kaldığını ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatı, 2.000,00 TL geçici iş göremezlik tazminatı, 100,00 TL tedavi masrafı 2.900,00 TL bakıcı gideri olmak üzere toplam 10.000,00 TL maddi tazminat ile 60.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2025/315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129923900)
+
 Yukarıda yer verilen ilke ve açıklamalar ışığında somut olay değerlendirildiğinde; İlk Derece Mahkemesince, Adli Tıp Kurumu 7.
 İhtisas Kurulu raporunda bilateral meme büyütme ameliyatının kişinin isteğine bağlı yapılabileceği, ameliyat tekniğinin tıbben uygun olduğu, kişiye intramusküler dikloron enjeksiyon yapıldığının tıbbi kayıtlardan anlaşıldığı, ortaya çıkan nörolojik defisit ile karakterize klinik durumun laboratuvar ve klinik bulgular birlikte değerlendirildiğinde; enjeksiyon nöropatisi ile uyumlu olduğunun anlaşıldığı, dava konusu olayda enjeksiyon tekniğinin yanlışlığına ya da uygulanan bölgenin uyumsuzluğuna dair herhangi bir tıbbi delil tanımlanmadığı, intramuskuler enjeksiyon uygulamalarında enjekte edilen ilaçların doku içi yayılımı ile nadir de olsa sinir hasarına neden olabildiklerinin tıbben bilindiği, bu durumun enjeksiyonun tekniğine uygun yapılması durumunda da önlenemeyecek şekilde ortaya çıkabildiği, her türlü dikkat ve özene rağmen gelişebilen komplikasyon olarak nitelendirildiği, komplikasyonun tanı ve tedavisine yönelik gerekli girişimlerin yapılmış olduğu dolayısıyla tedaviyi düzenleyen hekimin ve enjeksiyonu uygulayan sağlık personelinin eylemlerinin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğunun bildirildiği ve hükme esas alınan rapor doğrultusunda dava
 reddedilmişse de; taraflar arasındaki sözleşmenin eser sözleşmesi niteliğinde olduğu, yukarıda yapılan açıklamalar gözetildiğinde davacının meme büyütme ile ilgili isteminin yüklenici tarafından daha güzel bir görünüme kavuşturulacağı yönünde bir garanti verilmesi ve müdahale sonrası sürecin sağlıklı bir şekilde neticelendirilmesi niteliğinde olduğu, ancak yapılan ameliyat sonrasında taahhüt edilen sonucun sağlıklı şekilde gerçekleşmediği, davacı iş sahibi yararına sonuç vermediği anlaşılmakla, dava konusu tıbbi müdahalenin eser sözleşmesi niteliğinde olduğu gözetilmesine rağmen bu hususta değerlendirme içermeyen bilirkişi raporuna dayanılması hatalı olmuştur.
@@ -81,6 +89,8 @@ reddedilmişse de; taraflar arasındaki sözleşmenin eser sözleşmesi niteliğ
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117699500)
 
 Davacı vekili; müvekkilinin ... Madencilik İşletme Ltd Şti'nin yer altı linyit madeni kömür ocağında çalışmakta iken 16.01.2006 tarihinde gözüne kömür parçası ve çamur gelmesi neticesinde iş kazası geçirdiğini, bir gözündeki görme işlevini kaybettiğini, davalı Göz Hastalığı Uzmanı tarafından yeterli dikkat ve özen gösterilmediğini, yapılan tedavinin iyileşme sağlamayarak tam tersine durumunu kötüleştirdiğini, eksik ve yanlış tedavi nedeniyle, görme kaybının önlenemediğini, görme kaybı oluşmasında kusur ve ihmali bulunan davalı doktor tarafından maddi ve manevi olarak zarara uğratıldığını ileri sürerek; fazlaya ilişkin dava ve hakları saklı tutularak 100,00 TL maddi, 100.000,00 TL manevi olmak üzere toplamda 100.100,00 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -93,6 +103,8 @@ Davalı vekili; davacının iddialarının doğru olmadığını, davacının 10
 Dairenin 29.02.2024 tarihli ve 2023/2688 E.,2024/877 K. sayılı ilamıyla; Mahkemece bozmaya uygun olarak yapılan araştırma neticesinde dosyaya sunulan bilirkişi heyeti raporuna göre, davalı tarafından uygulanan tedavinin uygun olduğu, uygulanan tedavinin sempatik oftalmi gelişiminde etkisinin olmadığı, sempatik oftalminin görmeyi tehdit eden bir hastalık olduğu göz önüne alındığında, sol gözdeki görme azalmasının hastalığın seyrinde meydana gelmesinin muhtemel olacağı, Trakya Üniversitesi Tıp Fakültesi Hastanesi'nde hastalığın tedavisi için başlanan kortizon ve siklosporin gibi ilaçlara bağlı görülen yan etkilerin bu ilaçların kullarımı sırasında meydana gelebilecek öngörülebilir yan etkiler olduğu, ancak görme fonksiyonunun korunması için bu ilaçlar ile tedavinin elzem bulunduğu (hastanın gören tek gözü olduğu için), bu nedenlerle hastanın tedavisinde tıbbi uygulama hatası bulunmadığı gerekçesiyle davacı vekilinin temyiz itirazları reddedilerek kararın onanmasına karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/4095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112844900)
 
 Davalı ... vekili cevap dilekçesinde; olay günü anjio laboratuarında işlemci hemşire olarak çalıştığını, hasta ...'yu anjio işlemine hazırladığını, bu arada anjio cihazını kullanan ...’ın hastanın üzerini steril örtü ile örttüğünü, ameliyathane içerisinde belli bir görev paylaşımlarının olmaması nedeniyle teknisyenlerin de hasta hazırlamada yardımcı olduğunu, olay günü ...'ın temizlik görevlisi ...'tan oradaki kaba serum fizyolojik dökmesini istediğini, ...’un da döktüğünü, bu sırada kendisinin de hasta başında EKG elektrotlarını taktığını, davalı Dr. ...'un da anjioya başladığını, bu sırada sheath (kılıf) yerleştirdiğini, serum fizyolojik çekerek damara verdiğini, hastanın bağırdığını, bu işlem tekrarlanınca hastanın tekrar bağırdığını ve işlemin sonlandırıldığını, bu sırada kendisinin de kumanda odasında olduğunu, davalı doktor ...'un sıvıda bir problem olduğunu düşündüğünü, serum fizyolojiği kimin döktüğünü sorduğunu, hizmetli ...'un “Ben döktüm” dediğini, hizmetliden şişe istendiğinde alkol koktuğunun anlaşıldığını, kendisinin kardiyoloji bölümünde 17.10.2005 tarihinde göreve başladığını, göreve başladığında kendisine hangi işi yapacağı konusunda bir şey tebliğ edilmediğini,
 görev bölümü yapılmadığını, olay günü serum fizyolojik dökülmesi konusunda kendisinin bir talimatının olmadığını ve tarafına kusur atfedilemeyeceğini belirterek davanın reddine karar verilmesini istemiştir.
@@ -113,6 +125,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle taraf
 
 ## Yargıtay 3. HD 2024/3468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097345200)
+
 Davacı vekili; müvekkilinin prostat şikayetiyle davalı şirkete bağlı özel hastaneye gittiğini, tedavi sırasında baş ağrısı şikayetiyle hemşirelerin sol kalçasından iğne yaptığını, hatalı iğne nedeniyle engelli bir birey haline döndüğünü ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi ve 40.000,00 TL manevi tazminat talep etmiş, 15.06.2015 tarihli ıslah dilekçesiyle maddi tazminat talebini 47.172,46 TL'ye yükseltmiştir.
 
 …
@@ -128,6 +142,8 @@ Mahkemenin 02.07.2015 tarihli ve 2013/141 E., 2015/1248 K. sayılı kararıyla; 
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063478000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiştir.
 
@@ -147,6 +163,8 @@ bildirim yapılmayışının da sigortalının ihmali davranışı olduğunun, s
 Davacılar vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114309000)
 
 Mahkemece önceki kararda direnilmesi üzerine Hukuk Genel Kurulunca değişik gerekçeyle direnme kararının bozulmasına karar verilmiştir.
 
@@ -168,6 +186,8 @@ Mahkemenin ilam başlığında belirtilen tarih ve numaralı kararıyla bozma uy
 
 ## Yargıtay 4. HD 2024/2843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112759100)
+
 Davacı vekili asıl dava dilekçesinde; 25.10.2014 tarihinde ticari otobüsün sebep olduğu tek taraflı kazada davacının ağır yaralanarak malul kaldığını, otobüs sürücüsünün %100 kusurlu olduğunu ve yolcu olan müvekkilinin kusursuz olduğunu, kaza tarihi itibariyle ticari otobüsün Ferdi Kaza Koltuk Sigortası ile davalı ... nezdinde sigortalanmış olduğunu, maluliyet oranında oluşan zararın davacıya ödenmesi gerektiğini ileri sürerek, 175.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -183,6 +203,8 @@ Davalı vekili asıl dava ve birleşen davada cevap dilekçesinde; trafik kazas�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005741900)
 
 Davacı vekili; 21.11.2011 tarihinde davacının boyun ağrısı şikayeti nedeniyle davalı hastaneye başvurduğunu ve nöbetçi doktorun onayıyla hemşire tarafından kendisine iğne yapıldığını, iğnenin kalçadan enjekte edilmesi sırasında büyük bir acı hissettiğini, devamında da ayağında ağrı ve uyuşmanın sürdüğünü, başka bir sağlık kurumunda yapılan muayene neticesinde yapılan iğnenin kalça ve uyluk düzeyinde siyatik sinir yaralanmasına neden olduğunu öğrendiğini, bu rahatsızlık nedeniyle çok sıkıntı ve acı çeken davacının tedavisine devam edildiğini, bu rahatsızlık nedeniyle işlerini de ifa edemediğini, maddi ve manevi zarara uğradığını ve ortaya çıkan bu sonucun davalının kusuru nedeniyle oluştuğunu ileri sürerek; fazlaya dair haklarını saklı tutmak suretiyle 1.000,00 TL maddi ve 30.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 16.03.2023 tarihli ıslah ile birlikte maddi tazminat talebini 156.408,28 TL'ye yükseltmiştir.
 
@@ -200,6 +222,8 @@ bakımından davanın kısmen kabulü ile, 20.000,00 TL manevi tazminat bedelini
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanununa uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011206000)
 
 Yargıtay (Kapatılan) 13.
 Hukuk Dairesinin 14.01.2020 tarihli ve 2018/6045 E., 2020/98 K. sayılı ilamıyla; yargılama sırasında Yüksek Sağlık Şurasından raporlar alındığı, raporlarda davalı doktor ile hastanenin herhangi bir kusuru olmadığı belirlenmiş ise de; anılan raporların taraf iddialarını yanıtlayacak ve davalı doktorun teşhis ve tedavide yeterli özen ve dikkati gösterip göstermediğini ortaya koyacak nitelikte yeterli açıklamayı içermediği, olayda davalıların kusurlu olup olmadığının tespiti için bu raporlara dayanılarak hüküm kurulamayacağı, nitekim davacı tarafça bu raporlara itiraz edildiği, o halde mahkemece, doğum öncesindeki muayene ve tedavilere ilişkin tüm bilgiler, kayıtlar ilgili hastaneden celp edilerek üniversitelerin tıp fakültelerinde görevli öğretim üyelerinden kadın hastalıkları ve doğum konusunda uzman, akademik kariyere sahip üç kişilik bilirkişi kurulundan, davalı doktorun doğum esnasında aldığı kararlar, özellikle doğum haftası ve bebeğin kilosu dikkate alınarak normal doğum için yeterli şekilde aydınlatıp aydınlatmadığı, hastaneye yatırıldığından sonraki saat 16:00 ile 18:00 saatleri arasında anne ve bebeğin takibinin düzenli olarak yapılıp yapılmadığı, normal doğumun

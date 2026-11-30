@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097452900)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleşen davaların kısmen kabulüne karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 37
 
 ## Yargıtay 3. HD 2024/3178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098365900)
+
 Davacı vekili; davalının kanca atarak, zati sayaç kullanarak, endeks düzelterek vs kaçak elektrik kullandığını, davalı hakkında ödenmeyen kaçak elektrik faturaları ile bu faturalara ait gecikme zammı ve gecikme zammına ait Katma değer vergisi ile birlikte tahsili için icra takibinde bulunulduğunu, davalının icra takibine itiraz ederek takibi durdurduğunu, davalının ödemesi gereken kaçak elektrik bedelinin 8.236,70 YTL, tahakkuk tarihine kadar gecikme zammı tutarının 3.719,66 YTL, KDV'nin 669,54 TL olduğunu, ileri sürerek; davalının vaki itirazının iptaline ve takibin devamına, icra inkar tazminatı, mahkeme masrafları ve vekalet ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ Davaya konu icra takibi davalı ve dava dışı ... Ltd. Şti. adına başlatıl
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040925300)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılardan oluşan iş ortaklığı arasında 17.11.2014 tarihli “Satış Sözleşmesi” akdedildiğini, sözleşme bedelinin bir kısmının teslim öncesinde belirlenen tarihlerde ödendiğini, bakiye %10’luk tutarın ise (36.580 €) sözleşme konusu kojen grubunun çalışır vaziyette tesliminden sonra 1 hafta içerisinde ödeneceğinin kararlaştırıldığını, müvekkilinin sözleşme konusu konjenerasyon ünitesinin davalı yana eksiksiz ve hasarsız olarak teslimi sonrasında bahse konu ünitede davalı yanın kusuru ile arıza meydana geldiğini, arızanın onarılması amacıyla taraflar arasında 08.11.2016 tarihli “Onarım Sözleşmesi” imzalandığını, iş bu sözleşmenin 3 üncü maddesi uyarınca da satış rakamından kalan bakiye tutarın kojenin devreye alınması beklenmeden test sonuçlarının muhataba iletilmesinden sonra bir hafta içinde müvekkiline ödeneceği hususunda mutabık kalındığını, ancak 27.12.2016 tarihinde test sonuçlarını içeren rapor davalı yana iletilmişse de davalıların her türlü sözlü ve yazılı bildirime rağmen borcunu ödemekten imtina ettiğini, buna istinaden ödenmeyen 36.580 Euro tutarındaki bakiye borç için Adana 1.
 
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/2473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096420400)
+
 Davacı vekili, ortağı olduğu ... Sanayi ve Dış Ticaret Limited Şirketinde davalının mali müşavir olarak çalıştığını, 18.12.2008 tarihinde verdiği genel vekaletnamenin davalı tarafından kötüye kullanılarak şirketteki hissesinin izni ve isteği dışında diğer şirket ortağı dava dışı ...'e noter aracılığıyla 04.12.2009 tarihinde 24.500.00-TL bedel karşılığında devredildiğini, kendisine herhangi bir bedelin ödenmediğini, davalıyı 31.12.2009 tarihinde azlettiğini belirterek, 25.000.00-TL devir bedelinin işlemiş faizi ile birlikte tahsili için davalı aleyhine başlattığı icra takibine vaki itirazın iptali ile %40 icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -90,6 +98,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 6. HD 2024/1638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094675600)
+
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -103,9 +113,13 @@ Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derece M
 
 ## Yargıtay 5. HD 2023/12102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977900200)
+
 Davanın fatura alacağının tahsili istemiyle başlatılan icra takibine yapılan itirazın iptaline ilişkin olduğu, 6098 ... ... Borçlar Kanunu'nun 89 uncu maddesi gereğince yetkinin davacının yerleşim yeri mahkemesi olduğu düşünüldüğünde yetkili mahkemenin Bakırköy Mahkemeleri olacağı, ancak davacı tarafın bu yönde hakkını kullanmadığı, İstanbul Mahkemelerinin yetkili olacağına dair başkaca özel düzenleme bulunmadığı, genel yetki kuralları gereğince davalının yerleşim yerinin Ankara ili olduğu, davalının da usulüne uygun yetki itirazında bulunarak davanın Ankara Asliye Ticaret Mahkemesine gönderilmesini talep ettiği gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 11. HD 2023/6934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987112100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin 1994 yılından bu yana "... Ticaret" ticaret unvanı ve markasıyla Hatay ... ve ilçelerinde geniş bir portföyü olan bir şirket olduğunu, şirketin ortaklığından ayrılan eski ortaklarının müvekkili şirketin müşteri portföyünden yararlanmak ve müşteri çevresini kendisine çekmek amacıyla 16.06.2016 tarihinde aynı ticaret unvanı ile ''... Ticaret'' aynı cadde üzerinde şirket merkezinin tam karşısında aynı faaliyet alanıyla herhangi bir izin almaksızın haksız rekabete yol açacak şekilde iş yeri açtığını, Hatay 3.
 
@@ -125,6 +139,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994550800)
+
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; müvekkili şirketin yurt içi ve yurt dışında inşaat ve taahhüt işleri gerçekleştirdiğini, davalı ... Mühendislik..
 
 …
@@ -143,6 +159,8 @@ Yukarıda da ifade edildiği üzere takipte talep edilen alacak 24.12.2013 tarih
 
 ## Yargıtay 11. HD 2023/5975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981821900)
+
 Davacı vekili dava dilekçesinde; davalının davacının eski acentesi olduğu, davalının tahsil ettiği primleri davacıya intikal ettirmediğini, 123.931,99 TL borcu bulunduğunu, davalının borçlarının teminatı olarak, acentelik sözleşmesinin imzalanması sırasında, davacı lehine taşınmazı üzerinde ipotek tesis ettiğini, davalı borçlarını ödemeyince ipoteğin paraya çevrilmesi yolu ile takip yaptıklarını, davalının takibe haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek itirazın iptalini, % 20 icra inkâr tazminatının tahsilini talep etmiştir.
 
 …
@@ -155,7 +173,7 @@ Mahkemece 12.11.2013 tarih, 2013/127 E. ve 2013/275 K. sayılı kararı ile; dav
 
 …
 
-Mahkemenin yukarıda tarih ve numarası belirtilen karar ile; davalının davacının eski acentesi olduğu, davalının tahsil ettiği primleri davacıya intikal ettirmemesi üzerine davacının taraflar arasındaki acentelik ilişkisine istinaden teminat olarak gösterilen taşınmazın paraya çevrilmesi amacıyla İstanbul 10. İcra Müdürlüğünün 2012/2626 E. sayılı dosyası üzerinden (tahsilde tekerrür olmamak kaydıyla) ipoteğin paraya çevrilmesi yoluyla takibe giriştiği, davalının süresinde itirazı üzerine takibin durduğu, davacının iş bu davayı açarak itirazın iptalini talep ettiği, yine aynı acentelik ilişkisinin teminatı olarak dava dışı Galip Akkaya tarafından da başka bir taşınmaz üzerinde ipotek verildiği, bu taşınmazın paraya çevrilmesine ilişkin yapılan takipte asıl borçlu ve kefilin itirazı üzerine İstanbul 9.
+Mahkemenin yukarıda tarih ve numarası belirtilen karar ile; davalının davacının eski acentesi olduğu, davalının tahsil ettiği primleri davacıya intikal ettirmemesi üzerine davacının taraflar arasındaki acentelik ilişkisine istinaden teminat olarak gösterilen taşınmazın paraya çevrilmesi amacıyla İstanbul 10. İcra Müdürlüğünün 2012/2626 E. sayılı dosyası üzerinden (tahsilde tekerrür olmamak kaydıyla) ipoteğin paraya çevrilmesi yoluyla takibe giriştiği, davalının süresinde itirazı üzerine takibin durduğu, davacının iş bu davayı açarak itirazın iptalini talep ettiği, yine aynı acentelik ilişkisinin teminatı olarak dava dışı ... tarafından da başka bir taşınmaz üzerinde ipotek verildiği, bu taşınmazın paraya çevrilmesine ilişkin yapılan takipte asıl borçlu ve kefilin itirazı üzerine İstanbul 9.
 Asliye Ticaret Mahkemesinin 2013/143 E. sayılı dosyası üzerinden yargılamanın yürütüldüğü, bahse konu dosyada davacı ve davalıya ait ticari kayıtlar üzerinde gerekli inceleme yapılarak rapor alındığı, Mahkemece yaptırılacak olan incelemenin de aynı kapsamda olduğu dikkate alındığında tekrardan inceleme yapılmasının esasa etkili olmayacağı, düzenlenen raporların hükme esas alınabileceğine kanaat getirildiği, tarafların ticari kayıtları üzerinde yapılan inceleme üzerinde düzenlenen raporlarda davalıya ait 2003-2008 yıllarına ait ticari defterlerin imha edilmiş olması sebebiyle incelenemediği, 2009 - 2013 yıllarına ait dönemde ise işletme defteri tutulduğu aktif ve pasif tablosu olmadığından alacak borç durumunun tespit edilmediği, kapalı ekrana geçildikten sonra davacıya 63.438,93 TL ödeme yapıldığının tespit edildiği, davacı defterleri üzerinde yapılan incelemede davalının yapmış olduğu ödemelerin kayıtlarda yer aldığı yine sonradan yapılan 63.438,93 TL'lik ödemenin de kayıtlarda yer aldığı, davalının ticari defterlere göre takip tarihi itibarı ile 123.728,47 TL davacıya borçlu olduğunun tespit edildiği, şu hale göre davacının takipte haklı olduğu, her ne kadar 58.931,99 TL asıl
 alacak ve 27.609,23 TL işlemiş faiz olmak üzere toplam 86.541,22 TL üzerinden takip başlatılmış ise de emsal nitelikteki Yargıtay 19. Hukuk Dairesinin 07.03.2012 tarih 2011/10999 E.- 2012/3623 K. sayılı ilamı ve Yargıtay 11. Hukuk Dairesi 05.10.2009 tarih 2008/5520 E. 2009/9990 K. sayılı ilamı dikkate alındığında ipoteğin üst sınır ipoteği olduğu, 78.750,00 TL üst sınır belirlendiği, ipotekten kaynaklı sorumluluğun bu üst sınırı aşamayacağı, ileride vücut bulacak ana borç ile buna eklenecek faiz, icra takip giderleri ve yanlarca kararlaştırılan diğer ferilerin, tarafların ipotek tesir edilirken rızaları ile tespit edilen miktarı aşmasının mümkün olmadığı dikkate alınarak davanın kısmen kabulü ile davalının itirazında haksız ve kötü niyetli olduğu inkar tazminatının şartlarının oluştuğu gerekçesiyle % 20 icra inkar tazminatına hükmedilmesine karar verilmiştir.
 
@@ -164,6 +182,8 @@ alacak ve 27.609,23 TL işlemiş faiz olmak üzere toplam 86.541,22 TL üzerinde
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971751800)
 
 Davacı alt yüklenici vekili birleşen dava dilekçesinde; davacı ile davalı şirket arasında 13.03.2009 tarihli sözleşme imzalandığını ve sözleşmedeki edimini tamamlayarak davalıya teslim hale getirildiğini, faturaların da davalıya tebliğ edildiğini, 12.10.2009 ve 13.10.2009 tarihlerinde müvekkilinin, işin tamamlandığını ve teslime hazır olduğunu bildirerek geçici kabul çağrısında bulunmuş ise de davalı şirketin, geçici kabulü yapmadığını, Pendik 1. Sulh Hukuk Mahkemesi 2009/334 D. İş sayılı dosyada, işin tamamlanma oranının %99 seviyesinde olduğunun tespit edildiğini, asıl işveren TSKB-GYO'ya geçici kabulün yaptırıldığını, davalının nakit teminat kesintilerini iade etmemesi üzerine Üsküdar 5.
 
@@ -186,6 +206,8 @@ yatırılarak açılmış bir dava bulunmadığından bu hususta karar verilmesi
 Asıl dava yönünden 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925884000)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri ile davalı arasında imzalanan sözleşmeye göre müvekkillerinin Rusya’nın Petersburg şehrinde davalının yapımını üstlendiği inşaatın temel imalatlarını üstlendiğini, müvekkillerince ilk 2 etabın tamamlandığını ancak davalının devam eden işleri dava dışı şirketlere tamamlattırdığını, dosyaya sunulan tespit raporuna davalının itiraz dilekçesinde işin %54’ünün müvekkillerince yapıldığının kabul edildiğini, %54’e karşılık gelen iş bedelinin tahsili için başlatılan icra takibine itirazın iptali ile icra inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 

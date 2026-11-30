@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2015/1513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181830900)
+
 Davalı cevabında, akdi ilişkiyi kabul etmiş, davacıya avans olarak çekler verildiğini, ancak davacının üstlendiği işleri ifa etmediğini, mal ve hizmet tesliminde bulunmadığını, fatura konusu işleri yapmadığını, çeklerin karşılıksız kaldığını, faturanın da tebliğ edilmediğini, faturaya dayanarak haklarında İcra Müdürlüğü'nün 2006/12385 sayılı dosyasıyla icra takibi başlatıldığını, faturadan ilk kez bu takip nedeniyle haberdar olduklarını, takibe itirazları üzerine haklarında Asliye Ticaret Mahkemesi'nin 2007/730 Esas sayılı dosyasıyla itirazın iptâli davası açıldığını, takip edilmediğinden bu dosyanın işlemden kaldırıldığını,İcra Müdürlüğü'nün 2011/13506 sayılı dosyasıyla yeniden takip başlatılarak eldeki davanın açıldığını, davanın zamanaşımına uğradığını savunarak reddini istemiştir.
 
 …
@@ -31,6 +33,8 @@ Yerel mahkeme kararının açıklanan nedenlere göre bozulması gerektiği gör
 
 ## Yargıtay 20. HD 2015/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192139100)
+
 Taraflar arasında görülen dava sırasında davalılar vekili tarafından 11.07.2014 tarihli dilekçe ile "...Davacı tarafın alacağın tahsili istemiyle birlikte terditli olarak itirazın iptali ve takibin devamı şeklinde açık talebinin olmasına rağmen ve 1 yıllık hak düşürücü süre geçtiği halde, davacı tarafa dava dilekçesinin açıklanması için soru yöneltilmesi, davacı tarafın ilk talebinin itirazın iptali olmasına rağmen, davacının talebi doğrultusunda davanın alacak davası olduğu şeklinde derkenar verilmesi, dilekçeler teatisi tamamlanmadan öninceleme için gün verilmesi, öninceleme duruşmasında, davacı vekilinin 27.06.2014 tarihli dilekçesine karşı beyanda bulunmak üzere taraflarına söz hakkı veya süre verilmeden, bu dilekçe ile istenen davaya alacak davası olarak devam edilmesine ilişkin talebin karara bağlanması nedeniyle hâkimin tarafsızlığından şüphe duyulduğu, hâkim hakkında Hakimler ve Savcılar Yüksek Kurulu'na ve Adalet Bakanlığı'na şikayette bulunulacağı...” gerekçesiyle reddi hâkim yoluna başvurulmuştur.
 
 …
@@ -38,6 +42,8 @@ Taraflar arasında görülen dava sırasında davalılar vekili tarafından 11.0
 SONUÇ: Yukarıda açıklanan nedenlerle; davalılar vekilinin temyiz itirazlarının kabulü ile merci kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/41047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103458300)
 
 Davacı,davalı banka ile yapılan konut kredi sözleşmesi nedeniyle davalı tarafından dosya masrafı vs. adı altında haksız kesinti yapıldığını, bu kesintiye ilişkin bedellerin iadesi için Tüketici Sorunları Hakem heyetine yaptığı başvurusu üzerine kesintiye konu 1.800 TL bedelin iadesine karar verildiğini,bu karara konu bedelin tahsili için ilamsız takip yaptıklarını, davalının itirazı üzerine icra takibinin durduğunu ileri sürerek,icra takibine vaki itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -53,6 +59,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 17. HD 2014/19424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/374026500)
+
 Davacı vekili, davalının işleteni olduğu zorunlu koltuk ferdi kaza sigortası bulunmayan aracın karıştığı kaza sonucu ölen yolcular için davacının ödemek zorunda kaldığı maddi tazminatın rücuan tahsili için ... 2. İcra Müdürlüğünde başlatılan icra takibine davalı tarafından itiraz edildiği belirtilerek itirazın iptaline karar verilmesini talep etmiş, davalı vekili, davanın reddini savunmuş, Mahkemece, iddia, savunma ve toplanan kanıtlara göre; itirazın iptaline konu icra takibinin şişlide yapıldığı, ... yetki alanı içinde yapılmış icra takibi bulunmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiş, bu hükmün Dairenin 11.3.2014 gün ve 2013/2870 Karar- 2014/3441 Esas sayılı kararı ile düzeltilerek onanmasına karar verilmiş ise de;
 
 …
@@ -62,6 +70,8 @@ Bu durumda mahkemece dava dilekçesinin tam ıslah edilmek suretiyle alacak dava
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile dairenin 11.3.2014 gün ve 2013/2870 Karar- 2014/3441 Esas sayılı düzelterek onanma ilamının kaldırılarak hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/16888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107437700)
 
 Mahkemece 08.02.2012 Tarih, 2011/532-2012/37 Esas Karar sayılı karar ile, davacı şirket adına davayı açan kişilerin temsile yetkili olmadığından bahisle davanın usulden reddine karar verilmiş, Dairemizin 11.09.2012 Tarih ve 2012/6029-2012/12726 Esas Karar sayılı ilamı ile süresi sona eren yönetim kurulu üyelerinin yerlerine yenileri seçilinceye kadar zorunlu olarak görevlerine devam edeceği, bu nedenle dava açma ehliyetinin bulunduğu gerekçesiyle hüküm bozulmuştur.
 
@@ -73,6 +83,8 @@ Birleşen dava yönünden, İİK 67/4 maddesi uyarınca itiraza uğrayan alacak 
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin asıl davaya yönelik temyiz itirazlarının reddi ile asıl dava yönünden verilen hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2014/16499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371238300)
 
 Davacı vekili, müvekkilinin sigortalısının 6.200 Euro bedelli emtiasının davalı taşıyıcının sorumluluğu altında taşınırken kaybolduğunu, bu nedenle sigortalısına 10.108 TL tazminat ödediğini ve sigortalısının halefi olduğunu, taşıyıcının kaybolan eşya ile ilgili makul ve kabul edilebilir bir açıklaması olmadığı için ağır kusurlu sayılması gerektiğini, ayrıca ödenen tazminatın rücuen tahsili için icra takibi de başlattığını, davalı tarafın takibe itiraz ettiğini ve takibin durduğunu ileri sürerek müvekkilinin sigortalısına nakliye hasarı için ödediği 10.108 TL hasar tazminatının ödeme tarihinden itibaren işletilecek avans faizi ile birlikte davalıdan tahsil edilmesini talep ve dava etmiş, 06.03.2012 tarihli ıslah dilekçesi ile de davalı aleyhine ikame edilen alacak davasının itirazın iptali davası olarak devamını istemiştir.
 
@@ -86,6 +98,8 @@ Ancak, İİK'nun 67/1. maddesi gereğince takip talebine itiraz edilen alacaklı
 
 ## Yargıtay 3. HD 2014/8384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88900200)
+
 Davalı vekili süresinde verdiği cevap dilekçesi ile; yetki ve hak düşürücü sürenin geçtiğine yönelik itirazlarda bulunmuş ve zamanaşımı def'ini ileri sürmüş, mahkemece; davaya alacak davası olarak devam edilmesi yönünde ara kararı alınarak alacağın dayanağı olan kaçak tüketim faturasının 21/10/1999, gecikme zammı faturasının ise 29/12/1999 tarihli olduğu, davanın haksız fiilden kaynaklanan uyuşmazlığa ilişkin alacak davası olduğu, BK madde 60'da öngörülen 1 ve 10 yıllık zamanaşımı süresine tabi bulunduğu, takip tarihi 10/02/2000 olduğu, davanın ise 13/07/2011 tarihinde açıldığına, takipten sonra zamanaşımını kesen bir işlem de bulunmadığı ve suç teşkil eden kaçak tüketim eyleminin gerçekleştiği tarihten itibaren 5 yıllık ceza zamanaşımı süresi de geçmiş bulunduğu gerekçeleri ile davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 HMK. 26.(HUMK 74.) maddesi gereğince hakim, tarafların iddia ve savunmaları ile bağlı olup, talepten fazlaya hükmedemez. Somut olayda, davanın itirazın iptali istemiyle açılmış olması nedeniyle davacı talebine uygun olarak bu şekilde görülüp incelenmesi gerekirken, usul ve yasaya aykırı şekilde bir yıllık hak düşürücü süre aşıldıktan sonra açılması nedeniyle alacak davası olarak bakılması doğru olmadığı gibi, hak düşürücü sürenin geçirildiğinden de söz edilemez. Şöyle ki, İİK.'nun 67/1.maddesi gereğince icra takibinde bulunan ve bu takibe itiraz edilmiş olan alacaklı bu itirazın kendisine tebliği tarihinden itibaden bir yıl içinde itirazın iptali davası açabilir. Bir yıllık sürenin başlangıcı, icra dosyasına itirazın alacaklıya tebliğ tarihi olup, bu itiraz alacaklıya tebliğ olunmadıkça hak düşürücü süre işlemeye başlamaz.
@@ -96,6 +110,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2014/4590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107187400)
+
 Davalı vekili, müvekkilinin dava konusu faturalar karşılığında herhangi bir borcu bulunmadığını bildirerek davanın reddini istemiştir.
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; davanın itirazın iptali davası olduğu, davalının takipte gönderilen ödeme emrine 10/07/2009 tarihinde itiraz ettiği, itiraz dilekçesinin davacı alacaklı vekiline 24/07/2009 tarihinde tebliğ edildiği, ancak davanın itiraz dilekçesinin tebliği tarihinden itibaren 1 yılık süre içerisinde açılmadığı, söz konusu 1 yıllık sürenin hak düşürücü süre olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -105,6 +121,8 @@ Dava, alacak davası olup niteliği itibariyle somut olayda hak düşürücü s�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/3441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/368643900)
 
 Davacı vekili, davalının işleteni olduğun zorunlu koltuk ferdi kaza sigortası bulunmayan aracın karıştığı kaza sonucu ölen yolcular için davacının ödemek zorunda kaldığı maddi tazminatın rücuan tahsili için ....İcra Müdürlüğünde başlatılan icra takibine davalı tarafından itiraz edildiği belirtilerek itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -120,6 +138,8 @@ Bu halde davanın ıslahın mümkün olması nedeniyle yerel mahkeme kararının
 
 ## Yargıtay 11. HD 2014/2495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101726600)
+
 Mahkemece, iddia, savunma, toplanan kanıtlar, bilirkişi raporu ve tüm dosya kapsamına göre, BK 60. maddesi gereğince davanın niteliği itibari ile bir yıllık zamanaşımı süresine tabi olduğu, davalı tarafın yasal süre içerisinde zamanaşımı itirazında bulunduğu, haczin 14.08.2007 tarihinde kalktığı, haksız ihtiyati haciz nedeniyle tazminat davası ise 17.07.2009 tarihinde bir yıllık süreyi bir hayli geçtikten sonra açıldığı, buna göre bu davanın açıkça zamanaşımına uğradığı, yine haciz ile zarar arasındaki illiyet bağının ispat olunamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -132,6 +152,8 @@ Dava, haksız ihtiyati hacizden kaynaklanan tazminat istemine ilişkindir. Haks�
 SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102572200)
 
 Davacı, davalının ... Ltd Firmasındaki haklarının korunması ve kullanılması amacıyla 11.5.2006 tarihli avukatlık ücret sözleşmesinin imzalandığını, bu amaçla açılan davada,karşı tarafla anlaşarak hisselerini devrettiği ve davadan feragat etmesi için yazılı talimat vermesi üzerine, 11.12.2006 tarihinde davanın feragat nedeniyle reddine karar verildiğini bildirerek, sözleşmenin (b) bendine göre vekalet ücretinin tahsili için yaptığı takibe vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -147,6 +169,8 @@ Anılan madde hükmünde özetle,maddede yazılı belgelere sahip alacaklının 
 SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/76 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106010800)
 
 Davacı vekili, müvekkiline trafik sigortalı aracın davalıya ait araçla karışmış olduğu trafik kazası üzerine hasar gören davalıya ait araç için tazminat ödemesinde bulunduklarını ancak daha sonra Adli Tıp Kurulunca düzenlenmiş olan bilirkişi raporunda sigortalılarının kusursuz olduğunun anlaşıldığını belirtip fazlaya ilişkin hakları saklı kalmak üzere hasar tutarı için davalıya ödenen 17.116,00 TL’nin 09.09.2011 ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -168,6 +192,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2013/19879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481216800)
+
 Davalılar vekili, davacı şirketin aynı alacağın tahsili için giriştiği icra takibine itiraz edildiğini, hak düşürücü süre içinde itirazın iptali davası açmayan davacının takip hukukuna dayalı herhangi bir hakkı kalmadığını bildirerek davanın reddini istemiştir.
 
 Mahkemece, benimsenen bilirkişi kurulu raporu doğrultusunda; davanın kısmen kabulüne itirazın iptaline, takibin asıl alacak 360.777,57 TL üzerinden davamına, %40 tazminata karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
@@ -177,6 +203,8 @@ Mahkemece, benimsenen bilirkişi kurulu raporu doğrultusunda; davanın kısmen 
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2013/3608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/249952600)
 
 Davacı, işçilik alacaklarının tahisili için davalı (borçlu) aleyhine ilamsız icra takibi başlatığını, davalının faize itiraz ettiğini ve faiz yönünden takibin durduğunu ileri sürerek, davalı (borçlu) tarafından icra takibi sırasında işlemiş ve işleyecek faize yapılan itirazın iptali ile takibin devamına bu mümkün olmadığı takdirde işlemiş ve işleyecek faiz alacağının tahsiline karar verilmesini istemiştir.
 
@@ -194,6 +222,8 @@ Mahkeme, toplanan kanıtlar ve bilirkişi raporuna dayanarak, itirazın iptali d
 
 ## Yargıtay 11. HD 2013/1716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254918600)
+
 Davacı vekili, müvekkili nezdinde sigortalı emtianın davalılardan ... tarafından düzenlenen, diğer davalı şirketin de logosu ve imzasının yer aldığı konşimento ile ... gemisine sağlam olarak yüklendiğini, ancak zayi olmuş halde teslim edildiğini, davalıların ağır kusurlu olduklarını, hasar bedelinin sigortalıya ödendiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.626,86 Euro'nun 25.08.2009 tarihinden itibaren devlet bankalarının Euro cinsi dövize uyguladığı en yüksek banka mevduat faiziyle davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, TTK'nun 1067. maddesinde öngörülen 1 yıllık hakdüşürücü sürenin geçtiğini, davalı ...'nin diğer davalının acentesi olduğunu, acenteye karşı doğrudan doğruya dava açılamayacağından davanın davalı acente yönünden husumet yokluğundan reddi gerektiğini, hasarın yükleyici tarafından gerçekleştirilen hatalı yükleme ve istiflemeden kaynaklandığını, konteynırın müvekkiline kapalı ve mühürlü olarak teslim edildiğini savunarak, davanın reddini istemiştir.
@@ -207,6 +237,8 @@ Dava alacak istemine ilişkin olup, Dairemizin son yıllarda istikrar kazanan i�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddiyle HUMK'nun 438/son maddesi uyarınca sonucu itibariyle doğru bulunan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2012/36911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212544000)
 
 Davacı, davalı tarafça Toplu İş Sözleşmesi ve İş Kanunu hükümleri çerçevesinde hak etmiş olduğu 2003 yılı Ekim, Kasım Aralık, 2004 yılı Ocak ,Şubat, Mart aylarına ait toplam 3.189,93 TL ücret alacağının, 12.097,50 TL ikramiye alacağının, toplam 2.000 TL değerindeki iş sözleşmesi gereğince verilmesi gereken sosyal yardımların ödenmediğini, bu alacaklarının tahsiline ilişkin Nevşehir 2. İcra Müdürlüğünün 2008/6197 Esas sayılı dosyası üzerinden başlatılan icra takibinin davalının itirazı sonucu sonuçsuz kaldığını ileri sürerek, ikramiye, ücret ve sosyal yardım alacaklarının tahsilini istemiştir.
 

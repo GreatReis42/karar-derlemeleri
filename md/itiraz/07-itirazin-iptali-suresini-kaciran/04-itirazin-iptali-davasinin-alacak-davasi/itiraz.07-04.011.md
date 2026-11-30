@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044258100)
+
 …
 
 : Eldeki dava; genel kredi sözleşmesinin müteselsil kefilleri hakkında açılan alacak davasıdır. Temlik alan davacıya alacağı temlik eden banka tarafından davalı borçlular hakkında İstanbul ... İcra Dairesinin ... esas sayılı dosyasından 11.11.1999 tarihinde başlatılan icra takibine davalıların itirazı üzerine;İstanbul 1.
@@ -41,6 +43,8 @@ Eldeki dava alacak davası olmayıp itirazın iptali davası niteliğindedir. Ya
 
 ## İstanbul BAM 12. HD 2024/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017768200)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, davacı tarafça Beşiktaş ....Noterliği’nin 17.07.2018 tarih ve ... yevmiye nolu hesap kat ihtarnamesi ile 4.925.609,07-TL nakdi alacak yönünden hesabın 17.07.2018 tarihinde kat edildiği, kat ihtarının davalı asıl borçlu ... Ort. AŞ'ye 19/07/2018 tarihinde tebliğ edildiği, davalı asıl borçlunun ve ... Holding AŞ'nin verilen 1 günlük süre sonrası 21/07/2018 tarihinde temerrüde düştüğü, davalı kefil ...'liye yapılan tebligatın ise iade döndüğü, tebliğ edilmeyen hesap kat ihtarından dolayı davalı kefilin dava tarihi olan 22/06/2022 tarihinde temerrüde düştüğünün kabul edildiği, her ne kadar davacı vekili bilirkişi raporuna itirazında davadan önce İstanbul ... İcra Dairesinin ... Esas sayılı dosyasında kefiller hakkında takip yapıldığı, ancak itirazın iptali davası ikame edilmeyip dosyanın takipsiz kaldığı, bu nedenle huzurdaki alacak davasının açıldığı, dava dilekçesinde, arabuluculuk tutanağında ya da delillerini sunması gereken sürede icra takibinden bahsedilmediğinden davacının sonradan bildirdiği delile itibar edilmediği, Beşiktaş ...
 Noterliği'nin 17/07/2018 tarihli ihtarnamesinde hesabın kat edildiği 17/07/2018 tarihi itibariyle alacak 5.006.026,77-TL olarak hesaplanmış ise de; bilirkişi tarafından yapılan hesaplama mahkemece denetlenerek yerinde görüldüğünden; davalı asıl borçlu ve davalı ... Girişim Sermayesi Yatırım Ortaklığı AŞ ve davalı ... Holding AŞ yönünden temerrüt tarihi itibari ile hesaplanan asıl alacak tutarı 4.925.609,07-TL'ye temerrüt tarihi olan 21/07/2018 tarihinden itibaren yıllık %42,08 oranında sözleşmesel temerrüt faizi işletilmesine, davalı ... yönünden ise; kat tarihi itibariyle asıl alacak tutarı olan 4.915.699,02-TL alacağa kat tarihi olan 17/07/2018 tarihinden temerrüt tarihi olarak kabul edilen ve dava tarihi olan 22/06/2022 tarihine kadar krediye fiilen uygulanan akdi faiz oranı olan %17,52; dava tarihi olan 22/06/2022 tarihinden itibaren yıllık %42,08 oranında sözleşmesel temerrüt faizi işletilmek suretiyle davalılardan alınarak davacıya ödenmesine ,fazla istemin reddine karar verilmiştir.
 
@@ -49,6 +53,8 @@ Noterliği'nin 17/07/2018 tarihli ihtarnamesinde hesabın kat edildiği 17/07/20
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 7. Asliye Ticaret Mahkemesi'nin 21/09/2023 Tarih 2022/439 Esas 2023/583 Karar sayılı kararının HMK 353(1)b-2 gereği KALDIRILMASINA; Davanın kısmen kabulü ile; davalı ... Yatırım Ortaklığı A.Ş ve davalı ... Holding AŞ yönünden temerrüt tarihi itibari ile hesaplanan 4.925.609 …
 
 ## İzmir BAM 4. HD 2024/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998939200)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirkete ait ... plakalı aracın, 25/02/2017 tarihinde diğer davalı ...’ın sevk ve idaresinde iken, hatalı ve kontrolsüz şekilde geri manevra yapması nedeni ile müvekkil şirkete ait ... plakalı araca sağ ön köşe çamurluk ,tampon ve kaput kısımlarına çarpması sonucunda maddi hasarlı trafik kazası meydana geldiği, kazanın oluşumuna davalı sürücünün kusurlu hareketlerinin neden olduğu, ... plakalı araç, ... A.Ş.ye zorunlu mali sorumluluk sigortası ile sigortalandığı, müvekkil şirket tarafından 16.500,00 TL Değer kaybı ve 1.500,00 TL kazanç kaybı için İzmir 22.
 
@@ -72,6 +78,8 @@ Davacı ve davalı şirket vekilinin tüm istinaf nedenleri yerinde görülmedi�
 
 ## İstanbul BAM 17. HD 2024/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027386000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; taraflar arasındaki ihtilafın Dijital Televizyon İçerik Hizmetleri İş Yeri Kullanma Sözleşmesinden kaynaklandığı, davacının sözleşmeyi 18/02/2016 tarihinde tek taraflı olarak feshettiği, davalı hizmet sağlayıcılara sözleşme konusu iş yerinin 11/08/2015 tarihinde kapandığından bahisle davalı tarafça tahakkuk ve tahsil edilen fatura bedellerinden 6 ay 5 güne denk gelen 15.866,83 TL düşüldükten sonra bakiye kalan 15.009,17 TL'nın geri ödenmesinin ihtar ettiği, yasal ihtara rağmen ödenmeyen bu meblağın tahsili bakımından icra takibi yaptığı, nihayetinde bu ihtarname ile davacının alacağını belirttiği, davacı davasını belirsiz alacak davası olarak açtığı, davacının dava konusu ettiği alacak miktarı belli olduğundan belirsiz alacak davasını açmakta hukuki yararı bulunmadığı gerekçesi ile davacının davasının dava şartı yokluğu nedeniyle reddine karar verilmiştir.
 
 …
@@ -89,6 +97,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davacı vekilinin istin
 
 ## İstanbul BAM 12. HD 2024/458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037273800)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece, bilirkişi raporları ile dava konusu malların ayıplı olduğunun saptandığı, davacının gönderdiği e-postalar ile ayıp ihbarının süresinde olduğu, davacının satış bedelinden indirim ve genel hükümlere göre tazminat isteme hakkının bulunduğu, malzemelerin iade edilmediği ve davacı tarafça mevcut rapora göre karar verilmesi istenildiğinden bilirkişi tarafından malzemenin satış fiyatından hurda ve A2 kalite bedelinin mahsubu ile 118.799,33 USD'lik zarar tespiti yapıldığı, davalı vekilinin ileri sürdüğü % 3 firenin, üretici firmaların kullanacakları ham madde için tüm kesme biçme işlemlerinde ortaya çıkabilecek firelerin maliyet muhasebesinde her ihtimale karşı fabrika üretim firesi olarak ilave fire koyma hesabı olduğunu, mahsup edilecek bir hesabın bulunmadığı, ihtarname ile temerrüde düşüldüğü gözetilerek bu tarih itibari ile işlemiş faiz hesabının yapıldığı, depo masrafı ve mahrum kalınan kar ile ilgili bir delil olmadığı, icra takibinde istenmeyen KDV alacağının itirazın iptali davasında istenemeyeceği, davanın alacak davasına dönüştürülmediği, alacak yargılamayı gerektirdiğinden ve davacının takibi kötüniyetle yaptığı ispatlanamadığından tarafların inkar ve kötüniyet
 tazminatı taleplerinin kabul edilmediği, ihtarname ve delil tespiti masraflarının belgeli olanlarını talep edebileceği gözetilerek; davanın kısmen kabulü ile; tahsilde tekerrür olmamak üzere, davalı borçlunun İstanbul Anadolu ... İcra Dairesi'nin ... esas sayılı icra takip dosyasına yaptığı itirazın kısmen iptali ile; takibin 118.799,33-ABD Doları asıl alacak, 231-ABD Doları işlemiş faiz, 1.827,73-TL ihtarname ve delil tespiti masrafları yönünden takibin devamına, 118.799,33-ABD Doları asıl alacağa takip tarihinden itibaren işleyecek 3095 sayılı Yasanın 4/a maddesine göre Devlet Bankalarının USD cinsinden açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek temerrüt faizi oranı uygulanmak suretiyle hesaplanacak fiili ödeme günündeki Merkez Bankası efektif satış kuru TL karşılığı faiz işletilmesine, fazlaya ilişkin kâr kaybı ve depo gideri ve KDV'ye ilişkin istemin reddine, davacının kabul edilen alacakla ilgili icra inkâr tazminatı istemi ile davalının reddolunan kısımla ilgili kötü niyet tazminatı istemlerinin reddine karar verilmiştir.
@@ -98,6 +108,8 @@ tazminatı taleplerinin kabul edilmediği, ihtarname ve delil tespiti masraflar�
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2015/900 Esas - 2021/515 Karar 30/06/2021 tarihli kararının HMK'nin 353(1)b-2 gereği KALDIRILMASINA; Davanın kısmen kabulüne; davalı borçlunun İstanbul Anadolu 4. İcra Müdürlüğü'nün 2015/11115 esas sayılı icra takip dosyasına yaptığı itirazın kısmen iptali ile; takibin 114.095 …
 
 ## İstanbul BAM 13. HD 2024/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009300800)
 
 Asliye Ticaret Mahkemesi'nin 2022/863 E. sayılı dosyası üzerinden ikame edilen davanın da davalının ...'in ürünü olan bilgi ve belgeler ile ...'ın bilgi ve belgelerini ...'ye aktarması sebebiyle davalının gizlilik yükümlülüğü ve rekabet yasağına aykırı davranışlarına son verilmesi ile Sözleşme’nin “Gizlilik” başlıklı 2. maddesi doğrultusunda davalının gizlilik yükümlülüğüne aykırı davranışları sebebiyle ... ve ...'ın uğramış olduğu zararların tahsili amacıyla ikame edildiğini, nitekim Sözleşme’nin Cezai Şart başlıklı 5.maddesinin;
 "Çalışan işbu Sözleşme'de düzenlenen yükümlülüklerinden herhangi birine aykırı davranması halinde ...'ın talebi üzerine derhal, ihlal ettiği her bir yükümlülük için ...'ya vereceği zarar ziyan hariç olmak üzere son bir yıllık brüt maaşı tutarında cezai şart ödeyecektir." hükmünü havi olup davalının ihlal ettiği her bir yükümlülük sonucunda ... ve ...’ın uğramış olduğu zararları tahsil edebileceğinin düzenlendiğini;Huzurdaki itirazın iptali davasının, davalının ...'ın işbu dava tarihi itibarıyla yeni istifa etmiş olduğu eski müvekkili ... ile ...'ın, ...'dan istifa ettiği tarih itibarıyla vekilliğini üstlenen ...'de işe başlaması sebebiyle Sözleşme’nin “Rekabet Yasağı” başlıklı 3. maddesi doğrultusunda davalının rekabet yasağından kaynaklı olarak Sözleşme’nin “Cezai Şart” başlıklı 5. maddesinde öngörülen cezai şartın ...’a ödenmesi amacıyla ikame edilmiş iken İstanbul 5.
@@ -112,6 +124,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 45. HD 2024/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016283900)
+
 HMK'nın 176'ncı maddesinde davanın her iki tarafının da yargılama usulüyle ilgili bir işlemini kısmen veya tamamen ıslah edebileceği, ancak aynı dava içerisinde bu yola sadece bir kez başvurulabileceği; HMK’nın 177'nci maddesinde ıslahın tahkikatın bitimine kadar yapılabileceği, 180'nci maddesinde, davasını tamamen ıslah ettiğini bildiren taraf, bu bildirimden itibaren bir hafta içerisinde yeni bir dava dilekçesi vermek zorunda olduğu aksi halde, ıslah hakkı kullanılmış sayılacağı ve ıslah hiç yapılmamış gibi davaya devam edileceği belirtilmiştir.
 Ancak, davasını tamamen ıslah etmiş olan davacı, ıslah dilekçesinde aynı zamanda ıslah ettiği işlemi açıkça belirtmişse yani ıslah dilekçesi aynı zamanda yeni bir dava dilekçesi niteliğinde ise davacının artık yeni bir dava dilekçesi vermesine gerek yoktur.Davacı vekili 08/03/2021 tarihli tam ıslah talepli dilekçesinde, itirazın iptali davasını alacak davasına çevirdiklerini, davanın bu tarihten itibaren alacak davası olarak görülmesini talep etmiş ise de hem dava dilekçesinde hem de tam ıslah dilekçesinde dava edilen asıl alacak miktarı ile işlemiş faiz miktarı gösterilmemiş, davaya konu Sulhen Fesih Protokolüne istinaden 412.146,95TL asıl alacak, 39.707,44 TL işlemiş faiz olmak üzere toplam 451.854,39 TL alacağın tahsili için başlatılan takibe yapılan itirazın iptali istemli açılan davada harcı 251.854,00 TL üzerinden yatırmıştır. Mahkemece her ne kadar itirazın iptali davası alacak davasına dönüştüğünden takip tutarı üzerinden eksik harç tamamlanmış ise de öncelikle söz konusu ıslah dilekçesinin aynı zamanda yeni bir dava dilekçesinde niteliğinde olup olmadığına göre işlem yapması gerekmektedir.
 Yukarıda ifade edildiği üzere, ıslah dilekçesinde aynı zamanda ıslah ettiği işlemi açıkça belirtmiş olması gerekir. Oysa itirazın iptali davasına konu icra takibi 412.146,95TL asıl alacak, takibin tarihine kadar 39.707,44 TL işlemiş faiz olmak üzere toplam 451.854,39 TL üzerinden başlatılmış ise de harca esas değer 251.854,00 TL üzerinden yatırılmıştır.
@@ -125,6 +139,8 @@ HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istina
 
 ## İstanbul BAM 13. HD 2024/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988218500)
+
 Faturaların tebliğ edildiğinin alacaklı tarafça kanıtlanamaması ya da kanıtlanıp da süresinde iade edildiğinin borçlu tarafça kanıtlanması halinde, borçlu taraf alacaklının hizmet vermediğini savunmakta ise, faturaya konu hizmetin verildiğinin alacaklı tarafça kanıtlanması; borçlunun faturaları tebliğ alıp süresinden sonra iade etmesi halinde de faturanın alacaklı tarafça gönderilmesi şeklindeki icabı, borçlunun (faturayı defterine kaydetmemek ve hizmet almadığını savunmak suretiyle), kabul etmemesi ya da borçlunun faturayı kendi defterine kaydetmekle birlikte süresinde itiraz ve iade etmesi halinde hizmetin verildiğini yine alacaklının kanıtlaması gerekeceğinden, bu doğrultuda alacaklının delillerinin toplanıp değerlendirilmesi, şayet borçlunun faturaları kendi defterlerine kaydetmesi (faturaları deftere kayıt öncesinde ya da sonrasında süresi geçtikten sonra itiraz ve iade etmiş olması) halinde alacaklının (hizmet vermiş olsun ya da olmasın) HMK'nın 222. (6762 sayılı TTK'nın 84. ve 85.) maddesi uyarınca alacağını ispatladığının kabul edilmesi gerektiği gözetilmelidir. (Yargıtay 23. HD 2015/2467 E. 2015/7975 K.
 Sayılı İlamı) Somut olay bakımından ise; tarafların ticari defter ve kayıtlarının usulüne uygun olarak tutulduğu ve birbiriyle uyumlu olduğu, davacı tarafından düzenlenen faturaların davalı yanın ticari defterlerinde kayıtlı olduğu, davalı kayıtlarına göre takip tarihi itibariyle davalı yanın 19.165,45 TL tutarında davacıya borçlu olduğu, davalı tarafça dava konusu faturaya itiraz edildiğine ilişkin olarak herhangi bir delilin dosyaya ibraz edilmediği, bu hali ile davalı tarafça faturaya süresinde itiraz edildiğinin kanıtlanamadığı, anılan Yargıtay içtihadında da belirtildiği üzere; davalının dava konusu faturayı ticari defterlerine kayıt etmesinin fatura konusu hizmetin verildiğine karine teşkil ettiği, bu hali ile taraflar arasında akdi ilişkinin kurulduğu, davacının fatura konusu hizmeti davalı tarafa verdiğinin kabulünün gerektiği kanaatine varılmıştır.
 
@@ -136,6 +152,8 @@ Dava ilk olarak 19.165,45 TL dava değeri üzerinden itirazın iptali davası ol
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/2136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975221800)
 
 Davalı vekili cevap dilekçesinde özetle; davacının iddia ettiği, borca dayanak sunulan sözleşmenin feshedildiğini, geçersiz olduğunu, söz konusu sözleşmeye dayalı bir borcun doğmasının mümkün olmadığını, davacının sözleşme tarihinden itibaren bir süre sonra, kendisine ait bir kısım yükümlülükleri yerine getirmemeye, sözleşme hükümlerine açıkça aykırı davranmaya başladığını, bu kapsamda davacının Antalya 10.
 
@@ -155,6 +173,8 @@ Yargıtay 12. Hukuk Dairesi 2003/17216 Esas, 2003/21116 Karar, 28/10/2003 tarihl
 
 ## İzmir BAM 20. HD 2023/2081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981381000)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili her ne kadar bahse konu genel kredi sözleşmesini müteselsil kefil sıfatıyla imzalamışsa da sözleşmenin imzalandığı tarihte evli olan müvekkilinin eşinin yazılı rızasının alınmadığını, ispat külfetinin davacı bankaya ait olduğunu, davacı banka tarafından da dosyaya eş rızası alındığına dair herhangi bir belge sunulmadığını, hiçbir surette kabul anlamına gelmemek kaydıyla, müteselsil kefaletin geçerli olduğu düşünülecek olsa dahi kefilin, sadece kendi temerrüdünün hukuki sonuçları ve kefalet limiti ile sorumlu olduğunu, asıl borç belli olmaksızın sadece kefilin sorumlu olacağı en yüksek meblağ gösterilmek suretiyle verilmiş olan soyut bir kefaletin geçerli olmadığını, kaldı ki, geçerli olmayan kefalet sözleşmesi nedeniyle müvekkilinin müteselsil kefil olarak kabulü mümkün olmadığından bahse konu ticari kredi tutarından kaynaklandığı ileri sürülen asıl alacak ve fer'ilerinden dolayı hiçbir sorumluluğu bulunmadığını, kabul anlamına gelmemek kaydıyla, kefilin BSMV’den sorumluluğunun bulunmadığını, fahiş tutarda uygulanan faiz oranını da kabul etmediklerini beyanla, davanın reddini talep etmiştir.
 
 …
@@ -173,6 +193,8 @@ Her ne kadar dava "alacak davası" şeklinde açıldığı halde, mahkemece, dav
 Davacı vekilinin İzmir 1. Asliye Ticaret Mahkemesi'nin 2020/151 Esas - 2021/512 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976655800)
 
 GEREKÇE: Dava, İİK'nın 67.maddesine dayalı olarak açılan itirazın iptali davasıdır. Davacı ıslah dilekçesi ile dava türünü alacak davası olarak değiştirmiştir. İlk derece mahkemesi tarafından; "Davanın kısmen kabulü ile, 630.887,27-TL'nin davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin talebin reddine, ıslah dilekçesinde faiz talep edilmediğinden faize hükmedilmemesine." karar verilmiştir.Hüküm davacı vekili ve davalı vekili tarafından istinaf edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davacı ile dava dışı ... Paz. A.Ş. arasında faktoring sözleşmesi bulunduğu, sözleşme kapsamında davalı şirketten olan alacakların temlik alındığı, bu temlike ilişkin davalıya bildirimlerin yapıldığı, ancak davalı tarafından temlik alınan alacağa ilişkin 1.031.803,31 TL kısmının ödenmediği iddiasıyla davacı tarafından icra takibi ve akabinde itiraz üzerine itirazın iptali davası açıldığı, dava sırasında ıslah dilekçesi ile davanın alacak davasına dönüştürüldüğü görülmüştür.
 Mahkemece yapılan yargılama, toplanan deliller ve aldırılan bilirkişi raporları ile; tarafların yasal defter kayıtlarının örtüşmediği, söz konusu örtüşmeme farkları incelendiğinde 630.887,27 TL kısmın haricindeki farklarla ilgili olarak davacının talep edebileceğini bir alacak tutarının bulunmadığı, davalı tarafın dava dışı ... şirketine kestiği komisyon fatura bedellerinden 630.887,27 TL tutarındaki kısmının davacıya olan borçtan tenzil edildiği, davacı tarafın bu durumu kabul etmediği, davalı tarafın söz konusu mahsup işlemini dava dışı ... şirketi ile aralarındaki sözleşmeye göre yaptığını beyan ettiği, sonuç olarak davacının davalıdan 630.887,27 TL alacak tutarını talep edebileceği anlaşıldığından mahkemece bu kapsamda davanın kısmen kabulüne karar verilmesinde ve ıslah dilekçesinde faiz isteminin bulunmaması nedeniyle faize hükmedilmemesinde isabetsizlik bulunmadığından, taraf vekillerinin istinaf istemlerinin reddine karar verilmiştir.

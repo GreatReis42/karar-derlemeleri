@@ -34,12 +34,16 @@ Dolayısıyla ilk derece mahkemesince davalının borcun teminat mektuplarının
 
 ## İstanbul BAM 16. HD 2019/2302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537393800)
+
 G E R E K Ç E :Davacı vekilinin 26.04.2016 tarihinde davasını ıslah ederek İstanbul .... İcra Müdürlüğü’nün ... esas sayılı takip dosyasından talep edilen alacak nedeniyle borçlu bulunmadığının tespitini talep ettiği, icra dosya örneğinin incelenmesinde, takibe konan alacağın "19.01.2001 tarihli ve 5.000,00 TL bedelli ... T.A.Ş. Şirinyer Şubesine ait genel kredi sözleşmelerine" istinaden tesis edilip kullandırılan kredilerden kaynaklanan alacak olduğu, dava dışı Tasarruf Mevduatı Sigorta Fonu (TMSF) ile davalı ... A.Ş. arasında düzenlenmiş bulunan 20.Şubat.2006 tarihli temlik yapıldığı , ... T.A.Ş. 'nin Tasarruf Mevduatı Sigorta Fonu (TMSF)'ye devredilen bankalardan olduğu, 5411 sayılı Bankacılık Kanunu’nun 142/1. maddesi uyarınca "Fon, fon bankaları ve faaliyet izni kaldırılan bankaların iflas ve tasfiye idareleri tarafından açılacak hukuk davalarına Asliye Ticaret Mahkemesi'nde bakılır. O yerde birden fazla asliye ticaret mahkemesi bulunması halinde bu davalar 1 ve 2 nolu asliye ticaret mahkemesinde görülür." hükmündeki görev kamu düzenine ilişkin ve emredici nitelikte olduğundan mahkemece res’en gözetilmesi gerekirken, yargılamaya İstanbul 3.
 Asliye Ticaret Mahkemesi'nde devam edilerek ayrıca kabule göre de; dava konusu alacağın 10 yıllık zamanaşımı süresinin 29.04.2008 tarihinde dolacağı, ancak henüz 10 yıllık zamanaşımı süresi dolmadan mülga 4389 sayılı Bankalar Kanunu'na 26.12.2003 tarihli, 25328 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren 5020 sayılı Yasanın 27. maddesi ile eklenen Ek madde 3 ile getirilen değişiklik sonucu zamanaşımı süresinin 20 yıla uzatıldığı, 20 yıllık süre dolmadan icra takibinin yapıldığı gözetilmeksizin, ilk derece mahkemesince hatalı değerlendirme ile alacağın zamanaşımına uğradığı iddiasıyla davanın reddinin isabetsiz olduğu kanaatiyle, davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK 353/1-a-3 maddesi gereğince kabulü ile mahkeme kararının kaldırılmasına, dosyanın İstanbul 1. ve 2. Ticaret Mahkemelerine görevsizlik kararı verilmek üzere mahkemesine gönderilmesine karar verilmiştir.
 
 H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunun esasa yönelik talepler yönünden incelenmeksizin, 6100 Sayılı HMK 353/1-a-3 maddesi gereğince KABULÜ ile İstanbul 3. Asliye Ticaret Mahkemesi'nin 15/02/2017 tarihli 2015/832 Esas- 2017/112 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477976500)
 
 Davacı vekili dava dilekçesinde özetle : Davalı alacaklı tarafından İstanbul ....
 
@@ -57,6 +61,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 12. HD 2019/131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472886300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davaya konu edilen zararın kaynağı olan olayın 14/06/1985 tarihinde 4389 sayılı yasanın yürürlüğünden önceki dönemde gerçekleştiği,BK nun125.maddesine göre 10 yıllık zamanaşımı süresinin 15/06/1995 tarihinde, yani 5020 sayılı Kanun’un 27.maddesi ile 4389 sayılı yasa ile eklenen Ek 3.maddenin yürürlüğe girdiği 23/12/2003 tarihinden önce dolduğu, Mersin ....
 
 …
@@ -69,6 +75,8 @@ GEREKÇE :Taraflar arasındaki dava, davacı TMSFye devredilen bankanın Mersin 
 Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 1. Asliye Ticaret Mahkemesi'nin 2016/1074 Esas-2017/998 Karar sayılı 28/11/2017 tarihli hükmünün HMK.'nun 353(1)a-4 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 16. HD 2018/2208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441404600)
 
 Davacı dava dilekçesinde; davalı banka ile imzalanan genel kredi sözleşmesi ile asıl borçlular ...'a kefil olduğunu, bu kefaleti nedeniyle Bursa....İcra Müdürlüğünün ... Esas sayılı dosyasından icra takibi yapıldığını, bu borca karşılık ödemelerde bulunduğunu, borcun tamamının ödenmesi nedeniyle borcunun kalmadığını, ayrıca alacağın zamanaşımına uğradığını belirterek, borçlu olmadığının tespiti ile %20 oranında kötü niyet tazminatına hükmedilmesini talep etmiştir.
 

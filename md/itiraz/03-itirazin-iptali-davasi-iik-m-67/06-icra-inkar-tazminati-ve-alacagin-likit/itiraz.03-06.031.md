@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2024/864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089454700)
+
 Davacı vekili özetle; müvekkili lehine davalı .... Şirketi (...) ile akdedilen sözleşmeyle davalının müvekkiline ait lisanssız elektrik üretim izinlerini güneş enerjisi santraline dönüştürmesinin ve belirlenen santrallerin kendisine devrinin kararlaştırıldığını, davalının hiçbir ödeme ve gider almaksızın anahtar teslim yapmayı taahhüt ettiğini, davalı ...'in tam hisse sahibi olan dava dışı ...'in sözleşme kapsamında müştereken ve müteselsilen sorumlu olmayı kabul ettiğini, sözleşme gereğince davalı .... Şirketine düşen santrallerin ekonomik bütünlük içerisinde bulunan diğer şirketlere devredildiğini, dava dışı ...'in diğer davalı ....
 
 …
@@ -33,6 +35,8 @@ Davalılar vekili özetle; davacının itirazın iptali talepli bu davada icra t
 Bu durumda davalı taraflar arasında iktisadi bütünlük ve yönetsel özdeşlik dikkate alındığında organik bağ olduğu kabul edilmiş ve davalıların icra takibine yaptıkları itirazın iptali ile belirlenebilir yani likit olan alacağın %20'si oranında icra inkar tazminatına ..." karar vermek gerektiği gerekçesiyle "1-Davanın kabulüne, davalı tarafın Ankara Batı İcra Müdürlüğünün 2020/29490 Esas sayılı icra dosyasına itirazının iptaline, takibin asıl alacak olan 667.500USD ile bu miktara takip tarihinden (3095 sayılı kanunun 4/a maddesi uyarınca) yabancı para borcunun faizinde devlet bankalarının bu yabancı para ile açılmış bir yıl vadeli mevduat hesabına en yüksek faiz oranı uygulanmak suretiyle devamına, 2-Davacının icra inkar tazminatı isteminin kabulüne, icra takibine konu edilen 667.500USD'nin takip tarihi olan 07/12/2020 tarihindeki TL karşılığı (7.8632X667.500USD) olan 5.248,686TL'nin %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine" karar vermiştir.
 
 ## İstanbul BAM 13. HD 2024/837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038247200)
 
 Faturaların tebliğ edildiğinin alacaklı tarafça kanıtlanamaması ya da kanıtlanıp da süresinde iade edildiğinin borçlu tarafça kanıtlanması halinde, borçlu taraf alacaklının hizmet vermediğini savunmakta ise, faturaya konu hizmetin verildiğinin alacaklı tarafça kanıtlanması; borçlunun faturaları tebliğ alıp süresinden sonra iade etmesi halinde de faturanın alacaklı tarafça gönderilmesi şeklindeki icabı, borçlunun (faturayı defterine kaydetmemek ve hizmet almadığını savunmak suretiyle), kabul etmemesi ya da borçlunun faturayı kendi defterine kaydetmekle birlikte süresinde itiraz ve iade etmesi halinde hizmetin verildiğini yine alacaklının kanıtlaması gerekeceğinden, bu doğrultuda alacaklının delillerinin toplanıp değerlendirilmesi, şayet borçlunun faturaları kendi defterlerine kaydetmesi (faturaları deftere kayıt öncesinde ya da sonrasında süresi geçtikten sonra itiraz ve iade etmiş olması) halinde alacaklının (hizmet vermiş olsun ya da olmasın) HMK'nın 222.
 (6762 sayılı TTK'nın 84. ve 85.) maddesi uyarınca alacağını ispatladığının kabul edilmesi gerektiği gözetilmelidir.''Uyuşmazlık noktalarının tespiti ile anılı kanuni düzenleme ve içtihatlar doğrultusunda yapılan değerlendirme neticesinde; her iki tarafın ticari defterlerinin açılış ve kapanış taktiklerinin yaptırıldığı böylece usulüne uygun olarak tutulduklarının tespit edildiği, davacı tarafın kendi ticari defterlerine göre cari hesaba dayanak fatura ve çeklerin kayıtlı olup takip tarihi itibariyle 104.881,93-TL alacaklı göründüğü, takibe konu cari hesaba dayanak fatura ve çeklerin davalı ticari defterlerinde de kayıtlı olmakla mal tesliminin sübut bulduğu, davalının ticari defterlerinde yapılan inceleme neticesinde, davalının davacıdan 11 adet fatura karşılığında toplam 136.693,93 TL tutarında mal/hizmet satın aldığı, karşılığında çeşitli tarihlerde toplam 27.332,00 TL nakit ödeme gerçekleştirdiği, kalan tutar için de 4 adet (30.000 + 31.522 + 30.000 + 17.840) toplam 109.362,00 TL tutarında çek vererek cari hesabı kapattığı ancak alacak istemine konu 4 adet çekin davalı tarafından 2014 yılı içerisinde ödenmediği ve davacı tarafından protesto ettirildiği anlaşılmakla; davacının
@@ -46,6 +50,8 @@ Sayılı takip dosyası yönünden tahsilde tekerrür olmamak kaydıyla) takip t
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 16. Asliye Ticaret Mahkemesi' nin 28/10/2020 tarih ve 2018/753 Esas - 2020/540 Karar sayılı kararının HMK'nın 355 ve 353/1-a4-6 maddeleri uyarınca KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2024/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024603700)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin en başta akdedilen Genel Kredi Sözleşmesine sadece imzalarını attıklarını, iradeleri 30.000,00-TL - 35.000,00-TL tutarında çıkması düşünülen krediye kefil olmak olduğunu, ancak kredi çıkmadığını ve kefilliklerinin son bulduğunu, sonraki ayda ise 35.000,00-TL civarında bir kredi çıktığını, bu kredinin de ödenerek kapatıldığını, dolayısıyla müvekkilinin hiç bir şekilde davacı bankaya borcu olmadığını, davanın reddi ile takibin iptalini, alacağın % 20'sinden aşağı olmamak üzere kötüniyet tazminatı ödenmesine karar verilmesini talep etmiştir.
 
@@ -67,6 +73,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla baş
 
 ## İzmir BAM 11. HD 2024/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019502800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı borçlu ... arasında genel kredi sözleşmesi ile krediler kullandırıldığı, davalı ...'ın 200.000,00-TL tutarlı kefalet sözleşmesi imzaladığı, kredi borcunun ödenmemesi üzerine hesap kat edilerek davalı ve dava dışı borçlu ...' karşı alacağın tahsili amacıyla 360.830,54-TL asıl alacak, 6.341,89-TL faiz, 317,09-TL BSMV olmak üzere toplam 367.489,52-TL bedel ile takip başlatıldığı, davalının kefalet limitinin 200.000,00 TL ile sınırlı olduğu belirtilerek; davacının davasının kısmen kabulüne fazlaya ilişkin talebin reddine, icra inkar tazminatı talebinin yasal koşulları oluşmadığından reddine, karar verilmiştir.
 
 …
@@ -87,6 +95,8 @@ Bu durumda, ilk derece mahkemesince uyuşmazlığın çözümünde etkili olabil
 
 ## Kayseri BAM 6. HD 2024/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016208300)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 …
@@ -102,6 +112,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'NİN i
 
 ## İstanbul BAM 43. HD 2024/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048783500)
+
 Dava; ''nakliyat abonman poliçesi'' ne dayalı düzenlenen "nakliyat emtia sigorta poliçesi" kapsamında ödenen hasar bedelinin, davalı taşıyıcılardan rücuen tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -114,6 +126,8 @@ Buna göre, likit bir alacaktan söz edilebilmesi için ya alacağın gerçek mi
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA 1-Davalı ... A.Ş aleyhine açılan davanın KISMEN KABULÜ ile …
 
 ## İstanbul BAM 13. HD 2024/809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038275300)
 
 Nitekim aynı ilkeler 10.03.1940 tarihli ve 1940/7 E., 1941/71 K. sayılı İçtihadı Birleştirme Kararında ve Hukuk Genel Kurulunun 20.03.1974 tarihli ve 1970/1053 E., 1974/222 K., 09.05.1984 tarihli ve 1984/263 E., 1984/286 K. sayılı kararlarında da benimsenerek detaylı bir biçimde açıklanmıştır. Somut olaya dönüldüğünde; yukarıda değinilen ilke ve kurallar nazara alınarak davalı şirketin mali durumu hakkında bilirkişi incelemesi yaptırılmış, nihayetinde talep edilen 24.575,00 USD cezai şartın davalı şirketin ticari faaliyet alanı, imzalanan sözleşme bedeli, davalının işlem hacmi, cirosu, mal varlığı vs... gözetilerek davalı açısından onun ekonomik mahvına sebep olacak tutarda olmadığı kanaatine varılmıştır. Bu bağlamada, davalı şirketin ekonomik durumunu açıklayan detaylı ve gerekçeli inceleme içeren 15/10/2019 tarihli bilirkişi kurulu raporuna itibar edilmiş, cezai şartın fahiş olmadığı ve davalının ekonomik mahvına sebep olmayacağı anlaşıldığından cezai şarttan tenkis / indirim yapılması yoluna gidilmemiştir.
 Nihayetinde; asıl dava dosyasında davanın kabulüne ve alacak likit ve muayyen olduğundan ayrıca yasal koşullar oluştuğundan davalı aleyhine icra inkar tazminatına hükmedilmiştir.
@@ -128,6 +142,8 @@ Yerleşik Yargıtay İçtihatlarında vurgulandığı üzere, yabancı para cins
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davalı, birleşen davada davacının asıl ve birleşen davalara yönelik istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032558300)
 
 Davalı vekili cevap dilekçesinde özetle; 14/11/2016 tarihinde taraflar arasında akdedilen Sac – Boru Nakliye Sözleşmesi kapsamında davacı, işbu sözleşmenin akdedilmesinden itibaren 1 yıl süreyle Müvekkil Şirket’ e ait sac ve boruları tonu 27,15 TL karşılığında İzmit – Ereğli arasında taşıma işini üstlendiğini, ancak davacı şirket artan akaryakıt fiyatlarını gerekçe göstererek sözleşmede belirtilen rakamın üzerinde bir birim fiyat belirleyerek faturaları bu şekilde tanzim etmiştir. Davacı şirketin bu faturalarının tümüne karşılık iade faturaları tanzim edilmiş olup, fatura suretleri dilekçemiz ekinde Sayın Mahkemeye sunulduğunu, 14/11/2016 tarihli sözleşmenin “Ücret” başlıklı 8.
 
@@ -149,6 +165,8 @@ Bu durumda ilk derece mahkemesince verilen kararın yerinde olmadığı verilen 
 
 ## İstanbul BAM 9. HD 2024/757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033439500)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -162,6 +180,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## Kayseri BAM 6. HD 2024/702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008998000)
+
 Davalılar vekili cevap dilekçesinde özetle; alacaklı ... A.O. tarafından müvekkilleri aleyhinde, Kayseri Banka Alacakları İcra Dairesi'nin ...
 
 …
@@ -174,6 +194,8 @@ Davalılar hakkındaki her bir icra takip dosyası yönünden davanın kısmen k
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 30/10/2023 tarih ve 2021/626 E - 2023/963 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028540000)
 
 İstinaf nedenleri; şartları oluşmadığı halde icra inkar tazminatına hükmedilmiş olmasının usul ve yasaya aykırı olduğu gibi dosyaya kazandırılan tüm bilirkişi raporlarının hatalı olduğu, karar vermeye ve denetime elverişli bulunmadığı hususlarına yöneliktir. Dava; trafik kazası sonucunda meydana gelen cismani zarar nedeniyle üçüncü kişi hak sahiplerine ZMM sigorta poliçesi kapsamında yapılmak zorunda kalınan ödemelerin, diğer bir zarar sorumlusu olduğu ileri sürülen davalıdan rücuan tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkin olup; davalı vekilinin istinaf yasa yoluna başvuru dilekçesinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme sonucunda;
 1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesiyle çıkarılan sonuç ve oluşturulan hükümde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle Dairece verilen kaldırma kararı doğrultusunda işlem yapılarak temin edildiği anlaşılan 20/10/2023 günlü bilirkişi raporundaki davalı sigorta şirketinin sorumluluğunun kapsamının ne olduğuna ilişkin belirleme ve değerlendirmelerin dosyaya oluşa uygun, denetlenebilir gerekçeler içermesi karşısında hükme esas alınmasında istinaf edenin sıfatına ve istinaf nedenlerine göre herhangi bir isabetsizlik tespit edilemediğinden, davalı sigorta şirketi vekilinin aşağıda açıklanan husus dışında kalan istinaf itirazlarının reddine karar verilmesi gerekmiştir. 2-Davalı vekilinin icra inkar tazminatına ilişkin istinaf itirazı değerlendirildiğinde; Görülmekte olan dava itirazın iptali davası olup; davalının, davacının iade talebine karşı koymasının haklı nedenlere dayanıp dayanmadığının belirlenmesi, yargılama yapılmasını gerektirdiğinden alacağın likit (muayyen, belirli) olduğundan söz edilemez.

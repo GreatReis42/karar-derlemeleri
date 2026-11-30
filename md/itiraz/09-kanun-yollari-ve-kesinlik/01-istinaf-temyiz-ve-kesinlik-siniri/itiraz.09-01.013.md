@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959997600)
+
 Dava, trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin davalı sigorta şirketinden rücuen tahsili (itirazın iptali) istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -35,6 +37,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a-Davalı vekilinin yukar
 
 ## İstanbul BAM 14. HD 2023/1842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968496800)
+
 İlk derece mahkemesince 28.012021 tarihli duruşmanın iki nolu ara kararı ile delil listesinde sunulan sözleşmenin sunulması için iki haftalık kesin süre verilmiş, süresinde sunulmaması halinde mevcut şekli ile karar verileceği ihtar edilmiştir. Davacı tarafından sözleşme aslının sunulmadığı açıktır. Mahkemece devam eden oturumlarda bilirkişi incelemesi yapılmış ve yapılan incelemeye göre karar verilmiştir. Bilirkişi raporuna göre her bir taraf kendi ticari defterlerine göre diğer taraftan alacaklıdır. Ayrıca takip konusu faturaların davalı tarafından iade edildiği de belirlenmiştir.Davacı vekili dava dilekçesinde sözleşmeye dayanmamış, ilk olarak cevaba cevap dilekçesinde taraflar arasındaki yazılı şekilde düzenlenmiş acentelik sözleşmesinden söz edilmiştir. Ancak bu dikçenin ekinde de sözleşme sunulmamıştır. Yazılı sözleşme ilk kez 02.01.2020 tarihli delil dilekçesinde sunulmuştur. Davalı vekili ikinci cevap dilekçesinde sözleşme ilişkisin kabul etmeyerek sözleşmenin aslının sunulmasını talep etmiştir.
 İlk derece mahkemesinin gerekçeli kararında, sözleşme ilişkisinin inkarına rağmen sunulan sözleşme suretlerinde kaşe bulunduğu, sahtelik sabit oluncaya kadar sözleşmeye itibar edilmesi gerektiği belirtilerek karar verilmiştir. Oysa yapılan bilirkişi incelemesinde tarafların her birinin kendi defterlerine göre alacaklı olduğu belirlenmiştir. Davalı, davacı tarafından tebliğ edilen faturaları da süresinde iade edildiği savunmuştur. Davacı, taraflar arasındaki sözleşme hükümlerine göre acentelik hizmeti verdiğini ve sözleşmedeki ücret hükmüne göre fatura düzenlendiğini ileri sürerek, alacak talebinde bulunmuştur. Bu durumda taraflar arasındaki sözleşmedeki imzanın davalı şirket yetkilisinin eli ürünü olduğunun kesin olarak belirlenmesi veya davalının başka bir nedenle bu sözleşme ile bağlı olduğunun kesin olarak tespit edilmesi gerekmektedir. Oysa mahkemece sözleşme aslı istenerek bilirkişi incelemesi yapılmadığından sözleşmenin altındaki imzanın davalı şirket yetkilisine aidiyetinin kesin olarak belirlendiğinden söz edilemez. HMK'nın 219. maddesine göre taraflar dayandıkları sözleşme ve belgelerin asıllarını talep halinde mahkemeye ibraz etmek zorundadırlar.
 
@@ -43,6 +47,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a-Davalı vekilinin yukar
 HÜKÜM:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6.maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2023/1697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980810800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...Taraflar arasında imzalanan hisse devir sözleşmesi uyarınca davacının davalıya 300.000,00 USD ödeme yaptığı,davalının sözleşme hükümlerini yerine getirmemesi nedeniyle sözleşmenin davacı tarafından feshedildiği,alacağın sözleşme tarihi itibariyle muaccel olup davacının ihtarı ile davalının temerrüde düştüğü,tam iki tarafa borç yükleyen sözleşmelerde TBK'nın 123.maddesi uyarınca uygulanması gereken ek sürenin TBK'nın 124.maddesi uyarınca yararsız kalacağı anlaşıldığından davacı tarafından ek süre verilmesine gerek bulunmadığı,buna göre davacının sözleşmeden dönmesinin haklı olduğu ve hisse devri için gönderdiği parasının iadesi gerektiğinden davalının icra takibine yaptığı itirazın haksız olduğu anlaşılmakla borçlunun icra takibine yaptığı itirazın kaldırılmasına ara karar ile karar verilmiştir.İİK.nun 166/2 nci maddesi uyarınca Türkiye Ticaret Sicil Gazetesinde ve tirajı 50.000,00'in üzerinde ve yurt düzeyinde dağıtım yapılan gazetelerden birinde iflâs talebi ilan edilmiştir.İflâsa tâbi bir borçluya karşı İİK m.
 
@@ -64,6 +70,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## İstanbul BAM 43. HD 2023/1363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983464500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " davacı tarafından faturadan kaynaklı 5.457,76-TL alacağın tahsili için davalı aleyhine icra takibi başlatıldığı ancak davalı tarafça borca itiraz edildiği, davacı tarafından mahkememizde iş bu itirazın iptali davası açıldığı ve mahkememiz tarafından yapılan yargıla sırasında alınan hükme dayanak teşkil etmeye elverişli 15.01.2020 tarihli bilirkişi raporunda davacı tarafın usul ve yasaya uygun olarak tutulmuş ticari defterlerinin sahibi lehine delil kudretine haiz olduğu ve takip tarihi itibarıyla davacının davalıdan 1.300.12-TL alacaklı olduğunun tespit edildiği, davalı yanın ticari defter ve belgelerini sunmadığı, TTK 83, HMK 220 ve 222. maddeleri uyarınca davacı tarafın kayıtlarının esas alınması gerektiği anlaşılmakla davanın kısmen kabulü ile davalının İstanbul ....
 
 …
@@ -73,11 +81,15 @@ Miktar olarak kesin nitelikteki karar ile ilgili olarak, ilk derece mahkemesince
 
 ## İstanbul BAM 13. HD 2023/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929955000)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: Dava, İstanbul Anadolu .... İcra Müdürlüğü’nün ... Esas sayılı dosyasına davalı tarafından yapılan itirazın iptali talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda 06/02/2023 tarih ve 2020/890 Esas - 2023/92 Karar sayılı karar ile; " 1-Davanın KISMEN KABULÜ ile davalı borçlunun İstanbul Anadolu ... İcra Müdürlüğü’nün ... Esas sayılı icra takip dosyasına yaptığı İTİRAZIN İPTALİ ile takibin 76.922,79 TL asıl alacak üzerinden takibin devamına, fazlaya ilişkin talebin REDDİNE, - Davalının takibe itirazı haksız görüldüğünden hüküm altına alınan 76.922,79 TL'nin % 20 si olan 15.384,55 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine ... " karar verilmiş, verilen ilk derece mahkemesi kararına karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 29906 Sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı kanunun 41. maddesi ile değişik HMK'nın 341/2madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalar kesin olup, yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2023 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 17.830,00.TL olmuştur. Dava dosyası incelendiğinde; dava dilekçesinde ve tevzi formunda dava değerinin 89.352,96 TL olarak belirtildiği ve mahkemece yapılan yargılama sonucunda 06/02/2023 tarihli karar ile " ... 76.922,79 TL asıl alacak üzerinden takibin devamına, ... "karar verildiği ve verilen karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmış olup; istinafa konu edilen " 12.430,17 TL " miktar itibariyle ilk derece mahkemesi kararı kesin niteliktedir. İstinafa konu edilen miktar itibariyle kesin nitelikteki karar ile ilgili olarak yerel mahkemece karara karşı kanun yolunun açık olduğunun belirtilmesinin de sonuca bir etkisi bulunmamaktadır.
 Bu nedenle, davacının istinaf başvurusunun 6100 Sayılı HMK'nın 341. ve 352/1. maddeleri gereğince usulden reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 4. HD 2023/858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874935900)
 
 Davalı İSKİ vekili cevap dilekçesinde;...
 
@@ -95,6 +107,8 @@ Yukarıda açıklanan hususlar gereğince itirazın iptaline dair her bir icra t
 
 ## Ankara BAM 27. HD 2023/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909338300)
+
 Davacı vekili: Taraflar arasında 15/06/2022 tarihinde ...
 
 …
@@ -109,10 +123,14 @@ Bu durumda dosya kapsamı, mahkeme ara kararı birlikte incelendiğinde, davalı
 
 ## İstanbul BAM 44. HD 2023/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909686200)
+
 138'e göre fonun taraf olduğu dava ve icra takiplerinin kısmen veya tamamen fon aleyhine neticelenmesi halinde 2004 sayılı İİK'de yazılı tazminat ve cezaların fon hakkında uygulanmayacağını, tüm bu sebeplerle yerel mahkemece müvekkil banka aleyhine hükmedilen 590,00 TL icra inkar tazminatı ile 142,21 TL harç ödenmesine ilişkin kararın usul ve yasaya aykırı olduğunu, istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, davacı alacaklı tarafından davalı borçlu aleyhine İİK 67 maddesi kapsamında açılan itirazın iptali davasıdır. 6100 sayılı HMK'nun 341/2. maddesinde; "Miktar veya değeri Üçbin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir." hükmü mevcuttur. Ayrıca, 6100 sayılı HMK'nun Ek 1. Maddesinin 1. Fıkrasında;
 HMK'nun "341. maddesindeki parasal sınırın her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 04/01/1961 tarihli ve 213 sayılı Vergi Usul Kanunu'nun mükerrer 298'inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2. Fıkrasında; HMK'nun "341. maddesindeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktarın esas alınacağı" düzenlenmiş bulunmaktadır. Yeniden değerleme oranındaki artış sonucu İlk derece mahkesi hükmünün verildiği 2023 yılı için HMK'nun 341/2. maddesindeki kesinlik sınırı 17.830,00 TL olmuştur. Somut olayda kabulüne karar verilen toplam alacak tutarı, hükmün verildiği tarih itibariyle öngörülen kesinlik sınırının altında kaldığından İlk Derece Mahkemesince verilen karar davalı yönünden kesin niteliktedir.
 
 ## İstanbul BAM 45. HD 2023/552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883621500)
 
 Dava, kooperatif üyelik aidatında talep edilen gecikme faiz oranının yasal faiz oranı olarak düzeltilmesi istemine ilişkindir.
 
@@ -134,9 +152,13 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 15. HD 2023/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879874800)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Yerel mahkemede açılan davada davacı tarafça yapılan icra takibine 4.609,00 TL yönünden yapılan itirazın iptaline karar verilmesi istenmiş; mahkemece davanın kabulü ile, İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasına yapılan itirazın iptaline, takibin 4.609,00 TL asıl alacak üzerinden devamına, %20 icra inkar tazminatının davalıdan tahsiline karar verilmiş; karara karşı, davalı vekilince istinaf talebinde bulunulmuştur. Karar tarihi itibariyle istinaf başvurusu yönünden kesinlik sınırı 8.000,00 TL olup istinaf başvurusuna konu olup mahkemece kabul edilen miktar 4.609,00 TL olduğundan kesinlik sınırının altında kalmaktadır. HMK 341. maddesi gereğince mahkemece kabul edilen kısım miktar itibariyle kesinlik sınırının altında kaldığından istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 17. HD 2023/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878994100)
 
 Dava, fatura alacağının tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir.
 

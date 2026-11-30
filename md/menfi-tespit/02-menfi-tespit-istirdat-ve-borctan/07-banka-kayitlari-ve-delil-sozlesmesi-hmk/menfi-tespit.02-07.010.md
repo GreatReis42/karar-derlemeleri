@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184214400)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır.Dava, İstanbul 8 İcra Müdürlüğünün ... Esas (eski esas:...) esas sayılı icra takibine konu borcun kefil olarak imzasının bulunmadığı genel kredi sözleşmesinden kaynaklandığını ileri sürerek borçlu olmadığının tespiti ile yapılan ödemelerin istirdadı istemine ilişkindir.Mahkemece, davanın reddine, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur. Davaya konu İstanbul 8 İcra Müdürlüğünün ... Esas (eski esas:...) esas sayılı icra takibine konu borcun takip dayanağının 13/12/2009 tarihli kredi sözleşmesinden kaynaklandığı belirtilmiştir.Davacının kefil olarak imzaladığı sözleşmelerden sonra düzenlenen ve davacının kefaletinin bulunmadığı sözleşmeler kapsamında kullandırılan kredilerden dolayı davacının sorumlu olduğundan söz edilemez. (Yargıtay 11 HD. 'nin 03/03/2022 tarih ve 2020/5240 Esas - 2022/1469 karar sayılı kararı ve Yargıtay 19.
 HD. 'nin 2016/771 Esas - 2016/5205 Karar sayılı kararı benzer mahiyettedir.) İtirazın iptali davası takip hukukuna sıkı sıkıya bağlı olduğu, davaya konu icra takibinde takip dayanağının 13/12/2009 tarihli kredi sözleşmesi olduğunun belirtildiği, bu durumda mahkemece, davalı tarafa temlik eden dava dışı ... Bankası A.Ş. ile dava dışı ... Yapı Malz. Gıda Nak. Maden San. Tic. Ve Ltd. Şti. Arasında imzalanan 13/12/2009 tarihli .... Aslı veya onaylı suretinin tamamının getirtilerek bu sözleşmede davacının kefil olarak imzasının olup olmadığı ve icra takibine konu borcun hangi ....
 Ne istinaden kullandırılan krediden kaynaklandığı, icra takibine konu borcun kullandırıldığı .... de davacı ... 'nin kefil olarak imzasının olup olmadığı, borç miktarı ve istirdat şartlarının oluşup oluşmadığı yönünden temlik eden banka kayıtları üzerinde uzman bankacı bilirkişi marifetiyle inceleme yaptırılıp istinaf denetimine elverişli rapor alındıktan sonra yukarıda yazılı Yargıtay ilamındaki tespitlerde gözetilerek sonucuna göre karar verilmesi gerekirken yetersiz bilirkişi raporuna dayanarak yukarıdaki gerekçe ile davanın reddine karar verilmesi yerinde görülmemiştir.Sonuç itibariyle; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK'nın 353/1-a-6 maddesi uyarınca kaldırılmasına, dosyanın davanın yeniden görülmesi için mahkemesine iadesine karar verilmesi gerektiği kanaatine varılmış ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -31,6 +33,8 @@ Ne istinaden kullandırılan krediden kaynaklandığı, icra takibine konu borcu
 Davacının istinaf başvurusunun KABULÜ ile; -İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 13/05/2022 Tarih ve 2019/13 Esas - 2022/310 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/1742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181895600)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; davalı bankanın davacıdan haksız şekilde tahsilat yapılıp yapmadığı, davalı bankanın alacağının son bulup bulmadığı hususlarının ortaya konulması ve tarafların ticari ve banka kayıtlarının incelenebilmesi için görevlendirilen bilirkişi incelemesi neticesinde, davacının kefaleten hakkında işlem yapıldığını belirttiği borca ilişkin avalist sıfatıyla imzasının bulunduğu, davacı hakkında mükerrer bir takibin olmadığı, ispat külfeti üzerinde olan davacının kendisine hukuka aykırı olarak yasal takip ve haciz işlemleri yapıldığı, mükerrer icra takibi başlatıldığı yönündeki iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -53,6 +57,8 @@ Hukuki uyuşmazlıklarda ispat yükünün doğru tayin edilmesi sağlıklı kara
 Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187214900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili, davalılardan Ülkü'ye miras olarak kalan Alibey Mah. Fevzi Çakmak Cad. ... Silivri İstanbul adresinde kain dükkanının 15.04.2013 tarihinde, yine davalı ... ile birlikte hissedarı olduğu ...
 
@@ -92,6 +98,8 @@ Netice olarak; öncelikle ipoteğe dayalı ve genel hacize dayalı icra dosyalar
 Davalı vekilinin istinaf talebinin KABULÜ İLE; ... Asliye Ticaret Mahkemesi'nin 28/03/2025 tarih, ... Esas ... Karar sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187049100)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından davacı müvekkili aleyhine İstanbul Anadolu 16. İcra Müdürlüğü'nün ... E. sayılı dosyası ile çeke dayalı takip yapıldığını, takip dayanağı ...
 
@@ -180,6 +188,8 @@ KARAR: Mahkemece "...Bu hükümler ışığında dava konusu icra takibine müst
 
 ## İstanbul BAM 14. HD 2025/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171635900)
+
 Davacı vekili, dava dilekçesinde özetle; davalı ile müvekkilleri arasında mal alışverişinden kaynaklı ticari bir ilişki bulunduğunu, müvekkillerine ait ... Bankası Zonguldak Şubesi ... çek no’lu icraya konu çek açısından, davalı tarafça mal teslimi ediminin yerine getirilmediğini, bunun sonucu takibe konu çekin davalı şirket tarafından iade edilmediğini, sonrasında müvekkil şirket yetkilileri tarafından davalı şirketle aralarında olan alışveriş nedeniyle İstanbul Anadolu 6.İcra Dairesi ... E. sayılı dosyası ile davalı şirket hakkında icra takibi başlatıldığını, sonrasında ise davalı şirketin kötü niyetli olarak teslim etmediği malların karşılığında kendisine verilen, ancak iade edilmeyen çeki icraya verdiğini, müvekkilinin İstanbul Anadolu 7.İcra Dairesinin ...
 
 …
@@ -192,6 +202,8 @@ Menfi tespit davasındaki bu iddianın ileri sürülüş şekline göre ispat y�
 HMK'nın 353/1.b.1 maddesi uyarınca, davacılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2025/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182854100)
 
 İş bu anlaşmanın imzasından itibaren 7 gün içinde eşzamanlı olarak ... İstanbul Anadolu Cumhuriyet Savcılığı 2015/63652 soruşturma nolu dosyadaki, İstanbul Anadolu 52.Asliye Ceza Mahkemesi 2015/445 sayılı dosyasındaki ve İstanbul C. Başsavcılığı 2015/74928 sayılı dosyasındaki şikayetlerinden vazgeçecektir. ... ... AG şirketi ... hakkında İstanbul Anadolu C. Başsavcılığı 2015/97113 sayılı dosyasındaki şikayetinden Vazgeçecektir." şeklinde düzenlenmiştir. Taraflar arasında düzenlenen anlaşma metninin mahkeme dışı sulh niteliğinde olduğu, bu nedenle içeriği itibariyle maddi hukuk işlemi ve taraflar arasında düzenlenen bir sözleşme niteliğinde olduğu görülmekle sözleşme hükümlerinin tarafları bağlayacağı açıktır. Sözleşmenin içeriği ile ilgili maddi hukuk kurallarına göre hareket edilmesi ve bu yolla uyuşmazlığın çözümlenmesi gereklidir.Dosya kapsamına göre, davacı ve dava dışı ...'ın birlikteliklerinden müşterek çocukları olduğu, ...'ın yurt dışında ticari faaliyet yürüttüğü, davacıya temsilcisi olduğu şirketlerle ilgili işleri takip bakımından vekaletnameler verdiği, daha sonra birlikteliklerini sonlandırma sürecinde aralarında anlaşmazlıklar baş gösterdiği anlaşılmıştır.
 Dava dışı ... ile davalı şirket arasındaki ilişki hususunda, Üsküdar 5. Noterliğinin 08.03.2011 tarihli ... y.nolu tercüme tasdik belgesi ile sunulan yetki belgesi , imza sirküleri ve vekaletname içeriklerinden davalı ... ... AG şirketini ...'ın temsile yetkili olduğu, dolayısıyla düzenlenen protokolü kendi adına şahsen , davalı şirketi ise temsile yetkili sıfatı ile imzaladığı bu nedenle bu protokolün davalı şirketi bağlayacağı sonucuna ulaşılmıştır. Nitekim ... yukarıya aktarılan protokol 7. maddesinde ... Türkiye de temsilcisi olduğu ... ... AG'n şirketinin açmış olduğu İstanbul 7.İcra Müdürlüğü ... E. Sayılı dosyasından mütevellit ...'ın malvarlığına konulan tüm haciz ve takibatlar kaldırılacaktır. İcraya konulmuş senet tahsil harcı istenmeden takibin kaldırılmasına müteabiken senet ...'a iade edilecektir. düzenlemesine yer verildiği, dava dışı ...'ın davalı yetkilisi olduğu ve bu sıfatla hareket ettiği konusunda şüphe bulunmamaktadır.

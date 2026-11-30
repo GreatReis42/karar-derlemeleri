@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140283500)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece, tutanak tarihi 26/03/2015 olan irsaliye tarihi 05/03/2015, irsaliye No: ... olan ve 38 adet gözlüğün yer aldığı kolinin kaybolduğu, bu hususun davalının da kabulünde olduğu, davalının eşyanın akıbetini dahi bilmediği ve bu davranışın pervasızca olduğu kabul edilerek, davalının bu kargo taşıması yönünden sınırlı sorumluluktan yararlanmayacağına ve davalının bu kargo yönünden gerçek zarardan sorumlu olduğuna, 23/07/2015 tutanak tarihli, 21/07/2015 irsaliye tarihli, ... irsaliye numaralı, 2 adet gözlüğün eksik çıktığı, kargo taşıma işleminde, gönderinin alıcıya 23/07/2015 tarihinde teslim edildiği, tutanağın teslim tarihi itibariyle tutulduğu ve davalıya 24/07/2015 tarihinde davacı tarafından mail atıldığı, görülerek davalının bu taşıma yönünden de davacıya karşı sorumlu olduğuna ve sınırlı sorumluluktan yararlanamayacağına, Diğer taşıma işlemleri yönünden ise davacı tarafından davalıya TTKnın 889/2 maddesindeki 7 günlük süre içerisinde bildirmediği ve kargodaki eksikliklerin taşıma sırasında meydana geldiği de davacı tarafından ispatlanamadığından geri kalan 4 gönderiden davalının davacıya karşı sorumlu olmadığına, davalının davacıya karşı 18/08/2015 tarihi ve ... ve ...
 Nolu 38 adet ... güneş gözlükleri konu alan 2 adet, toplam bedeli olan 17.327,10-TL' lik fatura miktarından ve 21/07/2015 tarihli 2 adet ... güneş gözlüğüne konu alan 18/08/2015 tarihli ... numaralı 824,80-TL bedelli faturadan dolayı, davalının davacıya karşı sorumlu olduğu yönünde kanaat getirilmiş ise de davacı tarafından davanın 15.807,27-TL üzerinden açıldığı, davacı tarafından 09/05/2018 tarihinde ıslah ile talebin 47.787,55-TL ye çıkartıldığı, davalı tarafından süresi içerisinde zamanaşımı defiinin ileri sürüldüğü ve davacının ıslah ettiği kısmın TTK 855. Maddesi gereği zamanaşımına uğradığı gerekçesiyle davanın ilk açıldığı dava değeri üzerinden kabulüne karar verildiği,fazla istemin reddine öte yandan alacak likit olmadığından davacının icra inkar tazminatı talebinin reddine karar verilmiştir.
@@ -32,6 +34,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## Ankara BAM 20. HD 2024/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098262600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacı taraf ile davalı ... arasında davacıya ait malların taşınması hususunda sözlü anlaşma yapıldığı, davalı ...'ın da malların Ankara'dan Antalya'ya taşınması hususunda diğer davalılarla anlaştığı, davacıya ait malların bu kapsamda davalı ... adına kayıtlı kamyon ile diğer davalı sürücü ... tarafından taşındığı sırada kamyonun kaza yapması nedeniyle davacıya ait olan malların hasar gördüğü, davacının teslim ettiği malların ziyanından dolayı davalıların TTK'nın 917, 928 ve 929.
 
 …
@@ -40,10 +44,14 @@ Somut uyuşmazlıkta da ; mahkemece kısa kararda davanın 111.832,70 TL üzerin
 
 ## İstanbul BAM 40. HD 2024/1804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097119900)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, itirazın iptali istemine ilişkindir. İlk Derece Mahkemesince HMK'nin 150/5. maddesi uyarınca davanın açılmamış sayılmasına karar verilmiştir. İlk derece mahkemesi kararına karşı, davacı vekili istinaf başvurusunda bulunmuştur. HMK'nin 341/2. maddesine göre miktar veya değeri üçbin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. HMK'nin 341/4. maddesine göre ise alacağın tamamının dava edilmiş olması durumunda, kararda asıl talebinin kabul edilmeyen bölümü üç bin Türk Lirasını geçmeyen taraf, istinaf yoluna başvuramaz. Ayrıca HMK'nin ek 1. maddesinin 1. fıkrasında; "HMK'nin 341. maddesindeki parasal sınırın her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 04/01/1961 tarihli ve 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2. fıkrasında;
 "HMK'nin 341. maddesindeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktarın esas alınacağı" düzenlenmiş bulunmaktadır.Yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2024 yılı için HMK'nin 341/2. maddesindeki kesinlik sınırı 28.250 TL'dir. Somut uyuşmazlıkta, takip miktarı 12.009,41 TL kararın verildiği 2024 yılı için öngörülen kesinlik sınırının altında kaldığından, davacı vekilinin İlk Derece Mahkemesince verilen karar için HMK'nin 341/4. maddesi gereğince istinaf hakkı yoktur. Yerel Mahkemece, karara karşı kanun yolunun açık olduğunun belirtilmesi de sonuca etkili değildir.
 
 ## Ankara BAM 24. HD 2024/1802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105272200)
 
 MAHKEME KARARI: Ankara 3. Asliye Ticaret Mahkemesi'nin 21/03/2024 tarih, 2023/842 E., 2024/238 K. sayılı ilamı ile asıl dava dosyasında davanın reddine, birleşen Ankara 2. Asliye Ticaret Mahkemesi'nin 2010/764 Esas sayılı dosyasında davanın reddine, birleşen Ankara 16. Asliye Ticaret Mahkemesi'nin 2012/127 Esas sayılı dosyasında davanın reddine, birleşen Ankara 3. Asliye Ticaret Mahkemesi'nin 2012/275 Esas sayılı dosyasında davanın reddine, birleşen Ankara 11. Asliye Ticaret Mahkemesi'nin 2012/129 Esas sayılı dosyasında davanın reddine, birleşen Ankara 8. Asliye Ticaret Mahkemesi'nin 2012/622 Esas sayılı dosyasında davanın kısmen kabulü ile, 1.214.683,00 TL'nin dava tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, birleşen Ankara 9. Asliye Ticaret Mahkemesi'nin 2018/373 Esas sayılı dosyasında davanın kabulü ile, Davalının Ankara 23.
 İcra Müdürlüğü'nün 2016/9998 Esas sayılı dosyasında 1.613.202,90 TL asıl alacak, 655.932,73 TL işlemiş %9 yasal faiz olmak üzere toplam 2.269.135,63 TL alacağa yönelik itirazının iptali ile, takibin asıl alacağa takip tarihinden itibaren işleyecek değişen oranlarda yasal faizi ile birlikte devamına, Alacak yargılamayı gerektirdiğinden icra inkar tazminatı talebinin reddine, birleşen Ankara 13. Asliye Ticaret Mahkemesi'nin 2018/369 Esas sayılı dosyasında, alacak davası olarak ıslah edilen davanın kabulü ile, 1.613.202,90 TL'nin 31/10/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -59,6 +67,8 @@ Esas sayılı takip dosyasına yaptıkları itirazların kısmen iptali ile, tak
 654.350,35 TL eksik ve hatalı işlerden kaynaklı maddi tazminatın 562.370,35 TL sine karşı dava tarihi olan 04/11/2020 tarihinden, 91.980,00 TL sine ıslah tarihi olan 29/06/2021 tarihinden itibaren işleyecek avans faizi ile birlikte davacı/karşı davalıdan tahsili ile davalı/karşı davacılara verilmesine, 425.313,71 TL gecikme tazminatının dava tarihinden itibaren işleyecek avans faizi ile birlikte davacı/karşı davalıdan tahsili ile davalı/karşı davacılara verilmesine, birleşen mahkememizin ....... esas sayılı dosyası ile açılan davanın ve davacı vekilinin tüm taleplerinin ayrı ayrı reddine karar verilmiştir.
 
 ## Ankara BAM 23. HD 2024/1604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092189300)
 
 Davacı vekili dava dilekçesinde özetle; davalı Kooperatif Başkanlığınca müvekkili aleyhine Ankara 30. İcra Müdürlüğünün 2013/13000 E. sayılı dosyası ile icra takibi başlatıldığını, muhtelif tarihlerdeki genel kurul kararlarına istinaden aidat ve eski borç bakiyesi olmak üzere 24.444,-TL asıl alacak ve 9.924,59 TL işlemiş faiz olmak üzere toplam 34.368,59 TL alacak için icra takibi yapıldığını, ödeme emrinin 29/09/2014 tarihinde “...” adresinde Tebligat Kanununun 21. maddesi uyarınca muhtara tebliğ edildiğini, MERNİS’te kayıtlı adresi olmadığı halde muhtara tebligat yapılmasının yasaya ve usule aykırı olduğunu, müvekkilinin davalı kooperatifin üyesi olmadığını, Ankara 30.
 
@@ -76,6 +86,8 @@ HMK m. 353/1,b,1 gereğince; Ankara 2. Asliye Ticaret Mahkemesi'nin 2014/773E., 
 
 ## İstanbul BAM 43. HD 2024/1414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068046700)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Kur farkı alacağının fatura tarihi ile ödeme tarihi arasındaki farktan kaynaklanan alacak olduğundan ancak Türk Lirası olarak istenebileceği, nitekim davacının kur farkından kaynaklı olarak kur farkı faturası düzenlemediği, davacının Amerikan doları üzerinden icra takibi başlatıp alacak talebinde bulunmasının mümkün olmadığı,İİK.
 
 …
@@ -90,6 +102,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## Ankara BAM 22. HD 2024/1364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087330700)
+
 Davacı vekili; müvekkilinin alacağının bilirkişi raporu ile tespit edildiğini, fazladan yapılan ödemenin iadesi için girişilen icra takibi nedeniyle davalının itirazı üzerine alacağın bir kısmı için dava açıldığını, yargılama sırasında belirlenen miktar üzerinden dava değerinin ıslah edildiğini, Harçlar Yasası m.30-32 kapsamında süre verilmediğinden hak düşürücü süreden bahsedilemeyeceğini belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 
 …
@@ -97,6 +111,8 @@ Davacı vekili; müvekkilinin alacağının bilirkişi raporu ile tespit edildi�
 Uyuşmazlık; davacının cari hesap ilişkisi kapsamında davalıya fazladan ödenen bedelin tahsili için girişilen icra takibine yönelik itirazın iptali davasının kısmi dava olarak açılıp açılamayacağı, ve davanın ıslahının mümkün olup olmadığı, hususuna ilişkindir.
 
 ## İstanbul BAM 14. HD 2024/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071501400)
 
 Noterliğinde aynı nitelikte ihtarnameyi düzenleyerek gönderdiği, ihtarname sonrasında alacağın tahsili amacıyla davacı tarafça .... sayılı dosyasında davalılar hakkında icra takibi başlatıldığı, takip alacağı olarak 5.104.575,00 TL ana para, 139.628,00 TL işlemiş faiz, 6.786,49 TL ... olmak üzere toplam 5.380.555,02 TL gösterildiği, aynı talepte teminat mektupları toplamı olan 540.000,00 TL'nin depo edilmesinin talep edildiği, harca esas değerin 5.920.555,02 TL olarak belirtildiği davalıların itirazı üzerine, davacı vekili tarafından 17.04.2019 tarihinde İİK 67.maddesi gereğince itirazın iptali davasını açtığı, itirazın iptali davasının fazlaya ilişkin haklar saklı tutulmak kaydı ile 100.000,00 TL üzerinden kısmi dava olarak açıldığı, davacı vekili yargılama aşamasında 25.12.2019 tarihli ıslah dilekçesi ile takip talebinde alacak miktarlarının 5.920.555,02 TL olması ve banka alacağının takip tarihi itibariyle dava konusu olduğunu belirterek 5.820.555,02 TL bedel üzerinden ıslah ettiği anlaşılmıştır.
 Davalı borçluların icra takibine yapmış oldukları itirazlarına dair dilekçenin alacaklı borçluya tebliğine ilişkin dosyada tebligat parçasının bulunmaması ve ayrıca takip tarihi ve ıslah tarihi arasındaki geçen sürede dikkat edilerek ıslah tarihi itibariyle İİK'nın 67 maddesi gereğince hak düşürücü süre içerisinde ıslahın gerçekleştirilmiş olduğunun kabulü uygun görülmüştür (Yargıtay 6. Hukuk Dairesinin 2022/1274 Esas, 2023/2273 Karar ve 08.06.2023 tarihli emsal kararı).10.02.2020 tarihli bilirkişi raporunda; davalılarda....
@@ -109,6 +125,8 @@ davalıların bu sözleşmeleri müşterek borçlu müteselsil kefil olarak imza
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararın vekalet ücreti yönüden düzeltilmek üzere kaldırılmasına …
 
 ## Ankara BAM 21. HD 2024/1305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116857200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkiline gönderilen bedellerin aynı ortak kişiler ile kurulan ... Maden Yatırımları Anonim Şirketinin şirket hesabına davacı şirket yöneticisinin beyan ve yönlendirmeleri sonucu eksiksiz olarak gönderildiğini, müvekkili tarafından bu bedeller gönderilirken aynı şirketlere ortak olan ... ve ... ...'ın hukuka aykırı bir şekilde davacı şirketin tasfiye sürecini başlattıklarını, hem müvekkilin dördüncü ortağı olan ...'i şekline uygun bir şekilde ortaklıktan çıkardıklarını, hem de tasfiye sürecine giren davacı şirketin hesaplarını yeni kurulan şirket olan ...
 
@@ -124,11 +142,15 @@ Yargılama aşamasında mahkemece davacı yana dava dilekçesinde yer alan çeli
 
 ## İstanbul BAM 17. HD 2024/575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029722400)
+
 Esas sayılı dosyası ile başlatılan iflas yolu ile adi takibe itiraz edilmesi sebebiyle itirazın iptaline, borcun ödenmemesi halinde davalının iflasına karar verilmesinin talep edildiği, davacının ıslah dilekçesi ile, işbu itirazın iptali davasını İİK'nun 177. maddesi uyarınca doğrudan iflas davası olarak ıslah ettiği, Mahkemenin 27/09/2017 tarih ve 2016/911 Esas 2017/783 Karar sayılı kararı ile, dava dosyasının İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2015/1185 Esas sayılı dosyası ile birleştirilmesine karar verildiği, Mahkemenin 2015/1185 Esas sayılı dosyasının 06/06/2018 tarihli celsesinde, birleşen İstanbul Anadolu 9.
 Asliye Ticaret Mahkemesinin 2016/911 Esas sayılı dosyasının iflas yoluyla takip talebine ilişkin olduğu ve itirazın iptali davası ile birlikte görülemeyeceğinden bahisle bu davanın ayrılarak Mahkemenin başka esasına kaydı ile duruşmalara heyet olarak devamına şeklinde ara karar oluşturulduğu, dosyanın, en son Mahkemenin 2019/506 Esas sırasına kaydedildiği, yapılan yargılama neticesinde Mahkemenin 23/12/2020 tarih ve 2020/743 Karar sayılı kararı ile, davacının ıslah talebi değerlendirilerek kabul görmemiş olup buna göre davalının, davacıya icra takibine konu borcunun olup olmadığı hususunun incelenmesi neticesinde davacının, takibe konu alacağını ispatlayamadığı gerekçelerine istinaden davanın reddine karar verildiği, kararın davacı tarafından istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesinin 09/02/2022 tarih ve 2021/762 Esas 2022/128 Karar sayılı kararı ile, Mahkemece eksik inceleme neticesinde karar verildiğinden bahisle davacı şirket yetkilisinin istinaf başvurusunun kabulü ile, ilk derece mahkemesi kararının kaldırılmasına karar verildiği, akabinde davanın İstanbul Anadolu 4.
 Asliye Ticaret Mahkemesinin 2022/171 Esas sayılı sırasına kaydedildiği, davacı tarafın davadan feragat etmesi sebebiyle Mahkemenin 08/03/2022 tarih ve 2022/184 Karar sayılı kararı ile, davanın, feragat nedeniyle reddine karar verildiği, tarafların kararı istinaf etmemesi üzerine hükmün 17/05/2022 tarihinde kesinleştiği anlaşılmıştır. İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2017/1047 Esas sayılı dosyasında, davacı ...Tic. Ltd.
 
 ## İstanbul BAM 44. HD 2024/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010865500)
 
 E. sayılı dosyasındaki takiplerin ipotekli takipten daha sonra başlatıldığı, alacaklı tarafından ipotekli takip başlatılmasına yasal bir engel bulunmadığından bu yöndeki istinaf sebebine itibar edilmemiştir. Ayrıca Kambiyo senedine dayanılarak başlatılan takiplerde imza inkarına yönelik davaların da beklenilmesine gerek bulunmamaktadır. İpotek senedi resmi bir senettir, sahteliği ileri sürülemeyeceğinden bu nedenle imza incelemesi yapılmaması yerindedir. Kaldı ki cevap dilekçesinde de bu hususu ileri sürmemiştir. Hakimin reddi talebinin geri çevrilmesine ilişkin istinaf sebebinin incelenmesinde; HMK 41/1-b maddesi gereğince ret sebebi ve bu sebebe ilişkin inandırıcı delil veya emare gösterilmediğinden ileri sürülen istinaf sebebi yerinde görülmemiştir. Takip miktarı, ipotek miktarından daha düşük olduğu takip tarihi itibariyle alacaklının alacak miktarının bilirkişi raporu ile tespit edilmesi gerektiği bilirkişi raporunda İstanbul 36. icra müdürlüğünün .... sayılı ve İstanbul .... icra müdürlüğünün ...
 E. sayılı dosyadaki alacakların tespit edildiği, toplam alacak miktarının 5.302.551,22 TL olduğu, takibin 5.116.490,00 TL üzerinden başlatıldığı, takip miktarını geçmediğinden mahkemece bu iki dosyadan tekerrür etmemek kaydı ile itirazın iptaline karar verilmesi yerindedir. Saptanan ve hukuksal durum bu olunca; tarafların dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında usul ve esas yönünden hukuka aykırılık bulunmadığı anlaşılmakla yapılan inceleme neticesinde davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -136,6 +158,8 @@ E. sayılı dosyadaki alacakların tespit edildiği, toplam alacak miktarının 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 21. Asliye Ticaret Mahkemesi'nin 11/11/2020 tarih ve 2019/957 E., 2020/569 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010950200)
 
 Davalı ... vekili cevap dilekçesinde özetle; takibin herhangi bir belgeye dayanmadığını, itirazın iptali davasının takip talebi ile sıkı sıkıya bağlantılı olduğunu, alacağın sebebinin değiştirilme olanağının bulunmadığını, müteselsil sorumluluk iddiasının asılsız olduğunu, müvekkiline husumet yöneltilemeyeceğine, müvekkilinin davalıya hisse devir bedeli adı altında herhangi bir borcu bulunmadığını, noter huzurunda yapılan hisse devir sözleşmesi ile davacının hisse devir bedelini aldığının sabit olduğunu bildirerek davanın reddini, kötü niyet tazminatına hükmedilmesini istemiştir.
 

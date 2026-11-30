@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2025/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158943000)
+
 Yerel Mahkeme tarafından 6102 sayılı TTK'nın 5/A maddesi uyarınca dava açılmadan önce arabulucuya müracaat edilmesinin dava şartı olduğu arabuluculuk tutanağının dosyaya sunulmadığı, bu hususun tamamlanabilir dava şartlarından olmadığı gerekçesi ile davanın usulden reddine karar verilmiş, verilen karar davacı vekili tarafından istinaf edilmiştir.
 
 01/09/2023 tarihinde yürürlüğe giren 7445 sayılı Kanunun 31. maddesiyle ile değişik 6102 sayılı TTK'nın 5/A maddesi "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." şeklinde olup bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiştir.
@@ -33,6 +35,8 @@ Yerel Mahkeme tarafından 6102 sayılı TTK'nın 5/A maddesi uyarınca dava aç�
 Somut uyuşmazlıkta dava dilekçesinde arabuluculuk dosya numarasının bildirilmediği, 11.07.2024 tarihli tensip tutanağının (7) nolu ara kararı uyarınca davacı vekiline arabuluculuk son tutanağını veya onaylanmış suretini sunması hususunda davacı vekiline 1 haftalık kesin süre verildiği, tensip tutanağının ihtar niteliğinde davacı vekiline usulünce tebliğ edildiği, verilen kesin sürede eksikliğin ikmal edilmediği, yukarıda özetlenen yasal düzenlemeler uyarınca dava şartı gereğinin yerine getirilmediği, mahkemece re'sen arabuluculuk tutanağının teminine yönelik düzenlemenin de bulunmadığı, bu hali ile verilen kararın usul ve yasaya uygun olduğu, gerekçede hata edilmediği, davacı vekilinin istinaf sebeplerinin yerinde olmadığı anlaşılmakla, davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2025/645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134900800)
 
 28/03/2023 tarihli ve 7445 sayılı Kanunun 31. maddesiyle değişik 6102 sayılı Türk Ticaret Kanunu 5/A maddesinde "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır" hükmü yer almaktadır. Söz konusu kanun hükmü 01.09.2023 tarihinde yürürlüğe girmiş olup, iş bu dava da 18/11/2024 tarihinde açılmıştır.
 
@@ -54,6 +58,8 @@ Bu durumda, yukarıda yer verilen yasal mevzuat ve açıklamalara göre somut ol
 
 ## Adana BAM 9. HD 2025/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134735300)
+
 6102 sayılı TTK'nın 5/A maddesinde "Bu Kanun'un 4üncü maddesinde ve diğer kanunlarda belirtilen ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır" hükmünü içermektedir.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin birinci fıkrasında "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır." hükmüne, ikinci fıkrasında ise "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmüne yer verilmiştir.
@@ -61,6 +67,8 @@ Bu durumda, yukarıda yer verilen yasal mevzuat ve açıklamalara göre somut ol
 Somut olayın değerlendirilmesinde, tacir niteliğini haiz tüzelkişi olan taraflar arasındaki uyuşmazlığın Asliye Ticaret Mahkemesi'nde görülmesi gereken eldeki davanın ticari dava olduğu, 6102 sayılı TTK'nın 5/A maddesine göre ticari davalardan konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olup, 6325 sayılı Kanun'un 18/A maddesi gereğince dava açılmadan önce arabuluculuğa başvurulup bundan sonuç alınamadığına dair anlaşmazlık son tutanağının davanın görüldüğü mahkemeye ibrazı gerektiği, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesindeki düzenlemeye göre arabuluculuk dava şartının sonradan giderilebilen dava şartlarından olmayıp davanın açılmasından önce arabuluculuk yoluna başvurulması gerektiği, dosya kapsamındaki bilgi ve belgelerden davacının dava tarihinden önce arabuluculuğa başvurmadığı anlaşıldığından ilk derece mahkemesince arabuluculuk dava şartı yokluğu nedeniyle davanın usulden reddine dair verilen kararın usul ve yasaya uygun olduğundan davacı vekilinin istinaf başvurusu yerinde görülmemiştir.
 
 ## İstanbul BAM 44. HD 2025/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134885900)
 
 İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davacı vekili istinaf dilekçesinde özetle; ikame olunan dava menfi tespit davası olmakla birlikte Mahkemenin verdiği kararın gerekçesini teşkil eden "6102 sayılı TTK' nın 5/A maddesi; " (1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. " hükmünde belirtilen hususlara haiz olmadığını, Yargıtay 19. Hukuk Dairesi 2020/85 E. 2020/454 K. 13.02.2020 Tarihli Bölge Adliye Mahkemeleri Hukuk Daireleri’nin Kesin Nitelikteki Kararları Arasındaki Uyuşmazlığın Giderilmesine Yönelik Karar'ında da açıklandığı üzere ;" Öncelikle konusu, bir miktar paranın ödenmesi olmalı, Dava konusu olan bir miktar paranın ödenmesi için yapılan talep, bir alacak veya tazminat talebi olarak ileri sürülmelidir. Bu koşulların bulunması halinde dava açılmasından önce arabulucuya başvurulmuş olması, dava şartı olacaktır.
 Ancak bu koşulların gerçekleşmediği ticari davalarda davanın açılmasından önce arabulucuya başvurulmuş olması, dava şartı olarak kabul edilmeyeceğini beyanla mahkeme kararının kaldırılarak, dosyanın mahkemesine gönderilmesini talep etmiştir.
@@ -74,6 +82,8 @@ Dava bonodaki imza inkarına dayalı menfi tespit davası olup, davanın Küçü
 Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder.'' Somut uyuşmazlıkta eldeki davanın konusunun bir miktar para olan Menfi Tespit davası olduğu, davanın 10/09/2024 tarihinde açıldığı, 7445 sayılı Kanun'un 31. Maddesiyle 6102 sayılı Kanunun 5/A maddesinin 1.fıkrasında yapılan değişikliğin yürürlük tarihinin 01/09/2023 tarihi olarak belirlendiği, davacı tarafça arabuluculuğa başvurulmadığı ve tutanak sunulmadığı anlaşılmakla mahkemece davanın dava şartı yokluğu sebebi ile usulden reddine karar verilmesinin yerinde olduğu, davacı vekilinin dayandığı, Yargıtay 19. Hukuk Dairesi'nin kararının yasal değişiklikten önceki yasal düzenlemeler esas alınmak suretiyle verildiğinden, emsal olarak alınamayacağı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Tekirdağ BAM 4. HD 2025/517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142732000)
 
 Davacı, dava dilekçesi ekinde, dava konusu uyuşmazlığa ilişkin arabuluculuk başvurularının anlaşamama ile sonuçlandığına dair ....... Arabuluculuk Bürosunun ........ arabuluculuk nolu ve ....... büro nolu 03/06/2024 tarihli son tutanağını sunmuştur. Sözü edilen arabuluculuk dosyası incelendiğinde, arbuluculuk görüşmesine konu edilen uyuşmazlığın "ticari satıma konu malın iadesi, ...... plaka aracı alım satımında ayıplı olması" olarak gösterildiği görülmüştür.
 
@@ -105,6 +115,8 @@ Buna göre İlk Derece Mahkemesince; davacı tarafça asliye hukuk mahkemesine d
 
 ## Adana BAM 9. HD 2025/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120534800)
+
 28/03/2023 tarihli ve 7445 sayılı Kanunun 31. maddesiyle değişik 6102 sayılı Türk Ticaret Kanunu 5/A maddesinde "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır" hükmü yer almaktadır. Söz konusu kanun hükmü 01.09.2023 tarihinde yürürlüğe girmiş olup, iş bu dava da 09/12/2024 tarihinde açılmıştır.
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinde ise "İlgili kanunlarda arabulucuya başvurulmuş olması, dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır. Davacı arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması halinde mahkemece davacıya son tutanağın 1 haftalık kesin süre içerisinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verilir" şeklindeki yasal düzenlemeye yer verilmiştir.
@@ -112,6 +124,8 @@ Buna göre İlk Derece Mahkemesince; davacı tarafça asliye hukuk mahkemesine d
 Somut olayda davacı tarafından dava konusu çeklerden dolayı davalıya borçlu olunmadığının tespitine ilişkin menfi tespit davası açılmış olup, 6102 sayılı Türk Ticaret Kanunu 5/A maddesi uyarınca iş bu menfi tespit davası arabuluculuğa tabidir ve bu husus dava şartıdır. Davacı vekili tarafından dava tarihinden önce iş bu dava ile ilgili arabuluculuğa başvurulduğuna dair bir evrak sunulamamıştır. Bu nedenle, mahkemece arabuluculuk dava şartının yerine getirilmemesi sebebiyle davanın usulden reddine dair verilen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## Tekirdağ BAM 4. HD 2025/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123777200)
 
 .... Asliye Ticaret Mahkemesinin .... Esas sırasına kaydedilen dosyada yapılan yargılama sonunda, "davacının dava konusu itirazın iptali istemine ilişkin olarak dava tarihinden önce zorunlu arabuluculuk dava şartını yerine getirmediği" gerekçesi ile "Davanın dava şartı yokluğu nedeniyle usûlden reddine" karar verilmiş; karara karşı davacı yanca istinaf kanun yoluna başvurulmuştur.
 
@@ -143,6 +157,8 @@ Bu durumda, mahkemece öncelikle davacı tarafın arabulucuğa başvurup başvur
 ## Kayseri BAM 6. HD 2025/140 K.
 
 ## Ankara BAM 26. HD 2025/67 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117684100)
 
 6102 sayılı Türk Ticaret Kanunu'na 7155 sayılı Kanun'un 20 nci maddesi ile 06.12.20218 tarihinde eklenen 5/A maddesi ile; "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi ile konusu bir miktar paranın ödenmesine ilişkin olan alacak ve tazminat taleplerine ilişkin ticari davalarda arabulucuya başvurulması dava şartı olarak getirilmiştir.
 

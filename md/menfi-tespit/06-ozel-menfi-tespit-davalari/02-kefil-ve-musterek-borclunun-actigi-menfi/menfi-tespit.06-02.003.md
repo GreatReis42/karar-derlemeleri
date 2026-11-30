@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861770300)
+
 Davacılar vekili, müvekkilleri hakkında davalı tarafından ilamsız icra takibi başlatılmış ise de müvekkili ... 'ın davalı ile ticari ilişkisi bulunmadığını, dava dışı Yalman Konfeksiyon Ltd.Şti.’nin kullandığı krediye müvekkili ...’in kefil olduğunu, davalının taşınmazında ipotek tesis edildiğini, ipotekli taşınmazın satışının yapılıp yapılmadığının, yapılmış ise ne miktarla satıldığının belli olmadığını, davalının kötüniyetli olarak icra takibini başlattığını ileri sürerek, 201.183,56 TL borçlu olmadıklarının tespitine, %20'den aşağı olmamak üzere tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin ipotek nedeniyle uğradığı zararın tazmini konusunda icra takibi yanında Ankara 7. AHM’nin 2014/168 esas sayılı dosyası ile taşınmazı muvazaalı olarak devrettiklerinden dolayı tasarrufun iptali davası açtığını, davacıların borçlu olmadıklarını anılan davada ispatlama imkanı varken bu davayı açmakta hukuki yararları olmadığını, müvekkilinin ikamet ettiği taşınmazın icraen satış tehlikesi altında olması nedeniyle takip yapmakta kötü niyetli olmadığını savunarak, davanın reddini istemiştir.
@@ -41,6 +43,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/9015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865931200)
+
 Davacı vekili, davalının müvekkili hakkında kredi sözleşmesine dayalı olarak icra takibi başlattığını, ancak kredi sözleşmesinin kefil kısmındaki müvekkiline atfen atılan imzanın müvekkili eli ürünü olmadığını ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -55,6 +59,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2022/6402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824289700)
+
 İlk derece mahkemesince tüm dosya kapsamına göre, davalı banka ile dava dışı Kartal Endüstriyel Mutfak Ekipmanlan Sanayi ve Ticaret Limited Şirketi arasında 30.01.2008 tarihli, 100,000,00 TL limitli Genel Ticari Kredi Sözleşmesi ve 30.11.2012 tarihli 200.000,00 TL limitli Genel Ticari Kredi Sözleşmesi imzalandığı, ... tarafından imzalanmayan 30.11.2012 tarihli kredi sözleşmesinin 48. maddesinde el yazısı ile eklenen "30.01.2008 tarih 2 nolu," ibaresi üzerinde ayrıca bir onama imzası bulunmadığından müteselsil kefil ...'i bağlamayacağı, 30.01.2008 tarihli genel kredi sözleşmesi ile 30.11.2012 tarihli kredi sözleşmesi arasındaki bağlantının koptuğu, 30.11.2012 tarihli kredi sözleşmesi kapsamında kullandırılan icra takibine konu krediler nedeniyle davacı ...'in kefaleten herhangi bir sorumluluğunun olmayacağı gerekçesiyle davanın kabulü ile dava dışı Kartal Endüstriyel Mutfak Ekipmanları San. ve Tic.
 
 …
@@ -67,6 +73,8 @@ Bölge adliye mahkemesince tüm dosya kapsamına göre, davacının isteminin sa
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekili ve davalı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766235400)
 
 İlk derece mahkemesince yapılan yargılama ve bilirkişi raporuna göre, 6098 sayılı Türk Borçlar Kanunu'nun 598/3 maddesindeki düzenlemeyle kefalet sözleşmelerinde getirilen 10 yıllık azami süre, yürürlük Kanunu'nun 5/2 ve 6. maddelerinde göre 818 sayılı Borçlar Kanun'un zamanında düzenlenen sözleşmelere de uygulanacağı, dava konusu kefalet sözleşmesi 31/01/2005 tarihinde yapıldığına ve 6098 saylı Yasa'nın yürürlüğe girmesinden sonra kefalet süresinin uzatılması söz konusu olmadığına göre, 31/05/2015 tarihinde sözleşmenin geçerlilik süresi dolduğu, icra takibinin ise 27/04/2015 tarihinde yapılmış olduğu gerekçesiyle davacıların İstanbul 1.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/6241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721326500)
+
 Davacı vekili, müvekkili şirketin ortakları arasında yaşanılan bir ihtilaf nedeniyle Mersin 1.
 
 …
@@ -97,6 +107,8 @@ Davacının istinaf kanun yoluna müracaatı üzerine yeni bilirkişi raporu ala
 
 ## Yargıtay 11. HD 2021/4602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667904100)
+
 Bölge Adliye Mahkemesince, davacı vekilinin istinaf sebepleri yönünden İlk Derece Mahkemesi kararının yerinde olduğu, davalı vekilinin istinaf sebepleri yönünden ise icra takibi yapan davalı bankanın haksız ve kötü niyetli olduğu ispatlanamamasına rağmen kötü niyet tazminatının kabulüne karar verilmesinin doğru olmadığı, davalının icra inkar tazminatı istemi hakkında da olumlu-olumsuz herhangi bir karar verilmemesinin de isabetsiz olduğu gerekçesiyle davacı vekilinin istinaf başvuru sebeplerinin HMK.353/1-b-1 maddesi gereğince esastan reddine, davalı vekilinin istinaf başvurusunun kabulü ile; İlk Derece Mahkemesi kararının kaldırılmasına,davanın kısmen kabulüne, takip dosyasına konu 445.031,19 TL alacaktan 263.392,15 TL'sinden kefil sıfatıyla borçlu olmadığının tespitine, koşulları oluşmadığından davalının kötü niyet tazminatı isteminin reddine, davalı tarafın icra inkar tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -104,6 +116,8 @@ Bölge Adliye Mahkemesince, davacı vekilinin istinaf sebepleri yönünden İlk 
 SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2021/3106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680564700)
 
 Davalı; davanın reddini dilemiştir.
 
@@ -116,6 +130,8 @@ O halde mahkemece; davalı bankanın davacının kefil olduğu 04.07.2007 tarihl
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656134400)
 
 Davacı vekili, davalı banka ile dava dışı Trakya Gübre Pazarlama San. ve Tic. Ltd.
 
@@ -135,6 +151,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 19. HD 2020/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582503100)
+
 Davalı vekili, kredi borcu ödenmeyince davacı ve diğer borçlu ... hakkında ilamsız icra takibi yapıldığını, ayrıca tahsilde tekerrür olmamak kaydıyla ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığını, usulüne uygun olarak noterlikçe düzenlenen vekaletnameye dayalı olarak gerçekleştirilen ipotek tesisi ve kefillik işlemlerinin hukuken geçerliği olduğunu, Yalvaç 2.Noterliği'nin 19/04/2013 tarih ve 1210 yevmiye sayılı vekaletnamesine istinaden murise ait taşınmazın banka lehine ipotek edildiğini ve kredi borçlusu tarafından Genel Kredi Sözleşmesinin kendi adına asaleten, muris adına müşterek ve müteselsil kefil sıfatıyla imzalandığını, işlem tarihinde davacının murisi hakkında verilen herhangi bir kısıtlama kararı olmadığını, muris tarafından verilen vekaletnamede ipotek tesisi için özel yetki bulunduğunu, vekaletname kapsamı gereği vekile geniş yetkiler tanındığından vekilin muris adına kefil olmasının da mümkün olduğundan, davanın reddini ve davacı aleyhine %20'den az olmamak üzere tazminata hükmedilmesini istemiştir.
 
 …
@@ -149,6 +167,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 23. HD 2019/3773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542466700)
+
 Davacı vekili, müvekkilinin dava dışı borçlunun davalı kooperatiften kullandığı krediye kefil olduğunu, davalı kooperatifçe icra takibi yapılıp maaşına haciz konulduğunu, daha sonra davalı kooperatifin alacağı diğer davalı ...'ye temlik ettiğini, davalı ...'nin kefillerden birinin borçtan kurtardığını, müvekkilinin kefalet nedeniyle sorumlu olduğu miktardan fazla tahsilat yapıldığını ileri sürerek öncelikle BK 587 gereğince müvekkilinin borçtan kurtarılmasını, mümkün olmadığı takdirde fazlaya ilişkin haklar saklı kalmak kaydıyla müvekkilin asıl alacak nedeniyle 1.562, 50 TL borçlu olduğu, 4.687, 50 TL borçlu olmadığının tespitine, fazladan ödenen 1.000 TL,nin davalılardan müştereken ve müteselsilen tahsiline, %72 temerrüt faizinin iptali ile yasal faiz uygulanmasını talep ve dava etmiştir.
 
 Davalılar vekilleri, davanın reddini istemiştir.
@@ -162,6 +182,8 @@ Dava esnaf kredi kefaleti kooperatifi aracılığıyla ... Bankasından alınan 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı kooperatif vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı kooperatif vekilinin diğer temyiz itirazlarının kabulü ile hükmün, davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/2940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515144800)
 
 Davacı; davalının sözlü kira sözleşmesini dayanak göstererek aylık 4.000,00 TL kira bedeli üzerinden Şubat ve Aralık ayları arası kira bedelinin tahsili için hakkında icra takibi başlattığını, yazılı veya sözlü olarak davalıdan herhangi bir taşınmaz kiralamadığını, davaya borcunun olmadığını belirterek davanın kabulü ile borçlu olmadığının tespitine, İstanbul Anadolu 15. İcra Müdürlüğü 2013/19951 Esas sayılı dosyası ile yapılan takibin iptaline, kötüniyetli davalı aleyhine %20 kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -178,6 +200,8 @@ O halde mahkemece; yukarıdaki gerekçelerle davacı kefil tarafından açılan 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK' un 428. maddesi gereğince temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2019/2664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498936900)
 
 Davacı üçüncü kişi vekili; 13.05.2014 ve 26.05.2014 tarihlerinde, müvekkilinin tek vergi kaydı altında "... Cafe" olarak işlettiği merkez ve şube adreslerinde haciz yapılarak mülkiyeti müvekkiline ait malların haczedildiğini, borçlu ... ile müvekkilinin bir dönem diğer takip borçlusu ... Gıda...
 
@@ -197,6 +221,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı üçüncü kişi vekilinin temy
 
 ## Yargıtay 13. HD 2019/2068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518618800)
+
 Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
 
 …
@@ -210,6 +236,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA �
 
 ## Yargıtay 19. HD 2019/830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522947400)
+
 İlk derece mahkemesince yapılan yargılama ve toplanan deliller sonucunda, kefalet sözleşmesinin geçersiz olduğu gerekçesiyle davanın kabulüne karar verilmiş, karar süresi içerisinde davalı tarafça istinaf edilmiştir.
 
 Bölge Adliye Mahkemesince yapılan yargılama neticesinde, dava konusu genel kredi sözleşmesinin dava dışı asıl borçlu ... ile davacı banka arasında düzenlendiği, davacı kefil ... tarafından ise düzenlenen metnin dışında ve devamında kredi sözleşmesindeki bedel olan 150.000,00-TL 'lik bedel yönünden bu tutar üzerinden sınırlı olmak üzere müştereken ve müteselsilen kefil olarak beyan düzenleyip, bu beyanın imzalandığı, ancak bu kefillik sözleşmesinde herhangi bir tarih bulunmadığının açıkça görüldüğü, asıl borçlu ile davalı banka arasında yapılan genel kredi sözleşme tarihi 13/08/2012 tarihi olup, bu durumda dava konusu ihtilafta 6098 sayılı B.K hükümlerinin uygulanacağı, 6098 sayılı B.K'nın 583/1.maddesi gereğince kefalet sözleşmelerinin yazılı yapılması gerektiği, diğer sayılan hususlarla birlikte kefalet tarihinin de belirtilmesi gerektiği, kefalet tarihi belirtilmedikçe de geçerli olmayacağı hususlarının düzenlendiği, dava konusu ihtilafta kefalet sözleşmesinin tarihinin yer almadığı, bu durumda davacı tarafın bu kefalet sözleşmesi gereğince davaya konu takipten dolayı sorumlu tutulamayacağı açık olup, davalı tarafın bu yöndeki istinaf sebepleri yerinde görülmemiş, ancak dosya
@@ -219,9 +247,11 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 13. HD 2018/10534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460015600)
+
 Davalı, davanın reddini dilemiştir.
 
-Mahkemece, açılan davanın kısmen kabul ve kısmen reddi ile davacı ... Şaşarın 13/11/2008 tarihli resmi senedi, aynı tarihli olup dava dışı ... ile yapılan ''sabit faizli konut finansmanı sözleşmesi''nin teminatı olarak verdiğinin tespiti ile bu alacak nedeniyle ...
+Mahkemece, açılan davanın kısmen kabul ve kısmen reddi ile davacı ... 13/11/2008 tarihli resmi senedi, aynı tarihli olup dava dışı ... ile yapılan ''sabit faizli konut finansmanı sözleşmesi''nin teminatı olarak verdiğinin tespiti ile bu alacak nedeniyle ...
 
 …
 

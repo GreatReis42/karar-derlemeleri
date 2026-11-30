@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 22. HD 2019/23121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560282400)
+
 7036 sayılı İş Mahkemeleri Kanunu'nun 3/1.maddesinde "kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Aynı Kanun'un 3/21.maddesi uyarınca uygulanan 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 15/3.maddesinde ise "Taraflarca kararlaştırılmamışsa arabulucu; uyuşmazlığın niteliğini, tarafların isteklerini ve uyuşmazlığın hızlı bir şekilde çözümlenmesi için gereken usul ve esasları göz önüne alarak arabuluculuk faaliyetini yürütür" denilmek sureti ile arabuluculuk faaliyetinin ne şekilde sürdürüleceği belirlenmiştir.
 
 6325 sayılı Kanun'un 17/2.maddesinde "Arabuluculuk faaliyeti sonunda tarafların anlaştıkları, anlaşamadıkları veya arabuluculuk faaliyetinin nasıl sonuçlandığı bir tutanak ile belgelendirilir. Arabulucu tarafından düzenlenecek bu belge, arabulucu, taraflar, kanuni temsilcileri veya avukatlarınca imzalanır" şeklinde düzenlemeye yer verilerek son tutanağın arabulucu tarafından düzenleneceği açıkça kurala bağlanmıştır.
@@ -49,6 +51,8 @@ Başka bir deyişle “ başvuru formu “ uygulamasının başladığı 02.06.2
 Somut uyuşmazlıkta, davacı vekilince dava dilekçesinde açıkça diğer tazminat ve alacakların işverence ödendiği belirtilmiş ve sadece fazla çalışma ücretinin ödenmediği ileri sürülerek fazla çalışma alacağının tahsili talep edilmiştir. Dosyaya sunulan başvuru formundan da arabulucuya fazla çalışma alacağı yönünden başvurulduğu anlaşılmaktadır. Üstelik somut davada yalnızca fazla çalışma alacağı için talepte bulunulduğuna göre, dava açılmadan önce zorunlu dava şartı olarak arabuluculuğa bu alacak için başvurulduğunun kabulü gerekir. Belirtilen sebeple, dava konusu fazla çalışma alacağı yönünden işin esasına girilmesi gerekirken, zorunlu arabuluculuk dava şartının yerine getirilmediği kabul edilerek davanın usulden reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 9. HD 2019/15523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529372000)
 
 Davacı işçi 20.03.2018 tarihinde açtığı dava ile davalı işveren nezdinde 13.07.2013 – 31.10.2014 ve 15.01.2015 – 09.03.2018 tarihleri arasında çalışarak hak kazandığını iddia ettiği bir kısım işçilik alacaklarının tahsilini davalıdan talep etmiş olup, dosya kapsamında 16.04.2018 tarihli ”Arabulucuk Son Tutanağı” ve 21.03.2018 tarihli “Arabuluculuk Başvuru Formu” yer almaktadır.
 
@@ -88,6 +92,8 @@ Somut uyuşmazlıkta, Bursa Arabuluculuk Bürosu tarafından dosyaya sunulmuş 2
 
 ## Yargıtay 9. HD 2019/15522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529366500)
+
 Davacı işçi 29.11.2018 tarihinde açtığı dava ile davalı işveren nezdinde 20.10.2015 – 07.08.2018 tarihleri arasında çalışarak hak kazandığını iddia ettiği bir kısım işçilik alacaklarının tahsilini davalıdan talep etmiş olup, dosya kapsamında 14.09.2018 tarihli ”Arabulucuk Son Tutanağı” ve 10.09.2018 tarihli “Arabuluculuk İlk Görüşme Tutanağı” ve “Arabuluculuk Başvuru Formu” yer almaktadır.
 
 Taraflar arasında "Arabuluculuk Son Tutanağı" 14.09.2018 tarihinde düzenlenmiş ve taraflar arasında arabulucuya konu uyuşmazlık “ işçi – işveren uyuşmazlığı” şeklinde belirtilmiş ve tarafların yapılan görüşmeler sonucunda anlaşamadıkları hususuna yer verilmiştir. 10.09.2018 tarihli “Arabulucuk Başvuru Formu”nda ise işçinin arabulucukta talep edebileceği kalemler bölümünde asgari geçim indirimi alacağı, fazla çalışma ücreti, hafta tatili ücreti, bayram ve genel tatil ücreti, yıllık ücretli izin alacağı, kıdem tazminatı, ihbar tazminatı bölümlerini işaretlediği görülmektedir.
@@ -126,6 +132,8 @@ Somut uyuşmazlıkta, arabulucu tarafından dosyaya sunulan 10.09.2018 tarihli �
 
 ## Yargıtay 22. HD 2019/11594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523318500)
+
 7036 sayılı İş Mahkemeleri Kanunu'nun 3/1.maddesinde "kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Aynı Kanun'un 3/21.maddesi uyarınca uygulanan 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 15/3.maddesinde ise "Taraflarca kararlaştırılmamışsa arabulucu; uyuşmazlığın niteliğini, tarafların isteklerini ve uyuşmazlığın hızlı bir şekilde çözümlenmesi için gereken usul ve esasları göz önüne alarak arabuluculuk faaliyetini yürütür" denilmek sureti ile arabuluculuk faaliyetinin ne şekilde sürdürüleceği belirlenmiştir.
 
 6325 Sayılı Kanun'un 17/2.maddesinde "Arabuluculuk faaliyeti sonunda tarafların anlaştıkları, anlaşamadıkları veya arabuluculuk faaliyetinin nasıl sonuçlandığı bir tutanak ile belgelendirilir. Arabulucu tarafından düzenlenecek bu belge, arabulucu, taraflar, kanuni temsilcileri veya avukatlarınca imzalanır" şeklinde düzenlemeye yer verilerek son tutanağın arabulucu tarafından düzenleneceği açıkça kurala bağlanmıştır.
@@ -153,6 +161,8 @@ Başka bir deyişle “ başvuru formu “ uygulamasının başladığı 02.08.2
 Belirtilen sebeplerle; somut uyuşmazlıkta, taraflar arasındaki işçilik alacaklarının tamamının arabuluculuğa konu edildiği kabul edilerek dava şartı olarak zorunlu arabulucuya başvurma şartının yerine getirildiği kabul edilerek işin esasına girilmelidir. Zorunlu Arabuluculuk Son Tutanağı yönetmelik tarihinden önce düzenlenmiş olmasına rağmen, her bir alacak kaleminin tek tek belirtilmediği gerekçesiyle zorunlu arabuluculuk dava şartının yerine getirilmediği kabul edilerek davanın usulden reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 22. HD 2019/10279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513397400)
 
 7036 sayılı İş Mahkemeleri Kanunu'nun 3/1.maddesinde "kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır" şeklinde düzenlemeye yer verilerek dava şartı olarak arabuluculuk öngörülmüştür. Aynı Kanun'un 3/21.maddesi uyarınca uygulanan 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 15/3.maddesinde ise "Taraflarca kararlaştırılmamışsa arabulucu; uyuşmazlığın niteliğini, tarafların isteklerini ve uyuşmazlığın hızlı bir şekilde çözümlenmesi için gereken usul ve esasları göz önüne alarak arabuluculuk faaliyetini yürütür" denilmek sureti ile arabuluculuk faaliyetinin ne şekilde sürdürüleceği belirlenmiştir.
 

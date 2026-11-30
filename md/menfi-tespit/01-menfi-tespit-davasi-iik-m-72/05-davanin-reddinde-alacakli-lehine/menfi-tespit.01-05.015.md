@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 14. HD 2024/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999552000)
+
 Davalı vekili cevap dilekçesi ile özetle ; Dava ve takip konusu bono ile ilgili icra takip işleminin kesinleşmesi, kıymet takdirinin yapılması, kıymet takdiri ve satış ilanının tebliği üzerine alacağın tahsilini engellemek için kötü niyetli olarak ihtiyati tedbir kararı alındığını ve bu davanın açıldığını, dava konusu bononun iddia edilen kat karşılığı inşaat sözleşmesine bağlı ve/veya teminatı niteliğinde olmadığını, bağımsız bir alacak borç ilişkisi olduğunu, sözü edilen inşaat sözleşmesinde bu kambiyo senedinden bahsedilmediğini, öte yandan dava şartı arabuluculuk yoluna başvurulmadığını bildirerek davanın reddine, %20 kötü niyet tazminatının tahsiline, ... İli, ...
 
 …
@@ -39,6 +41,8 @@ Davalı tarafın istinaf sebebi İİK 72/4 maddesinde düzenlenen alacaklının 
 
 ## İstanbul BAM 44. HD 2024/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003624800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesi 15/11/2022 tarihli yeni kararı ile;" tüm dosya ilamı birlikte değerlendirildiğinde; mahkememizce kaldırma kararındaki usulü eksiklikler tamamlanmak suretiyle ispat yükü kendisinde olan davacının diğer davalılar yönünden haklılığını ispat edemediği ve davalı ... yönünden ise davalının yazılı beyanları ile; iş küçültme maksadıyla uyuşmazlığa konu çekin alındığı anlaşılmakla; davanın kısmen kabul/kısmen reddi ile; davacıların davalı ... yönünden davasının kabulü ile ...
 
 …
@@ -52,6 +56,8 @@ Küçükbakkalköy şubesine ait ... seri numaralı 20.000,00-TL bedelli çekten
 
 ## İstanbul BAM 13. HD 2024/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995273000)
+
 Bankası İstoç Şubesi 01/08/2018 keşide tarihli 51.920 TL meblağlı ... seri numaralı çekler nedeniyle davacının davalıya borçlu olmadığının tespitine, 2- İİK 72/5 madde şartları oluşmadığından davacının tazminat davasının reddine 3-davacının kötüniyet tazminat talebinin yasal şartları oluşmadığından reddine,B- Birleşen Kayseri 2 ATM 2018/493 esas 2019/7 karar sayılı dava yönünden; 1- Açılan davanın reddine 2-Davacının İİK 72/5 uyarınca tazminat talebinin yasal şartları oluşmadığından reddine 3-Davalının İİK 72/4 maddesi uyarınca 55.623,93 TL’nin %20‘si üzerinden hesaplanacak tazminatın davacıdan alınacak davalıya ödenmesine, karar verilmiş ve karara karşı asıl ve birleşen davada davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -60,9 +66,13 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Asıl ve birleşen dosya davacıs�
 
 ## İstanbul BAM 3. HD 2023/3095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949873100)
+
 02.11.2021 tarihli harici satım sözleşmesine istinaden davalı şirket tarafından davacı şirkete, şirket yetkilileri aracılığıyla sözleşme kapsamına göre banka yolu ile kapora ödemesi yapıldığı, bu ödemenin sebepsiz zenginleşme hükümleri doğrultusunda davacı şirket tarafından iade edilmesi gerektiği, bu kapsamda İstanbul .... İcra Müdürlüğünün ... Esas sayılı dosyasında asıl alacak tutarı kadar davacının borçlu olduğu, davalı tarafından takip öncesi döneme ait faiz talebinde bulunulmuşsa da davacı borçlunun temerrüde düşürüldüğüne ilişkin belge sunulmadığından, davacının işlemiş faiz yönünden borçlu olmadığı ve İİK 72/4. maddesi gereğince tazminat şartları oluşmadığı gerekçesiyle ; "Davanın kısmen kabulü ile davacının İstanbul .... İcra Müdürlüğü'nün ... esas sayılı dosyasının 3.222,60 TL'lik işlemiş faiz yönünden borçlu olmadığının tespitine,Fazlaya ilişkin istemin reddine,Şartları oluşmadığından İİK 72/4.maddesi gereğince tazminat verilmesine yer olmadığına" şeklinde hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2023/1997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978602500)
 
 Dava, davacının müteselsil kefil sıfatıyla imzaladığı genel kredi sözleşmesi nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -79,6 +89,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2023/1795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969858200)
+
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 3.Asliye Ticaret Mahkemesi'nin 09/03/2021 tarih ve 2020/99 Esas - 2021/214 Karar sayılı kararıyla; "... Bakırköy ...
 
 …
@@ -91,6 +103,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 
 
 ## İstanbul BAM 13. HD 2023/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973317100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 19/10/2021 tarih ve 2019/990 Esas - 2021/946 Karar sayılı kararında;"...Dava, takibe konu çekler nedeni ile borçlu olunmadığının tespiti istemine ilişkindir. İstanbul Bölge Adliye Mahkemesi 13.
 
 …
@@ -100,6 +114,8 @@ Toplanan deliller ve tüm dosya içeriğine göre, sübut bulmayan davanın redd
 Hukuk Dairesi'nin 2022/2251 Esas 2023/4410 Karar sayılı 12/07/2023 tarihli ilamı ile bozulup Dairemizce bozmaya uyularak yeniden karar verildiğinden, tarafların istinaf talebine ilişkin olarak ayrıca karar verilmeksizin, uyma kararı verilen Yargıtay bozma ilamı uyarınca davanın esası hakkında yeniden hüküm kurulmak suretiyle; davanın reddine yönelik karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 14. HD 2023/1753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980639800)
 
 Davacı vekili tarafından verilen 22.07.2020 tarihli dava dilekçesinde özetle; davacı ..., tapuda eşi ve kızı ... ile ... adına davalıdan kat karşılığı yaptığı binadan dükkan aldığını, davalı, tüm taleplere ve yazışmalara rağmen üzerine düşen edimlerini yerine getirmediğini, binayı yarım bırakıp oturma raporunu dahi almadığını, davalının ödemesi gereken otopark ücreti, mimar mühendis parası dahi davacı tarafından ödendiğini, davalıya bunları ihtar ederek bedelsiz kalan senedin işleme konulmaması bildirildiğini, üzerine düşen edimleri yerine getirmesi ihtar edilmediğini, bu ihtarlara ve yapılan mesajlaşmalara rağmen anılan senet davalı tarafından kötüniyetle işleme konulduğunu, davalı ile davacı arasında 31.01.2020 düzenleme tarihli, 20.04.2020 ödeme tarihli olan 55.000,00 TL bedelli bono düzenlendiğini, söz konusu senet, senedin geçerlilik koşullarına ilişkin tüm unsurlara haiz olduğunu, ödeme tarihi olan 20/04/2020 tarihi geçmesine rağmen, borçlu borcunu ödemediğini, alacaklı-davalı da, söz konusu bonoya ilişkin olarak İzmir 1.
 
@@ -116,6 +132,8 @@ Dava kambiyo senetlerine özgü haciz yoluyla başlatılan icra takibi ve takibe
 Davacının talebi üzerine İzmir 1. İcra Müdürlüğü'nün 2020/3863 Esas sayılı dosyasında icra veznesine yatacak paranın davacıya ödenmemesi için takip ihtiyati tedbirle durdurulmuştur. Dava daha sonra feragat nedeniyle reddedilmiş olduğu ve davalı tarafça cevap dilekçesinde menfi tespit davasının haksız olarak açıldığı belirtilerek davalı lehine %20 oranında tazminat istendiği halde İİK 72/4 maddesi gereğince durdurulan takipteki alacak miktarı üzerinden %20 tazminatın davacıdan alınıp davalıya verilmesi gerekirken verilmemesi de doğru olmamış, davalı vekilinin vekalet ücreti ve tazminata ilişkin istinaf itirazları isabetli bulunmuştur (Aynı yönde Yargıtay 19.HD 2016/16370 Esas, 2018/1036 Karar).
 
 ## İstanbul BAM 53. HD 2023/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983125400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı yana 2017- 2018 yılları arasında toplam 241.400 Kg (300 NPI, 280 NPI, 240 NPI, 200 NPI Demiri, 300 HEA Demiri, Baklava Saç, Güçlendirme Bağlantı Flanşları, galvaniz boya, Antipas, Metal Kesme Taşı, Bazik Elektrot, Tiner, Metal Taşlama Taşı, Flap Zımpara, Kaynak Maskesi, Plastik Rulo, Rulo Başlığı, Maske Cam vs....) malzeme satışı yaptığını, bu durumun sevk irsaliyeli faturalar, cari hesap, defter ve kayıtlarla sabit olduğunu, müvekkilinin davacı yanda hali hazır 499.258 TL alacağı bulunduğunu, dava konusu edilen 31.12.2018 keşide tarihli, 6954157 seri nolu 500.000 TL miktarlı çekin davacı tarafça müvekkilinin cari hesap alacağına karşılık verildiğini, davacının mal ve hizmet almadığına ilişkin iddiasının afaki ve kötü niyetli olduğunu, dava konusu edilen diğer 05.01.2019 keşide tarihli 6954161 seri nolu 1.000.000,00 TL miktarlı çekin müvekkiline mal almak üzere bağlantı çeki olarak verildiğini, ancak davacı tarafın kendi iç ilişkilerinde meydana gelen nizadan kaynaklı olarak imalat ve çalışmaların askıya alındığını, söz konusu çekin müvekkili yedinde kaldığını, iş askıya alınınca müvekkilinin söz konusu çeki bankaya dahi
 ibraz etmediğini, davacı şirketin söz konusu çekin iadesi için müvekkilinden sözlü ya da yazılı talep yoluna gitmeksizin dava açtığını, davacının doğrudan dava açmasının nedeninin kendisini mağdur konumuna sokmaya çalışmak istemesinden kaynaklanığını, müvekkilinin, davacıdan sadece hakkı olanı talep ettiğini, 05.01.2019 keşide tarihli 6954161 seri nolu 1.000.000,00 TL miktarlı bağlantı çekinin davacı tarafa talep halinde iade edilebileceğini, davacının müvekkiline 3.757.000 TL miktarında ödeme yapıldığını ileri sürdüğünü, müvekkili şirketin defter ve kayıtları incelendiğinde müvekkiline iddia edilen paranın ödenmediğini, kaldı ki davacının müvekkilinden hiç bir mal ve hizmet almadığını ileri sürdüğünü ancak huzurdaki davayı sadece 1.500.000 TL üzerinden ikame ettiğini, davacının, davasını İstanbul Anadolu 6.
@@ -135,6 +153,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istina
 
 ## Kayseri BAM 6. HD 2023/1111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910016200)
+
 Cumhuriyet Başsavcılığı’nın 2020/86 soruşturma numaralı soruşturma dosyasında şüpheliler hakkında uyuşmazlığın çözüm yerinin hukuk mahkemeleri olduğu gerekçesi ile takipsizlik kararı verildiğini ve kararın da kesinleştiğini, fazlaya dair haklar saklı kalmak kaydıyla şimdilik 1.000 TL üzerinden, davalı ile davacılar arasında mevcut ve geçerli bir hukuki ilişkinin bulunmadığının tespitine, menfi tespit talebimizin kabulüne, teminatsız olarak ihtiyati tedbir kararı verilerek Kayseri Genel İcra Dairesi ... esas numarası ile başlatılmış icra takibinin durdurulmasına, bu dava sebebiyle uğranılan zararların yasa gereği alacağın yüzde yirmisinden az olmamak kaydıyla kötü niyetli davalıdan alınarak dav ... arasındaki ticari ilişkiden, çekten ve buna karşılık verilen rehinden, ... ile davacılar arasında gerçekleşen telefon görüşmelerinden bahsedilmişse de söz konusu olguların dava konusu icra takibi ve senetle ilgisinin davalı tarafça anlaşılamadığını, söz konusu dava dilekçesinin ... ile davacılar arasındaki hukuki ihtilafa yönelik olduğu, davalı ve dava konusu bonoyu ve icra takibini ilgilendirmediğini, davalı tarafça davacıların davacıya borcundan kaynaklı vermiş oldukları senede
 istinaden icra takibi başlatıldığını, söz konusu icra takibinin başlatılmasından yaklaşık bir buçuk yıl sonra dava konusu alacak üzerinde anlaşma sağlanamadığından sonra davacılarca bu yola başvurulduğunu, dava dilekçesinde davalının davacılardan alacaklı olduğunu gösteren herhangi bir hukuki ilişki evrak ya da dekont olmadığı belirtilmişse de kambiyo senetlerinin sebepten mücerret belgeler olduğunu, davacıların davalıya karşı borcu olduğunu gösteren belgenin de bizzat kambiyo senedi olduğunu, borçlunun senedin bedelsiz olduğunu ispatla mükellef olduğunu, davacıların borcu olmadığı takdirde birine senet vermesinin hayatın olağan akışına açıkça aykırılık teşkil ettiğini, davacılar tarafından ... ile aralarındaki hukuki ilişkiye karşılık rehin verirken davalı ile aralarında bulunan borç ilişkisine istinaden de senet verildiğini, dava dilekçesinde bahsi geçen olguların ve olayların dava konusu senetle herhangi bir bağlantısı bulunmadığını, davalı ile davacılar arasındaki borç ilişkisinin davalının davacılara vermiş olduğu borca dayandığını, dava dilekçesinde bahsi geçen hususların tamamının soyut ve tutarsız iddialar olduğunu, davacıların özetle 20.000-TL borç para taleplerine karşı
 dava dışı ... ’ün kendilerine 48.000-TL bedelli çek verdiğini, buna karşılık teminat olarak hem noter üzerinden 2015 model araca rehin koyulduğu hem de 2 adet boş senet verildiği iddia edildiğini, davalının ise dava dışı ... ’ün çalışanı olduğunu, bu hususların tamamının soyut iddia olup ispata ilişkin herhangi bir belge sunulmadığını, eldeki davanın görülebilmesi için harcın tamamlatılması gerektiğini, aksi halde usul yönünden eksik davanın reddi gerektiğini beyan etmiş, öncelikle menfi tespit davasının kısmi olarak açılamaması sebebiyle Harçlar Kanunu'nun 32. maddesi uyarınca eksik harcın tamamlattırılmasına, tamamlanmadığı takdirde davanın usulden reddine, bu talebimiz uygun görülmezse esasa girilerek, haksız ve hukuki dayanaktan yoksun işbu davanın reddine, bu davanın açılmasında ve borcun ödenmemesinde tamamen kötü niyetli olan davacının İ.İ.K.m.72/4 uyarınca alacağın %20 sinden az olmamak üzere kötü niyet tazminatına hükmolunmasına, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
@@ -144,6 +164,8 @@ dava dışı ... ’ün kendilerine 48.000-TL bedelli çek verdiğini, buna kar�
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 28/06/2022 tarih ve 2021/418 E. - 2022/548 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 53. HD 2023/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970862700)
 
 Noterliğinin 25/11/2015 tarihli ihtarnamesi kapsamında taraflar arasındaki iş ilişkisinin kabul edildiği ancak davacının itirazının davalının işi zamanında teslim etmemesi ve ... tarafından projenin onaylanmaması nedeniyle işin başka bir firmaya yaptırılması dolayısıyla faturanın iade edildiği bu kabul kapsamında davacı şirket ile dava dışı ... şirketi arasında organik bağın olup olmadığı noktasında ayrıca araştırma yapılmasına yer dosyada mübrez enerji nakil hattı mühendislik sözleşmesi kapsamında davalı tarafın sorumluluğunun anlaşmanın 4. maddesi ile belirlendiği, ENH dosyasının hazırlanması ve saha harita çalışmasının AUTOCAD bilgisayar kopyası olarak iletilmesinden itibaren üç gün içinde AUTOCAD formatında ve bilgi yapraklarının word formatında teslimi , proje için hazırlanan dosyanın ... uyguladığı yönetmelik standart ve genelgelere uygun olması, tasarımın ... onaylanması aşamasında gerek duyulan hallerde tasarımın teknik ve benzeri gereklerini gerekli mercilere anlatmak olarak belirlendiği, işin teslimi için belirli bir sürenin kararlaştırılmadığı, anlaşmanın 6. maddesiyle davalı tarafça verilen hizmetten dolayı sözleşme dönemi süresince ücretin 1000 metre ENH'na kadar
 2250-TL olup, davalı tarafından proje tesliminden itibaren %80'inin yedi gün içerisinde, %20'sinin ise ... onayına takiben yedi gün içerisinde ödenmesinin kararlaştırıldığı, takip dosyasının tetkikinde ise ödeme emrine itiraz süresinden sonra davacı takip borçlusu tarafından ibraz edilen itiraz dilekçesi içeriğinde davalı tarafından e-posta ile gönderilen projenin kullanılmadığı, bu nedenle email'in iade edildiğinin beyan edildiği ayrıca davacı yanın davalı tarafça hazırlanan projenin ... tarafından onaylanacağı beyanına güvenilerek dayanak faturanın gönderilmesini ve ödemenin yapılacağının davalı tarafa bildirildiğine ancak onay alınmadığının tespit edildiğine yönelik ıslah dilekçesi içeriği, taraflar arasındaki e-mail yazışma ve kayıtlarının yazılı delil başlangıcı kapsamında dinlenen tanık beyanları ile doğrulanması, rapora itiraz dilekçesi kapsamında davacı yanın davalı tarafın e- mail ile gönderdiği projenin ... tarafından onaylanması halinde davacının ücrete hak kazanacağının kararlaştırılmasına rağmen ... onayının alınmaması nedeni ile çizimin davalıya iade edildiğine yönelik beyanları ile ilk bilirkişi raporu kapsamında davalının taraflar arasındaki anlaşmaya uygun şekilde

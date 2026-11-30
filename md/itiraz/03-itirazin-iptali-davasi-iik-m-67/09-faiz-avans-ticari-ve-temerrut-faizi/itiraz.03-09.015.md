@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997398300)
+
 Dava, taşıma bedelinin tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -41,6 +43,8 @@ müvekkil geç teslim iddiasında bulunup geç teslim ihtarına dair 19.11.2018 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999639300)
 
 Davalılar vekili cevap dilekçesinde özetle; dava dışı asıl borçlu hakkında kesin mühlet kararı verildiğini, davacının bu karara rağmen kredi ilişkisini sona erdirdiğini, müvekkilleri aleyhine başlatılan icra takibinin hukuki dayanaktan yoksun olduğunu, asıl borçlunun ifa güçsüzlüğünde olmadığını, alacaklılar tarafından konkordato hükümlerine bağlı kalındığında borcun ödenmesinde herhangi bir problem çıkmayacağını, faiz oranının fahiş olduğunu bildirerek davanın reddini, kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -64,6 +68,8 @@ Hal böyle olunca, mahkemece davalıların takip tarihi itibarıyla temerrüte d
 
 ## Kayseri BAM 6. HD 2023/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969048700)
+
 Davalılar vekili tarafından mahkememize sunulan cevap dilekçesinde özetle; davacı bankanın Kayseri 7. İcra Müdürlüğü'nün ...
 
 …
@@ -81,6 +87,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/10/2022 tari
 
 ## Ankara BAM 21. HD 2023/1763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987342700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile asıl borçlu ... Hizmetleri Ltd.Şti arasında Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalandığını, diğer davalıların da bu alacağa müşterek borçlu/müteselsil kefil olduklarını, asıl borçlunun yükümlülüğünü yerine getirmemesi sebebiyle davalılara Ankara 37.Noteri aracılığıyla ihtarname keşide edildiğini, borcun ödenmemesi üzerine Ankara 3.Asliye Ticaret Mahkemesinden ihtiyati haciz kararı alınarak Ankara 19.İcra Müdürlüğünün 2015/10629 sayılı dosyasında icra takibi yapıldığını, davalıların takibe itiraz ederek takibin durmasına neden olduklarını,davalıların itirazlarının yasal dayanağının olmadığını iddia ederek itirazın iptali ile takibin devamına, %20 inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava edilmektedir.
 
 …
@@ -92,6 +100,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla baş
 İtirazın iptali davaları takibe sıkı sıkıya bağlı olup takipte istenilmeyen bir miktara hükmedilemez. Davacı banka icra takibinde her bir alacak kalemi yönünden asıl alacak, işlemiş temerrüt faizi (ticari kredili mevduat hesabı borcu yönünden % 30,24 oranında, ticari kredi ve teminat mektubu kredileri yönünden %54 oranında) ve BSMV kalemlerinden oluşan toplam 591.278,45 TL alacağın tahsilini talep etmiştir. Anılan talepten anlaşılacağı üzere davacının icra takibinde talep ettiği işlemiş faiz temerrüt faizi olup ayrı alacak kalemi olarak işlemiş akdi faiz talebi bulunmamaktadır. HMK'nun 26. maddesi uyarınca talep aşımının re'sen gözetilmesi gerekecektir.
 
 ## Ankara BAM 21. HD 2023/1717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979620800)
 
 Davalı vekili cevap dilekçesinde özetle; Ankara 20.
 
@@ -114,6 +124,8 @@ Dava ve icra takibi konusu kredi alacağı genel kredi sözleşmesine istinaden 
 
 ## İstanbul BAM 12. HD 2023/1521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943888800)
+
 Ayrıca mahkemece hükme esas alınan son bilirkişi raporu doğrultusunda takip tarihinden dava tarihine kadar olan dönem için hesaplanan işlemiş faiz tutarı da asıl alacağa eklenerek bu tutar yönünden de itirazın iptaline karar verilmiş olup, takip talebinde bulunmayan işlemiş faiz alacağına hükmedilmesi, itirazın iptali davasının takibe sıkı sıkıya bağlılığı ilkesine aykırıdır. Diğer yandan mahkemece hüküm altına alınan alacağa %42 oranını geçmemek üzere avans faizine hükmedilmiştir. Taraflarca imzalanmış olan 01.11.2010 tarihli bayilik sözleşmesi ile 27.10.2015 tarihli bayilik sözleşmesinin 4.n maddesinde, ürün bedellerinin ödenmemesi veya geç ödenmesi halinde ...'in günlük %04 oranında gecikme faizi talep edebileceği, 01.11.2010 tarihli istasyonlu bayilik sözleşmesinin 5.1 maddesinde, bayinin ürün bedellerini ödememesi veya geç ödemesi halinde şirketin aylık %10 gecikme faizi tahakkuk ettirebileceği, 27.10.2015 tarihli istasyonlu bayilik sözleşmesinin 5.1 maddesinde, bayinin ürün bedellerini ödememesi veya geç ödemesi halinde şirketin aylık %5 gecikme faizi tahakkuk ettirebileceği hüküm altına alınmıştır.
 Söz konusu hükümler tacir olan tarafları bağlayıcı nitelikte olup, davacı ... tarafından sözleşmelerle kararlaştırılan orandan daha düşük bir oranda olmak üzere yıllık %42 oranında faiz talep edilmesinde sözleşmelere aykırılık bulunmamaktadır. Bu nedenle mahkemece hükmedilen alacağa %42 oranında faiz uygulanması gerekirken bu oranı geçmemek üzere avans faizine hükmedilmesi hatalıdır.
 
@@ -122,6 +134,8 @@ Söz konusu hükümler tacir olan tarafları bağlayıcı nitelikte olup, davac�
 HÜKÜM:Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusunun ayrı ayrı kabulüne; İstanbul 14. Asliye Ticaret Mahkemesi'nin 03/12/2020 Tarih 2016/96 Esas - 2020/800 Karar sayılı kararının HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Asıl davanın reddine …
 
 ## İstanbul BAM 13. HD 2023/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941772300)
 
 Bu arada asıl alacak miktarına işlemesi gerekli olan faiz ikinci bilirkişinin 5/08/2019 tarihli raporunda %82,50 TL olarak; buna mukabil birinci bilirkişinin 17/01/2017 tarihli ek raporunda ise %44 oranında temerrüt faizi olarak belirtilmiştir. Ancak HMK m.26 hükmü uyarınca "taleple bağlılık ilkesi" gereği davacının takip talebinde belirtmiş olduğu talebe bağlı kalarak asıl alacağa %44 oranında temerrüt faizi uygulanmasına karar verilmiştir. Bilindiği üzere İİK.m.67/f.2 hükmüne göre itirazın iptali davalarında davalı borçlunun itirazının haksızlığına karar verilmesi karşısında borçlu; takibinde haksız ve kötü niyetli olması halinde ise alacaklı tazminata mahkum edilir.Nitekim somut olayda davalı borçlunun toplam olarak 21.617,72 TL miktara yönelik olarak haksız itiraz ettiği açıklığı kavuşmakla bu miktarın %20'sine isabet eden tazminatın davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.b-Davalı ... Yönünden;
 Davalı ... sunmuş olduğu cevap dilekçesiyle davayı inkar etmiş olup, gerek cevap dilekçesi gerek davacı vekilinin 14/07/2016 tarihli beyanı dikkate alındığında dayanak kredi sözleşmesindeki ...'nun adına atılan ve onu şeklen kefil gösteren imzanın ... adına atılmış olduğu tartışmasızdır. Mahkememizce tespit olunan ve dosyaya celp edilen bu imzanın vekaleten atılmasına esas olan vekaletname içeriğine göre ...'nun beyanı "Beni temsilen T.C. hudutları dahilindeki bilumum banka, kurum, kuruluş ve şirketlerden, geri almaya, beni borçlandırmaya, borç senet ve sözleşmelerine imzalamaya, teminatları vermeye, bu borçlandırıcı işlemlerden dolayı sahibi olduğu taşınmazları dilediği kurum, kuruluş ve banka lehine dilediği derece ve sırada ipotek ettirme, bu konuda gereken tüm işlemleri yapmaya, takrirleri vermeye ve almaya, adıma ticari, zirai ve bilumum türdeki kredileri almaya sicile kayıt ve bilumum belgeleri tanzim ve imzaya, beyannameler sunmaya, dilekçeler vermeye, vergi, resim ve harç yatırmaya, bilumum borç senet ve sözleşme ve evrakları imzalamaya yetkili olmak üzere ... oğlu 1965 doğumlu ...'ü vekil tayin ettim" şeklindedir.
@@ -132,6 +146,8 @@ Dayanak belge ile ...'nun kendi lehine olmak üzere ...'ü temsilci tayin ettiğ
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KISMEN KABULÜNE, İstanbul 2. Asliye Ticaret Mahkemesi'nin 26/11/2020 tarih ve 2014/129 Esas - 2020/567 Karar sayılı kararının 6100 Sayılı HMK'nun 353/1-b2 maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2023/1335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962979900)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; "mali bilirkişilerce dosyaya sunulan bilirkişi raporları dikkate alınarak davanın kısmen kabulüne, İstanbul ... İcra Müdürlüğü'nün ... sayılı takip dosyasına yapılan itirazın kısmen iptaline, ana para, gecikme faizi ve gecikme faizi KDV'si ile birlikte toplam 7.690,30 TL üzerinden takibin devamına, fazlaya ilişkin istemin reddine," karar verilmiştir.
 
@@ -147,6 +163,8 @@ Mahkemece toplam 7.690,30 TL alacağın hüküm altına alınmasının yerinde o
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 26/12/2019 tarih, 2017/665 E., 2019/473 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915235400)
 
 Dava, ölümlü trafik kazası nedeniyle Zorunlu Koltuk Ferdi Kaza Sigortasından Kaynaklanan Tazminatın tahsili için Güvence Hesabı aleyhine yapılan takibe kısmi itiraz nedeni ile itirazın iptali takibin devamı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -165,6 +183,8 @@ Kabule göre de takip tarihi itibari ile likit hale gelmiş bir alacağın varl�
 A-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912852800)
 
 Davacının talebinin itirazın iptali davası olduğunu, Mahkemece talebinden daha yüksek miktar için hüküm kurulduğunu, Yerel Mahkeme eksik ve hatalı tanzim edilen bilirkişi raporunu dikkate alarak taleple bağlılık ilkesini göz ardı ederek hüküm kurmuş olduğunu, tanzim edilen bilirkişi raporunun eksik ve hatalı inceleme ürünü olduğunu; hatalı tespitler içerdiğini, müvekkili şirkete % 50 oranında asli kusur atfedilmesinin olaya uymadığını, kazanın oluş şekli itibariyle ne müvekkili şirkete ne de müvekkil şirkete ait araç sürücüsüne atfedilebilecek herhangi bir kusur olmadığını, davacının asli kusuru bulunduğunu, olayın davacı yanın anlattığı gibi olmadığını, davacıya ait aracın yolda dolgu çalışması yapmakta olan iş makinesine dikkatsiz ve tedbirsiz bir şekilde yaklaşmış ve kazaya sebebiyet verdiğini, müvekkili şirkete ait aracın yol çalışmasında çalışan bir dozer yani iş makinesi olduğunu, davacının kiralamış olduğu aracın ise otomobil sınıfında bir arazi taşıtı olduğunu, davacının ileri sürdüğü gibi iş makinesine 10 metre mesafede duran bir otomobile iş makinesi çarpamayacağını, kazanın meydana gelmesine davacı şirkete ait ... plaka sayılı araç sürücüsünün asli kusurunun sebep
 olduğunu, kusurlu tarafın tazminat isteme hakkı bulunmadığını, müvekkili şirketin, davacının zararıyla bir ilgisi olmadığından taraf ehliyeti de bulunmadığını, müvekkil şirkete ait araç sürücüsünün de herhangi bir kusuru bulunmadığını, kazanın meydana gelmesinde iş makinelerin çalışma sahasında dikkatsiz ve özensiz olarak araç kullanmakta olan davacıya ait aracın kusurlu olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle başlatılan icra takibine karşı itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.

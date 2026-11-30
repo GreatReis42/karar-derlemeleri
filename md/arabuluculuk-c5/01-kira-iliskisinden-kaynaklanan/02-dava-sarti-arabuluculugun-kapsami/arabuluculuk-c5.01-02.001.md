@@ -20,4 +20,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984264100)
+
 Taraflar arasındaki uyuşmazlık kira ilişkisinden kaynaklandığından İlk Derece Mahkemesinin görevli olduğu, yine davacı kiraya veren Üniversite tacir olmadığından, uyuşmazlığın 6102 sayılı Türk Ticaret Kanunu'nun 5/A maddesi ile dava şartı olarak düzenlenen zorunlu arabuluculuğa tabi olmadığının anlaşılmasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiştir.

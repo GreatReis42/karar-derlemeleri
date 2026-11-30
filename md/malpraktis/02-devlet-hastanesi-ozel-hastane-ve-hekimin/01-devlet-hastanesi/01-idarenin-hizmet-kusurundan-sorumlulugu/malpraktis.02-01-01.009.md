@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 12. D. 2022/4904 E., 2024/1557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103586400)
+
 DAVALI İDARENİN SAVUNMASI : Yönetmeliğin "Temel esaslar" başlıklı 5. maddesinin birinci fıkrasının (a) bendinin son cümlesindeki "yılda 7 günü geçmeyen" ibaresi yönünden; madde kapsamında çalışılmış gün olarak değerlendirilecek istisnalar hariç olmak üzere ek ödemenin personelin sağlık tesisine fiilen katkı sağladığı sürece verilebileceğinin açıkça belirtildiği, diğer taraftan 2022-2023 yıllarını kapsayan 6.
 
 …
@@ -44,6 +46,8 @@ Dava konusu Sağlık Bakanlığı Ek Ödeme Yönetmeliğinin "Temel esaslar" ba�
 
 ## Danıştay 12. D. 2021/7982 E., 2024/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091852800)
+
 DAVALININ SAVUNMASI : 663 sayılı Sağlık Bakanlığı ve Bağlı Kurululşularının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname'nin 32. maddesinde üst düzey yöneticilerin sözleşmeli statüde istihdamının düzenlendiği; 33. maddesinde, bu personelin izinleri ve iş sonu tazminatı hususlarında 657 sayılı Kanun’un 4/B maddesine tabi sözleşmeli personele ilişkin hükümlerin uylanacağının belirtildiği, hizmet sözleşmelerinde performans, verimlilik ve başarı kriterlerinin esas alındığı, dava konusu edilen Hizmet Sözleşmesinin 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe giren Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslara uygun olduğu, 657 sayılı Kanun'un sözleşmeli personele uygulanacağına ilişkin bir hüküm bulunmadığı, sorunlara ivedilikle müdahale edebilme ve karar alabilme maksadıyla gerekçe gösterilerek her zaman tek taraflı sözleşmenin fesih hakkının idareye tanınmasının gerektiği, ayrıca, hizmet sözleşmesi gereği tesis edilecek işlemler için yargı yolunun açık olduğu gerekçesi ile davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -51,6 +55,8 @@ DAVALININ SAVUNMASI : 663 sayılı Sağlık Bakanlığı ve Bağlı Kurululşula
 Türkiye Kamu Hastaneleri Kurumu Hizmet Sözleşmesi'nin 19. maddesinin beşinci fıkrası yönünden DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1712 E., 2024/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140168200)
 
 Davacı tarafından, hangi malzemeler için ne zaman uygunluk aranacağının belli olmadığı, muğlak düzenlemenin hukuki güvenlik ve istikrar ilkelerine aykırı olduğu iddia edilmekte ise de; bir malzemenin temini sırasında tıbbi uygunluk aranmasının gerekip gerekmeyeceği noktasında, her bir hasta özelinde, tanı, hastalığın seyri, tıbbi malzemenin teknik özellikleri, maliyeti gibi pek çok önemli hususun bir bütün olarak değerlendirilmesi gerekeceğinden, düzenlemenin kazuistik bir şekilde yapılmasının fiilen mümkün olmadığı, tıbbi uygunluk aramaya yönelik ihtiyaç durumunun her somut olayda Kurum ve eczacılar tarafından takdir edileceği, bu haliyle düzenlemede hukuki güvenlik ve istikrar ilkelerine aykırı bir yön bulunmadığı sonucuna varıldığı, …
 
@@ -67,6 +73,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dai
 
 ## Danıştay 12. D. 2019/618 E., 2024/858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100472800)
+
 DAVANIN KONUSU : Ankara İli, Sincan İlçesi, Dr. Nafiz Körez Devlet Hastanesinde Çocuk Sağlığı ve Hastalıkları uzmanı olarak görev yapan davacının, 657 sayılı Devlet Memurları Kanunu'nun 125. maddesinin birinci fıkrasının (B) bendinin (a) alt bendi uyarınca kınama cezası ile cezalandırılmasına ilişkin ... tarih ve ... sayılı işlemin iptali ile dava konusu işleme dayanak teşkil eden, 24/10/1982 tarih ve 17848 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Disiplin Kurulları ve Disiplin Amirleri Hakkında Yönetmelik’in “Disiplin amirlerinin tayin ve tespitine dair esaslar” başlıklı 16. maddesinin ikinci ve üçüncü fıkralarının iptali istenilmektedir.
 
 …
@@ -74,6 +82,8 @@ DAVANIN KONUSU : Ankara İli, Sincan İlçesi, Dr. Nafiz Körez Devlet Hastanesi
 Davacının, 657 sayılı Devlet Memurları Kanunu'nun 125. maddesinin birinci fıkrasının (B) bendinin (a) alt bendi uyarınca kınama cezası ile cezalandırılmasına ilişkin ... tarih ve ... sayılı işlemin iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 12. D. 2020/1324 E., 2024/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070353500)
 
 DAVALI … BAKANLIĞININ SAVUNMASI : Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinin, A dilim sağlık standartları ile belirlenen neredeyse tüm patolojik durumların, adaylık başvurusunda bulunulan yaş itibariyle asemptomatik olan fakat 55 yaş haddine kadar yaklaşık 35 yıllık meslek hayatının zorlayıcı fiziksel koşulları, gece mesaisi, yoğun psikoloji ve mesleki stres içerisinde aktive olabilecek olan durumlar olduğu, bu nedenle öncelikle ilgili kişilerin sağlığının korunmasının, sonra da görevin sürdürülebilirliğinin olumsuz etkilenmemesinin amaçlandığı, pelvik ektopik böbreğin hafif düzeyde bir travmaya maruz kalması durumunda bile, travma etkisini azaltacak koruyucu bir tabakasının olmaması nedeniyle böbrek kaybı olabileceği, sağlık raporu düzenlenirken hastaneler tarafından patolojik durumun tespit edildiği, asıl değerlendirmenin Sağlık Komisyonunca yapıldığı, iptali istenilen işlemin mevzuata uygun olduğu ve davanın reddine karar verilmesi gerektiği savunulmaktadır.
 
@@ -88,6 +98,8 @@ Davacının çarşı ve mahalle bekçiliğine atanmamasına ilişkin 18/02/2020 
 
 ## Danıştay 10. D. 2022/7641 E., 2024/272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072351200)
+
 İlk Derece Mahkemesi kararının özeti: Davanın kısmen kabulü ile kısmen reddi yolunda verilen ilk kararın; Danıştay Onuncu Dairesinin 12/04/2021 tarih ve E:2019/6921, K:2021/1741 sayılı kararı ile davacının manevi tazminat isteminin kısmen kabulüne, kısmen reddine ilişkin kısmının onanarak kesinleşmesi, maddi tazminat isteminin kısmen kabulüne, kısmen reddine ilişkin kısmının bozulması üzerine bozmaya uyularak … İdare Mahkemesinin .. tarih ve E:.., K… sayılı kararıyla; uyuşmazlık konusu olayda, davacının dava konusu olay nedeniyle %31 oranında engelli hale gelmesine idarenin hizmet kusuru ile sebebiyet verildiği, hesap bilirkişisi raporunda belirlenen toplam zarar miktarının, 07/05/2015 tarihli hizmet kusuruna ilişkin bilirkişi raporunda belirlenen davalı idarenin %10'luk kusur oranına denk gelen 95.505,80 TL'lik kısmının davalı idareden tahsil edilmesi gerektiği gerekçesiyle davacının maddi tazminat isteminin kısmen kabulü ile 95.505,80 TL maddi tazminatın davalı idareye başvuru tarihinden itibaren işletilecek yasal faiziyle birlikte davalı idare tarafından davacıya ödenmesine, maddi tazminat isteminin fazlaya ilişkin kısmının ise reddine karar verilmiştir.
 
 …
@@ -100,11 +112,15 @@ Temyize konu … İdare Mahkemesinin .. tarih ve E:., K:… sayılı kararının
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/55 E., 2024/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147405400)
+
 6756 sayılı Kanun'un 107. maddesinde, Sağlık Bakanlığına devredilen personelden, aylıklarını 926 sayılı Kanun'a göre alanların, rütbe, terfi ve kıdemlilik işlemlerinin 926 sayılı Kanun hükümlerine göre yapılacağı, bu hükmün de devredildikleri kurumların kadrolarında kaldıkları sürece uygulanacağı düzenlenmiştir. 4924 sayılı Kanun'un Geçici 1. maddesinde; sözleşmeli personel pozisyonlarında istihdam edilmeye başlanan Devlet memurlarının kadrolarının hiçbir işleme gerek kalmaksızın tutulu kadro haline gelmiş sayılacağı, 9. maddesinde;
 Devlet memuru olarak çalışmaktayken bu Kanun çerçevesinde sözleşmeli personel statüsüne geçenlerin, sözleşmelerinin bitiminde istekleri hâlinde 657 sayılı Kanun'un ilgili hükümlerine göre söz konusu statüye geçerken çalıştıkları ilde Bakanlığa ait boş Devlet memurluğu kadrolarına; bu ilde durumlarına uygun kadro bulunmaması hâlinde Bakanlığın uygun göreceği ilde Bakanlığa ait boş Devlet memurluğu kadrolarına naklen atanacağı ve 657 sayılı Kanun'un 36. maddesinin 'Ortak Hükümler' başlığı altında yer alan (C) bendinin 6 numaralı alt bendi ile Geçici 41. maddesinin 4. fıkrasındaki, 657 sayılı Kanun'un 4/B maddesi kapsamında sözleşmeli statüde çalışmakta iken memur kadrolarına atananların, sözleşmeli personel olarak geçirdikleri hizmet sürelerinin, öğrenim durumlarına göre yükselebilecekleri dereceleri aşmamak kaydıyla kazanılmış hak aylık derece ve kademelerinin tespitinde değerlendirileceğinin düzenlendiği dikkate alındığında, bu durumdaki ilgililerin "devredildikleri kurumların kadrolarında kalma" koşulunu sağladıkları ve rütbe, terfi işlemlerinin 926 sayılı Kanun'a göre yapılması gerektiği sonucuna varılmaktadır.
 Kendi istekleri ile 4924 sayılı Kanun'a tabi sözleşmeli pozisyona atanıp, belirli bir süre bu pozisyonda çalıştırıldıktan sonra tekrar kadrolarına dönenlerin, kadroları ile ilişikleri kesildiğinden bahisle rütbe, terfi ve kıdemlilik işlemlerinin 926 sayılı Kanun'a göre yapılamayacağının kabulü, söz konusu Kanun maddesi ile güdülen amacın aşılması sonucunu doğuracaktır.
 
 ## Danıştay 4. D. 2023/9423 E., 2023/7376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053936500)
 
 DAVALININ SAVUNMASI :
 Davalı idare tarafından, koronavirüs hastalığının ortaya çıkmasını engellemek üzere geliştirilmiş bir ilaç bulunmadığı, hasta kişilerin Dünya Sağlık Örgütü ve Sağlık Bakanlığı’nın yayınladığı rehbere göre tedavi edildiği, halihazırda kesin tedavisi bilinmeyen, semptomatik ve deneysel tedavi ile sonuç alınmaya çalışılan hastalığın salgın niteliğinin önünün alınması amacıyla önleyici tedbirler alındığı, hastalığın yayılmasında “süper-yayılma olayları”nın etkisinin büyük olduğu, hastalığın yayılımının önlenmesi açısından hastalık bulgusuna sahip kişilerin tespitinin büyük önem arz ettiği, hastalığın tespitini kesin olarak mümkün kılan yöntemin moleküler testler olduğu, ülkemizde bu tanının PCR testi ile konulduğu, salgını büyük ölçüde kontrol altına alan Güney Kore’nin bu yöntemi kullandığı, salgınla ilgili olarak öngörülen tedbirlerin, Sağlık Bakanlığı Bilim Kurulu tarafından salgının seyri dikkate alınarak geliştirilen önerilerin Cumhurbaşkanlığı Kabinesinde görüşülerek kararlaştırılmasından sonra hayata geçirildiği, Anayasa’nın 123. maddesi uyarınca idarenin kuruluş ve görevleri itibariyle bir bütün olduğu, tek tek bireylerin değil ama toplumun genel sağlığını ilgilendiren ve
@@ -112,9 +128,13 @@ kolluk hizmetleri kapsamında yer alan bir hususun düzenlenmesine ilişkin yetk
 
 ## Danıştay 4. D. 2023/9377 E., 2023/7346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052948500)
+
 DAVALININ SAVUNMASI : Davalı idare tarafından, salgınla mücadeleye yönelik getirilen tedbirlerin farklı kurumların dahil olduğu bir süreç sonucunda oluştuğu, salgınla mücadele tedbirlerinin Sağlık Bakanlığı Koronavirüs Bilim Kurulu tarafından görüşülerek tavsiye edildiği, bilahare Cumhurbaşkanlığı Kabinesinde kararlaştırıldığı ve Bakanlıklarınca Genelge haline getirilerek İl/İlçe Hıfzıssıhha Kurullarınca gerekli kararların alınması için valiliklere gönderildiği, bu nedenle Genelgelerin icrai nitelik taşımadığı, Genelgeler ile yeni bir hukuki durum yaratılmadığı, idare personeline yol gösterme amacı taşıdığı, Anayasa'nın 56. maddesine göre herkesin sağlıklı ve dengeli bir çevrede yaşamasını sağlama görevinin Devlete verildiği, Genelgelerin sağlık hakkının korunmasına ilişkin tavsiyeler içerdiği, temel hak ve özgürlüklere müdahale olmadığı, kamu yararının gözetildiği, halk sağlığının korunmasının amaçlandığı ve Genelgelerde hukuka aykırılık bulunmadığı savunulmaktadır.
 
 ## Danıştay 10. D. 2019/12301 E., 2023/6830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060053200)
 
 DAVANIN_KONUSU : … tarih ve …sayılı Makam Olur’u ile aynı tarihte yürürlüğe konulan Sağlık Raporları Usul ve Esasları Hakkında Yönerge'nin 34. maddesinin ikinci fıkrasının iptali istenilmektedir.
 
@@ -127,6 +147,8 @@ davalı idarenin yapmış olduğu işlemlerde demokratik ve şeffaf yönetimin g
 Bu durumda, aynı yetki ve yetkinliğe sahip hekimler arasında yer bakımından kısıtlamaya giden ve hekimlerin anılan Kanun'dan kaynaklanan yetkilerinin kullanılmasını engelleyen dava konusu düzenlemede hukuka uyarlık görülmediğinden, dava konusu düzenlemenin iptaline karar verilmesi gerektiği oyuyla aksi yöndeki Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2019/10253 E., 2023/6760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047081600)
 
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumu 8.
 
@@ -142,12 +164,16 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 8. D. 2019/82 E., 2023/6539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047902700)
+
 DÜŞÜNCESİ : Dava; aile hekimi olan davacı tarafından, 19/02/2001 tarih ve 24615 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren "Türkiye Barolar Birliği Avukatlık Staj Yönetmeliği"ne; 14/12/2018 tarih ve 30625 sayılı Resmi Gazete'de yayımlanan Yönetmelik"in 1. maddesi ile eklenen "tabipliklerin birinden alınacak" ibaresinin iptali istemiyle Türkiye Barolar Birliği ile Adalet Bakanlığına karşı açılmıştır.
 
 09.12.2004 tarih ve 25665 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 5258 sayılı Aile Hekimliği Kanunu'nun 2. maddesinde 'aile hekimi'; "kişiye yönelik koruyucu sağlık hizmetleri ile birinci basamak teşhis, tedavi ve rehabilite edici sağlık hizmetlerini yaş, cinsiyet ve hastalık ayrımı yapmaksızın her kişiye kapsamlı ve devamlı olarak belli bir mekânda vermekle yükümlü, gerektiği ölçüde gezici sağlık hizmeti veren ve tam gün esasına göre çalışan aile hekimliği uzmanı veya Sağlık Bakanlığının öngördüğü eğitimleri alan uzman tabip veya tabiptir." olarak tanımlanmış; "Hizmetin esasları" başlıklı 5. maddesinin 3. fıkrasının son cümlesinde;
 "İlgili mevzuatta birinci basamak sağlık kuruluşları ve resmî tabiplerce düzenlenmesi öngörülen her türlü rapor, sevk evrakı, reçete ve sair belgeler, aile hekimliği uygulamasına geçilen yerlerde aile hekimleri tarafından düzenlenir."; 8. maddesinde, "Aile hekimi ve aile sağlığı çalışanlarının çalışma usul ve esasları; çalışılan yer, kurum ve statülerine göre öncelik sıralaması; aile hekimliği uygulamasına geçişe ve nakillere ilişkin puanlama sistemi ve sayıları; aile sağlığı merkezi olarak kullanılacak yerlerde aranacak fizikî ve teknik şartlar; meslek ilkeleri; iş tanımları; performans ve hizmet kalite standartları; hasta sevk evrakı, reçete, rapor ve diğer kullanılacak belgelerin şekli ve içeriği, kayıtların tutulması ile çalışma ve denetime ilişkin usul ve esaslar, Sağlık Bakanlığınca çıkarılacak yönetmelikle düzenlenir." hükmü getirilmiştir.
 
 ## Danıştay 10. D. 2021/223 E., 2023/6414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064402600)
 
 Davacı tarafından; dava konusu düzenlemeler ile, değişiklik öncesi ruhsat almış olan tıp merkezlerinin kazanılmış haklarının korunmadığı, koşulları ağırlaştırıcı şekilde personel, bina, alan standartları ve uzmanlık dalı koşulu getirildiği, kadro değişikliği, uzman kadro temini gibi düzenlemelerin haksız rekabete ve haksız kazanca sebebiyet vereceği, daha önce faaliyette bulunan, değişen duruma göre araç bekleme alanı oluşturması mümkün olmayan ve otopark alanı temin edemeyecek durumda olan tıp merkezlerinin haklarının korunmadığı, özel sağlık kuruluşlarında çalışan tabiplerin çalışacakları özel sağlık kuruluşu sayısında kısıtlama getirildiği, iki yıl içinde en az iki uzmanlık dalında on uzman hekim kadro şartı getirilmesinin kazanılmış haklara aykırı olduğu, kurumsal sözleşme ile çalışanların sözleşmesinin 30/06/2020 tarihi itibarıyla sona ermesi sebebiyle yeni sözleşme hakkının kısıtlandığı iddiasıyla bakılan davanın açıldığı anlaşılmıştır.
 

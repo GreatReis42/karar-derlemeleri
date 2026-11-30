@@ -156,7 +156,7 @@ Davacı, davalıyla ... 1.Noterliğinde 17.04.1995 tarihinde düzenleme şeklind
 
 Davalılar,davanın reddini dilemişlerdir.
 
-Mahkemece,davanın ... yönünden kabulü ile,10.000 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Çelikten alınarak davacıya verilmesine,davanın diğer davalıların tamamı yönünden reddine karar verilmiş,hüküm davacı ve davalı ... tarafından temyiz edilmiştir.
+Mahkemece,davanın ... yönünden kabulü ile,10.000 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... alınarak davacıya verilmesine,davanın diğer davalıların tamamı yönünden reddine karar verilmiş,hüküm davacı ve davalı ... tarafından temyiz edilmiştir.
 
 …
 

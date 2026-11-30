@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2019/3737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555219300)
+
 Hükme esas alınan Necmettin Erbakan Üniversitesi Meram Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından 14/05/2018 tarihli Özürlülük Ölçütü Tespit Yönetmeliği'ne göre düzenlenen sağlık kurulu raporunda, davacının kaza nedeniyle tüm vücut fonksiyon kayıp oranının %14 olduğu, iyileşme süresinin 36 ayı bulacağı, bu sürede bir başkasının bakımına ihtiyaç duyacağının belirtildiği, hesap bilirkişisi tarafından tazminat hesabının TRH- 2010 erkek Yaşam Tablosu ve 1,8 teknik faiz uygulanmak suretiyle yapıldığı, tahkim sürecinde alınan kusur raporuna göre ... plakalı araç sürücüsünün %75 olduğu kabul olunarak yapılan hesaplamaya göre karar verildiği anlaşılmaktadır. Bu doğrultuda davalı vekilinin sigortalı araç sürücüsünün 8/8 kusurlu kabul edilerek hesaplama yapıldığı ve kadın yaşam tablosu yönündeki istinaf başvurusu yerinde değildir. Türk Ticaret Kanunu’nun 1425. maddesine göre sigorta poliçesi genel ve varsa özel şartları içerir. Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Yeni Genel Şartları 01.06.2015 tarihinde yürürlüğe girmiştir.
 Genel şartların C.10. maddesi ile 12/8/2003 tarihli ve 25197 sayılı Resmî Gazete’de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları yürürlükten kaldırılmıştır. Yeni genel şartların C.11. maddesine göre; yeni genel şartlar, genel şartların yürürlük tarihi olan 01.06.2015 tarihinden sonra akdedilmiş sözleşmelere uygulanacaktır. Bunun doğal sonucu olarak artık eski genel şartların yeni genel şartların yürürlük tarihinden sonra düzenlenen poliçelerde uygulanma imkanı bulunmamaktadır.Karayolları Trafik Kanunu'nun 93. maddesi gereği zorunlu mali sorumluluk sigortası genel şartları, teminat tutarları ile tarife ve talimatları Hazine Müsteşarlığının bağlı bulunduğu Bakanlıkça tespit edilir ve Resmi Gazetede yayımlanır. Böylece Hazine Müsteşarlığı kanundan aldığı yetki ile zorunlu sigorta genel şartlarını belirler. Bu nedenle zorunlu sigorta genel şartlarını Türk Borçlar Kanunu’nun 20. maddesinde düzenlenen genel işlem koşulu kapsamında değerlendirmek mümkün değildir.
 
@@ -29,6 +31,8 @@ Genel şartların C.10. maddesi ile 12/8/2003 tarihli ve 25197 sayılı Resmî G
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/3704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555641700)
 
 Dava, tek taraflı yaralamalı trafik kazasından kaynaklanan sürekli iş göremezlik, geçici iş göremezlik, bakıcı gideri ve tedavi giderlerine yönelik tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -44,6 +48,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## Konya BAM 3. HD 2019/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704668300)
+
 Davacı vekili 12/09/2017 tarihli dilekçesiyle; müvekilinin ... İl Özel İdaresinde yol yapım ve asfalt ekibinde işçi olarak görev yapmakta iken trafik kaza tarihi olan 11/08/2010 günü saat 16:45 sıralarında servis aracı ile çalışmakta olduğu işyerinden Konya'ya dönerken davalılardan ...'ın sevk ve idaresindeki ... plakalı aracın, müvekkilinin sevk ve idaresindeki ... plakalı servis aracına arkadan çarpmak suretiyle meydana gelen kazada müvekkilinin yaralandığını ve aynı servis aracında bulunan 3 kişinin hayatını kaybettiğini, kaza nedeniyle Konya ... Ağır Ceza Mahkemesi'nin 28/12/2010 tarih ve ...
 
 …
@@ -52,6 +58,8 @@ Bu durumda ilk derece mahkemesince yapılacak iş ; dava dilekçesinde talep edi
 göre karar verilmesi gerekmektedir …
 
 ## Konya BAM 3. HD 2019/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741082700)
 
 Davalı vekili 23/10/2017 havale tarihli cevap dilekçesinde özet olarak; davaya konu poliçe tanzim edilmeden önce 26.04.2016 tarihinde yürürlüğe giren 6704 Sayılı Kanun ile 2918 Sayılı Karayolları Trafik Kanunu'nun 97. maddesi değiştirilmiş, trafik kazasından doğan dava yoluna gitmeden önce ilgili sigorta şirketine yazılı olarak başvurunun bir dava şartı haline getirildiğini, anılan mevzuat gereği davacı tarafça müvekkili şirkete yapılan başvuruya istinaden istinaden şirket nezdinde 2017 T ... numaralı hasar dosyasının açıldığını, ibrazı zorunlu evrakların kendilerine sunulmadığını, evrakların eksik olması nedeniyle yeterli bir değerlendirmenin yapılamadığını, müvekkili şirkete yapılan başvurunun geçerli bir başvuru sayılmasının mümkün olmadığığından davanın şartı yokluğundan reddine karar verilmesinin gerektiğini, öncelikle kusur durumunun kesin ve net olarak tespititin gerektiğini, müvekkili şirket nezdindeki sigorta poliçesinin 22/06/2017 tarihinde tanzim edildiğini, bu poliçenin 01/06/2015 tarihli Trafik Sigorta Poliçesi Genel Şartlarına tabi olduğunu, kabul anlamına gelmemek kaydıyla mevzuat gereği maluliyet tazminatına ilişkin hesaplamanın güncel hesaplama tabloları esas
 alınmak suretiyle yapılmasının gerektiğini, davacının geçici iş göremezlik talebinden müvekkilinin sorumlu tutulamayacağını, dava konusu olayda hatır taşıması olup olmadığı hususunun tespitinin gerektiğini, olayda hatır taşıması var ise tazminatta indirim yapılmasının gerektiğini, faize hükmedilmesi halinde de dava tarihinden itibaren faize hükmedilmesinin gerektiğini belirterek; davanın reddine, yargılama giderleri ile ücreti vekaletin davacıya yükletilmesine karar verilmesini talep ve beyan etmiştir.
@@ -63,6 +71,8 @@ TBK'nun 56/1. maddesine göre de, "Hâkim, bir kimsenin bedensel bütünlüğün
 yürürlükte bulunan ZMSS Genel Şartları hükümleri gereğince davacının davasının kabulü ile; 75.392,28 TL sürekli iş göremezlik, 28.013,40 TL geçici iş göremezlik, 2.808,12 TL bakıcı gideri ve 3.000,00 TL belgelendirilemeyen ve SGK tarafından karşılanmayan zorunlu tedavi gideri olmak üzere toplam 109.213,80 TL maddi tazminatın davalı ... Sigorta A.Ş.'den temerrüt tarihi olan 22.08.2017 itibaren işleyecek yasal faizi ile birlikte olay tarihi itibariyle geçerli olan kaza başına ölüm ve sakatlık teminat klozu limiti ile sınırlı olarak tahsili ile davacıya ödenmesine dair karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur. " şeklinde Davacının davasının kabulü ile; 75.392,28 TL sürekli iş göremezlik, 28.013,40 TL geçici iş göremezlik, 2.808,12 TL bakıcı gideri ve 3.000,00 TL belgelendirilemeyen ve SGK tarafından karşılanmayan zorunlu tedavi gideri olmak üzere toplam 109.213,80 TL maddi tazminatın davalı ... Sigorta A.Ş.'den temerrüt tarihi olan 22.08.2017 itibaren işleyecek yasal faizi ile birlikte olay tarihi itibariyle geçerli olan kaza başına ölüm ve sakatlık teminat klozu limiti ile sınırlı olarak tahsili ile davacıya ödenmesine dair hükmün kurulduğu anlaşılmıştır.
 
 ## Konya BAM 3. HD 2019/313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678943500)
 
 Davalı ...
 

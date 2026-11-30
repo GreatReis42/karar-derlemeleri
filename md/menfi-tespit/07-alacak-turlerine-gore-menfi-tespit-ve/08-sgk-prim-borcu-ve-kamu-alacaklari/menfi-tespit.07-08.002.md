@@ -31,6 +31,8 @@ nedenlerle Kurul Çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2025/632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180576900)
+
 Davacı asıl; davalı Kurum tarafından dava dışı ... Elektronik San. ve Tic.
 
 …
@@ -47,6 +49,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157255100)
+
 Davalı ... (Kurum/SGK) vekili; davanın süresinde açılmadığını, davacının alt işvereni ...
 
 …
@@ -59,6 +63,8 @@ Hukuk Dairesinin 2018/1999 Esas, 2019/1086 Karar sayılı kararı ile istinaf ba
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2022/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847719200)
 
 4\.
 
@@ -76,6 +82,8 @@ Davalı ...
 Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay HGK 2022/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860598300)
 
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... Özel Eğitim ve Yurt Hizmetleri Ticaret Anonim Şirketinin yönetim kurulu üyesi olduğundan bahisle davalı Kurum tarafından 2016/13780, 2016/13781 ve 2016/13782 takip numaraları ile 6183 sayılı Kanun kapsamında icra takibi başlatıldığını, gönderilen ödeme emirlerinin 08.12.2016 tarihinde tebliğ edildiğini, söz konusu şirketin 667 sayılı Kanun Hükmünde Kararname (KHK) ile kapatılmış olup şirketin tüm mal varlığına el konulduğunu, başlatılan icra takibinden müvekkilinin sorumlu olmadığını, dava dışı şirketin borcu karşılayacak miktarda mal varlığının bulunduğunu ileri sürerek ödeme emirlerinin iptaline, Kurum tarafından başlatılan icra takiplerinden dolayı müvekkilinin borcunun bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -95,9 +103,13 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının yuk
 
 ## Yargıtay HGK 2022/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858917800)
+
 Taraflar arasındaki “Menfi tespit” davasından dolayı yapılan yargılama sonunda, Aydın 2. İş Mahkemesinin davanın ksımen kabulüne ilişkin kararına yönelik taraf vekillerinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince davalı Sosyal Güvenlik Kurumunun istinaf başvurusunun esastan reddine, davacı vekilinin istinaf başvurunun kabulü ile ilk derece mahkemesi kararı kaldırılıp düzeltilerek yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne dair verilen karar davalı Sosyal Güvenlik Kurumu vekili tarafından temyiz edilmesi üzerine Yargıtay 10. Hukuk Dairesince yapılan inceleme sonunda bozulmuş, Bölge Adliye Mahkemesince Özel Daire bozma kararına karşı direnilmiştir.
 
 ## Yargıtay HGK 2019/1100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570987900)
 
 Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
 
@@ -118,6 +130,8 @@ Kanımızca açılan davanın menfi tespit davası değil ödeme emri tebligatı
 
 ## Yargıtay HGK 2019/556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520420800)
+
 Dava, borçlu olmadığının tespiti istemine ilişkindir.
 
 Davacı vekili; müvekkiline davalı Kurum tarafından tebliğ edilen 01.06.2012 tarihli haciz yazısına verilen cevabi yazının sehven yedi günlük yasal süre geçirildikten sonra davalı idareye teslim edilebildiğini, haciz yazısında ismi belirtilmiş bulunan borçlunun müvekkil banka nezdinde bulunan hesabında -0- (sıfır) bakiye bulunduğundan haciz tatbik edilemediğini ve Banka nezdinde hiçbir hak ve alacağının da bulunmadığını, bu nedenle haciz bildirisinde yazılı borç miktarının müvekkil bankadan talep edilmesinin mümkün olmadığını ileri sürerek borçlu olmadığının tespitine karar verilmesini talep etmiştir.
@@ -126,7 +140,7 @@ Davalı ... vekili; MTG Gemi İnş. San.
 
 …
 
-Mahkemece; Şeref Timur'un banka hesaplarında sıfır bakiyenin olduğu ve MTG Gemi Ltd. Şti.’nin talep edilen dönemlerde davacı bankada herhangi bir hesap ve işleminin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Mahkemece; ...'un banka hesaplarında sıfır bakiyenin olduğu ve MTG Gemi Ltd. Şti.’nin talep edilen dönemlerde davacı bankada herhangi bir hesap ve işleminin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
 
@@ -139,6 +153,8 @@ Eldeki davada, Sosyal Güvenlik Kurumu tarafından tebliğ edilen 01.06.2012 tar
 SONUÇ: Davalı Sosyal Güvenlik Kurumu Başkanlığı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2014/54 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84019800)
 
 Davanın yasal dayanaklarından olan 6183 sayılı Kanunun “Ödeme emri” başlıklı 55’inci maddesinin ilk fıkrasında; kamu alacağını vadesinde ödemeyenlere, yedi gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları gereğinin bir ödeme emri ile tebliğ olunacağı; “Ödeme emrine itiraz” başlığını taşıyan 58’inci maddesinin birinci fıkrasında; kendisine ödeme emri tebliğ olunan kişinin, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren yedi gün içinde itirazda bulunabileceği belirtilmiştir. Görüldüğü gibi; “menfi tespit” niteliğindeki ödeme emrine itiraz/ödeme emrinin iptali davasının yedi günlük hak düşürücü süre içerisinde açılması zorunlu olduğu gibi, kendisine ödeme emri gönderilen borçlunun itirazları da üç nedenle sınırlandırılmıştır. Kanun koyucu tarafından, tahsil edilmesi istenen alacak, kamusal nitelikte imtiyazlı olduğundan sürüncemede kalması önlenerek, hızla tahsilinin sağlanması istenmiş, bu nedenle kamu alacağına ilişkin takip kesinleştikten sonra, yeni ve ayrı bir menfi tespit davası açılması yönünde herhangi bir hüküm öngörülmemiştir.
 Başka bir anlatımla, 6183 sayılı Kanunda, 2004 sayılı Kanununun 72’nci maddesine koşut bir düzenleme bulunmadığı gibi, 6183 sayılı Kanunda menfi tespit davasına, “Üçüncü şahıslardaki menkul malların, alacak ve hakların haczi” başlıklı, 08.04.2006 günü yürürlüğe giren 5479 sayılı Kanunun 5’inci maddesi ile değiştirilen 79’uncu maddesinde …
@@ -156,6 +172,8 @@ Kurumca tahakkuk ettirilen prim ve gecikme zammı tutarının doğru yöntem izl
 
 ## Yargıtay HGK 2008/204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16798200)
+
 Mahkemece istemin kabulüne karar verilmiştir.
 
 Süresinde ödenmeyen prim ve diğer Kurum alacaklarının bizzat Kurumca cebren takip ve tahsil edilebileceği 506 sayılı Yasa'nın açık hükmü gereğidir. Cebren tahsil ve takip esasları 6183 sayılı Yasa'da gösterilmiştir. 506 sayılı Yasa'nın 80/7. maddesinde, Kurum alacaklarının tahsilinde 6183 sayılı Yasa'nın uygulanmasından doğacak uyuşmazlıkların çözümlenmesinde alacaklı Sigorta Müdürlüğü'nün bulunduğu yer İş Mahkemesinin yetkili olduğu, 6183 sayılı Yasa'nın 58/1. maddesinde de kendisine ödeme emri tebliğ olunan şahsın ödeme emrine karşı tebliğ tarihinden itibaren 7 gün içinde itiraz edebileceği bildirilmiştir. Bu 7 günlük itiraz süresi hak düşürücü süre olup, süreyi geçiren borçlunun artık menfi tespit, istirdat gibi aynı konuda hiçbir mahkemede dava açması mümkün değildir. Çünkü 6183 sayılı Yasa'da İİK'nın 72. maddesine koşut bir hüküm yer almamaktadır. 6183 sayılı Yasa İİK'ya nazaran özel bir yasa olup, uygulama önceliğine sahiptir.
@@ -165,6 +183,8 @@ Süresinde ödenmeyen prim ve diğer Kurum alacaklarının bizzat Kurumca cebren
 Sonuç: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen nedenlerden dolayı HUMK'nın 429. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay HGK 2007/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16050000)
 
 Dava, prim ve gecikme zammına dayalı bulunan ödeme emirlerinin iptali istemine ilişkindir.
 
@@ -181,6 +201,8 @@ Kamu alacağına ilişkin olarak anılan madde kapsamında öngörülen menfi te
 Sonuç: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı HUMK'nın 429. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay HGK 2006/249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76740800)
 
 6183 sayılı Kanunun 58. maddesi uyarınca açılacak itiraz davası bir "menfi tespit" davası niteliğindedir. Ne var ki; kamu alacağına ilişkin takip kesinleştikten sonra yeni ve ayrı bir menfı tespit davası açılmasına anılan kanun hükümleri cevaz vermemektedir. Zira, tahsil edilmesi istenen alacak kamu alacağı niteliğinde imtiyazlı olup, sürüncemede kalması önlenerek, hızla tahsili sağlanmak istenmektedir. 6183 sayılı Kanunda, İcra ve İflas Kanununun 72. maddesine koşut bir hükmün bulunmamış olması karşısında, Yasada öngörülen 7 günlük itiraz süresini geçiren kamu alacağı borçlusu, aynı konuda menfı tespit, istirdat davası açamayacaktır.
 
@@ -220,7 +242,7 @@ Davacı Kurum vekili,davanın reddini talep etmiştir.
 
 …
 
-Mahkemenin yukarıda belirtilen karanna karşı süresi içinde davalı Kurum, davalı ... ve davacı ... mirasçılanndan ... Korkulu vekilleri temyiz isteminde bulunmuştur. Dairece, "Aylık koşullannı yitiren sigortalının yersiz aylık ödemesi nedeniyle iade ile yükümlü olduğu açık ise de, Dairemizin önceki bozma ilamında da belirtildiği şekilde, sigortalılık süresi, prim ödeme gün sayısı ve prim borcu olmaması yönünden yaşlılık aylığı şartlannın oluşup oluşmadığı değerlendirilmeli ve Kurum tarafından iptal edilerek, davacının prim hesabından çıkanlan prim dahil edilmediğinde, davacı açısından kısmi aylık/tam aylık koşullannın oluşup oluşmadığı irdelenmeli, oluşması halinde bu koşulların oluştuğu tarihi takip eden ay başından itibaren aylık bağlanabileceği gözetil mel i dir. Yine sigortalılık süresi ile prim ödeme gün sayısının bulunması, ancak cüzi fark prim borcu olduğunun belirlenmesi durumunda, dönemin ekonomik şartlarına göre, prim borcunun cüzi bir tutar olup bu tutarın Kurumcaher zaman tahsilinin mümkün olduğu anlaşılabildiği taktirde, cüzi prim borcu bulunması nedeniyle aylık koşullarının oluşmadığı yönünde değerlendirme yapılmamalıdır.
+Mahkemenin yukarıda belirtilen karanna karşı süresi içinde davalı Kurum, davalı ... ve davacı ... mirasçılanndan ... vekilleri temyiz isteminde bulunmuştur. Dairece, "Aylık koşullannı yitiren sigortalının yersiz aylık ödemesi nedeniyle iade ile yükümlü olduğu açık ise de, Dairemizin önceki bozma ilamında da belirtildiği şekilde, sigortalılık süresi, prim ödeme gün sayısı ve prim borcu olmaması yönünden yaşlılık aylığı şartlannın oluşup oluşmadığı değerlendirilmeli ve Kurum tarafından iptal edilerek, davacının prim hesabından çıkanlan prim dahil edilmediğinde, davacı açısından kısmi aylık/tam aylık koşullannın oluşup oluşmadığı irdelenmeli, oluşması halinde bu koşulların oluştuğu tarihi takip eden ay başından itibaren aylık bağlanabileceği gözetil mel i dir. Yine sigortalılık süresi ile prim ödeme gün sayısının bulunması, ancak cüzi fark prim borcu olduğunun belirlenmesi durumunda, dönemin ekonomik şartlarına göre, prim borcunun cüzi bir tutar olup bu tutarın Kurumcaher zaman tahsilinin mümkün olduğu anlaşılabildiği taktirde, cüzi prim borcu bulunması nedeniyle aylık koşullarının oluşmadığı yönünde değerlendirme yapılmamalıdır.
 
 …
 

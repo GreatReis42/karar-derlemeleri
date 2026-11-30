@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113661100)
+
 Davacı vekili dava dilekçesinde özetle; davalı bankaca müvekkiline karşı Ankara 10.
 
 …
@@ -62,6 +64,8 @@ Birden çok borcun vadesi aynı zamanda gelmişse, mahsup orantılı olarak; bor
 
 ## Ankara BAM 22. HD 2024/1464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093950000)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında herhangi bir ticari ilişki bulunmadığını, çeklerin dava dışı ... Ltd Şti tarafından müvekkiline olan borçlarına karşılık verildiğini savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -79,6 +83,8 @@ A.Ş. aleyhine açılan davanın davalı şirketin davacı veya temsil ettiği k
 
 ## İstanbul BAM 13. HD 2024/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072745100)
+
 Bankasından dosyaya konu çekin fotokopisi dosya arasına alınmış, yargılama sırasında 28/02/2018 tarihinde kabul edilen 7101 sayılı kanunun 61. Maddesi ile 6102 sayılı T.T.K.'nın 4. Maddesinin 2. Fıkrasının değiştirilmesi sebebiyle basit yargılama usulüne geçilerek dava sonuçlandırılmıştır. Davacı tarafından sunulan 06/01/2017 tarihli dilekçesi ile dava konusu senedin ödendiği ve davanın istirdat davasına dönüştüğü anlaşılmıştır. 2004 sayılı İcra ve İflas Kanunu'nun 72.maddesi gereğince borçlu icra takibinden önce veya takip sırasında borçlu olmadığını ispat için menfî tespit davası açabilir. Kural olarak, bir vakıadan kendi lehine haklar çıkaran/iddia eden taraf, o vakıayı ispat etmeye mecburdur (4721 sayılı Türk Medeni Kanunu’nun 6.maddesi). İspat yüküne ilişkin bu genel kural, menfi tespit davaları için de geçerlidir. Yani, menfi tespit davalarında da, tarafların sıfatları değişik olmakla beraber, ispat yükü bakımından bir değişiklik olmayıp, bu genel kural uygulanır. Bu davalarda da bir vakıadan kendi lehine haklar çıkaran (iddia eden) taraf o vakıayı ispat etmelidir.
 Menfi tespit davasında borçlu ya borçlanma iradesinin bulunmadığını ya da borçlanma iradesi bulunmakla birlikte daha sonra ödeme gibi bir nedenle düştüğünü ileri sürebilir. Borçlu borcun varlığını inkar ediyorsa, bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşer. Borçlu varlığını kabul ettiği borcun aslında bulunmadığını ileri sürüyorsa, bu durumda doğal olarak ispat yükü kendisine düşecektir. Usul hukukumuzda senede karşı senetle ispat zorunluluğu ilkesi kabul edilmiştir. Senede bağlı olan her çeşit iddiaya karşı def'i (savunma) olarak ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemler, HMK'nin 201.maddesinde düzenlenen miktardan az bir miktara ilişkin olsa bile tanıkla ispat olunamaz; ancak senet (kesin delil) ile ispat edilebilir. (Ankara BAM 22. HD. 2017/2327 Esas 2018/1979 Karar sayılı ilamı) Çek, bir ödeme aracı olup çekteki imzayı inkar etmeyen davacı, çekin bedelsiz olduğunu kesin delille ispatla yükümlüdür. (İstanbul BAM 16. HD.
 
@@ -87,6 +93,8 @@ Menfi tespit davasında borçlu ya borçlanma iradesinin bulunmadığını ya da
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2024/1439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079876400)
 
 Davacı vekili tarafından verilen dava dilekçesinde özetle; Davalı tarafından İzmir 28. İcra Müdürlüğü'nün 2020/6176 Esas sayılı dosyasıyla müvekkili şirket aleyhine icra takibi başlatıldığını, takibin dayanağı olarak ...
 
@@ -105,6 +113,8 @@ istemi yerinde görülmemiştir.
 
 ## İzmir BAM 11. HD 2024/1412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046291200)
+
 Dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile dayandıkları delilere göre, mahkemenin tespit ve değerlendirmelerinin dosya kapsamına uygun olmasına, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, davacının yemin deliline dayanması üzerine davalı şirket yetkilisinin usulüne uygun şekilde yemini eda etmiş olmasına, sonuç olarak davacının borçlu olmadığını usulüne uygun yazılı ve kesin delillerle kanıtlayamamasına, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazları yerinde olmadığı değerlendirilerek, yerinde görülmeyen istinaf itirazlarının HMK'nun 353/1-b-1 maddesi gereğince reddine karar verilmiştir.
 
 …
@@ -112,6 +122,8 @@ Dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile da
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072347300)
 
 …
 
@@ -130,6 +142,8 @@ Bu durumda menfi tespit talep edilen dosya yönünden, takip konusu borcun tamam
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2024/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112154200)
 
 Davacılar vekili dava dilekçesinde özetle; davalı tarafından müvekkilleri aleyhine icra takibi başlatıldığını, müvekkillerinin tanıdığı dava dışı ...'ın davalı bankadan kredi kullandığını, müvekkillerinin krediye müteselsil kefil olduğunu, bankayla aralarında kefalet sözleşmesi imzalandığını, asıl borçlunun kredi borcunu ödemediğini, davalı banka tarafından çekilen ihtar üzerine müvekkillerinin kefil olduğu 100.000,00 TL'yi masraflarıyla birlikte davalı bankaya 112.218,38 TL olarak ödediklerini, davalı bankanın müvekkillerinden aldığı ve imzalatırken hiçbir açıklama yapmadığı belgeyi kambiyo senedi haline getirerek alacaklı hanesine de asıl borçluyu yazarak müvekkillerini borçlu gösteren kambiyo senedi düzenleyip, senede dayalı olarak müvekkilleri aleyhine icra takibi başlattığını, müvekkillerinin kefaletten kaynaklı borçlarını ödediklerini, başka bir borçlarının bulunmadığını belirterek müvekkillerinin davalıya borçlu olmadıklarının tespitine karar verilmesini dava ve talep etmiştir.
 
@@ -152,6 +166,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 22. HD 2024/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078178600)
+
 Davacı vekili dava dilekçesinde özetle; davalı bankanın müvekkili aleyhine senede dayalı takip başlattığını, imzaya ve borca itiraz sebebiyle icra hukuk mahkemesinde açılan davanın devam etmekte olduğunu, icra hukuk mahkemesi tarafından kısıtlı inceleme yapılabildiğinden işbu menfi tespit davasının açıldığını, 2013 yılında dava dışı asıl borçlu şirket ... Grup Mobilya ve Dayanaklı Tüketim Malları Tekstil Sanayi Ticaret Ltd.
 
 …
@@ -167,6 +183,8 @@ Mahkemece toplanan delillere ve tüm dosya kapsamına göre, icra hukuk mahkemes
 Kabule göre de, davacı, imza ve borca itiraz iddiası ile işbu menfi tespit davasını açmış olup mahkemece imza inkarına yönelik rapor alınmadığı, İcra Hukuk Mahkemesinde alınan rapora istinaden imzanın davacıya ait olduğunun kabul edildiği anlaşılmıştır. İcra Hukuk Mahkemeleri dar yetkili olup, takip hukukundan kaynaklanan davalara bakan mahkemelerdir. İcra Hukuk Mahkemelerinde yapılan bilirkişi incelemesi genel yetkili mahkemelerde kesin delil olarak kabul edilemez. Mahkemece tarafların delilleri toplanarak imza incelemesi yaptırılması gerekirken, İcra Hukuk Mahkemesi dosyasında yaptırılan bilirkişi incelemesinin hükme esas alınarak karar verilmesi de doğru olmamıştır (Aynı yönde Yargıtay 19.Hukuk Dairesinin 16/12/2015 Tarih, 2015/6864 Esas, 2015/17017 Karar, 19/06/2017 Tarih, 2016/10920 Esas, 2017/5115 Karar, 05/06/2017 Tarih, 2017/379 Esas, 20217/4531 Karar sayılı ilamları).
 
 ## Ankara BAM 21. HD 2024/1157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091674900)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava dışı ... ile akdedilen genel kredi sözleşmesinde müteselsil kefil olduğunu, hesap kat ihtarnamesinin asıl borçlu ve davacıya tebliğ edildiğini, icra takibinin ödeme emrinin davalıya tebliği sonucu kesinleştiğini, usulsüz tebligat iddiasıyla açılan davanın reddedildiğini, davacının kefaletin geçersiz olduğuna yönelik iddiasının doğru olmadığını bildirerek davanın reddini istemiştir.
 

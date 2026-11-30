@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2023/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939137900)
+
 Davacılar vekili, müvekkillerinden ...'nın diğer müvekkil şirket olan .... Ltd. Şti'nin ortağı ve temsile yetkili müdürü olduğunu, diğer müvekkil ...'nın ise şirketin diğer ortağı olduğunu, müvekkil şirket ile davalı ...'in sahibi olduğu .......
 
 …
@@ -37,6 +39,8 @@ Davacılar vekili ve davalı ... San. Tic A.Ş. vekilinin istinaf itirazlarını
 
 ## İstanbul BAM 13. HD 2023/1107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914079200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 18/01/2019 tarih ve 2015/409 Esas - 2019/25 Karar sayılı kararı ile; " ...26.06.2009 tarihinde düzenlenen bono o tarihte açılan 150.000 TL.lık taksitli krediyi kapsamaktadır. Söz konusu kredi vadesi olan 26.06.2010 tarihinde tasfiye edilmiş,Davacının davalı Banka ile ticari ilişkisinin 26.02.2011 tarihinde ipoteğin fekki tarihinde sona erdiği, bu tarihten sonra açılan kredilerle ilgisinin olmadığı, dolayısıyla senedin düzenlenme gerekçesi olan borç ortadan kalkmıştır.
 
 …
@@ -48,6 +52,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, icra takibine dayanak bono
 
 ## Ankara BAM 27. HD 2023/1083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960573100)
+
 Davalı vekili; davalılarca aynı konuda, aynı hukuki sebep ile aynı iddia ve olgulara dayalı olarak daha önce de menfi tespit davası açıldığını, açılan davada Ankara 4.
 
 …
@@ -58,6 +64,8 @@ Davacının iş bedeline yönelik alacak talebine ilişkin yapılan değerlendir
 
 ## İstanbul BAM 14. HD 2023/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895266300)
+
 Şti. (asıl ve birleşen davada davacı) ve ... (asıl davada davalı) aleyhine kambiyo senetlerine özgü takip başlatıldığı, takip dayanağının 20.07.2016 düzenleme tarihli, 20.07.2017 vade tarihli, 250.000 USD bedelli ve bono olduğu, bononun düzenleyeninin asıl ve birleşen davalarda davacı şirket, lehdarının ise asıl davada davalı ... olduğu, bononun ciro yoluyla asıl davada davalı (alacaklı) ...e ciro yoluyla devredildiği, bonoda ''nakden'' kaydının bulunduğu anlaşılmaktadır. Asıl ve birleşen davada davacı tarafın, asıl ve birleşen davada davalılar hakkında, davalı ...in şirketi temsil yetkisi sona erdikten sonra 20.07.2016 düzenleme tarihli, 20.07.2017 vade tarihli, 250.000 USD bedelli bonoyu taklit kaşe ile sahte olarak şirketi zarar uğratmak amacıyla diğer davalılarla işbirliği yapmak suretiyle düzenlediğini ileri sürerek şikayetçi olduğu, Bakırköy Cumhuriyet Başsavcılığının 2017/97686 soruşturma sayılı dosyası ile yürütülen soruşturma kapsamında verilen takipsizlik kararına yapılan itiraz üzerine Bakırköy 4.Sulh Ceza Hakimliğinin 2019/472 D.
 İş sayılı dosyasında şüpheli ...in sulh ve hisse devir sözleşmelerinde şirketi bağlayıcı çek, senet, kefalet gibi hiç bir borçlandırıcı bağlayıcı işlem yapmadığını belirtmesine karşı ifadesinde senedin ticari ilişkiye bağlı olduğunu belirterek senetle ilgili yeterli açıklama yapmadığı gerekçesiyle soruşturmanın açılması için yeni ve makul şüphe bulunduğu gerekçesiyle itirazın kabulüne karar verildiği, bu kararın sonrasında Bakırköy Cumhuriyet Başsavcılığının 2020/84276 soruşturma sayılı dosyası ile yeniden başlatılan soruşturma sonunda asıl dava konusu senedin lehdarı ve hamili olan davalılar ..., ... ile senedi düzenleyen davacı şirket yetkilisi davalı ... hakkında dolandırıcılık ve resmi belgede sahtecilik suçları sebebiyle ceza davası açıldığı, davanın Bakırköy 24.Ağır Ceza Mahkemesinin 2020/481 Esas sayılı dosyası ile derdest olduğu anlaşılmıştır. Ceza mahkemesi kararlarının, hukuk mahkemesine etkisi, hukukumuzda Türk Borçlar Kanunu'nun 74. maddesinde düzenlenmiş olup, hukuk hakimi ceza mahkemesinin kesinleşmiş kararları karşısında, esas hukuku bakımından ilke olarak bağımsız kılınmıştır.
 
@@ -67,6 +75,8 @@ Bu bilgilere göre somut olay değerlendirildiğinde; mahkemece asıl davanın r
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Bursa BAM 5. HD 2023/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911875000)
 
 Davacı vekili, müvekkiline ait ...
 
@@ -101,6 +111,8 @@ Ankara 3 İcra Müdürlüğünün 2015/23251 sayılı dosyasında davacının da
 …
 
 ## İstanbul BAM 16. HD 2022/90 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722388600)
 
 …
 
@@ -139,6 +151,8 @@ Ankara 11. Asliye Ticaret Mahkemesi'nin 22/10/2019 tarih ve 2018/686 Esas 2019/8
 
 ## Kayseri BAM 6. HD 2021/1515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685094300)
+
 Davacı vekili istinafa cevap dilekçesinde özetle; davalı tarafın istinaf dilekçesi ile, "kafa karışıklığı", "belirsiz kalmış, aydınlatılmamış bir savunma içeriği mevcut olduğu algısı" oluşturmaya çalıştığını, kabul edilemeyeceğini, davaya cevabında, alacak iddiasını ispat edecek nitelikte delile dayanmamış olan davalının icra takibine konu ettiği alacak iddiasını ispatlayamadığının izahtan vareste olduğun, ortaktan satın aldığını iddia ettiği hisse için ödediğini iddia ettiği "hisse satın alma bedeli" nden, şirket tüzel kişiliğinin sorumlu tutulamayacağını bilmenin, çok özel bir hukuk bilgisi veya sair özel bir teknik bilgi veya beceri gerektirmeyeceğini, bu nedenle kötü niyet tazminatı yönünden mahkeme kararının isabetli olduğunu beyan ederek davalının istinaf nedenlerinin esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -159,6 +173,8 @@ Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde
 Kayseri 2. Asliye Ticaret Mahkemesi' nin 25/05/2021 tarih, 2019/151 Esas, 2021/350 Karar sayılı kararının usul ve esas yönünden hukuka uygun olduğunun anlaşılması nedeniyle davalının istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631038300)
 
 …
 

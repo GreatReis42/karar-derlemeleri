@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/6927 E., 2024/2397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081548600)
+
 Mahkemece anılan raporun hükme esas alınabilecek nitelikte olduğu ve davalı idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Dava konusu olayda davacının, ameliyatlar öncesi aydınlatılmış onamın al
 Davanın reddi yolundaki temyize konu .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının manevi tazminat isteminin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/561 E., 2024/2341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184231800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyada bulunan bilgi ve belgeler ile olayla ilgili olarak düzenlenen Adli Tıp Kurumu 2.
 
@@ -48,6 +52,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 10. D. 2020/4644 E., 2024/2021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083162000)
+
 …
 
 müteveffaya kullanacağı ilaçlar hakkında bilgi verilmediği, antipsikotik ilaç kullandığından tansiyon düşürücü ve idrar söktürücü Aldactazide isimli ilacın reçete edilmesinin tıbbi uygulama hatası niteliğinde olduğu, yatarak tedavinin reddedildiğine dair herhangi bir tutanağın bulunmadığı, bu tutanağı hastanın imzalamaktan imtina etmesi durumunda şerh düşülerek düzenlenen belgenin tedavi evrakına eklenmesi gerektiği, tedavi ret tutanağı ve aydınlatılmış onam düzenlenmemesi nedeniyle olayda aydınlatma yükümlülüğünün yerine getirilmediği ileri sürülmektedir.
@@ -58,6 +64,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2020/155 E., 2024/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081547400)
+
 Bununla birlikte; dosya içerisinde yer alan hastane kayıtları incelendiğinde, "Göz Hastalıkları Anabilim Dalı Ameliyat Hazırlık Formu" başlığını taşıyan form içerisinde yer alan ameliyat onayı başlıklı bölüm altında davacının imzasının bulunmadığı, anılan bölümde genel nitelikli açıklamalara yer verildiği, davacıya yapılan sol katarakt ameliyatına özgü açıklamaların ve ortaya çıkabilecek risklerin onam formunda yer almadığı, bu niteliği itibarıyla söz konusu onamın aydınlatılmış onam niteliğinde olmadığı görülmektedir.
 
 …
@@ -65,6 +73,8 @@ Bununla birlikte; dosya içerisinde yer alan hastane kayıtları incelendiğinde
 Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2020/162 E., 2024/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081547300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararıyla; olaya ilişkin olarak Adli Tıp Kurumuna yaptırılan bilirkişi incelemesi sonucunda, davacıda meydana gelen rahatsızlığın her türlü özene rağmen oluşabilecek, herhangi bir kusur ve ihmalden kaynaklanmayan komplikasyon olduğu ve tedavisini yürüten sağlık personeline herhangi bir kusur izafe edilemediği hususunun ortaya konulduğu dikkate alındığında, olayda idarenin tazmin sorumluluğunu doğuran şartların gerçekleşmediği anlaşıldığından, davacının tazminat isteminde hukuka uyarlık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -78,6 +88,8 @@ Davanın reddine ilişkin ... Mahkemesi kararına yönelik olarak yapılan istin
 
 ## Danıştay 10. D. 2020/2056 E., 2024/1589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081547200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacılar tarafından bilirkişi raporuna yapılan itirazlar raporu kusurlandırabilecek nitelikte görülmediğinden, dosyada yer alan bilgi ve belgeler ile hükme esas alınabilecek yeterlilikte görülen bilirkişi raporunun birlikte değerlendirilmesinden; ...'ın tedavi sürecinde davalı idareye atfedilebilecek bir hizmet kusurunun bulunmadığı, uygulanan tedavi yöntemlerinin tıp kuralları içinde olduğu anlaşıldığından, maddi ve manevi tazminat isteminin reddi gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -90,6 +102,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2020/1816 E., 2024/1428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083156300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -101,6 +115,8 @@ Bu haliyle, davacıya uygulanacak tedavi öncesinde usulüne uygun olarak anemne
 Davanın reddine ve dava konusu işlemin incelenmeksizin reddine ilişkin Kırıkkale İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat istemlerinin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2023/6468 E., 2024/1016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082902700)
 
 İlk Derece Mahkemesi kararının özeti: Davanın reddine yönelik kararın Danıştay Onuncu Dairesinin 01/12/2021 tarih ve E:2019/6871, K:2021/5995 sayılı kararıyla, maddi tazminat isteminin reddine ilişkin kısmının onanması, manevi tazminat isteminin reddine ilişkin kısmı ile vekalet ücretine ilişkin kısmının bozulması üzerine, bozmaya uyularak verilen ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine ve reddedilen maddi tazminat istemi yönünden ise karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 11.000,00 TL maktu vekalet ücretinin davacıdan alınarak davalı idareye verilmesine karar verilmiştir.
 
@@ -116,6 +132,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2021/7264 E., 2024/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076353000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen rapor doğrultusunda, davacıya uygulanan ameliyat ve tedavilerde davalı idarenin ağır hizmet kusuru veya herhangi bir hizmet kusuru bulunmadığı gibi olayın idare hukukuna özgü kusursuz sorumluluk hallerine de girmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -127,6 +145,8 @@ Dosya içerisinde yer alan hastane kayıtları incelendiğinde, bu hususla ilgil
 Davanın reddine ilişkin ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/7676 E., 2023/9342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078740000)
 
 Davacılar tarafından, hizmet kusurundan kaynaklandığını ileri sürdükleri zararlarının tazmini amacıyla davalı idareye yapmış oldukları başvurunun reddi üzerine bakılmakta olan davanın açıldığı, …
 
@@ -140,9 +160,13 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesinin ...
 
 ## Danıştay 10. D. 2020/4862 E., 2023/9132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083185200)
+
 Bununla birlikte; dosya içerisinde yer alan hastane kayıtları incelendiğinde, "Dicle Üniversitesi Tıp Fakültesi Genel Cerrahi Kliniği Hasta Bilgilendirme ve Onay Formu" başlığını taşıyan, davacı tarafından imzalanan onam formunda yer verilen hastalıklar arasında davacıdaki rektal prolapsus durumunun yer almadığı, davacıya yapılan ameliyata özgü açıklamaların ve risklerin söz konusu onam formunda belirtilmediği, bu niteliği itibarıyla söz konusu onamın aydınlatılmış onam niteliğinde olmadığı görülmektedir.
 
 ## Danıştay 10. D. 2019/8932 E., 2023/8358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067794200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak düzenlenen Adli Tıp Kurumu raporu doğrultusunda, olayda davalı idarenin hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -156,9 +180,13 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2023/6310 E., 2023/8185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082107400)
+
 Bu durumda; davacıların çocuğu ...'nın Gaziantep Üniversitesi Hastanesinde 05/05/2019 tarihinde vefat etmesi olayında, aydınlatma yükümlülüğünün yerine getirilmemesi, yanlış tedavi uygulanması ve yanlış donörden nakil yapılması nedeniyle hizmet kusuru bulunduğundan bahisle şimdilik 1.000,00 TL maddi ve 500.000,00 TL manevi olmak üzere 501.000,00 TL tazminatın haksız fiil tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesi istemiyle davanın açıldığı anlaşılmakta olup, 2023 yılı için temyiz sınırının 581.000,00 TL olması nedeniyle dava değerinin temyiz sınırının altında kaldığı ve davanın 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığı görüldüğünden, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen karar, her ne kadar (Anayasa Mahkemesinin 26/07/2023 tarih ve E:2023/36, K: 2023/142 sayılı kararı gereğince) temyiz yolu açık olmak üzere verilmişse de (söz konusu karar 13/07/2024 tarihinde yürürlüğe gireceğinden) kesin olup, temyizen incelenmesine hukuki olanak bulunmamaktadır.
 
 ## Danıştay 10. D. 2019/9052 E., 2023/8135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054246300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava dosyasındaki bilgi ve belgeler ile Adli Tıp Kurumundan alınan bilirkişi raporunun bir arada değerlendirilmesi neticesinde, davacıya uygulanan tıbbi müdahalede hizmet kusuru bulunmadığının anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -176,6 +204,8 @@ Onamın alınmamış olduğunun tespiti halinde ise, davacının aydınlatılara
 C. İdare Mahkemesi kararının reddedilen maddi tazminat nedeniyle davalı idareler lehine nispi vekalet ücretine hükmedilmesine ilişkin kısmına yönelik davacının istinaf başvurusunun reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/11674 E., 2023/7616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056012200)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; hükme esas alınan bilirkişi raporunda, total tiroidektomi ameliyatı sonrası meydana gelen rekürren laringeal sinir yaralanmasının ameliyat tekniği açısından özen eksikliği olarak değerlendirildiğinin belirtildiği ayrıca hastanın tıbbi müdahale öncesi bilgilendirilmesine ilişkin formun ameliyatı gerçekleştirilecek hekimce imzalanmadığı ve hastanın rıza gösterdiğine dair imzasının da alınmadığı bu nedenle olayın meydana gelmesinde idarenin hizmet kusurunun bulunduğu gerekçesiyle, davacının maddi tazminat isteminin kabulü ile, 254.100,85 TL'lik maddi tazminatın 20.000,00 TL'sinin adli yargıda davanın açıldığı 25/11/2011 tarihinden, miktar artırım dilekçesi ile artırılan 234.100,85 TL'sinin ise miktar artırım dilekçesinin davalı idareye tebliğ edildiği 06/03/2017 tarihinden itibaren işletilecek yasal faiziyle birlikte davacıya ödenmesine, davacının manevi tazminat isteminin kısmen kabulü ile, 50.000,00 TL manevi tazminatın 20.000,00 TL'sinin adli yargıda davanın açıldığı 25/11/2011 tarihinden, miktar artırım dilekçesi ile artırılan 30.000,00 TL'lik manevi tazminatın ise miktar artırım dilekçesinin davalı idareye tebliğ edildiği
@@ -195,6 +225,8 @@ Ayrıca, davacının aydınlatılmış onamının alınmadığı bu yönüyle de
 
 ## Danıştay 10. D. 2019/8957 E., 2023/7546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055992100)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumu 2. İhtisas Kurulunca düzenlenen rapor ve Yüksek Sağlık Şurası kararı doğrultusunda olayda hizmet kusurunun bulunmadığı sonucuna ulaşılarak davanın reddine karar verilmiştir.
@@ -213,6 +245,8 @@ Davanın reddine ilişkin … İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2019/11090 E., 2023/7514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056569800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla davanın reddine karar verilmiştir.
 
 …
@@ -226,6 +260,8 @@ Bu durumda, "enjeksiyonun hatalı uygulanmadığı hususunda yeterli açıklıkt
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 10. D. 2021/2517 E., 2023/7442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056009900)
 
 Davacı, enjeksiyon sonrasında sağ ayağının sakat kaldığını ileri sürmektedir.
 
@@ -245,6 +281,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin … İdare Mahkemesi kararın
 
 ## Danıştay 10. D. 2019/9974 E., 2023/6764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047081300)
+
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; bilirkişiliğine başvurulan Adli Tıp Kurumu 7.
 
 …
@@ -257,6 +295,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2020/2747 E., 2023/6458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044052300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -268,6 +308,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 2\. ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/8345 E., 2023/6457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042805500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumu 2.
 
@@ -283,6 +325,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2020/3211 E., 2023/6453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046566600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 
 …
@@ -294,6 +338,8 @@ Dava dosyasında yer alan ''Hemoroidektomi Operasyonu Hasta Bilgilendirme Formu'
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2022/2818 E., 2023/6450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045298300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; Anayasa Mahkemesi kararı üzerine yapılan yeniden yargılama kapsamında Adli Tıp Kurumu 7.
 İhtisas Kurulunca düzenlenen rapor doğrultusunda, davacıya 25/02/2010 tarihinde uygulanan enjeksiyon işlemi öncesinde 16/02/2009, 02/09/2009 ve 09/09/2009 tarihlerinde hastaneye başvurması üzerine konulan tanı ve uygulanan tedavi yöntemleri ile 25/02/2010 tarihinde yapılan intravitreal enjeksiyonun endikasyonunun ve uygulama şeklinin tıbben doğru olduğu, enjeksiyon sonrası gelişen endoftalminin komplikasyon niteliğinde olduğu; davacıya 16/02/2009, 02/09/2009 ve 09/09/2009 tarihlerinde uygulanan lazer ve anjiyo işlemlerinden önce olası risklerin anlatılıp davacıdan yazılı muvafakatin alınmadığı, 25/02/2010 tarihli göz içi ilaç uygulamasında ise aydınlatılmış onam belgesinin alındığı, 25/02/2010 tarihinden önce davacının vücut bütünlüğüne yönelik yapılan lazer tedavisi ve anjiyo işlemlerinde müdahalenin mahiyeti gereğince tıbbi müdahale öncesinde uygulanacak tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskleri konusunda aydınlatılarak tıbbi müdahalede bulunulması gerekirken aksi yönde davranıldığı görüldüğünden uygulanan tıbbi işlemlerin

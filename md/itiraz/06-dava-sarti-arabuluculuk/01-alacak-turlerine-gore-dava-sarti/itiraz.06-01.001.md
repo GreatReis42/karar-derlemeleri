@@ -122,7 +122,7 @@ Davacı vekili; müvekkilinin avukat olduğunu, davalıya vekaleten 8 farklı do
 
 …
 
-Davalı vekili; müvekkilinin davacıya hissedarı olduğu taşınmazda dava dışı ... Adil tarafından yapılan haksız işgalin son bulması için müdahalenini meni ve ecrimisil davası açması için vekalet verdiğini, ecrimisil bedeli üzerinden makul bir ücret ödeneceği konusunda anlaşıldığını, tereke dosyasının da müvekkilinin bilgisi dahilinde yürütüldüğünü, davacının diğer hukuki süreçler için müvekkilinden talimat almadığını bu konuda müvekkilinin kendisine yetki vermediğini, taşınmazın değerinin istinaf aşamasında 2.000.000,00 TL olarak belirlendiğini, müvekkilinin hissesinin 1/3 olduğunu, 40.000,00 TL vererek edimini fazlasıyla ifa ettiğini savunarak davanın reddini istemiştir.
+Davalı vekili; müvekkilinin davacıya hissedarı olduğu taşınmazda dava dışı ... tarafından yapılan haksız işgalin son bulması için müdahalenini meni ve ecrimisil davası açması için vekalet verdiğini, ecrimisil bedeli üzerinden makul bir ücret ödeneceği konusunda anlaşıldığını, tereke dosyasının da müvekkilinin bilgisi dahilinde yürütüldüğünü, davacının diğer hukuki süreçler için müvekkilinden talimat almadığını bu konuda müvekkilinin kendisine yetki vermediğini, taşınmazın değerinin istinaf aşamasında 2.000.000,00 TL olarak belirlendiğini, müvekkilinin hissesinin 1/3 olduğunu, 40.000,00 TL vererek edimini fazlasıyla ifa ettiğini savunarak davanın reddini istemiştir.
 
 …
 
@@ -134,6 +134,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ve
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2026/539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198989400)
 
 Davacı vekili dava dilekçesinde; davacı şirketin kimyasal ürünlerin üretim ve satışı işi ile iştigal ettiğini, tarafların mal alım satımı konusunda anlaştıklarını, bunun karşılığında davacının, davalıya ödeme yaptığını ancak davalının teslim etmesi gereken malları teslim etmeyip davacıdan aldığı bedeli de iade etmediğini, bunun üzerine davalı borçlu hakkında icra takibi başlatıldığını, borçlunun haksız itirazı ile takibin durduğunu ileri sürerek itirazın iptalini ve icra inkar tazminatının tahsilini talep etmiştir.
 
@@ -176,6 +178,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/12717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186065600)
+
 Davalılar ... ve ... vekilleri cevap dilekçelerinde; mahkemenin görevsiz olduğunu, dava konusu iddiaların ticari anlamda alacak iddiası olup davacı tarafın arabuluculuk müessesesine başvurmadan dava açmış olması nedeniyle dava şartı bulunmadığını, davacı kurumun dava açmakta hukuki yararı olmadığını, davacının % 20'den aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -189,6 +193,8 @@ Asıl ve birleşen davada davacı vekilinin tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 9. HD 2025/10078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192735600)
+
 7036 sayılı Kanun ile 01.01.2018 tarihinden itibaren işçi-işveren uyuşmazlıklarında dava açılmadan önce “arabuluculuğa” başvuru ön şartı getirilmiştir. Arabuluculuğa başvuru dava şartı olup taraflar dava açılmadan önce ihtiyari arabulucuya ya da zorunlu arabulucuya başvurmak zorundadır. 7036 sayılı Kanun'un 3. maddesinde “Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebi ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır. Bu alacak ve tazminatla ilgili itirazın iptali, menfi tespit ve istirdat davaları hakkında birinci cümle hükmü uygulanır.” denilmiştir. Görüldüğü üzere iş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat davaları açısından dava şartı arabuluculuk hükümleri uygulanmayacaktır. Belirtilen düzenleme salt 4857 sayılı İş Kanunu kapsamında bulunan işçi ve işverenler arasındaki uyuşmazlıkları değil 6098 sayılı Kanun, 5953 sayılı Basın Mesleğinde Çalışanlar ile Çalıştıranlar Arasındaki Münasebetlerin Tanzimi Hakkında Kanun ve 854 sayılı Deniz İş Kanunu kapsamında bulunan işçi ve işverenler arasındaki uyuşmazlıkları da içermektedir.
 
 …
@@ -196,6 +202,8 @@ Asıl ve birleşen davada davacı vekilinin tüm temyiz itirazlarının reddi il
 Tüm bu değerlendirmeler karşısında 6325 sayılı Kanun'un 18/5 açık hükmü ve 7036 sayılı Kanun'un 3. maddesi birlikte değerlendirildiğinde; arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kişilerin arabuluculuk tutanağının iptalini talep edebilecekleri, arabuluculuk anlaşma tutanağının iptali ile buna bağlı olarak işe iade veya alacak talepli iki davanın usul ekonomisi gözetilerek birlikte açılabileceği ancak her iki talebin ayrı ayrı dava niteliğinde görülmesi gerektiği iptal istemli davanın diğer davanın ön sorunu olarak nitelendirilemeyeceği ve bu tür davalarda arabuluculuk tutanağının iptaline ilişkin istemin kanun yolu açık olarak değerlendirilip bu konuda alacak davasındaki miktar nedeniyle kesinlik hususunun değerlendirilemeyeceği gözetildiğinde …
 
 ## Yargıtay 9. HD 2025/9433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191678700)
 
 Davacı vekili dava dilekçesinde; davacının Dernek evrakları ve hesapları üzerinde yapılan inceleme sonucunda bir kısım defter, belge ve kayıtların Dernek merkezinde bulunmadığının tespit edildiğini, belge ve kayıtların eksiksiz ve yetersiz tutulduğunu, Dernek işlemlerini yürütebilmek amacıyla alınan talimat ile Dernek hesaplarında avans olarak birtakım paralar çekildiğini ve çekilen paralar karşılığında herhangi bir harcama belgesi veya transfer evrakına rastlanmadığını, Dernek hesaplarından avans olarak çekilen ve harcama belgesine rastlanmayan takip konusu olan 342.800,00 TL'nin davalı işçinin hesaplarına geçirildiğinin tespit edildiğini, davalıya buna ilişkin ihtarname gönderildiğini, davalının parayı geri ödemek istediğini bildirmiş ise de sürekli oyalayarak parayı iade etmediğini, borcun ödenmesi için davalı aleyhine ... .
 

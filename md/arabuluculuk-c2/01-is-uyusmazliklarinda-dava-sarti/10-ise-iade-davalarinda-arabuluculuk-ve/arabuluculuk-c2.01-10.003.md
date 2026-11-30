@@ -155,6 +155,8 @@ Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuş
 
 ## Yargıtay 9. HD 2026/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206908000)
+
 Uyuşmazlık, iş sözleşmesine uygulanacak hukuk, zamanaşımı def'i, davanın süresinde açılıp açılmadığı ve arabuluculuk ücretine ilişkindir.
 
 Zamanaşımı süresi, kamu düzenine ilişkin olmadığından dava konusu uyuşmazlığa uygulanan yabancı hukuktaki zamanaşımı süresinin uygulanması gerekmiştir. Nitekim iç hukukumuzda işe iade davalarında 1 aylık arabulucuya başvuru süresi, işe iade davalarında arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabileceğine ilişkin süre, yine idare mahkemesinde dava açmak için öngörülen 60 günlük dava açma süresi daha kısa olup iç hukukumuzdaki 3 aydan daha kısa sürelerle yapılan uygulamaların kamu düzenine aykırı olmadığı kabul edildiğinden, dava konusu uyuşmazlığa uygulanan yabancı hukuktaki 3 aylık zamanaşımı süresinin kamu düzenini ihlal eder nitelikte olmadığı değerlendirilmiştir.

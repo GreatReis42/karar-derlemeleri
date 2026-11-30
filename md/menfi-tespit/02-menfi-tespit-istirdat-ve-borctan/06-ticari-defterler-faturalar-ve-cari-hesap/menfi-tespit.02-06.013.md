@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/1068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050262500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından açılmış davaya dayanak tüm beyanlar ve delillerin haksız mesnetsiz olduğundan kötüniyetli açılan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ mal ve hizmet gerçekleştirildiğine dair kayıt belge de bulunamadığı, arad
 
 ## Adana BAM 9. HD 2024/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040942900)
+
 Yerel mahkemece verilen karar ile; " 06/02/2018 tarih ve ... yevmiye numaralı temlikname ile davacı ...'ın ... İcra Dairesinin ... sayılı icra takibine konu alacak tutarını 167.900,92.TL bedelle temlik aldığı, davacının temlik aldığı icra dosyası alacağının tespiti için yapılan inceleme ve değerlendirmeler sonucu hazırlanan 09/02/2021 tarihli bilirkişi raporunun ayrıntılı, denetime elverişli ve hükme esas alınabilir nitelikte olduğu anlaşılarak davacının takip tarihi itibari ile davalıdan 53.184,48.TL alacaklı olduğu alacağın kaynağı tespit edilemediğinden faize yönelik hesaplamanın yapılamadığı tespit edilmiştir. ...
 
 …
@@ -49,6 +53,8 @@ Tahliye şirketine düzenlenen, 25/12/2017 tarihli ... nolu, 210.001,06.TL bedel
 Şirketine ait ticari kayıtlarda, takip tarihi itibari ile davalıdan 142.873,48.TL alacaklı olunduğu, davalı şirket kayıtlarında ise, göre de, dava dışı ... ... şirketinden 213.184,48.TL alacaklı olduğu tespit edilse de, taraflara ait ticari defterlerde yer alan ve uyumsuz olan kayıtların belgelendirilemediği, bu nedenle, her iki tarafın defterlerinde ayrı ayrı işlenmiş olup, uyumsuz olan kayıtların göz önüne alınmaması neticesinde, dava dışı şirketin davalı şirketten 53.184,48.TL alacaklı olduğu tespit edildiğinden, mahkemece, davanın kısmen kabulüne karar verilmiş olmasının usul ve yasaya uygun olduğu, ancak, cari hesaba dayalı itirazın iptali davasında alacağın likit olduğu ve davalı tarafından icra takibine yapılan itirazın kısmen haksız olduğunun belirlenmesine rağmen, davacı lehine icra inkar tazminatı verilmesi gerekirken, aksi yönde hüküm kurulmuş olması hatalı olmuştur. Bu nedenle, davacı vekilinin icra inkar tazminatına yönelik istinaf sebebinin yerinde olduğu anlaşılmıştır.
 
 ## İzmir BAM 17. HD 2024/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034107000)
 
 Davalı vekili cevap dilekçesi ile özetle; müvekkili tarafından davacı hakkında başlatılan icra takibinin cari hesap kayıtlarına dayalı olduğunu, davacı tarafından alacağının dayanağı olduğu ileri sürülen cari hesap kayıtlarında yer alan iade faturaları ve ürün iadeleri müvekkiline gönderilmediği için bu faturaların müvekkili tarafından kabulünün mümkün olmadığını, müvekkiline iade edilen ürün bulunmadığını, davacı alacağının olmadığını, müvekkilinin davacıdan olan alacağının cari hesaba dayandığını, davalı tarafın cari hesap kayıtlarına ilişkin herhangi bir itiraz ileri sürmediğini belirterek, davanın reddine karar verilmesini istemiştir.
 
@@ -68,6 +74,8 @@ olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf kanun 
 
 ## Adana BAM 9. HD 2024/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036891800)
+
 Davacı vekili dava dilekçesi ile; Davacı ile davalı arasında yıllar öncesine dayanan karşılıklı bir ticaret ilişki olduğunu, bu ticari ilişki müvekkil şirketin başkaca şirketlerle de çalıştığı gibi mal tesliminden önce çek veya senetlerin davalı şirkete teslim edildiğini ve bunun üzerine davalı şirkette bu teslim edilen evraklar karşılığındaki tutar kadar malı davacı şirkete teslim etmekle yükümlüğü olduğunu, davalı şirketten alacağı olan malların iki şirket arasında yapılan protokolde uygun biçimde teslim edilmemesinden kaynaklı tüm bu sorunlar sonrası, davalı şirketi iki adet 31/05/2012 tarih ... seri nolu ve 01/05/2012 tarih ... seri nolu, gerçeği yansıtmayan fatura düzenleyerek, müvekkili şirket yetkilisi söz konusu faturaları .... Noterliğinden ... yevmiye no ile 04/07/2012 tarihinde ihbarname çekerek davalı şirkete iade ettiğini, davalı şirketin haksız bir şekilde ....
 
 …
@@ -80,12 +88,16 @@ Davalı vekili dava dilekçesi ile; Davalı şirket tarafından davacıya protok
 
 ## İstanbul BAM 12. HD 2024/863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035752300)
+
 GEREKÇE: Eldeki dava icra takibinden evvel açılan menfi tespit davasıdır. Asıl davada davacı tarafından verilen üç adet çekin, ileride mal alımına karşılık verildiği ileri sürülerek, davalıdan karşılıksız kalan çek bedelleri nedeniyle borçlu olmadığının tespiti ve cari hesapta kayıtlı alacağın davalıdan tahsili talep edilmektedir. İİK'nın 72/2 maddesi "borçlu icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir. İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde on beşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir."Bunun yanında menfi tespit davalarında ihtiyati tedbir koşulları değerlendirilirken İİK 72 maddesi yanında, HMK 389 vd. maddelerinin de göz önünde bulundurulması gerekir.
 HMK'nın 389. maddesi, "Mevcut durumda meydana gelebilecek bir değişme sebebiyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkansız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hallerinde uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." şeklindedir. Davacı vekili, cari hesap ekstresini ileri tarihli çek suretlerini ibraz ederek çeklerin ibrazında ödenmemesi ve icra takibine konu edilmemesi için ihtiyati tedbir talep etmektedir. Ne var ki çek bir borcun ödenmesi aracı olup, avans olarak verildiğine ilişkin yazılı belge sunulmadığından çeklerin karşılığında mal alınmadığından bedelsiz kaldığı yolundaki iddialar kapsamında yargılama yapılmasını gerektirmektedir. Açıklanan nedenlerle; davacının cari hesap ekstresi ve ileri tarihli çekler ibraz edilmesi ile yaklaşık ispatın sağlanmadığının kabulüne karar verilmesinde isabetsizlik olmayıp davacı vekilinin istinaf sebebi yerinde olmadığından istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbir talep eden davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031691600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının ödeme yaptığı iddiası ile sunmuş olduğu dekontların hiçbirinde müvekkilinin isminin olmadığını ve ödemelerin müvekkili şirkete yapılmadığını, ... isimli kişinin şirketiyle alakası olmadığını, şirketin müdürünün ... olduğunu, davacını ödeme yaptığını iddia ettiği 3.
 
@@ -121,6 +133,8 @@ Ankara 1. Asliye Ticaret Mahkemesi'nin 17/01/2024 tarihli 2023/400 Esas 2024/20 
 
 ## İstanbul BAM 14. HD 2024/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029393400)
+
 Bu delillere göre mahkemece davanın reddine karar verilmiş ve Dairemizce ilk derece mahkemesi kararının, davalının ticari defterlerinin incelenmesi için kaldırıldığı görülmüştür. İlk derece mahkemesince, davalının uyuşmazlık konusu dönemlere ilişkin ticari defterlerinin ibrazını istemiştir. Ancak bu defterlerin inceleme tarihi itibariyle saklama süresinin dolması nedeniyle ibraz edilmediği tespit edilerek, davacının alacağını kanıtlayamadığı kabul edilerek menfi tespit ve istirdat kararı verilmiştir. Dava konusu takip dosyasında takibe konu edilen bono, nakden düzenlenmiş olup, bonodan herhangi bir teminat kaydı bulunmamaktadır. İstinaf başvurusunda belirtildiği üzere, bononun teminat amacıyla verildiğini kanıtlama yükümlülüğü bononun borçlusundadır. Ancak, yapılan yargılama toplanan deliller, taraflar arasında düzenlenen garanti sözleşmesi birlikte değerlendirildiğinde dava konusu bononun 22.08.2007 tarihli makbuzla aynı tarihli garanti sözleşmesi kapsamında davacı tarafından düzenlenerek davalıya verildiği sabittir.
 Garanti sözleşmesinden kaynaklı olan borç asli bir borç olup, kefalet vb. sözleşmelerden farklı olarak, davalı ile dava dışı ... arasında yapılan distribütörlük sözleşmesi kapsamında doğacak her türlü borçtan garantörün sorumlu olduğu düzenlenmiştir. Dosyadaki bu açıklamalara göre garantörlük dava dışı şirketin borcu için vermiş ve garanti sözleşmesinde davalı satıcının muhasebe belgelerinin kesin delil oluşturacağı kabul edilmiştir. Diğer yandan bonodaki nakden kaydına rağmen bononun garanti sözleşmesi kapsamında verildiği açıklığa kavuştuğundan ihdas nedinin de tahlil edildiği anlaşılmıştır. Bu nedenle, gerek ihdas nedeninin tahlili ve gerekse garantörlük sözleşmesi kapsamında davacının üstlendiği dava dışı şirkete ait bir borcun bulunup bulunmadığının davalı tarafından kanıtlanması gerekir. Garantörlük sözleşmesinde de davalının defterleri münhasır delil olarak kabul edilmiştir. İlk derece mahkemesince verilen ilk karardan önce davalının bir kısım ticari defterleri incelenmiştir. Ancak dairemizin kaldırma ilamında tüm defterlerin ne şekilde incelenmesi gerektiği açıklanmıştır.
 
@@ -134,6 +148,8 @@ Mahkememiz ara kararı uyarınca davalı şirketin ticari defterlerinin incelenm
 
 ## Adana BAM 9. HD 2024/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025656100)
+
 Yerel mahkemece verilen karar ile;" davacı tarafından davalı aleyhine icra takibi yapılmış ve taraflar arasındaki sözlü anlaşma gereğince avans alacağı bulunduğu ileri sürülmüş ise de, davacı tarafça taraflar arasındaki hukuki ilişkiyi gösteren yazılı bir belge mevcut değildir, Bilirkişi ...'ın yöntemine uygun 03/12/2020 tarihli raporuna göre davacıya ait ticari defterlerde davacının davalıya borçlu gözüktüğü, ispat yükü kendisinde olan davacının iddiasını kendi ticari defterleri ile kanıtlayamamış olduğu, davalı şirketin ticari defterlerine göre davalının takip tarihi itibariyle davacıdan alacaklı gözüktüğü, taraf defterlerindeki borç ve alacakların mahsub edilmesi sonucunda davacı şirketin davalı şirketten alacaklı değil, davalı şirkete borçlu olduğunun tespit edildiği anlaşılmakla davanın reddine" şeklinde karar verilmiştir.
 
 DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
@@ -145,6 +161,8 @@ Sayılı dosya içerisinde bulunduğunun ve celp edilmesinin talep edildiği, ma
 dayanıldığı, ancak, mahkemece yemin hususunun hatırlatılmamasının istinaf sebebi olarak ileri sürülmediği, dolayısıyla ispat yükü kendisinde olan davacının iddiasını ispatlayamadığı anlaşıldığından, mahkemece, davanın reddine karar verilmiş olmasının usul ve yasaya uygun olduğu, davacı vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## Adana BAM 6. HD 2024/548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019256800)
 
 DAVACI VEKİLİ DAVA DİLEKÇESİNDE ÖZETLE: Davalı şirketin müvekkili aleyhine 22/02/2013 tarihli, ... nolu 43.900,00-TL bedelli faturaya dayanarak icra takibi başlattığını, usulsüz tebligat yaparak takibi kesinleştirdiğini, davacı müvekkili ile davalı arasında hukuki ilişki olmadığını, müvekkilinin davalı şirketten mal veya hizmet satın almadığını, davalının haksız kazanç sağlamak amacıyla fatura düzenleyip icra takibi başlattığını, müvekkilinin ticari defter kayıtlarında böyle bir fatura kaydı bulunmadığını, ispat yükünün davalıya ait olduğunu, davalının satım ilişkisi ve malın teslimini kanıtlaması gerektiğini, fatura düzenlenmesinin tek başına akdi ilişkiyi ispatlamayacağını, bu konuda emsal Yargıtay kararları olduğunu ileri sürerek müvekkili davacının ... ... İcra Müdürlüğünün .../...
 
@@ -179,6 +197,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 Davalı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 2016/1262 Esas - 2021/470 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010747700)
 
 …
 

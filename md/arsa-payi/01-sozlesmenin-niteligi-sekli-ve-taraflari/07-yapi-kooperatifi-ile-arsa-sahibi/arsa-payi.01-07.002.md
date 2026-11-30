@@ -212,7 +212,7 @@ Davalı yüklenici kooperatif vekili cevap dilekçesinde özetle; müvekkili koo
 
 …
 
-Davacılar vekili dava dilekçesinde özetle; davacılardan ... ve tüm davacıların müşterek murisi Ahmet YAZICI ile davalı S.S. Köy – Kent Toplu Konut Yapı kooperatifi arasında, Bursa,... İlçesi, ...Mah.
+Davacılar vekili dava dilekçesinde özetle; davacılardan ... ve tüm davacıların müşterek murisi ... ile davalı S.S. Köy – Kent Toplu Konut Yapı kooperatifi arasında, Bursa,... İlçesi, ...Mah.
 
 …
 

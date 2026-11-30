@@ -24,18 +24,26 @@ TBK 55’inci maddenin birinci fıkrasının ikinci cümlesinde ise tazminatın 
 
 ## Yargıtay HGK 2021/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720125800)
+
 2918 sayılı Karayolları Trafik Kanunu’nun (KTK) “Genel hükümlerin uygulanması” başlıklı 87. maddesinin 1. fıkrasında; “ Yaralanan veya ölen kişi, hatır için karşılıksız taşınmakta ise veya motorlu araç, yaralanan veya ölen kişiye hatır için karşılıksız verilmiş bulunuyorsa, işletenin veya araç işleticisinin bağlı olduğu teşebbüs sahibinin sorumluluğu ve motorlu aracın maliki ile işleteni arasındaki ilişkide araca gelen zararlardan dolayı sorumluluk, genel hükümlere tabidir.” şeklinde düzenleme bulunmaktadır. 14. Hatır için taşıma veya aracın hatır için verilmesinin söz konusu olması için, işleten ya da teşebbüs sahibinin, taşımak için araca aldığı yolcudan ya da arabasını verdiği kişiden ya hiçbir karşı edim almamış olması ya da alsa bile bunun önemsiz olması gerekir. Araçta hatır için taşıma veya aracın hatır için verilmesi, başkasına kolaylık gösterme, iyilik etme düşüncesine dayanmaktadır. Araçta hatır için taşıma veya aracı hatır için verme, münhasıran ya da büyük oranda taşınan ya da verilen kişinin menfaatine olmalıdır.
 Hatır taşımasının veya aracın hatır için verilmesinin tazminattan indirim sebebi sayılmasının nedeni, hakkaniyet düşüncesine dayandığından, böyle bir durumda işleteni zararın tamamından sorumlu tutmak, adalet duygusuna aykırı düşecektir (Eren, Fikret: Borçlar Hukuku Genel Hükümler, Ankara 2018, s. 733 vd.).
 
 ## Yargıtay HGK 2016/326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232623400)
+
 Davacı, davalının sürücüsü olduğu araca ücret karşılığı binmiş bir yolcu olmayıp sırf hatır için taşınmıştır. Hatır taşımacılığında yalnızca yolcunun yararının bulunduğu ve taşıyanın karşılıksız olarak onu taşıdığı gözetilerek Borçlar Kanunu’nun 43. maddesi gereğince zararın bir bölümünün tazminat alacaklısının üzerinde bırakılması gerekir. Davacı, kazanın hatır taşıması sırasında meydana geldiğini kabul etmiş ve hesaplanan tazminat tutarına göre hatır taşımasını gözeterek istemini 450.000,00 TL ye ıslah ettiğini bildirmiştir.
 
 ## Yargıtay HGK 2010/161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76734800)
+
 Bu kapsamda; zararlı sonuç doğuran olayın, failin, zarar gören yararına bir davranışta (hatır işinde) bulunduğu sırada meydana gelmesi de gösterilebilir. Gerçekten de zarar, zarar verenin hiçbir karşılık almadan, zarar gören yararına yaptığı bir iş, bir eylem sonucunda meydana gelmişse, hâkim, olayın bu oluş tarzını da gözeterek tazminattan indirim yapabilecektir. Hatır işleri ve bu arada özellikle de hatır taşımacılığı, bir indirim sebebi olarak 2918 sayılı Karayolları Trafik Yasasının 87/1.maddesinde hükme bağlanmıştır. Hatır için taşımada salt yolcunun yararı bulunduğu açıktır. Buradaki amaç, olayın özelliklerine göre hakkaniyete uygun bir sonuca ulaşmaktır.
 
 ## Yargıtay 10. HD 2014/8404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100953500)
 
 Öğretide hatır taşıması konusunda bir kavram birliği olmadığı gözlemlenmekte, ancak "hatır için ücretsiz taşıma" ve "aracı hatır için ücretsiz kullandırma" tanımlamalarının benimsendiği görülmektedir.(BİLGE, Emin M.“Hatır İçin Taşınanın Uğradığı Zararların Trafik Sigortası Kapsamında Olup Olmadığı Sorunu ve Yargıtay Uygulaması”, EHFD 2001, C.V, S.1-4, s. 331-347.) 2918 sayılı Karayolları Trafik Kanununun “Genel hükümlerin uygulanması” başlığını taşıyan 87. maddesinde; yaralanan veya ölen kişi, hatır için karşılıksız taşınmakta veya motorlu araç, yaralanan veya ölen kişiye hatır için karşılıksız verilmiş bulunuyorsa, işletenin veya araç işleticisinin bağlı olduğu teşebbüs sahibinin sorumluluğunun, genel hükümlere tabi olacağı belirtilmiş olup, hatır taşımasında araç sahibini borç altına sokmaya matuf bir irade mevcut olmadığı için bu taşımalarda ne bir taşıma sözleşmesi ne de başka bir akit vücut bulur.
 Hatır taşımacılığında yalnız yolcunun yararı söz konusu olduğu ve araç sahibi ivazsız bir şekilde hareket ettiği cihetle bu gibi hallerde 818 sayılı Borçlar Kanunu’nun 43-44. maddeleri (6098 Sayılı Türk Borçlar Kanununun 51-52. maddeleri ) uyarınca uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay içtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır. Hakim, hatır taşımacılığının sabit olması halinde, tazminattan mutlaka belli bir oranda indirim yapma zorunda değilse de; bunun dahi gerekçesini kararında tartışması ve nedenlerini göstermesi gerekir.

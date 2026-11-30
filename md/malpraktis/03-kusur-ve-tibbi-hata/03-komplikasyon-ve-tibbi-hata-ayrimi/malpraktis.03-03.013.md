@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/2336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089264800)
+
 Davacı vekili; müvekkilinine davalı doktor tarafından böbrek taşının lazerle kırılması ameliyatı yapıldığını, lazer dışarıya çekilirken takılıp mesaneyi yırtması sonucunda açık ameliyata dönüldüğünü, devam eden süreçte müvekkilinin davalı tarafından 3 kez ameliyat edildiğini ve davalı hastane tarafından tedavinin devamı için devlet hastanesi doktoruna yönlendirilmek istendiğini, davalıların hatalı ve kusurlu eylemleri nedeni ile çok sıkıntılı aylar geçirdiğini ve zarara uğradığını belirterek şimdilik 10.000,00 TL maddi ve 200,000 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -34,6 +36,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/2216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088884600)
+
 Davacı vekili; müvekkilinin, davalı şirkete ait ...
 
 …
@@ -45,6 +49,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095527500)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile göğüs protezi yapılması için görüştüğünü, tıbbi durumunun müsait olduğunun belirtilmesi üzerine, 20.01.2016 tarihinde yapılan operasyon sonucu takılan protezlerde sıvı birikmesi oluştuğunu, doktor tarafından protezlerin çıkarılıp temizlenip tekrar takılması gerektiğini söylemesi üzerine ikinci kere operasyon yapıldığını ve bu operasyon sonucunda da göğüslerinde sıvı biriktiğini, yaralar çıktığını ve dikişlerinin açıldığını, bunun üzerine protezlerin çıkarıldığını, davacının başına gelen olumsuzlukların davalı doktorun tıbbi hata ve ihmallerinin yanı sıra davalı hastanenin ameliyathanesinden mikrop kapılmasından ve hastanenin usulsüz işlemler yapmasından kaynaklandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkilinin yapmış olduğu tedavi giderleri için 100,00 TL, müvekkilinin bedensel bütünlüğünün zarara uğraması sebebiyle çalışma gücünün kalıcı olarak azalmasından dolayı 100,00 TL ve müvekkilinin tedavi gördüğü süreçte tespit edilecek tedavi süresine göre tam malul sayılacağı süre için 100,00 TL olmak üzere toplam 300,00 TL tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalılardan müştereken ve müteselsilen tahsiline, müvekkilinin başarısız geçen operasyon için davalı doktora ödediği 3.000,00 TL bedelin ve 2.000,00 TL protez bedelinin 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, müvekkilinin 1. operasyon ve 2. operasyon için ödediği toplam 2.100,00 TL'nın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline, 125.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, 75.000,00 TL manevi tazminatın 21.01.2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...Ş.'den tahsiline karar verilmesini talep ve dava etmiştir.
@@ -66,6 +72,8 @@ Aldırılan uzman heyet raporlarına göre davalıların yapılan operasyonda s�
 
 ## Yargıtay 3. HD 2024/1822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087053600)
+
 Davacı vekili; müvekkilinin 06.07.2004 tarihinde davalı şirkete ait sağlık kuruluşunda, diğer davalı doktor tarafından muayene edildiğini, kendisine göz içi lens operasyonu tavsiye edildiğini, davalı doktorun televizyonlardaki programları ve muayene sırasında son teknoloji, gözüne en uygun lens takılacağı beyanı üzerine operasyonda davalı doktoru tercih ettiğini, 09.07.2004 tarihinde, müvekkiline göz içi lens operasyonu yapıldığını, operasyondan kısa bir süre sonra opere edilen gözünde kanamalar geliştiğini, bu gözün giderek küçülerek diğer gözü ile boyut bakımından farklılıklar oluştuğunu, yine, operasyondan kısa bir süre sonra, müvekkilinin bu gözünün yansımalı bir şekilde görmeye başladığını, Hollanda'da bulunan ...
 
 …
@@ -74,13 +82,15 @@ Davalılar vekili; davaya bakmakla Ticaret Mahkemelerinin görevli olmadığın�
 
 …
 
-Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesine ve kararda belirtilen gerekçelere göre, Mahkemece hükme esas alınan raporların taraf, mahkeme ve Yargıtay denetimine elverişli olduğu, davalı hastane ve hastanede görevli davalı doktora kusur atfedilmediği, davacı hastanın müdahalenin Uzman Dr. Nur Özler tarafından gerçekleştirileceği ve operasyonun komplikasyonları konusunda muvafakatname imzaladığı anlaşılmakla, davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın onanmasına karar verilmiştir.
+Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesine ve kararda belirtilen gerekçelere göre, Mahkemece hükme esas alınan raporların taraf, mahkeme ve Yargıtay denetimine elverişli olduğu, davalı hastane ve hastanede görevli davalı doktora kusur atfedilmediği, davacı hastanın müdahalenin Uzman Dr. ... tarafından gerçekleştirileceği ve operasyonun komplikasyonları konusunda muvafakatname imzaladığı anlaşılmakla, davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın onanmasına karar verilmiştir.
 
 …
 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094687300)
 
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -104,6 +114,8 @@ Davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı y
 
 ## Yargıtay 3. HD 2024/1615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086540900)
+
 Davacı vekili; müvekkilinin 02.07.2018 tarihinde sağ gözündeki bulanıklık nedeniyle davalı şirketin işlettiği özel hastaneye başvurduğunu ve kendisi ile diğer davalı olan doktorun ilgilendiğini, yapılan muayene neticesinde ameliyat önerildiğini, 04.07.2020 tarihinde müvekkilinin ameliyata alındığını, ameliyat sonrasında müvekkilinin sağ gözünün işlevsiz hale geldiğini, müvekkiline davalı hastane tarafından aydınlatma yükümlülüğünün yeteri kadar yerine getirilmediğini, müvekkilinin maddi ve manevi yönünden zor bir süreç geçirdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL maddi, 150.000,00 TL manevi tazminat taleplerinin kabulüne karar verilmesini istemiştir.
 
 …
@@ -120,6 +132,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060976100)
+
 Davalılar vekili; davalı doktorun uygulanan tıbbi müdahalelerde gerekli özeni ve dikkati göstererek hekimlik ilkelerine, hasta haklarına, tıbbi standart ve etik kurallar ile ilgili mevzuata uygun olarak işlemler yaptığını, özen yükümlülüğüne aykırı davranıldığı iddiasının kabul edilemeyeceğini, tıbbi hata içerdiği iddia edilen müdahalede kasıt ya da ihmal derecesinde bir kusur bulunmadığını, hasta ve yakınlarının aydınlatıldığını, tedavi sürecinin detaylı anlatıldığını, yazılı onam alındığını, iddia edilen hususların ameliyatla ilgisi bulunmadığını, sıvı birikmesinin komplikasyondan kaynaklandığını ve başarılı bir şekilde tedavi edildiğini savunarak davanın reddini istemiştir.
 
 …
@@ -135,6 +149,8 @@ Bölge Adliye Mahkemesince, uyuşmazlığa uygulanması gereken hukuk kuralları
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021514600)
 
 3\.
 
@@ -153,6 +169,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/1168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033890800)
+
 Davacı; 5 yıl önce...Hastanesinde diz kapağından ameliyat olduğunu, kendisini ameliyat eden doktorun "..." isminde bir doktor olduğunu, savcılık kanalıyla şikayetçi olduğunu, yanlış müdahaleden dolayı çalışamadığını ve rahatsızlığının ileri düzeyde olduğunu, ameliyattan sonra doktorun durumu fark ettiğini, buna rağmen herhangi bir tedavi yapmadığını, bu nedenlerle 500.000 TL maddi 500.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -169,6 +187,8 @@ aykırı olup kararın bu nedenle bozulmasına karar verilmiştir.
 İlk Derece Mahkemesi kararının yukarıda yazılı gerekçeyle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108390700)
 
 Davalı vekili cevap dilekçesinde; davacının sağlık sigorta poliçesi ile müvekkili sigorta şirketinde sigortalı olduğunu, dava konusu taleplerin doğum giderleri kapsamında yer aldığını ve doğum teminatının tükendiğini ve Özel Şartlar C.l maddesi uyarınca doğum teminatı dışında diğer teminatlardan yararlandırılmayacağından teminat dışı olduğunu, davacının mesane yer değişmesinin bağımsız bir hastalık olduğuna dair iddialarının tek yanlı olup maddi dayanaktan yoksun ve davacının mesanesinde meydana gelen rahatsızlığın kendi beyanlarından anlaşıldığı üzere tamamen gebelik kaynaklı olduğunu, Özel Şartların C.l maddesinin, "Teminatın Kapsamı" başlıklı paragrafta, doğum giderleri teminatına gebelik ve doğumun neden olduğu rahatsızlıklara ilişkin giderlerin dahil olacağı hususunun açıkça belirtilmiş olduğunu, davacının gebeliği ile mesane rahatsızlığı arasında illiyet bağı bulunduğundan ve davacı gebe kalmasaydı mesane rahatsızlığının ortaya çıkmayacağını, davacının yaptığı giderlerin tamamen gebelikten kaynaklı bir hastalık nedeniyle ve teminat dışı olduğunu, yapılacak bilirkişi incelemesi ile ortaya çıkacağı gibi mesanenin kesilerek uterusa ulaşılmasının olağan bir işlem olmadığını,
 meydana gelen bu durumun sezaryen ameliyatının komplikasyonu olduğunu, açıklanan nedenle mesanede yapılan işlemin doğumdan ayrı kabul edilemeyeceğini, sezeryan işleminin açık olarak komplikasyonu olduğunu ve aynı teminat içinde değerlendirilmesi gerektiğini, dava konusu talepler doğum teminatında yer aldığından ve diğer teminatlar bakımından teminat dışı olduğundan davanın reddini savunmuştur.
@@ -187,6 +207,8 @@ Dosya kapsamında alınan bilirkişi raporunda davacıda meydana gelen mesane r�
 
 ## Yargıtay 3. HD 2024/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032213800)
+
 Davacı vekili; müvekkilinin sağlık sorunları nedeniyle...Hastanesinde 12.03.2017 tarihinde yatışının yapılarak operasyona alındığını, müvekkiline operasyon öncesi bilgi verildiğinde "operasyonun yaklaşık yarım saat süreceği ve aynı gün taburcu edilerek evine gidebileceğinin" aktarıldığını, buna rağmen müvekkilinin katıldığı operasyonun yaklaşık 5 saat kadar sürdüğünü ve 21.03.2017 tarihine kadar hastanede kaldığını, devam eden süreçte müvekkilinin beklenilen iyileşmeyi göremediğini, operasyon geçirmeden önceki halinden daha zor zamanlar yaşadığını, rahatsızlığının operasyon öncesinden daha ağır olması sebebiyle başkaca doktorlara muayene olduğunu, muayene olduğu diğer bir doktorun müvekkilinin geçirdiği ameliyatın hatalı olduğu, uygulanan tekniğin yaklaşık 30 yıl öncesine ait bir teknik olduğu, ayrıca fıtığın tam temizlenmediği, temizleme işlemi yapılırken kas dokusunda hatalı kesik oluşturulduğu bilgisini verdiğini, bunun üzerine müvekkilinin ...Hastanesinde yeniden bir operasyon geçirdiğini, hastane yönetiminin ikinci bir ameliyat ile durumu toparlamak için teklif önerdiğini fakat müvekkilinin ilk operasyonda gerçekleşen hatalar nedeni ile hastaneye güvenmediğinden bu teklifi
 reddettiğini, müvekkilinin haksız eyleme maruz kaldığını belirterek, 200.000,00 TL maddi, 200.000,00 TL manevi tazminatın davalılardan tahsilini istemiştir.
 
@@ -204,6 +226,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015236800)
+
 Davacı vekili, müvekkilinin böbrek rahatsızlığı nedeniyle davalı hastaneye başvurduğunu, diğer davalı doktor tarafından ameliyat edilmesi gerektiğinin söylendiğini, ilk ameliyata girdiğini ancak davalı doktorun babasının rahatsızlandığını duyduğundan kendisini ameliyat masasında bırakıp gittiğini, ikinci ameliyatta ise davalı doktorun bir süre uğraştıktan sonra taşları kıramadığını söyleyerek 1 hafta sonra gelmesini istediğini, üçüncü ameliyata girdiğini, bu sefer taşların kırıldığı söylenerek taburcu edildiğini, ancak gece rahatsızlanarak devlet hastanesine gittiğini, burada böbreğine tüp veya tel olabilecek yabancı bir cismin takılı olduğunun söylendiğini, kendisine tüp takılacağı yönünde bilgi verilmediğini, 15 gün sonra tüpün çıkartıldığını, sancılarının devam etmesi üzerine......, Üniversitesi Hastanesine gittiğini ve burada kendisine böbrek ve idrar bağlantı noktasında delik olduğu, kan ve idrarın birbirine karıştığının söylenerek bu nedenle sol böbreğinin alındığını, davalı doktorun tedavisinde gerekli özen ve itinayı göstermediğini, bu nedenle maddi ve manevi zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi ve 100.000,00 TL
 manevi tazminatın böbreğinin alındığı 19.04.2011 tarihinden itibaren yasal faizi ile birlikte davalılardan tahsilini talep etmiştir.
 
@@ -220,6 +244,8 @@ Elazığ 3. Asliye Hukuk Mahkemesinin 28.04.2015 tarihli ve 2011/299 E., 2015/15
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017882200)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 

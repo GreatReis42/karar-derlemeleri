@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208441900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin bir dönem yetkilisi olduğu ... Akaryakıt şirketinin ... kredi borcuna kefaleti nedeniyle aleyhine ... İcra Müdürlüğünün 2008/5475 esas sayılı dosyasında 357.193,18.TL asıl alacak tutarlı icra takibi açıldığını, Davalı ... ile ... lehine teminat mektubu/işyeri kredisi vs vermek için 17/05/2006 tarihli kredi sözleşmesi akdettiğini, ... şirketinin resen sicilden terkin edildiğini, davalı ...'ın diğer davalı ... şirketine alacağın devri sözleşmesi ile borçluları ...
 
 …
@@ -86,6 +88,8 @@ AŞ'nin cari hesap borcunun tahsil edildiği, buna rağmen davacının rehnin pa
 
 ## Adana BAM 14. HD 2026/1041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209048600)
+
 Davacı vekili dava dilekçesinde özetle; alacaklı ... Bankası'na ... firmasının borcu yüzünden müvekkiline İcra İflas Yasası 89/1-2-3 maddeleri uyarınca müzekkereler gönderildiğini ancak müvekkilinin her ne kadar bu yazıları kendisine gönderip itiraz talebinde bulunmasını istemiş ise de hukuk bürosunda yaşanan bir takım sağlık sorunları yüzünden bu haciz ihbarnamelerinde zamanında itiraz edilmediğini, müvekkili firmanın ne ... firmasına ne de ...'e herhangi bir borcunun bulunmadığını, davacı müvekkilinin şu an için teminat verecek maddi imkanının bulunmadığını, bunun yanı sıra müvekkilinin ticaret yaptığı nakil vasıtalarının haciz altında olduğunu, bu durum ... plakalı nakil vasıtasında yakalama ve haciz bulunduğunu, haksız hacizlerin kaldırılmasını, asıl borçlu ... firmasına herhangi bir borcu olmayan müvekkilinin ...
 
 …
@@ -101,6 +105,8 @@ Genel kredi sözleşmesinin "Müteselsil Kefalet" başlıklı 33. maddesinde, da
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208429100)
 
 Davalı vekili istinaf dilekçesine karşı sunduğu cevap dilekçesinde özetle ; Davacı ... müvekkil bankaya borçlu olduğunu, yerel mahkemece de bu husus sabit olduğunu, davacının menfi tespit davası Kayseri 2.Asliye Ticaret Mahkemesi 2023/172 Esas sayılı dosyası ile görülmüş menfi tespit davası daha önce Kayseri 2.Asliye Ticaret Mahkemesi 2022/343 Esas 2022/860 Karar numarası ile şu gerekçe ile yine reddedildiğini, Kayseri 2.Asliye Ticaret Mahkemesi 2023/172 Esas sayılı dosyası ile de yukarda belirtilen ilamda dikkate alınarak davacının senedin kefalet nedeni ile verildiğini ve senet nedeni ile borçlu olmadığını yazılı delil ile ispat edemediği anlaşılarak esas dosya yönünden DAVANIN REDDİNE karar verildiğini, davacının müvekkil bankaya karşı menfi tespit davası açmakta herhangi bir hukuki yararı bulunmamakta olup kambiyo senedinden kaynaklı borçlu olmadığını işbu davada ispat edemediği ortada olduğunu, diğer davalı borçlu ...'a birden çok banka ürünü kullandırmış ve buna ilişkin sözleşmeler imzalanmış ;davalı / borçlu ... tarafından müvekkil bankaya olan borçlarına karşılık düzenleyeni ... ve ...
 
@@ -164,6 +170,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğ
 
 ## Adana BAM 9. HD 2026/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207593900)
+
 Davalı vekili cevap dilekçesinde özetle, müvekkilinin "Alacağın Devri Sözleşmesi" ile .... İcra Müdürlüğü'nün ...
 
 …
@@ -180,6 +188,8 @@ Somut olayda, takibe dayanak teşkil eden ve dava dışı temlik eden banka ile 
 (Dörtyüzbin Türk Lirasına) kadar sınırsız süre ile iş bu genel kredi sözleşmesindeki hükümler çerçevesinde müteselsil kefil sıfatıyla sorumlu olmayı kabul ve taahhüt ediyorum ...” açıklamalarının altında davacının imzası bulunsa da, TBK'nun 583. maddesi dikkate alındığında, sözleşmede kefalet tarihi açıkça belirtilmediğinden, kefaletin geçerli olmayacağı, bu eksikliğin ispat değil, geçerlilik şartı olduğu, tüm bu nedenlerle, davacının, takibe dayanak teşkil eden sözleşmelerden kaynaklanan borçtan dolayı davalıya karşı sorumluluğu bulunmadığı, İİK’nın 72/5. maddesinde, menfi tespit davasının davacı lehine sonuçlanması üzerine, takibin haksız ve kötü niyetli olması halinde davacı lehine kötü niyet tazminatına hükmedileceğinin düzenlendiği, somut olayda davalının kötü niyetli olduğunun ispat edilemediği, bu nedenlerle ilk derece mahkemesince davanın kabulü ile Davacı-borçlunun .... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasından dolayı davalı-alacaklıya borçlu olmadığının tespitine, karar verilmesi gerekirken yazılı şekilde kısmen kabulüne karar verilmesi doğru olmamış, davacı vekilinin istinaf başvurusunun bu sebeplerle kabulüne karar vermek gerekmiştir.
 
 ## Adana BAM 9. HD 2026/881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207446800)
 
 Davacı vekili dava dilekçesinde özetle; davalı .... ve ... ... arasında ... tarihinde imzalanmış olan Genel Kredi Sözleşmesini müvekkili ...'nün müteselsil kefil olarak imzaladığını, sözkonusu sözleşmelere istinaden şirket lehine krediler tesis edildiğini, ancak tesis edilen kredilere ilişkin geri ödemelerin yapılmaması nedeniyle davalı bankanın ... Noterliği'nden keşide ettiği ... tarih ve ... yevmiye numaralı ihtarnameyle ... ... ve kefil olan müvekkilini ihtar edildiğini, ihtarnameye rağmen borçların ödenmemesi üzerine ... İcra Müdürlüğü'nün ...
 

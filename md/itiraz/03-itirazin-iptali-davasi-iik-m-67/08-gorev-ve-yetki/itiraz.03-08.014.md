@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898282000)
+
 6100 sayılı HMK'nın 114. maddesinde dava şartları düzenlenmiş olup, 114/2'ye göre diğer kanunlarda yer alan dava şartlarına ilişkin hükümlerin saklı olduğu, 115. maddesine göre, mahkeme dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağı, tarafların da dava şartı noksanlığını her zaman ileri sürebileceği belirtilmiştir. Somut olayda; çekten kaynaklanan borcun alacaklısı; borçlunun yerleşim yerinde, birden fazla borçlu bulunması halinde borçlulardan birinin yerleşim yerinde, çekin keşide yerinde, muhatap banka şubesinin bulunduğu yerde icra takibi başlatabilir ancak, muhatap bankaya ibraz edilen ve karşılıksız kalan çeke dayalı borç, bu şekilde aranması tüketildikten sonra götürülecek borç niteliği kazanır ve HMK’nın 10. maddesi gereğince ifa yeri olarak 6098 sayılı TBK’nın 89. maddesinde belirtilen alacaklının yerleşim yeri mahkemesi de yetkili mahkeme haline gelir. Alacaklı ...
 A.Ş.'nin adresinin Ankara olduğu, borçluların adresinin Ankara olduğu, Ankara İcra Müdürlüğü'nün yetkili olduğu yetkisiz Küçükçekmece İcra Müdürlüğü'nde takip başlatıldığı, borçlular tarafından süresi içinde icra dosyasına yetki itirazında bulunulduğu, itirazın iptali davasında yetkili mahkeme Ankara ATM olduğu anlaşılmakla mahkemece yetkisizlik kararı verilmesi isabetlidir. Ayrıca yetkisizlik kararında vekalet ücretine hükmedilemez. Mahkemenin değerlendirmesi hukuken yerinde olduğundan Davacı vekilinin ve Davalı vekilinin istinaf başvurusunun ayrı ayrı 6100 sayılı HMK 353/1-b-1 maddesi gereğince ayrı ayrı esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -30,6 +32,8 @@ A.Ş.'nin adresinin Ankara olduğu, borçluların adresinin Ankara olduğu, Anka
 115\. maddesine göre, mahkeme dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağı, tarafların da dava şartı noksanlığını her zaman ileri sürebileceği belirtilmiştir. Somut olayda çekten kaynaklanan borcun alacaklısı borçlunun yerleşim yerinde, birden fazla borçlu bulunması halinde, borçlulardan birinin yerleşim yerinde, çekin keşide yerinde, muhatap banka şubesinin bulunduğu yerde icra takibi başlatabilir. Alacaklının ve borçluların adresinin Ankara olduğu, Ankara İcra Müdürlüğü'nün yetkili olduğu, yetkisiz Küçükçekmece İcra Müdürlüğü'nde takip başlatıldığı, borçlular tarafından yasal süresi içinde icra dosyasına yetki itirazında bulunulduğu, itirazın iptali davasının HMK 114/2'ye göre dava şartlarından birisinin de yetkili icra dairesinde takip başlatılması olup, yetkili icra dairesinde takip başlatılmadığından ve bu husus HMK 114/2'ye göre dava şartı olduğundan, mahkemece öncelikle dava şartının re'sen incelenerek davanın dava şartı yokluğundan usulden reddine karar verilmesi gerekirken yetkisizlik kararı verilmesi yerinde değildir. Davalıların istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına …
 
 ## Kayseri BAM 1. HD 2023/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870563300)
 
 …
 
@@ -42,6 +46,8 @@ Her iki dava dosyasının dava dilekçelerinin incelenmesinde, uyuşmazlıkları
 Şti tarafından açılan takibin faturaya dayandığından bahisle tefrik kararı verilerek görevsizlik kararı verilmiş ise de; merci tayinine konu işbu uyuşmazlık ile ... tarafından açılan ve bonodan kaynaklanan menfi tespite ilişkin uyuşmazlığın bir bütün halinde değerlendirilmesi gerektiği, kaldı ki ... tarafından fatura bedellerine karşılık bono tanzim edildiği de iddia olunduğuna göre, dava dosyaları arasında fiili ve hukuki bağlantı bulunduğu, bu nedenle eldeki uyuşmazlığın Asliye Ticaret Mahkemesinde görülmesi gerektiği açıktır. Şu halde, davaya bakmakla görevli ve yetkili mahkemenin Kayseri 2.Asliye Ticaret Mahkemesi olduğu anlaşıldığından 6100 sayılı HMK'nın 21, 22 ve 23. maddeleri gereğince Kayseri 2.Asliye Ticaret Mahkemesinin yargı yeri olarak belirlenmesine ve dosyanın yargı yeri olarak belirlenen mahkemeye gönderilmesine karar verilerek aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 6. HD 2022/4134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836271400)
 
 Davalı, davacının ... oluşumunu içeren ...Belediyesi ...Şirketi ve ...Şti tarafından birlikte açılması gerektiğini, her iki şirketin birlikte bir adi şirket oluşturduğunu, mecburi dava arkadaşı olduğunu, HMK m. 60 gereğince dava arkadaşlığının zorunlu olarak birlikte yürütülmesi gerektiğini, sözleşmenin 7 / b maddesindeki alacak taleplerinin doğmadığını, davacının öncelikle kendi edimlerini yerine getirmesi gerektiğini, belirterek davanın reddini savunmuştur.
 
@@ -58,6 +64,8 @@ Kira sözleşmesinden kaynaklanan tüm uyuşmazlıklarda HMK 4/1-a maddesi gere�
 
 ## İzmir BAM 21. HD 2022/1807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804075600)
+
 Dava, elektrik aboneliği sözleşmesinden kaynaklanan alacağın tahsili amacıyla girişilen takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -72,6 +80,8 @@ Diğer taraftan davacının şirket merkezinin "İzmir"de bulunduğu, davalını
 Davacının İzmir 3. Asliye Ticaret Mahkemesinin 14/06/2022 tarih ve 2022/245 Esas ve 2022/492 Karar sayılı kararına yönelik istinaf başvurusunun, HMK'nin 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855435400)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında "..." limited şirketinin esas sermayesindeki payın alım satımına ilişkin olarak ön sözleşme imzalandığını, müvekkilinin toplam %62,5 hissesinin 358.000,00 ABD Doları karşılığında satılmasının kararlaştırıldığını, düzenlenen ödeme planına göre olmasa da peşinat dahil 288.888,00 ABD Doları ödeme yapıldığını, bakiye 70.000,00 ABD Dolarının ödenmemesi üzerine alıcı davalı ...'a ihtar gönderildiğini, son olarak arabulucuya başvurulduğunu ancak anlaşmaya varılamadığını, ödenmeyen hisse devir bedelinin tahsili için başlatılan ilamsız icra takibine haksız itiraz edildiğini ileri sürerek itirazın iptaline, takibin devamına, %20 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -91,6 +101,8 @@ Diğer taraftan 5718 sayılı MÖHUK'un 40. maddesinde; Türk mahkemelerinin mil
 Özel hukuk tüzel kişilerinin, ortaklık veya üyelik ilişkileriyle sınırlı olmak kaydıyla, bir ortağına veya üyesine karşı veya bir ortağın yahut üyenin bu sıfatla diğerlerine karşı açacakları davalar için, ilgili tüzel kişinin merkezinin bulunduğu yer mahkemesinin kesin yetkili olduğu düzenlemesi ile birlikte somut olay değerlendirildiğinde; davacı ile davalının ortağı bulundukları "..." Limited Şirketi'nin Ukrayna'da kurulduğu, şirket merkezinin Ukrayna'nın Kiev kenti olduğu, ilk derece mahkemesinin gerekçesinde belirtildiği üzere taraflar arasındaki hisse devir ön sözleşmesine göre davalıya devrolunan limited şirket ortaklığı sebebiyle bakiye hisse devir bedelinin tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali istemiyle açılan davacının ve davalının limited şirket ortağı olduğu işbu davada 6100 sayılı HMK'nın 14/2.maddesi gereğince kesin yetki söz konusu olduğundan 5718 sayılı MÖHUK'un 40.maddesi ile 6100 sayılı HMK'nın 14/2. ve 18.maddeleri gereğince yetkili mahkemenin şirketin merkezinin bulunduğu Ukrayna'nın Kiev kenti olduğundan bahisle verilen dava şartı yokluğundan davanın reddi bir isabetsizlik bulunmamaktadır.
 
 ## İzmir BAM 17. HD 2022/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800535000)
 
 Davalı vekili cevap dilekçesinde özetle; davalının simsar olduğu, görevli mahkemenin tüketici mahkemesi olduğu, icra daireleri yetkili olmadığı gibi mahkemeninde yetkili olmadığı, davalının davacı ile dava dışı .... arasındaki satış ilişkisinde simsarlık yaptığı, davacının iddialarının gerçek dışı olduğu, söz konusu makinelerin davacıya teslim edildiği, tarafların faturayı aşan kısmın davalı üzerinden gönderilmesini kararlaştırdıkları, bu nedenle davacı tarafından davalıya gönderilen 53.800,00 TL den simsarlık ücreti mahsup edildikten sonra bakiye 37.500,00 TL'nin dava dışı satıcı .... 'ye gönderildiği, davacının kötüniyetli olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -135,6 +147,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 17. HD 2022/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733103300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, kooperatif yönetim kuruluna arsa sahiplerine ödeme yapma yetkisi veren genel kurul kararının bağlayıcı olduğu, kooperatifin bu genel kurul kararına istinaden davalılardan olan alacağını davacıya temlik ettiği, kooperatifin borcunun 1.183.593,00 TL olduğu halde fazla hesaplandığı ve buna göre her bir üyenin borcunun 5.717,84 olması gerektiği, temlik tarihinden takip tarihine kadar alacağa faiz işletilmesi gerektiği gerekçesiyle asıl ve birleşen davanın kısmen kabulü ile asıl ve birleşen davada takibin 5.717,84 TL asıl alacak ve 84,34 TL işlemiş faiz yönünden iptali ile takibin devamına, davacının icra tazminatı talebinin reddine karar karar verilmiştir.
 
 …
@@ -145,6 +159,8 @@ Dosya kapsamından, dava dışı kooperatifin 11/11/2012 tarihli 2012 yılı ola
 Yine aynı nedene dayalı olarak başka bir ortak hakkında açılan uyuşmazlığa ilişkin Yargıtay 23 HD'nin 2015/8206 Esas, 2017/2325 Karar sayılı kararında belirtildiği üzere genel kurul kararının iptaline ilişkin herhangi bir iddia ve ispat mevcut olmadığı için verilen bu yetkiye istinaden yapılan temliklerin de geçersizliğinden bahsedilemez. Geçerli bir yetkiye dayanarak verilen temlik geçerli olduğundan, mahkemece davalıların takibe itirazının 5.717,84 TL asıl alacak yönünden iptaline karar verilmesinde isabetsizlik bulunmamaktadır. Diğer taraftan alacağın genel kurul kararı ile doğduğu gözetildiğinde, davalının işlemiş faize itirazı da yerinde görülmemiştir. Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davalı vekilinin asıl ve birleşen dava yönünden istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 53. HD 2022/145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821551100)
 
 Tanıtım Filmi Sözleşmesi imza edildiği ve sözleşmenin konusunun tanıtım filmi amacıyla çekimlerin yapılması, kurgulanması, after efektleri, renk değişim işlemlerinin yapılması, Türkçe ve İngilizce seslendirmesi ve bitmiş filmin teslimi şeklinde eser sözleşmesi niteliğinde olduğu, sözleşmede işin bitiş tarihinin 21.05.2017, işin bedeli olarak 18.000 TL + KDV olarak kararlaştırıldığı, alınan bilirkişi raporları içeriğine göre davacının işletme defteri tuttuğu ve takibe dayanak faturaların defterlerine işlendiği, davalının ise bilanço usulüne uygun defter tuttuğu ve faturaların davalının ticari defterlerine işlenmediği gibi BA formlarında da kayıt bulunmadığı, teknik değerlendirmede wetransfer yöntemi ile davalıya gönderilen film çekimlerinin davacı tarafından işin bitiş tarihinden önce sisteme yüklendiği, her ne kadar davalı taraf sözleşme bitiş süresinden önce gönderimin yapılmadığını belirtmiş ise de upload yani sisteme yükleme süresi dikkate alındığında davacının süresinden önce iletileri sisteme yüklediği, ilgili linkler üzerinden davalının söz konusu gönderileri aldığı, bu süreçte davalı ile teknik bilgilerin paylaşıldığı bununla beraber ...com/... ve ...com/... linkleri
 üzerinden videoların Türkçe ve İngilizce seslendirmelerini içerir kayıtlarına ulaşıldığı ve ilgili şifre ile davalı tarafından erişimlerinin sağlandığı, ayrıca ihtarnamede belirtilen kargo takip numarasına göre fatura teslimin de 19.06.2017’de gerçekleştirildiği, davacı tarafça sözleşmede kararlaştırılan tanıtım filminin hazırlanmış olduğu ve sektörel-teknolojik gelişmeler gözetildiğinde online olarak da işin bitiş tarihi olan 21.05.2017 tarihinden önce davalı tarafa teslim edildiği ve davalının B.A.E./Dubai'de gerçekleşen Index 2017 27. Uluslararası Dizayn Fuarına katılımcı olarak iştirak ettiği hususu da birlikte değerlendirildiğinde davacının sözleşme ile üstlendiği edimi yerine getirdiği ve sözleşme bedeline hak kazandığı gerekçesi ile; Davanın kabulü ile İstanbul Anadolu ...

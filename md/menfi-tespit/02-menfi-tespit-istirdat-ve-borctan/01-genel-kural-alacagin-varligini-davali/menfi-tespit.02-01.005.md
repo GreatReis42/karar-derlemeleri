@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2011/13177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755923200)
+
 Davacı, davalının, ... 2 İcra Müdürlüğünün 2008/4106 E. Sayılı dosyasıyla aleyhine icra takibine başladığını, ancak takibe dayanak olan 10.06.2008 tanzim tarihli senedin davalıya teminat amacıyla boş olarak verildiğini, davalının senedi doldurup icraya koyduğunu, ayrıca senedin bedelinin "malen" alındığının yazılı olması nedeniyle davalının davacıya mal verdiği ispatlaması gerektiğini, taraflar arasında 1990 ila 1993 yılları arasında kısa bir süre gayri resmi olarak adi ortaklık bulunduğunu, alacağın buna ilişkin olduğunun iddia edilmesi halinde ise ortaklığın 1993 yılında sona ermesi nedeniyle alacağın zamanaşımına uğradığını, ileri sürerek eldeki davayı açmıştır.
 
 Davalı; taraflar arasında 18/04/1992 tarihli sözleşmeye göre balık çiftliği ortaklığı olduğunu,senedin adi ortaklıktaki tasfiye payına ilişkin olduğunu, davacının senet bedelini ödediğini yazılı belge yada kesin delille ispatlaması gerektiğini savunmuştur.
@@ -38,6 +40,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı yanın temyiz itirazlarının ka
 
 ## Yargıtay 15. HD 2010/6524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779604000)
+
 Davacı vekili bu davada davalı şirketin sözleşmedeki yükümlülüğünün yarısını yerine getirmediğini iddia ederek 30.08.2008 keşide tarihli 20.000,00 TL'lik çek nedeniyle borçlu olmadığının tespitini ve bu çekin iptâlini istemiştir.
 
 Eser sözleşmesine dayanan işlerde eserin teslim edildiğini ispat külfeti yüklenicidedir. Taraflar arasındaki ilişki yönünden davacı iş sahibi, davalı şirket ise yüklenici konumunda olduğundan teslimi ispat yükümlülüğü davalı şirkete düşmektedir. Davalı şirket yargılamaya gelmediğinden, cevap da vermediğinden adına isticvap davetiyesi çıkarılmış, isticvap davetiyesinde 260 m2 camı davacıya teslim etmemiş sayılacağı ibaresine de yer verilmiş, buna rağmen davalı şirket yargılamaya gelmediği gibi herhangi bir beyanda da bulunmamıştır. Bu durumda davalı şirketin sözleşme konusu camlardan 260 m2'sini teslim etmediği sonucuna varılmaktadır. Davalı şirket tarafından teslim edilmeyen 260 m2 cam davalı şirketin ediminin yarısını oluşturmaktadır. Davaya konu teşkil eden 30.08.2008 keşide tarihli 20.000,00 TL'lik çek de sözleşme konusu işin yarısının bedeli olarak davalıya verilmiştir.
@@ -46,6 +50,8 @@ Mahkemece dava konusu çekin 19.03.2008 tarihli sözleşmede kararlaştırılan 
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/14332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839712000)
 
 Davacı, davalılardan .Güzellik Hizmetleri Ltd Şinde güzellik uzmanı olarak çalıştığını, davalı şirketin diğer davalıdan . aksamını satın aldığını, davalı şirket tarafından diğer davalıya verilen 4 adet bonoda borçlu olarak adının yazılı olduğunu,malı satın ... davalı şirket olduğu halde, borcun ödenmemesi üzerine diğer davalı takip alacaklısı tarafından icra takibine uğradığını, davalı şirkette işine son verildiğini,icra takibi sonucunda mallarının haczedildiğini, haczedilen mallar arasında bonolara konu edilen malın da bulunduğunu,davalı şirket tarafından bu mal hakkında istihkak iddiasında bulunarak kendilerine tesliminin istendiğini,takip alacaklısı davalı ile aralarında hiçbir alacak borç temel ilişkisi olmadığını, tamamen hile ile imzalatılan senetlerden dolayı takip dosyalarından borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -58,6 +64,8 @@ Mahkemece, davacının icra takibinden sonra düzenlenen 19.09.2005 tarihli prot
 Menfi tespit davasında kural alacaklının alacağını yasal delillerle ispatlamasıdır. Davalı alacağını kanıtlamak için 4 adet senede dayanmıştır. Dava konusu edilen 1.1.2005 tanzim tarihli, 16.05.2005 vadeli 1633 EURO bedelli,31.05.2005 vadeli 1239 EURO bedelli ,25.06.2005 vadeli 1239 EURO bedelli, 27.07.2005 vadeli 1239 EURO bedelli bonolarda "nakten" kaydını içerdiği bonoların incelenmesinden anlaşılmaktadır. Senetlerde nakten kaydı bulunmasına rağmen davalı savunmasında davacıya verilen kurs hizmeti karşılığında düzenlendiğini savunarak senetleri talil etmiştir. Bu durumda ispat yükü davalı alacaklıya aittir. Senedi talil eden davalının bu itibarla senetlerin davacıya verilen kurs hizmeti karşılğında düzenlendiğini yasal delillerle ispat etmesi zorunludur.Mahkemece ispat külfetinin davalıda olduğu kabul edilerek taraf delilleri toplanarak sonucuna uygun bir karar verilmesi gerekirken, Değinilen bu hususlar gözetilmeden ispat yükümlülüğü yer değiştirilerek yazılı şekilde hüküm verilmesi usul ve yasaya aykırıdır. Bozmayı gerektirir.
 
 ## Yargıtay 3. HD 2008/3514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16142500)
 
 Davacı vekili dava dilekçesinde, davalı (alacaklı) şirket tarafından davalı (borçlu) aleyhine dava konusu "çeke" dayanılarak daha evvel kambiyo senetlerine mahsus icra takibi yapıldığını ve bu takibe yapılan itiraz sonucu Ankara Onüçüncü İcra Mahkemesi'nin 12.09.2005 tarih ve 2005/786-619 sayılı ilamı gereğince takip dayanağı çekin keşide tarihine göre müracaat tarihi de dikkate alınarak 6 aylık zamanaşımı süresinin geçmesinden sonra takibe konulduğu için usulsüz yapılan takibin İİK'nın 170/a maddesi gereğince iptaline karar verildikten sonra, davalı (alacaklı) tarafından aynı çeke dayanılarak davacı aleyhine başlatılan ilamsız icra takibi nedeniyle borçlu olmadığının tespitini talep etmiştir.
 

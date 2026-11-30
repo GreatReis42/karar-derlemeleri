@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/6467 E., 2025/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163018300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -34,6 +36,8 @@ Göz Eğitim ve Araştırma Hastanesine kaldırıldığının, gözünden ameliy
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2024/516 E., 2025/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210196500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 
@@ -48,6 +52,8 @@ Sigorta A.Ş. tarafından, dosyada yer alan farklı değerlendirmelerin yapıld�
 
 ## Danıştay 10. D. 2023/3756 E., 2025/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210196200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın kabulüne karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davalı idare tarafından, olaya ilişkin olara
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 8. D. 2023/6068 E., 2025/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150097200)
 
 …
 
@@ -73,6 +81,8 @@ Açıklanan nedenlerle, davanın reddine karar verilmesi gerektiği oyuyla aksi 
 
 ## Danıştay 10. D. 2022/3671 E., 2025/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163039500)
+
 TEMYİZ_EDENİN_İDDİALARI: Davacı tarafından, dava konusu olayda, idarenin hizmet kusurunun bulunduğu, sağlık hizmetinin zamanında ve gereği gibi işletilmediği, Mahkemece Adli Tıp Kurumu raporu ile ... Üniversitesi öğretim üyelerince hazırlanan rapor arasındaki çelişkiler ve Danıştay (Kapatılan) Onbeşinci Dairesinin bozma ilamında belirtilen hususlar da dikkate alınarak yeni bir bilirkişi heyetinden rapor aldırılması gerekirken ... Üniversitesi öğretim üyelerince hazırlanan bilirkişi raporu esas alınmak suretiyle davanın reddi yönünde karar verilmesinin açıkça hukuka aykırı olduğu, maddi ve manevi tazminat istemlerinin kabulüne karar verilmesi gerektiği ileri sürülmektedir.
 
 …
@@ -81,6 +91,8 @@ TEMYİZ_EDENİN_İDDİALARI: Davacı tarafından, dava konusu olayda, idarenin h
 
 ## Danıştay 10. D. 2021/1231 E., 2025/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162263100)
+
 Adli Tıp Kurumu 1. İhtisas Kurulunca düzenlenen 30/06/2006 tarihli otopsi raporunda; "kişinin travmatik bir tesirle öldüğünün tıbbi kanıtlarının bulunmadığı ve kişinin ölüm meydana getirecek nitelikte bir hastalığının bulunmadığı, kişinin otopsisinde toksik bir madde saptanmamış olmakla beraber, otopsisinde saptanan makroskobik ve mikroskobik bulgular ile olayın gelişimi birlikte dikkate alındığında kişinin ölümünün toksik bir madde alımına bağlı zehirlenme sonucu meydana geldiğinin kabulü gerektiğinin mütalaa olunduğu" belirtilmiştir.
 
 …
@@ -88,6 +100,8 @@ Adli Tıp Kurumu 1. İhtisas Kurulunca düzenlenen 30/06/2006 tarihli otopsi rap
 Davanın Adalet Bakanlığı yönünden kabulüne, Sağlık Bakanlığı yönünden reddine ilişkin temyize konu ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararının maddi tazminatın kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/31 E., 2025/38 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182918300)
 
 Yükseköğretim Kurumlarında Döner Sermaye Gelirlerinden Yapılacak Ek Ödemenin Dağıtılmasında Uygulanacak Usul ve Esaslara İlişkin Yönetmeliğin, 2547 sayılı Yükseköğretim Kanunu'nun 58. maddesinde yer alan (h) ve (i) fıkralarına dayanılarak hazırlandığı, (h) bendinde; öğretim üyelerinin mesai saatleri dışında üniversitede sundukları sağlık hizmetlerinden dolayı 5510 sayılı Yasa'nın 73/3. maddesi uyarınca alınan ilave ücretlerin döner sermaye işletmesinin ayrı bir hesabında toplanacağının, bu şekilde elde edilen gelirin yüzde 50’sinden az ve yüzde 60’ından fazla olmamak üzere üniversite yönetim kurulunca tespit edilecek oranının, mesai saatleri dışında sağlık hizmeti sunan öğretim üyesine, mesai içinde gerçekleştirilen iş miktarı ve çeşidi dikkate alınarak belirlenen toplam performansı aşmamak kaydıyla, ek ödeme matrahının yüzde 950’sini geçmemek üzere her ay ayrıca ödeneceğinin düzenlendiği, (i) bendinde ise; döner sermaye işletmesi faaliyetlerinin gerçekleştirilmesinde, kaynakların ekonomik, verimli ve tasarruflu kullanılmasının esas olduğunun ve yapılacak olan ödemelerde gelir gider dengesinin gözetilmesinin zorunlu olduğunun, yapılacak ek ödemenin oranları ile bu ödemelerin esas
 ve usullerinin; yükseköğretim kurumlarının hizmet sunum şartları ve kriterleri, personelin kadro ve görev unvanı, görev yeri, çalışma şartları ve süresi, eğitim-öğretim ve araştırma faaliyetleri ve mesleki uygulamalar ile ilgili performansı ve özellik arz eden riskli bölümlerde çalışma gibi hizmete katkı unsurları esas alınarak Maliye Bakanlığının uygun görüşü üzerine Yükseköğretim Kurulu tarafından çıkartılacak Yönetmelikle belirleneceğinin düzenlendiği, bu kapsamda çıkarılan Yükseköğretim Kurumlarında Döner Sermaye Gelirlerinden Yapılacak Ek Ödemenin Dağıtılmasında Uygulanacak Usul Ve Esaslara İlişkin Yönetmeliğin 5. maddesinde döner sermaye ek ödemelerinin dağıtım esaslarının düzenlendiği, Yönetmeliğin, 15/09/2022 günlü Resmî Gazete'de yayımlanan değişiklikle 5. maddesinin 9. fıkrasında, 2547 sayılı Yasa'nın 58. maddesinin (c) bendinde sayılan personele yapılacak ek ödemenin, temel ek ödeme ile teşvik ek ödemesinden ibaret olacağının, teşvik ek ödemesinin ise, sabit ek ödeme ve taban ödemesinden oluşacağının düzenlendiği, 9. fıkraya eklenen (b) bendi ile, taban ödemenin tanımının; personelin ödüllendirilerek motivasyonunun artırılması amacıyla yapılan ödeme olarak ifade edildiği
@@ -100,11 +114,15 @@ Bu durumda, 2547 sayılı Kanun'un 58. maddesi ile idareye tanınan düzenleme y
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/7 E., 2025/19 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171400700)
+
 Tıp ve Diş Hekimliği Fakülteleri ile Sağlık Uygulama ve Araştırma Merkezlerinde çalışan öğretim üyesi ve öğretim görevlilerinin 2547 sayılı Kanun'un döner sermaye başlıklı 58. maddesinin (c) fıkrası, yöneticilik görevini üstlenen öğretim üyesi ve öğretim görevlilerinin ise (f) fıkrası kapsamında farklı döner sermaye ek ödemesi düzenlemelerine tabi oldukları ve (f) fıkrası kapsamında çalışan yöneticilere gelir getirici katkılarına bakılmaksızın yukarıda değinilen Yasa ve Yönetmelik uyarınca yönetici payı olarak yapılacak ek ödemenin oranının tespit edildiği, ayrıca bu durumda olanlara mesai saatleri içinde verdikleri mesleki hizmetlerinden dolayı ayrıca ek ödeme yapılmasının mümkün olmadığı,
 
 …
 
 ## Danıştay 10. D. 2023/3001 E., 2024/7708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160996600)
 
 10/07/2018 tarih ve 30474 sayılı Resmî Gazete'de yayımlanan 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin 355. maddesinin 1. fıkrasının (a) bendinde, her türlü koruyucu, teşhis, tedavi ve rehabilite edici sağlık hizmetlerini planlamak, teknik düzenleme yapmak, standartları belirlemek ve bu hizmetler ile sunucularını sınıflandırmak, bununla ilgili iş ve işlemleri yaptırmak; (c) bendinde, kamu ve özel hukuk tüzel kişileri ile gerçek kişilere ait sağlık kurum ve kuruluşlarına izin vermek ve ruhsatlandırmak, bu izin ve ruhsatları gerektiğinde süreli veya süresiz iptal etmek; (k) bendinde, sağlık insan gücü planlaması yapmak, sayı ve nitelik olarak ihtiyaca uygun insan gücü yetiştirilmesi için ilgili kurum ve kuruluşlarla işbirliği yapmak; (l) bendinde ise, mevcut sağlık insan gücünü, kamu ve özel kurum ve kuruluşlar düzeyinde planlamak ve istihdamın bu plan çerçevesinde yürütülmesini denetlemek Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğünün görevleri arasında sayılmıştır. Aynı Kararname'nin 508. maddesi ile de Bakanlıklara görev, yetki ve sorumluluk alanına giren konularda idari düzenlemeler yapabilme yetkisi verilmiştir.
 
@@ -119,6 +137,8 @@ Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 1. maddesi i
 
 ## Danıştay 10. D. 2023/3318 E., 2024/7651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161015700)
+
 Söz konusu 07/01/2023 tarih ve 32066 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin 2. maddesi ile Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmeliğe eklenen "Bu maddenin yayımlandığı tarihten önce muayenehanesi bulunan hekimler, sözleşme yapacakları tıp merkezlerinin birinde ek 1 inci maddenin on ikinci fıkrasındaki kadro sınırlamasından muaf tutulur." şeklindeki geçici 16. madde; 07/04/2023 tarih ve 32156 sayılı Resmî Gazete'de yayımlanan Ayakta Teşhis ve Tedavi Yapılan Özel Sağlık Kuruluşları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin dava konusu 3. maddesi ile, "7/1/2023 tarihinden önce muayenehanesi bulunan hekimler, sözleşme yapacakları tıp merkezi ve/veya özel hastaneden en fazla ikisinde ek 1 inci maddenin on ikinci fıkrasında yer alan kadro sınırlamasından muaf tutulur.
 Bu hekimlerin muayenehanelerini kapatmaları halinde üç ay içinde aynı ya da farklı ilde tekrar açmaları şartıyla muafiyetleri devam eder." şeklinde değiştirilmiş ve böylece 07/01/2023 tarihinden önce muayenehane işletmekte olan hekimlere, hastalarının teşhis ve tedavilerini yapabilmeleri için sözleşme imzalayacakları tıp merkezlerinden biri için tanınan muafiyet en fazla ikiye çıkarılmıştır.
 
@@ -129,6 +149,8 @@ Bu durumda, Dairemizin anılan kararı ile 07/01/2023 tarih ve 32066 sayılı Re
 Belirtilen açıklamalar çerçevesinde, davanın reddine karar verilmesi gerektiği oyuyla aksi yönde oluşan Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2022/7902 E., 2024/7648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164174900)
 
 DÜŞÜNCESİ : Dava, davacı tarafından, 27/03/2002 tarih ve 24708 sayılı Resmî Gazetede yayımlanan Özel Hastaneler Yönetmeliğinin, 06/10/2022 tarih ve 31975 sayılı Resmî Gazetede yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 3'üncü maddesi ile değiştirilen ek 5'inci maddesinin 1'inci fıkrasının (ı) bendinin birinci cümlesinde yer verilen "yıllık sözleşme yapmak suretiyle ilgili branşta boş uzman hekim kadrosu olması halinde" ibaresi ile "Özel hastanelerin boş uzman hekim kadrosu olmaması durumunda, ruhsatında ve/veya faaliyet izin belgesinde kayıtlı uzman hekim branşlarındaki toplam kadro sayısının %15’ine kadar uzman hekimle sözleşme imzalayabilir. Aynı branşta birden fazla hekimle sözleşme imzalanmak istenmesi durumunda ilgili branşın toplam kadro sayısının üçte birinden fazla uzman hekim ile sözleşme imzalanamaz. Muayenehane hekimiyle yapılan sözleşmenin taraflarca imzalanmış nüshası, özel hastane tarafından SKYS’ye eklenir ve müdürlüğe gönderilir." şeklindeki ikinci, üçüncü ve dördüncü cümlelerinin; 5'inci maddesi ile eklenen geçici 18'inci maddesinin ve 6'ncı maddesinin iptali istemiyle açılmıştır.
 
@@ -141,6 +163,8 @@ Belirtilen açıklamalar çerçevesinde, davanın reddine karar verilmesi gerekt
 
 ## Danıştay 10. D. 2023/1325 E., 2024/7628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163677400)
+
 Anılan değişiklikte muayenehanesi bulunan hekimlerin, 1219 sayılı Kanunun 12. maddesinin üçüncü fıkrası gereğince muayenehanelerine başvuran hastaların tedavilerini özel hastanelerde yapabilmeleri için Kanun'da sayılan "hizmet bedeli hasta tarafından karşılanmak" ve "Sosyal Güvenlik Kurumundan talep edilmemek" şartlarının dışında "yıllık sözleşme yapma" ve "ilgili branşta ruhsatı bulunma" şartlarının getirildiği, ilgili branştaki toplam kadro sayısının üçte birini aşmayacak şekilde hekimle sözleşme yapabileceğinin düzenlendiği, aynı zamanda muayenehanesi bulunan 60 yaş üstü hekimlerin, sözleşme yaptığı hastanelerin birinde bu kadro sınırlamasına tabi tutulmayacağının ve yapılan sözleşmenin taraflarca imzalanmış nüshasının, özel hastane tarafından SKYS’ye eklenerek müdürlüğe gönderileceğinin kurala bağlandığı, anılan değişikliğe bağlı olarak da geçici madde ile Yönetmelik değişiklikten önce muayenehanesi bulunan hekimlerin, sözleşme yapacakları hastanelerin birinde kadro sınırlamasından muaf tutulacaklarının düzenlendiği görülmektedir.
 
 …
@@ -148,6 +172,8 @@ Anılan değişiklikte muayenehanesi bulunan hekimlerin, 1219 sayılı Kanunun 1
 Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 1. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin birinci cümlesinde yer alan "...yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan..." ibaresi ile aynı bendin ikinci, üçüncü, dördüncü ve beşinci cümleleri yönünden davanın reddine karar verilmesi gerektiği oyuyla bu kısımlar yönünden aksi yönde oluşan Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2023/3289 E., 2024/7615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160825400)
 
 Özel Hastaneler Yönetmeliğinin 07/01/2023 tarih ve 32066 sayılı Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin birinci, ikinci, ve beşinci cümleleri; "Muayenehanesi bulunan hekimler, 1219 sayılı Kanunun 12 nci maddesinin üçüncü fıkrası gereğince hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, muayenehanesine müracaat eden hastalarının tedavisini yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan özel hastanelerde yapabilir. Özel hastaneler, ilgili branştaki toplam kadro sayısının üçte birini aşmayacak şekilde hekimle sözleşme yapabilir. Muayenehane hekimiyle yapılan sözleşmenin taraflarca imzalanmış nüshası, özel hastane tarafından SKYS’ye eklenir ve müdürlüğe gönderilir. " şeklinde değiştirilmiştir. 2. maddesi ile de asıl Yönetmeliğe, "Bu maddenin yayımlandığı tarihten önce muayenehanesi bulunan hekimler, sözleşme yapacakları hastanelerin birinde ek 5 inci maddenin birinci fıkrasının (ı) bendindeki kadro sınırlamasından muaf tutulur." kuralını içeren geçici 20. madde eklenmiştir.
 
@@ -159,6 +185,8 @@ Belirtilen açıklamalar çerçevesinde, davanın reddine karar verilmesi gerekt
 
 ## Danıştay 10. D. 2023/3118 E., 2024/7598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163796500)
+
 Bu çerçevede anılan düzenlemelere yönelik hukuka uygunluk denetimi yapıldığında;
 27/03/2002 tarih ve 24708 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliği'nin, 07/01/2023 tarih ve 32066 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 1. maddesi ile değiştirilen ek 5. maddesinin birinci fıkrasının (ı) bendinin birinci cümlesinde yer alan "Muayenehanesi bulunan hekimler, 1219 sayılı Kanunun 12 nci maddesinin üçüncü fıkrası gereğince hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, muayenehanesine müracaat eden hastalarının tedavisini ... özel hastanelerde yapabilir." ibaresinin, dayanağı olan 1219 sayılı Kanun'un 12. maddesinin üçüncü fıkrasının tekrarından ibaret olduğu görülmekle birlikte, hükmün devamında ve dava konusu edilen düzenlemelerde "hizmet bedeli hasta tarafından karşılanmak" ve "Sosyal Güvenlik Kurumundan talep edilmemek" şartlarının dışında "yıllık sözleşme yapma" ve "ilgili branşta ruhsatı bulunma" şartlarının getirildiği, bunun yanında, özel hastanelerin, ilgili branştaki toplam kadro sayısının üçte birini aşmayacak şekilde hekimle sözleşme yapabileceğinin ve yapılan sözleşmenin taraflarca imzalanmış nüshasının, özel hastane
 tarafından SKYS’ye eklenerek müdürlüğe gönderileceğinin kurala bağlandığı, aynı değişiklikte, muayenehanesi bulunan 60 yaş üstü hekimlerin, sözleşme yaptığı hastanelerin birinde bu kadro sınırlamasına tabi tutulmayacağı ve sözleşme imzalanan hastanede muayenehaneden gelen hastaya öngörülen müdahalenin yapılamadığı durumlarda hekimin istediği başka bir hastanede bu işlemin yapılması için İl Sağlık Müdürlüğü tarafından vaka bazlı özel izin verilebileceği şeklinde bazı muafiyet ve uygulamaya yönelik düzenlemelere yer verildiği görülmektedir.
@@ -168,6 +196,8 @@ tarafından SKYS’ye eklenerek müdürlüğe gönderileceğinin kurala bağland
 Belirtilen açıklamalar çerçevesinde, dava konusu Yönetmeliğin 1. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci cümlesinde yer alan "... yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan ..." ibaresi, ikinci cümlesi, üçüncü cümlesinde yer alan "... sözleşme yaptığı hastanelerin birinde..." ibaresi, dördüncü ile beşinci cümlesi ve dava konusu Yönetmeliğin 2. maddesi ile eklenen geçici 20. maddesinde yer alan "... sözleşme yapacakları hastanelerin birinde ..." ibaresi yönünden davanın reddine karar verilmesi gerektiği oyuyla bu kısımlar yönünden aksi yönde oluşan Daire kararına katılmıyoruz.
 
 ## Danıştay 10. D. 2023/1299 E., 2024/7593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163783800)
 
 Dava konusu Yönetmeliğin 1. maddesi ile değiştirilen ek 5. maddesinin birinci fıkrasının (ı) bendinin "Muayenehanesi bulunan hekimler, 1219 sayılı Kanunun 12 nci maddesinin üçüncü fıkrası gereğince hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, muayenehanesine müracaat eden hastalarının tedavisini yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan özel hastanelerde yapabilir. Özel hastaneler, ilgili branştaki toplam kadro sayısının üçte birini aşmayacak şekilde hekimle sözleşme yapabilir. Muayenehanesi bulunan 60 yaş üstü hekimler, sözleşme yaptığı hastanelerin birinde bu kadro sınırlamasına tabi tutulmaz." şeklindeki birinci, ikinci ve üçüncü cümlelerinin incelenmesinden:
 

@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686673000)
+
 İşe başlatmama tazminatı fesih tarihindeki ücrete göre ödenmelidir. İşçinin işe başlatılmadığı tarih, işe başlatmama tazminatının muaccel olduğu andır. Bahsi geçen tazminat yönünden faize hak kazanmak için kural olarak işverenin temerrüde düşürülmesi gerekir. Ancak işçinin işe iade başvurusunda işe alınmadığı taktirde işe başlatmama tazminatının ödenmesini talep etmiş olması durumunda işverenin ayrıca temerrüde düşürülmesi gerekmez ve bahsi geçen tazminat muaccel olduğu anda işverence ödenmelidir.
 
 ## Yargıtay 9. HD 2026/6511 K.

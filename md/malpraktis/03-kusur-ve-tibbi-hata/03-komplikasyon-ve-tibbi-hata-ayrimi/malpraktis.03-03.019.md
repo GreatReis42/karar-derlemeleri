@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049758900)
+
 Dava, tıbbı kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -29,7 +31,7 @@ Hastalığın, kadın hastalıkları ve doğum uzmanıyla bu hastalığın iliş
 Sayılı kararında " Mahkemece alınan tüm raporlarda belirtildiği gibi, üçlü tarama testi sonucunda elde edilen düşük risk oranına rağmen bebeğin down sendromlu olma ihtimali bulunmakta olup, bebeğin down sendromlu olup olmadığının tespiti için kesin tanı yöntemlerine başvurulması gerekmekte, ancak bu yöntemler de düşük gibi riskleri beraberinde getirmektedir. Bu durumda hekim, üçlü tarama testi sonucunda elde edilen düşük risk oranına rağmen bebeğin down sendromlu olabileceğini, kesin tanı için başvurulabilecek yöntemleri, bu yöntemlerin risklerini, yukarıda açıklanan mevzuat hükümleri gereğince ve usulünce anneye/babaya açıklamalı, onları aydınlatmalıdır. Aydınlatma yükümlülüğünün yerine getirildiğini ispat yükü ise hekimdedir. Mahkemece bu hususta herhangi bir değerlendirme yapılmamıştır.
 
 Bu durumda mahkemece, sağlık hizmetinin verilmesinde tıbbı gereklere uygun teşhis, tedavi ve bakımı özenle yapma görevinin hekime ait olduğu, hastanın uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda ve riskleri konusunda bilgi edinme hakkının bulunduğu, bu bilgilendirmenin hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerektiği, hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini ispatlamak zorunda olduğu" belirtilmiştir.Emsal Yargıtay kararlarında, hekimin, görevini yüksek özenle yerine getirmesi ve hastanın bilgi alma hakkı kapsamında onu aydınlatması gerektiği, sağlık hizmetinin verilmesinde tıbbı gereklere uygun teşhis, tedavi ve bakımı özenle yapma görevinin hekime ait olduğu, hastanın uygulanan ve diğer tanı, tedavi seçenekleri ve bu seçeneklerin getireceği fayda ve riskler ile hasta sağlığı üzerindeki muhtemel etkileri, komplikasyonları ve reddetme durumda ortaya çıkabilecek muhtemel fayda
-ve riskleri konusunda bilgi edinme hakkının bulunduğu, bu bilgilendirmenin hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerektiği, hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini ispatlamak zorunda olduğu ifade edilmiştir. ( Yargıtay 11. Hukuk Dairesi'nin 28/11/2019 tarih 2018/5309 E. 2019/7607 K. Sayılı ilamı )Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda somut olay değerlendirildiğinde; davacı ...'ın gebeliğinin 9-11. haftalarında davalıya sigortalı hekim tarafından takip edilmiş 21/11/2013 tarihinde sigortalı hekim Dr. Tayfur Çift tarafından PAPP-A+Serbest ( ikili test) yaptırılmıştır. Her ne kadar gebeliğin ileri dönemlerinde yani 21/11/2013 tarihinden sonra başka hekimler tarafından kontroller yapılmış ise de down Sendromu tetkikine yönelik dosyaya ibraz edilmiş herhangi bir bilgi ve belge bulunmamaktadır.
+ve riskleri konusunda bilgi edinme hakkının bulunduğu, bu bilgilendirmenin hekim tarafından hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerektiği, hastayı bu şekilde aydınlatma yükümlülüğü bulunan hekimin, bu yükümlülüğünü mevzuata ve usule uygun şekilde yerine getirdiğini ispatlamak zorunda olduğu ifade edilmiştir. ( Yargıtay 11. Hukuk Dairesi'nin 28/11/2019 tarih 2018/5309 E. 2019/7607 K. Sayılı ilamı )Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda somut olay değerlendirildiğinde; davacı ...'ın gebeliğinin 9-11. haftalarında davalıya sigortalı hekim tarafından takip edilmiş 21/11/2013 tarihinde sigortalı hekim Dr. ... tarafından PAPP-A+Serbest ( ikili test) yaptırılmıştır. Her ne kadar gebeliğin ileri dönemlerinde yani 21/11/2013 tarihinden sonra başka hekimler tarafından kontroller yapılmış ise de down Sendromu tetkikine yönelik dosyaya ibraz edilmiş herhangi bir bilgi ve belge bulunmamaktadır.
 
 Yukarıda açıklandığı ve emsal Yargıtay kararlarında ifade edildiği üzere bebeğin down sendromu tespiti için ikili tarama testinin yaptırılmasının yeterli olmadığı, özellikle üçlü ve dörtlü testlerin yaptırılması gerekli olduğu, üçlü ve dörtlü testlerin olumsuz sonuçlarında ileri düzeyde tetkiklerin yapılması gerektiği hatta üçlü tarama testi sonucunda da elde edilen düşük risk oranına rağmen bebeğin down sendromu olma ihtimali bulunduğu anlaşılmıştır. Dosya kapsamına göre sigortalı hekim tarafından ikili test istenmiş ise de down sendromunun tespitine yönelik yeteri kadar aydınlatılması gerekmektedir. Diğer bir ifade ile, hamilelik süreci boyunca hangi tarama testlerin ne şekilde yapılması gerektiği, bunların yapılmaması halinde oluşacak risklerin hastaya bildirilmesi gerekmektedir. Nitekim emsal Yargıtay Hukuk Genel Kurul kararında, " aydınlatma yükümlülüğünün kapsamına, aydınlatılmış rıza yanında hekimin hastasını uygulanan tedavi sonrasında yapılması gerekenler konusunda bilgilendirmesi de gireceği " ifade edilmiştir.
 Bu itibarla sigortalı hekimin aydınlatma yükümlülüğünü yerine getirdiği ispatlanamadığından kusurlu olması nedeniyle sigorta poliçesi kapsamında rizikonun gerçekleştiği anlaşılmıştır. Davalı vekilinin, poliçe kapsamındaki sorumluluğun, faiz, yargılama gideri, harç ve vekalet ücreti dahil toplam teminat limiti olan 400.000,00 TL ile sınırlı olduğu itirazı yönünden; Tıbbî Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın “Sigortanın Konusu” başlıklı A.1. maddesinde sigorta sözleşmesinin konusu, kapsamı ve süresi ayrıntılı olarak düzenlenmiştir.
@@ -39,6 +41,8 @@ Bu itibarla sigortalı hekimin aydınlatma yükümlülüğünü yerine getirdiğ
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Antalya BAM 4. HD 2024/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031214500)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... sürücüsü, davalı ... kayıtlı maliki ve davalı ...
 
@@ -61,6 +65,8 @@ Antalya 3. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 16/07/2020
 
 ## Ankara BAM 23. HD 2024/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983901600)
+
 Davacı vekili, müvekkilinin Suşehri Devlet Hastahanesi'nde ilki 12.02.2011 tarihinde ve ikincisi 22.03.2011 tarihinde olmak üzere göz doktoru ...'a iki kez ameliyat olduğunu, doktorun tıbbi kötü uygulaması sonunda sol gözünün görme duyusunu kaybettiğini ve kör olduğunu, doktor ...'ın ...
 
 …
@@ -73,6 +79,8 @@ Buna göre dava dışı doktorun tedbirsizlik, dikkatsizlik, meslekte acemilik v
 Ankara 10. Asliye Ticaret Mahkemesi'nin 2021/758 E., 2023/441 K. sayılı dava dosyasında verdiği 01.06.2023 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## Adana BAM 9. HD 2023/1286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976039700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 08.07.2014 tarihinde saat 20:00-21:00 sıralarında bel ağrısı nedeniyle Adana Yüreğir Numune ve Eğitim Araştırma Hastanesi acil servisine gittiğini, burada davalı sigorta şirketinin tedavilerini teminat altına almış olduğu Dr. ... ... tarafından, kısa bir muayenenin ardından ağrıyı gidermek amacıyla enjeksiyon yapmaya yetki ve görevi olmayan acil tıp teknisyeni ... ... ...'e enjeksiyon yaptırdığını ve teknisyenin de özensizce ağrı kesici dicloren iğneyi yapması sonucunda aniden ve olağan iğne acısının dışında çok fazla acı hissettiğini, olaydan sonra hiçbir müdahale yapılmadan müvekkilinin gönderildiğini, müvekkilinde hatalı enjeksiyon sonucu siyatik siniri kalıcı zarar gördüğünü ve düşük ayak halinin oluştuğunu, maddi ve manevi zarardan davalı sigorta şirketinin hekim sorumluluk sigorta poliçesi limiti dahilinde, davalı Sağlık Bakanlığın'ın ise, kusursuz sorumlukluk ilkesi gereğince TBK'nın 61. maddesi gereğince müştereken ve müteselsilen sorumlu olduklarını belirterek müvekkilinin maddi ve manevi zararının değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğunda arttırılmak üzere 1.000,00 TL maddi, 200.000,00 TL manevi
 tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -91,6 +99,8 @@ rağmen, kaçınılması ve önlenmesi mümkün olmayan tıbbi sonuçların her 
 
 ## Ankara BAM 26. HD 2023/580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947185100)
+
 Davalı ... vekili, davalının kusursuz olduğunu, ceza mahkemesince davalı hakkında HAGB verildiğini, kazaya su birikintisinin neden olduğunu, kusur ve maluliyet yönünden ATK’dan rapor alınmasını, maddi tazminattan davalı sigorta şirketinin sorumlu olduğunu, manevi tazminatların fahiş olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -108,6 +118,8 @@ AŞ tarafından hazırlanan raporda ...'un 05.03.2016 tarihinde geçirdiği traf
 Esas ve birleşen davanın davalısı ... Sigorta AŞ vekilinin istinaf başvurusunun KABULÜ ile; HMK.nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831606300)
 
 Dava, (Asıl dava dosyası yönünden); hiçbir rahatsızlığı bulunmadığı iddia olunan davacıların ömür boyu yenileme hakkının iadesi, fazladan tahsil edildiği belirtilen 3.000 TL iadesi ile toplam 10.000 TL manevi tazminatın davalıdan tahsili istemine ilişkindir.Birleşen dava dosyasında ise, fazladan alındığı belirtilen 3000 TL'nin iadesi de dahil olmak üzere maddi tazminat (laboratuvar incelemeleri ve doktora ödenen ücretler de dahil olmak üzere masraflar) ve manevi tazminat olmak üzere toplam 23.000 TL'nin davalıdan tahsili istemine ilişkindir.Mahkemece yapılan yargılama sonucunda gerek asıl dava dosyası yönünden ve gerekse birleşen dava dosyası yönünden davanın reddine dair karar verilmiş olup davacılar vekilince istinaf yasa yoluna başvurulmuştur. Dairemizce 2020/711 Esas 2022/374 Karar sayılı ilamı ile davacılar vekilince her ne kadar istinaf yasa yoluna başvurulmuş ise de, dosya belirtilmeksizin tek (1) harç yatırıldığı ve HMK'nin 344 maddesi uyarınca eksik istinaf kararı harcının ve başvurma harcının tamamlatılması gerektiği belirtilerek HMK'nin 352. maddesi uyarınca dosyanın geri çevrilmesine dair karar verilmiştir.
 Davacı vekilince 02.06.2022 tarihli sayman mutemedi alıntıları dosyaya ibraz edilmiş ve bu haliyle eksikliğin giderildiği anlaşılarak dairemizce inceleme yapılmıştır. Yukarıda da belirtilmiş olduğu üzere davacılar vekilince davalı sigorta şirketinin yenileme hakkının haksız kaldırıldığı iddia edilerek prim iadesi ile uğranıldığı iddia olunan maddi ve manevi zararların tazminat talep edilmiş, davalı vekilince sunulan cevap dilekçesinde ise davacıların 3. yıl sonunda sağlık sigorta poliçelerini davalı şirketten devam ettirmediği, 4. yıl için davalı şirketten poliçe düzenlemeleri halinde ömür boyu yenileme garantisi değerlendirmesinin poliçedeki her bir kişinin hasar/prim oranına istinaden yapılacağı, ancak davacıların 3. yıl sonunda poliçelerini yenilemedikleri için değerlendirme yapılmadığı, Poliçe şartları uyarınca davacıların ömür boyu yenileme garantisi haklarının bulunmadığı belirtilmiştir. Sunulan bilgi ve belgelerin incelenmesinde;

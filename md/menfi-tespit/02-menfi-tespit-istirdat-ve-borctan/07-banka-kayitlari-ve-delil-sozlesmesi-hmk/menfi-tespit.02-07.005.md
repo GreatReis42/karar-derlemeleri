@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/5311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966250900)
+
 Davacılar vekili dava dilekçesinde; davacı şirket ile davalı ... şirketi arasında üç adet makinenin kiralanması konusunda finansal kiralama sözleşmesi imzalandığını, davacı gerçek kişinin sözleşmeye kefil olduğunu ve bu sözleşmeden kaynaklanan doğmuş ve doğacak alacakların teminatı olmak üzere davalı şirket lehine davacı şahsın pay sahibi olduğu parsel üzerinde ipotek tesis edildiğini, ancak sözleşme konusu makinelerin vaat edilen sürede teslim edilmediğini, teslim edildikten sonra da çalışmadığını, davalı şirketin hiçbir suretle destek hizmeti vermediğini, bu nedenle sözleşmeye dayalı alınan bonolardan dolayı başlatılan kambiyo senedine özgü takip ve ipoteğin paraya çevrilmesi yoluyla takipten dolayı borçlu olmadıklarının tespitini, ipoteğin fekkini, davalının ipotek bedelinin %20’sinden aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/4413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933302800)
+
 Davacı vekili; müvekkilinin davalı şirketin bayisi olduğunu, aralarındaki sözleşme gereği bir kısım malların davalı şirket tarafından davacıya teslimi karşılığında davalı şirkete 34.000,00 TL bedelli çeklerin verildiğini, davalının göndermediği mallar sebebiyle ayrıca davacıya borcunun da bulunduğunu, taraflar arasında imzalanan mutabakat mektubuna göre davacının davalı şirketten 52.498,00 TL alacağının olduğunu ileri sürerek dava konusu çeklerden dolayı borçlu olmadıklarının tespitini talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ Davalı, cevap dilekçesi vermemiştir.
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacı tarafından davalıya 24.04.2012 tarihli 4330 ve 4331 numaralı Erkim Yapı Malzemelerine ait çek tahsilat makbuzu ile teslim edilen çeklere ilişkin kayıtların davacı defterlerinde tespit edilemediği, senede karşı bedelsizlik iddiasının tanıkla ispatının mümkün olmadığı, davacının yemin teklifine davalı şirket temsilcisinin ihtarlı yemin davetiyesine rağmen icabet etmediği, çek bedellerinin karşılıksız kaldığının kesin delille ispatlandığı gerekçesiyle davanın kabulüne, davacının davaya konu 30.06.2013 tarihli 34.000,00 TL ve 20.07.2013 tarihli 34.000,00 TL bedelli çeklerle ilgili olarak borçlu olmadığının tespitine karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/4341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954961500)
 
 Davalı vekili asıl ve birleşen davalarda cevap dilekçesinde; davacıların ağır ve haksız ithamlar ile müvekkil firmaya mahkeme huzurunda organize bir suç örgütü gibi tanıtıldığını, çek keşidecisi tarafından çek bedellerinin ödenmesi neticesinde, davacılar tarafından çeklerin çek keşidecisine iadesi sırasında tahsil cirolarının iptal edilmediğini beyan ettiklerini ancak bu durumun ticari teamüllere aykırı olduğunu, davacıların çek cirolarını iptal etmemelerinin sebebinin; davacı ...
 
@@ -67,6 +73,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/4189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956652100)
+
 Davalılar... ve Kimya Sanayi Ticaret A.Ş. ve ... vekili, davacı ve diğer davalı ...'nun müvekkili şirketten mal aldığını, davalılardan ...'nun bu mal alımları nedeniyle kendisinin, ...'ın ve davacının keşide ettiği senetleri verdiğini, davacının ...’na verilen senetlerin hatır senedi olduğunu ifade etmiş olmasına rağmen bu senetlerin hatır senedi olduğunun müvekkilince bilinmesinin mümkün olmadığını, senetler hatır için verilmiş olsa da bu hususun senetlerin ödenmesi gereğini ortadan kaldırmayacağını, borca karşılık davacı yana ait taşınmazın müvekkili şirket adına hareket eden ... tarafından devralındığını, taşınmazın ödenmeyen leasing borçları sebebiyle bazı senetlerin takibe konulduğunu, 25.12.2008 tarihli protokolün geçerli olduğunu, protokole konu devirlerin teminat karşılığı olmayıp borcun ödenmesi amacıyla yapıldığını savunarak davanın reddini istemiştir.
 
 …
@@ -74,6 +82,8 @@ Davalılar... ve Kimya Sanayi Ticaret A.Ş. ve ... vekili, davacı ve diğer dav
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacının 617.750,00 TL tutarlı borca karşılık.. Mahallesi’nde kain 1 no’lu taşınmazı devrettiğini kesin delillerle kanıtlayamadığı, davalı... A.Ş.'ye teklif edilen yeminin yetkili şirket temsilcisi tarafından eda edildiği, yemin metnine göre satış sözleşmesi içeriğinin ve ayrıca borcun tasfiyesine yönelik 25.12.2008 tarihli protokol içeriğinin doğru olduğu, resmi satış senedinin aksinin davacı tarafından kesin delille kanıtlanamadığı, bu bağlamda... Mahallesi’nde kain 6 no’lu parsel üzerinde bulunan 1 no’lu dükkanın devrinin satışa yönelik olduğu, satış bedelinin davacıya ödendiği, söz konusu devrin borcun tasfiyesi amacıyla yapıldığının kanıtlanamadığı, ayrıca taraflar arasında düzenlenen ve inkar edilmeyen 25.12.2008 tarihli borcun tasfiyesine yönelik protokolün de taraflar yönünden bağlayıcı olduğu dikkate alınarak davacının davalılar aleyhine açtığı menfi tespit davasının sübuta ermediği, davalılar... A.Ş. ile ...'nin tazminat isteminin koşullarının oluşmadığı gerekçesiyle davanın ve davalılar... A.Ş. ile ...'nin tazminat taleplerinin reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/3589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986638200)
 
 Davacı vekili; davalı kurum tarafından dava dışı borçlunun hesaplarına yönelik 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un (6183 sayılı Kanun) 79 uncu maddesine göre haciz bildirimi gönderildiğini, hesabında bakiye bulunmadığından haciz tatbik edilemediğini, borçlu şahsın müvekkili nezdinde alacağının mevcut olmadığını ileri sürerek; haciz bildirimi nedeniyle borçluya ve davalı kuruma borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -91,6 +101,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 19. HD 2019/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493815700)
+
 İlk derece mahkemesince, davacı ile dava dışı asıl borçlu şirket arasındaki ticari ilişkinin 27.08.2002-01.05.2003 tarihleri arasında mevcut olduğu, 21.04.2004 tarihi itibariyle davacı ... şirketinin bakiye alacağının 1.099.232,50 TL, asıl ve birleşen davaya konu miktarın da bu miktar olduğu, dava dışı şirketçe 01.05.2003 tarihinde cari hesap alacağına karşılık dört adet toplam 1.549.180,00 TL’lik çek verildiği, bu şekilde cari hesap bakiyesinin kapatıldığı, bu dört adet çekle ilgili ...1.
 
 …
@@ -103,6 +115,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ...Bölge Adliye Mahkemesi 22. Hukuk Da
 
 ## Yargıtay 19. HD 2015/17383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193755700)
+
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, taraflar arasında düzenlenen genel kredi ve teminat sözleşmesi içerisinde bu hususlara dair açık bir hüküm bulunmadığı, genel nitelikli kredi sözleşmesinde çek hesabı açılmasına ilişkin açık bir hüküm bulunmaması karşısında bankanın tanzim edilen çek yapraklarından nakde dönüşen alacağı ile çek yaprağı depo tutarını davacı karşı davalı ...'tan talep edemeyeceği, müteselsil kefil ...'ın takip tarihinden dava tarihine kadar yaptığı ödemelerin de dikkate alınması gerektiği gerekçesi ile davacının açtığı menfi tespit davasında...
 
 …
@@ -113,6 +127,8 @@ Yapılacak iş bankacılık konusunda uzman üç kişilik bilirkişi kurulu arac
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı-birleşen davada davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/11313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107294300)
 
 Davacı vekili, davalının keşide ettiği her biri 10.000 TL değerinde sırası ile 30.06.2010, 31.08.2010, 30.09.2010, 31.10.2010 keşide tarihli çeklerin dava dışı N. C..'a verilen nakit para karşılığında müvekkiline ciro edildiğini, çeklerin süresinde bankaya ibraz edildiğini ancak Kadıköy 5. Asliye Ticaret Mahkemesi'nin 2010/1229 E. sayılı menfi tespit davasında verilen tedbir kararı gereğince çeklerin ödenmediğini, müvekkilince İstanbul 14.
 
@@ -131,6 +147,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin katı
 
 ## Yargıtay 23. HD 2014/8085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118663600)
+
 Davalı vekili, müvekkilinin bir süredir davacıya verdiği hizmetin bedellerini alamadığını, davacının müvekkiline verdiği 25.000,00 TL bedelli çekin karşılıksız kaldığını ve bu nedenle icra takibi başlattıklarını, davacının alacağın tahsilini geciktirmek amacıyla dava açtığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; taraflar arasında imzalanan 09.11.2011 tarihli grup sözleşmesi gereğince davacının davalıya 27.01.2012 tarihli çekle beraber dava konusu yapılmayan diğer 4 adet çeki verdiği, dava tarihinde yürürlükte bulunan BK'nın 182. maddesi uyarınca asıl olanın peşin satış olduğu, peşin satışta mal ve bedelinin aynı anda verildiği yönünde karine bulunduğu, çek ödeme vasıtası olduğundan satışın peşin yapıldığının kabulü gerektiği, aksini ispat yükünün davacı üzerinde olduğu, davacı, davalıdan 10.120,00 TL cari hesap alacağı ve davalının sözleşmeye aykırı hareket etmesinden dolayı 15.480,00 TL olmak üzere toplam 25.600,00 TL alacaklı olduğunu iddia etmiş ise de; davacının ihtilaflı döneme ilişkin ticari defterlerini ibraz etmediği, ayrıca davalının sözleşmeye aykırı davrandığı iddialarıyla ilgili olarak dosyaya bir delil ibraz etmediği, davacının iddialarını ispat edemediği gerekçesiyle, davanın reddine karar verilmiştir.
@@ -147,6 +165,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 3. HD 2014/5246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87875900)
+
 Davacı vekili dava dilekçesinde, davacının ev telefonu hattına dava dışı A. B.. tarafından müdahale edilmesi nedeniyle 2002 Eylül faturasının fazla geldiğini, daha evvel menfi tespit davası açtıklarını ve mahkemece kabul edildiğini belirterek davalıya ödenen 4.975 TL'nin davalıdan istirdadını talep etmiştir.
 
 Davalı Telekom Müdürlüğü vekili cevabında, davacı ile imzalanan 26.02.2005 tarihli Sulh sözleşmesi gereğince davacının 4.295 TL ödediğini, bu miktarı geri isteyemeyeceğini beyan etmiştir.
@@ -162,6 +182,8 @@ Menfi tespit davasının, daha önce davacı lehine sonuçlanması halinde, menf
 . Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2007/6640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840907300)
 
 Davacılar, davalı ...'un 6.10.2000 vadeli 3.000.000.000 Tl bedelli bonoya dayanarak aleyhlerine icra takibi yaptığını, senetteki imzanın kendilerine ait olmadığını, bu hususta ceza soruşturması olduğunu belirterek borçlu olmadığının tespitine karar verilmesini, bu dava dosyası ile birleştirilen davalı ... tarafından açılan itirazın iptali davasının ise reddine karar verilmesini istemiştir.
 

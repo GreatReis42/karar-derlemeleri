@@ -97,6 +97,8 @@ Davalı ... ... Şarküteri Gıda ve Temizlik Maddeleri- .... Sebze ve Mey. Dağ
 
 ## İzmir BAM 4. HD 2025/2379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183001100)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafın İzmir 22. İcra Müdürlüğü'nün 2019/1759 E.
 
 …
@@ -119,6 +121,8 @@ Kaldı ki, zamanaşımına uğramış bir borcun ödenmesi için verilen şey ge
 
 ## Sakarya BAM 7. HD 2025/2007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184037300)
+
 Davalı vekili cevap dilekçesinde özetle; Davalı itirazın iptali davalarının İcra İflas Kanununun 67.maddesi gereğince itirazın öğrenilmesinden itibaren 1 yıllık yasal süre içinde açılması gerektiğini, bunun hak düşürücü süre olup hakimlikçe resen dikkate alınması gerektiğini, davanın hak düşürücü süre yönünden reddine karar verilmesi gerektiğini, davacı alacaklıya borcu bulunmadığını, ayrıca takibe konu çek üzerinde tarih kısmında tahrifat yapıldığını, çekin yasal özelliğini kaybettiğini, tarihin kim tarafından değiştirildiği hakkında bilgisinin bulunmadığını, bu hususların icra dosyasına yapılan itirazda açıkça belli olduğunu, icra dosyasında çeklerin 2013 tarihli olduğunu, çeklerin 3 yıllık zaman aşımına tabi olduğunu, alacağın zaman aşımına uğradığını, gönderilen ödeme emrinde borcun sebebinin belli olmadığını, bu nedenle açılan takibinde geçersiz olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -130,6 +134,8 @@ Davalı vekili cevap dilekçesinde özetle; Davalı itirazın iptali davaların�
 6102 sayılı TTK'nın 814-(1) maddesi uyarınca hamilin, cirantalarla düzenleyene ve diğer çek borçlularına karşı sahip olduğu başvurma hakları, ibraz süresinin bitiminden itibaren üç yıl geçmekle zamanaşımına uğrar. Eldeki uyuşmazlıkta çeklerin ibraz tarihinin 31/10/2013 ve 30/10/2013 olduğu ve icra takip tarihi olan 19/10/2017 tarihi itibari ile üç yıllık zamanaşımı süresinin dolduğu anlaşılmaktadır.
 
 ## İstanbul BAM 13. HD 2025/1953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184448300)
 
 Esas sayılı dosyası nezdinde başlatmış olduğu İlamsız İcra Takibinin 24.03.2015 tarihli olduğunu, müvekkilinin ise söz konusu ödeme emrine 31.03.2015 tarihinde itiraz ettiğini ve yasal süresi içerisinde yapılan bu itirazla ilamsız icra takibinin 31 Mart 2015 tarihinde durdurulduğunu, dolayısıyla, davacı tarafin söz konusu icra dosyasına ilişkin müvekkili aleyhine itirazın iptali davası açmak için bir (1) yıllık yasal süresi, 31 Mart 2015 tarihinde başlayıp, 31 Mart 2016 tarihinde son bulduğunu, ne var ki, asıl dosya davacısının dava dilekçesi 23 Mart 2017 tarihli olup, davacı tarafın itirazın iptali talebinin öngörülen bir (1) yıllık yasal süre içerisinde ileri sürülmediğini, asıl dosya davacısının, beyanlarında 31.03.2015 tarihli itirazın kendilerine tebliğe çıkartılmadığını ve takibe itirazı bir (1) yıl sonra 25.03.2016 tarihinde icra müdürlüğüne müracaat ederek elden tebellüğ ettiklerini belirtmişse de, hayatın olağan akışı içerisinde asıl dosya davacısının dürüstlük kuralına aykırı işbu iddiasını kabul etmenin mümkün olmadığını, nitekim itirazın asıl dosya davacısına tebliğ edilmemiş olmasının müvekkili ile ilgili bir sebepten kaynaklanmadığını;İstanbul 36.
 İcra Müdürlüğü’nün...
@@ -143,6 +149,8 @@ iddia konusu borçların borçlusunun müvekkili değil geminin kiracıları ve 
 Birleşen davada davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153324000)
 
 Somut olayda, ihtiyati haciz talep edence çeke dayanılarak ihtiyati haciz talebinde bulunulduğu, ilk derece mahkemesince ihtiyati haciz kararı verilebilmesi için gerekli yaklaşık ispatın mevcut olduğu, itiraz eden vekilince ihtiyati haciz kararına konu alacağın gerçekte mevcut olmadığı ve borcun ödendiği ileri sürülerek ihtiyati haciz kararına itiraz edilmiş ise de, itiraz eden tarafından borcun ödendiğine ilişkin olarak karşı tarafça imzası ikrar edilen herhangi bir ödeme belgesi sunulmadığı, alacağın gerçekte mevcut olup olmadığının ise ileride açılacak bir menfi tespit veya itirazın iptali davasının konusunu oluşturduğu ve bu aşamada bu itiraz sebeplerinin incelenmesinin mümkün olmadığından anlaşılmakla, ilk derece mahkemesince verilen ihtiyati hacze itirazın reddine karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı anlaşılmıştır.
 
@@ -183,6 +191,8 @@ Yukarıda içeriğine yer verilen 6325 sayılı kanunun 18/A maddesinin 15. fık
 
 ## İzmir BAM 11. HD 2025/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146993300)
+
 Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; bilirkişi ek raporunun hüküm kurmaya ve denetime elverişli olmasına, borçlu dava dışı şirket ile alacaklı davacı banka arasındaki temel ilişkinin varlığının ispatlanmasına, davalıların genel kredi sözleşmesinde müteselsil kefil sıfatı ile inkar edilmeyen imzalarının bulunmasına, kefalet sözleşmesinin yazılı şekilde yapılmasına, kefillerin sorumlu olacağı azamî miktar ile kefalet tarihi ve müteselsil kefil olduklarının kefalet sözleşmesinde kendi el yazılarıyla belirtmesine, kefaletin geçerli olması için aranan şartların bulunmasına, davacı bankanın genel kredi sözleşmesine dayalı takibe konu alacağının sözleşme hükümlerine uygun olarak tespit edilmesine, tespit edilen borcun ödendiğini gösteren her hangi bir delil sunulmamasına, asıl borçluyu çıkartılan kat ihtarına rağmen borcun ödenmemesine, davalı kefiller yönünden konkordato mühlet kararı bulunmamasına, asıl borçluya ilişkin geçici ve kesin mühlet kararı ya da konkordato talebinin müteselsil kefil olan davalıların aynı kredi alacağına ilişkin hukuki sorumluluklarına etkili olmamasına, taksitler halinde ödenmesi kararlaştırılan borca ilişkin taksitlerin ödenmemesi
 halinde taraflar arasındaki sözleşmeye göre geriye kalan tüm borcun muacceliyet kazanması mümkün olduğundan bakiye kredi borcunun tamamı için hesabın kat edilmesinde hukuka aykırılık bulunmamasına, alacağın davalı kefillerin sorumlu olduğu miktarın, takip talebi ve kefalet limiti ile sınırlı olarak hüküm altına alınmasına, bankanın alacağının likit ve davalının itirazında haksız olması nedeniyle davacı lehine icra inkar tazminatı koşullarını oluşmasına, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının istinaf itirazlarının reddine karar vermek gerekmiştir.
 
@@ -191,6 +201,8 @@ halinde taraflar arasındaki sözleşmeye göre geriye kalan tüm borcun muaccel
 Davalılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160943000)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"Tüm bu belirlemeler ışığında somut olay değerlendirildiğinde;Davacı ile davalı arasında, davacının, davalıya tekstil malzemesi satması şeklinde ticari ilişkinin olduğu, ancak taraflar arasında akdedilmiş yazılı bir anlaşma ve/veya cari hesap sözleşmesi olmadığı,davacının cari hesap alacağını tahsil edememesi üzerine 19/12/2018 tarihinde, ödenmeyen fatura alacağını dayanak göstererek, davalı aleyhine ... sayılı takip dosyası ile icra takibine geçtiği, davalı tarafından yapılan itiraz üzerine huzurdaki itirazın iptali davalarının açıldığı,davalı-borçlunun itirazından sonra taraflar arasında 07/08/2019 tarihli protokol imzalandığı,yukarıda açıklandığı üzere bu protokolün borcun yenilenmesi sözleşmesi olduğu,davalının borcunun yenilenerek davalıya yeni süre verildiği,artık davacının eski borçtan kaynaklı olarak talepte bulunamayacağı anlaşıldığından davanın reddine,davacı tarafından girişilen icra takibinin kötüniyetli olduğu ispat edilemediğinden ve girişilen icra takibinin ilk başta haklı olduğu anlaşıldığından davalı vekilinin koşulları oluşmayan
 kötüniyet tazminatı talebinin reddine, ..." karar verilmiştir.

@@ -31,25 +31,37 @@ Buna göre İlk Derece Mahkemesince, davanın dernek yöneticilerinin kusurları
 
 ## Yargıtay 11. HD 2025/7412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198824600)
+
 Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına ve münferiden açılması halinde dava şartı olan zorunlu arabuluculuğa tabi tazminat isteminin, zorunlu arabuluculuğa tabi olmayan markanın hükümsüzlüğü istemi ile birlikte açılması durumunda ayrıca arabuluculuğa tabi olmayacağı hususunun gözetilmemesi doğru olmamışsa da, temyiz edenin sıfatı, ileri sürülen temyiz sebepleri ve hükmolunan davanın sonucuna göre yapılan istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 353/1-b(1) hükmü uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2025/930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133293200)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Arabuluculuk sürecinin başlaması ve sürelere etkisi" kenar başlıklı 16. maddesi ise şu şekildedir:
 
 ## Yargıtay 3. HD 2025/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133276800)
+
 Temyizen incelenen kararda belirtilen gerekçeye, özellikle davacının tacir olmadığı, ticari dava olmayan dava yönünden arabuluculuğun dava şartı olmamasına, muvazaalı işlem bulunduğu iddiasının davalı tarafça ispat edilemediğinin anlaşılmasına ve temyiz edenin sıfatına göre, davalının temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2024/4885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061087900)
 
 Uyuşmazlık, teminat mektubunun usulsüz olarak çözülmesi nedeni ile uğranılan kamu zararının tahsili istemine ilişkin açılan davada, zorunlu arabuluculuğun dava şartı olup olmadığı noktasında toplanmıştır.
 
 ## Yargıtay 11. HD 2024/4870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061050700)
+
 Dava, limited şirkette ayrılma akçesinin ve kâr payının tespiti ile davalıdan tahsiline yönelik alacak davası olup, uyuşmazlık dava şartı arabuluculuk tutanağının dava açıldıktan sonra ibraz edilip edilemeyeceği noktasında toplanmaktadır.
 
 ## Yargıtay 11. HD 2024/3880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045898800)
 
 Uyuşmazlık, incelemeye konu davanın arabuluculuk dava şartına tabi olup olmadığı noktasında toplanmaktadır.
 
@@ -57,33 +69,49 @@ Uyuşmazlık, incelemeye konu davanın arabuluculuk dava şartına tabi olup olm
 
 ## Yargıtay 11. HD 2024/3625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043629400)
+
 Uyuşmazlık, alacak istemine ilişkin açılan davada arabulucuğun dava şartı olup olmadığı, dava şartı olduğunun anlaşılması halinde bu dava şartının sağlanıp sağlanmadığı noktasında toplanmaktadır.
 
 ## Yargıtay 11. HD 2024/3049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058653100)
 
 Davacı temyiz dilekçesinde özetle; sözleşmenin Ek-1 olarak dava dilekçesi ekinde sunulduğunu, dosyada olmasa bile sözleşme içeriğinin dava dilekçesine yazıldığını, Mahkemenin sözleşmenin olmadığını gördüğünde davacıya soru sormadığını, davalıların sözleşmeyi bildiklerini, bu nedenle sunulmasının bile gerekmediğini, şirket tarafından açılmadığı gerekçesiyle reddedilen Ankara 14. Asliye Ticaret Mahkemesi’nin 2020/570 E. sayılı dosyasında da sözleşmenin ibraz edilip sözleşmeye dayalı cezai şart istendiğini, o davada da aynı taraflar ve vekillerin bulunduğunu, “sözleşme dosyada yok” denilerek Mahkemeyi yanıltmanın hukuka ve dürüstlük kuralına aykırılık taşıdığını, Mahkemenin sunulmadığı gerekçesiyle davayı reddettiği sözleşmeyi tarafların gördüğü, bildiği, üzerinde arabuluculuk görüşmeleri yapılan bir sözleşme olduğunu, sözleşmenin içeriğine ve varlığına kimsenin itiraz etmediğini, deliller arasındaki tanıkların sözleşme gereği yapılan görüşmeleri bildiğini, sözleşme hiç sunulmamış gibi savunma hakkının kısıtlandığını, hukuki dinlenme hakkının ve sürpriz karar yasağının ihlal edildiğini, davanın tek hakimle görülemeyeceğini ileri sürerek kararın bozulmasını istemiştir.
 
 ## Yargıtay 4. HD 2024/2190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025615200)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, İhtiyari Mali Mesuliyet Sigortası Genel Şartları, 6102 sayılı Kanun'un 1481 inci maddesi, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18 inci maddesi.
 
 ## Yargıtay 4. HD 2024/2110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119594000)
 
 6325 sayılı Arabuluculuk Kanunu'nun “Dava şartı olarak arabuluculuk” başlığı altında düzenlenen 18/A maddesinin (18) numaralı bendinde “Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hâllerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz.” hükmü yer almıştır. 2918 sayılı Kanun'un 97 nci maddesi ile zorunlu mali sorumluluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği dava şartı olarak düzenlenmiş olup, ayrıca arabuluculuğa gidilmesinin zorunlu olmadığı ve arabulucuya gidilmiş olmasının bir dava şartı olmadığı hususu dikkate alınarak karar verilmesi gereklidir.
 
 ## Yargıtay 6. HD 2024/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095121000)
+
 Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyle sınırlı ve usulüne uygun olarak istinaf inceleme ve denetiminin yapıldığı; dosya içeriği, kararın dayandığı gerektirici sebepler ve delillerin takdirinde bir isabetsizlik bulunmadığı, keza; davacı vekilinin arabuluculuğa başvuru Asliye Hukuk Mahkemeleri'nde dava açtıkları tarih itibariyle dava şartı olmadığına dair temyiz istemleri, arabuluculuğun 01.01.2019 tarihi itibariyle dava şartı olması gerekçesiyle yerinde görülmemiştir.
 
 ## Yargıtay 4. HD 2023/12320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118349300)
 
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile eldeki uyuşmazlığın zorunlu arabuluculuğa tabi olmasına, uyuşmazlığın doğru şekilde nitelendirilmiş olmasına ve kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davacılar vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
 
 ## Yargıtay 4. HD 2023/10764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114975500)
+
 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 370 inci maddesinin birinci fıkrası ve 371 inci maddesi, 6098 sayılı Türk Borçlar Kanunu'nun 54 ve 72 nci maddeleri, 5237 sayılı Türk Ceza Kanunu'nun 66-1-e ve 89 uncu maddeleri, 2918 sayılı Karayolları Trafik Kanunu'nun 85, 89, 90, 91 ve 109 uncu maddeleri, Zorunlu Mali Sorumluluk Sigortası Genel Şartları, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18-A-15 maddesi.
 
 ## Yargıtay 4. HD 2023/6227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013385300)
 
 6098 sayılı Kanun'un 28 ve 54 üncü maddeleri, 2918 sayılı Kanun'un 85, 89, 90, 91 ve 111 inci maddeleri, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369 uncu maddesinin birinci fıkrası ile 370 ve 371 inci maddeleri, Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartları, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18 inci maddesi.
 
@@ -91,17 +119,25 @@ Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, da
 
 ## Yargıtay 11. HD 2023/5898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110020700)
+
 Uyuşmazlık, davanın arabulucuk dava şartı noksanlığı nedeniyle reddine ilişkin kararının isabetli olup olmadığı noktasında toplanmaktadır.
 
 ## Yargıtay 11. HD 2023/5106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988743400)
 
 Uyuşmazlık, taraflar arasındaki ticari satımdan kaynaklanan alacak istemine ilişkin olup somut olayda arabuluculuk dava şartının yerine getirilip getirilmediği hususlarında toplanmıştır.
 
 ## Yargıtay 11. HD 2023/4750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943361600)
+
 Uyuşmazlık, taraflar arasındaki arabuluculuk görüşmelerinin usûle uygun olarak yürütülüp yürütülmediği ve dava şartının yerine getirilip getirilmediği hususlarında toplanmaktadır.
 
 ## Yargıtay 11. HD 2023/4136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933340900)
 
 Uyuşmazlık, taraflar arasındaki davanın zorunlu arabuluculuğa tabi olup olmadığı ve arabuluculuk dava şartı eksiliğinin tamamlanabilir bir eksiklik olup olmadığına ilişkindir.
 
@@ -109,35 +145,51 @@ Uyuşmazlık, taraflar arasındaki davanın zorunlu arabuluculuğa tabi olup olm
 
 ## Yargıtay 6. HD 2023/3417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985043500)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun 369 ncu maddesinin birinci fıkrası, 370 ve 371 nci maddeleri, 6102 sayılı Türk Ticaret Kanununun 5/A maddesi, 6235 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesi,…
 
 ## Yargıtay 11. HD 2023/2637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940836200)
 
 Uyuşmazlık, arabuluculuk dava şartının aranması ve arabuluculuğa başvurunun olmaması halinde davacıya arabuluculuk tutanağını sunması için süre verilmesinin gerekip gerekmediği noktasında toplanmaktadır.
 
 ## Yargıtay 6. HD 2023/2456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944382900)
+
 Manisa Arabuluculuk Bürosu 2020/246 dosya nolu dosyasında dava konusu eser sözleşmesine ilişkin ayıp iddiasına ilişkin uyuşmazlığın anlaşma ile sonlandığı, arabuluculuk son tutanağında anlaşmaya konu 12.12.2019 teklif verilen tarihli sözleşmesi ile satın alınan Özel İmalat Oluk Makinası ile ilgili, iş bu anlaşma hükümleri doğrultusunda taraflar arasında başka bir ihtilaf kalmadığının ayrıca belirtildiği anlaşıldığından davacı vekilinin temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 3. HD 2023/1561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964832100)
 
 Temyizen incelenen davada, taraflar arasında imzalanan sözleşmeye göre mahkemenin yetkili olduğu, tarafların tacir olmaması ve davanın mutlak ticari dava olmaması nedeniyle zorunlu arabuluculuk şartının bulunmadığı, uyuşmazlığın tarafların arasında imzalanan protokol gereği davacı tarafından ödenen fakat davalı tarafından kullanılmayan demirbaş giderinin iadesi istemine ilişkin olmakla, alınan bilirkişi raporuna göre davalı tarafından sunulan muhasebe işlem fişi ve taşınır işlem fişlerine göre davacının harcanmayan demirbaş gideri kadar alacaklı olduğunun hesaplandığı anlaşılmıştır. Hal böyle olunca tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre karar usul ve kanuna uygun olup, davalının temyiz itirazlarının reddi ile kararın onanması gerekmiştir.
 
 ## Yargıtay 4. HD 2022/5340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748136600)
+
 Karar, davacı vekilince temyiz edilmiş, dosya temyiz incelemesine gönderildikten sonra davacı vekili Av. ... 14/02/2022 tarihli dilekçesi ile davalı taraf ile ihtiyari arabuluculuk sürecinde sulh olduklarından bahisle davadan feragat ettiklerini beyan etmiştir.
 
 ## Yargıtay 11. HD 2022/5162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794158100)
+
 İstinaf mahkemesince, davalı şirkete verildiği iddia olunan para borcundan kaynaklı alacak talebi yönünden davacının davadan önce arabulucuya başvurduğunun anlaşıldığı gerekçesiyle davacının bu husustaki istinaf başvurusunun kabulüne, HMK'nın 353/1-a.6. maddesi gereğince kararın kaldırılmasına ve taraflarca bu hususta davanın esası ile ilgili olarak ileri sürdükleri ve sundukları tüm deliller toplandıktan,incelenip değerlendirildikten sonra sonucuna göre bir karar verilmek üzere davanın yeniden görülmesi için dosyanın kararı veren mahkemeye geri gönderilmesine, davacı tarafın hisse devir bedelinden kaynaklı alacak talebi yönünden ise mahkeme kararında usul ve yasaya aykırı bir yön bulunmadığı gerekçesiyle davacının bu husustaki istinaf talebinin esastan reddine karar verilmiş, kararı davacı vekili temyiz etmiştir.
 
 ## Yargıtay 3. HD 2022/4898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792507700)
 
 6102 sayılı Türk Ticaret Kanunu’nun (TTK) “Dava şartı olarak arabuluculuk” başlıklı 5/A maddesinin birinci fıkrası; “(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.” hükmünü içerir.
 
 Bu hükme göre alacak ve tazminat taleplerini içeren ticari davalar yönünden dava açılmadan önce arabulucuya başvurulmuş olması, dava şartıdır. Bu hükmün hangi davalar yönünden uygulanması gerektiğini belirlemek yani hangi davalarda dava açılmadan sönce arabulucuya başvurulması dava şartının aranacağını tespit etmek bakımından ise “ticari dava” kavramının üzerinde durulması gerekecektir.
 
 ## Yargıtay 11. HD 2022/1846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748872000)
 
 Davalı...Akaryakıt İnşaat San. ve Tic. A.Ş. vekili, dava şartı olan arabuluculuk müessesine başvurulmadığını, borcun mevcut borçlu ve kefillerden taşınmaz ipotekleri, hisse rehinleri, teminat çekleri, üçüncü kişilerdeki hak ve alacaklarını haciz ile tahsil kabiliyeti olduğu halde müvekkili şirket ile borçlu şirket arasında organik bağ olduğu iddia edilerek açılan davanın kötü niyetli olduğunu, borçlu şirket ile müvekkili şirketin faaliyet konularının farklı olduğunu savunarak davanın reddini istemiştir.
 
@@ -147,6 +199,8 @@ Davalı Sivas Araç Muayene İşletmeciliği Ticaret A.Ş. vekili, yetki itirazl
 
 ## Yargıtay 11. HD 2022/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733769400)
+
 Dava, taraflar arasında 6325 Sayılı Hukuk Uyuşmazlıklarında Arabulucuk Kanunu gereğince yürütülen arabulucuk sürecinde yetki itirazında bulunulması nedeniyle yetki itirazının mahkemece değerlendirilmesine ilişkindir.
 
 Bu karar aleyhine Adalet Bakanlığı’nın yazısı üzerine Yargıtay Cumhuriyet Başsavcılığı tarafından, TTK.’nın 561. maddesinde belirtilen yetki kuralının kesin yetki olmadığı, genel mahkemelerin yetkisini ortadan kaldırmadığı, HMK’nın 6. maddesine göre genel yetkili mahkemenin davalının davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, 9. maddeye göre Türkiye’de yerleşim yeri bulunmayanlar hakkında genel yetkili mahkemenin davalının Türkiye’de mutad meskeninin bulunduğu yer mahkemesi olduğu, davalının ticaret odası kayıtlarında ve vekaletnamelerde adresinin Şişli/İstanbul olarak belirtildiği, mutad meskeninin İstanbul olarak kabul edilerek İstanbul Arabuluculuk Bürosu'nun yetkili olduğu, mahkemece verilen kararın usul ve yasaya aykırı olduğu gerekçesiyle kanun yararına bozma yoluna başvurmuştur.
@@ -154,6 +208,8 @@ Bu karar aleyhine Adalet Bakanlığı’nın yazısı üzerine Yargıtay Cumhuri
 Talep, arabuluculuk sürecinde ... tarafından milletlerarası yetki itirazında bulunulması üzerine mahkemece yetki itirazına ilişkin yapılan değerlendirme istemine ilişkindir.
 
 ## Yargıtay 17. HD 2018/12056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500897700)
 
 Ayrıca 6102 sayılı TTK'nın 5.maddesinden sonra gelmek üzere 6.12.2018 tarihli 7155 sayılı Kanunun 20.maddesi ile eklenen 5/A maddesi gereğince "Bu Kanunun 4'üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi getirilmiş olup bu durumda trafik…
 

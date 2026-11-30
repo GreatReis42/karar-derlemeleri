@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 21. HD 2019/5392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543097300)
+
 Davacı, 506 sayılı Yasa kapsamında yaşlılık aylığı almakta iken 5510 sayılı Yasanın 4/c maddesi kapsamında çalışması nedeniyle Kurum tarafından 5335 sayılı Kanunun 30.maddesine dayanılarak , 23/12/2011-17/11/2014 arası ödenen yaşlılık aylığının 5510 sayılı Yasanın 96.maddesine göre yersiz ödeme olarak iadesi istemiyle Sosyal Güvenlik Kurumu tarafından kendisine borç bildirim belgesi gönderildiğini, Kurum işleminin hukuka aykırı olduğunu belirterek ,davalı Kuruma 61.345,81 TL borcu olmadığının tespitine,aylığından yapılan kesintilerin yasal faizi ile iadesine karar verilmesini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının hü
 
 ## Yargıtay 19. HD 2019/5335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565739000)
+
 Davacılar vekili, davacıların muris ... mirasçıları olduğunu ve mirası süresi içinde reddettiğini, mirasın reddi kararının 25/12/2014 tarihinde kesinleşmesinden sonra davalı banka tarafından muris ... kredi kartı borcunun tahsili için mirasçılar hakkında 27/02/2015 tarihinde icra takibi başlatıldığını, davacıların ödeme emrini tebliğ aldıktan sonra alacaklı davalı banka vekili ile görüşerek mirasın reddi kararını davalı banka vekiline göndermelerine rağmen davalı bankanın icra işlemlerine devam ettiğini ileri sürerek davacıların davalıya borçlu olmadığının tespiti ile % 20'den az olmamak üzere tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacılara ödeme emrinin 11/03/2015 tarihinde tebliğ edildiğini, davacıların icra dosyasına itirazda bulunmadığını, takibin kesinleşmesi sonrasında 09/04/2015 tarihinde menkul haczi talep edilerek fiili haciz için gidildiği adresin kapalı olması nedeniyle muhtıra bırakılması sonrasında davacılardan ...'nın kendilerine telefon ederek mirası reddettiklerini bildirdiğini ve bir hafta sonra mirası ret kararını faks ile gönderdiğini, davacı ile yapılan görüşme esnasında davacı ... adına kayıtlı taşınmazın önceden muris ... adına kayıtlı iken 3 kez 3. kişilere satılıp geri alındığı ve en son davacı ... adına tescil edildiğinin anlaşıldığını, bu taşınmazın muvazaalı olarak davacı adına devredildiği kanaatine varıldığını, davanın açılmasına davacıların sebebiyet verdiğini ve bu nedenle yargılama giderlerinden davacıların sorumlu tutulması gerektiğini savunarak davanın reddini istemiştir.
@@ -60,6 +64,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz isteğinin k
 
 ## Yargıtay 15. HD 2019/5041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553110500)
+
 Taraflar arasında imzalanan 02.06.2002 tarihli sözleşmenin 4. maddesi gereğince, davalı yüklenici şirketin sözleşme uyarınca kesmiş olduğu faturalara %18 KDV uygulamasının sözleşme ve mevzuat hükümlerine göre doğru olduğu, davacı tarafından indirimli KDV uygulamasından yararlanma şartlarına ilişkin başkaca delil ve belge sunulmadığından ... 14. İcra Müdürlüğü'nün 2014/19842 Esas sayılı icra takip dosyasına borçlu bulunmadığı yönündeki talebinin yerinde olmadığı gerekçesi ile davanın esastan reddine karar verilmiştir. Kararın verildiği 2018 yılında yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin “Tarifelerin üçüncü kısmına göre ücret” başlıklı 12. maddesindeki “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla...
 Tarifenin üçüncü kısmına göre belirlenir.” düzenlemesi uyarınca reddine karar verilen miktar üzerinden Tarifenin İkinci Kısmının Üçüncü Bölümünde belirtilen oranlarda nispi vekâlet ücretine hükmedilmesi gerekirken İkinci Bölümde belirtilen maktu vekâlet ücretine hükmedilmesi doğru olmamıştır.
 
@@ -68,6 +74,8 @@ Tarifenin üçüncü kısmına göre belirlenir.” düzenlemesi uyarınca reddi
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2. bent uyarınca davalının diğer temyiz isteminin kabulü ile mahkeme kararının 3. bendinde yer alan “2.180,00” rakamının hüküm fıkrasından çıkarılarak yerine “13.262,00” rakamının yazılmasına, kararın düzeltilmiş ve değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2019/5024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685117700)
 
 Davacı vekili, davalının Antalya 8. İcra Müdürlüğünün 2012/10245 E sayılı takip dosyasında 20/01/2015 tarihli derece kararı ve sıra cetveline konu birinci sıradaki alacağın muvazaalı olduğunu, ayrıca Antalya 3. İcra Müdürlüğünün 2014/1244 E sayılı dosyasındaki alacağının avukatlık ücretinden kaynaklı olması sebebiyle rüçhanlı alacaklardan olduğunu, bu sebeple birinci sırada değerlendirilmesi gerektiğini ayrıca müvekkili ...'nın davalıya karşı menfi tespit davası açtığını, öncelikle bu davanın sonucunun beklenmesi gerektiğini ileri sürerek, öncelikle Antalya 8.
 
@@ -83,13 +91,15 @@ Kanun hükmü böyle yorumlanıp uygulanmadığı takdirde, hukuki güvenlik zaf
 
 ## Yargıtay 13. HD 2019/4439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511328800)
+
 Davacılar, davalılardan...... avukatlık yaptığını, ... ... Mahkemesi'nin 2012/419 esas sayılı dosyasında karşı tarafın vekilliğini üstlendiklerini, davanın feragatle sonuçlandığını ancak sulh olmadıklarını buna rağmen davalı avukatların hasım olarak kendilerinden de akdi ve karşı yan vekalet ücretlerinin tahsilini istediklerini, bu ücretlerden dolayı borçlu olmadıklarının tespitine karar verilmesini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
 
 …
 
-Mahkemece, asıl davanın kabulüne, karşı davanın ise davalılar......yönünden reddine, davalı ... yönünden ise kısmen kabulüne karar verilmiş; hüküm, davalılar-karşı davacılar Serkan Okçu, ... ve ... tarafından temyiz edilmiştir.
+Mahkemece, asıl davanın kabulüne, karşı davanın ise davalılar......yönünden reddine, davalı ... yönünden ise kısmen kabulüne karar verilmiş; hüküm, davalılar-karşı davacılar ..., ... ve ... tarafından temyiz edilmiştir.
 
 …
 
@@ -101,6 +111,8 @@ Zira Yargıtay İçtihatı Birleştirme Büyük Genel Kurulu tarafından 05.10.2
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların (karşı davacılar) sair temyiz itirazlarının reddine, 2. ve 3. bentte açıklanan nedenlerle hükmün davalılar (karşı davacılar) yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/3880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513390200)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -116,12 +128,16 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itira
 
 ## Yargıtay 15. HD 2019/2786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514786500)
+
 Davada, davalı belediye vekili lehine vekâlet ücreti tayin edilirken, karar tarihi itibariyle yürürlükte olan Avukatlık Asrgari Ücreti Tarifesi’ne göre hesaplanan 300,00 TL dilekçe yazım ücretine hükmedilmiştir. Ancak Tarife’nin 7. maddesinde; görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda tarife’de yazılan ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, ikinci kısmın ikinci bölümünde yazılı miktarları geçemez, denmektedir. Somut olayda, ön inceleme duruşmasında dava takipsiz kaldığından; davalı vekili lehine 2015 yılı Asgari Ücret Tarifesi’nin ikinci kısım ikinci bölümünde asliye mahkemelerinde görülen davalır için belirlenen 1.500,00 TL maktu ücretin yarısına hükmedilmesi gerekirken, mahkemece dilekçe yazım ücreti olan 300,00 TL’ye hükmolunması doğru olmamıştır.
 Açıklanan nedenle kararın bozulması gerekir ise de; düşülen bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulüne, mahkeme kararının hüküm fıkrasının 4. paragrafının ikinci satırında yer alan “AAÜT’ye göre saptanan dilekçe yazım ücretinin” rakam ve kelimelerinin karardan çıkarılmasına, yerine “Avukatlık Asgari Ücret Tarifesi’nin 7. maddesine göre, tarifenin ikinci kısım ikinci bölümüne göre hesaplanan 750,00 TL vekâlet ücretinin” rakam ve kelimelerinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2019/2711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514724000)
 
 6100 sayılı HMK 323/1-ğ maddede vekille takip edilen davalarda kanun gereğince takdir olunacak vekalet ücretinin yargılama gideri olduğu, 326/2. maddede ise, davada taraflardan her birinin kısmen haklı çıkması halinde yargılama giderlerinin tarafların haklılık oranında paylaştırılacağı düzenlenmiştir. Karar tarihine göre uygulanması gereken 21.12.2015 tarihli Avukatlık Asgari Ücret Tarifesi'nde; tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla) tarifenin üçüncü kısmına göre belirleneceği (13/1), ancak hükmedilen ücretin kabul veya reddedilen miktarı geçemeyeceği (13/2) düzenlemesi mevcuttur.
 
@@ -130,6 +146,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabu
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile gerekçeli kararın hüküm fıkrasının 5. bendinden sonra gelmek üzere "vekille temsil olunan davalı lehine Avukatlık Asgari Ücret Tarifesi'nce tayin ve takdir 996,00 TL vekâlet ücretinin davacıdan alınarak, davalıya verilmesine" söz dizisi yazılıp eklenmek suretiyle, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 20. HD 2018/7853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466037900)
 
 Davacı vekili 07.11.2013 havale tarihli dava dilekçesi ile özetle; davalılar aleyhine bağımsız bölüm numaralarına ait ödenmeyen aidatların tahsili amacı ile ... İcra Müdürlüğünün 2012/83 E. sayılı dosyası ile ilamsız takip başlatıldığını, davalı borçluların haksız itirazı nedeniyle takibin durdurulduğunu, davalı borçluların ... ili, ... ilçesi, İskele mahallesi, Mutludede mevkii 4489, 4562 ve 4563 parsel sayılı taşınmazlar üzerinde bulunan dubleks mesken ve kısım işyerlerinde kat maliki olduklarını, site yönetim kurulu kararları gereği aidat ödemelerinin ev sahipleri tarafından ödeneceğinin imza altına alındığını beyanla davalıların itirazının iptali ile takibin devamına, davalılardan icra inkar tazminatının müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -143,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ve davalıların temyiz itiraz
 
 ## Yargıtay 10. HD 2018/7153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449592400)
+
 Mahkemece, yapılan yargılama neticesinde ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
 
 …
@@ -155,11 +175,15 @@ S O N U Ç : Hükmün 2 fıkrasında yer alan “1.500,00” rakamlarının çı
 
 ## Yargıtay 8. HD 2017/11877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377731700)
+
 Somut olayda takip dayanağı ilamın Vergi Mahkemesince verilen idari işlemin iptaline ilişkin olduğu uygulanması için kesinleşmesinin gerekmediği, asıl alacak yönünden likit olmayıp eda hükmü taşımamakta ise de yargılama gideri ve avukatlık ücreti alacağı yönünden eda hükmü taşımaktadır. Bu alacaklar ve faizleri yönünden takip yapılmasında bir usulsüzlük bulunmamaktadır. Mahkemece anılan husus gözardı edilerek takibin tümden iptaline karar verilmesi doğru değildir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA; taraflarca İİK’nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine …
 
 ## Yargıtay 13. HD 2017/9196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392146800)
 
 Davacı, davalılardan... Termal Şti. ile 31.02.2012 tarihinde ... sayılı tarihsiz Devre Mülk Pay Vaadi Sözleşmesi imzalandığını, sözleşme gereği 11.290,00 TL.yi ödeyerek yükümlülüğünü yerine getirdiğini, ancak davalının yükümlülüklerini yerine getirmediğini, sözleşmenin yasalara aykırı olarak düzenlendiğini, hiçbir şekilde devre tatil hakkını kullanmadığını, sözleşmenin yasal geçerliliğinin bulunmadığını belirterek davalı ile yapılan devre tatil sözleşmesinin iptaline, davalıya ödenen 11.200,00 TL.'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, sözleşmeyle birlikte imzalanan 1 adet 14.000,00 TL.bedelli senedin iptaline, bu senetle ilgili davalılara borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -175,6 +199,8 @@ A.Ş. kendisini vekille temsil ettirmiş olduğundan AAÜT gereğince 900,00 TL 
 
 ## Yargıtay 4. HD 2017/8311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385970800)
+
 Davacı, elden nakden verilen borcun tahsili iddiasıyla, davalı tarafından kendisi aleyhine icra takibi başlatıldığını, takibin kesinleştirilerek tarafına ait araçlar üzerine haciz konulduğunu, takip, haciz ve yakalama kararlarının iptali için ... Asliye Hukuk Mahkemesi'nin 2010/146 esas sayılı dosyası üzerinden menfi tespit davası açmak zorunda kaldığını, menfi tespit dosyasında; İİK'nun 72/3. maddesi uyarınca takip borcunun tamamı ile %15 teminat bedeli olan 54.625,00 TL naktin dosyaya depo edildiğini, bu miktardaki paranın 09/08/2010 tarihinden iade alındığı tarih olan 01/08/2012 tarihine kadar icra dosyasında bağlı kalması nedeniyle zarara uğradığını, ayrıca icra takibi ile ilgili davalarda kendisini temsil eden avukata vekalet ücreti ödediğini belirterek, maddi tazminat isteminde bulunmuştur.
 
 Davalı, davanın reddedilmesi gerektiğini savunmuştur.
@@ -188,6 +214,8 @@ Vekâlet ücreti yargılama giderlerinden olup, karşı tarafa yükletilmesi ger
 SONUÇ: Temyiz edilen kararın, (2) numaralı bentte gösterilen nedenlerle davacı yararına, (3) numaralı bentte gösterilen nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/7646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377547200)
 
 Davacı vekili, davalının dava dışı borçlu İlker ... aleyhine .... İcra Müdürlüğü’nün 2015/9462 esas sayılı dosyası ile yürüttüğü takip nedeniyle müvekkiline .... haciz ihbarnamesi gönderildiğini, ihbarnamenin ....09.2015 tarihinde tebliğ edildiğini, önceki ihbarnamelerden geç haberdar olduklarını, bu sebeple her üç ihtarnameye itirazların birlikte sunulduğunu iddia ederek müvekkilinin İİK.’nun 89/... maddesi uyarınca borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -203,6 +231,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 20. HD 2017/6614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367406900)
+
 Dava dilekçesinde, maliki bulunduğu nolu dubleks dairede yakıt ücretlerini son 5 yıl içinde olarak yanlış hesaplanmak sureti ile yıllık 635 TL fazla yakıt tahsilatı yapıldığı, 2013 yılında yapılan toplantıda ilgili yanlışlık düzeltilmiş yeni yapılan işletme projesi ile indirimli olarak yakıt ücretlerinin tahsiline karar verildiği, 2013 yılında yapılan işletme projesi ile fazla yapılan ödemelerin iadesi veya mahsubu gerekirken davalı yönetimin işbu talepleri görmezden geldiğini, fazlaya ilişkin talep hakkı saklı kalmak kaydı ile tarafından hukuku aykırı şekilde fazla tahsil edilen yakıt ücreti olan 3.175 TL'nin davalı yönetimden alınıp tarafına ödenmesine, davalı yönetime 300 TL borçlu olmadığının tespitine, yargılama giderleri ve avukatlık ücretinin davalı yönetime yükletilmesi istenilmiştir.
 
 …
@@ -210,6 +240,8 @@ Dava dilekçesinde, maliki bulunduğu nolu dubleks dairede yakıt ücretlerini s
 Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, davacı kat malikinin ödemekle yükümlü olduğu ortak gider alacağının belirlenerek oluşan sonuca göre karar verilmesi usul ve yasaya uygun bulunduğundan, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2017/5553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361094600)
 
 Mahkemece, asıl alacak olarak takibe konulan mahkeme vekalet ücretine son mahkeme karar tarihi olan 26/12/2013 tarihinden itibaren faiz yürütülmesi gerektiği gerekçesiyle şikayetin kabulüne, vekalet ücreti alacağına ilişkin faizin...2. Asliye Hukuk Mahkemesi'nin 2012/197 esas, 2013/507 karar sayılı ilamının karar tarihi olan 26/12/2013 tarihi esas alınarak hesaplanmasına karar verilmiş olup hüküm alacaklı vekilince temyiz edilmiştir.
 

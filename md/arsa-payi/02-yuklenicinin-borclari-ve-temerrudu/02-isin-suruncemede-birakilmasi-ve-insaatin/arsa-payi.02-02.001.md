@@ -215,7 +215,7 @@ Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup mahkemece 
 
 …
 
-Davacı davasında davalı arsa sahipleri ile dava dışı yüklenici Nihat Kezer arasında kat karşılığı inşaat sözleşmesi düzenlendiğini, sonradan bu sözleşmenin mahkeme kararı ile geriye etkili olarak feshedildiğini, kendisinin dava dışı yüklenicinin davalılardan olan alacağını temlik aldığını ancak davalıların gönderilen ihtara rağmen borçlarının olmadığı yönünde itirazda bulunarak ödemede bulunmadıklarını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 25.000,00 TL davalılardan tahsiline karar verilmesini istemiştir.
+Davacı davasında davalı arsa sahipleri ile dava dışı yüklenici ... arasında kat karşılığı inşaat sözleşmesi düzenlendiğini, sonradan bu sözleşmenin mahkeme kararı ile geriye etkili olarak feshedildiğini, kendisinin dava dışı yüklenicinin davalılardan olan alacağını temlik aldığını ancak davalıların gönderilen ihtara rağmen borçlarının olmadığı yönünde itirazda bulunarak ödemede bulunmadıklarını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 25.000,00 TL davalılardan tahsiline karar verilmesini istemiştir.
 
 Mahkemece 06.07.2011 tarihinde verilen karar ile davanın kabulüne karar verilmiş, bu kararın davalılar Atilla ve Ahmet tarafından temyizi üzerine Yargıtay 23. Hukuk Dairesi'nin 05.07.2012 gün 2012/1534 Esas 2012/4684 Karar sayılı sayılı ilâmı ile …
 

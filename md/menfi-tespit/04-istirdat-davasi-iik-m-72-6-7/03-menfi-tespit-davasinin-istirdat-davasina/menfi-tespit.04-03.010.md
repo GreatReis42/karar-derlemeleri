@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2025/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156233700)
+
 Davalı ... süresi içerisinde cevap dilekçesi sunmamış olup, vekili aracılığı ile sunduğu 28/09/2018 tarihli beyan dilekçesi ile: davalının şehir dışında olması sebebi ile tebligattan haberdar olmadığını, hak kaybının önlenmesi, adil yargılanma ve hakkaniyet ilkeleri gereğince inkarın ispatı açısından delillerini sunmak üzere taraflarına ek süre verilmesini talep etmiştir.
 
 …
@@ -31,6 +33,8 @@ Davaya dayanak çekin asıl davada eser sözleşmesinden kaynaklı olarak avans 
 çekin tahsil tarihi itibariyle 17.110.00.TL'sı yönünden avans faiziyle birlikte asıl dava davalısı ve birleşen dava davalısı ... şirketi tarafından birlikte iadesinin gerektiği dikkate alınarak mahkemece davacı tarafından açılan asıl ve birleşen davanın kısmen kabulü ile 17.110.00.TL'nın asıl dava davalısı ve birleşen dava davalısınından çek tahsil tarihi olan 23.07.2018 tarihinden itibaren işleyecek avans faizi ile birlikte müştereken ve müteselsilen alınarak asıl dava ve birleşen dava davacısına verilmesine karar verilmesi gerekirken yukarıda yazılı yanlış gerekçe ile birleşen davanın reddine, asıl davada ise çek tahsil tarihinden itibaren faiziyle birlikte tahsili belirtilmeden yazılı şekilde kısmen kabul kararı verilmesi usul ve yasaya aykırı olup, doğru görülmemiştir.
 
 ## İstanbul BAM 16. HD 2025/745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147213500)
 
 GEREKÇE Dava, menfi tespit istemi ile açılmış, yargılama sırasında istirdat davasına dönüşmüştür. İlk derece mahkemesince davanın reddine karar verilmiştir. Bu karara karşı davacı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Somut uyuşmazlıkta; ilk derece mahkemesince Dairemizin kaldırma kararına istinaden 25.806,79 TL üzerinden dava harcı tamamlatılmıştır. Karar tarihi olan 11/02/2025 itibarı ile istinaf kesinlik sınırı 40.000TL'dir. Bu durumda ilk derece mahkemesinin kararı kesin nitelikte olmakla davacı vekilinin istinaf isteminin HMK 346, 341/2 Maddeleri gereğince usulden reddine karar vermek gerekmiştir.
 
@@ -44,6 +48,8 @@ Oysa arabuluculuk sonucu verilen kararlar ilam hükmünde olup, cebri icra yolun
 
 ## İstanbul BAM 44. HD 2025/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142194900)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesince; davanın kabulü ile;... sayılı dosyası ve bu dosyaya konu 05/02/2017 keşide tarihli 86.000 TL meblağlı, ...bank ... şubesine ait, ... çek nolu çekten dolayı davacının davalılara borçlu olmadığının tespitine,110.000 TL nin 25/10/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Şirketinden alınarak davacı tarafa verilmesine,Koşulları gerçekleşmediğinden davacının kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -56,6 +62,8 @@ Madde gereğince yatırmasının ihtar olunduğu, vasiye 06/05/2025 tarihinde mu
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;Kısıtlı ...'ın istinaf başvurusunun YAPILMAMIŞ SAYILMASINA,Davalı ... Şti. vekilinin yerinde görülmeyen istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146541700)
 
 Davalı vekili, kayıtsız şartsız borç ikrarı niteliğindeki bonodan kaynaklı borcunun olmadığını iddia eden davacı yanın bu iddiasını ispatla mükellef olduğunu bildirerek davanın reddini istemiştir.
 
@@ -73,6 +81,8 @@ Kabule göre de davacı yanca icra takip dosyasına dava tarihinden sonra ödeme
 
 ## İzmir BAM 14. HD 2025/646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151518800)
+
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Taraflar arasında 19/04/2017 tarihli eser sözleşmesinin imzalandığını, sözleşme gereği iş sahibinin davalı şirkete 20/12/2017 tarihine kadar 1.140.000,00 TL ödemeyi taahhüt ettiğini, davalı şirketin ise sözleşmeye konu prefabrik depo ve idari binayı inşa etmeyi taahhüt ettiğini, iş sahibinin sözleşme gereği edimini yerine getirmediğini ve eksik ödeme yaptığını, akabinde ... 27.
 
 …
@@ -85,6 +95,8 @@ Dava, eser sözleşmesinden kaynaklanan menfi tespit ve istirdat istemine ilişk
 
 ## İzmir BAM 11. HD 2025/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137366900)
+
 Somut olayda, ilk derece mahkemesince tüm deliller toplanıp takip dosyası da getirtildikten sonra konusunda uzman bilirkişiden asıl ve ek rapor aldırtılmıştır. Aldırılan asıl ve ek rapor ile tüm dosya kapsamı ve icra takip dosyası birlikte değerlendirildiğinde mahkemenin de kabulünde olduğu gibi, özellikle denetime ve karar vermeye elverişli bilirkişi asıl ve ek raporları ve tüm dosya kapsamına göre takibe konu davacıya ait taşınmazlar ve ipoteklerin iş bu davaya konu kredi sözleşmeleri için verilmediği, takibe konu sözleşmeyi kapsamadığı ve buna göre davacının takibe konu kredi sözleşmelerine yönelik sorumluğunun bulunmadığı açıklığa kavuşmuş bulunmaktadır. Aynı şekilde dava devam ederken takibe konu sözleşmeyi kapsamadığı halde icra-i satışı gerçekleştirilen taşınmazlar yönünde ise dava kendiliğinden istirdat davasına dönüşmüş olup, satış bedeli yönünden ödenen tüm bedelin davalıdan istirdadına, diğer taşınmazlar yönünden ise menfi tespit davasına devam olunarak kabulüne karar verilmesinde anılı nedenlerle bir isabetsizlik bulunmadığından davalı tarafın istinaf istemi yerinde görülmemiştir.
 
 …
@@ -93,6 +105,8 @@ Taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1
 
 ## Adana BAM 9. HD 2025/598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136967900)
+
 Davacı vekili dava dilekçesinde özetle; davalı kooperatif üyeleri ... ve ...'in 30/10/2014 tarihinden itibaren kullanacakları kredilerin teminatına mesken vasıflı taşınmazı 150.000,00.TL limitle sınırlı olarak ipotek ettirildiğini, kooperatif yönetiminin kredileri iptal ettirerek kullandırmadığını, müvekkiline ait taşınmazın ipoteğin geçmiş borçları kapsadığı iddiasıyla kredi borçluları ve ipotek borçlusu müvekkili aleyhine Adana 4. İcra Müdürlüğü'nün 2015/... ve 2015/... esas sayılı dosyalarında ipoteğin paraya çevrilmesi yoluyla ilamsız takip başlatıldığını, ipoteğin 30/10/2014 tarihinden sonra kullandırılacak kredilere teminat oluşturduğundan bahisle takibe itiraz edildiğini, itirazın Adana 3.
 
 …
@@ -100,6 +114,8 @@ Davacı vekili dava dilekçesinde özetle; davalı kooperatif üyeleri ... ve ..
 Somut olayda, iş bu dava menfi tespit talebiyle açılmış olup, yargılama sırasında davacıya ait taşınmazın satılması sonucu ipotekli taşınmaz ile temin edilen borcun bir kısmının davalıya ödendiği, bu itibarla İİK 72/6 maddesi uyarınca davaya istirdat davası olarak devam edilmesi gerekirken, mahkemece davacı vekilinin 06/02/2020 tarihi beyan dilekçesi uyarınca yanılgılı değerlendirme yapılarak 6100 sayılı HMK'nın 125. maddesi gereği davaya tazminat davası olarak devam edilmesinin açıkça usul ve yasaya aykırı olduğu, yukarıda zikredilen kanun hükmünün emredici nitelikte olduğu ve taşınmazın satılması ile birlikte tahsil edilen miktar yönünden menfi tespit davasının istirdat davasına dönüştüğü gözetilmeksizin davaya tazminat davası olarak devam edilmesinin emredici kanun hükümlerine aykırı olduğu, davacının taşınmazın satılmasından kaynaklı tazminat isteminin ayrı bir davanın konusunu oluşturduğu anlaşılmakla istinafa konu kararın bu sebeple kaldırılması gerekmiştir.
 
 ## İstanbul BAM 16. HD 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136940400)
 
 GEREKÇE Dava, menfi tespit istemi ile açılmış, yargılama sırasında istirdat davasına dönüşmüştür. İlk derece mahkemesince davanın kabulüne karar verilmiştir. Bu karara karşı davalı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Somut uyuşmazlıkta; takibe konu bonolarda davacının ad-soyadının yer almadığı, keşideci olarak yer alan dava dışı ....Şti'nin kaşesi üzerinde çift imza bulunduğu, açığa atılı imza da bulunmadığı anlaşılmaktadır. Bu durumda, dava dışı şirketin temsilcisi olduğu iddiası ile davacı aleyhine kambiyo senedine dayalı takip başlatılması yerinde olmadığı gibi, davacının bonolar yönünden imzası ve şahsi sorumluluğu bulunmadığından davalı ve dava dışı şirketin defterlerinin incelenmesinin esasa etkili olmayacağı dikkate alındığında mahkemece davanın reddine karar verilmesinde usul ve esas yönünden hukuka aykırılık görülmemiş, davalı vekilinin istinaf isteminin HMK 353.1.b.1 maddesi gereğince esastan reddi gerekmiştir.
 
@@ -114,6 +130,8 @@ Davacı vekili tarafından ibraz edilen 20.1.2019 dilekçesi ile, 29.02.2016 tar
 İcra takibine konu olan bonolar yönünden davacılardan ...'a ait aracın icra yoluyla 37.550 TL.'ye satıldığı, icra takibine ilişkin menfi tespit davasının 37.550 TL.'lik kısmının kendiliğinden istirdata dönüştüğü görülmüş, bu bedelinde davalıdan alınarak (istirdat edilerek) davacılardan ...'a verilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2025/482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134886100)
 
 İLK DERECE MAHKEME KARARI: Davanın açıldığı Çorlu 3. AHM tarafından, ilk olarak 2016/536 esas, 2017/458 karar sayılı ve 14/12/2017 tarihli kararla, dava konusu senet üzerinde teminat senedi olduğuna dair ibare olmadığı, davacının delil olarak dayandığı satış sözleşmesinde de senede ilişkin bir atıf bulunmadığı ve davacının senedin anlaşmaya aykırı doldurulduğu yönündeki iddiasını da ispatlayamadığı gerekçesiyle, davanın reddine karar verilmiştir. Söz konusu karara karşı davacı vekili tarafından yapılan istinaf başvurusu sonucunda, Dairemizin 2018/1570 E., 2018/1026 K. sayılı ve 07/09/2018 tarihli ilamıyla, TBK'nın 74. maddesi gereği ceza hakimi tarafından tespit edilen maddi vakıa hukuk hakimini bağladığı, bu durumda davacı tarafça delil olarak dayanılan Çorlu CBS'nin 2016/12379 soruşturma sayılı dosyasının celp edilip incelenerek, mahkemece gerekli görülmesi halinde işbu dava yönünden bekletici mesele yapılıp sonucuna göre bir karar verilmesi gerekirken, söz konusu delil hiç değerlendirilmeden yazılı şekilde karar verilmesinin doğru olmadığı gerekçesiyle, kararın HMK'nın 353(1)a-6 maddesi uyarınca kaldırılmasına ve dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
 Kaldırma kararından sonra Mahkemece, Çorlu 2.
@@ -168,6 +186,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 23. HD 2025/420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142702600)
+
 İlk derece mahkemesince "İstanbul 11. Asliye Ticaret Mahkemesinin 28/12/2023 tarihli ilamıyla davalı ...
 
 …
@@ -184,6 +204,8 @@ HMK m. 353/1-a.3 gereğince Ankara 11. Asliye Ticaret Mahkemesi'nin 2025/58 E., 
 
 ## İstanbul BAM 43. HD 2025/385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126581400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"...Davacı alacaklıya 7155 S.Y nın 23 maddesinde 6325 S.Y 4.
 
 …
@@ -195,6 +217,8 @@ Açıklanan nedenle davacı vekilinin istinaf isteminin kabulü ile HMK'nin 353/
 KARAR: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE; İstinafa konu İlk Derece Mahkemesi kararının HMK 353(1) a-4 gereği KALDIRILMASINA; 2-Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## Sakarya BAM 5. HD 2025/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124850700)
 
 Davalı davaya cevap vermemiştir.
 
@@ -215,6 +239,8 @@ Mahkemece daha önce verilen kararın Dairemizin ... E- ...
 Bu durum karşısında, mahkemece menfi tespit davasının İİK'nın 72/6 maddesi uyarınca ödeme ile kendiliğinden istirdat davasına dönüştüğü nazara alınarak ödeme iddiası kapsamında araştırma yapılmaması yerinde olmadığı gibi, Adli Tıp Kurumundan alınan rapor hükme esas alınmış ise de, ''kuvvetle muhtemel'' ibaresi içeren işbu rapor kesin kanaat belirtmediğinden ve Adli Tıp Kurumu imza incelemesi hususunda son merci olmadığından, davacıların da itirazı doğrulusunda Güzel Sanatlar Fakültesinden üç kişilik bilirkişi heyetinden yeni bir rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ve yanılgılı değerlendirmeye dayalı ilk derece mahkemesi kararının HMK'nın 353/1.a.6 maddesi uyrınca kaldırılmasına karar verilmesi gerektiği sonuç ve kanaati ile aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2025/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118987000)
 
 Davalı vekili cevap dileçesinde özetle; dava dışı ... idaresindeki ... Plakalı aracın sigortalı araç ... plakalı araca çarparak hasarlanmasına sebebiyet verdiğini, sigortalı araç sürücüsünün meydana gelen kazada tam ve ağır kusurlu olduğunu, meydana gelen hasar nedeni ile karşı taraf araç sürücüsünün hasar tazminatının karşılandığını ve ödenen fatura tutarları miktarınında Mersin 3.
 

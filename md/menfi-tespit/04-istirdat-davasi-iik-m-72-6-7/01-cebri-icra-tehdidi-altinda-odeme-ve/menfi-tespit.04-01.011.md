@@ -39,6 +39,8 @@ bulunmak istiyoruz." denilmekte olup verilen ödeme taahhüdü ihtirazı kayıt 
 
 ## Ankara BAM 20. HD 2022/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780790100)
+
 Davalı vekili, müvekkilinin sigorta işlemleri için davacıdan teklif aldığını, müvekkilinin, davacı aracılığıyla hem kendini hem de iş yaptığı dava dışı ...'yi sigortalattığını, müvekkili şirketin imzalamış olduğu 3 adet sözleşmeyi, dava dışı ...'ye ibraz ettikten sonra sözleşmede belirlenen deprem riskinin iş yapılan bölgeye uygun olmadığının müvekkile bildirildiğini, davacı sigorta şirketi kendi kusurlarından kaynaklı bu durumla ilgili geçmişe dönük bir zeyilname düzenleyeceklerini ve bu zeyilnameyi ilgili kurumlara ibraz ettikleri takdirde sorunun çözüleceğini bildirdiğini, bu doğrultuda davacı şirketin müvekkili şirketten zeyilname ile alakalı olarak herhangi bir hak ve alacak talep etmeyeceğini beyan ve taahhüt ettiğini davacı tarafın söz konusu taahhüdü doğrultusunda, müvekkili şirketin herhangi bir borcu bulunmadığını savunarak davanın reddine, 8.089,10 euro olarak başlatılan icra takibinin 4.046.67 euro üzerinden devamına, %20 oranında kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -52,11 +54,15 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ES
 
 ## İstanbul BAM 14. HD 2022/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773052200)
+
 İNCELEME VE GEREKÇE Dava, istirdat istemine ilişkindir. İlk derece mahkemesince yapılan yargılama soncunda davanın reddine karar verilmiş; bu karara karşı davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davacı icra tehdidi altında davalıya yapılan toplam 64.000 TL ödemenin şimdilik 100 TL sinin davalıdan tahsili istemli dava açmıştır. Dava bu haliyle kısmı dava olarak açılmıştır. Mahkemece yazılı gerekçe ile davanın reddine karar verilmiş, kararda davalı yararına hükmedilen vekalet ücreti yönünden davalı vekilince karar istinaf edilmiştir. Karara tarihinde yürürlükte olan AAÜT 13/2 maddesi düzenlemesi gözetildiğinde, hükmedilecek vekalet ücreti reddedilen miktarı geçemeyeceğinden mahkemece davalı yararına 100 TL vekalet ücretine hükmedilmesinde yasa ve usule aykırılık bulunmayıp, aksi yöndeki davalı istinafı yerinde görülmediğinden, davalı vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca reddine dair aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2022/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741720100)
 
 İcra İflas Kanununun 72. maddesinde öngörülen istirdat davası, TBK'nun 77 ve devamı maddelerinde öngörülen istirdat ( sebepsiz zenginleşme) davasının özel bir türü olup, bu nedenle kendine has özellikler taşır. 6100 Sayılı HMK'nın 26. maddesi gereğince hakim tarafların talep sonucu ile bağlıdır, talepten fazlasına veya başka bir şeye karar veremez, tarafların talep sonucu ile bağlı olmadığına ilişkin kanun hükümleri saklıdır. HMK 33.maddesi uyarınca hakim Türk Hukukunu re'sen uygular. Yargıtay HGK'nun 06/09/2020 tarih ve 2020/19-94 esas ve 2020/358 karar, Yargıtay HGK'nun 24/11/2020 tarih ve 2018/17-172 esas ve 2020/934 karar, Yargıtay 11. HD'nin 08/06/2016 tarih ve 2015/11283 esas ve 2016/6338 karar, sayılı ilamları ve aynı nitelikteki çok sayıda ilamında belirtildiği üzere, bir davada maddi olayı anlatmak taraflara ait ise de anlatılan olaylara ilişkin hukuki nitelendirmeyi yapmak hâkimin görevidir. İstirdat; geri alma, İstirdat davası ise; borçlu olmadığı halde icra tehdidi altında ödenen paranın geri alınması için açılan dava türüdür. Davacı taraf "davalı tarafa borçlu olmadığı halde icra tehdidi altında ödeme yaptığını" iddia ettiğinden, Yargıtay 19.
 HD'nin 2014/20553 E ve 2015/11664 K. sayılı kararı ve dava dilekçesindeki anlatım şekline göre dava istirdat davasıdır. Davacı anlatımı doğrultusunda davanın istirdat davası olarak nitelendirilmesinde ve "Bir davada maddi olayı anlatmak taraflara ait ise de anlatılan olaylara ilişkin hukuki nitelendirmeyi yapmak hâkimin görevidir." ilkesi gereği bu nitelendirmenin re'sen yapılmasında hukuka aykırılık bulunmadığı gibi, mahkemece dava istirdat davası olarak nitelendirilerek, davacı icra takip dosyasında borçlu konumunda olmadığından, İİK 72. maddesi uyarınca istirdat davasını da ancak takip borçlusu açabileceğinden davacının icra takip dosyasına ödediği bedeli davalıdan isteme hakkı bulunmadığından, aktif dava ehliyetinin bulunmaması sebebiyle davanın reddinde isabetsizlik olmadığından, bu sebebe dayalı istinaf sebebinin reddine karar verilmesi gerekmiştir. (19. HD. 08.05.2014 günlü, 2013/11618-2014/8909 sayılı kararı) Davacı takip dosyasının tarafı olmadığından, üçüncü kişi konumundadır.
@@ -81,12 +87,16 @@ Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde
 
 ## İstanbul BAM 16. HD 2022/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723999500)
+
 GEREKÇE: Dava İİK 'nın 72. Maddesi uyarınca açılan menfi tespit ve istirdat davasıdır. Davalı taraf davacı aleyhine icra takipleri başlatmış, davacı ise huzurdaki davayı açmıştır. Taraflar arasındaki ilişkide davacı tarafından davalıya temlik edilen çeklerden 30/11/2015 keşide tarihli ve 42.480-TL bedelli çekin 15.000-TL lik kısmının ödendiği, bakiye kısmın ödenmediği tarafların kabulündedir. Davalı taraf bahse konu çekin ödenmemesi üzerine sözleşme gereğince hesabı 18/12/2015 tarihli ihtarname ile kat etmiştir. Daha sonra davacı aleyhine icra takiplerine girişmiştir. Dosyanın incelenmesinde; davacılar ile dava dışı ... ve davalı taraf arasında 28/12/2015 tarihli protokol düzenlendiği, protokol ile İstanbul ... İcra Müdürlüğünün ... Esas Sayılı dosyasına konu borcun davacı tarafça kabul edildiği ve dosya borcunun toplam 205.812-TL kabul edilerek ödenmesinin hükme bağlandığı, protokolün 3. Maddesinde söz konusu borçla ve icra dosyalarıyla ilgili olarak her türlü dava ve taleplerden feragat edileceğinin kabul edildiği görülmüştür. Öte yandan protokol kapsamında davacı tarafça herhangi bir ihtirazi kayıt konulmadığı anlaşılmaktadır.
 Dava ise protokolden sonraki bir tarih olan 18/01/2016 tarihinde açılmıştır. Bundan başka yargılama sırasında alınan ve istinaf denetimine elverişli nitelikte bulunan 13/03/2018 tarihli ek bilirkişi raporunda davalı tarafın 2015 ve 2016 yıllık ticari defterlerinde davacıdan alacaklı olduğu yolunda görüş bildirildiği görülmüştür. Tüm bu hususlar birlikte değerlendirildiğinde davacı tarafın davasını ispat edemediği anlaşıldığından davacı vekilinin istinaf talebi yerinde değildir. Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen davacı vekilinin istinaf taleplerinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2021/1815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695037700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :Davacı, davalılardan tazminat talep etmiş ise de davacı yararına tazminata hükmedebilmek için icra takibinin haksız başlatılması ve aynı zamanda kötü niyetle başlatıldığının ispat edilmesi gerekir. Somut olay ve yapılan tüm açıklamalar bir bütün halinde değerlendirildiğinde, davacı tarafça davalıların kötü niyetle takip başlattığı ispat edilemediğinden davacının tazminat talebinin reddine karar vermek gerekmiş "1-Davacının davalı ...T.A.Ş. aleyhindeki davasının pasif husumet yokluğu nedeni ile HMK’nun 114/1-d ve 115/2 maddeleri uyarınca REDDİNE,2- Davacının davalı ...
 
@@ -115,12 +125,16 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2021/1272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699958500)
+
 DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME: Dava, istirdat talebine ilişkindir. Sözleşme ilişkisi yanlar arasında çekişmesiz olup uyuşmazlık, davalının sözleşmeden kaynaklı edimlerini yerine getirip getirmediği, davacının icra tehdidi altında ödediği bedelin istirdatının mümkün olup olmadığı noktasında toplanmıştır. Mahkemece tarafların ticari defter ve belgeleri üzerinde inceleme yapılmasına karar verilmiş, uyuşmazlık konularında bilirkişi raporu alınmıştır. 15.03.2018 tarihli bilirkişi raporunda; davalı ve davacı şirket tarafından ibraz edilen 2013 ve 2014 yıllarına ilişkin ticari defterlerinin;
 TTK. madde 64, 66 ve V.U.K, madde 220 - 226'ya göre açılış ve yevmiye defterinin kapanış tasdiklerinin usulüne uygun olarak yaptırıldığı, taraflara ait ticari defterlerde dava konusunu oluşturan ve davalı tarafından davacıya kesilen tüm faturalar ve davacı tarafından yapılan tüm ödemelerin her iki tarafın ticari defterlerine kayıtlı olup, birbirlerini teyit eder nitelikte olduğu, davalı tarafından davacıya," Danışmanlık Hizmeti" adı altında 3.009,00 TL KDV dahil fatura kesildiği bu faturanın da davacı kayıtlarında işli olduğu ve takip öncesi son bakiyenin davacı defterlerinde 26.392,39 TL, davalı defterlerinde 26.392,38 TL olarak kayıtlı olduğu, davalı tarafın davacı aleyhine bu bedel üzerinden icra takibi yaptığı, davacının İstanbul ...
 İcra Müdürlüğünün ... esas sayılı dosyasına 08.06.2016 tarihinde 23.360,59 TL, 02.06.2016 tarihinde 9.000,00 TL olmak üzere toplam 32.360,59 TL yatırarak 26.392,38 TL'lik ticari borcu kapattığı, teknik yönden yapılan incelemede, Cyberroam Firewall'un kurulumu ve güncellenmesinin yapılmamış olduğu iddiası ve bu Firewall üzerindeki kullanıcı bilgilerinin ... ortağı ... adına olduğunun yapılan incelemede ortaya çıktığı, 5651 yasa gereği şirketlerce tutulması zorunlu olan Log dosyalarını kayıt edecek olan "İp log İmzalayıcı" isimli programın ekran görüntüsünde olduğu gibi bazı ayarlarının yapılmadığı için çalışmadığı, FTP sunucusu olan Failzilla'nın bir bilgisayarda yüklenmiş olduğu fakat çalışmadığı, ... firma personel giriş çıkış kapı kontrol sistemi, ...un yeni satın alınan sunucudaki sanal sistemde tanımlanmadığı için eski serverda kurulu bırakıldığı, vaadedilen işlerin büyük bir bölümünün yapıldığı belirtilmiştir. 6102 Sayılı TTK'nın 23/1-c maddesi tacirler arasındaki hizmetin ayıplı olması halinde yapılması gereken işlemleri düzenlemektedir.
 Anılan maddeye göre hizmet alan tacir, malın ayıplı olduğu açıkça belli değilse, malı teslim aldıktan sonra malı incelemek veya incelettirmek, malın ayıplı olması halinde 8 gün içinde bu durumu hizmet verene iletmek durumundadır. Somut davada, davalı tarafından düzenlenen faturaların davacının ticari defterlerinde kayıtlı olduğu, taraf defterlerinin birbirini doğruladığı, davacının kendi defterlerine kaydettiği faturadan dolayı hizmetin verilmediği yönünde ki iddiasının dinlenemeyeceği, her ne kadar bilirkişi raporunda, teknik değerlendirmelerde bulunulmuş ise de davacının faturaları defterine kaydettiği ve süresinde ayıp ihbarında bulunmadığı, bu kapsamda, mahkemece tesis edilen karar usul ve yasaya uygun olduğundan istinaf başvurusunun reddine dair karar vermek gerektiği sonuç ve kanaatine varılmış aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2021/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670663900)
 
 HD'nin 08/06/2016 tarih ve 2015/11283 esas ve 2016/6338 karar, sayılı ilamları ve aynı nitelikteki çok sayıda ilamında belirtildiği üzere, bir davada maddi olayı anlatmak taraflara ait ise de; anlatılan olaylara ilişkin hukuki nitelendirmeyi yapmak hâkimin görevidir. Davacı taraf, haciz baskısı altında borçlu olduğu miktardan fazla ödediğini iddia etmektedir. İstirdat; geri alma, İstirdat davası ise; borçlu olmadığı halde icra tehdidi altında ödenen paranın geri alınması için açılan dava türüdür. Davacı taraf "davalı tarafa bu miktar borçlu olmadığı halde icra tehdidi altında ödeme yaptığını" iddia ettiğinden, Yargıtay 19. Hukuk Dairesi'nin 2014/20553 E. , 2015/11664 K. sayılı kararında belirtildiği üzere, dava istirdat davasıdır.
 Davacı tarafın anlatımı doğrultusunda davanın istirdat davası olarak nitelendirilmesinde ve " Bir davada maddi olayı anlatmak taraflara ait ise de anlatılan olaylara ilişkin hukuki nitelendirmeyi yapmak hâkimin görevidir." ilkesi gereği re'sen yapılmasında hukuka aykırılık bulunmadığı tespit edilmiştir.Davacılar aleyhine başlatılan ipotek takip dosyasından ipotekli iki adet gayrimenkulün satışına karar verilerek İİK 149. maddesi uyarınca icra emri gönderildiği, icra emrinin davacı ... 24/10/2008 tarihinde, ... 09/01/2009 tarihinde tebliğ edildiği, satışın durdurulması talebinin İstanbul 10 İcra Hukuk Mahkemesi'nin 2006/2398 E. dosyasında 02.06.2011 tarihinde reddedildiği, takibe ... ve dava dışı ... mirasçısı ... tarafından yapılan itirazın, İstanbul 10 İcra Hukuk Mahkemesi'nin 2006/2398 E. dosyasında 22.06.2011 tarihinde davacı ... yönünden reddine karar verildiği, ... tarafından yapılmış itiraz olmadığı ve takibin kesinleştiği, satışın durdurulması talebinin 02.06.2011 tarihinde reddine karar verilmesi üzerine 02/06/2011 tarihinde herhangi bir ihtirazi kayıt ileri sürülmeksizin yatırıldığı dosya kapsamı ile sabittir. Mevcut dosya gelişimi nazara alındığında;
@@ -131,6 +145,8 @@ Davacı tarafın anlatımı doğrultusunda davanın istirdat davası olarak nite
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 1. Asliye Ticaret Mahkemesi'nin 28/09/2016 tarih ve 2014/1310 E. 2016/652 K. Sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650232000)
 
 Davacı vekili dava dilekçesi ile; Müvekkili şirketin akaryakıt sektöründe faaliyet gösteren bir firma olduğunu ve 14 adet akaryakıt ve LPG istasyon şubesinden biri olan Niğde Bor Karayolu'nun 7. Km de dava dışı ... Gıda Tur.
 
@@ -152,6 +168,8 @@ Usûl ve yasaya uygun İstanbul 10. Asliye Ticaret Mahkemesi'nin 20/06/2017 tari
 
 ## İstanbul BAM 43. HD 2021/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634102900)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu sonucunda, davacının kefil olduğu Genel Kredi Sözleşmesi'nin 09/08/2016 tarihinden önceki borçları kapsamadığı ancak davacının İstanbul ... İcra Müdürlüğü'nün 06/02/2018 tarih ve ...
 
 …
@@ -169,9 +187,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 3. HD 2020/1380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606909500)
+
 Tahakkuk yapıldığı tarihteki mevzuat hükümlerine uymayan bir ödeme yapıldığı iddia edildiği taktirde, ödeme sırasında ihtirazi kayıt ileri sürmese dahi ödeyen; zamanaşımı süresi içinde bu bedelin istirdadını talep edilebileceğinden, davacının dava konusu kaçak tahakkuk bedelinin ödemesini yaparken ihtirazi kayıt koymasına gerek olmadığından,mahkemenin karar gerekçesindeki ihtirazi kayıt yönünden gerekçesi yerinde görülmemiştir.Ayrıca kendiliğinden istirdat davasına dönüşen talepler yönünden ,davacının kullandığı tesisata ait sayaçlara müdahale edildiği sayaç muayene raporları ile belli olduğundan,buna göre davacının kaçak elektrik kullanımının sabit olması nedeniyle ilgili yönetmelik hükümlerine göre her iki kat için ayrı ayrı tutulan kaçak elektrik tespit tutanakları ve bunlara dayalı her iki kata ilişkin kaçak ve kaçak ek tüketime ait tahakkuk hesaplamalarının alınan kök ve ek bilirkişi raporunda ayrıntılı hesaplanmadığı,hatta alınan son ek raporda ödemelerin yapıldığı bilgisi ile yetinildiği anlaşıldığından,yapılan tahakkukların herbirinin ilgili yönetmelik ve mevzuat hükümlerine uygun olup olmadığı konusunda denetime elverişli bilirkişi raporunun dosyada bulunmadığı,alınan
 rapor ve ek raporun ise yetersiz olduğu görülmüştür.Bu durumda mahkemece davaya konu tahakkuk bedelleri yönünden taraf,mahkeme ve Yargıtay denetimine elverişli olacak şekilde konusunda uzman bilirkişi heyetinden rapor alınarak, istirdat talepleri hakkında bir karar verilmesi gerektiğinden,mahkemenin yetersiz bilirkişi raporu ve ihtirazi kayıt gerekçesiyle davanın reddine dair kararı usul ve hukuka uygun bulunmamıştır.Açıklandığı üzere belirtilen hususlarda inceleme yapılmak üzere kararın HMK 353/1a-6.maddesi gereğince kaldırılarak dosyanın mahkemesine iadesine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2020/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589916400)
 
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; taraflar arasında ticari ilişki bulunmaksızın cebri icra baskısı nedeniyle ödediği paranın istirdatı talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümü kararlarından İstanbul Bölge Adliye Mahkemesi için düzenlenen iş bölümünün 16. ve 44. Hukuk Daireleri iş bölümü 2/c bendine göre; İİK'nın 72. maddesine dayanan ticari dava niteliğindeki menfi tespit ve istirdat davaları sonunda verilen hüküm ve kararların, 4. bendine göre; Faktoring sözleşmesinden kaynaklanan her tür dava sonunda verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 16 ve 44. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 16. veya 44. Hukuk Dairesi' ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.

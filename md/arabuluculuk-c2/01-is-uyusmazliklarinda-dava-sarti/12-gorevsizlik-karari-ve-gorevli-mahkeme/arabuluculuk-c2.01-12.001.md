@@ -30,6 +30,8 @@ Davada arabuluculuk dava şartının sağlanmadığı görülmekle Mahkemece, da
 
 ## Yargıtay 9. HD 2025/10029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194581500)
+
 Uyuşmazlık, arabuluculuk dava şartının yerine getirilip getirilmediği hususundadır.
 
 Ülkemizde hukuk uyuşmazlıklarında alternatif bir uyuşmazlık çözüm yöntemi olarak arabuluculuk, ilk defa 07.06.2012 tarihli ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile kabul edilmiştir. Daha sonra başta 12.10.2017 tarihli ve 7036 sayılı İş Mahkemeleri Kanunu (7036 sayılı Kanun) olmak üzere bazı kanunlarla arabuluculuk, dava şartı hâline getirilmiştir.
@@ -44,6 +46,8 @@ Yukarıda yapılan açıklamalar doğrultusunda somut uyuşmazlıktaki hukuki du
 
 ## Yargıtay 9. HD 2025/6764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203119500)
+
 Uyuşmazlık, Mahkemenin görevli olup olmadığı ve görevli mahkemede dava şartı arabuluculuğun yerine getirilip getirilmediğine ilişkindir.
 
 Dairemiz uygulamasına göre görevsiz mahkemede davanın açıldığı tarihten sonra, ancak dosyanın görevli mahkemenin esasına kaydedilmesinden önce arabuluculuğa başvurulmuş ve sürecin sonuçlanmış olması hâlinde, 7036 sayılı Kanun'un 3. maddesine göre arabuluculuk dava şartı gerçekleşmiş kabul edilmelidir (Yargıtay 9. Hukuk Dairesinin 30.10.2023 tarihli ve 2023/11279 Esas, 2023/16278 Karar sayılı; 15.01.2024 tarihli ve 2023/13461 Esas, 2024/312 Karar sayılı kararları).
@@ -54,9 +58,13 @@ Somut uyuşmazlıkta, davacının, dosyanın görevli Mahkemenin esasına kayded
 
 ## Yargıtay 9. HD 2025/2088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129287700)
+
 02.2024 tarihli ve 2024/21 Esas, 2024/1592 Karar sayılı bozma kararına İlk Derece Mahkemesince direnilmiş ise de; görevsiz mahkemede davanın açıldığı tarihten sonra ancak dosyanın görevli mahkemenin esasına kaydedilmesinden önce arabuluculuğa başvurulmuş ve sürecin sonuçlandırılmış olması hâlinde, 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 3. maddesinde düzenlenen dava şartının yerine getirildiğinin kabul edilmesinin 7036 sayılı Kanun'un 3. maddesi ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun uygulanmasındaki amaç ve usul ekonomisine uygun düşeceği değerlendirilmiştir.
 
 ## Yargıtay 9. HD 2025/1203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124678300)
 
 01.2024 tarihli ve 2023/13461 Esas, 2024/312 Karar sayılı bozma kararına İlk Derece Mahkemesince direnilmiş ise de davacı tarafça; uyuşmazlığın işçi ile işveren arasındaki iş ilişkisi nedeniyle sözleşmeden kaynaklandığı ve 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 5. maddesine göre iş mahkemelerinin görev alanına girdiği göz ardı edilerek davanın görevsiz Asliye Hukuk Mahkemesinde açıldığı, bu nedenle de dava şartı arabuluculuğa başvurulmadığı, Asliye Hukuk Mahkemesince iş mahkemesine görevsizlik kararı verilmesi üzerine, davacı tarafça arabuluculuk süreci başlatılarak dosyanın görevli olan iş mahkemesinin esasına kaydedilmesinden önce sürecin sonuçlandırıldığı anlaşılmaktadır.
 
@@ -64,9 +72,13 @@ Somut uyuşmazlıkta, davacının, dosyanın görevli Mahkemenin esasına kayded
 
 ## Yargıtay 9. HD 2025/484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123655100)
+
 Uyuşmazlık, 7036 sayılı İş Mahkemeleri Kanunu'nun 3. maddesi gereğince dava şartı arabuluculuk uygulamasının başladığı 25.10.2017 tarihinden önce açılan ve görevsizlik kararı nedeniyle yargılamasına görevli İş Mahkemesinde devam edilen davanın dava şartı arabuluculuğa tâbi olup olmadığı, dava konusu alacaktan dolayı davalı ...’ın sorumlu tutulup tutulamayacağı hususlarına ilişkindir.
 
 ## Yargıtay 9. HD 2024/8194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051753300)
 
 Dairemiz uygulamasına göre, görevsiz mahkemede dava açılmadan önce arabuluculuk dava şartı yerine getirilmemiş olmasına rağmen dosyanın görevli mahkeme esasına kaydedilmesinden önce arabulucuya başvurulmuş ve sürecin sonuçlanarak anlaşamama son tutanağının düzenlenmiş olması durumunda, arabuluculuk dava şartının yerine getirildiği kabul edilmektedir.
 
@@ -76,17 +88,23 @@ Somut olayda, davacı tarafça asliye hukuk mahkemesinde dava açılmadan önce 
 
 ## Yargıtay 9. HD 2024/4213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045315100)
+
 Dairemiz uygulamasına göre, görevsiz mahkemede dava açılmadan önce arabuluculuk dava şartı yerine getirilmemiş olmasına rağmen dosyanın görevli mahkeme esasına kaydedilmesinden önce arabulucuya başvurulmuş ve sürecin sonuçlanarak anlaşamama son tutanağının düzenlenmiş olması durumunda, arabuluculuk dava şartının yerine getirildiği kabul edilmektedir.
 
 Somut olayda, davacı tarafça asliye ticaret mahkemesinde dava açılmadan önce arabuluculuğa başvurulmadığı gibi dosyanın görevli iş mahkemesinin esasına kaydedilmesinden önce de arabuluculuğa başvurulmadığı dosya kapsamından anlaşılmaktadır. Bu durum karşısında davanın dava şartı yokluğundan usulden reddine karar verilmesi yerindedir.
 
 ## Yargıtay 9. HD 2024/4153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038078900)
+
 Dairemiz uygulamasına göre, görevsiz mahkemede dava açılmadan önce arabuluculuk dava şartı yerine getirilmemiş olmasına rağmen dosyanın görevli mahkeme esasına kaydedilmesinden önce arabulucuya başvurulmuş ve sürecin sonuçlanarak anlaşamama son tutanağının düzenlenmiş olması durumunda, arabuluculuk dava şartının yerine getirildiği kabul edilmektedir.
 
 Somut olayda, davacı tarafça asliye hukuk mahkemesinde dava açılmadan önce arabuluculuğa başvurulmadığı gibi dosyanın görevli iş mahkemesinin esasına kaydedilmesinden önce de arabuluculuğa başvurulmadığı dosya kapsamından anlaşılmaktadır. Davacının, görevli iş mahkemesince 13.07.2023 tarihinde arabuluculuk dava şartı yokluğundan davanın reddine karar verilmesinden sonra, 19.07.2023 tarihinde arabuluculuğa başvurması ve 02.08.2023 tarihli (anlaşmama) son tutanağını istinaf dilekçesi ekinde sunması karşısında davanın dava şartı yokluğundan usulden reddine karar verilmesi yerindedir.
 
 ## Yargıtay 9. HD 2022/16485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859361200)
 
 "...Eldeki davanın, 05/11/2019 tarihinde açıldığı dikkate alındığında, arabulucuya başvurulmuş olması, dava şartları arasında yer almaktadır. Ancak dava ilk önce Asliye Hukuk Mahkemesi'ne açılmış, ... 4. Asliye Hukuk Mahkemesince görevsizlik kararı verilmesi ve bu kararın kesinleşmesi ile talep üzerine dosya ... ... Mahkemesine gönderilmiştir.
 

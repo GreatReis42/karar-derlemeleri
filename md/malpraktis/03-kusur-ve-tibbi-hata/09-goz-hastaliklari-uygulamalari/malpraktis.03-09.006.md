@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108939900)
+
 Davacı vekili; müvekkilinin 2013 Mart ayında AML M2 (Akut Myeloid Lösemi) hastalığına yakalandığını öğrenmesi üzerine davalı Hastanede bu hastalığı ile ilgili olarak tedavi görmeye başladığını, kemoterapi ve diğer tedavilerin yapıldığını, bu aşamada vücudunun sıvı topladığını, sırt bölgesinden enjeksiyon yardımı ile sıvı alındığını, bu durumun birkaç gün sonra yeniden olduğunu, davalı Dr. ... tarafından yapılan yanlış tedavi ve işlem uygulaması ile müvekkilinin vücuduna takılan kataterin vücut boşluğunda olması gerekirken dalağın içinde olduğunun görüldüğünü, dalağının çok ciddi şekilde hasar gördüğünü, yapılan ameliyat ile müvekkilinin dalağının zorunlu olarak alındığını, genç yaşta sakat kaldığını, tüm bu nedenlerle şimdilik 20.000,00 TL maddi, 250.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Somut uyuşmazlıkta, davacı yan sıvı birikmesi nedeniyle vücuduna takılan 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107659700)
 
 Davacı vekili; müvekkillerinin çocuğu olan davacı ...'ın 22.09.2013 tarihinde davalı şirkete ait Hastanede 28 haftalık ve 1.500 gr olarak dünyaya geldiğini, 80 gün küvezde kaldığını, 09.12.2013 tarihinde taburcu olurken ... bebeğin sağlıklı olduğu bilgisinin verildiğini ve bebeğin hastanede kaldığı süre boyunca herhangi bir şekilde göz muayenesinin yapılmadığını, 20.12.2013 tarihinde yapılan göz muayenesinde göz iltihabı teşhisi konularak evlerine gönderildiklerini, ... Üniversitesi Hastanesinin önerisi ile 25.12.2013 tarihinde ...
 
@@ -56,6 +60,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108910100)
+
 Davacı vekili; müvekkilinin göz kapaklarının sarkmasının görmeyi engellemesi şikayeti ile davalı hastaneye başvurduğunu, diğer davalı ... tarafından yapılan muayene sonucunda göz kapaklarının kaldırılması amaçlanarak ameliyat edildiğini, davalı doktorun hatalı ve ihmali müdahalesi sonucu müvekkilinin gözünde korneal dejenerasyon meydana geldiğini, ikinci bir operasyon gerçekleşmesine sebebiyet verildiğini, tüm bu aşamalardan sonra müvekkilinin gözünde ciddi görme kaybı meydana geldiğini belirterek, fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 10.000,00 TL maddi, 100.000,00 TL manevi tazminatın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -67,6 +73,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 371 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/2773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102816700)
 
 Davacı vekili; müvekkilinin gözlerinde yüksek değerde hipermetrop ve astigmat rahatsızlığı olduğunu, küçük yaşlarından itibaren gözlük ve lens kullandığını, davalı doktor tarafından muyane edildiğini, müvekkilinin davalı doktora aile geçmişinden ve diğer aile bireylerinin laser operasyonu olamadıklarından bahsederek, kendisine başarılı bir operasyon yapılıp yapılmayacağını sorduğunu, müvekkilinin 08.06.2013 tarihinde diğer davalı hastanenin Altunizade şubesinde davalı doktor tarafından ameliyat edildiğini, ameliyat sonrası yapılan tespitlerde vaadedilenin aksine gözündeki rahatsızlığın düzelmediğini ve gözünün lens ya da gözlük ile de çözümlenmeyecek şekilde bulanık görüşe mahkum edildiğini, bunun akabinde müvekkilinin davalı doktora yeniden muayene olduğunu ve davalı doktorun da ameliyat neticesinin bu şekilde sonuçlandığını, bu sonuçtan üzüntü duyduğunu, ancak durumu düzeltmek için de elinden herhangi bir şey gelmediğini beyan ettiğini, bu surette müvekkilinin davalı hastanede meydana gelen ameliyat nedeniyle fayda görmediği ileri sürerek; ameliyat giderlerinin iadesini, ayrıca diğer ilave muayene, tetkik ve başarısız ameliyat nedeniyle telafisi güç manevi zarara da uğraması
 nedeniyle mesleki sorumluluk hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL maddi ve 150.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -90,6 +98,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/2209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088856500)
+
 Davacı vekili; müvekkilinin 2013 yılının Ocak ayının ilk haftasında kulağındaki rahatsızlık nedeniyle davalı hastaneye başvurduğunu, diğer davalı doktorun ameliyat olması gerektiğini bildirmesi üzerine ameliyat olmayı kabul ettiğini, 07.01.2013 tarihinde davalı doktor tarafından kulak ameliyatının gerçekleştirildiğini, ameliyat nedeniyle müvekkilinin yüz felci geçirdiğini, yüzündeki kaslarda ciddi bir hasar oluştuğunu, ameliyat sonrası davalı doktorun çözüm üretememesi üzerine müvekkilinin başka bir hastaneye başvurduğunu, ameliyatı sırasında sinirinin kesildiğini ve yüz felcinin oluştuğunu öğrendiğini, davalı doktorun vekalet ilişkisi gereği özenli davranmadığını ve kusurlu olduğunu, bunun sonucunda maddi ve manevi zarara uğradığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00 TL maddi ve 150.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini, 6098 sayılı Türk Borçlar Kanununun 76 ncı maddesi gereğince 50.000,00 TL geçici ödemeye karar verilmesini talep etmiş, 15.02.2021 tarihli ıslah dilekçesi ile maddi tazminat talebini artırarak toplam 336.211,49 TL'nin olay
 tarihinden yasal faizi ile tahsilini talep etmiştir.
 
@@ -106,6 +116,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ku
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095550600)
 
 Davalı ...
 
@@ -132,6 +144,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına 
 
 ## Yargıtay 6. HD 2024/1876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085234000)
+
 Davacı vekili dava dilekçesinde özetle; davacının davalı doktor ile meme küçültme operasyonu, karın germe ve yağ aldırma operasyonu yapılması için görüştüğünü ve 04.12.2015 tarihinde meme küçültme ve karın germe operasyonunun gerçekleştiğini, ameliyat tarihinden 15 gün sonra da yağ aldırma ameliyatının gerçekleştirilmesinin kararlaştırıldığını, davalı tarafından meme küçültme operasyonu için davacıya boy ve elverişlilik konusunda garanti verilmesine rağmen ameliyat sonrası enfeksiyon durumu olduğunu ve giderek arttığını 8 ay boyunca davalı doktor tarafından oyalandığını, davacının memesinde doku kaybı meydana geldiğini, bu süreçte ruhsal çöküntü yaşadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi, 200.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir …
 
 …
@@ -149,6 +163,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2024/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086822400)
+
 1\.
 
 …
@@ -160,6 +176,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA 
 Yukarıda 3. bentte yazılı gerekçelerle Bölge Adliye Mahkemesi kararının hüküm fıkrasının 2 numaralı bendinin hükümden çıkartılarak, yerine; ''2)a- Asıl dava yönünden Harçlar Kanunu gereğince alınması gereken 94.623,95 TL'den davalı ... A.Ş. tarafından başlangıçta yatırılan 23.656,00 TL'nin ve davalı ... tarafından başlangıçta yatırılan 6.500,00 TL'nin mahsubu ile bakiye kalan 64.467,95 TL'nin ( birleşen dava yönünden tahsilde tekerrür oluşturmayacak şekilde ) asıl dosya davalılarından müştereken ve müteselsilen tahsili ile Hazineye irat kaydına, b- Birleşen dava yönünden Harçlar Kanunu gereğince alınması gereken 94.623,95 TL'den davalı ... tarafından başlangıçta yatırılan 4.731,19 TL'nin mahsubu ile bakiye kalan 89.892,76 TL'nin ( asıl dava yönünden tahsilde tekerrür oluşturmayacak şekilde) birleşen dosya davalısı ...'dan alınarak Hazineye irat kaydına'' ibarelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094687300)
 
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -184,6 +202,8 @@ Davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı y
 
 ## Yargıtay 3. HD 2024/1615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086540900)
+
 Davacı vekili; müvekkilinin 02.07.2018 tarihinde sağ gözündeki bulanıklık nedeniyle davalı şirketin işlettiği özel hastaneye başvurduğunu ve kendisi ile diğer davalı olan doktorun ilgilendiğini, yapılan muayene neticesinde ameliyat önerildiğini, 04.07.2020 tarihinde müvekkilinin ameliyata alındığını, ameliyat sonrasında müvekkilinin sağ gözünün işlevsiz hale geldiğini, müvekkiline davalı hastane tarafından aydınlatma yükümlülüğünün yeteri kadar yerine getirilmediğini, müvekkilinin maddi ve manevi yönünden zor bir süreç geçirdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL maddi, 150.000,00 TL manevi tazminat taleplerinin kabulüne karar verilmesini istemiştir.
 
 …
@@ -199,6 +219,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; �
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/1126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108246900)
 
 Davacı vekili dava dilekçesinde; davalının olay tarihinde ... Çocuk Hastalıkları Hastanesi'nde uzman çocuk doktoru olarak görev yaptığını, 28 haftalık doğan bir bebeğin göz muayenesi sonrası görme yetisini kalıcı olarak kaybetmesi olayı nedeniyle dava dışı hak sahipleri tarafından ... 1.
 
@@ -216,6 +238,8 @@ Dosya kapsamından, davalı doktor ...'ın olay tarihinde ... Çocuk Hastalıkla
 
 ## Yargıtay 3. HD 2024/877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022505700)
+
 Davacı vekili; müvekkilinin .....Madencilik İşletme Ltd Şti'nin yer altı linyit madeni kömür ocağında çalışmakta iken 16.1.2006 tarihinde gözüne kömür parçası ve çamur gelmesi neticesinde iş kazası geçirdiğini, bir gözündeki görme işlevini kaybettiğini, davalı Göz Hastalığı Uzmanı tarafından yeterli dikkat ve özen gösterilmediğini, yapılan tedavinin iyileşme sağlamayarak tam tersine durumunu kötüleştirdiğini, eksik ve yanlış tedavi nedeniyle, görme kaybının önlenemediğini, görme kaybı oluşmasında kusur ve ihmali bulunan davalı ... tarafından maddi ve manevi olarak zarara uğratıldığını ileri sürerek; fazlaya ilişkin dava ve haklarının saklı tutularak 100,00 TL maddi, 100.000,00 TL manevi olmak üzere toplamda 100.100,00 TL'nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -231,6 +255,8 @@ Mahkemenin 04.02.2016 tarihli ve 2015/451 E., 2016/130 K. sayılı kararıyla; A
 Temyiz olunan mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011180500)
 
 Davacı vekili, davalı doktor ...'in 11.08.2009 tarihinde tüm karşı gelmelerine rağmen iki gözüne birden katarakt ameliyatı yaptığını ve ameliyat sırasında steril olmayan cihazların kullanılması sonucu gözlerinde oluşan komplikasyon sebebiyle her iki gözünü kaybettiğini, davalı doktor ...'in kendisinin hatalı olduğunu kabul ettiğini ve bir kısım hastane masraflarını karşıladığını ancak daha fazlasını karşılayamayacağını, kendisinin sigortalı olduğunu, sigortasına başvurmaları halinde tazminat ve masrafların sigorta tarafından karşılanacağını söylediğini ve bunun üzerine davalı ... şirketine müracaat ettiklerini, ancak sigorta şirketince önce doktor aleyhine dava açılması gerektiği, mahkemece tazminata hükmedilmesi halinde sigortanın bu tazminatı poliçe kapsamında ödeyeceğinin bildirildiğini ileri sürerek, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla, şimdilik 10.000,00 TL maddi tazminatın ameliyat tarihinden ödeme tarihine kadar işleyecek en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 200.000,00 TL manevi tazminatın olay tarihinden itibaren en yüksek faiziyle birlikte davalılardan sigorta şirketi bakımından poliçe limiti ile sınırlı
 olmak üzere müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiş, 06.04.2018 tarihli ıslah dilekçesi ile de toplam 337,086,64 TL maddi tazminat ile 200.000,00 TL manevi tazminatın dava tarihi olan 23.07.2010 tarihinden tahsil tarihine kadar işleyecek en yüksek banka reeskont faizi ile birlikte davalılardan (davalı ... şirketinin poliçe miktarı kadar sorumlu tutularak) tahsilini istemiştir.

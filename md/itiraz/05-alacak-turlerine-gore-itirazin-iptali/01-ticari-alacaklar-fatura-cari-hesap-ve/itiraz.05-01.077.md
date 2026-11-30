@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2023/145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859913700)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE: Dava; taraflar arasında hizmet ilişkisine dayalı düzenlenen faturalara istinaden yapılan takibe vaki itirazın iptaline yöneliktir. Davacı tarafından 18/12/2019 tarihinde davalı aleyhine itirazın iptali talepli iş bu dava açılmış, dava dilekçesi, davacı tarafından bildirilen adrese tebliğ için çıkartılmış, tebligatın bila ikmal iadesi sonucu aynı adrese tebligat yasasının 35.maddesi gereğince dava dilekçesi tebliğ edilerek yargılamaya devam olunmuş, yargılama aşamasındaki tüm tebligatlar ve gerekçeli karar bu adrese tebligat yasasının 35.maddesi gereğince tebliğ edilmiştir. T.C. Anayasasının "Hak Arama Hürriyeti" başlıklı 36. maddesi "Herkes meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir" hükmünü içermektedir. Hükmi şahıslara ne şekilde tebligat yapılacağı, 7201 sayılı Tebligat Kanunu'nun 12 ve 13. maddelerinde belirlenmiştir.
 Tebligat adresinin, borçlu şirketin ticaret sicilinde kayıtlı adresi olması ve tevziat saatlerinde kapalı olması veya tebligatın alınmasından imtina edilmesi halinde, bu adrese TK'nun 21/1. maddesine ya da koşullarının yerine getirilmesi halinde aynı Kanunun 35/4. maddesine göre tebligatın yapılması gerekir. Davalının istinaf dilekçesi ekinde sunduğu ve ticaret sicilinin www...gov.tr adresinden davalıya ait elde edilen bilgi ve belgelere göre dava tarihi olan 18/12/2019 tarihinde davalının adresinin ... Mahallesi, ... Sokak, No:.., Kadıköy/İSTANBUL olduğu anlaşılmaktadır. Buna rağmen dava dilekçesi ve yargılama aşamasındaki tüm tebligatlar davalının sicilde kayıtlı olmayan adresine tebligat yasasının 35.maddesi gereğince tebliğ edilmiştir. TK'nun 35. maddesine göre borçlu şirketin ticaret sicil adresine tebligat yapılabilmesi için, bu adrese daha önce bir tebligatın çıkarılması, borçlu şirketin adresten taşınması veya adresin kapalı olması nedeni ile tebligatın yapılamamış olması gerekir. 7201 sayılı Tebligat Kanunu’nun 35/4. maddesi uyarınca; daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.
 
@@ -33,6 +35,8 @@ Maddesine gereğince tebliğ edildiği, dava dilekçesinin tebliğ edildiği ve 
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere:1-Davalı vekilinin istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin KABULÜNE,2-İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 2019/1043 Esas, 2021/682 Karar ve 14/09/2021 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866832600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... İstanbul ...
 
@@ -59,6 +63,8 @@ Somut olayda, davacı alacaklı tarafından davalı borçlu aleyhine, mal satım
 Davacı vekilinin istinaf kanun yolu başvurusunun kabulüne, Bursa 3. Asliye Ticaret Mahkemesinin 2022/1085 Esas sayılı dosyasında verilen 07/11/2022 tarihli ara kararının kaldırılmasına …
 
 ## İstanbul BAM 37. HD 2023/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851740600)
 
 K A R A R Dava, itirazın iptali ilişkindir. İstanbul Anadolu 4. Tüketici Mahkemesince, "... davacı sigortacı ile davalının işleteni olduğu ... plaka sayılı araca ilişkin olarak ZMMS poliçesi akdedilmiş olup, sigorta dönemi içerisinde 21/07/2020 tarihinde meydana gelen maddi hasarlı trafik kazası nedeniyle karşı tarafa oluşan maddi zararına karşılık ödenen bedellerin tahsili amacıyla başlatılan Anadolu ... İcra Müdürlüğü'nün ... (takip çıkışı 1.027,40-TL) ve ... (takip çıkışı 4.885,23-TL) Esas sayılı iki ayrı takip dosyalarına davalı tarafından yapılan itirazların iptali amacıyla işbu itirazın iptali davası ikame edilmiştir. Ancak dosya arasındaki belge ve fotoğraflar incelendiğinde her ne kadar dava Mahkememizde açılmış ise de sigortalı aracın otobüs niteliğinde olduğu, davalının da "şehirler arası tarifeli kara yolu yolcu taşımacılığı" işi ile iştigal ettiği anlaşılmakla uyuşmazlık bakımından bir tüketici işleminin bulunmadığı; bu durumda sigorta sözleşmelerinin TTK'da düzenlenmesi nedeniyle uyuşmazlığın Asliye Ticaret Mahkemeleri tarafından çözümlenmesinin gerektiği anlaşılmakla görevsizlik nedeniyle davanın usulden reddine ..." gerekçesiyle görevsizlik kararı verilmiştir.
 İstanbul Anadolu 1. Asliye Ticaret Mahkemesi ise, "... Dava konusu poliçe incelendiğinde sigortacının davacı davalının ise sigorta ettiren olduğu sigorta başlangıcının 20.7.2020 bitiş tarihinin 20.07.2021 olduğu davanın 15.11.2021 tarihinde açıldığı görülmüştür. Dava 6502 Sayılı Kanun’un yürürlüğe girmesinden sonra sonra açıldığı ve davanın ticari dava olmadığı anlaşıldığından görevli mahkememe tüketici mahkemeleri olduğu ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde, Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır. Kanunun “Tanımlar” başlıklı 3/1-(l) maddesinde de, tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.” biçiminde tanımlanmıştır.
@@ -92,6 +98,8 @@ Dava konusu icra takibinde asıl alacak yanında temerrüt faizi de talep edildi
 
 ## İzmir BAM 11. HD 2023/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852709400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, taraflarca arabulucuya başvurulmadan dava açıldığı, arabuluculuğa müracaat edildiğine dair belge sunulmadığı, bu hali ile özel dava şartı niteliğindeki bu husus yerine getirilmeden açılmış olan davanın usulden reddi gerektiği, özel dava şartının sonradan giderilebilmesinin mümkün olmadığı belirtilerek; davanın dava şartı yokluğundan reddine karar verilmiştir.
 
 …
@@ -111,6 +119,8 @@ Eldeki davanın limited şirket hisse devrine dayalı itirazın iptali olup nite
 Davacının istinaf başvurusunun KABULÜ ile İzmir 6.Asliye Ticaret Mahkemesinin 29.06.2022 tarih ve 2022/538 Esas 2022/580 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852452100)
 
 Davalı .... Şti vekilinin cevap dilekçesinde özetle ; Davacının davayı açmakta hukuki yararının bulunmadığını, aynı hasar ile ilgili İstanbul 5 Asliye Ticaret Mahkemesi 2021/917 Esas sayılı derdest davası bulunduğunu, şu an ...
 
@@ -132,6 +142,8 @@ Davalı ... Şti vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 3
 
 ## Sakarya BAM 7. HD 2023/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866458100)
+
 Davacı vekili dava dilekçesinde özetle;müvekkilinin ticaret siciline kayıtlı "... - Dora Mekanik" isimli ticari işletmenin sahibi olduğunu, davacı ile davalı arasında ticari ilişkinin mevcut olduğunu, uzun süredir ürün ve hizmet alışverişinde bulunduklarını, davalının davacıyla aralarındaki ticari işlemlerden kaynaklı 312.098,11-TL borcu bulunduğunu, davalının bu durumu yazılı olarak beyan ve ikrar ettiğini, davalının borcunu ödememesi üzerine 13/08/2020 tarihinde Kocaeli İcra Müdürlüğü'nün 2020/85574 Esas sayılı dosyası kapsamında icra takibi başlatıldığını, davalının borçlu olduğu halde başlatılan icra takibine, borcun tamamına ve tüm ferilerine itiraz ederek icra takibinin haksız yere durmasına neden olduğunu, Kocaeli Arabuluculuk Bürosunun 2020/831 dosya numaralı 2020/79397 Arabuluculuk numaralı dosya kapsamında 18/09/2020 tarihli son tutanağında anlaşamadıklarını belirterek, borçlunun icra takibine yaptığı itirazın iptali ile takibin devamına, borçlunun takip konusu borcu takip dosyasında belirtilen faiziyle ödemeye ve takip konusu alacağın %20'sinden az olmamak üzere tazminata mahkum edilmesine, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar
 verilmesini talep etmiştir.
 
@@ -148,6 +160,8 @@ Davalı vekili cevap dilekçesinde özetle; davalı şirketin 1962 yılında ül
 İcra Dairesi 2020/85574 Esas sayılı dosyasına yapmış olduğu itirazın kısmen iptali ile, takibin toplam 312.098,11-TL asıl alacak üzerinden takip tarihinden itibaren işleyecek avans faizi ile devamına, fazlaya ilişkin talebin reddine, alacak likit olduğundan hüküm altına alınan 312.098,11-TL'nin üzerinden hesaplanacak %20 icra inkar tazminatının davalıdan alınarak davacıya verilmesine, davacı tarafından davadan sonra icra dosyasına 11.02.2021 tarihinde yapılmış olan 302.318,24-TL ödemenin infazda dikkate alınmasına karar verilmiş ise de, icra dosyasında itirazdan feragat edilen 248.850,11 TL yönünden dava konusuz kaldığından bu kısım yönünden karar verilmesine yer olmadığına karar verilmesi gerekirken bu yön gözetilmeksizin kararda yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 ## İstanbul BAM 14. HD 2023/67 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861775000)
 
 Asıl dava, faturadan kaynaklanan cari hesap alacağının tahsili amacı ile başlatılan ilamsız icra takibine karşı itirazın iptali, birleşen davalar ise icra takibine karşı açılan menfi tespit davalarıdır. İlk derece mahkemesince yapılan yargılama sonucunda asıl davanın kabulüne birleştirilen İstanbul 4.Asliye Ticaret Mahkemesinin 2017/768 esas sayılı davanın reddine karar verilmiş; bu karara karşı, davacı- karşı davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Somut davada mahkeme başlığında da gösterilmiş olduğu üzere, asıl dava dosyası ile HMK'nın 166. maddesi uyarınca birleştirilmiş olan iki ayrı dava mevcuttur. Ancak ilk derece mahkemesince asıl dava ile birleştirilen İstanbul 4.Asliye Ticaret Mahkemesinin 2017/768 Esas sayılı davası hakkında hüküm kurulduğu halde, birleşen Mersin 2. Asliye Ticaret Mahkemesinin 2017/467 esas sayılı davası hakında olumlu veya olumsuz bir karar verilmemiştir.
 6100 sayılı HMK'nun 166. maddesine göre ayrı ayrı açılmış davaların aralarında bağlantı bulunmaları halinde birleştirilerek bakılabilmeleri mümkündür. Ancak, birleştirme kararı, taraflar arasındaki uyuşmazlığı esastan çözümleyen bir karar değildir. Bu karar, sadece birleştirilen davaların yargılama safhalarının müşterek cereyan etmesi sonucunu doğurup, her dava, ayrı ayrı hükme bağlanmalıdır. Davaların birbirlerinin içerisinde erimesi, tek bir davaya dönüşmesi gibi bir durum söz konusu değildir. Başka bir anlatımla, birleştirmeye konu davalar bağımsız kimliklerini korurlar. Yukarıda açıklanan ilkeler göz önünde bulundurularak her bir dava için ayrı ayrı hüküm tesis edilmesi gerekirken anılan ilkelere aykırı olarak birleşen Mersin 2.Asliye Ticaret Mahkemesinin 2017/467 Esas sayılı dava dosyası hakkında ayrı hüküm kurulmadan karar verilmesi usul ve yasaya aykırı olmuştur. HMK'nın 353/1.6.6 maddesi uyarınca davadaki taleplerden biri hakkında hiç karar verilmemesi hâlinde, işin esası incelenmeksizin ilk derece mahkemesinin kararının kaldırılmasına karar verilmelidir.

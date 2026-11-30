@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/4610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670220900)
+
 Davalı Aşanteks Tekstil San. ve Tic. A.Ş.'nin vekili; davalı ile Yılmaz Mefruşat- ... arasında ticari ilişkinin mevcut olduğunu, muhtelif suni derinin satış bedeli karşılığında dava konusu çekin, davalı ... tarafından ciro edilerek davalıya verildiğini, davalının iyi niyetli yetkili hamil olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2020/5305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630623300)
+
 Davacı vekili, taraflar arasında Burdur ili, Bucak İlçesi, Kapalı Pazar ve Kültür Kompleksi Yapım İşine ilişkin 27.06.2014 tarihli Alt Tedarikçi sözleşmesi imzalandığını, ancak bu işin yapımını davalı şirket ile gayriresmi ilişkisi olan dava dışı şirketin üstlenmiş olması sebebiyle sözleşmenin fiili olarak uygulanmadığını, davacının yaptığı işlerin karşılığı faturaları dava dışı bu şirkete kestiğini ve bir kısım parasını aldığını, davacı şirketin yüklendiği tüm işleri eksiksiz olarak teslim ettiğini, davalı şirket ile yapılan ve hiç bir zaman yürürlüğe girmemiş olan 27.06.2014 tarihli sözleşmenin 6.4 maddesine istinaden davalı şirkete teminat olarak 100.000,00 TL bedelli çek verildiğini, yapım işinin davalı şirketçe alınmamış olması nedeniyle sözleşmenin ifasının baştan itibaren geçersiz olan bu sözlemeye istinaden alınan teminat çeki ve teminatında geçersiz olduğunu, her ne kadar söz konusu çekte keşide yeri ve tarihi yazılı değil ise de, boş kısımlarının doldurularak sonradan çek vasfı kazandırılmasının ve icraya konulmasının mümkün olduğunu bu nedenle dava açmakta hukuki yararının bulunduğunu ileri sürerek bedelsiz kalan çek nedeniyle borçlu olmadıklarının tespiti ile çek
 yaprağının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -59,6 +63,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2019/5638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569644500)
+
 Davacı vekili, İstanbul Anadolu 2. İcra Müdürlüğü'nün 2014/18584 esas sayılı dosyasında takibe dayanak 30.09.2014 keşide tarihli, 55.000,00 TL bedelli çekin bedelsiz kaldığını, bu çekin davacıya iade edilmesi gerektiğini, ancak davalılardan ... Şirketi’nin çeki kaybettiği gerekçesi ile iade etmediğini, bu çekten dolayı davacının ne icra takibi yapan davalı ...'e, ne de çekte cirosu bulunan diğer davalılara borcu bulunmadığını, bedelsiz kalan bu çekin mükerrer olarak tahsil edilmeye çalışıldığını, ... isimli kişinin, davalı ...
 
 …
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 16. H
 
 ## Yargıtay 14. HD 2019/3892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516203200)
+
 Davacı, dava dışı arsa malikleri ....ile davalı yüklenici arasında noterde yapılan 31.01.2011 tarihli kat karşılığı inşaat sözleşmesi uyarınca 4261 ada 1 ve 8 parsel sayılı taşınmazlar üzerine inşa edilecek toplam 18 bağımsız bölümlü binalardan, davalı yükleniciye düşen A Blok 9 No'lu konut niteliğindeki bağımsız bölümü ....Noterliğinin 25.11.2011 tarihli satış vaadi sözleşmesi ile 50.000,00TL bedelle davalı yükleniciden satın aldığını, satış bedelinin bir kısmını peşin olarak davalı yükleniciye ödediğini, ayrıca satış bedelinin bakiyesi olarak Yön Radyo Televizyon Uluslararası Yayın Yapım ve Organizasyon A.Ş.'nin keşidecisi olup kendisinin de lehtarı olduğu emrine yazılı toplam 6 adet ve 44.000,00TL bedelli çekleri davalıya verdiğini, son keşide tarihli bir adet çek dışında bütün çek bedellerinin davalıya ödendiğini, ancak sözleşmede belirlenen teslim tarihinden bu yana 4 yıl geçmiş olmasına rağmen daire tesliminin gerçekleşmediğini, bu nedenle 05.12.2012 tarihli ve 5.000,00TL bedelli çekin bedelsiz kaldığını ileri sürerek bu çekin iptaline karar verilmesini istemiş; birleştirilen davada ise davalı yüklenicinin, dava konusu taşınmazı 05.07.2012 tarihli kat irtifakı tesisi ile
 (Eyüp 2.
 
@@ -85,7 +93,7 @@ Davalı yüklenici ... ve davalı ..., davaya cevap vermemiştir.
 
 …
 
-Mahkemece, davalı yüklenici... hakkındaki davanın kabulü ile bilirkişi raporuna atfen, davacının peşin ödediği satış bedeline karşılık dava konusu taşınmazın davacı adına tescilinin imkansız hale geldiği 01.08.2012 tarihindeki rayiç değeri olan 54.800,00TL'nin davalıdan alınarak davacıya iadesine, 05.12.2012 tarihli ve 5.000,00TL bedelli çekin iptaline; diğer davalılar ... ile Yılmaz ve Serpil Aldemir hakkındaki davanın, davalılar ile davacı arasında hukuki ilişki bulunmadığı gibi davalıların taşınmazı satın alan iyiniyetli 3. kişi konumunda oldukları, davalı yüklenici ile davacı arasında yapılan resmi sözleşmenin tapuya şerh edilmediği ve davalılara yapılan satışın muvazaalı olduğuna dair iddia ve delil bulunmadığı gerekçesi ile reddine karar verilmiştir.
+Mahkemece, davalı yüklenici... hakkındaki davanın kabulü ile bilirkişi raporuna atfen, davacının peşin ödediği satış bedeline karşılık dava konusu taşınmazın davacı adına tescilinin imkansız hale geldiği 01.08.2012 tarihindeki rayiç değeri olan 54.800,00TL'nin davalıdan alınarak davacıya iadesine, 05.12.2012 tarihli ve 5.000,00TL bedelli çekin iptaline; diğer davalılar ... ile Yılmaz ve ... hakkındaki davanın, davalılar ile davacı arasında hukuki ilişki bulunmadığı gibi davalıların taşınmazı satın alan iyiniyetli 3. kişi konumunda oldukları, davalı yüklenici ile davacı arasında yapılan resmi sözleşmenin tapuya şerh edilmediği ve davalılara yapılan satışın muvazaalı olduğuna dair iddia ve delil bulunmadığı gerekçesi ile reddine karar verilmiştir.
 
 …
 
@@ -96,6 +104,8 @@ Kabule göre de, dava dilekçesinde salt çek iptali talep edilmiş olmakla birl
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/4928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462483500)
 
 Davacı vekili, davalı tarafından davacı şirket aleyhine 4 adet kambiyo senedi dolayısıyla icra takibi başlatıldığını, senetlerdeki imzaların davacı şirket yetkilisine ait olmadığını, davacı şirketin alacaklı olarak gözüken şirkete herhangi bir borcu bulunmadığını ileri sürerek, davacı şirketin borçlu olmadığının tespiti ile %20'den aşağı olmamak üzere tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -108,6 +118,8 @@ Dava, sahtelik nedeniyle icra takibine konulmuş bonolardan dolayı borçlu bulu
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409142000)
 
 Davalı ..., davaya konu çeklerdeki imzaların kendisine ait olmadığını, bu çeklerden 5.500 TL bedelli çekteki imzaya itiraz ettiğini savunarak, davanın reddini talep etmiştir.
 

@@ -25,4 +25,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/8622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101642600)
+
 İş kazası nedeni ile iş göremezliğe uğradığını iddia eden sigortalının tazminat istemiyle ilgili ihtiyari arabuluculuk sonunda düzenlenen tutanağın uyuşmazlığı sona erdirip erdirmediği, arabuluculuk anlaşma tutanağı nedeni ile aynı isteklerle ilgili dava açılıp açılmayacağı noktasında olup aşırı yararlanma ve irade fesadı nedeni ile arabuluculuk anlaşma tutanağının geçersizliğine ve geçersizlik halinde fark maddi ve manevi tazminat alacağına hak kazanılıp kazanılamayacağına ilişkindir.

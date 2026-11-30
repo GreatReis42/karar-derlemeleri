@@ -250,7 +250,7 @@ Davacı vekili, davalının bahçesindeki davacıya zarar veren ağaçların kö
 
 Davalı vekili, davanın reddini istemiştir.
 
-Mahkemece, davanın kabulüne karar verilmiştir. Kararın davalı vekili tarafından temyizi üzerine Dairemizin 29.06.2015 tarihli 2015/7522-7225 sayılı ilamı ile; Lehine elatmanın önlenmesi istenilen 8 parselin tapu kaydında malik olarak İdris Malkan görükmektedir.
+Mahkemece, davanın kabulüne karar verilmiştir. Kararın davalı vekili tarafından temyizi üzerine Dairemizin 29.06.2015 tarihli 2015/7522-7225 sayılı ilamı ile; Lehine elatmanın önlenmesi istenilen 8 parselin tapu kaydında malik olarak ... görükmektedir.
 
 …
 
@@ -290,7 +290,7 @@ Davalı vekili imar uygulaması ile oluşan taşkınlık nedeniyle temliken tesc
 
 …
 
-Dosya içerisindeki tapu kayıtlarına göre dava konusu 114 ada 1 parsel sayılı arsa, ev ve ahır cinsli 394 m2 miktarındaki taşınmazın davacı ve davalı ... dışında Zeynep Özer adına müşterek mülkiyet şeklinde kayıtlı olduğu anlaşılmaktadır. Davada temliken tescil yanında yıkım isteği de mevcuttur. TMK'nın 684 ve 718 maddesi uyarınca bir şeye malik olan kimse o şeyin bütünleyici parçalarının da malikidir. Dava konusu 114 ada 1 parsel sayılı taşınmaz üzerindeki 2 katlı betonarme bina şeklindeki evin tecavüzlü bölümünün yıkılması istenmiş olmakla taşınmaz paylı mülkiyete tabi olduğu anlaşıldığından Yargıtay Hukuk Genel Kurulu'nun (13.6.1984 tarih ve 1982/358 Esas, 1984/710 Karar sayılı; yine 26.10.2005 tarih 2005/14-587 Esas, 2005/609 Karar sayılı Kararında) açıklandığı üzere el atmanın yanı sıra yıkım isteminin de söz konusu olduğu hallerde tüm müşterek maliklerin davada yer almaları gereklidir. Bu durumda 114 ada 1 parsel sayılı taşınmazın maliklerinin tamamına karşı husumet yöneltilmesi, ayrıca temliken tescil davasında tüm maliklerin birlikte davada yer almaları gerekir.
+Dosya içerisindeki tapu kayıtlarına göre dava konusu 114 ada 1 parsel sayılı arsa, ev ve ahır cinsli 394 m2 miktarındaki taşınmazın davacı ve davalı ... dışında ... adına müşterek mülkiyet şeklinde kayıtlı olduğu anlaşılmaktadır. Davada temliken tescil yanında yıkım isteği de mevcuttur. TMK'nın 684 ve 718 maddesi uyarınca bir şeye malik olan kimse o şeyin bütünleyici parçalarının da malikidir. Dava konusu 114 ada 1 parsel sayılı taşınmaz üzerindeki 2 katlı betonarme bina şeklindeki evin tecavüzlü bölümünün yıkılması istenmiş olmakla taşınmaz paylı mülkiyete tabi olduğu anlaşıldığından Yargıtay Hukuk Genel Kurulu'nun (13.6.1984 tarih ve 1982/358 Esas, 1984/710 Karar sayılı; yine 26.10.2005 tarih 2005/14-587 Esas, 2005/609 Karar sayılı Kararında) açıklandığı üzere el atmanın yanı sıra yıkım isteminin de söz konusu olduğu hallerde tüm müşterek maliklerin davada yer almaları gereklidir. Bu durumda 114 ada 1 parsel sayılı taşınmazın maliklerinin tamamına karşı husumet yöneltilmesi, ayrıca temliken tescil davasında tüm maliklerin birlikte davada yer almaları gerekir.
 Taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili tam olarak sağlanmadan yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı ve birleştirilen dosyanın davalısı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …

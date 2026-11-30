@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140405400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 10/11/2021 tarih ve 2012/222 Esas- 2021/741 Karar sayılı kararında;"Davacıların dava dilekçesindeki dayanmış olduğu hangi vakıaların hangi deliller ile ispatlayacağı noktasında açık bir somutlaştırma olmadığı, davacıların açmış olduğu dava ile talep ettiği hukuki korumanın ne olduğu sonuç itibariyle açıklanmış olduğu halde davacıların maddi ve hukuki açıdan taleplerine dayanak olan hususlar ile ilgili belirsizlik görüldüğünden bu noktada açıklama yapılması için davacılara 20/06/2019 tarihinden itibaren ve tekrarlanan şekilde açıklama yapmaları amacı ile yeniden süre ve imkan tanınmıştır.Bu çerçevede 08/04/2021 tarihli duruşmada açıklayıcı beyan dilekçesi sunulmamış olsa dahi davacılar vekili "dava ve takibe konu senedin kambiyo senedi olmadığına ilişkin bir dava açtıklarını, davayı açan vekilin dava dilekçesinin net olmasa bile ıslah dilekçesi ile taleplerini açık açık belirttiğini, bu davanın konusunun icra takibine konu emre muarrer senet olmadığına ilişkin bulunduğunu, bu senedin kötü niyetle takibe konulduğunu, kötü niyet meselesi mahkemeler tarafından resen dikkate alınmak ve araştırılmak zorunda olduğunu, kötü niyet
 ile ilgili 14.
 
@@ -39,6 +41,8 @@ Borçlu bir hukuki ilişkinin varlığını kabul etmiş, ancak bu hukuki ilişk
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138999800)
 
 6100 sayılı HMK'nın 114.maddesinde düzenlenen dava şartları mahkemeye, taraflara ve dava konusuna (müddeabihe) ilişkin olmak üzere, üçe ayrılır. Mahkemeye ilişkin dava şartları; "yargı hakkı, yargı yolu, görev, kesin yetki", taraflara ilişkin dava şartları; "davada iki tarafın bulunması, taraf ehliyeti, dava ehliyeti, davaya vekalet ehliyeti ve geçerli vekaletname, davayı takip yetkisi", dava konusuna ilişkin dava şartları ise; "davacı tarafından gider avansının yatırılması, teminat gösterilmesine ilişkin kararın yerine getirilmesi, kesin hüküm bulunmaması, hukuki yarar (menfaat) bulunması, davanın derdest olmaması" olarak sıralanmaktadır. HMK'nın 114/2 maddesinde ise diğer kanunlarda yer alan dava şartlarına ilişkin hükümlerin saklı olduğu ifade edilmiştir. Mahkeme, hem davanın açıldığı tarihte hem de yargılamanın her aşamasında dava şartlarının bulunup bulunmadığını kendiliğinden araştırıp inceler ve bu konuda tarafların istem ve beyanlarıyla bağlı değildir. Dava şartlarının davanın açıldığı günde bulunmaması ya da bu şartlardan birinin yargılama aşamasında ortadan kalktığının öğrenilmesi durumunda mahkemece mesmu (dinlenebilir) olmadığı gerekçesiyle davanın reddedilmesi gerekir.
 HMK'nın 114/1-ı maddesinde aynı davanın, daha önceden açılmış ve halen görülmekte (derdest) olmaması dava şartları arasında düzenlenmiştir. Derdest bir davanın ilk koşulu, tarafları, müddeabihi ve dava sebebi aynı olan bir davanın daha önce açılmış olmasıdır. İkinci koşulu ise daha önce açılmış bulunan davanın hâlen görülmekte olması, kesin hükümle sonuçlanmamış olmasıdır. Bu iki koşulun birlikte bulunması hâlinde derdest bir davanın varlığı kabul edilmelidir. Bir davanın açılması ile şeklî anlamda kesin hükme bağlanması arasında geçen sürede davanın derdest olduğu kabul edilir (Tanrıver, Süha: Medeni Usul Hukukunda Derdestlik İtirazı, Ankara 2007, s.8 vd.). Davanın derdest olması, taraflar arasında o konuda ortaya çıkan uyuşmazlığın henüz tam olarak çözümlenemediği anlamına gelir. Derdestlik anlamında görülmekte olan dava, yargılamanın başlaması anından hüküm verilmesine ve bu hükmün de kesinleşmesine kadar geçen süreçte görülmekte olan yargılamayı ifade eder.
@@ -83,6 +87,8 @@ Açıklanan hususlar karşısında, Mahkemece, takipten sonra bir kısım ödeme
 …
 
 ## Sakarya BAM 7. HD 2025/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129194000)
 
 Davacı vekilinin dava dilekçesinde özetle; keşidecisi davacı ...'nun yetkilisi olduğu Dikay Pazarlama Gıda, Sanayi ve Ticaret A.Ş. olan, aşağıda bilgilerine ayrıntılı olarak yer verilecek QNB Finansbank A.Ş. Çekmeköy Şubesine ait toplam 4.750.000,00 TL bedelli beş adet çek, davacının iradesi çeşitli hileli davranışlar ile sakatlanmak suretiyle keşide edilip davalı ...'e teslim edildiğini, davalı hakkında suç duyurusunda bulunulmuş olmakla birlikte, davacı şirket tarafından davalıya keşide edilen çeklerin dayanağını oluşturan temel bir hukuki ilişki/borç ilişkisi mevcut olmadığından işbu dava ile davacı şirketin davalıya karşı borçlu olmadığının tespiti ile senetlerin iptalini talep ettiği, davacı şirket yetkilisi ...'nun iradesi hile yoluyla sakatlanarak davalıya keşide edilmiş; ''Lehtarı ..., keşidecisi Dikay Pazarlama Gıda Sanayi ve Ticaret A.Ş. olan QNB Finansbank A.Ş.
 
@@ -132,9 +138,13 @@ Davacının istinaf başvuru talebinin KABULÜ ile; Konya.... Asliye Ticaret Mah
 
 ## İstanbul BAM 53. HD 2025/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113935000)
+
 İcra takibinden önce açılan menfi tesbit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir hükmü düzenlenmiştir. Söz konusu yasal düzenleme ile, borçluya takipten önce menfi tespit davası açma olanağı getirilmiş olup, maddenin 2 fıkrasında takipten önce açılan menfi tespit davasında takibin tedbiren durdurulması olanağı tanınmıştır. Takipten sonra açılacak menfi tespit davasında tedbiren takibin durdurulmasına olanak bulunmamaktadır. Bu durumda borçlu ancak icra veznesine giren paranın alacaklıya ödenmemesi yönünde tedbir talep edebilecektir. Yasal düzenlemenin konuluş amacı, henüz ortada icra takibinin olmadığı aşamada borçluya menfi tespit davası açma ve açtığı bu davada aleyhine icra takibi yapılmadığı anda takibin durdurulması yönünde tedbir kararı alabilme imkanı sağlamaya yöneliktir. Mahkemece yasanın açık düzenlemesine göre verilen karar usul, yasa ve dosya kapsamına uygundur.
 
 ## İzmir BAM 11. HD 2025/42 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105941000)
 
 İLK DERECE MAHKEMESİ KARARINDA:Mahkemece ylapılan yargılama sonucunda, mevcut bir icra takibi bulunduğundan talebin İİK 72/3 maddesi kapsamında değerlendirilmesi gerektiği, bu nedenle icra takibinin durdurulması talebinin yerinde olmadığını, tedbir isteyenin talebinin İİK 72/3 maddesi kapsamında değerlendirilmesi ile çoğun içinde az da vardır ilkesi gereğince takip konusu alacağın %5'i oranında teminat karşılığında İzmir 1. İcra Müdürlüğünün 2024/7801 sayılı takibinde icra veznesindeki paranın alacaklıya ödenmemesi konusunda ihtiyati tedbir konulmasına karar verilmiştir.
 
@@ -150,6 +160,8 @@ Somut olayda, eldeki davanın icra takibinden sonra açıldığı konusunda bir 
 
 ## İstanbul BAM 3. HD 2024/3630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101361100)
+
 Lûgatta istirdat davası başlığı altında yapılan ilk tanım Borçlar Hukuku'nda yerini bulan sebepsiz zenginleşme davasına karşılık gelmekte olup bu davanın ikinci tanımda açıklanan ve icra iflas hukukuna özgü bir eda davası olan istirdat davası ile benzer yönleri bulunmaktadır. İcra ve İflâs Kanunu’nun 72/1. maddesi “Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir” hükmünü içermektedir. Aynı maddenin 7. Fık- rasında ise “Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden borçlu olmadığı bir parayı tama- men ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde, umumi hükümler dairesinde mahkemeye başvurarak paranın geriye alınmasını isteyebilir” düzenlemesi mevcuttur. Borçlu ödeme emrine itiraz etmemiş veya itiraz etmiş olup da itirazının icra mahkeme- since kaldırılmış olması nedeniyle kesinleşen icra takibine rağmen, borçlu olmadığı kanısında bulu- nabilir. Böyle bir borçlu, borçlu olmadığını tespit ettirmek için menfi tespit davası açabilir ve bu davada hiç değilse icra dairesinin banka hesabına yatan paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı alarak (İİK m.
 72/III/2.c.) aleyhine yapılmakta olan icra takibinin durdurulmasını ve davayı kazanınca da takibin iptalini sağlayabilir. Borçlu, böyle bir menfi tespit davası açmamış ve borcu cebri icra tehdidi altında ödemiş ise, ödemiş olduğu paranın kendisine geri verilmesi için istirdat davası açabilir (İİK m. 72/VII). Borç- lunun menfi tespit davası açmış olması hâlinde, menfi tespit davası sonuçlanmadan önce borcun öden- mesi üzerine de menfi tespit davasına istirdat davası olarak devam edilmelidir (İİK m. 72/VI). İstirdat davası, esasen sebepsiz zenginleşme iddiasına dayanan bir eda davası olup, bununla icra takibi sırasında sebepsiz olarak ödenmiş olduğu iddia edilen bir paranın geri verilmesi istenir. Yalnız, davanın şartı icra hukukuna dayanmaktadır: Borçlunun, borcu bulunmadığı bir parayı icra takibinin kesinleşmesi nedeniyle cebri icra tehdidi altında ödemek zorunda kalmış olması(Arslan, Ramazan/ Yılmaz, Ejder/Taşpınar Ayvaz, Sema/ Hanağası, Emel: İcra İflas Hukuku, Ankara 2018, 4.
 
@@ -162,10 +174,14 @@ olduğuna göre muhatap da davalı olmalıdır. Aksinin kabulü, davacıyı muha
 
 ## İstanbul BAM 3. HD 2024/3546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101774500)
+
 2004 sayılı İİK’nun 72. maddesinde “Borçlu icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir.” denilmiştir.TTK’nın 5/A maddesi “Bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuğa başvurulmuş olması dava şartıdır.” hükümlerini içermektedir.05/04/2023 tarih 32154 sayılı Resmi Gazete'de yayınlanan Orman Kanunu ve bazı kanunlarda değişiklik yapılmasına dair 7442 sayılı Kanunun 31.maddesi ile 6102 sayılı kanunun 5/A maddesinin 1.fıkrasında yer alan "paranın ödenmesi, alacak ve tazminat talepleri hakkında " ibaresi "para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında " şeklinde değiştirilmiş, aynı yasa- nın geçici 1.maddesinde "bu maddeyi ihdas eden kanunla 6102 sayılı kanunun 5/A maddesinin 1. fıkrası ve 7036 sayılı kanunun 3.
 Maddesinin 1. fıkrasına eklenen menfi tespit ve istirdat davaları hakkındaki hüküm 01.09.2023 tarihinde ve sonrasında açılacak davalar hakkında uygulanır" denilmiştir.Eldeki dosyada menfi tespit davasının açıldığı 07/11/2022 tarihi itibariyle menfi tespit davalarının zorunlu arabuluculuğa tabi olduğuna dair yasal bir düzenleme de bulunmadığından TTK 5/A maddesi kapsamında yer alan arabuluculuğa ilişkin dava şartı aranmayacaktır.
 
 ## İstanbul BAM 3. HD 2024/3169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091261600)
 
 Somut olayda elektriğin kesilmemesi ile ilgili ihtiyati tedbir yönünden yaklaşık ispat koşulu gerçekleşmiştir. Buna göre mahkemece elektriğin kesilmemesi yönünden verilen tedbir kararı yerin- dedir.2. Takibin durdurulması ile ilgili ara karar ;Yukarıda belirtildiği üzere, davada asıl talep İİK 72 maddesine dayalı menfi tespit tale- bine ilişkin olup dava konusu borç kaçak elektrik kullanımından kaynaklanmaktadır.Somut olayda; dava konusu kaçak elektik tüketimine konu mahallin deprem bölgesinde kurulan konteyner kent ve dava konusu borcun varlığı ve miktarının yargılamaya muhtaç olduğu açıktır. İİK'nun Menfi tesbit ve istirdat davaları başlıklı 72.maddesinde:"Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir.İcra takibinden önce açılan menfi tesbit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir.İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurul- masına karar verilemez.
 

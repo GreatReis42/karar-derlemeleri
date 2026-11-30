@@ -22,17 +22,23 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2008/13715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70215800)
+
 İİK.nun 168/3. maddesi gereğince takibin dayanağı senedin kambiyo senedi vasfını taşımaması nedeniyle takibin iptalini istemenin "şikayet"niteliğinde bulunduğu ve 5 günlük süreye tabi olduğu açıklanmıştır. İİK.nun 168/1. maddesinde icra müdürüne senedin kambiyo vasfında olup olmadığına ilişkin verilen inceleme ve takdir yetkisinin doğru olarak kullanılmamasına ilişkin şikayet İİK.nun 168/3. ve İİK.nun 170/a maddelerinin açık hükmü karşısında takibin iptali sonucu doğurmaz. Çünkü 168/1. madde hükmüne aykırı davranılması halinde dahi borçluya İİK.nun 168/5. maddesi itiraz hakkı tanımıştır. Aksinin düşünülmesi İİK.nun 168. maddedeki 5 günlük hak düşürücü süreyi 7 gün olarak değiştireceğinden kabulü mümkün değildir. Mahkemece şikayetin sürede yapılmadığı nazara alınarak reddi yerine, işin esasına girilerek yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/13001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71760300)
+
 İcra mahkemesince borçlunun aynı konuda yaptığı şikayet nedeniyle İstanbul 8.İcra Mahkemesi'nce 2007/626-995 karar 04.09.2007 tarihli kararla şikayet reddedildiğinden bu şikayetin de mükerrer olduğundan bahisle istemin reddi doğru ise de; takip talepnamesinin incelenmesinde yabancı para alacağının TL karşılığının gösterilmediği görülmüştür. İİK'nun 58/3.maddesi gereğince icra mahkemesince devletin hükümranlık hakkı ile ilgili olan bu eksikliğin re'sen nazara alınarak süresiz şikayete tabi olduğu da gözetilerek takibin iptaline karar vermek gerekirken yazılı şekilde istemin reddine karar verilmemesi doğru görülmemiştir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/24012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75881800)
 
 Mahkemece borçlunun 28.09.2006 tarihli oturuma katılmaması nedeniyle faize itiraz isteminin HUMK'nun 409.maddesi uyarınca yenilemeye kadar müracaata bırakılmasına, şikayete ilişkin olarak da başvurusunun incelenmesine karar verildiği ve 27.03.2007 tarihli oturumda takibin mükerrer olduğundan bahisle Boğazlıyan İcra Müdürlüğü'nün 2004/281 takip sayılı dosyasının ve faize ilişkin itirazının da 28.12.2006 tarihi itibariyle açılmamış sayılmalarına karar verildiği görülmektedir.
 
@@ -41,6 +47,8 @@ Mükerrerlik iddiası borca itiraz niteliğindedir (Talih Uyar İcra Hukuku ve �
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/13483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74631000)
 
 Şikayet eden bir kısım borçluların icra mahkemesine başvurusu takibin mükerrer olduğunu ve dayanak ilamda her bir borçludan ayrı ayrı 850,80 YTL ecrimsile hükmedildiği halde, takipte kendilerinin 8.509,00 YTL'den sorumlu tutulmalarının isabetsiz bulunduğundan bahisle 2006/16456 Esas sayılı takibin mükerrerlik nedeniyle iptaline karar verilmesini istemişlerdir. Mahkemece sadece mükerrerlik iddiası üzerinde durulup şikayetin reddedildiği anlaşılmaktadır.
 
@@ -52,17 +60,23 @@ SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararı
 
 ## Yargıtay 12. HD 2007/6145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72909900)
+
 Borçlunun icra mahkemesine başvurusu icra emrinde, borçluların sorumlu olduğu miktarın belirtilmediği, ilamda hükmedilen karar harcını yatırdığını, ilgili kararda faize hükmedilmediği halde faiz talep edildiğinden icra emrinin iptaline yöneliktir. Mahkemece dayanak ilamın kesinleşmediği gerekçesi ile takibin iptaline karar verildiği görülmektedir. Mahkemenin bu yöndeki kabulü HUMK'nun 74.maddesine aykırılık teşkil etmektedir. Diğer bir anlatımla borçlunun bu yönde mahkemeden bir istemi bulunmamaktadır. Ayrıca, mahkemenin kabul ettiği hususla ilgili şikayet de 7 günlük yasal süreye tabidir. İlgili dilekçede ileri sürülen iddialar ise ilama aykırılık teşkil ettiğinden herhangi bir süreye tabii değildirler. O halde, şikayet dilekçesinde öne sürülen şikayet nedenleri incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, yazılı gerekçe ile takibin iptali yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/5229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71850300)
+
 Kabule göre de; takibin mükerrer olduğuna yönelik başvuru borca itiraz niteliğinde olup, takibin şekline göre ödeme emri tebliği üzerine İİK. nun 62/1.maddesi uyarınca yasal yedi günlük sürede İcra Dairesine yapılması zorunlu olup, doğrudan İcra Mahkemesine yapılması sonuç doğurmaz. Kaldı ki, borçlunun yasal süre de icra dairesine diğer itirazlarının yanında takibin mükerrer olduğunu da belirterek itirazlarının bildirdiği ve icra müdürlüğünce takibin durdurulduğu görülmektedir. Mahkemece yasal olmayan gerekçelerle başvurunun icra müdürünün işlemini şikayet olarak nitelenmesi ve İİK. nun 16/2.maddesine göre şikayetinde sürede olmadığının kabul edilerek, borçlunun talebi de aşılmak suretiyle takibin mükerrer olduğu gerekçesi ile iptaline karar verilmesi yasaya uygun olmadığı gibi borçlu lehine iki ayrı vekalet ücretine hükmedilmesi de doğru değildir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda 2.maddede açıklanan nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 16. HD 2007/3916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865836700)
 
 Dosya kapsamına göre, 01.06.2005 gün ve 25832 mükerrer sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5358 sayılı Yasa ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 346/son maddesi ile aynı yasanın 16.babından yer alan suçlara ilişkin davalara İcra Mahkemesinde bakılacağı düzenlenmiş olması ve aynı yasanın "muhakeme usulü"nü düzenleyen 349.maddesinde 5358 sayılı Yasa ile bir değişiklik yapılmadığı da dikkate alındığında, bu usulün sanıkların üzerine atılı bulunan İİK'nun 333/a maddesi için de geçerli olduğunun kabulünde bir isabetsizlik bulunmayıp, şikayet dilekçesi ile icra mahkemesine açılması gereken davanın iddianame ile açılması, İİK'nun 349.maddesinde belirlenen "muhakeme usulü" kurallarının ve aynı kanunun 345.maddesinin uygulanmasına engel oluşturmayacaktır.
 
@@ -71,6 +85,8 @@ Dosya kapsamına göre, 01.06.2005 gün ve 25832 mükerrer sayılı Resmi Gazete
 Kabule göre de; kendisini vekil aracılığıyla temsil ettirdiği anlaşılan borçlu sanık vekili lehine vekalet ücretinin takdir edilmesinin gerektiğinin gözetilmemesi isabetsiz olduğundan hükmün istem gibi BOZULMASINA …
 
 ## Yargıtay 16. HD 2006/7544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866833700)
 
 01.06.2005 tarih ve 25382 mükerrer sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 5358 sayılı Yasa ile değişik İcra ve İflas Kanunu’nun 346/son maddesi ile aynı kanunun 16.babında yer alan suçlarla ilgili davalara icra mahkemesinde bakılacağı, öte yandan aynı yasanın yargılama usulünü düzenleyen 349. maddesinde de 5358 sayılı Yasa ile bir değişiklik yapılmadığı gözetildiğinde, sanıkların eylemlerine uyan İİK’nun 331. maddesinden dolayı Asliye Ceza Mahkemesince verilen görevsizlik kararı nedeniyle davaya bakan icra mahkemesi tarafından müşteki vekili adına çıkartılan davetiyenin usulüne uygun olarak adı geçene tebliğ edildiği anlaşılmakla, duruşmaya gelmeyen şikayetçi hakkında İİK’nun 349. maddesi ile uygulama yapılmasında bir isabetsizlik bulunmamaktadır. Bu nedenle şikayetçi vekilinin sanıklara yöneltilen suç hakkında İİK’nun 349.
 
@@ -180,6 +196,8 @@ Mahkemece yazılı gerekçeyle, davanın kabulü ile davalıların Antalya 12. �
 
 ## Ankara BAM 21. HD 2026/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041100)
+
 Davalı cevap dilekçesinde özetle; banka ile davacı şirket arasında kredi sözleşmeler akdedildiği, kredilerin teminatı olarak bir kısım taşınmazların ipotek edildiğini, kredilerin vadelerinde ödenmemesi üzerine hesabın kat edilerek Beyoğlu 48. Noterliği 26/04/2019 tarih ve 60537 yevmiye nolu ihtarnamesinin gönderildiğini, ihtarnameye rağmen kredi borcunun ödenmediğini, ilamsız takip yapılması sonucu şirket yetkilisi ve aynı zamanda kefili ...'in dosyaya icra taahhüdünde bulunduğunu, taahhüde rağmen ödeme yapılmayınca ipoteğin paraya çevrilmesi yolu ile Ankara Gayrimenkul Satış İcra Dairesi 2020/637 Esas sayılı dosyası ile takibe başlandığını, Ankara 5.
 
 …
@@ -208,6 +226,8 @@ Ankara 2.Asliye Ticaret Mahkemesi'nin 16/11/2022 tarih ve 2021/450 Esas 2022/767
 
 ## İstanbul BAM 16. HD 2026/501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201877700)
+
 Davanın KABULÜ ile, İstanbul 11. İcra Dairesinin ... E. sayılı dosyasında davacı borçlu yönünden İİK'nun 170/a-2. maddesi gereğince takibin İPTALİNE..." karar verildiği tespit edilmiştir.
 
 …
@@ -215,6 +235,8 @@ Davanın KABULÜ ile, İstanbul 11. İcra Dairesinin ... E. sayılı dosyasında
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince ihtiyati hacze itiraz eden vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199617200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... A.Ş.'nin davalı borçlulardan olan 445.621,00 TL alacağını takibe dayanak Beyoğlu 48. Noterliğinin 117762 yevmiye numaralı temlik sözleşmesiyle temlik aldığını, temlik sözleşmesi gereğimce önce ipoteğin para çevrilmesi için takip başlatıldığını, Ankara 4.
 
@@ -231,6 +253,8 @@ Dava; genel kredi sözleşmesine dayalı alacağın tahsili amacıyla başlatıl
 Buna göre alacaklı, borçlunun itirazının kendisine tebliğinden itibaren 6 ay içinde itirazın kaldırılması için icra mahkemesine başvurmaz ise yeniden aynı alacak için ilamsız takip yapamaz. Bu hükmün anlamı şudur; alacaklı, 6 ay içinde İcra Mahkemesinden itirazın kaldırılmasını istemez ise, bir daha itirazın kaldırılmasını isteyemez. Ancak, 6 aylık süre geçince icra takibi düşmez. Alacaklının İİK'nun 67/1 maddesi uyarınca itirazın tebliğinden itibaren 1 yıl içerisinde mahkemeye başvurarak itirazın iptalini isteme hakkı da vardır. Eğer alacaklı itirazın tebliğinden itibaren ne 6 ay içerisinde icra mahkemesinden itirazın kaldırılmasını, ne de 1 yıl içinde genel mahkemelerden itirazın iptalini istemez ise, artık bundan sonra aynı alacak için yeni bir ilamsız icra takibi yapamaz (Yargıtay 19. Hukuk Dairesinin 18/04/2017 tarih 2016/7864 Esas 2017/3086 Karar sayılı; 24.09.2012 tarih 2012/7168 Esas 2012/13425 Karar sayılı; 22/12/2015 tarih 2015/1304 Esas 2015/17433 Karar sayılı emsal ilamları).
 
 ## İstanbul BAM 12. HD 2026/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193254500)
 
 Şti. arasında noterde... ilçesi... köyü 1201 ada 1, 2 ve 3 parseller ile 1202 ada 6 parseldeki taşınmazlar için yapılmış 11/08/2014 ve 06/03/2015 tarihli taşınmaz satış vaadi ve arsa payı karşılığı inşaat sözleşmelerinin feshedildiği belirlenmiştir.Davacının davalı aleyhine 02/02/2022 tarihinde Büyükçekmece 3. İcra Dairesi'nin ... (yeni: Büyükçekmece İcra Dairesi'nin ...) esas sayılı dosyasında başlattığı, 3.000.000-TL bedelli 22/03/2017 (takipte bu şekilde belirtilmiş) tanzim tarihli 20/07/2017 vadeli senede istinaden kambiyo senetlerine mahsus haciz yoluyla icra takibinde, takip dayanağı incelemeye konu davadaki 3.000.000-TL bedelli 20/07/2017 vade tarihli senede istinaden 1.500.000-TL'nin tahsilini istemiştir.Büyükçekmece 1. İcra Hukuk Mahkemesi'nin 2022/652 esas ve 2022/1473 karar sayılı dosyasında, ödeme emrinin usulsüz tebliğ edildiği, senet teminat senedi olduğundan ve zamanaşımına uğradığından kambiyo senedi niteliğinin bulunmadığından kambiyo takibi yapılamayacağı ileri sürülerek takibin iptalinin istenildiği, mahkemece davanın kabulüyle takibin iptaline karar verildiği; karara karşı taraflarca istinafa başvurulduğu, İstanbul BAM 23.
 HD'nin 2022/4289 E., 2025/565 K. sayılı ve 03/04/2025 tarihli ilamıyla, borçlunun usulsüz tebligat şikayetinin reddine karar verilmesi gerektiği, bu nedenle kambiyo şikayetinin de süresinde olmadığı, borçlunun bu yöne ilişkin isteminin de süre aşımı nedeniyle reddinin gerektiği gerekçesiyle, davacı-borçlunun istinaf başvurusunun esastan reddine; davacı-alacaklının istinaf başvurusunun kabulüyle kararın kaldırılmasına, davacının usulsüz ödeme emri tebliği şikayetini reddine, sair borca ve takibe itirazının süre aşımından reddine karar verildiği; kararın davacının temyizi üzerine Yargıtay 12. HD'nin 22/10/2025 tarihli ilamıyla onandığı ve aynı tarihte kararın kesinleştiği belirlenmiştir Davaya konu 3.000.000-TL bedelli senette keşidecinin davalı ..., lehtarın davacı ..., düzenleme tarihinin 22/09/2017, vade tarihinin 20/07/2017, olduğu görülmüştür. Büyükçekmece 1.

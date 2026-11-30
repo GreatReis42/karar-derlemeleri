@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2014/12699 K.
 
-Taraflar arasında akdedilen ipotek resmi senedi ve akit tablosunun 13. maddesinde, ipotek veren A.. B..’ın adresi “Gazi Osman Paşa Mah.Akça Cad. No: Sincan olarak belirtilmiş ve Tebligat Kanunu’nun 21. maddesi saklı kalmak kaydıyla bu adrese yapılan veya yapılmış sayılan her türlü tebliğ işleminin geçerli olacağı ifade edilmiştir. İcra takip dosyası incelendiğinde; Ankara 18. Noterliği'nce düzenlenen 09.04.2013 tarih 11914 nolu hesap kat ihtarnamesinde anılan adres dışında “Atapark Mah. Aşık Veysel Cad.1268 Sok. No:, D. Keçiören adresi de belirtildiğinden hesap kat ihtarının her iki adrese de tebliğe çıkarıldığı, ipotekteki adresinde aynı konutta oturan eşine, Keçiören'de ki adresinde ise aynı konutta oturan gelinine tebliğ edildiği, icra emrinin ise ipotekteki adrese değil, hesap kat ihtarının tebliğ edildiği diğer adrese tebliğe çıkarıldığı, o adrese çıkarılan tebligatın iade edilmesi üzerine Tebligat Kanunu’nun 21/2 fıkrasına göre yerleşim yeri adresine tebliğ edildiği anlaşılmaktadır. İpotek akit tablosunun 13 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddelerine göre ipotek verenin ipotek resmi senedindeki adresi bilinen en son adresidir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98783400)
+
+Taraflar arasında akdedilen ipotek resmi senedi ve akit tablosunun 13. maddesinde, ipotek veren A.. B..’ın adresi “Gazi Osman Paşa Mah.Akça Cad. No: Sincan olarak belirtilmiş ve Tebligat Kanunu’nun 21. maddesi saklı kalmak kaydıyla bu adrese yapılan veya yapılmış sayılan her türlü tebliğ işleminin geçerli olacağı ifade edilmiştir. İcra takip dosyası incelendiğinde; Ankara 18. Noterliği'nce düzenlenen 09.04.2013 tarih 11914 nolu hesap kat ihtarnamesinde anılan adres dışında “... ... No:, D. Keçiören adresi de belirtildiğinden hesap kat ihtarının her iki adrese de tebliğe çıkarıldığı, ipotekteki adresinde aynı konutta oturan eşine, Keçiören'de ki adresinde ise aynı konutta oturan gelinine tebliğ edildiği, icra emrinin ise ipotekteki adrese değil, hesap kat ihtarının tebliğ edildiği diğer adrese tebliğe çıkarıldığı, o adrese çıkarılan tebligatın iade edilmesi üzerine Tebligat Kanunu’nun 21/2 fıkrasına göre yerleşim yeri adresine tebliğ edildiği anlaşılmaktadır. İpotek akit tablosunun 13 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddelerine göre ipotek verenin ipotek resmi senedindeki adresi bilinen en son adresidir.
 Hesap kat ihtarının bu adres dışında ipotek verenin başka bir adresine de tebliğ edilmesi anılan adresin bilinen en son adres olma olgusunu değiştirmez. Bu durumda, ipotek resmi senedindeki adresine icra emri tebliğe çıkarılmadan, Keçiören adresine çıkarılan tebligatın iade edilmesi gerekçesiyle Tebligat Kanunu’nun yukarıda açıklanan 10. maddesine aykırı olarak, aynı Kanun'un 21/2 maddesine göre yerleşim yeri adresine yapılan icra emri tebliği işlemi usulsüz olup, bu durumda Mahkemece, Tebligat Kanunu'nun 32. maddesi uyarınca ipotek verenin belirttiği ıttıla tarihine göre icra emri tebliğ tarihinin düzeltilip, düzeltilen icra emri tebliğ tarihine göre süresinde İcra Mahkemesine başvurulması nedeniyle ipotek verenin diğer şikayet ve itirazlarının esasının incelenerek, sonucuna göre bir karar verilmesi gerekirken yazılı gerekçelerle başvurunun süreden reddi doğru değildir.
 
 SONUÇ: İpotek veren vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.nun 366 ve UMK.nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/4539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/305389100)
 
 İİK'nun 153. maddesinde; “İpotekle temin edilmiş ve vadesi gelmiş bir alacağın borçlusu icra dairesine müracaatla alacaklısının gaip ve yerleşim yerinin meçhul bulunduğunu veya borcu almaktan ve ipoteği çözmekten imtina ettiğini beyan ederse icra dairesi on beş gün içinde daireye gelerek parayı almasını ve ipoteği çözmesini alacaklıya usulüne göre tebliğ eder. Alacaklı bu müddet içinde gelmediği veya gelipte kanunen makbul bir sebep beyan etmeksizin parayı almaktan ve ipoteği çözmekten imtina eylediği takdirde borçlu borcunu icra dairesine tamamiyle yatırırsa icra mahkemesi verilen paranın alacaklı namına hıfzına ve ipotek kaydının terkinine karar verir. Bu karar tapu dairesine tebliğ edilerek ipotekli taşınmazın siciline geçirilir.” hükmü düzenlenmiştir.
 
@@ -37,19 +41,25 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının reddi ile sonucu doğru Mahkeme
 
 ## Yargıtay 8. HD 2014/4160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98554400)
+
 Talimat İcra Müdürlüğünce alınan 07.11.2011 tarihli bilirkişi raporunda, kıymet takdirinin yapıldığı tarihte ipotekli taşınmazda şikayetçi C.. Ö..'nın kiracı olarak oturmakta olduğu belirlenmiş; şikayetçi de dava dilekçesinde ipotekli taşınmazın yasal ikametgahı olduğunu açıkça belirtmiştir. Şikayetçi tarafından yargılama esnasında ibraz edilen 15.03.2012 tarihli "protokol" başlıklı belge ise taraflar arasında sonradan düzenlenmesi mümkün adi nitelikte yazılı bir belge olup buna itibar edilemez. Bu durumda şikayetin reddi gerekirken yazılı gerekçelerle kabulüne karar verilmesi isabetsizdir.
 
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK.nun 366. ve 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK.nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2014/3602 K.
 
-Alacaklı banka tarafından borçlu hakkında ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde, Antalya ili Kumluca İlçesi Beşikci köyü Mahallesi, 218 parsel numaralı (165 ada 21 parsel olarak değişti) ipotekli taşınmazın alacağa mahsuben bankaya ihale edildiği ve ihalenin kesinleşmesinden sonra, taşınmazın ihale alıcısının talebi üzerine ipotek veren borçlu Sennur Bora adına icra müdürlüğü tarafından İİK'nun 135. maddesine dayalı olarak tahliye için 15 günlük süre verildiği, şikayetçi 3. kişinin icra mahkemesine başvurusunda ise, Kumluca noterliğine ait 27.07.2010 tarihli kira sözleşmesi ile taşınmazın 7 yıl süre ile kendisine kiralandığını belirtip tahliye emri işlemin iptalini talep ettiği görülmektedir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85086900)
+
+Alacaklı banka tarafından borçlu hakkında ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde, Antalya ili Kumluca İlçesi Beşikci köyü Mahallesi, 218 parsel numaralı (165 ada 21 parsel olarak değişti) ipotekli taşınmazın alacağa mahsuben bankaya ihale edildiği ve ihalenin kesinleşmesinden sonra, taşınmazın ihale alıcısının talebi üzerine ipotek veren borçlu ... adına icra müdürlüğü tarafından İİK'nun 135. maddesine dayalı olarak tahliye için 15 günlük süre verildiği, şikayetçi 3. kişinin icra mahkemesine başvurusunda ise, Kumluca noterliğine ait 27.07.2010 tarihli kira sözleşmesi ile taşınmazın 7 yıl süre ile kendisine kiralandığını belirtip tahliye emri işlemin iptalini talep ettiği görülmektedir.
 
 …
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2014/3386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98592200)
 
 Yukarıda açıklanan ilkeler ışığında kaç dekar zeytinliğin borçlunun ihtiyacını karşıladığı değil, eşinin ve kendisinin diğer gelirleri de dikkate alınarak yıllık geçimi için gerekli paranın belirlenmesinden sonra, geçimi için gerekli olan tarlalar yönünden haczin kaldırılacağı, diğerleri için haczedilmezlik şikayetinin reddedileceği düşünülmelidir. Ayrıca ve parsel sayılı şikayete konu taşınmazlar üzerinde 23.01.2007 tarihli ipotek mevcut olup, ipoteğin hangi amaçla tesis edildiği saptanmalı, zorunlu ipotek niteliğinde olması durumunda, bu hususun haczedilmezlik şikayetinin incelenmesine engel teşkil etmeyeceği nazara alınmalıdır.
 
@@ -58,6 +68,8 @@ Yukarıda açıklanan ilkeler ışığında kaç dekar zeytinliğin borçlunun i
 SONUÇ: Tarafların temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/2433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113319400)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; ipoteğin paraya çevrilmesi yoluyla yapılan takipte çıkartılan icra emrinin 120.000,00 TL bedelle sınırlı olduğu, üst sınır bulunması nedeniyle borçlunun sınırlı miktarla sorumlu olması ve limiti aşacak şekilde talep yapılamayacağından, vekalet ücretinin takip masrafından sayılmamasına ilişkin icra dairesi işleminin doğru olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -71,6 +83,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itir
 
 ## Yargıtay 12. HD 2013/40337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57803100)
+
 Somut olayda; ipotekli takip başlatıldığı, ipotek maliki borçlu B.Ö.'in adresi olarak '.....Mah. No...Kemer/Antalya'' yazıldığı, adrese dayalı nüfus kayıt sistemindeki adresinin ''...Mah. ...No:..
 Kemer/Antalya'' olduğu, icra emrinin ve kıymet takdir raporunun adrese dayalı nüfus kayıt sistemindeki adresine TK.'nun 21/1.maddesi gereğince tebliğ edildiği, satış ilanı tebligatının '' (Mernis adresi) ...Mah....Kemer'' yazılarak tebliğe çıkarıldığı, dağıtıcı tarafından ''adresin sürekli kapalı olduğu'' belirtilerek muhtara haber verildiği, 2 nolu haber kağıdı kapıya yapıştırılarak TK.'nun 21/2.maddesine göre 08.05.2013 tarihinde tebliğ işleminin tamamlanmış olduğu, daha önce bu adrese veya muhatabın başka bir adresine çıkarılan tebligatın bila tebliğ döndüğüne ilişkin dairemize gönderilen dosya içerisinde bir tebligat parçasına rastlanmadığı, tebligat üzerinde çıkaran merci tarfından adres muhatabın adres kayıt sistemindeki adresi olduğu için tebigatın TK.'nun 21/2.maddesine göre yapılacağına ilişkin bir şerh bulunmadığı, şikayetçiye çıkarılan satış ilanı tebligatının bu haliyle TK.'nun 10/2 maddesine ve Tebligat Yönetmeliğinin 16/2. maddesine aykırı olduğu ve bu haliyle TK'nun 21/1 ve 21/2 maddelerine uygun bir tebligatın bulunmadığı satış ilanı tebligatının usulsüz olduğu anlaşılmıştır.
 
@@ -80,6 +94,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2013/37194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471282600)
+
 Alacaklı banka tarafından borçlu hakkında ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde, ... ili, ... İlçesi, ... Mahallesi, 15144 ada, 2 parsel, 18 bağımsız bölüm numaralı ipotekli taşınmazın ...'a ihale edildiği ve ihalenin kesinleşmesinden sonra, taşınmazın ihale alıcısı tarafından 28.11.2012 tarihinde üçüncü kişi ...' a satıldığı, şikayetçi borçluya icra müdürlüğü tarafından 14.12.2012 tarihinde İİK' nun 135.maddesine dayalı olarak tahliye için 15 günlük süre verildiği, şikayetçi borçlunun yasal süre içerisinde icra mahkemesine başvurusunda, tahliyeye ilişkin icra müdürlüğü işleminin, malik sıfatı bulunmayan ihale alıcısının talebi ile yapıldığını ileri sürerek işlemin iptalini talep ettiği görülmektedir.
 
 …
@@ -87,6 +103,8 @@ Alacaklı banka tarafından borçlu hakkında ipoteğin paraya çevrilmesi yoluy
 SONUÇ : Şikayetçilerin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/36025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55199900)
 
 Borçlunun daha önce ipotek ettiği taşınmazı hakkında sonradan haczedilmezlik şikayetinde bulunabilmesi için ipoteğin, mesken kredisi, esnaf kredisi veya zirai kredi gibi zorunlu olarak kurulmuş olan ipoteklerden olması gerekir. Bunun dışında, borçlunun serbest iradesi ile kurduğu ipotekler, borçlunun daha sonra bu yerle ilgili olarak haczedilmezlik şikayetinde bulunmasını engeller. Ancak, haciz tarihinde ipotek borcunun sona ermiş olması halinde, ipotekle yükümlü bulunmayan taşınmaz hakkında haczedilmezlik şikayetinde bulunulabilir. Aksi takdirde, kurulan bir ipotek borcu ödenmiş olsa dahi, bundan sonraki tüm hacizler yönünden haczedilmezlik şikayetinde bulunmanın mümkün olmadığı gibi kabul edilemeyecek bir sonuç ortaya çıkar.
 
@@ -96,11 +114,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2013/34468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55099000)
+
 Teknik inceleme gerektiren konuda bilirkişi incelemesi yaptırılmadan sonuca gidilmesi isabetsizdir. Zira söz konusu mahcuzların niceliği, niteliği ve kullanım amaçları yapılacak inceleme sonucu ortaya çıkacaktır. Bu durumda mahkemece; tarafların delilleri toplanarak ilgili tapu kaydı ve ipotek akit tablosu da gözetilerek şikayete konu mahcuzların gerçekte TMK.nun 684 ve 686. maddelerinde açıklandığı gibi, mütemmmim cüz ve teferruat niteliğinde olup olmadıkları, konusunda uzman bilirkişiden alınacak rapor ile belirlenmeli, TMK.nun 686/1 ve 862/1 maddeleri gereğince rehin kapsamında kaldıkları (İİK.nun 83/c koşullarında ipotek akit tablosunda yazılmasa dahi) takdirde haczedilemeyecekleri, mütemmim cüz ve teferruat niteliğinde bulunmayan mahcuzların ise haczedilebilecekleri düşünülerek sonucuna göre karar verilmelidir. Eksik inceleme ile yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
 
 SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/28584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55869800)
 
 Alacaklı banka tarafından borçlu hakkında ipoteğin paraya çevrilmesi yoluyla yapılan icra takibinde, Saray mahallesi 763 ada, 6 parsel, 26 numaralı ipotekli taşınmazın yapılan ihale ile alacağına mahsuben alacaklı A.Ş.' ye satıldığı ve satışın kesinleşmesinden sonra, taşınmazın A.Ş. tarafından 21.03.2012 tarihinde üçüncü kişi M.A.satıldığı, şikayetçi borçluya icra müdürlüğü tarafından 04.06.2012 tarihinde İİK' nun 135.maddesine dayalı olarak tahliye için 15 günlük süre verildiği, şikayetçi borçlunun yasal süresi içerisinde icra mahkemesine başvurarak, tahliyeye ilişkin icra müdürlüğü işleminin, malik sıfatı bulunmayan alacaklının talebi ile yapıldığını ileri sürerek işlemin iptalini talep ettiği görülmektedir.
 
@@ -109,6 +131,8 @@ Alacaklı banka tarafından borçlu hakkında ipoteğin paraya çevrilmesi yoluy
 KARAR NO :2013/28584 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/27773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55350300)
 
 Somut olayda;TK.'nun 10/1.maddesi kapsamında şikayetçi şirketin bilinen adresi ipotek akit tablosunda belirtilen ''..................182/2 Çankaya-Ankara'' adresi olmasına rağmen başta icra emri olmak üzere diğer bütün tebligatların borçlu şirketle ilgisi bulunmayan ''............................18/2 Çankaya-Ankara '' adresine çıkarılması ve bila tebliğ iade edilmesi üzerine aynı adrese TK.'nun 35.maddesine göre tebligat yapılması yasaya aykırıdır. Satış ilanı tebligatının tebliğ edildiği 11.09.2012 tarihinde İİK.'nun 127.maddesinde yapılan değişiklik yürürlüğe girmesine ve borçlu şirketin adresi Ticaret Sicilinde tulmasına rağmen oradan adres sorularak bilidirilecek adrese TK.'nun35/4.maddesi gereğince tebligat çıkarılması gerekirken satış ilanının borçlu ile ilgisi bulunmayan ''......................................18/2Çankaya-Ankara'' adresine tebliğe çıkarılması işlemi yasaya aykırı olduğu için usulsüzdür. Ayrıca; şikayetçi vekilinin dilekçesi ekinde borçlu şirketin ticaret sicilinde kayıtlı bulunan adresinin ".....................................
 No:4/2 Çankaya-Ankara'' olduğuna ilişkin 12.04.2010 tarihili Türkiye Ticaret Sicil Gazetesi suretini ibraz etmesi, takibin 10.06.2010 tarihinde başlaması göz önüne alınarak mahkemece şikayetin İİK.'nun 18/3 maddesi kapsamında incelenmesi gerekirken yazılı şekilde karar verilmesi yasaya aykırıdır.
@@ -121,6 +145,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2013/25191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52270000)
+
 Meskeniyet sebebiyle haczedilemezlik şikayeti mevcut ve oturmaya uygun bir evin bulunması halinde yapılabilir. Henüz mesken olarak kullanılabilir durumda bulunmayan taşınmaz meskeniyete konu edilemez. Borçlu boş arsası hakkında ileride oraya ev inşa edeceği iddiasıyla meskeniyet iddiasında bulunamaz. Hatta borçlu bu arsa üzerine daha sonra ev yaptırmış olsa bile yine haczin kaldırılmasını isteyemez. 3713 parsel 13 nolu dupleks mesken zemin üzerinde mevcut olmadığından bahse konu taşınmaz yönünden meskeniyet şikayetinde bulunulması mümkün değildir.
 
 Diğer taraftan, borçlunun daha önce ipotek ettiği taşınmazı hakkında sonradan hacdedilmezlik şikayetinde bulunabilmesi için ipoteğin mesken kredisi, esnaf kredisi, zirai kredi gibi zorunlu olarak kurulmuş ipoteklerden olması gerekir. Bunun dışında, borçlunun serbest iradesi ile kurduğu ipotekler, adı geçenin daha sonra bu yerle ilgili olarak meskeniyet iddiasında bulunulmasını engeller. Zira, evini kendi iradesi ile ipotek eden borçlunun artık ona ihtiyacı olmadığı kabul edilmelidir.Ancak, taşınmazın tapu kaydında ipotek bulunmasına rağmen haciz tarihinden önce ipoteğe konu borcun ödenmiş olması halinde, tapu kaydındaki mevcut ipotek şerhi, borçlunun meskeniyet şikayetinde bulunma hakkını ortadan kaldırmaz. Aksi takdirde, kurulan bir ipotek borcu ödenmiş olsa dahi, bundan sonraki tüm hacizler yönünden meskeniyet şikayetinin mümkün bulunmadığı gibi kabul edilemeyecek bir sonuç ortaya çıkar. 385 Ada ,1 parsel A Blok Zemin 1, 1. kat 2 , 2.Kat 3 nolu bağımsız bülümler tapu kaydında T.C. Zirarat Bankası A.Ş. lehine 24.05.2010 tarihli ipoteğin mevcut olduğu görülmektedir.
@@ -130,6 +156,8 @@ Bu durumda, mahkemece, öncelikle borçluya tercih hakkı sorularak seçtiği ta
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/22259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53108500)
 
 İİK.nun 134/2. maddesinde; "İhalenin feshini, Borçlar Kanunu'nun 226. maddesinde yazılı sebepler de dahil olmak üzere yalnız satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler, yurt içinde bir adres göstermek koşulu ile icra mahkemesinde şikayet yoluyla ihale tarihinden itibaren 7 gün içinde isteyebilirler" hükmüne yer verilmiştir.
 
@@ -141,9 +169,13 @@ SONUÇ : Tarafların temyiz itirazlarının kabulü ile mahkeme kararının yuka
 
 ## Yargıtay 8. HD 2013/16957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437583300)
+
 Şikayetçi ..., akit tablosunda kendi borcu için ipotek veren.......taşınmazı ipotekle yükümlü olarak takipten önce satın almıştır. Satın alma ile ipotek verenin borçlarına da halef olmuştur. Bu durumda ipotekten ipotek veren sıfatı ile sorumludur. İpotekli takipte asıl borçlu ile ipotek veren İİK'nun 149. maddesine göre zorunlu dava arkadaşı olarak birlikte takip edilmelidir. İcra Mahkemesince ... hakkında icra takibi bulunmadığı nedeniyle takibin iptali yönündeki şikayet reddedilmiştir. Ne varki takibin devamı taşınmazın satılması hususu 3. şahsın hukuki yararını etkileyecektir. Mahkemece alacaklının 3. şahıs hakkında takip başlatıp mevcut takip dosyası ile birleştirilinceye kadar takibin durdurulmasına karar verilmesi gerekirken eksik inceleme ile ve yazılı gerekçe ile şikayetin reddine karar verilmesi isabetsizdir.
 
 ## Yargıtay 8. HD 2013/14368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/436261100)
 
 Borçluya icra emri, ipotek senedinde yazılı adresine tebliğe çıkarılmış, bila tebliğ iadesi üzerine, Tebligat Kanunu'nun 35. maddesi gereğince aynı adreste 25.10.2010 tarihinde tebliğ edilmiştir. Yapılan tebligatta Yasa'ya aykırı bir yön yoktur. Bu durumda borçlu şikayetlerini icra emri tebliğine göre yedi günlük süre geçirildikten sonra yaptığı görülmektedir. İpotek limitinin aşılması dışında ileri sürülen şikayet nedenleri yukarıda açıklanan yasa hükmü uyarınca 7 günlük süreye tabidir. O halde Mahkemece, ipotek limitinin aşıldığı hususu dışındaki istemlerin süreden reddi gerekirken işin esası incelenerek yazılı şekilde sonuca gidilmesi doğru değildir.Öte yandan; ileride gerçekleşecek veya gerçekleşmesi muhtemel olan bir alacağın teminatı olarak tesis edilen azami meblağ ipoteğinde (üst sınır ipoteği) borcun ulaşacağı miktar belirsiz olduğundan taşınmazların ne miktar için teminat teşkil edeceği ipotek akit tablosundaki limitle sınırlanabilir. Bu durumda, ipotekle teminat altına alınan ana borç, faiz, icra takip giderleri ve taraflarca kararlaştırılan fer’ilerden oluşan toplam borç miktarının bu limiti aşması mümkün değildir.
 Takibe konu yapılan akit tablolarının incelenmesinde ipoteğin 1.000.000,00 TL'ye kadar doğmuş ve doğacak borçların teminatını teşkil etmek üzere limit ipoteği şeklinde tesis edildiği, icra emrinde; ''toplam 1.510.340,79 TL banka alacağının 1.000.000,00 TL limit ipoteği ile teminat altına alındığından, bu miktarın sözleşme hükümleri gereğince takipten itibaren işleyecek % 75 temerrüt faiziyle birlikte tahsilinin talep edildiği '' görülmektedir. Borçlu limiti aşan takibe karşı çıkmış olup, limit aşımı şikayeti Yargıtay yerleşik içtihatlarına göre, kamu düzenine ilişkin ve süresiz olduğundan, Mahkemece yukarıda belirtilen nedenlerle takipte istenilen miktarın limiti aştığı nazara alınarak, takipten sonrası için 1.000.000,00 TL'nin faiz ..vs ile tahsil isteminin, talep edilen alacağın 1.000.000 TL limitle sınırlı olarak tahsiline şeklinde düzeltilmesine karar verilmesi yerine bu şikayetin de reddine karar verilmesi isabetsizdir.SONUÇ: Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme hükmünün yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428.
@@ -160,6 +192,8 @@ SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2013/10138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53485900)
+
 İcra İflas Kanunu'nun 140. maddesinde; "Satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar" hükmü yer almaktadır. Somut olayda başkaca hacizlerin de bulunduğu taşınmazın 05.11.2012 tarihli arttırmada ipotek alacağına mahsuben şikayetçiye ihale edildiği görülmektedir. Bu durumda icra müdürlüğünce öncelikle İİK'nun 140. maddesi uyarınca sıra cetveli yapılarak şikayetçinin ihale bedelini yatırması gerekip gerekmediğinin belirlenmesi gerekir. Diğer taraftan ipotek alacaklısı olan alıcının (şikayetçinin) henüz sıra cetveli yapılmadan ihale bedelini ödemekten kaçınması için borçlu hakkında takip yapması zorunlu olmayıp, ipotek alacağının varlığı yeterlidir.
 
 O halde mahkemece, birden fazla alacaklı bulunması nedeniyle İİK.nun 140. maddesi gereğince icra müdürlüğünce sıra cetveli yapılarak ipotek alacaklısının ihale bedelini yatırması gerekip gerekmediği, yatıracaksa ne miktar yatırması gerektiği belirlenip sonucuna göre işlem yapılması gerektiğine karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
@@ -167,6 +201,8 @@ O halde mahkemece, birden fazla alacaklı bulunması nedeniyle İİK.nun 140. ma
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2013/9647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105068800)
 
 Mahkemece, ipotekli taşınmazın maliki üçüncü kişiye muacceliyet ihtarı gönderilmeksizin ilamlı takibe geçilemeyeceği gerekçesiyle şikayetin kabulü ile icra emrinin iptaline karar verilmiş, bu karar Yargıtay 12.Hukuk Dairesi'nin 2012/6653-18369 sayılı ilamı ile karar düzeltme aşamasında “Sair karar düzeltme taleplerinin reddine, Takip dosyasında fotokopisi bulunan İstanbul 11. İcra Hukuk Mahkemesi'nin 24.05.2010 tarih ve 2010/1114 E.-1142 K. sayılı kararının incelenmesinde; şikayetçilerin aynı hukuki nedenlere dayalı olarak, aynı kişiler aleyhinde 07.05.2010 günü icra mahkemesine müracaat ettikleri, mahkemece dosya üzerinde yapılan inceleme sonunda şikayetçiler A..
 
@@ -177,6 +213,8 @@ Yargıtay bozma ilamında ve mahkemenin karar gerekçesinde bildirilen, aynı ma
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/7073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435068900)
 
 İİK'nun 149. maddesinde "icra müdürü ibraz edilen akit tablosunun kayıtsız şartsız bir para borcu ikrarını ihtiva ettiğini ve alacağın muaccel olduğunu anlarsa borçluya ve taşınmaz üçüncü şahıs tarafından rehnedilmiş veya taşınmazın mülkiyeti üçüncü şahsa geçmişse ayrıca bunlara birer icra emri gönderir...." hükmüne, İİK'nun 149/a maddesinin 1. fıkrasında "icranın geri bırakılması hakkında 33. maddenin 1, 2 ve 4. fıkraları uygulanır." hükmüne yer verilmiştir. 33. maddesinin 1. ve 2. fıkralarında itfa ve imhal iddiasında bulunulabilmesi ve koşulları, 4. fıkrasında ise borçlu olmadığı parayı ödemek mecburiyetinde kalan borçlunun 72. madde mucibince istirdat davası açarak paranın geriye verilmesini isteyebileceği hususu düzenlenmiştir.
 
@@ -191,6 +229,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararın
 
 ## Yargıtay 23. HD 2013/5758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506483900)
+
 Mahkemece, şikayetin kabulü ile sıra cetvelinin iptaline dair karar, şikayet olunan ... vekilinin temyizi üzerine Dairemizin ....09.2012 tarih ve 3346 Esas, 5243 Karar sayılı ilamıyla, ... Mahkemesi'nce sıra cetvelinde hukuka aykırı kısımları göstererek, sıra cetvelinin iptaliyle yetinilmesi gerekirken, ... müdürünün yerine geçip sıra cetveli yapar şekilde hüküm kurulmasının doğru olmadığı gerekçesiyle bozulmasına karar verilmiştir.
 
 …
@@ -203,6 +243,8 @@ Bankanın gayrimenkul ipoteği satış sonucu para üzerindeki rehin hakkına d�
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan ... vekilinin temyiz itirazlarının kabulu ile hükmün şikayet olunan ... yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/4047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804844400)
 
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; takibe konu edilen asıl alacağın 14.304,00 TL'lik kısmının ödendiği ve teminat mektubunun bankaya iade edildiği konusunda taraflar arasında uyuşmazlık bulunmadığı, davacının, dava dışı STG Mühendislik...Ltd.
 

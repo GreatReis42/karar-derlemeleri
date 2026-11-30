@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2014/27348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87921100)
+
 İİK.’nun 38. maddesi gereğince icra dairesindeki kefaletler ilamların icrası hakkındaki hükümlere tabi olup; icra kefaletinin geçersizliği nedeniyle iptali istemi yargılamayı gerektirdiğinden, genel mahkemede ileri sürülebilecek bir husus olup, şikayet yoluyla icra mahkemesine başvurularak iptali talep edilemez. Ancak, İİK.'nun 38. maddesi uyarınca ilam hükmünde olan icra kefalet işleminin, ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir.
 
 Bu durumda, şikayetçi, icra kefilliğinin iptali isteminde bulunmuş ise de; bu hususun incelenmesinin genel mahkemede yargılamayı gerektirdiği ve dar yetkili icra mahkemesinde dinlenemeyeceği açık olmakla birlikte, somut olayda 17.12.2012 tarihli icra kefalet tutanağında; kefalet tarihinin kefilin kendi el yazısı ile yazılmadığı görülmekte olup; bu haliyle, kefalet tutanağının, kefaletin şeklini düzenleyen Türk Borçlar Kanunu'nun 583. maddesinde belirtilen şartlarda düzenlenmediği anlaşılmaktadır.
@@ -33,6 +35,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2014/14902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85405600)
+
 Yetkisizlik kararı üzerine dosyanın gönderildiği Çivril İcra Müdürlüğündeki takip, ilk takibin devamı niteliğindedir. İlk takip talebinde ve ödeme emrinde alacaklı olarak P.. Yapı Market ... AŞ.'nin yazıldığı, Denizli 2. İcra Hukuk Mahkemesinin 03.12.2013 tarih ve 2013/867 esas sayılı yetkisizlik kararında karşı taraf olarak P.. Yapı Market ... AŞ.'nin gösterildiği, yine aynı alacaklı P.. Yapı Market ... AŞ. vekili tarafından dosyanın yetkili icra müdürüne gönderilmesi talep edildiği anlaşıldığından takip alacaklısının P.. Yapı Market ... AŞ. olduğunun kabulü zorunludur. Takip talepnamesinde elle yazılıp paraflanan A.. Ö.. adının; ilavesi her zaman mümkün olup ne zaman yazıldığı belli olmadığından varılan hukuki sonuca etkisi bulunmamaktadır.
 
 O halde yetkili icra dairesindeki takipte alacaklı olarak A.. Ö..’in adı yazılmak suretiyle ödeme emri gönderilmesi usulsüzdür. Takibin açılmasından sonra takip alacaklısının değiştirilmesi mümkün olmadığından şikayetin kabulüne karar verilmesi gerekirken yazılı şekilde reddi yönünde hüküm tesisi isabetsizdir.
@@ -40,6 +44,8 @@ O halde yetkili icra dairesindeki takipte alacaklı olarak A.. Ö..’in adı ya
 SONUÇ :Şikayetçilerin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2013/4389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574624400)
 
 Davacı 3.kişi vekili, Germencik İcra Müdürlüğü'nün 2012/721 sayılı takip dosyasından haczedilen menkullerin müvekkiline ait olduğunu haczin müvekkilinin deposunda yapıldığını ileri sürerek haczin kaldırılması ile icra memurunun işleminin iptaline karar verilmesini talep etmiştir.
 
@@ -59,6 +65,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı alacaklı vekili
 
 ## Yargıtay 23. HD 2013/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472509500)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; şikayetçi tarafından şikayet olunan Vergi Dairesi'nin alacağının zamanaşımına uğradığı ileri sürülmüş olmakla Vergi Dairesi'nin alacağının tümden reddedildiği, diğer şikayet olunan ... yönünden de alacağının bulunmadığı, zira haczinin düşmüş olduğu belirtilerek sırasına yönelik bir talebin bulunmadığı, şikayetçi itirazının alacağın esas ve miktarına ilişkin olduğu, sıra cetvelinde sıraya itiraz edilmediği takdirde görevli ve yetkili mahkemenin genel mahkemeler olacağı gerekçesiyle davanın görev yönünden reddi ile karar kesinleştiğinde ve talep halinde dosyanın görevli ... Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiştir.
 
 …
@@ -69,12 +77,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlar
 
 ## Yargıtay 12. HD 2011/6886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57842000)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü : HUMK.nun 193.maddesinde; "...görevsizlik ve yetkisizlik kararı verilmesi üzerine davacının karşı tarafa görevli veya yetkili mahkemede tebligat yaptırması zorunludur....Her iki halde kararın kesinleşmesi tarihinden itibaren 10 gün içinde yeniden dilekçe verilmesi veya yeniden çağrı kağıdı tebliğ ettirilmesi gerekir. Aksi halde dava açılmamış sayılır"hükmü yer almaktadır. Aynı kural takip hukukunda da geçerlidir. Somut olayda talimat icra müdürlüğü kanalıyla gerçekleştirilen ihale ilgili olarak borçlu vekili tarafından asıl icra müdürlüğünün bağlı olduğu icra mahkemesinde ihalenin feshi davası açıldığı, İstanbul 5. İcra Mahkemesinin 25.11.2009 tarih ve 2009/3905 E-3097 K.sayılı ilamı ile "anılan davanın yetki yönünden reddine, istek halinde dosyanın yetkili Büyükçekmece İcra Mahkemesine gönderilmesine"kesin olarak karar verildiği görülmüştür.
 Evrak üzerinde verilen bu kararın borçlu vekiline 22.12.2009 tarihinde tebliğ edildiği, borçlu vekilinin ise yetkisiz İstanbul 5. İcra Mahkemesine 4.1.2010 tarihinde başvurarak dosyanın yetkili mahkemeye gönderilmesini istediği anlaşılmıştır. 2429 Sayılı Ulusal Bayram ve Genel Tatil Hakkında Kanunun 2/c maddesine göre 1 Ocak günü resmi tatil olarak kabul edilmiştir. İİK.nun 19/3.son fıkrasında ise"bir müddetin sonuncu günü resmi bir tatil gününe rastlarsa, müddet, tatili takibeden günde biter"düzenlemesi yer almaktadır. Öte yandan her ne kadar ilahenin feshi istemine ilişkin itiraz hakkında icra mahkemesince verilen yetkisizlik kararı İİK'nun 134/3. maddesi uyarınca kesin ise de, kararın şikayetçinin yokluğunda verilmesi halinde HUMK'nun 193. maddesinde öngörülen 10 günlük süre yetkisizlik kararının şikayetçiye tebliğ edildiği tarihten itibaren başlar. Bu durumda, müşteki borçlu vekilince HUMK.nun 193.maddesinde öngörülen 10 günlük yasal süre içinde dosyanın yetkili mahkemeye gönderilmesi isteminde bulunulduğundan, mahkemece şikayetin esasının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, bu husus gözardı edilerek yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2009/2254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868580200)
 
 Dava, taşınmaz üzerine haciz konulmasıyla ilgili icra işlemini şikayete ilişkindir.
 
@@ -84,6 +96,8 @@ Büyükçekmece İcra Hukuk Mahkemesi ise, talimat üzerine istinabe olunan icra
 
 ## Yargıtay 12. HD 2008/18825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71732300)
+
 İİK'nun 79.maddesi gereğince haczolunacak malların başka bir yerde bulunması halinde icra dairesi, malların bulunduğu yerin icra dairesine talimat yazarak haczin yapılmasını ister. Bu halde, hacizle ilgili şikayetler kendisine talimat yazılan icra dairesinin bağlı bulunduğu icra mahkemesince çözümlenir. Anılan husus, kesin yetki kuralı olup, mahkemece re'sen uygulanmalıdır. Somut olayda Hatay İcra Müdürlüğü'nce Samandağ Tapu Müdürlüğüne doğrudan haciz müzekkeresi gönderilerek haciz yapıldığı anlaşılmaktadır. Bu durumda, hacizle ilgili şikayetlerin incelenme yeri asıl icra dairesinin bağlı bulunduğu Hatay İcra Mahkemesi olup, mahkemece re'sen.... Yönetim AŞ. hakkındaki şikayet için yetkisizlik kararı verilmesi gerekir.
 
 …
@@ -92,17 +106,23 @@ SONUÇ : .....Yönetim AŞ. ile Samandağ Vergi Dairesi vekillerinin temyiz itir
 
 ## Yargıtay 12. HD 2008/3366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71869800)
+
 Alacaklı SSK Genel Müdürlüğünün rücuan alacağına istinaden açtığı dava sonucunda mahkemece davanın kabulüne ilişkin 31.10.2001 tarihli ilamların icrası yolu ile takip konusu yapılmıştır. Borçlu tarafça 506 sayılı Yasanın 121. maddesi gereğince icra mahkemesine yapmış olduğu haczedilmezlik şikayetinin esasının incelenmesi gerekirken, mahkemece somut olaya uygun düşmeyen gerekçeler ile görevsizlik kararı vermesi doğru olmadığı gibi kabule göre de görevsizlik nedeniyle ret kararı vermek yerine Bilecik Asliye Hukuk (İş) Mahkemesine gönderilme kararı verilmesi de doğru değildir.
 
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/12374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69454500)
+
 İİK'nun 4. maddesi gereğince takip hangi icra dairesinde başlamış ise o takip ile ilgili itiraz ve şikayetler takibin yapıldığı yer icra müdürlüğünün bağlı bulunduğu icra mahkemesinde çözümlenir.Bu husus kamu düzenine ilişkin kesin yetki niteliğindedir.Yasada koşulların oluşması halinde İİK'nun 79. ve 360. maddeleri bu husustaki yetki ile ilgili istisnalardır. Somut olayda Didim İcra Dairesince taşınmaz üzerine konmuş bir haciz bulunmayıp Söke İcra Müdürlüğünün 2005/3034 takip sayılı dosyasından Didim Tapu Sicil müdürlüğüne doğrudan yazılan 20.10.2005 tarihli yazı ile şikayet konusu taşınmazların tapu kaydına haciz uygulanmıştır.Bu durum nokta haczini içermekte olup 4949 sayılı kanun ile değişik İİK'nun 79/son maddesi uyarınca anılan hacze karşı şikayeti incelemeye Söke İcra Mahkemesi yetkili olup mahkemece işin esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçe ile yetkisizlik yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/4572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74381900)
 
 İİK.nun 4.maddesi gereğince takip hangi icra dairesinde başlamış ise bu takiple ilgili itiraz ve şikayetler takibin yapıldığı yer icra müdürlüğünün bağlı bulunduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir. Yasada, koşulların oluşması halinde İİK.nun 79 ve 360.maddeleri bu husustaki yetkiyle ilgili istisnalardır. Somut olayda, Kırıkhan İcra Dairesince taşınmaz üzerine konulmuş bir haciz bulunmayıp, İslahiye İcra Müdürlüğünce 2004/2 esas sayılı icra takip dosyasında Kırıkhan Tapu Sicil Müdürlüğüne doğrudan yazılan 28.10.2004 tarihli yazı ile şikayet konusu taşınmazın tapu kaydına haciz uygulanmıştır. O halde, anılan hacze karşı şikayeti incelemeye İslahiye İcra Mahkemesi yetkili olup, mahkemece yetkisizlik itirazı da gözönünde bulundurularak yetkisizlik kararı verilmesi gerekirken işin esası incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
 
@@ -177,13 +197,19 @@ O halde İlk Derece Mahkemesince, öncelikle Diyarbakır 1. İcra Hukuk Mahkemes
 
 ## İstanbul BAM 37. HD 2026/890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204379900)
+
 İstanbul 1. Asliye Ticaret Mahkemesince, "...2004 sayılı İİK.m.235/3'te yer alan ''ancak itiraz alacağın esas ve miktarına taalluk etmeyip yalnız sıraya dahil ise şikayet yoluyla icra mahkemesine arz olunur'' şeklindeki düzenleme karşısında İcra Hukuk Mahkemesinin talebi şikayet olarak değerlendirmek suretiyle bakması gerektiğinden ve mahkememizin işbu talep bakımından görevsiz olduğu anlaşılmakla HMK 114/1-c ve 115/2 maddeleri uyarınca görevsizlik nedeniyle usulden reddine, daha önce İstanbul 4.İcra Hukuk Mahkemesince görevsizlik kararı verilmiş olduğundan 6100 sayılı HMK.m.21 kapsamında tarafların başvurması halinde veya herhangi bir başvuru olmadan mahkememizce verilen görevsizlik kararının da kesinleşmesi üzerine taraflardan herhangi birinin talepte bulunması halinde dosyanın yargı yerinin belirlenmesi için İstanbul Bölge Adliye Mahkemesi ilgili hukuk dairesine gönderilmesine..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2026/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203877200)
+
 İstanbul 24. İcra Hukuk Mahkemesince, "...dava dilekçesinde ileri sürülen hususların sınırlı yetkili icra mahkemesinde değil ancak itiraz olarak mahkemede incelenmesi gerektiği itirazın sadece sıraya yönelik olmadığı alacakların esasına ve niteliğine ait olduğu anlaşılmakla görev nedeniyle davanın reddine ...dava dosyasının görevli Nöbetçi İstanbul Asliye Ticaret mahkemesine gönderilmesine..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 37. HD 2026/688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202634100)
 
 İstanbul Anadolu17. Asliye Hukuk Mahkemesince ''...her ne kadar davacı mahkememizde icra müdürlüğü dosyasındaki sıra cetveline itiraz etmiş ise de, sıra cetveline itiraz davasında alacağın banka alacağı olduğundan, davaya bakmakla görevli mahkemenin mahkememiz olmadığı, davacı bankanın, dava dışı borçlu.... ... ... Ltd. Şti.'nin banka alacağı olduğu, icra müdürlüğünün yaptığı hesap/faiz hesap işlemlerine dolayısı ile sırasına itiraz ettiği anlaşılmakla, her ne kadar sıraya itiraz İcra Hukuk Mahkemelerinde görülmekte ise de, banka alacağına ilişkin hususların TTK da düzenlendiği, uyuşmazlık konusunun Asliye Ticaret Mahkemesinde çözümlenmesi gerektiği,...'' gerekçesiyle görevsizlik kararı verilmiştir.
 
@@ -198,6 +224,8 @@ Bu sebeple mahkemece yukarıda belirtildiği şekilde sigorta şirketlerinin sor
 
 ## Ankara BAM 35. HD 2026/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198102800)
+
 Mahkemece; dava dilekçesi ekinde sunulan deliller ve özellikle Adalet Bakanlığı Adli Tıp Kurumu Başkanlığı 1.
 
 …
@@ -209,6 +237,8 @@ Mahkemece; dava dilekçesi ekinde sunulan deliller ve özellikle Adalet Bakanlı
 Aleyhine ihtiyati haciz verilen (itiraz eden)-davalı ... vekilinin ilk derece mahkemesinin ara kararına yönelik istinaf başvurusunun KABULÜ İLE, Ankara 4. Asliye Ticaret Mahkemesi tarafından verilen 15/04/2025 tarih, 19/03/2025 karar yazım tarihli 2025/307 Esas sayılı ara kararının, HMK’nın 353/1-a-3. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2026/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194846300)
 
 Mahkemece; somut olayda iflas takibi aşamasında borçluların takibe herhangi bir itirazının bulunmaması nedeniyle takibin kesinleştiği, iş bu davanın açıldığının İİK'nın 173. maddesi uyarınca İİK'nın 166. maddesinde yer alan usul ile ilân edildiği, İİK'nın 160. maddesi gereğince davacı tarafça iflas avansının mahkeme veznesine yatırıldığı, davalı borçlulara İİK'nın 173. maddesi uyarınca duruşma tarihi itibarıyla hesaplanan depo emrinin usulüne uygun olarak tebliğ edildiği, davalı borçlular tarafından, davaya cevap verilmediği, depo emrine itiraz edilmediği ve usulüne uygun tebliğe rağmen verilen 7 günlük süre içerisinde mahkeme veznesine, icra veznesine veya alacaklıya herhangi bir ödemenin yapılmadığı, duruşma gün ve saati itibariyle de ödemenin gerçekleşmediği gerekçesiyle davalı şirketlerin iflasına karar verilmiştir.
 
@@ -222,5 +252,7 @@ Birinci fıkrasında, iflas yoluyla takipte yetkili mercinin, borçlunun muamele
 yapılmadığı, bunun üzerine mahkemece bir sonraki celse davalı şirketlerin iflasına karar verildiği anlaşılmıştır. Müdahale talebinde bulunan banka vekili istinaf başvurusunda, iflas ilanlarının İİK'nun 173/2. ve İİK 166/2 maddesine uygun olarak yapılmadığını, bu nedenle mahkemece verilen istinaf başvurusunun reddine dair 05/11/2025 tarihli ek kararın hukuka aykırı olduğunu ileri sürmüştür.Somut olayda uygulanması gereken İİK'nun 173/2 maddesinde, iflas takibinin kesinleşmesi halinde ilanın İİK'nun 166/2 maddesine göre yapılacağı belirtilmiş olup Mahkemece, iflas takibinin kesinleşmesi sebebiyle İİK'nun 173/2 maddesinin yollamasıyla İİK'nun 166/2 maddesi uyarınca ilanın, 28.02.2025 tarihinde ... Gazetesinde ve....... de usul ve yasaya uygun olarak yaptırıldığı tespit edilmekle mahkemenin banka vekilinin istinaf başvurusunun reddine dair 05/11/2025 tarihli ek kararının isabetli olduğu anlaşılmıştır.Açıklanan nedenlerle; ilk derece mahkemesi ek kararı usul ve yasaya uygun olduğundan müdahale talebinde bulunan ... A.Ş. vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 37. HD 2026/67 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191904300)
 
 Dava, Şikayet (İcra Memur Muamelesi) talebine ilişkindir. İstanbul Anadolu ...İcra Mahkemesince,"...ihtiyati haciz hakkında bir takibin bulunmadığı, ihtiyati haczin ihtiyati tedbir niteliğinde olduğu değerlendirilerek ihtiyati haczin infazına ilişkin şikayetlerin de kararı veren Mahkemesince incelenmesi gerektiği kanaatine varılmakla şikayetin HMK 114/1-c maddesine göre usulden reddine, dosyanın kararı veren İstanbul Anadolu ....Asliye Ticaret Mahkemesi'ne (2025/575 E)gönderilmesine..." gerekçesiyle görevsizlik kararı verilmiştir.

@@ -36,8 +36,6 @@ Uygulamada da davalıya ait bütün bağımsız bölümlerin üzerine ihtiyati t
 
 ## Bursa BAM 14. HD 2025/1077 K.
 
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156921600)
-
 Davacı vekili, davalılardan ....
 
 …
@@ -146,8 +144,8 @@ devri talebinin herhangi bir dayanağının bulunmadığını, gerek taraflar ar
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816906800)
 
-Davalı vekili cevap dilekçesinde özetle; vekil eden şirket ile davacı ... arasında 15/02/2018 tarihinde daire karşılığı iş sözleşmesi düzenlenip sözleşme gereğince kalıp, demir, duvar, beton işçiliği için m2'si 53,00 TL, çatı işçiliği için ise m2'si 26,50 TL'den anlaşma yaptıklarını, işe karşı ödeme %50'sinin para, kalan %50'sinin ise daire karşılığı olarak ödenmesi konusunda anlaşıldığını, ...'un toplam anlaşılan 5 parselin sadece 2 tanesini yaptığını kalan işi yapmadığını hatta yapmış olduğu 2 parselin de tüm işlerini yapmayarak bahçe duvarlarını ve bir takım işleri eksik bıraktığını, eksik bırakılan işlerin vekil eden şirket tarafından başka ustalara tamamlattırıldığını, şahsa yaptığı iş karşılığında 9.924,50 TL hesabına EFT yapıldığını, 26.700 TL elden tahsilat makbuzlu verildiğini, 106.000,00 TL bedelli vekil eden şirkete ait çek verildiğini ve 35.000,00 TL bedellide Murat Kurnaz'a ait müşteri çeki verildiğini, ...'un sözleşme gereği yapmış olduğu toplam iş bedeli takribi 159.000 TL olduğunu, vekil edence söz konusu şahsa ödenen paranın ise 177.000 TL olduğunu, vekil eden ...'a herhangi bir borcunun olmayıp söz konusu davacı şahsın davalıya 18.000,00 TL borcunun olduğunu, bu
-nedenle davacı tarafın asıl alacak talebi olan 37.851,00 TL'yi ve asılsız, tüm bu nedenlerle haksız ve yersiz olarak vekil eden şirket aleyhine açılan davanın reddine, yargılama giderleri ve vekalet ücretinin davacı tarafça ödenmesine karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; vekil eden şirket ile davacı ... arasında 15/02/2018 tarihinde daire karşılığı iş sözleşmesi düzenlenip sözleşme gereğince kalıp, demir, duvar, beton işçiliği için m2'si 53,00 TL, çatı işçiliği için ise m2'si 26,50 TL'den anlaşma yaptıklarını, işe karşı ödeme %50'sinin para, kalan %50'sinin ise daire karşılığı olarak ödenmesi konusunda anlaşıldığını, ...'un toplam anlaşılan 5 parselin sadece 2 tanesini yaptığını kalan işi yapmadığını hatta yapmış olduğu 2 parselin de tüm işlerini yapmayarak bahçe duvarlarını ve bir takım işleri eksik bıraktığını, eksik bırakılan işlerin vekil eden şirket tarafından başka ustalara tamamlattırıldığını, şahsa yaptığı iş karşılığında 9.924,50 TL hesabına EFT yapıldığını, 26.700 TL elden tahsilat makbuzlu verildiğini, 106.000,00 TL bedelli vekil eden şirkete ait çek verildiğini ve 35.000,00 TL bedellide ...'a ait müşteri çeki verildiğini, ...'un sözleşme gereği yapmış olduğu toplam iş bedeli takribi 159.000 TL olduğunu, vekil edence söz konusu şahsa ödenen paranın ise 177.000 TL olduğunu, vekil eden ...'a herhangi bir borcunun olmayıp söz konusu davacı şahsın davalıya 18.000,00 TL borcunun olduğunu, bu nedenle
+davacı tarafın asıl alacak talebi olan 37.851,00 TL'yi ve asılsız, tüm bu nedenlerle haksız ve yersiz olarak vekil eden şirket aleyhine açılan davanın reddine, yargılama giderleri ve vekalet ücretinin davacı tarafça ödenmesine karar verilmesini talep etmiştir.
 
 …
 

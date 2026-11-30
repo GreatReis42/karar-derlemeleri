@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/1701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838068700)
+
 İcra Müdürlüğü’nün 18/08/2022 tarihli, ihtiyati tedbir kararının uygulanmamasına, ihtiyati tedbir kararına konu malın müvekkiline teslim edilmemesine dair kararının kaldırılmasını, buna dair kararın bildirildiği müzekkerenin iptalini, ihtiyati tedbir kararının uygulanmasına/infazına dair kararın icra müdürlüğüne bildirilmesine karar verilmesini talep etmiştir. İnceleme, HMK'nın 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Talep, asliye ticaret mahkemesi tarafından verilen ihtiyati tedbir kararının yerine getirilmesi kapsamında verilen icra müdürlüğü kararının kaldırılması (şikayet) istemine ilişkindir.
 İstinaf başvurusuna konu dosya incelendiğinde, ihtiyati tedbir talep eden finansal kiralama şirketi ile karşı taraf arasında finansal kiralama sözleşmesi bulunduğu, bu kapsamda karşı tarafa sözleşmeye konu malın teslim edildiği ancak karşı tarafın sözleşme hükümlerine riayet etmemesi sebebiyle gerekli şartların oluştuğu beliritilerek malın finansal kiralama şirketine teslim edilmesi hususunda mahkemeden ihtiyati tedbir talebinde bulunulduğu; mahkemece ihtiyati tedbir talebinin kabulü ile malın finansal kiralama şirketine teslimine ve karardan bir örneğin İstanbul İcra Müdürlüğüne gönderilmesine karar verildiği; karara istinaden talep eden vekilinin 12/08/2022 tarihinde İstanbul ... İcra Müdürlüğüne başvurarak malın bulunduğu yer olan Banaz İcra Müdürlüğüne talimat yazılmak suretiyle malın teslim işlemlerinin yerine getirilmesini istediği; bu talep üzerine ... İcra Müdürlüğünce, 15/08/2022 tarihinde malın talep edene teslimi hususunda Banaz İcra Müdürlüğüne talimat yazısı gönderdiği;
 17/08/2022 tarihinde Banaz İcra Müdürlüğünün karara konu malın başka bir icra dosyasından hacizli olması sebebiyle malın ihale edildiği ancak bu ihaleye karşı açılmış olan ihalenin feshi davasının halen devam ettiğini belirterek maşın talep edene teslim edilip edilmemesi hususunun sorulduğu; bunun üzerine ...
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 İcra Müdürlüğü işlemine karşı yapılan şikayet başvurusunu inceleme görevinin icra hukuk mahkemesine ait olduğundan bahisle şikayet dilekçesinin görev yönünden reddine karar verildiği tespit edilmiştir. HMK'da istinaf kanun yoluna başvurulabilecek ihtiyati tedbir kapsamında verilmiş olan kararlar açıkça düzenlenmiştir. Buna göre "İstinaf yoluna başvurulabilen kararlar" başlıklı HMK'nın 341/1/a maddesinde ihtiyati tedbir ve ihtiyati haciz taleplerinin reddi kararları, karşı tarafın yüzüne karşı verilen ihtiyati tedbir ve ihtiyati haciz kararları, karşı tarafın yokluğunda verilen ihtiyati tedbir ve ihtiyati haciz kararlarına karşı yapılan itiraz üzerine verilen kararlara; "İhtiyati tedbir kararı" başlıklı 391/3. maddesinde ihtiyati tedbir talebinin reddi kararına; "İhtiyati tedbir kararına karşı itiraz" başlıklı 394/5. maddesinde itiraz hakkında verilen karara karşı kanun yoluna başvurulabileceği kabul edilmiştir. Bu hükümlerden de anlaşılacağı üzere ihtiyati tedbir kapsamında verilen tüm kararlara karşı kanun yolu açık değildir.
 
 ## İstanbul BAM 15. HD 2021/1481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677153600)
 
 Adi senet bütünü içinde yer alan kambiyo senedinde tahrifat yapıldığı, yani yazının inkârının –yazı inkârı, yani tahrifat iddiası, sahtelik olgusunun ileri sürülme biçimlerinden birisidir- borca itiraz yoluyla, icra mahkemesinde ileri sürülmesi –takip hukuku bağlamında imzaya itiraz dışında kalan tüm itirazlar, borca itiraz sayılır- hâlinde HMK’nın 209. maddesinin 1. fıkrasının işlerlik kazanamaz.
 
@@ -43,9 +47,13 @@ O halde, davacı borçlu tarafından yasal süresinde icra mahkemesinde borca it
 
 ## İzmir BAM 6. HD 2021/1195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665051100)
+
 İzmir 3.Asliye Ticaret Mahkemesince ise, davanın İİK 230.maddesine göre alacak ve istihkak iddialarına karşı beyanlarının alınması iddiasına dayalı bir şikayet olduğu, alacağın varlığına dönük bir sıra cetveline itiraz davasından bahsedilemeyeceği, İİK 230 maddesine muhalefet edildiğine ilişkin iflas idaresi üyelerinin işlemine karşı yapılan başvurusunun şikayet olarak nitelendirilmesi gerektiği gerekçesiyle İzmir 3.İcra Hukuk Mahkemesi'nin görevli olduğu belirterek görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 9. HD 2021/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643790400)
 
 Dava, yargılamanın iadesi istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -64,6 +72,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yuka
 
 ## İstanbul BAM 17. HD 2020/576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575431600)
+
 Dava, ihalenin feshi istemine ilişkindir.
 
 …
@@ -80,6 +90,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı şirket hakkında hüküm t
 
 ## İstanbul BAM 17. HD 2019/2424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555861000)
+
 Dava, ihalenin feshi istemine ilişkindir.
 
 …
@@ -88,6 +100,8 @@ Açıkça belirtildiği üzere ihalenin feshine ilişkin davada dairemize herhan
 Fıkrasında "daireler arasında çıkan iş bölümü uyuşmazlıklarını karar bağlamak" olarak tarif edilmiştir. Dairemizle 21. Hukuk dairesi arasında bu konuda iş bölümü uyuşmazlığı çıkmış, bu uyuşmazlık başkanlar kurulunun 13/04/2018 tarihli kararı ile giderilmiştir. Uyuşmazlığın giderilmesi üzerine 21. Hukuk dairesi icra mahkemesince verilen kararı istinafen incelemiş ve bir hüküm vermiştir. ilk derece mahkemesi sıfatıyla uyuşmazlığa bakan icra hukuk mahkemesini görevli görmeyerek bu dosyayı ticaret mahkemesine göndermiştir. Ticaret mahkemesi kesin olan bu karara istinaden uyuşmazlığı esastan çözümlemiştir. Başkanlar kurulunda, iş bölümü uyuşmazlığı giderildikten sonra aynı dosya da ve aynı uyuşmazlık için yeniden aidiyet kararı verilmesi mümkün değildir. Zaten iki daire arasında ki uyuşmazlık giderildiğinden 21. Hukuk dairesinin gönderme kararı usulden kaldırılmalıdır. Kaldı ki, ihalenin feshi davalarına dairemizce bakılmamaktadır.
 
 ## İstanbul BAM 21. HD 2019/2317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541065700)
 
 A.Ş tarafından ihalenin feshi talebinde bulunulduğu, Tekirdağ İcra Hukuk Mahkemesi tarafından davanın reddine karar verildiği anlaşılmıştır.Dairemizce 2017/2667 esas, 2018/411 karar numaralı 02.03.2018 tarihli karar ile; "İstinaf talebine konu ihale, alacaklı tarafından bir icra dosyasında başlatılan icra takibi sonucunda gerçekleştirilen ihale olmadığı gibi, Sulh Hukuk Mahkemesi tarafından verilen ortaklığın giderilmesi kararına dayalı olarak gerçekleştirilen ihale de değildir. İhale İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin devam eden iflas erteleme davasında verdiği ara kararı doğrultusunda icra memuru tarafından mahkemece infaz memuru olarak görevlendirilmesi sonucu gerçekleştirilmiştir.
 HMK 'nun 393. maddesinde ihtiyati tedbirin uygulanma şekli düzenlenmiş olup, maddenin 2. fıkrasında tedbir kararını veren mahkemenin icra müdürü veya yazı işleri müdürünü görevlendirebileceği açıklanmıştır.HMK'nun 394. maddesinde ise ; ihtiyati tedbirin infazına ilişkin itiraz ve şikayetleri inceleme yetkisinin kararı veren mahkemeye ait olduğu hükmü yer almakta olup, ihtiyati tedbir kararının, icra müdürünce uygulanmış olmasının bu durumu etkilemeyeceği, zira icra müdürünün anılan konuda ihtiyati tedbir infaz memurluğu görevini yapmakta olduğu açıktır. İcra müdürlüğünün mahkeme infaz memuru olarak görevlendirilmesi sonrasında icra müdürlüğünce yapılan işlemlere ilişkin şikayetleri inceleme görevi icra müdürlüğünü görevlendiren mahkemeye aittir. ( Yargıtay 12 H.D 02.03.2015 Tarih 2014/28236 Esas 2015/4317 K. ve 10.10.2017 Tarih 2017/6181-12215 Sayılı İlamı )Hakimler ve Savcılar Yüksek Kurulu 1. Dairesi'nin 13.02.2018 tarih ve 208 Sayılı kararı ile belirlenen İstanbul Bölge Adliye Mahkemesi 20, 21, 22, 23.
@@ -98,6 +112,8 @@ H.D'ne gönderilmesine karar verildiği görülmüştür.İstanbul Bölge Adliye
 
 ## İstanbul BAM 17. HD 2019/2220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550370200)
+
 Taşınmazı satılan, dava dışı borçlu şirket ortağının, şirket hissesi nispetine göre davalılara olan borçtan sorumlu olacağını ve buna göre garamet hesabı yapılması gerektiğini iddia ile iş bu davayı açmıştır.İİK 142. maddede, cetvel suretinin tebliğinden 7 gün içinde her Alacaklının takibin icra edildiği mahal Mahkemesinde alakadarlar aleyhine dava etmek suretiyle cetvel mündericatına itiraz edebileceği, itirazın alacağın esas ve miktarına taalluk etmeyip yalnız sıraya dairse şikayet yoluyla tetkik merciine arzolunacağı ifade edilmiştir. Sıra cetveline itiraz İİK nun 142. maddesinde şikayet ve itiraz davası olmak üzere iki yol şeklinde düzenlenmiştir. Maddenin ilk ve ikinci fıkraları itiraz davasının koşullarını belirler iken şikayetin koşulları son fıkrada belirlenmiştir. Alacaklının itirazı, itiraza konu ettiği alacağın esas ve miktarına ilişkin olmayıp, sadece sırasına ilişkin ise, bunun şikayet yolu ile icra tetkik merciinde açılması gerekeceği belirtilmiştir.
 Şikayet, takip hukukunun temel kurumlarından olup, icra ve iflas dairelerinin yolsuz işlemleri hakkında ilgilere icra tetkik merciine başvurmalarıyla bu yolsuz işlemlerin kaldırılması veya düzeltilmesi imkanını tanıyan İİK 16_18 ve 22. maddelerinde düzenlenmiş bir yasa yoludur. İcra dairesi, takip konusu alacakların maddi bakımdan mevcut olup olmadığını araştırma yetkisine sahip olmadığı için paraların paylaştırılmasında, aslında mevcut olmayan, fakat borçlu tarafından inkar edilmemiş olan alacaklara da pay ayrılmış olabilir. Bu durumda asılsız bir alacağın sıra cetveline girmiş olması, gerçek alacaklıların alacağını istifade imkanını ortadan kaldırdığından, diğer alacaklıların bu duruma teslimiyeti beklenemez. Bu nedenle, yasa, alacaklılara bu yöndeki itirazlarını ileri sürebilmeleri için sıra cetveline itiraz hakkı tanımıştır.Sıra cetveline karşı koymak isteyen alacaklı, bu husustaki takip hukuku kurallarının yanlış uygulandığını iddia etmeyip, sıra cetveline alınmış olan bir alacaklının alacağının esasına ve miktarına itiraz etmek istiyorsa o zaman sıra cetveline karşı mahkemede dava açması gerekir.
 
@@ -105,6 +121,8 @@ Bir alacağın sıra cetveline ithali şikayet yoluyla istenebilir iken, bir ala
 Bu nedenle davacı vekilinin istinaf başvurusunun reddine karar verilmesi gerekmiştir. Mahkemenin kabul şekline göre ise, dava dilekçesinin davalılara tebliğ edilmeden, dosya üzerinde karar verilmiş olması yerinde değildir. 6100 sayılı Hukuk Muhakemeleri Kanunun 27. maddesine aykırılık teşkil etmektedir. Ancak, istinaf yargı yoluna başvuran tarafın davacı olması, yapılan hatanın istinaf konusu olarak ileri sürülmemesi, usulü eksikliğinin geriye dönük olarak yerine getirilmesinde HMK 30. maddesinde yer alan, usul ekonomisi ilkesi ile uyuşmaması gibi nedenler gözetilerek, hüküm kaldırılmamıştır.Aşağıdaki gibi davacı vekilinin istinaf başvurusunun reddine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/2180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457113300)
 
 Dava, İİK 235 maddesine göre açılan sıra cetveline itiraz davasıdır.
 

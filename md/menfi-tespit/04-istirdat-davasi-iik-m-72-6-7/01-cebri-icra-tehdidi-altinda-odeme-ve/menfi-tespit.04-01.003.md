@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2020/2012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590557000)
+
 Davacı vekili, müvekkili şirketin enerji ihtiyacının 19.12.2005 tarihli Sistem Kullanım Anlaşması ile davalıdan karşılanmakta olduğunu, bu anlaşmanın halen yürürlükte olduğunu, davalının muhtelif tarihli 25 adet yazı ekinde Mayıs 2012- Mart 2014 dönemlerindeki aylık reaktif ihlalleri ve 2012 ile 2013 yılları için enerji aşımı ihlalleri ilgili olarak toplam 2.929.880,47 TL tutarında 25 adet ceza faturası düzenleyerek müvekkiline gönderdiğini, aralarındaki sözleşme uyarınca ...'ın ihlallerle ilgili öncelikle uyarıda bulunması gerektiğini, uyarıda bulunmaması nedeniyle davalının ceza faturası bedellerini talep etme hakkı olmadığını ileri sürerek ödenen bedelin istirdatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, teşekkülleri ile davacı şirket arasında 19/12/2005 tarihinde Sistem Kullanım Anlaşması imzalanarak yürürlüğe girdiğini, daha sonra bu anlaşmanın 19/09/2006 tarihinde revize edildiğini, uygulanan cezaların taraflar arasındaki anlaşmalara ve hukuka uygun olduğunu savunarak davanın reddini istemiştir.
@@ -40,9 +42,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 20. HD 2020/1606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592086400)
+
 Bankacılık işleminden kaynaklanan ve cebri icra baskısı altında haksız yere ödenen bedelin tahsili (istirdat) istemli davada...... Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
 
 ## Yargıtay 4. HD 2017/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/320007700)
 
 Dava, menfi tespit ve haksız ödenen paranın istirdadı istemine ilişkindir.
 
@@ -62,6 +68,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 19. HD 2016/10864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232216500)
+
 Davacı vekili, müvekkilinin keşidecisi olduğu 10.000,00 TL’lik çekten dolayı davalı tarafından müvekkili aleyhine takip başlatıldığını, müvekkilinin davalı ile ticari ilişkisinin bulunmadığını, çekin hatır çeki olarak dava dışı ...’e verildiğini, bu şahsın elinde iken çalındığını, bedelsiz olduğunu ileri sürerek müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir. 19.12.2012 havale tarihli dilekçesi ile davanın ıslahı ile borçlu olmadıklarının tespiti ile davalıya ödenmek zorunda kalınan paranın sebepsiz zenginleşme nedeni ile ödeme tarihinden itibaren işlemiş faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -74,6 +82,8 @@ Mahkemece bu gerekçe ile davanın reddine karar verilmesi gerekirken, yukarıda
 SONUÇ: Yukarıda açıklanan nedenlerle sonucu itibariyle doğru olan hükmün gerekçesinin düzeltilerek ONANMASINA …
 
 ## Yargıtay 13. HD 2014/35255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103229500)
 
 Davacı, davalı bankaya ait kredi kartını ele geçiren dava dışı Mustafa'nın harcama yaptığını, davalı bankanın bildirimde bulunmadığını, ağır kusurlu olduğunu, kredi kartı borcunun kendisine ait olmadığını, haciz yapılacağının ihbarı edilmesi üzerine ihtirazı kayıtla 8.500.00 TL'sını 25.09.2012 tarihinde ödemek zorunda kaldığını, yapılan tahsilatın haksız olduğunu ileri sürerek 8.500.00 TL'nin istirdadına ve bu harcamaların ferilerinden dolayı borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -90,6 +100,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına
 
 ## Yargıtay 19. HD 2014/15224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107253400)
+
 Davalı vekili, 2004 yılında davacının, davalının İzmir’e gelmesi ve resmi nikah yapacağı vaadiyle davaya konu 29.05.2004 tanzim tarihli, 189.375.00 TL.lik senedi düzenleyip, davalıya verdiğini, davalının davacı ile İzmir’e gidip, davacıya baktığını, 09.05.2010 tarihinde davacının kızının davalıyı evden attığını, davalının vermiş olduğu hizmet karşılığı senede bağlanmış alacağını tahsil için icra takibine başladığını, ödeme emrini alan davacının parayı 10 günlük ödeme süresinin 3.günü bankadan çekerek davalıya ödediğini bildirerek davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama sonunda toplanan delillere göre, davalının davacı yanında fiilen birliktelik ve davacının bakımı nedeniyle bir süre birlikte yaşadıkları hususunda taraflar arasında ihtilaf bulunmadığı, davalının alacaklı sıfatıyla davacı aleyhine 29.05.2004 tanzim, 01.04.2010 vade tarihli, 189.375.00 TL.lik senedin tahsili için davaya konu icra takibine başladığı, takibin kesinleştiği, bu borcun ödendiği belirtilerek iş bu davanın açıldığı, senedin hile ile ya da hûlus ve saffetten yararlanılarak elde edildiği iddiasının kanıtlanamadığı, ancak davacının tapu işlemlerinde duyduğu sıkıntıyı gidermek için bonoyu davalıya verdiği ve sonrasında da tapulu taşınmazın devriyle alınan bedeli bu bono karşılığı davalıya 14.06.2004 tarihinde 225.000.00 TL.olarak ödemiş olduğu, senet metninde de malen kaydının bulunduğu halde davalının senedin hizmet karşılığı düzenlendiği beyanıyla ihdas sebebini değiştirmesiyle ispat yükünün yer değiştirdiği, ancak davalının bedelin hizmet karşılığı ödendiğini ispatlayamadığı, senedin yeniden takibe konulmasının mükerrer tahsilata yönelik olduğu, davacının istirdat isteminin ise senedin mahiyeti nedeniyle kabul göremeyeceği gerekçeleriyle,
@@ -103,6 +115,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 17. HD 2014/12687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366044600)
+
 Dava, bonoya dayalı olarak yapılan icra takibinden dolayı borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -110,6 +124,8 @@ Dava, bonoya dayalı olarak yapılan icra takibinden dolayı borçlu olmadığı
 Somut olayda, davacı aleyhine bonodan kaynaklanan alacak nedeniyle yapılan icra takibinden dolayı davalıya borçlu olunmadığının tespiti ile icra tehdidi altında ödenen paranın istirdatı istenmektedir. Davaya konu alacak bonoya dayanmaktadır. 6102 sayılı Türk Ticaret Kanunu’nun 776 ve devam maddelerinde bono düzenlenmiştir. Anılan kanunun 3. maddesinde “Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari İşlerdendir.” hükmüne yer verilmiş, 4. maddesinde bu kanunda düzenlenen hususlardan doğan hukuk davalarının ticari dava sayıldığı belirtilmiştir. Yine aynı kanunun 5. maddesinde tüm ticari davalara Asliye Ticaret Mahkemesinde bakılacağı bildirilmiştir. Davanın Türk Ticaret Kanunu’nun 776 ve devam maddelerinde düzenlenen bonoya dayalı alacaktan kaynaklanmış olmasına göre uyuşmazlığın ...5. Asliye Ticaret Mahkemesi’nde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2014/7755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107090500)
 
 Davalı vekili, davacı tarafın sözünü ettiği ödemelerin 03/08/2011 tarihli hacizden veya dava tarihinden sonra yapıldığını, kaldı ki ödemelerin davacı şirket yetkilisinin taahhüdü doğrultusunda yapıldığını ve takipten önce yapılan ödemelerin icra dosyasına yansıtıldığını, icra takibinden sonra elden veya banka hesabına yapılan ödemeler ise icra dosyasına yansıtılmasa bile müvekkilinin kabulünde olduğunu, zira ödemelerin tamamlanmış olması sebebiyle o tarihten sonra başka bir icra işlemi yapılmadığını savunarak davanın reddini istemiştir.
 
@@ -121,6 +137,8 @@ Dava İİK'nın 72.maddesine dayalı olarak açılmış menfi tespit davasıdır
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/18764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813152900)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; davacının iptal edilen takipte ödediği 31.825,00 TL'yi davalıdan tahsil etmek için ilamsız icra takibi başlattığı, başlatılan bu takibe davalının itiraz ettiği ve takibin durduğu, bunun üzerine davacı tarafın eldeki itirazın iptali davasını açtığı; iptal edilen icra takibinde borçlu olmadığı parayı cebri icra tehdidi altında ödediğini iddia eden davacının, şartları varsa, İİK'nın 72/7. maddesi uyarınca cebri icra tehdidi altında ödediği paranın kendisine geri verilmesi için istirdat davası açabileceği, elde usulünce açılmış bir istirdat davasının bulunmadığı gerekçesiyle davacının itirazın iptaline yönelik davasının reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -136,6 +154,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2012/8576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811483600)
+
 Davalı ..., duruşmalara katılmamış, cevap da vermemiştir.
 
 …
@@ -149,6 +169,8 @@ Mahkemece, toplanan delillerle ve bilirkişi raporuna göre; çekteki imzanın d
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ...yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786858500)
 
 Davacı Vekili, davalıya ait, müvekkili şirkete kasko sigortalı aracın meydana gelen kaza sonucu pertotal olduğunu, davalı tarafça müvekkili şirket aleyhine başlatılan ilâmsız icra takibinde 22.000.00 TL asıl alacağın ferileriyle birlikte ödenmesinin istendiğini, süresinde itiraz edilmediğinden takibin kesinleştiğini, icra tehdidi altında asıl alacak, faiz ve ferileriyle birlikte toplam 8.287.97 TL fazla ödeme yaptıklarını, ayrıca 3.000.00 TL'lık araç hurdasının da müvekkiline teslim edilmediğini belirterek bu meblağların ticari faiziyle birlikte davalıdan istirdadına karar verilmesini talep etmiştir.
 

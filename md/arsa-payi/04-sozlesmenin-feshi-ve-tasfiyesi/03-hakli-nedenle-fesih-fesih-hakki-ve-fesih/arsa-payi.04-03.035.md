@@ -99,11 +99,11 @@ Dava önalım hakkı nedeniyle payın iptali ve tescile ilişkindir.
 
 …
 
-Davacı vekili, Üsküdar Çengelköy mahallesi 921 ada 2 parselde müvekkilinin paydaş olduğunu, 30.4.1998 tarihinde davalı Haydar Emre'ye yapılan pay satışı nedeniyle önalım hakkını kullandığını, bu payın iptali ile davacı adına tescilini talep etmiştir. Davaya konu payın 27.11.1998 tarihinde üçüncü kişilere satışı nedeniyle HUMK.nun 186. maddesi uyarınca davasını pay satın alanlara karşı devam ettirmiştir.
+Davacı vekili, Üsküdar Çengelköy mahallesi 921 ada 2 parselde müvekkilinin paydaş olduğunu, 30.4.1998 tarihinde davalı ...'ye yapılan pay satışı nedeniyle önalım hakkını kullandığını, bu payın iptali ile davacı adına tescilini talep etmiştir. Davaya konu payın 27.11.1998 tarihinde üçüncü kişilere satışı nedeniyle HUMK.nun 186. maddesi uyarınca davasını pay satın alanlara karşı devam ettirmiştir.
 
 …
 
-Olayımızda; Davacı ve kardeşi ile Turan Günay, Burhan Günay, Selahattin Akgöz arasında yapılan İstanbul 4. Noterliğinin 3.11.1995 tarih, 27428 yevmiye numaralı satış vaadi ve kat karşılığı inşaat sözleşmesinin feshedilmiş olmasına, bu sözleşmeye göre bir inşaat faaliyetinin bulunmamasına, kat karşılığı inşaat sözleşmesi uyarınca kat irtifakı da kurulmadığının anlaşılmasına göre, taraflar arasında eylemli bir bölüşmenin varlığından sözedilemez. Delillerin buna göre değerlendirilerek sonucuna göre bir karar verilmesi gerekirken yazılı gerekçeyle ret kararı verilmesi hatalı olmuştur.
+Olayımızda; Davacı ve kardeşi ile ..., ..., ... arasında yapılan İstanbul 4. Noterliğinin 3.11.1995 tarih, 27428 yevmiye numaralı satış vaadi ve kat karşılığı inşaat sözleşmesinin feshedilmiş olmasına, bu sözleşmeye göre bir inşaat faaliyetinin bulunmamasına, kat karşılığı inşaat sözleşmesi uyarınca kat irtifakı da kurulmadığının anlaşılmasına göre, taraflar arasında eylemli bir bölüşmenin varlığından sözedilemez. Delillerin buna göre değerlendirilerek sonucuna göre bir karar verilmesi gerekirken yazılı gerekçeyle ret kararı verilmesi hatalı olmuştur.
 
 …
 
@@ -195,8 +195,6 @@ Projesiyle ilgili esas sözleşmenin yapılması ve bunun dışında davalının
 Belediyesi Kentsel Dönüşüm Projesi İşi Sözleşmesinde, sabit hizmet bedelinin çalışmalar için sözleşmenin imzasından itibaren 30 gün içinde ilk çeyrek kısmının ödeneceği ve her dönem başında bir önceki dönem harcamalarına ilişkin KDV'nin kesileceği ve bir önceki döneme ait KDV tutarıyla yeni başlayacak döneme ilişkin ek 3'te yer alan harcama bütçesi kadar ödemenin fatura tarihinden itibaren 7 gün içinde yapılacağı ve ödeme yapılmasından sonra davacının, davalıya ödeme miktarınca teminat vereceğinin kararlaştırıldığı, sözleşmesinin 4. maddesinde, kentsel dönüşüm müşavirlik işleri ve sorumlulukların belirtildiği, buna göre; davacının sorumluluğunda bulunan tüm işlerin yerine getirildiği ve bu kapsamda davacı tarafından 08/05/2015 tarihinde KDV dahil 384.157,26 TL ve 287.774,86 TL olmak üzere toplam 671.932,12 TL bedelli iki faturanın düzenlendiği, iki faturanın KDV hariç değerinin ise 569.454,36 TL olduğu, faturaların her iki tarafın ticari defter ve kayıtlarında bulunduğu ve 569.454,36 TL'nin davacıya ödendiği ve bu miktarda ... A.Ş. ...
 
 ## Denizli BAM 4. HD 2026/962 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205963100)
 
 Taraflar arasında resmi şekilde yapılmış arsa payı karşılığı inşaat sözleşmesi ilişkisi kurulmuş olup, sözleşmenin feshine ilişkin taraf iradelerinin buluşmaması halinde fesih mahkeme kararıyla neticelendirilecektir. İhtiyati tedbir talep eden taraf her ne kadar sözleşmeyi haklı sebeple feshettiğini belirtmekte ise de, tarafların iradesinin fesih hususunda birleştiğine dair dosya kapsamında bir delil bulunmadığından, talep tarihi itibariyle ve yargılama aşamasında sözleşme ilişkisi varlığını devam ettirmektedir. Halen varlığı devam eden sözleşme kapsamında yüklenicinin dava konusu taşınmazdan çıkarılması ve inşai her türlü faaliyete son verilmesi, yapılan yargılama sonucunda oluşacak mahkeme hükmünü peşinen elde etmeye matuf olduğu gibi, davacı tarafın iddiaları ve sözleşmenin feshi koşullarının oluşup oluşmadığı hususu bu aşamada yargılamayı gerektirmekte olup, ihtiyati tedbir talebinin reddine karar verilmesinde bir isabetsizlik bulunmamaktadır.
 

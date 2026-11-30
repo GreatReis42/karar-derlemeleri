@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865501100)
+
 İcra İflas Kanununun 89/3. maddesinin, İİK 72 ve HMK'nın 106. maddelerine nazaran daha özel bir düzenleme niteliğinde olduğu, bir başka ifadeyle, yasa koyucu tarafından bu meselede genel hükümlerden ayrılınarak haciz ihbarnameleri tebliğine bağlanan borcun zimmetinde sayılmasına ilişkin sonucun ortadan kaldırılabilmesi için açılacak menfi tespit davasında, hak düşürücü süre öngörüldüğü ve bu süre içerisinde dava açılmaması durumunda 3. şahsın ancak ödeyeceği paranın istirdadını isteyebileceği hususunun düzenlendiği, dolayısıyla borç zimmetinde sayılan davacının, hak düşürücü süreyi geçirdikten sonra genel hükümlere dayalı menfi tespit davası açma hakkı bulunmayıp, ancak borcu ödediği takdirde ona karşı istirdat davası açmak hakkı bulunduğu, dolayısıyla bu yöne ilişkin istinaf itirazında isabet bulunmadığı görülmektedir. Ancak, davanın hukuki dayanağı olan İİK 89/3. maddeye bağlanan sonuçlardan olan menfi tespit davası açma süresinin geçerliliği, birinci ve ikinci haciz ihbarnamelerinin usulüne uygun geçerli bir şekilde muhatabına tebliğ edilmesi ve süresi içerisinde bunlara itiraz edilmemesine bağlıdır. Bununla birlikte borcun zimmette sayılabilmesi için de aynı şart geçerlidir.
 7201 sayılı Tebligat Kanunu'nun 10. maddesinin 1.fıkrasına göre tebligat, muhatabın bilinen en son adresine yapılır. Aynı maddenin, 6099 sayılı Kanun ile eklenen 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
 
@@ -33,6 +35,8 @@ Esas sayılı dosyaları üzerinden gönderilen ... haciz ihbarnamelerinde, muha
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun kabulüne, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca ilk derece mahkemesi kararının kaldırılmasına …
 
 ## Erzurum BAM 3. HD 2023/1 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856082700)
 
 Mahkemece yapılan açık yargılama sırasında 09/11/2022 tarihli ara kararla; "Davacılar vekilinin Erzurum .... İcra Dairesinin 2022/...
 
@@ -52,6 +56,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## İstanbul BAM 13. HD 2022/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842676800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/12/2019 tarih 2018/531Esas 2019/1421 Karar sayılı kararında;" Dava; davalı tarafından hisse devri için verdiğini iddia ettiği bedelin sebepsiz zenginleşme hükümlerine göre iadesi için başlattığı takip nedeniyle menfi tespit istemi olup, davacıya ödenen paranın miktarında uyuşmazlık olmayıp, Uyuşmazlık; bu hisse devri bedelinin hisseyi devreden davacıya mı yoksa şirkete mi yapılması gerektiği, davacının sebepsiz zenginleşip zenginleşmediği noktalarında toplanmaktadır.İcra dosyası, hisse devir sözleşmesi, şirketin pay defteri, sicil kayıtları celp ve ibraz edilmiş, bildirilen tanık dinlenmiştir.Şirketin 14/05/2015 tarihli Genel Kurul Toplantı tutanağının incelenmesinde; şirket ortakları tarafından alınan karar uyarınca şirket ortağı ...'un ve ...'un hisselerinin davalı ...'e devrine karar verildiği, bu kararın noter tasdikinin yapıldığı anlaşılmıştır.Yine şirketin 14/10/2017 tarihli,20/03/2018 tarihli Genel Kurul Toplantı tutanaklarında davalı ...'in şirket ortağı sıfatıyla imzasının bulunduğu anlaşılmıştır.
 
 …
@@ -65,6 +71,8 @@ Menfi tespit davalarında ispat yükü kural olarak alacaklı olduğunu iddia ed
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858501900)
 
 …
 
@@ -80,12 +88,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2022/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848282600)
+
 Asıl dava, İİK'nın 67. maddesi uyarınca itirazın iptali; birleşen dava ise İİK'nın 72. maddesi kapsamında menfi tespit taleplerine ilişkindir.İlk derce mahkemesince asıl davanın kısmen kabulüne, birleşen davanın reddine karar verilmiş; asıl ve birleşen davada kuralan hükümlere karşı, asıl davada davalı- birleşen davada davacı vekilince istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.Eldeki asıl dava, İİK'nın 67. maddesi uyarınca açılmış itirazın iptali davası olup, takibe sıkı sıkıya bağlıdır. Davacı, icra takip talebinde alacağını döviz cinsinden talep etmiş, bu alacağın tahsil tarihindeki kur karşılığının ödenmesi istemiştir. Yani, icra takibinde alacak TL'ye çevrilmemiştir. Buna karşın eldeki dava, kısmi dava adı altında 100 TL üzerinden açılıp, ıslah ile talep 12.193,03 TL ye çıkarılmıştır. İlk derece mahkemesince de takibin döviz üzerinden yapıldığı dikkatten kaçırılarak, TL üzerinden itirazın iptaline karar verilmiştir.
 Bu durumda verilen kararın infazının ne şekilde yapılacağı konusunda tereddüt ortaya çıkmakta, hatta kararın infazı imkansız hale gelmektedir. Mahkemece icra takibindeki talebin döviz cinsinden olduğu dikkate alınarak ve davacıya talebi açıklattırılarak bir karar verilmesi gerekirken, infazda tereddüt yaratacak şekilde karar verilmesi usul ve yasaya aykırı olmuştur.Bunun dışında, birleşen menfi tespit davası bakımından ise asıl ve birleşen davaların açılış tarihlerine göre hukuki yararın bulunup bulunmadığı değerlendirilmeden karar verilmesi de usule aykırı olmuştur.Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, işin esası incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına dair aşağıdaki karar verilmiştir.
 
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Adana BAM 9. HD 2022/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850607700)
 
 Davacı vekili dava dilekçesinde özetle; davacı hakkında Adana 8. İcra Müdürlüğü'nün 2015/...
 
@@ -104,6 +116,8 @@ HMK'nin 114/1-h maddesine göre hukuki yarar dava şartıdır. Eda davalarında 
 Somut olayda, davaya dayanak Adana 8. İcra Dairesi'nin 2015/... esas sayılı takip dosyasında davacı borçlu olmadığı gibi, incelenen fotokopi dosyada davacı hakkında yapılan bir işlemde bulunmamaktadır. Bu durumda davacının borçlu olarak gösterilmediği bir takip dosyasında borçlu olunmadığı iddiasıyla açtığı davada hukuki yararı bulunmamaktadır. Bu durumda mahkemece davanın hukuki yarar yokluğu nedeniyle reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmamış ise de, kararda hata edilmesi yeniden yargılama yapılmasını gerektirmediğinden, ilk derece mahkeme kararının kaldırılmasına, davanın hukuki yarar yokluğu nedeniyle reddine, davacı vekilinin sair istinaf sebeplerinin kaldırma nedenine göre incelenmesine yer olmadığına karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 14. HD 2022/1489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834550200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesince yapılan yargılama sonucunda;' ... Davacı tarafından açılan dava, menfi tespit davasıdır.
 
@@ -124,6 +138,8 @@ KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarın
 
 ## İstanbul BAM 43. HD 2022/1471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851546500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davalı bankaca İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyası kapsamında genel kredi sözleşmesi ile bankacılık hizmet sözleşmelerine dayanarak icra takibi başlatıldığı, borçlular vekili tarafından icra takibinde borca ve fer'ilerine itiraz edilmesi neticesinde icra takibinin durduğu ve akabinde İstanbul 13.
 
 …
@@ -136,6 +152,8 @@ Aynı alacak ve takibe yönelik açılan itirazın iptali davasında savunma seb
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2022/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758750600)
 
 Maddesi gereği açılan menfi tespit davası olmadığı, davacı 3.şahıs niteliğindeki tapu kayıt malikinin taşınmazına konulmuş olan haciz nedeniyle, taşınmazının haksız ve gerçek olmayan eski tapu kayıt malikinin borcundan ötürü satılması istenmesi nedeniyle, satışın yapılacağı Şile İcra Müdürlüğünün ... Esas sayılı icra takibine konu bononun gerçek bir borç ilişkisi nedeniyle davalı alacaklı ve icra takibi borçlusu arasında düzenlenmediği iddiasına dayalı 6098 sayılı B.K.nun 19. Maddesinde kendini bulan bononun muvazaalı olması sebebiyle, davacı yönünden, davalı alacaklı şirket ve takip borçlusu şirket arasındaki bonoya dayalı ilişkinin muvazaa nedeniyle hükümsüzlüğünün tespiti davası niteliğinde bulunduğu tartışmasızdır." ifadelerine yer verildiğini, davacı yan dava dilekçesinin sonuç ve istem kısmında açıkça Şile İcra Müdürlüğü'nün ... E.
 Sayılı icra takibinden dolayı borçlu olmadığının tespitini istemiş olmasına rağmen huzurdaki davanın muvazaa davası olarak nitelendirilmesi mümkün olmadığını, huzurdaki davanın muvazaa davası olarak nitelendirilmiş olması halinde ileri sürülen derdestlik itirazımız bir yana bu durum davacı yanın ihtiyati tedbir talebi halinde yatıracağı harç bakımından da özellik arz ettiğini, nitekim huzurdaki dosyanın muvazaa davası olarak nitelendirilmesi neticesinde icra takip dosyasında kesinleşen bedelin %20 oranında teminat yatırılmasına karar verilmiş olup huzurdaki davanın davacının talebi doğrultusunda menfi tespit davası olarak nitelendirilmesi halinde %115 oranında harç yatırılması gerekeceği izahtan varestedir, davacı yanın işbu yükten kurtarılması yönündeki bu belirleme hukuken mümkün olmayıp davacı yanın ekmeğine yağ sürmekten başka bir şey olmadığını, davacı yan büyük bir teminat yükünden kurtarılmış olup müvekkilin hakkına ulaşmasının önüne büyük bir engel koyulmuş bulunduğunu, 08.12.2021 tarihli duruşma esnasında yaşanan hususlar ise hakimin reddi hususunda kendilerine ışık tutmuş olup gerek mürafaa duruşması sırasında davanın esasına ilişkin incelemeye geçilmesi gerekse de hakim
@@ -158,6 +176,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828641000)
 
 Taraflar arasında İlk derece mahkemesince usulüne uygun şekilde dava dışı her iki şirketin ticari defterleri incelenmiş davalının şirket ticari defterlerinde kayıtlı olan ödemeleri mahsup edilmiş sonuçta davalının 2.876.373,00 TL tutarında ödeme yaptığı tespiti yapılmıştır. Ancak, Yargıtay bozma ilamında da işaret edildiği üzere, davalının davacıya yaptığı hisse devir bedeli ödemesinin 3.660.868 TL olduğu davacının kabulünde olup, davacının kabulünde olan bu tutarın hükme esas alınması gerekir.Şu halde ilk derece mahkemesince davacının her iki şirketteki sadece kendisine ait hisseleri satma yetkisinin bulunduğu ve feri müdahillere ait hisseleri satış yoluyla devredemeyeceği kanaati ile az yukarıda yapılan ödemenin davacının her iki şirketteki kendisine ait hisse adedi gözönüne alınarak yapılan hesaplama sonucunda bulunan meblağ kadar davacının alacaklı olduğu sonucuna ulaşması hatalı olmuştur.
 Bahsi geçen sebeplerle davacı ve feri müdahiller vekilinin her iki şirketteki sadece davacıya ait hisselerin satılarak devrinin gerçekleştiğinin kabulüyle yanlış değerlendirme yapıldığına ilişkin istinaf başvurusundaki gerekçeler haklı bulunmuştur.Davacı, 200.000 Euro miktarlı, 17.01.2012 tanzim tarihli, 15.06.2012 vade tarihli bono ile 250.000 Euro miktarlı 21.10.2011 tanzim tarihli, 15.06.2012 vade tarihli bonoyu davalıdan almış olduğu borç karşılığında davalı yana verdiğini ikrar etmiştir. Davacının dava dilekçesinde takas mahsup talebi karşısında, az yukarıda Yargıtay bozma ilamı gerekçesi doğrultusunda davalı ödemesi olarak belirlenen 3.660.868 TL tutarındaki meblağ gözönünde bulundurularak menfi tespit davasının kabulü yoluna gidilmesi gerekirken, davacının menfi tespit davasını ispatlayamadığından bahisle menfi tespit talebinin reddedilmesi isabetsiz olmuştur. Bu sebeple davacı ve feri müdahil vekillerinin menfi tespit davasının reddi yoluna gidilmesinin hatalı olduğu yönünündeki istinaf başvurusunun kabulü gerekmiştir.

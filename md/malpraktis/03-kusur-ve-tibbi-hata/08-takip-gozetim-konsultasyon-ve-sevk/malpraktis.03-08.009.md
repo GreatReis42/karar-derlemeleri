@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968000300)
+
 1\.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/1903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967999100)
+
 Davacılar vekili temyiz başvuru dilekçesinde, istinaf dilekçesinde bildirdiği sebepleri tekrar ederek Bölge Adliye Mahkemesi kararının bozulmasını talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ Rapora itiraz üzerine alınan heyet raporu ve ek raporda birbirini teyit etmekt
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965285000)
 
 2\.
 
@@ -75,6 +81,8 @@ Bu rapora davacı taraf, rahatsızlığın neden kaynaklandığının net bir ş
 
 ## Yargıtay 10. HD 2023/1478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916298800)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu olayla ilgili sigorta şirketine davanın ihbarı gerektiğini, davacının temizlik esnasında basit tıbbi müdahale ile giderilebilecek şekilde yaralandığını, dava konusu kazanın oluşumunda müvekkil şirketin herhangi bir ihmal ve kusuru bulunmadığını, çalışan ...'in merdiveni hareket ettirmeden önce davacıyı uyardığını, davacının tutunmadığı için dengesini kaybederek düştüğünü, davalının olaya anında müdahale ettiğini, işyeri hekimi o saatte evinden getirtilerek davacının muayenesinin yaptırıldığını, dava konusu kazanın oluş biçimi ve gelişmelerin Kocaeli 7.Asliye Ceza Mahkemesinin 2015/318 E sayılı dosyası ile yürütülen ceza yargılamasının 30.06.2015 tarihli celsesinde mahkeme huzurunda dinlenen şirket çalışanları ..., ... ve ...'in de ifadelerinde sabit olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -86,6 +94,8 @@ Davalı vekili cevap dilekçesinde özetle; dava konusu olayla ilgili sigorta ş
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980231500)
 
 Davacılar,... 14. Asliye Ticaret Mahkemesine verdikleri dava dilekçesinde, on beş aylık bebeklerinin cinsel organının şişmesi üzerine...
 
@@ -103,6 +113,8 @@ Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2022/9661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864621800)
+
 Davalılar vekili, 11/07/2013 tarihinde şiddetli yan ağrısı şikayeti ile tekrardan hastanelerine başvuran davacıya üriner usg yapıldığını, usg'de taşın halen üreteri tıkadığının görüldüğünü, davacıya ağrıların çok şiddetli olması nedeniyle ve böbreğinin zarar görmekte olduğu düşünülerek üreterorenoskopik cerrahi tedavisinin planlandığını, davacıya anlatılarak aydınlatılmış onam formunun imzalatıldığını ve hastaneye yatışının verildiğini, davacının kendisine bilgi verilmediği iddiasının gerçek dışı olduğunu, davacının kendisine operasyonun riskleri anlatılmasına rağmen o anda anlatılanları çok şiddetli ağrısı olması nedeniyle hatırlamıyor olabileceğini, hatta riskler anlatılırken davacının "hocam ben ölüyorum zaten ne olacaksa olsun beni bir an önce operasyona alın lütfen" diyerek serviste onam formunu imzaladığını belirterek davanın reddini dilemiştir.
 
 …
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nin 373. maddesinin b
 
 ## Yargıtay 3. HD 2022/9263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854464000)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 İlk derece mahkemesince; davacının eşi olan ...'nin 09/09/2016 tarihinde jinekoloğu olan davalı ...'in gözetiminde normal doğum yapmak üzere diğer davalı ...'ne başvurmuş olduğu, doğumda kendisine epidural enjeksiyon yapılması için onam formu imzalatıldığı, imza formundaki imzaların ...'ye ait olduğu, daha sonra gelişen komplikasyonlar nedeniyle ...'nin vefat ettiği, davacının da bu nedenle huzurdaki malpraktis (tıbbi kusur nedeniyle tazminat) davasını ikamet ettiğinin anlaşıldığı, mahkemece aldırılan tüm ATK raporlarında davalılara atfedilebilecek bir tıbbi kusurun olmaması, müteveffanın onam formunu imzaladığı, bu şekilde aydınlatıldığı anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -123,14 +137,16 @@ Davalılar, davanın reddini dilemişlerdir.
 …
 
 Bu genel açıklamalardan sonra somut olaya bakılacak olursa; yargılama sırasında Adli Tıp Kurumu Başkanlığı 1. İhtisas Kurulu tarafından düzenlenen 18/12/2017 tarihli raporda; "Kişinin 09/09/2016 tarihinde sancı şikayeti ile Özel ...
-Kadın Hastalıkları ve Doğum Hastanesine getirildiği, kadın hastalıkları ve doğum uzmanı Dr. ... tarafından muayenesinin yapıldığı, tanısının konulduğu, doğum için yatışının yapılarak takibe alındığı, takipleri sırasında ağrısız doğum için epidural anestezi yönünden anestezi ve reanimasyon uzmanı Dr. ... tarafından bilgilendirilip onamının alındığı, epidural anestezi ve doğum için gerekli preanestezik muayenesinin yapıldığı, yapılan epidural anestezinin tıp kurallarına uygun olduğu, işlem sırasında kişinin solunum değerlerinin düşmesi ve konuşmasının bozulması üzerine oksijen verilerek genel durumunun düzeltilerek gerekli müdahalelerin yapıldığı, doğum eyleminin tıp kurallarına uygun şekilde yapıldığı, doğum sonrası gerekli takiplerin yapıldığı, 10/09/2016 tarihinde saat 00.00-00.30 sıralarında ağrılarının artması nedeni ile nöbetçi hemşire İlkay Şimşek tarafından, anestezi ve reanimasyon uzmanının direktifleri doğrultusunda epidural kateterden epidural anestezi dozunu uyguladığı, uygulanan epidural ilacın doğru endikasyon ile uygun dozda tatbik edilmiş olduğu, işlem yapıldıktan kısa bir süre sonra kişinin genel durumunun bozulması nedeni ile mavi kod verildiği, ortaya çıkan klinik
-tablonun bir komplikasyon olduğu, ilk müdahalenin yapılarak nöbetçi doktora, anestezi ve reanimasyon uzmanına ve kadın hastalıkları ve doğum uzmanına zamanında haber verilerek yeniden canlandırma işlemi yapıldığı, işleme yanıt alınarak uygun endikasyon ile ... Devlet Hastanesine sevk edildiği, yapılan işlemlerin tıp kurallarına uygun olduğu cihetle; ölümde kadın hastalıkları ve doğum uzmanı Dr. ..., anestezi ve reanimasyon uzmanı Dr. ... ve Hemşire İlkay Şimşek’e kusur atfedilemeyeceği, olayda Özel ... Kadın Hastalıkları ve Doğum Hastanesi İdaresi'ne kusur atfedilemeyeceği" bildirilmiştir.
+Kadın Hastalıkları ve Doğum Hastanesine getirildiği, kadın hastalıkları ve doğum uzmanı Dr. ... tarafından muayenesinin yapıldığı, tanısının konulduğu, doğum için yatışının yapılarak takibe alındığı, takipleri sırasında ağrısız doğum için epidural anestezi yönünden anestezi ve reanimasyon uzmanı Dr. ... tarafından bilgilendirilip onamının alındığı, epidural anestezi ve doğum için gerekli preanestezik muayenesinin yapıldığı, yapılan epidural anestezinin tıp kurallarına uygun olduğu, işlem sırasında kişinin solunum değerlerinin düşmesi ve konuşmasının bozulması üzerine oksijen verilerek genel durumunun düzeltilerek gerekli müdahalelerin yapıldığı, doğum eyleminin tıp kurallarına uygun şekilde yapıldığı, doğum sonrası gerekli takiplerin yapıldığı, 10/09/2016 tarihinde saat 00.00-00.30 sıralarında ağrılarının artması nedeni ile nöbetçi hemşire ... tarafından, anestezi ve reanimasyon uzmanının direktifleri doğrultusunda epidural kateterden epidural anestezi dozunu uyguladığı, uygulanan epidural ilacın doğru endikasyon ile uygun dozda tatbik edilmiş olduğu, işlem yapıldıktan kısa bir süre sonra kişinin genel durumunun bozulması nedeni ile mavi kod verildiği, ortaya çıkan klinik tablonun
+bir komplikasyon olduğu, ilk müdahalenin yapılarak nöbetçi doktora, anestezi ve reanimasyon uzmanına ve kadın hastalıkları ve doğum uzmanına zamanında haber verilerek yeniden canlandırma işlemi yapıldığı, işleme yanıt alınarak uygun endikasyon ile ... Devlet Hastanesine sevk edildiği, yapılan işlemlerin tıp kurallarına uygun olduğu cihetle; ölümde kadın hastalıkları ve doğum uzmanı Dr. ..., anestezi ve reanimasyon uzmanı Dr. ... ve Hemşire ...’e kusur atfedilemeyeceği, olayda Özel ... Kadın Hastalıkları ve Doğum Hastanesi İdaresi'ne kusur atfedilemeyeceği" bildirilmiştir.
 
 …
 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının HMK'nin 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/8330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871557800)
 
 Davacı vekili, müvekkili...'nın hamileliği boyunca Dr. ... tarafından takip edildiğini, davalının doktorun zorunlu mali sorumluluk sigortacısı olduğunu, doktorun genel olarak tıbbi kötü uygulaması sonucu down sendromunun hamilelikte teşhis edilemediğini ve müvekkillerinin çocuğu küçük ...'in down sendromlu olarak doğduğunu ileri sürerek, toplam 130.000,00 TL tazminatın davalıdan tahsilini talep etmiştir.
 
@@ -148,6 +164,8 @@ Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının "davanın g
 
 ## Yargıtay 3. HD 2022/7359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829443300)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiş, hükmün davacı, davalı ... ve ... Sağlık Eğitim San.Tic.
@@ -162,6 +180,8 @@ Asliye Ceza Mahkemesinin 2018/246 Esas sayılı dosyasında TCK.nın 89/1, 2-e t
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar ... ve ... Sağlık Eğitim San. Tic. A.Ş.'nin tüm temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871497200)
 
 Davacılar vekili; müvekkillerinden ...'un diğer müvekkillerinin müşterek çocuğu olduğunu, davalıların ayrı ayrı kadın doğum uzmanı Dr. ...'nin mesleki sorumluluğunu Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi kapsamında sigortaladıklarını, tarifede belirtilen poliçe başına 450.000.-TL'lik teminat limiti dahilinde maddi, manevi zarardan doğan sorumluluğu üstlendiklerini, davalıların sorumluluğunun geriye dönük 10 yılı kapsadığını, dava tarihi itibarıyla poliçelerin geçerli olduğunu, müvekkili ...'un hamileliği boyunca davalıların sigortalısı doktor tarafından takip edildiğini, doktorun bilgilendirmemesi, aydınlatılmış rıza almaması, teşhiste kusurlu davranması, ileri testleri önermemesi, ultrason kullanımında ihmali, ultrason bulgularını değerlendirememesi, konsültasyon istememesi ve amniosentez yapmaması nedeniyle tıbbi uygulamalarda kusurlu olup müvekkili ...'nın down sendromlu olduğunu hamilelik sürecinde teşhis edemediğini ve müvekkili ...'nın down sendromlu olarak doğduğunu, down sendromunun hayat boyu süren bir iş göremezlik sebebi olup bakım da gerektirdiğini bu nedenle müvekkili ...'nın maddi zararının oluştuğunu ve yine bu elem ve acı sebebiyle
 tüm müvekkillerinin manevi zararın da oluştuğunu, davalıların sigortalısının tıbbi uygulamalardaki kusuru nedeniyle oluşan bu zararlardan davalıların sigorta poliçeleri kapsamında sorumlu olduğunu ileri sürerek, müvekkili ... için 10.000.- TL bakıcı ücreti ve iş görmezlik tazminatı, 60.000.- TL manevi tazminat; müvekkili ... için 30.000.- TL manevi tazminat; müvekkili ... için 30.000.-TL manevi tazminat olmak üzere toplam 130.000.- TL tazminatın dava tarihinden itibaren avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
@@ -182,6 +202,8 @@ SONUÇ: Yukarıda(1) nolu bentte açıklanan nedenlerle davalının temyiz istem
 
 ## Yargıtay 4. HD 2022/5582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785798300)
+
 Davacı vekili, ... Sigorta A.Ş. ile davacı ... arasında ... Sağlık Sigortası poliçesi düzenlendiğini, sigortalı ...’nın 16/04/2018 tarihinde ameliyat olduğunu, hastane tarafından 67.882,00 TL fatura düzenlendiğini ve fatura bedelinin davacı tarafından ödendikten sonra davalı ... şirketinden talep edildiğini ancak davalı ... şirketince “doğumsal anomali ve hastalıkların teşhis, tedavi ve kontrol giderlerinin teminat dışı” olduğu gerekçesi ile ödemenin yapılmadığını, bu nedenle 67.882,00 TL’nin ödeme tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili başvurunun reddini savunmuştur.
@@ -195,6 +217,8 @@ Dosya kapsamından davacının poliçe tanzim tarihinden önce 23/11/2017 tarihi
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazların kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/4911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810877500)
 
 Davacı vekili, ... Sigorta A.Ş. ile davacı ... arasında Modüler Sağlık Sigortası poliçesi düzenlendiğini, sigortalı ...’nun 12/09/2017 tarihinde ameliyat olduğunu, hastane tarafından 73.178,83 TL fatura düzenlendiğini ve fatura bedelinin davacı tarafından ödendikten sonra davalı ... şirketinden talep edildiğini ancak davalı ... şirketince “doğumsal anomali ve hastalıkların teşhis, tedavi ve kontrol giderlerinin teminat dışı” olduğu gerekçesi ile ödemenin yapılmadığını, bu nedenle 73.178,83 TL’nin ödeme tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -210,6 +234,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 3. HD 2022/4848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792266400)
+
 İlk derece Mahkemesince; ‘...ilk ameliyat sırasında davacının ince bağırsağının delindiğinin tespit edildiği, ancak bağırsak perforasyonlarının (İnce bağırsak delinmesi) bu tür ameliyatlardan sonra ortaya çıkabilen herhangi bir tıbbi kusur ya da ihmale izafe edilemeyen komplikasyon olarak nitelendirildiği, davalı doktor tarafından gerekli tetkik ve cerrahi konsültasyon yaptıktan sonra bir üst merkeze sevk işlemini gerçekleştirdiği....İstanbul Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulu'nun 15/04/2016 tarih ve 2016/4532-371 sayılı raporunda anlaşılmış ...‘olduğu gerekçesiyle davanın reddine karar verilmiş, karara karşı davacı tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -221,6 +247,8 @@ operasyonlar yapılabileceği, bu amaçla ilgili hekimin gerekli tetkik ve cerra
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/3191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774222200)
 
 Davalılar, davanın reddini dilemişlerdir.
 

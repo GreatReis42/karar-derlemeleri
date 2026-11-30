@@ -199,7 +199,7 @@ Bu durumda davalılar Nazire ve İzzet'in fesih davası ile ilgili yargılama gi
 
 Değinilen yönler dikkate alınmaksızın vekâlet ücreti ve diğer yargılama giderleri konusunda hatalı şekilde hüküm kurulması bozma nedenidir.
 
-SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalılar Nazire Sezgin ve ... yararına BOZULMASINA …
+SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalılar ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/4807 K.
 

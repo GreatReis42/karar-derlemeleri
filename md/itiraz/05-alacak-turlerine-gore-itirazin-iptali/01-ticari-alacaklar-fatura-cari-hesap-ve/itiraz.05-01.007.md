@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2016/4733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192194600)
+
 Alacaklı tarafından borçlu aleyhine genel haciz yoluyla ilamsız icra takibine başlandığı, borçlunun süresinde itirazı üzerine takibin durdurulmasına karar verildiği, alacaklı tarafından takibin devamı amacıyla genel mahkemede itirazın iptali davası açıldığı, . Asliye Ticaret Mahkemesi'nin 25.02.2014 tarih ve 2011/520 E., 2014/49 K. sayılı kararıyla davanın kısmen kabulüne, takip dosyasında itiraza konu asıl alacağın 66.993,37 TL'lik kısmına yönelik itirazın iptaline, fazlaya ilişkin istemin reddine, itirazın iptaline karar verilen 66.933,37 TL asıl alacak üzerinden borçlu aleyhine %40 icra inkar tazminatına hükmedildiği, tarafların kararı temyiz etmesi üzerine, Yargıtay 19.
 Hukuk Dairesi'nin 23.12.2014 tarih ve 2014/13728 E., 2014/18604 K. sayılı ilamı ile alacaklının temyizinin, faturalarda gösterilen hizmetlerin ifa edildiğinin ayrıca borçlu tarafından ispat edilmesinin gerektiği ve ispat yükünün borçluda olduğu, borçlunun delillerinin sorulup sonucuna göre bir karar verilmesi gerektiği yönünden, borçlunun temyizinin de mahkemece takip talebindeki yıllık %16 faiz oranını aşmayacak şekilde avans faizine hükmedilmesi gerekirken, %16 oranındaki faizin tahsiline yönelik icra takibinin devamına karar verilmesinin yerinde olmadığı gerekçesi ile kısmen kabulüne karar verildiği ve kararın bozulduğu anlaşılmaktadır.
 
@@ -32,6 +34,8 @@ Kararın bozulması sonrası icra dairesince 06.03.2015 tarihli dosya hesabı ç
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/3687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211752800)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -45,6 +49,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/3214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230578200)
+
 Davacı vekili birleşen davada, dava konusu takip dosyasına dayanak 4 adet teslim fişindeki imzanın davalının murisi ...'a ait olmadığını, murisin ....nin %50 oranında ortağı olduğunu, teslim fişlerinde teslim alan kısmında “...” yazdığını, murisin karşı tarafa borcu olmadığını ileri sürerek davacının icra takip dosyasında ve başka borcunun bulunmadığının tespitine, takibin iptaline, %40 kötü niyet tazminatına karar verilmesini istemiştir.
 
 Mahkemece yapılan yargılamada toplanan delillere ve benimsenen bilirkişi raporuna göre; icra takibine konu mal teslim fişlerinin ... adına tanzim edildiği, teslim alan kısmında sadece imza bulunduğu, davacının ticari defterlerinde ... adına bir kaydın bulunmadığı ancak ....den 31.12.2012 tarihi itibariyle 501,69 TL alacaklı olduğunun tespit edildiği, bu durumun da davacının ... ile ticari ilişkisinin bulunduğunu gösterdiği, davacının anılan şirketten alacağını tahsil edebileceği, davalılara husumet yöneltilemeyeceği gerekçesiyle davanın husumet yönünden reddine karar verilmiş, hüküm asıl davada davacı-birleşen davada davalı vekilince temyiz edilmiştir.
@@ -54,6 +60,8 @@ Dava konusu icra takibine itiraz üzerine alacaklı-davacı tarafından itirazı
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/3019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231084100)
 
 Davacı vekili, müvekkilinin faturaya dayalı alacağının tahsili amacıyla başlatılan icra takibinin davalının itiraz etmesi üzerine durduğunu ileri sürerek itirazın iptaline ve davalı hakkında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -67,11 +75,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle mahkeme kararının davalı yararına BO
 
 ## Yargıtay 20. HD 2016/2759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162770300)
+
 …
 
 .... 2. Sulh Hukuk Mahkemesi ise itirazın iptali istenen icra takibine konu alacak faturaya dayandığından, kira ilişkisine dayanmayan davanın çözümünde, 6102 sayılı Türk Ticaret Kanununun 21. ve devamı maddelerinde düzenlenen fatura hükümlerinin tartışılması gerektiği, uyuşmazlığın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 19. HD 2016/1263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215252000)
 
 Davacı vekili, müvekkili tarafından davalı aleyhine faturaya dayalı olarak başlatılan icra takibinin davalının itirazı sonucu durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -84,6 +96,8 @@ Mahkemece benimsenen bilirkişi raporuna göre, taraflar arasındaki ticari ili�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/37722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179970000)
 
 Davacı, dava konusu araçların yetkili satıcısı olduğunu, davalıların murisine araç sattığını, araca davalı tarafın talebi ile 1 adet navigasyon ve 1 adet basamak demiri takıldığını, araç için ayrı, bu ek parçalarla ilgili ayrı fatura düzenlendiğini ve davalı tarafa teslim edildiğini, muris adına işlem yapılsada aracı alanın esasında davalı ... olduğunu, bu faturalardan doğan bir kısım alacağın ödenmemesi nedeniyle davalılar aleyhine icra takibi başlatıldığını ancak haksız itiraz edildiğini ileri sürerek itirazın iptaline ve %40 icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -100,6 +114,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle kararın davalılar yara
 
 ## Yargıtay 19. HD 2015/17477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195076000)
+
 Davacı vekili, müvekkilinin su üretimi ve satışıyla iştigal ettiğini, davalının da sözleşmeli bayisi olduğunu, bu ticari faaliyet kapsamında üretimi yapılan suyu satın aldığını, müvekkilinin satış işlemi sonunda mal bedeline ilişkin toplam 12.344,97 TL bedelli faturalar düzenleyerek davalıya teslim ettiğini, ancak fatura bedellerinin ödenmediğini, bunun üzerine davalı aleyhine icra takibi başlatıldığını, davalının haksız itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptaline ve davalı aleyhine %40'tan aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin ticari faaliyeti süresince davacıdan aldığı malların bedelini ödediğini, davacının faturalandırarak müvekkiline teslim edilmeyen mallara ilişkin bedellerin de haksız olarak tahsilinin talep edildiğini, müvekkilinin ileride mal almak amacıyla davacıya avans ödemeleri yaptığını, bu durum göz önüne alındığında müvekkilinin alacaklı olduğunu savunarak davanın reddini istemiştir.
@@ -114,6 +130,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin ötek
 
 ## Yargıtay 19. HD 2015/17371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193739400)
+
 Davalı şirket yetkilisi, davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere ve bilirkişi raporlarına göre, dosya kapsamında mutabakat yazısını gönderen....’ın davacı şirket yetkilisi olmadığı anlaşılmakla bu mutabakatın davacı açısından bağlayıcılığı olmadığı, tarafların ticari kayıtlarının incelenmesi sonucu davalı defterlerinin usulsüz tutulduğu, kendi defterlerine göre davalının davacıya 4.525,45 TL borçlu olduğu, davacının usulüne uygun tutulmuş ticari defterlerine göre davalıdan 13.801,16 TL alacaklı olduğu ve davalı tarafından bildirilen tüm çek ve havalelerin davacı defterlerinde kayıtlı olduğu, davalı defterlerinde olup, davacı defterlerinde bulunmayan 5.720 TL’lik çekin davalı tarafından bildirilen ve davacıya verildiği iddia edilen çekler arasında olmadığı, davalının ticari ilişkiye ve mal teslimine itirazının bulunmadığı, dolayısıyla davacının davalıdan 13.801,16 TL alacaklı olduğu gerekçesiyle davanın kısmen kabulüne, davalının....13.
@@ -126,6 +144,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/14448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191688300)
+
 Davalı asil, malların teslim alınmadığını, faturadaki imzaların kendisine ait olmadığını savunarak davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere ve davacının usulüne uygun tutulan ticari defterlerine göre, davacının alacaklı olduğu gerekçesiyle davanın kabulüne ve icra inkar tazminatına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -136,6 +156,8 @@ Mahkemece irsaliyeli faturalardaki teslim alan imzalarının davalı yada çalı
 SONUÇ: Yukarıda açıklanan nedenler hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/13518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199742600)
 
 Davacı vekili, müvekkilinin davalıya faturalı malları satıp teslim ettiğini, davalının bedellerin tümünü ödemediğini, fatura alacağının tahsili için takip yapıldığını, borçlunun itirazı üzerine takibin durduğunu ileri sürerek, davalının itirazının iptaline, %40'dan aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -149,6 +171,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/6936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191396400)
+
 Davacı vekili, müvekkili tarafından davalıya mal satılıp teslim edildiğini, karşılığında düzenlenen faturadan kaynaklı alacağın ödenmediğini, alacağın tahsili için davalı aleyhine başlatılan icra takibinin borca itiraz sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -160,6 +184,8 @@ Mahkemece yapılan yargılama ve alınan bilirkişi raporu sonucunda, dava konus
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2015/6191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196260900)
 
 Dava, itirazın iptali ve icra inkar tazminatı isteklerine ilişkindir.
 
@@ -173,6 +199,8 @@ Somut olayda; işin esası hakkındaki uyuşmazlık, kredi kartından kaynaklana
 
 ## Yargıtay 19. HD 2015/2144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396973500)
+
 Davalı vekili, müvekkili şirket hakkında iflasın ertelenmesi talebiyle dava açıldığını, bu davanın bekletici mesele yapılması gerektiği gibi esas yönünden de davanın reddini savunmuştur.
 
 Mahkemece, davalı hakkındaki iflasın ertelenmesi davasının itirazın iptali davasının görülmesine ve sonuçlandırılmasına engel oluşturmadığı gibi öte yandan benimsenen bilirkişi raporu doğrultusunda davacı yanca alacak iddiasının kanıtlandığı gerekçesiyle davanın kısmen kabulüne, iflasın ertelenmesi kararına bağlı sürecin kendi mecrasında gözetilmek suretiyle buna göre davalı itirazının kısmen iptaliyle, takibin 50.533 Euro asıl alacak miktarı üzerinden takip tarihinden itibaren işleyecek ticari avans faiziyle devamına, % 40 oranındaki 44.007 TL.icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiş, hükmü temyiz eden davalı vekilince temyiz harcının eksik yatırılması üzerine usulüne uygun şekilde düzenlenen muhtıra tebliğine rağmen belirtilen harç eksikliğinin ikmal edilmemesi neticesinde yerel mahkemece 10.03.2014 tarihinde verilen ek karar ile davalı vekilinin temyiz yoluna başvurmaktan vazgeçmiş sayılmasına hükmedilmiş, bu ek karar taraf vekillerine tebliğ edilmesine rağmen temyiz olmamıştır.
@@ -183,14 +211,18 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 6. HD 2015/2111 K.
 
-Davada dayanılan ve hükme esas alınan 01.01.2002 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı ile kiraya veren Saim Dolar arasında geçmiş dönem kira borçlarının tasfiyesine ilişkin olarak düzenlenen 03.01.2002 tarihli tediye makbuzunda, ayrıca kiracı davacı şirket tarafından 85.000 Dolar güvence parası verildiği yazılmıştır. İcra mahkemesince kiralananın tahliyesine dair verilen kararın icraen infazı sırasında kiralananın anahtarları davacı kiracı tarafından 13.05.2008 tarihinde icra dosyasına teslim edilmiş, kiraya verenler vekilince de 16.05.2008 tarihinde teslim alınmıştır. Bundan sonra davacı, Sarıyer İcra Müdürlüğü'nün 2008 / 2816 sayılı dosyasında 20.06.2008 tarihinde ve Sarıyer İcra Müdürlüğü'nün 2009 / 774 sayılı dosyasında 12.03.2009 tarihinde davalılar hakkında başlattığı icra takipleri ile, 85.000 Dolar güvence parasının tahsilini talep etmiştir. Davalıların yasal süresi içinde sahte belgeye dayalı olarak yapılan icra takibi dolayısıyla davacı kiracıya borçları olmadığından söz ederek itirazda bulunmaları üzerine, işbu itirazın iptali davaları açılmıştır.
-Mahkemece yapılan yargılama sonucu, Adli Tıp Kurumu'nca icra takibinde dayanılan tediye belgesindeki imzanın kiraya veren Saim Dolar'a ait olduğunun ve güvence parasının ödendiğine ilişkin ibarenin belgeye sonradan eklendiğine dair yeterli bulgu saptanamadığının belirtilmesi nedeniyle, birleşen davanın derdestlik nedeniyle açılmamış sayılmasına, asıl davanın kabulüne karar verilmiştir. Bu karar Dairemizin 20.11.2012 gün ve 2012 / 11822 Esas, 2012 / 15089 Karar sayılı ilamı ile, Adli Tıp Kurumu raporunda belgeye güvence parasının ödendiğine ilişkin ibarenin sonradan eklendiğine dair yeterli bulgu bulunmamakla birlikte, tediye makbuzunun diğer nüshasını içerir dip koçanının gönderilmesi halinde karşılaştırmalı inceleme yapılarak yeniden rapor düzenlenebileceğinin açıklanması karşısında bu konuda araştırma yapılmasına ve davacı kiracı tacir olduğundan ticari defterlerinin incelenerek sonucuna göre bir karar verilmesine işaretle bozulmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146605700)
+
+Davada dayanılan ve hükme esas alınan 01.01.2002 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı ile kiraya veren ... arasında geçmiş dönem kira borçlarının tasfiyesine ilişkin olarak düzenlenen 03.01.2002 tarihli tediye makbuzunda, ayrıca kiracı davacı şirket tarafından 85.000 Dolar güvence parası verildiği yazılmıştır. İcra mahkemesince kiralananın tahliyesine dair verilen kararın icraen infazı sırasında kiralananın anahtarları davacı kiracı tarafından 13.05.2008 tarihinde icra dosyasına teslim edilmiş, kiraya verenler vekilince de 16.05.2008 tarihinde teslim alınmıştır. Bundan sonra davacı, Sarıyer İcra Müdürlüğü'nün 2008 / 2816 sayılı dosyasında 20.06.2008 tarihinde ve Sarıyer İcra Müdürlüğü'nün 2009 / 774 sayılı dosyasında 12.03.2009 tarihinde davalılar hakkında başlattığı icra takipleri ile, 85.000 Dolar güvence parasının tahsilini talep etmiştir. Davalıların yasal süresi içinde sahte belgeye dayalı olarak yapılan icra takibi dolayısıyla davacı kiracıya borçları olmadığından söz ederek itirazda bulunmaları üzerine, işbu itirazın iptali davaları açılmıştır.
+Mahkemece yapılan yargılama sonucu, Adli Tıp Kurumu'nca icra takibinde dayanılan tediye belgesindeki imzanın kiraya veren ...'a ait olduğunun ve güvence parasının ödendiğine ilişkin ibarenin belgeye sonradan eklendiğine dair yeterli bulgu saptanamadığının belirtilmesi nedeniyle, birleşen davanın derdestlik nedeniyle açılmamış sayılmasına, asıl davanın kabulüne karar verilmiştir. Bu karar Dairemizin 20.11.2012 gün ve 2012 / 11822 Esas, 2012 / 15089 Karar sayılı ilamı ile, Adli Tıp Kurumu raporunda belgeye güvence parasının ödendiğine ilişkin ibarenin sonradan eklendiğine dair yeterli bulgu bulunmamakla birlikte, tediye makbuzunun diğer nüshasını içerir dip koçanının gönderilmesi halinde karşılaştırmalı inceleme yapılarak yeniden rapor düzenlenebileceğinin açıklanması karşısında bu konuda araştırma yapılmasına ve davacı kiracı tacir olduğundan ticari defterlerinin incelenerek sonucuna göre bir karar verilmesine işaretle bozulmuştur.
 Bozma sonrasında her iki taraf vekili, tediye makbuzunun diğer nüshasının ve dip koçanının kendilerinde olmadığını beyan etmişler, ayrıca davacı vekili 13.05.2014 tarihli oturumda söz konusu belgenin davacının ticari defterlerinde yer almadığını belirtmiştir. 6100 Sayılı HMK'nun 222/5.maddesi hükmü gereği taraflardan biri tacir olmasa dahi, tacir olan diğer tarafın ticari defterlerindeki kayıtlarını kabul ettiğini belirtir, ancak karşı taraf defterlerini ibrazdan kaçınırsa, ibrazı talep eden taraf iddiasını ispat etmiş sayılır. Davalılar vekili de, delil listesinde delil olarak davacı kiracı şirketin ticari defterlerine dayanmış, davacı vekili ise, bu defterleri ibraz etmediği gibi, yargılama sırasında tediye makbuzunun kayıtlarda yer almadığını ikrar etmiştir. İcra takibi sırasında ve davada, varlığı ve geçerliliği itiraza uğrayan 85.000 Dolar gibi yüksek bedelli güvence parasının ödendiğine ilişkin tediye makbuzunun gelir ve giderlerini ticari defterlerinde göstermek zorunda olan davacı kiracı şirketin kayıtlarında bulunmaması düşünülemez.
 Var olan duruma göre, davacı kiracı takip konusu yaptığı güvence parasını ödediğini kanıtlayamadığından mahkemece davanın reddine karar verilmesine gerekirken, yazılı şekilde hüküm kurulması doğu görülmediğinden hükmün bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve bozma sebebine göre davacı vekilinin temyiz itirazlarının bu aşamada incelenmesine yer olmadığına …
 
 ## Yargıtay 19. HD 2015/1841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396610800)
 
 Davalı vekili, müvekkilinin ikametgahının .../.... olup, takibin ve davanın yetkili mahkemede açılmadığını, icra takibine konu edilen faturalar nedeniyle müvekkilinin davacıya borcu bulunmadığını bildirerek davanın reddini istemiştir.
 
@@ -203,6 +235,8 @@ Mahkemece, toplanan delillere ve bilirkişi raporlarına göre, davacı tarafın
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin yetkiye yönelik temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/19953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102231800)
 
 Davacı vekili, müvekkili şirketin, davalı şirkete taşıma hizmeti sunduğunu, taşıma hizmeti karşılığında davalı şirket adına fatura düzenlendiğini, faturaların davalıya kaşe ve imza karşılığında teslim edildiğini, ancak bedelinin tahsil edilemediğini, fatura bedellerinin ödenmesi için davalı borçluya ihtarname keşide edildiğini, ödeme yapılmaması üzerine borçlu şirket aleyhine ilamsız icra takibi yapıldığını, borçlunun yasal süre içinde borca ve ferilerine itiraz ettiğini, takibin durduğunu ileri sürerek fazlaya ilişkin her türlü hak ve alacaklarına ilişkin dava ve talep hakları saklı kalmak kaydı ile Şişli 2. İcra Müdürlüğü'nün 2010/29463 esas sayılı dosyası ile başlatılan takibe davalının yapmış olduğu haksız ve kötü niyetli itirazın iptali ile takibin devamına, müvekkili lehine % 40'tan aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -221,6 +255,8 @@ Kabule göre de, taşıma ücretinin likit olması karşısında itirazın iptal
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün davalı yararına BOZULMASINA; (3) nolu bentte açıklanan nedenlerle kabule göre …
 
 ## Yargıtay 17. HD 2014/19145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380260100)
 
 Dava, itirazın iptali istemine ilişkindir.
 

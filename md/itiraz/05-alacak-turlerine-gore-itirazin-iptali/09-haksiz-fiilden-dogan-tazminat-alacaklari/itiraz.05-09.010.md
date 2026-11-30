@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200884300)
+
 Davacı vekili dava dilekçesinde; 21.07.2006 tarihinde, davacı tarafından zorunlu mali mesuliyet sigortası ile sigortalı, davalıya ait aracın, sürücü belgesi bulunmayan ... sevk ve idaresinde iken devrilmesi sonucunda, sigortalı araç sürücüsünün vefat ettiğini, vefat nedeniyle yakınlarına Alaçam Asliye Hukuk Mahkemesinin 2018/341 E. 2020/84 K. dosyasına istinaden, ferileri ile birlikte 85.731,68 TL ödemede bulunduklarını, araç sürücüsünün sürücü belgesi bulunmaması nedeniyle, sigortalısına rücu hakkı bulunduğunu, bu nedenle Ankara 4. İcra Müdürlüğünün 2020/8227 E. dosyasında davalı hakkında icra takibinde bulduklarını, davalının haksız olarak takibe itiraz ettiğini belirterek fazlaya ilişkin haklarını saklı tutarak, icra takibinin 1.000,00 TL’lik kısım yönünden iptalini istemiş, davacı vekili 04.04.2022 tarihli ıslah dilekçesi ile davasını 87.601,78 TL olarak ıslah etmiştir.
 
 Davalı vekili cevap dilekçesinde; davacı sigorta şirketince aracın sigortalandığını ve aracın işleteni olan şahsın ailesine tazminat ödendiği görülmekle, sigortalı aracın karıştığı trafik kazası sonucu vefat eden için ödenen bedelin aracın ehliyetsiz sürücüye kullandırıldığı iddiası ile sigorta ettiren olarak görünen davalıdan rücuen tahsilini talep ettiğinin anlaşıldığını, davalının babasının kaza yapan traktörü 1987-1988 yılında haricen sattığını, kazanın gerçekleştiği tarih öncesinde ve sonrasında araç hakkında hiçbir şekilde bilgisi olmayan davalı ... adına sigorta ettirildiğini, davalının bu sigorta sözleşmesinde taraf olmadığını, davalının bilgisi ve haberi dışında hukuka aykırı olarak düzenlenen sigorta sözleşmesinin hükümsüz olduğunu, araçtan haberi dahi olmayan davalının sigorta sözleşmesi yapmadığını, tarafı olmadığı, bu sözleşme nedeniyle sorumlu tutulamayacağını, yine ... vefat ettikten sonra 24.12.2004 tarihinde vefat etmiş şahıs adına ...
@@ -36,9 +38,13 @@ Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddes
 
 ## Adana BAM 17. HD 2026/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196462300)
+
 Taraflar arasında abonelik sözleşmesinin bulunmaması nedeni ile davacının gecikme zammı isteminde bulunamayacağı ancak kaçak elektrik tespit tutanağının davalı şirket adına olduğu gözetilerek asıl alacağa ticari faiz işletilmesi gerekeceği, dairemizce yapılan hesaplama uyarınca haksız fiil tarihi ile icra takip tarihi arasındaki dönem için işlemiş faizin 2.375,31 TL olduğunun tespit edildiği, tüm bu açıklamalar neticesinde; davacının davalıdan 51.683,29 TL asıl alacak, 2.375,31 TL işlemiş faiz, 427,55 TL KDV olmak üzere toplam 54.486,15 TL alacağı olduğu gözetilerek bu miktar uyarınca davanın kısmen kabulüne karar verilmesi gerekirken aksi yönde verilen kararın usul ve esas bakımından hukuka aykırı olduğu anlaşıldığından davalı vekilinin istinaf başvurusunun bu yönü ile kabulüne karar verilmiştir.
 
 ## İzmir BAM 17. HD 2026/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206119200)
 
 Somut olayda; davacı taşıyıcının, davalı taşıtan satıcı sigortalı şirkete karşı, taşıma sırasında gerçekleşen tek taraflı trafik kazası nedeniyle taşıdığı yükte meydana gelen hasar zararının nakliyat sigorta poliçesi kapsamında, dava dışı sigortacı .... A.Ş. tarafından davalı sigortalısına ödenmesi üzerine, ödenen hasar bedelinin zarar sorumlusu olarak kendisinden rücuen tahsili için dava dışı sigorta şirketi tarafından yapılan icra takibine konu borç nedeniyle, davalı taşıtan sigortalıya karşı borçlu olmadığının tespiti ve icra takibinin kesinleşmesi nedeniyle dava sırasında ödeme yapılması halinde ödenecek tutarın istirdadı için eldeki davayı açtığı, davalı taşıtan-sigortalı şirketin, menfi tespite konu icra takibinde alacaklı sıfatının bulunmadığı, İİK’nun 72.
 Maddesi uyarınca icra takibinin tarafı olmayan davalı şirketin eldeki menfi tespit davası yönünden pasif husumet ehliyeti bulunmadığı gibi söz konusu taşıtan sigortalı şirketin hasar zararı, dava dışı ve icra takibinde alacaklı sıfatını haiz sigorta şirketi tarafından karşılandığından ve davalı taşıyıcıya zararın karşılanması yönünde davalının bir ihbarı, ihtarı veya müraacatı da bulunmadığından bu aşamada menfi tespit davası açılmasında hukuki bir yararının da olmadığı, davacı taşıyıcı, mahkememizin 2016/164 Esas, 2018/335 karar sayılı dosyasında verilen kararın, İzmir Bölge Adliye Mahkemesi 17.
@@ -50,6 +56,8 @@ HD’nin 2018/1750 esas, 2021/297 karar sayılı 25.02.2021 tarihli kesin karar�
 
 ## İstanbul BAM 3. HD 2026/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192989900)
+
 Davalı vekili cevap dilekçesinde; davalı müvekkili şirket tarafından gerçekleştirilen Kaçak Elektrik Tespit ve Tahakkukunun mevzuata uygun olduğunu, davalı müvekkil şirket personellerince, ... hizmet numaralı adreste, 27/04/2023 tarihinde yapılan kontrolde, dağıtım sistemine müdahale ederek ayrı bir hat çekmek sureti ile elektrik enerjisi tüketildiğinin tespiti üzerine, iş bu tüketimin, zabıt tarihinde cari olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 42/1-b maddesi kapsamında olduğunun kabulü ile dava konusu, 20/03/2023 tarihli ve... seri nolu kaçak elektrik tespit tutanağı tanzim edildiğini, ...... seri nolu tutanağa istinaden, davalı müvekkili şirket tarafından, zabıt tarihinde cari olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 43/1, 44/3 ve 45/1-b., 45/1-ç.3ç maddeleri ışığında tespit edilen (29/10/2022-27/04/2023=180 gün; 180 gün x 32,78 kw x 8h üzerinden) 47203 kwh kaçak elektrik tüketim miktarı karşılığı olarak zabıt tarihinde cari olan Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğinin 46/1-3.
 
 …
@@ -57,6 +65,8 @@ Davalı vekili cevap dilekçesinde; davalı müvekkili şirket tarafından gerç
 Bu doğrultuda, 08/05/2023 son ödeme tarihli 174.753,28 TL bedelli faturanın 152.915,59 TL, 08/05/2023 son ödeme tarihli 349.040,66 TL bedelli faturanın 294.772,30 TL olması gerektiği tespit edilmekle, asıl davada davacının 08/05/2023 son ödeme tarihli fatura yönünden 21.837,66 TL, 08/05/2023 son ödeme tarihli fatura yönünden 54.268,36 TL, toplam 76.106,02 TL hakkında davalı ...'a borçlu olmadığı ,ayrıca birleşen davada ise, davacı ... tarafından davalı hakkında İstanbul ........ İcra Müdürlüğünün ... Esas sayılı dosyası yönünden davalının takibe itirazının kısmen iptali ile takibin 447.687,89-TL asıl alacak, 3.691,89-TL gecikme faizi ve 664,54-TL faizin KDV'si olmak üzere toplam 452.044,32-TL üzerinden ticari faiz ve faizin KDV si ele devamı gerektiğinden,ayrıca haksız fiil niteliğindeki kaçak ... kullanımının faturasının likit olmadığı ,icra inkar tazminatı koşulları ve kötüniyet tazminatı koşullarının oluşmadığı anlaşılmakla,mahkemenin asıl ve birleşen davadaki kararı usul ve hukuka uygun bulunmuştur.
 
 ## Adana BAM 9. HD 2026/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197192200)
 
 Davalı cevap dilekçesinde özetle; olay tarihinde kazaya karışan ... plaka sayılı aracın adına kayıtlı olduğunu, aracın Tarsus civarında otobanda iş kazası yaptığını, aracın yanına gittiğinde kartonların kolisiyle birlikte yolun sağına yattığını gördüğünü, kartonların hiçbir şekilde zarar görmediğini, ne yapacaklarını düşündükleri sırada ... Lojistik şirketi çalışanlarının yanlarına geldiğini, malın zarar görmediğini söylediklerini, yağış ihtimalinden dolayı malın Erdemli'ye gitmesi gerektiğini söylemeleri üzerine hemen tenteli araç bularak aracı Erdemli'deki firmaya gönderdiğini, araç Erdemli'ye gitmeden şoförünün aradığını ve ...
 
@@ -72,6 +82,8 @@ Bununla birlikte dava itirazın iptali istemine ilişkin olup, mahkemece itiraz�
 
 ## Ankara BAM 26. HD 2026/356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199356900)
+
 Davalı ... Sigorta Anonim Şirketi vekili, ... plakalı aracın davalı sigorta şirketi nezdinde 01.04.2018-01.04.2019 tarihleri arasında ihtiyari mali mesuliyet teminatını havi genişletilmiş kasko sigorta poliçesi ile sigortalı olduğunu, sigortalı araç sürücüsü ...'ün kazanın meydana geldiği anda 1.63 promil alkollü olması ve ehliyetinin bulunmaması sebebiyle davalı sigorta şirketinin sorumluluğunun bulunmadığını, kabul anlamına gelmemek kaydıyla davalı şirketin sorumluluğunun poliçe limiti olan 50.000,00TL ile sınırlı olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -80,6 +92,8 @@ Somut olayda, davanın kısmen kabulü ile, tahsilde tekerrür teşkil etmemek k
 Sigorta Anonim Şirketinin Zorunlu trafik sigortası kapsamında hüküm altına alınan 182.309,64-TL hasar tazminatı ve 120.000,00-TL araç değer kaybı ile poliçe limiti dahilinde sınırlı sorumlu olmak kaydıyla) (davalı ... Sigorta A.Ş. Poliçe limiti dahilinde işbu karar ile hüküm altına alınan araç hasar tazminatı ve değer kaybı ile araç mahrumiyet bedelinden sorumlu olmak kaydıyla) karar verilmiş, dosyada sadece davalı sigorta şirketlerinin davalı olması ve sorumluluklarının poliçe limiti ile sınırlı olmasına rağmen hem poliçe limiti ile sınırlı hemde tazminatın tamamından sorumlu olacak şekilde denetim ve infazda tereddüt yaratacak şekilde hüküm kurulduğu gibi gerekçe ile hüküm arasında çelişki de bulunduğundan HMK'nın 297/2 ve 298/2. maddesindeki aykırı şekilde kurulan hükmün kaldırılmasına karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2026/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198870400)
 
 Davalı vekili cevap dilekçesinde; huzurdaki davada ispat yükünün davacıda olduğunu, yangın sigortalı işyerinde meydana geldiğinden işyerinin elektrik tesisatına ilişkin hususların tespitinin gerekli ve zorunlu olduğunu, hasar fotoğraflarından işyeri elektrik tesisatının hasarlı olduğunun anlaşıldığını, elektrik tesisatının yönetmeliğe uygunluğu ve kaçak akım rölesi bulunup bulunmadığı dahi belli değil iken müvekkiline kusur atfedilemeyeceğini, müvekkilinin dondurma ve buzkrem ürünlerinin satışı ile iştigal ettiğini ve bir derin dondurucu üreticisinden dolapları satın alarak satış noktalarına ariyeten bıraktığını, dondurma dolabının üretimden kaynaklı ayıplı olduğunun davacı tarafından ispatının zorunlu olduğunu, ancak bu iddianın da gerçeklikten uzak olduğunu, zira dolabın hiçbir arızası olmadan uzun süre sigortalının marketinde çalışır vaziyette bulunduğunu, davacının gerçek zararı ispatla yükümlü olduğunu, yangının dolaptan kaynaklandığına ilişkin maddi bulguya dayalı bir tespitin bulunmadığını, yangının çıkış nedeninin kesin olarak belirlenebilmesi için iş yeri elektrik tesisatının Elektrik İç Tesisleri Yönetmeliğine uygun olması yasal bir zorunluluk olduğunu, oysa itfaiye
 raporu, ekspertiz raporu ve davacı tarafından aldırılan tespit raporunda bu yöne ilişkin bir tespit ve değerlendirme olmadığını dava konusu olayda müvekkiline yüklenebilecek herhangi bir kusur bulunmadığını belirterek davanın reddine karar verilmesini savunmuştur.
@@ -99,6 +113,8 @@ bakımdan, haksız fiilin hukuka aykırılık unsurunun davalı bakımından ger
 
 ## İstanbul BAM 14. HD 2026/342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199059000)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili ile davalı...arasında Atatürk Hava Limanı sınırları içerisindeki apronda bulunan ... A.Ş.'ye e ait binaların yıkılmasın ve yıkımdan çıkan her türlü malzemenin havalimanı dışına taşınması işi için 01.07.2014 tarihinde sözleşme imzalandığını, ancak davalının sözleşme konusu işi tamamlamadığını, bu durumun Bakırköy 6.Sulh Hukuk Mahkemesinin 2014/165 D.İş dosyası ile tespit edildiği, davalının takip konusu edilen ... No.lu 45.135,00 TL tutarlı ve sözleşme ihlalinden kaynaklı faturayı ödemediğini, 45.130,00 TL alacağın tahsili amacıyla Bakırköy 9.
 
 …
@@ -116,6 +132,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## İzmir BAM 11. HD 2026/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196442500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı şirkete ait araç sürücüsü dava dışı ....'ün KTK'nın 84- e, f ve j maddelerini ihlal etmesi nedeniyle kazanın meydana gelmesinde tam kusurlu olduğu, sigortalı .... plakalı araçta 20.459,88 TL hazar oluştuğu gerekçesiyle davanın kabulü ile, davalının icra takibine itirazının iptaline, takibin aynen devamına, davacı tarafın icra inkar tazminatı talebinin kabulü ile, asıl alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -127,6 +145,8 @@ GEREKÇE : Dava, davacı kasko sigortacısı tarafından trafik kazası nedeniyl
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199756800)
 
 Davacı vekili dava dilekçesinde özetle; davacı şirketin ... plakalı 2015 model ... kamyonetin maliki olduğunu, davacının söz konusu aracını, 26230719 poliçe numarası ile, 05.05.2015 tarihinde ... Bankası ... Şubesinin acentası aracılığı ile, ...
 
@@ -182,6 +202,8 @@ Davalı ... Sigorta A.Ş .vekilinin tüm istinaf nedenleri yerinde görülmediğ
 
 ## İzmir BAM 11. HD 2026/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195381400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, dava konusu kazanın ölümlü ve yaralamalı trafik kazası olduğu, mahkemece alınan kusur raporuna göre ..... plakalı çekicinin sürücüsü olan ....'ın 298 SK madde 52/b gereğince sürücülerin hızlarını aracın yük ve teknik özelliğine, görüş, yol, hava ve trafik durumunun getirdiği şartlara uydurma kuralına ve aynı kanun madde 84/c gereğince ikiden fazla şeritli yollarda karşı yönden gelen trafiğin kullandığı şerit veya yol bölümüne girmeme kuralına aykırı davranmış olması nedeniyle tam kusurlu olduğu, kazaya karışan .... ve .... plakalı araç sürücülerinin ise kusurlarının bulunmadığının belirlendiği, alınan trafik bilirkişisinin raporunun soruşturma dosyasında alınan rapor ile de uyumlu olduğu, kusur oranları bu şekilde belirlendikten sonra hasar tespiti için makine mühendisi bilirkişiden alınan rapora göre .... plakalı araçta meydana gelen hasarın 49.800 TL olacağının hesaplandığı, davacının davalı aleyhine başlatmış olduğu icra takibinde haklı olduğu bu itibarla itirazın iptaline karar verilmesi gerektiği gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -197,6 +219,8 @@ Toplanan tüm delillere, dosya içerisindeki bilgi ve belgelere, tarafların idd
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197945000)
 
 Davacı vekili dava dilekçesinde özetle; 25.09.2019 tarihinde davalı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı sürücü ...'ın sevk ve idaresindeki ... plaka sayılı araç ile davacılar murisi ...'a ait olan sürücü ...'ın sevk ve idaresindeki ... plaka sayılı aracın çarpışması sonucu davacılar murisine ait aracın hasarlandığını, dava konusu kazanın meydana gelmesinde davacılar murisinin aracını kullanan sürücünün herhangi bir kusuru bulunmadığını, dava konusu kaza sonrasında davacıların uğramış olduğu maddi zararın tazmini için davalı ... Sigorta AŞ'ye 05.03.2021 tarihinde başvurulmasına rağmen herhangi bir ödeme yapılmadığını, maddi zararların tespiti amacıyla Konya 1.
 

@@ -115,6 +115,8 @@ Davalı ... şirketi vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyar�
 
 ## İstanbul BAM 13. HD 2026/833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207079100)
+
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Dava dışı ... ile aralarındaki ticari ilişkiden kaynaklı olarak bir adet çek aldığını çekin cirosu ile tadavüle konulmadan ... firmasında kargo paketleri ile birlikte çalındığını bunun üzerine çekin iptali davası açılıp ödemeden men kararı alındığını, yargılama devam ederken çekin davalı ...tarafından .... İcra müdürlüğünün ... esas sayılı dosyasında icra takibinde konulduğunu, çekin üzerinde ...'nun cirosundan sonra davalı ... şti ve devamla davalı ... A.Ş.
 
 …
@@ -188,6 +190,8 @@ Asıl ve birleşen davada davalı ... vekilinin istinaf isteminin kısmen kabul�
 
 ## İstanbul BAM 12. HD 2026/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201786400)
+
 Dava, zayi nedeniyle çek iptali kararının iptali istemine ilişkindir.
 
 …
@@ -203,6 +207,8 @@ Başsavcılığının 2019/24876 sayılı soruşturma dosyası içeriğinden, da
 Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201637300)
 
 MAHKEME KARARI: İstanbul 3.Asliye Ticaret Mahkemesi 26/11/2025 tarihli 2024/25E. - 2025/1019 K. sayılı kararıyla; "...Toplanan deliller ve tüm dosya kapsamına göre; davacı tarafça İstanbul 20. İcra Müdürlüğü ... Esas Sayılı icra takip dosyasında takibe dayanak ... A.Ş Karabağlar/İzmir Şubesi'ne ait 12.04.2022 keşide tarihli ... Seri nolu 25.000-TL bedelli çekteki imzanın şirket yetkilisine ait olmadığı belirtilerek icra dosyasına yapılan ödemenin istirdadı talebiyle iş bu davanın açılmış olduğu anlaşılmıştır. İmza defi, kişisel defi niteliğinde değil, mutlak defi niteliğinde olduğundan herkese karşı ileri sürülebilecek bir defidir. Takibe ve alacağa dayanak çekteki imzanın davacı şirket yetkililerine ait olduğuna ilişkin ispat yükü alacaklı yana aittir.
 İstanbul Adli Tıp Kurumu Fizik İhtisas Kurulu'ndan alınan 02/07/2025 tarihli raporu ile dava konusu çekteki davacı yana ait olduğu belirtilen imzasının davacı şirket yetkilisine ait olmadığı tespit edildiğinden davacı yanca borçlu olunmayan bir miktara ilişkin ödeme yapıldığı ve davacı yan lehine istirdat koşullarının oluştuğu anlaşılmakla davanın kabulüne ve koşulları oluşmayan kötü niyet tazminatı talebinin reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.

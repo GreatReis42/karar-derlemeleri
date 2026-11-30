@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2021/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677657600)
+
 Davacı vekili, müvekkilinin kuru temizleme işi ile uğraştığını, davalı şirketin müvekkilinden almış olduğu hizmet karşılığında ödemesi gereken bedeli ödemediğini, bu nedenle müvekkilinin Bakırköy 14. İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında ilamsız takip başlattığını, davalı borçlunun borcun 4.045,10 TL'lik kısmını kabul edip kalan kısma itiraz ettiğini, müvekkilinin davalıya sunduğu hizmet karşılığında düzenlediği faturalara davalının itiraz etmediğini, davalının icra takibine itirazının haksız ve kötüniyetli olduğunu belirterek, davalının itirazının iptaline ve %20 oranında icra inkar tazminatına karar verilmesini talep etmiştir.Davalı, davaya cevap vermemiştir.
 
 …
@@ -39,6 +41,8 @@ BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ'nin 02/10/2018 tarih, 2017/536 Esas, 20
 
 ## Kayseri BAM 6. HD 2021/1538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680623500)
+
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE VERMİŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 …
@@ -51,6 +55,8 @@ Gerçekten de davalının iddia ettiği gibi 25/06/2019 tarihli ödeme ile borç
 Kayseri 1. Asliye Ticrat Mahkemesi 'nin 30/03/2021 tarih ve 2021/47 Esas 2021/358 Karar sayılı ilamına karşı davalının yaptığı istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2021/1503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656009700)
 
 Aynı nedenlerle mahkemenin yetkisine ilişkin itiraza da itibar edilmemiştir.Borca ilişkin itirazlara gelince;Mahkemece taraflar arasındaki sözleşme, borcun dayanağını oluşturan faturalar, taraflar arasında mail yoluyla yapılan yazışmalar vs deliller celp edilmiş, dosya üzerinden bilirkişi incelemesi yapılmıştır. Elektrik Mühendisi ... ve Yeminli Mali Müşavir ... tarafından düzenlenen bilirkişi raporunda;" davacının takip tarihi itibarıyla davalıdan 21.915,79 TL tutarında borcunun bulunduğu, bu tutarın davalının eksik ödemelerinden kaynaklandığı, ancak davacının davalı adına düzenlediği 31/07/2013 tarih 22.608,15 TL tutarındaki faturanın 17.397,95 TL'lık kısmının çarpan farkı nedeniyle fazladan tahsil edildiği, netice itibarıyla davacının davalıdan 21.915,79 TL - 17.377,95 TL = 4.537,84 TL alacaklı olduğu, davacı takipten önce davalıyı temerrüte düşürmediğinden takip öncesi işlemiş faiz talebinin yerinde olmadığı" yönünde görüş bildirilmiştir.Takip tutarı 22.127,44 TL olup borcun tamamına itiraz edilmiştir.
 Dava ise 22.915,79 TL üzerinden açılmış olup dava değeri takip tutarından fazladır.6100 sayılı HMK 297 maddesi 2 fıkrasında "Hükmün sonuç kısmında, gerekçeye ait her hangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandır- mayacak şekilde gösterilmesi gereklidir".HMK 298/2 md de ise "Gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz." denilmektedir.10/07/2017 tarihli duruşma tutanağının 'kısa karar' kısmında aynen;"KABUL (İTİRAZIN İPTALİ)1-Davanın KISMEN İstanbul KABULÜ ile, Davacının davalı hakkında başlatmış olduğu İstanbul ... İcra Müdürlüğünün ...
@@ -83,10 +89,14 @@ Diğer yandan, haksız fiil nedeniyle kasko poliçesi kapsamında alacağın tah
 
 ## İstanbul BAM 15. HD 2021/1444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671049400)
+
 Noterliğinin ... yevmiye ve 12/02/2015 tarihli ihtar masrafı 652,43 TL olmak üzere toplam 230.142,05 TL üzerinden itirazın iptaline, takibin devamına, fazla istemin reddine; 219.034,63 TL'ye takip tarihinden itibaren ticari temerrüt faizi yürütülmesine, alacak yargılamayı gerektirdiğinden kötü niyet tazminatı talebinin reddine; İstanbul ... İcra Müdürlüğü'nün 2015/20063 esas sayılı takip dosyasında; 148.923,88 TL nakit teminat kesintisi-cari hesap alacağı üzerinden itirazın iptaline, takibin devamına, fazla istemin reddine; 148.923,88 TL'ye takip tarihinden itibaren ticari temerrüt faizi yürütülmesine, alacak yargılamayı gerektirdiğinden kötü niyet tazminatı talebinin reddine; karşı davanın reddine karar verilmiştir. Davacı vekili istinaf dilekçesi ile; hükme esas alınan bilirkişi raporuna yönelik itirazlarını tekrar ettiklerini; müvekkilinin taraflar arasında imzalanan 27.04.2013 tarihli sözleşme kapsamında taahhüdünü eksiksiz bir biçimde yerine getirdiği İstanbul Anadolu 9.
 Sulh Hukuk Mahkemesinin 2014/59 D.İş sayılı delil dosyası ile sabit olduğunu; sözleşme ve sözleşme dışı ek imalatlar üzerinden toplam imalat bedeli tespit edilerek, davalı tarafın müvekkiline yaptığı ödemeler de ticari defterler üzerinden tespit edilip toplam bedelden düşürülerek talebin kolaylıkla tespit edilecek nitelikte olduğunu; bilirkişi heyetinin bu yönde hesaplama yapmak yerine, davalıya iade edilmiş, itiraz edilmiş bir fatura baz alınarak alacağını hesapladığını, rapora itirazlarının nazara almaksızın hüküm kurulduğunu; davalı tarafın, müvekkilinin net ve açık alacağını hesaplama imkanı bulunduğunu, takibe itirazın kötüniyetli olduğunu, icra inkar tazminatına hükmedilmesi gerektiğini belirterek reddedilen kısımlar yönünden kararın kaldırılmasına, davanın kabulü ve icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 ## İstanbul BAM 16. HD 2021/1396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668271000)
 
 …
 
@@ -96,6 +106,8 @@ Yine davalı tarafça davacının işyerinde başka firmalara ait benzer ya da m
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin KABULÜNE, 2-Davalı vekilinin istinaf talebinin REDDİNE, 3-İstanbul Anadolu 3.Asliye Ticaret Mahkemesi'nin 28/12/2016 gün, 2013/254 Esas, 2016/1001 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2021/1374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682641200)
 
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle;müvekkillerinin ikamet yerlerinin ... ve ... olduğu için bu davayı görmeye yetkili mahkemelerin ... veya ... mahkemeleri olduğunu, bu nedenle yetki itirazında bulunduklarını, davacı banka tarafından 789.596,84 TL alacak için takip başlatıldığını müvekkillerinin bu tutarda borçlarının bulunmadığını, ayrıca aynı alacak için ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını, bankaya 25 adet müşteri çeki verildiğini ve bir dizi ödemeler yapıldığını, bankanın bu çekleri hesaptan düşmediği, banka tarafından talep edilen faiz oranının çok yüksek olduğunu ve kabul edilemeyeceğini beyan ederek davanın reddini talep etmiştir.
 
@@ -114,6 +126,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/04/2021 tari
 
 ## İstanbul BAM 17. HD 2021/1360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706494500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, bilirkişi raporu doğrultusunda; davacının defterlerinin usulüne uygun tutulduğu, davacı defterlerine göre davacının davalıdan 48.383,15 TL alacaklı olduğu, davalı defterlerinin incelenmesinde defterlerin usulüne uygun tutulmuş olduğu davalı defterlerinden davacının 52.148,75 TL alacaklı olduğu, davacı defterlerindeki 7.745,60 TL tutara ilişkin tarihlerin sözleşme süresini kapsamaması ve dışında kalması nedeni ile taraf defterlerine göre davacının davalıdan 48.383,15 TL alacaklı olduğu, alacağın likit bulunduğu gerekçesi ile davanın kısmen kabulü ile davalının İstanbul ...
 
 …
@@ -125,11 +139,15 @@ Sayılı kararı) Açıklanan bu ilke ve kurallar ışığında somut olay değe
 
 ## İstanbul BAM 44. HD 2021/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713490700)
+
 İİK 67. maddesi uyarınca itirazın iptaline karar verildiğinde alacak miktarı borçlu tarafından bilinebilir - hesaplanabilir (likit) ise, devamına karar verilen alacak miktarı için, itiraz ile alacaklının alacağına geç ulaşmasına sebebiyet veren borçlu icra inkar tazminatına mahkum edileceğinden, davalı tarafça bakiye fatura alacağı ve ödeme dekontundaki miktar ve takip konusu alacak hesaplanabilir olduğundan, icra inkar tazminatı hükmedilmesinde yasaya aykırılık bulunmadığından, davalı vekilinin alacağın likit olmadığı ve inkar tazminatı hükmedilmesinin yasaya aykırı olduğuna ilişkin istinaf sebebinin reddine karar verilmiştir. Davalı vekilinin istinaf sebebi ile, davacı vekilinin 2 ve 5 numaralı istinaf sebebinin reddine, 1-3 ve 4 numaralı istinaf sebebinin ise kabulü ile hükmün 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince kaldırılarak, itirazın 11.701,64 TL için iptaline, menfi tespit davasının kabulüne, takibin kötüniyetle başlatıldığı tespit edilmediğinden, kötü niyet tazminatı talebinin reddine ilişkin yeniden hüküm kurulmasına karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-)Asıl dava yönünden ( İstanbul Anadolu 1. ATM'nin 2014/850 E); 1-Usûl ve yasaya uygun İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 23/05/2017 tarih, 2014/850 E. ve 2017/636 K sayılı kararının asıl dava dosyası yönünden davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698433500)
 
 Tarafından talebinin de mümkün olmadığı, belirtildiği üzere itirazın iptaline yönelik incelemenin, protokol, protokol tarafları ve imzacıları arasında çözümlenmesi gerekirken, davacı tarafın ticari kayıtları üzerinde yapılan inceleme ile yetinilip karar verilmesinin hatalı olduğu, 3- Protokolde geçen ve protokol tarihi itibari ile davacı zilyedine bırakılan aracın devrinin yapıldığı, aracın protokol tarihi itibari ile davalı zilyetliğine/yeddine bırakıldığı hususunda bir ihtilaf ya da itiraz olmamasına rağmen araç bedelinin dahi iddia olunan alacak miktarından düşülmediği, araçlarda noter satışının "kurucu yenilik doğuran" bir işlem olmadığının, açıklayıcı nitelik taşıdığının da değerlendirilmediği, 4- Süresinde verdiğimiz davaya cevap dilekçemizde davacı şirketin yönetim kurulu başkanı tarafından ödenmesi gereken bedellerin ödenmediğini belirterek takas talebinde bulunduklarını, ayrıca, protokolün 5.maddesinde belirlenen yükümlülüğünde yerine getirilip getirilmediği hususlarının değerlendirilmediği, karşılıklı edimleri içeren sözleşmeye dayalı olarak talepte bulunacak tarafın öncelikli olarak kendi edimlerini tam ve eksiksiz ifasının zorunlu olduğunun tartışılmadığı, 5- Davacı
 tarafından başlatılan icra takibinde alacak talebinin 43.106,00 TL, kararın 34.873,89 TL üzerinden takibin devamına olmasına ve davalı aleyhine icra inkar tazminatına hükmedilmesine rağmen reddedilen kısım üzerinden davalı lehine icra inkar tazminatına karar verilmemesi ve takdir edilen vekalet ücreti miktarının hatalı olduğu, bu nedenlerle, yerel mahkemenin kararının kaldırılarak davanın istinaf mahkemesinde yeniden görülmesine, talepleri gibi davanın reddine karar verilmesi, davanın istinaf mahkemesinde yeniden görülmesi mümkün değilse hükmün bozulmasına ve dosyanın yeniden karar verilmek üzere yerel mahkemeye gönderilmesine, mahkeme masrafları ile vekalet ücretinin davalı yana yükletilmesine karar verilmesi talep edilmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
@@ -142,6 +160,8 @@ Davacı tarafça, davalı aleyhine İstanbul Anadolu ... İcra Müdürlüğü'n�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile, 2- 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 05/12/2017 tarih, 2016/157 E., 2017/1335 K. Sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699361500)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili ... Bankası Rıhtım/Kadıköy Şubesi ile ... Ltd.
 

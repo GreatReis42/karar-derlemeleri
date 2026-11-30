@@ -49,6 +49,8 @@ Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## Adana BAM 9. HD 2026/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203688900)
+
 Davacı vekili dava dilekçesi ile; Davalının davacıdan herhangi bir alacağı olmadığı halde 77.000,00.TL alacağı olduğu iddiasıyla .... İcra Müdürlüğü’nün ... Esas sayılı dosyasından haksız ve dayanaksız icra takibi başlatıldığını, ....
 
 …
@@ -66,6 +68,8 @@ Karar sayılı ilamı ile esastan ret kararı verildiği ve kararın kesinleşti
 1)-.... Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas ... Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2026/764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202828400)
 
 Davacı vekili dava dilekçesinde; davalının iş yerinde kaçak elektrik tüketimi nedeniyle ... ve ... nolu tutanakların düzenlendiğini, bu tutanaklara dayalı olarak tahakkuk olu- nan 196.913,04 TL, 73.609,75 TL ve ve 217.555,50 TL tutarlı toplam 488.078,29 TL bedelli kaçak elektrik tüketim borcu ödenmediğinden İstanbul 4.İcra Dairesi'nin ... Esas ve ... Esas sayılı dosyaları üzerinden icra takibi başlatıldığını, davalının itirazı nedeniyle takiplerin durduğunu beyanla; itirazın iptali ile takibin devamına, davalının %20 den az olmamak üzere icra inkâr tazminatı ile mahkumiyetine, yargılama masrafları ve vekalet ücretinin davalıya yükletilmesine karar veril- mesini dava ve talep etmiştir.
 
@@ -124,6 +128,8 @@ Bakırköy ... Asliye Ticaret Mahkemesi'nin .../02/2025 tarih, 2024/..... E. 202
 
 ## İzmir BAM 11. HD 2026/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203053100)
+
 Yapılan açıklamalar ile yukarıda belirtilen ve yerleşik uygulamada belirlenen ilke ve esaslar çerçevesinde yapılan incelemede; dava, senedin irade sakatlığı ile verildiği iddiasına dayanan menfi tespit istemine ilişkin olup, ileri sürülen iddia ve savunma karşısında ispat külfetinin davacı yanda olduğu, iddianın ileri sürülüş biçimine göre senede karşı senetle ispat yasağının istisnalarından olan hile iddiasına dayanılmakla bu yönden ileri sürülen iddianın KYOK karanının kesinleşmesi ile ispatlanamadığı gibi dinlenen tanık beyanlarından aksi durumun çıkarılmasının mümkün olmadığı göz önüne alındığında davacının ileri sürdüğü iddiaların sübuta ermediği yönündeki mahkeme görüşünün yerinde olduğu anlaşılmakla birlikte ispat yükü kendisine düşen davacı tarafça dava dilekçesinde açıkça "yemin" deliline dayanılmış ise de davacı tarafa yemin teklif hakkının hatırlatılması ve oluşacak sonuç çerçevesinde bir karar verilmesi gerekirken, yemin teklif etme hakkı hatırlatılmaksızın hüküm tesisi doğru olmamış, bununla birlikte her ne kadar İDM'ce ret gerekçeleri arasında davacının yemin deliline dayanmadığı belirtilmiş ise de davacının bu yönde bir iradesinin olmadığı gibi esasen davacı yanca
 davalı asilin isticvap ile dinletilmesine yönelik 15/11/2021 tarihli dilekçesi bulunmakla bu dilekçenin görmezden gelinmesi de doğru olmamış bu kapsamda eksik araştırma ve incelemeyle yazılı biçimde karar verilmesi mümkün olmayacağından davacı vekilinin istinaf sebebi yerinde görülmüştür.
 
@@ -147,6 +153,8 @@ Sulh Ceza Hakimliğinin 27/11/2017 tarihli, ... değişik iş sayılı kararı i
 
 ## Adana BAM 9. HD 2026/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197238500)
+
 Davacı vekili asıl dava dilekçesinde özetle, taraflar arasında tarla kiralama konusunda 570.000,00.TL'ye anlaşma sağlandığı, davacının bir kısım nakit ödemeler yaptığını, davalı tarafından tarladaki biberlere ilaç verilmediği için davacının zararının olduğu, davacı tarafından dava konusu çek davalıya ciro edilmesine rağmen teslim edilmediğini, kaybolduğu için İzmir 1. Asliye Ticaret Mahkemesi'nin 2020/... Esas sayılı dosyası ile çekin zayi davası açıldığı, ...
 
 …
@@ -169,6 +177,8 @@ edilemeyen davanın reddine karar verilmesinde isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 45. HD 2026/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195227800)
+
 Mahkemece; "...davacı tarafından alacağın tahsili için açılan davanın davacı lehine sonuçlandığı, davacının Bakırköy 7.İcra Müdürlüğünün ... esas sayılı takip dosyası üzerinden davalılar aleyhine ilamlı icra takibine geçtiği, davalılar tarafından ilama müstenit alacağın ödenmediği ve dosyada bir tehiri icra kararının da bulunmadığı, davalı şirketlerin yetkilisinin İİK'nın 177/4 ncü maddesi uyarınca dinlenmek üzere duruşmaya davet edildiği, duruşmada hazır bulunmadığı gibi geçerli bir mazeret de sunmadığı anlaşıldığından davalı şirketlerin İİK'nın 177/4 ncü maddesi hükümlerine göre iflâsına" karar verilmiştir.
 
 …
@@ -181,6 +191,8 @@ Bu emirde 24 üncü maddede yazılanlardan başka hükmolunan şeyin cinsi ve mi
 Davalılar vekillerinin istinaf başvurusunun AYRI AYRI KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2025/605 E. 2025/1203 K. sayılı ve 11/12/2025 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193422800)
 
 MAHKEME KARARI: Bakırköy 6.Asliye Ticaret Mahkemesi 30/05/2024 tarihli 2020/288E. - 2024/573K. sayılı kararıyla; "...Bu açıklamalar ışığında, Bakırköy .... Ağır Ceza Mahkemesinin kesinleşen kararı ile dava konusu çeklerin davalının hileli eylemleri neticesinde davacının iradesi fesada uğratılarak davalı tarafın-dan alındığının hüküm altına alındığı, TBK 74. maddesi uyarınca ceza mahkemesinin maddi olaya ilişkin bu tespitinin mahkememizi bağlayıcı nitelikte olduğu, mahkememizce dinlenen tanık beyanları ve mali tespitler de göz önünde bulundurulduğunda, davacı tarafından yapılan cironun ...maddeleri uyarınca geçersiz olduğu kabul edilmiş ve davacı şirketin... .... İcra Müdürlüğünün ... Esas sayılı icra dosyasından ve icra dosyasına konu 23/09/2019 tarihli, 150.000 TL bedelli, ... seri numaralı ve 23/09/2019 tarihli, 150.000 TL bedelli, ... seri numaralı çeklerden dolayı davalı tarafa borçlu olmadığının tespitine ve davacının çeklerin yasal hamili olduğu dosya kapsamı itibariyle sabit olduğundan bu çeklerin davacı tarafa iadesine karar vermek gerekmiştir.
 

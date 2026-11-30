@@ -21,13 +21,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163275200)
+
 Hemen belirtmek gerekir ki, meslek hastalıkları sonucunda ortaya çıkan tazminat talepleri ile manevi tazminat talepleri, işveren sorumluluk sigortasının teminat kapsamına kural olarak girmemektedir. Elbette bunlar Genel Şartların 2. maddesine göre, sözleşmede ayrıca belirtilmek suretiyle teminat kapsamına dâhil edilebilirler. Bu imkân, özel hukuk sözleşmelerinin tâbi olduğu sözleşme serbestisi ilkesinin de bir gereğidir.
 
 ## Yargıtay HGK 2024/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012637900)
+
 Borçlar Kanunu'nun 47. maddesi hükmüne göre (6098 sayılı TBK m. 56), hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Manevi tazminat, zarara uğrayanda, manevi huzuru gerçekleştirecek ve tazminata benzer bir fonksiyonu da olan özgün bir nitelik taşır. Manevi tazminat bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. Zarar görenin zenginleşmemesi, zarar sorumlusunun da fakirleşmemesi gerekmektedir. Takdir edilecek miktar, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.6.1976 günlü ve 7/7 sayılı İçtihadı Birleştirme Kararı’nın gerekçesinde de takdir edilecek manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden, hakim bu konuda takdir hakkını kullanır iken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
 
 ## Yargıtay HGK 2014/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84068600)
 
 Kaza tarihinde yürürlükte bulunan mülga 818 sayılı Borçlar Kanunu’nun (818 sayılı BK) 47.maddesi uyarınca, hakim hususi halleri nazara alarak cismani zarara duçar olan kimseye ... manevi zarar namıyla adalete muvafık tazminat verilmesine karar verebilir. Madde hükmünün bu açıklığı nedeniyle, manevi tazminat talep etmek hakkı, doğrudan doğruya cismani zarara duçar olan kişiye tanınmaktadır; yansıma yoluyla aynı eylem nedeniyle manevi üzüntü duyan kişiler ise (ihlal edilen hukuk normunun korumak istediği kişiler kategorisine girmediklerinden) manevi tazminat isteyemezler. Hal böyle olduğuna göre, doğrudan doğruya cismani zarara maruz kalan yalnızca maddi sağlık bütünlüğü ihlal edilen kişi midir, aynı eylem neticesinde birden ziyade kişinin doğrudan doğruya zarar görmesi mümkün olamaz mı sorularına cevap vermek gerekmektedir. Bu sorunun çözümlenebilmesi için de, öncelikle cismani zarar kavramı üzerinde durulmalıdır.
 Gerçekten mülga Borçlar Kanununun 46 ve 47.maddelerindeki cismani zarar kavramına ruhi bütünlüğün ihlali, sinir bozukluğu veya hastalığı gibi hallerinde girdiği, bu maddelerle sadece maddi sağlık bütünlüğünün değil, ruhi ve asabi bütünlüğün de korunduğu doktrinde ve Yargıtay kararlarında kabul edilmektedir (Prof. Dr. Haluk Tandoğan, Üçüncü Şahsın Zararının Tazmini, A.Ü. Hukuk Fakültesi Yayınları No: 182, Ankara 1963, Sh: 6 vd; Prof. Dr. Fikret Eren, Borçlar Hukuku Genel Hükümler, Cilt:II, Gözden Geçirilmiş 4.Bası, Ankara 1991, Sh: 393; Yargıtay Hukuk Genel Kurulu'nun 02.12.1986 gün, 4/214 esas, 894 karar sayılı kararı).

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2012/481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053381400)
+
 Dava kira alacağının tahsili ve tahliye istemli takibe vaki itirazın kaldırılması ve tahliye istemine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Davalının temyiz itirazlarının yukarıda açıklanan nedenlerle kabu
 
 ## Yargıtay 6. HD 2011/15147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060658600)
+
 Dava, tahliye taahhüdüne dayalı olarak başlatılan icra takibine itirazın kaldırılması ve kiralananın tahliyesi isteğine ilişkindir.
 
 …
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/10114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060571500)
+
 Dava, kira alacağından kaynaklanan takibe davalı borçlunun itiraz etmesi nedeni ile vaki itirazın kaldırılması ve tahliye istemidir.
 
 …
@@ -62,6 +68,8 @@ Dava, kira alacağından kaynaklanan takibe davalı borçlunun itiraz etmesi ned
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/2756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058439500)
 
 Dava itirazın kaldırılması ve %40 tazminat istemine ilişkindir.
 
@@ -76,6 +84,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin REDDİNE, 2 nolu bentte açıklanan nedenlerle kararın davacı yararına icra inkar tazminatına hasren BOZULMASINA …
 
 ## Yargıtay 6. HD 2010/9643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061184000)
 
 Dava kira alacağının tahsili amacıyla başlatılan tahliye istekli icra takibine, davalı borçlunun itirazı üzerine davacı tarafından itirazın kaldırılması, tahliye ve tazminat isteğine ilişkindir.
 
@@ -92,6 +102,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2010/6415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63417800)
+
 Bilindiği üzere takip talebine borçlu tarafından itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren İİK.nun 67. maddesine göre 1 sene içinde itirazın iptali için genel mahkemeye başvurabileceği gibi yine 6 ay içinde itirazın kaldırılması amacıyla icra mahkemesine aynı mahiyette talepte bulunabilir.
 
 …
@@ -100,11 +112,15 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2008/8989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72333200)
+
 İİK. nun 66.maddesi uyarınca genel haciz yoluyla başlatılan takibe süresinde icra dairesine itiraz edilmesi üzerine takip durur. İtiraz üzerine duran takibin devamını sağlayabilmek için alacaklı İİK. nun 67.maddesi uyarınca genel mahkemeden itirazın iptalini, ya da İİK. nun 68.maddesi uyarınca icra mahkemesinden itirazın kaldırılmasını istemeli ve olumlu karar almalıdır. Somut olayda alacaklı tarafça genel mahkemeden alınmış itirazın iptali ya da icra mahkemesinden alınmış itirazın kaldırılması yönünde bir karar icra dosyasına sunulmadığına göre takibe devam olunması İİK. nun 66.maddesi amir hükmüne aykırı olup, Mahkemece bu hususun re’sen nazara alınarak takibin durdurulmasına karar verilmesi gerekirken eksik inceleme ile ve yazılı gerekçeyle istemin reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/22075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75056400)
 
 Alacaklının hangi nitelikteki belgelere dayalı olarak İcra Mahkemesinden borçlunun itirazının kaltırılmasını ve takibin devamını isteyebileceği İİK.nun 68/1.maddesinde düzenlenmiştir. Buna göre (...talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise ...) alacaklı İcra Mahkemesinden itirazın kaldırılmasını talep edebilir.
 
@@ -116,6 +132,8 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2007/14804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75132300)
+
 İİK'nun 67/1.maddesi gereğince talebine itiraz edilen alacaklı, itirazın tebliğ tarihinden itibaren bir sene içerisinde itirazın iptali için genel mahkemeye başvurabileceği gibi, aynı Kanun'un 68.maddesi gereğince (6) ay içinde itirazın kaldırılması amacıyla icra mahkemesinden talepte bulunabilir. Genel haciz yolu ile başlatılan takibin devam edebilmesi için alacaklının, yukarıda sözü edilen başvurulardan birini seçmesi ve olumlu karar alması zorunludur. Alacaklı vekilinin bu dosyaya sunduğu ve takibin devamını istediği karar, İİK'nun 67/son maddesi gereğince açılan (alacak) davası olup, bu ilama dayanan adı geçen, borçlunun itirazı üzerine duran ilamsız icra takibine devam edilmesini isteyemez. Bu ilam, sadece ilamlı takibe konu edilebilir. Nitekim, alacaklı vekili Ayvalık İcra Müdürlüğü'nün 2004/1089 esas sayılı takip dosyasını tercihini yasaya uygun olarak kullanmıştır. Aksinin kabulü halinde faiz başlangıcı, tazminat istemi.... gibi taleplerin değerlendirilmesinde farklı sonuçlara ulaşılacaktır.
 
 …
@@ -123,6 +141,8 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/2789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71032100)
 
 İİK'nun 66.maddesi gereğince müddeti içinde yapılan itiraz takibi durdurur. Alacaklının takibin devamını sağlayabilmesi için İİK'nun 67.maddesi gereğince genel mahkemeye başvurarak itirazın iptalini veya aynı Kanun'un 68.maddesine göre icra mahkemesinden itirazın kaldırılmasını istemesi ve olumlu karar alması zorunludur.
 
@@ -244,6 +264,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğ
 
 ## İstanbul BAM 12. HD 2026/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204854800)
+
 Süresi içinde yapılan geçerli bir itiraz ile veya gecikmiş itiraz nedeninin icra mahkemesince kabulü üzerine duran icra takibine devam edebilmek için alacaklının başvurusu ile itirazın hükümden düşürülmesi lazımdır ve bunu temin gayesiyle alacaklının ya itirazın kaldırılması için icra mahkemesine başvurması ya da genel mahkemelerde itirazın iptali davası açması gerekir. Bu doğrultuda; takip konusu alacak İİK’nın 68, 68-a maddelerindeki belgelerden birine dayanmaktaysa, alacaklı dilerse icra mahkemesinde itirazın kaldırılması, dilerse mahkemede itirazın iptali davası açma (İİK nın 67 maddesi ) yoluna gidebilir.Hem itirazın iptali davası, hem de itirazın kaldırılmasında kanun koyucu hak düşürücü süreler öngörmüş olup, bu süre itirazın kaldırılması için altı ay (İİK nın68, 68-a), itirazın iptali davası için bir yıldır (m. 67). Her ikisinde de süre ödeme emrine itirazın alacaklıya veya vekiline Kanun’un 62/2. maddesi çerçevesinde tebliğinden itibaren başlar ve tebliğ Tebligat Kanunu hükümleri çerçevesinde sağlanır.
 Alacaklı seçim hakkını mahkemede dava açmak suretiyle kullanmışsa, bu defa dava derdest iken bunu olduğu gibi bırakarak icra mahkemesinden itirazın kaldırılması yoluna başvuramaz. Hatta evvelce icra mahkemesine başvuran alacaklı, sonra mahkemeye başvurarak itirazın iptali davası açmışsa, bu davanın derdest olduğu sırada, tekrar icra mahkemesine dönerek ilk müracaatını yineleyemez. Bununla beraber önce itirazın kaldırılmasını talep eden alacaklı, bu yolu bırakarak itirazın mahkemede iptalini isteyebilecektir (Değnekli, A.: İtirazın İptali Davası, Ankara 2013, s.79)
 
@@ -268,6 +290,8 @@ Mahkemece yazılı gerekçeyle, davanın kısmen kabulüne karar verilmiştir.
 Antalya 1. Asliye Ticaret Mahkemesi'nin 20/02/2023 tarih ve ... Esas ... Karar sayılı, ... Harç sayılı harç tahsil müzekkeresinin İlk Derece Mahkemesince İPTALİNE …
 
 ## İstanbul BAM 19. HD 2026/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198830500)
 
 Davacı vekili asıl dava dilekçesinde özetle; Borçlu hakkında İstanbul 10. İcra dairesinin ...
 

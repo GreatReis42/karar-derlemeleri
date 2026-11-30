@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2012/4559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488236400)
+
 Mahkemece, "...davaya konu ameliyatın 25.10.2002 tarihinde yapıldığı, davalının kusurlu eyleminin 21.08.2003 tarihinde öğrenildiği, bu tarihler dikkate alındığında, Borçlar Kanunu'nun 126/4 maddesine göre vekalet akdine dayalı edimlerden kaynaklanan alacak davalarında zamanaşımının 5 yıl olduğu, diğer taraftan eylemin suç olması nedeniyle zamanaşımının uzamış ceza zamanaşımı süresince açılabileceği mümkün ise de, dosya arasındaki ... 1.
 
 …
@@ -30,6 +32,8 @@ Dosya kapsamından, dava konusu ameliyatın ... ... Hastanesinde gerçekleştiri
 SONUÇ: Davalının karar düzeltme isteminin, HUMK.’nun 440-442 maddeleri uyarınca kabulüne; Dairemizin 26.12.2011 gün ve 2011/15057 E-2011/14163 K sayılı bozma ilamının kaldırılmasına ve mahkemenin 18.01.2011 gün ve 2010/286 E – 2011/12 K sayılı kararının yukarıda gösterilen gerekçe ile ONANMASINA …
 
 ## Yargıtay 13. HD 2008/10661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837006800)
 
 Davacı, davalı hastanede davalı doktor tarafından tüplerinin bağlanması için ameliyat edildiğini, hatalı ameliyat sonucunda kalın bağırsağı ve yumurtalığının parçalandığını, bu nedenle yeniden ameliyat olmak zorunda kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 YTL. maddi, 20.000,00 YTL manevi tazminatın tahsilini istemiş, 25.10.2007 tarihli ıslah dilekçesi ile maddi tazminat talebini 1.924,74 YTL ye çıkarmıştır.
 
@@ -46,6 +50,8 @@ SONUÇ: Birinci bent gereğince davacı ile davalı Dr... tüm, davalı ... Hast
 
 ## Ankara BAM 35. HD 2026/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228532400)
+
 2918 sayılı Kanunun anılan madde hükmünde, gözden kaçırılmaması gereken husus, ceza kanununda öngörülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesinin, sadece eylemin Ceza Kanununa göre suç sayılması koşuluna bağlanmış bulunmasıdır. Bu düzenlemenin iki ayrı sonucu bulunmaktadır. Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece eylemin aynı zamanda bir suç oluşturmasını yeterli görmekte; bunun dışında, fail hakkında mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı, hatta böyle bir ceza davasının açılması ya da zarar görenin o davada tazminat yönünden bir talepte bulunmuş olması koşulu aranmamaktadır. Dahası, söz konusu hükümde, ceza zamanaşımının uygulanması bakımından sürücü ve diğer sorumlulular (örneğin işleten) arasında bir ayrım da yapılmamış, böylece kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür (HGK'nın 10.10.2001 gün 2001/19-652-705 ve HGK'nın 16.04.2008 gün, 2008/4-326-325 sayılı kararları ile uzamış ceza zamanaşımı benimsenmiştir.).
 
 …
@@ -53,6 +59,8 @@ SONUÇ: Birinci bent gereğince davacı ile davalı Dr... tüm, davalı ... Hast
 Davalılar ... ve...'ın istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202353600)
 
 Davalı vekili cevap dilekçesinde; mezkur kaza neticesi davacı yanda kalıcı araz meydana gelmemiş olduğundan müvekkil şirketin dava konusu taleplerden sorumluluğu bulunmadığını, davacı yanın, mezkur kaza nedeniyle uğramış olduğu iddia olunan iş göremezlik zararına, bakıcı gideri ve sağlık harcamalarına yönelik taleplerinden müvekkil şirketin sorumluluğu bulunmadığını, davacı yanın maddi tazminat taleplerine karşı sunmuş oldukları itirazları bâki kalmak kaydı ile davacı yanın avans faiz talepleri usul ve yasaya aykırılık teşkil ettiğinden reddi gerektiğini, bu nedenlerle davanın öncelikle dava şartı yokluğu sebebiyle reddine, davanın esastan dahi reddine, müvekkil davanın açılmasına sebebiyet vermediğinden dava masrafları ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -71,6 +79,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sa
 
 ## Antalya BAM 13. HD 2025/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164196400)
+
 Davacı vekili dava dilekçesinde özetle; 12/10/2017 tarihinde, davalı ...
 
 …
@@ -86,6 +96,8 @@ sosyal konumları, davacıların bedensel zararının boyutu, hadisenin davacıl
 
 ## İzmir BAM 11. HD 2024/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051506200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, Ege Üniversitesi Adli Tıp Ana Bilim Dalı tarafından hazırlanan raporda davacının %44 oranında sürekli iş göremezliğinin oluştuğunun tespit edildiği, trafik bilirkişisinden alınan 24/01/2021 tarihli raporda kazanın meydana gelmesinde dava dışı sürücü ...'ın KTK'nın 47/1-B maddesini ihlal etmesi nedeniyle tam kusurlu olduğunun tespit edildiği, aktüerya bilirkişisi ... tarafından düzenlenen 28/04/2021 tarihli ayrıntılı ve gerekçeli bilirkişi raporunda, davacının 6.016,63 TL geçici iş göremezlik ve 219.368,53 TL sürekli iş göremezlik zararının oluştuğu, davacı tarafça daha önce açılan İzmir 1.
 
 …
@@ -98,6 +110,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Konya BAM 3. HD 2024/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018919000)
+
 Davalı ..... Sigorta A.Ş.
 
 …
@@ -105,6 +119,8 @@ Davalı ..... Sigorta A.Ş.
 2918 sayılı KTK.nun 109. maddesinin 1. fıkrasında haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerlerinin,zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı düzenlenirken, 2. fıkrasında ise, davanın, cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır. 2918 sayılı kanunun anılan hükmünün gözden kaçırılmaması gereken yönü, ceza kanununda öngörülen daha uzun zamanaşımı süresinin sadece eylemin ceza kanununa göre suç sayılması koşuluna bağlanmış bulunmasıdır. Bu düzenlemenin iki ayrı sonucu bulunmaktadır. Sözkonusu yasa hükmü, ceza zamanaşımı uygulanabilmesi için sadece eylemin aynı zamanda bir suç oluşturmasını yeterli görmekte bunun dışında fail hakkında mahkumiyet kararıyla sonuçlanmış bir ceza davasının açılması ya da zarar görenin davada tazminat yönünden bir talepte bulunmuş olması koşulu aranmamaktadır.
 
 ## Adana BAM 3. HD 2023/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855309900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabul ve kısmen reddine, geçici işgöremezlikten kaynaklanan 500,00 TL ve sürekli işgöremezlikten kaynaklanan 500,00 TL olmak üzere toplan 1.000,00 maddi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin geçici ve sürekli işgöremezlik sebeplerine dayanan maddi tazminat taleplerinin zamanaşımı nedeniyle reddine karar verilmiştir.
 

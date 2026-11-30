@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175469700)
+
 İİK'nın 78/2. maddesi “Haciz istemek hakkı, ödeme emrinin tebliği tarihinden itibaren bir sene geçmekle düşer. İtiraz veya dava halinde bunların vukuundan hükmün katileşmesine kadar veya alacaklıyla borçlunun icra dairesinde taksit sözleşmeleri yapmaları halinde taksit sözleşmesinin ihlaline kadar geçen zaman hesaba katılmaz.” düzenlemesini içermektedir.
 
 Rehnin paraya çevrilmesi yolu ile ilâmsız takipte, ödeme emrine itiraz hâlinde, itirazın kaldırılması için icra mahkemesine (İİK md. 68-68/a) veya itirazın iptali için mahkemeye (İİK md. 67) başvurulması tarihinden icra mahkemesinin itirazın kaldırılması kararının veya mahkemenin itirazın iptali kararının kesinleşmesine kadar geçen zaman, bu altı ay veya bir yıllık satış isteme süresinin hesabına dahil edilmez (İİK md. 150/e-3; 78/2). Bundan başka, borçlu ile alacaklının borcun taksitlendirilmesi için icra dairesinde yapacakları sözleşme veya sözleşmelerin (taksitle ödeme sözleşmesi ve sözleşmelerinin) devamı süresince de İİK’nın 150/e maddesinde düzenlenen satış isteme süresi işlemez. Ancak, bu sözleşme veya sözleşmelerin toplam süresinin on yılı aşması hâlinde, aştığı tarihten itibaren süreler kaldığı yerden işlemeye başlar (İİK md. 111/3). Genel haciz yolundakinden farklı olarak, burada altı ay veya bir yıl içinde satış istenmezse rehnin paraya çevrilmesi yolu ile takip düşer, başka bir deyişle iptal edilir.
@@ -29,6 +31,8 @@ Bu altı ay veya bir yıllık satış isteme süresini geçiren alacaklının, e
 İcra ve İflas Kanunu’nun 150/e maddesi gereğince alacaklının ödeme veya icra emrinin tebliğinden itibaren bir yıl içinde taşınmazın satışını istemesi gerekir. Yasanın bu hükmü emredici nitelikte olduğundan icra müdürlüğünce resen uygulanması gerekir. Bu konudaki şikâyet nedeni kanunun ağır ihlâli olup, kamu düzenine aykırılık nedeniyle süresiz şikâyete tabidir (Hakan Pekcanıtez, Cemil Simil, İcra- İflas Hukukunda Şikâyet, İstanbul, 2017, s.218).
 
 ## Yargıtay HGK 2020/1001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638312000)
 
 Davacı vekili 12.11.2013 harç tarihli dava dilekçesinde; Kars 2. İcra Dairesinin 2012/1146 E. sayılı dosyasında yapılan icra takibinde davalının 04.11.2012 tarihli itiraz dilekçesi ile borca ve ferilerine itiraz etmesi üzerine takibin durduğunu, yapılan itirazda herhangi bir neden belirtilmediği gibi itirazın da haklı bir yanı bulunmadığını ileri sürerek takibe vaki itirazın iptaline, takibin devamına, davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
@@ -47,6 +51,8 @@ Dava, kasko sigorta poliçesi kapsamında sigortalıya ödenen tazminatın rücu
 Bu açıklamalardan, sonra asıl uyuşmazlık konusu olan, davacının 01.04.2010 tarihli takibin yenilemesi talebinin ve icra dairesince bu talebin reddine ilişkin olarak verilen 05.05.2010 ret kararının 818 sayılı Borçlar Kanunu’nun (BK) 136/2 maddesi uyarınca 2918 sayılı Karayolları Trafik Kanunu’nun (KTK) 109/2. maddesindeki iki yıllık zamanaşımını kesen bir muamele olarak sayılıp sayılamayacağı hususu tartışılarak çözüme kavuşturulmalıdır. Bunun için de takip hukuku ile zamanaşımı arasındaki ilişki ve BK’da yer alan hükümler irdelenmelidir.
 
 ## Yargıtay HGK 2020/621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607568500)
 
 Davacı vekili 01.10.2014 tarihli dilekçesinde; müvekkili banka ile dava dışı ... arasında 30.04.2007 ve 05.11.2007 tarihinde genel kredi sözleşmesi imzalandığını, davalının anılan sözleşmeler uyarınca müşterek borçlu ve müteselsil kefil olarak borçtan sorumlu olduğunu, davalı borçluya muacceliyet ihtarnamesi keşide edildiğini, ihtarname içeriği ve ekindeki hesap özetinin kesinleşmesi üzerine borçlu hakkında Nazilli 2. İcra Müdürlüğünün 2010/308 sayılı dosyası ile icra takibi başlatıldığını, davalının borca itiraz ederek hakkındaki takibin durmasına sebebiyet verdiğini ileri sürerek itirazın iptali ile takibin devamına, itiraz edilen alacağın % 20’si oranından az olmamak kaydıyla icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -105,6 +111,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 
 
 ## Yargıtay 11. HD 2023/3521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936677100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin faturaya dayalı alacağın tahsili için davalı aleyhine ilamsız icra takibi başlattığını, takibin, davalının itirazı üzerine durduğunu ileri sürerek itirazın iptaline ve icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -128,6 +136,8 @@ Bu itibarla, İlk Derece ve Bölge Adliye Mahkemelerince, işbu itirazın iptali
 
 ## Yargıtay 3. HD 2023/1885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967985800)
+
 Davacı; 150.000 TL bedel karşılığında davalıdan iş makinesi satın aldığını, karşılığında 136.664,43 TL ödeme yaptığını, buna rağmen aracın devri verilmediği gibi muhafaza altına alınmak suretiyle elinden alındığını, bunun üzerine uygulanan ödemenin tahsili için hakkında başlattığı takibe davalının haksız olarak itiraz ettiğini ileri sürerek, davalının itirazının iptaline ve lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -144,6 +154,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 13. HD 2019/10583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551902500)
+
 Davacı, davalı ile aralarındaki cari hesap ilişkisinden kaynaklanan borcun ödenmediğini, alacağın tahsili amacıyla başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -157,6 +169,8 @@ Somut olayda, mahkemece, icra müdürlüğünce davalı borçlunun itirazının 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/8538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550207300)
 
 Davacı vekili, müvekkiline Kobi Paket Sigorta Poliçesi ile sigortalı dava dışı ...’ün kiracısı olduğu binada 24.09.2009 günü apartmanın su deposundaki şamandırasının arızası sonucu taşan suların sigortalıya ait işyerinin bulunduğu bodrum kata akması sonucu oluşan hasar nedeni ile müvekkili tarafından sigortalısına 6.001,88 TL ödendiğini, ödenen bedelin rücuen tahsili için başlattıkları icra takibine davalıların itiraz ettiğini bildirerek itirazın iptaline, takibin devamına ve davalıların %40 icra inkar tazminatı ödemesine karar verilmesini talep etmiştir.
 
@@ -172,6 +186,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair t
 
 ## Yargıtay 3. HD 2019/8175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554776600)
+
 Davalı, cevap dilekçesinde özetle; aylık kiranın net 3.300 TL olduğunu, arttırılarak 5.000 TL'ye çıkarıldığı hususunu davacının ispat etmesi gerektiğini, bu hususta anlaşma ve muvafakatlarının olmadığını, davacının ihtiyacı ve talebi üzerine ileride kiradan mahsup edilir diye Haziran ila Kasım 2015 arasında aylık kiranın 5.000'er TL ödendiğini, daha sonra tekrar Aralık 2015 kirasının 3.300 TL ödendiğini, Haziran ayında gününden önce çift ödeme yapılarak Temmuz 2015 dahil kira ödendiğini, fazladan ödenen kiralar nedeniyle muacceliyetin gerçekleşmediğini ayrıca kira dönemi 2015 sonunda bitip 2016 yılında yeni dönem başladığından 2016 yılı için muacceliyetin oluşmadığını belirterek davanın reddi ile %20 kötü niyet tazminatına hükmedilmesini talep etmiştir.
 
 İlk derece mahkemesince; kira sözleşmesinde belirlenen kira bedeli ve sözleşmede öngörülen artış miktarı dikkate alınarak sözleşmenin başlangıcından itibaren kira bedelelri sözleşmedeki artış oranı uygulanmak suretiyle hesaplanarak kira bedelinin 2015 yılında 4.202 TL, 2016 yılında 4.424 TL olduğu belirlenmiş bu kira bedelleri dikkate alınarak, davalının tacir olması dolayısıyla muacceliyet şartının geçerli olacağı gerekçesiyle yapılan ödemeler dikkate alınarak 54.222 Tl asıl alacak bakımından davanın kabulüne karar verilmiş; hüküm, taraflarca istinaf edilmiştir.
@@ -185,6 +201,8 @@ Dava; ödenmeyen kira bedellerinin tahsili amacıyla başlatılan takibe itiraz�
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK'nın 371. maddesi uyarınca temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/4770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428987900)
 
 Davacı vekili, harca esas değeri 608,33 TL göstererek, müvekkiline ait otobüse davalıların sürücüsü ve maliki olduğu aracın çarpması sonucu otobüsün 180 dakika servis dışı kaldığını, 480,00-TL servis dışı kalma ve 171,72-TL hasar bedeli olmak üzere toplam 661,72-TL zarar meydana geldiğini, hasar bedelinin dava dışı sigorta şirketi tarafından karşılandığını ancak servis dışı kalma bedelinden davalıların sorumlu olduğunu, alacağın davalılardan rücuen tahsili için davalılar aleyhine başlatılan icra takibine davalıların haksız itirazının iptali ile takibin devamını talep etmiştir.
 
@@ -203,6 +221,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığı�
 
 ## Yargıtay 17. HD 2018/1277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416126500)
+
 Davacı vekili; dava dışı sürücü ... 'ın ... plakalı araç ile Pamukova istikametinden İznik istikametine seyir halinde iken 7+60 km’ye geldiği esnada karşı yönden kendi şeridinde ... 453 plakalı kırmızı renkli ... -... marka mavi çadırlı bir araç gördüğü, karşı yönden kendi şeridine gelen araca çarpmamak için de kendi şeridini terk ederek yolun sağ tarafına çıktığı, aracın devrilmesi ile de maddi hasarlı trafik kazası meydana geldiği, kazanın oluşumunda davacı tarafça kasko sigortalı olan ... plakalı araç sürücüsünün hiç bir kural ihlalinin bulunmadığı, davalı tarafın sürücüsü olduğu ... plakalı aracın ise kaza mahallini terk ettiği, dolayısıyla asli kusurlu olduğu, söz konusu kaza nedeniyle 3. Şahıslara tazminat ödediği, ödenen tazminatın rücuen tahsili için de ...
 
 …
@@ -216,11 +236,13 @@ Sigorta A.Ş. tarafından ... aleyhine ilamsız takip başlatıldığı, ödeme 
 
 ## Yargıtay 3. HD 2018/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403302600)
+
 Davacı; murisi olan babasının 01.08.2001 tarihinde davalıya devrettiği dükkânın bu tarihten itibaren davalı tarafından işletildiğini, 2005 yılına ait ödenmeyen su faturalarının tahsili için ilgili belediye tarafından murisi aleyhine takip başlatıldığını, başlatılan takibe murisin ölümünden sonra mirasçıları yönünden devam olunduğunu, icra dosyasına konu borcu kendisinin ödemek zorunda kaldığını, ödenen bedelin rücuen tahsili amacıyla davalı aleyhine icra takibi başlattığını, davalının haksız itirazı nedeniyle takibin durdurduğunu savunarak, itirazın iptali ile takibin devamına ve %20 icra inkâr tazminatına karar verilmesini istemiştir.
 
 Davalı; davanın süresinde açılmadığını, alacağın zamanaşımına uğradığını, dava konusu dükkânı kullanmadığından takibe konu faturalar ile ilgisinin olmadığını savunarak, davanın reddini dilemiştir.
 
-Mahkemece; ... köylü pazarında bulunan dükkan vasıflı taşınmazın 01.08.2001 tarihinde davacının murisi ... Güleç tarafından davalı ...... ’e devredildiği, ilgili Belediyeden getirtilen kayıtlarda su kullanımının devir tarihinden sonraki döneme ilişkin olduğu gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Mahkemece; ... köylü pazarında bulunan dükkan vasıflı taşınmazın 01.08.2001 tarihinde davacının murisi ... tarafından davalı ...... ’e devredildiği, ilgili Belediyeden getirtilen kayıtlarda su kullanımının devir tarihinden sonraki döneme ilişkin olduğu gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
 Dava, su aboneliğinden kaynaklanan fatura bedelinin davalıdan rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/4123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107967500)
+
 Davacılar vekili; müvekkillerinin dört yıllık evli olduklarını, çocuk sahibi olmak istediklerini, hamilelik şüphesi duyunca davalı hastaneye başvurduklarını, diğer davalı doktor tarafından da davacı annenin muayene edildiğini, davalının yaptığı muayene sonucunda dış gebelik teşhisi koyduğunu ve acil ameliyat önerdiğini, doktora güvendiklerinden başka bir doktora gitmediklerini, laporoskopik yöntemle dış gebelik ameliyatın yapıldığını, bu davranışın çok erken, alelacele ve yanlış tanıya dayandığını, ameliyat sonrası yapılan kontrolde beta hcg değerlerinin yükselmesi üzerine kanser ilacı olan metotreksat ilacı kullanması gerektiğinin söylendiğini, oysaki bu sırada gebeliğinin devam ettiğini, doktorun bu ihtimali değerlendirmesi gerekirken ilacı kullandırdığını, bu ilaç sonrası yeniden yapılan kontrolde yine beta hcg değerlerinin yüksek çıkması üzerine doktorun daha yüksek görüntüleme cihazı olan başka bir görüntüleme merkezine yönlendirdiğini, burda yapılan ultrasonda halen gebe olduğunun açık bir şekilde anlaşıldığını ancak kanser ilacı kullanıldığı için gebeliğin sonlandırılmak zorunda kaldığını, hekimin ve onu çalıştıran hastanenin doğru teşhis ve tedavi yapılmamasında kusurlu
 olduğunu ileri sürerek duydukları elem ve ızdırabın bir karşılığı olarak davacı ... için 300.000,00 TL, davacı ... için ise 100.000,00 TL olmak üzere toplam 400.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 
@@ -42,6 +44,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesince verilen 23.10.2019 tarihli ve 2016/2
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106872400)
 
 Mahkemece, bozmaya uyularak yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.
 
@@ -65,6 +69,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle taraf
 
 ## Yargıtay 6. HD 2024/1639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094687300)
+
 İlk Derece Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 21.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -87,6 +93,8 @@ Davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı y
 
 ## Yargıtay 3. HD 2024/1469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080993300)
+
 Davacılar vekili; müvekkili Zühar'ın kalça çıkığı şikayeti ile davalı ... kuruluşuna başvurduğunu ve davalı doktor tarafından kendisine 31.10.2012 tarihinde operasyon yapıldığını, ancak ameliyat sonrasında siyatik sinir yaralanmasına maruz kaldığını, bu durumun tamamen davalı doktorun kusurlu eylemi sonucu meydana geldiğini, bu tür ameliyatlarda sinirin, ekartörle yeterli ve tıbbın gerektirdiği şekilde koruma altına alınması gerektiğini, ameliyat sırasındaki riskler ve tüm hususların yeterli kabul edilebilir, anlaşılabilir ve usulünce de anlatılmadığını, zarardan dolayı kusursuz sorumluluk esasına göre diğer davalı ile birlikte müştereken ve müteselsilen sorumlu olduğunu, bu sebeple davacı ... açısından maddi tazminat miktarının tespiti ile fazlaya dair haklarının saklı kalmak kaydıyla, şimdilik 10.000,00 TL maddi tazminatın 31.10.2012 tarihinden itibaren yasal faizi ile hüküm altına alınmasını, yine bu davacı açısından 100.000,00 TL manevi tazminatın, davacılardan Kenan ve Mehmet 'in her biri için ayrı ayrı 20.000,00'şer TL manevi tazminatın 31.10.2012 tarihinden itibaren yasal faizi ile birlikte davalılardan müşterek ve müteselsilen alınarak müvekkillerine ödenmesini talep
 etmiştir.
 
@@ -100,6 +108,8 @@ Celbedilen Ağır Ceza Mahkemesi dosyasının incelenmesinde, ceza Mahkemesinde 
 
 ## Yargıtay 3. HD 2024/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026477400)
+
 Davacılar vekili; asıl karara yönelik olarak; davacılar yararına hükmedilen manevi tazminat miktarının düşük olduğunu, davacıların yaşadığı manevi zararın karşılanabilmesi için manevi tazminatın amacına uygun olarak miktarın belirlenmesi gerektiğini, bu nedenle manevi tazminat yönünden kararın kaldırılarak her bir davacı için 100.000,00 TL manevi tazminatın davacılara verilmesine karar verilmesini talep ettiklerini, istinaf isteminin süre yönünden reddine ilişkin 27.05.2022 tarihli ek karara yönelik olarak; gerekçeli karar tebligatının yetki belgesi bulunan avukata yapılmış olması nedeniyle usulüne uygun olmadığını, bu nedenle istinaf dilekçesinin süresinde verildiğini beyan ederek istinaf isteminde bulunmuştur.
 
 …
@@ -112,6 +122,8 @@ Hizmetleri A.Ş. lehine vekalet ücretine hükmedilmesinde bir isabetsizlik bulu
 Taraf vekillerinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011083300)
 
 Davalılar vekili; davacı ...’e yapılan tıbbi müdahalelerin tıbba ve fenne uygun olduğunu, erken doğumdan kaynaklanan komplikasyonlardan müvekkillerinin sorumlu olmadığını, müvekkil doktorların olayın başından beri bebeğin her durumunu bebeğin ailesi ile paylaştığını, vekâlet akdinin gereği olarak hasta yakınlarına tüm bilgilerin eksiksiz verildiğini, hastanın göz muayenesinin daha ilk yatışında planlandığını ancak ne yazık ki bu tip riskli bebeklerde görülebilecek en ağır durumlardan biri olan intrakranial kanamanın gerçekleşmesi, hastanın ikinci kez yoğun bakıma yatırılmasının göz muayenesinin gerçekleşmesini engellediğini, zira müvekkillerinin öncelikli amacının bebeğin hayatta kalmasını sağlamak olduğunu, yoğun bakımda kaldığı süre zarfında göz muayenesinin elde olmayan tıbbi sebepler nedeniyle yapılamadığını, müvekkillerinin sonuç sorumluluğu olmadığını, istenen manevi tazminatın fahiş olduğunu, tıbbi teşhis ve tedavilerinin yürütülmesinde müvekkil hekimlerin ve müvekkil hastaneye hiçbir kusurun yüklenemeyeceğini savunarak davanın reddini talep etmiştir.
 
@@ -129,6 +141,8 @@ Ve davalı ... yönünden bebeğin uygun zamanda muayene edilmesini sağlamayan 
 İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010854400)
 
 1\.
 
@@ -148,6 +162,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 4. HD 2023/13755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117260000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonunda; davanın usulden reddine karar verilmiştir.
 
 …
@@ -164,6 +180,8 @@ Dairenin 21.11.2017 tarih, 2016/245 Esas, 2017/7483 Karar sayılı ilamı ile; "
 Davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2023/13486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115408200)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -184,6 +202,8 @@ Davaya konu kaza ile ilgili ceza dosyası birlikte değerlendiriliğinde davacı
 Davacılar vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/9691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025459800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın açılmamış sayılmasına karar verilmiştir.
 
@@ -207,6 +227,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davalılar vekilinin temyiz i
 
 ## Yargıtay 4. HD 2023/8159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965205800)
+
 Davacı vekili, davalı ... yönetimindeki kamyonet ile davalı ... yönetimindeki aracın 21.11.2015 tarihinde çarpışması şeklinde meydana gelen trafik kazası sonucu davacı ...’in eşi, diğer davacılar...ve ...’un babaları ...’ün 05.02.2016 tarihinde vefat ettiğini, davacıların müteveffanın desteğinden yoksun kaldıklarını, davalı....., sigorta şirketinin davalı ... yönetimindeki aracın, davalı ... şirketinin davalı ... yönetimindeki aracın ... şirketi olduğunu, ......, yönetimindeki aracın davalı ......, Diyaliz Merkezleri Ltd.
 
 …
@@ -224,6 +246,8 @@ Adli Tıp İhtisas Kurulunca düzenlenen 30.06.2017 tarihli raporda, müteveffan
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/7621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929860000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın husumetten reddine karar verilmiştir.
 

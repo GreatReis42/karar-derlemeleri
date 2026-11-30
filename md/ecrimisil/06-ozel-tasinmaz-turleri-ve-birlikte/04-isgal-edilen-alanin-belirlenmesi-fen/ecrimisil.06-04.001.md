@@ -95,7 +95,7 @@ ise 639 m2 olduğu, diğer davalı ...’in ise evini yaptığı yerin kendisine
 
 …
 
-, Ünal Dokur’un ise;
+, ...’un ise;
 
 …
 

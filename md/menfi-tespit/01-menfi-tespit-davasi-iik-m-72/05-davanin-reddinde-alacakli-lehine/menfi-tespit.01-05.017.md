@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2022/1800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840643200)
+
 Esas sayılı dosyası ile kambiyo senetlerine mahsus haciz yolu ile takip yaptığı, genel kredi sözleşmesinde takibe konu kambiyo senedi için uygulanabilecek ve talep edilebilecek faiz oranına açıkça bir atıf yapılmadığı, 3095 Sayılı Yasanın 2.maddesi uyarınca kambiyo senedine mahsus takiplerde avans faizinin uygulanabileceği, icra dosyasıyla yapılan takip sebebi ile davacılar tarafından menfi tespit davası açıldıktan sonra söz konusu icra dosyası borcunun tamamen infaz edilerek işlemden kaldırıldığı, davalı bankanın icra takibinde fazlaya ilişkin haklarını saklı tutmadığı ve takipte avans faiz oranını talep ettiği, avans faiz oranı ile yapılan hesaplamayla icra dosyasının asıl borç, faiz, feri ve tüm masrafları ile birlikte ödenerek infazen sonlandırıldığı, davalı banka tarafında her ne kadar bankanın yürürlükteki mevzuat hükümlerine göre faiz işletilmesi yönünde rapora yönelik itirazları mevcut ise de, davanın davalı banka tarafından davacılar hakkında kambiyo senetlerine mahsus takip yolu ile başlatılan icra takibine karşı açılmış menfi tespit davasının olması, davalı banka tarafından kambiyo senetlerine mahsus takip yolunun tercih edilmiş olması, takipte fazlaya ilişkin hakların
 saklı tutulmaması, kambiyo senetlerine mahsus takip yolu tercih edilmesine rağmen söz konusu kambiyo takibinin esasen davalı banka ile davacılar arasında akdedilen genel kredi sözleşmesi uyarınca davacılara kullandırılan kredilerin ödenmesi amacıyla takip yapılmış oluşu, yani borcun kaynağının davalı banka tarafından kullandırılan kredilere ilişkin olması, davacılar tarafından yargılama aşamasında borcun icra dosyasına asıl alacak, faiz ve ferileri ile birlikte ödenmesi, bu kapsamda Borçlar Kanunu 131/1.fıkrası uyarınca asıl borcun ifa yada diğer bir sebeple sona erdiği takdirde rehin, kefalet, faiz ve ceza koşulu gibi buna bağlı hak ve borçların da sona ermiş olduğu, işlemiş faizi isteme hakkı sözleşmeyle veya ifa anına kadar yapılacak bir bildirimle de saklı tutulmadığı, bu itibarla davalı bankanın rapora yönelik yaptığı itirazlara mahkememizce değer verilmediği, tüm bu hususlar dikkate alındığında her ne kadar davacılar tarafından İstanbul ...İcra Müdürlüğü'nün ...
 
@@ -32,6 +34,8 @@ Esas sayılı takip dosyası ile davalı tarafından davacılar hakkında başla
 B)BİRLEŞEN DAVADA;1-Dairemizce verilen kararın mahiyetine göre birleşen davada davacının, birleşen davaya yönelik konusuz kalan istinaf başvurusu hakkında KARAR VERİLMESİNE YER OLMADIĞINA, 2-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 10 Asliye Ticaret Mahkemesi'nin; Birleşen İstanbul 13 Asliye Ticaret Mahkemesi'nin 2017/970 esas sayılı davasında verdiği, 16/10/2019 tarih ve 2019/779 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA ve dairemizce yeniden esas hakkında hüküm kurulmak suretiyle;
 
 ## İstanbul BAM 12. HD 2022/1758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840555100)
 
 Dava, senede dayalı iki ayrı icra takibi nedeniyle borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -49,6 +53,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## Bursa BAM 5. HD 2022/1630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852101500)
+
 İlk derece mahkemesince yapılan yargılama sonucunda, davacının ticari defterlerine göre verilen sipariş avansı olarak kayıtlı bulunan 5 adet verilen çekin ilki 05/09/2017 tarihli 10.000,00 TL tutarlı çek 05/09/2017 tarihinde Ziraat Bankası yolu ödendiği, diğer 4 adet çekin ödemesine ait bir kayıt görülmediği, davalının ticari defter ve kayıtlarında ise, davacı tarafından 05.09.2017 Vadeli ve 37274 nolu çekin ödendiği, çek bedelinin ve ödeme tarihinden itibaren yasal faizinin kendisine iadesinin talep edildiği, diğer çeklere ilişkin bir kayıt bulunmadığı gerekçesiyle davanın kabulüne, davacının T.C.
 
 …
@@ -63,9 +69,13 @@ Davacı, davalı şirketten satın alınacak kömür emtiasına karşılık her 
 
 ## İstanbul BAM 15. HD 2022/1424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809827200)
+
 2004 Sayılı İcra İflas Kanunu'nun 72/3. maddesinde, icra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemeyeceği, ancak, borçlunun gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyla icra veznesindeki paranın alacaklıya verilmemesini isteyebileceği, 72/4. fıkrasında ise, davanın alacaklı lehine sonuçlanması durumunda ihtiyati tedbirin kalkacağı ve aynı zamanda alacaklının uğradığı zarar karşılığında %20'den az olmamak üzere alacaklı lehine tazminata hükmedileceği düzenlenmiştir. Yukarıda açıklanan kanun maddeleri kapsamında somut olay değerlendirildiğinde; mahkemece dosyadaki delillerin ve ispat yükünün doğru değerlendirilmesi sonucu aranan yaklaşık ispat şartının oluştuğu ve eldeki menfi tespit davasının icra takibinden sonra açıldığı gözetilerek davalı vekilinin ihtiyati tedbirin kaldırılması talebinin reddine karar verilmesi dosya kapsamı ile usul ve yasaya uygun olmuştur.
 
 ## İstanbul BAM 44. HD 2022/1389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819978200)
 
 USD bedel yatırıldığı, bu bedelin ...’nın fax talimatıyla ...’in yurt dışındaki hesabına tranfer edildiğinin anlaşıldığını, şirketin tüm hisselerinin ... tarafından tüzel kişilik perdesinin arkasından idare ve kontrol edildiğinin mahkemenin yaptırdığı bilirkişi incelemesi ile sabit olduğunu, Bütün bu hususlar dikkate alındığında; müvekkilin hisse devri için şirket yöneticisi diğer davalı ...'a 1.400,000 USD ödeme yaptığı, bu paranın da aynı tarihlerde ... tarafından şirketin gizli ortağı ...'e ödendiğinin açıkça görüldüğünü, bu sebeple müvekkilinin senedin karşılıksız olduğunu bildiği tespitinin yerinde olmadığı gibi, bu tespite dayalı olarak müvekkili aleyhine %40 kötü niyet tazminatına ve HMK 329/1 maddesi gereğince iki katı oranında vekalet ücretine hükmedilmesinin hukuka ve yasaya aykırı olduğunu, Alacaklının tazminata mahkûm edilebilmesi için, alacaklının “kötüniyetli veya ağır kusurlu” olduğunun ispat edilmesi gerektiğini, mahkeme dosyasında banka kayıtları ve yeminli tanık ifadeleri ile müvekkilinin gerçek bir ödeme yaptığı tespit edildiğinden, diğer davalılarla iş birliği içerisinde hareket ettiği ve kötü niyetli olduğu tespit edilmediğinden, izah edilen sebeplerle;
 kararının kaldırılmasını, dosyanın yerel mahkemeye gönderilmesini, yargılama yapılmasına karar verilmesi halinde, davanın reddine karar verilmesini talep etmiştir. İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacı tarafın talebi; icra takibine konu, şirketin borçlu, ...'ın alacaklı olduğu 20/03/2009 tanzim ve 29/04/2009 vade tarihli 1.400.000.USD tutarlı 1 adet bonodan dolayı davalılara borçlu olunmadığından, öncelikle, HUMK 101. ve devamı maddeleri gereğince icra takibinin ihtiyati tedbir yolu ile durdurulması, İİK 72. maddesine uyarınca Şişli ...
@@ -83,6 +93,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 44. HD 2022/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786059200)
+
 Kötü niyetten maksat, senedin önceki hamilin elinden rızası hilafına çıktığını bilmek veya bilebilecek durumda bulunmaktır. Ağır kusur ise, - örneğin, hamilin hüviyetinin sorulmaması gibi- senedin iktisabında olağan özenin gösterilmemesini ifade eder. Yine, TTK.nun 686/2. maddesindeki “poliçe hamilin elinden herhangi bir surette çıkmış bulunursa...” ibaresi, poliçenin önceki hamilin elinden rızası hilafına çıkmış olmasını, yani çalınmasını, tehdit ya da hile ile alınmasını, kaybedilmesini veya rıza ile fakat devri sakatlayan hukuki olgularla elden çıkmasını ifade etmektedir. Ancak senedi çalan veya hile ile hamilinden alan ya da bulan kişinin sahte ciro ile devretmesi halinde, bunu bilmeyen ve bilebilecek durumda da olmayan; eş söyleyişle, kötüniyetli ve ağır kusurlu bulunmayan (yeni) hamil korunur. (Poroy-Tekinalp, Kıymetli Evrak Hukuku Esasları, Genişletilmiş 15. baskı, s. 154 vd.).. Bu tür davalarda, çekin önceki hamilin elinden rızası hilafına çıkarak yeni hamil tarafından kötü niyet veya ağır kusur ile iktisap edildiği iddiasını ispat külfeti davacıya ait olup anılan olgular tanık dâhil her türlü delile kanıtlanabilir.
 Çekin, keşidecinin elinden rızası hilafına çıktığı iddiası, tanık dahil her türlü delille kanıtlanabilir. TBK.'nun 74. maddesi gereğince hukuk hakimi, ceza mahkemesinin beraat kararı ile bağlı değil ise de, mahkumiyet kararı ve tespit edilen maddi olgularla bağlıdır. Somut olayda, ilk derece mahkemenin gerekçesinde sözü edilen soruşturma dosyasında dava dışı ... hakkında takipsizlik kararı verildiği, davalının soruşturma dosyasında şüpheli olarak yer almadığı ve dava dışı ... ile davacılar arasında ticari ilişki bulunduğu belirtilmiş olup sonucuna ilişkin olarak dosyada takipsizlik kararı bulunmaktadır. Dosya kapsamındaki soruşturma evrakında çekin çalınma suretiyle ele geçirildiğinin sübut bulmadığı görülmüştür. TTK'nın 686. maddesi uyarınca davalının kötüniyetli hamil olduğuna ilişkin delil olarak dayanılan soruşturma dosyasının takipsizlik sebebiyle sonuçlanması dikkate alınarak davalının kötü niyetli olduğu kabul edilemeyecektir.
 
@@ -95,6 +107,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 15. HD 2022/957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771972600)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan icra takibine dayalı menfi tespit talebine ilişkin olup, mahkemece davanın kabulü ile davalı yanın kötü niyet tazminatı ile sorumlu tutulmasına dair verilen karara karşı davalı tarafça istinaf talebinde bulunulmuştur.
 Davacı vekili; taraflar arasında 02/12/2014 tarihinde, vinçli yük asansörü üretimi ve montajı için 33.000,00TL+ KDV bedelli sözleşme imzalandığını; teslimden sonra asansörün sık sık arızalandığını, 02.07.2015 tarihinde ray kopması sebebiyle asansörün düştüğünü, arızalardan dolayı kullanımın aksadığını, üç defa motorunun değişmesi, sertifika ve garanti belgelerinin verilmediğini, yazılı sözlü taleplerinin karşılıksız kaldığını, en son 03/072015 tarihinde e-mail ile ayıplar giderilmediği sürece bakiye borcun ödenmeyeceğinin bildirildiğini, Küçükçekmece 2.Sulh Hukuk Mahkemesinin 2015/ 74 D.İş dosyası ile ayıbın tespit edildiğini, ayıplı da olsa asansörün çalıştırılması için masraf yapıldığını, davalının cari hesap alacağı için başlatılan icra takibinin faaliyet adresleri dışında bir adrese tebligat yapılmak suretiyle kesinleştiğini belirterek, davacı şirketin 25.12.2014 tarihli ... yevmiye numaralı faturaya dayalı başlattığı İstanbul ... İcra müdürlüğünün ... Esas sayılı takip dosyasında borçlu olmadığının tespitine, takibin iptaline, %20’den az olmamak üzere kötüniyet tazminatına, takibin tedbiren durdurulmasına karar verilmesini talep etmiştir.
 Davalı vekili; zamanaşımı itirazında bulunarak, ayıp ihbarının süresi içerisinde yapılmadığını, ayıp ihbarının resmi yazılı şekilde yapılması gerektiğini, asansörün eksiksiz teslim edildiğini, icra takibinin 10.000,00TL ödenmeyen bakiye için yapıldığını, delil tespitinin usulüne uygun olarak gerçekleşmediğini, rapora itiraz ettiklerini, sözleşmeye aykırılık olmadığını, ek ücret talep etmeden, davacının talebiyle zincirli sistem kurulduğunu, arızanın kullanım hatasından kaynaklandığını belirterek davanın reddine, %20’den az olmamak üzere kötüniyet tazminatının davacıdan tahsiline karar verilmesini talep etmiştir.
@@ -104,6 +118,8 @@ Davalı vekili; zamanaşımı itirazında bulunarak, ayıp ihbarının süresi i
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 8. Asliye Ticaret Mahkemesi'nin 22/05/2019 tarih, 2017/6 Esas, 2019/448 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757969800)
 
 Davalı vekili cevap dilekçesi ile; davaya konu senedin verilmesine esas teşkile eden 16/07/2018 tarihli protokoldeki" karşı yükümlülüklerin/edimlerin" yerine getirilmemesinden kaynaklı kısmı bedelsizlik iddiası olduğunu, dava dilekçesindeki iddiaların yerine getirilmeyen karşı edimin, üç aracın devrinin yapılamaması olduğunu belirterek iddiaların somutlaştırmış olduklarını gösterdiğini, dava dışı Mersin Motorlu Taşıtların yükümlülüklerini yerine getirmelerini teminen, sadece dava konusu dışında olan 30/10/2018 vade 550.000,00.TL miktarlı senet, davacı tarafta teinat olarak kaldığını, davacılar ellerindeki bu teminat senedini, icra dosyasını, bu senet üzerindeki teminattan kaynaklı haklarını ileri sürme imkanları mevcut iken bile bile kendi elleri ile teslim ettiklerini, takdir edilen araç bedelleri gerçek piyasa rayicinin üzerinde olduğunu, kasko bedelleri gerçek piyasa değerlerini yansıtmadığını, araçlara ilişkin esas yükümlülüğün muhatabı dava dışı Mersin Motorlu Araçlar ile yapılan görüşmede, araçlar üzerinde muhtelif rehin ve hacizler mevcut olduğunu ve bunların kaldırılması akabinde bu araçların devrinin zaman geçirmeksizin yapılacağı yönünde olduğunu, alacağın %25'i oranında
 tazminata hükmedilmesini, takibin durdurulmasına dair ihtiyati tedbirin kaldırılmasını talep etmiştir.
@@ -122,6 +138,8 @@ Davanın menfi tespit davası olduğu, icra takibinin tedbiren durdurulmasına k
 
 ## İstanbul BAM 13. HD 2022/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741256000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 03/12/2019 tarih ve 2017/2 Esas - 2019/1521 Karar sayılı kararında; "....Mahkememizce toplanan tüm deliller birlikte değerlendirildiğinde; taraflar arasında imzalanan sözleşme, faturalar, ticari defter ve belgeler, ihtarname, ve dayanılan diğer deliller celp edilip incelenmiş,denetime ve hüküm kurmaya elverişli bilirkişi raporu ile tüm dosya kapsamına göre, mahkememizde de, taraflar arasında, akdedilen anlaşma kapsamında, taşıma sırasında meydana gelen hasarın davacının ambalajlama hatasından meydana geldiği, davalının bir kusurunun ve oluşan hasardan kaynaklanan sorumluluğunun bulunmadığı, davalının davacıdan takip tarihi itibariyle, faturalar ve cari hesaba dayalı alacaklı olduğu, kanaati oluştuğundan, davacının davasının reddine; İİK.72/4.
 
 …
@@ -136,6 +154,8 @@ Bu durumda mahkemece, 05.09.2011 tarihli ihtiyati tedbir kararının infaz edili
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun HMK'nın 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2022/33 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723315300)
 
 Davacılar avukatı tarafından verilen 12.10.2016 tarihli dava dilekçesinde özetle; arsa sahibi davacılarla, davalı yüklenici ... Şti. yetkilisi ... ile diğer yüklenici ... arasında imzalanan, davacıların mirasen 1/2 pay sahibi olduğu, İzmir ... ilçesi ... Mahallesi ... mevkii ... parsel sayılı 2.330,55 m² ölçümünde taşınmaz ile ilgili İzmir 5.Noterliği’nce düzenlenen 22.08.2014 tarih 8698 yevmiye sayılı kat karşılığı inşaat sözleşmesi'nin 14.maddesinde, yüklenici davalı ...
 

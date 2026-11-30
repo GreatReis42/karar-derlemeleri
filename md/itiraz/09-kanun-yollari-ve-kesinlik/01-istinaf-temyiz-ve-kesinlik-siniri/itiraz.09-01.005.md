@@ -201,6 +201,8 @@ HMK'nın 353/1.b.1 ve 346 maddeleri uyarınca, davalı vekilinin ara karara yön
 
 ## İstanbul BAM 4. HD 2026/1229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197621100)
+
 Davacı vekili dava dilekçesinde; Müvekkili İdarenin sorumluluk alanı içerisinde yer alan... İlçesi ... Mah. ...
 
 …

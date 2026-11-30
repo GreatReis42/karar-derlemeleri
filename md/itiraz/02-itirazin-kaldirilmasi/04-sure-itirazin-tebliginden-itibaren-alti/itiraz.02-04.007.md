@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774638700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; TBK'nın 125. maddesi gereğince alacaklının temerrüde düşen borçludan olumlu (müspet) zararını isteyebilmesi için sözleşmeden dönmemesi gerektiği, sözleşmeden haklı olarak dönülmesi halinde istenebilecek zarar türünün sadece olumsuz (menfi) zarar olduğu, somut olayda davacıların satın alınan ancak süresinde teslim edilemeyen konutların rayiç bedellerinin iadesi istemlerinin olumlu (müspet) zarar kapsamında kaldığı, sözleşmeden dönen davacıların ancak ödedikleri tutarları faiziyle birlikte geri isteyebilecekleri, davalı-borçlunun bu kapsamda belirlenen depo emrine esas miktarı mahkeme veznesine depo ettiği gereçesiyle ödeme nedeniyle iflas davasının esası hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Edim, borçlu tarafından tam ve eksiksiz olarak gereği gibi yerine getirilmiş
 
 ## İstanbul BAM 12. HD 2019/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497389300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece yapılan yargılama sonucu; Van .... İcra Dairesinin ....
 
 …
@@ -45,6 +49,8 @@ Esas sayılı dosyasında, davalı-alacaklı tarafından ilamsız icra takibi ya
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 3.Asliye Ticaret Mahkemesi'nin 31/10/2017 Tarih 2014/348 Esas 2017/929 Karar sayılı hükmün HMK 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 16. HD 2018/2637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454984900)
 
 Davacı vekili dava dilekçesinde; davalının Bursa ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyası ile yürütülen takibe itiraz ettiğini, yapılan itirazın haksız ve hukuka aykırı olduğunu, davaya konu alacağın müvekkili ile davalı arasındaki ticrari ilişki sebebiyle kesilen faturalardan kaynaklandığını, müvekkilinin davalıdan 8.114,65 TL alacaklı olduğunu, davalının ihtarlara rağmen borcunu ödemediğini, ticari defterlerin incelenmesini talep ettiklerini, davalının icra takibini uztmak maksadıyla borca itiraz ettiğini beyanla, borçlunun itirazının iptaline, takibin devamına ve borçlunun haksız itirazı sonucu alacağın %20 sinden aşağı olmamak üzere inkar tazminatına çarptırılmasına, takibe konu borç olan asıl miktar 8.114,65 TL'ye takip tarihinden itibaren yasal faiz yürütülmesine karar verilmesini, talep ve dava etmiştir.
 

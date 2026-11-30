@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2012/26913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158240700)
+
 Mahkemece yapılan yargılama sonucunda, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Hal böyle olunca; davacı ...'a 2005/22884,26080,26081,26079,18621,18623 Esas s
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2012/9807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771532800)
 
 Davacı, davalı Kurum tarafından gönderilen ödeme emrinin iptaline karar verilmesini istemiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/6234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807579400)
+
 Mahkemece davacının talebin 213 sayılı Yasanın uygulanmasını gerektirdiği, sözkonusu kanundan kaynaklanan ihtilafın Vergi Mahkemesinin görev alınına girdiği gerekçesi ile yargı yolu yönünden davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
 
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacı aleyhine davalı ... Müdürlüğünce dava dışı vergi borçlusu şirket yöneticisi olması nedeni ile bu vergi borcundan ötürü 6183 sayılı Yasanın 35. ve Mükerrer 35. maddeleri gereğince takip yapıldığı, davacının davada takip edilen kamu alacağının bulunmadığının saptanması ve bu takibin iptali istenmiş olmasına, 6183 sayılı yasadan doğan ihtilafların hallinde kural olarak idari yargının görevli olduğu, bu kuralın istisnalarının aynı yasada ayrıca gösterilmiş olup, Adli Yargının hangi işlerde bakmaya görevli olduğu açıkça …
@@ -57,6 +63,8 @@ Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici ned
 belirtilmiş (6183 sy. Md. 24, 68, 99) olmasına ve kamu alacağının aslına yönelik davada görevin idari yargıya ait olduğu düşünülüp buna göre yargı yolu yönünden dava dilekçesinin reddine karar verilmesinde yasaya aykırı bir yön bulunmamasına ve kararda yazılı diğer gerekçelere göre davacı ...'un temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 4 …
 
 ## Yargıtay 21. HD 2012/3948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770589400)
 
 Davacı, Kurum tarafından gönderilen ödeme emrinin iptaliyle, borcu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -72,6 +80,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/3470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610118600)
+
 Mahkemece, trafik kaydının terkinine ilişkin işlemin idari nitelikte olması nedeniyle görev yönünden davanın reddine karar verilmiş, hükmü davacı vekili temyiz etmiştir.Davacının 17.09.2007 tarihli noter satış sözleşmesi ile davalıya ait aracın satın alındığı, aracın trafik kaydında haciz şerhi olması nedeniyle taraflar arasındaki satım akdinin iptal edilerek her iki tarafın verdiğini geri aldığı sabittir.
 
 Mahkeme, davanın hukuki sebebini re'sen tayin ve tesbitle ödevli olup, tarafların bildirdiği hukuki sebeple bağlı değildir.Davada, taraflar arasında yapılan 2918 sayılı Kanunun 20.maddesi uyarınca araç satış sözleşmesi gereğince aracın vergi kaydından doğan mükellefiyetin davalıya ait olduğunun tespiti talep edilmektedir. Davanın bu niteliği itibariyle davacının vergi borcundan dolayı borçlu olmadığının tespitine yönelik menfi tesbit davası olarak kabul edilmesi gerekir.Bu durumda mahkemece, davanın esası hakkında inceleme yapılarak, oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.Ayrıca, İdare Mahkemelerinde idare aleyhine 2577 sayılı İdari Yargılama Usulü Kanununun 2/1.maddesi gereğince idari işlem ve eylemden kaynaklanan davalar görüldüğünden özel hukuk tüzel kişisi olan davalı hakkında idari yargının görevli olduğundan bahisle görevsizlik kararı verilmesi bozmayı gerektirmiştir.
@@ -79,6 +89,8 @@ Mahkeme, davanın hukuki sebebini re'sen tayin ve tesbitle ödevli olup, tarafla
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2011/382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753028200)
 
 Davacı, davalı Belediye Başkanlığı tarafından 2000 – 2003 yılları arasında alınan kum bedellerinin ödenmediği iddiası ile 6183 sayılı yasaya göre düzenlenen 3 adet ödeme emri gönderildiğini, 2 adet ödeme emrine yasal 7 günlük sürede itiraz edilmediği gerekçesi ile İdare Mahkemesine açtıkları davanın reddedildiğini, 1 tanesinin ise İdare Mahkemesine yaptıkları başvuru sonucunda davalının kum bedeline ilişkin olarak 6183 sayılı yasa uyarınca takip yapamayacağıgerekçesi ile bu yönde yapılan işlemin iptaline karar verildiğini, haklarında gönderilen 2 adet ödeme emrinin takip hukuku yönünden kesinleştiğini ancak maddi hukuk yönünden bağlayıcılığı bulunmadığını, davalıdan makbuz karşılığı ve peşin ödeyerek satın aldığımız kum nedeniyle borçlarının bulunmadığı hususunda dava açmakta hukuki yararlarının bulunduğunu bu nedenlerle 2 adet ödeme emrine konu kum bedelinden dolayı davalıya borcunun bulunmadığının tespitine karar verilmesini istemiştir.
 
@@ -106,6 +118,8 @@ Hukuk Dairesi'nin 20/05/2021 tarih, 2020/5284 esas ve 2021/4287 karar sayılı i
 Mahkemece bu hususun gözetilmemesi usul ve yasaya aykırı olmuştur.
 
 ## Ankara BAM 27. HD 2024/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091490800)
 
 Davacı vekili istinaf dilekçesinde özetle: Müvekkilinin gerçek kişi tacir olduğunu, davalı idare tarafından ihale edilen "Çubuk Belediyesi Hizmet Binası Yapım İşi" ihalesine ilişkin taraflar arasında 25/05/2017 tarihli eser sözleşmesi imzalandığını ve sözleşme gereğince davalı idareye teminat mektubu sunulduğunu, davalı idarenin haksız ve hukuka aykırı işlemleriyle sözleşmeye konu teminat mektubunu nakde çevirmesi suretiyle müvekkilinden tahsil edilen miktar yönünden borçlu olunmadığının tespitine, teminat mektubunun nakde çevrilen tutarının ve teminat mektubunun nakde çevrilmesinden kaynaklı bankaca müvekkilinden tahsil edilen diğer kalemlerin de mektubun nakde çevrildiği 04.01.2022 tarihinden işleyecek ticari faiziyle davalıdan tahsiline karar verilmesini talep ettiklerini, davanın ilk önce Çubuk Asliye Hukuk Mahkemesinde açıldığını, 2022/469 Esas numarasıyla görülen davada mahkemece 07/12/2022 tarihinde verilen kararla davanın görüm ve çözüm merciinin Ankara Asliye Ticaret Mahkemeleri olduğu gerekçesi ile görevsizlik kararı verildiğini ve görevsizlik kararının kesinleşmesi akabinde talepleri üzerine dosyanın Ankara 4.
 

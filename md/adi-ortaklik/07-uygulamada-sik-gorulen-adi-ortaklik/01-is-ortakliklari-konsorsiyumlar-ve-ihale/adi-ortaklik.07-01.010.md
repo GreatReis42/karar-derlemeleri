@@ -70,11 +70,11 @@ Davacılar vekili istinaf dilekçesinde; davalı tarafça zamanaşımı itirazı
 
 ## Bursa BAM 1. HD 2021/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213371200)
+
 Bir başka hukuki sorun da iş ortaklığı biçiminde tanımlanan davalı şirketler arasındaki adi ortaklık halidir. Davacı tarafın sözleşmeden kaynaklanan alacak haklarına ilişkin talepleri ancak adi ortaklığa karşı ileri sürülebilir. Buna karşılık ipoteğin yalnızca ......... lehine verildiği ve ipoteğin de anılan şirket tarafından paraya çevrilerek bedelin tahsil edildiği kabul edilirse ipoteğin haksız biçimde paraya çevrilmesinden kaynaklanan alacak hakkı sadece ....... aleyhine ileri sürülebilir. Bu durum da hukuki tartışmaya açıktır. Zira ipotek adı geçen şirket lehine değil şirketin yetkilisi ......... adına verilmiştir. Nitekim ipoteğin paraya çevrilmesi yoluyla takip ......... tarafından başlatılıp sonuçlandırılmıştır.
 
 ## Ankara BAM 24. HD 2021/456 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650888000)
 
 Yargılama sırasında görüşüne başvurulan bilirkişi heyeti 27/02/2019 tarihli ek raporlarında "İş ortaklığının pilot ortağı davalı.....531.214,41 TL + KDV = toplam 626.833,00 TL’lik 3 faturası....32.460 TL ve 01/10/2013 tarih 29168 nolu 172.280 TL = toplam 404.740 TL bedelli 2 adet faturası (343.000 TL + KDV = 404.740 TL) olmak üzere, 4 firma tarafından iş ortaklığına düzenlenen toplam ( 266.000 + 375.000 + 531.214,41 + 343.000 = ) 1.515.214,41 TL + KDV tutarındaki faturaların iş ortaklığının maliyet toplamından çıkarılması gerektiği, bu durumda Davacı .... İnş.’ın iş ortaklığından olan kâr payı alacağının:
 

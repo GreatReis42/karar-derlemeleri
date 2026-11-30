@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161941900)
+
 Bu davalarda, kural olarak, davacının iddiası çoğu kez tüm senet ilgililerine karşı öne sürülebilen mutlak def'ilere dayanmaktadır.Gerek doktrinde ve gerekse uygulamada “imzanın sahte olması”, “senet metninde sahtekarlık (tahrifat) yapılmış olması”, “borçlunun borçlanma ehliyetinin bulunmaması”, “senette zorunlu şekil koşullarının bulunmaması”,“imza sahibinin temsil yetkisinin bulunmaması”,“senedin zamanaşımına uğramış bulunması” vb. defiler senedin hükümsüzlüğüne yönelik olup, her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def’i olarak kabul edilmektedir.Menfi tespit davasında kural olarak, hukuki ilişkinin varlığını ispat yükü davalı alacaklıdadır.Menfi tespit davasında borçlu borçlanma iradesinin bulunmadığını, borcun varlığını inkar ediyorsa bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşmektedir.6098 sayılı TBK'nın 547-548.maddesine göre, Ticari temsilci, işletme sahibinin, ticari işletmeyi yönetmek ve işletmeye ilişkin işlemlerde ticaret unvanı altında, ticari temsil yetkisi ile kendisini temsil etmek üzere, açıkça ya da örtülü olarak yetki verdiği kişidir.İşletme sahibi, ticari temsilcilik yetkisi verildiğini ticaret siciline tescil
 ettirmek zorundadır; ancak ticari işletme sahibinin ticari temsilcinin fiillerinden sorumluluğu, tescilin yapılmış olmasına bağlı değildir.Ticari temsilci, iyiniyetli üçüncü kişilere karşı, işletme sahibi adına kambiyo taahhüdünde bulunmaya ve onun adına işletmenin amacına giren her türlü işlemleri yapmaya yetkili sayılır. Temsil yetkisi, bir şubenin işleriyle sınırlandırılabileceği gibi, birden çok kişinin birlikte imza atmaları koşuluyla da sınırlandırılabilir. Bu durumda, diğerlerinin katılımı olmaksızın temsilcilerden birinin imza atmış olması, işletme sahibini bağlamaz. ... sayılı dosyasında, davalı tarafından davacı şirket aleyhine 28.04.2021 tarihinde kambiyo senetlerine mahsus haciz yoluyla takibe geçildiği, 447.000 USD Asıl Alacak , 6.674,38USD İşlemiş Faiz alacağı olmak üzere toplam 453.674,38 USD alacağın tahsili talep olunan takip dayanağı senedin ;
 
@@ -33,6 +35,8 @@ edilen iç yönergesine göre, dava konusu senedi düzenleyen dava dışı ...'i
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin asıl karara ve 27/05/2024 tarihli ek karara istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2025/1032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145745100)
 
 GEREKÇE: Dosya incelendiğinde, davanın İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında takibe konu 15/01/2015 vadeli 38.000,00 TL bedelli bono yönünden ... İnş. Yatırım İç Ve Dış Ticaret A.ş. Aleyhine açılan menfi tespit davası ile davalı ... TİC. LTD. ŞTİ. Aleyhine açılan istirdat talebinden ibaret olduğu görülmüştür. İlk derece mahkemesince "...Davacı ile davalı ... İnş. Yatırım İç Ve Dış Ticaret A.Ş arasında Büyükçekmece ... Noterliği'nin 12/11/2014 tarih ... yevmiye numaralı İstanbul İli, Esenyurt İlçesi, ... Köyü, ... üstü mevkiinde ve ... ada, ... sayılı parselde bulunan 10. Kattaki 102 numaralı, 10. Kattaki 107 numaralı, 10. Kattaki 110 numaralı, 10. Kattaki 111 numaralı ve 9 kattaki 98 numaralı bağımsız bölümlerin tamamının 80.000,00-TL bedel ile ...'e satmayı vaad ettiği Satış Vaadi Sözleşmesi imzalandığı anlaşılmıştır. Taraflar arasındaki iş bu uyuşmazlığın davacı tarafından davalı ... İnş.
 Yatırım İç Ve Dış Ticaret A.Ş ile yapılmış olan satış vaadi sözleşmesine istinaden davaya konu senedin davacı tarafından düzenlenerek iş bu davalıya bakiye satış bedeli olarak verildiğinin iddia edildiği ancak satış vaadi sözleşmesine istinaden iş bu davalının edimini yerine getirmeyerek satış vaadi sözleşmesine konu taşınmazı davacıya devretmemesinden ötürü davaya konu senedin davalılara karşı borç doğurmayacağı iddiasından kaynaklandığı anlaşılmıştır. Satış vaadine konu taşınmazın aktif ve pasif tapu kayıtları incelendiğinde, davacı ile davalı ... İnş. Yatırım İç Ve Dış Ticaret A.Ş adına kayıtlı olmadığı anlaşılmıştır. Davaya konu satış vaadi sözleşmesi incelendiğinde ise; satış vaadine konu taşınmazın bedelinin peşinen ve nakden alındığının beyan edildiği görülmüştür.Kambiyo senedi niteliğinde olan bono, düzenlenmesine esas teşkil eden temel ilişkiden bağımsız, karşı edimin ödenmesi şartına bağlanamayan, kayıtsız şartsız bir bedelin ödenmesi taahüdünü içeren mücerret (soyut) bir borç ilişkisini ifade etmektedir. Kambiyo senetlerinde soyutluk prensibinin en önemli işlevi ispat açısından kendisini gösterir.
@@ -49,6 +53,8 @@ Kambiyo senedi niteliğinde olan bono, düzenlenmesine esas teşkil eden temel i
 HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının İstinaf talebinin KISMEN KABULÜNE İstanbul 19. Asliye Ticaret Mahkemesinin 10/11/2021 tarihli, 2020/580 Esas, 2021/866 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152396800)
 
 …
 
@@ -75,6 +81,8 @@ Yukarıda anılan ilke ve esaslar çerçevesinde somut olayda; dava konusu çekt
 
 ## Sakarya BAM 7. HD 2025/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152358100)
+
 Davalı vekili cevap dilekçesinde özetle; Gebze .... İcra Müdürlüğü 2018/53112 Esas sayılı dosyası ile davacı-borçlu aleyhine yürüttükleri 270.000,00-TL tutarındaki icra takibi nedeniyle düzenlenen ödeme emrinin .../11/2018 tarihinde eşi ...’a tebliğ edildiğini, davacı-borçlu tarafından herhangi bir itiraz olmadan takip dosyasının kesinleştiğini, 21/12/2018 tarihinde davacının taraflarına ulaştığını, taksitle bu borcu ödemek istediğini beyan etmesi üzerine bu tarihte icra müdürlüğünden dosya kapak hesabı çıkartıldığını, güncel borç bakiyesi olan 327.399,...
 
 …
@@ -97,6 +105,8 @@ Eldeki dava, zorunlu unsurları ihtiva eden kambiyo senedi vasfındaki bonodan k
 
 ## İstanbul BAM 14. HD 2025/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143547700)
+
 Sözleşmenin 9. maddesinde 400.000,00 TL teminat bonosu verileceği ve mektubun 414562 no'lu olduğu belirlenmiştir. Davacı takip konusu bononun bu kapsamda verildiğini ileri sürmektedir. Davalı ise takip konusu bonunun sözleşme kapsamında verilmediğini, sözleşmedeki imzanın davalının eli ürünü olmadığını savunmaktadır. Davalı süresinde cevap dilekçesi sunmamış, bilirkişi raporundan sonra sunulan sözleşme altındaki imzayı inkâr etmiştir. Mahkemece toplanan ve 2005, 2004, 2007, 2010, 2011 yıllarında düzenlenen davalının eli ürünü belgelerle sözleşmedeki imzanın karşılaştırılması sonucu alınan grafolojik inceleme sonucunda imzanın davalının eli ürünü olduğu belirlenmiştir. İncelenen 14 adet belgede bir adetinin 2020 yılında düzenlendiği, diğer belgelerin tamamının sözleşme tarihinden öncesine ait olduğu ve mahkemenin yapmış olduğu imza incelemesinin HMK'nın 211. maddesinin uygun olduğu anlaşılmıştır.Davalı sözleşmenin bir kısım maddelerinde boşluklar bırakıldığını ve esaslı unsurlarda tarafların anlaşmadığını ileri sürmektedir. Satım sözleşmesinde yazılı şekil zorunluluğu bulunmamaktadır. Sözleşmedeki imzanın davalının eli ürünü olduğu açıktır.
 Bu tarihte davacı ...'in çift imza ile temsil edilmesine rağmen sözleşmede tek imza atılmış olması, yazılı şartın geçerlilik şartı olmaması nedeniyle ve sözleşmenin her iki davacının kabulünde olmaması nedeniyle sonuca bir etkisi bulunmamaktadır. Davalı tarafından imzalanan ve davacılar tarafından benimsenen sözleşmenin bir kısım maddelerinde boşluk bırakılması ve bu maddelerin sonradan doldurulması hâlinde, boşluk bırakılan yerlerin anlaşmaya aykırı doldurulduğu ancak davalı tarafından kesin delillerle kanıtlanabilir. Kaldı ki sözleşmenin 9.1 maddesindeki verilecek malzemeler esaslı unsur olmadığı gibi 5. maddedeki fiyatın Ulusal Süt Konseyinin belirlediği fiyat olması ve bu fiyatın değişkenlik göstermesi nedeniyle yazılmadığı anlaşılmaktadır. Bu durumda taraflar arasında yazılı bir sözleşme bulunduğu ve bu sözleşme kapsamında 400.000,00TL teminat bonosu verildiği, davaya konu bononun teminat bonosu olduğu kanaatine varılmıştır. Taraflar basiretli bir tacir olarak sözleşmeye uygun şekilde davranmakla yükümlüdür.
 
@@ -112,6 +122,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyar�
 
 ## İstanbul BAM 44. HD 2025/853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145902700)
+
 İnşaat )'tan alacağına karşılık alınmış olduklarını, bahse konu icra dosyasının celbi ile de anlaşılacaktır ki takip dayanağı olan bonoların davacı tarafından ... Ltd Şti.
 ( ...) adına düzenlenmiş, Lehdar ..., ...' a, ... 'de müvekkili ... 'e ciro etmiş olup, Senet üzerinde ciro silsilesi bu şekilde düzgün olup müvekkili şirketin meşru hamil niteliğini haiz ve bu hususun tarafların kabulünde olduğunu, bilindiği üzere menfi tespit davasında ispat yükü, genel tespit davasından bir farklılık arz etmemekte, bu bağlamda ispat yükü kural olarak, vakıadan kendisi lehine hak çıkaran, hakkının varlığını ileri süren tarafa yani alacaklıya ait olduğunu, ancak genel kuraldan farklı olarak borçlu, borcun varlığını kabul etmekle birlikte borcun itfa edildiğini ileri sürüyorsa bu iddiasını ispat etmeli, somut olay bakımından alacağın ispat yükü altında olan davalının, yazılı delil olan ve soyut borç ikrarı taşıyan bono ile alacağını ispatlamış olduğunu, bir senede karşı ileri sürülen ve onu hükümden düşüren hukuki işlemlerin değeri ne olursa olsun ancak senetle ispatı mümkün olup, buna göre HMK 201.maddesine uygun olarak ispat yükü kendine düşen davacının, borcun olmadığı yönündeki iddiası yazılı delil ile kanıtlaması gerekmekte olduğunu, bu kurala istinaden davacı tarafça ilgili icra dosyasındaki alacağa konu bono bedellerinin ödendiği iddiasıyla bir takım ödeme
 dekontları dosyaya sunulmuş olup, ancak bu iddia son derece naif olmakla birlikte ne ticari teamül ne de hayatın olağan akışına uygun düşmekte olduğunu, zira dosyaya sunulmuş dekontlarda alıcı olan ...''ın bonolar üzerinde ne lehdar ne ciranta sıfatı bulunmamakta olup, bu durumda davaya konu bonoların ödendiği iddiasının davacı tarafından usulüne uygun olarak ispat edilemediğinden huzurdaki davanın reddinin gerekmekte olduğunu, davacı taraf dava dilekçesinde ivedilikle ara bir kararla, alacağın tahsili açısından telafisi imkânsız zararlar doğmaması ve hak kaybı yaşanmaması için, teminatsız olarak karşı tarafın taşınır ve taşınmazlarına tedbir konulmasına karar verilmesini talep etmiş olup, davacının, ihtiyati tedbir kararı verilebilmesi için gereken ispat yükümlülüğünü yerine getiremediğinden ihtiyati tedbir talebinin reddinin gerektiğini savunarak, hukuki dayanaktan yoksun davanın reddine, davacı tarafın ihtiyati tedbir talebi, kötüniyet tazminatına ilişkin taleplerinin reddine, haksız olan davacı borçlu taraf aleyhine, itiraz ettiği tutar üzerinden %20 'den aşağı olamamak üzere icra inkar tazminatı ile icra takip konusu alacağın %10 'u oranında para cezasına hükmedilmesine,
@@ -119,10 +131,14 @@ davacı tarafın hiçbir hakkı olmadığı halde dava açtığı açıkça sabi
 
 ## İstanbul BAM 3. HD 2025/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131444700)
+
 Kesin süre tarafların yanında hâkimi de bağlayacağından uyulmaması halinde, gereğinin hâkim tarafından hemen yerine getirilmesi gerekir.Somut olaya gelince; ilk derece mahkemesince 29.03.2023 tarihli ön inceleme duruşmasında dosyanın bilirkişi Elektrik Mühendisi bilirkişi ...'ya tevdiine, bilirkişiye emek ve mesaisine karşılık 2.000,00-TL ücret takdirine, Bilirkişi ücretinin davacı tarafça karşılanmasına, dosyada yeterli delil avansı bulunmadığından 2.000,00-TL bilirkişi ücretinin yatırılması için davacı vekiline iki hafta süre verilmesine karar verildiği verilen sürede bilirkişi giderinin karşılanmadığı, 27.09.2023 tarihli oturumda davacı tarafça menfi tespit davasında alacaklı olduğunu ispat külfetinin davalı tarafta olduğundan bilirkişi ücretinin davalı tarafçakarşılanmasını, aksi halde ücret yatırma süre verilmesini talep ettiği, mahkemesince de oturum ara kararı ile davacı vekiline bilirkişi ücretini yatırması için 2 haftalık kesin süre verilmesine, verilen kesin süre içerisinde bilirkişi ücretinin yatırılmaması halinde bilirkişi deliline dayanmaktan vazgeçmiş sayılacağının ihtarına karar verilmiş olduğu, davacı tarafça bilirkişi giderinin süresinde yatırılmadığı
 anlaşılmaktadır.Hal böyle olunca, söz konusu bilirkişi ücretinin delil avansı niteliğinde bulunduğu, menfi tespit davasında davalı alacaklının sunmuş olduğu delillerle alacağın ispatlaması gerektiği, davalı tarafça sunulan delillere göre kaçak tahakkukunun yönetmelik hükümlerine uygun olup olmadığının değerlendirilmesi için bilirkişi incelemesinin gerekli olduğu ve verilen her iki sürede de giderin davacı tarafça karşılanmamış olduğu anlaşılmakla mahkemece yazılı şekilde karar verilmesi isabetidir. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirilmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## Sakarya BAM 5. HD 2025/822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143697100)
 
 Davalı tarafın cevap dilekçesi sunmadığı görülmüştür.
 

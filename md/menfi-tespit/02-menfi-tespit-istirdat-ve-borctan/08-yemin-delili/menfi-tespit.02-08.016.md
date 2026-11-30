@@ -30,6 +30,8 @@ Toplanan deliller ve tüm dosya kapsamı itibariyle; her ne kadar davacı dava d
 
 ## İzmir BAM 11. HD 2024/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003227100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı vekili tarafından her ne kadar dava konusu senedin dava dışı .... ile davacı arasında yapılan kira sözleşmesi kapsamında kira bedeline ilişkin olarak dava dışı lehtar ...'ya verildiğini ve senet bedeli kadar olan 7.200,00 TL kira bedelinin de 31.12.2015 tarihinde dava dışı lehtar ...'ya ödendiğini, bu nedenle dava konusu senedin bedelsiz kaldığından dolayı davacının davalıya borçlu olmadığını etmiş ise de, kira sözleşmesinde davalının kira sözleşmesinin tarafı olmadığı, ayrıca dava konusu bononun davalı alacaklı tarafından düzgün ciro silsilesi ile elde edildiği ve davalının iyiniyetli 3. şahıs konumunda bulunduğu, davacının dosyaya bir sureti sunulan kira sözleşmesi kapsamında dava dışı lehtar ...'ya ödediğini iddia ettiği tutarla ilgili olarak kira sözleşmesinin tarafı olmayan ve dava konusu bonoda düzgün ciro silsilesiyle iyiniyetli 3. şahıs konumunda bulunan davalıya karşı ödeme def'inde bulunamayacağından düzgün ciro silsilesi ile dava konusu senedi elinde bulunduran davalının yetkili hamil olduğu, ayrıca davacı tarafça davalının iktisapta ağır kusurlu ve kötüniyetli olduğunun da kanıtlanamadığı, davacı delilleri
 arasında ayrıca açıkça yemin deliline de dayanılmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -67,6 +69,8 @@ Taraf vekillerinin istinaf başvurularının AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003514100)
+
 MAHKEME KARARI; İstanbul 8. Asliye Ticaret Mahkemesi'nin 20/01/2023 tarihli 2023/305 Esas-2023/40 Karar sayılı kararıyla; davacılar tarafından keşideci imzasına itiraz edilmesi nedeni ile mahkememizce davacıların murisine ait resmi kurumlar huzurunda atmış olduğu imzasını içerir belge asılları getirtilmek suretiyle grafoloji uzmanından oluşan üçlü bilirkişi heyetinden alınan rapora göre davaya konu 15.11.2001 tanzim ve 15.6.2007 vade tarihli 75.000,00-USD tutarlı bonodaki imzanın mevcut mukayese imzalarla karşılaştırılması sonucunda davacıların murisi ... eli ürünü olduğu kanaatine varıldığı, davacı tarafça yemin deliline de başvurulmadığı, davanın ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.Gerekçeli kararın davalılar vekiline 20/08/2023 tarihinde tebliğ edildiği, davalılar vekilinin 12/09/2023 tarihli dilekçesiyle hükmün tashihini talep ettiği, mahkemeden talep ettikleri icra inkar tazminatının verilen kararda yazılmadığını, maddi hatanın hükmün tashihi yoluyla düzeltilmesini talep ettiklerini beyan etmiştir. İstanbul 18. Asliye Ticaret Mahkemesi'nin 24/11/2023 tarihli 2022/305 E. 2023/40 K.
 Sayılı ek kararıyla duruşmalı inceleme yaparak davalının tashih talebine uygun olarak yapılacak işlemin mahkemece verilen hükmün değiştirilmesi mahiyetinde olacağı, taraflara yüklenen hak ve borçları değiştireceği ve hakimin dosyadan el çekmesinden sonra hükümde anılan tarzda bir değişiklik yapma yetkisinin bulunmadığı gerekçesiyle tashih talebinin reddine karar vermiştir.
 
@@ -84,6 +88,8 @@ Davalı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006420800)
+
 Davalı vekili cevap dilekçesi ile; müvekkili ... usulüne uygun senet bedelinin tahsili maksadıyla .....
 
 …
@@ -93,6 +99,8 @@ Karar sayılı kararı ile; davaya konu senedin kıymetli evrak niteliğinde, ku
 sürülebileceği, hamil durumunda bulunan davalıya karış ileri sürülemeyeceği değerlendirilmeli, eldeki davada davacı tarafça hamil olan davalının senedin bedelsiz kaldığını bildiği veya kötü niyetli olarak hareket ettiği iddia edildiğine göre bu bedelsizlik şahsi def'isinin davalı hamile karşı ileri sürülebilmesi için 6100 sayılı HMK'nun 190. maddesi gereğince davacı tarafça ispat edilme zorunluluğu bulunduğu, anılan bu hususlarda dosyaya herhangi bir ispat sunulamadığı gibi ayrıca yemin deliline de dayanılmadığı bu nedenle davacı tarafça ispatlanamayan davanın reddine karar verildiği anlaşılmıştır.
 
 ## İzmir BAM 17. HD 2024/344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002469000)
 
 Davacı vekili istinaf dilekçesinde özetle; Yerel mahkeme kararının karar ve usule aykırı olduğunu, davalı tarafından davacı aleyhine Aliağa İcra Müdürlüğü'nün 2019/514 Esas sayılı dosyasıyla icra takibi başlatıldığını, davacının tebligattan haberdar olmadığı için icra takibinin kesinleştiğini, adına kayıtlı taşınmazının satışının sırasında da borcu ödemek zorunda kaldığını, işbu davadaki ispat külfetinin davalıda olduğunu, icra takibinde salt itiraz süresinin geçirilmiş olması ve takibin kesinleşmiş olmasının alacaklının alacağının varlığını kesinleştirmeyeceğini ve ispat yükünü tersine çevirmeyeceğini, takibin kesinleşmesinin maddi hukuk açısından değil takip hukuku açısından sonuç doğuracağını, red kararında ticari defter ve kayıtların sunulmadığı ve bu şekilde ispat külfetinin yerine getirilmediği gerekçesine yer verildiğini, ancak tarafların ticari defter ve belgelere delil olarak dayanmadığını, bu nedenle yerel mahkeme kararının usul ve yasaya aykırı olduğunundan bahisle ilk derece mahkemesi kararının ortadan kaldırılarak davanın kabulüne karar verilmesini istinaf sebebi olarak ileri sürmüştür.
 
@@ -137,6 +145,8 @@ MUHALEFET ŞERHİ: 6100 sayılı HMK'nın 201. maddesine göre senede karşı il
 
 ## İzmir BAM 17. HD 2024/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994719900)
+
 Davacı vekili istinaf dilekçesinde özetle;
 Yerel mahkemenin dosya kapsamında davalının kayıtlarından hareketle bir karar verdiğini ancak davalı tarafın, müvekkilinden aldığı faturaları kayıtlarına intikal ettirmesine karşın bir faturayı kayıtlarına intikal ettirmediğini, müvekkilinin, işbu faturayı BS formunda gösterdiği ve vergisel yükümlülüklerini yerine getirdiği, müvekkilince yapılan bildirim dolayısıyla faturanın varlığı ve davalının bilgisi dahilinde olduğunun açık olduğunu, bu kapsamda 128.664,84 TL'lik faturanın varlığının kabulü ile müvekkilinin davalıdan alacaklı olduğunun kabulünün elzem olduğunu, bilirkişinin ön inceleme ve kendisine verilen görevin dışına çıkarak bir rapor hazırladığını, dolayısıyla buna bağlı verilen hükmün kabulünün mümkün olmadığını, müvekkilinin malları teslim ettiği açık olup buna karşı teslim etmeme olgusunu ispatla yükümlü olan davalı tarafın herhangi bir ödeme yapmadığı gibi teslim etmemeye ilişkin de ispat faaliyetinde bulunmadığını, davalı tarafın müvekkiline takip talebinde belirtilen miktar kapsamında ticari ilişkin gereği borcu bulunmadığını, davalı tarafın kötü niyetli olarak takibe itiraz ettiğini, dolayısıyla müvekkilinin malları teslim ettiğinin açık olduğunu, teslim etmeme
 olgusunu ispatla yükümlü olan davalı tarafın, herhangi bir ödeme yapmadığı gibi teslim etmemeye ilişkin de ispat faaliyetinde bulunmadığını, davalı tarafın müvekkiline takip talebinde belirtilen miktar kapsamında ticari ilişki gereği borcu bulunduğunu, tüm bunlara karşın davalı tarafça kötüniyetli olarak takibe itiraz edildiğini, işbu itirazın iptali ile takibin devamına karar verilmesi gerektiğini, bununla birlikte dosya kapsamında birbiri ile çelişkili iki rapor söz konusu olup iki farklı raporun varlığı halinde mahkemenin 3. bir bilirkişiden rapor alarak çelişkisinin giderilmesi gerektiğini, müvekkilinin, davalı taraf adına düzenlediği faturaları defter ve kayıtlarına intikal ettirerek vergi dairesine bildirdiği, davalı tarafın ise inkar etmediği bu faturalar için herhangi bir bildirim yapmadığı, kararı kabul etmemekle birlikte vekalet ücretinin de hukuka aykırı tespit edildiğini, davanın kısmen kabul kısmen red ile sonuçlanmadığını, hükmedilen vekalet ücretinin maktu olması gerekirken 5.489,25 TL'lik bir vekalet ücretine hükmedildiğini, bu nedenlerle İzmir 6.
@@ -160,7 +170,7 @@ Davacı vekili dava dilekçesinde özetle; dava konusu senedin müvekkillerince 
 
 …
 
-Davalılar vekili cevap dilekçesinde özetle; davacı tarafça açılmış bulunan menfi tespit davası haksız olup ileri sürülen hususlar usule ve yasaya aykırı olduğunu, dava konusu senedin alacaklısının davalı müvekkillerinin murisi İbrahim Aydın olduğunu, muris İbrahim Aydın'ın vefat etmesi nedeniyle senedin müvekkilleri tarafından tespit edildiğini ve defalarca borçlulardan ödeme talep edildiğini, borçluların ödeme yapmaması nedeniyle ... İcra Müdürlüğü'nün ...
+Davalılar vekili cevap dilekçesinde özetle; davacı tarafça açılmış bulunan menfi tespit davası haksız olup ileri sürülen hususlar usule ve yasaya aykırı olduğunu, dava konusu senedin alacaklısının davalı müvekkillerinin murisi ... olduğunu, muris ...'ın vefat etmesi nedeniyle senedin müvekkilleri tarafından tespit edildiğini ve defalarca borçlulardan ödeme talep edildiğini, borçluların ödeme yapmaması nedeniyle ... İcra Müdürlüğü'nün ...
 
 …
 
@@ -171,6 +181,8 @@ Yasa'nın 233. maddesi uyarınca, yemin mahkeme huzurunda eda olunur. Hâkim, ye
 Davacılar vekilinin istinaf talebinin KABULÜ İLE; ... Mahkemesi tarafından verilen ... Esas, .. Karar sayılı 17/09/2024 tarihli kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2024/163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990464800)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 6. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2018/463 Esas - 2020/410 Karar sayılı kararıyla; "...Toplanan deliller ve tüm dosya kapsamına göre; davacının keşidecisi olduğu takip ve dava konusu üç ayrı bononun elden ödenmeleri nedeniyle bedelsiz bulunduklarını iddia ettiği, takip ve dava konusu bono bedellerinin ödendiklerinin ancak yazılı delil ile ispat edilebileceği, yazılı delil sunamayan davacının dava dilekçesinde yemin deliline de dayanmadığı ve ödeme olgusunu ispat edemediği anlaşılmakla davanın reddine" karar verilmiştir.
 

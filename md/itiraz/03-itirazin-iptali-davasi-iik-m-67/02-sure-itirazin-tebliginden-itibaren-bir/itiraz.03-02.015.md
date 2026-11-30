@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 4. HD 2024/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998939200)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirkete ait ... plakalı aracın, 25/02/2017 tarihinde diğer davalı ...’ın sevk ve idaresinde iken, hatalı ve kontrolsüz şekilde geri manevra yapması nedeni ile müvekkil şirkete ait ... plakalı araca sağ ön köşe çamurluk ,tampon ve kaput kısımlarına çarpması sonucunda maddi hasarlı trafik kazası meydana geldiği, kazanın oluşumuna davalı sürücünün kusurlu hareketlerinin neden olduğu, ... plakalı araç, ... A.Ş.ye zorunlu mali sorumluluk sigortası ile sigortalandığı, müvekkil şirket tarafından 16.500,00 TL Değer kaybı ve 1.500,00 TL kazanç kaybı için İzmir 22.
 
 …
@@ -44,6 +46,8 @@ Davacı ve davalı şirket vekilinin tüm istinaf nedenleri yerinde görülmedi�
 
 ## İstanbul BAM 4. HD 2024/389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989708000)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; Haksız fiil sebebiyle uğranılan zararın tazmini için yapılan icra takibine vaki itirazın iptali talebine ilişkindir. Davacı tarafça delil olarak klasör halinde sunulan hasar tespit tutanaklarına göre davaya konu haksız eylemler 09/07/2005 ile 28/11/2008 tarihleri arasında gerçekleşmiştir. Davacı ...'nun teknik personeli tarafından, davaya konu eylemler tutanağa bağlanmıştır. Hasar bedelinin ödenmesi için de davalıya yazı ile bildirimde bulunulmuştur.Dava, haksız eylem sebebiyle uğranılan zararın giderilmesi isteminden ibarettir.
@@ -54,6 +58,8 @@ Fıkrası " Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinde
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf talebinin USULEN KABULÜ ile Gebze Asliye Ticaret Mahkemesi'nin 28/09/2021 tarih, 2021/19 Esas - 2021/742 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2024/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014505500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; program kullanımının iptaline ilişkin mail ile bildirim yapıldığı, program iptal bildiriminden sonra sözleşme kapsamında taraflar arasında her hangi bir işlem tesis edilmediği, iptal bildirimin davalıya ait tesisin otel statüsünden çıkılıp Milli Eğitim Bakanlığı'ndan ruhsatlı Özel Kız Yurdu'na dönüşüm nedeniyle "haklı sebep" olarak kabul edileceği, haklı sebeple sona erme halinde sözleşmedeki ceza-i şart miktarının talep edilmesinin mümkün olmayacağı gerekçesiyle davanın reddine, kötü niyet tazminatı şartları bulunmadığından davalının kötü niyet tazminatı talebinin de reddine karar verilmiştir.
 
@@ -67,6 +73,8 @@ Taraflar yapılan sözleşmelerin 1 yıl süre ile devam edeceğini kararlaştı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1)Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 bendi gereğince esastan REDDİNE,2)Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 19. Asliye Ticaret Mahkemesinin 2018/832 Esas, 2020/375 Karar ve 08/09/2020 tarihli kararının HMK'nın 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010674600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tarafların ticari defter ve belgeleri üzerinde bilirkişi incelemesi yapılmasına karar verilmiş taraf ticari defter ve belgeleri yönünden SMMM ...'den alınan kök ve ek bilirkişi raporlarında özetle; davacının 2015-2016 yılı ticari defterlerinin usulüne uygun tutulduğu, taraflar arasında ticari bir ilişki bulunduğu ve ilişkinin fatura ödeme şeklinde işlediği davacının defterlerine göre dava konusu yaptığı 31.12.2015 tarih ve ... nolu 3.640,00 USD faturanın kayıtlarında ödenmiş gözüktüğü, 25.05.2016 tarih ... nolu 4.300,00 Euro faturanın 1.822,04 eurosunun ödenmemiş gözüktüğü, davacının davalıdan 1.822,04 Euro ( 6.782,00 TL) alacaklı olduğunu, davalının defterlerine göre ise davalının davacıdan cari hesap alacağının 2.118,27 TL olduğunu bildirmiş, taraflar arasında celp olunan BA-BS inceleme dökümüne göre ise de taraflar arasında ticari alışverişte davacının 107.840,60 TL; davalının 105.722,3 TL yönünden bildirim yapmış olduğunu mütalaa etmiştir.
 
@@ -111,6 +119,8 @@ Somut uyuşmazlıkta; Davalı tarafından icra dosyasına sunulan itiraz dilekç
 
 ## İstanbul BAM 14. HD 2024/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003657000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... davacının talebinin davalı taraf ile aralarında imzalanan sigorta poliçesinden kaynaklanan alacağın tahsili amacı ile başlatılan icra takibine davalı tarafından yapılan itirazın iptali istemine ilişkin olduğu, taraflar arasındaki uyuşmazlığın taraflar arasında sözleşme ilişkisinin devam edip etmediğine, davalı tarafın sigorta sözleşmesinden caymış sayılıp sayılmayacağının tespitine yönelik olduğu, davalı tarafın ilgili sigorta sözleşmesinden caymış sayılıp sayılmayacağının ispata muhtaç olduğu, TTK m. 1434/2.
 
 …
@@ -122,6 +132,8 @@ Somut uyuşmazlıkta; Davalı tarafından icra dosyasına sunulan itiraz dilekç
 HÜKÜM: Yukarda açıklanan gerekçelerle; Davalı vekilinin istinaf başvurusunun esastan reddine; davacı vekilinin istinaf başvurusunun kısmen kabulü ile HMK'nın 353/1.b.2. maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının icra inkâr tazminatı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2024/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007263900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... alacaklı olduğu istanbul ... icra müdürlüğü’nün ... E. sayılı dosyasına yapılan itiraz dolayısıyla istanbul 8.
 
@@ -139,6 +151,8 @@ Davanın süresinde açıldığının kabulü ile dosyada mübrez 08.05.2019 tar
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-İstanbul 15. Asliye Ticaret Mahkemesi'nin, 2017/732 Esas, 2020/518 Karar sayılı ve 29/09/2020 tarihli kararının HMK'nin 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2024/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987846800)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; icra takibinin ve arabuluculuk görüşmelerinden 2 yıl sonra dava açıldığını, davanın usulden reddedilmesi gerektiğini, davacının çalışanı ... ile makine alımında anlaşarak 13.000,00 TL ödediğini, bu makinede kullanılacak yedek parçaları çalıştığı firmadan uygun bir şekilde temin edebileceğini, ancak davalıya herhangi bir mal teslim edilmediğini, davacının ise ... ile birlikte hareket edebileceği ihtimalinin olduğunu bildirerek davanın reddine, karar verilmesini talep etmiştir.
 

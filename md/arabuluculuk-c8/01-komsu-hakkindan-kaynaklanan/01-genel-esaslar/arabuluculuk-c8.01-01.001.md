@@ -20,4 +20,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2025/3077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164755900)
+
 Temyizen incelenen geçit hakkı tesisine ilişkin dava, zorunlu arabuluculuğun getirildiği 01.09.2023 tarihli düzenlemeden sonra açılmış olup, bu şart yerine getirilmediğinden karar usul ve yasaya uygundur. Açıklanan nedenle hükmün onanması gerekmiştir.

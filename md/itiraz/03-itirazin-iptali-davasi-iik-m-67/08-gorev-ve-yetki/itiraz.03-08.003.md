@@ -85,6 +85,8 @@ teknik anlamda bir alacak veya tazminat davası olmadığından dava neticesinde
 
 ## İstanbul BAM 55. HD 2026/1824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207359900)
+
 Davacı; müvekkil ...A.Ş. ile davalı arasında imzalanmış araç kiralama sözleşmesine istinaden kesin muaccel ve daha önce icra takibine konu edilmemiş faturaların bakiye bedeline ilişkin başlatılan İstanbul 4. İcra Dairesi ... Esas sayılı icra dosyasına yapılan itirazın iptali ile %20’den az olmamak üzere icra inkâr tazminatına hükmedilmesini, borçlunun mal kaçırma ve adres değiştirme ihtimali bulunduğundan borçlu aleyhine ihtiyati haciz kararı verilmesini talep etmiştir.
 
 Mahkeme; "..Somut olayda, taraflar arasında araç kiralama sözleşmesi bulunmakta olup, uyuşmazlık bu sözleşme kapsamında, davacının davalıdan alacağına istinaden başlattığı icra takibine, davalının itirazının iptali istemine ilişkindir. Dava, 08/12/2014 tarihinde 6100 sayılı HMK'nın yürürlüğe girmesinden sonra açıldığına ve kira ilişkisinden kaynaklandığına göre görevli mahkeme Sulh Hukuk Mahkemesidir.Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler.

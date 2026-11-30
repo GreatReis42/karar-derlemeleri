@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182750700)
+
 10.07.2015 tarihli, 10.07.2018 ödeme tarihli, 1.000.000,00 TL’lik senedin davacı şirketin ticari defter ve belgelerinde kayıtlı olmadığı, davacı tarafın ticari defterlerinin kapanış tasdikleri bulunmadığından lehe delil olarak kullanılamayacağı, ayrıca senet lehdarı davalının tacir olup olmadığının da belli olmadığı, kaldı ki davalı tacir olsa dahi, davacının yevmiye defterlerinin kapanış tasdiki olmadığından yine delil olabilme özelliği bulunmadığı, gelinen aşama itibarıyla davacının, icra takibine konu bonoya karşı ileri sürdüğü bedelsizlik (menfi tespit) iddiasının senetle ispatlanamadığı, davacı ticari defterlerinin de kendi lehine delil olma vasfını içermediği belirtilmiştir.Limited Şirketlerde "Özen ve bağlılık yükümlülüğü, rekabet yasağı başlıklı" TTK 626/1 maddesinde; (1) "Müdürler ve yönetimle görevli kişiler, görevlerini tüm özeni göstererek yerine getirmek ve şirketin menfaatlerini, dürüstlük kuralı çerçevesinde, gözetmekle yükümlüdürler. 202 ila 205'inci madde hükümleri saklıdır." hükmü düzenlenmiştir.
 Madde gerekçesinde "Şirketin menfaatinin gözetilmesinin" şirketin menfaatinin kişisel menfaatlere ve başkalarının menfaatlerine feda edilmemesi, diğer menfaatlerin arkasına konulmaması anlamına geldiği, şirket menfaatinin gözetilmesinin, müdürlük görevinin yapılışına ilişkin doğal bir gereklilik olduğu, bağlılık yükümü içinde de değerlendirilemeyeceği, şirket menfaatlerinin gözetilmesinin ölçüsünün dürüstlük kuralı olduğu açıklanmıştır. Davalının temsilci olduğu dönemde senedin davacı şirket defterlerinde kayıtlı olmadığı, senedin düzenleme tarihinin 2015 yılı olduğu, Savcılık dosyasında sunulu bilirkişi raporunda 2018 yılında davacının oğlunun sermaye girişi yapıldığı tespit edilmiş ise de, bu bononun düzenleme tarihinden sonra olması nedeniyle dikkate alınamayacağı, bu durumda temsilcinin, ortağı ve yetkilisi olduğu, kendi oğlu lehine ve temsil ettiği davacı şirket aleyhine/zararına yaptığı işlemlerin, TTK 626.
 
@@ -33,6 +35,8 @@ Madde gereğince şirket temsilcisinin özen ve bağlılık yükümlülüğü il
 Davacı vekilinin istinaf isteminin KABULÜ ile,2-İstanbul 10. Asliye Ticaret Mahkemesinin 25/01/2023 tarih, 2020/696 E., 2023/77 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172413200)
 
 Davacı vekili istinaf dilekçesinde özetle; İstinaf kararından önce alınan bilirkişi raporunda, taraflar arasındaki husumete konu çekin üzerindeki ... Döküm Şirketine ait imzaların, ...Ticaretin yetkilisi ...'ın eli ürünü olmadığı kanaatine varıldığı belirtildiğini, dava konusunun davacı ...'ın yetilisi olduğu ... Döküm şirketine borcunun olup olmadığına ilişkin olduğunu, TBK 131 maddesi gereğince asıl borç ifa ya da diğer bir sebeple sona erdiği takdirde, rehin, kefalet, faiz ve ceza koşulu gibi buna bağlı hak ve borçlar da sona ermiş olur.
 
@@ -65,6 +69,8 @@ Davacının istinaf başvurularının KABULÜ ile Manisa Asliye Ticaret Mahkemes
 
 ## İzmir BAM 11. HD 2025/1194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169406700)
+
 Somut olayda, taraflar arasında sözlü olarak yapıldığı iddia edilen komisyonculuk sözleşmesinden kaynaklı alacağın tahsili amacıyla davacı tarafından davalı aleyhine İzmir 21. İcra Müdürlüğü'nün 2020/6504 E sayılı takip dosyasıyla 58.564,52-TL'nin tahsil için icra takibine girişildiği, aldırılan bilirkişi raporlarına göre davacının 2020 yılı yevmiye defterinin kapanış onayının süresinde yapılmamış olması nedeniyle davacının ticari defterlerinin sahibi lehine delil niteliğinin bulunmadığı, davalı tarafça yapılan T.918 T.
 919 T.920 T.921 T.922 nolu tediye makbuzu ödemeleri toplamı olan 20.817,06-TL'nin davacının ticari defterlerinde kayıtlı olması nedeniyle söz konusu ödeme miktarının davacının alacağından mahsup edildiği, mahkemece aldırılan 20.06.2022 tarihli bilirkişi raporunun sonuç bölümünün 3 nolu bendinde davacının yevmiye defterinde dava konusu faturaların tamamının peşin tahsil edilmiş faturalar olarak kayıtlı olduğunun tespit edildiği, dava dosyasına sunulan ve 14.03.2020 tarihine dek davalı tarafından davacıya gönderilen cari hesaba ilişkin bilgilendirme mailleri ekindeki hesap takip çizelgesinde 14.03.2020 tarihi itibarıyla davalının davacıya borçlu olmadığının tespit edildiği, yine mahkemece davacının imzası bulunduğu iddia olunan tahsilat makbuzlarının davacının ticari defterlerinde kayıtlı olup olmadığının tespiti hususunda bilirkişiden ek rapor aldırılmasına karar verilmiş olmasına karşın, ilgili yıla ait ticari defterlerin davacı tarafça dosyaya sunulmaması nedeniyle ek rapor düzenlenemediğinin anlaşılmış olmasına göre, yerel mahkemece verilen kararda herhangi bir isabetsizlik bulunmadığı değerlendirilerek, yerinde görülmeyen davacı vekilinin istinaf itirazlarının HMK'nun 353/1-b.1
 maddesi gereğince reddine karar vermek gerekmiştir.
@@ -74,6 +80,8 @@ maddesi gereğince reddine karar vermek gerekmiştir.
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171708700)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında ticari ilişkinin mevcut olduğunu, takip ve davaya konu alacağın dayanağı malların davacıya davalı tarafından kargo gönderileriyle teslim edildiğini, İstanbul 4.İcra Müdürlüğü’nün ... sayılı icra takip dosyası ve bu dosyadan ilamsız icra takibine konu edilen 02.01.2014 tanzim tarihli, her biri 1.250 USD bedelli ve ödeme tarihleri 30.09.2014, 30.11.2014, 31.12.2014 olan 3 adet bonolardaki imzaların davacıya ait olduğunu, davacının bu yöndeki itirazlarının yerinde olmadığını, takip türünün ilamsız takip olduğunu, davacı tarafın kambiyo senedine mahsus takiplerde ileri sürülebilecek zamanaşımı itirazını davaya konu ilamsız icra takibinde ileri sürmesinin isabetli olmadığını savunarak haksız ve dayanaksız davanın reddini, işbu davanın açılmasında ve borcun ödenmemesinde tamamen kötüniyetli olan davacı hakkında İ.İ.K. md 72/4 uyarınca alacağın %20’sinden az olmamak üzere kötüniyet tazminatına karar verilmesini talep etmiştir.
 
@@ -106,6 +114,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Adana BAM 9. HD 2025/986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149806300)
+
 İlk Derece Mahkemesi kararında özetle; "... Mahkememizce yapılan yargılama neticesinde; ....
 
 …
@@ -129,6 +139,8 @@ Somut olayda, Mahkemece mali müşavir bilirkişiden alınan 30.01.2020 tarihli 
 İLK DERECE MAHKEME KARARI: Mahkemece; tüm dosya kapsamı ispat yükü kendisinde olan davacının ticari defterlerinin usulüne uygun tutulmuş olması, davalının defterinin usulüne uygun tutulmamış olması sebebiyle davacının defterlerinin kendi lehine delil teşkil edeceği ve bu kapsamda davacının davalıya ihtarname ile kendisine bildirilen bedel yönünden borçlu olmadığını ispat ettiği gerekçeleriyle; davanın kabulü ile davacının davalıya .. TL borçlu olmadığının tespitine, davacının kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 ## Ankara BAM 31. HD 2025/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170613700)
 
 Davacı vekili, müvekkilinin, kreş, okul ve okul öncesi eğitim için gerekli olan tüm araç ve gereçleri satan imalatını yapan bir firma olduğunu, davalı taraf ile, yine davalı firmanın işletmesine yapılacak olan mobilya vb. işlerin yapılması için aralarında sözlü anlaşma yaptıklarını, davalı yanın müvekkili şirketten fiyat teklifi istediğini ve müvekkilinin de fiyat listesini sunduğunu ve anlaşmanın sağlandığını, davalı yana mal verildiğini ancak bu malların bedellerinin bir kısmının müvekkiline ödenmediğini, yapılan işin bedeli olan 20.11.2017 tarih 015604 sıra no.lu faturanın kesilerek davalı şirkete kargo ile gönderildiğini, 05.12.2017 tarihinde tebliğ edildiğini, verilen mal ve imalatların toplam bedelinin 248.441,34 TL olduğunu, davalı yanın bu miktarların bir kısmını 15.07.2017 tarihli 4.000,00 TL'lik, 15.08.2017 tarihli 1.500,00 TL'lik senet, 28.07.2017 tarihli 9.097,20 TL, 30.09.2017 tarihli 17.995,00 TL'lik çek, 29.07.2017tarihli 20.000,00 TL'lik çek, 26.07.2017 tarihli ...
 
@@ -158,6 +170,8 @@ Mahkemece, davacının talebinin kaybettiğini iddia ettiği çekin istirdadına
 
 ## Sakarya BAM 7. HD 2025/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142315300)
+
 Davalılar vekili cevap dilekçesinde özetle; alacağın varlığının kooperatif bilançosu ile sabit olduğu, yapılan haciz ve tahsilat işlemlerinin usulüne uygun olduğu, bilançonun resmi belge niteliği haiz olduğu, müteveffanın ... ile profesyonel iş ilişkisi dışında bir bağlantı veya anlaşması bulunmadığı, kat maliklerinin aidat yatırmakla yükümlü oldukları, davacının iddia ve taleplerinin tümünün gerçek dışı olup dürüstlük kuralına aykırı olduğu beyanı ile davanın reddini talep etmiştir.
 
 …
@@ -166,7 +180,7 @@ Davalılar vekili cevap dilekçesinde özetle; alacağın varlığının koopera
 
 …
 
-Davacı vekili istinaf dilekçesinde özetle; yerel mahkemece ticari defterlerin 6100 sayılı kanunun 222/4 maddesi gereğince davacı aleyhine delil teşkil ettiği; ticari defterlere göre davalıların murisi Necdet Menekşenin davacı kooperatiften 125.854,79-TL alacaklı olduğu; bilirkişi raporunda tevsik edilmeyen 64.873,35-TL ile ticari defter kayıtlarına mükerrer işlendiği tespit edilen 8.883,65-TL'nin 125.854,79-TL'den mahsup edilmesine rağmen bilirkişinin bu mahsup işlemine mahkemece iştirak edilmediği, çünkü davacı şirketin davalıların kusuru nedeni ile davacının uğradığı zarara ilişkin Kocaeli 2.
+Davacı vekili istinaf dilekçesinde özetle; yerel mahkemece ticari defterlerin 6100 sayılı kanunun 222/4 maddesi gereğince davacı aleyhine delil teşkil ettiği; ticari defterlere göre davalıların murisi ...nin davacı kooperatiften 125.854,79-TL alacaklı olduğu; bilirkişi raporunda tevsik edilmeyen 64.873,35-TL ile ticari defter kayıtlarına mükerrer işlendiği tespit edilen 8.883,65-TL'nin 125.854,79-TL'den mahsup edilmesine rağmen bilirkişinin bu mahsup işlemine mahkemece iştirak edilmediği, çünkü davacı şirketin davalıların kusuru nedeni ile davacının uğradığı zarara ilişkin Kocaeli 2.
 
 …
 

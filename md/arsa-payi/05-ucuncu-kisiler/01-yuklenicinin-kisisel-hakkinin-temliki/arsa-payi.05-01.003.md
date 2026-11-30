@@ -133,7 +133,7 @@ Ayrıca yükleniciye bırakılan bağımsız bölüm yüklenicinin temlik ettiğ
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985044700)
 
-Davacılar vekili asıl dava dosyasına konu dava dilekçesinde özetle; arsa sahibi müvekkilleri ile müteahhit Cemalettin Tutaş-Tuztaş İnşaat Taah. Arasında Sivas Merkez Kılavuz Mah.
+Davacılar vekili asıl dava dosyasına konu dava dilekçesinde özetle; arsa sahibi müvekkilleri ile müteahhit ...-Tuztaş İnşaat Taah. Arasında Sivas Merkez Kılavuz Mah.
 
 …
 
@@ -180,7 +180,7 @@ Davacı vekili dava dilekçesinde; müvekkilleri ile davalılardan .... San. ve 
 
 …
 
-Davalı ... Tokay cevap dilekçesinde; davacıların ellerindeki hisselere isabet eden bir daire bulunmadığını, ayrıca kendisi gibi binada yer satın alan iyi niyetli şahısların mağdur edilmesi amacıyla bu davanın açıldığını beyanla, davanın reddinin talep etmiştir.
+Davalı ... cevap dilekçesinde; davacıların ellerindeki hisselere isabet eden bir daire bulunmadığını, ayrıca kendisi gibi binada yer satın alan iyi niyetli şahısların mağdur edilmesi amacıyla bu davanın açıldığını beyanla, davanın reddinin talep etmiştir.
 
 …
 

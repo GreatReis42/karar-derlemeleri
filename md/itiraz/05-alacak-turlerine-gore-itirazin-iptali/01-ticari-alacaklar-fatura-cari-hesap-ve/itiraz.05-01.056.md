@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048758400)
+
 …
 
 : Dava, ticari satım sözleşmesine dayalı faturadan kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. İstinafa gelen uyuşmazlık temelde, davacının alacağının bulunup bulunmadığı ve borcun ödenip ödenmediği noktasındadır. Davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul ... İcra Müdürlüğünün ... Esas sayılı takip dosyasında, ".fatura alacağından 5 kalem toplam 78.000,00 TL tahsilatın düşümü ile bakiye kalan 90.209,00 TL care hesap ekstresinin tahsili" sebebine dayalı olarak 90.209,00 TL asıl alacağın 9.181,93 TL işlemiş faiziyle birlikte tahsili istemiyle 24/02/2017 tarihli takip talebi ile ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Mahkemece uyuşmazlığın çözümü için tarafların ticari defterlerinin incelenmesine karar verilmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK)'nun 222.
@@ -35,6 +37,8 @@ Eldeki davada, davacı kendi ticari defterlerine göre peşin tahsil ettiği fat
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022180300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Taraflar arasında yazılı bir sözleşmeye dayalı olmayan navlun/taşımacılık hizmetleri alım/satımına dayalı bir ticari ilişki bulunduğu hususunda taraflar arasında uyuşmazlık bulunmadığı, aralarında bir cari hesap sözleşmesi bulunmamasına rağmen birbirlerinden alacaklarını ayrı ayrı istemekten karşılıklı olarak vazgeçip bunları kalem kalem alacak ve borç şekline çevirerek hesabın kesilmesinden çıkacak bakiyeyi isteyebilecekleri hesap şeklinde çalıştıkları, davaya konu ihtilafın, davacı şirketin takip dayanağı yaptığı USD cinsi faturalara dayalı C/H ekstresinden kaynaklı olarak davalı şirketten alacaklı olup olmadığı ve alacaklı ise miktarı hususlarında olduğu, anlaşılmıştır.
 
@@ -63,6 +67,8 @@ esastan reddine karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şe
 
 ## İstanbul BAM 14. HD 2024/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022542400)
+
 Hukuk Dairesinin 2015/10824 Esas, 2016/4180 Karar ve 08.03.2016 tarihli ilamı ile onandığı, onama ilamına karşı yapılan karar düzeltme talebinin ise aynı dairenin 2016/10287 Esas, 2017/5816 Karar ve 13.09.2017 tarihli ilamı ile reddedildiği, davacı tarafça önceki kararın onanması aşamasından sonra yukarıda yer verilen dava konusu icra takibini başlattığı, davalı şirketin takibe karşı itiraz ettiği, davacının ise İİK 67 maddesi gereğince 1 yıllık hak düşürücü süre içerisinde iş bu davayı açmış olduğu anlaşılmıştır. 25.09.2017 tarihli bilirkişi heyet raporunda; 24.07.2017 günü taraf vekilleri ile birlikte davalı şirket bilgisayar sistemi üzerinde yapılan inceme ve işbu rapor ekindeki (Ek-3) 06.07.2012 tarihli elektronik postalar ile bu tarihteki IP log kayıtlarına ilişkin bilgisayar çıktıları dikkate alındığında, davalı tarafından tek taraflı olarak hazırlanan yeni prim sisteminin davalı tarafından davacıya 06.07.2012 tarihli elektronik posta ile bildirildiği ve sözleşmenin 6.2. madde hükmünün bu şekilde yerine getirildiği, taraflar arasında bu konudaki uyuşmazlık devam ettiğinden, ayrıca yeni prim sistemi değişikliğinin tekrar, Beyoğlu ...
 
 Noterliğinin 14.12.2012 tarih ve ... yevmiye sayılı ihtarnamesi ile de komisyon oranlarının tek taraflı olarak değiştirildiğinin davacıya yazılı olarak bildirildiği ve ekinde yeni prim sisteminin gönderildiği, huzurdaki uyuşmazlık konusu davada davalı ... tarafından tek taraflı hazırlanan yeni prim sisteminin taraflar arasında akdedilen Distribütörlük Sözleşmesinin 6.2. bahsi geçen ve davalı ...'a değişiklik yetkisi verilen Komisyon oranındaki değişikliği içermediği, komisyon oranında değişiklik demek tabirinin, örneğin Şehir içi görüşmeler için belirlenen %3,5'luk komisyon oranını %4'ye düşürmek olduğu, taraflar arasında akdedilen Distribütörlük Sözleşmesinin Komisyon Oranı ve Mali Hükümler başlıklı 6.2. maddesi davalı ...'a, abonenin arama görüşme tipi ve süresine göre belirlenen (Airtime) Komisyon oranlarına göre hakediş hesap yöntemini yok sayarak, aktivasyon performans prim sistemi yöntemine göre hakediş hesaplama yetkisi vermediği, taraflar arasında uyuşmazlık konusu olan ve davalı tarafından tek taraflı hazırlanan bu yeni prim sisteminin, taraflar arasında akdedilen 29.11.2010 tarihli Distribütörlük Sözleşmesinin, Tarafların Hak ve Yükümlülükleri başlıklı 5.3. ve 5,16.
@@ -75,6 +81,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar
 
 ## İstanbul BAM 43. HD 2024/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035309400)
+
 Noterliğinin 18.08.2014 tarih ... yevmiye numaralı ihtarnamesinde davalılara ... ve ... numaralı 2 adet borçlu cari hesap ile .., ... ve ... numaralı 3 adet gayri nakdi çek kredisi hesabı için kat ihtarı yapıldığı, ... numaralı borçlu cari hesabın 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 6.000,00 TL anapara, 229,83 TL faiz, 11,50 TL BSMV olmak üzere 6.241,33 TL alacaklı olduğu , ... numaralı borçlu cari hesabın 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 3.000,00 TL anapara, 45,06 TL faiz, 2,26 TL BSMV olmak üzere 3.047,32 TL alacaklı olduğu, ... numaralı gayri nakdi çek kredisi hesabının 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 1.120,00 TL anapara, 84,00 TL faiz, 4,20 TL BSMV olmak üzere 1.208,20 TL alacaklı; ... numaralı gayri nakdi çek kredisi hesabının 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 1.120,00 TL anapara, 42,00 TL faiz, 2,10 TL BSMV olmak üzere 1.164,10 TL alacaklı ; ... numaralı gayri nakdi çek kredisi hesabının 18.08.2014 tarihinde kat edilerek bankanın bu tarih itibari ile 1.120,00 TL anapara, 55,44 TL faiz, 2,77 TL BSMV olmak üzere 1.178,21 TL alacaklı olduğu
 belirtilmiştir.Davacı takip alacaklısı tarafından, kredi borçlusu dava dışı şirket ve davalı kefiller hakkında, Bakırköy ... İcra Müdürlüğünün ... Esas sayılı takip dosyasında "kredi " sebebine dayalı olarak çek yasal yükümlülük bedeli ile faiz, BSMV ve masraf dahil olmak üzere toplam 38.447,81 TL üzerinden 11.09.2014 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Davalılar, kefaletin geçerli olmadığını savunmuşlardır. Davalıların 12.07.2012 ve 19.07.2012 tarihli kredi sözleşmelerinde müteselsil kefil oldukları görülmekle kefalet sözleşmelerinin imzalandığı tarihte yürürlükte olan 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 583.maddesinde "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz.
 
@@ -83,6 +91,8 @@ belirtilmiştir.Davacı takip alacaklısı tarafından, kredi borçlusu dava dı
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024069700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucund; "...taraflar arasında yapılan bayilik sözleşmesi ile ... tarafından davalı bayiye ürünlerin satışının yapılacağı, bayinin sözleşme kapsamında süresi içinde borçlarını ... Bayi'ne ödememesi halinde, ...
 
@@ -96,6 +106,8 @@ Bu takibin cari hesap borcuna mahsuben yapıldığı tartışmasızdır. Dava ko
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 17. HD 2024/519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010088600)
 
 Davalı vekili cevap dilekçesi ile, davacı tarafın dava dilekçesinde belirttiği alacağı için İzmir 26.
 
@@ -120,6 +132,8 @@ A.Ş.' hakkında 31/08/2016 tarihinde 574.000,00 TL'si asıl alacak ve 50.692,85
 İzmir 4. Asliye Ticaret Mahkemesi'nin 13/03/2020 tarih, 2016/1434 Esas ve 2020/228 Karar sayılı hükmünün 6100 sayılı HMK’nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2024/506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022501600)
 
 6102 sayılı Türk Ticaret Kanunu’nun (TTK) 89. maddesine göre iki kişinin herhangi bir hukuki sebep veya ilişkiden doğan alacaklarını teker teker ve ayrı ayrı istemekten karşılıklı olarak vazgeçip bunları kalem kalem alacak ve borç şekline çevirerek hesabın kesilmesinden sonra çıkacak artan tutarı isteyebileceklerine ilişkin sözleşme cari hesap sözleşmesi olarak tanımlanmıştır. Aynı maddede cari hesap sözleşmelerinin yazılı yapılmadıkça geçerli olmayacağı belirtilmiştir. Buna göre, taraflar arasında yazılı bir cari hesap sözleşmesi bulunmadıkça TTK’ nın cari hesaba ilişkin hükümleri uygulanamayacaktır.Açık hesap ilişkisi ise önceki borçlar tahsil edilmemesine rağmen taraflar arasındaki ticari ilişkinin devam etmesi durumudur. Açık hesap ilişkisinde taraflar tek taraflı ya da karşılıklı olarak alacaklarını hesaba kaydedip belirli hesap dönemlerine bağlı kalmaksızın hesaplaşma yaptıklarından, bu ilişkiye TTK’ daki cari hesaba ilişkin hükümleri uygulanamaz.
 (Yargıtay HGK'nın 2017/19-1634 Esas, 2018/633 Karar sayılı kararı) Somut olayda taraflar arasında yazılı bir cari hesap sözleşmesi bulunmayıp, davacı da takipte ticari defterlerinde yer alan bakiye alacağına dayanarak takip başlatmış ve takibin dayanağı olarak cari hesap sözleşmesini göstermemiştir. Tarafların ticari defterlerindeki kayıtlara göre ticari ilişkinin açık hesap şeklinde devam ettiği ve davacının takipte "cari hesap sözleşmesine" dayanmayıp, açık hesap ilişkisine dayandığı, itirazın iptali davasında da alacağın dayanağının aynı şekilde gösterildiği anlaşıldığından, davalı vekilinin itirazın iptali davası ile takip konusu alacağın dayanağının aynı olmadığı yönündeki istinaf nedeni yerinde değildir. 2-Diğer taraftan davalı vekili, davacının ticari defterlerinin tek başına delil niteliğinde olmadığını, ticari defterlerinin usulüne uygun tutulmadığını, bu nedenle borçları olmadığını savunmuştur. Mahkemece 31/12/2016 tarihli mutabakat metni örneği davalıya tebliğ edilerek, belge kendileri tarafından gönderilmemişse iki haftalık kesin süre içinde beyanda bulunulması, aksi halde belgenin kendileri tarafından gönderildiğinin kabul edileceği ihtar edilmiştir.

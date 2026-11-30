@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/4013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168732000)
+
 Uyuşmazlık, taraflar arasındaki ihtiyari arabuluculuk belgelerinin geçerli olup olmadığı ile davacının dava konusu alacaklara hak kazanıp kazanmadığı hususlarına ilişkindir.
 
 Ülkemizde hukuk uyuşmazlıklarında alternatif bir uyuşmazlık çözüm yöntemi olarak arabuluculuk, ilk defa 07.06.2012 tarihli ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 6325 sayılı Kanun) ile kabul edilmiştir. Daha sonra başta 12.10.2017 tarihli ve 7036 sayılı İş Mahkemeleri Kanunu olmak üzere bazı kanunlarla arabuluculuk, dava şartı hâline getirilmiştir.
@@ -71,6 +73,8 @@ Davacının yıllık ücretli izin talebi bakımından da davacının çalışma
 
 ## Yargıtay 9. HD 2025/3786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146516800)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgelerinin 6325 sayılı Kanun'un 18/5 hükmü kapsamında geçerli bir anlaşma belgesi olup olmadığı ve buna göre iptalinin gerekip gerekmediğine ilişkindir.
 
 ## Yargıtay 9. HD 2025/3565 K.
@@ -79,9 +83,13 @@ Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin iptalinin gerekip gerekm
 
 ## Yargıtay 9. HD 2025/3414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151221200)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/5 hükmü kapsamında geçerli bir anlaşma belgesi olup olmadığı ve buna göre iptalinin gerekip gerekmediğine ilişkindir.
 
 ## Yargıtay 9. HD 2025/2920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135004000)
 
 -G.Ç. isimli çalışanın ise; UYAP entegrasyonu üzerinden alınan hizmet dökümünde 12.10.2023 tarihinde işyerinden ayrıldığı; fesih dönemi olan Mart 2023’de gerçekleşen arabuluculuk görüşmelerine bizzat şahitliği bulunmadığı gibi davacılarla zamanda birlik koşulunu sağlamadığından davacılara emsal işçi sıfatına da sahip olamayacağından işbu tanığın da dinlenmesinin dosyanın esasına ayrıca bir katkı sağlamayacağı;…
 
@@ -181,13 +189,19 @@ Bir diğer değerlendirilmesi gereken husus ise davacının fark kıdem ve ihbar
 
 ## Yargıtay 9. HD 2025/2668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131183500)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/2667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131182200)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı ihtiyari arabuluculuk anlaşma belgesinin iptali ile feshin geçersizliğinin tespitine ve işe iadesine karar verilmesini talep etmiş; Mahkemece davacının iptalini istediği ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelendikten sonra davanın reddine karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/2580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167399200)
 
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin aşırı yararlanma (gabin) nedeniyle geçersizliğinin tespiti istemine ilişkindir.
 
@@ -195,9 +209,13 @@ Somut uyuşmazlıkta; davacı vekili müvekkilinin ekonomik olarak zor durumda o
 
 ## Yargıtay 9. HD 2025/2237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124543100)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgelerinin 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/5 hükmü kapsamında geçerli bir anlaşma belgesi olup olmadığı ve buna göre iptalinin gerekip gerekmediğine ilişkindir.
 
 ## Yargıtay 9. HD 2025/2171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124648300)
 
 Somut uyuşmazlıkta davacı işçi, ihtiyari arabuluculuk tutanağının geçersizliğini de ileri sürerek bir kısım alacaklarının davalıdan tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesince ihtiyari arabuluculuk anlaşma belgesinin geçersiz olduğu sonucuna varılarak dava kısmen kabul edilmiştir. Bölge Adliye Mahkemesince ise davalı vekilinin istinaf başvurusu esastan reddedilmiştir.
 
@@ -205,9 +223,13 @@ Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli 
 
 ## Yargıtay 9. HD 2025/2004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128381500)
+
 Uyuşmazlık, 02.03.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti istemine ilişkindir.
 
 ## Yargıtay 9. HD 2025/1868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128363700)
 
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı, 16.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 16.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra Bölge Adliye Mahkemesince davanın kısmen kabulüne ilişkin İlk Derece Mahkemesi hükmü kaldırılarak yeniden hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
 
@@ -215,17 +237,23 @@ Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı, 16.07.2021 tarihli ih
 
 ## Yargıtay 9. HD 2025/1867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128362900)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı, 30.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 30.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra Bölge Adliye Mahkemesince davanın kısmen kabulüne ilişkin İlk Derece Mahkemesi hükmü kaldırılarak yeniden hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/1863 K.
 
 ## Yargıtay 9. HD 2025/1866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128361800)
+
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı, 26.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 26.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra Bölge Adliye Mahkemesince davanın kısmen kabulüne ilişkin İlk Derece Mahkemesi hükmü kaldırılarak yeniden hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/1865 K.
 
 ## Yargıtay 9. HD 2025/1730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128356700)
 
 Somut uyuşmazlıkta, davacı işçi ihtiyari arabuluculuk anlaşma belgesinin geçersizliğini de ileri sürerek bir kısım alacaklarının tahsilini talep etmiş; Mahkemece davanın reddine karar verilmiştir. Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelenebileceğinden kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 
@@ -234,6 +262,8 @@ Somut uyuşmazlıkta, davacı işçi ihtiyari arabuluculuk anlaşma belgesinin g
 Uyuşmazlık, taraflar arasında imzalanan ihtiyari arabuluculuk anlaşma belgesinin iptali istemine ilişkindir.
 
 ## Yargıtay 10. HD 2025/1127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165123100)
 
 İş uyuşmazlıklarında arabuluculuğun maddi hukukta yaratacağı en önemli sorun; 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/5 maddesi düzenlemesi nedeni ile “Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz” düzenlemesidir. Bu kural bir dava şartı düzenlemesi niteliğinde değildir. Zira mahkeme kararı olmadığından maddi ve şekli anlamda kesin hüküm kabul edilemez. Bu hükmün, arabuluculuk tutanağının hukuki niteliği ile birlikte Anayasa ve İş Hukukunun emredici kuralları kapsamında değerlendirilmesi gerekir. “Dava açılamaz” düzenlemesinin, Anayasa’nın ilgili hükümleri değerlendirildiğinde pek de isabetli olmadığı, aslında alacaklarla ile ilgili tarafların hak ve yükümlülüklerinin sona erdiği, dava açılabileceği, ancak anlaşmanın geçerli olması halinde anılan alacak hakkının doğmadığı kabul edilmelidir.
 
@@ -254,9 +284,13 @@ Bu sebeplerle ihtiyari arabuluculuk tutanağının yukarıda açıklanan maddi v
 
 ## Yargıtay 9. HD 2025/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128175300)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin 6325 sayılı Hukuk Uyuşmazlıklarında Arabaluculuk Kanunu'nun 18/5 hükmü kapsamında geçerli bir anlaşma belgesi olup olmadığı ve bunun sonucuna göre davacının dava konusu alacaklara hak kazanıp kazanmadığı hususundadır.
 
 ## Yargıtay 9. HD 2025/882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123182300)
 
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, işe iade davasında ön sorun olarak incelenir. Mahkemece işe iade davası ile ilgili hükümden ayrı olarak anlaşma belgesinin geçersizliğinin tespitine (anlaşma belgesinin iptaline) ilişkin bir hüküm kurulması sonucu değiştirmez. Kesinlik, ön soruna göre belirlenemeyeceğinden işe iade davası mahiyeti itibarıyla kesin kabul edilir.
 
@@ -294,13 +328,19 @@ Somut uyuşmazlıkta davacı işçi ihtiyari arabuluculuk tutanağının geçers
 
 ## Yargıtay 9. HD 2025/791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123530800)
+
 Uyuşmazlık, ihtiyari arabuluculuk anlaşma belgesinin 6325 sayılı Kanun'un 18/5 hükmü kapsamında geçerli bir anlaşma belgesi olup olmadığı hususundadır.
 
 ## Yargıtay 9. HD 2025/769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123690500)
+
 Uyuşmazlık, dava konusu ihtiyari arabuluculuk anlaşma belgesinin kısmen iptali gerekip gerekmediği ve buna göre davacının menfi tespit talebinin yerinde olup olmadığına ilişkindir.
 
 ## Yargıtay 9. HD 2025/681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125662200)
 
 Dosya kapsamına göre işe iade ve ihtiyari arabuluculuk tutanağının iptali talepli davada tefrik kararı verilerek ihtiyari arabuluculuk tutanağının iptali talebine eldeki davada devam edildiği görülmekle; tek başına ihtiyari arabuluculuk tutanağının iptali talebi hakkında verilen kararın kesin olduğundan söz edilemeyeceğinden temyizinin olanaklı bulunduğu kabul edilmelidir.
 

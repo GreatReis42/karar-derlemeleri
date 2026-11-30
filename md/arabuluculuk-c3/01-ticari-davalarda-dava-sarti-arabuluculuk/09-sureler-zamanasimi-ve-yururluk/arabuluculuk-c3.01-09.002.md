@@ -78,6 +78,8 @@ Somut uyuşmazlıkta; Kaza 23/08/2011 tarihinde gerçekleşmiştir. Davacı, bir
 
 ## İzmir BAM 4. HD 2026/1170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208501500)
+
 Dava dilekçesine ekli 2025/1930 Başvuru nolu 2025/61782 Arabuluculuk nolu 28/05/2025 tarihli Son Tutanağa göre davacı tarafça 05/03/2025 tarihinde ... dahil olmak üzere davalılar aleyhine Arabuluculuğa başvurulduğu ve anlaşma sağlanamadığı anlaşılmıştır.
 
 " 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunun, dördüncü bölümünde, "Arabuluculuk Faaliyeti" üst başlığı ile 13. maddede, arabuluculuğa başvuru düzenlenmiş, "Arabuluculuk sürecinin başlaması ve sürelere etkisi" başlıklı 16. maddenin 2. fıkrasında ise "Arabuluculuk sürecinin başlamasından sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz" hükmüne yer verilmiştir. 16. maddenin 1. fıkrasında arabuluculuk sürecinin, dava açılmadan önce arabulucuya başvuru halinde, tarafların ilk toplantıya davet edilmeleri ve taraflarla arabulucu arasında sürecin devam ettirilmesi konusunda anlaşmaya varılıp bu durumun bir tutanakla belgelendirildiği tarihten itibaren işlemeye başlayacağı hükme bağlanmış, devamında ise dava açılmasından sonraki süreç düzenlenmiştir.Burada zorunlu arabuluculuktan farklı olarak sürecin başlaması esas alınmaktadır. .......
@@ -133,6 +135,8 @@ Taraflar arasındaki sözleşme kamu ihalesi kapsamında olup, sözleşmenin ekl
 
 ## Ankara BAM 20. HD 2026/787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205439900)
+
 Ancak, davalı tarafça süresinde zamanaşımı def'inde bulunulmuş olup, somut uyuşmazlığa uygulanması gereken Montreal Sözleşmesinin 35. maddesi "Eğer bir dava, varış yerine ulaşma tarihinden ya da hava aracının ulaşmış olması gereken ya da taşımanın durdurulduğu tarihten itibaren hesaplanan iki (2) yıllık bir süreç içinde açılmazca, hasara dair haklar geçersiz olacaktır" hükmünü havi olduğu; buna göre davanın 09/01/2019 tarihinden itibaren 2 yıllık zamanaşımı süresinde açılmasının gerektiği, işbu davanın ise 06/05/2021 tarihinde açıldığı, somut uyuşmazlıkta dava şartı arabuluculuğun başladığı 17/07/2020 tarihi ile bittiği 17/08/2020 tarihleri arasında geçen süre, 6325 sayılı Kanun'un 16/2. maddesi uyarınca zamanaşımı süresinin durması nedeniyle dikkate alınmadığında dahi 06/05/2021 tarihinde açılan davanın süresinde olmadığı, davacının zamanaşımı def'inin de yerinde olduğu anlaşılmıştır. Nitekim, Yargıtay 11. Hukuk Dairesinin 03.06.2025 tarih ve 2024/5776 E.-2025/3985 K. sayılı kararı da bu yöndedir.
 
 ## Antalya BAM 16. HD 2026/752 K.
@@ -152,5 +156,7 @@ TBK'nın 478.maddesinde, ayıplı eser sebebiyle açılacak davalarda teslimden 
 Somut olayda davacı taraf, dava açmadan önce arabulucuya başvurmuş ve bu kapsamda arabuluculuk süreci 24.09.2019-18.10.2019 tarihleri arasında devam etmiştir. Buna göre arabuluculuk sürecinin devam ettiği 24.09.2019-18.10.2019 tarihleri arasında zamanaşımı duracaktır. Bu tarih aralığında zamanaşımı süresi 24 gün kadar durmuştur. İhtilafa konu eserin 30.11.2017 tarihinde teslim edildiği, 24 gün boyunca zamanaşımı süresinin durduğu dikkate alındığında, 04.12.2019 dava tarihi itibariyle zamanaşımı süresinin henüz dolmadığı anlaşılmıştır.İhtilafın dayanağı olan sözleşmede garanti hükmü bulunduğundan ayıp ihbarına gerek bulunmadan garanti süresi içerisinde sorumluluk yükleniciye aittir.Bu sebeplerle, davalı vekilinin zamanaşımına ve ayıp ihbar yükümlülüğüne dair istinaf talepleri yerinde görülmemiştir.Ayıplı ifa halinde iş sahibinin kullanacağı seçimlik haklar TBK'nın 475.maddesinde sözleşmeden dönme, bedelden indirim, ücretsiz onarım olarak düzenlenmiştir.
 
 ## Adana BAM 9. HD 2026/664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201851300)
 
 Öncelikle davalının davanın zaman aşımına uğradığı yönünde yaptığı istinaf başvurusunun incelenmesinde; taşıma tarihinin 20.08.2019 tarihi olduğu, CMR 32/1 maddesi gereği davanın 1 yıllık zaman aşımına tabi olduğu, dava tarihinin 11.09.2020 tarihi olup, arabuluculuk sürecinin 07.02.2020 ve 09.06.2020 olması nedeniyle zamanaşımı süresinin bu süreler arası durduğu gözetilerek davanın süresinde açıldığı ve mahkemece zamanaşımı itirazının reddine karar verilmesi usul ve yasaya uygun bulunduğundan davalı vekilinin bu yöndeki istinaf sebebi yerinde görülmemiştir.

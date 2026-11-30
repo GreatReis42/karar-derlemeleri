@@ -172,7 +172,7 @@ Dava, 4721 sayılı Türk Medeni Kanunu'nun (4721 sayılı Kanun) 713 üncü mad
 
 …
 
-3402 sayılı Kanun’un 14 üncü maddesi gereğince, davacının babası ... Karakurt tarafından, 1992 yılında müracaatla ecrimisil ödenmeye başlandığı ve dava konusu yer üzerinde malik sıfatıyla zilyetliğinin söz konusu olmadığı anlaşılmakla, ancak davacı tarafından orman tahdidinin kesinleştiği 1990 yılından sonra imar - ihya ile kazanma koşullarının oluştuğunun ispatlanması halinde, dava konusu taşınmazın mülkiyetinin kazanılması imkanı bulunmaktadır.
+3402 sayılı Kanun’un 14 üncü maddesi gereğince, davacının babası ... tarafından, 1992 yılında müracaatla ecrimisil ödenmeye başlandığı ve dava konusu yer üzerinde malik sıfatıyla zilyetliğinin söz konusu olmadığı anlaşılmakla, ancak davacı tarafından orman tahdidinin kesinleştiği 1990 yılından sonra imar - ihya ile kazanma koşullarının oluştuğunun ispatlanması halinde, dava konusu taşınmazın mülkiyetinin kazanılması imkanı bulunmaktadır.
 
 …
 

@@ -156,7 +156,7 @@ Ayrıca bankalar, adam çalıştıran sıfatı ile de sorumludur. Adam çalışt
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693458700)
 
 Borçlar Hukukunda, yardımcı kişinin işin görülmesi sırasında başkalarına vermiş olduğu zarar nedeniyle çalıştıranın sorumluğu; BK' nın 55 ve 100. (TBK' nın 66 ve 116.) maddelerinde düzenlenmiştir. BK' nın 55. maddesine dayanan sorumluluk, sözleşme dışı sorumluluk halini düzenlemektedir. Burada, gerçekleşen zarardan önce, zarar gören üçüncü kişi ile adam çalıştıran arasında hiçbir hukuki (özellikle de sözleşmeye dayalı) ilişki yoktur. BK' nın 100. (TBK'nın 116.) maddesine dayanan sorumluluk ise, bir sözleşme sorumluluğudur. Burada, yardımcı kişi kullanan çalıştıran ile yardımcı kişinin fiilinden zarar gören arasında daha önceden kurulmuş bir sözleşme ilişkisi mevcuttur. BK'nın 55. ve 100. maddeleri arasındaki diğer bir önemli fark da, kurtuluş kanıtı bakımındandır. Zira, BK'nın 55. maddesinde çalıştırana kurtuluş kanıtı tanınmış iken, 100. maddesinde çalıştırana kurtuluş kanıtı tanınmamış, farazi kusur kabul edilmiştir.
-BK'nın 55. maddesinde, objektif özen yükümlülüğünü yerine getirdiğini veya objektif özen yükümlülüğünü yerine getirseydi dahi zararın gerçekleşeceğini kanıtlayan çalıştıran sorumluluktan kurtulurken, BK'nın 100. maddesinde çalıştıran, yardımcı kişi yerine geçip, onun davranışında bulunmuş olsaydı, bu davranış kendisine kusur olarak olarak yükletilebilecek idiyse sorumlu olur. Diğer bir anlatımla, BK'nın 100. maddesinde çalıştıran, kendisinin kusursuz olduğunu ispat etmekle sorumluluktan kurtulamaz. Bu açıklamalar ışığında somut olay incelendiğinde; davacı (hasta) ile davalı ... Ticaret A.Ş. arasında sözleşme ilişkisi bulunduğu, borcun (sağlık hizmetinin) ifasının, davalı ... Ticaret A.Ş. tarafından yardımcı kişi konumunda olan davalı hekim ...'a ve dava dışı hemşire Murat Atmaca'ya bırakıldığı ve borcun ifası sırasında davacıya zarar verildiği açıktır. Gelinen noktada, uyuşmazlığın BK 100.(TBK 116.) maddesinden kaynaklandığı anlaşılmaktadır.
+BK'nın 55. maddesinde, objektif özen yükümlülüğünü yerine getirdiğini veya objektif özen yükümlülüğünü yerine getirseydi dahi zararın gerçekleşeceğini kanıtlayan çalıştıran sorumluluktan kurtulurken, BK'nın 100. maddesinde çalıştıran, yardımcı kişi yerine geçip, onun davranışında bulunmuş olsaydı, bu davranış kendisine kusur olarak olarak yükletilebilecek idiyse sorumlu olur. Diğer bir anlatımla, BK'nın 100. maddesinde çalıştıran, kendisinin kusursuz olduğunu ispat etmekle sorumluluktan kurtulamaz. Bu açıklamalar ışığında somut olay incelendiğinde; davacı (hasta) ile davalı ... Ticaret A.Ş. arasında sözleşme ilişkisi bulunduğu, borcun (sağlık hizmetinin) ifasının, davalı ... Ticaret A.Ş. tarafından yardımcı kişi konumunda olan davalı hekim ...'a ve dava dışı hemşire ...'ya bırakıldığı ve borcun ifası sırasında davacıya zarar verildiği açıktır. Gelinen noktada, uyuşmazlığın BK 100.(TBK 116.) maddesinden kaynaklandığı anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2021/6259 K.
 
@@ -198,6 +198,8 @@ Adam çalıştıranın sorumluluğu bir kusursuz sorumluluk hali olup, surumlulu
 
 ## İstanbul BAM 4. HD 2026/2814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209902900)
+
 Yargıtay 4. Hukuk Dairesi'nin 2018/1598 E - 2019/5590 K sayılı ilamı ve aynı mahiyette bir çok ilamında belirtildiği üzere; adam çalıştıranın sorumluluğu olay ve dava tarihinde yürürlükte bulunan 6098 sayılı TBK'nın 66. maddesinde; ''Adam çalıştıran, çalışanın, kendisine verilen işin yapılması sırasında başkalarına verdiği zararı gidermekle yükümlüdür.'' şeklinde düzenlenmiştir. Buna göre; adam çalıştıran ile zarar veren kimse arasında bir çalıştırma ilişkisi bulunması halinde TBK'nun 66.maddesi gereğince sorumluluk söz konusu olacaktır.
 
 ## Konya BAM 3. HD 2026/2257 K.
@@ -209,6 +211,8 @@ Yargıtay 4. Hukuk Dairesi'nin 2018/1598 E - 2019/5590 K sayılı ilamı ve ayn�
 Bilindiği gibi adam çalıştıranın sorumluluğu bir kusur sorumluluğu olmayıp, olağan sebep sorumluluğudur. Burada yasa adam çalıştırana genel nitelikte objektif bir özen yükümlülüğü, bir gözetim ödevi yüklenmiştir. Adam çalıştıranın sorumluluğu kendisinin veya emrinde çalışan yardımcı kişinin kusurlu olup olmamasına bakılmaksızın, kusurdan bağımsız olarak doğmaktadır. Sorumluluğun doğması için objektif özen yükümlülüğünün ihlaliyle meydana gelen zarar arasında, uygun illiyet bağının bulunması yeterli kabul edilmiştir.
 
 ## İstanbul BAM 9. HD 2026/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212904900)
 
 6098 sayılı TBK'nun 66. maddesinde adam çalıştıranın sorumluluğu;" Adam çalıştıran, çalışanın, kendisine verilen işin yapılması sırasında başkalarına verdiği zararı gidermekle yükümlüdür. Adam çalıştıran, çalışanını seçerken, işiyle ilgili talimat verirken, gözetim ve denetimde bulunurken, zararın doğmasını engellemek için gerekli özeni gösterdiğini ispat ederse, sorumlu olmaz. Bir işletmede adam çalıştıran, işletmenin çalışma düzeninin zararın doğmasını önlemeye elverişli olduğunu ispat etmedikçe, o işletmenin faaliyetleri dolayısıyla sebep olunan zararı gidermekle yükümlüdür. Adam çalıştıran, ödediği tazminat için, zarar veren çalışana, ancak onun bizzat sorumlu olduğu ölçüde rücu hakkına sahiptir." şeklinde düzenlenmiştir.
 

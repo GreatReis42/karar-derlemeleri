@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2023/1550 E., 2026/236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234062700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; davacı tarafından bilirkişi raporuna yapılan itirazlar raporu kusurlandırabilecek nitelikte görülmediğinden, dava dosyasına sunulan bilgi ve belgeler ile Adli Tıp 7.
 
 …
@@ -34,6 +36,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu .. Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/2112 E., 2026/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1232770600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin...tarih ve E:..., K:... sayılı kararıyla; dava dosyasındaki bilgi ve belgeler ile Atatürk Üniversitesi Tıp Fakültesi Dekanlığı ...
 
@@ -49,6 +53,8 @@ Temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin... tarih ve E
 
 ## Danıştay 10. D. 2023/1987 E., 2026/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233486700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararla; Adlî Tıp Kurumu Başkanlığı 7.
 
 …
@@ -62,6 +68,8 @@ davanın açıldığı anlaşılmaktadır.
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/3926 E., 2026/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233820700)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -80,6 +88,8 @@ Davanın kabulüne ilişkin ... İdare Mahkemesi kararına yönelik olarak yapı
 
 ## Danıştay 10. D. 2023/2603 E., 2026/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1232867300)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; davacıya uygulanan hatalı ameliyat nedeniyle idarenin hizmet kusurunun bulunduğu gerekçesiyle davanın kabulüne, toplam 1.260.938,36 TL maddi ve 250.000,00 TL manevi tazminatın idareye başvuru tarihi olan 12/06/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idare tarafından davacıya ödenmesine karar verilmiştir.
 
 …
@@ -94,6 +104,8 @@ Noterliği aracılığıyla ihtarname göndermek suretiyle elektronik tebligat a
 
 ## Danıştay 10. D. 2023/877 E., 2026/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233824200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla, dava konusu olayda, uygulanan teşhis ve tedavi işlemlerinin tıp ilmine uygun olduğu ve sağlık çalışanlarına herhangi bir kusur atfedilemeyeceğinin Adli Tıp Kurumu Başkanlığı 8.
 
 …
@@ -106,6 +118,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 8. D. 2022/6720 E., 2025/8541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195960700)
+
 1219 sayılı Tababet ve Şuabatı San’atlarının Tarzı İcrasına Dair Kanun'un "Tabipler" üst başlıklı 1. maddesinde; "Türkiye Cumhuriyeti dahilinde tababet icra ve her hangi surette olursa olsun hasta tedavi edebilmek için tıp fakültesinden diploma sahibi olmak şarttır." hükmü, 2. maddesinde; "Yukarki maddede yazılı diplomanın muteber olması için diploma sahibinin 8 Teşrinisani 1339 tarih ve 369 numaralı kanun mucibince hizmeti mecburesini ikmal etmiş ve diplomasının Sıhhiye ve Muaveneti İçtimaiye Vekaletince tasdik ve tescil edilmiş olması lazımdır. Tababet sanatını icra etmek istiyen askeri tabipler de diplomalarını tasdik ve tescil ettirirler. Ancak hizmeti mecburelerini ifa eyledikleri müddetçe diplomaları alıkonulan tabipler bu müddet zarfında dahi icrayı sanata mezundurlar." hükmü, 8. maddesinde; "Türkiye’de icrayı tababet için bu kanunda gösterilen vasıfları haiz olanlar umumi surette hastalıkları tedavi hakkını haizdirler.
 Ancak her hangi bir şubei tababette müstemirren mütehassıs olmak ve o unvanı ilan edebilmek için Türkiye Tıp Fakültesinden veya Sıhhıye Vekaletince kabul ve ilan edilecek müessesattan verilmiş ve yahut ecnebi memleketlerin maruf bir hastane veya laboratuvarından verilip Türkiye Tıp Fakültesince tasdik edilmiş bir ihtısas vesikasını haiz olmalıdır.
 
@@ -116,6 +130,8 @@ Ancak her hangi bir şubei tababette müstemirren mütehassıs olmak ve o unvan�
 1\. 03/09/2022 tarih ve 31942 sayılı Resmi Gazete’de yayımlanan Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliği’nin 13. maddesinin 1. fıkrasında yer alan "veteriner" ibaresi ile 2. fıkrasında yer alan "veterinerler" ibaresi yönünden İPTALİNE …
 
 ## Danıştay 10. D. 2022/3634 E., 2025/5547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218204500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının 04/10/2019 tarihinde fıtık ameliyatına alındığı, ameliyatın ardından enfeksiyon gelişmesi ve orşiektomi yapılarak sol testisinin alınmasına ilişkin hadisenin Adli Tıp Kurumu raporunda bu tür ameliyatlardan sonra meydana gelebilecek komplikasyon olarak değerlendirildiği, bunun dışında davacıya uygulanan tıbbi müdahalelerde hizmet kusuru bulunduğu ve gelişen hadisenin kusura bağlı olarak meydana geldiği ortaya konulamadığından tazminat talebinin reddi gerektiği, gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -130,6 +146,8 @@ dolayısıyla davacıdan alınan onam belgesinin, aydınlatma yükümlüğünün
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/3729 E., 2025/5214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228495300)
 
 DAVANIN_KONUSU : Davacı tarafından, 2022 yılı Sosyal Güvenlik Kurumu Özel Sağlık Hizmeti Sunucularından Sağlık Hizmeti Satın Alım Sözleşmesinin 5. maddesinde yer alan SHS (Sağlık Hizmeti Sunucusu) tanımındaki "veya üçüncü basamak" ibaresinin ve 27/05/2022 tarihinde davalı idarenin resmi internet sitesinde yayımlanan yeni sözleşme yapılmasına yönelik işlemin iptali istenilmektedir.
 
@@ -146,6 +164,8 @@ Açıklanan nedenlerle, bu kısım yönünden davanın reddine karar verilmesi g
 
 ## Danıştay 10. D. 2022/5874 E., 2025/5005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210845000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -157,6 +177,8 @@ Dosyanın incelenmesinden, davacının 02/03/2015 tarihinde sol gözünde görme
 2 ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının maddi tazminat isteminin reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/6707 E., 2025/4936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203876200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:...
 
@@ -172,6 +194,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2022/3873 E., 2025/4889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190814600)
+
 Tüm bu açıklamalar ışığında, dosya kapsamından her ne kadar Adli Tıp Kurumu raporunda; "Antenatal dönemde (doğum öncesi) yapılan ultrasonografi tetkiklerinde anal atrezi tanısının tespit edilemeyeceği, bebeğin anne karnında sürekli pozisyon değiştirmesi nedeniyle antenatal dönemde yapılan mükerrer USG tetkiklerine rağmen ekstremitelerin değişik açılardan görüntülenmesi nedeniyle sağlıklı ekstremitenin büyük kemik yokluğu bulunan ekstremite olarak değerlendirilmiş olabileceği, bu nedenle anne karnında tek ekstremitede konjenital büyük kemik yokluğu tanısının konulamayabileceği, ayrıca anal atrezi, sağ tibial agenezi, pes ekinovarus gibi konjenital anomaliler anne karnında tespit edilmiş olsa dahi anne karnında tedavi edilemeyeceği ve gebeliğin sonlandırılması endikasyonunun bulunmadığı, tüm bu nedenlerle anneye ... Devlet Hastanesi’nde gebelik süresince yapılan takip muayenelerinin ve ultrasonografi tetkiklerinin tıbben uygun olduğu, ... Devlet Hastanesinde bebekte doğumdan hemen sonra tespit edilen anal atrezi hastalığının tedavisi için 29/06/2015 tarihinde ...
 Üniversitesi Tıp Fakültesi Hastanesine sevk edilmiş olmasının tıbben doğru bir yaklaşım olduğu, anal atrezi tedavisi için 29/06/2015 tarihinde ... Üniversitesi Tıp Fakültesi Hastanesinde yapılan kolostomi açılması ameliyatının, 06/12/2017 tarihinde ... Üniversitesi ... Eğitim ve Araştırma Hastanesinde yapılan anorektoplasti ameliyatının endikasyon ve tekniklerinin tıbben uygun olduğu, doğumsal kalça çıkığı tanısıyla ... Hastanesinde 20/10/2015 tarihinde yapılan açık redüksiyon+kalsülorafi+aşilotomi ameliyatının endikasyon ve tekniğinin tıbben uygun olduğu, 18/02/2019 tarihinde tibial agenezi tanısıyla yapılan sağ diz dezartikülasyonu ameliyatının endikasyon ve tekniğinin tıbben uygun olduğu, dolayısıyla küçüğün ... Devlet Hastanesi, ... Üniversitesi Tıp Fakültesi Hastanesi, ... Üniversitesi ... Eğitim ve Araştırma Hastanesi ve ...
 Hastanesinde takip ve tedavisini yapan hekimlerin uygulamalarının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, sağlık hizmetinin yürütülmesinde idarenin organizasyon hatası tespit edilmediği" yönünde görüş bildirilmiş ise de; raporun, ...'da doğum sonrası tespit edilen anomalilerden anal artezi, pes ekinovarus, kaval kemiğinin bulunmaması tanısının gebelik sürecinde ileri teknolojik tetkiklerle (renkli doppler USG, tarama testleri gibi) konulmasının mümkün olup olmadığı, annenin yaşı gereği hastaya üçlü tarama testi ve amniyosentez tetkiki önerisinde bulunulup bulunulmadığı, gebeye yaptırılması gereken testlerin neler olduğunun, bu testleri yaptırmasının öneminin, yaptırılmaması halinde anne ve bebek açısından ortaya çıkabilecek olası risklerin, belli hastalıkların varlığı halinde gebeliği sonlandırma haklarının olduğunun anlayabileceği şekilde anlatılıp anlatılmadığı, dolayısıyla hastanın bu konularda yeterince bildilendirilip bilgilendirilmediği, bebekte mevcut anüsünün gelişmemesi (anal atrezi) ve sağ bacağında kaval kemiğinin bulunmaması hususunun mevzuat uyarınca gebeliği sonlandırma haklarının da bulunduğu gözetildiğinde gebeliğin onuncu haftasına kadar
@@ -182,6 +206,8 @@ tespit edilip edilemeyeceği hususları yönünden idarenin hizmet kusuru bulunu
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/4096 E., 2025/4802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190796200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; Adli Tıp Kurumu raporunda, 18/12/2017 tarihinde ...
 
@@ -197,6 +223,8 @@ Bölge Eğitim ve Araştırma Hastanesinde apandisit tanısıyla yapılan hatal�
 
 ## Danıştay 10. D. 2022/2559 E., 2025/4801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190795300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla, davacılardan ...'e kırılan kolu nedeniyle 15/06/2011, 18/06/2011 ve 21/06/2011 tarihlerinde ...
 
 …
@@ -208,6 +236,8 @@ Dosyanın incelenmesinden, davacılardan ...'in 12/06/2011 tarihinde okul bahçe
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/5502 E., 2025/4797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190813300)
 
 Dosyadaki bilgi ve belgelerin incelenmesinden; davacılardan ...’ın miadında (40-41 haftalık) ağrılı gebelik nedeniyle 20/09/2012 tarihinde ... Kadın Doğum ve Çocuk Hastalıkları Hastanesine başvurduğu, yapılan ultrasonografiye göre; baş geliş, FKA + amnion mayi yeterli plasenta posterior yerleşimli gebe olarak değerlendirildiği ve yatışı yapılarak takibine başlanıldığı, aralıklı muayeneler ve NST ile travay takibi yapıldığı, 21/09/2012 tarihinde saat 07:00'de normal vajinal yolla 4900 gram ağırlığında, 55 cm boyunda, baş çevresi 38 cm, apgarı 8-10 olan canlı bir kız bebek doğurtulduğu, bebeğin yenidoğan muayenelerinde sol kolunda güçsüzlük olduğu, Erb-Duchenne paralizi olarak değerlendirildiği, ailenin kendi isteğiyle aynı gün taburcu edildiği; bebek ...'ın brakial pleksus yaralanması nedeniyle ... Hastanesinde fizik tedavi gördüğü, tedaviye yanıt vermemesi üzerine 22/12/2016 tarihinde ... Üniversitesi ... Tıp Fakültesi Plastik ve Rekonstrüktif Cerrahi Anabilim Dalında opere edildiği görülmekte olup, davacılar tarafından, ...
 Kadın Doğum ve Çocuk Hastalıkları Hastanesinde 21/09/2012 tarihinde gerçekleştirilen doğum esnasında bebek ...'ın sol kolunda sinir zedelenmesi (brakial pleksus yaralanması) meydana gelmesi ve sonrasında sol kolunun sakat kalmasında davalı idarenin hizmet kusurunun bulunduğundan bahisle maddi ve manevi tazminat ödenmesi amacıyla davalı idareye yapılan 26/12/2016 tarihli başvurunun zımnen reddedilmesi üzerine bakılan davanın açıldığı anlaşılmaktadır.

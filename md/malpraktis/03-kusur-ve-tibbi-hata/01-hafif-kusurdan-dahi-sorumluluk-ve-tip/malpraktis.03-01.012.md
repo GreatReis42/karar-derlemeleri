@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980625800)
+
 Davacı vekili; davalı hastanede 19.10.2009 tarihinde ameliyat olduğunu, ameliyattan çıktıktan sonra istirahat odasında hemşirenin kendisine ... kesici iğne yaptığını, iğnenin o anda bacakta kasılma yapmaya başlayarak fonksiyon kaybına neden olduğunu, davalı hastanenin gerekli cihaz bulunmaması nedeniyle kendisini ... Hastanesine yönlendirdiğini, burada sağ bacakta enjeksiyon sonucu güç kaybının teşhis edildiğini, 09.12.2009 tarihinde ...ve 21.12.2009 tarihinde...
 
 …
@@ -44,6 +46,8 @@ Temyiz olunan mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarı
 
 ## Yargıtay 3. HD 2023/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980231500)
+
 Davacılar,... 14. Asliye Ticaret Mahkemesine verdikleri dava dilekçesinde, on beş aylık bebeklerinin cinsel organının şişmesi üzerine...
 
 …
@@ -62,6 +66,8 @@ Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2022/9661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864621800)
+
 Davalılar vekili, 11/07/2013 tarihinde şiddetli yan ağrısı şikayeti ile tekrardan hastanelerine başvuran davacıya üriner usg yapıldığını, usg'de taşın halen üreteri tıkadığının görüldüğünü, davacıya ağrıların çok şiddetli olması nedeniyle ve böbreğinin zarar görmekte olduğu düşünülerek üreterorenoskopik cerrahi tedavisinin planlandığını, davacıya anlatılarak aydınlatılmış onam formunun imzalatıldığını ve hastaneye yatışının verildiğini, davacının kendisine bilgi verilmediği iddiasının gerçek dışı olduğunu, davacının kendisine operasyonun riskleri anlatılmasına rağmen o anda anlatılanları çok şiddetli ağrısı olması nedeniyle hatırlamıyor olabileceğini, hatta riskler anlatılırken davacının "hocam ben ölüyorum zaten ne olacaksa olsun beni bir an önce operasyona alın lütfen" diyerek serviste onam formunu imzaladığını belirterek davanın reddini dilemiştir.
 
 …
@@ -73,6 +79,8 @@ Vekil, hastanın zarar görmemesi için, mesleki tüm şartları yerine getirmek
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nin 373. maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/9419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854938700)
 
 Davacı; diz ağrısı ile ilgili şikayeti nedeniyle davalı şirkete ait Özel ...Hastanesinde davalı doktor ... tarafından 01.10.2009 tarihinde ameliyat edildiğini, ancak davalı doktor ve hastanenin yanlış teşhis ve tedavisi sonucunda şikayetlerinin daha da arttığını ve bir yıl içerisinde aynı doktor tarafından dört kez ameliyata alındığını, son ameliyatından sonra bacağının tamamen hissizleştiğini, daha sonra görüştüğü farklı doktorlarca yapılan ameliyatların 65 yaş üstü ve yürüyemeyecek durumda olan hastalara uygulandığını öğrendiğini, uygulanan yanlış teşhis ve tedavi nedeniyle fiziksel ve ruhsal açıdan katlanamayacak acılar yaşadığını ileri sürerek; şimdilik 10.000 TL maddi ve 100.000 TL manevi olmak üzere toplam 110.000 TL tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen davalılardan tahsilini talep etmiştir.
 
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda açıklanan nedenle 6100 sayılı HMK'nın 373/1 maddesi uyar�
 
 ## Yargıtay 3. HD 2022/9331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854488900)
+
 Davacılar; davacı ...'nun davalı şirkete ait hastanede 03.06.2017 tarihinde doğum yaptığını, doğum gerçekleştikten sonra davalı hastane çalışanlarınca davacılara sağlıklı bir erkek bebeğin dünyaya geldiğinin söylendiğini, bunun üzerine 05.06.2017 tarihinde diğer davacı ...’nun doğum belgesine dayalı olarak bebeğe Miraç ismini verip nüfusa tescilini sağladığını, doğumdan sonraki dördüncü gün ise davacı ...’nun bebeğini emzirmek için yeni doğan bakım ünitesine gittiğinde bebeğin erkek değil kız olduğunu gördüğünü, bebeğin tekrar yoğun bakım servisine yatırıldığını, olayla ilgili Cumhuriyet Başsavcılığına başvurulduğunu, savcılık nezdinde soruşturma ve DNA incelemesi devam ederken davalı hastane tarafından bebeğin emzirilmesine müsaade edilmediğini, on beş gün boyunca bebeğin hastanede kaldığını, sonrasında DNA incelemesi tamamlanana kadar bebeğin çocuk yuvasına götürüldüğünü, davalının gerekli dikkat ve özeni göstermediğini, doğum sonrasında çocuğun uzman çocuk doktoru tarafından muayene edilmediğini, ayrıca doktor tarafından doldurulması gereken formların ebe tarafından doldurulduğu ve doktor tarafından çocuğun cinsiyetine bakılmaksızın imza atıldığını, davalının aydınlatma
 yükümlülüğüne de riayet etmediğini, davacı ...’nun olayla ilgili işlemleri yerine getirirken işe gidememesi sebebiyle işten çıkarıldığını, bu sebeple maddi zararlarının da bulunduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000 TL maddi tazminat ile her bir davacı için 300.000’er TL manevi tazminatın suç duyurusuda bulunulduğu tarih olan 08.06.2017 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini istemişlerdir.
 
@@ -111,6 +121,8 @@ Buna göre ilk derece mahkemesince; davalının vekalet görevini yürütürken 
 SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara yönelik istinaf başvurusunun reddine dair Gaziantep Bölge Adliye Mahkemesi 13. Hukuk Dairesinin 08.09.2022 gün 2021/94 Esas, 2022/1264 Karar sayılı kararının kaldırılarak, Gaziantep 2. Tüketici Mahkemesinin 2017/1322 Esas, 2020/466 Karar sayılı kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/8927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843197400)
 
 Davacı; karın ağrısı şikayetiyle davalı şirkete ait ...
 
@@ -130,6 +142,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm temyiz 
 
 ## Yargıtay 3. HD 2022/8768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854354800)
+
 Davalı, tedavi ve iğnede kusur ve sorumluluğunun bulunmadığını, tazminatların fahiş olduğunu belirterek davanın reddini dilemiştir.
 
 …
@@ -142,6 +156,8 @@ eylemlerinin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun old
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2022/8510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838544500)
 
 Davacı; açık femur kırığı tanısı ile davalıya ait hastaneye başvurduğunu, diğer davalı doktor tarafından uygulanan yanlış tedavi ve operasyonlar sonucu dizinde donma ve ayak bileğinde kitlenmeler geliştiğini, yapılan operasyonlar neticesinde opere edilen bölgenin enfeksiyon kapması sonucu kemik dokularının zarar gördüğünü, başka hastanede yapılan operasyonlarla bazı kemiklerinin alındığını, böylece bir bacağında kısalık meydana geldiğini, bu sebeple maddi ve manevi zarar gördüğünü ileri sürerek, 175.000 USD maddi ve 25.000 USD manevi tazminatın davalılara gönderdiği ihtarnamenin tebliğ tarihi olan 31.12.2012 tarihinden itibaren işleyecek en yüksek avans faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -159,6 +175,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara 
 
 ## Yargıtay 3. HD 2022/7359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829443300)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiş, hükmün davacı, davalı ... ve ... Sağlık Eğitim San.Tic.
@@ -172,6 +190,8 @@ Davanın temeli vekillik sözleşmesi olup, özen borcuna aykırılığa dayand�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar ... ve ... Sağlık Eğitim San. Tic. A.Ş.'nin tüm temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/6432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828902900)
 
 Davacı, geçirmiş olduğu iş kazası sonrasında davalı hastanede çalışan diğer davalı doktor tarafından tedavi edildiğini, ancak yanlış tedavi nedeniyle zarar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 7.000,00 TL maddi,10.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -187,6 +207,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 3. HD 2022/3002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766099200)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, Yargıtay 20. Hukuk Dairesinin yargı yeri belirlemesinden sonra yargılama yapılarak, davanın reddine, karar verilmiş; hükme karşı davacı taraf istinaf talebinde bulunmuştur.
@@ -201,6 +223,8 @@ Mahkemece davacının rapora karşı itirazlarını karşılamak üzere, Adli T�
 SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara yönelik istinaf başvurusunun reddine dair Sakarya Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 27.10.2021 gün 2021/234 Esas, 2021/1834 Karar sayılı kararının kaldırılarak, Kocaeli 2. Asliye Hukuk Mahkemesinin 2016/147 Esas, 2020/338 Karar sayılı kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/2466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774860300)
 
 Davacı, 08/06/2017 tarihinde sol testisindeki ağrı sebebiyle ...
 
@@ -220,6 +244,8 @@ Dosyada mevcut 30.01.2019 tarihli 7. Adli Tıp İhtisas Kurulu raporunun incelen
 SONUÇ : Yukarıda birinci bentte açıklanan nedenlerle davalıların temyiz itirazlarının REDDİNE, ikinci bentte açıklanan nedenlerle 6100 sayılı HMK'nin 373. maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774845400)
 
 Davacı, sağ kol ve omzundaki bir ağrı sebebi ile Kayseri'de faaliyet gösteren davalı... Sağlık Hizmetleri Tic. ve San.
 
@@ -242,6 +268,8 @@ O halde mahkemece, davacının iddiaları ve itirazlarını karşılar şekilde,
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774845400)
 
 Davacı, sağ kol ve omzundaki bir ağrı sebebi ile Kayseri'de faaliyet gösteren davalı ... Sağlık Hizmetleri Tic. ve San.
 

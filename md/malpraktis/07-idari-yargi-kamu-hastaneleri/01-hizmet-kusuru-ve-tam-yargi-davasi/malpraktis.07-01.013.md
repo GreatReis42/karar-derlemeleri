@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/3640 E., 2024/6591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163807400)
+
 Daire kararının özeti:
 Tarafların ve davalı yanında müdahilin temyiz başvuruları üzerine Danıştay Onuncu Dairesince, uyuşmazlıkta, müdahil doktor hakkında açılan ceza davası neticesinde verilen kararın, kamu davasının düşürülmesine ilişkin olması nedeniyle eylemin idariliğinin bu kararla öğrenilmesinin söz konusu olmadığı; kaldı ki, 06/07/2006 tarihinde Babaeski Asliye Hukuk Mahkemesinde, müdahil doktor aleyhine tazminat davası açılmış olduğu, dolayısıyla ilgili doktor hakkında ceza davası neticesinde verilen kararın kesinleşme tarihinden itibaren idari yargıdaki dava açma süresinin başlatılmasının kabul edilemeyeceği, davacının Babaeski Devlet Hastanesinde 12-16/06/2002 tarihleri arasında yatarak tedavi gördüğü, 16/06/2002 tarihinde Trakya Üniversitesi Tıp Fakültesi Eğitim ve Araştırma Hastanesinde bebeğin ex olarak doğurtulduğu, bakılan davanın hem Babaeski Devlet Hastanesi hem Edirne Devlet Hastanesinde sağlık hizmetlerinin kusurlu şekilde yürütülmesi sebebiyle çocuk sahibi olamadığı iddiasından kaynaklandığı dikkate alındığında, 16/06/2002 tarihinden itibaren 2577 sayılı Kanunun 13. maddesi uyarınca 1 yıl içinde idareye başvurma süresinin başladığının kabulü gerektiği, davacı tarafından, en geç
 16/06/2003 tarihine kadar, davalı idareye tazminat istemiyle başvuruda bulunularak bu istemin reddi üzerine 60 günlük dava açma süresi içerisinde dava açılması gerekirken, bu tarihten sonra 06/07/2006 tarihinde Babaeski Asliye Hukuk Mahkemesi nezdinde müdahil doktor aleyhine tazminat davası açıldığı, bu dava neticesinde verilen davanın pasif husumet yokluğu nedeniyle reddi yolundaki kararın dava açma süresini canlandırmayacağı, aksi yorumun 2577 sayılı Kanun'un süreye ilişkin mevzuat kurallarının işlevsiz bırakılmasına sebebiyet vereceğinin anlaşıldığı, bu itibarla, davacının Babaeski Devlet Hastanesinde yürütülen sağlık hizmetinin kusurlu olduğu iddiası yönünden de davanın süre aşımı nedeniyle reddi gerekirken, davanın kısmen kabulü, kısmen reddine karar verilmesinde hukuki isabet bulunmadığı gerekçesiyle İdare Mahkemesi kararının kısmen onanmasına, kısmen bozulmasına karar verilmiştir.
@@ -31,6 +33,8 @@ Tarafların ve davalı yanında müdahilin temyiz başvuruları üzerine Danış
 2\. ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2024/5210 E., 2024/5908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156439700)
 
 Davacı tarafından, doğum esnasında ve sonrasında yapılan hatalı uygulamalar nedeniyle engelli hale geldiği ileri sürülerek maddi ve manevi tazminat istemiyle ... Asliye Hukuk Mahkemesinde açılan davanın görev yönünden reddine karar verilmesi üzerine bakılan dava açılmıştır.
 
@@ -51,6 +55,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin temyize konu ... İdare Mah
 
 ## Danıştay 10. D. 2020/6636 E., 2024/5726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149731500)
+
 İlk Derece Mahkemesi kararının özeti:...
 
 …
@@ -65,6 +71,8 @@ değerlendirme yapılmasına imkan verecek olan davacının izin durumunu göste
 
 ## Danıştay 10. D. 2024/4018 E., 2024/5625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192347200)
+
 Dava; davacı tarafından, sol gözünde yaşadığı rahatsızlık nedeniyle davalı idareye ait hastaneye 31/10/2017 tarihinde başvuruda bulunduğu, doktorlar tarafından yanlış tedavi uygulanması nedeniyle sağ gözünde damar yırtılması meydana geldiği ve akabinde ameliyat olmak durumunda kaldığı ileri sürülerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi, 150.000,00 TL manevi olmak üzere toplam 151.000,00 TL tazminatın yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
 
 …
@@ -73,6 +81,8 @@ Anayasa Mahkemesinin 26/07/2023 tarih ve E:2023/36, K:2023/142 sayılı kararıy
 
 ## Danıştay 10. D. 2024/2143 E., 2024/5601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192097100)
+
 Dava; davacı tarafından, 27/12/2017 tarihinde Şırnak Devlet Hastanesi'nde gerçekleştirilen ön çapraz bağ ameliyatı esnasında yanlış anestezi uygulanması nedeniyle engelli hale geldiği ileri sürülerek fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL maddi, 100.000,00 TL manevi olmak üzere toplam 200.000,00 TL tazminatın olay tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
 
 …
@@ -80,6 +90,8 @@ Dava; davacı tarafından, 27/12/2017 tarihinde Şırnak Devlet Hastanesi'nde ge
 Anayasa Mahkemesinin 26/07/2023 tarih ve E:2023/36, K:2023/142 sayılı kararıyla 2577 sayılı İdari Yargılama Usulü Kanunu'nun 18/6/2014 tarihli ve 6545 sayılı Kanun’un 20. maddesiyle değiştirilen 46. maddesinin birinci fıkrasının (b) bendinde yer alan “Konusu yüz bin Türk lirasını aşan...” ibaresinin iptaline karar verilmiş …
 
 ## Danıştay 10. D. 2023/1831 E., 2024/5532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152054500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -95,6 +107,8 @@ ile 11/07/2016 tarihine dek ameliyata alınmamasının komplikasyon yönetimi a�
 
 ## Danıştay 10. D. 2022/3309 E., 2024/5529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149033800)
+
 Davacıların müşterek çocukları olan müteveffa ...'in yoğun baş ağrısı ve kusma şikayetleri ile 23/03/2017 tarihinde ... Eğitim ve Araştırma Hastanesine müracaat edildiği, aynı gün kan tahlili yapıldığı ve beyin tomografisi çekildiği, ertesi gün anılan Hastanede BT çekimi yapıldığı; ancak Hastanede tedavi ve tetkik için yeterli donanımın bulunmaması nedeniyle hastanın ... Eğitim ve Araştırma Hastanesine yönlendirildiği, bu hastanede görevli hekim tarafından ilaçlı MR çekilmesi kararı verildiği, bunun üzerine ailenin acil servise başvurduğu ve hastanın MR çekim merkezine yönlendirildiği, MR cihazı görevlisinin gece ilaçlı MR çekimi yapılmadığı, hastanın sabah gelmesi gerektiği yönünde bilgi vermesi üzerine ertesi gün tekrar başvuruda bulunmak üzere hastaneden ayrıldıkları, 25/03/2017 tarihinde... Hastanesine başvurulduğu, ancak hastanın doğuştan kalp rahatsızlığı bulunması nedeniyle MR çekimi yapılmaması sonrasında, yeniden ...
 Eğitim ve Araştırma Hastanesine acil servis kısmından başvuru yapıldığı, bu kez hafta sonu ilaçlı MR çekimi yapılamayacağının belirtildiği, ancak ilgili hekimin talimatı üzerine tekrar MR çekimi yapılmadığı, pazartesi günü yeniden ilaçlı MR çekilmesi hususunda başvuru yapmaları gerektiği yönünde bilgi verildiği, ertesi gün hastanın rahatsızlığının artması neticesinde ambulans ile ... Devlet Hastanesine götürüldüğü, kısa sürede çekilen ilaçlı MR'dan sonra hastanın ameliyata alındığı, ancak ameliyat sonrası beş gün yoğun bakımda kalan hastanın 31/03/2017 tarihinde ikinci kez ameliyata alındığı, 01/04/2017 tarihinde vefat ettiği, ...'in ölümü olayında, doktorların kusurlu eylemi dolayısıyla davalı idarenin hizmet kusurunun bulunduğundan bahisle davacılar tarafından, 26/03/2018 tarihli dilekçeyle oluşan maddi ve manevi zararların tazmini için davalı idareye başvurulduğu, yapılan başvurunun reddi üzerine uğranıldığı ileri sürülen zararlara karşılık toplam 2.000,00 TL (miktar artırımı yapılarak 217.639,56 TL) maddi, 200.000,00 TL manevi tazminatın başvuru tarihinden itibaren işletilecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmıştır.
 
@@ -104,6 +118,8 @@ Eğitim ve Araştırma Hastanesine acil servis kısmından başvuru yapıldığ�
 
 ## Danıştay 10. D. 2023/3870 E., 2024/5301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137042100)
+
 Olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulu tarafından düzenlenen ... tarih ve ... karar numaralı raporda, "metabolik hastalıklar; spesifik proteinleri kodlayan genlerin mutasyonu sonucu ortaya çıkan doğumsal hastalıklar olup yaşamın ilk dönemlerinde bulgu vermeyebileceği, ilerleyen dönemlerde karşılaşılan stres, ateş, enfeksiyon gibi nonspesifik durumlarda katabolik sürecin tetiklenmesi ile semptomatik hale gelebileceğinin tıbben bilindiği, küçükte gelişen tabloda metabolik asidoz ve kranial MR’ında metabolik hastalık ile uyumlu bulgular saptandığı, 30/11/2015 tarihinde Sağlık Bakanlığı Ulusal Aşı Takviminde yer alan aşıların uygulandığı dolayısıyla söz konusu aşı uygulamasının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, sağlık hizmetinin yürütülmesinden sorumlu idarede organizasyon hatası tespit edilmediği" yönünde; yine Adli Tıp Kurumu 7.
 İhtisas Kurulu tarafından düzenlenen ... tarih ve ... karar numaralı ek raporda da "mevcut tıbbi belgelerde küçükte saptanan laboratuar bulgularının metabolik hastalıklar ile uyumlu olmakla birlikte mevcut klinik tablonun etyolojisinin mevcut veriler ile belirlenemediği, metabolik hastalıkların spesifik proteinleri kodlayan genlerin mutasyonu sonucu ortaya çıkan doğumsal hastalıklar olup yaşamın ilk dönemlerinde bulgu vermeyebileceği, ilerleyen dönemlerde karşılaşılan stres, ateş, enfeksiyon gibi nonspesifik durumlarda katabolik (enerji tüketimi gerektiren) sürecin tetiklenmesi ile semptomatik (belirtili) hale gelebileceği gibi bebeğin büyümesine bağlı olarak vücut enerji metabolizmasındaki değişiklikler sonucu da gelişebileceğinin tıbben bilindiği, küçüğe 30/11/2015 tarihinde Sağlık Bakanlığı Ulusal Aşı Takviminde yer alan aşıların uygulanmasının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, aşı sonrası istenmeyen yan etki olarak tanımlandığı, bu durumun yapısal kolaylaştırıcı faktörlere bağlı olarak bazı bebeklerde görülebileceği, sağlık hizmetinin yürütülmesinden sorumlu idarede organizasyon hatası tespit edilmediği" yönünde görüş bildirilmiştir.
 
@@ -112,6 +128,8 @@ Olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilir
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının maddi tazminata ilişkin kısmının ONANMASINA …
 
 ## Danıştay 10. D. 2022/599 E., 2024/5170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138496700)
 
 Davacı, enjeksiyon sonrasında sağ ve sol ayaklarında işlev kaybı olduğunu ileri sürmektedir.
 
@@ -129,6 +147,8 @@ Bu durumda, tıbbi kayıtları usulünce tutamayan davalı idarenin tedavi süre
 
 ## Danıştay 10. D. 2021/4857 E., 2024/5137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150080900)
+
 Davacılar tarafından, meydana gelen ölüm hadisesinde davalı idarenin hizmet kusurunun bulunduğu iddiasıyla bakılan dava açılmıştır.
 
 …
@@ -142,6 +162,8 @@ nedenle müteveffanın sedyeden düşmesinde davalı idarenin hizmet kusurunun b
 Davanın, dava konusu işlem yönünden incelenmeksizin reddi, tazminat istemleri yönünden kısmen kabulü ile kısmen reddine ilişkin... İdare Mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurusunun reddi, davalı idare tarafından yapılan istinaf başvurusunun kabulü yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin...tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/4936 E., 2024/4404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137044000)
 
 DAVANIN_KONUSU : Sağlık Bakanlığınca ... tarih ve ... sayılı Makam Oluru ile aynı tarihte yürürlüğe konulan Sağlık Raporları Usul ve Esasları Hakkında Yönerge'nin 5. maddesinin üçüncü fıkrasının, 6. maddesinin beşinci, yedinci ve sekizinci fıkralarının, 14. maddesinin ikinci fıkrasının, 17. maddesinin birinci ve üçüncü fıkralarının, 31. maddesinin üçüncü, beşinci ve altıncı fıkralarının, 33. maddesinin birinci fıkrasının (d) bendinin, 34. maddesinin birinci fıkrasının, 42. maddesinin birinci, üçüncü, yedinci, dokuzuncu ve on üçüncü fıkralarının iptali istenilmektedir.
 
@@ -157,6 +179,8 @@ Bu nedenle, davaya konu Yönerge maddelerine ilişkin olarak uyuşmazlığın es
 
 ## Danıştay 10. D. 2020/5036 E., 2024/4391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124773200)
+
 "Finansmanı sağlanan sağlık hizmetlerinin sağlanma yöntemleri ve ödeme kuralları" başlıklı 2.2. maddenin 6. fıkrasının ikinci cümlesi "İş yeri hekimleri veya birden fazla iş yerine hizmet veren ortak sağlık birimlerince sadece yetkili oldukları iş yerlerinde hizmet akdi ile çalıştırılanlara, bu iş yerlerinin kamu kurumu niteliğinde olması halinde ise o iş yerinde hizmet akdiyle çalıştırılanlar ile birlikte 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (c) bendinde sayılan sigortalılara da SUT ve eki listelerde yer alan usul ve esaslar dâhilinde reçete edilmiş ilaç bedelleri Kurumca karşılanır." iken 26/9/2013 tarih ve 28777 sayılı R.G.'de yayımlanan değişiklik ile "İş yeri hekimleri veya birden fazla iş yerine hizmet veren ortak sağlık birimlerince sadece yetkili oldukları iş yerlerinde;
 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a) ve (b) bentlerinde sayılan sigortalılara, bu iş yerlerinin kamu kurumu niteliğinde olması halinde ise, bu sigortalılara ek olarak, 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (c) bendinde sayılan sigortalılara da SUT ve eki listelerde yer alan usul ve esaslar dahilinde reçete edilmiş ilaç bedelleri Kurumca karşılanır." şeklinde düzenlenerek reçete düzenlemedeki sınır davacı iddiaları doğrultusunda genişletilmiş olduğundan ve aynı maddenin 8. fıkrası, 24/12/2014 tarih ve 29215 sayılı R.G'de yayımlanan değişiklik ile mülga edildiğinden esası hakkında karar verilmesine gerek kalmamıştır.
 
@@ -170,6 +194,8 @@ Hastanın bir üst sağlık kurumuna sevki ancak; hastanın daha ileri bir tanı
 
 ## Danıştay 10. D. 2021/1019 E., 2024/4356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122783400)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyadaki bilgi ve belgeler ile bilirkişi raporlarındaki açıklamalar birlikte değerlendirildiğinde, ...'nın ...
 
 …
@@ -182,10 +208,14 @@ Dava konusu olayda davacıların, tıbbi kayıtların eksik tutulması nedeniyle
 
 ## Danıştay 10. D. 2020/3010 E., 2024/4311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125992600)
+
 09/04/2020 tarih ve 31094 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğin 1. maddesiyle, 24/03/2013 tarih ve 28597 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinin 1.7 maddesinin üçüncü fıkrasında yer alan "(\*) Acil hal;" tanımı, "(\*) Acil hal; ani gelişen hastalık, kaza, yaralanma ve benzeri durumlarda olayın meydana gelmesini takip eden ilk 24 saat içinde tıbbi müdahale gerektiren durumlar ile ivedilikle tıbbi müdahale yapılmadığı veya başka bir sağlık kuruluşuna nakli halinde hayatın ve/veya sağlık bütünlüğünün kaybedilme riskinin doğacağı kabul edilen durumlar ile pandemi süresince pandemi olgularına yönelik tanı ve tedavileri kapsamaktadır.
 Bu nedenle sağlanan sağlık hizmetleri acil sağlık hizmeti olarak kabul edilir." şeklinde değiştirilmiş; 2. maddesi ile de, aynı Tebliğ'in "İlave ücret alınmayacak sağlık hizmetleri" başlıklı 1.9.3 numaralı maddesinin birinci fıkrasına "k) Pandemi süresince pandemi olgularının tanı ve tedavileri" bendi eklenmiş; 5. maddesinin (b) bendi ile de, bu Tebliğ'in 3. ve 4. maddeleri dışındaki maddelerinin yayımı tarihinde yürürlüğe gireceği düzenlenmiştir.
 
 ## Danıştay 10. D. 2024/4216 E., 2024/4258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186967200)
 
 Spor arasında oynanan müsabaka sonrasında ortaya çıkan olaylara -stadyum çevresinde meydana gelebilecek olayları yatıştırmak için Manisa İl Emniyet Müdürlüğü tarafından görevlendirilen polis memurlarınca müdahale edildiğinin, bu müdahalede toplumsal olaylarda kullanılan mühimmatları atan silahlar kullanıldığının, davacının yaralanmasına sebep olduğu tespit edilen silahın tippmann A5 tipi savunma tüfeği olduğunun, nitekim Ankara Polis Krimal Laboratuvarı ile İzmir Polis Kriminal Laboratuvarı raporlarına göre davacının gözünden çıkartılan cisim ile tüfekten alınan mühimmat içeriğindeki cismin kalsiyum, baryum, silisyum ve kükürt içerikli olduğunun, dolayısıyla davacının gözünden çıkarılan cisimler ile kullanılan silahın mühimmatının içeriğinin aynı olduğunun, olaylar esnasında ... seri numaralı tippmann A5 savunma tüfeğini kullanan polis memurunun 14/09/2017 tarihinde yani olay tarihinden yaklaşık 1,5 yıl önce silah kullanımına ilişkin kursu bitirerek sertifikaya hak kazandığının, bu tip savunma tüfeğinin kullanımına ilişkin Manisa İl Emniyet Müdürlüğünün ilgili yazısında tüfeğin ''saldırgan kişilerin baş ve boyun kısmı hedef alınarak kullanılamayacağı''nın belirtildiğinin
 anlaşıldığı, bu durumda, davalı idare bünyesinde görevli polis memurunun kendisine verilen eğitimin gereğini ifa etmek suretiyle toplumsal olaylarda kullanılan mühimmatları atan silahı kullanmak yükümlülüğünde olduğu, söz konusu silahların nasıl kullanılacağı yönünde eğitim verilip sertifika sahibi olduğu, bunun sonucu olarak da toplumsal olaylarda kişilerin baş ve boyun kısmı hedef alınarak bu silahların kullanılamayacağının bilindiği/bilinmesi gerektiği ancak kursta kendisine verilen eğitime, silahın kullanım usulüne aykırı olarak polis memurunca bizzat davacının yüzüne doğru ateş edilmek suretiyle davacının basit bir tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olmayacak, aydınlık bir ortamda 1-2 metre konuşma mesafesinde ilk bakışta dikkat çekecek, yüzün sürekli değişikliğine sebebiyet verecek, ayrıca davacının duyularından veya organlarından birinin işlevinin sürekli yitirilmesine neden olacak biçimde sağ gözünde tam görme kaybına yol açacak şekilde yaralanmasına sebebiyet verilmesi olayında davalı idarenin hizmet kusurunun bulunduğu sonucuna varıldığı, Adli Tıp Kurumu 3.
@@ -198,6 +228,8 @@ Davanın kısmen kabulüne kısmen reddine ilişkin ... İdare Mahkemesi kararı
 
 ## Danıştay 10. D. 2024/1091 E., 2024/4041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127712600)
+
 Dava dosyasının incelenmesinden; davalı idare tarafından Adli Tıp Kurumunca istenen tıbbi bilgi ve belgelerin dosyaya sunulamadığı, bu nedenle davacılar murisinin tanı, teşhis ve tedavisinde hizmet kusuru olup olmadığı hususunun açıklığa kavuşturulmadığı anlaşıldığından, davalı idarenin tıbbi kayıtları düzenli tutmayarak sağlık hizmetinin işletilmesinde kusurlu davrandığı açıktır.
 
 Buna göre, tıbbi kayıtları usulünce tutmayan davalı idarenin hizmetin kusurlu yürütülüp yürütülmediği noktasında inceleme yapmayı engellediği, ispat yükümlülüğünü yerine getiremeyen idarenin olayda hizmet kusurunun bulunduğu sonucuna varıldığından hizmet kusuru ilke ve kuralları çerçevesinde davacıların maddi zararlarının da karşılanması gerekmektedir.
@@ -207,6 +239,8 @@ Buna göre, tıbbi kayıtları usulünce tutmayan davalı idarenin hizmetin kusu
 B. Davacıların maddi tazminat istemlerinin reddine ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6377 E., 2024/4026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119710400)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 

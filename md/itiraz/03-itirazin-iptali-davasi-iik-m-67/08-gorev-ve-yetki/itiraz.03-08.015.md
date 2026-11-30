@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2021/2212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716133600)
+
 Dava, itirazın iptaline ilişkindir.
 
 İstanbul Anadolu 32. Asliye Hukuk Mahkemesince, "... toplanan deliller, tarafların iddia ve savunmaları doğrultusunda, davacı tarafından davalı şirket aleyhinde mahkememize açılan işbu itirazın iptali davasında, dava dilekçesinde iddianın ileri sürülüş şeklinden de anlaşılacağı üzere, taraflar arasındaki ihtilafın davacı tarafından davalı şirkete 31/05/2019 tarihinde borç açıklaması ile banka havalesi yolu ile gönderilen 40.000,00 TL tutarındaki meblağın tahsiline yönelik olarak davacı tarafça davalı aleyhine başlatılan icra takibine müteakip söz konusu takibe davalı tarafça vaki itiraz üzerine itirazın iptali ve takibin devamına yönelik olduğu anlaşılmakla yukarıda zikredilen yasal düzenlemeler de dikkat-i nazara alındığında taraflar arasındaki ihtilafın davacı tarafından davalı şirkete banka havalesi yoluyla gönderilen borca yönelik olduğu ve işbu noktada TTK'nun 4/1-c maddesi uyarınca uyuşmazlığın çözümünde görevli mahkemenin Asliye Ticaret Mahkemeleri olduğu anlaşılmakla bu hususta mahkememizce görevsizlik kararı vermek gerekmiş olup, ..." gerekçesiyle görevsizlik kararı verilmiştir İstanbul Anadolu 10. Asliye Ticaret Mahkemesince ise, "... Sonuç olarak stanbul Anadolu 32.
@@ -31,6 +33,8 @@ Asliye Hukuk Mahkemesinin 2019/864 Esas, 2020/483 Karar sayılı ilamı ile gör
 bakılmaksızın ticari dava sayılan havale, vedia ve fikir ve sanat eserlerine ilişkin uyuşmazlıklardan doğan davalar herhangi bir ticari işletmeyi ilgilendirmiyorsa, ticari dava vasfını kaybedecektir. Diğer taraftan, 6102 sayılı Türk Ticaret Kanunu'nun 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira; Türk Ticaret Kanunu, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hâl böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar asliye ticaret mahkemelerince görülerek karara bağlanır. Diğer taraftan aynı düzenleme gereğince, asliye ticaret mahkemeleri ile diğer hukuk mahkemeleri arasındaki ilişki, 6762 sayılı Türk Ticaret Kanunu’ndan ve 6102 sayılı Türk Ticaret Kanunu’nun 6335 sayılı Kanun'la değişmeden önceki halinden farklı olarak iş bölümü ilişkisi değil, görev ilişkisidir.Somut olayda, taraflar arasındaki itirazın iptaline konu uyuşmazlığın …
 
 ## İstanbul BAM 8. HD 2021/2210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718375000)
 
 Dava trafik kazası sonucunda zarar gören üçüncü kişi hak sahibine, ZMM sigortacısı tarafından poliçe kapsamında ödenen tazminatın kendi sigortalısı olan davalıdan rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir.
 
@@ -50,6 +54,8 @@ Konya \*. Asliye Ticaret Mahkemesince; taraflar arasındaki uyuşmazlığın TTK
 Dava, davacı \*\*\*\*\*\*\*\*\*\*'nın Zorunlu Mali Mesuliyet sigortası bulunmayan \*\*\*\*\*\*\*\*\*\*'ün sahibi olduğu \*\*\*\*\*\*\*\*\*\* motosikletin neden olduğu kazada, vefat eden motosiklet sürücüsü \*\*\*\*\*\*\*\*\*\*'in mirasçılarına ödediği tazminatın davalılardan rucuan tahsiline yönelik icra takibine yapılan itirazın iptali talebine ilişkindir.
 
 ## İstanbul BAM 14. HD 2021/1202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696105700)
 
 Dava, davalı taşıyana teslim edilen emtianın hırsızlığa konu olması suretiyle oluşan zarar bedelinin, taşıyanın sorumluluğu kapsamında davalıdan tahsili için başlatılmış olan ilamsız icra takibine vaki itirazın İİK'nın 67. maddesi uyarınca iptali istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davanın reddine karar verilmiş; bu karara karşı, davacı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Dosya içerisinde müşteki sıfatıyla ...'ın 06.05.2016 tarihli verdiği ifadesinde, ... adlı işyerinde çalıştığını, ... plaka sayılı kamyoneti ile ... adına ... ürünlerini bayilerine dağıttığını, 05.05.2016 tarihinde depodan malları aracına yüklediğini, evinin önüne gelerek aracı park ettiğini, kasanın kapalı kasa ve kilitlerinin de çelik kilit olduğunu, sabah kalktığını kasanın kapaklarını açık bir şekilde gördüğünü ve araçta bulunan 372 parça ... marka eşyanın çalındığını anladığını, ürünlerin tamamının kapalı vaziyette ambalaj içinde olduğunu beyan etmiştir.
 Dosya içerisindeki tutanakta, 33 kalem muhtelif sayıda elektrikli eşyanın ... plakalı araçtan çalınmış olduğuna ilişkin ibare mevcuttur. Yine genel toplamı 109.950,09 TL olan ... tarafından ... A.Ş. adına keşide edilen muhtelif sayıda elektrikli eşyaya ilişkin e-fatura mevcuttur. ''Kiralık Taşıma Sözleşmesi'' adlı belgenin incelenmesinde, iş sahibinin ..., taşıyıcının ... oldukları, ...ın müşterilerine ait olan muhtelif ürünlerin taşıyıcının araçlarıyla taşınması konusunda anlaşılmış olduğu, sözleşmenin 25.12.2016 tarihinde imzalandığı ve süresinin bir yıl olduğu anlaşılmaktadır. Davaya esas İstanbul ...
@@ -73,6 +79,8 @@ Ankara 2.Asliye Ticaret Mahkemesince ise; dilekçe içeriğinde iflas takibi ned
 
 ## İstanbul BAM 40. HD 2021/173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646822100)
+
 Dava, trafik kazası nedeniyle Zorunlu Mali Sorumluluk Sigortacısı davacının ödediği destekten yoksun kalma tazminatının rücuen tahsili istemine ilişkindir.
 
 …
@@ -84,6 +92,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A-Davacı ... AŞ vekilin
 
 ## İstanbul BAM 44. HD 2021/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633669600)
+
 A.Ş.'nin ise davada taraf olmadığı gibi, uyuşmazlık konusu alacak davalının ticari işletmesiyle ilgili olmadığından, (emsal için bknz. Yargıtay 11. H.D 2017/1069 E. 2018/5194 K. Sayılı ilamı, İstanbul BAM 16. H.D 2018/2997 E. 2018/2194 K. Sayılı ilamı, İstanbul BAM 16. H.D 16.03.2020 tarih 2017/4320 E. 2020/684 K. Sayılı ilamı), uyuşmazlığı çözmekte genel yetkili mahkeme olan Asliye Hukuk Mahkemelerinin görevli olduğundan bahisle, mahkemenin görevsizliği nedeniyle davanın usulden reddine karar verilmiştir. Davacı ve Davalı vekili; Davanın, taraflar arasında yapılan sözleşmeden kaynaklanan itirazın iptali davası olup, ihtilaf konusu sözleşme ve sözleşmenin ifası tacir olan müvekkilinin ticari işletmesi ile ilgili olduğundan, ticari iş niteliğinde olduğunu, TTK ’nun 19. maddesi uyarınca taraflardan biri için ticari iş niteliğinde olan bir iş/sözleşme diğer taraf için de ticari iş sayılacağından, uyuşmazlığa bakmakla görevli mahkemenin, TTK ’nun 4. ve 5. maddeleri gereğince Ticaret Mahkemesi olmasının yanı sıra;
 TTK 4/1-f bendinde, “ Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde öngörülen hususlardan doğan davalar ticari dava sayılır. ” hükmü bulunduğunu, dava konusu uyuşmazlık dava dışı Tasfiye Halinde ... A.Ş. nezdindeki davacı hesabının müvekkil şirkete temlikine ilişkin sözleşmeden doğduğundan, işin niteliği itibarıyla TTK ’nun 4/1-f bendi kapsamında kaldığını ve davaya bakmanın Ticaret Mahkemesinin görevi dâhilinde olduğundan, İstanbul 10.Asliye Ticaret Mahkemesinin 2019/371 E., 2020/441 K. Sayılı, 10.09.2020 tarihli kararının kaldırılmasına ve İstanbul 10.Asliye Ticaret Mahkemesinin yargı yeri olarak belirlenmesine karar verilmesini talep etmişlerdir. İnceleme 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. Maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık yönü gözetilerek yapılmıştır. Dava; Davacı ile davalı şirket arasında düzenlenen 09.12.2010 tarihli Alacağın Temliki, Sulh, İbra ve Feragat Sözleşmesi'ndeki edimlerini yerine getirmemesi üzerine davacı tarafından davalı aleyhine başlatılan İstanbul ...
 
@@ -93,6 +103,8 @@ H.D'nin 03/04/2018 tarih ve 2016/17275 esas-2018/1741 karar ile aynı dairenin 1
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı ve Davacı vekilinin istinaf isteminin KABULÜ ile, 2-İstanbul 10. Asliye Ticaret Mahkemesi'nin 10/09/2020 tarih ve 2019/371 esas ve 2020/441 karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/1733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/594892400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, takibe konu çek ile ilgili davalı şirket tarafından davacı aleyhine açılan menfi tespit davasının reddedildiği ve davalı şirketin borçlu olduğunun tespit edildiği, yapılan kısmi ödemede dikkate alınarak davalı şirkete çıkartılan depo emrine rağmen borcun ödenmediği, davalı ...'in ise takipte taraf olmadığı ve bu davalıya husumet yöneltilemeyeceği gerekçesiyle davalı şirketin iflasına, davalı ... yönünden ise davanın reddine karar verilmiştir.
 
@@ -106,6 +118,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 14. HD 2020/1369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620893800)
+
 Dava, taşınan emtianın zayi olması sebebiyle nakliyat abonman sigorta poliçesi kapsamında dava dışı sigortalıya ödenen bedelin, akdi ve fiili taşıyıcılardan tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67.maddesi uyarınca iptali davasıdır. İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davanın davalılar ... Şti. Yönünden özel dava şartı gerçekleşmediğinden usulden reddine; davalılar ... Şti. ve ... Şti. yönünden mahkemenin yetkisizliği nedeniyle usulden reddine karar verilmiş, bu karara karşı davacı vekili tarafından, yasal süresi içerisinde, istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Sigorta şirketi sigorta bedelini ödedikten sonra hukuken sigorta ettiren yerine geçer ve bu sebeple sigortalı mal sahibinin hak ve yetkilerine sahip olur. Bu halefiyet ilkesi gereğince, sigortalının zarar sorumlusuna karşı tazminat davasını hangi yer mahkemesinde açması gerekiyor ise, sigorta şirketinin de rücu davasını aynı yer mahkemesinde açması gerekir. Yargıtay 3.
 HD 2016/13218 esas 2018/2456 karar 14/03/2018 tarihli karar içeriğinde de işaret edildiği üzere; Hukukumuzda borçtan kurtulma davası (İİK. m. 69/II, ) menfi tespit ve istirdat davaları (İİK. m. 72/VIII ve İİK. m. 89/III) için özel yetki hükümleri kabul edilmiş, bu davaların icra takibinin yapıldığı icra dairesinin bulunduğu yer mahkemesinde açılabileceği düzenlenmiş olmasına karşın, itirazın iptali davası için özel bir yetki kuralı düzenlenmemiştir. Bu nedenle itirazın iptali davalarında HMK'nın yetkiye ilişkin düzenlemelerinin uygulanması gerekmektedir. Usul yasasında da bu davalar bakımından kesin bir yetki kuralı düzenlenmemiştir. İİK'nın 50. maddesi uyarınca, icra dairesinin yetkisi konusunda HMK'nın, mahkemelerin yetkisine ilişkin hükümleri uygulanır. HMK'nın 6, 7. Maddelerinde yer alan düzenlemeler uyarınca; davalı birden fazla ise, dava bunlardan birisinin yerleşim yeri mahkemesinde açılabilir.
 
@@ -117,6 +131,8 @@ Bu nedenle ilk derece mahkemesinin mahkemenin yetkisine ilişkin değerlendirmel
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.a.4 maddesi uyarınca İlk Derece Mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601299600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/06/2020 tarih ve 2020/76 Esas - 2020/259 Karar sayılı kararında; ".... Bir dava için birden fazla (genel ve özel) yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda seçimlik hakka sahiptir.
 
@@ -131,12 +147,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KAB
 
 ## İstanbul BAM 44. HD 2020/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607005000)
+
 6100 sayılı HMK'nın 17.maddesi uyarınca yetki sözleşmesinin yalnızca tacirler veya kamu tüzel kişileri arasında yapıldığı takdirde geçerli olacağı dikkate alındığında, somut olayda yetki sözleşmesinin uygulama alanı bulunup bulunmadığı denetlenememiştir.Açıklanan sebeplerle, davacı hakkında tacir araştırması yapılarak yetki sözleşmesinin somut olayda uygulama alanı bulunup bulunmadığının araştırılması, davacının tacir olmadığı anlaşıldığı taktirde yetki sözleşmesine göre yetkisizlik kararı verilemeyeceği, Yargıtay'ın yerleşik içtihatlarında da değinildiği üzere İcra İflas Kanunu ile itirazın iptali davası yönünden özel bir yetki kuralı getirilmediğinden artık açılacak davada genel hükümlere göre yetkili mahkemenin belirlenmesi gerektiği, bu kapsamda;
 6098 Sayılı Türk Borçlar Kanununun 89. maddesi gereğince para alacağına ilişkin davalarda aksi kararlaştırılmadıkça para borcu alacaklının yerleşim yerinde ödenmesi gerektiğinden, alacaklının bulunduğu yer mahkemesinin yetkili olduğu, somut davada, dava konusu alacak bir para alacağı olup, davanın alacaklı davacının yerleşim yeri uyarınca yetkili olan İstanbul Anadolu Mahkemesinde açıldığı gözetilerek varılacak sonuca göre karar verilmesi gerekirken eksik araştırma ile hüküm kurulmasının hatalı olduğu sonucuna ulaşılmıştır.Bu itibarla; davacının istinaf talebinin kabulüne, 6100 Sayılı HMK'nun 353/1-a-6 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, dosyanın kararı veren ilk derece mahkemesine gönderilmesine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
 
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 Sayılı HMK'nın 353/1-a-3 maddesi gereğince, İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 28/01/2020 tarihli 2019/485 E. - 2020/48 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463053400)
 
 Dava itirazın iptali davasıdır.
 
@@ -151,6 +171,8 @@ Dava itirazın iptali davasıdır.
 İstanbul 5. Asliye Ticaret Mahkemesi' nin 17/07/2018 tarih ve 2017/1146 Esas sayılı ara kararının HMK.nun 355, 353/1-a4 maddesi uyarınca ORTADAN KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## İstanbul BAM 37. HD 2018/2115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454350700)
 
 Dava, kredi kartı borcu nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

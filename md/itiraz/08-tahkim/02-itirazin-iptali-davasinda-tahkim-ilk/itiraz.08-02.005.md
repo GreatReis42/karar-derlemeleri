@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/3046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811385400)
+
 Davalı, davaya cevap vermemiştir.
 
 Mahkemece yapılan yargılama sonucunda, davalının ihtilafın mahkemede çözümüne rıza gösterdiği belgenin tarihinin 31.03.2010 olduğu, icra takibinin tarihinin ise 22.02.2010 olduğu, icra takip tarihi itibariyle davalının muvafakatinin bulunmadığı ve takibe karşı tahkim itirazında bulunmuş olduğu, sözkonusu tahkim itirazının yerinde olduğu, tahkim şartı varken icra takibi yapılmasının mümkün olmadığı, takip tarihi itibariyle davalı hakem koşulundan vazgeçmediğine göre davacının tek yanlı olarak vazgeçemeyeceği, bu nedenlerle tahkime gidilmesi gerekirken icra takibi yapılmasının usule uygun olmadığı, usule uygun geçerli bir takip bulunmaması gerekçesiyle davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -38,6 +40,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabul
 
 ## Yargıtay 19. HD 2011/6187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812405600)
+
 Davacı vekili, yetkili satıcı olan davalının müvekkilinden satın aldığı ürünlerin bedellerini ödemede temerrüde düştüğünü, ipoteğin paraya çevrilmesi yoluyla yapılan takibin vaki itiraz üzerine durduğunu belirterek, itirazın iptaline, takibin devamına, davalıların alacağın %40’ından az olmamak koşuluyla icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili, MK’nun 887.maddesi uyarınca takipten önce muacceliyet ihbarında bulunulması gerektiğini, ancak bu yasal zorunluluğa uymadığını belirterek davanın reddini savunmuştur.
@@ -50,11 +54,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazların
 
 ## Yargıtay 15. HD 2011/5055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763833800)
+
 Bu durumda davacı şirketin sözleşmedeki tahkim şartına rağmen nihai karardan önce genel mahkemede dava açmış olması ve davalının da tahkim şartının geçersizliğini ileri sürmesi karşısında tarafların tahkim şartının uygulanmasından vazgeçtiklerinin kabulü gerektiği, (Yargıtay 15 H.D'nin 23.03.2010 gün 2010/1581 Esas 2010/1652 Karar sayılı ilamı) gibi icra takibinde borçlu gösterilen şirket ile yetkilisi haklarında hakem ve genel mahkemelerde ayrı dava açılması yargılamanın hızlı bir şekilde yapılıp bitirilmesini engelleyeceği ve birbirine aykırı kararların verilmesine de neden olabileceğinden davanın tümden reddi yerine, yanlış değerlendirme sonucu yazılı şekilde karar verilmesi doğru olmamış bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/13204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814483200)
 
 Davalılar vekili, ...’nın tahkim sözleşmesinin tarafı olmadığını, tahkim yoluyla ipoteğin paraya çevrilmesine ilişkin takibin devamına karar verilemeyeceğini, M.K.nun 887.maddesi uyarınca ipotekli taşınmaz malikinin borçtan şahsen sorumlu olmaması nedeniyle takip için zorunlu olan muacceliyet ihbarının yapılmadığını belirterek davanın reddini savunmuştur.
 
@@ -65,6 +73,8 @@ Hakem heyetince ...’nın tahkim sözleşmesinin tarafı olmamasından dolayı 
 SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz isteminin kabulü ile hakem kararının BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/5522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886792000)
 
 Dava, satıştan kaynaklanan bakiye alacağın tahsili için girişilen icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
@@ -77,6 +87,8 @@ Mahkemece davalı yanın tahkim itirazı davacı vekilince kabul edilmediğinden
 HUMK.nun 195 ve 202/1.maddeleri uyarınca 10 günlük cevap süresi içerisinde tahkim itirazında bulunulmaması halinde davanın mahkemede görülmesi konusunda davacı taraf yararına usuli kazanılmış hak oluşur. Islahla ancak usule ilişkin bir işlemin düzeltilmesi amaçlanabilir. Somut olayda davalının cevap süresinde tahkim itirazını ileri sürmeyi unutmuş olması ve sonradan ıslah yolu ile tahkim itirazında bulunması usule ilişkin olmayıp davalının buradaki amacı savunmanın niteliğinde herhangi bir değişiklik yapmaksızın sadece cevap dilekçesinde ileri sürülmesi unutulmuş bulunan tahkim itirazını eklemek suretiyle savunmayı genişletip davanın bu nedenle reddini sağlamak ve böylece davacı yararına oluşmuş bulunan kazanılmış hakkı ortadan kaldırmaktır.Buna usulen olanak bulunmamaktadır.
 
 ## Yargıtay 13. HD 2007/8498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840537400)
 
 Davalı, Ulaştırma Bakanlığı ile yapılan Lisans Sözleşmesine, 4501 sayılı Kanunun geçici 1. maddesi ve Danıştay İdari İşler Kurulunun 5.4.2001 tarihli 2001/51 sayılı kararı gereğince bir ek maddenin eklenmesi hususunda taraflarca anlaşmaya varıldığını, 22.5.2001 tarihinde imzalanan ek sözleşme ile tarafların bu sözleşmenin kapsamı, uygulanması ve feshi ile ilgili konularda çıkan uyuşmazlıkları Tahkim yolu ile çözümlemeyi kabul ettiklerini, yenilenen sözleşmenin 51. maddesi gereğince lisans sözleşmesinden doğan uyuşmazlıkların ICC (Uluslararası Ticaret Odası) Tahkim kuralları çerçevesinde aynı kurallara göre seçilecek üç hakem tarafından tahkim yoluyla çözümlenmesi gerektiğini, bu nedenle davanın sözleşmede yazılı tahkim şartına göre Hakemde açılması gerektiğini, mahkemenin görevsiz olduğunu ileri sürerek, davanın öncelikle görev, kabul edilmediği takdirde ise esastan reddini savunmuş, %40 inkar tazminatının ödetilmesini talep etmiştir.
 
@@ -93,6 +105,8 @@ Dava konusu alacak ise “Kurum masraflarına katkı payı”na ilişkin olup, b
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/2844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890467400)
 
 Davalı vekili, taraflar arasında imzalanan sözleşmenin 7. maddesinde tahkim şartı bulunduğunu, bu nedenle görev yönünden davanın reddini savunmuştur.
 
@@ -199,6 +213,8 @@ Hukuk Muhakemeleri Kanunu’nun 413. maddesine göre tahkim sözleşmesinin konu
 
 ## Kayseri BAM 6. HD 2026/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202540000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında ticari ilişki mevcut olduğunu, 10 Mart 2023 tarih ve ...-... numaralı sözleşme ile ticari ilişkilerinin yazılı olduğunu, söze konu sözleşme itibari ile müvekkilinin ödemeler yaptığını, davalı borçlunun ise müvekkiline mal teslimatı yaptığını, müvekkilinin son olarak yine bir ticari ilişki gereği davalıya 840.357,44 EUR ödeme yaptığını, ancak davalı tarafından Mayıs 2024 tarihinde yapılması gereken mal teslimatının yapılmadığını, davalı yanca mal teslimatı yapmamasının tedarik dar boğazından kaynaklandığını iddia edilerek teslimatı Haziran 2024’e ertelenmiş ise de, Haziran 2024’te de müvekkiline herhangi bir teslimat yapılmadığını, davalının, vekil ... ile yaptığı görüşmeler sonucunda tüm ihtar ve fesih bildirimlerinin taraflarına ulaştığı açıkça ikrar olunduğundan davalının kasıtlı ve kötü niyetli davranarak müvekkilini ağır mağduriyete uğrattığınin sabit hale geldiğini, bu noktada davalının sahibi olduğu ... şirketine huzurdaki davanın ihbar edilerek, davalı sıfatı ile dosyaya eklenmesini talep ederek, müvekkilinin yaşadığı maddi manevi zorluklar sebebiyle davalı aleyhine hem Almanya'da hem Türkiye'de yargıya
 başvurulduğunu, huzurdaki dava öncesinde Türkiye Kayseri Cumhuriyet Başsavcılığı 2025/18837 soruşturma numaralı dosya ile Almanya'da ise ...
 
@@ -228,6 +244,8 @@ Hukuk Dairesinin 2017/1445 Esas 2018/1438 Karar sayılı ilamı).Somut olayda, i
 2-a)Davanın KISMEN KABULÜ ile, itirazın kısmen İPTALİNE …
 
 ## İstanbul BAM 12. HD 2026/649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205052800)
 
 Bütün davacıların taraf bulunduğu sözleşmenin 10. maddesinde Londra Mahkemeleri yetkili kılınmış olup, bu sözleşmede bir tahkim şartı yoktur. ... ile davalı şirket arasında imzalanan yine aynı şirketin münferit satış sözleşmesinde ise Zürih ticaret Mahkemelerin'de tahkim de çözümleneceği kararlaştırılmış ise de yukarıda yapılan açıklama doğrultusunda, istinafa gelinmeyen ve re'sen incelenemeyecek olan tahkim ilk itirazının incelenmesine yönelik bozma kararı usul ve yasaya uygun bulunmadığından, bozmaya konu kararda direnilmesine karar verilmiştir.
 

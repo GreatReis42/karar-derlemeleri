@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2016/3079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162256800)
+
 Bu durumda birden fazla parsel üzerinde kurulmuş olan site yönetimim düzenlediği işletme projesi hakkında Kat Mülkiyeti Kanunu uygulanamayacağından ve alacağın tahsili yargılamayı gerektirdiğinden, bir diğer anlatımla takip dayanağı belge İİK'nun 68. maddesinde sayılanlardan olmadığından, mahkemece itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, kabulü yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2016/2671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/163864700)
 
 Alacaklı tarafından genel haciz yolu ile başlatılan ilamsız icra takibinde, alınan ihtiyati haciz kararı üzerine, mal varlığına haciz konulan borçlunun, ödeme emrine süresinde itiraz ettiğini ve itiraz alacaklıya tebliğ edildiği halde, İİK'nun 264/2. maddesi uyarınca alacaklının süresinde itirazın kaldırılması veya itirazı iptali davası açmadığını, bu nedenle ihtiyati haczin hükümsüz kaldığını ileri sürerek, ihtiyati hacizlerin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece talebin kabulüne karar verildiği görülmektedir.
 
@@ -40,6 +44,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. HD 2015/30379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180862300)
+
 İlamsız takiplere ilişkin, İİK'nun 62. maddesinde; "İtiraz etmek isteyen borçlu, itirazını ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur" hükmüne yer verilmiştir. Aynı kanunun 66. maddesine göre de, müddetinde yapılan itiraz, takibi durdurur.
 
 Ödeme emrine itiraz edilmesi halinde, duran takibin devamını sağlayabilmek için alacaklı, İİK'nun 68. maddesine göre itirazın kaldırılmasını isteyebileceği gibi, İİK'nun 67. maddesi uyarınca genel mahkemede itirazın iptali davası da açabilir. Ödeme emrinin borçluya 12.03.2012 tarihinde tebliğ edildiği ve borçlunun 16.03.2012 tarihinde yasal yedi günlük süresi içerisinde takibe itiraz ettiği görülmektedir. Bu durumda, süresinde yapılan itiraz üzerine takip durduğuna göre, takibin devamı ve haciz işlemlerine başlanabilmesi alacaklının itirazın iptali veya itirazın kaldırılması hakkında sunacağı mahkeme kararına bağlıdır.
@@ -50,6 +56,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/17882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180945200)
+
 Somut olayda; taraflar arasında imzalanan ve icra takibine dayanak yapılan 04.09.2009 tarihli Rehin Senedi Sözleşmesi, karşılıklı edimlerin yerine getirilmesi şartlarına bağlanmış bir sözleşme olup, bu haliyle sözleşme İİK'nun 147.maddesi göndermesiyle aynı kanunun 68/1. maddesinde yer alan ve alacaklıya itirazın kaldırılması imkanı tanıyan borç ikrarını içeren bir belge niteliğinde değildir. Borç da kabul edilmediğine göre, iki tarafa edimler yükleyen sözleşme kapsamında alacağın varlığı ve miktarı genel mahkemelerde yargılamayı gerektirmektedir.
 
 O halde mahkemece, itirazın kaldırılması talebinin tümden reddine karar verilmesi gerekirken istemin kısmen kabulü yönünde hüküm tesisi isabetsizdir.
@@ -57,6 +65,8 @@ O halde mahkemece, itirazın kaldırılması talebinin tümden reddine karar ver
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2015/2155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146058100)
 
 Dava, süre bitimi nedeniyle kiralananın tahliyesine yönelik olarak yapılan icra takibine vaki itirazın kaldırılması istemine ilişkindir.
 
@@ -76,6 +86,8 @@ SONUÇ;Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 6. HD 2015/575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146835400)
+
 Dava, kira alacağının tahsili ve kiralananın tahliyesi amacıyla yapılan takibe vaki itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -85,6 +97,8 @@ Dava, kira alacağının tahsili ve kiralananın tahliyesi amacıyla yapılan ta
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2014/17102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372784800)
 
 Dava, itirazın kaldırılması ve taşınmazın tahliyesi istemine ilişkindir.
 
@@ -96,6 +110,8 @@ Dava, itirazın kaldırılması ve taşınmazın tahliyesi istemine ilişkindir.
 Somut olayda davacı, kira alacağının tahsili için başlatılan takibe yapılan itirazın iptali ile temerrüt nedeni ile kiralananın tahliyesini ve kira bedelinin tahsilini talep etmiş, davalı ise icra takibine yönelik itirazında alacaklı ile aralarındaki sözleşmeyi ve sözleşmedeki imzayı reddetmiş ve borcu olmadığını belirterek takibe itiraz etmiştir. Buna göre taraflar arasındaki kira sözleşmesinin varlığı ve kira bedelinin tespiti ihtilaf konusu olup bu hususlar yargılamayı gerektirdiğinden uyuşmazlığın Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 3. HD 2014/12207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88316200)
 
 Davacı vekili dava dilekçesi ile davalının kaçak elektrik kullandığını, icra takibi başlatıldığını, takibe itiraz edildiğini belirterek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -111,6 +127,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 6. HD 2014/10858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97336900)
+
 Dava, itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir.
 
 …
@@ -125,6 +143,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2014/10101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97210000)
+
 Davacı alacaklılar tarafından davalı borçlular hakkında, kira alacağının tahsili amacıyla başlatılan icra takibine davalı borçluların itirazı üzerine, davacı alacaklılar icra mahkemesine başvurarak itirazın kaldırılması ve icra inkar tazminatına karar verilmesini istemiştir. Mahkemece davanın kabulüne itirazın kaldırılmasına ve icra inkar tazminatına karar verilmesi üzerine karar davalıların vekillerince temyiz edilmiştir.
 
 …
@@ -137,6 +157,8 @@ SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının ka
 
 ## Yargıtay 6. HD 2014/7574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97378800)
+
 Tarafların iddia ve savunmalarına göre taşınmazın tahliye edildiği anlaşılmaktaysa da tahliye tarihinin açıkça tespit edilmediği görülmektedir. Kiralananın tahliye edilmesi halinde davacı kiraya veren ancak tahliye tarihine kadar ki kira parasını talep edebilir. Bu tarihten sonraki kira alacağı istemi erken tahliye nedeniyle tazminat niteliğinde olduğundan uyuşmazlık yargılamayı gerektireceğinden, İcra Mahkemesinde değerlendirilemez. Bu nedenle mahkemece taraflara tahliye tarihi açıklattırılarak yukarıdaki ilkeye göre taşınmazın tahliye edildiği tarihin tespit edilmesi,tahliye tarihinin dava tarihinden önce olması halinde tahliye talebi yönünden davanın reddine, tahliye tarihine kadar olan kira alacağı yönünden itirazın kaldırılmasına, tahliyeden sonraki dönem için ise uyuşmazlık yargılamayı gerektirdiğinden istemin reddine karar verilmesi gerekirken, yazılı gerekçe ile asıl alacağın tamamı üzerinden itirazın kaldırılmasına karar verilmesi doğru değildir.
 
 …
@@ -144,6 +166,8 @@ Tarafların iddia ve savunmalarına göre taşınmazın tahliye edildiği anlaş
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/4618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/308952000)
 
 İcra takibinde ve davada dayanılan ve karara esas alınan 01/08/2010 başlangıç tarihli ve on yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede yıllık kira bedeli ilk yıl için aylık 40.000 TL ve KDV, ikinci yıl için aylık 55.000 TL ve KDV, sonraki yıllar için TEFE-TÜFE ortalamasında artacak şekilde belirlenmiştir. Sözleşmenin özel şartlar bölümünün ...)... maddesi uyarınca kira bedellleri belirlenen sürede ödenmezse sözleşmede belirlenen kira bedellerinin tamamının kiracı tarafından ödeneceğine dair şart bulunmaktadır. Bu şartlar geçerli olup, tarafları bağlar. Davacı anılan sözleşmeye dayanarak davalı borçlular hakkında ........2011 tarihinde başlatmış olduğu icra takibinde 05.08.2011, 05.09.2011 ayları kira farkı, 05.....2011, 05.....2011 ayları kira bedeli ve muaccel olan 05.....2011-05.....2012 arası ayların kira bedelleri olmak üzere toplam 652.014 kira alacağının tahsilini istemiştir. Davalılardan kiracı şirket itirazında 28.000 TL kira alacağını kabul ettiğini fazlaya ilişkin miktara itiraz ettiğini, davalılar ise taşınmazın tahliye edildiğini ve anahtarın kiralayana teslim edildiğini savunmuşlardır.
 Dava konusu taşınmaz tahliye edilerek anahtarı 24.04.2012 tarihinde teslim edilmiştir.
@@ -153,6 +177,8 @@ Dava konusu taşınmaz tahliye edilerek anahtarı 24.04.2012 tarihinde teslim ed
 SONUÇ: Yukarıda .... bentte açıklanan nedenle davalının düzeltme isteminin reddine, .... bentte yazılı nedenle davacının karar düzeltme isteminin kabulü ile ilişkin Dairemizin ........2013 gün ve 2013/15776-17088 sayılı onama kararının icra inkar tazminatına ilişkin kısmının kaldırılmasına …
 
 ## Yargıtay 6. HD 2014/3211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97292000)
 
 Dava, kira alacağının tahsiline yönelik icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir.
 
@@ -166,6 +192,8 @@ Davacı vekili, dava dilekçesinde ise, taraflar arasında düzenlenen noter tas
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/16019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522175500)
 
 Dava, itirazın kaldırılması istemine ilişkindir.
 
@@ -181,6 +209,8 @@ Bu durumda mahkemece 18.09.2012 tarihine kadarki belirlenecek kira bedelleri iç
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/12015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537436600)
 
 Dava, itirazın kaldırılması ve İcra inkar tazminatı istemine ilişkindir.
 
@@ -198,12 +228,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 6. HD 2013/10993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573856300)
+
 İcra takibinde ve davada dayanılan ve karara esas alınan 1.6.2008 başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmenin özel şartlar 6. maddesinde kira bedelleri, ortak yerlere ilişkin tüm giderler ile çevre, çöp vb belediye, vergi ve harçları tamamen hariç olmak üzere sadece kiralanan yerin net kirası olarak tanımlanmış, ortak yerler giderleri katılma payı aylık olarak 195 Euro + KDV olarak kararlaştırılmıştır. Bu bedel fatura karşılığı davacı kiraya verene ödenecektir. Davacı da, sözleşmenin anılan maddesine dayanarak davalı kiracı adına düzenlediği Mayıs- Ekim 2011 arası aylar genel yönetim katkı payı 3.403.73 TL ve Mayıs- Eylül 2012 arası aylar genel yönetim katkı payı 2.684.35 TL bedelli faturaların ödenmemesi üzerine İstanbul 22.İcra Müdürlüğü’nün 2012 / 21508 sayılı dosyası ile 11.10.2012 tarihinde icra takibi başlatmıştır. Takibe yasal süresi içinde itiraz eden davalı kiracı, kiraya verene 1.6.2008 tarihli kira sözleşmesi ya da başka bir isim adı altında borcunun bulunmadığını, takibe ve borca itiraz ettiğini belirtirken, kira sözleşmesine ve alacak miktarına karşı çıkmamıştır.
 İtiraz üzerine açılan işbu davada ise, taraflar arasında davacı kiraya verenin kiralanana müdahale etmesi nedeniyle aralarında çok sayıda dava olduğunu, davacının kiralananı kiralama amacına uygun bulundurmadığını, iş yerini açmasına engel olduğunu, uyuşmazlığın çözümünün yargılamayı gerektirdiğini savunmuştur. İcra ve İflas Kanunu'nun 63.maddesi gereğince borçlu itiraz sebepleri ile bağlı olup itirazın kaldırılması davasında alacaklının dayandığı senet metninden anlaşılanlar dışında itiraz sebeplerini değiştiremez ve genişletemez. Davalı kiracı, icra takibine itirazında kira sözleşmesine ve alacak miktarına itiraz etmediğine göre, uyuşmazlığın sözleşme hükümleri çerçevesinde çözülmesi gerekirken, davalı kiracının savunmaları doğrultusunda uyuşmazlığın çözümünün yargılamayı gerektirdiğinden söz edilerek davanın reddine karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/1201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243691100)
 
 Dava kira alacağının tahsili amacıyla başlatılan icra takibine itirazın kaldırılması, tahliye ve %40 tazminat istemine ilişkindir.
 
@@ -217,6 +251,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın icra inkar tazminatına hasren
 
 ## Yargıtay 6. HD 2012/7263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559384200)
+
 Dava, itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -229,6 +265,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/5527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/563198200)
+
 Dava, kira alacağının tahsili için tahliye istekli olarak yapılan ilamsız takibe vaki itirazın kaldırılması ve tahliye istemine ilişkindir.
 
 …
@@ -239,6 +277,8 @@ Bu husus mahkemenin ve tarafların kabulündedir. İcra mahkemelerinde davalı a
 SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/5001 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564770600)
 
 Davacı alacaklı tarafından, davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlunun itirazı üzerine davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılmasını ve inkar tazminatına karar verilmesini istemiştir. Mahkemece istemin kabulüne karar verilmesi üzerine karar, davalı borçlu tarafından temyiz edilmiştir.
 
@@ -251,6 +291,8 @@ Mahkemece davalının tahliye tarihine kadar olan kira bedelinden sorumlu tutulm
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/4432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570473100)
 
 İİK'nun 269. maddesi gereğince yapılan icra takiplerinde, alacaklının adi yazılı sözleşmeye dayanması halinde, borçlunun “açıkça ve kesin olarak” imzayı reddetmesi halinde, uyuşmazlık yargılamayı gerektirdiğinden, itirazın kaldırılması talep edilemez. İmzanın açıkça ve kesin olarak reddedilmesi gerçek kişilerde imzanın kendisine ait olmadığı net bir şekilde belirtilmesi şeklinde olması gerekirken, tüzel kişilerde, imzanın sözleşme yapıldığı tarihteki temsilcisine ait olmadığının belirtilmesi şeklinde olmalıdır. Takip tarihindeki tüzel kişi temsilcisinin imzanın “şahsına ait olmadığı” şeklinde itirazı, şirketi temsile yetkili birden fazla temsilci olması, sözleşmenin yapıldığı tarihteki temsilcinin değişmiş olması karşısında İİK'nun 269/2. maddesinde belirtilen şekilde teknik manada “imzaya itiraz” niteliğinde değildir. Dolayısı ile bu durumda alacaklının icra mahkemesinden, itirazın kaldırılmasını talep etme hakkı vardır.
 

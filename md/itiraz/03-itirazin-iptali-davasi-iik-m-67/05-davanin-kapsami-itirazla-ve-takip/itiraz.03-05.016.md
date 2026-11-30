@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2022/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816365700)
+
 Dava, ticari satış ilişkisine dayalı tanzim edilen mal iade faturasından bakiye alacağın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın iptali iptali istemine ilişkin olup, mahkemece yukarıda açıklanan gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Somut olayda mahkemece, takibe konu işlemiş faiz tutarı itirazın iptali dava
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davalının istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2022/1170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763264700)
 
 Davacı vekili dava dilekçesinde özetle; davalı ...'nın 21/09/2015 tarihinde idaresindeki ... plakalı aracıyla seyir halindeyken kavşaktan geçiş önceliği kuralını ihlal etmesi nedeniyle sağından gelen müvekkili şirkete ait ... plakalı araca çarpması sonucu maddi hazarlı trafik kazası meydana geldiğini, yapılan araştırmada değer kaybının 5.000,00 TL meydana geleceğinin tespit edildiğini, İzmir 14. İcra Müdürlüğünün 2015/17348 sayılı dosyasından yapılan icra takibine itiraz edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00 TL değer kaybı üzerinden itirazın iptaline takibin devamına karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Davalı ... Şti. vekili cevap dilekçesinde özetle; görevli mahkemenin İzmir
 Yargıtay 3. HD'nin 2022/620 E - 2022/3140 K sayılı 05/04/2022 tarihli bir kararında vurgulandığı gibi "itirazın iptali davası borçlunun itirazına uğramış olan alacak için takip alacaklısı tarafından takip borçlusuna açılan alacak davasıyla aynı içerikte bir eda davası türüdür. Davacının itirazın iptali davasına konu icra takibindeki talep miktarını aşmamak kaydıyla, ıslah yoluyla talebini arttırması mümkündür(...)itirazın iptali davasının kısmi dava olarak açılması halinde davacının en geç dava tarihinde davalının itirazını tebliğ aldığının kabul edilmesi gerektiğinden, dava tarihinden itibaren 1 yıllık süre geçtikten sonra yapılan ıslah ile arttırılan talebin dikkate alınması mümkün değildir" denmiştir.
 
 ## İstanbul BAM 17. HD 2022/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815337200)
 
 Dava, ihlalli geçiş ceza ücretinin tahsili için yapılan takibe itirazın iptali istemine ilişkindir.
 
@@ -81,6 +87,8 @@ Dava, Eser Sözleşmesinden Kaynaklanan alacağın tahsili istemiyle başlatıla
 İtirazın iptali davalarında davacının en geç dava tarihinde davalının itirazlarını tebliğ aldığının kabul edilmesi gerekir. Dava tarihinden itibaren 1 yıl geçtikten sonra yapılan ıslah ile arttırılan talebin dikkate alınması mümkün değildir (Yargıtay 3. Hukuk Dairesi, 2020/7412 Esas, 2021/1279 Karar).
 
 ## İstanbul BAM 9. HD 2022/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748463000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -115,6 +123,8 @@ Tarafların istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1.maddesi
 
 ## İstanbul BAM 14. HD 2021/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694265200)
+
 Dava, hukuki niteliği itibariyle, taraflar arasında taşıt tanıma sistemi üzerinden işleyen akaryakıt satış sözleşmesinden kaynaklanan bakiye açık hesap alacağının tahsili amacıyla başlatılan ilamsız takibe vaki itirazın İİK'nın 67. maddesi uyarınca iptali ve icra inkar tazminatının tahsili istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kabulüne karar verilmiş; bu karara karşı, davalı vekillerince, yasal süreler içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, taraf vekillerince ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davaya esas İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasının incelenmesinde; alacaklının ... A.Ş., borçlunun ... A.Ş. olduğu, 13.01.2010 tarihli taşıt tanıtma sistemi sözleşmesi kapsamında düzenlenen 08.10.2012 tarihli 7.626,01 TL bedelli diğer servis bedeli açıklamalı fatura bedeli ile 1.437,50 TL işlemiş faizi toplamı 9.063,51 TL alacağın tahsili amacıyla takip başlatıldığı, ödeme emrinin tebliği üzerine süresinde borç ve ferilerine itiraz edilmesi üzerine takibin durduğu, itiraz ve davanın süresinde olduğu anlaşılmıştır.
 Davacı vekili, toplam takip miktarı üzerinden harcını yatırmak suretiyle eldeki itirazın iptali davasını açmıştır. Davacı vekili dava dilekçesinde, sözleşme uyarınca satılan akaryakıt bedelinin ödenmediğini, akaryakıt fatura bedelinin ödenmemesi nedeniyle takip başlatıldığını, itiraz üzerine dava açıldığını ileri sürmüştür. Davalı vekili cevap dilekçesinde, alacağın yakıt satışından kaynaklandığının belirtilmesine rağmen, takip konusu faturanın diğer servis bedeli açıklamasıyla düzenlendiğini belirterek davanın reddini istemiştir. Davacı vekili cevaba cevap dilekçesinde, takip konusu faturanın sözlemenin servis maddesine istinaden 36 adet araç için düzenlendiğini belirtmiştir. HMK'nın 141. maddesi uyarınca taraflar, cevaba cevap ve ikinci cevap dilekçeleri ile serbestçe iddia veya savunmalarını genişletebilir yahut değiştirebilirler. Dilekçelerin karşılıklı verilmesinden sonra iddia veya savunma genişletilemez yahut değiştirilemez.
 
@@ -139,6 +149,8 @@ davacı ticari defterlerine göre kendisine dava konusu iş nedeni ile ödendiğ
 yürütülen bir dava türü olmakla, davacı vekilinin işletilecek faizin türüne yönelik ıslah talebinin kabulüne olanak görülmediği gerekçesiyle, davanın kısmen kabulü ile, davalının Ankara 19.
 
 ## Sakarya BAM 5. HD 2021/975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704689500)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirket ile davacı şirket arasında dolar üzerinden herhangi bir ticari işlem ve münasebet söz konusu olmadığını, davacı şirket ile müvekkili şirket arasındaki tüm ticari münasebetin 2013 yılında sona ermiş olup buna göre ticari münasebetin sonlandığı mezkur tarihe kadar müvekkili şirket ile davacı şirket arasında "dolar" üzerinden karşılıklı alacak/ borçlanma doğurmuş herhangi bir ticari iş, işlem ve kayıt söz konusu olmadığından; davacının işbu dava ile talep etmiş olduğu 14.160,00 USD alacağın varlığını kabul etmediklerini, tüm bu nedenlerle; haksız ve mesnetsiz ikame edilmiş davanın reddi ile yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

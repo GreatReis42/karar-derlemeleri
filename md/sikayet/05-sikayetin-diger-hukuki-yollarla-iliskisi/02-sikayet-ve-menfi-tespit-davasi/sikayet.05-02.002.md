@@ -22,7 +22,9 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2016/774 K.
 
-Davalı alacaklı vekili, bono lehtarı Ümit Balaban’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232839600)
+
+Davalı alacaklı vekili, bono lehtarı ...’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
 
 …
 
@@ -35,6 +37,8 @@ Borçlunun sahtelik nedenine dayalı olarak açtığı menfi tespit, İİK'nun 7
 SONUÇ: Davacı-borçlu vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarda açıklanan değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2016/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233363100)
 
 Bu hukuk dalında; icra takibi sırasında takip alacaklısına/ilgilisine ödenen paranın sonradan geri alınmasını gerektiren bir durumun ortaya çıkması halinde, bu ödemenin ne şekilde yapılması gerektiğini düzenleyen İcra İflas Kanununda iki madde bulunmaktadır. Bunlardan birincisi ilamlı takipte uygulanması gereken ...nun 40. maddesi, diğeri ise fazla verilen paranın geri alınması başlığı altında düzenlenen ...nun 361. maddesidir. Kural olarak, Takip kesinleşmeden ödenen takip konusu alacağın tamamı veya bir kısmı tahsil edilmiş olup da kesinleşen icra mahkemesi kararı ile bunun yasal ve maddi müstenidatının olmadığı anlaşılırsa İİK'nun 361. maddesinin uygulanması mümkündür. Bu iki madde dışında icra takibi sonrası alacaklıya/ilgilisine ödenen paranın geri istenebilmesi ancak genel mahkemelerde açılacak yine İcra İflas Kanunun menfi tespit ve istirdat davaları başlığı altında düzenlenen 72. maddesi kapsamında, koşullarında mümkün olabilmektedir. İstirdat davası İİK'nun da düzenlenmiş olmasına rağmen, uyuşmazlığı maddi hukuk bakımından sona erdirme amacına yönelik bir davadır.
 Istirdat davası, normal bir eda davası olup, bununla icra takibi sırasında sebepsiz olarak ödenmiş olduğu iddia edilen paranın geri verilmesi istenir. (Prof. Dr. B. Kuru- İcra İflas Hukuku El Kitabı)
@@ -77,6 +81,8 @@ Somut olayda, şikayet konusu sıra cetvelinde paylaşıma konu bedelin, 1. sır
 
 ## Yargıtay 12. HD 2026/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201023700)
+
 Örnek 6 takipte şikayetçi borçluların icra mahkemesine başvurusunda, takibin iptali kararının kesinleştiğinden bahisle menfi tespit davasında verilen tedbir gereğince dosyaya depo edilen 787.800,00 TL teminatın taraflarına iadesi isteminin menfi tespit davasını gören mahkemece tedbirin kaldırıldığına, depo edilen paranın iadesine ilişkin bir yazı bulunmadığından reddine dair 14.06.2024 tarihli tensip tutanağının iptali ile teminatın iadesine karar verilmesini talep ettiği, mahkemece, menfi tespit davası derdest olup, henüz kesinleşmemiş olduğu, menfi tespit davasını gören mahkemece ihtiyati tedbirin kaldırıldığına dair bir yazı bulunmadığı gerekçesiyle şikayetin reddine karar verildiği, kararın şikayetçi borçlular tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun Kabulü ile İlk Derece Mahkemesi kaldırılarak, yeniden esas hakkında; takibin iptali kararının Yargıtayca onanarak kesinleştiği, artık takip iptal edildiği ve menfi tespit davası da reddedildiğinden İİK'nun 72/4. fıkrası uyarınca şikayetin kabulü ile 14.06.2024 tarihli icra müdürlük işleminin kaldırılmasına karar verildiği görülmektedir.
 
 …
@@ -84,6 +90,8 @@ Somut olayda, şikayet konusu sıra cetvelinde paylaşıma konu bedelin, 1. sır
 Alacaklının temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesi'nin 28.05.2025 T. ve 2024/1463 E.,2025/692 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2026/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196650000)
 
 Davalı ... vekili cevap dilekçesinde; İİK'nın 89/1 hükmü kapsamında üçüncü şahıs tarafından açılacak menfi tespit davasının 15 günlük sürede açılması gerekirken, huzurdaki davanın bu süre geçtikten sonra açıldığını, hak düşürücü sürede açılmayan işbu davanın esasa dahi girmeden usulden reddi gerektiğini, davacıya yapılan tebligatların usulüne uygun olup, usulsuz tebligat konusunda yapılan şikayetin de ....
 
@@ -100,6 +108,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 12. HD 2025/5515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174390900)
+
 İlk Derece Mahkemesince; şikayetçi/borçlu hakkında ilamlı icra takibi başlatıldığı, takip dayanağının Bakırköy 9. Tüketici Mahkemesinin 21.06.2022 tarihli, 2021/7 E.-2022/376 K. sayılı ilamı olduğu, şikayetçi/borçlu tarafından asıl davaya konu taşınmaza ilişkin tapu kaydının iptaliyle tescilinin talep edildiği, iş bu dosyayla birleştirilen Bakırköy 2.
 
 …
@@ -107,6 +117,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 birleşen 2019/1631 Esas sayılı davada alacaklı lehine ecrimisile ve elatmanın önlenmesine hükmedildiği, birleşen 2019/1631 Esas sayılı davanın konusunun taşınmazın aynına ilişkin olmadığı, birleşen 2019/1631 Esas sayılı davanın konusu olan elatmanın önlenmesi ve ecrimisil kararının icrası bakımından ilamın kesinleşmesinin gerekmediği anlaşıldığından (Yargıtay 12. Hukuk Dairesinin 2022/12620 Esas ve 2023/1180 Karar sayılı ilamı, 13.02.2019 tarih, 2018/5643 Esas ve 2019/2005 karar sayılı ilamı), mahkemece takip konusu edilen birleşen 2019/1631 Esas sayılı davada hükmedilen elatmanın önlenmesi kararının infazı ile ecrimisil ve ilam vekalet ücreti alacakları bakımından şikayetin kabulüne karar verilmiş olup, asıl davada tapu iptali ve tescil) ve birleşen menfi tespit davasında alacaklı lehine hükmedilen ilam vekalet ücreti ve yargılama giderleri alacak kalemleri bakımından takibin iptaline karar verilmesi ile yetinilmesi gerektiğinden, tümden iptali yerinde olmadığından davalının istinaf başvurusunun kısmen kabulüne karar verildiği, bu kararın şikayetçi/borçlu tarafından temyiz edildiği görülmüştür.
 
 ## Yargıtay 3. HD 2025/4252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182784200)
 
 Davacılar vekili; uzun yıllar boyunca müvekkillerinin davalı avukattan avukatlık hizmeti aldıklarını, bu kapsamda danışmanlık sözleşmesi imzaladıklarını, bu sözleşmelerin gereğinin yerine getirilemediğini, İstanbul 6. İcra Müdürlüğünün 2016/6802 E., 2009/28201 E. ve 2009/28202 E. numaralı icra dosyalarıyla müvekkilleri aleyhine icra takipleri başlatıldığını, icra dosya borcunu davalıya ödediklerini, bu kapsamda vermiş oldukları çeklerin davalı tarafından tahsil edildiğini, ancak icra dosyalarına bildirilmediğini, ödemelerin bildirilmemesi sebebiyle müvekkillerinin hesaplarına haciz konulduğunu belirterek, icra dosyalarından dolayı borçlu bulunmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -126,6 +138,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 
 
 ## Yargıtay 12. HD 2025/4097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155332300)
+
 Borçlu vekilinin menfi tespit dava dilekçesinde ve Cumhuriyet Başsavcılığına verdiği şikayet dilekçesinde geçen yukarıda açıklanan beyanı, takibe dayanak senedin borçlu tarafından imzalandığına yönelik mahkeme içi ikrar mahiyetindedir. Bu durumda imzanın borçluya ait olduğu hususu çekişmeli olmaktan çıkmıştır. Dilekçelerde takip dosya numarası belirtilmiş olup, takip dayanağının tek bir senet olması karşısında aynı takip dosyasındaki senede ilişkin borçlu vekili beyanının ikrar mahiyetinde olduğunun kabulü için senedin tanzim ve vade tarihine ayrıca atıf yapılmasına gerek yoktur.
 
 …
@@ -133,6 +147,8 @@ Borçlu vekilinin menfi tespit dava dilekçesinde ve Cumhuriyet Başsavcılığ�
 Avanos. İcra Hukuk Mahkemesi’nin 18.11.2024 tarih ve 2022/25 E.-2024/42 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 12. HD 2025/3073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144707100)
 
 Şikayetçi borçlular tarafından, kambiyo senedine özgü icra takibinde, menfi tespit davasında verilen tedbir kararı gereğince icra veznesine yatırılan dosya alacağının nemalandırılmaması nedeniyle işleyen faizden borçlunun sorumlu olmayacağı iddiasıyla takip dosyasının infazen işlemden kaldırılması, hacizlerin fekki isteminin reddine dair icra müdürlüğünün 31.08.2022 tarihli kararının kaldırılması istemiyle icra mahkemesine başvurulduğu, İlk Derece Mahkemesince şikayetin reddine karar verildiği, kararın şikayetçi borçlular tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince İlk Derece Mahkemesi kararı kaldırılarak yeniden esas hakkında şikayetçi ...'ın şikayetinin esastan reddine, şikayetçi ... Gıda...Ltd.Şti.'nin şikayeti konusuz kaldığından esas hakkında karar verilmesine yer olmadığına karar verildiği anlaşılmaktadır.
 
@@ -142,6 +158,8 @@ Avanos. İcra Hukuk Mahkemesi’nin 18.11.2024 tarih ve 2022/25 E.-2024/42 K. sa
 
 ## Yargıtay 12. HD 2024/10577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114297400)
+
 Şanlıurfa 3.Asliye Hukuk Mahkemesinin 2017/853 E.-2022/340 K. sayılı ve menfi tespit davasına ilişkin kararının ilamlı icra takibine konu edildiği, borçlunun icra mahkemesine başvurusunda sair şikayetleri ile birlikte takip dayanağı olan menfi tespit ilamının kesinleşmeden icra takibine konulamayacağını ileri sürerek takibin iptaline karar verilmesini talep ettiği, İlk Derece Mahkemesince şikayetin kısmen kabulü ile takibin şikayetçi-borçlu yönünden iptaline karar verildiği, karara karşı istinaf yoluna gidilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, yeniden esas hakkında şikayetin reddine karar verildiği görülmüştür.
 
 …
@@ -149,6 +167,8 @@ Avanos. İcra Hukuk Mahkemesi’nin 18.11.2024 tarih ve 2022/25 E.-2024/42 K. sa
 Borçlunun temyiz itirazının kabulü ile yukarıda yazılı nedenlerle Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 02.04.2024 tarih ve 2024/322 E. - 2024/703 K. sayılı kararının 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2024/4203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063802200)
 
 Somut uyuşmazlıkta; Antalya 8. Asliye Hukuk Mahkemesi'nin 2008/22 Değişik İş dosyasından borçlular ... ve ... Madencilik ... A.Ş'nin talebi üzerine alacaklı ... aleyhine, 403.500,00 TL nakit ya da teminat mektubu sunulduğunda beş adet çekin icra takibine konu edilmemesine, icra takibine menfi tespitten sonra başlanılmış ise icra takibinin durdurulmasına, menfi tespitten önce takip yapılmışsa icra kasasına girecek paranın alacaklıya ödenmemesine dair 23.05.2008 tarihli tedbir kararının verildiği, borçlular tarafından açılan menfi tespit davasının Antalya 2. Asliye Hukuk Mahkemesi'nin 19.01.2010 tarih ve 2008/129 Esas ve 2010/7 Karar sayılı kararı ile reddedildiği ve bu kararın 22.09.2011 tarihinde kesinleştiği, bundan sonra alacaklı ... tarafından borçlular aleyhine, bahsi geçen değişik iş dosyasından verilen tedbir kararının haksız olduğundan bahisle açılan tazminat davasının Antalya 8. Asliye Hukuk Mahkemesi'nin 27.03.2018 tarih ve 2015/46 Esas 2018/88 Karar sayılı kararı ile borçlu ... Madencilik ...
 A.Ş. yönünden kabulü üzerine bu ilama dayalı olarak başlaltılan takipte, alacaklının talebi doğrultusunda değişik iş dosyasında bulunan teminat mektubuna haciz tatbik edilerek paraya çevrilmesi için şikayete konu 23.05.2022 tarihli müzekkerenin yazıldığı görülmüştür.
@@ -159,6 +179,8 @@ A.Ş. yönünden kabulü üzerine bu ilama dayalı olarak başlaltılan takipte,
 
 ## Yargıtay 12. HD 2024/3714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061456800)
+
 Şikayetçi ihale alıcısının icra müdürlüğüne müracaat ederek takip dosyasından yapılan ve kesinleşen ihale sonucunda alacağa mahsuben satın aldığı taşınmazın adına tescili için gerekli işlemlerin yapılmasını talep etmesi üzerine, icra müdürlüğünce, borçlular tarafından açılmış olan menfi tespit davasının kesinleşme tarihinin,ihalenin feshi davasının reddi kararının kesinleşme tarihinden önce olduğu,taşınmaz alacağa mahsuben ihale edildiğinden ihale bedelinin takip dosyasında bulunmadığı, alıcı adına tescil halinde dönülmesi imkansız hak kaybına neden olunabileceği gerekçesi ile tescil talebinin reddine karar verildiği, şikayetçinin icra mahkemesine başvurusunda, ihalenin kesinleştiğini,ihale tarihi itibariyle mülkiyetin kendisine geçtiğini, alacağı temlik alan alacaklı olduğundan borçluların temlik eden alacaklı aleyhine açmış oldukları menfi tespit davasının tarafı olmadığını ileri sürerek icra müdürlüğünün, tescil talebinin reddi kararının iptaline karar verilmesini talep ettiği, ilk derece mahkemesince ihalenin feshi davasının reddi kararından önce kesinleşen menfi tespit davası ile borçlu olunmadığı tespit edildiğinden ve hacizler de kaldırıldığından bahisle icra müdürlüğünün
 ret kararında usul ve yasaya aykırılık bulunmadığı gerekçesi ile şikayetin reddine karar verildiği, şikayetçinin istinaf başvurusu üzerine Bölge Adliye Mahkemesince;istinaf başvurusunun kabulü ile ihale bedelinin tamamen yatırılması halinde ihale konusu taşınmazın tescil işlemlerinin sağlanması yönünde talimat verilmesi gerekirken, icra müdürlüğünce tescil talebinin reddine karar verilmesinin yerinde olmadığı gerekçesi ile ilk derece mahkemesi kararının kaldırılmasına,şikayetin kabulü ile icra müdürlüğünün 15/03/2022 tarihli kararının kaldırılmasına karar verildiği, kararın borçlular tarafından temyiz edildiği görülmektedir.
 
@@ -167,6 +189,8 @@ ret kararında usul ve yasaya aykırılık bulunmadığı gerekçesi ile şikaye
 Borçluların temyiz isteminin kabulü ile İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi'nin 18.05.2023 tarih ve 2023/77 E. - 2023/762 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2024/3712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061455500)
 
 …
 
@@ -178,6 +202,8 @@ Ankara 13. İcra Hukuk Mahkemesinin 22/03/2022 tarih ve 2022/3 E. - 2022/185 K. 
 
 ## Yargıtay 12. HD 2024/1810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022489400)
+
 Somut olayda, alacaklı tarafından borçlular hakkında başlatılan Büyükçekmece 2. İcra Müdürlüğü'nün 2019/25561 Esas sayılı kambiyo takibinde borçluların kambiyo vasfına şikayet, yetkiye ve borca itiraz ettikleri, Büyükçekmece 2. İcra Hukuk Mahkemesi'nin 02/12/2019 tarih, 2019/1257 Esas- 2019/1249 Karar sayılı kararı ile şikayetin kabulü ile takibin iptaline karar verildiği, karara karşı alacaklı tarafından istinaf kanun yoluna başvurulması üzerine İstanbul BAM 23. Hukuk Dairesi'nin 20/09/2021 tarih, 2020/919 Esas- 2021/1970 Karar sayılı kararı ile alacaklının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararı kaldırılmakla "Davacıların şikayet, yetkiye ve borca itirazlarının reddine, İİK'nın 169/a-6. Maddesi uyarınca takibe konu 2.000.000- TL asıl alacağın %20'si oranında tazminatın davacılardan alınarak davalıya verilmesine" dair karar verildiği, alacaklı tarafından iş bu ilamın şikayete konu Bursa 8.
 İcra müdürlüğünün 2021/9847 esas sayılı dosyası ile 05.11.2021 tarihinde takibe konulduğu, şikayetçi borçluların borçlu olmadıklarının tespiti amacıyla Bakırköy 7.Asliye Ticaret Mahkemesi’nin 01.07.2021 Tarihli 2019/621 Esas sayılı dosyası ile menfi tespit davası açtığı görülmektedir.
 
@@ -186,6 +212,8 @@ Somut olayda, alacaklı tarafından borçlular hakkında başlatılan Büyükçe
 Borçluların temyiz itirazlarının kabulü ile, Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 14.12.2022 tarih ve 2022/1063 E.-2022/2988 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nun 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2024/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032168200)
 
 İİK’nın 72. maddesinin beşinci fıkrası gereğince; menfi tespit davası borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir.
 
@@ -199,6 +227,8 @@ O halde, İlk Derece Mahkemesince, şikayetin reddine karar verilmesi gerekirken
 Konya 6. İcra Hukuk Mahkemesinin 3.03.2023 tarih ve 2023/104 E. 2023/113 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018103600)
 
 Davacı vekili dava dilekçesinde; davalı şirket tarafından dava dışı Mardin Su ve Kanalizasyon Genel Müdürlüğü aleyhine Mardin İcra Müdürlüğünde başlatılan icra takip dosyasından müvekkili bankaya 1 ... ve 2 nci haciz ihbarnamelerinin gönderildiğini, müvekkili bankanın süresi içinde haciz ihbarnamelerine cevap verdiğini ve itiraz edildiğini, ancak itirazlara rağmen ilgili icra dosyasından 2004 sayılı İcra ve İflas Kanunu'nun (2004 sayılı kanun) 89 uncu madde hükmüne aykırı olarak 21.06.2019 tarihli üçüncü haciz ihbarnamesinin gönderildiğini, haciz ihbarnamelerine karşı Mardin İcra Hukuk Mahkemesinde şikayet yoluna gidildiğini, akabinde menfi tespit davası açılmadan önce zorunlu dava şartı olan arabuluculuk yoluna 08.07.2019 tarihinde başvuru yapıldığını ancak sonuç alınamadığını, davalı tarafından hukuka aykırı olarak gönderilen haciz ihbarnameleri nedeniyle işbu menfi tespit davasını açma zorunluluğu doğduğunu ileri sürerek icra müdürlüğü dosyasından gönderilen haciz ihbarnamelerine konu olan borca ilişkin müvekkilinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 

@@ -32,11 +32,15 @@ Davaya Kaş Asliye Hukuk Mahkemesi’nce bakılması gerektiği halde davaya Ant
 
 ## İstanbul BAM 40. HD 2024/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041033300)
+
 Dış Ticaret AŞ aleyhine 30/04/2018 tanzim tarihli 48.400 TL bedelli çeke istinaden kambiyo senetlerine özgü haciz yoluyla icra takibine başlandığı, icra dosyası kapsamında davacıya gönderilen birinci haciz ihbarnamesinin 11/11/2019 tarihinde, ikinci haciz ihbarnamesinin 07/09/2020 tarihinde tebliğ edildiği, davacı tarafından bu ihbarnamelere itiraz edilmemesi üzerine gönderilen üçüncü haciz ihbarnamesinin ise 27/10/2020 tarihinde tebliğ edildiği anlaşılmıştır. İcra İflas Kanununun 89. maddesi uyarınca üçüncü haciz ihbarnamesine karşı tebliğ tarihinden itibaren 15 gün içerisinde menfi tespit davası açılması gerekir. On beş günlük bu süre hak düşürücü süre olup taraflarca ileri sürülmemiş olsa dahi yargılamanın her aşamasında mahkemece resen dikkate alınır. Somut olayda üçüncü haciz ihbarnamesi davacıya 27/10/2020 tarihinde tebliğ edilmesine rağmen dava 15 günlük hak düşürücü süre geçirildikten sonra 05/03/2021 tarihinde açılmıştır. Mahkemece hak düşürücü süre nedeniyle davanın usulden reddine karar verilmesinde isabetsizlik bulunmamaktadır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Kayseri BAM 1. HD 2024/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026324200)
 
 Kayseri 10. Asliye Hukuk Mahkemesince, ihtilafın taraflar arasındaki iddia olunan borç ilişkisinde davacının dava dışı davacıya borçlu ...'e İİK 89/3 anlamında borcu olup olmadığı konusunda toplandığı, söz konusu davada her iki tarafın da TTK anlamında tacir olup söz konusu borç ilişkisinin de her iki tarafın ticari işletmesini ilgilendirdiği gerekçesiyle davaya Asliye Ticaret Mahkemesince bakılması gerektiğinden bahisle görevsizlik kararı verilmiş, Kayseri 1. Asliye Ticaret Mahkemesi ise, taraflar arasında doğrudan bir ticari ilişki bulunmadığı gibi uyuşmazlığın davalı alacaklı tarafından başlatılan icra takibinde çıkarılan haciz ihbarnameleri nedeniyle borçtan davacının sorumlu olup olmadığının tespitine ilişkin olduğu, İİK'nun 89. maddesindeki özel düzenleme ile İİK'nun 72. maddesindeki menfi tespit davasına ilişkin genel düzenleme gözetildiğinde genel düzenleme hükmünün İİK'nun 89. maddesini işlevsiz bırakacak biçimde uygulanamayacağı gerekçesiyle karşı görevsizlik kararı vermiş, her iki karar da istinaf edilmeksizin kesinleşmiş olduğundan dosya merci tayini için dairemize gönderilmiştir.
 
@@ -62,11 +66,15 @@ Buna göre ilk derece mahkemesince, davanın İİK'nın 89/III.c.4. maddesine g�
 
 ## Samsun BAM 2. HD 2024/721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047966200)
+
 Samsun 5. Asliye Hukuk Mahkemesince; "Somut olayda; davalı alacaklı ... Ltd. Şti.'nin, davalı borçlu ... Ltd. Şti. hakkında Samsun İcra Müdürlüğü'nün .... Esas sayılı dosyası üzerinden takip başlattığı, davalılar arasındaki icra takibine konu alacağın ticari işletmelerinden kaynaklı olduğu, icra dosyası üzerinden davacıya İİK'nun 89/3 maddesi gereğince 3. Haciz ihbarnamesi gönderildiği, davacının davalı takip borçlusu ....Ltd. Şti'ne herhangi bir borcunun olmadığını ileri sürerek menfi tespit ve istirdat talepli eldeki davayı ikame ettiği, davacı hakkında yapılan tacir araştırmasında davacının "Otomobil ve Hafif Motorlu Kara Taşıtlarının Diğer Perakende Ticareti" faaliyetiyle iştigal ettiği ve bilanço esasına göre defter tuttuğu, dolayısıyla davacının da tacir olduğu, uyuşmazlığın davalıların ticari işletmelerinden kaynaklı alacağa ilişkin olduğu, davalıların ve davacının tacir olduğu anlaşılmakla davanın ticari dava niteliğinde olması nedeniyle davaya bakmakta Asliye Ticaret Mahkemesi görevli olduğu" gerekçesi ile görevsizlik kararı verilmiştir.
 
 Samsun Asliye Ticaret Mahkemesince; " Yargıtay 11. HD.nin 06.11.2023 tarih ve .... E. .... K. sayılı (Bölge Adliye Mahkemeleri Hukuk Dairelerinin Kesin Nitelikteki Kararları Arasındaki Uyuşmazlığın Giderilmesi) kararında da içtihat edildiği üzere; 2004 s. İİK'nın 89/3. maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasında görevli mahkeme, davanın tarafları arasında doğrudan bir ilişki bulunmaması ve uyuşmazlığın takip hukukundan kaynaklanması nedeniyle Asliye Hukuk Mahkemesi olup, tarafların tacir olmasının veya temel ilişkinin ticari nitelikte bulunmasının yahut borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının mahkemenin görevinin belirlenmesinde bir etkisi olmadığı, eldeki davada da; aynı madde kapsamında istirdat isteminde bulunulduğuna göre, tarafların tacir olup olmamasının mahkemenin görevinin belirlenmesinde bir etkisi olmadığı, o halde, uyuşmazlığın Asliye Hukuk Mahkemesi'nce çözüme kavuşturulması gerektiği " gerekçesi ile karşı görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 44. HD 2024/699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019869000)
 
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava İİK 89/3 maddesine dayalı menfi tespit istemine ilişkindir. Mahkemece arabuluculuk dava şartı yokluğundan davanın usulden reddine karar verilmiştir. 6102 Sayılı TTK 5/A maddesin uyarınca, Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar (Değişik ibare: 7445 - 28.3.2023 / m.31/ Yürürlük/m.43/1-a) “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. 7445 sayılı kanununun 43/1-a maddesinde "bu kanunun 31 inci, 34 üncü, 36 ncı, 37 nci, 38 inci ve 41 inci maddeleri 1/9/2023 tarihinde yürürlüğe girer" hükmü getirilmiştir. 6325 Sayılı Kanunun 18/A.2 maddesinde ise, arabulucuya başvurulmadan dava açıldığının anlaşılması durumunda bir işlem yapılmaksızın davanın usulden reddine karar verilir düzenlemesi bulunmaktadır.
 Bu yasal düzenlemeler uyarınca, 01.09.2023 tarihine kadar açılan menfi tespit istemli davalar arabuluculuk dava şartına bağlı değil iken 7445 sayılı kanununun yürürlüğe girmesi ile 6102 sayılı TTTK 4.maddesinde ve diğer kanunlarda belirtilen ticari davalardan konusu bir miktar para olan menfi tespit davalarında arabuluculuk zorunlu hale getirilmiş, dava şartı olarak düzenlenmiştir. Zorunlu arabuluculuk şartına ilişkin anılan yasal düzenlemelerde davanın İİK 89/3 maddesine dayalı olması bakımından bir istisna da getirilmemiştir.Davacı tarafından 06.10.2023 tarihinde açılan menfi tespit istemli eldeki davanın arabuluculuğa başvurulmadan açıldığı, 6325 sayılı Kanunun m.18/A.2 maddesi gereğince, arabuluculuk dava şartı yerine getirilmemiş olduğundan davanın usulden reddine karar verilmesinde bir isabetsizlik bulunmadığı, istinaf nedenlerinin yerinde olmadığı anlaşılmıştır. Davacı vekilinin İstinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -75,6 +83,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İzmir BAM 17. HD 2024/678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011300900)
+
 Somut olayda davacının asıl talebi İİK'nın 89/3. Maddesi uyarınca gönderilen haciz ihbarnameleri kaynaklı dava dışı şirkete borçlu olmadığının tespitine ilişkin olup bir kısım tebligatın usulsüz yapıldığı yönündeki iddialarının bu durumu değiştirmeyeceği, mahkemece, yukarıda belirtilen hususlar nazara alınarak, dava konusu uyuşmazlıkta Asliye Hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmesi gerekirken, davanın "mahkemenin görev alanına girmeyip icra hukuk mahkemesinin görev alanına girdiğinden mahkemenin görevsizliğine" ilişkin hüküm kurulması doğru görülmemiştir.
 
 …
@@ -82,6 +92,8 @@ Somut olayda davacının asıl talebi İİK'nın 89/3. Maddesi uyarınca gönder
 İzmir 5. Asliye Ticaret Mahkemesi'nin 05/07/2023 Tarih, 2023/183 Esas ve 2023/556 Karar sayılı hükmünün 6100 sayılı HMK'nın 355. ve 353/(1)-a-3 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2024/641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035268500)
 
 Çünkü, hâkim ancak davanın sınırını çizen olgular hakkında inceleme yapabilecektir. Bu nedenle hukukumuzda davanın sebebi hukuki nedenler olmayıp davacının davasını dayandırdığı olgulardır. Öte yandan HMK'nin 33'üncü maddesine göre hâkim, Türk hukukunu kendiliğinden uygulamak zorundadır. Bir davada olayları belirtmek ve açıklamak taraflara, hukuki nitelendirme hâkime aittir. Bu nedenle tarafların hukuki nitelendirmeyi doğru yapmak zorunluluğu yoktur. Başka bir anlatımla hâkim, bildirilen hukuki sebeplerle bağlı olmayıp hukuki sebebi kendiliğinden bulup uygulamakla sorumludur. Davacı vekili dava dilekçesinde; müvekkili davacı ...'ın, İstanbul Anadolu ...'nci İcra Dairesinin ...
 (E) sayılı icra takibine dahil edilip hakkındaki takibin kesinleştirildiğini, sundukları sözleşme metni incelendiğinde, taraflara 15/1/2016 tarihinde taahhüt edilen ödeme yapılmadığı takdirde davalı takip alacaklısı ...'ün makineleri almaya hak sahibi olacağı, davalı takip borçluları ... ve ...'den hiçbir alacağının kalmayacağının anlaşıldığını, borcun ödenmemesi durumunda alacağın tahsili halinde tek koşulun söz konusu makinelerin geri verilmesi olduğunu, takibe konu çekin yalnızca teminat amacıyla verildiğinin imza altına alındığını belirterek, müvekkilinin İİK'nin 89'uncu maddesinin1'inci fıkrası uyarınca borçlu olmadığının tespitini talep etmiştir. İİK'nin 89'uncu maddesinin 5'inci fıkrasının son tümcesi uyarınca, her hâlde üçüncü şahıs, borçlu ile kötü niyetli alacaklıya karşı dava açarak ödemek zorunda kaldığı paranın veya teslim ettiği malın iadesini isteyebilir.
@@ -92,6 +104,8 @@ Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendiril
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2024/594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010793700)
 
 Esas sayılı takip dosyasında davalılar arasındaki makina alış verişinden kaynaklı bakiye borç olan 4.000,00 Euro için, arabuluculuk tutanağına icra edilebilirlik şerhi verilerek davalı ... aleyhine takip yapıldığı, ilamlı takip yapıldığı, davacıya 89/1-89/2 haciz ihbarnamelerinin tebliği üzerine , 30.12.2022 tarihli 89/3 haciz ihbarnamesi düzenlendiği ve 11.01.2023 tarihinde tebliğ edildiği, eldeki davanın hak düşürücü süre içinde açıldığı anlaşılmıştır. İİK md. 89/3 maddesi uyarınca birinci ve ikinci haciz ihbarnamesine itiraz edilmemesi sonucu 3. Kişide takip borçlusunun alacaklı olduğu, alacağın 3. Kişinin zimmetinde olduğu kesinleşir. 3. Kişi borçlunun borcunu icra dairesine ödemez ise üçüncü haciz ihbarnamesi gönderilerek on beş gün içinde borcu ödemesi veya malı teslim etmesi ya da aynı süre içinde menfi tespit davası açması gerektiği bildirilir. Bu bildirim üzerine menfi tespit davasının açıldığına dair belge 20 gün içerisinde icra müdürlüğüne verildiğinde dava sonuna kadar 3. kişi hakkındaki icra işlemleri durur. Davalı vekili 09.10.2023 tarihli duruşmada;
 "... tarafından borç ödenmiştir, ancak icra harcı yatırılmadığı için dosya kapatılmamıştır, haricen tahsil beyanı dosya içerisinde bulunmaktadır, icra dosyasından bir alacağımız kalmamıştır, 89/3 ihbarnamesinden sonra ödemeleri davacı taraf gerçekleştirmiştir " şeklinde beyanda bulunmuş, ödeme dekontlarını ibraz etmiştir. İcra dosyasına da haricen tahsil bildiriminde bulunulmuştur. Davacı tarafından davalı alacaklının hesabına 11/09/2023 tarihinde 25.000 TL, 18/09/2023 tarihinde 20.000 TL, 18/08/2023 tarihinde 66.000 TL ve 20/09/2023 tarihinde 2.500 TL nin icra dosya borcuna ilişkin olmak üzere gönderildiği görülmektedir. Davacı taraf ödemelerin davacının şirketin muhasebecisi ve şirket ortağının eşi olması sebebiyle yapıldığını, yoksa borçlu olduklarını kabul anlamına gelmediğini ileri sürmüş ise de, davacının 1. Ve 2. Haciz ihbarnamelerine itiraz etmemesi nedeniyle alacağın zimmetinde olduğu hususunun kesinleştiği, 3.
@@ -105,12 +119,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 8. HD 2024/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015637000)
+
 K A R A R Görülmekte olan dava; İİK'nın 89.maddesi kapsamında 3.haciz ihbarnamesinin gönderilmesini müteakip, İİK'nın 89.maddesi kapsamında açılan, Kemer İcra Dairesi'nin ... esas sayılı sayılı takip dosyasında takip borçlusuna borçlu olmadığının tespiti (menfi tespit) istemine ilişkindir.İlk derece mahkemesince yapılan yargılama neticesinde; davanın reddine karar verilmiş, davacılar vekili tarafından istinaf yasa yoluna başvurulmuştur.Kamu düzenine ilişkin olması nedeniyle, kararı veren mahkemenin davaya bakma hususunda görevli olup olmadığının değerlendirilmesi gerekmektedir.Dava dilekçesi içeriğine göre icra takibinde, davacılara İİK'nın 89. maddesine dayalı ihbarnameler gönderilmiş, 3.haciz ihbarnamesini müteakip davacılar tarafından; borcunun bulunmadığı iddiasıyla eldeki dava açılmış olup, davacılar ile takip alacaklısı davalı arasında doğrudan bir ticari ilişki bulunmamaktadır. Bu anlamda uyuşmazlık ticari bir uyuşmazlık değil takip hukukundan kaynaklanmakta olup, İİK'nın 89.maddesindeki haciz ihbarnamesi üzerine açılan menfi tespit davalarında görevli mahkeme genel mahkeme olan Asliye Hukuk Mahkemesidir.
 Ayrıca temel ilişkinin ticari nitelikte bulunmasının veya borcun temelini oluşturan senedin kambiyo senedi niteliğinde olmasının görevin belirlenmesinde, bir etkisi bulunmamaktadır (-bkz..Yargıtay 19. Hukuk Dairesi'nin 12.04.2016 gün 2016/3568 E., 2016/6425 K. sayılı 26/02/2016 tarih ve 2015/15365 E., 2016/3253 K. Sayılı kararı-)Hal böyle olunca da, mahkemece davaya bakma hususunda görevli mahkemenin Asliye Hukuk Mahkemesi olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla istinaf başvurusuna konu kararın verilmesi hatalı olmuştur.Bu nedenle, istinaf başvurusunun kabulüne karar verilmesi gerekmiştir.
 
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca;1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacılar vekilinin istinaf başvurusunun yukarıda açıklanan sebeple kabulü ile, istinaf başvurusuna konu kararın HMK'nın 353/1-a/3.maddesi hükmü gereğince kaldırılmasına …
 
 ## Bursa BAM 5. HD 2024/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1211077400)
 
 Mahkemece yapılan yargılama sonucunda; Yapılan yargılama ve toplanan delillerden, davacı tarafından davalı aleyhine açılan menfi tespit istemli davada, davalı vekili tarafından davayı kabul ettiklerine dair kabul dilekçesi sunduklarını, kabul dilekçesi kapsamında; açılan davayı kabul ettiklerini, ... 20.
 
@@ -124,6 +142,8 @@ Doktrinde, 01/10/2011 tarihinden sonra 2004 sayılı İİK m. 89 hükmü uyarın
 
 ## Ankara BAM 23. HD 2024/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007891300)
+
 Davalı vekili; icra dosyasında ... ... ... Ltd.
 
 …
@@ -136,16 +156,22 @@ HMK m. 353/1,a.3. gereğince, Ankara 5. Asliye Ticaret Mahkemesi'nin 2019/449E.,
 
 ## Sakarya BAM 5. HD 2024/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993630100)
+
 Dava; İİK'nun 89/3. maddesi kapsamında açılmış bir menfi tespit davası olup takip konusunu teşkil eden alacak isteminin kambiyo senedinden (Çekten) kaynaklandığ anlaşılmaktadır. Gebze İcra Müdürlüğü’nün 2022/17277 Esas sayılı takip dosyası kambiyo senetlerine mahsus takiptir. Yargıtay 19 HD.'nin 16.10.2019 tarih 2019/1500-4799E.K sayılı emsal içtihadında;''...Dava İ.İ.K.’nun 89/III maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasıdır. İhbarnamenin gönderildiği takip, davalı alacaklı tarafından dava dışı borçlu karşı kambiyo senedine istinaden yapılmış bir takiptir. Bu itibarla ticari iş niteliğindeki takip dosyasından gönderilen ihbarnameye karşı açılan menfi tespit davasının ticaret mahkemesinde görülmesi gerekir. Dava tarihi itibarıyla asliye hukuk mahkemesi ile asliye ticaret mahkemesi arasındaki ilişki görev ilişkisi olduğundan mahkemece görevsizlik kararı verilmesi gerekirken işin esasına girilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir...'' şeklinde karar verilmiştir.
 Bu nedenle, davanın niteliği itibariyle Gebze Asliye Ticaret Mahkemesinde görülmesi gerektiğinden görevsizlik kararı verilmesine karar verilmiş, karar 08/09/2023 tarihinde kesinleşmiştir.
 
 ## İstanbul BAM 37. HD 2024/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987098700)
 
 K A R A R Dava, Menfi Tespit istemine ilişkindir. İstanbul 19. Asliye Hukuk Mahkemesince, "... Dava, kambiyo senedine dayalı menfi tespit istemine ilişkindir. Bono, 6102 Sayılı TTK'nın 776 ve devamı maddelerinde unsurları ile birlikte düzenlendiğinden, aynı Kanunun 4/1-a maddesi hükmü uyarınca uyuşmazlık ticari nitelikte olup, yasanın 5.maddesi uyarınca çözümünde görevli mahkeme Asliye Ticaret Mahkemesidir. TTK’nın 26.06.2012 tarih ve 6335 sayılı Yasanın 2.maddesi ile değişik 5.maddesinde; Asliye Ticaret Mahkemesi İle Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu ve bu durumda göreve ilişkin usul hükümlerinin uygulanacağı düzenlenmiştir. Bu hali ile mahkemece uyuşmazlığın çözümünde görevli mahkemenin Asliye Ticaret Mahkemeleri olduğu sabittir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip karara bağlamalıdır.
 Anılan nedenlerle dava dilekçesinin görev yönünden reddi gerekmiş ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 7. Asliye Ticaret Mahkemesi ise, "... İİK 89. Maddesindeki haciz ihbarnamesi üzerine açılan menfi tespit davalarında görevli mahkemelerin Asliye Hukuk Mahkemeleri olması sebebiyle; davacının açtığı davada, mahkememizin görevli olmadığı anlaşılmakla; açılan davanın HMK'nın 115/2. Maddesi uyarınca aynı kanunun 114/1-c maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden reddine, mahkememizin görevsizliğine, görevli mahkemenin İstanbul Asliye Hukuk Mahkemeleri olduğuna, İstanbul 19. Asliye Hukuk Mahkemesi tarafından da görevsizlik kararı verilmesi nedeniyle İstanbul 19. Asliye Hukuk Mahkemesi ile mahkememiz arasında olumsuz görev uyuşmazlığı çıktığından dosyanın taraflarca istinaf edilmediği takdirde merci tayini için İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi'ne gönderilmesine karar vermek gerekmiş ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Dava İ.İ.K.’nun 89/III maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasıdır.
 İhbarnamenin gönderildiği takip, davalı alacaklı tarafından, takip borçlularına karşı kambiyo senedine istinaden yapılmış bir takiptir. Bu itibarla ticari iş niteliğindeki takip dosyasından gönderilen ihbarnameye karşı açılan menfi tespit davasının İstanbul 7. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.(Dairemizin 2023/360 E. 2023/2277K. Sayılı kararı ve benzer nitelikteki diğer kararları)
 
 ## İstanbul BAM 16. HD 2024/172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990486600)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 20/12/2022 tarih ve 2022/101 Esas - 2022/909 Karar sayılı kararıyla; "...
 
@@ -159,10 +185,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı ... San. ve Tic. Ltd. Şti v
 
 ## İstanbul BAM 37. HD 2024/133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984983300)
+
 K A R A R Dava, 3. şahıs tarafından açılan menfi tespit istemine ilişkindir. Küçükçekmece 1. Asliye Hukuk Mahkemesince, "...Davanın 3. kişi durumunda olan davacı tarafından menfi tespit talebi ile açıldığı, dilekçeye ekli ödeme emri örneğine göre kambiyo senedine dayalı ödeme emri düzenlendiği, takibin kambiyo senedine dayalı yapılması nedeniyle TTK. 4.maddesi uyarınca davanın ticari dava niteliğinde olduğu, açılan menfi tespit davasında Asliye Ticaret Mahkemeleri'nin görevli olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 6. Asliye Ticaret Mahkemesi ise, "...dosyanın yapılan incelenmesinde takibin kambiyo senedine dayalı olması nedeniyle davacının ticari dava olduğu belirtilerek görevsizlik kararı verilmiş ise de güncel İstanbul BAM 8 Hukuk Dairesi'nin 2023/402 Esas ile 2023/367 karar sayılı kararında da belirtildiği üzere, uyuşmazlığın ticari bir uyuşmazlık olmayıp takip hukukundan kaynaklanmakta olduğundan İİK 89.maddesindeki haciz ihbarnamesi üzerinde açılan menfi tespit davalarında görevli mahkemenin Asliye Hukuk Mahkemeleri olduğu,..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 Dava İ.İ.K.’nun 89/III maddesine istinaden gönderilen haciz ihbarnamesi nedeniyle ihbarnameye muhatap olan üçüncü kişi tarafından açılan menfi tespit davasıdır. İhbarnamenin gönderildiği takip, davalı alacaklı tarafından, takip borçlularına karşı kambiyo senedine istinaden yapılmış bir takiptir. Bu itibarla ticari iş niteliğindeki takip dosyasından gönderilen ihbarnameye karşı açılan menfi tespit davasının asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir.(Dairemizin 2023/360 E. 2023/2277K. Sayılı kararı ve benzer nitelikteki diğer kararları).
 
 ## Denizli BAM 2. HD 2024/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088700600)
 
 Taraflar arasında doğrudan bir ticari ilişki bulunmadığı gibi uyuşmazlık davalı alacaklı tarafından başlatılan icra takibinde , borçluya borçlu olduğu gerekçesi ile çıkarılan haciz ihbarnamelerine itiraz edilmemesi nedeni ile yedinde sayılan borçtan dolayı 3. Kişinin borçlu olmadığının tespiti istenmektedir. İİK.nun 89. Maddesindeki haciz ihbarnamesi üzerine açılan menfi tespit davaları için görevli mahkemenin Asliye Hukuk Mahkemesi'dir.
 
@@ -171,6 +201,8 @@ Taraflar arasında doğrudan bir ticari ilişki bulunmadığı gibi uyuşmazlık
 Davaya ... Asliye Hukuk Mahkemesince bakılması gerektiği halde davanın ... Asliye Ticaret Mahkemesince görülmesi gerektiği belirtilerek görevsizlik kararı verilmesi usul ve yasaya aykırı olup, HMK. Nun 353 /1-a maddesi gereğince... Asliye Hukuk Mahkemesinin ... tarih ve ... esas ve ... karar sayılı görevsizlik kararının KALDIRILMASINA …
 
 ## Tekirdağ BAM 4. HD 2024/46 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087028400)
 
 Mahkemece 22/08/2024 tarihli ara karar ile "...İİK'nın 72/3 maddesinin açık hükmü dikkate alınarak davacı vekilinin .... İcra Müdürlüğü'nün .....E. sayılı dosyasında icra veznesindeki paranın alacaklıya ödenmemesi yönündeki talebinin kabulüne, icra takip miktarı olan (493.947,29- TL)'nin % 15'i oranında teminat (74.092,10-TL) yatırıldığı veya o miktarda kesin süresiz teminat mektubu sunulduğu takdirde icra veznesindeki paranın alacaklıya ÖDENMEMESİNE..." şeklinde karar verilmiştir.
 

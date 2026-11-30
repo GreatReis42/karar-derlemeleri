@@ -163,6 +163,8 @@ Alacaklının ve ihale alıcısı ...'nun temyiz itirazlarının kabulü ile yuk
 
 ## Yargıtay 12. HD 2026/1704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209407400)
+
 Somut olayda, alacaklının; 14.970,00 TL asıl alacağın tahsili amacıyla başlatılan örnek 13 takibe borçlu tarafından yapılan itirazın kaldırılması ile mecurdan tahliyesi talebiyle icra mahkemesine başvurduğu, İstanbul Anadolu 16. İcra Hukuk Mahkemesinin 25.01.2024 tarih ve 2023/491 Esas-2024/59 Karar sayılı kararı ile davanın kabulüne, itirazın asıl alacak üzerinden kaldırılmasına, takibin bu miktar üzerinden devamına, davalının davaya konu taşınmazdan tahliyesine karar verildiği, davalı tarafından istinaf yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 59. Hukuk Dairesinin 07.11.2025 tarih ve 2024/6469 E.- 2025/4629 K. sayılı kararı ile istinaf başvurusunun reddine kesin olarak karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
 …
@@ -175,11 +177,15 @@ Somut olayda, mahkemece şikayetçiye gönderilen 89/1. haciz ihbarnamesine yön
 
 ## Yargıtay 12. HD 2026/1527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208877800)
+
 Şikayetçi üçüncü kişi tarafından haczin kaldırılması istemiyle icra mahkemesine başvurulduğu, İlk Derece Mahkemesince şikayetin kabulü ile haczin kaldırılmasına karar verildiği, bu karara karşı yalnızca alacaklı tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince, alacaklının istinaf başvurusunun kabulü ile mahkeme kararının kaldırılmasına, şikayetin aktif husumet yokluğundan reddine karar verildiği, kararın borçlu tarafından şikayetinin esasının incelenmesi ve reddedilmesi gerektiğinden bahisle temyiz edildiği görülmektedir.
 
 Hal böyle olunca; şikayetin kabulü ile haczin kaldırılmasına ilişkin kararı istinaf etmeyen borçlunun şikayetin aktif husumet yokluğundan reddine ilişkin kararı …
 
 ## Yargıtay 12. HD 2026/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208311000)
 
 Şikayetçi tarafından, işbu karara karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince şikayetçinin istinaf başvurusunun esastan reddine hükmedildiği anlaşılmıştır.
 
@@ -189,6 +195,8 @@ dışında kalan kişilerin ihalenin feshi talebinin ihale bedeli üzerinden nis
 
 ## Yargıtay 12. HD 2026/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209536900)
+
 Her ne kadar Bölge Adliye Mahkemesince, Samsun 1. İcra Hukuk Mahkemesinin 2024/3 64... /494 Karar sayılı dosyasında, icra emrinin iptali talepli şikayet sonuçlanmadan ihalenin yapılması İİK’nın 363/4 maddesi hükmüne aykırı olduğundan ihalenin feshine karar verilmişse de; İİK ‘nın 363/4 ve İİK’nın 364/3 madde hükümleri uyarınca, takibe yönelik itiraz ve şikayetler hakkında verilen İcra mahkemesi kararları kesinleşmeden satış yapılamayacağı, ipoteğin paraya çevrilmesi yoluyla başlatılan takipte ipoteğe konu taşınmaz limitini aşar şekilde alacak talep edildiği iddiası ile şikayetçi borçlu tarafından devam eden takipte icra emrinin iptali talep edilmiş ise de şikayetin kabulü halinde dahi ipotek limiti kadar olan alacakla ilgili olarak takibin devam edeceği gözönüne alındığında bu şikayetin İİK'nun 364/son hükmüne göre satışa engel olmadığı öte yandan takip talebi ve icra emrinde ipotek limiti dahilinde alacak talep edildiği kesinleşmiş mahkeme kararı ile de tespit edildiğinden Bölge Adliye Mahkemesince ihalenin feshi yönünde karar verilmesi isabetli olmamıştır.
 
 …
@@ -196,6 +204,8 @@ Her ne kadar Bölge Adliye Mahkemesince, Samsun 1. İcra Hukuk Mahkemesinin 2024
 Davalı alacaklı vekilinin temyiz itirazlarının kabulü ile Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 06.11.2025 tarih ve 2025/1183 E. – 2025/1164 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2026/1098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207048600)
 
 Genel haciz yolu ile başlatılan ilamsız icra takibinde, borçlunun icra mahkemesine başvurusunda; yabancı ülke vatandaşı olması ve yurt dışında ikamet etmesi nedeniyle ödeme emrinin, Tebligat Kanunu’nun 25. maddesine göre yurt dışındaki adresinde tebliğ edilmesi gerekirken yurt içindeki adresinde tebliğ edilmesi nedeniyle usulsüz olduğunu ileri sürerek tebliğ tarihinin öğrenme tarihi olan 02.08.2024 olarak düzeltilmesini talep ettiği, İlk Derece Mahkemesince; ödeme emrinin borçluya 19.07.2024 tarihinde bizzat tebliğ edilmiş olması karşısında Tebligat Kanunu’nun 25. maddesine göre işlem yapılmasına gerek olmadığı, bizzat muhatabın imzasına yapılan tebligatta herhangi bir usulsüzlük bulunmadığı, şikayet dilekçesinde bizzat yapılan tebligatın usulsüzlüğüne dair iddiada bulunulmadığı, (şikayet dilekçesinde ileri sürülmeyen ve) ıslah dilekçesi ile ileri sürülen, tebliğ mazbatasındaki imzanın borçluya ait olmadığına yönelik iddianın, ıslah müessesesinin istisnai haller dışında İcra Mahkemesinde görülmekte olan davalar hakkında uygulanma olanağı bulunmadığından dikkate alınamayacağı gerekçeleri ile şikayetin reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine
 Bölge Adliye Mahkemesince; aynı gerekçeler benimsenmek suretiyle istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği görülmüştür.
@@ -206,6 +216,8 @@ Borçlunun temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayı
 
 ## Yargıtay 12. HD 2026/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204801100)
+
 İlamlı takipte, alacaklı vekili İcra mahkemesine başvurusunda, ayıpsız misli ile değiştirilmesine karar verilen makinanın üretimi olmadığı için İcra Müdürlüğünce değer tespiti yapılmışsa da bunun makinanın gerçek değerini yansıtmadığını ileri sürerek İİK’nın 24. maddesi uyarınca kıymet takdiri yaptırılarak makinanın güncel değerinin belirlenmesini talep ettiği, Mahkemece, bilirkişi incelemesi yaptırılarak 08.12.2024 tarihli bilirkişi raporu hükme esas alınmak suretiyle makinanın 20.12.2020 tarihi itibariyle değerinin 333.760,28 TL olarak tespit edildiği, tespit edilen değerin icra dosyasındaki değerden düşük olması sebebiyle de şikayetin reddine karar verildiği, şikayet eden alacaklı vekili tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun reddine karar verildiği, anılan kararın şikayet eden alacaklı vekili tarafça temyiz edildiği anlaşılmıştır.
 
 …
@@ -213,6 +225,8 @@ Borçlunun temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayı
 Şikayet eden alacaklı vekilinin temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, İzmir Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 30.09.2025 tarih ve 2025/404 E.-2025/1487 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2026/723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203703500)
 
 Somut olayda, borçlunun icra mahkemesine başvurusunda; örnek 10 takipte kambiyo senedi asıllarının takip talebi ekinde icra müdürlüğüne ibraz edilmediği şikayeti ile birlikte zamanaşımı itirazında bulunduğu, Alanya 1. İcra Hukuk Mahkemesinin 15.05.2025 tarih ve 2025/200 E.-2025/267 K. sayılı kararı ile davanın süreden reddine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 02.07.2025 tarih ve 2025/1081 E.-2025/1376 K. sayılı kararı ile istinaf başvurusunun esastan reddine kesin olarak karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
@@ -222,6 +236,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 
 ## Yargıtay 12. HD 2026/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203703100)
+
 Somut olayda, borçlunun; örnek 7 ilamsız takipte usulsüz tebliğ şikayeti ile icra mahkemesine başvurduğu, Ankara 16. İcra Hukuk Mahkemesinin 31.01.2025 tarih ve 2024/1209 E.-2025/50 K. sayılı kararı ile şikayetin kabulüne karar verildiği, alacaklılar tarafından istinaf yoluna başvurulması üzerine Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesinin 20.10.2025 tarih ve 2025/413 E.-2025/1462 K. sayılı kararı ile istinaf başvurusunun esastan reddine kesin olarak karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
 …
@@ -229,6 +245,8 @@ Somut olayda, borçlunun; örnek 7 ilamsız takipte usulsüz tebliğ şikayeti i
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2026/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203702100)
 
 Somut olayda, borçlunun örnek 14 takipte itirazın kaldırılması ve tahliye talebi ile icra mahkemesine başvurduğu, İstanbul 29. İcra Hukuk Mahkemesinin 11.07.2023 tarih ve 2022/520 E.-2023/420 K. sayılı kararı ile davanın kabulüne, itirazın kaldırılmasına ve borçlunun kiralanan taşınmazdan tahliyesine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine İstanbul Bölge Adliye Mahkemesi 59. Hukuk Dairesinin 04.06.2025 tarih ve 2024/4992 E.-2025/3047 K. sayılı kararı ile istinaf başvurusunun esastan reddine kesin olarak karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 
@@ -238,6 +256,8 @@ Temyiz; tahliye taahhüdüne dayalı itirazın kaldırılmasına konu taşınmaz
 
 ## Yargıtay 12. HD 2026/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203447600)
+
 Borçlular icra mahkemesine başvurusunda, sair iddialarının yanında, tapu sicil müdürlüğünce cins tashihi ve yola terk işlemi için alacaklının muvafakatinin sorulduğu ve muvafakat vermemesi nedeniyle taşınmazın tapuda tarla iken arsa vasfına dönüşmediğinden taşınmazın gerçek değerinin altında satılmasına sebebiyet verdiğini ileri sürerek 15.02.2025 tarihinde yapılan ihalenin feshini talep ettiği, İlk Derece Mahkemesince; şikayetin reddi ile şikayetçi borçlular aleyhine ihale bedelinin %5'i oranında para cezasına hükmedildiği, şikayetçi borçlular tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği anlaşılmıştır.
 
 …
@@ -245,6 +265,8 @@ Borçlular icra mahkemesine başvurusunda, sair iddialarının yanında, tapu si
 ... İcra Hukuk Mahkemesinin 22/05/2025 tarih ve 2025/127 E.-2025/329 K sayılı kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2026/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203035900)
 
 Borçlunun, ilamla hükmedilen alacağın takipten önceki dönemde ödendiğini ileri sürerek icra emrinin iptali istemiyle icra mahkemesine başvurduğu, İlk Derece Mahkemesince; borcun takipten önceki dönemde ödendiği gerekçesi ile şikayetin kabulüne ve icranın geri bırakılmasına karar verildiği, alacaklı tarafından istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince; dayanak ilamının hüküm fıkrasında likit bir alacak bulunmadığı ve ilamın eda hükmü içermediği, bu nedenle takibin iptaline karar verilmesi gerekir ise de, yalnızca alacaklı tarafından istinaf isteminde bulunulduğundan alacaklının aleyhine karar verilemeyeceği gerekçesi ile istinaf başvurusunun esastan reddine karar verildiği, kararın alacaklı tarafından temyiz edildiği görülmüştür.
 
@@ -255,6 +277,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile, yukarıda yazılı ne
 …
 
 ## Yargıtay 12. HD 2026/604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202745600)
 
 Somut olayda, alacaklının; 4.500,00 TL kira, 8.034,00 TL toplam kira farkı alacağı, olmak üzere toplam 12.534,00 TL asıl alacağın tahsili amacıyla başlatılan örnek 13 takipte temerrüt nedeniyle mecurdan tahliyesi talebiyle icra mahkemesine başvurduğu, icra mahkemesince davalının kiralanandan tahliyesine karar verildiği, davalı tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun reddine kesin olarak karar verildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/8502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224359800)
+
 Davacılar, 22.10.1985 doğumlu ...' ın normalin üstünde bir zekaya sahip olduğunu ve ileri derecede kimya bilgisinin olduğunu, 12.10.2004 tarihinde evde kimya çalışmaları sırasında siyanür zehirlenmesine maruz kalması üzerine acilen davalı şirkete ait özel hastaneye kaldırıldığını, burada kendileri tarafından siyanür zehirlenmesi olduğu söylenmesi üzerine acilen müdahale edildiğini 5 saat ...' nın komada kaldığını sonradan şuurunun açıldığını ve 2 gün sonra MR ve tomografi çekilmeden beyninde hiçbir hasar olmadığı sadece psikolojik tedavi önerilerek davalılar tarafından taburcu edildiğini, psikolojik tedavi için dava dışı ...ne yatırıldığını burada durumunun daha da ağırlaşması üzerine dava dışı ...' ne götürüldüğünü, yapılan tetkikler sonucunda konuşma ve yürüme zorluğunun beyin hasarından dolayı oluştuğunu, ...' da sekonder parkinsonizm hastalığının geliştiğinin bildirildiğini, bu hastalığın toksik zehirlenmeye bağlı olarak yoğun bakım sırasında siyanür antidotları kullanılması gerekirken kullanılmaması, oksijen çadırına alınması gerekirken alınmaması yani uygulanan yanlış tedavi sonucu oluştuğunu ...' ın halen tedavisinin yurtdışında sürdürüldüğünü, tedavi için bir çok gider
 yapıldığını, iş gücü kaybının oluştuğunu, ... ile birlikte davacı olan anne ve babanında gerek maddi gerekse manevi yönden çok zor sıkıntılar yaşadıklarını ileri sürerek davacı ... için 100.000.00.TL maddi ve 150.000.00.TL manevi tazminat ile davacı anne ve baba içinde ayrı ayrı 100.000.00.TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -39,6 +41,8 @@ Ceza Dairesi' nin 06.03.2013 tarih ve 2012/29159 Esas 2013/5353 Karar sayılı i
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/7474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222121800)
 
 Davacı, 25/07/2012 tarihinde davalı ... acil bölümüne baş ve diş ağrısı şikayetiyle giriş yaptığını, o sırada görev yapmakta olan hemşire tarafından sol bacağına enjeksiyon yapıldığını, bu enjeksiyon sol bacaktaki sinirlerine denk geldiğini, Tibialıs Anterior ve Gastrocnemius kaslarının etkilendiğini ve güç kaybına neden olduğunu, sol bacağındaki ağrılarından ve güç kaybından dolayı 23/08/2012 tarihinde ... Devlet Hastanesi fizik tedavi birimine de giderek ağrı ve güç kaybının giderileceğini düşündüğünü, ancak dava tarihi itibariyle ağrıları ve güç kaybı hale devam ettiğini, ...
 
@@ -60,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararın
 
 ## Yargıtay 13. HD 2016/6289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220116800)
+
 Davacılar vekili, müvekkillerinden ...’ün 14.01.2013 tarihinde, davalı kadın doğum uzmanı ...’ın müdahalesiyle, davalı ...’nde sezaryenle doğum yaptığını, davalı doktorun doğumun çok iyi geçtiğini belirtmesine rağmen doğumdan hemen sonra, bebeğin aşırı derecede inlemeye başladığını, bu durumun yedi saat boyunca devam ettiğini, bebeğin yeni dünyaya gelmesi nedeniyle durumun normal olduğunun söylendiğini, hiçbir doktorun ilgilenmediğini, sadece ebe hemşirenin geldiğini, onun da ne yapacağını bilemediğini, akabinde bebeğin hızlı ve inlemeli solunum teşhisiyle ...’ne sevk edildiğini, yapılan kontroller sonucunda bebeğin sağ ayağında kemik kırığı meydana geldiğinin tespit edildiğini, bebeğin 9 gün boyunca yenidoğan ünitesinde yattığını, bu durumun müvekkilleri davacıları çok üzdüğünü, derin bir acı yaşadıklarını, davalıların gerekli özen ve titizliği göstermediklerini ileri sürerek her bir müvekkili için 20.000,00’er TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar davanın reddini dilemişlerdir.
@@ -79,6 +85,8 @@ Doğumdan sonra bebeğin inlemesine ve bunun uzun saatler boyunca devam etmesine
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213805000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin arkadaşının estetik ameliyatı sonrasında kendisini ziyarete gittiğini ve davalı doktor ile tanıştığını, doktorun telkinleri ile ameliyata teşvik eden konuşmaları sebebiyle müvekkilinin karın germe ameliyatı yaptırmaya karar verdiğini ve davalı doktorun tavsiyesi ile diğer davalı Nişantaşı Hospital'e başvurarak davalı doktor başkanlığında karın bölgesinde estetik ameliyatı yaptırmak istediğini, söz konusu karın germe ameliyatı için davalıların ameliyat öncesi gereken tetkikleri yaptığını ve bu sonuçlara göre müvekkilin ameliyata girmesinde hiçbir sakınca olmadığına kanaat getirilerek 16/03/2012 tarihinde ameliyat yapıldığını, müvekkilinin ameliyattan sonra nefes darlığı, kalp sıkışması, üşüme titreme ve baygınlık geçirmesi üzerine müvekkile müdahalede bulunularak ilerleyen aşamada müvekkiline büyük tüplerle kan verildiğini, tansiyonun tehlike sınırlarına dayandığı, kritik aşama nedeniyle müvekkilinin yeniden acilen ameliyata alındığını, estetik operasyonun dışında gerçekleşen bu beklenmedik ameliyatın saatlerce sürdüğünü ve müvekkilinin de bu durum nedeniyle ölümle burun buruna geldiğini, 2 ay …
 
@@ -104,6 +112,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2016/3243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228608400)
+
 Davacılar, davalı şirkete ait Hastanede murisleri ...'in, uzun yıllar boyunca periyodik kontrollerinin yapıldığı bir sırada murislerine pankreas kanseri teşhisi konulduğunu, davalılardan Prof.
 
 …
@@ -127,6 +137,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalılar yararına
 
 ## Yargıtay 17. HD 2016/1363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181152200)
+
 Davacı vekili, müvekkilin kullandığı araçla, davalı ...'ın kullandığı aracın çarpışması sonucu müvekkilinin yaralanarak daimi maluliyete uğradığını, davalı.........nin davalı aracının trafik sigorta poliçesini düzenlediğini, diğer davalı ...'nün de olayda kusurunun bulunduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000 TL tedavi gideri, 3.000 TL geçici iş göremezlik, 10.000 TL sürekli iş göremezlik zararı, 3.000 TL araç hasarının tüm davalılardan, 20.000 TL manevi tazminatın........ dışındaki davalılardan tahsilini talep etmiş, 22.05.2013 tarihli celsede tedavi gideri talebinden feragat ettiklerini, 09.09.2013 tarihli ıslah dilekçesi ile de sürekli iş göremezlik tazminatı taleplerini 126.271,83 TL'ye, geçici iş göremezlik zararı taleplerini 4.553,03 TL'ye yükselttiklerini bildirmiştir.
 
 Davalı ... vekili, müvekkilinin olayda kusurunun bulunmadığını savunmuş, diğer davalılar davaya cevap ermemişlerdir.
@@ -140,6 +152,8 @@ Olay tarihi itibarı ile maluliyete ilişkin alınacak raporların 11.10.2008 ta
 SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı ...... vekilinin sair temyiz itirazlarının reddine, (1) numaralı bentte açıklanan nedenlerle davalı KGM vekilinin, (3) ve (4) numaralı bentlerde açıklanan nedenlerle davalı....... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/17507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132290400)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -161,6 +175,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/14495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149628200)
+
 Davacı vekili dava dilekçesi ile; davacının elektrik akımına kapılarak ağır derecede yaralandığını, daha önce açılan maddi ve manevi tazminat davasında davalıların 3/8 er oranda kusurlu olduklarının belirlendiğini, Adli Tıp Kurumu 3.İhtisas Kurulunun 19/11/2008 tarihli raporuna göre çalışma gücünün % 44 kaybolduğunu, anılan hükmün bu oranlara göre kurulduğunu ve çalışma gücündeki kaybın artmasından doğacak taleplerinin saklı tutulduğunu; 22/09/2011 tarihli olan ve Darıca Farabi Devlet Hastanesi Özürlü Sağlık Kurulu raporuna göre vücut fonksiyon kaybının % 56 ya yükseldiğini, fazlaya ilişkin haklarının saklı olduğunu ileri sürerek, 20.000.00.-TL maddi, 30.000.00.-TL manevi tazminatın olay tarihinden yasal faizi ile müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı Sedaş vekili cevap dilekçesi ile; davanın reddini istemiştir.
@@ -178,6 +194,8 @@ Mahkemece; Adli Tıp Kurumu raporu esas alınarak, davanın reddine karar verilm
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2014/22576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103019900)
 
 Davacı,11.05.2008 tarihinde dişindeki ağrı üzerine tedavi için davalıya başvurduğunu, davalının bir adet morfin iğnesi yaptığını,fenalaşıp çenesinin kilitlenerek normal fonksiyonunu göremediğini,davalının kas gevşetici yazarak başkaca bir tedavi uygulamadığını,bir hafta kas gevşeticiyi kullanmaya devam ettiğini ancak,hiç bir gelişme göstermemesi üzerine davalıya yeniden müracat ettiğini,davalının kas gevşetici kullanmaya devam etmesini önermesi üzerine ikna olmayarak Kocaeli S..
 

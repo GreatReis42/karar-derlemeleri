@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2021/1981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663963400)
+
 Davacı vekili, taraflar arasındaki 08.04.2019 tarihli sözleşme gereğince verilen bir kısım çeklerin bedelsiz kaldığının tespiti ile bu çekler nedeniyle müvekkillerinin davalıya borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.Davalı vekili, davanın reddini istemiştir.
 
 İlk derece mahkemesince 6102 sayılı TTK’nın 5/A. maddesi ile 6325 sayılı Yasa’nın 18/A maddesinin 2. fıkrası hükümleri gereğince ticari nitelikteki menfi tespit davalarında dava açılmadan önce arabulucuya başvurulmasının dava şartı olduğu gerekçesiyle HMK 115/2 maddesi gereğince davanın dava şartı yokluğu nedeniyle usulden reddine dair verilen karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulması üzerine ...Bölge Adliye Mahkemesi 15. Hukuk Dairesi'nce istinaf başvurusunun esastan reddine karar verilmiş, verilen karar davacı vekilince temyiz edilmiştir.
@@ -35,6 +37,8 @@ Kanun koyucu menfi tesbit davalarını zorunlu aracbuluculuğa tabi tutmak istes
 SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz isteminin kabulü ile ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi'inin 02.06.2020 tarih ve 2020/619 esas ve 2020/535 karar sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2020/1093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587320700)
 
 Davacı vekili, keşidecisi ...Plastik İnşaat Yapı Malzemeleri San. ve Tic. Ltd. Şti, çek numarası ... , çek seri nosu UE 0327720 nolu, ...
 

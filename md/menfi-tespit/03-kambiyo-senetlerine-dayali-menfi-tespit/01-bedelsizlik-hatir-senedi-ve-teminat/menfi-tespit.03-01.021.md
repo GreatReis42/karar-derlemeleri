@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/2350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857728000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı KY Yapı Dekorasyon Limited Şirketi arasında yapılan sözleşme ile davalıdan American Siding polimer cephe kaplama sistemlerinin alınarak pazarlanması ve uygulanması hususunda anlaştıklarını, davalı KY Yapı şirketinin teminat gerekçesiyle müvekkilinden sürekli senet ve çekler aldığını ve bu belgeleri iade etmediğini, müvekkilinin bayi olması sebebiyle davalılara güvenmek zorunda kaldığını, davalının, müvekkilinin müşterileriyle yaptığı uygulama ve satış sözleşmesi gereği verdiği siparişlerle müvekkilinin müşterilerinin çek veya senetlerinin de teminat olarak kendisinde kalmasını talep ettiğini, davalıların ana bayi ve üretici olmanın baskı ve gücünü kullandıklarını, hal böyleyken davalının müvekkiline ürün vermemeye başladığını ve alacağı bulunmadığı halde teminat çek ve senetlerini icraya koyarak müvekkilinin ve müşterilerinin menkul ve gayrimenkullerini haczettirdiğini, davalı KY Yapı şirketinin talimatı ile müvekkilinin banka aracılığıyla yaptığı ödemenin 77.900,00-TL'sini davalı ...'nin Akbank Derince şubesi hesaplarına, 33.000,00-TL'sini davalı ...'nun hesabına havale ettiğini, davalılardan ..., ... ve Eryap şirketi
 ile hiçbir ticari ilişkileri bulunmamasına rağmen davalının talep ve direktifi ile fatura bedellerine karşılık ödeme yapıldığını, fakat davalılarca, banka havalesi ile gönderilen bu paralara karşılıksız el konulduğunu, bununla yetinmeyen davalıların müvekkilinin iade edilmeyen ve teminat olarak tutulan müşteri senet ve çeklerini icraya koyduklarını ve müvekkilinin müşterileri ve müvekkilinin işyeri aktifleri üzerine haciz ve muhafaza yaparak ticari hayatını sonlandırdıklarını, müşterilerinin hacizle karşılaşması nedeniyle iş alamaz hale geldiklerini, müvekkiline ürün satışının durdurulması nedeniyle işlerin bitirilemediğini ve yapılan haciz ve muhafazalar nedeniyle iş yapmalarının fiilen sonlandırıldığını, müvekkilinin 222.569,66-TL'lik mal aldığını ancak 494.655,00-TL ödemek zorunda kaldığını, ayrıca KY Yapı şirketinin müvekkilinden aldığı teminat niteliğindeki senetlerin de müvekkiline iade edilmediğini, hileli yollarla müvekkilinden 272.085,34-TL tahsil eden davalıların hukuka aykırı fiilleri ile de müvekkilinin 450.000,00-TL zarara ve kâr kaybına uğramasına neden olduklarını beyan ederek, öncelikle KY Yapı şirketi ve diğer davalılar uhdesinde bulunan karşılıksız çek ve
 senetlerin müvekkiline iadesi, iadenin mümkün olmaması halinde hükümsüzlüklerinin tespitini, müvekkilinden hileli yollarla tahsil edilen paranın fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00-TL'sinin ödeme tarihinden itibaren işletilecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili, davalıların haksız ve kötü niyetli tutumu neticesinde oluşan maddi ve manevi zarar için şimdilik 10.000,00-TL'nin ticari avans faizi ile birlikte tahsilini talep ve dava etmiştir.
@@ -41,6 +43,8 @@ Eldeki davada, ilk derece mahkemesince; davacı ile davalı KY Yapı Dekorasyon 
 89.500,00-TL'ye isabet eden senedin de ödenmemiş olduğu, 50.000,00-TL'ye ait senedin ise ödeme ve düzenleme tarihi olmaması ve teminat senedi niteliğinde bulunması nedeniyle bu senet yönünden davacının borçlu olmadığının tespitine ve senedin iadesine, diğer çek ve senetler yönünden ise defter incelemesinde ve dosyaya ibraz edilen diğer belge ve bilgilere göre ödeme durumu tespit edilemediğinden senet ve çeklere ilişkin talebin reddine şeklinde karar verilmişse de verilen karar eksik inceleme ve araştırmaya dayalı yanılgılı kanaatle verilmiştir.
 
 ## İzmir BAM 11. HD 2022/1962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845849000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı iddiasını ispatlayacak olan tüm delilleri ibraz etmiş olmasına rağmen davası ispatlanamadığı belirtilerek; davanın reddine karar verilmiştir.
 
@@ -63,6 +67,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 11. HD 2022/1924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845868700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davacı tarafın bu iddiasını yazılı delillerle ispatlamasının gerektiği, dava konusu çeklerin davacı tarafça iddia edildiği şekilde düzenlendiği konusunda herhangi bir yazılı belgenin dosyada mevcut olmadığı, bu yöndeki iddianın davacı tarafça yazılı delillerle ispatlanamadığı, davacı tarafça sunulan delil listesinde açıkça yemin deliline de dayanılmadığı belirtilerek; ispatlanamayan davanın reddine karar verilmiştir.
 
 …
@@ -84,6 +90,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Ankara BAM 22. HD 2022/1480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829039900)
+
 Mahkemece; tedbir talep edenin tedbir talebinde haklı olduğunu yaklaşık olarak ispat etmediği, somut olayda ihtiyati tedbirin koşullarının bulunmadığı belirtilerek tedbir talebinin reddine karar verilmiş, karara karşı ihtiyati tedbir talep eden davacı vekili istinaf yasa yoluna başvurmuştur.
 
 …
@@ -95,6 +103,8 @@ Davacı vekili; müvekkilinin okuma yazma bilmediği gibi senet altındaki imzan
 Bu genel açıklamalardan sonra somut olay değerlendirildiğinde; uyuşmazlık davacı yanın senedin bedelsiz olduğu, müvekkilinin okuma yazma bilmediği, hileli davranışlarla senedin müvekkili elinden alındığı, senetteki imzanın müvekkiline ait olmadığı iddiası ile açılan menfi tespit davasıdır.. Dolayısıyla davacının iddialarının yaklaşık olarak ispat etmesi gerekmektedir.
 
 ## İstanbul BAM 12. HD 2022/1456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826944200)
 
 …
 
@@ -110,6 +120,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı şirket ile şirket temsilcisi
 
 ## Sakarya BAM 7. HD 2022/1402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782779100)
+
 İlk derece mahkemesince; "... İhtiyati tedbir talebinin reddine, İhtiyati tedbir talep eden tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -118,6 +130,8 @@ Bununla birlikte, çek keşidecisi temel ilişkide borçlu olmadığını, örne
 327). Aksi takdirde bedelsiz olduğu iddia edilen çek banka tarafından lehtara ödenecek ve keşideci bundan zarar görecektir. Başka bir koruma yolu da bulunmadığına göre, bu hususta ihtiyatî tedbir kararı verilebileceği kuşkusuzdur (Reisoğlu, Seza: Türk Hukukunda ve Bankacılık Uygulamasında Çek, 2. Bası, Ankara 1998, s. 97).
 
 ## Ankara BAM 22. HD 2022/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824297100)
 
 Davacı vekili; davacının, siparişe konu mal karşılığı davalı şirkete avans olarak 06.09.2016 ve 15.09.2016 keşide tarihli her biri 156.900,00TL bedelli çekleri teslim ettiğini, davalı şirketin siparişe konu demir malzemelerini eksiksiz teslim edeceğini ve teslim edememesi durumunda çeklerin bedelsiz kalacağını taahhüt etmesine rağmen mal teslimini gerçekleştirmeden çekleri diğer davalı bankaya kullandığı kredilerin teminatı olarak teslim ettiğini, bedelsiz kalan çeklerin rehin cirosuyla devri nedeniyle davalı bankanın her hangi bir hak talebinde bulunamayacağını, belirterek bedelsiz kalan çekler nedeniyle müvekkilinin borçlu olmadığının tespitine karar verilmesi istenmiş, yargılama sırasında çeklerin bedelinin ödenmesi sebebiyle davalı bankadan istirdadına karar verilmesini talep ve dava etmiştir.
 
@@ -137,6 +151,8 @@ Dosya kapsamında bir örneği bulunan çeklerin incelenmesinde, çeklerde rehin
 
 ## İstanbul BAM 13. HD 2022/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805544800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 24/06/2022 tarih ve 2018/1165 Esas sayılı Ara Kararı ile; " İİK 72/2 md gereğince takibin durdurulabilmesi için menfi tespit davasının davalısı olan alacaklı tarafından çeklerin takibe konulmuş olması gerekir. Çeklerin ciro yolu ile iyiniyetli 3.
 
 …
@@ -154,6 +170,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 14. HD 2022/1249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817046700)
+
 Buna göre, bu çeklerin cari hesap borcunu ödemek amacıyla verileceğinin kararlaştırıldığı açıktır. Bu nedenle, eldeki davada, protokol uyarınca çek verilerek ödenmesi karalaştırılan 90.000 TL cari hesap borcunun ödenmemiş olması nedeniyle, bu tutar, dava dilekçesindeki alacak talebinin içinde yer almaktadır. Bozmaya konu edilen iki adet çek bedelinin, dava dilekçesindeki alacak talebinin içinde yer alan bir kalem olduğu hususu, davacının maddi hatanın düzeltilmesi talebiyle Yüce 11.HD'ye başvurusu üzerine verilen 25.04.2022 tarihli karara muhalif kalan sayın Yargıtay Üyesi tarafından da açıklanmıştır. Tüm bu açıklamalara göre, davacının protokol kapsamında 90.000,00 TL alacağının hüküm altına alınması gerekmiştir. Ne var ki, ilk derece mahkemesinin kararına karşı, yalnızca davacılar vekili tarafından istinaf kanun yoluna başvurulduğundan, usuli kazanılmış haklar ve aleyhe hüküm verme yasağı gözetilerek, ilk derece mahkemesince kabul edilen 373.965,21 TL’nin tamamından davalı ... Ltd. Şti.’nin ve bu tutardan tahsilde tekerrür olmamak kaydıyla diğer davalıların 90.000 TL ile sınırlı olarak sorumlu tutulmalarına karar vermek gerekmiştir.
 Diğer uyuşmazlık, teminat senedinden kaynaklanmaktadır. Protokolde başlangıçta iadeye konu çeklerden olan ve fakat protokolün sonuna eklenen ek madde uyarınca, diğerlerinden farklı bir düzenlemeye tabi tutulan 30.04.2014 tarihli 100.000 TL bedelli çeke ilişkin olarak, davacı şirkete verilmesi gereken emtianın teslim edilmediğinden bu çek bedelinin davacı tarafça tahsil edilmesinde sözleşmeye aykırılık olmadığı gibi, davalılar tarafından ek madde uyarınca, davacıya emtia verildiği ileri sürülmediği ve bu yönde herhangi bir delil de dosyaya sunulmadığı gözetildiğinde, karşılıksız kalan dava konusu teminat senedinden dolayı davacıların borçlu olmadığının kabulü gerekir. O halde, dava konusu teminat senedinin davalı ... Endüstriyel...Ltd. Şti.’nin elinde olduğu dosya kapsamıyla sabit olduğundan, dava konusu senet yönünden bu davalı hakkındaki davanın kabulüne karar vermek gerekmiştir. Esasen menfi tespit talebine ilişkin olarak mahkememizce verilen hüküm, Yargıtay bozma kararının kapsamı dışında olup bu konuda Yüce 11.
 
@@ -162,6 +180,8 @@ Diğer uyuşmazlık, teminat senedinden kaynaklanmaktadır. Protokolde başlang�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Dairemizin 2018/1532 Esas - 2019/1291 Karar sayılı, 10.10.2019 tarihli hükmünde direnilmesine, bu doğrultuda; HMK'nın 353/1.b.2. maddesi uyarınca, davacılar vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesinin istinafa konu 2014/941 E.- 2018/565 K. sayılı, 24/05/2018 tarihli kararının kaldırılmasına …
 
 ## Ankara BAM 31. HD 2022/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838827200)
 
 Davacı vekili; davacı ile davalı arasında 12/01/2015 tarihinde öğrenci yurdu yapım işine dair sözleşme aktedildiğini davacının davalının taşeronluğunu üstlendiğini, bu sözleşmenin teminata ilişkin hükümler başlıklı 9. maddesindeki hükümler çerçevesinde davacı tarafından teminat senedi verildiğini, ayrıca davacının 800.000,00 TL avans çeki verdiğini, bunun karşılığında 400.000,00 TL davalı firmadan teminat senedi alındığını, davacının sözleşme hükümleri çerçevesinde zamanında ve eksiksiz olarak işini tamamladığını, işin bitirildiğine dair Milas Sosyal Güvenlik Merkezi'nden yazı verildiğini, ancak Sosyal Güvenlik Merkezinin yazısına ve işin sözleşme hükümleri çerçevesinde tamamlanmış olmasına rağmen, davalının teminat senedini iade etmediğini ileri sürerek, davaya konu 12/01/2015 düzenleme tarihli 400.00,00 TL bedelli senedin davacıya iadesine ve davacının borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -183,6 +203,8 @@ Taraflar arasında 12/01/2015 tarihli taşeron sözleşmesi imzalanmıştır. Da
 
 ## İstanbul BAM 43. HD 2022/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826855900)
+
 İİK 72. maddesi gereğince ihtiyati talep eden geçici hukuki koruma kararlarının genel olarak düzenlendiği HMK hükümleri uyarınca ihtiyati tedbir kararı verilebilmesinin koşulları kapsamında haklığının yaklaşık olarak ispat etmek zorundadır. Davalı ... tarafından Bakırköy 3 ATM'nin 27/06/2022 tarihli 2022/176 Esas, 2022/175 Karar sayılı ihtiyati haciz kararı ile 23/06/2022 keşide tarihli 27.750 USD bedelli çeke istinaden , Bakırköy ... İcra Dairesi'nin ... Esas sayılı icra dosyası ile kambiyo senetlerine özgü haciz yolu ile davacılar ...Ltd,Şti ve ...Ltd,Şti ile dava dışı çirantalar ... İnşaat , ... hakkında takip başlattığı anlaşılmaktadır. Dosyada mevcut çek fototkopisinden; Takip dayanağı 27.750,00 USD bedelli 23/06/2022 keşide tarihli ,keşide yeri İstanbul olan çekin keşidecisinin davacı ... Ltd,Şti, lehtarının ve ilk cirantası davacı ...Ltd,Şti olduğu, çekin sırası ile ... İnşaat, ... ve ... tarafından cirolandığı, çekin 23/06/2022 tarihinde ibraz edildiği, çek üzerinde Bakırköy 4 ATM'nin 17/06/2022 tarihli ihtiyati tedbir kararı bulunduğu görülmektedir. Somut olayda davacılar takibe konu çekin keşidecisi ve lehdarı olup, çekin lehdardan sonraki ciranta ...
 İnşaata malzeme satışına avans olarak verilen bedelsiz çek olduğunu, şirketten sonraki ciranta dava dışı ...'nın da bu şirketin yetkilisi olduğunu ve çeki kaybettiğini belirtmesine rağmen muvazaalı olarak çeki davalıya devrettiğini ve davalının da kötüniyetli olduğunu belirterek bedelsiz çek nedeniyle borçlu olmadığının tespitini talep etmektedir. Çek bir ödeme aracı olup, kural olarak muaccel bir borcun tasfiyesi amacıyla verilir. Soyut borç ikrarı içeren çekin bedelsiz olduğu veya hamilin elinden rızası dışında çıktığı ve hamilin iktisabında ağır kusurlu veya kötü niyetli olduğu dosyanın mevcut durumu itibariyle yaklaşık ispat düzeyinde kanıtlanamdığından ihtiyati tedbir talebininn reddi yerine kabulüne karar verilmesi doğru bulunmamıştır.
 
@@ -191,6 +213,8 @@ Taraflar arasında 12/01/2015 tarihli taşeron sözleşmesi imzalanmıştır. Da
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun KABULÜ İLE; Bakırköy 1. Asliye Ticaret Mahkemesi'nin 2022/624 Esas sayılı dosyasında 04/08/2022 tarihinde verilen ihtiyati tedbire itirazın reddine ilişkin ara kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2022/1138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787170500)
 
 A.Ş. (davalı ve önceki alacaklı), faktoring şirketi ise lehtardan çekleri ciro yoluyla temlik alan son hamil durumunda olup, faktoring işleminin taraflarından olduğundan, taraflar arasındaki davada 6361 sayılı yasanın 9/3 maddesi hükmünün uygulama yeri bulunmamakta, kanunun 9/2 maddesinin ve dolayısıyla 6098 sayılı TBK nın 188/1 maddesi hükmünün uygulanması gerekmektedir. Buna göre borçlu önceki alacaklısına karşı aralarındaki temel hukuki ilişkiden kaynaklanan şahsi defileri, alacağı önceki alacaklıdan faktoring sözleşmesi çerçevesinde temlik alan faktoring şirketlerine karşı da ileri sürebileceğinden, davacı taraf çeklerin bedelsiz olduğunu ileri sürüp, mahkemece de bedelsiz oldukları tespit edildiğinden, davanın ... Hizm. A. Ş. yönünden de kabulü gerekirken reddine karar verilmesi yasal düzenlemelere aykırı olduğundan, davacının istinaf sebebinin kabulüne karar vermek gerekmiştir. 2-... A.Ş. tarafından davacı (çeki keşide eden/çek sahibi-borçlu) ...
 A.Ş. aleyhine 500.000,00 TL asıl (2 adet çek) + 50.000,00 TL karşılıksız çek tazminatı + 1.500,00 TL komisyon + 6.404,11 TL işlemiş faiz (ticari) olmak üzere toplam 557.904,11 TL tutarındaki alacağın icra gideri, vekalet ücreti ve takip tarihinden itibaren asıl alacağa işleyecek (yıllık %13,75 (ticari) oranından az olmamak üzere artan oranlarda) faizi ile birlikte tahsili talebi ile İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile 17/01/2013 tarihi itibariyle takibe geçtiği tespit edilmiştir. İcra takibinden sonra açılan menfi tespit davasında kötüniyet tazminatının yasal dayanağı İİK 72/5. maddesidir. Menfi tespit davasında İİK 72/5. maddesi uyarınca kötü niyet tazminatına karar verilebilmesi için; davalı ... Şirketi tarafından davacı aleyhine takip yapılması, açılan menfi tespit davasında davacının borçlu olmadığının tespitine karar verilmesi ve takibin kötü niyetle başlatıldığının kanıtlanması gerekip, davacı aleyhine ... şirketi tarafından başlatılmış takip olmadığından, ... Şirketi aleyhine kötüniyet tazminatı şartları oluşmadığından, davacı vekilinin bu yöne ilişkin istinaf sebebinin reddine karar verilmiştir.

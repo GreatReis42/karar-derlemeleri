@@ -42,6 +42,8 @@ Kanun'un 98. maddesinde düzenlenen sigorta şirketlerine aktarım yükümlülü
 
 ## Yargıtay HGK 2024/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087929100)
+
 2\.
 
 …
@@ -59,6 +61,8 @@ korkutma iddiasının ispatlandığının kabulü gerekir.
 
 ## Yargıtay HGK 2023/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920519900)
+
 Davacı vekili; müvekkili ile davalı arasında hisse devir sözleşmesi imzalandığını, bu kapsamda dava dışı Tuana Doğal Kaynak Suları A.Ş'nin %50 hissesinin 1.500.000 Euro karşılığında devri konusunda anlaşıldığını, müvekkili tarafından toplamda 550.000 Euro tutarında ödeme yapıldığını, sözleşmenin son paragrafı gereğince müvekkilinin herhangi bir sebeple vazgeçmesi hâlinde verdiği parayı makul süre vererek geri alabileceğinin kararlaştırıldığını, sözleşme sonrasında hisse devrinin onaylanarak tescil edildiğini, ancak şirketin herhangi bir faaliyetinin olmadığını ve şirketin kâr elde edemediğini, bu amaçla şirkete ihtarname göndererek ödenen bedelin geri istendiğini, şirket ortaklığından çıkmak amacıyla Antalya 3.
 
 …
@@ -74,6 +78,8 @@ Yapılan açıklamalar ışığında somut olay değerlendirildiğinde; dava dil
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919413600)
 
 Davacılar vekili; davalı tarafından müvekkilleri aleyhine bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde takibe dayanak bononun bedele ilişkin yazı ile yazılan kısmı ile rakamla yazılan bölümünün farklı olduğunu, rakamla “212.000” yazılı iken yazı kısmında “İKİYÜZONİKİ(İŞARET)TL” şeklinde yazıldığını, asıl olanın yazı olduğunu, müvekkillerinin senedin yazıyla belirtilen miktarı üzerinden borçlu olduğunu, rakam ile gösterilen miktara itibar edilemeyeceğini, bu duruma itiraz etmelerine rağmen icra takibinin devam ettiğini, icra takibinin 211.788,00 TL'lik bölümünün bedelsiz olduğunu ileri sürerek müvekkillerinin icra takibine konu bono nedeniyle borçlu olmadığının tespitine ve icra takibinin iptaline karar verilmesini talep etmiştir.
 
@@ -92,6 +98,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının yukar�
 
 ## Yargıtay HGK 2023/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895638400)
+
 Davacı vekili; taraflar arasında yapılan anlaşma uyarınca müvekkilinin 2011 yılında, dava dilekçesinde belirtilen şirketlere ait hisselerini davalılara devrettiğini, davalıların da taahhütname ve ödeme tablosu düzenleyerek kendisine verdiklerini, devredilen hisselerin toplam bedeli 5.946.219,00 TL olarak kararlaştırılmasına rağmen davalıların hisse devir bedelinin stopoja dâhil olduğunu ileri sürüp 891.932,00 TL tutarında stopaj kesintisi yaparak anılan miktarda eksik ödeme yaptıklarını, yapılan işlemde stopaj yöntemi ile vergi kesintisi yapılmasının hukuken mümkün olmadığını, stopaj kesintisi mümkün olmadığı halde varmış gibi gösterilmek suretiyle 891.932,00 TL az ödeme yapıldığını, ihtarname keşide edilmesine rağmen sonuç alınamadığını ileri sürerek eksik ödenen 891.932,00 TL'nin 19.12.2014 tarihinden itibaren yürütülecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep edilmiştir.
 
 …
@@ -109,7 +117,9 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1490 K.
 
-Davacılar vekili dava dilekçesinde; davalı tarafından 11.000 Dolar bedelli bononun dayanak yapılarak müvekkilleri ... ve diğer müvekkillerinin murisi ... hakkında Ankara 3. İcra Müdürlüğünün 2004/7566 E. sayılı dosyasında icra takibi yapıldığını, söz konusu bonoda davalının senedi tahsil cirosu ile devralan hamil olduğunu, senedi davalıya ciro eden dava dışı Bahaettin Orhan'ın senetteki 1.000 Dolar ibaresini 11.000 Dolar olarak tahrif ederek sahtecilik ve dolandırıcılık suçlarını işlediği gerekçesiyle Ankara 4.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858783600)
+
+Davacılar vekili dava dilekçesinde; davalı tarafından 11.000 Dolar bedelli bononun dayanak yapılarak müvekkilleri ... ve diğer müvekkillerinin murisi ... hakkında Ankara 3. İcra Müdürlüğünün 2004/7566 E. sayılı dosyasında icra takibi yapıldığını, söz konusu bonoda davalının senedi tahsil cirosu ile devralan hamil olduğunu, senedi davalıya ciro eden dava dışı ...'ın senetteki 1.000 Dolar ibaresini 11.000 Dolar olarak tahrif ederek sahtecilik ve dolandırıcılık suçlarını işlediği gerekçesiyle Ankara 4.
 
 …
 
@@ -117,11 +127,13 @@ Davalı vekili cevap dilekçesinde; müvekkilinin bonoyu tahsil cirosuyla almas�
 
 …
 
-Ankara 3. Asliye Ticaret Mahkemesinin 29.12.2011 tarihli ve 2007/14 E., 2011/666 K. sayılı kararı ile; dava dışı Bahaettin Orhan hakkında dolandırıcılık ve sahtecilik suçları iddiasıyla kamu davası açıldığı, yapılan yargılama sonucunda Ankara 4.
-Ağır Ceza Mahkemesinin 2006/113 E., 2006/285 K. sayılı kararı ile keşidecisi ..., cirantası ... olan 05.04.2004 tarihinde düzenlenen senette 1.000 Dolar olan bedelin tahrifat yapılarak 11.000 Dolar hâline dönüştürüldüğü, böylece sanığın resmî evrakta sahtecilik suçu işlediği kanaatine varılarak cezalandırılmasına karar verildiği, temyiz incelemesi sonucunda sanık, müdafi ve katılan vekilinin sair temyiz itirazlarının reddine, ancak hüküm tayininde hata yapıldığından mahkeme kararının bozulmasına karar verildiği, mahkemece yeniden yapılan yargılamada bozma kararına uyularak 2008/326 E., 2008/304 K. sayılı kararla sanığın aynı suçtan cezalandırılmasına karar verildiği, dava dışı Bahaettin Orhan hakkında senette sahtecilik suçundan verilen hükmün temyizi sonucu suçun vasfına yönelik bozma yapılmadığından dava konusu senette sahteciliğin kabul edilmesi gerektiği, davacılar senedin hile ile alındığına ve kendilerini bağlamayacağına dair iddialarını ispat edemedikleri, davalının senedin tahsil cirosu ile alındığına ve kendisine husumet yöneltilemeyeceğine ilişkin savunmasına, senette böyle bir kayıt olmadığından ve takibe de ciro alan alacaklı gibi konulduğundan itibar edilmediği,
-davacıların dükkan kiralamak için 1.000 Dolar alındığı ve bir belge imzalandığı yönündeki iddiaları göz önünde bulundurulduğunda takibe konu senedin miktarının tahrifattan önceki 1.000 Dolar için düzenlendiğinin kabul edilmesi gerektiği gerekçesiyle davanın kısmen kabulü ile, 15.305,76TL asıl alacak ve 452,37TL işlemiş faiz yönünden davacıların davalıya borçlu olmadığının tespitine, 443,61TL’nin ödeme tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline, 14,08TL fazla ödemeyle ilgili talebin reddine, tahsil edildiği hâlde tedbir nedeniyle icra dosyasında ödenmeyen paranın davacılara iadesine, şartları oluşmayan tazminat taleplerinin reddine karar verilmiştir.
+Ankara 3. Asliye Ticaret Mahkemesinin 29.12.2011 tarihli ve 2007/14 E., 2011/666 K. sayılı kararı ile; dava dışı ... hakkında dolandırıcılık ve sahtecilik suçları iddiasıyla kamu davası açıldığı, yapılan yargılama sonucunda Ankara 4.
+Ağır Ceza Mahkemesinin 2006/113 E., 2006/285 K. sayılı kararı ile keşidecisi ..., cirantası ... olan 05.04.2004 tarihinde düzenlenen senette 1.000 Dolar olan bedelin tahrifat yapılarak 11.000 Dolar hâline dönüştürüldüğü, böylece sanığın resmî evrakta sahtecilik suçu işlediği kanaatine varılarak cezalandırılmasına karar verildiği, temyiz incelemesi sonucunda sanık, müdafi ve katılan vekilinin sair temyiz itirazlarının reddine, ancak hüküm tayininde hata yapıldığından mahkeme kararının bozulmasına karar verildiği, mahkemece yeniden yapılan yargılamada bozma kararına uyularak 2008/326 E., 2008/304 K. sayılı kararla sanığın aynı suçtan cezalandırılmasına karar verildiği, dava dışı ... hakkında senette sahtecilik suçundan verilen hükmün temyizi sonucu suçun vasfına yönelik bozma yapılmadığından dava konusu senette sahteciliğin kabul edilmesi gerektiği, davacılar senedin hile ile alındığına ve kendilerini bağlamayacağına dair iddialarını ispat edemedikleri, davalının senedin tahsil cirosu ile alındığına ve kendisine husumet yöneltilemeyeceğine ilişkin savunmasına, senette böyle bir kayıt olmadığından ve takibe de ciro alan alacaklı gibi konulduğundan itibar edilmediği, davacıların dükkan
+kiralamak için 1.000 Dolar alındığı ve bir belge imzalandığı yönündeki iddiaları göz önünde bulundurulduğunda takibe konu senedin miktarının tahrifattan önceki 1.000 Dolar için düzenlendiğinin kabul edilmesi gerektiği gerekçesiyle davanın kısmen kabulü ile, 15.305,76TL asıl alacak ve 452,37TL işlemiş faiz yönünden davacıların davalıya borçlu olmadığının tespitine, 443,61TL’nin ödeme tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline, 14,08TL fazla ödemeyle ilgili talebin reddine, tahsil edildiği hâlde tedbir nedeniyle icra dosyasında ödenmeyen paranın davacılara iadesine, şartları oluşmayan tazminat taleplerinin reddine karar verilmiştir.
 
 ## Yargıtay HGK 2022/233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768447900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin taşınmazındaki ağaçların kesilmesi ve çıkacak odunların alınması konusunda davalıyla anlaşma yapıldığını, kesim ve masraflar hariç müvekkiline bir miktar avans olarak ödemede bulunulduğunu, karşılığında da davalıya 25.12.2007 vade tarihli ve 17.000YTL bedelli senet verildiğini, davalıya 19.359YTL'lik odun teslimatı yapıldığını, ancak davalının yola indirilmiş odunları teslim almadığından bir kısmının kullanılamaz hâle geldiğini, bir kısmının ise çalındığını, dolayısıyla dava konusu bononun bedelsiz kaldığını ileri sürerek, müvekkilinin bu senetten dolayı davalıya borçlu olunmadığının tespitine ve senedin iptaline karar verilmesini talep etmiş; cevaba cevap dilekçesinde 04.04.2006 tarihli sözleşmedeki imzanın müvekkiline ait olmadığı yönünde beyanda bulunmuştur.
 
@@ -139,6 +151,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726588500)
+
 Davacı vekili 31.08.2006 tarihli dava dilekçesinde; müvekkili nezdinde hâlen sözleşmeli müdür yardımcısı olarak çalışan davalının üç yıllık yüksekokul mezunu olmasına rağmen hatalı intibak ile kendisine dört yıllık yüksekokul mezunu çalışanların hesaplama cetveline göre ödeme yapıldığını, davalının bu durumdan mağdur edilmemesi için maaşından kesinti yapılması yönünde Genel Müdürlüğün karar aldığını ancak davalının bu işleme itiraz ettiğini ve fazla yapılan ödemeleri iade etmediğini ileri sürerek 20.05.2002-14.07.2006 tarihleri arasında fazladan ödenen 7.617,42TL nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -155,6 +169,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729437600)
+
 Davacı vekili; davalının, müvekkilinin üçte bir hissedar olduğu taşınmazın bir kısmını almak istediğini, buna ilişkin olarak 31.08.1995 ve 15.03.1999 tarihli haricî satış sözleşmeleri imzaladıklarını, davalının daha sonra satış sözleşmesinden cayılması ihtimaline binaen cezaî şart düzenlemek amacıyla müvekkiline bir kağıt imzalattığını, akabinde ise senede dayalı olarak icra takibi başlattığını, davacının okuma yazma bilmemesinden faydalanılarak hile ile senet imzalatıldığını, bu durumun ödeme emrinin tebliği ile öğrenildiğini ileri sürerek senet ve icra takibi nedeniyle borçlu olmadığının tespitine, kötü niyetli icra takibi yapan davalıdan alacağın %40’ı oranında tazminatın tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -170,6 +186,8 @@ Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; eldeki davada TBK
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ile 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709859800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile... Peyzaj İnş.
 
@@ -189,6 +207,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan kar
 
 ## Yargıtay HGK 2021/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660716500)
+
 Davacı ... (Bakanlık) vekili dava dilekçesinde; Jandarma Dikimevi Müdürlüğü ve Lojistik Komutanlığı Destek Kıtaları Komutanlığı işçi ücretleri ile ilgili Ankara Defterdarlığı Jandarma Saymanlık Müdürlüğü tarafından yapılan inceleme sonucu, işçilere izne ayrılmadıkları hâlde izne ayrılmış gibi gösterilerek fazla ve yersiz izin ücreti ödendiği ve buna bağlı olarak da 2001-2003 yılları arasında Sosyal Güvenlik Kurumu adına 15.190,00TL tutarında yersiz prim kesintisi yapıldığı anlaşılarak bu ödemenin yasal faizi ile birlikte tahsili için Ankara 17.
 
 …
@@ -206,6 +226,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile, direnme kararının 61
 
 ## Yargıtay HGK 2020/913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638638500)
+
 Davacı vekili 18.08.2009 harç tarihli dava dilekçesinde; müvekkiline Bağ-Kur emeklisi olan müteveffa eşinden dolayı %75 oranında dul maaşı bağlandığını, son aylarda maaşından kesinti yapıldığı gibi, 510,00TL maaş almakta iken 5.611,00TL fazla ödeme yapıldığından bahisle her ay 125,00TL ek kesintiye gidildiğini, son üç ayda 250,00TL maaş ödendiğini, 1479 sayılı Kanun'un 45. maddesine göre %75 oranında bağlanan maaşın 5510 sayılı Kanun'un Geçici 1. maddesinin ikinci fıkrasında aynen devam edeceğinin hüküm altına alındığını, bu nedenle kesintilerin haksız ve kanuna aykırı olduğunu, aynı zamanda müktesep hak kuralını ihlal ettiğini ileri sürerek, dul maaşından yapılan kesintinin kaldırılarak kesintilerin iadesi ve almakta olduğu dul aylığının %75 oranında ödemeye devam edilmesi gerektiğinin tespitine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -222,6 +244,8 @@ Yerel mahkemenin “davacıya hakettiğinden fazla sosyal yardım zammı ve sosy
 
 ## Yargıtay HGK 2020/745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638235600)
+
 Davalı ...
 
 …
@@ -233,6 +257,8 @@ Mahkemece davacıların alacaklarının tasarruftan sonra doğmuş olduğu gerek
 Muvazaalı bir hukuki işlemden bahsedebilmek için; tarafların iradeleri ile beyanları arasında isteyerek yaratılmış bir uygunsuzluk, üçüncü kişileri aldatmak (muvazaa) niyeti, taraflar arasında gizli işlemi yaratan muvazaa sözleşmesi bulunmalıdır. Muvazaaya dayalı iptal davasının konusunu, borçlunun alacaklıları aleyhine malvarlığını azaltıcı nitelikte yaptığı her türlü işlem oluşturabilir. Eş söyleyişle icrai işlemler gibi ihmali işlemler de iptal davasına konu olabilir. Üçüncü kişileri zarara uğratmak kastıyla soyut bir borç kurgusu oluşturularak taşınmaz üzerinde kişisel hak şerhinin kurulması, ya da sırf üçüncü kişileri zarara uğratmak amacıyla şartları kalmamış bir kişisel hakkın ortadan kaldırılmaması da iptal davasına konu edilebilir.
 
 ## Yargıtay HGK 2018/464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403684300)
 
 (2) Dava, hileye dayalı olarak alındığı iddia edilen kambiyo senedinden dolayı borçlu bulunulmadığının tespiti istemine ilişkindir. Davacının iddiaları BK m. 28 (TBK.m. 36) de belirtilen hile olarak değerlendirilemez. Kambiyo senetlerine karşı borçlu bulunmadığının tespitinin yazılı delillerle ispatı gerekmektedir. Mahkemece, bu hususlar gözetilmeksizin yanlış değerlendirme sonucu yazılı şekilde karar verilmesi bozmayı gerektirmiştir..."
 

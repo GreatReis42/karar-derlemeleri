@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 21. HD 2009/3482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861561500)
+
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Mahkemece 16.000,00 TL manevi tazminatın davalılardan alınıp davacıya veril
 “1-16.000,00 TL manevi tazminatın kaza tarihi olan 23.10.2003 tarihinden itibaren işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen alınıp davacıya verilmesine, fazla istemin REDDİNE” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA …
 
 ## Yargıtay 19. HD 2009/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883035300)
 
 Davacı şirket, davalı ... şirketi tarafından takibe konulan çekten dolayı borçlu olmadığının tespitine karar verilmesini talep etmiş, davalı ... şirketi takip ve dava konusu çeki müşterisi ... Ltd.Şti’den factoring işlemi uyarınca aldığını savunmuştur.
 
@@ -52,6 +56,8 @@ Bu açıklama ışığında şu sonuca ulaşılması gerekir. Keşideci ciranta 
 
 ## Yargıtay 14. HD 2009/457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851279100)
+
 Mahkemece ipotek bedeli olan 1.105.040 TL icra dosyasına ödendiğinden, ipotek şerhinin terkinine karar verilmiştir.
 
 …
@@ -63,6 +69,8 @@ edilemez. Diğer taraftan, davacı ihtarname göndererek davalıyı temerrüde d
 SONUÇ: Temyiz olunan karar yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2008/1263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847295000)
 
 Mahkemece davacıların mülkiyet aktarımı istemlerinin reddine, tazminat isteminin kısmen kabulü ile 3.638.80 YTL.nin faizi ile birlikte davalılardan alınarak davacılara verilmesine karar verilmiştir.
 
@@ -76,6 +84,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalı ... mirasçıları ve 
 
 ## Yargıtay 21. HD 2007/19896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79025900)
+
 Mahkemece davacının maddi tazminat isteminin feragat nedeniyle reddine, manevi tazminat isteminin ise kısmen kabulüne karar verilmiş ve bu karar davalılar tarafından süresinde temyiz edilmiştir.
 
 Birçok Yargıtay kararında vurgulandığı üzere; alacaklının alacak hakkından vazgeçmesini ve bu suretle borçlunun borçtan kurtulmasını kapsayan akde "ibra" denir. İbranamenin kural olarak işçiye yapılmış olan ödeme ile sınırlı olmak üzere bağlayıcılığı asıldır. Maddi tazminata ilişkin kısmi davadan feragat edildiği, maluliyet ile kusurun aidiyet ve oranları uyuşmazlık konusu değildir. Uyuşmazlık Gölcük 2.noterliğinin10.05.2002 günlü vekaletnamesi ile davacının verdiği yetkiye dayanılarak davacı adına H.B. tarafından imzalanan 13.05.2002 tarihli ibranamenin geçerli olup olmadığı giderek davacının bu ibranamenin düzenlenmesinden sonra manevi tazminat isteminde bulunmasının mümkün olup olmadığı noktasında toplanmaktadır.
@@ -86,6 +96,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 2. HD 2007/5714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77395600)
+
 Mirasbırakanın bu tasarrufu 743 Sayılı Yasanın 603/2 maddesi anlamında cihaz, tesis, borçtan kurtulma ve benzeri bir tasarruf amacı ile yapılmadığı anlaşılmaktadır. Taşınmaz bir evdir. Davacı ve mirasbırakan bu evdeki paylarını davalıya bağışlamışlardır. Diğer bir ifade ile bu bağış 603/1 maddesi anlamında bir tasarruftur. Bu tasarrufun iadeye tabi tutulabilmesi için , miras payına mahsuben verildiğini isbat etme yükü davacıya aittir.
 
 …
@@ -93,6 +105,8 @@ Mirasbırakanın bu tasarrufu 743 Sayılı Yasanın 603/2 maddesi anlamında cih
 SONUÇ: Temyiz edilen hükmün 1. ve 2. bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2006/20359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65339200)
 
 İİK'nun 68/son maddesinde "itirazın muvakkaten kaldırılması talebinin kabulü halinde borçlu, bu talebin reddi halinde ise alacaklı diğer tarafın talebi üzerine %40'tan aşağı olmamak üzere tazminata mahkum edilir. Borçlu, borçtan kurtulma, menfi tespit veya istirdat davası açarsa yahut alacaklı genel mahkemede dava açarsa hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur..." düzenlemesi yeralmaktadır. Somut olayda, borçlu sulh hukuk mahkemesinde alacağın tahsili ve tazminatın kaldırılmasına ilişkin dava açmış olduğundan tazminatın tahsiline ilişkin takibin ertelenmesine karar vermek gerekirken işlemden kaldırılması yönünde karar verilmesi isabetsiz ve hükmün bu nedenle bozulası gerekir ise de, yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
 
@@ -204,6 +218,8 @@ Konkordato talep eden vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhake
 
 ## Sakarya BAM 5. HD 2026/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207044400)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -250,6 +266,8 @@ Bu yaptırım, sözleşmede kararlaştırılan ceza koşulunun ödenmesidir. Bu 
 
 ## Sakarya BAM 3. HD 2026/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203724800)
+
 Davalı ... cevap dilekçesinde; dava konusu kazanın Giresun ilinde gerçekleştiğini, kendisinin adresininde Darıca Gebze Kocaeli olduğunu, bu nedenle Gebze mahkemelerinin yetkili olduğunu, dava konusu kazaya ilişkin tutulan tutanağın taraflı ve yanlış olarak düzenlendiğini, yolun tek şeritli ve geliş gidişli olduğunu, yolunu ortalamadığını ve karşı yönden gelen aracın yoluna da girmediğini, aksine davacının virajı geniş alarak kendisinin yoluna girdiğini, davanın görev ve yetki yönünden reddine ve esas açısından da haksız açılan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -293,6 +311,8 @@ Davalı vekili cevap dilekçesinde özetle; davacı tarafından başvuru şartla
 İhbar olunan vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 4. HD 2026/176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195627600)
 
 Davacı vekili dava dilekçesinde: Müvekkili ile davalı arasındaki ticari ilişki nedeniyle fatura düzenlendiğini ve bedelinin fatura kesim tarihinde ödenmesi gerekirken ödenmediğini, 42.434,00 TL asıl alacak ve 920,00 TL işlemiş faiz olmak üzere toplamda 43.354,00 TL'nin tahsili amacıyla Diyarbakır İcra Müdürlüğünün 2021/118214 Esas sayılı dosyası üzerinden başlatılan icra takibinin davalının haksız itirazı üzerine durduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak ve dava değerini 1.000,00 TL göstererek itirazın iptali ve takibin devamı ile davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına hükmedilmesini istemiş, UYAP üzerinden gönderdiği 26.05.2022 havale tarihli dilekçe ile talep sonucunu ıslah ettiğini ileri sürerek 43.354,00 TL'nın davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 

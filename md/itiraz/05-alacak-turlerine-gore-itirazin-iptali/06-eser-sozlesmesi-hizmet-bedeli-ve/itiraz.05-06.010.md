@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 46. HD 2025/574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134896200)
+
 Dosya mündericatında yer alan, Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı takip icra takip dosyasının incelenmesinde, davacı- alacaklı yanca davalı- borçlu hakkında toplam 307.558,91-TL alacağın tahsili amacıyla ilamsız icra takibi başlatıldığı ve davalı- borçlu yanca yasal süresi içerisinde itiraz edildiğinden takibin durdurulmasına karar verildiği, akabinde de davacı- alacaklı yanca yasal hak düşürücü süre içerisinde İstinaf incelemesine konu eldeki iş bu itirazın iptali davasının açıldığı anlaşılmıştır.Dava; taraflar arasında akdedilen yapı denetim hizmet sözleşmesi nedeniyle ödenmediği iddia edilen hizmet bedelinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ile takibin devamı ve icra inkar tazminatı istemine ilişkindir.4708 sayılı Yapı Denetimi Hakkında Kanun'un 2 nci maddesinde; "Bu Kanun kapsamına giren her türlü yapı; Bakanlıktan aldığı izin belgesi ile çalışan ve münhasıran yapı denetimi ile uğraşan tüzel kişiliğe sahip yapı denetim kuruluşlarının denetimine tabidir. Yapı denetim hizmeti; yapı denetim kuruluşu ile yapı sahibi veya vekili arasında akdedilen hizmet sözleşmesi hükümlerine göre yürütülür.
 Yapı sahibi, yapım işi için anlaşma yaptığı yapı müteahhidini vekil tayin edemez." hükümleri getirilmiştir.Aynı Kanun'un 5 inci maddesinde; yapı denetimi hizmet sözleşmelerinin yapı sahibi ile yapı denetim kuruluşu arasında akdedileceği belirtilmiştir.
 
@@ -29,6 +31,8 @@ Yapı Denetimi Uygulama Yönetmeliğinin "Tanımlar" başlıklı 3 üncü maddes
 (5) Tamamlanan yapı, yapı kullanma izni belgesi düzenlenmeksizin kullanıma açılamaz. (6) Yapı kullanma izni belgesi alınmış bir yapıda, ruhsat düzenlenmeksizin değişiklik yapılamaz. İşin fiziki olarak bittiğini gösteren iş bitirme tutanağının ilgili idarece onaylanmasından sonra yapılacak olan değişikliklerden yapı sahibi sorumludur." şeklinde düzenlenmiştir.Tüm bu açıklamalar kapsamında somut olay incelendiğinde ise; davanın, taraflar arasında akdedilen yapı denetim hizmet sözleşmesi nedeniyle ödenmediği iddia edilen hizmet bedelinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ile takibin devamı ve icra inkar tazminatı istemine ilişkin olduğu, yerel mahkemece alınan ve Dairemizce de iştirak edilen teknik bilirkişi raporunda; "...Yapılan teknik inceleme sonucunda; Büyükçekmece ...
 
 ## İstanbul BAM 15. HD 2025/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148052300)
 
 Esas sayılı icra dosyasına yönelik borçlu davalı tarafından yapılan itirazın iptaline, alacağın likit olması nedeniyle davalı aleyhine hükmolunan asıl alacağın %20'si (11.267,00-TL) oranında icra inkar tazminatının davalıdan tahsiline karar verilmiştir.Davalı vekili istinaf dilekçesi ile; gerekçeli kararda atıf yapılan 02.02.2021 tarihli bilirkişi raporunda yer alan hususların hükme mesnet teşkil edemeyeceğini, davacının bir önce talimat ile alınan bilirkişi raporu ile davalı kayıtlarının incelenmesi sonucu alınan bilirkişi raporuna itiraz etmediğini, yeni rapor alınması için de kendisine verilen kesin sürede de bilirkişi ücretini yatırmadığını, bilirkişi ücretinin 2 haftalık kesin sürede yatırması gerektiği aksi halde, bilirkişi deliline dayanmaktan vazgeçmiş sayılacağının davacı vekiline bildirildiği, davacının tamamlamadığı işlerin için anlaştıkları 3. kişinin davalı şirkete yapılması gereken işler ile ilgili olarak hazırladığı raporu davacı şirke e mail kanalıyla ile gönderdiklerini, davacı şirketin ise gönderilen bu rapora “yorumumuz bulunmamaktadır.” şeklinde dönüş yaptığını, davalı şirket kayıtları bilirkişi tarafından incelenmiş olup, takip tarihi olan 09.07.2019 tarihi
 itibari ile davalı şirketin, davacıya herhangi bir borcunun bulunmadığının tespit edildiğini, davacının, kendisine gönderilen iade faturasını, taraflar arasındaki yazışmalara rağmen kayıtlarına işlemediğini, davacının ticaret sicil adresinde fiilen olmadığının açık olduğunu, bu hususun hem gönderilen iade faturasının iade edilmesi, ihtarnamenin tebliğ edilememesi, hem de bilirkişi tarafından habersiz olarak adrese gidildiğinde ilgili adreste bulunmadıklarını tespit etmesi ile ispatlandığını, belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur. Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davalı yan yüklenici, davalı ise iş sahibidir.Taraflar arasında eser sözleşmesi ilişkisi bulunmaktadır.
@@ -38,6 +42,8 @@ Kişiye yaptırıp, düzelttiğini, eksik işlerin bedelini hesaplayarak davacı
 Hukuk Dairesinin 2007/2400 Esas, 2007/7281 Karar sayılı 09/07/2007 tarihli emsal içtihadı) davalı tarafça borcu bulunmadığı hususunda ispata yarar delil ibraz etmesi gerektiği, ispat yükünün davalı tarafta olduğu, taraf defterleri arasındaki farkın davalı şirket tarafından düzenlenen 14/05/2019 tarihli A seri ... seri numaralı 56.333,00 TL "fiyat farkı" açıklamalı iade faturasından kaynaklandığı, söz konusu iade faturasının davacı defterlerinde kayıtlı olmadığı ve davalı tarafın iade faturasının tebliğ edildiğini ispatlayamadığı, davalı tarafça eksik işlerin başka firmaya yaptırıldığı ve buna ilişkin faturaların sunulduğunu belirtmişse de söz konusu faturaların davalı tarafça iddia edilen eksikliklerin başka firma tarafından giderildiğine ilişkin ispata yarar delil niteliğinde olmadığı, ayrıca davalı tarafça ayıp ihbarının yapılmadığı gerekçesi ile davanın kabulüne karar verilmiştir.
 
 ## İstanbul BAM 53. HD 2025/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156225500)
 
 Asıl ve birleşen davada davacı yüklenici, asıl ve birleşen davada davalı iş sahibidir.Asıl davada davacı yüklenici, mekanik tesisat işleri yapım işini konu alan yazılı eser sözleşmesi ilişkisinden kaynaklanan bakiye iş bedeli alacağının tahsili için yapılan takibe vaki itirazın iptalini; birleşen davasında ise, sözleşme gereği kesilen nakdi teminat kesintisinin iadesi talebi ile yapılan icra takibine vaki itirazın iptali istenmiştir. Asıl davaya ilişkin istinaf itirazlarının incelenmesinde;
 Asıl davadaki uyuşmazlık; işin eksik ve ayıplı yapılıp yapılmadığı, eksik ve ayıplı yapılmış ise bunların bedeli ile ayıplı işler bakımından süresinde ayıp ihbarının yapılıp yapılmadığına ilişkindir.Bilirkişi raporunda, projeye konu yapıda yangın söndürme tüplerinin bulunmadığı ve kimyasal yıkamanın yapılmadığı tespit edilmiş ise de, iki bloktaki kazan dairesi ısıtma hatlarının ters bağlanması ve ısıtma gideri zararıyla ilgili davalı iddiaları usulünce incelenip değerlendirilmemiştir.Bu durumda, mahkemece öncelikle davalı tarafından ileri sürülen bu iddialar ilgili bilirkişi incelemesi yaptırılarak eksik ve ayıplı işler ayrı ayrı tespit edilip, ayıplı işler bakımından ayıbın niteliğine (açık ayıp - gizli ayıp) göre TBK m 474,477 hükümlerine uygun süresinde ayıp ihbarında bulunulup bulunulmadığı belirlenip, süresinde ihbarda bulunulmayan ayıplar yönünden davanın reddine karar verilmesi gerekir.Mahkemece bu yol ve yönteme uygun bir inceleme yapılmadan süresinde ayıp ihbarı yapılmadığı yönündeki gerekçesi doğru olmamıştır.Birleşen dava yönünden yapılan istinaf incelemesinde ise;Davacı yüklenici i̇şi tamamlayarak teslim ettiği halde teminat kesintisinin iade edilmediğini iddia etmiş;
@@ -49,6 +55,8 @@ Bunun için bu çerçevede uzman bilirkişi heyetinden rapor alınarak asıl dav
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının KABULÜNE,2-BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ'nin 08/07/2021 tarih, 2018/990 Esas, 2021/706 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137562900)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın kısmen kabulü ile, davalının ... sayılı dosyasında takibe itirazının kısmen iptali ile takibin 64.545,49 TL. Alacak üzerinden devamına, fazlaya ilişkin istemin reddine, alacağa takip tarihinden itibaren (taleple bağlı kalınarak) değişen oranlarda reeskont faizi yürütülmesine,Alacak likit olduğundan alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak, davacıya verilmesine, " karar verilmiştir.
 
@@ -64,6 +72,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istina
 
 ## İstanbul BAM 43. HD 2025/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142509000)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Toplanan deliller ve tüm dosya kapsamına göre; taraflar arasında mevcut ve inkar edilmeyen satış sözleşmesine göre 2500 adet ateş ölçerin davalı tarafından davacıya satıldığı, bedelinin de davalı şirket tarafından tahsil edildiği, 300 adet ateş ölçerin davacı tarafından davalıya ait iş yerinde teslim edildiği, iş bu hususun Bakırköy ... Noterliğinin 10/06/2020 tarih ... yevmiye numaralı ihtarname içeriğinden anlaşıldığı; davalı tarafın, 2200 adet ateş ölçeri teslim etmeye hazır olduğunu icra takibinden önce davacı adına düzenlediği Üsküdar ...
 
 …
@@ -77,6 +87,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin ek
 
 ## İstanbul BAM 53. HD 2025/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152081500)
+
 Davacı-karşı davalı yüklenici, davalı-karşı davacı iş sahibidir.Asıl dava, bakiye 37.117,02 TL iş bedeli alacağının tahsili için başlatılan icra takibine yapılan itirazın iptali talebine ilişkindir.Karşı dava, yapılan pergolanın rüzgarın etkisiyle çatırdamaya ve kırılmaya başladığı, davacı tarafından iki defa tadilat yapılmasına rağmen bir sonraki rüzgarda aynı sıkıntıların yaşandığı ve davacı şirkete onarım talebi iletmek için bir daha ulaşılamadığı, ciddi derecede tehlikeye neden olan bu eksik montaj ve/veya kalitesiz malzeme kullanımı nedeniyle taraflar arasındaki sözleşmenin zımnen kalktığının kabul edilmesi ve yapılan peşin ödemenin de iade edilmesi gerektiği iddiasıyla, peşin ödenen 25.500,00 TL'nin iadesi talebine ilişkindir.Taraflar arasında, davalı-karşı davacının Şile'deki villasına pergola/tente işinin davacı-karşı davalı yüklenici tarafından yapılmasına ilişkin sözlü bir akit bulunduğu, bu sözleşmeye konu pergolanın davacı tarafça yapılıp davalıya teslim edildiği, iş bedeli ve yapılan ödeme hususlarında bir uyuşmazlık bulunmamaktadır.Uyuşmazlık, davacı-karşı davalının bakiye iş bedelini talep edip edemeyeceği, işin ayıplı olup olmadığı, ayıplı ise davalı-karşı davacının
 bu ayıp nedeniyle iş bedelini ödemekten imtina edip edemeyeceği ve daha önce yaptığını iddia ettiği kısmi ödemenin iadesini talep edip edemeyeceği hususlarına ilişkindir.Eser sözleşmesinde yüklenici esas itibariyle bir eser meydana getirmeyi, bir bütün oluşturan çalışma ürünü bir sonuç ortaya koyup, bunu teslim etmeyi borçlanır. İşin uzmanı sayılan yüklenici, yapımını yüklendiği işi, özen borcu gereği olarak fen ve sanat kurallarına, sözleşme hükümlerine, kendisine duyulan güvene ve beklenen amaca uygun şekilde yapmakla ödevlidir. (TBK md. 471/1) Eserin, sözleşmede kararlaştırılan niteliklerine ya da iş sahibinin beklediği amaca uygun olmaması veya lüzumlu bazı vasıflardan bir ya da birkaçının bulunmaması halinde, ayıplı ifa edildiğinin kabulü gerekir. Eğer, eserin işsahibinin istediği şekilde gerçekleştirilmesi mümkün değilse, yüklenicinin bu konuda öncelikle işsahibini uyarma yükümlülüğü bulunmaktadır.
 
@@ -85,6 +97,8 @@ bu ayıp nedeniyle iş bedelini ödemekten imtina edip edemeyeceği ve daha önc
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)1- Davalı-karşı davacı vekilinin her iki davaya da yönelik olan istinaf talebinin KABULÜNE,2-İSTANBUL ANADOLU 9. ASLİYE TİCARET MAHKEMESİ'nin 16/03/2021 tarih ve 2016/383 Esas, 2021/230 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2025/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152429100)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Asıl dava, taraflar arasındaki "Türbe Restorasyonuna" ilişkin 18/05/2018 tarihli sözleşmeye dayalı olarak bakiye 106.000,00 TL iş bedeli ve 2.954,93 TL işlemiş faiz alacağı olmak üzere toplam 108.954,93 TL'nin davalı yükleniciden (iş sahibinden) tahsili için Bakırköy ... İcra Müdürlüğü’nün ... esas sayılı dosyası üzerinden başlatılan icra takibine yapılan itirazın iptali ve icra inkar tazminatı talebine ilişkindir.Birleşen dava, aynı sözleşmeye konu işin süresinde bitirilip teslim edilemediği, 488 gün gecikmeli olarak bitirilebildiği iddiasıyla, bu geç teslimden kaynaklanan zararın tespiti ve bu kapsamda şimdilik 100,00 TL tazminatın davalı taşerondan (yükleniciden) tahsili talebine ilişkin olup, dava dilekçesinde zarar kalemleri olarak;
 1-)144.000,00-TL'lik teminat mektubunun İBB bünyesinde bekletilmesi dönemi maliyeti, 2-)yine bu teminat mektubunun ticari faaliyet kazancından mahrum bırakılma bedeli, 3-)207.423,98-TL'lik kaynağın ikmali için işletme ihtiyaç kredisine ödenen faiz tutarı, 4-)mali kaynağın değer kaybı olarak belirtilmiştir.Mahkemece, taraflar arasındaki 18/05/2018 tarihli taşeron sözleşmesinin 4.maddesinde sözleşme bedeli 531.008,30 TL olarak kararlaştırılmış olup, yine sözleşmenin 5. maddesindeki ödeme planına göre; iş başlangıcında 200.000,00 TL, 31.08.2018 vadeli çek ile 75.000,00 TL, 30.09.2018 vadeli çek ile 75.000,00 TL, 31.10.2018 vadeli çek ile 75.000,00 TL, 31.10.2018 tarihinde kalan tutar için de 31.12.2018 vadeli çek verileceğinin kararlaştırıldığı, davacı tarafından ödenen toplam 424.994,70 TL'lik kısma karşılık olarak 30/06/2018 ve 19/07/2018 tarihli 2 adet fatura düzenlenmiş, icra takibi talebine konu edilen bakiye 106.000,00 TL alacağa ilişkin bir fatura düzenlenmemiş ise de bu durumun davacının bakiye alacağını tahsil talebine engel olmadığı, davalı her ne kadar cevap dilekçesi ile sözleşmenin 4.
@@ -95,6 +109,8 @@ korunduğu, işin kesin kabule engel eksik, kusur ve arızalarının bulunmadı�
 olmak üzere toplam 108.954,93 TL yönünden davalının Bakırköy ...
 
 ## Ankara BAM 31. HD 2025/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145747900)
 
 Davalı yanın, usulüne uygun yapılan tebligata rağmen cevap dilekçesi sunmadığı görülmüştür.
 
@@ -115,6 +131,8 @@ Asliye Ticaret Mahkemesinin 2019/468 Esas sayılı dosyası üzerinden 50.915,76
 hükmedildiği, davacının başkaca alacağının bulunmadığı tespitine yer verildiği ve mahkemenin bu kabulüne karşı da davacının yasa yoluna başvurmadığı anlaşıldığından davacının eldeki davaya konu ettiği alacağın kesinleşen bir başka mahkeme hükmü ile bulunmadığı anlaşıldığından mahkemece davanın, aynı taraflar arasında, aynı konuda ve aynı sebeplere dayalı olarak açıldığı ve yargılama sırasında Ankara 12. Asliye Ticaret Mahkemesinin 2019/468 Esas sayılı dava dosyasının kesinleştiği anlaşıldığından kesin hüküm dava şartı yokluğu nedeniyle usulden reddine karar verilmesi gerekirken kesin hüküm dava şartı gözetilmeden yargılamaya devamla ve yargılamanın esasına girilerek davanın kısmen kabulüne karar verilmiş olması sebebi ile davalı vekilinin istinaf başvurusu dairemizce haklı görülmüş ve kabulüne karar verilmesi gerekmiş, aynı sebeplerle de davacı vekilinin istinaf başvurusunun da esastan reddine karar verilmesi gerekmiştir.
 
 ## Ankara BAM 27. HD 2025/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131521600)
 
 Davacı vekili: Taraflar arasında 19/08/2013 günlü ... Regülatörleri ve HES’ler Kati ve Uygulama Proje Yapımı Sözleşmesinin imzalandığını, sözleşme bedeli olarak 250.000,00 USD + KDV olup buna göre KDV dahil toplam bedelin 295.000,00 USD olarak belirlendiğini, davalı şirket tarafından 256.000,00 USD ödeme yapıldığını, bakiye 39.000,00 USD bedel ödenmediğinden Ankara 9. Noterliği'nin 02/11/2018 gün ve 19512 yevmiye nolu ihtarnamenin gönderilerek ödeme yapılmasının istenildiğini, ancak ödeme yapılmadığından alacağın tahsili için Ankara 2.
 

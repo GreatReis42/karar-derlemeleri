@@ -50,6 +50,8 @@ Açıklanan nedenlerle, tarafların istinaf başvurusunun kabulüne, HMK 353/1-a
 
 ## İstanbul BAM 4. HD 2026/1856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203719000)
+
 Davacı vekili dava dilekçesinde; 09/08/2022 tarihinde ... Mah. ....... Bulvarı-.......Caddesi ......./İSTANBUL adresinde, davalı şirket tarafından yürütülen çalışmalar esnasında, "..." işi kapsamında yapılan çalışmalar esnasında müvekkiline ait .........atıksu hattına zarar verildiği teknik personeller tarafından tespit edildiğini, abonelere kesintisiz hizmet sağlayabilmek amacıyla bahse konu firmanın atıksu şebeke borusuna vermiş olduğu hasarın tazmini için ...... no lu müracaat hesap kartı ile davalı aleyhine borç tahakkuk ettirildiğini, hasar bedelinin tahsili talebiyle Küçükçekmece İcra Müdürlüğü ...
 
 …
@@ -93,6 +95,8 @@ Bakırköy 4. Asliye Ticaret Mahkemesince,"...dava, Borçlar Kanununda düzenlen
 Açıklanan kanun hükümleri doğrultusunda, somut olay değerlendirildiğinde, açılan davada davanın niteliği dikkate alındığında mutlak ticari davalardan olmadığı, nispi ticari dava olabilmesi için ise, her iki tarafın da tacir olması ve uyuşmazlığın her iki tarafın da ticari işletmesinden kaynaklanması gerektiği, somut olayda ise, davalının tacir olmadığı ve herhangi bir ticari işletmesi de bulunmadığı, davalıya ait haksız fiile neden olduğu iddia olunan aracın kullanım amacının hususi nitelikte olduğu, bu nedenlerle davanın nispi ticari dava da olmadığı, netice itibariyle açılan davada davaya Asliye Hukuk Mahkemeleri tarafından bakılması gerektiği anlaşılmakla, Mahkememizin görevsizliği ile davanın usulden reddine, görevli mahkemenin Bakırköy Asliye Hukuk Mahkemesi olduğuna, Bakırköy 10. Asliye Hukuk Mahkemesi ile Mahkememiz arasında olumsuz görev uyuşmazlığı çıktığından, kararın istinaf edilmeden kesinleşmesi halinde dosyanın merci tayini için İstanbul Bölge Adliyesi Mahkemesi ilgili hukuk dairesine gönderilmesine karar verilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Adana BAM 3. HD 2026/1746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209475300)
 
 Davalı vekilinin cevap dilekçesinden özetle; Davalı şirkete araç park halinde iken davacı şirkete ait aracın arkadan çarpması sonucunda yaralanmalı ve maddi hasarlı trafik kazası meydana geldiğini, daha eksper raporu çıkmadan davacı şirketin yapmış olduğu ödemeyi rücu etmek amacı ile 13/06/2023 tarihli 47.301,31TL fatura kestiğini, davalı şirketin bu fatura bedelini davacı şirkete gönderdiğini, davacının bu bedeli iade ettiğini, bu sırada 69.991,30TL lik icra takibi başlattıklarını, icra takibine davalı şirketin itiraz ettiğini itirazdan itibaren bir yıllık süre geçtikten sonra bu davanın açıldığını belirterek davanın reddine karar verilmesini talep etmiştir.
 

@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2023/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851299600)
+
 Davada kaçak elektrik kullanımına ilişkin fatura bedelinin tahsiline yönelik takibe vaki itirazın iptali ve icra inkar tazminatı ile tedbir - ihtiyati haciz kararı verilmesi talep edilmiştir. İİK'nun İhtiyati haciz şartları başlıklı 257.maddesinde ; " Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. Vadesi gelmemiş borçtan dolayı yalnız aşağıdaki hallerde ihtiyati haciz istenebilir: 1-Borçlunun muayyen yerleşim yeri yoksa2-Borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlâl eden hileli işlemlerde bulunursa Bu suretle ihtiyati haciz konulursa borç yalnız borçlu hakkında muacceliyet kesbeder." hükmüne yer verilmiştir. Yargıtay 23.Hukuk Dairesi Başkanlığının 2016/5783 E. 2016/4664 K.sayılı kararında "Talep ihtiyati haciz istemine ilişkindir.
 İİK'nun 257 vd. maddeleri gereğince para borcu alacaklısı rehinle temin edilmemiş bir alacağı için borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz malları ile alacaklarını haczettirebilir. İhtiyati haciz kararı verilebilmesi için tam ispat gerekmemekte olup, mahkemenin alacağın ve ihtiyati haciz sebeplerinin varlığına kanaat getirmesi yeterlidir (İİK'nun 258/1- gerçeğe benzerlik karinesi). Somut olayda, talep eden alacağının dayanağı olarak tek taraflı olarak düzenlediği sözleşmeye dayalı faturayı göstermiştir. Bu durumda, mahkemeye alacağın varlığına kanaat getirilecek yeterli delil sunulmadığından, ihtiyati haciz kararının koşulları mevcut değildir. Mahkemece, itirazın kabulü yerine yazılı şekilde reddi yerinde olmamış, bozmayı gerektirmiştir" hususları vurgulanmıştır. İhtiyati hacze konu alacak tek taraflı olarak düzenlenen tutanağa dayalı faturadan kaynaklanmaktadır. Alacağın varlığını " yaklaşık ispat"a elverişli başkaca delil sunulmamış olup uyuşmazlık konusu yargılamaya muhtaçtır. Dosyanın bulunduğu aşama itibariyle İİK 257. madde gereği ihtiyati haciz şartlarının oluşmadığı kanaatine varılmıştır.
 
 ## Adana BAM 15. HD 2023/67 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939576600)
 
 Davacı vekili her ne kadar icra inkar tazminatı talebinde bulunmuş ise de davalının eyleminin haksız fiil niteliğinde olması ve bu nedenle alacağın likit olmaması nedeniyle taznimat talebinin reddine, yönelik olarak;
 
@@ -36,16 +40,22 @@ Kaçak ve usulsüz elektrik enerjisi tüketim yönetmeliğine göre yapılan hes
 
 ## İstanbul BAM 3. HD 2022/3209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839483500)
+
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir. Takip dosyasının tetkikinde ;davacı tarafından davalı abone hakkında cezai şart fatura- sından kaynaklanan 134.600,00 TL asıl alacak + 4.867,73 TL takip öncesi işlemiş faiz alacağından ibaret toplam 139.467,73 TL alacağın tahsili talebiyle MTS üzerinden takibe girişildiği, itiraz üze- rine takip durduğundan itirazın iptali talebiyle eldeki davanın açıldığı anlaşılmaktadır. Abonelik Sözleşmesinden Kaynaklanan Para Alacaklarına İlişkin Takibin Başlatılması Usulü Hakkındaki 7155 Sayılı Kanun; "AMAÇ "başlıklı 1. maddesinde; "Bu Kanunun amacı; abonelik sözleşmelerinden ve bu sözleşmelerin ifası amacıyla tüketiciye sunulup bedeli faturaya yansıtılan mal veya hizmetten kaynaklanan para alacaklarına ilişkin haciz yoluyla ilamsız icra takiplerinin, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) bünyesinde oluşturulan Merkezî Takip Sistemi üzerinden başlatılmasına ve haciz aşamasına kadar yürütülmesine ilişkin usul ve esasları düzenlemektir. " KAPSAM" başlıklı 2. maddesinde:
 "(1)Bu kanun 07/11/2013 tarihli ve 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunda ve diğer mevzuatta düzenlenen abonelik sözleşmeleri ile bu sözleşmelerin ifası amacıyla tüketiciye sunulup bedeli faturaya yansıtılan mal ve hizmetten kaynaklanan ve avukatla takip edilen para alacaklarına ilişkin icra takiplerini kapsar. (2) Birinci fıkradaki icra takipleri ancak bu kanunda belirlenen yöntemle başlatıla- bilir. Aksi halde icra dairesi takip talebini reddeder." hükmüne yer verilmiştir. Bu yasal düzenleme ile yasa kapsamındaki icra takiplerinin, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) bünyesinde oluşturulan Merkezi Takip Sistemi üzerinden başlatılması ve haciz aşamasına kadar yürütülmesinin amaçlandığı, kapsamının abonelik sözleşmeleri ile bu sözleşmeler kapsamında tüketiciye sunulan mal ve hizmet faturalarından kaynaklanan para alacakları olduğu anla- şılmaktadır.
 
 ## İstanbul BAM 3. HD 2022/3053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835629100)
 
 Asliye Ticaret Mah.'nin 2020/993 E. sayılı menfi tespit davasında tanzim ettirilen bilirkişi raporunda;
 “müvekkilinin 42.433,52-TL'lık faturanın 41.315,30-TL kısmından sorumlu olmadığı, 74.520,41-TL'lık faturadan sorumlu olduğu başka bir söylemle, kaçak elektrik bedeli olarak tahakkuk ettirilen 116.953,93-TL'nın 75.638,63-TL kısmından sorumlu olmasına karşılık, 41.315,30-TL kısmından ise sorumlu olmadığı” yönünde tespit bildirilmiş olduğu, bilirkişi raporunun hükme esas ve dayanak alındığı mezkür menfi tespit davasında, işbu itirazın iptali davasından önce tesis edilen 12.11.2021 tarihli hüküm ile borçlu olunan ve olunmayan miktarların tesbit edildiğini, sözkonusu hükme göre bile, müvekkilinin takibe konu yapılan kaçak elektrik bedelinin (asıl alacağın) 41.315,30-TL kısmı yönünden takip ve dava tarihi itibariyle haklı olup bu haklılık durumuna göre, vekâlet ücreti ve yargılama giderine karar verilesi gerekirken, bu husus da göz ardı edilerek, davada, müvekkilinin tamamen haksız, davacı ise tamamen haklıymış gibi müvekkil aleyhine yargılama gideri/vekâlet ücreti takdir edilmiş olmasının hukuka aykırı olduğu ileri sürülmüştür.HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava, itirazın iptali talebine ilişkindir.Yargılama
 sırasında dava konusu borcun davalı tarafından davacı şirkete haricen ödenmiş olduğu, İstanbul ...İcra Müdürlüğünün ... sayılı icra dosyasının haricen tahsil nedeniyle infaz olduğu dikkate alınarak dava konusuz kaldığı gerekçesiyle , davanın esası hakkında karar verilmesine yer olmadığına karar verilmiştir. HMK'nun 331/1 maddesinde "Davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder" düzenlemesi benimsenmiştir. Bu yasal düzenlemeye göre, davanın açılmasına davalı tarafın sebep olup olmadığına, davacı tarafın dava açıldığı tarih itibariyle haklı olup olmadığına göre, yargılama giderlerinin hüküm altına alınması gerekmektedir.
 
 ## İstanbul BAM 3. HD 2022/2606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812145000)
 
 05/03/2021 tarihli bilirkişi raporunun sonuç kısmında herhangi bir karar belirtilmedi- ğinden 09/08/2021 tarihli raporun alındığını, söz konusu raporda "müvekkil tarafından dağıtım siste- mine herhangi bir şekilde müdahale edilmediği, sayaçtan geçirmeksizin elektrik enerjisi tüketilme- diği veya sayaçlara veya ölçü sistemine müdahale ederek, tüketimin doğru tespit edilmesini engel- lemek suretiyle, eksik veya hatalı ölçüm yapılması veya hiç ölçülmeden veya yasal şekilde tesis edil- memiş sayaçtan geçirilerek, mevzuata aykırı bir şekilde elektrik enerjisi tüketilmediği, davacı tarafı zarara uğratacak hiçbir müdahalenin yapılmadığı" belirtilmesine rağmen yine de rapora itiraz ettiklerini, mahkemece itirazları dikkate alınmaksızın ikinci rapor doğrultusunda karar verildiğini, Davacının suç işleme kastının bulunmadığını, bilerek ve isteyerek bu davranışta bulunmadığını, atılı suçlamaları kesinlikle kabul anlamına gelmemekle birlikte, kaçak elektrik kullanmak gibi bir gayesi olsa idi sayaca bir şekilde müdahale ederek bu davranışı gerçekleştireceğini, bilirkişi raporunda da beyan edildiği gibi sayaca herhangi bir müdahale olmadığını beyanla kararın kaldı- rılmasını talep etmiştir.
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir. Dosya içeriğine göre; Davalının "... Mahallesi ... Sokak No:... ... Otel Pendik/İstanbul" adre- sindeki işyerinde ... elemanları tarafından; - 14/01/2019 tarihinde yapılan kontrollerde, "Perakende Satış Sözleşmesi olmaksızın elektrik tüketimi yapıldığı" tespit edilmekle ... seri numaralı Kaçak Elektrik Tüketimi Tespit Tutanağı tutulduğu ve bu tutanağa “Kesilen Enerjiyi Açık Kullandığından Evrak Düzenlendi" şerhi düşüldüğü ve ... nolu mühürle mühürlendiği ,sayaç okuma endeksi olarak T1:16693, T2:8918, T3:15270 ve Demand 12,296 olarak şerh altına alındığı, …
@@ -56,15 +66,21 @@ Dosya içeriğine göre sabit olan "perakende satış sözleşmesi olmaksızın 
 
 ## İstanbul BAM 3. HD 2022/2568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812143700)
+
 İcra Müdürlüğü’nün ... sayılı dosyası ile 234.264,85 TL Asıl alacak 2.514,44 TL faiz olmak üzere toplam 236.779,29 TL üzerinden takip yapıldığı, takip dayanağı olarak “Elektrik tüketim bedeli fatura ve cari hesap” gösterildiği, fatura bilgisinin olmadığı, iş bu davanın 192.576,42 TL üzerinden açıldığı, takip dayanağı olarak fatura belirtildiği, ancak faturaların gönderilmediği, açılan dava ile iptali istenen icra takibinin ilgisi olmadığının anlaşıldığı, müvekkilinin davacıdan enerji satın aldığı ve gecikmesiz elektrik faturalarını ödediği, ocak ayından itibaren müvekkiline gönderilen “geriye dönük düzeltme kalemi” adı altında yüksek kalemler düzenlediği, örneğin 17.02.2017 tarihli ocak ayı faturada 130.834,06 TL GDDK, 35.983,91 TL dağıtım bedeli altında toplam 166.817,97 TL ödeme talep edildiği, müvekkili tarafından bu fatura kaleminin ödenmediği ve kalemlerin ne olduğuna ilişkin açıklama istendiği, ancak bir cevap verilmeden dağıtım kalemlerinin çıkarıldığı ve fiyat farkı bedeli adı altında yeni kalemler ilave edildiği, bu tutarında 177.287,70 TL olduğu, müvekkili tarafından hiçbir hizmet karşılığı olmayan bu kaleme iade faturası kesildiği, sözleşmenin 5.
 Madde faturaya eklenecek bedellerin sayıldığı bu kalemin yer almadığı, müvekkilinin aldığı bir hizmet veya kusurundan kaynaklanan durum olmadığı bu kalemlerin müvekkilinden istenmesinin mümkün olmadığı, böyle bir durum varsa davalı ile ... arasında çözümlenmesi gerektiği beyan edilerek davacının itirazın iptali talebinin ve icra inkar tazminatı talebinin reddine, davacının icra takibine konusu olan meblağın %20’sinden aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesi talep etmiştir. Mahkemece yapılan yargılama sonunda; davanın kabulü ile davalının İstanbul ... İcra Dairesinin ... Esas sayılı dosyasına vaki itirazının kısmen iptaline; takibin 192.576,47 TL asıl alacak üzerinden devamına, asıl alacağa takip tarihinden itibaren değişen oranlarda avans faizi uygulanmasına, şartları oluşmadığından icra inkar tazminatı talebinin reddine karar verilmiştir. Mahkemece verilen kararı, davalı vekili istinaf etmiştir.
 
 ## İstanbul BAM 3. HD 2022/2557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809014300)
+
 Gecikme zammı günlük olarak uygulanır." hükmüne yer verildiğini, bu itibarla ödeme emrinde takip konusu asıl alacağa işletilen ve 6183 sayılı Kanun gereği değişecek oranlar üzerinden işletilecek gecikme zammı usul ve kanuna uygun olduğunu belirterek, itirazın iptali ile asıl alacağa uygulanan %16,80 yıllık 6183 sayılı Yasa gereği değişecek oranlar üzerinden gecikme zammı, bu gecikme zammına, gecikme faiz tutarına işleyecek %18 KDV ile birlikte takibin devamına, borçlu aleyhine %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir. İstanbul ... İcra Dairesi'nin ... sayılı icra dosyasında,davacı alacaklı tarafından davalı borçlu hakkında 8.214,40-TL’si enerji bedeli 10.841,00-TL’si gecikmiş gün faizi ve 1.951,38TL’si KDV olmak üzere toplam 21.006,78TL nın masraf ve vekalet ücretiyle takip tarihinden itibaren asıl alacağa işleyecek yıllık %16,80 oranındaki gecikme faizi ile tahsiline yönelik ilamsız takibe karşı davalının itirazı sonrası takibin durdurulduğu anlaşılmıştır.
 Mahkeme,davacı tarafından davalı aleyhine 20.01.2009, 28.08.2009, 19.01.2010 ve 30.03.2010 tarihlerinde kaçak elektrik tespit tutanakları düzenlendiği, bu kaçak elektrik tahakkuklarının ödenmemesi üzerine İstanbul ... İcra Dairesi'nin ... E sayılı icra dosyasında icra takibinin başlatıldığı, davalı ...'ın ... Mah. ... Sok. No ... adresinde ticari faaliyet yürüttüğü, 20.01.2009, 28.08.2009, 19.01.2010, 30.03.2010 tarihlerinde idareye kaydı olmayan sayaçtan elektrik kullandığının tespit edildiği, 4 ayrı tarihte toplam fatura tutarının 8.214,40-TL olduğu, Müşteri Hizmetleri Yönetmeliği'nin 13üncü maddesi; "...
 
 ## İstanbul BAM 3. HD 2022/2309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813421500)
 
 HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava, itirazın iptali talebine ilişkindir. Davanın dayanağı olan Bakırköy ...İcra Müdürlüğünün ... esas sayılı dosyasında; davacı tarafından davalı aleyhine Asıl alacak 8.240,99 TL ,Gecikme Zammı 5.052,72 TL ,Gecikme Zammı KDV si 909 ,46 TL. Olmak üzere toplam 14.203,17 TL’nin tahsili istemiyle ilamsız icra takibi başlatılmış , takibin davalının itirazı ile durmuştur. Dosyadaki bilgi ve belgelere göre ; taraflar arasında 05/01/2012 tarihinde Elektrik Enerjisi satışına ilişkin abonelik sözleşmesinin bulunduğunu, davalı şirketin 01/12/2011 tarihinden itibaren mahallinde kullanım yapmaya başladığı anlaşılmaktadır. Dosya üzerinde bilirkişi raporu alınmış , taraflar arasnıda imzalanmış olan sözleşme gereği davalı şirketin tüketmiş olduğu elektrik bedelini davacı tedarikçi şirkete ödemekle yükümlü olduğunu, takibe konu tüm faturaların tüketim ekstre kayıtlarında yer aldığını ve ödenmediklerinin anlaşıldığını, 29/03/2016 takip tarihi itibariyle takibin 8240,99TL asıl alacak 1679,82TL yasal faiz(%50 müterafik kusur indirimli) 302,37TL yasal faiz KDV si olmak üzere toplam 10.
 223,18TL borç hesaplandığı görüşü bildirilmiştir. Bilirkişi tarafından verilen raporda ; Yargıtay 3.hukuk Dairesi'nin E.2014/2554; K.2014/3998; emsal. ilamı ve Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği hükümlerine göre,davacı şirketin , davalı şirket ile imzalamış olduğu sözleşme madde 5 ve Yönetmelik hükümleri gereği, ödenmeyen ilk faturanın 15.03.2012 son ödeme tarihinden 10. gün sonunda (en geç 25.03.2012) davalı şirket elektriğini kesmesi gerekirken kesmediği, bu nedenle de davacı şirketin müterafik kusurunun oluştuğu ,açıklanan nedenle davalı şirketin asıl alacak fatura toplam bedelinin tamamından sorumlu tutulması, ödenmemiş fatura asıl alacaklarına (takip tarihine kadar) % 50 müterafik kusur indirimli (rapordaki 2-13 sıra nolu faturalar) yasal faiz uygulanarak, 29.03.2016 takip tarihi itibariyle takibin; 8.240,99 TL. (asıl alacak),1.679,82 TL. yasal faiz ( % 50 müterafik kusur indirimli), 302,37 TL. (yasal faiz KDV si) olması gerektiği şeklinde hesaplama yapılmıştır.
@@ -72,6 +88,8 @@ HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı
 Davalının, elektrik tüketim bedeline esas faturaların uzun bir süre ödenmemesine rağmen yönetmelik gereği elektriği kesmemesinin müterafik kusur teşkil ettiği, ancak bu kusurun tüketilen enerji bedelinin aslından davacının sorumluluğunu ortadan kaldırmayacağı, sadece abonenin normal tüketim bedeli dışında, gecikme zammından en fazla yasal/avans faizine kadar indirim gerektireceği, (6183 sayılı yasa gereği gecikme zammının sadece oranı sözleşmede açıkça belirtilmişse hesaplanacağı) ,bu nedenle elektriğin kesilmesi gereken tarihten sonra tahakkuk eden faturalar için yasal faiz ve KDV uygulanması gerektiğine işaret edilmiş, ancak mahkemece asıl borcun tamamından davacının sorumlu olduğu kabul edilmesine rağmen, elektriğin kesilmesi gereken tarihten sonraki faturalar için hesaplanan yasal faiz ve KDV'sinden ayrıca %50 indirim yapılmak suretiyle karar verilmiş olması doğru görülmemiştir.(Yargıtay 3. HD nin 2021/3270 esas ve 2021/6349 karar sayılı emsal kararı) Bu sebeplerle; davacı istinafının kabulü ile karar kaldırılıp,HMK 353/1-b-2 maddesi uyarınca yeniden esas hakkında aşağıda yazılı olduğu şekilde karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 35. HD 2022/2158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800357000)
 
 …
 
@@ -82,6 +100,8 @@ Davalının, elektrik tüketim bedeline esas faturaların uzun bir süre ödenme
 H Ü K Ü M:Yukarıda açıklanan nedenlerle, Davacının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2022/2037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847759100)
 
 Dava; Eser sözleşmesinden kaynaklanan itirazın iptali talebine ilişkin olup, mahkemece davanın reddine dair verilen karara karşı davacı yanca istinaf talebinde bulunulmuştur.
 
@@ -97,6 +117,8 @@ Asliye Ticaret Mahkemesinin 2019/128 esas ayılı dosyada Konkordato kararı ver
 
 ## İstanbul BAM 3. HD 2022/1984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781110400)
+
 Davalı vekili cevap dilekçesinde; öncelikle müvekkili şirketin merkezi ve hizmetin su- nulduğu yer "Lalapaşa/Edirne" adresinde bulunduğundan yetkili mahkemenin Edirne Mahkemeleri olduğunu, ayrıca müvekkili firmanın davacıya herhangi bir borcunun olmadığını, tüm faturaların ödendiğini, buna ilişkin banka ve hesap kayıtlarının dosyaya sunulduğunu beyanla davanın reddini savunmuştur.
 
 …
@@ -108,6 +130,8 @@ Sözleşmenin düzenlendiği tarih belirlenemediğinden yetki sözleşmesinin 10
 Açıklanan nedenlerle, davalının istinaf başvurusunun HMK'nın 353/1-a-6 maddesi uyarınca kabulü ile kararın kaldırılmasına …
 
 ## İstanbul BAM 3. HD 2022/1812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772369600)
 
 Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/1141 E., 2023/5658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060837700)
+
 DAVANIN_KONUSU: Davacı tarafından, yargı kararının yerine getirilmesi ve 24/03/2013 tarih ve 28597 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği'nin "Botulismus Toksini A Tipi Ödeme Koşulları" başlıklı 4.2.5. maddesinin "Hiperhidroz" tanısını da kapsayacak şekilde düzenlenmesi talebiyle yapılan başvurunun zımnen reddine ilişkin işlemin iptali ile 500,00 TL maddi zararın, kullanılan ilaçlar için kullanım tarihlerine göre tespit edilecek rayiç bedelleri üzerinden ödeme tarihlerinden itibaren, 5.000,00 TL manevi zararının da dava tarihinden itibaren işleyecek yasal faizi ile birlikte tazminine karar verilmesi istenilmektedir.
 
 DAVACININ İDDİALARI :
@@ -39,6 +41,8 @@ Davacı tarafından yargı kararının yerine getirilmesi ve 24/03/2013 tarih ve
 
 ## Danıştay 10. D. 2019/10346 E., 2023/5654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060837100)
+
 Yönetmeliğin 13. maddesinin birinci fıkrası ile kişisel sağlık verileri hatalı girilen kişinin, ilgili sağlık kuruluşuna başvurması suretiyle gerekli araştırmanın kaynağında yapılıp düzeltilebilmesi yerine oldukça uzun ve karmaşık bir yol tercih edildiği, bu tercihin, veri sorumlusuna iletilen taleplerin en kısa süre içinde sonuçlandırılmasına ilişkin yasal gerekliliğe aykırı olduğu gibi veri düzeltme talebi üzerine, il sağlık müdürlüğü, sağlık kuruluşu ve genel müdürlük yazışmalarıyla söz konusu verilere erişme yetkisi olmayan pek çok görevlinin ilgili kişinin sağlık verilerine erişecek olmasının, kişisel verilerin işlenmesinde sınırlı ve ölçülü olma ilkelerini ihlal ettiği;
 
 Yönetmeliğin 21. maddesinin üçüncü fıkrasındaki yaptırım hükmünün, muayenehane, poliklinik, tıp merkezi ve özel hastaneler bakımından hukuki dayanağının bulunmadığı, 3359 sayılı Kanun'un 3. maddesinin birinci fıkrasının (f) bendi uyarınca Bakanlık ile bağlı ve ilgili kuruluşlarının dahil olacağı ülke çapında bir kayıt ve bildirim sisteminin Sağlık Bakanlığı tarafından kurulabileceği, muayenehane, poliklinik, tıp merkezi ve özel hastaneler Sağlık Bakanlığının bağlı ya da ilgili kuruluşu olmadığından, Bakanlık tarafından kurulan merkezi sağlık veri sistemine bütün sağlık kuruluşlarının katılmalarını zorunlu tutan bir düzenlemenin bulunmadığı, dava konusu düzenlemelerin iptaline karar verilmesi gerektiği ileri sürülmektedir.
@@ -48,6 +52,8 @@ Yönetmeliğin 21. maddesinin üçüncü fıkrasındaki yaptırım hükmünün, 
 Anılan nedenlerle, Yönetmeliğin 13. maddesinin birinci fıkrası ile 21. maddesinin üçüncü fıkrasının da iptaline karar verilmesi gerektiği oyuyla anılan hükümler bakımından davanın reddine ilişkin Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2022/1658 E., 2023/5579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047535400)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -62,6 +68,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay 10. D. 2023/488 E., 2023/5324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058893300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -73,6 +81,8 @@ Daha önce 3 doğum yapan ve 4. gebeliği olan davacılar yakınının sancı ş
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararının; İdare Mahkemesi kararının davacılardan ... , ... , ... ve ...'un manevi tazminat istemlerinin kısmen kabulü, kısmen reddi yolundaki kısmına karşı taraflarca ve müdahil ... tarafından yapılan istinaf başvurularının reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 8. D. 2019/1222 E., 2023/4873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029357800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -114,6 +124,8 @@ sayılı "Kartal Belediye Başkanlığı aleyhine açılan davanın görev bakı
 
 ## Danıştay 10. D. 2020/1858 E., 2023/4625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039825700)
+
 Mahkemece, anılan rapor doğrultusunda yukarıda özetlenen gerekçeyle maddi tazminat isteminin reddine, aydınlatma yükümlülüğünün yerine getirilmemesi nedeniyle manevi tazminat isteminin ise kısmen kabulüne, kısmen reddine karar verilmiş olup, tarafların istinaf başvuruları reddedilmiştir.
 
 …
@@ -125,6 +137,8 @@ Bu itibarla, Danıştay Onuncu Dairesinin E:2019/2711 sayılı dosyasında veril
 Davanın kısmen kabulü, kısmen reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:.., K:… sayılı kararının, maddi tazminat isteminin reddine yönelik kısmının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2019/2711 E., 2023/4592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039237800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olay kapsamında bilirkişiliğine başvurulan Adli Tıp Kurumu 2.
 
@@ -147,6 +161,8 @@ Davanın kısmen kabulü, kısmen reddine ilişkin ... İdare Mahkemesi kararın
 
 ## Danıştay 10. D. 2019/8794 E., 2023/4441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047533900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın maddi tazminat istemi yönünden reddine, manevi tazminat istemi yönünden kısmen kabulüne, kısmen reddine ve toplam 55.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davacılara ödenmesine karar verilmiştir.
 
 …
@@ -161,6 +177,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2021/5140 E., 2023/4291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037513600)
+
 Diğer taraftan, alınacak rapor sonrası davalı idarenin sağlık hizmetini yürütmesinde kusuru bulunmadığı kanaatine varılsa bile, davalı idare tarafından müteveffaya enjeksiyonun sonuçlarının ve olası komplikasyonlarının anlatıldığına ve bu işleme rıza gösterdiğine dair yazılı ve imzalı aydınlatılmış onamının alınmadığı dosya kapsamından anlaşıldığından, yukarıda aktarılan mevzuat hükümleri uyarınca müteveffanın aydınlatılarak onay verme hakkının elinden alınmış olması ve bu yükümlülüğün yerine getirilmemesinden kaynaklı olarak davacıların uğradığı manevi zararın, manevi tazminatın yukarıda belirtilen niteliği gözetilerek makul bir miktarın ödenmesine hükmedilmesi suretiyle karşılanması gerekmektedir.
 
 …
@@ -170,6 +188,8 @@ Temyize konu Konya Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih 
 … sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/1125 E., 2023/3233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038308000)
 
 İlk Derece Mahkemesince, olay kapsamında düzenlenen bilirkişi raporları hükme esas alınmak suretiyle yukarı aktarılan gerekçelerle maddi tazminat istemine yönelik olarak davanın reddine, manevi tazminat istemine yönelik olarak ise davanın kabulüne karar verilmiş; istinaf aşamasında da Bölge İdare Mahkemesince, anılan karar hukuk ve usule uygun bulunarak tarafların yaptığı istinaf başvuruları reddedilmiştir.
 
@@ -188,6 +208,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 
 ## Danıştay 10. D. 2023/2825 E., 2023/3194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016049500)
+
 27/03/2002 tarih ve 24708 sayılı Resmî Gazete'de yayımlanan Özel Hastaneler Yönetmeliğinin - dava konusu işlem tarihi itibarıyla yürürlükte olan haliyle - ek 5. maddesinin 1. fıkrasının (ı) bendinde, "Muayenehanesi bulunan hekimler, 1219 sayılı Kanunun 12 nci maddesinin üçüncü fıkrası gereğince hizmet bedeli hasta tarafından karşılanmak ve Sosyal Güvenlik Kurumundan talep edilmemek kaydıyla, muayenehanesine müracaat eden hastalarının tedavisini yıllık sözleşme yapmak suretiyle ilgili branşta ruhsatı bulunan özel hastanelerde yapabilir. Özel hastaneler, ilgili branştaki toplam kadro sayısının üçte birini aşmayacak şekilde hekimle sözleşme yapabilir. Muayenehanesi bulunan 60 yaş üstü hekimler, sözleşme yaptığı hastanelerin birinde bu kadro sınırlamasına tabi tutulmaz. Sözleşme imzalanan hastanede muayenehaneden gelen hastaya öngörülen müdahalenin yapılamadığı durumlarda hekimin istediği başka bir hastanede bu işlemin yapılması için İl Sağlık Müdürlüğü tarafından vaka bazlı özel izin verilebilir. Muayenehane hekimiyle yapılan sözleşmenin taraflarca imzalanmış nüshası, özel hastane tarafından SKYS’ye eklenir ve müdürlüğe gönderilir.
 Bu durumdaki hastalar, hastanedeki tedavi masraflarının kendileri tarafından karşılanacağı hususu ile tıbbi müdahalenin konusu ve sonuçları hakkında muayenehanede bilgilendirilir ve hastanın bilgileri tedavi olacağı özel hastaneye, Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden Bakanlıkça belirlenen form ile gönderilir. Özel hastanede gerçekleştirilecek ayakta veya yatarak tedavi öncesi muayenehane hastalarına ilişkin bilgilendirilmiş rıza formu hasta veya kanuni temsilcisi, muayenehane hekimi, özel hastanenin ilgili birim sorumlusu ve mesul müdür tarafından imzalanır. Hastanın hastanede tedavisi süresince ilgili hekim tarafından kesintisiz hizmet sunumu sağlanır. Hastaya sunulan teşhis ve tedavi hizmetlerinden muayenehane hekimi ve özel hastane müştereken sorumludur. Bu hekimlere hizmet sunan özel hastanenin mesul müdürü her ay sonu itibarıyla tedavi edilen hasta sayısı ve hekim ismini müdürlüğe bildirir. Ayrıca bu şekilde tedavi gören hastalara ayrıntılı fatura düzenlenir." düzenlemesine yer verilmiştir.
 
@@ -195,6 +217,8 @@ Dava dosyasının incelenmesinden, davacı şirket sahipliğinde bulunan …Hast
 istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
 ## Danıştay 10. D. 2019/11714 E., 2023/3089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014360000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayla ilgili olarak Adli Tıp Kurumunca düzenlenen raporlar doğrultusunda, tedavi sürecinde eksik tıbbi uygulama yapıldığı, sağlık hizmetinin yürütümünde kusurlu davranıldığı sonucuna varılarak yaptırılan hesap bilirkişisi incelemesi neticesinde, 319.532,56 TL maddi ve 20.000,00 TL manevi tazminatın idareye başvuru tarihi olan 28/05/2014 tarihinden itibaren işletilecek yasal faizi ile birlikte davalı idarece davacıya ödenmesine, fazlaya ilişkin manevi tazminat isteminin reddine karar verilmiştir.
 
@@ -212,6 +236,8 @@ Bu nedenle, 2010 ve 2012 yıllarında yaşanan süreçte farklı hekimler taraf�
 
 ## Danıştay 12. D. 2019/797 E., 2023/2985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038438700)
+
 DAVANIN KONUSU : Samsun Valiliğine bağlı Kaymakamlıklara Çarşı ve Mahalle Bekçisi alımına ilişkin olarak açılan yazılı ve sözlü sınavlarda başarılı olan davacının, sağlık durumunun Emniyet Teşkilatı Sağlık Şartları Yönetmeliğine uymadığı ve çarşı ve mahalle bekçisi olamayacağına ilişkin kararın bildirilmesine ilişkin İlkadım Kaymakamlığının …
 
 tarih ve …sayılı işlemi ile bu işlemin dayanağı olan 03/01/2018 tarihli ve 30290 sayılı Resmi Gazete'de yayımlanarak yürürlüğe konulan Emniyet Teşkilatı Sağlık Şartları Yönetmeliği'nin Ek 3 "Hastalık Branşlarının Sınıflandırılması" başlıklı 7. maddesinde yer alan "görmesi tahsisle C-1 kadar olan katarakt mevcudiyeti ve ameliyatları, lens yokluğu (ameliyat sonrası veya başka nedenlerle) psödafaki, ekzoftalmiller" ibaresi ile iptali istenilmektedir.
@@ -219,6 +245,8 @@ tarih ve …sayılı işlemi ile bu işlemin dayanağı olan 03/01/2018 tarihli 
 DAVACININ İDDİALARI : İdari işlemlerde temel amacın kamu yararı olduğu, hiçbir görme problemi yaşamamasına rağmen sadece önceden göz içi lens ameliyatı geçirmiş olması nedeniyle çarşı ve mahalle bekçisi olamayacağına karar verilmesinin kamu yararı amacıyla bağdaşmadığı, zira askerlik hizmeti sırasında birçok takdirname ve ödül aldığı, bu başarıları göz önünde bulundurulduğunda çarşı ve mahalle bekçiliği görevini liyakatle yapacak başlıca adaylardan olduğu, Danıştay İdari Dava Daireleri Kurulunca 07/07/2011 tarih ve YD İtiraz No: 2011/320 sayılı kararı ile Emniyet Teşkilatı Sağlık Şartları Yönetmeliği Ek 3/7. maddesinde yer alan "Göz ve göz ekleri tam ve sağlam olacaktır. Göze ait hiçbir operasyon ve lazer müdahalesi geçirmemiş olacaktır" hükmünün mutlak anlamda polisliğe engel olarak kabul edilmesinin hukuka uygun olmayacağı kanaatiyle yürütmenin durdurulmasına karar verildiği, bu karara aykırı olarak Yönetmeliğe bu kez psödofakinin eklendiği, göz içi lensi anlamına gelen bu durumun yargı kararına aykırı olduğu belirtilerek, dava konusu düzenleme ile buna dayanılarak tesis edilen bireysel işlemin iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 ## Danıştay 10. D. 2019/8791 E., 2023/2945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015392800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; davanın kısmen kabulü ile toplam 50.000,00 TL manevi tazminatın idareye başvuru tarihi olan 15/07/2015 tarihinden itibaren işleyecek yasal faiz ile birlikte davalı idareden alınarak davacılara verilmesine, maddi tazminat istemi ile fazlaya ilişkin manevi tazminat isteminin ve tazminata olay tarihi olan 17/05/2008 tarihinden itibaren faiz işletilmesi talebinin reddine karar verilmiştir.
 

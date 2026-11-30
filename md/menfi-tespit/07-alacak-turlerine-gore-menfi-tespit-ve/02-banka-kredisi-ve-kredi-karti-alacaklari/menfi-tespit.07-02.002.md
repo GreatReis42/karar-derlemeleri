@@ -131,6 +131,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2026/1156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204508000)
+
 Davacılar vekili dava dilekçesinde; davalı bankanın...7. Asliye Ticaret Mahkemesinin 2017/1385 E. ve 2017/1398 D.İş numaralı dosyası ile 780.000,00 Amerikan Doları tutarındaki 01/03/2010 tanzim tarihli, 19.12.2017 vade tarihli munzam senede ilişkin ihtiyati haciz kararı aldığını, anılan karara istinaden...35. İcra Müdürlüğü’nde 2017/42136 E. numaralı dosya ile icra takibine başladığını, davacı müvekkilinin icra takibi konusu bono nedeniyle davalıya hiçbir borcu bulunmadığını ve senedin davalıya “teminat senedi” olarak verildiğini, bono lehtarı.....
 
 …
@@ -148,6 +150,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itiraz
 
 ## Yargıtay 11. HD 2026/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203853200)
+
 Davalı vekili cevap dilekçesinde; senetteki keşideci...Yapı...Ltd.
 
 …
@@ -157,6 +161,8 @@ Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması ger
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2026/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198249600)
 
 Davalı vekili cevap dilekçesinde; davacının dava dışı ... Alabalık Şti.'nin davalı bankaya olan borçlarından müşterek borçlu ve müşterek müteselsil kefil sıfatıyla sorumlu olduğunu, davacının maliki bulunduğu ...
 
@@ -170,9 +176,13 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 7. HD 2026/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209433900)
+
 2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, davalı bankadan alınan genel kredi sözleşmesine dayalı borçlu olmadığının tespiti ve ipoteğin kaldırılması istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 11. HD 2025/7621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199872600)
 
 Davacılar vekili dava dilekçesinde; müvekkili ...'un olmasıyla, ...'un da teminat/ipotek vermesiyle davalı banka tarafından dava dışı şirkete kredi kullandırıldığını, davacıların davalı bankaya noterden ihtarname çekerek kefilliklerini geri çektiklerini beyan ettiklerini ancak bankanın tek taraflı olarak davacıların sorumluluğunu ağırlaştıracak şekilde yapılandırma yolunu kullandığını, davacı tarafından ödemeler yapıldığını, davacıdan habersiz yapılandırma yapılmasaydı borcun fazlasıyla ödenmiş olacağını ileri sürerek kredilerden dolayı müvekkillerin borçlu olmadığının tespiti ile ...'a ait taşınmaz üzerindeki ipoteğin fekkine, asgari %20 kötüniyet tazminatına hükmedilmesine karar verilmesini dava etmiştir.
 
@@ -190,6 +200,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itiraz
 
 ## Yargıtay 3. HD 2025/6148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206672300)
+
 Davacı vekili; davalı bankaca 29/12/2022 tarihinde davacıya ait 541-011-13 284 numaralı hesabında bulunan 35.000,00 TL bakiye üzerine hukuka aykırı şekilde bloke konulduğunu, dava konusu işleme dayanak Sözleşme Öncesi Bilgi Formu’nun teslim tarihinin 10.06.2008 Konut Kredisi Sözleşmesinin tarihinin ise 11.06.2008 olduğunu, ortada geçerli bir Konut Kredi Sözleşmesi bulunmadığını, davalı bankanın 11 yıl sonra icra takibi başlattığını, ödeme emrinin usulsüz olarak tebliğ edilerek kesinleştirildiğini, kendilerinin öğrenme tarihi olan 20.09.2019 tarihinde icra dairesinde borca itiraz edildiğini, aynı tarihte Ankara 14. İcra Hukuk Mahkemesi 2019/1005 E. 2019/1184 K.
 
 …
@@ -205,6 +217,8 @@ Yukarıda yapılan açıklamalar doğrultusunda temyizen incelenen kararda belir
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180871100)
 
 Davacı vekili dava dilekçesinde; davacı bankaca genel kredi sözleşmesi ve taşıt rehin sözleşmelerine istinaden davalılardan asıl borçlu ...'ne ticari kediler kullandırıldığını, davalılar ... ve ...'in müteselsil kefil sıfatıyla sözleşmeyi imzaladıklarını, kredi borcunun ödenmemesi üzerine .....
 

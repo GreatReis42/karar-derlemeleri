@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2009/5074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16815600)
+
 Davacı vekilinin alacağa yönelttiği temyiz itirazlarına gelince; davacı alacaklı, taraflar arasında düzenlenen 01.02.2006 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesine dayanarak 07.12.2007 tarihinde başlattığı icra takibi ile 3, 4, 5, 6, 7, 11, 12/2006 ayları ile 2, 3, 7, 9, 11/2007 ayları kira paraları toplamı 8.000 TL'nin sözleşme ile kararlaştırılan aylık %10 gecikme faizi ile birlikte 16.390 TL'nin tahsilini istemiştir. Ödeme emrinin 10.12.2007 tarihinde tebliği üzerine borçlu kiracı süresinde yaptığı kısmi itirazında 7, 9, 11/2007 ayları kira parası 1.800 TL ve bu aylara ilişkin 540 TL gecikme faizi borcunu kabul etmiş, takibin kalan 14.050 TL'lik kısmına ise, alacaklının banka hesabına ve elden ödemeler yaptığını belirterek borca, faiz ve fer'ilerine itiraz etmiştir.
 
 …
@@ -34,17 +36,21 @@ Sonuç: Yukarıda 1. bentte açıklanan nedenle kararın tahliye isteminin reddi
 
 ## Yargıtay 6. HD 2008/13928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16757800)
+
 Davacı vekili, dava dilekçesinde, davalının müvekkiline ait taşınmazda yazılı kira akti ile kiracı bulunduğunu, davalının kira bedelini ödemediğinden hakkında T... 2.İcra Müdürlüğü'nün 2007/6370 sayılı dosyası ile takip yaptıklarını, davalının takibe itiraz ettiği gibi borcu da ödemediğini, davalının kira borcunu PTT ile konutta ödemeli olarak gönderdiğini iddia etmiş ise de gönderilen havalenin takip nedeniyle alınmadığını, davalının tevdi mahalli de tayin ettirmediğini belirterek itirazın kaldırılması-kiralananın tahliyesi ve % 40 icra inkar tazminatına mahkum edilmesini istemiştir.Davalı ise takibe konu 2007 Mayıs ay kirasını davacı asile konutta teslim olarak PTT ile gönderdiğini, ancak alacaklının bu kira bedelini almadığı gibi müvekkiline de geri iade edilmediğini söz konusu paranın T...
 
 …
 
-Takipte dayanılan ve karara esas alınan 1.11.2005 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede kira parasının her ay başında peşin olarak ödeneceği kararlaştırılmış, ayrıca ödeme yeri belirtilmemiştir.Davalı 3.5.2007 tarihinde 2007 Mayıs ay kirasını 270.00.YTL olarak konutta teslim şeklinde davacının adresine göndermiştir.Davacı bu parayı almamış ve davalı hakkında 27.9.2007 tarihinde tahliye talepli olarak başlattığı icra takibiyle 2007 Mayıs ay kirasını 250.00 YTL olarak ödenmesini istemiştir.Ödeme emri davalıya 4.10.2007 tarihinde tebliğ edilmiştir.Davalı süresinde verdiği itiraz dilekçesinde takibe konu 2007 Mayıs ay kirasını 3.5.2007 tarihinde konutta teslim olarak PTT ile davacı adına havale ile gönderdiğini ve davacının bu kirayı aldığını kira borcu bulunmadığını belirterek takibe itiraz etmiştir. PTT Genel Müdürlüğü Tekirdağ PTT Merkez Müdürlüğünün tarihsiz ve PTT.4.59.00.03-976 Sayılı cevabı yazısında "Hasan Eroğlu tarafından 3.5.2007 tarihinde 887 kabul nosu ile E.. A.. S.. Cad.
+Takipte dayanılan ve karara esas alınan 1.11.2005 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede kira parasının her ay başında peşin olarak ödeneceği kararlaştırılmış, ayrıca ödeme yeri belirtilmemiştir.Davalı 3.5.2007 tarihinde 2007 Mayıs ay kirasını 270.00.YTL olarak konutta teslim şeklinde davacının adresine göndermiştir.Davacı bu parayı almamış ve davalı hakkında 27.9.2007 tarihinde tahliye talepli olarak başlattığı icra takibiyle 2007 Mayıs ay kirasını 250.00 YTL olarak ödenmesini istemiştir.Ödeme emri davalıya 4.10.2007 tarihinde tebliğ edilmiştir.Davalı süresinde verdiği itiraz dilekçesinde takibe konu 2007 Mayıs ay kirasını 3.5.2007 tarihinde konutta teslim olarak PTT ile davacı adına havale ile gönderdiğini ve davacının bu kirayı aldığını kira borcu bulunmadığını belirterek takibe itiraz etmiştir. PTT Genel Müdürlüğü Tekirdağ PTT Merkez Müdürlüğünün tarihsiz ve PTT.4.59.00.03-976 Sayılı cevabı yazısında "... tarafından 3.5.2007 tarihinde 887 kabul nosu ile E.. A.. S.. Cad.
 No:31 ad ve adresine "Konutta teslim "olarak gönderilen 270.00 YTL tutarındaki havalenin 4.5.2007 tarihinde adrese götürüldüğü, alıcı adreste bulunmadığından aynı tarihte ihbar bırakıldığı ve bekleme müddeti içersinde alıcısı tarafından alınmadığından 6.6.2007 tarihinde göndericisine ödenmek üzere iade edildiği, konu havalenin T.. 1.İcra Müdürlüğü'nün 30.1.2007 tarih ve 2006/7140 sayılı yazısına istinaden 13.7.2007 tarihinde 1186 ödeme sırasında 1.İcra Müdürlüğü mutemedi Mehmet Yıldız imzasına teslimen ödendiği "bildirilmiştir.Dairemizce de benimsenen 11.3.1969 ve 2/23 sayılı içtihadı birleştirme kararında belirtildiği gibi kiracı, kanuna uygun olan ödemesinin kiralayan tarafından red edilmesi halinde kira parasını B.K.nun 91.maddesi uyarınca mahkemeye tayin ettireceği tevdi mahalline yatırarak borcundan kurtulabilir.Fakat kiralayanın edayı haksız yere reddederek temerrüde düşmüş olmasına rağmen kira parasını tevdi mahalline yatırmadığı takdirde, B.K.nun 260.maddesi uyarınca yapılacak ihtar üzerine borcunu ihtarnamede yazılı müddet içinde ödemekle mükelleftir. Aksi halde mütemerrit duruma düşer.
 Kiracı, kiralayanın ihtardan önce mütemerrit durumda olduğunu ileri sürerek kendi lehine bundan bir sonuç çıkaramaz.Somut olayda ise 3.5.2007 tarihinde davacı adına gönderilen 2007 Mayıs ayı kirası bekleme süresi içinde davacı tarafından alınmadığından 6.6.2007 tarihinde göndericisine iade edilmiş, ancak davacının başka bir takip borcundan dolayı haciz edilmiştir.Davalı takibe konu ay kirasının ödenmesi için mahkemeden tevdi mahalli de tesbit ettirmemiştir.Davaya dayanak yapılan takip ise havalenin göndericisine iade edildikten sonra 27.9.2007 tarihinde yapılmış 4.10.2007 tebliğ tarihli ödeme emri ile Mayıs 2007 ay kirasının otuz günlük süre içinde ödenmesini istemiştir. Verilen süre içerisinde her hangi bir ödeme yapılmadığından temerrüt olgusu gerçekleşmiştir.Bu nedenle itirazın kaldırılmasına, takibin devamı ve tahliyeye karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
 SONUÇ;Kararın yukarda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 6. HD 2006/10534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16209500)
 
 Davacı vekili, dava dilekçesinde, davalı hakkında muaccel hale gelen ve ödenmeyen aylar kira bedellerinin tahsili için icra takibi başlattığını, davalının haksız olarak takibe itiraz ettiği gibi yasal süresi içerisinde takibe konu kira borcunu da ödemediğini belirterek, itirazın kaldırılmasını ve kiralananın tahliyesini istemiş, davalı yeni dönem kira bedelinin henüz belirlenmediğini, muaccel olan ayların bölünerek iki ayrı takibe konu edilemeyeceğini ve takibin kira bedelleri henüz istenebilir olmadan yapıldığını bu sebeplerle davanın reddini savunmuştur.
 
@@ -57,6 +63,8 @@ Sonuç: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2006/10529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16205500)
+
 Davacı vekili, dava dilekçesinde, davalı hakkında ödenmeyen kira bedellerinin tahsili amacıyla icra takibi başlattığını, davalının haksız olarak takibe itiraz ettiği gibi yasal süresi içerisinde takibe konu kira borcunu da ödemediğini, belirterek itirazın kaldırılmasını, takibin devamını ve kiralananın tahliyesini istemiş, davalı takip tarihi itibari ile kira borcu bulunmadığını dadanın reddini savunmuştur.
 
 …
@@ -66,6 +74,8 @@ Ne var ki icra takibine konu edilen 2006 yılı Ocak ayı kira parası 21.02-200
 Sonuç: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın (BOZULMASINA) ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2006/3508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16492000)
 
 Davacı alacaklılar 20.12.2004 başlangıç tarihli sözlü kira sözleşmesine dayanarak aylık kira parası 50.-YTL'den 2005 Ocak, Şubat, Mart, Nisan, Mayıs, Haziran ayları toplam 300.-YTL kira alacağının tahsili amacıyla icra takibi yapmışlardır. Ödeme emrinin tebliği üzerine yasal sürede davalı borçlu yapmış olduğu itirazında aylık kira parasının 50.-YTL olmayıp, 35.- YTL olduğunu, kira borcunun da toplam 70.-YTL olduğunu savunarak itirazda bulunmuştur. Davacı alacaklılar sözlü akde dayanmış olup, aylık kira miktarının 50.-YTL olduğu konusunda yazılı belge sunamadıklarına göre davalı borçlunun beyanına itibar etmek gerekir. Ne var ki davalı borçlu kabul ettiği miktarı yasal süresinde ödemediğinden temerrüt olgusu gerçekleşmiştir. Esasen davacı alacaklılar da bu kesinleşen bölüm için tahliye isteminde bulunmuşlardır. Bu durumda itirazın kaldırılmasından bahsedilemez. Mahkemece kesinleşen bölüm için temerrüt gerçekleştiğinden tahliyeye karar vermek gerekirken, itirazın kaldırılması talebi olmadığından bahisle davanın reddine karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
@@ -87,6 +97,8 @@ Fethiye 1. Sulh Hukuk Mahkemesi'nin 2023/\[...] Esas sayılı kira bedeli tespit
 Fethiye İcra Hukuk Mahkemesinin 29/03/2023 tarih, 2023/124 Esas - 2023/150 Karar sayılı kararına yönelik davacı alacaklı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785519800)
 
 …
 

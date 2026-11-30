@@ -61,6 +61,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200298100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile dava dışı ... arasındaki hukuki ilişki nedeniyle bir buçuk yıl önce senet imzalandığını, müvekkilinin bu senedi imza kısmı hariç olmak üzere boş olarak imzaladığını, senedin mal karşılığında peşinen ve/fakat teminat olarak verildiğini, fakat taraflar arasında fiilen ve/veya resmen hukuki ilişkinin başlamamış/neticelendirilmemiş olmasına rağmen, dava konusu bu senedin dava dışı müteveffa ... tarafından müvekkiline teslim edilmediğini, aralarındaki hukuki ilişkinin başlamamış/neticelendirilmemiş olmasının rahatlığı ile müvekkilinin bu senedin kendisine iadesi talebinde bulunmadığını, akabinde davalı tarafından .... İcra Müdürlüğü'nün ...
 
 …
@@ -126,6 +128,8 @@ durumda Arabuluculuk Kanunu'nun 18/A maddesinde belirtilen dava şartının ger�
 
 ## İstanbul BAM 12. HD 2026/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204960100)
+
 İLK DERECE MAHKEME KARARI:Mahkemece; davacı vekiline yapılan tebligata rağmen arabuluculuk anlaşamama tutanağının sunulmadığı, dava, bedelsizlik iddiasına dayalı İİKnın 72 madde kapsamında menfi tespit istemine ilişkin olduğu, davacının peşin harcı ikmal etmemesi sebebi ile Harçlar Kanunu 30. maddesi, HMK'nın 120, 150 maddeleri uyarınca 25.09.2025 tarihli duruşmada dosyanın işlemden kaldırıldığı, bu tarihden itibaren 3 aylık yasal sürede talebini yenilemediği anlaşılmakla HMK'nın 150/5 maddesi gereği davanın açılmamış sayılmasına karar verilmiştir.
 
 …
@@ -141,6 +145,8 @@ DAİREMİZİN 29/03/2023 TARİHLİ, ... ESAS, ... KARAR SAYILI KALDIRMA KARARI; 
 Mahkemece yapılan yargılama sonucunda, yazılı şekilde davanın reddine karar verilmiştir.
 
 ## Ankara BAM 26. HD 2026/533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204297600)
 
 Davacı vekili dava dilekçesinde özetle; davalı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı davacı adına kayıtlı aracın karıştığı kaza sonucu ödenmek zorunda kalınan tazminatının rücuen tahsili talebi ile başlatılan icra takibinin kesinleştiğini, dava tarihinden önce 30.07.2025 tarihinde arabuluculuk başvurusu yapıldığını, davalının alkol raporunun eksik olması nedeni ile davacıdan tahsilat yapma amacında olduğunu, davacının kaza anında alkollü olmadığını, kaza sonra ambulans ile ... Şehir Hastanesine kaldırıldığını, davacının kaza anında alkollü olup olmadığını ispat yükünün davalıda olduğunu belirterek, davacının Ankara 3.
 
@@ -191,6 +197,8 @@ Kabule göre de; Avukatlık Asgari Ücret Tarifesi'nin 7/2. maddesi gereğince .
 
 ## İstanbul BAM 44. HD 2026/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202433200)
+
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; finansal kiralama sözleşmesine konu malların aynen iadesi istemine ilişkindir.İlk derece mahkemesi tarafından; davanın kabulüne karar verildiği, davalı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür. Davalı vekilinin istinaf başvurusundaki usule ilişkin itirazında arabuluculuk başvurusunun dava şartı olduğu ve bu şart yerine getirilmeden dava açıldığı savunulmuş ise de 6102 sayılı TTK'nın 5/A maddesi uyarınca; bu Kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar (Değişik ibare:
 7445 - 28.3.2023 / m.31 / m.43/1-a) “para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında” dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olarak belirtildiği, somut uyuşmazlık malın iadesi istemine ilişkin olup arabuluculuk dava şartına tâbi olmadığından aksi yöndeki istinaf sebeplerine itibar edilmesi mümkün olmamıştır.Davalı vekilinin esasa ilişkin istinaf sebepleri tetkik edildiğinde; davalı tarafın sözleşme uyarınca ödemesi gereken bedelleri tam ve zamanında ödemediği, davacı tarafın kira bedelinin ödenmemesi üzerine 6361 sayılı Kanun'un 31.md uyarınca Beşiktaş ...Noterliğinin 24/10/2018 tarih ve ..., ..., ..., ..., ..., ...,..., ... ve ... yevmiye numaralı ihtarnameleri ile 3.505.067,81- Euro ve 8.995.802,35- USD ile masraf ve faiz toplamı olan 7.227,91-TL'nin 60 günlük süre içinde ödenmesinin ihtar edildiği, ihtarnamelerin 30/10/2018 tarihinde tebliğ edildiği, ancak borcun süresinde ve eksiksiz şekilde ödenmediği hususunun davacı tarafın usulüne uygun tutulmuş ticari defterleri ile tespit edilmiş olduğu, böylece davacı tarafın sözleşmeyi 6361 sayılı Kanun hükümleri uyarınca feshetmesinin haklı sebebe dayandığı ve 6361 sayılı
 Kanun'un 32.md ve 33.md uyarınca davalı kiracının malı iade etme yükümlülüğünün bulunduğu, fesih tarihinden sonra yapılan bir tadil sözleşmesinin mevcut olmadığı da anlaşılmakla; ilk derece mahkemesince davanın kabulüne, infaz aşamasında gerekirse İİK'nın 24. maddesinin uygulanmasına karar verilmesinde usul ve esas yönünden hukuka aykırılık görülmemiştir. Tüm bu nedenlerle; davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -201,6 +209,8 @@ Usûl ve yasaya uygun İstanbul 4. Asliye Ticaret Mahkemesinin 30/01/2020 tarih 
 
 ## Kayseri BAM 6. HD 2026/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195946800)
+
 Davacı vekili dava dilekçesinde özetle; " Davalı tarafından müvekkili aleyhine icra takibi başlatıldığını, müvekkilinin sahibi olduğu ... şirketi, ...ve davalının ortak olduklarını, Kayseri 12. Noterliğinin ... yevmiye numaralı sözleşmesi ile müvekkili ile davalının davaya konu taşınmazda ve müvekkilinin maliki olduğu arsa üzerinde 5 konuttan iki konutu arsa sahibine verme ve parsel üzerinde varsa imar, tevhit vs işlemleri yapmak üzere KKİS yaptıklarını, akabinde Kayseri 17.
 
 …
@@ -209,6 +219,8 @@ Tekmil dosya mündericatı birlikte değerlendirildiğinde; "... 7445 sayılı K
 İzah edilen nedenle karşı davacı vekiline arabuluculuk faaliyeti sonucunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış örneğini sunması için kesin süre verilmiştir. Davacı vekilince arabuluculuk son tutanağı sunulmamıştır. Bu nedenle, dava dosyası ele alınarak incelenmiş dava dilekçesi tebliğe çıkarılmaksızın ve herhangi bir işlem yapılmaksızın arabulucuya başvurulmadan işbu davanın açıldığının anlaşılması nedeniyle 6102 sayılı TTK'nun 5/A. maddesi ile 6325 sayılı Kanun'un 18/A. maddesi uyarınca davanın dava şartı yokluğu sebebiyle usulden karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2026/485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197792600)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı şirketten kredi çektiğini ve karşılığında senet verdiğini, senedin davalı tarafından ..... İcra Dairesinin ... Esas sayılı dosyası ile takibe konulduğunu ve takibin kesinleştiğini, aynı alacakla ilgili ......
 
@@ -223,6 +235,8 @@ A.Ş'ye karşı eldeki itirazın iptali davasını ikame ettiği, davacı istina
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198175500)
 
 Mahkemece davanın arabuluculuk dava şartı yokluğu nedeniyle usulden reddine karar verilmiş, karara karşı davalı vekili istinaf yargı yoluna başvurmuştur.
 

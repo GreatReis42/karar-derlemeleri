@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/3821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932480400)
+
 Şikayetçi borçlunun icra mahkemesine başvurusunda, haciz konulan ... Samsat Şubesi hesabının Afet Acil Durum Yönetim Başkanlığı'nın acil yardım talepleri doğrultusunda kullanılan hesap olduğu ve bu doğrultuda hesaba gönderilen paralara ilişkin olduğundan haczedilemeyeceği iddiası ile haczin kaldırılmasını talep ettiği, ilk derece mahkemesince, şikayetin kabulü ile haczin kaldırılmasına karar verildiği, alacaklı tarafından istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, aynı konuda daha evvel yapılan şikayetin Adıyaman İcra Hukuk Mahkemesi'nin 24.11.2020 tarihinde kesinleşen 12.11.2020 tarih 2019/396 E 2020/246 sayılı kararı ile şikayetin reddine karar verildiği, taraflar arasındaki aynı şikayetin kesin hükme bağlandığı gerekçesi ile davalının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına şikayetin kesin hüküm nedeni ile dava şartı yokluğundan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile Gaziantep Bölge Adliye Mahkemesi 12 Hukuk Dairesi’nin 13.05.2022 tarih ve 2022/119 E. - 2022/1056 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2023/3723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919053100)
 
 Her ne kadar Bölge Adliye Mahkemesince, HMK’nın 353/1-a maddesi uyarınca, borçlunun şikayet hakkını cevap dilekçesi ile kullandığı ve bu şikayet hakkında da bir karar verilmesi gerektiği belirtilmek suretiyle, borçlunun cevap dilekçesi ile ileri sürdüğü şikayetinin tefriki ve devamında her iki şikayetin birleştirilerek görülmesi gerektiğinden bahisle dosyanın İlk Derece Mahkemesine gönderilmesine karar verilmiş ve İlk Derece Mahkemesince de bu doğrultuda sonuca gidilmiş ise de; alacaklının, icra müdürlüğünce gönderilen muhtıraya yönelik talebi, İİK'nın 16. maddesine göre yapılmış bir şikayet olup, teknik anlamda bir dava değildir. Şikayet dilekçesi de HMK'nın 119. maddesinde düzenlenen dava dilekçesi niteliğinde sayılmaz. Şikayette bir hakkın mevcut olup olmadığı yada ihlal edilip edilmediği üzerinde durulmaz. Sadece yapılmış olan ve hatalı olduğu ileri sürülen işlemin hukuka uygun olup olmadığı araştırılır. Ayrıca, şikayet sonucunda verilen karar kural olarak maddi anlamda kesin hüküm teşkil etmeyeceğinden şikayetinde haksız çıkmış olan taraf genel mahkemede diğer taraf aleyhine dava açabilir.
 Bu sebeple, şikayetin dava niteliği bulunmadığından, şikayete karşı, karşı dava da mümkün olmamakla birlikte, aleyhine işlem tesis edilen tarafın, şikayet dilekçesi ile icra mahkemesine müstakil bir başvuru yapması gerekip, diğer tarafça yapılan şikayete cevap dilekçesi vermek suretiyle şikayette bulunması mümkün değildir. Böyle bir talebin müstakil bir şikayet gibi kabulü ile tefriki de olanaklı değildir.
@@ -38,6 +42,8 @@ Bu sebeple, şikayetin dava niteliği bulunmadığından, şikayete karşı, kar
 SONUÇ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesinin 07.09.2022 tarih ve 2020/18 E. - 2022/1487 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca re'sen (BOZULMASINA)
 
 ## Yargıtay 12. HD 2023/3697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925112300)
 
 Davalı alacaklı cevap dilekçesinde; şikayetçi üçüncü kişi tarafından 02.04.2018 tarihinde tarafları aynı olan farklı bir takip dosyasında konusu ve sebebi aynı olan şikayette bulunulduğunu, mahkemece bu davanın esastan reddine karar verildiğini, bu kararın istinaf ve temyiz aşamalarından geçerek kesinleştiğini, bu suretle üst ... devir hakkı bedeline haciz konulmasında hukuka aykırılık bulunmadığına dair kesinleşmiş mahkeme kararı bulunduğundan şikayetin usulden reddine karar verilmesi gerektiğini, esasa ilişkin olarak da hacze konu üst yapıya ilişkin inşaat ruhsatı ve iskan ruhsatı bulunduğunu, dava dışı borçlu şirketin üzerinde üst ... bulunan arsayı kendilerinden kiralayarak kullandığını, buna engel bir yasa hükmü bulunmadığını, üst ... devir hakkı ile üst ... devir hakkı bedelinin İİK'nın 82. maddesinde tahdidi olarak sayılan haczi caiz olmayan mal ve haklardan da olmadığını savunarak şikayetin reddini talep etmiştir.
 
@@ -51,6 +57,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/3536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931892900)
+
 Her ne kadar, İİK’nın 58/3 ve 60. maddeleri gereğince, alacaklının, yabancı para alacağının TL karşılığını, takip talebinde göstermek zorunda olup, buna bağlı olarak bu zorunluluğun ödeme emrinde de yerine getirilmesi gerekmekte ve bu husus borçlu tarafından temyiz dilekçesinde bozma nedeni olarak ileri sürülmüş ise de; kural olarak icra mahkemesi kararları maddi anlamda kesin hüküm teşkil etmemekle birlikte, aynı takip dosyası nedeniyle, aynı taraflar arasında ve aynı konuda daha önce verilen icra mahkemesi kararlarının kesinleşmesi koşuluyla sonraki şikayet yönünden bağlayıcı olacağı nazara alındığında, İstanbul ... 15. İcra Hukuk Mahkemesinin 2019/488 E. sayılı dosyasında verilen şikayetin reddi kararının, Bölge Adliye Mahkemesinin istinaf başvurusunun esastan reddi ve Dairenin onama kararları üzerine 11.10.2021 tarihinde kesinleşmesi nedeniyle, borçlunun, takipte yabancı para alacağının TL karşılığının gösterilmemesi nedeniyle takibin iptali gerektiğine yönelik temyiz itirazı yerinde görülmemiştir.
 
 …
@@ -58,6 +66,8 @@ Her ne kadar, İİK’nın 58/3 ve 60. maddeleri gereğince, alacaklının, yaba
 SONUÇ:Borçlunun temyiz itirazlarının kısmen kabulü ile İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesinin 07.7.2022 tarih, 2021/3248 E. - 2022/2333 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2023/3535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005881100)
 
 Davacı vekili; müvekkili ile dava dışı ... arasında 21.03.2007 tarihli adi ortaklık kurulduğunu, dava dışı ...'un adi ortaklık sözleşmesi gereğince üzerine düşen yükümlülükleri ve sorumlulukları yerine getirmemesi nedeniyle müvekkilinin adi ortaklığın tasfiyesi için dava açtığını, ... 3.
 
@@ -76,6 +86,8 @@ Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kan
 
 ## Yargıtay 12. HD 2023/2823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925420800)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; taşınmazların tapu kayıtlarının yapılan incelemesinde takip dosyasından yazılan 03.02.2020 tarihli haciz yazısı gereğince haciz şerhinin işlendiği, davacılar vekilinin 26.02.2020 tarihli meskeniyet şikayeti üzerine Kayseri 4. İcra Hukuk Mahkemesinin 25.02.2021 tarih 2020/108 Esas 2021/120 Karar sayılı ilamı ile meskeniyet şikayetinin kabulüne ilişkin verilen kararın istinaf ve temyiz incelemesinden geçerek 15.12.2021 tarihinde kesinleştiği, dolayısıyla aynı icra dosyasındaki aynı taraflar arasında ve aynı hacze ilişkin meskeniyet şikayeti davası yönünden kesin hüküm bulunduğu görülmekle HMK'nın 114/1-i maddesi uyarınca meskeniyet şikayetinin dava şartı yokluğu nedeniyle reddine karar verilmesinde dosya kapsamı ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vaka ve hukuki değerlendirilmesinde usul ve esas yönünden yasaya aykırılık olmadığı ve hükümde kamu düzenine aykırılık bulunmadığı gerekçesi ile borçluların istinaf talebinin esastan reddine karar verilmiştir.
 
 …
@@ -83,6 +95,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; t
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906923000)
 
 Davalı cevap dilekçesinde; takibin devamına karar verilmesini istemiştir.
 
@@ -96,6 +110,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/2778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926711500)
+
 Davalı alacaklı vekili cevap dilekçesinde; davacı tarafın şikayete esas takip dosyası ile ilgili Bakırköy 6. İcra Hukuk Mahkemesinin 2018/1220 E. sayılı dosyasıyla şikayette bulunduğunu, aynı itirazların karara bağlandığını ve kesinleştiğini, davanın süresinde açılmadığını söyleyerek süre aşımı veya derdestlik nedeniyle şikayetin reddini istemiştir.
 
 …
@@ -108,6 +124,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanunun 364/2 in
 
 ## Yargıtay 12. HD 2023/2370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887103600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile limit aşımı dışındaki şikayetlerin icra emrinin tebliğinden itibaren 7 günlük süreye tabi olduğu, dava dilekçesinin son paragrafında ipotek limitine yönelik limit aşımı şikayetinin bulunduğunun kabulünün gerektiği, bu şikayetin kesin hüküm nedeni ile reddinin yerinde olduğu gerekçesi ile istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -115,6 +133,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile li
 Temyiz olunan Bölge Adliye Mahkemesi kararının 2004 sayılı Kanun'un 364/2 inci fıkrası göndermesiyle 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890040000)
 
 Davalı alacaklı vekili cevap dilekçesinde, takip dayanağı ilamın bozmadan önceki haliyle (ki bozmadan sonrada aynı alacağın tahsili şeklinde hüküm kurulduğunu) başlatılan icra takibine karşı aynı şikayet sebeplerini ileri sürerek Ankara 9.
 
@@ -130,6 +150,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değ
 
 ## Yargıtay 12. HD 2023/2307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889982800)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Ankara 6.İcra Hukuk Mahkemesi’nin 2017/452 Esas 2017/670 Karar sayılı dosyasında, iflas idare memurluğunca müflis şirkete ilişkin davalarda vekil olarak atanmış olan Av. ...'nun müflis Karkim Şirketinden daha önceki alacakları nedeni ile iflas masasına alacaklı kaydıyla müracaat ettiği, alacak kayıtlarının kabul edildiği, bu kez yine iflas idare memurluğunca müflis şirketin taraf olduğu davalar nezdinde, müflis şirket adına vekil tayin edildiği ve kendisine aylık 8.000,00 TL net ücret ödenmesine ilişkin karar verildiği, bu husus sözkonusu kişinin müflis şirketten hem alacaklı konumunda olması ve aynı zamanda daha sonra müflis şirketle ilgili davalarda vekil olarak atanmış olmasının yasal olarak mümkün olmadığı gerekçesi ile "…Müflis şirketin iflas idare memurlarına aylık ücret ödenmesine ve müflis şirketin taraf olduğu davalarda Av. ...'nun vekil tayin edilmesi ve kendisine aylık ücret ödenmesine ilişkin karar bölümünün iptaline…" karar verildiği, kararın iflas idare memurlarınca istinafı üzerine, Ankara Bölge Adliye Mahkemesi 19.Hukuk Dairesi’nin 14/12/2019 tarihli 2019/342 Esas 2019/323 Karar sayılı ilamı
 ile incelenmesi istenilen kararın istinaf kanun yoluna başvurulabilecek kararlardan olmadığı, kesin nitelikte bulunduğundan istinaf başvuru dilekçesinin reddine karar verildiği ve kesinleştiği, eldeki davanın iflas idare memurlarınca atanan vekilin vekillik durumunun tespitine ilişkin olduğu, temeldeki uyuşmazlığın aynı olduğu, bu durumda icra mahkemesi kararlarının maddi anlamda kesin hüküm oluşturmasa bile birbirlerine karşı bağlayıcı olacağı, Ankara 6. İcra Hukuk Mahkemesi'nin 2017/452 Esas 2017/670 Karar sayılı kararının kesinleşmiş olduğu dikkate alındığında mahkemece kesin hüküm nedeniyle dava şartı yokluğundan davanın usulden reddine karar verilmesinin usul ve yasaya uygun olduğu gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -138,6 +160,8 @@ ile incelenmesi istenilen kararın istinaf kanun yoluna başvurulabilecek kararl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/2176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885258200)
 
 Davalı alacaklı cevap dilekçesinde; takibe konu senetlerin kambiyo vasfını haiz olduğunu, taraflar arasında ticari ilişki bulunmadığı ve borcunun olmadığı iddialarının yazılı delille ispatlanması gerektiğini savunarak davanın reddi ile şikayetçi borçlular aleyhine tazminata hükmedilmesini talep etmiştir.
 
@@ -152,6 +176,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/1691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887469000)
+
 Borçlunun, ilamın taşınmazın aynına ilişkin olduğu, kesinleşmeden infaz edilemeyeceği ve talimat icra dairesine doğrudan tahliye için talimat yazılamayacağı iddiası ile ... 1. İcra Hukuk Mahkemesi'nin 2020/472 Esas sayılı dosyası ile şikayette bulunduğu, mahkemece şikayetin reddine karar verildiği, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 2021/239 Esas -2021/1556 Karar sayılı kararı ile kararın gerekçesi düzeltilmek üzere borçlunun istinaf başvurusunun kabulüne karar verildiği ve mahkeme kararı kaldırılarak, takibe dayanak ilamın taşınmazın aynına ilişkin olmadığı, kesinleşmeden infaz edilebileceği gerekçesi ile şikayetin reddine karar verildiği ve bu kararın 16.12.2021 tarihinde kesinleştiği, bu durumda şikayetin kesin hüküm nedeniyle reddine karar verilmesi gerekirken esastan reddine karar verilmiş olmasının hatalı olduğu gerekçesi ile istinaf başvurusunun kısmen kabulüne, mahkeme kararının kaldırılmasına ve şikayetin reddine karar verilmiştir.
 
 …
@@ -159,6 +185,8 @@ Borçlunun, ilamın taşınmazın aynına ilişkin olduğu, kesinleşmeden infaz
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2023/921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876072600)
 
 Davacı üçüncü kişiler vekili, şikayet dilekçesinde; borçlu hakkında başlatılan kambiyo senetlerine mahsus haciz yoluyla ilamsız icra takibinde, borçluya ait olduğundan bahisle haczedilen taşınmazın kendilerine ait olduğunu, hacizden önce taşınmazlar hakkında borçluya ait tapu kaydını iptali ile kendileri adına tescil kararı verildiğini, kararın hacizden önce kesinleştiğini, kararın kesinleşmesi ile mülkiyetin kendilerine geçtiğini, bu nedenle icra müdürlüğüne yaptıkları haczin kaldırılması taleplerinin reddinin usulsüz olduğunu ileri sürerek müdürlük kararının kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -176,6 +204,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; T
 
 ## Yargıtay 12. HD 2023/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875970800)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; şikayetçi vekilince açıkça hem 11 nolu hem de 6 nolu bağımsız bölüm yönünden ihalenin feshinin talep edildiğinin bildirildiği, 11 nolu taşınmaz yönünden yapılan incelemede; şikayetçi vekili tarafından kıymet takdirine itirazda bulunulduğu, ... 1. İcra Hukuk Mahkemesi'nin 2016/686 E.
 2017/462 K. sayılı kararı ile itirazın kabulü ile muhammen bedelin 400.000 TL olarak belirlendiği, bu kararın takip dosyasına sunulduğu, bu aşamadan sonra olmak üzere şikayetçi adına satış ilanının kararda adı geçen vekile tebliğ edildiği, vekilin azledildiğine ya da istifa ettiğine dair bilgi ve belgenin dosyada bulunmadığı, bu haliyle Tebligat Kanunu'nun 11. maddesi uyarınca vekile yapılan satış ilanı tebliğinin usule uygun olduğu, şikayetçinin kendisi dışındakilere tebligat yapılmadığı ya da usule uygun tebligat yapılmadığını fesih sebebi olarak ileri süremeyeceği, usule uygun satış ilanı tebliğinden itibaren süresi içerisinde satışa hazırlık işlemlerine ilişkin şikayet yoluna başvurulmadığı, taşınmazın imar durumunda bir değişiklik olmadığı, kıymet takdirine itiraz yargılaması ile belirlenen muhammen bedele göre ihalenin yapıldığı, ihale tarihi itibariyle kıymet takdirinin üzerinden iki yıllık geçerlilik süresinin dolmadığı, re'sen gözetilecek hususlarda da fesih sebebi bulunmadığı, 6 nolu bağımsız bölüm sayılı taşınmaz yönünden yapılan incelemede; şikayetçi tarafından aynı davalılara karşı, aynı sebeplere dayalı olarak aynı taleple açılan davanın, ... 1.
 İcra Hukuk Mahkemesi'nin 14.03.2019 tarihli ve 2017/903 E. - 2019/134 K. sayılı kararı ile reddine karar verildiği, istinaf başvurusu üzerine dairemizin 05.07.2019 tarihli ve 2019/1405 E. - 2019/1142 K. sayılı kararı ile istinaf başvurusunun reddine karar verildiği, bu kararın Yargıtay 12. Hukuk Dairesi'nin 07.10.2019 tarihli ve 2019/11065 E. - 2019/14185 K. sayılı kararı ile onandığı, kesin hükmün dava şartı olup resen gözetilmesi gerektiği, İlk Derece Mahkemesinin karar tarihi itibariyle bu taşınmaz açısından şikayetin kesin hüküm nedeniyle reddine karar verilmesi gerekirken, derdestlik nedeniyle reddine karar verilmesinin usul ve yasaya aykırı olduğu gerekçesi ile ilk derece mahkemesi kararının kaldırılmasına, 6 nolu taşınmaz yönünden şikayetin dava şartı yokluğu (kesin hüküm) nedeniyle reddine, şikayetçi hakkında para cezasına hükmedilmesine yer olmadığına, 11 nolu taşınmaz yönünden şikayetin esastan reddine, ihale bedelinin yüzde onu oranında para cezasının şikayetçiden tahsili ile hazineye irat kaydına karar verilmiştir.
@@ -185,6 +215,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; �
 Şikayetçi ipotekli taşınmaz malikinin temyiz itirazının kısmen kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının bir numaralı bendinin "b-)" fıkrasında yer alan “yüzde onu oranında” ibaresinin çıkartılarak yerine “%5'i oranında” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 12. HD 2023/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868534100)
 
 Davacı vekili dava dilekçesinde, takibin yetkisiz icra müdürlüğünde başlatıldığını, Büyükçekmece İcra Müdürlüğünün yetkili olduğunu, takibe konu senedin ... tarafından müvekkiline zorla imzalatıldığını, borca ve fer'ilerine itiraz ettiklerini beyanla takibin iptaline ve tazminata karar verilmesini talep etmiştir.
 
@@ -204,6 +236,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2023/48 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868525900)
+
 Davacı vekili dava dilekçesinde; borçlular aleyhine ... 6. İcra Müdürlüğü'nün 2018/2916 Esas sayılı takip dosyası başlatıldığını takibin kesinleştiğini, gayrimenkulün satışının gerçekleştiğini, satışa karşı borçlularca ...
 
 …
@@ -222,6 +256,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2022/13352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871104000)
+
 Bölge Adliye Mahkemesince verilen karar gerekçesinde; söz konusu taşınmazlara ilişkin takibin borçlusu tarafından açılan davada ihalenin feshine karar verilerek kesinleştiği, bu taşınmazlara ilişkin şikayetin bu nedenle konusu kalmadığına ilişkin verilen hüküm isabetsiz olup, farklı kişilerce açılmış olan ihalenin feshi davası, bir başka dava ile açılan fesih davasının incelenmesine engel teşkil etmez ve kesin hüküm oluşturmaz.
 
 …
@@ -229,6 +265,8 @@ Bölge Adliye Mahkemesince verilen karar gerekçesinde; söz konusu taşınmazla
 SONUÇ : Haciz alacaklısının temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesinin 26/05/2022 tarih ve 2021/1114 E. - 2022/825 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2021/8600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699461800)
 
 Her ne kadar Bölge Adliye Mahkemesi’nce, icra emrinin iptali talepli açılan şikayet dosyasında alacaklının kabul beyanının kabul tarihi itibariyle geçerli olduğu ve mahkemenin sonraki tarihte verdiği icra emrinin iptali kararının kabul beyanının yapıldığı tarih itibariyle geçerli sayılacağı kabul edilerek ihalenin feshi yönünde hüküm tesis edilmişse de; davayı kabul ile dava kendiliğinden sona ermez. Bunun üzerine, dava konusu uyuşmazlığın kabul nedeniyle son bulduğunu tespit eden mahkemenin, davanın kabul nedeniyle (gereğince) kabulüne karar vermesi gerekir. Mahkemenin bu kararı temyiz edilebilir. Mahkemenin kararı, ancak şekli anlamda kesinleştikten sonra, maddi anlamda kesin hüküm teşkil eder (Prof. Dr. Baki Kuru, Hukuk Muhakemeleri Usulü, 6. baskı, cilt 4, sh: 3701). Buna göre; ihale tarihinde, icranın geri bırakılmasına ilişkin şikayet dosyası derdest olup ihaleden önce bu …
 

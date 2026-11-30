@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/1019 E., 2024/4356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122783400)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dosyadaki bilgi ve belgeler ile bilirkişi raporlarındaki açıklamalar birlikte değerlendirildiğinde, ...'nın ...
 
 …
@@ -35,6 +37,8 @@ Kadın ve Çocuk Hastalıkları Hastanesine gün aşımı 42 haftalık gebenin d
 
 ## Danıştay 10. D. 2021/431 E., 2024/4354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126102400)
+
 Dosyanın incelenmesinden, her ne kadar İdare Mahkemesince, "670 sayılı KHK'nın 5. maddesi kapsamında yapılan değerlendirmede, 670 sayılı KHK'nın 5. maddesi kapsamında Maliye Bakanlığı tarafından yapılacak ödemelerin, devralınan varlıklarla ilgili olup kanaat getirici defter, kayıt ve belgelerle tevsik edilen borç ve yükümlülükleri tespite ve hiçbir şekilde devralınan varlıkların değerini geçmemesi, ek mali külfet getirmemesi, kefaletten doğmaması ve Fethullahçı Terör Örgütü (FETÖ/PDY)’ne aidiyeti, iltisakı veya irtibatı olmayan kişilerle gerçek mal veya hizmet ilişkisine dayanması şartıyla yapılabileceği, davacıların talebinin manevi tazminata ilişkin olduğu, ilgili davada manevi tazminat koşullarının olup olmadığı ve dolayısıyla manevi tazminata ilişkin bir hüküm kurulmadığı, devralınan varlıklarla ilgili, kanaat getirici defter, kayıt ve belgelerle tevsik edilen borç ve yükümlülükler kapsamında bir alacağın varlığından söz edilmesine olanak bulunmadığı, ilgili yasal düzenleme gereğince idari başvuru üzerine idari merci tarafından verilecek karar aleyhine idari yargıda dava açılabileceği, bu aşamada yargısal denetimin sadece idari merci tarafından verilen kararının hukuksal
 denetimiyle sınırlı olduğu dikkate alındığında, kanaat getirici defter, kayıt ve belgelerle tevsik edilen borç ve yükümlülükler kapsamında değerlendirilemeyecek olan manevi tazminat başvurusunun reddedilmesine dair işlemde hukuka aykırılık görülmediği, bu nedenle davacının tazminat talebinin de reddi gerektiği" gerekçesiyle davanın reddine karar verilmiş ve istinaf başvurusu da "davacıların kişisel kusura dayalı zararlar için adli yargıda zararı verdiği iddia edilen şahıslar aleyhine şahsi tazminat davası açabilecekleri, bu yolla açılacak davanın da 675 sayılı Kanun Hükmünde Kararname'nin 16. maddesinin 4. bendinde belirtilen, 675 sayılı KHK kapsamında açılan, kapatılan kurum ve kuruluşlarla ilgili alacak davalarına ilişkin olarak adli yargıda dava konusu edilemeyecek türde bir dava olmayacağı, şahsi kusurdan kaynaklı bir tazminat davası niteliğinde olacağı" şeklindeki açıklama eklenerek reddedilmiş ise de yukarıda yer verilen mevzuat uyarınca kapatılarak Hazine ve Maliye Bakanlığına devredilen Fatih Üniversitesi Rektörlüğü Tıp Fakültesi Dragos Sema Hastanesinde davacılardan ...'e 29/07/2015 tarihinde yapılan ''endoskopi'' tıbbi müdahalesi neticesinde yaşamsal organlarına kalıcı ve
 ağır zarar veren sonuçların ortaya çıkmasında idarenin hizmet kusurunun bulunduğu ileri sürülerek uğranıldığı iddia edilen zararlara karşılık davacı ... için 300.000,00 TL manevi ve eşi ... için 50.000,00 TL manevi tazminatın, dava tarihten itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan davanın açıldığı, olayda davalı idarenin hizmet kusurunun bulunup bulunmadığının tespit edilmesi amacıyla uyuşmazlığın esasına girmek suretiyle karar verilmesi gerekirken, uyuşmazlığın esasına girilmeden verilen davanın reddi yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun açıklamalı olarak reddi yönündeki temyize konu İstanbul Bölge İdare Mahkemesi 7. İdari Dava Dairesi kararında hukuki isabet bulunmamaktadır.
@@ -45,6 +49,8 @@ ağır zarar veren sonuçların ortaya çıkmasında idarenin hizmet kusurunun b
 
 ## Danıştay 10. D. 2020/3010 E., 2024/4311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125992600)
+
 DAVANIN KONUSU : 09/04/2020 tarih ve 31094 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ'in 5. maddesinin birinci fıkrasının (b) bendinin iptali istenilmektedir.
 
 DAVACININ İDDİALARI :Davacı tarafından, dava konusu Tebliğin ana amacının Sağlık Uygulama Tebliğinde acil haller kapsamını genişletmek ve Sosyal Güvenlik Kurumu tarafından belirlenecek oranı geçmemek şartıyla ilave ücret alınmasını önlemek olduğu, dava konusu Tebliğ ile Covid-19 ile ilgili tedavilerin acil kapsamına alındığı, iptali istenilen 5. maddesinin birinci fıkrasının (b) bendinde ise Covid-19 tedavisinin acil haller kapsamına bu Tebliğin yayımı tarihinden yani 09/04/2020 tarihinden itibaren alındığının belirtildiği, oysa Dünya Sağlık Örgütü tarafından Covid-19 sebebiyle 11/03/2020 tarihinden itibaren pandemi ilan edildiği, ülkemizde de ilk vakanın 11/03/2020 tarihinde görüldüğü ve çeşitli tedbirlerin alınmaya başlandığı, 20/03/2020 tarihinde Sağlık Bakanlığının yayımladığı Genelge ile tüm devlet ve vakıf üniversitesi hastanelerini pandemi hastanesi ilan ettiği, 09/04/2020 tarihine kadar toplam vaka sayısının 38.226 olduğu, böylece anılan değişiklik ile getirilen güvencenin 09/04/2020 tarihinde başlaması nedeniyle 38.226 vatandaşın güvence dışına itildiği, bu durumun eşitlik ilkesine aykırı olduğu, nitekim 1 Haziran 2020 tarihine kadar toplam vaka sayısının 164.769’a
@@ -52,6 +58,8 @@ ulaştığı, (164.769-38.226=) 126.543 vatandaşa ise acil hizmet kapsamında t
 ödemezken davacının güvence dışında tutulmasının sosyal devlet ilkesine aykırı olduğu ileri sürülmektedir.
 
 ## Danıştay 10. D. 2021/1058 E., 2024/4042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187239200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; davanın kısmen kabulü, kısmen reddine karar verilmiştir.
 
@@ -61,6 +69,8 @@ Hükme esas alınan, Marmara Üniversitesi Tıp Fakültesi öğretim üyelerince
 kaybının bir kaza sonrası geliştiğinin anlaşıldığı, ameliyat öncesi yapılan radyolojik tetkiklerde de doğumsal anomali varlığının gözükmemekte olduğu, bu nedenle bu vakada sinir monitörünün rutin kullanımının zorunlu olmadığı, hastanın tedavisinde standart uygulamanın gözetildiği, gereken dikkat ve özenin gösterildiği" yönünde görüş bildirilmesi karşısında zararlı sonucun meydana gelmesinde idarenin herhangi bir hizmet kusurunun bulunmadığı anlaşıldığından, davacının "ameliyat öncesi ve ameliyat esnasındaki süreçte hizmet kusurunun bulunduğu" iddiasına dayalı maddi tazminat talebinin yerinde olmadığı sonucuna varılmıştır.
 
 ## Danıştay 10. D. 2021/1361 E., 2024/4022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186674500)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:...sayılı kararıyla; dava dosyasında bulunan bilgi ve belgeler ile bilirkişi raporunun incelenmesinden davacıların müşterek çocuklarının ölümünde davalı idarenin hizmet kusurunun bulunduğu, olay nedeniyle uğranılan maddi ve manevi zararın davalı idare tarafından tazmini gerektiği sonucuna varıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -75,6 +85,8 @@ Dosyadaki bilgi ve belgelerin incelenmesinden; davacıların müşterek çocukla
 
 ## Danıştay 10. D. 2023/6681 E., 2024/3890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119921800)
+
 İSTEMİN_KONUSU : Davacı tarafından, oğlu ...'in 22/05/2009 tarihinde Celal Bayar Üniversitesi Tıp Fakültesi Çocuk Cerrahi Servisinde yapılan ameliyat ile boynundaki kitlenin alındığı, ancak ameliyat sonrası ağzında kaymalar olmaya başladığı, defalarca hastaneye götürülmesine rağmen hiçbir sonuç alınamadığı, bu durumun ameliyat sonrasında geliştiği ancak doktorların o esnada 1 yaşında olan çocuğun 5 yaşına geldiğinde düzeleceğini söyleyerek hiçbir müdahalede bulunmadığı iddia edilerek 70.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda, davanın kısmen kabulü ile kısmen reddi yolunda verilen ilk kararın Danıştay Onuncu Dairesinin 23/12/2020 tarih ve E:2019/6540, K:2020/6842 sayılı kararı ile davanın re'sen ilgililere ihbar edilmesi gerektiği gerekçesiyle bozulması üzerine …
 İdare Mahkemesince bozmaya uyularak davanın ilgililere ihbarı sonrası işin esasına geçilerek Adli Tıp Kurumu heyeti tarafından küçük ...'in geçirdiği operasyonda tükürük bezi alınma işleminin ciddi salgı problemi oluşturmadığı gerekçesiyle tıbbi eksiklik olmadığı belirtilmiş ise de; tükrük bezi alındığı Adli Tıp raporu ile de sabit olan olayda, davacının ciddi salgı problemi yaşamamakla birlikte alt dudak dejenerasyonu yaşadığı ve bu durumun operasyonun üzerinden 6 yıl geçmesine rağmen devam ettiği, doğan zarar ile hizmet kusuru arasında illiyet bağı bulunduğundan olayda davalı idarenin hizmet kusurunun bulunduğu gerekçesiyle davanın kabulü yolunda verilen … tarih ve E:…, K:… sayılı kararın temyizen incelenerek bozulması istenilmektedir.
 
@@ -83,6 +95,8 @@ Dosyadaki bilgi ve belgelerin incelenmesinden; davacıların müşterek çocukla
 2\. ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı temyize konu kararının yukarıda belirtilen gerekçe ile ONANMASINA …
 
 ## Danıştay 10. D. 2021/1534 E., 2024/3763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115372200)
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi .... İdari Dava Dairesince; hükme esas alınan ...
 Üniversitesi Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Adli Tıp Anabilim Dalı Başkanlığının ... tarih ve ... sayılı bilirkişi raporunda yapılan değerlendirme ile gerekli müdahalenin yapılması halinde dahi organın kurtarılmasının garanti olmayacağının ortaya konulduğu, yine söz konusu raporda, organ kaybının, gelişen komplikasyona bağlı olduğuna işaret edildiği, bu durumda, bünyesinde risk taşıyan tıbbi hizmetlerden yararlananların uğradıkları zararların tazmini idarenin ağır hizmet kusurunun ortaya konulmasına bağlı olduğundan ve anılan raporla ortaya konulan durumu nedeniyle idarenin ağır hizmet kusuru bulunduğundan söz edilemeyeceğinden maddi tazminata hükmedilmesinde hukuki isabet görülmediği, öte yandan, söz konusu raporla ortaya konulan durum nedeniyle yürütülen sağlık hizmetinin gereği gibi işletildiği konusunda davacıda şüphe, endişe ve üzüntüye yol açmış olabileceği düşünüldüğünde davacının manevi tazminat talebinin, manevi tazminatın zenginleşme aracı olmayacağı ilkesi gözetilerek makul ölçüde karşılanması gerektiği gerekçesiyle davalı idare tarafından yapılan istinaf başvurusunun kısmen kabulüne, kısmen reddine, maddi ve manevi tazminatın kabul edilen kısımlarının
@@ -94,7 +108,9 @@ kaldırılmasına, maddi tazminat isteminin reddine, manevi tazminat isteminin k
 
 ## Danıştay 10. D. 2021/1219 E., 2024/3762 K.
 
-Dosyadaki bilgi ve belgelerin incelenmesinden; davacılardan Elif Bulut’un Bağcılar Eğitim ve Araştırma Hastanesine 19/10/2016 tarihinde 37 haftalık sancılı gebelik nedeniyle başvurduğu, yapılan muayenesinde hipertansiyon nedeniyle Alfamet 1x1 kullandığı, gebelik takipleri sırasında gestasyonel DM tanısı için kan ve şeker yükleme testi önerildiği, ancak kabul etmediğinin belirtildiği, 19/10/2016 tarihinde kan glukoz düzeyinin 98 ölçülüğü, vajinal muayenesinde; servikste 4 cm dilatasyon, % 50 efasman, posh+, fetal kalp atımı+, baş geliş tespit edildiği, USG’de bebeğin ağırlığının 3910 gr ölçüldüğü, retroplasental hemoraji saptanmadığı, vajinal doğum sırasında omuz distosisi geliştiği, Mc Roberts Manevrası, Woodun Vida Manevrası ve Rubin Manevrası uygulanarak 20/10/2016 tarihinde doğumun gerçekleştirildiği, doğum ağırlığının 4400 gr olduğu, omuz distosisi nedeniyle 20/10/2016 tarihinde istenen Ortopedi konsültasyonunda kırık tespit edilmediği, brakial pleksus zedelenmesi düşünülerek fizik tedavi önerildiği, İstanbul Üniversitesi Tıp Fakültesinde brakial pleksus paralizisi nedeniyle takiplerinin yapıldığı ve fizik tedavi uygulandığı, Bakırköy Dr.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117782600)
+
+Dosyadaki bilgi ve belgelerin incelenmesinden; davacılardan ...’un Bağcılar Eğitim ve Araştırma Hastanesine 19/10/2016 tarihinde 37 haftalık sancılı gebelik nedeniyle başvurduğu, yapılan muayenesinde hipertansiyon nedeniyle Alfamet 1x1 kullandığı, gebelik takipleri sırasında gestasyonel DM tanısı için kan ve şeker yükleme testi önerildiği, ancak kabul etmediğinin belirtildiği, 19/10/2016 tarihinde kan glukoz düzeyinin 98 ölçülüğü, vajinal muayenesinde; servikste 4 cm dilatasyon, % 50 efasman, posh+, fetal kalp atımı+, baş geliş tespit edildiği, USG’de bebeğin ağırlığının 3910 gr ölçüldüğü, retroplasental hemoraji saptanmadığı, vajinal doğum sırasında omuz distosisi geliştiği, Mc Roberts Manevrası, Woodun Vida Manevrası ve Rubin Manevrası uygulanarak 20/10/2016 tarihinde doğumun gerçekleştirildiği, doğum ağırlığının 4400 gr olduğu, omuz distosisi nedeniyle 20/10/2016 tarihinde istenen Ortopedi konsültasyonunda kırık tespit edilmediği, brakial pleksus zedelenmesi düşünülerek fizik tedavi önerildiği, İstanbul Üniversitesi Tıp Fakültesinde brakial pleksus paralizisi nedeniyle takiplerinin yapıldığı ve fizik tedavi uygulandığı, Bakırköy Dr.
 Sadi Konuk Eğitim ve Araştırma Hastanesinde 05/09/2018 tarihinde yapılan muayenesinde; sol kolda derin tendon reflekslerinin alınamadığı, dirsekte hafif fleksiyon kontraksiyonu, proksimal kas gücü 3/5, distal kas gücü 2/5, brakial pleksopati tespit edildiği;
 
 …
@@ -103,6 +119,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2024/810 E., 2024/3629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182823500)
+
 Dava; davacıların yakını ...'in Tekirdağ 2 Nolu T Tipi Yüksek Güvenlikli Kapalı Ceza İnfaz Kurumu'nda hükümlü olarak bulunduğu sırada 22/05/2009 tarihinde rahatsızlanması üzerine götürüldüğü Trakya Üniversitesi Tıp Fakültesi Hastanesinde gerekli tıbbi müdahaleler yapılmadan taburcu edildiği ve bu nedenle 24/05/2009 tarihinde vefat ettiği ileri sürülerek 488.482,31 TL maddi, 300.000,00 TL manevi olmak üzere toplam 788.482,31 TL tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılmıştır.
 
 …
@@ -110,6 +128,8 @@ Dava; davacıların yakını ...'in Tekirdağ 2 Nolu T Tipi Yüksek Güvenlikli 
 Anayasa Mahkemesinin 26/07/2023 tarih ve E:2023/36, K:2023/142 sayılı kararıyla 2577 sayılı İdari Yargılama Usulü Kanunu'nun 18/6/2014 tarihli ve 6545 sayılı Kanun’un 20. maddesiyle değiştirilen 46. maddesinin birinci fıkrasının (b) bendinde yer alan “Konusu yüz bin Türk lirasını aşan...” ibaresinin iptaline karar verilmiş …
 
 ## Danıştay 10. D. 2021/1252 E., 2024/3561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116088500)
 
 Olayda idarenin hizmet kusuru bulunup bulunmadığının tespiti amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 7. İhtisas Kurulu tarafından düzenlenen ... tarih ve ... karar numaralı raporda; "..Piriformis sendromunda; fizik tedavi ve enjeksiyon uygulaması ile geçmeyen şikayetleri olan hastalara endoskopik cerrahi tedavinin hastanın onamı alınarak uygulanabilecek yeni bir yöntem olduğu, kişiye Dokuz Eylül Üniversitesi Hastanesinde 17/02/2015 tarihinde yapılan operasyon öncesi fizik tedavi ya da enjeksiyon uygulaması yapıldığına dair tıbbi kayıt bulunmadığı, bu nedenle kişiye fizik tedavi ve enjeksiyon uygulanmadan cerrahi uygulanmış olmasının tıbbi bir eksiklik olduğu, operasyonda gelişen siyatik sinir hasarının bir komplikasyon olduğu, gelişen komplikasyona yönelik durumun hemen fark edilerek 18/02/2015 tarihinde hastaya tekrar operasyon yapılmasının endikasyonu bulunduğu ve tekniğin uygun olduğu, postoperatif dönemde kişinin fizik tedaviye yönlendirilmesinin uygun olduğu, dolayısıyla komplikasyon yönetiminin uygun olarak yapılmış olduğu, sağlık hizmetinin yürütülmesinde idarenin organizasyon hatası tespit edilmediği .." yönünde görüş bildirildiği, …
 
@@ -120,6 +140,8 @@ Davanın kısmen kabulüne, kısmen reddine ilişkin ... İdare Mahkemesi karar�
 …
 
 ## Danıştay 10. D. 2022/1288 E., 2024/3427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117685100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -133,6 +155,8 @@ Hastanesine nakledildiği; ancak, burada yapılan tüm müdahalelere rağmen, ha
 Davanın reddine ilişkin, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2024/3697 E., 2024/3222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112563900)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -152,6 +176,8 @@ olduğu, uygun takip ve tedaviye rağmen ölümün meydana gelmiş olduğu, yap�
 
 ## Danıştay 10. D. 2021/5005 E., 2024/3094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180115400)
+
 İSTEMİN_KONUSU: Davacılardan ...'in, 04/06/2007 tarihinde Van Yüzüncü Yıl Üniversitesi Araştırma ve Uygulama Hastanesinden İstanbul Üniversitesi Tıp Fakültesine sevk edilmesi sonrasında, anılan hastane tarafından gerekli tedavilerin yapılmadığı ve hatalı tedavi uygulandığı ileri sürülerek söz konusu hizmet kusuru nedeniyle ...'in %85 oranında iş gücü kaybına uğradığından bahisle uğranılan zararlara karşılık maddi ve manevi tazminatın ödenmesi istemiyle yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali ile ... için 250.000,00 TL maddi ve her bir davacı için ayrı ayrı 50.000,00 TL manevi olmak üzere toplam 150.000,00 TL manevi tazminatın ödenmesine karar verilmesi istemiyle açılan dava sonucunda, daha önce davanın reddi yolunda verilen kararın Danıştay (Kapatılan) Onbeşinci Dairesinin 23/11/2016 tarih ve E:2013/4575, K:2016/5689 sayılı kararıyla bozulması üzerine bozma kararına uyularak yeniden bilirkişi incelemesi yaptırıldıktan sonra davanın işlem yönünden kısmen incelenmeksizin reddine, tazminat istemi yönünden kısmen reddine ilişkin olarak verilen ...
 İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
 
@@ -160,6 +186,8 @@ olduğu, uygun takip ve tedaviye rağmen ölümün meydana gelmiş olduğu, yap�
 2..... İdare Mahkemesinin... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2022/4571 E., 2024/3087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110873200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; tedavinin hatalı uygulandığı iddiasıyla açılan maddi ve manevi tazminat davasında; dosyadaki bilgi ve belgeler ile Adli Tıp Kurumu 1.
 
@@ -172,6 +200,8 @@ Anayasa Mahkemesi kararı gereğince Mahkemelerinin 11/03/2020 tarihli ara karar
 Davanın reddine ilişkin … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2023/6082 E., 2024/3086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112189500)
 
 Davacı ...'ün, ikinci gebeliği sonucu 28/09/2011 tarihinde Ankara Zekai Tahir Burak Kadın Sağlığı Eğitim ve Araştırma Hastanesinde sezaryenle gerçekleştirilen doğumunda küçük ...'ün dünyaya geldiği, 29/09/2011 tarihinde yapılan fiziki muayenelerinin normal olarak değerlendirildiği, 30/09/2011 tarihinde taburcu edilirken konjonktivit (gözde iltihaplanma) nedeniyle tobrex damla reçete edilerek kontrol önerildiği, 07/10/2011 tarihinde yapılan kontrolünde konjonktivitin iyileştiğinin tespit edildiği, daha sonra muhtelif tarihli muayenelerde küçüğe katarakt ve inmemiş testis teşhislerinin konulduğu, bu tanılar nedeniyle küçüğün birkaç kez ameliyat edildiği, davacılar tarafından, küçüğün doğumunun akabinde göz muayenesinin yapılmadığı, testisinin inmemiş olduğunun tespit edilmediği ileri sürülerek olay nedeniyle uğranılan maddi ve manevi zararın tazmini istemiyle davalı idareye başvuruda bulunulduğu, bu başvurunun ... tarih ve ... sayılı yazı ile reddi üzerine bakılan davanın açıldığı anlaşılmaktadır.
 
@@ -186,6 +216,8 @@ Zekai Tahir Burak Kadın Sağlığı Eğitim ve Araştırma Hastanesinde sezarye
 
 ## Danıştay 10. D. 2024/292 E., 2024/3085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112221600)
+
 İSTEMİN_KONUSU :
 Davacılardan ...'ün 24/11/2000 tarihinde doğum için gittiği Gülhane Askeri Tıp Akademisi Haydarpaşa Eğitim Hastanesi Kadın Doğum Servisinde bebeğin kilosunun fazla olmasına rağmen sezaryen kararı alınmayarak normal yolla doğum yaptırıldığı, doğumu yaptıran personelin kusuru neticesinde bebeğin sağ kolunda hasar oluştuğu, 14 aylıkken İstanbul Üniversitesi Tıp Fakültesinde ameliyat kararı alınmasına rağmen sevk edilmeyip fizik tedavi uygulandığı, 20/02/2006 tarihinde sağlık kurulu raporu için başvurulduğunda hazırlanan raporda "sağ brakial pleksus paralizi" tanısıyla birlikte ilk defa "mental retardasyon" tanısının da konulduğu, "mental retardasyon" rahatsızlığının geç teşhis edilmesi nedeniyle tedavisinin de geciktiği, çocuğun idarenin ağır hizmet kusuru nedeniyle %82 çalışma gücü kaybına uğradığı iddialarıyla toplam 13.000,00 maddi, 7.000,00 manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda; daha önce davanın kısmen kabulü, kısmen reddi yolunda verilen kararın Danıştay (Kapatılan) Onbeşinci Dairesinin 29/11/2018 tarih ve E:2018/2577, K:2018/7982 sayılı kararıyla bozulması üzerine bozma kararına
 uyularak yeniden bilirkişi incelemesi yaptırıldıktan sonra davanın reddine ilişkin olarak verilen ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının, temyizen incelenerek bozulması istenilmektedir.
@@ -196,6 +228,8 @@ uyularak yeniden bilirkişi incelemesi yaptırıldıktan sonra davanın reddine 
 
 ## Danıştay 10. D. 2021/2121 E., 2024/2886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110066400)
+
 İSTEMLERİN_KONUSU : Ankara Üniversitesi Tıp Fakültesi Hastanesinde 04/07/2005 tarihinde sezaryen ameliyatı geçiren davacının, ameliyat sonrası gelişen komplikasyonlar nedeniyle olduğu ikinci ameliyatta organ kaybına uğradığı, hayati tehlike geçirdiği, ikinci kez anne olma şansının %75 azaldığı, bebeğini kullandığı ilaçlar ve geçirdiği operasyon nedeniyle emziremediği ileri sürülerek ilerde yapılması muhtemel olan estetik ameliyat ve tüp bebek masrafları ile şu ana kadar yapılan masraflar toplamı olan 5.000,00 TL maddi ve 25.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda; daha önce davanın reddi yönünde verilen kararın Danıştay Onuncu Dairesinin 20/06/2019 tarih ve E:2019/1158, K:2019/5033 sayılı kararı ile onanması sonrasında anılan Dairenin ... tarih E:..., K:... sayılı kararı ile, davacıların karar düzeltme istemlerinin kabulü ile Daire kararının kaldırılıp, Mahkeme kararının bozulması üzerine bozma kararına uyularak, davanın kısmen kabulü, kısmen reddi yolunda verilen ...
 İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının taraflarca aleyhlerine olan kısımlarının temyizen incelenerek bozulması istenilmektedir.
 
@@ -204,6 +238,8 @@ uyularak yeniden bilirkişi incelemesi yaptırıldıktan sonra davanın reddine 
 2\. ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının yukarıda belirtilen şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2366 E., 2024/2733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191216300)
 
 Anılan Yönetmelik'in "Bilgi İsteme" başlıklı 7. maddesinde; hastanın, sağlık hizmetlerinden nasıl faydalanabileceği konusunda bilgi isteyebileceği, bu hakkın, hangi sağlık kuruluşundan hangi şartlara göre faydalanılabileceğini, sağlık kurum ve kuruluşları tarafından verilen her türlü hizmet ve imkanın neler olduğunu ve müracaat edilen kuruluşta verilen sağlık hizmetlerinden faydalanma usulünü öğrenme haklarını da kapsadığı kuralının; "Kayıtları İnceleme" başlıklı 16. maddesinde ise; hastanın, sağlık durumu ile ilgili bilgiler bulunan dosyayı ve kayıtları, doğrudan veya vekili veya kanuni temsilcisi vasıtası ile inceleyebileceği ve bir suretini alabileceği, bu kayıtların, sadece hastanın tedavisi ile doğrudan ilgili olanlar tarafından görülebileceği kuralının yer aldığı, …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754861100)
+
 Dava, rıza dışı elden çıkan çekten dolayı borçlu olmadığının tespiti ve çekin istirdadı istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 …
 
 ## Sakarya BAM 7. HD 2021/2257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725352400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin ... isimli şahısla ticaret yaptığını, ...'ten alacaklı olan müvekkilinin, ...'ün de kendisinin alacaklı olduğu iddiası ile ... adında birinin yanına götürüldüğünü, ... olarak tanıştırılan şahıs ile ..., müvekkilinin yanında anlaşmaya varıp çekin direk olarak müvekkilinin adına cirolanmasına karar verdiklerini, icra takibi başlatıldığında müvekkilinin yanına ...'ın babasının oğlunun askerde olduğunu, çeklerin cirolandığından haberinin olmadığını, çeklerin geri çekilmesini istediğini, müvekkilinin kendisine düzenlenen bir oyun olabileceğini ve ...'ın da gerçekte kim olduğunu bilmediğinden çeki ızla icraya koyduğunu belirterek haksız ve kötü niyetli olarak açılmamış olan bu takipte, %20'den aşağı olmamak üzere kötü niyet tazminatının hükmedilmesine karşı karşı çıkarak dava lehlerine sonuçlanırsa alacağın %20'sinden az olmayan tazminat istediklerini talep etmiştir.
 
@@ -56,6 +60,8 @@ Eldeki davada, ilk derece mahkemesince; Kocaeli 8. İcra Müdürlüğü‘nün 2
 
 ## Sakarya BAM 7. HD 2021/2231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722806600)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; kambiyo senetlerinin illetten mücerret olduğunu, davacı tarafından kıymetli evrak olan bononun imzalanış sebebini açıklamaya çalıştığını ve hukuki dayanağı olmayan soyut iddia ve beyanlarda bulunduğunu, davacı tarafın dava dilekçesinin hukuki dayanaktan yoksun ve soyut iddialar/beyanlar ihtiva ettiğini, davacı tarafın senedin kendisine zorla imzalatıldığı iddiasını ileri sürerek soyut yargılamaya konu olmayacak hususları ileri sürdüğünü, kendisine zorla senet imzalatılan kişinin derhal gidip şikayetçi olmasının hayatın olağan akışına en uygun olan iken icra takibi yapıldıktan sonra davacının şikayette bulunduğunu beyan etmesinin huzurdaki davanın kötü niyetle açıldığını gösterdiğini, senede karşı senetle ispat kuralı gereğince davacının takibe konulan bononun bedelsiz olduğunu yazılı delille kanıtlaması gerektiğini, tüm bu nedenlerle; kötü niyetli olarak açılması sebebi ile uğranılacak herhangi bir zararda dava açma hakkı saklı kalarak %20'den aşağı olmamak üzere davacı aleyhine kötü niyet tazminatına hükmedilmesine, karar verilmesini talep etmiştir.
 
 …
@@ -70,12 +76,16 @@ tarafça usulüne uygun delillerle ispatlanması gerekeceğinden, Kocaeli Cumhur
 
 ## İstanbul BAM 15. HD 2021/1962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691912800)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Uyuşmazlık, TBK'nın 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanan istirdat ve menfi tespit talebine ilişkin olup, mahkemece davanın kabulüne, taraf vekillerinin kötü niyet tazminatı taleplerinin reddine dair verilen karara karşı, davacı tarafça kötü niyet tazminatı yönünden istinaf başvurusunda bulunulmuştur. Davacı, sözleşme gereğince davalıya teminat olarak verilen 25.000,00 Euro bedelli senedin davacı tarafça sözleşme konusu işlerin yapılmış olmasına rağmen davalı tarafından haksız şekilde İstanbul ... İcra Müdürlüğü' nün ... Esas sayılı dosya ile takibe konulduğunu, bu takip nedeniyle davacıdan 04/08/2016 tarihinde 64.742,46 TL tahsil edildiğini ileri sürerek davacı yandan İstanbul ... İcra Müdürlüğü' nün ... Esas sayılı dosyasından tahsil edilen 64.742,46 TL'nin istirdadına, yine aynı dosyadaki bakiye borç nedeniyle de davalıya borçlu olmadığının tespitine ve davalı aleyhinde kötüniyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiş; davalı davanın reddini savunmuş; mahkemece, davanın kabulü ile İstanbul ... İcra Müdürlüğü' nün ...
 Esas sayılı takip dosyasında davacıdan tahsil edilen toplam 113.856,66 TL'nin; 64.742,46TL'sinin tahsil tarihi olan 04/08/2016 tarihinden, 49.114,20TL'sinin tahsil tarihi olan 17/08/2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine, taraf vekillerinin kötü niyet tazminatı taleplerinin şartları oluşmadığından reddine karar verilmiştir. Davacı vekili istinaf dilekçesiyle, davalı yanın taraflar arasındaki ticari ilişkide ve baştan itibaren ne derece kötü niyetli hareket ettiğinin dosya kapsamında toplanan delillerle sabit olduğunu, bu nedenle mahkemenin kötü niyet tazminatı taleplerinin reddine ilişkin kararının usul ve yasaya aykırı olduğunu belirterek yerel mahkeme kararının kötüniyet tazminatı yönünden kaldırılması için istinaf kanun yoluna başvurmuştur. İcra ve İflas Kanunu’nun 67. maddesinde düzenlenen ve uygulamada “kötüniyet tazminatı” olarak adlandırılagelen tazminat türü, sadece ve ancak, takibe girişmekte kötüniyetli bulunduğu borçlu tarafından açıkça kanıtlanmış olan ya da öyle olduğu ayrıca kanıtlanmasına gerek bulunmaksızın dosya kapsamından açıkça anlaşılabilen alacaklıya yönelik bir yaptırım niteliğindedir.
 Alacağının varlığına maddi hukuk kuralları çerçevesinde inanarak icra takibine girişen, ancak bunu usul hukuku kurallarına uygun şekilde kanıtlayamadığı için itirazın iptali istemi reddedilen bir alacaklı, İ.İ.K.nun 67. maddesi anlamında “haksız” ise de, kötüniyetli olarak kabul edilebilmesine ve dolayısıyla, bu iki koşulun birlikte gerçekleşmesini açıkça şart koşan söz konusu hüküm çerçevesinde tazminatla sorumlu tutulmasına hukuken olanak yoktur. Tersinin kabulü, hak arama özgürlüğünü düzenleyen Anayasa’nın 36. maddesi hükmüne de aykırı düşer ( bkz. Yargıtay Hukuk Genel Kurulu'nun 27/04/2005 tarih 2005/19-286 E.- 2005/268 K. Sayılı kararı). Gerek kanun maddesinde, gerekse anılan Yargıtay Hukuk Genel Kurul kararında alacaklının kötüniyet tazminatına mahkum edilebilmesi, açıkça, takibin kötü niyetle yapılmış olması koşuluna bağlanmıştır. Hemen belirtilmelidir ki, alacaklının icra takibini kötüniyetli olarak yaptığı hususu, borçlu tarafından kanıtlanmalıdır.
 Yapılan bu açıklamalar ışığından somut olay incelendiğinde, mahkemece davalı yanın icra takibi yapmakta kötüniyetli olduğu hususu kanıtlanamadığı gerekçesiyle davacı tarafın kötüniyet tazminat taleplerinin reddine karar verilmesi isabetli olmuştur.
 
 ## Kayseri BAM 6. HD 2021/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695332900)
 
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ:Dava genel kredi sözleşmesinden kaynaklanan takipten dolayı borçlu olunmadığına ilişkin açılan menfi tespit davasıdır.Mahkemece davacının çek tazmin kredisi yönünden borçlu olmadığı kredi kartı borcu yönünden borçlu olduğuna karar verilmiş olunup bahse konu karara karşı yalnızca davalı tarafından istinaf yasa yoluna baş vurulduğu görülmüştür.Davacı, Kayseri Genel İcra Dairesi'nin ...Esas sayılı dosyasına dayanak olan GKS'de kefil konumundadır.
 Davacının kefaletini düzenleyen 15.maddenin incelenmesinde, davacının kefil olduğu meblağın, kefalet tarihinin ve müteselsil kefalet türünün ve kefalet tarihinin el yazısı ile yazılıp imalandığı, uyaptan temin edilen nüfus kaydına göre davacının kefalet tarihinde bekar olduğu, dolayısı ile TBK'nun 583.maddesinde düzenlenen kefaletin geçerlilik şartlarının yerine geldiği yani davacının usulüne uygun bir şekilde kefil olduğu görülmüştür ve davacı imzasını inkar etmemektedir.Davalı banka Kayseri Genel İcra Dairesinin ...Esas sayılı takip dosyasında ...-...-...--...-...-...-...-...-...-...-... numaralı çek yaprakları için her bir çekin ödeme tarihinden başlamak üzer her bir çek için asıl alacak, işlemiş faiz ve BSMV talep edildiği görülmüştür.
@@ -85,6 +95,8 @@ Yine 24.05.2021 tarihli bankacı bilirkişi raporunda; davacı bankanın dava ta
 Asliye Ticaret Mahkemesinin 2020/838 esas 2021/656 karar sayılı ilamının kaldırılarak davalı banka tarafından ödenen ve nakit alacağa dönüşen ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... numaralı çek bedellerinden dolayı borçlu olduğunun tespiti ile açılan davanın reddine karar vermek gerekmiştir.Davalı, davacının kötü niyet tazminatına mahkum edilmesini talep etmiştir. Menfi tespit davasının reddi halinde davalı yararına kötü niyet tazminatına karar verilebilmesi için dava konusu icra takibi yönünden takibin durdurulması ya da icra veznesine giren paranın alacaklıya ödenmemesi için ihtiyati tedbir kararı verilmiş ve tedbirin de uygulanmış/infaz edilmiş olması gerekir. Somut olayda ise davacının menfi tespit davası yönünden istenmiş ve mahkemece de verilmiş herhangi bir ihtiyati tedbir kararı bulunmadığından şartları oluşmayan davalının kötüniyet tazminatı talebinin reddine karar verilmesinde usul ve yasaya aykırı bir yön görülmemiştir.
 
 ## Kayseri BAM 6. HD 2021/1815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695037700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :Davacı, davalılardan tazminat talep etmiş ise de davacı yararına tazminata hükmedebilmek için icra takibinin haksız başlatılması ve aynı zamanda kötü niyetle başlatıldığının ispat edilmesi gerekir. Somut olay ve yapılan tüm açıklamalar bir bütün halinde değerlendirildiğinde, davacı tarafça davalıların kötü niyetle takip başlattığı ispat edilemediğinden davacının tazminat talebinin reddine karar vermek gerekmiş "1-Davacının davalı ...T.A.Ş. aleyhindeki davasının pasif husumet yokluğu nedeni ile HMK’nun 114/1-d ve 115/2 maddeleri uyarınca REDDİNE,2- Davacının davalı ...
 
@@ -99,12 +111,16 @@ ile satıldığını, ancak buradan yapılan tahsilat Kayseri 1.
 
 ## İstanbul BAM 44. HD 2021/1691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722506500)
+
 Bu durumda mahkemece her ne kadar sebepsiz zenginleşme hükümleri çerçevesinde olayın değerlendirildiği, davacının sebepsiz zenginleşmediğini usulen ispat yükü kendisine ait olan davacının kanıtlayamadığı, belirtilmişse de, somut olay çerçevesinde yapılan değerlendirmenin dosya kapsamına uygun düşmediği ve gerekçenin hatalı olduğu, uyuşmazlığın İİK 72 mad. gereğince düzenlenen menfi tespit ile TTK hükümlerine göre çözümlenmesi gereken uyuşmazlık olduğu, buna göre çekte sahtecilik iddiasının mutlak defi olarak herkese karşı sürdürülebileceği burada ispat yükünün çekteki imzanın davacı şirket yetkilisine ait olduğunu iddia eden tarafa ait olacağı, somut olayda, dava konusu çekteki imzanın keşide tarihi itibariyle davacı şirket yetkililerine ait olmadığı ve çekin geçersiz olduğunun bilirkişi raporu ile ispatlandığı ve bu sebeplerle davanın kabulüne karar verilmesi gerektiği anlaşılmakla davacı vekilinin istinaf dilekçesinin kabulü ile 6100 Sayılı HMK'nın 356/1-b/2. maddesi gereğince ilk derece mahkeme- sinin kararının kaldırılmasına, fakat yapılan hata yeniden bir yargılamayı gerektirmediğinden, mahkemece re'sen davanın kısmen kabulüne ve davacının İstanbul ... İcra Müdürlüğü'nün ...
 E sayılı dosyasınında yapılan takipten dolayı davalılara borçlu olmadığının tespitine ve takibin iptaline, fakat davacı tarafından İİK 72. maddesine dayalı olarak kötü niyet tazminatı isteminde bulunulmuşsa da, dava konusu çek üzerinde son hamil olarak görülen davalı tarafından takibe konu edildiği, keşideci olan davacı ile son hamil arasında her hangi bir ticari ilişkinin bulunmadığı dolayısıyla çekteki imzanın davacıya ait olup olmadığının takip alacaklısı bu davalı tarafından bilinemeyeceği açık olduğundan bu davalının icra takibi yapmakta kötü niyetli olduğunun kabulünün mümkün bulunmadığı yapılan takibin kötü niyetli gerçekleştirildiğine dair dosyada bir delil bulunmadığından kötü niyet tazminat talebinin reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile, 2- İstanbul 16. Asliye Ticaret Mahkemesi'nin 14/09/2018 tarih, 2013/288 E., 2018/790 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b/2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722001100)
 
 Rıza dışı elden çıkan çekten dolayı menfi tespit davasında, son hamil ve cirantalar arasında zorunlu dava arkadaşlığı bulunmadığından, HMK 24/2. maddesi uyarınca kanunda açıkça belirtilmedikçe, hiç kimse kendi lehine olan davayı açmaya veya hakkını talep etmeye zorlanmayacağından, rıza dışında elden çıkan çekten dolayı borçlu olunmadığının tespiti davasının, çeki elinde bulunduran hamile karşı açılması gerektiğinden, davacı tarafça aleyhine Bakırköy ... İcra Müdürlüğü'nün ... esas sayılı dosyasında takip başlatan davalı/ ...'a karşı dava açıldığından, davalı vekilinin diğer senet ilgililerinin hakkına dayanarak istinaf talebinde bulunma hak ve yetkisi bulunmadığından, davalı vekilinin istinaf talebinin reddine karar verilmiştir.
 3-Yerleşmiş Yargıtay uygulamaları ve Yargıtay Hukuk Genel Kurulu'nun 22/06/2021 tarihli 2017/(19)11-923 esas ve 2021/ 815 karar sayılı kararında belirtildiği üzere; doktrinde ve uygulamada “imzanın sahte olması”, “senet metninde sahtekârlık (tahrifat) yapılmış olması”, “borçlunun borçlanma ehliyetinin bulunmaması”, “senette zorunlu şekil koşullarının bulunmaması”, “imza sahibinin temsil yetkisinin bulunmaması”,“senedin zamanaşımına uğramış bulunması” gibi def'iler senedin hükümsüzlüğüne yönelik olup her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def'i olarak kabul edilmektedir. Davacı vekili dava dilekçesinde, müvekkiline ait davaya konu çekin de içinde bulunduğu 3 adet çeklerin çalındığını, icra takibine konu çekteki imzanın şirket temsilcisine ait olmadığını, bu nedenle icra takibine konu çek nedeniyle borçlu bulunmadıklarını iddia etmiştir.
@@ -122,6 +138,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istina
 
 ## İstanbul BAM 12. HD 2021/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692844200)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece hamil davalının, çeki keşideci dava dışı şirket ile ilk hamil ve ciranta konumunda olan davacı aleyhine takibe koymuş ise de, keşideci çeki yeniden tedavüle sokmakla lehtar/ciranta adına keşide etmeden önceki durumuna döneceğinden çek ilk kez tedavüle çıktığı sırada ciranta olarak çek arkasında unvan ve imzaları yer alan kişiler yönünden değil, keşideci ile hamil arasında bir sorumluluk olduğundan, alacaklı ciranta tarafından çek lehdarı/önceki cirantalar çek geriye ciro yolu ile yeniden keşidecinin eline geçtiğinde ilk hamil ve ciranta konumunda bulunan davacının sorumluluğu ortadan kalkacağı, çeklerin ikinci kez tedavülü halinde, sorumluluk ilk kez tedavüle çıktığında çekte imzası bulunan davacı değil, çeki ikinci kez tedavüle çıkaran keşideci dava dışı şirkete ait olacağı, önceki ciranta davacının sorumluluk zincirinde yer alması mümkün olamayacağı, davalı hamilin sadece çekleri kendisine ciro eden cirantalara ve keşideciye yönelebileceği gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -132,12 +150,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 35. HD 2021/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657449500)
+
 …
 
 : Yasal dayanak:Türkiye Cumhuriyeti Anayasası 142. maddesi, Hukuk Muhakemeleri Kanunu'nun 1,2,4. maddeleri, 634 sayılı kanunun Ek 1.maddesi, Türk Borçlar Kanunu 299, 313, 314, 315. maddeleri, Yargılama konusu olayda:Davacının, davalının şahıs firmasından araç kiralandığı ve davalı tarafa boş senet verildiğinden bahisle İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasından borçlu olmadığının tespiti ile ödenen paraların istirdatını ve %20 kötü niyet tazminatını talep ettiği, Davalının dava konusu bononun tüm zorunlu unsurları ihtiva ettiği ve teminat senedi olmadığını belirterek davanın reddini savunduğu ve %20 kötü niyet tazminatını talep ettiği, İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasının celbedildiği, Davalı tarafından davacılar aleyhine 15/09/2015 keşide tarihli 21.892,00 TL bedelli bonodan kaynaklı takip yapıldığının anlaşıldığı, Bilirkişi raporunun alındığı, Mahkeme, İstirdat davasının kabulüne, 4.427,77 TL ödenen bedelin istirdadına, menfi tespit davasının kabulüne ve kötü niyet tazminatına karar vermiştir. Dava, kambiyo senedinden kaynaklanan borcun bulunmadığına yönelik menfi tespit davasıdır.
 İstinafa konu dosyanın UYAP üzerinden gönderildiği 27/05/2020 tarihi itibariyle istinaf başvurusuna konu ilk derece mahkeme kararını inceleme görevinin dairemiz görevine giren işlerden sayılmadığı, görevli dairenin İstanbul BAM "12-13-14-43" Hukuk Daireleri olduğu, "Türk Ticaret Kanununda yer alan ticari işletmeyle ilgili her türlü davalar sonucu verilen hüküm ve kararlar" şeklinde sayılan işlerden olduğundan bu daireler tarafından bakılması gerektiğinden HMK. 352. maddesine göre ilk derece mahkemesi dosyasının görevli daireye gönderilmesi gerekmiştir.
 
 ## Adana BAM 9. HD 2021/1156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695926000)
 
 Davalı vekili cevap dilekçesi ile; davacı tarafın takip dayanağı yapılan senedin teminat senedi olduğuna ilişkin iddiasının soyut bir iddia olduğunu, somut hiçbir delile dayandırılmadığını, davacı tarafın iddiasını yazılı delil ile ileri sürmesi gerektiğini, takip dayanağı yapılan senedin, T.T.K 776/b maddesinde öngörülen kayıtsız şartsız bir bedeli ödeme vaadi taşıdığını ve bu nedenle davacının davasının reddi gerektiğini, takip dayanağı yapılan senet ile davacı tarafın ilşkilendirmeye çalıştığı Genel Kredi Sözleşmesine bakıldığında davalı tarafın genel kredi sözleşmesinde kefil, takip dayanağı yapılan senette ise avalist olduğunu bu nedenle dava tarafın iddialarını kabul etmediklerini davanın reddine karar verilmesini talep etmiştir.
 

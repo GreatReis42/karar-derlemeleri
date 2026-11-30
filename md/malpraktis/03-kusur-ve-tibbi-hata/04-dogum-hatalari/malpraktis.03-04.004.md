@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/10420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707318900)
+
 Davacılar, 12/02/2016 tarihinde davalı hastanede bebeklerinin doğumun gerçekleştiği sırada bebeğin saçlı başının görünmesine rağmen davalı hastane çalışanı...'in ilgili doktorun gelmediği gerekçesi ile doğumu başlamış olan bebeği davacı anne ...’in uyarısına rağmen önce eli ile itekleyerek bebeğin rahim içinde kalmasına neden olduğunu, tampon yaparak bebeğin ana rahminden çıkışını engellediğini, bebeğin uzunca bir süre bu şekilde kaldığını ve doktorun gelmesinin beklendiğini, bilahare doktorun gelmesi ile bebeğin başının serbest bırakıldığını ve doğumun gerçekleştiğini, bebeğin yaklaşık onbeş dakika kadar ana rahmine geri itilmesi ile havasız kaldığını, bu durumdan dolayı bebeğin yoğun bakım ünitesine alınması gerektiği davalı hastanede de yoğun bakım ünitesi bulunmadığından İzmir Egepol Hastanesine sevk edilerek yoğun bakıma alındığını, ancak 02/05/2016 tarihinde Burak bebeğin vefat ettiğini, İzmir Cumhuriyet Başsavcılığınca konu ile ilgili başlatılan soruşturma kapsamında takipsizlik kararı verildiğini, maddi ve manevi yönden zarara uğradıklarını ileri sürerek;
 4.000,00 TL maddi, 800.000,00 TL manevi tazminatın 12/02/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınmasına karar verilmesini talep ve dava etmiştir.
 
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1. maddesi u
 
 ## Yargıtay 3. HD 2021/8955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693903600)
+
 Davacılar; davalı doktorların aşırı ağır kusurlu hareketleri ile yaptırılan doğum sırasında çocukları ...’in hipoksik kalması sonucunda beden tamlığının ciddi şekilde ihlal edildiğini, yaşamının ciddi tehlikeye atıldığını ileri sürerek; toplam 2.077 TL maddi, 90.000 TL manevi tazminatın 11/08/2005 tarihinden işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmişlerdir.
 
 Davalılar; hastaneye yattığı andan itibaren hem anne hem de bebek için gerekli tüm tetkiklerin özenli bir şekilde yapıldığını, davalı doktorların üzerlerine düşen tüm sorumlulukları yerine getirdiklerini savunarak davanın reddini dilemişlerdir.
@@ -57,6 +61,8 @@ değerlendirilebileceği belirtilmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün HUMK'nın 428. maddesi gereğince davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/11320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564811100)
 
 Davacı, 06.08.2007 tarihinde, davalı ... hastanede diğer davalı doktor tarafından sezeryanla doğumun gerçekleştirildiğini, işlem sonrası 3 gün hastanede yattığını ve taburcu olduğunu, taburcu olduktan sonra 2 ay boyunca sürekli idrar yollarında ağrılar olduğunu ve davalı hastaneye yeniden müracaat ettiğini, kendisine, yaşanan ağrıların normal olduğunun söylendiğini, şikayetlerinin devam etmesi üzerine dava dışı hastaneye başvurduğunu ve mesane ile böbrek bağlantısında plastik kablo benzeri bir alet takılı olduğunun tespit edilerek bunun operasyonla alındığını, davalı doktor ve hastanenin ağır hizmet kusuru olduğunu, kendisini yapılan işlem konusunda kesinlikle bilgilendirmediklerini, ayrıca doğumdaki yanlış müdahale nedeniyle çocukta şaşılık meydana geldiğini ileri sürerek 5.000,00 TL maddi, 30.000,00 TL manevi tazminatına davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2019/10896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559302700)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -89,6 +97,8 @@ Bu genel açıklamalardan sonra somut olaya bakılacak olursa; mahkemece dosyas�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/6411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515045300)
 
 Davacılar, davalı hastane ve doktorun gözetiminde ...'in dünyaya geldiğini, doğumu sırasında ve doğum sonrasında davalıların kusurlu davaranışları sonucunda bebeğin havale geçirdiğini, kalıcı "Mental Reterdasyon" tanısı konduğunu, gerekli dikkat ve özen gösterilmediği için çocuğun ömür boyu özürlü olarak yaşayacağını ileri sürerek, fazlaya dair hakları saklı tutularak, 10.000,00TL maddi, anne ve baba için 10.000,00TL'şer çocuk için 20.000,00TL manevi tazminatın faizi ile ödetilmesine karar verilmesini istemişlerdir.
 
@@ -106,6 +116,8 @@ SONUÇ:Yukarıda açıklanan nedenle hükmün davacılar yararına BOZULMASINA �
 
 ## Yargıtay 13. HD 2019/6035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514716700)
+
 Davacılar vekili, anne ...’un 26.05.2012 tarihinde doğum için davalı şirkete ait....hastanesinde yatışının yapıldığını, normal doğum sırasında doğumun zor bir şekilde seyretmesi üzerine anne tarafından sezeryan talep edildiğini ancak davalı doktorlarca normal doğum önerildiğini ve sonrasında doğumun bir türlü gerçekleşmemesi üzerine vakum yöntemi ile bebeğin doğurtulmaya çalışıldığını ve bu şekilde bebek ...'un doğduğunu, çocuğun doğar doğamaz beynine oksijen gitmediği ve beyininde ödem oluştuğundan yeni doğan yoğun bakım ünitesine alındığını, davacı bebek ...'un doğduğu günden itibaren bir çok hastanede tedavi gördüğünü ve en son ... ... ...
 
 …
@@ -121,6 +133,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle hükmün temyiz eden davacılar 
 
 ## Yargıtay 13. HD 2018/9451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468953700)
+
 Davacılar, müşterek çocukları, davacı ...'ın davalı hastanede diğer davalı Dr. ...'un kontrolünde doğduğunu, hamilelik döneminde tüm kontrol, muayene ve takibinin davalı doktor tarafından diğer davalı hastanede yapıldığını, davalı doktorun yanlış işlemi ve davacı ...'ı normal doğuma almak için ısrarı üzerine normal doğumda davacı çocuk ....ın sinirlerinin zarar gördüğünü, sol kolunda fiziksel sorun oluştuğunu ve işlev kaybı meydana geldiğini, bu durumun davalı doktorun mesleğin gerektirdiği gerekli özen ve ihtimamı göstermemesinden kaynaklandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, ... için 50.000,00 TL maddi, 50.000,00 TL manevi, ... için 50.000,00 TL maddi, 50.000,00 TL manevi, ... için 100.000,00 TL maddi 200.000,00 TL manevi olmak üzere toplam 500.000,00 TL tazminatın davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -135,6 +149,8 @@ O halde mahkemece, doğum öncesindeki muayene ve tedavilere ilişkin tüm bilgi
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2018/5182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426753700)
 
 Davalı vekili; ceza davası sonucunda verilen hükmün açıklanmasının geri bırakılmasına dair kararın hukuk mahkemesi yönünden bağlayıcı olmayacağını, adli tıp raporundaki yaralanmanın doğum sırasında yapılan usule uygun tıbbi müdahale sırasında oluşmuş olabileceğini, müvekkilinin hukuka aykırı bir eylem gerçekleştirmediğini belirterek yasal dayanaktan yoksun davanın reddi gerektiğini savunmuştur.
 
@@ -152,6 +168,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle davalı yararın
 
 ## Yargıtay 13. HD 2018/4944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420519000)
+
 Davacılar, davacı ...'nün davalı hastanede dava dışı Doktor ... tarafından gebelik süreci boyunca takip edildiğini, 29.08.2011 tarihinde davacı ...'nün karnındaki bebeğinden herhangi bir hareket hissetmemesi nedeniyle davalı hastaneye gidildiğini, burada davalı Doktor ... tarafından kontrol edildiğini ve herşeyin normal olduğu bilgisinin verildiğini, ancak eve gelindiği esnada başlayan kanama neticesi tekrar gidilen hastanede bu defa doğumun başladığının söylenerek kendisinin bir ebe nezaretinde doğumhaneye alındığını, bu ebenin de bir hizmetliye bu davacıyı teslim ederek yanından ayrıldığını, hizmetlinin acil çağrısı üzerine davalı doktorun doğumhaneye geldiğini, ancak anne karnındaki bebeğin kaybedildiğini, daha sonra davalı doktorun aslında yabancı uyruklu olup denklik belgesine sahip olmaması nedeniyle doktor sıfatına da haiz olmadığının öğrenildiğini beyan ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000.00 TL maddi, 50.000.00 TL manevi tazminat olmak üzere toplam 55.000.00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar; davanın haksız açıldığını savunarak, davanın reddini dilemişlerdir.
@@ -167,6 +185,8 @@ Açıklanan nedenlerle, mahkemece yapılması gereken iş, Üniversitelerin ilgi
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/2174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319727000)
 
 Davalılar, davanın reddini dilemişlerdir.
 
@@ -185,6 +205,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yarar
 
 ## Yargıtay 13. HD 2016/11289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230105600)
+
 Davacı, davalı hastanede çalışan diğer davalı doktor tarafından hamilelik sürecinin takip edilerek bu kapsamda en son 03.06.2012 tarihinde davalı doktora başvurduğunu, doktor tarafından kontrollerinin yapılarak 09.06.2012 tarihinde hastaneye tekrar gelmesinin söylendiğini, belirtilen tarihte hastaneye başvurduğunu, davalı doktor tarafından saat 13.00 ‘te yapılan kontrolde her şeyin normal olduğunun söylendiğini, bu saatten doğumun gerçekleştiği 23.00 saatine kadar anne karnındaki suyun bittiği bildirilmesine rağmen hiç bir kontrolün yapılmadığını, bebeğin uzun süre susuz kalması nedeniyle dışkılayarak dışkısını yutması nedeniyle davalı tarafların ihmali sonucu vefat ettiğini ileri sürerek; fazlaya ilişkin haklarını saklı tutarak 100 TL maddi tazminat, davacı anne için 50.000 TL ve baba için 30.000 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı taraflar savunmalarında, gerekli tıbbi müdahalenin yapıldığını kusurlarının bulunmadığını savunarak davanın reddini dilemişlerdir.
@@ -201,6 +223,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yar
 
 ## Yargıtay 13. HD 2016/9071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217964500)
+
 Davacılar, davacılardan Veli'nin eşi, Cuma ve ...annesi, ... ise kızı olan ...'nün hamile iken takibinin ve sonrasında doğumunun davalı hastanede yapıldığını, doğum sonrasında hayatını kaybettiğini, hamilelik sürecinin normal seyrinde devam ettiğini ve doğum için 19/08/2011 tarihine randevu verildiğini, ancak randevu gününün bir gün öncesinin akşamında müteveffanın sancılarının başladığını, müteveffanın 18/08/2011 günü davalı Dr. ... tarafından sezaryenle doğum için ameliyata alındığını, doktorun ameliyatı yapar yapmaz hastaneyi terk ettiğini, ameliyat sonrası müteveffanın kanamasının durmadığını ve doktorun hemen hastaneden ayrılması nedeniyle müteveffaya bir süre yardımcı sağlık personelinin müdahale ettiğini, kanama durdurulamayınca hemşireler tarafından doktorun arandığını, ancak bir süre doktora ulaşılamadığını, bir saat sonra hastaneye gelen doktorun müteveffayı yeniden ameliyata aldığını, hastanın rahminin alınması gerektiğini bildirilerek davacı ...'den gerekli imzaların alındığını, hastanın 3. kez ameliyata alınarak rahim ameliyatı yapıldığını, kanamanın durmaması nedeniyle hastanın Gaziantep Üniversitesi Tıp Fakültesine sevk edildiğini, davalı Hastane ve doktorun kusurlu
 ve yanlış tedavileri sonucu iç organları parçalanmış olan müteveffanın vefat ettiğini, davalı hastanenin gerekli tıbbi malzemeleri bulundurmaması ve davalı doktorun ise özen borcuna aykırı davranması nedeniyle Selma'nın hayatını kaybettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 2.000,00.-TL maddi 150.000,00.-TL manevi tazminatın davalılardan tahsilini istemiştir.
 
@@ -214,6 +238,8 @@ Mahkemece, Adli Tıp Kurumu raporu esas alınarak davalıların kusuru bulunmad�
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/7357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221964100)
 
 Davacılar, davalı ...'in davalı Hastanede kadın doğum uzmanı olduğunu, eşinin doğumunun hastanede doktor tarafından gerçekleştirildiğini, doğumda küçük ...'in omuz takılması sonucunda sol kolunun sakat kaldığını, davalıların gerekli dikkat ve ihtimamı göstermeyerek, kusurlu davrandığını, diğer davalı Hastanenin de, istihdam eden sıfatıyla sorumlu olduğunu, manevi yönden çöküntüye uğrayıp, ruhsal bütünlüklerinin ağır şekilde ihlale uğradığını ileri sürerek, 10.000 Tl. maddi, 55.000 manevi tazminatın 15.5.2003 tarihinden, itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişlerdir.
 

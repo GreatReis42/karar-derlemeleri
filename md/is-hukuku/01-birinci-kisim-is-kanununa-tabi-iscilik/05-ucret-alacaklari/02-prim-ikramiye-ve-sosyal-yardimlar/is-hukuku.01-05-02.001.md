@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145676500)
+
 Ücret, ekonomik yönden üretimde kullanılan bedensel ve düşünsel insan gücünün karşılığı için ödenen bir bedeldir. Ayrıca ücret, iş sözleşmesinin kurucu unsurlarından olmakla birlikte Anayasal olarak güvenceye kavuşturulmuş ve 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın (Anayasa) 55. maddesinde ücretin emeğin karşılığı olduğu belirtilmiştir. 4857 sayılı Kanun'un 32. maddesinin 1. fıkrasında ise “Genel anlamda ücret bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutardır.” şeklinde tanımlanmıştır. Kanun’da ücretin eklerinin neler olduğu müstakilen düzenlenmemiş olmakla birlikte, 32. maddenin 2. fıkrasındaki “…banka hesabına yatırılacak ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkakının...” ibaresi gereğince ücretin yanı sıra prim ve ikramiye ücretin eki olarak İş Kanunu'nda ifadesini bulmuştur.
 
 ## Yargıtay 9. HD 2026/4425 K.

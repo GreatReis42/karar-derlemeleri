@@ -25,14 +25,20 @@ Maddenin ikinci fıkrasında, belirsiz alacak veya tespit davası açılabilen d
 
 ## Yargıtay HGK 2025/265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152410800)
+
 Davanın tamamen ıslahı mümkün olduğu gibi kısmen ıslahı da mümkündür. Ancak ıslahın yapılma zamanı 6100 sayılı Kanun’da sınırlandırılmış ve 6100 sayılı Kanun'un“Islahın zamanı ve şekli” başlıklı 177. maddesinin 1. fıkrasında, tahkikatın sona ermesine kadar ıslahın yapılabileceği düzenlenmiştir. Yine ıslahın sayısı da sınırlandırılmış ve 6100 sayılı Kanun'un 176. maddesinin 2. fıkrasında aynı davada tarafların ancak bir kez ıslah yoluna başvurabilecekleri düzenlenmiştir.
 
 ## Yargıtay HGK 2024/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007557400)
 
 Belirsiz alacak davasının düzenlenme nedeni, davacının dava açarken alacağının tümü için dava açmak istediği hâlde, alacağının miktarını belirlemesi imkânsız veya kendisinden beklenemeyecek olmasıdır. Davacının belirsiz alacak davası açarken amacı alacağının tümünü dava etmek ve tümü hakkında karar verilmesini sağlamaktır. Kısmi dava açmakta olduğu gibi, alacağının bir kısmını dava etmek değildir. Dava dilekçesinde belirttiği talep sonucu da geçicidir, dava açarken asıl amacı alacağının belirlenir belirlenmez bu miktar üzerinden karara bağlanmasıdır. Belirsiz alacak davasında davacıya alacağını belirlemesinin imkânsız veya kendisinden beklenemeyecek olduğu istisnai bir durumda böyle bir dava açma olanağı tanınmıştır. Kanun koyucu alacağın belirlenmesinin imkânsız veya kendisinden beklenemeyecek durumda olması hâlinde belirsiz alacak davası açma imkânı tanıdığına göre, böyle bir davanın sonuçlarının da amaca uygun olarak değerlendirilmesi gerekir.
 Bu nedenle talep sonucu hangi tarihte kesin olarak belirtilirse belirtilsin, dava açıldığı tarihte kesin talep sonucu miktarınca zamanaşımı süresi kesilmiş sayılmalıdır (Hakan Pekcanıtez, Belirsiz Alacak Davası (HMK md.107), Ankara 2011, s. 59).
 
 ## Yargıtay HGK 2023/108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919402300)
 
 6100 sayılı HMK ile birlikte, belirsiz alacak davası açma imkanı tanınmak suretiyle belirsiz alacaklar bakımından hak arama özgürlüğü genişletilmiş; bununla bağlantılı olarak da hukuki yarar bulunmadan kısmi dava açma imkanı da sınırlandırılmıştır. Zaman zaman, 6100 sayılı HMK ile birlikte kabul edilen belirsiz alacak davası ile kısmi davaya ilişkin yeni düzenlemedeki sınırın tam olarak tespit edilemediği, birinin diğeri yerine kullanıldığı görülmektedir. Oysa bu iki davanın amacı ve niteliği ayrıdır. Alacak, belirli veya belirlenebilir ise, belirsiz alacak davası açılamaz; ancak şartları varsa kısmi dava açılması mümkündür. Kanunun kısmi dava açma imkanını sınırlamakla birlikte tamamen ortadan kaldırmadığı da gözetildiğinde, belirli alacaklar için, belirsiz alacak davası açılamasa da, şartları oluştuğunda ve hukuki yarar bulunduğunda kısmi dava açılması mümkündür. Aksi halde, sadece ya belirsiz alacak davası açma veya belirli tam alacak davası açma şeklinde iki imkandan söz edilebilir ki, o zaman da kısmi davaya ilişkin 6100 sayılı Kanunun 109. maddesindeki hükmün fiilen uygulanması söz konusu olamayacaktır.
 Çünkü belirsiz alacak davası, zaten belirsiz alacak davasının sağladığı imkanlardan yararlanarak açılabilecek; şayet alacak belirli ise de, o zaman sadece tam eda davası açılabilecektir.

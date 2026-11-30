@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/6485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448012800)
+
 Davacı vekili, müvekkilinin davalı ... şirketinin yetkili acentesi olan diğer davalı ile konut paket ve kasko sigorta sözleşmeleri yaptığını, primlerini ödediği halde sigorta poliçelerinin 30.06.2006 tarihinde haksız olarak iptal edildiğini, ileri sürerek acenta ... Sigortaya ödedikleri 4.517,21 TL prim bedelinin sebepsiz zenginleştikleri tarih olan 30.06.2006 tarihinden itibaren reeskont faizi ile davalılardan müteselsilen tahsilini, talep ve dava etmiştir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2013/5055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807115600)
+
 Davalı ... Makine.
 
 …
@@ -52,9 +56,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle, hükmün temyiz eden davalı ... Hiz. T
 
 ## Yargıtay 3. HD 2013/2091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256121700)
+
 2797 sayılı Yasanın, 6110 sayılı Yasanın 8.maddesi ile değişik 14.maddesi gereğince nitelendirmenin İİK'nun 89.maddesine dayalı olmasına ve mahkemece sebepsiz zenginleşme nitelendirmesinin de yapılmamış olmasına göre, banka tarafından sahte işleme göre ödenen istirdat için açılan dava nedeniyle verilen kararın temyiz incelemesi Dairemizin görevi dışında olup, gerekli inceleme görevi 11.Hukuk Dairesi tarafından yapılmalıdır.
 
 ## Yargıtay 10. HD 2013/321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244896400)
 
 Mahkemece, bozmaya uyularak asıl dava yönünden davanın kısmen kabulüne birleşen davalardan ....arafından açılan davanın kabulüne, davacı ... tarafından açılan davada ise; Kurum yönünden davanın kabulüne, diğer davalılar yönünden husumet yokluğundan davanın reddine karar verilmiştir.
 
@@ -68,9 +76,13 @@ SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2012/40174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61511700)
+
 İnceleme konusu karar, sebepsiz zenginleşmeye dayalı istirdata ilişkin Asliye Hukuk Mahkemesi kararına ilişkin olup, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 3. Hukuk Dairesinin görevi içine girmektedir.
 
 ## Yargıtay 10. HD 2012/23729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150985700)
 
 Mahkemece; mirasçı konumunda bulunan davalıların mirası reddetmiş olmaları nedeniyle, dava konusu borçtan sorumlu olmadıkları kabul edilerek, davanın reddine karar verilmiş ise de; mahkemenin bu kararı eksik inceleme ve yanılgılı değerlendirmeye dayalıdır.
 
@@ -84,6 +96,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/18764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813152900)
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; davacının iptal edilen takipte ödediği 31.825,00 TL'yi davalıdan tahsil etmek için ilamsız icra takibi başlattığı, başlatılan bu takibe davalının itiraz ettiği ve takibin durduğu, bunun üzerine davacı tarafın eldeki itirazın iptali davasını açtığı; iptal edilen icra takibinde borçlu olmadığı parayı cebri icra tehdidi altında ödediğini iddia eden davacının, şartları varsa, İİK'nın 72/7. maddesi uyarınca cebri icra tehdidi altında ödediği paranın kendisine geri verilmesi için istirdat davası açabileceği, elde usulünce açılmış bir istirdat davasının bulunmadığı gerekçesiyle davacının itirazın iptaline yönelik davasının reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -95,6 +109,8 @@ Mahkemece toplanan deliller ve dosya kapsamına göre; davacının iptal edilen 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2012/7646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105185500)
 
 Somut olaya gelince, dosyada mevcut bilgi ve belgeler ile dava konusu ödemelerin, davacı tarafından taksitler halinde, en son 14/07/2007 günü ödendiği ve Yargıtay 6. Ceza Dairesi'nin 17/03/2009 tarihli 2006/1736 2009/5175 E.K. sayılı ilamı ile sebepsiz zenginleşmenin öğrenildiği anlaşılmıştır. Davacı, 04/11/2010 tarihinde, eldeki istirdat davasını açmıştır. Mahkemece, davacının eylemini haksız fiil olarak nitelendirmiş ve eylemin aynı zamanda T.C.K. hükümlerine göre uzamış ceza zamanaşımı süresinin esas alınması gerektiği gerekçesiyle davalının zamanaşımı defi'nin reddine, davanın kabülüne, karar verilmiştir.
 
@@ -252,6 +268,8 @@ Dolayısıyla kesinleşen karar da davacı ile takip borçluları arasında muva
 
 ## İstanbul BAM 3. HD 2026/776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203267200)
+
 Davacı ile İstanbul 31. İcra Müdürlüğü'nün ... Esas sayılı dosyasına yönelik karşılıklı anlaşmaya varılarak protokol imzalandığını, davacının işbu icra dosyası borcuna yönelik kendi rızası ile protokol ile senetler verdiğini ve ödeme yaptığını, haciz tarihlerinin 10.01.2019 ile 21.02.2019, ödeme tarihinin ise 01.07.2019 tarihi olduğunu, davacının protokoldeki ve senetlerdeki imzasına yönelik itirazının da bulunmadığını, davacının davasında, "haciz baskısı altında kalarak baskı senetler verdiğini ve akabinde de ödeme yaptığı" iddiasında bulunduğunu, ancak haciz tehdidi ve baskısı altında kalınarak senet imzalanması durumunda dahi TBK.
 
 …
@@ -260,6 +278,8 @@ Gelinen noktada, icra takibinin davacı şirket adına yapılmamış olması, ba
 Somut olayda da, yapılan ödemeyle, ilk bakışta icra dosyasının borçlusunun ödeme tutarı miktarınca borcunun söndüğü, bu nedenle menfaat temin edenin dava dışı asıl borçlu şirket olduğu, sebepsiz zenginleşme davasının muhatabının da anılan şirket olması gerektiği düşünülebilirse de; davacı bu ödemeyi asıl borçlunun borcundan kurtulması amacıyla kendiliğinden değil, haciz tehdidinden korunmak amacıyla …
 
 ## İstanbul BAM 3. HD 2026/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203030500)
 
 Davacı vekili 01/02/2024 tarihli ıslah dilekçesi ile;fazlaya dair hakları saklı kalmak üzere 80.000,00 KTL olarak ikam ettikleri alacak davasındaki dava değerini 6.411,00 TL daha arttırarak harcını ödedikleri,ayrıca istirdata dönüşen 7.852,00 TL içinde harcın yatırıldığını belirterek toplam 94.263,00-TL.nın herbir ödeme tarihinden itibaren faiziyle davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -270,5 +290,7 @@ Mahkeme, taraflar arasındaki yazışmalardan da görüleceği üzere abonelik t
 hizmetinden kaynaklı olarak haksız bir şekilde tahsil edilen 85.756,16 TL’nin ödeme tarihlerine göre yasal faiz işletilmek suretiyle davalıdan tahsili gerektiği gerekçesi ile;
 
 ## İstanbul BAM 37. HD 2026/655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202632300)
 
 Islah dilekçesinde iddia olunan maddi vakıa, iki adet güzellik salonu işletmek amacıyla kurulmak istenen adi ortaklığın faaliyete geçmemiş olması sonrasında kandırıldığını idrak eden davacı tarafından adi ortaklık ilişkisi adına gönderildiği iddia olunan paraların sebepsiz zenginleşmeden kaynaklı istirdatı istemine ilişkindir. Bu durumda davanın hukuki sebebi, borçlar hukukunu ilgilendiren sözleşme öncesi sorumluluk, irade fesadı halleri ile sebepsiz zenginleşme teşkil etmektedir.

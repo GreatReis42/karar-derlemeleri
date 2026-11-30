@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 22. HD 2014/9660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109101600)
+
 Davacı vekili, davacı aleyhine başlatılan icra takibine konu senedin işe girerken teminat amaçlı alındığını, boş olarak sadece imzalı şekilde düzenlenmiş senedin boş kısımlarının sonradan doldurularak kötüniyetli bir şekilde takibe konulduğunu, davacının davalıya karşı herhangi bir borcu bulunmadığını ileri sürerek, davacının borçlu olmadığının tespitine, davalıların kötü niyetli işlemleri sebebi ile %40 tan az olmamak üzere aleyhlerinde ayrı ayrı tazminata mahkum edilmesine karar verilmesini istemiştir.
 
 Davalı, C.. A.., davaya konu senedin davacının borcu sebebi ile davacı tarafından verildiğini savunarak, davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA 
 
 ## Yargıtay 19. HD 2014/4510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106990200)
+
 Davalı vekili, davacının dava konusu senedin açık senet olarak verildiği ve müvekkilinin bunu aralarındaki anlaşmaya aykırı şekilde doldurduğu iddiasını yazılı delille kanıtlaması gerektiğini, bononun teminat senedi olarak değil davacının borcuna karşılık düzenlendiğini, davacının yaptığı ödemelerin önceki borçlarına ilişkin ödemeler olduğunu, dava konusu bono bedelinin ödenmediğini, Y..
 
 …
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 22. HD 2013/2454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511625400)
+
 Davacı vekili, müvekkilinin işe girerken davalı şirket tarafından kendisinden açık senet ve imzalı boş belge alındığını, işverenin ... Çikolata Bayiliğini bırakınca işine son verildiğini, davalı işverenin müvekkili işe girerken imzaladığı boş belgeyi doldurarak işten istifa ettiği şeklinde gerçeğe aykırı olarak düzenlediklerini ve haklarında ... ....
 
 …
@@ -63,6 +69,8 @@ Söz konusu senedin borca karşılık imzalandığının her iki tarafça kabul 
 Temyize konu kararın hüküm fıkrasının .... paragrafında yer alan "Asıl alacağın %40 oranında kötüniyet tazminatının davalıdan alınarak davacıya verilmesine” hükümden çıkartılmasına hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2013/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/249634000)
 
 Davacı, ... ile arasında 01/02/2008 tarihinde borç yenileme ve erteleme anlaşması imzalandığını, anlaşmada 320.000,00 € bakiye borcunu 31/12/2008 tarihinde ödeyeceğinin kararlaştırıldığını, borç için kendisine ait ... ilçesi, ... Beldesinde bulunan 3883 nolu parsel üzerindeki A blok 1 ve 2 nolu dükkan üzerine 525.000,00 TL üzerinden 31/12/2008 tarihinde ipotek tesis edildiğini, aynı sözleşmenin 4.maddesinde de ipoteklerin borcu karşılamaması ya da döviz değerinde meydana gelebilecek muhtemel artışlar sebebiyle alacağın artması halinde bu alacağı da karşılamak için 31/12/2008 vade tarihli, 150.000,00 € bedelli bir adet teminat senedi verildiğini, borç ödendiğinde senedin iade edileceğini,.... Asliye Hukuk Mahkemesinin 2009/28 D.İş dosyası üzerinden senete istinaden ihtiyati haciz kararı alınıp bu kararın Alanya 3.
 
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/1323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014065500)
+
 Davacılar vekili, müvekkili ...’in dava dışı Göksel denizcilik ve Ticaret A.Ş.’deki hisselerini devretmesi nedeniyle, bu hisse devrinden önceki döneme ait bilinmeyen bir şirket borcunun ortaya çıkması halinde alıcıların hisse devir bedeline ilaveten fazladan yapacakları ödemeden kaynaklanabilecek zararlarının teminatı olmak üzere bir senet düzenlenmesine karar verildiğini, müvekkili şirket tarafından teminat olarak kullanılmak ve bu hususun hisse devir sözleşmesine yazılması koşuluyla lehtarı davacı ..., kefili diğer davacı ... olan teminat senedinin düzenlendiğini, bu ilişkiyi açıklayan bir de sözleşme imzalandığını, davalı şirketin bu senede dayanarak müvekkilleri aleyhine icra takibi yaptığını, davalı şirket yetkilileri hakkında bedelsiz senedi takibe koymak suçundan yaptıkları suç duyurusuna ilişkin soruşturma dosyasında, şirket yetkililerinin Göksel Denizcilik aleyhine yapılan takip dolayısıyla zararlarının meydana geldiğini, bu nedenle senedi takibe koyduklarını beyan ettiklerini, ancak bu dosyanın İİK’nun 78. maddesi gereğince işlemden kaldırıldığını, teminat için verilen senedin takip konusu yapılamayacağını ileri sürerek borçlu olmadıklarının tespitine, teminat senedi ile
 buna dayalı takiplerin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +105,8 @@ Somut olay değerlendirildiğinde, hisseleri devredilen dava dışı şirketin, 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884642400)
 
 Davacı vekili, müvekkilinin davalıdan 28/04/2004 ve 20/03/2004 vadeli bonolardan dolayı toplam 50.000 Dolar alacağı bulunduğunu, alacağın tahsili amacıyla başlatılan kambiyo senetlerine özgü iflas yoluyla takibe itiraz edildiğini, itirazın yasal dayanaktan yoksun olduğunu ileri sürerek davalının itirazının kaldırılmasına ve iflasına karar verilmesini talep ve dava etmiştir.
 

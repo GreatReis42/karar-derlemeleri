@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/11289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230105600)
+
 Davacı, davalı hastanede çalışan diğer davalı doktor tarafından hamilelik sürecinin takip edilerek bu kapsamda en son 03.06.2012 tarihinde davalı doktora başvurduğunu, doktor tarafından kontrollerinin yapılarak 09.06.2012 tarihinde hastaneye tekrar gelmesinin söylendiğini, belirtilen tarihte hastaneye başvurduğunu, davalı doktor tarafından saat 13.00 ‘te yapılan kontrolde her şeyin normal olduğunun söylendiğini, bu saatten doğumun gerçekleştiği 23.00 saatine kadar anne karnındaki suyun bittiği bildirilmesine rağmen hiç bir kontrolün yapılmadığını, bebeğin uzun süre susuz kalması nedeniyle dışkılayarak dışkısını yutması nedeniyle davalı tarafların ihmali sonucu vefat ettiğini ileri sürerek; fazlaya ilişkin haklarını saklı tutarak 100 TL maddi tazminat, davacı anne için 50.000 TL ve baba için 30.000 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı taraflar savunmalarında, gerekli tıbbi müdahalenin yapıldığını kusurlarının bulunmadığını savunarak davanın reddini dilemişlerdir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın davacılar yar
 
 ## Yargıtay 13. HD 2016/9071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217964500)
+
 Davacılar, davacılardan Veli'nin eşi, Cuma ve ...annesi, ... ise kızı olan ...'nün hamile iken takibinin ve sonrasında doğumunun davalı hastanede yapıldığını, doğum sonrasında hayatını kaybettiğini, hamilelik sürecinin normal seyrinde devam ettiğini ve doğum için 19/08/2011 tarihine randevu verildiğini, ancak randevu gününün bir gün öncesinin akşamında müteveffanın sancılarının başladığını, müteveffanın 18/08/2011 günü davalı Dr. ... tarafından sezaryenle doğum için ameliyata alındığını, doktorun ameliyatı yapar yapmaz hastaneyi terk ettiğini, ameliyat sonrası müteveffanın kanamasının durmadığını ve doktorun hemen hastaneden ayrılması nedeniyle müteveffaya bir süre yardımcı sağlık personelinin müdahale ettiğini, kanama durdurulamayınca hemşireler tarafından doktorun arandığını, ancak bir süre doktora ulaşılamadığını, bir saat sonra hastaneye gelen doktorun müteveffayı yeniden ameliyata aldığını, hastanın rahminin alınması gerektiğini bildirilerek davacı ...'den gerekli imzaların alındığını, hastanın 3. kez ameliyata alınarak rahim ameliyatı yapıldığını, kanamanın durmaması nedeniyle hastanın Gaziantep Üniversitesi Tıp Fakültesine sevk edildiğini, davalı Hastane ve doktorun kusurlu
 ve yanlış tedavileri sonucu iç organları parçalanmış olan müteveffanın vefat ettiğini, davalı hastanenin gerekli tıbbi malzemeleri bulundurmaması ve davalı doktorun ise özen borcuna aykırı davranması nedeniyle Selma'nın hayatını kaybettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 2.000,00.-TL maddi 150.000,00.-TL manevi tazminatın davalılardan tahsilini istemiştir.
 
@@ -53,6 +57,8 @@ Mahkemece, Adli Tıp Kurumu raporu esas alınarak davalıların kusuru bulunmad�
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/15543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174609900)
 
 Davacılar, kızları ...'nın davalı hastanede 26.12.2002 tarihnde dünyaya geldiğini, doğumdan iki gün sonra bebekte hiçbir problem olmadığı, mevcut sarılığın önemsiz bir bebek sarılığı olduğu bildirilerek taburcu edildiklerini, bebeğin kontrolü için 3 gün sonra hastaneye gelmelerinin söylendiğini, hatta taburcu olduklarının ertesi günü başka bir vesile ile tekrar davalı hastaneye gittiklerinde yapılan kontrolde yine mevcut sarılığın önemsiz olduğu belirtildiğinden, randevu gününde kontrol için gittiklerini ancak bebekteki sarılık oranı yüksek çıkınca kendi hastanelerinde yoğun bakım ünitesi olmaması nedeniyle başka bir hastaneye gitmelerinin söylendiğini, bunun üzerine başka bir hastaneye gittiklerinde oradaki yetkililerin, sarılık mikrobunun bebeğin beynine ciddi zarar vermiş olduğunu, belki 1 saat önce gelinse kurtulabileceğini ancak geç kalınmış olduğunu belirttiklerini, uzun süren tedaviye de cevap vermediğini, çocuğa şuan ağır zeka geriliği tanısı konulduğunu ve tüm vücut fonksiyon kaybı oranının %90 olduğunu, bu durumun oluşmasına davalıların özensiz ve kusurlu hareketlerinin sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile, 5.000TL maddi
 tazminat ile davacı anne için 25.000TL, davacı baba için 25.000TL olmak üzere toplam 50.000TL manevi tazminatın yasal faizi ile birlikte davalılardan tahsilini istemişler; 12.11.2013 tarihli ıslah dilekçesiyle maddi tazminat taleplerini 345.120,88TL olarak artırmışlardır.
@@ -69,6 +75,8 @@ Davalı doktorun, taburcu raporunu düzenleyen doktor olmadığı benimsenmekle,
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı hastane yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/15386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175362500)
 
 Davacı, eşinin gebelik takiplerinin ve doğumunun davalı Hastanede davalı doktor tarafından yaptırıldığını, doğum sırasında kordonun boyna dolanması nedeniyle bebekte nörolojik sekeller kaldığını, eşinin doğum esnasında hemen sezeryana alınması gerekirken normal doğumda ısrar edildiğini, davalı doktorlar ve hastanenin özen yükümlülüğüne aykırı davrandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 1.000-TL maddi ve 50.000-TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -87,6 +95,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 4. HD 2015/13117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134461700)
+
 Dosya kapsamından; davacı tarafın murisi olan B.. O.. 14/04/2000 tarihinde bıçakla yaralanması sonucu A.. H..tedavi altına alındığı ve ameliyat edildiği, ameliyat sonrası 2 gün hastanede kaldığı, akabinde taburcu edildiği, murisin hastaneden taburcu edildikten 1 gün sonra fenalaştığı, tekrar hastaneye kaldırıldığı, ikinci ameliyatın 19/04/2000 tarihinde yapıldığı, ameliyat sonrası yoğun bakıma alındığı, daha sonra Dr. C.. Ç.. tarafından üçüncü bir ameliyat yapıldığı ve 30/04/2000 tarihinde vefat ettiği anlaşılmaktadır. Mahkemece murisin, tedavi ve ameliyatında davalılardan F.. A.. 2/8, diğer davalı İ.. İ.. 2/8 oranında kusurlu oldukları, diğer davalı doktorlara atfedilebilecek herhangi bir kusurun bulunmadığı yönündeki A.. K..24/04/2014 tarih ve 741 sayılı raporu esas alınmış ve temyiz eden davalılar yönünden tazminat raporu doğrultusunda maddi ve T.. ve BK'nın 47-49. maddeleri gereğince de manevi tazminat kısmen kabul edilerek hüküm kurulmuştur.
 
 …
@@ -94,6 +104,8 @@ Dosya kapsamından; davacı tarafın murisi olan B.. O.. 14/04/2000 tarihinde b�
 SONUÇ: Temyiz olunan kararın yukarıda (2/a-b) nolu bentte gösterilen nedenlerle temyiz eden davalılar İ.. Ö..ve M.. A..yararına BOZULMASINA; davalıların diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddine ve temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 16/11/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2015/10657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177102000)
 
 Davacı, davalı hastanede diğer davalı doktor tarafından safra kesesinde taş olduğuna ilişkin konulan teşhise dayalı olarak laparoskopik yöntemle ameliyat yapıldığını, ameliyat sırasında safra kanalının kesilmesi nedeniyle yeniden ameliyat olduğunu ve uzun süreli tedavi görmek zorunda kaldığını, davalı doktorun kusurlu eylemi nedeniyle sorumlu olduğunu ileri sürerek; 6.025 TL maddi ve 5.000 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -113,6 +125,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararın
 
 ## Yargıtay 13. HD 2015/8806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179292700)
+
 Davacılar . ile ..’nin oğulları, davacı .’ın kardeşi .. . davalı doktorların görevlerinden ayrılabilir salt kişisel kusurları, ihmal ve mesleki hataları neticesinde vefat ettiğini, beyin kanaması geçirdiği halde yanlış teşhis ile tedavinin gecikmesine neden olduklarını ileri sürerek 75.000,00-TL manevi tazminatın olay tarihinden itibaren işletilecek yasal faizi ile davalılardan tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -127,6 +141,8 @@ Endoskopik burun muayenesi yaptım…” dediği anlaşılmakta olup, davalı do
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ...'nin tüm, davacıların sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/6161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177729400)
 
 Davalı, 04.3.2011 tarihli ameliyatın başarılı geçtiğini, ameliyat sırasında ve sonrasında herhangi bir sıkıntı yaşanmadığını, komplikasyonu olmayan hastanın sağlıklı bir şekilde 08.03.2011'de taburcu olduğunu, bu durumun hasta dosyası içeriğiyle de sabit olduğunu, koter yanığının operasyondan sonra oluşabilecek bir yara olmadığını, yatmaya bağlı olarak oluşan ve sonrasında enfeksiyon kapan “bası yarası”ndan hastaneyi sorumlu tutmanın haksızlık olduğunu, davacının vücudunda bası yarası oluştuğunu ve iş bu yaranın enfeksiyon kaptığını savunarak, davanın reddini dilemiştir.
 
@@ -145,6 +161,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BO
 
 ## Yargıtay 13. HD 2015/935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172735300)
+
 Davacılar, muris ....'ın 01/06/2004 günü davalı ....'ye ait ....nde diğer davalı doktorlar tarafından burnundan ameliyat edildiğini, narkozun verilmesinden hemen sonra ....'ın durumunun kötüleştiğini, ameliyata derhal son verilmesi gerekirken bir saatten fazla operasyona devam edildiğini, hastanede yoğun bakım ünitesi bulunmadığını, .....'ın durumunun ciddi olması nedeniyle yoğun bakım ünitesi bulunan .... yoğun bakımına kaldırılmak istediğini ancak bu hastaneye ex halinde getirildiğini, olay tarihinde murisin 27 yaşında, son derece sağlıklı bir kişi olduğunu, davalıların kusurlu eylemleri ile .....'ın ölümüne sebebiyet verdiklerini, ....'ın ölümünün kendilerinde elem ve ızdıraba neden olduğunu ileri sürerek toplam 30.000-TL maddi, 90.000-TL manevi tazminatın davalılardan tahsiline karar verilmesini istemişlerdir.
 
 …
@@ -160,6 +178,8 @@ Mahkemece, Adli Tıp Kurumu raporları esas alınarak davanın reddine karar ver
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/41618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103513700)
 
 Davacılar, davacılardan Ç.. B..'ın gebelik sürecini davalı Özel G.Hastanesinde, davalı doktor A.. G..'nün kontrolünde geçirdiğini ve müşterek çocukları küçük Beren'in 19.08.2009 tarihinde davalı doktor tarafından dünyaya getirildiğini, doktor tarafından normal doğuma karar verildiğini, davacı Ç.'in normal doğum yapması için doğumhanede uzun süre bekletildiğini, en son sezeryan ile küçük Beren'in anne karnından alınarak derhal T.
 
@@ -181,6 +201,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına
 
 ## Yargıtay 13. HD 2014/41137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103463300)
+
 Davacılar, davacı E.. D..'ın hamileliğini takip eden davalı doktor T..
 
 …
@@ -199,6 +221,8 @@ Hal böyle olunca mahkemece, davacıların alınan rapora vaki itirazları üzer
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/22861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103072600)
 
 Davalılar, davanın reddini dilemişlerdir.
 

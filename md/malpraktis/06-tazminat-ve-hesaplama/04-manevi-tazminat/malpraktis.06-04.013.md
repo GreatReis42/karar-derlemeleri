@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/9509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049409200)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın husumetten reddine, birleşen davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Birleşen dava davalısı doktor hakkında ... nedeniyle yapılan disiplin soru�
 Birleşen davada davalı vekilinin temiz itirazlarının kabulü ile temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980231500)
 
 Davacılar,... 14. Asliye Ticaret Mahkemesine verdikleri dava dilekçesinde, on beş aylık bebeklerinin cinsel organının şişmesi üzerine...
 
@@ -51,12 +55,14 @@ Temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 13. HD 2019/10401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549510300)
+
 Davacılar, dört yıllık evli olduklarını, çocuk sahibi olmak istediklerini, hamilelik şüphesi duyunca davalı Özel ...Hastanesine başvurduklarını, diğer davalı doktor tarafından da davacı annenin muayene edildiğini, doktorun sürekli rutin kontrole gittikleri ve güvendikleri doktor olduğunu, yaptığı muayene sonucunda dış gebelik teşhisi koyduğunu ve acil ameliyat önerdiğini, doktora güvendiklerinden başka bir doktora gitmediklerini, laporoskopik yöntemle dış gebelik ameliyatın yapıldığı, bu davranışın çok erken, alelacele ve yanlış tanıya dayandığını, ameliyat sonrası yapılan kontrolde beta hcg değerlerinin yükselmesi üzerine kanser ilacı olan metotreksat ilacı kullanması gerektiğinin söylendiğini, oysa ki bu sırada gebeliğinin devam ettiğini, doktorun bu ihtimali değerlendirmesi gerekirken ilacı kullandırdığını, bu ilaç sonrası yeniden yapılan kontrolde yine beta hcg değerlerinin yüksek çıkması üzerine doktorun daha yüksek görüntüleme cihazı olan başka bir görüntüleme merkezine yönlendirdiğini,burda yapılan ultrasonda halen gebe olduğunun açık bir şekilde anlaşıldığını ancak kanser ilacı kullanıldığı için gebeliğin sonlandırılmak zorunda kaldığı, hekimin ve onu çalıştıran hastanenin
-doğru teşhis ve tedavi yapılmamasında kusurlu olduğunu ileri sürerek duydukları elem ve ızdırabın bir karşılığı olarak davacı anne Dilek Kılıç için 300.000,00 TL, davacı baba ... için ise 100.000,00 TL olmak üzere toplam 400.000,00 TL’nin olay tarihinden işleyecek yasal faizi ile tahsilini istemişlerdir.
+doğru teşhis ve tedavi yapılmamasında kusurlu olduğunu ileri sürerek duydukları elem ve ızdırabın bir karşılığı olarak davacı anne ... için 300.000,00 TL, davacı baba ... için ise 100.000,00 TL olmak üzere toplam 400.000,00 TL’nin olay tarihinden işleyecek yasal faizi ile tahsilini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
 
-Mahkemece, davanın kısmen kabulü ile davacı anne Dilek Kılıç için 5.000,00 TL, davalı baba ... için ise 1.000,00 TL manevi tazminatın olay tarihi olan 13/4/2012 tarihinden işleyecek yasal faizi ile davalılardan müşterek ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Mahkemece, davanın kısmen kabulü ile davacı anne ... için 5.000,00 TL, davalı baba ... için ise 1.000,00 TL manevi tazminatın olay tarihi olan 13/4/2012 tarihinden işleyecek yasal faizi ile davalılardan müşterek ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
 
 …
 
@@ -67,6 +73,8 @@ Kabule göre de; Hakim manevi tazminat miktarını belirlerken Medeni Kanun'un 4
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367596400)
 
 Dava, tıbbi kurallara aykırı diş tedavisinden kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, mahkemece davanın kısmen kabulüne, kısmen reddine dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
@@ -79,6 +87,8 @@ Gerekli olmadığı halde kesilen dişlerin sayısı, uğradığı cismani zarar
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların tüm, davacının 2. bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/5505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207484900)
 
 Davacı vekili, dava dilekçesi ile; davacının 2007 yılında davalı hekim tarafından burnundan estetik ameliyat olduğunu, ameliyattan 10 gün sonra burnunda göçük bulunduğunu ve nefes darlığı çektiğini, 2-3 ay sonraki kontrolde davalı tarafından yeni bir ameliyat kararı alınarak 1 yıl sonra tekrar ameliyat olduğunu, ameliyattan sonra burnundaki göçüklerin ve nefes darlığının düzelmediğini ve yeni bir ameliyat kararı daha alındığı, 2009 yılında üçüncü ameliyatını olduğunu, sağlık sorunlarının düzelmediğini burnunda kanamalar olduğunu, sonrasında hekimin dördüncü ameliyat kararı aldığını ve 2011 yılında tekrar ameliyat olduğunu, sıkıntıları geçmeyen davacıya beşinci ameliyatı öneren davalı hekimin önerisinin reddedildiğini, hala nefes problemlerinin bulunduğunu, inşaatta demirci olarak çalışması sebebi ile rahat çalışamadığını, ameliyatlar sonucunda yıprandığını, psikolojik olarak sorunlar yaşadığını, toplam süreç boyunca yaklaşık 5.000,00 TL masrafı olduğunu, davalının özen yükümlülüğünü yerine getirmediğini ve kusurlu olduğunu ileri sürerek dört ameliyattan manevi olarak yıpranması sebebi ile 50.000,00 TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik
 5.000,00 TL maddi tazminatın yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -99,6 +109,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2014/32687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370249400)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 …
@@ -110,6 +122,8 @@ Islah tarihinden itibaren yasal faiz uygulanmasına, davacıların manevi tazmin
 SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 23.12.2013 gün, 2013/3706 Esas, 2013/32217 Karar sayılı bozma ilamının kaldırılarak hükmün ONANMASINA …
 
 ## Ankara BAM 35. HD 2026/1581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1236065000)
 
 Davalı ...
 
@@ -123,9 +137,11 @@ Dosya kapsamındaki bilgi ve belgelerden; davalı tarafın %85 kusuruyla meydana
 
 …
 
-Davacı/mirasçı Gülşah YAPRAK vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
+Davacı/mirasçı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233140200)
 
 Davacılar vekili, dava dilekçesinde; 11.09.2013 tarihinde davalı sigorta şirketi tarafından Zorunlu Mali Mesuliyet Sigortası ile sigortalanan, davalı ...'in sürücü olduğu, davalı ...'in işleteni olduğu aracın, davacı küçük yaya ...'ye çarparak maluliyetine sebep olduğunu, maddi ve manevi zarar gördüklerini ve zararlarının giderilmediğini belirterek, davanın kabulü ile fazlaya ilişkin hakları saklı kalmak üzere şimdilik 50.000,00 TL maddi tazminatın davalılardan müştereken ve müteselsilen alınarak davacı ...'ye ödenmesini, ayrıca davacı ... için 50.000,00 TL, babası olan ... ve annesi ... için ayrı ayrı 30.000,00'er TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılar ... ve ...'den müştereken ve müteselsilen tahsilini istemiştir.
 
@@ -141,6 +157,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kara
 
 ## Konya BAM 3. HD 2026/1296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1212256200)
+
 Davacı vekili dava dilekçesi ile özetle; 19/06/2023 tarihinde 22.39 sıralarında davalı ......'ın sevk ve idaresindeki ...... plakalı araç ile ...... Caddesi üzerinde yeğeni ...... ile birlikte yürümekte olan davacı ile yeğenine çarptığını, ......'ın hayati tehlike geçirmeksizin basit tıbbi müdahale ile iyileşmeyecek ve vücudunda kemik kırığı oluşacak şekilde yaralanmasına sebep olduğunu, kaza sonucunda müvekkilinin sağ tabia şaft çoklu kemik kırığı oluşacak şekilde cismani zarara uğradığını, müvekkilinin tedavisi Konya Şehir Hastanesinde yapıldığını, dava aşamasında müvekkilinin maruz kaldığı cismani zarardan dolayı kalıcı iş gücü kaybı, geçici iş göremezlik, bakıcı giderleri ve SGK tarafından karşılanmayan zorunlu giderlerin tespit edilmesi için maluliyet raporu alınmasını talep ettiklerini, konu ile ilgili olarak yürütülen soruşturma sonucunda Konya ... Asliye Ceza Mahkemesinin ...
 
 …
@@ -152,6 +170,8 @@ Davalı ...... vekili cevap dilekçesi ile özetle; Davacının usulüne uygun b
 Konya .... Asliye Ticaret Mahkemesi ... Esas ... Karar sayılı gerekçeli kararında özetle; "Yukarıda yapılan açıklamalar, amir kanun hükmü, bilirkişi raporları ve Yüksek Mahkemenin yerleşik içtihatları çerçevesinde somut olayımız değerlendirildiğinde; 19/06/2023 tarihinde meydana gelen kazada kaza tarihi itibariyle davacının yaşı, kazanın meydana gelmesinde davacının %75 oranında asli kusurlu olması, kaza sebebiyle oluşan maluliyet oranı, 9 aylık uzun tedavi süreci, geçirmiş olduğu cerrahi müdahaleler, bu sürecin davacı üzerinde yaratacağı travma ve psikolojik etki, tarafların sosyal ve ekonomik durumları ile paranın satın alma gücü de bir bütün olarak değerlendirildiğinde davacı lehine takdir edilecek 100.000,00 TL manevi tazminatın davacı için zenginleşme ve davalı için de yıkım olmayacağına kanaat edilmekle davacının manevi tazminat davasının 100.000,00 TL'sinin kabulüne, fazlaya ilişkin taleplerinin ise reddine karar verilmesi hususunda Mahkememizde vicdani kanaat hasıl olmuştur.
 
 ## İzmir BAM 20. HD 2026/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1224251900)
 
 Davalı .... vekili cevap dilekçesinde özetle; davaya konu trafik kazasının 17.02.2019 tarihinde, ....'nın sevk ve idaresindeki müvekkil şirket nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigorta Poliçesi ile sigortalı .... plakalı araç ile davacı ... sevk ve idaresindeki .... plakalı aracın çarpışması sonucu meydana geldiğini, .... plakalı aracın 100000007516948 poliçe numarasıyla 09.03.2018/2019 tarihleri arasında müvekkil şirket nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası ile sigortalı olduğunu, davanın görevli mahkemede açılmadığını, bu nedenle usulden reddi gerektiğini, dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı Türk Ticaret Kanununun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanununda düzenlenen hususların ticari davalar olduğunu, TTK 5/1 maddesi gereği ticari davalara bakmakla görevli mahkemenin Asliye Ticaret Mahkemesi olduğunu, somut olayda ....
 
@@ -173,6 +193,8 @@ Davacılar vekili ile davalı ... vekilinin istinaf itirazlarının KISMEN KABUL
 
 ## Ankara BAM 35. HD 2026/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1228532400)
+
 Göreve ilişkin olarak, her ne kadar dosya sigorta şirketi yönünden tefrik edilmiş ise de, başlangıçta davanın maddi ve manevi tazminat talebine ilişkin olarak davalı sigorta şirketi ile araç sürücüsüne ve işletene karşı birlikte açıldığı hususunda uyuşmazlık bulunmamaktadır. Görev hususu davanın açıldığı tarihe göre belirlenir.
 Dava tarihi itibari ile yürürlükte bulunan 6102 Sayılı TTK'nun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın TTK'da düzenlenen hususların ticari dava sayılmasına, ZMSS'nın ise TTK’nun 1483 vd. maddelerinde düzenlenmesine, bu durumda TTK'da düzenlenen hususlardan olması nedeniyle TTK'nun 4/1-a ve 5/1 maddeleri gereği davanın ticari dava olmasına ve ticari davalara bakmakla görevli mahkemenin asliye ticaret mahkemeleri olmasına, 6102 Sayılı TTK'nun yürürlüğe girdiği 01.07.2012 tarihinden itibaren yasanın 5/3 maddesi uyarınca asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişkinin görev ilişkisi haline gelmesine, HMK'nın 1. maddesi gereğince göreve ilişkin kuralların kamu düzenine ilişkin olup mahkemece yargılamanın her aşamasında kendiliğinden dikkate alınmasının gerekmesine, aynı yasanın 30. maddesinde düzenlenen usul ekonomisi ilkesi gereğince hâkimin, yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla yükümlü olmasına, HMK’nın 57. maddesinde "ihtiyari dava arkadaşlığı"na yer verilmesine, 166/4. maddesinde "davaların aynı veya birbirine benzer
 sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda, bağlantı varsayılacağının" hükme bağlanmasına, usul ekonomisi, daha sağlıklı ve isabetli bir karar verilmesi açısından, TTK'nun 4/1-a ve 5/1 maddeleri gereği dava tarihi itibari ile açılan dava ticari dava olmakla asliye ticaret mahkemesi görev alanı içinde bulunduğundan göreve ilişkin istinaf sebepleri yerinde değildir.
@@ -182,6 +204,8 @@ sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileye
 Davalılar ... ve...'ın istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215516800)
 
 DAVACI VEKİLİNCE İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ;
 Yargıtay HGK kararlarına göre yazılı veya sözlü aydınlatılmış onamda ispat yükünün her şekilde davalıya ait olduğu, davalı tarafın böyle bir savunmada bulunmadığı ve buna ilişkin bir delil sunmadığı, davalı tarafça ileri sürülmeyen bir savunmanın Mahkemece dikkate alınamayacağı, bu durumun taraflarca getirilme ilkesine aykırı olduğu, kaldı ki doktor tarafından test önerilmesinin aydınlatılmış onam yerine geçmeyeceği, ATK tarafından Mahkemece talep edilmeyen bir hususta görüş bildirilmiş ise de, ATK raporunda dahi aydınlatılmış onamdan değil test önerilmesinden bahsedildiği, dosyada aydınlatılmış onam alındığını ispat eder bir delil bulunmadığı, davacı anneye ... önerildiğine dair tek belgenin sigortalı hekim tarafından 14/04/2014 tarihi atılmış sahte, mükerrer hasta kartı olduğu, bu belgede sigortalı doktorun "3'lü test ve ... istemediler." yazdığını, sigortalı doktorun çalıştığı hastane tarafından 14/04/2014 tarihinde düzenlenmiş ayaktan epikriz raporunda ise ne üçlü testin pozitif çıktığından ne de ... önerildiğinden bahsedildiği, sigortalı hekimin sahte ve mükerrer belge düzenleyerek Mahkemeyi yanılttığı, davacı annenin üçlü testi hiç yaptırmadığı, bu hususun da sigortalı doktor
@@ -197,6 +221,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 madde
 
 ## İstanbul BAM 12. HD 2026/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1215525600)
+
 Davacı vekili; İstanbul 27. İcra Dairesinin... Esas sayılı dosyasına konu icra takip dosyasına vaki asıl alacak miktarı olan 59.210,94-TL.sına takip tarihinden itibaren yasal faiz işletilmesinin hukuka aykırı olduğunu, davanın niteliği itibariyle Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk sigortacısı olan davalı ...A.Ş'ne de dava açıldığından, zorunlu hekim sigortası yaptırmakla mükellef olanlar sigortaya ilişkin hükümler TTK nda düzenlendiğinden bahisle TTK'nun 4.
 
 …
@@ -204,6 +230,8 @@ Davacı vekili; İstanbul 27. İcra Dairesinin... Esas sayılı dosyasına konu 
 faizi ile birlikte davalılardan müteselsilen tahsiline, 869,54-TL yargı gideri, 3.750-TL vekalet ücretinin davalılardan müteselslen tahsiline karar verildiği, ilamın Denizli 1. İcra Müdürlüğü ... E. Sayılı dosyası ile takibe konulduğu, davacı tarafından 27.06.2022 tarihinde icra dosyası nedeniyle alacaklıya 61.429,50--TL ödenmiştir.Davacı vekilinin gerekçeli karar tarihinden sonra Dairemize gönderdiği 12.12.2023 tarihli dilekçe ekinde dava dışı hastanın anılan ilk derece mahkeme kararının istinaf edilmesi üzerine Antalya BAM 3 HD nin 2022/1364 esas, 2023/1859 karar sayılı 02.11.2023 tarihli ilamı ile manevi tazminatın az bulunanarak 25.000-TL nin 50.000-TL olarak ödenmesine karar verildiği ve kesin karar nedeniyle davadışı hastanenin b miktarı icra dosyasına ödediğine ilişkin makbuz sunulmuştur.
 
 ## İzmir BAM 11. HD 2026/1000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214037500)
 
 Somut olayda, dava dışı ..... mirasçıları tarafından adı geçen ....'in hatalı/eksik doktor müdahalesinden vefat etmesi nedenine bağlı hizmet kurusu sebebiyle İzmir 4. İdare Mahkemesinin 2017/821 esas sayılı dosyası üzerinden davacı aleyhine maddi ve manevi tazminat istemli açılan davada mahkemece 2020/62 karar sayılı ilam ile davanın kısmen kabulüne karar verildiği söz konusu kararın istinafı üzerine İzmir BİM 6.
 DD'nin 2020/734 esas ve 2020/1956 karar sayılı ilamı ile kısmen kaldırma yapılmakla birlikte hükmün Danıştay incelemesinden geçtiği ve davacının söz konusu karar neticesi ilgilisine icra dosya borcu olarak 1.023.259,87 TL ödeme yapıldığı, söz konusu müdahaleye ilişkin açılan kamu davası neticesinde ise Urla ASCM'nin 2018/69 esas ve 2020/243 karar sayılı ilam ile doktor aleyhine taksirle ölüme neden olma suçundan ceza verildiği, ve kararın kesinleştiği, bahse konu dosya üzerinden İstanbul ATK'nın 10/01/2018 tarihli raporunda vefat olayı ile doktor eylemi arasında illiyet bağının bulunduğu yönünde kanaat bildirildiği, davacı yanca yapılan ödemenin doktorun mesleki sorumluluk poliçesicisi konumunda olan davalıdan tahsil istemli açılan iş bu dava mahkemece yukarıdaki gerekçe ile ödenen bedelin rücusunun gerekip gerekmediği hususunda bir karar verilmediği gerekçesi ile davanın usulden reddine karar verildiği anlaşılmıştır.
@@ -213,6 +241,8 @@ DD'nin 2020/734 esas ve 2020/1956 karar sayılı ilamı ile kısmen kaldırma ya
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1213728200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece iddia, savunma, ATK raporu, bilirkişi raporu ve tüm dosya kapsamına göre, somut olayda davalının önünde seyir halinde olan otomobile tehlikeli şekilde yaklaşıp söz konusu otomobilin sol arka kısmına çarpmasıyla kazanın oluşumuna sebebiyet verdiği, bu hukuka aykırı fiil neticesinde bir zararın meydana geldiği ve zarar ile davalının hukuka aykırı fiili arasında uygun illiyet bağının bulunduğu, davacıların bedensel zararlarının tespiti amacıyla iş göremezlik durumlarını belirlemek için rapor alındığı, davacılardan ....'nin iş göremezlik oranının hesaplandığı, diğer davacının sürekli iş göremezlik durumunun olmadığı, alınan bu rapora dayalı olarak aktüerya hesap raporuyla tazminat miktarının hesaplandığı, alınan hesap raporunun TRH 2010 hesaplamalarına uygun olarak yapıldığı anlaşılmakla kusur durumu, davacıların iş göremezlik durumları, dikkate alınarak davanın kısmen kabulü ile; davacı ... yönünden 14.570,77-TL iş göremezlik tazminatının davalılardan alınarak davacı....'a verilmesine, hükmedilen bu tazminata davalı sigorta şirketi yönünden dava tarihinden itibaren, diğer davalılar yönünden ise kaza tarihi olan 07.11.2015 tarihinden
 itibaren yasal faiz işletilmesine, 6.000-TL manevi tazminatın davalılar ......
@@ -226,6 +256,8 @@ Somut olayda, kaza tarihi olan 07.11.2015 tarihi itibarıyla uygulanması gereke
 İzmir 1.Asliye Ticaret Mahkemesinin tarih 2020/91 E. - 2021/1058 K. sayılı kararının KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2026/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1218403400)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı müteveffa ...'ın, ... tarihinde davacı şirket hastanesinde hastane başhekimi Genel Cerrahi Uzmanı ... operatörlüğünde bir safra kesesi ameliyat geçirdiğini, safra kesesi ameliyatı sırasında takılan klipslerin gevşemesi ve hastanın kesesinde sızıntı olması nedeniyle hastanın ... tarihinde sevk edildiği hastanede vefat ettiğini, Mütevaffanın mirasçıları tarafından .... Asliye Hukuk Mahkemesinin ... E. sayılı dosyası ile davacı ve davacı bünyesinde başhekim olarak çalışan Genel Cerrahi Uzmanı ... aleyhine açılan tıbbi uygulama hatası iddiasına dayalı maddi ve manevi tazminat davasının; ... ...
 
@@ -243,6 +275,8 @@ Somut olayda, dava dışı doktor ...'nun hasta ...'ı ... tarihinde ameliyat et
 
 ## İstanbul BAM 8. HD 2026/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209351400)
+
 Davalı ... A.Ş. vekili tarafından sunulan cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -251,6 +285,8 @@ a-Dosya içerisindeki bilgi ve belgelere, mahkemenin; gerekçeli kararını daya
 3/2 gereğince ayrı ayrı vekalet ücretine hükmedilmiş olmasında yasaya aykırılık bulunmamasına, zararlandırıcı eylemin tarihi (2013), olayın meydana geliş şekli ve sonuçları, davacı ...'un maluliyetinin bulunmaması, kaza tarihindeki paranın alım gücü, tarafların dosyaya yansıyan sosyo-ekonomik durumları ile manevi tazminatın bir sebepsiz zenginleşme aracı olmaması sadece manevi huzuru sağlayabilecek kadar olması gerekliliği birlikte değerlendirildiğinde, yaralanma ile sonuçlanan taksirli bir eylem nedeniyle, davacılar yararına hüküm altına alınan manevi tazminat miktarının yukarıda açıklanan ilkelere ve 4721 sayılı Türk Medeni Kanunu'nun 4. maddesinde düzenlenen takdir hakkının kullanmasına ilişkin kurala göre; az olmadığının anlaşılmasına göre davacılar vekilinin bu hususlara temas eden istinaf taleplerinin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 8. HD 2026/688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209335700)
 
 Davalı ... vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
 
@@ -265,6 +301,8 @@ sağlayabilecek kadar olması gerekliliği birlikte değerlendirildiğinde, dava
 
 ## Kayseri BAM 3. HD 2026/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204394700)
+
 ZMSS genel şartlarının teminat dışı kalan hallen kapsamımda düzenlemesine göre; manevi tazminata yönelik davacı isteminin sigorta yönünden sorumlu değildir. Anılan açıklamalar uyarınca davacının sigorta şirketi yönünden bu talebi reddedilmiştir.
 
 …
@@ -272,5 +310,7 @@ ZMSS genel şartlarının teminat dışı kalan hallen kapsamımda düzenlemesin
 Bu haliyle; ilk derece mahkemesince yapılan yargılama sonucu vakıa ve hukuki değerlendirmede kanuna aykırılığın bulunmadığı, davanın kısmen kabulüne yönelik ilk derece mahkemesinin verdiği kararın usul ve esas yönünden hukuka uygun olduğu anlaşılmakla, 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince tarafların istinaf başvurularının esastan reddine dair aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Sakarya BAM 5. HD 2026/635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203468300)
 
 Taraflar arasındaki hatalı teşhis ve tedavi iddiasına dayalı maddi-manevi tazminat istemi nedeniyle yapılan yargılama sonunda, İlk Derece Mahkemesince davanın kabulüne karar verilmiştir.

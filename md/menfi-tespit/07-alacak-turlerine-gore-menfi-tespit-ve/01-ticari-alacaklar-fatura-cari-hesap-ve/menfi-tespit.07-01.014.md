@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2024/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993438900)
+
 Davacı vekili tarafından verilen 27/06/2016 tarihli dava dilekçesinde özetle; Davacı ile davalı arasında 20/05/2014 tarihli "15 ton/saat Buğday Tohum Eleme ve İlaçlama Fabrikası" kurulması konusunda imzalanan sözleşmeye istinaden makinelerin tamamının fabrikanın montaj tarihinde bitmiş ve çalışmaya hazır halde tesliminin gerektiğini, her ne kadar montajı tamamlanmış olsa da fabrikanın çalışır vaziyette teslim edilmediğinden davalının sözleşmeye aykırı davrandığını, bu sebeple davalıya iş bedeli karşılığı olarak verilen çeklerin iptali ile davacıya borçlu olunmadığının tespitine ve kar kaybı tazminatı nedeni ile belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL'nin işletilecek en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -43,10 +45,14 @@ yukarıda belirtilen gerekçelerle istinaf yoluna başvurdukları anlaşılmış
 
 ## İstanbul BAM 3. HD 2024/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983595400)
+
 Dosyaya ibraz edilen delillerin suret halinde ve okunaksız olması, Çerkezköy Cumhuriyet Başsavcılığı tarafından kovuşturmaya yer olmadığına dair verilen kararın kesinleşmesi, bu dosyada yapılan işlemler, UYAP'tan alınan takip dosyası içeriği, dosyanın ön inceleme aşamasında bulunması hususları birlikte değerlendirildiğinde mevcut aşamada davacının iddiasında haklılığı hususunun yaklaşık olarak ispatlanamadığı" gerekçeleriyle ihtiyati tedbir talebinin reddine karar verilmiştir.Karara karşı davacı tarafça istinaf kanun yoluna başvurulmuştur.Davacı vekil istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; haksız ve hukuka aykırı tahakkuklar sebebiyle davalı tarafından müvekkiline sağlanan elektrik hizmetinin kesildiğini, ihtiyati tedbirin kesin hükme kadar devam eden yargılama boyunca tarafların dava konusu ile ilgili olarak hukuki durumunda meydana gelebilecek zararlara karşı öngörülmüş geçici nitelikte geniş veya sınırlı hukuki koruma olduğunu, dava konusu yerin işyeri olması, davaya konu fatura borcunun ise işyerine ait bulunması nedeniyle, isteme konu faturalar nedeniyle elektriğin kesilmesi halinde müvekkilin telafisi güç zararının oluşabileceği hususunda
 "yaklaşık ispat"ın gerçekleştiği, tedbir kararı verilmesi için "tam ispat" koşulunun aranmayacağı, HMK 389. maddesinde ihtiyati tedbir kararı verilmesi yönünden gerekli şartların somut olayda mevcut olduğu, davanın İİK 72 md ne dayalı menfi tespit davası olmasının HMK 389 md gereğince tedbir kararı verilmesine engel teşkil etmediği ve tedbirin dava konusu fatura borcu ile sınırlandırıldığı ayrıca uyuşmazlığı esastan çözücü özellik arz etmediğini ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir. Dava, yapılan kaçak tahakkuku nedeniyle menfi tespit ve elektriğin kesilmemesi yönünde ihtiyati tedbir taleplerine ilişkindir.İstinafa gelen uyuşmazlık ise, elektriğin kesilmemesi talebiyle ilgili ihtiyati tedbir koşullarının oluşup oluşmadığı noktasında toplanmaktadır.6100 sayılı Hukuk Usulü Muhakemeleri Kanunu (HMK)'nın 389/1.
 
 ## İstanbul BAM 44. HD 2024/87 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989993200)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın kabulü ile; ... Hadımköy Şubesine ait, keşidecisi ...
 
@@ -61,6 +67,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı ... Tic. Ltd. 
 
 ## Tekirdağ BAM 2. HD 2024/69 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092056800)
+
 Davacı vekili dava dilekçesinde özetle; davalı ile davacının iş yerine demir doğramadan çatı yapılıp üstü kapatılması hususunda anlaştıklarını ve alacağı hizmet karşılığında senetleri davalıya sözleşme tarihinde verdiğini, davalı tarafından demir doğrama işlemlerinin gerçekleştirildiğini, kalan işlerin tamamlanmadığını, davalıya hizmet karşılığı toplam 55.000,00 TL ödendiğini, icra dosyası kapsamında davacı aleyhine kambiyo senetlerine mahsus haciz yolu ile takip yapıldığını ve ödeme emri gönderildiğini, müvekkilinin taraflar arasındaki hukuki ilişki ve kambiyo senedi kapsamında 55.000,00 TL 'lik ödeme yaptığını, müvekkilinin herhangi bir borcu olmadığını belirterek davalıya borçlu olmadığının tespiti ile sözleşme gereği verilen senetlerin iptaline karar verilmesin talep etmiştir.
 
 Davalı tarafça cevap dilekçesi verilmemiştir.
@@ -71,6 +79,8 @@ Davalı tarafça cevap dilekçesi verilmemiştir.
 Bunun dışında sözleşme kapsamında verilen senetler iş bedeli karşılığında ödeme vasıtası olarak verildiğinden kambiyo senedine yönelik inceleme ve değerlendirme yapılması hatalıdır. Sözleşme kapsamında davacının davalıya borçlu olup olmadığının değerlendirilmesi gerekir..."gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 44. HD 2024/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990316000)
 
 …
 
@@ -85,6 +95,8 @@ Kambiyo senetlerindeki mücerretlik ilkesi gereği senede ilişkin iddiaların s
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 28/01/2020 tarih ve 2019/698 E, 2020/35 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2023/3604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971919700)
 
 Mh. ... Sk. No: ... Beyoğlu/İstanbul " adresindeki ... nolu tüketim noktası için dava dışı ... ile 19/12/2018 tarihinde Perakende Satış Sözleşmesi imzaladığı, ... çalışanları tarafından 12.10.2020 tarihinde yapılan kontrolde, "şebeke giriş sigortasından ek olmak suretiyle harici hat çekilerek enerji tüketildiği"nden bahisle ... adına ... nolu tutanağın düzenlendiği ve bu tutanağa istinaden 53.633,05-TL kaçak faturası, 35.619,57 TL kaçak ek tahakkuk faturası oluşturulduğu,söz konusu faturalar ödenmediğinden ... tarafından İstanbul ... İcra Müdürlüğü'nün ... esas sayılı takip dosyası üzerinden takibe girişildiği anlaşılmaktadır. ... asıl davada " kaçak elektrik kullanımının bulunmadığı"ndan bahisle menfi tespit talebinde bulunurken, ... birleşen davada "kaçak kullanımın dosya içeriği ile sabit olduğu"ndan bahisle takibe vaki itirazın iptalini istemektedir.Her iki davada da iddia ve savunmanın ileri sürülüş biçimine göre; alacağın varlığı, dayanağı ve miktarını ispat yükü davalıya düşmektedir.
 Davaya konu tutanağın, bir özel hukuk tüzel kişisi olan davalı şirkette hizmet akdiyle çalışan görevliler tarafından düzenlendiği , 6100 sayılı Kanun'un 204. maddesinin ikinci fıkrasında hüküm altına alınan (resmi) belgelerden olmadığı tartışmasızdır. Eş söyleyişle, kaçak elektrik tutanağı, aksi sabit oluncaya kadar geçerli belgelerden değildir. (Yargıtay 3. Hukuk Dairesi'nin 2022/7569E.- 2023/658 K. Nolu 16.03.2023 tarihli ve 2021/4894 E., 2021/10580 K. Sayılı 21.10.2021 tarihli ilamı da aynı yöndedir.) Ancak kaçak söz konusu tesisatta "şebeke giriş sigortasından ek almak suretiyle harici hat üzerinden elektrik kullanıldığı" 12/10/2010 tarih ... tutanaktan başka ... görevlileri tarafından tespit anında çekilen video görüntüleri ile de kayıt altına alınmış ve CD halinde dosyaya ibraz edilmiştir.
@@ -109,6 +121,8 @@ Sayın çoğunluğun; "...davalının istinaf başvuru talebinin kabulü ile; il
 
 ## Sakarya BAM 7. HD 2023/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982202800)
+
 Davalı vekili cevap dilekçesinde özetle; her ne kadar menfi tespit davası açılmış ise de kendi iddiaları doğrultusunda cebri icra tehdidi altında ödenmiş bir paranın iadesi için dava açılmış olup açılan bu davanın istirdat davası olduğunu, istirdat davasını açabilmek için arabuluculuk yoluna başvurulmuş olması gerekirken işbu dava açısından herhangi bir arabuluculuk görüşmesi yapılmadığını ve usuli eksiklik ile dava açıldığını, davanın usul eksikliğinden dolayı reddine karar verilmesini, bunun kabul görmemesi halinde aşağıda yer alan açıklamaları doğrultusunda esastan davanın reddine karar verilmesini talep ettiklerini, müvekkili ile davacı şirket arasında süre gelen bir ticari ilişki bulunduğunu, bu ilişki kapsamında davacı tarafa sağlanan hizmet karşılığında 19/05/2021 tarih ... fatura numaralı 17.280,00 TL bedelli, 19/05/2021 tarih ... fatura numaralı 80.000,00 TL bedelli iki adet fatura keşide edildiğini ve bu e-faturaların sistem üzerinden davacı tarafa tebliğ edildiğini, davacı tarafın TTK gereğince 8 gün içerisinde faturalara itiraz etmediğini ve iade etmediğini, ayrıca bu hizmetin verilmediğine ilişkin de müvekkili şirkete herhangi bir ihtarname yollanmadığını, müvekkili
 şirketin davacı tarafın bu ödemeyi yapmasını beklediğini, ancak davacı tarafın müvekkili şirketi sürekli olarak oyaladığını, bunun üzerine müvekkili şirket tarafından Gebze İcra Müdürlüğü 2021/13173 esas sayılı dosyasında icra takibi başlatıldığını, ödeme emrinin usulüne uygun olarak tebliğ edildiğini ve davacı tarafça işbu takibe de itiraz edilmediğini, sonrasında davacı tarafa haciz işlemleri uygulanınca davacı tarafın tüm bu işlemlerden sonra geriye dönük olarak haksız ve kötü niyetli olarak iade faturaları keşide ettiğini, ancak bu iade faturalarının Kartal 23.
 
@@ -130,6 +144,8 @@ yasaya aykırı bir yön bulunmadığı, hukuki değerlendirme ve varılan sonuc
 
 ## Kayseri BAM 6. HD 2023/2120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973411800)
+
 DAVALI ... , ... VE ...
 
 …
@@ -143,6 +159,8 @@ Soruşturma neticesinde açılacak kamu davaları da aynı yer bölge adliye mah
 
 ## İstanbul BAM 14. HD 2023/1908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977363500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda, davacı ... ile davalı arasında 09/04/2010 tarihli, 5 yıl süreli acentelik sözleşmesi ve bu sözleşmesinin ek protokolünün düzenlendiği, diğer davacı ...' in de sözleşme uyarınca, davacı ... ile davalı arasındaki acentelik sözleşmesinden kaynaklanan alacakların teminatı olmak üzere davacı ... ’e ait ... İli, ...
 
 …
@@ -155,6 +173,8 @@ Asliye Ticaret Mahkemesinin 2019/185 E 2019/787 K sayılı kararının istinaf e
 KARAR: Yukarıda açıklanan gerekçelerle 1-HMK'nın 353/1.a.6.maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 3. HD 2023/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903109000)
 
 Asliye Ticaret Mahkemesinden İhtiyati Haciz talep etmesi, Davalı, dava konusu 3 adet faturanın, kuruşu kuruşuna bire bir aynı bedeli ile ancak faturalara dair hiçbir bilgi ve belgeyi zikretmeden, yani menfi tespit davasının ve verilmesi muhtemel kararın arkasına dolanmak, yargılamayı etkisiz kılmak için yeni sözleşme ve fatura numarası uydurarak ve bunları dayanak olarak iddia ederek, İstanbul ... İcra Müdürülüğünün 2 ayrı dosyası ile icra takibi başlatması medeni kanunun 2. maddesinde yer alan dürüst davranma kuralının kasten ihlalidir. bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz. Davalı taraf hukuki haklarını açıkça kötüye kullanarak hem Sayın Mahkemenin hem tarafımızın aklıyla alay etmektedir. Bu şekilde hukuk tanımayarak ve hukuk tanımamakta pervasız bir şekilde ısrarcı olarak, almayı umduğu kararlarla kendi maddi menfaatini temin etmek için müvekkilin fiili, ekonomik ve hukuki varlığını sona erdirmek istemektedir. Davalı tarafın ihtiyati haciz talebi 11. Asliye Ticaret Mahkemesinin 2 ayrı dosyasından ayrı ayrı reddedilmiş ve istinaf başvuruları İstanbul Bölge Adliye Mahkemesi 3.
 Hukuk Dairesi tarafından esastan reddedilmiştir. davalının huzurda ki ihtiyati haciz talebiyle birebir aynı talepleri istanbul 11. asliye ticaret mahkemesi ve istanbul bölge adliye mahkemesi 3. hukuk dairesi tarafından reddedilmiş ve kesinleşmiştir. iş bu nedenle davalı taleplerinin esastan reddi gerekir. Davalı tarafından ikinci kez ihtiyati haciz talebinde bulunulmuştur. Davalı tarafından 05.12.2022 tarihinde İstanbul 11. Asliye Ticaret Mahkemesinin 2022/404 D.İş ve 2022/403 D.İş. Sayılı dosyaları ile ihtiyati haciz talebinde bulunulmuştur. 08.12.2022 tarihinde davalının her iki değişik iş dosyasında yer alan talepleri '' talebin faturaya dayalı olduğu, faturanın her zaman tek taraflı olarak düzenlenebilecek nitelikte bir belge olduğu, faturaya dayalı alacaklar yönünden alacağın varlığının yargılamayı gerektirdiği" nedeniyle reddedilmiştir. Haksız ve hukuka aykırı talepleri reddedilen davacı mezkur kararlara karşı 27.01.2023 tarihinde istinaf kanun yoluna başvuru yapmıştır. İstanbul Bölge Adliye Mahkemesi 3.

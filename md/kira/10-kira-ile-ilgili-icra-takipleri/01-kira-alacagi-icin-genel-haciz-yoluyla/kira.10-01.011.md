@@ -194,7 +194,7 @@ toplam alacak miktarından düşülmeden yazılı şekilde talep edilen alacağ�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405131400)
 
-Olayımızda davaya ve takibe dayanak yapılan yazılı kira sözleşmesi 01/12/2005 başlangıç tarihli ve bir yıl süreli olup, sözleşme davalı kiracı ile dava dışı kiralayan Latife Benlioğlu ve müşterekleri arasında düzenlenmiş, ancak sözleşme ... tarafından vekil sıfatıyla imzalanmıştır. İcra takibi ise kiralayan sıfatı bulunmayan sözleşmeyi vekil sıfatıyla imzalayan ... tarafından kendi adına yapılmış, itirazın kaldırılması ve tahliye davası da adı geçen tarafından açılmıştır. Bu durumda mahkemece davacının aktif takip ve dava ehliyeti bulunmadığından davanın reddine karar verilmesi gerekirken, işin esasına girilerek yazılı gerekçe ile itirazın kaldırılmasına ve tahliyeye karar verilmesi hatalı olmuştur.
+Olayımızda davaya ve takibe dayanak yapılan yazılı kira sözleşmesi 01/12/2005 başlangıç tarihli ve bir yıl süreli olup, sözleşme davalı kiracı ile dava dışı kiralayan ... ve müşterekleri arasında düzenlenmiş, ancak sözleşme ... tarafından vekil sıfatıyla imzalanmıştır. İcra takibi ise kiralayan sıfatı bulunmayan sözleşmeyi vekil sıfatıyla imzalayan ... tarafından kendi adına yapılmış, itirazın kaldırılması ve tahliye davası da adı geçen tarafından açılmıştır. Bu durumda mahkemece davacının aktif takip ve dava ehliyeti bulunmadığından davanın reddine karar verilmesi gerekirken, işin esasına girilerek yazılı gerekçe ile itirazın kaldırılmasına ve tahliyeye karar verilmesi hatalı olmuştur.
 
 ## Yargıtay 6. HD 2013/4371 K.
 

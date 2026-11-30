@@ -39,6 +39,8 @@ Başvuruya konu menfi tespit davasının ret kararı ile sonuçlanmasının ard�
 
 ## Yargıtay HGK 2022/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776565400)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin lehtarı olduğu 31.10.2008 vade tarihli 300.000TL bedelli senedi ciro ederek tahsil için davalı bankaya verdiğini, bankanın aynı senet borçluları ......-2 Mühendislik Isı Tesisat Taah. Tic.
 
 …
@@ -54,6 +56,8 @@ Diğer bir deyişle, menfi tespit davası icra takibinden önce sonuçlanmaz ve 
 Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. Davacı (borçlu), davalının (alacaklının) varlığını iddia ettiği hukukî ilişkiyi (meselâ borcu) sadece inkâr etmekle yetinmekte ise, yani bu hukukî ilişkinin (borcun) hiç doğmadığını ileri sürmekte ise ispat yükü davalıya düşer. Çünkü hukukî ilişkinin (borcun) varlığını iddia eden davalı olduğu için, ispat yükü davalı alacaklıdadır \[(6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) m. 190; 4721 sayılı Türk Medeni Kanunu (TMK) m. 6)]. Fakat, menfi tespit davasını açan davacı (borçlu), davalının (alacaklı) varlığını iddia ettiği hukukî ilişkinin hiç doğmadığını iddia etmeyip, bilakis bu ilişkinin doğduğunu bildirerek başka bir nedenle hukukî ilişkinin geçersiz olduğunu veya son bulduğunu ileri sürmekte ise bu iddiayı ispat yükü TMK’nın 6. maddesi gereğince davacıdadır. Örneğin; alacaklının dayandığı senedin karşılıksız olduğunu ispat yükü, davacıya (borçluya) düşer. Bunun gibi, davacı (borçlu), davalının (alacaklının) iddia ettiği alacağın ödeme, ibra ve takas gibi bir nedenle son bulduğunu ileri sürerse, bu iddiayı ispat yükü de davacı borçluya aittir (Kuru-El Kitabı, s. 370-372).
 
 ## Yargıtay HGK 2021/1496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724670200)
 
 4\.
 
@@ -71,6 +75,8 @@ Menfi tespit davasında ispat yükü, kural olarak davalı alacaklıya düşer. 
 
 ## Yargıtay HGK 2021/230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660667500)
+
 Kendisine karşı ilamsız icra takibi yapılmış olan borçlu, ödeme emrine itiraz edilmemiş veya itiraz edilmiş olmakla birlikte yerinde görülmemiş olması sebebiyle icra takibi kesinleşmiş olsa dahi maddi hukuk bakımından borçlu olmadığını ileri sürebilir. Bunun için, takip devam ederken alacaklıya karşı menfi tespit davası açabileceği gibi, böyle bir menfi tespit davası açmamış ve borcu cebri icra tehdidi altında ödemiş ise, ödemiş olduğu paranın kendisine verilmesi için alacaklıya karşı istirdat davası açabilir (Kuru, B.: İcra ve İflâs Hukukunda Menfi Tespit Davası ve İstirdat Davası, Ankara 2003, s. 233).
 
 İİK'nın 72. maddesinin 5. fıkrası gereğince borçlunun açmış olduğu menfi tespit davasında ihtiyati tedbir kararı almamış veya verilmiş olan ihtiyati tedbir kararının herhangi bir sebeple kaldırılmış olması nedeniyle dava konusu borcu alacaklıya ödemiş olursa açılmış olan menfi tespit davasına istirdat davası olarak devam edilir (İİK m. 72/6). Bu durumda borçlunun menfi tespit davasının istirdat davasına dönüştürülerek devam edilmesi için bir talepte bulunmasına gerek yoktur. Borcun ödenmiş olduğunu öğrenen mahkemenin yukarıda yazılı yasa hükmü gereğince davaya kendiliğinden istirdat davası olarak devam etmesi gerekir (Çavdar, S.: İtirazın İptali, Borçtan Kurtulma, Menfi Tespit ve İstirdat Davaları, Ankara 2007, s. 803).
@@ -82,6 +88,8 @@ Kesinleşmeden icraya konulamayacak istisnai düzenlemelerden biri de İİK'nın
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen nedenler ve yukarıda açıklanan ilave gerekçelerle BOZULMASINA …
 
 ## Yargıtay HGK 2019/279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510537200)
 
 Yerel Mahkemece; İstanbul Anadolu 12. Asliye Hukuk Mahkemesinin 21.02.2014 tarihli müzekkeresi ile 2012/530 E. sayılı dava dosyasında konulan ihtiyati tedbir kararının, hükmün kesinleşmesine değin süreceğini belirttiği ve bu şekildeki yargısal buyruğu Aynur Bağış imzalı olarak takip dosyasına meşruhat verildiği, icra müdürlüğünün ve diğer otoritelerin tedbir kararını veren mahkemelerin bu kararını yorumlamak hak ve yetkilerinin bulunmadığı, somut olayda icra müdürünün yargıç emrine rağmen İİK'nın 72/4. maddesini yorumlayarak borçluların talebini reddettiği, icra müdürünün işleminin açık ve yalın şekilde hukuka aykırı olduğu gerekçesiyle şikâyetin kabulüne karar verilmiştir.
 
@@ -96,7 +104,9 @@ SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararın�
 
 ## Yargıtay HGK 2016/774 K.
 
-Davalı alacaklı vekili, bono lehtarı Ümit Balaban’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232839600)
+
+Davalı alacaklı vekili, bono lehtarı ...’ın davacı ... ile ortak olduğunu, şirket hisse devri konusunda anlaştıklarını, aralarında protokol imzaladıklarını ve bu protokol gereği alınan bonolardan ilkinin ödenmemesi üzerine, takibe konu bonoyu aldığını, takibe konu edilen bononun rastgele alınmış veya sahte düzenlenmiş bir belge olmadığını, lehtar ile davacı arasında vaki ortaklık ilişkisi ve lehtarın şirket hisselerini davacıya devretmesi sebebiyle oluşan alacak için tanzim edildiğini ve ciro yoluyla müvekkiline geçtiğini, Cumhuriyet Savcılığı tarafından yaptırılan bilirkişi incelemesinde imzanın davacı ...’e ait olduğunun ortaya çıktığını belirterek davanın reddini savunmuştur.
 
 …
 
@@ -116,6 +126,8 @@ Bu kapsamda özellikle vurgulanmak gerekir ki menfi tespit davası İİK'da düz
 
 ## Yargıtay 3. HD 2025/4570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180785800)
+
 Davacı vekili; müvekkilinin .. Cd. .. Apt.
 
 …
@@ -134,6 +146,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 12. HD 2025/2264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149761400)
+
 Somut olayda; borçlu/ciranta ... tarafından, takibin başlatılmasından önce, takibe konu bono nedeniyle borçlu olmadığının tespiti amacıyla Bodrum 2. Asliye Hukuk Mahkemesi'nin 2023/397 E. sayılı dosyasında açılan menfi tespit davasında, mahkemenin 17/07/2023 tarihli ara kararı ile İİK’nın 72/2. maddesi uyarınca belirlenen teminat karşılığında açılacak takiplerin durdurulmasına karar verildiği, belirlenen teminatın, 26/07/2023 tarihinde mahkeme veznesine yatırıldığı, tedbir kararının anılan borçlu hakkında takip yapılmasını engelleyici nitelikte olduğu görülmüş olup bu tedbir kararından sonra, 19/12/2023 tarihinde, başlatılan takibin, tedbir kararına aykırı olduğu anlaşılmaktadır.
 
 …
@@ -141,6 +155,8 @@ Somut olayda; borçlu/ciranta ... tarafından, takibin başlatılmasından önce
 Bodrum 2. İcra Hukuk Mahkemesinin 21.02.2024 tarih ve 2024/1 E. - 2024/80 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145509400)
 
 Davalı vekili; davaya konu borç ilişkisinin 2019/18248 Esas sayılı icra dosyasından kaynaklandığını, bu icra dosyasında davacı borçluya ödeme emrinin 07.11.2019 tarihinde tebliğ edildiğini, borçlu davacı tarafından 10.11.2019 tarihinde borca itiraz edildiğini, icra dosyasında görüleceği üzere 13.01.2022 tarihinde icra müdürü tarafından icranın durdurulmasına karar verildiğini, vaki itiraz ve icranın durdurulmasına ilişkin icra müdürlüğü kararının borçluya 21.01.2022 tarihinde e-tebliğ edildiğini ve 23.01.2022 tarihinde mevzuat gereği belirlenen süre sonunda otomatik olarak okundu sayıldığını, bu durumda borçlunun itirazının iptalini isteyebilecekleri bir yıllık sürenin 26.01.2022 tarihinde başlamış olup 26.01.2023 tarihinde bu sürenin sona erdiğini, bu tarihten sonra davaya konu takip için itirazın iptali istenemeyeceğinden davacının eldeki davayı açmakta hukuki yararı bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -157,6 +173,8 @@ Alacak iddiasının ilamsız icra takibi olarak ortaya çıkması ve buna itiraz
 
 ## Yargıtay 11. HD 2024/8380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112725000)
+
 İlk Derece Mahkemesince, açığa senet düzenlenmesinin yasal mevzuata göre mümkün olduğu, ancak senedin imzalı ve boş olarak verildiği iddiasını ispat yükünün davacı üzerinde olduğu, senedin boş olarak verildiği ve ticari ilişki olmadan doldurulduğunu iddia eden davacının bu iddiasını yazılı delille kanıtlaması gerektiği, davacının bu iddiasını ispata yarar yazılı bir delil veya delil başlangıcı sunmadığından ve yemin deliline de dayanılmadığı, davacı tarafın kötü niyetli olarak iş bu davayı ikame ettiğinin de somut deliller ile ispatlanamadığı gerekçesiyle asıl ve birleşen davanın reddine, asıl ve birleşen davada kötü niyet tazminatı talebinin reddine karar verilmiş, hüküm taraf vekillerince istinaf edilmiştir.
 
 …
@@ -172,6 +190,8 @@ Dava, menfi tespit istemine ilişkin olup, uyuşmazlık açığa imzanın kötü
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin birleşen davaya ilişkin tüm temyiz itirazlarının reddi ile birleşen davada Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA; (2) numaralı bentte açıklanan nedenlerle asıl davaya ilişkin davacı vekilinin tüm …
 
 ## Yargıtay 11. HD 2024/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124358400)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki ticari ilişki nedeniyle müvekkilinin teminat olarak davalı şirkete verdiği 15.12.2013 tarih 50.000,00 TL ve 30.12.2013 tarih 45.000,00 TL bedelli iki adet müşteri çekinin karşılıksız çıktığını, davalı şirketin çek bedellerinin tamamının ferileriyle birlikte tahsili için müvekkili aleyhine kambiyo senetlerine mahsus haciz yoluyla icra takibi yaptığını ancak çeklerin verilmesinden önce müvekkilinin davalıdan 91.663,91,00 TL alacaklı olduğunu, çeklerin karşılıksız çıkması üzerine müvekkilinin davalıya 3.336,09 TL borçlu hale geldiğini ileri sürerek müvekkilinin davalıya davaya konu takip sebebiyle 91.663,91,00 TL borçlu olmadığının tespitine karar verilmesini talep etmiş, akabinde, müvekkilinin davadan sonra haciz tehdidi altında davalıya 26.900,00 TL ödeme yaptığını belirterek bu tutarın avans faizi ile birlikte davalıdan tahsiline ve müvekkilinin davalıya 64.769,71 TL borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -191,6 +211,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının hüküm
 
 ## Yargıtay 6. HD 2024/341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005897700)
+
 Davalılar vekili cevap dilekçesinde özetle; davacının iddialarının yazılı belgelerle ispatının zorunlu olduğunu, dava dilekçesi incelendiğinde söz konusu senet ile ilgisi olmayan hususların kafa karışıklığı oluşturmak için ileri sürüldüğünü belirterek davanın reddini talep etmiştir.
 
 …
@@ -199,6 +221,8 @@ Kimya ile davalı şirket arasındaki sözleşme ibraz edilmediği gibi, ticari 
 Dava ve takip konusu bono hakkında davacıların ihtiyati tedbir talebi %15 teminat karşılığında kabul edilmiş olup, davacı tarafça teminat yatırılması üzerine tedbir kararı 10/06/2016 tarihli yazısı ile infaz edilmek üzere İcra Müdürlüğü'ne bildirildiğinden, İİK.'nın 72-(4) maddesine göre tedbir kararının uygulanmış olması tazminata hükmetmek için yeterli olduğundan davacıların takip tutarının %20'si oranında tazminata mahkum edilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2023/652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906299400)
 
 Davacılar vekili dava dilekçesinde; davalıların, lehtarı murisleri ...., keşidecisi ..., avalisti ... olan bonoya dayalı olarak müvekkilleri ... ve ... hakkında kambiyo senetlerine mahsus haciz yoluyla takibe giriştiklerini, ancak müvekkillerinin senet dolayısıyla murise borçlu olmadıklarını, davalıların murisinin, davacı ...’e, ...’in kendisinden borç para istediğini, kefil olması halinde borcu vereceğini söylediğini, bir süre sonra ise bir senet getirerek senedi avalist sıfatıyla ...’e imzalattığını, ancak davacı ...’in muristen borç para almadığı gibi senetteki imzanın da kendisine ait olmadığını, ...’in murisin beyanına güvenerek senedi imzaladığını, icra takibinde, senette herhangi bir sıfatla borçlu olarak görülmemesine rağmen müvekkili ’e de ödeme emri gönderildiğini ileri sürerek müvekkillerinin takibe konu bonodan dolayı davalılara borçlu olmadığının tespitine ve kötü niyet tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 

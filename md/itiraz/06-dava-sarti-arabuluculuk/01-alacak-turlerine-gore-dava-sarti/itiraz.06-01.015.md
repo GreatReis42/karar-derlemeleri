@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2023/2300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984523800)
+
 Mahkemece yapılan yargılama neticesinde, 6100 sayılı HMK nun 114/2 ve 115/2 maddeleri ile 6102 sayılı TTK'nun 5/A ve 6325 Sayılı HUAK'nun 18/A-2 maddeleri uyarınca davanın usulden reddine karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Yine bu Kanun’un yürürlüğe girmesinden evvel 06.08.2015 tarihli ve 29437 S
 İzmir 1. Asliye Ticaret Mahkemesi'nin 20/10/2023 Tarih,2023/532 Esas 2023/834 Karar sayılı kararın 353/1-a-4 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991971000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket arasında "IDR - IBS, TS ve VSAT Sistemler İletişim ve Data Aktarım Amaçlı Uydu Kapasite Tahsisi Sözleşmesi" akdedildiğini, akdedilen sözleşmenin 8.2.maddesi uyarınca USD cinsi tanzim edilen faturaların ödeme tarihindeki kur üzerinden ödenmesi gerekirken davalının hukuka ve sözleşmeye aykırı olarak 683 Sayılı KHK'nın 6.maddesi kapsamında ödeme tarihindeki kur üzerinden değil düşük kur göstererek ödeme yaptığını, 2017/683 sayılı KHK kapsamında davalının sözleşmeyi değişiklik talebi olmadığı gibi müvekkili şirketin de sözleşme değişiklik talebinin kabul beyanı olmadığını, bu suretle düşük kur üzerinden ödeme yapılmasının sözleşmeye aykırı olduğunu, yapılan eksik ödeme sebebi ile müvekkilinin 67.864,47-USD asıl alacak, 3.052,80-USD gecikme bedeli (işlemiş faiz) olmak üzere toplamda davalıdan 70.917,27-USD alacaklı olduğunu iddia ederek 67.864,47-USD asıl alacak, 3.052,80-USD gecikme bedeli (işlemiş faiz) olmak üzere toplamda 70.917,27-USD'nin temerrüt tarihinden itibaren işleyecek TCMB kanuni faiz oranı ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -59,6 +63,8 @@ konusu uyuşmazlık"ın ticari uyuşmazlık olduğunun ve davacı talebini alaca
 
 ## İzmir BAM 11. HD 2023/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971943400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davanın Turgutlu İcra Müdürlüğünün 2020/305 esas sayılı dosyasına yapılan itirazın iptali istemine ilişkin olup, 06.12.2018 tarihli 7155 sayılı Kanun'un 20.maddesiyle 6102 Sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi uyarınca zarar görenin konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı olduğunu, 6102 sayılı Türk Ticaret Kanunu'nun 4.maddesi gereğince somut uyuşmazlığın genel tarımsal kredi sözleşmesine kefil olan davacının bankaya olan borcu ödeyerek, asıl borçlu ve diğer kefillere rücu istemiyle başlattığı Turgutlu İcra Müdürlüğünün 2020/305 esas sayılı dosyasında davalıların yapmış olduğu itirazın iptali istemine ilişkin olduğu, davacı tarafça arabulucuya başvurulmaksızın dava açıldığı anlaşılmakla, davacı tarafından davalılar aleyhine açılan davanın, 7155 sayılı yasanın 20.maddesi ile 6102 sayılı yasaya eklenen 5/A maddesinin 1.fıkrası uyarınca dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -71,6 +77,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İstanbul BAM 54. HD 2023/1813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941584200)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Yasal dayanak:Hukuk Muhakemeleri Kanunu; 190, 191. maddeleri, Türk Medeni Kanunu 6, 688. maddeleri, Türk Borçlar Kanunu 299, 313 ve 314. maddeleri, İcra İflas Kanunu 67. ve devamı maddeleri, Yargılama konusu olayda: Davacı vekili dava dilekçesinde; davalı borçlu ile müvekkili şirket arasında 02/12/2019 tarihinde abonelik sözleşmesi düzenlendiğini, bu sözleşme ile aylık 3.300,00-TL+KDV abonelik ücreti karşılığında 01/01/2020- 31/12/2020 tarihleri arasında aboneye üye, çalışan ve müşterilerine İstanbul Büyükşehir Belediyesi tasarrufunda bulunup ... A.Ş. tarafından işletilen İstanbul ili Kartal ilçesinde bulunan ... lokasyon kodlu ... Ada ... parsel önü ... alan açık otoparkının aylık abonelik ücreti karşılığında kullanılması imkanı sağlandığını, davalı şirket ile müvekkili şirket arasında var olan abonelik sözleşmesinin hükümleri gereğince abone şirketin sözleşmeye ilişkin ücret ödeme borcunu tamamen yerine getirmediğini, sadece bazı dönemler ödeme yaptığını, 22/06/2021 tarihli cari hesap ekstresine göre davalı şirketin borcunun 26.359,41-TL olup bu miktar üzerinden İstanbul Anadolu ... İcra Müdürlüğü ...
 Esas sayılı dosya ile icra takibi başlatıldığını, borçlu şirketin 8/11/2021 tarihinde borca itiraz ederek takibi durdurduğunu, itirazın iptali davası açmak üzere ticari dava şartı olarak arabulucuya başvurulduğunu, arabuluculuk görüşmelerinin anlaşmama ile sonuçlandığını belirterek, davanın kabulü ile, İstanbul Anadolu ... İcra Müdürlüğünün ... Esas numaralı dosyasına yapılan itirazın iptaline, takibin kaldığı yerden devamına, borçlu aleyhine alacağın %20 'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.Mahkemece, tensip aşamasında, uyuşmazlığın kira sözleşmesinden kaynaklandığı, kira sözleşmelerinde HMK'nın 4. maddesi uyarınca Sulh Hukuk Mahkemesinin görevli olduğu gerekçesi ile görevsizlik kararı verilmiştir.Dava; otopark kira sözleşmesinden kaynaklı İtirazın İptali istemine ilişkin olup, sözleşmenin konusunun;
 
@@ -82,6 +90,8 @@ Taraflarca sözleşmenin farklı şekilde adlandırılmasının sözleşmenin ni
 H Ü K Ü M:Yukarıda açıklanan nedenlerle, Davacının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/1777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980837100)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacıya dava konusu çek de dahil olmak üzere tüm borçlarını ödediğini, dava konusu çekin elden nakit olarak ... tarafından ödenmesine rağmen davacının çeki iade etmediğini, 15/07/2018 vade tarihli, 56.000,00 TL bedelli müşteri çekini tahsil edemediği için ödenmiş çeke dayalı takip başlattığını savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -99,6 +109,8 @@ Dava, itirazın iptali istemine ilişkindir.
 
 ## İstanbul BAM 13. HD 2023/1756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960042200)
+
 Dava itirazın iptali istemine ilişkindir.
 
 …
@@ -111,6 +123,8 @@ ihtiyati haciz kararının hükümsüz kaldığı anlaşıldığından davalıla
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952365700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davanın dava şartı olarak arabuluculuğa tabi olduğu, davacı tarafça 14/09/2022 tarihinde icra takibi başlatılmış olup, itiraz üzerine takip durduğu, davacı tarafça duran takibe yönelik itirazın iptali davası açıldığı, ancak davadan önce bu konuda dava şartı olan arabuluculuğa başvurulmadığı, davacı tarafça icra takibinden önce 18.01.2022 tarihinde dava şartı arabuluculuğa başvurulmuş olup, itirazın iptali davası genel alacağa göre yürümeyeceğinden ve takibe sıkı sıkıya bağlı olduğundan, bu konuda dava şartı arabuluculuğun yerine getirildiğinden bahsedilemeyeceği gerekçesiyle, zorunlu arabuluculuk koşulu yerine getirilmediğinden davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
@@ -126,6 +140,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2023/1540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946314800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... İİK'nın 67.maddesi gereğince, takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
 
 …
@@ -138,6 +154,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar
 
 ## İstanbul BAM 35. HD 2023/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913811800)
+
 Davalı:Davaya cevap vermemiştir. Mahkeme:Tensiben davaya bakmaya Sulh Hukuk Mahkemesinin görevli olduğunu kabul ederek Asliye Ticaret Mahkemesinin görevsizliğine karar vermiştir.
 
 …
@@ -147,6 +165,8 @@ Esas sayılı dosya ile icra takibi başlatıldığını, borçlu şirketin 08/0
 arasındaki her iki uyuşmazlığın kira sözleşmesinden kaynaklandığı, görevli mahkemenin Sulh Hukuk Mahkemesi olduğu anlaşılmıştır. Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk bakımından incelemeye tabi tutarak tespit edilen yargılama hatalarını bizzat düzeltmek amacıyla yapılan inceleme sonunda; dairemizce duruşma yapılmasına gerek olmadığı, dosyadaki yazılara, kararın dayandığı kanıtlara, yasal gerektirici nedenlere göre karar verilmiş olması sebebiyle, incelenen mahkeme kararının usul ve esas yönünden hukuka uygun olduğu, istinaf sebepleri yerinde olmadığından HMK 353/1-b/1 maddesi gereğince istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2023/1528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044701700)
 
 Hukuk güvenliğinin, normların öngörülebilir olmasını, bireylerin tüm eylem ve işlemlerinde devlete güven duyabilmesini, devletin de yasal düzenlemelerde bu güven duygusunu zedeleyici yöntemlerden kaçınmasını gerekli kılacağını, Hukuk Devleti'nin unsurlarının doktrinde de belirlenmiş olup, bunlardan konuyla ilgili iki tanesinin 'Hukuki Güvenlik' ve “'Belirlilik' ilkeleri olduğunu, bireyin devlete güven duymasının, ancak hukuki güvenliğin sağlandığı bir hukuk devleti düzeninde mümkün olabileceğini, anayasada öngörülen hak ve hürriyetlerin kullanılması ve insan haklarının insan hayatına egemen kılması için devletin, bireylerin hukuka olan inançlarını ve güvenlerini korumakla yükümlü olduğunu, AYM'nin hukuki belirlilik ilkesini, yasal düzenlemelerin herhangi bir duraksamaya ve kuşkuya yer vermeyecek şekilde açık, net, anlaşılır ve uygulanabilir olması şeklinde tanımlayarak, bu sayede kişilerin kendisine düşen yükümlülükleri, kanundan doğacak sonuçları öngörüp, davranışlarını buna göre düzenleyebilme imkanına kavuşmasının hukuk devletinin temel ilkelerinden olduğuna karar verdiğini, Nitekim;
 Türk Ticaret Kanunun “Dava şartı olarak arabuluculuk” başlıklı 5/A maddesinin(Ek:6/12/2018-7155/20 md.), “(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, (2) Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır.
@@ -159,6 +179,8 @@ kanuna aykırı olduğunu, zira kanunda açıkça düzenlenmeyen bir konuda yük
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/1490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947049000)
 
 Davalı vekili cevap dilekçesinde özetle; öncelikle dava konusu somut uyuşmazlıkta taraflar arasında ilk önce ön sözleşme niteliğinde protokol yapıldığını, protokol akabinde taraflar arasında imzalanan akaryakıt bayilik sözleşmesi, ariyet sözleşmesi, otomasyon sözleşmesi ve taraflar arasında imzalanan tüm sözleşme ve protokollerin karşılıklı anlaşmayla feshedildiği gibi bayilik sözleşmesinde açıkça "iş bu sözleşme uyarınca doğacak ve doğabilecek tüm uyuşmazlıklarda Gaziantep Mahkemeleri ve İcra Dairelerinin yetkili ve görevli olduğu" belirtilmiş olup icra takibindeki ödeme emrine itirazımızda yapmış olduğumuz yetki itirazı gibi iş bu davada da davaya bakmaya görevli ve yetkili Mahkeme Manisa Asliye Ticaret Mahkemeniz değil, Gaziantep Asliye Ticaret Mahkemeleri iş bu davaya bakmaya görevli ve yetkili olduğunu, bu anlamda haklı olarak yetki itirazında bulunduklarını, yetkisizlik kararı verilmesini talep ettiklerini, çünkü müvekkil davalı şirket ve davalı şirketin ikisi de tacir sıfatına haiz olduğunu, iki tarafın da tacir sıfatının olduğu yetki sözleşmeleri geçerli olup bilindiği üzere 6100 sayılı HMK'nın 17.maddesine göre iki tarafın da tacir olduğu ve ticari sözleşmede de yetki
 sözleşmesiyle sadece Gaziantep İcra Daireleri ve Mahkemeleri yetkili kılınmış olup açılan dava davaya bakmaya yetkili olmayan Mahkemede açıldığını, Yargıtay'ın yerleşik kararlarına göre de :"Yetkinin kamu düzenine ilişkin olmadığı hâllerde ise taraflar yetki sözleşmesi (HMK m.

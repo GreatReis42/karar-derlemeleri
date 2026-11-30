@@ -8,7 +8,7 @@ konu:
   - "I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI"
 bolum: "08-01"
 parca: "7/10"
-sira: "6066-6094"
+sira: "6067-6095"
 karar_sayisi: 29
 onceki: "malpraktis.08-01.006.md"
 sonraki: "malpraktis.08-01.008.md"
@@ -18,11 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI
 
-> Av. Hakan Dimdik, "Malpraktis Davalarına İlişkin Emsal Kararlar" › §8. ANAYASA MAHKEMESİ › I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI · parça 7/10 · sıra 6066-6094. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## AYM 02.03.2023 tarihli, 2018/33424 Başvuru No.
-
-Bakanlık görüşünde başvurucunun 29/8/2016 tarihinde tutuklanarak Eskişehir H Tipi Kapalı Ceza İnfaz Kurumuna kabul edildiği, olay tarihinde bu ceza infaz kurumunda kaldığı, 21/12/2018 tarihinde Manisa T Tipi Kapalı Ceza İnfaz Kurumuna nakledildiği, başvurucunun dizindeki rahatsızlığı sebebiyle birden çok kere ortopedi polikliniğinde tedavi edildiği, birçok kez MR çekimi yapıldığı, reçete edilen ilaçların Ceza İnfaz Kurumu tarafından alındığı ve başvurucuya kullandırıldığı, 12/7/2018 tarihinde diz rahatsızlığı sebebi ile ortopedi polikliniğinde muayene edildiği ve “Glukozamin” etken maddeli ek gıdanın reçete edildiği, ek gıdanın temin edilerek başvurucunun kullanımına sunulduğu, 27/11/2018 tarihli ortopedi muayenesinde başvurucunun tek katlı koğuşta kalmasının uygun olacağı değerlendirilmesinde bulunulduğu, Ceza İnfaz Kurumunun fiziki yapısı nedeniyle başvurucunun tek katlı odada barındırılmasının mümkün olmadığı belirtilmiştir.
+> Av. Hakan Dimdik, "Malpraktis Davalarına İlişkin Emsal Kararlar" › §8. ANAYASA MAHKEMESİ › I. YAŞAM HAKKI VE MADDİ-MANEVİ BÜTÜNLÜK: TIBBİ İHMAL BAŞVURULARI · parça 7/10 · sıra 6067-6095. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## AYM 26.05.2022 tarihli, 2018/33405 Başvuru No.
 
@@ -173,3 +169,7 @@ Danıştay Onbeşinci Dairesi 12/4/2017 tarihinde oyçokluğuyla reddedilen madd
 ## AYM 04.07.2022 tarihli, 2018/1571 Başvuru No.
 
 ATK tarafından birinci başvurucunun bir üniversite hastanesine sevk edilip plastik ve rekonstrüktif cerrahi bölümünde yapılacak ayrıntılı muayenesine ilişkin raporun temin edilmesi gerektiği belirtilmiştir. Daha sonra birinci başvurucu, en az birisi profesör olmak üzere toplam üç öğretim üyesi tarafından muayene edilmek üzere Ankara Üniversitesi İbni Sina Hastanesine sevk edilmiştir. Anılan hastane tarafından hazırlanan 2/12/2015 tarihli rapor, Mahkemeye sunulmuştur. Bunun üzerine dosya ATK'ya tekrar iletilmiştir.
+
+## AYM 20.12.2023 tarihli, 2017/39437 Başvuru No.
+
+Açıklanan gerekçelerle somut başvuruda gerekli tıbbi tedavinin sağlanmaması nedeniyle yaşam hakkının ihlal edildiği iddialarının açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğu sonucuna varılmıştır.

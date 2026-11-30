@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/1062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112964100)
+
 Mahkemece, davacının bedelsizlik konusundaki iddiasını, senedin lehtarı M.. M..'in ikrarı ve düzenlediği ibraname ile kanıtladığı, senedin kötü niyetle veya ağır kusurla iktisap edildiği yolundaki iddiasını haksız fiilin söz konusu olmasından dolayı tanık dahil her türlü delille kanıtlayabileceği, davalı E..
 
 …
@@ -36,6 +38,8 @@ TTK’nun 690.maddesi yollamasıyla bonolarda da uygulanması gereken aynı Kanu
 Yerel mahkemenin özel daire bozma kararına karşı direnmesi üzerine bu kere Hukuk Genel Kurulu'nca yerel mahkeme kararının onanmasına ikinci görüşmede ve oyçokluğuyla karar verilmiştir.
 
 ## Yargıtay HGK 2011/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17130900)
 
 Mahkemece yapılan yargılama sonunda, davacı kooperatif ile dava dışı M.....
 
@@ -56,6 +60,8 @@ Anılan hükme göre ticari senetteki geçersiz imza sadece kendisi yönünden h
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Daire bozma kararında açıklanan nedenlerle H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131094100)
 
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkil aleyhine 50.000,00 euro miktarlı bonoya dayalı olarak icra takibine girişildiğini, müvekkilin takip alacaklısına böyle bir borcu bulunmadığını, müvekkilinin davalı ve senedin lehtarı olan davalının babası müteveffa ... ile birlikte Hollanda ülkesinde bir takım gayri resmi işler yaptıklarını, müvekkilinin davalının babası ... ile birlikte bir bono arkasına akit yaptıklarını, bu akitten açıkça görüldüğü üzere icra takibine konu senedin şarta bağlı olarak tanzim edildiğini ve özellikle de bir zaman belirlendiğini, davalının babası ... tarafından söz konusu senedin uzun yıllar işleme alınmadığını ancak ... ’nin (24.11.2020) vefatından 3 ay sonra takibe konu senedin davalı tarafından babasının cirosunu taklit edilmek suretiyle ve senedin vade kısmı sonradan 30.10.2018 tarihi olarak doldurularak işleme konulduğunu, senedin zamanaşımına uğradığını, söz konusu para borcu bir an kabul edilse dahi, o dönemde müvekkilinin üzerinde yakalanan ve yargılaması yapılan suç niteliğinde devlet tarafından müsaderesi gereken paranın eksik borç niteliği taşıdığını ileri sürerek müvekkilinin davalıya borcu olmadığının tespitine, haksız ve
 kötüniyetli takibin iptaline, takip nedeniyle davalının kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
@@ -78,6 +84,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2024/5245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130495900)
+
 İcra Müdürlüğünün 2015/27149 esas sayılı, 15. İcra Müdürlüğünün 2014/24805 esas sayılı dosyalarındaki hacizlerin satış yapılmadan düştüğü, 19. İcra Müdürlüğünün 2016/3917 ve 13.
 İcra Müdürlüğünün 2014/22531 esas sayılı dosyasında ise herhangi bir satış işlemi yapılmadığı, taraf vekillerinin beyanından da bu dosyalarla ilgili haczedilen malların satılmadığı, aradan geçen süre gözönünde bulundurulduğunda bu dosyalarda yapılan hacizlerin de düşmüş olduğu, davacının her ne kadar başka icra dosyalarından da devirden önce hacizler olduğunu iddia etmiş ise de karar tarihine kadar bu dosyalarla ilgili herhangi bir satış işlemi yapılmamış olduğu, satış işlemi yapılmış olsa dahi sözleşmedeki hükümlere göre ödediği miktarı davalıdan rücu edebileceği, 30.05.2016, 30.06.2016, 30.07.2016, 30.09.2016 vadeli senetler ise davalının ciro ettiği birleşen dosyanın davalıları tarafından davacıdan tahsil edilmiş olduğu, 30.08.2016 tarihli senet ise dava dışı üçüncü bir kişide olduğu, bu kişinin de dava edilmediği, davacı, asıl davada verilen senetlerin bedelsizliğine dayalı menfi tespit açtığı, dava konusu senetlerin ciro yolu ile devralan üçüncü kişiler tarafından tahsil edildiğinden sözleşmenin tarafı olan asıl dosyanın davalısı da gösterilerek birleşen dosyada istirdat davası açmış ise de taraflar arasındaki eczanede bulunan malların devrine istinaden bu senetlerin
 verildiği, malların alınmadığına yönelik herhangi bir savunma olmadığı, söz konusu icra dosyalarında haczedilen malların satışının yapılmadığı, hacizlerin düştüğü, devirden önce yapılan hacizlerle ilgili de eczanede herhangi bir devre konu malın satılmadığı, satılması halinde sözleşme hükmüne göre davacıdan satışa konu malların bedelini isteyebileceği gerekçesiyle asıl ve birleşen davanın reddine, davaya konu 30.04.2016 tarihli 100.000,00TL bedelli senetle ilgili tedbir kararı verildiğinden 2004 sayılı İcra İflas Kanunu'nun (2004 sayılı Kanun) 72 nci maddesinin dördüncü fıkrası gereğince talep olmasa dahi tazminata hükmedilebileceğinden senet bedelinin %20'si olan kötü niyet tazminatının davacıdan alınarak davalıya ödenmesine karar verilmiştir.
@@ -87,6 +95,8 @@ verildiği, malların alınmadığına yönelik herhangi bir savunma olmadığı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936675100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirket arasında hiçbir ticari alış veriş ve hukuki ilişkisi olmadığını, müvekkili şirket adına düzenlenmiş fatura sevk irsaliyesinin olmadığını, takip konusu senedin ... tarafından resmi evrakta sahtecilik ve dolandırıcılık amacı ile müvekkili şirketten habersiz olarak düzenlendiğini, ...'in müvekkili şirketteki mevcut hisselerini 12.12.2014 tarihli hisse devir sözleşmesi ile ...'a devrettiğini, ...'in imza yetkisinin iptal edildiği hususunun 24.12.2014 tarihinde Ticaret Sicil Gazetesi'nde ilan edildiğini, ...'in ortaklıktan ayrıldıktan ve yetkili temsilci sıfatı sona erdikten sonra haksız menfaat elde etmek amacı ile davalı şirket adına 5.370.614,40.TL'lik bonoyu düzenleyerek davalıya teslim ettiğini, dava konusu senedin normalde 05.11.2014 tarihinde tanzim edilmeyip, senede ...'in yetkili olduğu bir zamanda düzenlendiği izlenimi verilmek istendiğini ileri sürerek Adana 8.
 
@@ -109,6 +119,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920691800)
+
 Davacı vekili dava dilekçesinde; davacı ile dava dışı Beyaz Yaşam Gıda Paz. Hay. İnş.
 
 …
@@ -127,6 +139,8 @@ Bu durum karşısında davalı bankanın rehin cirosuyla kendisine geçen çekle
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858409100)
 
 Davacı vekili, davacı kooperatifin eski başkan ve başkan yardımcıları olan ...ve ... tarafından imzalanarak düzenlenen 21.05.2007 tanzim, 30.07.2007 vade tarihli, borçlusu davacı kooperatif, alacaklısı davalılardan ...'e ait olan Evren Müzik ... Ltd. Şti. olan 125.000,00 TL bedelli bir adet karşılıksız senedin davalı ...'e verildiğini, davalı ...'in senedi önce şirket yetkilisi olarak kendi adına, sonra da ... isimli şahsa ciroladığını, ...'nın da senedi ...'a ciro ettiğini ve bu şahıs tarafından icra takibi başlatıldığını, icra takibi aşamasında iken de senetle ilgili menfi tespit davası devam etmekte iken, bu sefer 04.05.2012 tarihinde ... isimli şahsa temlik yapıldığını, Eskişehir 3.
 
@@ -147,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ..., ... ve ... vekilinin te
 
 ## Yargıtay 11. HD 2020/4901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626283900)
+
 Mahkemece, tüm dosya kapsamına göre, 6361 sayılı Kanunun 9. maddesinin 3.fıkrası karşısında davacı tarafın dava dışı şirket ile aralarındaki ilişkiden kaynaklanan defileri davalı tarafa ileri süremeyeceği, ancak davalı tarafın kambiyo senedini iktisap ederden bile bile borçlu zararına hareket etmiş olması durumunun istisna olduğunu, davacı tarafın açıkça bu yönde bir iddiası olmadığı gibi dosyaya bu yönde bir delil sunulmadığı, davalı faktoring şirketinin kambiyo senetlerini 6361 sayılı Kanunun 9. maddesinin 2. fıkrasına uygun olarak fatura karşılığında iktisap ettiği, ayrıca davacı şirket tarafından iki adet çek hakkında 03.07.2012 tarihli belge verildiği, bu çekler faturalar bakımından kabul beyanı ile taahhütte bulunulduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Dava keşideci sıfatıyla imza atılan çeklerden dolayı borçlu olmadığının tespitine ilişkindir. Dava konusu çeklere ciro yoluyla hamil olan davalı şirket, aralarındaki faktoring ilişkisine istinaden çekleri dava dışı Emir İthalat İhracat Ltd. Şti.’den almıştır. Dava dışı kişi tarafından faktoring şirketine yapılan ciro alacağın temliki hükümlerine tabidir. Bu durumda dava dışı lehdara karşı ileri sürülebilecek her türlü itiraz ve definin faktoring şirketine karşı da ileri sürülmesi mümkündür. Ancak somut olayda menfi tespit davasının aynı anda hem dava dışı lehdara hem de davalı faktoring şirketine karşı yöneltilmemiş olduğu göz önüne alınarak öncelikle lehdara karşı açılan davanın sonucunun beklenmesi ve varılacak sonuca göre karar verilmesi gerekirken somut olayda uygulama yeri olmayan 6361 sayılı Kanunun 9/3 hükmü çerçevesinde değerlendirme yapılarak yazılı şekilde hüküm kurulması doğru olmamış, bozmayı gerektirmiştir.
@@ -154,6 +170,8 @@ Dava keşideci sıfatıyla imza atılan çeklerden dolayı borçlu olmadığın�
 SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme hükmünün BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/1069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595063500)
 
 Davacı vekili, davacı şirket ile davalılardan ... İnş... AŞ ile...
 
@@ -170,6 +188,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...Ş vekilinin 
 
 ## Yargıtay 19. HD 2020/1065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595719900)
+
 Davacı vekili, davacı şirketin hırdavat işi ile uğraştığını, dava dışı bir şirketten aldığı dava konusu çeki davalı bankaya kredi borcu için rehin olarak verdiğini, iş bu çek ile takibe girişen davalı bankanın yetkili hamil olmadığını iddia ederek davaya konu çekten dolayı davacının davalı bankaya borçlu olmadığının tespitine ve % 20 oranında kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı şirket ile genel kredi sözleşmesi imzalandığını ve davacıya krediler kullandırıldığını, davacının kredi borçlarına mahsup edilmek üzere dava konusu çekin temlik cirosu ile alındığını savunarak davanın reddi ile % 20 oranında tazminat istemiştir.
@@ -185,6 +205,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hüküm gerekçesinin “Dava tarihinde
 
 ## Yargıtay 15. HD 2019/5277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555899000)
+
 Asıl dava yönünden de; iş sahibince davalıya ciro edilerek verilen çekin tahsil edilip edilmediği araştırılıp, birleşen davada tespit edilecek eksik ve kusurlu işlerin giderim bedeli de dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, tamamı ile ilgili menfi tespit isteminde haklı olduğu kabul edilse dahi yapılacak araştırma sonucuna göre ciro edilen çek ödenmişse çekin ödendiği tarihten itibaren avans faizi ile birlikte bedelinin istirdatına karar verilmesi, icra takibine konu edilip ihtiyatî tedbir nedeni ile ödenmeyen bono ile ilgili istirdat kararı verilemeyeceğinden sadece borçlu bulunulmadığının tespitinin gerektiği'' belirtilmiş ise de; bu kez yapılan incelemede dosyada bulunan Türkiye İş Bankası ... Şubesi'nin 24.12.2012 tarihli yazısından asıl davanın konusu olan ve iş sahibi kooperatif tarafından davalı yükleniciye ciro edilerek verilen 25.08.2011 keşide tarihli, 12.500,00 TL bedelli 3240458 seri nolu çekin 25.08.2011 tarihinde ödendiği anlaşılmıştır.
 
 Bu durumda mahkemece davacı iş sahibince ciro edilip, davalı yükleniciye verilen 25.08.2011 keşide tarihli, 12.500,00 TL meblağlı çekin 25.08.2011 tarihinde ödendiği anlaşıldığından; birleşen davada tespit edilecek eksik ve kusurlu işlerin giderim bedeli de dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, tamamı ile ilgili menfi tespit isteminde haklı olduğu kabul edilse dahi ciro edilip, ödenen çekle ilgili çekin ödendiği tarihten itibaren işleyecek avans faiziyle birlikte bedelinin istirdatına karar verilmesi, icra takibine konu edilip, ihtiyatî tedbir kararı verildiği için ödenmeyen bono ile ilgili istirdat kararı verilemeyeceğinden, sadece borçlu bulunulmadığının tespitine karar verilmesi gerekirken; asıl ve birleşen dosya davacısı iş sahibince ciro edilerek davalıya verilen çekin ödendiğine ilişkin bankanın yazı cevabı gözden kaçırılarak çekin ödenip ödenmediğinin araştırılması yönünden de hükmün bozulduğu bu kez yapılan incelemede anlaşıldığından, asıl ve birleşen dosya davacısı iş sahibi kooperatifin ve asıl dosya davacıları ... ile ...'ın karar düzeltme isteminin bu yönden kabulü gerekmiş; kararın bu sebeple de bozulması uygun bulunmuştur.
@@ -194,6 +216,8 @@ Bu durumda mahkemece davacı iş sahibince ciro edilip, davalı yükleniciye ver
 dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, tamamı ile ilgili menfi tespit isteminde haklı olduğu kabul edilse dahi ciro edilerek ödenen çekle ilgili çekin ödendiği tarihten itibaren işleyecek avans faizi ile birlikte bedelinin istirdatına karar verilmesi, icra takibine konu edilip, ihtiyatî tedbir kararı verildiği için ödenmeyen bono ile ilgili istirdat kararı verilemeyeceğinden, sadece borçlu bulunulmadığının tespitine karar verilmesi gerektiği''ne ilişkin gerekçe ilave edilerek hükmün değiştirilen bu gerekçe ile BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/1304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499058700)
 
 Davalı ..., kendisinin iyiniyetli hamil olduğu, davacının hile gibi şahsi def’ileri kendisine karşı ileri süremeyeceği, senedi iktisap ederken bilerek borçlunun zararına hareket ettiğinin davacı tarafından ispatlanması gerektiği savunmasıyla davanın reddini talep etmiştir.
 

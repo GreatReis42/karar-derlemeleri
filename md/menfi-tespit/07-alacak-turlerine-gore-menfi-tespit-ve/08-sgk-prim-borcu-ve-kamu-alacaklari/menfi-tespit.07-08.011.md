@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/2084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931011200)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirket hakkında 2012/12 nci ay ile 2013/09-12 aylarına ilişkin olarak prim tahakkuku işlemi tesis edildiğini, resen prim tahakkukuna ilişkin kurum işleminin yasal olmadığını, ayrıca yine davacı şirkete ait işyerinden Kuruma verilen eksik gün belgelerinin geçersiz sayılması sebebiyle Kurumca resen düzenlenen ek aylık prim ve hizmet belgelerinden dolayı 13.11.2014 tarihli 5.615.447 sayılı ve 16.01.2015 tarihli 277.196 sayılı idari para cezalarının tahakkuk ettirildiğini, davacı şirkete yapılan idari para cezası tebliğinin bulunmadığını, para cezalarının yasal süresi içerisinde hiçbir itiraza uğramaksızın kesinleştiğini ve bunların tahsili amacıyla 6183 sayılı Kanun'a göre Kurum tarafından icra takibi yapıldığını, yerleşik Yargıtay içtihatlarında, idari para cezalarına itiraz edilmeksizin kesinleşmiş olması durumunda dahi icra takibinin mevcut olduğu durumda menfi tespit davası açılabileceğinin yer aldığını, idari para cezalarının tahakkukuna dayanak olan kurum işlemlerinin istinaf ve temyiz incelemesi sonucunda kesinleşen mahkeme kararları ile iptal edildiğini, bu bağlamda asıl işleme "bağlı-tabi" olan idari para cezalarının da yerinde
 olmadığını ileri sürerek, idari para cezası işlemleri ile 2012/12 nci ay ve 2013/09-12 nci aylarına ilişkin 4.350,03-TL prim borcu tahakkukuna ilişkin kurum işleminin iptaline, davacı şirketin idari para cezaları ile prim borcu sebebiyle Kuruma borçlu olmadığının tespitine karar verilmesini istemiş, 15.06.2021 tarihli celsede; 2012/12 nci aya yönelik prim borcu açısından davadan feragat ettiklerini beyan etmiştir.
 
@@ -42,6 +44,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 10. HD 2023/2025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880340100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkiline 20.08.2019 tarihinde kurum tarafından 2018/13963 sayılı ödeme emri ile Anadolu birlik Gayrimenkul Anonim Şirketine ait 2017 yılı Mayıs-Kasım arası aylarına ilişkin prim borcunun ödenmediğini, SGK tarafından müvekkilinin şirkettin yönetim kurulu başkanı olduğu iddiası ile takip başlatıldığını, müvekkilinin yönetim kurulu görevinin 15.03.2016 tarihi itibari ile son bulduğunu, ödeme emrine ilişkin müvekkilinin ... Gayrimenkul Anonim Şirketi prim borcuna ilişkin herhangi bir bağı kalmadığından yapılan takibin hukuka aykırı olduğunu beyanla kuruma 2018/13963 takip sayılı ödeme emrin nedeniyle iptaline karar verilmesini ve kuruma borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -53,6 +57,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararında; to
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/1961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920027700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -74,6 +80,8 @@ Davalı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 3. HD 2023/1867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966882300)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonunda, davanın fesih işlemi yönünden usulden reddine, cezai şart ve reçete bedeli yönünden işlemin iptaline karar verilmiştir.
 
 …
@@ -93,6 +101,8 @@ Uyuşmazlık, Sağlık Uygulama Tebliği ve Sosyal Güvenlik Kurumu Kapsamındak
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanununa uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/1744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946924700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın açılmamış sayılmasına dair verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece, İlk Derece Mahkemesi kararının yeniden bozulmasına karar verilmiştir.
 
@@ -114,6 +124,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının yukarıda açıklanan nedenlerle
 
 ## Yargıtay 10. HD 2023/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960997300)
+
 Davacı vekili asıl ve birleşen davalardaki dava dilekçesinde özetle; davacıya 2014/014711, 2016/11289, 2016/11290 ve 2012/20811 takip numaralı dosyalarından ödeme emri gönderildiğini, ödeme emirlerinin zaman aşımına uğradığını, davacının ... Telekom Bakım İşletim Hiz. San.
 
 …
@@ -131,6 +143,8 @@ Asliye Ticaret Mahkemesi'nin 15.12.2010 tarihli kararı ile dava dışı şirket
 
 ## Yargıtay 10. HD 2023/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946920000)
+
 Davacı vekili dava dilekçesinde; davacılar hakkında SS ... Yapı Arsa ve Konut Yapı Kooperatifi yöneticileri olmaları nedeni ile kurum tarafından düzenlenen 2015/62565 takip numaralı ödeme emirinin iptali ile borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -146,6 +160,8 @@ Somut olayda, SS ... Arsa ve Yapı Kooperatifi ... sicil numaralı işyeri dosya
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2023/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898981700)
 
 Davacı vekili, ... Turizm ve Ticaret Anonim Şirketi adına işlem gören işyerine ait ödenmemiş olan 2017/9-10 ile 2015/1-2-3-4-5-6-9 ve 10. aylara ait 1.235.649,84 TL sigorta prim aslı ve 1.205.149,00 TL gecikme zammının şirket ortağı olması nedeniyle hakkında icra takibi yapıldığını, takibe 16.03.2020 tarihli itirazında, şirkette sahip olduğu %0,40 hissesini 29.04.2015 tarihinde devir ederek ayrıldığını, bu devirden önceki hisse oranında prim borcunun kabul edildiğinin bildirildiğini, 6183 sayılı Kanun'un 35 inci maddesi ile şirketten tamamen veya kısmen tahsil edilemeyen ve tahsil edilemeyeceği anlaşılan amme alacağından şirket ortaklarının sermaye hisseleri oranında doğrudan sorumlu olduğunu, şirketin tüm borçlarından sorumlu tutulamayacağını, şirket prim borcundan hisse payı ve devrettiği tarih dikkate alınarak tamamından sorumlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -163,6 +179,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile 20
 
 ## Yargıtay 10. HD 2023/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960976900)
+
 Davalı kurum vekilinin cevap dilekçesini özetle; davacı tarafından açılan davanın usul ve yasaya aykırı olduğunu, 5510 sayılı Kanun'un 88 inci ve 101 inci maddesi gereğince 6183 sayılı Kanun'un uygulanmasından doğan uyuşmazlıkların çözüm yeri kurumun alacaklı biriminin bulunduğu yer iş mahkemelerinin yetkili olduğunu, Sosyal Güvenlik Kurumu müdürlüğünde 2 2291 01 01 1043909 038 15-70 ve 2 4329 01 01 1055893 038 15-26 sicil sayılı dosyalarda işlem gören ...Kreş İnşaat Makineleri Kırtasiye Dış Tic. Ltd.
 
 …
@@ -174,6 +192,8 @@ Eldeki davada, davacının şirket hissesini 23.10.2007 tarihli kararla devretti
 erişim hakkını engellediğinin ve bu doğrultuda 6183 sayılı Kanun’un 58. maddesinde belirtilen (7) günlük hak düşürücü sürenin geçmediğinin kabulü zorunludur. '' şeklindeki gerekçe dikkate alınarak, davacıya kurum tarafından gönderilen ve mahkememiz dosyasında bulunan ödeme emirlerinin incelenmesinde kararda belirtilen ihtaratların bulunmadığı görülmüş ve böylece hak düşürücü sürelerin geçmediği değerlendirilmiştir." ibarelerinin silinerek yerine, Davacının şirket hissesini 23.10.2007 tarihli kararla devrettiğinin, aynı tarihli kararla şirket müdürü olarak ...'ın atandığının, hisse devir kararının 02.11.2007 tarihli Ticaret Sicil Gazetesinde ilan edildiğinin, davacının şirket müdürlüğünün 23.10.2007 tarihinde sona erdiğinin ve takiplerdeki kurum alacaklarının Kasım 2007 ve sonrasına ilişkin olduğunun anlaşılması karşısında, davacının kamu borçlusu niteliğini kaybettiği, 6183 sayılı Kanun'da ödeme emirlerine karşı 7 gün süresi kamu borçluları için getirilmiş olduğu, davacının açmış olduğu davanın menfi tespit niteliğinde olması dikkate alındığında davanın süresi içinde açıldığının kabul edilmesi gerektiği" ibaresinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2022/16764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957639800)
 
 Davacı vekili; dava dışı ...'in davalı Alaşehir Vergi Dairesine olan vergi borcu nedeni ile müvekkili şirkete 6183 sayılı yasanın 79.maddesi uyarınca haciz bildirisi gönderildiğini, 19/01/2017 tarihinde bildirinin tebliğ edildiğini, müvekkili şirketin dava dışı ...'e herhangi bir borcunun bulunmadığını, Alaşehir Vergi Dairesince gönderilen haciz ihbarnamesi tarihi itibariyle müvekkil şirketin dava dışı ...'e herhangi bir borcunun bulunmadığını belirterek; davalı tarafından vergi dairesince gönderilen haciz ihbarnamesine dayalı olarak yapılabilecek icra takip işlemlerin yargılama sonuna kadar tedbiren durdurulmasını, haciz bildirisinin iptalini, dava dışı ...'e davacı şirketin herhangi bir borcunun olmadığının tespitini talep etmiştir.
 
@@ -190,11 +210,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi 
 
 ## Yargıtay 4. HD 2022/16655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943829200)
+
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
-İlk derece mahkemesince, 6183 Sayılı Kanun kapsamında üçüncü şahsın borçlu sayılmasının ön şartının, haciz ihbarnamesinin usulüne uygun olarak tebliğ edilmiş olması olduğu, 7201 sayılı Tebligat Kanunu'nun 12 ve 13. maddelerinde hükmü şahıslara, ticarethanelere, hükmü şahısların memur ve müstahdemlerine tebligat esaslarının düzenlendiği, anılan Kanunun 12/1 maddesi gereğince; hükmü şahıslara tebliğin, yetkili mümessillere, bunlar birden fazla ise yalnız birine yapılacağı, aynı Kanunun 13. maddesine göre de tebliğ yapılacak bu kişilerin herhangi bir sebeple mutad iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak halde oldukları takdirde tebliğin orada hazır bulunan memur ve müstahdemlerinden birine yapılacağı, Tebligat Tüzüğünün 18. maddesine göre de salahiyetli kişilerin bulunmadığının tebliğ mazbatasında gösterilmesi gerektiği, somut olayda kurum borçlusunun prim ve fer'ilerinden oluşan borcundan dolayı 6183 Sayılı Kanunun 79. maddesi kapsamında gönderilen 69.756.00 TL tutarlı 06.07.2015 tarihli haciz bildirisinin, 29.07.2015 tarihinde Levent Karaca'ya tebliğ edildiği, Levent Karaca'nın işçi olduğu, yetkili kişilerin bulunmadığının tebliğ mazbatasında
-gösterilmediği dolayısıyla haciz bildirisinin yöntemince tebliğ edilmediğinin anlaşılmış olması nedeniyle borcun davacı üçüncü şahsın zimmetinde sayılmasının mümkün olmadığı, bu nedenle sonraki aşamada düzenlenen ödeme emrinin iptali gerektiği, davacı tarafın ödeme emrinin tebliği ile maaş haciz ihbarnamesinden haberdar olduğu, bu tarihten itibaren dava dışı ...'ın davacı iş yerinde çalıştığı süre ile sınırlı olarak maaşından haczedilen miktarın işveren tarafından ilgili dosyaya ödendiği, davacının, menfi tespit ve ödeme emrinin iptali isteminde bulunarak açtığı davada bilahare zimmetinde sayılan borcun fer'ileri ile birlikte yargılama sürecinde Kuruma ödediğini iddia ederek davasını tamamen ıslah edip talep sonucunu değiştirerek istirdat davasına dönüştürdüğü, kurumdan gelen cevabi yazıda da 28.04.2016 tarihinde 76.350.00 TL’nin davacı tarafından ödendiğinin bildirildiği, her ne kadar 6183 sayılı Kanunda 2004 sayılı İcra ve İflas Kanunun 72. maddesindeki "Borçlu, menfi tespit davası zımmında tedbir kararı almamış ve borç da ödenmiş olursa, davaya istirdat davası olarak devam edilir." hükmü kapsamında bir düzenleme yok ise de menfi tespit ve ödeme emri iptali kararı sonucunun,
-istirdat istemini de kapsadığı, davaya istirdat davası olarak devam edilerek davacı tarafından ödenen 76.350.00 TL’nin istirdadına karar verilmesi gerektiği gerekçesiyle davanın kabulü ile; Fethiye Sosyal Güvenlik Merkez Müdürlüğü'nün 2015/10091 sayılı takip dosyasından gönderilen 16.10.2015 tarihli 71.683,91 TL bedelli ödeme emrinin iptaline, davacının istirdat talebinin kabulü ile davacı tarafından ödenen 76.350,00 TL’nin davalıdan alınarak davacıya verilmesine karar verilmiş; karara karşı davalı vekili tarafından istinaf yoluna başvurulmuştur.
+İlk derece mahkemesince, 6183 Sayılı Kanun kapsamında üçüncü şahsın borçlu sayılmasının ön şartının, haciz ihbarnamesinin usulüne uygun olarak tebliğ edilmiş olması olduğu, 7201 sayılı Tebligat Kanunu'nun 12 ve 13. maddelerinde hükmü şahıslara, ticarethanelere, hükmü şahısların memur ve müstahdemlerine tebligat esaslarının düzenlendiği, anılan Kanunun 12/1 maddesi gereğince; hükmü şahıslara tebliğin, yetkili mümessillere, bunlar birden fazla ise yalnız birine yapılacağı, aynı Kanunun 13. maddesine göre de tebliğ yapılacak bu kişilerin herhangi bir sebeple mutad iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak halde oldukları takdirde tebliğin orada hazır bulunan memur ve müstahdemlerinden birine yapılacağı, Tebligat Tüzüğünün 18. maddesine göre de salahiyetli kişilerin bulunmadığının tebliğ mazbatasında gösterilmesi gerektiği, somut olayda kurum borçlusunun prim ve fer'ilerinden oluşan borcundan dolayı 6183 Sayılı Kanunun 79. maddesi kapsamında gönderilen 69.756.00 TL tutarlı 06.07.2015 tarihli haciz bildirisinin, 29.07.2015 tarihinde ...'ya tebliğ edildiği, ...'nın işçi olduğu, yetkili kişilerin bulunmadığının tebliğ mazbatasında gösterilmediği
+dolayısıyla haciz bildirisinin yöntemince tebliğ edilmediğinin anlaşılmış olması nedeniyle borcun davacı üçüncü şahsın zimmetinde sayılmasının mümkün olmadığı, bu nedenle sonraki aşamada düzenlenen ödeme emrinin iptali gerektiği, davacı tarafın ödeme emrinin tebliği ile maaş haciz ihbarnamesinden haberdar olduğu, bu tarihten itibaren dava dışı ...'ın davacı iş yerinde çalıştığı süre ile sınırlı olarak maaşından haczedilen miktarın işveren tarafından ilgili dosyaya ödendiği, davacının, menfi tespit ve ödeme emrinin iptali isteminde bulunarak açtığı davada bilahare zimmetinde sayılan borcun fer'ileri ile birlikte yargılama sürecinde Kuruma ödediğini iddia ederek davasını tamamen ıslah edip talep sonucunu değiştirerek istirdat davasına dönüştürdüğü, kurumdan gelen cevabi yazıda da 28.04.2016 tarihinde 76.350.00 TL’nin davacı tarafından ödendiğinin bildirildiği, her ne kadar 6183 sayılı Kanunda 2004 sayılı İcra ve İflas Kanunun 72. maddesindeki "Borçlu, menfi tespit davası zımmında tedbir kararı almamış ve borç da ödenmiş olursa, davaya istirdat davası olarak devam edilir." hükmü kapsamında bir düzenleme yok ise de menfi tespit ve ödeme emri iptali kararı sonucunun, istirdat istemini
+de kapsadığı, davaya istirdat davası olarak devam edilerek davacı tarafından ödenen 76.350.00 TL’nin istirdadına karar verilmesi gerektiği gerekçesiyle davanın kabulü ile; Fethiye Sosyal Güvenlik Merkez Müdürlüğü'nün 2015/10091 sayılı takip dosyasından gönderilen 16.10.2015 tarihli 71.683,91 TL bedelli ödeme emrinin iptaline, davacının istirdat talebinin kabulü ile davacı tarafından ödenen 76.350,00 TL’nin davalıdan alınarak davacıya verilmesine karar verilmiş; karara karşı davalı vekili tarafından istinaf yoluna başvurulmuştur.
 
 Bölge Adliye Mahkemesince, davacının 3. kişi olup 6183 sayılı Kanunun 79. maddesi gereğince dava açma hakkı bulunduğu, ilk derece mahkemesi kararının gerekçesindeki değerlendirme dikkate alındığında; usul, yasa ve yerleşik Yargıtay içtihatlarına uygun bulunan karara yönelik itirazlar yerinde görülmediği gibi, kamu düzenine ilişkin konularda da kararın esasına etkili bir aykırılık bulunmadığı gerekçesiyle davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davalı vekili tarafından temyiz edilmiştir.
 
@@ -205,6 +227,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin red
 …
 
 ## Yargıtay 10. HD 2022/16236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864568500)
 
 Mahkemece, bozmaya uyularak yapılan yargılama neticesinde ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
 
@@ -217,6 +241,8 @@ Eldeki dosyada, davacının .... ve Tic. A.Ş. olduğu, şirket adına 2016/6340
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/16214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883717600)
 
 Davacı vekili; dava dışı ...'in vergi borcu olduğunu, müvekkili şirketin ...’den temizlik malzemeleri aldığını, bu nedenle davadışı ...'in davacı şirketten alacağı olduğu kabul edilerek davalı ...
 
@@ -234,9 +260,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen Bölge Adliye Mahkemesi k
 
 ## Yargıtay 3. HD 2022/9539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854936200)
+
 Dosyanın incelenmesinde; davacı vekili 21.04.2015 tarihli celsede davaya konu cezanın Sosyal Güvenlik Kurumuna ödendiğini ve davanın istirdat davasına dönüştüğünü bildirmiştir.Ödeme belgesinin dosyaya kazandırılmadığı anlaşılmakla ödemeye ilişkin belge her iki taraftan sorularak söz konusu ödemenin neye istinaden yapıldığı ve herhangi bir ihtirazi kayıt konulup konulmadığı araştırılıp ödeme belgesi ve tarafların beyan dilekçesi eklenerek temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14/12/2022 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2021/4885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692810700)
 
 Mahkemece bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, davacının davasının Ziraat Sigorta A.Ş. ile akdedilen 15.03.2013 tarihli sigorta poliçesine istinaden teminat maksadıyla verildiği iddia olunan bonoya dayalı olarak menfi tespit talebine ilişkin olduğu, davacının senedin teminat maksadıyla verildiği yönündeki iddiasını aynı kuvvette yani yazılı delil ile ispat ile mükellef olduğu, ancak davacının teminat olgusuna ilişkin iddiasını yazılı delil ile ispat edemediği, bu durumda takip konusu bononun mevcut bir borcun tediyesi maksadıyla verildiğinin kabulü gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -247,6 +277,8 @@ Dava taraflar arasında imzalanan sigorta sözleşmesine istinaden sigorta prim 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/7828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493079200)
 
 Davalı vekili; davanın süresinde açılmadığını, davalının 7 günlük itiraz süresi geçtikten sonra itirazda bulunduğunu, belirterek davanın zamanaşımı yönünden ve esas yönünden reddini savunmuştur.
 
@@ -261,5 +293,7 @@ Mahkemece, iddia, savunma, toplanan delillere göre; davanın kabulüne, davacı
 cümlesinin yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA; aşağıda dökümü yazılı 10 …
 
 ## Yargıtay 17. HD 2014/16410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547563200)
 
 6183 Sayılı Yasa'nın 79/4.maddesinde " Herhangi bir nedenle itiraz süresinin geçirilmesi halinde üçüncü şahıs, haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açmak ve haciz bildirisinin tebliğ edildiği tarih itibarıyla amme borçlusunaborçlu olmadığını veya malın elinde bulunmadığını ispat etmek zorundadır. Menfi tespit davası açılması halinde mahkemece bu Kanunun 10 uncu maddesinde sayılan türden teminat karşılığında takip işlemlerinin durdurulmasına karar verilebilir. Teminat, alacaklı tahsil dairesine verilir ve haciz varakasına dayanılarak haczedilir. Taraflar arasında teminata ilişkin olarak çıkan anlaşmazlıklar, takip işlemlerinin durdurulması hakkında kararı veren mahkeme tarafından çözümlenir. Davasında haksız çıkan üçüncü şahıs aleyhine, haksız çıktığı tutarın % 10'u tutarında ayrıca inkâr tazminatına hükmedilir." hükmüne yer verilmiştir.

@@ -59,6 +59,8 @@ Taraf vekillerinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Adana BAM 9. HD 2026/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203714200)
+
 Davalı vekili, davacı, dilekçesinde müvekkil ile aralarında faize para alışverişinden dolayı müvekkilden birden fazla borç senedi aldığını beyan etmiş ise de bu durum gerçeği yansıtmadığını, müvekkilinin davalıdan almış olduğu borca karşılık alacağını tahsil edebilmek amacıyla icra takibinde bulunmuş ve akabinde icra dairesi tarafından ödeme emri düzenlendiğini, müvekkil hiç bir zaman vermiş olduğu borç para için faiz talep etmediğini, HMK madde 200 "Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin yapıldıkları zamanki, miktar veya değerleri ikibinbeş yüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir.
 
 …
@@ -118,6 +120,8 @@ Davacı ... San. ve Tic. Ltd. Şti.'nin İlk Derece Mahkemesi kararına ilişkin
 
 ## Sakarya BAM 7. HD 2026/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204694300)
+
 İlk derece mahkemesince asıl davanın kabulüne, birleşen davanın reddine karar verilmiş karara karşı asıl dava davalısı Tuncay Nakliyat Hayvancılık Seyahat Turizm Otomotiv Petrol İnşaat Sanayi ve Ticaret Limited Şirketi vekili ile birleşen dava davacısı ... vekili tarafından istinaf yoluna başvurulmuştur.
 
 …
@@ -162,6 +166,8 @@ Davalılar vekili, davacının borcun itfa edildiği iddiasını ipotek dosyası
 
 ## Sakarya BAM 7. HD 2026/611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204760600)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı taraf vekil eden tarafından davacı ... aleyhine Gebze İcra Müdürlüğünün 2022/31675 Esas sayılı dosyası ile başlatılan takibin, usulüne uygun şekilde kesinleştiğini, davacının Kuğu Tasarım Mobilya Mimarlık İnş. Nakl.
 
 …
@@ -192,6 +198,8 @@ Usûl ve yasaya uygun İstanbul Anadolu .... Asliye Ticaret Mahkemesinin ..../12
 
 ## İstanbul BAM 13. HD 2026/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199943300)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık varsa re'sen gözetilmek suretiyle yapılmıştır. Talep, talep konusu çeklerin avans olarak verildiği, mal teslimi yapılmadığı, çeklerin bedelsiz kaldığı iddiasına dayalı talebe konu çekler hakkında ödeme yasağı konulması yönünde ihtiyati tedbir kararı verilmesi istemine ilişkindir.Mahkemece, ihtiyati tedbir isteminin reddine, karar verilmiş ve karara karşı talep eden vekili tarafından istinaf başvurusunda bulunulmuştur. Hukuk Muhakemeleri Kanunu'nun 389/1. maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir," hükmünü içermektedir.
 Aynı kanunun 390/3. maddesi hükmü uyarınca da, ihtiyati tedbir talep edenin davanın esası yönünden haklılığını yaklaşık olarak ispat etmesi gerekir.Somut olaya döndüğümüzde, talep konusu çeklerin avans olarak verildiği, teslimi gereken malların karşı taraf tarafından teslim edilmediği, çeklerin bedelsiz kaldığı yönündeki talep edenin iddiası ispata muhtaç olup açılacak menfi tespit davasında iddia ve savunma doğrultusunda yargılama içinde toplanıp incelenecek deliller ışığında yargılama sonucunda ortaya çıkacaktır. Talep eden tarafından dosyaya ibraz edilen belgeler, HMK'nın 390/3 maddesine göre yaklaşık olarak ispata yeterli değildir. Talep ve ara karar tarihi itibariyle yaklaşık ispat koşulu gerçekleşmediğinden, ihtiyati tedbir talebinin reddi yönündeki ilk derece mahkemesi kararı dosya kapsamına, usul ve yasaya uygun olup talep eden vekilinin aksi yöndeki istinaf sebeplerinin HMK'nın 353/1-b.1 maddesi gereğince esastan reddine yönelik aşağıdaki şekilde karar verilmiştir.
 
@@ -214,6 +222,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 
 ## İstanbul BAM 12. HD 2026/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201786400)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; Bakırköy 3. ATM'nin 2018/108 esas sayılı dosyasında davaya konu 3 adet çekten 6.687-TL bedelli çek ile 7.780-TL bedeli çek hakkında zayi sebebiyle iptaline karar verildiği, dosyada davalı tarafa davacıya karşı istirdat davası açması için süre verildiği, davalı tarafça süresi içerisinde davacıya karşı Bakırköy 2. ATM'nin 2018/777 esas sayılı dosyasında 7.780-TL bedelli çek için çek istirdatı davası açıldığı, 6.687-TL bedelli çeke ilişkin ise açılmış bir çek istirdatı davası olmadığı, imza incelemesinde çekteki imzanın davalıya ait olmadığının belirlendiği, davacı tarafça 7.780-TL bedelli çek için icra takibi yapıldığı, icra takibine karşı davalı tarafça Bakırköy 1. İcra Hukuk Mahkemesinin 2018/578 esas sayılı dosyası dava açıldığı, ayrıca 7.780-TL bedelli çeke ilişkin soruşturma dosyasının bulunduğu, inceleme ara kararına rağmen davacının ticari defterlerini ibraz etmediği, İş Bankası yazı cevabı uyarınca 6.687-TL bedelli çekin davacı tarafça ibraz edildiği, davacı tarafın vekilini azlettiği, tüm dosya kapsamı itibariyle davacının davayı ispat edemediği gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -221,6 +231,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207952600)
 
 Davalı cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, protokol gereği edimlerini yerine getirdiğini, protokolden sonra davacı şirket temsilcisinin arsa sahipleri tarafından azledildiğini, bunun üzerine inşaatın durduğunu, kendisinin arsa sahipleri ile anlaşarak inşaattaki gecikme nedeni ile 250.000,00 TL ödenmesinin kararlaştırılarak arsa sahiplerine bu ödemenin yapıldığını, bu bedelin davacının sorumluluğunda olduğunu, davacıya ihtarname keşide edildiğini, ödeme yapılmaması üzerine icra takibi başlatıldığını savunarak davanın reddini istemiştir.
 

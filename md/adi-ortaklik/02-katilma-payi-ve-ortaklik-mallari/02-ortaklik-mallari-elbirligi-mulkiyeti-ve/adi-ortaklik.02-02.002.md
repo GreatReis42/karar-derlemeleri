@@ -107,9 +107,11 @@ Resmi şekil şartı ancak tapulu bir taşınmazın veya trafikte kayıtlı arac
 
 BK.nun 533. maddesi gereğince, şirket işlerini idare yetkisini haiz her ortak, ortakları üçüncü şahıslara karşı temsil yetkisine de sahiptir. Bu nedenle ortaklığı, bütün ortaklar elbirliği ile yönetiyorsa bütün ortakların; bir veya birkaç ortak yönetiyorsa bu yönetici ortak veya ortakların birlikte olmak koşulu ile adi ortaklığı veya diğer ortakları temsil yetkisi bulunmaktadır. Yani iç ilişkide idare, dış ilişkide temsil yetkisine tekabül eder.
 
-Adi ortaklıkta, ortaklar adına yapılan veya ortakların sonradan icazet (olur) verdikleri işlemlerden doğan borçlar nedeniyle BK.nun 534. maddesi gereğince bütün ortaklar sorumludur. Ortaklardan Şebnem Demir 20.07.2004 tarihli vekaletname ile şirketin diğer ortağı ...’a şirketi temsil etmek üzere vekaletname verdiğine göre ...’ın yönetici ortak olduğunun ve yaptığı işlemlerden dolayı diğer ortakların da yukarıda açıklanan hukuki durum karşısında BK.nun 534. maddesi gereğince sorumlu olduklarının kabulü gerekir.
+Adi ortaklıkta, ortaklar adına yapılan veya ortakların sonradan icazet (olur) verdikleri işlemlerden doğan borçlar nedeniyle BK.nun 534. maddesi gereğince bütün ortaklar sorumludur. Ortaklardan ... 20.07.2004 tarihli vekaletname ile şirketin diğer ortağı ...’a şirketi temsil etmek üzere vekaletname verdiğine göre ...’ın yönetici ortak olduğunun ve yaptığı işlemlerden dolayı diğer ortakların da yukarıda açıklanan hukuki durum karşısında BK.nun 534. maddesi gereğince sorumlu olduklarının kabulü gerekir.
 
 ## İstanbul BAM 3. HD 2026/2008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1217267600)
 
 Yukarıda gerekçede açıklandığı üzere, adi ortaklığın feshi ve tasfiyesine ilişkin davalarda mal varlıklarının satışı ve paraya çevrilme işlemlerinin ve bu kapsamda satılan taşınmazların devri işlemlerinin yargılama devam ederken ara kararlar ile gerçekleştirileceği, tasfiye davalarında hükmün kesinleşmesinin beklenmeyeceği, bu kapsamda HMK 350/2 maddesi ile HMK 367/2 maddesinin somut olayda uygulanmayacağı hususunun Beylikdüzü Tapu Sicil Müdürlüğü'ne yazılacak müzekkerede açıkça belirtilmesine, yine yazılacak müzekkere ekine tasfiye heyetinin açık kimlik bilgileri, tasfiye heyeti 4 numaralı raporu, mahkememiz 29.04. 2026 tarihli ara kararı ile işbu ara kararımız, tasfiye heyeti atanmasına ilişkin ara karar, bahsi geçen BAM kararı, tasfiye heyeti yetkilerine ilişkin ara karar ve Tapu Kadastro Genel Müdürlüğü'nün, Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü'nün, Tapu ve Kadastro Genel Müdürlüğü İstanbul 2. Bölge Müdürlüğü'nün görüş yazılarının eklenmesine, …
 
@@ -140,8 +142,6 @@ Adi ortaklığın tüzel kişiliği bulunmadığı için ortaklar TBK'nın 638/1
 Adi Ortaklığı'nın gösterildiği, bu talebe uygun olarak da ödeme emrinin düzenlendiği ve tebligatın adi ortaklık adına çıkarıldığı ve tebliğ edildiği, icra takibinin taraf ehliyeti olmayan adi ortaklık aleyhine başlatıldığı ve devam edildiği böylelikle takip işleminin geçersiz olduğu, icra takibinin geçersizliği kamu düzenine ilişkin olup, Mahkemece dava şartlarının res'en gözetilmesi gerektiği ve Yerel Mahkeme tarafından verilen kararın usul ve esas yönünden hukuka uygun olduğu, istinaf dilekçesinde dayanılan Hukuk Genel Kurulu kararına dayanak somut olayda takip talebinde adi ortaklığı oluşturan ortakların da ismen ve ortağı şeklinde belirtildiği görülmekle huzurdaki dava konusu ve icra takibine uygun düşmediği anlaşılmış olmakla; davacı vekilinin istinaf itirazları yerinde görülmediğinden HMK m. 353/1-b-1. gereğince istinaf başvurusunun esastan reddine karar vermek gerektiği sonuç ve kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Gaziantep BAM 4. HD 2025/1967 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167501100)
 
 Dava; adi ortaklığın tasfiyesi ve alacak istemine ilişkindir.
 

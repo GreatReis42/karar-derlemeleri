@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193827800)
+
 Davalılar vekili; davacının doğuştan gelen "Distal Hipospadias" olarak tanımlanan rahatsızlığı sebebiyle müvekkili şirkete ait hastaneye müracaat ettiğini, bu hastalıkta idrar deliğinin penis ucu yerine penis ortasına yakın bir konumda ve aynı zamanda dar olduğunu, yapılan muayene ve tetkikler sonucunda davacının rahatsızlığının ameliyat ile tedavi edilebileceği kanaatine varıldığını, ameliyat ile ilgili tüm bilgiler ve risklerin müvekkili doktor tarafından davacı hastaya anlatıldığını, davacının ameliyatı kabul etmesi üzerine hasta onam formu imzalatılarak ameliyat için davacıdan onay alındığını, davacının idrar deliğinin kapatılmadığını, ameliyatın başarılı geçtiğini, davacı hasta kontrole geldiğinde idrar delik uç kısmında daralma tespit edildiğini, davacıya bu daralmanın önemli olmadığı ve basit tıbbi müdahale ile çözülebileceği ifade edilerek randevu verildiğini ancak davacının randevuya gelmediğini, davacı hasta tedaviye devam etseydi çeşitli işlem ve ilaçlarla daralmanın durdurulabileceğini, davacı hastanın belirttiği şikayetlerin hiçbirisinin ameliyatla ilgisinin olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2026/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198222000)
+
 Davalı ... vekili; davaya cevap vermemiştir.
 
 …
@@ -46,6 +50,8 @@ tehlikeye düşürdüğünden %30 oranında kusurlu olduğu, ... Üniversitesi T
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202842600)
 
 Davacı vekili; müvekkilinin burnundaki rahatsızlık nedeniyle davalılardan ...
 
@@ -63,6 +69,8 @@ Sağlık Hizmetleri A.Ş.nin somut olayda pasif husumet ehliyetinin bulunduğu i
 Davacı vekili tarafından temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2026/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195765100)
 
 İlk Derece Mahkemesince bozmaya uyularak verilen karar, davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 13.01.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -84,6 +92,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2026/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193800900)
+
 Davalılar vekili, doktorların böbrek nakli konusunda uzman hekim olduğunu, davalı ...’ın ise kat hekimi olduğunu ve nakil ve tedavi sürecinde yer alan hekim olmadığını, davacının tıbben böbrek kaybı nedenli yüksek immunolojik riskli olarak kabul edilen hasta olduğunu, kendi isteği ile hastane böbrek nakli bekleme listesine kaydolduğunu, 4 yıl sonra uygun kadavra bağışı olması ve Ulusal Organ ve Doku Nakli Koordinasyon Merkezi tarafından gönderilen listede ismi yer alması nedeniyle tetkikler sonrası nakil için hastaneye yatışının yapıldığını, davacı ve eşine donör ve kendi immunolojik riski hakkında ayrıntılı bilgi verildiğini, operasyon sonrasında gerekli tedavinin yapıldığını, 01.04.2016 tarihinde idrar kültüründe üreme tespit edilince davacının birçok kez arandığını ancak hastaneye gelmediğini, aramalara cevap vermediğini, takibini eksik bıraktığını, onam formlarının davacı tarafından imzalandığını ve yeterli bilgilendirme yapıldığını, böbrek naklinin başarı ile gerçekleştirildiğini, böbreğin vücuttan tutunamamasının davalıların sorumluluğunda olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -99,6 +109,8 @@ Uyuşmazlık, davalı özel hastane ve doktorun vekalet sözleşmesinden kaynakl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/78 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196011700)
 
 Davacılar vekili; müvekkili ...'in 10.01.2019 tarihinde sabah saat 06:45 sularında kızını okul servisine götürmek için evden çıktığını, eve dönüş yolunda ise davalılar tarafından başıboş bırakılmış ve sürü halinde gezen köpeklerin müvekkiline saldırdıklarını, sesleri duyan komşularının müdahalesi sonrası köpeklerin elinden kurtulduğunu, olayın akabinde ambulansla hastaneye kaldırıldığını, hayati tehlikesi nedeniyle yoğun bakımda tutulduğunu, epikrizde sağ kulak kepçesinin dış yarısının, sağ kulak memesinin dışının bir kısmının olmadığı, hastanın her iki kolunda doku kayıplarına bağlı olarak kol çevresi çapında azalma meydana geldiğinin rapor edildiğini, davalıların taksirle bir kişinin yaralanmasına neden olma suçundan dolayı açılan kamu davası neticesinde mahkumiyetlerine karar verildiğini, müvekkilinin tedavisinin halen devam ettiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, oluşan tedavi giderleri, bakıcı bakım gideri, geçici ve sürekli iş görmezlik zararı, çalışma gücünün azalması ve yitirilmesi ile ekonomik geleceğinin sarsılmasından doğan kazanç kaybı ile evlilik birliğine katkısının zarara uğraması nedeniyle oluşan katkı zarar bedeli olmak üzere şimdilik
 300,00 TL maddi tazminat ile davacılardan ... için 300.000,00 TL, eşi ... için 60.000,00 TL, ... için 20.000,00 TL, davacı için 20.000,00 TL olmak üzere toplam 400.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş, 30.05.2022 tarihli ıslah dilekçesi ile maddi tazminat talebini 437.156,20 TL'ye yükseltmiştir.
@@ -116,6 +128,8 @@ Somut olayda; davalıların, yukarıda açıklanan yasal düzenleme gereğince k
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1231214500)
 
 Davacılar vekili; müvekillerinin oğlu ...'in 18.06.2011 tarihinde köyün 500 metre kadar uzağındaki davalıya enerji nakil hattı direğine tırmanması sonucu elektrik çarpmasına maruz kaldığını, direğin 6-7 metre yüksek olduğunu ve direğe çıkmayı önleyecek herhangi bir önlemin alınmadığının olay yeri tutanağında da belirttiğini, 11.09.2013 tarihli hastane raporunda elektrik çarpması sebebiyle sağ gözde körlük ve sol gözde de görme kaybı yaşandığının belirtildiğini, köyün elektrik direklerinde direğe çıkmayı önleyici herhangi bir önlem alınmaması sonucu davacıların çocuğunun ağır şekilde yaralandığını, davacının ileriki yaşantısında iş kaybı yaşayıp ailesine ve kendisine katkı sunamayacağını, sağlık raporuna istinaden vesayet altına alındığını, ne kendisinin ne de yakınlarının geçimini sağlayacak gelir elde etmekten uzak olduğunu, ömür boyu sürekli olarak başkasının yardımına muhtaç olduğunu, davacıların çocuğunun uğradığı maddi ve manevi zararın hizmet kusuru çerçevesinde davalı şirketçe tazmin edilmesini sağlamak için davayı açtıklarını ileri sürerek; olay tarihinden itibaren yürütülecek yasal faizlerle birlikte 1.000,00 TL maddi, 70.000,00 TL manevi olmak üzere fazlaya ilişkin
 hakları saklı kalmak kaydıyla toplam 71.000,00 TL tazminatın davalıdan tahsilini talep etmiştir.
@@ -136,6 +150,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 371. Maddesi uyarınc
 
 ## Yargıtay 4. HD 2025/16777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1229067800)
+
 Davacılar vekili dava dilekçesinde; davacılardan ...'in eşi, diğer davacıların annesi olan ... 05.04.2010 tarihinde rahatsızlandığını, davacı tarafın hastayı ... ... ... Devlet Hastanesi acil servisine götürdüğünü, davalı ... bünyesinde görev yapan ve acil serviste nöbetçi doktor olan davalı ...'in(Direk) hastaya yanlış ve kusurlu müdahalede bulunduğunu, hastayı hastaneye kabul etmediğini, hastanın sevki için davacıların ambulans isteklerini kabul etmediğini, davacı tarafın hastayı kendi araçları ile başka bir hastaneye sevk ederken hastanın yolda hayatını kaybettiğini, davalı doktor ...'in haksız eylemi nedeniyle davacıların yakınının vefat ettiğini, davalı doktorun ve davalı ...
 
 …
@@ -151,6 +167,8 @@ Somut olayda; davalı ... bünyesinde görev yapan ve acil serviste nöbetçi do
 Yukarıda (3) numaralı bentte açıklanan nedenlerle davacılar ..., ... ve ... vekilinin davalı ...'e yönelik temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/16224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202955800)
 
 Davacı vekili dava dilekçesinde; 20.01.2008 tarihinde davalı ...'na ait davalı ... idaresindeki araç ile diğer davalıların sürücüsü ve maliki olduğu aracın karıştığı trafik kazasında davalı ...'e ait araçta yolcu olarak bulunan davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak üzere 1.000,00 TL maddi tazminat, 1.000,00 TL iş gücü kaybı, 1.000,00 TL tedavi gideri ile 7.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş; 23.09.2019 tarihli dilekçesi ile maddi tazminat talebini 113.164,75 TL'ye yükseltmiştir.
 
@@ -168,6 +186,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/15331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209673300)
+
 Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı ile asıl davada maddi tazminat davasının kısmen kabulüne, 20.033,25 TL'nin 30.05.2007 tarihinden itibaren yasal faizi ile birlikte davalı ...'dan alınıp davacı ...'e verilmesine, fazlaya ilişkin talebin reddine, tedavi masrafları yönünden açılan davanın reddine, asıl davada manevi tazminat davasının kısmen kabulüne, 7.000,00 TL manevi tazminatın 30.05.2007 tarihinden itibaren yasal faizi ile birlikte davalı ...'dan alınıp davacı ...'e verilmesine, fazlaya ilişkin talebin reddine, birleşen davanın kısmen kabulüne, 3.500,00 TL manevi tazminatın 15.03.2007 tarihinden itibaren yasal faizi ile birlikte davalılar ... ve ...’den müştereken ve müteselsilen alınarak davacı ...'a verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -175,6 +195,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararı ile asıl da
 Yukarıda (2) numaralı bentte açıklanan sebeplerle asıl davada davalı/birleşen dava davacısı ... vekilinin temyiz itirazlarının kabulü ile hükmün (4) numaralı bendinin (c) fıkrasının son cümlesinde yer alan “6.211,00 TL” ibaresinin çıkartılarak yerine “6.677,75 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2025/13328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184002300)
 
 Davacı vekili dava dilekçesinde; dava dışı ...'in Şanlıurfa İdare Mahkemesine eşi ...'in ölümü nedeniyle idarenin hizmet kusuru bulunduğundan bahisle dava açtığını, Şanlıurfa İdare Mahkemesi tarafından 20.07.20 11... /9 70... /1221 sayılı karar ile davanın kısmen kabulüne karar verildiğini, Şanlıurfa İcra Müdürlüğünün 2011/3112 Esas sayılı dosyasında Şanlıurfa İdare Mahkemesinin ilamı icraya konulduğundan idare tarafından ödeme yapıldığını, davalının tıbbi müdahalede hizmet kusurunun bulunduğunu belirterek 241.294,92 TL'nin ödeme tarihi olan 02.12.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -188,6 +210,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle, temy
 
 ## Yargıtay 4. HD 2025/13212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182477800)
+
 Davalı cevap dilekçesi ile davanın reddini istemiştir.
 
 …
@@ -199,6 +223,8 @@ Uyuşmazlık, davacının tedavi için gittiği Devlet hastanesinde davalı heki
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/12410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186251000)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin davalılardan ...'ın kullandığı ... Emniyet Müdürlüğüne ait araçla ... Üniversitesi Tıp Fakültesi Hastanesine gitmek üzere seyir halindeyken, davalı ... idaresindeki araçla kavşak noktasında çift taraflı trafik kazasına karıştığını, bu kaza sonrası müvekkillerinden ... ile ...’un yaralandığını belirterek fazlaya ait hakları saklı kalmak koşulu ile davacı ... için 25.000,00 TL manevi tazminatın 1.000,00 TL maddi tazminatın, davacı ... için 15.000,00 TL manevi tazminatın 1.000,00 TL maddi tazminatın, davacı ... için 5.000,00 TL manevi tazminatın 1.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -216,6 +242,8 @@ Yukarıda (3) numaralı bentte açıklanan nedenlerle davalı ... ... vekilinin 
 
 ## Yargıtay 4. HD 2025/12259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181740000)
+
 Davacı vekili dava dilekçesinde; dava dışı ... ve ...'nun müşterek çocukları ...'nun ... Devlet Hastanesinde davalı doktor tarafından gerekli teşhis ve tedavisinin uygulanmaması sebebiyle hayatını kaybettiğini, müteveffanın yakınları tarafından Sağlık Bakanlığı aleyhine Adana 1. İdare Mahkemesi'nin 11.11.2014 tarihli, 2013/900 esas ve 2014/1909 karar sayılı dava dosyasında tazminata hükmedildiğini ve yakınlarına 206.445,76 TL ödeme yapıldığını, davalı doktorun görevini yerine getirirken kusurlu davranarak idareyi tazminat ödemek zorunda bıraktığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 206.445,76 TL'nin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan rücuen tahsiline karar verilmesini istemiştir.
 
 …
@@ -232,6 +260,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin temyiz 
 
 ## Yargıtay 4. HD 2025/9927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185131700)
+
 Davacı vekili dava dilekçesinde; 17.07.2016 tarihinde, müvekkilinin yolcu konumunda olduğu, davalı ... nezdinde trafik sigortalı motosiklet ile diğer davalının sürücüsü ile trafik sigortacısı olduğu aracın karıştığı trafik kazasında olay tarihinde düzenlenen kaza tespit tutanağında her iki araç sürücüsünün de kusurlu olduklarının tespit edildiğini; yolcu konumundaki müvekkilinin ise herhangi bir kusurunun olmadığını, kaza tarihinde 19 yaşında üniversite öğrencisi olduğunu, kazadan sonra kaldırıldığı ...
 
 …
@@ -247,6 +277,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile bozma ilamına uyu
 Davacı vekili ile davalı ... şirketleri vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/9640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165223100)
 
 Davacı vekili; dava dışı hasta yakınları tarafından Kocaeli 1. İdare Mahkemesinde açılan dava sonucunda vefat eden hastanın yakınlarına 180.000,00 TL manevi tazminat ödenmesine karar verildiğini, hak sahiplerinin hüküm altına alınan miktarı tahsil için idareye başvurması üzerine ilamlı borç ve faizi toplam 298.387,15 TL tahakkuk ettirilerek 3.350,00 TL gelir vergisi kesintisi yapıldıktan sonra hak sahiplerine 295.037,15 TL'nin 30.05.2016 tarihinde ödendiğini, dava dışı hastanın 03.01.2009 tarihinde evinde bayılması üzerine götürüldüğü ...
 

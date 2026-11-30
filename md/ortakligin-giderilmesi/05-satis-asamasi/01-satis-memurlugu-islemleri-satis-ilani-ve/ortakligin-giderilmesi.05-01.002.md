@@ -210,7 +210,7 @@ Dava, bir adet taşınmazın ortaklığının giderilmesine ilişkindir.
 
 …
 
-Olayımızda; mahkemece hüküm fıkrasının 1.paragrafında satış işlemlerine ilişkin olarak bilirkişi raporundaki oranlamaya atıf yapıldıktan sonra 4.paragrafta, bilirkişi raporundan farklı olarak “satış bedelinin taraflar arasındaki pay ve paydaşlık durum ve oranına göre bölüştürülmesine” denilmek suretiyle infazda duraksamaya yol açılması, HUMK.’nun 388/son maddesi hükmüne aykırı olmuştur. Öte yandan; incelenen tapu kaydına göre, paydaş İsmil Hakkı Çelik mirasçıları paylarını 31.03.2011 tarihinde davalı ...’e satmış olmalarına karşın, mahkemece atıf yapılan bilirkişi raporunda İsmail Hakkı Çelik mirasçılarına da satıştan pay verilmesi hatalı olmuştur.
+Olayımızda; mahkemece hüküm fıkrasının 1.paragrafında satış işlemlerine ilişkin olarak bilirkişi raporundaki oranlamaya atıf yapıldıktan sonra 4.paragrafta, bilirkişi raporundan farklı olarak “satış bedelinin taraflar arasındaki pay ve paydaşlık durum ve oranına göre bölüştürülmesine” denilmek suretiyle infazda duraksamaya yol açılması, HUMK.’nun 388/son maddesi hükmüne aykırı olmuştur. Öte yandan; incelenen tapu kaydına göre, paydaş ... mirasçıları paylarını 31.03.2011 tarihinde davalı ...’e satmış olmalarına karşın, mahkemece atıf yapılan bilirkişi raporunda ... mirasçılarına da satıştan pay verilmesi hatalı olmuştur.
 
 ## Yargıtay 12. HD 2011/684 K.
 

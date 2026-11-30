@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/3736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158335600)
+
 Davacılar vekili; davacılardan ...'in 11.04.2017 tarihindeki kaza sonucu beyin tramvası geçirdiğini, kazadan bir ay sonra travma sonucu kanamanın nüksettiğini, davalı doktora muayene olduğunu ve acilen ameliyat olması gerektiğininin söylenmesi üzerine 13.05.2017 tarihinde davalı hastanede ameliyat edildiğini, davalı doktor ameliyat sırasında gerekli dikkat ve özeni göstermediği için müvekkili ...'ın vücudunun sol tarafının felç olduğunu, müvekkilinin psikolojik tedavi görmek zorunda kaldığını, yardıma muhtaç bir şekilde zorluklar içinde hayatını devam ettirmeye çalıştığını ileri sürerek; davacı ... için 900.000,00 TL maddi tazminat ve 100.000,00 TL bakım gideri olmak üzere toplam 1.000.000,00 TL maddi tazminat ile, her bir davacı için 150.000,00 TL olmak üzere 300.000,00 TL manevi tazminatın faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; Ma
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159038300)
 
 2\.
 
@@ -56,6 +60,8 @@ vekalet ücretine hükmedilmesinin hukuka uygun olduğu gerekçesiyle, istinaf b
 
 ## Yargıtay 3. HD 2025/3621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160904500)
+
 Davacılar vekili; müvekkillerinin murisi ...'a ...
 
 …
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160323600)
+
 Davacılar vekili; 21.05.2016 tarihinde koyunları otlatmaya giden davacı ...'in, ...
 
 …
@@ -90,6 +98,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158427200)
+
 Davalılar vekili; hamilelik sürecinde davacı hastanın normal olarak kontrollerinin yapıldığını, davacının durumunun titizlikle takip edildiğini, doğum sonrası da davacının kontrolleri ve takibinin sıkı bir şekilde yapıldığını, yaşanan olayda kusurlarının bulunmadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -102,6 +112,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159031700)
 
 Davacı vekili; müvekkilinin 14.08.2015 tarihinde geçirmiş olduğu trafik kazası sonucu bacağında oluşan kesiğin tedavisi amacıyla davalı Hastaneye başvurduğunu, hastanede o anda ortopedi uzmanı bulunmaması nedeniyle 2 saat oyalanarak hiçbir işlem yapılmadan beklediğini, sonradan gelen davalı doktor tarafından operasyona alındığını, 17.08.2015 tarihinde müvekkilinin bacağındaki sargıyı açan davalı doktorun bacağın haddinden fazla şiştiği, damarların kan akışını engellediği ve bu nedenle tekrar ameliyat edeceğini söylediğini, daha sonrasında ise müvekkilini ... Üniversitesi Tıp Fakültesi ...
 
@@ -120,6 +132,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158187000)
+
 Davalı Özel ... Sağlık Hiz.
 
 …
@@ -131,6 +145,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ya
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180319100)
 
 Davalı ....Sağlık Eğitim Tıbbi Malzeme Teks. Tur.
 
@@ -146,6 +162,8 @@ Sonucun gerçekleşmemesi halinde yüklenicinin edimi ifa etmediğinin kabulü g
 
 ## Yargıtay 3. HD 2025/3203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179692000)
+
 Davalılar ... Hastanesi ve ...
 
 …
@@ -159,6 +177,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156008600)
+
 Davacılar vekili; müvekkillerinden ...'nin eşi, ...'ın annesi ...'in, davalı hastaneye bronşit tedavisi için başvurduğunu, yoğun bakıma alındığını, yoğun bakımda iken ranzadan düşürülerek beyin kanaması sonucu vefat ettiğini, ölen ...'in düşmesinde ceza davasında kusurlu personel tespit edilememişse de ...'in yoğun bakım ünitesinde gerekli özenin gösterilmediğinden düştüğünün ceza dosyası kapsamından anlaşıldığını, davalı hastanenin adam çalıştıran sıfatıyla kusursuz sorumluluğunun bulunduğunu ileri sürerek; müvekkili ... için belirsiz alacak davası kapsamında 50.000,00 TL maddi, 100.000,00 TL manevi, müvekkili ... için belirsiz alacak davası kapsamında 10.000,00 TL maddi, 35.000,00 TL manevi tazminata karar verilmesini talep etmiştir.
 
 …
@@ -171,6 +191,8 @@ Bu genel açıklamalardan sonra somut olaya bakıldığında; davacılar özen y
 
 ## Yargıtay 3. HD 2025/3058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157233000)
+
 Davalı ...; davaya cevap vermemiştir.
 
 …
@@ -182,6 +204,8 @@ Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla, bozma il
 Davacılar vekili; bozmaya uygun yargılama yapılmadığını, bebeğin doğum esnasında omzunun takılmasının değil, bebeğin baş ve elinin aynı anda doğum kanalına girmesi ve kanalda ilerleyememesi durumunun söz konusu olduğunu, böyle bir durumda yapılması gerekenin ise bebeğin geri ittirilmek suretiyle manevra yaptırılması (zavanelli manevrası) ve annenin acil olarak sezeryana alınarak doğumun sezaryen ile gerçekleştirilmesi olduğunu, fakat müvekilin doğumunu yaptıran hekim tarafından böyle yapılmayarak bebeğin elinden çekilerek sinirlerinin kopmasına neden olunduğunu, bebek doğduğunda da bebeğin elinin üstünde ve kolunda sıkıca tutulmaktan kaynaklı morluklar mevcut olduğunu, bu durum fotoğraflarla ve tanık anlatımları ile sabit olduğunu, bilirkişi raporunun bu yöne değinmeden düzenlendiğini, eksik incelemeye dayalı hüküm kurulduğunu ileri sürerek; kararın düzeltilmesini ve Mahkeme kararının bozulmasına karar verilmesini talep etmiştir.
 
 ## Yargıtay 3. HD 2025/3054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158143000)
 
 Davalı vekili; davaya konu taleplerin zamanaşımına uğramış olduğunu, yapılan müdahalenin komplikasyon mu yoksa malpraktis mi olduğunun belirlenmesi gerektiğini, dava konusu olayda tıbbi müdahalenin gerektiği gibi yapılmış olması nedeniyle davalı hastanenin veya müdahaleyi yapan doktorun sorumluluğundan söz edilemeyeceğini, yapılan müdahale ile davaya konu hastalık arasında illiyet bağının bulunup bulunmadığının tespitinin gerektiğini, talep edilen tazminat miktarlarının fahiş olduğunu savunarak, davanın reddini istemiştir.
 
@@ -196,6 +220,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159232500)
+
 Davacı vekili; müvekkilinin ...
 
 …
@@ -207,6 +233,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; İ
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159220400)
 
 Mahkemece bozmaya uyularak verilen karar, davalılar vekilleri tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 20.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir …
 
@@ -225,6 +253,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2025/2769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157218500)
+
 Davacılar vekili, müvekkili ...'in davalı şirketi işlettiği, hastanede davalı doktor ... tarafından gebelik takibinin yapıldığını, ilk 4 ay sonrasında müvekkili ...'in el ve ayaklarının şişmeye başladığını, davalı doktorun bu durumun normal olduğunu diyet yapması gerektiğini önerdiğini, gebeliğinin 26. haftasında yapılan idrar tahlilinde yüksek miktarda protein kaçağı tespit edilmesine rağmen davalı doktorca bir önlem alınmadığını, erken doğum yapması ihtimaline karşın müvekkiline iğne yapıldığını, iğneden sonra müvekkilinin rahatsızlandığını, körlük ve karın ağrısı şikayeti ile 29.11.2015 tarihinde gece sıralarında davalı hastaneye götürüldüğünü, burada acil sezeryana alındığını, sonrasında idrar çıkışının olmadığını, bu durumun diğer davalı doktor ... tarafından takip edildiğini, hastaneye gelen yakınlarının tavsiyesi üzerine Çapa Tıp Fakültesine sevk edildiğini, yapılan muayenesinde çoklu organ yetmezliği tanısı konulduğunu, halen 2 böbrek kaybı nedeniyle diyalize girmek zorunda olduğunu, bebeğin ise erken doğması nedeniyle bir takım tedaviler gördüğünü ileri sürerek; fazlaya dair hakları saklı kalmak kaydı ile müvekkili ... için 500,00 TL ve küçük için 500,00 TL olmak üzere
 toplam 1.000,00 TL maddi tazminat ile müvekkili ... için 300.000,00 TL ve küçük için 200.000,00 TL olmak üzere toplam 500.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek en yüksek mevduat faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -241,6 +271,8 @@ tıbbın güncel yaklaşımına uygun olduğu bildirildiği anlaşılmakta ise d
 
 ## Yargıtay 3. HD 2025/2683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157452600)
+
 Davalılar vekili; davacıya uygulanan ameliyat ve tedavilerde tıbbi standartlara uygun hareket edildiğini, görme kaybı ile göz tansiyonu şikayetinin ancak komplikasyon ile davacının tedaviye uygun davranmamış olmasına dayandırılabileceğini, aydınlatılmış onam formunda yüksek miyoplarda glokom gelişme riskinin fazla olduğu ve FAKİK-IOL ameliyatı ile bu riskin artabileceğinin belirtildiğini, göz tansiyonunun ICL ameliyatlarına ilişkin oluşturulan tıbbi bilgilendirmelerde ameliyattan kaçınılması gereken durumlar arasında sayılmadığını, davacının hiçbir tıbbi müdahaleyi yaptırmamış olması halinde dahi engelli raporu alabilecek düzeyde göz derecelerinin yüksek olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -256,6 +288,8 @@ Endikasyonun tersi olarak bilinen kontrendikasyon, hastaya vereceği zarar neden
 İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/2363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162898500)
 
 Davacılar vekili; davacıların murisi ...'un, 15.03.2017 tarihinde davalı doktor ... tarafından ameliyat edilerek ertesi gün taburcu edildiğini, ameliyatın detayları ile ilgili hasta ve hasta yakınlarının bilgilendirilmediğini, müteveffa taburcu edildikten sonra çok şiddetli karın ağrısı buna ek olarak şiddetli baş ağrısı şikayeti ve kusma şikayetlerinin de başladığını, davalı . ...'e başvurulduğunda tetkikler sonucu karında apse oluştuğunun söylendiğini, sadece ilk iki gün hastanede yatırılıp antibiyotik verildikten sonra damar yolu açılarak hastanın evine gönderildiğini, davalı hastanede yapılan müdahalelerden bir sonuç alınamayınca 30 Mart 2017 tarihinde müteveffanın, ...
 

@@ -306,7 +306,7 @@ Davacı ..., dava dilekçesinde sınırlarını bildirdiği taşınmazın kendis
 
 …
 
-Mahkemece; davacı ... Çakır'ın davasının reddine, ...'nin davasının kabulüne, bilirkişi krokisinde kırmızı boyalı 2789.13 m², yeşil boyalı 6068.11 m² ve kahverengi boyalı 9039.24 m² yüzölçümündeki taşınmazların ... adına tapuya tesciline, bu yerlere davalı ...'ın elatmasının önlenmesine karar verilmiş; Hazine tarafından temyizi üzerine hüküm, Yargıtay 8.
+Mahkemece; davacı ...'ın davasının reddine, ...'nin davasının kabulüne, bilirkişi krokisinde kırmızı boyalı 2789.13 m², yeşil boyalı 6068.11 m² ve kahverengi boyalı 9039.24 m² yüzölçümündeki taşınmazların ... adına tapuya tesciline, bu yerlere davalı ...'ın elatmasının önlenmesine karar verilmiş; Hazine tarafından temyizi üzerine hüküm, Yargıtay 8.
 
 …
 
@@ -318,7 +318,7 @@ Dava kadastro tespitine itiraza ilişkindir.
 
 …
 
-SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Küçükçelebinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2013/9135 K.
 

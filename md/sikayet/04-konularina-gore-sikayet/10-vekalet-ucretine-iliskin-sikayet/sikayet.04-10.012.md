@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747041100)
+
 HMK 331/1. maddesinde; "Davanın konusuz kalması sebebiyle davanın esası hakkında karar verilmesine gerek bulunmayan hallerde, hakim, davanın açıldığı tarihte tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder" Mahkemece, davanın konusuz kaldığına karar verilmiş, yargılama gideri ve vekalet ücreti davalıya yükletilmiştir. Dosya kapsamına göre, Davalı tarafça, dava dışı borlu aleyhine başlattığı icra takibi dosyasında davalı banka ile birlikte başka 3. Şahıs ve bankalara haciz ihbarnameleri gönderdiği, bir kısım banka ve 3. Şahısların haciz ihbarnamelerine itiraz ettiği, itiraz eden 3.şahıslara 2. ve 3. haciz ihbarnamelerinin gönderime taleplerinin davalı tarafça geri alındığı ve yeni ihbarname gönderilmediği, davacı bankanında içinde bulunduğu bir kısım 3. Şahsın ise 1. Ve 2. haciz ihbarnamesine itiraz edildiği halde bu itirazların sistemsel hata nedeniyle icra dosyasında görünmediği, bu durumun, 2014/28155 Esas sayılı İstanbul 28. İcra Dairesinin 02.09.2019 tarihli müdürlük kararında; "Üçüncü Şahıs ... Bankası A.Ş. Vekili 02/01/2019 havale tarihli dilekçesi ile;
 İİK' nun 89/1 ve İİK' nun 89/2' ye süresinde cevap verdiklerini buna rağmen İİK' nun 89/3 gönderildiğini, İİK' nun 89/3' e göre gönderilen haciz ihbarnamesinin iptaline karar verilmesini vekaleten talep ettiği görüldü. Dosyanın incelenmesinde alacaklı vekilinin talebi uyarınca dosyamız borçlusunun hak ve alacaklarının haczi için 3. Şahıs ... Bankası A.Ş ye İİK' nun 89/1 haciz ihbarnamesi UYAP sistemi üzerinden e- tebligat olarak 30/05/2018 tarihinde tebliğ edildiği 3. Şahıs tarafından 31/05/2018 tarihinde sistem üzerinden dosyamıza cevap verildği. Cevabın UYAP sistemi üzerinden gönderilmiş olunduğu ancak sistem üzerinden görülmediğinden İİK' nun 89/2 haciz ihbarnamesi gönderildiği, 08/10/2018 tarihinde tebliğ edildği, 3 Şahıs tarafından 09/10/2018 Tarihinde cevap verildiği görüldü.
 
@@ -32,6 +34,8 @@ istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 10/07/2019 tarih ve 2019/6 E. 2019/702 K. Sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735532300)
 
 Dava, İİK'nun 154 vd maddelerinde düzenlenmiş olan, iflas yoluyla takibe, borçlunun itirazı nedeniyle açılan itirazın kaldırılması ve iflas davasıdır.
 
@@ -49,6 +53,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı tarafın istin
 
 ## İstanbul BAM 43. HD 2021/1293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701110200)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davaya esas icra dosyasında gönderilen ilk ödeme emrinin İstanbul 25. İcra Hukuk Mahkemesinin 2019/195-788 E-K sayılı kararı ile iptal edildiği, kararın istinaf edilmesi sonucu İstanbul BAM 23.
 
 …
@@ -59,6 +65,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı tarafın istin
 KARAR: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2019/2173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550311100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davalı borçlunun icra takibine süresinde yapmış olduğu bir itiraz bulunmadığından takibin kesinleştiğini, bu durumda kesinleşen takipten dolayı itirazın iptali davası açmakta davacının hukuki yararı olmadığından davanın HMK 115/2 maddesi uyarınca usulden reddine karar verilmiştir.
 

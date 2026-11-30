@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/1907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179525400)
+
 Davalı cevabında özetle; davalı taraf takibe dayanak senetlere karşılık senetle ispat kuralının geçerli olduğunu tanık dinletme taleplerine muvafakat vermediklerini, ispat yükünün davacıda olduğunu belirterek davanın reddini, %20 oranında tazminata hükmolunmasını talep etmiştir.
 
 …
@@ -51,6 +53,8 @@ ispatlanamaması nedeniyle birleşen davaların reddine karar verildiği, karar�
 
 ## Kayseri BAM 6. HD 2025/1874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174105800)
+
 Davalı ... Vakfı vekilinin 09/01/2020 tarihli cevap dilekçesi özetle; müvekkili tarafından, davacı borçlu ... aleyhine, düzenleme tarihi 09.02.2016, vadesi 27.02.2017 olan 28.000 Euro'luk bonoya dayalı olarak, Kayseri 6.
 
 …
@@ -63,6 +67,8 @@ KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 19/01/2025 tarih
 
 ## İzmir BAM 11. HD 2025/1864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184455000)
+
 Menfi tespit davalarında kural olarak davalı alacaklı alacağını ispatla yükümlüdür. Ancak dava ve takip konusu bonolar kambiyo senedi vasfında olup illetten mücerrettir. Bu durumda mahkemece, dava konusu senetlerin kambiyo senedi vasfında olup sebepten mücerret olduğu ve davacının söz konusu senetler nedeniyle borçlu bulunmadığını kesin delille ispat yükü altında bulunduğu gözetilerek, ispat yükü kendisinde bulunan davacının delilleri toplanıp değerlendirilerek, gerektiğinde davacının dava dilekçesinde yemin deliline de dayandığı gözetilerek, son olarak HMK'nun 225 ve devamı maddeleri gereğince yemin deliline dayanıp dayanmayacağı da hatırlatırlarak, sonucuna göre bir karar verilmesi gerekirken, ispat yükünün tayininde yanılgıya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir.
 
 …
@@ -70,6 +76,8 @@ Menfi tespit davalarında kural olarak davalı alacaklı alacağını ispatla y�
 Muğla Asliye Ticaret Mahkemesinin 11/04/2023 gün ve 2022/981 Esas 2023/245 Kararsayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/1678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177559900)
 
 Davalı tarafından istinaf başvurusuna karşı cevap dilekçesi verilmemiştir.
 
@@ -82,6 +90,8 @@ Davalı tarafından istinaf başvurusuna karşı cevap dilekçesi verilmemiştir
 Az yukarıda da açıklandığı üzere; kambiyo senetlerinden kaynaklanan menfi tespit davalarında ispat yükü borçlu olan alacaklı üzerinde olup, senedin teminat senedi olduğunu davacının yazılı delillerle ispat etmesi gerekecektir. (Yargıtay 3. Hukuk Dairesi 2022/3962 – 2022/6308) Takibe konu senet üzerinde “İş bu senet teminat olarak verilmiştir. Bir üçüncü şahıslara ciro ve devir edilemez” kaydı bulunmakta olup, senedin hangi işin teminatı olarak verildiği belirtilmediğinden bu kayıt kambiyo senedinin mücerrettik vasfını ortadan kaldırmayacak olup (Yargıtay Hukuk Genel Kurulunun 2017/11-40 esas 2021/542 karar), davacının iddiasını dosya kapsamındaki delillerle yazılı olarak ispat edemediği de anlaşıldığından mahkemece davanın reddine karar verilmesi isabetlidir.
 
 ## İstanbul BAM 16. HD 2025/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187127300)
 
 Davacı vekili dava dilekçesinde; Müvekkili şirkete ait ve şirketin eski ortağı olan ...'de bulunan 2 adet boş çek karnesinin 04.01.2017 tarihinde park halindeki aracından camı kırılarak çalındığını, durumun ...'a bildirildiğini, 29068499 Numaralı çalıntı çekin 30.05.2077 tarihli ve 30.000,00 TL bedelli olarak doldurularak ibraz edilmiş olduğunu, Müvekkili şirketin davalı ...'na lehdar olarak gözüken davalı ...'e ne de cirantalara herhangi bir borcu olmadığını, hiçbir ticari ilişkisi bulunmadığını, Bakırköy Cumhuriyet Başsavcılığı 2017/16369 Soruşturma Numaralı dosyada soruşturmanın sürdüğünü, çekte keşideci müvekkil şirket unvanı yazılı olan bölümdeki imza ile müvekkili şirket yetkililerinin imzalarının farklı olduğunu, yetkililerin ... ve ...olduğunu belirterek davanın kabulü ile ... çek numaralı ...
 
@@ -118,6 +128,8 @@ Ayrıca, önemle belirtmek gerekir ki, menfi tespit davalarında kural olarak is
 
 ## İstanbul BAM 43. HD 2025/1575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184023500)
+
 Dava, icra takibinden sonra açılan menfi tespit davasıdır.
 
 …
@@ -137,6 +149,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Adana BAM 9. HD 2025/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159008800)
+
 Davalı vekili cevap dilekçesinde özetle; öncelikle tebligattaki usulsüzlük nedeni ile genel mahkemelerde tapu iptal ve tescil davasının açılamayacağını, ödeme emrinin usulsüz tebliğ edildiği hususunun icra mahkemelerinin görevi olduğunu ayrıca davacının iddialarının yerinde olmadığını, davacının ticaret sicil gazetesindeki adresinin tebligat adresi olduğunu, müvekkili şirketin icraen yapılan ihale ve taşınmazın borcuna mahsuben alan taraf olduğunu , icra takibinin haklı ya da haksız olmasının ya da borcun gerçekten var olup olmamasının ihale ile taşınmazı alan müvekkilin şirketin iktisabına etkisinin bulunmadığını bu nedenlerle davanın reddi ile vekalet ve yargılama giderlerinin davacı üzerinde bırakılmasını talep etmiştir.
 
 …
@@ -149,6 +163,8 @@ Dosya kapsamındaki bilgi ve belgelerden, mahkemece, takip nedeni yapılan sözl
 Lojistik Hizmetleri A.Ş.'ye ait ticaret sicil dosyaları getirtilerek bu şirketlerin ticari defter ve belgelerinin uzman bilirkişi aracılığıyla incelenmesi suretiyle bu şirketlerin ortaklık yapısı ve grup şirketleri olup olmadığının belirlenmesi, ayrıca mutabakat mektubunun davacı şirketin yetkilisi olan ...'in bu şirketlerle ortaklık ya da temsil ilişkisi olup olmadığının tespiti ile takip dayanağı mutabakat mektubu ve satış sözleşmesinde davacı temsilen hareket edip etmediğinin değerlendirilmesi ve tarafların tüm delilleri toplandıktan sonra oluşacak sonuca göre karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde asıl ve birleşen davanın ayrı ayrı kabulüne karar verilmesi doru olmamış, davalı vekilinin istinaf başvurusu bu sebeple yerinde görülmüştür.
 
 ## İzmir BAM 11. HD 2025/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180222600)
 
 Davalı ... vekili istinafa cevap dilekçesi ile davacının istinaf başvurusunun reddini talep etmiştir.
 
@@ -204,6 +220,8 @@ KARAR: Mahkemece "...Duruşmada gerekli belgelerin cevap dilekçesinin ekinde su
 
 ## İzmir BAM 17. HD 2025/1327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165587400)
+
 Davacı vekili dava dilekçesiyle, taraflar arasında uzun süreden beri süregelen ticari ilişki sırasında davacı tarafça davalıya siparişi verilen makinalar karşılığında takip ve davaya konu 15.10.2019 vade tarihli 40.000 TL, 15.11.2019 vade tarihli 40.000 TL, 15.12.2019 vade tarihli 40.000 TL, 15.01.2020 vade tarihli 40.000 TL ve 15.02.2020 vade tarihli 40.000 TL bedelli 5 adet senedin davacı tarafça düzenlenerek avans olarak davalıya verildiği, iş bu senetlerden 15.10.2019 vade tarihli senedin davalıya ödendiği, ancak davalı tarafça taraflar arasındaki sözleşme kapsamında kararlaştırıldığı şekilde makinaların anlaşma ve standartlara uygun şekilde imal edilerek davacıya teslim edilmediği, bu nedenle davacı tarafça davalıya verilen her biri 40.000 TL bedelli 4 adet senedin karşılıksız kaldığı, buna rağmen davalı tarafça iade edilmeyerek icra takibine konu edildiğinden bahisle davaya konu senetler ve icra takibinden dolayı davacının davalıya borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -221,6 +239,8 @@ Kambiyo senedi niteliğinde olan bono, düzenlenmesine esas teşkil eden temel i
 İzmir 1. Asliye Ticaret Mahkemesinin 09/11/2021 tarih, 2020/390 Esas ve 2021/973 Karar sayılı kararına karşı davacının istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155920800)
 
 Davalı tarafın cevap dilekçesi sunmadığı görülmüştür.
 

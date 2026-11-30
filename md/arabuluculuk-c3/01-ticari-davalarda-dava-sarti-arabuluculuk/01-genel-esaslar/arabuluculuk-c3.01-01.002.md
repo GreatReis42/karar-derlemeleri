@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2026/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207246200)
+
 Diğer yandan davacılar vekilinin, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin birinci fıkrasında; "İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine ilişkin aşağıdaki hükümler uygulanır." hükmü gereği arabulucuya başvurduğu ve taraflar arasında yapılan arabuluculuk görüşmesi neticesinde, düzenlenen 08/06/2022 tarihli arabulucuk son tutanaklarından tarafların anlaşamadıkları görülmüş ve her iki taraf vekilinin de iş bu görüşmede hazır bulunduğu ve arabuluculuk son tutanağı anlaşmamazlık belgeleri üzerinde imzalarının bulunduğu görülmüştür.
 
 2918 Sayılı KTK'nın 97. maddesi belirtilen sigorta şirketine başvuruya ilişkin dava şartı incelendiğinde, işbu başvurunun yazılı şekil şartı dışında başka bir şekil şartına bağlanmadığı ve yine bu başvurunun arabulucu vasıtasıyla yapılmasını engelleyen bir hüküm de bulunmamaktadır. Buna göre davacılar vekili tarafından iş bu eldeki tazminat davası açılmadan önce yukarıda açıklandığı gibi 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin birinci fıkrası gereğince arabulucuya başvuru yapılmış arabulucu tarafından davalı ... vekili usulüne uygun şekilde görüşmeye çağrılmış, taraflar arasında bir arabulucu görüşmesi yapılmış ve fakat taraflar uzlaşamamışlardır. Bilindiği üzere Yargıtay 4. Hukuk Dairesi'nin yerleşik kararlarına göre sigorta şirketine poliçeden kaynaklı olarak açılan maddi tazminat davalarında KTK 97. maddesi gereğince sigorta şirketine başvuru zorunluluğu bulunduğundan ayrıca 6325 sayılı yasanın 18/A maddesi gereğince arabulucuya başvuru zorunluluğu bulunmamakta bu husus dava şartı olarak kabul edilmemektedir.
@@ -117,9 +119,13 @@ Bu durumda yukarıdaki emsal kararlarla birlikte değerlendirildiğinde temerrü
 
 ## Sakarya BAM 3. HD 2026/994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206304000)
+
 Eldeki uyuşmazlıkta davalı sürücü yönünden zorunlu arabuluculuk dava şartı değildir. Ayrıca her ne kadar mahkemece taraflara ön inceleme duruşma günü tebliğ edilmediği için ertelenen 27.02.2025 tarihli duruşmada, ön inceleme duruşması yapılmaksızın dosyanın bilirkişiye tevdiine karar verilmesi hatalı ise de bir sonraki celsede ön inceleme duruşması yapılarak tahkikata geçildiği ve bilirkişi raporunun beklenmesine karar verildiği anlaşılmış, ayrıca dava dilekçesinde sonuç ve istem kısmında davacıya ait aracın plakasından farklı bir plaka yazılması dairemizce maddi hata olarak değerlendirilmiş bu hususlara değinen istinaf istemi yerinde görülmemiştir.
 
 ## Kayseri BAM 6. HD 2026/991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206119100)
 
 Somut uyuşmazlığın çözümü için arabuluculuk yoluna başvurulmuşsa da ne yazık ki arabuluculuk görüşmeleri neticesinde anlaşma sağlanamamıştır.
 
@@ -159,6 +165,8 @@ Davacı vekili delil olarak, Karşıyaka 4. İcra Müdürlüğünün 2021/ 7178 
 Davacının dava dilekçesi incelendiğinde uyuşmazlığın özeti başlıklı 10. Fıkrada ...................... tarihinde tebliğ alındığının ifade edilmesine rağmen istinaf dilekçesinde tebliğin usulsüz olduğu, arabuluculuğa başvurma tarihinin tebliğ tarihi olarak esas alınması gerektiği gerekcesiyle istinaf edildiği anlaşılmaktadır.
 
 ## Kayseri BAM 3. HD 2026/559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201633300)
 
 6325 sayılı Arabuluculuk Kanunu'nun “Dava şartı olarak arabuluculuk” başlığı altında düzenlenen 18/A maddesinin (18) numaralı bendinde “Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hâllerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz.” hükmü yer almıştır. 2918 sayılı Kanun'un 97 nci maddesi ile zorunlu mali sorumluluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği dava şartı olarak düzenlenmiş olup, ayrıca arabuluculuğa gidilmesinin zorunlu olmadığı ve arabulucuya gidilmiş olmasının bir dava şartı olmadığı hususu dikkate alınarak karar verilmesi gereklidir.(Yargıtay 4.HD'nin 27/02/2024 tarih ve 2022/2982 E. 2024/2110 K.sayılı ilamı)…
 

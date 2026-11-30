@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2003/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16303600)
+
 Taraflar arasındaki "maddi ve manevi tazminat" davasından dolayı yapılan yargılama sonunda; (Ankara Onbirinci iş Mahkemesince mahkemenin görevsizliğine dair verilen 9.5.2002 gün ve 2002/156 E-637 K. sayılı kararın incelenmesi taraf vekilleri tarafından istenilmesi üzerine, Yargıtay Yirmibirinci Hukuk Dairesi'nin 4.6.2002 gün ve 2002/4775-5272 sayılı Hamiyle; (...Dava konusu itibarıyla, 506 sayılı Yasa'nın 43 ve devamı maddelerinden kaynaklanan analık sigortasına ilişkindir. Sözü edilen yasal düzenlemeye göre davalı kurum sigortalıların eşlerinin, doğum öncesi, doğum sırasında veya doğum sonrası gerekli tıbbi müdahaleleri yapmak ve buna bağlı yardımları, sağlamakla yükümlüdür. Kurum'un sorumluluğu bu tür işlemleri istihdam ettiği uzman kişiler aracılığıyla yerine getirmesi halinde ortadan kalkmaz. Bu gibi durumlarda uyuşmazlığın 506 sayılı Yasa'dan kaynaklandığı kabul edilerek, buna göre Kurum ve yardımcısı kişiler aleyhine açılmış davaların 506 sayılı Yasa'nın 134. maddesi gözetilerek iş Mahkemelerinde yürütülmesi gerekir.
 
 …
@@ -28,6 +30,8 @@ Taraflar arasındaki "maddi ve manevi tazminat" davasından dolayı yapılan yar
 Sonuç: Taraf vekillerinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle (ONANMASINA)
 
 ## Yargıtay 3. HD 2026/3607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1230540900)
 
 Dosyadaki yazılara, kararın dayandığı bilgi ile belgelere ve özellikle bozma ilamı doğrultusunda işlem yapılmış olmasına, bozma dışında kalan hususların kesinleşmiş bulunmasına göre ve bozma sonrası alınan 01.09.2025 tarihli bilirkişi raporunda davalı hekimin gebeliğin 34. haftasında (uterus ruptürü olayından 1 hafta önce) düzenli kontraksiyonları olması nedeniyle müteveffayı hastaneye yatırarak erken doğum tehdidine ve bebeğin ciğer gelişimine yönelik tedavi vermesinin kontraksiyonların azalması üzerine kontrole gelmek üzere taburcu etmesinin tıbben uygun bir yaklaşım olduğu, verilen sezaryen tarihinin tıbbi klavuza uygun olduğu, doğumun jinekolojik onkoloji alanında hekim nezaretinde gerçekleştirilmesinin gerekmediği, sağlık hizmetinin kesintisiz olarak devam ediyor olması nedeniyle acil durumda herhangi bir sağlık kurumuna başvurulmasının mümkün olması nedeniyle hekimin planlanan sezaryen tarihinden kısa bir süre önce izne çıkmasının hekimin özensiz davranışı olarak kabul edilemeyeceği, hekimin mevcut riskler kapsamında gereken tedaviyi ve planlamayı yaptığı yönünde görüş bildirilmiş olmasına göre davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan
 kararın onanmasına karar verilmiştir.
@@ -37,6 +41,8 @@ kararın onanmasına karar verilmiştir.
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2026/3411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1226017800)
 
 Davacı vekili; müvekkili ...in ikiz gebelik sonucu sezaryen ile kendisini takip eden doktorun şehir dışında bulunması nedeniyle başka bir doktor tarafından doğumunun yaptırıldığını, çocuklarının sağlıkla dünyaya geldiğini, ancak rahimdeki kanamanın durdurulamadığını, bu nedenle başka hastaneye sevkedildiğini, tüm müdahalelere rağmen kanamanın durdurulamayıp rahminin alındığını, organ kaybı nedeniyle doktorun ve hastane yönetiminin sorumluluğu bulunduğunu ileri sürerek şimdilik Muazzez için 10.000.00 TL maddi, 650.000.00 TL manevi tazminatın, eşi müvekkil Özcan için 100.000.00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -56,6 +62,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/3210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219266200)
+
 Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hakim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere, özellikle hükme esas alınan denetime elverişli bilirkişi raporlarında, davacı bebekte meydana gelen brakiyal pleksus yaralanmasının doğum eyleminin öngörülemeyen ve önlenemeyen bir komplikasyonu olarak nitelendirilmesine, doğumdan beş gün sonra ortopedi hekimi tarafından yapılan muayenesinde brakial paralizi tespit edildiği, fizik tedavi doktoruna gitmesi önerildiği dikkate alındığında komplikasyonun doğru şekilde yönetilmiş olmasına, davacıda davalı doktorun eylemlerinin tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu ve sağlık hizmetinin yürütülmesinde idarenin organizasyon hatası tespit edilmediğinin belirtilmesine göre, davacılar vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir.
 
 …
@@ -63,6 +71,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -86,6 +96,8 @@ Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı h
 
 ## Yargıtay 3. HD 2026/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234187300)
+
 Davacılar vekili; müvekkillerinden ...'nin, 34 haftalık hamile iken 20.07.2020 tarihinde gebelik zehirlenmesi şikayeti ile başvurduğu davalı şirkete ait Özel ... Sağlık Hastanesinde yapılan muayene ve çekilen EKG neticesinde bebeğin yaşadığının belirlenmesi üzerine, davalı doktor ... tarafından acil olarak sezaryen ameliyatına alındığını, ancak bebeğin davalıların kusurlu hareketi ve ihmali neticesinde ölü olarak doğduğunu, ameliyattan sonra ...'nin his kaybı, mide bulantısı, ağrı, halsizlik şikayetlerinin azalmaması, kan değerlerinin düşmesi, çekilen ultrasonografide batında (karnında) serbest sıvı (iç kanama) izlenmesi, kan kaybı nedeniyle kan takviyesi yapılmak zorunda kalınmasına karşın, davalılar tarafından ileri tetkik ve müdahalelerin yapılmadığını, ...'nin durumunun ağırlaşması ve eşi ile diğer yakınlarının zorlaması sonucu ... ...
 
 …
@@ -101,6 +113,8 @@ Hükme esas alınan raporların Yargıtay denetimine elverişli olduğu, raporla
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233944700)
 
 Davacılar vekili; müvekkili ...'in eşi ve ...'nın annesinin gebelik takiplerinin davalı şirkete ait
 
@@ -120,6 +134,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205009200)
+
 Bölge Adliye Mahkemesinin 02.05.2024 tarihli kararıyla; somut olayda mahkemece kadın doğum ve çocuk hastalıkları uzmanı doktorlardan oluşan bilirkişi heyetinden alınan raporda, sezaryen doğumu gerektirir bir durumun mevcut olmadığı, brakial pleksus hasarının tıp bilimi içinde öngörülebilen komplikasyorlardan biri olduğu, doğum sürecinde davalı doktorun ortaya çıkan brakial pleksus zedelenmesini öngörebilmesini ve önleyebilmesini olanaklı kılacak bilgi ve bulgu bulunmadığı, doktorun tıbbi mesleki hatasının bulunmadığı tespit edilmiş olmakla birlikte, rapor gerek davacı itirazlarının tamamını karşılayacak nitelikte olmaması gerekse özellikle davacı tarafın doğum sonrası sürece ilişkin ihmal iddiasının hiç değerlendirilmemiş olması, davalı hastanenin sorumluluğu, organizasyon hatası olup olmadığının da değerlendirilmemesi nedeniyle yeterli görülmediği, bu durumda mahkemece, üniversite öğretim üyelerinden oluşturulacak konusunda uzman, akademik kariyere sahip 1 çocuk ortopedi uzmanı, 1 kadın-doğum uzmanı, 1 fizik tedavi ve rehabilitasyon uzmanı, 1 nöroloji uzmanından oluşturulacak bilirkişi kurulundan, tarafların iddia ve savunmaları ile tüm dosya kapsamı dikkate alınarak davalıların
 kusurlarının bulunup bulunmadığı yönünde hazırlanacak, ayrıca durumun komplikasyon olarak kabulü halinde davacıların bu hususta yeterince aydınlatılıp aydınlatılmadıkları hususunun tespitini de içeren bir rapor alınması ve sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesinin doğru görülmediği gerekçesiyle istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, açıklanan hususlar dikkate alınarak bir karar verilmek üzere dosyanın mahkemesine iadesine karar verilmiştir.
 
@@ -128,6 +144,8 @@ kusurlarının bulunup bulunmadığı yönünde hazırlanacak, ayrıca durumun k
 İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5965 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205002500)
 
 Davacılar vekili; ...'in 08.12.2006 tarihinde davalıya ait hastanede, davalı Dr. .....'ın gözetiminde gerçekleşen doğumla bir kız bebek dünyaya getirdiğini, hamileliği sırasında tüm kontrollerini düzenli olarak yaptırdığını, doğum için hastaneye yatırıldığı gün doğumun sorunlu olabileceği, sezeryan yapılması gerektiğinin bildirildiğini, ancak sezeryan kararı doktor tarafından geç alındığından bebeğin uzun süre oksijensiz kalarak beyin hücrelerinin hasar gördüğünü, doğumdan sonra bebeğin küveze konulmasının gerektiğini, bu sebeple ....'a nakledildiğini, daha sonra küçüğün tedavisine üniversitesi hastanelerinde devam edildiğini, burada yapılan tetkiklerde bebeğin doğum sırasında oksijensiz kalmasının beyninde yarattığı hasarın MR ile tespit edildiğini, küçüğün sakat kalmasında doğumu gerçekleştiren doktor ve hastanenin kusurlu olduğunu, hastaneye yaklaşık saat 21.00’da yattığını, ancak doğumun sabaha karşı 06:00 da gerçekleştiğini, operasyonu yürüten doktorun sezeryan kararını daha erken vermiş olsaydı, hamilelik sürecinde gayet sağlıklı gelişmiş olan bebeğin sağlıklı dünyaya geleceğini, doğumu gerçekleştiren davalı doktorun olay tarihinde uzmanlığının olmadığını, doğumdan sonra
 bebeğin hastanede iyi bakılmadığını, bu nedenle başka bir hastaneye nakil edildiğini ileri sürerek manevi tazminatana ilişkin hakları ile maddi tazminattan fazlaya ait talep hakları saklı kalmak kaydıyla şimdilik 3.000,00 TL tedavi ve bakım giderleri, 4.000,00 TL daimi işgöremezlik tazminatı olmak üzere toplam 7.000,00 TL maddi tazminatın olay tarihinden itibaren işletilecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
@@ -147,6 +165,8 @@ Temyiz olunan mahkeme kararının 6100 sayılı Kanun'un Geçici 3. maddesi atf�
 
 ## Yargıtay 3. HD 2025/5752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187704600)
+
 Davacı vekili; müvekkili ...in 15.05.2010 tarihinde davalı hastanede, .......... isminde bir kız çocuğu dünyaya getirdiğini, doğumu gerçekleştiren doktorun çocuğun sağ kolunda uyuşma olduğunu, iki gün sonra düzeleceğini belirttiğini, ancak çocuğun kolunda düzelmenin olmadığını, küçük ...un doğum sırasında doktorun kusurlu davranışı ile sağ omuz sinirlerinin kopması sonucu sağ kol ve elinin aktif işlevini kayıp etmesine neden olduğunu ileri sürerek; şimdilik küçük...için iş gücü kaybı ve tedavi giderleri ve ameliyat giderleri için 30.000,00 TL maddi, 50.000,00 TL manevi tazminat ile anne .......için 25.000,00 TL, baba ......... için 25.000,00 TL olmak üzere toplam 130,000,00 TL maddi ve manevi tazminatın 15.05.2010 tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen birlikte tahsilini talep etmiştir.
 
 …
@@ -158,6 +178,8 @@ Davalı ...
 Dairece alınan heyet raporlarının bozmaya uygun, taraf, Mahkeme ve Yargıtay denetimine elverişli ve birbiriyle uyumlu olduğu, uzman heyet raporuyla, dava konusu vakada omuz takılmasına neden olabilecek risk faktörlerinin mevcut olmadığı, doğum eyleminin normal ilerlemesi ve bebeğin kalp atımlarının normal olması nedeniyle hastanın sezaryen endikasyonunun mevcut olmadığı, hekimin doğum eylemini hasta başvurduğundan itibaren yönettiği; doğumu bizzat yaptırdığı ve omuz takılması sonrası gerekli manevraları yaptığı, bebekte brakial pleksus yaralanması şüphesi oluştuğunda ilgili branşlardan konsültasyon isteyerek süreci doğru yönettiğinin belirlendiği, olayda davalı doktora ve hastaneye atfı kabil bir kusur olmadığı, davacı hastanın aydınlatıldığı ve hastane veya doktora sorumluluk yüklenemeyeceği gerekçesiyle, kararın onanmasına karar verilmiş; karara karşı, süresi içinde davacılar vekili karar düzeltme isteminde bulunmuştur.
 
 ## Yargıtay 3. HD 2025/5451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205910300)
 
 Davacılar vekili; tüp bebek tedavisi için 03.09.2014 tarihinde başvurduğu davalı ... kuruluşunda uygulanan tedavi neticesinde müvekkili ..... 21/03/2015 tarihinde sezaryen ile ikiz bebek doğurduğu, bu bebeklerden velayeten adına dava açtıkları ... ... doğumdan sonra serebral palsi hastalığı nedeniyle %92 oranında engelli olduğunu, davalıların embriyo transferini mevzuata aykırı olarak iki adet yaptıkları için bu sorunun yaşandığını, bebeklerin prematüre olarak doğduklarını ve ... ... bebeğin de solunum sorunu yaşadığı için engel durumunun ortaya çıktığından bahisle; çocuğun bakıma muhtaç olması nedeniyle bakıcı masrafları, yapılan tıbbi masraflar ile alınması gereken fizik tedavi masrafları gibi nedenlerle oluşan şimdilik 50.000,00 TL maddi tazminat ile her bir davacı için 150.000,00'şer TL olmak üzere toplamda 450.000,00 TL manevi tazminatın tahsilini talep etmiştir.
 
@@ -176,6 +198,8 @@ görülebileceği göz önüne alındığında, yönetmeliklere uygun yapılmaya
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181127800)
 
 Davacılar vekili; davacı ...'ın eşi, diğer davacıların annesi ...'in hamilelik dönemindeki kontrollerini davalı hastanede kadın doğum uzmanı olarak görev yapan davalı ...'a yaptırdığını, hamileliğin sonunda davalı doktorun sezeryan ameliyatı ile doğum gerçekleştiğini, bu ameliyat sebebiyle de ...'in 21.05.2007 tarihinde vefat ettiğini, davalı doktor hakkında açılan taksirle ölüme neden olma suçundan yapılan yargılamada davalının kusurlu olduğuna hükmedildiğini ve hükmün açıklanmasının geri bırakılmasına karar verildiğini, davalının hamilelik dönemindeki muayenelerinde kendisine ve eşine doğumun riskli olduğunu beyan ettiğini, tıp merkezlerinde ancak acil durumlarda ameliyat yapabileceğini, maktulün durumu aciliyet gerektirmediği halde davalının sırf bu tıp merkezinde ameliyat yapabilmek için evraka acil ibaresi koyduğunu ve bu ameliyatı yaptığını, ameliyat karşılığında ücret alabilmek için öleni daha donanımlı bir hastaneye sevk etmediğini, ameliyat sırasında yanlış uygulamalar yaptığını ileri sürerek fazlaya dair haklarının saklı tutarak davacılardan ... için 5.000,00 TL maddi, 100.000,00 TL manevi, ... ve ... için ayrı ayrı 2.000,00'er TL maddi, 100.000,00'er TL manevi, ... için
 1.000,00 TL maddi, 100.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.

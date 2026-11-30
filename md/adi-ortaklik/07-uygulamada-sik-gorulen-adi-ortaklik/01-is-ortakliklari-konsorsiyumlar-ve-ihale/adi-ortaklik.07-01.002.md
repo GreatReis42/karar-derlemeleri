@@ -71,7 +71,7 @@ Somut olayda, İİK'nun 89/1.maddesi uyarınca üçüncü kişi ... Genel Müdü
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/368724300)
 
-İş ortaklığı sözleşmesinin taraflarının ... Tic. San. .... ve ... İnş. San. Ve Tic. ...., İş ortaklığının unvanının ...İş Ortaklığı olduğu, sözleşmenin 8. maddesinde iş ortaklığının yönetimi, temsil ve ilzamı konusunda, ortakları temsilen Servet Aslan’ın yetkili olduğunun kararlaştırıldığı anlaşılmaktadır.
+İş ortaklığı sözleşmesinin taraflarının ... Tic. San. .... ve ... İnş. San. Ve Tic. ...., İş ortaklığının unvanının ...İş Ortaklığı olduğu, sözleşmenin 8. maddesinde iş ortaklığının yönetimi, temsil ve ilzamı konusunda, ortakları temsilen ...’ın yetkili olduğunun kararlaştırıldığı anlaşılmaktadır.
 
 6098 sayılı Türk Borçlar Kanunu'nun 637. maddesinin 2.fıkrasının ilk cümlesinde; "Kendisine yönetim görevi verilen ortağın, ortaklığı veya bütün ortakları üçüncü kişilere karşı temsil etme yetkisi var sayılır" hükmü yer almaktadır. Ortaklık sözleşmesi ile kendisine yasada belirtilen idare yetkisi tanınan kişi, ortak ya da üçüncü bir şahıs olabilir. Dolayısı ile bu kişinin, TBK'nun 42. ve 46. maddeleri ile daha geniş anlamını bulan 637. maddesinde açıklanan ortaklığı temsil yetkisi olduğunun kabulü gerekir. Bu durumda, ortaklığı idare yetkisi bulunan temsilcinin yapacağı işlem, ortakları, üçüncü şahıslara karşı eşit olarak sorumlu kılar. Bu sebeple adi ortaklığı temsilen idareci şerikin (ortak-temsilcinin) imzaladığı çekten dolayı ortaklar sorumlu olur.
 

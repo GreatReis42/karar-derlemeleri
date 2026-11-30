@@ -28,6 +28,8 @@ Dairemizin kaldırma ilamı uyarınca düzenlenen....... havale tarihli ek rapor
 
 ## Ankara BAM 21. HD 2024/1667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115786700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile borçlu ... İnşaat ... Ltd.
 
 …
@@ -54,6 +56,8 @@ Ankara 8. Asliye Ticaret Mahkemesi'nin 24/11/2021 tarih ve 2021/518 Esas 2021/77
 
 ## Ankara BAM 21. HD 2024/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116851900)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı borçlu ... Mak. Müh.
 
 …
@@ -78,6 +82,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğ
 
 ## İstanbul BAM 43. HD 2024/1584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089850900)
+
 …
 
 : Dava, genel kredi sözleşmesine istinaden kullandırılan krediye ilişkin alacağın tahsili istemiyle asıl borçlu ve kefiller hakkında başlatılan icra takibine vaki itirazın iptali davasıdır. İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş, karara karşı temlik eden davacı ... ve davalı ... vekili tarafından istinaf yoluna başvurulmuştur. İstinafa gelen uyuşmazlık temelde, davalı kefil ...'ın kredi borcundan sorumlu olup olmadığı, gayri nakdi kredi alacağının ve iskonto kredisi için belirlenen faiz oranının doğru hesaplanıp hesaplanmadığı, reddedilen kısım yönünden davalılar yararına hükmedilen vekalet ücretinin doğru olup olmadığı, hükmedilen iskonto kredisi alacağına dava tarihinden itibaren temerrüt faizi uygulanmasının yerinde olup olmadığı noktalarındadır.
@@ -95,6 +101,8 @@ Somut olayda icra takibine konu edilen kredilerin dayanağının 31.05.2013 tari
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekili ve davalı ... vekilinin istinaf başvurularının ayrı ayrı KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091288600)
 
 Davalı gerçek kişiler vekili cevap dilekçesinde özetle; ilamsız icra takibine karşı süresinde yetki itirazları sunulmasına karşın, icra dosyası yetkili yere gönderilmediğinden davanın reddini talep ettiklerini, mahkemece aksi kanaatte olunması halinde bile bizzat davacı tarafça sunulan 28/09/2004 tarihli Genel Kredi Sözleşmesi ile taraf ve kefillerin her türlü uyuşmazlıklarında Adapazarı Mahkeme ve İcra Dairelerinin yetkili olduğu kararlaştırılmış olup mahkemenin yetkisine itiraz ettiklerini, icra takibine dayanak salt olarak 31/08/2017 tarihli hesap kat ihtarına atıf yapılmış ise de dava dilekçesi ekinde dört farklı Genel Kredi Sözleşmesi bulunduğunu, müşterek ve müteselsil kefil sıfatı ile müteveffa ...'ın yasal mirasçıları olan müvekkilleri adına itirazın iptaline karar verilmesi talep edilmiş ise de 28/09/2004 ve 31/12/2008 tarihli kredilerin zamanaşımına uğradığından müvekkillerinin söz konusu sözleşmelerden kaynaklı bir borcu bulunmadığını, müvekkilleri aleyhine müteveffa ...'ın maliki olduğu taşınmaz yönünden rehnin paraya çevrilmesi yoluyla takip başlatılmış olup, kefalet borcu rehinle teminat altına alındığından aynı borca ilişkin kefil sıfatıyla müvekkilleri aleyhine
 ilamsız icra takibi başlatılmasının hukuka aykırı olduğunu, öncelikle rehine müracaat zorunluluğu kapsamında haksız davanın reddine karar verilmesi gerektiğini, ayrıca ipoteğin paraya çevrilmesi yolu ile başlatılan icra takibinde ipotek miktarının hesaplanan borç miktarından fazla olduğu dikkate alınarak davaya konu takipte tahsilde tekerrür kaydı olmasının sonucu etkilemeyeceği gerekçesiyle davanın reddine karar verilmesini talep ettikleri, ipoteğin paraya çevrilmesi yolu ile başlatılan icra takibinde ipotek miktarının hesaplanan borç miktarından fazla olduğu dikkate alınarak davaya konu takipte tahsilde tekerrür kaydı olmasının sonucu etkilemeyeceği gerekçesiyle davanın reddine karar verilmesini, mahkeme aksi kanaatte ise söz konusu ipotek ihale yolu ile paraya çevrilmiş olup ihalenin feshi davası istinaf aşamasında olduğundan ihalenin feshi davasının bekletici mesele yapılarak davacı tarafça ipoteğin paraya çevrilmesi sonucu yapılan tahsilatın davalı kefil müvekkillerinin sorumlu olduğu borcu azaltıp azaltmadığı üzerinde de değerlendirme yapılması gerektiğini, bu sebeple istinaf incelemesinde olan Seferihisar İcra Hukuk Mahkemesi'nin 2018/79 E. ve 2018/102 K. sayılı ilamının
@@ -119,6 +127,8 @@ Davalı ... San. ve Dış Tic. Ltd. Şti. vekilinin ve davalı gerçek kişiler 
 
 ## Ankara BAM 21. HD 2024/1527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118494800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Kolej şubesi ile dava dışı ... Hayv. Gıda San. ve Tic.
 
 …
@@ -136,6 +146,8 @@ Ankara 28. İcra Müdürlüğünün 2022/7614 sayılı takip dosyasının incele
 Asıl ve birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116851400)
 
 Davacı vekili dava dilekçesinde özetle; davacı banka tarafından dava dışı asıl borçlu ... Mak. Beton Sant.
 
@@ -163,6 +175,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğ
 
 ## İzmir BAM 20. HD 2024/1500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089737300)
+
 Davacı vekili dava dilekçesinde özetle; davalı borçlu ...'nın müvekkilli banka nezdinde imzaladığı kredi kartı sözleşmesi kapsamında ... ve ... ürün numaralı kredi kartlarını kullandığını, müvekkili bankaya olan borcunu ödemediğini, davalıya temerrüt ve muacceliyet ihbarının usulüne uygun olarak gönderildiğini, tüm ihbar ve ihtarlara rağmen ödeme yapılmaması nedeniyle toplam 133.988,87 TL takip çıkışlı alacağa ilişkin 09/10/2023 tarihinde Karşıyaka 3. İcra Müdürlüğü'nün 2023/11978 sayılı dosyası nezdinde icra takibi başlatıldığını, borçlunun ise itiraz ettiğini ve itiraz ile takibin durduğunu, tüketici niteliğindeki ... numaralı kredi kartı için İzmir 8.
 
 …
@@ -183,6 +197,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜ ile; İzmir 6. Asliye Ticaret 
 
 ## İstanbul BAM 14. HD 2024/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082142100)
+
 15.11.2013 tarihinde Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi, (GNGNKS) imzalandığı; davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 tarihinde kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil! kefil olarak, imzaladığı, davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 tarihinde kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil kefil olarak, imzaladığının görüldüğü, dava dosyasına sunulan belgeler içerisinde yukarıda belirtilen sözleşmeler dışında taraflar arasında imzalanan sözleşme veya ürün talep formunun görülmediği, davacı bankanın 21.071,80 TL matrah üzerinden, takip tarihinden itibaren borç tamamen ödeninceye kadar takipte yıllık % 40,00 temerrüt
 faizi ve faizin gider vergisini talep edebileceği belirtilmiştir.Mahkemece, davanın kısmen kabulüne karar verilmiştir.Taraflar arasında, genel kredi sözleşmesinin varlığı ve genel kredi sözleşmesinde davalıların müştereken ve müteselsilen kefil olarak yer aldıkları konusunda uyuşmazlık mevcut değildir. Dava İİK 67.maddesinde düzenlenen itirazın iptali davasıdır. İtirazın iptali davasının görülebilmesi için borçlulara usulüne uygun ödeme emrinin tebliği ile birlikte borçlunun ödeme emrine karşı yasanın belirlediği süre içerisinde usulüne uygun şekilde itiraz etmesi gerekmektedir. Somut davada, icra müdürlüğünün mahkemeye vermiş olduğu cevabı yazıdan da anlaşıldığı üzere, davalılardan ...'e ödeme emrinin tebliğ edilemediği, vekaletname sunulmadığı ve takibin devamına karar verilmiş olduğu anlaşılmaktadır.
 
@@ -193,6 +209,8 @@ faizi ve faizin gider vergisini talep edebileceği belirtilmiştir.Mahkemece, da
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin davalılar vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 43. HD 2024/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081485200)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751020200)
+
 Davalı şirket; doğumun gerçekleştiği tarih ile davanın açıldığı tarih arasında haksız fiil için öngörülen iki yıllık zamanaşımı süresinin geçtiğini savunarak, davanın reddini istemiştir.
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 3
 
 ## Yargıtay 3. HD 2021/13668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748247200)
+
 Davacı; 06/04/2011 tarihinde Özel ...
 
 …
@@ -56,6 +60,8 @@ Vekil, iş görürken yöneldiği sonucun elde edilmemesinden değil de bu sonuc
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/11321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719596400)
 
 Davacı, bel fıtığı rahatsızlığı nedeniyle 22/10/2015 tarihinde davalı doktor tarafından ameliyata alındığını, kendine gelir gelmez yatağında çırpınmaya başladığını, tomografisinin çekilmesi sonucunda yanlışlıkla ana damarının kesildiğini öğrendiğini, daha sonra Adana Başkent Hastanesi'ne sevk edilerek ameliyata alındığını belirterek fazlaya ilişkin hakları saklı kalarak kalıcı maluliyet kaynaklı maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi maddi zararının tespit ve tazminini, geçici tam iş göremezlik süresi nedeniyle bakıcı yardımcı gideri maddi zararının tespit ve tazmininin hatalı tıbbi müdahale tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2021/8515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697735500)
+
 Davalı, davacının taleplerinin zaman aşımına uğradığını, kendisi tarafından yapılan sezaryende batın içerisinde spanç veya gaz kompresi kullanılmadığını, davacının son şikayeti üzerine kendisine gelmesi üzerine çalıştığı hastanede tetkiklerinin yapıldığını, daha sonra ise davacının 19 Mayıs Üniversitesi'ne başvurduğunu, sargı bezinin ilk sezaryen ameliyatı sırasında bırakılma ihtimalinin yüksek olduğunu belirterek davanın reddini dilemiştir.
 
 İlk derece mahkemesince, davalı doktorun vekalet görevini yürütürken gerekli titizliği ve özeni göstermediği ve kusurlu olduğu ispat edilemediğinden davanın reddine karar verilmiş, hüküm davacı tarafından istinaf edilmiştir.
@@ -86,6 +94,8 @@ Somut olayda ise, doktor tarafından kullanılan malzemelerle ilgili tutulması 
 SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/5775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691001400)
 
 Davacı, doğuştan sağ ayağın dış yan kısmında deformite bulunduğunu, genç kız olması ve yaşamında dış görünüşünü etkileyen ve üzerinde psikolojik baskı oluşturan bu durumu nedeniyle davalı şirketin işlettiği özel hastaneye başvurduğunu, diğer davalı doktorun ise bunun çok basit bir operasyon olduğunu, ayağındaki deformitenin düzeleceğini ve iki ay içinde hiçbir şeyi kalmayacağını belirttiğini, 29.08.2006 tarihinde ameliyat edildiğini, 1,5 ay rapor verildiğini, bu dönemi evde ayağının üstüne basmadan annesi ve ablasının yardımı ile ihtiyaçlarını karşılayarak geçirdiğini, üç ay sonra koltuk değnekleri ile evlerine 400 metre uzakta olan okuluna servis ile gidip gelmeye başladığını ancak doktorunun 2 ay sonra hiçbir şey kalmaz demesine rağmen ayağındaki ağrıların geçmediğini, ayaktaki deformitenin daha da arttığını, şikayetlerinin artarak devam etmesi üzerine başka bir doktor ile görüşüldüğünü ve yeni bir operasyon önerildiğini, davacının bir yıl aradan sonra tekrar aynı operasyonu geçirmek zorunda kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000 TL maddi, 50.000 TL manevi tazminatın zarar tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline
 karar verilmesini istemiştir.
@@ -103,6 +113,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan hükmün da
 
 ## Yargıtay 3. HD 2020/6301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618289500)
+
 Davacı, 11.05.2012 tarihinde parmağını bıçak kesmesi nedeni ile davalı hastaneye gittiğini, orada acil doktoru olan diğer davalı Dr. ...’ın kendisi estetik plastik cerrahı olmadığı halde, kesikle ilgili hiçbir inceleme ve araştırma yapmadan, estetik plastik cerraha yönlendirmeden hatalı müdahale ederek kesiği diktiğini, tendon bağlarının kesik olup olmadığına bakmadığını, ilk müdahaleyi tendon bağlarının tedavisine yönelik yapmayarak tendon bağları kopukluğun giderilemez hale gelmesine sebebiyet vermiş olduğunu, dikişler alınınca tendon bağlarının kopuk olduğunun anlaşıldığını, parmağını oynatamaz ve hissedemez hale geldiğini, daha sonra ameliyat olduğunu ancak tedavi yapılamadığını, tendonun tutmadığını, halen fizik tedavisinin yeni sonuçlandığını ileri sürerek , fazlaya ilişkin hakları saklı kalmak kaydı ile, 1.000,00 TL maddi, geçici ve sürekli iş göremezlik ve tedavi giderleri ile 30.000,00 TL manevi tazminat olmak üzere toplam 31.000,00 TL tazminatın 11.05.2012 tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline, 6098 sayılı Borçlar Kanunu 76. madde gereğince davalıların 20.000,00 TL geçici ödeme yapmalarına karar verilmesini
 istemiştir.
 
@@ -117,6 +129,8 @@ Dava, davalı hastane ve davalı doktorun özen yükümlülüğüne aykırı dav
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/5978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623131300)
 
 Davacılar, müşterek kızları ...'un davalı hastanede, davalı doktor ... tarafından 20.05.2009 tarihinde sol gözünden ameliyat edildiğini, doktorun kusuru nedeni ile sol gözünün görme yeteneğini kaybettiğini ileri sürerek; küçük ... için 150.000 TL maddi, 200000 TL manevi tazminat ile diğer davacılar ... ve ... için 75.000'er TL manevi tazminatın davalılardan tahsilini istemişler, yargılama sırasında maddi tazminat taleplerini ıslah ile 172.341,27 ye yükseltmişlerdir.
 
@@ -135,6 +149,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay 13.Hukuk Dairesi'nin (kapatı
 
 ## Yargıtay 3. HD 2020/4835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614407000)
+
 Davacı, sağ dizindeki ağrı sebebiyle davalı doktora 26.02.2009 tarihinde ameliyat olduğunu, davalı doktor tarafından sağlığına kavuşacağının belirtilmesine rağmen koltuk değneğine mahkum olduğunu, sakatlığının kalıcı olması ve ağrılarının artması üzerine, başvurduğu başka bir sağlık kuruluşunda, yapılan operasyonunun hatalı yapılmasından dolayı sakatlığının giderilme imkanının olmadığını belirtmeleri sebebiyle; yapılan hatalı operasyon nedeniyle, fazlaya ilişkin hakkı saklı kalmak kaydıyla, 246.000,00 ingiliz sterlini maddi tazminatın tahsil tarihindeki Türk Lirası TCMB Döviz Satış Kuru Karşılığı (578.296,80TL) ile 117.500,00TL manevi tazminatın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -151,6 +167,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2020/2079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579718100)
+
 Davalılar, ayrı ayrı davanın reddini dilemiştir.
 
 Mahkemece, davacıların maddi tazminat istemlerinin reddine, davacıların manevi tazminat istemlerinin reddine, karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -164,6 +182,8 @@ Bu genel açıklamalardan sonra somut olaya bakılacak olursa; yargılama sıras
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/1847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579524700)
 
 Davacılar vekili, davacılardan ...’ın 2012 yılı Haziran ayında menenjit rahatsızlığı geçirdiğini, tedavi sonrası bu rahatsızlığın tekrarının önüne geçilmesi için amelityat olması bilgisinin kendisine verildiğini ve bu ameliyata sağlıklı olarak giren davacının operasyon sırasında uygulanan hatalı ve gereksiz enhjeksiyonlar nedeniyle ameliyattan engelli bir insan olarak çıktığını, sağ ayağının tamamen sakat kaldığını ve sol ayağında otaya çıkan uyuşukluğu ise fizik tedaviye rağmen giderilemediğini, bu sonucun davalı doktorun kusuru sonucu ortaya çıktığını ileri sürerek asıl ve birleşen davada fazlaya dair haklarını saklı tutmak suretiyle 10.000,00-TL maddi ve davacılardan Elisabet için 30.000,00-TL diğer davacı ... için 10.000,00-TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -179,6 +199,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586282800)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, davanın reddine karar verilmiş; verilen hüküm, davacı tarafından temyiz edilmiştir.
@@ -192,6 +214,8 @@ O halde, bu konuda rapor düzenlemeye ehil ve donanımlı bir Üniversiteden, ar
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560659000)
 
 Davacılar, murisleri ...’nın şiddetli baş ağrısı nedeniyle 28.03.2011 tarihinde davalının işletmekte olduğu hastaneye kaldırıldığını, burada çekilen beyin tomografisi sonucuna göre murisin beyninde sol tarafta kanama olduğu ve acilen ameliyata alınması gerektiği belirtilerek Göztepe Eğitim ve Araştırma Hastanesine sevkedildiğini, sevkedilen hastanede mevcut tomografi sonucuna itibar edilerek murisin ameliyata alındığını, ancak ameliyat esnasında kanamanın sol tarafta olmadığının tespit edilmesi üzerine kafatasının kapatıldığını ve yeniden çekilen tomografi ile kanamanın sağ tarafta olduğunun anlaşıldığını, ikinci kez ameliyata alınan hastanın iyileşemeyerek vefat ettiğini, hastane çalışanlarının gereken özen ve dikkati göstermediğini, hastanın ikinci ameliyata alınarak direnci kırıldığından ve mevcut kanamanın durdurulması geciktiğinden hayatını kaybettiğini ileri sürerek destekten yoksun kalma tazminatına karşılık şimdilik 10.000,00 TL, manevi tazminat olarak 10.000,00 TL olmak üzere 20.000,00 TL tazminatın vefat tarihinden işleyecek yasal faizi ile davalıdan tahsilini istemişlerdir.
 
@@ -210,6 +234,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA �
 
 ## Yargıtay 13. HD 2019/12706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560512100)
+
 Davacı, çocuğunun olmaması üzerine tüp bebek uygulamasına başladıklarını, bu nedenle davalı ... Sistem Özel Tıp Hizmetleri Merkezi A.Ş.'nin işletiminde bulunan tıp merkezine giderek rahim içi filminin çekilmesini istediğini, fakat merkezde çalışan diğer davalı doktorun filmi çekemediğini, tampon uygulandığını ve başkaca bir işlem yapamayacaklarını beyan ederek gönderdiklerini, uygulamadan hemen sonra kendisini kötü hissettiğini, başının döndüğünü ve acı içerisinde kaldığını, dışarı çıktıklarında aşırı kanama olduğunu fark ettiklerini, bunun üzerine ...
 
 …
@@ -227,6 +253,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/12282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645971500)
+
 Davalılar davanın reddini dilemişlerdir.
 
 Mahkemece, davacıların maddi tazminat taleplerinin reddine, davacıların davalı ... ... Hiz.
@@ -241,6 +269,8 @@ Müvekkil durumundaki hasta, doktor olan vekilden, titiz, dikkatli ve özenli da
 SONUÇ: Yukarıda açıklanan birinci bent gereğince, davacıların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/11630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566265300)
 
 Davacı, eşi ...'in rahatsızlanarak davalı şirketin işlettiği Özel ... Hastanesi'ne müracaat ettiğini, bunun üzerine, davalı hastanede kontrolleri yapılan eşine diğer davalı doktor ... tarafından böbrek taşı teşhisi konulduğunu, eşi ...'ın sağlığına kavuşmak umuduyla 15.06.2013 tarihinde ameliyat olduğunu, ameliyat sonrasında ciddi şikayetleri bulunan eşi ...'ın taburcu edildiği gece daha da kötüleştiğini, daha sonra eşine yapılan tetkikler sonucunda davalı doktor tarafından akut böbrek yetmezliği teşhisi konulduğunu, akut böbrek yetmezliği teşhisi konulan eşinin davalılar tarafından ...
 

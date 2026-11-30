@@ -21,17 +21,25 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180576900)
+
 Bilindiği üzere 506 sayılı Kanun'un 80. maddesinin 08.12.1993 tarihli ve 3917 sayılı Kanun ile değiştirilmesinden önceki dönemde prim alacağı ve gecikme zamları yönünden anılan Kanun'da zamanaşımı süresi ve başlangıcına ilişkin özel bir düzenleme bulunmadığından Kurum alacağının zamanaşımı yönünden genel hükümlere tâbi olduğu, buna göre zamanaşımı süresinin 818 sayılı Kanun'un 125. maddesi (TBK 146. madde) uyarınca 10 yıl olduğu ve zamanaşımının başlangıç tarihi aynı Kanun'un 128. maddesine göre alacağın muaccel olduğu tarih olarak kabul edilmekteydi. O hâlde 506 sayılı Kanun'un 80. maddesine göre her aya ait prim borcu ertesi ayın sonuna kadar ödenmesi gerektiğinden zamanaşımının başlangıcı her prim ayı bakımından o aya ilişkin ödeme süresinin sona erdiği tarih olup her ay ödenmesi gereken prim borcu ertesi ayın sonunda muaccel hâle gelmektedir.
 
 ## Yargıtay HGK 2022/1572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847938200)
 
 Öte yandan, Kurumun prim alacaklarına ilişkin zamanaşımı hükümlerindeki değişikliklerin ve yürürlük tarihlerinin açıklığa kavuşturulmasında zorunluluk bulunmaktadır. Bilindiği üzere, 506 sayılı Sosyal Sigortalar Kanunu (SSK)’nun “Primlerin ödenmesi” başlığını taşıyan 80. maddesinin 08.12.1993 gün ve 3917 sayılı Kanun’la değiştirilmesinden önceki dönemde yerleşik uygulama uyarınca; prim alacağı ve gecikme zamları yönünden, anılan Kanun’da zamanaşımı süresine ve başlangıcına ilişkin özel bir düzenleme bulunmadığından Kurum alacağının zamanaşımı yönünden genel hükümlere tabi olduğu, buna göre, zamanaşımı süresinin 818 sayılı Borçlar Kanunu’nun 125. maddesi uyarınca on yıl olduğu ve zamanaşımının başlangıç tarihi aynı kanunun 128. maddesi hükmüne göre, alacağın muaccel olduğu tarih olarak kabul edilmekteydi. 506 sayılı Kanun'un 80. maddesine göre, her aya ait prim borcu ertesi ayın sonuna kadar ödenmesi gerektiğinden, zamanaşımının başlangıcı; her prim ayı bakımından o aya ilişkin ödeme süresinin sona erdiği tarih olup, ay be ay ödenmesi gereken prim borcu ertesi ayın sonunda muaccel hale gelmektedir. Borçlar Kanunu'nun 132 vd maddeleri burada da aynen geçerlidir.
 
 ## Yargıtay HGK 2022/1296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846602500)
+
 Şu durumda söz konusu mevzuat kapsamında, zamanaşımı süresi bakımından, 08.12.1993 günü öncesine ve 06.07.2004 sonrasına ilişkin prim ve diğer alacaklar yönünden Kurumun alacak hakkı, Borçlar Kanununun 125. maddesinde öngörülen (10) yıllık zamanaşımı süresine tabi olup, zamanaşımının başlangıç tarihi, anılan Kanunun 128. maddesi gereğince alacağın muaccel olduğu tarihtir ve zamanaşımının kesilmesi ile durmasına ilişkin 132. ve ardından gelen maddelerindeki düzenlemeler de uygulama alanı bulmaktadır. 08.12.1993 – 05.07.2004 dönemine ait prim ve diğer alacaklar yönünden ise, 6183 sayılı Kanunun “Tahsil zamanaşımı” başlığını taşıyan 102. ve ardından gelen maddeleri uygulanmakta, anılan madde hükmüne göre (5) yıl olan zamanaşımı süresinin başlangıcı da, alacağın vadesinin rastladığı takvim yılını izleyen yıl başı olarak kabul edilmektedir.
 
 ## Yargıtay HGK 2018/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403677900)
 
 Bilindiği üzere, 506 sayılı Sosyal Sigortalar Kanunu’nun “Primlerin ödenmesi” başlığını taşıyan 80’inci maddesinin 08.12.1993 gün ve 3917 sayılı Kanun ile değiştirilmesinden önceki dönemde yerleşik uygulama uyarınca prim alacağı ve gecikme zamları yönünden, anılan Kanun’da zamanaşımı süresine ve başlangıcına ilişkin özel bir düzenleme bulunmadığından, Kurum alacağının zamanaşımı yönünden genel hükümlere tabi olduğu, buna göre, zamanaşımı süresinin 818 sayılı Borçlar Kanunu (BK)’nun 125’inci maddesi uyarınca on yıl olduğu ve zamanaşımının başlangıç tarihi BK’nın 128’inci maddesi hükmüne göre, alacağın muaccel olduğu tarih olarak kabul edilmekteydi.
 
@@ -41,5 +49,7 @@ Davanın yasal dayanağı olan 5510 sayılı Kanun'un 86. maddesi olup, anılan 
 Mahkemenin Kurum lehine karar vermesi halinde, 88. ve 89. maddelerin prim borcuna ilişkin hükümleri uygulanır." hükmü öngörülmüştür.
 
 ## İstanbul BAM 40. HD 2026/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206560500)
 
 5510 sayılı Kanunun 88. maddesinin 16. fıkrasında ise, ödenmeyen prim ve diğer alacakların tahsilinde AATUHK'nin uygulanacağı hüküm altına alınmış olmakla birlikte, KTK'nin 98. maddesinin 2. fıkrası gereğince ... Hesabı ve sigorta şirketlerinin yapması gereken ödemeler, 5510 sayılı Kanunun 88. maddesinin 16. fıkrasında öngörülen "prim borcu" ve "diğer alacaklar" kapsamında bulunmamaktadır. Zira "prim borcu", 5510 sayılı Kanun uyarınca Sosyal Güvenlik Hukuku kapsamında sosyal sigorta kolları ve genel sağlık sigortası primlerine ilişkin borçları; "diğer alacaklar" ise 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna Göre Kullanılacak Yetkilere İlişkin Yönetmeliğin 3'üncü maddesinde tanımlanan alacakları kapsamaktadır.

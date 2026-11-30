@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/2419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936675100)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirket arasında hiçbir ticari alış veriş ve hukuki ilişkisi olmadığını, müvekkili şirket adına düzenlenmiş fatura sevk irsaliyesinin olmadığını, takip konusu senedin ... tarafından resmi evrakta sahtecilik ve dolandırıcılık amacı ile müvekkili şirketten habersiz olarak düzenlendiğini, ...'in müvekkili şirketteki mevcut hisselerini 12.12.2014 tarihli hisse devir sözleşmesi ile ...'a devrettiğini, ...'in imza yetkisinin iptal edildiği hususunun 24.12.2014 tarihinde Ticaret Sicil Gazetesi'nde ilan edildiğini, ...'in ortaklıktan ayrıldıktan ve yetkili temsilci sıfatı sona erdikten sonra haksız menfaat elde etmek amacı ile davalı şirket adına 5.370.614,40.TL'lik bonoyu düzenleyerek davalıya teslim ettiğini, dava konusu senedin normalde 05.11.2014 tarihinde tanzim edilmeyip, senede ...'in yetkili olduğu bir zamanda düzenlendiği izlenimi verilmek istendiğini ileri sürerek Adana 8.
 
 …
@@ -43,6 +45,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931053200)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirketin cari hesap ilişkisi içerisinde mal ve hizmet alımı yaptığını, bu ticari ilişki kapsamında hazır beton siparişi amacıyla ön sipariş çeki olarak davalı şirkete verilen çeklerin karşılığı olan malların davacıya teslim edilmediğini, buna rağmen davalı yanca müvekkili şirket aleyhine icra takibi yapıldığını ileri sürerek davacı şirketin keşidecisi olduğu 18.02.2014 tarih 3191611 çek numaralı 128.747,68 TL çek, 25.02.2014 tarih 6959302 çek numaralı 128.747,68 TL'lik, 20.04.2014 tarih 6959303 çek numaralı 175.000,00 TL'lik ve 20.03.2014 tarih ve 6959304 çek numaralı 159.000,00 TL'lik çekler nedeniyle davacının davalıya borçlu olmadığının ve Kastamonu 2.
 
 …
@@ -54,6 +58,8 @@ Davalı vekili cevap dilekçesinde; çeklerin ön sipariş çeki olduğu iddias�
 2\. 6100 sayılı Kanun’un 373 üncü maddesinin beşinci fıkrası gereğince Dairemizce yeniden yapılan incelemede; davacı, davalıya mal karşılığı olmaksızın dört adet çek verdiğini iddia etmiş ve bu çekler nedeniyle borçlu olmadığının tespiti isteminde bulunmuş, davalı ise malların teslim edildiğini savunarak davanın reddini istemiştir. Çek, bir ödeme aracı olup, çeklerin mevcut bir borcun ödenmesi amacıyla verildiği yolunda yasal karine mevcuttur. Bu durumda, davacının söz konusu çekleri mevcut bir borcun ödenmesi amacıyla verdiğinin kabulü gerekir. Yasal karinenin aksini yani çekin borç ödenmesinden başka bir amaçla verildiğini, bedelsiz bir avans çeki olduğunu iddia eden davacı tarafın bunu kesin delillerle ispatlaması gerekir. O halde, yasal karinenin aksini ispat yükünün davacı tarafta olduğu gözetilerek Bölge Adliye Mahkemesince verilen direnme kararı uygun bulunmuştur.
 
 ## Yargıtay 11. HD 2022/8251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875738900)
 
 Davalı vekili, YSF şirketinin borçlarını devralan davacı ile taraflar arasındaki protokole göre davalının cari hesap borcuna karşılık olarak davacı şirketin dava dışı kurumdan olan 228.889.16 TL alacağının müvekkili şirkete temlik edilmesinin hüküm altına alındığını, bunun üzerine bu hak ve alacaklarını temlik ettiğini, aynı protokole göre diğer şirketinin yani davacı şirketin borcuna karşılık 6 adet senedi de verdiğini, borcun ödenmemesi üzerine takip başlatıldığını ve halen borcun ödenmediğini, YSF şirketinin borçlarını devralan davacının müvekkili şirkete Dolar hesabından 73.733.74 USD, Euro hesabından 28.657.73 Euro ve Türk Lirası hesabından da 185.000.- TL borcunun olduğunu, YSF'den devralınan bu borcun davacı şirket tarafından halen ödenmediğini, savunarak, davanın reddini karar verilmesini talep etmiştir.
 
@@ -75,6 +81,8 @@ Buna göre tarafların bononun düzenleme sebepleri bakımından ileri sürdükl
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/6293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838307000)
 
 Davacılar vekili; müvekkillerinin tekstil işi ile uğraştıklarını ve Daima Tekstil'in de yetkilileri olduklarını, davalılarında tekstil işi ile uğraştığını, davacı müvekkillerinin davalı şirketten kumaş sipariş ettiğini ve kumaş piyasasında çok yaygın olduğu üzere davalı tarafından müvekkillerinden teminat istendiğini, sipariş edilen kumaşlara teminat olmak üzere istirdatı istenen 30/06/2016 tarihli 100.000 USD bedelli ve 30/9/2016 tarihli 100.000 USD bedelli senetlerin teminat olarak verildiğini, kumaş alım satım işleminin gerçekleştiğini müvekkillerinin söz verdikleri kumaşları davalıdan aldıklarını ancak verilen teminat senetlerinin taraflarına iade edilmediğini ayrıca icra takibine konu edildiğini belirterek senetlerin istirdatına ve borçlu olmadıklarının tespitine karar verilmesini talep etmiştir.
 
@@ -99,6 +107,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin ka
 
 ## Yargıtay 3. HD 2022/6267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796092800)
+
 Davacı, aleyhine Bursa 10.
 
 …
@@ -118,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uya
 
 ## Yargıtay 11. HD 2022/901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742217000)
+
 Davacı vekili, davalı alacaklı tarafından müvekkili aleyhine Trabzon İcra Müdürlüğü'nün 2017/32087 Esas sayılı dosyası üzerinden icra takibine başlandığını, söz konusu takibin dayanağının müvekkilince keşide edilen 525.000,00 TL bedelli çek olduğunu, takip dayanağı çekin taraflar arasında 2013-2017 yılları arasında süregelen ticari ilişkiye teminat olarak verildiğini, müvekkilinin bu çek karşılığı davalıya herhangi bir borcunun bulunmadığını, taraflar arasındaki ilişkiden kaynaklı borçların da ödenmiş olduğunu, davalının kötü niyetle çeki takibe koyduğunu ileri sürerek takip uyarınca davalıya borçlu olunmadığının tespitine, icra takibinin iptaline, alacaklı aleyhine tazminata hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -136,6 +148,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2021/5625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696029800)
 
 Davacı vekili, müvekkili aleyhine takibe konulmuş olan 71.500,00 TL bedelli bononun teminat senedi olduğunu, davalının aralarında çıkan tartışma neticesinde kollukta alınan beyanında senedin teminat senedi olduğunu ikrar ettiğini, bedelsiz olan bono nedeni ile davalıya borçlu olmadığını ileri sürerek, müvekkilinin bono nedeni ile davalıya borçlu olmadığının tespitini ve davalının % 20'den aşağı olmamak üzere kötüniyet tazminatına mahkum edilmesini talep etmiştir.
 
@@ -159,15 +173,19 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile
 
 ## Yargıtay 11. HD 2021/868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647379200)
+
 Davalı vekili, kambiyo senetlerinin sebepten ari olduğunu, bu çekin davalının eski kayınpederi tarafından söz verilen ve istekleri doğrultusunda boşanmanın gerçekleşmesi halinde daha sonra ödenecek bedel karşılığı verildiğini, çekte davalının sadece alonj üzerinde imzasının bulunduğunu, davalının bu çekin verilmesi nedeniyle mağdur olup dolandırıldığını, bu çek nedeniyle maddi ve manevi tazminat davaları açmadığı gibi çocuğunun velayetini de davacının oğluna bıraktığını savunarak davanın reddini istemiştir.
 
 Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kabulüne dair verilen kararın, taraf vekillerince temyiz edilmesi üzerine Yargıtay (Kapatılan) 19. Hukuk Dairesince davalı yararına bozulmasına karar verilmiştir.
 
 …
 
-Menfi tespit davalarında ispat yükü kural olarak davalı alacaklıdadır. Davalı, alacaklı olduğunu takip ve dava konusu çek ile ispat etmek istemektedir. Dava konusu takip dayanağı çek incelendiğinde, ... tarafından HGG Mühendislik Endüstriyel Sist. Kons. İmal. Montaj İnş. San. Tic. Ltd. Şti. lehine 08.02.2011 tarihinde keşide edildiği, lehtar tarafından birinci cirosu yapılarak daha sonra ..., Hacı Bayram Gül, Enha Çelik Kons. Mühendis İnşaat Mühendislik Makina İnşaat ve Turizm ve Sanayi Ticaret Ltd. Şti. ve H. Bayram Gül beyaz ciroları ile çekin arkasındaki alanın dolduğu, çeke bir alonj eklendiği ve bu alonj üzerinde yalnızca davacının cirosu ile davalının bankaya ibraz için attığı imza ve muhatap bankanın çekin karşılıksız olduğunu gösteren keşide tarihiyle aynı günde yazılmış tespit imzalarının bulunduğu anlaşılmaktadır. Davacının cirosu, çek ile alonjun birleştiği çizgiden uzakta ve sadece alonj üzerinde yer almaktadır.
+Menfi tespit davalarında ispat yükü kural olarak davalı alacaklıdadır. Davalı, alacaklı olduğunu takip ve dava konusu çek ile ispat etmek istemektedir. Dava konusu takip dayanağı çek incelendiğinde, ... tarafından HGG Mühendislik Endüstriyel Sist. Kons. İmal. Montaj İnş. San. Tic. Ltd. Şti. lehine 08.02.2011 tarihinde keşide edildiği, lehtar tarafından birinci cirosu yapılarak daha sonra ..., ..., Enha Çelik Kons. Mühendis İnşaat Mühendislik Makina İnşaat ve Turizm ve Sanayi Ticaret Ltd. Şti. ve H. ... beyaz ciroları ile çekin arkasındaki alanın dolduğu, çeke bir alonj eklendiği ve bu alonj üzerinde yalnızca davacının cirosu ile davalının bankaya ibraz için attığı imza ve muhatap bankanın çekin karşılıksız olduğunu gösteren keşide tarihiyle aynı günde yazılmış tespit imzalarının bulunduğu anlaşılmaktadır. Davacının cirosu, çek ile alonjun birleştiği çizgiden uzakta ve sadece alonj üzerinde yer almaktadır.
 
 ## Yargıtay 3. HD 2020/1261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646527400)
 
 Davacı; davalı tarafından, aleyhine başlatılan icra takibinin konusunun elektrik borcundan kaynaklandığını, borcunu ödeyip adına kayıtlı olan aboneliği kapatmak istediğini yazılı olarak beyan ettiği halde, davalının dilekçe gereğini yerine getirmediğini, aboneliği sonlandırmadığını ve borcun birikmesine sebebiyet verdiğini belirterek, borçlu olmadığının tespiti ile takibin iptaline, borç miktarının %40'ından az olmamak üzere kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -185,6 +203,8 @@ SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle hükmün HUMK'nun 428. m
 
 ## Yargıtay 19. HD 2020/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582313800)
+
 İlk Derece Mahkemesince, toplanan delillere ve bilirkişi raporuna göre davalı-birleşen dava davacısının takip ve dava konusu çeklerin avans olarak verildiğini yazılı ve kesin delil ile ispat edemediği, çek bordrosu ile ilgili itirazların süresinde sunulmadığından dikkate alınamayacağı gerekçesiyle asıl davanın kabulüne, davacının takip nedeni ile davalıya borçlu olmadığının tespitine, çekinceli olarak ödenen 50.000,00 TL'nin davalıdan alınarak davacıya verilmesine, birleşen davanın reddine karar verilmiş, hükme karşı davalı-birleşen dava davacısı vekilince istinaf kanun yoluna başvurulmuştur.
 
 Bölge Adliye Mahkemesince, asıl menfi tespit davasına konu icra takibinde davalı tarafın davacı hakkında 150.000,00 TL çek olarak verilen avansın iadesi için takip başlattığı, avans olarak verilen ve ödenen çekler karşılığı mal verilmediğini, bu nedenle karşılıksız kalan ve ödenen çek bedelleri için takip başlatıldığını savunduğu, birleşen itirazın iptali davasına konu takibin de aynı olduğu, her iki dava bakımından da ispat külfetinin çeklerin avans olarak verildiğini iddia eden davalı- birleşen dava davacısında olduğu, zira kural olarak çekin mevcut bir borcun tasfiyesine yönelik olarak verildiğinin kabulü gerektiği, somut olayda davalı-birleşen dava davacısının avans iddiasını usulüne uygun delillerle kanıtlayamadığı, her ne kadar çek çıkış bordrosunun değerlendirilmediği ileri sürülmüş ise de, davalı-birleşen dava davacısının bu belgeye karşı süresinde itirazda bulunmadığı, öte yandan davacı-birleşen dava davalısının, davalı-birleşen dava davacısının verdiği dava konusu çeklerin dava dışı bir firmanın iade edilen çekleri karşılığında verildiği şeklindeki beyanının, ispat külfetini değiştiren bir beyan olmadığı, bir başka ifade ile anılan belge üzerinde değerlendirme yapılmış
@@ -195,6 +215,8 @@ olsa dahi bu durumun ispat külfetini tersine çevirmeyeceği, kaldı ki yargıl
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı-birleşen dava davacısı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi’nin 2017/433 esas ve 2017/2196 karar sayılı ve 22.06.2017 tarihli kararının ONANMASINA …
 
 ## Yargıtay 19. HD 2019/4786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567168700)
 
 Davacı vekili, davacının 1990 yılında bir arsa işi için teminat olarak 515.000 TL'lik senedi imzalayıp davalının ağabeyi dava dışı ...'a teslim ettiğini ve arsa sorununun halledilmesinden sonra senedin teslimini istediğinde senedi kaybettiğini söyleyerek iade etmediğini, bu olaydan 24 yıl sonra davalının bu senedi takibe koyduğunu, senetlere pul yapıştırma uygulamasının 2005 yılında kaldırılmasına rağmen senette pulun mevcut olması, senedin günümüz kağıdı olmayıp eski zamanlara ait olması, yazıyla imza arasında zaman farkı bulunması, davalının ağabeyi ile davalının beyanlarının çelişkili olmasının da senedin belirtilen senet olduğunun kanıtı olduğunu ileri sürerek davalıya borçlu olmadığının tespitini ve takibin iptalini ve kötüniyet tazminatına hükmolunmasını talep etmiştir.
 
@@ -210,6 +232,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/4655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565264900)
+
 Davalı vekili, davaya konu senetlerin kambiyo niteliğinde olduğunu, senedin temel borç ilişkisinden soyutlandığını, bağımsız bir varlık kazandığını, senet altındaki imzanın davacı borçluya ait olduğunu, borçlu olmadığını kesin delil ile ispatlaması gerektiğini savunarak, davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama ve toplanan delillere göre, davalı tarafından her ne kadar senedin sebepten mücerret olduğu yargılama esnasında iddia edilmiş ise de davalı asilce gerek savcılık dosyasına sunulan beyanda, gerekse mahkeme huzurunda alınan beyanında taraflar arasında mal alış verişinden bahsedilmiş olması nedeni ile ispat yükünün kendi üzerinde kaldığı, bu nedenle davalının iddiasını ispat edemediği gerekçesiyle davanın kabulüne, davacının icra takiplerine konu edilen senetler nedeniyle borçlu olmadığına, karar tarihi itibarı ile icra dosyasına davacı tarafça yapılan 6.228,00 TL'nin de davacıya iadesine, takiplerin kötüniyetle yapıldığı anlaşıldığından asıl alacağın %20 si oranında tazminatın davalıdan alınmasına karar verilmiş, hükmün davalı vekilince temyiz edilmesi üzerine Dairemizin 2016/17766 Esas 2017/6850 Karar 11.10.2017 tarihli bozma ilamında ‘Mahkemece tefhim edilen kısa karar asliye ticaret mahkemesi sıfatı ile verilmiş olup, kısa kararın 2. maddesinde hüküm altına alınan icra takip dosyasının “...
@@ -223,6 +247,8 @@ Kural olarak menfi tespit davalarında ispat külfeti davalı alacaklıya aittir
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/3652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513753100)
 
 2004 sayılı İcra ve İflas Kanunu (İİK)'nın “Menfi tespit ve istirdat davaları” başlıklı 72/I. maddesi, “Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir.” düzenlemesini içermektedir. Madde hükmünden anlaşılacağı üzere borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispatı için menfi tespit davası açabilir ve takip konusu alacağın borçlusu olmadığının tespitini isteyebilir. Dava İİK'nın 72. maddesi gereğince açılmış menfi tespit davası olduğu ve menfi tespit davasın da, kambiyo senetine bağlı olması gibi istisnai durumlar hariç, ispat külfetinin davalıda olduğu dikkate alınarak değerlendirme yapılması gerekir. Borçlu borcun varlığını inkar ediyorsa, bu durumlarda ispat yükü davalı durumunda olmasına karşın alacaklıya düşer. Borçlu varlığını kabul ettiği borcun ödeme gibi bir nedenle düştüğünü ileri sürüyorsa, bu durumda doğal olarak ispat yükü kendisine düşecektir.
 

@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/6863 E., 2022/4540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989126800)
+
 1219 sayılı Tababet ve Şuabatı Sanatların Tarzı İcrasına Dair Kanun'un 1. maddesinde, "Türkiye Cumhuriyeti dahilinde tababet icra ve her hangi surette olursa olsun hasta tedavi edebilmek için Türkiye Darülfünunu Tıp Fakültesinden diploma sahibi olmak ve Türk bulunmak şarttır." hükmü; 3. maddesinde, "Tabip diplomasını ve fenni, cerrahi veya şuabatında ihtisas sahibi olduğuna dair işbu kanunun tarifleri dairesinde vesaiki lazimeyi haiz olmıyan hiç bir kimse hiç bir ameliyei cerrahiye icra edemez. Cerrahii sağireye ait ameliyat her tabip yapabilir." düzenlemesi, 8. maddesinde, "Türkiye'de icrayı tababet için bu Kanunda gösterilen vasıfları haiz olanlar umumi surette hastalıkları tedavi hakkını haizdirler.
 Ancak her hangi bir şubei tababette müstemirren mütehassıs olmak ve o unvanı ilan edebilmek için Türkiye Tıp Fakültesinden veya Sıhhiye Vekaletince kabul ve ilan edilecek müessesattan verilmiş ve yahut ecnebi memleketlerin maruf bir hastane veya laboratuvarından verilip Türkiye Tıp Fakültesince tasdik edilmiş bir ihtisas vesikasını haiz olmalıdır.", 29. maddesinde, “Diş tabibi, insan sağlığına ilişkin olarak, dişlerin, diş etlerinin ve bunlarla doğrudan bağlantılı olan ağız ve çene dokularının sağlığının korunması, hastalıklarının ve düzensizliklerinin teşhisi ve tedavisi ve rehabilite edilmesi ile ilgili her türlü mesleki faaliyeti icra etmeye yetkilidir.” kurallarıı getirilmiştir.
 
 ## Danıştay 8. D. 2020/4911 E., 2022/2972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815314600)
 
 Pomem Öğrencisi Olamaz.” tanı kararının Sağlık Komisyonunda görevli doktor tarafından incelendiği, inceleme sonucu; davacıya ait İstanbul Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesinin …sayılı sağlık kurulu raporunun aynı hastaneye iadesiyle Ankara Atatürk Eğitim ve Araştırma Hastanesinin … sayılı sağlık kurulu raporunda yazan “Sağ Hidronefroz Grade 3, Sağ Proksimal Üreter Genişliği” tanısının da teşhis hanesine eklenmesinin istenildiği, iade dönüşü gelen gelen raporda herhangi bir değişiklik yanılmadığı, "Grade 3 Hidronefroz" tanısının İstanbul Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesinden düzenlenen tek hekim imzalı reçete kağıdına yazıldığının görüldüğü, bu defa davacının "Sağ Grade 3 Hidronefroz" tanısı yönünden Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesine sevkiyle Emniyet Teşkilatı Sağlık Şartları Yönetmeliği EK-3-V-A’ya gore POMEM öğrencisi olup olamayacağına dair sağlık kurulu raporu aldırılmasının istenildiği, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesinin …
 
@@ -51,6 +55,8 @@ sayılı Sağlık Kurulu Raporunda; "04.08.2003 tarihli Emniyet teşkilatı Sağ
 
 ## Danıştay 10. D. 2019/5446 E., 2022/2711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856720900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu olayda hizmet kusuru bulunup bulunmadığının açıklığa kavuşturulması amacıyla bilirkişiliğine başvurulan Adli Tıp Kurumu 1.
 
 …
@@ -62,6 +68,8 @@ Karar veren Danıştay Onuncu Dairesince, uyuşmazlığa konu sağlık hizmetini
 Anılan kararın, İdare Mahkemesi kararının, manevi tazminat isteminin kısmen kabulüne, kısmen reddine yönelik kısmına karşı yapılan istinaf başvurularının reddine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 8. D. 2020/4333 E., 2022/1872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788543000)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -76,9 +84,13 @@ Davacının temyiz isteminin kabulü ile ...Bölge İdare Mahkemesi .... İdari 
 
 ## Danıştay 10. D. 2022/449 E., 2022/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803853000)
+
 Bu durumda, davacı tarafından, sağ ayağında ağrı şikayeti ile başvurduğu Hacettepe Üniversitesi Hastanesinde yapılan tedavisi esnasında sağlık hizmetinin kusurlu işletilmesi nedeniyle sağ bacağının kesildiği, sol bacağında hasar oluştuğu, 13/09/2017 tarihli Engelli Sağlık Kurulu Raporuna göre %99 malul kaldığı, olayda hizmet kusuru bulunduğu ileri sürülerek, şimdilik 1.000,00 TL maddi ve 100.000,00 TL manevi olmak üzere toplam 101.000,00 TL tazminatın ödenmesine karar verilmesi istemiyle açılan davada, dava konusu miktarın temyiz sınırının altında kaldığı ve davanın 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığı anlaşıldığından, ... Bölge İdare Mahkemesince davacının istinaf başvurusunun reddi yolunda verilen karar kesin olup, temyizen incelenmesine hukuki olanak bulunmamaktadır.
 
 ## Danıştay 10. D. 2019/6901 E., 2022/854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819876000)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -94,6 +106,8 @@ Buna göre İdare Mahkemesince, iş bu bozma kararı üzerine emekli olan ve ola
 
 ## Danıştay 10. D. 2019/6805 E., 2021/5432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731359900)
+
 İSTEMLERİN_KONUSU : Davacı tarafından; 11/07/2013 tarihinde Haydarpaşa Numune Eğitim ve Araştırma Hastanesi'nde gerçekleştirilen kornea nakli ameliyatında davalı idare ajanının hatalı işlemi nedeniyle sağ gözünün tamamen göremez hale geldiği iddiasıyla zararlarına karşılık 10.000,00 TL maddi ve 150.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda, ... İdare Mahkemesince davanın reddi yolunda verilen ... tarih ve E:..., K:... sayılı kararın davacı tarafından esas yönünde, davalı idarece vekalet ücreti yönünden temyizen incelenerek bozulması istenilmektedir.
 
 TEMYİZ_EDENLERİN_İDDİALARI : Davacı tarafından, Adli Tıp Kurumu raporunun, meydana gelen zararın komplikasyon olarak açıklanması nedeniyle, denetime elverişli olmadığı ve üniversite hastanelerinden rapor alınarak karar verilmesi gerektiği; davalı idare tarafından, maddi tazminat isteminin reddi yönünden nispi vekalet ücretine, manevi tazminat isteminin reddi yönünden ise maktu vekalet ücretine hükmedilmesi gerekirken, tek bir maktu vekalet ücretine hükmedilmesinin hukuka aykırı olduğu ileri sürülmektedir.
@@ -103,6 +117,8 @@ TEMYİZ_EDENLERİN_İDDİALARI : Davacı tarafından, Adli Tıp Kurumu raporunun
 Davanın reddi yolundaki ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı temyize konu kararının ONANMASINA …
 
 ## Danıştay 10. D. 2019/6632 E., 2021/4892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791686600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu ...
 
@@ -134,6 +150,8 @@ c) Reddedilen maddi tazminat miktarı üzerinden davalı idare lehine nispi veka
 
 ## Danıştay 10. D. 2019/6597 E., 2021/4553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719322400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; olayla ilgili olarak Adli Tıp Kurumu 2. İhtisas Kurulunca düzenlenen raporda; tüm bulgular bir bütün olarak değerlendirildiğinde, yapılan enjeksiyon işlemi nedeniyle ilgili hekim ve sağlık personeline atfı kabil bir kusur saptanmadığı yönünde görüş bildirildiğinden davalı idarenin tazminat sorumluluğu bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -148,6 +166,8 @@ Davanın reddi yolundaki temyize konu … İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 10. D. 2021/1360 E., 2021/4223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793185000)
+
 Davalı idare yanında müdahillerden ... tarafından, usul yönünden, davanın süresi içerisinde açılmadığı, davacıların miktar artırıma konu tazminat tutarına miktar artırım tarihinden itibaren faiz işletilmesi talebinde bulunduğu, bu tazminata miktar artırım dilekçesinin davalı idareye tebliğ edildiği tarihten itibaren faiz işletilmesi gerekirken dava tarihinden itibaren faiz işletilerek taleple bağlılık ilkesine aykırı karar verildiği, adli yargıdaki dava dilekçesine konu tazminat tutarı için adli yargıda davanın açıldığı tarihten itibaren faiz işletilebileceği; esas yönünden ise, dava konusu olayda davalı idareye kusur atfedilip atfedilemeyeceği ve kusur oranı belirlenmeden karar verildiği, nitekim Adli Tıp Kurumu raporunda, zamanında tanı konularak uygun tedavi yapılması halinde de küçükte yürüme sekeli kalabileceğinin belirtildiği, küçük ...'nin hastaneye kabul edildiği ilk günden itibaren septik artrit ihtimali göz önünde bulundurularak uygun dozda geniş spektrumlu antibiyotik tedavisi başladığı, MR çekilmesi konusunda ailenin ikna edilmesinden sonra tanının netleşebildiği, ailenin isteği üzerine tedaviye devam edilen Hacettepe Üniversitesi Tıp Fakültesi Hastanesinde etiyolojik
 açıdan araştırmalar yapıldığı ve bir hafta sonra kalçada subluksasyon görülmesi üzerine ortopedi bölümü tarafından ameliyata alındığı, hastadaki bulguların, romatolojik hastalıklar, lösemi, tüberküloz, parvovirüs enfeksiyonu gibi pek çok hastalıkta da olabildiği, muayene, laboratuvar, MR ve ameliyat bulgularının septik artrit ile çok karıştığı, Adli Tıp Kurumu raporunda antibiyotik tedavisinin hastalığın seyrine etkisinin açıklanmadığı, hangi hekimin hangi oranda kusuru olduğunun belirtilmediği, ailenin de teşhisin konulmasında kusurlu olduğunun dikkate alınmadığı, bu hususlarda ve raporlar arasındaki çelişkinin giderilmesi amacıyla Adli Tıp Üst Kurulundan rapor alınması gerektiği, eksik rapor doğrultusunda hüküm kurulduğu, hesaplamaya esas alınan engel oranına yönelik raporun tebliğ edilmediği, dava konusu septik artritin tek taraflı olduğu, sağlık kurulu raporundaki bilateral kalça koksartroz tanısının başka hastalıklarından kaynaklandığı, hesap bilirkişisi raporunda fahiş ve somut olaya uymayan hesaplama yapıldığı, küçüğün 18 yaşında çalışmaya başlayacağı öngörülerek hesap yapılması gerektiği, dava konusu sekelin küçüğün askerlik yapmasına engel olup olmadığının tespit edilmesi,
 bu hususta rapor alınmaması durumunda da askerlikte geçecek sürenin tazminat hesabından indirilmesi gerektiği, davacılar tarafından toplam 6.090,11 TL tedavi masrafı yapıldığı halde hesap hatası nedeniyle fazla hesaplandığı, pasif dönem hesabının yanlış yapıldığı, davanın her bir doktorun tıbbi kötü muameleye ilişkin zorunlu mali sigorta sözleşmesi imzalanan sigorta şirketine ihbar edilmesi gerektiği, davalı idare ve müdahil doktora atfedilebilecek herhangi bir kusur bulunmadığı, Hacettepe Üniversitesi Tıp Fakültesi Hastanesindeki teşhis, tedavi ve ameliyata rağmen hastalığın devam ettiği, ilgililer hakkında başlatılan ceza soruşturması neticesinde verilen kovuşturmaya yer olmadığı kararının kesinleştiği, davacılar lehine hükmedilen manevi tazminat tutarının fahiş olduğu ileri sürülmektedir.
@@ -159,6 +179,8 @@ TARAFLARIN_SAVUNMALARI : Davacılar tarafından, davanın reddi yolundaki öncek
 Davalı idare ve davalı yanında müdahillerin maddi tazminata yönelik temyiz istemlerinin kısmen kabulüne, kısmen reddine, temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, davacıların maddi tazminat istemlerinin kısmen kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6503 E., 2021/3614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687750200)
 
 Davalı yanında müdahil tarafından, bozma kararı üzerine alınan Adli Tıp Kurumu raporuyla müdahile ve dolayısıyla davalı idareye atfedilecek hiçbir kusur bulunmadığının anlaşıldığı savunulmuş olup, davacı tarafından savunma verilmemiştir.
 
@@ -174,6 +196,8 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 10. D. 2019/10177 E., 2021/2961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683030200)
+
 Davalı idare tarafından, davaya konu tedavi ile ilgili öğretim üyesi, uzman ve personelin kusur, ihmal veya hatasının bulunmadığı, olaya yönelik soruşturma kapsamında alınan bilirkişi raporunda da bu yönde görüş bildirildiği, meni muhakeme kararının onanarak kesinleştiği, dosyadaki Adli Tıp Kurumu raporunda da tıbbi hatanın varlığı konusunda kesin ve net bir kanaate yer verilmediği, kesin olmayan ihtimallere dayalı olarak kanaat bildirildiği, davacıların temyiz istemlerinin reddi gerektiği savunulmaktadır.
 
 …
@@ -187,6 +211,8 @@ Davalı idare tarafından, davaya konu tedavi ile ilgili öğretim üyesi, uzman
 Temyize konu … Bölge İdare Mahkemesi … İdare Dava Dairesinin … tarih ve E:…, K:…. sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2019/9442 E., 2021/2716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683532900)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -204,6 +230,8 @@ Davanın reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapıla
 
 ## Danıştay 10. D. 2019/6999 E., 2021/2673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687256600)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -217,6 +245,8 @@ verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınc
 Davanın reddine ilişkin, ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının 2577 sayılı Kanun'un 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 10. D. 2019/7054 E., 2020/7090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674640100)
 
 Davacı tarafından; 1262 sayılı Kanun'da ilaçların sadece eczanelerde satılabildiği, beşeri tıbbi ürünlerin dış ambalajında “Beklenmeyen bir etki görüldüğünde doktorunuza başvurunuz.” uyarısının yer almasının eczacıların ve eczacılık hizmetinin yok sayılmasına, eczanelerin ilaç satışı yapan sıradan dükkanlar olarak kabul edilmesine neden olduğu; 6197 sayılı Kanun'da ilacın farmakolojik etkisinin devamlılığı, emniyeti, etkinliği ve ilaç kullanımında çıkan sorunların bildiriminin yapılmasına ilişkin faaliyetleri yürüten sağlık hizmetinin eczacılık olarak tanımlandığı, bir ilacın nasıl kullanılacağı gibi hususların eczacı tarafından tüketiciye sunulması gerektiği; dava konusu düzenlemenin anılan Yönetmeliğin 8. maddesinin birinci fıkrasının (e) bendinde yer alan hükümle çeliştiği, kullanma talimatında doktora veya eczacıya başvurulması gerektiği yazarken dış ambalajda eczacıya yer verilmemesinin çelişki yarattığı;
 İlaç Güvenliliği Hakkında Yönetmelik ile ilaçların güvenli bir şekilde kullanımlarının sağlanması amacıyla advers reaksiyonların ve yarar/risk dengelerinin sistematik bir şekilde izlenmesi amacıyla düzenlemeler yapıldığı, bu Yönetmelikte de ruhsat sahibinin en az bir kişiyi farmakovijilans yetkilisi olarak istihdam edeceği, bu kişinin hekim ya da eczacı olacağı, dolayısıyla paralel düzenlemelerde eczacıya yer verildiği, söz konusu ifadede eczacıların belirtilmemesinin kamu sağlığına zarar vereceği ileri sürülerek dava konusu düzenlemenin iptali istenilmektedir.
@@ -235,6 +265,8 @@ Yine aynı Kanun'un 12. maddesinde, “Müstahzarların dış ambalaj kısımlar
 
 ## Danıştay 10. D. 2019/6503 E., 2020/5269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661915000)
+
 Davacı tarafından, doğuştan meningomyelosel hastası olan oğlu ...'in davalı idarelere ait hastanelerdeki teşhis, tedavi ve takiplerinde tıp kurallarına uygun davranılmayarak ölümüne sebebiyet verilmesinde davalı idarelerin hizmet kusurunun bulunduğu ileri sürülerek 100.000,00 TL manevi tazminatın 22/08/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle bakılan dava açılmıştır.
 
 …
@@ -246,6 +278,8 @@ Bakılmakta olan davada verilecek kararın adil ve tatminkar olabilmesi için m�
 Davanın reddine ilişkin temyize konu .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2017/1846 E., 2020/4821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642732200)
 
 1219 sayılı Tababet ve Şuabatı Sanatlarının Tarz-ı İcrasına Dair Kanunun 1. maddesinde; Türkiye Cumhuriyeti dahilinde tababet icra ve her hangi suretle olursa olsun hasta tedavi edebilmek için tıp fakültesinden diploma sahibi olmak şarttır, düzenlemesi bulunmaktadır.
 

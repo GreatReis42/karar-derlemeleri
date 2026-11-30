@@ -22,9 +22,11 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043522200)
+
 Davalı vekilleri cevap dilekçelerinde davanın reddini savunmuşlardır.
 
-İlk derece mahkemesince; açılan davanın kısmen kabul kısmen reddi ile, davacı tarafın maddi tazminat talebinin kabulü ile 14.324,68 TL geçici iş göremezlik tazminatının ve 72.530,92 TL kalıcı iş göremezlik tazminatının davalılar Yasin Acar ve ... yönünden kaza tarihi olan 05/01/2017 tarihinden, davalı Güvence Hesabı yönünden dava tarihi olan 15/06/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine, davacıların manevi tazminat talebinin kısmen kabulü ile 30.000 TL manevi tazminatın kaza tarihi 05/01/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ...ve ...'dan müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
+İlk derece mahkemesince; açılan davanın kısmen kabul kısmen reddi ile, davacı tarafın maddi tazminat talebinin kabulü ile 14.324,68 TL geçici iş göremezlik tazminatının ve 72.530,92 TL kalıcı iş göremezlik tazminatının davalılar ... ve ... yönünden kaza tarihi olan 05/01/2017 tarihinden, davalı Güvence Hesabı yönünden dava tarihi olan 15/06/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine, davacıların manevi tazminat talebinin kısmen kabulü ile 30.000 TL manevi tazminatın kaza tarihi 05/01/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ...ve ...'dan müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 Davacı vekili istinaf başvuru dilekçesinde özetle; Anayasa Mahkemesince verilen iptal kararı uyarınca maddi tazminat hesaplamasının Çalışma ve Meslekte Kazanma Gücü Kaybı Oranları Tespit İşlemleri Yönetmeliği hükümlerine göre alınan maluliyet raporu nazara alınarak yapılması gerektiğini, Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre tespit edilen %3 maluliyet oranı esas alınarak hüküm kurulmasının hukuka aykırı olduğunu, hükmedilen manevi tazminat miktarının oldukça düşük olduğunu belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.
 
@@ -39,9 +41,11 @@ Davacı vekillinin talebi doğrultusunda İlk Derece Mahkemesince tazminatın be
 
 …
 
-Davacı vekilinin, davalılar Yasin Acar ile ... vekilinin ve davalı Güvence Hesabı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
+Davacı vekilinin, davalılar ... ile ... vekilinin ve davalı Güvence Hesabı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/1631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946772200)
 
 Kaza tespit tutanağında her iki sürücüye de kusur izafe edilmiştir. aynı olay nedeniyle ceza yargılamasının yapıldığı dava dosyasında yerinde keşif yapılmak sureti ile makine mühendisi bilirkişiden alınan kusur raporunda davalı sürücü asli kusurlu, davacı sürücü tali kusurlu bulunmuştur. Ceza Mahkemesince bu kusur raporu esas alınarak davalı sürücü hakkında mahkumiyet kararı verilmiştir. Ceza Mahkemesi dosyası verileri dosyaya alınmak sureti ile İlk Derece Mahkemesince ATK Trafik İhtisas Dairesinden alınan kusur raporunda ise davalı sürücü asli ve %80 oranında, davacı sürücü tali ve %20 oranında kusurlu bulunmuştur.Mahkemece alınan kusur raporu ile ceza yargılaması sırasında alınan kusur raporlarının birbiriyle örtüştüğü, kaza tespit tutanağı ve olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir.
 İlk Derece Mahkemesince hükme esas alınan maluliyet raporunun dosya kapsamı ve davacının kaza nedeniyle düzenlenen tüm tıbbi belgeleri de incelenerek maluliyet oranının tespiti açısından kaza ile yaralanma arasındaki illiyet bağı da açıklanarak kaza tarihi itibari ile yürürlükte bulunan Yönetmelik hükümlerine uygun şekilde düzenlenmiş olmasına göre bu yöne değinen istinaf itirazı yerinde değildir. Aktüerya bilirkişisinden bir kök rapor ve 5 tane de ek rapor alınmıştır. Ek rapordan sonra bu rapordaki verilere göre ıslah dilekçesi verilmiştir. Ancak bu raporda SGK tarafından yapılan ödemeler düşülmemiştir. Kök rapor ve 1.2.3. ek raporlar PMF 1931 yaşam tablosuna göre yapılmış olup bu hesaplama yöntemine tarafların itirazı olmadığından tüm taraflar yönünden usulü kazanılmış hak oluşmuştur. Davacılar vekilinin bu yöndeki istinafı yerindedir.
@@ -55,6 +59,8 @@ O halde Mahkemece yapılması gereken, SGK' dan davacılara yapmış olduğu öd
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekili ile davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2023/1336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933719100)
 
 Davalı vekili cevap dilekçesinde özetle; davalı şirket hakkında haksız ve hukuka aykırı olarak açılan davanın öncelikle aktif husumet ehliyeti yokluğu bakımından reddine, davalı şirket aleyhine açılan haksız ve hukuka aykırı davanın zamanaşımı ve esas bakımından reddine karar verilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ KTK'nın 109-(2) maddesindeki uzamış ceza davası zamanaşımı süresinin uyg
 
 ## Bursa BAM 13. HD 2023/1229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200861100)
+
 Davacı vekili dilekçesinde, 27/03/2008 tarihinde meydana gelen ..........plakalı ve .............. plakalı araçların karıştığı trafik kazasında davacı .............'nın yaralandığını, kazada ............... plakalı araç sürücüsünün tam kusurlu bulunduğunu, bununla ilgili ceza soruşturmasının ............... Asliye Ceza Mahkemesinin .../... Esas sayılı dosyası ile karara bağlandığını, davalı ...........
 
 …
@@ -85,13 +93,15 @@ Mahkemece, maddi tazminat davasının kabulü ile 247.499,23 TL maluliyet tazmin
 
 …
 
-Somut olayda, davalı ............. , 77 DK 335 plakalı ambulansın ambulans eksikliği olduğundan bahisle dava dışı................... AŞ 'ye kullanmaları amacıyla verildiği dolayısıyla işleten sıfatının dava dışı şirkette olduğu, davalı .................'nin sorumluluğunun bulunmadığı iddiasındadır. Araç üzerindeki eylemsel egemenliğin,kesin biçimde dava dışı şirkete geçtiğinin ortaya konulması gerekmekte olup (Yargıtay HGK 2013/17-2197 E- 2015/1302 K sayılı ilam) , bu eylemsel egemenliğin geçişini ispata yarar bilgi ve belge sunulmamış olmakla, davalı ............işleten sıfatıyla sorumlu tutulmasında isabetsizlik bulunmamaktadır. Davalı .............. vekilinin bu yöndeki istinaf sebebi yerinde değildir.
+Somut olayda, davalı ............. , ... plakalı ambulansın ambulans eksikliği olduğundan bahisle dava dışı................... AŞ 'ye kullanmaları amacıyla verildiği dolayısıyla işleten sıfatının dava dışı şirkette olduğu, davalı .................'nin sorumluluğunun bulunmadığı iddiasındadır. Araç üzerindeki eylemsel egemenliğin,kesin biçimde dava dışı şirkete geçtiğinin ortaya konulması gerekmekte olup (Yargıtay HGK 2013/17-2197 E- 2015/1302 K sayılı ilam) , bu eylemsel egemenliğin geçişini ispata yarar bilgi ve belge sunulmamış olmakla, davalı ............işleten sıfatıyla sorumlu tutulmasında isabetsizlik bulunmamaktadır. Davalı .............. vekilinin bu yöndeki istinaf sebebi yerinde değildir.
 
-......... Asliye Ceza Mahkemesi .../....E-.../... K sayılı dosyasında, davalı ............. adına kayıtlı, diğer davalı ..................tarafından sigortalanan 77 DK 335 plakalı araç sürücüsü dava dışı Şevki Berk hakkında, 5237 sayılı TCK 85/1 maddesine aykırı eylem nedeniyle cezalandırıldığı, temyiz başvurusu üzerine, Yargıtay 12 CD 2012/3915 E-2012/25572 K sayılı ilamı ile hükmün onandığı (sanık hakkında eksik ceza tayini temyiz konusu edilmemekle bozma sebebi yapılmayarak) , hükme esas alınan bilirkişi raporu ve ATK Trafik İhtisas Dairesi raporunda dava dışı sürücünün tam kusurlu olarak değerlendirildiği, davalılar ceza davasında taraf değil ise de, yapılan incelemede dava dışı sürücünün tam kusurlu olduğu açık olmakla davalı ............... vekilinin kusura yönelik istinaf sebebi yerinde değildir.
+......... Asliye Ceza Mahkemesi .../....E-.../... K sayılı dosyasında, davalı ............. adına kayıtlı, diğer davalı ..................tarafından sigortalanan ... plakalı araç sürücüsü dava dışı ... hakkında, 5237 sayılı TCK 85/1 maddesine aykırı eylem nedeniyle cezalandırıldığı, temyiz başvurusu üzerine, Yargıtay 12 CD 2012/3915 E-2012/25572 K sayılı ilamı ile hükmün onandığı (sanık hakkında eksik ceza tayini temyiz konusu edilmemekle bozma sebebi yapılmayarak) , hükme esas alınan bilirkişi raporu ve ATK Trafik İhtisas Dairesi raporunda dava dışı sürücünün tam kusurlu olarak değerlendirildiği, davalılar ceza davasında taraf değil ise de, yapılan incelemede dava dışı sürücünün tam kusurlu olduğu açık olmakla davalı ............... vekilinin kusura yönelik istinaf sebebi yerinde değildir.
 
 Maluliyete ilişkin alınacak raporlar 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01/09/2013 tarihi ile 01/06/2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmeliği, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması ve Özürlülere verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20/02/2019 tarihinden sonrada Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir (Yargıtay 4 HD 2021/6772 E- 2021/9565 K sayılı ilam).
 
 ## İzmir BAM 11. HD 2023/892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904996800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, ... aleyhine açılan dava tefrik edilerek mahkemenin 2017/1392 Esasına kaydedildiği ve bu esas üzerinden yapılan yargılamda hizmet kusuru sebebiyle yargı yolu idari yargı yolu olduğundan davanın usulden reddine karar verildiği, ... yönünden davadan feragat edildiği, kaza nedeniyle davacının oranı olay tarihindeki yaşına göre % 68 rapor tarihindeki yaşına göre % 69 oranında sürekli 6 ay süre ilegeçici iş gücü kaybına uğradığı, kazanın oluşumunda davacının % 60 oranında asli davalı sürücüsü ...'ın ile yolun yapımından ve bakımından sorumlu ...'nün % 20 oranında ayrı ayrı tali kusurlu olduğu, davacının yaralanması sebebiyle ve sigortalı araç sürücüsünün % 20 kusuruna göre 1.624,99-TL geçici iş gücü kaybı 87.589,38-TL kalıcı iş gücü kaybı 1.662,82-TL bakıcı gideri 4.100,00-TL sağlık gideri zararının oluştuğu, davacı lehine 35.000,00-TL manevi tazminatın takdir edilmesi gerektiği, belirtilerek; davanın davalı ... yönünden feragat nedeniyle reddine, diğer davalılar yönünden kısmen kabulüne fazlaya ilişkin talebin reddine, karar verilmiştir.
 
@@ -110,6 +120,8 @@ Tıp Fakültesi Adli Tıp ADB Başkanlığı'ndan kurul halinde düzenlenecek a�
 
 ## Erzurum BAM 3. HD 2023/566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888553600)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu trafik kazası anılan zamanaşımı süreleri geçtikten çok sonra açıldığını, zamanaşımı itirazı doğrultusunda davanın reddine karar verilmesini, yeni düzenlemeye göre zarar görenlerin doğrudan dava açma hakkının ortadan kaldırıldığını, dava öncesinde sigorta kuruluşuna başvuru zorunluluğunun getirildiğini, kabul anlamına gelmemek üzere müvekkilinin dava konusu trafik kazası bakımından olası sorumluluğu, 01/06/2015 tarihinde yapılan değişiklik ile yeniden düzenlenen zorunlu mali mesuliyet sigortası genel şartları uyarınca belirlenmesi gerektiğini, müvekkilinini poliçe teminat limiti ile sınırlı olmak üzere tazminat etmekle mükellef olduğunu, bu nedenlerle dava şartı yerine getirilmediğinden haksız ve hukuka aykırı işbu davanın reddine, aleyhe hüküm kurulacak olması halinde SGK tarafından yapılan ödemelerin müvekkilinin sorumluluğundan tenziline, davanın ikame edilmesine sebep olunmadığından harç, yargılama giderleri ve vekalet ücretinin dava tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -121,6 +133,8 @@ Ceza Mahkemesi'nin hükmün açıklanmasının geri bırakılması dışında ke
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882230500)
 
 Davacı, dava dilekçesinde 11.04.2012 tarihinde yolcu olarak bulunduğu davalılardan ... Sigorta Aracılık İşlemlerine Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı, ...’a ait ...’ın sevk ve idaresindeki ... plakalı araca ...’e ait ...’in sevk ve idaresindeki ... Şti 'ne kasko sigorta poliçesi, ...’a zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın çarpması sonucu sağ kolunda pekçok kırık oluştuğunu, halen 11 adet vida bulunduğunu, kaza tarihinde özel bir şirkette hizmet sözleşmesi ile çalışırken 18.09.2020 tarihinde işten ayrıldığını, davalı ... hakkındaki Ankara 4.
 
@@ -138,6 +152,8 @@ Somut olayda gerek ceza dosyasında gerekse eldeki davada alınan kusur raporlar
 
 ## İzmir BAM 11. HD 2023/15 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847127500)
+
 Davalı ... vekili, davacının KTK'nın m.98'e göre öncelikle sigorta şirketine başvurarak dava açması gerektiğini, davanın dava şartı yokluğu nedeniyle usulden reddi gerektiğini, kazanın meydana gelmesinde müvekkilinin kusursuz olduğunu, beton pompa aracının müvekkilinin sevk ve idaresinde bulunmasına rağmen eski model olması nedeniyle kullanmak istemediğini ancak kullanmak zorunda bırakıldığını, dik rampadan aşağıya doğru kontrollü bir şekilde inmekte iken fren şişmesi nedeniyle aracın freninin tutmadığını ve kazanın meydana geldiğini, ceza dosyasında alınan raporu kabul etmediklerini, SGK tarafından ödenecek tedavi giderlerinin müvekkilinden istenemeyeceğini, zararı görenin zararının ve zarar verenin kusurunun ispatlanması gerektiğini, talep edilen manevi tazminatın fahiş olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -145,6 +161,8 @@ Davalı ... vekili, davacının KTK'nın m.98'e göre öncelikle sigorta şirket
 Adli Tıp Kurumu Trafik İhtisas Dairesi'nce düzenlenen 29.05.2018 tarihli raporda davalı sürücü ...'in sevk ve idaresindeki kamyon ile meskun mahalde gündüz vakti seyri sırasında gerekli dikkat ve özeni yola verip, bahse konu kaza mahalli dik eğimli yol bölümüne geldiği sırada, idaresindeki aracın manevra kabiliyeti ve mahal şartlarını da dikkate alarak hızını yeterince azaltması ve mahal şartlarına uydurması gerekirken, bu hususlara riayet etmeyip kontrolsüzce seyri sırasında sevk ve idare hatası sebebiyle direksiyon hakimiyetini kaybetmesi sonucu aynı yönde seyreden otobüsün sol arka yan kısımlarına çarpması sonucu gerçekleşen kazada %100 oranında asli kusurlu olduğu, dava dışı otobüs sürücüsü ...'nin ve otobüste yolcu olarak bulunan davacının kusurlarının bulunmadığı tespit edilmiştir. Belirlenen kusur oranlarının kaza tespit tutanağı ve ceza dosyası kapsamında alınan kusur raporu ile uyumlu olduğu, dosya kapsamında kusur oranlarının tespit edilenden farklı olduğuna dair bir delilin bulunmadığı anlaşılmakla, davalı ... vekilinin kusur oranlarına ilişkin istinaf sebebi yerinde görülmemiştir.
 
 ## Ankara BAM 26. HD 2022/819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746801100)
 
 Davalı ... vekili cevap dilekçesinde; davacının ışıklı kavşakta kendisine kırmızı ışık yanarken geçtiğini, müvekkilinin yeşil ışık kendisine yanarken geçtiğini, bu halde davacının %100 kusurlu olduğunu savunarak, davanın reddini istemiştir.
 
@@ -171,6 +189,8 @@ Davacı, davalı ... Genel Müdürlüğü ve davalı ... vekillerinin İstinaf b
 
 ## Ankara BAM 35. HD 2022/552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845668500)
+
 Davacı vekili dava dilekçesinde; 02.04.2016 tarihinde davacının sevk ve idaresindeki aracı ile seyir halinde olduğu sırada, kavşağa kontrolsüz giren davalı sürücü ... idaresindeki araç ile çarpışması sonucu trafik kazası meydana geldiğini, bu trafik kazası nedeniyle davacının ağır şekilde yaralandığını, Ankara 8.
 
 …
@@ -187,6 +207,8 @@ Somut olayda kaza tespit tutanağı uyarınca, 02.04.2016 günü sürücü ...�
 Asliye Ceza Mahkemesi’nin 2016/529 Esas nolu dosyasında yapılan yargılama neticesi sanık ...'ın subut bulan müşteki ... ve müşteki sanık ...'in basit tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte bilinçli taksirle yaralanmasına neden olmak suçundan cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği kararın kesinleştiği, anılan ceza dosyasında hükme esas alınan kusur raporu uyarınca da kazanın meydana gelmesinde sanık sürücü ...’ın asli, sanık sürücü ... ...’in tali kusurlu olduğunun belirlendiği, Hacettepe Üniversitesi ATK'ndan alınan rapor uyarınca kaza neticesi davacının nazal kemik kırığı sol ayak kırığı ve ruhsal bozukluğa bağlı sürekli iş göremezlikten kaynaklı maluliyet oranının %39, geçici iş göremezlik süresinin ise 9 ay olduğunun belirlendiği, mahkemece anılan raporların hükme esas alınmasıyla yazılı şekilde karar verildiği anlaşılmıştır.
 
 ## Konya BAM 6. HD 2022/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782638000)
 
 Olayla ilgili Menderes ... Asliye Ceza Mahkemesi'nin ... E.-... K. Sayılı dosyası ile yapılan yargılamada alınan İstanbul Adli Tıp Kurumu Başkanlığı 2.İhtisas Kurulu'nun 28/01/2015 tarihli raporunda;
 "Katılan mağdur ...'ın sanık tarafından 07/08/2011 tarihinde koter kullanılarak sünnet edildiği,sünnet esnasında kullanılan kotere bağlık peniste yanık oluştuğu,oluşan bu yanık nedeniyle peniste dolaşım bozukluğu ve sonunda da nekroz oluştuğu,katılan mağdurda kotere bağlı peniste yanık ve sonrasında oluşan nekroz nedeniyle penis rekonstrüksiyonu ameliyatı yapıldığının tıbbi belgelerde kayıtlı olduğu,sünnetin monopolar koter ile yapıldığının anlaşıldı,uçlarda monopolar koter uygulamanın sakıncalarının cerrahi biliminde bilinen bir durum olduğu,sünnette de bu tür koter kullanımının önerilmediği,penis kaybı ile sonuçlanan sünnet işleminde monopolar kullanılmasının tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olmadığına oy birliği ile karar verildiği", ceza dosyasına sunulan Yüksek Sağlık Şurası'nın 09/10/2014 tarih ... nolu kararında, "... uçlarda kullanıldığı zaman oluşacak doku hasarının derinşiği ve genişliği öngörülemeyeceğinden kullanımı önerilmeyen monopolar koteri sünnet işlemeninde kullanarak yaralanmaya neden olduğundan Dr....'nın kusurlu olduğuna şuramızca oy birliği ile karar verildiği", ceza mahkemesince yapılan yargılama sonucu sanık ...'nın katılana yönelik

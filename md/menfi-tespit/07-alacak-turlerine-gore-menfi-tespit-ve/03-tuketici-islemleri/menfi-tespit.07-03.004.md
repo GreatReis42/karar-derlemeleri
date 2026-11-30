@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035430400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/1089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025372500)
+
 Davacı vekili; müvekkilinin davalı şirketin mesken abonesi olduğunu, sayacının R, S ve T fazlarına ait akım ve ölçüm uçları üzerinde müdahale izleri görülmesi nedeniyle müvekkili hakkında 04.02.2015 tarihli tutanağın düzenlendiğini, sonrasında müvekkili hakkında 01.12.2010-12.07.2014 tarihleri arasındaki dönem için 8.023,80 TL kaçak ve 9.110,30 TL kaçak ek tahakkuku olmak üzere toplam 17.134,10 TL borç tahakkuk ettirildiğini ancak, müvekkilinin kaçak elektrik kullanmadığını ileri sürerek; yansıtılan borçtan sorumlu olmadığının tespitini talep etmiş, yargılama esnasında müvekkilinin ödeme yapmış olması sebebi ile davaya istirdat davası olarak devam edilmesini istemiştir.
 
 …
@@ -58,6 +62,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/1054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026531600)
+
 Davalı ...Ş. vekili; Asliye Ticaret Mahkemesinin görevli olduğunu, nisbi harcın yatırılması gerektiğini, 6 adet senedin davalılardan Neo Yapı A.Ş.nin kredi borcuna mahsup edilmek üzere temlik cirosu ile devralındığını, üçüncü kişi konumunda olup iyi niyetli olduklarını, senetlerin tahsil edilmediğini savunarak, davanın reddi ile kötüniyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -70,6 +76,8 @@ Kararı temyiz eden davacı ve davalı ...Ş. yönünden Bölge Adliye Mahkemesi
 
 ## Yargıtay 3. HD 2024/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011164800)
+
 Davacı birleşen dava davalısı vekili, asıl dosyada, davacı ile aralarında araç alım satım ilişkisinin olduğunu, araç bedelinin 420.000,00 TL olarak kararlaştırıldığını, bedelin 89.250,00 TL’sinin dava dışı finansman şirketinden kredi temin edilerek ödendiğini, bakiye 240.000,00 TL için ise taraflar arasında rehin sözleşmesi yapılarak teminat altına alındığını, davalının borcunu ödememesi üzerine alacağın tahsili amacıyla başlatılan rehnin paraya çevrilmesi yoluyla takibe haksız itiraz edildiğini ileri sürerek vaki itirazın iptaline karar verilmesini istemiştir.
 
 …
@@ -80,6 +88,8 @@ yönünden yapılan değerlendirmede; yukarıda açıklanan nedenlerle davalın�
 Müdürlüğünün 2014/6843 sayılı kambiyo senetlerine özgü takibe konu senedin belirtilen düzenlemeye aykırı olarak emre yazılı olarak düzenlenmiş olması nedeniyle takibe konu senedin davacı tüketici yönünden geçersiz olduğu, bu senede dayanarak tüketiciye karşı kambiyo senetlerine özgü takip yapılamayacağı, bu gerekçe ile de davacının Mersin 3. icra Müdürlüğünün 2014/6843 sayılı dosya nedeniyle borçlu olmadığının sabit olduğu” gerekçesiyle asıl davanın reddine, karşı davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 3. HD 2024/854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026826600)
 
 Mahkemece verilen karar ile dosyanın yetkili mahkemeye gönderilmesi için yasal süre içerisinde talepte bulunulmaması üzerine davanın açılmamış sayılmasına dair verilen ek kararın davacı asıl tarafından istinaf edilmesi üzerine, Kayseri Bölge Adliye Mahkemesince ek karara ilişkin istinaf başvurusunun reddine, asıl karara ilişkin istinaf incelemesi için dosyanın Ankara Bölge Adliye Mahkemesine gönderilmesine karar verilmiştir.
 
@@ -103,6 +113,8 @@ Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 01.03.2022 tarihli ve 2022/5
 
 ## Yargıtay 3. HD 2024/747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025287700)
+
 Davacı vekili; davalı Banka aleyhine önceden açılan manevi tazminat davasının haksız icra takibi ve kara listeye aldırmaya ilişkin olup, bu davanın ise borcun olmadığının Mahkeme kararıyla tespit edilmiş olmasına ve haksızlığın ortaya çıkmasına rağmen Bankanın gerekli düzeltmeyi yapmayarak kara listede haksız şekilde uzun süre tutması ve borcun ödenmesi için mesaj atılması nedeniyle uğranılan manevi zararın tazminine ilişkin olduğunu belirterek yerel Mahkeme kararının kaldırılmasını talep etmiştir.
 
 …
@@ -116,10 +128,14 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un 370 inci 
 
 ## Yargıtay 5. HD 2024/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024273300)
+
 Ankara 9. İcra Müdürlüğünün 2015/2576 sayılı icra dosyasında yürütülen icra takip dayanağı bonodan dolayı davalılara borçlu olmadığının tespiti ile lehine %20 icra inkar tazminatına hükmedilmesi istemine ilişkin açılan davada Ankara 1. Tüketici Mahkemesince, davada davalının satıcı sağlayıcı olmadığı, bu durumda davaya 6502 sayılı Tüketicinin Korunması Hakkında Kanun (6502 sayılı Kanun) hükümlerinin uygulanamayacağı, davanın Asliye Hukuk Mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik kararı verildiği; Ankara 20. Asliye Hukuk Mahkemesince, bonodan kaynaklanan uyuşmazlıkların mutlak ticari dava niteliğinde olduğu ve 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı Kanun) 5 inci maddesi gereğince bu uyuşmazlıklara bakma görevinin Asliye Ticaret Mahkemesinde olduğu, dava konusu yapılan bononun bütün zorunlu unsurları içerdiği ve icra takibine konu edildiği, davacının iddialarının ve davalı taraf itirazlarının taktir ve değerlendirilmesinin de Asliye Ticaret Mahkemesinde yapılması gerektiği gerekçesiyle görevsizlik kararı verildiği, Ankara 3.
 Asliye Ticaret Mahkemesince ise tarafların tacir olmadığı, bononun 6102 sayılı kanunda düzenlendiği ancak bonoya dayalı menfi tespit davalarında senedin ihdas sebebine göre bir görev ayırımı yapmak gerektiği, davaya konu bononun satım sözleşmesinden değil, simsarlık sözleşmesi sebebiyle simsar ... tarafından (emlakçının) müşterisinden simsarlık ücreti için aldığı bir bono olduğu ve davanın mutlak ticari dava olarak kabul edilemeyeceği, 6502 sayılı Kanun 3 ünü maddesinin l inci fıkrasında sözleşmelerinin tüketici işlemi olduğunun belirtildiği, anılan Kanuna göre dava açan kişinin tüketici vasfına haiz olması da aranmadığı, her türlü tüketici işlemi ile ilgili açılan davada Tüketici Mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı verildiği anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2024/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019384100)
 
 Davalı Vakıflar Bankası T.A.O. vekili; bankanın poliçenin yenilenmesi yönünde herhangi bir yükümlülüğünün bulunmadığını, sözleşmede de böyle bir düzenlemenin söz konusu olmadığını, sigorta ettirene bildirimde bulunma yükümlülüğünün söz konusu olmadığını, davacının kredi borcunu ödemediğini, hesabının usulüne uygun şekilde kat edildiğini savunarak davanın reddini talep etmiştir.
 
@@ -134,6 +150,8 @@ Tüketici Mahkemesinin 05.02.2020 tarih, 2017/853 E., 2020/145 K. sayılı karar
 Davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011111500)
 
 Davacı vekili; müvekkili hakkında davalı şirket görevlilerince 03.05.2017 tarihli kaçak kayıt dökümü ile 129.706,71 TL kaçak tahakkuku yapıldığını, müvekkilinin kaçak kullanımı olmadığını, 31.10.2013 ve 10.04.2014 tarihinde davalı şirkete ait aboneliği kullanmayacağını yazılı dilekçe ile beyan ederek elektriğinin kesilmesini talep ettiğini, davalı şirketçe bu dilekçelere istinaden müvekkiline ait tesisatlarda elektrik kesintisi yapıldığını, mobil kaçak ekibinin müvekkilinin gıyabında kaçak elektrik kullandığı iddiasıyla tutanak tuttuğunu, müvekkilinin arazilerinde kuru tarım yaptığını, sulu tarım yapmadığını, müvekkilinin hakkında başlatılan takibe süresinde itiraz ettiğini söz konusu icra takibi ile ilgili bugüne kadar hiçbir işlem yapılmadığını, daha sonra Bakanlar Kurulu kararına istinaden müvekkilinin banka hesaplarına davalı tarafından bloke konulduğunu ve 13.000,00 TL destekleme parasının davalı şirket hesaplarına geçtiğini, bu durum mağduriyete sebep olduğunu ileri sürerek; müvekkilinin hesaplarından çekilip davalının hesabına aktarılan 13.000,00 TL'nin ödeme tarihinden itibaren yasal faiziyle iadesine, geriye kalan 116.000,00 TL için de borçlu olmadıklarının tespitine,
 lehine kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
@@ -153,6 +171,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017847300)
+
 Davacı vekili; davalı ...........,.ye yönelik açtığı asıl davada, müvkkilinin davalı ile A9-43 numaralı daire için 30.09.2016 tarihinde ve A8-43 numaralı daire için 30.09.2016 tarihinde düzenleme şeklinde satış vaadi sözleşmeleri imzaladıklarını, sözleşmeye konu dairelerin 1+1 daire niteliğinde olduğunu, eşi, kendisi ve çocuklarının kullanımı amacıyla satın aldığını, aynı kapsamda Halk Bankası A.Ş. ile de ön ödemeli konut finansman sistemi kredi sözleşmesi imzlaadıklarını ve dava tarihine kadar 129.627,48 TL ödeme yaptığını, sözleşme belirlenen tarihte konutun tesliminin yapılmadığını, inşaatın atıl vaziyette olduğunu ileri sürerek; sözleşmelerden dönüldüğünün ve senetler bakımından borçlu olmadığının tespiti ve senetlerin iadesini istemiştir.
 
 …
@@ -170,6 +190,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2024/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002766200)
+
 Davacı vekili; müvekkilinin davalı şirketin tarımsal sulama abonesi olduğunu, kaçak elektrik tüketiminde bulunduğundan bahisle davalı tarafından müvekkili hakkında105.822,79 TL tahakkuk yapılarak aleyhine icra takibi başlatıldığını, müvekkilinin kaçak elektrik kullanmadığını, tahakkukun yönetmelik hükümlerine aykırı olduğunu ileri sürerek; müvekkilinin icra takibi nedeniyle davalı şirkete borçlu olmadığının tespitine, müvekkili lehine inkar tazminatına hükmedilmesine, kaçak faturasının iptal edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -186,6 +208,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2023/11432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115392500)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleşen davaların kabulüne karar verilmiştir.
 
 …
@@ -201,6 +225,8 @@ Mahkemenin 25.05.2016 tarih ve 2013 -/774 - 2016/1134 kararı ile; borçlu muris
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/10913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009207000)
 
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne dair, karar verilmiştir.
 
@@ -225,13 +251,19 @@ karşılığının üst gösterge tablosunda bulunmaması halinde bu defa sigort
 
 ## Yargıtay 5. HD 2023/10345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956394300)
+
 Menfi tespit istemine ilişkin açılan davada Divriği Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesince 18.03.2015 Tarihli ve 2013/ 14 Esas, 2015/84 Karar sayılı kararıyla yetkisizlik kararı verildiği, mahkemece 24.09.2021 tarihli ek kararıyla da yetkisizlik kararının 12.07.2021 tarihinde davacı tarafa, 03.07.2021 tarihinde ise davalı vekiline tebliğ edildiği ancak tarafların dosyanın yetkili mahkemeye gönderilmesi için yasal süre içerisinde herhangi bir talepte bulunmadığı gerekçesiyle davanın açılmamış sayılmasına karar verilmiştir.
 
 ## Yargıtay 5. HD 2023/9953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953772500)
+
 Davanın tüketicinin açtığı menfi tespit talebine ilişkin olduğu, dava konusu itibariyle kesin yetkinin bulunmadığı, davalının cevap dilekçesinde yetki itirazında bulunarak icra dosyasının Mersin ilinde açıldığı nazara alınarak Mersin Nöbetçi Tüketici Mahkemesine dosyanın gönderilmesini talep ettiği, kesin yetkinin bulunmadığı hallerde davacı tarafça yetkili mahkeme usule uygun olarak seçilememişse yetkili mahkemenin seçilmesi hakkı cevap dilekçesiyle davalı tarafa geçeceğinden, seçimlik olarak düzenlenen yetkili yerlerden birinin seçilmesi halinde dosyanın yetkisizlik kararı ile davalı tarafça seçilen mahkemeye gönderilmesi gerekeceği ancak davalı tarafça yetkili mahkemelerden biri olan Mersin Nöbetçi Tüketici Mahkemesi seçilmişse de Antalya 3. Tüketici Mahkemesi tarafından dosyanın Tarsus Nöbetçi Asliye Hukuk Mahkemesince Tüketici Mahkemesi sıfatıyla bakılması gerektiği gerekçe gösterilerek gönderildiği, bu sebeple usule uygun verilmiş bir yetkisizlik kararı bulunmadığı gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 7. HD 2023/5040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980845600)
 
 Davalı ...
 

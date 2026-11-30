@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746742300)
+
 HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ: H.M.K 355. Maddesi gereğince inceleme Kamu düzenine aykırılık halleri dışında istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılmıştır. Dava zamanaşımına uğramış bonodan kaynaklanan alacağın tahsiline yönelik icra takibine itirazın iptali istemine ilişkindir.Kayseri Genel İcra Müdürlüğü'nün ... icra sayılı dosyasının UYAP sistemi üzerinden celbi ile yapılan tetkikinde; alacaklının ... İnş. Dış Tic. Ve San. Ltd. Şti. Olduğu, borçluların ... ve ... Metal Ahş. San. Tic. Ltd. Şti. Olduğu, 2.930,00-USD vade tarihli senet alacağından dolayı bu miktar üzerinden takip başlatıldığını, borçluların senedin ödendiği yönünde takibe itiraz etmesi üzerine icra takibinin durdurulduğu anlaşılmıştır. Davaya konu bononun incelenmesinde; ... tarafından ödeyecek ve kefil kısımlarına ayrı ayrı iki kez kimlik numarası yazılmak suretiyle ... Limited Şirketi kaşesinin altına iki imza atılmak suretiyle düzenlendiği görülmüştür.
 
 …
@@ -28,6 +30,8 @@ HUKUKİ NİTELENDİRME, DELİLLERİN VE İSTİNAF SEBEPLERİNİN DEĞERLENDİRİ
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/02/2022 tarih ve 2021/690 E - 2022/96 K sayılı kararın KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2022/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738844500)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka şubesi tarafından davalı ...'a aralarında düzenlenen sözleşmeye istinaden kredi kartı ve çek kredisi kullandırıldığını, diğer davalı ...'ın kredi sözleşmesinde müşterek borçlu ve müteselsil kefil olarak imzalarının bulunduğunu, sözleşmeden doğan borçlu kefil hakkında Erzurum ... Noterliğinin 07/01/2016 tarihli ve ... yevmiye nolu kat ihtarnamesinin keşide edildiğini, ihtarnameye rağmen borcun ödenmemesi üzerine Erzurum .... İcra Müdürlüğünün 2016/...
 
@@ -49,12 +53,16 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 17. HD 2022/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736350800)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece; davacı tarafça davalının sözleşmeye aykırı davrandığından bahisle gişe gelirinin tahsilinin talep edildiği, davalı tarafça davaya konu gişe gelirinden sanal gösterim bedelinin düşülerek gişe gelirinin ödendiğinden bahisle davanın reddine karar verilmesinin talep edildiği, yargılama sırasında davalı tarafça husumet itirazında da bulunulduğu, husumet itirazı bakımından; her ne kadar davalı tarafça cevap dilekçesi ile husumet itirazında bulunulmamış ise de husumetin taraflarca ileri sürülmesi gerekmediği, her ne kadar husumet dava şartı değil ise de mahkemece yargılamanın her aşamasında resen dikkate alınması gerektiği anlaşılmakla birlikte, davalı tarafça sunulan cevap dilekçesi ve yargılama aşamasındaki neredeyse tüm yazılı beyanlarda dava dışı ... şirketi ile davalı şirketin çalışanlarının ve ortaklarının aynı olduğu, bu hali ile aralarında organik bağ bulunduğu ikrar edilmiş olduğundan davalının husumet itirazı dikkate alınmadığı, aksine organik bağ olması sebebiyle davaya ve takibe konu borç nedeniyle sorumlu olduğu kanaatine varıldığı, bilirkişi raporlarında da belirttiği üzere, davacı tarafça düzenlenen gişe gelirine ilişkin Ekim ve Kasım aylarına ait faturalara dair
 olarak kısmi ödeme yapıldığı, fatura bedellerinden sanal gösterim ücretinin kesildiğinin anlaşıldığı, taraflar arasındaki asıl uyuşmazlığın ise gişe bedelinin ne olduğu noktasında olmayıp, davalı tarafça düzenlenen sanal gösterim bedeline ilişkin faturalar nedeniyle davacının sorumlu olup olmadığı noktasında toplandığı, her ne kadar davalı tarafça taraflar arasında imzalanan sözleşme ile davacının gösterim için gerekli olan tüm masraflardan sorumlu olduğuna karar verilmiş ise de, yine davalı tarafça beyan edildiği üzere, davaya konu olan sanal gösterim bedelinin sözleşme imzalandıktan sonra ortaya çıktığı, sözleşmenin imzalanması sırasında var olmayan ve var olup olmayacağı öngörülebilir nitelikte olmayan sanal gösterim bedelinden davacının sözleşme gereği sorumlu olduğunun kabulünün mümkün olmadığı, davalı tarafça davacının söz konusu bedelden sorumluluğu sözleşme tarihinden sonra kabul ettiğine ilişkin herhangi bir delil ibraz edilmediği, bu hali ile sanal gösterim bedelinin gişe gelirinden mahsup edilmesinin mümkün olmadığı, davacı tarafça düzenlenen fatura bedelleri toplamı 16.895,35 TL'den davalı tarafça düzenlenen fatura bedelinin mahsubu halinde kalan alacak sanal gösterim
 bedelinin 15.090,78 TL olduğu ve asıl alacak talebi bakımından başlatılan takibin yerinde olduğu, ancak davalı tarafça takipten önce 1337,92 TL'nin ödendiği, ödemeye rağmen davacının ödemeyi kabul etmediği, dolayısıyla davalının asıl alacağın 1337,92 TL'si bakımından temerrüde düşürülmediği gerekçesiyle davanın kısmen kabulü ile; davalı tarafın İstanbul ... İcra Dairesinin ... Esas sayılı takibe yaptığı itirazın kısmen iptali ile takibin 15.002,64 TL asıl alacak 204,78 TL işlemiş faiz üzerinden devamına, takip tarihinden itibaren asıl alacak miktarına ticari avans faizi uygulanmasına, fazlaya ilişkin talebin reddine, %20 oranında icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2022/91 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725553900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davanın iflas ödeme emrinin tebliğinden itibaren 1 yıllık hak düşürücü süre içinde ve davalı şirketin yerleşim yeri mahkemesinde açıldığı, İİK'nın 166. maddesi uyarınca ilanların yapıldığı, taraflar arasındaki sözleşmenin resmi şekilde yapılmaması nedeniyle geçersiz olduğu ve geçersiz sözleşme kapsamında davalıya ödenen bedelin iadesinin istenebileceği, ancak depo emrinin tebliğine rağmen davalının ödeme yapmadığı gerekçesiyle davalının iflasına karar verilmiştir.
 
@@ -70,6 +78,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 …
 
 ## İstanbul BAM 12. HD 2021/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723215600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, ihtiyati haczin dayanağının taraflar arasındaki genel kredi sözleşmesi ve kefalet sözleşmeleri olduğu, talep eden banka tarafından kat ihtarının usulüne uygun tebliğ edildiği ve bu haliyle alacağın aleyhinde ihtiyati haciz kararı verilen davalı ... yönünden muaccel olduğu, ihtiyati haciz kararı verilmesine engel bir neden olmadığı ve ihtiyati haciz kararının yasada belirtilen koşullara uygun olduğu gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
 
@@ -114,6 +124,8 @@ Her ne kadar yerel mahkeme gerekçesinde; davalı borçlunun icra takibine itira
 
 ## İstanbul BAM 17. HD 2021/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698297700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacının söz konusu idari para cezası nedeniyle sorumlu olduğunun kabulünün, ancak açılacak sorumluluk davası sonunda aleyhine hüküm tesisi ile mümkün olduğu, davalı şirket genel kurulunda idari para cezasının yönetim kuruluna rücu edilmesi hususunda karar alınmış olmasının tek başına davalının idari para cezasından sorumlu tutulabilmesi ve bu tutarından kendisinden mahsup edilebilmesi için yeterli olmadığı, davalı şirket tarafından depo emrine konu miktarın belirlenen sürede mahkeme veznesine depo edildiği gerekçesi ile dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -130,6 +142,8 @@ Somut uyuşmazlıkta, davalının zamanaşımı savunması ile savunmasını gen
 
 ## İstanbul BAM 17. HD 2021/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670268700)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; davacı tarafça faturaya istinaden davalı aleyhine İstanbul ... İcra Müdürlüğü’nün ...
 Esasına kayıtlı olarak iflas yoluyla adi takip başlatıldığı, takibin davalının itirazı ile durduğu, alınan ve itibar olunan bilirkişi raporu ile tarafların ticari defter ve belgelerine göre davalıdan 576.550,70 TL alacaklı olduğunun tespit edildiği, davacı tarafın alacaklı olduğu iddiasının sübut bulduğu, davalı tarafça fatura bedelinin ödendiğinin iddia ve ispat olunamadığı anlaşılmakla itirazın kaldırılmasına ve iflas ilanlarının yapılmasına karar verildiği, mahkemece güncel kapak hesabı celbedilerek İİK'nun 173/3 maddesi yollamasıyla aynı kanunun 158. maddesi uyarınca davalı şirkete depo emri tebliğine ve tebligata 7 günlük kesin süre içerisinde davacılara ödenmesi veya bu meblağın mahkeme veznesine depo edilmesine aksi halde ilk oturumda davalı şirketin iflasına karar verileceği hususunun ihtar edildiği, davalı tarafça celse arasında depo emrine konu bedelin mahkeme veznesine depo edilmediği, mahkemece iflas ilanlarının yapıldığı, itirazın kaldırılmasına karar verildiği, davalı şirket adına yapılan usulüne uygun depo emri tebliğine rağmen gereğinin yerine getirilmediği gerekçesiyle açılan davanın kabulü ile davalı şirketin iflasına karar verilmiştir.
 
@@ -139,6 +153,8 @@ Esasına kayıtlı olarak iflas yoluyla adi takip başlatıldığı, takibin dav
 
 ## İstanbul BAM 3. HD 2019/1982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559062900)
+
 Bakırköy .... İcra müdürlüğünün ... esas sayılı takip dosyasında; davacı şirket tarafından, davalı şirket aleyhine 28.02.2009 ve 14.03.2011 tarihli 2 adet araç tamir işçiliği ve parça değişimine ilişkin faturalara dayalı olarak, toplam 6.848,96TL üzerinden 04/04/2016 tarihinde ilamsız icra takibi yapıldığı, davalı tarafında süresinde takibe itiraz edilerek, takibin durmasına sebebiyet verdiği anlaşılmıştır.Konuya ilişkin mevzuat hükümleri incelendiğinde, 818 sayılı BK'nın 126/4 ve daha sonra yürürlüğe giren 6098 sayılı TBK'nın 147/6. maddesinde; eser sözleşmesinden doğan alacakların, yüklenicinin yükümlülüklerini ağır kusuru ile hiç ya da gereği gibi ifa etmemesi dışında, 5 yıllık zamanaşımı süresine tabi olduğu belirtilmiştir.
 Somut olayda yüklenicinin ağır kusur ve kasıtla yükümlülüklerini hiç veya gereği gibi yerine getirmediği iddiası bulunmadığından ,olayda BK'nın 125 ve TBK'nın 147. maddesindeki 10 yıllık zamanaşımı süresinin uygulanması mümkün değildir.Bu sebeple ,davacı tarafın bu yöne ilişkin istinaf sebepleri yerinde görülmemiştir.Diğer istinaf sebeplerinin incelenmesiyle, somut olayda, takip tarihi 04/04/2016 tarihi olup, zamanaşımı süresi ,açık faturalar sözkonusu olduğundan, teslimden itibaren başlayacaktır. Davalı borçlu tarafından, tamir konusu olan aracın teslim alınmadığına ilişkin savunma ileri sürülmemiştir.O halde alacak, fatura tarihlerinde muaccel olmuştur. Zamanaşımı da fatura tarihlerinden itibaren başlayacağına göre, fatura tarihlerinden, takip tarihine kadar 5 yıllık süre dolmuş olup, zamanaşımını kesen herhangi bir işlem de yapılmadığı anlaşılmaktadır.Diğer yandan, itirazın iptali davası, yargılama usulü bakımından genel hükümlere tabidir. Bu bakımdan borçlu, takip hukukuna özgü bir dava olan itirazın kaldırılmasından farklı olarak itirazın iptali davasına karşı vereceği cevapta, ödeme emrine itiraz ederken bildirmiş olduğu itiraz sebepleri ile bağlı değildir. (Yargıtay 17. HD.
 23.01.2013 T. 2012/12219 E. 2013/504 K.
@@ -146,6 +162,8 @@ Somut olayda yüklenicinin ağır kusur ve kasıtla yükümlülüklerini hiç ve
 Sayılı İlamı) Borçlu, cevap layihasında, bütün savunma sebeplerini bildirebilir.İcra takibinde zamanaşımı itirazını ileri sürmeyen borçlunun, itirazın iptali davasında bunu defi olarak ileri sürmesine engel bir durum bulunmadığından, bu yöne ilişkin istinaf sebepleri de yerinde görülmemiş ve istinaf konusu kararda usul ve hukuka aykırılık bulunmadığı anlaşılmakla ,davacının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2019/1830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555779200)
 
 İcra Müdürlüğünün....esas sayılı dosyaları zamanaşımına uğramış dosyalar olduğu, süresinde itirazın kaldırılması talep edilmeyen dosyalara karşı ancak şirket adına alacak davası açma yoluna gidilebileceği, bunu yapmayan davacının üçüncü şahıslara alacağı yönlendirme hakkı olmadığı, Alacak zamanaşımına uğradığı gibi icra dosyaları da zaman aşımına uğradığı, süresinde yenilenmeyen çekler kambiyo senedi sıfatını kaybetmiş olacağı, bu durum resen dikkate alınması gerektiği, derdest olmayan icra dosyalarında ki çeklere dayalı olarak dava açılamayacağı, Islah dilekçesinde talep edilen kısımda ayrıca zamanaşımına uğradığı, hem alacak hem dava zamanaşımı sözkonusu olduğu, Davacının daha önceki aynı statü de çekleri ödendiği, davacı bu ödemeleri kabul ettiği,Davacının alacağını kısmen tahsil ettiğini, Çekler için sorumluluk çek yaprağı vadesinden önce teslim alındığı, vadesinden önce teslim alınan çekler açısından verildiği tarih esas olduğu, ispat yükü davacıda olan çeklerin verildiği tarihi tespiti amacı ile fatura ve defter incelemesi yapılmadan, süre gelen ticaret neticesinde çeklerin ne zaman verildiği tespit edilmeden hüküm tesisi usul ve kanuna aykırı olduğu, Anayasa'ya aykırılık söz
 konusu olduğu, davacıların bu konuda açık iradeleri bulunmadığı, açık borçlanma iradesi olmadığı, dolayısıyla maddi manevi tazminat ve ceza hukuku açsından eylemlerinin karşılığı olduğundan doğrudan imza sahiplerinin iradelerinin dışında yükümlülük altına sokulmasında hukuki menfaat de olmadığı, ayrıca vekaletsiz iş görme hükümleri gereği de işlem yapabileceklerini, İleri sürerek istinaf başvurusunun kabulü ile, ilk derece mahkemesi ek kararının kaldırılmasına, dosyanın esastan incelenerek 09/03/2018 tarihli kararın kaldırılarak dosyanın mahkemesine iadesine karar verilmesini talep etmiştir.

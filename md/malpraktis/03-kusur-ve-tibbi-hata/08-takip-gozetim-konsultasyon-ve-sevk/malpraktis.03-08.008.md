@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/10374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113890000)
+
 Davacı vekili dava dilekçesinde;18.03.2018 tarihinde davalının trafik sigortacısı olduğu aracın davacının sürücüsü olduğu araca çarpması neticesinde meydana gelen trafik kazasında davacının yaralandığını, belirsiz alacak davası açtıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti karar�
 
 ## Yargıtay 4. HD 2023/8951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024787900)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -47,7 +51,7 @@ Davacı vekili dava dilekçesinde; dava dışı ...'in 19.05.1997 tarihinde meyd
 …
 
 Davalı vekili cevap dilekçesinde; hastanın 19.05.1997 tarihinde acil servise müracaat ettiğini, ilk muayenesinin acil serviste yapıldığını, ardından davalıdan konsültasyon istendiğini, davalının hastayı muayene ettiğini, hiçbir felç durumu söz konusu olmadığını, şuurunun açık olduğunu ve hastanın kafasındaki yaranın kendisi gelmeden önce dikildiğini, kafa travması olduğu için bilgisayarlı beyin tomografi istediğini, aynı zamanda yan boyun filmi istediğini ve sonuçlarını incelediğini, acil serviste boyunluk olmadığı için hasta yakınlarına boyunluk reçetesi yazdığını, 19 mayıs tatil günü olduğu için temin edileceği yerlerin bile tarif edildiğini, acil serviste boyunluk olmamasının hastanenin hizmet kusuru olduğunu, hastanın servis dosyasında boyunluk reçetesinin yazıldığı ve hasta yakınlarına verildiği notunun mevcut olduğunu, hasta yakınlarının kendilerinin tercih ettiği özel bir ambulans ile hastayı Ankara’ya götürdüklerini, ceza dosyasında yakınlarının hasta götürülürken boyunluk takılmadığını söylediklerini, özel bir ambulansta boyunluğun bulunması gerektiğini, travmalı bir hastanın yanlış nakil edilmesi suçunun kendisine yüklenemeyeceğini, hastanın 19.05.1997 tarihinde beyin
-cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum Tolga Demiralp‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
+cerrahi kliniğine yatışının saat 20.00’de yapıldığını, hastayı herhangi bir yere sevk etmediğini, hasta serviste yatarken hasta yakınlarının hastaneden gitmeye karar verdiklerini, hastanın annesi ...’in hasta tabelasına "tedavi kabul etmeyip isteğim üzerine oğlum ...‘i götürüyorum" diye yazarak servisi terk ettiklerini, bu şekilde hasta yakınlarının kendi istekleri ile taburcu işlemi bile yaptırmadan kendisinden habersiz olarak hastaneden ayrıldıklarını ve hastanın Ankara Bayındır Hastanesine götürüldüğünü, idare mahkemesinde hizmet kusurunun varlığından bahsedildiğini ancak doktora bir kusur verilmediğini belirterek davanın reddini istemiştir.
 
 …
 
@@ -59,6 +63,8 @@ nörolojik defisit olmadan, sadece vertebra kırığı tanısı geç konsa dahi 
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/7098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986024500)
 
 Davacı vekili dava dilekçesinde; 10.06.2020 tarihinde davalıya Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası (...) Poliçesi ile sigortalı ve davacının yolcu konumunda olduğu ticari taksinin karıştığı çift taraflı trafik kazası sonucu davacı yolcunun yaralanarak en az %2 oranında malul kaldığını, 2 ay geçici iş göremezlik ve 1 ay bakıcı ihtiyacı doğduğunu, maluliyetin artış hallerine ilişkin her türlü haklarının saklı tuttuklarını, davalıya trafik sigortalı araç sürücüsünün kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.800,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL geçici bakıcı gideri olmak üzere toplam 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 31.08.2021 tarihli ıslah dilekçesi ile sürekli iş göremezlik talebini 46.320,40 TL'ye, geçici iş göremezlik talebini 4.207,94 TL'ye ve geçici bakıcı gideri talebini 2.324,70 TL'ye olmak üzere toplam talebini 52.853,04 TL'ye yükseltmiştir.
 
@@ -77,6 +83,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenlerle daval
 
 ## Yargıtay 11. HD 2023/6221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967553800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinden ...'un diğer müvekkillerinin müşterek çocuğu olduğunu, davalıların ayrı ayrı kadın doğum uzmanı Dr. ...'nin mesleki sorumluluğunu tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesi kapsamında sigortaladıklarını, tarifede belirtilen poliçe başına 450.000,00 TL'lik teminat limiti dahilinde maddi, manevi zarardan doğan sorumluluğu üstlendiklerini, davalıların sorumluluğunun geriye dönük 10 yılı kapsadığını, dava tarihi itibarıyla poliçelerin geçerli olduğunu, müvekkili ...'un hamileliği boyunca davalıların sigortalısı doktor tarafından takip edildiğini, doktorun bilgilendirmemesi, aydınlatılmış rıza almaması, teşhiste kusurlu davranması, ileri testleri önermemesi, ultrason kullanımında ihmali, ultrason bulgularını değerlendirememesi, konsültasyon istememesi ve amniosentez yapmaması nedeniyle tıbbi uygulamalarda kusurlu olup müvekkili Eylül Ada'nın down sendromlu olduğunu hamilelik sürecinde teşhis edemediğini ve müvekkili Eylül Ada'nın down sendromlu olarak doğduğunu, down sendromunun hayat boyu süren bir iş göremezlik sebebi olup bakım da gerektirdiğini, bu nedenle müvekkili Eylül Ada'nın maddi zararının
 oluştuğunu ve yine bu elem ve acı sebebiyle tüm müvekkillerinin manevi zararının da oluştuğunu, davalıların sigortalısının tıbbi uygulamalardaki kusuru nedeniyle oluşan bu zararlardan davalıların sigorta poliçeleri kapsamında sorumlu olduğunu iddia ederek müvekkili ... için 10.000,00 TL bakıcı ücreti ve iş görmezlik tazminatı, 60.000,00 TL manevi tazminat, müvekkili ... için 30.000,00 TL manevi tazminat, müvekkili ... için 30.000,00 TL manevi tazminat olmak üzere toplam 130.000,00 TL tazminatın dava tarihinden itibaren avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -92,6 +100,8 @@ Dairenin 18.10.2022 tarih, 2021/1620 E. ve 2022/7142 K. sayılı kararıyla "...
 
 ## Yargıtay 6. HD 2023/4081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989747900)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacının 20/04/2016 tarihinde popo bölgesine hacim kazandırmak, popo dolgunlaştırmak amacıyla müvekkili hekimin kliniğine başvurduğunu, davacı ile karşılıklı yapılan görüşmeler neticesinde her iki popoya toplam 500 gr Aquafilling uygulanması yapılmasına karar verildiğini, uygulama ile davacının iddialarının aksine bir gamzenin yok edilmesi değil poponun büyütülmesi ile dolgun hale getirilmesinin amaçlandığını, davacının iddia ettiği şekilde bir gamzesinin bulunmadığını, davacıya yapılan uygulamanın genel anestezi altında değil lokal anestezi ile yapılan ameliyatsız bir dolgu işlemi olduğunu, davacıya yapılacak işlem ile ilgili gerekli tüm tedbirlerin alındığını, uygulama sonrası yapılan kontrolde hiçbir problem görülmediğini, uygulama sonrası gerçekleştirilen ikinci kontrolde muayenesinde, davacının poposunun şeklini beğenmediğini, yeterli dolgunlukta olmadığını, tam olarak istediği alanların dolmadığını belirttiğini ve bunun için Dora Hospital' de muayene olup tekrar aynı dolgu olan Aquafilling dolgusunu yaptıracağını belirttiğini, müvekkili tarafından davacıya dolgu işlemi sonrası üç ay süreyle beklenmesi gerektiğinin, yeni bir
 dolgunun yapılması için dokuların yumuşamasının gerektiğinin, aşırı miktarlarda yapılacak dolgunun uygun görülmeyeceğinin izah edildiğini, davacının kendi isteği ile müvekkili hekim ile arasındaki tedavi ilişkisine son verdiğini ve müvekkilinin müdahale imkanının ortadan kaldırıldığını, ancak davacının tedavi ilişkisine son vermeden önceki dönemde yeterli hacim kaygısı haricinde hiçbir şikayeti bulunmadığını beyanla davanın reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -104,6 +114,8 @@ Estetik ve plastik cerrahi alanında uzman Üniversite öğretim üyelerinden ol
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982038000)
 
 1\.
 
@@ -122,6 +134,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/3222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976917800)
+
 Davacı vekili; davalılardan Özel ... Kadın Doğum Cerrahisi Ltd. Şti.nin işlettiği özel hastanede 30.08.2012 tarihinde diğer davalı tarafından müvekkilinin sol gözüne katarakt ameliyatı yapıldığını, aynı gün taburcu edildiğini, ameliyattan sonraki gün müvekkilinin gözündeki sıkıntıların devam ettiğini, ağrı ve sızıların oluştuğunu, müvekkilinin ameliyat eden davalı doktor ...'e başvurduğunu, ancak davalı doktor ...'in yaşadığı sağlık sorununa çözüm bulamadığını, bu nedenle müvekkilinin ...
 
 …
@@ -134,6 +148,8 @@ Dava dosyasının incelemesinde; İlk Derece Mahkemesince bozma içeriğine uygu
 
 ## Yargıtay 3. HD 2023/3166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995868400)
+
 Davacı vekili; müvekkilinin eşi merhum ...’ın 03.04.2010 tarihinde göğüs ve sırt ağrısı sebebiyle dava dışı ... ... Hastanesine kaldırıldığını, doktorların hastaya anjiyo yapılması gerektiğini, ancak hastanede anjiyo aletinin bulunmadığını belirterek davalı sağlık kuruluşuna sevk ettiklerini, merhumenin davalı hastaneye saat 13:00 sıralarında getirildiğini, davalı doktor ...’in ise hasta yakınlarına saat 17:00 sıralarında hastanedeki anjiyo aletinin bozuk olduğunu, bu nedenle müdahale edemediklerini söyleyerek hastayı ...
 
 …
@@ -145,6 +161,8 @@ Davalılar vekilleri; olay günü acilde görevli hemşirenin durumu bildirmesi 
 Mahkemenin 09.02.2016 tarihli ve 2014/374 E. 2016/49 K. sayılı kararıyla; tüm dosya kapsamına göre somut olayın, uygulayıcı hekim davalı ...'in ihmali davranışı sonucu zamanında hasta sevkini sağlamaması nedeniyle meydana geldiği, diğer davalılar hastane yönetimi ve hastane tüzel kişiliğinin (ceza davalarındaki beraat kararları ve kusur incelemesi sonucu da dikkate alındığında) manevi tazminat davasının muhatabı olmadıkları; ancak aletin bozuk olduğu anlaşıldıktan sonra hastanın derhal ilgili yere sevkini sağlamakta ihmali olan davalı ...'ın ... bu ihmali eyleminin, davacı tarafın büyük elem ve ızdırabına sebep olacak şekilde sonuçlandığı anlaşıldığından, hak ve nesafet kuralları da gözetilerek, davalı ... yönünden davanın kabulü ile 50.000,00 TL manevi tazminatın adı geçen davalıdan alınarak davacı tarafa ödenmesine; diğer davalılar ...ve ...Sağlık ve Eğitim Hizmetleri A.Ş. yönünden ise davanın reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/2859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994466700)
 
 Davacılar vekili; müvekkili ...'ın ... ... Hastanesinde doğum yaptığını, doğumun davalı doktor ... ve davalı ebe ... tarafından yaptırıldığını, doğumdan sonra çocuğun ise oksijensiz kalması nedeniyle ... ...Çocuk Hastanesine sevk edildiğini, doğum esnasında zorlamaya bağlı olarak çocuğun kafatasında çökme meydana geldiği, ayrıca oksijensiz kalmaktan dolayı da beyin hasarı oluştuğu ve buna bağlı olarak özür meydana geldiğini, bebek ...'ın tüm hayatı boyunca tedavi ve rehabilitasyon ihtiyacı olacağını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla baba Mazlum yönünden 1.000 TL maddi tazminat, davacı ... yönünden işgücü kaybı için 1.000 TL maddi tazminat, 1.000 TL bakım, bakıcı ücreti, 1.000 TL tedavi gideri ve rehabitasyon ücreti, davacılar için ayrı ayrı 150.000 TL manevi tazminata karar verilmesini talep etmiştir.
 
@@ -162,6 +180,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; Ma
 İlk Derece Mahkemesi kararının temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963593600)
 
 Davacılar; murislerinin 28.02.2011 tarihinde asansör boşluğuna düşerek yaralandığını, ambulansla önce devlet hastenesine, aynı ... buradan alınarak davalı Hastaneye götürüldüğünü, 02.03.2011 tarihinde ise hayatını kaybettiğini, müteveffanın hastaneye kaldırıldığında yapılan tetkiklerde kemik kırıkları olduğunun tespit edildiğini, devlet hastanesinden ... tehlike olduğuna ilişkin rapor bulunmasına rağmen davalı Hastanede yoğun bakım ünitesine alınmadığını, basit bir kırık vakası gibi normal bir odada tedavi altına alındığını, iç kanama riskinin göz ardı edildiğini, murislerinin davalıların tıbbi hatası nedeniyle vefat ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000 TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek faiziyle davalılardan tahsil edilerek davacı eşe verilmesini, ayrıca davacı eş için 80.000,00 TL, davacı çocukların her biri için ayrı ayrı 35.000,00'...
 
@@ -183,6 +203,8 @@ yakınlarını teskin edeceği, manevi yönden bu şekilde yıpranmalarının ö
 Mahkeme kararının davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968021400)
 
 İlk derece mahkemesi kararı davalı ... vekili tarafından duruşma istemli, davacı vekili tarafından duruşmasız olarak temyiz edilmekle kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 28.03.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

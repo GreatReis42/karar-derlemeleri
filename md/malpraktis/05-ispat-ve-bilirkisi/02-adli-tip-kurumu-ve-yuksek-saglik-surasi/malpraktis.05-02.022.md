@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2019/3800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555243200)
+
 Trafik kazalarına sağlık teminatı sağlayan zorunlu sigortalarda; sigorta şirketlerince yazılan primlerin ve Güvence Hesabınca tahsil edilen katkı paylarının % 15'ini asmamak üzere, münhasıran bu teminatın karşılığı olarak Hazine müsteşarlığınca sigortacılık ilkeleri çerçevesinde maktu veya nispi olarak belirlenen tutarın tamamı sigorta şirketleri ve 3/6/2007 tarihli ve 5684 sayılı Sigortacılık Kanununun 14 üncü maddesinde düzenlenen durumlar için Güvence Hesabı tarafından Sosyal Güvenlik Kurumuna aktarılır. Söz konusu tutar, ilgili sigorta şirketleri için sigortacılık ilkelerine göre ayrı ayrı belirlenebilir. Aktarım ile sigorta şirketlerinin ve Güvence Hesabının bu teminat kapsamındaki yükümlülükleri sona erer. Hazine müsteşarlığının bağlı bulunduğu Bakanlığın teklifi üzerine Bakanlar Kurulu söz konusu tutarı %50'sine kadar artırmaya veya azaltmaya yetkilidir.
 Bu madde çerçevesinde sigorta şirketleri ve Güvence Hesabı tarafından ödenecek meblağın süresinde ödenmemesi halinde 31/5/2006 tarihli ve 5510 sayılı Kanunun 89 uncu maddesinin ikinci fıkrası uygulanır.Sigorta şirketleri ve Güvence Hesabından Sosyal Güvenlik Kurumuna aktarılacak meblağın belirlenmesi ve ödenmesi ile sağlık hizmetleri için teminat sağlanan sigortaların tespiti ve bu maddenin uygulanmasına ilişkin diğer usul ve esaslar sağlık Bakanlığı ve Sosyal Güvenlik Kurumunun görüsü alınarak Hazine Müsteşarlığınca belirlenir.Trafik kazası sebebiyle sağlık Bakanlığına bağlı sağlık kurumlarınca gerçekleştirilen tedavi giderleri bakımından, Sosyal Güvenlik Kurumu tarafından sağlık Bakanlığına yapılacak ödemeye ilişkin usul ve esaslar Sosyal Güvenlik Kurumu ve sağlık Bakanlığı tarafından ayrıca belirlenir. " şeklinde düzenlenmiştir. Her ne kadar yeni Genel Şartların A.5.b maddesinde açıklanan sağlık giderleri teminatının Sosyal Güvenlik Kurumunun sorumluluğunda olduğu düzenlenmiş ise de KTK 98. maddesinde SGK'nun sorumlu olduğu tedavi giderleri açıkça sayılmıştır. Bu giderler kapsamında bakıcı gideri bulunmadığı açıktır.
 
@@ -36,6 +38,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2019/3704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555641700)
+
 Dava, tek taraflı yaralamalı trafik kazasından kaynaklanan sürekli iş göremezlik, geçici iş göremezlik, bakıcı gideri ve tedavi giderlerine yönelik tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -50,6 +54,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2019/3684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556599300)
+
 Kaldı ki sağlık giderleri teminatı açıklayan Genel Şartların A.5.b bendinin son cümlesinde "Sağlık giderleri teminatı Sosyal Güvenlik Kurumunun sorumluluğunda olup ilgili teminat dolayısıyla sigorta şirketinin ve Güvence Hesabının sorumluluğu 2918 sayılı Karayolları Trafik Kanunu'nun 98 inci maddesi hükmü gereğince sona ermiştir." ifadesiyle sigorta şirketinin ve Güvence Hesabının sorumluluğunun sona ermesini KTK'nın 98.maddesine bağlamıştır. Ancak kanun koyucu tarafından yeni Genel Şartlarda ki bu düzenleme doğrultusunda KTK'nın 98.maddesinde değişiklik yapılarak "geçici bakıcı giderleri ve geçici iş göremezlik tazminatı madde kapsamına alınmadığı, açıkça SGK tarafından karşılanacağı ve Sigorta Şirketleri ve Güvence Hesabının sorumluluğunun sona erdiği" yönünde değişiklik yapılmadığından Genel Şartların A.5.b bendinin son cümlesi kadük kalmıştır/ yürürlüğe girmemiştir.
 Başka bir ifadeyle halen yürürlükte bulunan KTK'nın 98.maddesinde, yeni Genel Şartlarda ki sağlık giderleri teminatına ilişkin düzenleme doğrultusunda Sigorta Şirketleri ve Güvence Hesabının sorumluluğunun sona ereceğine ilişkin bir yasal düzenleme bulunmadığından 98.madde hükmü dışında kalan teminatlar (belgesiz sağlık giderleri, geçici bakıcı gideri ve geçici iş göremezlik tazminatı) bakımından sorumlulukları devam edecektir. Nitekim Yargıtay 17. Hukuk Dairesi genel şartlar değişikliğinden önce halen yürürlükte bulunan KTK'nın 98.maddesinin kapsamının belirlenmesi bakımından vermiş olduğu 27/03/2014 tarih, 2013/ 4616 E. ve 2014/4465 K. sayılı kararında "2918 sayılı Yasa'nın 98. maddesi kapsamında kalan tedavi giderlerinden Sosyal Güvenlik Kurumu, yasa kapsamı dışında kalan bakıcı veya tedaviye bağlı sair giderlerden varsa trafik şirketi yoksa Güvence Hesabı ve her iki halde de diğer haksız fiil sorumlularının (işleten ve sürücü gibi) sorumlulukları devam edecektir" yönünde karar vermiştir. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ile bir talepte bulunulması halinde zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekir.
 
@@ -62,6 +68,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 19. HD 2019/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478919500)
+
 …
 
 : Dava, davacının eşinin teşhis ve tedavisi için davalı hastaneye başvurmaları sonucu tedavi gideri olarak alınan senetlerdeki borcun olmadığının tespiti talebine ilişkindir. Mahkemece taraf delilleri toplanılmış, ceza yargılamasının soruşturma aşamasında alınan adli tıp kurumu raporu ceza dava sırasında alınan yüksek sağlık şurası raporu ve davacıların açtığı tazminat davasıyla İstanbul 11. Asliye Hukuk Mahkemesinin dosyasında alınan adli tıp kurumu raporları sonucu davalı tarafın kusuru yönünden değerlendirme yapılarak tıbbı hizmet ve hastane hizmetleri hususunda davalı tarafın kusurunun tedavi giderlerine etkisi ve miktarı yönünden de bilirkişi heyet raporunun alındığı ve sonucuna göre davalı tarafın kusurunun tedavi giderlerine %60 oranında etkisi olduğu tespit edilerek davaya konu senetlerin toplamı 20.000,00 TL olmakla davacının bu senetlerden dolayı 12.000,00TL borçlu olmadığının tespitine karar verildiği görülmüştür. Mahkemece yapılan değerlendirmeler denetime ve dosyaya uygun bilirkişi heyet raporu nedeniyle verilen karar usul ve yasaya uygundur.
@@ -72,6 +80,8 @@ Her ne kadar dava kambiyo senetlerine dayanmakta ise de söz konusu senetlerin t
 HÜKÜM: Yukarıda açıklanan nedenlerle: Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk bakımından incelemeye tabii tutarak yapmış olduğu istinaf incelemesinde; İstinafa konu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından HMK 353/1-b maddesi gereğince her iki tarafın istinaf kanun yolu başvurularının ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414518800)
 
 Davacı vekili, bilirkişi raporu alındıktan sonra verdiği 31.08.2016 tarihli ıslah dilekçesiyle, maddi tazminat talebini ıslah ederek 100.000,00 TL manevi tazminat ile 22.454,46 TL maddi tazminatın kaza tarihi olan 31.08.2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

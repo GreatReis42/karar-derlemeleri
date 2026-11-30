@@ -59,6 +59,8 @@ Ayrıca; icra hakiminin inceleme ve araştırma yetkilerinin dar, taraflarca ile
 
 ## Adana BAM 14. HD 2025/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117309600)
+
 Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra Müdürlüğünün ... E sayılı dosyası ile icra takibi başlatıldığını, borçluya ödeme emrinin 18/03/2022 tarihinde tebliğ edildiğini, borçlu icra müdürlüğüne verdiği dilekçe ile borca itirazda bulunduğu, borçlunun itirazının yersiz olduğunu, kötü niyetli olarak ödemek istemediğini, davacı ile borçlu arasındaki ticari ilişkiden dolayı borçlunun davacıdan hayvanların yem ihtiyacını karşılamak için süt ve besi yemi aldığını, borçluyu defalarca aradığını, ancak ödeme yapılmadığını, borçlunun itirazının haksız olduğunu, davanın kabulüne, ...
 
 …
@@ -66,6 +68,8 @@ Davacı vekili dava dilekçesinde özetle; borçlu davalı hakkında ... İcra M
 .... İcra Hukuk Mahkemesi; takip dayanağı belgenin İİK.nun 68.maddesinde sayılan belgelerden olmadığı, borçlunun borcu ve borcu doğuran hukuki ilişkiyi kabul etmediği, bu durumda alacaklı icra mahkemesinden anılan belgeye dayalı olarak itirazın kaldırılmasını isteyemeyeceği ve alacağın tahsil edilip edilmeyeceğinin yargılamayı gerektirdiği gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Ankara BAM 31. HD 2025/142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119621900)
 
 Her iki halde de, gerek genel mahkeme gerek icra mahkemesi takibe yapılan itiraz nedenleri hakkındaki incelemesinde bu nedenler içinde varsa yetki itirazını öncelikle incelemek ve karar vermek zorundadır. İtirazın iptali davasında mahkeme icra dairesinin yetkisine yapılan itirazı icra mahkemesinin yerine geçerek çözümleyecektir. Bu nedenle mahkemenin İcra İflas Kanununun 50/2.maddesi hükmü doğrultusunda icra mahkemesi gibi önce icra dairesinin yetkisine karşı yapılan itirazı inceleyip kesin olarak sonuçlandırması gerekir. Anılan hüküm ile salt takip hukuku açısından yetki itirazının İcra Mahkemesince incelenmesine ilişkin prosedür düzenlenmiştir. İcra İflas Yasasının 67.maddesine dayanan ve genel hükümler çerçevesinde yargılama yapılan itirazın iptali davasına bakacak mahkemenin yetkisini sınırlandırdığı kabul edilemez. Aksinin kabulü anılan yasanın amacına aykırılık teşkil eder.
 
@@ -79,6 +83,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 24/10/2024 tarihli 2024/523 Esas 2024/724
 
 ## İstanbul BAM 13. HD 2025/57 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117626000)
+
 Bu konuda ortaya çıkan ihtilaflar tetkik mercii tarafından basit yargılama usulüne göre çözülür." düzenlemesi mevcuttur. Davacı taraf bu yola başvuracağına İİK 67. maddesindeki hakkını kullanarak genel mahkemelerde itirazın iptali davası açmıştır. Taraflar arasındaki akdi ilişki saklama sözleşmesine dayalı olup icra tetkik mercilerine itirazın kaldırılması yolu ile talepte bulunulması ya da İİK 88/6 maddesi uyarınca uyuşmazlığın çözümünün istenilmesi, akdi ilişkiye dayanarak genel mahkemeye başvurulmasını engelleyecek hükümler değildir Davacı, yargılama ve araştırması genel mahkemelere göre daha dar olan icra tetkik mercine başvuracağına her açıdan araştırma ve delil toplama hak ve yetkileri daha geniş olan genel mahkemelere başvurarak kesin hüküm temin etme yoluna gidebilir. Ayrıca icra takip dosyalarında haciz kaldırıldığına dair bir bilgi bulunmadığı gibi, davalı vekili tarafından bu yönde bir delil de dosyaya sunulmamıştır.
 Bu sebeple davalının davacının İİK'nın 88/6 maddesinde düzenlenen hukuki yolu tüketmesi gerektiğine ilişkin istinaf sebebi yerinde görülmemiştir.Taraflar arasında düzenlenen sözleşmede ücretin belirlendiği, davacı tarafın sözleşmede açık şekilde sözleşme konusu malı Adalet Bakanlığı'nın depo ve garajlarla ilgili yönetmeliğine göre teslim almayacağını belirttiği görülmüştür. Davacı depo işletmecisi, takip ve borcun tarafı olmayıp, yediemin deposunun da lisanslı depolardan olmadığı taraflar arasındaki sözleşmeden ve davacı vekili beyanından anlaşılmaktadır. Bu durumda davacının talep edeceği ücretin belirlenmesinde Lisanslı Yediemin Depoları Yönetmeliği'nin 26. maddesi ve bu yönetmelik kapsamında çıkarılan ücret tarifesinin uygulanması mümkün değildir. Yargıtay 19.
 
@@ -87,6 +93,8 @@ Bu sebeple davalının davacının İİK'nın 88/6 maddesinde düzenlenen hukuki
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100608500)
 
 Sayılı 06/12/2022 karar tarihli ilamı davanın kabulüne karar verildiğini, (Ek-2 Emsal Gerekçeli Karar) Bu kararda da "ancak şirket yöneticilerinin sözleşmeye uygun olmayan şekilde yatırımcıların paralarını sanat eseri temininde kullandığı ve yatırımcılar için risk oluşturduğu, bu hususların Alman Federal Mahkemesi tarafından kabul edildiği ve dolaylı suçlarda ihmal yoluyla dolandırıcılığın gereklerini karşıladığı, ayrıca bir maddi kaybın kanıtlanamaması durumunda Ceza Kanununun 264/a maddesi kapsamında bir sermaye yatırımı dolandırıcılığının olup olmayacağının değerlendirilmesi gerektiği şeklinde karar oluşturulduğu, bu kararın Türk hukuku uyarınca da haksız fiilin ispatı bakımından takdiri delil olacağı,"Şeklinde hüküm kuruduğunu ve ceza mahkemesi kararının haksız fiili ispatına elverişli olduğu belirtildiğini,Neredeyse her hukuk sisteminde olduğu gibi bir eylemin suç oluşturması için kanunun ön gördüğü şartlara sahip olmasının yeterli olduğunu; yerel mahkeme kararının aksine davalının dolandırıcılık suçunu işlediğinin sabit olduğunun mahkeme ilamı ile hüküm altına alındığını, Müvekkilin alacaklı olduğunu gösterir iflas tablosunun İİK 68 kapsamındaki belgelerden olduğunun açık bir
 şekilde ortada olduğunu,Yerel mahkemece yine istinafa konu ettikleri kararın gerekçesinde "davacı yanca delil olarak dayanılan Hamburg Sulh Hukuk Mahkemesinin iflas mahkemesi sıfatıyla verdiği iflas tablosu/sıra cetvelinin ilam niteliğinde bir belge olmayıp, olsa olsa İİKm.68 kapsamında belge sayılıp sayılmayacağının tartışılması gerektiği, davacı tarafından dava dilekçesinin ekinde ibraz ettiği hukuki görüşe göre iflas tablosunun İİKm.68 kapsamında belge olduğunun kabulü halinde bile bu belgenin icra mahkemesinde itirazın İİK.m.68 gereğince kesin olarak kaldırılması için kullanılabileceği, ancak davamızın genel mahkeme sıfatıyla bakılan itirazın iptali davası olup, ibraz edilen belgenin içeriği itibariyle alacağın varlığı ve talep edilebilirliğini göstermediği, gerekçe ve hüküm içermediği, sadece tablo şeklinde düzenlenmiş bir belge olup, zarar, zarar miktarı ve sorumluluğun ispatına elverişli olmadığı sonucuna varılmıştır." Denildiğini,Mevzuat gereği icra takibinde borçlu, ödeme emrine süresi içerisinde itiraz etmiş ise alacaklı bu itirazı iki yola başvurmak suretiyle kaldırma imkanına sahip olduğunu; alacaklının itiraz halinde 6 ay içerisinde itirazın kaldırılması davası
@@ -102,9 +110,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KA
 
 ## Adana BAM 9. HD 2024/1509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069725900)
+
 Somut olayda ihtiyati haciz talep edenin, kesilen fatura karşılığı olan taşıma işini tamamladığı, hakkında ihtiyati haciz talep edilenin istediği yere yüklerin teslimin sağlandığı, fatura konusu borcun ödenmediği iddia ettiği ancak bu iddiaları ve bu amaçla ibraz ettiği belgelerin, İİK'nın 258. maddesi kapsamında, ihtiyati haciz için yeterli nitelikte deliller olmadığı, bu aşamada ihtiyati haciz için yaklaşık ispat şartının gerçekleşmediği ve ihtiyati haciz talep edenin alacağının varlığı ve miktarı ile talep konusu alacaktan hakkında ihtiyati haciz talep edilenin sorumlu olup olmadığı hususlarının yargılamayı gerektirmesi sebebiyle mahkemece bu nedenlerle ihtiyati hacze itirazın kabulü ile ihtiyati haciz kararının kaldırılmasına karar verilmesi gerekirken yazılı gerekçe ile ihtiyati haciz kararına itirazın reddine karar verilmesi yerinde olmadığı değerlendirilmiştir.
 
 ## Ankara BAM 21. HD 2024/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091669600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının bu davayı açmakta hukuki yararı bulunmadığını, davalı tarafından davacı aleyhine başlatılan icra takibine itiraz edildiğini ve icra hukuk mahkemesinde açılan davada mahkemece itirazın kesin olarak kaldırılmasına ve tazminata karar verildiğini, davacının iş bu davayı ancak kendi muhatabı temlik eden bankaya karşı açabileceğini, davacının salt satış işlemlerini sürüncemede bırakmak amacıyla eldeki davayı açtığını, davacının temlik sözleşmesi gereği bankanın halefi konumunda olan müvekkiline borçlu olduğunu, temlik alan müvekkili açısından ne kadar alacağın olduğu ya da ne sebeple olduğunun araştırılmasının hatalı olduğunu ve temliğe ait hususların ancak temlik eden bankaya karşı ileri sürülebileceğini, alacağın temliki hükümlerine göre alacaklı hak ve yetkilerine sahip olan davalı tarafından Ankara 5.
 
@@ -119,6 +131,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 12. HD 2024/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026782600)
+
 …
 
 : İİK nın 67. maddesi uyarınca "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat etmek suretiyle itirazın iptalini dava edebilir.Alacaklı bir yıl içinde itirazın iptali davası açmazsa, yaptığı ilâmsız takip düşer, alacağı zamanaşımına uğramadığı sürece, genel mahkemelerde bir alacak (tahsil) davası açabilir. Ancak, alacaklının açacağı bu alacak (tahsil) davası sonucunda alacağı ilâm ile düşmüş olan icra takibine devam edilmesini isteyemez; ancak bu ilâma dayanarak ayrıca ilâmlı icra takibine girişebilir. İtirazın iptali davası bir yıl içinde açılmakla, derdest olan ve itiraz ile durmuş olan icra takibi iptal edilmiş olmaz; takip durmaya devam eder. Bu durumda, davayı kazanan alacaklı, “mahkemeden” alacağı ilâm ile, itiraz üzerine durmuş olan ilâmsız takibe devam edilmesini isteme, dolayısıyla da haciz olanağı elde eder.(İİK.
@@ -130,6 +144,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2023/2050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982004100)
 
 Davacı vekili, davalı firmanın ana yüklenicisi olduğu DSİ Genel Müdürlüğü Viranşehir Pompaj Sulaması 2. Kademe İnşaatı işi geçici kabulü yapılarak tamamladığını, müvekkili firmanın bahse konu işte alt yüklenici olarak görev yaptığını, kesmiş olduğu hakediş faturaları ödenmediği için iflas yoluyla icra takibi başlatıldığını, takibe itiraz edildiğini, işin kesin kabulünün 16.12.2023 tarihinde yapılacağını,tahsil kabiliyeti kalmaması ihtimali olduğunu ileri sürerek, itirazın kaldırılması ve iflas ile dava sonuçlanıncaya kadar davalı firmanın DSİ Genel Müdürlüğünden olan alacaklara tedbir konulmasını istemiştir.
 
@@ -143,6 +159,8 @@ Ankara 3. Asliye Ticaret Mahkemesi'nin 2023/253E., sayılı dava dosyasında ver
 
 ## İstanbul BAM 12. HD 2023/1802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960947500)
+
 GEREKÇE:
 Talep ihtiyati haciz kararına itiraza ilişkindir.Alacaklı karşı yan tarafından İstanbul Anadolu 3.ATM'nin, istinaf incelemesinden geçen 27/12/2022 tarihli 2022/1158 D.İş ve 2022/1111 Karar sayılı kararında ihtiyati haciz talebine dayanak olarak taraflar arasında düzenlenen 01/02/2018 tarihli "protokol" başlıklı belge ile 01/02/2018 düzenleme tarihli, 28/02/2019 vadeli ve 250.000- Euro bedelli bono sunulduğu ve ihtiyati haciz kararının dayanağını oluşturan bononun teminat amacıyla düzenlendiği ve hangi hukuki sebebin teminatı oluğunun senedin arkasına yazıldığı, teminat şartının geçerli olduğu hususları belirlendikten sonra ihtiyati haciz isteminin teminat koşulunun gerçekleştiğini ispat etmesine bağlı olduğu, bu hususun yargılamayı gerektirdiği gerekçesi ile ihtiyati haciz talebinin reddine karar verilmiştir.Alacaklı karşı yan ikinci kez İstanbul Anadolu 8.Asliye Ticaret Mahkemesi'ne başvurduğu ve 23/03/2023 tarihli 2023/230 D.İş ve 2023/246 Karar sayılı kararı talebin aynı gerekçelerle red edildiği istinaf başvuru dilekçesine ekli karardan anlaşılmaktadır.Son olarak bu kez protokolü ibraz etmeden yeniden aynı mahkemeden ihtiyati haciz talebinde bulunulması üzerine itiraza ve
 istinafa konu ihtiyati haciz kararı verilmiştir. İlk derece mahkemesince teorik olarak başka senet düzenlenmesinin mümkün olduğundan söz ediliyorsa da her iki karara konu senet tüm unsurlarıyla aynı senet olup, iki talep arasındaki farkın protokolün ibraz edilmemesi olduğu anlaşılmaktadır. Senet arkasındaki kayıt mahkemece incelenmediği anlaşılmakta ise de alacaklı elindeki senetteki kaydın akıbeti sonuca etkili bulunmamıştır.Alınan ihtiyati haciz kararının alacaklının; hiçbir belgeye dayalı olmayan 13/12/2022 tarihinde daha evvel başlattığı ve itiraz ile 23/12/2022 tarihinde durdurulan İstanbul Anadolu ...İcra Müdürlüğü'nün ... Esas sayılı dosyasında infaz edildiği, alınan ihtiyati haciz kararı nedeniyle Kambiyoya dayalı icra takibi başlatılmadığı anlaşılmaktadır. Anılan icra dosyasında borçlunun itirazı 24/06/2022 tarihinde tebliğ edildiği halde, İ.İ.K.nın 264/2-4. maddesi uyarınca, alacaklı tarafça, borçluların itirazlarının tebliğinden itibaren 7 gün içinde itirazın kaldırılması veya iptali talebinde bulunulmadığı için ihtiyati haciz hükümsüz kaldığı gerekçesiyle İstanbul Anadolu 14.
@@ -152,6 +170,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden karşı ya
 
 ## İstanbul BAM 45. HD 2023/1791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983161800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... İİK m.156 hükmü çerçevesinde ödeme emrindeki müddet içerisinde borçlu tarafından gerekli itirazın yapılıp yapılmadığı, gerçekten dava tarihi itibariyle kesinleşmiş bir iflas takibinin ele alınması gerekmektedir.
 
 …
@@ -160,6 +180,8 @@ DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE HMK'nin 355. ve 357. maddeleri gere�
 Söz konusu maddeler birlikte değerlendirildiğinde, istinaf başvuru dilekçesinde istinaf nedenlerinin gösterilmediği hallerde Bölge Adliye Mahkemesinin kamu düzeni ile sınırlı olarak inceleme yapması gerekir.Somut olayda, davalı vekiline gerekçeli karar 30/07/2020 tarihinde tebliğ edilmiş, davalı vekili 13/07/2020 tarihli beyanında; dosyayı istinaf ettiklerini, ek dilekçe sunacaklarını beyan etmiş ancak istinaf başvuru gerekçeleri sunulmamıştır. Bu durumda; kamu düzeni ile sınırlı inceleme yapılmış, kamu düzeni yönünden de dava dosyası ve verilen kararda bir eksiklik bulunmadığı görülmekle davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 352/1.d bendi uyarınca reddine karar verilerek aşağıdaki şekilde hüküm tesis dilmiştir.
 
 ## İstanbul BAM 13. HD 2023/1376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934770000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/07/2023 tarih 2023/480 Esas sayılı ara kararında; "....Bu itibarla Mahkemece asıl uyuşmazlığı çözecek nitelikte ihtiyati tedbir kararı verilmesine hukuken imkan bulunmadığı gibi taraflar arasındaki uyuşmazlığın yargılamayı gerektirdiğinden istemde HMK 389 ve devamı madde hükümlerinde ön görülen koşullar gerçekleşmediğinden davacı vekilinin İstanbul Anadolu ...
 

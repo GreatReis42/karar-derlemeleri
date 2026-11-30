@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/9319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214625300)
+
 Davalı ... vekili, çekleri davalı bankadan kullandığı kredilere karşılık temlik ettiğini savunarak davanın reddini istemiştir.
 
 …
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı banka lehine BOZULMASI
 
 ## Yargıtay 19. HD 2016/6977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214837700)
+
 Davalı vekili, davaya konu senetlerdeki imzaların davacı tarafından inkar edilmediğini, işbu menfi tespit davasında ispat yükü üzerinde olan davacının iddiasını yazılı belge ile ispat etmesi gerektiğini bildirerek, davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama sonunda, davacı ile dava dışı ....'in arasında düzenlenen ve daha sonra iptal edilen satış sözleşmesi kapsamında verilen dava konusu iki adet senedin teminat senedi olarak verildiği, ...'in ise borçlu bulunduğu davalı ....'a olan borcundan kurtulmak amacıyla baskı altında bu iki adet senedi boş olarak verdiği ve ....'ın da senetleri bilerek aldığı, iyi niyetli ve dürüst üçüncü bir kişi konumunda bulunmadığı gerekçesiyle davanın kabulüne, davacı .....'ın .... İcra Müdürlüğü'nün .... sayılı icra dosyasına konu bonolardan dolayı borçlu bulunmadığının tespitine karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairemizin ... E., ... K. sayılı ve 28.02.2013 tarihli bozma ilamında ''..... Asliye Ceza Mahkemesi'nin .... E. sayılı dosyasında dava konusu senetlerin de aralarında bulunduğu bir kısım senetler hakkında bedelsiz senedi kullanma suçundan davalı hakkında ceza davası açıldığı anlaşılmaktadır. Mahkemece, 818 sayılı BK'nın 53.
@@ -46,6 +50,8 @@ Mahkemece yapılan yargılama sonunda, davacı ile dava dışı ....'in arasınd
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/33385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175991400)
 
 Davacı, davalıya olan borcuna karşılık 15.12.2009 tarih ve 29.650,00 TL bedelli senet verdiğini, bu senedin tahsilinde sıkıntı çıkması nedeniyle 29.12.2009 tarih ve 26.500,00 TL bedelli senedi teminat olarak verdiğini, daha sonra ilk senedi ödemiş olmasına rağmen davalının kötüniyetli olarak her iki senedi de icra takibine koyduğunu ileri sürerek senetler dolayısıyla başlatılmış olan İcra Müdürlüğünün 2011/2943 sayılı dosyasından borçlu olmadığının tespitine karar verilmesini istemiştir. Birleşen davada ise dava dışı 3.kişiye yapılan 23.000 TL.lik toplam ödemenin davalıdan tahsilini talep etmiştir.
 
@@ -61,6 +67,8 @@ SONUÇ: Birinci bentde açıklanan nedenle temyiz olunan kararın davalı yarar�
 
 ## Yargıtay 19. HD 2015/16567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192521400)
+
 Davacılar, davalı ile şirket ortaklığı konusunda para alışverişi ve görüşmelerinin olduğunu, 22.04.2009 tarihli ortaklık sözleşmesinin birinci maddesinde yer alan 75.000,00 TL bedelli bonoyu davalıya hisse devrinin yapılması hususunda teminat amaçlı olarak verdiklerini, hisse devrinin yapıldığını ve bononun bedelsiz kaldığını, buna rağmen davalının ihtarname çekerek söz konusu bono nedeniyle takip başlatacağını bildirdiğini ileri sürerek davalıya borçlu olmadıklarının tespiti ile 75.000,00 TL bedelli bononun iptaline karar verilmesini talep ve dava etmişlerdir.
 
 Davalı, davanın reddini istemiştir.
@@ -73,10 +81,14 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün davacılar yararına BOZULMASINA 
 
 ## Yargıtay 12. HD 2015/10289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398311200)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı, borçlunun icra mahkemesine yasal 5 günlük sürede yaptığı itirazında, çekin teminat senedi olduğunu ve takip konusu çek nedeniyle borçlu olmadığına ilişkin ... 3.Asliye Hukuk Mahkemesinin 2014/45-150 Esas ve Karar sayılı dava dosyasıyla borçlu olmadığına karar verildiğini ileri sürerek takibin iptalini istediği, mahkemece borçlunun borçlu olmadığına ilişkin menfi tespit davası sonucu verilen karar kesinleşmiş olduğundan itirazın kabulüne, takibin iptaline karar verildiği anlaşılmıştır.TTK.nun 599. maddesinde; " ... keşideci, lehtarla doğrudan doğruya arasında mevcut olan münasebetlere dayanan defileri, müracaatta bulunan hamile karşı ileri süremez. Meğer ki, hamil, poliçeyi iktisap ederken, bile bile borçlunun zararına hareket etmiş olsun" hükmü düzenlenmiştir.Menfi tespit davasında kim alacaklı olarak taraf gösterilmiş ise ona karşı hüküm ifade eder. Somut olayda, takip alacaklısı çekte ciranta olup, keşideci ve lehtar hakkında takip yapmıştır. Menfi tespit davası keşideci ile lehtar arasında görülmektedir.
 Yukarıdaki yasa hükmü gözetildiğinde, alacaklı cirantanın taraf olmadığı menfi tespit davasında verilen karar alacaklıyı bağlamaz. Takip alacaklısı 3. kişi ciranta olup menfi tespit davasının tarafı değildir, bu nedenle anılan karar ona karşı hüküm ifade etmez.O halde mahkemece, borçlunun İİK.nun l69-a/1.nci maddesinde öngörülen nitelikte bir belge ile iddiasını kanıtlayamadığı ve alacaklı tarafından da takip dayanağı çekin teminat senedi olduğuna yönelik bir kabul beyanı bulunmadığı dikkate alınarak istemin reddine karar verilmesi gerekirken kabulüne karar verilmesi isabetsizdir.SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428.
 
 ## Yargıtay 6. HD 2015/9229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113928900)
 
 Menfi tesbite konu icra takibine dayanak yapılan 25.8.2008 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi konusunda bir uyuşmazlık bulunmamaktadır. Sözleşmenin 7 maddesin de "kiracı, kira borcu ortak gider borcu yönetim borçları veya kiralanan yere ait zarar ziyan elektrik, su vb. teminat teşkil etmek üzere 100.000 $ tutarında teminat senedini süresiz kaydı ile hazırlatıp kiralayana verecektir” hükmü vardır. Davacı kiracı bu hükme göre keşidecisi Y. K. A.Ş. ve alacaklısı kiraya veren U. İ. T. S. L. Şti olan 12.6.1998 keşide 30.10.2005 vadeli 100.000 $ bedeli senedi düzenleyerek kiraya verene teslim etmiştir.Kiraya veren davalı bu senedin teminat senedi olarak bildiği halde diğer davalı T.. A..den aldığı kredi borcuna karşılık davalılar arasında yapılan protokol gereği T.. A..ye ciro etmiştir. Ciro alan davalı şirket bononun tahsili için İstanbul 12. İcra müdürlüğünün 2008/18979 esas sayılı takip dosyasında 20.8.2008 tarihinde takibe koymuştur.Davalı kiraya veren U. İ L..
 Ş. takibe konulan senedi kira sözleşmesinin teminatı olarak verildiğini bilerek diger davalıya ciro etmek süretiyle takibe koymasını sağladığı, bu nedenle davalı kiraya veren şirketin kötü niyetli olduğunun kabul edilmesi gerekir. İİK 72/4 maddesine göre borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın %40 ından aşağı olamaz.Hükmüne yer verilmiştir.Bu durumda kiraya veren hakkında davanın kabulü ile icra dosyasında borçlu olmadığının kabulüne karar verildiğine göre kötü niyetli olan davalı şirket aleyhine ve davacı lehine hüküm altına alınan miktar üzerinden %40 kötü niyet tazminatına karar verilmesi gerektiği bu defaki incelemeden anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulüne karar verilmesi gerekmiştir.
@@ -84,6 +96,8 @@ Menfi tesbite konu icra takibine dayanak yapılan 25.8.2008 başlangıç tarihli
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.01.2015 gün ve 2014/6681-2015/532 sayılı onama ilamının kaldırılarak mahalli mahkeme kararının davalı T.. A.. hakkında verilen davanın reddine ilişkin hüküm kısmının ONANMASINA …
 
 ## Yargıtay 13. HD 2014/38991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103182300)
 
 Davacı emlakçı, davalıya ait evi satılması için aracılık yaptığını, davalının sattığı dairelerin iskanı alınmadığından davalıya dairelerin satış bedelinden 9.000 TL nin eksik ödendiğini, iskan alındığı takdirde kalan bu miktarında ödenmesi konusunda anlaştıklarını, davalıya bu bedeli iskanı aldığında ödeneceğinin teminatı olmak üzere kendisi tarafından bir teminat senedi imzalanıp verildiğini ancak davalı iskanı almadığı halde bu senedi sanki bir alacak karşılığı verilmişçesine icra takibine koyduğunu, bu senede dayalı açılan icra takibinden dolayı borçlu olmadığının tespitini istemiştir.
 
@@ -98,6 +112,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2014/6690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105916700)
+
 Asıl ve birleşen dava dosyalarında; 02.02.2009 tarihli "Kafeterya yapımı ve bahçe düzenleme sözleşmesi ve sığınak yapımı karşılığında kafeteryanın bedelsiz olarak 10 yıl işletme sözleşmesi" nin 4. maddesi uyarınca davacı kooperatif tarafından davalı Ş.. İ..'e verilen ve her biri 20.000,00'er TL bedelli 20.09.2009, 20.12.2009 ve 20.01.2010 vadeli bonolardan dolayı davacı kooperatifin davalıya borçlu olmadığının tespitine karar verilmesi istenilmiştir.
 
 …
@@ -105,6 +121,8 @@ Asıl ve birleşen dava dosyalarında; 02.02.2009 tarihli "Kafeterya yapımı ve
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/23890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52799200)
 
 Alacaklının 08/10/2010 tarihinde bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı, borçlunun teminat senedi iddiası ile icra mahkemesine başvurması sonucu Ankara 9. İcra Mahkemesinin 24/11/2011 tarih ve 2010/1109 E.- 2011/1087 K.sayılı kararı ile İİK.nun 170/a maddesi gereğince iş bu takibin iptaline karar verildiği, bu arada borçlu tarafından yine takip dayanağı senedin teminat amaçlı verildiği iddiası ile 09/11/2010 tarihinde açılan menfi tespit davasının Ankara Asliye Onbirinci Ticaret Mahkemesince 16/04/2012 tarih ve 2011/329 E.-2012/97 K.sayılı kararı ile reddine karar verildiği, kararın 31/10/2012 tarihinde kesinleştiği; menfi tespit davasının reddi üzerine alacaklı tarafından aynı senede dayalı olarak 14/05/2012 tarihinde yeniden kambiyo senetlerine mahsus haciz yoluyla takibe başlandığı görülmektedir.
 
@@ -115,6 +133,8 @@ Alacaklının 08/10/2010 tarihinde bonoya dayalı olarak kambiyo senetlerine mah
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2013/12171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453089100)
 
 Davacılar vekili, müvekkillerinin dava dışı şirketteki hisselerinin devrine dair 02.03.2009 tarihli protokol uyarınca davalının yetkilisi ... 'ya kendilerince keşide edilen 203.666 TL bedelli bono verdiklerini, ayrıca ...'nun yöneticilik dönemiyle ilgili olarak geçmiş döneme dair bir ödeme yapması ihtimaline binaen 114.401 TL tutarlı teminat bonosunun da verildiğini, protokolde bu bononun açıkça teminat olarak düzenlendiğinin ve şayet ...'nun bir ödeme yapması halinde hüküm ifade edeceğinin kararlaştırıldığını, anılan bonoyu davalı şirkete ciro ettiğini, davalının da teminat bonosu olduğunu bile bile müvekkilleri aleyhine diğer bonoyla birlikte takibe koyduğunu, borç olan bono bedelinin tüm fer'ileriyle ödendiğini ileri sürerek, teminat bonosu nedeniyle borçlu olmadığının tespitiyle bu bakımdan takibin iptaline, %40 kötüniyet tazminatı hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -132,6 +152,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentte açıklanan nedenlerle davalı vek
 
 ## Yargıtay 19. HD 2012/17158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811870500)
+
 Mahkemece toplanan deliller ve bilirkişi raporuna göre, davacının davalı kuyumcu ile açık hesabı bulunduğu, bir kısım ödemeler yapıldığı, bunun sonucunda 70,69 gr. altın borcunun kaldığı, dava tarihi itibarıyla 22 ayar altın bileziğin gram satış fiyatının 78 TL olması sebebiyle davacının davalıya 5.513,82 TL borcunun bulunduğunun bilirkişi raporunda belirlendiği, ''Faydalı Kuyumculuğa'' ait kartvizitin yazılı delil olarak kabul edildiği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Davacı kambiyo senedine karşı bedelsizlik iddiasına dayanarak menfi tespit isteminde bulunmuş, mahkemece davalının imzası olmayan ve kabul etmediği kartvizit arkasındaki yazılara itibar edilerek davanın kabulüne karar verilmiş ise de kambiyo senedine karşı bedelsizlik iddiasının HUMK 288.vd. maddeleri (HMK 200 vd. maddeleri) uyarınca yazılı belge ile kanıtlaması gerekir. Mahkemece bu esaslar gözetilmeden yazılı şekilde karar verilmesi doğru bulunmamış, mahkeme kararının bu yönden bozulması gerekmiştir.
@@ -139,6 +161,8 @@ Davacı kambiyo senedine karşı bedelsizlik iddiasına dayanarak menfi tespit i
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/8570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754925400)
 
 Davacı, araç kiralama işi ile uğraşan davalıdan 12.09.2008 tarihinde bir araç kiraladığını, ve güvence olarakta davalıya boş bir teminat senedi imzalayıp verdiğini, aynı gün araçla kaza geçirdiğini araçta yaklaşık 1.500,00 TL'lik hasar meydana geldiğini, kendisinin bu hasarı gidermeye hazır olduğunu ancak davalının verdiği boş senedi doldurarak icra takibi başlatacağını beyanla senetle ilgili borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -149,6 +173,8 @@ Mahkemece, davanın reddine karar verilmiş, verilen karar davacı tarafından t
 Dava ,araç kiralama sözleşmesi nedeni ile verilen teminat senedine ilişkin menfi tespit davasıdır. Davacı araç kiralama sözleşmesi nedeni ile verilen teminat senedinin sözleşmeye aykırı doldurulduğunu ileri sürerek davayı açmıştır. Kuralolarak senedin teminat senedi olduğunu ispat külfeti davacıdadır. Nevar ki davalı olayla ilgili verdiği savcılıktaki ifadesinde senedin kiralama sözleşmesine bağlı olarak alındığını ne varki davacının araçla kaza yapması nedeniyle hasar bedelini karşılamak için doldurulduğunu savunduğuna göre senedin teminat senedi olduğu hususu açıklığa kavuşmuştur. Bu durumda mahkemece kaza ile ilgili kiralanan araca verilen hasarın bilirkişi tarafından da tespit ettirilmiş olduğu gözetilerek 3.000,00 TL dışındaki miktardan menfi tespit davasının kabulüne karar verilmesi gerekirken, yazılı şekilde davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
 
 ## Yargıtay 15. HD 2006/4298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860386700)
 
 Davacı iş sahibi ile davalı yüklenici... Reklamcılık Turizm Ticaret Limited Şirketi arasında, davacının işlettiği “Bar” niteliğindeki iş yerine reklam panosu yapılmasına ilişkin sözlü olarak sözleşme yapıldığı tarafların kabulündedir. İş bedeli ise 1.350.000.000 TL tutarında ve götürü olarak kararlaştırılmıştır.
 

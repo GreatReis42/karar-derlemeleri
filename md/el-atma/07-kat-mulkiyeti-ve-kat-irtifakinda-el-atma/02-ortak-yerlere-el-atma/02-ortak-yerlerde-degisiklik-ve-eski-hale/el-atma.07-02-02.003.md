@@ -250,7 +250,7 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801946700)
 
-634 sayılı Kat Mülkiyeti Yasası'nın 19. maddesine aykırılık iddiasıyla açılan davalarda husumetin davaya konu aykırılıkları gerçekleştiren kişiler yanında, kat maliklerine de - verilecek karar hukuki durumlarını etkileyeceğinden- yöneltilmesi gerekmektedir. Dosya içindeki tapu kayıt örneğinin incelenmesinden, davaya konu 1 numaralı bağımsız bölüm malikinin Belgin Sandıklı olduğu halde bu kişinin taraf olarak davada yer almadığı anlaşılmaktadır.
+634 sayılı Kat Mülkiyeti Yasası'nın 19. maddesine aykırılık iddiasıyla açılan davalarda husumetin davaya konu aykırılıkları gerçekleştiren kişiler yanında, kat maliklerine de - verilecek karar hukuki durumlarını etkileyeceğinden- yöneltilmesi gerekmektedir. Dosya içindeki tapu kayıt örneğinin incelenmesinden, davaya konu 1 numaralı bağımsız bölüm malikinin ... olduğu halde bu kişinin taraf olarak davada yer almadığı anlaşılmaktadır.
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2010/10432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966042600)
+
 Davada, dava dışı kiracının tükettiği elektrik borcunun (yeni abonelik tesisi için) davalı idareye ödenmek durumunda kalındığı, oysa kiracının borcundan sorumlu olunmadığı, böylece borçlu bulunmadığı hususunun tespiti ile yapılan ödemenin geri tahsili istenilmiş; mahkemece, istirdat davası için öngörülen 1 yıllık sürede dava açılmadığı gerekçesiyle istemin reddine karar verilmiştir.
 
 …
@@ -29,6 +31,8 @@ Davada, dava dışı kiracının tükettiği elektrik borcunun (yeni abonelik te
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA 10.06.2010 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2010/8756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969107500)
 
 Davacı vekili dilekçesinde; müvekkilinin davalı sitenin eski yöneticisi olduğunu, yöneticilik yaptığı dönemle ilgili olarak site kapıcısı ...'in sitede çalıştırıldığı dönemde sigorta ettirilmemesinden dolayı davalı site aleyhine eski SSK (şimdi SGK) ... Sigorta İl Müdürlüğü'nce idari para cezası, prim, işçilik cezası kesildiğini, site aleyhine kesilen bu cezanın davalı site yönetimi tarafından ödenmesi üzerine, davalı tarafından müvekkili aleyhine Denizli 1.İcra Müdürlüğü'nün 2003/6711 sayılı dosyası ile 11.761,20 TL asıl ve 1.437,52 TL işlemiş faiz alacağı toplamı 13.198,73 TL alacak için icra takibi yapıldığını, icra takibi aşamasında müvekkiline ait olmayan bu borcun müvekkili tarafından icra tehdidi altında olması nedeniyle 12.5.2004 tarihinde 14.500 TL ödemede bulunulduğunu ileri sürerek 14.500 TL'nin İcra İflas Kanunu 72.maddesi gereği istirdadı istenilmiştir, …
 
@@ -42,9 +46,11 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2010/4141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17005100)
+
 Davalı vekili, zamanaşımı ve husumet itirazlarında bulunmuş, bununla birlikte davacı tarafın takip dosyasında borcu kabul ettiğini, ödemede bulunurken ihtirazı kayıt koymadığını belirterek davanın reddini istemiştir.
 
-Mahkemece, davacı tarafın 12.000.00 TL bedelli çek yönünden açtığı davanın ödeme tarihi olan 24.02.2007 tarihinden, İİK.nun 72.maddesinde öngörülen 1 yıllık süre sonrasında 24.03.2008 tarihinde açıldığı gerekçesiyle zamanaşımı yönünden reddine karar verilmiş, diğer 15.000.00 TL bedelli çek yönünden ise, bu çekin davacı tarafından önce dava dışı Mehmet Erçin'e verildiği, bu kişi tarafından davalıya geçtiği iddiasının davalı tarafça ispat edilemediği, çek metnine göre davacının çeki davalı şirkete teslim ettiği, ancak karşılığında malların gönderilmediği gerekçesiyle davanın kabulüne karar verilmiş, hüküm her iki taraf vekilince temyiz edilmiştir.
+Mahkemece, davacı tarafın 12.000.00 TL bedelli çek yönünden açtığı davanın ödeme tarihi olan 24.02.2007 tarihinden, İİK.nun 72.maddesinde öngörülen 1 yıllık süre sonrasında 24.03.2008 tarihinde açıldığı gerekçesiyle zamanaşımı yönünden reddine karar verilmiş, diğer 15.000.00 TL bedelli çek yönünden ise, bu çekin davacı tarafından önce dava dışı ...'e verildiği, bu kişi tarafından davalıya geçtiği iddiasının davalı tarafça ispat edilemediği, çek metnine göre davacının çeki davalı şirkete teslim ettiği, ancak karşılığında malların gönderilmediği gerekçesiyle davanın kabulüne karar verilmiş, hüküm her iki taraf vekilince temyiz edilmiştir.
 
 …
 
@@ -53,6 +59,8 @@ Dava konusu 12.000.0.-TL bedelli çek takibe konu yapılmamıştır. İİK.nun 7
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 18. HD 2010/3187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807118700)
 
 Davacı vekili dava dilekçesinde müvekkili ...’ın Işıklar Askeri Lisesinde okurken 30. Mart 2004 tarihinde okulla ilişiğinin kesildiğini, askeri okula girerken verilen yüklenme senedi gereğince adlarına 21.460.144.595 TL.(21.460,14YTL) borç tahakkuk ettirildiğini, borcunu icra takibine muhatap olmamak için en son 19.10.
 
@@ -63,6 +71,8 @@ Açıklanan bu belgeler doğrultusunda davacıların yüklenme senedinde bulunma
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 14. HD 2009/3875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849732000)
 
 Davalı, hak düşürücü sürenin geçtiğini, davada kendisine husumet yöneltilemeyeceğini, kaldı ki davada dayanılan bazı basın organlarında çıkan haberlerin kaynağının kendisi olmadığını, açılan davanın reddini savunmuştur.
 
@@ -76,6 +86,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/10324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851418800)
+
 Davalı ödemede temerrüde düşen davacının istemde bulunamayacağını davanın reddini savunmuştur.
 
 Mahkemece mülkiyet aktarımına ilişkin davanın biçim koşuluna uyulmadığından, ikinci kademedeki satış bedelinin istirdatı isteminin ise zamanaşımı gerçekleştiğinden, reddine karar verilmiştir.
@@ -87,6 +99,8 @@ Sözleşme geçersiz olunca Borçlar Kanunun 61. maddesindeki «haklı bir sebep
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/5233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888707000)
 
 Davalı vekili, İİK.nın 72/7. maddesi uyarınca davanın (1) yıllık hak düşürücü süre içinde açılmadığını, davacının aynı zamanda esas borçlu olması nedeni ile limiti aşan miktardan da sorumlu olduğunu, davacının maddi hukuk bakımından müvekkiline borçlu olduğunu, davacının kötüniyetli olarak dava açtığını, müvekkilinin davalıdan alacaklı olduğu miktar nedeni ile takas mahsup talebinde bulunduklarını belirterek davanın reddi gerektiğini savunmuştur.
 
@@ -212,6 +226,8 @@ Davalı vekili ibraz ettiği cevap dilekçesinde özetle; İstirdat davalarında
 Davacı vekilinin istinaf talebinin KABULÜ İLE; ... Asliye Ticaret Mahkemesi'nin 25/06/2025 tarih, ... Esas ... Karar sayılı kararının HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2026/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191388900)
 
 Davacı vekili dava dilekçesi ile; İstanbul'da 10-13 Haziran 2020 tarihleri arasında düzenlenecek olan ... ... Sanayi Fuarına müvekkili şirketin katılımı hususunda taraflar arasında Fuar Katılım Sözleşmesi imzalandığını, müvekkilinin fuar katılım bedeli olarak kararlaştırılan 15.701,14 TL'nin ödenmesi amacıyla davalı şirkete senetler verdiğini, ancak davalının fuarı iptal ettiğini, sözleşmenin 2. maddesi uyarınca fuar iptali halinde ödenen katılım ücretinin iade edilmesi gerektiğini, ancak davalının senetleri iade etmediğini ve senetlere dayanarak İstanbul .... İcra Dairesi'nin .....
 

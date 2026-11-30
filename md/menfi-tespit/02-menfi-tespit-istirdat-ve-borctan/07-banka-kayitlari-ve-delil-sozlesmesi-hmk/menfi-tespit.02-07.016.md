@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052093800)
+
 Dava, kambiyo senedinin (bono) bedelsiz olduğu iddiasına dayalı borçlu olmadığının tespiti(menfi tespit) davasıdır.
 
 …
@@ -41,6 +43,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## Adana BAM 9. HD 2024/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043565300)
+
 Davalı cevap dilekçesi ile; Görevli mahkemenin ticaret mahkemesi olduğunu, görevsizlik kararı verilerek, dosyanın görevli ve yetkili ... Asliye Ticaret Mahkemesi'ne gönderilmesini, T.C. ...
 
 …
@@ -57,6 +61,8 @@ Somut olayda, genel kredi sözleşmelerinden kaynaklanan alacağın tahsiline y�
 ipotekli taşınmaz ve araç satışlarından kaynaklı tahsilatlar ile tahsilat tarihleri belirlenmek suretiyle davacının dava tarihi itibariyle borcunun bulunup bulunmadığı tespit edilerek oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile davanın kabulüne karar verilmesi isabetli görülmemiştir.
 
 ## İzmir BAM 17. HD 2024/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034107000)
 
 Davalı vekili cevap dilekçesi ile özetle; müvekkili tarafından davacı hakkında başlatılan icra takibinin cari hesap kayıtlarına dayalı olduğunu, davacı tarafından alacağının dayanağı olduğu ileri sürülen cari hesap kayıtlarında yer alan iade faturaları ve ürün iadeleri müvekkiline gönderilmediği için bu faturaların müvekkili tarafından kabulünün mümkün olmadığını, müvekkiline iade edilen ürün bulunmadığını, davacı alacağının olmadığını, müvekkilinin davacıdan olan alacağının cari hesaba dayandığını, davalı tarafın cari hesap kayıtlarına ilişkin herhangi bir itiraz ileri sürmediğini belirterek, davanın reddine karar verilmesini istemiştir.
 
@@ -76,6 +82,8 @@ olduğu anlaşıldığından davacı vekilinin yerinde bulunmayan istinaf kanun 
 
 ## Ankara BAM 22. HD 2024/872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050631700)
+
 Davacılar vekili Asliye Hukuk Mahkemesine hitaben düzenlediği dava dilekçesinde özetle; müvekkili şirketin borçlu, diğer müvekkili ...'ün kefil olarak yer aldığı 14/07/2011 tanzim, 08/08/2013 vade tarihli ve 15.000.000,00 TL tutarlı senede dayalı olarak davalı tarafından müvekkilleri aleyhine kambiyo takibi başlatıldığını, müvekkillerinin icra hukuk mahkemesine borca ve imzaya itiraz ettiklerini, icra hukuk mahkemesi tarafından takibin durdurulmasına karar verildiğini, senetteki sahtelik iddiasını daha detaylı bir şekilde inceleme imkan ve yetkisine genel mahkemelerin sahip olması nedeniyle işbu davanın açıldığını, müvekkili şirketin senedin tanzim tarihindeki yetkililerinin ... ve ... olduğunu, senetteki imzaların yetkililere ait olmadığını, davalı aleyhine evrakta sahtecilik suçundan ceza soruşturmasının devam ettiğini, davalının birçok kamu davasında sanık olarak yargılandığını, resmi belgede sahtecilik suçundan hüküm giydiğini, davalı tarafın icra dosyasına sunduğu müvekkil şirkete ait olduğu ileri sürülen imza sirkülerindeki imzanın müvekkil şirket yetkilisine değil, şirket bünyesinde bir ara çalışan ve şirketin katıldığı sözleşmeleri imzalama yetkisi verilen ... isimli şahsa
 ait olduğunu belirterek müvekkillerinin borçlu olmadığının tespiti ile senedin iptaline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile dava konusu alacağın %20'sinden aşağı olmamak üzere kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -89,6 +97,8 @@ Davalı vekili cevap dilekçesinde özetle; imzaya itirazla ilgili olarak açıl
 anlaşılarak, tüm suçlardan ayrı ayrı beraatlerine karar verilmiştir. " ifadelerine yer verildiği görülmüştür.
 
 ## Erzurum BAM 3. HD 2024/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018862800)
 
 Davacı tarafından dava dilekçesinde özetle; müvekkilinin aleyhine Erzurum ... İcra Dairesinde 2019/...
 
@@ -107,6 +117,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, mahkemece verile
 
 ## Adana BAM 9. HD 2024/801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035443800)
+
 Davalı vekili cevap dilekçesinde özetle; davacı ile 05/12/2016 tarihinde 300.000,00.TL limitli ve 26/04/2017 tarihinde 410.000,00.TL limitli genel kredi ve teminat sözleşmelerinde müteselsil kefil sıfatı bulunduğunu, noter tasdikli hisse devir sözleşmesi ile şirketteki payını devrederek ortaklıktan ayrıldığını, bu sebeple şirketin kullanacağı kredilerde kefil olarak sorumlu olmaması gerektiğinin hukuka aykırı olduğunu, davanın reddi gerektiğini, genel kredi ve teminat sözleşmesi ile Adana Mahkemelerinin yetkili kılındığını, davanın reddi gerektiğini, davacının menfi tespit açmakta hukuki yararının bulunmadığını, davacının icra tehdidi altında bulunmadığını ayrıca müteselsil kefaletinin hukuken geçerli olduğunu, davacının pay devrinden önce akdedilmiş genel kredi ve teminat sözleşmesinden doğan sorumluluğunun devam ettiğini, aksi yönündeki iddialarının kabul edilemez olduğunu, davacının kefalet sözleşmeleri tahtında çek risklerinin devam ettiğini, GKTS tahtında verilen business karttan kefaleten sorumluluğunun devam ettiğini, bu nedenlerle davanın ilk olarak usulden reddini, aksi halde hukuki dayanaktan yoksun davanın esastan reddini talep etmiştir.
 
 …
@@ -121,6 +133,8 @@ DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere göre kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, celp edilen banka kayıtları ve bilirkişi raporunda da belirtildiği üzere davacının kefaletinin bulunduğu kredi sözleşmelerinden kaynaklı dava dışı şirketin davalı bankaya her hangi bir borcunun bulunmadığı, bankanın şirkete vermiş olduğu çek yaprağından kaynaklı sorumluluğunun da sona erdiği, davacının kefaleti bulunmayan 20/06/2018 tarihli kredi sözleşmesine dayalı olarak kullandırılan krediden de sorumlu tutulamayacağı, ancak bütün bu kredi sözleşmelerinden dolayı davalı banka tarafından davacıya tebliğ edilen her hangi bir hesap kat ihtarı ya da davacı aleyhine girişilen bir icra takibi bulunmadığı, bu haliyle davacının iş bu davayı açmakta kanunen korunmaya değer bir hukuki yararının bulunmadığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 ## Ankara BAM 21. HD 2024/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040653600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili hakkında ... Şubesi tarafından Ankara 2.İcra Müdürlüğü'nün 2008/19269 sayılı dosyası ile icra takibi yapıldığını, daha sora alacağın ... AŞ'ye devredildiğini, takibin yenilenerek 2013/6892 sayısını aldığını, müvekkilinin 07/10/2013 tarihli muhtıra tebliği suretiyle takipten haberdar olduğunu, alacağın dava dışı borçlu ...
 
@@ -152,6 +166,8 @@ Somut olayda; Dairemizin 18/11/2020 tarih ... Esas - ... Karar sayılı ilamıyl
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince Denizli Asliye Ticaret Mahkemesi'nin 17/03/2021 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2024/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023112700)
 
 Davalı vekilinin cevap dilekçesinde özetle; müvekkilinin icra takibine konu bononun son cirantası ve yetkili hamili olduğunu, senedin lehtarı olan...'nun bir borcuna karşılık olarak bu senedi müvekkiline verdiğini, bononun vade tarihi gelmesine rağmen davacının herhangi bir ödeme yapmadığını, davacı ile... arasındaki temel hukuki ilişkiyi müvekkilinin bilmediğini, davacının 25/12/2018 tarihinde İcra Müdürlüğü'ne gelerek borcu kabul ettiğini ve ödeme taahhüdünde bulunduğunu, şimdi ise borcunun bulunmadığını iddia ettiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 

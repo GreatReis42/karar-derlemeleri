@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183726900)
+
 Davacı vekili, müvekkilinin 11.10.2012 günü rahatsızlığı nedeni ile davalı hastaneye müracaat ederek diğer davalı doktora muayene olduğunu, bu muayene esnasında yanında daha önce devlet hastanesinde yaptırdığı tahlil sonuçlarını da götürdüğünü, davalı doktorun sadece bu tahlillere bakarak yeniden tahlil yaptırmadan, Guatr rahatsızlığı olduğunu, ertesi gün ameliyat edilmesi gerektiğini söylediğini, ameliyatın basit olduğunu ve 2 gün içinde taburcu olabileceğini belirterek kendisini ameliyata aldığını, ameliyattan 1 gün sonra durumunun ağırlaştığını, davalı doktorun kendisini tetkik ettikten sonra acil olarak ..
 
 …
@@ -39,10 +41,14 @@ Davalı ... Tesisleri San. ve Tic. A.Ş. vekili; alınan tüm raporlardan da anl
 
 ## Yargıtay 11. HD 2025/4431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169112400)
+
 Kişi hürriyeti ve güvenliğini düzenleyen Türkiye Cumhuriyeti Anayasası'nın (Anayasa) 19. maddesinde belirtilen esaslar dışında bir muameleye maruz kalan kişilerin uğradıkları zararların giderimi sorumluluk/tazminat hukukunun genel prensiplerine göre devletçe giderileceği anılan hükmün son fıkrasında düzenlenmiştir. Bu hükümden hareketle her türlü zararın gideriminin hukuki dayanağının sorumluluk hukukunun genel prensipleri olduğunun kabulü gerekir. Söz konusu prensipler Türk Borçlar Kanunu'nda (TBK) genel olarak düzenlenmiştir. Uyuşmazlık konusu haksız fiil niteliğinde olan trafik kazası olup ilgili prensipler TBK'nın 59 ve devamı maddelerinde düzenlenmiştir. Uyuşmazlığın çözümünde esas alınması gereken prensip ise "illiyet" bağıdır. Bu bağ, hukuki sonuç ile sonucu ortaya çıkaran olguların arasındaki bağı belirten hukuki bir terimdir. Diğer bir ifade ile illiyet, nedeni sonuca bağlayan bağdır (Özcan, Hüseyin: Ansiklopedik Hukuk Sözcüğü, Seçkin, ... 1985, s. 359). Hem ceza hukukunda hem de sorumluluk hukukunda bir kişinin sorumlu tutulabilmesi için illiyet bağının varlığı aranır. Diğer bir ifade ile sorumlu tutulabilme neden-sonuç ilişkisinin kurulmasına bağlıdır.
 Somut olayda ise illiyet bağı, alkolle trafik kazası arasında kurulmalıdır. Bu bağlamda illiyet bağının varlığından söz edebilmek için, alkollü olmakla trafik kazası arasında ilişki kurulması gerekir. Bu ilişki ancak trafik kazasının alkolün etkisiyle meydana gelmesi ile kurulabilir.
 
 ## Yargıtay 3. HD 2025/4016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180398300)
 
 Davacılar vekili; 12.02.2016 tarihinde davalı hastanede bebeklerinin doğumun gerçekleştiği sırada bebeğin saçlı başının görünmesine rağmen davalı hastane çalışanı ...'in ilgili doktorun gelmediği gerekçesi ile doğumu başlamış olan bebeği davacı anne ...’in uyarısına rağmen önce eli ile itekleyerek bebeğin rahim içinde kalmasına neden olduğunu, tampon yaparak bebeğin ana rahminden çıkışını engellediğini, bebeğin uzunca bir süre bu şekilde kaldığını ve doktorun gelmesinin beklendiğini, bilahare doktorun gelmesi ile bebeğin başının serbest bırakıldığını ve doğumun gerçekleştiğini, bebeğin yaklaşık onbeş dakika kadar ana rahmine geri itilmesi ile havasız kaldığını, bu durumdan dolayı bebeğin yoğun bakım ünitesine alınması gerektiği davalı hastanede de yoğun bakım ünitesi bulunmadığından ...
 
@@ -65,6 +71,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanunun 371. madde
 
 ## Yargıtay 3. HD 2025/2007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156034200)
+
 Davacılar vekili; müvekkillerinin oğlu ...'in 03.10.2011 tarihinde öğrenci olduğu okulun bahçesinde davalılardan ... tarafından darp edildiğini ve Devlet Hastanesinde bir müddet tedavi edildiğini, ardından Adana iline sevk edildiğini ve 09.12.2011 tarihinde tedavi edildiği hastanede kurtarılamayarak vefat ettiğini, olayın davalılardan ...'ın anlattığı gibi olmadığını, sadece itekleme ile yüzdeki derinin kalkarak sıyrılmasının mümkün olmadığını, davalı ...'ın meydana gelen olayda kasti hareket ettiği ve kusurlu olduğunu, davalılardan anne ve babanın ise çocukları üzerinde gözetim ve denetim görevlerini özenle yerine getirmediklerini, bu nedenle çocuklarının fiillerinden sorumlu olduklarını, müvekkillerinin çocuklarının ölümü nedeni ile onun maddi desteğinden yoksun kaldıklarını ileri sürerek; 3.000,00 TL maddi ve 50.000,00 TL manevi tazminatının davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -82,6 +90,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanunun Geçici 3. maddesi atfı
 
 ## Yargıtay 3. HD 2025/1723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170287700)
+
 Davacılar vekili; müvekkillerinin anneleri ...'nın 18.08.2017 tarihinde karın bölgesinden sancılanması üzerine davalı hastaneye götürdüklerini, davalı hastanenin acil servisinde yapılan ilk kontrollerde safra kesesinde taş olduğu ve yatışının yapılması gerektiğinin belirtilmesi üzerine davalı doktor ... tarafından ameliyata alındığını, ameliyat sırasında aort yan damarında kesi oluşması üzerine kalp damar cerrahı ile ameliyatın devam ettiğini, ameliyat sonrası yoğun bakıma alındığını, aynı gün kesiden kaynaklı kanamanın tekrar başlaması üzerine yeniden ameliyat olup, ameliyat sonrası tekrar yoğun bakıma a1ındığı 19.08.2017 tarihinde vefat ettiğini belirterek, operasyon esnasında aort yan damarlarında yapılan hatalı kesiden kaynaklı kanama nedeniyle ölüm olayında sorumlu olmaları nedeniyle fazlaya ilişkin hakları saklı tutularak davalılardan 2.000,00 TL destekten yoksun kalma tazminatı ile 1.000,00 TL hastane ve defin gideri zararı ve 600.000,00 TL. manevi tazminatın tahsilini talep etmiş, yargılama sırasında verdiği 12.03.2021 tarihli dilekçe ile hastane ve defin masraflarına ilişkin 1.000,00 TL maddi tazminat talebini atiye bırakmıştır.
 
 …
@@ -98,6 +108,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130301900)
+
 Davalı vekili cevap dilekçesinde; zamanaşımı itirazlarının olduğunu, hekimin yapılan işlem sonucu sorumluluğunun doğabilmesi için hukuka aykırı eylem, kusur, zarar, nedensellik bağı şartlarının birlikte gerçekleşmesi, sorumluluğun belirlenebilmesi için konusunda uzman bilirkişilerden rapor alınması, davacının maddi zararını ve sebebini somut delillerle kanıtlaması gerektiğini, ayrıca manevi tazminat taleplerinin zenginleşmeye sebep olacak yükseklikte ve fahiş olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -110,6 +122,8 @@ Sigortası Genel Şartlarına göre yerinde görülmediği, uyuşmazlık haksız
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin, davacılar ... ve ...'a yönelik temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/8281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101120800)
 
 Davacılar vekili dava dilekçesinde;
 24.08.2017 tarihinde müvekkillerinden ..., ... ve ...'ın davalı şirkete ait otobüste yolcu olarak bulunduğunu, sürücünün direksiyon hakimiyetini kaybetmesi sonucu tek taraflı trafik kazası meydana geldiğini, kazada 8 kişinin öldüğünü, 35 kişinin de yaralandığını, kaza neticesinde müvekkillerinden ...'ın çene kemiğinin kırıldığını, yüzünde sabit eser kaldığını, ...'in basit tıbbi müdahale ile giderilemeyecek derecede yaralandığını, ...'in ise çok ağır surette yaralandığını, uzun süre yoğun bakımda kaldığını, konuşma yeteneğini yitirdiğini, motor değerlerinin halen çok düşük olduğunu, epilepsi nöbetleri olduğunu, bakıcı olmaksızın yaşamasının mümkün olmadığını, bu süreçte müvekkillerinin yüksek miktarda harcama yaptığını, manevi zarara uğradığını, davacılardan ...'nın da annesinin bakımını üstlenip anne sevgi ve şefkatinden yoksun kalması nedeniyle büyük üzüntü yaşadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere müvekillerinin maddi zararları nedeniyle herbiri için şimdilik 1.000,00'er TL olmak üzere toplam 3.000,00 TL'nin ve manevi tazminat olarak ... için 50.000,00 TL, ... için 100.000,00 TL, ... için 100.000,00 TL ve ... için 600.000,00 TL'nin kaza tarihinden
@@ -130,6 +144,8 @@ davacıya verilmesine, davacı ... için 75.000,00 TL manevi tazminatın kaza ta
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2024/4114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065472300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkili işveren tarafından yürütülen bir iş dolayısıyla yaralanmadığını, işçiler arasında çıkan kavganın ne müvekkili işveren ile ne de yaptıkları iş nedeniyle ortaya çıktığını, bu nedenle olayın iş kazası sayılamayacağını, müvekkili şirket hakkında da herhangi bir ceza soruşturması da başlatılmadığını, SGK'nın da tahkikat yapmadığını, davacının yaralanmasında müvekkili şirketin sorumluluğu olmadığını, davacının zararının işyeri koşullarından veya işletmeye özgü tehlikeden doğmadığını, davacının dava dışı Sebahattin ile yaptığı kavgada küfür hakaret vs edip etmediği dolayısıyla kusuru olup olmadığı hususunda ceza davasının sonucunun beklenmesinin gerektiğini, müvekkili şirketin işyerinde işsağlığı ve güvenliğiyle ilgili tüm önlemleri aldığını, davacının müvekkili şirketi geçmişe dönük olarak ibra ettiğini bu nedenle müvekkili hakkında dava açmasının haksız olduğunu, tüm açıklanan nedenlerle haksız ve mesnetsiz açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -153,6 +169,8 @@ Somut olayda zararlandırıcı olay nedeniyle yaralanan sigortalının davalı i
 
 ## Yargıtay 3. HD 2024/3321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114312600)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -173,6 +191,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2024/2349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096325200)
+
 Davacılar vekili birleşen davada; İskenderun 1.Asliye Hukuk Mahkemesinde işgücü kaybı tazminatı, yapılan ameliyata ilişkin tedavi gideri ve manevi tazminata ilişkin açmış oldukları davada davalıların kusurlu olduklarının tespit edildiğini, bu nedenle Küçük ... için yaşam boyu bakıcı gideri tazminatının talebinin gerektiğini, davanın kabulü ile 1.699.355,07 TL bakıcı giderinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -185,6 +205,8 @@ Tüm bu açıklamalar ile yukarıda yer verilen Hukuk Genel Kurulu kararı ve Da
 Yukarıda 5. bentte yazılı gerekçelerle Bölge Adliye Mahkemesi kararının hüküm fıkrasının 2 ve 3 numaralı bentlerinin hükümden çıkartılarak, yerine; ''Harçlar Kanunu gereğince alınması gereken 231.892,03 TL istinaf karar harcından davalı ... tarafından peşin yatırılan 57.973,00 TL ve davalı ... Hastanesi A.Ş. tarafından peşin yatırılan 57.918,60 TL'nin mahsubu ile bakiye 173.851,03 TL'nin (davalı ... 173.796,63 TL'sinden sorumlu olmak üzere) davalılardan müştereken ve müteselsilen tahsili ile Hazineye irat kaydına'' ibarelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089238000)
 
 Davalı ...
 
@@ -203,9 +225,11 @@ Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428 inci maddesi gere�
 
 ## Yargıtay 3. HD 2024/1852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092171200)
+
 Davacı vekili kısmi olarak açtığı davasını 18.07.2016 tarihli ilk aktüerya hesap bilirkişi raporundan sonra ıslah etmiş, 08.09.2016 tarihli ıslah dilekçesi ile hem maddi, hem de manevi tazminat talepleri yönünden hüküm altına alınacak miktara 11.09.2008 olay tarihinden itibaren yasal faiz işletilmesini talep etmiş ve bilirkişi raporu doğrultusunda davacı ... yönünden maddi tazminat talebini 1.895.844,81 TL olarak arttırmıştır. Her ne kadar davacı vekili 30.05.2022 tarihli duruşmada davayı 2 nci kez ıslah etmek için süre talep etmiş ise de 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 176/2 nci maddesi gereğince ıslah bir kez yapılabileceğinden davacı vekilinin ıslah talebi aynı duruşmada verilen ara karar ile reddedilerek sözlü yargılamaya geçilmiştir.
 
 …
 
-Manevi tazminat yönünden yapılan değerlendirmede; Anayasa ve yasa hükümleri, Yargıtay içtihatları, ceza dosyası, toplanan deliller, taraf beyanları, tanık anlatımları ve dosya kapsamı nazara alındığında davalı ... Atılganın fiilinin davacının vücut bütünlüğüne hukuka aykırı şekilde saldırıda bulunulduğu ve görme kaybına sebep olduğu, bu nedenle ceza yargılamasında taksirle yaralama suçundan mahkumiyetine karar verilmiş olması, görme kaybının ağır cismani zarar olması hususu da dikkate alınarak davalı ... ve davalı şirket yönünden; davacılar yararına manevi tazminata karar vermek gerekmiştir. Görme kaybı nedeni ile anne baba için TBK 56/2 gereği ağır cismani zarar söz konusu olduğundan manevi tazminata hükmetmek gerekmiştir.
+Manevi tazminat yönünden yapılan değerlendirmede; Anayasa ve yasa hükümleri, Yargıtay içtihatları, ceza dosyası, toplanan deliller, taraf beyanları, tanık anlatımları ve dosya kapsamı nazara alındığında davalı ... fiilinin davacının vücut bütünlüğüne hukuka aykırı şekilde saldırıda bulunulduğu ve görme kaybına sebep olduğu, bu nedenle ceza yargılamasında taksirle yaralama suçundan mahkumiyetine karar verilmiş olması, görme kaybının ağır cismani zarar olması hususu da dikkate alınarak davalı ... ve davalı şirket yönünden; davacılar yararına manevi tazminata karar vermek gerekmiştir. Görme kaybı nedeni ile anne baba için TBK 56/2 gereği ağır cismani zarar söz konusu olduğundan manevi tazminata hükmetmek gerekmiştir.
 Tarafların ekonomik ve sosyal durumu, haksız fiilin niteliği, olay tarihindeki paranın alım gücü, tarafların kusuru ve olaya etki eden tüm etmenler göz önüne alınarak, davacıların manevi zararının bir nebze olsun giderilmesi için manevi tazminat isteminin kısmen kabulü ile davacı ... yönünden, 30.000,00 TL, diğer davacılar anne ve baba için ayrı ayrı 15.000,00 TL'er olmak üzere toplam 60.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve Tasfiye Halinde Özel Halkalı Sağlık Hiz. ve Tic. Aş'den alınarak davacılara verilmesine, fazlaya dair manevi tazminat talebinin reddine karar vermek gerekmiştir. Davalı ...'in ise dava konusu olay nedeni ile herhangi bir kusur yada ihmali olmadığından hakkında açılan manevi tazminat davasının reddine karar vermek gerekmiştir.

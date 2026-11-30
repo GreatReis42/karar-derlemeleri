@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993678000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı Nisan Organik Doğal Ürünleri San. Tic. Ltd.
 
 …
@@ -42,6 +44,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/7523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990180500)
+
 Davacı vekili dava dilekçesinde; davalı ... ile müvekkilinin anne ... olduklarını, davalı ... Trabzon 1. İcra Müdürlüğünün 2013/11345 E. sayılı dosyasındaki borcuna istinaden müvekkilinin borçlu olmamasına karşı borçlu görünerek senedi imzaladığını, icra dosyasındaki tüm borcu ödeyerek dosyayı kapattığını, davalı ...'ın kötü niyetli olarak icra dosyasını eşi davalı ...'a temlik ettirdiğini ve dosyayı dayanaksız biçimde müvekkiline yönelttiğini ve taşınmazına haciz konularak satış aşamasına getirildiğini ileri sürerek müvekkilinin icra dosyası yönünden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Noterliğinin 07/08/2017 tarih ve 13614 yevmiye numaralı alacağın devri sözl
 Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981251300)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili ile dava dışı borçlu ... aleyhine ilamsız icra takibi başlattığını, müvekkilinin kendisine gelen ödeme emrini zuhulen maaş haczi yazısı olarak yorumlayıp eski işçisi ...’ın 20.06.2011 tarihinde iş yerinden ayrıldığını belirtir yazıyı verdiğini, ancak takibin kendisine yöneltildiğini anlamadığından ödeme emrine itiraz etmediğini, takibin şeklen kesinleştiğini, banka hesaplarına haciz konulunca takipte kendisinin de borçlandırılmak istendiğini anladığını, oysa davalıya hiçbir borcunun bulunmadığını, alacaklı olduğunu davalının ispatlaması gerektiğini ileri sürerek müvekkilinin Küçükçekmece 1. İcra Müdürlüğünün 2011/4534 E. sayılı dosyasından borçlu olmadığının tespitini, %40 oranından az olmayacak şekilde davalının tazminata mahkum edilmesini talep etmiştir.
 
@@ -80,6 +86,8 @@ Davalı vekili ile katılma yoluyla davacı vekilinin yerinde görülmeyen tüm 
 
 ## Yargıtay 11. HD 2023/6000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981407200)
+
 Davacı vekili dava dilekçesinde; müvekkili aleyhine iki adet çeke istinaden ilamsız icra yoluyla icra takibi yapıldığını, takibe dayanak çeklerin aralarında ticari ilişki olacağı inancı ile davalıya verildiğini, ancak hiçbir ilişki kurulmadığını, çeklerin ciro ile üçüncü kişilere geçtiğini, bu kişilere borç olmadığı halde çekleri geri almak için havale yolu ile para gönderildiğini ileri sürerek çekler sebebiyle borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -98,6 +106,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/4413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933302800)
+
 Davacı vekili; müvekkilinin davalı şirketin bayisi olduğunu, aralarındaki sözleşme gereği bir kısım malların davalı şirket tarafından davacıya teslimi karşılığında davalı şirkete 34.000,00 TL bedelli çeklerin verildiğini, davalının göndermediği mallar sebebiyle ayrıca davacıya borcunun da bulunduğunu, taraflar arasında imzalanan mutabakat mektubuna göre davacının davalı şirketten 52.498,00 TL alacağının olduğunu ileri sürerek dava konusu çeklerden dolayı borçlu olmadıklarının tespitini talep etmiştir.
 
 …
@@ -109,6 +119,8 @@ Davalı, cevap dilekçesi vermemiştir.
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davacı tarafından davalıya 24.04.2012 tarihli 4330 ve 4331 numaralı Erkim Yapı Malzemelerine ait çek tahsilat makbuzu ile teslim edilen çeklere ilişkin kayıtların davacı defterlerinde tespit edilemediği, senede karşı bedelsizlik iddiasının tanıkla ispatının mümkün olmadığı, davacının yemin teklifine davalı şirket temsilcisinin ihtarlı yemin davetiyesine rağmen icabet etmediği, çek bedellerinin karşılıksız kaldığının kesin delille ispatlandığı gerekçesiyle davanın kabulüne, davacının davaya konu 30.06.2013 tarihli 34.000,00 TL ve 20.07.2013 tarihli 34.000,00 TL bedelli çeklerle ilgili olarak borçlu olmadığının tespitine karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/4157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956120400)
 
 Davacı vekili dava dilekçesinde; taraflar arasında ham mermer malzemesi satışı konusunda 26.09.2017 tarihli sözleşmenin aktedildiğini, sözleme gereğince davalının 30.01.2018 tarihine kadar malzemeleri teslim edeceğini, müvekkilinin sözleşme kapsamında davalıya toplam 241.800,00 TL bedelli 12 adet çek verdiğini, ancak davalının sadece 44.800,00 TL tutarında malzeme teslim ettiğini, geriye kalan malzemeleri teslim etmediğini, müvekkilinin teslim almış olduğu malzemelerin bedelini 2 adet çek şeklinde 36.800,00 TL ödediğini, davalının yükümlülüklerini yerine getirmemesi nedeniyle müvekkilinin sözleşmeyi feshettiğini ve 10 adet çekin iadesini talep ettiğini, davalının 4 adet çeki iade ettiğini ancak geriye kalan 6 adet çeki iade etmediğini ve çekleri bankaya ibraz ettiğini, davalının müvekkilinin zor durumundan istifa ederek çeklere karşılık 6 adet senet düzenleyerek davacıya verdiğini, müvekkilinin çekler nedeniyle davalıya herhangi bir borcunun olmadığını ileri sürerek müvekkilinin ...çek seri nolu, 28.02.2018 keşide tarihli 25.000,00 TL, ... çek seri nolu, 30.03.2018 keşide tarihli 20.000,00 TL bedelli, ... çek seri nolu, 30.04.2018 keşide tarihli 20.000,00 TL bedelli,... çek seri
 nolu, 30.05.2018 keşide tarihli 20.000,00 TL bedelli, ... çek seri nolu, 30.06.2018 keşide tarihli 13.000,00 TL bedelli ve 30.07.2018 keşide tarihli 20.000,00 TL çekler nedeniyle davalıya borçlu olmadığının tespitine ve çeklerin iptaline karar verilmesini talep etmiştir.
@@ -129,6 +141,8 @@ dinlenilerek ve davalı tarafça dava konusu çekler karşılığında senet ver
 
 ## Yargıtay 11. HD 2023/3766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936657000)
+
 Davacı vekili dava dilekçesinde; davalı şirket tarafından davacı aleyhine Eskişehir 3.İcra Müdürlüğünün 2011/4387 E. sayılı dosyasında, 2.179,00 TL, Eskişehir 2.İcra Müdürlüğünün 2008/6863 E. sayılı dosyasında 875,41 TL, Eskişehir 5.İcra Müdürlüğünün 2008/1376 E. sayılı dosyasında 1.442,02 TL, Eskişehir 3.İcra Müdürlüğünün 2007/12141 E. sayılı dosyasında 2.260,21 TL, Eskişehir 1.İcra Müdürlüğünün 2014/9841 E. sayılı dosyasında 11.117,02 TL, Eskişehir 5.İcra Müdürlüğünün 2008/1369 E. sayılı dosyasında 1.446,51 TL dosyalarında icra takibi yapılmış olduğunu, takiplerin kesinleştiğini, ancak kendisinin davalı şirkete herhangi bir borcunun olmadığını, senetler altındaki imzaların kendisine ait olmadığını ileri sürerek borçlu olmadığının tespiti ile davalı şirketin %20'den aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -145,6 +159,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110022000)
+
 Davacı dava dilekçesinde; davalıya ticari ilişki kapsamında iki adet çek verdiğini, davalının malı teslim etmemesi nedeniyle çek bedellerini ödemediğini, davalının haksız olarak zamanaşımına da uğrayan çekleri takibe koyduğunu ileri sürerek borçlu olmadığının tespitini talep etmiştir.
 
 …
@@ -160,6 +176,8 @@ Uyuşmazlık, zamanaşımına uğramış çekler nedeniyle temel ilişkiye dayal
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz isteminin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892678100)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -181,6 +199,8 @@ Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 3. HD 2023/1095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964427200)
+
 Davacı vekili; davalı ile davaya konu taşınmazın kiralanması konusunda 20.10.2014 başlangıç tarihli kira sözleşmesi akdedildiğini, kendileri tarafından hem kira bedellerini garanti altına almak hem de meydana gelebilecek zararları teminat altına almak amacıyla alacaklısı davalı ..., kefili dava dışı ... olan 20.10.2014 tanzim tarihli 54.000 TL bedelli senet keşide edilerek davalıya teslim edildiğini, kendilerinin bir takım nedenlerle kira sözleşmesini devam ettiremediklerini ve 17.01.2015 tarihinde taşınmazı tahliye ederek, anahtarını davalı mal sahibine teslim ettiğini, bu tarihe kadar müvekkilinin ödenmemiş kira borcunun bulunmadığı gibi taşınmazı da aldığı gibi davalıya teslim ettiğini ancak davalı tarafından senedin iade edilmeyerek haksız ve kötü niyetli olarak Kuşadası 2.
 
 …
@@ -197,6 +217,8 @@ Bozmaya uyan mahkemece; davalı tarafça imzasının inkar edilmediği 17.01.201
 
 ## Yargıtay 3. HD 2023/676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980318900)
+
 Davacı vekili; davalı tarafından aleyhine ... 8. İcra Müdürlüğünün 2016/11215 E. sayılı dosyasından yapılan takip nedeni ile davalıya borcunun bulunmadığını, davalı tarafın icra dosyasına dayanak olarak sunduğu ...
 
 …
@@ -212,6 +234,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/9035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858981000)
 
 Davacı vekili, borçlu Hadid Metal Temizlik Hiz. İnş. Gıda San.
 

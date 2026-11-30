@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2026/812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203065300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin ticarethane grubu sözleşmeli abonesi olarak ... tesisat numaralı kullanım yerinde ...
 
 …
@@ -101,6 +103,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## İstanbul BAM 3. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203269500)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -149,6 +153,8 @@ Mahkememizin kesinleşen önceki kararı ile, Anayasa Mahkemesinin 18.05.2023 ta
 
 ## Kayseri BAM 6. HD 2026/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203163000)
+
 Davalı vekilinin cevap dilekçesinde özetle;Davalı vekilinin cevap dilekçesinden özetle; Davacı aleyhine ilk olarak dava dışı ... A.Ş. tarafından Kayseri Banka Alacakları İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatıldğını, icra takibinin kesinleştiğini,akabinde Beyoğlu 23.
 
 …
@@ -174,6 +180,8 @@ HMK’nın 355/1 ve 353/1-a-6. maddeleri uyarınca İstanbul 21. Asliye Ticaret 
 
 ## İstanbul BAM 12. HD 2026/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203037600)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; taraflar arasında 23/07/2014 tarihli 500.000-TL tutarlı genel kredi sözleşmesi akdedildiği, dava dışı ... ve ...' in işbu sözleşmede kefaletleri bulunduğu,davalı alacaklıya, borçlusu ....Şti., kefilleri ... ve ...olan, 30.03.2016 vadeli ve 500.000- TL bedelli senedin verildiği, üçüncü şahıs ... adına kayıtlı taşınmaz üzerinde 06.08.2014 tarihinde davalı banka lehine 1.200.000-TL tutarında ipotek tesis edildiği,bono ve banka lehine tesis edilen ipoteğe istinaden davalı banka tarafından davacı şirkete, 07.08.2014 tarihinde yıllık %20,60 faiz oranlı 610-KL-38331 no.lu 100.000-TL tutarlı kredi kullandırıldığı,hesabın 31.03.2016 tarihinde kat edildiği, kat tarihi itibariyle davacı asıl borçlu şirketin davalı bankaya toplam 110.414,09-TL nakit borcu bulunduğu, davalı banka tarafından davacı asıl borçlu ile ipotek borçlusu adına gönderilen ihtarnamenin 05/04/2016 tarihinde tebliğ edildiği, 07/04/2016 tarihinde temerrüde düştükleri , aynı kredi borcu nedeniyle davalı banka tarafından; davacı şirket ile dava dışı kefiller ... ve ...aleyhine, ...
 İcra Dairesinin ... esas sayılı dosyası ile 113.216,27 TL asıl alacak için 14.04.2016 tarihinde, kambiyo takibi başlatıldığı,kambiyo takibinin 31.08.2023 tarihinde yapılan kapak hesabı ile 113.216,27 TLsi asıl alacak, 87.708,49- TL'si işlemiş faiz ve ferileri ile toplam 229.549,48- TLnin icra dosyasına ödendiği,ayrıca, davacı şirket ile ipotek borçlusu ... aleyhine, İstanbul GSİ Dairesinin ... esas sayılı dosyasından;
 104.805,93- TL asıl alacak, 334.288,64-tl işlemiş faiz, 16.714,44-TL BSMV ve 10.601,78-TL masraf olmak üzere toplam 466.410,79- TL alacak tutarı üzerinden 04.08.2023 tarihinde ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığı, Yargıtay İçtihadı BBGKnın 20/01/2023 tarih, 2021/2 esas-2023/1 karar sayılı ilamında;" rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda ve sıra gözetilmeksizin hem rehnin paraya çevrilmesi yolu ile, hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağı"nın karar bağlandığı davalı banka tarafından, YİBK tarihinden sonra davacı şirket ve ipotek borçlusu aleyhine rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacak olmasına rağmen borçlu aleyhine tahsilde tekerrür olmamak kaydı ile ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığı, ...
@@ -196,6 +204,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 İhtiyati haciz kararına itiraz eden .... Tic.Ltd.Şti vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204129900)
 
 Davacı vekili dava dilekçesinde özetle; Türkiye İş Bankası Maltepe Şubesi ile Amasyalı Yapı İnşaat San. ve Tic. Ltd Şti. arasında 15.12.2009 tarihinde ... referans numarası ile 830.980,00.-TL için Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalanarak Krediler kullandırıldığını; davacı, eşi ... ve oğlu ...'nın söz konusu sözleşmeye kefil olarak imza attığını, faiz oranlarının tek haneli yıllık rakamlara düşmesi nedeniyle alacaklı bankanın borç muaccel olmadan kredilerin ivedi geri ödenmesini talep ettiğini, devamında müvekkiline ve diğer borçlulara Kartal 11.nci noterliğinin 27.08.2010 gün ... yevmiyeli numaralı ihtarnamesi ile Türkiye İş Bankasına olan borçların ödenmesini istediğini, alacaklı İş Bankasının kötü niyetli olduğunu, Kadıköy 2.
 

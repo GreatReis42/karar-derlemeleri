@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/4635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794649600)
+
 Davacı vekili; taraflar arasındaki iplik alım satımı nedeniyle oluşan cari hesaptan 83.662.15 USD kur farkı alacağı bulunduğunu, ...10.Noterliği'nden gönderilen ihtarname ile alacağın ödenmesi istendiyse de ödeme yapılmadığını, bu nedenle ...3.İcra Dairesinin 2015/1183 E. sayılı dosyası ile icra takibine geçildiğini, davalının haksız itiraz ile durdurulan takibe itirazın iptali ile devamına ve alacağın % 20'si oranındaki icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili; alacağın dayanağı olarak ihtarnamede varlığı ileri sürülen kur farkı faturalarının açıklanmadığı gibi ibraz da edilmediği, davacı ile aralarındaki ticari ilişki kapsamında tüm borcun ödendiği, yapılan ödemelerin davacı tarafından ihtirazi kayıt ileri sürülmeksizin alındığı, kur farkına ilişkin bir sözleşme olmadığı gibi bu konuda bir teamülün de bulunmadığını savunarak, davanın reddini talep etmiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 11. HD 2022/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749632200)
+
 Davacı vekili; davacı bankanın .../Ankara Şubesi tarafından, davalı asıl borçlu ...'a kredi kartı tahsis edildiğini, kredi kartından kaynaklanan borcun ödenmemesi üzerine Sincan 2. İcra Müdürlüğü'nün 2001/1314E. sayılı dosyası ile borçlu ve kefili aleyhinde takip başlatıldığını, davalı ...'ın 14.04.2003 tarihli talebi ile kredi kartı borcunun yapılandırıldığını, ancak ödeme yapılmaması nedeniyle Ankara 26. İcra Müdürlüğünün 2014/7267 E. sayılı dosyası üzerinden takibe geçildiğini, davalıların itirazı üzerine takibin durdurulduğunu, itirazın yersiz ve mesnetsiz olup hukuki bir dayanağının bulunmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla itirazın iptaline, takibin devamını % 40'dan az olmamak üzere davalılar aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalılar vekili; davalı ... kredi sözleşmesini garantör sıfatıyla imzaladığından adi kefalet söz konusu olduğunu, asıl borçlu hakkında aciz belgesi alınmadıkça kefile başvurulamayacağını, kredi kartından kaynaklanan dava konusu borcun zamanaşımına uğradığını, davalı borçlu ...'tan talep edilen alacak miktarının hatalı olduğunu, davalılar tarafından yapılan ödemelerin dikkate alınmadığını, talep edilen faiz miktarının hukuka ve hakkaniyete aykırı olup temerrüt faizine ilişkin sözleşme hükümlerinin haksız şart niteliğinde olduğunu, faiz hesaplamasında TBK 88. ve 120. maddelerinde belirtilen sınırlamalar dikkate alınmadan fazla faiz talep edildiğini savunarak davanın reddini istemiştir.
@@ -54,6 +58,8 @@ SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle, mahkeme kararın
 
 ## Yargıtay 6. HD 2022/1174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744662600)
+
 Dava taraflar arasında kararlaştırılan sözlü kat karşılığı inşaat sözleşmesi kapsamında davalı yüklenici tarafça davacı arsa sahibine verilen 2 daireye karşılık ibaresini içeren 100,000,00 TL bedelli bono bakımından başlatılan ilamsız icra takibine itirazın iptali istemine ilişkin olup davalı tarafça sözleşmenin geçersiz olduğu davanın reddi gerektiği belirtilmiştir.
 
 Bilindiği üzere itirazın iptâli davası müddeabihi, takip konusu yapılmış ve borçlunun itiraz etmiş olduğu alacak olan bir eda davasıdır. Bu davanın takip hukuku içinde ve takip talebiyle sıkı sıkıya bağlantılı olarak ele alınması gerekir ve sonucu itibarıyla takibin devamına etkili bir davadır. Bu nedenle takip talepnamesinde dayanılan borç ve borcun sebebi ile bağlılık asıldır. Davada her türlü delille ispat edilecek alacak da yine takip talepnamesine konu olan ve borçlu yanca itiraza uğrayan alacaktır. Bunun sonucu olarak takip ve dava konusu olmayan taleplerin bu davada dikkate alınamayacağı hakimin iddia ve savunmayla bağlı olduğu kuralının bir gereğidir (Emsal HGK Esas 2011/19-617 Karar 2011/749 tarih 14.12.2011 ve Esas 2006/19-260 Karar 2006/251 tarih 03.05.2006). Bu itibarla takibe konu senet bakımından inceleme yapılması gerekmektedir. Tapu kayıtları üzerinden yapılan incelemede 20 no.lu (daire) ve 3 no.lu (dükkan) verildiği anlaşılmakla mahkemece itirazın iptali davasına konu senette yer alan 2 dairenin verilmiş olduğu gerekçesi ile davanın reddine karar verilmiş ise de; 3 no.lu dükkanın yerinde mevcut olmadığı alınan bilirkişi raporu ile anlaşılmaktadır.
@@ -64,6 +70,8 @@ Dolayısı ile davacının senet bedeli karşılığı 1 adet daire için fiilen
 SONUÇ: Yukarıda açıklanan nedenlerle ... Bölge Adliye Mahkemesi 17 Hukuk Dairesinin 22.01.2021 tarih ve 2019/1036 esas 2021/74 karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/6716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729167400)
 
 Davacı vekili; müvekkili banka ile davalılardan ...Teknoloji A.Ş. arasında 25.01.2016 tarihli 5.000.000,00 TL, 22.05.2015 tarihli 5.000.000,00 TL, 14.02.2013 tarihli 2.000.000,00 TL ve 23.07.2012 tarihli 1.500.000,00 TL limitli kredi sözleşmeleri imzalandığını, diğer davalıların borçlu/müteselsil kefil olduğunu, kredi sözleşmelerinden kaynaklanana alacağın ...1. Noterliğinin 04.08.2016 ve ...2. Noterliğinin 09.03.2017 tarihli iki ayrı ihtarname ile kat edildiğini, kredi sözleşmesinden kaynaklanan borcun ödenmemesi üzerine borçlular hakkında İzmir 2.
 
@@ -81,6 +89,8 @@ Alacaklı tarafından, işbu dava konusu icra takibinden sonra girişilen icra t
 Bölge Adliye Mahkemesi kararının açıklanan nedenle bozulması gerekirken, yazılı gerekçe ile bozulmasına ilişkin sayın çoğunluk görüşüne karşıyım.
 
 ## Yargıtay 11. HD 2021/6502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721340900)
 
 Davacı vekili, davacının davalıdan alacaklı olduğunu, alacağın tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptalini ve inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -100,6 +110,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2021/1039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659931400)
+
 Yukarıda açıklandığı gibi itirazın iptali davasının görülebilmesi için borçlu aleyhine yapılmış ve borçlu tarafından itiraz edilmiş bir takip bulunması dava şartıdır. Dava şartının yargılamanın her aşamasında re’sen dikkate alınması gerekir. Bu itibarla davanın dava şartı yokluğundan reddi gerekirken işin esasına girilmesi doğru olmamış hükmün bu sebeple bozulması gerekmiştir. ‘’şeklinde karar verilmiştir. Dava konusu icra takip dosyasında ki takip talebi ve ödeme emrinde davalı ... borçlu olarak gösterilmiş olup, ödeme emrini alan davalı ... borca süresinde itiraz etmiştir. Daire’nin bozma gerekçesinin yerinde olmadığı anlaşılmakla, davacı vekilinin karar düzeltme isteminin kabulüne bozma ilamının ortadan kaldırılmasına karar verilmiştir.
 
 …
@@ -107,6 +119,8 @@ Yukarıda açıklandığı gibi itirazın iptali davasının görülebilmesi iç
 SONUÇ: Yukarıda Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin karar düzeltme talebinin kabulüne,Dairenin 2018/1433 esas ve 2019/2923 karar sayılı ve 06.05.2019 tarihli ilamının kaldırılmasına …
 
 ## Yargıtay 11. HD 2020/6036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629795700)
 
 Davacı vekili, müvekkilinin uluslararası alanda kredi sağladığını, mülkiyeti Ukrainian Danube Shipping Company'ye ait, Bay View Services Ltd.'nin donatan olduğu M/V Tatarbunary isimli gemiye tamir, bakım, onarım, personel gideri olmak üzere verilen mal ve hizmetlerden kaynaklanan alacakların toplam 1.071.961,19 USD olarak müvekkilince temlik alındığını, faturalara konu mal ve hizmetlerin tedarik edilmesi hususunda donatanın ve kaptanın imzası ve muvaffakatı bulunduğunu, 6102 sayılı TTK'nın 1352. maddesinin l, m, o, p bentleri uyarınca alacağın, deniz alacağı niteliği taşıdığını, belirtilen alacakların tahsili için başlatılan takibe itirazın haksız olduğunu ileri sürerek itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -118,15 +132,17 @@ Davalı Ukrainian Danube Shipping Company vekili, davada pasif husumet yöneltil
 
 …
 
-Bölge Adliye Mahkemesince, itirazın iptali davaların icra takibine sıkı sıkıya bağlı olduğu, icra takibinde sadece M/V Tatarbunary gemisine izafeten kaptan Valeriy Nedoruba'nın taraf gösterildiği halde itirazın iptali davasının ayrıca donatan ve kiracı Bay View Services Ltd.'ye de husumet yöneltildiği, takipte borçlu gösterilmeyen dolayısıyla takibe bir itirazı olmayan kişilere karşı itirazın iptali davasının açılamayacağı, bu sebeple donatan ve kiracı Bay View Services Ltd. yönünden dava şartının bulunmadığı, HMK'nın 114/2 ve 115. maddeleri uyarınca Bay View Services Ltd. yönünden davanın usulden reddine karar verilmesi gerekirken pasif husumet yokluğundan davanın reddinin doğru olmadığı, davacının istinaf isteminin Bay View Services Ltd. yönünden gerekçe açısından kabulüne karar verilmesi gerektiği, ayrıca takibe dayanak ve sıhhati tartışmalı belgelerin bir kaçı hariç borçlusunun Bay View Services Ltd. olmadığı, diğer davalı ve gemi maliki Ukrainian Danube Shipping Company'ye izafeten kaptan Valeriy Nedoruba yönünden davacı istinaf itirazlarının incelenmesinde; dava konusu alacakların geminin tamir, bakım, personel giderlerine ilişkin olduğu, Gencon Charter Party'nin 23. ve 24.
-maddelerinde talep edilen alacak kalemlerinden malik, donatan ya da kaptanın sorumlu tutulamayacağının, kiracıların sorumlu olacaklarının düzenlendiğinin anlaşıldığı, kaptanın gemi kiracısı olmadığının davacının kabulünde bulunduğu, hizmet ve diğer giderlerin muhatabının malik Ukrainian Danube Shipping Company olmadığı, ayrıca davaya konu bu işlemlerin kaptanın donatan adına yapması gereken işler dışında kaldığı, bu alacakların gemi alacaklısı hakkı vermediği, alacağa dayanak belgelerin sıhhatinin tartışmalı olduğu, bu belgelerde davalı malik Ukrainian Danube Shipping Company'nin âkit sıfatını taşımadığı, dolayısıyla malikin bu masraf ve giderlerden sorumlu tutulamayacağı, gemi malikine husumet yöneltilemeyeceği, ilk derece mahkemesince malik Ukrainian Danube Shipping Company'ye izafeten kaptan Valeriy Nedoruba aleyhine açılan davanın pasif husumet yokluğundan reddinin ve davada takdir edilen vekalet ücretinin yerinde görüldüğü gerekçesiyle davalılar vekillerinin istinaf isteminin 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince reddine, davacı vekilinin istinaf isteminin kısmen kabulüne, kısmen reddine, ilk derece mahkemesi kararının HMK'nın 353/1-b-2 maddesi uyarınca
-kaldırılmasına, davanın, davalı gemi maliki Ukrainian Danube Shipping Company'e izafeten gemi kaptanı Valeriy Nedoruba hakkında açılan davanın davada pasif husumet bulunmadığından reddine, davalı ... View Services Ltd. yönünden davanın HMK'nın 114/2. ve 115. maddeleri gereğince dava şartı yokluğundan usulden reddine karar verilmiştir.
+Bölge Adliye Mahkemesince, itirazın iptali davaların icra takibine sıkı sıkıya bağlı olduğu, icra takibinde sadece M/V Tatarbunary gemisine izafeten kaptan ...'nın taraf gösterildiği halde itirazın iptali davasının ayrıca donatan ve kiracı Bay View Services Ltd.'ye de husumet yöneltildiği, takipte borçlu gösterilmeyen dolayısıyla takibe bir itirazı olmayan kişilere karşı itirazın iptali davasının açılamayacağı, bu sebeple donatan ve kiracı Bay View Services Ltd. yönünden dava şartının bulunmadığı, HMK'nın 114/2 ve 115. maddeleri uyarınca Bay View Services Ltd. yönünden davanın usulden reddine karar verilmesi gerekirken pasif husumet yokluğundan davanın reddinin doğru olmadığı, davacının istinaf isteminin Bay View Services Ltd. yönünden gerekçe açısından kabulüne karar verilmesi gerektiği, ayrıca takibe dayanak ve sıhhati tartışmalı belgelerin bir kaçı hariç borçlusunun Bay View Services Ltd. olmadığı, diğer davalı ve gemi maliki Ukrainian Danube Shipping Company'ye izafeten kaptan ... yönünden davacı istinaf itirazlarının incelenmesinde; dava konusu alacakların geminin tamir, bakım, personel giderlerine ilişkin olduğu, Gencon Charter Party'nin 23. ve 24. maddelerinde talep edilen
+alacak kalemlerinden malik, donatan ya da kaptanın sorumlu tutulamayacağının, kiracıların sorumlu olacaklarının düzenlendiğinin anlaşıldığı, kaptanın gemi kiracısı olmadığının davacının kabulünde bulunduğu, hizmet ve diğer giderlerin muhatabının malik Ukrainian Danube Shipping Company olmadığı, ayrıca davaya konu bu işlemlerin kaptanın donatan adına yapması gereken işler dışında kaldığı, bu alacakların gemi alacaklısı hakkı vermediği, alacağa dayanak belgelerin sıhhatinin tartışmalı olduğu, bu belgelerde davalı malik Ukrainian Danube Shipping Company'nin âkit sıfatını taşımadığı, dolayısıyla malikin bu masraf ve giderlerden sorumlu tutulamayacağı, gemi malikine husumet yöneltilemeyeceği, ilk derece mahkemesince malik Ukrainian Danube Shipping Company'ye izafeten kaptan ... aleyhine açılan davanın pasif husumet yokluğundan reddinin ve davada takdir edilen vekalet ücretinin yerinde görüldüğü gerekçesiyle davalılar vekillerinin istinaf isteminin 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince reddine, davacı vekilinin istinaf isteminin kısmen kabulüne, kısmen reddine, ilk derece mahkemesi kararının HMK'nın 353/1-b-2 maddesi uyarınca kaldırılmasına, davanın, davalı gemi maliki
+Ukrainian Danube Shipping Company'e izafeten gemi kaptanı ... hakkında açılan davanın davada pasif husumet bulunmadığından reddine, davalı ... View Services Ltd. yönünden davanın HMK'nın 114/2. ve 115. maddeleri gereğince dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
 
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekili ve davalı ... View Services Ltd. vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2019/4012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503818700)
 
 Mahkemece; ... İcra Müdürlüğünün 2013/7596 sayılı takip dosyası üzerinden yapılan takipte davalının asıl alacağa yönelik itirazının iptaline, icra takibinin 2.655,00 TL asıl alacak ile, (işlemiş faizin 221,14 TL.lık kısmına vaki itirazın iptaline) 221,14 TL işlemiş faiz yönünden devamına, davalının asıl alacağın % 20'si üzerinden icra inkar tazminatı ile yükümlü tutulmasına karar verilmiş, hüküm, davalı vekili tarafından temyiz edilmiştir.
 
@@ -137,6 +153,8 @@ Hukuki yarar 6100 sayılı HMK'nın 114/1-h maddesi uyarınca dava şartı olup 
 SONUÇ: Yukarıda açıklanan nedenle davalı tarafın temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2019/3489 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515666100)
 
 Davacı, taşınmazı üzerinde bankamatik cihazı bulunması konusunda davalı ile kira sözleşmesi yapıldığını, sözleşme gereği ödenmesi gereken kira bedeli için fatura düzenlendiğini fakat ödeme yapılmaması üzerine davalı aleyhinde icra takibine başlandığı, davalının ödeme yaptığı iddiasıyla takibe itiraz ettiğini fakat ödemenin itirazdan sonra 04.03.2015 tarihinde yapıldığını belirterek, haksız itirazın iptalini, davalı aleyhinde %20'den az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -156,6 +174,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 4. HD 2018/5747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463387200)
+
 Davalılar, açılan davanın reddi gerektiğini savunmuşlardır.
 
 …
@@ -165,6 +185,8 @@ Davalılar, açılan davanın reddi gerektiğini savunmuşlardır.
 Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA 01/10/2018 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2018/4174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440610800)
 
 Davacı vekili, davacı ile davalı ... arasında sitenin cafe, hamam, sauna, buhar banyosu, açık ve kapalı yüzme havuzunun işletilmesi ile ilgili 01.02.2012 tarihli hizmet sözleşmesi imzaladığını, bu sözleşmeden kaynaklanan 31.07.2013 ve 31.08.2013 tarihli faturaların ödenmemesi sebebiyle ... . İcra Müdürlüğünün 2013/22345 Esas sayılı dosyasıyla icra takibi açıldığını, davalının borca itirazı üzerine takibin durduğunu ileri sürerek itirazın iptali ile % 20 icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
@@ -180,6 +202,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2017/7174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392596000)
+
 Davacı vekili, müvekkilinin ipotekli alacağı olduğunu, ipoteğin paraya çevrilmesi yoluyla icra takibi yaptığını, davalı borçlunun itirazı üzerine takibin durduğunu, dava konusu ... ili, ... İlçesi, 212 ada, 31 parselde kayıtlı bulunan taşınmaz üzerinde 24.09.2013 kayıt tarihli ve ... yevmiye numaralı 100.000,00 TL bedelli 1. dereceden koyulmuş olan ipoteğe göre müvekkilinin davalı borçludan alacaklı olduğunu, davalını borca dair bir ödemede bulunmadığını, ileri sürerek yapılan itirazın iptaline ve borçlu aleyhine %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili, ipoteğin bağımsız bir borç olmadığını ipotek akit tablosunun sunulmadığını, asıl borç ilişkisinin davacı tarafından ispat edilmesi gerektiğini, kefaletten kaynaklı bir borç var ise kefalet sözleşmesinin ibrazı ile kefaletin şartlarının varlığı davacı tarafından ispat edilmesi gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -193,6 +217,8 @@ Kabule göre de ayrıca ipoteğin paraya çevrilmesi yoluyla yapılan ilamsız i
 SONUÇ : Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/6388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361255800)
 
 Davacı vekili; davalı borçlu hakkında ödenmeyen kira, ...geçiş ve onarım bedellerinin tahsiline ilişkin olarak başlatılan icra takibine, davalı borçlu tarafından yapılan itirazının iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -211,6 +237,8 @@ HMK.'nun 114/ç maddesi gereğince kesin yetki kuralı dava şartıdır. HMK.'nu
 SONUÇ: Yukarıda açıklanan nedenlerle davacı tarafın temyiz itirazlarının kabulü ile 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/6060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/375900400)
 
 Davacı vekili, müvekkili tarafından alacağın tahsili amacıyla ... İcra Müdürlüğünün 2012/814 Esas sayılı dosyası ile takip başlatıldığını, davalının yetki ve borca itirazı üzerine takibin durduğunu, ... Asliye Hukuk Mahkemesinde açılan itirazın iptali davasında icra dairesinin yetkisiz olduğuna dair verilen kararın kesinleştiğini ileri sürerek davalı tarafından
 
@@ -231,6 +259,8 @@ Bu durumda yetkili olduğu belirtilen ... İcra Dairesine takip dosyasının akt
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/5350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352011900)
 
 Davalı ... Ltd. şirketi vekili, davacı ile aralarında yapılmış yazılı bir sözleşme bulunmadığını, bu sebeple davanın pasif husumet yokluğu sebebiyle reddinin gerektiğini, söz konusu geziyi Kamu Araştımaları ve ...
 

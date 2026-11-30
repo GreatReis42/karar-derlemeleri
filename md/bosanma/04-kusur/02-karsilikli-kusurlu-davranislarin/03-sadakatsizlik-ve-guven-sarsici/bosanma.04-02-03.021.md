@@ -9,8 +9,8 @@ konu:
   - "3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR"
 bolum: "04-02-03"
 parca: "21/44"
-sira: "9156-9192"
-karar_sayisi: 37
+sira: "9156-9193"
+karar_sayisi: 38
 onceki: "bosanma.04-02-03.020.md"
 sonraki: "bosanma.04-02-03.022.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wUKTzu-MpNYCjnKlOPSOzoHY3euhqBg1/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR
 
-> Av. Hakan Dimdik, "Boşanma Davalarına İlişkin Emsal Kararlar" › §4. KUSUR › II. KARŞILIKLI KUSURLU DAVRANIŞLARIN DEĞERLENDİRİLMESİ › 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR · parça 21/44 · sıra 9156-9192. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Boşanma Davalarına İlişkin Emsal Kararlar" › §4. KUSUR › II. KARŞILIKLI KUSURLU DAVRANIŞLARIN DEĞERLENDİRİLMESİ › 3. SADAKATSİZLİK VE GÜVEN SARSICI DAVRANIŞLAR · parça 21/44 · sıra 9156-9193. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 2. HD 2017/1867 K.
 
@@ -92,7 +92,7 @@ Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeple
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294907500)
 
-Davacı tanığı Uğur Çelik'in beyanlarına dayanılarak davalı erkeğin eşine karşı güven sarsıcı hareketlerde bulunduğunun sabit olduğu ve tam kusurlu olduğu gerekçesiyle boşanmaya karar verilmişse de, bahsedilen davranış, evlilikten 6-7 ay sonra olmuş ve sonrasında evlilik birliği uzun sayılabilecek süreyle devam ettirildiğinden, bu davranışların kadın tarafından affedilmiş veya en azından hoşgörüyle karşılanmış olduğu ve böylece erkeğin belirtilen davranışlarının boşanma sebebi olarak kabul edilemeyecek nitelikte bulunduğu anlaşılmaktadır. Türk Medeni Kanununun 166/1-2. maddesi uyarınca; boşanma kararı verilebilmesi için davalının kusurlu davranışları sonucu evlilik birliğinin, ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede temelinden sarsıldığının sabit olması gerekir. Kısaca davalının az da olsa kusurlu olduğunun kanıtlanması gerekir. Dinlenen diğer davacı tanıklarının sözlerinin bir kısmı Türk Medeni Kanununun 166/1. maddesinde yer alan temelinden sarsılma durumunu kabule elverişli olmayan beyanlar olup, bir kısmı ise, sebep ve saiki açıklanmayan ve inandırıcı olmaktan uzak izahlardan ibarettir. Davalının kusurlu bir davranışı kanıtlanamamıştır.
+Davacı tanığı ...'in beyanlarına dayanılarak davalı erkeğin eşine karşı güven sarsıcı hareketlerde bulunduğunun sabit olduğu ve tam kusurlu olduğu gerekçesiyle boşanmaya karar verilmişse de, bahsedilen davranış, evlilikten 6-7 ay sonra olmuş ve sonrasında evlilik birliği uzun sayılabilecek süreyle devam ettirildiğinden, bu davranışların kadın tarafından affedilmiş veya en azından hoşgörüyle karşılanmış olduğu ve böylece erkeğin belirtilen davranışlarının boşanma sebebi olarak kabul edilemeyecek nitelikte bulunduğu anlaşılmaktadır. Türk Medeni Kanununun 166/1-2. maddesi uyarınca; boşanma kararı verilebilmesi için davalının kusurlu davranışları sonucu evlilik birliğinin, ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede temelinden sarsıldığının sabit olması gerekir. Kısaca davalının az da olsa kusurlu olduğunun kanıtlanması gerekir. Dinlenen diğer davacı tanıklarının sözlerinin bir kısmı Türk Medeni Kanununun 166/1. maddesinde yer alan temelinden sarsılma durumunu kabule elverişli olmayan beyanlar olup, bir kısmı ise, sebep ve saiki açıklanmayan ve inandırıcı olmaktan uzak izahlardan ibarettir. Davalının kusurlu bir davranışı kanıtlanamamıştır.
 Bu itibarla davanın reddi gerekirken delillerin takdirinde hataya düşülerek yetersiz gerekçe ile boşanmaya karar verilmesi usul ve kanuna aykırıdır.
 
 ## Yargıtay 2. HD 2016/16348 K.
@@ -248,3 +248,9 @@ Mahkemece, davalı-karşı davacı erkeğin gerçekleşen kusurlu davranışlar�
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/251107300)
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı erkeğe kusur olarak yüklenen fiziksel şiddet vakası toplanan delillerle kanıtlanamamış ise de; davalı erkeğe mahkemece yüklenen güven sarsıcı davranışın gerçekleştiğinin ve boşanmaya sebep olan olaylarda davalı erkeğin tamamen kusurlu olduğunun anlaşılmasına göre, davalının tüm, davacının ise aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yersizdir.
+
+## Yargıtay 2. HD 2016/13600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269810700)
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davalı kadının erkeğin yeğeniyle kaçtığı ve aynı gün otobüs terminalinde yakalandığı bu şekilde güven sarsıcı davranış içine girdiği, davalı erkeğin de mahkemenin de kabulünde olduğu gibi küfür ve hakaret ettiği, birlik görevlerini yerine getirmediği, eşine sürekli fiziksel şiddet uyguladığı, alkol içip buna bağlı olarak huzursuzluk çıkardığı, bu haliyle boşanmaya sebep olan olaylarda erkeğin ağır kusurlu olduğunun anlaşılmasına göre davalı erkeğin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yersizdir.

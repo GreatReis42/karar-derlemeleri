@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2026/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188608700)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine İstanbul 36. İcra Müdürlüğü’nün ...
 
 …
@@ -49,6 +51,8 @@ Bu nedenle ilk derece mahkemesince hiçbir gerekçeye yer verilmeksizin İİK 72
 
 ## Adana BAM 9. HD 2025/2842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188274800)
+
 Yerel mahkemece verilen karar ile; " davacı tarafın 1 yıllık hak düşürücü süre içinde sözleşme ile bağlı olmadığını, davalı yana usulüne uygun olarak bildirmediğinden ve bu süre de geçmiş olduğu anlaşıldığından TBK'nun 39. Maddesi gereğince davanın hak düşürücü süre nedeniyle reddine, şartları oluştuğundan İİK'nun 72/3 maddesi gereği davacı aleyhine asıl alacağın % 20 si oranında tazminata hükmedilmesine, bu tazminatın davacıdan alınarak davalıya verilmesine" şeklinde karar verilmiştir.
 
 DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
@@ -60,6 +64,8 @@ Sayılı icra dosyasına konu ... tanzim tarihli, ... vade tarihli, 250.000.00.T
 
 ## Adana BAM 9. HD 2025/2303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180989900)
+
 İlk derece mahkemesince verilen 21/05/2025 tarihli karar ile, davanın menfi tespit davası olup, 29/07/2024 tarihinde açıldığı, 6325 sayılı kanunun 18/A-2 maddesi uyarınca, menfi tespit davasında dava açılmadan önce arabulucuya başvurulması gerektiği, 28/03/2023 tarihli ve 7445 sayılı Kanunun 31 inci maddesiyle değişik 6102 sayılı TTK'nın 5/A maddesi uyarınca da dava açılmadan önce arabulucuya başvurulması gerektiği, davacı tarafa 05/05/2025 tarihli tensip tutanağı ile verilen kesin süre içerisinde arabuluculuk son tutanağının sunulamadığı, arabuluculuğun dava tarihinde yerine getirilmesi dava şartı olup, sonradan tamamlanabilir ve giderilebilir şartlardan olmadığı gerekçesiyle, davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -69,6 +75,8 @@ Hukuk Dairesinin 27/09/2011 tarihli, 2011/9936 Esas ve 2011/11507 Karar sayılı
 7475 sayılı Kanunun 31. Maddesi ile değişik TTK'nun 5/A maddesi gereğince arabuluculuk dava şartı yokluğu nedeniyle usulden reddine, ihtiyati tedbir kararı nedeniyle alacağına geç kavuşan alacaklı lehine İİK 72/4 maddesi uyarınca asıl alacağın %20'si oranında tazminata hükmedilmesine karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2025/2240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190366600)
 
 Davacı vekilinin dava dilekçesinde özetle; davacı aleyhine davalı tarafından Sakarya 3. İcra Dairesi 2023/3945 esas numaralı dosya ile haksız şekilde icra takibi başlatıldığını, davacı aleyhine başlatılan söz konusu haksız icra takibinde takibe konu edilen 25.000,00 euro bedelli senetten dolayı davacının, davalıya borçlu olmadığını, işletilmiş olan faiz ve talep edilen faiz oranlarının yüksek olduğunu ve itiraz ettiğini, Takibe konu 25.000,00 Euro bedelli 31.03.2023 vade tarihli senet içeriği incelendiğinde senet bedelinin nakten ödendiği yazıldığını; senet metninde bedelin nakden ödendiği yazılı olduğu için ispat yükünün nakden verdiği para karşılığı senet aldığını ileri süren davalı - alacaklıda olduğunu, Sakarya 3.
 
@@ -91,6 +99,8 @@ Bilindiği üzere, kambiyo senetleri soyut borç ikrarı niteliğinde olup, sene
 Öte yandan; 2004 sayılı İİK'nın 72-(4) maddesi gereği menfi tespit davası alacaklı lehine neticelenirse ihtiyati tedbir kararı kalkar. Buna dair hükmün kesinleşmesi halinde alacaklı ihtiyati tedbir dolayısıyla alacağını geç almış bulunmaktan doğan zararlarını gösterilen teminattan alır. Alacaklının uğradığı zarar aynı davada takdir olunarak karara bağlanır. Bu zarar herhalde yüzde yirmiden aşağı tayin edilemez. Eldeki olayda, takip, ilk derece mahkemesince 26/04/2023 tarihli tensip kararı ile Sakarya 3. İcra Dairesi'nin 2023/3945 Esas sayılı takip dosyasında icra veznesine girecek paranın dava sonuna kadar alacaklısına ödenmemesi yönünde ihtiyati tedbir kararı verildiğinden, mahkemece davalı lehine alacak miktarının %20’si oranında tazminata hükmedilmiş olması da yerinde görülmüştür.
 
 ## Kayseri BAM 6. HD 2025/2164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179421900)
 
 Davacı vekilinin 07/10/2025 tarihli talep dilekçesi özetle; 01/10/2025 tarihli talep dilekçelerinde daha önce verilen ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbirin yerine icra takibinin durdurulmasına yönelik İİK 72/2 maddesi kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep ettiklerini, mahkemece 09/10/2025 tarihli ara karar ile ihtiyati tedbir taleplerinin reddine karar verildiğini, her ne kadar istinaf ilamının kesinleşmemesi sebebiyle talepleri reddedilmiş ise de, icra müdürlüğü kararı ile kesinleşme beklenmeden takibin iptali edildiğini, ayrıca istinaf karar ilamı davalı tarafa tebliğ edilmiş olup 15/10/2025 tarihi itibarıyla davalı tarafın kararı temyiz etme süresi de dolduğundan istinaf mahkemesi kararı kesinleşmiş olup davalı tarafın müvekkili aleyhine başlattığı icra takibi kesin olarak ortadan kalktığından dolayı taleplerinin tekrar değerlendirilmesi gerektiğini bildirerek ödeme yasağına ilişkin İİK 72/3 maddesi kapsamında verilen tedbir kararı yerine İİK 72/2 maddesini kapsamında icra takibinin durdurulmasına yönelik tedbir kararı verilmesini talep etmiştir.
 
@@ -118,6 +128,8 @@ toplamda 714.858,00 TL lik kısım yönünden borçlu olmadıklarının tespiti 
 
 ## Sakarya BAM 7. HD 2025/1982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182113800)
+
 Davacı vekili dava dilekçesinde özetle;
 Müvekkilinin uzun yıllardır Fransa da ikamet ettiğini, davalının da müvekkilinin öz kardeşi olduğunu, yıllardır Fransa’da ikamet ettiğini, davalının 11 yılı aşkın süredir müvekkiline husumet beslediğini, kendisini sürekli ölümle tehdit ettiği gibi davalı tarafın, müvekkilini maddi ve manevi olarak zarara uğrattığını, davalı ... tarafından, müvekkili tarafından düzenlendiği iddia edilen, 13/02/2014 düzenleme tarihli, 13/02/2015 ödeme tarihli 200.000,00 TL‘lik bono ile ilgili, Kandıra İcra Müdürlüğü’nün 2018/47 E sayılı icra dosyası ile kambiyo senetlerine özgü haciz yoluyla müvekkili hakkında icra takibi başlatıldığını, takibe konu senedin, müvekkili tarafından verilmediğini, senedin ve senetteki imzanın sahte olduğunu, müvekkilinin davalıya herhangi bir borcunun bulunmadığı ile ilgili Kandıra İcra Hukuk Mahkemesi 2018/9 E sayılı dosya ile dava açıldığını ve Kandıra Cumhuriyet Başsavcılığı’na 2021/21 Soruşturma sayılı dosya ile de müvekkili adına suç duyurusunda bulunulduğunu, Kandıra İcra Müdürlüğü’nün 2018/ 47 E sayılı icra dosyası ile davalı ... tarafından icra takibine konu edilen 200.000,00 TL’lik bonodan dolayı senetteki imzanın müvekkili ...’a ait olmaması, imza müvekkiline
 ait olsa dahi senedin sahte ve karşılıksız olduğunu, müvekkilinin borçlu olmadığının tespitini, senedin iptali ve teminatsız olarak dava dilekçesindeki taleplerinin kabulü ile, teminat ödenmesine karar verilmesi halinde, yatırılacak teminatın dava sonuna kadar alacaklıya ödenmemesine, alacaklının kötü niyetli olduğu dikkate alınarak, takip konusu alacağın kapak hesabının %20 sinden az olmamak üzere kötü niyet tazminatı ödenmesine karar verilmesini talep ve dava etmiştir.
@@ -139,6 +151,8 @@ Davacı .. Limited Şirketi tarafından davalı .. Limited şirketi aleyhine .. 
 Her ne kadar davacı tarafından .. sayılı İcra ve İflas Kanunu'nun 72 inci maddesinin 5 inci fıkrasında geçen; "Dava borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırşa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir. Takdir edilecek zarar, haksızlığı anlaşılan takip konusu alacağın yüzde yirmisinden aşağı olamaz." normu uyarınca davalı alacaklının kötüniyet tazminatına mahkum edilmesine karar verilmesi talep edilmiş ise de; icra takip tarihindeki istemleri yönünden kısmen haksız olan davalı alacaklının sübut bulan hususlar dairesinde "kötüniyetli" olduğunun kabulüne olanak bulunmadığından kabul edilen kısım yönünden davacının kötüniyet tazminatına yönelik talebinin reddine kara verilmiştir.
 
 ## İstanbul BAM 43. HD 2025/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187663700)
 
 Dava ticari satım nedeniyle taraflar arasında oluşan ticari ilişki çerçevesinde ödeme amacıyla verilen bono sebebiyle davacının davalıya borçlu olmadığına dair menfi tesbit davasıdır.
 
@@ -168,9 +182,13 @@ Somut olayda, davanın davalı tarafından kaçak elektrik kullanıldığı iddi
 
 ## İstanbul BAM 3. HD 2025/1716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156843200)
+
 ASIL DAVANIN KISMEN KABULÜ İLE;a-Davalı tarafından davacıya tahakkuk ettirilen 07/07/2023 tarihli, 130.637,99 TL bedelli ... seri numaralı faturadan dolayı 21.888,36 TL, 07/07/2023 tarihli, 231.823,91 TL bedelli ... seri numaralı faturadan dolayı 31.543,34 TL olmak üzere davacının davalıya bu iki faturadan dolayı toplam 53.431,70 TL borçlu olmadığının tespitine b-Reddedilen miktarın (362.461,90 TL - 53.431,70 TL =309.030,20 TL) %20'si oranında hesap edilen 61.806,04 TL tazminatın davacıdan tahsili ile davalıya ödenmesine, c-Fazlaya ilişkin istemin reddine, …
 
 ## İstanbul BAM 12. HD 2025/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181792900)
 
 İLK DERECE MAHKEME KARARI : Mahkemece asıl davada, bononun ciro silsilesinde kopukluk olmadığı, bonoyu kötüniyetle iktisap ettiği veya iktisabında ağır bir kusurun da ispatlanamadığı yetkili hamil davalı ...'nin müracaat borçlularına takip yapmasında kanuna aykırılık bulunmadığı, 11/06/2021 tarihli ara karar ile bononun icra takibine konulmamasına dair verilen karar infaz edildiğinden davalı ... lehine İİK 72/4'e göre tazminat koşullarının gerçekleştiği; birleşen davada, bononun davacı bankaya tahsil amacıyla verildiği, davacının ciro silsilesinde imzası bulunmadığından davacının müracaat borçlusu olmadığı, bono hamili davalının bonoyu kötüniyetle iktisap ettiğinin veya iktisabında ağır kusur bulunduğunun ispatlanamadığı ve davalı lehine tazminat şartlarının bulunmadığı gerekçesiyle, asıl ve birleşen davanın reddine; asıl davada bono bedeli üzerinden %20 oranında 200.000-TL tazminatın davacıdan alınarak davalı ... ... Ltd. Şti.'ye ödenmesine; birleşen davada davalının tazminat isteminin reddine karar verilmiştir.
 
@@ -179,6 +197,8 @@ ASIL DAVANIN KISMEN KABULÜ İLE;a-Davalı tarafından davacıya tahakkuk ettiri
 Asıl davada ve birleşen davada davacılar vekillerinin istinaf başvurularının kabulüne; İstanbul 11. Asliye Ticaret Mahkemesi'nin 07/04/2022 Tarih 2021/386 Esas 2022/356 Karar sayılı kararının HMK'nın 353(1)b-2 maddesi gereği KALDIRILMASINA; "1-Asıl davada davanın ... ... Ltd. Şti. ve ... ... Ltd. Şti bakımından kabulüne; 15/10/2020 düzenleme ve 31/05/2021 vade tarihli …
 
 ## İzmir BAM 4. HD 2025/1660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170114000)
 
 Davalı vekili cevap dilekçesinde özetle; sözleşme gereğince davacıya ve onun bildirdiği yerlere çok miktarda finansman sağlandığını ve ödeme yapıldığını , ancak davacı tarafın bu paraların birçoğunu geçmişten gelen borçlarına kullanması nedeniyle üretim için gerekli ve yeterli çalışmaları yapamadığını, taahhüt ettiği ürünün çok altında ürün teslim ettiğini, tarafların bir araya gelerek hesap yaptıkları ve bakiye borç için senet verildiğini, senedin teslim edilmeyen mallar nedeni ile bakiye alacak için verildiğini, bu alacak için takip yapıldığını, davacı tarafın borcu ödemek için bir faaliyete girmediğini, müvekkil firmanın davacıdan 260.794.96 TL bakiye alacağı olduğunu direktifleri ve bilgileri dahilinde üreticilere ödenen paralardan hiç bahsetmediğini, uyuşmazlığın müstahsillere ödenen paradan kaynaklandığını alacak miktarının 2017 tarihinde kesinleştiğini, taşkın haciz iddiasının doğru olmadığını, mahcuzların bozulmasından davalı şirketin sorumlu olmadığını, davacının usulsüz yahut kötü niyetli olarak tanımladığı işlemlere karşı, şikayet hakkını zamanında kullanmayarak tazminata konu etmesinin de hukuka aykırı olduğunu, manevi tazminat koşullarının oluşmadığından bahisle
 davanın reddine karar verilmesini talep etmiştir.
@@ -205,6 +225,8 @@ Yargılama sırasında mahkememizin 02/11/2020 tarihli ara kararı doğrultusund
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 17. HD 2025/1601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175564000)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 

@@ -154,7 +154,7 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505640400)
 
-Davacı gerçek kişi vekili 22.04.2011 havale tarihli dilekçesiyle; müvekkilinin ... mahallesi, 135 ada 855 parsel sayılı 1280,00 m² yüzölçümlü taşınmazı 13/05/2009 tarihinde satın aldığını ancak müvekkilinin taşınmazı satın aldığı Gülten Küçükkara’nın kamulaştırmasız el koyma iddiasıyla açtığı dava neticesinde, ... 9.
+Davacı gerçek kişi vekili 22.04.2011 havale tarihli dilekçesiyle; müvekkilinin ... mahallesi, 135 ada 855 parsel sayılı 1280,00 m² yüzölçümlü taşınmazı 13/05/2009 tarihinde satın aldığını ancak müvekkilinin taşınmazı satın aldığı ...’nın kamulaştırmasız el koyma iddiasıyla açtığı dava neticesinde, ... 9.
 
 …
 

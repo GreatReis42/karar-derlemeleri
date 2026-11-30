@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/6366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712742700)
+
 Davacı şirket vekili, davacı yetkilisi ...'in davacı şirketin en büyük hissedarı ve temsile yetkili kişisi olduğunu, şirkette ...'in kızı ve damadı ...'ın çalıştığını, aradaki güven ilişkisi nedeniyle şirketin finans işlerinin damadına verildiğini ve çelik kasanın yedek anahtarının da teslim edildiğini, 12/02/2013 tarihinde çek hesabının bulunduğu, Finansbank tarafından aranılarak keşidecisi davacı şirket, lehtarı ... olan 5.000.000,00 TL bedelli çekin bankaya ibraz edildiğinin ve arkasına karşılıksız şerhinin vurulduğunun bildirildiğini, bu çekin davalı ... ve kızı ... tarafından çelik kasadan çalınmış olduğunu, şirket işleri sebebiyle alış verişlerde sürekli olarak çeklere imza atıldığından ve damadı ... ile kızı ...'a güvendiğini, bazen çeklerin boş olarak imzalandığı, daha sonra doldurulduğunu, davalının da bundan faydalanarak imzalatmış olabileceğini, davacı şirket ile davalının herhangi bir ticari ilişkisinin bulunmadığını ileri sürerek keşide tarihi 12/02/2013, keşidecisi Deska Orman Ürünleri Dış Tic.Ltd Şirketi, lehtarı ... olan 5.000.000,00 TL bedelli çekten dolayı borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili, davalının davacı şirketin kurucu ortağı ve hissedarı olduğunu, davacı şirketin ...'in yönetim ve kontrolünde bulunduğunu, davacının çeklerin boş olarak imzalandığı iddiasının doğru olmadığını, davacı şirketin bir kısım taşınmazlarına Karayolları Genel Müdürlüğü tarafından kamulaştırma çalışmaları yapıldığını, bu çalışmalar başlayınca ...'in davalıya hisselerini kendisine devretmesi teklifinde bulunduğunu, teklifi kabul ettiğini ve hisselerini devrettiğini, bu devir karşılığında da ...'den taşınmazların tahmini değeri üzerinden 5.000.000,00 TL alacağının kararlaştırıldığını, bu alacağına karşılık dava konusu çeki verdiğini, bu sebeple davacının iddialarının doğru olmadığını savunarak davanın reddini talep etmiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/2456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663534300)
+
 Davacı vekili, davacının ortağı olduğu dava dışı Astek Plastik Tic. ve San. Ltd. Şti.’nin davalıya verdiği senet karşılığı malın teslim edilmediğini ve icra takibi başlatıldığını, davacının da senette imzası bulunduğunu ileri sürerek davacının senet nedeniyle borçlu olmadığının tespitine, takibin iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle mahkeme hüküm fıkrasının 2 nolu be
 
 ## Yargıtay 11. HD 2021/1996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656717100)
+
 Davacı vekili, davacı şirketin bir aile şirketi olduğunu ve aile fertlerinin yurt dışında (Hollanda) ikamet ettiklerini, davalı ...’ın diğer ortakların bilgisi ve onayı dışında onların imzalarını taklit ederek genel kurul yaptığını ve kendisini tam yetkili yönetim kurulu başkanı olarak gösterdiği ve kendisini tam yetkili kıldığını, şirket yönetim kurulu başkanı sıfatı ile de kendi imzası ile şirketi kendisine borçlandırdığını, buna göre borçlunun da kendisi, alacaklının da kendisi olduğunu, davalı ... tarafından tanzim edilen bonoların diğer davalı ...’a ciro edildiğini, diğer davalı ...’ın da Ankara 31.
 
 …
@@ -67,6 +73,8 @@ Menfi tespit davasının icra takibinden önce sonuçlanmaması ve ihtiyati tedb
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl ve birleşen davada davalı ... vekilinin tüm, asıl ve birleşen davada davacı şirket vekilinin sair karar düzeltme istemlerinin reddine, (2) nolu bentte açıklanan nedenlerle birleşen davada davacı vekilinin anılan yöne ilişkin karar düzeltme isteminin kabulü ile Dairemizin 14.11.2019 tarih 2018/2167 E. 2019/7208 K. sayılı ilamının 3 nolu bendinin kaldırılarak birleşen davadaki hükmün yukarıda açıklanan değişik gerekçeyle BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696628000)
 
 Davacı-birleşen dava davalısı vekili; müvekkili şirket ile Milli Savunma Bakanlığı İstanbul Tedarik Bölge Başkanlığı arasında 2014/38360 İhale kayıt numaralı sözleşme imzalandığını, ihale konusu işlerin yapılması için davalı şirket ile akdedilen 12.06.2014 tarihli sözleşme gereğince müvekkilinin edimlerini tam ve eksiksiz yerine getirdiğini, ödemeye ilişkin davalı tarafa çek ve teminat mektubu verildiğini, ancak davalı tarafça boyalı kumaşın teknik şartnamesindeki kumaş özelliklerine uygun olarak sağlam ve noksansız olarak teslim edilmediğini, teslim edilen malın renk tonu farklılığı nedeniyle teknik şartnameye uygun olmadığından ihale makamı tarafından reddedildiğini, malların tamamının kararlaştırılan tarihte teslim edilmeyip 10.09.2014 tarihinden sonra teslim edildiğini, davacı şirket tarafından 12.06.2014 tarihli sözleşmeye istinaden verilen 500.000,00 TL bedelli çekin; muaccel olması ve muaccel olduğu tarih itibariyle malın reddine ilişkin yapılan itirazın henüz sonuçlanmaması nedeniyle ödendiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile Finansbank A.Ş.
 
@@ -85,6 +93,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-birleşen dava daval�
 
 ## Yargıtay 19. HD 2020/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582376200)
+
 Davacı vekili, davacı tarafından ilaç, gübre ve tohum karşılığı olmak üzere, keşidecisi davacı şirket olan 31/07/2015 tarihli 30.00,00 TL bedelli, 10/08/2015 tarihli 30.00,00 TL bedelli, 22/08/2015 tarihli 30.00,00 TL bedelli toplam 3 adet çekin davalı şirkete teslim edildiğini, mal teslimi yapmamasına rağmen çeklerin de iade edilmediğini ileri sürerek, bu çekler nedeniyle davacının davalıya borçlu olmadığının tespitine, çeklerin bankaya ibraz edilip ödenmesi halinde bedelinin istirdadına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, dava konusu çeklerin davalı şirkete herhangi bir mal alışverişi karşılığında verilmediğini, davalı ile davacı şirketler arasındaki alacak verecek borç para ilişkisinden dolayı verilen çekler olduğunu, davacının iddiasını yazılı delil ile ispatlaması gerektiğini savunarak davanın reddini ve kötüniyet tazminatına hükmedilmesini talep etmiştir.
@@ -101,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Huk
 
 ## Yargıtay 19. HD 2019/5302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567967900)
+
 Davacı vekili, davacı tarafından davalıdan satın alınan beton karşılığında davalıya üç adet çek verildiğini, bu çeklerin süresinde ödenememesi nedeniyle davalı tarafından icra takibi başlatıldığını, davacı tarafından takipten sonra davalı şirketin hesabına banka kanalıyla ödeme yapıldığını ancak bu ödemelerin davalı tarafça icra dosyasına bildirilmeyerek davacı aleyhine takibe devam edildiğini ileri sürerek davacının davalıya 660.000,00 TL borçlu olmadığının tespitini, kötüniyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davalının davacı şirketten olan alacağının tahsili için kambiyo senetlerine mahsus haciz yolu ile icra takibi yaptığını, davacı tarafından yapıldığı iddia edilen ödemelerin borçlu davacı şirketin cari hesaptan kaynaklanan diğer borçlarından mahsup edildiğini savunarak davanın reddini ve icra inkar tazminatının davacıdan tahsilini istemiştir.
@@ -116,6 +128,8 @@ Mahkemece bozmaya uyularak yapılan yargılama sonucunda, dava konusu ödemeleri
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin reddine, (2) nolu bentte açıklanan nedenlerle adli yardım talebi hakkında bu aşamada karar verilmesine yer olmadığına, (3) nolu bentte açıklanan nedenlerle hüküm fıkrasının 1. bendinin 3. fıkrasında yazılı olan “Tedbir kararı nedeniyle takip durduğundan davalı alacaklı lehine davanın reddedilen kısmı olan 205.238,12 TL üzerinden hesap edilecek % 40 oranında tazminatı davacıdan alınarak davalıya verilmesine,” cümlesinin çıkarılarak hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 3. HD 2019/3503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515705100)
 
 Davacı, yazlık olarak kullandığı meskeninde 11318620 no.lu su aboneliğinin bulunduğunu, davalı kurumun görevlilerinin 04.11.2011 tarihinde yaptıkları kontrolde sayacın endeksini 3.981 ton olarak okuduklarını ve davalının bu endeks üzerinden Kasım/2011 dönemi için 18.656,60 TL borç tahakkuk ettirdiğini, oysa yazlık olarak kullanılan evde bu miktar su kullanılmasının mümkün olmadığını, öyle ki kendisinin Almanya'da yaşadığını ve yazlık evine yılın en fazla birkaç ayı geldiğini, bu fatura döneminden önce sayacının son olarak 2009 yılında 395 endeks ile iki yıllık bir süre içerisinde bu kadar artış olamayacağını, bu hatanın sayacın endeksinin okunması sırasında ondalık işaretinin yanlış yazılmış olmasından kaynaklanabileceğini ve sayacın endeksinin gerçekte en fazla 398,1 ton olabileceğini ileri sürerek, davalı kuruma 18.656,60 TL borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -135,6 +149,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan esaslar gözönünde tutulmaksızı
 
 ## Yargıtay 8. HD 2018/17851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511712700)
+
 Davacı alacaklı 01.04.2006 başlangıç tarihli yazılı kira akdine dayanarak ........2016 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile 01.04.2009 kira döneminden 01.04.2015 kira dönemine kadarki yıllık kira farkı alacağı 163.044,00 TL’nin faiziyle tahsilini talep etmiş, ödeme emri davalı borçluya23.....2016 tarihinde tebliğ edilmiştir.
 
 …
@@ -147,6 +163,8 @@ Sulh Hukuk Mahkemesinin 2016/1014 esas sayılı dosyasında açılan menfi tespi
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, İİK 364/... maddesi yollamasıyla uygulaması gereken HMK 373/... maddesi gereğince Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/8822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469227400)
 
 Davacı, davalıya olan borcunu ödediği halde senedi iade etmediğini ve daha sonra ... 1. İcra Müdürlüğü’nün 2008/2630 esas sayılı dosyası ile takip başlattığını ileri sürerek borçlu olmadığının tespiti ile icra takibinin iptaline karar verilmesini istemiştir.
 
@@ -166,6 +184,8 @@ SONUÇ: yukarıda 1 nolu bentte açıklanan nedenlerle davacının temyiz dilek�
 
 ## Yargıtay 3. HD 2018/6698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428684000)
+
 Davacı, davalıya kira teminatı olarak boş ve imzalı kambiyo senedi verdiğini, davalının iki yılın sonunda sözleşmeye aykırı davranarak kiralananın kullanımını engellediğini, bu nedenle kira karşılığı verilen senedi geri istediğini ancak davalının iade etmeyerek 12.500 TL olarak doldurup takibe koyduğunu, davalıya kira borcu olmadığını belirterek borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -184,6 +204,8 @@ SONUÇ: Yukarıda 1. ve 2. bentte açıklanan esaslar gözönünde tutulmaksız�
 
 ## Yargıtay 19. HD 2018/6405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468428100)
+
 Mahkemece, davacı ile davalı ... şirketi arasında imzalanan kablo satış sözleşmesinde asıl ve birleşen davaya konu çeklerin teminat olarak verildiğine ilişkin bir hüküm bulunmadığı, bununla birlikte davalı ... şirketinin yargılamada dava konusu çeklerin bedelsiz olduğunu kabul ettiği, ancak davacının, bedelsiz olduğu davalı ... şirketi tarafından kabul edilen çeklerin diğer davalı ... şirketi tarafından bedelsiz olduğu bilinerek devralındığını ispat edemediği gerekçesiyle asıl ve birleşen davaların davalı ... şirketi yönünden kabulüne, diğer davalı ... şirketi yönünden reddine ve asıl ve birleşen davada davalı ... şirketi lehine % 20 oranında inkar tazminatına karar verilmiş, hüküm asıl ve birleşen davacı vekilince temyiz edilmiştir.
 
 …
@@ -195,6 +217,8 @@ SONUÇ: Yukarıda (1) nolu bend uyarınca asıl ve birleşen davacı vekilinin s
 
 ## Yargıtay 19. HD 2018/5842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466106900)
+
 Mahkemece yapılan yargılama ve toplanan delillere göre, davacı şirket tarafından keşide olunan çeklerin aralarındaki sözleşmesel ilişkiye dayalı olarak dava dışı ...
 
 …
@@ -205,6 +229,8 @@ SONUÇ : Yukarıda (1) nolu bentte belirtildiği üzere davacı vekilinin sair t
 
 ## Yargıtay 15. HD 2018/4902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464175400)
+
 Menfi tespit istemi ile ilgili olarak da yargılamanın devamı sırasında menfi tespite konu olan alacak karşı tarafa ödenmiş olursa menfi tespit davası kendiliğinden istirdat davasına dönüşür ve bu halde davanın kabulü durumunda ödenen bedelin ödeme tarihinden itibaren faizi ile birlikte istirdatına karar verilir. Menfi tespit davasında ihtiyati tedbir kararı verilmesi nedeni ile para tahsil edilmiş olsa dahi icra veznesine giren paranın alacaklıya ödenmemesine karar verilmiş ve bu ihtiyati tedbir kararı uygulanmış ise alacaklıya yapılan ödeme söz konusu olmayacağından borçlu bulunulmadığının tespitine karar vermekle yetinilip istirdata karar verilmemesi gerekir.
 
 …
@@ -212,6 +238,8 @@ Menfi tespit istemi ile ilgili olarak da yargılamanın devamı sırasında menf
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/4712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472197100)
 
 Davacı vekili, davalının davacı aleyhine kambiyo senetlerine özgü haciz yoluyla takip yaptığını, takibe dayanak bonolarda avalist olarak görünen davacının yetkili temsilcisinin yetkisini aşarak imza attığını, taraflar arasında aval verilmesine sebep olacak hukuki ilişki bulunmadığını ileri sürerek, davacının borçlu olmadığının tespitini, kötü niyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -226,6 +254,8 @@ Mahkemece, takip dayanağı senetlerin kambiyo vasfı taşıdığı, dava dış�
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle yerel mahkeme hükmünün BOZULMASINA …
 
 ## Yargıtay 19. HD 2018/4571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454190200)
 
 Davalı ... Ltd.
 

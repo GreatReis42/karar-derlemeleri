@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625447700)
+
 Anılan hükümlere göre satım, satıcının satılanın zilyetlik ve mülkiyetini alıcıya devretme, alıcının ise buna karşılık bir bedel ödeme borcunu üstlendiği sözleşme olarak tanımlanmıştır. Satım sözleşmesinin geçerli olabilmesi için icap ve kabul iradelerinin birleşmesi gerekli ve yeterlidir. Sözleşmenin yazılı yapılması geçerlilik için şart değildir. Yazılı yapılması ispat bakımından önem taşımaktadır. Buna göre, sözleşme ile aksi kararlaştırılmadıkça ve aksine bir adet bulunmadıkça, satıcı ve alıcı borçlarını aynı anda ifa etmekle yükümlüdürler. Karşılıklı edimlerin ifasında, satıcı malı teslim ettiğini önce kanıtlamalıdır. Bu ispatlandığında bedelin alıcı tarafından alıcı tarafından ödendiği ispatlanmalıdır. 6100 sayılı HMK’nın 190/1 maddesi gereğince ispat yükü, özel bir düzenleme bulunmadıkça iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Yine aynı Yasa'nın 200/1 maddesi gereğince eldeki davanın değer ve miktar itibariyle yazılı belgeyle ispat edilmesi gerekmektedir.İtirazın iptali davaları icra takibine sıkı sıkıya bağlı davalardan olup, takip talepnamesi esastır.
 Takip talepnamesinden ayrılarak karar vermek mümkün değildir.Somut uyuşmazlıkta, takip fatura ve hesap ekstrelerine dayalı olarak başlatılmış, davalı taraf dosyaya sunduğu cevap dilekçesinde takibin tamamına borcun ödendiğinden bahisle itirazda bulunmuştur. Kural olarak ispat yükü davacı taraf üzerinde bulunmaktadır. Davacı taraf takipte dayandığı hesap ekstresine konu edilen malları davalıya satmış ve teslim etmiş olduğunu dava değeri de değerlendirilerek HMK’nın 200/1 maddesi gereğince yazılı delillerle ispat etmelidir. Ancak davalı tarafın takibe yapmış olduğu itirazda ileri sürdüğü üzere takibe konu borcun ödendiği iddiası karşısında ispat külfeti yer değiştirmiş olup, davalı tarafça HMK 199 ve 200/1 maddeleri gereğince takibe dayanak yapılan borcun ödendiği hususunu yazılı delillerle ispat edilmesi gerekmiştir.Bilirkişi tarafından sunulan raporda da tespit edildiği üzere takip konusu fatura davalının ticari defterinde kayıtlıdır. Dolayısıyla faturanın ve fatura konusunun davacı tarafından davalıya teslim edildiği kabul edilmiştir.
 
@@ -41,6 +43,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istin
 
 ## İstanbul BAM 13. HD 2020/136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570945500)
+
 Yani ihtiyati haciz kararı verilebilmesi için ispat gerekmez, yaklaşık ispat için delil sunulması yeterli olup, alacaklının ilişkisinin varlığını ve muaccel olduğunu tam ve kesin olarak ispat etmesi aranmamaktadır. (Yargıtay 19. HD 2016/18235 E. 2018/731 K.) Dosyaya sunulan kredi sözleşmesine göre davalı, asıl borçlu ile davacı banka arasında imzalanan kredi sözleşmesine müteselsil kefil olmuştur.Hesabın kat edilmesi, kredi sözleşmelerinden kaynaklanan alacağın muacceliyeti için yeterlidir, ayrıca ihtarın tebliği şartı aranmaz. Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, 6098 sayılı TBK’nın 586'ncı maddesinde öngörülen müteselsil kefilin takibi koşullarının gerçekleşmesi bakımından da gerekli bir unsurdur. 6098 sayılı Türk Borçlar Kanunu'nun (TBK)'nın 586. maddesine göre, kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesiyle ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir.
 İhtiyati haciz talep eden banka tarafından kredi hesabı kat edilerek kat ihtarnamesi tebliğe gönderilmiştir. Kredi sözleşmesine göre kredi hesabının kat edilmesi ile alacak muaccel hale gelmiştir. İhtiyati haciz kararı verilmesi için tam ispat koşulu gerekmemekte olup, yaklaşık ispat yeterli görülmüştür. Dosyaya alacaklı tarafından sunulan belgeler alacağın varlığı konusunda yaklaşık ispata yeterlidir. Buna göre mahkemece dava dilekçesi ekinde sunulan belgeler ile alacağın varlığı ve muacceliyeti hakkında yaklaşık ispat koşullarının gerçekleştiği gözetilerek şartların oluşması nedeniyle İİK 257. maddesi gereğince teminat karşılığında ihtiyati haciz kararı verilmesi gerekirken alacağın varlığının ve miktarının yargılamayı gerektirdiğinden bahisle talebin reddine karar verilmesi usul ve yasaya aykırı olmuştur.
 
@@ -49,6 +53,8 @@ Yani ihtiyati haciz kararı verilebilmesi için ispat gerekmez, yaklaşık ispat
 HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KISMEN KABULÜ ile, İstanbul 5. Asliye Ticaret Mahkemesi'nin 18/10/2019 e-imza onay tarihli ve 2019/332 Esas sayılı kararının HMK 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512576400)
 
 Davacı vekili dava dilekçesi ile, müvekkili sigorta şirketine nakliyat sigorta ve nakliyat abonman sigorta poliçesi ile sigortalı şirket tarafından yurt dışındaki şirkete satılan sentetik elyaf emtiasının Türkiye'den Amerika Birleşik Devletlerine nakliyesi işinin 11/02/2015 tarihli navlun faturası ile davalı tarafından üstlenildiğini, geminin tahliye limanına varışını müteakip gemiden tahliye edilen konteynerlerin liman sahasına aktarıldığını ve yapılan gümrük işlemleri sonrasında konteynerlerin alıcı firmanın görevlendirdiği, firma tarafından kara yolu nakliyesinin gerçekleştirildiğini, emtianın konteyner tavanının köşe kısmının delik olması nedeniyle ıslandığının tespit edildiğine dair rezerv notunun düşüldüğünü, ekspertiz raporu sonrası hasar bedelinin 4.849,84 USD olduğunun belirlenip 14/05/2015 tarihinde sigorta tazminatının sigortalı şirkete ödendiğini, müvekkilinin TTK 1472. maddesi gereğince haklarına halef olduğunu, ve alacağın tahsili amacıyla İstanbul Anadolu ...
 
@@ -65,6 +71,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereği
 
 ## İstanbul BAM 9. HD 2018/1765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477914200)
+
 Davacı vekili dava dilekçesinde; davalı hakkında İstanbul ...İcra Dairesinin ...
 
 …
@@ -75,6 +83,8 @@ HMK'nın 341/4.fıkrasına göre ise alacağın tamamının dava edilmiş olmas�
 Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2. fıkrasında; "HMK'nın 341. maddesindeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktarın esas alınacağı" düzenlenmiş bulunmaktadır.Yerel mahkeme hükmünün verildiği tarih itibarı ile 2016 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 3.000,00 TL olacaktır.Dava dilekçesinde, 3.130,98 TL üzerinden itirazın iptaline karar verilmesi talep edilmiş; Mahkemece davanın kısmen kabulü ile istinaf talep eden davalılar ... ve davalı .... Tic. ve...Şirketi yönünden toplam 1.920,00 TL asıl alacak 30,45 TL işlemiş faiz üzerinden davanın kısmen kabulüne karar verilmiştir.Bu halde dava değeri ile davanın kabul ve ret edilen kısımlarının kararın verildiği tarih itibarı ile 2016 yılı için öngörülen kesinlik sınırının altında kalması nedeniyle, davalı ... ve davalı ... Tic. ve Sanayi Anonim Şirketi vekillerinin İlk Derece Mahkemesince verilen karar için HMK'nın 341/4.fıkrası gereğince istinaf hakkı yoktur. Yerel mahkemece, karara karşı kanun yolunun açık olduğunun belirtilmesi de sonuca etkili değildir.
 
 ## İstanbul BAM 12. HD 2018/1551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457190900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, bilirkişi raporunda özetle: "davacının ve davalının ticari defterlerinin usulüne uygun tutulmadığı, davacı taraf ticari defterlerine göre davacının davalıdan takip tarihi itibariyle taraflar arasında 22.363,30- TL cari hesap farkı bulunduğu, bu farkın davacı ticari defterlerinde kayıtlı, ancak davalının ticari defterlerinde kayıtlı olmayan toplam beş adet faturadan kaynaklandığı, bu faturalara konu irsaliyelerden iki faturaya bağlı irsaliye konu malın teslim edildiğinin anlaşıldığı, diğer irsaliyelerde teslim alanın imzasının bulunmadığı, davacının kendi defterlerine göre davalıdan takip miktarı kadar alacaklı olduğu" bildirildiği; davalı vekilinin, davacının dayandığı ve alınan bilirkişi raporu ile imzasız olduğu belirlenen irsaliyelere konu malın davalıya teslim edilmediğini savunduğu, davacı ise aksini ispat edemediğinden imzasız bulunan irsaliyelerden davalının sorumlu tutulamayacağı ,4.273,01-TL alacak için itirazın iptaline fazla istemin reddine karar verilmiştir.
 

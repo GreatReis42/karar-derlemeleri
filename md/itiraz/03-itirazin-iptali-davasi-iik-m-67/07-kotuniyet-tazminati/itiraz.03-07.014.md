@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954244400)
+
 Dava, İİK'nun 67/1 maddesinde düzenlenen itirazın iptali davasıdır.
 
 …
@@ -35,6 +37,8 @@ Bu nedenle, Mahkemece, davalı lehine İİK'nın 67/2. maddesi hükmü uyarınca
 HÜKÜM: Yukarıda açıklanan gerekçelerle; A) Davacı vekilinin istinaf başvurusu yönünden: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 43. HD 2023/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985505300)
 
 Eldeki uyuşmazlıkta; dava dışı asıl borçlunun iflas erteleme talebinde bulunduğu uyuşmazlık konusu olmamakla, takip tarihi itibariyle davacının muaccel alacağının bulunup bulunmadığının belirlenmesi gerekmektedir. Davacı tarafın davalıya 5 ayrı iskonto kredisi kullandırdığı, toplam iskontolu kredi alacağının hesap kat tarihi itibariyle 1.330.240,00 TL olduğu, davacı tarafça takip talebinde hangi çeklerden ya da hangi krediden kaynaklandığı açıklanmadan 350.000,00 TL iskonto kredisi asıl alacağa talep edildiği, borcun kaynağı bölümünde genel kredi sözleşmesi ve 03/02/2016 tarihli ihtarname dayanak gösterildiği, bahsi geçen ihtarnamede ise tüm iskonto kredilerinin konu edilerek 1.330.240,00 TL'nin talep edildiği görülmektedir. Bu durumda mahkemece yargılama aşamasında borçların ödendiğinden bahisle davanın reddine karar verilmesi isabetli değildir.
 Yargıtay 19 HD'nin 06/11/2018 tarih, 2017/2059 Esas ve 2018/5532 Karar sayılı ilamında açıklandığı üzere takipten sonra dava tarihinden önce yapılan ödemeler yönünden; temerrüt tarihi ile takipten sonra ilk ödemenin yapıldığı tarihe kadar asıl alacağa temerrüt faizi işletip yapılan ödeme önce faizden, geriye kalanı da asıl alacaktan düşüp sonra eğer varsa ilk ödeme tarihinden ikinci ödeme tarihine kadar geriye kalan asıl alacağa faiz işletilmesi şeklinde hesaplama yapılması gerekir. Bu şekilde tüm ödemeler için hesap yapıldıktan sonra son ödeme tarihindeki borç durumuna göre bir karar verilmesi gerekmektedir. Dava tarihinden sonra yapılan ödemelerin ise infaz aşamasında dikkate alınması gerekmektedir. Eldeki uyuşmazlıkta; davacının takip ettiği 350.000,00 TL'lik alacağın ait olduğu kredi belirtilmediği gibi iskonto kredisinde kullanılan çeklerin hangisine dayanıldığı da belirtilmemiştir.
@@ -50,6 +54,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Taraf vekillerinin istinaf başvurular
 
 ## İstanbul BAM 45. HD 2023/1495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952733700)
+
 Buna göre, likit bir alacaktan söz edilebilmesi için ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi gerekmektedir. Böylece, borçlunun borç tutarını tahkik ve tayin etmesinin mümkün bulunması; başka bir ifadeyle, borçlunun yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda olması gerekir. Gerek borç ve gerekse borçlu bakımından bu koşullar mevcut ise, ortada likid bir alacak bulunduğu kabul edilmelidir. (HGK'nın 07/06/2006 tarihli, 2006/19-295 E. 2006/341 K. sayılı ilamı)Yargıtay Hukuk Genel Kurulu'nun 29/03/2023 tarihli 2022/6-1019 E. 2023/267 K. sayılı ilamında bu husus;
 "...Likid alacak bakımından aranan “borçlunun, talep edilen alacağı veya alacağın bütün unsurlarını bilmesi veya bilmek (kolayca hesap edebilmek) durumunda olması; bu bağlamda alacağın miktarının belirlenmesi için tarafların ayrıca mutabakata varmasına (anlaşmasına) veya mahkemenin tayin edeceği bilirkişi eliyle bir değerlendirme yapılmasına ihtiyaç bulunmaması, diğer bir anlatımla borçlunun, yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda olması” ölçütü birçok tartışmayı sona erdirmekle beraber, bir davada bilirkişi incelemesine gidilmesinin, alacağın likid olup olmadığı ile ilgili başlı başına bir kıstas olarak kabul edilmesi de doğru değildir.
 Çünkü mahkeme uygulamasında “hesap işi”, çözümü özel veya teknik bir bilgiyi gerektiren hâllerden olduğundan borçlunun, kendi başına hesaplayabilecek durumda olduğu asıl alacak ve temerrüt faizine itiraz etmesi hâlinde, mahkemenin, alacaklının alacağının miktarını, bizzat tespit etmeyip bilirkişi vasıtasıyla belirleyeceğinden, likid olan bir alacağın sırf bilirkişi incelemesi yapıldığı gerekçesi ile likid sayılmaması doğru olmayacaktır (Hukuk Genel Kurulunun 17.10.2012 tarihli ve 2012/9-838 Esas, 2012/715 Karar sayılı kararı)." şeklinde açıklanmıştır.Somut olayda; davacı tarafça verilen hizmete karşılık düzenlenen fatura bedelinin davalı tarafça ödenmediği, alacağın likit olduğu anlaşılmakla, mahkemece icra inkar tazminatına hükmedilmesi yerindedir.
@@ -61,6 +67,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin ve d
 
 ## İstanbul BAM 43. HD 2023/1466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047803100)
+
 Ancak çekin karşılıksız işlemi sonucu zorunlu karşılığının bankaca ödenmesi sonucu gayri nakdi kredi nakit krediye dönüşecek ve kredi borçlusu nakit kredi kullanmış olacaktır.İcra takibine ve davaya konu genel kredi sözleşmesinin 10.9.maddesinde "Müteselsil kefiller bankanın merkez ve tüm şubelerinde MÜŞTERİ lehine açılmış veya açılacak her türlü krediler ile bu kredilere ilişkin olarak doğmuş ve doğacak tüm borç ve taahhütlerinden, mevzuattan kaynaklanan çek garanti tutarlarından (Çek kanunu uyarınca banka'nın ödemekle yükümlü olduğu yasal ödeme tutarlarından) ve gerek yalnız olarak, gerekse diğer kişilerle birlikte asaleten veya Müteselsil kefil sıfatıyla, krediler sebebiyle doğmuş ve doğacak bütün borçlarından, Banka'ya karşı, aşağıda her bir Müteselsil kefil'in el yazısı ile belirtmiş oldukları kefalet limitferine kadar, limit arttırımı halinde ise ilgili limit artlırım sayfalarında yazılı tutarlar dahil olmak üzere hesaplanacak toplam tutara kadar, müteselsil kefil sıfatıyla imza tarihinden itibaren 10 yıl süreli olarak sorumlu olduklarını, sorumlu oldukları azami miktarı ve kefalet tarihlerini kendi el yazılarıyla belirtmek suretiyle ve imzalarıyla, TBK'nun ilgili hükümlerine
 uygun olarak aşağıda kabul etmişlerdir." şeklinde düzenlenmiştir. Ancak bu düzenlemeden müteselsil kefillerin çek yaprağı banka sorumluluk bedelinin deposu yönünden sorumluluğu bulunduğu kabul edilemez. Yargıtay Hukuk Genel Kurulunun 2018/19-689 Esas, 2018/1624 Karar ve 06.11.2018 tarihli kararı ve Yargıtay 19.HD'nin 19.03.2018 tarih, 2016/16369 E. 2018/1334 K. Sayılı kararında da belirtildiği üzere kefilden, imzaları bulunan sözleşme içeriğinde çek yaprağı ve teminat mektubu nedeniyle depo talebinde bulunulabilmesi için sözleşmede tereddüte mahal vermeyecek şekilde bu konuda açık hükmün yer alması zorunludur. Aksi halde kefil, gayri nakdi alacağın deposundan sorumlu tutulamaz. Bu nedenle ilk derece mahkemesince aksi yönde davalıların çek depo bedelinden de sorumluluğuna hükmedilmesi isabetli olmamıştır. Davanın reddedilen kısmı üzerinden davalı lehine kötüniyet tazminatına hükmedilebilmesi için, davacının takibinde kötü niyetli olması şarttır.
 
@@ -70,11 +78,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı kefiler vekilinin istinaf b
 
 ## İstanbul BAM 44. HD 2023/1289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962690500)
+
 Ancak mahkeme davalı tarafın kötü niyet tazminat talebinin tamamını reddetmiş ise de, İİK 67/2 ye göre takibinde haksız ve kötü niyetli alacaklı aleyhine kötü niyet tazminatına hükmedileceği belirtildiğinden davacının takibinde haksız olduğu anlaşıldığından davalı lehine %20 kötü niyet tazminatına hükmedilmesi gerekir iken hükmedilmemesi yerinde olmamıştır.Tüm bu nedenlerle davacının istinaf başvurunun 6100 sayılı HMK 353/1-b-1 maddesi gereğince esastan reddine, davalının katılma yolu ile yaptığı istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince kabulüne mahkeme kararının tümden kaldırılmasına itirazın iptali davasının reddine davalı lehine takip tarihindeki kur üzerinden ana alacak miktarının TL'ye çevrilerek( toplam=199.499,96 USD x 3.4950 TL=697.252,36 TL'nin ) %20'si oranında tazminata hükmedilmesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin 6100 sayılı HMK 353/1-b-1 uyarınca ESASTAN REDDİNE Davalı vekilinin istinaf isteminin KABULÜNE …
 
 ## İstanbul BAM 17. HD 2023/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963256700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacının dava dışı ...'a konaklama hizmeti verdiği, bu şahsın davalı şirketin temsilcisi olmadığı, anılan şahsın aldığı konaklama hizmeti nedeniyle daha önce kesilen faturaların davalı şirketçe ödenmesinin takip konusu faturanın da davalı şirket tarafından ödeneceği anlamına gelmediği gerekçesiyle davanın pasif husumet yokluğu nedeniyle reddine, davalının kötü niyet tazminatı talebinin de reddine karar verilmiştir.
 
@@ -93,11 +105,15 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-İstanbul 18. Asliye T
 
 ## İstanbul BAM 43. HD 2023/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979261600)
+
 İcra Müdürlüğünün ... esas sayılı dosyasına konu olan çek bedelinin cari hesap içerisinde tahsilinin talep edilmesi, davacının kötüniyetli olduğunu göstermemektedir. Dolayısıyla mahkemece 20.000 TL yönünden davacının haksız ve kötüniyetli olarak icra takibi başlattığı kabul edilerek davacı aleyhine kötüniyet tazminatına hükmedilmesi isabetsiz olmuştur. Bu yöne ilişkin davacı vekilinin istinaf sebebi yerinde görülmüştür. HMK'nın 355. Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; Mahkemece kurulan hüküm kısmen isabetli görülmemiş ve bu nedenle davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından istinafa konu olmayan ve hükmün kesinleşen kısımları tekrar edilerek Dairemizce esas hakkında yeniden karar verilmek suretiyle 20.000 TL üzerinden davalı lehine kötüniyet tazminatına hükmedilmesi talebinin reddine karar verilerek aşağıdaki şekilde karar verilmiştir.
 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2023/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915695500)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasındaki ticari ilişkinin müvekkili şirkete ait emtianın yurtdışında bulunan üçüncü …
 
@@ -118,6 +134,8 @@ davalının kötü niyet tazminatı talebinin reddine karar vermek gerektiği an
 
 ## Adana BAM 9. HD 2023/1111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972264300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Adana Ticari Merkez Bankacılık Şubesi ile dava dışı borçlulardan ... ... İnş. Taah.
 
 …
@@ -136,6 +154,8 @@ Dava, kredi sözleşmesi ve kefalete dayalı olarak başlatılan icra takibine y
 İİK'nun 67/2 maddesine göre, davalılar lehine kötü niyet tazminatına hükmedilebilmesi için takibin haksız ve kötü niyetli olmasının gerektiği, somut olayda; davalıların, haklarında başlatılan takip tarihinde davacı bankanın iddia ettiği gibi bir kefillikten kaynaklanan borçlarının bulunmadığı, bu durumun da banka yetkili ve çalışanlarınca basit bir tespit ile ortaya konabileceği, bu nedenle basiretli bir tacir gibi davranması gereken davalı bankanın kötü niyetli olduğu anlaşıldığından, davacı vekilince ileri sürülen istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2023/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967727500)
 
 Bilirkişi şirket kayıtları üzeride yaptığı incelemede, şirketin ortaklarının şirketten değişik miktarlarda para çektiklerini, bilahare bunların çıkarılan vergi affından faydalanılarak kanunen kabul edilmeyen gider olarak kaydedilerek şirket zararının artırıldığı, davacının şirketten çektiği bir kısım paraları davalıya gönderdiği anlaşılmaktadır. İtirazın iptali davası takiple sıkı sıkıya bağlı olup davacı tarafın cari hesap alacağına istinaden 600.345.00 TL para gönderildiği ve geri ödenmesi talebiyle icra takibi başlatılmıştır. Türk Medeni Kanunu’nun 6. Maddesi; “Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür” hükmünü içermektedir. Yine HMK’nın 190/1. maddesine göre ise, ispat yükü, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Öte yandan ispat yüküyle ilgili kanunda açık bir hüküm bulunması halinde öncelikle ona bakılmalıdır.
 Dosyada toplanan deliller ve bilirkişi raporu ile davacı ...'a ait banka hareketlerinin incelemesinde davacının 17.01.2011 ile 02.12.2014 tarihleri arasında davalının banka hesabı ve kredi kartlarına 1.595.270,08 TL'nin gönderdiği, bu tutarın 1.360.143,18 TL'sinin aynı tarihlerde tarafların ortağı olduğu ... A.Ş. hesaplarından davacı ...'ın banka hesaplarına gönderildiği, kalan 235.126,90 TL'nin ise tarafların ortağı olduğu şirket kayıtlarında herhangi bir eşleştirmesinin yapılmadığı, davacının gerçekleştirdiği banka işlem açıklamalarının dikkate alınması neticesinde, "Hesaba Havale" açıklaması ile 576.994,60 TL, "İş avansı" açıklaması ile 537.330,00 TL, "... Kredi Kartları" açıklaması ile 378.917,60 TL, "..." açıklaması ile 89.707,88 TL ve diğer işlem açıklamaları ile 12.320,00 TL olmak üzere davacının şahsi banka hesabından davalı banka hesabına toplamda 1.595.270,08 TL gönderildiği' belirlenmiştir. Kural olarak havale bir ödeme aracıdır. Havale belgesinde paranın ne için gönderildiğinin belirtilmesi gerekir. Eğer böyle bir belirleme yok ise havalenin bir borcun ödenmesi amacıyla gönderildiğinin karine olarak kabul edilir.

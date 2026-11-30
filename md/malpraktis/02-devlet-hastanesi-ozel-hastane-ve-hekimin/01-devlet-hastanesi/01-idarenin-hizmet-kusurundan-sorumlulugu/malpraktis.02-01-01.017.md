@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2017/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295280300)
+
 Davacılar, ...’nin ... Kadın Doğum ve Çocuk Hastalıkları Eğitim ve Araştırma Hastanesinde normal doğum yaptığını ve doğum sonrası çocuğunun sol kolunun özürlü kaldığını, davalı doktorların gebelik sırasındaki muayenelerde ve doğum anında, özen ve aydınlatma görevlerini yerine getirmediklerini iddia ederek uğradıkları maddi ve manevi zararının ödetilmesi isteminde bulunmuşlardır.
 
 Davalılar davanın reddi gerektiğini savunmuşlardır.
@@ -38,6 +40,8 @@ Mahkemece açıklanan yasal düzenleme gözetilerek, davalı doktorlar hakkında
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 24/01/2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2016/8818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218536000)
 
 Davacı, dava dışı müteveffa ... mirasçılarının idare ve davalılar aleyhine açtığı tazminat davasının İzmir 4. İş Mahkemesince 08/07/2010 tarih ve 2004/1056 esas 2010/366 karar sayılı ilamı ile kabulüne karar verildiğini ve Yargıtay denetiminden geçerek kesinleştiğini, ödenmeyen tazminat alacaklarından davacı idare, davalılar makine mühendisi ... ve ... Temizlik Gıda ve Turizm San.
 
@@ -61,6 +65,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 4. HD 2013/12817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264343100)
+
 Davacılar, .... Devlet Hastanesinde kadın doğum uzmanı olarak görev yapan davalı doktor....'in hatası nedeniyle bebeklerinin hayatını kaybettiğini, bu nedenle büyük elem ve ızdırap çektiklerini belirterek uğranılan maddi ve manevi zararın davalılardan dayanışmalı olarak tazminini talep etmişlerdir.
 
 Davalılar davanın reddini savunmuşlardır.
@@ -75,6 +81,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (1 ve 2) nolu bentlerde gösterilen ned
 
 ## Yargıtay 4. HD 2012/3509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477010500)
+
 Dava hatalı tedavi nedeniyle desteğin ölümünden kaynaklanan tazminat istemine ilişkindir.
 
 …
@@ -87,6 +95,8 @@ SONUÇ: Temyiz olunan kararın (3) nolu bentte gösterilen nedenle davalı ... y
 
 ## Yargıtay 4. HD 2010/4441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013716500)
+
 Davacılar, 506 Sayılı Yasa kapsamında sigortalı olarak çalışan davacılardan ...'nin, doğum sancıları başlayan eşi diğer davacı ...’nin SSK Konya Organize Sanayi Doğumevi ve Çocuk Hastalıkları Hastanesi'ne yatırıldığını, şeker oranı yüksek ölçülen hastanın diğer davalı doktorların görevli oldukları tıp fakültesi hastanesine sevk edildiğini, orada gerekli tahliller yapıldığı halde sezaryenle doğum yaptırılmasından vazgeçilen davacının karnına dirsekle bastırılarak normal doğum yaptırılması sonucu doğan ...’nin omur bölgesindeki sinirlerinin hasar gördüğünü ve kollarının hareket yeteneğini kaybettiğini, davalı doktorların tıp bilimine aykırı davranışları nedeniyle davacılardan ...’nin ömür boyu sakat kaldığını, davalı kurumun da 506 Sayılı Yasa'nın 43 ve izleyen maddeleri ile 35. maddesinde belirtilen eş ve çocuklara sağlık yardımı yapılmasına ilişkin düzenlemeler gereğince davalı doktorlar ile birlikte ortaklaşa ve dayanışmalı olarak (müşterek ve müteselsil) sorumluluğu bulunduğunu belirterek, uğradıkları maddi ve manevi zararın ödetilmesini istemişlerdir.
 
 19/01/2005 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren 5283 sayılı Bazı Kamu Kurumu ve Kuruluşlarına ait Sağlık Birimlerinin Sağlık Bakanlığına Devredilmesine Dair Yasa'nın 4/a maddesi uyarınca Sosyal Sigortalar Kurumu Başkanlığı'na ait sağlık birimleri Sağlık Bakanlığı'na devredilmiştir. Aynı Yasa'nın 4/c maddesi gereğince de bu birimlerin sağlık hizmeti sunumundan kaynaklanan davaların Sağlık Bakanlığı'na husumet yöneltilerek yürütüleceği öngörülmüştür. Sağlık Bakanlığı, kamu tüzel kişiliği olup tüzel kişiliğe bağlı olarak kamusal kurallar çerçevesinde işlerini yürüten hastanelerin eylem ve işlemleri de kamusal nitelikteki kamu hizmeti kavramı içerisinde değerlendirilir.
@@ -98,6 +108,8 @@ Dava konusu olayın gelişim biçimi ve ileri sürülüşü gözetildiğinde dav
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davalılardan Sağlık Bakanlığı yönünden BOZULMASINA; bozma nedenine göre bu davalıya yönelik öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına …
 
 ## Ankara BAM 26. HD 2026/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233140200)
 
 Davacılar vekili, dava dilekçesinde; 11.09.2013 tarihinde davalı sigorta şirketi tarafından Zorunlu Mali Mesuliyet Sigortası ile sigortalanan, davalı ...'in sürücü olduğu, davalı ...'in işleteni olduğu aracın, davacı küçük yaya ...'ye çarparak maluliyetine sebep olduğunu, maddi ve manevi zarar gördüklerini ve zararlarının giderilmediğini belirterek, davanın kabulü ile fazlaya ilişkin hakları saklı kalmak üzere şimdilik 50.000,00 TL maddi tazminatın davalılardan müştereken ve müteselsilen alınarak davacı ...'ye ödenmesini, ayrıca davacı ... için 50.000,00 TL, babası olan ... ve annesi ... için ayrı ayrı 30.000,00'er TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılar ... ve ...'den müştereken ve müteselsilen tahsilini istemiştir.
 
@@ -113,6 +125,8 @@ Numune Hastanesinden (Davacı vekilinin başkaca kurumalarda, tedavi gördüğü
 Davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2026/1223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1229082400)
 
 Davacı vekili dava dilekçesinde; 21.10.2012 tarihinde sürücü ...’ın sevk ve idaresindeki aracı ile seyri sırasında yaya olan davacıya çarpmasıyla meydana gelen kazada davacının ağır derecede yaralandığını, zararların karşılanması için davalı ... şirketine 20.06.2017 tarihinde başvuru yapıldığını, davalı ... şirketinin cevabi yazısında Ankara 5.
 
@@ -132,6 +146,8 @@ duyabileceğinin belirlendiğinin anlaşılması karşısında davacının artan
 
 ## İzmir BAM 11. HD 2026/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1214037500)
+
 Dava, dava dışı şahsa hizmet kusuru kapsamında yapılan ödemenin rücusu istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -144,6 +160,8 @@ kabul edilmemiştir.
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1224588700)
 
 Davacı vekili dava dilekçesinde;18/05/2016 tarihinde meydana gelen tek taraflı trafik kazası neticesinde, araçta yolcu olan davacının yaralandığını, aracın kaza tarihini kapsayan ZMM sigorta poliçesinin davalı sigorta şirketi tarafından tanzim edildiğini, davalı şirket tarafından davacıya 01.03.2017 tarihinde 68.000 TL ödeme yapıldığını, ancak söz konusu ödeme yapıldıktan sonra, ilerleyen yıllarda davacının maluliyet oranının arttığını belirterek, şimdilik 1.000,00 TL maddi tazminatın (artan maluliyet oranından kaynaklı kalıcı iş göremezlik tazminatının) ihtarnamenin tebliğ tarihinin 8 iş günü sonrası olan 06/09/2022 tarihinden itibaren ticari temerrüt (avans) faizi ile davalıdan tahsiline karar verilmesini istemiş, ıslah dilekçesi ile, faiz başlangıç tarihini 01.03.2017 olarak değiştirmiş, dava değerini 242.000,00 TL olarak artırmıştır.
 
@@ -173,6 +191,8 @@ Davalı...A.Ş. vekilinin istinaf başvurusunun HMK.nın 353/1-a.4 maddesi gere�
 
 ## İzmir BAM 4. HD 2026/953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206352600)
+
 Davacı vekili 28/01/2020 tarihli değer artırım dilekçesi ile; ıslaha ve tüm fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL olarak istedikleri maddi tazminat/sürekli iş göremezlik tazminatını 318.516,40 TL olarak belirli hale getirdiklerini belirterek, 318.516,40 TL’nin haksız fiil tarihi olan 01/10/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketi hariç diğer tüm davalılardan müştereken müteselsilen tahsiline, 60.000,00 TL manevi tazminatın haksız fiil tarihi olan 01/10/2015 tarihinden itibaren yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 …
@@ -186,6 +206,8 @@ Caddesi üzerinde seyir halindeyken direksiyon hakimiyetini kaybederek ....'e ai
 
 ## Antalya BAM 4. HD 2026/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216793100)
+
 Davalı ... Sigorta vekilinin cevap dilekçesinde özetle; ... plakalı aracın ... poliçe numaralı mali mesuliyet sigorta poliçesi ile sigortalandığını, davaya konu kazanın meydana gelmesinde davacının ağır kusuru bulunduğunu, davacının kask ve kolluk gibi koruyucu teçhizatları kullanmadan seyahat ettiğini belirterek davacının müterafik kusurunun hesaplanması ile davanın reddi ile yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesini talep etmiştir.
 
 …
@@ -198,6 +220,8 @@ Mahkememizce davacının maluliyeti konusunda rapor alınmış, ATK 2. İhtisas 
 Davalı ..., davalı ... Sigorta vekili, davalı ... Sigorta vekilinin istinaf başvurularının HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/2205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186758400)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili ... ...'un diğer müvekkileri ... ... ile ... ...'un çocuğu olduğunu, Dr.... ve Dr. ...'in müvekkili ... ...'un gebeliğini takip eden doktorlar olduğunu, birden çok doktorun gebelik takibi yapmasının hiçbir doktoru müteselsil sorumluluktan kurtaramayacağını, davalı ...Sigorta Şirketi'nin doktorların ZMMS poliçesini düzenlediğinin Sigorta Bilgi ve Gözetim Merkezinde yapılan sorgulamadan anlaşıldığını ve teminat limiti dahilinde doktorlara yüklenen maddi, manevi zarardan doğan sorumluluğu sigorta şirketinin üstlendiğini, sorumluluğun geriye dönük 10 yıl olduğunu, müvekkili ... ...'un gebeliği boyunca davalının sigortalısı doktorlar tarafından takip edildiğini, doktorların genel olarak tıbbi kötü uygulamaları sonucu down sendromunun gebelikte teşhis edilemediğini, ve küçük ...'un down sendromlu doğduğunu, doktorların müvekkilini yeterince aydınlatmadığını, ileri testleri önermediklerini, CVS ve amniosentez yapmadıklarını, sakat bir çocuğun doğumuna sebep olduklarını, müvekkili olan anne ve babayı derin üzüntü ve acı çekmeye mahkum ettiklerini, doktorların kötü tıbbi uygulaması sonucu çocuğun down sendromlu olduğunun doğumdan sonra
 anlaşıldığını, kendilerini bağlayıcı ve sınırlayıcı olmamakla birlikte küçük ...'nun iş görememezlik oranının %43 olarak tespit edildiğini, davalının sigortalısı olan doktorların tam kusuruna dayanılmadığını, müteselsilen talepte bulunduklarını, Asliye Ticaret Mahkemesinin bu davaya bakmakta görevli olduğunu iddia ederek müvekkili ... ... için 15.000 TL. maddi tazminat, 20.000 TL.manevi tazminat, müvekkili ... ... için 10.000 TL.manevi tazminat ve ... ... için 10.000 TL.manevi tazminata hükmedilmesi ve toplam 55.000 TL.tazminatın dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -216,6 +240,8 @@ Yine davacı annenin gebeliğin 8 inci haftası ile 15 inci haftası arasında h
 Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184183200)
 
 Davalı ...
 

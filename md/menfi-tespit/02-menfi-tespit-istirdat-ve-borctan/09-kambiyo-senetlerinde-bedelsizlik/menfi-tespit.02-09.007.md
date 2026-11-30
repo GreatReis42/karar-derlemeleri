@@ -41,6 +41,8 @@ Usûl ve yasaya uygun Bakırköy .... Asliye Ticaret Mahkemesinin .../12/2023 ta
 
 ## İstanbul BAM 44. HD 2026/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206597700)
+
 GEREKÇE:İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; İİK'nın 72. maddesi kapsamında, bedelsizlik iddiasına dayalı olarak bonolar yönünden menfi tespit istemine ilişkindir. İlk derece mahkemesi tarafından davacının icra takibinin (önlenmesine) durdurulmasına yönelik ihtiyati tedbir talebinin reddine karar verildiği, davacı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu görülmüştür.Somut olaya uygulanması gereken İcra ve İflas Kanunu'nun (İİK) 72/2 maddesi; ''İcra takibinden önce açılan menfi tespit davasına bakan mahkeme, talep üzerine alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir. '' İİK'nın 72/3.maddesi ise; "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez.
 Ancak, borçlu gecikmeden doğan zararları karşılamak ve alacağın yüzde onbeşinden aşağı olmamak üzere göstereceği teminat karşılığında, mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini isteyebilir" şeklinde düzenlenmiş olup HMK'nın 390/3. maddesi gereğince tedbir talep eden taraf, davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır.
 İşbu dava dosyası kapsamında, icra takibine konu edilen bir adet bono ile henüz takibe konulmadığı ileri sürülen dokuz adet bono yönünden menfi tespit istemi ile birlikte bonoların teminat amacı ile düzenlendiği, bedelsiz oldukları iddiasına dayalı olarak icra takibine konu edilmesinin önlenmesine yönelik İİK'nın 72/2. maddesi kapsamında ihtiyati tedbir kararı verilmesi talep edilmiş ise de icra takibinden sonra açılan dava kapsamında takibe konu edilen bono yönünden icra takibinin tedbiren durdurulmasının mümkün olmadığı, takibe konulmadığı ileri sürülen dava konusu bonoların unsurlarına ilişkin denetime elverişli açıklama yapılmadığı ve delillerin henüz sunulmadığı, bonoların teminat amacı ile düzenlenip düzenlenmediği, bedelsiz olup olmadıklarına yönelik iddiaların taraf delillerinin inceleneceği tahkikat aşamasını gerekli kıldığı, böylece ihtiyati tedbir talebi yönünden mevcut delil durumu itibari ile yaklaşık ispat koşullarının oluşmadığı anlaşılmıştır. Bu kapsamda ilk derece mahkemesinin ihtiyati tedbir talebinin reddine ilişkin kararının mevcut aşamada usul ve yasaya uygun olduğu tespit edilmiştir.
@@ -51,6 +53,8 @@ Tüm bu nedenlerle, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. 
 Usûl ve yasaya uygun İstanbul 20. Asliye Ticaret Mahkemesinin 16/02/2026 tarih ve 2026/120 E. sayılı ara kararına karşı, davacı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206595200)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2025/1089 esas sayılı,22/01/2026 tarihli ara kararı ile; ''Davacının HMK'nın 390/3 maddesinde öngörülen yaklaşık ispat koşulunu sağladığı ve HMK'nın 389. maddesinde öngörülen tedbir şartları da mevcut olduğundan bununla birlikte dosya içine sunulan belge ve bilgilerden ihtiyati tedbirin şartları yönüyle herhangi bir değişiklik oluşmadığı, mevcut olan şartların varlığını sürdürdüğü anlaşılmakla davalı vekilinin ihtiyati tedbir kararına itirazının REDDİNE,'' karar verilmiştir.
 
@@ -140,6 +144,8 @@ Davacı ... San. ve Tic. Ltd. Şti.'nin İlk Derece Mahkemesi kararına ilişkin
 
 ## Adana BAM 9. HD 2026/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201861800)
+
 Davalı ... ... vekili cevap dilekçesinde özetle; öncelikle davanın açılmasında davacının hukuki yararının bulunmadığını, ayrıca bedelsizlik iddiasının sebepsiz zenginleme hükümlerine tabi olduğu hususu dikkate alınarak zamanaşımı süresinin dolması nedeniyle davanın reddinin gerektiğini, mahkeme aksi kanaatte olması halinde müvekkilinin iyi niyetli 3.
 
 …
@@ -181,6 +187,8 @@ Birden çok borcun vadesi aynı zamanda gelmişse, mahsup orantılı olarak; bor
 Usûl ve yasaya uygun İstanbul Anadolu .... Asliye Ticaret Mahkemesinin ..../12/2023 tarih ve 2022/... E., 2023/.. K. sayılı kararına karşı, davacı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199943300)
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık varsa re'sen gözetilmek suretiyle yapılmıştır. Talep, talep konusu çeklerin avans olarak verildiği, mal teslimi yapılmadığı, çeklerin bedelsiz kaldığı iddiasına dayalı talebe konu çekler hakkında ödeme yasağı konulması yönünde ihtiyati tedbir kararı verilmesi istemine ilişkindir.Mahkemece, ihtiyati tedbir isteminin reddine, karar verilmiş ve karara karşı talep eden vekili tarafından istinaf başvurusunda bulunulmuştur. Hukuk Muhakemeleri Kanunu'nun 389/1. maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir," hükmünü içermektedir.
 Aynı kanunun 390/3. maddesi hükmü uyarınca da, ihtiyati tedbir talep edenin davanın esası yönünden haklılığını yaklaşık olarak ispat etmesi gerekir.Somut olaya döndüğümüzde, talep konusu çeklerin avans olarak verildiği, teslimi gereken malların karşı taraf tarafından teslim edilmediği, çeklerin bedelsiz kaldığı yönündeki talep edenin iddiası ispata muhtaç olup açılacak menfi tespit davasında iddia ve savunma doğrultusunda yargılama içinde toplanıp incelenecek deliller ışığında yargılama sonucunda ortaya çıkacaktır. Talep eden tarafından dosyaya ibraz edilen belgeler, HMK'nın 390/3 maddesine göre yaklaşık olarak ispata yeterli değildir. Talep ve ara karar tarihi itibariyle yaklaşık ispat koşulu gerçekleşmediğinden, ihtiyati tedbir talebinin reddi yönündeki ilk derece mahkemesi kararı dosya kapsamına, usul ve yasaya uygun olup talep eden vekilinin aksi yöndeki istinaf sebeplerinin HMK'nın 353/1-b.1 maddesi gereğince esastan reddine yönelik aşağıdaki şekilde karar verilmiştir.

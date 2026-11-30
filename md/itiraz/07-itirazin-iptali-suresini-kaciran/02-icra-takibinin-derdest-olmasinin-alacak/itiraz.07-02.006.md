@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931093800)
+
 GEREKÇE: İİK 67.maddesi "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. ....Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır."hükmünü haizdir. Alacaklı bir yıl içinde itirazın iptali davası açmazsa, yaptığı ilâmsız takip düşer, alacağı zamanaşımına uğramadığı sürece, genel mahkemelerde bir alacak (tahsil) davası açabilir. Ancak, alacaklının açacağı bu alacak (tahsil) davası sonucunda alacağı ilâm ile düşmüş olan icra takibine devam edilmesini isteyemez; ancak bu ilâma dayanarak ayrıca ilâmlı icra takibine girişebilir.İtirazın iptali davası bir yıl içinde açılmakla, derdest olan ve itiraz ile durmuş olan icra takibi iptal edilmiş olmaz; takip durmaya devam eder. Bu durumda, davayı kazanan alacaklı, “mahkemeden” alacağı ilâm ile, itiraz üzerine durmuş olan ilâmsız takibe devam edilmesini isteme, dolayısıyla da haciz olanağı elde eder.(İİK.
 78/II) İcra takibi yapan alacaklı, itirazın iptalini isteyebileceği gibi itirazın iptalini istemeden doğrudan alacağın tahsili için alacak davası açabilir. İtirazın iptali davası açılması halinde dahi ıslah yoluyla davasını alacak davasına dönüştürebilir. Somut olayda itirazın alacaklıya tebliğine ilişkin bir belge olmamakla birlikte,davacı vekili tarafından açılacak itirazın iptali davasına esas olmak üzere arabulucuya başvurulduğundan davacıya itirazın en geç arabulucuya başvuru tarihi itibariyle tebliğ edildiğinin kabulü gerekir. Arabuluculuk tutanağında" ticari satımdan kaynaklanan Silivri İcra Müdürlüğünün ... esas sayılı dosyasında başlatılan kambiyo senetlerine ilişkin ilamsız icra takibine itiraz edilmesi üzerine itirazın iptali ve icra inkar tazminatına ilişkindir." yazılıdır. Arabuluculuk anlaşamama tutanağının tarihi 03.12.2021, davanın açılış tarihi 23.05.2023 tarihi olup dava tarihine kadar 1 yıllık hak düşürücü geçmiştir. Hak düşürücü süre içinde açılmadığı gerekçesi ile davanın reddine karar verilmesinde isabetsizlik bulunmamıştır. Açıklanan nedenlerle, davacı vekilinin istinaf nedenleri yerinde görülmediğinden istinaf başvurusunun esastan reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950291800)
 
 Davalı Ankara Ticaret Sicil Müdürlüğü cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, Müdürlüklerinin ...sicil numarası ile kayıtlı bulunan ...
 
@@ -49,6 +53,8 @@ Bu nedenle ilk derece mahkemesince şirketin ihyasına, en son tasfiye memuru ol
 Birleşen davada davalı... vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930111300)
 
 Dava, davalıların imzaladığı ileri sürülen genel kredi sözleşmesi çerçevesinde, davalı asıl borçlu ve davalı kefiller hakkında başlatılan takibe yönelik itiraz sonucunda duran takibin devamı için açılan itirazın iptali davasıdır.
 
@@ -100,6 +106,8 @@ Esas sayılı dosyası ile bir ilamsız icra takibi daha başlattığı, bu icra
 
 ## İstanbul BAM 43. HD 2023/961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955742400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ..Davalı tarafça, davacı ile cari hesap ilişkisi bulunduğu ve aynı grup şirketi bünyesinde yer aldıklarını beyan ettiği .. San.
 
 …
@@ -119,6 +127,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İstanbul BAM 12. HD 2023/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896491100)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, davacı tarafından daha önce aynı alacağın tahsili için İstanbul ... İcra Dairesinin ... Esas sayılı dosyasında takip başlatıldığı, takibe itiraz edilmesi üzerine İstanbul 11. ATM'nin 2021/316 Esas sayılı dosyasında itirazın iptalinin talep edildiği, İstanbul 11. ATM'nce 10/11/2022 tarihli karar ile usulüne uygun bir takip bulunmadığından bahisle özel dava şartı yokluğu nedeni ile davanın usulden reddine karar verildiği, bunun üzerine davacı tarafından ilk takipten feragat edilmeksizin aynı davalı aleyhine aynı alacakla ilgili İstanbul ... İcra Dairesinin ... Esas sayılı dosyasında genel haciz yolu başlatılan takibin Yargıtay 12. HDnin 2018/2814 Esas, 2018/5783 Karar ve 04/06/2018 tarihli emsal kararında da belirtildiği üzere İstanbul ...
 İcra Dairesinin ... esas sayılı dosyasında derdest bir takip mevcut olduğundan alacaklı tarafından, ilk takipten feragat edilmeden aynı alacak için yeni bir takip yapılması halinde ikinci takibin mükerrer olduğu, usulüne uygun bir takip bulunmasının itirazın iptali davası yönünden özel dava şartı olduğu, mükerrer icra takibinin usulüne uygun bir takip olmaması nedeniyle işbu davada özel dava şartının mevcut olmadığı anlaşılmakla davanın usulden reddine karar verilmiştir.
 
@@ -127,6 +137,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 1. Asliye Ticaret Mahkemesi'nin 2023/142 Esas - 2023/159 Karar sayılı 13/03/2023 tarihli kararının, HMK.'nun 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Dosya üzerinde yapılan inceleme sonunda HMK 353(1)-a maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi. 26/05/2023 …
 
 ## Ankara BAM 21. HD 2023/134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875247100)
 
 Davacı vekili dava dilekçesinde özetle; ...
 
@@ -146,6 +158,8 @@ Dosya kapsamından, dava konusu teminat mektubunun davacı ile davalı arasında
 
 ## İstanbul BAM 43. HD 2023/22 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855635900)
+
 Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali, davasıdır.
 
 …
@@ -158,6 +172,8 @@ Zira İcra ve İflas Kanunu'nda işlemden kaldırılan takibin açılmamış say
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekili ve davalılar vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851989100)
 
 Davacı vekili dava dilekçesinde özetle; Ankara 25. İş Mahkemesi'nin 2016/208 esas 2017/378 karar sayılı dosyası ile davacı tarafça ikame edilen rücuan alacak davasında davalı ...Şti.'nin Ankara Ticaret Sicil Müdürlüğünün ... sicilinde kayıtlı iken ticaret sicilinden terkin edildiğini ileri sürerek Ankara Ticaret Sicil Müdürlüğünün ... sicilinde kayıtlı ...Şti. ünvanlı şirketin ihyasına karar verilmesini talep ve dava etmiştir.
 

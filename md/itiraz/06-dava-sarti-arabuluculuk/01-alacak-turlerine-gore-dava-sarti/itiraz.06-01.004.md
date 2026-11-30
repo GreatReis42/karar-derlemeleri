@@ -191,6 +191,8 @@ Talep eden vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 madd
 
 ## Kayseri BAM 6. HD 2026/900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204453700)
+
 Ayrıca huzurdaki itirazın iptali davası zorunlu arabuluculuk şartına tabi olduğundan Yeşilhisar Arabuluculuk ... sayılı dosyası ile arabulucuya başvurulmuş olup anlaşamama şeklinde sonuçlanmıştır. 13.02.2026 tarihli arabuluculuk son tutanağını ekte sunmaktayız (EK-6).
 
 …
@@ -198,6 +200,8 @@ Ayrıca huzurdaki itirazın iptali davası zorunlu arabuluculuk şartına tabi o
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 2026/211 ESAS sayılı ve 09/03/2026 tarihli ara kararının hukuka uygun olduğu anlaşılmakla ihtiyati haciz talep eden davacı şirket vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204246900)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili Belediyeye bağış amacıyla ibraz edilen ve takip talebi ekinde icra müdürlüğüne sunulan belgelerin bir kısmının karşılıklarının ödenmemesi nedeniyle Kayseri Genel İcra Müdürlüğü’nün ... Esas sayılı dosyası ile icra takibi başlatıldığını, iş bu icra takibine borçlu vekili tarafından hiçbir borcu bulunmadığı gerekçesi ile itiraz edildiğini, söz konusu itirazın iptali için Kayseri 9. Asliye Hukuk Mahkemesinin 2022/305 Esas sayılı dosyası ile dava açıldığını, söz konusu dava hakkında 2023/396 Karar sayılı hüküm ile görevsizlik kararı verildiğini, kararın taraflarınca istinaf edildiğini, Kayseri Bölge Adliye Mahkemesi 2024/631 E. – 2024/738 K. sayılı hüküm ile istinaf taleplerinin kesin olarak reddedildiğini, akabinde dosyanın talep doğrultusunda Asliye Ticaret Mahkemesine gönderildiğini, Kayseri 1.
 
@@ -270,6 +274,8 @@ Davalı taraf, davaya cevap vermemiştir.
 Eldeki dava isteminin; İtirazın İptali (Ticari Nitelikteki Haksız Fiilden Kaynaklanan (2918 S.K.Hariç)) isteminden ibaret olması karşısında 6102 sayılı TTK'nın 5/A maddesi uyarınca davadan önce arabulucuya başvurulmasının dava şartı olduğu, davacı tarafça arabulucuya başvurulmadan eldeki davanın açıldığı anlaşılmakla davanın arabuluculuk dava şartı yokluğu nedeniyle usulden reddine...." gerekçesiyle, davanın arabulucuk dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 ## Adana BAM 6. HD 2026/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200873200)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Arabuluculuk dava şartı yerine getirilmeden dava açıldığını, müvekkili idare tarafından davacı şirkete işin devredilmesi hususunda herhangi bir davet yapılmadığını, devir sözleşmesinin 5.8.
 

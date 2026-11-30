@@ -20,9 +20,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003358400)
+
 Bölge Adliye Mahkemesinin 07.02.2020 tarihli ve 2020/98 Esas, 2020/111 Karar sayılı kararı ile; her şikâyetin şikâyet tarihindeki şartlara göre değerlendirileceği, şikâyet tarihinden sonra taşınmazın ihalesinin yapılmasının şikâyetin incelemesine engel teşkil etmeyeceği, İlk Derece Mahkemesince işin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken, taşınmazın satışının yapıldığı gerekçesiyle karar verilmesine yer olmadığına karar verilmesinin doğru olmadığı, ipoteğin paraya çevrilmesi yolu ile takip yolunda haczedilmezlik şikâyetinin dinlenemeyeceği, şikâyet konusu taşınmazın takip tarihinden sonra 07.12.2018 tarihinde şikâyetçiye satış yoluyla devredildiği, şikâyetçinin ipotekli takip dosyasında "borçlu" sıfatını taşımadığı için haczedilmezlik şikâyetinde de bulunamayacağı gerekçesi ile şikâyetçi vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle şikâyetin reddine karar verilmiştir.
 
 ## Yargıtay 12. HD 2023/5687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949358000)
 
 Davalı alacaklı cevap dilekçesinde; dayanak ilamda taşınmazın aynına ilişkin herhangi bir ihtilaf bulunmadığını, mülkiyetin aidiyetine ilişkin ihtilafın ... 1.
 
@@ -37,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2023/3933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930565000)
+
 Davalı alacaklılar cevap dilekçesinde; takibe konu ilam öncesinde verilen ve şikayetçi borçlunun da içinde yer aldığı icra emrinde taraf değişikliği yapılması için icra müdürlüğüne düzelme talebinde bulunduklarını, icra müdürlüğünce talepleri değerlendirilmeden şikayetçiye icra emri ve diğer taleplerin gönderilmesinin icra müdürlüğünün hatalı işlemi olduğunu, kötü niyetli bir takip işlemi yapılmadıklarını, şikayetçinin zararının oluşmadığını savunarak şikayetin reddini talep etmiştir.
 
 …
@@ -50,12 +56,16 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile deği�
 
 ## Yargıtay 12. HD 2021/4361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652180900)
+
 Somut olayda, takip dayanağı kanuni rehin hakkının kaynağı TTK’nun 1320/1-c maddesi uyarınca yapılan kurtarma olup, kurtarmanın 05.04.2014 tarihinde yapıldığı, takip talebine ekli faturanın ise 09.04.2014 tarihli olduğu, takibin ise 03.11.2017 tarihinde başlatıldığı, her ne kadar daha önce yine aynı kurtarma alacağı için taşınır rehninin paraya çevrilmesi yolu ile takip yapılmış olsa da bu takibin İskenderun İcra Hukuk Mahkemesi’nin 19.10.2017 tarih ve 2017/534 E. - 2017/511 K. sayılı kararı ile düştüğünün tespitine karar verildiği ve bu kararın 30.10.2017 tarihinde kesinleştiği, düşen takibin TTK’nun 1326. maddesinde geçen bir yıllık hak düşürücü süreyi kesmeyeceği veya durdurmayacağı, kurtarma alacağının doğduğu tarih ile şikayet konusu takibin başlatıldığı tarih dikkate alındığında kanuni rehin hakkının düştüğü, bu nedenle gemi üzerinde alacaklı lehine hukuken var olan herhangi bir rehinden bahsedilemeyeceği, kurtarma alacağı hakkında artık rehnin paraya çevrilmesi yolu ile takip yapılamayacağı, sonuç olarak takip yolunun doğru olmadığı, bu husus kamu düzeninden olup re’sen inceleneceği ve süresiz şikayete tabi olduğu anlaşılmakla, Bölge Adliye Mahkemesince şikayetin kabulü ile
 takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile hüküm tesisi isabetsizdir.
 
 SONUÇ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 05.02.2020 tarih ve 2019/1920 E. - 2020/261 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca re’sen BOZULMASINA …
 
 ## Yargıtay 12. HD 2021/3247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646557200)
 
 Alacaklı banka tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla icra takibinde, borçlunun, aynı alacak için daha önce kambiyo senetlerine mahsus takip yoluyla takip başlatıldığı, takibin mükerrer olduğu gerekçesiyle ipotek takibinin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, bilirkişi incelemesi yaptırıldığı 1.796.425,42-TL yönünden icra takibinin devamına, fazlaya ilişkin icra takibinin iptaline karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği anlaşılmaktadır.
 
@@ -65,17 +75,23 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile yukarıda yazılı nedenle
 
 ## Yargıtay 12. HD 2021/954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634074500)
+
 Somut olayda,.... 16 adlı dubanın......Kütüğü’ne kayıtlı olduğu hususunda taraflar arasında uyuşmazlık bulunmamakta olup, taraflar arasında 28.05.2013 tarihli resmi yazılı şekilde düzenlenmiş rehin sözleşmesi bulunduğu, bu sözleşmenin de Bağlama Kütüğü’ne kaydedildiği, ancak yukarıdaki açıklamalar ışığında rehin sözleşmesinin ve Kütüğe kaydın TTK kapsamında düzenlenen gemi ipoteği niteliğinde kabul edilemeyeceği, sonuç olarak takip yolunun doğru olmadığı, bu husus kamu düzeninden olup resen inceleneceği ve süresiz şikayete tabi olduğu anlaşılmakla, şikayetin kabulü ile takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 18. Hukuk Dairesi'nin 05.10.2020 tarih ve 2018/3599 E. - 2020/1740 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 12. HD 2020/10074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620990900)
+
 Somut olayda, borçlunun borca, ferilerine ve iflasa tabi olmadığı, iflas takip yolu yapılamayacağına dair itirazlarının yanında ayrıca ödeme emrinin usulsüz tebliği yönünde şikayetinin de olduğu, bölge adliye mahkemesince, usulsüz tebliğ şikayetinin reddi ile borca itirazlarının icra mahkemesine bildirilemeyeceği hususundaki gerekçesi yerinde ise de; hüküm kısmında tüm talepleri için davanın reddi yerine, yalnız hukuki yarar yokluğundan reddine karar verilmiş olması isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, bölge adliye mahkemesi kararının düzeltilerek onanması gerekmiştir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 23/12/2019 tarih ve 2019/2471 E.-2019/2073 K. sayılı kararının hüküm bölümünün “2” nolu fıkranın “a-)” bendindeki “hukuki yarar yokluğundan usulden reddine,” cümlesinin karar metninden tamamen çıkarılmasına, yerine “ reddine” kelimesinin eklenmesine, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 370/2. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 23. HD 2020/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579796800)
 
 Mahkemece, iddia ve tüm dosya kapsamına göre, şikayet olunanın alacaklı olduğu takip dosyasında ödeme emrinin 21.08.2015 tarihinde tebliğ edildiği ve süresi itiraz edilmeden takibin 27.08.2015 tarihinde kesinleştiği, haczin ise 28.08.2015 tarihinde koyulduğu, sıra cetveli yapılmamasına ilişkin şikayet incelendiğinde, alacağa mahsuben aracı alan alacaklının haczinin 28.08.2015 tarihli olduğu ve haczin takip kesinleştikten sonra usul ve yasaya uygun olarak koyulduğu, sıra cetveli yapılmasının pratikte bir yararı olmayacağı gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -89,6 +105,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlar
 
 ## Yargıtay 12. HD 2019/5321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499810400)
+
 Bu durumda; takibe dayanak ilamda şikayetçinin ihbar olunan konumunda yer alması,leh ve aleyhine hüküm kurulmaması nedeniyle şikayetçi aleyhine ilamlı takip yoluna başvurulması usul ve yasaya aykırı olmakla birlikte, alacaklı vekilinin icra takibinin başlatıldığı gün, henüz icra emri tebliğe çıkartılmadan, şikayetçinin sehven borçlu gösterildiğinden bahisle hatanın düzeltilerek yeni icra emri hazırlanması talebi ile şikayetçi aleyhine takibi sürdürme iradesinin bulunmadığı görülmektedir. Ancak şikayetçiye, alacaklı vekilinin icra dosyasına Uyap üzerinden gönderdiği düzeltme talebi ile icra müdürlüğünce talebin kabulü ve sonrasında yapılan işlemlere ilişkin herhangi bir bildirim yapılmadığı, şikayet tarihi itibariyle şikayetçinin Uyap'ta borçlu olarak göründüğü anlaşılmaktadır.
 
 …
@@ -96,6 +114,8 @@ Bu durumda; takibe dayanak ilamda şikayetçinin ihbar olunan konumunda yer alma
 SONUÇ: Şikayetçinin temyiz itirazlarının kısmen kabulü ile ... 2. İcra Hukuk Mahkemesinin 14/07/2016 tarih ve 2016/510 Esas, 2016/583 Karar sayılı ilamının hüküm bölümünün alacaklı vekili lehine hükmedilen maktu vekalet ücreti ile ilgili 4. fıkrasının tamamının hüküm bölümünden çıkarılmasına, kararın düzeltilen bu şekli ile İİK'nin 366. ve HUMK’nin 438. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2016/6890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218219000)
 
 Davacı, davalının ..... 5. İcra Müdürlüğünün 2013/856 takip nolu dosyası ile ilamsız takibe konu ettiği 57.713,10 TL alacakla ilgili davalıya borçlu olmadığının tespiti ile, kötüniyetli takip nedeniyle asıl alacağın %20'si oranında kötüniyet tazminatının ve bu takip nedeniyle avukatına vekalet sözleşmesi ile ödediği 10.000,00 TL avukatlık ücretinin davalıdan tahsilini istemiştir.
 
@@ -114,6 +134,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201970000)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; kambiyo senedine mahsus haciz yoluyla takip yapan davalı tarafın hacizlerinin 19.04.2012 tarihinde kesinleştiği, oysa davacı haczinin temlikten önce 21.04.2012 tarihinde kesinleştiği ve temlik tarihinin de 24.04.2012 olduğu gerekçesiyle, davacının sıra cetveline itirazının reddine, ancak sıra cetveline temlik alacaklısı olan davacının isminin yazılmasına karar verilmiştir.
 
 …
@@ -125,6 +147,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; kambiyo senedine mahsu
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın gerekçesi değiştirilerek ve hüküm fıkrasının 1. bendindeki “ancak sıra cetveline temlik alacaklısı olan davacının isminin yazılmasına” ibaresinin çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2015/6262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118141500)
 
 Davacı vekili, borçlu M... ait taşınmazın cebri icra ile satışı sonrası davalı Ziraat Bankası A.Ş.'nin alacağının ipoteğe bağlı olduğu gerekçesi ile davalı dosyasına ödeme yapıldığını, oysa davalının alacağının ipoteğe bağlı olmadığını, ipoteğe bağlı olduğu kabul edilmesi halinde davalının genel haciz yolu ile takip yapması nedeniyle takibinin geçersiz olduğunu, diğer davalıların ilk haczi koyan dava dışı alacaklı ile garameye sokulduğunu, oysa garame şartlarının oluşmadığı gibi sıra cetvelinde pay ayrılmayan alacaklıların icra dosya bilgilerinin yazılmadığını ileri sürerek, davalı Ziraat Bankası A.Ş'nin takibinin ve sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +166,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMAS
 
 ## Yargıtay 23. HD 2014/6090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120235200)
+
 Şikayetçinin alacaklı olduğu Hatay 3. İcra Müdürlüğü'nün 2009/400 E. sayılı dosyasında, 14.01.2009 tarihinde kambiyo senetlerine mahsus yol ile takibe başlandığı, taşınmaza 15.01.2009 tarihinde ihtiyati haciz konduğu, ödeme emrinin borçluya 27.01.2009 tarihinde tebliğ edildiği ve hem araç hem de taşınmaz için satış talebinde bulunduğu ve satış avansının 12.11.2009 tarihinde yatırıldığı; araç satışı için harcama yapıldığı, taşınmazı alacaklının, alacağına mahsuben satın alması nedeniyle taşınmaz satış masrafı gerekmediği, şikayetçi vekilinin talebi olmaksızın ve satıştan feragati bulunmaksızın bakiye avansın iade edildiği, bu durumun avansı başta yatıran şikayetçinin aleyhine yorumlanamayacağı, eksik kalan masrafa ihtiyaç varsa icra müdürünün eksik kalanı tamamlatabileceği, şikayet olunanın alacaklı olduğu Hatay 3. İcra Müdürlüğü'nün 2009/335 E. sayılı dosyasında ise, 13.01.2009 tarihinde genel takip yolu tercih edilerek takibe başlandığı, taşınmaza 14.01.2009 tarihinde ihtiyati haciz konduğu, ödeme emrinin borçluya 29.01.2009 tarihinde tebliğ edildiği ve satış avansının 14.10.2010 tarihinde yatırıldığı anlaşılmıştır.
 İİK'nın 168. maddesi uyarınca kambiyo senetlerine özgü takip yolunda ödeme emrine karşı itiraz ve şikayet süresi 5 gün, ödeme süresi ise 10 gün olup, bu takip şeklinde ödeme süresi geçmeden kesin haciz (İİK'nın m.78/1) konulamayacağından, henüz kesin haciz yetkisine sahip olmayan alacaklının ihtiyati haczinin 5 günlük itiraz ve şikayet süresinin geçmesiyle değil, İİK'nın 264. maddesi uyarınca 10 günlük ödeme süresinin geçmesiyle kesinleşerek, sıra cetveli açısından kesin haczin hüküm ve sonuçlarını doğuracağı nazara alınmalıdır.
 Bu durumda mahkemece, şikayetçinin alacaklı olduğu icra dosyasında ödeme emrinin 27.01.2009 tarihinde tebliğ edildiği, buna göre ihtiyati haczin 10 günlük ödeme süresinin son günü olan 06.02.2009 tarihinin mesai bitiminde kesinleştiği, şikayet olunanın alacaklı olduğu dosyada ödeme emrinin 29.01.2009 tarihinde tebliğ edildiği, buna göre ihtiyati haczinin 7 günlük ödeme süresinin son günü olan 05.02.2009 tarihinin mesai bitiminde kesinleştiği, böylelikle şikayetçinin haczinin şikayet olunanın haczinden sonra kesinleştiği, ilk haczin şikayet olunanın haczi olduğu, şikayetçi haczinin şikayet olunanın haczine İİK'nın 100. maddesindeki iştirak şartları bulunmadığı, buna göre şikayetin reddine karar verilmesi gerekirken, şikayetçinin ihtiyati haczine 5 günlük itiraz ve şikayet süresinin eklenmesi suretiyle bulunan tarih esas alınarak, şikayetçinin haczinin ilk haciz olduğunun ve buna göre şikayetin kabulünün doğru olmadığı gerekçesiyle kararın şikayet olunan yararına bozulması gerekirken, hükmün Dairemizce onandığı anlaşıldığından, şikayet olunan vekilinin karar düzeltme itirazının kabulü ile Dairemizin 17.05.2013 tarih ve 852 E., 3274 K. sayılı onama kararı kaldırılarak, kararın şikayet
@@ -150,6 +176,8 @@ olunan yararına bozulmasına karar verilmesi gerekmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin karar düzeltme itirazının kabulü ile Dairemizin 17.05.2013 tarih ve 852 E., 3274 K. sayılı onama kararı ortadan kaldırılarak yerel mahkeme kararının şikayet olunan yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/1815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111933900)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; borçlu şirkete ait araçlar üzerine 17.07.2007 tarihinde konulan haczin ihtiyati haciz olduğu, ödeme emrinin borçlu şirkete 11.10.2011 tarihinde tebliğ edilmesi üzerine 16.10.2011 tarihinde kesinleştiği, sıra cetvelinde ilk sırada yer alan şikayet olunan Vergi Dairesi'nin haczinin ise 09.07.2008 tarihli olduğu, diğer alacaklıların hacizlerinin şikayetçinin haczinden daha önce olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -160,6 +188,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, del
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nın 366. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 12. HD 2011/25835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61814200)
 
 Alacaklı tarafından, ilamsız takip yolu ile icra takibine başlandığı, borçlunun ise icra mahkemesine yaptığı başvuruda, ödeme emrinin iptalini talep ettiği görülmektedir. Başvuru, bu hali ile İİK'nun 16.maddesi kapsamında olup, şikayet niteliğindedir. Ödeme emrini 01/11/2010 tarihinde alan borçlu, İİK'nun 16.maddesinde öngörülen yedi günlük şikayet süresi geçtikten sonra 09/11/2010 tarihinde icra mahkemesine başvurmuştur. Bu durumda şikayet süreden sonra olmakla mahkemece, şikayetin süre aşımı nedeniyle reddi yerine esasının incelenerek yazılı şekilde hüküm tesisi isabetsiz olup, mahkeme kararının bozulması gerekir ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının bu nedenle onanması gerekmiştir.
 

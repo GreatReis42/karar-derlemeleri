@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486872300)
+
 Davacı avukat olduğunu, davalılardan ..., ... ve ...'ın, müşterek murislerinin iş kazası sonucu vefat etmesi nedeni ile açılacak maddi ve manevi tazminat davaları için kendisine vekaletname verdiklerini, davanın açıldığını ne var ki adı geçen davalıların diğer davalı olan işveren ile anlaşarak feragat ettiklerini ve kendisinin de azledildiğini, vekalet ücretinin ise ödenmediğini ileri sürerek, vekalet ücreti alacağı için yapılan takibe vaki itirazın iptaline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -36,6 +38,8 @@ Somut uyuşmazlıkta davalılar, mesleki faliyet yürüten işçinin haklarına 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/12799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467142300)
 
 Davacılar, davalıların murislerinden olan vekalet ücreti alacağına ilişkin ... 9. İcra Müdürlüğü'nün 2014/23783 E. sayılı dosyası ile icra takibi başlatıldığını, davalıların itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile takibin devamına, davalıların % 20 icra inkar tazminatına mahkum edilmesini istemiştir.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASI
 
 ## Yargıtay 13. HD 2018/3956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425075900)
+
 Davacı avukat, davalı tarafından 18.1.2006 tarihinde verilen vekaletnameye istinaden davalının tarafı olduğu dava ve icra dosyalarını takip ederek hukuki yardımda bulunduğunu, dosyaların takibi için gerekli harç ve masrafların davalı tarafından ödenmemesi ve kendisine ulaşılamaması üzerine ... 13. Noterliğin’ce keşide edilen 13.5.2013 tarihli ihtarname ile istifa ettiğini bildirerek vekalet ücretleri ile tarafınca yapılmış olan masrafların ödenmesi talep edilmesine rağmen herhangi bir ödeme yapılmaması üzerine başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün 
 
 ## Yargıtay 13. HD 2018/2181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412482400)
+
 Davacı banka, davalı ile arasında kredi sözleşmesi imzalandığını, davalının kredi taksitlerini ödememesi nedeniyle ... 26.İcra Müdürlüğü’nün 2015/3053 esas sayılı dosyası ile icra takibi başlattıklarını, davalının itirazı nedeni ile takibin durduğunu belirterek haksız itirazın iptali ile takibin devamına, % 20'den aşağı olmamak kaydı ile icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -83,6 +91,8 @@ Davacı banka, tüketici kredisi borçlusu olan davalının borcunu ödememesi n
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/9582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/375598900)
 
 Davalı; davanın reddini dilemiştir.
 
@@ -100,17 +110,21 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; temyiz olunan kara
 
 ## Yargıtay 20. HD 2017/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/319179000)
+
 Dava, vekalet sözleşmesine dayalı olarak vekalet ücretinin tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
 
 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukukî işlemi ifade eder.
 
-Bir hukukî işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukukî işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada, davacı avukat davalı ... Taşcı ve diğer davalı ... Kimya San. ve Dış Tic. Ltd. Şti. vekalet ücretinin ödenmediğinden bahisle vekalet ücretinin tahsili için yaptığı icra takibine vaki itirazın iptalini istemektedir. davalı ... Taşcı davalı şirketin yetkilisi ve diğer davalı ticari şirket olup 6502 sayılı Kanunda tanımlanan tüketici vasfını taşımamaktadır. Vekâlet sözleşmesinden kaynaklanan uyuşmazlıkların 6502 sayılı Kanun kapsamında olması için mutlak surette taraflardan en az birisinin tüketici vasfını taşıması gerekir.
+Bir hukukî işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukukî işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada, davacı avukat davalı ... ve diğer davalı ... Kimya San. ve Dış Tic. Ltd. Şti. vekalet ücretinin ödenmediğinden bahisle vekalet ücretinin tahsili için yaptığı icra takibine vaki itirazın iptalini istemektedir. davalı ... davalı şirketin yetkilisi ve diğer davalı ticari şirket olup 6502 sayılı Kanunda tanımlanan tüketici vasfını taşımamaktadır. Vekâlet sözleşmesinden kaynaklanan uyuşmazlıkların 6502 sayılı Kanun kapsamında olması için mutlak surette taraflardan en az birisinin tüketici vasfını taşıması gerekir.
 
 Somut uyuşmazlıkta davalılar, Tüketici Kanununda tanımı yapılan tüketici kapsamında olmadığından, taraflar arasındaki ilişkinin 6502 sayılı Kanun kapsamı dışında kaldığı anlaşılmaktadır. Buna göre; davaya bakma hususunda genel mahkemeler görevli olup, uyuşmazlığın davanın ilk olarak açıldığı ... 5. Asliye Hukuk Mahkemesince görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 13. HD 2016/13502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223753700)
 
 Davacı, dava dışı arsa sahibi ... ile davalı şirket arasında yapılan kat karşılığı inşaat sözleşmesine istinaden davalı şirketin yüklenici olarak inşa ettiği siteden bir adet bağımsız bölümü 03.05.2011 tarihinde tapudan satın aldığını, taşınmazın teslimi gerekirken müteahhit tarafından 42 aydır teslim edilmediğini, geç teslimden kaynaklı olarak 40 aylık süre için toplam 38.000.00.TL' nın tahsili yönünde yaptığı icra takibine davalı şirketin haksız olarak itiraz ettiğini ileri sürerek vaki itirazın iptaline karar verilmesini istemiştir.
 
@@ -124,6 +138,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA peşin alınan harcı
 
 ## Yargıtay 19. HD 2016/9763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214923200)
+
 Davalı, davaya cevap vermemiştir.
 
 Mahkemece toplanan delillere göre, 6502 sayılı Kanun'un uygulanmasından kaynaklanan ve değeri Kanunda belirtilen sınırın altında olan uyuşmazlıklarda hakem heyetine başvurmadan doğrudan tüketici mahkemelerine veya icra dairelerine başvurulamayacağı, tüketici mahkemesinde dava açma şartının gerçekleşmediği gerekçesiyle davanın dava şartı yokluğundan reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -134,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/9444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/283594800)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -142,6 +160,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Yine kanun kapsamında olduğu düzenlenen 2. maddesinde belirtilen "Tüketiciye yönelik uygulamalar" ise bir hukuki işleme veya sözleşmeye dayanmayan, tüketiciye yönelik haksız ticari uygulamalar olarak değerlendirilmesi gerekmektedir Bu haliyle taraflar arasındaki ilişki 6502 sayılı Kanun kapsamı dışında kaldığı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 4. HD 2016/8021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213710600)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -155,6 +175,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma
 
 ## Yargıtay 17. HD 2014/19145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380260100)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -162,6 +184,8 @@ Dava, itirazın iptali istemine ilişkindir.
 28.11.2013 tarihli ve 28835 sayılı Resmi Gazete'de yayımlanan ve yayımı tarihinden itibaren 6 ay sonra yürürlüğe gireceği öngörülen 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un yürürlüğe girmesinden sonra oluşacak banka kredi kartı uyuşmazlıklarında ise görevli mahkeme, anılan kanunun 3/1-k-j,4/3,73/1,83/2 ve geçici 1. maddelerinde yer alan hükümler çerçevesinde belirlenmelidir.Buna göre davanın 21.05.2014 tarihinde açıldığı 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un ise 28.05.2014 tarihinde yürürlüğe girdiği nazara alınarak dava tarihi itibariyle yürürlükte olan 6102 sayılı Kanunun 4/f maddesi gereğince davanın mutlak ticari dava niteliğinde olduğu anlaşıldığından, itirazın iptali hakkındaki uyuşmazlığın TTK. hükümleri çerçevesinde Asliye Ticaret Mahkemesinde görülmesi gerekmektedir.
 
 ## Yargıtay 19. HD 2014/9881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107228500)
 
 Davacı banka vekili, dava dışı asıl borçluyla imzalanan kredi sözleşmelerine davalının kefil olduğunu, kredi borcunun ödenmemesi üzerine yapılan icra takibine itiraz edildiğini belirterek itirazın iptaline ve tazminata karar verilmesini istemiştir.
 
@@ -174,6 +198,8 @@ Davaya Tüketici Mahkemesinde bakılabilmesi için davanın taraflarından birin
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/18985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488414200)
 
 Davacı vekili, müvekkil banka ile davalı arasında akdedilen bankacılık işlemleri sözleşme gereğince davalıya kredili mevduat hesabı açıldığını, hesaptan kredi kullanıldığını, borcun ödememesi üzerine hesabın kat edilerek noter marifetiyle davalı borçluya ihtarname keşide edildiğini, alacağın tahsili için davalı hakkında başlatılan icra takibinin davalının itirazı sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -189,6 +215,8 @@ SONUÇ : Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/11560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568823100)
+
 Davacı, davalı ile arasında bireysel kredi sözleşmesi imzalandığını, kullandırılan kredinin geri ödenmemesi üzerine, muacceliyet ve hesap kat ihtarnamesi gönderildiğini buna rağmen muaccel hale gelen banka alacağının ödenmediğini, icra takibine de itiraz edildiğini ileri sürerek, itirazın iptali ile takibin devamına ve %40 dan az olmamak üzere icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -203,6 +231,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına 
 
 ## Yargıtay 17. HD 2013/11354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784365100)
+
 Dava, davacı banka ile davalı arasında düzenlenen kredi kartı üyelik sözleşmesine davalı itirazın iptali istemine ilişkindir.
 
 …
@@ -211,6 +241,8 @@ Dava, davacı banka ile davalı arasında düzenlenen kredi kartı üyelik sözl
 
 ## Yargıtay 12. HD 2013/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55223600)
+
 Mersin Tüketici Mahkemesi'nin 2011/336 E.- 2012/46 K. sayılı ilamı ile kooperatifin açmış olduğu menfi tespit-istirdat davasının kısmen kabul edildiği, borçlu kefile karşı açılan itirazın iptali davası hakkında ise borcun ödenmiş olması gerekçesi ile karar verilmesine yer olmadığına karar verildiği anlaşılmaktadır. Bu durumda, Mersin Tüketici Mahkemesi tarafından itirazın iptali talebinin reddine karar verilmemiştir. HGK.nun. 08.10.1997 tarih ve 1997/12-517 E, 1997/776 K. sayılı kararında vurgulandığı üzere “ilamların infaz edilecek kısmı hüküm bölümüdür. Hükmün içeriğinin aynen infazı zorunludur.” Bu nedenle borçlu, hakkındaki itirazın iptali talebinin reddine ilişkin hüküm bulunmadığı için, anılan “karar verilmesine yer olmadığına” dair ilam ile hakkındaki takipte hacizlerin kaldırılmasını istemesine yasal imkan yoktur.
 
 …
@@ -218,6 +250,8 @@ Mersin Tüketici Mahkemesi'nin 2011/336 E.- 2012/46 K. sayılı ilamı ile koope
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2012/27780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601753900)
 
 Davacı, davalının tüketici kredisi kullandığını ancak borcunu ödemediğini, hesabın kat edilerek takip başlatıldığını beyan ederek, yapılan takibe haksız olarak itiraz etmesi nedeniyle itirazın iptali ile %40 inkar tazminatının tahsilini talep etmiştir.
 
@@ -233,6 +267,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının ikinci bendin
 
 ## Yargıtay 13. HD 2012/14000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755433000)
+
 Davacı, davalının ihtiyaç kredisi sözleşmesi ile kredi kullandığını, borcunu ödemediğinden 19.08.2009 tarihinde davalıya hesap kat ihtarnamesi gönderildiğini, ve davalı aleyhine icra takibi başlattığını, davalının itirazı üzerine takibin durduğunu, itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -246,6 +282,8 @@ Dava itirazın iptali davası olup, dava ilk önce ... Ticaret Mahkemesi tarafı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/20308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479465100)
 
 Davacı, davalı ile akdedilen tüketici kredi sözleşmesinden kaynaklanan toplam 12.831,26 TL kredi alacağı için davalı aleyhine yürütülen icra takibinde borca yapılan itiraz üzerine takibin durduğunu, itirazın iptali ile %40 oranında icra inkar tazminatı ödenmesini talep etmiştir.
 
@@ -262,6 +300,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 13. HD 2011/17793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759810900)
+
 Davacı, davalının kullandığı tüketici kredisi borcunu ödememesi üzerine ihtarname tebliğ edildiğini, ancak borcun ödenmemesi üzerine ... 13. İc.Md nün 2010/15545 Es sayılı dosyası ile takibe geçildiğini, davalının itirazı üzerine takibin durduğunu, davalının ikametgah adresinin ...
 
 …
@@ -275,6 +315,8 @@ Dava davalının davacı bankadan kullandığı tüketici kredisi borcunu ödeme
 SONUÇ:Yukarıda açıklanan nedenlerle; temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/9982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777927600)
 
 Davacı Banka, dava dışı asıl borçu ... ile banka arasında imzalanan tüketici kredisi sözleşmesini davalının da kefil olarak imzaladığını, borcun ödenmemesi üzerine asıl borçlu ve kefil hakkında başlatılan takibe ise itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 

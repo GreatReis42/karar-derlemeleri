@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 18. HD 2026/250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194883100)
+
 Davalı vekili cevap dilekçesinde özetle; ihtiyati tedbir talebinin reddini talep etmiştir. İlk derece mahkemesince verilen 18.12.2025 tarihli ara kararı ile; " ..İhtiyati tedbir talebinin REDDİNE,..
 
 …
@@ -38,6 +40,8 @@ Davacının istinaf talebinin kısmen kabulüne, HMK m. 353/1-b-2 uyarınca İST
 
 ## İstanbul BAM 12. HD 2026/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190625300)
+
 Faturayı teslim aldıktan sonra süresi içinde itiraz ve iade etmeyerek ticari defterlerine kaydeden kimse, bu faturanın mal veya hizmet aldığı için geçerli bir sözleşme ilişkisine göre düzenlendiğini kabul etmiş sayılır ve mal veya hizmet almadığını, bu faturadan dolayı borçlu olmadığını yazılı veya kesin delillerle ispatlaması gerekir.Fatura içeriği malları teslim alan...'un davacı şirket çalışanı olduğu hususunda uyuşmazlık yoktur.Daha evvel satın alınan malzemeler nedeniyle düzenlenen fatura davacı tarafça ödenmiştir. Davacı davalıya sipariş vermediğini ve malları teslim almadığını,yetkili kişi tarafından teslim alınmayan mallar nedeniyle faturanın borç doğurmadığını savunmuştur.Ne var ki , e-faturaya süresinde itiraz etmediği gibi faturanın karşılıklı analiz içeren BA/BS formunda iki ayrı belge ile 2024 yılında alım yapıldığı vergi Dairesinden getirtilen kayıtlarda her iki yanın kayıtlarının uyumlu olduğu anlaşılmaktadır. Esasen davacı da e-fatura olması nedeniyle süresinde itiraz edemediğini kabul etmektedir.
 Yazılı sipariş verildiği kanıtlanamasa da fatura içeriği mallar davacı şirketin daha evvel mal teslim alan çalışanına teslim edildiği anlaşıldığından teslimin geçerli şekilde yapıldığının kabulü gerekir. Çalışan ile davalının işbirliği içinde olduğu ileri sürülmediği gibi bu yolda bir delil gösterilmemiştir.Bu nedenle davacı şirketin mal teslim almaya yetkili çalışanına yapılan teslim nedeniyle davacı şirket fatura bedelinden sorumludur.TBK'nın 551'inci maddesinde "Ticari vekil, bir ticari işletme sahibinin, kendisine ticari temsilcilik yetkisi vermeksizin, işletmesini yönetmek veya işletmesinin bazı işlerini yürütmek için yetkilendirdiği kişidir." olarak tanımlanmıştır. Bu yetki işletmenin alışılmış bütün işlemlerini kapsar.Sigortalı şirket çalışanları da bu kapsamda olup fatura muhteviyatı ürünleri teslim alma yetkileri bulunmaktadır.Şirket adına görülen her işin şirket yetkilisi tarafından yapılması mümkün olmayıp, olağan işler ticari vekiller aracılığıyla yürütülür.
 
@@ -49,6 +53,8 @@ Dava dosyasında davalı lehine icra veznesindeki paranın ödenmemesi için iht
 Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul 21. Asliye Ticaret Mahkemesi'nin 10/11/2025 Tarih 2025/9 Esas - 2025/762 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 44. HD 2026/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190557700)
 
 Davacı vekili Av. ... 05/11/2025 tarihli dilekçesinde özetle; taraflarından 06.03.2025 Tarihli oturumda verilen, lehtara ait 1.cirantanın sahte olduğuna ilişkin İhtiyati Tedbir verilmesi taleplerinin reddedilmesi üzerine bu celsede verilen red kararı taraflarından İstanbul Bölge Adliye Mahkemesi 44. Hukuk Dairesi nezdinde itirazları üzerine incelendiğini, 44.
 
@@ -69,6 +75,8 @@ gerekçesiyle Dairemizin 30.04.2025 tarih, 2025/543 E., 2025/706 K. sayılı kar
 Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 14/01/2026 tarih ve 2024/709 E. 2026/31 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188123200)
 
 Davalı vekili cevap dilekçesinden özetle; Davalı vekili cevap dilekçesinde özetle davacı iddia ve taleplerinin usul ve yasaya aykırı olduğunu, icra takibine konu senedin sebepsiz borç ikrarı niteliği taşıdığını ve davacının borçlu olduğunu, davacının iddia ettiği hususların gerçeği yansıtmadığını, emsal niteliğindeki Yargıtay kararlarını dosyaya sunduklarını, emsal niteliğindeki kararlardan da görüleceği üzere icra takibine konu senedin borçlusunun davacı olduğunu, ödeme yapmaması sebebiyle gerekli işlemler yapıldığını belirterek davanın reddine karar verilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
@@ -99,6 +107,8 @@ O halde işbu uyuşmazlık bakımından görevli mahkeme asliye hukuk mahkemeler
 
 ## İstanbul BAM 3. HD 2025/3311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184873600)
+
 Müvekkilinin davaya konu 02025000002984 Fatura , 005001675123 sözleşme hesap ve 4005948023 tesisat numaralı, 21.04.2025 tarihli 2.299.445,11 TL bedelli fatura nedeniyle borçlu olmadığının tespiti ile faturanın iptaline, ihtirazi kayıt ile ödenen 375.541,56 TL'nin ödeme tarihi olan 22.04.2025 tarihinden itibaren işletilecek ticari faizi ile birlikte tahsiline,İstanbul İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 2025/508 Değişik dosyası üzerinden verilen ihtiyati tedbirin dava boyunca devamına karar verilmesini talep etmiştir.İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 2024/ 508 D. İş sayılı kara- rının tetkikinde; birleşen 2025/414 E. sayılı davaya konu fatura ile ilgili olarak 25.04.2025 tarihinde; "İhtiyati tedbir talebinin KISMEN KABULÜ ile, İİK'nin 72/2. Maddesi uyarınca fatura değerinin % 15'i olan 344.916,77 TL nakdi veya mahkemece kabul edilecek kati süresiz ve muteber banka teminat mektubu teminat karşılığında, talep sahibi ...
 Şirketi aleyhine tanzim edilen AB02025000002984 fatura numaralı, 005001675123 sözleşme hesap numaralı, 4005948023 tesisat numaralı, 21.04.2025 tarihli 229944511 TL bedelli fatura kaynaklı olarak TALEP SAHİBİN ELEKTRİĞİNİN KESİLMEMESİ, KESİLMİŞ İSE AÇILMASI VE DAVA SÜRESİNCE KARŞI TARAFÇA TURANIN 1.923.903,55 TL'LİK KISMINA İLİŞKİN HERHANGİ BİR İCRA TAKİBİ YAPILAMAMASINA YÖNELİK İHTİYATİ TEDBİR KARARI VERİLMESİNE," karar verildiği,Davalının İstanbul 4. Asliye Ticaret Mahkemesi'nin 2024/508 D. İş sayılı ihtiyati ted- bir kararına itirazda bulunduğu, itirazın İstanbul Anadolu 3. Asliye Ticaret Mahkemesi tarafından incelendiği, neticede 02.07.2025 tarihli duruşmada "İTİRAZIN REDDİNE" karar verildiği anlaşılmıştır.
 
@@ -107,6 +117,8 @@ Müvekkilinin davaya konu 02025000002984 Fatura , 005001675123 sözleşme hesap 
 Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda maddi vakıa ve hukuki değerlendirme noktasında usul ve yasaya aykırılık tespit edilmekle,davalının istinaf başvurusunun kabulüne, kararın kaldırılmasına tespit edilen eksiklik yargılama gerektirmediğinden HMK 353/1-b-2 md gereğince …
 
 ## İstanbul BAM 3. HD 2025/2954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183359300)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından kaçak/usulsüz elektrik kullanımı nedeniyle tanzim olunan ... seri nolu, 24.06.2025 tarihli tutanağın Elektrik Piyasası Tüketici Hizmetleri Yönetmeliğine aykırı olduğunun tespiti ile bu tutanak esas alınarak düzenlenen ... seri nolu, 5.073.677,11-TL bedelli fatura için müvekkil şirketin şimdilik 100-TL borçlu olmadığının tespiti ile söz konusu faturanın iptali ve ... seri nolu, 5.073.677,11- TL bedelli fatura için öncelikle teminatsız, mahkeme başkanlığınız aksi kanaatte olacak ise uygun görülecek bir teminat karşılığında elektrik kesintisi yapılmaması ve anılan faturanın icraya konu edilmemesi yönünde ihtiyati tedbir kararı verilmesini talep etmiştir.İlk Derece Mahkemesi tarafından 14.07.2025 tarihli ara kararla "Talep edenin iş yerinde ihtiyaçları için elektriğin olmazsa olmaz koşul olması, davalının elektrik dağıtım faaliyetinin tekel niteliği, idarenin yönetmelik gereği elektrik kesintisi yapma şartlarının oluşup oluşmadığının ancak yargılama sonucu tüm delillerin toplanmasından sonra belirlenecek olması, elektriğin kesilmesi halinde davacı aleyhine telafisi güç ciddi bir zararın doğacağı olasılığının bulunduğu ve
 yaklaşık ispat şartının gerçekleştiği kanaatiyle HMK 389.
@@ -117,6 +129,8 @@ Madde uyarınca anılan fatura bakımından tedbiren elektrik kesintisi uygulama
 Dava, kaçak tahakkuku nedeniyle menfi tespit, elektriğin kesilmemesi ve faturanın icraya konu edilmemesi hususlarında ihtiyati tedbir taleplerine ilişkindir.İstinafa gelen uyuşmazlık ise ihtiyati tedbir koşullarının oluşup oluşmadığı, teminatın süresinde yatırılıp yatırılmadığı noktalarında toplanmaktadır.6100 sayılı Hukuk Muhakemeleri Kanunu'nun 204. maddesinin ikinci fıkrası uyarınca; "İlgililerin beyanına dayanılarak noterlerin tasdik ettikleri senetlerle diğer yetkili memurların görevleri içinde usulüne uygun olarak düzenledikleri belgeler, aksi ispatlanıncaya kadar kesin delil sayılırlar." Özel hukuk tüzel kişisi olan şirkette hizmet akdiyle çalışan görevliler tarafından düzenlenen kaçak tespit tutanaklarının, 6100 sayılı Kanun'un 204 üncü maddesinin ikinci fıkrasında sayılan belgelerden olmadığı tartışmasızdır. Eş söyleyişle, kaçak elektrik tutanağı, aksi sabit oluncaya kadar geçerli belgelerden değildir ( Y.3.HD 2021/4894 E., 2021/10580 K.;
 
 ## Kayseri BAM 6. HD 2025/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183187400)
 
 "....İİK 'nın 72/3 maddesi hükmüne göre "İcra takibinden sonra açılan menfi tespit davasında ihtiyati tedbir yoluyla takibin durdurulmasına karar verilemez."
 
@@ -129,6 +143,8 @@ Somut uyuşmazlık yapılan genel açıklamalar ve bahse konu yasa maddeleri ile
 Kayseri 2.Asliye Ticaret Mahkemesi 'nin 2025/119 Esas sayılı, 04/11/2025 tarihli ara kararının hukuka uygun olduğunun anlaşılması nedeniyle itiraz eden davalı taraf ... vekilinin istinaf başvurusunun H.M.K. 'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2025/2387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170149200)
 
 Sayılı dosyası ile müvekkiline kesilen haksız ve hukuka aykırı faturalar nezdinde borçlu olunmadığının tespiti amacıyla menfi tespit davası açtıklarını, açılan menfi tespit davasının işbu dosyanın esasını etkilemesi nedeniyle birleştirilmesini talep ettiklerini belirterek, öncelikle davanın reddine, icra takibinin iptali ile davacının %20'den aşağı olmamak üzere tazminatına mahkum edilmesini talep etmiştir.Mahkeme, davacı karşı davalı abone ... San. Ve Tic. Ltd. Şti'nin Otel olarak işletilen ilgili kullanım yerinde sayacın giriş sigortasından harici hat çekmek suretiyle sayaçtan geçirmeksizin kaçak elektrik enerjisi kullanımı yapmış olduğu, davalı karşı davacı ...
 Dağıtım A.Ş. çalışanları tarafından düzenlemiş olan dava konusu 21.06.2023 tarihli ... seri numaralı kaçak elektrik kullanımı tespit tutanağında, harici hattan beslenen cihazların ve bu cihazların toplam kurulu güç tespitinin gerekli ve yeterli incelemeler yapılmadan varsayımlara dayanarak tespit edildiği, bu yönüyle düzenlemiş olan 21.06.2023 tarihli ... seri numaralı kaçak/usulsüz elektrik kullanım tespit tutanağının hatalı olduğu, ve hatalı olarak düzenlenmiş olan tutanağa göre hazırlanan kaçak elektrik tahakkuk bülteni ve ... nolu Kaçak Elektrik Tüketim Faturası ile ... no.lu Kaçak Elektrik Ek Tüketim Faturasının da hatalı olarak düzenlenmiş olduğu, 21.06.2023 tarihinde davalı karşı davacı ... Dağıtım A.Ş. Çalışanları tarafından yapılan tespit ve alınan video kaydına göre davacı karşı davalı abone ... Tur. Yolcu Taş. İnş. Hayvancılık San. Ve Tic. Ltd. Şti tarafından kaçak olarak tüketilen elektrik enerjisi bedelinin 4.422,60 kWh karşılığı 27.567,00 TL ve ek tüketim bedelinin 4.545,45 kWh karşılığı 18.414,50 TL olmak üzere davacı karşı davalı abone ...Taş. İnş. Hayvancılık San. Ve Tic. Ltd.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2013/3929 E., 2016/2660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209713000)
+
 …
 
 ...İdare Mahkemesi'nce; bebeğin engelli olarak dünyaya gelmesinde doğumu gerçekleştiren ...Devlet Hastanesi personelinin kusurunun bulunup bulunmadığı, varsa kusur oranının belirlenmesi amacıyla dosya üzerinde bilirkişi incelemesi yaptırılmak üzere dosyanın Adli Tıp Kurumu’na gönderildiği, bunun üzerine Adli Tıp Kurumu 3. İhtisas Kurulu’nca düzenlenen 20/07/2007 tarihli raporda özetle;
@@ -34,7 +36,9 @@ Açıklanan nedenlerle, 2577 sayılı Kanun'un 49. maddesine uygun bulunan davac
 
 ## Danıştay 15. D. 2013/4243 E., 2016/2616 K.
 
-İstemin Özeti : ... Devlet Hastanesi Acil Servisinde 21.10.2006 tarihinde 151006 protokol numarası ile aşırı derecede hıçkırık şikayeti nedeniyle tedavisi gerçekleştirilen davacıya burada hatalı enjeksiyon uygulanması sonucu Adli Tıp Kurumu tarafından verilen rapora göre %8 oranında meslekte kazanma gücü kaybına uğradığı öne sürülerek uğranılan zararın davalı idarenin hizmet kusurundan kaynaklandığından bahisle 22.470.-TL maddi ve söz konusu süreçte çekilen sıkıntı ve duyulan elemler nedeniyle 25.000.-TL manevi olmak üzere toplam 47.470.-TL tazminatın olay tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istemiyle açılan dava sonucunda; ... 3. İdare Mahkemesi'nce, ... günlü ara kararı ile istenilen ... 4. Asliye Hukuk Mahkemesinin ... ve ... Esas sayılı dava dosyaları içinde bulunan 3.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210845900)
+
+İstemin Özeti : ... Devlet Hastanesi Acil Servisinde 21.10.2006 tarihinde ... protokol numarası ile aşırı derecede hıçkırık şikayeti nedeniyle tedavisi gerçekleştirilen davacıya burada hatalı enjeksiyon uygulanması sonucu Adli Tıp Kurumu tarafından verilen rapora göre %8 oranında meslekte kazanma gücü kaybına uğradığı öne sürülerek uğranılan zararın davalı idarenin hizmet kusurundan kaynaklandığından bahisle 22.470.-TL maddi ve söz konusu süreçte çekilen sıkıntı ve duyulan elemler nedeniyle 25.000.-TL manevi olmak üzere toplam 47.470.-TL tazminatın olay tarihinden itibaren işletilecek yasal faiziyle birlikte tazminine karar verilmesi istemiyle açılan dava sonucunda; ... 3. İdare Mahkemesi'nce, ... günlü ara kararı ile istenilen ... 4. Asliye Hukuk Mahkemesinin ... ve ... Esas sayılı dava dosyaları içinde bulunan 3.
 Adli Tıp İhtisas Kurulunun 29.04.2009 tarih ve 4092 sayılı kararında raporunda, davacıya %5 Dekstroz 150cc ile damar yolu açılarak serum içi Diazem ampul uygulandığı, şikayetlerinin sürmesi üzerine Largactil ampul İM order edildiği, ilaçların endikasyonunun bulunduğu, hemşire N ............ tarafından yapılan enjeksiyonun yerinin doğru olduğunun hemşire ..........'ın ifadesinde kayıtlı bulunduğu, meydana gelen sol ayak güçsüzlüğünün enjeksiyon nöropatisi ile uyumlu olduğu, enjeksiyonun komplikasyonu olarak kabul edileceği, hemşire N...........'ın uygulamasının tıp kurallarına uygun olduğunun belirtildiği, bu durumda, sağlık hizmetlerinin yürütülmesi sırasında ilgililerin uğradıkları zararın idarece tazmin edilmesi için, zararın idarenin ağır hizmet kusuru sonucu meydana gelmiş olması gerektiğinden ve olayda, 3.
 Adli Tıp İhtisas Kurulunca, meydana gelen sol ayak güçsüzlüğünün enjeksiyon nöropatisi ile uyumlu olduğu, enjeksiyonun komplikasyonu olarak kabul edileceği, hemşire N.........'ın uygulamasının tıp kurallarına uygun olduğu belirtildiğinden davacının maddi ve manevi olarak zarara uğramasında davalı idarenin hizmet kusurunun ve bu nedenle tazmin sorumluluğunun bulunmadığı gerekçesiyle davanın reddi yolunda verilen kararın, hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -43,6 +47,8 @@ Adli Tıp İhtisas Kurulunca, meydana gelen sol ayak güçsüzlüğünün enjeks
 Açıklanan nedenlerle, temyiz isteminin reddine, ... 3. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2013/4190 E., 2016/2610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413958100)
 
 İstemin Özeti :Davacıların çocuğu ve kardeşi olan ...'ın davalı idareye bağlı Hastanede yapılan bir dizi hata nedeniyle vefat ettiğinden bahisle uğranıldığı ileri sürülen toplam 100.000,00 TL manevi zararın ölüm tarihi olan 27.07.2004 tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesi istemiyle açılan dava sonucunda;
 
@@ -80,6 +86,8 @@ Açıklanan nedenlerle, temyiz isteminin reddine, ... İdare Mahkemesi'nin … t
 
 ## Danıştay 15. D. 2013/4133 E., 2016/2390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281433600)
+
 Davacılar tarafından Mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenip bozulması istenilmektedir.
 
 Dosyanın incelenmesinden; davacıların babası ......'in 07.10.2008 tarihinde halsizlik, iştahsızlık ve kilo kaybı şikayetleriyle .......Devlet Hastanesi'ne müracaat ettiği, bu hastanede dahiliye bölümü doktoru Dr. ........ tarafından muayene edildiği, kan tahlilleri ve ultrason yapıldığı, kansızlık teşhisi konulduğu ve ilaç tedavisi verildiği, 11.11.2008 ve 20.01.2009 tarihlerindeki muayenelerinin ardından anılan doktor tarafından ilaç tedavisine devam etmesi gerektiğinin belirtildiği, bu arada şikayetlerinin devam ettiği, bunun üzerine 05.03.2009 tarihinde özel bir tıp merkezine başvurduğu, burada yapılan muayene ve kan tahlilleri sonucu ......'in endeskopi ve kolonoskopisinin yapılmasının istenildiği, yapılan endeskopi ve kolonoskopi sonucunda düzenlenen raporda, midesinde kötü huylu tümör bulunduğu ve mide kanseri olduğu teşhisi konulduğu ve kendisiyle birlikte eşi ve çocuğu tarafından söz konusu hastalığa yakalanması sebebiyle oluşan manevi zararının tazmini istemiyle bakılan davanın açıldığı, dava devam ederken 27.05.2010 tarihinde kişinin vefat ettiği anlaşılmaktadır.
@@ -94,6 +102,8 @@ Açıklanan nedenlerle, temyiz istemlerinin kabulü ile ... İdare Mahkemesi'nin
 
 ## Danıştay 15. D. 2014/5754 E., 2016/2293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208836000)
+
 Davacı tarafından, Mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -104,8 +114,10 @@ Açıklanan nedenlerle, davacının temyiz talebinin kabulü ile … 2. İdare M
 
 ## Danıştay 15. D. 2016/93 E., 2016/2088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209571000)
+
 Pleksus zedelenmesinin meydana gelmiş olduğu, 4600 gr doğum ağırlığı olan bir bebeğin sezaryen ameliyatına alınması gerektiği, bu nedenle doğumu gerçekleştiren doktorun 2/8 (sekizde iki) oranında kusurlu olduğuna karar verildiği, Mahkemece 19.09.2012 tarihli ara kararı ile davacılardan 'ın iş gücü kayıp oranının gösterir bir üniversite hastanesinden rapor alınmasının istenildiği, bu ara karar uyarınca ..............Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından 25.01.2013 tarih ve 2013-6 sayılı raporda davacılardan ' da sürekli iş görmezlik halinin bulunduğu ve sürekli iş görmezlik oranının % 49 (yüzde kırkdokuz) olduğu sonucuna varıldığı, hesap bilirkişisince % 49 olan iş görmezlik oranına tekamül eden 99.140,58 TL maddi zararın idarenin kusur oranı (2/8) tutarında olan 24.785,15 TL'nin davalı idareye başvuru tarihi olan 26.04.2007 tarihinden itibaren işletilecek yasal faiziyle birlikte davacılardan 'a ödenmesine, davacılardan, anne ve babanın her biri için 30.000,00 TL olmak üzere toplam 60.000,00 TL maddi zarar istemiyle ilgili olarak ise; ortada ölüm olayının söz konusu olmaması nedeniyle davacılar tarafından ancak dava konusu uyuşmazlığa ilişkin olarak
-ortaya konulan (tedavi gideri, yol gideri, Sosyal Güvenlik Kurumunun karşılamadığı giderler gibi) ve belgelere dayalı masraflar istenebileceği, 10.02.2012 tarihli ara kararı ile, davacıların Sosyal Güvenlik durumları sorularak, tedavi için gerekli masrafın ne olduğu Sosyal Güvenlik Kurumu Başkanlığı'na sorulduğu, 14.03.2012 tarihinde kayda giren cevabi yazıda davacıların Sosyal Güvenlik Kurumu hak sahipliklerinin bulunmadığı, ancak Gizemnur Agar'ın 18 yaş altı kapsamında tescil edilmiş kişi olarak Sosyal Güvenlik Kurumu kapsamında tedaviye hak sahibi olduğu ve söz konusu tedavi masraflarının kurumlarınca karşılanmakta olduğu belirtildiğinden söz konusu maddi tazminat istemlerinin karşılanmasına hukuki imkan bulunmadığı, davacıların manevi tazminat istemlerine gelince; sonuç itibariyle yukarıdaki değerlendirmeler çerçevesinde; ...............
+ortaya konulan (tedavi gideri, yol gideri, Sosyal Güvenlik Kurumunun karşılamadığı giderler gibi) ve belgelere dayalı masraflar istenebileceği, 10.02.2012 tarihli ara kararı ile, davacıların Sosyal Güvenlik durumları sorularak, tedavi için gerekli masrafın ne olduğu Sosyal Güvenlik Kurumu Başkanlığı'na sorulduğu, 14.03.2012 tarihinde kayda giren cevabi yazıda davacıların Sosyal Güvenlik Kurumu hak sahipliklerinin bulunmadığı, ancak ...'ın 18 yaş altı kapsamında tescil edilmiş kişi olarak Sosyal Güvenlik Kurumu kapsamında tedaviye hak sahibi olduğu ve söz konusu tedavi masraflarının kurumlarınca karşılanmakta olduğu belirtildiğinden söz konusu maddi tazminat istemlerinin karşılanmasına hukuki imkan bulunmadığı, davacıların manevi tazminat istemlerine gelince; sonuç itibariyle yukarıdaki değerlendirmeler çerçevesinde; ...............
 
 Devlet Hastanesinin hizmet kusuru nedeniyle uğradığı manevi zararın tazmini amacıyla yaşadığı acı ve üzüntünün kısmen de olsa giderilmesi amacıyla davacılardan için takdiren 25.000 TL, 'ın annesi için 15.000 TL, 'ın babası için 15.000 TL manevi tazminat tutarının davalı 'nca tazmini ve bu manevi zararın davalı idareye başvuru tarihi olan 26.04.2007 tarihinden itibaren yasal faiz yürütülmesi gerektiği, fazlaya ilişkin maddi ve manevi tazminat istemi ile faize ilişkin istemlerin ise reddi gerektiği yönündeki kararın Dairemizin 29.05.2014 tarih E: 2013/13094, K:
 2014/4409 sayılı kararıyla için hükmedilen maddi tazminata yönelik kısım yönünden bozulması üzerine bozmaya uyularak; davalı idareye bağlı sağlık kuruluşunda görev yapan ve bebeğin doğumunu gerçekleştiren doktorun 2/8 oranında kusurlu olduğu Yüksek Sağlık Şurası kararıyda ortaya konulmuş ise de; söz konusu kusur oranı idari davalarda ve hukuk davalarında görülen ve başka kusurlu kişi ve kurumlarla mukayeseyi belirten anlamda bir kusur olmayıp, fiilin gerçekleştiği tarihte yürürlükte olan 765 sayılı mülga Türk Ceza Kanununun 459. maddesinin son fıkrasında düzenlenen şekliyle taksirle yaralama suçunun cezasının indirim halini belirleyen bir kusur tespiti mahiyetinde olduğu, şu halde doktorun ceza derecesine esas alınan 2/8 şeklindeki kusur tespitinin işbu davadaki davalı idarenin mukayeseli kusur oranı olarak kabul edilemeyeceği, aksi takdirde, geri kalan 6/8 oranındaki kusurun kimde olduğunun belirlenemeyeceği, başka bir deyişle davacıların zararının 6/8'ini kimin karşılayacağı soruları hukuken yanıtsız kalacağı; 6/8 kusur oranına tekabül eden maddi zarara davacıların katlanması gerektiği yönündeki bir düşüncenin de hakkaniyet icabı kabul edilemeyeceği;
@@ -119,6 +131,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 15. D. 2015/8936 E., 2016/1604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210667600)
+
 Davacı, İdare Mahkemesi kararının hukuka aykırı olduğunu ileri sürmekte ve anılan kararın temyizen incelenerek bozulmasını istemektedir.
 
 …
@@ -131,6 +145,8 @@ Dr. ...tarafından bilateral pitoz düzeltme cerrahisi uygulanan davacı adına 
 Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. Maddesi uyarınca davacının temyiz isteminin kabulüyle ...2. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının, BOZULMASINA …
 
 ## Danıştay 15. D. 2014/5674 E., 2016/1586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209726000)
 
 Davacılar tarafından, hukuka aykırı olduğu ileri sürülerek, anılan İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -146,6 +162,8 @@ Açıklanan nedenlerle, 2577 sayılı Kanun'un 49. maddesine uygun bulunan davac
 
 ## Danıştay 15. D. 2015/6618 E., 2016/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210508500)
+
 İstemin Özeti : Davacının, ... Devlet Hastanesinde geçirdiği bel fıtığı ameliyatında disk forsepsi adı verilen metal parçanın 3 mm'lik kısmının kırılması ve davacının vücudundan çıkarılamaması nedeniyle sakat kalması olayında davalı idarenin hizmet kusuru bulunduğu gerekçesiyle meydana geldiği ileri sürülen 200.000 TL maddi ve 100.000 TL manevi zararın yasal faiziyle birlikte tazmini istemiyle açılan dava sonucunda, ... 1. İdare Mahkemesi'nce; Adli Tıp Kurumu 2.
 İhtisas Kurulu'nun 07.07.2014 tarih ve 4939 sayılı raporunda özetle; semptomatik bel fıtığının tedavisinde cerrahinin de bir seçenek olduğu, bu cerrahi işlem esnasında metalik cerrahi aletlerin kullanıldığı ve kullanıldıktan sonra sterilizasyona gönderildiği, böylece bir çok kez bu tür ameliyatlarda kullanıldığı, bu nedenle kullanılan cerrahi aletlerde metal yorgunluğu oluşabileceği ve bel fıtığının çıkarılması esnasında uç kısımlarının metal yorgunluğuna bağlı kırılabileceği, bel fıtığı ameliyatı esnasında kırılıp disk aralığında kalan metalik parçanın çıkarılabileceği gibi sinir dokusunda hasar oluşturmayacak bir yerde ise çıkarılmadan da bırakılabileceği, kişinin bir gün ara ile 22.01.2010 ve 23.01.2010 tarihlerinde bel fıtığına yönelik Dr. ... tarafından ameliyata alındığı, 22.01.2010 tarihli ameliyatta disk hernisinin çıkarılması için kullanılan forceps ucunun kırıldığı ve ameliyat yapılan alanda kaldığı, kırılan forceps ucunun ameliyat yapılan alandan çıkarılmaya çalışıldığı ancak hastaya zarar verilme ihtimalinden dolayı bu işleme son verildiği, kırılan küçük parçanın hastada kaldığının tutanakta kayıt altına alındığı ve ameliyat notunda belirtildiği, kişiye konulan tanı ve
 yapılan ameliyatın tıp biliminin genel kabul görmüş ilke ve kurallarına uygun olduğu, kişide ortaya çıkan tablonun ameliyat esnasında her türlü özene rağmen oluşabilen her hangi bir tıbbi kusur ya da ihmal izafi edilemeyen “komplikasyon” olarak nitelendirildiğinden davacının maddi tazminat talebinin karşılanmasına olanak bulunmadığı gerelçesiyle reddi ile söz konusu ameliyat nedeniyle davacının vücudunda metal bir parça kaldığı ve ameliyat sonrasında yaşadığı olaylar nedeniyle davacının acı ve elem duyduğu, üzüntü ve sarsıntı yaşadığı, yaşama zevkinin azaldığından, talep edilen 100.000,00-TL manevi tazminat talebinin takdiren 30.000-TL'lik kısmının kabulüne , fazlaya ilişkin kısmın ise reddi yolunda verilen kararın, taraflarca aleyhlerine ilişkin kısımlarının hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
@@ -156,6 +174,8 @@ Açıklanan nedenlerle; temyiz istemlerinin reddine, ... 1. İdare Mahkemesi'nin
 
 ## Danıştay 15. D. 2015/3233 E., 2016/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184897000)
+
 Adli Tıp Kurumu 2. İhtisas Kurulu'nun 08/09/2014 tarih ve 4952 sayılı raporunda özetle; 15/10/2011 tarihinde ...
 Devlet Hastanesi'nde Kadın Hastalıkları ve Doğum Uzmanı Dr. ....ve Ebe ....'nın yardımıyla normal vajinal yolla doğan bebeğin ertesi gün taburcu edildiği, bebeğin sistemik muayenesine dair herhangi bir tıbbi kaydın bulunmadığı, taburculuğundan 2 gün sonra gaita yapamama şikayetiyle aynı hastaneye getirilen bebeğin anal atrezi tanısıyla sevk edildiği bir üst merkezde ameliyat edildiği, burada yapılan tetkiklerinde anorektal anomalilerin yanında sol renal agenezi de saptandığı, doğuma katılan Kadın Hastalıkları ve Doğum Uzmanı hekimi tarafından Pediatri Uzmanının, doğum anında hastanede bulunmadığı ve 17/10/2011 tarihinde bebeği muayene edebileceğinin sözel olarak ifade edildiği, ailenin bu konuda bilgilendirildiği ifade edilmekteyse de buna ilişkin tıbbi bir kaydın bulunmadığı, yine aynı hekimin ifadesinde ve benzer şekilde dosyada tıbbi kaydı bulunmayan ve gebeliğin 20. ve 28.gebelik haftalarında yapılan ultrasonografik değerlendirmelerinin 1.düzey olduğu, 20-24. gebelik haftasında iken 2.düzey USG yapılması gerektiğinin söylendiği, ailenin 2.düzey ultrasonografik değerlendirmelerin kendi insiyatifi doğrultusunda yaptırılmadığının belirtildiği, anal atrezi tanısının, prenatal USG
 incelemeleriyle konulamayabileceği, anal atrezinin konjenital bir hastalık olduğu ve hekimin eylemiyle gerçekleşmediği, doğumun hafta sonu tatiline rastlaması ve acil bir durum olmaması nedeniyle Çocuk Sağlığı ve Hastalıkları Uzmanı hekimce muayenesinin yapılamadığının anlaşıldığı, her normal spontan doğumda Çocuk Sağlığı ve Hastalıkları Uzmanı hekimin hastanede bulunması zorunlu olmadığından gerek gebenin prenatal takibini ve doğum eylemini gerçekleştiren Kadın Hastalıkları ve Doğum Uzmanı hekimine, gerekse Çocuk Sağlığı ve Hastalıkları Uzmanı hekime atfı kabil bir kusur saptanmadığı görüşlerine yer verilmiştir.
@@ -165,6 +185,8 @@ incelemeleriyle konulamayabileceği, anal atrezinin konjenital bir hastalık old
 Açıklanan nedenlerle, davalı idarenin temyiz isteminin reddi, davacıların temyiz isteminin kısmen reddi ile … İdare Mahkemesi'nin … tarih ve … sayılı kararının, maddi tazminat isteminin reddine ilişkin kısmı ile davalı idare lehine reddedilen maddi tazminat için maktu vekalet ücreti hükmedilmesine ilişkin kısmının ONANMASINA …
 
 ## Danıştay 15. D. 2013/12 E., 2016/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212120900)
 
 Davacı tarafından, iptali istenen maddeler nedeniyle özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularında yapılan diş tedavi bedellerinin Kurumca karşılanmasında, ödenecek miktarın, tedavinin yapıldığı ildeki en düşük fatura miktarı olarak belirlenmesinin, hukuk devleti ilkelerinden olan hukuki güvenlik ilkesine aykırılık oluşturduğu, gerek hasta ve gerek diş tedavisini yapacaklar için miktarı belli olmayan bir tedaviden kaçınılmasına neden olunduğundan sağlık hakkına ve sosyal devlet ilkesinin işletilmesine engel oluşturduğu ileri sürülerek iptali istenilmektedir.
 
@@ -183,6 +205,8 @@ Açıklanan nedenlerle, 09.11.2012 tarih ve 28462 sayılı Resmi Gazete'de yayı
 
 ## Danıştay 15. D. 2015/5397 E., 2016/811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210688600)
+
 İstemin Özeti : Davacılardan 'ın eşi, ve 'ın babaları (müteveffa) ...'ın 03.11.2010 tarihinde Dr. ... Eğitim ve Araştırma Hastanesinde yapılan ameliyat sırasında beyninden patolojik inceleme yapılması için alınan parçanın kaybolması üzerine hastanın teşhis ve tedavilerinin tam olarak yapılamadığı, hastanın ruhi bunalıma girdiği, hastalığının ağırlaştığı ve sonucunda vefatı olayında davalı idarenin kusuru bulunduğundan baisle uğranılan manevi zararlara karşılık olarak eşi için 50.000 TL manevi ve (müteveffa) ... için 200.000 TL manevi zarar toplamından oluşan 250.000 TL manevi zararın olay tarihinden itibaren işletilecek yasal faizi ile birlikte tazmini istemiyle açılan dava sonucunda, ... 9. İdare Mahkemesi'nce;
 22.10.2014 tarili Adli Tıp Kurumu Raporunda; ameliyat sırasında alınan biyopsi materyalin teslim alma transfer prosedürleri işleyişlerinde eksikliğin idari bir kusur olduğu, ancak patoloji tetkik yapılarak tanı konulmamış olmakla birlikte "glial tm" tanısı ile radyoterapi ve kontrol önerildiği, yapılan bu işlemlerin uygun olduğu, daha sonra yapılan tetkiklerde ön tanının doğru olduğu, da dikkate alındığında; yapılacak tedavinin değişmeyeceği, radyoterapi kemoterapi yapıldığı ve kontrol önerildiği, yüksek süreli tümörlerden hızlı seyir olduğu nedenle bu eksikliğin ölümü üzerinde etkisi ve katkısının olduğunun tıbbi delileri bulunmadığı, kişinin muayene takip ve tedavisine katılan hekimlere ve yardımcı sağlık personeline atfı kabil kusur bulunmadığının belirtildiği, uyuşmazlığa konu olayda ...'ın 03.11.2010 tarihinde yapılan ameliyatı sırasında beyninden patolojik inceleme yapılması için alınan parçanın kaybolmasında davalı idare personelinin söz konusu protokole uymamasında hizmet kusurunun bulunduğu nedeniyle davacıların manevi acı ve üzüntü duyduğu açık olup, bu acı ve üzüntünün karşılığı olarak olayın meydana geliş biçimi ve manevi tazminatın manevi tatmin aracı olmasından dolayı
 zenginleşmeye yol açmayacak şekilde belirlenmesi gerektiği hususları dikkate alınarak toplam 140.00,00 TL manevi tazminatın başvuru tarihi olan 03.05.2011 tarihinden itibaren işleyecek yasal faiziyle birlikte davacılara ödenmesi isteminin kabulüne, fazlaya ilişkin manevi tazminat taleplerinin reddi yolunda verilen kararın, taraflarca aleyhlerine olan kısımların hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
@@ -192,6 +216,8 @@ zenginleşmeye yol açmayacak şekilde belirlenmesi gerektiği hususları dikkat
 Açıklanan nedenlerle; temyiz istemlerinin reddine, ... 9. İdare Mahkemesi'nin ... tarih ve ... sayılı kararının ONANMASINA …
 
 ## Danıştay 15. D. 2015/4315 E., 2016/806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210671400)
 
 …
 

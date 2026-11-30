@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044150300)
+
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın KABULÜ ile davacıların İstanbul Anadolu ... İcra Müdürlüğü'nün ... esas sayılı takip dosyasına konu çeklerden dolayı borçlu olmadıklarının tespitine, şartları oluşmadığından davacıların tazminat taleplerinin reddine, " karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istin
 
 ## İzmir BAM 11. HD 2024/1146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037909300)
+
 Davalı ..., davanın haksız ve yersiz olduğunu, bononun kendisine ciro yolu ile ...'den geçtiğini, bonodaki imzanın sıhhatini bilmesinin imkansız olduğunu, iyi niyetli hamil olduğunu, davacı ile diğer davalı ...'in borçtan müteselsilen sorumlu olduğunu, davacı ve ... hakkında haciz istemi ile Karşıyaka Asliye Ticaret Mahkemesi'ne yaptığı başvurunun protesto çekilmediği için ... yönünden reddedildiğini, davalı yönünden ihtiyati haciz kararı verildiğini, davacının aracına konulan haczin dosya alacağının teminatını oluşturamadığını, davacıya gönderilen ödeme emrinin davacının kendisine tebliğ edildiğini, borcunu inkar etmeyen davacının, taksitle ödeyeceğini bildirdiğini savunarak, davanın reddine karar verilmesini istemiştir.
 
 …
@@ -52,6 +56,8 @@ Kambiyo senedinden kaynaklanan menfi tespit davalarında keşideci tarafından i
 Davalı ...'nın istinaf başvurusunun kısmen KABULÜ ile, Karşıyaka Asliye Ticaret Mahkemesi'nin 28/06/2021 tarih 2019/219 Esas 2021/383 sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2024/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100603100)
 
 Davalı ... vekili özetle; müvekkilinin 15.03.2016 tarihli taahhütname ile 250.000 TL peşin ödemeyi kabul ettiğine dair iddianın doğru olmadığını, zira müvekkiline hakedişlerinin ödenmeyeceği söylenerek yapılan baskı altında taahhütnamenin imzalatıldığını, taahhütnamenin imza tarihi ile ekli faturalar ve davacı yetkilisi tarafından imzalanan 15.03.2016 tarihli faturanın aynı tarihli olduğunu, baskı altında imzalatılan taahhüdün geçersiz olduğunu, müvekkilinin toplam 1.000.986,02 TL tutarında iş yaptığını, müvekkiline sadece 409.786,30 TL ödeme yapıldığını, müvekkilinin halen 591.189,72 TL alacaklı olduğunu, alacaklı iken taahhütname düzenlemesinin çelişkili olduğunu, şantiye giderlerinden taşeronlar sorumlu tutulmuş ise de Yapım İşleri Genel Şartnamesi (YİGŞ) 35 madde gereğince hakedişlerden kesinti yapılmasının kanuna aykırı olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -68,6 +74,8 @@ Ancak davalı ... ... ...'ın sözleşme gereğince iş tutarının 450.000,00 T
 sayılı kararının HMK 353/1.a.4-6 maddeler gereğince kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2024/1064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041407000)
 
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan/sunulan deliller, ticaret sicil kayıtları, çek aslı, ilgili yerlerden gelen müzekkere cevapları, iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davalı tarafından davacı aleyhine Adana ... İcra Müdürlüğü'nün ... esas numaralı takip dosyası ile çeke dayalı takip başlatıldığı, takibe dayanak çekin incelenmesinden; çekin ...
 Gazipaşa Bulvarı/Adana Şubesi'ne ait ... seri numaralı çek olduğu, keşidecisinin ..., lehtarının ..., keşide yerinin Adana, keşide tarihinin 20/12/2017 ve çek bedelinin 74.000,00 TL olduğu, çekin ciro silsilesinde ilk cironun lehtara, ikinci cironun davacıya ait olduğu ve çekin dava dışı şirket tarafından davalı bankaya ibraz edildiği anlaşılmış, eldeki davada davacının çekte yer alan cironun kendileri tarafından yapılmadığı iddiasıyla imza inkarında bulunması nedeniyle davacı şirket temsilcisinin mukayeseye elverişli imzalarının bulunduğu belge asılları celp edilmiş ve şirket temsilcisinin imza örnekleri de alınarak dosya imza incelemesi yapılmak üzere konusunda uzman bilirkişiye tevdi edilmiş, bilirkişi tarafından sunulan ve bilimsel metotlara göre hazırlanması nedeniyle hükme esas alınan rapora göre çek üzerinde yer alan imzanın davacı şirketin temsilcisine ait olmadığının tespit edildiği anlaşılmış, davalı tarafından duruşmada bilirkişi raporuna itiraz edilmiş ise de alınan raporun dosya kapsamına ve bilimsel verilere uygun olması nedeniyle itiraz yerinde görülmemiş ve çek üzerinde yer alan imzanın davacı şirket yetkilisine ait olmaması nedeniyle çekten dolayı davacının
@@ -88,6 +96,8 @@ Dolayısıyla, sadece menfi tespit hükmü kurmak gerekirken, lehtarın hakkın�
 
 ## İstanbul BAM 44. HD 2024/1018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038110200)
+
 Maddesi gereği faturada bulunması gerekli, satılan malların teslim tarihi ve irsaliye bilgisinin yer almadığı ya da fatura muhteviyatı malların teslimine ilişkin haricen düzenlenmiş, İrsaliye ya da, teslim tutanağının bulunmadığı , davalı ... A.Ş.'nin dava konusu çekler hakkında , İstihbarı çalışmayı kendi network sistemi üzerinden yaptığı risk değerlendirmesi ile finansal yönden yaptığı, adına fatura düzenlendiği iddia olunan çek keşidecisi davacılardan alınmış her hangi bir istihbari çalışmaya ilişkin teyitleşme belgesi dava dosyasına ve tarafıma ibraz edilmediğinden davacı kayıtlarında da yer almayan ... VE ... No.lu faturalara konu boru malzemesi malların davacıya tesliminin gerçekleştiğine ve dava konusu cek bedellerinin teslimi gerçekleşmiş ticari alacağa dayandığına ilişkin kanaat oluşmadığı" belirtilmiştir. 6361 sayılı Finansal Kiralama Faktoring ve Finansman Şirketler Kanunu'nun 9/2. maddesine göre;
 "faktoring şirketi kurulca belirlenen usul ve esaslar çerçevesinde kambiyo senetlerine dayalı olsa bile, bir mal veya hizmet satışından doğmuş fatura ile tevsik edilemeyen alacaklar ile kurulaca belirlenen usul ve esaslar çerçevesinde tevsik edilemeyen mal veya hizmet satışına bağlı doğacak alacakları devir alamaz ve tahsilini üstlenemez."Kanunun 9/3 maddesinde ise "Bir kambiyo senedinin ciro yoluyla faktoring şirketine devri hâlinde, kambiyo senedinden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan defileri faktoring şirketine karşı ileri süremez; meğer ki, faktoring şirketi kambiyo senedini iktisap ederken bile bile borçlunun zararına hareket etmiş olsun." hükmüne yer verilmiştir.Faktoring İşlemlerinde Uygulanacak Usul Ve Esaslar Hakkında Yönetmelik 5 madesinde de benzer bir yükümlülük getirilmiş, istihbari çalışma yapılması gerektiği belirtilmiştir.
 
@@ -104,6 +114,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 44. HD 2024/997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048635300)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; Somut olayda; takip alacaklısının ibraz anında takibe konu 15/03/2018 keşide tarihli 334.102,50 TL bedelli çekteki ciro silsilesi içerisinde yer almadığı aynı çekin ilk takibe konulduğu İstanbul ... İcra Müdürlüğünün ... E sayılı dosyasında bulunan çek fotokopisinden anlaşılmaktadır. Çeki ibraz eden ... A.Ş. olup, bu kişinin ibrazdan sonra takip yapan işbu davanın davalısı (takip alacaklısı) ...'a bir cirosu yoktur. Hukuk Genel Kurulu'nun 24/04/1996 tarih 1996/12-136 E., 1996/288 K. sayılı kararında da açıklandığı gibi, hamile yazılı bir çekin bankaya ibrazından sonra ciro edilmeksizin başkasına elden devri olanaksızdır. İbrazdan sonra alacaklının çekte hak sahibi olabilmesi için TTK'nın 705.maddesi uyarınca adına alacağın temliki sonucu doğuran bir cironun bulunması gerekir. Dayanak çekte cirosu bulunmayan takip alacaklısının çekte yetkili hamil sıfatı olmadığından bu çeke dayanarak takip yapması mümkün değildir. Dolayısı ile birleşen dava yönünden davanın kabulüne" şeklindeki gerekçeler ile; "1-Asıl DAVANIN KABULÜ ile, a)Davalı borçlunun İstanbul ...İcra Müd.nün ...
 Esas Sayılı dosyasındaki itirazının iptali ile takibin devamına, b)İtirazın iptaline karar verilen miktar üzerinden %20 oranında hesaplanan 86.318,00 TL icra inkar tazminatının davalıdan alınarak davacıya ödenmesine, 2-Birleşen DAVANIN KABULÜ ile, a)Davacı borçlunun İstanbul ...İcra Müd.nün ... Esas Sayılı dosyasındaki takibe dayanak dava konusu 15/03/2018 keşide tarihli 334.102,50 TL miktarlı çekten dolayı davalı takip alacaklısına borçlu olmadığının tespitine, b)İİK.nın 72/5.maddesi gereğince takip konusu alacak miktarı üzerinden %20 oranında hesaplanan 103.642,00 TL tazminatın davalıdan alınarak davacıya ödenmesine," şeklinde hüküm kurulmuştur.
 
@@ -112,6 +124,8 @@ Esas Sayılı dosyasındaki itirazının iptali ile takibin devamına, b)İtiraz
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 11. Asliye Ticaret Mahkemesi'nin 03/06/2021 tarih ve 2020/463 E., 2021/414 K. sayılı kararına karşı davalı ... Turizm A.Ş vekili ve Birleşen dava davalısı ... vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043059800)
 
 AŞ'inin gelecekte açacağı özel okullarda genel müdür olarak çalışma işini üstlenmiştir.Taraflar arasında düzenlenen belirsiz süreli iş sözleşmesi, şirket hisse devri vaadi sözleşmesi, 20/07/2017 tarih, 2017/4 nolu hisse devrinin davacı adına tesciline dair karar ve dava konusu bonoların hisse devir bedeli olarak verilmesi kararlaştırılan bonolar olduğu da gözetildiğinde, dava konusu bonoların tehdit ve ikrar sonucu imzalandığı iddiasının kanıtlanmadığı anlaşılmakla, bu surette davacının bu bonolar nedeniyle davalıya borçlu olmadığının tespitine karar verilmesi gerektiği yönündeki davacı vekili istinaf nedenleri yerinde görülmemiştir. Birleşen İstanbul Anadolu 4 ATM 2018/198 E sayılı davasında, davalı ... ' ın dava konusu bonoyu lehtarı ... dan ciro yolu ile devralan hamil konumunda olduğu ve bonoyu takip konusu yaptığı, bonoda ciro silsilesinde kopukluk bulunmadığı gibi, davacının davalı lehtar yönünden tehdit ve ikrar iddialarının da kanıtlanmadığı dikkate alındığında, davacı vekilinin iş bu dava dosyası kapsamında davalı ... yönünden de menfi tespit isteminin reddi kararının da yasa ve usule aykırı olduğu yönündeki istinafı yerinde görülmemiştir.
 Menfi tespit davasının reddine karar verilmesi halinde ihtiyati tedbir kararı ile bono alacaklısı alacağını geç almış olacağından, davalı lehine talebe gerek olmaksızın resen % 20 oranından az olmak üzere tazminata hükmedilir. Somut olayda asıl ve birleşen İstanbul Anadolu 4 ATM 2018/198 E sayılı davalarında davacı talebi ile ihtiyati tedbir kararı verilip uygulandığı, ancak davaların davalıları lehine sonuçlandığı anlaşılmakla, ilk derece mahkemesince davalılar lehine inkar tazminatına hükmedilmesi doğru olup, aksi yöndeki davacılar vekili istinaf nedeni de yerinde değildir. Asıl ve birleşen İstanbul Anadolu 3. ATM 2018/107 E sayılı davasında davalı vekilinin istinaf başvuru nedenlerinin incelenmesinde;Dava konusu bonoların incelenmesinde, bono borçlusu olarak ... isim ve adresi ile ... Tic. AŞ nin kaşesinin yer aldığı, bono da iki imza bulunduğu anlaşılmaktadır. Bunların dışında ilk derece mahkemesi gerekçesinde de işaret edildiği üzere dava konusu 30.11.2017 ve 30.01.2018 ödeme tarihli bonolar yönünden davacı ....
@@ -122,6 +136,8 @@ HMK 312 maddesinde " davalı, davanın açılmasına kendi hal ve davranışlar�
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda davacı vekilinin ve asıl ve birleşen İstanbul Anadolu 3. ATM 2018/107 E sayılı davalarında davalı ... vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 44. HD 2024/876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036317900)
 
 İlk derece mahkemesince yapılan yargılama sonunda; "İptal kararına rağmen davacı keşideci, çekin bedelini lehtara ödendiğini, hamil tarafından yapılan takipte mükerrer ödeme olacağından bahisle takibin haksız olduğundan bahisle talebi doğrultusunda hamile karşı borçlu olmadığının tespitine karar verilmesini talep etmiştir. Mahkememizce tarafların ticari defter ve kayıtları incelenmiş olmakla, davacının lehine delil teşkil eden defterlerinde dava dışı ... Ltd. Şti arasında ticari ilişkinin bulunduğu, 28/10/2018 tarihinde kaybolan çekin ödenmesi şeklinde açıklama ile davaya konu çekle ilgili ödeme yaptığı ve yevmiye defterine işlediği tespit edilmiştir. 6102 Sayılı TTK TTK'nın 818/1.e maddesi atfıyla 687. Maddesinde:
 "Poliçeden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def’ileri başvuran hamile karşı ileri süremez; meğerki, hamil, poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun " düzenlemesi ile davacının ileri sürmüş olduğu çekin ödendiğine ilişkin bedelsizlik def'i mutlak def'ilerden olmayıp nispi def'i niteliğinde olduğundan çeke ciro yoluyla hamil olan iyi niyetli kişilere karşı ileri sürülemeyecektir. Çek sebepten mücerret kıymetli evrak olup; davalı hamil temel borç ilişkisinin tarafı olmadığından, 687. maddesi uyarınca, temel ilişkideki defiler hamile karşı ileri sürülemez; meğer ki hamil, senedi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun. Hamilin kötü niyetini ispat yükü davacıya aittir. Somut olayda çek davacının defterlerine kayıtlı ödeme ile dava dışı lehtar bakımından bedelsiz kalmışsa da bu şahsi defi iyiniyetli hamile karşı ileri sürülemeyeceğinden davacının hamilin kötü niyetini ispatlaması gerekmektedir.

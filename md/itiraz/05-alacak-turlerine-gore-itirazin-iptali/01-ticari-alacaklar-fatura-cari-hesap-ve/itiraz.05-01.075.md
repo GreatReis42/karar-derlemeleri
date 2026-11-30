@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2023/344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878471000)
+
 Davacı vekili: Taraflar arasında, davalının iş yerinin tadilat işlemlerinin yapılması için sözlü olarak anlaşma yapıldığını, anlaşma gereğince müvekkili tarafından yapımı taahhüt edilen tadilat işlemlerinin tamamlanarak davalıya teslim edildiğini, teslimden sonra müvekkilinin toplamda 71.567,00 TL tutarlı faturayı düzenlediğini, davalının fatura bedeline karşılık müvekkiline 43.306,82 TL ödeme yaptığını, kalan bedelin ödenmemesi üzerine müvekkilinin Eskişehir 8.
 
 …
@@ -37,6 +39,8 @@ ilk karar gerekçesi doğrultusunda davanın kabulü ile, davalının Eskişehir
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Sakarya BAM 7. HD 2023/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882094800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili olan şirket ile davalı taraf arasında mobilya ve dekorasyon ürünleri satımı konusunda bir ticari ilişkinin mevcut olduğunu ve sözleşme kurduklarını, davalı tarafın talebi doğrultusunda mobilya ve dekorasyon ürünlerinin teslim edildiğini, talep sonrasında 03/04/2017 tarihli Seri A Sıra No:138875 numaralı 12.598,20 TL ve Seri A Sıra No:138876 numaralı 1.339,20 TL tutarındaki mobilya ve dekorasyon ürünlerine iki adet fatura düzenlendiğini ve faturaları davalı borçlu yetkilisine tebliğ edildiğini ve toplam borcun 13.937,40 TL olduğunu ve ödenmediğini, müvekkilinin iyi niyetle alacağını beklediğini fakat alamayacağını anlayınca da 12/06/2017 tarihinde Gölcük İcra Dairesi 2017/1696 Esas sayılı dosyasına alacağı bedelin tahsili için cebri icra yoluna başvurduğunu, ödeme emrinin borçluya 14/06/2017 tarihinde tebliğ edildiğini ve borçlu tarafından müvekkiline borcunun bulunmadığını iddia ettiğini 16/06/2017 tarihinde itiraz edildiğini ve takibin durduğunu belirterek, borçlunun icra takibine yaptığı itirazının iptalini, borçlunun takip konusu borcu takip dosyasında belirtilen takip tarihinden itibaren fiili ödeme tarihine kadar asıl alacağa
 işleyecek yıllık %9 yasal faizle ödemeye ve takip konusu alacağının %20'sinden az olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
@@ -54,6 +58,8 @@ Yapılan yargılama sonunda ilk derece mahkemesince;
 
 ## İstanbul BAM 43. HD 2023/288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881582500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda davalı, söz konusu faturalar konu olan ürünleri aldığını vergi dairesine bildirmekle karine olarak malın davalıya teslim edildiği, artık ispat yükünün davalıya geçtiğini kabul etmek gerekir. Davalı malı almadığını veya iade ettiğini veya ayıp,eksik ifa gibi bir iddiası varsa bunu ispatlaması gerekir.
 
 …
@@ -66,6 +72,8 @@ KARAR: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2023/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877180400)
+
 Sİ: Somut olayda; taraflar arasındaki bayilik ilişkisinin 01.06.2010 tarihli sözleşmeyle başladığı ve 01.06.2015 tarihli “Fesihname” ile sözleşmenin karşılıklı olarak sözleşmenin son gününde fesihname imzalandığı, devam eden 5 yıllık bayilik ilişkisi sırasında davacının her yıl eksik ürün aldığı, davacının ilk 4 yıl eksik alıma hiç ses çıkarmadan bayilik ilişkisini sürdürdüğü, esasen 5. yıl için de herhangi bir çekince ileri sürmeden ticari ilişkiyi sürdürdüğü, ancak sözleşmenin feshinden sonra düzenlediği faturalara dayalı olarak feshin üzerinden 6 ay geçtikten sonra, 5. yıldaki eksik alım nedeniyle cezai şart alacağının tahsili için davalı aleyhine icra takibi başlattığı ve takibe itiraz üzerine sonuçta eldeki dava ile itirazın iptali istenmiştir.Davacının sattığı ürün bedelinden doğan bir alacağı bulunmamaktadır.
 Sözleşme fesihname tarihi itibariyle rızaen sonlandırıldığı gibi esasen 5 yıllık sözleşme süresi sona erdiğinden davacının 6. yıl için mal vermesi sözkonusu olmayacağından sözleşmedeki hakların saklı tutulması, eksik alım nedeniyle cezai şart talebi için yeterli olmayıp cezai şart talebi için ihtirazi kayıt konulması gerekmektedir.Sözleşmenin davalı tarafın kusurundan dolayı fesih edilmediği gibi, esasen ticari ilişkinin devamı için ancak yeni bir sözleşme akdedilmesi gerekmesine göre davacı şirketin tüm yıllar için eksik alımdan dolayı cezai şart talep hakkının düştüğünün kabulü gerekir. Davacı dağıtıcının ise 5 yıllık sözleşme ilişkisi bittikten sonra, davalıyı yeni bir sözleşme imzası için zorladığı dosyadaki delillerle sabittir.
 Davalı bayiinin sözleşmenin süresinin normal yollarla sona erdiği, fesihnamenin imzalandığı 1.6.2015 tarihinden sonra keşide ettiği 19 haziran 2015 tarihli ilk ihtarname ile "istasyonda bulunan ariyetlerin teslim alınması, bu ariyetler sebebiyle istasyonun işletilemediği" bildirilmiş, yine 12.8.2015 tarihli ihtarname ile "akaryakıt ve otogaz bayilik sözleşmesinin 1.6.2015 tarihinde sona erdiği, yeni bir sözleşme imzalamayacaklarını, istasyonda bulunan ariyetlerin tebliğden itibaren 3 gün içinde " kaldırılması talep edilmiştir. Bu ihtarname üzerine, sözleşme tarafların karşılıklı fesih iradesi ile sona erdiği halde, fesihname üzerinden 3 ay sonra eylül 2015 de artık yeni bir sözleşme imzalanmayacağı belirli hale geldikten sonra takibe konu faturaların düzenlenerek icra takibi başlatıldığı sabit olmakla davacının iyiniyete aykırı talebinin reddi gerekirken davanın kabulüne karar verilmesi yerinde olmadığından;olan bozma ilamına uyulmamış, direnme kararı verilerek davanın kabulüne ilişkin kararın kaldırılarak davanın reddine karar verilmiştir.
@@ -74,7 +82,9 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## Bursa BAM 5. HD 2023/286 K.
 
-Davacı vekili, müvekkil ile davalı-borçlu arasında 10/08/2016 tarihli “Reklam Ajansı Sözleşmesi” imzalanmış olup müvekkil şirketin sözleşme gereği davalı-borçlu şirkete ait Özel Bilim ve İnovasyon Lisesi ilgili her türlü reklam hizmetini davalı-borçlu şirket yetkilisinin talepleri doğrultusunda gerçekleştirdiğini, verilen hizmet karşılığında 07/12/2016 tarihli, 115.050,00 TL bedelli faturanın tanzim edildiğini, davalı-borçlu şirket yetkilisi Zeynep Akyol tarafından müvekkili şirkete sözleşmenin imzalanmasından sonra 17/08/2016 ve 24/08/2016 tarihlerinde toplamda 11.000,00 TL ödeme yapılmış olmakla birlikte fatura bakiyesinin ödenmemesi sebebiyle davalı-borçlu şirket aleyhine Bursa 14.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879564900)
+
+Davacı vekili, müvekkil ile davalı-borçlu arasında 10/08/2016 tarihli “Reklam Ajansı Sözleşmesi” imzalanmış olup müvekkil şirketin sözleşme gereği davalı-borçlu şirkete ait Özel Bilim ve İnovasyon Lisesi ilgili her türlü reklam hizmetini davalı-borçlu şirket yetkilisinin talepleri doğrultusunda gerçekleştirdiğini, verilen hizmet karşılığında 07/12/2016 tarihli, 115.050,00 TL bedelli faturanın tanzim edildiğini, davalı-borçlu şirket yetkilisi ... tarafından müvekkili şirkete sözleşmenin imzalanmasından sonra 17/08/2016 ve 24/08/2016 tarihlerinde toplamda 11.000,00 TL ödeme yapılmış olmakla birlikte fatura bakiyesinin ödenmemesi sebebiyle davalı-borçlu şirket aleyhine Bursa 14.
 
 …
 
@@ -100,6 +110,8 @@ Bu nedenle, mahkemece, davacının ticari defterlerinde ödeme olarak yer alan �
 
 ## Kayseri BAM 1. HD 2023/247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870563300)
+
 …
 
 :Talep, merci tayinine ilişkindir.Eldeki dava dosyasının davalısı olan ... tarafından, işbu dosya davacısı aleyhine Kayseri 1.Tüketici Mahkemesinin 2020/416 Esas sayılı dava dosyası ile bonodan kaynaklanan menfi tespit davası açıldığı, akabinde işbu dosya davacısı tarafından ... aleyhine Kayseri Genel İcra Dairesinin ... sayılı takip dosyası ile faturaya dayalı icra takibi başlatıldığı ve ... tarafından bu takibe itiraz edilmesi üzerine Kayseri 1.Tüketici Mahkemesinin 2020/592 Esas sayılı dava dosyası ile itirazın iptali davası açılmış olup 2020/592 Esas sayılı dava dosyasının aynı mahkeme nezdinde yürüyen 2020/416 Esas sayılı dava dosyası ile birleştirilmesine karar verilmiş ve sonrasında Kayseri 1.Tüketici Mahkemesinin 2020/416 Esas 2021/497 Karar sayılı kararı ile görevsizlik kararı verilip dosya Kayseri 6.Asliye Hukuk Mahkemesine gönderilmiştir. Kayseri 6. Asliye Hukuk Mahkemesince, uyuşmazlığın davanın ve birleşen dosyanın kambiyo senedine ilişkin menfi tespit ve itirazın iptali davası olması nedeniyle davanın mutlak ticari dava niteliğinde olduğu, bu sebeple davaya Asliye Ticaret Mahkemesince bakılması gerektiğinden bahisle görevsizlik kararı verilmiş ve dosya Kayseri 2.
@@ -112,12 +124,16 @@ Her iki dava dosyasının dava dilekçelerinin incelenmesinde, uyuşmazlıkları
 
 ## İstanbul BAM 45. HD 2023/247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877160000)
+
 Yukarıda değinildiği üzere itirazın iptali davaları takip talebiyle ile sıkı sıkıya bağlı davadır ve davacı taraf vakıa olarak kendisinin sözleşmeyi haklı feshetmesine dayalı olarak cezai şart bedelinin tazmini talepli takip başlatılmıştır. Hakim maddi vakıalarla bağlı olarak değerlendirme yapmalıdır. Vakıa (olgu), kendisine hukuki sonuç bağlanmış olaylardır. İspatı gereken olaylar, olumlu vakıalar olabileceği gibi olumsuz vakıalar da olabilir. Dava dilekçesinde davacının taraflar arasındaki sözleşmeden kaynaklı edimlerini ve hizmetleri eksiksiz olarak yerine getirdiği ancak davalı şirketin sözleşmeden kaynaklı edimlerini yerine getirmediği belirtilerek sözleşmenin 7. maddesinin 3. Bendi gereğince haklı olarak tek taraflı feshedildiği/davalının takibe konu 07.05.2015 tarihli 1 adet faturaya ilişkin itirazlarının yerinde olmadığı belirtilmiş ise de; sözleşmenin 25.03.2015 tarihinde feshedildiği nazara alındığında, mevcut durumda davacı tarafça sözleşme ihlal bedeli istenebilecek bir sözleşme kalmadığı açıktır. Mahkemece davalının feshinin haksız olduğu nitelendirilmiş ise de, bu husunun araştırılmasına gerek bulunmamaktadır.
 Zira, takibin konusu davalı tarafça yapılmış feshin haksız veya haklı oluşuna değil, davacı tarafça yapılmış fesih iradesi ve cezai şart istemli fatura alacağına dayanmaktadır. İş bu nedenle her ne kadar davanın reddine karar verilmesi dosya kapsamına uygun ise de, mahkemece gerekçelendirmenin bu yönüyle isabetsiz olduğu anlaşılmaktadır. HMK'nin 353/(1)-b-2 maddesinde, "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında ..." duruşma yapılmadan karar verileceği hükmü düzenlenmiştir.Yukarıda açıklanan nedenlerle; davalı avukatının istinaf kanun yolu başvurusunun mahkeme gerekçesinin dosya kapsamına uygun olmadığı anlaşılarak kısmen kabulü ile, 6100 Sayılı HMK'nin 353/(1)-b-2. maddesi uyarınca, ilk derece mahkemesi kararının kaldırılarak yeniden esas hakkında karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
 
 HÜKÜM:Yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK 355 ve 353/1.b2 maddesi uyarınca KISMEN KABULÜNE, İstanbul 16. Asliye Ticaret Mahkemesi'nin, 2016/180 Esas, 2019/412 Karar sayılı ve 14/05/2019 tarihli kararının HMK'nin 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876376200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " Davacı muavin dökümlerinin incelenmesinde davalı firma ile ilgili hesapta 60.096.00 Tl alacak kaydının görüldüğü, ancak fatura içeriği ile ilgili kayıtların bulunmadığı anlaşıldığından buna ilişkin BA-BS formaları getirtilmiş incelenmesinde ... şahıs firmasının davalıyla ilgili faturaları vergi dairesine beyan ettiği görülmüş,her ne kadar davalı taraf kayıtlara itiraz etmiş ise de,davacının usulüne uygun tutulan defterlerini inceleme gönü ibraz edildiği,ancak davalı defterlerinin ibraz edilmediği anlaşıldığından HMK m.222 uyarınca ibraz eden davacının iddiasını ispat edeceği yönündeki hükme göre davacının iddiasını ispat ettiği anlaşılmakla açılan davanın kabulüne, " karar verilmiştir.
 
@@ -130,6 +146,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877035100)
 
 Davalı cevap dilekçesi sunmamıştır.
 

@@ -30,6 +30,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2026/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033600)
+
 İcra ve İflas Kanunu'nun 58/1. maddesine göre takip talebi icra dairesine yazılı veya sözlü olarak ya da elektronik ortamda yapılabilir. Aynı maddenin üçüncü fıkrasına göre alacak belgeye dayanmakta ise belgenin aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş, borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine verilmesi zorunludur. İİK'nın 60/1. maddesine göre icra müdürü takip talebinin bu Kanun'da öngörülen şartları içerdiğine karar verirse ödeme emri düzenler ve aynı Kanun'un 61. maddesine göre ödeme emrini borçluya tebliğ eder. Takip belgeye dayanıyorsa, belgenin tasdikli bir örneği ödeme emrine bağlanır. Dayanak belgenin takip talebine eklenmemesi veya ödeme emri ekinde borçluya tebliğ edilmemesi hâlinde borçlu bu nedenle ödeme emrinin iptalini şikâyet yoluyla icra mahkemesinden isteyebilir.
 
 …
@@ -38,6 +40,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2025/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179737300)
+
 İcra ve İflas Kanunu'nun 168/3 ve 170/a-1. maddelerine göre kambiyo senetlerine özgü haciz yoluyla takipte borçlu ödeme emrinin tebliğinden itibaren beş gün içinde icra mahkemesine başvurarak takibe dayanak senedin kambiyo senedi niteliğinde olmadığını ileri sürerek takibin iptalini talep edebilir. İİK'nın 170/a-2. maddesine göre süresinde yapılmak kaydıyla borçlu tarafından başka bir şikâyet veya itirazda bulunulması ile bu husus icra mahkemesince kendiliğinden ve öncelikle dikkate alınır. Bu inceleme sonucunda icra mahkemesi takip dayanağı senedin kambiyo senedi niteliğinde olmadığı kanısına varır ise icra takibinin iptaline karar verir. Ancak İİK'nın 170/a maddesinin son fıkrasına göre her ne suretle olursa olsun imza inkârı itirazı geri alınmış veya borç kısmen veya tamamen kabul edilmiş ise bu madde hükmü uygulanmaz.
 
 …
@@ -45,6 +49,8 @@ Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 Tüm bu nedenlerle direnme kararının Özel Daire bozma kararında gösterilen nedenlerle bozulması gerektiği kanaatiyle, direnme kararının onanmasına dair değerli çoğunluk görüşüne katılamıyorum.
 
 ## Yargıtay HGK 2024/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103910100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Hatay ili, Kırıkhan ilçesi, Halepli-Bayraktar-Zafer Toka Hudut Hattına acil fiziki güvenlik sistemi yapım inşaatı işi için davalı ile 05.10.2016 tarihli sözleşme imzaladığını, müvekkilinin yaptığı işler için düzenlediği faturalara karşılık davalıdan bir kısım ödemeler aldığını, ancak davalının faturalardan kaynaklanan bakiye tutarı ödemediğini, bunun üzerine davalı aleyhine Ankara 28. İcra Müdürlüğünün 2017/17632 Esas sayılı dosyasında 600.000,00 TL tutarındaki alacağın tahsili için icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -68,6 +74,8 @@ Takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan 
 
 ## Yargıtay HGK 2023/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919396600)
+
 Özel Dairenin bozma kararında, kendisine ödeme emri tebliğ edilen borçlunun usulsüz tebligat iddiasında bulunmadığı yönünde bozma gerekçesine de yer verilmiş olup, her ne kadar icra hukukunda şikâyet hakkı icra takibinin taraflarına ait ise de, İİK'nın 142 nci maddesi ile bu duruma bir istisna getirilerek, sıra cetveline karşı alacaklının, diğer alacaklıların icra dosyalarındaki takip hukukuna aykırı işlemlerinin kendi sırasına etkili olduğunu ileri sürerek sıra cetveline itiraz edebileceği düzenlenmiştir. Bu durumda şikâyetçi, sıra cetvelinde kendisinden önce yer verilen başka bir alacaklının icra dosyasında borçluya yapılan tebligatın usulüne uygun olmadığını belirterek sıra cetveline itiraz etmesi mümkündür.
 
 …
@@ -75,6 +83,8 @@ Takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan 
 Şikâyet olunan Kuveyt Türk Katılım Bankası AŞ vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçe ile ONANMASINA …
 
 ## Yargıtay HGK 2021/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724741800)
 
 İtirazın iptali davasının konusu, takip konusu yapılmış ve borçlunun itiraz etmiş olduğu alacak olup, itirazın iptaline karar verilmesi üzerine alacaklı itirazın iptali kararını icra dairesine sunarak itirazın iptaline karar verilen takip alacağı yönünden icra emri tebliğ edilmeksizin icra takibine devam edilmesini yani borçlunun mallarının haczedilmesini isteyebileceğinden itirazın iptaline karar verilen takip alacağı kadar haciz yapılmasında bir usulsüzlük yoktur. Bu nedenle takibin tümden durdurulmasına dair mahkemece verilen karar doğru değildir. Ancak alacaklı vekili tarafından icra dosyasına sadece itirazın iptali ilamının sunulduğu, takip talebindeki alacak kalemleri arasında yer almayıp, itirazın iptali kararında hükmedilen inkâr tazminatı, yargılama gideri ve vekâlet ücreti alacaklarının tahsili için borçluya İİK’nın 32. maddesi uyarınca icra emri düzenlenerek tebliğ edilmediğine göre, belirtilen alacak kalemlerinin dosya hesabına dahil edilerek bu miktar yönünden de haciz yapılması mümkün değildir.
 Borçluya bu alacak kalemleri yönünden icra emri gönderilmemesi takibin iptali sebebi değil ise de, borçlu icra mahkemesine başvurusunda icra emri gönderilmeden itirazın iptali kararında hükmedilen yargılama giderleri, vekâlet ücreti ve icra inkâr tazminatının da eklenerek dosya hesabı yapılarak malvarlığına haciz konulduğunu ileri sürdüğünden icra müdürlüğünce tesis edilen 09.07.2015 tarihli dosya hesabının Mersin 1. Asliye Hukuk Mahkemesinin 12.05.2015 tarih ve 2013/437 E., 2015/213 K. sayılı kararı ile takibin devamına karar verilen takip alacağını aşan miktar yönünden iptali ile haczin bu miktar yönünden kaldırılmasına karar verilmesi gerekir.
@@ -84,6 +94,8 @@ Borçluya bu alacak kalemleri yönünden icra emri gönderilmemesi takibin iptal
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2021/876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686771000)
 
 Somut olay da ise; alacaklı tarafından borçlular aleyhine bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile takip başlatıldığı, borçlu ...’ya ödeme emrinin 15.02.2014 tarihinde tebliğ edildiği, borçlu ... vekilinin UYAP Avukat Portal ortamında 21.02.2014 tarihinde oluşturulan ve kaydedilen dilekçesi ile icra mahkemesinde imzaya ve borca itiraz ettiği, borçlu vekilinin 26.08.2015 tarihli Özel Dairenin bozma kararına karşı beyan dilekçesinde ödeme emri tebliğinin Tebligat Kanunu’nun 21. maddesine göre usulsüz tebliğ edildiğini, müvekkilinin ödeme emrini 17.02.2014 tarihinde aldığını, beş günlük itiraz süresinin bu tarihte başlayacağını beyan ettiği görülmektedir.
 
@@ -95,6 +107,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 
 ## Yargıtay HGK 2020/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579554900)
+
 İlamların icrası ise İİK'nın ikinci babında 24 ilâ 41. maddeler arasında düzenlenmiştir. Borçluya gönderilen icra emri, kanuna ve özellikle ilama veya takip talebine aykırı ise borçlu icra emrinin veya ilamlı icra takibinin iptali veya düzeltilmesi için icra mahkemesine şikâyet yoluna başvurabilir (İİK'nın 41 ve 16. maddeleri).
 
 …
@@ -102,6 +116,8 @@ Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel
 Borçlu vekilinin temyiz itirazlarının reddi ile yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2019/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520399300)
 
 Alacaklının icra takibine dayanak yaptığı belgenin, iki tarafa borç yükleyen bir sözleşme olması halinde alacaklının edimini yerine getirdiğinin sözleşmeden anlaşılamaması veya sözleşmede belirtilen edimini yerine getirdiğine dair bir belgeyi icra takibine dayanak göstermemesi durumda sözleşmede belirtilen şartların yerine getirilip getirilmediği, alacağın varlığı ve miktarı yargılamayı gerektirdiğinden icra mahkemesince alacaklının itirazın kaldırılması talebinin reddine karar verilmesi gerekir. Fakat borçlu alacaklı ile aralarındaki hukuki ilişki ve borcu kabul edip itirazını ödeme olgusuna dayandırırsa artık takip dayanağı belgenin İİK'nın 68. maddesinin 1. fıkrasındaki belgelerden olması aranmaz. Çünkü, anılan maddede yazılı belgelerle ispatlanacak olan hukuki ilişkiden kaynaklanan borç olup, bu husus da kabul edildiğine göre ayrıca ispatına gerek bulunmamaktadır. Nitekim bu ilke Yargıtay Hukuk Genel Kurulu’nun 04.12.1985 tarihli, 1984/12-527 E., 1985/984 K. sayılı kararında da benimsenmiştir.
 İspat yükü borçluya geçmiş olduğundan artık burada icra mahkemesince yapılacak iş borçlunun ödeme iddiasını ispat için sunduğu belgelerin üzerinde inceleme yaparak, sonuca varmak olmalıdır. Vurgulamakta yarar vardır ki bu belgelerin incelenmesi yine icra mahkemesinin sınırlı ve biçimsel olarak incelemeye ve karar vermeye yetkili olduğu göz önünde bulundurularak yapılmalıdır. Bu nedenledir ki borçlunun ödeme iddiasını icra takibine dayanak gösterilen belgelere atıf bulunan ve İİK'nın 68. maddesinin 1. fıkrasında belirtilen belgelerle ispatlaması gerekir. Borçlu borcu ödediğini İİK'nın 68. maddesinin 1. fıkrasında yazılı nitelikte belge ile ispat ederse icra mahkemesince itirazın kesin kaldırılması talebinin reddine, aksi hâlde itirazın kesin kaldırılmasına karar verilir.
@@ -123,6 +139,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2019/416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512387700)
+
 Yerel Mahkemece;
 Yargıtay’ın yerleşik içtihatları ve görüşüne göre, bir senedin teminat senedi vasfını taşıyabilmesi için ya senet üzerinde neden teminat verildiği ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirleneceği, aksi hâlde senedin teminat senedi vasfını taşımayacağı, bu nedenledir ki; teminat senedi vasfını taşımayan senedin bono niteliğinde olacağı ve kambiyo senetlerine özgü haciz yolu ile takip konusu edilebileceği, senette ya da başka bir belge ile teminatın ne için verildiğinin belirlenmesi durumunda teminat senedinin kambiyo senetlerine özgü haciz yolu ile icra takibine konu edilemeyeceği, genel haciz yolu ile takip yapılabileceği ya da bir alacak davasına konu edilebileceği, somut olayda takip dayanağı belgenin kambiyo senedi vasfında olduğu, takip alacaklısı ve takip borçlusu arasında ipotekli bir borç ilişkisi mevcut bulunsa da alacaklının tahsilde tekerrüre meydan vermemek kaydı ile isterse bonoyu kambiyo senetlerine mahsus takip yolu ile takipte icra takibine konu edebileceği veya ipoteğin paraya çevrilmesi yolu ile icra takibi başlatabileceği, aradaki kredi borcu ilişkisinin münhasıran takip dayanağı belgeyi kambiyo
 senedi olmaktan çıkarmayacağı gerekçesiyle evrak üzerinden istemin reddine karar verilmiştir.
@@ -140,6 +158,8 @@ Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düz
 
 ## Yargıtay HGK 2018/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396160000)
+
 İcra dosyasının incelenmesinde; borçlu ... ... Kuyumculuk San. Ve Tic. Ltd. Şti. ne ....adresinde ödeme emri tebliğ edildiği ve bu adreste haciz yapıldığı görülmektedir. Ödeme emri tebligatının usulsüzlüğü borçlu tarafından ileri surulebilecek olup, şikayetçi takipte taraf olmadığından borçluya yapılan ödeme emri tebligatın usulsüzlüğünü şikayet hakkı bulunmamaktadır.Bu anlamda tebligat yapılan adreste haciz uygulanmasında yasaya aykırı bir yön yoktur.Ancak şartları varsa 3 kişi istihkak iddiasında bulunabilir.
 
 …
@@ -147,6 +167,8 @@ Davanın niteliğinin ne olduğunun tespitinde bakmamız gereken öncelikli düz
 S O N U Ç: Şikâyet olunan alacaklı şirket vekilinin temyiz itirazlarının kabulüyle direnme kararının yukarıda açıklanan gerekçelerle usulden BOZULMASINA …
 
 ## Yargıtay HGK 2018/48 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395271200)
 
 Dava, temerrüt nedeniyle tahliye istemine ilişkindir.
 
@@ -160,6 +182,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2016/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232917000)
+
 Borçlunun icra mahkemesine başvurusu; ödeme emrine ilişkin tebligatın usulsüzlüğüne dair şikayet niteliğindedir. Usulsüz tebligat şikayeti, Medeni Usul Hukuku anlamında bir dava olmadığından borçlunun ihtar edilen kesin sürede gider avansını yatırmamış olması, 6100 Sayılı HMK'nun 114/1-g ve 115/2 maddelerinin uygulanmasını ve sonuçta davanın dava şartı yokluğundan (usulden) reddine karar verilmesini gerektirmez. Kaldı ki gider avansının borçlu vekili tarafından duruşma günü ve duruşma öncesinde yatırılmış olup bu avansın ihtar edilen kesin sürede yatırılmamış olmasının celse talikine de sebebiyet vermediği anlaşılmaktadır.
 
 İİK'nun 16. maddesi hükmü uyarınca borçlunun ödeme emrine ilişkin tebligatın usulsüzlüğüne dair şikayetini, tebligata muttali olduğunu beyan ettiği tarihten itibaren yasal yedi günlük sürede bir dilekçe ile icra mahkemesine yapması gerekmekte olup yasada bunun dışında başkaca bir şekil ön koşulu da öngörülmemiştir.
@@ -170,6 +194,8 @@ Borçlunun icra mahkemesine başvurusu; ödeme emrine ilişkin tebligatın usuls
 
 ## Yargıtay HGK 2013/286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85829400)
+
 Ödeme emri tebliğ işleminin usulsüzlüğü ileri sürülmediğine göre, mahkemece, başvurunun İİK'nun 168. maddesi gereğince yasal beş günlük süreden sonra yapıldığı nazara alınarak, itirazın süre aşımı nedeniyle reddine karar verilmesi yerine, borçlunun takipte pasif husumet ehliyetinin bulunmadığı ve bu şikayetin de süresiz olduğu kabul edilerek yazılı şekilde takibin iptaline dair karar verilmesi isabetsizdir...)
 
 …
@@ -178,9 +204,13 @@ SONUÇ : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararın�
 
 ## Yargıtay HGK 2012/653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77371800)
+
 Hal böyle olunca; iflas yoluyla adi takipte ödeme emrinin usulsüz tebliğ edildiğine yönelik şikayet başvurusunun icra dairesine yapılması gerektiğine işaret eden Özel Daire bozması karşısında yerel mahkemece, İİK'nun 155.maddesinde sadece, itirazın icra dairesine yapılacağının belirtildiği, aynı kanunun kambiyo senetlerine özgü iflas yolu ile takibi düzenleyen 172.maddesindekinin aksine, şikayet için de icra dairesine gidileceği yönünde bir hükme yer verilmediği, bu durumda borçlunun seçilen takip şekline göre şikayetini icra mahkemesine sunmasının yasaya uygun olduğu gerekçe gösterilerek önceki kararda direnilmesi usul ve yasaya uygundur.
 
 ## Yargıtay HGK 2012/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77453500)
 
 Mahkemece şikayet reddedilmiş; şikayetçi/borçlu vekilinin temyizi üzerine Özel Dairece yukarıda açıklanan gerekçelerle bozulmuştur. Mahkemece direnme olarak adlandırılan karar verilmiş; bu kararı şikayetçi/borçlu vekili temyize getirmiştir.
 
@@ -195,6 +225,8 @@ takip dosyası üzerinden örnek 12 numaralı ödeme emrinin takip dosyasında v
 
 ## Yargıtay HGK 2011/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77280400)
+
 Mahkemece, "şikayetçilerin hukuki yararlarının bulunduğu" gerekçesiyle, takibin iptaline ilişkin yerinde görülmeyen istemin reddine; borçlu şirkete yapılan tebligatın usulsüz olduğunun tespiti ile bu tebligatın 18.07.2008 tarihinde yapılmış sayılmasına karar verilmiştir.
 
 …
@@ -207,6 +239,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; 6217 sayılı Kanunun 30.maddesi ile 6
 
 ## Yargıtay HGK 2011/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76983200)
+
 Takip talebinde bulunması gereken zorunlu unsurlar 2004 sayılı İcra ve İflas Kanunu’nun 58. maddesinde düzenlenmiş olup; anılan maddede sıralanan diğer unsurların yanı sıra, maddenin ikinci fıkrasının dördüncü bendi gereği borcun sebebinin gösterilmesi ve üçüncü fıkrası uyarınca da “Alacak belgeye dayanmakta ise, belgenin aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş, borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine tevdii …
 
 …
@@ -218,6 +252,8 @@ Takip talebinde bulunması gereken zorunlu unsurlar 2004 sayılı İcra ve İfla
 S O N U Ç : İstekli/alacaklı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı H.U.M.K nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/4 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76554500)
 
 İlkin; Ödeme emri ve çeklerin fotokopileri 25.08.2003 tarihinde borçlunun adresinde daimi işçisi E.A..’a tebliğ edilmiştir. Borçlu 01.09.2003 tarihinde mal beyanında bulunmuş; aynı tarihte İcra Tetkik Merciine müracaatla tebliğ edilen çeklerin ödeme emrinde yazılı olanlarla aynı olmadığını, takip talebiyle ödeme emrinin de farklı olduğunu ifadeyle, ödeme emrinin iptalini istemiştir.İzmir 9.İcra Mahkemesinin 28.10.2003 gün ve 2003/671-806 sayılı kararı ile; takip talebi ile ödeme emrinin birbirine uygun düzenlenmesi gerektiği, 48 örnek takip talebi ile ödeme emri birbirine uygun olmadığından, ödeme emrinin iptaline karar vermiştir.
 

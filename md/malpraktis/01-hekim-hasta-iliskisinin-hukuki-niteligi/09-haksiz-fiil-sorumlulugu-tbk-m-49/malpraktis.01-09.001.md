@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2026/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1233618300)
+
 Davacı kadın eş vekili dava dilekçesinde; tarafların 2015 yılında evlendiklerini, bu evlilikten 11.06.2016 doğumlu bir çocuklarının dünyaya geldiğini, resmî nikâhın 22.07.2016 tarihinde kıyıldığını, davalının eşine hakaret ve küfür ettiğini, psikolojik ve fiziksel şiddet uyguladığını, birlik görevlerini yerine getirmediğini, ailesi ile görüştürmediğini, 02.10.2019 tarihinde yaşanan olayda müvekkilini ve kardeşini bıçakladığını ileri sürerek tarafların boşanmalarına, velâyetin anneye verilmesine, ortak çocuk yararına 750,00 TL tedbir-iştirak, müvekkili yararına 750,00 TL tedbir-yoksulluk nafakası ile 20.000,00 TL maddi, 70.000,00 TL manevi tazminat ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Davacı-karşı davalı vekilinin temyiz itirazlarının kabulü ile direnme kar
 
 ## Yargıtay HGK 2025/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206061300)
+
 Davalı-karşı davacı ... vekili cevap ve karşı dava dilekçesinde; müvekkilinin sözleşmeyi imzaladıktan sonra çalışmalara başladığını ve sözleşme ile eklerinde yer alan tüm yükümlülüklerini yerine getirdiğini, müvekkilinin, idare tarafından sözleşmenin eki teknik şartnamenin 2.1.10. maddesine göre teslim edilen numune ürüne göre ihale konusu ayakkabı örneklerini idareye sunduğunu, idarenin yasal onay ve olur vermesinden sonra seri imalata geçildiğini ve 9667 çift yazlık ayakkabının davacıya tam ve sağlam olarak teslim edildiğini, ihale bedelinin de müvekkiline tam olarak 17.04.2014 tarihinde ödendiğini, davacı idarenin 19.08.2014 tarihli yazı ile sözleşmenin feshedildiğini bildirdiğini, teminat mektubunun nakde çevrildiğini ve bir yıl süreyle tüm ihalelere katılmaktan yasaklanmasına karar verildiğini, sözleşmenin feshinin haksız olduğunu, zira malların fiziksel muayenesi ile laboratuar muayenelerinin davacı tarafından bizzat yapıldığını, yapılan bu muayeneler sonrası malların kesin kabulünün yapılarak bedelinin ödendiğini, tüm bu işlemlerin geriye dönmesinin mümkün olmadığını, müvekkiline izafe edilecek kusur bulunmadığını belirterek asıl davanın reddini, müvekkili lehine %20’den az
 olmamak üzere kötüniyet tazminatına hükmedilmesini savunmuş; karşı davasında ise, sözleşmenin feshinden sonra davacı idare tarafından sözleşme kapsamında verilen 28.000,00 TL bedelli teminat mektubunun müvekkilinin hiçbir kusuru yokken haksız şekilde paraya çevrildiğini ileri sürerek teminat mektubu bedelinin paraya çevrilme tarihinden itibaren işleyecek ticari faiziyle birlikte davacı/karşı davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -49,6 +53,8 @@ Sorumluluk hukukunun tarihsel gelişim süreci içerisinde, kusur sorumluluğund
 Türk Borçlar Kanunu'nun Borç İlişkisinin Kaynakları başlığı altında, sözleşmeden doğan borçlar (md. 1–48) ile haksız fiilden doğan borçlar (md. 49–76) düzenlenmiş; yine aynı başlık altında, borçların üçüncü genel kaynağı olarak sebepsiz zenginleşmeye (md. 77–82) yer verilmiştir. Bunların dışında bir de kanundan doğan borçlar bulunmaktadır.
 
 ## Yargıtay HGK 2021/1615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734285500)
 
 4\.
 
@@ -66,6 +72,8 @@ Davacı-karşı davalı vekilinin temyiz itirazının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2021/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686431200)
+
 Davacı vekili; davalıların 12.05.2005-16.07.2008 tarihleri arasında müvekkili şirketin yöneticileri olduklarını, yönetimde oldukları dönemde 25.07.2005 tarihli Yatırım Teşvik Belgesi kapsamında müvekkili şirket tarafından toplamda 3.300.000 Euro (6.271.624TL) kredi kullanıldığını, anılan kredinin ... Bankası kaynaklı olarak ... ...
 
 …
@@ -81,6 +89,8 @@ Davalı ... vekili; dava açılması için gerekli genel kurul kararı bulunmad�
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan genişletilmiş gerekçe ve Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686500200)
 
 Davacı vekili 20.03.2009 tarihli dava dilekçesiyle; diş sağlığı problemi nedeniyle davalı diş hekimine başvuran müvekkiline 02.02.2009 tarihinde operasyon yapıldığını ancak davalının hatalı ve kötü müdahaleleri nedeniyle müvekilinin zarar gördüğünü, rahatsızlığının ise tedavi edilemediğini, davalının vekil sıfatıyla en hafif ihmal ve özensizliğinden dahi sorumlu olduğunu, iyileşme süresinin olağandışı uzaması ve çekilen ıstıraplar nedeniyle müvekkilinin maddi, manevi zarara uğradığını ileri sürerek 10.000TL manevi tazminat ile fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ıslahla maddi tazminat talebini 1.965,39TL’ye yükseltmiştir.
 
@@ -98,11 +108,15 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sa
 
 ## Yargıtay HGK 2020/304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602654300)
+
 Manavgat 1. Asliye Hukuk Mahkemesinin 25.12.2012 tarihli ve 2012/56 E., 2012/785 K. sayılı kararı ile; asıl dava dosyasında, Manavgat 1. Sulh Ceza Mahkemesinin 2011/90 E. sayılı dava dosyası ile, davacı ...'ın davalı tarafından hakaret ve basit yaralamaya maruz kaldığının sabit olduğu, olayın meydana geliş şekli, tarafların ekonomik ve sosyal durumu, davacının çocuğunun hasta olması sebebiyle içerisinde bulunduğu ruh hali göz önünde bulundurularak, davacının maruz kaldığı haksız eylemden dolayı mağduriyetinin giderilmesi gerektiği, birleşen dava dosyasında, davacının yürüttüğü işi sebebiyle hakarete maruz kaldığı, bir kısım müşteriler önünde rencide olduğu ve olaydan duyduğu üzüntü sebebiyle birleşen dava davacısına olayın mahiyetine uygun manevi tazminata karar vermek gerektiği gerekçesiyle asıl davanın kısmen kabulüyle 8.000,00TL manevi tazminatın haksız fiil tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'tan alınarak davacı ...'a verilmesine, birleşen davanın kısmen kabulüyle 3.000,00TL manevi tazminatın haksız fiil tarihinden itibaren işleyecek yasal faizi ile birlikte birleşen dosya davalısı ...'dan alınarak davacı ...'a verilmesine karar verilmiştir.
 
 ## Yargıtay HGK 2020/59 K.
 
-Davacı vekili; davalının 11.12.2011 tarihinde gerçekleşen olayda dava dışı polis memuru Aydın Alptekin’i 10 gün iş ve gücünden kalacak şekilde yaraladığını, polis memuru Aydın Alptekin'e müvekkili idarece 2330 sayılı Kanun uyarınca 6.801TL ödeme yapıldığını, bu nedenle müvekkili idarenin zarar gördüğünü, bu zararın davalıdan rücuen tahsil edilmesi gerektiğini ileri sürerek, bu bedelin ödeme tarihi olan 23.11.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579545200)
+
+Davacı vekili; davalının 11.12.2011 tarihinde gerçekleşen olayda dava dışı polis memuru ...’i 10 gün iş ve gücünden kalacak şekilde yaraladığını, polis memuru ...'e müvekkili idarece 2330 sayılı Kanun uyarınca 6.801TL ödeme yapıldığını, bu nedenle müvekkili idarenin zarar gördüğünü, bu zararın davalıdan rücuen tahsil edilmesi gerektiğini ileri sürerek, bu bedelin ödeme tarihi olan 23.11.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
 
@@ -117,6 +131,8 @@ Dava, davacı idare tarafından davalının haksız eylemi ile yaralanan dava d�
 Davacı vekilinin temyiz itirazlarının (III-b) bölümündeki gerekçelerle kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerden dolayı 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3. madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510865200)
 
 Davalılar, zamanaşımı olduğunu savunarak davanın reddini dilemişlerdir.
 
@@ -133,9 +149,13 @@ S O N U Ç: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kar
 
 ## Yargıtay HGK 2015/1715 K.
 
-Dava, rücuen tazminat istemine ilişkindir. Mahkemece, davacının E...yaralanması ile sonuçlanan olay bakımından haksız fiil sorumlusu olduğu, aynı olayda E....tedavisini gerçekleştiren davalı M. ise sözleşmesel bir sorumluluğunun bulunmakla, eksik teselsül hükümleri (BK 51/2) uyarınca, haksız fiil sorumlusunun sözleşmeden dolayı sorumlu tutulmuş olana rücu hakkının olmadığı gerekçesiyle anılan davalı hakkındaki dava reddedilmiş, söz konusu hüküm, Yargıtay 4. HD'nce, E...tarafından açılan davada M....haksız fiil sorumlusu olarak kabul edilerek hüküm kurulduğu ve verilen hükmün kesinleştiği gerekçesiyle bozulmuş, yerel mahkemece daha önce kurulan hükümde Mümin Katırcı'nın sözleşmesel nedenlerle sorumlu tutulduğuna ilişkin bozmaya konu karardaki gerekçe tekrarlanmak suretiyle anılan davalı bakımından direnme kararı verilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114811200)
+
+Dava, rücuen tazminat istemine ilişkindir. Mahkemece, davacının E...yaralanması ile sonuçlanan olay bakımından haksız fiil sorumlusu olduğu, aynı olayda E....tedavisini gerçekleştiren davalı M. ise sözleşmesel bir sorumluluğunun bulunmakla, eksik teselsül hükümleri (BK 51/2) uyarınca, haksız fiil sorumlusunun sözleşmeden dolayı sorumlu tutulmuş olana rücu hakkının olmadığı gerekçesiyle anılan davalı hakkındaki dava reddedilmiş, söz konusu hüküm, Yargıtay 4. HD'nce, E...tarafından açılan davada M....haksız fiil sorumlusu olarak kabul edilerek hüküm kurulduğu ve verilen hükmün kesinleştiği gerekçesiyle bozulmuş, yerel mahkemece daha önce kurulan hükümde ...'nın sözleşmesel nedenlerle sorumlu tutulduğuna ilişkin bozmaya konu karardaki gerekçe tekrarlanmak suretiyle anılan davalı bakımından direnme kararı verilmiştir.
 
 ## Yargıtay HGK 2010/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77027100)
 
 Dava, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 573/2 maddesine dayalı tazminat istemine ilişkindir.
 
@@ -153,6 +173,8 @@ Tüm bu nedenlerle; T.C.Anayasasının 129/5, 40/3, 138. maddelerine, CMK.’nun
 
 ## Yargıtay 3. HD 2026/2921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1219105800)
+
 Davalı ..., davalara cevap vermemiştir.
 
 …
@@ -168,6 +190,8 @@ Davacılar vekili; davalı ... Belediyesi yönünden davanın usulden reddine ka
 
 ## Yargıtay 3. HD 2026/2829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1216316300)
+
 Davacılar vekili; müvekkillerinden Mina'nın kısırlık tedavisi amacıyla tüplerinin açılması için davalı hastanede diğer davalı doktora muayene olduğunu, davalı doktorun tüplerin tıkalı olduğunu ve çocuk sahibi olabilmesi için tüplerinin ameliyatla açılması gerektiğini söylemesi üzerine, müvekkilinin 09.03.2017 tarihinde operasyona girdiğini ancak, davalı doktorun tüpleri hatalı olarak bağladığını ve bunu yaparken de müvekkilinin ince bağırsağını 0,5 cm kesmesi sonucu akut batın ve karın içi iltihabı zehirlenmesi oluşturarak hayati tehlike geçirmesine neden olduğunu, ayrıca müvekkilinin apandisinin de alındığını, operasyon ve buna bağlı gelişen tıbbi sorunların dosya özetine yazılmayarak suç delillerinin gizlenildiğini ve değiştirildiğini, ayrıca müvekkilinin hatalı ameliyat ve tedavilerinin bir sonucu olarak akciğerine pıhtı attığını, olay ile ilgili olarak davalı doktor hakkında ...
 
 …
@@ -179,6 +203,8 @@ Kusur sorumluluğu, bir kimsenin hukuka aykırı ve kusurlu bir davranışla sö
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -195,6 +221,8 @@ Yargıtay Hukuk Genel Kurulunun 21.03.2019 tarihli ilamıyla; taraflar arasında
 Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı hastane, 3 nolu bentte açıklanan nedenlerle davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234176200)
 
 Davacılar vekili; davacılardan ...'nin ikiz bebeklerine hamile kaldığı tarihten itibaren davalı doktorun gözetimi altında olduğunu, en son kontrolde davalı doktorun doğumu sezeryan ile yapılması gerektiğini ve sezeryanı davalı şirketin tıp merkezinde yapacağını söylediğini, 10.10.2005 tarihinde davalı doktorun davacı ...'yi ameliyata aldığını, bir saat sonra ikiz çocuklarının olduğunu, ancak davacının dört saat ameliyatta kaldığını, ameliyathaneye bu sırada birçok doktorun girip çıktığını, hasta yakınlarının ...'nin durumunun kötüye gittiğini anlayınca ...
 
@@ -214,6 +242,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2026/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1225898200)
+
 Davacı vekili dava dilekçesinde; davalının trafik sigortacısı olduğu aracın, davacının sürücüsü olduğu araçla karıştığı trafik kazasında davacının bedensel zarara uğradığını açıklamış, bedel artırım dilekçesiyle birlikte 311.550,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -229,6 +259,8 @@ Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönel
 Davacı taraf, davaya konu kazadaki yaralanmasından kaynaklanan maluliyetin zaman içinde arttığı (gelişen durum olduğu), arabuluculuk anlaşmasından sonraki artıştan kaynaklanan zarardan da davalının sorumlu olduğu iddiasıyla eldeki davayı açmış; Hakem Heyetleri tarafından davanın kabulüne karar verilmiş; sayın çoğunluk tarafından güncel grafilerin çekilmesiyle maluliyette gelişen duruma ilişkin özel inceleme yapan rapor alınması için İtiraz Hakem Heyeti kararının bozulmasına karar verilmiştir.
 
 ## Yargıtay 4. HD 2025/9606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172256800)
 
 Davacı vekili dava dilekçesinde; davalı ... şirketine trafik sigorta poliçesi ile sigortalı araç ile davacı idaresindeki aracın 21.03.2021 tarihinde karıştığı trafik kazasında davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 25.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -247,6 +279,8 @@ Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yöneli
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205560600)
 
 1\.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867761100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı asıl davada belirsiz alacak davası olarak 500 TL alacak istemi ile açtığı davasını tam ıslah yaparak İstanbul ...İcra müdürlüğünün ... Esas sayılı icra dosyasına yönelik itirazın iptali davası olarak ıslah etmiş olup alacak kalemi olarak ürün KDV si ve ordino masrafı için ödenen 1065 USD ve 335 USD talep edilmekte ise de davacının konşimentoda yer almadığı ve deniz taşıması sözleşmesinin tarafı olmaması nedeni ile mahkememizin davaya bakmaya görevli olduğu anlaşılmıştır.
 
 …
@@ -35,6 +37,8 @@ KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarın
 
 ## İstanbul BAM 12. HD 2023/153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858291700)
+
 GEREKÇE: Dava, davalı tarafından İstanbul ... İcra Dairesi'nin ... takip sayılı dosyasına yapılan itirazın iptali istemine ilişkindir.İtiraz üzerine duran ilamsız icra takibinin sürdürebilmesi için ya, İİK.nun 68 maddesi gereği itirazın tebliği tarihinden itibaren 6 aylık hak düşürücü sürede İcra Mahkemesinde itirazın kaldırılması davası açılmalı yada İİK.nun 67 maddesi gereği genel hükümlere göre yasal 1 yıllık hak düşürücü sürede itirazın iptali davası açılmalıdır.Elde ki dava itirazın iptali davası olduğundan , borca itiraz dilekçesinin alacaklıya tebliğinden itibaren 1 yıllık hak düşürücü süre içerisinde açılmalıdır.6235 sayılı HUAK 16 maddesi (1); Arabuluculuk sürecinin başlaması ve sürelere etkisi başlıklı 16.maddesinde – (1)" Arabuluculuk süreci, dava açılmadan önce arabulucuya başvuru hâlinde, tarafların ilk toplantıya davet edilmeleri ve taraflarla arabulucu arasında sürecin devam ettirilmesi konusunda anlaşmaya varılıp bu durumun bir tutanakla belgelendirildiği tarihten itibaren işlemeye başlar... (2)Arabuluculuk sürecinin başlamasından sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz." denilmiştir.
 Aynı Kanunun 18/A-(15) maddesinde "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez ."denilmiştir. Arabuluculuk Anlaşamama tutanağına göre Arabuluculuk Bürosuna başvuru tarihinin 1.8.2022 tarihi olduğu, Arabulucu tarafından 18.8.2022 tarihi ilk oturum olarak belirlendiği, ikinci oturum tarihi olan sürecin bittiği tarihin 23.8.2022 olarak tutanağa yazılı bulunduğu anlaşılmaktadır. Ancak kanunda Arabuluculuk Bürosuna başvuru ile hak düşürücü sürenin duracağı düzenlenmiştir.
 Son görüşmenin yapıldığı tarihin 23.8.2022 olduğu ve imzaların 29.8.2022 tarihinde Arabulucu tarafından imzaların tamamlanarak davacı vekiline iletildiği anlaşılmaktadır.Eldeki davada borçlunun itiraz dilekçesinin 10.8.2021 tarihinde alacaklı davacıya tebliğ edildiği ve davacı tarafından 1.8.2022 tarihinde bir yıllık hak düşürücü sürenin dolmasına 9 gün kala Arabuluculuk Bürosuna başvurusu yapıldığı, hakdüşürücü sürenin durduğu, görüşmelerin telekonferans ile yapıldığı imzaların tamamlandığı tarihin 29.8.2022 tarihi olduğu dikkate alınmasa dahi, ikinci oturum tarihi olan 23.8.2022 tarihinden davanın açıldığı 30.8.2022 tarihine kadar 7 gün süre bulunduğu,davanın 1 yıllık hakdüşürücü süre içinde açıldığı anlaşılmaktadır.Dava süresende açıldığı halde hakdüşürücü süre içinde açılmadığı gerekçesiyle davanın reddine karar verilmesi doğru olmamıştır. Açıklanan nedenlerle; davacı vekilinin istinaf nedeni yerinde olduğundan başvurusunun kabulü ile kararın kaldırılmasına karar verilmiştir.
@@ -42,6 +46,8 @@ Son görüşmenin yapıldığı tarihin 23.8.2022 olduğu ve imzaların 29.8.202
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 11. Asliye Ticaret Mahkemesi'nin 22/11/2022 Tarih 2022/564 Esas - 2022/1024 Karar sayılı hükmün HMK.'nın 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" Davacı tarafından yatırılan 80 …
 
 ## İstanbul BAM 14. HD 2023/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044145500)
 
 Esas sayılı dosyasında ilamsız icra takibi başlatıldığı, 22.07.2020 tarihinde iş bu rücuen alacak davasının açılmış olduğu ve davadan önce 21.01.2020 tarihinde arabulucuğa başvurulduğu, sürecin 12.02.2020 tarihinde bitmiş olduğu anlaşılmıştır.Davacı vekili tarafından istinaf dilekçesinde, mahkemenin alacak davası açıldığını belirtmiş olmasına rağmen dava dilekçesinde takip dosyasına da dayanıldığını ve taraflarına davanın alacak ve/ veya İtirazın iptali davası olup olmadığı hususunda açıklama için süre verilmediğini iddia etmiştir. Dava dilekçesinin incelenmesinden, gerek dilekçenin konu kısmında alacağın tahsilinin talep edildiği, gerekse de sonuç ve istem kısmında, hasar bedelinin ödeme tarihinden itibaren avans faizi ile birlikte tahsilinin talep edildiği gibi, dilekçe içerisinde açıkça ve koyu puntolarla alacak davası açma zarureti hasıl olduğu ifadesine yer verildiği anlaşılmıştır. Dava dilekçesinde itirazın iptaline dair bir talebe yer verilmemiştir. Bu durumda davacı vekiline davanın ne olduğu konusunda açıklatma gereği duyulması düşünülemeyecektir. Çünkü talep açıktır. Dava, alacak davasıdır.
 İlamsız icra takibine itiraz halinde alacaklı İİK'nın 67. maddesi uyarınca itirazın iptali davası açabileceği gibi, bu yolu tercih etmeyip doğrudan alacak davası açmasına da engel bir düzenleme yoktur.Dava, alacak davası olup uyuşmazlık, dava tarihi itibariyle hak düşürücü sürenin geçip geçmediği, takip talebi ve arabulucuk başvurusun somut davada hak düşürücü süreye etkisinin ne olduğu ve sonuç itibariyle ilk derece mahkemesinin kararın usul ve yasaya uygun olup olmadığı hususlarına ilişkindir.Taşıyan aleyhine tazminat istemi TTK'nın 1188.maddesindeki hak düşürücü süreye tabidir. Anılan yasal düzenleme uyarınca;"(1) Eşyanın zıyaı veya hasarı ile geç tesliminden dolayı taşıyana karşı her türlü tazminat istem hakkı, bir yıl içinde yargı yoluna başvurulmadığı takdirde düşer. (2) Bu süre taşıyanın eşyayı veya bir kısmını teslim ettiği veya eşya hiç teslim edilmemişse, onun teslim edilmesinin gerektiği tarihten itibaren işlemeye başlar.(3) Sorumlu tutulan kişinin rücu davası, birinci fıkrada öngörülen hak düşürücü sürenin sona ermesinden sonra da açılabilir.
@@ -54,6 +60,8 @@ Ancak, rücu davası açma hakkı, bu hakka sahip olan kişinin, istenen tazmina
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 22. HD 2022/1923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848641200)
 
 Davalılar vekili cevap dilekçesinde özetle; takibe konu edilen faturaların müvekkili şirket adına düzenlendiğini, şirketin borcundan dolayı müvekkili ...'ya husumet yöneltilemeyeceğini, davacının iddialarının doğru olmadığını, müvekkili şirketin davacı şirket ile ticari ilişkisinin bulunmadığını, akaryakıt almadığını, ödeme yapmadığını savunarak davanın reddine ve kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -71,12 +79,16 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; itirazın iptali davasın
 
 ## İstanbul BAM 12. HD 2022/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829202900)
+
 GEREKÇE: Dava, bayilik sözleşmesinden kaynaklanan alacak davasıdır. Davacı tarafça dava açılmadan evvel İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile davaya konu ettiği alacağın tahsili için davalı aleyhine ilamsız icra takibi başlattığı ,davalının itirazı üzerine takibin durduğu anlaşılmaktadır.İcra İflas Kanunu nun 67.maddesinde , takip talebine itiraz edilen alacaklı tarafından itirazın tebliğinden itibaren 1 yıl içinde mahkemeye başvurarak genel hükümler dairesinde varlığını ispat etmek suretiyle itirazın iptalini dava edebilir. Aynı maddenin 4.fıkrasında ise "birinci fıkrada itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etme hakkı saklıdır."denilmiştir.Buna göre alacak talebi itiraza uğrayan alacaklı bir yıl içerisinde itirazın iptalini talep edebileceği gibi ,gerek 1 yıllık süre içinde ,gerekse daha sonra takibe konu ettiği alacağın tahsili için alacak davası açması mümkündür.Alacaklının itirazın iptalini talep etmesinde zorunluluk mevcut değildir.
 Eldeki somut davada da itirazın tebliğinden itibaren bir yıllık süreyi geçiren alacaklı tercih hakkını alacak davası açma yönünde kullanmış olup ,alacak davasında bir hak düşürücü süre öngörülmediği halde davanın hak düşürücü nedeniyle reddine karar verilmesi HMK 353(1)a-4 gereği diğer dava şartlarına aykırılık teşkil ettiğinden davacı vekilinin istinaf başvurusunun kabulüne, kararın kaldırılmasına, davanın yeniden görülmesi için dosyanın ilk derece mahkemesine gönderilmesine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 12.Asliye Ticaret Mahkemesi'nin 20/03/2018 Tarih 2018/250 Esas 2022/522 Karar sayılı kararın HMK'nun 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" Davacı tarafından yatırılan 80 …
 
 ## Ankara BAM 21. HD 2022/1290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838229800)
 
 Davalılar vekili cevap dilekçesinde özetle; söz konusu genel kredi sözleşmelerinde imzası bulunan müvekkillerinin bu imzaların bir kısmını 6098 sayılı TBK'nun yürürlüğe girmesinden önce bir kısmının ise sonradan atılmış olduğunu, bu nedenle müteselsil kefalete ilişkin sıkı şekli unsurların gerçekleşmediğini, temerrüt faizi talebinin 6098 sayılı TBK'nun 88 ve 120 maddelerindeki hükümlerine aykırı olduğunu, her ne kadar taraflar arasındaki hukuki ilişkinin ticari iş niteliğinde olsa dahi ticari işlerde temerrüt faizinin serbestçe kararlaştırılacağına ilişkin hükmün sınırlandırılmış olduğunu, bu nedenle temerrüt faizinin fazla talep edilmiş olduğunu, gayri nakdi kredilerin nakde tahvil edilmeyen bu yöne ilişkin bir talepte bulunulur ise bu takdirde bila faiz depo kararı verileceğini, bankanın buna ilişkin talebinin yerinde olmadığını, müvekkili davalı asıl borçlu şirket hakkında açılan alacak davası ile davalı diğer müvekkilleri hakkında açılan itirazın iptali davasının aynı dava dosyası üzerinden görülemeyeceğini, davaların tefrik edilmesi gerektiğini, davanın reddine ve davacının %20 icra inkar tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
@@ -139,6 +151,8 @@ Son olarak davacı vekili İİK'nın 68/b maddesi gereği hesap özetinin tebli�
 
 ## Erzurum BAM 3. HD 2022/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738844500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka şubesi tarafından davalı ...'a aralarında düzenlenen sözleşmeye istinaden kredi kartı ve çek kredisi kullandırıldığını, diğer davalı ...'ın kredi sözleşmesinde müşterek borçlu ve müteselsil kefil olarak imzalarının bulunduğunu, sözleşmeden doğan borçlu kefil hakkında Erzurum ... Noterliğinin 07/01/2016 tarihli ve ... yevmiye nolu kat ihtarnamesinin keşide edildiğini, ihtarnameye rağmen borcun ödenmemesi üzerine Erzurum .... İcra Müdürlüğünün 2016/...
 
 …
@@ -159,6 +173,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 45. HD 2022/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745697700)
+
 Hasar dosyası kapsamında yer alan kira sözleşmesine göre; hasara uğrayan mağaza ... Tic. A.Ş. tarafından, sigortalı ... Sanayi A.Ş.'ye kiralanmıştır. Davalı ... Anonim Şirketi'nin (eski unvan ... A.Ş) ise gerek taşınmaz maliki, gerek taşınmaz üzerindeki yapı maliki, üst hakkı yada irtifak hakkı sahibi gerekse taşınmazı kiralayan sıfatının bulunmadığı açıktır. Islah talebi; Dosya kapsamında öncelikle ıslah talebinin değerlendirilmesi, ıslah isteminin davanın tamamen ıslahı mı yoksa kısmen ıslahı mı olduğu hususunun açıklığa kavuşturulması gerekmektedir. Genel haciz yoluyla yapılan ilamsız icra takiplerinde, borçlunun itirazı üzerine duran takibin devamını sağlamaya yarayan imkanlarından biri İİK'nun 67. maddesinde öngörülen itirazın iptali davasıdır. İtirazın iptali davası, takip alacaklısı tarafından, takibe itiraz eden borçluya karşı açılır. Yapılan yargılama neticesinde mahkemece itirazın haksız olduğu kanaatine varılırsa itirazın iptali ile takibin devamına karar verilmekle yetinilir ve ayrıca bir tahsil hükmü oluşturulmaz (icra inkar tazminatına hükmedilmesi hariç).
 Alacak davasında ise yargılama neticesinde davacının haklı olduğuna kanaat getirilmesi halinde tahsil hükmü kurulur. İtirazın iptali davasıyla alacak davası ayrı ayrı hukuksal sonuçlar doğuran, iki ayrı dava türüdür. 6100 sayılı HMK'nın "ıslah ve maddi hataların düzeltilmesi" başlığı altında 176 ile 182. maddeleri arasında ıslah düzenlenmiştir. Islah tarafların iddia ve savunmaları çerçevesinde yaptığı usul işlemlerini, kanunda öngörülen sınırlar içinde düzeltmeye yarayan, iddia ve savunmanın genişletilmesi ve değiştirilmesi yasağının istisnası olan bir hukuki imkan (Pekcanıtez Usul, Prof. Dr.Hakan Pekcanıtez, Prof.Dr. Muhammet Özekes, Doç.Dr.Hülya Taş Korkmaz, Doç.Dr.Mine Akkan, Cilt.II, s.1487) olarak tanımlanmaktadır. Karşı tarafın iddia ve savunmayı genişletme ve değiştirilmesine açıkça muvafakat gösterdiği bir durumda (m.141/2) ıslaha başvurmakta hukuki yarar olmadığı gibi buna gerek de bulunmamaktadır (Pekcanıtez Usul Cilt.II, s.1513).
 
@@ -167,6 +183,8 @@ Alacak davasında ise yargılama neticesinde davacının haklı olduğuna kanaat
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1.b.1 bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2022/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723600400)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 14. Asliye Ticaret Mahkemesi'nin 14.05.2019 tarih ve 2015/635 Esas - 2019/473 Karar sayılı kararıyla; "...davacı ile davalı ve dava dışı borçlular arasında Beşiktaş ...
 

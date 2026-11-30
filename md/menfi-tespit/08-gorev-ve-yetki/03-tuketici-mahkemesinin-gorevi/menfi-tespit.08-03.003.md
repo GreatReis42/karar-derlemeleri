@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/29317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103353100)
+
 Davacı, devlet yurdu çıkana dek kızının davalının işletmekte olduğu öğrenci yurdunda kalacağı hususunda davalı ile anlaştıklarını, davalının kendisinden 3000,00 TL bedelli teminat senedi aldığını, kızının davalının yurdunda 3 ay kaldıktan sonra devlet yurdu çıkması üzerine yurttan ayrıldığını, 3 aylık barınma ücreti olan 1000 TL'yi ödedikten sonra senedinin iadesini talep etmesine karşın davalının kabul etmeyerek hakkında icra takibi yaptığını bildirerek, bu takip nedeni ile 2000,00 TL borçlu olmadığının tespiti ile %20 kötü niyet tazminatı talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ Dava, davacı ile davalı arasındaki ihtilaf 4077 sayılı Yasa kapsamında kal
 SONUÇ:Yukarıda 1.bentte açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/32859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/368691600)
 
 Davacı, davalı şirkete ait dersanede kantin işlettiğini, kantinin kira borcuna karşılık davalıya senetler verildiğini, 2009 yılı Aralık ayı sonu itibariyle davacının kantin işletmesini bıraktığını ve şirketle hesabın görülmesi neticesinde davacının borcunun kalmadığının hesapların tutulduğu deftere yazılmasına rağmen toplam 5.100,00TL bedelli senetlerle icra takibi başlattıklarını ileri sürerek icra takibine dayanak senetlerden borçlu bulunmadığının tespitine ve kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Temyiz edilen kararın (1) no’lu bentte açıklanan nedenlerle BOZULMA
 
 ## Yargıtay 23. HD 2013/6073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509876200)
+
 Davacı, davalı kooperatifin kefaleti ile ... ... A.Ş.'den ....04.2003 tarihinde kredi kullandığını, borçlarını ödemede sıkıntıya düşmesi nedeniyle borcu kooperatifin üstlenmesini ve yeniden yapılandırılmasını talep ettiğini, geriye kalan ....000,00 TL asıl, 250,00 TL faizi olmak üzere toplam ....250,00 TL borcunun kooperatif tarafından bankaya 31.03.2005 tarihinde ödendiğini, kredi kullanırken kooperatif hesabına ....000,00 TL bloke ayrıldığını böylelikle geriye ....000,00 TL asıl borcu kaldığı halde, davalı kooperatifin henüz banka borcunu ödemeden ....06.2004 tarihinde kendisi aleyhinde ....790,00 TL üzerinden ... takibi başlattığını ileri sürerek, davalı kooperatife ....790,00 TL borcu olmadığının tespitini ve %40 kötüniyet tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -61,6 +67,8 @@ Davalı vekili, davanın reddini istemiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/4800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504117900)
 
 Davacı vekili, Tüketici Mahkemesine sunduğu dava dilekçesinde, taraflar arasında imzalanan 07.09.2004 tarihli arsa payı karşılığı inşaat sözleşmesi uyarınca yüklenici durumunda olan müvekkilinin eksik, ayıplı imalat ve geç teslimden kaynaklanan yoksun kalınan kira tazminatı olarak davalıya olan borcunun ... .... Asliye Hukuk Mahkemesi'nin 2008/247 Esas sayılı dosyasında alınan bilirkişi raporunda ....084,39 TL olarak hesaplandığını, davalı yanın müvekkili aleyhine başlattığı ... .... ... Müdürlüğü'nün 2008/2724 Esas sayılı dosyasında teminatın da para çevrilmesi sonucu toplam ....523,36 TL'lik tahsilat yaptığını, fazladan yapılan ....439,...
 
@@ -76,13 +84,19 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 17. HD 2011/4744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790936700)
+
 Şanlıurfa 3. Asliye Hukuk ( Tüketici Mahkemesi) Mahkemesince, haksız fiil nedenine dayalı olarak verilen kaçak elektrik tutanağı nedeniyle borçlu olmadığının tespitine ilişkin davanın genel görevli mahkemede açılması gerektiği bildirilerek görevsizlik kararı verilmiştir.
 
 ## Yargıtay 20. HD 2011/4408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815808300)
+
 Dosya kapsamına, sav ve savunmaya, mahkemece saptanan hukuki niteliğe göre uyuşmazlık, menfi tespit ve icra takibinin iptali isteminden kaynaklanıp, 2. asliye hukuk mahkemesi ve tüketici mahkemesinin karşılıklı görevsizlik kararları kesinleşmiştir. Yargıtay'dan yargı yerinin belirlenmesi istenmektedir. 2797 Sayılı Yargıtay Yasasının 14. maddesi ve Başkanlar Kurulu kararı uyarınca yargı yerinin belirlenmesi görevi Yargıtay Yüksek 17. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
 
 ## Yargıtay 19. HD 2010/8439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817126100)
 
 Menfi tespit davası banka kredi sözleşmesini kefil sıfatıyla imzalayan kişi tarafından açılmıştır. Kefaletin niteliklerinden biri de fer'iliktir. Bu yönler gözetildiğinde 1.3.2006 tarihinde yürürlüğe giren 5654 Sayılı Banka Kartları ve Kredi Kartları Yasasının 44/1. maddesi uyarınca kefil tarafından açılmış bulunan menfi tespit davasında görevli mahkeme Tüketici Mahkemesidir. Bu itibarla mahkemece menfi tespit davasının bu davadan tefrik edilerek görevsizlik kararı verilmesi gerekirken, bu yönün gözetilmemiş olması isabetsizdir.
 
@@ -91,6 +105,8 @@ Menfi tespit davası banka kredi sözleşmesini kefil sıfatıyla imzalayan kiş
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı-birleştirilen davacı ... A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/9357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887807800)
 
 Davalı vekili cevabında, davanın reddi gerektiğini savunmuştur.
 
@@ -102,9 +118,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 17. HD 2009/4659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869252400)
+
 Ankara 7. Tüketici Mahkemesi ise, asıl davanın takipsiz bırakılmasının karşılık dava yönünden görevsizlik kararı verilmesine neden olamayacağı ve ihtilafın niteliğine göre de görevli mahkemenin asliye hukuk mahkemesi olacağı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 13. HD 2008/2111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837065300)
 
 Davacı davalı bankadan aldığı kredi kartının evinden çalınarak diğer davalı üye işyerlerinden bilgisi dışında alışveriş yapıldığını bildirerek borçlu olmadığının tesbiti ile ödeme halinde davalılardan istirdadına karar verilmesini talep etmiştir.
 
@@ -123,6 +143,8 @@ SONUÇ:Davalılar tarafından temyiz olunan kararın 1. bentte gösterilen neden
 
 ## Yargıtay 19. HD 2007/8467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889883000)
+
 Davalı ... Belediyesi cevap vermemiştir.
 
 …
@@ -134,6 +156,8 @@ Davalı ... Belediyesi cevap vermemiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/6776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891757000)
 
 Davacı vekili, elektrik abonesi olan müvekkiline ait sayaçların eksik ölçüm yaptığı gerekçesiyle davalının fatura düzenlediğini ileri sürerek müvekkilinin davalıya 16.330.491.779 TL borçlu olmadığına karar verilmesini talep ve dava etmiştir.
 
@@ -147,9 +171,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 20. HD 2007/6430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898449700)
+
 Dosya kapsamından, taraflar arasında abone sözleşmesi bulunmamasına rağmen, kaçak su kullanım nedeniyle menfi tespit isteminde bulunulduğu, kaçak kullanımın Borçlar Kanunun 41. maddesine göre haksız fiil oluşturduğu ve 4077 Sayılı Yasa kapsamında değendirilmediği anlaşılmala, görevli mahkeme tüketici mahkemesi değil, genel mahkemelerdir.
 
 ## Yargıtay 13. HD 2007/3035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841461200)
 
 Davacı blok yönetimi, abonelik olduğu halde sayaçtan gelmeden ayrı bir hat çekilerek kaçak su kullanıldığından bahisle davalı ... tarafından 15.420.428.800 TL kaçak su faturası tahakkuk ettirildiğini, oysa ki kaçak su kullanılmadığını ... sürerek, borçlu olmadıklarının tespiti ile tahakkuk ettirilen faturanın iptaline karar verilmesini istemiştir.
 
@@ -168,6 +196,8 @@ SONUÇ: Davacı tarafça temyiz olunan kararın (1) nolu bentte gösterilen nede
 
 ## Ankara BAM 21. HD 2026/20 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195795400)
+
 Mahkemece; dava dışı üçüncü kişiler tarafından davacı yanın hesabından, dava konusu işlemlerin kimliği belirsiz şahıslar tarafından gece saat 02:06 -06:45 saatleri arasında bilgisi ve onayı dışında internet bankacılığı kullanılarak ile gerçekleştiği, davacının oluşan bu zararından gerekli güvenlik tedbirlerini almayan ve uyarılarda bulunmayan davalı bankanın tam kusurlu olduğunun anlaşıldığını, davacının zararının son ödeme tarihi olan 07/06/2024 tarihi itibariyle, 95.504,00 TL asıl alacak, 3.738,45-TL işlemiş faiz olmak üzere toplam 99.242,45-TL olduğu, bilirkişi raporunun dosya ve delil durumuna uygun bulunarak hükme esas alındığı gerekçesiyle;" Davanın kısmen kabulü ile davacının dava konusu krediden dolayı 99.242,45 TL'lik kısmından son ödeme tarihi olan 07/06/2024 tarihi itibariyle borçlu olmadığının tespitine, fazlaya ilişkin istemlerin reddine" dair karar verilmiş, karara karşı taraflarca istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -180,6 +210,8 @@ Ankara 4. Tüketici Mahkemesi'nin 06/07/2023 gün ve 2023/132 Esas 2023/424 Kara
 
 ## İstanbul BAM 37. HD 2025/1846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153961100)
+
 KARAR Dava, Menfi Tespit (Hizmet Sözleşmesinden Kaynaklanan) talebine ilişkindir. İstanbul Anadolu 2. Tüketici Mahkemesince,"... davacının ... Mahallesi, ... Cd. No:... Merkez Pendik Istanbul adresinde düzenlenen kaçak elektrik tüketim tutanağı ve faturası nedeniyle borçlu olmadığının tespitini istediği,kaçak kullanım tutanağının ticari olarak tutulduğu,fatura bedelinin 98.776,93 TL olduğu,kaçak kullanım tutanağına göre ... tesisat numaralı mahalde yalnızca Daire 1 ...'in mesken aboneliği bulunduğu, çekilen harici bir hat ile Daire 2 ve mahallin bahçesindeki çay bahçesinin elektrik enerjisinin beslendiği, Daire 2'de ve çay bahçesine ait herhangi bir abonelik bulunmadığı tespit edilmiş, davacının yapılan UYAP Entegrasyon sorgusunda ... Mahallesi, ... Cd. No:...
 Merkez Pendik Istanbul adresinde "oturulacak yeri olan fastfood(hamburger-sandviç-tost vb)satış yerleri(büfeler dahil)yerler tarafından sağlanan yemek hazırlama ve sunum faaliyetleri" işi ile uğraştığı görüldüğünden , davacı tüketici sayılamayacağından ve mesleki(ticari) amaçla hareket etmiş olduğundan, dava konusu uyuşmazlık Tüketici Mahkemelerinde görülemez, eldeki davada görevli mahkeme İstanbul Anadolu Asliye Ticaret Mahkemeleridir, açıklanan nedenlerle mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 8. Asliye Ticaret Mahkemesince,"... Mahkememizce davacının tacir olup olmadığı hususu araştırılmış olup, davacının tacir olmadığı, yine davacının esnaf kaydına rastlanılmadığı tespit edilmiştir. ...'nın 29.03.2024 tarihli müzekkere cevabında, ... tesisat numaralı aboneliğin 20.07.2017 tarihinde başlatıldığı, aboneliğin halen aktif olduğu, abonelik türünün mesken olarak bildirildiği görülmüştür. Taraflar arasında mesken abone grubu abonelik sözleşmesi bulunduğu ihtilafsız olup, kaçak elektrik kullanımının davalı abonenin meskeninde yer alan sayaca ve ölçü sistemine müdahale edilerek gerçekleştirildiği anlaşılmaktadır.
 Taraflar arasında abonelik sözleşmesi bulunduğu, aboneliğin mesken aboneliği olması nedeniyle davalının tüketici sıfatına haiz olduğu anlaşılmakla tüketici işleminden kaynaklanan bu uyuşmazlığın Tüketici Mahkemesi tarafından görülmesi gerektiği dikkate alınarak 6100 Sayılı HMK'nın 114/1-c ve 115/2 maddeleri uyarınca davanın dava şartı yokluğu nedeniyle usulden reddine karar vermek gerekmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.Dava, kaçak tahakkuk bedelinin tahsiline yönelik yapılan takibe karşı menfi tespit istemine ilişkindir.Davalı tarafça davacı hakkında ikili anlaşma olmadan kaçak elektrik kullanımından kaçak tespit tutanağı tutulmuş ise de, celbedilen kayıtlardan davacının söz konusu yer için abonelik kaydının bulunduğu tespit edilmiştir.Dava tarihi itibari ile yürürlükte olan 6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 3. maddesine göre;
@@ -187,6 +219,8 @@ Taraflar arasında abonelik sözleşmesi bulunduğu, aboneliğin mesken aboneli�
 Söz konusu hukuki işlemin 6502 sayılı kanun kapsamında kaldığının kabulü için taraflardan birinin "tüketici" olması gerekir.Davacı abone olup kaçak tutanağı davacının abone olduğu görülen meskenine ilişkin düzenlenmiştir.Bu durumda davacının meskeninde düzenlenen kaçak tutanağı nedeniyle davacı tüketici sayılacaktır.Somut olay değerlendirildiğinde; davacının tüketici olduğu gözetilerek ,uyuşmazlığın 6502 sayılı yasa kapsamında kaldığı, davada Tüketici Mahkemesinin görevli olduğu kabul edilmelidir. (aynı abonelik bakımından taraflar arasında görülen davada İSTANBUL BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ ESAS NO: 2024/3413 -KARAR NO: 2025/1050)
 
 ## İstanbul BAM 37. HD 2025/1484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146167700)
 
 K A R A R İstanbul Anadolu 1. Asliye Hukuk Mahkemesince, "...Somut uyuşmazlıkta UYAP üzerinden yapılan sorgulamada kaza tarihinde davacının maliki olduğu aracın davalı ... nezdinde sigortalı olduğu, dolayısıyla istemin taraflar arasındaki sigorta sözleşmesinden kaynaklandığı yani istemin Türk Ticaret Kanunun'da düzenlenmiş olan sigorta hukukuna dayandığı..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 10. Asliye Ticaret Mahkemesi ise, "... 04/04/2021 tarihinde davacı ...'in maliki, dava dışı ...'in sürücü, davalının da sigortacısı olduğu ... plakalı aracın karıştığı trafik kazası dolayısıyla davalının dava dışı kişilere tazminat ödediği, bu ödeme sonrası araç malikine karşı alacak iddiasında bulunduğu, davacının da iş bu davada borçlu olmadığının tespiti için dava açtığı, Yargıtay'ın yerleşik içtihatlarına göre sigorta şirketinin halefiyete dayanan rücu istemlerinin sigorta poliçesi kapsamında olmadığı, davacı araç maliki ile davalı ... arasında herhangi bir sigorta ilişkisinin de bulunmadığı bu nedenle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 6502 sayılı Kanunun 2. maddesinde, kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır. Kanunun “Tanımlar” başlıklı 3/1-(k) maddesinde de, tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi; Tüketici işlemi ise mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmelerde dahil olmak üzere her türlü sözleşme ve hukuki işlem şeklinde tanımlanmıştır. Dava, davalı ... şirketinin, zarar gören üçüncü kişiye ödediği tazminatı, taraflar arasında münakid bulunan zorunlu mali mesuliyet sigorta sözleşmesine istinaden, olay yeri terk sebebine dayalı olarak davacı sigortalıdan rücuen tahsili talebiyle başlatmış olduğu takibe yönelik menfi tespit istemine ilişkindir. Bu durumda, taraflar arasındaki sigorta sözleşmesinin tüketici sözlemesi olup olmamasına göre görevli mahkeme tayin edilecektir.
@@ -210,10 +244,14 @@ Menfi tespit ve istirdat talep edilen dosyada takip dayanağı belgeler bulunmad
 
 ## İstanbul BAM 37. HD 2025/659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124167000)
+
 K A R A R Dava, araç kiralama sözleşmesinden kaynaklı menfi tespit talebine ilişkindir. Tüketici Mahkemesince, uyuşmazlığın araç kiralama sözleşmesinden kaynaklandığı gerekçisiyle görevsizlik kararı verilmiştir. Sulh Hukuk Mahkemesince, uyuşmazlığın kambiyo senedinden kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir. Asliye Ticaret Mahkemesince, uyuşmazlığın araç kiralama sözleşmesinden kaynaklandığı davanın Sulh Hukuk Mahkemesinde görülmesi gerektiği gerekçesiyle grevsizlik kararı verilmiştir. 6100 sayılı HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevlidir.Kambiyo senedinden kaynaklanan davalarda göreve ilişkin değerlendirme yapılırken senedin düzenlenmesine esas temel hukuki ilişki ve tarafların sıfatına da bakılması gerekmektedir.
 Somut olayda, davacı davalı ile aralarındaki araç kira sözleşmesi kapsamında düzenlenen kambiyo senedinden kaynaklı olarak menfi tespit talebin de bulunmuş olup; uyuşmazlığın taraflar arasında temel ilişki olan araç kiralama sözleşmesinden kaynaklanmış olmasına göre davanın Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.(Yargıtay 3. Hukuk Dairesi esas no : 2017/7932 karar no: 2018/9212; İST BAM 35 HD dosya no: 2023/1334 karar no: 2023/1565; İST BAM 55 HD dosya no: 2024/4380 karar no: 2024/2525)
 
 ## İstanbul BAM 16. HD 2025/421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127577200)
 
 İLK DERECE MAHKEMESİNİN KARARI: İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 08/10/2024 tarihli 2024/262 E. - 2024/726 K. sayılı kararıyla; "...
 
@@ -226,6 +264,8 @@ Bu doğrultuda; ilk derece mahkemesinin, hangi mahkemenin görevli olacağı yö
 HÜKÜM: Gerekçesi ayrıntılı kararla açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜNE,-Davacı vekilinin istinaf başvurusunun esasa dair istinaf talepleri incelenmeksizin HMK'nin 353/1-a-3. Maddesi uyarınca İSTANBUL ANADOLU 11. ASLİYE TİCARET MAHKEMESİ'nin 08/10/2024 tarihli, 2024/262 Esas 2024/726 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127930800)
 
 K A R A R:Görülmekte olan dava; ZMM Sigorta poliçesi kapsamında 3.kişilerin zararlarının giderilmesini müteakip, kaza sonrası olay yerini terk hukuki sebebine bağlı olarak, ödenen tazminatın rücuen tahsili için başlatılan icra takibinde borçlu olmadığının tespiti istemine ilişkindir.
 İlk derece mahkemesince; davaya bakma hususunda görevli mahkemenin Tüketici Mahkemesi olduğu gerekçesiyle,a-Uyuşmazlığın niteliğine göre dava tarihi nazara alınarak davanın Tüketici Mahkemesinde açılması gerektiği Mahkememizin görevsiz olduğu anlaşılmakla HMK 114/1 c ve 115/2 maddesi gereğince dava şartı yokluğu nedeniyle davanın usulden reddine,b-Karar kesinleştiğinde ve kesinleşme tarihinden itibaren iki hafta içerisinde talep edilmesi halinde dosyanın görevli istanbul nöbetçi tüketici mahkemesine gönderilmesine karar verilmiş, davacı vekili tarafından; kararın usul ve yasaya aykırı olduğu, görevsizlik kararı veren mahkemenin davaya bakma hususunda görevli olduğu, kararın kaldırılması gerektiği belirtilerek, istinaf yasa yoluna başvurulmuştur.Dosya kapsamından; davacı ile davalı arasında ZMMS sözleşmesinin bulunduğu, davalı sigortacı tarafından, davacıya ait sigortalı aracın karıştığı kaza neticesinde zarar görenlerin zararlarının giderilmesini müteakip, olay yerini terk hukuki sebebine dayalı olarak ZMMS sözleşmesinin tarafı davacı aleyhine ödediği tazminatın rücuen tahsili için ... sayılı dosyası kapsamında icra takibi başlattığı, davacı tarafından açılan iş bu dava kapsamında;

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2008/9012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887194000)
+
 Davacı vekili, davalının müvekkili aleyhine 17.11.2005 tarihli çeke dayalı olarak icra takibi yaptığını, takibin kesinleşmesinden sonra haciz sırasında yapılan 06.01.2006 tarihli protokolle davalıya araç verildiğini ve davalının da takipten vazgeçtiğini, aracın davalıya teslim edilmesine rağmen davalının çeki iade etmediğini ileri sürerek müvekkilinin takip dosyasından dolayı davalıya borçlu olmadığına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının teslim ettiği aracın hasarlı olması nedeniyle dava dışı kişiye 17.000.00 YTL’ye satıldığını, bu miktarın toplam alacaktan düşüldükten sonra 6.943.00 YTL üzerinden takip yapıldığını beyan ederek davanın reddini savunmuştur.
@@ -35,6 +37,8 @@ Mahkemece aracın davalıya 24.400.00 YTL’ye satıldığı, aracın ayıplı o
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/3303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835830200)
 
 Davacı, kardeşi olan davalının kendisi hakkında 180.000 DM borçlu olduğunu iddiası ile icra takibi yaptığını, davalıdan sadece 100.000 DM borç aldığını ve bu nedenle verdiği senedi de ödeyerek geri aldığını öne sürerek, icra dosyasına borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -52,6 +56,8 @@ SONUÇ:Birinci ve ikinci bentlerde açıklanan nedenlerle temyiz edilen kararın
 
 ## Yargıtay 17. HD 2008/2807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869030500)
+
 Davacılar vekili, davalı kuruma ait direğe hasar verildiği iddiasıyla, araç maliki ve sürücüsü olarak müvekkilleri aleyhine, 1.175.71 YTL tazminatın ferileriyle birlikte tahsili için davalı tarafça başlatılan ilamsız icra takibinin itiraz edilmediğinden kesinleştiğini, ancak müvekkili ...’in hasar veren araçla ilgisi olmadığı gibi Ramazan’ın da kazada kusuru bulunmadığını belirterek, borçlu bulunmadıklarının tespitine, %40 tazminata karar verilmesinin talep etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -65,6 +71,8 @@ Mahkemece, davacı ... araç maliki yada sürücüsü olmadığından takip nede
 SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile, hüküm fıkrasının 1 nolu bendinin 2. paragrafındaki “İhtilaflı alacağın %40’ı oranında tazminatın davalıdan alınıp davacı ...’e verilmesine,” tümcesinin hükümden çıkarılmasına ve hükmün bu şekilde düzeltilerek ONANMASINA …
 
 ## Yargıtay 19. HD 2008/1205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887028500)
 
 Davacı vekili, davalının müvekkiline ait aracı kullandığı sırada kaza yaparak araçta hasara neden olduğunu, davalının araç tamir oluncaya kadar kendi aracını davacıya bıraktığını, davacının 17.11.2000 tarihinde hasarlı trafik kazası yaptığını, kazanın diğer tarafının kasko sigortacısının açtığı dava sonucunda davalıya hacze gelindiğini, bu sırada davalının istediği teminat senedinin verildiğini, daha sonra kazada kasko sigortalı olan araç sürücüsünün % 100 kusurlu olduğu kabul edilerek davanın reddedildiğini, teminat senedinin iade edilmesi gerekirken takibe konulduğunu, müvekkilinin bu senetten dolayı borcu bulunmadığını ileri sürerek borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -80,6 +88,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalının diğer tem
 
 ## Yargıtay 13. HD 2007/13923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840071900)
+
 Davacı, davalıya ait taşınmazı 1.11.2000 başlangıç tarihli ve aylık 2500 dolar bedeli kira sözleşmesi ile kiraladığını, akabinde 2002 yılı Ocak ayından itibaren aylık kiranın 2000 dolar olarak ödenmesi hususunda şifaen anlaştıklarını, ancak davalıların 2003 Ocak ila 2005 Ekim ayları kira farkı olarak aylık 500 dolar üzerinden ve Kasım 2005 ayı kirası olarak da 2500 dolar üzerinden icra takibi yaptıklarını, davalıların 5.11.2001 tarihinde imzaladıkları belgeye dayanarak aylık kiraları 2000 USD üzerinden ödediklerini davalıların ihtirazi kayıt koymaksızın bu kira bedellerini aldıklarını aralarında zımni sözleşme oluştuğunu, davalılara borçlu olmadığının tespitine karar verilmesini istemiş, yargılama sırasında icra takibine konu edilen borcu ödediğinden istirdat davasına dönüşen davasının kabul edilmesini talep etmiştir.
 
 Davalılar, davacının iddia ettiği gibi bir anlaşma olmadığını, sadece 1.1.2002 ila 1.1.2003 tarihleri arası geçerli olmak üzere aylık kiranın 2000 USD olarak ödenmesini kararlaştırdıklarını, diğer yıllar için aylık kiranın kira sözleşmesinde kararlaştırıldığı gibi 2500 USD olduğunu savunarak davanın reddini dilemişlerdir.
@@ -93,6 +103,8 @@ Menfi tespit davasında, dava borçlu lehine hükme bağlandığında borçluyu 
 SONUÇ:1. bentte yazılı nedenlerle davalıların sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle temyiz olunan kararın “Hüküm” başlıklı kısmının 2. bendinde yazılı “Yapılan takibe açılan menfi tespit davası olup, dava sırasında istirdat davasına dönüşmesine İİK. 72-5-6 cümle gereğince alacağın likit olup, haksız ve kötüniyetle takip sonucunda takdiren takiple istenen miktarın %40 tutarı olan 15.510.40 YTL icra inkar tazminatının davalıdan tahsiline “sözlerinin karardan çıkartılmasına yerine “koşulları oluşmayan inkar tazminatı talebinin reddine” sözlerinin yazılmasına bu şekilde hükmün düzeltilerek ONANMASINA …
 
 ## Yargıtay 13. HD 2007/12530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840714100)
 
 Davacı, davalı şirketten taksitle satın aldığı bilgisayar için 100,00 TYL ile 10 dolar peşinat ödediğini, satış bedelinin 1.380,00 YTL olduğunu, taksitleri ödeyemediğini, sözleşmenin geçersiz olup davalının başlattığı icra takibinde asıl alacağı fazla göstererek işlemiş faiz de talep ettiğini iddia ederek asıl alacak yönünden 471,00 YTL borçlu olmadığının tespiti ile faizin de yasal faiz olarak belirlenmesine ve %40 tazminata hükmedilmesini istemiştir.
 
@@ -110,6 +122,8 @@ SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davalının diğer temyiz
 
 ## Yargıtay 19. HD 2007/11064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890809800)
+
 Davacı vekili, davalının müvekkili aleyhine icra takibi yaptığını ve takibin kesinleştiğini, takibe konu borcun müvekkilinin başkanı olduğu tasfiye halinde olan ... ... Yapı Kooperatifi’ne ait olduğunu iddia ederek müvekkilinin borçlu olmadığının tespiti ile davalı aleyhine tazminata hükmolunmasını talep ve dava etmiştir.
 
 Davalı vekili cevabında, müvekkili kurum ile davacı arasında yapılan abonelik sözleşmesiyle davacının abone olduğunu, takipten bizzat haberdar olmasına rağmen davacının süresi içerisinde borca itiraz etmediğini, İcra Müdürlüğü’ne verdiği dilekçesinde borcu kabul ettiğini savunarak davanın reddini istemiştir.
@@ -123,6 +137,8 @@ Mahkemece toplanan delillerden takibe konu borcun abonesinin ... Yapı Kooperati
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/3909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889016900)
 
 Davalı ... vekili, müvekkilinin iyiniyetli 3.kişi olduğunu, başlatılan icra takibine davalı Ahmet’in ödemelerde bulunduğunu belirterek davanın reddi gerektiğini savunmuştur.
 
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz eden davalının
 
 ## Yargıtay 19. HD 2007/3544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889921400)
+
 Davacı vekili, müvekkilinin davalıdan mal aldığını, bakiye borcunu icra takibi sırasında ödediği halde, işyerinde haciz yapıldığını ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine, % 40 tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin davacıya karşı İstanbul 11 İcra Müdürlüğü’nün 2006/5043 sayılı dosyasında icra takibi yaptığını, daha sonra aynı icra dairesinin 2006/5406 sayılı dosyasında takip yapıldığını, bu nedenle her iki takibin 2006/5043 sayılı dosyada birleştirildiğini, mükerrer takip yapıldığının anlaşılması üzerine 2006/5406 sayılı takipteki alacaktan feragat edildiğini, 2006/5043 sayılı dosyada müvekkilinin bakiye alacağının bulunduğunu beyan ederek davanın reddini savunmuştur.
@@ -151,6 +169,8 @@ Bu durumda davalının feragat edilen icra dosyası yönünden takipte haksız v
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/15458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843312800)
 
 Davacı , davalı avukatın ücreti vekalet alacağı için takip yaptığını ,takipte istemeyi unuttuğu faiz alacağı için ayrı bir icra takibi başlattığını sonradan faiz istenemeyeceğini bildirerek borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -166,6 +186,8 @@ SONUÇ : Yukarıda 1.bentte açıklanan nedenle davacının sair temyiz itirazla
 
 ## Yargıtay 13. HD 2006/15278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844825300)
+
 Davacı, davalı tarafça hakkında her hangi bir belgeye dayanılmadan ,15.3.1999 tarihli Sözlü karz Akti’ne dayanarak icra takibi başlatıldığını, davalı alacaklının alacağını ispatlaması gerektiğini ileri sürerek, icra takibi nedeniyle borçlu olmadığının tespiti ile %40 tazminata karar verilmesini istemiştir.
 
 Davalı,davanın reddini dilemiştir.
@@ -180,7 +202,9 @@ SONUÇ: 1.bentte açıklanan nedenlerle davalının tüm temyiz itirazlarının 
 
 ## Yargıtay 13. HD 2006/14825 K.
 
-Davacı vasisi, vasisi bulunduğu davacı ... ... ...'nin 93 yaşında ve temyiz kudretine haiz olmadığını, davalılardan ... 'un ... ...'a karşı 300.000.000.000 TL alacağın tahsili amacıyla takip başlattığını ... ...'ın dava dışı torununun, ... ...'ı kandırarak notere götürdüğünü ve dava dışı Avukat ... 'ı vekil olarak tayin ettirdiğini, Avukatın icraya gidip borcu kabul ettiğini, daha sonra da icra dosyası alacaklısı ... Kurtuluş'un alacağını diğer davalı ... ...'a muvazalı olarak temlik ettiğini ileri sürerek borçsuzluğun tespitine %40 tazminatın tahsiline karar verilmesini istemiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844954200)
+
+Davacı vasisi, vasisi bulunduğu davacı ... ... ...'nin 93 yaşında ve temyiz kudretine haiz olmadığını, davalılardan ... 'un ... ...'a karşı 300.000.000.000 TL alacağın tahsili amacıyla takip başlattığını ... ...'ın dava dışı torununun, ... ...'ı kandırarak notere götürdüğünü ve dava dışı Avukat ... 'ı vekil olarak tayin ettirdiğini, Avukatın icraya gidip borcu kabul ettiğini, daha sonra da icra dosyası alacaklısı ...'un alacağını diğer davalı ... ...'a muvazalı olarak temlik ettiğini ileri sürerek borçsuzluğun tespitine %40 tazminatın tahsiline karar verilmesini istemiştir.
 
 …
 
@@ -190,9 +214,11 @@ Mahkemece, davanın reddine karar verilmiş, davacının temyizi üzerine dairem
 
 İİK 72/5 maddesi hükmü gereğince, menfi tespit davası borçlu lehine hükme bağlanırsa, borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğunun anlaşılması durumunda talep üzerine borçlunun dava sebebiyle uğradığı zaranın alacaklıdan tahsiline karar verilir. Somut olayda davalılardan ... ... diğer davalının davacı ve arkadaşlarına karşı 17.8.2000 tarihli takip alacağını 25.4.2001 tarihli temlikname ile temlik ... kişidir ve bu davalının kötü niyetli olduğu da ispat edilememiştir. Hal böyle olunca davalılardan ... ...'ın da kötü niyet tazminatından sorumlu tutulmuş olması, usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK 438/7 maddesi hükmü gereğidir.
 
-SONUÇ : Yukarıda birinci bentte belirtilen nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan kararın hüküm fıkrasının (2) numaralı bendinin sonundaki (%40 cezai şart uygulamasına) sözlerinin hükümden çıkarılmasına yerine (%40 tezminatın davalılardan ... Kurtuluştan alınarak davacılara verilmesine) sözlerinin yazılmasına hükmün düzeltilmiş bu şekliyle ONANMASINA …
+SONUÇ : Yukarıda birinci bentte belirtilen nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan kararın hüküm fıkrasının (2) numaralı bendinin sonundaki (%40 cezai şart uygulamasına) sözlerinin hükümden çıkarılmasına yerine (%40 tezminatın davalılardan ... alınarak davacılara verilmesine) sözlerinin yazılmasına hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2006/12883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842170900)
 
 Davacı, davalının kendisi aleyhine bonoya dayalı takip yaptığını, bonoda yapılan tahrifat nedeniyle kambiyo senedi olma vasfını kaybettiğini ve ayrıca zamanaşımınada uğradığını, senet borcunu para ve otomobil vererek ödediğini ileri sürerek bonodan dolayı borçlu olmadığının tespitini istemiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2026/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208033600)
+
 İcra ve İflas Kanunu'nun 58/1. maddesine göre takip talebi icra dairesine yazılı veya sözlü olarak ya da elektronik ortamda yapılabilir. Aynı maddenin üçüncü fıkrasına göre alacak belgeye dayanmakta ise belgenin aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş, borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine verilmesi zorunludur. İİK'nın 60/1. maddesine göre icra müdürü takip talebinin bu Kanun'da öngörülen şartları içerdiğine karar verirse ödeme emri düzenler ve aynı Kanun'un 61. maddesine göre ödeme emrini borçluya tebliğ eder. Takip belgeye dayanıyorsa, belgenin tasdikli bir örneği ödeme emrine bağlanır. Dayanak belgenin takip talebine eklenmemesi veya ödeme emri ekinde borçluya tebliğ edilmemesi hâlinde borçlu bu nedenle ödeme emrinin iptalini şikâyet yoluyla icra mahkemesinden isteyebilir.
 
 …
@@ -28,6 +30,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Borçlu vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2025/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157507200)
 
 İlk Derece Mahkemesince verilen kararın davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -45,6 +49,8 @@ Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; davacı alacaklı
 
 ## Yargıtay HGK 2023/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919962300)
+
 Somut olayda, takip dosyası incelendiğinde; Panama Denizcilik Otoritesi (Panama Ship Registry/Autoridad Marítima de Panamá) siciline kayıtlı 7222528 IMO numaralı ...
 Cement 1 adlı geminin sicil kaydının Panama Başkonsolosluğu’ndan istendiği, ancak Başkonsolosluk tarafından sicil kaydının gönderilmesi yerine sicil kaydındaki bilgilerin takip dosyasına bildirildiği, diğer bir deyişle sicil kaydının dosyada bulunması gerekirken sadece sicil kaydındaki bilgilerin bildiriminin yapıldığı, bu hali ile geminin sicil kaydının takip dosyasına sunulduğunun kabul edilemeyeceği, sicil kaydını denetlemenin mümkün olmadığı; öte yandan satış ilanının gemi sicilini tutmakla yükümlü olan makama gönderilmesi gerekirken, \[EPOSTA] adresine e-posta yolu ile iletildiği, ancak bu e-posta adresinin Panama Denizcilik Otoritesi’nin e-posta adresi olmadığı, Panama Başkonsolosluğu’nun e-posta adresi olduğu, bu hali ile satış ilanının Panama Denizcilik Otoritesi’ne ulaşıp ulaşmadığının denetlenemediği; yine satış ilanının geminin sicile kayıtlı malikine gönderilmesi gerekirken, \[EPOSTA] ve \[EPOSTA] e-posta adreslerine gönderildiği, ancak bu e-posta adreslerinin geminin sicile kayıtlı malikine ait olduğuna ilişkin takip dosyasına herhangi bir belge sunulmadığı, satış ilanının gemi malikine ulaşıp ulaşmadığının denetlenemediği görülmüştür.
 Ayrıca satış ilanının yurt dışında dünya çapında dağıtımı yapılan denizcilikle ilgili günlük bir gazetede yayınlanması gerekirken, TradeWinds adlı gazetede ilanın yapıldığı, ancak bahsi geçen gazetenin günlük değil haftalık basıldığı (Prof. Dr. Kerim Atamer, Deniz Ticareti Hukuku, Cilt:IV, Deniz İcra Hukuku, 2019, s. 356; ayrıca bkz: https://www.tradewindsnews.com/editions, https://tr.linkedin.com/company/tradewinds), bu hali ile ilanının TTK’nun 1385. maddesine uygun yapılmadığı anlaşılmıştır.
@@ -55,6 +61,8 @@ Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919402900)
+
 Somut olayda; her ne kadar şikayete konu takip ilamsız takip ise de; alacaklı vekilince takibe dayanak olarak Karaman 1. Asliye Hukuk Mahkemesi’nin 2016/403 E. - 2017/268 K. sayılı ilamının gösterildiği ve bu ilam takip talebine eklenerek takibe geçildiği, anılan ilamda borçlunun vekilleri bulunduğu ve şikayete konu ödeme emrinin bu vekillerden birine tebliğ edildiği görüldüğünden, ödeme emrinin vekile tebliğinde usul ve yasaya aykırı bir yön bulunmamaktadır.
 
 …
@@ -62,6 +70,8 @@ Somut olayda; her ne kadar şikayete konu takip ilamsız takip ise de; alacaklı
 Şikâyet konusu olan Karaman İcra Müdürlüğünün 2018/11049 Esas sayılı dosyasında ise, S.S. Kazımkarabekir Sulama Kooperatifi vekili tarafından borçlu Medaş Meram Elektrik Dağıtım A.Ş. aleyhine 31.12.2018 tarihinde ilâmlı icra takibi değil, genel haciz yolu ile ilâmsız icra takibi başlatılmıştır. Takip talebinde “Karaman 1. İcra Müdürlüğünün 2012/5112 Esas sayılı takibine itirazımız üzerine Karaman 1. Asliye Hukuk Mahkemesinin 2014/38 Esas, 2014/256 Karar sayılı ilâmıyla itirazın iptaline dair verilen kararın ibrazı ile haricen tahsil edilen 454.465 …
 
 ## Yargıtay HGK 2022/1768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863332000)
 
 Davacı vekili dava dilekçesinde; müvekkili aleyhine ... İcra Müdürlüğünün 2013/27089 E. sayılı dosyası ile icra takibi başlatıldığını, müvekkili tarafından borç ödenip davalı alacaklı vekilinden ibraname alınmasına rağmen icra takibinin yenilenerek haciz talep edildiğini ileri sürerek söz konusu icra takibinden dolayı müvekkilinin borçlu olmadığının tespiti ile kötü niyetle yapılan icra takibi sebebiyle davalı aleyhine alacağın %20’sinden aşağı olmamak üzere kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -79,6 +89,8 @@ Karar düzeltme talebine konu olan Yargıtay Hukuk Genel Kurulunun 07.06.2022 ta
 
 ## Yargıtay HGK 2022/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780386800)
+
 Davacı vekili dava dilekçesinde; müvekkili şirkete olan borçlarını ödememesi üzerine davalı borçlu aleyhine Serik 2.
 
 …
@@ -95,6 +107,8 @@ Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde; eldeki da
 
 ## Yargıtay HGK 2021/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709935000)
+
 Somut olayda icra dosyasının incelenmesinde; alacaklı vekilinin takip talebinde borçlunun ...Basın Yayın Dağıtım ve Paz. San. ve Tic. Ltd. Şti., vergi kimlik numarasının 5650046678, adresinin .... İzmit/...gösterildiği, takip talebine uygun düzenlenen örnek (7) nolu ödeme emrinde borçlunun ...Basın Yayın Dağıtım ve Paz. San. ve Tic. Ltd. Şti. olduğu, ödeme emri tebliğinin takipte borçlu gösterilen şirket adına çıkarıldığı ve 02.10.2014 tarihinde takip talebinde gösterilen adresinde tebliğ edildiği, 08.10.2014 tarihli yetkiye ve borca itiraz dilekçesinin başlık ve sonuç kısmında ...Gelişim Dayanıklı Tüketim Malları Basın Yayın Elektronik Kağıtçılık Reklam Gıda ve İnşaat Sanayi ve Ticaret A.Ş. ünvanının yazılı olduğu ve itiraz dilekçesine ekli vekâletnamenin de itiraz dilekçesinde adı geçen şirket tarafından verildiği, itiraz üzerine icra dairesince 04.11.2014 tarihinde takibin durdurulmasına karar verildiği anlaşılmaktadır.
 
 …
@@ -102,6 +116,8 @@ Somut olayda icra dosyasının incelenmesinde; alacaklı vekilinin takip talebin
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2020/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579553800)
 
 Davacı vekili 23.03.2012 tarihli dava dilekçesinde; alacağını temlik aldıkları dava dışı Denizbank A.Ş. ile dava dışı Pizaş Pamukkale El Sanatı İşleri Tic. A.Ş. arasında genel kredi sözleşmesi akdedildiğini, davalı-borçlu ...’ın da işbu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, dava dışı şirketin kredi borcunu ödememesi üzerine kredi borcunun Denizli 4.
 
@@ -119,13 +135,17 @@ Direnme kararının temyizi üzerine Genel Kurul çoğunluk görüşü özel dai
 
 ## Yargıtay HGK 2019/946 K.
 
-Yerel Mahkemece; satış ilanının borçluya 17.06.2014 tarihinde "...eşi Ali Aytüre imzasına..." meşruhatı ile tebliğ edildiği, borçlu dışındaki ilgililere ilişkin tebligatların borçlu tarafından ihalenin feshi nedeni olarak ileri sürülemeyeceği, şikâyet dilekçesinde yer alan diğer hususların satış ilanının tebliğinden itibaren (7) günlük yasal şikâyet süresi içerisinde icra mahkemesinde ileri sürülmediğinden fesih sebebi olarak dinlenemeyeceği, ihalenin feshini gerektirir usul ve yasaya aykırı bir durum bulunmadığı gerekçesiyle ihalenin feshi talebinin reddine, esasa girilmediğinden borçlu aleyhine ceza (para cezası) takdirine yer olmadığına karar verilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554340700)
+
+Yerel Mahkemece; satış ilanının borçluya 17.06.2014 tarihinde "...eşi ... imzasına..." meşruhatı ile tebliğ edildiği, borçlu dışındaki ilgililere ilişkin tebligatların borçlu tarafından ihalenin feshi nedeni olarak ileri sürülemeyeceği, şikâyet dilekçesinde yer alan diğer hususların satış ilanının tebliğinden itibaren (7) günlük yasal şikâyet süresi içerisinde icra mahkemesinde ileri sürülmediğinden fesih sebebi olarak dinlenemeyeceği, ihalenin feshini gerektirir usul ve yasaya aykırı bir durum bulunmadığı gerekçesiyle ihalenin feshi talebinin reddine, esasa girilmediğinden borçlu aleyhine ceza (para cezası) takdirine yer olmadığına karar verilmiştir.
 
 …
 
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında, icra hukuk mahkemesinin "kıymet takdirine itirazın kabulüne" ilişkin karar örneğinin borçlu-şikâyet eden tarafından takip dosyasına sunulduğu, anılan dava dosyasında şikâyetçi vekili olarak adı geçen avukatın 6100 sayılı HMK'nın vekâletnamenin ibrazını düzenleyen 76. maddesi, vekâletnamesiz dava açılması ve işlem yapılmasını düzenleyen 77. maddesi ve dava şartlarını düzenleyen 114/1-f maddeleri uyarınca usulünce düzenlenmiş vekâletnamesini icra takip dosyasına ibraz etmediği, icra takip dosyasında herhangi bir işlem yapmadığı, icra hukuk mahkemesindeki dava ve icra takibinin ayrı ayrı işler olduğu, icra takip dosyasına vekâletname ibraz edilmediğine göre borçlunun icra takibinde vekille temsil edildiğinin kabulüne olanak bulunmadığı gerekçesiyle direnme kararının onanması gerektiği görüşü ileri sürülmüş ise de, bu görüş Kurul çoğunluğu tarafından benimsenmemiştir.
 
 ## Yargıtay HGK 2019/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520399300)
 
 Bu genel açıklamalar ışığında somut olay değerlendirildiğinde; alacaklının takip talebinde dayanak belgeleri 22.10.2012 tarih 732200 sıra nolu, 22.10.2012 tarih 732201 sıra nolu 18.11.2012 732211 sıra nolu faturalardan kaynaklı alacak (sözleşme ve cari hesap) alacağı) olarak gösterdiği, örnek 7 nolu ödeme emrinin tebliği üzerine borçlunun yasal süresinde icra takip dosyasına verdiği itiraz dilekçesinde "... Müvekkil icra dosyasında alacaklı gözüken Enerji Galvaniz Endüstriyel İmalat San. Tic. A.Ş. ile 02.09.2012 tarihli sözleşme imzalamış ve bu sözleşmeye istinaden teslim almış olduğu malzemelere karşılık olarak borcun tamamını ödemiştir.
 Yapılan ödemelere ilişkin dekont ve çek fotokopileri dilekçe ekinde ibraz edilmiştir..." şeklinde beyanda bulunarak borcun aslına ve tüm ferilerine itiraz ettiği, alacaklının duran takibin devamını sağlamak amacıyla itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, başvuru dilekçesine takibe dayanak faturaların dayanağını oluşturan "teklif ve sipariş verme formu" (bu sözleşme içeriğinde 70.19.09 TYİ yazılıdır) ile kendisine ait muavin defterini eklediği, borçlunun ödeme iddiasını ispatlayabilmek için banka dekontları sunduğu görülmektedir.
@@ -136,6 +156,8 @@ Yukarıda yapılan açıklamalardan anlaşılacağı üzere takip talebinde gös
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen ve Özel Dairenin bozma kararının beşinci paragrafındaki "celbi sağlanarak" ibaresinin çıkartılarak yerine "değerlendirilerek" sözcüğünün yazılması suretiyle hükmün bu değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2018/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402701900)
 
 Davalı vekili, müvekkilinin kooperatif üyeliğinden istifa ettiğini noter ihtarnamesi ile davacıya tebliğ ettirdiğini, zaten müvekkilinin aidat borçlarına karşılık birçok ödemelerde de bulunduğunu, borcunun kalmadığını savunarak, davanın reddi ile davacının %20 oranında haksız takip tazminatına karar verilmesini talep etmiştir.
 
@@ -155,6 +177,8 @@ Hal böyle olunca, noter kanalıyla gönderilen istifa ile ortaklıktan çıkma 
 
 ## Yargıtay HGK 2011/749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17156500)
+
 Davalı vekili, taraflar arasında 5410 kg bakır satımına ilişkin anlaşmaya varılmasına rağmen davacı 4200 kg.mal teslimi yaptığını, ancak faturanın 5410 kg üzerinden düzenlendiğini, malların cumartesi günü akşam saat 18:00 civarında müvekkiline teslim edildiği için o esnada şirkette sadece muhasebe elemanı olduğu için malların tartılmadan teslim alındığını, pazartesi günü yapılan kontrol sonunda 1210 kg eksik mal teslim edildiğinin anlaşıldığını, aynı gün şirketin kapı camında küçük bir kırık tespit edilip durumun karakola bildirildiği, ancak yapılan kontrol sonucunda herhangi bir şeyin çalınmadığının anlaşıldığını, bunu fırsat bilen davacının da eksikliğin hırsızlıktan kaynaklandığını iddia ettiğini, müvekkilinin davacıdan aldığı tüm malların bedelini banka havalesi ile ödediğini öne sürerek davanın reddi ile tazminata karar verilmesini savunmuştur.
 
 Mahkemece yapılan yargılama sonunda; taraflar arasında mal satımı nedeni ile ticari ilişki olduğu, davacı tarafından düzenlenen 67.647.16.-TL'lık faturanın davalı defterlerine işlendiği, buna karşılık davalı şirketin 56.986.05.-TL ödemede bulunduğu, mal teslimine ilişkin irsaliyede davalı elemanın imzasının bulunduğu, davalının mal tesliminden iki gün sonra işyerinde hırsızlık olduğundan bahisle jandarma karakoluna müracaat ettiği ve 10.12.2004 tarihli ihtarnamesi ile de davacıdan eksik mal teslim edildiği nedeni ile 1210 kg yeni malın teslimini talep ettiği, sevk irsaliyesi ve faturaların davalı defterlerine kaydedilmesi nedeni ile davalının eksik mal teslim edildiği yönündeki savunmasının kabulünün olmadığı gerekçesi ile davacının feragat ettiği 36.858.15.-TL nedeni ile davanın reddine bakiye miktar üzerinden davanın kısmen kabulü ile davacı yararına %40 tazminata karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -169,6 +193,8 @@ Tüm bu nedenlerle, yerel mahkemenin direnme kararı yerinde olduğundan onanmas
 
 ## Yargıtay HGK 2011/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76983200)
+
 İcra Mahkemesince, “takip dosyasında kat ihtarnamesi takip dosyasına sunulmadığı gibi takip talebinde buna dayanıldığı hususunda da beyan bulunulmadığı, bu durumda alacaklı İİK nun 68. maddesine dayanamayacağından, görev itibariyle icra mahkemesinden itirazın kaldırılmasını talep edemeyeceği” gerekçesiyle “itirazın kaldırılması talebinin reddine” dair verilen karar, Özel Daire’ce yukarıda yazılı nedenle bozulmuştur.
 
 …
@@ -176,6 +202,8 @@ Tüm bu nedenlerle, yerel mahkemenin direnme kararı yerinde olduğundan onanmas
 S O N U Ç : İstekli/alacaklı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı H.U.M.K nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76736100)
 
 İcra İflas Kanununun 167. maddesi, kambiyo senetlerine ilişkin takip usullerini düzenle-miş ve müteakip maddelerinde de haciz yolu ile yapılan takipte alacaklının borca veya imzaya itiraz edebileceğini öngörmüştür. Bu düzenlemelerden de anlaşılacağı gibi takibe itiraz haciz yolu ile takip aşamasında borçluya tanınmış bir savunma aracıdır. Borçlu, imzaya itiraz etmekle haczedilen malın satışını durdurma imkanını elde etmektedir (İİK.Madde 170/1.). İmzaya itira-zın, bir dava olmadığı, talepten ibaret bulunduğu, bir kısım uygulayıcılar tarafından ileri sürül-mekte ise de bunun, bir takip hukukuna ilişkin bir dava olduğunda kuşku yoktur. Zira, alacaklı-nın istemi üzerine İcra Müdürlüğünce yürütülen kambiyo senedine dayanan haciz yolu ile takip sırasında İİK’nun 168. maddesine göre borçluya gönderilen ödeme emrinin tebliği tarihinden itibaren beş gün içerisinde İcra Mahkemesine onun tarafından verilen bir dilekçe ile imzaya itiraz edilmiş olunur. Bu dilekçenin mahkemenin esas defterine kaydedilmesi,harcının alınması, kalem işlemlerinin yürütülmesi, duruşmanın icrası gibi işlemler genel mahkemelerde açılan davalarda yapılanlardan farksızdır.
 O halde, imzaya itirazın bir dava olarak kabul edilmemesi, bir takip hu-kuku muamelesi gibi değerlendirilmesi de mümkün değildir. Unutmamak gerekir ki her dava, mutlaka bir talebi içerir. Bununla birlikte, İcra Mahkemelerinin, sınırlı yetkili birer mahkeme ol-duklarında, kural olarak verdikleri kararların, maddi anlamda kesin hüküm teşkil etmediğinde kuşku yoktur.
@@ -211,6 +239,8 @@ Bu açıklamalar ışığında somut olay incelendiğinde; takip talebinde alaca
 
 ## Yargıtay 12. HD 2026/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205106800)
+
 Somut olayda, her ne kadar Bölge Adliye Mahkemesi’nce “alacaklı tarafından takip talebine eklenmeyen ... . Noterliği'nin ... yevmiye nolu ihtarnameleri ile ... . Noterliği'nin 20/04/2023 tarih ve ... yevmiye nolu ihtarnamelerinin itirazın kaldırılması davasında ileri sürülemeyeceği” şeklinde değerlendirmede bulunulmuş ise de, itirazın kaldırılmasına dayanak olan ihtarnamenin, borçlu tarafından alacaklıya gönderilen, ... . Noterliğinin 05/06/2023 tarih ve ... yevmiye nolu ihtarnamesi olduğu, anılan ihtarnamenin, takibe dayanak Büyükçekmece 4. Asliye Hukuk Mahkemesi’nin 04/07/2023 tarih ve 2023/48 D.İş 2023/49 K. sayılı ihtiyati haciz kararından önce düzenlendiği ve karar içeriğinde anılan ihtarnameden bahsedildiği, ihtarname içeriğinin incelenmesinde; borçlu tarafından açıkça kayıtsız şartsız borç ikrarında bulunulduğu ve bahsi geçen ikrarın, ihtiyati haciz kararında bahsedilen ve takipte talep edilen asıl alacağa ilişkin olduğu anlaşılmıştır.
 
 …
@@ -220,6 +250,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile, yukarıda yazılı ne
 …
 
 ## Yargıtay 3. HD 2025/6186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207214800)
 
 Davacı vekili; müvekkilinin .... vatandaşı olup 2017 yılından itibaren .... ilinde ikamet ettiğini, 2022 yılında konut satın almayı amaçladığını, davalılar ile 02.12.2022 tarihinde daire satış sözleşmesi imzalayarak ..... İlçesi, .... Mahallesi, 154 41... parselde bulunan daireyi 137.000 ABD Doları kaşılığında taksitle ödeme yaparak satın aldığını, taşınmazın müvekkiline teslim edilmediğini, müvekkilinin dava tarihine kadar toplam 119.557 ABD Doları ödediğini, ancak tapunun devredilmediğini, geçersiz olan sözleşmeden dolayı müvekkilinin sözleşmeden caymak istediğini ve ödediği tutarın iadesini ihtarnameyle davalılardan talep ettiğini, ödeme yapılmaması üzerine davalılar hakkında icra takibi başlattığını, davalıların haksız itirazı üzerine takibin durduğunu ileri sürerek; itirazın iptaline ve müvekkili lehine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

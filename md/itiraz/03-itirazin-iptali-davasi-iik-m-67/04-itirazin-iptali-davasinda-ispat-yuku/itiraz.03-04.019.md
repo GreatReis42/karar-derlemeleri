@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746435300)
+
 Dava, sigortacı davacının ZMSS poliçesi nedeniyle 3'üncü kişiye yaptığı ödemenin, sigortalıdan rücuen tahsiline yönelik itirazın iptali istemine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ Bu itibarla davacıya sigortalı ... plakalı aracın işleteni davalının, yar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2022/162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734913300)
 
 İLK DERECE MAHKEMESİNİN KARARI: Mahkemece; davacı ile davalı arasında ticari ilişkinin bulunduğu, ticari defter ve kayıtlarda görüldüğü üzere davacının tahsilat için çalışanı ... görevlendirdiği, dava konusu ödemelerinde ibraz edilen belgeler itibariyle davacının görevlendirdiği ...'a yapıldığı anlaşıldığından, alınan bilirkişi raporları ile birlikte değerlendirildiğinde davacının davasını ispat edemediği gerekçesi ile davacının davasının reddine karar verilmiştir.
 
@@ -48,6 +52,8 @@ görülmemiştir.
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2021/3385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709429000)
 
 Hukuk Dairesinin E. 2004/3416,K. 2005/778,T. 4.2.200 kararındada benzer nitelikli itirazın iptali davasında davanın sadece aradaki temel ilişki açısından değil sebepsiz zenginleşme hükümlerine dayalı olarakta değerlendirilip sonuçlandırılması kararı verildiğini, çekin kambiyo senedi olup asıl borç ilişkisinden mücerret başlı başına ispat gücü olan bir kıymetli evraktır olduğunu, çekin keşide edilmesiyle kural olarak asıl borç ilişkisinden bağımsız yeni bir alacak hakkı oluştuğunu, mücerret alacak hukuki bir sebebi olmadığı yada hukuki sebebin ortadan katlığı hallerde dahi geçerliliğini koruduğunu ileri sürmüştür. Araç tamir bedeli için verilen çeklerin ödenmediği iddiasıyla başlatılan ilamsız takibe vaki itirazın iptali istemine ilişkindir. Dava, süresinde bankaya ibraz edilmeyen çeke dayalı keşideci yönünden sebepsiz zenginleşme, ve temel ilişkiden doğan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptaline ilişkindir. Dosya kapsamından, davaya konu çeklerin keşidecinin davalı olduğu, hamiline yazılı olduğu, çek arkasında ...'ın cirosu yoluyla ...'a, diğer çekin ise ... A.Ş.'ye geçtiği anlaşılmaktadır. İstanbul 27.
 Asliye Ticaret Mahkemesinin 11.12.2013 Tarih 2013 / 85 E- 2013 / 224 sayılı kararıyla " Dava konusu çeklerin zayii olmadığı, müdahil elinde bulunduğu için dava konusu çeklere ilişkin istirdat davası açması konusunda davacı vekiline süre verildiği, davacı vekili tarafından da süre içerisinde tedbir talepli istirdat davası açıldığı" gerekçesiyle konusuz kalan dava hakkında bir karar verilmesine yer olmadığına karar verildiği görülmektedir. İstanbul4. Asliye Ticaret Mahkemesinin 02.12.2104 tarih ve 2014/1136 E-2014/400 K sayılı kararıyla davacı ... tarafından davalı ... aleyhine açılan çek istirdatına ilişkin olduğu, mahkemece davacının hangi hukuki sebeple çeklere hamil olduğunu kanıtlayamadığı gerekçesiyle davanın reddine karar verildiği görülmektedir. Süresinde bankaya ibraz edilmeyen çekle ilgili kambiyo hukukundan kaynaklanan haklar yitirilir ve taraflar arasında temel ilişki varsa alacaklı bu çeke yazılı delil başlangıcı olarak dayanabilir ve alacağını her türlü delille kanıtlayabilir.
@@ -80,6 +86,8 @@ Taraf vekillerinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1.
 
 ## Gaziantep BAM 11. HD 2021/1623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693457400)
+
 Davacı Vekili: müvekkilinin otomasyon, akaryakıt pompaları ve teçhizatları ile bunların montajını ve servis hizmetlerini sağlayan bir şirket olduğunu, bunlara ilişkin davalı tarafa bir takım satış yapıp hizmet sağladığını, faturanın davalıya gönderildiğini, faturaya itiraz edilmediğinden fatura içeriğinin kesinleştiğini, borç ödenmediğinden ...4.İcra Müdürlüğü'nün... Esas sayılı dosyası ile icra takibi başlattıklarını, davalının icra takibine haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir.
 
 Davalı vekili: davanın yetkisiz mahkemede açıldığını, müvekkilinin böyle bir borcunun bulunmadığını, davacı tarafın dayandığı faturalarla ilgili malların teslim edildiğinin ispat yükünün davacıya ait olduğunu, o yıllarda ticari faaliyetin bulunduğunu ancak tüm borçların ödendiğini, bunlara ilişkin çek, senet ve havale bilgilerinin bulunduğunu, müvekkili temerrüde düşürülmediğinden faize itiraz ettiklerini, davacının alacağının ve ferilerinin zamanaşımına uğradığını, davacının takipte dayanmadığı cari hesap ekstresine davada dayanamayacağını savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -100,6 +108,8 @@ Bu nedenle davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkem
 
 ## Kayseri BAM 6. HD 2021/1535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680498300)
+
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE VERMİŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Mahkememizin 2019/875 esas sayılı dosyasıyla alakalı müvekkilinin davalıya herhangi bir borcunun bulunmadığını, konuyla alakalı muavin defter ve kayıtlarının bilahare sunulacağını savunarak davanın reddine, yargılama giderleri ve vekalet ücretinin davacıya yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -116,6 +126,8 @@ Kayseri 1.Asliye Ticaret Mahkemesi 'nin 03/06/2021 tarih ve 2019/875 Esas 2021/5
 
 ## İstanbul BAM 44. HD 2021/1461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707327500)
+
 Esas sayılı dosyasının incelemesinde; davacı /alacaklı tarafından 14/10/2016 tarihinde davalı/borçlu aleyhine 15/06/2016 tarihli 1.739,32 TL ve 08/06/2016 tarihli 18.172,00 TL tutarındaki faturalara dayanılarak toplam 19.911,32 TL'nın tahsili için ilamsız takip başlatıldığı, ödeme emrinin 22/10/2016 tarihinde tebliği üzerine, borçlunun 7 günlük süresi içinde kalan 26/10/2016 tarihinde "takip dayanağı fatura borcunun muaccel olmadığı, takip alacaklısına böyle bir borcunun bulunmadığı"ndan bahisle, borca ve ferilerine itiraz ettiği, 10/11/2016 tarihinde açılan davanın 1 yıllık hak düşürücü süre içinde kaldığı tespit edilmiştir. Mahkemece alınan bilirkişi raporunda; tarafların 2015 ve 2016 yılı defterlerinin sahibi lehine delil niteliğinin bulunduğu, defter ve kayıtların birbirini doğruladığı, her iki tarafın defter ve kayıtlarına göre; davacının takip tarihi itibariyle davalıdan 19.912,93 TL alacağının olduğu, ticari ilişki içinde davalının sadece 1 adet fatura bedelini fatura tarihinden 6 ay sonrasına ait vadeli çek ile ödediği, diğer davacı faturasının 3 ay sonra havale yolu ile ödendiği tespit edilmiştir.
 Davalı takip dosyasına verdiği dilekçe ile borca itiraz etmiş ise de, cevap ve istinaf dilekçesinde borcun varlığına ve miktarına itiraz etmediği gibi, birbirini teyit eden ve sahibi lehine delil niteliği taşıyan tarafların ticari defterleri ile davacının takip tarihi itibariyle davalıdan 19.912,93 TL alacağının olduğu sübuta ermiştir. HMK 190. maddesi uyarınca ispat yükü, kanunda aksine düzenleme olmadığı taktirde iddia edilen vakıaya bağlanan hukuki sonuçtan yarar sağlayan tarafa aittir. Satım akdi ve itirazın iptali davaları için ispat yükü yönünden kanunda özel düzenleme mevcut değildir. Davalı taraf, davacı ile arasında süregelen ticari ilişkide ödemenin 6 aylık vadeli çekler ile yapılması konusunda teamül olduğunu, dava ve takip konusu fatura bedelinin vadeli çek ile ödenmesi için mutabakat sağlandığını iddia ettiğinden, iddiasını kanıtlamakla yükümlüdür.
 
@@ -124,6 +136,8 @@ Davalı takip dosyasına verdiği dilekçe ile borca itiraz etmiş ise de, cevap
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 3. Asliye Ticaret Mahkemesi'nin 26/12/2017 tarih ve 2016/991 E., 2017/1117 K. Sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704970200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu doğrultusunda, tarafların cari hesapları arasındaki farklılığın takibe konu edilen faturalardan kaynaklandığı, anlaşmazlık konusu olan faturalara ilişkin imzalı olan sevk irsaliyelerinin isticvap davetiyesi ile davalı tarafa tebliğ edildiği, davalı tarafın duruşmaya katılmadığı, bu hali ile imzalı sevk irsaliyeleri bakımından fatura alacağının ispat edildiği, sevk irsaliyesinde imza bulunmayan faturalar bakımından (5.611,90TL bedelli, 112,75 TL bedelli, 2.748,08 TL bedelli) bakımından ise davacı tarafın yemin delili bulunmadığı, bu hali ile davanın imzasız ve BA formunda da yer almayan 3 adet fatura toplamından geriye kalan (18.161,51 TL - 8472,73 TL) 9.689,04 TL asıl alacak bakımından talebin kabul edildiği gerekçesiyle davanın kısmen kabulüne, davalının itirazının 9.689,04 TL asıl alacak, 2.948,83 TL işlemiş faiz üzerinden devamına, asıl alacağa takip tarihinden itibaren avans faizi işletilmesine, fazlaya ilişkin taleplerin reddine ve davacı yararına %20'si oranında icra inkar tazminatına karar verilmiştir.
 
@@ -136,6 +150,8 @@ bakımından ise davanın reddine karar verilmesinde isabetsizlik olmadığı gi
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Taraflar vekillerinin istinaf başvurularının HMK'nın 353/(1)b-1 maddesi uyarınca, ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695338300)
 
 Hukuk dairesinin ve diğer dairelerinin yerleşik içtihatları gereği öncelikle faturayı düzenleyen somut olayımızdaki alacaklının, taraflar arasındaki ticari ilişkiyi ispat etmesi ondan sonra da, düzenlediği faturayı davalı borçluya tebliğ ettiğini ispatlaması gerektiği, davacı alacaklının taraf defterleri ve davalının da kabulu ile taraflar arasındaki ticari ilişkiyi ispatladığı, ancak davaya konu iki adet faturayı tebliğ ettiğini ispatlayamadığı, davalın dava konusu faturalardan 10/04/2008 vadeli faturayı defterlerine kayıt ettiği, ancak takip konusu 01/05/2008 Tarihli 91.996,98 TL'lik faturayı defterlerine kayıt etmediği, davalı taraf defterine kayıt ettiği faturadan dolayı sorumlu olduğu ve bunu ödediğini ispatlaması gerektiği, her ne kadar taraf defterleri tarafların lehlerine delil niteliğine sahip olmasa da, aleyhlerine delil sayılacağı ve taraf defterlerine göre davalının defterlerine kayıt ettiği 49.730,92 TL lik faturanın davalı tarafça ödendiğinin anlaşıldığı zira takip tarihi olan 07/07/2008 Tarihi itibariyle, davalının defterlerine göre, davalının 4.721,16 TL borçlu olduğu dava tarihi olan 28/09/2012 Tarihi itibariyle ise 255,13 TL alacaklı olduğu, davacı defterlerine
 göre ise, takip tarihine göre davalıdan 97.943,47 TL alacaklı olduğu , dava tarihi itibariyle davalıdan 92.966,98 TL alacaklı olduğu, dolayısıyla takip tarihi ile dava tarihi arasında her iki taraf karşılaştırıldığında, davalı tarafından, davalının defterlerinde takip tarihi itibariyle gözüken 4.721,16 TL lik borcunda ödendiğinin davacı defterleriyle de teyit edildiği, sonuç olarak taraf defterleri arasındaki dava tarihi itibariyle oluşan toplam 93.222,11 TL lik farkın 91.966,98 TL lik kısmının ispat yükü üzerinde bulunan davacı tarafından davalıya tebliğ edildiği ispatlanamayan, davalınında defterlerinde kayıtlı olmayan 10/05/2008 tarihli 507151 nolu davaya konu satış faturasından kaynaklandığı, davalı bu faturayı defterlerine kayıt etmediğine ve bu faturaya konu hizmetin verildiğini de inkar ettiğine göre, davacının bu faturayı davalıya tebliğ ettiğini ispat etmesi gerektiği ancak ispatlayamadığı anlaşıldığından, bu faturadan kaynaklanan alacağını talep edemeyeceği zira usulune göre tutulmayan bu nedenle lehine delil niteliği bulunmayan davacı defterlerinin ispat için yeterli olmadığı, davacının ispatlayamadığı 10/05/2008 tarihli faturadan kaynaklanan alacak çıkarıldıktan sonra,

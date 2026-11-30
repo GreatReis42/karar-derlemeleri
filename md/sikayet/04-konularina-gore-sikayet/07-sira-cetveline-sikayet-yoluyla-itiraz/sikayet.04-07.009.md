@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2016/3093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232851900)
+
 Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; ilk kesin haczin şikayetçi...tarihinde yapıldığı, diğer alacaklı ... bu hacze iştirak edildiği, İİK'nın 100. madde koşullarını taşıdığı, hacze iştirakin yasal olduğu, ...ait üç takip dosyası ile... ait bir takip dosyası arasında güncel dosya borçlarının çıkarılarak dört dosya arasında garameten paylaştırılması gerektiği gerekçesiyle, sıra cetvelinin iptaline karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; ilk
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin temyiz itirazlarının kabulü ile hükmün, şikayet olunan yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2016/2972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218323800)
 
 Somut olayda, her ne kadar icra müdürlüğünce, aracın satış bedelinin, dosyadaki rüçhanlı alacak ve satış masraflarını karşılamadığından ve dosyada artan satış bedeli bulunmadığından derece kararı yapılmasına yer olmadığına karar verilmiş ise de; şikayetçi, kendi alacağının öncelikli olduğunu ve araç üzerindeki rehnin kalktığını ileri sürdüğüne göre, bu iddianın yapılacak sıra cetveli sonucunda tartışılması mümkün olup, icra müdürlüğünce sıra cetveli yapılmak suretiyle şikayetçiye, itirazlarını ileri sürme imkanı verilmesi gerekir.
 
@@ -44,6 +48,8 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme karar
 
 ## Yargıtay 23. HD 2016/2844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247359700)
+
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; itiraza konu 20.12.2012 tarihli sıra cetvelinin şikayetçiye aynı tarihte tebliğ edildiği, 19.01.2014 tarihinde şikayette bulunulduğu, sıra cetvel suretinin tebliğinden itibaren yedi gün içinde şikayette bulunulması gerektiği, 22.04.2013 tarihinde herhangi bir sıra cetvelinin düzenlenmediği, ancak 30.04.2013 tarihinde sıra cetveli düzenlenmeden satıştan elde edilen paranın alacaklıya ödenmesine karar verildiği, alacaklının zaten şikayetçiden önce sırası bulunduğundan ve ilk yapılan ve kesinleşen sıra cetveli çerçevesinde sıra cetveli düzenlenmeden satış bedelinin ödenmesinin maslahata uygun bulunduğu, alacaklının ilk sıra cetvelindeki sırasındaki alacağın henüz sona ermediği ve satıştan başkaca da para artmadığı gerekçesiyle, 20.12.2012 tarihli sıra cetvelinin iptali yönündeki talebinin süre aşımı sebebiyle reddine, 30.04.2013 tarihli satış bedelinin ödenmesi kararının iptali yönündeki talebinin HMK'nın 114/1-h maddesi gereğince hukuki menfaat yokluğundan reddine karar verilmiştir.
 
 …
@@ -56,6 +62,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayetçi vekili
 
 ## Yargıtay 23. HD 2016/2748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237634300)
+
 Aynı sıra cetveline yönelik farklı şikayetler hakkında ayrı ayrı hüküm kurulması, kararların infazında da şüphe ve tereddütlere neden olarak uyuşmazlıkların uzun süre devam etmesi ihtimali doğurabilir. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 14.02.1992 tarih ve .... sayılı kararında, bir yargı çevresinde aynı düzeyde bulunan birden fazla mahkemenin, davaların birleştirilmesi açısından aynı mahkeme sayılacağı belirtilmiştir.
 
 Bu durumda, mahkemece, aynı sıra cetveline karşı, aynı yer sayılan mahkemelerde açılmış başka şikayetler olup olmadığı araştırılıp, varsa HMK'nın 166/4. maddesi uyarınca birbiriyle bağlantılı olduğunun kabulü ile önce esas kaydı yapılan dosya üzerinde 166/1. maddesi uyarınca işbu dosyanın birleştirilmesi, önce yapılan şikayetin bu şikayet olduğunun tespiti halinde diğer dosyaların bu dosya ile birleşmesinin beklenmesi, mahkemelerince birleştirme kararı verilmemesi halinde şikayetlerin sonuçlarının beklenmesi, aynı yer sayılmayan mahkemelerde açılmış başka şikayetler olması halinde ise, yine o şikayetlerin de sonuçlarının beklenmesi gerektiği gözetilmelidir.
@@ -65,6 +73,8 @@ Bu durumda, mahkemece, aynı sıra cetveline karşı, aynı yer sayılan mahkeme
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen BOZULMASINA …
 
 ## Yargıtay 12. HD 2016/2692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223591700)
 
 Alacaklı şirket tarafından borçlu .... aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile yapılan takipte, borçlunun taşınmazı üzerine 13/04/2012 tarihinde haciz konulmasından sonra taşınmazın .... adına kayıtlı iken üzerindeki haciz ile birlikte 01/10/2012 tarihinde 3. kişi ....'a satıldığı, satın alan 3. kişi ....'ın, şikayetçi ....'ya olan prim borçları nedeniyle taşınmaza 27/11/2013 tarihinde .... tarafından haciz konulduğu, taşınmazın şikayete konu olan takip dosyasından talimat yolu ile satışının yapıldığı, paranın takip dosyasına gönderildiği, şikayetçi ....'nın icra müdürlüğüne başvurusunda kamu alacağı bulunduğundan 6183 Sayılı Kanun'un 21. maddesi gereğince sıra cetveli yapılarak paranın garameten paylaştırılması talebi üzerine, icra müdürlüğünce; 3. kişinin brcundan dolayı konulan haczin dosya alacağına etki etmeyeceğine ve sıra cetveli yapılmasına yer olmadığına karar verildiği, ....'nın sair taleplerinin ve icra müdürlüğünün söz konusu kararına yönelik şikayetinin mahkemece reddedildiği görülmektedir.
 
@@ -76,11 +86,15 @@ SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının y
 
 ## Yargıtay 23. HD 2016/2648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237522600)
+
 Bu durumda mahkemece .... sayılı dosya yönünden, şikayetçi alacaklının sıra cetvelinin 1. sırasında yer aldığı, alacağının tamamının ödenmesine karar verildiği, kendisinden daha alt sırada bulunan şikayet olunanın sırasına itiraz etmekte hukuki yararının bulunmadığı gerekçesiyle, birleşen dosyada şikayetin HMK'nın 114/1-h ve 115/2. maddeleri uyarınca usulden reddine karar verilmesi gerekirken, yazılı gerekçelerle hüküm kurulması doğru olmamış ise de, karar sonucu itibariyle doğru olduğundan gerekçesi değiştirilerek ve hüküm fıkrasında yapılan yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK'nın 438/7. maddesi uyarınca aşağıda yazılı olduğu şekilde düzeltilerek onanması gerekmiştir.
 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl dosyada şikayetçi vekilinin tüm, birleşen dosyada şikayetçi vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, birleşen dosyada şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün gerekçesinin birleşen dosya yönünden değiştirilerek ve "HÜKÜM" fıkrasının 1. bendi çıkarılarak, yerine 1. bent olarak "Asıl dosyada şikayetin reddine, birleşen dosyada şikayetin HMK'nın 114/1-h ve 115/2 maddeleri uyarınca usulden reddine " ibarelerinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2016/2642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237552600)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; müflisin şikayetçi banka nezdinde hesaplarının bulunduğu, iflasın açılması ile söz konusu bankaya yazı yazılarak müflise ait hak ve alacakların gönderilmesinin talep edildiği, banka tarafından hesaplardaki mevcutların 28.11.2013 tarihinde iflas müdürlüğüne gönderildiği, sıra cetveli düzenlenmesine ilişkin işlemin bundan sonra yerine getirildiği, iflas dosyasının incelenmesinde iflasın 28.09.2013 tarihinde gazetede ilan edildiği, 30.09.2013 tarihinde ise ticaret sicil gazetesinde ilan edildiği, bankanın ise mevcutlarını 28.11.2013 tarihinde iflas müdürlüğüne gönderdiği, oysa İİK'nın 219/4. madde kapsamında iflasın ilanından itibaren 1 aylık süre içerisinde müflisin mallarını her ne sıfatta olursa olsun ellerinde bulunduranların o mallar üzerindeki hakları saklı kalmak suretiyle daire emrine tevdii etmeleri gerektiği, aksi halde rüçhan haklarından mahrum kalacakları hususunun düzenleme konusu edildiği, somut olayda ilan tarihleri olan 28.09.2013 ve 30.09.2013 tarihinden itibaren 1 aylık süre içerisinde söz konusu yasal yükümlülüğünün yerine getirilmediği, bu kapsamda davacının rüçhan hakkını yitirmiş olduğu gerekçesiyle,
 şikayetin reddine karar verilmiştir.
@@ -95,6 +109,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2016/2304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237529200)
+
 Mahkemece iddia ve tüm dosya kapsamına göre; İİK'nın 138. maddesi uyarınca icra dairesinin asıl alacak, faiz ve takip giderleri hesaplanarak paylaştırma yapması gerekirken bu hususlara riayet etmediği gerekçesiyle, şikayetin kabulüne karar verilmiştir.
 
 …
@@ -104,6 +120,8 @@ Talep sıra cetveline yönelik şikayet olduğundan İİK'nın 18/3 fıkrası ge
 SONUÇ: Yukarıda açıklanan nedenlerle şikayet olunan .... vekilinin temyiz itirazlarının kabulü ile hükmün şikayet olunan ..... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237604200)
 
 Mahkemece, iddia, savunma, deliller ve tüm dosya kapsamına göre; .... esas sayılı dosyasında sıra cetveli düzenlenmeden önce .....
 
@@ -116,6 +134,8 @@ Mahkemece, iddia, savunma, deliller ve tüm dosya kapsamına göre; .... esas sa
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün, şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232069000)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; 1. Müdürlüğü'nün 2012/14262 E. sayılı dosyasında şikayet olunan alacaklı İnş.
 
@@ -131,6 +151,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçiler vekilinin temyiz itiraz
 
 ## Yargıtay 23. HD 2016/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247485500)
+
 Bu durumda mahkemenin, şikayetçi bankanın ipotekli taşınmazı satın alırken alacaklı ve borçlu sıfatının birleştiği (818 sayılı BK. madde 116) ve taşınırlar üzerindeki ipoteğin kendiliğinden ortadan kalktığı, satışı yapılan taşınırların eklentiği niteliğinde olmadığı yönündeki gerekçesinde isabet bulunmamaktadır. 818 sayılı BK'nın 116. maddesinde, taşınmaz rehni istisna olarak sayılmıştır.
 
 Öte yandan, 03.09.2003 tarihinde, ipoteğin kapsamı içinde kaldığı anlaşılan bir kısım taşınırların satıldığı, sıra cetvelinin kesinleştiği, bu taşınırların bedelinin de dahil olduğu satış bedeli ile ilgili pay cetveli düzenlendiği, bir başka anlatımla bu taşınırların ekonomik bir değeri olduğu anlaşılmış olup, mahkemenin ipoteğin kapsamında bulunan taşınırların fiilen işe yarayacak durumda olmadıkları ya da mevcut bulunmadıkları gerekçesi, varsayıma dayalı ve dosya kapsamına uygun düşmemektedir. Bedelli paylaşıma konu taşınırların ipotek kapsamında olup olmadığının üzerinde durulması gerektiği bozma ilamında da belirtilmiş olup, bu taşınırların halen mevcut olup olmaması önemli olmayıp, satış tarihi itibariyle sayı, nitelik ve özellikleri ile değerinin belirlenebilir olması yeterlidir. Nitekim, bozma ilamında da şikayetçi eden banka vekilince paylaşıma konu satış bedelinin ipotek kapsamında bulunan ve eklenti niteliğinde olan taşınırların satışından elde edilmesi nedeniyle öncelikle ipotek hakkına sahip olan müvekkili bankaya ödenmesi gerektiğinin iddia edildiği, bu iddiaya ilişkin olarak ....
@@ -142,9 +164,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlar
 
 ## Yargıtay 23. HD 2016/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231310200)
+
 5311 sayılı Kanun ile İİK'na eklenen geçici 7. madde uyarınca uygulanmasına devam edilen aynı Kanun'un 363. maddesine göre, sıraya dair şikayetin red veya kabulüne dair kararlar, sırası şikayet edilen alacak tutarının anılan temyiz sınırını geçmemesi halinde, temyiz kabiliyetinden yoksundur. Somut olayda, şikayetçi vekili, MTV dahil edilmeden tanzim edilen sıra cetvelinin usul ve yasaya aykırı olduğunu ileri sürmüş olup, mahkemece şikayet kabul edilmekle şikayetçiye 2.782,50 TL alacağı için öncelikli pay ayrılması gerektiği belirlenmiş ve sıra cetvelinin iptaline karar verilmiştir. Buna göre şikayet olunan aleyhine yaratılan niza ve sonucunda verilen karar ile şikayet olunana ayrılan paydaki eksilme şikayetçinin alacak miktarı olan 2.782,50 TL olup, uyuşmazlık konusu bu miktar 5.440,00 TL'yi geçmediğinden, 30.09.2014 tarihli karar kesin niteliktedir.
 
 ## Yargıtay 23. HD 2016/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236895500)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; tarihsiz, icra dosya numarası belirtilmemiş, adi nitelikteki temlik sözleşmesiyle alacağın geçerli bir şekilde temlik edildiğinin ve rehin hakkının da temlik alana geçtiğinin kabulünün mümkün olmadığı, şikayetçinin rehinli alacağı geçerli bir şekilde temlik aldığını ispatlayamadığı ve sıra cetvelinin iptalini isteyebilecek kişilerden olmadığı gerekçesiyle, şikayetin aktif husumet yokluğu sebebiyle reddine karar verilmiştir.
 
@@ -154,6 +180,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; tarihsiz, icra dosya n
 Bu düşüncemi yine aynı kanundaki itirazın iptali için madde 67'deki, iflas davası için madde 156'daki bir yıllık hak düşürücü süre düzenlemeleri de desteklenmektedir. Bu yapılır ise hem icra takip hukukunun sıkı şekil kurallarına tabi olması korunmuş hem de hukuki işlem güvenliği gözetilmiş olur.
 
 ## Yargıtay 23. HD 2016/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237089100)
 
 Mahkemece, iddia, bilirkişi raporu ve dosya kapsamına göre, şikayet olunanın alacaklarına ilişkin Vergi mahkemesinde görülen dosyanın derdest olduğu, şikayet olunanın alacağının sıra cetvelinde sırası belirlenmeden nizalı alacak olarak kayıt edilmesi gerektiği gerkçesiyle, kabul edilmesine karar verilmiştir.
 
@@ -169,6 +197,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunan ve
 
 ## Yargıtay 23. HD 2016/316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236862800)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre; Yargıtay 12. Hukuk Dairesi'nin 19.02.2014 tarih ve 2014/1598 E., 4440 K. sayılı kararı uyarınca İcra Müdürlüğü'nce mahkemenin kararının uygulanmasının zorunlu olduğu, buna göre konulan ihtiyati tedbir miktarının dosyada tutulmasının ve kalan satış bedelinin paylaştırılmasının usule ve yasaya uygun olduğu, ayrıca, icra mahkemesince tedbir kararının içeriğinin yorumlanmasına imkân bulunmadığı gerekçesiyle, şikayetin ve şikayet olunanın müdahillik talebinin reddine karar verilmiştir.
 
 …
@@ -179,6 +209,8 @@ Sıra cetveli bedeli paylaşıma konu mal üzerinde, İİK'nın 138. madde hükm
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, şikayet olunan vekilinin tüm temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile kararın, şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162264300)
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; motorlu taşıtlar vergisinin rüçhanlı alacak olmadığı gerekçesiyle, şikayetin reddine karar verilmiştir.
 
@@ -192,6 +224,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMAS
 
 ## Yargıtay 23. HD 2016/216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236906600)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, borçluya ait araç üzerine 11.02.2013 tarihinde rehin sözleşmesine dayalı olarak haciz uygulanmış olduğu, aynı araç üzerinde ... alacağının bulunduğu, ... tarafından 03.04.2012 tarihinde haciz konulduğu, ... Vergi Dairesi'nin alacağı için ise 11.02.2013 tarihinde haczin konulmuş olduğu, sıra cetvelinde birinci sıradaki alacaklının ..., ikinci sıradakinin rehin alacağı olduğu, üçüncü sırada ...
 
 …
@@ -203,6 +237,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nın 366. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 23. HD 2016/136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236843500)
 
 Mahkemece, asıl, birleşen 2009/301 E. ve birleşen 2009/302 E. sayılı dosyalardaki şikayetlerin reddine, birleşen 2009/316 E. sayılı dosyada şikayetçi ...'nın şikayeti alacağın esasına ve sıraya ilişkin olduğundan, bu dosya yönünden mahkemenin görevsizliğine dair verilen karar, asıl ve birleşen dosyalarda şikayetçiler vekilllerinin temyiz istemi üzerine, Dairemizin 22.02.2013 tarih 2012/6868 E. ve 2013/1013 K. sayılı ilamıyla, birleşen 2009/316 E. sayılı dosyada şikâyetçi ...
 Başkanlığı’nın itirazı paylaştırmanın sabit bir orana göre yapıldığı ve alacak tutarlarının garame hesabında dikkate alınmadığı noktasında olup, bu itiraz alacağın esas veya miktarına değil, icra müdürünün icra hukuku kurallarını hatalı uyguladığı iddiasına dayalı olduğundan, bu iddianın İcra Mahkemesi'nce incelenip sonuçlandırılması, diğer dosyalardaki şikâyetçilerin temyiz itirazları yönünden; şikayetçilerin, alacaklarının işçi alacağı olduğunu ve imtiyazlarının gözetilmediğini ileri sürmekle birlikte, sıra cetvelinde ilk yedi sırada bulunan dosyalardan konulan hacizlerin de düştüğünü ileri sürdükleri, işçi alacaklarına ilişkin imtiyazlar bakımından mahkemenin tesbiti doğru ise de şikayet olunanların hacizlerinin düştüğüne ilişkin itirazlar hakkında değerlendirme yapılmamış olmasının eksik inceleme niteliğinde olduğu, bu durumda İcra Mahkemesi'nce şikayet olunanların hacizlerinin ayakta olup olmadığına bakılarak varılacak uygun sonuca göre bir karar verilmesi, gerektiği belirtilerek, asıl ve birleşen dosyalarda şikayetçiler yararına bozulmuştur.
@@ -217,6 +253,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl dosya ile birleşen 2009/301 E. 
 
 ## Yargıtay 12. HD 2015/32522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176091400)
+
 Bu durumda, ihale konusu aracın kaydında idarenin haczi ile şikayetçinin rehninin bulunduğu ve şikayetçinin, rehin alacağı olduğunu iddia ettiği görüldüğünden, şikayetçinin alacağının rüçhanlı olup olmadığı ve öne sürdüğü diğer hususlar, sıra cetveli yapıldıktan sonra itiraz halinde tartışılacak bir husus olup, bu aşamada İdare sıra cetveli düzenlemekten imtina edemez. Bir başka anlatımla alacaklıların itirazlarını ileri sürebilmesi için öncelikle sıra cetveli yapılması gerekmektedir.
 
 O halde, mahkemece, birden fazla alacaklının bulunması ve ihale bedelinin alacağı karşılamaması nedeniyle, İdarece İİK'nun 140. maddesi gereğince sıra cetveli yapılmasının emredilmesine karar verilmesi ile yetinilmesi gerekirken, infazda tereddüt oluşturacak şekilde hüküm kurulması isabetsizdir.
@@ -224,6 +262,8 @@ O halde, mahkemece, birden fazla alacaklının bulunması ve ihale bedelinin ala
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/16669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177722900)
 
 Somut olayda, borçlunun il özel idaresinden alacakları üzerine haciz konulduğu, henüz icra müdürlüğünce düzenlenen bir sıra cetveli olmadığı halde, şikayetçi haciz alacaklısının Asliye Hukuk Mahkemesinde sıra cetveline itiraz davası açtığı, ... Asliye Hukuk Mahkemesi'nin 11.12.2014 tarihli 2014/504– 715 E.K. sayılı kararı ile İİK.nun 140. maddesi uyarınca icra dairesi tarafından düzenlenmiş sıra cetveli veya derece kararı bulunmadığı gerekçesiyle dava şartı yokluğundan usulden reddine karar verildiği, İcra müdürlüğünce düzenlenen 21/10/2014 tarihli sıra cetvelinin ise şikayetçi 3. kişi vekiline 27/10/2014 tarihinde tebliğ edildiği halde, bu sıra cetveline bir itiraz bulunmadığı anlaşılmıştır.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2011/9096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756756500)
+
 Davacı, dava dışı ... ile davalı banka arasında imzalanan kredi kartı üyelik ve kredi kartı sözleşmesine müteselsil kefil olduğunu, ödenmeyen kredi kartı borçları nedeniyle davalı banka tarafından hakkında icra takibi başlatıldığını, sözleşmede kefalet miktarının belirtilmediğini, bu nedenle kefalet sözleşmesinin geçerli olmadığını ileri sürerek, icra takibi nedeniyle borçlu olmadığının tespitine, takibin iptaline ve %40 kötüniyet tazminatının tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ Borçlu tarafından açılan menfi tespit davasında İİK.nun 72.maddesi uyarı
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle temyiz edilen kararın "Hüküm" başlıklı bölümünün (2). bendinde yazılı “Davalının davacı hakkında başlatmış olduğu takibin haksız ve kötüniyetli olduğu kabul olunduğundan icra takibine konulan 3.918,36 TL asıl alacak miktarının % 40 olan 1.567,34-TL kötüniyet tazminatının davalıdan alınarak davacıya verilmesine” cümlesinin karardan çıkartılarak yerine “Davalı aleyhine kötüniyet tazminatı hükmedilmesine yer olmadığına” sözlerinin yazılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 23. HD 2011/2025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559497500)
 
 Davacı vekili, müvekkilinin dava dışı ...'ın davalı kooperatiften aldığı kredi sözleşmesinde kefil olarak gösterilmiş olduğunu, ancak müvekkilinin böyle bir sözleşmeden haberi olmadığı gibi sözleşme altındaki imzanın da müvekkiline ait bulunmadığını, durumdan ancak hakkında icra takibi yapılıp maaşından kesinti yapılması üzerine haberdar olduğunu, yapılan kesintilerin haksız olduğunu ileri sürerek, borçlu olmadığının tespiti ile ödediği bedellerin istirdadına karar verilmesini talep ve dava etmiştir.
 
@@ -50,6 +54,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2011/1529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810203800)
+
 Davalı ...Şirket vekili, çekin davalı ...'ya ne şekilde intikal ettiğini bilmediklerini, bu çeki ... Gıda'dan iyiniyetli hamil olarak aldıklarını savunarak davanın reddini istemiştir.
 
 …
@@ -63,6 +69,8 @@ Mahkemece, dava konusu çekteki imzanın davacı şirket temsilcisine ait olmad�
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...Et ve Süt Tic. San. A.Ş. vekilinin sair temyiz itirazının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davalı ...Et ve Süt Tic. San. A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808512800)
 
 Davacı vekili, davalının müvekkili hakkında icra takibi başlattığını, kesinleşen takibe dayanak 17.03.2003 tanzim, 01.07.2004 vade tarihli senedin borç miktarının 1.500.-TL olmasına rağmen kötüniyetli olarak tahrifat yapıldığını, rakamla yazılı kısmının 26.500.-TL olarak değiştirilerek takibe konulduğunu ileri sürerek takibe konu senedin 1.500.-TL bedelli olduğunun tespitine ve %40 oranında kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -78,6 +86,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle davalı vekilin öteki temyi
 
 ## Yargıtay 13. HD 2010/16346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776038500)
+
 Davacılar, davacılardan ...’ın eşi, diğer davacının da annesi olan dava dışı....adına olmak üzere, davalıdan ikinci el Opel Combo marka aracı satın aldıklarını, araç bedeli alınacak kredi ile ödeneceğinden, teminat amacıyla davalıya 6.6.2008 tarihli 2.500,00 TL, 25.7.2008 tarihli 5.000,00 TL ve 30.9.2008 tarihli 7.000,00 TL değerinde üç adet senet verdiklerini, aracın dava dışı...adına resmi satış işlemlerinin yapılmasının hemen ardından,...tarafından ...Oyakbank Şubesine, adına çıkarılan 12.750,00 TL miktarındaki kredinin, satıcı davalıya ödenmesi konusunda talimat verildiğini, satın alınan aracın satış bedelinin, bu şekilde ödenmiş olması nedeniyle, karşılıksız kalan teminat senetlerinin kendilerine iade edilmesi gerekirken iade edilmediğini, 6.6.2008 tarihli senedin ciro edilerek takip başlatıldığını, takibin iptali için, İcra Hukuk Mahkemesinde açmış oldukları davanın ise derdest olduğunu, davalının, henüz vadesi gelmeyen diğer iki senet nedeniyle de takip başlatma olasılığı bulunduğunu ileri sürerek, 25.7.2008 ve 30.9.2008 tarihli senetlerin bedelsiz kalması nedeniyle borçlu olmadıklarının tespitine karar verilmesini istemişlerdir.
 
 Davalı, senetlerin mücerret olduğunu, davacıların iddialarının yerinde bulunmadığını savunarak, davanın reddini dilemiş, %40 inkar tazminatının ödetilmesini talep etmiştir.
@@ -91,7 +101,9 @@ SONUÇ: 1.bent gereğince davacıların diğer temyiz itirazlarının reddine, 2
 
 ## Yargıtay 13. HD 2010/16279 K.
 
-Davacı, davalı tarafın aleyhinde icra takibi başlattığını, takibe dayanak bonodaki imzanın tarafına ait olmadığını, imzanın sahte olduğunu ileri sürerek borçlu olmadığının tespiti ile %40 icra inkar tazminatına hükmedilmesini istemiş, dava bilahare alacağı temlik alan Yafes Yüksele yöneltilmiştir.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775328700)
+
+Davacı, davalı tarafın aleyhinde icra takibi başlattığını, takibe dayanak bonodaki imzanın tarafına ait olmadığını, imzanın sahte olduğunu ileri sürerek borçlu olmadığının tespiti ile %40 icra inkar tazminatına hükmedilmesini istemiş, dava bilahare alacağı temlik alan ...e yöneltilmiştir.
 
 Davalı, Yafes ... davanın reddini dilemiş, diğer davalı davaya cevap vermemiştir.
 
@@ -105,6 +117,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazının kabulü 
 
 ## Yargıtay 19. HD 2010/14175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815366200)
+
 Mahkemece toplanan delillere ve bilirkişi raporuna göre,taraflar arasında ticari ilişki bulunduğu, ancak dava konusu faturanın davalı defterlerinde kayıtlı olmasına rağmen davacı defterlerinde kayıtlı olmadığı gibi faturada davalının davacıya ne sattığının dahi yazılı olmadığı, davacının teklif edilen yemini eda ettiği, takibin haksız olduğu gerekçesiyle davanın kabulü ile takip konusu fatura nedeniyle davacının davalıya borçlu olmadığının tespitine, asıl alacak 20.721.04.-TL üzerinden %40 oranında hesaplanan 8.288.-TL tazminatın davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -114,6 +128,8 @@ Menfi tespit davasının kabulü halinde davacı borçlu lehine tazminata karar 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/13377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814408400)
 
 Dava, bedelsiz kalan bononun icra takibine konulduğu iddiasına dayalı menfi tespit ve tazminat istemine ilişkindir.
 
@@ -127,6 +143,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA �
 
 ## Yargıtay 19. HD 2010/12083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815799400)
+
 Davacılar vekili, 9.000 TL bedelli çeke mahsuben davalıya 6.000 TL ödenmesine rağmen çek bedelinin tamamı üzerinden müvekkilleri aleyhine icra takibi yapıldığını iddia ederek borçlu olmadıklarının tespiti ile icra takibinin 6.000 TL’nin fer’ileri ile birlikte durdurulmasına, davalının tazminata mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -138,6 +156,8 @@ Mahkemece iddia, savunma ve toplanan delillere göre davanın kabulü ile davac�
 SONUÇ : Yukarıda açıklanan nedenlerle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/10493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812994400)
 
 Davacı vekili, müvekkili ile dava dışı ...’nın birlikte davalı ...’den hayvan alıp, bedeline karşılık dava konusu bonoyu verdiklerini, daha sonra borcun ödenip, ibra belgesi alındığını, borcun ödenmesinden sonra bononun, senet borçlularından ...’ya iade edildiğini, adı geçenin senedi yakın akrabası olan ...’e verdiğini ve senedin kötüniyetli davalı ... tarafından icra takibine konulduğunu iddia ederek borçlu olmadıklarının tespiti ile senedin ve takibin iptaline, haksız takip nedeni ile lehlerine tazminata hükmolunmasını talep ve dava etmiştir.
 
@@ -154,6 +174,8 @@ Davalı ...’ın temyizine gelince; menfi tespit davasında dava, borçlu lehin
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz isteminin süre yönünden reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/7494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024535600)
 
 Davacı vekili, müvekkilinin daha önce davalı şirketin ortağı olduğunu yapılan sözleşme çerçevesinde ortaklık payını ...'a devrettiğini, devir sözleşmesinin 15. maddesi gereğince tarafların sözleşmede kararlaştırılan borçların teminatı olarak 150.000,00 TL'lik bono düzenleyerek yediemine verdiklerini, davalının yediemindeki bonoyu ödediği vergi borcundan müvekkiline isabet eden kısmı yönünden takibe koymak üzere almasna rağmen tamamı üzerinden takibe koyduğunu, vergi borcunun usulüne uygun ihtar edilmediğinden müvekkilinin borçtan haberdar olmadığını bu nedenle vergi borcundan sorumlu olmadığını, sorumluluğu kabul edilse bile sözleşme gereğince ödenen verginin yarısında sorumlu olmasına rağmen senedin tamamı üzerinden kötüniyetli olarak takibe konulduğunu ileri sürerek, senet ve takipte yazılı miktarda borçlu olmadığının tespiti ile % 40 kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -179,6 +201,8 @@ SONUÇ: Yukarda açıklanan (1) bentte açıklanan nedenlerle davacı vekilinin,
 
 ## Yargıtay 15. HD 2010/4846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17021000)
+
 İcra ve İflas Kanunu'nun 72. maddesinde, sadece menfi tespit davaları bakımından koşullarının oluşmasına göre takip alacaklısı ya da takip borçlusu hakkında tazminat ödeneceğine ilişkin hükümler düzenlenmiştir. İstirdat davalarında alacaklı aleyhine icra tazminatı yani "kötüniyet tazminatı" ödeneceğine ilişkin İcra ve İflas Kanunu'nun 72. maddesi hükmünde bir düzenleme bulunmamaktadır. Bu hukuksal nedenle, %40 kötüniyet tazminatının davalıdan alınarak davacıya verilmesine mahkemece karar verilmesi doğru olmamıştır.
 
 …
@@ -186,6 +210,8 @@ SONUÇ: Yukarda açıklanan (1) bentte açıklanan nedenlerle davacı vekilinin,
 SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bentte açıklanan sebeplerle kararın hüküm fıkrasının "%40 kötüniyet tazminatının davalıdan alınarak davacıya verilmesine" içerikli 4. bendinin hüküm fıkrasından çıkartılmasına ve kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2010/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812247600)
 
 Davacı vekili, davalı şirketten bilgisayar ve bilgisayar malzemeleri alması sonucu senetler düzenlediğini, senetlerin bir kısmının ödendiğini, ödenmeyen senetler için tarafların biraraya gelerek borcu yenilediklerini ve davalı ... tarafından takibe konu edilen 07.11.2003 vade tarihli 3.210 YTL’lik senedi davalı şirkete müvekkilinin verdiğini, bu senet bedellerine mahsuben 08.02.2005 tarihine kadar 4.331 YTL ödediğini ve senedin bedelsiz kaldığını ileri sürerek takibe geçilen senetten dolayı borçlu olmadıklarının tespiti, fazla ödenilen paraların istirdatını ve davalı ...’dan % 40 kötüniyet tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -200,6 +226,8 @@ Mahkemece, benimsenen bilirkişi raporuna göre davacının 07.11.2003 vade tari
 SONUÇ : Yukarda (1) nolu bentte açıklanan nedenlerle, davalılar vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının 3. bendinde yer alan “.. % 40 kötüniyet tazminatının….” ibaresinden sonra gelmek üzere “…. davalı FRF Bilgisiyar – Ltd. Şti.’nin dışındaki …” sözcük dizisinin eklenmesi suretiyle hükmün düzeltilerek ONANMASINA …
 
 ## Yargıtay 14. HD 2009/7855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845847800)
 
 Davalı banka, davanın reddini savunmuştur.
 
@@ -217,6 +245,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/5383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837409800)
+
 Davacı, davalıdan herhangi bir mal satın almadığı halde, davalının emtia bedeli gerekçesiyle hakkında icra takibi yaptığını ileri sürerek, borçlu olmadığının tesbitine karar verilmesini istemiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -233,6 +263,8 @@ SONUÇ:Birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlar
 
 ## Yargıtay 19. HD 2009/3736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887395700)
+
 Mahkemece, toplanan delillere göre davacının kardeşinin davalı kurumda ücretsiz olarak ders gördüğü, senedin davalının isteği üzerine imzalandığı, senedin davacı yanca imzalanmış olmasına rağmen davacının kardeşinin davalı kurumda ücretsiz olarak okuduğu, bu nedenle aralarında bir borç ilişkisi olmadığı, bu suretle davalının senedi takibe koymasının iyiniyet kuralları ile bağdaşmadığı gerekçesiyle davanın kabulüne, davacının icra takibine konu bonodan dolayı borçlu olmadığının tespitine, takip konusu alacağın % 40’ı oranında hesaplanacak kötüniyet tazminatının davalıdan alınıp, davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 
 …
@@ -242,6 +274,8 @@ Menfi tespit davasının kabulü halinde davacı- borçlu lehine tazminata hükm
 SONUÇ : Yukarıda (1) bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/3716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888309800)
 
 Dava, çeke dayalı olarak girişilen kambiyo senetlerine özgü takip dosyasına konu borcun ödenmesine rağmen takibe devam edilmesinin haksız olduğu iddiasına dayanan menfi tespit ve kötüniyet tazminatı istemine ilişkindir.
 

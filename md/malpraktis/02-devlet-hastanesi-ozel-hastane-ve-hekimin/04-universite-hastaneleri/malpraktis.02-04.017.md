@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995805100)
+
 Davacı vekili, 13.06.2020 tarihinde dava dışı ...'nun idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olan ... plakalı aracı ile daha önce meydana gelen trafik kazasında zarar görenlere yardım etmekte olan yaya konumundaki davacıya çarparak yaralanmasına sebep olduğunu, davacının omurgasında kırık meydana geldiğini, Ankara Şehir Hastanesinde tedavi gördüğünü, sağlık sorunları yaşadığını, hayatını idame ettirmekte zorlandığını, maddi açıdan da mağdur olduğunu, kazanın meydana gelmesinde sigortalı araç sürücüsünün kusurlu olup davacının kusuru bulunmadığını, davalı sigorta şirketine yapılan başvuruya rağmen ödeme yapılmadığını ve 08.07.2020 tarihinde temerrüde düştüğünü, arabuluculuk görüşmelerinde de uzlaşma sağlanamadığını belirterek 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50,00 TL sürekli iş göremezlik, 50,00 TL geçici iş göremezlik, 50,00 TL bakıcı gideri olmak üzere toplam 150,00 TL maddi tazminatın 08.07.2020 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davacının davalı şirkete yapmış olduğu başvuruda başvuru şartını yerine getirmediğini, başvuru şartının yerine getirilmiş kabul edilebilmesi için gerekli tüm belgelerin sigorta şirketine ibraz edilmesi ve ödeme süresi dolmasına rağmen ödemenin yapılmamış olması gerektiğini, davacının davalı sigorta şirketine müracaatında ve iyileşme süresinin tamamlanmadığı dikkate alındığında Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik çerçevesinde düzenlenmiş sağlık kurulu raporunun bulunmadığını, uyuşmazlık konusu kazada sigortalı araç sürücüsünün tam kusurlu olduğunun kabul edilemeyeceğini, her halükarda maluliyet tazminatına ilişkin hesapların Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.5/c maddesi ve ekinde yer alan esaslara göre yapılması gerektiğini, geçici iş göremezlik ve buna bağlı geçici bakıcı taleplerin poliçe teminatı kapsamında bulunmadığını, davalı şirkete usulüne uygun geçerli bir başvuru yapılmadığından temerrüde düşmediklerini, faize ilişkin talebinin kabul edilemeyeceğini belirterek davanın reddini savunmuştur.
@@ -39,6 +41,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile; 6100 sayılı HMK’nın 35
 
 ## İstanbul BAM 8. HD 2023/1547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943159100)
+
 İhtisas Dairesi’nden Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğe uygun olarak hazırlanmış sağlık raporu alınması gerekirken ilgili kaza tarihindeki yönetmeliğe uygun olmayan Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerinden yararlanılarak düzenlenen maluliyet raporunun hükme esas alınmasının hatalı olduğu, geçici iş göremezlik zararından müvekkili kurumun sorumluluğu bulunmadığı, geçici iş göremezlik tazminatı ile ilgili müvekkili kuruma tazminat yüklenmesinin hukuka aykırı olduğu, hesap bilirkişi raporunda TRH 2010 ve %1.8 teknik faize göre hesaplama yapılması gerekirken PMF 1931 formülüne göre hesap yapılmasının hatalı olduğu, kusur raporları arasında çelişki olup çelişki giderilmeden hüküm kurulmasının hatalı olduğu, müterafik kusur nedeniyle hükmedilen tazminattan indirim yapılması gerekirken tazminattan müterafik kusur indirimi yapılmamış olmasının da hatalı olduğu hususlarına ilişkindir. Dava ihbar olunan ... vekilinin istinaf sebepleri;
 Müvekkili kusursuz olmasına ve bu husus ceza mahkemesince alınan raporla sabit olmasına rağmen aleyhe hüküm kurulmasının hatalı olduğuna ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle sürekli sakatlık tazminatı istemine ilişkindir. (1)Haksız fiil sonucu çalışma gücünün kaybedildiği, bedensel bütünlüğün bozulduğu ve maluliyet oluştuğu iddiasıyla maddi ve manevi tazminat talep edilmesi durumunda; zararın kapsamının belirlenmesi açısından malûliyetin varlığı ve oranı ile davacının iyileşme süresinin ne olduğunun belirlenmesi esaslı unsur olup, bu yöndeki belirlemelerin ise;
 
@@ -54,6 +58,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekilinin istinaf başvur
 
 ## İstanbul BAM 40. HD 2023/1350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981116200)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 Somut olayda, 22/11/2014 tarihinde meydana gelen çift taraflı trafik kazasında davalı sigorta şirketi tarafından zorunlu trafik sigortası ile sigortalı dava dışı ...un sürücüsü olduğu ... plakalı araç ile dava dışı ...'ün sürücüsü olduğu ... plakalı aracın çarpışması sonucu ... plakalı araçta yolcu olan davacının yaralanması sebebiyle maddi tazminat talebinde bulunulduğu, davalı sigorta şirketi tarafından düzenlenen zorunlu mali sorumluluk poliçesinin kaza tarihi itibariyle kişi başı ölüm/sakatlık poliçe teminat bedelinin 268.000 TL olduğu anlaşılmıştır. 19/04/2021 tarihli maluliyet tespitine ilişkin Adli Tıp Kurumu (ATK) raporunda; %42 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, humerus kırığının fizyolojik iyileşme süresinin 4 (dört) ay olduğu, ancak kişide gelişen psödoartroz ve osteomiyelit komplikasyonu nedeniyle toplam iyileşme (iş göremezlik) süresinin olay tarihinden itibaren 24 (yirmi dört) aya kadar uzayabileceği, kesin geçici iş göremezlik süresinin kişinin tedavi ve takibini yapan hekimler (sağlık kuruluşu) tarafından düzenlenmiş istirahat veya çalışabilir raporu ile belirlenebileceği yönünde görüş bildirilmiştir.
@@ -67,6 +73,8 @@ Somut olayda, 22/11/2014 tarihinde meydana gelen çift taraflı trafik kazasınd
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2023/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947185100)
 
 Davalı ... vekili, davalının kusursuz olduğunu, ceza mahkemesince davalı hakkında HAGB verildiğini, kazaya su birikintisinin neden olduğunu, kusur ve maluliyet yönünden ATK’dan rapor alınmasını, maddi tazminattan davalı sigorta şirketinin sorumlu olduğunu, manevi tazminatların fahiş olduğunu belirterek davanın reddini savunmuştur.
 
@@ -84,6 +92,8 @@ Bu hale göre mahkemece öncelikle davacıya ait tedavi evraklarının dosyaya g
 Esas ve birleşen davanın davalısı ... Sigorta AŞ vekilinin istinaf başvurusunun KABULÜ ile; HMK.nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## Konya BAM 3. HD 2022/2697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844076400)
 
 Davacı vekilinin 13/06/2022 tarihli dava değeri artırım dilekçesi ile özetle; bilirkişi tarafından 14.03.2022 düzenleme tarihli rapor ile müvekkili davacının alacağının tespit edildiğini, bu aşamada müvekkilinin belirsiz olan alacağının belirli hale geldiğini, 10 TL üzerinden belirledikleri geçici iş göremezlik tazminatı taleplerini 4.811,21 TL arttırarak toplam 4.821,21 TL olarak, kaza tarihinden itibaren işleyecek kanuni faizi ile birlikte davalılardan alınarak müvekkiline verilmesini, fazlaya ilişkin haklarının saklı tutulmasını, 10 TL üzerinden belirledikleri kalıcı iş göremezlik tazminatı taleplerini 32.146,02 TL arttırarak toplam 32.156,02 TL olarak, kaza tarihinden itibaren işleyecek kanuni faizi ile birlikte davalılardan alınarak müvekkiline verilmesini, fazlaya ilişkin haklarını saklı tuttuklarını, 10 TL üzerinden belirledikleri bakıcı gideri tazminatı taleplerini 2.425,40 TL arttırarak toplam 2.435,40 TL olarak kaza tarihinden itibaren işleyecek kanuni faizi ile birlikte davalılardan alınarak müvekkiline verilmesini, fazlaya ilişkin haklarının saklı tutulmasını, fazlaya ilişkin haklarını saklı tutarak ve dava dilekçesindeki sair hususların bakı kalmasına, yargılama
 giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
@@ -107,7 +117,9 @@ Bu düzenleme gereği ZMSS Genel Şartlar A.5 (b) maddesi ile yaralının tedavi
 
 ## Bursa BAM 13. HD 2022/1134 K.
 
-Davacı vekili dilekçesinde, müvekkili ... 'in 13/10/2015 tarihinde ve 16 Z 1255 plaka sayılı aracı ile Bursa ilinden Yenişehir ilçesine seyir halinde iken, sürücüsünün ... olduğu, iş bu trafik kazası neticesinde müvekkiller Mehmet ve ...'in basit tıbbi müdahale ile giderilemeyecek derecede yaralandığını, sürücünün kazanın meydana gelmesinde asli ve tam kusurlu olduğundan bahisle 2016/421 nolu iddianame tanzim edildiğini ve cezalandırılması talep edildiğini, davalı araç sürücüsünün kusuru sonucunda meydana gelen trafik kazası nedeniyle, davacı müvekkilinin yaşadığı elem ve ızdıraplarının bir nebze olsun dinmesi için fazlaya ilişkin talep/dava ve alacak hakları saklı kalmak üzere ... için şimdilik, 500.00 TL bakıcı gideri.
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809980000)
+
+Davacı vekili dilekçesinde, müvekkili ... 'in 13/10/2015 tarihinde ve ... plaka sayılı aracı ile Bursa ilinden Yenişehir ilçesine seyir halinde iken, sürücüsünün ... olduğu, iş bu trafik kazası neticesinde müvekkiller Mehmet ve ...'in basit tıbbi müdahale ile giderilemeyecek derecede yaralandığını, sürücünün kazanın meydana gelmesinde asli ve tam kusurlu olduğundan bahisle 2016/421 nolu iddianame tanzim edildiğini ve cezalandırılması talep edildiğini, davalı araç sürücüsünün kusuru sonucunda meydana gelen trafik kazası nedeniyle, davacı müvekkilinin yaşadığı elem ve ızdıraplarının bir nebze olsun dinmesi için fazlaya ilişkin talep/dava ve alacak hakları saklı kalmak üzere ... için şimdilik, 500.00 TL bakıcı gideri.
 
 …
 
@@ -124,6 +136,8 @@ Davacılardan ...'in yaralanmasına neden olan kazanın 13/10/2015 tarihinde mey
 Uludağ Üniversitesi Tıp Fakültesi'nce düzenlenen 12/07/2018 tarihli maluliyet raporunda, davacı ...'in, bakım ihitiyacı bulunup bulunmadığı yolunda değerlendirme yapılmadığı halde, 10/12/2018 tarihli bilirkişi heyet raporunda, davacının 6 ay süreyle bakıcı tutulduğunu iddia ettiğinden bahisle 6 aylık süre için bakıcı gideri hesaplanmış 31/10/2020 tarihli bilirkişi heyeti ek raporunda seçenekli olarak gösterilen miktar üzerinden bakıcı giderine hükmedilmesi isabetsiz olmuştur. Üniversite Hastaneleri Tıp Fakültesi Adli Tıp Anabilim Dalı'ndan veya ATK 3. İhtisas Kurulu'ndan, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre, davacı ...'in bakım ihtiyacı bulunup bulunmadığının, bu ihtiyacı varsa hangi sebeple ve hangi yaşamsal faaliyetleri için bakım ihtiyacının olduğu, bu ihtiyacın günlük kaç saatlik süre için söz konusu olduğu ve süresi hususlarında rapor alınmalıdır (Yargıtay 17 HD, 2021/1932 E- 2021/3168 K sayılı ilam). Davalı ... AŞ vekilinin istinaf sebebi yerindedir.
 
 ## Konya BAM 3. HD 2020/978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719535700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 16/11/2018 tarihinde ... plakalı araç ile ... plakalı aracın karıştığını ve Konya'da meydana gelen trafik kazasında yaralandığını, kaza ile ilgili Konya Cumhuriyet Başsavcılığının ... sayılı dosyası ile soruşturma yapıldığını, meydana gelen kaza nedeniyle müvekkilinin yaralandığını ve kemik kırığı meydana geldiğini, müvekkilinin şu an sakat durumda olduğunu, kaza nedeniyle mağdur olmuş uzun süre işinden gücünden ayrı kaldığını ve bakıma muhtaç halde yaşadığını, tedavisinin uzun sürdüğünü, bu sırada SGK tarafından karşılanmayan masraflar yapmak zorunda kaldığını, müvekkilinin bu kazadan sonra Numune Hastanesinde müdahale edildiğini, sigorta şirketine daha önce müraacat edilmiş ancak sigorta şirketleri 15 günlük süre içinde müvekkilinin zararının karşılanmadığını, kazaya karışan ... plakalı araç ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979773500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 18.5.2007 tarihinde davalı muayenehanesine müracaat ederek dişlerine protez takılması ve tedavisi işlemlerini yaptırırken ağız içindeki sol taraftaki tükürük bezlerinin davalının dikkatsizliği ile kesilmesi ile kanama meydana geldiğini, davalının acil serviste KBB uzmanına götürdüğünü ancak müdahale edilmek istenmediğini, bunun üzerine kendi imkanları ile Uludağ Üniversitesine müracaat ettiğini, çok zahmetli ve ağrılı süreçlerin halen devam ettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL maddi ve 90.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faiz ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -37,6 +39,8 @@ Yargıtay (Kapatılan) 13.Hukuk Dairesinin 28.06.2018 tarihli, 2015/41778 E., 20
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2022/12627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856746900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili sigortalının 16.01.2013 tarihli iş kazası neticesinde sürekli iş göremezliğe uğraması nedeniyle fazlaya ilişkin talep hakkı saklı kalmak üzere 10.000,00 TL maddi ve 20.000,00 TL manevi tazminatın davalıdan tahsilini talep etmiş, yargılamanın devamında maddi tazminat istemini 147.909,54 TL’ye artırmıştır.
 
@@ -54,6 +58,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi kararının HMK'nın 373/1
 
 ## Yargıtay 3. HD 2022/9419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854938700)
+
 Davacı; diz ağrısı ile ilgili şikayeti nedeniyle davalı şirkete ait Özel ...Hastanesinde davalı doktor ... tarafından 01.10.2009 tarihinde ameliyat edildiğini, ancak davalı doktor ve hastanenin yanlış teşhis ve tedavisi sonucunda şikayetlerinin daha da arttığını ve bir yıl içerisinde aynı doktor tarafından dört kez ameliyata alındığını, son ameliyatından sonra bacağının tamamen hissizleştiğini, daha sonra görüştüğü farklı doktorlarca yapılan ameliyatların 65 yaş üstü ve yürüyemeyecek durumda olan hastalara uygulandığını öğrendiğini, uygulanan yanlış teşhis ve tedavi nedeniyle fiziksel ve ruhsal açıdan katlanamayacak acılar yaşadığını ileri sürerek; şimdilik 10.000 TL maddi ve 100.000 TL manevi olmak üzere toplam 110.000 TL tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen davalılardan tahsilini talep etmiştir.
 
 Davalılar; davacı hastaya gerekli dikkat ve özenin gösterildiğini, dava konusu olayda herhangi bir eksik ya da kusurlu davranışlarının bulunmadığını, uygulanan teşhis ve tedavinin tıp uygulamalarına uygun olduğunu savunarak; davanın reddini istemişlerdir.
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda açıklanan nedenle 6100 sayılı HMK'nın 373/1 maddesi uyar�
 
 ## Yargıtay 3. HD 2022/7359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829443300)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiş, hükmün davacı, davalı ... ve ... Sağlık Eğitim San.Tic.
@@ -85,6 +93,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar ... ve ... Sağlı
 
 ## Yargıtay 4. HD 2022/6144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786475600)
+
 Davacı vekili, müvekkilinin sürücüsü olduğu araç ile davalı ... şirketine trafik sigortalı aracın karıştığı 17/03/2013 tarihinde meydana gelen trafik kazasında müvekkilinin yaralandığını ve malul kaldığını belirterek, fazlaya ilişkin talep hakkı saklı kalmak üzere 5.000,00 TL maluliyet tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş; yargılama sırasında talebini 155.502,00 TL’ye yükseltmiştir.
 
 Davalı vekili davanın reddi gerektiğini savunmuştur.
@@ -98,6 +108,8 @@ Yukarıda açıklanan vakalar karşısında Emirdağ Cumhuriyet Başsavcılığ�
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin maluliyet raporuna ilişkin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile, İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/4162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774181500)
 
 Davacılar; bebek sahibi olabilmek için davalı ... (A.Ş.nin işlettiği) ... Merkezi'ne başvurduklarını, üç başarısız denemeden sonra evlat edinmeyi düşünmeye başladıklarını, bu aşamada davalı doktorun kendilerine ...
 
@@ -117,6 +129,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara 
 
 ## Yargıtay 6. HD 2022/2509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774411800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 23.02.2011-26.07.2011 tarihleri arasında davalı ...’ın sahibi olduğu diğer davalı tıp merkezinde meme protez, büyütme ve dikleştirme, karın, yüz, kol, bacak germe, yağ aldırma, göz kapağı, burun ve genital bölge estetiği ile ilgili estetik operasyonlar geçirdiğini, karşılığında 18.000,00 Euro ödendiğini, ancak bazı operasyonların hiç yapılmadığını, yapılan operasyonların ise hatalı ve yanlış yapıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla ameliyat bedeli olarak ödenen 18.000,00 Euro karşılığı 45.180,00 TL maddi tazminat ve 100.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili cevap dilekçesinde; müvekkili merkezin taraf sıfatı olmadığından davanın usulden reddine karar verilmesi gerektiğini, müvekkili hekimin tüm operasyonlarda tıbbın gereklerine uygun hareket ederek, hastaya yapılan müdahaleler hususunda aydınlatılıp onayının alındığını, kusurunun bulunmadığını savunarak, davanın reddine karar verilmesini istemiş, birleşen davada ise; müvekkilinin 18 yıllık çabası ile oluşturduğu kariyerine zarar verildiğini ileri sürerek; 100.000,00 TL manevi tazminatın davacı – birleşen dosyada davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -135,6 +149,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı-birleşen dosyada dav
 
 ## Yargıtay 3. HD 2022/2499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781097200)
+
 Davalı, kusur bulunmadığını savunarak davanın reddini dilemiştir.
 
 …
@@ -146,6 +162,8 @@ O halde ilk derece mahkemesince; üniversite öğretim üyelerinden seçilecek g
 SONUÇ: Yukarıda birinci bentte açıklanan nedenle hükmün HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/2422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784832800)
 
 Davalılar, davanın reddi gerektiğini savunmuşlardır.
 
@@ -160,6 +178,8 @@ Dosyadaki bilgi ve belgelerden; ceza dosyasında Yüksek Sağlık Şurası’nda
 SONUÇ; Yukarıda açıklanan nedenlerle davalı ... vekilinin ve dahili davalılar ..., ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile hükmün adı geçenler yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774845400)
 
 Davacı, sağ kol ve omzundaki bir ağrı sebebi ile Kayseri'de faaliyet gösteren davalı... Sağlık Hizmetleri Tic. ve San.
 
@@ -179,6 +199,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 373/1 maddesi uy
 
 ## Yargıtay 6. HD 2022/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746251700)
+
 Davacı vekili dava dilekçesinde özetle; davalı kliniğine diş tedavisi için başvurduğunu, tedavinin 2 yıl sürmesine rağmen tamamlanamadığını, bu süreçte sağlık sorunları yaşadığını, kullanılan malzemelerin kalitesiz olduğunu belirterek davalının özensiz çalışmasından kaynaklı olarak ödemek zorunda kaldığı bedeli maddi tazminat olarak yaşadığı sağlık sıkıntıları ve dişlerinin estetik görünümünden kaynaklı olarak da manevi tazminat talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; davacıya yapılması gereken tedavinin eksiksiz olarak yapıldığını, ancak davacının randevularına zamanında gelmediğini, tedavi sürecini aksattığını belirterek davanın reddini savunmuştur.
@@ -194,6 +216,8 @@ Somut olayda; mahkemece iki ayrı bilirkişi heyetinden rapor alınmıştır. Bi
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2022/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758273800)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı taraf vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 8.
 
@@ -211,6 +235,8 @@ SONUÇ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi kararının yukarıda aç�
 
 ## Yargıtay 3. HD 2022/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744498500)
+
 Davacı, şirketin özel hastane işlettiğini ve davalının da doktor olduğunu, dava dışı hasta ...’a ortopedik operasyon gerçekleştirdiğini ve daha sonra dava dışı hasta tarafından gerçekleştirilen operasyonun hatalı olduğu iddiası ile davacıya karşı Kadıköy 4. Asliye Ticaret Mahkemesi’nin 20025/245 esas sayılı dosyasında tazminat davası açıldığını ve karara bağlandığını, kendileri tarafından dava dışı şahsa tazminat ödendiğini, oysaki ödenen bu tazminata sebebiyet verenin davalı doktorun hatalı operasyonu olduğunu ileri sürerek dava dışı hastaya ödenen tazminatın davalıdan rücuen tahsiline karar verilmesini istemiştir.
 
 …
@@ -223,6 +249,8 @@ O halde mahkemece, Yargı ve taraf denetimine elverişli, davalı vekilinin itir
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737868700)
 
 Davalı ..., davacıda oluşan komplikasyonun laparoskopik operasyon öncesi veress iğnesinin neden olduğu bağırsak yaralanması olduğunu, yapılan çalışmalarda en çok bağırsak yaralanmalarının giriş esnasında olduğunun görüldüğünü, bağırsaktaki delinme çok küçük olduğu için davacıda geçici bir iyileşme dönemi yarattığını savunarak, davanın reddini dilemiştir.
 
@@ -238,6 +266,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesince verilen karara 
 
 ## Yargıtay 4. HD 2022/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731410500)
+
 Hükmüne uyulan bozma ilamında özetle; mahkemece, murisin rahatsızlandığı ilk andan itibaren tarih aralığı da belirtilerek, ilgili hastanelerden tetkik, tahlil, film, rapor, CD ve hasta tabela müşahede kayıtları istenerek dosya içine alınması ve oluşturulacak uzman bilirkişi kurulu ile gerekirse mahallinde evraklar üzerinde inceleme yapılması, bu inceleme ve araştırma sonucu toplanan delilerle birlikte davalı doktorun kusur oranı konusunda düzenlenecek bilirkişi raporu sonucuna ve dosya kapsamına göre bir karar verilmesi gerekirken eksik inceleme ve yanılgılı değerlendirme ile davanın ispat edilemediği gerekçesiyle reddine karar verilmesinin usul ve yasaya uygun bulunmadığına değinilmiştir.
 
 …
@@ -245,6 +275,8 @@ Hükmüne uyulan bozma ilamında özetle; mahkemece, murisin rahatsızlandığı
 Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 21 …
 
 ## Yargıtay 10. HD 2021/15523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731850600)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın SGK yönünden reddine, diğer davalılar yönünden kabulüne dair verilen karara karşı, davalılardan ... Beton San ve Tic AŞ, Sur Yapı End.
 
@@ -262,6 +294,8 @@ yaralanma nedeniyle tedavi işlem yapıldığı, devam eden süreçte ise 03.12.
 SONUÇ: ... Bölge Adliye Mahkemesi.... Hukuk Dairesi kararının HMK’nın 373/2. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730720600)
 
 Davacılar; davacılardan Yeşim’in 35 hafta 4 günlük gebeliği sırasında bebeğin hareketlerinde azalma olduğunu fark ederek davalı hastaneye 30/05/2014 tarihinde müracaat ettiğini, gebeliğin başından bu yana kendisini takip eden diğer davalı doktorun özensiz muayene ve davranışları ile sorun olmadığı belirtilerek eve gönderildiğini, 31/05/2014 tarihinde yeniden hastaneye başvurduğunu, sekiz saat bekletildikten sonra akşam saatlerinde sezeryan ile doğumun gerçekleştiğini, zamanında müdahale edilmemesi nedeniyle bebeğin refleksleri olmayan şekilde dünyaya geldiğini, 119 gün boyunca kuvezde kaldığını, bebeğin %100 malul olduğunu, davalı doktorun kusurlu olup sorumluluğu bulunduğunu, davalı hastanenin de adam çalıştıran sıfatı ile sorumlu olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla bebek için yapılan/yapılacak tüm masraflar, iş göremezlik tazminatı, bakıcı/bakım harcamaları, hastane giderleri, sağlık ve kontrolleri için yapılacak masraflar, gider kaybı vb. zararlar karşılığı şimdilik 50.000 TL maddi tazminatın, davacılardan anne için 150.000 TL, baba ./..
 

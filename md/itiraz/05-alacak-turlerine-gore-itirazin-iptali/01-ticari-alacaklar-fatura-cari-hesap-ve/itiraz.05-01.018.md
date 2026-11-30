@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2026/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202556500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, ... Belediyesi Toptancı halinde sebze ve meyve komisyoncusu olarak faaliyet gösterdiğini, bu kapsamda davalı şirkete ürün satışı gerçekleştirdiğini ve faturalar düzenlendiğini, faturalara konu ürünlerin borçlu şirket tarafından teslim alındığını, ancak davalı şirketçe faturada yazılı borcun ödenmediğini, bunun üzerine faturada yer alan tutarın tahsili için davalı borçlu hakkında Eskişehir 1. İcra Müdürlüğü'nün 2021/957 Esas sayılı dosyası ile icra takibi başlatıldığını, devam eden süreçte davalı borçlunun söz konusu takibe itiraz ettiğini ve icra takibinin durduğunu, davalının haksız ve kötüniyetli olarak borca itiraz ettiğini belirterek, itirazın iptaline ve takibin devamına, ayrıca davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Dava, düzenlenen fatura bedellerinin tahsili amacıyla başlatılan icra takibi
 Eskişehir 1. İcra Müdürlüğü'nün 2021/957 Esas sayılı dosyası ile; 09/02/2021 tarihinde davacı tarafından, davalı şirket aleyhine, fatura alacağına dayalı 40.386,67 TL asıl alacak (fatura), 2.500,75 TL işlemiş faiz, 910,00 TL ihtiyati haciz vekalet ücreti ve 165,50 TL ihtiyati haciz karar harcı olmak üzere toplam 43.962,92 TL alacağın tahsili amacıyla ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde takibe ve borca itiraz ettiği, itirazın iptali davasının İİK 67. maddesi uyarınca süresinde açıldığı anlaşılmıştır.
 
 ## İstanbul BAM 14. HD 2026/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198911500)
 
 Davacı vekili 13.06.2022 tarihli ıslah dilekçesi ile; bilirkişi raporunda müvekkili şirkete haksız olarak uygulanan ceza kesintilerine ilişkin sonuç olarak 277,14 TL alacak hesaplandığını belirterek, söz konusu alacağın dava tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -56,6 +60,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca es
 
 ## İstanbul BAM 9. HD 2026/342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195814600)
+
 Mahkemece yapılan yargılama sonucunda, "Davanın kabulü ile, davalıların İstanbul 35. İcra Müdürlüğünün ... sayılı takip dosyasına yaptığı itirazın iptali ile takibin aynen devamına" karar verilmiştir.
 
 …
@@ -69,6 +75,8 @@ Davalı .... A.Ş. vekili, davalı ... A.Ş. vekili, davalı .... Şti. vekilini
 
 ## İstanbul BAM 15. HD 2026/304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199573000)
+
 İş nolu dosyası ile, davacının hiç başlamadığı imalatlar ile yarım bıraktığı imalatların tespit edildiğini, yapılmış imalatlar içinde de eksik, kusur ve ayıp olduğunun tespit edildiğini, taraflar arasındaki sözleşmenin "yüklenicinin nam ve hesabına iş yapılması" başlıklı maddesi uyarınca, davalının davacı yüklenicinin haksız şekilde sözleşmeyi feshederek işi terk etmesi nedeniyle kalan işin maliyetinin %15 fazlası ile tazmin edilebilmesinin sözleşme kapsamında mümkün olduğunu, sözleşme kapsamında %15 fazlası ile tahsil edebileceği tutar 116,495,45 TL olduğundan davalının davacıdan 28.695,62 TL tutarında alacaklı olduğunu belirterek davanın reddine karar verilmesini istemiştir. Davalılardan .....
 A.Ş vekili; davada taraf sıfatlarının bulunmadığından davanın pasif husumet yokluğu nedeniyle reddine karar verilmesi gerektiğini, davalı şirket olarak davaya konu icra takibinde belirtilen alacak kalemlerinden sorumlu tutulmasının hukuken mümkün olmadığını, davaya konu icra takibine ilişkin gönderilen ödeme emrinde de açıkça belirtildiği üzere alacak kalemleri ‘hak edişe konu imalat tutarı, nakit teminat kesintisi ve KDV tutarı’ olarak belirtilmiş olup, tüm bu alacak kalemlerinin davacı şirket ile diğer davalı şirket arasında imzalanan 10/06/2016 tarihli sözleşmeye ilişkin olduğunu, sözleşmede taraf olmayan, sadece arsa maliki olan davalı şirketin sorumlu tutulmasının mümkün olmadığını belirterek, davanın reddine karar verilmesini talep etmiştir. Mahkemece 21/02/2019 tarihli karar ile, davalı......... A.Ş'ye ilişkin davanın pasif husumet yokluğu nedeniyle reddine, Davalı .... Şti. yönünden davanın kabulü ile; ....
 
@@ -80,6 +88,8 @@ A.Ş vekili; davada taraf sıfatlarının bulunmadığından davanın pasif husu
 
 ## İstanbul BAM 12. HD 2026/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196760000)
+
 Davacının ticari defterlerinin incelenmesi için yazılan talimat ile alınan bilirkişi raporunda dosyada bulunmadığından davacı şirketin e-defter beratlarının istenildiği ve yeminli mali müşavir onaylı -2023 yılı kasım aralık aylarına ait beratların sunulduğu belirtildiğinden davalı vekilinin aksi yöndeki istinaf nedeni yerinde değildir. Cari hesapta davacının 16.11.2023 tarihli ,129.580,50-TL bedelli faturası ile 20.12.2023 tarihli icra takibine konu 197.047,50-TL bedelli faturasından sonra davalının 28.12.2023 tarihli 130.918,88-TL faturasının mahsubu ile bakiyenin 195.918,88-TL kaldığı tespit edilmiştir. Davalı vekili faturada teslim tarihi bulunmadığını ileri sürmüş ise de teslime işaret eden sevk irsaliyesi tarih ve numarası kayıtlıdır. Davalı, mahkemece talep edilmesine rağmen ticari defterlerini ibrazdan kaçınmıştır.
 
 Zincirlikuyu vergi Dairesinden getirtilen Davalının 2023 tarihli BA bildiriminde iki ayrı e-belge ile KDV hariç 272.190-TL bedelli mal aldığının BA formunun birinci sayfasında yer verilmiştir.BA bildiriminden elektronik ortamda düzenlenen faturanın davalı nezdinde itiraz veya geri çevrilmediği anlaşılmaktadır. Faturayı tebliğ alıp; itiraz etmeden BA formu ile vergi dairesine mal aldığını bildirdiğinden mal teslim aldığını kabul etmiş sayılır. İhtara rağmen ticari defterlerini ibrazdan kaçındığından davacının kanuna uygun tutulan ticari defterleri davacı lehine delil kabul edilerek karar verilmesi gerekir. Davacının ödenmeyen fatura bakiyesinden davalının sorumlu tutularak itirazın iptaline karar verilmesinde isabetsizlik görülmemiştir.Açıklanan nedenlerle ;karara ilişkin istinaf nedenleri yerinde olmayan davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -89,6 +99,8 @@ Zincirlikuyu vergi Dairesinden getirtilen Davalının 2023 tarihli BA bildirimin
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196150200)
 
 Davacı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; davacı tarafın yerel mahkemenin davanın reddine dair kararının istinaf incelemesi neticesinde kaldırılmasını ve davanın kabulünü talep ettiğini, İstanbul BAM 44.
 
@@ -103,6 +115,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 1. Fikri ve Sınai Haklar Hukuk Mahkemes
 
 ## İstanbul BAM 45. HD 2026/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199693300)
+
 …
 
 -6100 sayılı HMK nun 355. Maddesi uyarınca davanın süresinde açılıp/açılmadığının incelenmesi:İİK 235. maddede, sıra cetveline itiraz edenlerin, cetvelin ilanından itibaren 15 gün içinde iflasa karar verilen yerdeki ticaret mahkemesine dava açmaya mecbur oldukları, 223. maddenin üçüncü fıkrası hükmünün mahfuz olduğu belirtilmiştir. Maddede düzenlendiği üzere, sıra cetveline itiraz davası açma süresi 15 gündür. Süre, sıra cetvelinin ilanından itibaren başlar. İİK 166. maddedeki gazetelerde yapılan ilanlardan en son ilan tarihinden itibaren işlemeye başlar. İflas masasına alacak yazdırırken, tebligatı kabule elverişli adres gösterilerek, Adalet Bakanlığı'nca çıkarılan tarifede gösterilen yazı ve tebliğ giderlerini avans olarak vermek suretiyle, İflas idaresince alınacak kararların kendisine tebliğ edilmesini istemiş olan alacaklılara, alacaklarının kabul veya ret edildiği ayrıca tebliğ edilir (İİK 223). Bu alacaklılar için sıra cetveline itiraz davası açma süresi, sıra cetvelinin ilanından itibaren değil, bu tebligatın yapıldığı tarihten itibaren işlemeye başlar.
@@ -116,6 +130,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 1. Fikri ve Sınai Haklar Hukuk Mahkemes
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'...01/10/2025 tarihli ve 2025/378 Esas - 2025/757 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194583300)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili ile davalılar arasındaki ticari ilişki neticesinde davalıların 37.675,00 TL borçlandığını, bu durumun muavin döküm örnekleri ile de sabit olduğunu, davalı yandan tutar talep edildiğinde ısrarla ödemeyi yapmaması üzerini İstanbul ... İcra müdürlüğünün... Esas sayılı takip dosyası açılarak davalılar aleyhine icra takibi başlattıklarını, davalının bu takibe itiraz edilerek durdurduğunu, davalının kötü niyetli olduğunu, huzurdaki davanın açılarak yapılan itirazın iptalini, takibin kaldığı yerden devamını, davalı aleyhine %20 icra inkar tazminatına hükmedilmesini, yapılan yargılama giderleri ve vekalet ücretinin davalı yan üzerine bırakılmasına karar verilmesini talep etmiştir.
 
@@ -135,6 +151,8 @@ KABULE GÖRE DE; İlk derece mahkemesince plakası verilen araca ilişkin mülki
 
 ## Kayseri BAM 6. HD 2026/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191640800)
+
 Davacı vekili dava dilekçesinde özetle; Davalı firma aleyhine Kayseri Genel İcra Müdürlüğünün...
 
 …
@@ -150,6 +168,8 @@ Bu açıklamalar kapsamında somut olay incelendiğinde; davacının davalıya k
 HMK'nın 353/1-a.6 md. gereğince, Kayseri 1. Asliye Ticaret Mahkemesi 'nin 2023/319 Esas 2025/836 sayılı kararın KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2026/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199106300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil şirket ile davalı şirket arasında ticari nitelikte alım satım ilişkisi bulunduğunu, davalı şirketin davacı şirketten satın aldığı elektronik eşya nedeniyle 23/05/2022 tarihinde GIB2022000000036 seri numaralı 171.370,60 USD (3.227.055,34 TL) tutarlı fatura düzenlendiğini, ancak davalı şirketçe kısmi ödemelerde bulunulmasına karşın bakiye borcun tamamının ödenmediğini, bunun üzerine alacağın tahsili için davalı borçlu hakkında Ankara 3. İcra Müdürlüğü'nün 2022/11041 Esas sayılı dosyası ile icra takibi başlatıldığını, devam eden süreçte davalı yanın söz konusu takibe itiraz ettiğini ve icra takibinin durduğunu, davalının haksız ve kötüniyetli olarak borca itiraz ettiğini belirterek, itirazın iptaline ve takibin devamına, ayrıca davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -170,6 +190,8 @@ Dava, alacağın tahsili amacıyla başlatılan icra takibine yapılan itirazın
 Ankara 3. İcra Müdürlüğü'nün 2022/11041 Esas sayılı dosyası ile; 25/06/2022 tarihinde davacı tarafından, davalı aleyhine, ödenmeyen fatura, cari hesap ekstresi ve ticari defter kayıtlarına dayalı 210.035,11 TL asıl alacak ve 2.900,21 TL faiz olmak üzere toplam 212.935,32 TL alacağın tahsili amacıyla ilamsız icra takibi başlatıldığı, davalı borçlunun süresinde takibe ve borca itiraz ettiği, itirazın iptali davasının İİK 67. maddesi uyarınca süresinde açıldığı anlaşılmıştır.
 
 ## İstanbul BAM 53. HD 2026/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195363000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı ile giriştiği ticari ilişki neticesinde 03.05.2018 tarihli hak edişe göre düzenlenen 11.06.2018 tarih ... nolu 119.291.37-TL bedelli faturanın 18.06.2018 tarihinde davalıya tebliğ edildiğini, ancak davalının fatura bedelini ödemeyerek 25.06.2018 tarihinde müvekkiline iade ettiğini, bunun üzerine davalı aleyhine Anadolu 20. İcra Müdürlüğünün ... E sayılı dosyası üzerinden takibe geçilmiş ise de itiraz üzerine takibin durduğunu, itirazın haksız olduğunu, zira takip konusu fatura ayrıntısında belirtilen işleri (montaj, demontaj, tadilat, hafriyat ve toprak atma hizmetlerini, davalının talebi üzerine yaparak teslim ettiğini öne sürerek, itirazın iptaline ve %20 oranında inkar tazminatına mahkumiyetine karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/1826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996271100)
+
 HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Asıl dava, davacı sigorta şirketi tarafından kasko sigortasıyla teminat altına alınan aracın, üretim hatasından kaynaklı yanması sonucu ortaya çıktığı iddia edilen hasarın, TTK'nın 1472. maddesi uyarınca halefiyete dayalı olarak aracın üreticisi olan davalı şirketten rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine, birleşen dava ise dava konusu yangın dolayısıyla sigortalı araçta oluşan hasar nedeniyle davacı satıcının İİK 72. maddesi uyarınca borçlu bulunmadığının tespiti istemine ilişkindir. 1-Davalı ... AŞ vekilinin yetkiye, hak düşürücü süreye, zamanaşımına ve garanti süresine yönelik istinaf itirazlarının incelenmesi; Davaya dayanak Küçükçekmece ... İcra Müdürlüğünün ... E. sayılı icra dosyasının borçluları asıl davanın davalısı ... AŞ ile birleşen davanın davacısı ... AŞ olup, davalı ... AŞ vekili yasal süresi içinde borca itiraz ederken icra dairesinin yetkisine de itiraz etmiş ise de borçlu ...
 AŞ’nin ticaret siciline kayıtlı olduğu Avcılar/İstanbul adresi Küçükçekmece adli yargı alanı içerisinde kaldığından İİK 50, HMK'nin 6 ve 7/1 maddeleri gereğince mahkemece davalı ... AŞ'nin icra dairesinin yetkisine yönelik itirazının reddine karar verilmesinde isabetsizlik bulunmamaktadır. İİK'nin 67/1. maddesi uyarınca itirazın iptali davasının, borçlunun itirazının alacaklıya tebliği tarihinden itibaren bir yıllık hak düşürücü süre içerisinde açılması gerekmektedir. İtiraz dilekçesi tebliğ edilmediği sürece 1 yıllık hak düşürücü süre işlemeye başlamaz. Eldeki davanın ilk olarak 04/01/2018 tarihinde açıldığı Küçükçekmece 4. Asliye Hukuk Mahkemesinin 2018/7-3 E.K sayılı dosyası ile görevsizlik kararı verilmesi üzerine görevli mahkeme olan Bakırköy 3. Asliye Ticaret Mahkemesinin yukarıda yazılı esasına kaydedildiği anlaşılmıştır.Davalı ... AŞ tarafından takibe 14/02/2017 tarihinde itiraz edildiği, itiraz dilekçesinin davacı ... Sigorta AŞ'ye tebliğ edilmediği, buna göre davanın hak düşürücü süre içerisinde açıldığı anlaşılmakla davalı vekilinin bu yöne ilişkin itirazı yerinde değildir.
 
@@ -33,6 +35,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Asıl dava davalısı ...
 
 ## İstanbul BAM 13. HD 2023/1708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961161700)
+
 Borçlu tarafından süresinden sonra ödeme emrine itiraz edilmiş olduğu için ya da süresi içinde olmakla beraber yanlış (yetkisiz/görevsiz) yere itiraz edildiği için takip kesinleşmisse veya takip, borçlunun itirazı nedeniyle değil de icra mahkemesinin kararıyla durdurulmuşsa bu gibi durumlarda itirazın iptali davası açmakta hukuki yarar bulunmayacaktır.c) Alacaklı tarafından, borçlunun itirazının kendisine tebliğinden itibaren bir yıl içinde itirazın iptali davasının açılmış olması gerekir. Alacaklının, “itirazın kendisine tebliğinden itibaren” bir yıl içinde borçlunun itiraz ettiği alacağının tespiti ve itirazın iptali dileğiyle açtığı dava “itirazın iptali” davası niteliğini taşır. Bu davanın açılabildiği, “bir yıllık süre” hak düşürücü süredir. Bir yıllık dava açma süresinin başlangıcı, “itirazın alacaklıya tebliğ tarihi”dir. Bu halde; borçlunun itirazı, alacaklıya tebliğ edilmemişse, bir yıllık dava açma süresi işlemeye başlamayacaktır. Davacının, itirazı herhangi bir şekilde öğrenip öğrenmemesi de sürenin başlamasını gerektirmez..İtirazın iptali istemine konu, İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı takip dosyasının incelenmesinde;
 31.05.2019 tarihinde davacı alacaklının, davalı borçlu aleyhine genel haciz yolu ile icra takibinde buludğu, ödeme emrinin borçluya 20.06.2019 tarihinde tebliğ edildiği; borçlu vekili tarafından 20.06.2019 tarihli itiraz dilekçesinde Borca itiraz edildiği, itiraz dilekçesinin davacı tarafa tebliğ edilmediği huzurdaki davanın 26.09.2019 tarihinde ve yasal süre içerisinde açıldığı anlaşılmıştır. Davaya Konu Alacakların Tesbiti Yönünden İnceleme; Somut olayda ;Davacı taraf davaya konu hizmeti yerine getirdiğini, Davalı taraf fatura içeriğindeki mal ve hizmetin davacı tarafından geç teslim edildiği, geç teslimden kaynaklı davadışı müşterisine gecikme cezası ödediği, davadışı üçüncü kişiye ödenen gecikme cezasının mahsup edilmesi gerektiğini ileri sürmektedir. Faturanın içeriğindeki mal ve hizmet tesliminin ispat yükü davacı üzerinde olduğu görülmektedir.
 
@@ -41,6 +45,8 @@ Borçlu tarafından süresinden sonra ödeme emrine itiraz edilmiş olduğu içi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972056600)
 
 Davacı vekili dava dilekçesinde özetle; temlik eden banka ile dava dışı asıl borçlu şirket ile imzalanan genel kredi sözleşmesinde davalıların müşterek ve müteselsil kefil olarak yer aldığı, davalı ...'ın kefalet limitinin 160.000 TL, diğer davalının 110.000 TL olduğunu, dava dışı asıl borçluya kullandırılan kredilerin hesap kat ihtarına rağmen ödenmemesi üzerine alacaklarının tahsili amacıyla davalıların da yer aldığı borçlular aleyhine Ankara 7. İcra Müdürlüğü'nün 2012/15163 (eski esas 2007/6301) sayılı dosyasında başlatılan icra takibine davalıların haksız olarak itiraz ettiklerini ileri sürerek itirazlarının iptali ile % 40'tan az olmamak üzere icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -55,6 +61,8 @@ Davalı ... vekili cevap dilekçesinde özetle, zamanaşımı ve hak düşürüc
 Öncelikle davalı müteselsil kefillerden nakdi ve gayri nakdi kredi alacağının tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali istemiyle açılan davada davacı temlik alan varlık şirketinin aktif husumetinin bulunup bulunmadığının tartışılması gerekmektedir. Zira, davanın taraflarının sıfata (husumet) sahip olmaları dava şartı değildir, ancak hakkın özüne dair bir itiraz olduğundan, mahkemece sıfat yokluğunun yargılamanın her aşamasında ve resen gözetilmesi gerekir (KURU/ARSLAN/YILMAZ; Medeni Usul Hukuku, 24. baskı, Ankara 2013, s. 224-225).
 
 ## İzmir BAM 20. HD 2023/1539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957769000)
 
 Davalı ...'a usulüne uygun olarak dava dilekçesi tebliğ edilmesine rağmen cevap dilekçesi sunmadığı görülmüştür.
 
@@ -76,6 +84,8 @@ Her ne kadar davalı borçlunun itirazı davacı alacaklıya 2004 sayılı İcra
 
 ## Sakarya BAM 7. HD 2023/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934078200)
+
 Davalı tarafından süresi içerisinde davaya cevap verilmemiştir.
 
 …
@@ -90,6 +100,8 @@ Davalı tarafından süresi içerisinde davaya cevap verilmemiştir.
 
 ## İzmir BAM 11. HD 2023/1292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935420600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, somut olayda davalının bila tarihli kefaleti nedeniyle icra takibine geçilmesi ile kesilen hak düşürücü sürenin, takibin itiraz üzerine durması ile hak düşürücü süre işlemeye başladığı, davalının murisinin 31/07/1997 tarihli itiraz dilekçesi ile birlikte duran takip sonucu 10 yıllık hak düşürücü sürenin 31/07/2007 tarihi itibariyle dolduğu, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 5. maddesinin ikinci fıkrası uyarınca kefalet sorumluluğunun 01/07/2013 tarihine kadar uzadığının değerlendirilerek, davacının icra takibinin durmasından sonra kefalet sözleşmesinin 10 yıllık hak düşürücü süresi içerisinde takibe devam edilmediği, itirazın iptali davası açılmadığı, sürenin hak düşürücü süre niteliğinde olduğu, 6098 sayılı Borçlar Kanununun yürürlüğe girmesinden sonraki ek 1 yıllık süre içerisinde de kefaletle ilgili takipte bulunulmadığı, görülmekte olan itirazın iptali davasının 31/05/2017 tarihinde açıldığı anlaşıldığından hak düşürücü sürenin geçmiş olması nedeniyle davanın reddine karar verilmiştir.
 
 …
@@ -103,6 +115,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 12. HD 2023/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924630600)
+
 …
 
 : İİK 67.maddesi " Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. ...Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır."hükmünü haizdir. Alacaklı bir yıl içinde itirazın iptali davası açmazsa, yaptığı ilâmsız takip düşer, alacağı zamanaşımına uğramadığı sürece, genel mahkemelerde bir alacak (tahsil) davası açabilir. Ancak, alacaklının açacağı bu alacak (tahsil) davası sonucunda alacağı ilâm ile düşmüş olan icra takibine devam edilmesini isteyemez; ancak bu ilâma dayanarak ayrıca ilâmlı icra takibine girişebilir.İtirazın iptali davası bir yıl içinde açılmakla, derdest olan ve itiraz ile durmuş olan icra takibi iptal edilmiş olmaz; takip durmaya devam eder. Bu durumda, davayı kazanan alacaklı, “mahkemeden” alacağı ilâm ile, itiraz üzerine durmuş olan ilâmsız takibe devam edilmesini isteme, dolayısıyla da haciz olanağı elde eder.(İİK.
@@ -113,6 +127,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915744200)
 
 Davacı vekili dava dilekçesinde özetle; davalı yan ile müvekkili bir süredir ticaret yaptığını, davalı yan müvekkilden mal alımı yapmış ancak bir kısım borcunu ödemediğini, davalı yan kendi ticari defterlerine işlediği ve teslim aldığı fatura bedellerini müvekkile ödemediğini, müvekkilinin bir süre işçisi olarak çalışan ve müşterilere mal alım - satım - teslimi ile ilgilenen ... 2019 yılında müvekkili dolandırarak kaçtığını, müvekkili bu konuda savcılığa suç duyurusunda bulunduğunu, (Kocaeli Cumhuriyet Başsavcılığı 2019/16946 Sor No) Davalı taraf da işbu dosyada şüpheli sıfatı ile ifade verdiğini, davalı yan ifadesinde özetle mal teslim almadığını iddia etmişse de , davalı tarafın ticari defterlerinin incelenmesi sonucunda faturaları ve malları teslim alıp defterlerine işlediği ortaya çıkacağını, yine davalı taraf müvekkiline hitaben her ne kadar Gebze 4.
 
@@ -135,6 +151,8 @@ Dava; itirazın iptali istemine ilişkindir.
 Eldeki davada; mahkemece her ne kadar davanın 1 yıllık hak düşürücü süresi içerisinde açılmadığından bahisle davanın hak düşürücü sürenin geçmesi nedeniyle reddine karar verilmişse de; somut olayda, davalı borçlunun ödeme emrine yaptığı itirazın davacı alacaklıya tebliğ edildiğine ilişkin her hangi bir bilgi veya belge icra takip dosyasında bulunmadığından, İİK’nın 67-(1) maddesinde düzenlenen 1 yıllık hak düşürücü sürenin henüz işlemeye başlamadığı ve itirazın iptali davasının süresinde açıldığı anlaşıldığından verilen kararın kaldırılması gerektiği anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2023/1075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045217600)
 
 Davalı ... İnş.ve Taah.A.Ş.vekili cevap dilekçesinde özetle; Davacının, dava dilekçesinde davalı aleyhinde 10.04.2015 tarihli A184637 Fatura alacağına ilişkin olarak öncelikle Çorlu 2.İcra Müdürlüğü'nün ...
 
@@ -160,6 +178,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 45. HD 2023/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919756500)
+
 Dava, taraflar arasında düzenlenen sigorta sözleşmesine dayalı olarak tribün jeneratöründe meydana gelen 2 adet arızanın meydana gelme ve giderilme dönemi arasında oluştuğu iddia olunana kar kaybının tahsili istemiyle açılan alacak ve itirazın iptali davasıdır.
 
 …
@@ -175,6 +195,8 @@ Borçlunun itirazı, alacaklıya tebliğ edilmemişse, bir yıllık dava açma s
 binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir. Yargıtay 11.Hukuk Dairesinin 27.12.2021 tarih ve 2021/9035 E 2021/7367 K sayılı ilamında da ''... Bölge Adliye Mahkemesince verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nın 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İstanbul BAM 45. HD 2023/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912553300)
 
 İLK DERECE MAHKEMESİ KARARI Davalı taraf cari hesap borcu nedeniyle davacı tarafın kullanması gereken teşvik primini kullanmadığını, bu nedenle iade faturası kestiğini, davacının alacak talebinin %5lik işveren teşvik pirimini davacının kullanmaması nedeniyle oluştuğunu, davanın reddini talep etmiştir.
 

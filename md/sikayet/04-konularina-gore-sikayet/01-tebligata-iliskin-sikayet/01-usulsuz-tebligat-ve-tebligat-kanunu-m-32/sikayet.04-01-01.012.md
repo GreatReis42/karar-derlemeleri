@@ -23,11 +23,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/14767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62245900)
+
 Somut olayda, borçlu şikayetçi şirket adına çıkarılan ödeme emrinin Tebligat Kanununun 21.maddesine göre tebliğ edildiği görülmektedir. Yukarıda açıklandığı üzere tüzüğün 28.maddesindeki koşulların araştırılması gerekmediğinden bu yönüyle tebligat usulüne uygun yapılmıştır. Ancak, dosyada mevcut vekaletname ekinde yer alan imza sirkülerinden, tebligat çıkarılan adresin, ticaret siciline kayıtlı adresten farklı bir adres olduğu anlaşıldığından, 7201 Sayılı Kanunun 32. maddesi gözetilerek, tebliğ tarihinin düzeltilmesine karar verilmesi gerekirken yerinde olmayan yazılı gerekçe ile kabulü isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, sonuç itibariyle şikayetin kabulüne karar verildiğinden sonucu doğru olan kararın onanması yoluna gidilmiştir.
 
 SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru olan mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2011/11687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62770400)
 
 Bu durumda icra mahkemesince, öncelikle borçlunun usulsüz tebligat nedeniyle tebliğ tarihinin düzeltilmesi yönündeki başvurusu değerlendirilip, bunun sonucuna göre borca ve imzaya itirazlarının incelenmesi, yukarıda belirtilen şikayet ve itirazların reddedilmesi durumunda ise meskeniyet şikayetinin incelenebileceği düşünülmelidir. Mahkemece aksine gerekçelerle ve eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
@@ -41,6 +45,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2011/5935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57026700)
+
 7201 sayılı Tebligat Kanunu'nun 32. maddesinde "tebliğ usulüne aykırı yapılmış olsa bile muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih tebliğ tarihi addolunur." hükmüne yer verilmiştir. Somut olayda, takip talebi ve ödeme emrinde, .... Perakende .... .Hiz.A.Ş.’nin borçlu olarak gösterildiği ve yine ödeme emri tebligatının da anılan şirket adına çıkarıldığı görülmektedir. 03/02/2010 tarihinde, takip dosyasına sunulan itiraz dilekçesinde ise, beyanda bulunanın, borçlu şirket alt kiracısı ..... ...... ve Turizm İth.İhr.San.ve Tic.Ltd.Şti. olduğu belirtildiğine ve itiraz eden vekilinin, şikayetçi şirkete ait vekaletname ibraz etmediğine göre, borçlu şirketin takipten ve tebligattan haberdar olduğunun kabulü mümkün değildir.
 
 …
@@ -48,6 +54,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/5627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56806200)
 
 İİK'nın 168/5. maddesi gereğince borçlunun, borçlu olmadığı veya borcun itfa edildiği veya mehil verildiği veya alacağın zamanaşımına uğradığına veya yetkiye ilişkin itirazlarını beş gün içinde İcra Mahkemesine bildirmesi zorunludur. Somut olayda, ödeme emri tebliğ tarihine göre borçlu vekilinin İcra Mahkemesine başvurusu yasal 5 günlük sürede değil ise de, borçlu vekilinin şikayet dilekçesi ve temyiz dilekçesinden ödeme emri tebligatının usulsüzlüğüne yönelik olarak aynı mahkemenin 2009/2667 Esas sayılı dosyasından şikayette bulunulduğunun belirtildiği anlaşılmaktadır.
 
@@ -57,11 +65,15 @@ SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar�
 
 ## Yargıtay 12. HD 2011/4432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57763500)
+
 Borçlunun icra mahkemesine başvurusu usulsüz tebligata ve buna bağlı olarak haciz ihbarnamelerinin iptaline ilişkin olup, mahkemece 89/1. haciz ihbarnamesi tebligatına yönelik şikayetin, şikayetçi adersinde takipte taraf olmayan birlikte sakin oğlu O. S.'e yapıldığı anlaşıldığından reddine karar verilmesi doğru ise de, icra mahkemesince Tebligat Kanunu'nun 39. maddesine aykırı olarak yapılan şikayetçinin 89/2. haciz ihbarnamesi tebligatının usulsüzlüğüne ilişkin şikayetinin kabul edilerek Tebligat Kanunu'nun 32. maddesi uyarınca tebliğ tarihinin düzeltilmesine ve 89/3. haciz müzekkeresinin iptaline karar verilmesi gerektiği gözetilmeksizin eksik incelemeyle yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/26054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64401400)
 
 Usulsüz tebliğe ilişkin şikayetin, borçlunun tebligatın usulsüzlüğünden haberdar olduğu tarihten itibaren İİK.nun 16/1 maddesi uyarınca 7 günlük süre içerisinde icra mahkemesine bildirilmesi gerekir. Şikayetçi vekili, 15.1.2010 tarihli dilekçesinde usulsüz işlemi şikayet konusu yaptığına ve bu tarih dikkate alınarak şikayete konu işlemden daha önce haberdar olduğu tespit edilemediğine göre başvuru yasal 7 günlük sürededir.
 
@@ -70,6 +82,8 @@ Usulsüz tebliğe ilişkin şikayetin, borçlunun tebligatın usulsüzlüğünde
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/25326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63189500)
 
 İİK.nun 16.maddesine göre, kanunun halini mahkemeye bıraktığı hususlar müstesna olmak üzere icra ve iflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir.
 
@@ -83,6 +97,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/19165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66954100)
+
 7201 sayılı Tebligat Kanunu'nun 32. maddesinde, (tebliğ, usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur.) hükmüne yer verilmiştir. Borçlu, 15.10.2009 tarihinde takipten haberdar olduğuna göre, 20.10.2009 tarihinde harçlandırılan dilekçesiyle mahkemeye yaptığı başvurusu yasal (7) günlük sürededir.
 
 7201 sayılı Kanunu'nun 32. maddesi gereğince muhatabın usulsüz tebliği öğrendiği tarihten itibaren takibin şekline göre icra mahkemesine itiraz etmemiş olması, tebligatın usulsüzlüğünün tespiti halinde mal beyanında bulunma tarihi ve takip kesinleşmeden haciz konulamayacağı cihetle; varsa, hacizlerin kaldırılması sonucunu doğuracağından, borçlunun hukuki yararının da bulunması nedeniyle, mahkemece şikayetin incelenmesine engel teşkil etmez (HGK 27.06.2001 tarih ve 2001/12-543 E., 560 K.).
@@ -92,6 +108,8 @@ O halde, şikayet kabul edilerek 7201 sayılı Kanun'un 32. maddesi de gözetili
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2010/6364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63387900)
 
 7201 sayılı Tebligat Kanununun 32. maddeleri gereğince, tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih tebliğ tarihi addolunur. Borçlu adına gönderilen ödeme emrinin tebliğ işlemi Tebligat Kanununun 21. maddesi ile Tebligat Tüzüğünün 28. maddesine aykırıdır. Borçlu dilekçesinde tebliğ işleminden 05.06.2009 tarihinde haberdar olduğunu belirtmiş olup, İİK.un 16. maddesinde öngörülen yedi günlük şikayet süresi geçirildikten sonra 22.06.2009 tarihinde icra mahkemesine başvurmuştur. Bu durumda şikayet süreden sonra olmakla tebliğ işlemi kesinleşmiştir. Hukuk Genel Kurulunun 05.06.1991 tarih ve 1991/12-258 esas ve 1991/344 karar sayılı ilamında da açıklandığı üzere ( …
 
@@ -105,6 +123,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2010/3990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65401600)
+
 7201 Sayılı Tebligat Kanunun 32.maddesi gereğince "Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih tebliğ tarihi addolunur". Borçlu adına gönderilen ödeme emrinin tebliğ işlemi icra hakimliğinin gerekçesinde de yasaya uygun olarak açıklandığı üzere usulüne göre yapılmamıştır. Borçlu vekili icra mahkemesine sunduğu şikayet dilekçesinde tebliğ işleminden 31.03.2009 tarihinde haberdar olduklarını açıklamış ise de, tebligatın usulsüzlüğüne ilişkin şikayet İİK'nun 16.maddesinde öngörülen yedi günlük şikayet süresi geçirildikten sonra 18.05.2009 tarihinde icra hakimliğine başvurmuştur. Bu durumda şikayet süreden sonra olmakla tebliğ işlemi kesinleşmiştir. Hukuk Genel Kurulu'nun 05.06.1991 tarih ve 1991/12-258 esas ve 1991/344 karar sayılı ilamında da açıklandığı üzere usulsüz tebliğ işlemini öğrenen muhatabın bu tebliği öğrendiği tarihten itibaren yedi gün içinde şikayet yolu ile tebligatın usulsüzlüğünü icra mahkemesi önüne getirmesi gereklidir.
 
 Somut olayda borçlu, öğrenme tarihinden itibaren tebliğ tarihinin düzeltilmesi için yedi günlük şikayet süresini geçirdiğinden, şikayetin reddi gerekirken kabulüne karar verilmesi isabetsizdir.
@@ -112,6 +132,8 @@ Somut olayda borçlu, öğrenme tarihinden itibaren tebliğ tarihinin düzeltilm
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/25572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69014400)
 
 Somut olayda borçlu Y. B.a ödeme emri 7201 Sayılı Kanunun 21.maddesine göre tebliğ edildiği halde, muhatabın adreste bulunmama sebebi komşu, kapıcı, yönetici, zabıta amir ve memurlarından sorulmamış, haber verildiği bildirilen ve imzadan imtina eden komşunun ismi yazılmadığından sözü edilen tebligat bu haliyle usulsüzdür. 7201 Sayılı Tebligat Kanununun 32.maddesinde, "Tebliğ, usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur" hükmüne yer verilmiştir. Borçlu usulsüz tebligattan 18.01.2009 tarihinde haberdar olduğunu bildirmiş ve yasal (7) günlük şikayet süresi geçmeden 20.01.2009 tarihinde mahkemeye şikayette bulunmuştur.
 
@@ -121,11 +143,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2009/20791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61805100)
+
 Örnek 10 ödeme emri tebligatında ismi geçen komşu ...........'ın imzası tebliğ tutanağına alınmadığı gibi, tebellüğden imtina ettiğine dair bir şerh de düşülmediğinden Tebligat Kanunu'nun 21. maddesine göre yapılan 02.08.2007 tarihli tebliğ işlemi usulsüzdür. Borçlu 10.09.2007 tarihli talimat icra dairesince yapılan haciz sırasında takibe muttali olduğundan Tebligat Kanunu'nun 32. maddesi uyarınca bu tarih tebliğ tarihi sayılır. Ancak borçlu muttali olduğu 10.09.2007 tarihinden itibaren 7 günlük şikayet süresini geçirerek 02.11.2007 tarihinde icra mahkemesinde şikayette bulunduğundan şikayetin süreden reddi yerine, ödeme emri tebliğ tarihinin düzeltilmesi yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken onandığı anlaşılmakla, alacaklı vekilinin karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
 
 SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 30.06.2008 tarih ve 2008/13549-13822 sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2009/18233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62601300)
 
 Tebliğ tarihinin düzeltilmesi yönündeki başvuru şikayet niteliğinde olup, İİK’nun 16/1. maddesi gereğince bu işlemin öğrenildiği tarihten itibaren 7 gün içerisinde icra mahkemesine başvurulması zorunludur. Somut olayda, alacaklı tarafından temyiz dilekçesinin ekinde sunulan ve borçlu hakkında mal beyanında bulunmama suçundan dolayı açılan davanın görüldüğü Küçükçekmece İcra Ceza Mahkemesi’nin 2007/2416 esas sayılı dosyasının fotokopileri incelendiğinde; borçlu vekilinin 24.12.2007 tarihinde icra mahkemesine sunduğu dilekçe ile borçlunun takipten, şikayet dilekçesinin tebliği ile haberdar olduğunu iddia ettiği, buna ilişkin tebligatın ise 24.09.2007 tarihinde yapıldığı anlaşılmaktadır.
 
@@ -135,6 +161,8 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2009/17490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69522800)
+
 Mahkemece, borçlunun usulsüz tebligat dışında bir şikayet veya itirazda bulunmaması nedeniyle takibin kesinleştiği, dolayısiyle tebliğ tarihinin düzeltilmesinde hukuki yararının bulunmadığı belirtilerek şikayetin reddine karar verilmiştir.
 
 Borçlunun usulsüz tebligatı öğrendiği tarih olarak belirttiği 13.01.2009 tarihine göre icra mahkemesine şikayet veya itiraz etmemiş olması tebliğ tarihinin düzeltilmesine engel teşkil etmez. Tebligatın usulsüzlüğünün tespiti ile tebliğ tarihinin düzeltilmesi durumunda, buna bağlı olarak haciz uygulamasına başlanabilecek tarih ile mal beyanında bulunma tarihinin de değişeceği yada varsa takip kesinleşmeden önce konulan hacizlerin kaldırılabileceği nedenleriyle borçlunun şikayette hukuki yararı bulunmaktadır (HGK'nun 27.06.2001 tarih ve 2001/12-543 E, 2001/560 K. sayılı kararı). O halde şikayetin esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı gerekçe ile reddi isabetsizdir.
@@ -142,6 +170,8 @@ Borçlunun usulsüz tebligatı öğrendiği tarih olarak belirttiği 13.01.2009 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2009/14527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67610800)
 
 7201 Sayilı Tebligat Kanununun 32.maddesine göre "Tebliğ usulüne aykırı yapılmış olsa bile muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih tebliğ tarihi addolunur." Tebliğ tarihinin düzeltilmesi yönündeki istek şikayet niteliğinde olup, İİK'nun 16/1.maddesi gereğince bu işlemin öğrenildiği tarihten itibaren 7 gün içerisinde icra mahkemesine başvurulması zorunludur.
 
@@ -151,6 +181,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2009/11480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68708600)
+
 Tebligat Kanununun 32. maddesinde "Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih tebliğ tarihi addolunur." düzenlemesi yer almaktadır. Somut olayda şikayetçiye Tebligat Kanununun 21. maddesine göre yapılan tebligatlar, Tebligat Tüzüğü'nün 28. maddesine uygun olmadığından tebligatların usulsüzlüğü yönündeki karar gerekçesinde bir isabetsizlik yok ise de, yukarıdaki yasa hükmü gereği tebliğ tarihinin şikayetçinin öğrendiğini bildirdiği 07.04.2008 tarihi olarak düzeltilmesi ile yetinilmek gerekirken, tebligatların iptali yönünde hüküm tesisi doğru değildir.
 
 …
@@ -159,11 +191,15 @@ SONUÇ : Taraf vekillerinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2009/10489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69335000)
+
 7201 sayılı Teblilgat Kanunu'nun 32.maddesinde "tebliğ usule aykırı yapılmış olsa bile muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur" hükmüne yer verilmiştir. Borçlu usulsüz tebliğ işlemini öğrendiğini beyan ettiği 30.10.2008 tarihinden itibaren 7 günlük şikayet süresi içerisinde şikayet yolu ile tebligat usulsüzlüğünün icra mahkemesi önüne getirmesi gerekirken bu süre geçirildikten sonra 17.11.2008 tarihinde icra mahkemesine başvurulduğu anlaşılmıştır. Bu nedenle bu şikayetin icra mahkemesince süreden reddi yerine ödeme emri tebliğ tarihinin düzeltilmesine karar verilmesi isabetsizidir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) no'lu bentte yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2008/17953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71072400)
 
 7201 Sayılı Kanunun 32. maddesi gereğince tebligatın usulsüz olması halinde muhatabı tebliğden haberdar olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih tebliğ tarihi olarak kabul edilir. Öğrenme tarihi bildirilmemiş ise en geç şikayet tarihinde öğrendiğinin kabulü gerekir. Muhatabın usulsüz tebliği daha önce öğrendiği yazılı belge ile ispatlanabilir. Bu bildirimin doğru olmadığı hususunda tanık dinlenemez ise de, öğrenme tarihi ile ilgili olarak yazılı belge sunulması halinde tebliğ tarihinin buna göre düzeltilmesi zorunludur. İcra takip dosyasında 25.01.2008 tarihinde yapılan haciz işlemi sırasında hazır olan müdür yardımcısı S. Ç. da yukarıda belirtilen imza sirkülerine göre borçlu şirketi temsile yetkili olmadığından, adı geçenin huzuru ile yapılan haciz nedeniyle borçlunun takibi öğrendiğinin kabulü de mümkün değildir.
 
@@ -173,17 +209,23 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2008/9030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72411900)
+
 Takibin şekline bakılmaksızın takip borçluları kendilerine tebliğ olunan ödeme emri veya icra emrinin usulsüz tebliğ edildiğinden bahisle icra mahkemesine usulsüz tebliğe muttali olunan tarihten itibaren 7 gün içinde şikayette bulunabilirler. Mal beyanında bulunma takibin kesinleşmesinden önce konulan hacizlerin kaldırılmasının söz konusu olduğu hallerdeki şikayette borçlunun hukuki menfaati vardır (HGK. 27.6.2001 tarih 2001/12-543 E.-2001/560 K.). Mahkemece bu nedenle şikayetinin esasının incelenmesi gerekirken hukuki menfaatinin yokluğundan bahisle istemin reddi isabetsizdir.
 
 SONUÇ : Borçlular vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/14709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75081200)
+
 Bu durumda, başvurunun tebligatın usulsüzlüğüne ilişkin olduğunun kabulü ile 7201 sayılı Kanunun 32. maddesi gereğince muttali olunan tarihinin tespitiyle, şikayetin süresinde olması halinde,Tebligat usulsüzlüğü şikayetinin incelenmesi ve öğrenme tarihinin tesbitiyle yetinilmesi gerekirken, takip dayanağı belgenin İİK.nun 68. maddesinde sayılan belgelerden olmadığından bahisle gecikmiş itirazın kabulü ile takibin ve ödeme emrinin iptaline karar verilmesi isabetsizdir …
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 20. HD 2007/3627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901187000)
 
 Dava, kıymet takdirine itirazla birlikte usulsüz tebligat nedeniyle icra muamelesini şikayet istemidir.
 
@@ -193,11 +235,15 @@ Dava, kıymet takdirine itirazla birlikte usulsüz tebligat nedeniyle icra muame
 
 ## Yargıtay 12. HD 2007/668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72739900)
+
 Şikayetçi adına takibin borçlusuna yapılan yukarıda özetlenen tebligatlar adı geçenin 7201 sayılı Kanun'un 39.maddesine göre takipte hasım olarak ilgisi bulunduğu için geçersiz sayılacağından, bu nedenle de çıkarılan 89/2-3 haciz tebliği de usulsüz ve geçersiz olacağından iptaline ve o halde, mahkemece 7201 sayılı Tebligat Kanunu'nun 32.maddesi gözetilerek şikayetin kabulüyle 89/1 haciz müzekkeresine muttali olunan tarihin tebliğ tarihinin 04.05.2005 olarak tespitine ve sair dava nedenleri konusunda inceleme yapılarak oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/25207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66782300)
 
 Borçlu ....... adına gönderilen ödeme emri tebligatı 26.08.2002 tarihinde ve 7201 sayılı kanunun 35. maddesine göre yapılmıştır. Adı geçen borçlunun 11.4.2006 tarihinde icra mahkemesine başvurarak tebligatın usulsüz olduğunu öne sürmesinden sonra, mahkemece, öğrenme tarihi belirlenip tebliğ tarihinin 7201 sayılı kanunun 32. maddesi gereğince 10.4.2006 olarak düzeltildiği görülmektedir.
 
@@ -207,6 +253,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2006/23492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/68110800)
+
 7201 sayılı Tebligat Kanunu'nun 32.maddesi gereğince (Tebliğ, usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur.) Bu nedenle, mahkemece tebliğ işleminin usulüne uygun bulunmadığının saptanması halinde şikayetçinin tebliğ işleminden hangi tarihte haberdar olduğunun araştırılması buna göre şikayetin süresinde olup olmadığının denetlenmesi ve bundan sonra bu madde hükmüne göre tebliğ tarihinin düzeltilmesi zorunludur.
 
 …
@@ -214,6 +262,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2006/21419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74170300)
 
 7201 sayılı kanunun 32. maddesinde; (Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğ işleminden haberdar olmuş ise, muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur.) Görüldüğü üzere, tebligatın usulsüz olarak yapılması halinde, tebliğ işlemi mutlaka batıl olmayıp, muhatap tarafından öğrenildiği tarihte geçerli olur. Borçlunun tebligatın usulsüzlüğünü şikayet etmesi halinde mahkemece tebliğ işleminden muhatabın haberdar olduğu gün belirlenmeli ve tebliğ tarihi öğrenme tarihi olarak düzeltilmelidir. (HGK.nun 5.6.1991 tarih ve 1991/12-258 E. 1991/344 K.)
 
@@ -223,6 +273,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2006/17941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73201500)
+
 Ödeme emrinin tebliğ işlemindeki usulsüzlükten söz edilerek, tebliğ tarihinin düzeltilmesi istemi memur muamelesini şikayet niteliğindedir (HGK'nun 05.06.1991 tarih ve 1991/12-258 E. 344 K.) (HGK'nun 29.12.1993 tarih ve 1993/118-778 E, 876 K.). Bu konuda icra mahkemesince işin esası hakkında bir karar verilmediği sürece icra müdürü, boçlunun itirazını değerlendirirken tebliğ tarihinin dosyada gözüken haline göre karar vermek zorundadır. Zira, icra müdürünün tebliğ tarihini düzeltme yetkisi yoktur. Bu nedenle şikayetçinin isteminin esastan incelenip sonuçlandırılmasında hukuki yararı vardır. İcra müdürü bu kararı esas alarak itirazın süresinde olup olmadığını belirleyecektir.
 
 …
@@ -231,11 +283,15 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2006/12323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69309100)
+
 7201 Sayılı Kanununun 32.maddesi gereğince borçlunun usulsüz tebliğden haberdar olduğunu beyan ettiği tarihte takibin şekline göre itiraz etmemiş olması tebligatın usulsüzlüğüne ilişkin şikayetin incelenmesine engel teşkil etmez. Borçlunun tebligatın usulsüzlüğünün tesbiti halinde mal beyanında bulunacağı ve takip kesinleşmeden haciz konulamayacağı cihetle uygulanan hacizlerin kaldırılacağı açısından şikayette hukuki yararı vardır.(HGK.nun 27.06.2001 gün ve 2001/12-543 E. - 2001/560 K. sayılı kararı) Bu nedenle mahkemenin ret gerekçesi yerinde değil ise de, İİK.nun 58/2.maddesinde her ne kadar takip talepnamesinde vergi kimlik numaralarının yazılması öngörülmüş ise de, bu eksiklik icra müdürünün talebi üzerine her zaman giderilebileceğinden ve anılan husus takip talepnamesinde asli unsur niteliğinde olmadığından şikayetin bu nedenle reddi gerekeceğinden sonucu doğru mahkeme kararının onanması cihetine gidilmiştir.
 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 12. HD 2006/11644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67071400)
 
 Borçlu adına çıkarılan tebligat 04.04.2006 tarihinde aza imzasına tebliğ edilmiş, borçlu 17.11.2005 tarihli dilekçe ile Ankara 1. İcra Müdürlüğüne itiraz ederek takipten 14.11.2005 tarihinde haberdar olduğunu belirterek hacze itirazını bildirmiştir. Borçlu icra mahkemesine verdiği dilekçesinde ise usulsüz tebligata ilişkin şikayetin süresiz olduğunu belirterek tebligatın iptalini talep etmiş, mahkemece tebligat usulsüz kabul edilerek öğrenme tarihinin 14.11.2005 olarak belirlenmesine karar verilmiştir. Muhatabın usulsüz tebliği öğrendiği tarih, tebliğ tarihi sayılır. Borçlu şikayet dilekçesinde; tebliği 14.11.2005 tarihinde öğrendiğini belirttiğinden ve gerekse ibraz edilen 03.06.2005 tarihli protokole göre de hakkında yapılan takibi bu tarih itibarı ile öğrenmiş olduğu anlaşıldığından, bu tarihler dikkate alındığından borçlu Tebligat Kanunu'nun 32. maddesine dayalı usulsüz tebligata ilişkin şikayetini yasal 7 günlük süre içerisinde icra mahkemesine başvurarak tebliğ tarihinin düzeltilmesini istememiştir. Mahkemece bu itibarla şikayetin süre aşımı nedeniyle reddine karar vermek gerekirken yazılı gerekçeyle şikayetin kabulüne karar verilmesi isabetsizdir.
 
@@ -261,6 +317,8 @@ Hukuk Dairesi'nin 09/09/2024 tarih, 2024/1621 Esas 2024/6877 karar sayılı bozm
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193254500)
 
 Şti. arasında noterde... ilçesi... köyü 1201 ada 1, 2 ve 3 parseller ile 1202 ada 6 parseldeki taşınmazlar için yapılmış 11/08/2014 ve 06/03/2015 tarihli taşınmaz satış vaadi ve arsa payı karşılığı inşaat sözleşmelerinin feshedildiği belirlenmiştir.Davacının davalı aleyhine 02/02/2022 tarihinde Büyükçekmece 3. İcra Dairesi'nin ... (yeni: Büyükçekmece İcra Dairesi'nin ...) esas sayılı dosyasında başlattığı, 3.000.000-TL bedelli 22/03/2017 (takipte bu şekilde belirtilmiş) tanzim tarihli 20/07/2017 vadeli senede istinaden kambiyo senetlerine mahsus haciz yoluyla icra takibinde, takip dayanağı incelemeye konu davadaki 3.000.000-TL bedelli 20/07/2017 vade tarihli senede istinaden 1.500.000-TL'nin tahsilini istemiştir.Büyükçekmece 1. İcra Hukuk Mahkemesi'nin 2022/652 esas ve 2022/1473 karar sayılı dosyasında, ödeme emrinin usulsüz tebliğ edildiği, senet teminat senedi olduğundan ve zamanaşımına uğradığından kambiyo senedi niteliğinin bulunmadığından kambiyo takibi yapılamayacağı ileri sürülerek takibin iptalinin istenildiği, mahkemece davanın kabulüyle takibin iptaline karar verildiği; karara karşı taraflarca istinafa başvurulduğu, İstanbul BAM 23.
 HD'nin 2022/4289 E., 2025/565 K. sayılı ve 03/04/2025 tarihli ilamıyla, borçlunun usulsüz tebligat şikayetinin reddine karar verilmesi gerektiği, bu nedenle kambiyo şikayetinin de süresinde olmadığı, borçlunun bu yöne ilişkin isteminin de süre aşımı nedeniyle reddinin gerektiği gerekçesiyle, davacı-borçlunun istinaf başvurusunun esastan reddine; davacı-alacaklının istinaf başvurusunun kabulüyle kararın kaldırılmasına, davacının usulsüz ödeme emri tebliği şikayetini reddine, sair borca ve takibe itirazının süre aşımından reddine karar verildiği; kararın davacının temyizi üzerine Yargıtay 12. HD'nin 22/10/2025 tarihli ilamıyla onandığı ve aynı tarihte kararın kesinleştiği belirlenmiştir Davaya konu 3.000.000-TL bedelli senette keşidecinin davalı ..., lehtarın davacı ..., düzenleme tarihinin 22/09/2017, vade tarihinin 20/07/2017, olduğu görülmüştür. Büyükçekmece 1.

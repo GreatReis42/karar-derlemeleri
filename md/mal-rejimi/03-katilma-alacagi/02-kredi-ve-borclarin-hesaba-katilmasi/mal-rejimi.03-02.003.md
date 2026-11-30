@@ -8,8 +8,8 @@ konu:
   - "II. KREDİ VE BORÇLARIN HESABA KATILMASI"
 bolum: "03-02"
 parca: "3/5"
-sira: "2256-2292"
-karar_sayisi: 37
+sira: "2258-2293"
+karar_sayisi: 36
 onceki: "mal-rejimi.03-02.002.md"
 sonraki: "mal-rejimi.03-02.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1dH645N1EIDHusmCfsWvNWn2kyTim3a8q/view"
@@ -18,19 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # II. KREDİ VE BORÇLARIN HESABA KATILMASI
 
-> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §3. KATILMA ALACAĞI › II. KREDİ VE BORÇLARIN HESABA KATILMASI · parça 3/5 · sıra 2256-2292. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
-
-## Yargıtay 8. HD 2019/1585 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645427000)
-
-01.01.2002 tarihinden önce 743 Sayılı Türk Kanunu Medenisi'nin (TKM) yürürlükte olduğu dönemde, eşler arasında yasal mal ayrılığı rejimi geçerliydi (TKM mad.170). TKM'de, mal rejiminin tasfiyesine ilişkin düzenleme mevcut olmadığından, eşlerin bu dönemde edindikleri mal varlığının tasfiyesine ilişkin uyuşmazlık, aynı Kanun'un 5.maddesi yollamasıyla Borçlar Kanunu'nun genel hükümleri göz önünde bulundurularak "katkı payı alacağı" hesaplama yöntemi kurallarına göre çözüme kavuşturulmalıdır. Zira Borçlar Kanun'u, Medeni Kanun'un tamamlayıcısı olarak kabul edilmiştir (eBK mad. 544, TBK mad. 646).
-
-## Yargıtay 8. HD 2019/1020 K.
-
-[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490002000)
-
-Kiptaş'a ödenen bedelin 44.000,00 TL'si bankadan 13.05.2006 tarihinde davalı adına çekilen konut kredisi ile karşılanmış, 120 ay vadeli kredinin bir kısım taksitleri mal rejiminin sona erdiği boşanma dava tarihinden sonraya isabet etmektedir. Bu şekilde iki döneme yayılan kredi borcu ödeme tablosu mevcut olduğunda; öncelikle, mal rejiminin sona erdiği tarihte henüz vadesi gelmediği için ödenmemiş kredi borç miktarının, toplam kredi borcuna oranı bulunur. Sonra bulunan bu kredi borç oranının, taşınmazın toplam satın alım bedeli karşısındaki oranına dönüşümü gerçekleştirilir. Tespit edilen bu oranın, taşınmazın tasfiye tarihindeki (karara en yakın) sürüm (rayiç) değeri ile çarpılmasıyla borç miktarı belirlenir. Bu ilke ve esaslara göre saptanan taşınmazın borç miktarı, tasfiye tarihindeki sürüm değerinden düşüldükten sonra kalan miktar, değer artış payı ve/veya artık değere katılma alacağı hesaplamasında göz önünde bulundurulur. Somut olayda ise davalı lehine denkleştirme yapılırken izah edilen şekilde oranlama yapılmadığı, sadece mal rejimi sona erdikten sonra kalan kredi borcunun, meskenin tasfiye tarihi itbariyle sürüm değerinden düşümü ile yetinildiği anlaşılmaktadır.
+> Av. Hakan Dimdik, "Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar" › §3. KATILMA ALACAĞI › II. KREDİ VE BORÇLARIN HESABA KATILMASI · parça 3/5 · sıra 2258-2293. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 8. HD 2019/774 K.
 
@@ -250,3 +238,9 @@ Mahkemece, yukarıda açıklanan yasal düzenleme, Dairemiz ilke ve uygulamalar�
 
 Eşin talep hakkı, edinilmiş malın mülkiyetine yönelik bir ayni hak olmayıp, malın değeri üzerinden hesaplanan bir alacak hakkı niteliğinde olduğundan; karşılıksız kazandırma veya devrin yapıldığının tespit edilmesi halinde, işlemin (tasarrufun) iptaline karar verilemez ve eşle birlikte üçüncü kişi davalı olarak gösterilse bile, bu aşamada davacı lehine hüküm altına alınan katılma alacağından üçüncü kişi sorumlu tutulmaz. Üçüncü kişi hakkında eşle birlikte dava açılması halinde; kararda TMK. 229. maddesindeki amaç ve doğrultuda üçüncü kişi lehine kazandırma veya devir yapıldığının tespit edilmiş olması yeterlidir. İlk aşamada hüküm davalı eski eş yönünden karara bağlanacak ve davalı eski eş yanında davalı gösterilen üçüncü kişi yönünden bu dava aynı zamanda TMK.229/2-son maddesindeki ihbar işlevini de yerine getirmiş olacaktır.
 Bu sonuç, ancak hüküm altına alınan katılma alacağının tahsili aşamasında borçlu eşin malvarlığı ya da terekesinin borcu ödemeye yetmediğinin anlaşılması durumunda, sonradan üçüncü kişi aleyhine eksik kalan ve kazanılan miktarla sınırlı olarak alacak davası açılabileceği; bir başka anlatımla, borçlu eşin malvarlığı veya terekesi tasfiye borcunu ödemeye yetiyorsa, hiçbir zaman lehine kazandırma yapılan üçüncü kişi davacıya ödenecek katılma alacağından sorumlu tutulmayacağına ilişkin TMK. 241. maddesi hükmüyle de uyumlu olacaktır.
+
+## Yargıtay 8. HD 2016/8618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238184700)
+
+Dinlenen tanık beyanları, delil olarak sunulan banka dekontları ve geri çevirme sonucu ... ve ...'tan getirtilen kredi belgelerine göre ... plakalı aracın anılan ...'den alınan 15.000-TL ve ...'tan alınan 9.000-TL krediler kullanılarak dosya arasında bulunan araç satış sözleşmesine göre 33.500-TL'ye alındığı, boşanma davasının açıldığı 13.10.2011 tarihinde bu aracın davalı tarafından 3.kişiye satıldığı anlaşılmaktadır. Mal rejiminin sona erdiği tarih olan boşanma dava tarihine kadar 36 ay taksitli bu kredilerin 15'er taksidinin ödendiği, boşanma dava tarihinden sonraya 21'er taksidinin kaldığı anlaşılmaktadır. HMK'nun 230/2.maddesi uyarınca, her borç ilişkin olduğu mal kesimini yükümlülük altına sokar. Bu nedenle mal rejiminin sona erdiği tarih itibariyle kalan kredi borçlarının edinilmiş mal olan ... plakalı aracın borcu olarak kabul edilerek denkleştirilmesinin yapılması gerekir.

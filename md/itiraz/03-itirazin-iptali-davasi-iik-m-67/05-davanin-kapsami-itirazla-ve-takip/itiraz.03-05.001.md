@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2026/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208041500)
+
 5\.
 
 …
@@ -50,6 +52,8 @@ Bu durumda, itirazın iptali kararı tamamen kaldırıldığı için borçlular�
 
 ## Yargıtay HGK 2025/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152352000)
+
 5\.
 
 …
@@ -61,6 +65,8 @@ Davalı vekili; azlin haklı nedenlere dayandığını zira davacının müvekki
 Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde; davacı avukat ... tarafından, davalı ...’nun vekili olarak dava dışı kişi aleyhine vekâletin kötüye kullanılması nedeniyle Karşıyaka 2. Asliye Hukuk Mahkemesinin 2010/423 Esas sayılı dosyası ile 17.12.20210 tarihinde 30.000,00 TL alacak davası açıldığı, yargılama sırasında alınan bilirkişi raporunda davaya konu taşınmazın değerinin 919.720,00 TL olduğunun belirlenmesi üzerine 01.03.2012 tarihinde avukatlık ücret sözleşmesi düzenlendiği, sözleşmenin 3. maddesinde tarafların sözleşme ile kararlaştırdıkları hukuki yardımlar için ödenecek vekâlet ücretinin 92.000,00 TL olarak kararlaştırıldığı, davanın ıslah edilmediği ve 04.04.2012 tarihinde davanın reddine karar verildiği, kararın temyiz edildiği ve bu aşamada davacı avukatın 29.03.2013 tarihinde azledildiği, temyiz incelemesi sonucunda davanın kabulüne karar verilmesi gerektiği yönündeki gerekçeyle kararın bozulduğu ve başka bir avukat tarafından takip edilmeye başlanan dosyada taleple bağlı kalınarak 30.000,00 TL alacak yönünden davanın kabulüne dair verilen kararın onandığı, daha sonra açılan itirazın iptali davasıyla geri kalan bedelin talep edildiği anlaşılmaktadır.
 
 ## Yargıtay HGK 2024/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103910100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Hatay ili, Kırıkhan ilçesi, Halepli-Bayraktar-Zafer Toka Hudut Hattına acil fiziki güvenlik sistemi yapım inşaatı işi için davalı ile 05.10.2016 tarihli sözleşme imzaladığını, müvekkilinin yaptığı işler için düzenlediği faturalara karşılık davalıdan bir kısım ödemeler aldığını, ancak davalının faturalardan kaynaklanan bakiye tutarı ödemediğini, bunun üzerine davalı aleyhine Ankara 28. İcra Müdürlüğünün 2017/17632 Esas sayılı dosyasında 600.000,00 TL tutarındaki alacağın tahsili için icra takibi başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

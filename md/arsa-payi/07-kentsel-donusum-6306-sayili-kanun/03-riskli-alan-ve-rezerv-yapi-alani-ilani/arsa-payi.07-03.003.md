@@ -54,6 +54,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve
 
 ## Danıştay 4. D. 2024/4083 E., 2024/7942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117635400)
+
 Bu açıklamalar çerçevesinde, uyuşmazlıkta, dava konusu edilen 6306 sayılı Kanun'un maddesi kapsamında riskli alan ilanına ilişkin Cumhurbaşkanlığı Kararına karşı Resmî Gazete’de yayımı tarihinden itibaren dava açılabileceği belirtilmiştir. Ancak riskli alan kararları için otuz günlük özel dava açma süresi öngörülmüş ise de; Anayasa'nın 40. maddesi gereğince, kanunlarda özel başvuru yolu ve dava açma süresi öngörüldüğü hallerde bunun ilgililere açıkça ve ayrıca bildirilmesi gerektiğinden, bu husus işlemde açıklanmadığından, riskli alan kararının Resmî Gazete’de yayım tarihinden itibaren 60 günlük genel dava açma süresi içerisinde dava konusu edilebileceğinin kabulü gerekmektedir.
 
 Dosyanın incelenmesinden; Ankara İli, Altındağ İlçesi, ... Mahallesinin de (eski ... Mahallesi) bulunduğu alanın 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun 2. maddesi uyarınca riskli alan olarak ilanına ilişkin 22/04/2013 tarih ve 2013/4654 sayılı Bakanlar Kurulu Kararının 17/05/2013 tarihli, 28650 sayılı Resmi Gazete'de yayımlandığı, akabinde 6704 sayılı Kanun'un 25. maddesi ile 6306 sayılı Kanun'a eklenen Ek 1. maddenin 2. fıkrasında; "Riskli alan kararına karşı Resmî Gazete’de yayımı tarihinden itibaren dava açılabileceği, uygulama işlemleri üzerine riskli alan kararına karşı dava açılamayacağı" düzenlemesinin 26/04/2016 tarih ve 29695 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girdiği, davanın ise 17/12/2024 tarihinde açıldığı anlaşılmıştır.
@@ -69,6 +71,8 @@ Davalı tarafından; idarelerinin herhangi bir kusurunun bulunmadığı, bilirki
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/2021 E., 2024/7647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191238800)
 
 Bu durumda; uyuşmazlığın Samsun İlinde bulunan ve davacının mülkiyet iddiasının olduğu taşınmazının da bulunduğu alanın rezerv yapı alanı olarak ilan edilmesine ilişkin işlem ile buna bağlı olarak gerçekleştirilecek ihale işleminden kaynaklandığı, davanın görüm ve çözümünde 2577 sayılı Kanunun 34/1. maddesi uyarınca taşınmazların bulunduğu yer idare mahkemesi olan Samsun İdare Mahkemesi'nin yetkili olduğu anlaşılmıştır.
 
@@ -202,7 +206,7 @@ Dava konusu 11/02/2015 tarih ve 2015/7284 sayılı Bakanlar Kurulu kararının d
 
 …
 
-UYAP üzerinde yapılan incelemede, davacılardan Cenab Kobal tarafından Rize ili, Hemşin ilçesi, ... Mahallesinde ilan edilen rezerv yapı alanı içerisinde bulunan özel mülkiyete konu parsellerin Toplu Konut İdaresi Başkanlığı tarafından acele kamulaştırılması için alınan 17.09.2019 tarihli, 1553 sayılı Cumhurbaşkanı kararının dava konusu edildiği Danıştay Altıncı Dairesinin E:2019/19466 sayılı dosyasındaki bilgi ve belgelerden, 6306 sayılı Kanun kapsamında Rize ili, Hemşin ilçesi, ...
+UYAP üzerinde yapılan incelemede, davacılardan ... tarafından Rize ili, Hemşin ilçesi, ... Mahallesinde ilan edilen rezerv yapı alanı içerisinde bulunan özel mülkiyete konu parsellerin Toplu Konut İdaresi Başkanlığı tarafından acele kamulaştırılması için alınan 17.09.2019 tarihli, 1553 sayılı Cumhurbaşkanı kararının dava konusu edildiği Danıştay Altıncı Dairesinin E:2019/19466 sayılı dosyasındaki bilgi ve belgelerden, 6306 sayılı Kanun kapsamında Rize ili, Hemşin ilçesi, ...
 Mahallesi sınırları içinde yer alan parseller üzerindeki mevcut yapılaşmaların büyük çoğunluğunun gecekondu, kaçak ve çarpık yapılardan meydana gelmesi, alt yapılarının yetersiz olması nedeniyle bölgedeki yapıların tasfiye edilmesinin gerektiği, bu yapıların bulunduğu alanlarda mülkiyet, imar, altayapı gibi sorunların çözülemediği dikkate alınarak ilçenin planlı gelişmesini ve hak sahibi olan vatandaşlara gereken konut ve dükkan imalatının sağlanabilmesi, bu yolla yöresel özellikleri ile ön plana çıkan bir yaşam alanının ortaya çıkmasının sağlanmasını teminen Çevre ve Şehircilik Bakanlığı tarafından uyuşmazlığa konu alanın 6306 sayılı Kanun kapsamında 24.07.2019 tarihli, 172203 sayılı olur ile "rezerv yapı alanı" "ilan edildiği bu kapsamda yapılması gereken işlemler için TOKİ'nin yetkilendirildiği, daha sonra 18.09.2019 tarihli Resmi Gazetede yayınlanan 17.09.2019 tarihli 1553 sayılı Cumhurbaşkanlığı kararı ile 6306 sayılı Kanunun 6. maddesi uyarınca Toplu Konut İdaresi Başkanlığı tarafından acele kamulaştırılmasına karar verildiği anlaşılmıştır.
 
 …

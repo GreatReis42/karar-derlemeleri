@@ -106,6 +106,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2026/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203853200)
+
 Davalı vekili cevap dilekçesinde; senetteki keşideci...Yapı...Ltd.
 
 …
@@ -115,6 +117,8 @@ Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması ger
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2026/850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208271400)
 
 Davacılar vekili asıl dava dilekçesinde; müvekkilleri ile davalı ve dava dışı...
 
@@ -153,6 +157,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan 
 
 ## Yargıtay 11. HD 2026/473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199033800)
+
 Davacı vekili dava dilekçesinde; davalının aynı zamanda oğlu olan müvekkilleri murisi ...'yı gerçek dışı borçlandırmak üzere müvekkili ...’ın miras ve mal rejimi tasfiyesinden kaynaklı haklarına kavuşmasını engellemeyi amaçladıklarını ve bu doğrultuda muris ...'nın annesi davalıya muvazaalı şekilde 10.09.2009 düzenleme, 10.01.2011 vade tarihli 500.000,00 TL miktarlı bono keşide ettiğini, daha sonra 21.04.2011 tarihinde ... . İcra Müdürlüğünün 2011/2734 E.
 
 …
@@ -170,6 +176,8 @@ V. SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... vekili ile davalı veki
 
 ## Yargıtay 9. HD 2025/8405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189279500)
+
 Davalı vekili cevap dilekçesinde; davacının nakde sıkışması sebebiyle müvekkiline ödünç para talebinde bulunduğunu, müvekkilinin o dönem ödünç verecek durumu olmaması sebebiyle davacının dava dışı Y.D'den borç para alması konusunda kendisine yardım etmesini müvekkilinden talep ettiğini, dava dışı Y.D'nin ancak müvekkilinin kefil olması durumunda ödünç verebileceğini beyan etmesi üzerine taraflar arasında ödünç verilen miktarlı icra takibine konu kambiyo senedi düzenlenerek vade tarihinde ödenmek üzere verildiğini, senedin zamanında ödenmemesi üzerine dava dışı Y.D. tarafından icra takibi başlatıldığını, davacı tarafın ödünç aldığı parayı icra zoruyla ödediğini, davacı iddialarının gerçeği yansıtmadığını, aksinin kabulü hâlinde dahi alacağın varlığı yargılamayı gerektirdiğinden icra inkar tazminatına hak kazanılmasının mümkün olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -181,6 +189,8 @@ Antalya 3. Asliye Ticaret Mahkemesinin 24.10.2024 tarihli 2024/420 Esas ve 2024/
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/7762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199855800)
 
 Davalı ... Ltd.
 
@@ -195,6 +205,8 @@ tarafın aksi yöndeki savunmasının, ispat yükünü değiştirmeyeceği, ispa
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/7634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199916300)
 
 Davacı vekili dava dilekçesinde; davalı tarafından müvekkili aleyhine ... 5. İcra Müdürlüğü'nün 2022/...
 
@@ -217,6 +229,8 @@ Somut olaya dönüldüğünde; takip konusu bononun vade tarihinin 03.01.2022 ol
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/6927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201116400)
 
 Davacı vekili dava dilekçesinde; Manisa Valiliği Defterdarlık Kanun Hükmünde Kararname İşlemleri İl Bürosu'nun talebi üzerine Manisa Valiliği Defterdarlık Muhakemat Müdürlüğü'nün 16.03.2017 tarihli yazısıyla Turgutlu Mal Müdürlüğünden; Kanun Hükmünde Kararname (KHK) ile kapatılan kurumlar arasında bulunan ... Eğitim Yayıncılık İnşaat Ticaret A.Ş.'de (Özel ... Okulları) bulunan ve kapatılan kurum malvarlığına dahil edilmesi gereken 102 adet kambiyo senedinin ve 11 adet çekin tahsil edilmesi gerektiğini, bu evraklar arasındaki 16 adet senedi davacının düzenlediğini, bu senetlerin vade tarihlerinin 2018, 20 19... yıllarının değişik ayları olduğunu, bu senetlerin vade tarihlerine kadar Turgutlu Malmüdürlüğü tarafından muhafazası ile vade tarihi geldiğinde alacağın tahsili için gerekli işlemlerin yapılmasının talep edildiğini, davacının, işbu senetler yönünden KHK ile kapatılan ...
 

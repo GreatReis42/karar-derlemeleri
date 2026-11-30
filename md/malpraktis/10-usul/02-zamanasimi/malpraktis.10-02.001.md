@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038567600)
+
 Davacı vekili; 20.07.2003 tarihinde sevk ve idaresindeki araç ile yol kenarında bulunan müvekkiline çarparak yaralanmasına neden olduğunu, müvekkilinin bu kaza nedeniyle günlerce iş ve gücünden kaldığını, bakıma muhtaç hâle geldiğini ve tedavi gördüğünü, maddi ve manevi olarak zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi ve 5.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 14.11.2016 tarihli dilekçe ile 6.062,22 TL geçici iş göremezlik, 75.022,58 TL sürekli iş göremezlik tazminatı toplamı olmak üzere maddi tazminat taleplerini 81.084,80 TL olarak ıslah ettiklerini bildirmiş, 05.01.2017 tarihinde ıslah harcını ikmal etmiştir.
 
 …
@@ -36,6 +38,8 @@ Maluliyet oranında bir artma olduğu taktirde, bu durum yeni bir olgu olarak de
 gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2021/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720124200)
 
 Mahkemece 07.04.2004 tarihli duruşmada SSK ile davalı doktorlar hakkındaki davanın mahkemenin görevsizliği nedeniyle reddine, davalı şirket hakkındaki davanın ise tefrikine karar verilmiş olup eldeki davaya davalı şirkete karşı devam edilmiştir.
 
@@ -55,6 +59,8 @@ Davalı .... İnşaat Petrol Ürünleri Sanayi ve Ticaret Limited Şirketi vekil
 
 ## Yargıtay HGK 2019/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510865200)
+
 Davalılar, zamanaşımı olduğunu savunarak davanın reddini dilemişlerdir.
 
 Mahkemece, zararın öğrenildiği 11.5.2006 tarihinden dava tarihine kadar 5 yıllık zamanaşımı süresi dolduğundan davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
@@ -68,6 +74,8 @@ Direnme yolu ile Hukuk Genel Kurulu önüne gelen uyuşmazlık, doktor hatası i
 S O N U Ç: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1222815200)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekilleri tarafından temyiz edilmiş, davalı ... Hastanesi A.Ş. vekilince temyiz incelemesinin duruşmalı yapılması talep edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.03.2026 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -85,11 +93,15 @@ Temyiz olunan Mahkeme kararının 2 nolu bentte açıklanan nedenlerle davalı h
 
 ## Yargıtay 3. HD 2026/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1220284200)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ıslah ile artırılan maddi tazminat tutarının doğum tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesi gerektiği, manevi tazminatlar yönünden 16.000,00 TL vekalet ücretine hükmedilmesi gerekirken 15.000,00 TL vekalet ücretine hükmedildiği, davacı çocuğun 13.07.2014 tarihinde doğduğu, davacıların zararın niteliği ve kapsamını 24.05.2017 tarihli ... Üniversitesi Adli Tıp Kurumu Başkanlığı tarafından alınan rapor ile öğrendiği, bu tarihten itibaren birleşen dava tarihi 10.07.2024 tarihine kadar 5 yıllık zamanaşımı süresinin geçtiği, aynı şekilde ceza zamanaşımı süresinin de olay tarihinden başlayacağı görülmekle, çocuğun doğumu ve birleşen dava tarihi arasında 8 yıllık zamanaşımı süresi geçtiği gerekçesiyle, davalı Hastane, ..., ve ...
 Sigorta A.Ş. vekillerinin istinaf taleplerinin ayrı ayrı esastan reddine, davacılar vekili ile davalı ... vekilinin istinaf taleplerinin kısmen kabulüne, Mahkemenin 13.11.20 24... .02.2025 tarihli tavzih kararının kaldırılmasına, yeniden esas hakkında hüküm kurulmak suretiyle, asıl davanın kısmen kabulü ile, bakıcı gideri toplamı 1.213.063,93 TL'nin doğum tarihi olan 13.07.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ... Sağlık Hizmetleri Tur. İnş. ve Tic. A.Ş.den müştereken ve müteselsilen tahsiline, asıl davada çalışma gücü kaybı bedeli olan 928.628,23 TL'nin 13.07.2014 doğum tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ... Sağlık Hizmetleri Tur. İnş. ve Tic. A.Ş.den müştereken ve müteselsilen tahsiline, baba ... için 25.000,00 TL, anne ... için 25.000,00 TL, ... için 40.000,00 TL ve kardeş ... için 10.000,00 TL olmak üzere toplam 100.000,00 TL manevi tazminatın doğum tarihi olan 13.07.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ... Sağlık Hizmetleri Tur. İnş. ve Tic.
 A.Ş.den müştereken ve müteselsilen tahsiline, davalı ... yönünden davanın reddine, tedavi giderleri için talep edilen 2.000,00 TL yönünden davanın reddine, birleşen dava yönünden davanın kısmen kabulü ile kısmen reddine, davalı ... yönünden poliçe limitiyle sınırlı 400.000,00 TL'nin 13.07.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, davanın davalılar ... ve ... Sağlık Hizmetleri Tur. İnş. ve Tic. A.Ş. yönünden zamanaşımı nedeniyle reddine karar verilmiş; karara karşı, süresi içinde davacılar, davalılar ... Sigorta A.Ş., Hastane, ... vekilleri temyiz isteminde bulunmuşlardır.
 
 ## Yargıtay 3. HD 2026/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1234176200)
 
 Davacılar vekili; davacılardan ...'nin ikiz bebeklerine hamile kaldığı tarihten itibaren davalı doktorun gözetimi altında olduğunu, en son kontrolde davalı doktorun doğumu sezeryan ile yapılması gerektiğini ve sezeryanı davalı şirketin tıp merkezinde yapacağını söylediğini, 10.10.2005 tarihinde davalı doktorun davacı ...'yi ameliyata aldığını, bir saat sonra ikiz çocuklarının olduğunu, ancak davacının dört saat ameliyatta kaldığını, ameliyathaneye bu sırada birçok doktorun girip çıktığını, hasta yakınlarının ...'nin durumunun kötüye gittiğini anlayınca ...
 
@@ -109,6 +121,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/6254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207728500)
+
 Davacılar vekili; 11.07.2012 tarihinde müvekkili ...'nin... Hastanesinde 30 haftalık erken doğumla ikiz bebek dünyaya getirdiğini, ikizlerinin isminin ... ve ...olduğunu, davalılardan doktor ... nezaretinde yeni doğan çocukların yoğun bakım servisine yatırıldıklarını, her gün durumlarının iyi olduğunun sağlıklarının iyiye gittiğinin bildirildiğini, 49 gün sonra 28.08.2012 tarihinde... Tıp Fakültesine sevkedildiklerini, muayenelerinde...'in gözlerinin durumunun ciddi olduğunun ve ... hastası olduğunun söylendiğini, ameliyat ve tedaviler yapılmasına rağmen İstanbul .....
 
 …
@@ -127,6 +141,8 @@ Dairenin 07.04.2025 tarihli ilamıyla; Mahkemece bozma ilamında belirtilen huku
 
 ## Yargıtay 3. HD 2025/5107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183726900)
+
 Davacı vekili, müvekkilinin 11.10.2012 günü rahatsızlığı nedeni ile davalı hastaneye müracaat ederek diğer davalı doktora muayene olduğunu, bu muayene esnasında yanında daha önce devlet hastanesinde yaptırdığı tahlil sonuçlarını da götürdüğünü, davalı doktorun sadece bu tahlillere bakarak yeniden tahlil yaptırmadan, Guatr rahatsızlığı olduğunu, ertesi gün ameliyat edilmesi gerektiğini söylediğini, ameliyatın basit olduğunu ve 2 gün içinde taburcu olabileceğini belirterek kendisini ameliyata aldığını, ameliyattan 1 gün sonra durumunun ağırlaştığını, davalı doktorun kendisini tetkik ettikten sonra acil olarak ..
 
 …
@@ -143,6 +159,8 @@ durumu dikkate alındığında davacının duyduğu acı ve elemin kısmen de ol
 Davalı ... Tesisleri San. ve Tic. A.Ş. vekili; alınan tüm raporlardan da anlaşılacağı üzere davalı doktor ve müvekkil hastanenin herhangi bir kusuru olmadığının ortada olduğunu, ''Tiroidektomi İzin Formu'' ve '' Hasta Yatış Onam Formu'' ile davacıya yapılan ameliyat ve olası komplikasyonlar konusunda davacının bilgilendirildiğini, davacıdan ve ailesinden onam alındığını, kaldı ki kabul etmemekle birlikte ''Aydınlatılmış Onam'' olgusunun davaya konu operasyonun gerçekleştiği tarih itibariyle değerlendirilmesi gerektiğini, dosyada bulunan onam formunun alındığı tarih itibari ile var olan hukuk kurallarına uygun olup olmadığına yönelik bilirkişi raporu aldırılması gerekirken bu taleplerinin reddedilmesinin hatalı olduğunu, davacıda oluşan maluliyeti kabul etmediklerini belirterek Daire bozma ilamının kaldırılarak Mahkeme kararının da bozulmasına karar verilmesini istemiştir.
 
 ## Yargıtay 3. HD 2025/4882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183334900)
 
 Davacı vekili, müvekkilinin 2003 yılı içerisinde beyin ve sinir cerrahi uzmanı davalı doktorun kliniğine bacak ve bel ağrısı nedeniyle müracaat ettiğini, 01.08.2003 tarihinde davalı ... Beyin Cerrahi Servisine yatışının sağlanarak aynı tarihte bel bölgesinden davalı doktor tarafından ameliyat edilip 3 gece 4 gün tedavisinin devam ettiğini, baston yardımıyla yürüyebildiğini, hiçbir iyileşmenin olmadığını, ağrılarının daha da şiddetlendiğini, bunun üzerine 19.07.2004 tarihinde davalı ... Hastanesinde yine davalı doktor tarafından ikinci ameliyatın gerçekleştirildiğini, ameliyat sonrasında dört gün boyunca ...
 
@@ -161,6 +179,8 @@ açısından zamanaşımı nedeniyle davanın kısmen reddine karar verilmesi us
 
 ## Yargıtay 3. HD 2025/3331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158872400)
+
 Davalı şirket vekili; zamanaşımı itirazında bulunduklarını, davacıların bir kısmının dava ehliyeti olmadığını, eksik harcın tamamlanması gerektiğini, hekimin kusurunun bulunmadığını, davalı hastanenin tazmin yükümlülüğünün bulunmadığını, hekim aydınlatma yükümlülüğünü gerçekleştirdiğini, davada manevi tazminat koşullarının bulunmadığını, talep edilen tazminat miktarlarının fahiş olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -173,6 +193,8 @@ Asliye Ceza Mahkemesinin 2020/549 Esas, 2021/482 Karar sayılı dosyasında taks
 Davalı vekili tarafından davacı ... yönünden temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152226300)
 
 Davacılar vekili; müvekkillerinin Almanya’da yaşadıklarını, tatil için Kuşadası’na geldiklerinde 15 yaşındaki kızları ...’nın 12.08.2009 tarihinde arabanın üstünden düşerek kafasını yaraladığını, davalıyı hastaneye götürdüklerinde küçüğün kafasına dikiş atıldığını, bunun haricinde bir probleminin bulunmadığı belirtilerek taburcu edildiğini, ancak devam eden süreçte iki saat sonrasında küçüğün fenalaştığını ve devlet hastanesine kaldırıldığını, burada küçüğe beyin kanaması teşhisi konularak hemen ameliyata alındığını ve yoğun bakım da dahil olmak üzere toplam 10 gün hastanede kaldığını, sonrasında tedavisine Almanya’da devam ettiğini belirterek, davalı hastanece tedbirsiz davranılarak kontrol altında tutulması gerekirken taburcu edilmesi sebebiyle fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL maddi ve 20.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -189,6 +211,8 @@ O halde, Mahkemece; davanın kısmi dava olduğu değerlendirilerek davalı hast
 Temyiz olunan Mahkeme kararının 1086 sayılı HUMK'nın 428. maddesi gereğince davalı hastane yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/4285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125320900)
 
 Davacı vekili; müvekkilinin 19.09.2010 tarihinde davalı hastaneye başvurarak iki yıldır sürmekte olan bel ve sol bacak ağrısı nedeniyle tedavi olmak istediğini, yapılan tetkikler sonucu acil ameliyat olmasının önerildiğini ve ertesi gün ameliyata alındığını, ameliyattan sonraki gün iyi olduğu söylenerek çelik korse ile taburcu edildiğini ancak ağrılarının artarak devam etmesi üzerine tekrar hastaneye başvurduğunu ve yapılan tetkikler sonucu ilk ameliyatın başarısız olduğu anlaşıldığından 13.10.2010 tarihinde tekrar ameliyata alındığını, ameliyattan sonraki ikinci gün daha da ağırlaşarak yürümekte zorluk çekmeye başladığını, yapılan tetkikler sonucu ilk ameliyattan önce yarım santim olan omur açıklığının ikinci ameliyattan sonra iki santime çıktığının anlaşılması üzerine 15.10.2010 tarihinde üçüncü kez ameliyata alındığını, iyileşmemesine rağmen 29.10.2010 tarihinde hastaneden taburcu edildiğini, şiddetli ağrılarının devam etmesi üzerine davalıları aradığını ve kendisine 6 ay sonra düzeleceğinin ve günde iki kez ağrı kesici ve B12 vitamini içmesinin söylendiğini, bunlara rağmen iyileşmeyen müvekkilinin Irak'ta gitmiş olduğu hastanelerde yapılan tetkikler sonucu ameliyatının
 başarısız olduğunun anlaşıldığı, Maslak ...
